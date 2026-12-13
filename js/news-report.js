@@ -1,4 +1,4 @@
-/* Latest-news category filter and correction-report dialog. */
+/* Latest-news category/region filter and correction-report dialog. */
 /* ===== 最新消息分類篩選 + 糾錯回報 ===== */
 (function(){
   function t(k,v){ return window.EVA_T?window.EVA_T(k,v):k; }
@@ -6,25 +6,44 @@
 
   /* ---------- 最新消息篩選 ---------- */
   var newsBtns=document.querySelectorAll('.seg button[data-newsfilter]');
+  var regionBtns=document.querySelectorAll('.seg button[data-regionfilter]');
   var newsCards=document.querySelectorAll('.newscard[data-newscat]');
+  var newsCat='all', newsRegion='all';
+  function applyNewsFilter(){
+    var total=0;
+    newsCards.forEach(function(c){
+      var catOk=(newsCat==='all'||c.getAttribute('data-newscat')===newsCat);
+      var regs=(c.getAttribute('data-region')||'').split(' ');
+      var regOk=(newsRegion==='all'||regs.indexOf(newsRegion)>=0);
+      c.hidden=!(catOk&&regOk);
+      if(!c.hidden) total++;
+    });
+    document.querySelectorAll('[data-newsgrid]').forEach(function(g){
+      var any=false;
+      g.querySelectorAll('.newscard').forEach(function(c){ if(!c.hidden) any=true; });
+      g.hidden=!any;
+      var head=g.previousElementSibling;
+      while(head&&!head.hasAttribute('data-newshead')){
+        if(head.hasAttribute('data-newsnote')) head.hidden=!any;
+        head=head.previousElementSibling;
+      }
+      if(head) head.hidden=!any;
+    });
+    var empty=document.querySelector('[data-newsempty]');
+    if(empty) empty.hidden=total>0;
+  }
   newsBtns.forEach(function(b){
     b.addEventListener('click',function(){
-      var f=b.getAttribute('data-newsfilter');
+      newsCat=b.getAttribute('data-newsfilter');
       newsBtns.forEach(function(x){ x.setAttribute('aria-selected',x===b?'true':'false'); });
-      newsCards.forEach(function(c){
-        c.hidden=!(f==='all'||c.getAttribute('data-newscat')===f);
-      });
-      document.querySelectorAll('[data-newsgrid]').forEach(function(g){
-        var any=false;
-        g.querySelectorAll('.newscard').forEach(function(c){ if(!c.hidden) any=true; });
-        g.hidden=!any;
-        var head=g.previousElementSibling;
-        while(head&&!head.hasAttribute('data-newshead')){
-          if(head.hasAttribute('data-newsnote')) head.hidden=!any;
-          head=head.previousElementSibling;
-        }
-        if(head) head.hidden=!any;
-      });
+      applyNewsFilter();
+    });
+  });
+  regionBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      newsRegion=b.getAttribute('data-regionfilter');
+      regionBtns.forEach(function(x){ x.setAttribute('aria-selected',x===b?'true':'false'); });
+      applyNewsFilter();
     });
   });
 
