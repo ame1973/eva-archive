@@ -5,14 +5,14 @@ ol.watch li::marker{color:var(--acc);font-family:var(--mono);font-weight:700}
 footer{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;
   color:var(--mut);font-size:13.5px}
 footer::before{content:"";display:block;height:6px;background:var(--stripe);margin:-22px 0 16px}
-/* 同人整理定位面板＋About */
-.fanpanel{margin-top:20px}
-.fanpanel h2{margin-top:0;font-size:clamp(20px,3.6vw,27px)}
-.fanpanel p{margin:0;color:var(--mut);max-width:860px}
-.fanbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.fanbtns .gotobtn{margin-top:0}
-.fanbtns .gotobtn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc-dim)}
-.fanbtns .gotobtn.ghost:hover{color:var(--amber);border-color:var(--amber)}
+/* 非官方整理定位面板＋About */
+.aboutpanel{margin-top:20px}
+.aboutpanel h2{margin-top:0;font-size:clamp(20px,3.6vw,27px)}
+.aboutpanel p{margin:0;color:var(--mut);max-width:860px}
+.aboutbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.aboutbtns .gotobtn{margin-top:0}
+.aboutbtns .gotobtn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc-dim)}
+.aboutbtns .gotobtn.ghost:hover{color:var(--amber);border-color:var(--amber)}
 .footlink{display:inline-block;margin-top:10px;background:none;border:0;padding:6px 0;color:var(--acc);font:inherit;font-weight:700;cursor:pointer}
 .footlink:hover{color:var(--amber)}
 

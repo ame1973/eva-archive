@@ -1,17 +1,17 @@
 /* Per-view share/SEO metadata: names and descriptions in 8 languages [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr], share image path. */
 window.EVA_PAGE_META={
     home:{img:'assets/images/img-3ce9ad6a61.jpg',name:null,desc:[
-      'EVA 同人整理站：非官方影迷整理網站，把《新世紀福音戰士》TV 版、舊劇場版與新劇場版的劇情、人物、圖鑑、名場面、音樂、最新消息與官方渠道整理成方便查閱與重溫的入口。',
-      'EVA 同人整理站：非官方影迷整理網站，將《新世紀福音戰士》TV 版、舊劇場版同新劇場版嘅劇情、人物、圖鑑、名場面、音樂、最新消息同官方渠道，整理成方便查閱同重溫嘅入口。',
-      'EVA 同人整理站：非官方影迷整理网站，把《新世纪福音战士》TV 版、旧剧场版与新剧场版的剧情、人物、图鉴、名场面、音乐、最新消息与官方渠道整理成方便查阅与重温的入口。',
-      'EVA Fan Archive: an unofficial fan-made site gathering Neon Genesis Evangelion — TV series, original films and Rebuild tetralogy — into one place for story, characters, codex, iconic scenes, music, latest news and official channels.',
-      'エヴァ同人整理サイト：非公式ファンサイト。『新世紀エヴァンゲリオン』TV版・旧劇場版・新劇場版のあらすじ、人物、図鑑、名場面、音楽、最新情報、公式チャンネルを調べやすくまとめています。','EVA 동인 정리 사이트: 비공식 팬 사이트로 《신세기 에반게리온》 TV 시리즈, 구극장판, 신극장판 4부작의 이야기, 인물, 도감, 명장면, 음악, 최신 뉴스, 공식 채널을 한곳에 모았다.','EVA Fan Archive: sitio no oficial hecho por fans que reúne Neon Genesis Evangelion — serie TV, películas originales y tetralogía Rebuild — en un solo lugar: historia, personajes, códice, escenas icónicas, música, últimas noticias y canales oficiales.','EVA Fan Archive : site non officiel fait par des fans réunissant Neon Genesis Evangelion — série TV, films originaux et tétralogie Rebuild — en un seul lieu : histoire, personnages, codex, scènes iconiques, musique, dernières actualités et canaux officiels.']},
+      'EVA 整理站：非官方整理網站，把《新世紀福音戰士》TV 版、舊劇場版與新劇場版的劇情、人物、圖鑑、名場面、音樂、最新消息與官方渠道整理成方便查閱與重溫的入口。',
+      'EVA 整理站：非官方整理網站，將《新世紀福音戰士》TV 版、舊劇場版同新劇場版嘅劇情、人物、圖鑑、名場面、音樂、最新消息同官方渠道，整理成方便查閱同重溫嘅入口。',
+      'EVA 整理站：非官方整理网站，把《新世纪福音战士》TV 版、旧剧场版与新剧场版的剧情、人物、图鉴、名场面、音乐、最新消息与官方渠道整理成方便查阅与重温的入口。',
+      'EVA Archive: an unofficial unofficial site gathering Neon Genesis Evangelion — TV series, original films and Rebuild tetralogy — into one place for story, characters, codex, iconic scenes, music, latest news and official channels.',
+      'エヴァ整理サイト：非公式整理サイト。『新世紀エヴァンゲリオン』TV版・旧劇場版・新劇場版のあらすじ、人物、図鑑、名場面、音楽、最新情報、公式チャンネルを調べやすくまとめています。','EVA 동인 정리 사이트: 비공식 애호가 사이트로 《신세기 에반게리온》 TV 시리즈, 구극장판, 신극장판 4부작의 이야기, 인물, 도감, 명장면, 음악, 최신 뉴스, 공식 채널을 한곳에 모았다.','EVA Archive: sitio no oficial hecho por enthusiasts que reúne Neon Genesis Evangelion — serie TV, películas originales y tetralogía Rebuild — en un solo lugar: historia, personajes, códice, escenas icónicas, música, últimas noticias y canales oficiales.','EVA Archive : site non officiel fait par des enthusiasts réunissant Neon Genesis Evangelion — série TV, films originaux et tétralogie Rebuild — en un seul lieu : histoire, personnages, codex, scènes iconiques, musique, dernières actualités et canaux officiels.']},
     about:{img:'assets/images/img-3ce9ad6a61.jpg',name:['關於本站','關於本站','关于本站','About','このサイトについて','소개','Acerca de','À propos'],desc:[
-      '關於 EVA 同人整理站：本站的定位與目的——非官方影迷整理、收錄範圍、整理原則、新聞翻譯摘要方式，以及本站不是什麼。',
-      '關於 EVA 同人整理站：本站嘅定位同目的——非官方影迷整理、收錄範圍、整理原則、新聞翻譯摘要方式，同埋本站唔係乜嘢。',
-      '关于 EVA 同人整理站：本站的定位与目的——非官方影迷整理、收录范围、整理原则、新闻翻译摘要方式，以及本站不是什么。',
-      'About the EVA Fan Archive: what this unofficial fan-made site is for, what it covers, its editorial principles, how news summaries work, and what it is not.',
-      'エヴァ同人整理サイトについて：非公式ファンサイトとしての位置づけと目的、収録範囲、整理の原則、ニュース翻訳要約の方法、本サイトではないもの。','EVA 동인 정리 사이트 소개: 비공식 팬 사이트의 목적, 다루는 범위, 편집 원칙, 뉴스 요약 방식, 그리고 이 사이트가 아닌 것.','Acerca de EVA Fan Archive: para qué sirve este sitio no oficial hecho por fans, qué cubre, sus principios editoriales, cómo funcionan los resúmenes de noticias y qué no es.','À propos d\'EVA Fan Archive : à quoi sert ce site non officiel fait par des fans, ce qu\'il couvre, ses principes éditoriaux, comment fonctionnent les résumés d\'actualités, et ce qu\'il n\'est pas.']},
+      '關於 EVA 整理站：本站的定位與目的——非官方整理、收錄範圍、整理原則、新聞翻譯摘要方式，以及本站不是什麼。',
+      '關於 EVA 整理站：本站嘅定位同目的——非官方整理、收錄範圍、整理原則、新聞翻譯摘要方式，同埋本站唔係乜嘢。',
+      '关于 EVA 整理站：本站的定位与目的——非官方整理、收录范围、整理原则、新闻翻译摘要方式，以及本站不是什么。',
+      'About the EVA Archive: what this unofficial unofficial site is for, what it covers, its editorial principles, how news summaries work, and what it is not.',
+      'エヴァ整理サイトについて：非公式整理サイトとしての位置づけと目的、収録範囲、整理の原則、ニュース翻訳要約の方法、本サイトではないもの。','EVA 동인 정리 사이트 소개: 비공식 애호가 사이트의 목적, 다루는 범위, 편집 원칙, 뉴스 요약 방식, 그리고 이 사이트가 아닌 것.','Acerca de EVA Archive: para qué sirve este sitio no oficial hecho por enthusiasts, qué cubre, sus principios editoriales, cómo funcionan los resúmenes de noticias y qué no es.','À propos d\'EVA Archive : à quoi sert ce site non officiel fait par des enthusiasts, ce qu\'il couvre, ses principes éditoriaux, comment fonctionnent les résumés d\'actualités, et ce qu\'il n\'est pas.']},
     bookmarks:{img:'assets/images/img-3ce9ad6a61.jpg',name:['我的收藏','我嘅收藏','我的收藏','My Bookmarks','マイ・ブックマーク','내 북마크','Mis marcadores','Mes favoris'],desc:[
       '收藏了的 EVA 人物、名場面與集數集中一頁，隨時回來重溫。',
       '收藏咗嘅 EVA 人物、名場面同集數集中一頁，隨時返嚟重溫。',

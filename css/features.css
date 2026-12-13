@@ -57,8 +57,8 @@
 .dirhead{grid-column:1/-1;margin:22px 0 0;font-family:var(--mono);font-size:14px;font-weight:700;
   letter-spacing:.24em;color:var(--acc);border-bottom:1px solid var(--acc-dim);padding-bottom:7px}
 .dirhead:first-child{margin-top:6px}
-.fanpanel{padding:16px 18px}
-.fanpanel h2{font-size:clamp(19px,3vw,23px)}
+.aboutpanel{padding:16px 18px}
+.aboutpanel h2{font-size:clamp(19px,3vw,23px)}
 .hero>img{height:min(56vh,520px)}
 @media(max-width:640px){.hero>img{height:46vh;min-height:340px}.hero .cap{padding:16px 14px 28px}}
 .hero .cap{max-width:1120px;padding-left:20px;padding-right:20px}

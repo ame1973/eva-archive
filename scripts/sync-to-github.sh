@@ -42,5 +42,5 @@ git pull --ff-only origin main
 rsync -a --delete --exclude .git "$SITE_DIR/" ./
 git add -A
 if git diff --cached --quiet; then echo "No changes to sync"; exit 0; fi
-git -c user.name='Muse' -c user.email='huanxiang@muse.ai' commit -m "${1:-Update EVA Archive site}"
+git -c user.name='HuanXiang' -c user.email='qq418610675@gmail.com' commit -m "${1:-Update EVA Archive site}"
 git push origin main
