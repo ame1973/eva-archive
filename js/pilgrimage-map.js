@@ -1,7 +1,8 @@
-/* Pilgrimage map runtime. Data: data/pilgrimage-places.js */
+/* Pilgrimage map runtime and mounting logic. Data: data/pilgrimage-places.js */
 /* ===== 聖地巡禮地圖：首次開啟分頁先載入地圖 runtime，失敗保留靜態圖＋清單 ===== */
 (function(){
-  var PLACES=window.EVA_PLACES;;
+  var PLACES=window.EVA_PLACES;
+  
   var rows=[].slice.call(document.querySelectorAll('#pilLegend .pilrow'));
   var mapEl=document.getElementById('pilMap'),staticImg=document.getElementById('pilMapStatic');
   var mounted=false,mounting=false;

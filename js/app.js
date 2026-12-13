@@ -1,10 +1,19 @@
-/* EVA Archive main application logic. Data: data/navigation.js, data/quiz.js, data/i18n/*.js */
+/*
+ * EVA Archive main application logic.
+ * Navigation, filters, spoiler toggle, search, relationship graph,
+ * quiz, font size, random scene, lightbox, back-to-top, language redraw.
+ * Data: data/navigation.js, data/quiz.js, data/i18n/*.js
+ */
 (function(){
   var t=window.EVA_T;
-  var views=window.EVA_VIEWS;;
+  var views=window.EVA_VIEWS;
+  var GROUPS=window.EVA_GROUPS;
+  var GROUP_LABEL=window.EVA_GROUP_LABEL;
+  var QUIZ=window.EVA_QUIZ;
+  
   /* 主分類 -> sub nav：入口再多都收得埋 */
-  var GROUPS=window.EVA_GROUPS;;
-  var GROUP_LABEL=window.EVA_GROUP_LABEL;;
+  
+  
   var groupOf={},lastInGroup={};
   Object.keys(GROUPS).forEach(function(g){
     lastInGroup[g]=GROUPS[g][0][0];
@@ -609,7 +618,7 @@
 
 
   /* ---------- EVA 小測驗 ---------- */
-  var QUIZ=window.EVA_QUIZ;;
+  
   var quizCat='mix',quizLv=0,quizShuffle=false,quizList=[],quizIdx=0,quizScore=0,quizAnswered=false;
   var quizBody=document.getElementById('quizbody');
   var quizProg=document.getElementById('quizprog');
