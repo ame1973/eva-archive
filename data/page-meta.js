@@ -1,24 +1,24 @@
 /* Per-view share/SEO metadata: names and descriptions in 8 languages [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr], share image path. */
 window.EVA_PAGE_META={
-    home:{img:'assets/images/img-3ce9ad6a61.jpg',name:null,desc:[
+    home:{img:'assets/images/img-3e59a0d16d.jpg',name:null,desc:[
       'EVA 整理站：非官方整理網站，把《新世紀福音戰士》TV 版、舊劇場版與新劇場版的劇情、人物、圖鑑、名場面、音樂、最新消息與官方渠道整理成方便查閱與重溫的入口。',
       'EVA 整理站：非官方整理網站，將《新世紀福音戰士》TV 版、舊劇場版同新劇場版嘅劇情、人物、圖鑑、名場面、音樂、最新消息同官方渠道，整理成方便查閱同重溫嘅入口。',
       'EVA 整理站：非官方整理网站，把《新世纪福音战士》TV 版、旧剧场版与新剧场版的剧情、人物、图鉴、名场面、音乐、最新消息与官方渠道整理成方便查阅与重温的入口。',
-      'EVA Archive: an unofficial unofficial site gathering Neon Genesis Evangelion — TV series, original films and Rebuild tetralogy — into one place for story, characters, codex, iconic scenes, music, latest news and official channels.',
-      'エヴァ整理サイト：非公式整理サイト。『新世紀エヴァンゲリオン』TV版・旧劇場版・新劇場版のあらすじ、人物、図鑑、名場面、音楽、最新情報、公式チャンネルを調べやすくまとめています。','EVA 동인 정리 사이트: 비공식 애호가 사이트로 《신세기 에반게리온》 TV 시리즈, 구극장판, 신극장판 4부작의 이야기, 인물, 도감, 명장면, 음악, 최신 뉴스, 공식 채널을 한곳에 모았다.','EVA Archive: sitio no oficial hecho por enthusiasts que reúne Neon Genesis Evangelion — serie TV, películas originales y tetralogía Rebuild — en un solo lugar: historia, personajes, códice, escenas icónicas, música, últimas noticias y canales oficiales.','EVA Archive : site non officiel fait par des enthusiasts réunissant Neon Genesis Evangelion — série TV, films originaux et tétralogie Rebuild — en un seul lieu : histoire, personnages, codex, scènes iconiques, musique, dernières actualités et canaux officiels.']},
-    about:{img:'assets/images/img-3ce9ad6a61.jpg',name:['關於本站','關於本站','关于本站','About','このサイトについて','소개','Acerca de','À propos'],desc:[
+      'EVA Archive: an unofficial site gathering Neon Genesis Evangelion — TV series, original films and Rebuild tetralogy — into one place for story, characters, codex, iconic scenes, music, latest news and official channels.',
+      'エヴァ整理サイト：非公式サイト。『新世紀エヴァンゲリオン』TV版・旧劇場版・新劇場版のあらすじ、人物、図鑑、名場面、音楽、最新情報、公式チャンネルを調べやすくまとめています。','EVA 정리 사이트: 비공식 사이트로 《신세기 에반게리온》 TV 시리즈, 구극장판, 신극장판 4부작의 이야기, 인물, 도감, 명장면, 음악, 최신 뉴스, 공식 채널을 한곳에 모았다.','EVA Archive: sitio no oficial que reúne Neon Genesis Evangelion — serie TV, películas originales y tetralogía Rebuild — en un solo lugar: historia, personajes, códice, escenas icónicas, música, últimas noticias y canales oficiales.','EVA Archive : site non officiel réunissant Neon Genesis Evangelion — série TV, films originaux et tétralogie Rebuild — en un seul lieu : histoire, personnages, codex, scènes iconiques, musique, dernières actualités et canaux officiels.']},
+    about:{img:'assets/images/img-3e59a0d16d.jpg',name:['關於本站','關於本站','关于本站','About','このサイトについて','소개','Acerca de','À propos'],desc:[
       '關於 EVA 整理站：本站的定位與目的——非官方整理、收錄範圍、整理原則、新聞翻譯摘要方式，以及本站不是什麼。',
       '關於 EVA 整理站：本站嘅定位同目的——非官方整理、收錄範圍、整理原則、新聞翻譯摘要方式，同埋本站唔係乜嘢。',
       '关于 EVA 整理站：本站的定位与目的——非官方整理、收录范围、整理原则、新闻翻译摘要方式，以及本站不是什么。',
-      'About the EVA Archive: what this unofficial unofficial site is for, what it covers, its editorial principles, how news summaries work, and what it is not.',
-      'エヴァ整理サイトについて：非公式整理サイトとしての位置づけと目的、収録範囲、整理の原則、ニュース翻訳要約の方法、本サイトではないもの。','EVA 동인 정리 사이트 소개: 비공식 애호가 사이트의 목적, 다루는 범위, 편집 원칙, 뉴스 요약 방식, 그리고 이 사이트가 아닌 것.','Acerca de EVA Archive: para qué sirve este sitio no oficial hecho por enthusiasts, qué cubre, sus principios editoriales, cómo funcionan los resúmenes de noticias y qué no es.','À propos d\'EVA Archive : à quoi sert ce site non officiel fait par des enthusiasts, ce qu\'il couvre, ses principes éditoriaux, comment fonctionnent les résumés d\'actualités, et ce qu\'il n\'est pas.']},
-    bookmarks:{img:'assets/images/img-3ce9ad6a61.jpg',name:['我的收藏','我嘅收藏','我的收藏','My Bookmarks','マイ・ブックマーク','내 북마크','Mis marcadores','Mes favoris'],desc:[
+      'About the EVA Archive: what this unofficial site is for, what it covers, its editorial principles, how news summaries work, and what it is not.',
+      'エヴァ整理サイトについて：非公式サイトとしての位置づけと目的、収録範囲、整理の原則、ニュース翻訳要約の方法、本サイトではないもの。','EVA 정리 사이트 소개: 비공식 사이트의 목적, 다루는 범위, 편집 원칙, 뉴스 요약 방식, 그리고 이 사이트가 아닌 것.','Acerca de EVA Archive: para qué sirve este sitio no oficial, qué cubre, sus principios editoriales, cómo funcionan los resúmenes de noticias y qué no es.','À propos d\'EVA Archive : à quoi sert ce site non officiel, ce qu\'il couvre, ses principes éditoriaux, comment fonctionnent les résumés d\'actualités, et ce qu\'il n\'est pas.']},
+    bookmarks:{img:'assets/images/img-3e59a0d16d.jpg',name:['我的收藏','我嘅收藏','我的收藏','My Bookmarks','マイ・ブックマーク','내 북마크','Mis marcadores','Mes favoris'],desc:[
       '收藏了的 EVA 人物、名場面與集數集中一頁，隨時回來重溫。',
       '收藏咗嘅 EVA 人物、名場面同集數集中一頁，隨時返嚟重溫。',
       '收藏了的 EVA 人物、名场面与集数集中一页，随时回来重温。',
       'Your bookmarked EVA characters, iconic scenes and episodes in one place.',
       'ブックマークしたエヴァの人物・名場面・各話を1ページに集約。','북마크한 EVA 인물, 명장면, 화를 한곳에.','Tus personajes, escenas icónicas y episodios EVA marcados en un solo lugar.','Vos personnages, scènes iconiques et épisodes EVA favoris en un seul lieu.']},
-    official:{img:'assets/images/img-3ce9ad6a61.jpg',name:['官方渠道','官方渠道','官方渠道','Official Channels','公式チャンネル','공식 채널','Canales oficiales','Canaux officiels'],desc:[
+    official:{img:'assets/images/img-3e59a0d16d.jpg',name:['官方渠道','官方渠道','官方渠道','Official Channels','公式チャンネル','공식 채널','Canales oficiales','Canaux officiels'],desc:[
       'EVA 官方渠道集中一頁：官方網站、X／Instagram／YouTube、Netflix 七部核心動畫、音樂、EVANGELION STORE、RADIO EVA 與漫畫出版入口。',
       'EVA 官方渠道集中一頁：官方網站、X／Instagram／YouTube、Netflix 七部核心動畫、音樂、EVANGELION STORE、RADIO EVA 同漫畫出版入口。',
       'EVA 官方渠道集中一页：官方网站、X／Instagram／YouTube、Netflix 七部核心动画、音乐、EVANGELION STORE、RADIO EVA 与漫画出版入口。',
@@ -85,10 +85,10 @@ window.EVA_PAGE_META={
       'The EVA quiz: 36 questions by episode, character and Angel, graded Beginner to Expert with random draw — instant explanations, sources and a scored verdict.',
       'エヴァ クイズ：各話・人物・使徒の全36問、入門・中級・上級の3段階とランダム抽選。解答後すぐに解説・出典・スコア評価。','EVA 퀴즈: 화, 인물, 사도별 36문항, 초급부터 전문가 등급 무작위 출제 — 즉시 해설, 출처, 점수 판정.','El quiz EVA: 36 preguntas por episodio, personaje y Ángel, de Principiante a Experto con sorteo aleatorio — explicaciones al instante, fuentes y veredicto puntuado.','Le quiz EVA : 36 questions par épisode, personnage et Ange, de Débutant à Expert avec tirage aléatoire — explications immédiates, sources et verdict noté.']},
     analysis:{img:'assets/images/img-461e1338dd.jpg',name:['解析','解析','解析','Analysis','考察','해석','Análisis','Analyse'],desc:[
-      'EVA 深度解析：人類補完計劃、A.T. Field 心之壁、使徒與死海文書、宗教象徵與三個結局的意義，附重溫次序建議。',
-      'EVA 深度解析：人類補完計劃、A.T. Field 心之壁、使徒同死海文書、宗教象徵同三個結局嘅意義，附重溫次序建議。',
-      'EVA 深度解析：人类补完计划、A.T. Field 心之壁、使徒与死海文书、宗教象征与三个结局的意义，附重温次序建议。',
-      'EVA analysis in depth: the Human Instrumentality Project, A.T. Fields, Angels and the Dead Sea Scrolls, religious symbolism, the three endings, and a rewatch order.',
+      'EVA 深度解析：人類補完計劃、A.T.力場 心之壁、使徒與死海文書、宗教象徵與三個結局的意義，附重溫次序建議。',
+      'EVA 深度解析：人類補完計劃、A.T.力場 心之壁、使徒同死海文書、宗教象徵同三個結局嘅意義，附重溫次序建議。',
+      'EVA 深度解析：人类补完计划、A.T.力場 心之壁、使徒与死海文书、宗教象征与三个结局的意义，附重温次序建议。',
+      'EVA analysis in depth: the Human Instrumentality Project, A.T.力場s, Angels and the Dead Sea Scrolls, religious symbolism, the three endings, and a rewatch order.',
       'エヴァ考察：人類補完計画、A.T.フィールド、使徒と死海文書、宗教的象徴、3つの結末の意味と見直し順。','EVA 심층 해석: 인류보완계획, A.T. 필드, 사도와 사해문서, 종교 상징, 세 결말, 다시 보기 순서.','Análisis EVA en profundidad: el Proyecto de Complementación Humana, Campos A.T., Ángeles y Rollos del Mar Muerto, simbolismo religioso, los tres finales y un orden para volver a ver.','Analyse EVA en profondeur : le Projet de Complémentarité de l\'Homme, les Champs A.T., les Anges et les Manuscrits de la mer Morte, le symbolisme religieux, les trois fins et un ordre de revisionnage.']},
     symbols:{img:'assets/images/img-b216c2789c.jpg',name:['宗教哲學符號解析','宗教哲學符號解析','宗教哲学符号解析','Religious & Philosophical Symbols','宗教・哲学シンボル解析','종교·철학 상징','Símbolos religiosos y filosóficos','Symboles religieux et philosophiques'],desc:[
       'EVA 宗教哲學符號逐個拆解：死海文書、卡巴拉生命之樹、朗基努斯之槍、莉莉絲與亞當、使徒名、MAGI 三賢者、豪豬困境——原典原意、EVA 借用與兩者差別。',

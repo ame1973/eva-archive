@@ -81,8 +81,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span>Pourquoi cela compte :</span> combattre les Anges, c’est en réalité combattre d’autres formes de nous-mêmes. Kaworu et Rei existent entre Ange et humain, preuve que les deux camps ne sont pas des ennemis absolus."
  ],
  "an.009": [
-  "A.T. Field（心之壁）",
-  "A.T. Field（心之壁）",
+  "A.T.力場（心之壁）",
+  "A.T.力場（心之壁）",
   "AT力场（心之壁）",
   "A.T. Field (the wall of the heart)",
   "A.T.フィールド（心の壁）",
@@ -91,8 +91,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Champ A.T. (le mur du cœur)"
  ],
  "an.010": [
-  "使徒與 EVA 的絕對防禦領域。渚薰說得很清楚：「A.T. Field 是每個人都有的、心之壁。」",
-  "使徒同 EVA 嘅絕對防禦領域。渚薰講明：「A.T. Field 係每個人都有嘅、心之壁。」",
+  "使徒與 EVA 的絕對防禦領域。渚薰說得很清楚：「A.T.力場 是每個人都有的、心之壁。」",
+  "使徒同 EVA 嘅絕對防禦領域。渚薰講明：「A.T.力場 係每個人都有嘅、心之壁。」",
   "使徒与 EVA 的绝对防御领域。渚薰说得很清楚：“AT力场是每个人都有的、心之壁。”",
   "The absolute defensive field of Angels and Evas. Kaworu spells it out: “The A.T. Field is the wall of the heart that everyone has.”",
   "使徒とエヴァの絶対防御領域。渚カヲルは明言する——「A.T.フィールドは、誰もが持っている心の壁だ」。",
@@ -151,8 +151,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Projet de Complémentarité de l’Homme"
  ],
  "an.016": [
-  "SEELE 的終極目標：用莉莉絲＋亞當引發第三次衝擊，溶解所有人的 A.T. Field，令全人類靈魂融合成一個存在，消除孤獨、誤解與痛苦。代價是個體消失。",
-  "SEELE 嘅終極目標：用莉莉絲＋亞當引發第三次衝擊，溶解所有人嘅 A.T. Field，令全人類靈魂融合成一個存在，消除孤獨、誤解同痛苦。代價係個體消失。",
+  "SEELE 的終極目標：用莉莉絲＋亞當引發第三次衝擊，溶解所有人的 A.T.力場，令全人類靈魂融合成一個存在，消除孤獨、誤解與痛苦。代價是個體消失。",
+  "SEELE 嘅終極目標：用莉莉絲＋亞當引發第三次衝擊，溶解所有人嘅 A.T.力場，令全人類靈魂融合成一個存在，消除孤獨、誤解同痛苦。代價係個體消失。",
   "SEELE 的终极目标：用莉莉丝＋亚当引发第三次冲击，溶解所有人的 AT力场，令全人类灵魂融合成一个存在，消除孤独、误解与痛苦。代价是个体消失。",
   "SEELE's ultimate goal: use Lilith and Adam to trigger Third Impact, dissolve everyone's A.T. Field, and merge all human souls into a single being — ending loneliness, misunderstanding and pain. The price is the disappearance of the individual.",
   "ゼーレの究極の目的。リリスとアダムでサードインパクトを引き起こし、全人類のA.T.フィールドを溶かして魂を一つに融合させ、孤独も誤解も苦痛も消し去る。代償は個の消失だ。",
@@ -244,7 +244,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "駕駛艙裡的液體，也是生命之源。補完發生時，人體會溶解回 LCL 海洋。",
   "駕駛艙入面嘅液體，亦係生命之源。補完發生時，人體會溶解返做 LCL 海洋。",
   "驾驶舱里的液体，也是生命之源。补完发生时，人体会溶解回 LCL 海洋。",
-  "The liquid inside the entry plug, and the source of life itself. When Instrumentality happens, human bodies dissolve back into a sea of LCL.",
+  "The liquid inside the Entry Plug, and the source of life itself. When Instrumentality happens, human bodies dissolve back into a sea of LCL.",
   "エントリープラグ内の液体であり、生命の源でもある。補完が起きると、人体はLCLの海へと溶け戻る。",
   "엔트리 플러그 안의 액체이자 생명 자체의 원천. 보완이 일어나면 인간의 몸은 LCL의 바다로 녹아 돌아간다.",
   "El líquido dentro del Entry Plug, y la fuente de la vida misma. Cuando ocurre la Complementación, los cuerpos humanos se disuelven de vuelta en un mar de LCL.",
@@ -264,7 +264,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "朗基努斯之槍／卡西烏斯之槍",
   "朗基努斯之槍／卡西烏斯之槍",
   "朗基努斯之枪／卡西乌斯之枪",
-  "Lance of Longinus / Spear of Cassius",
+  "Spear of Longinus / Spear of Cassius",
   "ロンギヌスの槍／カシウスの槍",
   "롱기누스의 창 / 카시우스의 창",
   "Lanza de Longinus / Lanza de Casio",
@@ -334,7 +334,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "用麗的思考模式複製的自動駕駛系統，可以繞過駕駛員強制操控 EVA。參號機事件源堂就是用它捏碎駕駛艙。",
   "用麗嘅思考模式複製嘅自動駕駛系統，可以繞過駕駛員強制操控 EVA。參號機事件源堂就係用佢捏碎駕駛艙。",
   "用丽的思考模式复制的自动驾驶系统，可以绕过驾驶员强制操控 EVA。三号机事件源堂就是用它捏碎驾驶舱。",
-  "An autopilot copied from Rei's thought patterns, able to override the pilot and control the Eva by force. Gendo uses it in the Unit-03 incident to crush the entry plug.",
+  "An autopilot copied from Rei's thought patterns, able to override the pilot and control the Eva by force. Gendo uses it in the Unit-03 incident to crush the Entry Plug.",
   "レイの思考パターンを複製した自動操縦システム。パイロットを無視してエヴァを強制的に操れる。参号機事件でゲンドウはこれを使ってエントリープラグを握り潰した。",
   "레이의 사고 패턴을 복사한 자동 조종으로, 파일럿을 무시하고 에바를 강제로 조종할 수 있다. 겐도는 3호기 사건에서 이를 써 엔트리 플러그를 짓누른다.",
   "Un piloto automático copiado de los patrones de pensamiento de Rei, capaz de anular al piloto y controlar el Eva por la fuerza. Gendo lo usa en el incidente de la Unidad-03 para aplastar el Entry Plug.",
@@ -401,8 +401,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Le dilemme du hérisson"
  ],
  "an.041": [
-  "冬天豪豬想靠在一起取暖，但一靠近就被對方的刺扎到。EVA 每段關係都是這樣：真嗣想被愛又怕被拒絕，明日香想被認可又推開所有人。<b>A.T. Field 就是那些刺</b>——保護自己，同時隔絕自己。",
-  "冬天豪豬想靠埋取暖，但一靠近就俾對方嘅刺拮親。EVA 每段關係都係咁：真嗣想被愛又驚被拒絕，明日香想被認可又推開所有人。<b>A.T. Field 就係嗰啲刺</b>——保護自己，同時隔絕自己。",
+  "冬天豪豬想靠在一起取暖，但一靠近就被對方的刺扎到。EVA 每段關係都是這樣：真嗣想被愛又怕被拒絕，明日香想被認可又推開所有人。<b>A.T.力場 就是那些刺</b>——保護自己，同時隔絕自己。",
+  "冬天豪豬想靠埋取暖，但一靠近就俾對方嘅刺拮親。EVA 每段關係都係咁：真嗣想被愛又驚被拒絕，明日香想被認可又推開所有人。<b>A.T.力場 就係嗰啲刺</b>——保護自己，同時隔絕自己。",
   "冬天豪猪想靠在一起取暖，但一靠近就被对方的刺扎到。EVA 每段关系都是这样：真嗣想被爱又怕被拒绝，明日香想被认可又推开所有人。<b>AT力场就是那些刺</b>——保护自己，同时隔绝自己。",
   "In winter, hedgehogs huddle for warmth, but the closer they get, the more they prick each other. Every relationship in Evangelion works this way: Shinji wants to be loved yet fears rejection; Asuka wants recognition yet pushes everyone away. <b>The A.T. Field is those spines</b> — protecting the self and isolating it at once.",
   "冬、ヤマアラシは暖を取ろうと寄り添うが、近づくほど互いの針で傷つけ合う。エヴァの人間関係はすべてこれだ。シンジは愛されたいのに拒絶を恐れ、アスカは認められたいのに全員を突き放す。<b>A.T.フィールドとはその針のこと</b>——自分を守ると同時に、自分を隔絶する。",
@@ -524,7 +524,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "使徒、莉莉絲、死海文書、朗基努斯之槍——庵野多次說過，這些主要是「型」與氛圍，不是嚴密神學。真正的核心永遠是人物心理，不是符號考據。",
   "使徒、莉莉絲、死海文書、朗基努斯之槍——庵野多次講過，呢啲主要係「型」同氛圍，唔係嚴密神學。真正嘅核心永遠係人物心理，唔係符號考據。",
   "使徒、莉莉丝、死海文书、朗基努斯之枪——庵野多次说过，这些主要是“型”与氛围，不是严密神学。真正的核心永远是人物心理，不是符号考据。",
-  "Angels, Lilith, the Dead Sea Scrolls, the Lance of Longinus — Anno has said many times these are mainly about style and atmosphere, not rigorous theology. The real core is always the characters' psychology, not symbol-hunting.",
+  "Angels, Lilith, the Dead Sea Scrolls, the Spear of Longinus — Anno has said many times these are mainly about style and atmosphere, not rigorous theology. The real core is always the characters' psychology, not symbol-hunting.",
   "使徒、リリス、死海文書、ロンギヌスの槍——庵野が何度も語っている通り、これらは主に「格好よさ」と雰囲気のためで、厳密な神学ではない。本当の核心は常に人物の心理であり、シンボルの考証ではない。",
   "사도, 릴리스, 사해문서, 롱기누스의 창. 안노는 여러 번 이것들이 주로 스타일과 분위기이며 엄밀한 신학이 아니라고 했다. 진짜 핵심은 늘 인물의 심리이지 상징 찾기가 아니다.",
   "Ángeles, Lilith, Rollos del Mar Muerto, Lanza de Longinus: Anno ha dicho muchas veces que son sobre todo estilo y atmósfera, no teología rigurosa. El núcleo real es siempre la psicología de los personajes, no la caza de símbolos.",
@@ -1331,9 +1331,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Le diagramme central de la Kabbale, mysticisme juif : dix « sefirot » (singulier sefirah), émanations ou facettes du divin — Keter (Couronne), Chokhmah (Sagesse), Binah (Compréhension), Chesed (Miséricorde), Gevurah (Sévérité), Tiferet (Beauté), Netzach (Éternité), Hod (Splendeur), Yesod (Fondation) et Malkuth (Royaume) — joints par vingt-deux chemins (pour les vingt-deux lettres hébraïques) en trois colonnes : une carte du cosmos et de l’ascension de l’âme. La doctrine est médiévale (le Zohar et œuvres liées) ; le diagramme familier a pris sa forme standard plus tard."
  ],
  "sy.tree.e": [
-  "生命之樹在 EVA 出現三次都很有份量：TV 版片頭曲畫面閃過兩幅古典圖式（弗拉德與基歇爾的版本）；源堂辦公室的天花板與地板刻著質點圖，源堂坐在正中央；舊劇場版補完儀式中，九部量產機以 A.T. Field 共鳴，在初號機周圍組成<b>倒置的</b>生命之樹。",
-  "生命之樹喺 EVA 出現三次都好有份量：TV 版片頭曲畫面閃過兩幅古典圖式（弗拉德同基歇爾嘅版本）；源堂辦公室嘅天花板同地板刻住質點圖，源堂坐喺正中央；舊劇場版補完儀式入面，九部量產機以 A.T. Field 共鳴，喺初號機周圍組成<b>倒置嘅</b>生命之樹。",
-  "生命之树在 EVA 出现三次都很有分量：TV 版片头曲画面闪过两幅古典图式（弗拉德与基歇尔的版本）；源堂办公室的天花板与地板刻着质点图，源堂坐在正中央；旧剧场版补完仪式中，九部量产机以 A.T. Field 共鸣，在初号机周围组成<b>倒置的</b>生命之树。",
+  "生命之樹在 EVA 出現三次都很有份量：TV 版片頭曲畫面閃過兩幅古典圖式（弗拉德與基歇爾的版本）；源堂辦公室的天花板與地板刻著質點圖，源堂坐在正中央；舊劇場版補完儀式中，九部量產機以 A.T.力場 共鳴，在初號機周圍組成<b>倒置的</b>生命之樹。",
+  "生命之樹喺 EVA 出現三次都好有份量：TV 版片頭曲畫面閃過兩幅古典圖式（弗拉德同基歇爾嘅版本）；源堂辦公室嘅天花板同地板刻住質點圖，源堂坐喺正中央；舊劇場版補完儀式入面，九部量產機以 A.T.力場 共鳴，喺初號機周圍組成<b>倒置嘅</b>生命之樹。",
+  "生命之树在 EVA 出现三次都很有分量：TV 版片头曲画面闪过两幅古典图式（弗拉德与基歇尔的版本）；源堂办公室的天花板与地板刻着质点图，源堂坐在正中央；旧剧场版补完仪式中，九部量产机以 AT力场 共鸣，在初号机周围组成<b>倒置的</b>生命之树。",
   "The Tree appears three times in EVA, each time with weight: two classical diagrams (Fludd's and Kircher's) flash through the TV opening; Gendo's office has the sefirot carved into ceiling and floor, with Gendo seated at the centre; and in The End of Evangelion, the nine Mass Production EVAs resonate their A.T. Fields to form an <b>inverted</b> Tree of Life around Unit-01 during the Instrumentality rite.",
   "生命の樹はEVAに3度、印象的に現れる。TV版オープニングに古典図式（フラッド版とキルヒャー版）が2枚閃き、ゲンドウの執務室は天井と床にセフィロト図が刻まれゲンドウが中央に座り、旧劇場版の補完儀式では9機の量産機がA.T.フィールドを共鳴させ、初号機の周囲に<b>逆さまの</b>生命の樹を形作る。",
   "나무는 EVA에 세 번 무게 있게 등장한다. 두 고전 도표(플러드와 키르허)가 TV 오프닝에 번쩍이고 겐도 사무실 천장과 바닥에 세피로트가 새겨져 겐도가 중심에 앉으며 《엔드 오브 에반게리온》에서 아홉 양산형 EVA가 A.T. 필드를 공명해 보완 의식 중 초호기 주위에 <b>역전된</b> 생명의 나무를 형성한다.",
@@ -1575,7 +1575,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "NERV 嘅超級電腦 MAGI 由赤木直子開發，三個系統分別移植佢作為「科學家」（MELCHIOR）、「母親」（BALTHASAR）、「女人」（CASPER）嘅人格，以三者投票作決定。恐怖天使入侵嗰集，就係律子同母親人格系統嘅對決。",
   "NERV 的超级电脑 MAGI 由赤木直子开发，三个系统分别移植她作为「科学家」（MELCHIOR）、「母亲」（BALTHASAR）、「女人」（CASPER）的人格，以三者投票作决定。恐怖天使入侵一集，就是律子与母亲人格系统的对决。",
   "NERV's supercomputer MAGI, built by Naoko Akagi, runs three systems imprinted with her personalities as “scientist” (MELCHIOR), “mother” (BALTHASAR) and “woman” (CASPER), deciding by majority vote. The Ireul episode is Ritsuko's duel with her mother's imprinted mind.",
-  "NERVのスーパーコンピュータMAGIは赤木ナオコが開発し、「科学者」（MELCHIOR）「母」（BALTHASAR）「女」（CASPER）としての彼女の人格を移植した3システムが多数決で判断する。イロウル侵入の回は、リツコと母の人格システムとの対決である。",
+  "ネルフのスーパーコンピュータMAGIは赤木ナオコが開発し、「科学者」（MELCHIOR）「母」（BALTHASAR）「女」（CASPER）としての彼女の人格を移植した3システムが多数決で判断する。イロウル侵入の回は、リツコと母の人格システムとの対決である。",
   "아카기 나오코가 만든 네르프 슈퍼컴퓨터 MAGI는 「과학자」(MELCHIOR), 「어머니」(BALTHASAR), 「여성」(CASPER) 성격이 각인된 세 시스템을 운영해 다수결로 결정한다. 이로울 화는 리츠코와 어머니 각인 마음의 결투다.",
   "La supercomputadora MAGI de NERV, construida por Naoko Akagi, corre tres sistemas impresos con sus personalidades como «científica» (MELCHIOR), «madre» (BALTHASAR) y «mujer» (CASPER), decidiendo por mayoría. El episodio de Ireul es el duelo de Ritsuko con la mente impresa de su madre.",
   "Le superordinateur MAGI de la NERV, construit par Naoko Akagi, fait tourner trois systèmes imprimés de ses personnalités comme « scientifique » (MELCHIOR), « mère » (BALTHASAR) et « femme » (CASPER), décidant à la majorité. L’épisode d’Ireul est le duel de Ritsuko avec l’esprit imprimé de sa mère."
@@ -1615,7 +1615,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "EVA 嘅朗基努斯之槍係能封印、殺傷神級存在嘅武器：釘住莉莉絲、被麗擲向軌道擊殺鳥天使（支槍隨之飛走，NERV 失去王牌）、量產機嘅複製品槍刺穿初號機。新劇場版雙槍成為《Q》陷阱核心，《終》真嗣用新造嘅槍改寫世界——支槍由殺戮工具變成「改寫」工具。",
   "EVA 的朗基努斯之枪是能封印、杀伤神级存在的武器：钉住莉莉丝、被丽掷向轨道击杀鸟天使（枪随之飞走，NERV 失去王牌）、量产机的复制品枪刺穿初号机。新剧场版双枪成为《Q》陷阱核心，《终》真嗣用新造的枪改写世界——枪由杀戮工具变成「改写」工具。",
   "EVA's Spear of Longinus can seal and wound god-like beings: it pins Lilith, Rei hurls it into orbit to kill Arael (losing it, and NERV's trump card, in the process), and the Mass Production EVAs' replica lances pierce Unit-01. In the Rebuild films the paired spears are the heart of the trap in Q, and in Thrice Upon a Time Shinji uses a newly forged spear to rewrite the world — the weapon of killing becomes an instrument of rewriting.",
-  "EVAのロンギヌスの槍は神級の存在を封印し傷つけられる武器である。リリスを磔にし、レイが軌道へ投擲してアラエルを倒し（槍はそのまま失われ、NERVは切り札を失う）、量産機のレプリカ槍が初号機を貫く。新劇場版では2本の槍が『Q』の罠の核心となり、『シン・エヴァ』ではシンジが新たに造られた槍で世界を書き換える——殺戮の道具が「書き換え」の道具になる。",
+  "EVAのロンギヌスの槍は神級の存在を封印し傷つけられる武器である。リリスを磔にし、レイが軌道へ投擲してアラエルを倒し（槍はそのまま失われ、ネルフは切り札を失う）、量産機のレプリカ槍が初号機を貫く。新劇場版では2本の槍が『Q』の罠の核心となり、『シン・エヴァ』ではシンジが新たに造られた槍で世界を書き換える——殺戮の道具が「書き換え」の道具になる。",
   "EVA 롱기누스의 창은 신 같은 존재를 봉인하고 상처 입힐 수 있다. 릴리스를 고정하고 레이가 궤도로 던져 아라엘을 죽이며(잃고 네르프 비장의 카드도) 양산형 EVA 복제 창이 초호기를 찌른다. 신극장판에서 쌍 창은 Q 함정 핵심이며 신극장판에서 신지는 새로 만든 창으로 세계를 다시 쓴다. 죽이는 무기가 다시 쓰는 도구가 된다.",
   "La Lanza de Longinus de EVA puede sellar y herir seres divinos: clava a Lilith, Rei la lanza a órbita para matar a Arael (perdiéndola, y la carta triunfal de NERV, en el proceso), y las lanzas réplica de los EVA de producción en masa perforan la Unidad-01. En Rebuild las lanzas emparejadas son el corazón de la trampa en Q, y en Thrice Upon a Time Shinji usa una lanza recién forjada para reescribir el mundo: el arma de matar se vuelve instrumento de reescritura.",
   "La Lance de Longinus d’EVA peut sceller et blesser les êtres divins : elle épingle Lilith, Rei la lance en orbite pour tuer Arael (la perdant, et l’atout de la NERV, au passage), et les lances répliques des EVA de série percent l’Unité-01. Dans Rebuild les lances appariées sont le cœur du piège dans Q, et dans Thrice Upon a Time Shinji utilise une lance nouvellement forgée pour réécrire le monde — l’arme de tuer devient instrument de réécriture."
@@ -1655,7 +1655,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "EVA 入面十字架無處不在：使徒死亡時爆出巨大嘅光之十字、莉莉絲被釘喺紅色十字架上、量產機將初號機擺成十字形、美里嘅十字架頸鍊係父親遺物、SEELE 石碑同 NERV 標誌嘅構圖亦暗含十字。爆炸十字幾乎成為作品嘅視覺簽名。",
   "EVA 里十字架无处不在：使徒死亡时爆出巨大的光之十字、莉莉丝被钉在红色十字架上、量产机把初号机摆成十字形、美里的十字架项链是父亲遗物、SEELE 石碑与 NERV 标志的构图也暗含十字。爆炸十字几乎成了作品的视觉签名。",
   "Crosses are everywhere in EVA: Angels die in enormous crosses of light, Lilith hangs on a red cross, the Mass Production EVAs pose Unit-01 cruciform, Misato's cross pendant is her father's keepsake, and SEELE's monoliths and NERV's emblem quietly contain crosses too. The exploding cross is practically the work's visual signature.",
-  "EVAでは十字架が至る所にある。使徒の死は巨大な光の十字となって爆ぜ、リリスは赤い十字架に磔にされ、量産機は初号機を十字形に掲げ、ミサトの十字架ペンダントは父の形見であり、ゼーレの石碑やNERVのエンブレムの構図にも十字が潜む。爆発する十字は作品の視覚的署名と言ってよい。",
+  "EVAでは十字架が至る所にある。使徒の死は巨大な光の十字となって爆ぜ、リリスは赤い十字架に磔にされ、量産機は初号機を十字形に掲げ、ミサトの十字架ペンダントは父の形見であり、ゼーレの石碑やネルフのエンブレムの構図にも十字が潜む。爆発する十字は作品の視覚的署名と言ってよい。",
   "십자가는 EVA 어디에나 있다. 사도는 거대한 빛 십자가로 죽고 릴리스는 붉은 십자가에 매달리며 양산형 EVA는 초호기를 십자형으로 자세 잡고 미사토 십자가 펜던트는 아버지 유품이며 제레 모노리스와 네르프 상징도 조용히 십자가를 포함한다. 폭발 십자가는 사실상 작품 시각 서명이다.",
   "Las cruces están en todas partes en EVA: los Ángeles mueren en enormes cruces de luz, Lilith cuelga en cruz roja, los EVA de producción en masa posan la Unidad-01 cruciforme, el colgante de cruz de Misato es recuerdo de su padre, y los monolitos de SEELE y el emblema de NERV contienen cruces discretamente. La cruz explosiva es prácticamente la firma visual de la obra.",
   "Les croix sont partout dans EVA : les Anges meurent en énormes croix de lumière, Lilith pend sur une croix rouge, les EVA de série posent l’Unité-01 cruciforme, le pendentif croix de Misato est le souvenir de son père, et les monolithes de SEELE et l’emblème de la NERV contiennent discrètement des croix aussi. La croix explosive est pratiquement la signature visuelle de l’œuvre."
@@ -1675,7 +1675,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "NERV 標誌嘅無花果葉同 SEELE 石碑",
   "NERV 标志的无花果叶与 SEELE 石碑",
   "The Fig Leaf in NERV's Emblem and SEELE's Monoliths",
-  "NERVエンブレムのイチジクの葉とゼーレの石碑",
+  "ネルフエンブレムのイチジクの葉とゼーレの石碑",
   "네르프 상징과 제레 모노리스 무화과 잎",
   "La hoja de higuera en el emblema de NERV y los monolitos de SEELE",
   "La feuille de figuier dans l’emblème de la NERV et les monolithes de SEELE"
@@ -1695,7 +1695,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "NERV 標誌係一片無花果葉配上標語「God's in his heaven. All's right with the world.」（出自英國詩人勃朗寧《皮帕之歌》）。SEELE 成員以編號石碑（01–12）嘅形式開會，新劇場版更揭示佢哋早已捨棄肉身、靈魂寄宿石碑。",
   "NERV 标志是一片无花果叶配上标语「God's in his heaven. All's right with the world.」（出自英国诗人勃朗宁《皮帕之歌》）。SEELE 成员以编号石碑（01–12）的形式开会，新剧场版更揭示他们早已舍弃肉身、灵魂寄宿石碑。",
   "NERV's emblem is a fig leaf with the motto “God's in his heaven. All's right with the world.” (from Browning's Pippa Passes). SEELE's members meet as numbered monoliths (01–12); the Rebuild films reveal they long ago abandoned their bodies, their souls housed in the stones.",
-  "NERVのエンブレムはイチジクの葉に標語「God's in his heaven. All's right with the world.」（ブラウニング『ピッパの歌』より）を添えたもの。ゼーレのメンバーは番号付き石碑（01〜12）の形で会議し、新劇場版では肉体を捨て魂を石碑に宿していることが明かされる。",
+  "ネルフのエンブレムはイチジクの葉に標語「God's in his heaven. All's right with the world.」（ブラウニング『ピッパの歌』より）を添えたもの。ゼーレのメンバーは番号付き石碑（01〜12）の形で会議し、新劇場版では肉体を捨て魂を石碑に宿していることが明かされる。",
   "네르프 상징은 무화과 잎에 표어 「God's in his heaven. All's right with the world.」(브라우닝 Pippa Passes에서)다. 제레 구성원은 번호 모노리스(01–12)로 만나며 신극장판은 그들이 오래전 몸을 버리고 영혼이 돌에 머물렀음을 드러낸다.",
   "El emblema de NERV es una hoja de higuera con el lema «God's in his heaven. All's right with the world» (de Pippa Passes de Browning). Los miembros de SEELE se reúnen como monolitos numerados (01–12); las películas Rebuild revelan que hace tiempo abandonaron sus cuerpos, sus almas alojadas en las piedras.",
   "L’emblème de la NERV est une feuille de figuier avec la devise « God's in his heaven. All's right with the world. » (du Pippa Passes de Browning). Les membres de SEELE se réunissent comme monolithes numérotés (01–12) ; les films Rebuild révèlent qu’ils ont depuis longtemps abandonné leurs corps, leurs âmes logées dans les pierres."
@@ -1705,7 +1705,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "呢組借用意外地貼切：無花果葉係「遮掩羞恥」之物，NERV 正係靠謊言同遮掩運作嘅組織；標語「神在天上，一切安好」同組織嘅所作所為形成反諷。石碑將「律法」變成「不容質疑嘅權威」——SEELE 唔係喺度傳律法，係將自己擺成律法。兩者都係借意象、反原意。",
   "这组借用意外地贴切：无花果叶是「遮掩羞耻」之物，NERV 正是靠谎言与遮掩运作的组织；标语「神在天上，一切安好」与组织的所作所为形成反讽。石碑把「律法」变成「不容质疑的权威」——SEELE 不是在传律法，是把自己摆成律法。两者都是借意象、反原意。",
   "This borrowing is unexpectedly apt: the fig leaf conceals shame, and NERV is an organisation run on lies and concealment; “all's right with the world” is bitterly ironic against what it does. The monoliths turn “law” into unquestionable authority — SEELE does not transmit the law, it poses as the law. Both borrow the image and reverse the meaning.",
-  "この借用は意外なほど的確である。イチジクの葉は恥を覆うものであり、NERVは嘘と隠蔽で回る組織だ。「すべて世はこともなし」という標語はその行いと痛烈な皮肉をなす。石碑は「律法」を疑問を許さぬ権威に変える——ゼーレは律法を伝えるのではなく、自らを律法として振る舞う。どちらもイメージを借りて意味を反転させている。",
+  "この借用は意外なほど的確である。イチジクの葉は恥を覆うものであり、ネルフは嘘と隠蔽で回る組織だ。「すべて世はこともなし」という標語はその行いと痛烈な皮肉をなす。石碑は「律法」を疑問を許さぬ権威に変える——ゼーレは律法を伝えるのではなく、自らを律法として振る舞う。どちらもイメージを借りて意味を反転させている。",
   "이 차용은 뜻밖에 적절하다. 무화과 잎은 수치를 숨기고 네르프는 거짓과 은폐로 운영되는 조직이며 「세상 모든 것이 옳다」는 하는 일에 비해 쓰라리게 아이러니하다. 모노리스는 「법」을 질문할 수 없는 권위로 바꾼다. 제레는 법을 전달하지 않고 법인 척한다. 둘 다 이미지를 빌려 의미를 뒤집는다.",
   "Este préstamo es inesperadamente apto: la hoja de higuera oculta vergüenza, y NERV es organización dirigida con mentiras y ocultamiento; «todo está bien en el mundo» es amargamente irónico contra lo que hace. Los monolitos convierten «ley» en autoridad incuestionable: SEELE no transmite la ley, se hace pasar por la ley. Ambos toman la imagen e invierten el significado.",
   "Cet emprunt est étonnamment juste : la feuille de figuier dissimule la honte, et la NERV est une organisation dirigée par mensonges et dissimulation ; « tout va bien dans le monde » est amèrement ironique face à ce qu’elle fait. Les monolithes transforment la « loi » en autorité incontestable — SEELE ne transmet pas la loi, elle se pose comme la loi. Les deux empruntent l’image et renversent le sens."
@@ -1734,10 +1734,10 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "設定中：莉莉絲乘黑之月墜落地球，GeoFront 本身就是黑之月的卵殼，人類住在「母親的蛋」裡；亞當乘白之月而來，第二次衝擊後白之月消失。一個地球本應只有一個月（一個始祖），兩個同時存在就是災難的根源。",
   "設定入面：莉莉絲乘黑之月墜落地球，GeoFront 本身就係黑之月嘅卵殼，人類住喺「母親嘅蛋」入面；亞當乘白之月而嚟，第二次衝擊後白之月消失。一個地球本應只有一個月（一個始祖），兩個同時存在就係災難嘅根源。",
   "设定中：莉莉丝乘黑之月坠落地球，GeoFront 本身就是黑之月的卵壳，人类住在「母亲的蛋」里；亚当乘白之月而来，第二次冲击后白之月消失。一个地球本应只有一个（一个始祖），两个同时存在就是灾难的根源。",
-  "In the setting, Lilith arrived on the Black Moon, whose shell is the GeoFront itself — humanity lives inside its mother's egg. Adam came on the White Moon, lost after Second Impact. One Earth was meant to have one Moon, one progenitor; two at once is the root of the catastrophe.",
+  "In the setting, Lilith arrived on the Black Moon, whose shell is the Geofront itself — humanity lives inside its mother's egg. Adam came on the White Moon, lost after Second Impact. One Earth was meant to have one Moon, one progenitor; two at once is the root of the catastrophe.",
   "設定上、リリスは黒き月で地球に到来し、ジオフロント自体が黒き月の卵殻である——人類は「母の卵」の中で暮らしている。アダムは白き月で来て、セカンドインパクト後に失われた。一つの地球には一つの月（一人の始祖）しかあるはずがなく、二つが同時にあることが災厄の根源である。",
   "설정에서 릴리스는 검은 달로 도착했고 껍질은 지오프론트 자체다. 인류는 어머니 알 안에서 산다. 아담은 세컨드 임팩트 뒤 잃은 하얀 달로 왔다. 한 지구에는 한 달, 한 조상이 있어야 했으며 둘이 한꺼번에 있는 것이 재앙 뿌리다.",
-  "En el escenario, Lilith llegó en la Luna Negra, cuya cáscara es el propio GeoFront: la humanidad vive dentro del huevo de su madre. Adán vino en la Luna Blanca, perdida tras el Segundo Impacto. Una Tierra debía tener una Luna, un progenitor; dos a la vez es la raíz de la catástrofe.",
+  "En el escenario, Lilith llegó en la Luna Negra, cuya cáscara es el propio Geofront: la humanidad vive dentro del huevo de su madre. Adán vino en la Luna Blanca, perdida tras el Segundo Impacto. Una Tierra debía tener una Luna, un progenitor; dos a la vez es la raíz de la catástrofe.",
   "Dans le cadre, Lilith est arrivée sur la Lune Noire, dont la coquille est le Géofront lui-même — l’humanité vit dans l’œuf de sa mère. Adam est venu sur la Lune Blanche, perdue après le Second Impact. Une Terre était censée avoir une Lune, un progéniteur ; deux à la fois est la racine de la catastrophe."
  ],
  "sy.moons.d": [
@@ -1771,9 +1771,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Une parabole des Parerga und Paralipomena de Schopenhauer (1851) : un jour froid, les porcs-épics se serrent pour la chaleur, se piquent les uns les autres, et s’installent à la distance où ils ne sont juste pas piqués. La conclusion de Schopenhauer est sombre — la politesse et les bonnes manières sont cette distance, et la chaleur obtenue n’est que « très modérément » satisfaisante. Freud a aussi repris l’image plus tard."
  ],
  "sy.hedgehog.e": [
-  "TV 第 3 話律子用這個比喻向美里解釋真嗣（「越靠近，越互相傷害」），第 4 話英文標題就是 Hedgehog's Dilemma。這是全作關係主題的總綱：真嗣、明日香、美里、源堂，每個人都想被愛又怕受傷，A.T. Field 就是那些刺的具象化。",
-  "TV 第 3 話律子用呢個比喻向美里解釋真嗣（「越靠近，越互相傷害」），第 4 話英文標題就係 Hedgehog's Dilemma。呢個係全作關係主題嘅總綱：真嗣、明日香、美里、源堂，每個人都想被愛又怕受傷，A.T. Field 就係嗰啲刺嘅具象化。",
-  "TV 第 3 话律子用这个比喻向美里解释真嗣（「越靠近，越互相伤害」），第 4 话英文标题就是 Hedgehog's Dilemma。这是全作关系主题的总纲：真嗣、明日香、美里、源堂，每个人都想被爱又怕受伤，A.T. Field 就是那些刺的具象化。",
+  "TV 第 3 話律子用這個比喻向美里解釋真嗣（「越靠近，越互相傷害」），第 4 話英文標題就是 Hedgehog's Dilemma。這是全作關係主題的總綱：真嗣、明日香、美里、源堂，每個人都想被愛又怕受傷，A.T.力場 就是那些刺的具象化。",
+  "TV 第 3 話律子用呢個比喻向美里解釋真嗣（「越靠近，越互相傷害」），第 4 話英文標題就係 Hedgehog's Dilemma。呢個係全作關係主題嘅總綱：真嗣、明日香、美里、源堂，每個人都想被愛又怕受傷，A.T.力場 就係嗰啲刺嘅具象化。",
+  "TV 第 3 话律子用这个比喻向美里解释真嗣（「越靠近，越互相伤害」），第 4 话英文标题就是 Hedgehog's Dilemma。这是全作关系主题的总纲：真嗣、明日香、美里、源堂，每个人都想被爱又怕受伤，AT力场 就是那些刺的具象化。",
   "In episode 3 Ritsuko uses the parable to explain Shinji to Misato (“the closer we get, the more we hurt each other”); episode 4's English title is “Hedgehog's Dilemma.” It is the thesis statement for every relationship in the work — Shinji, Asuka, Misato, Gendo all want love and fear injury — and the A.T. Field is those quills made literal.",
   "TV第3話でリツコがミサトにシンジを説明するのにこの比喩を使い（「近づくほど傷つけ合う」）、第4話の英語題はそのまま“Hedgehog's Dilemma”である。これは全作の人間関係の主題の総論であり、シンジもアスカもミサトもゲンドウも、愛されたいのに傷つくのが怖い。A.T.フィールドはあの針の具象化である。",
   "3화에서 리츠코는 우화로 미사토에게 신지를 설명하고(「가까워질수록 서로 상처 준다」) 4화 영어 제목은 「Hedgehog's Dilemma」다. 작품 모든 관계의 주제 선언이다. 신지, 아스카, 미사토, 겐도 모두 사랑을 원하고 부상을 두려워하며 A.T. 필드는 그 가시를 문자화한 것이다.",
@@ -1791,9 +1791,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "C’est l’un des rares emprunts pris complètement au sérieux, contrairement aux symboles religieux atmosphériques. La différence est la conclusion : Schopenhauer accepte de garder ses distances comme point final ; EVA refuse. À travers trois fins l’œuvre demande encore et encore : <b>vaut-il la peine de se rapprocher, piquants et tout ?</b> The End of Evangelion et Thrice Upon a Time répondent oui tous deux. Cette réplique à Schopenhauer est la phrase centrale de toute l’œuvre."
  ],
  "sy.atfield.t": [
-  "A.T. Field（心之壁）：絕對恐怖領域",
-  "A.T. Field（心之壁）：絕對恐怖領域",
-  "A.T. Field（心之壁）：绝对恐怖领域",
+  "A.T.力場（心之壁）：絕對恐怖領域",
+  "A.T.力場（心之壁）：絕對恐怖領域",
+  "AT力场（心之壁）：绝对恐怖领域",
   "A.T. Field: the Wall of the Heart",
   "A.T.フィールド（心の壁）",
   "A.T. 필드: 마음의 벽",
@@ -1801,9 +1801,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Champ A.T. : le mur du cœur"
  ],
  "sy.atfield.o": [
-  "A.T. Field 全稱 Absolute Terror Field（絕對恐怖領域），不是宗教術語，是作品自創的科幻名詞。但「心之壁」的概念有哲學血統：由叔本華的豪豬困境，到心理學的自我邊界、防衛機制——人為了不受傷而築起的心理屏障。薰在第 24 話說破：「A.T. Field 是每個人都有的、心之壁。」",
-  "A.T. Field 全稱 Absolute Terror Field（絕對恐怖領域），唔係宗教術語，係作品自創嘅科幻名詞。但「心之壁」嘅概念有哲學血統：由叔本華嘅豪豬困境，到心理學嘅自我邊界、防衛機制——人為咗唔受傷而築起嘅心理屏障。薰喺第 24 話說破：「A.T. Field 係每個人都有嘅、心之壁。」",
-  "A.T. Field 全称 Absolute Terror Field（绝对恐怖领域），不是宗教术语，是作品自创的科幻名词。但「心之壁」的概念有哲学血统：由叔本华的豪猪困境，到心理学的自我边界、防御机制——人为了不受伤而筑起的心理屏障。薰在第 24 话说破：「A.T. Field 是每个人都有的、心之壁。」",
+  "A.T.力場 全稱 Absolute Terror Field（絕對恐怖領域），不是宗教術語，是作品自創的科幻名詞。但「心之壁」的概念有哲學血統：由叔本華的豪豬困境，到心理學的自我邊界、防衛機制——人為了不受傷而築起的心理屏障。薰在第 24 話說破：「A.T.力場 是每個人都有的、心之壁。」",
+  "A.T.力場 全稱 Absolute Terror Field（絕對恐怖領域），唔係宗教術語，係作品自創嘅科幻名詞。但「心之壁」嘅概念有哲學血統：由叔本華嘅豪豬困境，到心理學嘅自我邊界、防衛機制——人為咗唔受傷而築起嘅心理屏障。薰喺第 24 話說破：「A.T.力場 係每個人都有嘅、心之壁。」",
+  "AT力场 全称 Absolute Terror Field（绝对恐怖领域），不是宗教术语，是作品自创的科幻名词。但「心之壁」的概念有哲学血统：由叔本华的豪猪困境，到心理学的自我边界、防御机制——人为了不受伤而筑起的心理屏障。薰在第 24 话说破：「AT力场 是每个人都有的、心之壁。」",
   "A.T. Field stands for Absolute Terror Field — not a religious term but the work's own science-fiction coinage. The “wall of the heart,” though, has a philosophical lineage: from Schopenhauer's hedgehogs to psychology's ego boundaries and defence mechanisms, the barrier people build so as not to be hurt. Kaworu states it outright in episode 24: “The A.T. Field is the wall of the heart that everyone has.”",
   "A.T.フィールドはAbsolute Terror Fieldの略で、宗教用語ではなく作品独自のSF造語である。ただし「心の壁」という概念には哲学的血統がある。ショーペンハウアーのヤマアラシから、心理学の自我境界・防衛機制——傷つかないために築く心の障壁まで。第24話でカヲルが明言する。「A.T.フィールドは誰もが持っている心の壁なんだ」。",
   "A.T. 필드는 Absolute Terror Field 약자로 종교 용어가 아닌 작품 자체 SF 조어다. 그러나 「마음의 벽」은 철학 계보가 있다. 쇼펜하우어 고슴도치부터 심리학 자아 경계와 방어 기제까지 다치지 않으려 사람이 세우는 장벽. 카오루는 24화에서 노골적으로 말한다. 「A.T. 필드는 모두가 가진 마음의 벽이다.」",
@@ -1811,9 +1811,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Champ A.T. signifie Absolute Terror Field — pas un terme religieux mais une invention de science-fiction propre à l’œuvre. Le « mur du cœur », cependant, a une lignée philosophique : des hérissons de Schopenhauer aux limites du moi et mécanismes de défense en psychologie, la barrière que les gens construisent pour ne pas être blessés. Kaworu le dit franchement à l’épisode 24 : « Le Champ A.T. est le mur du cœur que chacun possède. »"
  ],
  "sy.atfield.e": [
-  "使徒與 EVA 的絕對防禦領域，普通武器無法穿透，要用另一道 A.T. Field 中和。補完計劃要做的，就是溶解全人類的 A.T. Field，令靈魂融為一體、再無隔閡。換句話說，作品把「人與人之間的隔膜」做成了可以看見、可以打的護盾。",
-  "使徒同 EVA 嘅絕對防禦領域，普通武器無法穿透，要用另一道 A.T. Field 中和。補完計劃要做嘅，就係溶解全人類嘅 A.T. Field，令靈魂融為一體、再無隔閡。換句話講，作品將「人與人之間嘅隔膜」做成可以睇見、可以打嘅護盾。",
-  "使徒与 EVA 的绝对防御领域，普通武器无法穿透，要用另一道 A.T. Field 中和。补完计划要做的，就是溶解全人类的 A.T. Field，令灵魂融为一体、再无隔阂。换句话说，作品把「人与人之间的隔膜」做成了可以看见、可以打的护盾。",
+  "使徒與 EVA 的絕對防禦領域，普通武器無法穿透，要用另一道 A.T.力場 中和。補完計劃要做的，就是溶解全人類的 A.T.力場，令靈魂融為一體、再無隔閡。換句話說，作品把「人與人之間的隔膜」做成了可以看見、可以打的護盾。",
+  "使徒同 EVA 嘅絕對防禦領域，普通武器無法穿透，要用另一道 A.T.力場 中和。補完計劃要做嘅，就係溶解全人類嘅 A.T.力場，令靈魂融為一體、再無隔閡。換句話講，作品將「人與人之間嘅隔膜」做成可以睇見、可以打嘅護盾。",
+  "使徒与 EVA 的绝对防御领域，普通武器无法穿透，要用另一道 AT力场 中和。补完计划要做的，就是溶解全人类的 AT力场，令灵魂融为一体、再无隔阂。换句话说，作品把「人与人之间的隔膜」做成了可以看见、可以打的护盾。",
   "The absolute defensive field of Angels and EVAs, impenetrable to ordinary weapons and neutralised only by another A.T. Field. Instrumentality's aim is to dissolve every human A.T. Field so souls merge without barriers. In other words, the work turns the membrane between people into a shield you can see — and fight.",
   "使徒とEVAの絶対防御領域で、通常兵器は貫通できず、別のA.T.フィールドで中和するしかない。補完計画が目指すのは全人類のA.T.フィールドを溶かし、魂を隔たりなく一つにすることである。言い換えれば、作品は「人と人の間の隔膜」を、見えて戦えるシールドにしたのだ。",
   "사도와 EVA 절대 방어 필드로 보통 무기에 뚫리지 않고 다른 A.T. 필드로만 중화된다. 보완 목표는 모든 인간 A.T. 필드를 녹여 영혼이 장벽 없이 융합하게 하는 것이다. 다시 말해 작품은 사람 사이 막을 볼 수 있고 싸울 수 있는 방패로 바꾼다.",
@@ -1821,9 +1821,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Le champ défensif absolu des Anges et EVA, impénétrable aux armes ordinaires et neutralisé seulement par un autre Champ A.T. Le but de la Complémentarité est de dissoudre chaque Champ A.T. humain pour que les âmes fusionnent sans barrières. Autrement dit, l’œuvre transforme la membrane entre les gens en un bouclier que l’on peut voir — et combattre."
  ],
  "sy.atfield.d": [
-  "不要在宗教典籍裡找 A.T. Field——它沒有原典。但它恰恰是全作最「哲學」的設定：<b>保護自己的牆，同時是隔絕自己的牆</b>。補完要拆牆，作品卻說拆牆等於消滅自己。這條主線不需要任何宗教知識就能看懂，也是宗教符號全部拿掉後，EVA 仍然成立的原因。",
-  "唔好喺宗教典籍入面搵 A.T. Field——佢冇原典。但佢恰恰係全作最「哲學」嘅設定：<b>保護自己嘅牆，同時係隔絕自己嘅牆</b>。補完要拆牆，作品卻話拆牆等於消滅自己。呢條主線唔需要任何宗教知識就能睇明，亦係宗教符號全部攞走之後，EVA 仍然成立嘅原因。",
-  "不要在宗教典籍里找 A.T. Field——它没有原典。但它恰恰是全作最「哲学」的设定：<b>保护自己的墙，同时是隔绝自己的墙</b>。补完要拆墙，作品却说拆墙等于消灭自己。这条主线不需要任何宗教知识就能看懂，也是宗教符号全部拿掉后，EVA 仍然成立的原因。",
+  "不要在宗教典籍裡找 A.T.力場——它沒有原典。但它恰恰是全作最「哲學」的設定：<b>保護自己的牆，同時是隔絕自己的牆</b>。補完要拆牆，作品卻說拆牆等於消滅自己。這條主線不需要任何宗教知識就能看懂，也是宗教符號全部拿掉後，EVA 仍然成立的原因。",
+  "唔好喺宗教典籍入面搵 A.T.力場——佢冇原典。但佢恰恰係全作最「哲學」嘅設定：<b>保護自己嘅牆，同時係隔絕自己嘅牆</b>。補完要拆牆，作品卻話拆牆等於消滅自己。呢條主線唔需要任何宗教知識就能睇明，亦係宗教符號全部攞走之後，EVA 仍然成立嘅原因。",
+  "不要在宗教典籍里找 AT力场——它没有原典。但它恰恰是全作最「哲学」的设定：<b>保护自己的墙，同时是隔绝自己的墙</b>。补完要拆墙，作品却说拆墙等于消灭自己。这条主线不需要任何宗教知识就能看懂，也是宗教符号全部拿掉后，EVA 仍然成立的原因。",
   "Do not look for the A.T. Field in scripture — it has no source text. Yet it is the work's most philosophical device: <b>the wall that protects you is the wall that isolates you</b>. Instrumentality would tear the wall down; the work replies that tearing it down abolishes the self. That thread needs no religious knowledge at all, and it is why EVA would still stand if every religious symbol were removed.",
   "A.T.フィールドを宗教典籍に探してはいけない——原典はない。しかしこれは全作で最も「哲学的」な設定である。<b>自分を守る壁は、同時に自分を隔てる壁</b>なのだ。補完は壁を壊そうとし、作品は壁を壊すことは自己の消滅だと答える。この主線は宗教知識なしに理解でき、宗教シンボルを全て取り除いてもEVAが成立する理由である。",
   "경전에서 A.T. 필드를 찾지 말 것. 원본 텍스트가 없다. 그러나 작품 가장 철학적 장치다. <b>지키는 벽이 고립시키는 벽이다</b>. 보완은 벽을 허물고 작품은 허물면 자아가 사라진다고 답한다. 그 줄기는 종교 지식이 전혀 필요 없으며 모든 종교 상징을 제거해도 EVA가 여전히 서는 이유다.",
@@ -1851,9 +1851,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Le salut de la plupart des religions préserve l’individu : la résurrection chrétienne renouvelle le corps et l’âme de la personne ; la libération bouddhiste est éveil personnel (le non-soi ne signifie pas fondre dans tous les autres). Les traditions gnostiques, avec des âmes retournant à la source divine et se réunissant avec l’Un, se rapprochent de l’image de la Complémentarité. Le japonais 補完 signifie « combler ce qui manque » ; l’anglais « Human Instrumentality Project » ajoute un ton plus froid et instrumental — les deux noms ne se ressentent pas pareil."
  ],
  "sy.complement.e": [
-  "SEELE 的補完：溶解所有人的 A.T. Field，全人類靈魂融合成單一存在，消除孤獨、誤解與痛苦——代價是個體消失。源堂的版本更自私：只為再見唯。作品三個結局都在拒絕它：TV 版接受自己、舊劇場版選擇回到痛苦現實、《終》改寫世界令 EVA 消失。",
-  "SEELE 嘅補完：溶解所有人嘅 A.T. Field，全人類靈魂融合成單一存在，消除孤獨、誤解同痛苦——代價係個體消失。源堂嘅版本更自私：只為再見唯。作品三個結局都喺度拒絕佢：TV 版接受自己、舊劇場版選擇返去痛苦現實、《終》改寫世界令 EVA 消失。",
-  "SEELE 的补完：溶解所有人的 A.T. Field，全人类灵魂融合成单一存在，消除孤独、误解与痛苦——代价是个体消失。源堂的版本更自私：只为再见唯。作品三个结局都在拒绝它：TV 版接受自己、旧剧场版选择回到痛苦现实、《终》改写世界令 EVA 消失。",
+  "SEELE 的補完：溶解所有人的 A.T.力場，全人類靈魂融合成單一存在，消除孤獨、誤解與痛苦——代價是個體消失。源堂的版本更自私：只為再見唯。作品三個結局都在拒絕它：TV 版接受自己、舊劇場版選擇回到痛苦現實、《終》改寫世界令 EVA 消失。",
+  "SEELE 嘅補完：溶解所有人嘅 A.T.力場，全人類靈魂融合成單一存在，消除孤獨、誤解同痛苦——代價係個體消失。源堂嘅版本更自私：只為再見唯。作品三個結局都喺度拒絕佢：TV 版接受自己、舊劇場版選擇返去痛苦現實、《終》改寫世界令 EVA 消失。",
+  "SEELE 的补完：溶解所有人的 AT力场，全人类灵魂融合成单一存在，消除孤独、误解与痛苦——代价是个体消失。源堂的版本更自私：只为再见唯。作品三个结局都在拒绝它：TV 版接受自己、旧剧场版选择回到痛苦现实、《终》改写世界令 EVA 消失。",
   "SEELE's Instrumentality dissolves everyone's A.T. Field and merges all souls into a single being, abolishing loneliness, misunderstanding and pain — at the price of the individual. Gendo's version is more selfish still: only to see Yui again. All three endings refuse it: the TV ending accepts the self, The End of Evangelion chooses painful reality, and Thrice Upon a Time rewrites the world so EVA vanishes.",
   "ゼーレの補完は全員のA.T.フィールドを溶かし、全人類の魂を単一の存在へ融合させ、孤独・誤解・苦痛を消す——代償は個体の消滅である。ゲンドウ版はさらに利己的で、ユイに再び会うためだけのもの。3つの結末は全てこれを拒む。TV版は自己受容、旧劇場版は苦しい現実への帰還、『シン・エヴァ』はEVAの消える世界への書き換えである。",
   "제레 보완은 모두 A.T. 필드를 녹이고 모든 영혼을 하나의 존재로 융합해 외로움, 오해, 고통을 없앤다. 대가는 개인이다. 겐도 버전은 더 이기적이다. 유이를 다시 보기 위해서만. 세 결말 모두 거부한다. TV 결말은 자아를 받아들이고 《엔드 오브 에반게리온》은 고통스러운 현실을 택하며 신극장판은 EVA가 사라지도록 세계를 다시 쓴다.",
@@ -1875,7 +1875,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "組織嘅德文名：SEELE、NERV、GEHIRN、WILLE",
   "组织的德文名字：SEELE、NERV、GEHIRN、WILLE",
   "The German Names: SEELE, NERV, GEHIRN, WILLE",
-  "組織のドイツ語名：SEELE・NERV・GEHIRN・WILLE",
+  "組織のドイツ語名：ゼーレ・ネルフ・GEHIRN・ヴィレ",
   "독일어 이름: SEELE, NERV, GEHIRN, WILLE",
   "Los nombres alemanes: SEELE, NERV, GEHIRN, WILLE",
   "Les noms allemands : SEELE, NERV, GEHIRN, WILLE"
@@ -1884,7 +1884,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "德文 Seele 是「靈魂」，Nerv 是「神經」，Gehirn 是「腦」，Wille 是「意志」。德文在日本流行文化裡長期帶有「哲學、神秘、硬派」的語感（由明治時期大量譯介德國哲學與醫學而來），EVA 沿用了這個傳統。",
   "德文 Seele 係「靈魂」，Nerv 係「神經」，Gehirn 係「腦」，Wille 係「意志」。德文喺日本流行文化入面長期帶有「哲學、神秘、硬派」嘅語感（由明治時期大量譯介德國哲學同醫學而嚟），EVA 沿用咗呢個傳統。",
   "德文 Seele 是「灵魂」，Nerv 是「神经」，Gehirn 是「脑」，Wille 是「意志」。德文在日本流行文化里长期带有「哲学、神秘、硬派」的语感（由明治时期大量译介德国哲学与医学而来），EVA 沿用了这个传统。",
-  "German Seele means “soul,” Nerv “nerve,” Gehirn “brain,” Wille “will.” In Japanese popular culture German has long carried a philosophical, occult, hard-edged aura (a legacy of Meiji-era translation of German philosophy and medicine), and EVA inherits that convention.",
+  "German SEELE means “soul,” NERV “nerve,” Gehirn “brain,” WILLE “will.” In Japanese popular culture German has long carried a philosophical, occult, hard-edged aura (a legacy of Meiji-era translation of German philosophy and medicine), and EVA inherits that convention.",
   "ドイツ語でSeeleは「魂」、Nervは「神経」、Gehirnは「脳」、Willeは「意志」。日本の大衆文化でドイツ語は長く「哲学的・神秘的・硬派」な響きを持ち（明治期のドイツ哲学・医学の翻訳輸入に由来）、EVAもその伝統を継いでいる。",
   "독일어 Seele는 「영혼」, Nerv 「신경」, Gehirn 「뇌」, Wille 「의지」를 뜻한다. 일본 대중문화에서 독일어는 오래 철학적, 오컬트적, 강인한 아우라를 담았다(메이지 시대 독일 철학과 의학 번역 유산) EVA는 그 관습을 상속한다.",
   "El alemán Seele significa «alma», Nerv «nervio», Gehirn «cerebro», Wille «voluntad». En la cultura popular japonesa el alemán ha llevado largo tiempo un aura filosófica, oculta y dura (legado de la traducción Meiji de filosofía y medicina alemanas), y EVA hereda esa convención.",
@@ -1895,7 +1895,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "命名其實係組織性格嘅速寫：SEELE（靈魂）要嘅係靈魂融合，NERV（神經）係執行作戰嘅神經中樞，GEHIRN（腦）係 NERV 前身嘅研究機關，WILLE（意志）係美里以「意志」對抗補完嘅反抗組織。連埋一齊讀：靈魂、神經、腦、意志——由形而上到人嘅決心，正係作品嘅層次。",
   "命名其实是组织性格的速写：SEELE（灵魂）要的是灵魂融合，NERV（神经）是执行作战的神经中枢，GEHIRN（脑）是 NERV 前身的研究机关，WILLE（意志）是美里以「意志」对抗补完的反抗组织。连起来读：灵魂、神经、脑、意志——由形而上到人的决心，正是作品的层次。",
   "The names sketch each organisation's character: SEELE (soul) wants souls merged; NERV (nerve) is the nerve centre that runs the war; GEHIRN (brain) was its research-institute predecessor; WILLE (will) is Misato's resistance, opposing Instrumentality with sheer will. Read together — soul, nerve, brain, will — they trace the work's own layers, from metaphysics down to human resolve.",
-  "命名は組織の性格のスケッチである。SEELE（魂）は魂の融合を求め、NERV（神経）は作戦を担う神経中枢、GEHIRN（脳）はその前身の研究機関、WILLE（意志）はミサトが「意志」で補完に抗う抵抗組織。並べて読めば魂・神経・脳・意志——形而上から人の決意へと、作品の階層そのものになる。",
+  "命名は組織の性格のスケッチである。ゼーレ（魂）は魂の融合を求め、ネルフ（神経）は作戦を担う神経中枢、GEHIRN（脳）はその前身の研究機関、ヴィレ（意志）はミサトが「意志」で補完に抗う抵抗組織。並べて読めば魂・神経・脳・意志——形而上から人の決意へと、作品の階層そのものになる。",
   "이름은 각 조직 성격을 그려낸다. SEELE(영혼)는 영혼 융합을 원하고 NERV(신경)는 전쟁을 운영하는 신경 중심이며 GEHIRN(뇌)는 연구소 전신이고 WILLE(의지)는 순수 의지로 보완에 반대하는 미사토 저항이다. 함께 읽으면 영혼, 신경, 뇌, 의지로 형이상학부터 인간 결의까지 작품 층을 그린다.",
   "Los nombres esbozan el carácter de cada organización: SEELE (alma) quiere almas fusionadas; NERV (nervio) es el centro nervioso que dirige la guerra; GEHIRN (cerebro) fue su predecesor instituto de investigación; WILLE (voluntad) es la resistencia de Misato, oponiéndose a la Complementación con pura voluntad. Leídos juntos, alma, nervio, cerebro, voluntad, trazan las capas de la obra, de metafísica a resolución humana.",
   "Les noms esquissent le caractère de chaque organisation : SEELE (âme) veut les âmes fusionnées ; NERV (nerf) est le centre nerveux qui mène la guerre ; GEHIRN (cerveau) était son prédécesseur institut de recherche ; WILLE (volonté) est la résistance de Misato, s’opposant à la Complémentarité par pure volonté. Lus ensemble — âme, nerf, cerveau, volonté — ils tracent les couches de l’œuvre, de la métaphysique à la résolution humaine."
@@ -2033,32 +2033,32 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
  "an.lead": [
   "庵野秀明（1960 年生於山口縣宇部）不是只拍 EVA 的人：他是特攝與動畫的狂熱愛好者出身，先在 GAINAX 拍《王立宇宙軍》《藍寶石之謎》，EVA 之後轉向真人電影，最後用《新哥斯拉》《新超人》《新幪面超人》把童年偶像逐一重拍。這一頁按時間拆解每部作品，並講清它與 EVA 如何互相影響——看懂這條線，EVA 裡很多「為什麼這樣拍」都會有答案。",
   "庵野秀明（1960 年生於山口縣宇部）唔係只拍 EVA 嘅人：佢係特攝同動畫嘅狂熱愛好者出身，先喺 GAINAX 拍《王立宇宙軍》《藍寶石之謎》，EVA 之後轉向真人電影，最後用《新哥斯拉》《新超人》《新幪面超人》將童年偶像逐一重拍。呢一頁按時間拆解每部作品，同埋講清佢同 EVA 點樣互相影響——睇懂呢條線，EVA 入面好多「點解咁拍」都會有答案。",
-  "庵野秀明（1960 年生于山口县宇部）不是只拍 EVA 的人：他是特摄与动画的狂热粉丝出身，先在 GAINAX 拍《王立宇宙军》《蓝宝石之谜》，EVA 之后转向真人电影，最后用《新哥斯拉》《新奥特曼》《新假面骑士》把童年偶像逐一重拍。这一页按时间拆解每部作品，并讲清它与 EVA 如何互相影响——看懂这条线，EVA 里很多“为什么这样拍”都会有答案。",
+  "庵野秀明（1960 年生于山口县宇部）不是只拍 EVA 的人：他是特摄与动画的狂热爱好者出身，先在 GAINAX 拍《王立宇宙军》《蓝宝石之谜》，EVA 之后转向真人电影，最后用《新哥斯拉》《新奥特曼》《新假面骑士》把童年偶像逐一重拍。这一页按时间拆解每部作品，并讲清它与 EVA 如何互相影响——看懂这条线，EVA 里很多“为什么这样拍”都会有答案。",
   "Hideaki Anno (born 1960 in Ube, Yamaguchi) is far more than the maker of EVA: a lifelong tokusatsu and anime enthusiast, he first made Royal Space Force and Nadia at Gainax, turned to live action after EVA, and finally remade his childhood heroes one by one in Shin Godzilla, Shin Ultraman and Shin Kamen Rider. This page walks through the works in order and shows how each one shaped — and was shaped by — EVA.",
   "庵野秀明（1960年、山口県宇部生まれ）はEVAだけの人ではない。特撮とアニメの熱狂的な愛好家として出発し、ガイナックスで『王立宇宙軍』『ふしぎの海のナディア』を作り、EVAの後は実写へ転じ、最後に『シン・ゴジラ』『シン・ウルトラマン』『シン・仮面ライダー』で少年時代のヒーローを一つずつ撮り直した。本ページでは作品を時系列にたどり、EVAとどう影響し合ったかを解き明かす。",
-  "안노 히데아키(1960년 야마구치 우베 출생)는 EVA 제작자 이상이다. 평생 특촬과 애니메이션 애호가으로 가이낙스에서 먼저 《왕립우주군》과 《나디아》를 만들고 EVA 뒤 실사로 전환했으며 마침내 《신 고질라》, 《신 울트라맨》, 《신 가면라이더》에서 어린 시절 영웅을 하나씩 다시 만들었다. 이 페이지는 작품을 순서대로 지나며 각각 EVA를 어떻게 빚고 빚어졌는지 보여준다.",
-  "Hideaki Anno (nacido 1960 en Ube, Yamaguchi) es mucho más que el creador de EVA: enthusiast de por vida de tokusatsu y anime, primero hizo Royal Space Force y Nadia en Gainax, pasó a imagen real tras EVA, y finalmente rehízo sus héroes de infancia uno a uno en Shin Godzilla, Shin Ultraman y Shin Kamen Rider. Esta página recorre las obras en orden y muestra cómo cada una moldeó, y fue moldeada por, EVA.",
-  "Hideaki Anno (né en 1960 à Ube, Yamaguchi) est bien plus que le créateur d’EVA : enthusiast de toujours de tokusatsu et d’anime, il a d’abord fait Royal Space Force et Nadia chez Gainax, est passé aux prises de vues réelles après EVA, et a finalement refait ses héros d’enfance un par un dans Shin Godzilla, Shin Ultraman et Shin Kamen Rider. Cette page parcourt les œuvres dans l’ordre et montre comment chacune a façonné — et été façonnée par — EVA."
+  "안노 히데아키(1960년 야마구치 우베 출생)는 EVA 제작자 이상이다. 평생 특촬과 애니메이션 애호가로 가이낙스에서 먼저 《왕립우주군》과 《나디아》를 만들고 EVA 뒤 실사로 전환했으며 마침내 《신 고질라》, 《신 울트라맨》, 《신 가면라이더》에서 어린 시절 영웅을 하나씩 다시 만들었다. 이 페이지는 작품을 순서대로 지나며 각각 EVA를 어떻게 빚고 빚어졌는지 보여준다.",
+  "Hideaki Anno (nacido 1960 en Ube, Yamaguchi) es mucho más que el creador de EVA: aficionado de por vida de tokusatsu y anime, primero hizo Royal Space Force y Nadia en Gainax, pasó a imagen real tras EVA, y finalmente rehízo sus héroes de infancia uno a uno en Shin Godzilla, Shin Ultraman y Shin Kamen Rider. Esta página recorre las obras en orden y muestra cómo cada una moldeó, y fue moldeada por, EVA.",
+  "Hideaki Anno (né en 1960 à Ube, Yamaguchi) est bien plus que le créateur d’EVA : passionné de toujours de tokusatsu et d’anime, il a d’abord fait Royal Space Force et Nadia chez Gainax, est passé aux prises de vues réelles après EVA, et a finalement refait ses héros d’enfance un par un dans Shin Godzilla, Shin Ultraman et Shin Kamen Rider. Cette page parcourt les œuvres dans l’ordre et montre comment chacune a façonné — et été façonnée par — EVA."
  ],
  "an.frameT": [
   "先看一條主線：愛好者 → 作者 → 重拍偶像",
   "先睇一條主線：愛好者 → 作者 → 重拍偶像",
-  "先看一条主线：粉丝 → 作者 → 重拍偶像",
+  "先看一条主线：爱好者 → 作者 → 重拍偶像",
   "The through-line: enthusiast → auteur → remaking his heroes",
   "まず一本の軸：愛好家 → 作家 → ヒーローの撮り直し",
   "관통선: 애호가 → 작가 → 영웅 다시 만들기",
-  "El hilo conductor: enthusiast → autor → rehacer sus héroes",
-  "Le fil conducteur : enthusiast → auteur → refaire ses héros"
+  "El hilo conductor: aficionado → autor → rehacer sus héroes",
+  "Le fil conducteur : passionné → auteur → refaire ses héros"
  ],
  "an.frameP": [
   "庵野的創作生涯可以分三段：<b>1980 年代</b>以愛好者身份入行，把特攝與機械人動畫的語法學到極致；<b>1995 年 EVA</b>把這套語法反過來拆解，追問駕駛員的心；<b>2016 年起的「シン（新）」系列</b>則帶著 EVA 的經驗，回到哥斯拉、超人、幪面超人這些原點，用現代手法重拍。EVA 正是這條線的轉捩點：沒有之前的積累就沒有 EVA，沒有 EVA 的成功與傷痕，也沒有後來的「新」系列。",
   "庵野嘅創作生涯可以分三段：<b>1980 年代</b>以愛好者身份入行，將特攝同機械人動畫嘅語法學到極致；<b>1995 年 EVA</b>將呢套語法反過嚟拆解，追問駕駛員嘅心；<b>2016 年起嘅「シン（新）」系列</b>就帶住 EVA 嘅經驗，返去哥斯拉、超人、幪面超人呢啲原點，用現代手法重拍。EVA 正係呢條線嘅轉捩點：冇之前嘅積累就冇 EVA，冇 EVA 嘅成功同傷痕，亦冇後來嘅「新」系列。",
-  "庵野的创作生涯可以分三段：<b>1980 年代</b>以粉丝身份入行，把特摄与机器人动画的语法学到极致；<b>1995 年 EVA</b>把这套语法反过来拆解，追问驾驶员的心；<b>2016 年起的“シン（新）”系列</b>则带着 EVA 的经验，回到哥斯拉、奥特曼、假面骑士这些原点，用现代手法重拍。EVA 正是这条线的转折点：没有之前的积累就没有 EVA，没有 EVA 的成功与伤痕，也没有后来的“新”系列。",
+  "庵野的创作生涯可以分三段：<b>1980 年代</b>以爱好者身份入行，把特摄与机器人动画的语法学到极致；<b>1995 年 EVA</b>把这套语法反过来拆解，追问驾驶员的心；<b>2016 年起的“シン（新）”系列</b>则带着 EVA 的经验，回到哥斯拉、奥特曼、假面骑士这些原点，用现代手法重拍。EVA 正是这条线的转折点：没有之前的积累就没有 EVA，没有 EVA 的成功与伤痕，也没有后来的“新”系列。",
   "Anno's career falls into three acts: in the <b>1980s</b> he entered the industry as an enthusiast and mastered the grammar of tokusatsu and mecha anime; with <b>EVA in 1995</b> he turned that grammar inside out to interrogate the pilot's heart; and from <b>2016, the “Shin” films</b> carried EVA's lessons back to Godzilla, Ultraman and Kamen Rider, remaking those origins with modern craft. EVA is the hinge: no early accumulation, no EVA — and without EVA's triumph and scars, no Shin series.",
   "庵野の創作人生は三幕に分かれる。<b>1980年代</b>、愛好家として業界に入り特撮とロボットアニメの文法を極める。<b>1995年のEVA</b>でその文法を裏返し、パイロットの心を問う。<b>2016年からの「シン」シリーズ</b>ではEVAの経験を携え、ゴジラ・ウルトラマン・仮面ライダーという原点へ戻って現代の手法で撮り直す。EVAこそ転機であり、それ以前の蓄積なしにEVAはなく、EVAの成功と傷なしに「シン」はない。",
-  "안노 경력은 세 막으로 나뉜다. <b>1980년대</b> 애호가으로 업계에 들어가 특촬과 메카 애니메이션 문법을 익혔고 <b>1995년 EVA</b>로 그 문법을 뒤집어 파일럿 마음을 심문했으며 <b>2016년부터 「신」 영화</b>는 EVA 교훈을 고질라, 울트라맨, 가면라이더로 가져가 현대 기법으로 기원을 다시 만들었다. EVA는 경첩이다. 초기 축적이 없으면 EVA 없고 EVA 승리와 상처 없으면 신 시리즈 없다.",
-  "La carrera de Anno cae en tres actos: en los <b>años 1980</b> entró a la industria como enthusiast y dominó la gramática tokusatsu y mecha anime; con <b>EVA en 1995</b> volvió esa gramática del revés para interrogar el corazón del piloto; y desde <b>2016, las películas «Shin»</b> llevaron lecciones de EVA de vuelta a Godzilla, Ultraman y Kamen Rider, rehaciendo esos orígenes con oficio moderno. EVA es la bisagra: sin acumulación temprana, no EVA, y sin triunfo y cicatrices de EVA, no serie Shin.",
-  "La carrière d’Anno tombe en trois actes : dans les <b>années 1980</b> il est entré dans l’industrie comme enthusiast et a maîtrisé la grammaire tokusatsu et mecha anime ; avec <b>EVA en 1995</b> il a retourné cette grammaire pour interroger le cœur du pilote ; et dès <b>2016, les films « Shin »</b> ont porté les leçons d’EVA à Godzilla, Ultraman et Kamen Rider, refaisant ces origines avec un artisanat moderne. EVA est la charnière : pas d’accumulation précoce, pas d’EVA — et sans triomphe et cicatrices d’EVA, pas de série Shin."
+  "안노 경력은 세 막으로 나뉜다. <b>1980년대</b> 애호가로 업계에 들어가 특촬과 메카 애니메이션 문법을 익혔고 <b>1995년 EVA</b>로 그 문법을 뒤집어 파일럿 마음을 심문했으며 <b>2016년부터 「신」 영화</b>는 EVA 교훈을 고질라, 울트라맨, 가면라이더로 가져가 현대 기법으로 기원을 다시 만들었다. EVA는 경첩이다. 초기 축적이 없으면 EVA 없고 EVA 승리와 상처 없으면 신 시리즈 없다.",
+  "La carrera de Anno cae en tres actos: en los <b>años 1980</b> entró a la industria como aficionado y dominó la gramática tokusatsu y mecha anime; con <b>EVA en 1995</b> volvió esa gramática del revés para interrogar el corazón del piloto; y desde <b>2016, las películas «Shin»</b> llevaron lecciones de EVA de vuelta a Godzilla, Ultraman y Kamen Rider, rehaciendo esos orígenes con oficio moderno. EVA es la bisagra: sin acumulación temprana, no EVA, y sin triunfo y cicatrices de EVA, no serie Shin.",
+  "La carrière d’Anno tombe en trois actes : dans les <b>années 1980</b> il est entré dans l’industrie comme passionné et a maîtrisé la grammaire tokusatsu et mecha anime ; avec <b>EVA en 1995</b> il a retourné cette grammaire pour interroger le cœur du pilote ; et dès <b>2016, les films « Shin »</b> ont porté les leçons d’EVA à Godzilla, Ultraman et Kamen Rider, refaisant ces origines avec un artisanat moderne. EVA est la charnière : pas d’accumulation précoce, pas d’EVA — et sans triomphe et cicatrices d’EVA, pas de série Shin."
  ],
  "an.labEva": [
   "與 EVA 的關係",
@@ -2073,12 +2073,12 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
  "an.howP": [
   "用下方按鈕按時期切換：<b>EVA 之前</b>（愛好者入行與 GAINAX 時代）、<b>EVA 與轉折</b>（EVA 本身與之後的真人電影）、<b>「新」三部曲</b>（新哥斯拉／新超人／新幪面超人）、<b>影響與看序</b>（互相影響與觀看次序建議）。每張卡先講作品本身，再講它與 EVA 的關係；標明「解讀」的是觀眾詮釋，不是官方定論。",
   "用下方按鈕按時期切換：<b>EVA 之前</b>（愛好者入行同 GAINAX 時代）、<b>EVA 同轉折</b>（EVA 本身同之後嘅真人電影）、<b>「新」三部曲</b>（新哥斯拉／新超人／新幪面超人）、<b>影響同睇序</b>（互相影響同觀看次序建議）。每張卡先講作品本身，再講佢同 EVA 嘅關係；標明「解讀」嘅係觀眾詮釋，唔係官方定論。",
-  "用下方按钮按时期切换：<b>EVA 之前</b>（粉丝入行与 GAINAX 时代）、<b>EVA 与转折</b>（EVA 本身与之后的真人电影）、<b>“新”三部曲</b>（新哥斯拉／新奥特曼／新假面骑士）、<b>影响与看序</b>（互相影响与观看次序建议）。每张卡先讲作品本身，再讲它与 EVA 的关系；标明“解读”的是观众诠释，不是官方定论。",
+  "用下方按钮按时期切换：<b>EVA 之前</b>（爱好者入行与 GAINAX 时代）、<b>EVA 与转折</b>（EVA 本身与之后的真人电影）、<b>“新”三部曲</b>（新哥斯拉／新奥特曼／新假面骑士）、<b>影响与看序</b>（互相影响与观看次序建议）。每张卡先讲作品本身，再讲它与 EVA 的关系；标明“解读”的是观众诠释，不是官方定论。",
   "Use the buttons below to move through the periods: <b>Before EVA</b> (enthusiast-turned-pro and the Gainax years), <b>EVA & the Turn</b> (EVA itself and the live-action years), <b>The Shin Films</b> (Shin Godzilla / Shin Ultraman / Shin Kamen Rider), and <b>Legacy & Viewing Order</b>. Each card covers the work first, then its link to EVA; anything marked as interpretation is audience reading, not official canon.",
   "下のボタンで時期を切り替える：<b>EVA以前</b>（愛好家からプロへ、ガイナックス時代）、<b>EVAと転機</b>（EVA自体とその後の実写）、<b>シン三部作</b>（シン・ゴジラ／シン・ウルトラマン／シン・仮面ライダー）、<b>影響と見る順番</b>。各カードは作品自体とEVAとの関係を順に語る。「解釈」と明記したものは観客の読みであり公式設定ではない。",
   "아래 버튼으로 기간을 이동할 수 있다. <b>EVA 이전</b>(애호가에서 프로, 가이낙스 시절), <b>EVA와 전환</b>(EVA 자체와 실사 시절), <b>신 영화</b>(신 고질라 / 신 울트라맨 / 신 가면라이더), <b>유산과 시청 순서</b>. 각 카드는 먼저 작품, 이후 EVA 연결을 다루며 해석 표시는 관객 읽기이지 공식 설정이 아니다.",
-  "Usa botones abajo para moverte por periodos: <b>Antes de EVA</b> (aficionado convertido pro y años Gainax), <b>EVA y el giro</b> (EVA mismo y años imagen real), <b>Las películas Shin</b> (Shin Godzilla / Shin Ultraman / Shin Kamen Rider), y <b>Legado y orden de visionado</b>. Cada tarjeta cubre primero la obra, luego su vínculo con EVA; lo marcado interpretación es lectura del público, no canon oficial.",
-  "Utilisez les boutons ci-dessous pour parcourir les périodes : <b>Avant EVA</b> (enthusiast devenu pro et années Gainax), <b>EVA et le tournant</b> (EVA lui-même et années prises de vues réelles), <b>Les films Shin</b> (Shin Godzilla / Shin Ultraman / Shin Kamen Rider), et <b>Héritage et ordre de visionnage</b>. Chaque carte couvre d’abord l’œuvre, puis son lien à EVA ; ce qui est marqué interprétation est lecture du public, pas canon officiel."
+  "Usa botones abajo para moverte por periodos: <b>Antes de EVA</b> (aficionado convertido en profesional y años Gainax), <b>EVA y el giro</b> (EVA mismo y años imagen real), <b>Las películas Shin</b> (Shin Godzilla / Shin Ultraman / Shin Kamen Rider), y <b>Legado y orden de visionado</b>. Cada tarjeta cubre primero la obra, luego su vínculo con EVA; lo marcado interpretación es lectura del público, no canon oficial.",
+  "Utilisez les boutons ci-dessous pour parcourir les périodes : <b>Avant EVA</b> (passionné devenu pro et années Gainax), <b>EVA et le tournant</b> (EVA lui-même et années prises de vues réelles), <b>Les films Shin</b> (Shin Godzilla / Shin Ultraman / Shin Kamen Rider), et <b>Héritage et ordre de visionnage</b>. Chaque carte couvre d’abord l’œuvre, puis son lien à EVA ; ce qui est marqué interprétation est lecture du public, pas canon officiel."
  ],
  "an.gunbusterAlt": [
   "《飛越巔峰！》海報：高屋典子與天野和美在巴斯達機前",
@@ -2133,22 +2133,22 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
  "an.daicon.p": [
   "庵野在大阪藝術大學時期，與同學為日本 SF 大會製作開場動畫《DAICON III／IV》（1981／1983），把超人、哥斯拉、機械人等他熱愛的元素塞滿幾分鐘，在愛好者圈一炮而紅；同期還自拍特攝短片《歸來的超人》，自己穿上超人裝。1984 年他到東京，獲宮崎駿賞識，擔任《風之谷》巨神兵場面的原畫——那場巨人兵器融化崩塌的戲，至今仍被視為動畫史名場面。同年，他與同學創立 GAINAX。",
   "庵野喺大阪藝術大學時期，同同學為日本 SF 大會製作開場動畫《DAICON III／IV》（1981／1983），將超人、哥斯拉、機械人等佢熱愛嘅元素塞滿幾分鐘，喺愛好者圈一炮而紅；同期仲自拍特攝短片《歸來的超人》，自己著上超人裝。1984 年佢去東京，獲宮崎駿賞識，擔任《風之谷》巨神兵場面嘅原畫——嗰場巨人兵器融化崩塌嘅戲，至今仍被視為動畫史名場面。同年，佢同同學創立 GAINAX。",
-  "庵野在大阪艺术大学时期，与同学为日本 SF 大会制作开场动画《DAICON III／IV》（1981／1983），把奥特曼、哥斯拉、机器人等他热爱的元素塞满几分钟，在粉丝圈一炮而红；同期还自拍特摄短片《归来的奥特曼》，自己穿上奥特曼装。1984 年他到东京，获宫崎骏赏识，担任《风之谷》巨神兵场面的原画——那场巨人兵器融化崩塌的戏，至今仍被视为动画史名场面。同年，他与同学创立 GAINAX。",
-  "At Osaka University of Arts, Anno and friends made the DAICON III/IV opening animations (1981/1983) for Japan's national SF convention — a few minutes crammed with Ultraman, Godzilla and mecha that made them famous in enthusiast circles. He also shot an enthusiast tokusatsu short, Return of Ultraman, wearing the suit himself. In 1984 he moved to Tokyo, where Hayao Miyazaki hired him to animate the God Warrior sequence in Nausicaä — the melting giant weapon remains a landmark scene. That same year he co-founded Gainax.",
+  "庵野在大阪艺术大学时期，与同学为日本 SF 大会制作开场动画《DAICON III／IV》（1981／1983），把奥特曼、哥斯拉、机器人等他热爱的元素塞满几分钟，在爱好者圈一炮而红；同期还自拍特摄短片《归来的奥特曼》，自己穿上奥特曼装。1984 年他到东京，获宫崎骏赏识，担任《风之谷》巨神兵场面的原画——那场巨人兵器融化崩塌的戏，至今仍被视为动画史名场面。同年，他与同学创立 GAINAX。",
+  "At Osaka University of Arts, Anno and friends made the DAICON III/IV opening animations (1981/1983) for Japan's national SF convention — a few minutes crammed with Ultraman, Godzilla and mecha that made them famous in enthusiast circles. He also shot an amateur tokusatsu short, Return of Ultraman, wearing the suit himself. In 1984 he moved to Tokyo, where Hayao Miyazaki hired him to animate the God Warrior sequence in Nausicaä — the melting giant weapon remains a landmark scene. That same year he co-founded Gainax.",
   "大阪芸術大学時代、庵野は仲間と日本SF大会のオープニングアニメ『DAICON III／IV』（1981／1983）を制作。ウルトラマン、ゴジラ、ロボットなど愛する要素を数分に詰め込み、愛好家の間で一躍有名になった。特撮自主映画『帰ってきたウルトラマン』では自らスーツを着た。1984年に上京し、宮崎駿に認められて『風の谷のナウシカ』巨神兵シーンの原画を担当——溶け崩れる巨人兵器は今もアニメ史の名場面。同年、仲間とガイナックスを設立した。",
-  "오사카 예술대학에서 안노와 친구들은 일본 전국 SF 대회 DAICON III/IV 오프닝 애니메이션(1981/1983)을 만들었다. 울트라맨, 고질라, 메카가 빼곡한 몇 분으로 애호가 사이에서 유명해졌다. 애호가 특촬 단편 《돌아온 울트라맨》도 직접 슈트를 입고 찍었다. 1984년 도쿄로 옮겨 미야자키 하야오가 《바람계곡의 나우시카》 거신병 장면 애니메이션으로 고용했다. 녹는 거대 무기는 여전히 기념비적 장면이다. 같은 해 가이낙스를 공동 설립했다.",
-  "En la Universidad de Artes de Osaka, Anno y amigos hicieron animaciones de apertura DAICON III/IV (1981/1983) para convención nacional SF de Japón: pocos minutos llenos de Ultraman, Godzilla y mecha que los hicieron famosos en círculos enthusiast. También filmó corto tokusatsu enthusiast Return of Ultraman, vistiendo él mismo el traje. En 1984 se mudó a Tokio, donde Hayao Miyazaki lo contrató para animar secuencia Dios Guerrero en Nausicaä: el arma gigante fundiéndose sigue siendo escena hito. Ese mismo año cofundó Gainax.",
-  "À l’Université des Arts d’Osaka, Anno et amis ont fait les animations d’ouverture DAICON III/IV (1981/1983) pour la convention nationale SF du Japon — quelques minutes bourrées d’Ultraman, Godzilla et mecha qui les ont rendus célèbres dans les cercles enthusiasts. Il a aussi tourné un court tokusatsu enthusiast, Return of Ultraman, portant lui-même le costume. En 1984 il a déménagé à Tokyo, où Hayao Miyazaki l’a engagé pour animer la séquence Dieu Guerrier dans Nausicaä — l’arme géante fondante reste une scène jalon. La même année il a cofondé Gainax."
+  "오사카 예술대학에서 안노와 친구들은 일본 전국 SF 대회 DAICON III/IV 오프닝 애니메이션(1981/1983)을 만들었다. 울트라맨, 고질라, 메카가 빼곡한 몇 분으로 애호가 사이에서 유명해졌다. 자주 제작 특촬 단편 《돌아온 울트라맨》도 직접 슈트를 입고 찍었다. 1984년 도쿄로 옮겨 미야자키 하야오가 《바람계곡의 나우시카》 거신병 장면 애니메이션으로 고용했다. 녹는 거대 무기는 여전히 기념비적 장면이다. 같은 해 가이낙스를 공동 설립했다.",
+  "En la Universidad de Artes de Osaka, Anno y amigos hicieron animaciones de apertura DAICON III/IV (1981/1983) para convención nacional SF de Japón: pocos minutos llenos de Ultraman, Godzilla y mecha que los hicieron famosos en círculos de aficionados. También filmó corto tokusatsu amateur Return of Ultraman, vistiendo él mismo el traje. En 1984 se mudó a Tokio, donde Hayao Miyazaki lo contrató para animar secuencia Dios Guerrero en Nausicaä: el arma gigante fundiéndose sigue siendo escena hito. Ese mismo año cofundó Gainax.",
+  "À l’Université des Arts d’Osaka, Anno et amis ont fait les animations d’ouverture DAICON III/IV (1981/1983) pour la convention nationale SF du Japon — quelques minutes bourrées d’Ultraman, Godzilla et mecha qui les ont rendus célèbres dans les cercles de passionnés. Il a aussi tourné un court tokusatsu amateur, Return of Ultraman, portant lui-même le costume. En 1984 il a déménagé à Tokyo, où Hayao Miyazaki l’a engagé pour animer la séquence Dieu Guerrier dans Nausicaä — l’arme géante fondante reste une scène jalon. La même année il a cofondé Gainax."
  ],
  "an.daicon.e": [
   "巨神兵那種「巨大人形生物兵器」的生體感、融化與失控的恐怖，後來直接長成 EVA 初號機的暴走；特攝愛好者的身份，則決定了 EVA 的作戰室、防衛組織與「巨大人形對怪獸」的基本骨架。",
   "巨神兵嗰種「巨大人形生物兵器」嘅生體感、融化同失控嘅恐怖，後來直接長成 EVA 初號機嘅暴走；特攝愛好者嘅身份，就決定咗 EVA 嘅作戰室、防衛組織同「巨大人形對怪獸」嘅基本骨架。",
-  "巨神兵那种“巨大人形生物兵器”的生体感、融化与失控的恐怖，后来直接长成 EVA 初号机的暴走；特摄粉丝的身份，则决定了 EVA 的作战室、防卫组织与“巨大人形对怪兽”的基本骨架。",
+  "巨神兵那种“巨大人形生物兵器”的生体感、融化与失控的恐怖，后来直接长成 EVA 初号机的暴走；特摄爱好者的身份，则决定了 EVA 的作战室、防卫组织与“巨大人形对怪兽”的基本骨架。",
   "The God Warrior's living, melting, out-of-control giant humanoid weapon grew directly into Unit-01's berserk rampages; and the tokusatsu enthusiast in Anno set EVA's skeleton — command rooms, defence organisations, giant humanoid versus monster.",
   "巨神兵の「巨大な人型生物兵器」の生々しさ、溶融と暴走の恐怖は、やがて初号機の暴走へ直接つながる。特撮愛好家としての素性が、作戦室・防衛組織・「巨大人型対怪獣」というEVAの骨格を決めた。",
-  "거신병의 살아 녹고 통제 불능인 거대 인간형 무기는 직접 초호기 폭주로 자랐고 안노 안 특촬 애호가은 EVA 골격을 세웠다. 지휘실, 방위 조직, 거대 인간형 대 괴물.",
-  "El arma humanoide gigante viva, fundiéndose, fuera de control del Dios Guerrero creció directamente en rampages berserk Unidad-01; y el enthusiast tokusatsu en Anno fijó esqueleto EVA: salas de mando, organizaciones de defensa, humanoide gigante contra monstruo.",
-  "L’arme humanoïde géante vivante, fondante, hors de contrôle du Dieu Guerrier a grandi directement en rampages berserk Unité-01 ; et le enthusiast tokusatsu en Anno a fixé le squelette EVA — salles de commandement, organisations de défense, humanoïde géant contre monstre."
+  "거신병의 살아 녹고 통제 불능인 거대 인간형 무기는 직접 초호기 폭주로 자랐고 안노 안 특촬 애호가는 EVA 골격을 세웠다. 지휘실, 방위 조직, 거대 인간형 대 괴물.",
+  "El arma humanoide gigante viva, fundiéndose, fuera de control del Dios Guerrero creció directamente en rampages berserk Unidad-01; y el aficionado al tokusatsu en Anno fijó esqueleto EVA: salas de mando, organizaciones de defensa, humanoide gigante contra monstruo.",
+  "L’arme humanoïde géante vivante, fondante, hors de contrôle du Dieu Guerrier a grandi directement en rampages berserk Unité-01 ; et le passionné de tokusatsu en Anno a fixé le squelette EVA — salles de commandement, organisations de défense, humanoïde géant contre monstre."
  ],
  "an.honneamise.t": [
   "《王立宇宙軍～歐尼亞米斯之翼～》（1987）・作畫監督",
@@ -2163,19 +2163,19 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
  "an.honneamise.p": [
   "GAINAX 的第一部長篇電影，導演是山賀博之，庵野擔任作畫監督。故事講一個懶散的青年被推上太空，成為異世界第一位太空人；作品以驚人的設定密度與寫實的機械、社會描寫著稱，是日本動畫史上「愛好者做給愛好者」的里程碑。可惜票房未如理想，續篇企劃《Uru in Blue》多年無法成事，成為庵野後來陷入抑鬱的遠因之一（詳見「解析 › 幕後」）。",
   "GAINAX 嘅第一部長篇電影，導演係山賀博之，庵野擔任作畫監督。故事講一個懶散嘅青年被推上太空，成為異世界第一位太空人；作品以驚人嘅設定密度同寫實嘅機械、社會描寫著稱，係日本動畫史上「愛好者做畀愛好者」嘅里程碑。可惜票房未如理想，續篇企劃《Uru in Blue》多年無法成事，成為庵野後來陷入抑鬱嘅遠因之一（詳見「解析 › 幕後」）。",
-  "GAINAX 的第一部长篇电影，导演是山贺博之，庵野担任作画监督。故事讲一个懒散的青年被推上太空，成为异世界第一位太空人；作品以惊人的设定密度与写实的机械、社会描写著称，是日本动画史上“粉丝做给粉丝”的里程碑。可惜票房未如理想，续篇企划《Uru in Blue》多年无法成事，成为庵野后来陷入抑郁的远因之一（详见“解析 › 幕后”）。",
+  "GAINAX 的第一部长篇电影，导演是山贺博之，庵野担任作画监督。故事讲一个懒散的青年被推上太空，成为异世界第一位太空人；作品以惊人的设定密度与写实的机械、社会描写著称，是日本动画史上“爱好者做给爱好者”的里程碑。可惜票房未如理想，续篇企划《Uru in Blue》多年无法成事，成为庵野后来陷入抑郁的远因之一（详见“解析 › 幕后”）。",
   "Gainax's first feature film, directed by Hiroyuki Yamaga with Anno as animation director. A shiftless young man is pushed into becoming his world's first astronaut; the film's dense world-building and realistic machinery made it a landmark of enthusiasts making anime for enthusiasts. It underperformed at the box office, and the long-stalled sequel project Uru in Blue became one root of Anno's later depression (see Analysis › Behind the Scenes).",
   "ガイナックス初の長編映画。監督は山賀博之、庵野は作画監督。怠惰な青年が異世界の最初の宇宙飛行士へ押し上げられる物語で、驚異的な設定密度と写実的なメカ・社会描写により「愛好家が愛好家のために作った」アニメ史の里程碑となった。興行は振るわず、続編企画『Uru in Blue』の停滞が後の庵野の抑鬱の遠因の一つとなった（「考察 › 制作裏話」参照）。",
-  "가이낙스 첫 장편 영화로 야마가 히로유키 감독, 안노 작화 감독. 무기력한 청년이 세계 첫 우주비행사가 되도록 밀려나며 영화의 빽빽한 세계 구축과 사실적 기계는 애호가이 애호가을 위해 애니메이션 만드는 기념비가 됐다. 흥행은 부진했고 오래 멈춘 속편 프로젝트 《푸른 우루》는 안노 후기 우울 한 뿌리가 됐다(해석 › 비하인드 참조).",
-  "Primera película Gainax, dirigida Hiroyuki Yamaga con Anno director animación. Joven sin rumbo empujado a ser primer astronauta de su mundo; construcción densa mundo y maquinaria realista la hicieron hito enthusiasts haciendo anime para enthusiasts. Rindió bajo en taquilla, y proyecto secuela largamente estancado Uru in Blue se volvió una raíz depresión posterior Anno (ver Análisis › Detrás de cámaras).",
-  "Premier long métrage Gainax, réalisé Hiroyuki Yamaga avec Anno directeur d’animation. Jeune sans cap poussé à devenir premier astronaute de son monde ; construction dense du monde et machinerie réaliste en ont fait un jalon de enthusiasts faisant anime pour enthusiasts. Il a sous-performé au box-office, et le projet de suite longtemps calé Uru in Blue est devenu une racine de la dépression ultérieure d’Anno (voir Analyse › Coulisses)."
+  "가이낙스 첫 장편 영화로 야마가 히로유키 감독, 안노 작화 감독. 무기력한 청년이 세계 첫 우주비행사가 되도록 밀려나며 영화의 빽빽한 세계 구축과 사실적 기계는 애호가가 애호가를 위해 애니메이션 만드는 기념비가 됐다. 흥행은 부진했고 오래 멈춘 속편 프로젝트 《푸른 우루》는 안노 후기 우울 한 뿌리가 됐다(해석 › 비하인드 참조).",
+  "Primera película Gainax, dirigida Hiroyuki Yamaga con Anno director animación. Joven sin rumbo empujado a ser primer astronauta de su mundo; construcción densa mundo y maquinaria realista la hicieron hito de aficionados haciendo anime para aficionados. Rindió bajo en taquilla, y proyecto secuela largamente estancado Uru in Blue se volvió una raíz depresión posterior Anno (ver Análisis › Detrás de cámaras).",
+  "Premier long métrage Gainax, réalisé Hiroyuki Yamaga avec Anno directeur d’animation. Jeune sans cap poussé à devenir premier astronaute de son monde ; construction dense du monde et machinerie réaliste en ont fait un jalon de passionnés faisant de l’anime pour passionnés. Il a sous-performé au box-office, et le projet de suite longtemps calé Uru in Blue est devenu une racine de la dépression ultérieure d’Anno (voir Analyse › Coulisses)."
  ],
  "an.honneamise.e": [
   "「被組織推上舞台、其實不想幹的青年」正是碇真嗣的原型之一；對官僚組織、媒體與政治的冷眼描寫，也在 EVA 的 NERV 與政府關係中延續。",
   "「被組織推上舞台、其實唔想幹嘅青年」正係碇真嗣嘅原型之一；對官僚組織、媒體同政治嘅冷眼描寫，亦喺 EVA 嘅 NERV 同政府關係中延續。",
   "“被组织推上舞台、其实不想干的青年”正是碇真嗣的原型之一；对官僚组织、媒体与政治的冷眼描写，也在 EVA 的 NERV 与政府关系中延续。",
   "The reluctant young man pushed onto the stage by an organisation is one prototype of Shinji Ikari; the cold eye on bureaucracy, media and politics carries into EVA's NERV and its government masters.",
-  "「組織に舞台へ押し上げられ、本当はやりたくない青年」は碇シンジの原型の一つ。官僚組織・メディア・政治への冷めた視線は、EVAのNERVと政府の関係にも引き継がれた。",
+  "「組織に舞台へ押し上げられ、本当はやりたくない青年」は碇シンジの原型の一つ。官僚組織・メディア・政治への冷めた視線は、EVAのネルフと政府の関係にも引き継がれた。",
   "조직에 의해 무대로 밀려나는 마지못한 청년은 이카리 신지 한 원형이며 관료, 미디어, 정치에 대한 차가운 시선은 EVA 네르프와 정부 주인으로 이어진다.",
   "Joven reacio empujado al escenario por organización es un prototipo Shinji Ikari; ojo frío sobre burocracia, medios y política pasa a NERV de EVA y sus amos gubernamentales.",
   "Le jeune réticent poussé sur scène par une organisation est un prototype de Shinji Ikari ; l’œil froid sur bureaucratie, médias et politique passe à la NERV d’EVA et ses maîtres gouvernementaux."
@@ -2297,7 +2297,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "These years away from EVA nourished Thrice Upon a Time's letting-go and everyday life: he first had to learn to film ordinary living before he could write Village-3 (interpretation).",
   "EVAから離れたこの時期こそ、『シン・エヴァ』の「手放すことと日常」を育てた。普通の暮らしを撮れるようになって初めて第3村が書けた（解釈）。",
   "EVA에서 떨어진 이 시절은 신극장판 놓아줌과 일상을 길렀다. 제3마을을 쓰기 전 평범한 삶을 찍는 법을 먼저 배워야 했다(해석).",
-  "Estos años lejos EVA nutrieron soltar y vida cotidiana Thrice Upon a Time: primero tuvo que aprender filmar vida ordinaria antes de poder escribir Village-3 (interpretación).",
+  "Estos años lejos EVA nutrieron soltar y vida cotidiana Thrice Upon a Time: primero tuvo que aprender filmar vida ordinaria antes de poder escribir Villa-3 (interpretación).",
   "Ces années loin d’EVA ont nourri le lâcher-prise et le quotidien de Thrice Upon a Time : il devait d’abord apprendre à filmer la vie ordinaire avant de pouvoir écrire Village-3 (interprétation)."
  ],
  "an.khara.t": [
@@ -2346,7 +2346,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "庵野任总监督与编剧、樋口真嗣任导演与特技导演，把 1954 年的哥斯拉搬到现代日本：怪兽上陆后，镜头大量停留在会议室——官僚、专家、自卫队在信息不足下开会、请示、决策，字幕密密麻麻标示人名与职衔。电影大卖并获日本电影学院奖最佳电影与最佳导演，证明“开会戏”也可以是灾难片的高潮。",
   "With Anno as chief director and writer and Higuchi directing the effects, the 1954 Godzilla is transplanted to modern Japan: after landfall, the camera lingers in meeting rooms — officials, experts and the Self-Defense Forces conferring and deciding with too little information, names and titles crowding the screen. A huge hit and Japan Academy Prize winner for Picture and Director of the Year, it proved meetings can be a disaster film's climax.",
   "庵野が総監督・脚本、樋口真嗣が監督・特技監督。1954年のゴジラを現代日本へ移植し、上陸後のカメラは会議室に長く留まる——官僚・専門家・自衛隊が情報不足の中で会議し、伺いを立て、決断する。人名と肩書きの字幕が画面を埋める。大ヒットし日本アカデミー賞最優秀作品賞・監督賞を受賞、「会議劇」が災害映画の山場になり得ることを証明した。",
-  "안노 총감독과 작가, 히구치 특촬 감독으로 1954년 고질라가 현대 일본으로 이식된다. 상륙 뒤 카메라는 회의실에 머문다. 공무원, 전문가, 자위대가 너무 적은 정보로 협의하고 결정하며 이름과 직함이 화면을 채운다. 대히트이자 일본 아카데미상 올해 영화와 감독 수상작으로 회의가 재난 영화 절정일 수 있음을 증명했다.",
+  "안노 총감독과 작가, 히구치 특촬 감독으로 1954년 고질라가 현대 일본으로 이식된다. 상륙 뒤 카메라는 회의실에 머문다. 공무원, 전문가, 전략자위대가 너무 적은 정보로 협의하고 결정하며 이름과 직함이 화면을 채운다. 대히트이자 일본 아카데미상 올해 영화와 감독 수상작으로 회의가 재난 영화 절정일 수 있음을 증명했다.",
   "Con Anno director jefe y escritor e Higuchi dirigiendo efectos, Godzilla 1954 se trasplanta a Japón moderno: tras desembarco, cámara se demora en salas reuniones: funcionarios, expertos y Fuerzas Autodefensa conferenciando y decidiendo con muy poca información, nombres y títulos llenando pantalla. Gran éxito y ganador Premio Academia Japón Película y Director Año, probó reuniones pueden ser clímax película desastre.",
   "Avec Anno réalisateur en chef et scénariste et Higuchi réalisant les effets, le Godzilla de 1954 est transplanté dans le Japon moderne : après l’arrivée à terre, la caméra s’attarde dans les salles de réunion — fonctionnaires, experts et Forces d’autodéfense conférant et décidant avec trop peu d’informations, noms et titres encombrant l’écran. Énorme succès et lauréat du Prix de l’Académie japonaise Film et Réalisateur de l’Année, il a prouvé que les réunions peuvent être le climax d’un film catastrophe."
  ],
@@ -2355,7 +2355,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "呢根本係將 NERV 作戰室放大成成個國家：組織面對無法理解嘅敵人、資訊戰、作戰計劃逐級升級——EVA 嘅語法第一次完整用喺真人特攝上，配樂亦由 EVA 嘅鷺巢詩郎擔任。",
   "这根本是把 NERV 作战室放大成整个国家：组织面对无法理解的敌人、信息战、作战计划逐级升级——EVA 的语法第一次完整用在真人特摄上，配乐亦由 EVA 的鹭巢诗郎担任。",
   "It is NERV's command room scaled up to a whole country: an organisation facing an incomprehensible enemy, information warfare, operations escalating step by step — EVA's grammar applied whole to live-action tokusatsu for the first time, with EVA composer Shiro Sagisu scoring.",
-  "これはNERV作戦室を国家規模に拡大したもの。理解不能な敵に組織が向き合い、情報戦と作戦の段階的エスカレーション——EVAの文法が初めて実写特撮に丸ごと使われ、音楽もEVAの鷺巣詩郎が担当した。",
+  "これはネルフ作戦室を国家規模に拡大したもの。理解不能な敵に組織が向き合い、情報戦と作戦の段階的エスカレーション——EVAの文法が初めて実写特撮に丸ごと使われ、音楽もEVAの鷺巣詩郎が担当した。",
   "네르프 지휘실을 전체 국가로 키운 것이다. 이해할 수 없는 적을 마주한 조직, 정보전, 단계별 고조 작전. EVA 문법이 처음으로 실사 특촬에 온전히 적용됐고 EVA 작곡가 사기스 시로가 음악을 맡았다.",
   "Es sala mando NERV escalada a país entero: organización frente enemigo incomprensible, guerra información, operaciones escalando paso a paso: gramática EVA aplicada entera a tokusatsu imagen real por primera vez, con compositor EVA Shiro Sagisu poniendo música.",
   "C’est la salle de commandement NERV mise à l’échelle d’un pays entier : une organisation face à un ennemi incompréhensible, guerre de l’information, opérations escaladant étape par étape — la grammaire EVA appliquée entière au tokusatsu prises de vues réelles pour la première fois, avec le compositeur EVA Shiro Sagisu à la musique."
@@ -2385,7 +2385,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "「巨大人形企喺人類一邊，卻始終係異類」正係 EVA 初號機同麗嘅位置；禍特對嘅會議同作戰室，亦延續 NERV 同《新哥斯拉》嘅組織描寫。",
   "“巨大人形站在人类一边，却始终是异类”正是 EVA 初号机与丽的位置；祸特对的会议与作战室，亦延续 NERV 与《新哥斯拉》的组织描写。",
   "A giant humanoid on humanity's side yet forever an outsider — that is exactly Unit-01's and Rei's position; the SSSP's meetings and command room continue the organisational portraiture of NERV and Shin Godzilla.",
-  "「人類の側に立ちながら異類であり続ける巨大人型」は初号機とレイの位置そのもの。禍特対の会議と作戦室も、NERVと『シン・ゴジラ』の組織描写を引き継ぐ。",
+  "「人類の側に立ちながら異類であり続ける巨大人型」は初号機とレイの位置そのもの。禍特対の会議と作戦室も、ネルフと『シン・ゴジラ』の組織描写を引き継ぐ。",
   "인류 편이지만 영원히 외부자인 거대 인간형. 정확히 초호기와 레이 위치이며 SSSP 회의와 지휘실은 네르프와 신 고질라 조직 묘사를 잇는다.",
   "Humanoide gigante del lado humanidad pero siempre outsider: exactamente posición Unidad-01 y Rei; reuniones y sala mando SSSP continúan retrato organizacional NERV y Shin Godzilla.",
   "Un humanoïde géant du côté de l’humanité mais toujours outsider — c’est exactement la position de l’Unité-01 et de Rei ; les réunions et la salle de commandement SSSP continuent le portrait organisationnel de la NERV et de Shin Godzilla."
@@ -2433,12 +2433,12 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
  "an.infl.p": [
   "EVA 的零件來源很清楚：<b>特攝</b>給了它作戰室、防衛組織、巨大人形對怪獸的骨架；<b>宮崎駿的巨神兵</b>給了初號機的生體感與失控恐怖；<b>機械人動畫傳統</b>（由《飛越巔峰！》承接）給了駕駛員與犧牲；<b>少女漫畫式的內心描寫</b>（後來在《彼氏彼女的事情》發揚）給了人物關係的細膩。庵野的原創不在於發明零件，而在於把愛好者最愛的零件，組裝成追問愛好者自己的作品（解讀）。",
   "EVA 嘅零件來源好清楚：<b>特攝</b>畀咗佢作戰室、防衛組織、巨大人形對怪獸嘅骨架；<b>宮崎駿嘅巨神兵</b>畀咗初號機嘅生體感同失控恐怖；<b>機械人動畫傳統</b>（由《飛越巔峰！》承接）畀咗駕駛員同犧牲；<b>少女漫畫式嘅內心描寫</b>（後來喺《彼氏彼女的事情》發揚）畀咗人物關係嘅細膩。庵野嘅原創唔在於發明零件，而在於將愛好者最愛嘅零件，組裝成追問愛好者自己嘅作品（解讀）。",
-  "EVA 的零件来源很清楚：<b>特摄</b>给了它作战室、防卫组织、巨大人形对怪兽的骨架；<b>宫崎骏的巨神兵</b>给了初号机的生体感与失控恐怖；<b>机器人动画传统</b>（由《飞跃巅峰！》承接）给了驾驶员与牺牲；<b>少女漫画式的内心描写</b>（后来在《他和她的故事》发扬）给了人物关系的细腻。庵野的原创不在于发明零件，而在于把粉丝最爱的零件，组装成追问粉丝自己的作品（解读）。",
-  "EVA's parts have clear sources: <b>tokusatsu</b> gave the command room, defence organisation and giant-humanoid-versus-monster skeleton; <b>Miyazaki's God Warrior</b> gave Unit-01 its living flesh and runaway terror; the <b>mecha-anime tradition</b> (via Gunbuster) gave pilots and sacrifice; <b>shōjo-style interiority</b> (later flourishing in Kare Kano) gave the relationships their delicacy. Anno's originality lies not in inventing parts but in assembling the enthusiasts' favourite parts into a work that interrogates the enthusiasts themselves (interpretation).",
+  "EVA 的零件来源很清楚：<b>特摄</b>给了它作战室、防卫组织、巨大人形对怪兽的骨架；<b>宫崎骏的巨神兵</b>给了初号机的生体感与失控恐怖；<b>机器人动画传统</b>（由《飞跃巅峰！》承接）给了驾驶员与牺牲；<b>少女漫画式的内心描写</b>（后来在《他和她的故事》发扬）给了人物关系的细腻。庵野的原创不在于发明零件，而在于把爱好者最爱的零件，组装成追问爱好者自己的作品（解读）。",
+  "EVA's parts have clear sources: <b>tokusatsu</b> gave the command room, defence organisation and giant-humanoid-versus-monster skeleton; <b>Miyazaki's God Warrior</b> gave Unit-01 its living flesh and runaway terror; the <b>mecha-anime tradition</b> (via Gunbuster) gave pilots and sacrifice; <b>shōjo-style interiority</b> (later flourishing in Kare Kano) gave the relationships their delicacy. Anno's originality lies not in inventing parts but in assembling the favourite parts of enthusiasts into a work that interrogates the enthusiasts themselves (interpretation).",
   "EVAの部品の出所は明確だ。<b>特撮</b>が作戦室・防衛組織・巨大人型対怪獣の骨格を、<b>宮崎駿の巨神兵</b>が初号機の生々しさと暴走の恐怖を、<b>ロボットアニメの伝統</b>（『トップをねらえ！』経由）がパイロットと犠牲を、<b>少女漫画的な内面描写</b>（後に『彼氏彼女の事情』で開花）が人間関係の繊細さを与えた。庵野の独創は部品の発明ではなく、愛好家の愛する部品を愛好家自身へ問い返す作品に組み上げた点にある（解釈）。",
-  "EVA 부분에는 분명한 출처가 있다. <b>특촬</b>은 지휘실, 방위 조직, 거대 인간형 대 괴물 골격을 주었고 <b>미야자키 거신병</b>은 초호기에 살아 있는 살과 폭주 공포를 주었으며 <b>메카 애니메이션 전통</b>(건버스터 경유)은 파일럿과 희생을, <b>소녀 스타일 내면성</b>(후에 그 남자 그 여자 사정에서 꽃핀)은 관계 섬세함을 주었다. 안노 독창성은 부분 발명이 아닌 애호가이 좋아하는 부분을 애호가 자체를 심문하는 작품으로 조립하는 데 있다(해석).",
-  "Partes EVA tienen fuentes claras: <b>tokusatsu</b> dio sala mando, organización defensa y esqueleto humanoide gigante contra monstruo; <b>Dios Guerrero Miyazaki</b> dio Unidad-01 carne viva y terror desbocado; <b>tradición anime mecha</b> (vía Gunbuster) dio pilotos y sacrificio; <b>interioridad estilo shōjo</b> (luego floreciendo Kare Kano) dio relaciones su delicadeza. Originalidad Anno no está inventar partes sino ensamblar partes favoritas enthusiasts en obra que interroga a los propios enthusiasts (interpretación).",
-  "Les parties d’EVA ont des sources claires : <b>le tokusatsu</b> a donné salle de commandement, organisation de défense et squelette humanoïde géant contre monstre ; <b>le Dieu Guerrier de Miyazaki</b> a donné à l’Unité-01 sa chair vivante et sa terreur incontrôlée ; <b>la tradition anime mecha</b> (via Gunbuster) a donné pilotes et sacrifice ; <b>l’intériorité style shōjo</b> (fleurissant plus tard dans Kare Kano) a donné aux relations leur délicatesse. L’originalité d’Anno réside non dans inventer des parties mais assembler les parties favorites des enthusiasts en une œuvre qui interroge les enthusiasts eux-mêmes (interprétation)."
+  "EVA 부분에는 분명한 출처가 있다. <b>특촬</b>은 지휘실, 방위 조직, 거대 인간형 대 괴물 골격을 주었고 <b>미야자키 거신병</b>은 초호기에 살아 있는 살과 폭주 공포를 주었으며 <b>메카 애니메이션 전통</b>(건버스터 경유)은 파일럿과 희생을, <b>소녀 스타일 내면성</b>(후에 그 남자 그 여자 사정에서 꽃핀)은 관계 섬세함을 주었다. 안노 독창성은 부분 발명이 아닌 팬이 좋아하는 부분을 팬 자체를 심문하는 작품으로 조립하는 데 있다(해석).",
+  "Partes EVA tienen fuentes claras: <b>tokusatsu</b> dio sala mando, organización defensa y esqueleto humanoide gigante contra monstruo; <b>Dios Guerrero Miyazaki</b> dio Unidad-01 carne viva y terror desbocado; <b>tradición anime mecha</b> (vía Gunbuster) dio pilotos y sacrificio; <b>interioridad estilo shōjo</b> (luego floreciendo Kare Kano) dio relaciones su delicadeza. Originalidad Anno no está inventar partes sino ensamblar partes favoritas de los aficionados en una obra que interroga a los propios aficionados (interpretación).",
+  "Les parties d’EVA ont des sources claires : <b>le tokusatsu</b> a donné salle de commandement, organisation de défense et squelette humanoïde géant contre monstre ; <b>le Dieu Guerrier de Miyazaki</b> a donné à l’Unité-01 sa chair vivante et sa terreur incontrôlée ; <b>la tradition anime mecha</b> (via Gunbuster) a donné pilotes et sacrifice ; <b>l’intériorité style shōjo</b> (fleurissant plus tard dans Kare Kano) a donné aux relations leur délicatesse. L’originalité d’Anno réside non dans inventer des parties mais assembler les parties favorites des passionnés en une œuvre qui interroge les passionnés eux-mêmes (interprétation)."
  ],
  "an.infl.e": [
   "所以看庵野前作不是「補完功課」，而是看 EVA 的零件在組裝前各自的樣子——看過《藍寶石之謎》再看 EVA，會不斷認出熟悉的機關。",

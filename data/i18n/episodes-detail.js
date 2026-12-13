@@ -24,7 +24,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "真嗣在初號機駕駛艙內面對水天使",
   "真嗣喺初號機駕駛艙內面對水天使",
   "真嗣在初号机驾驶舱内面对水天使",
-  "Shinji in Unit-01’s entry plug, facing Sachiel",
+  "Shinji in Unit-01’s Entry Plug, facing Sachiel",
   "初号機のエントリープラグでサキエルと対峙するシンジ",
   "초호기 엔트리 플러그 안의 신지가 사키엘과 마주한다",
   "Shinji en el Entry Plug de la Unidad-01, frente a Sachiel",
@@ -47,7 +47,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span class=\"klabel\">Highlights</span>　Shinji is summoned back to Tokyo-3 by his father Gendo and, with no explanation, ordered to pilot Unit-01 against Sachiel, the Third Angel. He refuses — until he sees the badly injured Rei. Unit-01 goes berserk and tears Sachiel apart.",
   "<span class=\"klabel\">本話の要点</span>　シンジは父ゲンドウに第3新東京市へ呼び戻され、説明もないまま初号機で第3使徒サキエルと戦うよう命じられる。拒否するが、重傷のレイを見て乗らざるを得なくなる。初号機は暴走し、サキエルを引き裂く。",
   "<span class=\"klabel\">하이라이트</span>　신지는 아버지 겐도에게 제3신도쿄시로 소환되고, 설명 없이 제3사도 사키엘에 맞서 초호기를 조종하라는 명령을 받습니다. 거부하지만 — 중상을 입은 레이를 보고 맙니다. 초호기는 폭주해 사키엘을 찢어버립니다.",
-  "<span class=\"klabel\">Momentos clave</span>　Shinji es convocado de vuelta a Tokyo-3 por su padre Gendo y, sin explicación, se le ordena pilotar la Unidad-01 contra Sachiel, el Tercer Ángel. Se niega, hasta que ve a Rei gravemente herida. La Unidad-01 entra en berserk y despedaza a Sachiel.",
+  "<span class=\"klabel\">Momentos clave</span>　Shinji es convocado de vuelta a Tokio-3 por su padre Gendo y, sin explicación, se le ordena pilotar la Unidad-01 contra Sachiel, el Tercer Ángel. Se niega, hasta que ve a Rei gravemente herida. La Unidad-01 entra en berserk y despedaza a Sachiel.",
   "<span class=\"klabel\">Moments clés</span>　Shinji est rappelé à Tokyo-3 par son père Gendo et, sans explication, reçoit l’ordre de piloter l’Unité-01 contre Sachiel, le Troisième Ange. Il refuse — jusqu’à voir Rei grièvement blessée. L’Unité-01 entre en berserk et déchire Sachiel."
  ],
  "ep01.fore": [
@@ -717,7 +717,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "The Day Tokyo-3 Stood Still",
   "静止した闇の中で",
   "정지된 어둠 속에서",
-  "The Day Tokyo-3 Stood Still",
+  "The Day Tokio-3 Stood Still",
   "The Day Tokyo-3 Stood Still"
  ],
  "ep11.alt": [
@@ -871,24 +871,24 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Ritsuko face à l’invasion d’Ireul dans les MAGI"
  ],
  "ep13.cap": [
-  "第 13 話代表畫面：恐怖天使侵入 MAGI，律子用母親留下的程式令它逆演化自滅。",
-  "第 13 話代表畫面：恐怖天使侵入 MAGI，律子用母親留低嘅程序令佢逆演化自滅。",
-  "第 13 话代表画面：恐怖天使侵入 MAGI，律子用母亲留下的程序令它逆演化自灭。",
-  "Ep. 13 in one frame: Ireul invades the MAGI; Ritsuko uses her mother’s program to make it evolve backwards into self-destruction.",
-  "第13話の代表カット：MAGIに侵入したイロウルを、リツコが母のプログラムで逆進化させ自滅させる。",
-  "13화를 한 장면으로: 이레엘이 MAGI를 침입하고, 리츠코는 어머니의 프로그램으로 역진화시켜 자멸하게 한다.",
-  "El ep. 13 en un fotograma: Ireul invade los MAGI; Ritsuko usa el programa de su madre para hacerlo evolucionar hacia atrás hasta autodestruirse.",
-  "L’ép. 13 en une image : Ireul envahit les MAGI ; Ritsuko utilise le programme de sa mère pour le faire évoluer à rebours jusqu’à l’autodestruction."
+  "第 13 話代表畫面：恐怖天使侵入 MAGI，律子用母親留下的程式加速其演化，迫它自滅。",
+  "第 13 話代表畫面：恐怖天使侵入 MAGI，律子用母親留低嘅程序加速佢演化，迫佢自滅。",
+  "第 13 话代表画面：恐怖天使侵入 MAGI，律子用母亲留下的程序加速其演化，迫它自灭。",
+  "Ep. 13 in one frame: Ireul invades the MAGI; Ritsuko uses her mother’s program to accelerate its evolution and force it to destroy itself.",
+  "第13話の代表カット：MAGIに侵入したイロウルを、リツコが母のプログラムで進化を加速させ自滅させる。",
+  "13화를 한 장면으로: 이레엘이 MAGI를 침입하고, 리츠코는 어머니의 프로그램으로 진화를 가속해 자멸하게 한다.",
+  "El ep. 13 en un fotograma: Ireul invade los MAGI; Ritsuko usa el programa de su madre para acelerar su evolución y obligarlo a autodestruirse.",
+  "L’ép. 13 en une image : Ireul envahit les MAGI ; Ritsuko utilise le programme de sa mère pour accélérer son évolution et le forcer à se détruire."
  ],
  "ep13.main": [
-  "<span class=\"klabel\">本集重點</span>　第十一使徒恐怖天使是微生物群，侵入 MAGI 系統想令 NERV 自爆。律子用母親赤木直子留下的程式，令使徒逆演化到自滅。沒有 EVA 出場的一集，是律子的個人秀。",
-  "<span class=\"klabel\">本集重點</span>　第十一使徒恐怖天使係微生物群，侵入 MAGI 系統想自爆 NERV。律子用母親赤木直子留低嘅程序，令使徒逆演化到自滅。冇 EVA 出場嘅一集，係律子嘅個人秀。",
-  "<span class=\"klabel\">本集重点</span>　第十一使徒恐怖天使是微生物群，侵入 MAGI 系统想令 NERV 自爆。律子用母亲赤木直子留下的程序，令使徒逆演化到自灭。没有 EVA 出场的一集，是律子的个人秀。",
-  "<span class=\"klabel\">Highlights</span>　Ireul, the Eleventh Angel, is a colony of microbes that invades the MAGI to make NERV self-destruct. Ritsuko uses a program left by her mother Naoko Akagi to force it to evolve backwards until it destroys itself. No EVA sorties at all — Ritsuko’s solo showcase.",
-  "<span class=\"klabel\">本話の要点</span>　第11使徒イロウルは微生物の群体で、MAGIに侵入してネルフを自爆させようとする。リツコは母・赤木ナオコの残したプログラムで逆進化させ自滅に追い込む。エヴァ出撃なし、リツコの独壇場。",
-  "<span class=\"klabel\">하이라이트</span>　제11사도 이레엘은 미생물 군체로, MAGI를 침입해 네르프를 자폭시키려 합니다. 리츠코는 어머니 아카기 나오코가 남긴 프로그램으로 역진화를 강제해 자멸시킵니다. EVA 출격은 전혀 없습니다 — 리츠코의 솔로 쇼케이스입니다.",
-  "<span class=\"klabel\">Momentos clave</span>　Ireul, el Undécimo Ángel, es una colonia de microbios que invade los MAGI para hacer que NERV se autodestruya. Ritsuko usa un programa dejado por su madre, Naoko Akagi, para forzarlo a evolucionar hacia atrás hasta destruirse. Ninguna EVA sale: es el lucimiento en solitario de Ritsuko.",
-  "<span class=\"klabel\">Moments clés</span>　Ireul, le Onzième Ange, est une colonie de microbes qui envahit les MAGI pour faire s’autodétruire NERV. Ritsuko utilise un programme laissé par sa mère Naoko Akagi pour le forcer à évoluer à rebours jusqu’à se détruire. Aucune EVA ne sort — c’est le numéro solo de Ritsuko."
+  "<span class=\"klabel\">本集重點</span>　第十一使徒恐怖天使是微生物群，侵入 MAGI 系統想令 NERV 自爆。律子用母親赤木直子留下的程式加速它的演化，迫使它在「與人類共存」與自滅之間選擇自滅。沒有 EVA 出場的一集，是律子的個人秀。",
+  "<span class=\"klabel\">本集重點</span>　第十一使徒恐怖天使係微生物群，侵入 MAGI 系統想自爆 NERV。律子用母親赤木直子留低嘅程序加速佢演化，迫佢喺「同人類共存」同自滅之間揀自滅。冇 EVA 出場嘅一集，係律子嘅個人秀。",
+  "<span class=\"klabel\">本集重点</span>　第十一使徒恐怖天使是微生物群，侵入 MAGI 系统想令 NERV 自爆。律子用母亲赤木直子留下的程序加速它的演化，迫使它在“与人类共存”与自灭之间选择自灭。没有 EVA 出场的一集，是律子的个人秀。",
+  "<span class=\"klabel\">Highlights</span>　Ireul, the Eleventh Angel, is a colony of microbes that invades the MAGI to make NERV self-destruct. Ritsuko uses a program left by her mother Naoko Akagi to accelerate its evolution, forcing it to choose self-destruction over coexistence with humanity. No EVA sorties at all — Ritsuko’s solo showcase.",
+  "<span class=\"klabel\">本話の要点</span>　第11使徒イロウルは微生物の群体で、MAGIに侵入してネルフを自爆させようとする。リツコは母・赤木ナオコの残したプログラムでその進化を加速させ、人類との共存か自滅かの選択で自滅を選ばせる。エヴァ出撃なし、リツコの独壇場。",
+  "<span class=\"klabel\">하이라이트</span>　제11사도 이레엘은 미생물 군체로, MAGI를 침입해 네르프를 자폭시키려 합니다. 리츠코는 어머니 아카기 나오코가 남긴 프로그램으로 그 진화를 가속해, 인류와의 공존과 자멸 중 자멸을 택하게 만듭니다. EVA 출격은 전혀 없습니다 — 리츠코의 솔로 쇼케이스입니다.",
+  "<span class=\"klabel\">Momentos clave</span>　Ireul, el Undécimo Ángel, es una colonia de microbios que invade los MAGI para hacer que NERV se autodestruya. Ritsuko usa un programa dejado por su madre, Naoko Akagi, para acelerar su evolución y obligarlo a elegir la autodestrucción frente a la coexistencia con la humanidad. Ninguna EVA sale: es el lucimiento en solitario de Ritsuko.",
+  "<span class=\"klabel\">Moments clés</span>　Ireul, le Onzième Ange, est une colonie de microbes qui envahit les MAGI pour faire s’autodétruire NERV. Ritsuko utilise un programme laissé par sa mère Naoko Akagi pour accélérer son évolution et le forcer à choisir l’autodestruction plutôt que la coexistence avec l’humanité. Aucune EVA ne sort — c’est le numéro solo de Ritsuko."
  ],
  "ep13.fore": [
   "<span class=\"klabel\">伏筆</span>　MAGI 三部電腦分別是直子作為科學家、母親、女人的人格——律子與母親的糾結，後半爆發。",
@@ -934,7 +934,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "麗在零號機駕駛艙內（新劇場版劇照）",
   "麗喺零號機駕駛艙內（新劇場版劇照）",
   "丽在零号机驾驶舱内（新剧场版剧照）",
-  "Rei inside Unit-00’s entry plug (Rebuild still)",
+  "Rei inside Unit-00’s Entry Plug (Rebuild still)",
   "零号機のエントリープラグ内のレイ（新劇場版カット）",
   "영호기 엔트리 플러그 안의 레이 (신극장판 스틸)",
   "Rei dentro del Entry Plug de la Unidad-00 (fotograma de Rebuild)",
@@ -1011,24 +1011,24 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Lilith crucifiée"
  ],
  "ep15.cap": [
-  "第 15 話代表畫面：加持帶美里去地底，見到被釘在十字架上的莉莉絲。",
-  "第 15 話代表畫面：加持帶美里去地底，見到被釘喺十字架上嘅莉莉絲。",
-  "第 15 话代表画面：加持带美里去地底，见到被钉在十字架上的莉莉丝。",
-  "Ep. 15 in one frame: Kaji takes Misato underground to see Lilith crucified.",
-  "第15話の代表カット：加持がミサトを地下へ連れ、十字架のリリスを見せる。",
-  "15화를 한 장면으로: 카지가 미사토를 지하로 데려가 십자가에 못 박힌 릴리스를 보여준다.",
-  "El ep. 15 en un fotograma: Kaji lleva a Misato bajo tierra a ver a Lilith crucificada.",
-  "L’ép. 15 en une image : Kaji emmène Misato sous terre voir Lilith crucifiée."
+  "第 15 話代表畫面：加持帶美里去地底，見到被釘在十字架上的莉莉絲（加持稱之為亞當）。",
+  "第 15 話代表畫面：加持帶美里去地底，見到被釘喺十字架上嘅莉莉絲（加持話係亞當）。",
+  "第 15 话代表画面：加持带美里去地底，见到被钉在十字架上的莉莉丝（加持称之为亚当）。",
+  "Ep. 15 in one frame: Kaji takes Misato underground to see Lilith crucified — which he calls Adam.",
+  "第15話の代表カット：加持がミサトを地下へ連れ、十字架のリリスを見せる（加持はアダムと呼ぶ）。",
+  "15화를 한 장면으로: 카지가 미사토를 지하로 데려가 십자가에 못 박힌 릴리스를 보여준다(카지는 아담이라고 부른다).",
+  "El ep. 15 en un fotograma: Kaji lleva a Misato bajo tierra a ver a Lilith crucificada, a la que él llama Adán.",
+  "L’ép. 15 en une image : Kaji emmène Misato sous terre voir Lilith crucifiée — qu’il appelle Adam."
  ],
  "ep15.main": [
-  "<span class=\"klabel\">本集重點</span>　真嗣去母親唯的墓前，父子難得短暫對話。美里與加持舊情復熾；加持帶美里去 NERV 地底，見到被釘在十字架上的「莉莉絲」——美里一直以為是亞當。",
-  "<span class=\"klabel\">本集重點</span>　真嗣去探父親墳前嘅唯，父子難得短暫對話。美里同加持舊情復熾；加持帶美里去 NERV 地底，見到被釘喺十字架上嘅「莉莉絲」——美里一直以為係亞當。",
-  "<span class=\"klabel\">本集重点</span>　真嗣去母亲唯的墓前，父子难得短暂对话。美里与加持旧情复炽；加持带美里去 NERV 地底，见到被钉在十字架上的「莉莉丝」——美里一直以为是亚当。",
-  "<span class=\"klabel\">Highlights</span>　Shinji visits his mother Yui’s grave and father and son briefly, rarely, talk. Misato and Kaji rekindle their old flame; Kaji takes her deep below NERV to the crucified “Lilith” — which Misato had always believed was Adam.",
-  "<span class=\"klabel\">本話の要点</span>　シンジは母ユイの墓を訪れ、父子が珍しく短い会話を交わす。ミサトと加持は旧情が再燃し、加持は彼女をネルフ地下へ連れて十字架の「リリス」を見せる。ミサトはそれをアダムだと思い込んでいた。",
-  "<span class=\"klabel\">하이라이트</span>　신지는 어머니 유이의 묘를 찾고 부자는 드물게 잠깐 이야기합니다. 미사토와 카지는 옛 불꽃을 되살립니다. 카지는 그녀를 네르프 깊숙이 데려가 십자가에 못 박힌 ‘릴리스’를 보여줍니다 — 미사토는 줄곧 아담인 줄 알았습니다.",
-  "<span class=\"klabel\">Momentos clave</span>　Shinji visita la tumba de su madre Yui y padre e hijo hablan breve y raramente. Misato y Kaji reavivan su antigua llama; Kaji la lleva a lo profundo de NERV, hasta la «Lilith» crucificada, que Misato siempre creyó que era Adán.",
-  "<span class=\"klabel\">Moments clés</span>　Shinji visite la tombe de sa mère Yui et père et fils parlent brièvement, rarement. Misato et Kaji ravivent leur ancienne flamme ; Kaji l’emmène au plus profond de NERV, jusqu’à la « Lilith » crucifiée — que Misato avait toujours cru être Adam."
+  "<span class=\"klabel\">本集重點</span>　真嗣去母親唯的墓前，父子難得短暫對話。美里與加持舊情復熾；加持帶美里去 NERV 地底，給她看被釘在十字架上的巨人，稱之為第一使徒「亞當」——那其實是莉莉絲。",
+  "<span class=\"klabel\">本集重點</span>　真嗣去母親唯嘅墓前，父子難得短暫對話。美里同加持舊情復熾；加持帶美里去 NERV 地底，俾佢睇被釘喺十字架上嘅巨人，話係第一使徒「亞當」——嗰個其實係莉莉絲。",
+  "<span class=\"klabel\">本集重点</span>　真嗣去母亲唯的墓前，父子难得短暂对话。美里与加持旧情复炽；加持带美里去 NERV 地底，给她看被钉在十字架上的巨人，称之为第一使徒“亚当”——那其实是莉莉丝。",
+  "<span class=\"klabel\">Highlights</span>　Shinji visits his mother Yui’s grave and father and son briefly, rarely, talk. Misato and Kaji rekindle their old flame; Kaji takes her deep below NERV and shows her the crucified giant, calling it Adam, the First Angel — it is really Lilith.",
+  "<span class=\"klabel\">本話の要点</span>　シンジは母ユイの墓を訪れ、父子が珍しく短い会話を交わす。ミサトと加持は旧情が再燃し、加持は彼女をネルフ地下へ連れて十字架の巨人を見せ、第一使徒「アダム」と呼ぶ。実はリリスである。",
+  "<span class=\"klabel\">하이라이트</span>　신지는 어머니 유이의 묘를 찾고 부자는 드물게 잠깐 이야기합니다. 미사토와 카지는 옛 불꽃을 되살립니다. 카지는 그녀를 네르프 깊숙이 데려가 십자가에 못 박힌 거인을 보여주며 제1사도 ‘아담’이라고 부릅니다 — 사실은 릴리스입니다.",
+  "<span class=\"klabel\">Momentos clave</span>　Shinji visita la tumba de su madre Yui y padre e hijo hablan breve y raramente. Misato y Kaji reavivan su antigua llama; Kaji la lleva a lo profundo de NERV y le muestra el gigante crucificado, llamándolo Adán, el Primer Ángel: en realidad es Lilith.",
+  "<span class=\"klabel\">Moments clés</span>　Shinji visite la tombe de sa mère Yui et père et fils parlent brièvement, rarement. Misato et Kaji ravivent leur ancienne flamme ; Kaji l’emmène au plus profond de NERV et lui montre le géant crucifié, en l’appelant Adam, le Premier Ange — c’est en réalité Lilith."
  ],
  "ep15.fore": [
   "<span class=\"klabel\">伏筆</span>　地底的真相、加持的三重間諜身份、美里與加持分手原因（他太像父親）全部交代。",
@@ -1224,27 +1224,27 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "第 18 話代表畫面：參號機被霰天使侵蝕暴走；源堂用傀儡系統捏碎駕駛艙。",
   "第 18 話代表畫面：參號機被霰天使侵蝕，源堂用傀儡系統捏碎駕駛艙。",
   "第 18 话代表画面：三号机被霰天使侵蚀暴走；源堂用傀儡系统捏碎驾驶舱。",
-  "Ep. 18 in one frame: Unit-03, infected by Bardiel, goes berserk; Gendo switches on the dummy system and crushes its entry plug.",
+  "Ep. 18 in one frame: Unit-03, infected by Bardiel, goes berserk; Gendo switches on the Dummy System and crushes its Entry Plug.",
   "第18話の代表カット：バルディエルに侵食され暴走する参号機。ゲンドウはダミーシステムでエントリープラグを握り潰す。",
   "18화를 한 장면으로: 바르디엘에 감염된 3호기가 폭주하고, 겐도는 더미 시스템을 켜 엔트리 플러그를 으깬다.",
   "El ep. 18 en un fotograma: la Unidad-03, infectada por Bardiel, entra en berserk; Gendo activa el sistema Dummy y aplasta su Entry Plug.",
   "L’ép. 18 en une image : l’Unité-03, infectée par Bardiel, entre en berserk ; Gendo active le système Dummy et écrase son Entry Plug."
  ],
  "ep18.main": [
-  "<span class=\"klabel\">本集重點</span>　參號機啟動實驗被第十三使徒霰天使侵蝕暴走。真嗣知道裡面是東治，不肯下手；源堂下令切換傀儡系統，初號機親手捏碎參號機駕駛艙，東治重傷截肢。真嗣與父親決裂。",
-  "<span class=\"klabel\">本集重點</span>　參號機啟動實驗被第十三使徒霰天使侵蝕暴走。真嗣知道入面係東治，唔肯落手；源堂下令切換傀儡系統，初號機親手捏碎參號機駕駛艙，東治重傷截肢。真嗣同父親決裂。",
-  "<span class=\"klabel\">本集重点</span>　三号机启动实验被第十三使徒霰天使侵蚀暴走。真嗣知道里面是东治，不肯下手；源堂下令切换傀儡系统，初号机亲手捏碎三号机驾驶舱，东治重伤截肢。真嗣与父亲决裂。",
-  "<span class=\"klabel\">Highlights</span>　Unit-03’s activation test is hijacked by Bardiel, the Thirteenth Angel. Shinji knows Toji is inside and cannot bring himself to fight; Gendo orders the dummy system switched on, and Unit-01 crushes Unit-03’s entry plug in its hand. Toji survives, badly hurt and losing a leg. Shinji breaks with his father.",
-  "<span class=\"klabel\">本話の要点</span>　参号機の起動実験が第13使徒バルディエルに侵食され暴走する。中にトウジがいると知るシンジは戦えず、ゲンドウはダミーシステムへの切替を命じ、初号機が参号機のエントリープラグを握り潰す。トウジは重傷で脚を失い、シンジは父と決裂する。",
-  "<span class=\"klabel\">하이라이트</span>　3호기 기동 실험을 제13사도 바르디엘이 탈취합니다. 신지는 토지가 안에 있음을 알고 싸울 수 없습니다. 겐도는 더미 시스템 가동을 명령하고, 초호기는 손으로 3호기의 엔트리 플러그를 으깹니다. 토지는 살아남지만 중상을 입고 다리를 잃습니다. 신지는 아버지와 결별합니다.",
-  "<span class=\"klabel\">Momentos clave</span>　La prueba de activación de la Unidad-03 es secuestrada por Bardiel, el Decimotercer Ángel. Shinji sabe que Toji está dentro y no puede luchar; Gendo ordena activar el sistema Dummy, y la Unidad-01 aplasta el Entry Plug de la Unidad-03 en su mano. Toji sobrevive, gravemente herido y perdiendo una pierna. Shinji rompe con su padre.",
-  "<span class=\"klabel\">Moments clés</span>　L’essai d’activation de l’Unité-03 est détourné par Bardiel, le Treizième Ange. Shinji sait que Toji est dedans et ne peut se résoudre à se battre ; Gendo ordonne d’activer le système Dummy, et l’Unité-01 écrase l’Entry Plug de l’Unité-03 dans sa main. Toji survit, grièvement blessé et perdant une jambe. Shinji rompt avec son père."
+  "<span class=\"klabel\">本集重點</span>　參號機啟動實驗被第十三使徒霰天使侵蝕暴走。真嗣不知道裡面坐著誰，只知道有駕駛員，拒絕下手；源堂下令切換傀儡系統，初號機親手捏碎參號機駕駛艙。事後真嗣才看見被抬出的是東治——重傷截肢。真嗣與父親決裂。",
+  "<span class=\"klabel\">本集重點</span>　參號機啟動實驗被第十三使徒霰天使侵蝕暴走。真嗣唔知入面坐住邊個，淨係知有駕駛員，拒絕落手；源堂下令切換傀儡系統，初號機親手捏碎參號機駕駛艙。事後真嗣先見到抬出嚟嘅係東治——重傷截肢。真嗣同父親決裂。",
+  "<span class=\"klabel\">本集重点</span>　三号机启动实验被第十三使徒霰天使侵蚀暴走。真嗣不知道里面坐着谁，只知道有驾驶员，拒绝下手；源堂下令切换傀儡系统，初号机亲手捏碎三号机驾驶舱。事后真嗣才看见被抬出的是东治——重伤截肢。真嗣与父亲决裂。",
+  "<span class=\"klabel\">Highlights</span>　Unit-03’s activation test is hijacked by Bardiel, the Thirteenth Angel. Shinji does not know who is inside — only that there is a pilot — and refuses to fight; Gendo orders the Dummy System switched on, and Unit-01 crushes Unit-03’s Entry Plug in its hand. Only afterwards does Shinji see Toji carried out, badly hurt and losing a leg. Shinji breaks with his father.",
+  "<span class=\"klabel\">本話の要点</span>　参号機の起動実験が第13使徒バルディエルに侵食され暴走する。中に誰がいるか知らないシンジは、パイロットがいることだけを理由に戦いを拒む。ゲンドウはダミーシステムへの切替を命じ、初号機が参号機のエントリープラグを握り潰す。運び出されたのがトウジだと知るのはその後で、彼は重傷で脚を失う。シンジは父と決裂する。",
+  "<span class=\"klabel\">하이라이트</span>　3호기 기동 실험을 제13사도 바르디엘이 탈취합니다. 신지는 안에 누가 있는지 모른 채, 파일럿이 있다는 것만으로 싸우기를 거부합니다. 겐도는 더미 시스템 가동을 명령하고, 초호기는 손으로 3호기의 엔트리 플러그를 으깹니다. 실려 나온 사람이 토지라는 것은 그 후에야 알며, 그는 중상을 입고 다리를 잃습니다. 신지는 아버지와 결별합니다.",
+  "<span class=\"klabel\">Momentos clave</span>　La prueba de activación de la Unidad-03 es secuestrada por Bardiel, el Decimotercer Ángel. Shinji no sabe quién está dentro, solo que hay un piloto, y se niega a luchar; Gendo ordena activar el sistema Dummy, y la Unidad-01 aplasta el Entry Plug de la Unidad-03 en su mano. Solo después ve Shinji que sacan a Toji, gravemente herido y perdiendo una pierna. Shinji rompe con su padre.",
+  "<span class=\"klabel\">Moments clés</span>　L’essai d’activation de l’Unité-03 est détourné par Bardiel, le Treizième Ange. Shinji ignore qui est dedans — il sait seulement qu’il y a un pilote — et refuse de se battre ; Gendo ordonne d’activer le système Dummy, et l’Unité-01 écrase l’Entry Plug de l’Unité-03 dans sa main. Ce n’est qu’après que Shinji voit sortir Toji, grièvement blessé et perdant une jambe. Shinji rompt avec son père."
  ],
  "ep18.fore": [
   "<span class=\"klabel\">伏筆</span>　傀儡系統（複製麗的思考模式）、源堂為計劃犧牲任何人——父子關係由疏遠變決裂。",
   "<span class=\"klabel\">伏筆</span>　傀儡系統（用麗嘅思考模式複製）、源堂為計劃犧牲任何人——父子關係由疏遠變決裂。",
   "<span class=\"klabel\">伏笔</span>　傀儡系统（复制丽的思考模式）、源堂为计划牺牲任何人——父子关系由疏远变决裂。",
-  "<span class=\"klabel\">Foreshadowing</span>　The dummy system, copied from Rei’s thought patterns; Gendo will sacrifice anyone for the plan. Father and son go from distant to broken.",
+  "<span class=\"klabel\">Foreshadowing</span>　The Dummy System, copied from Rei’s thought patterns; Gendo will sacrifice anyone for the plan. Father and son go from distant to broken.",
   "<span class=\"klabel\">伏線</span>　レイの思考パターンを複製したダミーシステム。ゲンドウは計画のためなら誰でも犠牲にする。父子の関係は疎遠から決裂へ。",
   "<span class=\"klabel\">복선</span>　레이의 사고 패턴을 복사한 더미 시스템. 겐도는 계획을 위해 누구든 희생합니다. 부자는 먼 사이에서 깨진 사이가 됩니다.",
   "<span class=\"klabel\">Presagios</span>　El sistema Dummy, copiado de los patrones de pensamiento de Rei; Gendo sacrificará a cualquiera por el plan. Padre e hijo pasan de distantes a rotos.",
@@ -1254,7 +1254,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span class=\"klabel\">新劇場版對應</span>　《破》重演這一幕，裡面是明日香，源堂同樣用傀儡系統，真嗣同樣決裂。",
   "<span class=\"klabel\">新劇場版對應</span>　《破》重演呢幕，入面係明日香，源堂同樣用傀儡系統，真嗣同樣決裂。",
   "<span class=\"klabel\">新剧场版对应</span>　《破》重演这一幕，里面是明日香，源堂同样用傀儡系统，真嗣同样决裂。",
-  "<span class=\"klabel\">In the Rebuild films</span>　Evangelion: 2.0 restages this with Asuka inside; Gendo uses the dummy system all the same, and Shinji breaks with him all the same.",
+  "<span class=\"klabel\">In the Rebuild films</span>　Evangelion: 2.0 restages this with Asuka inside; Gendo uses the Dummy System all the same, and Shinji breaks with him all the same.",
   "<span class=\"klabel\">新劇場版との対応</span>　『破』でもこの場面は再演されるが、中にいるのはアスカ。ゲンドウは同じくダミーシステムを使い、シンジは同じく決裂する。",
   "<span class=\"klabel\">신극장판에서는</span>　《에반게리온: 파》는 아스카가 안에 있는 버전으로 재연합니다. 겐도는 똑같이 더미 시스템을 쓰고, 신지는 똑같이 결별합니다.",
   "<span class=\"klabel\">En las películas Rebuild</span>　Evangelion: 2.0 lo repone con Asuka dentro; Gendo usa el sistema Dummy igualmente, y Shinji rompe con él igualmente.",
@@ -1327,7 +1327,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span class=\"klabel\">In the Rebuild films</span>　The Tenth Angel battle in Evangelion: 2.0 corresponds to this episode, but Shinji awakens to save Rei and triggers Near Third Impact.",
   "<span class=\"klabel\">新劇場版との対応</span>　『破』の第10使徒戦がこの回に対応するが、シンジの覚醒はレイを救うためで、ニア・サードインパクトを引き起こす。",
   "<span class=\"klabel\">신극장판에서는</span>　《에반게리온: 파》의 제10사도전이 이 에피소드에 대응하지만, 신지는 레이를 구하려 각성해 니어 서드 임팩트를 일으킵니다.",
-  "<span class=\"klabel\">En las películas Rebuild</span>　La batalla contra el Décimo Ángel en Evangelion: 2.0 corresponde a este episodio, pero Shinji despierta para salvar a Rei y desencadena el Near Third Impact.",
+  "<span class=\"klabel\">En las películas Rebuild</span>　La batalla contra el Décimo Ángel en Evangelion: 2.0 corresponde a este episodio, pero Shinji despierta para salvar a Rei y desencadena el Casi Tercer Impacto.",
   "<span class=\"klabel\">Dans les films Rebuild</span>　La bataille du Dixième Ange dans Evangelion: 2.0 correspond à cet épisode, mais Shinji s’éveille pour sauver Rei et déclenche le Near Third Impact."
  ],
  "ep20.no": [
@@ -1514,7 +1514,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span class=\"klabel\">本集重點</span>　明日香同步率持續下跌，被第十五使徒鳥天使精神污染，被迫重溫母親自殺的記憶，徹底崩潰。麗駕駛零號機投擲朗基努斯之槍擊殺鳥天使，但槍飛去月球軌道，NERV 失去王牌。",
   "<span class=\"klabel\">本集重點</span>　明日香同步率持續下跌，被第十五使徒鳥天使精神污染，被迫重溫母親自殺嘅記憶，徹底崩潰。麗駕駛零號機投擲朗基努斯之槍擊殺鳥天使，但槍飛去月球軌道，NERV 失去王牌。",
   "<span class=\"klabel\">本集重点</span>　明日香同步率持续下跌，被第十五使徒鸟天使精神污染，被迫重温母亲自杀的记忆，彻底崩溃。丽驾驶零号机投掷朗基努斯之枪击杀鸟天使，但枪飞去月球轨道，NERV 失去王牌。",
-  "<span class=\"klabel\">Highlights</span>　Asuka’s sync rate keeps falling; Arael, the Fifteenth Angel, attacks her mind and forces her to relive her mother’s suicide, and she breaks completely. Rei throws the Lance of Longinus from Unit-00 and kills Arael — but the Lance flies off into lunar orbit, and NERV loses its trump card.",
+  "<span class=\"klabel\">Highlights</span>　Asuka’s sync rate keeps falling; Arael, the Fifteenth Angel, attacks her mind and forces her to relive her mother’s suicide, and she breaks completely. Rei throws the Spear of Longinus from Unit-00 and kills Arael — but the Lance flies off into lunar orbit, and NERV loses its trump card.",
   "<span class=\"klabel\">本話の要点</span>　アスカのシンクロ率は下がり続け、第15使徒アラエルの精神汚染で母の自殺を追体験させられ、完全に崩壊する。レイが零号機からロンギヌスの槍を投げてアラエルを倒すが、槍は月軌道へ飛び、ネルフは切り札を失う。",
   "<span class=\"klabel\">하이라이트</span>　아스카의 싱크로율은 계속 떨어집니다. 제15사도 아라엘은 그녀의 마음을 공격해 어머니의 자살을 다시 겪게 하고, 그녀는 완전히 무너집니다. 레이는 영호기에서 롱기누스의 창을 던져 아라엘을 죽이지만 — 창은 달 궤도로 날아가고, 네르프는 비장의 카드를 잃습니다.",
   "<span class=\"klabel\">Momentos clave</span>　La tasa de sincronización de Asuka sigue cayendo; Arael, el Decimoquinto Ángel, ataca su mente y la obliga a revivir el suicidio de su madre, y se derrumba por completo. Rei lanza la Lanza de Longinus desde la Unidad-00 y mata a Arael, pero la Lanza sale hacia la órbita lunar y NERV pierde su carta de triunfo.",
@@ -1524,7 +1524,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span class=\"klabel\">伏筆</span>　明日香的價值感建基於駕駛，沒了同步率就沒了自己；朗基努斯之槍失去，補完的棋盤大變。",
   "<span class=\"klabel\">伏筆</span>　明日香嘅價值感建基於駕駛，冇咗同步率就冇咗自己；朗基努斯之槍失去，補完棋盤大變。",
   "<span class=\"klabel\">伏笔</span>　明日香的价值感建基于驾驶，没了同步率就没了自己；朗基努斯之枪失去，补完的棋盘大变。",
-  "<span class=\"klabel\">Foreshadowing</span>　Asuka’s worth is built on piloting; without a sync rate she has no self. Losing the Lance of Longinus transforms the Instrumentality board.",
+  "<span class=\"klabel\">Foreshadowing</span>　Asuka’s worth is built on piloting; without a sync rate she has no self. Losing the Spear of Longinus transforms the Instrumentality board.",
   "<span class=\"klabel\">伏線</span>　アスカの価値は操縦の上に成り立っており、シンクロ率を失えば自分も失う。ロンギヌスの槍の喪失で補完の盤面が大きく変わる。",
   "<span class=\"klabel\">복선</span>　아스카의 가치는 조종 위에 세워져 있습니다. 싱크로율이 없으면 자기도 없습니다. 롱기누스의 창을 잃는 것은 인류보완의 판을 바꿉니다.",
   "<span class=\"klabel\">Presagios</span>　El valor de Asuka está construido sobre pilotar; sin tasa de sincronización no tiene yo. Perder la Lanza de Longinus transforma el tablero de la Complementación.",
@@ -1581,14 +1581,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "L’ép. 23 en une image : Armisael infecte l’Unité-00 ; Rei s’autodétruit pour sauver Shinji."
  ],
  "ep23.main": [
-  "<span class=\"klabel\">本集重點</span>　第十六使徒子宮天使侵蝕零號機，麗自爆救真嗣。之後出現的「新麗」沒有之前的記憶，真嗣意識到麗是複製人。律子崩潰，親手銷毀麗的備用身體給真嗣看。",
-  "<span class=\"klabel\">本集重點</span>　第十六使徒子宮天使侵蝕零號機，麗自爆救真嗣。之後出現嘅「新麗」冇晒之前記憶，真嗣意識到麗係複製人。律子崩潰，親手銷毀麗嘅備用身體俾真嗣睇。",
-  "<span class=\"klabel\">本集重点</span>　第十六使徒子宫天使侵蚀零号机，丽自爆救真嗣。之后出现的「新丽」没有之前的记忆，真嗣意识到丽是复制人。律子崩溃，亲手销毁丽的备用身体给真嗣看。",
-  "<span class=\"klabel\">Highlights</span>　Armisael, the Sixteenth Angel, infects Unit-00, and Rei self-destructs to save Shinji. The “new Rei” who appears afterwards has none of the old memories, and Shinji realises Rei is a clone. Ritsuko breaks down and destroys Rei’s spare bodies in front of him.",
-  "<span class=\"klabel\">本話の要点</span>　第16使徒アルミサエルが零号機を侵食し、レイはシンジを救うため自爆する。その後現れた「新しいレイ」には以前の記憶がなく、シンジはレイがクローンだと知る。リツコは崩壊し、レイの予備の体をシンジの前で破壊する。",
-  "<span class=\"klabel\">하이라이트</span>　제16사도 아르미사엘이 영호기를 감염시키고, 레이는 신지를 구하려 자폭합니다. 이후 나타난 ‘새 레이’에게는 옛 기억이 없고, 신지는 레이가 클론임을 깨닫습니다. 리츠코는 무너져 그의 앞에서 레이의 예비 몸들을 파괴합니다.",
-  "<span class=\"klabel\">Momentos clave</span>　Armisael, el Decimosexto Ángel, infecta la Unidad-00, y Rei se autodestruye para salvar a Shinji. La «nueva Rei» que aparece después no tiene ninguno de los recuerdos antiguos, y Shinji se da cuenta de que Rei es un clon. Ritsuko se derrumba y destruye los cuerpos de repuesto de Rei ante él.",
-  "<span class=\"klabel\">Moments clés</span>　Armisael, le Seizième Ange, infecte l’Unité-00, et Rei s’autodétruit pour sauver Shinji. La « nouvelle Rei » qui apparaît ensuite n’a aucun des anciens souvenirs, et Shinji réalise que Rei est un clone. Ritsuko s’effondre et détruit les corps de rechange de Rei devant lui."
+  "<span class=\"klabel\">本集重點</span>　第十六使徒子宮天使侵蝕零號機，麗自爆救真嗣。之後出現的「新麗」沒有之前的記憶，真嗣意識到麗是複製人。律子崩潰，當著真嗣與美里的面銷毀麗的備用身體。",
+  "<span class=\"klabel\">本集重點</span>　第十六使徒子宮天使侵蝕零號機，麗自爆救真嗣。之後出現嘅「新麗」冇晒之前記憶，真嗣意識到麗係複製人。律子崩潰，當住真嗣同美里嘅面銷毀麗嘅備用身體。",
+  "<span class=\"klabel\">本集重点</span>　第十六使徒子宫天使侵蚀零号机，丽自爆救真嗣。之后出现的「新丽」没有之前的记忆，真嗣意识到丽是复制人。律子崩溃，当着真嗣与美里的面销毁丽的备用身体。",
+  "<span class=\"klabel\">Highlights</span>　Armisael, the Sixteenth Angel, infects Unit-00, and Rei self-destructs to save Shinji. The “new Rei” who appears afterwards has none of the old memories, and Shinji realises Rei is a clone. Ritsuko breaks down and destroys Rei’s spare bodies in front of Shinji and Misato.",
+  "<span class=\"klabel\">本話の要点</span>　第16使徒アルミサエルが零号機を侵食し、レイはシンジを救うため自爆する。その後現れた「新しいレイ」には以前の記憶がなく、シンジはレイがクローンだと知る。リツコは崩壊し、レイの予備の体をシンジとミサトの前で破壊する。",
+  "<span class=\"klabel\">하이라이트</span>　제16사도 아르미사엘이 영호기를 감염시키고, 레이는 신지를 구하려 자폭합니다. 이후 나타난 ‘새 레이’에게는 옛 기억이 없고, 신지는 레이가 클론임을 깨닫습니다. 리츠코는 무너져 신지와 미사토 앞에서 레이의 예비 몸들을 파괴합니다.",
+  "<span class=\"klabel\">Momentos clave</span>　Armisael, el Decimosexto Ángel, infecta la Unidad-00, y Rei se autodestruye para salvar a Shinji. La «nueva Rei» que aparece después no tiene ninguno de los recuerdos antiguos, y Shinji se da cuenta de que Rei es un clon. Ritsuko se derrumba y destruye los cuerpos de repuesto de Rei ante Shinji y Misato.",
+  "<span class=\"klabel\">Moments clés</span>　Armisael, le Seizième Ange, infecte l’Unité-00, et Rei s’autodétruit pour sauver Shinji. La « nouvelle Rei » qui apparaît ensuite n’a aucun des anciens souvenirs, et Shinji réalise que Rei est un clone. Ritsuko s’effondre et détruit les corps de rechange de Rei devant Shinji et Misato."
  ],
  "ep23.fore": [
   "<span class=\"klabel\">伏筆</span>　麗第一次為自己的感情行動（自爆）；「連麗都可以被代替」是對真嗣的又一重擊。",
@@ -1651,9 +1651,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "L’ép. 24 en une image : Kaworu Nagisa, la seule personne qui accepte Shinji inconditionnellement — et le dernier Ange."
  ],
  "ep24.main": [
-  "<span class=\"klabel\">本集重點</span>　渚薰登場，唯一無條件接納真嗣、說「我喜歡你」的人。但他是最後使徒自由天使，目標是接觸地底的莉莉絲。薰發現那不是亞當後，選擇讓真嗣殺死自己。真嗣握住他，靜止了好幾分鐘才下手。",
-  "<span class=\"klabel\">本集重點</span>　渚薰登場，唯一無條件接納真嗣、講「我鍾意你」嘅人。但佢係最後使徒自由天使，目標係接觸地底莉莉絲。薰發現嗰個唔係亞當後，選擇俾真嗣殺死自己。真嗣揸住佢，靜止成分幾鐘先落手。",
-  "<span class=\"klabel\">本集重点</span>　渚薰登场，唯一无条件接纳真嗣、说「我喜欢你」的人。但他是最后使徒自由天使，目标是接触地底的莉莉丝。薰发现那不是亚当后，选择让真嗣杀死自己。真嗣握住他，静止了好几分钟才下手。",
+  "<span class=\"klabel\">本集重點</span>　渚薰登場，唯一無條件接納真嗣、說「我喜歡你」的人。但他是最後使徒自由天使，目標是接觸地底的莉莉絲。薰發現那不是亞當後，選擇讓真嗣殺死自己。真嗣握住他，靜止了約一分鐘才下手。",
+  "<span class=\"klabel\">本集重點</span>　渚薰登場，唯一無條件接納真嗣、講「我鍾意你」嘅人。但佢係最後使徒自由天使，目標係接觸地底莉莉絲。薰發現嗰個唔係亞當後，選擇俾真嗣殺死自己。真嗣揸住佢，靜止咗約一分鐘先落手。",
+  "<span class=\"klabel\">本集重点</span>　渚薰登场，唯一无条件接纳真嗣、说「我喜欢你」的人。但他是最后使徒自由天使，目标是接触地底的莉莉丝。薰发现那不是亚当后，选择让真嗣杀死自己。真嗣握住他，静止了约一分钟才下手。",
   "<span class=\"klabel\">Highlights</span>　Kaworu Nagisa arrives — the only person who accepts Shinji unconditionally and tells him “I love you”. But he is Tabris, the final Angel, come to make contact with Lilith underground. Finding it is not Adam, Kaworu chooses to let Shinji kill him. Shinji holds him, frozen, for over a minute before he can do it.",
   "<span class=\"klabel\">本話の要点</span>　渚カヲルが現れる。シンジを無条件に受け入れ「好きだよ」と言う唯一の存在。しかし彼は最後の使徒タブリスで、地下のリリスとの接触が目的だった。アダムではないと知ったカヲルは、シンジに自分を殺させることを選ぶ。シンジは彼を掴んだまま一分以上静止して、ようやく手を下す。",
   "<span class=\"klabel\">하이라이트</span>　나기사 카오루가 등장합니다 — 신지를 무조건 받아들이고 “좋아해”라고 말하는 유일한 사람. 그러나 그는 마지막 사도 타브리스로, 지하의 릴리스와 접촉하러 왔습니다. 그것이 아담이 아님을 알고, 카오루는 신지가 자신을 죽이도록 선택합니다. 신지는 1분 넘게 얼어붙은 채 그를 쥐고 있다가 실행합니다.",
@@ -1661,9 +1661,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span class=\"klabel\">Moments clés</span>　Kaworu Nagisa arrive — la seule personne qui accepte Shinji inconditionnellement et lui dit « Je t’aime ». Mais c’est Tabris, le dernier Ange, venu entrer en contact avec Lilith sous terre. Découvrant que ce n’est pas Adam, Kaworu choisit de laisser Shinji le tuer. Shinji le tient, figé, pendant plus d’une minute avant de pouvoir le faire."
  ],
  "ep24.fore": [
-  "<span class=\"klabel\">伏筆</span>　A.T. Field 是心之壁，薰親口講明；薰之死是壓垮真嗣的最後一根稻草，令補完聽起來很誘人。",
-  "<span class=\"klabel\">伏筆</span>　A.T. Field 係心之壁，薰親口講明；薰之死係壓垮真嗣嘅最後一根稻草，令補完聽落好誘人。",
-  "<span class=\"klabel\">伏笔</span>　A.T. Field 是心之壁，薰亲口讲明；薰之死是压垮真嗣的最后一根稻草，令补完听起来很诱人。",
+  "<span class=\"klabel\">伏筆</span>　A.T.力場 是心之壁，薰親口講明；薰之死是壓垮真嗣的最後一根稻草，令補完聽起來很誘人。",
+  "<span class=\"klabel\">伏筆</span>　A.T.力場 係心之壁，薰親口講明；薰之死係壓垮真嗣嘅最後一根稻草，令補完聽落好誘人。",
+  "<span class=\"klabel\">伏笔</span>　AT力场 是心之壁，薰亲口讲明；薰之死是压垮真嗣的最后一根稻草，令补完听起来很诱人。",
   "<span class=\"klabel\">Foreshadowing</span>　Kaworu says it outright: the A.T. Field is the wall of the heart. His death is the last straw that breaks Shinji — and makes Instrumentality sound tempting.",
   "<span class=\"klabel\">伏線</span>　A.T.フィールドは心の壁だとカヲル自身が明言する。彼の死はシンジを押し潰す最後の一押しとなり、補完が魅力的に聞こえるようになる。",
   "<span class=\"klabel\">복선</span>　카오루는 대놓고 말합니다. A.T. 필드는 마음의 벽이라고. 그의 죽음은 신지를 무너뜨리는 마지막 지푸라기이며, 인류보완을 유혹적으로 들리게 합니다.",

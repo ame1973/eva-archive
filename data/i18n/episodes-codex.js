@@ -167,7 +167,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Tokyo-3 · the fortress city",
   "第3新東京市・要塞都市",
   "제3신도쿄시・요새 도시",
-  "Tokyo-3 · la ciudad fortaleza",
+  "Tokio-3 · la ciudad fortaleza",
   "Tokyo-3 · la ville forteresse"
  ],
  "cx.gal4alt": [
@@ -177,7 +177,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Panorama of Tokyo-3: white towers, a lake and distant hills",
   "第3新東京市の全景：白い高層ビル群、湖、遠くの山々",
   "제3신도쿄시 파노라마: 흰 탑들, 호수, 먼 언덕",
-  "Panorama de Tokyo-3: torres blancas, un lago y colinas lejanas",
+  "Panorama de Tokio-3: torres blancas, un lago y colinas lejanas",
   "Panorama de Tokyo-3 : tours blanches, un lac et des collines lointaines"
  ],
  "cx.sachiel.name": [
@@ -211,9 +211,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Sachiel face à l’Unité-01 dans la ville de nuit"
  ],
  "cx.sachiel.desc": [
-  "人形使徒，雙臂有光槍、眼部射出十字爆炸光束，A.T. Field 強到常規武器無效。第一隻正式襲來的使徒，定下「使徒不是怪獸，是另一種生命」的基調。",
-  "人形使徒，雙臂有光槍、眼部射出十字爆炸光束，A.T. Field 強到常規武器無效。第一隻正式襲來嘅使徒，定下「使徒唔係怪獸，係另一種生命」嘅基調。",
-  "人形使徒，双臂有光枪、眼部射出十字爆炸光束，A.T. Field 强到常规武器无效。第一只正式袭来的使徒，定下「使徒不是怪兽，是另一种生命」的基调。",
+  "人形使徒，雙臂有光槍、眼部射出十字爆炸光束，A.T.力場 強到常規武器無效。第一隻正式襲來的使徒，定下「使徒不是怪獸，是另一種生命」的基調。",
+  "人形使徒，雙臂有光槍、眼部射出十字爆炸光束，A.T.力場 強到常規武器無效。第一隻正式襲來嘅使徒，定下「使徒唔係怪獸，係另一種生命」嘅基調。",
+  "人形使徒，双臂有光枪、眼部射出十字爆炸光束，AT力场 强到常规武器无效。第一只正式袭来的使徒，定下「使徒不是怪兽，是另一种生命」的基调。",
   "A humanoid Angel with lances of light in its arms and cross-shaped explosive beams from its eyes; its A.T. Field shrugs off conventional weapons. The first Angel to attack in earnest, it sets the tone: Angels are not monsters, but another form of life.",
   "人型の使徒。両腕に光の槍、目からは十字の爆発光線を放ち、A.T.フィールドは通常兵器を無効化する。最初に本格的に襲来した使徒で、「使徒は怪獣ではなく、別の生命」という基調を定めた。",
   "팔에 빛의 창을, 눈에서 십자형 폭발 빔을 쏘는 인간형 사도. A.T. 필드는 재래식 무기를 튕겨냅니다. 본격적으로 공격하는 첫 사도로, 톤을 정합니다. 사도는 괴물이 아니라 또 하나의 생명 형태입니다.",
@@ -221,9 +221,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Un Ange humanoïde avec des lances de lumière aux bras et des faisceaux explosifs en croix depuis les yeux ; son Champ A.T. repousse les armes conventionnelles. Premier Ange à attaquer pour de bon, il donne le ton : les Anges ne sont pas des monstres, mais une autre forme de vie."
  ],
  "cx.sachiel.spoil": [
-  "<b>死因／結局：</b>初號機暴走，撕開 A.T. Field、打碎核心；水天使最後自爆想與初號機同歸於盡，但初號機無事。",
-  "<b>死因／結局：</b>初號機暴走，撕開 A.T. Field、打碎核心；水天使最後自爆同初號機同歸於盡，但初號機冇事。",
-  "<b>死因／结局：</b>初号机暴走，撕开 A.T. Field、打碎核心；水天使最后自爆想与初号机同归于尽，但初号机无事。",
+  "<b>死因／結局：</b>初號機暴走，撕開 A.T.力場、打碎核心；水天使最後自爆想與初號機同歸於盡，但初號機無事。",
+  "<b>死因／結局：</b>初號機暴走，撕開 A.T.力場、打碎核心；水天使最後自爆同初號機同歸於盡，但初號機冇事。",
+  "<b>死因／结局：</b>初号机暴走，撕开 AT力场、打碎核心；水天使最后自爆想与初号机同归于尽，但初号机无事。",
   "<b>Death / fate:</b> Unit-01 goes berserk, tears through its A.T. Field and shatters its core; Sachiel self-destructs to take Unit-01 with it, but Unit-01 is unharmed.",
   "<b>死因・結末：</b>暴走した初号機がA.T.フィールドを引き裂きコアを砕く。サキエルは最後に自爆して道連れを図るが、初号機は無事だった。",
   "<b>죽음 / 운명:</b> 초호기가 폭주해 A.T. 필드를 찢고 코어를 부숩니다. 사키엘은 초호기를 함께 데려가려 자폭하지만 초호기는 무사합니다.",
@@ -274,7 +274,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>死因／結局：</b>真嗣違抗撤退命令衝上前，用高震動粒子刀刺入核心擊殺。東治與劍介在駕駛艙目睹全程。",
   "<b>死因／結局：</b>真嗣違抗撤退命令衝前，用高震動粒子刀刺入核心擊殺。東治同劍介喺駕駛艙目睹全程。",
   "<b>死因／结局：</b>真嗣违抗撤退命令冲上前，用高震动粒子刀刺入核心击杀。东治与剑介在驾驶舱目睹全程。",
-  "<b>Death / fate:</b> Shinji disobeys the retreat order, charges in and drives the progressive knife into its core. Toji and Kensuke watch it all from inside the entry plug.",
+  "<b>Death / fate:</b> Shinji disobeys the retreat order, charges in and drives the progressive knife into its core. Toji and Kensuke watch it all from inside the Entry Plug.",
   "<b>死因・結末：</b>シンジが撤退命令に背いて突っ込み、プログレッシブナイフをコアに突き立てて倒す。トウジとケンスケはエントリープラグの中で全てを目撃した。",
   "<b>죽음 / 운명:</b> 신지는 후퇴 명령을 어기고 돌진해 프로그레시브 나이프를 코어에 꽂습니다. 토지와 켄스케는 엔트리 플러그 안에서 전부 지켜봅니다.",
   "<b>Muerte / destino:</b> Shinji desobedece la orden de retirada, carga y clava el cuchillo progresivo en su núcleo. Toji y Kensuke lo ven todo desde dentro del Entry Plug.",
@@ -507,7 +507,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Matarael’s spider-like body hanging over Tokyo-3",
   "第3新東京市の上空に垂れるマトリエルの蜘蛛型の体",
   "제3신도쿄시 위에 매달린 마타라엘의 거미 같은 몸",
-  "El cuerpo arácnido de Matarael colgando sobre Tokyo-3",
+  "El cuerpo arácnido de Matarael colgando sobre Tokio-3",
   "Le corps arachnéen de Matarael suspendu au-dessus de Tokyo-3"
  ],
  "cx.matarael.desc": [
@@ -571,9 +571,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Un Ange géant en forme d’œil en orbite satellite qui laisse tomber des parties de lui-même comme bombes, puis plonge enfin de tout son corps en attaque suicide."
  ],
  "cx.sahaquiel.spoil": [
-  "<b>死因／結局：</b>三部 EVA 在地面展開 A.T. Field 接住它，真嗣刺穿核心。新劇場版《破》這一場升級成真嗣徒手接使徒。",
-  "<b>死因／結局：</b>三部 EVA 喺地面展開 A.T. Field 接住佢，真嗣刺穿核心。新劇場版《破》呢場升級成真嗣徒手接使徒。",
-  "<b>死因／结局：</b>三部 EVA 在地面展开 A.T. Field 接住它，真嗣刺穿核心。新剧场版《破》这一场升级成真嗣徒手接使徒。",
+  "<b>死因／結局：</b>三部 EVA 在地面展開 A.T.力場 接住它，真嗣刺穿核心。新劇場版《破》這一場升級成真嗣徒手接使徒。",
+  "<b>死因／結局：</b>三部 EVA 喺地面展開 A.T.力場 接住佢，真嗣刺穿核心。新劇場版《破》呢場升級成真嗣徒手接使徒。",
+  "<b>死因／结局：</b>三部 EVA 在地面展开 AT力场 接住它，真嗣刺穿核心。新剧场版《破》这一场升级成真嗣徒手接使徒。",
   "<b>Death / fate:</b> The three EVAs spread their A.T. Fields on the ground to catch it, and Shinji pierces its core. In Evangelion: 2.0 this becomes Shinji catching the Angel bare-handed.",
   "<b>死因・結末：</b>三機が地上でA.T.フィールドを展開して受け止め、シンジがコアを貫く。『破』ではシンジが素手で使徒を受け止める場面に格上げされる。",
   "<b>죽음 / 운명:</b> 세 EVA가 지상에서 A.T. 필드를 펼쳐 붙잡고, 신지가 코어를 꿰뚫습니다. 《에반게리온: 파》에서는 신지가 맨손으로 사도를 붙잡는 것으로 바뀝니다.",
@@ -724,7 +724,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>死因／結局：</b>真嗣不肯下手，源堂切換傀儡系統，初號機捏碎參號機駕駛艙。使徒死，但東治重傷截肢，父子決裂。",
   "<b>死因／結局：</b>真嗣唔肯落手，源堂切換傀儡系統，初號機捏碎參號機駕駛艙。使徒死，但東治重傷截肢，父子決裂。",
   "<b>死因／结局：</b>真嗣不肯下手，源堂切换傀儡系统，初号机捏碎三号机驾驶舱。使徒死，但东治重伤截肢，父子决裂。",
-  "<b>Death / fate:</b> Shinji cannot bring himself to fight; Gendo switches on the dummy system and Unit-01 crushes Unit-03’s entry plug. The Angel dies, but Toji is gravely hurt and loses a leg, and father and son break.",
+  "<b>Death / fate:</b> Shinji cannot bring himself to fight; Gendo switches on the Dummy System and Unit-01 crushes Unit-03’s Entry Plug. The Angel dies, but Toji is gravely hurt and loses a leg, and father and son break.",
   "<b>死因・結末：</b>シンジは戦えず、ゲンドウがダミーシステムに切り替え、初号機が参号機のエントリープラグを握り潰す。使徒は死ぬがトウジは重傷で脚を失い、父子は決裂した。",
   "<b>죽음 / 운명:</b> 신지는 차마 싸우지 못하고, 겐도는 더미 시스템을 켜 초호기가 3호기의 엔트리 플러그를 으깹니다. 사도는 죽지만 토지는 중상을 입고 다리를 잃으며, 부자는 깨집니다.",
   "<b>Muerte / destino:</b> Shinji no puede resolverse a luchar; Gendo activa el sistema Dummy y la Unidad-01 aplasta el Entry Plug de la Unidad-03. El Ángel muere, pero Toji queda gravemente herido y pierde una pierna, y padre e hijo se rompen.",
@@ -824,7 +824,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>死因／結局：</b>麗駕駛零號機投擲朗基努斯之槍，在軌道上擊殺鳥天使——但槍飛走，NERV 失去王牌。",
   "<b>死因／結局：</b>麗駕駛零號機投擲朗基努斯之槍，喺軌道上擊殺鳥天使——但槍飛走，NERV 失去王牌。",
   "<b>死因／结局：</b>丽驾驶零号机投掷朗基努斯之枪，在轨道上击杀鸟天使——但枪飞走，NERV 失去王牌。",
-  "<b>Death / fate:</b> Rei throws the Lance of Longinus from Unit-00 and kills Arael in orbit — but the Lance flies away, and NERV loses its trump card.",
+  "<b>Death / fate:</b> Rei throws the Spear of Longinus from Unit-00 and kills Arael in orbit — but the Lance flies away, and NERV loses its trump card.",
   "<b>死因・結末：</b>レイが零号機からロンギヌスの槍を投げ、軌道上のアラエルを倒す。しかし槍は飛び去り、ネルフは切り札を失った。",
   "<b>죽음 / 운명:</b> 레이는 영호기에서 롱기누스의 창을 던져 궤도의 아라엘을 죽입니다 — 그러나 창은 날아가고, 네르프는 비장의 카드를 잃습니다.",
   "<b>Muerte / destino:</b> Rei lanza la Lanza de Longinus desde la Unidad-00 y mata a Arael en órbita, pero la Lanza sale volando y NERV pierde su carta de triunfo.",
@@ -854,7 +854,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "子宮天使侵蝕零號機，麗在駕駛艙被融合",
   "子宮天使侵蝕零號機，麗喺駕駛艙被融合",
   "子宫天使侵蚀零号机，丽在驾驶舱被融合",
-  "Armisael infecting Unit-00, fusing with Rei in the entry plug",
+  "Armisael infecting Unit-00, fusing with Rei in the Entry Plug",
   "零号機を侵食し、エントリープラグのレイと融合するアルミサエル",
   "영호기를 감염시켜 엔트리 플러그의 레이와 융합하는 아르미사엘",
   "Armisael infectando la Unidad-00, fusionándose con Rei en el Entry Plug",
@@ -954,7 +954,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "莉莉絲被朗基努斯之槍釘在紅色十字架上",
   "莉莉絲被朗基努斯之槍釘喺紅色十字架上",
   "莉莉丝被朗基努斯之枪钉在红色十字架上",
-  "Lilith pinned to the red cross by the Lance of Longinus",
+  "Lilith pinned to the red cross by the Spear of Longinus",
   "ロンギヌスの槍で赤い十字架に磔にされたリリス",
   "롱기누스의 창에 붉은 십자가에 고정된 릴리스",
   "Lilith clavada a la cruz roja por la Lanza de Longinus",
@@ -1174,7 +1174,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>結局：</b>被傀儡系統操控的初號機捏碎駕駛艙摧毀。東治重傷截肢；新劇場版裡的明日香被封印多年。",
   "<b>結局：</b>被傀儡系統操控嘅初號機捏碎駕駛艙摧毀。東治重傷截肢；新劇場版入面嘅明日香被封印多年。",
   "<b>结局：</b>被傀儡系统操控的初号机捏碎驾驶舱摧毁。东治重伤截肢；新剧场版里的明日香被封印多年。",
-  "<b>Fate:</b> Destroyed when the dummy-system-controlled Unit-01 crushes its entry plug. Toji is gravely hurt and loses a leg; Asuka, in the Rebuild version, is sealed away for years.",
+  "<b>Fate:</b> Destroyed when the dummy-system-controlled Unit-01 crushes its Entry Plug. Toji is gravely hurt and loses a leg; Asuka, in the Rebuild version, is sealed away for years.",
   "<b>結末：</b>ダミーシステムに操られた初号機にエントリープラグを握り潰され破壊される。トウジは重傷で脚を失い、新劇場版のアスカは長年封印される。",
   "<b>운명:</b> 더미 시스템이 통제하는 초호기가 엔트리 플러그를 으깨며 파괴됩니다. 토지는 중상을 입고 다리를 잃습니다. 신극장판의 아스카는 수년간 봉인됩니다.",
   "<b>Destino:</b> destruida cuando la Unidad-01 controlada por el sistema Dummy aplasta su Entry Plug. Toji queda gravemente herido y pierde una pierna; Asuka, en la versión Rebuild, es sellada durante años.",
@@ -1211,14 +1211,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Gros plan de la tête de l’Unité-04 blanche"
  ],
  "cx.unit04.desc": [
-  "美國支部的銀白色機體，搭載實驗性 S² 機關。從未正式出場，只在對白中被提及。",
-  "美國支部嘅銀白色機體，搭載實驗性 S² 機關。從未正式出場，只喺對白中被提及。",
-  "美国支部的银白色机体，搭载实验性 S² 机关。从未正式出场，只在对白中被提及。",
-  "The silver-white unit at the US branch, fitted with an experimental S² engine. It never properly appears — only mentioned in dialogue.",
-  "アメリカ支部の銀白色の機体で、実験的なS²機関を搭載。正式には登場せず、台詞で言及されるのみ。",
-  "미국 지부의 은백색 기체로, 실험용 S² 기관을 탑재했습니다. 제대로 등장하지 않고 대사 속에서만 언급됩니다.",
-  "La unidad blanco plateado de la rama de EE. UU., equipada con un motor S² experimental. Nunca aparece propiamente: solo se menciona en diálogos.",
-  "L’unité blanc argenté de la branche américaine, équipée d’un moteur S² expérimental. Elle n’apparaît jamais vraiment — seulement mentionnée en dialogue."
+  "美國支部的銀白色機體，搭載實驗性 S² 機關。從未正式出場，只在對白中被提及。（從未清晰登場，本站不配圖，以免誤用其他機體圖片。）",
+  "美國支部嘅銀白色機體，搭載實驗性 S² 機關。從未正式出場，只喺對白中被提及。（從未清晰登場，本站唔配圖，以免誤用其他機體圖片。）",
+  "美国支部的银白色机体，搭载实验性 S² 机关。从未正式出场，只在对白中被提及。（从未清晰登场，本站不配图，以免误用其他机体图片。）",
+  "The silver-white unit at the US branch, fitted with an experimental S² engine. It never properly appears — only mentioned in dialogue. (It never clearly appears, so this site shows no image rather than misusing another unit’s.)",
+  "アメリカ支部の銀白色の機体で、実験的なS²機関を搭載。正式には登場せず、台詞で言及されるのみ。（はっきり登場しないため、他の機体の画像を誤用しないよう本站では画像を載せない。）",
+  "미국 지부의 은백색 기체로, 실험용 S² 기관을 탑재했습니다. 제대로 등장하지 않고 대사 속에서만 언급됩니다. (뚜렷이 등장하지 않으므로, 다른 기체 이미지를 잘못 쓰지 않도록 이 사이트는 이미지를 싣지 않습니다.)",
+  "La unidad blanco plateado de la rama de EE. UU., equipada con un motor S² experimental. Nunca aparece propiamente: solo se menciona en diálogos. (Nunca aparece con claridad, así que este sitio no muestra imagen para no usar la de otra unidad.)",
+  "L’unité blanc argenté de la branche américaine, équipée d’un moteur S² expérimental. Elle n’apparaît jamais vraiment — seulement mentionnée en dialogue. (Elle n’apparaît jamais clairement, donc ce site ne montre aucune image plutôt que d’utiliser celle d’une autre unité.)"
  ],
  "cx.unit04.spoil": [
   "<b>結局：</b>S² 機關啟動實驗失敗，連同整個美國支部一起消失。證明 S² 機關的危險，也推動參號機運來日本。",
@@ -1244,7 +1244,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Mass Production EVA · 駕駛員：傀儡系統 · 出場：舊劇場版",
   "Mass Production EVA · 駕駛員：傀儡系統 · 出場：舊劇場版",
   "Mass Production EVA · 驾驶员：傀儡系统 · 出场：旧剧场版",
-  "Mass Production EVA · Pilot: dummy system · Appears: The End of Evangelion",
+  "Mass Production EVA · Pilot: Dummy System · Appears: The End of Evangelion",
   "Mass Production EVA · パイロット：ダミーシステム · 登場：旧劇場版",
   "양산형 EVA・파일럿: 더미 시스템・등장: 《엔드 오브 에반게리온》",
   "EVA de producción en masa · Piloto: sistema Dummy · Aparece: The End of Evangelion",
@@ -1264,7 +1264,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "SEELE 建造的九部白色量產機，用薰的思考模式傀儡系統操控，搭載 S² 機關與仿朗基努斯之槍，可以再生。",
   "SEELE 建造嘅九部白色量產機，用薰嘅思考模式傀儡系統操控，搭載 S² 機關同仿朗基努斯之槍，可以再生。",
   "SEELE 建造的九部白色量产机，用薰的思考模式傀儡系统操控，搭载 S² 机关与仿朗基努斯之枪，可以再生。",
-  "Nine white units built by SEELE, controlled by dummy systems using Kaworu’s thought patterns, each with an S² engine and a replica Lance of Longinus. They can regenerate.",
+  "Nine white units built by SEELE, controlled by Dummy Systems using Kaworu’s thought patterns, each with an S² engine and a replica Spear of Longinus. They can regenerate.",
   "ゼーレが建造した9機の白い量産機。カヲルの思考パターンによるダミーシステムで操られ、S²機関とロンギヌスの槍の複製を搭載し、再生できる。",
   "제레가 건조한 흰 기체 아홉 기. 카오루의 사고 패턴을 쓰는 더미 시스템이 통제하며, 각자 S² 기관과 롱기누스의 창 복제품을 가집니다. 재생할 수 있습니다.",
   "Nueve unidades blancas construidas por SEELE, controladas por sistemas Dummy que usan los patrones de pensamiento de Kaworu, cada una con un motor S² y una réplica de la Lanza de Longinus. Pueden regenerarse.",
@@ -1307,7 +1307,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Mark.06 holding the Spear of Cassius before the Moon",
   "カシウスの槍を持ち月の前に浮かぶMark.06",
   "달 앞에서 카시우스의 창을 든 Mark.06",
-  "Mark.06 sosteniendo la Lanza de Cassius ante la Luna",
+  "Mark.06 sosteniendo la Lanza de Casio ante la Luna",
   "Mark.06 tenant la Lance de Cassius devant la Lune"
  ],
  "cx.mark06.desc": [
@@ -1317,7 +1317,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "A Rebuild unit, deep blue, built on the Moon with a halo above its head. Kaworu pilots it down from the Moon to stop Near Third Impact.",
   "新劇場版の機体。深い青で月で建造され、頭上に光輪を持つ。カヲルが操縦して月から降下し、ニア・サードインパクトを止める。",
   "달에서 건조된 짙은 파란 신극장판 기체로, 머리 위에 후광이 있습니다. 카오루가 이를 조종해 달에서 내려와 니어 서드 임팩트를 멈춥니다.",
-  "Una unidad Rebuild, azul oscuro, construida en la Luna con un halo sobre su cabeza. Kaworu la pilota desde la Luna para detener el Near Third Impact.",
+  "Una unidad Rebuild, azul oscuro, construida en la Luna con un halo sobre su cabeza. Kaworu la pilota desde la Luna para detener el Casi Tercer Impacto.",
   "Une unité Rebuild, bleu foncé, construite sur la Lune avec un halo au-dessus de sa tête. Kaworu la pilote depuis la Lune pour arrêter le Near Third Impact."
  ],
  "cx.mark06.spoil": [
@@ -1326,7 +1326,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>结局：</b>《Q》里它在地底与莉莉丝融合，被 13 号机斩首，释放出第十二使徒，触发第四次冲击的一环。",
   "<b>Fate:</b> In Evangelion: 3.0 it lies fused with Lilith underground; Unit-13 beheads it, releasing the Twelfth Angel as one link in triggering Fourth Impact.",
   "<b>結末：</b>『Q』では地下でリリスと融合しており、13号機に首を斬られて第12使徒を解放し、フォースインパクト発動の一環となる。",
-  "<b>운명:</b> 《에반게리온: Q》에서는 지하에서 릴리스와 융합한 채 누워 있습니다. EVA-13이 그 목을 베어 제12사도를 풀어놓으며, 포스 임팩트를 일으키는 한 고리가 됩니다.",
+  "<b>운명:</b> 《에반게리온: Q》에서는 지하에서 릴리스와 융합한 채 누워 있습니다. 13호기이 그 목을 베어 제12사도를 풀어놓으며, 포스 임팩트를 일으키는 한 고리가 됩니다.",
   "<b>Destino:</b> en Evangelion: 3.0 yace fusionada con Lilith bajo tierra; la Unidad-13 la decapita, liberando al Duodécimo Ángel como un eslabón para desencadenar el Fourth Impact.",
   "<b>Destin :</b> dans Evangelion: 3.0, elle gît fusionnée avec Lilith sous terre ; l’Unité-13 la décapite, libérant le Douzième Ange comme un maillon pour déclencher le Fourth Impact."
  ],
@@ -1386,7 +1386,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "13 号机",
   "Unit-13",
   "13号機",
-  "EVA-13",
+  "13호기",
   "Unidad-13",
   "Unité-13"
  ],
@@ -1396,7 +1396,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "EVA-13 · 驾驶员：真嗣＋薰（双驾驶） · 出场：新剧场版《Q》《终》",
   "EVA-13 · Pilots: Shinji + Kaworu (dual) · Appears: Evangelion: 3.0 / 3.0+1.0",
   "EVA-13 · パイロット：シンジ＋カヲル（複座） · 登場：新劇場版『Q』『シン・エヴァ』",
-  "EVA-13・파일럿: 신지 + 카오루 (복좌)・등장: 《에반게리온: Q》 / 《신 에반게리온 극장판》",
+  "13호기・파일럿: 신지 + 카오루 (복좌)・등장: 《에반게리온: Q》 / 《신 에반게리온 극장판》",
   "EVA-13 · Pilotos: Shinji + Kaworu (doble) · Aparece: Evangelion: 3.0 / 3.0+1.0",
   "EVA-13 · Pilotes : Shinji + Kaworu (double) · Apparition : Evangelion: 3.0 / 3.0+1.0"
  ],
@@ -1406,7 +1406,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "13 号机在地底拔出双枪发出强光",
   "Unit-13 pulling out the two spears underground, glowing",
   "地下で二本の槍を引き抜き発光する13号機",
-  "빛나며 지하의 창 두 개를 뽑는 EVA-13",
+  "빛나며 지하의 창 두 개를 뽑는 13호기",
   "La Unidad-13 extrayendo las dos lanzas bajo tierra, brillando",
   "L’Unité-13 arrachant les deux lances sous terre, brillant"
  ],
@@ -1426,7 +1426,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>结局：</b>拔枪触发第四次冲击，薰代真嗣死。《终》源堂驾驶 13 号机与真嗣在负宇宙对话，最后随改写的世界消失。",
   "<b>Fate:</b> Pulling the spears triggers Fourth Impact and Kaworu dies in Shinji’s place. In Evangelion: 3.0+1.0 Gendo pilots Unit-13 to talk with Shinji in the Minus Universe; it vanishes as the world is rewritten.",
   "<b>結末：</b>槍を引き抜いたことでフォースインパクトが発動し、カヲルがシンジの身代わりに死ぬ。『シン・エヴァ』ではゲンドウが13号機でマイナス宇宙にてシンジと対話し、世界の書き換えと共に消える。",
-  "<b>운명:</b> 창을 뽑으면 포스 임팩트가 일어나고 카오루는 신지 대신 죽습니다. 《신 에반게리온 극장판》에서는 겐도가 EVA-13을 조종해 마이너스 우주에서 신지와 이야기합니다. 세계가 다시 쓰이며 사라집니다.",
+  "<b>운명:</b> 창을 뽑으면 포스 임팩트가 일어나고 카오루는 신지 대신 죽습니다. 《신 에반게리온 극장판》에서는 겐도가 13호기을 조종해 마이너스 우주에서 신지와 이야기합니다. 세계가 다시 쓰이며 사라집니다.",
   "<b>Destino:</b> extraer las lanzas desencadena el Fourth Impact y Kaworu muere en lugar de Shinji. En Evangelion: 3.0+1.0 Gendo pilota la Unidad-13 para hablar con Shinji en el Universo Minus; desaparece cuando el mundo es reescrito.",
   "<b>Destin :</b> arracher les lances déclenche le Fourth Impact et Kaworu meurt à la place de Shinji. Dans Evangelion: 3.0+1.0, Gendo pilote l’Unité-13 pour parler à Shinji dans l’Univers Minus ; elle disparaît quand le monde est réécrit."
  ],
@@ -1597,7 +1597,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Special agency · Commander: Gendo Ikari · HQ: beneath Tokyo-3",
   "特務機関 · 司令：碇ゲンドウ · 本部：第3新東京市地下",
   "특무 기관・사령관: 이카리 겐도・본부: 제3신도쿄시 지하",
-  "Agencia especial · Comandante: Gendo Ikari · Cuartel: bajo Tokyo-3",
+  "Agencia especial · Comandante: Gendo Ikari · Cuartel: bajo Tokio-3",
   "Agence spéciale · Commandant : Gendo Ikari · QG : sous Tokyo-3"
  ],
  "cx.nerv.alt": [
@@ -1647,7 +1647,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Tie: Tokyo-3 ›",
   "関係：第3新東京市 ›",
   "관계: 제3신도쿄시 ›",
-  "Vínculo: Tokyo-3 ›",
+  "Vínculo: Tokio-3 ›",
   "Lien : Tokyo-3 ›"
  ],
  "cx.nerv.rel3": [
@@ -1707,7 +1707,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "German for “will”. Founded after Near Third Impact by former NERV members — Misato, Ritsuko, Asuka and others — to stop NERV completing Instrumentality and to protect surviving humanity. Its flagship, the aerial battleship AAA Wunder, is itself a giant EVA-class weapon.",
   "ドイツ語で「意志」の意。ニア・サードインパクト後、ミサト、リツコ、アスカら元ネルフメンバーが設立した組織で、ネルフの補完阻止と生存人類の保護が任務。旗艦の空中戦艦AAAヴンダー自体が巨大なエヴァ級兵器。",
   "독일어로 ‘의지’. 니어 서드 임팩트 이후 전 네르프 구성원 — 미사토, 리츠코, 아스카 등 — 이 네르프의 인류보완 완성을 막고 살아남은 인류를 지키기 위해 세웠습니다. 기함인 공중 전함 AAA 분더 자체가 거대한 EVA급 병기입니다.",
-  "En alemán, «voluntad». Fundada tras el Near Third Impact por antiguos miembros de NERV —Misato, Ritsuko, Asuka y otros— para impedir que NERV complete la Complementación y proteger a la humanidad superviviente. Su buque insignia, el acorazado aéreo AAA Wunder, es en sí un arma gigante de clase EVA.",
+  "En alemán, «voluntad». Fundada tras el Casi Tercer Impacto por antiguos miembros de NERV —Misato, Ritsuko, Asuka y otros— para impedir que NERV complete la Complementación y proteger a la humanidad superviviente. Su buque insignia, el acorazado aéreo AAA Wunder, es en sí un arma gigante de clase EVA.",
   "En allemand, « volonté ». Fondée après le Near Third Impact par d’anciens membres de NERV — Misato, Ritsuko, Asuka et d’autres — pour empêcher NERV d’achever la Complémentarité et protéger l’humanité survivante. Son navire amiral, le cuirassé aérien AAA Wunder, est lui-même une arme géante de classe EVA."
  ],
  "cx.wille.spoil": [
@@ -1756,7 +1756,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "战略自卫队／联合国军",
   "JSSDF / UN Forces",
   "戦略自衛隊／国連軍",
-  "자위대 / 유엔군",
+  "전략자위대 / 유엔군",
   "JSSDF / Fuerzas de la ONU",
   "JSSDF / Forces de l’ONU"
  ],
@@ -1776,14 +1776,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "旧剧场版战略自卫队士兵攻入 NERV 走廊",
   "JSSDF soldiers storming a NERV corridor in The End of Evangelion",
   "旧劇場版でネルフの通路へ攻め込む戦略自衛隊の兵士",
-  "《엔드 오브 에반게리온》에서 네르프 복도를 습격하는 자위대 병사들",
+  "《엔드 오브 에반게리온》에서 네르프 복도를 습격하는 전략자위대 병사들",
   "Soldados de la JSSDF asaltando un pasillo de NERV en The End of Evangelion",
   "Soldats de la JSSDF prenant d’assaut un couloir de NERV dans The End of Evangelion"
  ],
  "cx.jsdf.desc": [
-  "人類的常規軍隊。使徒有 A.T. Field，常規武器完全無效，所以軍隊在 EVA 面前只是觀眾與消耗品——這個設定本身就是對「大人用武力解決問題」的諷刺。TV 第 7 話的 JET ALONE 就是軍方想奪回主導權的嘗試。",
-  "人類嘅常規軍隊。使徒有 A.T. Field，常規武器完全無效，所以軍隊喺 EVA 面前只係觀眾同消耗品——呢個設定本身就係對「大人用武力解決問題」嘅諷刺。TV 第 7 話嘅 JET ALONE 就係軍方想奪回主導權嘅嘗試。",
-  "人类的常规军队。使徒有 A.T. Field，常规武器完全无效，所以军队在 EVA 面前只是观众与消耗品——这个设定本身就是对「大人用武力解决问题」的讽刺。TV 第 7 话的 JET ALONE 就是军方想夺回主导权的尝试。",
+  "人類的常規軍隊。使徒有 A.T.力場，常規武器完全無效，所以軍隊在 EVA 面前只是觀眾與消耗品——這個設定本身就是對「大人用武力解決問題」的諷刺。TV 第 7 話的 JET ALONE 就是軍方想奪回主導權的嘗試。",
+  "人類嘅常規軍隊。使徒有 A.T.力場，常規武器完全無效，所以軍隊喺 EVA 面前只係觀眾同消耗品——呢個設定本身就係對「大人用武力解決問題」嘅諷刺。TV 第 7 話嘅 JET ALONE 就係軍方想奪回主導權嘅嘗試。",
+  "人类的常规军队。使徒有 AT力场，常规武器完全无效，所以军队在 EVA 面前只是观众与消耗品——这个设定本身就是对「大人用武力解决问题」的讽刺。TV 第 7 话的 JET ALONE 就是军方想夺回主导权的尝试。",
   "Humanity’s conventional armies. Angels have A.T. Fields, against which conventional weapons are useless, so before an EVA the military are only spectators and expendables — a setup that itself satirises “adults solving problems with force”. JET ALONE in TV ep. 7 is the military’s attempt to take back the initiative.",
   "人類の通常軍隊。使徒にはA.T.フィールドがあり通常兵器は無効なため、エヴァの前では軍隊は観客であり消耗品にすぎない。この設定自体が「大人が武力で問題を解決する」ことへの風刺。TV第7話のJET ALONEは軍が主導権を取り戻そうとする試み。",
   "인류의 재래식 군대입니다. 사도에게는 A.T. 필드가 있어 재래식 무기가 쓸모없으므로, EVA 앞에서는 군대가 구경꾼이자 소모품일 뿐입니다 — 이 설정 자체가 ‘어른들이 힘으로 문제를 해결하려는 것’을 풍자합니다. TV 7화의 제트 얼론은 군대가 주도권을 되찾으려는 시도입니다.",
@@ -1796,7 +1796,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>关系与结局：</b>旧剧场版 SEELE 煽动日本政府，战略自卫队攻入 NERV 见人就杀，是全作最赤裸的人类自相残杀——使徒打完，人类自己打自己。明日香一个人打赢整队军队，却输给量产机。",
   "<b>Ties &amp; fate:</b> In The End of Evangelion SEELE incites the Japanese government and the JSSDF storms NERV, killing on sight — the work’s most naked scene of humans slaughtering humans: the Angels are done, so humanity fights itself. Asuka alone defeats the whole army, then loses to the Mass Production EVAs.",
   "<b>関係と結末：</b>旧劇場版ではゼーレに煽られた日本政府のもと、戦略自衛隊がネルフへ攻め込み、見境なく殺戮する。使徒との戦いが終わり、人類同士が戦う最も露骨な場面。アスカは一人で軍隊全体に勝ちながら、量産機に敗れる。",
-  "<b>관계・운명:</b> 《엔드 오브 에반게리온》에서 제레는 일본 정부를 선동하고 자위대가 네르프를 습격해 보는 대로 죽입니다 — 인간이 인간을 학살하는 작품에서 가장 노골적인 장면입니다. 사도는 끝났으니 인류가 서로 싸우는 것입니다. 아스카 혼자 군대 전체를 물리친 뒤 양산형 EVA에 집니다.",
+  "<b>관계・운명:</b> 《엔드 오브 에반게리온》에서 제레는 일본 정부를 선동하고 전략자위대가 네르프를 습격해 보는 대로 죽입니다 — 인간이 인간을 학살하는 작품에서 가장 노골적인 장면입니다. 사도는 끝났으니 인류가 서로 싸우는 것입니다. 아스카 혼자 군대 전체를 물리친 뒤 양산형 EVA에 집니다.",
   "<b>Vínculos y destino:</b> en The End of Evangelion SEELE incita al gobierno japonés y la JSSDF asalta NERV, matando a la vista: la escena más desnuda de la obra de humanos masacrando humanos: los Ángeles terminaron, así que la humanidad lucha consigo misma. Asuka sola derrota a todo el ejército y luego pierde ante las EVA de producción en masa.",
   "<b>Liens et destin :</b> dans The End of Evangelion, SEELE incite le gouvernement japonais et la JSSDF prend NERV d’assaut, tuant à vue — la scène la plus nue de l’œuvre d’humains massacrant des humains : les Anges sont finis, alors l’humanité se bat contre elle-même. Asuka seule bat toute l’armée, puis perd face aux EVA de production de masse."
  ],
@@ -1827,7 +1827,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Tokyo-3",
   "第3新東京市",
   "제3신도쿄시",
-  "Tokyo-3",
+  "Tokio-3",
   "Tokyo-3"
  ],
  "cx.tokyo3.meta": [
@@ -1837,7 +1837,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Tokyo-3 · Fortress city · Around Lake Ashi, Hakone",
   "Tokyo-3 · 要塞都市 · 箱根・芦ノ湖一帯",
   "제3신도쿄시・요새 도시・하코네 아시노호 주변",
-  "Tokyo-3 · Ciudad fortaleza · Alrededor del lago Ashi, Hakone",
+  "Tokio-3 · Ciudad fortaleza · Alrededor del lago Ashi, Hakone",
   "Tokyo-3 · Ville forteresse · Autour du lac Ashi, Hakone"
  ],
  "cx.tokyo3.alt": [
@@ -1847,7 +1847,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Panorama of Tokyo-3: white towers, a lake and distant hills",
   "第3新東京市の全景：白い高層ビル群、湖、遠くの山々",
   "제3신도쿄시 파노라마: 흰 탑들, 호수, 먼 언덕",
-  "Panorama de Tokyo-3: torres blancas, un lago y colinas lejanas",
+  "Panorama de Tokio-3: torres blancas, un lago y colinas lejanas",
   "Panorama de Tokyo-3 : tours blanches, un lac et des collines lointaines"
  ],
  "cx.tokyo3.desc": [
@@ -1864,20 +1864,20 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>關係與結局：</b>城市正下方就是 GeoFront 與 NERV 總部，選址根本不是為市民，是為守住地底的莉莉絲。力天使戰之後城市大半被毀，居民撤離；舊劇場版整個城市連同 GeoFront 被掀起、化為廢墟。新劇場版《終》第三新東京市遺跡是最終決戰舞台。",
   "<b>關係與結局：</b>城市正下方就係 GeoFront 同 NERV 總部，揀址根本唔係為市民，係為守住地底嘅莉莉絲。力天使戰之後城市大半被毀，居民撤離；舊劇場版成個城市連同 GeoFront 被掀起、化為廢墟。新劇場版《終》第三新東京市遺跡係最終決戰舞台。",
   "<b>关系与结局：</b>城市正下方就是 GeoFront 与 NERV 总部，选址根本不是为市民，是为守住地底的莉莉丝。力天使战之后城市大半被毁，居民撤离；旧剧场版整个城市连同 GeoFront 被掀起、化为废墟。新剧场版《终》第三新东京市遗迹是最终决战舞台。",
-  "<b>Ties &amp; fate:</b> Directly beneath the city lie the GeoFront and NERV HQ; the site was never chosen for its citizens, but to guard Lilith underground. After the Zeruel battle most of the city is destroyed and residents evacuated; in The End of Evangelion the whole city is torn up with the GeoFront and left in ruins. In Evangelion: 3.0+1.0 its remains are the final battlefield.",
+  "<b>Ties &amp; fate:</b> Directly beneath the city lie the Geofront and NERV HQ; the site was never chosen for its citizens, but to guard Lilith underground. After the Zeruel battle most of the city is destroyed and residents evacuated; in The End of Evangelion the whole city is torn up with the Geofront and left in ruins. In Evangelion: 3.0+1.0 its remains are the final battlefield.",
   "<b>関係と結末：</b>都市の真下にはジオフロントとネルフ本部があり、立地は市民のためではなく地下のリリスを守るためだった。ゼルエル戦の後、都市の大半は破壊され住民は避難する。旧劇場版ではジオフロントごと掀り上げられ廃墟となり、『シン・エヴァ』ではその遺跡が最終決戦の舞台になる。",
   "<b>관계・운명:</b> 도시 바로 아래에는 지오프론트와 네르프 본부가 있습니다. 이 부지는 시민을 위해서가 아니라 지하의 릴리스를 지키기 위해 선택됐습니다. 제르엘전 이후 도시 대부분이 파괴되고 주민은 대피합니다. 《엔드 오브 에반게리온》에서는 도시 전체가 지오프론트와 함께 뜯겨 폐허가 됩니다. 《신 에반게리온 극장판》에서는 그 잔해가 최후의 전장입니다.",
-  "<b>Vínculos y destino:</b> directamente bajo la ciudad están el GeoFront y el cuartel de NERV; el sitio nunca se eligió por sus ciudadanos, sino para guardar a Lilith bajo tierra. Tras la batalla contra Zeruel la mayor parte de la ciudad queda destruida y los residentes evacuados; en The End of Evangelion toda la ciudad es arrancada con el GeoFront y queda en ruinas. En Evangelion: 3.0+1.0 sus restos son el campo de batalla final.",
+  "<b>Vínculos y destino:</b> directamente bajo la ciudad están el Geofront y el cuartel de NERV; el sitio nunca se eligió por sus ciudadanos, sino para guardar a Lilith bajo tierra. Tras la batalla contra Zeruel la mayor parte de la ciudad queda destruida y los residentes evacuados; en The End of Evangelion toda la ciudad es arrancada con el Geofront y queda en ruinas. En Evangelion: 3.0+1.0 sus restos son el campo de batalla final.",
   "<b>Liens et destin :</b> directement sous la ville se trouvent le Géofront et le QG de NERV ; le site n’a jamais été choisi pour ses citoyens, mais pour garder Lilith sous terre. Après la bataille contre Zeruel, la majeure partie de la ville est détruite et les résidents évacués ; dans The End of Evangelion, toute la ville est arrachée avec le Géofront et laissée en ruines. Dans Evangelion: 3.0+1.0, ses restes sont le champ de bataille final."
  ],
  "cx.tokyo3.rel1": [
   "關係：正下方 GeoFront ›",
   "關係：正下方 GeoFront ›",
   "关系：正下方 GeoFront ›",
-  "Tie: GeoFront directly below ›",
+  "Tie: Geofront directly below ›",
   "関係：真下のジオフロント ›",
   "관계: 바로 아래 지오프론트 ›",
-  "Vínculo: GeoFront directamente debajo ›",
+  "Vínculo: Geofront directamente debajo ›",
   "Lien : Géofront directement en dessous ›"
  ],
  "cx.tokyo3.rel2": [
@@ -1904,10 +1904,10 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "GeoFront",
   "GeoFront",
   "GeoFront",
-  "GeoFront",
+  "Geofront",
   "ジオフロント",
   "지오프론트",
-  "GeoFront",
+  "Geofront",
   "Géofront"
  ],
  "cx.geofront.meta": [
@@ -1924,10 +1924,10 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "GeoFront 內部：第三新東京市建築倒懸在地下空洞天花，陽光由地面灑落",
   "GeoFront 內部：第三新東京市建築物倒懸喺地下空洞天花，陽光由地面灑落",
   "GeoFront 内部：第三新东京市建筑倒悬在地下空洞天花，阳光由地面洒落",
-  "Inside the GeoFront: Tokyo-3 buildings hang from the cavern ceiling, sunlight falling from above",
+  "Inside the Geofront: Tokyo-3 buildings hang from the cavern ceiling, sunlight falling from above",
   "ジオフロント内部：天井に逆さに垂れる第3新東京市のビル、地上から差す陽光",
   "지오프론트 내부: 제3신도쿄시 건물이 동굴 천장에 매달리고 위에서 햇빛이 떨어진다",
-  "Dentro del GeoFront: edificios de Tokyo-3 cuelgan del techo de la caverna, luz solar cayendo desde arriba",
+  "Dentro del Geofront: edificios de Tokio-3 cuelgan del techo de la caverna, luz solar cayendo desde arriba",
   "Dans le Géofront : les bâtiments de Tokyo-3 pendent du plafond de la caverne, la lumière du soleil tombant d’en haut"
  ],
  "cx.geofront.desc": [
@@ -1937,17 +1937,17 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "The vast cavern beneath Tokyo-3, with forests, a lake and city buildings hanging upside down from its ceiling; NERV HQ’s pyramid stands at its centre. The shock of first seeing it is EVA world-building’s signature: the whole city is only a lid over the secret below.",
   "第3新東京市の地下にある巨大空洞。森林と湖があり、天井には都市のビルが逆さに垂れる。中央にはネルフ本部のピラミッド。初めて見たときの衝撃はエヴァの世界観の看板であり、都市全体が地下の秘密を覆う蓋にすぎないと分かる。",
   "제3신도쿄시 아래 거대한 동굴로, 숲과 호수가 있고 도시 건물이 천장에 거꾸로 매달려 있습니다. 네르프 본부의 피라미드가 중심에 서 있습니다. 처음 보는 충격은 EVA 세계관의 서명입니다. 도시 전체가 아래 비밀 위의 뚜껑일 뿐입니다.",
-  "La vasta caverna bajo Tokyo-3, con bosques, un lago y edificios de la ciudad colgando boca abajo de su techo; la pirámide del cuartel de NERV se alza en su centro. El impacto de verla por primera vez es la firma de la construcción de mundo de EVA: toda la ciudad es solo una tapa sobre el secreto de abajo.",
+  "La vasta caverna bajo Tokio-3, con bosques, un lago y edificios de la ciudad colgando boca abajo de su techo; la pirámide del cuartel de NERV se alza en su centro. El impacto de verla por primera vez es la firma de la construcción de mundo de EVA: toda la ciudad es solo una tapa sobre el secreto de abajo.",
   "La vaste caverne sous Tokyo-3, avec forêts, un lac et des bâtiments de la ville pendant à l’envers de son plafond ; la pyramide du QG de NERV se dresse en son centre. Le choc de la voir pour la première fois est la signature du world-building d’EVA : toute la ville n’est qu’un couvercle sur le secret en dessous."
  ],
  "cx.geofront.spoil": [
   "<b>關係與結局：</b>GeoFront 本身就是莉莉絲墜落地球時的「黑之月」卵殼。換句話講，人類住在使徒之母的蛋裡打使徒。舊劇場版黑之月升空、GeoFront 崩塌；新劇場版 GeoFront 在《Q》之後變成紅色荒原的一部分。",
   "<b>關係與結局：</b>GeoFront 本身就係莉莉絲墜落地球時嘅「黑之月」卵殼。換句話講，人類住喺使徒之母嘅蛋入面打使徒。舊劇場版黑之月升空、GeoFront 崩塌；新劇場版 GeoFront 喺《Q》之後變成紅色荒原嘅一部分。",
   "<b>关系与结局：</b>GeoFront 本身就是莉莉丝坠落地球时的「黑之月」卵壳。换句话讲，人类住在使徒之母的蛋里打使徒。旧剧场版黑之月升空、GeoFront 崩塌；新剧场版 GeoFront 在《Q》之后变成红色荒原的一部分。",
-  "<b>Ties &amp; fate:</b> The GeoFront is itself the eggshell of the “Black Moon” that brought Lilith to Earth — humanity lives inside the egg of the Angels’ mother while fighting Angels. In The End of Evangelion the Black Moon rises and the GeoFront collapses; in the Rebuild films, after Evangelion: 3.0, it becomes part of the red wasteland.",
+  "<b>Ties &amp; fate:</b> The Geofront is itself the eggshell of the “Black Moon” that brought Lilith to Earth — humanity lives inside the egg of the Angels’ mother while fighting Angels. In The End of Evangelion the Black Moon rises and the Geofront collapses; in the Rebuild films, after Evangelion: 3.0, it becomes part of the red wasteland.",
   "<b>関係と結末：</b>ジオフロント自体がリリスを地球へ運んだ「黒き月」の卵殻であり、人類は使徒の母の卵の中で使徒と戦っている。旧劇場版では黒き月が浮上しジオフロントは崩壊する。新劇場版では『Q』の後、赤い荒野の一部となる。",
   "<b>관계・운명:</b> 지오프론트 자체가 릴리스를 지구로 데려온 ‘검은 달’의 알껍데기입니다 — 인류는 사도의 어머니의 알 안에서 살면서 사도와 싸웁니다. 《엔드 오브 에반게리온》에서는 검은 달이 떠오르고 지오프론트가 무너집니다. 신극장판에서는 《Q》 이후 붉은 황무지의 일부가 됩니다.",
-  "<b>Vínculos y destino:</b> el GeoFront es en sí la cáscara de huevo de la «Luna Negra» que trajo a Lilith a la Tierra: la humanidad vive dentro del huevo de la madre de los Ángeles mientras lucha contra Ángeles. En The End of Evangelion la Luna Negra se eleva y el GeoFront colapsa; en las películas Rebuild, tras Evangelion: 3.0, se convierte en parte del páramo rojo.",
+  "<b>Vínculos y destino:</b> el Geofront es en sí la cáscara de huevo de la «Luna Negra» que trajo a Lilith a la Tierra: la humanidad vive dentro del huevo de la madre de los Ángeles mientras lucha contra Ángeles. En The End of Evangelion la Luna Negra se eleva y el Geofront colapsa; en las películas Rebuild, tras Evangelion: 3.0, se convierte en parte del páramo rojo.",
   "<b>Liens et destin :</b> le Géofront est lui-même la coquille d’œuf de la « Lune Noire » qui a amené Lilith sur Terre — l’humanité vit dans l’œuf de la mère des Anges tout en combattant les Anges. Dans The End of Evangelion, la Lune Noire s’élève et le Géofront s’effondre ; dans les films Rebuild, après Evangelion: 3.0, il devient partie du désert rouge."
  ],
  "cx.geofront.rel1": [
@@ -1957,7 +1957,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Tie: Tokyo-3 above ›",
   "関係：地上の第3新東京市 ›",
   "관계: 위의 제3신도쿄시 ›",
-  "Vínculo: Tokyo-3 encima ›",
+  "Vínculo: Tokio-3 encima ›",
   "Lien : Tokyo-3 au-dessus ›"
  ],
  "cx.geofront.rel2": [
@@ -2014,7 +2014,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "NERV 總部最底層、連美里都沒有權限進入的禁區。加持帶美里潛入，才揭曉這裡收埋著被朗基努斯之槍釘在十字架上的巨大白色生命體——美里一直以為是亞當，其實是<b>莉莉絲</b>。",
   "NERV 總部最底層、連美里都冇權限入嘅禁區。加持帶美里潛入，先揭曉呢度收埋住被朗基努斯之槍釘喺十字架上嘅巨大白色生命體——美里一直以為係亞當，其實係<b>莉莉絲</b>。",
   "NERV 总部最底层、连美里都没有权限进入的禁区。加持带美里潜入，才揭晓这里收埋着被朗基努斯之枪钉在十字架上的巨大白色生命体——美里一直以为是亚当，其实是<b>莉莉丝</b>。",
-  "The lowest level of NERV HQ, a restricted area even Misato has no clearance for. Kaji sneaks her in and reveals what is kept here: a giant white being pinned to a cross by the Lance of Longinus — which Misato had always believed was Adam, but is in fact <b>Lilith</b>.",
+  "The lowest level of NERV HQ, a restricted area even Misato has no clearance for. Kaji sneaks her in and reveals what is kept here: a giant white being pinned to a cross by the Spear of Longinus — which Misato had always believed was Adam, but is in fact <b>Lilith</b>.",
   "ネルフ本部の最下層で、ミサトですら権限のない立入禁止区域。加持が彼女を忍び込ませて明かしたのは、ロンギヌスの槍で十字架に磔にされた巨大な白い生命体だった。ミサトはずっとアダムだと思っていたが、実は<b>リリス</b>である。",
   "네르프 본부의 가장 낮은 층으로, 미사토조차 권한이 없는 제한 구역입니다. 카지는 몰래 그녀를 데려가 여기 보관된 것을 보여줍니다. 롱기누스의 창에 십자가에 고정된 거대한 흰 존재 — 미사토는 줄곧 아담인 줄 알았지만 사실은 <b>릴리스</b>입니다.",
   "El nivel más bajo del cuartel de NERV, una zona restringida para la que ni Misato tiene autorización. Kaji la mete a escondidas y le revela lo que se guarda aquí: un ser blanco gigante clavado a una cruz por la Lanza de Longinus, que Misato siempre creyó que era Adán, pero en realidad es <b>Lilith</b>.",
@@ -2054,10 +2054,10 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "關係：GeoFront 深處 ›",
   "關係：GeoFront 深處 ›",
   "关系：GeoFront 深处 ›",
-  "Tie: depths of the GeoFront ›",
+  "Tie: depths of the Geofront ›",
   "関係：ジオフロント深部 ›",
   "관계: 지오프론트 깊은 곳 ›",
-  "Vínculo: profundidades del GeoFront ›",
+  "Vínculo: profundidades del Geofront ›",
   "Lien : profondeurs du Géofront ›"
  ],
  "cx.lcl.name": [
@@ -2094,7 +2094,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "LCL 是駕駛艙裡的液體、生命之源。補完啟動時全人類溶解成 LCL，海洋變成紅色。這片海是 EVA 最出名的意象：回到子宮、回到原初——安全、沒有痛苦，但也沒有「自己」。",
   "LCL 係駕駛艙入面嘅液體、生命之源。補完啟動時全人類溶解成 LCL，海洋變成紅色。呢片海係 EVA 最出名嘅意象：回到子宮、回到原初——安全、冇痛苦，但亦冇「自己」。",
   "LCL 是驾驶舱里的液体、生命之源。补完启动时全人类溶解成 LCL，海洋变成红色。这片海是 EVA 最出名的意象：回到子宫、回到原初——安全、没有痛苦，但也没有「自己」。",
-  "LCL is the liquid inside the entry plug, the source of life. When Instrumentality begins, all humanity dissolves into LCL and the ocean turns red. This sea is EVA’s most famous image: a return to the womb, to the primordial — safe, painless, and with no “self” left.",
+  "LCL is the liquid inside the Entry Plug, the source of life. When Instrumentality begins, all humanity dissolves into LCL and the ocean turns red. This sea is EVA’s most famous image: a return to the womb, to the primordial — safe, painless, and with no “self” left.",
   "LCLはエントリープラグ内の液体であり、生命の源。補完が始まると全人類がLCLに溶け、海は赤くなる。この海はエヴァで最も有名なイメージであり、子宮へ、原初へ帰ること。安全で痛みはないが、「自分」もない。",
   "LCL은 엔트리 플러그 안의 액체로, 생명의 근원입니다. 인류보완이 시작되면 전 인류가 LCL로 녹고 바다는 붉어집니다. 이 바다는 EVA의 가장 유명한 이미지입니다. 자궁으로, 원초로 돌아가는 것 — 안전하고, 아프지 않고, ‘자기’가 남지 않습니다.",
   "El LCL es el líquido dentro del Entry Plug, la fuente de la vida. Cuando comienza la Complementación, toda la humanidad se disuelve en LCL y el océano se vuelve rojo. Este mar es la imagen más famosa de EVA: un regreso al útero, a lo primordial: seguro, sin dolor, y sin «yo» restante.",
@@ -2167,7 +2167,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "After Near Third Impact, a self-sufficient village of survivors at the edge of the red wasteland. Toji, Hikari and Kensuke live, marry and raise children here. Here Shinji, for the first time, does not have to pilot an EVA or be needed — and learns what “living” itself is.",
   "ニア・サードインパクト後、赤い荒野の縁で自給自足する生存者の村。トウジ、ヒカリ、ケンスケがここで暮らし、結婚し、子を育てる。シンジはここで初めて、エヴァに乗る必要も必要とされる必要もなく、「生活」そのものを学ぶ。",
   "니어 서드 임팩트 이후, 붉은 황무지 가장자리의 자급자족 생존자 마을입니다. 토지, 히카리, 켄스케가 여기서 살고 결혼하고 아이를 키웁니다. 여기서 신지는 처음으로 EVA를 조종하거나 필요해질 필요가 없으며 — ‘산다는 것’ 자체가 무엇인지 배웁니다.",
-  "Tras el Near Third Impact, una aldea autosuficiente de supervivientes al borde del páramo rojo. Toji, Hikari y Kensuke viven, se casan y crían hijos aquí. Aquí Shinji, por primera vez, no tiene que pilotar una EVA ni ser necesitado, y aprende qué es «vivir» en sí.",
+  "Tras el Casi Tercer Impacto, una aldea autosuficiente de supervivientes al borde del páramo rojo. Toji, Hikari y Kensuke viven, se casan y crían hijos aquí. Aquí Shinji, por primera vez, no tiene que pilotar una EVA ni ser necesitado, y aprende qué es «vivir» en sí.",
   "Après le Near Third Impact, un village autosuffisant de survivants au bord du désert rouge. Toji, Hikari et Kensuke y vivent, se marient et élèvent des enfants. Ici, Shinji, pour la première fois, n’a pas à piloter d’EVA ni à être nécessaire — et apprend ce qu’est « vivre » en soi."
  ],
  "cx.village.spoil": [
@@ -2257,7 +2257,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Tie: inside Tokyo-3 ›",
   "関係：第3新東京市内 ›",
   "관계: 제3신도쿄시 안 ›",
-  "Vínculo: dentro de Tokyo-3 ›",
+  "Vínculo: dentro de Tokio-3 ›",
   "Lien : dans Tokyo-3 ›"
  ],
  "cx.apartment.rel2": [
@@ -2314,8 +2314,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "NERV 技術部長，MAGI 系統開發者赤木直子的女兒。她與母親一樣愛上源堂、又被源堂利用；發現自己只是唯的代替品之後崩潰，親手銷毀麗的備用身體。她的悲劇是「明知是陷阱，仍然跳下去」。",
   "NERV 技術部長，MAGI 系統開發者赤木直子嘅女。佢同母親一樣愛上源堂、又被源堂利用；發現自己只係唯嘅代替品之後崩潰，親手銷毀麗嘅備用身體。佢嘅悲劇係「明知係陷阱，仍然跳落去」。",
   "NERV 技术部长，MAGI 系统开发者赤木直子的女儿。她与母亲一样爱上源堂、又被源堂利用；发现自己只是唯的代替品之后崩溃，亲手销毁丽的备用身体。她的悲剧是“明知是陷阱，仍然跳下去”。",
-  "Head of Nerv’s technical division, daughter of Naoko Akagi, creator of the MAGI. Like her mother she falls for Gendo and is used by him; learning she was only a substitute for Yui breaks her, and she destroys Rei’s spare bodies with her own hands. Her tragedy: knowing it is a trap, and jumping in anyway.",
-  "NERV技術部長で、MAGIシステム開発者・赤木ナオコの娘。母と同じくゲンドウを愛し、利用される。自分がユイの代わりでしかなかったと知って崩壊し、レイの予備肉体を自らの手で破壊する。悲劇は「罠だと知りながら飛び込む」ことだ。",
+  "Head of NERV’s technical division, daughter of Naoko Akagi, creator of the MAGI. Like her mother she falls for Gendo and is used by him; learning she was only a substitute for Yui breaks her, and she destroys Rei’s spare bodies with her own hands. Her tragedy: knowing it is a trap, and jumping in anyway.",
+  "ネルフ技術部長で、MAGIシステム開発者・赤木ナオコの娘。母と同じくゲンドウを愛し、利用される。自分がユイの代わりでしかなかったと知って崩壊し、レイの予備肉体を自らの手で破壊する。悲劇は「罠だと知りながら飛び込む」ことだ。",
   "네르프 기술부장으로, MAGI 창조자 아카기 나오코의 딸입니다. 어머니처럼 겐도에게 빠지고 이용당합니다. 자기가 유이의 대용품일 뿐이었음을 알고 무너져, 자기 손으로 레이의 예비 몸들을 파괴합니다. 그녀의 비극: 함정인 줄 알면서도 뛰어드는 것입니다.",
   "Jefa de la división técnica de Nerv, hija de Naoko Akagi, creadora de los MAGI. Como su madre se enamora de Gendo y es usada por él; saber que solo era un sustituto de Yui la rompe, y destruye los cuerpos de repuesto de Rei con sus propias manos. Su tragedia: saber que es una trampa, y saltar de todos modos.",
   "Cheffe de la division technique de Nerv, fille de Naoko Akagi, créatrice des MAGI. Comme sa mère, elle tombe pour Gendo et est utilisée par lui ; apprendre qu’elle n’était qu’un substitut de Yui la brise, et elle détruit les corps de rechange de Rei de ses propres mains. Sa tragédie : savoir que c’est un piège, et sauter quand même."
@@ -2344,8 +2344,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "三重間諜：SEELE、NERV、日本政府。他查真相不是為正義，是為自己想知。他是少數「大人得來不逃避」的人，死前把真相與西瓜田一起留下。新劇場版他為阻止災難犧牲，與美里有一個兒子。",
   "三重間諜：SEELE、NERV、日本政府。佢查真相唔係為正義，係為自己想知。佢係少數「大人得嚟唔逃避」嘅人，死前將真相同西瓜田一齊留低。新劇場版佢為阻止災難犧牲，同美里有一個仔。",
   "三重间谍：SEELE、NERV、日本政府。他查真相不是为正义，是为自己想知。他是少数“大人得来不逃避”的人，死前把真相与西瓜田一起留下。新剧场版他为阻止灾难牺牲，与美里有一个儿子。",
-  "A triple agent — SEELE, Nerv, the Japanese government. He digs for the truth not for justice but because he wants to know. One of the few adults who does not run away; he leaves the truth behind, along with his watermelon patch. In Rebuild he dies stopping a catastrophe, and has a son with Misato.",
-  "ゼーレ、NERV、日本政府の三重スパイ。真実を追うのは正義のためではなく、自分が知りたいから。逃げない数少ない大人で、死に際して真実とスイカ畑を残した。新劇場版では災厄を止めるために犠牲となり、ミサトとの間に息子がいる。",
+  "A triple agent — SEELE, NERV, the Japanese government. He digs for the truth not for justice but because he wants to know. One of the few adults who does not run away; he leaves the truth behind, along with his watermelon patch. In Rebuild he dies stopping a catastrophe, and has a son with Misato.",
+  "ゼーレ、ネルフ、日本政府の三重スパイ。真実を追うのは正義のためではなく、自分が知りたいから。逃げない数少ない大人で、死に際して真実とスイカ畑を残した。新劇場版では災厄を止めるために犠牲となり、ミサトとの間に息子がいる。",
   "삼중 스파이 — 제레, 네르프, 일본 정부. 정의를 위해서가 아니라 알고 싶어서 진실을 파헤칩니다. 도망치지 않는 드문 어른 중 하나로, 진실과 수박밭을 남깁니다. 신극장판에서는 재앙을 막다 죽고, 미사토와의 아들이 있습니다.",
   "Un triple agente: SEELE, Nerv, el gobierno japonés. Excava en busca de la verdad no por justicia, sino porque quiere saber. Uno de los pocos adultos que no huye; deja atrás la verdad, junto a su huerto de sandías. En Rebuild muere deteniendo una catástrofe, y tiene un hijo con Misato.",
   "Un triple agent — SEELE, Nerv, le gouvernement japonais. Il creuse pour la vérité non par justice mais parce qu’il veut savoir. L’un des rares adultes qui ne fuient pas ; il laisse derrière lui la vérité, ainsi que son champ de pastèques. Dans Rebuild, il meurt en arrêtant une catastrophe, et a un fils avec Misato."
@@ -2364,8 +2364,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "冬月耕造劇照：穿 NERV 制服，神情嚴肅",
   "冬月耕造劇照：穿 NERV 制服，神情嚴肅",
   "冬月耕造剧照：穿 NERV 制服，神情严肃",
-  "Still: Kozo Fuyutsuki in his Nerv uniform, stern",
-  "劇中カット：NERVの制服姿で厳しい表情の冬月コウゾウ",
+  "Still: Kozo Fuyutsuki in his NERV uniform, stern",
+  "劇中カット：ネルフの制服姿で厳しい表情の冬月コウゾウ",
   "스틸: 네르프 제복을 입고 엄격한 후유츠키 코조",
   "Fotograma: Kozo Fuyutsuki con su uniforme de Nerv, severo",
   "Image : Kozo Fuyutsuki dans son uniforme de Nerv, sévère"
@@ -2374,8 +2374,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "NERV 副司令，源堂大學時代的老師，暗戀唯。他知所有秘密，選擇陪源堂走到尾。他是旁觀者的視角：看著一班人如何被過去困住，自己亦不例外。",
   "NERV 副司令，源堂大學時代嘅老師，暗戀唯。佢知晒所有秘密，選擇陪源堂行到尾。佢係旁觀者嘅視角：睇住一班人點樣被過去困住，自己亦唔例外。",
   "NERV 副司令，源堂大学时代的老师，暗恋唯。他知所有秘密，选择陪源堂走到尾。他是旁观者的视角：看着一班人如何被过去困住，自己亦不例外。",
-  "Nerv’s deputy commander, Gendo’s university teacher, quietly in love with Yui. He knows every secret and chooses to walk with Gendo to the end. He is the onlooker’s viewpoint: watching everyone trapped by the past, himself included.",
-  "NERV副司令で、ゲンドウの大学時代の師。ユイに密かに想いを寄せていた。すべての秘密を知りながら、ゲンドウに最後まで付き合うことを選ぶ。傍観者の視点であり、過去に囚われた人々——自分も含めて——を見つめている。",
+  "NERV’s deputy commander, Gendo’s university teacher, quietly in love with Yui. He knows every secret and chooses to walk with Gendo to the end. He is the onlooker’s viewpoint: watching everyone trapped by the past, himself included.",
+  "ネルフ副司令で、ゲンドウの大学時代の師。ユイに密かに想いを寄せていた。すべての秘密を知りながら、ゲンドウに最後まで付き合うことを選ぶ。傍観者の視点であり、過去に囚われた人々——自分も含めて——を見つめている。",
   "네르프 부사령관이자 겐도의 대학 스승으로, 조용히 유이를 사랑했습니다. 모든 비밀을 알면서 겐도와 끝까지 함께 가기로 선택합니다. 그는 방관자의 시점입니다. 자기 자신을 포함해 모두가 과거에 갇힌 것을 지켜봅니다.",
   "Subcomandante de Nerv, profesor universitario de Gendo, enamorado en silencio de Yui. Conoce cada secreto y elige caminar con Gendo hasta el final. Es el punto de vista del espectador: viendo a todos atrapados por el pasado, él incluido.",
   "Vice-commandant de Nerv, professeur d’université de Gendo, amoureux en silence de Yui. Il connaît chaque secret et choisit de marcher avec Gendo jusqu’au bout. Il est le point de vue du spectateur : regardant tout le monde piégé par le passé, lui compris."
@@ -2391,14 +2391,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Toji Suzuhara"
  ],
  "sup.toji.alt": [
-  "鈴原東治劇照：側面特寫，望向遠方",
-  "鈴原東治劇照：側面特寫，望向遠方",
-  "铃原东治剧照：侧面特写，望向远方",
-  "Still: Toji Suzuhara in profile, looking into the distance",
-  "劇中カット：遠くを見つめる鈴原トウジの横顔",
-  "스틸: 먼 곳을 보는 스즈하라 토지 옆모습",
-  "Fotograma: Toji Suzuhara de perfil, mirando a lo lejos",
-  "Image : Toji Suzuhara de profil, regardant au loin"
+  "新劇場版《終》劇照：成年鈴原東治側面特寫，望向遠方",
+  "新劇場版《終》劇照：成年鈴原東治側面特寫，望向遠方",
+  "新剧场版《终》剧照：成年铃原东治侧面特写，望向远方",
+  "Still from Evangelion: 3.0+1.0 — adult Toji Suzuhara in profile, looking into the distance",
+  "『シン・エヴァンゲリオン劇場版』カット：遠くを見つめる大人になった鈴原トウジの横顔",
+  "《에반게리온: 3.0+1.0》 장면: 먼 곳을 보는 어른이 된 스즈하라 토지 옆모습",
+  "Fotograma de Evangelion: 3.0+1.0: Toji Suzuhara adulto de perfil, mirando a lo lejos",
+  "Image d’Evangelion : 3.0+1.0 — Toji Suzuhara adulte de profil, regardant au loin"
  ],
  "sup.toji.body": [
   "真嗣的同學兼好友，參號機事件重傷。他代表「普通人的代價」：戰爭不是主角的專利。《終》他在村莊做醫生、成家立室，是真嗣看到「普通生活可以怎樣」的榜樣。",
@@ -2421,14 +2421,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Kensuke Aida"
  ],
  "sup.kensuke.alt": [
-  "相田劍介劇照：戴眼鏡，神情驚訝",
-  "相田劍介劇照：戴眼鏡，神情驚訝",
-  "相田剑介剧照：戴眼镜，神情惊讶",
-  "Still: Kensuke Aida in glasses, looking startled",
-  "劇中カット：眼鏡をかけ驚いた表情の相田ケンスケ",
-  "스틸: 안경을 쓰고 놀란 표정의 아이다 켄스케",
-  "Fotograma: Kensuke Aida con gafas, con aspecto sobresaltado",
-  "Image : Kensuke Aida en lunettes, l’air surpris"
+  "新劇場版《終》劇照：成年相田劍介戴眼鏡，神情驚訝",
+  "新劇場版《終》劇照：成年相田劍介戴眼鏡，神情驚訝",
+  "新剧场版《终》剧照：成年相田剑介戴眼镜，神情惊讶",
+  "Still from Evangelion: 3.0+1.0 — adult Kensuke Aida in glasses, looking startled",
+  "『シン・エヴァンゲリオン劇場版』カット：眼鏡をかけ驚いた表情の大人になった相田ケンスケ",
+  "《에반게리온: 3.0+1.0》 장면: 안경을 쓰고 놀란 표정의 어른이 된 아이다 켄스케",
+  "Fotograma de Evangelion: 3.0+1.0: Kensuke Aida adulto con gafas, con aspecto sobresaltado",
+  "Image d’Evangelion : 3.0+1.0 — Kensuke Aida adulte en lunettes, l’air surpris"
  ],
  "sup.kensuke.body": [
   "軍事宅同學，總想駕駛 EVA。《終》他在村莊守護大家，與明日香的關係留白處理。他證明：不必駕駛 EVA，都可以守護重要的人。",
@@ -2584,8 +2584,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "NERV 司令，真嗣父親。失去唯之後，用補完計劃逃避一切。",
   "NERV 司令，真嗣父親。失去唯之後，用補完計劃逃避一切。",
   "NERV 司令，真嗣父亲。失去唯之后，用补完计划逃避一切。",
-  "Commander of Nerv, Shinji’s father. After losing Yui, he uses the Instrumentality plan to escape everything.",
-  "NERV司令、シンジの父。ユイを失った後、補完計画で何もかもから逃げている。",
+  "Commander of NERV, Shinji’s father. After losing Yui, he uses the Instrumentality plan to escape everything.",
+  "ネルフ司令、シンジの父。ユイを失った後、補完計画で何もかもから逃げている。",
   "네르프 사령관이자 신지의 아버지. 유이를 잃은 뒤 인류보완계획으로 모든 것에서 도망치려 한다.",
   "Comandante de Nerv y padre de Shinji. Tras perder a Yui, usa el plan de Complementación para escapar de todo.",
   "Commandant de la Nerv, père de Shinji. Après la perte de Yui, il se sert du plan de Complémentarité pour tout fuir."
@@ -2614,8 +2614,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "NERV 技術部長，MAGI 開發者之女。與母親一樣愛上源堂、被利用。",
   "NERV 技術部長，MAGI 開發者之女。同母親一樣愛上源堂、被利用。",
   "NERV 技术部长，MAGI 开发者之女。与母亲一样爱上源堂、被利用。",
-  "Head of Nerv’s technical division, daughter of the MAGI’s creator. Like her mother, she loves Gendo and is used by him.",
-  "NERV技術部長、MAGI開発者の娘。母と同じくゲンドウを愛し、利用される。",
+  "Head of NERV’s technical division, daughter of the MAGI’s creator. Like her mother, she loves Gendo and is used by him.",
+  "ネルフ技術部長、MAGI開発者の娘。母と同じくゲンドウを愛し、利用される。",
   "네르프 기술부장, MAGI 개발자의 딸. 어머니처럼 겐도를 사랑하고 그에게 이용당한다.",
   "Jefa de la división técnica de Nerv, hija de la creadora del MAGI. Como su madre, ama a Gendo y es utilizada por él.",
   "Cheffe de la division technique de la Nerv, fille de la créatrice du MAGI. Comme sa mère, elle aime Gendo et est utilisée par lui."
@@ -2654,7 +2654,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "作戰部長兼真嗣監護人，後來 WILLE 司令。大人版的真嗣。",
   "作戰部長兼真嗣監護人，後來 WILLE 司令。大人版嘅真嗣。",
   "作战部长兼真嗣监护人，后来 WILLE 司令。大人版的真嗣。",
-  "Operations director and Shinji’s guardian, later captain of Wille. Shinji, grown up.",
+  "Operations director and Shinji’s guardian, later captain of WILLE. Shinji, grown up.",
   "作戦部長でシンジの保護者、後にヴィレ艦長。大人になったシンジ。",
   "작전부장이자 신지의 보호자, 후에는 빌레의 함장. 어른이 된 신지.",
   "Directora de operaciones y tutora de Shinji, más tarde capitana de Wille. Shinji, ya adulto.",

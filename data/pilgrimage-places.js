@@ -1,4 +1,4 @@
-/* Pilgrimage map locations. */
+/* Pilgrimage locations. */
 window.EVA_PLACES=[
     {label:'Sengokuhara Susuki Grass Fields',locality:'Hakone',region:'Kanagawa',country:'Japan',lat:35.25931007,lng:139.0032404},
     {label:'Lake Ashi',locality:'Hakone',region:'Kanagawa',country:'Japan',lat:35.2046361,lng:139.0074137},

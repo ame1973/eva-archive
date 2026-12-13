@@ -1,14 +1,14 @@
 /* i18n dictionary part: home-story. Values: [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr]. */
 window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
  "home.heroAlt": [
-  "TV 版劇照：初號機在第三新東京市夜戰第三使徒水天使",
-  "TV 版劇照：初號機喺第三新東京市夜戰第三使徒水天使",
-  "TV 版剧照：初号机在第三新东京市夜战第三使徒水天使",
-  "TV series still: EVA Unit-01 battles the Third Angel, Sachiel, at night in Tokyo-3",
-  "TV版劇中カット：第3新東京市で夜、初号機が第3使徒サキエルと戦う",
-  "TV판 스틸: 제3신도쿄시 밤, 초호기가 제3사도 사키엘과 싸운다",
-  "Fotograma de la serie de TV: la Unidad-01 lucha de noche en Tokyo-3 contra el Tercer Ángel, Sachiel",
-  "Image de la série TV : l’Unité-01 affronte de nuit à Tokyo-3 le Troisième Ange, Sachiel"
+  "新劇場版《序》劇照：初號機在第三新東京市夜戰第 4 使徒水天使（新劇場版編號）",
+  "新劇場版《序》劇照：初號機喺第三新東京市夜戰第 4 使徒水天使（新劇場版編號）",
+  "新剧场版《序》剧照：初号机在第三新东京市夜战第 4 使徒水天使（新剧场版编号）",
+  "Still from Evangelion: 1.0 — Unit-01 battles the Fourth Angel, Sachiel, at night in Tokyo-3 (Rebuild numbering)",
+  "『序』劇中カット：第3新東京市で夜、初号機が第4の使徒サキエルと戦う（新劇場版の番号）",
+  "《에반게리온: 서》 장면: 제3신도쿄시 밤, 초호기가 제4사도 사키엘과 싸운다 (신극장판 번호)",
+  "Fotograma de Evangelion: 1.0: la Unidad-01 lucha de noche en Tokio-3 contra el Cuarto Ángel, Sachiel (numeración de Rebuild)",
+  "Image d’Evangelion : 1.0 — l’Unité-01 affronte de nuit à Tokyo-3 le Quatrième Ange, Sachiel (numérotation Rebuild)"
  ],
  "home.heroIntro": [
   "《新世紀福音戰士》TV 版（1995）、舊劇場版（1997）與新劇場版四部曲（2007–2021）的劇情、人物、圖鑑、名場面、音樂、最新消息與官方渠道，集中整理於此。",
@@ -71,9 +71,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "En une phrase"
  ],
  "home.oneLine": [
-  "EVA 表面是「少年駕駛巨大人形兵器打使徒」，骨子裡講一群<em>不懂與人相處的人</em>：每個人都怕受傷、怕被拋棄，於是築起心之壁（A.T. Field）；而「人類補完計劃」就是想用最極端的方法解決這個問題——<em>將所有人的心融在一起，就不用再怕孤獨</em>。整部作品的爭論只有一條：這樣算救贖，還是逃避到連「自己」都不要？",
-  "EVA 表面係「少年駕駛巨大人形兵器打使徒」，骨子裏係講一班<em>唔識同人相處嘅人</em>：每個人都驚受傷、驚被拋棄，於是築起心之壁（A.T. Field）；而「人類補完計劃」就係想用最極端嘅方法解決呢個問題——<em>將所有人嘅心融埋一齊，咁就唔使再驚孤獨</em>。成套作品嘅爭論只有一條：咁樣算救贖，定算逃避到連「自己」都唔要？",
-  "EVA 表面是“少年驾驶巨大人形兵器打使徒”，骨子里讲一群<em>不懂与人相处的人</em>：每个人都怕受伤、怕被抛弃，于是筑起心之壁（A.T. Field／AT力场）；而“人类补完计划”就是想用最极端的方法解决这个问题——<em>将所有人的心融在一起，就不用再怕孤独</em>。整部作品的争论只有一条：这样算救赎，还是逃避到连“自己”都不要？",
+  "EVA 表面是「少年駕駛巨大人形兵器打使徒」，骨子裡講一群<em>不懂與人相處的人</em>：每個人都怕受傷、怕被拋棄，於是築起心之壁（A.T.力場）；而「人類補完計劃」就是想用最極端的方法解決這個問題——<em>將所有人的心融在一起，就不用再怕孤獨</em>。整部作品的爭論只有一條：這樣算救贖，還是逃避到連「自己」都不要？",
+  "EVA 表面係「少年駕駛巨大人形兵器打使徒」，骨子裏係講一班<em>唔識同人相處嘅人</em>：每個人都驚受傷、驚被拋棄，於是築起心之壁（A.T.力場）；而「人類補完計劃」就係想用最極端嘅方法解決呢個問題——<em>將所有人嘅心融埋一齊，咁就唔使再驚孤獨</em>。成套作品嘅爭論只有一條：咁樣算救贖，定算逃避到連「自己」都唔要？",
+  "EVA 表面是“少年驾驶巨大人形兵器打使徒”，骨子里讲一群<em>不懂与人相处的人</em>：每个人都怕受伤、怕被抛弃，于是筑起心之壁（AT力场／AT力场）；而“人类补完计划”就是想用最极端的方法解决这个问题——<em>将所有人的心融在一起，就不用再怕孤独</em>。整部作品的争论只有一条：这样算救赎，还是逃避到连“自己”都不要？",
   "On the surface, EVA is about a boy piloting a giant humanoid weapon against the Angels. Underneath, it is about people who <em>do not know how to be close to anyone</em>: everyone fears being hurt and abandoned, so everyone builds a wall around the heart — the A.T. Field. The Human Instrumentality Project is the most extreme possible fix: <em>melt every heart into one, and no one need ever fear loneliness again</em>. The whole work argues over a single question: is that salvation, or running away so completely that you give up even the self?",
   "EVAは表向き「少年が巨大人型兵器に乗って使徒と戦う」話ですが、本質は<em>人との距離の取り方が分からない人々</em>の物語です。誰もが傷つくこと、見捨てられることを恐れて心の壁（A.T.フィールド）を築く。そして「人類補完計画」は、その問題への最も極端な解決策——<em>全ての心を一つに溶かせば、もう孤独を恐れなくていい</em>。作品全体の問いは一つだけです。それは救済なのか、それとも「自分」すら手放す逃避なのか。",
   "겉으로는 소년이 거대한 인형 병기를 조종해 사도와 싸우는 이야기입니다. 속으로는 <em>누구와도 가까워지는 법을 모르는 사람들</em>의 이야기입니다. 모두가 상처받고 버려지는 것을 두려워해 마음에 벽, 곧 A.T. 필드를 세웁니다. 인류보완계획은 가장 극단적인 해결책입니다. <em>모든 마음을 하나로 녹이면, 다시는 외로움을 두려워할 필요가 없습니다</em>. 작품 전체가 하나의 질문을 두고 다툽니다. 그것은 구원인가, 아니면 ‘자기’마저 포기할 만큼 완전한 도피인가?",
@@ -124,7 +124,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "綾波麗劇照：在駕駛艙裡微微笑",
   "綾波麗劇照：喺駕駛艙入面微微笑",
   "绫波丽剧照：在驾驶舱里微微笑",
-  "Rei Ayanami still: smiling faintly inside the entry plug",
+  "Rei Ayanami still: smiling faintly inside the Entry Plug",
   "綾波レイの劇中カット：エントリープラグの中で微笑む",
   "아야나미 레이 스틸: 엔트리 플러그 안에서 옅게 미소 짓는다",
   "Fotograma de Rei Ayanami: sonriendo levemente dentro del Entry Plug",
@@ -144,7 +144,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "明日香劇照：在貳號機駕駛艙裡，神情自信",
   "明日香劇照：喺貳號機駕駛艙入面，神情自信",
   "明日香剧照：在二号机驾驶舱里，神情自信",
-  "Asuka still: confident inside Unit-02’s entry plug",
+  "Asuka still: confident inside Unit-02’s Entry Plug",
   "アスカの劇中カット：弐号機のエントリープラグで自信に満ちた表情",
   "아스카 스틸: 2호기 엔트리 플러그 안에서 자신만만하다",
   "Fotograma de Asuka: segura dentro del Entry Plug de la Unidad-02",
@@ -331,24 +331,24 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "La dépression et le rétablissement de Hideaki Anno, l’histoire de GAINAX à khara, la controverse de la fin, les différences de restauration et de montage, plus les profils des voix et de l’équipe."
  ],
  "home.eTimelineT": [
-  "時間線",
-  "時間線",
-  "时间线",
-  "Timeline",
-  "年表",
-  "타임라인",
-  "Cronología",
-  "Chronologie"
+  "劇情時間線",
+  "劇情時間線",
+  "剧情时间线",
+  "In-story timeline",
+  "作中年表",
+  "작중 타임라인",
+  "Cronología de la historia",
+  "Chronologie de l’histoire"
  ],
  "home.eTimelineP": [
-  "故事內年份與現實發行年份分開篩選：由 40 億年前黑白之月，到 2021 年《終》上映，15 個節點逐一說明前因後果。",
-  "故事內年份同現實發行年份分開篩選：由 40 億年前黑白之月，到 2021 年《終》上映，15 個節點逐一說明前因後果。",
-  "故事内年份与现实发行年份分开筛选：由 40 亿年前黑白之月，到 2021 年《终》上映，15 个节点逐一说明前因后果。",
-  "In-story years and real-world release years, filtered separately: from the Black and White Moons four billion years ago to Thrice Upon a Time in 2021 — 15 turning points explained.",
-  "劇中年表と現実の発売・公開年を分けて絞り込み。40億年前の黒き月・白き月から2021年『終』公開まで、15の節目を因果つきで解説。",
-  "작중 연도와 현실의 발매 연도를 따로 걸러 봅니다. 40억 년 전 흑백의 달부터 2021년 《신 에반게리온 극장판》까지 — 전환점 15개를 설명합니다.",
-  "Años dentro de la historia y años reales de estreno, filtrados por separado: desde las Lunas Negra y Blanca hace cuatro mil millones de años hasta Thrice Upon a Time en 2021, con 15 puntos de inflexión explicados.",
-  "Années dans l’histoire et années réelles de sortie, filtrées séparément : des Lunes Noire et Blanche il y a quatre milliards d’années à Thrice Upon a Time en 2021 — 15 tournants expliqués."
+  "劇情內事件時間線，分 TV 線與 Rebuild 線：由 40 億年前黑白之月、第二次衝擊、EVA 建造，到 TV／舊劇場版與新劇場版事件，標明劇中年份與對應集數／電影；現實發行年表分開標示。",
+  "劇情內事件時間線，分 TV 線同 Rebuild 線：由 40 億年前黑白之月、第二次衝擊、EVA 建造，到 TV／舊劇場版同新劇場版事件，標明劇中年份同對應集數／電影；現實發行年表分開標示。",
+  "剧情内事件时间线，分 TV 线与 Rebuild 线：由 40 亿年前黑白之月、第二次冲击、EVA 建造，到 TV／旧剧场版与新剧场版事件，标明剧中年份与对应集数／电影；现实发行年表分开标示。",
+  "An in-story event timeline split into the TV and Rebuild lines: from the Black and White Moons four billion years ago, Second Impact and the building of the EVAs, through the TV / original-film and Rebuild events — each marked with its in-story year and episode or film; the real-world release chronology is labelled separately.",
+  "作中事件の年表。TV線と新劇場版線に分け、40億年前の黒き月・白き月、セカンドインパクト、EVA建造からTV／旧劇場版と新劇場版の事件まで、作中の年と対応する話数／映画を明記。現実の公開・発売年表は分けて表示する。",
+  "작중 사건 타임라인. TV 라인과 신극장판 라인으로 나누어 40억 년 전 흑백의 달, 세컨드 임팩트, EVA 건조부터 TV/구극장판과 신극장판 사건까지 작중 연도와 해당 화수/영화를 표시한다. 현실 발매 연표는 따로 표시한다.",
+  "Cronología de eventos dentro de la historia, dividida en línea TV y línea Rebuild: desde las Lunas Negra y Blanca hace cuatro mil millones de años, el Segundo Impacto y la construcción de los EVA, hasta los eventos de la TV / film original y de Rebuild, cada uno con su año en la historia y su episodio o película; la cronología de estrenos reales va etiquetada por separado.",
+  "Chronologie des événements dans l’histoire, divisée en ligne TV et ligne Rebuild : des Lunes Noire et Blanche il y a quatre milliards d’années, du Second Impact et de la construction des EVA, jusqu’aux événements TV / film original et Rebuild — chacun avec son année dans l’histoire et son épisode ou film ; la chronologie des sorties réelles est étiquetée séparément."
  ],
  "home.eOrgT": [
   "組織與地點圖鑑",
@@ -364,10 +364,10 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "NERV、SEELE、WILLE、第三新東京市、GeoFront、LCL 之海……誰控制誰、哪裡藏著哪個秘密，一張卡說清楚。",
   "NERV、SEELE、WILLE、第三新東京市、GeoFront、LCL 之海……邊個控制邊個、邊度收埋邊個秘密，一張卡說清楚。",
   "NERV、SEELE、WILLE、第三新东京市、GeoFront、LCL 之海……谁控制谁、哪里藏着哪个秘密，一张卡说清楚。",
-  "Nerv, Seele, Wille, Tokyo-3, the Geofront, the Sea of LCL… who controls whom and where each secret is buried, one card at a time.",
-  "NERV、ゼーレ、ヴィレ、第3新東京市、ジオフロント、LCLの海……誰が誰を支配し、どこに何の秘密が隠れているか、カード1枚で。",
+  "NERV, SEELE, WILLE, Tokyo-3, the Geofront, the Sea of LCL… who controls whom and where each secret is buried, one card at a time.",
+  "ネルフ、ゼーレ、ヴィレ、第3新東京市、ジオフロント、LCLの海……誰が誰を支配し、どこに何の秘密が隠れているか、カード1枚で。",
   "네르프, 제레, 빌레, 제3신도쿄시, 지오프론트, LCL의 바다… 누가 누구를 통제하고, 각 비밀이 어디에 묻혀 있는지, 카드 하나씩.",
-  "Nerv, Seele, Wille, Tokyo-3, el Geofront, el Mar de LCL… quién controla a quién y dónde está enterrado cada secreto, tarjeta a tarjeta.",
+  "Nerv, Seele, Wille, Tokio-3, el Geofront, el Mar de LCL… quién controla a quién y dónde está enterrado cada secreto, tarjeta a tarjeta.",
   "Nerv, Seele, Wille, Tokyo-3, le Géofront, la Mer de LCL… qui contrôle qui et où chaque secret est enfoui, carte par carte."
  ],
  "home.eStaffT": [
@@ -644,7 +644,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "TV 版第一話劇照：真嗣在初號機駕駛艙內面對水天使",
   "TV 版第一話劇照：真嗣喺初號機駕駛艙內面對水天使",
   "TV 版第一话剧照：真嗣在初号机驾驶舱内面对水天使",
-  "TV episode 1 still: Shinji in Unit-01’s entry plug facing Sachiel",
+  "TV episode 1 still: Shinji in Unit-01’s Entry Plug facing Sachiel",
   "TV第1話の劇中カット：初号機のエントリープラグでサキエルと対峙するシンジ",
   "TV 1화 스틸: 초호기 엔트리 플러그 안의 신지가 사키엘과 마주한다",
   "Fotograma del episodio 1 de TV: Shinji en el Entry Plug de la Unidad-01 frente a Sachiel",
@@ -657,7 +657,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Shinji is summoned back to Tokyo-3 by his father Gendo — no explanation, no embrace, just “Get in.” Seeing Rei gravely wounded, he boards out of pity; Unit-01 goes berserk and tears the Third Angel, Sachiel, apart.",
   "シンジは父ゲンドウに第3新東京市へ呼び戻される。説明も抱擁もなく、「乗れ」の一言だけ。重傷のレイを見て忍びなく乗り込むと、初号機が暴走し、第3使徒サキエルを引き裂く。",
   "신지는 아버지 겐도에게 제3신도쿄시로 소환됩니다. 설명도 포옹도 없이, 그저 “타라”는 말뿐. 중상을 입은 레이를 보고 동정심에 오르고, 초호기는 폭주해 제3사도 사키엘을 찢어버립니다.",
-  "Shinji es convocado de vuelta a Tokyo-3 por su padre Gendo: sin explicación, sin abrazo, solo «Sube». Al ver a Rei gravemente herida, sube por compasión; la Unidad-01 entra en berserk y despedaza al Tercer Ángel, Sachiel.",
+  "Shinji es convocado de vuelta a Tokio-3 por su padre Gendo: sin explicación, sin abrazo, solo «Sube». Al ver a Rei gravemente herida, sube por compasión; la Unidad-01 entra en berserk y despedaza al Tercer Ángel, Sachiel.",
   "Shinji est rappelé à Tokyo-3 par son père Gendo — sans explication, sans étreinte, juste « Monte ». Voyant Rei grièvement blessée, il monte par pitié ; l’Unité-01 entre en berserk et déchire le Troisième Ange, Sachiel."
  ],
  "s1.b2": [
@@ -674,8 +674,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "第五使徒雷天使一炮打穿初號機，真嗣重傷。NERV 用全日本電力的「屋島作戰」反擊，麗用零號機做盾擋炮，真嗣一槍擊殺雷天使。",
   "第五使徒雷天使一炮打穿初號機，真嗣重傷。NERV 用全日本電力嘅「屋島作戰」反擊，麗用零號機做盾擋炮，真嗣一槍擊殺雷天使。",
   "第五使徒雷天使一炮打穿初号机，真嗣重伤。NERV 用全日本电力的“屋岛作战”反击，丽用零号机做盾挡炮，真嗣一枪击杀雷天使。",
-  "The Fifth Angel, Ramiel, blasts through Unit-01 and badly wounds Shinji. Nerv counters with Operation Yashima, powered by all of Japan’s electricity: Rei shields him with Unit-00 while Shinji’s positron rifle kills Ramiel.",
-  "第5使徒ラミエルが初号機を撃ち抜き、シンジは重傷。NERVは日本中の電力を使う「ヤシマ作戦」で反撃し、レイが零号機で盾となり、シンジの陽電子砲がラミエルを仕留める。",
+  "The Fifth Angel, Ramiel, blasts through Unit-01 and badly wounds Shinji. NERV counters with Operation Yashima, powered by all of Japan’s electricity: Rei shields him with Unit-00 while Shinji’s positron rifle kills Ramiel.",
+  "第5使徒ラミエルが初号機を撃ち抜き、シンジは重傷。ネルフは日本中の電力を使う「ヤシマ作戦」で反撃し、レイが零号機で盾となり、シンジの陽電子砲がラミエルを仕留める。",
   "제5사도 라미엘이 초호기를 관통해 신지에게 중상을 입힙니다. 네르프는 일본 전역의 전력을 쓰는 야시마 작전으로 맞섭니다. 레이가 영호기로 방패가 되는 동안 신지의 양전자 라이플이 라미엘을 죽입니다.",
   "El Quinto Ángel, Ramiel, atraviesa la Unidad-01 y hiere gravemente a Shinji. Nerv responde con la Operación Yashima, alimentada por toda la electricidad de Japón: Rei lo protege con la Unidad-00 mientras el rifle de positrones de Shinji mata a Ramiel.",
   "Le Cinquième Ange, Ramiel, transperce l’Unité-01 et blesse grièvement Shinji. Nerv réplique par l’Opération Yashima, alimentée par toute l’électricité du Japon : Rei le protège avec l’Unité-00 pendant que le fusil à positrons de Shinji tue Ramiel."
@@ -694,8 +694,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "第 7 話出現競爭對手兵器 JET ALONE，NERV（律子）暗中做手腳令它失控，再出面收拾，顯示 NERV 不是善男信女。",
   "第 7 話出現競爭對手兵器 JET ALONE，NERV（律子）暗中做手腳令佢失控，再出面收拾，顯示 NERV 唔係善男信女。",
   "第 7 话出现竞争对手兵器 JET ALONE，NERV（律子）暗中做手脚令它失控，再出面收拾，显示 NERV 不是善男信女。",
-  "Episode 7 introduces the rival weapon Jet Alone; Nerv — Ritsuko — secretly sabotages it into running out of control, then steps in to clean up. Nerv is nobody’s innocent.",
-  "第7話では競合兵器ジェットアローンが登場。NERV（リツコ）が密かに細工して暴走させ、自ら収拾する。NERVは善良な組織ではない。",
+  "Episode 7 introduces the rival weapon Jet Alone; NERV — Ritsuko — secretly sabotages it into running out of control, then steps in to clean up. NERV is nobody’s innocent.",
+  "第7話では競合兵器ジェットアローンが登場。ネルフ（リツコ）が密かに細工して暴走させ、自ら収拾する。ネルフは善良な組織ではない。",
   "7화에서는 경쟁 병기 제트 얼론이 등장합니다. 네르프 — 리츠코 — 가 몰래 손을 써 폭주시킨 뒤 수습에 나섭니다. 네르프는 결코 순진한 조직이 아닙니다.",
   "El episodio 7 presenta el arma rival Jet Alone; Nerv —Ritsuko— lo sabotea en secreto para que se descontrole y luego interviene para limpiar el desastre. Nerv no tiene nada de inocente.",
   "L’épisode 7 introduit l’arme rivale Jet Alone ; Nerv — Ritsuko — la sabote en secret pour la faire dérailler, puis intervient pour nettoyer. Nerv n’a rien d’innocent."
@@ -714,8 +714,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "初號機暴走時的護子本能、源堂與 SEELE 的密談、NERV 地底藏著的東西、麗與源堂異常親近。全部在後半逐一引爆。",
   "初號機暴走時嘅護子本能、源堂同 SEELE 嘅密談、NERV 地底收埋嘅嘢、麗同源堂異常親近。全部喺後半逐一引爆。",
   "初号机暴走时的护子本能、源堂与 SEELE 的密谈、NERV 地底藏着的东西、丽与源堂异常亲近。全部在后半逐一引爆。",
-  "Unit-01’s maternal instinct when berserk, Gendo’s secret talks with Seele, whatever is buried under Nerv HQ, Rei’s unnatural closeness to Gendo — all of it detonates in the second half.",
-  "暴走時の初号機の母性本能、ゲンドウとゼーレの密談、NERV地下に隠されたもの、レイとゲンドウの異常な近さ。すべて後半で次々に爆発する。",
+  "Unit-01’s maternal instinct when berserk, Gendo’s secret talks with SEELE, whatever is buried under NERV HQ, Rei’s unnatural closeness to Gendo — all of it detonates in the second half.",
+  "暴走時の初号機の母性本能、ゲンドウとゼーレの密談、ネルフ地下に隠されたもの、レイとゲンドウの異常な近さ。すべて後半で次々に爆発する。",
   "폭주할 때의 초호기의 모성 본능, 겐도와 제레의 비밀 회담, 네르프 본부 아래 묻힌 무언가, 겐도와 부자연스러울 만큼 가까운 레이 — 전부 후반에 폭발합니다.",
   "El instinto maternal de la Unidad-01 en berserk, las conversaciones secretas de Gendo con Seele, lo que sea que esté enterrado bajo el cuartel de Nerv, la cercanía antinatural de Rei con Gendo: todo detona en la segunda mitad.",
   "L’instinct maternel de l’Unité-01 en berserk, les entretiens secrets de Gendo avec Seele, ce qui est enterré sous le QG de Nerv, la proximité contre nature de Rei avec Gendo — tout explose dans la seconde moitié."
@@ -764,21 +764,21 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "明日香劇照：在貳號機駕駛艙裡，神情自信",
   "明日香劇照：喺貳號機駕駛艙入面，神情自信",
   "明日香剧照：在二号机驾驶舱里，神情自信",
-  "Asuka still: confident inside Unit-02’s entry plug",
+  "Asuka still: confident inside Unit-02’s Entry Plug",
   "アスカの劇中カット：弐号機のエントリープラグで自信に満ちた表情",
   "아스카 스틸: 2호기 엔트리 플러그 안에서 자신만만하다",
   "Fotograma de Asuka: segura dentro del Entry Plug de la Unidad-02",
   "Image d’Asuka : sûre d’elle dans l’Entry Plug de l’Unité-02"
  ],
  "s2.b1": [
-  "明日香帶著貳號機在太平洋艦隊高調登場，加持良治同時以間諜身份調查 NERV，暗中帶回「亞當」胚胎交給源堂。",
-  "明日香帶住貳號機喺太平洋艦隊高調登場，加持良治同時以間諜身份調查 NERV，暗中帶回「亞當」胚胎交俾源堂。",
-  "明日香带着二号机在太平洋舰队高调登场，加持良治同时以间谍身份调查 NERV，暗中带回“亚当”胚胎交给源堂。",
-  "Asuka arrives in style with Unit-02 aboard the Pacific fleet, while Ryoji Kaji investigates Nerv as a spy and secretly delivers the Adam embryo to Gendo.",
-  "アスカは弐号機とともに太平洋艦隊で華々しく登場。加持リョウジはスパイとしてNERVを調査し、「アダム」の胎児を密かにゲンドウへ渡す。",
-  "아스카는 태평양 함대를 타고 2호기와 함께 화려하게 등장하고, 카지 료지는 스파이로 네르프를 조사하며 몰래 아담의 배아를 겐도에게 전합니다.",
-  "Asuka llega con estilo con la Unidad-02 a bordo de la flota del Pacífico, mientras Ryoji Kaji investiga Nerv como espía y entrega en secreto el embrión de Adán a Gendo.",
-  "Asuka arrive en grande pompe avec l’Unité-02 à bord de la flotte du Pacifique, pendant que Ryoji Kaji enquête sur Nerv comme espion et livre en secret l’embryon d’Adam à Gendo."
+  "明日香帶著貳號機在太平洋艦隊高調登場，合力擊殺第六使徒魚天使，加持良治同時以間諜身份調查 NERV，暗中帶回「亞當」胚胎交給源堂。",
+  "明日香帶住貳號機喺太平洋艦隊高調登場，合力擊殺第六使徒魚天使，加持良治同時以間諜身份調查 NERV，暗中帶回「亞當」胚胎交俾源堂。",
+  "明日香带着二号机在太平洋舰队高调登场，合力击杀第六使徒鱼天使，加持良治同时以间谍身份调查 NERV，暗中带回“亚当”胚胎交给源堂。",
+  "Asuka arrives in style with Unit-02 aboard the Pacific fleet and together they kill Gaghiel, the Sixth Angel, while Ryoji Kaji investigates NERV as a spy and secretly delivers the Adam embryo to Gendo.",
+  "アスカは弐号機とともに太平洋艦隊で華々しく登場し、二人で第6使徒ガギエルを倒す。加持リョウジはスパイとしてネルフを調査し、「アダム」の胎児を密かにゲンドウへ渡す。",
+  "아스카는 태평양 함대를 타고 2호기와 함께 화려하게 등장해 함께 제6사도 가기엘을 죽이고, 카지 료지는 스파이로 네르프를 조사하며 몰래 아담의 배아를 겐도에게 전합니다.",
+  "Asuka llega con estilo con la Unidad-02 a bordo de la flota del Pacífico y juntos matan a Gaghiel, el Sexto Ángel, mientras Ryoji Kaji investiga Nerv como espía y entrega en secreto el embrión de Adán a Gendo.",
+  "Asuka arrive en grande pompe avec l’Unité-02 à bord de la flotte du Pacifique et ils tuent ensemble Gaghiel, le Sixième Ange, pendant que Ryoji Kaji enquête sur Nerv comme espion et livre en secret l’embryon d’Adam à Gendo."
  ],
  "s2.b2": [
   "第七使徒音樂天使分裂成兩個，要真嗣與明日香跳舞步同步合體攻擊才打得贏——三人組隊的「王道」段落正式開始。",
@@ -864,8 +864,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "第十四使徒力天使攻入 NERV 總部：第 19 話，初號機斷電後暴走，生啖力天使。",
   "第十四使徒力天使攻入 NERV 總部：第 19 話，初號機斷電後暴走，生啖力天使。",
   "第十四使徒力天使攻入 NERV 总部：第 19 话，初号机断电后暴走，生啖力天使。",
-  "The Fourteenth Angel, Zeruel, invades Nerv HQ: in episode 19 Unit-01 runs out of power, goes berserk, and devours Zeruel alive.",
-  "第14使徒ゼルエルがNERV本部へ侵攻。第19話、初号機は電源を失って暴走し、ゼルエルを生きたまま喰らう。",
+  "The Fourteenth Angel, Zeruel, invades NERV HQ: in episode 19 Unit-01 runs out of power, goes berserk, and devours Zeruel alive.",
+  "第14使徒ゼルエルがネルフ本部へ侵攻。第19話、初号機は電源を失って暴走し、ゼルエルを生きたまま喰らう。",
   "제14사도 제르엘이 네르프 본부에 침입한다: 19화에서 초호기는 전력이 떨어져 폭주하고, 제르엘을 산 채로 먹어버린다.",
   "El Decimocuarto Ángel, Zeruel, invade el cuartel de Nerv: en el episodio 19 la Unidad-01 se queda sin energía, entra en berserk y devora vivo a Zeruel.",
   "Le Quatorzième Ange, Zeruel, envahit le QG de Nerv : dans l’épisode 19, l’Unité-01 tombe en panne d’énergie, entre en berserk et dévore Zeruel vivant."
@@ -874,8 +874,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "力天使劇照：攻入 NERV 總部",
   "力天使劇照：攻入 NERV 總部",
   "力天使剧照：攻入 NERV 总部",
-  "Zeruel still: invading Nerv HQ",
-  "ゼルエルの劇中カット：NERV本部へ侵攻",
+  "Zeruel still: invading NERV HQ",
+  "ゼルエルの劇中カット：ネルフ本部へ侵攻",
   "제르엘 스틸: 네르프 본부에 침입한다",
   "Fotograma de Zeruel: invadiendo el cuartel de Nerv",
   "Image de Zeruel : envahissant le QG de Nerv"
@@ -891,31 +891,31 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "L’Unité-00 entre à nouveau en berserk ; les souvenirs de Rei et la vraie nature des EVA commencent à affleurer. Shinji est avalé par la Mer de Dirac du Douzième Ange, Leliel, parle à « mère » dans son propre esprit pour la première fois, et l’Unité-01 déchire l’espace pour le sauver."
  ],
  "s3.b2": [
-  "美里與加持舊情復熾，加持向美里透露 NERV 地底的秘密——被釘在十字架上的「莉莉絲」，美里一直以為是亞當。",
-  "美里同加持舊情復熾，加持向美里透露 NERV 地底嘅秘密——被釘喺十字架上嘅「莉莉絲」，美里一直以為係亞當。",
-  "美里与加持旧情复炽，加持向美里透露 NERV 地底的秘密——被钉在十字架上的“莉莉丝”，美里一直以为是亚当。",
-  "Misato and Kaji rekindle their old flame, and Kaji reveals Nerv’s underground secret to her: the being crucified below is Lilith, which Misato had always believed was Adam.",
-  "ミサトと加持はよりを戻し、加持はNERV地下の秘密を明かす——十字架に磔にされているのはリリスで、ミサトはずっとアダムだと思っていた。",
-  "미사토와 카지는 옛 불꽃을 되살리고, 카지는 네르프 지하의 비밀을 그녀에게 밝힙니다. 아래 십자가에 못 박힌 존재는 릴리스이며, 미사토는 줄곧 아담인 줄 알았습니다.",
-  "Misato y Kaji reavivan su antigua llama, y Kaji le revela el secreto subterráneo de Nerv: el ser crucificado abajo es Lilith, que Misato siempre creyó que era Adán.",
-  "Misato et Kaji ravivent leur ancienne flamme, et Kaji lui révèle le secret souterrain de Nerv : l’être crucifié en bas est Lilith, que Misato avait toujours cru être Adam."
+  "美里與加持舊情復熾。加持帶美里去 NERV 地底，給她看被釘在十字架上的巨人，稱之為第一使徒「亞當」——但那其實是莉莉絲，美里與真嗣都還不知道。",
+  "美里同加持舊情復熾。加持帶美里去 NERV 地底，俾佢睇被釘喺十字架上嘅巨人，話係第一使徒「亞當」——但嗰個其實係莉莉絲，美里同真嗣都仲未知。",
+  "美里与加持旧情复炽。加持带美里去 NERV 地底，给她看被钉在十字架上的巨人，称之为第一使徒“亚当”——但那其实是莉莉丝，美里与真嗣都还不知道。",
+  "Misato and Kaji rekindle their old flame. Kaji takes her deep below NERV and shows her the giant crucified there, calling it Adam, the First Angel — but it is really Lilith, which neither Misato nor Shinji knows yet.",
+  "ミサトと加持はよりを戻す。加持はミサトをネルフ地下へ連れ、十字架に磔にされた巨人を見せて第一使徒「アダム」と呼ぶ——しかし実はリリスであり、ミサトもシンジもまだ知らない。",
+  "미사토와 카지는 옛 불꽃을 되살립니다. 카지는 미사토를 네르프 지하로 데려가 십자가에 못 박힌 거인을 보여주며 제1사도 ‘아담’이라고 부릅니다 — 하지만 그것은 사실 릴리스이며, 미사토도 신지도 아직 모릅니다.",
+  "Misato y Kaji reavivan su antigua llama. Kaji la lleva a lo profundo de Nerv y le muestra el gigante crucificado allí, llamándolo Adán, el Primer Ángel, pero en realidad es Lilith, algo que ni Misato ni Shinji saben todavía.",
+  "Misato et Kaji ravivent leur ancienne flamme. Kaji l’emmène au plus profond de Nerv et lui montre le géant crucifié là, en l’appelant Adam, le Premier Ange — mais c’est en réalité Lilith, ce que ni Misato ni Shinji ne savent encore."
  ],
  "s3.b3": [
-  "參號機啟動實驗被第十三使徒霰天使侵蝕，駕駛員是真嗣好友東治。真嗣不肯下手，源堂下令切換傀儡系統，初號機親手捏碎參號機駕駛艙，東治重傷截肢。",
-  "參號機啟動實驗被第十三使徒侵蝕，駕駛員係真嗣好友東治。真嗣唔肯落手，源堂下令切換傀儡系統，初號機親手捏碎參號機駕駛艙，東治重傷截肢。",
-  "三号机启动实验被第十三使徒霰天使侵蚀，驾驶员是真嗣好友东治。真嗣不肯下手，源堂下令切换傀儡系统，初号机亲手捏碎三号机驾驶舱，东治重伤截肢。",
-  "Unit-03’s activation test is hijacked by the Thirteenth Angel, Bardiel — with Shinji’s friend Toji as its pilot. Shinji refuses to fight, so Gendo orders the Dummy System engaged; Unit-01 crushes Unit-03’s entry plug with its own hands, leaving Toji maimed.",
-  "参号機の起動実験は第13使徒バルディエルに侵蝕され、パイロットはシンジの友人トウジだった。シンジが手を下せないと、ゲンドウはダミーシステムへの切り替えを命じ、初号機は参号機のエントリープラグを自らの手で握り潰す。トウジは重傷を負い脚を失う。",
-  "3호기 기동 실험을 제13사도 바르디엘이 탈취합니다 — 파일럿은 신지의 친구 토지입니다. 신지가 싸우기를 거부하자 겐도는 더미 시스템 가동을 명령합니다. 초호기는 자기 손으로 3호기의 엔트리 플러그를 으깨고, 토지는 불구가 됩니다.",
-  "La prueba de activación de la Unidad-03 es secuestrada por el Decimotercer Ángel, Bardiel, con Toji, amigo de Shinji, como piloto. Shinji se niega a luchar, así que Gendo ordena activar el sistema Dummy; la Unidad-01 aplasta el Entry Plug de la Unidad-03 con sus propias manos, dejando a Toji mutilado.",
-  "L’essai d’activation de l’Unité-03 est détourné par le Treizième Ange, Bardiel — avec Toji, l’ami de Shinji, comme pilote. Shinji refuse de se battre, alors Gendo ordonne d’engager le système Dummy ; l’Unité-01 écrase l’Entry Plug de l’Unité-03 de ses propres mains, laissant Toji mutilé."
+  "參號機啟動實驗被第十三使徒霰天使侵蝕，駕駛員是真嗣好友東治——但真嗣當時並不知道，只因裡面有人而拒絕下手。源堂下令切換傀儡系統，初號機親手捏碎參號機駕駛艙，東治重傷截肢。",
+  "參號機啟動實驗被第十三使徒侵蝕，駕駛員係真嗣好友東治——但真嗣當時唔知道，淨係因為入面有人而拒絕落手。源堂下令切換傀儡系統，初號機親手捏碎參號機駕駛艙，東治重傷截肢。",
+  "三号机启动实验被第十三使徒霰天使侵蚀，驾驶员是真嗣好友东治——但真嗣当时并不知道，只因里面有人而拒绝下手。源堂下令切换傀儡系统，初号机亲手捏碎三号机驾驶舱，东治重伤截肢。",
+  "Unit-03’s activation test is hijacked by the Thirteenth Angel, Bardiel — with Shinji’s friend Toji as its pilot, though Shinji does not know that at the time and refuses to fight simply because someone is inside. Gendo orders the Dummy System engaged; Unit-01 crushes Unit-03’s Entry Plug with its own hands, leaving Toji maimed.",
+  "参号機の起動実験は第13使徒バルディエルに侵蝕され、パイロットはシンジの友人トウジだった。ただしシンジは当時それを知らず、中に人がいるというだけで手を下せない。ゲンドウはダミーシステムへの切り替えを命じ、初号機は参号機のエントリープラグを自らの手で握り潰す。トウジは重傷を負い脚を失う。",
+  "3호기 기동 실험을 제13사도 바르디엘이 탈취합니다 — 파일럿은 신지의 친구 토지이지만, 신지는 당시 그 사실을 모른 채 안에 사람이 있다는 것만으로 싸우기를 거부합니다. 겐도는 더미 시스템 가동을 명령합니다. 초호기는 자기 손으로 3호기의 엔트리 플러그를 으깨고, 토지는 불구가 됩니다.",
+  "La prueba de activación de la Unidad-03 es secuestrada por el Decimotercer Ángel, Bardiel, con Toji, amigo de Shinji, como piloto, aunque Shinji no lo sabe en ese momento y se niega a luchar solo porque hay alguien dentro. Gendo ordena activar el sistema Dummy; la Unidad-01 aplasta el Entry Plug de la Unidad-03 con sus propias manos, dejando a Toji mutilado.",
+  "L’essai d’activation de l’Unité-03 est détourné par le Treizième Ange, Bardiel — avec Toji, l’ami de Shinji, comme pilote, bien que Shinji l’ignore alors et refuse de se battre simplement parce qu’il y a quelqu’un dedans. Gendo ordonne d’engager le système Dummy ; l’Unité-01 écrase l’Entry Plug de l’Unité-03 de ses propres mains, laissant Toji mutilé."
  ],
  "s3.b4": [
   "真嗣第一次真正反抗父親、辭職離開 NERV。但第十四使徒力天使壓倒性攻入，麗與明日香落敗，真嗣回去上機；初號機斷電後暴走，生啖力天使，取得 S² 機關，成為「近神」的存在。",
   "真嗣第一次真正反抗父親、辭職離開 NERV。但第十四使徒力天使壓倒性攻入，麗同明日香落敗，真嗣返去上機；初號機斷電後暴走，生啖力天使，取得 S² 機關，成為「近神」嘅存在。",
   "真嗣第一次真正反抗父亲、辞职离开 NERV。但第十四使徒力天使压倒性攻入，丽与明日香落败，真嗣回去上机；初号机断电后暴走，生啖力天使，取得 S² 机关，成为“近神”的存在。",
-  "Shinji defies his father for real for the first time and quits Nerv. But the Fourteenth Angel Zeruel overwhelms Rei and Asuka, and Shinji returns to pilot; Unit-01 loses power, goes berserk, devours Zeruel and takes its S² Engine, becoming something close to a god.",
-  "シンジは初めて本気で父に反抗し、NERVを辞める。しかし第14使徒ゼルエルが圧倒的に攻め込み、レイとアスカが敗れ、シンジは戻って乗る。初号機は電源を失って暴走し、ゼルエルを喰らってS²機関を手に入れ、「神に近い存在」となる。",
+  "Shinji defies his father for real for the first time and quits NERV. But the Fourteenth Angel Zeruel overwhelms Rei and Asuka, and Shinji returns to pilot; Unit-01 loses power, goes berserk, devours Zeruel and takes its S² Engine, becoming something close to a god.",
+  "シンジは初めて本気で父に反抗し、ネルフを辞める。しかし第14使徒ゼルエルが圧倒的に攻め込み、レイとアスカが敗れ、シンジは戻って乗る。初号機は電源を失って暴走し、ゼルエルを喰らってS²機関を手に入れ、「神に近い存在」となる。",
   "신지는 처음으로 진짜로 아버지에게 맞서 네르프를 그만둡니다. 그러나 제14사도 제르엘이 레이와 아스카를 압도하자 신지는 돌아와 조종합니다. 초호기는 전력을 잃고 폭주해 제르엘을 먹고 S² 기관을 취하며, 신에 가까운 존재가 됩니다.",
   "Shinji desafía de verdad a su padre por primera vez y deja Nerv. Pero el Decimocuarto Ángel, Zeruel, supera a Rei y Asuka, y Shinji vuelve a pilotar; la Unidad-01 pierde energía, entra en berserk, devora a Zeruel y toma su Motor S², convirtiéndose en algo cercano a un dios.",
   "Shinji défie vraiment son père pour la première fois et quitte Nerv. Mais le Quatorzième Ange, Zeruel, submerge Rei et Asuka, et Shinji revient piloter ; l’Unité-01 perd son énergie, entre en berserk, dévore Zeruel et prend son Moteur S², devenant quelque chose de proche d’un dieu."
@@ -924,7 +924,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "傀儡系統捏碎駕駛艙那一刻。真嗣明白：在父親眼中，他與東治都是可以犧牲的棋子。父子關係由「疏遠」變成「決裂」。",
   "傀儡系統捏碎駕駛艙嗰一刻。真嗣明白：喺父親眼中，佢同東治都係可以犧牲嘅棋子。父子關係由「疏遠」變成「決裂」。",
   "傀儡系统捏碎驾驶舱那一刻。真嗣明白：在父亲眼中，他与东治都是可以牺牲的棋子。父子关系由“疏远”变成“决裂”。",
-  "The moment the Dummy System crushes the entry plug. Shinji understands: in his father’s eyes, he and Toji are both expendable pawns. Father and son go from “distant” to “broken”.",
+  "The moment the Dummy System crushes the Entry Plug. Shinji understands: in his father’s eyes, he and Toji are both expendable pawns. Father and son go from “distant” to “broken”.",
   "ダミーシステムがエントリープラグを握り潰す瞬間。シンジは悟る——父の目には自分もトウジも犠牲にできる駒なのだと。父子関係は「疎遠」から「決裂」へ変わる。",
   "더미 시스템이 엔트리 플러그를 으깨는 순간. 신지는 깨닫습니다. 아버지의 눈에는 자신도 토지도 소모품 말일 뿐이라는 것을. 부자는 ‘먼 사이’에서 ‘깨진 사이’가 됩니다.",
   "El momento en que el sistema Dummy aplasta el Entry Plug. Shinji entiende: a ojos de su padre, él y Toji son peones desechables. Padre e hijo pasan de «distantes» a «rotos».",
@@ -934,7 +934,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "傀儡系統（用麗的思考模式複製）、初號機取得 S² 機關後不再需要電源、SEELE 對源堂開始不信任。",
   "傀儡系統（用麗嘅思考模式複製）、初號機取得 S² 機關後唔再需要電源、SEELE 對源堂開始唔信任。",
   "傀儡系统（用丽的思考模式复制）、初号机取得 S² 机关后不再需要电源、SEELE 对源堂开始不信任。",
-  "The Dummy System (copied from Rei’s thought patterns), Unit-01 no longer needing external power after taking the S² Engine, and Seele beginning to distrust Gendo.",
+  "The Dummy System (copied from Rei’s thought patterns), Unit-01 no longer needing external power after taking the S² Engine, and SEELE beginning to distrust Gendo.",
   "ダミーシステム（レイの思考パターンの複製）、S²機関を得て外部電源を必要としなくなった初号機、そしてゲンドウを疑い始めるゼーレ。",
   "더미 시스템(레이의 사고 패턴을 복사한 것), S² 기관을 취한 뒤 외부 전력이 필요 없어진 초호기, 그리고 겐도를 불신하기 시작하는 제레.",
   "El sistema Dummy (copiado de los patrones de pensamiento de Rei), la Unidad-01 ya sin necesidad de energía externa tras tomar el Motor S², y Seele empezando a desconfiar de Gendo.",
@@ -1041,9 +1041,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Kaworu Nagisa apparaît — la seule personne qui accepte Shinji inconditionnellement et lui dit « Je t’aime ». Mais c’est le dernier Ange, venu atteindre Lilith sous terre. Découvrant que ce n’est pas Adam, Kaworu choisit de laisser Shinji le tuer."
  ],
  "s4.key": [
-  "真嗣握住薰，畫面靜止了數分鐘，才下手。那段沉默是全劇最重的一幕：他親手殺死唯一理解他的人。",
-  "真嗣揸住薰，成分幾鐘靜止畫面，先落手。嗰段沉默係全劇最重嘅一幕：佢親手殺死唯一理解佢嘅人。",
-  "真嗣握住薰，画面静止了数分钟，才下手。那段沉默是全剧最重的一幕：他亲手杀死唯一理解他的人。",
+  "真嗣握住薰，畫面靜止了約一分鐘，才下手。那段沉默是全劇最重的一幕：他親手殺死唯一理解他的人。",
+  "真嗣揸住薰，畫面靜止咗約一分鐘，先落手。嗰段沉默係全劇最重嘅一幕：佢親手殺死唯一理解佢嘅人。",
+  "真嗣握住薰，画面静止了约一分钟，才下手。那段沉默是全剧最重的一幕：他亲手杀死唯一理解他的人。",
   "Shinji holds Kaworu in Unit-01’s hand through a full minute of still frames before he can act. That silence is the heaviest scene in the series: he kills, with his own hands, the only person who understood him.",
   "シンジはカヲルを握ったまま、1分以上の静止画を経てようやく手を下す。その沈黙は全編で最も重い場面——唯一自分を理解してくれた人を、自らの手で殺すのだ。",
   "신지는 행동하기 전, 정지 화면이 이어지는 꼬박 1분 동안 초호기의 손에 카오루를 쥐고 있습니다. 그 침묵은 시리즈에서 가장 무거운 장면입니다. 자기를 이해해 준 유일한 사람을 자기 손으로 죽이는 것입니다.",
@@ -1051,10 +1051,10 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Shinji tient Kaworu dans la main de l’Unité-01 pendant une minute entière d’images fixes avant de pouvoir agir. Ce silence est la scène la plus lourde de la série : il tue, de ses propres mains, la seule personne qui l’ait compris."
  ],
  "s4.fore": [
-  "麗的複製人真相、薰口中「A.T. Field 是每個人都有的心之壁」、SEELE 準備親自出手、源堂將亞當胚胎植入自己手掌。",
-  "麗嘅複製人真相、薰口中「A.T. Field 係每個人都有嘅心之壁」、SEELE 準備親自出手、源堂將亞當胚胎植入自己手掌。",
-  "丽的复制人真相、薰口中“A.T. Field 是每个人都有的心之壁”、SEELE 准备亲自出手、源堂将亚当胚胎植入自己手掌。",
-  "The truth that Rei is a clone; Kaworu’s words that the A.T. Field is “the wall of the heart that everyone has”; Seele preparing to act directly; Gendo implanting the Adam embryo into his own palm.",
+  "麗的複製人真相、薰口中「A.T.力場 是每個人都有的心之壁」、SEELE 準備親自出手、源堂將亞當胚胎植入自己手掌。",
+  "麗嘅複製人真相、薰口中「A.T.力場 係每個人都有嘅心之壁」、SEELE 準備親自出手、源堂將亞當胚胎植入自己手掌。",
+  "丽的复制人真相、薰口中“AT力场 是每个人都有的心之壁”、SEELE 准备亲自出手、源堂将亚当胚胎植入自己手掌。",
+  "The truth that Rei is a clone; Kaworu’s words that the A.T. Field is “the wall of the heart that everyone has”; SEELE preparing to act directly; Gendo implanting the Adam embryo into his own palm.",
   "レイがクローンだという真実、カヲルの「A.T.フィールドは誰もが持つ心の壁」という言葉、自ら動こうとするゼーレ、そしてアダムの胎児を自らの掌に埋め込むゲンドウ。",
   "레이가 클론이라는 진실, A.T. 필드는 “누구나 가진 마음의 벽”이라는 카오루의 말, 직접 움직일 준비를 하는 제레, 아담의 배아를 자기 손바닥에 심는 겐도.",
   "La verdad de que Rei es un clon; las palabras de Kaworu de que el Campo A.T. es «el muro del corazón que todos tienen»; Seele preparándose para actuar directamente; Gendo implantándose el embrión de Adán en la palma.",
@@ -1244,8 +1244,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "SEELE 派軍隊攻入 NERV，要奪取初號機完成補完。真嗣自暴自棄、拒絕上機；明日香昏迷中被放入貳號機沉入湖底。",
   "SEELE 派軍隊攻入 NERV，要奪取初號機完成補完。真嗣自暴自棄、拒絕上機；明日香昏迷中被放入貳號機沉入湖底。",
   "SEELE 派军队攻入 NERV，要夺取初号机完成补完。真嗣自暴自弃、拒绝上机；明日香昏迷中被放入二号机沉入湖底。",
-  "Seele sends the military into Nerv to seize Unit-01 and complete Instrumentality. Shinji, in despair, refuses to pilot; the unconscious Asuka is placed in Unit-02 and sunk to the bottom of the lake.",
-  "ゼーレは軍をNERVへ送り込み、初号機を奪って補完を完成させようとする。シンジは自暴自棄で乗ることを拒み、昏睡中のアスカは弐号機に入れられて湖底へ沈められる。",
+  "SEELE sends the military into NERV to seize Unit-01 and complete Instrumentality. Shinji, in despair, refuses to pilot; the unconscious Asuka is placed in Unit-02 and sunk to the bottom of the lake.",
+  "ゼーレは軍をネルフへ送り込み、初号機を奪って補完を完成させようとする。シンジは自暴自棄で乗ることを拒み、昏睡中のアスカは弐号機に入れられて湖底へ沈められる。",
   "제레는 군을 네르프에 투입해 초호기를 빼앗고 인류보완을 완성하려 합니다. 절망한 신지는 조종을 거부하고, 의식 없는 아스카는 2호기에 태워져 호수 바닥에 가라앉습니다.",
   "Seele envía al ejército a Nerv para apoderarse de la Unidad-01 y completar la Complementación. Shinji, desesperado, se niega a pilotar; Asuka, inconsciente, es colocada en la Unidad-02 y hundida en el fondo del lago.",
   "Seele envoie l’armée dans Nerv pour s’emparer de l’Unité-01 et achever la Complémentarité. Shinji, désespéré, refuse de piloter ; Asuka, inconsciente, est placée dans l’Unité-02 et coulée au fond du lac."
@@ -1427,7 +1427,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Tokyo-3 in Hakone, Unit-03's Matsushiro test site, Village-3 in Hamamatsu, the final scene at Ube-Shinkawa — 11 real locations on a map with scenes, access and route ideas for a Japan trip.",
   "箱根・第3新東京市、松代の3号機実験場、浜松・第3村、宇部新川駅ラストシーンなど実在11か所を地図に。対応場面・アクセス・回り方付きで、日本旅行のついでに。",
   "하코네 제3신도쿄시, 3호기 마츠시로 테스트 장소, 하마마츠 제3마을, 우베신카와 마지막 장면. 장면, 접근, 일본 여행 경로 아이디어와 함께 지도 실제 장소 11곳.",
-  "Tokyo-3 en Hakone, sitio de prueba Matsushiro de Unidad-03, Village-3 en Hamamatsu, escena final en Ube-Shinkawa: 11 lugares reales en mapa con escenas, acceso e ideas de ruta para viaje a Japón.",
+  "Tokio-3 en Hakone, sitio de prueba Matsushiro de Unidad-03, Villa-3 en Hamamatsu, escena final en Ube-Shinkawa: 11 lugares reales en mapa con escenas, acceso e ideas de ruta para viaje a Japón.",
   "Tokyo-3 à Hakone, site d’essai Matsushiro de l’Unité-03, Village-3 à Hamamatsu, scène finale à Ube-Shinkawa — 11 lieux réels sur carte avec scènes, accès et idées d’itinéraire pour voyage au Japon."
  ],
  "home.eAnnoT": [
@@ -1443,12 +1443,12 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
  "home.eAnnoP": [
   "由《王立宇宙軍》《藍寶石之謎》到《新哥斯拉》《新超人》《新幪面超人》：庵野如何由特攝愛好者走到 EVA，再帶著 EVA 的方法論重拍童年偶像，附觀看次序建議。",
   "由《王立宇宙軍》《藍寶石之謎》到《新哥斯拉》《新超人》《新幪面超人》：庵野點樣由特攝愛好者走到 EVA，再帶住 EVA 嘅方法論重拍童年偶像，附觀看次序建議。",
-  "由《王立宇宙军》《蓝宝石之谜》到《新哥斯拉》《新奥特曼》《新假面骑士》：庵野如何由特摄粉丝走到 EVA，再带着 EVA 的方法论重拍童年偶像，附观看次序建议。",
+  "由《王立宇宙军》《蓝宝石之谜》到《新哥斯拉》《新奥特曼》《新假面骑士》：庵野如何由特摄爱好者走到 EVA，再带着 EVA 的方法论重拍童年偶像，附观看次序建议。",
   "From Royal Space Force and Nadia to Shin Godzilla, Shin Ultraman and Shin Kamen Rider: how Anno travelled from tokusatsu enthusiast to EVA, then remade his childhood heroes with EVA's method — plus viewing-order routes.",
   "『王立宇宙軍』『ナディア』から『シン・ゴジラ』『シン・ウルトラマン』『シン・仮面ライダー』まで。特撮愛好家からEVAへ、そしてEVAの方法論で少年時代のヒーローを撮り直す道のりと、見る順番の提案。",
   "왕립우주군과 나디아부터 신 고질라, 신 울트라맨, 신 가면라이더까지. 안노가 특촬 애호가에서 EVA로 이동하고 EVA 방법으로 어린 시절 영웅을 다시 만든 방식과 시청 순서 경로.",
-  "Desde Royal Space Force y Nadia a Shin Godzilla, Shin Ultraman y Shin Kamen Rider: cómo Anno viajó de enthusiast tokusatsu a EVA, luego rehízo héroes infancia con método EVA, más rutas orden visionado.",
-  "De Royal Space Force et Nadia à Shin Godzilla, Shin Ultraman et Shin Kamen Rider : comment Anno a voyagé de enthusiast tokusatsu à EVA, puis refait ses héros d’enfance avec la méthode EVA — plus parcours d’ordre de visionnage."
+  "Desde Royal Space Force y Nadia a Shin Godzilla, Shin Ultraman y Shin Kamen Rider: cómo Anno viajó de aficionado al tokusatsu a EVA, luego rehízo héroes infancia con método EVA, más rutas orden visionado.",
+  "De Royal Space Force et Nadia à Shin Godzilla, Shin Ultraman et Shin Kamen Rider : comment Anno a voyagé de passionné de tokusatsu à EVA, puis refait ses héros d’enfance avec la méthode EVA — plus parcours d’ordre de visionnage."
  ],
  "home.eOfficialT": [
   "官方渠道",
@@ -1476,9 +1476,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "官方网站、社交与影音、观看作品、音乐、商店周边、漫画出版，全部集中在这一页。所有按钮都会在新标签页开启，方便直接前往；本站是非官方整理站，最新公布以官方渠道为准。",
   "Official sites, social and video, where to watch, music, shops and manga publishers — all in one place. Every button opens in a new tab. This is an unofficial archive; official channels prevail for the latest announcements.",
   "公式サイト、SNS・動画、配信、音楽、ショップ、漫画の出版社まで1ページに集約。ボタンはすべて新しいタブで開きます。本サイトは非公式の整理サイトです。最新情報は公式発表をご確認ください。",
-  "공식 사이트, 소셜과 비디오, 시청처, 음악, 상점, 만화 출판사를 한곳에. 모든 버튼은 새 탭에서 열린다. 본 사이트는 비공식 애호가 아카이브이며 최신 발표는 공식 채널이 우선한다.",
-  "Sitios oficiales, social y video, dónde ver, música, tiendas y editoriales manga, todo en un lugar. Cada botón abre en pestaña nueva. Este es archivo no oficial no oficial; canales oficiales prevalecen para anuncios recientes.",
-  "Sites officiels, social et vidéo, où regarder, musique, boutiques et éditeurs manga — tout en un lieu. Chaque bouton ouvre dans nouvel onglet. Ceci est archive enthusiasts non officielle ; canaux officiels prévalent pour annonces récentes."
+  "공식 사이트, 소셜과 비디오, 시청처, 음악, 상점, 만화 출판사를 한곳에. 모든 버튼은 새 탭에서 열린다. 본 사이트는 비공식 정리 사이트이며 최신 발표는 공식 채널이 우선한다.",
+  "Sitios oficiales, social y video, dónde ver, música, tiendas y editoriales manga, todo en un lugar. Cada botón abre en pestaña nueva. Este es un archivo no oficial; canales oficiales prevalecen para anuncios recientes.",
+  "Sites officiels, social et vidéo, où regarder, musique, boutiques et éditeurs manga — tout en un lieu. Chaque bouton ouvre dans nouvel onglet. Ceci est une archive non officielle ; canaux officiels prévalent pour annonces récentes."
  ],
  "of.gal1": [
   "官方消息先看 EVA 官方網站與官方社交帳號",
@@ -2160,26 +2160,6 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Eventos 30 aniversario, nueva serie, streaming Netflix, conciertos y productos nuevos en un lugar, con fechas, categorías y enlaces fuentes oficiales, actualizado regularmente.",
   "Événements 30e anniversaire, nouvelle série, streaming Netflix, concerts et nouveaux produits en un lieu, avec dates, catégories et liens sources officielles, mis à jour régulièrement."
  ],
- "home.aboutH": [
-  "關於本站的定位",
-  "關於本站嘅定位",
-  "关于本站的定位",
-  "What this site is",
-  "このサイトの位置づけ",
-  "이 사이트는 무엇인가",
-  "Qué es este sitio",
-  "Ce qu’est ce site"
- ],
- "home.aboutP": [
-  "自發維護的<b>非官方整理網站</b>，與 khara、GAINAX 等官方無關。",
-  "自發維護嘅<b>非官方整理網站</b>，同 khara、GAINAX 等官方無關。",
-  "愛好者自发维护的<b>非官方整理网站</b>，与 khara、GAINAX 等官方无关。",
-  "An <b>unofficial archive</b> maintained unofficially, with no connection to khara, GAINAX or other official bodies.",
-  "有志が自主的に運営する<b>非公式の整理サイト</b>で、khara・GAINAX等の公式とは関係ありません。",
-  "애호가이 유지하는 <b>비공식 애호가 아카이브</b>로 카라, 가이낙스, 다른 공식 기관과 연결이 없다.",
-  "Un <b>archivo no oficial no oficial</b> mantenido de forma no oficial, sin conexión khara, GAINAX u otros cuerpos oficiales.",
-  "Une <b>archive enthusiasts non officielle</b> maintenue de façon non officielle, sans connexion khara, GAINAX ou autres corps officiels."
- ],
  "home.eAboutT": [
   "關於本站",
   "關於本站",
@@ -2191,14 +2171,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "À propos de ce site"
  ],
  "home.eAboutP": [
-  "本站的定位與目的：為什麼以非官方整理方式維護、收錄什麼、不收錄什麼、資料如何查證與更新。第一次來，建議先看這一頁。",
-  "本站嘅定位同目的：點解以非官方整理方式維護、收錄乜嘢、唔收錄乜嘢、資料點查證同更新。第一次嚟，建議先睇呢一頁。",
-  "本站的定位与目的：为什么以非官方整理方式维护、收录什么、不收录什么、资料如何查证与更新。第一次来，建议先看这一页。",
-  "What this site is for: why it is maintained as a archive, what it covers and does not cover, and how sources are checked and updated. First time here? Start with this page.",
-  "本サイトの位置づけと目的：なぜ非官方整理として運営するのか、何を収録し何を収録しないのか、出典の確認と更新の方法。初めての方はまずこのページをどうぞ。",
-  "이 사이트 목적: 애호가 아카이브로 유지되는 이유, 다루는 것과 다루지 않는 것, 출처 확인과 업데이트 방식. 처음이라면 이 페이지부터 시작할 것.",
-  "Para qué es este sitio: por qué se mantiene archivo no oficial, qué cubre y no cubre, y cómo fuentes se comprueban y actualizan. ¿Primera vez aquí? Empieza esta página.",
-  "À quoi sert ce site : pourquoi il est maintenu archive enthusiasts, ce qu’il couvre et ne couvre pas, et comment sources sont vérifiées et mises à jour. Première fois ici ? Commencez cette page."
+  "本站的定位與目的：如何維護、收錄什麼、不收錄什麼、資料如何查證與更新。第一次來，建議先看這一頁。",
+  "本站嘅定位同目的：點維護、收錄乜嘢、唔收錄乜嘢、資料點查證同更新。第一次嚟，建議先睇呢一頁。",
+  "本站的定位与目的：如何维护、收录什么、不收录什么、资料如何查证与更新。第一次来，建议先看这一页。",
+  "What this site is for: how it is maintained, what it covers and does not cover, and how sources are checked and updated. First time here? Start with this page.",
+  "本サイトの位置づけと目的：どのように運営しているのか、何を収録し何を収録しないのか、出典の確認と更新の方法。初めての方はまずこのページをどうぞ。",
+  "이 사이트 목적: 어떻게 유지되는지, 다루는 것과 다루지 않는 것, 출처 확인과 업데이트 방식. 처음이라면 이 페이지부터 시작할 것.",
+  "Para qué es este sitio: cómo se mantiene, qué cubre y no cubre, y cómo fuentes se comprueban y actualizan. ¿Primera vez aquí? Empieza esta página.",
+  "À quoi sert ce site : comment il est maintenu, ce qu’il couvre et ne couvre pas, et comment sources sont vérifiées et mises à jour. Première fois ici ? Commencez cette page."
  ],
  "ab.btnAbout": [
   "閱讀關於本站 ›",
@@ -2261,14 +2241,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "À propos de ce site : but et portée ›"
  ],
  "ab.lead": [
-  "EVA 整理站是一個非官方、自發維護的整理網站。這一頁說明本站的定位、目的、收錄範圍與整理原則，讓第一次來訪的讀者知道：這裡有什麼、沒有什麼，以及資料應該如何理解。",
-  "EVA 整理站係一個非官方、自發維護嘅整理網站。呢一頁說明本站嘅定位、目的、收錄範圍同整理原則，俾第一次嚟嘅讀者知道：呢度有乜嘢、冇乜嘢，同埋資料應該點理解。",
-  "EVA 整理站是一个非官方、自发维护的整理网站。这一页说明本站的定位、目的、收录范围与整理原则，让第一次来访的读者知道：这里有什么、没有什么，以及资料应该如何理解。",
-  "The EVA Archive is an unofficial, unofficially maintained reference site. This page explains its positioning, purpose, scope and editorial principles, so first-time visitors know what is here, what is not, and how to read the material.",
-  "エヴァ整理サイトは、有志が自主的に運営する非公式の整理サイトです。このページでは位置づけ・目的・収録範囲・整理の原則を説明します。初めて訪れた方が、ここに何があり何がないか、情報をどう読めばよいか分かるようにするためのページです。",
-  "EVA 애호가 아카이브는 비공식 애호가 유지 참조 사이트다. 이 페이지는 위치, 목적, 범위, 편집 원칙을 설명해 처음 방문객이 여기 무엇이 있고 무엇이 없으며 자료 읽는 법을 알게 한다.",
-  "Archivo Enthusiasts EVA es sitio referencia no oficial mantenido enthusiasts. Esta página explica posicionamiento, propósito, alcance y principios editoriales, para que visitantes primera vez sepan qué hay aquí, qué no, y cómo leer material.",
-  "Archive Enthusiasts EVA est site référence non officiel maintenu enthusiasts. Cette page explique positionnement, but, portée et principes éditoriaux, pour que visiteurs première fois sachent ce qui est ici, ce qui ne l’est pas, et comment lire matériau."
+  "EVA 整理站是一個非官方整理網站。這一頁說明本站的定位、目的、收錄範圍與整理原則，讓第一次來訪的讀者知道：這裡有什麼、沒有什麼，以及資料應該如何理解。",
+  "EVA 整理站係一個非官方整理網站。呢一頁說明本站嘅定位、目的、收錄範圍同整理原則，俾第一次嚟嘅讀者知道：呢度有乜嘢、冇乜嘢，同埋資料應該點理解。",
+  "EVA 整理站是一个非官方整理网站。这一页说明本站的定位、目的、收录范围与整理原则，让第一次来访的读者知道：这里有什么、没有什么，以及资料应该如何理解。",
+  "The EVA Archive is an unofficial reference site. This page explains its positioning, purpose, scope and editorial principles, so first-time visitors know what is here, what is not, and how to read the material.",
+  "エヴァ整理サイトは非公式の整理サイトです。このページでは位置づけ・目的・収録範囲・整理の原則を説明します。初めて訪れた方が、ここに何があり何がないか、情報をどう読めばよいか分かるようにするためのページです。",
+  "EVA 정리 사이트는 비공식 참조 사이트다. 이 페이지는 위치, 목적, 범위, 편집 원칙을 설명해 처음 방문객이 여기 무엇이 있고 무엇이 없으며 자료 읽는 법을 알게 한다.",
+  "EVA Archive es un sitio de referencia no oficial. Esta página explica posicionamiento, propósito, alcance y principios editoriales, para que visitantes primera vez sepan qué hay aquí, qué no, y cómo leer material.",
+  "EVA Archive est un site de référence non officiel. Cette page explique positionnement, but, portée et principes éditoriaux, pour que visiteurs première fois sachent ce qui est ici, ce qui ne l’est pas, et comment lire matériau."
  ],
  "ab.gal1": [
   "TV 版（1995）：一切的起點",
@@ -2314,21 +2294,21 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "定位：非官方整理，不是官方網站",
   "定位：非官方整理，唔係官方網站",
   "定位：非官方整理，不是官方网站",
-  "Positioning: a archive, not an official site",
-  "位置づけ：非官方整理であり、公式サイトではありません",
-  "위치: 애호가 아카이브, 공식 사이트 아님",
+  "Positioning: an unofficial archive, not an official site",
+  "位置づけ：非公式の整理サイトであり、公式サイトではありません",
+  "위치: 비공식 정리 사이트, 공식 사이트 아님",
   "Posicionamiento: archivo no oficial, no sitio oficial",
-  "Positionnement : archive enthusiasts, pas site officiel"
+  "Positionnement : archive non officielle, pas site officiel"
  ],
  "ab.whatP": [
-  "「非官方整理」指本站由愛好者以非官方方式方式自發整理：把公開播出／上映的作品內容、官方公布與可查證的公開資料，重新分類、摘要、翻譯與評論，方便其他觀眾查閱。本站<b>不是</b> khara、GAINAX、EVANGELION STORE 或任何官方機構的網站，與官方沒有合作、授權或從屬關係；站名與版面中的 EVA、NERV 等字樣，僅用於指稱與評論原作。",
-  "「非官方整理」指本站由愛好者以非官方方式方式自發整理：將公開播出／上映嘅作品內容、官方公布同可查證嘅公開資料，重新分類、摘要、翻譯同評論，方便其他觀眾查閱。本站<b>唔係</b> khara、GAINAX、EVANGELION STORE 或者任何官方機構嘅網站，同官方冇合作、授權或從屬關係；站名同版面入面嘅 EVA、NERV 等字樣，只係用嚟指稱同評論原作。",
-  "“非官方整理”指本站由愛好者以非官方方式方式自发整理：把公开播出／上映的作品内容、官方公布与可查证的公开资料，重新分类、摘要、翻译与评论，方便其他观众查阅。本站<b>不是</b> khara、GAINAX、EVANGELION STORE 或任何官方机构的网站，与官方没有合作、授权或从属关系；站名与版面中的 EVA、NERV 等字样，仅用于指称与评论原作。",
-  "“Unofficial archive” means this site is compiled unofficially on their own initiative: publicly broadcast / released works, official announcements and verifiable public sources, reorganised, summarised, translated and commented on for other viewers. This site is <b>not</b> run by khara, GAINAX, EVANGELION STORE or any official body, and has no partnership, licence or affiliation with them; names such as EVA and NERV appear only to refer to and comment on the works.",
-  "「非官方整理」とは、有志が自主的に、公開・放送された作品内容、公式発表、確認可能な公開情報を再分類・要約・翻訳・評論し、他の視聴者が調べやすくしたものです。本サイトは khara、GAINAX、EVANGELION STORE 等の公式機関のサイトでは<b>ありません</b>。公式との提携・許諾・従属関係もありません。サイト名や画面中の EVA、NERV 等の表記は、原作を指し評論するためだけに用いています。",
-  "「애호가 아카이브」는 이 사이트가 애호가 자발로 모았음을 뜻한다. 공개 방송·발매 작품, 공식 발표, 검증 가능 공개 출처를 다른 시청자를 위해 재구성, 요약, 번역, 해설한다. 이 사이트는 카라, 가이낙스, EVANGELION STORE, 어떤 공식 기관이 운영하지 <b>않으며</b> 제휴, 라이선스, 소속이 없다. EVA와 NERV 같은 이름은 작품 참조와 해설 위해서만 나타난다.",
-  "«Archivo enthusiasts» significa este sitio compilado de forma no oficial iniciativa propia: obras públicamente emitidas / lanzadas, anuncios oficiales y fuentes públicas verificables, reorganizadas, resumidas, traducidas y comentadas otros espectadores. Este sitio <b>no</b> es dirigido khara, GAINAX, EVANGELION STORE ni ningún cuerpo oficial, y no tiene asociación, licencia o afiliación con ellos; nombres como EVA y NERV aparecen solo referir y comentar obras.",
-  "« Archive enthusiasts » signifie ce site compilé par enthusiasts initiative propre : œuvres publiquement diffusées / sorties, annonces officielles et sources publiques vérifiables, réorganisées, résumées, traduites et commentées autres spectateurs. Ce site n’est <b>pas</b> dirigé khara, GAINAX, EVANGELION STORE ou aucun corps officiel, et n’a aucun partenariat, licence ou affiliation avec eux ; noms comme EVA et NERV apparaissent seulement référer et commenter œuvres."
+  "本站把公開播出／上映的作品內容、官方公布與可查證的公開資料，重新分類、摘要、翻譯與評論，方便觀眾查閱。本站<b>不是</b> khara、GAINAX、EVANGELION STORE 或任何官方機構的網站，與官方沒有合作、授權或從屬關係；站名與版面中的 EVA、NERV 等字樣，僅用於指稱與評論原作。",
+  "本站將公開播出／上映嘅作品內容、官方公布同可查證嘅公開資料，重新分類、摘要、翻譯同評論，方便觀眾查閱。本站<b>唔係</b> khara、GAINAX、EVANGELION STORE 或者任何官方機構嘅網站，同官方冇合作、授權或從屬關係；站名同版面入面嘅 EVA、NERV 等字樣，只係用嚟指稱同評論原作。",
+  "本站把公开播出／上映的作品内容、官方公布与可查证的公开资料，重新分类、摘要、翻译与评论，方便观众查阅。本站<b>不是</b> khara、GAINAX、EVANGELION STORE 或任何官方机构的网站，与官方没有合作、授权或从属关系；站名与版面中的 EVA、NERV 等字样，仅用于指称与评论原作。",
+  "This site reorganises, summarises, translates and comments on publicly broadcast / released works, official announcements and verifiable public sources for viewers. This site is <b>not</b> run by khara, GAINAX, EVANGELION STORE or any official body, and has no partnership, licence or affiliation with them; names such as EVA and NERV appear only to refer to and comment on the works.",
+  "本サイトは、公開・放送された作品内容、公式発表、確認可能な公開情報を再分類・要約・翻訳・評論し、視聴者が調べやすくまとめたものです。本サイトは khara、GAINAX、EVANGELION STORE 等の公式機関のサイトでは<b>ありません</b>。公式との提携・許諾・従属関係もありません。サイト名や画面中の EVA、ネルフ 等の表記は、原作を指し評論するためだけに用いています。",
+  "이 사이트는 공개 방송·발매 작품, 공식 발표, 검증 가능한 공개 출처를 시청자를 위해 재구성, 요약, 번역, 해설한다. 이 사이트는 카라, 가이낙스, EVANGELION STORE, 어떤 공식 기관이 운영하지 <b>않으며</b> 제휴, 라이선스, 소속이 없다. EVA와 NERV 같은 이름은 작품 참조와 해설 위해서만 나타난다.",
+  "Este sitio reorganiza, resume, traduce y comenta obras emitidas / estrenadas públicamente, anuncios oficiales y fuentes públicas verificables para los espectadores. Este sitio <b>no</b> es dirigido khara, GAINAX, EVANGELION STORE ni ningún cuerpo oficial, y no tiene asociación, licencia o afiliación con ellos; nombres como EVA y NERV aparecen solo referir y comentar obras.",
+  "Ce site réorganise, résume, traduit et commente des œuvres diffusées / sorties publiquement, des annonces officielles et des sources publiques vérifiables pour les spectateurs. Ce site n’est <b>pas</b> dirigé khara, GAINAX, EVANGELION STORE ou aucun corps officiel, et n’a aucun partenariat, licence ou affiliation avec eux ; noms comme EVA et NERV apparaissent seulement référer et commenter œuvres."
  ],
  "ab.purposeH": [
   "目的：讓 EVA 更容易進入，也更容易回來",
@@ -2454,11 +2434,11 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<li><b>事實與解讀分開</b>：劇情事實以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，不是官方設定。</li><li><b>來源可查</b>：平台、音樂、幕後、漫畫外傳等資料在「來源與查證」集中列明，未確認事項會明確標示，不以猜測填補。</li><li><b>新聞只作摘要</b>：最新消息以翻譯摘要與重點整理呈現，不逐字全文轉載；詳情請閱讀原文連結。</li><li><b>劇透可控</b>：全站預設全劇透，工具列可關閉劇透，讓未看完的讀者也能查基本資料。</li><li><b>面向大眾</b>：文案同時照顧第一次接觸與重溫的觀眾，不預設讀者背景。</li>",
   "<li><b>事實同解讀分開</b>：劇情事實以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，唔係官方設定。</li><li><b>來源可查</b>：平台、音樂、幕後、漫畫外傳等資料喺「來源與查證」集中列明，未確認事項會明確標示，唔以猜測填補。</li><li><b>新聞只作摘要</b>：最新消息以翻譯摘要同重點整理呈現，唔逐字全文轉載；詳情請閱讀原文連結。</li><li><b>劇透可控</b>：全站預設全劇透，工具列可閂劇透，令未睇完嘅讀者都可以查基本資料。</li><li><b>面向大眾</b>：文案同時照顧第一次接觸同重溫嘅觀眾，唔預設讀者背景。</li>",
   "<li><b>事实与解读分开</b>：剧情事实以公开播出／上映版本为准；标明“解读”之处属观众诠释，不是官方设定。</li><li><b>来源可查</b>：平台、音乐、幕后、漫画外传等资料在“来源与查证”集中列明，未确认事项会明确标示，不以猜测填补。</li><li><b>新闻只作摘要</b>：最新消息以翻译摘要与重点整理呈现，不逐字全文转载；详情请阅读原文链接。</li><li><b>剧透可控</b>：全站默认全剧透，工具列可关闭剧透，让未看完的读者也能查基本资料。</li><li><b>面向大众</b>：文案同时照顾第一次接触与重温的观众，不预设读者背景。</li>",
-  "<li><b>Facts and interpretation kept apart</b>: plot facts follow the publicly broadcast / released versions; anything marked as interpretation is enthusiast reading, not official canon.</li><li><b>Sources are checkable</b>: streaming, music, behind-the-scenes and manga material is listed under Sources & Verification; unconfirmed items are labelled as such, never filled in by guessing.</li><li><b>News as summaries only</b>: latest news appears as translated summaries with key points, never word-for-word reprints; read the original via its link.</li><li><b>Spoilers under your control</b>: the site defaults to full spoilers, with a toolbar toggle so unfinished viewers can still look up basics.</li><li><b>Written for everyone</b>: copy serves first-time and returning viewers alike, without assuming a reader’s background.</li>",
+  "<li><b>Facts and interpretation kept apart</b>: plot facts follow the publicly broadcast / released versions; anything marked as interpretation is audience reading, not official canon.</li><li><b>Sources are checkable</b>: streaming, music, behind-the-scenes and manga material is listed under Sources & Verification; unconfirmed items are labelled as such, never filled in by guessing.</li><li><b>News as summaries only</b>: latest news appears as translated summaries with key points, never word-for-word reprints; read the original via its link.</li><li><b>Spoilers under your control</b>: the site defaults to full spoilers, with a toolbar toggle so unfinished viewers can still look up basics.</li><li><b>Written for everyone</b>: copy serves first-time and returning viewers alike, without assuming a reader’s background.</li>",
   "<li><b>事実と解釈を分ける</b>：あらすじの事実は公開・放送版に基づき、「解釈」と明記した箇所は公式設定ではなく視聴者の読みです。</li><li><b>出典を確認できる</b>：配信・音楽・制作裏話・漫画外伝等の情報は「出典と検証」に集約し、未確認事項は明示して推測で埋めません。</li><li><b>ニュースは要約のみ</b>：最新情報は翻訳要約と要点整理で掲載し、全文転載はしません。詳しくは原文リンクをご覧ください。</li><li><b>ネタバレを制御できる</b>：デフォルトは全ネタバレですが、ツールバーで切替でき、未視聴の方も基本情報を調べられます。</li><li><b>一般の読者向け</b>：初めての方と見直す方の双方に配慮し、読者の背景を前提にしません。</li>",
-  "<li><b>사실과 해석 분리</b>: 줄거리 사실은 공개 방송·발매 버전을 따르며 해석 표시는 애호가 읽기이지 공식 설정이 아니다.</li><li><b>출처 확인 가능</b>: 스트리밍, 음악, 비하인드, 만화 자료는 출처와 검증 아래 기재되며 미확인 항목은 표시되고 추측으로 채워지지 않는다.</li><li><b>뉴스는 요약만</b>: 최신 뉴스는 핵심 번역 요약으로 나타나며한 글자씩 재게재가 아니다. 링크 경유 원본을 읽을 것.</li><li><b>스포일러 조절</b>: 사이트는 전체 스포일러 기본이며 도구 모음 토글로 미완 시청자도 기본을 찾을 수 있다.</li><li><b>모두를 위해 작성</b>: 글은 처음과 다시 보는 시청자 모두에게 봉사하며 독자 배경을 가정하지 않는다.</li>",
-  "<li><b>Hechos e interpretación separados</b>: hechos trama siguen versiones públicamente emitidas / lanzadas; marcado interpretación es lectura no oficial, no canon oficial.</li><li><b>Fuentes comprobables</b>: material streaming, música, detrás cámaras y manga listado Fuentes y verificación; artículos sin confirmar etiquetados, nunca llenados adivinando.</li><li><b>Noticias solo resúmenes</b>: últimas noticias aparecen resúmenes traducidos puntos clave, nunca reimpresiones palabra por palabra; lee original vía enlace.</li><li><b>Spoilers tu control</b>: sitio predeterminado spoilers completos, interruptor barra herramientas espectadores sin terminar aún pueden buscar básicos.</li><li><b>Escrito para todos</b>: texto sirve espectadores primera vez y que vuelven igual, sin asumir fondo lector.</li>",
-  "<li><b>Faits et interprétation séparés</b> : faits intrigue suivent versions publiquement diffusées / sorties ; marqué interprétation est lecture enthusiasts, pas canon officiel.</li><li><b>Sources vérifiables</b> : matériau streaming, musique, coulisses et manga listé Sources et vérification ; articles non confirmés étiquetés, jamais remplis en devinant.</li><li><b>Actualités résumés seulement</b> : dernières actualités apparaissent résumés traduits points clés, jamais réimpressions mot pour mot ; lisez original via lien.</li><li><b>Spoilers votre contrôle</b> : site défaut spoilers complets, interrupteur barre outils spectateurs inachevés peuvent encore chercher bases.</li><li><b>Écrit pour tous</b> : texte sert spectateurs première fois et retour également, sans supposer fond lecteur.</li>"
+  "<li><b>사실과 해석 분리</b>: 줄거리 사실은 공개 방송·발매 버전을 따르며 해석으로 표시된 부분은 시청자의 해석이지 공식 설정이 아니다.</li><li><b>출처 확인 가능</b>: 스트리밍, 음악, 비하인드, 만화 자료는 출처와 검증 아래 기재되며 미확인 항목은 표시되고 추측으로 채워지지 않는다.</li><li><b>뉴스는 요약만</b>: 최신 뉴스는 핵심 번역 요약으로 나타나며한 글자씩 재게재가 아니다. 링크 경유 원본을 읽을 것.</li><li><b>스포일러 조절</b>: 사이트는 전체 스포일러 기본이며 도구 모음 토글로 미완 시청자도 기본을 찾을 수 있다.</li><li><b>모두를 위해 작성</b>: 글은 처음과 다시 보는 시청자 모두에게 봉사하며 독자 배경을 가정하지 않는다.</li>",
+  "<li><b>Hechos e interpretación separados</b>: hechos trama siguen versiones públicamente emitidas / lanzadas; marcado como interpretación es lectura del público, no canon oficial.</li><li><b>Fuentes comprobables</b>: material streaming, música, detrás cámaras y manga listado Fuentes y verificación; artículos sin confirmar etiquetados, nunca llenados adivinando.</li><li><b>Noticias solo resúmenes</b>: últimas noticias aparecen resúmenes traducidos puntos clave, nunca reimpresiones palabra por palabra; lee original vía enlace.</li><li><b>Spoilers tu control</b>: sitio predeterminado spoilers completos, interruptor barra herramientas espectadores sin terminar aún pueden buscar básicos.</li><li><b>Escrito para todos</b>: texto sirve espectadores primera vez y que vuelven igual, sin asumir fondo lector.</li>",
+  "<li><b>Faits et interprétation séparés</b> : faits intrigue suivent versions publiquement diffusées / sorties ; marqué comme interprétation est lecture du public, pas canon officiel.</li><li><b>Sources vérifiables</b> : matériau streaming, musique, coulisses et manga listé Sources et vérification ; articles non confirmés étiquetés, jamais remplis en devinant.</li><li><b>Actualités résumés seulement</b> : dernières actualités apparaissent résumés traduits points clés, jamais réimpressions mot pour mot ; lisez original via lien.</li><li><b>Spoilers votre contrôle</b> : site défaut spoilers complets, interrupteur barre outils spectateurs inachevés peuvent encore chercher bases.</li><li><b>Écrit pour tous</b> : texte sert spectateurs première fois et retour également, sans supposer fond lecteur.</li>"
  ],
  "ab.notH": [
   "本站不是什麼",
@@ -2471,14 +2451,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Ce que ce site n’est pas"
  ],
  "ab.notList": [
-  "<li><b>不是官方消息來源</b>：活動日期、票價、庫存與上架安排，一律以官方公布為準。</li><li><b>不是二次創作作品投稿或販售站</b>：本站不刊登、不販售二次創作誌、二次創作圖或二次創作周邊；「非官方整理」只指愛好者自發整理的方式。</li><li><b>不提供盜版內容</b>：本站不提供作品下載、盜版串流或破解資源；觀看請經「哪裡看」與「官方渠道」前往正規平台。</li><li><b>不是原作的替代品</b>：摘要與解析只能輔助理解，完整體驗仍應回到作品本身。</li>",
-  "<li><b>唔係官方消息來源</b>：活動日期、票價、庫存同上架安排，一律以官方公布為準。</li><li><b>唔係二次創作作品投稿或販售站</b>：本站唔刊登、唔販售二次創作誌、二次創作圖或二次創作周邊；「非官方整理」只指愛好者自發整理嘅方式。</li><li><b>唔提供盜版內容</b>：本站唔提供作品下載、盜版串流或破解資源；觀看請經「邊度睇」同「官方渠道」去正規平台。</li><li><b>唔係原作嘅替代品</b>：摘要同解析只能輔助理解，完整體驗仍然應該返去作品本身。</li>",
-  "<li><b>不是官方消息来源</b>：活动日期、票价、库存与上架安排，一律以官方公布为准。</li><li><b>不是二次創作作品投稿或贩售站</b>：本站不刊登、不贩售二次創作誌、同人图或二次創作周边；“非官方整理”只指愛好者自发整理的方式。</li><li><b>不提供盗版内容</b>：本站不提供作品下载、盗版串流或破解资源；观看请经“哪里看”与“官方渠道”前往正规平台。</li><li><b>不是原作的替代品</b>：摘要与解析只能辅助理解，完整体验仍应回到作品本身。</li>",
-  "<li><b>Not an official news source</b>: event dates, prices, stock and streaming schedules always follow official announcements.</li><li><b>Not a unofficial submission or sales site</b>: no enthusiast comics, enthusiast art or enthusiast goods are published or sold here; “enthusiast” refers only to enthusiasts compiling this archive themselves.</li><li><b>No pirated content</b>: no downloads, pirated streams or cracked resources; watch via Where to Watch and Official Channels on legitimate platforms.</li><li><b>Not a substitute for the works</b>: summaries and analysis only aid understanding; the full experience is the works themselves.</li>",
-  "<li><b>公式の情報源ではありません</b>：開催日・価格・在庫・配信予定は、常に公式発表を優先してください。</li><li><b>二次創作作品の投稿・販売サイトではありません</b>：二次創作誌・二次創作イラスト・同人グッズの掲載や販売は行いません。「非官方整理」は有志が自主的に整理する方式を指すだけです。</li><li><b>海賊版は提供しません</b>：作品のダウンロード、海賊版配信、クラック資源は提供しません。視聴は「配信・視聴」と「公式チャンネル」から正規プラットフォームへどうぞ。</li><li><b>原作の代替ではありません</b>：要約と解説は理解の補助にすぎず、完全な体験は作品そのものにあります。</li>",
-  "<li><b>공식 뉴스 출처 아님</b>: 이벤트 날짜, 가격, 재고, 스트리밍 일정은 늘 공식 발표를 따른다.</li><li><b>동인지 투고나 판매 사이트 아님</b>: 애호가 만화, 애호가 아트, 애호가 상품은 여기 게시나 판매되지 않으며 「애호가」은 애호가이 아카이브를 직접 모음만 가리킨다.</li><li><b>해적 콘텐츠 없음</b>: 다운로드, 해적 스트림, 크랙 자료 없음. 시청처와 공식 채널 경유 정식 플랫폼에서 시청.</li><li><b>작품 대체 아님</b>: 요약과 해석은 이해를 도울 뿐이며 완전한 경험은 작품 자체다.</li>",
-  "<li><b>No fuente noticias oficial</b>: fechas eventos, precios, stock y horarios streaming siempre siguen anuncios oficiales.</li><li><b>No sitio envío o ventas unofficial</b>: ningún manga enthusiasts, arte enthusiasts o productos enthusiasts se publica o vende aquí; «enthusiasts» refiere solo enthusiasts compilando archivo ellos mismos.</li><li><b>Sin contenido pirata</b>: sin descargas, streams piratas o recursos crackeados; mira vía Dónde ver y Canales oficiales plataformas legítimas.</li><li><b>No sustituto obras</b>: resúmenes y análisis solo ayudan comprensión; experiencia completa son obras mismas.</li>",
-  "<li><b>Pas source actualités officielle</b> : dates événements, prix, stock et horaires streaming suivent toujours annonces officielles.</li><li><b>Pas site soumission ou ventes unofficial</b> : aucun manga enthusiasts, art enthusiasts ou produits enthusiasts publié ou vendu ici ; « enthusiasts » réfère seulement enthusiasts compilant archive eux-mêmes.</li><li><b>Aucun contenu piraté</b> : aucun téléchargement, streams piratés ou ressources crackées ; regardez via Où regarder et Canaux officiels plateformes légitimes.</li><li><b>Pas substitut œuvres</b> : résumés et analyse aident seulement compréhension ; expérience complète est œuvres mêmes.</li>"
+  "<li><b>不是官方消息來源</b>：活動日期、票價、庫存與上架安排，一律以官方公布為準。</li><li><b>不是二次創作投稿或販售站</b>：本站不刊登、不販售二次創作漫畫、插圖或周邊。</li><li><b>不提供盜版內容</b>：本站不提供作品下載、盜版串流或破解資源；觀看請經「哪裡看」與「官方渠道」前往正規平台。</li><li><b>不是原作的替代品</b>：摘要與解析只能輔助理解，完整體驗仍應回到作品本身。</li>",
+  "<li><b>唔係官方消息來源</b>：活動日期、票價、庫存同上架安排，一律以官方公布為準。</li><li><b>唔係二次創作投稿或販售站</b>：本站唔刊登、唔販售二次創作漫畫、插圖或周邊。</li><li><b>唔提供盜版內容</b>：本站唔提供作品下載、盜版串流或破解資源；觀看請經「邊度睇」同「官方渠道」去正規平台。</li><li><b>唔係原作嘅替代品</b>：摘要同解析只能輔助理解，完整體驗仍然應該返去作品本身。</li>",
+  "<li><b>不是官方消息来源</b>：活动日期、票价、库存与上架安排，一律以官方公布为准。</li><li><b>不是二次创作投稿或贩售站</b>：本站不刊登、不贩售二次创作漫画、插图或周边。</li><li><b>不提供盗版内容</b>：本站不提供作品下载、盗版串流或破解资源；观看请经“哪里看”与“官方渠道”前往正规平台。</li><li><b>不是原作的替代品</b>：摘要与解析只能辅助理解，完整体验仍应回到作品本身。</li>",
+  "<li><b>Not an official news source</b>: event dates, prices, stock and streaming schedules always follow official announcements.</li><li><b>Not a submission or sales site for derivative works</b>: no derivative comics, artwork or goods are published or sold here.</li><li><b>No pirated content</b>: no downloads, pirated streams or cracked resources; watch via Where to Watch and Official Channels on legitimate platforms.</li><li><b>Not a substitute for the works</b>: summaries and analysis only aid understanding; the full experience is the works themselves.</li>",
+  "<li><b>公式の情報源ではありません</b>：開催日・価格・在庫・配信予定は、常に公式発表を優先してください。</li><li><b>二次創作の投稿・販売サイトではありません</b>：二次創作漫画・イラスト・グッズの掲載や販売は行いません。</li><li><b>海賊版は提供しません</b>：作品のダウンロード、海賊版配信、クラック資源は提供しません。視聴は「配信・視聴」と「公式チャンネル」から正規プラットフォームへどうぞ。</li><li><b>原作の代替ではありません</b>：要約と解説は理解の補助にすぎず、完全な体験は作品そのものにあります。</li>",
+  "<li><b>공식 뉴스 출처 아님</b>: 이벤트 날짜, 가격, 재고, 스트리밍 일정은 늘 공식 발표를 따른다.</li><li><b>2차 창작 투고나 판매 사이트 아님</b>: 2차 창작 만화, 일러스트, 상품은 여기 게시나 판매되지 않는다.</li><li><b>해적 콘텐츠 없음</b>: 다운로드, 해적 스트림, 크랙 자료 없음. 시청처와 공식 채널 경유 정식 플랫폼에서 시청.</li><li><b>작품 대체 아님</b>: 요약과 해석은 이해를 도울 뿐이며 완전한 경험은 작품 자체다.</li>",
+  "<li><b>No fuente noticias oficial</b>: fechas eventos, precios, stock y horarios streaming siempre siguen anuncios oficiales.</li><li><b>No es un sitio de envío o venta de obras derivadas</b>: aquí no se publican ni venden manga, ilustraciones ni productos derivados.</li><li><b>Sin contenido pirata</b>: sin descargas, streams piratas o recursos crackeados; mira vía Dónde ver y Canales oficiales plataformas legítimas.</li><li><b>No sustituto obras</b>: resúmenes y análisis solo ayudan comprensión; experiencia completa son obras mismas.</li>",
+  "<li><b>Pas source actualités officielle</b> : dates événements, prix, stock et horaires streaming suivent toujours annonces officielles.</li><li><b>Pas un site de soumission ou de vente d’œuvres dérivées</b> : aucun manga, illustration ou produit dérivé n’est publié ou vendu ici.</li><li><b>Aucun contenu piraté</b> : aucun téléchargement, streams piratés ou ressources crackées ; regardez via Où regarder et Canaux officiels plateformes légitimes.</li><li><b>Pas substitut œuvres</b> : résumés et analyse aident seulement compréhension ; expérience complète est œuvres mêmes.</li>"
  ],
  "ab.updateH": [
   "更新、糾錯與私隱",
@@ -2491,14 +2471,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Mises à jour, corrections et vie privée"
  ],
  "ab.updateP": [
-  "最新消息以 EVA INFO JP 為主要觀察來源，逐篇翻譯摘要收錄並標示更新日期；其餘內容在有新版本、新公布或發現錯誤時修訂。讀者可用工具列「糾錯」回報錯處或譯文問題。語言、字體大小、收藏與糾錯清單只保存在讀者自己的裝置瀏覽器，不會上傳到本站。",
-  "最新消息以 EVA INFO JP 為主要觀察來源，逐篇翻譯摘要收錄並標示更新日期；其餘內容喺有新版本、新公布或者發現錯誤嗰陣修訂。讀者可以用工具列「糾錯」回報錯處或譯文問題。語言、字體大小、收藏同糾錯清單只保存在讀者自己嘅裝置瀏覽器，唔會上傳到本站。",
-  "最新消息以 EVA INFO JP 为主要观察来源，逐篇翻译摘要收录并标示更新日期；其余内容在有新版本、新公布或发现错误时修订。读者可用工具列“纠错”回报错处或译文问题。语言、字体大小、收藏与纠错清单只保存在读者自己的装置浏览器，不会上传到本站。",
-  "Latest news is watched primarily via EVA INFO JP, collected article by article as translated summaries with update dates; other content is revised when new versions or announcements appear, or errors are found. Use the toolbar’s Report button for mistakes or translation issues. Language, font size, bookmarks and report lists stay in your own browser and are never uploaded to this site.",
-  "最新情報は主にEVA INFO JPを観測し、記事ごとに翻訳要約で収録して更新日を明示します。その他の内容は、新バージョン・新発表・誤りの発見時に改訂します。誤りや訳文の問題はツールバーの訂正ボタンから報告できます。言語・文字サイズ・ブックマーク・訂正リストは読者のブラウザ内にのみ保存され、本サイトへ送信されません。",
-  "최신 뉴스는 주로 EVA INFO JP 경유 지켜보며 기사별 업데이트 날짜 번역 요약으로 모인다. 다른 콘텐츠는 새 버전이나 발표가 나타나거나 오류가 발견될 때 개정된다. 실수나 번역 문제는 도구 모음 신고 버튼을 쓸 것. 언어, 글자 크기, 북마크, 신고 목록은 자기 브라우저에 머물며 이 사이트에 업로드되지 않는다.",
-  "Últimas noticias se vigilan principalmente vía EVA INFO JP, recogidas artículo por artículo resúmenes traducidos fechas actualización; otro contenido se revisa cuando nuevas versiones o anuncios aparecen, o errores se encuentran. Usa botón Reportar barra herramientas errores o problemas traducción. Idioma, tamaño fuente, marcadores y listas reportes permanecen tu propio navegador y nunca se suben este sitio.",
-  "Dernières actualités sont surveillées principalement via EVA INFO JP, collectées article par article résumés traduits dates mise à jour ; autre contenu révisé quand nouvelles versions ou annonces apparaissent, ou erreurs trouvées. Utilisez bouton Signaler barre outils erreurs ou problèmes traduction. Langue, taille police, favoris et listes rapports restent votre propre navigateur et ne sont jamais téléversés ce site."
+  "最新消息以 EVA INFO JP 為主要觀察來源，逐篇翻譯摘要收錄並標示更新日期；其餘內容在有新版本、新公布或發現錯誤時修訂。讀者可用工具列「糾錯」經 GitHub Issues 回報錯處或譯文問題（提交需要 GitHub 帳號，標題與內容會預填），或複製回報內容作後備。語言、字體大小、收藏與糾錯清單只保存在讀者自己的裝置瀏覽器，不會上傳到本站。",
+  "最新消息以 EVA INFO JP 為主要觀察來源，逐篇翻譯摘要收錄並標示更新日期；其餘內容喺有新版本、新公布或者發現錯誤嗰陣修訂。讀者可以用工具列「糾錯」經 GitHub Issues 回報錯處或譯文問題（提交需要 GitHub 帳號，標題同內容會預填），或者複製回報內容作後備。語言、字體大小、收藏同糾錯清單只保存在讀者自己嘅裝置瀏覽器，唔會上傳到本站。",
+  "最新消息以 EVA INFO JP 为主要观察来源，逐篇翻译摘要收录并标示更新日期；其余内容在有新版本、新公布或发现错误时修订。读者可用工具列「纠错」经 GitHub Issues 回报错处或译文问题（提交需要 GitHub 账号，标题与内容会预填），或复制回报内容作后备。语言、字体大小、收藏与纠错清单只保存在读者自己的装置浏览器，不会上传到本站。",
+  "Latest news is watched primarily via EVA INFO JP, collected article by article as translated summaries with update dates; other content is revised when new versions or announcements appear, or errors are found. Use the toolbar’s Report button to file mistakes or translation issues via GitHub Issues (a GitHub account is required to submit; title and body are pre-filled), or copy the report as a fallback. Language, font size, bookmarks and report lists stay in your own browser and are never uploaded to this site.",
+  "最新情報は主にEVA INFO JPを観測し、記事ごとに翻訳要約で収録して更新日を明示します。その他の内容は、新バージョン・新発表・誤りの発見時に改訂します。誤りや訳文の問題はツールバーの訂正ボタンからGitHub Issuesで報告できます（提出にはGitHubアカウントが必要で、タイトルと本文は入力済みです）。代替として報告をコピーすることもできます。言語・文字サイズ・ブックマーク・訂正リストは読者のブラウザ内にのみ保存され、本サイトへ送信されません。",
+  "최신 뉴스는 주로 EVA INFO JP를 지켜보며 기사별 업데이트 날짜 번역 요약으로 모인다. 다른 콘텐츠는 새 버전이나 발표가 나타나거나 오류가 발견될 때 개정된다. 실수나 번역 문제는 도구 모음 신고 버튼으로 GitHub Issues를 통해 신고할 수 있다(제출에는 GitHub 계정이 필요하며 제목과 본문이 미리 채워진다). 후備로 신고를 복사할 수도 있다. 언어, 글자 크기, 북마크, 신고 목록은 자기 브라우저에 머물며 이 사이트에 업로드되지 않는다.",
+  "Las últimas noticias se vigilan principalmente vía EVA INFO JP, recogidas artículo por artículo como resúmenes traducidos con fechas de actualización; el resto se revisa cuando aparecen nuevas versiones o anuncios, o se encuentran errores. Usa el botón Reportar de la barra para enviar errores o problemas de traducción vía GitHub Issues (se requiere cuenta de GitHub; título y cuerpo van completados), o copia el reporte como alternativa. Idioma, tamaño de fuente, marcadores y listas de reportes permanecen en tu navegador y nunca se suben a este sitio.",
+  "Les dernières actualités sont surveillées principalement via EVA INFO JP, collectées article par article en résumés traduits avec dates de mise à jour ; le reste est révisé quand de nouvelles versions ou annonces paraissent, ou des erreurs sont trouvées. Utilisez le bouton Signaler de la barre d’outils pour envoyer erreurs ou problèmes de traduction via GitHub Issues (compte GitHub requis pour envoyer ; titre et corps pré-remplis), ou copiez le rapport en secours. Langue, taille de police, favoris et listes de rapports restent dans votre navigateur et ne sont jamais téléversés sur ce site."
  ],
  "ab.useH": [
   "如何使用本站",
