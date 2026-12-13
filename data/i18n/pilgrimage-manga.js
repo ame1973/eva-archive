@@ -934,11 +934,11 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span>適合誰：</span>喜歡 EVA 機體設計、想看「如果補完沒有發生」的人。不影響主線理解。",
   "<span>啱邊個：</span>鍾意 EVA 機體設計、想睇「如果補完冇發生」嘅人。唔影響主線理解。",
   "<span>适合谁：</span>喜欢 EVA 机体设计、想看“如果补完没有发生”的人。不影响主线理解。",
-  "<span>For whom:</span> fans of Eva mechanical design who want to see “what if Instrumentality never happened”. Not needed to understand the main story.",
+  "<span>For whom:</span> enthusiasts of Eva mechanical design who want to see “what if Instrumentality never happened”. Not needed to understand the main story.",
   "<span>向いている人：</span>エヴァの機体デザインが好きで、「補完が起きなかったら」を見たい人。本編の理解には影響しない。",
-  "<span>누구에게:</span> '보완이 일어나지 않았다면'을 보고 싶은 에바 메카닉 디자인 팬. 본편 이해에는 필요 없다.",
-  "<span>Para quién:</span> fans del diseño mecánico Eva que quieran ver «qué si la Complementación nunca hubiera ocurrido». No hace falta para entender la historia principal.",
-  "<span>Pour qui :</span> les fans de design mécanique Eva qui veulent voir « et si la Complémentarité n’avait jamais eu lieu ». Pas nécessaire pour comprendre l’histoire principale."
+  "<span>누구에게:</span> '보완이 일어나지 않았다면'을 보고 싶은 에바 메카닉 디자인 애호가. 본편 이해에는 필요 없다.",
+  "<span>Para quién:</span> enthusiasts del diseño mecánico Eva que quieran ver «qué si la Complementación nunca hubiera ocurrido». No hace falta para entender la historia principal.",
+  "<span>Pour qui :</span> les passionnés de design mécanique Eva qui veulent voir « et si la Complémentarité n’avait jamais eu lieu ». Pas nécessaire pour comprendre l’histoire principale."
  ],
  "mg.038": [
   "碇真嗣育成計劃 <span class=\"pill parallel\">平行學園</span>",
@@ -1004,11 +1004,11 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span>適合誰：</span>喜歡第 26 話那幾分鐘學園世界的人。卷數少，兩晚看完。",
   "<span>啱邊個：</span>鍾意第 26 話嗰幾分鐘學園世界嘅人。卷數少，兩晚睇晒。",
   "<span>适合谁：</span>喜欢第 26 话那几分钟学园世界的人。卷数少，两晚看完。",
-  "<span>For whom:</span> fans of those few school-world minutes in ep. 26. Short enough to finish in two evenings.",
+  "<span>For whom:</span> enthusiasts of those few school-world minutes in ep. 26. Short enough to finish in two evenings.",
   "<span>向いている人：</span>第26話のあの数分間の学園世界が好きな人。巻数が少なく、二晩で読み終えられる。",
-  "<span>누구에게:</span> 26화 학원 세계 몇 분의 팬. 이틀 저녁이면 끝낼 만큼 짧다.",
-  "<span>Para quién:</span> fans de esos pocos minutos de mundo escolar del ep. 26. Lo bastante corto para terminarlo en dos noches.",
-  "<span>Pour qui :</span> les fans de ces quelques minutes de monde scolaire de l’ép. 26. Assez court pour le finir en deux soirées."
+  "<span>누구에게:</span> 26화 학원 세계 몇 분의 애호가. 이틀 저녁이면 끝낼 만큼 짧다.",
+  "<span>Para quién:</span> enthusiasts de esos pocos minutos de mundo escolar del ep. 26. Lo bastante corto para terminarlo en dos noches.",
+  "<span>Pour qui :</span> les passionnés de ces quelques minutes de monde scolaire de l’ép. 26. Assez court pour le finir en deux soirées."
  ],
  "mg.045": [
   "學園默示錄（Campus Apocalypse） <span class=\"pill parallel\">平行世界</span>",
@@ -1451,14 +1451,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<a href=\"https://wiki.evageeks.org/EVANGELION_3.0_(-120_min.)\" target=\"_blank\" rel=\"noopener\">EvaWiki: EVANGELION 3.0 (-120 min.)</a>"
  ],
  "so.024": [
-  "<b>未確認事項：</b>Prime Video 在 2026 年 12 月 18 日之後會否保留新劇場版四部曲、Netflix 香港區字幕／配音選項的最終清單，查核時未有來源說明，上架後以平台顯示為準。劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有，本網站為非官方同人整理站，僅供參考與評論用途。",
-  "<b>未確認事項：</b>Prime Video 喺 2026 年 12 月 18 日之後會否保留新劇場版四部曲、Netflix 香港區字幕／配音選項嘅最終清單，查核時未有來源講明，上架後以平台顯示為準。劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有，本網站為非官方同人整理站，僅供參考與評論用途。",
-  "<b>未确认事项：</b>Prime Video 在 2026 年 12 月 18 日之后会否保留新剧场版四部曲、Netflix 香港区字幕／配音选项的最终清单，查核时未有来源说明，上架后以平台显示为准。剧照为各版本作品截图，版权属 khara／GAINAX 等原权利方所有，本网站为非官方同人整理站，仅供参考与评论用途。",
-  "<b>Unconfirmed:</b> whether Prime Video keeps the Rebuild tetralogy after 18 December 2026, and the final subtitle/dub options on Netflix Hong Kong — no source stated these at checking time; go by what the platforms show after launch. Stills are screenshots from the respective works, copyright khara / Gainax and other rights holders; this is an unofficial fan archive for reference and commentary only.",
-  "<b>未確認事項：</b>Prime Videoが2026年12月18日以降も新劇場版4部作を保持するか、Netflix香港の字幕／吹替オプションの最終リストは、確認時点で明記した出典がなかった。配信開始後にプラットフォームの表示で確認してほしい。劇中カットは各作品のスクリーンショットで、著作権はkhara／ガイナックス等の権利者に帰属する。本サイトは非公式の同人整理サイトであり、参考・評論目的のみです。",
-  "<b>미확인:</b> 2026년 12월 18일 이후 프라임 비디오가 신극장판 4부작을 유지하는지, 넷플릭스 홍콩의 최종 자막/더빙 옵션은 확인 시점 어떤 출처도 밝히지 않았다. 공개 후 플랫폼 표기를 따를 것. 장면 이미지는 각 작품의 스크린샷으로 저작권은 카라/가이낙스 등 권리자에게 있으며, 본 사이트는 참고와 논평만을 위한 비공식 팬 아카이브다.",
-  "<b>Sin confirmar:</b> si Prime Video conserva la tetralogía Rebuild tras el 18 de diciembre de 2026, y las opciones finales de subtítulos/doblaje en Netflix Hong Kong: ninguna fuente lo indicaba al comprobar; guíate por lo que muestren las plataformas tras el lanzamiento. Los fotogramas son capturas de las obras respectivas, copyright de khara / Gainax y otros titulares; este es un archivo de fans no oficial solo para referencia y comentario.",
-  "<b>Non confirmé :</b> si Prime Video conserve la tétralogie Rebuild après le 18 décembre 2026, et les options finales de sous-titres/doublage sur Netflix Hong Kong — aucune source ne l’indiquait au moment de la vérification ; fiez-vous à ce que les plateformes afficheront après le lancement. Les images sont des captures des œuvres respectives, copyright khara / Gainax et autres ayants droit ; ceci est une archive de fans non officielle, pour référence et commentaire uniquement."
+  "<b>未確認事項：</b>Prime Video 在 2026 年 12 月 18 日之後會否保留新劇場版四部曲、Netflix 香港區字幕／配音選項的最終清單，查核時未有來源說明，上架後以平台顯示為準。劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有，本網站為非官方整理站，僅供參考與評論用途。",
+  "<b>未確認事項：</b>Prime Video 喺 2026 年 12 月 18 日之後會否保留新劇場版四部曲、Netflix 香港區字幕／配音選項嘅最終清單，查核時未有來源講明，上架後以平台顯示為準。劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有，本網站為非官方整理站，僅供參考與評論用途。",
+  "<b>未确认事项：</b>Prime Video 在 2026 年 12 月 18 日之后会否保留新剧场版四部曲、Netflix 香港区字幕／配音选项的最终清单，查核时未有来源说明，上架后以平台显示为准。剧照为各版本作品截图，版权属 khara／GAINAX 等原权利方所有，本网站为非官方整理站，仅供参考与评论用途。",
+  "<b>Unconfirmed:</b> whether Prime Video keeps the Rebuild tetralogy after 18 December 2026, and the final subtitle/dub options on Netflix Hong Kong — no source stated these at checking time; go by what the platforms show after launch. Stills are screenshots from the respective works, copyright khara / Gainax and other rights holders; this is an unofficial archive for reference and commentary only.",
+  "<b>未確認事項：</b>Prime Videoが2026年12月18日以降も新劇場版4部作を保持するか、Netflix香港の字幕／吹替オプションの最終リストは、確認時点で明記した出典がなかった。配信開始後にプラットフォームの表示で確認してほしい。劇中カットは各作品のスクリーンショットで、著作権はkhara／ガイナックス等の権利者に帰属する。本サイトは非公式の整理サイトであり、参考・評論目的のみです。",
+  "<b>미확인:</b> 2026년 12월 18일 이후 프라임 비디오가 신극장판 4부작을 유지하는지, 넷플릭스 홍콩의 최종 자막/더빙 옵션은 확인 시점 어떤 출처도 밝히지 않았다. 공개 후 플랫폼 표기를 따를 것. 장면 이미지는 각 작품의 스크린샷으로 저작권은 카라/가이낙스 등 권리자에게 있으며, 본 사이트는 참고와 논평만을 위한 비공식 애호가 아카이브다.",
+  "<b>Sin confirmar:</b> si Prime Video conserva la tetralogía Rebuild tras el 18 de diciembre de 2026, y las opciones finales de subtítulos/doblaje en Netflix Hong Kong: ninguna fuente lo indicaba al comprobar; guíate por lo que muestren las plataformas tras el lanzamiento. Los fotogramas son capturas de las obras respectivas, copyright de khara / Gainax y otros titulares; este es un archivo de enthusiasts no oficial solo para referencia y comentario.",
+  "<b>Non confirmé :</b> si Prime Video conserve la tétralogie Rebuild après le 18 décembre 2026, et les options finales de sous-titres/doublage sur Netflix Hong Kong — aucune source ne l’indiquait au moment de la vérification ; fiez-vous à ce que les plateformes afficheront après le lancement. Les images sont des captures des œuvres respectives, copyright khara / Gainax et autres ayants droit ; ceci est une archive de enthusiasts non officielle, pour référence et commentaire uniquement."
  ],
  "mg.gal1": [
   "TV 第 26 話學園世界・《鋼鐵戀人》的源頭",
@@ -2094,7 +2094,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "天龍二俣站實景：扇形車庫內列車並排，前景是轉車台軌道",
   "天龍二俣站實景：扇形車庫內列車並排，前景係轉車台軌道",
   "天龙二俣站实景：扇形车库内列车并排，前景是转车台轨道",
-  "Tenryu-Futamata: trains in the fan-shaped roundhouse, turntable tracks in front",
+  "Tenryu-Futamata: trains in the sector-shaped roundhouse, turntable tracks in front",
   "天竜二俣駅。扇形車庫に並ぶ車両と手前の転車台",
   "덴류후타마타: 부채형 차고 열차, 앞 전차대 선로",
   "Tenryu-Futamata: trenes en la rotonda en abanico, vías de plataforma giratoria delante",

@@ -171,14 +171,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Retirer des favoris : {title}"
  ],
  "ui.title": [
-  "EVA 同人整理站",
-  "EVA 同人整理站",
-  "EVA 同人整理站",
-  "EVA Fan Archive",
-  "エヴァ同人整理サイト",
+  "EVA 整理站",
+  "EVA 整理站",
+  "EVA 整理站",
+  "EVA Archive",
+  "エヴァ整理サイト",
   "EVA 동인 정리 사이트",
-  "EVA Fan Archive",
-  "EVA Fan Archive"
+  "EVA Archive",
+  "EVA Archive"
  ],
  "nav.home": [
   "首頁",
@@ -661,14 +661,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Échec de la copie — appuyez longuement pour sélectionner"
  ],
  "ui.footer": [
-  "劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有；本站為非官方同人整理站，僅供參考與評論用途。劇情整理以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，非官方設定。",
-  "劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有；本站為非官方同人整理站，僅供參考與評論用途。劇情整理以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，非官方設定。",
-  "剧照为各版本作品截图，版权属 khara／GAINAX 等原权利方所有；本站为非官方同人整理站，仅供参考与评论用途。剧情整理以公开播出／上映版本为准；标明“解读”之处属观众诠释，非官方设定。",
-  "Stills are screenshots from the respective works; rights belong to khara, GAINAX and other rights holders. This is an unofficial fan archive for reference and commentary only. Plot summaries follow the publicly broadcast / released versions; anything marked as interpretation is fan reading, not official canon.",
-  "劇中カットは各作品のスクリーンショットであり、権利はkhara／GAINAX等の権利者に帰属します。本サイトは非公式の同人整理サイトであり、参考・評論目的のみです。あらすじは公開・放送版に基づき、「解釈」と明記した箇所は公式設定ではなく視聴者の読みです。",
-  "스틸은 각 작품의 스크린샷이며, 권리는 khara, GAINAX 등 권리자에게 있습니다. 본 사이트는 참고와 평론을 위한 비공식 동인 정리 사이트입니다. 줄거리 정리는 공개 방송/개봉 버전을 기준으로 하며, ‘해석’으로 표시된 부분은 팬의 해석일 뿐 공식 설정이 아닙니다.",
-  "Los fotogramas son capturas de las obras respectivas; los derechos pertenecen a khara, GAINAX y demás titulares. Este es un archivo de fans no oficial, solo con fines de referencia y comentario. Los resúmenes siguen las versiones emitidas/estrenadas públicamente; lo marcado como interpretación es lectura de fans, no canon oficial.",
-  "Les images sont des captures des œuvres respectives ; les droits appartiennent à khara, GAINAX et aux autres ayants droit. Ce site est un archive de fans non officiel, à titre de référence et de commentaire uniquement. Les résumés suivent les versions diffusées/sorties publiquement ; ce qui est marqué comme interprétation relève d’une lecture de fans, non du canon officiel."
+  "劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有；本站為非官方整理站，僅供參考與評論用途。劇情整理以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，非官方設定。",
+  "劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有；本站為非官方整理站，僅供參考與評論用途。劇情整理以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，非官方設定。",
+  "剧照为各版本作品截图，版权属 khara／GAINAX 等原权利方所有；本站为非官方整理站，仅供参考与评论用途。剧情整理以公开播出／上映版本为准；标明“解读”之处属观众诠释，非官方设定。",
+  "Stills are screenshots from the respective works; rights belong to khara, GAINAX and other rights holders. This is an unofficial archive for reference and commentary only. Plot summaries follow the publicly broadcast / released versions; anything marked as interpretation is enthusiast reading, not official canon.",
+  "劇中カットは各作品のスクリーンショットであり、権利はkhara／GAINAX等の権利者に帰属します。本サイトは非公式の整理サイトであり、参考・評論目的のみです。あらすじは公開・放送版に基づき、「解釈」と明記した箇所は公式設定ではなく視聴者の読みです。",
+  "스틸은 각 작품의 스크린샷이며, 권리는 khara, GAINAX 등 권리자에게 있습니다. 본 사이트는 참고와 평론을 위한 비공식 동인 정리 사이트입니다. 줄거리 정리는 공개 방송/개봉 버전을 기준으로 하며, ‘해석’으로 표시된 부분은 애호가의 해석일 뿐 공식 설정이 아닙니다.",
+  "Los fotogramas son capturas de las obras respectivas; los derechos pertenecen a khara, GAINAX y demás titulares. Este es un archivo de enthusiasts no oficial, solo con fines de referencia y comentario. Los resúmenes siguen las versiones emitidas/estrenadas públicamente; lo marcado como interpretación es lectura de enthusiasts, no canon oficial.",
+  "Les images sont des captures des œuvres respectives ; les droits appartiennent à khara, GAINAX et aux autres ayants droit. Ce site est un archive de enthusiasts non officiel, à titre de référence et de commentaire uniquement. Les résumés suivent les versions diffusées/sorties publiquement ; ce qui est marqué comme interprétation relève d’une lecture de enthusiasts, non du canon officiel."
  ],
  "ui.searchNone": [
   "找不到「{q}」。試試搜尋使徒名、集數（例如「第18話」）、台詞（例如「真噁心」）、歌曲（例如「宇多田」）或詞彙（例如「補完」）。",
@@ -2976,7 +2976,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "【EVA 解析站纠错回报】",
   "[EVA Analysis Site — Error Report]",
   "【エヴァ解析サイト 訂正報告】",
-  "[EVA 팬 아카이브 — 오류 신고]",
+  "[EVA 애호가 아카이브 — 오류 신고]",
   "[EVA Analysis Site — Error Report]",
   "[EVA Analysis Site — Error Report]"
  ],
@@ -3201,13 +3201,13 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Aucune actualité pour ce filtre pour le moment."
  ],
  "ui.brandHome": [
-  "EVA 同人整理站 — 首頁",
-  "EVA 同人整理站 — 首頁",
-  "EVA 同人整理站 — 首页",
-  "EVA Fan Archive — Home",
-  "エヴァ同人整理サイト — ホーム",
+  "EVA 整理站 — 首頁",
+  "EVA 整理站 — 首頁",
+  "EVA 整理站 — 首页",
+  "EVA Archive — Home",
+  "エヴァ整理サイト — ホーム",
   "EVA 동인 정리 사이트 — 홈",
-  "EVA Fan Archive — Inicio",
-  "EVA Fan Archive — Accueil"
+  "EVA Archive — Inicio",
+  "EVA Archive — Accueil"
  ]
 });

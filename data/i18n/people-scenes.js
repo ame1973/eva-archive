@@ -1057,7 +1057,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Cheerful, loves piloting, always singing, fond of smelling people — a stark contrast to the other pilots’ suffering. A superb pilot, willing to unleash Beast Mode.",
   "明るく、操縦を楽しみ、よく歌い、人の匂いを嗅ぐのが好き。他のパイロットの苦しみと強烈な対照をなす。操縦技術は極めて高く、獣化形態も厭わない。",
   "명랑하고, 조종을 사랑하고, 늘 노래하고, 사람 냄새 맡기를 좋아합니다 — 다른 파일럿들의 고통과 뚜렷한 대비를 이룹니다. 뛰어난 파일럿으로, 비스트 모드를 풀 의향이 있습니다.",
-  "Alegre, ama pilotar, siempre cantando, aficionada a oler a la gente: un contraste marcado con el sufrimiento de los otros pilotos. Una piloto soberbia, dispuesta a desatar el Modo Bestia.",
+  "Alegre, ama pilotar, siempre cantando, entusiasta a oler a la gente: un contraste marcado con el sufrimiento de los otros pilotos. Una piloto soberbia, dispuesta a desatar el Modo Bestia.",
   "Joyeuse, adore piloter, toujours en train de chanter, aimant renifler les gens — un contraste saisissant avec la souffrance des autres pilotes. Une pilote superbe, prête à déchaîner le Mode Bête."
  ],
  "pp.mari.wound": [

@@ -1441,14 +1441,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Œuvres d’Hideaki Anno"
  ],
  "home.eAnnoP": [
-  "由《王立宇宙軍》《藍寶石之謎》到《新哥斯拉》《新超人》《新幪面超人》：庵野如何由特攝粉絲走到 EVA，再帶著 EVA 的方法論重拍童年偶像，附觀看次序建議。",
-  "由《王立宇宙軍》《藍寶石之謎》到《新哥斯拉》《新超人》《新幪面超人》：庵野點樣由特攝粉絲走到 EVA，再帶住 EVA 嘅方法論重拍童年偶像，附觀看次序建議。",
+  "由《王立宇宙軍》《藍寶石之謎》到《新哥斯拉》《新超人》《新幪面超人》：庵野如何由特攝愛好者走到 EVA，再帶著 EVA 的方法論重拍童年偶像，附觀看次序建議。",
+  "由《王立宇宙軍》《藍寶石之謎》到《新哥斯拉》《新超人》《新幪面超人》：庵野點樣由特攝愛好者走到 EVA，再帶住 EVA 嘅方法論重拍童年偶像，附觀看次序建議。",
   "由《王立宇宙军》《蓝宝石之谜》到《新哥斯拉》《新奥特曼》《新假面骑士》：庵野如何由特摄粉丝走到 EVA，再带着 EVA 的方法论重拍童年偶像，附观看次序建议。",
-  "From Royal Space Force and Nadia to Shin Godzilla, Shin Ultraman and Shin Kamen Rider: how Anno travelled from tokusatsu fan to EVA, then remade his childhood heroes with EVA's method — plus viewing-order routes.",
-  "『王立宇宙軍』『ナディア』から『シン・ゴジラ』『シン・ウルトラマン』『シン・仮面ライダー』まで。特撮ファンからEVAへ、そしてEVAの方法論で少年時代のヒーローを撮り直す道のりと、見る順番の提案。",
-  "왕립우주군과 나디아부터 신 고질라, 신 울트라맨, 신 가면라이더까지. 안노가 특촬 팬에서 EVA로 이동하고 EVA 방법으로 어린 시절 영웅을 다시 만든 방식과 시청 순서 경로.",
-  "Desde Royal Space Force y Nadia a Shin Godzilla, Shin Ultraman y Shin Kamen Rider: cómo Anno viajó de fan tokusatsu a EVA, luego rehízo héroes infancia con método EVA, más rutas orden visionado.",
-  "De Royal Space Force et Nadia à Shin Godzilla, Shin Ultraman et Shin Kamen Rider : comment Anno a voyagé de fan tokusatsu à EVA, puis refait ses héros d’enfance avec la méthode EVA — plus parcours d’ordre de visionnage."
+  "From Royal Space Force and Nadia to Shin Godzilla, Shin Ultraman and Shin Kamen Rider: how Anno travelled from tokusatsu enthusiast to EVA, then remade his childhood heroes with EVA's method — plus viewing-order routes.",
+  "『王立宇宙軍』『ナディア』から『シン・ゴジラ』『シン・ウルトラマン』『シン・仮面ライダー』まで。特撮愛好家からEVAへ、そしてEVAの方法論で少年時代のヒーローを撮り直す道のりと、見る順番の提案。",
+  "왕립우주군과 나디아부터 신 고질라, 신 울트라맨, 신 가면라이더까지. 안노가 특촬 애호가에서 EVA로 이동하고 EVA 방법으로 어린 시절 영웅을 다시 만든 방식과 시청 순서 경로.",
+  "Desde Royal Space Force y Nadia a Shin Godzilla, Shin Ultraman y Shin Kamen Rider: cómo Anno viajó de enthusiast tokusatsu a EVA, luego rehízo héroes infancia con método EVA, más rutas orden visionado.",
+  "De Royal Space Force et Nadia à Shin Godzilla, Shin Ultraman et Shin Kamen Rider : comment Anno a voyagé de enthusiast tokusatsu à EVA, puis refait ses héros d’enfance avec la méthode EVA — plus parcours d’ordre de visionnage."
  ],
  "home.eOfficialT": [
   "官方渠道",
@@ -1471,14 +1471,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Sites officiels, X / Instagram / YouTube, les sept titres Netflix, musique, EVANGELION STORE, RADIO EVA et éditeurs manga en un lieu."
  ],
  "of.lead": [
-  "官方網站、社交與影音、觀看作品、音樂、商店周邊、漫畫出版，全部集中在這一頁。所有按鈕都會在新分頁開啟，方便直接前往；本站是非官方同人整理站，最新公布以官方渠道為準。",
-  "官方網站、社交同影音、睇作品、音樂、商店周邊、漫畫出版，全部集中喺呢頁。所有掣都會喺新分頁開，方便直接去；本站係非官方同人整理站，最新公布以官方渠道為準。",
-  "官方网站、社交与影音、观看作品、音乐、商店周边、漫画出版，全部集中在这一页。所有按钮都会在新标签页开启，方便直接前往；本站是非官方同人整理站，最新公布以官方渠道为准。",
-  "Official sites, social and video, where to watch, music, shops and manga publishers — all in one place. Every button opens in a new tab. This is an unofficial fan archive; official channels prevail for the latest announcements.",
-  "公式サイト、SNS・動画、配信、音楽、ショップ、漫画の出版社まで1ページに集約。ボタンはすべて新しいタブで開きます。本サイトは非公式の同人整理サイトです。最新情報は公式発表をご確認ください。",
-  "공식 사이트, 소셜과 비디오, 시청처, 음악, 상점, 만화 출판사를 한곳에. 모든 버튼은 새 탭에서 열린다. 본 사이트는 비공식 팬 아카이브이며 최신 발표는 공식 채널이 우선한다.",
-  "Sitios oficiales, social y video, dónde ver, música, tiendas y editoriales manga, todo en un lugar. Cada botón abre en pestaña nueva. Este es archivo fans no oficial; canales oficiales prevalecen para anuncios recientes.",
-  "Sites officiels, social et vidéo, où regarder, musique, boutiques et éditeurs manga — tout en un lieu. Chaque bouton ouvre dans nouvel onglet. Ceci est archive fans non officielle ; canaux officiels prévalent pour annonces récentes."
+  "官方網站、社交與影音、觀看作品、音樂、商店周邊、漫畫出版，全部集中在這一頁。所有按鈕都會在新分頁開啟，方便直接前往；本站是非官方整理站，最新公布以官方渠道為準。",
+  "官方網站、社交同影音、睇作品、音樂、商店周邊、漫畫出版，全部集中喺呢頁。所有掣都會喺新分頁開，方便直接去；本站係非官方整理站，最新公布以官方渠道為準。",
+  "官方网站、社交与影音、观看作品、音乐、商店周边、漫画出版，全部集中在这一页。所有按钮都会在新标签页开启，方便直接前往；本站是非官方整理站，最新公布以官方渠道为准。",
+  "Official sites, social and video, where to watch, music, shops and manga publishers — all in one place. Every button opens in a new tab. This is an unofficial archive; official channels prevail for the latest announcements.",
+  "公式サイト、SNS・動画、配信、音楽、ショップ、漫画の出版社まで1ページに集約。ボタンはすべて新しいタブで開きます。本サイトは非公式の整理サイトです。最新情報は公式発表をご確認ください。",
+  "공식 사이트, 소셜과 비디오, 시청처, 음악, 상점, 만화 출판사를 한곳에. 모든 버튼은 새 탭에서 열린다. 본 사이트는 비공식 애호가 아카이브이며 최신 발표는 공식 채널이 우선한다.",
+  "Sitios oficiales, social y video, dónde ver, música, tiendas y editoriales manga, todo en un lugar. Cada botón abre en pestaña nueva. Este es archivo no oficial no oficial; canales oficiales prevalecen para anuncios recientes.",
+  "Sites officiels, social et vidéo, où regarder, musique, boutiques et éditeurs manga — tout en un lieu. Chaque bouton ouvre dans nouvel onglet. Ceci est archive enthusiasts non officielle ; canaux officiels prévalent pour annonces récentes."
  ],
  "of.gal1": [
   "官方消息先看 EVA 官方網站與官方社交帳號",
@@ -2160,7 +2160,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Eventos 30 aniversario, nueva serie, streaming Netflix, conciertos y productos nuevos en un lugar, con fechas, categorías y enlaces fuentes oficiales, actualizado regularmente.",
   "Événements 30e anniversaire, nouvelle série, streaming Netflix, concerts et nouveaux produits en un lieu, avec dates, catégories et liens sources officielles, mis à jour régulièrement."
  ],
- "home.fanH": [
+ "home.aboutH": [
   "關於本站的定位",
   "關於本站嘅定位",
   "关于本站的定位",
@@ -2170,15 +2170,15 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Qué es este sitio",
   "Ce qu’est ce site"
  ],
- "home.fanP": [
-  "影迷自發維護的<b>非官方同人整理網站</b>，與 khara、GAINAX 等官方無關。",
-  "影迷自發維護嘅<b>非官方同人整理網站</b>，同 khara、GAINAX 等官方無關。",
-  "影迷自发维护的<b>非官方同人整理网站</b>，与 khara、GAINAX 等官方无关。",
-  "An <b>unofficial fan archive</b> maintained by fans, with no connection to khara, GAINAX or other official bodies.",
-  "ファンが自主的に運営する<b>非公式の同人整理サイト</b>で、khara・GAINAX等の公式とは関係ありません。",
-  "팬이 유지하는 <b>비공식 팬 아카이브</b>로 카라, 가이낙스, 다른 공식 기관과 연결이 없다.",
-  "Un <b>archivo fans no oficial</b> mantenido por fans, sin conexión khara, GAINAX u otros cuerpos oficiales.",
-  "Une <b>archive fans non officielle</b> maintenue par fans, sans connexion khara, GAINAX ou autres corps officiels."
+ "home.aboutP": [
+  "自發維護的<b>非官方整理網站</b>，與 khara、GAINAX 等官方無關。",
+  "自發維護嘅<b>非官方整理網站</b>，同 khara、GAINAX 等官方無關。",
+  "愛好者自发维护的<b>非官方整理网站</b>，与 khara、GAINAX 等官方无关。",
+  "An <b>unofficial archive</b> maintained unofficially, with no connection to khara, GAINAX or other official bodies.",
+  "有志が自主的に運営する<b>非公式の整理サイト</b>で、khara・GAINAX等の公式とは関係ありません。",
+  "애호가이 유지하는 <b>비공식 애호가 아카이브</b>로 카라, 가이낙스, 다른 공식 기관과 연결이 없다.",
+  "Un <b>archivo no oficial no oficial</b> mantenido de forma no oficial, sin conexión khara, GAINAX u otros cuerpos oficiales.",
+  "Une <b>archive enthusiasts non officielle</b> maintenue de façon non officielle, sans connexion khara, GAINAX ou autres corps officiels."
  ],
  "home.eAboutT": [
   "關於本站",
@@ -2191,14 +2191,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "À propos de ce site"
  ],
  "home.eAboutP": [
-  "本站的定位與目的：為什麼以同人整理方式維護、收錄什麼、不收錄什麼、資料如何查證與更新。第一次來，建議先看這一頁。",
-  "本站嘅定位同目的：點解以同人整理方式維護、收錄乜嘢、唔收錄乜嘢、資料點查證同更新。第一次嚟，建議先睇呢一頁。",
-  "本站的定位与目的：为什么以同人整理方式维护、收录什么、不收录什么、资料如何查证与更新。第一次来，建议先看这一页。",
-  "What this site is for: why it is maintained as a fan archive, what it covers and does not cover, and how sources are checked and updated. First time here? Start with this page.",
-  "本サイトの位置づけと目的：なぜ同人整理として運営するのか、何を収録し何を収録しないのか、出典の確認と更新の方法。初めての方はまずこのページをどうぞ。",
-  "이 사이트 목적: 팬 아카이브로 유지되는 이유, 다루는 것과 다루지 않는 것, 출처 확인과 업데이트 방식. 처음이라면 이 페이지부터 시작할 것.",
-  "Para qué es este sitio: por qué se mantiene archivo fans, qué cubre y no cubre, y cómo fuentes se comprueban y actualizan. ¿Primera vez aquí? Empieza esta página.",
-  "À quoi sert ce site : pourquoi il est maintenu archive fans, ce qu’il couvre et ne couvre pas, et comment sources sont vérifiées et mises à jour. Première fois ici ? Commencez cette page."
+  "本站的定位與目的：為什麼以非官方整理方式維護、收錄什麼、不收錄什麼、資料如何查證與更新。第一次來，建議先看這一頁。",
+  "本站嘅定位同目的：點解以非官方整理方式維護、收錄乜嘢、唔收錄乜嘢、資料點查證同更新。第一次嚟，建議先睇呢一頁。",
+  "本站的定位与目的：为什么以非官方整理方式维护、收录什么、不收录什么、资料如何查证与更新。第一次来，建议先看这一页。",
+  "What this site is for: why it is maintained as a archive, what it covers and does not cover, and how sources are checked and updated. First time here? Start with this page.",
+  "本サイトの位置づけと目的：なぜ非官方整理として運営するのか、何を収録し何を収録しないのか、出典の確認と更新の方法。初めての方はまずこのページをどうぞ。",
+  "이 사이트 목적: 애호가 아카이브로 유지되는 이유, 다루는 것과 다루지 않는 것, 출처 확인과 업데이트 방식. 처음이라면 이 페이지부터 시작할 것.",
+  "Para qué es este sitio: por qué se mantiene archivo no oficial, qué cubre y no cubre, y cómo fuentes se comprueban y actualizan. ¿Primera vez aquí? Empieza esta página.",
+  "À quoi sert ce site : pourquoi il est maintenu archive enthusiasts, ce qu’il couvre et ne couvre pas, et comment sources sont vérifiées et mises à jour. Première fois ici ? Commencez cette page."
  ],
  "ab.btnAbout": [
   "閱讀關於本站 ›",
@@ -2261,14 +2261,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "À propos de ce site : but et portée ›"
  ],
  "ab.lead": [
-  "EVA 同人整理站是一個非官方、由影迷自發維護的整理網站。這一頁說明本站的定位、目的、收錄範圍與整理原則，讓第一次來訪的讀者知道：這裡有什麼、沒有什麼，以及資料應該如何理解。",
-  "EVA 同人整理站係一個非官方、由影迷自發維護嘅整理網站。呢一頁說明本站嘅定位、目的、收錄範圍同整理原則，俾第一次嚟嘅讀者知道：呢度有乜嘢、冇乜嘢，同埋資料應該點理解。",
-  "EVA 同人整理站是一个非官方、由影迷自发维护的整理网站。这一页说明本站的定位、目的、收录范围与整理原则，让第一次来访的读者知道：这里有什么、没有什么，以及资料应该如何理解。",
-  "The EVA Fan Archive is an unofficial, fan-maintained reference site. This page explains its positioning, purpose, scope and editorial principles, so first-time visitors know what is here, what is not, and how to read the material.",
-  "エヴァ同人整理サイトは、ファンが自主的に運営する非公式の整理サイトです。このページでは位置づけ・目的・収録範囲・整理の原則を説明します。初めて訪れた方が、ここに何があり何がないか、情報をどう読めばよいか分かるようにするためのページです。",
-  "EVA 팬 아카이브는 비공식 팬 유지 참조 사이트다. 이 페이지는 위치, 목적, 범위, 편집 원칙을 설명해 처음 방문객이 여기 무엇이 있고 무엇이 없으며 자료 읽는 법을 알게 한다.",
-  "Archivo Fans EVA es sitio referencia no oficial mantenido fans. Esta página explica posicionamiento, propósito, alcance y principios editoriales, para que visitantes primera vez sepan qué hay aquí, qué no, y cómo leer material.",
-  "Archive Fans EVA est site référence non officiel maintenu fans. Cette page explique positionnement, but, portée et principes éditoriaux, pour que visiteurs première fois sachent ce qui est ici, ce qui ne l’est pas, et comment lire matériau."
+  "EVA 整理站是一個非官方、自發維護的整理網站。這一頁說明本站的定位、目的、收錄範圍與整理原則，讓第一次來訪的讀者知道：這裡有什麼、沒有什麼，以及資料應該如何理解。",
+  "EVA 整理站係一個非官方、自發維護嘅整理網站。呢一頁說明本站嘅定位、目的、收錄範圍同整理原則，俾第一次嚟嘅讀者知道：呢度有乜嘢、冇乜嘢，同埋資料應該點理解。",
+  "EVA 整理站是一个非官方、自发维护的整理网站。这一页说明本站的定位、目的、收录范围与整理原则，让第一次来访的读者知道：这里有什么、没有什么，以及资料应该如何理解。",
+  "The EVA Archive is an unofficial, unofficially maintained reference site. This page explains its positioning, purpose, scope and editorial principles, so first-time visitors know what is here, what is not, and how to read the material.",
+  "エヴァ整理サイトは、有志が自主的に運営する非公式の整理サイトです。このページでは位置づけ・目的・収録範囲・整理の原則を説明します。初めて訪れた方が、ここに何があり何がないか、情報をどう読めばよいか分かるようにするためのページです。",
+  "EVA 애호가 아카이브는 비공식 애호가 유지 참조 사이트다. 이 페이지는 위치, 목적, 범위, 편집 원칙을 설명해 처음 방문객이 여기 무엇이 있고 무엇이 없으며 자료 읽는 법을 알게 한다.",
+  "Archivo Enthusiasts EVA es sitio referencia no oficial mantenido enthusiasts. Esta página explica posicionamiento, propósito, alcance y principios editoriales, para que visitantes primera vez sepan qué hay aquí, qué no, y cómo leer material.",
+  "Archive Enthusiasts EVA est site référence non officiel maintenu enthusiasts. Cette page explique positionnement, but, portée et principes éditoriaux, pour que visiteurs première fois sachent ce qui est ici, ce qui ne l’est pas, et comment lire matériau."
  ],
  "ab.gal1": [
   "TV 版（1995）：一切的起點",
@@ -2311,24 +2311,24 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Thrice Upon a Time (2021) : adieu et nouveau départ"
  ],
  "ab.whatH": [
-  "定位：同人整理，不是官方網站",
-  "定位：同人整理，唔係官方網站",
-  "定位：同人整理，不是官方网站",
-  "Positioning: a fan archive, not an official site",
-  "位置づけ：同人整理であり、公式サイトではありません",
-  "위치: 팬 아카이브, 공식 사이트 아님",
-  "Posicionamiento: archivo fans, no sitio oficial",
-  "Positionnement : archive fans, pas site officiel"
+  "定位：非官方整理，不是官方網站",
+  "定位：非官方整理，唔係官方網站",
+  "定位：非官方整理，不是官方网站",
+  "Positioning: a archive, not an official site",
+  "位置づけ：非官方整理であり、公式サイトではありません",
+  "위치: 애호가 아카이브, 공식 사이트 아님",
+  "Posicionamiento: archivo no oficial, no sitio oficial",
+  "Positionnement : archive enthusiasts, pas site officiel"
  ],
  "ab.whatP": [
-  "「同人整理」指本站由影迷以同人（fan-made）方式自發整理：把公開播出／上映的作品內容、官方公布與可查證的公開資料，重新分類、摘要、翻譯與評論，方便其他觀眾查閱。本站<b>不是</b> khara、GAINAX、EVANGELION STORE 或任何官方機構的網站，與官方沒有合作、授權或從屬關係；站名與版面中的 EVA、NERV 等字樣，僅用於指稱與評論原作。",
-  "「同人整理」指本站由影迷以同人（fan-made）方式自發整理：將公開播出／上映嘅作品內容、官方公布同可查證嘅公開資料，重新分類、摘要、翻譯同評論，方便其他觀眾查閱。本站<b>唔係</b> khara、GAINAX、EVANGELION STORE 或者任何官方機構嘅網站，同官方冇合作、授權或從屬關係；站名同版面入面嘅 EVA、NERV 等字樣，只係用嚟指稱同評論原作。",
-  "“同人整理”指本站由影迷以同人（fan-made）方式自发整理：把公开播出／上映的作品内容、官方公布与可查证的公开资料，重新分类、摘要、翻译与评论，方便其他观众查阅。本站<b>不是</b> khara、GAINAX、EVANGELION STORE 或任何官方机构的网站，与官方没有合作、授权或从属关系；站名与版面中的 EVA、NERV 等字样，仅用于指称与评论原作。",
-  "“Fan archive” means this site is compiled by fans on their own initiative: publicly broadcast / released works, official announcements and verifiable public sources, reorganised, summarised, translated and commented on for other viewers. This site is <b>not</b> run by khara, GAINAX, EVANGELION STORE or any official body, and has no partnership, licence or affiliation with them; names such as EVA and NERV appear only to refer to and comment on the works.",
-  "「同人整理」とは、ファンが自主的に、公開・放送された作品内容、公式発表、確認可能な公開情報を再分類・要約・翻訳・評論し、他の視聴者が調べやすくしたものです。本サイトは khara、GAINAX、EVANGELION STORE 等の公式機関のサイトでは<b>ありません</b>。公式との提携・許諾・従属関係もありません。サイト名や画面中の EVA、NERV 等の表記は、原作を指し評論するためだけに用いています。",
-  "「팬 아카이브」는 이 사이트가 팬 자발로 모았음을 뜻한다. 공개 방송·발매 작품, 공식 발표, 검증 가능 공개 출처를 다른 시청자를 위해 재구성, 요약, 번역, 해설한다. 이 사이트는 카라, 가이낙스, EVANGELION STORE, 어떤 공식 기관이 운영하지 <b>않으며</b> 제휴, 라이선스, 소속이 없다. EVA와 NERV 같은 이름은 작품 참조와 해설 위해서만 나타난다.",
-  "«Archivo fans» significa este sitio compilado por fans iniciativa propia: obras públicamente emitidas / lanzadas, anuncios oficiales y fuentes públicas verificables, reorganizadas, resumidas, traducidas y comentadas otros espectadores. Este sitio <b>no</b> es dirigido khara, GAINAX, EVANGELION STORE ni ningún cuerpo oficial, y no tiene asociación, licencia o afiliación con ellos; nombres como EVA y NERV aparecen solo referir y comentar obras.",
-  "« Archive fans » signifie ce site compilé par fans initiative propre : œuvres publiquement diffusées / sorties, annonces officielles et sources publiques vérifiables, réorganisées, résumées, traduites et commentées autres spectateurs. Ce site n’est <b>pas</b> dirigé khara, GAINAX, EVANGELION STORE ou aucun corps officiel, et n’a aucun partenariat, licence ou affiliation avec eux ; noms comme EVA et NERV apparaissent seulement référer et commenter œuvres."
+  "「非官方整理」指本站由愛好者以非官方方式方式自發整理：把公開播出／上映的作品內容、官方公布與可查證的公開資料，重新分類、摘要、翻譯與評論，方便其他觀眾查閱。本站<b>不是</b> khara、GAINAX、EVANGELION STORE 或任何官方機構的網站，與官方沒有合作、授權或從屬關係；站名與版面中的 EVA、NERV 等字樣，僅用於指稱與評論原作。",
+  "「非官方整理」指本站由愛好者以非官方方式方式自發整理：將公開播出／上映嘅作品內容、官方公布同可查證嘅公開資料，重新分類、摘要、翻譯同評論，方便其他觀眾查閱。本站<b>唔係</b> khara、GAINAX、EVANGELION STORE 或者任何官方機構嘅網站，同官方冇合作、授權或從屬關係；站名同版面入面嘅 EVA、NERV 等字樣，只係用嚟指稱同評論原作。",
+  "“非官方整理”指本站由愛好者以非官方方式方式自发整理：把公开播出／上映的作品内容、官方公布与可查证的公开资料，重新分类、摘要、翻译与评论，方便其他观众查阅。本站<b>不是</b> khara、GAINAX、EVANGELION STORE 或任何官方机构的网站，与官方没有合作、授权或从属关系；站名与版面中的 EVA、NERV 等字样，仅用于指称与评论原作。",
+  "“Unofficial archive” means this site is compiled unofficially on their own initiative: publicly broadcast / released works, official announcements and verifiable public sources, reorganised, summarised, translated and commented on for other viewers. This site is <b>not</b> run by khara, GAINAX, EVANGELION STORE or any official body, and has no partnership, licence or affiliation with them; names such as EVA and NERV appear only to refer to and comment on the works.",
+  "「非官方整理」とは、有志が自主的に、公開・放送された作品内容、公式発表、確認可能な公開情報を再分類・要約・翻訳・評論し、他の視聴者が調べやすくしたものです。本サイトは khara、GAINAX、EVANGELION STORE 等の公式機関のサイトでは<b>ありません</b>。公式との提携・許諾・従属関係もありません。サイト名や画面中の EVA、NERV 等の表記は、原作を指し評論するためだけに用いています。",
+  "「애호가 아카이브」는 이 사이트가 애호가 자발로 모았음을 뜻한다. 공개 방송·발매 작품, 공식 발표, 검증 가능 공개 출처를 다른 시청자를 위해 재구성, 요약, 번역, 해설한다. 이 사이트는 카라, 가이낙스, EVANGELION STORE, 어떤 공식 기관이 운영하지 <b>않으며</b> 제휴, 라이선스, 소속이 없다. EVA와 NERV 같은 이름은 작품 참조와 해설 위해서만 나타난다.",
+  "«Archivo enthusiasts» significa este sitio compilado de forma no oficial iniciativa propia: obras públicamente emitidas / lanzadas, anuncios oficiales y fuentes públicas verificables, reorganizadas, resumidas, traducidas y comentadas otros espectadores. Este sitio <b>no</b> es dirigido khara, GAINAX, EVANGELION STORE ni ningún cuerpo oficial, y no tiene asociación, licencia o afiliación con ellos; nombres como EVA y NERV aparecen solo referir y comentar obras.",
+  "« Archive enthusiasts » signifie ce site compilé par enthusiasts initiative propre : œuvres publiquement diffusées / sorties, annonces officielles et sources publiques vérifiables, réorganisées, résumées, traduites et commentées autres spectateurs. Ce site n’est <b>pas</b> dirigé khara, GAINAX, EVANGELION STORE ou aucun corps officiel, et n’a aucun partenariat, licence ou affiliation avec eux ; noms comme EVA et NERV apparaissent seulement référer et commenter œuvres."
  ],
  "ab.purposeH": [
   "目的：讓 EVA 更容易進入，也更容易回來",
@@ -2454,11 +2454,11 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<li><b>事實與解讀分開</b>：劇情事實以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，不是官方設定。</li><li><b>來源可查</b>：平台、音樂、幕後、漫畫外傳等資料在「來源與查證」集中列明，未確認事項會明確標示，不以猜測填補。</li><li><b>新聞只作摘要</b>：最新消息以翻譯摘要與重點整理呈現，不逐字全文轉載；詳情請閱讀原文連結。</li><li><b>劇透可控</b>：全站預設全劇透，工具列可關閉劇透，讓未看完的讀者也能查基本資料。</li><li><b>面向大眾</b>：文案同時照顧第一次接觸與重溫的觀眾，不預設讀者背景。</li>",
   "<li><b>事實同解讀分開</b>：劇情事實以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，唔係官方設定。</li><li><b>來源可查</b>：平台、音樂、幕後、漫畫外傳等資料喺「來源與查證」集中列明，未確認事項會明確標示，唔以猜測填補。</li><li><b>新聞只作摘要</b>：最新消息以翻譯摘要同重點整理呈現，唔逐字全文轉載；詳情請閱讀原文連結。</li><li><b>劇透可控</b>：全站預設全劇透，工具列可閂劇透，令未睇完嘅讀者都可以查基本資料。</li><li><b>面向大眾</b>：文案同時照顧第一次接觸同重溫嘅觀眾，唔預設讀者背景。</li>",
   "<li><b>事实与解读分开</b>：剧情事实以公开播出／上映版本为准；标明“解读”之处属观众诠释，不是官方设定。</li><li><b>来源可查</b>：平台、音乐、幕后、漫画外传等资料在“来源与查证”集中列明，未确认事项会明确标示，不以猜测填补。</li><li><b>新闻只作摘要</b>：最新消息以翻译摘要与重点整理呈现，不逐字全文转载；详情请阅读原文链接。</li><li><b>剧透可控</b>：全站默认全剧透，工具列可关闭剧透，让未看完的读者也能查基本资料。</li><li><b>面向大众</b>：文案同时照顾第一次接触与重温的观众，不预设读者背景。</li>",
-  "<li><b>Facts and interpretation kept apart</b>: plot facts follow the publicly broadcast / released versions; anything marked as interpretation is fan reading, not official canon.</li><li><b>Sources are checkable</b>: streaming, music, behind-the-scenes and manga material is listed under Sources & Verification; unconfirmed items are labelled as such, never filled in by guessing.</li><li><b>News as summaries only</b>: latest news appears as translated summaries with key points, never word-for-word reprints; read the original via its link.</li><li><b>Spoilers under your control</b>: the site defaults to full spoilers, with a toolbar toggle so unfinished viewers can still look up basics.</li><li><b>Written for everyone</b>: copy serves first-time and returning viewers alike, without assuming a reader’s background.</li>",
+  "<li><b>Facts and interpretation kept apart</b>: plot facts follow the publicly broadcast / released versions; anything marked as interpretation is enthusiast reading, not official canon.</li><li><b>Sources are checkable</b>: streaming, music, behind-the-scenes and manga material is listed under Sources & Verification; unconfirmed items are labelled as such, never filled in by guessing.</li><li><b>News as summaries only</b>: latest news appears as translated summaries with key points, never word-for-word reprints; read the original via its link.</li><li><b>Spoilers under your control</b>: the site defaults to full spoilers, with a toolbar toggle so unfinished viewers can still look up basics.</li><li><b>Written for everyone</b>: copy serves first-time and returning viewers alike, without assuming a reader’s background.</li>",
   "<li><b>事実と解釈を分ける</b>：あらすじの事実は公開・放送版に基づき、「解釈」と明記した箇所は公式設定ではなく視聴者の読みです。</li><li><b>出典を確認できる</b>：配信・音楽・制作裏話・漫画外伝等の情報は「出典と検証」に集約し、未確認事項は明示して推測で埋めません。</li><li><b>ニュースは要約のみ</b>：最新情報は翻訳要約と要点整理で掲載し、全文転載はしません。詳しくは原文リンクをご覧ください。</li><li><b>ネタバレを制御できる</b>：デフォルトは全ネタバレですが、ツールバーで切替でき、未視聴の方も基本情報を調べられます。</li><li><b>一般の読者向け</b>：初めての方と見直す方の双方に配慮し、読者の背景を前提にしません。</li>",
-  "<li><b>사실과 해석 분리</b>: 줄거리 사실은 공개 방송·발매 버전을 따르며 해석 표시는 팬 읽기이지 공식 설정이 아니다.</li><li><b>출처 확인 가능</b>: 스트리밍, 음악, 비하인드, 만화 자료는 출처와 검증 아래 기재되며 미확인 항목은 표시되고 추측으로 채워지지 않는다.</li><li><b>뉴스는 요약만</b>: 최신 뉴스는 핵심 번역 요약으로 나타나며한 글자씩 재게재가 아니다. 링크 경유 원본을 읽을 것.</li><li><b>스포일러 조절</b>: 사이트는 전체 스포일러 기본이며 도구 모음 토글로 미완 시청자도 기본을 찾을 수 있다.</li><li><b>모두를 위해 작성</b>: 글은 처음과 다시 보는 시청자 모두에게 봉사하며 독자 배경을 가정하지 않는다.</li>",
-  "<li><b>Hechos e interpretación separados</b>: hechos trama siguen versiones públicamente emitidas / lanzadas; marcado interpretación es lectura fans, no canon oficial.</li><li><b>Fuentes comprobables</b>: material streaming, música, detrás cámaras y manga listado Fuentes y verificación; artículos sin confirmar etiquetados, nunca llenados adivinando.</li><li><b>Noticias solo resúmenes</b>: últimas noticias aparecen resúmenes traducidos puntos clave, nunca reimpresiones palabra por palabra; lee original vía enlace.</li><li><b>Spoilers tu control</b>: sitio predeterminado spoilers completos, interruptor barra herramientas espectadores sin terminar aún pueden buscar básicos.</li><li><b>Escrito para todos</b>: texto sirve espectadores primera vez y que vuelven igual, sin asumir fondo lector.</li>",
-  "<li><b>Faits et interprétation séparés</b> : faits intrigue suivent versions publiquement diffusées / sorties ; marqué interprétation est lecture fans, pas canon officiel.</li><li><b>Sources vérifiables</b> : matériau streaming, musique, coulisses et manga listé Sources et vérification ; articles non confirmés étiquetés, jamais remplis en devinant.</li><li><b>Actualités résumés seulement</b> : dernières actualités apparaissent résumés traduits points clés, jamais réimpressions mot pour mot ; lisez original via lien.</li><li><b>Spoilers votre contrôle</b> : site défaut spoilers complets, interrupteur barre outils spectateurs inachevés peuvent encore chercher bases.</li><li><b>Écrit pour tous</b> : texte sert spectateurs première fois et retour également, sans supposer fond lecteur.</li>"
+  "<li><b>사실과 해석 분리</b>: 줄거리 사실은 공개 방송·발매 버전을 따르며 해석 표시는 애호가 읽기이지 공식 설정이 아니다.</li><li><b>출처 확인 가능</b>: 스트리밍, 음악, 비하인드, 만화 자료는 출처와 검증 아래 기재되며 미확인 항목은 표시되고 추측으로 채워지지 않는다.</li><li><b>뉴스는 요약만</b>: 최신 뉴스는 핵심 번역 요약으로 나타나며한 글자씩 재게재가 아니다. 링크 경유 원본을 읽을 것.</li><li><b>스포일러 조절</b>: 사이트는 전체 스포일러 기본이며 도구 모음 토글로 미완 시청자도 기본을 찾을 수 있다.</li><li><b>모두를 위해 작성</b>: 글은 처음과 다시 보는 시청자 모두에게 봉사하며 독자 배경을 가정하지 않는다.</li>",
+  "<li><b>Hechos e interpretación separados</b>: hechos trama siguen versiones públicamente emitidas / lanzadas; marcado interpretación es lectura no oficial, no canon oficial.</li><li><b>Fuentes comprobables</b>: material streaming, música, detrás cámaras y manga listado Fuentes y verificación; artículos sin confirmar etiquetados, nunca llenados adivinando.</li><li><b>Noticias solo resúmenes</b>: últimas noticias aparecen resúmenes traducidos puntos clave, nunca reimpresiones palabra por palabra; lee original vía enlace.</li><li><b>Spoilers tu control</b>: sitio predeterminado spoilers completos, interruptor barra herramientas espectadores sin terminar aún pueden buscar básicos.</li><li><b>Escrito para todos</b>: texto sirve espectadores primera vez y que vuelven igual, sin asumir fondo lector.</li>",
+  "<li><b>Faits et interprétation séparés</b> : faits intrigue suivent versions publiquement diffusées / sorties ; marqué interprétation est lecture enthusiasts, pas canon officiel.</li><li><b>Sources vérifiables</b> : matériau streaming, musique, coulisses et manga listé Sources et vérification ; articles non confirmés étiquetés, jamais remplis en devinant.</li><li><b>Actualités résumés seulement</b> : dernières actualités apparaissent résumés traduits points clés, jamais réimpressions mot pour mot ; lisez original via lien.</li><li><b>Spoilers votre contrôle</b> : site défaut spoilers complets, interrupteur barre outils spectateurs inachevés peuvent encore chercher bases.</li><li><b>Écrit pour tous</b> : texte sert spectateurs première fois et retour également, sans supposer fond lecteur.</li>"
  ],
  "ab.notH": [
   "本站不是什麼",
@@ -2471,14 +2471,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Ce que ce site n’est pas"
  ],
  "ab.notList": [
-  "<li><b>不是官方消息來源</b>：活動日期、票價、庫存與上架安排，一律以官方公布為準。</li><li><b>不是同人作品投稿或販售站</b>：本站不刊登、不販售同人誌、同人圖或同人周邊；「同人」只指影迷自發整理的方式。</li><li><b>不提供盜版內容</b>：本站不提供作品下載、盜版串流或破解資源；觀看請經「哪裡看」與「官方渠道」前往正規平台。</li><li><b>不是原作的替代品</b>：摘要與解析只能輔助理解，完整體驗仍應回到作品本身。</li>",
-  "<li><b>唔係官方消息來源</b>：活動日期、票價、庫存同上架安排，一律以官方公布為準。</li><li><b>唔係同人作品投稿或販售站</b>：本站唔刊登、唔販售同人誌、同人圖或同人周邊；「同人」只指影迷自發整理嘅方式。</li><li><b>唔提供盜版內容</b>：本站唔提供作品下載、盜版串流或破解資源；觀看請經「邊度睇」同「官方渠道」去正規平台。</li><li><b>唔係原作嘅替代品</b>：摘要同解析只能輔助理解，完整體驗仍然應該返去作品本身。</li>",
-  "<li><b>不是官方消息来源</b>：活动日期、票价、库存与上架安排，一律以官方公布为准。</li><li><b>不是同人作品投稿或贩售站</b>：本站不刊登、不贩售同人志、同人图或同人周边；“同人”只指影迷自发整理的方式。</li><li><b>不提供盗版内容</b>：本站不提供作品下载、盗版串流或破解资源；观看请经“哪里看”与“官方渠道”前往正规平台。</li><li><b>不是原作的替代品</b>：摘要与解析只能辅助理解，完整体验仍应回到作品本身。</li>",
-  "<li><b>Not an official news source</b>: event dates, prices, stock and streaming schedules always follow official announcements.</li><li><b>Not a doujin submission or sales site</b>: no fan comics, fan art or fan goods are published or sold here; “fan” refers only to fans compiling this archive themselves.</li><li><b>No pirated content</b>: no downloads, pirated streams or cracked resources; watch via Where to Watch and Official Channels on legitimate platforms.</li><li><b>Not a substitute for the works</b>: summaries and analysis only aid understanding; the full experience is the works themselves.</li>",
-  "<li><b>公式の情報源ではありません</b>：開催日・価格・在庫・配信予定は、常に公式発表を優先してください。</li><li><b>同人作品の投稿・販売サイトではありません</b>：同人誌・同人イラスト・同人グッズの掲載や販売は行いません。「同人」はファンが自主的に整理する方式を指すだけです。</li><li><b>海賊版は提供しません</b>：作品のダウンロード、海賊版配信、クラック資源は提供しません。視聴は「配信・視聴」と「公式チャンネル」から正規プラットフォームへどうぞ。</li><li><b>原作の代替ではありません</b>：要約と解説は理解の補助にすぎず、完全な体験は作品そのものにあります。</li>",
-  "<li><b>공식 뉴스 출처 아님</b>: 이벤트 날짜, 가격, 재고, 스트리밍 일정은 늘 공식 발표를 따른다.</li><li><b>동인지 투고나 판매 사이트 아님</b>: 팬 만화, 팬 아트, 팬 상품은 여기 게시나 판매되지 않으며 「팬」은 팬이 아카이브를 직접 모음만 가리킨다.</li><li><b>해적 콘텐츠 없음</b>: 다운로드, 해적 스트림, 크랙 자료 없음. 시청처와 공식 채널 경유 정식 플랫폼에서 시청.</li><li><b>작품 대체 아님</b>: 요약과 해석은 이해를 도울 뿐이며 완전한 경험은 작품 자체다.</li>",
-  "<li><b>No fuente noticias oficial</b>: fechas eventos, precios, stock y horarios streaming siempre siguen anuncios oficiales.</li><li><b>No sitio envío o ventas doujin</b>: ningún manga fans, arte fans o productos fans se publica o vende aquí; «fans» refiere solo fans compilando archivo ellos mismos.</li><li><b>Sin contenido pirata</b>: sin descargas, streams piratas o recursos crackeados; mira vía Dónde ver y Canales oficiales plataformas legítimas.</li><li><b>No sustituto obras</b>: resúmenes y análisis solo ayudan comprensión; experiencia completa son obras mismas.</li>",
-  "<li><b>Pas source actualités officielle</b> : dates événements, prix, stock et horaires streaming suivent toujours annonces officielles.</li><li><b>Pas site soumission ou ventes doujin</b> : aucun manga fans, art fans ou produits fans publié ou vendu ici ; « fans » réfère seulement fans compilant archive eux-mêmes.</li><li><b>Aucun contenu piraté</b> : aucun téléchargement, streams piratés ou ressources crackées ; regardez via Où regarder et Canaux officiels plateformes légitimes.</li><li><b>Pas substitut œuvres</b> : résumés et analyse aident seulement compréhension ; expérience complète est œuvres mêmes.</li>"
+  "<li><b>不是官方消息來源</b>：活動日期、票價、庫存與上架安排，一律以官方公布為準。</li><li><b>不是二次創作作品投稿或販售站</b>：本站不刊登、不販售二次創作誌、二次創作圖或二次創作周邊；「非官方整理」只指愛好者自發整理的方式。</li><li><b>不提供盜版內容</b>：本站不提供作品下載、盜版串流或破解資源；觀看請經「哪裡看」與「官方渠道」前往正規平台。</li><li><b>不是原作的替代品</b>：摘要與解析只能輔助理解，完整體驗仍應回到作品本身。</li>",
+  "<li><b>唔係官方消息來源</b>：活動日期、票價、庫存同上架安排，一律以官方公布為準。</li><li><b>唔係二次創作作品投稿或販售站</b>：本站唔刊登、唔販售二次創作誌、二次創作圖或二次創作周邊；「非官方整理」只指愛好者自發整理嘅方式。</li><li><b>唔提供盜版內容</b>：本站唔提供作品下載、盜版串流或破解資源；觀看請經「邊度睇」同「官方渠道」去正規平台。</li><li><b>唔係原作嘅替代品</b>：摘要同解析只能輔助理解，完整體驗仍然應該返去作品本身。</li>",
+  "<li><b>不是官方消息来源</b>：活动日期、票价、库存与上架安排，一律以官方公布为准。</li><li><b>不是二次創作作品投稿或贩售站</b>：本站不刊登、不贩售二次創作誌、同人图或二次創作周边；“非官方整理”只指愛好者自发整理的方式。</li><li><b>不提供盗版内容</b>：本站不提供作品下载、盗版串流或破解资源；观看请经“哪里看”与“官方渠道”前往正规平台。</li><li><b>不是原作的替代品</b>：摘要与解析只能辅助理解，完整体验仍应回到作品本身。</li>",
+  "<li><b>Not an official news source</b>: event dates, prices, stock and streaming schedules always follow official announcements.</li><li><b>Not a unofficial submission or sales site</b>: no enthusiast comics, enthusiast art or enthusiast goods are published or sold here; “enthusiast” refers only to enthusiasts compiling this archive themselves.</li><li><b>No pirated content</b>: no downloads, pirated streams or cracked resources; watch via Where to Watch and Official Channels on legitimate platforms.</li><li><b>Not a substitute for the works</b>: summaries and analysis only aid understanding; the full experience is the works themselves.</li>",
+  "<li><b>公式の情報源ではありません</b>：開催日・価格・在庫・配信予定は、常に公式発表を優先してください。</li><li><b>二次創作作品の投稿・販売サイトではありません</b>：二次創作誌・二次創作イラスト・同人グッズの掲載や販売は行いません。「非官方整理」は有志が自主的に整理する方式を指すだけです。</li><li><b>海賊版は提供しません</b>：作品のダウンロード、海賊版配信、クラック資源は提供しません。視聴は「配信・視聴」と「公式チャンネル」から正規プラットフォームへどうぞ。</li><li><b>原作の代替ではありません</b>：要約と解説は理解の補助にすぎず、完全な体験は作品そのものにあります。</li>",
+  "<li><b>공식 뉴스 출처 아님</b>: 이벤트 날짜, 가격, 재고, 스트리밍 일정은 늘 공식 발표를 따른다.</li><li><b>동인지 투고나 판매 사이트 아님</b>: 애호가 만화, 애호가 아트, 애호가 상품은 여기 게시나 판매되지 않으며 「애호가」은 애호가이 아카이브를 직접 모음만 가리킨다.</li><li><b>해적 콘텐츠 없음</b>: 다운로드, 해적 스트림, 크랙 자료 없음. 시청처와 공식 채널 경유 정식 플랫폼에서 시청.</li><li><b>작품 대체 아님</b>: 요약과 해석은 이해를 도울 뿐이며 완전한 경험은 작품 자체다.</li>",
+  "<li><b>No fuente noticias oficial</b>: fechas eventos, precios, stock y horarios streaming siempre siguen anuncios oficiales.</li><li><b>No sitio envío o ventas unofficial</b>: ningún manga enthusiasts, arte enthusiasts o productos enthusiasts se publica o vende aquí; «enthusiasts» refiere solo enthusiasts compilando archivo ellos mismos.</li><li><b>Sin contenido pirata</b>: sin descargas, streams piratas o recursos crackeados; mira vía Dónde ver y Canales oficiales plataformas legítimas.</li><li><b>No sustituto obras</b>: resúmenes y análisis solo ayudan comprensión; experiencia completa son obras mismas.</li>",
+  "<li><b>Pas source actualités officielle</b> : dates événements, prix, stock et horaires streaming suivent toujours annonces officielles.</li><li><b>Pas site soumission ou ventes unofficial</b> : aucun manga enthusiasts, art enthusiasts ou produits enthusiasts publié ou vendu ici ; « enthusiasts » réfère seulement enthusiasts compilant archive eux-mêmes.</li><li><b>Aucun contenu piraté</b> : aucun téléchargement, streams piratés ou ressources crackées ; regardez via Où regarder et Canaux officiels plateformes légitimes.</li><li><b>Pas substitut œuvres</b> : résumés et analyse aident seulement compréhension ; expérience complète est œuvres mêmes.</li>"
  ],
  "ab.updateH": [
   "更新、糾錯與私隱",

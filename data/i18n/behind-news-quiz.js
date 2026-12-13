@@ -5191,14 +5191,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Comptes Instagram officiels EVA lancent anglais, espagnol, portugais et coréen"
  ],
  "nw.e4.d": [
-  "面向全球粉絲開設四個語言的官方帳號，發布最新消息、周邊與活動資訊：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，歡迎追蹤。",
-  "面向全球粉絲開設四個語言嘅官方帳號，發布最新消息、周邊同活動資訊：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，歡迎追蹤。",
+  "面向全球愛好者開設四個語言的官方帳號，發布最新消息、周邊與活動資訊：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，歡迎追蹤。",
+  "面向全球愛好者開設四個語言嘅官方帳號，發布最新消息、周邊同活動資訊：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，歡迎追蹤。",
   "面向全球粉丝开设四个语言的官方账号，发布最新消息、周边与活动资讯：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，欢迎关注。",
-  "Four official accounts for fans worldwide will post the latest news, goods and event information: @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official and @evangelion.kr.official.",
-  "世界中のファン向けに4言語の公式アカウントを開設。最新ニュースやグッズ、イベント情報を発信します：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official。",
-  "전 세계 팬 공식 계정 네 개가 최신 뉴스, 상품, 이벤트 정보를 게시할 것이다. @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official, @evangelion.kr.official.",
-  "Cuatro cuentas oficiales fans mundial publicarán últimas noticias, productos e información eventos: @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official y @evangelion.kr.official.",
-  "Quatre comptes officiels fans mondial publieront dernières actualités, produits et informations événements : @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official et @evangelion.kr.official."
+  "Four official accounts for audiences worldwide will post the latest news, goods and event information: @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official and @evangelion.kr.official.",
+  "世界中の愛好家向けに4言語の公式アカウントを開設。最新ニュースやグッズ、イベント情報を発信します：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official。",
+  "전 세계 애호가 공식 계정 네 개가 최신 뉴스, 상품, 이벤트 정보를 게시할 것이다. @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official, @evangelion.kr.official.",
+  "Cuatro cuentas oficiales enthusiasts mundial publicarán últimas noticias, productos e información eventos: @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official y @evangelion.kr.official.",
+  "Quatre comptes officiels enthusiasts mondial publieront dernières actualités, produits et informations événements : @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official et @evangelion.kr.official."
  ],
  "nw.e5.date": [
   "2026 年 12 月 11 日",
@@ -5305,7 +5305,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "EVA Racing 推出車房裝飾「のぼり旗」豎旗",
   "EVA Racing 推出车库装饰“のぼり旗”竖旗",
   "Evangelion Racing Releases Nobori Banners to Dress Up Your Garage",
-  "エヴァンゲリオンレーシングより、海外の日本車ファンに人気のガレージを彩る「のぼり旗」が登場！",
+  "エヴァンゲリオンレーシングより、海外の日本車愛好家に人気のガレージを彩る「のぼり旗」が登場！",
   "에반게리온 레이싱 차고 꾸미기 노보리 배너 발매",
   "Evangelion Racing lanza pancartas nobori vestir tu garaje",
   "Evangelion Racing sort bannières nobori habiller votre garage"
@@ -5314,11 +5314,11 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "面向海外 JDM 日本車迷推出 6 款豎旗：初號機、麗、明日香、真希波、EVAR 標誌、朗基努斯之槍 × 卡西烏斯之槍，約 60×180cm 聚酯纖維，可掛牆、穿杆或吊掛，營造賽道維修區氣氛。",
   "面向海外 JDM 日本車迷推出 6 款豎旗：初號機、麗、明日香、真希波、EVAR 標誌、朗基努斯之槍 × 卡西烏斯之槍，約 60×180cm 聚酯纖維，可以掛牆、穿杆或者吊掛，營造賽道維修區氣氛。",
   "面向海外 JDM 日本车迷推出 6 款竖旗：初号机、丽、明日香、真希波、EVAR 标志、朗基努斯之枪 × 卡西乌斯之枪，约 60×180cm 聚酯纤维，可挂墙、穿杆或吊挂，营造赛道维修区气氛。",
-  "Six nobori banners for overseas JDM fans: Unit-01, Rei, Asuka, Mari, the EVAR logo, and the Lance of Longinus × Spear of Cassius. Each is about 600×1,800 mm in polyester and can be pinned to a wall, hung from a pole or suspended, turning a garage into a pit-lane space.",
-  "海外JDMファン向けに6種ののぼり旗が登場。初号機、レイ、アスカ、マリ、EVARロゴ、ロンギヌスの槍×カシウスの槍で、約600×1,800mmのポリエステル製。壁掛け・ポール展示・吊り下げに対応し、ガレージをピットのような空間に演出します。",
-  "해외 JDM 팬 노보리 배너 여섯 개. 초호기, 레이, 아스카, 마리, EVAR 로고, 롱기누스의 창 × 카시우스의 창. 각각 약 600×1,800mm 폴리에스터로 벽에 고정, 장대에 걸기, 매달 수 있어 차고를 피트 레인 공간으로 바꾼다.",
-  "Seis pancartas nobori fans JDM extranjero: Unidad-01, Rei, Asuka, Mari, logo EVAR, y Lanza de Longinus × Lanza de Casio. Cada una unos 600×1,800 mm poliéster y puede fijarse pared, colgarse poste o suspenderse, convirtiendo garaje espacio pit-lane.",
-  "Six bannières nobori fans JDM étranger : Unité-01, Rei, Asuka, Mari, logo EVAR, et Lance de Longinus × Lance de Cassius. Chacune environ 600×1,800 mm polyester et peut être épinglée mur, accrochée poteau ou suspendue, transformant garage espace pit-lane."
+  "Six nobori banners for overseas JDM enthusiasts: Unit-01, Rei, Asuka, Mari, the EVAR logo, and the Lance of Longinus × Spear of Cassius. Each is about 600×1,800 mm in polyester and can be pinned to a wall, hung from a pole or suspended, turning a garage into a pit-lane space.",
+  "海外JDM愛好家向けに6種ののぼり旗が登場。初号機、レイ、アスカ、マリ、EVARロゴ、ロンギヌスの槍×カシウスの槍で、約600×1,800mmのポリエステル製。壁掛け・ポール展示・吊り下げに対応し、ガレージをピットのような空間に演出します。",
+  "해외 JDM 애호가 노보리 배너 여섯 개. 초호기, 레이, 아스카, 마리, EVAR 로고, 롱기누스의 창 × 카시우스의 창. 각각 약 600×1,800mm 폴리에스터로 벽에 고정, 장대에 걸기, 매달 수 있어 차고를 피트 레인 공간으로 바꾼다.",
+  "Seis pancartas nobori enthusiasts JDM extranjero: Unidad-01, Rei, Asuka, Mari, logo EVAR, y Lanza de Longinus × Lanza de Casio. Cada una unos 600×1,800 mm poliéster y puede fijarse pared, colgarse poste o suspenderse, convirtiendo garaje espacio pit-lane.",
+  "Six bannières nobori enthusiasts JDM étranger : Unité-01, Rei, Asuka, Mari, logo EVAR, et Lance de Longinus × Lance de Cassius. Chacune environ 600×1,800 mm polyester et peut être épinglée mur, accrochée poteau ou suspendue, transformant garage espace pit-lane."
  ],
  "nw.e9.date": [
   "2026 年 12 月 4 日",
