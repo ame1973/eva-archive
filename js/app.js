@@ -8,6 +8,7 @@
   var t=window.EVA_T;
   var views=window.EVA_VIEWS;
   var GROUPS=window.EVA_GROUPS;
+  var GROUP_LABEL=window.EVA_GROUP_LABEL;
   var groupOf={},lastInGroup={};
   Object.keys(GROUPS).forEach(function(g){
     lastInGroup[g]=GROUPS[g][0][0];
@@ -15,23 +16,39 @@
   });
   var navBtns=document.querySelectorAll('nav.mainnav .row button[data-group]');
   var subnav=document.getElementById('subnav');
+  var crumb=document.getElementById('crumb');
   function renderSubnav(name){
     var g=groupOf[name]||'home',items=GROUPS[g];
-    document.body.classList.toggle('has-sub',items.length>1);
-    document.body.classList.toggle('has-sub2',items.length>5);
-    document.body.classList.toggle('has-sub5',items.length===5);
-    if(items.length<2){ subnav.hidden=true; subnav.innerHTML=''; return; }
-    subnav.hidden=false;
     subnav.setAttribute('aria-label',t('ui.subNav'));
     subnav.innerHTML='';
+    var activeBtn=null;
     items.forEach(function(it){
       var b=document.createElement('button');
       b.setAttribute('role','tab');
-      b.setAttribute('aria-selected',it[0]===name?'true':'false');
+      var on=it[0]===name;
+      b.setAttribute('aria-selected',on?'true':'false');
+      if(on){ b.setAttribute('aria-current','page'); activeBtn=b; }
       b.textContent=t(it[1]);
       b.addEventListener('click',function(){ showView(it[0],null,true); });
       subnav.appendChild(b);
     });
+    /* 麵包屑：主分類 › 目前頁，首頁本身不顯示 */
+    if(crumb){
+      if(name==='home'){ crumb.textContent=''; crumb.hidden=true; }
+      else{
+        crumb.hidden=false;
+        var cur=items.filter(function(it){return it[0]===name;})[0];
+        crumb.innerHTML='';
+        var gspan=document.createElement('span'); gspan.textContent=t(GROUP_LABEL[g]);
+        var sep=document.createElement('span'); sep.className='sep'; sep.textContent='›'; sep.setAttribute('aria-hidden','true');
+        var cspan=document.createElement('span'); cspan.className='cur'; cspan.textContent=cur?t(cur[1]):'';
+        crumb.appendChild(gspan); crumb.appendChild(sep); crumb.appendChild(cspan);
+      }
+    }
+    if(activeBtn&&subnav.scrollWidth>subnav.clientWidth){
+      var target=activeBtn.offsetLeft-(subnav.clientWidth-activeBtn.offsetWidth)/2;
+      subnav.scrollLeft=Math.max(0,target);
+    }
   }
 
   function activateSub(targetId){
@@ -93,7 +110,9 @@
   navBtns.forEach(function(b){
     b.addEventListener('click',function(){
       var g=b.getAttribute('data-group');
-      showView(lastInGroup[g]||GROUPS[g][0][0],null,true);
+      /* 主分類永遠去該組第一頁；已在該組則回到頁頂，行為可預期 */
+      if(groupOf[currentView]===g){ scrollPos[currentView]=0; scrollInstant(0); }
+      else showView(GROUPS[g][0][0],null,true);
     });
   });
   document.querySelectorAll('[data-goto]').forEach(function(el){
@@ -312,63 +331,135 @@
     if(e.key==='Escape'){ results.hidden=true; searchInput.blur(); }
   });
 
-  /* ---------- 人物關係圖 ---------- */
+  /* ---------- 人物關係圖 ----------
+     節點係按名長度自動闊度嘅藥丸，文字唔會溢出；
+     關係標籤只顯示選中人物嗰幾條，連底板，唔會互相覆蓋；
+     寬容器用橫向佈局，窄容器（手機）用直向佈局。 */
   var NODES={
-    shinji:{x:200,y:262,r:34,label:'gr.shinji.label',main:true,person:'p-shinji',desc:'gr.shinji.desc'},
-    gendo:{x:200,y:62,r:30,label:'gr.gendo.label',person:'p-gendo',desc:'gr.gendo.desc'},
-    yui:{x:74,y:96,r:28,label:'gr.yui.label',person:'p-yui',desc:'gr.yui.desc'},
-    rei:{x:326,y:96,r:28,label:'gr.rei.label',person:'p-rei',desc:'gr.rei.desc'},
-    ritsuko:{x:62,y:216,r:28,label:'gr.ritsuko.label',person:null,desc:'gr.ritsuko.desc'},
-    asuka:{x:338,y:216,r:30,label:'gr.asuka.label',person:'p-asuka',desc:'gr.asuka.desc'},
-    kaji:{x:62,y:352,r:28,label:'gr.kaji.label',person:null,desc:'gr.kaji.desc'},
-    kaworu:{x:338,y:352,r:28,label:'gr.kaworu.label',person:'p-kaworu',desc:'gr.kaworu.desc'},
-    misato:{x:118,y:456,r:30,label:'gr.misato.label',person:'p-misato',desc:'gr.misato.desc'},
-    mari:{x:282,y:456,r:30,label:'gr.mari.label',person:'p-mari',desc:'gr.mari.desc'}
+    shinji:{w:[360,290],n:[210,310],label:'gr.shinji.label',main:true,person:'p-shinji',desc:'gr.shinji.desc'},
+    gendo:{w:[360,66],n:[210,58],label:'gr.gendo.label',person:'p-gendo',desc:'gr.gendo.desc'},
+    yui:{w:[168,108],n:[84,128],label:'gr.yui.label',person:'p-yui',desc:'gr.yui.desc'},
+    rei:{w:[552,108],n:[336,128],label:'gr.rei.label',person:'p-rei',desc:'gr.rei.desc'},
+    ritsuko:{w:[104,290],n:[72,252],label:'gr.ritsuko.label',person:null,desc:'gr.ritsuko.desc'},
+    asuka:{w:[616,290],n:[348,252],label:'gr.asuka.label',person:'p-asuka',desc:'gr.asuka.desc'},
+    kaji:{w:[104,452],n:[72,428],label:'gr.kaji.label',person:null,desc:'gr.kaji.desc'},
+    kaworu:{w:[616,452],n:[348,428],label:'gr.kaworu.label',person:'p-kaworu',desc:'gr.kaworu.desc'},
+    misato:{w:[252,514],n:[128,552],label:'gr.misato.label',person:'p-misato',desc:'gr.misato.desc'},
+    mari:{w:[468,514],n:[292,552],label:'gr.mari.label',person:'p-mari',desc:'gr.mari.desc'}
   };
+  /* [甲, 乙, 標籤key, 沿線位置t（預設.5）, 垂直偏移方向] */
   var EDGES=[
-    ['shinji','gendo','gr.e1'],['shinji','yui','gr.e2'],['shinji','rei','gr.e3'],
-    ['shinji','asuka','gr.e4'],['shinji','kaworu','gr.e5'],['shinji','misato','gr.e6',-16,6],
-    ['shinji','mari','gr.e7'],['gendo','yui','gr.e8'],['gendo','rei','gr.e9'],
-    ['gendo','ritsuko','gr.e10'],['yui','rei','gr.e11'],['yui','mari','gr.e12',-44,26],
-    ['asuka','kaji','gr.e13'],['misato','kaji','gr.e14'],['misato','ritsuko','gr.e15'],
-    ['misato','asuka','gr.e16',6,20],['mari','asuka','gr.e17'],['rei','asuka','gr.e18']
+    ['shinji','gendo','gr.e1',.5,1],['shinji','yui','gr.e2',.5,-1],['shinji','rei','gr.e3',.5,1],
+    ['shinji','asuka','gr.e4',.52,-1],['shinji','kaworu','gr.e5',.5,1],['shinji','misato','gr.e6',.5,-1],
+    ['shinji','mari','gr.e7',.5,1],['gendo','yui','gr.e8',.5,-1],['gendo','rei','gr.e9',.5,1],
+    ['gendo','ritsuko','gr.e10',.42,-1],['yui','rei','gr.e11',.5,-1],['yui','mari','gr.e12',.34,1],
+    ['asuka','kaji','gr.e13',.5,1],['misato','kaji','gr.e14',.5,-1],['misato','ritsuko','gr.e15',.5,-1],
+    ['misato','asuka','gr.e16',.4,1],['mari','asuka','gr.e17',.5,1],['rei','asuka','gr.e18',.5,1]
   ];
   var svg=document.getElementById('relgraph');
   var ginfo=document.getElementById('ginfo');
   var NS='http://www.w3.org/2000/svg';
-  var edgeEls=[],nodeEls={};
-  EDGES.forEach(function(e){
-    var a=NODES[e[0]],b=NODES[e[1]];
-    var g=document.createElementNS(NS,'g'); g.setAttribute('class','gedge');
-    g.dataset.a=e[0]; g.dataset.b=e[1];
-    var line=document.createElementNS(NS,'line');
-    line.setAttribute('x1',a.x);line.setAttribute('y1',a.y);
-    line.setAttribute('x2',b.x);line.setAttribute('y2',b.y);
-    var tx=document.createElementNS(NS,'text');
-    tx.setAttribute('x',(a.x+b.x)/2+(e[3]||0));tx.setAttribute('y',(a.y+b.y)/2-4+(e[4]||0));
-    tx.textContent=t(e[2]);
-    g.dataset.key=e[2];
-    g.appendChild(line);g.appendChild(tx);svg.appendChild(g);edgeEls.push(g);
-  });
-  Object.keys(NODES).forEach(function(id){
-    var n=NODES[id];
-    var g=document.createElementNS(NS,'g');
-    g.setAttribute('class','gnode'+(n.main?' main':''));
-    g.dataset.id=id;
-    g.setAttribute('tabindex','0');g.setAttribute('role','button');
-    g.setAttribute('aria-label',t('ui.graphViewRel',{name:t(n.label)}));
-    var c=document.createElementNS(NS,'circle');
-    c.setAttribute('cx',n.x);c.setAttribute('cy',n.y);c.setAttribute('r',n.r);
-    var tx2=document.createElementNS(NS,'text');
-    tx2.setAttribute('x',n.x);tx2.setAttribute('y',n.y);
-    tx2.textContent=t(n.label);
-    fitNodeText(tx2,t(n.label));
-    g.appendChild(c);g.appendChild(tx2);svg.appendChild(g);nodeEls[id]=g;
-    g.addEventListener('click',function(ev){ ev.stopPropagation(); selectNode(id); });
-    g.addEventListener('keydown',function(ev){
-      if(ev.key==='Enter'||ev.key===' '){ ev.preventDefault(); selectNode(id); }
+  var edgeEls=[],nodeEls={},graphSelected='shinji',graphMode=null;
+  function estTextW(str,fs){
+    var w=0;
+    for(var i=0;i<str.length;i++){
+      var c=str.charCodeAt(i);
+      if(c>0x2e7f) w+=fs;                 /* 中日韓字元約 1em */
+      else if(str[i]===' ') w+=fs*0.32;
+      else if('iljtfI.,:;|'.indexOf(str[i])>=0) w+=fs*0.34;
+      else if('mwMW'.indexOf(str[i])>=0) w+=fs*0.86;
+      else w+=fs*0.56;
+    }
+    return w;
+  }
+  function wrapLabel(str,maxW,fs){
+    if(estTextW(str,fs)<=maxW) return [str];
+    var words=str.split(' ');
+    if(words.length>1){
+      var lines=['',''],best=null;
+      for(var i=1;i<words.length;i++){
+        var a=words.slice(0,i).join(' '),b=words.slice(i).join(' ');
+        var m=Math.max(estTextW(a,fs),estTextW(b,fs));
+        if(!best||m<best.m) best={m:m,lines:[a,b]};
+      }
+      return best.lines;
+    }
+    var mid=Math.ceil(str.length/2);
+    return [str.slice(0,mid),str.slice(mid)];
+  }
+  function drawGraph(){
+    if(!svg) return;
+    var wrap=svg.parentNode;
+    var wide=!wrap||wrap.clientWidth>=620||window.innerWidth>=700;
+    graphMode=wide?'w':'n';
+    var W=wide?720:420,H=wide?580:620;
+    svg.setAttribute('viewBox','0 0 '+W+' '+H);
+    while(svg.firstChild) svg.removeChild(svg.firstChild);
+    edgeEls=[];nodeEls={};
+    var pos={};
+    Object.keys(NODES).forEach(function(id){ pos[id]=NODES[id][graphMode]; });
+    EDGES.forEach(function(e){
+      var a=pos[e[0]],b=pos[e[1]];
+      var g=document.createElementNS(NS,'g'); g.setAttribute('class','gedge');
+      g.dataset.a=e[0]; g.dataset.b=e[1]; g.dataset.key=e[2];
+      var line=document.createElementNS(NS,'line');
+      line.setAttribute('x1',a[0]);line.setAttribute('y1',a[1]);
+      line.setAttribute('x2',b[0]);line.setAttribute('y2',b[1]);
+      g.appendChild(line);
+      /* 標籤：中點沿線 t 處＋垂直偏移，底板包住，clamp 喺畫布內 */
+      var label=t(e[2]),fs=12.5;
+      var lines=wrapLabel(label,wide?168:104,fs);
+      var lw=Math.max.apply(null,lines.map(function(l){return estTextW(l,fs);}))+18;
+      var lh=lines.length>1?40:24;
+      var tt=(e[3]!=null?e[3]:.5);
+      if(!wide) tt=Math.max(.3,tt-.12);
+      var mx=a[0]+(b[0]-a[0])*tt,my=a[1]+(b[1]-a[1])*tt;
+      var dx=b[0]-a[0],dy=b[1]-a[1],len=Math.sqrt(dx*dx+dy*dy)||1;
+      var off=(e[4]||1)*(lh/2+(wide?7:10));
+      mx+=(-dy/len)*off; my+=(dx/len)*off;
+      mx=Math.max(lw/2+3,Math.min(W-lw/2-3,mx));
+      my=Math.max(lh/2+3,Math.min(H-lh/2-3,my));
+      var lg=document.createElementNS(NS,'g'); lg.setAttribute('class','elabel');
+      var rect=document.createElementNS(NS,'rect');
+      rect.setAttribute('x',mx-lw/2);rect.setAttribute('y',my-lh/2);
+      rect.setAttribute('width',lw);rect.setAttribute('height',lh);rect.setAttribute('rx',4);
+      lg.appendChild(rect);
+      lines.forEach(function(l,i){
+        var tx=document.createElementNS(NS,'text');
+        tx.setAttribute('x',mx);
+        tx.setAttribute('y',lines.length>1?my+(i===0?-8:9):my+0.5);
+        tx.textContent=l;
+        lg.appendChild(tx);
+      });
+      g.appendChild(lg);
+      svg.appendChild(g);edgeEls.push(g);
     });
-  });
+    Object.keys(NODES).forEach(function(id){
+      var n=NODES[id],p=pos[id];
+      var label=t(n.label);
+      var nw=Math.max(60,estTextW(label,15)+30),nh=n.main?48:42;
+      nw=Math.min(nw,W-8);
+      var cx=Math.max(nw/2+2,Math.min(W-nw/2-2,p[0]));
+      var cy=Math.max(nh/2+2,Math.min(H-nh/2-2,p[1]));
+      var g=document.createElementNS(NS,'g');
+      g.setAttribute('class','gnode'+(n.main?' main':''));
+      g.dataset.id=id;
+      g.setAttribute('tabindex','0');g.setAttribute('role','button');
+      g.setAttribute('aria-label',t('ui.graphViewRel',{name:label}));
+      var rect=document.createElementNS(NS,'rect');
+      rect.setAttribute('x',cx-nw/2);rect.setAttribute('y',cy-nh/2);
+      rect.setAttribute('width',nw);rect.setAttribute('height',nh);rect.setAttribute('rx',nh/2);
+      var tx2=document.createElementNS(NS,'text');
+      tx2.setAttribute('x',cx);tx2.setAttribute('y',cy+1);
+      tx2.textContent=label;
+      g.appendChild(rect);g.appendChild(tx2);svg.appendChild(g);nodeEls[id]=g;
+      g.addEventListener('click',function(ev){ ev.stopPropagation(); selectNode(id); });
+      g.addEventListener('keydown',function(ev){
+        if(ev.key==='Enter'||ev.key===' '){ ev.preventDefault(); selectNode(id); }
+      });
+    });
+    selectNode(graphSelected||'shinji');
+  }
   function relsOf(id){
     var out=[];
     EDGES.forEach(function(e){
@@ -377,7 +468,6 @@
     });
     return out;
   }
-  var graphSelected=null;
   function selectNode(id){
     graphSelected=id;
     var n=NODES[id],rels=relsOf(id);
@@ -391,9 +481,10 @@
       var hot=g.dataset.a===id||g.dataset.b===id;
       g.classList.toggle('hot',hot);
       g.classList.toggle('dim',!hot);
+      if(hot) svg.appendChild(g); /* 標籤置頂，唔俾節點遮住 */
     });
     var lis=rels.map(function(r){
-      return '<li><button data-node="'+r.other+'">'+esc(t(NODES[r.other].label))+'</button> — '+esc(t(r.label))+'</li>';
+      return '<li><button data-node="'+r.other+'"><b>'+esc(t(NODES[r.other].label))+'</b><span>'+esc(t(r.label))+'</span></button></li>';
     }).join('');
     ginfo.innerHTML='<h3>'+esc(t(n.label))+'</h3><p>'+esc(t(n.desc))+'</p><ul>'+lis+'</ul>'+
       (n.person?'<button class="go-person" data-person="'+n.person+'">'+esc(t('ui.graphGoPerson',{name:t(n.label)}))+'</button>'
@@ -409,31 +500,18 @@
       if(panel) panel.scrollIntoView({block:'start'});
     });
   }
-  function fitNodeText(tx2,label){
-    if(label.length>6) tx2.setAttribute('font-size','10.5');
-    else if(label.length>2) tx2.setAttribute('font-size','12');
-    else tx2.removeAttribute('font-size');
-  }
-  function refreshGraphLang(){
-    Object.keys(nodeEls).forEach(function(id){
-      var tx2=nodeEls[id].querySelector('text');
-      if(tx2){ tx2.textContent=t(NODES[id].label); fitNodeText(tx2,t(NODES[id].label)); }
-      nodeEls[id].setAttribute('aria-label',t('ui.graphViewRel',{name:t(NODES[id].label)}));
-    });
-    edgeEls.forEach(function(g){
-      var tx=g.querySelector('text');
-      if(tx&&g.dataset.key) tx.textContent=t(g.dataset.key);
-    });
-    if(graphSelected) selectNode(graphSelected); else resetGraph();
-  }
-  function resetGraph(){
-    graphSelected=null;
-    Object.keys(nodeEls).forEach(function(k){nodeEls[k].classList.remove('dim','sel');});
-    edgeEls.forEach(function(g){g.classList.remove('hot','dim');});
-    ginfo.innerHTML='<h3>'+esc(t('ui.graphHowTitle'))+'</h3><p>'+esc(t('ui.graphHow'))+'</p>';
-  }
-  svg.addEventListener('click',resetGraph);
-  resetGraph();
+  function refreshGraphLang(){ drawGraph(); }
+  svg.addEventListener('click',function(){ selectNode('shinji'); });
+  var graphResizeT=null;
+  window.addEventListener('resize',function(){
+    clearTimeout(graphResizeT);
+    graphResizeT=setTimeout(function(){
+      var wrap=svg.parentNode;
+      var mode=(!wrap||wrap.clientWidth>=620||window.innerWidth>=700)?'w':'n';
+      if(mode!==graphMode) drawGraph();
+    },160);
+  });
+  drawGraph();
 
 
   /* ---------- EVA 小測驗 ---------- */
@@ -808,5 +886,5 @@
     if(searchInput.value.trim()) searchInput.dispatchEvent(new Event('input'));
     else { results.hidden=true; results.innerHTML=''; }
   };
-  if(window.applyLang) applyLang(window.EVA_LANG||'zh-Hant',false);
+  if(window.applyLang) applyLang(window.EVA_LANG||'en',false);
 })();

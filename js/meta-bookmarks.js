@@ -1,8 +1,8 @@
 /* Per-view title/meta updates and on-device bookmarks. Data: data/page-meta.js */
 /* ===== 分享卡 / SEO：每個分頁專屬標題、描述、預覽圖（跟語言切換）＋ 收藏書籤 ===== */
 (function(){
-  var LANGS=['zh-Hant','yue','zh-Hans','en','ja'];
-  var LOCALES=['zh_HK','yue_HK','zh_CN','en_US','ja_JP'];
+  var LANGS=['zh-Hant','yue','zh-Hans','en','ja','ko','es','fr'];
+  var LOCALES=['zh_HK','yue_HK','zh_CN','en_US','ja_JP','ko_KR','es_ES','fr_FR'];
   function li(){ var i=LANGS.indexOf(window.EVA_LANG); return i<0?0:i; }
   function t(k,v){ return window.EVA_T?window.EVA_T(k,v):k; }
 
@@ -101,7 +101,7 @@
     bmBtns.push(b);
   });
 
-  var CONFIRM=['再點一次確認清除','再撳一次確認清除','再点一次确认清除','Tap again to confirm','もう一度押して確認'];
+  var CONFIRM=['再點一次確認清除','再撳一次確認清除','再点一次确认清除','Tap again to confirm','もう一度押して確認','한 번 더 눌러 확인','Toca de nuevo para confirmar','Appuyez à nouveau pour confirmer'];
   var clearArmed=false, clearTimer=null;
 
   function gotoItem(id){

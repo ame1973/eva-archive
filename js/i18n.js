@@ -1,19 +1,19 @@
-/* i18n engine. Dictionary data: data/i18n/*.js (window.EVA_DICT). */
+/* i18n engine. Dictionary data: data/i18n/*.js (window.EVA_DICT). Default: English; choice stored in localStorage. */
 (function(){
-  var LANGS=['zh-Hant','yue','zh-Hans','en','ja'];
-  var DICT=window.EVA_DICT||{};;
+  var LANGS=['zh-Hant','yue','zh-Hans','en','ja','ko','es','fr'];
+  var DICT=window.EVA_DICT||{};
   function valid(l){ return LANGS.indexOf(l)>=0; }
-  var initial='zh-Hant';
+  var initial='en';
   try{ var saved=localStorage.getItem('eva-lang'); if(valid(saved)) initial=saved; }catch(e){}
   window.EVA_LANG=initial;
   window.EVA_T=function(key,vars){
     var entry=DICT[key];
-    var s=entry?entry[LANGS.indexOf(window.EVA_LANG)]:key;
+    var s=entry?(entry[LANGS.indexOf(window.EVA_LANG)]||entry[3]):key;
     if(vars) Object.keys(vars).forEach(function(k){ s=s.split('{'+k+'}').join(vars[k]); });
     return s;
   };
   window.applyLang=function(lang,save){
-    if(!valid(lang)) lang='zh-Hant';
+    if(!valid(lang)) lang='en';
     window.EVA_LANG=lang;
     document.documentElement.lang=lang;
     document.documentElement.setAttribute('data-lang',lang);
@@ -21,7 +21,7 @@
     document.title=window.EVA_T('ui.title');
     document.querySelectorAll('[data-i18n]').forEach(function(el){
       var v=DICT[el.getAttribute('data-i18n')];
-      if(v) el.innerHTML=v[LANGS.indexOf(lang)];
+      if(v) el.innerHTML=v[LANGS.indexOf(lang)]||v[3];
     });
     document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
       el.setAttribute('aria-label',window.EVA_T(el.getAttribute('data-i18n-aria')));

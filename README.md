@@ -1,7 +1,7 @@
 # EVA Archive
 
 An unofficial Evangelion archive covering story, characters, codex and latest
-news in five languages. Live site: <https://eva.huanxiang.io>
+news in eight languages. Live site: <https://eva.huanxiang.io>
 
 EVA Archive brings together material on the TV series, the original films and
 the Rebuild films in one place: story summaries and timelines, episode and
@@ -15,11 +15,18 @@ translated summaries and links to the original articles.
 
 ## Languages
 
-- Traditional Chinese (default)
+- English (default)
+- Traditional Chinese
 - Cantonese
 - Simplified Chinese
-- English
 - Japanese
+- Korean
+- Spanish
+- French
+
+The chosen language is stored in the browser and reused on the next visit.
+Latest-news items carry region tags (Japan, mainland China, Hong Kong,
+Taiwan, Korea, global/online) with a region filter.
 
 ## Project structure
 
@@ -49,7 +56,7 @@ js/
   news-report.js            News category filter, correction-report dialog
 data/
   i18n/                     Translation dictionaries, split by topic.
-                            Values are [zh-Hant, yue, zh-Hans, en, ja].
+                            Values are [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr].
   navigation.js             View list and nav group structure
   quiz.js                   Quiz question index (text is in data/i18n/)
   page-meta.js              Per-view share/SEO titles and descriptions
