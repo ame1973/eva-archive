@@ -1062,7 +1062,7 @@ details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-r
 
 /* ===== 文字 logo（EVA ARCHIVE）＋導航路徑整理 ===== */
 nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}
-.toolbar .brandlogo-btn{display:none;background:#000;border:1px solid var(--line);padding:4px 8px;cursor:pointer;flex:0 0 auto;width:max-content;max-width:150px}
+.toolbar .brandlogo-btn{display:none;background:#000;border:1px solid var(--line);padding:3px;cursor:pointer;flex:0 0 auto;width:max-content}
 .toolbar .brandlogo-btn img{height:42px;width:42px;display:block}
 @media(max-width:860px){.toolbar .brandlogo-btn{display:block}}
 .crumb button{background:none;border:0;color:var(--mut);font:inherit;letter-spacing:inherit;padding:4px 2px;cursor:pointer;min-height:32px}
