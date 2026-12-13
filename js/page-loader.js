@@ -21,6 +21,7 @@
   "data/i18n/scenes-detail.js",
   "data/i18n/behind-news-quiz.js",
   "data/i18n/impact.js",
+  "data/i18n/news-records.js",
   "js/i18n.js",
   "data/navigation.js",
   "data/quiz.js",

@@ -1,8 +1,6 @@
-/* Share/SEO metadata updates and bookmarks. Data: data/page-meta.js */
 /* ===== 分享卡 / SEO：每個分頁專屬標題、描述、預覽圖（跟語言切換）＋ 收藏書籤 ===== */
 (function(){
   var LANGS=['zh-Hant','yue','zh-Hans','en','ja','ko','es','fr'];
-  var META=window.EVA_PAGE_META;
   var LOCALES=['zh_HK','yue_HK','zh_CN','en_US','ja_JP','ko_KR','es_ES','fr_FR'];
   function li(){ var i=LANGS.indexOf(window.EVA_LANG); return i<0?0:i; }
   function t(k,v){ return window.EVA_T?window.EVA_T(k,v):k; }
@@ -11,7 +9,7 @@
   
   function setMeta(sel,attr,val){ var el=document.querySelector(sel); if(el) el.setAttribute(attr,val); }
   function metaUpdate(view){
-    var m=META[view]||META.home, i=li();
+    var m=window.EVA_PAGE_META[view]||window.EVA_PAGE_META.home, i=li();
     var site=t('ui.title');
     var title=m.name?m.name[i]+(i===3?' | ':'｜')+site:site;
     var desc=m.desc[i];
@@ -226,6 +224,6 @@
 
   /* 初始：按 hash 定標題/meta，渲染收藏 */
   var h=(location.hash||'').replace('#','').split('/')[0];
-  metaUpdate(META[h]?h:(window.__evaView||'home'));
+  metaUpdate(window.EVA_PAGE_META[h]?h:(window.__evaView||'home'));
   refresh();
 })();

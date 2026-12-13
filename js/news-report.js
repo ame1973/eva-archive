@@ -3,48 +3,95 @@
   function t(k,v){ return window.EVA_T?window.EVA_T(k,v):k; }
   function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 
-  /* ---------- 最新消息篩選 ---------- */
+  /* ---------- 最新消息：分類／地區篩選 + 分頁（內容由 data record 於 build 時生成） ---------- */
   var newsBtns=document.querySelectorAll('.seg button[data-newsfilter]');
   var regionBtns=document.querySelectorAll('.seg button[data-regionfilter]');
-  var newsCards=document.querySelectorAll('.newscard[data-newscat]');
-  var newsCat='all', newsRegion='all';
-  function applyNewsFilter(){
-    var total=0;
-    newsCards.forEach(function(c){
+  var newsCards=Array.prototype.slice.call(document.querySelectorAll('#newsGrid .newscard[data-newscat]'));
+  var pagers=document.querySelectorAll('[data-newspager]');
+  var pageInfos=document.querySelectorAll('[data-newspageinfo]');
+  var newsCat='all', newsRegion='all', newsPage=1;
+  var NEWS_PER_PAGE=10;
+  function filteredNews(){
+    return newsCards.filter(function(c){
       var catOk=(newsCat==='all'||c.getAttribute('data-newscat')===newsCat);
       var regs=(c.getAttribute('data-region')||'').split(' ');
       var regOk=(newsRegion==='all'||regs.indexOf(newsRegion)>=0);
-      c.hidden=!(catOk&&regOk);
-      if(!c.hidden) total++;
+      return catOk&&regOk;
     });
-    document.querySelectorAll('[data-newsgrid]').forEach(function(g){
-      var any=false;
-      g.querySelectorAll('.newscard').forEach(function(c){ if(!c.hidden) any=true; });
-      g.hidden=!any;
-      var head=g.previousElementSibling;
-      while(head&&!head.hasAttribute('data-newshead')){
-        if(head.hasAttribute('data-newsnote')) head.hidden=!any;
-        head=head.previousElementSibling;
+  }
+  function pageNumbers(page,pages){
+    var out=[],seen={};
+    [1,2,page-2,page-1,page,page+1,page+2,pages-1,pages].forEach(function(n){
+      if(n>=1&&n<=pages&&!seen[n]){ seen[n]=1; out.push(n); }
+    });
+    out.sort(function(a,b){ return a-b; });
+    var seq=[],prev=0;
+    out.forEach(function(n){ if(prev&&n-prev>1) seq.push('…'); seq.push(n); prev=n; });
+    return seq;
+  }
+  function renderPager(page,pages,total){
+    pagers.forEach(function(nav){
+      nav.innerHTML='';
+      function btn(label,pg,opts){
+        opts=opts||{};
+        var b=document.createElement('button');
+        b.type='button'; b.textContent=label;
+        if(opts.cls) b.className=opts.cls;
+        if(opts.disabled) b.disabled=true;
+        if(opts.current) b.setAttribute('aria-current','page');
+        if(opts.aria) b.setAttribute('aria-label',opts.aria);
+        b.addEventListener('click',function(){ gotoNewsPage(pg); });
+        nav.appendChild(b);
       }
-      if(head) head.hidden=!any;
+      btn('‹ '+t('nw.pagePrev'),page-1,{cls:'pgnav',disabled:page<=1});
+      pageNumbers(page,pages).forEach(function(n){
+        if(n==='…'){
+          var sp=document.createElement('span'); sp.className='pgellipsis'; sp.textContent='…'; nav.appendChild(sp);
+        }else{
+          btn(String(n),n,{current:n===page,aria:t('nw.pageGo',{page:n})});
+        }
+      });
+      btn(t('nw.pageNext')+' ›',page+1,{cls:'pgnav',disabled:page>=pages});
     });
+    pageInfos.forEach(function(el){
+      el.textContent=total?t('nw.pageInfo',{page:page,pages:pages,total:total}):'';
+    });
+  }
+  function applyNewsFilter(){
+    var list=filteredNews();
+    var pages=Math.max(1,Math.ceil(list.length/NEWS_PER_PAGE));
+    if(newsPage>pages) newsPage=pages;
+    if(newsPage<1) newsPage=1;
+    var from=(newsPage-1)*NEWS_PER_PAGE, to=from+NEWS_PER_PAGE;
+    newsCards.forEach(function(c){ c.hidden=true; });
+    list.slice(from,to).forEach(function(c){ c.hidden=false; });
     var empty=document.querySelector('[data-newsempty]');
-    if(empty) empty.hidden=total>0;
+    if(empty) empty.hidden=list.length>0;
+    renderPager(newsPage,pages,list.length);
+  }
+  function gotoNewsPage(pg){
+    newsPage=pg;
+    applyNewsFilter();
+    var anchor=document.querySelector('[data-newspager]');
+    if(anchor) anchor.scrollIntoView({block:'start'});
   }
   newsBtns.forEach(function(b){
     b.addEventListener('click',function(){
-      newsCat=b.getAttribute('data-newsfilter');
+      newsCat=b.getAttribute('data-newsfilter'); newsPage=1;
       newsBtns.forEach(function(x){ x.setAttribute('aria-selected',x===b?'true':'false'); });
       applyNewsFilter();
     });
   });
   regionBtns.forEach(function(b){
     b.addEventListener('click',function(){
-      newsRegion=b.getAttribute('data-regionfilter');
+      newsRegion=b.getAttribute('data-regionfilter'); newsPage=1;
       regionBtns.forEach(function(x){ x.setAttribute('aria-selected',x===b?'true':'false'); });
       applyNewsFilter();
     });
   });
+  var prevNewsOnLang=window.__evaOnLang;
+  window.__evaOnLang=function(){ if(prevNewsOnLang) prevNewsOnLang(); applyNewsFilter(); };
+  applyNewsFilter();
 
   /* ---------- 糾錯回報 ---------- */
   var modal=document.getElementById('rpModal');

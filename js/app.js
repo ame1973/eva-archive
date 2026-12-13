@@ -1,41 +1,19 @@
-/*
- * EVA Archive main application logic.
- * Navigation, filters, spoiler toggle, search, relationship graph,
- * quiz, font size, random scene, lightbox, back-to-top, language redraw.
- * Data: data/navigation.js, data/quiz.js, data/i18n/*.js
- */
-/* 主頁最新消息：複製最新消息頁首 4 張完整卡片（統一列表按日期排序），與二級頁同步 */
-(function(){
-  var grid=document.getElementById('homeNewsGrid');
-  var src=document.querySelectorAll('#view-news .newscard');
-  if(!grid||!src.length) return;
-  for(var i=0;i<Math.min(4,src.length);i++){
-    var c=src[i].cloneNode(true);
-    c.removeAttribute('data-newscat'); c.removeAttribute('data-region'); c.removeAttribute('data-search');
-    c.hidden=false;
-    grid.appendChild(c);
-  }
-})();
 (function(){
   var t=window.EVA_T;
-  var views=window.EVA_VIEWS;
-  var GROUPS=window.EVA_GROUPS;
-  var GROUP_LABEL=window.EVA_GROUP_LABEL;
-  var QUIZ=window.EVA_QUIZ;
   
   /* 主分類 -> sub nav：入口再多都收得埋 */
   
   
   var groupOf={},lastInGroup={};
-  Object.keys(GROUPS).forEach(function(g){
-    lastInGroup[g]=GROUPS[g][0][0];
-    GROUPS[g].forEach(function(it){ groupOf[it[0]]=g; });
+  Object.keys(window.EVA_GROUPS).forEach(function(g){
+    lastInGroup[g]=window.EVA_GROUPS[g][0][0];
+    window.EVA_GROUPS[g].forEach(function(it){ groupOf[it[0]]=g; });
   });
   var navBtns=document.querySelectorAll('nav.mainnav .row button[data-group]');
   var subnav=document.getElementById('subnav');
   var crumb=document.getElementById('crumb');
   function renderSubnav(name){
-    var g=groupOf[name]||'home',items=GROUPS[g];
+    var g=groupOf[name]||'home',items=window.EVA_GROUPS[g];
     subnav.setAttribute('aria-label',t('ui.subNav'));
     subnav.innerHTML='';
     var activeBtn=null;
@@ -67,7 +45,7 @@
         }
         crumb.appendChild(crumbBtn(t('sub.home'),'home'));
         crumb.appendChild(crumbSep());
-        crumb.appendChild(crumbBtn(t(GROUP_LABEL[g]),GROUPS[g][0][0]));
+        crumb.appendChild(crumbBtn(t(window.EVA_GROUP_LABEL[g]),window.EVA_GROUPS[g][0][0]));
         crumb.appendChild(crumbSep());
         var subBtn=currentSub?document.querySelector('.seg button[data-target="'+currentSub+'"]'):null;
         if(subBtn){
@@ -120,10 +98,10 @@
   }
   function showView(name,sub,updateHash,keepScroll){
     if(name==='timeline'){ name='behind'; sub=sub||'behind-timeline'; }
-    if(views.indexOf(name)<0) name='home';
+    if(window.EVA_VIEWS.indexOf(name)<0) name='home';
     var prevView=currentView;
     if(prevView&&prevView!==name) scrollPos[prevView]=window.scrollY;
-    views.forEach(function(v){
+    window.EVA_VIEWS.forEach(function(v){
       document.getElementById('view-'+v).hidden = v!==name;
     });
     lastInGroup[groupOf[name]]=name;
@@ -154,7 +132,7 @@
       var g=b.getAttribute('data-group');
       /* 主分類永遠去該組第一頁；已在該組則回到頁頂，行為可預期 */
       if(groupOf[currentView]===g){ scrollPos[currentView]=0; scrollInstant(0); }
-      else showView(GROUPS[g][0][0],null,true);
+      else showView(window.EVA_GROUPS[g][0][0],null,true);
     });
   });
   document.querySelectorAll('[data-goto]').forEach(function(el){
@@ -643,7 +621,7 @@
   var QUIZCATS={mix:'ui.quizCatMix',ep:'ui.quizCatEp',people:'ui.quizCatPeople',angel:'ui.quizCatAngel'};
   var quizLastAnswer=-1,quizFinished=false;
   function quizPool(){
-    return QUIZ.filter(function(q){
+    return window.EVA_QUIZ.filter(function(q){
       return (quizCat==='mix'||q.cat===quizCat)&&(quizLv===0||q.lv===quizLv);
     });
   }
