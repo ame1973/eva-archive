@@ -55,7 +55,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "SEELE・只有聲音嘅會議",
   "SEELE・只有声音的会议",
   "SEELE · a meeting of voices only",
-  "SEELE・音声だけの会議",
+  "ゼーレ・音声だけの会議",
   "제레 · 목소리만 있는 회의",
   "SEELE · una reunión solo de voces",
   "SEELE · une réunion de voix seules"
@@ -65,7 +65,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "SEELE 石碑：標示 SOUND ONLY 嘅黑色石碑",
   "SEELE 石碑：标示 SOUND ONLY 的黑色石碑",
   "SEELE monoliths marked SOUND ONLY",
-  "SOUND ONLYと表示されたSEELEのモノリス",
+  "SOUND ONLYと表示されたゼーレのモノリス",
   "SOUND ONLY 표시가 있는 제레 모노리스",
   "Monolitos de SEELE marcados SOUND ONLY",
   "Monolithes de SEELE marqués SOUND ONLY"
@@ -354,7 +354,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "源堂下令用傀儡系統捏碎參號機駕駛艙，發生在第幾話？",
   "源堂下令用傀儡系統捏碎參號機駕駛艙，發生喺第幾話？",
   "源堂下令用傀儡系统捏碎三号机驾驶舱，发生在第几话？",
-  "Gendo orders the dummy system to crush Unit-03's entry plug in which episode?",
+  "Gendo orders the Dummy System to crush Unit-03's Entry Plug in which episode?",
   "ゲンドウがダミーシステムで参号機のエントリープラグを握り潰させるのは第何話？",
   "겐도가 더미 시스템으로 3호기 엔트리 플러그를 짓누르라고 명령하는 것은 몇 화인가?",
   "Gendo ordena al sistema Dummy aplastar el Entry Plug de la Unidad-03 en ¿qué episodio?",
@@ -404,7 +404,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "第 17 話東治被選為第四適格者，第 18 話參號機被霰天使侵蝕，真嗣不肯下手，源堂切換傀儡系統——父子決裂的一集。",
   "第 17 話東治被選為第四適格者，第 18 話參號機被霰天使侵蝕，真嗣唔肯落手，源堂切換傀儡系統——父子決裂嘅一集。",
   "第 17 话东治被选为第四适格者，第 18 话三号机被霰天使侵蚀，真嗣不肯下手，源堂切换傀儡系统——父子决裂的一集。",
-  "Toji is chosen as the Fourth Child in episode 17; in episode 18 Unit-03 is infected by Bardiel, Shinji refuses to fight, and Gendo switches to the dummy system — the episode father and son break.",
+  "Toji is chosen as the Fourth Child in episode 17; in episode 18 Unit-03 is infected by Bardiel, Shinji refuses to fight, and Gendo switches to the Dummy System — the episode father and son break.",
   "第17話でトウジが四人目の適格者に選ばれ、第18話で参号機がバルディエルに侵食される。シンジが戦いを拒むとゲンドウはダミーシステムに切り替える——父子決裂の回だ。",
   "토지는 17화에서 포스 칠드런으로 뽑히고, 18화에서 3호기가 바르디엘에게 감염되며 신지가 싸움을 거부하자 겐도가 더미 시스템으로 전환한다. 부자가 갈라서는 화.",
   "Toji es elegido Cuarto Niño en el episodio 17; en el 18 la Unidad-03 es infectada por Bardiel, Shinji se niega a luchar y Gendo cambia al sistema Dummy: el episodio en que padre e hijo se rompen.",
@@ -714,8 +714,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "想做 NERV 司令",
   "想做 NERV 司令",
   "想做 NERV 司令",
-  "To become commander of Nerv",
-  "NERV司令になりたい",
+  "To become commander of NERV",
+  "ネルフ司令になりたい",
   "네르프 사령관이 되기 위해",
   "Llegar a comandante de Nerv",
   "Devenir commandante de la Nerv"
@@ -745,7 +745,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "想查清 SEELE 陰謀",
   "想查清 SEELE 阴谋",
   "To uncover SEELE's conspiracy",
-  "SEELEの陰謀を暴きたい",
+  "ゼーレの陰謀を暴きたい",
   "제레의 음모를 밝히기 위해",
   "Descubrir la conspiración de SEELE",
   "Dévoiler le complot de SEELE"
@@ -815,7 +815,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "消滅 SEELE",
   "消灭 SEELE",
   "To destroy SEELE",
-  "SEELEを滅ぼすこと",
+  "ゼーレを滅ぼすこと",
   "제레 파괴",
   "Destruir SEELE",
   "Détruire SEELE"
@@ -825,7 +825,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "SEELE 要嘅係全人類融合，源堂要嘅只係再見唯。佢嘅計劃係私慾，連親生仔都係棋子——《終》佢親口承認自己只係唔識面對失去。",
   "SEELE 要的是全人类融合，源堂要的只是再见唯。他的计划是私欲，连亲生儿子都是棋子——《终》中他亲口承认自己只是不懂面对失去。",
   "SEELE wants humanity fused into one; Gendo only wants to see Yui again. His plan is private desire, his own son a pawn — in Thrice Upon a Time he admits he simply could not face loss.",
-  "SEELEが望むのは全人類の融合、ゲンドウが望むのはユイに再び会うことだけ。彼の計画は私欲で、実の息子さえ駒だった——『終』で彼は、喪失に向き合えなかっただけだと自ら認める。",
+  "ゼーレが望むのは全人類の融合、ゲンドウが望むのはユイに再び会うことだけ。彼の計画は私欲で、実の息子さえ駒だった——『終』で彼は、喪失に向き合えなかっただけだと自ら認める。",
   "제레는 인류를 하나로 융합하려 하고, 겐도는 유이를 다시 보고 싶을 뿐이다. 그의 계획은 사적인 욕망이며 아들조차 말이다. 《신 에반게리온 극장판》에서 그는 상실을 마주할 수 없었을 뿐이라고 인정한다.",
   "SEELE quiere fundir a la humanidad en uno; Gendo solo quiere volver a ver a Yui. Su plan es deseo privado, su propio hijo un peón: en Thrice Upon a Time admite que simplemente no pudo afrontar la pérdida.",
   "SEELE veut fusionner l’humanité en un tout ; Gendo veut seulement revoir Yui. Son plan est un désir privé, son propre fils un pion — dans Thrice Upon a Time, il admet qu’il ne pouvait simplement pas affronter la perte."
@@ -841,9 +841,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "The End of Evangelion ; Thrice Upon a Time"
  ],
  "qz.q11.q": [
-  "渚薰說 A.T. Field 的本質是什麼？",
-  "渚薰講 A.T. Field 嘅本質係咩？",
-  "渚薰说 A.T. Field 的本质是什么？",
+  "渚薰說 A.T.力場 的本質是什麼？",
+  "渚薰講 A.T.力場 嘅本質係咩？",
+  "渚薰说 AT力场 的本质是什么？",
   "Kaworu says the A.T. Field is, at its core, what?",
   "渚カヲルによれば、A.T.フィールドの本質とは？",
   "카오루는 A.T. 필드가 본질적으로 무엇이라 하는가?",
@@ -891,9 +891,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Le domaine de Dieu"
  ],
  "qz.q11.why": [
-  "「A.T. Field 是每個人都有的、心之壁。」人與人之間的隔膜，與使徒護盾是同一樣東西——這句是全作主題的鑰匙。",
-  "「A.T. Field 係每個人都有嘅、心之壁。」人與人之間嘅隔膜，同使徒護盾係同一樣嘢——呢句係全作主題嘅鑰匙。",
-  "「A.T. Field 是每个人都有的、心之壁。」人与人之间的隔膜，与使徒护盾是同一样东西——这句是全作主题的钥匙。",
+  "「A.T.力場 是每個人都有的、心之壁。」人與人之間的隔膜，與使徒護盾是同一樣東西——這句是全作主題的鑰匙。",
+  "「A.T.力場 係每個人都有嘅、心之壁。」人與人之間嘅隔膜，同使徒護盾係同一樣嘢——呢句係全作主題嘅鑰匙。",
+  "「AT力场 是每个人都有的、心之壁。」人与人之间的隔膜，与使徒护盾是同一样东西——这句是全作主题的钥匙。",
   "“The A.T. Field is the wall of the heart that everyone has.” The barrier between people and an Angel's shield are the same thing — the key line to the whole work's theme.",
   "「A.T.フィールドは、誰もが持っている心の壁だ」。人と人の間の隔たりと使徒の盾は同じもの——作品全体のテーマへの鍵となる一言だ。",
   "「A.T. 필드는 모두가 가진 마음의 벽이다.」 사람 사이의 장벽과 사도의 방패는 같은 것이다. 작품 전체 주제의 핵심 대사.",
@@ -911,9 +911,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "TV ép. 24"
  ],
  "qz.q12.q": [
-  "真希波・真理・伊拉絲多莉亞斯在哪一部作品首次登場？",
-  "真希波・真理・伊拉絲多莉亞斯喺邊一部作品首次登場？",
-  "真希波・真理・伊拉丝多莉亚斯在哪一部作品首次登场？",
+  "真希波・真理・伊蘭崔亞斯在哪一部作品首次登場？",
+  "真希波・真理・伊蘭崔亞斯喺邊一部作品首次登場？",
+  "真希波・真理・伊兰崔亚斯在哪一部作品首次登场？",
   "Mari Makinami Illustrious first appears in which work?",
   "真希波・マリ・イラストリアスが初登場するのはどの作品か？",
   "마키나미 마리 일러스트리어스가 처음 등장하는 작품은?",
@@ -987,7 +987,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Which Angel is the first to actually attack Tokyo-3?",
   "第3新東京市を実際に襲撃する最初の使徒は？",
   "제3신도쿄시를 실제로 처음 공격하는 사도는?",
-  "¿Qué Ángel ataca primero de verdad Tokyo-3?",
+  "¿Qué Ángel ataca primero de verdad Tokio-3?",
   "Quel Ange attaque réellement Tokyo-3 en premier ?"
  ],
  "qz.q13.o1": [
@@ -1084,7 +1084,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "用朗基努斯之槍",
   "用朗基努斯之槍",
   "用朗基努斯之枪",
-  "With the Lance of Longinus",
+  "With the Spear of Longinus",
   "ロンギヌスの槍で貫く",
   "롱기누스의 창으로",
   "Con la Lanza de Longinus",
@@ -1204,7 +1204,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "朗基努斯之槍",
   "朗基努斯之槍",
   "朗基努斯之枪",
-  "The Lance of Longinus",
+  "The Spear of Longinus",
   "ロンギヌスの槍",
   "롱기누스의 창",
   "La Lanza de Longinus",
@@ -1221,8 +1221,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Le moteur S² (énergie illimitée)"
  ],
  "qz.q16.o3": [
-  "A.T. Field",
-  "A.T. Field",
+  "A.T.力場",
+  "A.T.力場",
   "AT力场",
   "An A.T. Field",
   "A.T.フィールド",
@@ -1245,7 +1245,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "取得 S² 機關後初號機唔再需要外部電源，成為近神存在，亦令 SEELE 開始忌憚源堂。",
   "取得 S² 机关后初号机不再需要外部电源，成为近神存在，亦令 SEELE 开始忌惮源堂。",
   "With the S² engine, Unit-01 no longer needs external power and becomes a near-god — and SEELE begins to fear Gendo.",
-  "S²機関を得た初号機は外部電源を必要としなくなり、神に近い存在となる。SEELEがゲンドウを警戒し始める契機にもなった。",
+  "S²機関を得た初号機は外部電源を必要としなくなり、神に近い存在となる。ゼーレがゲンドウを警戒し始める契機にもなった。",
   "S² 기관으로 초호기는 외부 전력이 필요 없어져 거의 신이 되고, 제레는 겐도를 두려워하기 시작한다.",
   "Con el motor S², la Unidad-01 ya no necesita energía externa y se vuelve casi un dios, y SEELE empieza a temer a Gendo.",
   "Avec le moteur S², l’Unité-01 n’a plus besoin d’énergie externe et devient presque un dieu — et SEELE commence à craindre Gendo."
@@ -1314,8 +1314,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "恐怖天使是微生物群，侵入 MAGI 想自爆 NERV。律子用母親留下的程序令它逆演化到自滅，是沒有 EVA 出場的一集。",
   "恐怖天使係微生物群，侵入 MAGI 想自爆 NERV。律子用母親留低嘅程序令佢逆演化到自滅，係冇 EVA 出場嘅一集。",
   "恐怖天使是微生物群，侵入 MAGI 想自爆 NERV。律子用母亲留下的程序令它逆演化到自灭，是没有 EVA 出场的一集。",
-  "Ireul is a microbe colony that infiltrates the MAGI to make Nerv self-destruct. Ritsuko uses a program her mother left to force it to reverse-evolve into extinction — an episode with no Eva sortie at all.",
-  "イロウルは微生物の群れで、MAGIに侵入してNERVを自爆させようとする。リツコは母の残したプログラムで逆進化させ自滅に追い込む。エヴァが出撃しない回だ。",
+  "Ireul is a microbe colony that infiltrates the MAGI to make NERV self-destruct. Ritsuko uses a program her mother left to force it to reverse-evolve into extinction — an episode with no Eva sortie at all.",
+  "イロウルは微生物の群れで、MAGIに侵入してネルフを自爆させようとする。リツコは母の残したプログラムで逆進化させ自滅に追い込む。エヴァが出撃しない回だ。",
   "이로울은 MAGI에 침투해 네르프를 자폭시키려는 미생물 군체다. 리츠코는 어머니가 남긴 프로그램으로 역진화시켜 멸종시킨다. 에바 출격이 전혀 없는 화.",
   "Ireul es una colonia de microbios que se infiltra en el MAGI para que Nerv se autodestruya. Ritsuko usa un programa que dejó su madre para forzarlo a involucionar hasta extinguirse: un episodio sin ninguna salida de Eva.",
   "Ireul est une colonie de microbes qui infiltre le MAGI pour pousser la Nerv à s’autodétruire. Ritsuko utilise un programme laissé par sa mère pour le forcer à régresser jusqu’à l’extinction — un épisode sans aucune sortie d’Eva."
@@ -1554,7 +1554,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "使徒名、莉莉絲、死海文書、朗基努斯之槍、生命之樹——這些符號令 EVA 看起來很深奧，但製作組多次表明，宗教元素主要是<b>氛圍與造型</b>，不是嚴密神學論述。真正的核心永遠是人物心理。",
   "使徒名、莉莉絲、死海文書、朗基努斯之槍、生命之樹——呢啲符號令 EVA 睇落好深奧，但製作組多次表明，宗教元素主要係<b>氛圍同造型</b>，唔係嚴密神學論述。真正嘅核心永遠係人物心理。",
   "使徒名、莉莉丝、死海文书、朗基努斯之枪、生命之树——这些符号令 EVA 看起来很深奥，但制作组多次表明，宗教元素主要是<b>氛围与造型</b>，不是严密神学论述。真正的核心永远是人物心理。",
-  "Angel names, Lilith, the Dead Sea Scrolls, the Lance of Longinus, the Tree of Life — these symbols make Evangelion look profound, but the staff have said repeatedly that the religious elements are mainly <b>atmosphere and design</b>, not rigorous theology. The real core is always the characters' psychology.",
+  "Angel names, Lilith, the Dead Sea Scrolls, the Spear of Longinus, the Tree of Life — these symbols make Evangelion look profound, but the staff have said repeatedly that the religious elements are mainly <b>atmosphere and design</b>, not rigorous theology. The real core is always the characters' psychology.",
   "使徒の名、リリス、死海文書、ロンギヌスの槍、生命の樹——これらのシンボルはエヴァを深遠に見せるが、制作側は何度も、宗教的要素は主に<b>雰囲気とデザイン</b>のためで、厳密な神学ではないと明言している。本当の核心は常に人物の心理だ。",
   "사도 이름, 릴리스, 사해문서, 롱기누스의 창, 생명의 나무. 이 상징들은 《에반게리온》을 심오해 보이게 하지만 스태프는 종교 요소가 주로 <b>분위기와 디자인</b>이며 엄밀한 신학이 아니라고 반복해 말했다. 진짜 핵심은 늘 인물의 심리다.",
   "Nombres de Ángeles, Lilith, Rollos del Mar Muerto, Lanza de Longinus, Árbol de la Vida: estos símbolos hacen que Evangelion parezca profundo, pero el equipo ha dicho repetidamente que los elementos religiosos son sobre todo <b>atmósfera y diseño</b>, no teología rigurosa. El núcleo real es siempre la psicología de los personajes.",
@@ -2571,14 +2571,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Les trois montages de Death : <a href=\"https://wiki.evageeks.org/Death\" target=\"_blank\" rel=\"noopener\">EvaWiki: Death</a>"
  ],
  "bh.118": [
-  "用下面按鈕分開看：TV＋舊劇場版的故事內時間、新劇場版的故事內時間、現實世界發行年份。兩條故事線的年份不完全對齊——新劇場版刻意改了設定，不要硬套。",
-  "用下面按鈕分開睇：TV＋舊劇場版嘅故事內時間、新劇場版嘅故事內時間、現實世界發行年份。兩條故事線嘅年份唔完全對齊——新劇場版刻意改咗設定，唔好硬套。",
-  "用下面按钮分开看：TV＋旧剧场版的故事内时间、新剧场版的故事内时间、现实世界发行年份。两条故事线的年份不完全对齐——新剧场版刻意改了设定，不要硬套。",
-  "Use the buttons below to view them separately: in-story time for the TV series and old film, in-story time for Rebuild, and real-world release years. The two storylines' years do not line up exactly — Rebuild deliberately changed the lore, so do not force them together.",
-  "下のボタンで分けて見られる。TV＋旧劇場版の作中時間、新劇場版の作中時間、現実世界の発売年だ。2つの物語の年は完全には一致しない——新劇場版は意図的に設定を変えているので、無理に当てはめないこと。",
-  "아래 버튼으로 따로 볼 수 있다. TV 시리즈와 구극장판의 작중 시간, 신극장판의 작중 시간, 현실 세계 발매 연도. 두 이야기의 연도는 정확히 맞지 않는다. 신극장판이 의도적으로 설정을 바꿨으므로 억지로 맞추지 말 것.",
-  "Usa los botones de abajo para verlas por separado: tiempo en la historia de la serie de TV y el film antiguo, tiempo en la historia de Rebuild, y años de lanzamiento en el mundo real. Los años de las dos historias no encajan exactamente: Rebuild cambió el lore deliberadamente, así que no los fuerces a encajar.",
-  "Utilisez les boutons ci-dessous pour les voir séparément : temps dans l’histoire de la série TV et de l’ancien film, temps dans l’histoire de Rebuild, et années de sortie dans le monde réel. Les années des deux histoires ne correspondent pas exactement — Rebuild a délibérément changé le lore, ne forcez donc pas leur alignement."
+  "本頁以劇情內事件時間線為主：分 TV 線（TV＋舊劇場版）與 Rebuild 線，按劇中年份與事件順序排列，並標明對應集數／電影。現實世界發行年表分開篩選，不要與劇中年份混淆；兩條故事線的年份亦不完全對齊，新劇場版刻意改了設定，不要硬套。",
+  "呢頁以劇情內事件時間線為主：分 TV 線（TV＋舊劇場版）同 Rebuild 線，按劇中年份同事件順序排列，並標明對應集數／電影。現實世界發行年表分開篩選，唔好同劇中年份混淆；兩條故事線嘅年份亦唔完全對齊，新劇場版刻意改咗設定，唔好硬套。",
+  "本页以剧情内事件时间线为主：分 TV 线（TV＋旧剧场版）与 Rebuild 线，按剧中年份与事件顺序排列，并标明对应集数／电影。现实世界发行年表分开筛选，不要与剧中年份混淆；两条故事线的年份亦不完全对齐，新剧场版刻意改了设定，不要硬套。",
+  "This page is primarily an in-story event timeline: split into the TV line (TV series + original film) and the Rebuild line, ordered by in-story year and event, each marked with its episode or film. The real-world release chronology is filtered separately — do not confuse it with in-story years; the two storylines' years do not line up exactly either, as Rebuild deliberately changed the lore.",
+  "このページは作中事件の年表が中心だ。TV線（TV＋旧劇場版）と新劇場版線に分け、作中の年と事件の順に並べ、対応する話数／映画を明記する。現実世界の公開・発売年表は分けて絞り込むので、作中の年と混同しないこと。2つの物語の年も完全には一致せず、新劇場版は意図的に設定を変えている。",
+  "이 페이지는 작중 사건 타임라인이 중심이다. TV 라인(TV 시리즈+구극장판)과 신극장판 라인으로 나누어 작중 연도와 사건 순으로 배열하고 해당 화수/영화를 표시한다. 현실 세계 발매 연표는 따로 걸러 보므로 작중 연도와 혼동하지 말 것. 두 이야기의 연도도 정확히 맞지 않으며 신극장판은 의도적으로 설정을 바꿨다.",
+  "Esta página es principalmente una cronología de eventos dentro de la historia: dividida en la línea TV (serie + film original) y la línea Rebuild, ordenada por año y evento en la historia, cada uno marcado con su episodio o película. La cronología de estrenos reales se filtra por separado: no la confundas con los años de la historia; los años de ambas líneas tampoco encajan exactamente, porque Rebuild cambió el lore a propósito.",
+  "Cette page est d’abord une chronologie des événements dans l’histoire : divisée en ligne TV (série + film original) et ligne Rebuild, ordonnée par année et événement dans l’histoire, chacun marqué de son épisode ou film. La chronologie des sorties réelles se filtre séparément — ne la confondez pas avec les années de l’histoire ; les années des deux lignes ne correspondent pas exactement non plus, Rebuild ayant délibérément changé le lore."
  ],
  "bh.119": [
   "約 40 億年前",
@@ -2697,7 +2697,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "The Angels attack; Shinji is summoned to Tokyo-3",
   "使徒襲来、シンジが第3新東京市へ呼ばれる",
   "사도 공격; 신지가 제3신도쿄시로 소환됨",
-  "Los Ángeles atacan; Shinji es convocado a Tokyo-3",
+  "Los Ángeles atacan; Shinji es convocado a Tokio-3",
   "Les Anges attaquent ; Shinji est convoqué à Tokyo-3"
  ],
  "bh.131": [
@@ -2824,7 +2824,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "《序》大致重演 TV 開頭；《破》加入真希波、明日香改姓式波、參號機事件改由明日香駕駛。《破》結尾真嗣為救麗強行覺醒初號機，引發近第三次衝擊——被渚薰以朗基努斯之槍制止。這一槍，救了世界，也封印了真嗣 14 年。",
   "《序》大致重演 TV 開頭；《破》加入真希波、明日香改姓式波、參號機事件改由明日香駕駛。《破》結尾真嗣為救麗強行覺醒初號機，引發近第三次衝擊——被渚薰以朗基努斯之槍制止。呢一槍，救咗世界，亦封印咗真嗣 14 年。",
   "《序》大致重演 TV 开头；《破》加入真希波、明日香改姓式波、三号机事件改由明日香驾驶。《破》结尾真嗣为救丽强行觉醒初号机，引发近第三次冲击——被渚薰以朗基努斯之枪制止。这一枪，救了世界，也封印了真嗣 14 年。",
-  "1.0 broadly replays the TV opening; 2.0 adds Mari, renames Asuka Shikinami, and puts Asuka in Unit-03. At the end of 2.0, Shinji forces Unit-01 to awaken to save Rei, triggering Near Third Impact — stopped by Kaworu with the Lance of Longinus. That one throw saved the world, and sealed Shinji away for fourteen years.",
+  "1.0 broadly replays the TV opening; 2.0 adds Mari, renames Asuka Shikinami, and puts Asuka in Unit-03. At the end of 2.0, Shinji forces Unit-01 to awaken to save Rei, triggering Near Third Impact — stopped by Kaworu with the Spear of Longinus. That one throw saved the world, and sealed Shinji away for fourteen years.",
   "『序』はおおむねTV版の冒頭を再演する。『破』ではマリが加わり、アスカは式波に改姓し、参号機事件はアスカが搭乗する。『破』の結末でシンジはレイを救うため初号機を無理に覚醒させ、ニア・サードインパクトを引き起こす——渚カヲルがロンギヌスの槍で止めた。その一投が世界を救い、シンジを14年間封印した。",
   "《서》는 대체로 TV 오프닝을 다시 재생하고 《파》는 마리를 추가하고 아스카를 시키나미로 개명하며 아스카를 3호기에 태운다. 《파》 마지막 신지는 레이를 구하려 초호기 각성을 강행해 니어 서드 임팩트를 일으키고 카오루가 롱기누스의 창으로 멈춘다. 그 한 번의 투척이 세계를 구했고 신지를 14년간 봉인했다.",
   "1.0 reproduce en general la apertura de TV; 2.0 añade a Mari, renombra a Asuka Shikinami y pone a Asuka en la Unidad-03. Al final de 2.0, Shinji fuerza el despertar de la Unidad-01 para salvar a Rei, provocando el Casi Tercer Impacto, detenido por Kaworu con la Lanza de Longinus. Ese único lanzamiento salvó el mundo, y selló a Shinji durante catorce años.",
@@ -2921,14 +2921,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "1995–96"
  ],
  "bh.153": [
-  "現實",
-  "現實",
-  "现实",
-  "Real world",
-  "現実",
-  "현실 세계",
-  "Mundo real",
-  "Monde réel"
+  "現實發行",
+  "現實發行",
+  "现实发行",
+  "Real-world release",
+  "現実の公開・発売",
+  "현실 발매",
+  "Estreno real",
+  "Sortie réelle"
  ],
  "bh.154": [
   "TV 版《新世紀福音戰士》播出",
@@ -3101,14 +3101,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Le chapitre final après neuf ans, environ 155 minutes. Avec lui, Anno dit formellement adieu à Evangelion et à son moi passé. Quand One Last Kiss d’Hikaru Utada joue à la fin, beaucoup de spectateurs de longue date pleuraient non sur l’histoire, mais sur leur propre jeunesse."
  ],
  "bh.171": [
-  "<b>如何看這條時間線：</b>故事內時間解釋「為什麼角色會變成這樣」，現實發行時間解釋「為什麼作品語氣會變」。兩條合起來，才看得明為什麼三個結局這樣不同——因為作者本人在 26 年裡面，走了與真嗣一樣的路。",
-  "<b>點睇呢條時間線：</b>故事內時間解釋「點解角色會變成咁」，現實發行時間解釋「點解作品語氣會變」。兩條夾埋，先睇得明點解三個結局咁唔同——因為作者本人喺 26 年入面，行咗同真嗣一樣嘅路。",
-  "<b>如何看这条时间线：</b>故事内时间解释“为什么角色会变成这样”，现实发行时间解释“为什么作品语气会变”。两条合起来，才看得明为什么三个结局这样不同——因为作者本人在 26 年里面，走了与真嗣一样的路。",
-  "<b>How to read this timeline:</b> in-story time explains why the characters became who they are; real-world release time explains why the work's tone changed. Together they show why the three endings differ so much — because over 26 years, the author walked the same road as Shinji.",
-  "<b>この年表の見方：</b>作中時間は「なぜ登場人物がこうなったか」を、現実の発売年は「なぜ作品のトーンが変わったか」を説明する。両方を合わせると、3つの結末がなぜこれほど違うのかが分かる——作者本人が26年の間に、シンジと同じ道を歩んだからだ。",
-  "<b>이 연표 읽는 법:</b> 작중 시간은 인물이 왜 그렇게 됐는지 설명하고 현실 발매 시간은 작품 톤이 왜 바뀌었는지 설명한다. 함께 보면 세 결말이 왜 그토록 다른지 알 수 있다. 26년간 작가가 신지와 같은 길을 걸었기 때문이다.",
-  "<b>Cómo leer esta cronología:</b> el tiempo en la historia explica por qué los personajes se volvieron quienes son; el tiempo de lanzamiento real explica por qué cambió el tono de la obra. Juntos muestran por qué los tres finales difieren tanto: porque durante 26 años, el autor anduvo el mismo camino que Shinji.",
-  "<b>Comment lire cette chronologie :</b> le temps dans l’histoire explique pourquoi les personnages sont devenus qui ils sont ; le temps de sortie réel explique pourquoi le ton de l’œuvre a changé. Ensemble ils montrent pourquoi les trois fins diffèrent tant — parce que pendant 26 ans, l’auteur a marché la même route que Shinji."
+  "<b>如何看這條時間線：</b>上面是劇情內事件（TV 線與 Rebuild 線分開看），「現實發行」篩選才是作品播出／上映年份，兩者不要混淆。劇情內時間解釋「為什麼角色會變成這樣」，現實發行時間解釋「為什麼作品語氣會變」。",
+  "<b>點睇呢條時間線：</b>上面係劇情內事件（TV 線同 Rebuild 線分開睇），「現實發行」篩選先係作品播出／上映年份，兩者唔好混淆。劇情內時間解釋「點解角色會變成咁」，現實發行時間解釋「點解作品語氣會變」。",
+  "<b>如何看这条时间线：</b>上面是剧情内事件（TV 线与 Rebuild 线分开看），「现实发行」筛选才是作品播出／上映年份，两者不要混淆。剧情内时间解释「为什么角色会变成这样」，现实发行时间解释「为什么作品语气会变」。",
+  "<b>How to read this timeline:</b> the entries above are in-story events (read the TV and Rebuild lines separately); only the “Real-world release” filter shows broadcast / release years — do not confuse the two. In-story time explains why the characters became who they are; release time explains why the work's tone changed.",
+  "<b>この年表の見方：</b>上記は作中事件で（TV線と新劇場版線は分けて見る）、「現実の公開・発売」フィルターだけが放送／公開年だ。混同しないこと。作中時間は「なぜ登場人物がこうなったか」を、発売年は「なぜ作品のトーンが変わったか」を説明する。",
+  "<b>이 타임라인 읽는 법:</b> 위 항목은 작중 사건이며(TV 라인과 신극장판 라인은 따로 볼 것), 「현실 발매」 필터만 방송/개봉 연도다. 둘을 혼동하지 말 것. 작중 시간은 인물이 왜 그렇게 됐는지, 발매 시간은 작품 톤이 왜 바뀌었는지 설명한다.",
+  "<b>Cómo leer esta cronología:</b> las entradas anteriores son eventos dentro de la historia (lee las líneas TV y Rebuild por separado); solo el filtro «Estreno real» muestra años de emisión / estreno: no confundas ambos. El tiempo en la historia explica por qué los personajes se volvieron quienes son; el de estreno, por qué cambió el tono de la obra.",
+  "<b>Comment lire cette chronologie :</b> les entrées ci-dessus sont des événements dans l’histoire (lisez les lignes TV et Rebuild séparément) ; seul le filtre « Sortie réelle » montre les années de diffusion / sortie — ne confondez pas les deux. Le temps dans l’histoire explique pourquoi les personnages sont devenus qui ils sont ; le temps de sortie, pourquoi le ton de l’œuvre a changé."
  ],
  "bh.gal1": [
   "SEELE 會議・只有聲音的幕後組織",
@@ -3777,7 +3777,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Decisive Battle in Tokyo-3",
   "決戦、第3新東京市",
   "제3신도쿄시 결전",
-  "Batalla decisiva en Tokyo-3",
+  "Batalla decisiva en Tokio-3",
   "Bataille décisive à Tokyo-3"
  ],
  "qz.q19.o2": [
@@ -3817,7 +3817,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Episode 1, 'Angel Attack': Shinji is summoned to Tokyo-3, meets Unit-01 and the badly injured Rei, and is forced to choose between piloting and walking away.",
   "第1話『使徒、襲来』。シンジは第3新東京市に呼ばれ、初号機と重傷のレイに初めて会い、「乗るか、帰るか」の選択を迫られる。",
   "1화 「Angel Attack」: 신지는 제3신도쿄시로 소환돼 초호기와 심하게 다친 레이를 만나 조종과 떠나기 사이 선택을 강요당한다.",
-  "Episodio 1, «Angel Attack»: Shinji es convocado a Tokyo-3, conoce Unidad-01 y Rei gravemente herida, y es forzado elegir entre pilotar y marcharse.",
+  "Episodio 1, «Angel Attack»: Shinji es convocado a Tokio-3, conoce Unidad-01 y Rei gravemente herida, y es forzado elegir entre pilotar y marcharse.",
   "Épisode 1, « Angel Attack » : Shinji est convoqué à Tokyo-3, rencontre Unité-01 et Rei grièvement blessée, et est forcé de choisir entre piloter et partir."
  ],
  "qz.q19.src": [
@@ -3957,7 +3957,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Inside the Dirac sea Shinji argues with 'another self'; as power runs out, Unit-01 goes berserk and bursts out in a rain of blood over Tokyo-3 — the first clear link between berserk and Yui's will.",
   "ディラックの海でシンジは「もう一人の自分」と対話し、電源が尽きる頃、初号機が暴走して血の雨と共に破って出る——暴走とユイの意志が初めて明確に結びついた場面。",
   "디랙 바다 안에서 신지는 「또 다른 자아」와 다투고 전력이 떨어질 때 초호기는 폭주해 제3신도쿄시 위 피 비로 터져 나온다. 폭주와 유이 의지 사이 첫 분명한 연결.",
-  "Dentro mar Dirac Shinji discute con «otro yo»; cuando energía se agota, Unidad-01 entra berserk y estalla en lluvia sangre sobre Tokyo-3: primer vínculo claro entre berserk y voluntad Yui.",
+  "Dentro mar Dirac Shinji discute con «otro yo»; cuando energía se agota, Unidad-01 entra berserk y estalla en lluvia sangre sobre Tokio-3: primer vínculo claro entre berserk y voluntad Yui.",
   "Dans mer Dirac Shinji se dispute avec « un autre soi » ; quand énergie s’épuise, Unité-01 passe berserk et éclate en pluie sang sur Tokyo-3 — premier lien clair entre berserk et volonté Yui."
  ],
  "qz.q21.src": [
@@ -4025,7 +4025,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "第 8 話加持將胚胎形態嘅亞當交俾源堂；第二次衝擊之後亞當還原成胚胎，被 NERV 秘密保管。呢個係源堂計劃嘅關鍵拼圖之一。",
   "第 8 话加持把胚胎形态的亚当交给源堂；第二次冲击后亚当还原成胚胎，被 NERV 秘密保管。这是源堂计划的关键拼图之一。",
   "In episode 8 Kaji hands Gendo Adam in embryo form; after Second Impact Adam reverted to an embryo, secretly kept by NERV — a key piece of Gendo's plan.",
-  "第8話で加持は胚の状態のアダムをゲンドウに渡す。セカンドインパクト後アダムは胚に還元され、NERVが秘密裏に保管していた——ゲンドウの計画の要の一つ。",
+  "第8話で加持は胚の状態のアダムをゲンドウに渡す。セカンドインパクト後アダムは胚に還元され、ネルフが秘密裏に保管していた——ゲンドウの計画の要の一つ。",
   "8화에서 카지는 겐도에게 배아 형태 아담을 건넨다. 세컨드 임팩트 뒤 아담은 배아로 돌아가 네르프가 몰래 보관했으며 겐도 계획 핵심 조각이다.",
   "En episodio 8 Kaji entrega a Gendo Adán en forma embrión; tras Segundo Impacto Adán revirtió a embrión, guardado secretamente por NERV: pieza clave plan Gendo.",
   "À l’épisode 8 Kaji remet à Gendo Adam sous forme embryon ; après Second Impact Adam est revenu à embryon, gardé secrètement par NERV — pièce clé plan Gendo."
@@ -4165,7 +4165,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "兩邊時間點重疊：補完進行嗰陣，TV 版留喺真嗣嘅意識舞台，劇場版拍 NERV 攻防同補完嘅實景。合埋睇先係完整結局。",
   "两边时间点重叠：补完进行时，TV 版留在真嗣的意识舞台，剧场版拍 NERV 攻防与补完的实景。合起来看才是完整结局。",
   "The timelines overlap: while Instrumentality proceeds, the TV ending stays on the stage of Shinji's mind and the film shows the battle for NERV and Instrumentality itself. Together they form the complete ending.",
-  "時間は重なっている。補完の進行中、TV版はシンジの意識の舞台に留まり、劇場版はNERV攻防と補完の実景を描く。合わせて初めて完全な結末になる。",
+  "時間は重なっている。補完の進行中、TV版はシンジの意識の舞台に留まり、劇場版はネルフ攻防と補完の実景を描く。合わせて初めて完全な結末になる。",
   "시간선은 겹친다. 보완이 진행되는 동안 TV 결말은 신지 마음 무대에 머물고 영화는 네르프 전투와 보완 자체를 보여준다. 함께 완전한 결말을 형성한다.",
   "Líneas tiempo se solapan: mientras Complementación avanza, final TV permanece escenario mente Shinji y película muestra batalla NERV y Complementación misma. Juntos forman final completo.",
   "Les chronologies se chevauchent : pendant que Complémentarité avance, fin TV reste sur scène esprit Shinji et film montre bataille NERV et Complémentarité elle-même. Ensemble ils forment fin complète."
@@ -4185,7 +4185,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "葛城美里喺 NERV 嘅職位係乜？",
   "葛城美里在 NERV 的职位是什么？",
   "What is Misato Katsuragi's role at NERV?",
-  "葛城ミサトのNERVでの役職は？",
+  "葛城ミサトのネルフでの役職は？",
   "가츠라기 미사토 네르프 역할은?",
   "¿Cuál es rol Misato Katsuragi en NERV?",
   "Quel est rôle Misato Katsuragi à la NERV ?"
@@ -4445,7 +4445,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "冬月原係京都大學教授，唯係佢嘅學生；經唯認識源堂，目睹計劃全貌之後成為 NERV 副司令，係少數知道真相嘅人。",
   "冬月原是京都大学教授，唯是他的学生；经唯认识源堂，目睹计划全貌后成为 NERV 副司令，是少数知道真相的人。",
   "Fuyutsuki was a Kyoto University professor; Yui was his student, and through her he met Gendo. Knowing the whole plan, he became NERV's deputy commander — one of the few who know the truth.",
-  "冬月は京都大学の教授で、ユイはその教え子。ユイを通じてゲンドウと知り合い、計画の全貌を知った上でNERV副司令となった、真実を知る数少ない人物。",
+  "冬月は京都大学の教授で、ユイはその教え子。ユイを通じてゲンドウと知り合い、計画の全貌を知った上でネルフ副司令となった、真実を知る数少ない人物。",
   "후유츠키는 교토대학 교수였고 유이는 학생이었으며 그녀를 통해 겐도를 만났다. 전체 계획을 알고 네르프 부사령관이 됐다. 진실을 아는 몇 안 되는 사람 중 하나.",
   "Fuyutsuki fue profesor Universidad Kioto; Yui fue su estudiante, y por ella conoció Gendo. Conociendo todo plan, se volvió subcomandante NERV: uno de pocos que saben verdad.",
   "Fuyutsuki était professeur Université Kyoto ; Yui était son étudiante, et par elle il a rencontré Gendo. Connaissant tout plan, il est devenu commandant adjoint NERV — l’un des rares qui savent vérité."
@@ -4491,9 +4491,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Asuka Langley Soryu"
  ],
  "qz.q29.o3": [
-  "真希波・真理・伊拉絲多莉亞斯",
-  "真希波・真理・伊拉絲多莉亞斯",
-  "真希波・真理・伊拉斯多利亚斯",
+  "真希波・真理・伊蘭崔亞斯",
+  "真希波・真理・伊蘭崔亞斯",
+  "真希波・真理・伊兰崔亚斯",
   "Mari Makinami Illustrious",
   "真希波・マリ・イラストリアス",
   "마키나미 마리 일러스트리어스",
@@ -4701,9 +4701,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Yeux — aveuglez-le et il perd chemin"
  ],
  "qz.q32.o3": [
-  "A.T. Field 展開時不能移動",
-  "A.T. Field 展開嗰陣唔可以移動",
-  "A.T. Field 展开时不能移动",
+  "A.T.力場 展開時不能移動",
+  "A.T.力場 展開嗰陣唔可以移動",
+  "AT力场 展开时不能移动",
   "It cannot move while its A.T. Field is up",
   "A.T.フィールド展開中は動けない",
   "A.T. 필드가 켜진 동안 움직일 수 없음",
@@ -4721,9 +4721,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Eau — il ne peut approcher mer"
  ],
  "qz.q32.why": [
-  "每隻使徒都有紅色球體核心，是生命之源；EVA 要先中和 A.T. Field，再打碎核心。真嗣第一戰就是捏碎水天使的核心。",
-  "每隻使徒都有紅色球體核心，係生命之源；EVA 要先中和 A.T. Field，再打碎核心。真嗣第一戰就係捏碎水天使嘅核心。",
-  "每只使徒都有红色球体核心，是生命之源；EVA 要先中和 A.T. Field，再打碎核心。真嗣第一战就是捏碎水天使的核心。",
+  "每隻使徒都有紅色球體核心，是生命之源；EVA 要先中和 A.T.力場，再打碎核心。真嗣第一戰就是捏碎水天使的核心。",
+  "每隻使徒都有紅色球體核心，係生命之源；EVA 要先中和 A.T.力場，再打碎核心。真嗣第一戰就係捏碎水天使嘅核心。",
+  "每只使徒都有红色球体核心，是生命之源；EVA 要先中和 AT力场，再打碎核心。真嗣第一战就是捏碎水天使的核心。",
   "Every Angel has a red spherical core, its source of life; an EVA must neutralise the A.T. Field, then shatter the core — exactly how Shinji's first battle ends.",
   "全ての使徒には赤い球体のコアがあり生命の源。EVAはA.T.フィールドを中和してコアを砕く。シンジの初戦もサキエルのコアを握り潰して終わった。",
   "모든 사도는 생명 원천 붉은 구형 코어가 있으며 EVA는 A.T. 필드를 중화한 뒤 코어를 부숴야 한다. 정확히 신지 첫 전투가 끝나는 방식.",
@@ -4767,7 +4767,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Beneath Tokyo-3, by Rei",
   "第3新東京市の地下、レイ",
   "제3신도쿄시 아래, 레이",
-  "Bajo Tokyo-3, por Rei",
+  "Bajo Tokio-3, por Rei",
   "Sous Tokyo-3, par Rei"
  ],
  "qz.q33.o3": [
@@ -4861,9 +4861,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "MAGI calcule commande autodestruction"
  ],
  "qz.q34.why": [
-  "子宮天使侵蝕零號機並與麗融合，麗第一次體會到「想保護真嗣」的心，展開 A.T. Field 把使徒拉回核心，自爆同歸於盡。",
-  "子宮天使侵蝕零號機並同麗融合，麗第一次體會到「想保護真嗣」嘅心，展開 A.T. Field 將使徒拉返核心，自爆同歸於盡。",
-  "子宫天使侵蚀零号机并与丽融合，丽第一次体会到「想保护真嗣」的心，展开 A.T. Field 把使徒拉回核心，自爆同归于尽。",
+  "子宮天使侵蝕零號機並與麗融合，麗第一次體會到「想保護真嗣」的心，展開 A.T.力場 把使徒拉回核心，自爆同歸於盡。",
+  "子宮天使侵蝕零號機並同麗融合，麗第一次體會到「想保護真嗣」嘅心，展開 A.T.力場 將使徒拉返核心，自爆同歸於盡。",
+  "子宫天使侵蚀零号机并与丽融合，丽第一次体会到「想保护真嗣」的心，展开 AT力场 把使徒拉回核心，自爆同归于尽。",
   "Armisael corrodes Unit-00 and fuses with Rei; feeling for the first time that she wants to protect Shinji, Rei draws it into the core with her A.T. Field and self-destructs.",
   "アルミサエルは零号機を侵食しレイと融合する。レイは初めて「シンジを守りたい」という心を知り、A.T.フィールドで使徒をコアに引き込んで自爆した。",
   "아르미사엘은 영호기를 침식하고 레이와 융합한다. 처음으로 신지를 지키고 싶다고 느껴 레이는 A.T. 필드로 코어에 끌어들이고 자폭한다.",
@@ -5004,7 +5004,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "參號機由美國運來日本，起動實驗時霰天使覺醒。真嗣拒絕攻擊，源堂啟動傀儡系統捏碎駕駛艙——東治重傷，真嗣與父親決裂。",
   "參號機由美國運嚟日本，起動實驗嗰陣霰天使覺醒。真嗣拒絕攻擊，源堂啟動傀儡系統捏碎駕駛艙——東治重傷，真嗣同父親決裂。",
   "三号机由美国运来日本，启动实验时霰天使觉醒。真嗣拒绝攻击，源堂启动傀儡系统捏碎驾驶舱——东治重伤，真嗣与父亲决裂。",
-  "Unit-03 arrives from America and Bardiel awakens during its activation test. Shinji refuses to fight, so Gendo engages the dummy system, which crushes the entry plug — Toji is gravely injured and Shinji breaks with his father.",
+  "Unit-03 arrives from America and Bardiel awakens during its activation test. Shinji refuses to fight, so Gendo engages the Dummy System, which crushes the Entry Plug — Toji is gravely injured and Shinji breaks with his father.",
   "3号機はアメリカから輸送され、起動実験でバルディエルが覚醒。シンジが攻撃を拒むとゲンドウはダミーシステムを作動させ、エントリープラグを握り潰した——トウジは重傷、シンジは父と決裂する。",
   "3호기는 미국에서 도착하고 바르디엘은 기동 테스트 중 깨어난다. 신지는 싸움을 거부해 겐도가 더미 시스템을 가동하고 엔트리 플러그를 으깬다. 토지는 중상을 입고 신지는 아버지와 결별한다.",
   "Unidad-03 llega América y Bardiel despierta durante prueba activación. Shinji se niega luchar, así Gendo activa sistema Dummy, que aplasta Entry Plug: Toji gravemente herido y Shinji rompe con su padre.",
@@ -5104,7 +5104,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "RADIO EVA STORE 7 周年插畫中真嗣與明日香所穿的波鞋實體化，與首爾品牌 ept 合作推出兩款：初號機配色「EVA-01 FAT TONGUE」（31,900 日圓）與朗基努斯之槍主題「Longinus SANTOS」（30,800 日圓），均附原創鎖匙扣，以 90 年代滑板風格混搭 EVA 配色。",
   "RADIO EVA STORE 7 周年插畫入面真嗣同明日香着嗰對波鞋實體化，同首爾品牌 ept 合作推出兩款：初號機配色「EVA-01 FAT TONGUE」（31,900 日圓）同朗基努斯之槍主題「Longinus SANTOS」（30,800 日圓），兩款都附原創鎖匙扣，用 90 年代滑板風格混搭 EVA 配色。",
   "RADIO EVA STORE 7 周年插画中真嗣与明日香所穿的运动鞋实体化，与首尔品牌 ept 合作推出两款：初号机配色“EVA-01 FAT TONGUE”（31,900 日圆）与朗基努斯之枪主题“Longinus SANTOS”（30,800 日圆），均附原创钥匙扣，以 90 年代滑板风格混搭 EVA 配色。",
-  "The sneakers Shinji and Asuka wear in RADIO EVA STORE's 7th-anniversary illustration become real, in a collaboration with Seoul label ept: the Unit-01-coloured “EVA-01 FAT TONGUE” (¥31,900) and the Lance of Longinus-themed “Longinus SANTOS” (¥30,800), each with an original keychain, mixing 1990s skate style with EVA colours.",
+  "The sneakers Shinji and Asuka wear in RADIO EVA STORE's 7th-anniversary illustration become real, in a collaboration with Seoul label ept: the Unit-01-coloured “EVA-01 FAT TONGUE” (¥31,900) and the Spear of Longinus-themed “Longinus SANTOS” (¥30,800), each with an original keychain, mixing 1990s skate style with EVA colours.",
   "RADIO EVA STORE 7周年イラストでシンジとアスカが履いたスニーカーを具現化。ソウルのeptとのコラボで、初号機カラーの「EVA-01 FAT TONGUE」（31,900円）とロンギヌスの槍がテーマの「Longinus SANTOS」（30,800円）の2型が登場し、いずれもオリジナルキーチェーン付き。90年代スケートスタイルにエヴァの配色を重ねた一足です。",
   "RADIO EVA STORE 7주년 일러스트에서 신지와 아스카가 신는 스니커즈가 서울 레이블 ept 협업으로 실물이 된다. 초호기 색상 「EVA-01 FAT TONGUE」(¥31,900)와 롱기누스의 창 테마 「Longinus SANTOS」(¥30,800), 각각 오리지널 키체인 포함 1990년대 스케이트 스타일과 EVA 색상 혼합.",
   "Zapatillas que Shinji y Asuka usan ilustración 7 aniversario RADIO EVA STORE se vuelven reales, colaboración etiqueta Seúl ept: «EVA-01 FAT TONGUE» color Unidad-01 (¥31,900) y «Longinus SANTOS» tema Lanza de Longinus (¥30,800), cada una llavero original, mezclando estilo skate años 1990 colores EVA.",
@@ -5191,14 +5191,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Comptes Instagram officiels EVA lancent anglais, espagnol, portugais et coréen"
  ],
  "nw.e4.d": [
-  "面向全球愛好者開設四個語言的官方帳號，發布最新消息、周邊與活動資訊：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，歡迎追蹤。",
-  "面向全球愛好者開設四個語言嘅官方帳號，發布最新消息、周邊同活動資訊：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，歡迎追蹤。",
-  "面向全球粉丝开设四个语言的官方账号，发布最新消息、周边与活动资讯：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，欢迎关注。",
+  "面向全球觀眾開設四個語言的官方帳號，發布最新消息、周邊與活動資訊：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，歡迎追蹤。",
+  "面向全球觀眾開設四個語言嘅官方帳號，發布最新消息、周邊同活動資訊：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，歡迎追蹤。",
+  "面向全球爱好者开设四个语言的官方账号，发布最新消息、周边与活动资讯：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official，欢迎关注。",
   "Four official accounts for audiences worldwide will post the latest news, goods and event information: @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official and @evangelion.kr.official.",
-  "世界中の愛好家向けに4言語の公式アカウントを開設。最新ニュースやグッズ、イベント情報を発信します：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official。",
-  "전 세계 애호가 공식 계정 네 개가 최신 뉴스, 상품, 이벤트 정보를 게시할 것이다. @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official, @evangelion.kr.official.",
-  "Cuatro cuentas oficiales enthusiasts mundial publicarán últimas noticias, productos e información eventos: @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official y @evangelion.kr.official.",
-  "Quatre comptes officiels enthusiasts mondial publieront dernières actualités, produits et informations événements : @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official et @evangelion.kr.official."
+  "世界中の視聴者向けに4言語の公式アカウントを開設。最新ニュースやグッズ、イベント情報を発信します：@evangelion.en.official、@evangelion.es.official、@evangelion.pt.official、@evangelion.kr.official。",
+  "전 세계 시청자 공식 계정 네 개가 최신 뉴스, 상품, 이벤트 정보를 게시할 것이다. @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official, @evangelion.kr.official.",
+  "Cuatro cuentas oficiales para audiencias de todo el mundo publicarán últimas noticias, productos e información eventos: @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official y @evangelion.kr.official.",
+  "Quatre comptes officiels pour les publics du monde entier publieront dernières actualités, produits et informations événements : @evangelion.en.official, @evangelion.es.official, @evangelion.pt.official et @evangelion.kr.official."
  ],
  "nw.e5.date": [
   "2026 年 12 月 11 日",
@@ -5314,11 +5314,11 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "面向海外 JDM 日本車迷推出 6 款豎旗：初號機、麗、明日香、真希波、EVAR 標誌、朗基努斯之槍 × 卡西烏斯之槍，約 60×180cm 聚酯纖維，可掛牆、穿杆或吊掛，營造賽道維修區氣氛。",
   "面向海外 JDM 日本車迷推出 6 款豎旗：初號機、麗、明日香、真希波、EVAR 標誌、朗基努斯之槍 × 卡西烏斯之槍，約 60×180cm 聚酯纖維，可以掛牆、穿杆或者吊掛，營造賽道維修區氣氛。",
   "面向海外 JDM 日本车迷推出 6 款竖旗：初号机、丽、明日香、真希波、EVAR 标志、朗基努斯之枪 × 卡西乌斯之枪，约 60×180cm 聚酯纤维，可挂墙、穿杆或吊挂，营造赛道维修区气氛。",
-  "Six nobori banners for overseas JDM enthusiasts: Unit-01, Rei, Asuka, Mari, the EVAR logo, and the Lance of Longinus × Spear of Cassius. Each is about 600×1,800 mm in polyester and can be pinned to a wall, hung from a pole or suspended, turning a garage into a pit-lane space.",
+  "Six nobori banners for overseas JDM enthusiasts: Unit-01, Rei, Asuka, Mari, the EVAR logo, and the Spear of Longinus × Spear of Cassius. Each is about 600×1,800 mm in polyester and can be pinned to a wall, hung from a pole or suspended, turning a garage into a pit-lane space.",
   "海外JDM愛好家向けに6種ののぼり旗が登場。初号機、レイ、アスカ、マリ、EVARロゴ、ロンギヌスの槍×カシウスの槍で、約600×1,800mmのポリエステル製。壁掛け・ポール展示・吊り下げに対応し、ガレージをピットのような空間に演出します。",
   "해외 JDM 애호가 노보리 배너 여섯 개. 초호기, 레이, 아스카, 마리, EVAR 로고, 롱기누스의 창 × 카시우스의 창. 각각 약 600×1,800mm 폴리에스터로 벽에 고정, 장대에 걸기, 매달 수 있어 차고를 피트 레인 공간으로 바꾼다.",
-  "Seis pancartas nobori enthusiasts JDM extranjero: Unidad-01, Rei, Asuka, Mari, logo EVAR, y Lanza de Longinus × Lanza de Casio. Cada una unos 600×1,800 mm poliéster y puede fijarse pared, colgarse poste o suspenderse, convirtiendo garaje espacio pit-lane.",
-  "Six bannières nobori enthusiasts JDM étranger : Unité-01, Rei, Asuka, Mari, logo EVAR, et Lance de Longinus × Lance de Cassius. Chacune environ 600×1,800 mm polyester et peut être épinglée mur, accrochée poteau ou suspendue, transformant garage espace pit-lane."
+  "Seis pancartas nobori para aficionados al JDM en el extranjero: Unidad-01, Rei, Asuka, Mari, logo EVAR, y Lanza de Longinus × Lanza de Casio. Cada una unos 600×1,800 mm poliéster y puede fijarse pared, colgarse poste o suspenderse, convirtiendo garaje espacio pit-lane.",
+  "Six bannières nobori pour passionnés de JDM à l’étranger : Unité-01, Rei, Asuka, Mari, logo EVAR, et Lance de Longinus × Lance de Cassius. Chacune environ 600×1,800 mm polyester et peut être épinglée mur, accrochée poteau ou suspendue, transformant garage espace pit-lane."
  ],
  "nw.e9.date": [
   "2026 年 12 月 4 日",
@@ -5405,7 +5405,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "兩款日本製金屬卡片盒：CC-Container NERV 型可以放約 25–30 張名片，20,000 日圓（未稅）；超薄 Serve EVAtic Elements 型約 10–15 張，19,000 日圓（未稅）。兩款都係高強度不鏽鋼、背面刻獨立序號，附原創盒。",
   "两款日本制金属卡片盒：CC-Container NERV 型可放约 25–30 张名片，20,000 日圆（未税）；超薄 Serve EVAtic Elements 型约 10–15 张，19,000 日圆（未税）。均为高强度不锈钢、背面刻独立序号，附原创盒。",
   "Two Japanese-made metal card cases: the CC-Container NERV model holds about 25–30 business cards (¥20,000 before tax), and the ultra-thin Serve EVAtic Elements model about 10–15 (¥19,000 before tax). Both are high-strength stainless steel with an individual serial number engraved on the back, boxed.",
-  "高強度ステンレス製カードケース2型。CC-コンテナ NERV modelは名刺約25〜30枚収納で20,000円（税別）、超薄型のサーブEVAtic Elements modelは約10〜15枚で19,000円（税別）。いずれも日本製で、背面にシリアルナンバー入り、オリジナルBOX付きです。",
+  "高強度ステンレス製カードケース2型。CC-コンテナ ネルフ modelは名刺約25〜30枚収納で20,000円（税別）、超薄型のサーブEVAtic Elements modelは約10〜15枚で19,000円（税別）。いずれも日本製で、背面にシリアルナンバー入り、オリジナルBOX付きです。",
   "일본제 금속 카드 케이스 두 개. CC-Container NERV 모델은 약 25–30 명함 수납(세전 ¥20,000), 초박형 Serve EVAtic Elements 모델은 약 10–15(세전 ¥19,000). 둘 다 고강도 스테인리스 스틸이며 뒤에 개별 일련번호 각인, 상자 포장.",
   "Dos tarjeteros metal hechos Japón: modelo CC-Container NERV contiene unas 25–30 tarjetas negocio (¥20,000 antes impuestos), y modelo ultradelgado Serve EVAtic Elements unas 10–15 (¥19,000 antes impuestos). Ambos acero inoxidable alta resistencia número serie individual grabado reverso, en caja.",
   "Deux porte-cartes métal faits Japon : modèle CC-Container NERV contient environ 25–30 cartes affaires (¥20,000 avant taxes), et modèle ultra-fin Serve EVAtic Elements environ 10–15 (¥19,000 avant taxes). Les deux acier inoxydable haute résistance numéro série individuel gravé dos, en boîte."

@@ -9,6 +9,11 @@
   var views=window.EVA_VIEWS;
   var GROUPS=window.EVA_GROUPS;
   var GROUP_LABEL=window.EVA_GROUP_LABEL;
+  var QUIZ=window.EVA_QUIZ;
+  
+  /* 主分類 -> sub nav：入口再多都收得埋 */
+  
+  
   var groupOf={},lastInGroup={};
   Object.keys(GROUPS).forEach(function(g){
     lastInGroup[g]=GROUPS[g][0][0];
@@ -232,14 +237,50 @@
     setTimeout(function(){ el.classList.remove('flash'); },1800);
   }
 
-  /* ---------- 劇透開關 ---------- */
-  document.querySelectorAll('details.chapter .body, #tl article p, #a-endings table, #a-themes .card p, .term .why')
+  /* ---------- 劇透開關 ----------
+     遮罩：結局、死亡、伏筆揭曉、真相、後期劇情；
+     不遮：基本設定、角色表面介紹、集數／章節標題、非劇透內容。
+     以 data-i18n key 判定，與語言無關，八語一致。 */
+  document.querySelectorAll('details.chapter .body, #tl article p, #a-endings table, #a-themes .card p, .term > p, #view-manga table')
     .forEach(function(el){ el.classList.add('spoil'); });
+  /* 人物：核心傷口／作用、關係網、關鍵抉擇、版本差異遮罩；表面介紹不遮 */
+  var SPOIL_DT={'pp.dtWound':1,'pp.dtCore':1,'pp.dtRel':1,'pp.dtChoice':1,'pp.dtVer':1};
   document.querySelectorAll('.person dt').forEach(function(dt){
-    if(/核心傷口|核心作用|關鍵抉擇|版本差異/.test(dt.textContent)){
+    var span=dt.querySelector('[data-i18n]');
+    if(span&&SPOIL_DT[span.getAttribute('data-i18n')]){
       var dd=dt.nextElementSibling;
       if(dd) dd.classList.add('spoil');
     }
+  });
+  /* 選擇性遮罩：含結局／死亡／真相／後期劇情的段落（key 清單） */
+  var SPOIL_KEYS={};
+  [
+    /* 首頁：一句話補完說明、輪迴解讀、結局圖注、薰身份圖注 */
+    'home.oneLine','home.oneLineLead','home.vLoopP','home.vLoopCap','home.vTvCap','home.vReCap','home.galKaworu',
+    /* 逐集：第 14–26 話簡介與圖注（後期劇情）；標題不遮，第 1–13 話簡介不遮 */
+    'ep14.main','ep14.cap','ep15.main','ep15.cap','ep16.main','ep16.cap','ep17.main','ep17.cap',
+    'ep18.main','ep18.cap','ep19.main','ep19.cap','ep20.main','ep20.cap','ep21.main','ep21.cap',
+    'ep22.main','ep22.cap','ep23.main','ep23.cap','ep24.main','ep24.cap','ep25.main','ep25.cap',
+    'ep26.main','ep26.cap','ep.gal4',
+    /* 圖鑑：含真相／結局的簡介（基本使徒、機體、組織、地點介紹不遮） */
+    'cx.lead','cx.bardiel.desc','cx.arael.desc','cx.armisael.desc','cx.tabris.desc','cx.lilith.desc',
+    'cx.unit01.desc','cx.unit02.desc','cx.unit03.desc','cx.mp.desc','cx.mark06.desc','cx.unit13.desc',
+    'cx.seele.desc','cx.wille.desc','cx.terminal.desc','cx.lcl.desc','cx.village.desc',
+    /* 人物：揭示身份的角色行與一句話；配角速覽正文 */
+    'pp.rei.role','pp.kaworu.role','pp.yui.role','pp.misato.role',
+    'pp.rei.one','pp.kaworu.one','pp.yui.one',
+    'sup.ritsuko.body','sup.kaji.body','sup.fuyutsuki.body','sup.toji.body','sup.kensuke.body','sup.keel.body',
+    /* 漫畫：死亡改動、結局一句話、結局圖注（對照表已整表遮罩） */
+    'mg.007','mg.013','mg.gal2','mg.gal4',
+    /* 幕後：結局語氣、真相段落、死亡場面（製作背景不遮） */
+    'bh.004','bh.017','bh.042','bh.046','bh.058',
+    /* 解析：深度重溫路線（詞彙定義與主題、結局表已遮罩） */
+    'an.092','an.093','an.094','an.095','an.096','an.097'
+  ].forEach(function(k){ SPOIL_KEYS[k]=1; });
+  document.querySelectorAll('[data-i18n]').forEach(function(el){
+    if(!SPOIL_KEYS[el.getAttribute('data-i18n')]) return;
+    var block=el.closest('p,li,figcaption,dd,td');
+    (block||el).classList.add('spoil');
   });
   var spoilBtn=document.getElementById('spoilToggle');
   var spoilLabel=document.getElementById('spoilLabel');
@@ -396,16 +437,46 @@
     svg.setAttribute('viewBox','0 0 '+W+' '+H);
     while(svg.firstChild) svg.removeChild(svg.firstChild);
     edgeEls=[];nodeEls={};
-    var pos={};
-    Object.keys(NODES).forEach(function(id){ pos[id]=NODES[id][graphMode]; });
+    /* 圖層次序：連線（最底）→ 人名節點 → 關係標籤（最頂） */
+    var edgesLayer=document.createElementNS(NS,'g'); edgesLayer.setAttribute('class','glayer-edges');
+    var nodesLayer=document.createElementNS(NS,'g'); nodesLayer.setAttribute('class','glayer-nodes');
+    var labelsLayer=document.createElementNS(NS,'g'); labelsLayer.setAttribute('class','glayer-labels');
+    svg.appendChild(edgesLayer); svg.appendChild(nodesLayer); svg.appendChild(labelsLayer);
+    /* 先計每個藥丸節點嘅實際幾何，連線端點先可以縮到節點邊緣 */
+    var geom={};
+    Object.keys(NODES).forEach(function(id){
+      var n=NODES[id],p=NODES[id][graphMode];
+      var nw=Math.max(60,estTextW(t(n.label),15)+30),nh=n.main?48:42;
+      nw=Math.min(nw,W-8);
+      geom[id]={nw:nw,nh:nh,
+        cx:Math.max(nw/2+2,Math.min(W-nw/2-2,p[0])),
+        cy:Math.max(nh/2+2,Math.min(H-nh/2-2,p[1]))};
+    });
+    /* 由節點中心沿方向到藥丸（stadium）邊緣嘅距離，再加 2px 空隙 */
+    function pillEdgeDist(gm,ux,uy){
+      var hw=gm.nw/2,hh=gm.nh/2,seg=Math.max(0,hw-hh);
+      var lo=0,hi=hw+hh;
+      for(var i=0;i<28;i++){
+        var mid=(lo+hi)/2,px=ux*mid,py=uy*mid;
+        var qx=Math.max(-seg,Math.min(seg,px));
+        var d=Math.sqrt((px-qx)*(px-qx)+py*py);
+        if(d<=hh) lo=mid; else hi=mid;
+      }
+      return lo+2;
+    }
     EDGES.forEach(function(e){
-      var a=pos[e[0]],b=pos[e[1]];
+      var ga=geom[e[0]],gb=geom[e[1]];
+      var a=[ga.cx,ga.cy],b=[gb.cx,gb.cy];
       var g=document.createElementNS(NS,'g'); g.setAttribute('class','gedge');
       g.dataset.a=e[0]; g.dataset.b=e[1]; g.dataset.key=e[2];
+      var edx=b[0]-a[0],edy=b[1]-a[1],elen=Math.sqrt(edx*edx+edy*edy)||1;
+      var ux=edx/elen,uy=edy/elen;
+      var da=pillEdgeDist(ga,ux,uy),db=pillEdgeDist(gb,-ux,-uy);
       var line=document.createElementNS(NS,'line');
-      line.setAttribute('x1',a[0]);line.setAttribute('y1',a[1]);
-      line.setAttribute('x2',b[0]);line.setAttribute('y2',b[1]);
+      line.setAttribute('x1',a[0]+ux*da);line.setAttribute('y1',a[1]+uy*da);
+      line.setAttribute('x2',b[0]-ux*db);line.setAttribute('y2',b[1]-uy*db);
       g.appendChild(line);
+      edgesLayer.appendChild(g);
       /* 標籤：中點沿線 t 處＋垂直偏移，底板包住，clamp 喺畫布內 */
       var label=t(e[2]),fs=12.5;
       var lines=wrapLabel(label,wide?168:104,fs);
@@ -431,16 +502,16 @@
         tx.textContent=l;
         lg.appendChild(tx);
       });
-      g.appendChild(lg);
-      svg.appendChild(g);edgeEls.push(g);
+      var gl=document.createElementNS(NS,'g'); gl.setAttribute('class','gedge glabel');
+      gl.dataset.a=e[0]; gl.dataset.b=e[1]; gl.dataset.key=e[2];
+      gl.appendChild(lg);
+      labelsLayer.appendChild(gl);
+      edgeEls.push({line:g,label:gl,a:e[0],b:e[1]});
     });
     Object.keys(NODES).forEach(function(id){
-      var n=NODES[id],p=pos[id];
+      var n=NODES[id],gm=geom[id];
       var label=t(n.label);
-      var nw=Math.max(60,estTextW(label,15)+30),nh=n.main?48:42;
-      nw=Math.min(nw,W-8);
-      var cx=Math.max(nw/2+2,Math.min(W-nw/2-2,p[0]));
-      var cy=Math.max(nh/2+2,Math.min(H-nh/2-2,p[1]));
+      var nw=gm.nw,nh=gm.nh,cx=gm.cx,cy=gm.cy;
       var g=document.createElementNS(NS,'g');
       g.setAttribute('class','gnode'+(n.main?' main':''));
       g.dataset.id=id;
@@ -452,7 +523,7 @@
       var tx2=document.createElementNS(NS,'text');
       tx2.setAttribute('x',cx);tx2.setAttribute('y',cy+1);
       tx2.textContent=label;
-      g.appendChild(rect);g.appendChild(tx2);svg.appendChild(g);nodeEls[id]=g;
+      g.appendChild(rect);g.appendChild(tx2);nodesLayer.appendChild(g);nodeEls[id]=g;
       g.addEventListener('click',function(ev){ ev.stopPropagation(); selectNode(id); });
       g.addEventListener('keydown',function(ev){
         if(ev.key==='Enter'||ev.key===' '){ ev.preventDefault(); selectNode(id); }
@@ -477,16 +548,18 @@
       nodeEls[k].classList.toggle('dim',!connected[k]);
       nodeEls[k].classList.toggle('sel',k===id);
     });
-    edgeEls.forEach(function(g){
-      var hot=g.dataset.a===id||g.dataset.b===id;
-      g.classList.toggle('hot',hot);
-      g.classList.toggle('dim',!hot);
-      if(hot) svg.appendChild(g); /* 標籤置頂，唔俾節點遮住 */
+    edgeEls.forEach(function(ed){
+      var hot=ed.a===id||ed.b===id;
+      ed.line.classList.toggle('hot',hot);
+      ed.line.classList.toggle('dim',!hot);
+      ed.label.classList.toggle('hot',hot);
+      ed.label.classList.toggle('dim',!hot);
+      /* 唔再 appendChild 置頂：圖層已保證連線喺節點之下、標籤喺最頂 */
     });
     var lis=rels.map(function(r){
       return '<li><button data-node="'+r.other+'"><b>'+esc(t(NODES[r.other].label))+'</b><span>'+esc(t(r.label))+'</span></button></li>';
     }).join('');
-    ginfo.innerHTML='<h3>'+esc(t(n.label))+'</h3><p>'+esc(t(n.desc))+'</p><ul>'+lis+'</ul>'+
+    ginfo.innerHTML='<h3>'+esc(t(n.label))+'</h3><div class="spoil"><p>'+esc(t(n.desc))+'</p><ul>'+lis+'</ul></div>'+
       (n.person?'<button class="go-person" data-person="'+n.person+'">'+esc(t('ui.graphGoPerson',{name:t(n.label)}))+'</button>'
                :'<p>'+esc(t('ui.graphSupporting'))+'</p>');
     ginfo.querySelectorAll('button[data-node]').forEach(function(b){
@@ -515,7 +588,7 @@
 
 
   /* ---------- EVA 小測驗 ---------- */
-  var QUIZ=window.EVA_QUIZ;
+  
   var quizCat='mix',quizLv=0,quizShuffle=false,quizList=[],quizIdx=0,quizScore=0,quizAnswered=false;
   var quizBody=document.getElementById('quizbody');
   var quizProg=document.getElementById('quizprog');

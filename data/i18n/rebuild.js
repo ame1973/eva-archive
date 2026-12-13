@@ -71,14 +71,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "L’incident de l’Unité-03 se répète — mais Asuka est dedans cette fois. Gendo utilise à nouveau le système Dummy, et Shinji rompt avec lui et part à nouveau."
  ],
  "r1.b4": [
-  "第十使徒攻入，真嗣為救被吞噬的麗回來，爆發出「就算世界如何，我要救麗」的覺醒，初號機神化，引發近第三次衝擊。渚薰從月球降下，用朗基努斯之槍制止。",
-  "第十使徒攻入，真嗣為救被吞噬嘅麗返嚟，爆發出「就算世界點都好，我要救麗」嘅覺醒，初號機神化，引發近第三次衝擊。渚薰從月球降下，用朗基努斯之槍制止。",
-  "第十使徒攻入，真嗣为救被吞噬的丽回来，爆发出“就算世界如何，我要救丽”的觉醒，初号机神化，引发近第三次冲击。渚薰从月球降下，用朗基努斯之枪制止。",
-  "The Tenth Angel attacks; Shinji returns to save the devoured Rei and awakens with “I don’t care what happens to the world — I will save Rei.” Unit-01 becomes godlike and triggers Near Third Impact, until Kaworu descends from the Moon and stops it with the Spear of Longinus.",
-  "第10使徒が攻め込み、シンジは呑まれたレイを救うために戻り、「世界がどうなってもいい、綾波を救う」と覚醒する。初号機は神化してニアサードインパクトを引き起こし、月から降りた渚カヲルがロンギヌスの槍で止める。",
-  "제10사도가 공격합니다. 신지는 먹힌 레이를 구하러 돌아와 “세상이 어떻게 되든 상관없어 — 레이를 구하겠어”라며 각성합니다. 초호기는 신처럼 변해 니어 서드 임팩트를 일으키고, 달에서 내려온 카오루가 롱기누스의 창으로 멈춥니다.",
-  "El Décimo Ángel ataca; Shinji vuelve para salvar a la Rei devorada y despierta con «No me importa lo que le pase al mundo: salvaré a Rei». La Unidad-01 se vuelve como un dios y desencadena el Near Third Impact, hasta que Kaworu desciende de la Luna y lo detiene con la Lanza de Longinus.",
-  "Le Dixième Ange attaque ; Shinji revient sauver la Rei dévorée et s’éveille avec « Peu importe ce qui arrive au monde — je sauverai Rei ». L’Unité-01 devient divine et déclenche le Near Third Impact, jusqu’à ce que Kaworu descende de la Lune et l’arrête avec la Lance de Longinus."
+  "第十使徒攻入，真嗣為救被吞噬的麗回來，爆發出「就算世界如何，我要救麗」的覺醒，初號機神化，引發近第三次衝擊。渚薰從月球降下，用卡西烏斯之槍制止。",
+  "第十使徒攻入，真嗣為救被吞噬嘅麗返嚟，爆發出「就算世界點都好，我要救麗」嘅覺醒，初號機神化，引發近第三次衝擊。渚薰從月球降下，用卡西烏斯之槍制止。",
+  "第十使徒攻入，真嗣为救被吞噬的丽回来，爆发出“就算世界如何，我要救丽”的觉醒，初号机神化，引发近第三次冲击。渚薰从月球降下，用卡西乌斯之枪制止。",
+  "The Tenth Angel attacks; Shinji returns to save the devoured Rei and awakens with “I don’t care what happens to the world — I will save Rei.” Unit-01 becomes godlike and triggers Near Third Impact, until Kaworu descends from the Moon and stops it with the Spear of Cassius.",
+  "第10使徒が攻め込み、シンジは呑まれたレイを救うために戻り、「世界がどうなってもいい、綾波を救う」と覚醒する。初号機は神化してニアサードインパクトを引き起こし、月から降りた渚カヲルがカシウスの槍で止める。",
+  "제10사도가 공격합니다. 신지는 먹힌 레이를 구하러 돌아와 “세상이 어떻게 되든 상관없어 — 레이를 구하겠어”라며 각성합니다. 초호기는 신처럼 변해 니어 서드 임팩트를 일으키고, 달에서 내려온 카오루가 카시우스의 창으로 멈춥니다.",
+  "El Décimo Ángel ataca; Shinji vuelve para salvar a la Rei devorada y despierta con «No me importa lo que le pase al mundo: salvaré a Rei». La Unidad-01 se vuelve como un dios y desencadena el Casi Tercer Impacto, hasta que Kaworu desciende de la Luna y lo detiene con la Lanza de Casio.",
+  "Le Dixième Ange attaque ; Shinji revient sauver la Rei dévorée et s’éveille avec « Peu importe ce qui arrive au monde — je sauverai Rei ». L’Unité-01 devient divine et déclenche le Near Third Impact, jusqu’à ce que Kaworu descende de la Lune et l’arrête avec la Lance de Cassius."
  ],
  "r1.diffLabel": [
   "與 TV 版的關鍵差異",
@@ -136,7 +136,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "EVA 第 13 号机在地底拔出双枪：真嗣以为是修复世界，其实是陷阱。",
   "EVA-13 pulls the twin spears underground: Shinji believes he is repairing the world; it is a trap.",
   "地下で二本の槍を抜くEVA第13号機：シンジは世界を修復するつもりだったが、それは罠だった。",
-  "EVA-13이 지하의 쌍창을 뽑는다: 신지는 세상을 고친다고 믿지만, 함정이다.",
+  "13호기이 지하의 쌍창을 뽑는다: 신지는 세상을 고친다고 믿지만, 함정이다.",
   "La EVA-13 extrae las lanzas gemelas bajo tierra: Shinji cree estar reparando el mundo; es una trampa.",
   "L’EVA-13 arrache les lances jumelles sous terre : Shinji croit réparer le monde ; c’est un piège."
  ],
@@ -146,7 +146,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "13 号机剧照：在地底拔出双枪发出强光",
   "EVA-13 still: pulling the twin spears underground amid blazing light",
   "第13号機の劇中カット：地下で二本の槍を抜き、強い光を放つ",
-  "EVA-13 스틸: 타오르는 빛 속에서 지하의 쌍창을 뽑는다",
+  "13호기 스틸: 타오르는 빛 속에서 지하의 쌍창을 뽑는다",
   "Fotograma de la EVA-13: extrayendo las lanzas gemelas bajo tierra entre luz ardiente",
   "Image de l’EVA-13 : arrachant les lances jumelles sous terre dans une lumière ardente"
  ],
@@ -154,19 +154,19 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "真嗣被封印 14 年後醒來，發現美里、明日香成立 WILLE 對抗 NERV，自己頸上戴著爆炸頸環，被當成引發近第三次衝擊的罪人，沒有人肯解釋發生什麼事。",
   "真嗣被封印 14 年後醒來，發現美里、明日香成立 WILLE 對抗 NERV，自己頸上戴住爆炸頸環，被當成引發近第三次衝擊嘅罪人，冇人肯解釋發生咩事。",
   "真嗣被封印 14 年后醒来，发现美里、明日香成立 WILLE 对抗 NERV，自己颈上戴着爆炸颈环，被当成引发近第三次冲击的罪人，没有人肯解释发生什么事。",
-  "Shinji wakes after 14 years sealed away to find Misato and Asuka have founded Wille to fight Nerv. He wears an explosive choker, is treated as the culprit behind Near Third Impact, and nobody will explain anything.",
-  "シンジは14年封印された後に目覚め、ミサトとアスカがNERVに対抗するヴィレを結成していたことを知る。首には爆発するチョーカー、ニアサードインパクトの犯人扱いで、誰も説明してくれない。",
+  "Shinji wakes after 14 years sealed away to find Misato and Asuka have founded WILLE to fight NERV. He wears an explosive choker, is treated as the culprit behind Near Third Impact, and nobody will explain anything.",
+  "シンジは14年封印された後に目覚め、ミサトとアスカがネルフに対抗するヴィレを結成していたことを知る。首には爆発するチョーカー、ニアサードインパクトの犯人扱いで、誰も説明してくれない。",
   "신지는 14년간 봉인된 채 있다 깨어나, 미사토와 아스카가 네르프와 싸우기 위해 빌레를 세웠음을 알게 됩니다. 폭발 목걸이를 차고 니어 서드 임팩트의 주범으로 취급받으며, 아무도 설명해 주지 않습니다.",
-  "Shinji despierta tras 14 años sellado y descubre que Misato y Asuka han fundado Wille para luchar contra Nerv. Lleva un collar explosivo, es tratado como el culpable del Near Third Impact y nadie le explica nada.",
+  "Shinji despierta tras 14 años sellado y descubre que Misato y Asuka han fundado Wille para luchar contra Nerv. Lleva un collar explosivo, es tratado como el culpable del Casi Tercer Impacto y nadie le explica nada.",
   "Shinji se réveille après 14 ans scellé et découvre que Misato et Asuka ont fondé Wille pour combattre Nerv. Il porte un collier explosif, est traité comme le coupable du Near Third Impact, et personne ne lui explique rien."
  ],
  "r2.b2": [
   "他被「麗（暫稱）」帶回 NERV，源堂只給他一個任務：與渚薰一起駕駛 EVA 第 13 號機，去地底拔出兩支槍「修復世界」。",
   "佢被「麗（暫稱）」帶回 NERV，源堂只俾佢一個任務：同渚薰一齊駕駛 EVA 第 13 號機，去地底拔出兩支槍「修復世界」。",
   "他被“丽（暂称）”带回 NERV，源堂只给他一个任务：与渚薰一起驾驶 EVA 第 13 号机，去地底拔出两支枪“修复世界”。",
-  "“Rei (provisional name)” takes him back to Nerv, where Gendo gives him one mission: pilot EVA-13 with Kaworu and pull the two spears underground to “repair the world.”",
-  "「レイ（仮称）」にNERVへ連れ戻され、ゲンドウから与えられた任務は一つ——渚カヲルとEVA第13号機に乗り、地下の二本の槍を抜いて「世界を修復」すること。",
-  "‘레이(가칭)’가 그를 네르프로 데려가고, 겐도는 임무 하나를 줍니다. 카오루와 함께 EVA-13을 조종해 지하의 창 두 개를 뽑아 ‘세상을 고치라’는 것입니다.",
+  "“Rei (provisional name)” takes him back to NERV, where Gendo gives him one mission: pilot EVA-13 with Kaworu and pull the two spears underground to “repair the world.”",
+  "「レイ（仮称）」にネルフへ連れ戻され、ゲンドウから与えられた任務は一つ——渚カヲルとEVA第13号機に乗り、地下の二本の槍を抜いて「世界を修復」すること。",
+  "‘레이(가칭)’가 그를 네르프로 데려가고, 겐도는 임무 하나를 줍니다. 카오루와 함께 13호기을 조종해 지하의 창 두 개를 뽑아 ‘세상을 고치라’는 것입니다.",
   "«Rei (nombre provisional)» lo lleva de vuelta a Nerv, donde Gendo le da una misión: pilotar la EVA-13 con Kaworu y extraer las dos lanzas bajo tierra para «reparar el mundo».",
   "« Rei (nom provisoire) » le ramène à Nerv, où Gendo lui donne une mission : piloter l’EVA-13 avec Kaworu et arracher les deux lances sous terre pour « réparer le monde »."
  ],
@@ -314,8 +314,8 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "真嗣主動坐上初號機，不是打仗，是去與父親對話。WILLE 與 NERV 最終決戰，美里以犧牲完成救贖。",
   "真嗣主動坐上初號機，唔係打仗，係去同父親對話。WILLE 同 NERV 最終決戰，美里以犧牲完成救贖。",
   "真嗣主动坐上初号机，不是打仗，是去与父亲对话。WILLE 与 NERV 最终决战，美里以牺牲完成救赎。",
-  "Shinji boards Unit-01 of his own will — not to fight, but to talk with his father. Wille and Nerv fight their final battle, and Misato completes her redemption through sacrifice.",
-  "シンジは自らの意思で初号機に乗る。戦うためではなく、父と話すために。ヴィレとNERVの最終決戦の中、ミサトは犠牲によって救済を果たす。",
+  "Shinji boards Unit-01 of his own will — not to fight, but to talk with his father. WILLE and NERV fight their final battle, and Misato completes her redemption through sacrifice.",
+  "シンジは自らの意思で初号機に乗る。戦うためではなく、父と話すために。ヴィレとネルフの最終決戦の中、ミサトは犠牲によって救済を果たす。",
   "신지는 자기 의지로 초호기에 오릅니다 — 싸우기 위해서가 아니라 아버지와 이야기하기 위해서입니다. 빌레와 네르프는 최후의 전투를 벌이고, 미사토는 희생으로 구원을 완성합니다.",
   "Shinji sube a la Unidad-01 por voluntad propia, no para luchar, sino para hablar con su padre. Wille y Nerv libran su batalla final, y Misato completa su redención mediante el sacrificio.",
   "Shinji monte dans l’Unité-01 de sa propre volonté — non pour se battre, mais pour parler à son père. Wille et Nerv livrent leur bataille finale, et Misato achève sa rédemption par le sacrifice."
@@ -397,7 +397,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Still from Evangelion: 1.0 — the blue octahedral Angel Ramiel hovering over Tokyo-3 at night",
   "『序』のカット：夜の第3新東京市の上に浮かぶ青い八面体の第6の使徒",
   "《에반게리온: 서》 장면: 밤 제3신도쿄시 위에 뜬 파란 팔면체 사도 라미엘",
-  "Fotograma de Evangelion: 1.0: el Ángel octaédrico azul Ramiel flotando sobre Tokyo-3 de noche",
+  "Fotograma de Evangelion: 1.0: el Ángel octaédrico azul Ramiel flotando sobre Tokio-3 de noche",
   "Image d’Evangelion : 1.0 — l’Ange octaédrique bleu Ramiel planant sur Tokyo-3 la nuit"
  ],
  "rb.gal2": [
@@ -411,14 +411,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Ha — Asuka Shikinami et l’Unité-02"
  ],
  "rb.gal2alt": [
-  "新劇場版破劇照：明日香站在紅色貳號機肩上",
-  "新劇場版破劇照：明日香企喺紅色貳號機膊頭上",
-  "新剧场版破剧照：明日香站在红色二号机肩上",
-  "Still from Evangelion: 2.0 — Asuka standing on the shoulder of the red Unit-02",
-  "『破』のカット：赤い2号機の肩に立つアスカ",
-  "《에반게리온: 파》 장면: 붉은 2호기 어깨에 선 아스카",
-  "Fotograma de Evangelion: 2.0: Asuka de pie sobre el hombro de la Unidad-02 roja",
-  "Image d’Evangelion : 2.0 — Asuka debout sur l’épaule de l’Unité-02 rouge"
+  "新劇場版《破》劇照：明日香在貳號機駕駛艙內，神情自信",
+  "新劇場版《破》劇照：明日香喺貳號機駕駛艙入面，神情自信",
+  "新剧场版《破》剧照：明日香在二号机驾驶舱内，神情自信",
+  "Still from Evangelion: 2.0 — Asuka confident inside Unit-02’s Entry Plug",
+  "『破』のカット：2号機のエントリープラグの中で自信に満ちたアスカ",
+  "《에반게리온: 파》 장면: 2호기 엔트리 플러그 안에서 자신감 넘치는 아스카",
+  "Fotograma de Evangelion: 2.0: Asuka segura dentro del Entry Plug de la Unidad-02",
+  "Image d’Evangelion : 2.0 — Asuka confiante dans l’Entry Plug de l’Unité-02"
  ],
  "rb.gal3": [
   "《Q》・真嗣與薰的四手聯彈",
@@ -447,7 +447,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Thrice — the people of Village-3",
   "『シン・エヴァ』・第3村の人々",
   "신극장판 — 제3마을 사람들",
-  "Thrice: la gente de Village-3",
+  "Thrice: la gente de Villa-3",
   "Thrice — les gens de Village-3"
  ],
  "rb.gal4alt": [
@@ -457,7 +457,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Still from Evangelion: 3.0+1.0 — the people of Village-3 gathered by the water",
   "『シン・エヴァ』のカット：水辺に集まる第3村の人々",
   "《신 에반게리온 극장판》 장면: 물가 모인 제3마을 사람들",
-  "Fotograma de Evangelion: 3.0+1.0: la gente de Village-3 reunida junto al agua",
+  "Fotograma de Evangelion: 3.0+1.0: la gente de Villa-3 reunida junto al agua",
   "Image d’Evangelion : 3.0+1.0 — les gens de Village-3 rassemblés près de l’eau"
  ],
  "rb.tableH": [
@@ -761,14 +761,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>Misato montre ses cartes tôt :</b> elle emmène Shinji voir Lilith dans Terminal Dogma et explique les Anges, la Complémentarité et pourquoi ils se battent. Le Shinji TV l’apprend bien plus tard ; ici lui — et le public — savent plus tôt ce qu’il protège, ce qui donne du poids à ses choix ultérieurs."
  ],
  "rb.jo.s3": [
-  "<b>屋島作戰：</b>全日本停電供電、初號機用陽電子炮狙擊雷天使，麗駕零號機捨身擋下粒子炮。場面規模是全片高潮，但真正的高潮在戰後：真嗣哭著說「不要再說自己可有可無」，麗回了一句「笑一下吧」——兩個人第一次互相靠近。",
-  "<b>屋島作戰：</b>全日本停電供電、初號機用陽電子炮狙擊雷天使，麗駕零號機捨身擋下粒子炮。場面規模係全片高潮，但真正嘅高潮喺戰後：真嗣喊住講「唔好再講自己可有可無」，麗回咗一句「笑下啦」——兩個人第一次互相靠近。",
-  "<b>屋岛作战：</b>全日本停电供电、初号机用阳电子炮狙击雷天使，丽驾零号机舍身挡下粒子炮。场面规模是全片高潮，但真正的高潮在战后：真嗣哭着说“不要再说自己可有可无”，丽回了一句“笑一下吧”——两个人第一次互相靠近。",
-  "<b>Operation Yashima:</b> all Japan blacks out to power the positron rifle; Rei shields Shinji from Ramiel's particle beam with Unit-00. The spectacle peaks here, but the real climax comes after: Shinji, in tears, tells Rei not to say she is replaceable, and she answers, “Why don't you try smiling?” — the first time either of them reaches for the other.",
-  "<b>ヤシマ作戦：</b>日本中の電力を集めた陽電子砲で第6の使徒を狙撃し、レイが0号機で粒子砲を受ける。規模は本作最大だが、本当の山場は戦後だ。泣くシンジの「代わりはいない」に対し、レイが「笑えばいいと思うよ」と返す。二人が初めて近づく瞬間である。",
-  "<b>야시마 작전:</b> 일본 전역이 정전해 양전자 소총에 전력을 공급하고 레이가 영호기로 라미엘 입자 빔에서 신지를 방패한다. 스펙터클은 여기서 정점에 이르지만 진짜 절정은 그 뒤다. 신지가 눈물로 레이에게 대체 가능하다고 말하지 말라고 하고 그녀는 「웃어 보지 않을래?」라고 답한다. 둘 중 누구든 처음 상대에게 손을 뻗는 순간.",
-  "<b>Operación Yashima:</b> todo Japón se apaga para alimentar el rifle de positrones; Rei escuda a Shinji del rayo de partículas de Ramiel con la Unidad-00. El espectáculo culmina aquí, pero el verdadero clímax viene después: Shinji, en lágrimas, dice a Rei que no diga que es reemplazable, y ella responde «¿por qué no intentas sonreír?», la primera vez que cualquiera de los dos tiende la mano al otro.",
-  "<b>Opération Yashima :</b> tout le Japon s’éteint pour alimenter le fusil à positrons ; Rei protège Shinji du faisceau de particules de Ramiel avec l’Unité-00. Le spectacle culmine ici, mais le vrai climax vient après : Shinji, en larmes, dit à Rei de ne pas dire qu’elle est remplaçable, et elle répond « pourquoi n’essaies-tu pas de sourire ? » — la première fois que l’un ou l’autre tend la main à l’autre."
+  "<b>屋島作戰：</b>全日本停電供電、初號機用陽電子炮狙擊雷天使，麗駕零號機捨身擋下粒子炮。場面規模是全片高潮，但真正的高潮在戰後：麗說自己不知道這種時候該做什麼表情，真嗣哭著說「笑一下吧」，麗第一次微笑——兩個人第一次互相靠近。",
+  "<b>屋島作戰：</b>全日本停電供電、初號機用陽電子炮狙擊雷天使，麗駕零號機捨身擋下粒子炮。場面規模係全片高潮，但真正嘅高潮喺戰後：麗話自己唔知呢啲時候應該做咩表情，真嗣喊住講「笑下啦」，麗第一次微笑——兩個人第一次互相靠近。",
+  "<b>屋岛作战：</b>全日本停电供电、初号机用阳电子炮狙击雷天使，丽驾零号机舍身挡下粒子炮。场面规模是全片高潮，但真正的高潮在战后：丽说自己不知道这种时候该做什么表情，真嗣哭着说“笑一下吧”，丽第一次微笑——两个人第一次互相靠近。",
+  "<b>Operation Yashima:</b> all Japan blacks out to power the positron rifle; Rei shields Shinji from Ramiel's particle beam with Unit-00. The spectacle peaks here, but the real climax comes after: Rei says she does not know what face to make at a time like this, Shinji tells her through tears, “Why don't you try smiling?”, and Rei smiles for the first time — the first time either of them reaches for the other.",
+  "<b>ヤシマ作戦：</b>日本中の電力を集めた陽電子砲で第6の使徒を狙撃し、レイが0号機で粒子砲を受ける。規模は本作最大だが、本当の山場は戦後だ。レイが「こういうとき、どんな顔をすればいいのか分からない」と言うと、シンジが泣きながら「笑えばいいと思うよ」と答え、レイが初めて微笑む。二人が初めて近づく瞬間である。",
+  "<b>야시마 작전:</b> 일본 전역이 정전해 양전자 소총에 전력을 공급하고 레이가 영호기로 라미엘 입자 빔에서 신지를 방패한다. 스펙터클은 여기서 정점에 이르지만 진짜 절정은 그 뒤다. 레이가 이런 때 어떤 표정을 지어야 할지 모르겠다고 하자 신지가 눈물로 「웃어 보지 않을래?」라고 말하고, 레이가 처음으로 미소 짓는다. 둘 중 누구든 처음 상대에게 손을 뻗는 순간.",
+  "<b>Operación Yashima:</b> todo Japón se apaga para alimentar el rifle de positrones; Rei escuda a Shinji del rayo de partículas de Ramiel con la Unidad-00. El espectáculo culmina aquí, pero el verdadero clímax viene después: Rei dice que no sabe qué cara poner en un momento así, Shinji le dice entre lágrimas «¿por qué no intentas sonreír?» y Rei sonríe por primera vez, la primera vez que cualquiera de los dos tiende la mano al otro.",
+  "<b>Opération Yashima :</b> tout le Japon s’éteint pour alimenter le fusil à positrons ; Rei protège Shinji du faisceau de particules de Ramiel avec l’Unité-00. Le spectacle culmine ici, mais le vrai climax vient après : Rei dit qu’elle ne sait pas quelle expression faire dans un moment pareil, Shinji lui dit en larmes « pourquoi n’essaies-tu pas de sourire ? » et Rei sourit pour la première fois — la première fois que l’un ou l’autre tend la main à l’autre."
  ],
  "rb.jo.s4": [
   "<b>月面上的薰：</b>片尾彩蛋，渚薰在月球上醒來，望著地球說期待與碇真嗣見面。TV 版要到第 24 話才出場的人，第一部就露面——明示這不是原封不動的重拍，薰的戲份將會完全不同。",
@@ -944,21 +944,21 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>參號機事件：</b>明日香自願擔任參號機測試駕駛員，機體被使徒污染，源堂啟動傀儡系統，初號機親手捏碎插入栓。TV 版受害的是東治；新劇場版換成明日香，傷害直接落在真嗣最親近的人身上——他怒斥父親、離開 NERV，父子關係徹底破裂。",
   "<b>參號機事件：</b>明日香自願做參號機測試駕駛員，機體俾使徒污染，源堂啟動傀儡系統，初號機親手捏碎插入栓。TV 版受害嘅係東治；新劇場版換成明日香，傷害直接落喺真嗣最親近嘅人身上——佢怒斥父親、離開 NERV，父子關係徹底破裂。",
   "<b>三号机事件：</b>明日香自愿担任三号机测试驾驶员，机体被使徒污染，源堂启动傀儡系统，初号机亲手捏碎插入栓。TV 版受害的是东治；新剧场版换成明日香，伤害直接落在真嗣最亲近的人身上——他怒斥父亲、离开 NERV，父子关系彻底破裂。",
-  "<b>The Unit-03 incident:</b> Asuka volunteers as test pilot; the Eva is infected by an Angel, Gendo activates the Dummy System, and Unit-01 crushes the entry plug in its hand. In the TV series the victim is Toji; here it is Asuka, so the harm lands on the person closest to Shinji. He denounces his father and leaves NERV — the father-son bond breaks completely.",
+  "<b>The Unit-03 incident:</b> Asuka volunteers as test pilot; the Eva is infected by an Angel, Gendo activates the Dummy System, and Unit-01 crushes the Entry Plug in its hand. In the TV series the victim is Toji; here it is Asuka, so the harm lands on the person closest to Shinji. He denounces his father and leaves NERV — the father-son bond breaks completely.",
   "<b>3号機事件：</b>アスカがテストパイロットに志願し、使徒に侵食された3号機を、ゲンドウの起動したダミーシステムの初号機がエントリープラグごと握り潰す。TV版の被害者はトウジだが、新劇場版ではアスカだ。傷はシンジに最も近い人へ届き、彼は父を糾弾してネルフを去る。",
   "<b>3호기 사건:</b> 아스카가 테스트 파일럿을 자원하고 에바가 사도에게 감염되며 겐도가 더미 시스템을 활성화해 초호기가 손으로 엔트리 플러그를 짓누른다. TV 시리즈 피해자는 토지지만 여기서는 아스카여서 해가 신지에게 가장 가까운 사람에게 닿는다. 그는 아버지를 비난하고 네르프를 떠나 부자 유대가 완전히 끊어진다.",
   "<b>El incidente de la Unidad-03:</b> Asuka se ofrece como piloto de prueba; el Eva es infectado por un Ángel, Gendo activa el Sistema Dummy, y la Unidad-01 aplasta el Entry Plug en su mano. En la serie de TV la víctima es Toji; aquí es Asuka, así que el daño cae en la persona más cercana a Shinji. Denuncia a su padre y deja NERV: el vínculo padre-hijo se rompe por completo.",
   "<b>L’incident de l’Unité-03 :</b> Asuka se porte volontaire comme pilote d’essai ; l’Eva est infecté par un Ange, Gendo active le Système Dummy, et l’Unité-01 écrase l’Entry Plug dans sa main. Dans la série TV la victime est Toji ; ici c’est Asuka, donc le mal frappe la personne la plus proche de Shinji. Il dénonce son père et quitte la NERV — le lien père-fils se brise complètement."
  ],
  "rb.ha.s4": [
-  "<b>「把麗還給我」：</b>力天使吞噬麗與零號機，真嗣回到戰場，第一次不是被命令、而是自己說出「我想救麗」。初號機覺醒、擬似神化，硬生生從使徒核心拉出麗——同時引發近第三次衝擊。英雄時刻與災難是同一件事，這是《破》最殘酷也最重要的一筆。",
-  "<b>「將麗還俾我」：</b>力天使吞噬麗同零號機，真嗣返到戰場，第一次唔係俾人命令、而係自己講出「我想救麗」。初號機覺醒、擬似神化，硬生生由使徒核心拉出麗——同時引發近第三次衝擊。英雄時刻同災難係同一件事，呢個係《破》最殘酷亦最重要嘅一筆。",
-  "<b>“把丽还给我”：</b>力天使吞噬丽与零号机，真嗣回到战场，第一次不是被命令、而是自己说出“我想救丽”。初号机觉醒、拟似神化，硬生生从使徒核心拉出丽——同时引发近第三次冲击。英雄时刻与灾难是同一件事，这是《破》最残酷也最重要的一笔。",
-  "<b>“Give Rei back”:</b> Zeruel devours Rei and Unit-00; Shinji returns to the battlefield and, for the first time, acts not on orders but on his own words: he wants to save Rei. Unit-01 awakens into a pseudo-evolved form and tears her from the Angel's core — triggering Near Third Impact. The heroic moment and the catastrophe are the same event; it is Ha's cruelest and most important stroke.",
+  "<b>「把麗還給我」：</b>第十使徒吞噬麗與零號機，真嗣回到戰場，第一次不是被命令、而是自己說出「我想救麗」。初號機覺醒、擬似神化，硬生生從使徒核心拉出麗——同時引發近第三次衝擊。英雄時刻與災難是同一件事，這是《破》最殘酷也最重要的一筆。",
+  "<b>「將麗還俾我」：</b>第十使徒吞噬麗同零號機，真嗣返到戰場，第一次唔係俾人命令、而係自己講出「我想救麗」。初號機覺醒、擬似神化，硬生生由使徒核心拉出麗——同時引發近第三次衝擊。英雄時刻同災難係同一件事，呢個係《破》最殘酷亦最重要嘅一筆。",
+  "<b>“把丽还给我”：</b>第十使徒吞噬丽与零号机，真嗣回到战场，第一次不是被命令、而是自己说出“我想救丽”。初号机觉醒、拟似神化，硬生生从使徒核心拉出丽——同时引发近第三次冲击。英雄时刻与灾难是同一件事，这是《破》最残酷也最重要的一笔。",
+  "<b>“Give Rei back”:</b> The Tenth Angel devours Rei and Unit-00; Shinji returns to the battlefield and, for the first time, acts not on orders but on his own words: he wants to save Rei. Unit-01 awakens into a pseudo-evolved form and tears her from the Angel's core — triggering Near Third Impact. The heroic moment and the catastrophe are the same event; it is Ha's cruelest and most important stroke.",
   "<b>「綾波を返せ」：</b>第10の使徒がレイと0号機を取り込み、シンジは戦場へ戻る。命令ではなく「レイを助けたい」と自分の言葉で動くのは初めてだ。覚醒した初号機は擬似シン化し、使徒のコアからレイを引き出す――同時にニア・サードインパクトが始まる。英雄的瞬間と災厄が同一であることが『破』の最も残酷で重要な一筆だ。",
-  "<b>「레이를 돌려줘」:</b> 제르엘이 레이와 영호기를 먹자 신지는 전장으로 돌아와 처음으로 명령이 아닌 자기 말로 행동한다. 레이를 구하고 싶다. 초호기는 유사 진화 형태로 각성해 사도 코어에서 그녀를 찢어내며 니어 서드 임팩트를 일으킨다. 영웅적 순간과 재앙은 같은 사건으로 파의 가장 잔혹하고 중요한 한 수다.",
-  "<b>«Devuelve a Rei»:</b> Zeruel devora a Rei y la Unidad-00; Shinji vuelve al campo de batalla y, por primera vez, actúa no por órdenes sino por sus propias palabras: quiere salvar a Rei. La Unidad-01 despierta en forma pseudoevolucionada y la arranca del núcleo del Ángel, provocando el Casi Tercer Impacto. El momento heroico y la catástrofe son el mismo evento; es el golpe más cruel e importante de Ha.",
-  "<b>« Rends Rei » :</b> Zeruel dévore Rei et l’Unité-00 ; Shinji revient sur le champ de bataille et, pour la première fois, agit non sur ordres mais selon ses propres mots : il veut sauver Rei. L’Unité-01 s’éveille en forme pseudo-évoluée et l’arrache du noyau de l’Ange — déclenchant le Near Third Impact. Le moment héroïque et la catastrophe sont le même événement ; c’est le coup le plus cruel et important de Ha."
+  "<b>「레이를 돌려줘」:</b> 제10사도가 레이와 영호기를 먹자 신지는 전장으로 돌아와 처음으로 명령이 아닌 자기 말로 행동한다. 레이를 구하고 싶다. 초호기는 유사 진화 형태로 각성해 사도 코어에서 그녀를 찢어내며 니어 서드 임팩트를 일으킨다. 영웅적 순간과 재앙은 같은 사건으로 파의 가장 잔혹하고 중요한 한 수다.",
+  "<b>«Devuelve a Rei»:</b> El Décimo Ángel devora a Rei y la Unidad-00; Shinji vuelve al campo de batalla y, por primera vez, actúa no por órdenes sino por sus propias palabras: quiere salvar a Rei. La Unidad-01 despierta en forma pseudoevolucionada y la arranca del núcleo del Ángel, provocando el Casi Tercer Impacto. El momento heroico y la catástrofe son el mismo evento; es el golpe más cruel e importante de Ha.",
+  "<b>« Rends Rei » :</b> Le Dixième Ange dévore Rei et l’Unité-00 ; Shinji revient sur le champ de bataille et, pour la première fois, agit non sur ordres mais selon ses propres mots : il veut sauver Rei. L’Unité-01 s’éveille en forme pseudo-évoluée et l’arrache du noyau de l’Ange — déclenchant le Near Third Impact. Le moment héroïque et la catastrophe sont le même événement ; c’est le coup le plus cruel et important de Ha."
  ],
  "rb.ha.f1": [
   "<b>薰的槍：</b>片尾薰駕六號機從月球降下，用槍貫穿初號機，硬生生止住近第三次衝擊，並說「今次一定要令你幸福」。「今次」二字是全系列最大的謎：他經歷過幾多次？官方從未明言輪迴是設定，這句話的解讀留給觀眾。",
@@ -1044,7 +1044,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "新劇場版破劇照：明日香在駕駛艙內",
   "新劇場版破劇照：明日香喺駕駛艙入面",
   "新剧场版破剧照：明日香在驾驶舱内",
-  "Still from Evangelion: 2.0 — Asuka in the entry plug",
+  "Still from Evangelion: 2.0 — Asuka in the Entry Plug",
   "『破』のカット：エントリープラグのアスカ",
   "《에반게리온: 파》 장면: 엔트리 플러그 속 아스카",
   "Fotograma de Evangelion: 2.0: Asuka en el Entry Plug",
@@ -1167,7 +1167,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>Asuka's eyepatch, Mari's ease:</b> Asuka wears an eyepatch and a shorter fuse; Mari treats Shinji as casually as ever. Their fourteen years go unexplained until Village-3 and the final battle in Thrice — Q's refusal to explain is a deliberate debt.",
   "<b>アスカの眼帯とマリの余裕：</b>アスカは眼帯をつけ、気性はさらに荒い。マリはシンジにいつも通り接する。二人の14年は説明されず、『シン・エヴァ』の第3村と決戦で回収される。『Q』の「説明しない」は意図的な借りだ。",
   "<b>아스카 안대, 마리 여유:</b> 아스카는 안대를 쓰고 심지가 짧아졌으며 마리는 신지를 늘처럼 편하게 대한다. 그들의 14년은 신극장판 제3마을과 최종 전투까지 설명되지 않는다. Q 설명 거부는 의도된 빚이다.",
-  "<b>El parche de Asuka, la facilidad de Mari:</b> Asuka lleva parche y mecha más corta; Mari trata a Shinji tan casualmente como siempre. Sus catorce años quedan sin explicar hasta Village-3 y la batalla final en Thrice: la negativa de Q a explicar es una deuda deliberada.",
+  "<b>El parche de Asuka, la facilidad de Mari:</b> Asuka lleva parche y mecha más corta; Mari trata a Shinji tan casualmente como siempre. Sus catorce años quedan sin explicar hasta Villa-3 y la batalla final en Thrice: la negativa de Q a explicar es una deuda deliberada.",
   "<b>Le cache-œil d’Asuka, l’aisance de Mari :</b> Asuka porte un cache-œil et une mèche plus courte ; Mari traite Shinji aussi décontractée que toujours. Leurs quatorze ans restent inexpliqués jusqu’à Village-3 et la bataille finale dans Thrice — le refus de Q d’expliquer est une dette délibérée."
  ],
  "rb.q.v1": [
@@ -1277,7 +1277,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>Where it sits:</b> not just the tetralogy's ending but a farewell to Evangelion itself. Village-3's everyday life heals the characters first; the final battle then pays off every thread, and Shinji ends the world that needs Eva with his own hands. Nine years after Q, the answer earns the wait.",
   "<b>位置づけ：</b>4部作の結末にとどまらず、エヴァ全体への別れだ。第3村の日常で人物を癒やし、決戦で伏線を回収し、最後にシンジが「エヴァを必要とする世界」を自分の手で終わらせる。『Q』から9年待った答えに値する。",
   "<b>위치:</b> 4부작 결말만이 아닌 《에반게리온》 자체와의 작별. 제3마을 일상이 먼저 인물을 치유하고 최종 전투가 모든 줄기를 회수하며 신지가 자기 손으로 에바가 필요한 세계를 끝낸다. Q 뒤 9년, 답은 기다림 값을 한다.",
-  "<b>Dónde se sitúa:</b> no solo el final de la tetralogía sino una despedida del propio Evangelion. La vida cotidiana de Village-3 cura primero a los personajes; la batalla final paga luego cada hilo, y Shinji termina con sus propias manos el mundo que necesita Eva. Nueve años después de Q, la respuesta merece la espera.",
+  "<b>Dónde se sitúa:</b> no solo el final de la tetralogía sino una despedida del propio Evangelion. La vida cotidiana de Villa-3 cura primero a los personajes; la batalla final paga luego cada hilo, y Shinji termina con sus propias manos el mundo que necesita Eva. Nueve años después de Q, la respuesta merece la espera.",
   "<b>Où il se situe :</b> pas seulement la fin de la tétralogie mais un adieu à Evangelion lui-même. Le quotidien de Village-3 guérit d’abord les personnages ; la bataille finale paie ensuite chaque fil, et Shinji met fin de ses propres mains au monde qui a besoin d’Eva. Neuf ans après Q, la réponse mérite l’attente."
  ],
  "rb.thrice.s1": [
@@ -1297,7 +1297,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>Village-3:</b> Toji, Hikari and Kensuke are adults now, farming and raising a child; Rei Q learns to say thank you and goodbye; Shinji goes from refusing food to eating and speaking his mind. This battle-free hour is the gentlest and most important stretch of the franchise: healing comes not from Instrumentality's merging, but from everyday life among people.",
   "<b>第3村：</b>トウジ、ヒカリ、ケンスケは大人になり、畑を耕し子を育てる。レイ（暫称）は「ありがとう」と別れを覚え、シンジは拒食と崩壊から、食べ、自分の考えを言葉にできるようになる。戦闘のないこの1時間はシリーズで最も優しく重要な部分だ。癒やしは補完の融合ではなく、日常の人付き合いから来る。",
   "<b>제3마을:</b> 토지, 히카리, 켄스케는 이제 어른으로 농사짓고 아이를 키우며 레이 Q는 감사와 작별을 말하는 법을 배우고 신지는 음식 거부에서 먹고 속마음을 말하게 된다. 전투 없는 이 한 시간은 프랜차이즈에서 가장 부드럽고 중요하다. 치유는 보완 융합이 아닌 사람들 속 일상에서 온다.",
-  "<b>Village-3:</b> Toji, Hikari y Kensuke son adultos ahora, cultivando y criando un niño; Rei Q aprende a decir gracias y adiós; Shinji pasa de rechazar comida a comer y decir lo que piensa. Esta hora sin batallas es el tramo más suave e importante de la franquicia: la curación viene no de la fusión de la Complementación, sino de la vida cotidiana entre gente.",
+  "<b>Villa-3:</b> Toji, Hikari y Kensuke son adultos ahora, cultivando y criando un niño; Rei Q aprende a decir gracias y adiós; Shinji pasa de rechazar comida a comer y decir lo que piensa. Esta hora sin batallas es el tramo más suave e importante de la franquicia: la curación viene no de la fusión de la Complementación, sino de la vida cotidiana entre gente.",
   "<b>Village-3 :</b> Toji, Hikari et Kensuke sont adultes maintenant, cultivant et élevant un enfant ; Rei Q apprend à dire merci et au revoir ; Shinji passe de refuser la nourriture à manger et dire ce qu’il pense. Cette heure sans bataille est le tronçon le plus doux et important de la franchise : la guérison vient non de la fusion de la Complémentarité, mais du quotidien parmi les gens."
  ],
  "rb.thrice.s3": [

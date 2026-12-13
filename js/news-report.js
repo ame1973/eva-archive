@@ -1,4 +1,3 @@
-/* Latest-news category/region filter and correction-report dialog. */
 /* ===== 最新消息分類篩選 + 糾錯回報 ===== */
 (function(){
   function t(k,v){ return window.EVA_T?window.EVA_T(k,v):k; }
@@ -172,12 +171,17 @@
       });
     }else fail();
   });
-  document.getElementById('rpMail').addEventListener('click',function(){
+  document.getElementById('rpGithub').addEventListener('click',function(){
     var r=buildReport(); if(!r) return;
+    var title=t('rp.subject')+' '+t(TYPEKEYS[rpType])+'｜'+pageName(pageSel.value);
+    var body=r.text;
+    if(body.length>5500) body=body.slice(0,5500)+'\n'+t('rp.ghTrunc');
+    var url='https://github.com/ame1973/eva-archive/issues/new?title='+
+      encodeURIComponent(title)+'&body='+encodeURIComponent(body);
     var a=document.createElement('a');
-    a.href='mailto:?subject='+encodeURIComponent(t('rp.subject')+' '+t(TYPEKEYS[rpType]))+
-      '&body='+encodeURIComponent(r.text);
+    a.href=url; a.target='_blank'; a.rel='noopener';
     document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    statusEl.textContent=t('rp.ghOpened');
   });
   document.getElementById('rpSave').addEventListener('click',function(){
     var r=buildReport(); if(!r) return;

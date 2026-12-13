@@ -176,7 +176,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "EVA 整理站",
   "EVA Archive",
   "エヴァ整理サイト",
-  "EVA 동인 정리 사이트",
+  "EVA 정리 사이트",
   "EVA Archive",
   "EVA Archive"
  ],
@@ -664,11 +664,11 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有；本站為非官方整理站，僅供參考與評論用途。劇情整理以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，非官方設定。",
   "劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有；本站為非官方整理站，僅供參考與評論用途。劇情整理以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，非官方設定。",
   "剧照为各版本作品截图，版权属 khara／GAINAX 等原权利方所有；本站为非官方整理站，仅供参考与评论用途。剧情整理以公开播出／上映版本为准；标明“解读”之处属观众诠释，非官方设定。",
-  "Stills are screenshots from the respective works; rights belong to khara, GAINAX and other rights holders. This is an unofficial archive for reference and commentary only. Plot summaries follow the publicly broadcast / released versions; anything marked as interpretation is enthusiast reading, not official canon.",
+  "Stills are screenshots from the respective works; rights belong to khara, GAINAX and other rights holders. This is an unofficial archive for reference and commentary only. Plot summaries follow the publicly broadcast / released versions; anything marked as interpretation is audience reading, not official canon.",
   "劇中カットは各作品のスクリーンショットであり、権利はkhara／GAINAX等の権利者に帰属します。本サイトは非公式の整理サイトであり、参考・評論目的のみです。あらすじは公開・放送版に基づき、「解釈」と明記した箇所は公式設定ではなく視聴者の読みです。",
-  "스틸은 각 작품의 스크린샷이며, 권리는 khara, GAINAX 등 권리자에게 있습니다. 본 사이트는 참고와 평론을 위한 비공식 동인 정리 사이트입니다. 줄거리 정리는 공개 방송/개봉 버전을 기준으로 하며, ‘해석’으로 표시된 부분은 애호가의 해석일 뿐 공식 설정이 아닙니다.",
-  "Los fotogramas son capturas de las obras respectivas; los derechos pertenecen a khara, GAINAX y demás titulares. Este es un archivo de enthusiasts no oficial, solo con fines de referencia y comentario. Los resúmenes siguen las versiones emitidas/estrenadas públicamente; lo marcado como interpretación es lectura de enthusiasts, no canon oficial.",
-  "Les images sont des captures des œuvres respectives ; les droits appartiennent à khara, GAINAX et aux autres ayants droit. Ce site est un archive de enthusiasts non officiel, à titre de référence et de commentaire uniquement. Les résumés suivent les versions diffusées/sorties publiquement ; ce qui est marqué comme interprétation relève d’une lecture de enthusiasts, non du canon officiel."
+  "스틸은 각 작품의 스크린샷이며, 권리는 khara, GAINAX 등 권리자에게 있습니다. 본 사이트는 참고와 평론을 위한 비공식 정리 사이트입니다. 줄거리 정리는 공개 방송/개봉 버전을 기준으로 하며, ‘해석’으로 표시된 부분은 시청자의 해석일 뿐 공식 설정이 아닙니다.",
+  "Los fotogramas son capturas de las obras respectivas; los derechos pertenecen a khara, GAINAX y demás titulares. Este es un archivo no oficial, solo con fines de referencia y comentario. Los resúmenes siguen las versiones emitidas/estrenadas públicamente; lo marcado como interpretación es lectura del público, no canon oficial.",
+  "Les images sont des captures des œuvres respectives ; les droits appartiennent à khara, GAINAX et aux autres ayants droit. Ce site est une archive non officielle, à titre de référence et de commentaire uniquement. Les résumés suivent les versions diffusées/sorties publiquement ; ce qui est marqué comme interprétation relève d’une lecture du public, non du canon officiel."
  ],
  "ui.searchNone": [
   "找不到「{q}」。試試搜尋使徒名、集數（例如「第18話」）、台詞（例如「真噁心」）、歌曲（例如「宇多田」）或詞彙（例如「補完」）。",
@@ -1591,14 +1591,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Différences entre versions"
  ],
  "seg.behindTimeline": [
-  "時間線",
-  "時間線",
-  "时间线",
-  "Timeline",
-  "年表",
-  "타임라인",
-  "Cronología",
-  "Chronologie"
+  "劇情時間線",
+  "劇情時間線",
+  "剧情时间线",
+  "In-story timeline",
+  "作中年表",
+  "작중 타임라인",
+  "Cronología de la historia",
+  "Chronologie de l’histoire"
  ],
  "seg.tlTv": [
   "TV＋舊劇場版",
@@ -1851,14 +1851,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Équipe de production"
  ],
  "h.timeline": [
-  "時間線",
-  "時間線",
-  "时间线",
-  "Timeline",
-  "年表",
-  "타임라인",
-  "Cronología",
-  "Chronologie"
+  "劇情時間線",
+  "劇情時間線",
+  "剧情时间线",
+  "In-story timeline",
+  "作中年表",
+  "작중 타임라인",
+  "Cronología de la historia",
+  "Chronologie de l’histoire"
  ],
  "h.quiz": [
   "EVA 小測驗",
@@ -2537,7 +2537,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Hakone · Tokyo-3",
   "箱根・第3新東京市",
   "하코네 · 제3신도쿄시",
-  "Hakone · Tokyo-3",
+  "Hakone · Tokio-3",
   "Hakone · Tokyo-3"
  ],
  "seg.pilNagano": [
@@ -2751,14 +2751,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Signaler une erreur"
  ],
  "rp.lead": [
-  "發現內容有錯、譯文不順、連結失效？填好下面幾項，一鍵複製或以電郵寄出，方便站方逐項修正。回報只會在你按下複製或寄出時離開這部裝置。",
-  "發現內容有錯、譯文唔順、連結失效？填好下面幾項，一撳複製或者以電郵寄出，方便站方逐項修正。回報只會喺你撳複製或者寄出嗰陣離開呢部裝置。",
-  "发现内容有错、译文不顺、链接失效？填好下面几项，一键复制或以电邮寄出，方便站方逐项修正。回报只会在你按下复制或寄出时离开这部装置。",
-  "Spotted a mistake, an awkward translation or a dead link? Fill in the fields below and copy or email the report so it can be fixed item by item. Nothing leaves your device until you copy or send it.",
-  "内容の誤り、翻訳の違和感、リンク切れを見つけたら、以下を記入してコピーまたはメールで送ってください。コピー／送信するまで、内容が端末を離れることはありません。",
-  "실수, 어색한 번역, 끊긴 링크를 발견했는가? 아래 칸을 채우고 신고를 복사하거나 이메일해 항목별로 고칠 수 있게 하자. 복사하거나 보내기 전에는 기기를 떠나지 않는다.",
-  "¿Viste error, traducción torpe o enlace muerto? Completa campos abajo y copia o envía por email reporte para que se corrija punto por punto. Nada sale de tu dispositivo hasta que lo copias o envías.",
-  "Vous avez repéré erreur, traduction maladroite ou lien mort ? Remplissez champs ci-dessous et copiez ou envoyez par email rapport pour qu’il soit corrigé point par point. Rien ne quitte votre appareil avant que vous le copiiez ou envoyiez."
+  "發現內容有錯、譯文不順、連結失效？填好下面幾項（開啟前選取的文字會自動填入原文欄），按「在 GitHub Issues 提交」會在新分頁開啟已預填標題與內容的 Issue——提交需要 GitHub 帳號。沒有帳號時，可複製回報內容作後備。",
+  "發現內容有錯、譯文唔順、連結失效？填好下面幾項（開啟前選取嘅文字會自動填入原文欄），撳「喺 GitHub Issues 提交」會喺新分頁開啟已預填標題同內容嘅 Issue——提交需要 GitHub 帳號。冇帳號時，可以複製回報內容作後備。",
+  "发现内容有错、译文不顺、链接失效？填好下面几项（开启前选取的文字会自动填入原文栏），按「在 GitHub Issues 提交」会在新标签页开启已预填标题与内容的 Issue——提交需要 GitHub 账号。没有账号时，可复制回报内容作后备。",
+  "Spotted a mistake, an awkward translation or a dead link? Fill in the fields below (text selected before opening is filled in automatically) and choose “Submit via GitHub Issues” to open a pre-filled issue in a new tab — submitting requires a GitHub account. Without one, copy the report as a fallback.",
+  "内容の誤り、翻訳の違和感、リンク切れを見つけたら、以下を記入してください（開く前に選択したテキストは自動入力されます）。「GitHub Issuesで提出」を押すと入力済みIssueが新しいタブで開きます——提出にはGitHubアカウントが必要です。アカウントがない場合は報告をコピーして代替として使ってください。",
+  "실수, 어색한 번역, 끊긴 링크를 발견했는가? 아래 칸을 채우고(열기 전에 선택한 텍스트는 자동 입력된다) 「GitHub Issues로 제출」을 누르면 미리 채워진 Issue가 새 탭에서 열린다——제출에는 GitHub 계정이 필요하다. 계정이 없으면 신고를 복사해 후備로 쓸 것.",
+  "¿Viste un error, una traducción torpe o un enlace muerto? Completa los campos (el texto seleccionado antes de abrir se rellena solo) y elige «Enviar vía GitHub Issues» para abrir un issue ya completado en una pestaña nueva: enviarlo requiere una cuenta de GitHub. Sin cuenta, copia el reporte como alternativa.",
+  "Vous avez repéré une erreur, une traduction maladroite ou un lien mort ? Remplissez les champs (le texte sélectionné avant l’ouverture est rempli automatiquement) et choisissez « Envoyer via GitHub Issues » pour ouvrir une issue pré-remplie dans un nouvel onglet — l’envoi nécessite un compte GitHub. Sans compte, copiez le rapport en secours."
  ],
  "rp.type": [
   "回報類型",
@@ -2861,14 +2861,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "ex. Année guide épisode 6 est fausse ; devrait être…"
  ],
  "rp.copy": [
-  "複製回報內容",
-  "複製回報內容",
-  "复制回报内容",
-  "Copy report",
-  "報告をコピー",
-  "신고 복사",
-  "Copiar reporte",
-  "Copier rapport"
+  "複製回報內容（後備）",
+  "複製回報內容（後備）",
+  "复制回报内容（后备）",
+  "Copy report (fallback)",
+  "報告をコピー（代替）",
+  "신고 복사 (후備)",
+  "Copiar reporte (alternativa)",
+  "Copier rapport (secours)"
  ],
  "rp.copied": [
   "已複製，貼上即可寄出",
@@ -2971,14 +2971,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Décrivez problème, ou collez texte en question d’abord."
  ],
  "rp.subject": [
-  "【EVA 解析站糾錯回報】",
-  "【EVA 解析站糾錯回報】",
-  "【EVA 解析站纠错回报】",
-  "[EVA Analysis Site — Error Report]",
-  "【エヴァ解析サイト 訂正報告】",
-  "[EVA 애호가 아카이브 — 오류 신고]",
-  "[EVA Analysis Site — Error Report]",
-  "[EVA Analysis Site — Error Report]"
+  "【EVA 整理站糾錯回報】",
+  "【EVA 整理站糾錯回報】",
+  "【EVA 整理站纠错回报】",
+  "[EVA Archive — Error Report]",
+  "【エヴァ整理サイト 訂正報告】",
+  "[EVA 정리 사이트 — 오류 신고]",
+  "[EVA Archive — Error Report]",
+  "[EVA Archive — Error Report]"
  ],
  "rp.fType": [
   "類型",
@@ -3100,6 +3100,26 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Acerca de",
   "À propos"
  ],
+ "home.siteH": [
+  "關於本站的定位",
+  "關於本站嘅定位",
+  "关于本站的定位",
+  "What this site is",
+  "このサイトの位置づけ",
+  "이 사이트는 무엇인가",
+  "Qué es este sitio",
+  "Ce qu’est ce site"
+ ],
+ "home.siteP": [
+  "<b>非官方整理網站</b>，與 khara、GAINAX 等官方無關。",
+  "<b>非官方整理網站</b>，同 khara、GAINAX 等官方無關。",
+  "<b>非官方整理网站</b>，与 khara、GAINAX 等官方无关。",
+  "An <b>unofficial archive</b>, with no connection to khara, GAINAX or other official bodies.",
+  "<b>非公式の整理サイト</b>で、khara・GAINAX等の公式とは関係ありません。",
+  "<b>비공식 정리 사이트</b>로 카라, 가이낙스, 다른 공식 기관과 연결이 없다.",
+  "Un <b>archivo no oficial</b>, sin conexión con khara, GAINAX u otros organismos oficiales.",
+  "Une <b>archive non officielle</b>, sans connexion avec khara, GAINAX ou d’autres organismes officiels."
+ ],
  "nw.rAll": [
   "全部地區",
   "全部地區",
@@ -3206,8 +3226,598 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "EVA 整理站 — 首页",
   "EVA Archive — Home",
   "エヴァ整理サイト — ホーム",
-  "EVA 동인 정리 사이트 — 홈",
+  "EVA 정리 사이트 — 홈",
   "EVA Archive — Inicio",
   "EVA Archive — Accueil"
+ ],
+ "tl.ref.moons": [
+  "設定揭曉：TV 第 21 話・舊劇場版",
+  "設定揭曉：TV 第 21 話・舊劇場版",
+  "设定揭晓：TV 第 21 话・旧剧场版",
+  "Revealed in TV ep. 21 / original film",
+  "設定判明：TV第21話・旧劇場版",
+  "설정 공개: TV 21화・구극장판",
+  "Revelado en TV ep. 21 / film original",
+  "Révélé dans TV ép. 21 / film original"
+ ],
+ "tl.ref.2nd": [
+  "TV 第 12・21 話",
+  "TV 第 12・21 話",
+  "TV 第 12・21 话",
+  "TV eps. 12 & 21",
+  "TV第12・21話",
+  "TV 12・21화",
+  "TV eps. 12 y 21",
+  "TV ép. 12 et 21"
+ ],
+ "tl.ref.yui": [
+  "TV 第 16・20・21 話",
+  "TV 第 16・20・21 話",
+  "TV 第 16・20・21 话",
+  "TV eps. 16, 20 & 21",
+  "TV第16・20・21話",
+  "TV 16・20・21화",
+  "TV eps. 16, 20 y 21",
+  "TV ép. 16, 20 et 21"
+ ],
+ "tl.ref.angels": [
+  "TV 第 1–13 話",
+  "TV 第 1–13 話",
+  "TV 第 1–13 话",
+  "TV eps. 1–13",
+  "TV第1–13話",
+  "TV 1–13화",
+  "TV eps. 1–13",
+  "TV ép. 1–13"
+ ],
+ "tl.ref.eoe": [
+  "舊劇場版《Air／真心為你》",
+  "舊劇場版《Air／真心為你》",
+  "旧剧场版《Air／真心为你》",
+  "Original film: The End of Evangelion",
+  "旧劇場版『Air／まごころを、君に』",
+  "구극장판 《Air/진심을 너에게》",
+  "Film original: The End of Evangelion",
+  "Film original : The End of Evangelion"
+ ],
+ "tl.ref.rb2nd": [
+  "《序》・《終》回憶",
+  "《序》・《終》回憶",
+  "《序》・《终》回忆",
+  "1.0 / Thrice Upon a Time flashbacks",
+  "『序』・『シン・エヴァ』回想",
+  "《서》・《신 에반게리온》 회상",
+  "1.0 / Thrice Upon a Time (recuerdos)",
+  "1.0 / Thrice Upon a Time (souvenirs)"
+ ],
+ "tl.ref.rbHa": [
+  "《破》結尾",
+  "《破》結尾",
+  "《破》结尾",
+  "End of 2.0",
+  "『破』結末",
+  "《파》 결말",
+  "Final de 2.0",
+  "Fin de 2.0"
+ ],
+ "tl.ref.q": [
+  "《Q》",
+  "《Q》",
+  "《Q》",
+  "3.0",
+  "『Q』",
+  "《Q》",
+  "3.0",
+  "3.0"
+ ],
+ "tl.ref.thrice": [
+  "《終》後半",
+  "《終》後半",
+  "《终》后半",
+  "Thrice Upon a Time, second half",
+  "『シン・エヴァ』後半",
+  "《신 에반게리온》 후반",
+  "Thrice Upon a Time, segunda mitad",
+  "Thrice Upon a Time, seconde moitié"
+ ],
+ "tl.srcJo": [
+  "序",
+  "序",
+  "序",
+  "1.0",
+  "序",
+  "서",
+  "1.0",
+  "1.0"
+ ],
+ "tl.srcGap": [
+  "Q・終之間",
+  "Q・終之間",
+  "Q・终之间",
+  "Between 3.0 and Thrice",
+  "『Q』と『シン』の間",
+  "《Q》와 《신》 사이",
+  "Entre 3.0 y Thrice",
+  "Entre 3.0 et Thrice"
+ ],
+ "tl.pre.yr": [
+  "2000 之前",
+  "2000 之前",
+  "2000 之前",
+  "Before 2000",
+  "2000年以前",
+  "2000년 이전",
+  "Antes de 2000",
+  "Avant 2000"
+ ],
+ "tl.pre.ref": [
+  "TV 第 21 話回憶",
+  "TV 第 21 話回憶",
+  "TV 第 21 话回忆",
+  "TV ep. 21 flashback",
+  "TV第21話回想",
+  "TV 21화 회상",
+  "TV ep. 21 (recuerdo)",
+  "TV ép. 21 (souvenir)"
+ ],
+ "tl.pre.t": [
+  "死海文書、考察隊，與唯和源堂相遇",
+  "死海文書、考察隊，同唯和源堂相遇",
+  "死海文书、考察队，与唯和源堂相遇",
+  "The Dead Sea Scrolls, the expedition, Yui meets Gendo",
+  "死海文書、調査隊、ユイとゲンドウの出会い",
+  "사해문서, 탐사대, 유이와 겐도의 만남",
+  "Los Rollos del Mar Muerto, la expedición, Yui conoce a Gendo",
+  "Les manuscrits de la mer Morte, l’expédition, Yui rencontre Gendo"
+ ],
+ "tl.pre.p": [
+  "SEELE 掌握死海文書的預言，葛城博士的考察隊準備前往南極；大學時代的碇唯、源堂與冬月相遇，唯參與研究、源堂接近 SEELE。所有人後來的選擇——補完、逃避、守護——種子都在第二次衝擊之前已經埋下。",
+  "SEELE 掌握死海文書嘅預言，葛城博士嘅考察隊準備去南極；大學時代嘅碇唯、源堂同冬月相遇，唯參與研究、源堂接近 SEELE。所有人之後嘅選擇——補完、逃避、守護——種子喺第二次衝擊之前已經埋下。",
+  "SEELE 掌握死海文书的预言，葛城博士的考察队准备前往南极；大学时代的碇唯、源堂与冬月相遇，唯参与研究、源堂接近 SEELE。所有人后来的选择——补完、逃避、守护——种子都在第二次冲击之前已经埋下。",
+  "SEELE holds the Dead Sea Scrolls' prophecy; Dr Katsuragi's expedition prepares for Antarctica; university-era Yui, Gendo and Fuyutsuki meet, Yui joins the research and Gendo approaches SEELE. Every later choice — Instrumentality, running away, protecting — is seeded before Second Impact.",
+  "ゼーレは死海文書の予言を握り、葛城博士の調査隊は南極へ向かう準備を進める。大学時代の碇ユイ、ゲンドウ、冬月が出会い、ユイは研究に参加し、ゲンドウはゼーレに近づく。後のすべての選択——補完、逃避、守ること——の種はセカンドインパクト以前に蒔かれている。",
+  "SEELE는 사해문서의 예언을 쥐고, 카츠라기 박사의 탐사대는 남극행을 준비한다. 대학 시절 이카리 유이, 겐도, 후유츠키가 만나고 유이는 연구에 참여하며 겐도는 SEELE에 접근한다. 이후 모든 선택——보완, 도피, 지키는 것——의 씨앗은 세컨드 임팩트 전에 뿌려졌다.",
+  "SEELE posee la profecía de los Rollos del Mar Muerto; la expedición del Dr. Katsuragi se prepara para la Antártida; Yui, Gendo y Fuyutsuki se conocen en la universidad, Yui se une a la investigación y Gendo se acerca a SEELE. Toda elección posterior —Complementación, huir, proteger— se siembra antes del Segundo Impacto.",
+  "SEELE détient la prophétie des manuscrits de la mer Morte ; l’expédition du Dr Katsuragi prépare l’Antarctique ; Yui, Gendo et Fuyutsuki se rencontrent à l’université, Yui rejoint la recherche et Gendo approche SEELE. Tous les choix ultérieurs — Complémentarité, fuite, protection — sont semés avant le Second Impact."
+ ],
+ "tl.geh.yr": [
+  "2000–2004",
+  "2000–2004",
+  "2000–2004",
+  "2000–2004",
+  "2000–2004年",
+  "2000–2004",
+  "2000–2004",
+  "2000–2004"
+ ],
+ "tl.geh.ref": [
+  "TV 第 13・21 話",
+  "TV 第 13・21 話",
+  "TV 第 13・21 话",
+  "TV eps. 13 & 21",
+  "TV第13・21話",
+  "TV 13・21화",
+  "TV eps. 13 y 21",
+  "TV ép. 13 et 21"
+ ],
+ "tl.geh.t": [
+  "Gehirn 成立，EVA 與 MAGI 建造",
+  "Gehirn 成立，EVA 同 MAGI 建造",
+  "Gehirn 成立，EVA 与 MAGI 建造",
+  "Gehirn founded; the EVAs and MAGI are built",
+  "Gehirn設立、EVAとMAGIの建造",
+  "Gehirn 설립, EVA와 MAGI 건조",
+  "Se funda Gehirn; se construyen los EVA y MAGI",
+  "Fondation de Gehirn ; construction des EVA et de MAGI"
+ ],
+ "tl.geh.p": [
+  "第二次衝擊之後，研究機關 Gehirn 成立：赤木直子開發 MAGI 系統，碇唯參與 EVA 建造，第三新東京市與 GeoFront 同步興建。表面是防備使徒再來，實際上 SEELE 與源堂各自的補完計劃，都在這段時間成形。",
+  "第二次衝擊之後，研究機關 Gehirn 成立：赤木直子開發 MAGI 系統，碇唯參與 EVA 建造，第三新東京市同 GeoFront 同步興建。表面係防備使徒再來，實際上 SEELE 同源堂各自嘅補完計劃，都喺呢段時間成形。",
+  "第二次冲击之后，研究机关 Gehirn 成立：赤木直子开发 MAGI 系统，碇唯参与 EVA 建造，第三新东京市与 GeoFront 同步兴建。表面是防备使徒再来，实际上 SEELE 与源堂各自的补完计划，都在这段时间成形。",
+  "After Second Impact the research body Gehirn is founded: Naoko Akagi develops the MAGI system, Yui Ikari helps build the EVAs, and Tokyo-3 and the Geofront rise alongside. Officially it is defence against the Angels' return; in fact SEELE's and Gendo's rival Instrumentality plans both take shape in these years.",
+  "セカンドインパクト後、研究機関Gehirnが設立される。赤木ナオコがMAGIシステムを開発し、碇ユイがEVA建造に参加し、第三新東京市とジオフロントが並行して建設される。表向きは使徒再来への防衛だが、実際にはゼーレとゲンドウそれぞれの補完計画がこの時期に形作られる。",
+  "세컨드 임팩트 후 연구 기관 Gehirn이 설립된다. 아카기 나오코가 MAGI 시스템을 개발하고 이카리 유이가 EVA 건조에 참여하며 제3신도쿄시와 지오프런트가 함께 건설된다. 표면적으로는 사도 재래에 대한 방어지만 실제로는 SEELE와 겐도 각자의 보완 계획이 이 시기에 형성된다.",
+  "Tras el Segundo Impacto se funda el organismo de investigación Gehirn: Naoko Akagi desarrolla el sistema MAGI, Yui Ikari ayuda a construir los EVA, y Tokio-3 y el Geofront se levantan en paralelo. Oficialmente es defensa ante el regreso de los Ángeles; en realidad, los planes rivales de Complementación de SEELE y Gendo toman forma en estos años.",
+  "Après le Second Impact, l’organisme de recherche Gehirn est fondé : Naoko Akagi développe le système MAGI, Yui Ikari participe à la construction des EVA, et Tokyo-3 et le Géofront s’élèvent en parallèle. Officiellement, c’est une défense contre le retour des Anges ; en réalité, les plans d’Complémentarité rivaux de SEELE et de Gendo prennent forme pendant ces années."
+ ],
+ "tl.nerv.yr": [
+  "2010",
+  "2010",
+  "2010",
+  "2010",
+  "2010年",
+  "2010",
+  "2010",
+  "2010"
+ ],
+ "tl.nerv.ref": [
+  "TV 第 21 話",
+  "TV 第 21 話",
+  "TV 第 21 话",
+  "TV ep. 21",
+  "TV第21話",
+  "TV 21화",
+  "TV ep. 21",
+  "TV ép. 21"
+ ],
+ "tl.nerv.t": [
+  "第一位麗與直子之死，Gehirn 改組 NERV",
+  "第一位麗同直子之死，Gehirn 改組 NERV",
+  "第一位丽与直子之死，Gehirn 改组 NERV",
+  "The first Rei, Naoko's death, Gehirn becomes NERV",
+  "最初のレイとナオコの死、Gehirnがネルフへ改組",
+  "첫 번째 레이와 나오코의 죽음, Gehirn이 NERV로 개편",
+  "La primera Rei, la muerte de Naoko, Gehirn se convierte en Nerv",
+  "La première Rei, la mort de Naoko, Gehirn devient la Nerv"
+ ],
+ "tl.nerv.p": [
+  "赤木直子殺死年幼的第一位麗之後自殺；Gehirn 隨即改組為特務機關 NERV，源堂坐上司令之位，麗的備用身體在地底培養。研究機關變成軍事組織——2015 年的舞台，在這一年全部搭好。",
+  "赤木直子殺死年幼嘅第一位麗之後自殺；Gehirn 隨即改組為特務機關 NERV，源堂坐上司令之位，麗嘅備用身體喺地底培養。研究機關變成軍事組織——2015 年嘅舞台，喺呢一年全部搭好。",
+  "赤木直子杀死年幼的第一位丽之后自杀；Gehirn 随即改组为特务机关 NERV，源堂坐上司令之位，丽的备用身体在地底培养。研究机关变成军事组织——2015 年的舞台，在这一年全部搭好。",
+  "Naoko Akagi kills the young first Rei, then herself; Gehirn is promptly reorganised into the special agency NERV, Gendo takes the commander's seat, and Rei's spare bodies are grown underground. A research body becomes a military organisation — the stage for 2015 is fully set this year.",
+  "赤木ナオコは幼い最初のレイを殺した後、自殺する。Gehirnは直ちに特務機関ネルフへ改組され、ゲンドウが司令の座に就き、レイの予備の身体が地下で培養される。研究機関が軍事組織になる——2015年の舞台はこの年にすべて整う。",
+  "아카기 나오코는 어린 첫 번째 레이를 죽인 뒤 자살한다. Gehirn은 곧 특무 기관 NERV로 개편되고 겐도가 사령관 자리에 앉으며 레이의 예비 신체가 지하에서 배양된다. 연구 기관이 군사 조직이 된다——2015년의 무대는 이 해에 모두 갖춰진다.",
+  "Naoko Akagi mata a la joven primera Rei y luego se suicida; Gehirn se reorganiza enseguida como la agencia especial Nerv, Gendo ocupa el puesto de comandante y los cuerpos de repuesto de Rei se cultivan bajo tierra. Un organismo de investigación se vuelve organización militar: el escenario de 2015 queda montado este año.",
+  "Naoko Akagi tue la jeune première Rei, puis se suicide ; Gehirn est aussitôt réorganisé en agence spéciale Nerv, Gendo prend le siège de commandant et les corps de rechange de Rei sont cultivés sous terre. Un organisme de recherche devient une organisation militaire — la scène de 2015 est entièrement montée cette année-là."
+ ],
+ "tl.late.yr": [
+  "2015 後半",
+  "2015 後半",
+  "2015 后半",
+  "Late 2015",
+  "2015年後半",
+  "2015 후반",
+  "Finales de 2015",
+  "Fin 2015"
+ ],
+ "tl.late.ref": [
+  "TV 第 14–24 話",
+  "TV 第 14–24 話",
+  "TV 第 14–24 话",
+  "TV eps. 14–24",
+  "TV第14–24話",
+  "TV 14–24화",
+  "TV eps. 14–24",
+  "TV ép. 14–24"
+ ],
+ "tl.late.t": [
+  "真相逐層揭開：地底、參號機、麗與薰",
+  "真相逐層揭開：地底、參號機、麗同薰",
+  "真相逐层揭开：地底、参号机、丽与薰",
+  "The truth peels open: the depths, Unit-03, Rei and Kaworu",
+  "真相が剥がれる：地下、3号機、レイとカヲル",
+  "진실이 벗겨진다: 지하, 3호기, 레이와 카오루",
+  "La verdad se desvela: las profundidades, la Unidad-03, Rei y Kaworu",
+  "La vérité se dévoile : les profondeurs, l’Unité-03, Rei et Kaworu"
+ ],
+ "tl.late.p": [
+  "加持帶美里潛入地底見到莉莉絲；東治在參號機事件重傷截肢；初號機生啖力天使取得 S² 機關；明日香被鳥天使攻心崩潰；麗自爆救真嗣，複製人的真相揭曉；加持被殺；最後使徒渚薰登場，又死在真嗣手上。幾個月內，所有人一起跌到底。",
+  "加持帶美里潛入地底見到莉莉絲；東治喺參號機事件重傷截肢；初號機生啖力天使取得 S² 機關；明日香被鳥天使攻心崩潰；麗自爆救真嗣，複製人嘅真相揭曉；加持被殺；最後使徒渚薰登場，又死喺真嗣手上。幾個月內，所有人一齊跌到底。",
+  "加持带美里潜入地底见到莉莉丝；东治在参号机事件重伤截肢；初号机生啖力天使取得 S² 机关；明日香被鸟天使攻心崩溃；丽自爆救真嗣，复制人的真相揭晓；加持被杀；最后使徒渚薰登场，又死在真嗣手上。几个月内，所有人一起跌到底。",
+  "Kaji takes Misato down to see Lilith; Toji is maimed in the Unit-03 incident; Unit-01 devours Zeruel and takes its S² engine; Arael breaks Asuka's mind; Rei self-destructs to save Shinji and the clone truth comes out; Kaji is killed; the final Angel, Kaworu, arrives — and dies by Shinji's hand. Within months, everyone hits bottom together.",
+  "加持はミサトを地下へ連れてリリスを見せる。トウジは3号機事件で重傷を負い脚を失う。初号機はゼルエルを捕食してS²機関を得る。アラエルがアスカの心を壊す。レイはシンジを救って自爆し、複製体の真相が明らかになる。加持は殺され、最後の使徒カヲルが現れてシンジの手で死ぬ。数か月で全員が一緒に底へ落ちる。",
+  "카지는 미사토를 지하로 데려가 릴리스를 보여준다. 토지는 3호기 사건에서 중상을 입고 다리를 잃는다. 초호기는 제르엘을 포식해 S² 기관을 얻는다. 아라엘은 아스카의 마음을 무너뜨린다. 레이는 신지를 구하고 자폭하며 복제체의 진실이 드러난다. 카지는 살해되고 마지막 사도 카오루가 나타나 신지의 손에 죽는다. 몇 달 안에 모두가 함께 바닥으로 떨어진다.",
+  "Kaji lleva a Misato a ver a Lilith; Toji queda mutilado en el incidente de la Unidad-03; la Unidad-01 devora a Zeruel y obtiene su motor S²; Arael rompe la mente de Asuka; Rei se autodestruye para salvar a Shinji y sale la verdad de los clones; Kaji es asesinado; el último Ángel, Kaworu, llega y muere a manos de Shinji. En meses, todos tocan fondo juntos.",
+  "Kaji emmène Misato voir Lilith ; Toji est mutilé dans l’incident de l’Unité-03 ; l’Unité-01 dévore Zeruel et prend son moteur S² ; Arael brise l’esprit d’Asuka ; Rei s’autodétruit pour sauver Shinji et la vérité des clones éclate ; Kaji est tué ; le dernier Ange, Kaworu, arrive — et meurt de la main de Shinji. En quelques mois, tout le monde touche le fond ensemble."
+ ],
+ "tl.tvend.yr": [
+  "2015 年末",
+  "2015 年末",
+  "2015 年末",
+  "End of 2015",
+  "2015年末",
+  "2015년 말",
+  "Final de 2015",
+  "Fin 2015"
+ ],
+ "tl.tvend.ref": [
+  "TV 第 25–26 話",
+  "TV 第 25–26 話",
+  "TV 第 25–26 话",
+  "TV eps. 25–26",
+  "TV第25–26話",
+  "TV 25–26화",
+  "TV eps. 25–26",
+  "TV ép. 25–26"
+ ],
+ "tl.tvend.t": [
+  "內心的補完：「恭喜你」",
+  "內心嘅補完：「恭喜你」",
+  "内心的补完：「恭喜你」",
+  "Instrumentality inside the mind: “Congratulations”",
+  "心の中の補完：「おめでとう」",
+  "마음속 보완: 「축하해」",
+  "La Complementación interior: «Felicidades»",
+  "L’Complémentarité intérieure : « Félicitations »"
+ ],
+ "tl.tvend.p": [
+  "補完啟動，真嗣在意識空間被所有人輪流質問，最後明白自己的價值不需要他人定義——全員拍手：「恭喜你。」外面世界發生甚麼事完全沒有交代；這兩話與舊劇場版同時發生，是同一結局的內心面。",
+  "補完啟動，真嗣喺意識空間被所有人輪流質問，最後明白自己嘅價值唔需要他人定義——全員拍手：「恭喜你。」外面世界發生乜嘢完全冇交代；呢兩話同舊劇場版同時發生，係同一結局嘅內心面。",
+  "补完启动，真嗣在意识空间被所有人轮流质问，最后明白自己的价值不需要他人定义——全员拍手：「恭喜你。」外面世界发生什么事完全没有交代；这两话与旧剧场版同时发生，是同一结局的内心面。",
+  "Instrumentality begins; in a space of consciousness everyone questions Shinji in turn, until he understands his worth needs no one else's definition — applause: “Congratulations.” The outside world is never shown; these episodes run alongside the original film, the inner face of the same ending.",
+  "補完が始まり、シンジは意識の空間で全員から順に問い詰められ、自分の価値は他人に定義される必要がないと悟る——拍手と「おめでとう」。外の世界は一切描かれない。この2話は旧劇場版と同時進行し、同じ結末の内面である。",
+  "보완이 시작되고 신지는 의식 공간에서 모두에게 차례로 질문받으며 자신의 가치는 타인이 정의할 필요가 없음을 깨닫는다——박수와 「축하해」. 바깥세상은 전혀 보여주지 않는다. 이 두 화는 구극장판과 동시에 일어나며 같은 결말의 내면이다.",
+  "Comienza la Complementación; en un espacio de conciencia todos interrogan a Shinji por turnos, hasta que entiende que su valor no necesita la definición de nadie: aplausos, «Felicidades». El mundo exterior nunca se muestra; estos episodios transcurren a la vez que el film original, la cara interior del mismo final.",
+  "L’Complémentarité commence ; dans un espace de conscience, chacun interroge Shinji à tour de rôle, jusqu’à ce qu’il comprenne que sa valeur n’a pas besoin de la définition des autres — applaudissements : « Félicitations ». Le monde extérieur n’est jamais montré ; ces épisodes se déroulent en parallèle du film original, la face intérieure de la même fin."
+ ],
+ "tl.rbbuild.yr": [
+  "2000–2015",
+  "2000–2015",
+  "2000–2015",
+  "2000–2015",
+  "2000–2015年",
+  "2000–2015",
+  "2000–2015",
+  "2000–2015"
+ ],
+ "tl.rbbuild.ref": [
+  "《破》・《終》回憶",
+  "《破》・《終》回憶",
+  "《破》・《终》回忆",
+  "2.0 / Thrice flashbacks",
+  "『破』・『シン』回想",
+  "《파》・《신》 회상",
+  "2.0 / Thrice (recuerdos)",
+  "2.0 / Thrice (souvenirs)"
+ ],
+ "tl.rbbuild.t": [
+  "各國建造 EVA，真希波與唯、源堂的舊識",
+  "各國建造 EVA，真希波同唯、源堂嘅舊識",
+  "各国建造 EVA，真希波与唯、源堂的旧识",
+  "Nations build EVAs; Mari's old ties to Yui and Gendo",
+  "各国がEVAを建造、マリとユイ・ゲンドウの旧知",
+  "각국이 EVA 건조, 마리와 유이・겐도의 옛 인연",
+  "Las naciones construyen EVA; los viejos lazos de Mari con Yui y Gendo",
+  "Les nations construisent des EVA ; les anciens liens de Mari avec Yui et Gendo"
+ ],
+ "tl.rbbuild.p": [
+  "新版的 EVA 由 NERV 各支部與各國分工建造，駕駛員選拔與封印柱遍布世界。真希波年輕時已經認識唯與源堂，要到《終》才揭曉；月球上建造的 Mark.06 與棺材裡的薰，都暗示這個世界背後還有更長的歷史。",
+  "新版嘅 EVA 由 NERV 各支部同各國分工建造，駕駛員選拔同封印柱遍布世界。真希波年輕時已經認識唯同源堂，要到《終》先揭曉；月球上建造嘅 Mark.06 同棺材入面嘅薰，都暗示呢個世界背後仲有更長嘅歷史。",
+  "新版的 EVA 由 NERV 各支部与各国分工建造，驾驶员选拔与封印柱遍布世界。真希波年轻时已经认识唯与源堂，要到《终》才揭晓；月球上建造的 Mark.06 与棺材里的薰，都暗示这个世界背后还有更长的历史。",
+  "In Rebuild the EVAs are built across NERV branches and nations, with pilot selection and sealing pillars worldwide. Mari knew Yui and Gendo when young — revealed only in Thrice Upon a Time; Mark.06 built on the Moon and Kaworu in his coffin both hint at a longer history behind this world.",
+  "新版のEVAはネルフ各支部と各国が分担して建造し、パイロット選抜と封印柱が世界中に広がる。マリは若い頃からユイとゲンドウを知っており、『シン・エヴァ』で明かされる。月で建造されたMark.06と棺の中のカヲルは、この世界の背後に長い歴史があることを示す。",
+  "신극장판의 EVA는 NERV 각 지부와 각국이 나누어 건조하고 파일럿 선발과 봉인 기둥이 세계에 퍼져 있다. 마리는 젊을 때부터 유이와 겐도를 알았으며 《신 에반게리온》에서 드러난다. 달에서 건조된 Mark.06과 관 속의 카오루는 이 세계 뒤에 더 긴 역사가 있음을 암시한다.",
+  "En Rebuild los EVA se construyen entre ramas de Nerv y naciones, con selección de pilotos y pilares de sellado por todo el mundo. Mari conocía a Yui y Gendo de joven —se revela en Thrice Upon a Time—; el Mark.06 construido en la Luna y Kaworu en su ataúd insinúan una historia más larga tras este mundo.",
+  "Dans Rebuild, les EVA sont construits par les branches de la Nerv et les nations, avec sélection de pilotes et piliers de scellement dans le monde entier. Mari connaissait Yui et Gendo jeune — révélé dans Thrice Upon a Time ; le Mark.06 construit sur la Lune et Kaworu dans son cercueil suggèrent une histoire plus longue derrière ce monde."
+ ],
+ "tl.jo.yr": [
+  "2015 前後",
+  "2015 前後",
+  "2015 前后",
+  "Around 2015",
+  "2015年前後",
+  "2015년 전후",
+  "Hacia 2015",
+  "Vers 2015"
+ ],
+ "tl.jo.ref": [
+  "《序》",
+  "《序》",
+  "《序》",
+  "1.0",
+  "『序』",
+  "《서》",
+  "1.0",
+  "1.0"
+ ],
+ "tl.jo.t": [
+  "使徒來襲與屋島作戰，薰在月球醒來",
+  "使徒來襲同屋島作戰，薰喺月球醒來",
+  "使徒来袭与屋岛作战，薰在月球醒来",
+  "The Angels attack, Operation Yashima, Kaworu wakes on the Moon",
+  "使徒襲来とヤシマ作戦、カヲルが月で目覚める",
+  "사도 습격과 야시마 작전, 카오루가 달에서 깨어난다",
+  "Los Ángeles atacan, Operación Yashima, Kaworu despierta en la Luna",
+  "Les Anges attaquent, opération Yashima, Kaworu s’éveille sur la Lune"
+ ],
+ "tl.jo.p": [
+  "真嗣被召回第三新東京市，第一次駕駛初號機；麗的微笑與屋島作戰大致重演 TV 開頭。片尾渚薰在月球的棺材裡醒來，說出「第三個少年」——新版由第一部結尾就表明，這不是單純重拍。",
+  "真嗣被召回第三新東京市，第一次駕駛初號機；麗嘅微笑同屋島作戰大致重演 TV 開頭。片尾渚薰喺月球嘅棺材入面醒來，講出「第三個少年」——新版由第一部結尾就表明，呢個唔係單純重拍。",
+  "真嗣被召回第三新东京市，第一次驾驶初号机；丽的微笑与屋岛作战大致重演 TV 开头。片尾渚薰在月球的棺材里醒来，说出「第三个少年」——新版由第一部结尾就表明，这不是单纯重拍。",
+  "Shinji is summoned to Tokyo-3 and pilots Unit-01 for the first time; Rei's smile and Operation Yashima broadly replay the TV opening. In the final scene Kaworu wakes in a coffin on the Moon and speaks of “the third boy” — from the first film's end, Rebuild declares this is no simple remake.",
+  "シンジは第三新東京市に呼び戻され、初めて初号機に乗る。レイの微笑とヤシマ作戦はTV序盤をほぼ再演する。ラストで渚カヲルが月の棺の中で目覚め「三人目の少年」と語る——新版は第1作の終わりから、単なるリメイクではないと宣言する。",
+  "신지는 제3신도쿄시로 소환되어 처음 초호기에 탄다. 레이의 미소와 야시마 작전은 TV 초반을 거의 재연한다. 마지막에 나기사 카오루가 달의 관 속에서 깨어나 「세 번째 소년」을 말한다——신극장판은 첫 작품 끝부터 단순 리메이크가 아님을 선언한다.",
+  "Shinji es convocado a Tokio-3 y pilota la Unidad-01 por primera vez; la sonrisa de Rei y la Operación Yashima repiten en líneas generales el inicio de la TV. En la escena final Kaworu despierta en un ataúd en la Luna y habla del «tercer chico»: desde el final de la primera película, Rebuild declara que no es un simple remake.",
+  "Shinji est convoqué à Tokyo-3 et pilote l’Unité-01 pour la première fois ; le sourire de Rei et l’opération Yashima rejouent globalement le début TV. Dans la dernière scène, Kaworu s’éveille dans un cercueil sur la Lune et parle du « troisième garçon » — dès la fin du premier film, Rebuild déclare que ce n’est pas un simple remake."
+ ],
+ "tl.gap.yr": [
+  "近第三次衝擊後 14 年",
+  "近第三次衝擊後 14 年",
+  "近第三次冲击后 14 年",
+  "14 years after Near Third Impact",
+  "ニアサードインパクト後14年",
+  "니어 서드 임팩트 후 14년",
+  "14 años tras el Casi Tercer Impacto",
+  "14 ans après le Near Third Impact"
+ ],
+ "tl.gap.ref": [
+  "《Q》・《終》",
+  "《Q》・《終》",
+  "《Q》・《终》",
+  "3.0 / Thrice Upon a Time",
+  "『Q』・『シン・エヴァ』",
+  "《Q》・《신 에반게리온》",
+  "3.0 / Thrice Upon a Time",
+  "3.0 / Thrice Upon a Time"
+ ],
+ "tl.gap.t": [
+  "WILLE 成立，世界變成紅色荒原",
+  "WILLE 成立，世界變成紅色荒原",
+  "WILLE 成立，世界变成红色荒原",
+  "WILLE is founded; the world turns to red wasteland",
+  "ヴィレ設立、世界は赤い荒野へ",
+  "WILLE 설립, 세계는 붉은 황무지로",
+  "Se funda Wille; el mundo se vuelve páramo rojo",
+  "Fondation de Wille ; le monde devient un désert rouge"
+ ],
+ "tl.gap.p": [
+  "真嗣與初號機被封印的 14 年間：美里、律子、明日香成立 WILLE 對抗 NERV，NERV 總部變成源堂與冬月兩人守住的自動化要塞，倖存者在紅色荒原邊緣建起村莊，駕駛員的身體停止成長。真嗣醒來時，這一切已經是既定事實——沒人有空向他解釋。",
+  "真嗣同初號機被封印嘅 14 年間：美里、律子、明日香成立 WILLE 對抗 NERV，NERV 總部變成源堂同冬月兩個人守住嘅自動化要塞，倖存者喺紅色荒原邊緣建起村莊，駕駛員嘅身體停止成長。真嗣醒來嗰陣，呢一切已經係既定事實——冇人有空向佢解釋。",
+  "真嗣与初号机被封印的 14 年间：美里、律子、明日香成立 WILLE 对抗 NERV，NERV 总部变成源堂与冬月两人守住的自动化要塞，幸存者在红色荒原边缘建起村庄，驾驶员的身体停止成长。真嗣醒来时，这一切已经是既定事实——没人有空向他解释。",
+  "During the 14 years Shinji and Unit-01 are sealed away: Misato, Ritsuko and Asuka found WILLE against NERV, NERV HQ becomes an automated fortress held by Gendo and Fuyutsuki alone, survivors build a village at the red wasteland's edge, and the pilots' bodies stop ageing. When Shinji wakes, all of it is settled fact — nobody has time to explain.",
+  "シンジと初号機が封印された14年の間、ミサト、リツコ、アスカはネルフに対抗するヴィレを設立し、ネルフ本部はゲンドウと冬月二人だけが守る自動化要塞となり、生存者は赤い荒野の縁に村を築き、パイロットの身体は成長を止める。シンジが目覚める頃、すべては既定の事実で、説明する者はいない。",
+  "신지와 초호기가 봉인된 14년 동안 미사토, 리츠코, 아스카는 NERV에 맞서는 WILLE를 설립하고 NERV 본부는 겐도와 후유츠키 둘만 지키는 자동화 요새가 되며 생존자는 붉은 황무지 가장자리에 마을을 세우고 파일럿의 몸은 성장을 멈춘다. 신지가 깨어날 때 이 모든 것은 이미 정해진 사실이며 설명할 사람은 없다.",
+  "Durante los 14 años en que Shinji y la Unidad-01 están sellados: Misato, Ritsuko y Asuka fundan Wille contra Nerv, el cuartel de Nerv se vuelve una fortaleza automatizada defendida solo por Gendo y Fuyutsuki, los supervivientes levantan una aldea al borde del páramo rojo y los cuerpos de los pilotos dejan de envejecer. Cuando Shinji despierta, todo es un hecho consumado: nadie tiene tiempo de explicarlo.",
+  "Pendant les 14 ans où Shinji et l’Unité-01 sont scellés : Misato, Ritsuko et Asuka fondent Wille contre la Nerv, le QG de la Nerv devient une forteresse automatisée tenue par Gendo et Fuyutsuki seuls, les survivants bâtissent un village au bord du désert rouge et les corps des pilotes cessent de vieillir. Quand Shinji s’éveille, tout est un fait accompli — personne n’a le temps de l’expliquer."
+ ],
+ "tl.vil.yr": [
+  "《Q》之後",
+  "《Q》之後",
+  "《Q》之后",
+  "After 3.0",
+  "『Q』の後",
+  "《Q》 이후",
+  "Después de 3.0",
+  "Après 3.0"
+ ],
+ "tl.vil.ref": [
+  "《終》前半",
+  "《終》前半",
+  "《终》前半",
+  "Thrice Upon a Time, first half",
+  "『シン・エヴァ』前半",
+  "《신 에반게리온》 전반",
+  "Thrice Upon a Time, primera mitad",
+  "Thrice Upon a Time, première moitié"
+ ],
+ "tl.vil.t": [
+  "第 3 村：不用駕駛 EVA 的生活",
+  "第 3 村：唔使駕駛 EVA 嘅生活",
+  "第 3 村：不用驾驶 EVA 的生活",
+  "Village-3: a life without piloting an EVA",
+  "第3村：EVAに乗らない生活",
+  "제3마을: EVA를 타지 않는 생활",
+  "Villa-3: una vida sin pilotar un EVA",
+  "Village-3 : une vie sans piloter d’EVA"
+ ],
+ "tl.vil.p": [
+  "明日香拖著崩潰的真嗣、帶著麗（Q）走到倖存者村莊：東治、光、劍介已經成家立室，麗（Q）在這裡學會說謝謝與道別，真嗣由拒食到肯吃飯、肯講出自己的想法。沒有戰鬥的這一段，是真嗣決定主動回去面對源堂的前提。",
+  "明日香拖住崩潰嘅真嗣、帶住麗（Q）行到倖存者村莊：東治、光、劍介已經成家立室，麗（Q）喺呢度學識講多謝同道別，真嗣由拒食到肯食飯、肯講出自己嘅諗法。冇戰鬥嘅呢一段，係真嗣決定主動返去面對源堂嘅前提。",
+  "明日香拖着崩溃的真嗣、带着丽（Q）走到幸存者村庄：东治、光、剑介已经成家立室，丽（Q）在这里学会说谢谢与道别，真嗣由拒食到肯吃饭、肯讲出自己的想法。没有战斗的这一段，是真嗣决定主动回去面对源堂的前提。",
+  "Asuka drags a broken Shinji, with Rei (tentative name), to the survivors' village: Toji, Hikari and Kensuke have families now, Rei learns to say thank you and goodbye, and Shinji goes from refusing food to eating and speaking his mind. This battle-free stretch is what lets him choose to go back and face Gendo.",
+  "アスカは崩壊したシンジを引きずり、レイ（仮称）を連れて生存者の村へ向かう。トウジ、ヒカリ、ケンスケは家庭を持ち、レイはありがとうと別れを学び、シンジは食事を拒む状態から食べ、自分の考えを話せるようになる。戦いのないこの時間が、ゲンドウに会いに行く決意の前提になる。",
+  "아스카는 무너진 신지를 끌고 레이(가칭)를 데리고 생존자 마을로 향한다. 토지, 히카리, 켄스케는 가정을 꾸렸고 레이는 감사와 작별을 배우며 신지는 음식을 거부하다가 먹고 자기 생각을 말하게 된다. 전투 없는 이 시간이 겐도를 만나러 가기로 결심하는 전제가 된다.",
+  "Asuka arrastra a un Shinji roto, con Rei (nombre provisional), hasta la aldea de supervivientes: Toji, Hikari y Kensuke ya tienen familia, Rei aprende a dar las gracias y a despedirse, y Shinji pasa de rechazar la comida a comer y decir lo que piensa. Este tramo sin batallas es lo que le permite decidir volver y enfrentarse a Gendo.",
+  "Asuka traîne un Shinji brisé, avec Rei (nom provisoire), jusqu’au village des survivants : Toji, Hikari et Kensuke ont fondé une famille, Rei apprend à dire merci et au revoir, et Shinji passe du refus de manger à manger et dire ce qu’il pense. Ce passage sans combat est ce qui lui permet de décider de revenir affronter Gendo."
+ ],
+ "rp.github": [
+  "在 GitHub Issues 提交",
+  "喺 GitHub Issues 提交",
+  "在 GitHub Issues 提交",
+  "Submit via GitHub Issues",
+  "GitHub Issuesで提出",
+  "GitHub Issues로 제출",
+  "Enviar vía GitHub Issues",
+  "Envoyer via GitHub Issues"
+ ],
+ "rp.ghNote": [
+  "提交 GitHub Issue 需要 GitHub 帳號；按下提交後會在新分頁開啟已預填標題與內容的 Issue，檢查無誤後再按 GitHub 頁面上的提交按鈕。沒有 GitHub 帳號時，可用「複製回報內容」作後備。",
+  "提交 GitHub Issue 需要 GitHub 帳號；撳提交之後會喺新分頁開啟已預填標題同內容嘅 Issue，檢查無誤後再撳 GitHub 頁面上嘅提交掣。冇 GitHub 帳號時，可以用「複製回報內容」作後備。",
+  "提交 GitHub Issue 需要 GitHub 账号；按下提交后会在新标签页开启已预填标题与内容的 Issue，检查无误后再按 GitHub 页面上的提交按钮。没有 GitHub 账号时，可用「复制回报内容」作后备。",
+  "Submitting a GitHub Issue requires a GitHub account. The button opens a new tab with the issue title and body pre-filled — check it, then press submit on GitHub. Without a GitHub account, use “Copy report” as a fallback.",
+  "GitHub Issueの提出にはGitHubアカウントが必要です。ボタンを押すとタイトルと本文が入力済みのIssueが新しいタブで開くので、確認してGitHub側で提出してください。GitHubアカウントがない場合は「報告をコピー」を代替として使ってください。",
+  "GitHub Issue 제출에는 GitHub 계정이 필요하다. 버튼을 누르면 제목과 본문이 미리 채워진 Issue가 새 탭에서 열리니 확인한 뒤 GitHub에서 제출할 것. GitHub 계정이 없으면 「신고 복사」를 후備로 쓸 것.",
+  "Enviar un Issue de GitHub requiere una cuenta de GitHub. El botón abre una pestaña nueva con el título y el cuerpo ya completados: revísalo y pulsa enviar en GitHub. Sin cuenta de GitHub, usa «Copiar reporte» como alternativa.",
+  "Envoyer une Issue GitHub nécessite un compte GitHub. Le bouton ouvre un nouvel onglet avec le titre et le corps pré-remplis — vérifiez, puis envoyez sur GitHub. Sans compte GitHub, utilisez « Copier rapport » en secours."
+ ],
+ "rp.ghOpened": [
+  "已在新分頁開啟 GitHub Issue（標題與內容已預填），檢查後在 GitHub 提交即可。",
+  "已喺新分頁開啟 GitHub Issue（標題同內容已預填），檢查後喺 GitHub 提交就得。",
+  "已在新标签页开启 GitHub Issue（标题与内容已预填），检查后在 GitHub 提交即可。",
+  "Opened the GitHub Issue in a new tab with title and body pre-filled — check it and submit on GitHub.",
+  "タイトルと本文入力済みのGitHub Issueを新しいタブで開きました。確認してGitHubで提出してください。",
+  "제목과 본문이 미리 채워진 GitHub Issue를 새 탭에서 열었다. 확인한 뒤 GitHub에서 제출할 것.",
+  "Se abrió el Issue de GitHub en una pestaña nueva con título y cuerpo completados: revísalo y envíalo en GitHub.",
+  "L’Issue GitHub s’est ouverte dans un nouvel onglet, titre et corps pré-remplis — vérifiez et envoyez sur GitHub."
+ ],
+ "rp.ghTrunc": [
+  "…（內容過長，預填時已截斷；完整內容可用「複製回報內容」取得）",
+  "…（內容過長，預填時已截斷；完整內容可以用「複製回報內容」取得）",
+  "…（内容过长，预填时已截断；完整内容可用「复制回报内容」取得）",
+  "… (truncated for the pre-filled link; use “Copy report” for the full text)",
+  "…（長すぎるため入力時に切り捨てました。全文は「報告をコピー」で取得できます）",
+  "… (너무 길어 미리 채울 때 잘렸다; 전체 내용은 「신고 복사」로 얻을 것)",
+  "… (truncado para el enlace precompletado; usa «Copiar reporte» para el texto completo)",
+  "… (tronqué pour le lien pré-rempli ; utilisez « Copier rapport » pour le texte complet)"
+ ],
+ "s1.b6": [
+  "第 4 話沒有使徒：真嗣受不了壓力離家出走，在雨中流浪後在車站等美里來接——「不可以逃避」第一次被他自己推翻又撿回來。第 5 話他去麗家送通行證，見到幾乎沒有家具、沒有生活痕跡的房間。",
+  "第 4 話冇使徒：真嗣受唔住壓力離家出走，喺雨中流浪後喺車站等美里嚟接——「唔可以逃避」第一次被佢自己推翻又執返。第 5 話佢去麗屋企送通行證，見到幾乎冇家具、冇生活痕跡嘅房間。",
+  "第 4 话没有使徒：真嗣受不了压力离家出走，在雨中流浪后在车站等美里来接——“不可以逃避”第一次被他自己推翻又捡回来。第 5 话他去丽家送通行证，见到几乎没有家具、没有生活痕迹的房间。",
+  "Episode 4 has no Angel: crushed by pressure, Shinji runs away, wanders in the rain, and ends up at the station waiting for Misato — “I mustn’t run away” overturned and picked back up for the first time. In episode 5 he delivers Rei’s ID card and sees her room: almost no furniture, no trace of a life lived in it.",
+  "第4話に使徒は現れない。圧力に耐えかねたシンジは家を出て、雨の中をさまよい、駅でミサトを待つ——「逃げちゃダメだ」が初めて自分で覆され、拾い直される。第5話ではレイの家へカードを届け、家具も生活の痕跡もほとんどない部屋を見る。",
+  "4화에는 사도가 없습니다. 압박에 못 이긴 신지는 가출해 비 속을 헤매다 역에서 미사토를 기다립니다 — ‘도망치면 안 돼’를 처음으로 스스로 뒤집었다가 다시 주워 듭니다. 5화에서는 레이의 집에 카드를 전하며 가구도 생활의 흔적도 거의 없는 방을 봅니다.",
+  "El episodio 4 no tiene Ángel: aplastado por la presión, Shinji huye, vaga bajo la lluvia y termina en la estación esperando a Misato: «no debo huir» se derrumba y se recoge por primera vez. En el episodio 5 entrega la tarjeta de Rei y ve su habitación: casi sin muebles, sin rastro de una vida vivida.",
+  "L’épisode 4 n’a pas d’Ange : écrasé par la pression, Shinji fugue, erre sous la pluie et finit à la gare à attendre Misato — « je ne dois pas fuir » renversé puis ramassé pour la première fois. Dans l’épisode 5, il apporte sa carte à Rei et voit sa chambre : presque aucun meuble, aucune trace de vie."
+ ],
+ "s2.b5": [
+  "第 13 話第十一使徒恐怖天使以微生物群侵入 MAGI，律子加速其演化迫它自滅——沒有 EVA 出場，純粹是大人組的戰場，也交代 MAGI 三部電腦是母親赤木直子三種人格的移植。",
+  "第 13 話第十一使徒恐怖天使以微生物群侵入 MAGI，律子加速佢演化迫佢自滅——冇 EVA 出場，純粹係大人組嘅戰場，亦交代 MAGI 三部電腦係母親赤木直子三種人格嘅移植。",
+  "第 13 话第十一使徒恐怖天使以微生物群侵入 MAGI，律子加速其演化迫它自灭——没有 EVA 出场，纯粹是大人组的战场，也交代 MAGI 三台电脑是母亲赤木直子三种人格的移植。",
+  "In episode 13, Ireul, the Eleventh Angel, invades the MAGI as a colony of microbes; Ritsuko accelerates its evolution to force self-destruction. No EVA sorties — purely the adults’ battlefield — and we learn the three MAGI are transplants of her mother Naoko Akagi’s three personalities.",
+  "第13話では第11使徒イロウルが微生物の群体としてMAGIに侵入し、リツコが進化を加速させて自滅させる。エヴァの出撃はなく、大人たちの戦場そのもの。MAGIの3台が母・赤木ナオコの3つの人格の移植であることも明かされる。",
+  "13화에서는 제11사도 이레엘이 미생물 군체로 MAGI를 침입하고, 리츠코가 진화를 가속해 자멸시킵니다. EVA 출격 없이 어른들만의 전장이며, MAGI 세 대가 어머니 아카기 나오코의 세 인격을 이식한 것임도 밝혀집니다.",
+  "En el episodio 13, Ireul, el Undécimo Ángel, invade los MAGI como colonia de microbios; Ritsuko acelera su evolución para forzar su autodestrucción. Ninguna EVA sale: es el campo de batalla de los adultos, y se revela que los tres MAGI son trasplantes de las tres personalidades de su madre, Naoko Akagi.",
+  "Dans l’épisode 13, Ireul, le Onzième Ange, envahit les MAGI sous forme de colonie de microbes ; Ritsuko accélère son évolution pour le forcer à se détruire. Aucune EVA ne sort — c’est le champ de bataille des adultes — et l’on apprend que les trois MAGI sont les transplants des trois personnalités de sa mère, Naoko Akagi."
+ ],
+ "s3.b5": [
+  "第 14 話互換駕駛員實驗：麗坐初號機無事，真嗣坐零號機卻暴走，證明 EVA 認人。第 17 話美國支部四號機在 S² 機關實驗中連同支部消失，參號機運到日本，東治被選為第四適格者——為妹妹的醫療，他接受了。",
+  "第 14 話互換駕駛員實驗：麗坐初號機冇事，真嗣坐零號機就暴走，證明 EVA 認人。第 17 話美國支部四號機喺 S² 機關實驗中連同支部消失，參號機運到日本，東治被選為第四適格者——為咗妹妹嘅醫療，佢接受咗。",
+  "第 14 话互换驾驶员实验：丽坐初号机无事，真嗣坐零号机却暴走，证明 EVA 认人。第 17 话美国支部四号机在 S² 机关实验中连同支部消失，三号机运到日本，东治被选为第四适格者——为妹妹的医疗，他接受了。",
+  "In episode 14’s pilot-swap test, Rei in Unit-01 is fine but Shinji in Unit-00 triggers a berserk: an EVA recognises its pilot. In episode 17, Unit-04 vanishes with the entire US branch in an S² engine test, Unit-03 is shipped to Japan, and Toji is chosen as the Fourth Child — he accepts for his sister’s medical care.",
+  "第14話の互換実験では、レイが初号機に乗っても問題ないのに、シンジが零号機に乗ると暴走する。エヴァはパイロットを選ぶのだ。第17話ではアメリカ支部の四号機がS²機関実験で支部ごと消失し、参号機が日本へ運ばれ、トウジが四人目の適格者に選ばれる——妹の治療のため、彼は引き受ける。",
+  "14화의 파일럿 교체 실험에서는 레이가 초호기에 타도 괜찮지만 신지가 영호기에 타면 폭주합니다. EVA는 파일럿을 알아봅니다. 17화에서는 미국 지부의 4호기가 S² 기관 실험에서 지부 전체와 함께 사라지고, 3호기가 일본으로 보내지며, 토지가 네 번째 칠드런으로 선택됩니다 — 여동생의 치료를 위해 그는 받아들입니다.",
+  "En la prueba de intercambio del episodio 14, Rei en la Unidad-01 está bien, pero Shinji en la Unidad-00 provoca un berserk: una EVA reconoce a su piloto. En el episodio 17, la Unidad-04 desaparece con toda la rama de EE. UU. en una prueba del motor S², la Unidad-03 se envía a Japón y Toji es elegido Cuarto Niño: acepta por la atención médica de su hermana.",
+  "Dans l’essai d’échange de l’épisode 14, Rei dans l’Unité-01 va bien, mais Shinji dans l’Unité-00 déclenche un berserk : une EVA reconnaît son pilote. Dans l’épisode 17, l’Unité-04 disparaît avec toute la branche américaine lors d’un essai du moteur S², l’Unité-03 est expédiée au Japon et Toji est choisi comme Quatrième Enfant — il accepte pour les soins de sa sœur."
+ ],
+ "s4.b6": [
+  "第 21 話回憶集交代大人組的原罪：第二次衝擊前後，唯、源堂、冬月、赤木直子的過去；直子殺死年幼的第一個麗後自殺，NERV 與補完計劃的起源一次揭開。加持也在這一話前後被殺——他留給美里的電話留言，是美里崩潰的起點。",
+  "第 21 話回憶集交代大人組嘅原罪：第二次衝擊前後，唯、源堂、冬月、赤木直子嘅過去；直子殺死年幼嘅第一個麗後自殺，NERV 同補完計劃嘅起源一次揭開。加持亦喺呢一話前後被殺——佢留俾美里嘅電話留言，係美里崩潰嘅起點。",
+  "第 21 话回忆集交代大人组的原罪：第二次冲击前后，唯、源堂、冬月、赤木直子的过去；直子杀死年幼的第一个丽后自杀，NERV 与补完计划的起源一次揭开。加持也在这一话前后被杀——他留给美里的电话留言，是美里崩溃的起点。",
+  "Episode 21’s flashbacks expose the adults’ original sin: Yui, Gendo, Fuyutsuki and Naoko Akagi around Second Impact; Naoko kills the child first Rei, then herself, and the origins of NERV and the Instrumentality Project are laid bare. Kaji is killed around this episode too — his final voicemail to Misato is where her breakdown begins.",
+  "第21話の回想は大人たちの原罪を明かす。セカンドインパクト前後のユイ、ゲンドウ、冬月、赤木ナオコの過去。ナオコは幼い最初のレイを殺して自殺し、ネルフと人類補完計画の起源が一気に明かされる。加持もこの話の前後で殺され、ミサトへの最後の留守電が彼女の崩壊の起点になる。",
+  "21화의 회상은 어른들의 원죄를 드러냅니다. 세컨드 임팩트 전후 유이, 겐도, 후유츠키, 아카기 나오코의 과거. 나오코는 어린 첫 번째 레이를 죽이고 자살하며, 네르프와 인류보완계획의 기원이 한꺼번에 밝혀집니다. 카지도 이 화 전후로 살해되고, 미사토에게 남긴 마지막 음성 메시지가 그녀의 붕괴의 시작이 됩니다.",
+  "Los flashbacks del episodio 21 exponen el pecado original de los adultos: Yui, Gendo, Fuyutsuki y Naoko Akagi en torno al Segundo Impacto; Naoko mata a la niña primera Rei y luego se suicida, y los orígenes de Nerv y del Proyecto de Complementación quedan al descubierto. Kaji también muere en torno a este episodio: su último mensaje de voz a Misato es donde empieza su derrumbe.",
+  "Les flashbacks de l’épisode 21 exposent le péché originel des adultes : Yui, Gendo, Fuyutsuki et Naoko Akagi autour du Second Impact ; Naoko tue la première Rei enfant, puis se suicide, et les origines de Nerv et du Projet d’Complémentarité sont mises à nu. Kaji est tué autour de cet épisode aussi — son dernier message vocal à Misato est le point de départ de son effondrement."
+ ],
+ "eoe.b8": [
+  "補完解除後，初號機連同唯的靈魂石化，漂向宇宙——唯選擇以「人類存在過的證據」留在星辰之間。真嗣與明日香回到紅色海洋邊，是全作最後的畫面。",
+  "補完解除後，初號機連同唯嘅靈魂石化，漂向宇宙——唯選擇以「人類存在過嘅證據」留喺星辰之間。真嗣同明日香返到紅色海洋邊，係全作最後嘅畫面。",
+  "补完解除后，初号机连同唯的灵魂石化，漂向宇宙——唯选择以“人类存在过的证据”留在星辰之间。真嗣与明日香回到红色海洋边，是全作最后的画面。",
+  "After Instrumentality is undone, Unit-01 petrifies with Yui’s soul inside and drifts into space — Yui choosing to remain among the stars as proof that humanity existed. Shinji and Asuka back by the red sea is the work’s final image.",
+  "補完が解かれた後、初号機はユイの魂を宿したまま石化し、宇宙へ漂う——人類が存在した証として星々の間に残ることをユイが選んだのだ。赤い海辺に戻ったシンジとアスカが作品最後の画である。",
+  "보완이 풀린 뒤 초호기는 유이의 영혼을 품은 채 석화되어 우주로 떠납니다 — 인류가 존재했다는 증거로 별들 사이에 남기를 유이가 선택한 것입니다. 붉은 바닷가로 돌아온 신지와 아스카가 작품의 마지막 화면입니다.",
+  "Tras deshacerse la Complementación, la Unidad-01 se petrifica con el alma de Yui dentro y deriva hacia el espacio: Yui elige permanecer entre las estrellas como prueba de que la humanidad existió. Shinji y Asuka de vuelta junto al mar rojo es la imagen final de la obra.",
+  "Une fois l’Complémentarité défaite, l’Unité-01 se pétrifie avec l’âme de Yui et dérive dans l’espace — Yui choisissant de rester parmi les étoiles comme preuve que l’humanité a existé. Shinji et Asuka revenus au bord de la mer rouge, c’est l’image finale de l’œuvre."
+ ],
+ "r1.b5": [
+  "《破》前半的日常是全系列最溫暖的一段：水族館、麗學做飯想請源堂與真嗣同桌、真希波在開場駕駛試作五號機對戰第 3 使徒。日常越完整，參號機事件與近第三次衝擊的代價就越重。",
+  "《破》前半嘅日常係全系列最溫暖嘅一段：水族館、麗學煮飯想請源堂同真嗣同桌、真希波喺開場駕駛試作五號機對戰第 3 使徒。日常越完整，參號機事件同近第三次衝擊嘅代價就越重。",
+  "《破》前半的日常是全系列最温暖的一段：水族馆、丽学做饭想请源堂与真嗣同桌、真希波在开场驾驶试作五号机对战第 3 使徒。日常越完整，三号机事件与近第三次冲击的代价就越重。",
+  "The first half of Ha is the warmest everyday life in the franchise: the aquarium, Rei learning to cook so Gendo and Shinji can share a table, and Mari opening the film in the provisional Unit-05 against the Third Angel. The more complete that everyday life, the heavier the price of the Unit-03 incident and Near Third Impact.",
+  "『破』前半の日常はシリーズで最も温かい。水族館、ゲンドウとシンジを同じ食卓に座らせようと料理を学ぶレイ、冒頭で試作五号機に乗り第3の使徒と戦うマリ。日常が完全であるほど、参号機事件とニアサードインパクトの代償は重くなる。",
+  "《파》 전반부의 일상은 시리즈에서 가장 따뜻합니다. 수족관, 겐도와 신지를 한 식탁에 앉히려고 요리를 배우는 레이, 오프닝에서 가설 5호기로 제3사도와 싸우는 마리. 일상이 완전할수록 3호기 사건과 니어 서드 임팩트의 대가는 무거워집니다.",
+  "La primera mitad de Ha es la vida cotidiana más cálida de la franquicia: el acuario, Rei aprendiendo a cocinar para sentar a Gendo y Shinji a la misma mesa, y Mari abriendo la película en la Unidad-05 provisional contra el Tercer Ángel. Cuanto más completa es esa vida cotidiana, más pesado es el precio del incidente de la Unidad-03 y del Casi Tercer Impacto.",
+  "La première moitié de Ha est le quotidien le plus chaleureux de la franchise : l’aquarium, Rei apprenant à cuisiner pour asseoir Gendo et Shinji à la même table, et Mari ouvrant le film dans l’Unité-05 provisoire contre le Troisième Ange. Plus ce quotidien est complet, plus le prix de l’incident de l’Unité-03 et du Near Third Impact est lourd."
+ ],
+ "r2.b5": [
+  "冬月在將棋對局中告訴真嗣真相：麗是母親碇唯的複製體，唯的靈魂在初號機裡。TV 版拖到尾段才揭的底牌，《Q》直接攤開——因為這一集要處理的不是真相，而是知道真相後怎樣活。",
+  "冬月喺將棋對局入面話俾真嗣知真相：麗係母親碇唯嘅複製體，唯嘅靈魂喺初號機入面。TV 版拖到尾段先揭嘅底牌，《Q》直接攤開——因為呢一集要處理嘅唔係真相，而係知道真相後點樣活。",
+  "冬月在将棋对局中告诉真嗣真相：丽是母亲碇唯的复制体，唯的灵魂在初号机里。TV 版拖到尾段才揭的底牌，《Q》直接摊开——因为这一集要处理的不是真相，而是知道真相后怎样活。",
+  "Over a game of shogi, Fuyutsuki tells Shinji the truth: Rei is a clone of his mother Yui, whose soul resides in Unit-01. A revelation the TV series saves for its endgame is laid out plainly in Q — because this film is about how to live after knowing, not about the truth itself.",
+  "将棋の対局の中で冬月が真実を告げる。レイは母・碇ユイの複製体で、ユイの魂は初号機の中にある。TV版が終盤まで引っ張った切り札を『Q』は正面から開く——この映画が扱うのは真実そのものではなく、知った後にどう生きるかだからだ。",
+  "쇼기 대국 중에 후유츠키가 진실을 말합니다. 레이는 어머니 이카리 유이의 복제체이며, 유이의 영혼은 초호기 안에 있습니다. TV판이 종반까지 미룬 카드를 《Q》는 정면으로 펼칩니다 — 이 영화가 다루는 것은 진실 자체가 아니라, 안 뒤에 어떻게 사느냐이기 때문입니다.",
+  "Durante una partida de shogi, Fuyutsuki le dice la verdad a Shinji: Rei es un clon de su madre Yui, cuya alma reside en la Unidad-01. Una revelación que la serie TV guarda para su desenlace se expone sin rodeos en Q, porque esta película trata de cómo vivir después de saber, no de la verdad en sí.",
+  "Au cours d’une partie de shogi, Fuyutsuki dit la vérité à Shinji : Rei est un clone de sa mère Yui, dont l’âme réside dans l’Unité-01. Une révélation que la série TV garde pour son final est exposée franchement dans Q — parce que ce film parle de comment vivre après avoir su, pas de la vérité elle-même."
+ ],
+ "r3.b6": [
+  "開場是巴黎作戰：真希波與明日香在巴黎奪回被 L 結界封鎖的城市，WILLE 用淨化技術修復地球。十四年後的世界不是廢墟一片——人類一直在重建，這為第 3 村的日常定調。",
+  "開場係巴黎作戰：真希波同明日香喺巴黎奪回被 L 結界封鎖嘅城市，WILLE 用淨化技術修復地球。十四年後嘅世界唔係廢墟一片——人類一直喺度重建，呢樣為第 3 村嘅日常定調。",
+  "开场是巴黎作战：真希波与明日香在巴黎夺回被 L 结界封锁的城市，WILLE 用净化技术修复地球。十四年后的世界不是废墟一片——人类一直在重建，这为第 3 村的日常定调。",
+  "The film opens with the Paris operation: Mari and Asuka reclaim the L-barrier-sealed city while WILLE purifies and repairs the Earth. Fourteen years on, the world is not all ruins — humanity has been rebuilding, which sets the tone for Village-3’s everyday life.",
+  "冒頭はパリ作戦。マリとアスカがL結界に封鎖されたパリを奪還し、ヴィレが浄化技術で地球を修復する。14年後の世界は廃墟ばかりではない——人類はずっと再建を続けており、それが第3村の日常の基調になる。",
+  "오프닝은 파리 작전입니다. 마리와 아스카가 L 결계에 봉쇄된 파리를 탈환하고, 빌레가 정화 기술로 지구를 복구합니다. 14년 뒤의 세계는 폐허만이 아닙니다 — 인류는 계속 재건해 왔고, 그것이 제3마을 일상의 기조가 됩니다.",
+  "La película abre con la operación de París: Mari y Asuka recuperan la ciudad sellada por la barrera L mientras WILLE purifica y repara la Tierra. Catorce años después, el mundo no es solo ruinas: la humanidad ha estado reconstruyendo, lo que marca el tono de la vida cotidiana de la Villa-3.",
+  "Le film s’ouvre sur l’opération de Paris : Mari et Asuka reprennent la ville scellée par la barrière L pendant que WILLE purifie et répare la Terre. Quatorze ans après, le monde n’est pas que ruines — l’humanité reconstruit, ce qui donne le ton du quotidien du Village-3."
  ]
 });

@@ -57,7 +57,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Shinji Ikari → Rei Ayanami · TV ep. 6 “Showdown in Tokyo-3”, after Operation Yashima",
   "碇シンジ → 綾波レイ ・ TV第6話「決戦、第3新東京市」ヤシマ作戦の後",
   "이카리 신지 → 아야나미 레이・TV 6화 “결전, 제3신도쿄시”, 야시마 작전 이후",
-  "Shinji Ikari → Rei Ayanami · TV ep. 6 «Showdown in Tokyo-3», tras la Operación Yashima",
+  "Shinji Ikari → Rei Ayanami · TV ep. 6 «Showdown in Tokio-3», tras la Operación Yashima",
   "Shinji Ikari → Rei Ayanami · TV ép. 6 « Showdown in Tokyo-3 », après l’Opération Yashima"
  ],
  "sc2.zh": [
@@ -164,7 +164,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "真嗣不肯攻擊裡面坐著東治的參號機，源堂一句就<b>奪走他身體的控制權</b>，初號機親手捏碎駕駛艙。這不是戰術決定，是父子關係的宣判：在源堂眼中，真嗣與東治都是可以犧牲的棋子。",
   "真嗣唔肯攻擊入面坐住東治嘅參號機，源堂一句就<b>攞走佢身體嘅控制權</b>，初號機親手捏碎駕駛艙。呢個唔係戰術決定，係父子關係嘅宣判：喺源堂眼中，真嗣同東治都係可以犧牲嘅棋子。",
   "真嗣不肯攻击里面坐着东治的三号机，源堂一句就<b>夺走他身体的控制权</b>，初号机亲手捏碎驾驶舱。这不是战术决定，是父子关系的宣判：在源堂眼中，真嗣与东治都是可以牺牲的棋子。",
-  "Shinji refuses to attack Unit-03 with Toji inside; with one order Gendo <b>takes control of his body away</b>, and Unit-01 crushes the entry plug itself. This is not a tactical decision but a verdict on father and son: in Gendo’s eyes, Shinji and Toji are both expendable pawns.",
+  "Shinji refuses to attack Unit-03 with Toji inside; with one order Gendo <b>takes control of his body away</b>, and Unit-01 crushes the Entry Plug itself. This is not a tactical decision but a verdict on father and son: in Gendo’s eyes, Shinji and Toji are both expendable pawns.",
   "トウジの乗る参号機を攻撃できないシンジから、ゲンドウは一言で<b>身体の制御を奪い</b>、初号機にエントリープラグを握り潰させる。これは戦術的判断ではなく父子関係への宣告だ——ゲンドウの目にはシンジもトウジも犠牲にできる駒である。",
   "신지는 토지가 탄 3호기 공격을 거부합니다. 겐도는 명령 하나로 <b>그의 몸의 통제권을 빼앗고</b>, 초호기는 엔트리 플러그를 직접 으깹니다. 이것은 전술 결정이 아니라 부자에 대한 판결입니다. 겐도의 눈에는 신지도 토지도 소모품 말입니다.",
   "Shinji se niega a atacar la Unidad-03 con Toji dentro; con una orden Gendo <b>le quita el control de su cuerpo</b>, y la Unidad-01 aplasta el Entry Plug por sí misma. No es una decisión táctica, sino un veredicto sobre padre e hijo: a ojos de Gendo, Shinji y Toji son peones desechables.",
@@ -437,7 +437,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "In the original, Shinji’s problem was not daring to want; in Rebuild he wants something for the first time — forcing Unit-01 awake to save the devoured Rei and triggering Near Third Impact. <b>Growing up is not simply going from running away to being brave</b>: he has learned to act, but not to bear consequences. 3.0 is where that bill comes due.",
   "旧作のシンジの問題は「求める勇気がない」こと。新版では初めて「欲しい」と願い、呑まれたレイを救うために初号機を無理に覚醒させ、ニアサードインパクトを引き起こす。<b>成長とは逃避から勇敢へ変わることではない</b>——主体性は覚えたが結果を引き受けることはまだで、『Q』がその請求書を持ってくる。",
   "원작에서 신지의 문제는 원할 용기가 없는 것이었습니다. 신극장판에서는 처음으로 무언가를 원합니다 — 먹힌 레이를 구하기 위해 초호기를 억지로 각성시켜 니어 서드 임팩트를 일으킵니다. <b>어른이 되는 것은 단순히 도망에서 용감함으로 가는 것이 아닙니다</b>. 행동하는 법은 배웠지만 결과 감당은 배우지 못했습니다. 《Q》에서 그 청구서가 도착합니다.",
-  "En el original, el problema de Shinji era no atreverse a querer; en Rebuild quiere algo por primera vez: fuerza el despertar de la Unidad-01 para salvar a la Rei devorada y desencadena el Near Third Impact. <b>Crecer no es simplemente pasar de huir a ser valiente</b>: ha aprendido a actuar, pero no a cargar con las consecuencias. En 3.0 llega esa factura.",
+  "En el original, el problema de Shinji era no atreverse a querer; en Rebuild quiere algo por primera vez: fuerza el despertar de la Unidad-01 para salvar a la Rei devorada y desencadena el Casi Tercer Impacto. <b>Crecer no es simplemente pasar de huir a ser valiente</b>: ha aprendido a actuar, pero no a cargar con las consecuencias. En 3.0 llega esa factura.",
   "Dans l’original, le problème de Shinji était de ne pas oser vouloir ; dans Rebuild, il veut quelque chose pour la première fois — forçant l’éveil de l’Unité-01 pour sauver la Rei dévorée et déclenchant le Near Third Impact. <b>Grandir, ce n’est pas simplement passer de la fuite au courage</b> : il a appris à agir, mais pas à porter les conséquences. C’est dans 3.0 que l’addition arrive."
  ],
  "sc15.src": [
@@ -641,14 +641,14 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Gros plan sur le visage de crâne de Zeruel, le Dixième Ange dans Rebuild"
  ],
  "sc15.alt": [
-  "新劇場版劇照：薰與真嗣",
-  "新劇場版劇照：薰與真嗣",
-  "新剧场版剧照：薰与真嗣",
-  "Rebuild still: Kaworu and Shinji",
-  "新劇場版カット：カヲルとシンジ",
-  "신극장판 장면: 카오루와 신지",
-  "Fotograma de Rebuild: Kaworu y Shinji",
-  "Image Rebuild : Kaworu et Shinji"
+  "TV 版劇照：渚薰與真嗣",
+  "TV 版劇照：渚薰同真嗣",
+  "TV 版剧照：渚薰与真嗣",
+  "TV series still: Kaworu and Shinji",
+  "TV版カット：カヲルとシンジ",
+  "TV판 장면: 카오루와 신지",
+  "Fotograma de la serie TV: Kaworu y Shinji",
+  "Image de la série TV : Kaworu et Shinji"
  ],
  "sc16.alt": [
   "新劇場版《終》劇照：真嗣近鏡",

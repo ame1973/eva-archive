@@ -934,11 +934,11 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span>適合誰：</span>喜歡 EVA 機體設計、想看「如果補完沒有發生」的人。不影響主線理解。",
   "<span>啱邊個：</span>鍾意 EVA 機體設計、想睇「如果補完冇發生」嘅人。唔影響主線理解。",
   "<span>适合谁：</span>喜欢 EVA 机体设计、想看“如果补完没有发生”的人。不影响主线理解。",
-  "<span>For whom:</span> enthusiasts of Eva mechanical design who want to see “what if Instrumentality never happened”. Not needed to understand the main story.",
+  "<span>For whom:</span> readers who love Eva mechanical design who want to see “what if Instrumentality never happened”. Not needed to understand the main story.",
   "<span>向いている人：</span>エヴァの機体デザインが好きで、「補完が起きなかったら」を見たい人。本編の理解には影響しない。",
   "<span>누구에게:</span> '보완이 일어나지 않았다면'을 보고 싶은 에바 메카닉 디자인 애호가. 본편 이해에는 필요 없다.",
-  "<span>Para quién:</span> enthusiasts del diseño mecánico Eva que quieran ver «qué si la Complementación nunca hubiera ocurrido». No hace falta para entender la historia principal.",
-  "<span>Pour qui :</span> les passionnés de design mécanique Eva qui veulent voir « et si la Complémentarité n’avait jamais eu lieu ». Pas nécessaire pour comprendre l’histoire principale."
+  "<span>Para quién:</span> lectores a los que gusta el diseño mecánico Eva y quieran ver «qué si la Complementación nunca hubiera ocurrido». No hace falta para entender la historia principal.",
+  "<span>Pour qui :</span> les lecteurs qui aiment le design mécanique Eva et veulent voir « et si la Complémentarité n’avait jamais eu lieu ». Pas nécessaire pour comprendre l’histoire principale."
  ],
  "mg.038": [
   "碇真嗣育成計劃 <span class=\"pill parallel\">平行學園</span>",
@@ -1004,11 +1004,11 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<span>適合誰：</span>喜歡第 26 話那幾分鐘學園世界的人。卷數少，兩晚看完。",
   "<span>啱邊個：</span>鍾意第 26 話嗰幾分鐘學園世界嘅人。卷數少，兩晚睇晒。",
   "<span>适合谁：</span>喜欢第 26 话那几分钟学园世界的人。卷数少，两晚看完。",
-  "<span>For whom:</span> enthusiasts of those few school-world minutes in ep. 26. Short enough to finish in two evenings.",
+  "<span>For whom:</span> readers who love those few school-world minutes in ep. 26. Short enough to finish in two evenings.",
   "<span>向いている人：</span>第26話のあの数分間の学園世界が好きな人。巻数が少なく、二晩で読み終えられる。",
-  "<span>누구에게:</span> 26화 학원 세계 몇 분의 애호가. 이틀 저녁이면 끝낼 만큼 짧다.",
-  "<span>Para quién:</span> enthusiasts de esos pocos minutos de mundo escolar del ep. 26. Lo bastante corto para terminarlo en dos noches.",
-  "<span>Pour qui :</span> les passionnés de ces quelques minutes de monde scolaire de l’ép. 26. Assez court pour le finir en deux soirées."
+  "<span>누구에게:</span> 26화 학원 세계 몇 분을 좋아하는 독자. 이틀 저녁이면 끝낼 만큼 짧다.",
+  "<span>Para quién:</span> lectores a los que gustan esos pocos minutos de mundo escolar del ep. 26. Lo bastante corto para terminarlo en dos noches.",
+  "<span>Pour qui :</span> les lecteurs qui aiment ces quelques minutes de monde scolaire de l’ép. 26. Assez court pour le finir en deux soirées."
  ],
  "mg.045": [
   "學園默示錄（Campus Apocalypse） <span class=\"pill parallel\">平行世界</span>",
@@ -1456,9 +1456,9 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "<b>未确认事项：</b>Prime Video 在 2026 年 12 月 18 日之后会否保留新剧场版四部曲、Netflix 香港区字幕／配音选项的最终清单，查核时未有来源说明，上架后以平台显示为准。剧照为各版本作品截图，版权属 khara／GAINAX 等原权利方所有，本网站为非官方整理站，仅供参考与评论用途。",
   "<b>Unconfirmed:</b> whether Prime Video keeps the Rebuild tetralogy after 18 December 2026, and the final subtitle/dub options on Netflix Hong Kong — no source stated these at checking time; go by what the platforms show after launch. Stills are screenshots from the respective works, copyright khara / Gainax and other rights holders; this is an unofficial archive for reference and commentary only.",
   "<b>未確認事項：</b>Prime Videoが2026年12月18日以降も新劇場版4部作を保持するか、Netflix香港の字幕／吹替オプションの最終リストは、確認時点で明記した出典がなかった。配信開始後にプラットフォームの表示で確認してほしい。劇中カットは各作品のスクリーンショットで、著作権はkhara／ガイナックス等の権利者に帰属する。本サイトは非公式の整理サイトであり、参考・評論目的のみです。",
-  "<b>미확인:</b> 2026년 12월 18일 이후 프라임 비디오가 신극장판 4부작을 유지하는지, 넷플릭스 홍콩의 최종 자막/더빙 옵션은 확인 시점 어떤 출처도 밝히지 않았다. 공개 후 플랫폼 표기를 따를 것. 장면 이미지는 각 작품의 스크린샷으로 저작권은 카라/가이낙스 등 권리자에게 있으며, 본 사이트는 참고와 논평만을 위한 비공식 애호가 아카이브다.",
-  "<b>Sin confirmar:</b> si Prime Video conserva la tetralogía Rebuild tras el 18 de diciembre de 2026, y las opciones finales de subtítulos/doblaje en Netflix Hong Kong: ninguna fuente lo indicaba al comprobar; guíate por lo que muestren las plataformas tras el lanzamiento. Los fotogramas son capturas de las obras respectivas, copyright de khara / Gainax y otros titulares; este es un archivo de enthusiasts no oficial solo para referencia y comentario.",
-  "<b>Non confirmé :</b> si Prime Video conserve la tétralogie Rebuild après le 18 décembre 2026, et les options finales de sous-titres/doublage sur Netflix Hong Kong — aucune source ne l’indiquait au moment de la vérification ; fiez-vous à ce que les plateformes afficheront après le lancement. Les images sont des captures des œuvres respectives, copyright khara / Gainax et autres ayants droit ; ceci est une archive de enthusiasts non officielle, pour référence et commentaire uniquement."
+  "<b>미확인:</b> 2026년 12월 18일 이후 프라임 비디오가 신극장판 4부작을 유지하는지, 넷플릭스 홍콩의 최종 자막/더빙 옵션은 확인 시점 어떤 출처도 밝히지 않았다. 공개 후 플랫폼 표기를 따를 것. 장면 이미지는 각 작품의 스크린샷으로 저작권은 카라/가이낙스 등 권리자에게 있으며, 본 사이트는 참고와 논평만을 위한 비공식 정리 사이트다.",
+  "<b>Sin confirmar:</b> si Prime Video conserva la tetralogía Rebuild tras el 18 de diciembre de 2026, y las opciones finales de subtítulos/doblaje en Netflix Hong Kong: ninguna fuente lo indicaba al comprobar; guíate por lo que muestren las plataformas tras el lanzamiento. Los fotogramas son capturas de las obras respectivas, copyright de khara / Gainax y otros titulares; este es un archivo no oficial solo para referencia y comentario.",
+  "<b>Non confirmé :</b> si Prime Video conserve la tétralogie Rebuild après le 18 décembre 2026, et les options finales de sous-titres/doublage sur Netflix Hong Kong — aucune source ne l’indiquait au moment de la vérification ; fiez-vous à ce que les plateformes afficheront après le lancement. Les images sont des captures des œuvres respectives, copyright khara / Gainax et autres ayants droit ; ceci est une archive non officielle, pour référence et commentaire uniquement."
  ],
  "mg.gal1": [
   "TV 第 26 話學園世界・《鋼鐵戀人》的源頭",
@@ -1494,7 +1494,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "明日香劇照：在貳號機駕駛艙裡，神情自信",
   "明日香劇照：喺貳號機駕駛艙入面，神情自信",
   "明日香剧照：在二号机驾驶舱里，神情自信",
-  "Still: Asuka in Unit-02's entry plug, full of confidence",
+  "Still: Asuka in Unit-02's Entry Plug, full of confidence",
   "劇中カット：弐号機のエントリープラグで自信に満ちたアスカ",
   "장면: 2호기 엔트리 플러그 속 자신감 넘치는 아스카",
   "Fotograma: Asuka en el Entry Plug de la Unidad-02, llena de confianza",
@@ -1647,7 +1647,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Most EVA locations have real-world models: Tokyo-3 is Hakone, Unit-03's activation site is Matsushiro in Nagano, and Thrice Upon a Time's Village-3 and final scene were modelled on Hamamatsu and Ube. This page plots 11 spots on a map, each with its <b>corresponding scene</b> and <b>how to get there</b> — handy for a Japan trip.",
   "エヴァの舞台の多くには実在のモデルがある。第3新東京市は箱根、3号機の起動実験場は長野・松代、『シン・エヴァ』の第3村とラストシーンは浜松と宇部がモデルだ。このページでは11か所を地図に示し、<b>対応する場面</b>と<b>アクセス</b>を一つずつ紹介する。日本旅行のついでにどうぞ。",
   "대부분 EVA 장소에는 실제 모델이 있다. 제3신도쿄시는 하코네, 3호기 기동 장소는 나가노 마츠시로, 신극장판 제3마을과 마지막 장면은 하마마츠와 우베를 모델로 했다. 이 페이지는 11곳을 지도에 표시하며 각각 <b>대응 장면</b>과 <b>가는 법</b>이 있어 일본 여행에 편리하다.",
-  "La mayoría de lugares EVA tienen modelos reales: Tokyo-3 es Hakone, el sitio de activación de la Unidad-03 es Matsushiro en Nagano, y Village-3 y la escena final de Thrice Upon a Time se modelaron en Hamamatsu y Ube. Esta página traza 11 lugares en un mapa, cada uno con su <b>escena correspondiente</b> y <b>cómo llegar</b>, útil para un viaje a Japón.",
+  "La mayoría de lugares EVA tienen modelos reales: Tokio-3 es Hakone, el sitio de activación de la Unidad-03 es Matsushiro en Nagano, y Villa-3 y la escena final de Thrice Upon a Time se modelaron en Hamamatsu y Ube. Esta página traza 11 lugares en un mapa, cada uno con su <b>escena correspondiente</b> y <b>cómo llegar</b>, útil para un viaje a Japón.",
   "La plupart des lieux EVA ont des modèles réels : Tokyo-3 est Hakone, le site d’activation de l’Unité-03 est Matsushiro à Nagano, et Village-3 et la scène finale de Thrice Upon a Time ont été modelés sur Hamamatsu et Ube. Cette page trace 11 lieux sur une carte, chacun avec sa <b>scène correspondante</b> et <b>comment s’y rendre</b> — pratique pour un voyage au Japon."
  ],
  "pl.spoilHint": [
@@ -1744,7 +1744,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "宇部・常盤公園的朗基努斯之槍",
   "宇部・常盤公園嘅朗基努斯之槍",
   "宇部・常盘公园的朗基努斯之枪",
-  "Ube · Lance of Longinus at Tokiwa Park",
+  "Ube · Spear of Longinus at Tokiwa Park",
   "宇部・ときわ公園のロンギヌスの槍",
   "우베 · 도키와 공원 롱기누스의 창",
   "Ube · Lanza de Longinus en el Parque Tokiwa",
@@ -1787,7 +1787,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Sengokuhara Susuki Fields (heart of Tokyo-3)",
   "仙石原・ススキ草原（第3新東京市の中心）",
   "센고쿠하라 억새밭 (제3신도쿄시 중심)",
-  "Campos de susuki de Sengokuhara (corazón de Tokyo-3)",
+  "Campos de susuki de Sengokuhara (corazón de Tokio-3)",
   "Champs de susuki de Sengokuhara (cœur de Tokyo-3)"
  ],
  "pl.c1.alt": [
@@ -1807,7 +1807,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Tokyo-3's streets, Shinji's school and Misato's apartment block all sit, in the setting, in the Sengokuhara basin on Lake Ashi's north shore; the former Sengokuhara Junior High is said to model the school. The susuki fields peak in autumn and appear as Shinji wanders in Jo. Stand at the field's edge and picture towers rising from underground — the fortress city's everyday view.",
   "第3新東京市の市街、第壱中学校、ミサトのマンション一帯は、設定上、芦ノ湖北岸の仙石原盆地に建つ。旧・仙石原中学校がシンジの学校のモデルとされる。ススキ草原は秋が見頃で、『序』で家出したシンジが歩いた風景でもある。草原の縁で地下からビルがせり上がる様を想像すれば、要塞都市の日常の視点になる。",
   "제3신도쿄시 거리, 신지 학교, 미사토 아파트 건물은 설정상 아시노코 북쪽 해안 센고쿠하라 분지에 있으며 옛 센고쿠하라 중학교가 학교 모델이라 한다. 억새밭은 가을에 절정을 이루며 신지가 서에서 방황할 때 등장한다. 밭 가장자리에 서서 지하에서 솟는 탑을 상상하자. 요새 도시의 일상 풍경이다.",
-  "Las calles de Tokyo-3, la escuela de Shinji y el bloque de pisos de Misato se sitúan, en el escenario, en la cuenca de Sengokuhara en la orilla norte del lago Ashi; se dice que la antigua escuela secundaria Sengokuhara modela la escuela. Los campos de susuki alcanzan su pico en otoño y aparecen mientras Shinji deambula en Jo. Párate al borde del campo e imagina torres surgiendo del subsuelo: la vista cotidiana de la ciudad fortaleza.",
+  "Las calles de Tokio-3, la escuela de Shinji y el bloque de pisos de Misato se sitúan, en el escenario, en la cuenca de Sengokuhara en la orilla norte del lago Ashi; se dice que la antigua escuela secundaria Sengokuhara modela la escuela. Los campos de susuki alcanzan su pico en otoño y aparecen mientras Shinji deambula en Jo. Párate al borde del campo e imagina torres surgiendo del subsuelo: la vista cotidiana de la ciudad fortaleza.",
   "Les rues de Tokyo-3, l’école de Shinji et l’immeuble de Misato se situent, dans le cadre, dans le bassin de Sengokuhara sur la rive nord du lac Ashi ; l’ancien collège Sengokuhara est dit modeler l’école. Les champs de susuki culminent en automne et apparaissent pendant que Shinji erre dans Jo. Tenez-vous au bord du champ et imaginez des tours surgissant du sous-sol — la vue quotidienne de la ville forteresse."
  ],
  "pl.c1.a": [
@@ -1907,7 +1907,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "In TV episode 4, runaway Shinji drifts to Owakudani and gazes over a misty Tokyo-3 before meeting Kensuke camping in the hills. Sulphur, steam vents and barren slopes give that escape its loneliness a real landscape — and in reality this is no casual walk, which underlines how far he wandered.",
   "TV第4話、家出したシンジは大涌谷一帯までさまよい、霧の第3新東京市を見下ろした後、山でキャンプするケンスケに出会う。硫黄の匂いと噴煙、荒涼とした斜面が「逃避」の孤独に実在の地貌を与える。現実には徒歩で気軽に行ける場所ではなく、シンジの放浪の遠さが際立つ。",
   "TV 4화에서 가출한 신지는 오와쿠다니로 흘러가 안개 낀 제3신도쿄시를 바라보다 언덕에서 캠핑하는 켄스케를 만난다. 유황, 증기 분출구, 황량한 경사는 그 탈출의 외로움에 실제 풍경을 주고, 현실에서는 가벼운 산책이 아니어서 얼마나 멀리 방황했는지 부각된다.",
-  "En el episodio 4 de TV, Shinji fugado deriva a Owakudani y contempla un Tokyo-3 brumoso antes de encontrar a Kensuke acampando en las colinas. Azufre, respiraderos de vapor y laderas estériles dan a esa soledad de escape un paisaje real, y en realidad no es paseo casual, lo que subraya cuánto deambuló.",
+  "En el episodio 4 de TV, Shinji fugado deriva a Owakudani y contempla un Tokio-3 brumoso antes de encontrar a Kensuke acampando en las colinas. Azufre, respiraderos de vapor y laderas estériles dan a esa soledad de escape un paisaje real, y en realidad no es paseo casual, lo que subraya cuánto deambuló.",
   "À l’épisode 4 TV, Shinji fugueur dérive à Owakudani et contemple un Tokyo-3 brumeux avant de rencontrer Kensuke campant dans les collines. Soufre, évents de vapeur et pentes stériles donnent à cette solitude d’évasion un paysage réel — et en réalité ce n’est pas une promenade casual, ce qui souligne combien il a erré."
  ],
  "pl.c3.a": [
@@ -1937,7 +1937,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Hakone-Yumoto & Togendai (gateway to Tokyo-3)",
   "箱根湯本駅・桃源台（第3新東京市の玄関口）",
   "하코네유모토와 도겐다이 (제3신도쿄시 관문)",
-  "Hakone-Yumoto y Togendai (puerta a Tokyo-3)",
+  "Hakone-Yumoto y Togendai (puerta a Tokio-3)",
   "Hakone-Yumoto et Togendai (porte de Tokyo-3)"
  ],
  "pl.c4.alt": [
@@ -2077,7 +2077,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Tenryu-Futamata · Village-3",
   "天竜二俣駅・第3村",
   "덴류후타마타 · 제3마을",
-  "Tenryu-Futamata · Village-3",
+  "Tenryu-Futamata · Villa-3",
   "Tenryu-Futamata · Village-3"
  ],
  "pl.c7.t": [
@@ -2087,7 +2087,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Tenryu-Futamata Station (Village-3 in Thrice)",
   "天竜二俣駅（『シン・エヴァ』第3村）",
   "덴류후타마타역 (신극장판 제3마을)",
-  "Estación Tenryu-Futamata (Village-3 en Thrice)",
+  "Estación Tenryu-Futamata (Villa-3 en Thrice)",
   "Gare de Tenryu-Futamata (Village-3 dans Thrice)"
  ],
  "pl.c7.alt": [
@@ -2104,10 +2104,10 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "《終》前半真嗣再生之地「第 3 村」，原型之一是靜岡濱松的天龍二俣站車輛基地：木造扇形車庫在劇中是東治的診所，轉車台與鐵道設施幾乎原樣搬進畫面。2023 年起轉車台旁更立了 3.6 米高的朗基努斯之槍。看著真嗣、麗（暫稱）生活過的空間以真實比例存在，是《終》巡禮最動人的一站。",
   "《終》前半真嗣再生之地「第 3 村」，原型之一係靜岡濱松嘅天龍二俣站車輛基地：木造扇形車庫喺劇中係東治嘅診所，轉車台同鐵道設施幾乎原樣搬入畫面。2023 年起轉車台旁更立咗 3.6 米高嘅朗基努斯之槍。望住真嗣、麗（暫稱）生活過嘅空間以真實比例存在，係《終》巡禮最動人嘅一站。",
   "《终》前半真嗣再生之地“第 3 村”，原型之一是静冈滨松的天龙二俣站车辆基地：木造扇形车库在剧中是东治的诊所，转车台与铁道设施几乎原样搬进画面。2023 年起转车台旁更立了 3.6 米高的朗基努斯之枪。看着真嗣、丽（暂称）生活过的空间以真实比例存在，是《终》巡礼最动人的一站。",
-  "Village-3, where Shinji recovers in Thrice's first half, is modelled in part on Tenryu-Futamata Station's rail yard in Hamamatsu, Shizuoka: the timber roundhouse becomes Toji's clinic, and the turntable and depot appear almost as-is. Since 2023 a 3.6 m Lance of Longinus stands by the turntable. Seeing the space Shinji and Rei (tentative name) lived in, at full scale, is the most moving stop of a Thrice pilgrimage.",
+  "Village-3, where Shinji recovers in Thrice's first half, is modelled in part on Tenryu-Futamata Station's rail yard in Hamamatsu, Shizuoka: the timber roundhouse becomes Toji's clinic, and the turntable and depot appear almost as-is. Since 2023 a 3.6 m Spear of Longinus stands by the turntable. Seeing the space Shinji and Rei (tentative name) lived in, at full scale, is the most moving stop of a Thrice pilgrimage.",
   "『シン・エヴァ』前半、シンジが再生する「第3村」のモデルの一つが静岡・浜松の天竜二俣駅車両基地。木造扇形車庫は劇中でトウジの診療所となり、転車台と鉄道施設はほぼそのまま描かれた。2023年からは転車台の傍らに高さ3.6mのロンギヌスの槍も立つ。シンジとレイ（仮称）が暮らした空間が実寸で存在する、『シン・エヴァ』巡礼で最も心に残る場所だ。",
   "신지가 신극장판 전반부 회복하는 제3마을은 부분적으로 시즈오카 하마마츠 덴류후타마타역 철도 부지를 모델로 했다. 목재 차고는 토지 진료소가 되고 전차대와 차고는 거의 그대로 등장한다. 2023년부터 3.6m 롱기누스의 창이 전차대 옆에 선다. 신지와 레이(가칭)가 살던 공간을 실물 크기로 보는 것은 신극장판 성지순례 가장 감동적인 정류장이다.",
-  "Village-3, donde Shinji se recupera en la primera mitad de Thrice, se modela en parte en el patio ferroviario de la estación Tenryu-Futamata en Hamamatsu, Shizuoka: la rotonda de madera se vuelve clínica de Toji, y la plataforma giratoria y el depósito aparecen casi tal cual. Desde 2023 una Lanza de Longinus de 3,6 m está junto a la plataforma. Ver el espacio donde vivieron Shinji y Rei (nombre tentativo), a escala completa, es la parada más conmovedora de una peregrinación Thrice.",
+  "Villa-3, donde Shinji se recupera en la primera mitad de Thrice, se modela en parte en el patio ferroviario de la estación Tenryu-Futamata en Hamamatsu, Shizuoka: la rotonda de madera se vuelve clínica de Toji, y la plataforma giratoria y el depósito aparecen casi tal cual. Desde 2023 una Lanza de Longinus de 3,6 m está junto a la plataforma. Ver el espacio donde vivieron Shinji y Rei (nombre tentativo), a escala completa, es la parada más conmovedora de una peregrinación Thrice.",
   "Village-3, où Shinji se rétablit dans la première moitié de Thrice, est modelé en partie sur la cour ferroviaire de la gare de Tenryu-Futamata à Hamamatsu, Shizuoka : la rotonde en bois devient la clinique de Toji, et la plaque tournante et le dépôt apparaissent presque tels quels. Depuis 2023 une Lance de Longinus de 3,6 m se tient près de la plaque. Voir l’espace où Shinji et Rei (nom provisoire) ont vécu, à pleine échelle, est l’arrêt le plus émouvant d’un pèlerinage Thrice."
  ],
  "pl.c7.a": [
@@ -2184,7 +2184,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "常盤公園・朗基努斯之槍（宇部）",
   "常盤公園・朗基努斯之槍（宇部）",
   "常盘公园・朗基努斯之枪（宇部）",
-  "Tokiwa Park · Lance of Longinus (Ube)",
+  "Tokiwa Park · Spear of Longinus (Ube)",
   "ときわ公園・ロンギヌスの槍（宇部）",
   "도키와 공원 · 롱기누스의 창 (우베)",
   "Parque Tokiwa · Lanza de Longinus (Ube)",
@@ -2194,7 +2194,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "常盤公園湖畔 7 米朗基努斯之槍實景：雙叉槍尖插在草地，湖面與天空在後方",
   "常盤公園湖畔 7 米朗基努斯之槍實景：雙叉槍尖插喺草地，湖面同天空喺後方",
   "常盘公园湖畔 7 米朗基努斯之枪实景：双叉枪尖插在草地，湖面与天空在后方",
-  "The 7 m Lance of Longinus by the lake at Tokiwa Park",
+  "The 7 m Spear of Longinus by the lake at Tokiwa Park",
   "ときわ公園湖畔の7mロンギヌスの槍",
   "도키와 공원 호숫가 7m 롱기누스의 창",
   "La Lanza de Longinus de 7 m junto al lago en el Parque Tokiwa",
@@ -2204,7 +2204,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "宇部市「まちじゅうエヴァンゲリオン」聯動的象徵：2023 年由本地企業宇部鋼鐵鑄造、全長逾 7 米的朗基努斯之槍，插在常盤公園湖畔草地，入夜亮燈至晚上 10 時、回復劇中的紅色。工業城市用自己的鑄造技術造出劇中聖物，是這件作品最「宇部」的地方。",
   "宇部市「まちじゅうエヴァンゲリオン」聯動嘅象徵：2023 年由本地企業宇部鋼鐵鑄造、全長逾 7 米嘅朗基努斯之槍，插喺常盤公園湖畔草地，入夜亮燈至夜晚 10 點、回復劇中嘅紅色。工業城市用自己嘅鑄造技術造出劇中聖物，係呢件作品最「宇部」嘅地方。",
   "宇部市“まちじゅうエヴァンゲリオン”联动的象征：2023 年由本地企业宇部钢铁铸造、全长逾 7 米的朗基努斯之枪，插在常盘公园湖畔草地，入夜亮灯至晚上 10 时、回复剧中的红色。工业城市用自己的铸造技术造出剧中圣物，是这件作品最“宇部”的地方。",
-  "The emblem of Ube's Machijuu Evangelion collaboration: a Lance of Longinus over 7 metres long, cast in 2023 by local firm Ube Steel and planted in the lakeside grass of Tokiwa Park, lit until 10 p.m. in its on-screen red. An industrial city casting the story's sacred weapon with its own foundry craft is the most “Ube” thing about it.",
+  "The emblem of Ube's Machijuu Evangelion collaboration: a Spear of Longinus over 7 metres long, cast in 2023 by local firm Ube Steel and planted in the lakeside grass of Tokiwa Park, lit until 10 p.m. in its on-screen red. An industrial city casting the story's sacred weapon with its own foundry craft is the most “Ube” thing about it.",
   "宇部市「まちじゅうエヴァンゲリオン」の象徴。2023年に地元企業・宇部スチールが鋳造した全長7m超のロンギヌスの槍が、ときわ公園の湖畔に突き刺さり、夜は22時まで作中の赤色にライトアップされる。工業都市が自らの鋳造技術で劇中の聖物を作った点が、最も「宇部」らしい。",
   "우베 마치주 에반게리온 협업 상징. 7미터 넘는 롱기누스의 창으로 2023년 현지 업체 우베 스틸이 주조해 도키와 공원 호숫가 풀에 세웠고 밤 10시까지 화면 붉은색으로 켜진다. 산업 도시가 자기 주조 기술로 이야기 신성 무기를 주조하는 것이 가장 「우베」다운 점이다.",
   "El emblema de la colaboración Machijuu Evangelion de Ube: una Lanza de Longinus de más de 7 metros, fundida en 2023 por la firma local Ube Steel y plantada en la hierba junto al lago del Parque Tokiwa, iluminada hasta las 10 p.m. en su rojo de pantalla. Una ciudad industrial fundiendo el arma sagrada de la historia con su propio oficio de fundición es lo más «Ube» de ello.",
@@ -2254,10 +2254,10 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "2020 年開幕的世界首個可「乘搭」EVA 的設施：高 15 米的初號機上半身從 LCL 池中探出，遊客可進入插入栓測同步率，亦可站上手掌拍照。設定是 NERV 在太秦設立「第三新京都市支部」——巡禮之餘，這裡是少數能以駕駛員視角俯瞰城市的地方。",
   "2020 年開幕嘅世界首個可以「乘搭」EVA 嘅設施：高 15 米嘅初號機上半身由 LCL 池中探出，遊客可以進入插入栓測同步率，亦可以企上手掌影相。設定係 NERV 喺太秦設立「第三新京都市支部」——巡禮之餘，呢度係少數能以駕駛員視角俯瞰城市嘅地方。",
   "2020 年开幕的世界首个可“乘搭”EVA 的设施：高 15 米的初号机上半身从 LCL 池中探出，游客可进入插入栓测同步率，亦可站上手掌拍照。设定是 NERV 在太秦设立“第三新京都市支部”——巡礼之余，这里是少数能以驾驶员视角俯瞰城市的地方。",
-  "Opened in 2020 as the world's first attraction where you can “board” an Eva: a 15 m Unit-01 rises from an LCL pool, and visitors can enter the entry plug for a sync-rate test or stand on its palm for photos. The premise is a NERV “Tokyo-3 Kyoto branch” at Uzumasa — one of the few places to look down on a city from a pilot's viewpoint.",
+  "Opened in 2020 as the world's first attraction where you can “board” an Eva: a 15 m Unit-01 rises from an LCL pool, and visitors can enter the Entry Plug for a sync-rate test or stand on its palm for photos. The premise is a NERV “Tokyo-3 Kyoto branch” at Uzumasa — one of the few places to look down on a city from a pilot's viewpoint.",
   "2020年開業、世界で初めてエヴァに「乗れる」施設。高さ15mの初号機がLCLプールから上半身を出し、エントリープラグ搭乗でシンクロ率測定、手のひらでの撮影もできる。設定は太秦に置かれたネルフ「第3新京都市支部」。パイロット視点で街を見下ろせる数少ない場所だ。",
   "2020년 에바에 「탑승」할 수 있는 세계 첫 어트랙션으로 열렸다. 15m 초호기가 LCL 풀에서 솟고 방문객은 엔트리 플러그에 들어가 동기화율 테스트를 하거나 손바닥에 서서 사진 찍을 수 있다. 전제는 우즈마사 네르프 「제3신도쿄시 교토 지부」로 파일럿 시점에서 도시를 내려다볼 수 있는 몇 안 되는 장소 중 하나다.",
-  "Abierta en 2020 como primera atracción del mundo donde puedes «subir» a un Eva: una Unidad-01 de 15 m surge de una piscina LCL, y los visitantes pueden entrar al Entry Plug para prueba de sincronización o pararse en su palma para fotos. La premisa es una «sucursal Kioto de Tokyo-3» de NERV en Uzumasa: uno de los pocos lugares para mirar una ciudad desde el punto de vista de un piloto.",
+  "Abierta en 2020 como primera atracción del mundo donde puedes «subir» a un Eva: una Unidad-01 de 15 m surge de una piscina LCL, y los visitantes pueden entrar al Entry Plug para prueba de sincronización o pararse en su palma para fotos. La premisa es una «sucursal Kioto de Tokio-3» de NERV en Uzumasa: uno de los pocos lugares para mirar una ciudad desde el punto de vista de un piloto.",
   "Ouverte en 2020 comme première attraction au monde où l’on peut « monter » dans un Eva : une Unité-01 de 15 m surgit d’un bassin LCL, et les visiteurs peuvent entrer dans l’Entry Plug pour un test de taux de synchro ou se tenir sur sa paume pour des photos. La prémisse est une « branche Kyoto de Tokyo-3 » de la NERV à Uzumasa — l’un des rares endroits pour regarder une ville du point de vue d’un pilote."
  ],
  "pl.c10.a": [
@@ -2287,7 +2287,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "Small Worlds Tokyo, Ariake (1/80 Tokyo-3)",
   "スモールワールズ東京・有明（1/80第3新東京市）",
   "스몰 월드 도쿄, 아리아케 (1/80 제3신도쿄시)",
-  "Small Worlds Tokyo, Ariake (Tokyo-3 1/80)",
+  "Small Worlds Tokyo, Ariake (Tokio-3 1/80)",
   "Small Worlds Tokyo, Ariake (Tokyo-3 1/80)"
  ],
  "pl.c11.alt": [
@@ -2307,7 +2307,7 @@ window.EVA_DICT=Object.assign(window.EVA_DICT||{},{
   "This indoor miniature museum in Ariake, Tokyo has two Eva zones: a 1/80 Tokyo-3 that sinks underground when the alarm sounds, and a hangar where Units-01, 00 and 02 are released from their cages and launch. Misato's apartment, Rei's room and the school hide in the details — on a day you cannot reach Hakone, this is the panorama version of the pilgrimage.",
   "東京・有明の室内ミニチュア博物館にはエヴァ専用エリアが2つある。1/80第3新東京市は警報とともに地下へ沈み、格納庫エリアでは初号機・零号機・2号機の拘束解除から発進までが再現される。ミサトのマンション、レイの部屋、第壱中学校も細部に隠れている。箱根へ行けない日の「全景版」巡礼だ。",
   "도쿄 아리아케 실내 미니어처 박물관에는 에바 구역 두 곳이 있다. 경보가 울리면 지하로 가라앉는 1/80 제3신도쿄시와 초호기, 영호기, 2호기가 케이지에서 풀려 출격하는 격납고. 미사토 아파트, 레이 방, 학교가 디테일에 숨어 있으며 하코네에 갈 수 없는 날 파노라마판 성지순례다.",
-  "Este museo miniatura interior en Ariake, Tokio tiene dos zonas Eva: un Tokyo-3 1/80 que se hunde bajo tierra cuando suena la alarma, y un hangar donde Unidades-01, 00 y 02 se liberan de jaulas y lanzan. El piso de Misato, la habitación de Rei y la escuela se esconden en detalles: en un día que no puedes llegar a Hakone, esta es la versión panorámica de la peregrinación.",
+  "Este museo miniatura interior en Ariake, Tokio tiene dos zonas Eva: un Tokio-3 1/80 que se hunde bajo tierra cuando suena la alarma, y un hangar donde Unidades-01, 00 y 02 se liberan de jaulas y lanzan. El piso de Misato, la habitación de Rei y la escuela se esconden en detalles: en un día que no puedes llegar a Hakone, esta es la versión panorámica de la peregrinación.",
   "Ce musée miniature intérieur à Ariake, Tokyo a deux zones Eva : un Tokyo-3 1/80 qui s’enfonce sous terre quand l’alarme sonne, et un hangar où Unités-01, 00 et 02 sont libérées de leurs cages et lancent. L’appartement de Misato, la chambre de Rei et l’école se cachent dans les détails — un jour où vous ne pouvez atteindre Hakone, c’est la version panorama du pèlerinage."
  ],
  "pl.c11.a": [

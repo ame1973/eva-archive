@@ -1,4 +1,22 @@
-/* EVA Archive styles: features (load order: base, content, components, features). */
+/* ===== UIUX v2：導航 / 版面 / 關係圖（面向一般瀏覽者） =====
+   主分類：手機固定底部、桌面固定頂部（含站名）；
+   子分類＋麵包屑：內容頂部 sticky 單行，永不換行擠壓；
+   工具列（搜尋・劇透・語言・字體・收藏・糾錯）：頁首靜態列。 */
+body{padding-bottom:calc(66px + var(--safe-b))}
+body.has-sub,body.has-sub2{padding-bottom:calc(66px + var(--safe-b))}
+@media(min-width:861px){body,body.has-sub,body.has-sub2{padding-bottom:0}}
+.wrap{max-width:1120px;padding:0 20px 64px}
+@media(min-width:1440px){.wrap{max-width:1240px}}
+@media(max-width:640px){.wrap{padding:0 14px 48px}}
+
+/* 主導航 */
+nav.mainnav .brand{display:none}
+nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
+@media(max-width:860px){
+  nav.mainnav .row{max-width:760px}
+  nav.mainnav .row button{font-size:12.5px;padding:8px 1px 6px}
+  html[lang="en"] nav.mainnav .row button,html[lang="ja"] nav.mainnav .row button{font-size:11px;letter-spacing:0}
+}
 @media(min-width:641px) and (max-width:860px){
   nav.mainnav .row button{font-size:14px;min-height:66px}
   nav.mainnav .row button svg{width:22px;height:22px}
@@ -57,8 +75,8 @@
 .dirhead{grid-column:1/-1;margin:22px 0 0;font-family:var(--mono);font-size:14px;font-weight:700;
   letter-spacing:.24em;color:var(--acc);border-bottom:1px solid var(--acc-dim);padding-bottom:7px}
 .dirhead:first-child{margin-top:6px}
-.aboutpanel{padding:16px 18px}
-.aboutpanel h2{font-size:clamp(19px,3vw,23px)}
+.sitepanel{padding:16px 18px}
+.sitepanel h2{font-size:clamp(19px,3vw,23px)}
 .hero>img{height:min(56vh,520px)}
 @media(max-width:640px){.hero>img{height:46vh;min-height:340px}.hero .cap{padding:16px 14px 28px}}
 .hero .cap{max-width:1120px;padding-left:20px;padding-right:20px}
@@ -132,7 +150,8 @@
 .gnode:focus-visible rect{stroke:var(--acc2);stroke-width:3}
 .gnode.sel rect{stroke:var(--red);stroke-width:3.5}
 .gnode.dim{opacity:.3}
-.gedge line{stroke:#5c574c;stroke-width:1.6;opacity:.8}
+.gedge line{stroke:#5c574c;stroke-width:1.6;opacity:.8;pointer-events:none}
+.glabel{pointer-events:none}
 .gedge.dim{opacity:.16}
 .gedge.hot line{stroke:var(--red);stroke-width:2.6;opacity:1}
 .gedge .elabel{display:none;pointer-events:none}
@@ -159,3 +178,84 @@
 @media (max-width:640px){.hero .cap{padding-right:52px}.hero .vert{right:10px;font-size:13px}}
 
 .newshead[hidden],.newsgrid[hidden],.newsnote[hidden],.newscard[hidden],.newsempty[hidden]{display:none!important}
+
+/* ===== NERV 終端機美學深化（黑底／橙／警告紅／初號機紫綠／明朝標題卡／
+   等寬系統字／切角面板／警戒條紋／MAGI 掃描線／A.T.力場 六角） ===== */
+body{background-image:
+  radial-gradient(900px 420px at 85% -80px,rgba(123,63,212,.16),transparent 60%),
+  radial-gradient(700px 380px at -10% 30%,rgba(155,225,93,.05),transparent 60%),
+  linear-gradient(rgba(255,123,0,.04) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,123,0,.04) 1px,transparent 1px)}
+::selection{background:var(--purple);color:#fff}
+/* 標題卡：明朝體 + 紅色切角標記 + 警戒條紋收尾 */
+.wrap>h2{position:relative;padding:14px 16px 12px;margin-top:34px;
+  background:linear-gradient(90deg,rgba(200,0,15,.16),rgba(255,123,0,.07) 45%,transparent 80%);
+  border:1px solid var(--line);clip-path:var(--cut)}
+.wrap>h2::before{content:"";flex:0 0 auto;width:12px;height:1.15em;background:var(--redbg);
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%)}
+.wrap>h2::after{content:"";flex:1 1 auto;height:7px;min-width:36px;background:var(--stripe);opacity:.85}
+.wrap>h2:first-child{margin-top:18px}
+/* A.T.力場 六角標記 + 等寬系統標籤 */
+.klabel::before{content:"⬡ ";color:var(--acc2)}
+figcaption{font-family:var(--mono);letter-spacing:.02em}
+figcaption::before{content:"▸ ";color:var(--acc);font-weight:700}
+details.chapter summary .sub,details.ep summary .sub{display:inline-block;
+  background:rgba(200,0,15,.18);padding:1px 8px;clip-path:var(--cut-sm)}
+.point{background:linear-gradient(90deg,rgba(123,63,212,.16),rgba(155,225,93,.05) 70%,transparent);
+  padding:12px 14px;clip-path:var(--cut-sm)}
+.seg button[aria-selected="true"]{background-image:repeating-linear-gradient(45deg,#000 0 8px,transparent 8px 16px);
+  background-size:100% 6px;background-repeat:no-repeat;background-position:bottom}
+table th{font-family:var(--mono);letter-spacing:.08em;color:var(--acc)}
+a:hover{color:var(--acc2)}
+input:focus,select:focus,textarea:focus{border-color:var(--acc2)!important;outline:1px solid rgba(155,225,93,.5)}
+.hero .sysline{text-shadow:0 0 12px rgba(255,123,0,.65)}
+/* 終端機邊框角：卡片四角橙色括號 */
+.card,.cx,.staff,details.chapter,details.ep{
+  background-image:
+   linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc)),
+   linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc));
+  background-size:16px 2px,2px 16px,16px 2px,2px 16px;
+  background-position:0 0,0 0,100% 100%,100% 100%;background-repeat:no-repeat}
+/* 手機 sub nav 改換行，唔橫向捲 */
+@media(max-width:700px){.pagehead .subrow{flex-wrap:wrap;overflow-x:visible}}
+
+/* ===== 人物／圖鑑卡 layout：圖片固定比例＋尺寸上限，文本獨立捲動 =====
+   文本長短唔再改變圖片尺寸；同列卡片等高。 */
+.person{align-items:start}
+.person>img{width:100%;height:auto!important;min-height:0!important;aspect-ratio:4/3;
+  max-height:400px;object-fit:cover;object-position:center 25%;
+  border-bottom:3px solid var(--acc)}
+.person .in{min-width:0}
+.person .in::-webkit-scrollbar,.cx .in::-webkit-scrollbar,.staff .in::-webkit-scrollbar{width:8px}
+.person .in::-webkit-scrollbar-thumb,.cx .in::-webkit-scrollbar-thumb,.staff .in::-webkit-scrollbar-thumb{
+  background:#4a2c0d;border:2px solid #0a0a0a}
+@media(min-width:981px){
+  .person{grid-template-columns:minmax(260px,370px) minmax(0,1fr)}
+  .person>img{position:sticky;top:158px;border-bottom:0;border-right:3px solid var(--acc)}
+  .person .in{max-height:min(80vh,840px);overflow-y:auto}
+}
+@media(min-width:641px) and (max-width:980px){
+  .person{grid-template-columns:minmax(220px,300px) minmax(0,1fr)}
+  .person>img{position:sticky;top:16px;max-height:330px;border-bottom:0;border-right:3px solid var(--acc)}
+  .person .in{max-height:min(82vh,760px);overflow-y:auto}
+}
+@media(max-width:640px){
+  .person{display:block}
+  .person>img{aspect-ratio:16/9;max-height:290px}
+  .person .in{max-height:none;overflow:visible}
+}
+.person .imgstrip img{width:100%;height:auto;min-height:0;aspect-ratio:16/10;max-height:220px;object-fit:cover}
+.codex,.staffgrid{align-items:stretch}
+.cx,.staff{display:flex;flex-direction:column;height:100%}
+.cx>img,.staff>img{flex:0 0 auto;width:100%;height:auto;aspect-ratio:16/9;max-height:235px;
+  object-fit:cover;object-position:center 28%}
+.cx .in,.staff .in{flex:1 1 auto;min-height:0;max-height:335px;overflow-y:auto}
+.cx:not(:has(>img))::before{content:"";display:block;height:9px;background:var(--stripe)}
+.cx:not(:has(>img)) .in{max-height:520px}
+@media(max-width:640px){
+  .cx>img,.staff>img{max-height:205px}
+  .cx .in,.staff .in{max-height:295px}
+}
+details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-ratio:16/9;
+  max-height:400px;object-fit:cover;object-position:center 28%}
+.gallery figure img{width:100%;height:auto;max-height:260px;object-fit:cover}
