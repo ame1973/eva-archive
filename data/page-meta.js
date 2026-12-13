@@ -67,11 +67,11 @@ window.EVA_PAGE_META={
       'EVA characters analysed: Shinji, Rei, Asuka, Kaworu, Misato, Gendo, Mari and Yui — their wounds, key choices, version differences and a clickable relationship graph.',
       'エヴァ人物解析：シンジ、レイ、アスカ、カヲル、ミサト、ゲンドウ、マリ、ユイ。傷、決断、バージョン差異と相関図。','EVA 인물 해석: 신지, 레이, 아스카, 카오루, 미사토, 겐도, 마리, 유이 — 상처, 핵심 선택, 버전 차이, 클릭 관계도.','Personajes EVA analizados: Shinji, Rei, Asuka, Kaworu, Misato, Gendo, Mari y Yui — sus heridas, elecciones clave, diferencias de versión y un gráfico de relaciones clicable.','Personnages EVA analysés : Shinji, Rei, Asuka, Kaworu, Misato, Gendo, Mari et Yui — leurs blessures, choix clés, différences de version et un graphe de relations cliquable.']},
     scenes:{img:'assets/images/img-0ec9c7ee04.jpg',name:['名場面・名台詞庫','名場面・名台詞庫','名场面・名台词库','Iconic Scenes & Lines','名場面・名台詞ライブラリ','명장면과 대사','Escenas y frases icónicas','Scènes et répliques iconiques'],desc:[
-      'EVA 30 個名場面與名台詞：「不可以逃避」「笑一下吧」……每張卡有劇照、日文原句、譯文、出處與解析，可按人物與集數篩選。',
-      'EVA 30 個名場面同名台詞：「唔可以逃避」「笑下啦」……每張卡有劇照、日文原句、譯文、出處同解析，可以按人物同集數篩選。',
-      'EVA 30 个名场面与名台词：“不可以逃避”“笑一下吧”……每张卡有剧照、日文原句、译文、出处与解析，可按人物与集数筛选。',
-      '30 iconic EVA scenes and lines — “I mustn’t run away”, “Why don’t you try smiling?” — with stills, original Japanese, translations, sources and analysis.',
-      'エヴァ名場面・名台詞30選。「逃げちゃダメだ」「笑えばいいと思うよ」など、劇照・原句・出典・解説付き。','명장면과 대사 30개 — 「도망치면 안 돼」, 「웃어 보는 건 어때?」 — 장면, 일본어 원문, 번역, 출처, 해석.','30 escenas y frases icónicas EVA — «No debo huir», «¿Por qué no intentas sonreír?» — con fotogramas, japonés original, traducciones, fuentes y análisis.','30 scènes et répliques iconiques EVA — « Je ne dois pas fuir », « Pourquoi ne pas essayer de sourire ? » — avec images, japonais original, traductions, sources et analyse.']},
+      'EVA 51 個名場面與名台詞：「不可以逃避」「笑一下吧」……每張卡有劇照、日文原句、譯文、出處與解析，可按人物與集數篩選。',
+      'EVA 51 個名場面同名台詞：「唔可以逃避」「笑下啦」……每張卡有劇照、日文原句、譯文、出處同解析，可以按人物同集數篩選。',
+      'EVA 51 个名场面与名台词：“不可以逃避”“笑一下吧”……每张卡有剧照、日文原句、译文、出处与解析，可按人物与集数筛选。',
+      '51 iconic EVA scenes and lines — “I mustn’t run away”, “Why don’t you try smiling?” — with stills, original Japanese, translations, sources and analysis.',
+      'エヴァ名場面・名台詞51選。「逃げちゃダメだ」「笑えばいいと思うよ」など、劇照・原句・出典・解説付き。','명장면과 대사 51개 — 「도망치면 안 돼」, 「웃어 보는 건 어때?」 — 장면, 일본어 원문, 번역, 출처, 해석.','51 escenas y frases icónicas EVA — «No debo huir», «¿Por qué no intentas sonreír?» — con fotogramas, japonés original, traducciones, fuentes y análisis.','51 scènes et répliques iconiques EVA — « Je ne dois pas fuir », « Pourquoi ne pas essayer de sourire ? » — avec images, japonais original, traductions, sources et analyse.']},
     music:{img:'assets/images/img-17d17b6ef5.jpg',name:['音樂與歌單','音樂與歌單','音乐与歌单','Music & Playlist','音楽とプレイリスト','음악과 플레이리스트','Música y lista','Musique et playlist'],desc:[
       'EVA 音樂：高橋洋子《殘酷天使的行動綱領》、宇多田光《Beautiful World》、鷺巢詩郎配樂與一晚聽完歌單，附出處與聆聽連結。',
       'EVA 音樂：高橋洋子《殘酷天使的行動綱領》、宇多田光《Beautiful World》、鷺巢詩郎配樂同一晚聽晒歌單，附出處同聆聽連結。',
