@@ -1,0 +1,859 @@
+'use client';
+
+/**
+ * Site shell — header/nav/toolbar/breadcrumb/footer/report modal/
+ * lightbox, converted from the original index.html shell markup with
+ * classes, ids and data-i18n keys unchanged. Persists across route
+ * changes (root layout), like the original single-page shell.
+ * Behaviour ported from js/app.js (nav/subnav/crumb, search, spoiler,
+ * font size, lightbox, back-to-top), js/i18n.js (language switch) and
+ * js/meta-bookmarks.js (per-view title/meta, bookmark badge).
+ */
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { usePathname, useRouter } from 'next/navigation';
+import {
+  eva,
+  reducedMotion,
+  requestJump,
+  runOnLangCallbacks,
+  saveScrollPos,
+  t,
+  type NavigateOptions,
+} from '../lib/eva';
+import {
+  applyLangToDocument,
+  isLang,
+  langIndex,
+  type Lang,
+} from '../lib/i18n';
+import {
+  GROUPS,
+  GROUP_LABEL,
+  GROUP_OF,
+  GROUP_ORDER,
+  VIEWS,
+  viewFromPathname,
+  viewPath,
+} from '../lib/navigation';
+import { bookmarkCount } from '../lib/page-runtime';
+import { initReport } from '../lib/report';
+import pageMeta from '../data/page-meta.json';
+
+const PAGE_META = pageMeta as unknown as Record<
+  string,
+  { img: string; name: string[] | null; desc: string[] }
+>;
+const LOCALES = ['zh_HK', 'yue_HK', 'zh_CN', 'en_US', 'ja_JP', 'ko_KR', 'es_ES', 'fr_FR'];
+const CATKEY: Record<string, string> = {
+  '劇情分章': 'cat.story', '逐集導讀': 'cat.episodes', '邊度睇': 'cat.watch',
+  '使徒圖鑑': 'cat.angelCodex', '機體圖鑑': 'cat.evaCodex', '組織圖鑑': 'cat.orgCodex',
+  '地點圖鑑': 'cat.placeCodex', '人物解析': 'cat.people', '配角速覽': 'cat.supporting',
+  '名場面': 'cat.scenes', '音樂': 'cat.music', '冷知識': 'cat.trivia',
+  '聲優': 'cat.voice', '製作人員': 'cat.staff', '版本差異': 'cat.versions',
+  '時間線': 'cat.timeline', '世界觀詞彙': 'cat.world', '主題解析': 'cat.themes',
+  '漫畫・外傳': 'cat.manga', '來源': 'cat.sources',
+};
+
+interface SearchEntry {
+  view: string;
+  sub: string | null;
+  cat: string;
+  details: boolean;
+  title: string[];
+  text: string[];
+}
+
+interface LightboxState {
+  list: HTMLImageElement[];
+  idx: number;
+}
+
+function captionOf(img: HTMLImageElement): string {
+  const fig = img.closest('figure');
+  if (fig) {
+    const fc = fig.querySelector('figcaption');
+    if (fc) return fc.textContent ?? '';
+  }
+  const card = img.closest('.scene,.cx,.person,.staff,.randompanel');
+  if (card) {
+    const src = card.querySelector('.src');
+    if (src && img.closest('.scene,.randompanel')) return src.textContent ?? '';
+    const h = card.querySelector('h3');
+    if (h) return h.textContent ?? '';
+  }
+  return img.getAttribute('alt') || '';
+}
+
+const GROUP_ICONS: Record<string, ReactNode> = {
+  home: (
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 11v5" /><path d="M12 8h.01" /></svg>
+  ),
+  story: (
+    <svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z" /><path d="M4 19a2 2 0 0 1 2-2h13" /></svg>
+  ),
+  codex: (
+    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2" /><rect x="13" y="3" width="8" height="8" rx="2" /><rect x="3" y="13" width="8" height="8" rx="2" /><rect x="13" y="13" width="8" height="8" rx="2" /></svg>
+  ),
+  scenes: (
+    <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z" /></svg>
+  ),
+  analysis: (
+    <svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4" /><path d="M12 3a6 6 0 0 0-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0 0 12 3z" /></svg>
+  ),
+};
+
+export default function SiteShell({ children }: { children: ReactNode }) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const view = viewFromPathname(pathname ?? '/');
+  const [lang, setLang] = useState<Lang>('en');
+  const [sub, setSub] = useState<string | null>(null);
+  const [subLabel, setSubLabel] = useState('');
+  const [showSpoilers, setShowSpoilers] = useState(true);
+  const [fontSize, setFontSizeState] = useState<'small' | 'medium' | 'large'>('medium');
+  const [bmCount, setBmCount] = useState(0);
+  const [query, setQuery] = useState('');
+  const [resultsOpen, setResultsOpen] = useState(false);
+  const [searchIndex, setSearchIndex] = useState<SearchEntry[] | null>(null);
+  const [lightbox, setLightbox] = useState<LightboxState | null>(null);
+  const [backTopVisible, setBackTopVisible] = useState(false);
+  const prevLang = useRef<Lang | null>(null);
+  const lbReturnFocus = useRef<Element | null>(null);
+  const subnavRef = useRef<HTMLDivElement>(null);
+  const viewRef = useRef(view);
+  viewRef.current = view;
+
+  eva.lang = lang;
+  eva.view = view;
+
+  const navigate = useCallback(
+    (target: string, targetSub?: string | null, opts: NavigateOptions = {}) => {
+      let dest = target;
+      let destSub = targetSub ?? null;
+      if (dest === 'timeline') {
+        dest = 'behind';
+        destSub = destSub || 'behind-timeline';
+      }
+      if (!VIEWS.includes(dest)) dest = 'home';
+      const current = viewRef.current;
+      if (dest === current) {
+        if (destSub) {
+          eva.activateSub?.(destSub);
+          const h = '#' + dest + '/' + destSub;
+          if (location.hash !== h) history.pushState(null, '', h);
+        }
+        if (!opts.keepScroll) {
+          saveScrollPos(current, 0);
+          window.scrollTo(0, 0);
+        }
+        return;
+      }
+      saveScrollPos(current, window.scrollY);
+      try {
+        sessionStorage.setItem(
+          'eva-nav',
+          JSON.stringify({
+            view: dest,
+            keepScroll: !!opts.keepScroll,
+            restore: !destSub && !opts.jump && !opts.keepScroll,
+          }),
+        );
+      } catch {
+        /* ignore */
+      }
+      setSub(destSub);
+      router.push(viewPath(dest) + (destSub ? '#' + dest + '/' + destSub : ''), {
+        scroll: false,
+      });
+    },
+    [router],
+  );
+  eva.navigate = navigate;
+
+  /* Initial language/font from the preferences-init inline script
+     (which already applied them to <html> before first paint). */
+  useEffect(() => {
+    let savedLang: string | null = null;
+    try {
+      savedLang = localStorage.getItem('eva-lang');
+    } catch {
+      /* ignore */
+    }
+    if (!isLang(savedLang)) {
+      savedLang = document.documentElement.getAttribute('data-lang');
+    }
+    if (isLang(savedLang)) setLang(savedLang);
+    const savedFont = document.documentElement.getAttribute('data-font');
+    if (savedFont === 'small' || savedFont === 'large') setFontSizeState(savedFont);
+    setBmCount(bookmarkCount());
+  }, []);
+
+  /* Language switch: apply to document + dynamic regions, persist.
+     The first run (initial 'en' state, before the restore above lands)
+     must not apply or persist, or it clobbers the saved language. */
+  useEffect(() => {
+    if (prevLang.current === null) {
+      prevLang.current = lang;
+      return;
+    }
+    if (prevLang.current === lang) return;
+    prevLang.current = lang;
+    applyLangToDocument(lang);
+    runOnLangCallbacks();
+    try {
+      localStorage.setItem('eva-lang', lang);
+    } catch {
+      /* ignore */
+    }
+  }, [lang]);
+
+  /* Per-view title/meta in the current language (metaUpdate port).
+     Next's head manager re-applies the route's static (English)
+     metadata after hydration/navigation, overwriting the localized
+     title set here, so re-apply after it settles. */
+  useEffect(() => {
+    const m = PAGE_META[view] ?? PAGE_META.home;
+    const i = langIndex(lang);
+    const site = t('ui.title');
+    const title = m.name ? m.name[i] + (i === 3 ? ' | ' : '｜') + site : site;
+    const desc = m.desc[i];
+    const img = m.img.startsWith('assets/') ? '/' + m.img : m.img;
+    const applyMeta = () => {
+      document.title = title;
+      const setMeta = (sel: string, val: string) => {
+        const el = document.querySelector(sel);
+        if (el) el.setAttribute('content', val);
+      };
+      setMeta('meta[name="description"]', desc);
+      setMeta('meta[property="og:title"]', title);
+      setMeta('meta[property="og:description"]', desc);
+      setMeta('meta[property="og:image"]', img);
+      setMeta('meta[property="og:locale"]', LOCALES[i]);
+      setMeta('meta[name="twitter:title"]', title);
+      setMeta('meta[name="twitter:description"]', desc);
+      setMeta('meta[name="twitter:image"]', img);
+    };
+    applyMeta();
+    const raf = requestAnimationFrame(applyMeta);
+    const timer = setTimeout(applyMeta, 200);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(timer);
+    };
+  }, [view, lang]);
+
+  /* Sub-panel state follows page-runtime activation. The page runtime
+     (child effect) activates the initial sub-panel before this shell's
+     effects run, so sync from eva.sub instead of resetting blindly —
+     otherwise the breadcrumb loses its sub label on hash deep links. */
+  useEffect(() => {
+    setSub(eva.sub);
+    if (!eva.sub) setSubLabel('');
+  }, [view]);
+  useEffect(() => {
+    const onSub = (e: Event) => {
+      const target = (e as CustomEvent<string>).detail;
+      setSub(target);
+      const btn = document.querySelector('.seg button[data-target="' + target + '"]');
+      setSubLabel(btn ? (btn.textContent ?? '').replace(/\s+/g, ' ').trim() : '');
+    };
+    window.addEventListener('eva:sub', onSub);
+    return () => window.removeEventListener('eva:sub', onSub);
+  }, []);
+  useEffect(() => {
+    if (!sub) return;
+    const btn = document.querySelector('.seg button[data-target="' + sub + '"]');
+    if (btn) setSubLabel((btn.textContent ?? '').replace(/\s+/g, ' ').trim());
+  }, [lang, sub]);
+
+  /* Centre the active subnav tab when it overflows (renderSubnav port). */
+  useEffect(() => {
+    const nav = subnavRef.current;
+    if (!nav) return;
+    const active = nav.querySelector<HTMLElement>('button[aria-current="page"]');
+    if (active && nav.scrollWidth > nav.clientWidth) {
+      const target = active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
+      nav.scrollLeft = Math.max(0, target);
+    }
+  }, [view, lang]);
+
+  /* Legacy hash URLs (#view/sub) from the single-page site. */
+  useEffect(() => {
+    const fromHash = () => {
+      const h = location.hash.replace('#', '');
+      if (!h) return;
+      const parts = h.split('/');
+      let dest = parts[0];
+      let destSub = parts[1] || null;
+      if (dest === 'timeline') {
+        dest = 'behind';
+        destSub = destSub || 'behind-timeline';
+      }
+      if (!VIEWS.includes(dest)) return;
+      if (dest !== viewRef.current) {
+        navigate(dest, destSub, {});
+      } else if (destSub) {
+        eva.activateSub?.(destSub);
+      }
+    };
+    fromHash();
+    window.addEventListener('hashchange', fromHash);
+    return () => window.removeEventListener('hashchange', fromHash);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  /* Report modal wiring (once). */
+  useEffect(() => initReport(), []);
+
+  /* Bookmark badge. */
+  useEffect(() => {
+    const onBm = () => setBmCount(bookmarkCount());
+    window.addEventListener('eva:bookmarks', onBm);
+    return () => window.removeEventListener('eva:bookmarks', onBm);
+  }, []);
+
+  /* Back-to-top + per-view scroll tracking. */
+  useEffect(() => {
+    let tick = false;
+    const onScroll = () => {
+      if (tick) return;
+      tick = true;
+      requestAnimationFrame(() => {
+        tick = false;
+        setBackTopVisible(window.scrollY > 600);
+        saveScrollPos(viewRef.current, window.scrollY);
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  /* Lightbox: open on .view img click/Enter (bookmark-list images were
+     not zoomable in the original, as the list renders after wiring). */
+  useEffect(() => {
+    const openLb = (img: HTMLImageElement) => {
+      const viewEl = img.closest('.view');
+      const scope: ParentNode = viewEl ?? document;
+      let list = Array.from(scope.querySelectorAll<HTMLImageElement>('img')).filter(
+        (im) => im.getClientRects().length > 0 && !im.closest('#bmList'),
+      );
+      if (!list.length) list = [img];
+      lbReturnFocus.current = document.activeElement;
+      setLightbox({ list, idx: Math.max(0, list.indexOf(img)) });
+      document.body.style.overflow = 'hidden';
+      requestAnimationFrame(() => document.getElementById('lbClose')?.focus());
+    };
+    const onClick = (e: Event) => {
+      const target = e.target as Element;
+      const img = target.closest?.('.view img') as HTMLImageElement | null;
+      if (!img || img.closest('#bmList') || img.closest('.lightbox')) return;
+      if (document.body.classList.contains('hide-spoil') && img.closest('.spoil:not(.revealed)')) {
+        return; /* spoiler reveal handles this click first */
+      }
+      openLb(img);
+    };
+    const onKeydown = (e: KeyboardEvent) => {
+      const target = e.target as Element;
+      if (
+        (e.key === 'Enter' || e.key === ' ') &&
+        target.tagName === 'IMG' &&
+        target.closest('.view') &&
+        !target.closest('#bmList')
+      ) {
+        e.preventDefault();
+        openLb(target as HTMLImageElement);
+      }
+    };
+    document.addEventListener('click', onClick);
+    document.addEventListener('keydown', onKeydown);
+    return () => {
+      document.removeEventListener('click', onClick);
+      document.removeEventListener('keydown', onKeydown);
+    };
+  }, []);
+
+  const closeLb = useCallback(() => {
+    setLightbox(null);
+    document.body.style.overflow = '';
+    const back = lbReturnFocus.current as HTMLElement | null;
+    if (back?.focus) back.focus();
+  }, []);
+  const stepLb = useCallback((d: number) => {
+    setLightbox((lb) =>
+      lb && lb.list.length >= 2
+        ? { list: lb.list, idx: (lb.idx + d + lb.list.length) % lb.list.length }
+        : lb,
+    );
+  }, []);
+  useEffect(() => {
+    if (!lightbox) return;
+    const onKeydown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeLb();
+      else if (e.key === 'ArrowLeft') stepLb(-1);
+      else if (e.key === 'ArrowRight') stepLb(1);
+    };
+    document.addEventListener('keydown', onKeydown);
+    return () => document.removeEventListener('keydown', onKeydown);
+  }, [lightbox, closeLb, stepLb]);
+  const lbTouch = useRef<{ x: number; y: number } | null>(null);
+
+  /* Search: index lazy-loaded on first focus. */
+  const ensureSearchIndex = useCallback(() => {
+    if (searchIndex) return;
+    fetch('/search-index.json')
+      .then((r) => r.json())
+      .then((data: SearchEntry[]) => setSearchIndex(data))
+      .catch(() => setSearchIndex([]));
+  }, [searchIndex]);
+  useEffect(() => {
+    const onDocClick = (e: Event) => {
+      if (!(e.target as Element).closest('.toolbar')) setResultsOpen(false);
+    };
+    document.addEventListener('click', onDocClick);
+    return () => document.removeEventListener('click', onDocClick);
+  }, []);
+
+  const li = langIndex(lang);
+  const q = query.trim();
+  const hits =
+    q && searchIndex
+      ? searchIndex
+          .map((entry, idx) => ({ entry, idx }))
+          .filter(({ entry }) => entry.text[li].includes(q))
+          .slice(0, 12)
+      : [];
+
+  const group = GROUP_OF[view] ?? 'home';
+  const subItems = GROUPS[group];
+  const curItem = subItems.find((it) => it[0] === view);
+
+  const onGroupClick = (g: string) => {
+    if (GROUP_OF[view] === g) {
+      saveScrollPos(view, 0);
+      window.scrollTo(0, 0);
+    } else {
+      navigate(GROUPS[g][0][0], null, {});
+    }
+  };
+
+  const onSpoilerToggle = () => {
+    const show = !showSpoilers;
+    setShowSpoilers(show);
+    eva.showSpoilers = show;
+    document.body.classList.toggle('hide-spoil', !show);
+    const spoilTag = document.getElementById('spoilTag');
+    if (spoilTag) spoilTag.textContent = show ? t('ui.spoilerAll') : t('ui.spoilerHidden');
+    if (show) {
+      document
+        .querySelectorAll('.spoil.revealed')
+        .forEach((el) => el.classList.remove('revealed'));
+    }
+  };
+
+  const onFontSize = (size: 'small' | 'medium' | 'large') => {
+    setFontSizeState(size);
+    if (size === 'small' || size === 'large') {
+      document.documentElement.setAttribute('data-font', size);
+    } else {
+      document.documentElement.removeAttribute('data-font');
+    }
+    try {
+      localStorage.setItem('eva-font-size', size);
+    } catch {
+      /* ignore */
+    }
+  };
+
+  const lbImg = lightbox ? lightbox.list[lightbox.idx] : null;
+  useEffect(() => {
+    if (!lightbox) return;
+    [lightbox.idx - 1, lightbox.idx + 1].forEach((i) => {
+      const n = lightbox.list[(i + lightbox.list.length) % lightbox.list.length];
+      if (n) {
+        const pre = new Image();
+        pre.src = n.getAttribute('src') ?? '';
+      }
+    });
+  }, [lightbox]);
+
+  return (
+    <>
+      <nav className="mainnav" aria-label="主導航" data-i18n-aria="ui.mainNav">
+        <button
+          className="brand"
+          data-goto="home"
+          aria-label="EVA Archive — Home"
+          data-i18n-aria="ui.brandHome"
+          onClick={() => navigate('home', null, {})}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="brandlogo" src="/assets/images/logo.png" alt="EVA ARCHIVE" width={512} height={512} />
+        </button>
+        <div className="row" role="tablist" aria-label="主分類" data-i18n-aria="ui.mainCats">
+          {GROUP_ORDER.map((g) => (
+            <button
+              key={g}
+              role="tab"
+              data-group={g}
+              aria-selected={group === g}
+              onClick={() => onGroupClick(g)}
+            >
+              {GROUP_ICONS[g]}
+              <span data-i18n={GROUP_LABEL[g]}>{t(GROUP_LABEL[g])}</span>
+            </button>
+          ))}
+        </div>
+      </nav>
+
+      <div className="toolbar">
+        <div className="in">
+          <button
+            className="brandlogo-btn"
+            data-goto="home"
+            aria-label="EVA Archive — Home"
+            data-i18n-aria="ui.brandHome"
+            onClick={() => navigate('home', null, {})}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/assets/images/logo.png" alt="EVA ARCHIVE" width={512} height={512} />
+          </button>
+          <span className="nervlabel" aria-hidden="true">NERV</span>
+          <label className="searchbox">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
+            <input
+              id="search"
+              type="search"
+              placeholder="搜尋使徒、漫畫、平台、集數、台詞…"
+              aria-label="搜尋全站內容"
+              data-i18n-ph="ui.searchPh"
+              data-i18n-aria="ui.searchLabel"
+              autoComplete="off"
+              value={query}
+              onFocus={ensureSearchIndex}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                setResultsOpen(true);
+                ensureSearchIndex();
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Escape') {
+                  setResultsOpen(false);
+                  (e.target as HTMLInputElement).blur();
+                }
+              }}
+            />
+          </label>
+          <button
+            className="spoilbtn"
+            id="spoilToggle"
+            aria-pressed={showSpoilers}
+            aria-label="劇透開關"
+            data-i18n-aria="ui.spoilerToggle"
+            onClick={onSpoilerToggle}
+          >
+            <span id="spoilLabel">{showSpoilers ? t('ui.spoilerOn') : t('ui.spoilerOff')}</span>
+            <span className="sw" aria-hidden="true"></span>
+          </button>
+          <div className="langwrap">
+            <span className="langlabel" aria-hidden="true">LANG</span>
+            <select
+              className="langsel"
+              id="langSel"
+              aria-label="Language"
+              data-i18n-aria="ui.language"
+              value={lang}
+              onChange={(e) => {
+                if (isLang(e.target.value)) setLang(e.target.value);
+              }}
+            >
+              <option value="en">English</option>
+              <option value="zh-Hant">繁體中文</option>
+              <option value="yue">廣東話</option>
+              <option value="zh-Hans">简体中文</option>
+              <option value="ja">日本語</option>
+              <option value="ko">한국어</option>
+              <option value="es">Español</option>
+              <option value="fr">Français</option>
+            </select>
+          </div>
+          <div className="fontseg" role="group" aria-label="字體大小" data-i18n-aria="ui.fontSize">
+            <button data-fontsize="small" aria-pressed={fontSize === 'small'} aria-label="小字體" data-i18n-aria="ui.fontSmallLabel" onClick={() => onFontSize('small')}>
+              <span data-i18n="ui.fontSmall">小</span>
+            </button>
+            <button data-fontsize="medium" aria-pressed={fontSize === 'medium'} aria-label="中字體" data-i18n-aria="ui.fontMediumLabel" onClick={() => onFontSize('medium')}>
+              <span data-i18n="ui.fontMedium">中</span>
+            </button>
+            <button data-fontsize="large" aria-pressed={fontSize === 'large'} aria-label="大字體" data-i18n-aria="ui.fontLargeLabel" onClick={() => onFontSize('large')}>
+              <span data-i18n="ui.fontLarge">大</span>
+            </button>
+          </div>
+          <button
+            className="bmtoolbar"
+            id="bmToolbar"
+            aria-label="我的收藏"
+            data-i18n-aria="bm.title"
+            onClick={() => navigate('bookmarks', null, {})}
+          >
+            <span className="star" aria-hidden="true">★</span>
+            <span className="bmlabel" data-i18n="bm.toolbar">收藏</span>
+            <span className="bmbadge" id="bmBadge" hidden={bmCount === 0}>{bmCount}</span>
+          </button>
+          <button className="rpbtn" id="rpToolbar" aria-label="回報錯處或譯文問題" data-i18n-aria="rp.openLabel">
+            <span className="flag" aria-hidden="true">⚑</span>
+            <span data-i18n="rp.toolbar">糾錯</span>
+          </button>
+          <div className="results" id="results" hidden={!resultsOpen || !q}>
+            {q && searchIndex && hits.length === 0 ? (
+              <div className="none">{t('ui.searchNone', { q })}</div>
+            ) : (
+              hits.map(({ entry, idx }) => {
+                const text = entry.text[li];
+                const i = text.indexOf(q);
+                const snip = text.slice(Math.max(0, i - 24), i + 64);
+                const catLabel = CATKEY[entry.cat]
+                  ? t(CATKEY[entry.cat])
+                  : entry.cat.startsWith('cat.')
+                    ? t(entry.cat)
+                    : entry.cat;
+                return (
+                  <button
+                    key={idx}
+                    onClick={() => {
+                      setResultsOpen(false);
+                      requestJump({
+                        view: entry.view,
+                        sub: entry.sub,
+                        searchIdx: idx,
+                        openDetails: entry.details,
+                      });
+                    }}
+                  >
+                    <span className="cat">{catLabel}</span> {entry.title[li]}
+                    <span className={'snip' + (!showSpoilers ? ' spoil' : '')}>{'…' + snip + '…'}</span>
+                  </button>
+                );
+              })
+            )}
+          </div>
+        </div>
+      </div>
+
+      <div className="pagehead" id="pagehead">
+        <div className="in">
+          <p className="crumb" id="crumb" aria-live="polite" hidden={view === 'home'}>
+            {view !== 'home' && (
+              <>
+                <button type="button" onClick={() => navigate('home', null, {})}>
+                  {t('sub.home')}
+                </button>
+                <span className="sep" aria-hidden="true">›</span>
+                <button type="button" onClick={() => navigate(GROUPS[group][0][0], null, {})}>
+                  {t(GROUP_LABEL[group])}
+                </button>
+                <span className="sep" aria-hidden="true">›</span>
+                {sub && subLabel ? (
+                  <>
+                    <button type="button" onClick={() => navigate(view, null, {})}>
+                      {curItem ? t(curItem[1]) : ''}
+                    </button>
+                    <span className="sep" aria-hidden="true">›</span>
+                    <span className="sub" aria-current="page">{subLabel}</span>
+                  </>
+                ) : (
+                  <span className="cur" aria-current="page">
+                    {curItem ? t(curItem[1]) : ''}
+                  </span>
+                )}
+              </>
+            )}
+          </p>
+          <div
+            className="subrow"
+            id="subnav"
+            role="tablist"
+            aria-label={t('ui.subNav')}
+            data-i18n-aria="ui.subNav"
+            ref={subnavRef}
+          >
+            {subItems.map(([target, labelKey]) => (
+              <button
+                key={target}
+                role="tab"
+                aria-selected={target === view}
+                aria-current={target === view ? 'page' : undefined}
+                onClick={() => navigate(target, null, {})}
+              >
+                {t(labelKey)}
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {children}
+
+      <footer className="sitefooter">
+        <span data-i18n="ui.footer">
+          劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有；本站為非官方資訊站，僅供參考與評論用途。劇情整理以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，非官方設定。
+        </span>
+        <br />
+        <nav className="footnav" aria-label="頁尾導航">
+          <button data-goto="home" onClick={() => navigate('home', null, {})}>
+            <span data-i18n="sub.home">首頁</span>
+          </button>
+          <button data-goto="story" onClick={() => navigate('story', null, {})}>
+            <span data-i18n="nav.story">劇情</span>
+          </button>
+          <button data-goto="people" onClick={() => navigate('people', null, {})}>
+            <span data-i18n="nav.codex">人物・圖鑑</span>
+          </button>
+          <button data-goto="scenes" onClick={() => navigate('scenes', null, {})}>
+            <span data-i18n="nav.scenes">精選・延伸</span>
+          </button>
+          <button data-goto="analysis" onClick={() => navigate('analysis', null, {})}>
+            <span data-i18n="nav.analysis">解析</span>
+          </button>
+          <button data-goto="news" onClick={() => navigate('news', null, {})}>
+            <span data-i18n="sub.news">最新消息</span>
+          </button>
+          <button data-goto="official" onClick={() => navigate('official', null, {})}>
+            <span data-i18n="sub.official">官方渠道</span>
+          </button>
+          <button data-goto="about" onClick={() => navigate('about', null, {})}>
+            <span data-i18n="sub.about">關於本站</span>
+          </button>
+          <button data-goto="bookmarks" onClick={() => navigate('bookmarks', null, {})}>
+            <span data-i18n="sub.bookmarks">收藏</span>
+          </button>
+        </nav>
+      </footer>
+
+      <div className="rpmodal" id="rpModal" hidden role="dialog" aria-modal="true" aria-labelledby="rpTitle">
+        <div className="rppanel">
+          <h2 id="rpTitle"><span data-i18n="rp.title">糾錯回報</span></h2>
+          <p className="lead"><span data-i18n="rp.lead"></span></p>
+          <div className="rpfield">
+            <span className="rplabel" id="rpTypeLabel"><span data-i18n="rp.type">回報類型</span></span>
+            <div className="seg tight" role="tablist" aria-labelledby="rpTypeLabel" style={{ margin: 0 }}>
+              <button role="tab" data-rptype="content" aria-selected="true"><span data-i18n="rp.tContent">內容錯誤</span></button>
+              <button role="tab" data-rptype="trans" aria-selected="false"><span data-i18n="rp.tTrans">譯文不順</span></button>
+              <button role="tab" data-rptype="link" aria-selected="false"><span data-i18n="rp.tLink">連結失效</span></button>
+              <button role="tab" data-rptype="other" aria-selected="false"><span data-i18n="rp.tOther">其他建議</span></button>
+            </div>
+          </div>
+          <div className="rpfield">
+            <label htmlFor="rpPage"><span data-i18n="rp.page">所在頁面</span></label>
+            <select id="rpPage"></select>
+          </div>
+          <div className="rpfield">
+            <label htmlFor="rpQuote"><span data-i18n="rp.quote">出問題的原文</span></label>
+            <textarea id="rpQuote" rows={3} data-i18n-ph="rp.quotePh" placeholder="貼上或輸入出問題的句子…"></textarea>
+          </div>
+          <div className="rpfield">
+            <label htmlFor="rpDetail"><span data-i18n="rp.detail">問題說明與建議改法</span></label>
+            <textarea id="rpDetail" rows={4} data-i18n-ph="rp.detailPh" placeholder="例如：第 6 話導讀的年份寫錯，應該是…"></textarea>
+          </div>
+          <div className="rpactions">
+            <button className="gotobtn" id="rpGithub" style={{ margin: 0 }}><span data-i18n="rp.github">在 GitHub Issues 提交</span></button>
+            <button className="shufflebtn" id="rpCopy"><span data-i18n="rp.copy">複製回報內容（後備）</span></button>
+            <button className="shufflebtn" id="rpSave"><span data-i18n="rp.save">儲存到本機清單</span></button>
+            <button className="shufflebtn" id="rpClose"><span data-i18n="rp.close">關閉</span></button>
+          </div>
+          <p className="rpstatus" id="rpStatus" aria-live="polite"></p>
+          <p className="rpnote"><span data-i18n="rp.ghNote">提交 GitHub Issue 需要 GitHub 帳號；按下提交後會在新分頁開啟已預填標題與內容的 Issue，檢查無誤後再按 GitHub 頁面上的提交按鈕。沒有 GitHub 帳號時，可用「複製回報內容」作後備。</span></p>
+          <div className="rpfield">
+            <span className="rplabel"><span data-i18n="rp.listTitle">本機已儲存的回報</span></span>
+            <div className="rplist" id="rpList"></div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        className="lightbox"
+        id="lightbox"
+        hidden={!lightbox}
+        role="dialog"
+        aria-modal="true"
+        aria-label="劇照大圖檢視"
+        data-i18n-aria="ui.lbLabel"
+        onClick={(e) => {
+          if (e.target === e.currentTarget || (e.target as Element).id === 'lbStage') {
+            closeLb();
+          }
+        }}
+        onTouchStart={(e) => {
+          lbTouch.current = {
+            x: e.changedTouches[0].clientX,
+            y: e.changedTouches[0].clientY,
+          };
+        }}
+        onTouchEnd={(e) => {
+          if (!lbTouch.current) return;
+          const dx = e.changedTouches[0].clientX - lbTouch.current.x;
+          const dy = e.changedTouches[0].clientY - lbTouch.current.y;
+          lbTouch.current = null;
+          if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+            stepLb(dx < 0 ? 1 : -1);
+          } else if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.4) closeLb();
+        }}
+      >
+        <div className="lbtop">
+          <span className="lbcount" id="lbCount">
+            {lightbox ? lightbox.idx + 1 + ' / ' + lightbox.list.length : ''}
+          </span>
+          <span className="lbhint"><span data-i18n="ui.lbHint">左右滑動或方向鍵切換・Esc 或點擊背景關閉</span></span>
+          <button className="lbclose" id="lbClose" aria-label="關閉大圖" data-i18n-aria="ui.lbClose" onClick={closeLb}>✕</button>
+        </div>
+        <div className="lbstage" id="lbStage">
+          <button
+            className="lbnav lbprev"
+            id="lbPrev"
+            aria-label="上一張"
+            data-i18n-aria="ui.lbPrev"
+            style={{ display: lightbox && lightbox.list.length > 1 ? '' : 'none' }}
+            onClick={(e) => {
+              e.stopPropagation();
+              stepLb(-1);
+            }}
+          >
+            ‹
+          </button>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            id="lbImg"
+            alt={lbImg?.getAttribute('alt') ?? ''}
+            src={lbImg ? lbImg.currentSrc || lbImg.getAttribute('src') || undefined : undefined}
+          />
+          <button
+            className="lbnav lbnext"
+            id="lbNext"
+            aria-label="下一張"
+            data-i18n-aria="ui.lbNext"
+            style={{ display: lightbox && lightbox.list.length > 1 ? '' : 'none' }}
+            onClick={(e) => {
+              e.stopPropagation();
+              stepLb(1);
+            }}
+          >
+            ›
+          </button>
+        </div>
+        <p className="lbcap" id="lbCap">{lbImg ? captionOf(lbImg) : ''}</p>
+      </div>
+
+      <button
+        className={'backtop' + (backTopVisible ? ' show' : '')}
+        id="backTop"
+        aria-label="返回頂部"
+        data-i18n-aria="ui.backTopLabel"
+        hidden={!backTopVisible}
+        onClick={() => {
+          window.scrollTo({ top: 0, behavior: reducedMotion() ? 'auto' : 'smooth' });
+        }}
+      >
+        <span data-i18n="ui.backTop">↑ 返回頂部</span>
+      </button>
+    </>
+  );
+}
+
