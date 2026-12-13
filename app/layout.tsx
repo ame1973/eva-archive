@@ -84,7 +84,7 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&family=Share+Tech+Mono&display=swap"
           rel="stylesheet"
         />
-        <link rel="preload" as="image" href="/assets/images/img-36f73e5194.webp" fetchPriority="high" />
+        <link rel="preload" as="image" href="/assets/images/img-57663b1cbf.jpg" fetchPriority="high" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON_LD }}
