@@ -1,0 +1,216 @@
+/* EVA Archive styles, part 3 of 4 (load order matters). */
+/* ---------- 工具列：MAGI 搜尋＋劇透開關 ---------- */
+.toolbar{position:sticky;top:0;z-index:40;background:var(--navbg);border-bottom:1px solid var(--line)}
+.toolbar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--stripe)}
+@media(min-width:861px){.toolbar{top:var(--navh,58px)}}
+.toolbar .in{max-width:1080px;margin:0 auto;padding:10px 16px 14px;display:flex;gap:10px;align-items:center;position:relative}
+.nervlabel{flex:0 0 auto;font-family:var(--mono);font-weight:700;color:var(--acc);
+  font-size:19px;letter-spacing:.34em}
+@media(max-width:640px){.nervlabel{display:none}}
+.searchbox{flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:#000;
+  border:1px solid var(--acc-dim);clip-path:var(--cut-sm);padding:0 14px;min-height:44px}
+.searchbox:focus-within{border-color:var(--acc)}
+.searchbox svg{width:19px;height:19px;stroke:var(--acc);fill:none;stroke-width:2;stroke-linecap:square;flex:0 0 auto}
+.searchbox input{flex:1;min-width:0;background:none;border:0;color:var(--ink);font-size:16px;font-family:inherit;outline:none}
+.searchbox input::placeholder{color:#8d8778}
+.spoilbtn{flex:0 0 auto;display:flex;align-items:center;gap:8px;background:var(--redbg);color:#fff;
+  border:1px solid var(--redbg);clip-path:var(--cut-sm);padding:8px 12px;min-height:44px;
+  font-size:14px;font-weight:700;letter-spacing:.1em}
+.spoilbtn .sw{width:38px;height:20px;background:rgba(0,0,0,.45);position:relative;flex:0 0 auto}
+.spoilbtn .sw::after{content:"";position:absolute;top:3px;right:3px;width:14px;height:14px;background:#fff;transition:all .2s}
+.spoilbtn[aria-pressed="false"]{background:var(--chip);color:var(--mut);border-color:var(--line)}
+.spoilbtn[aria-pressed="false"] .sw{background:#000}
+.spoilbtn[aria-pressed="false"] .sw::after{right:auto;left:3px;background:var(--mut)}
+.results{position:absolute;left:16px;right:16px;top:calc(100% + 8px);background:#0a0a0c;
+  border:1px solid var(--acc-dim);clip-path:var(--cut);box-shadow:0 18px 44px rgba(0,0,0,.7);
+  max-height:62vh;overflow-y:auto}
+.results[hidden]{display:none}
+.results button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #221f19;
+  color:var(--ink);padding:12px 16px;font-size:15px}
+.results button:hover{background:rgba(255,123,0,.08)}
+.results button:last-child{border-bottom:0}
+.results .cat{color:var(--acc);font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.1em}
+.results .snip{display:block;color:var(--mut);font-size:13.5px;margin-top:2px;line-height:1.55}
+.results .none{padding:14px 16px;color:var(--mut)}
+.flash{outline:3px solid var(--red)!important;outline-offset:3px}
+body.hide-spoil .spoil:not(.revealed){filter:blur(8px);user-select:none;cursor:pointer}
+body.hide-spoil .spoil:not(.revealed) *{pointer-events:none}
+.spoilhint{display:none}
+body.hide-spoil .spoilhint{display:block}
+@media(max-width:560px){
+  .toolbar .in{padding:8px 10px 12px;gap:8px}
+  .searchbox{padding:0 10px}
+  .searchbox input{font-size:15px}
+  .spoilbtn{padding:8px 10px;font-size:13px;gap:6px}
+  .spoilbtn .sw{width:34px}
+  .results{left:10px;right:10px}
+}
+
+/* ---------- 圖鑑 ---------- */
+.codex{display:grid;gap:14px;align-items:start}
+@media(min-width:701px){.codex{grid-template-columns:1fr 1fr}}
+.cx{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden;
+  transition:border-color .15s}
+.cx:hover{border-color:var(--acc-dim)}
+.cx img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 30%;border-bottom:3px solid var(--acc)}
+.cx .in{padding:16px 18px 18px}
+.cx h3{font-family:var(--serif);font-weight:900;font-size:21px;letter-spacing:.04em;margin:0}
+.cx .meta{color:var(--acc2);font-family:var(--mono);font-size:13.5px;font-weight:700;letter-spacing:.08em;margin:4px 0 8px}
+.cx p{color:var(--mut);margin:7px 0}
+.cx p b{color:var(--ink)}
+
+/* ---------- 人物關係圖 ---------- */
+.graphwrap{background-color:#08080a;border:1px solid var(--line);clip-path:var(--cut);
+  background-image:linear-gradient(rgba(255,123,0,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,123,0,.05) 1px,transparent 1px);
+  background-size:34px 34px;padding:10px 6px 4px;margin:6px 0 14px}
+.graphwrap svg{width:100%;max-width:620px;height:auto;display:block;margin:0 auto}
+.gnode{cursor:pointer}
+.gnode circle{fill:#000;stroke:var(--acc);stroke-width:2}
+.gnode text{fill:var(--ink);font-family:var(--serif);font-size:14px;font-weight:900;
+  text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.gnode.main circle{fill:var(--acc);stroke:var(--acc)}
+.gnode.main text{fill:#000}
+.gnode.dim,.gedge.dim{opacity:.14}
+.gnode.sel circle{stroke:var(--red);stroke-width:3.5}
+.gedge line{stroke:#6b665a;stroke-width:1.6;opacity:.8}
+.gedge text{fill:var(--mut);font-size:10.5px;text-anchor:middle;paint-order:stroke;
+  stroke:#08080a;stroke-width:3.5px;pointer-events:none}
+.gedge.hot line{stroke:var(--red);stroke-width:2.6;opacity:1}
+.gedge.hot text{fill:var(--red);font-weight:700}
+.ginfo{background:var(--bg2);border:1px solid var(--acc-dim);clip-path:var(--cut);padding:16px 18px;margin-bottom:22px}
+.ginfo h3{font-family:var(--serif);font-weight:900;margin:0 0 4px}
+.ginfo p{color:var(--mut);margin:6px 0}
+.ginfo ul{margin:8px 0;padding-left:20px;color:var(--mut)}
+.ginfo li{margin-bottom:6px}
+.ginfo li::marker{color:var(--acc)}
+.ginfo li button{background:none;border:0;color:var(--acc);font-weight:700;font-size:15px;padding:0;font-family:inherit}
+.ginfo .go-person{margin-top:10px;background:var(--acc);color:#000;border:0;clip-path:var(--cut-sm);
+  padding:10px 18px;font-size:15px;font-weight:700;min-height:44px}
+
+/* ---------- 名場面／音樂／幕後 ---------- */
+.filterlabel{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--acc);
+  letter-spacing:.18em;margin:14px 0 2px}
+.filterlabel::before{content:"// "}
+.seg.tight{margin:6px 0 4px}
+.seg.tight button{padding:8px 13px;font-size:14px;min-height:40px}
+.countline{color:var(--mut);font-family:var(--mono);font-size:14px;margin:10px 0 14px}
+.scenes{display:grid;gap:16px;align-items:start}
+@media(min-width:761px){.scenes{grid-template-columns:1fr 1fr}}
+.scene{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden;
+  transition:border-color .15s}
+.scene:hover{border-color:var(--acc-dim)}
+.scene img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 30%;border-bottom:3px solid var(--acc)}
+.scene .in{padding:16px 18px 18px}
+.scene .src{color:var(--acc2);font-family:var(--mono);font-size:13px;font-weight:700;
+  letter-spacing:.08em;text-align:center;margin:0 0 10px}
+/* 台詞做成 EVA 標題卡：黑底白明朝、置中 */
+.scene blockquote{margin:0;background:#000;border:1px solid #221f19;padding:20px 16px;
+  font-family:var(--serif);font-size:21px;line-height:1.6;font-weight:900;
+  letter-spacing:.05em;text-align:center;color:#fff}
+.scene .zh{color:var(--acc);font-weight:700;text-align:center;margin:10px 0 8px}
+.scene p.ctx{color:var(--mut);margin:8px 0}
+.scene p.ctx b{color:var(--ink)}
+.copybtn{background:#000;color:var(--ink);border:1px solid var(--line);clip-path:var(--cut-sm);
+  padding:8px 14px;font-size:13.5px;font-weight:700;min-height:40px;margin-top:6px}
+.copybtn:hover{border-color:var(--acc);color:var(--acc)}
+.track{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);padding:18px;margin-bottom:12px}
+.track .head{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.track h3{font-family:var(--serif);font-weight:900;font-size:20px;margin:0;letter-spacing:.03em}
+.track .artist{color:var(--acc2);font-weight:700;font-size:14px}
+.track .era{margin-left:auto;background:#000;border:1px solid var(--acc-dim);color:var(--acc);
+  font-family:var(--mono);font-size:12.5px;font-weight:700;padding:2px 10px;white-space:nowrap;letter-spacing:.08em}
+.track dl{margin:8px 0 0}
+.track dt{font-family:var(--mono);font-weight:700;color:var(--amber);letter-spacing:.1em;margin-top:12px;font-size:14.5px}
+.track dt::before{content:"▸ "}
+.track dd{margin:2px 0 0;color:var(--mut)}
+.track dd b{color:var(--ink)}
+ol.playlist{padding-left:24px;margin:10px 0}
+ol.playlist li{margin-bottom:9px;color:var(--mut)}
+ol.playlist li::marker{color:var(--acc);font-family:var(--mono);font-weight:700}
+ol.playlist b{color:var(--ink)}
+.srclist{margin:10px 0;padding-left:20px;color:var(--mut);font-size:14.5px}
+.srclist li{margin-bottom:6px}
+.srclist li::marker{color:var(--acc)}
+.srclist a,.note a{color:var(--acc)}
+.trivia h3{font-size:19px}
+.verdict{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
+.verdict span{color:var(--amber);font-weight:700}
+
+/* ---------- 逐集代表劇照 ---------- */
+details.ep figure{margin:12px 0 4px}
+details.ep figure img{aspect-ratio:16/9;object-fit:cover;object-position:center 30%}
+
+/* ---------- 聲優與製作人員 ---------- */
+.staffgrid{display:grid;gap:14px;align-items:start}
+@media(min-width:701px){.staffgrid{grid-template-columns:1fr 1fr}}
+.staff{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden;transition:border-color .15s}
+.staff:hover{border-color:var(--acc-dim)}
+.staff img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 25%;border-bottom:3px solid var(--acc)}
+.staff .in{padding:16px 18px 18px}
+.staff h3{font-family:var(--serif);font-weight:900;font-size:22px;letter-spacing:.04em;margin:0}
+.staff .role{color:var(--acc);font-family:var(--mono);font-size:13.5px;font-weight:700;letter-spacing:.08em;margin:4px 0 8px}
+.staff p{color:var(--mut);margin:7px 0}
+.staff p b{color:var(--ink)}
+.staff .works{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
+.staff .works span{color:var(--amber);font-weight:700}
+
+/* ---------- EVA 小測驗 ---------- */
+.quizbox{background:var(--card);border:1px solid var(--acc-dim);clip-path:var(--cut);padding:20px 18px;margin-top:6px}
+.quizmeta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--mono);font-size:13.5px;color:var(--acc);letter-spacing:.1em;margin-bottom:12px}
+.quizmeta .score{margin-left:auto;color:var(--acc2);font-weight:700}
+.quizbar{height:8px;background:#000;border:1px solid var(--line);margin-bottom:18px}
+.quizbar i{display:block;height:100%;background:var(--stripe);width:0;transition:width .3s}
+.quizq{font-family:var(--serif);font-weight:900;font-size:clamp(20px,4vw,26px);line-height:1.55;letter-spacing:.03em;margin:0 0 16px}
+.quizopts{display:grid;gap:10px}
+@media(min-width:701px){.quizopts{grid-template-columns:1fr 1fr}}
+.quizopts button{text-align:left;background:#000;color:var(--ink);border:1px solid var(--line);
+  clip-path:var(--cut-sm);padding:14px 16px;font-size:16px;min-height:56px;line-height:1.5}
+.quizopts button:hover:not(:disabled){border-color:var(--acc);color:var(--acc)}
+.quizopts button:disabled{cursor:default;opacity:.75}
+.quizopts button.right{background:#12240a;border-color:var(--acc2);color:#c6f59a;opacity:1}
+.quizopts button.wrong{background:#2a0505;border-color:var(--red);color:#ffb3ad;opacity:1}
+.quizfeed{margin-top:16px;border:1px solid var(--acc-dim);background:#140f07;clip-path:var(--cut);padding:16px 18px}
+.quizfeed[hidden]{display:none}
+.quizfeed .verdict-line{font-family:var(--mono);font-weight:700;letter-spacing:.14em;margin:0 0 6px}
+.quizfeed .ok{color:var(--acc2)} .quizfeed .ng{color:var(--red)}
+.quizfeed p{color:var(--mut);margin:6px 0}
+.quizfeed p b{color:var(--ink)}
+.quiznext{margin-top:14px;background:var(--acc);color:#000;border:0;clip-path:var(--cut-sm);
+  padding:12px 22px;font-size:16px;font-weight:700;min-height:48px;letter-spacing:.06em}
+.quiznext:hover{background:var(--amber)}
+.quizresult{text-align:center;padding:14px 0 6px}
+.quizresult .big-score{font-family:var(--mono);font-size:clamp(44px,10vw,68px);color:var(--acc);line-height:1.2}
+.quizresult p{color:var(--mut);max-width:620px;margin:10px auto}
+
+/* ---------- 漫畫・外傳／邊度睇 ---------- */
+.gotobtn{background:var(--acc);color:#000;border:0;clip-path:var(--cut-sm);
+  padding:11px 20px;font-size:15px;font-weight:700;min-height:46px;letter-spacing:.05em;margin-top:12px}
+.gotobtn:hover{background:var(--amber)}
+.pill{display:inline-block;font-family:var(--mono);font-size:12.5px;font-weight:700;
+  letter-spacing:.08em;padding:2px 10px;white-space:nowrap}
+.pill.now{background:#12240a;color:#c6f59a;border:1px solid #3d5a22}
+.pill.soon{background:#2a0505;color:#ffb3ad;border:1px solid var(--red)}
+.pill.canon{background:#1a1206;color:var(--amber);border:1px solid var(--acc-dim)}
+.pill.parallel{background:#000;color:var(--mut);border:1px solid var(--line)}
+td .pill{margin:2px 4px 2px 0}
+
+
+/* ---------- 官方渠道 ---------- */
+.official-jump{margin-top:18px}
+.official-section{scroll-margin-top:158px}
+.offgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:stretch}
+@media(max-width:980px){.offgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.offgrid{grid-template-columns:1fr}.official-section{scroll-margin-top:138px}}
+.offcard{display:flex;flex-direction:column;min-width:0}
+.offcard h3{overflow-wrap:anywhere}
+.offcard p{flex:1}
+.offmeta{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.12em;color:var(--green);margin:0 0 8px;text-transform:uppercase}
+.offlinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.offbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 14px;
+  background:#000;border:1px solid var(--acc-dim);clip-path:var(--cut-sm);color:var(--amber);
+  font-weight:700;font-size:14.5px;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
+.offbtn:hover,.offbtn:focus-visible{background:var(--acc);color:#000;border-color:var(--acc)}
+.offbtn.primary{background:var(--acc);color:#000;border-color:var(--acc)}
+.offbtn.primary:hover,.offbtn.primary:focus-visible{background:var(--amber)}
+.offdomain{display:block;margin-top:10px;font-family:var(--mono);font-size:12px;color:var(--mut);overflow-wrap:anywhere}
