@@ -108,6 +108,12 @@ window.EVA_PAGE_META={
       '庵野秀明作品脉络：《王立宇宙军》《蓝宝石之谜》到《新哥斯拉》《新奥特曼》《新假面骑士》，逐部拆解与 EVA 如何互相影响，附观看次序建议。',
       "Hideaki Anno's works: from Royal Space Force and Nadia to Shin Godzilla, Shin Ultraman and Shin Kamen Rider — how each shaped and was shaped by EVA, with viewing-order routes.",
       '庵野秀明作品の系譜：『王立宇宙軍』『ナディア』から『シン・ゴジラ』『シン・ウルトラマン』『シン・仮面ライダー』まで、EVAとの相互影響と見る順番。','안노 히데아키 작품: 《왕립우주군》과 《나디아》부터 《신 고질라》, 《신 울트라맨》, 《신 가면라이더》까지 — 각각 EVA를 어떻게 빚고 빚어졌는지, 시청 순서 경로.','Obras de Hideaki Anno: de Royal Space Force y Nadia a Shin Godzilla, Shin Ultraman y Shin Kamen Rider — cómo cada una formó y fue formada por EVA, con rutas de orden de visionado.','Œuvres de Hideaki Anno : de Royal Space Force et Nadia à Shin Godzilla, Shin Ultraman et Shin Kamen Rider — comment chacune a façonné et été façonnée par EVA, avec itinéraires d\'ordre de visionnage.']},
+    impact:{img:'assets/images/img-24ffe2e371.jpg',name:['EVA 的影響','EVA 嘅影響','EVA 的影响','The Impact of Evangelion','エヴァの影響','EVA의 영향','El impacto de Evangelion','L’impact d’Evangelion'],desc:[
+      'EVA 的影響：日本社會、動漫業界、時尚、品牌聯乘、音樂與科技機構六大領域，逐個事件標明年份、關聯品牌或機構與出處，未確認事項明確標示。',
+      'EVA 嘅影響：日本社會、動漫業界、時尚、品牌聯乘、音樂同科技機構六大領域，逐個事件標明年份、關聯品牌或機構同出處，未確認事項明確標示。',
+      'EVA 的影响：日本社会、动漫业界、时尚、品牌联乘、音乐与科技机构六大领域，逐个事件标明年份、关联品牌或机构与出处，未确认事项明确标示。',
+      'The impact of Evangelion across Japanese society, the anime industry, fashion, brand collaborations, music and tech institutions — each event with year, organisation and sources; unconfirmed items marked.',
+      'エヴァの影響：日本社会、アニメ業界、ファッション、ブランドコラボ、音楽、科技機関の6領域を、年・関係ブランド／機関・出典付きで事件ごとに紹介。未確認は明示。','EVA의 영향: 일본 사회, 애니메이션 업계, 패션, 브랜드 콜라보, 음악, 기술 기관 6개 영역을 연도·관련 브랜드/기관·출처와 함께 사건별로 소개. 미확인은 명시.','El impacto de Evangelion en la sociedad japonesa, la industria del anime, la moda, las colaboraciones de marcas, la música y las instituciones tecnológicas, evento a evento con año, organización y fuentes; lo no confirmado, marcado.','L’impact d’Evangelion sur la société japonaise, l’industrie anime, la mode, les collaborations de marques, la musique et les institutions tech, événement par événement avec année, organisation et sources ; non confirmé signalé.']},
     manga:{img:'assets/images/r3-016.webp',name:['漫畫版與外傳','漫畫版同外傳','漫画版与外传','Manga & Spin-offs','漫画版と外伝','만화와 스핀오프','Manga y spin-offs','Manga et spin-offs'],desc:[
       'EVA 漫畫版與外傳：貞本義行漫畫版的第四個結局與動畫對照、ANIMA、碇真嗣育成計劃等外傳簡介、閱讀次序與正史／平行標明。',
       'EVA 漫畫版同外傳：貞本義行漫畫版嘅第四個結局同動畫對照、ANIMA、碇真嗣育成計劃等外傳簡介、閱讀次序同正史／平行標明。',

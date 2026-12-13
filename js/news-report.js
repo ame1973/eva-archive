@@ -60,7 +60,7 @@
     ['rebuild','sub.rebuild'],['watch','sub.watch'],['codex','sub.codex'],
     ['people','sub.people'],['scenes','sub.scenes'],['music','sub.music'],
     ['quiz','sub.quiz'],['analysis','sub.analysis'],['symbols','sub.symbols'],
-    ['pilgrimage','sub.pilgrimage'],['anno','sub.anno'],['manga','sub.manga'],
+    ['pilgrimage','sub.pilgrimage'],['anno','sub.anno'],['manga','sub.manga'],['impact','sub.impact'],
     ['behind','sub.behind'],['sources','sub.sources']];
   var TYPEKEYS={content:'rp.tContent',trans:'rp.tTrans',link:'rp.tLink',other:'rp.tOther'};
   var KEY='eva-reports-v1', saved=[];
