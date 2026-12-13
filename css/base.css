@@ -1,4 +1,3 @@
-
 /* ===== EVA / NERV 終端機風格 =====
    純黑底（標題卡）＋ NERV 橙 ＋ 警戒紅 ＋ 初號機綠
    明朝體標題（Matisse 式標題卡）＋ 等寬系統字 ＋ 切角面板 */
@@ -1078,3 +1077,7 @@ nav.mainnav .brandlogo{height:42px;width:auto;display:block;background:#000}
 @media(min-width:861px){.sitefooter{padding-bottom:36px}}
 @media(min-width:1440px){.sitefooter{max-width:1240px}}
 @media(max-width:640px){.sitefooter{padding-left:14px;padding-right:14px}}
+
+.homenews{margin:26px 0 6px}.homenews-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.orgline{margin:2px 0 8px}.unconf{display:inline-block;border:1px solid var(--acc);color:var(--acc);border-radius:4px;padding:0 6px;font-size:.78em;margin-left:8px;vertical-align:middle}
+.impactcard h3{margin-bottom:4px}.mhcard img{width:100%;height:auto;display:block}

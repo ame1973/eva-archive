@@ -4,6 +4,18 @@
  * quiz, font size, random scene, lightbox, back-to-top, language redraw.
  * Data: data/navigation.js, data/quiz.js, data/i18n/*.js
  */
+/* 主頁最新消息：複製最新消息頁首 4 張完整卡片（統一列表按日期排序），與二級頁同步 */
+(function(){
+  var grid=document.getElementById('homeNewsGrid');
+  var src=document.querySelectorAll('#view-news .newscard');
+  if(!grid||!src.length) return;
+  for(var i=0;i<Math.min(4,src.length);i++){
+    var c=src[i].cloneNode(true);
+    c.removeAttribute('data-newscat'); c.removeAttribute('data-region'); c.removeAttribute('data-search');
+    c.hidden=false;
+    grid.appendChild(c);
+  }
+})();
 (function(){
   var t=window.EVA_T;
   var views=window.EVA_VIEWS;
