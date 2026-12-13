@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/images/logo.png" alt="EVA Archive logo" width="160"></p>
+<p align="center"><img src="public/assets/images/logo.png" alt="EVA Archive logo" width="160"></p>
 
 # EVA Archive
 
@@ -32,58 +32,53 @@ Taiwan, Korea, global/online) with a region filter.
 
 ## Project structure
 
-The site is a static single-page app. Each view's markup is a separate file
-under `pages/`; `js/page-loader.js` fetches the partials into the `index.html`
-shell, then loads data and logic scripts in order. This keeps shared state
-(language, spoiler toggle, search, bookmarks, quiz, lightbox) working across
-views while keeping every file small and readable.
+Built with React, Next.js and TypeScript, exported as a fully static site
+(`output: 'export'`) for GitHub Pages.
 
-```text
-index.html                  Shell: head/meta, navigation, toolbar, footer
-pages/                      One HTML partial per view (home, story, episodes,
-                            codex, people, scenes, music, quiz, news, about, ...)
-css/
-  base.css                  Variables, layout, navigation (load order matters)
-  content.css               Story / episode / people content styles
-  components.css            Toolbar, codex, scenes, quiz, dialogs
-  features.css              Bookmarks, symbols, pilgrimage, news
-js/
-  page-loader.js            Loads page partials, then data + logic in order
-  preferences-init.js       Restores saved language / font size before paint
-  i18n.js                   Language engine (dictionary data is in data/i18n/)
-  app.js                    Navigation, filters, spoiler toggle, search,
-                            relationship graph, quiz, lightbox, random scene
-  meta-bookmarks.js         Per-view title/meta, on-device bookmarks
-  pilgrimage-map.js         Interactive pilgrimage map (static fallback)
-  news-report.js            News category filter, correction-report dialog
+```
+app/                        Routes, one per view (home, story, episodes,
+                            rebuild, watch, people, atlas, scenes, music,
+                            quiz, analysis, symbols, pilgrimage, anno,
+                            manga, behind, impact, news, sources, search,
+                            bookmarks, about), plus static news pagination
+components/                 Shell, navigation, cards and interactive pieces
+content/                    Page content modules
 data/
   i18n/                     Translation dictionaries, split by topic.
                             Values are [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr].
-  navigation.js             View list and nav group structure
-  quiz.js                   Quiz question index (text is in data/i18n/)
-  page-meta.js              Per-view share/SEO titles and descriptions
-  pilgrimage-places.js      Pilgrimage map locations
-assets/images/              Images as individual files, referenced by path
-CNAME                       GitHub Pages custom domain
+  news-data/                Latest-news records, one JSON file per month.
+                            Adding news means adding a record here only;
+                            pages and pagination are generated at build time.
+lib/                        Shared logic, SEO metadata and data loading
+public/
+  assets/images/            Images as individual files, referenced by path
+  CNAME                     GitHub Pages custom domain
 ```
 
-Content, data and logic are kept separate: page copy lives in `pages/` plus
-`data/i18n/`, structured data lives in `data/`, and behaviour lives in `js/`.
+Content, data and logic are kept separate: copy lives in `content/` plus
+`data/i18n/`, structured data lives in `data/`, and behaviour lives in
+`components/` and `lib/`.
 
 ## Running locally
 
-Page partials are loaded with `fetch()`, so serve the folder over HTTP rather
-than opening `index.html` as a `file://` URL:
+```sh
+npm ci
+npm run dev
+# then open http://localhost:3000
+```
+
+Production build (static export to `out/`):
 
 ```sh
-python3 -m http.server 8000
-# then open http://localhost:8000
+npm run build
 ```
 
 ## Deployment
 
-The site is published with GitHub Pages from the `main` branch root, with the
-custom domain in `CNAME` (`eva.huanxiang.io`). There is no build step.
+GitHub Actions builds the static export and publishes it to GitHub Pages
+from the `main` branch, with the custom domain in `public/CNAME`
+(`eva.huanxiang.io`). CI runs dependency audit, typecheck and build;
+Dependabot keeps dependencies current.
 
 ## Disclaimer
 
