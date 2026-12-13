@@ -1,4 +1,4 @@
-/* Site navigation structure. */
+/* Site navigation structure: view list and main-group -> sub-navigation mapping. */
 window.EVA_VIEWS=['home','about','news','bookmarks','official','story','episodes','rebuild','watch','codex','people','scenes','music','quiz','analysis','symbols','pilgrimage','anno','manga','behind','sources'];
 window.EVA_GROUPS={
     home:[['home','sub.home'],['news','sub.news'],['official','sub.official'],['about','sub.about'],['bookmarks','sub.bookmarks']],

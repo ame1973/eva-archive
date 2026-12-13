@@ -1,4 +1,4 @@
-/* Quiz question index. Question text lives in data/i18n/. */
+/* Quiz question index: category, i18n key, correct option, level. Question text lives in data/i18n/. */
 window.EVA_QUIZ=[
     {cat:'ep',k:'qz.q1',a:1,lv:1},{cat:'ep',k:'qz.q2',a:1,lv:2},
     {cat:'ep',k:'qz.q3',a:1,lv:1},{cat:'ep',k:'qz.q4',a:2,lv:2},

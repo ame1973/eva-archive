@@ -1,4 +1,4 @@
-/* Per-view share/SEO metadata. */
+/* Per-view share/SEO metadata: names and descriptions in 8 languages [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr], share image path. */
 window.EVA_PAGE_META={
     home:{img:'assets/images/img-3e59a0d16d.jpg',name:null,desc:[
       'EVA 資訊站：非官方資訊站，收錄《新世紀福音戰士》TV 版、舊劇場版與新劇場版的劇情、人物、圖鑑、名場面、音樂、最新消息與官方渠道資訊。',
