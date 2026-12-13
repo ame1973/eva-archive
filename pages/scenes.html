@@ -1,7 +1,7 @@
 <section class="view" id="view-scenes" hidden>
   <div class="wrap">
     <h2><span data-i18n="h.scenes">名場面・名台詞庫</span></h2>
-    <p class="lead"><span data-i18n="sc.lead">30 個場面，按時序排。每張卡有劇照、日文原句、譯文與出處；下面解析屬劇透，關掉頂部劇透開關就會模糊。篩選可以兩個一起用：先選人物，再選集數段落。</span></p>
+    <p class="lead"><span data-i18n="sc.lead">50 個場面，按時序排。每張卡有劇照、日文原句、譯文與出處；下面解析屬劇透，關掉頂部劇透開關就會模糊。篩選可以兩個一起用：先選人物，再選集數段落。</span></p>
     <button class="gotobtn" id="sceneRandomJump" style="margin:0 0 8px"><span data-i18n="ui.sceneRandomJump">隨機抽一張名場面 ›</span></button>
     <p class="filterlabel"><span data-i18n="ui.byPerson">按人物</span></p>
     <div class="seg tight" role="tablist" aria-label="名場面按人物篩選" data-i18n-aria="aria.scenePerson">
@@ -12,6 +12,7 @@
       <button role="tab" data-personfilter="misato" aria-selected="false"><span data-i18n="name.misatoShort">美里</span></button>
       <button role="tab" data-personfilter="kaworu" aria-selected="false"><span data-i18n="name.kaworuShort">薰</span></button>
       <button role="tab" data-personfilter="gendo" aria-selected="false"><span data-i18n="name.gendoShort">源堂</span></button>
+      <button role="tab" data-personfilter="mari" aria-selected="false"><span data-i18n="name.mari">真希波</span></button>
     </div>
     <p class="filterlabel"><span data-i18n="ui.byEpisode">按集數／作品</span></p>
     <div class="seg tight" role="tablist" aria-label="名場面按集數篩選" data-i18n-aria="aria.sceneArc">
@@ -27,6 +28,17 @@
     <p class="countline" id="scenecount" aria-live="polite"></p>
     <div class="scenes" id="scenegrid">
 
+      <article class="scene" data-person="gendo shinji" data-arc="tv1" data-search="必要だから呼んだまでだ 源堂 乗るなら早くしろ 第1話 父子重逢|名場面">
+        <img src="assets/images/img-556ac120d9.jpg" alt="TV 第 1 話劇照：真嗣站在初號機前，源堂在上方控制室俯視" data-i18n-alt="sc31.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-f5e1603f35.webp" alt="碇源堂劇照：雙手交疊、戴著眼鏡的經典姿勢" data-i18n-alt="pp.gendo.alt" loading="lazy" decoding="async"><img src="assets/images/img-5ab4283cf4.jpg" alt="初號機劇照：紫綠色裝甲特寫" data-i18n-alt="r1.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc31.src">碇源堂 → 碇真嗣 ・ TV 第 1 話《使徒，襲來》初號機格納庫</span></p>
+          <blockquote>必要だから呼んだまでだ。乗るなら早くしろ。でなければ、帰れ！</blockquote>
+          <p class="zh"><span data-i18n="sc31.zh">因為有需要才叫你來。要坐就快點；不然就回去！</span></p>
+          <p class="ctx spoil"><span data-i18n="sc31.ctx">三年不見，源堂在高處俯視真嗣，沒有一句關心，只有用途與命令。真嗣後來所有「想被需要」的執著，都由這句開始：<b>父親給他的位置，從一開始就是工具</b>。</span></p>
+          <button class="copybtn" data-copykey="sc31.copy" data-copy="「必要だから呼んだまでだ。乗るなら早くしろ。でなければ、帰れ！」— 碇源堂（TV 第1話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
       <article class="scene" data-person="shinji" data-arc="tv1" data-search="唔可以逃避 逃げちゃダメだ|名場面">
         <img src="assets/images/img-1718c59147.webp" alt="TV 版第一話劇照：真嗣第一次坐上初號機" data-i18n-alt="sc1.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-374e37c655.jpg" alt="水天使在夜晚城市與初號機對峙的劇照" data-i18n-alt="cx.sachiel.alt" loading="lazy" decoding="async"><img src="assets/images/img-36f73e5194.webp" alt="TV 版劇照：初號機在第三新東京市夜戰第三使徒水天使" data-i18n-alt="home.heroAlt" loading="lazy" fetchpriority="high" decoding="async"></div>
@@ -49,6 +61,28 @@
           <button class="copybtn" data-copykey="sc17.copy" data-copy="「……た、ただいま。」「お帰りなさい。」— 碇真嗣／葛城美里（TV 第2話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
+      <article class="scene" data-person="shinji misato" data-arc="tv1" data-search="ただいま お帰りなさい 車站 沉默50秒 第4話|名場面">
+        <img src="assets/images/img-00c5b49038.jpg" alt="TV 第 4 話劇照：車站月台上真嗣與美里的車隔軌對望" data-i18n-alt="sc32.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-16ac99a1e6.jpg" alt="真嗣獨自坐在電車裡，窗外下雨" data-i18n-alt="ep04.alt" loading="lazy" decoding="async"><img src="assets/images/img-7579da1130.jpg" alt="葛城美里劇照：神情嚴肅的特寫" data-i18n-alt="pp.misato.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc32.src">碇真嗣 → 葛城美里 ・ TV 第 4 話《雨，逃離之後》車站月台結尾</span></p>
+          <blockquote>……ただいま。——お帰りなさい。</blockquote>
+          <p class="zh"><span data-i18n="sc32.zh">……我回來了。——歡迎回來。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc32.ctx">離家出走後，真嗣沒有上車。兩人隔著路軌沉默對望約五十秒，才講出這兩句。第 2 話是美里教他「這裡是你的家」，這一話是他<b>自己選擇回來</b>。</span></p>
+          <button class="copybtn" data-copykey="sc32.copy" data-copy="「……ただいま。」「お帰りなさい。」— 碇真嗣／葛城美里（TV 第4話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
+      <article class="scene" data-person="rei shinji" data-arc="tv1" data-search="麗掌摑真嗣 信じられないの お父さんの仕事 第5話|名場面">
+        <img src="assets/images/img-96536f4a33.jpg" alt="TV 第 5 話劇照：麗在電梯前望著真嗣，隨即掌摑他" data-i18n-alt="sc33.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-16626b5525.jpg" alt="麗睡在昏暗房間的床上，房裡幾乎沒有家具" data-i18n-alt="ep05.alt" loading="lazy" decoding="async"><img src="assets/images/img-35b62cb4ea.jpg" alt="綾波麗劇照：在駕駛艙裡微微笑" data-i18n-alt="home.galReiAlt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc33.src">綾波麗 → 碇真嗣 ・ TV 第 5 話《麗，心之向》NERV 電梯前</span></p>
+          <blockquote>あなた、碇司令の子供でしょ。信じられないの？お父さんの仕事が。</blockquote>
+          <p class="zh"><span data-i18n="sc33.zh">你不是碇司令的孩子嗎？你不相信你父親的工作嗎？</span></p>
+          <p class="ctx spoil"><span data-i18n="sc33.ctx">真嗣說「那種父親」之後，麗一巴掌打過去——全作麗少有的主動情緒。她維護的不是真嗣的父親，而是<b>她自己存在的理由</b>：源堂是唯一給她位置的人。</span></p>
+          <button class="copybtn" data-copykey="sc33.copy" data-copy="「あなた、碇司令の子供でしょ。信じられないの？お父さんの仕事が。」— 綾波麗（TV 第5話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
       <article class="scene" data-person="shinji rei" data-arc="tv1" data-search="笑下啦 笑えばいいと思うよ 麗微笑|名場面">
         <img src="assets/images/img-0ec9c7ee04.jpg" alt="TV 版劇照：麗近距離望著真嗣" data-i18n-alt="sc2.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-f8fa7720c7.jpg" alt="雷天使藍色八面體形態懸浮在城市上空" data-i18n-alt="cx.ramiel.alt" loading="lazy" decoding="async"><img src="assets/images/img-35b62cb4ea.jpg" alt="綾波麗劇照：在駕駛艙裡微微笑" data-i18n-alt="home.galReiAlt" loading="lazy" decoding="async"></div>
@@ -58,6 +92,17 @@
           <p class="zh"><span data-i18n="sc2.zh">笑一下吧。（麗隨即第一次微笑）</span></p>
           <p class="ctx spoil"><span data-i18n="sc2.ctx">全劇第一個真正的情感回報。真嗣打贏雷天使之後去探望麗，麗問這種時候應該怎樣做，他答「笑一下吧」。麗那個生硬的微笑，成為真嗣之後<b>討好所有人的原點</b>——他想再得到這種反應。</span></p>
           <button class="copybtn" data-copykey="sc2.copy" data-copy="「笑えばいいと思うよ。」— 碇真嗣（TV 第6話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
+      <article class="scene" data-person="misato" data-arc="tv1" data-search="奇跡を待つより捨て身の努力よ 美里 JET ALONE 第7話|名場面">
+        <img src="assets/images/img-3f2bd7e97b.jpg" alt="TV 第 7 話劇照：JET ALONE 巨大機體正面特寫" data-i18n-alt="sc34.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-7579da1130.jpg" alt="葛城美里劇照：神情嚴肅的特寫" data-i18n-alt="pp.misato.alt" loading="lazy" decoding="async"><img src="assets/images/img-5ab4283cf4.jpg" alt="初號機劇照：紫綠色裝甲特寫" data-i18n-alt="r1.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc34.src">葛城美里 ・ TV 第 7 話《人造的東西》JET ALONE 暴走</span></p>
+          <blockquote>奇跡を待つより捨て身の努力よ。</blockquote>
+          <p class="zh"><span data-i18n="sc34.zh">與其等待奇蹟，不如拚命努力。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc34.ctx">核動力機器人 JET ALONE 暴走，自然停止的機會近乎零。美里親自爬進機體手動停機。這句與第 12 話「奇跡是創造出來才有價值」是一對：<b>美里的奇蹟，永遠是拿命換的</b>。</span></p>
+          <button class="copybtn" data-copykey="sc34.copy" data-copy="「奇跡を待つより捨て身の努力よ。」— 葛城美里（TV 第7話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
       <article class="scene" data-person="asuka" data-arc="tv2" data-search="你係咪傻㗎 あんたバカァ 明日香登場|名場面">
@@ -82,6 +127,28 @@
           <button class="copybtn" data-copykey="sc18.copy" data-copy="「62秒でケリをつける！」— 碇真嗣（TV 第9話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
+      <article class="scene" data-person="asuka shinji" data-arc="tv2" data-search="バカ無理しちゃって 明日香 熔岩 第10話 胎天使|名場面">
+        <img src="assets/images/img-de311b2459.jpg" alt="TV 第 10 話劇照：熔岩中初號機拉住貳號機" data-i18n-alt="sc35.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-296be424ac.jpg" alt="胎天使在熔岩中成長" data-i18n-alt="ep10.alt" loading="lazy" decoding="async"><img src="assets/images/img-222d7d79c4.jpg" alt="紅色貳號機戰鬥特寫" data-i18n-alt="cx.unit02.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc35.src">明日香 → 碇真嗣 ・ TV 第 10 話《熔岩中的潛行者》淺間山火口</span></p>
+          <blockquote>せっかくやったのに…やだな、ここまでなの…？——バカ、無理しちゃって…</blockquote>
+          <p class="zh"><span data-i18n="sc35.zh">好不容易才做到……不要啊，就到此為止了嗎……？——笨蛋，太勉強自己了……</span></p>
+          <p class="ctx spoil"><span data-i18n="sc35.ctx">貳號機在熔岩中殺死胎天使，纜索卻斷了。真嗣駕初號機跳入熔岩拉住她。明日香嘴上罵「笨蛋」，卻笑了——她第一次承認，<b>有人會不顧一切來救她</b>。</span></p>
+          <button class="copybtn" data-copykey="sc35.copy" data-copy="「バカ、無理しちゃって…」— 明日香（TV 第10話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
+      <article class="scene" data-person="asuka shinji rei" data-arc="tv2" data-search="使徒を肉眼で確認 明日香 停電 第11話 雨天使|名場面">
+        <img src="assets/images/img-5e45993feb.jpg" alt="TV 第 11 話劇照：雨天使在停電的城市中襲來" data-i18n-alt="sc36.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-9ca8b77a6f.jpg" alt="第三新東京市全景：白色高樓群、湖泊與遠山" data-i18n-alt="cx.gal4alt" loading="lazy" decoding="async"><img src="assets/images/img-6711c21603.jpg" alt="明日香劇照：在貳號機駕駛艙裡，神情自信" data-i18n-alt="home.galAsukaAlt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc36.src">明日香 → 碇真嗣・綾波麗 ・ TV 第 11 話《靜止的黑暗中》停電的 NERV</span></p>
+          <blockquote>使徒を肉眼で確認。これで急がなきゃいけないのがわかったでしょ？</blockquote>
+          <p class="zh"><span data-i18n="sc36.zh">已用肉眼確認使徒。這下知道要趕快了吧？</span></p>
+          <p class="ctx spoil"><span data-i18n="sc36.ctx">全市停電，三人爬通風管回本部。明日香自封隊長、帶錯路，一開門正撞上雨天使，慌忙關門後還要逞強講這句。難得的輕鬆一集，<b>三人第一次像真正的隊友</b>。</span></p>
+          <button class="copybtn" data-copykey="sc36.copy" data-copy="「使徒を肉眼で確認。これで急がなきゃいけないのがわかったでしょ？」— 明日香（TV 第11話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
       <article class="scene" data-person="misato" data-arc="tv2" data-search="奇跡要親手創造 美里 空天使|名場面">
         <img src="assets/images/img-08b86dc0c2.jpg" alt="第十使徒空天使由軌道墜落" data-i18n-alt="sc4.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-5ab4283cf4.jpg" alt="初號機紫綠色裝甲特寫" data-i18n-alt="cx.unit01.alt" loading="lazy" decoding="async"><img src="assets/images/img-9ca8b77a6f.jpg" alt="第三新東京市全景：白色高樓群、湖泊與遠山" data-i18n-alt="cx.tokyo3.alt" loading="lazy" decoding="async"></div>
@@ -104,6 +171,17 @@
           <button class="copybtn" data-copykey="sc19.copy" data-copy="「話は聞いた。よくやったな、シンジ。」— 碇源堂（TV 第12話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
+      <article class="scene" data-person="misato" data-arc="tv2" data-search="律子 MAGI 三人の自分 科学者 母 女 第13話|名場面">
+        <img src="assets/images/img-c2a18ab4cf.jpg" alt="TV 第 13 話劇照：律子在 MAGI 系統前迎戰恐怖天使" data-i18n-alt="sc37.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-403ff9ef7c.jpg" alt="MAGI 系統被恐怖天使侵入時的緊急畫面" data-i18n-alt="cx.ireul.alt" loading="lazy" decoding="async"><img src="assets/images/img-6d2ed0fc97.webp" alt="赤木律子劇照：穿白袍，神情激動" data-i18n-alt="sup.ritsuko.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc37.src">赤木律子 → 葛城美里 ・ TV 第 13 話《使徒，侵入》恐怖天使戰後</span></p>
+          <blockquote>科学者としての自分、母としての自分、女としての自分。その3人がせめぎあってるのが、MAGIなのよ。</blockquote>
+          <p class="zh"><span data-i18n="sc37.zh">作為科學家的自己、作為母親的自己、作為女人的自己——這三個人互相角力，就是 MAGI。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc37.ctx">恐怖天使侵入 MAGI，律子靠母親直子留下的後門反擊成功。她解釋 MAGI 是母親三種人格的移植，連矛盾都保留。<b>EVA 的「心」主題，連電腦都逃不掉</b>。</span></p>
+          <button class="copybtn" data-copykey="sc37.copy" data-copy="「科学者としての自分、母としての自分、女としての自分。その3人がせめぎあってるのが、MAGIなのよ。」— 赤木律子（TV 第13話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
       <article class="scene" data-person="rei" data-arc="tv3" data-search="麗的詩 山重い山 我是誰 第14話 機體交換測試|名場面">
         <img src="assets/images/img-17d17b6ef5.jpg" alt="綾波麗站在巨大滿月前的劇照" data-i18n-alt="sc20.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-1f36e67b43.jpg" alt="兩個麗在紅色空間中對望" data-i18n-alt="ep23.alt" loading="lazy" decoding="async"><img src="assets/images/img-5ab4283cf4.jpg" alt="初號機紫綠色裝甲特寫" data-i18n-alt="cx.unit01.alt" loading="lazy" decoding="async"></div>
@@ -115,6 +193,17 @@
           <button class="copybtn" data-copykey="sc20.copy" data-copy="「山、重い山。時間をかけて変わるもの。」— 綾波麗（TV 第14話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
+      <article class="scene" data-person="asuka shinji" data-arc="tv3" data-search="キスしよっか 明日香 暇だからよ 第15話 捏鼻|名場面">
+        <img src="assets/images/img-5d320f9d4c.jpg" alt="TV 第 15 話劇照：明日香在美里公寓吻真嗣" data-i18n-alt="sc38.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-bb2ab74bc4.jpg" alt="美里公寓裡，明日香與溫泉企鵝 Pen Pen 躺在地板上" data-i18n-alt="cx.apartment.alt" loading="lazy" decoding="async"><img src="assets/images/img-b6efd904e7.jpg" alt="莉莉絲被釘在十字架上" data-i18n-alt="ep15.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc38.src">明日香 → 碇真嗣 ・ TV 第 15 話《噓言與沉默》美里公寓</span></p>
+          <blockquote>ねぇシンジ、キスしよっか。……暇だからよ。</blockquote>
+          <p class="zh"><span data-i18n="sc38.zh">喂真嗣，要不要接吻？……因為無聊嘛。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc38.ctx">明日香捏住真嗣的鼻子吻了很久，真嗣卻僵著不動、沒有抱她。她衝去漱口，罵這是「打發時間」。第 22 話才揭曉：<b>她想要的從來不是吻，是被抱住</b>。</span></p>
+          <button class="copybtn" data-copykey="sc38.copy" data-copy="「ねぇシンジ、キスしよっか。……暇だからよ。」— 明日香（TV 第15話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
       <article class="scene" data-person="shinji misato" data-arc="tv3" data-search="只想再見一次 ただ会いたかったんだ 夜天使 第16話|名場面">
         <img src="assets/images/img-2fd4001473.jpg" alt="第十六使徒夜天使黑白條紋球體懸浮在城市上空" data-i18n-alt="sc21.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-2b3ba2e9dc.jpg" alt="初號機暴走特寫：裝甲破裂露出獠牙" data-i18n-alt="qz.gal4alt" loading="lazy" decoding="async"><img src="assets/images/img-16ac99a1e6.jpg" alt="真嗣獨自坐在電車裡，窗外下雨" data-i18n-alt="ep04.alt" loading="lazy" decoding="async"></div>
@@ -124,6 +213,17 @@
           <p class="zh"><span data-i18n="sc21.zh">我只是想再見一次面。</span></p>
           <p class="ctx spoil"><span data-i18n="sc21.ctx">真嗣被夜天使吞入狄拉克之海，在電車意象裡被另一個自己質問，氧氣將盡時聽見母親的聲音，初號機暴走撕開使徒。獲救後他抱著美里講這句——<b>怕被拋棄的人，第一次承認自己想見人</b>，而不是等別人來找他。</span></p>
           <button class="copybtn" data-copykey="sc21.copy" data-copy="「ただ会いたかったんだ、もう一度。」— 碇真嗣（TV 第16話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
+      <article class="scene" data-person="shinji gendo" data-arc="tv3" data-search="人殺しなんてできないよ 真嗣 參號機 拒絕戰鬥 第18話|名場面">
+        <img src="assets/images/img-5bbbfa6ab6.jpg" alt="TV 第 18 話劇照：被霰天使侵蝕的參號機在夕陽下暴走" data-i18n-alt="sc39.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-8cec465fe6.jpg" alt="被霰天使侵蝕的參號機襲擊初號機" data-i18n-alt="cx.bardiel.alt" loading="lazy" decoding="async"><img src="assets/images/img-ff9bbb753f.jpg" alt="被霰天使侵蝕的參號機與初號機對峙" data-i18n-alt="cx.unit03.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc39.src">碇真嗣 → 碇源堂 ・ TV 第 18 話《命的選擇》參號機事件</span></p>
+          <blockquote>でも、できないよ！助けなきゃ…人殺しなんてできないよ！——いいよ、人を殺すよりはいい！</blockquote>
+          <p class="zh"><span data-i18n="sc39.zh">可是我做不到！要救他才行……我不能殺人！——好啊，總比殺人好！</span></p>
+          <p class="ctx spoil"><span data-i18n="sc39.ctx">參號機裡坐著同齡的孩子，真嗣寧願被掐死也不還手。源堂隨即啟動傀儡系統奪走控制權。<b>真嗣的道德底線，恰恰成了父親繞過他的理由</b>。</span></p>
+          <button class="copybtn" data-copykey="sc39.copy" data-copy="「人殺しなんてできないよ！」— 碇真嗣（TV 第18話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
       <article class="scene" data-person="gendo shinji" data-arc="tv3" data-search="傀儡系統 參號機 東治 源堂|名場面">
@@ -170,6 +270,17 @@
           <button class="copybtn" data-copykey="sc30.copy" data-copy="「第3の選択もあるんじゃありません？」— 碇唯（TV 第21話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
+      <article class="scene" data-person="misato" data-arc="tv4" data-search="真実は君とともにある 加持 留言 美里 第21話|名場面">
+        <img src="assets/images/img-13243d270a.jpg" alt="TV 第 21 話劇照：美里聽完加持留言伏桌痛哭" data-i18n-alt="sc40.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-a5c960acb8.jpg" alt="加持良治劇照：回頭微笑，留著鬍渣" data-i18n-alt="sup.kaji.alt" loading="lazy" decoding="async"><img src="assets/images/img-7579da1130.jpg" alt="葛城美里劇照：神情嚴肅的特寫" data-i18n-alt="pp.misato.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc40.src">加持良治 → 葛城美里 ・ TV 第 21 話《NERV，誕生》電話留言</span></p>
+          <blockquote>葛城、真実は君とともにある。迷わず進んでくれ。</blockquote>
+          <p class="zh"><span data-i18n="sc40.zh">葛城，真理與你同在。不要迷惘，繼續前進吧。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc40.ctx">加持被槍殺後，美里在家聽到他預留的留言，還托她照顧他種的花，說再見面就講八年前沒說出口的話。她伏桌痛哭。<b>美里此後追查真相的動力，一半來自這句遺言</b>。</span></p>
+          <button class="copybtn" data-copykey="sc40.copy" data-copy="「葛城、真実は君とともにある。迷わず進んでくれ。」— 加持良治（TV 第21話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
       <article class="scene" data-person="asuka" data-arc="tv4" data-search="媽媽望下我 明日香 鳥天使 精神污染|名場面">
         <img src="assets/images/img-ac45557ef7.jpg" alt="第十五使徒鳥天使的光翼形態" data-i18n-alt="sc7.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-552ee32355.jpg" alt="明日香精神崩潰的特寫" data-i18n-alt="ep22.alt" loading="lazy" decoding="async"><img src="assets/images/img-222d7d79c4.jpg" alt="紅色貳號機戰鬥特寫" data-i18n-alt="cx.unit02.alt" loading="lazy" decoding="async"></div>
@@ -192,6 +303,17 @@
           <button class="copybtn" data-copykey="sc8.copy" data-copy="「私が消えても、代わりはいるもの。」— 綾波麗（TV 第23話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
+      <article class="scene" data-person="misato shinji" data-arc="tv4" data-search="だから壊すの憎いから 律子 麗複製體 第23話|名場面">
+        <img src="assets/images/img-1f36e67b43.jpg" alt="TV 第 23 話劇照：兩個麗在紅色空間中對望" data-i18n-alt="sc41.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-6d2ed0fc97.webp" alt="赤木律子劇照：穿白袍，神情激動" data-i18n-alt="sup.ritsuko.alt" loading="lazy" decoding="async"><img src="assets/images/img-35b62cb4ea.jpg" alt="綾波麗劇照：在駕駛艙裡微微笑" data-i18n-alt="home.galReiAlt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc41.src">赤木律子 → 葛城美里・碇真嗣 ・ TV 第 23 話《淚》麗的複製體</span></p>
+          <blockquote>だから壊すの。憎いから。</blockquote>
+          <p class="zh"><span data-i18n="sc41.zh">所以我要毀掉它們。因為我憎恨。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc41.ctx">律子帶美里與真嗣看整排沒有靈魂的麗複製體，親手將它們溶解。她說自己連「不是人的東西」都輸給了——源堂把她交給 SEELE 審問後，<b>她的愛變成了對代替品的恨</b>。</span></p>
+          <button class="copybtn" data-copykey="sc41.copy" data-copy="「だから壊すの。憎いから。」— 赤木律子（TV 第23話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
       <article class="scene" data-person="kaworu shinji" data-arc="tv4" data-search="歌很好 歌はいいね 薰登場 第九交響曲 第24話|名場面">
         <img src="assets/images/img-3889d93fea.jpg" alt="渚薰側臉特寫劇照，神情平靜" data-i18n-alt="sc23.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-e669c3aa71.webp" alt="渚薰與真嗣的場面" data-i18n-alt="ep24.alt" loading="lazy" decoding="async"><img src="assets/images/img-03514529e6.jpg" alt="渚薰劇照：近距離特寫，神情平靜而銳利" data-i18n-alt="home.galKaworuAlt" loading="lazy" decoding="async"></div>
@@ -212,6 +334,28 @@
           <p class="zh"><span data-i18n="sc9.zh">我可能，是為了遇見你而生的。</span></p>
           <p class="ctx spoil"><span data-i18n="sc9.ctx">薰是唯一無條件接納真嗣、直接講「我喜歡你」的存在。然後真嗣要親手殺他，還要握住他、畫面靜止數分鐘才下得了手。<b>被愛的經驗與失去，在同一日發生</b>——這是壓垮真嗣的最後一根稻草。</span></p>
           <button class="copybtn" data-copykey="sc9.copy" data-copy="「君に会うために生まれてきたのかもしれない。」— 渚薰（TV 第24話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
+      <article class="scene" data-person="kaworu shinji" data-arc="tv4" data-search="ありがとう君に逢えて嬉しかったよ 薰 第24話 最後|名場面">
+        <img src="assets/images/img-03514529e6.jpg" alt="TV 版劇照：渚薰近距離特寫，神情平靜而銳利" data-i18n-alt="sc42.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-3889d93fea.jpg" alt="渚薰側臉特寫劇照，神情平靜" data-i18n-alt="sc23.alt" loading="lazy" decoding="async"><img src="assets/images/img-b6efd904e7.jpg" alt="莉莉絲被釘在十字架上" data-i18n-alt="ep15.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc42.src">渚薰 → 碇真嗣 ・ TV 第 24 話《最後的使徒》中央教條區</span></p>
+          <blockquote>ありがとう。君に逢えて、嬉しかったよ。</blockquote>
+          <p class="zh"><span data-i18n="sc42.zh">謝謝你。能遇見你，我很高興。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc42.ctx">薰在初號機手掌中請求真嗣殺他，把未來留給人類。長久沉默後真嗣動手。這句道謝令真嗣此後無法原諒自己——<b>唯一無條件愛他的人，是他親手殺的</b>。</span></p>
+          <button class="copybtn" data-copykey="sc42.copy" data-copy="「ありがとう。君に逢えて、嬉しかったよ。」— 渚薰（TV 第24話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
+      <article class="scene" data-person="asuka" data-arc="tv5" data-search="私は一人で生きるの パパもママもいらない 明日香 第25話|名場面">
+        <img src="assets/images/img-15d66c1391.jpg" alt="TV 第 25 話劇照：明日香獨自坐在聚光燈下" data-i18n-alt="sc43.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-b1824a5dcf.jpg" alt="意識空間裡真嗣被眾人質問的極簡畫面" data-i18n-alt="ep25.alt" loading="lazy" decoding="async"><img src="assets/images/img-552ee32355.jpg" alt="明日香精神崩潰的特寫" data-i18n-alt="ep22.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc43.src">惣流・明日香・蘭格雷 ・ TV 第 25 話《終結的世界》意識空間</span></p>
+          <blockquote>私は一人で生きるの。パパもママもいらない！一人で生きるの。私はもう泣かないの！</blockquote>
+          <p class="zh"><span data-i18n="sc43.zh">我要一個人活下去。爸爸媽媽我都不要！一個人活下去。我再也不哭了！</span></p>
+          <p class="ctx spoil"><span data-i18n="sc43.ctx">聚光燈下的椅子上，明日香重複幼時對自己的誓言，隨即崩潰喊「一個人好討厭」。她的驕傲原來是四歲孩子<b>不被需要時的自保咒語</b>，與真嗣的「不可以逃避」正好一對。</span></p>
+          <button class="copybtn" data-copykey="sc43.copy" data-copy="「私は一人で生きるの。パパもママもいらない！」— 明日香（TV 第25話）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
       <article class="scene" data-person="shinji" data-arc="tv5" data-search="我可以在這裡 僕はここにいてもいいんだ 第26話|名場面">
@@ -258,6 +402,17 @@
           <button class="copybtn" data-copykey="sc12.copy" data-copy="「帰ってきたら、続きをしましょう。」— 葛城美里（舊劇場版《Air》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
+      <article class="scene" data-person="rei gendo" data-arc="eoe" data-search="私はあなたの人形じゃない 麗 源堂 舊劇場版 碇くんが呼んでる|名場面">
+        <img src="assets/images/img-7af0dbf406.jpg" alt="舊劇場版劇照：巨大的麗的頭顱與紅色海洋邊的真嗣、明日香" data-i18n-alt="sc44.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-b6efd904e7.jpg" alt="莉莉絲被釘在十字架上" data-i18n-alt="ep15.alt" loading="lazy" decoding="async"><img src="assets/images/img-461e1338dd.jpg" alt="舊劇場版劇照：補完之後，紅色海洋邊真嗣與明日香面對巨大的麗的頭顱" data-i18n-alt="eoe.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc44.src">綾波麗 → 碇源堂 ・ 舊劇場版《真心為你》中央教條區</span></p>
+          <blockquote>私はあなたの人形じゃない…駄目、碇くんが呼んでる。</blockquote>
+          <p class="zh"><span data-i18n="sc44.zh">我不是你的人偶……不行，碇君在呼喚我。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc44.ctx">源堂想借麗與莉莉絲融合、再見唯，麗卻奪走他手中的亞當，選擇走向真嗣。被當作代替品製造的人，第一次<b>以自己的意志拒絕主人</b>，人類補完的決定權因此落到真嗣手上。</span></p>
+          <button class="copybtn" data-copykey="sc44.copy" data-copy="「私はあなたの人形じゃない…駄目、碇くんが呼んでる。」— 綾波麗（舊劇場版）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
       <article class="scene" data-person="shinji rei kaworu" data-arc="eoe" data-search="再見一次 もう一度会いたいと思った 補完拒絕 舊劇場版|名場面">
         <img src="assets/images/img-b6efd904e7.jpg" alt="莉莉絲被朗基努斯之槍釘在紅色十字架上" data-i18n-alt="sc25.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-461e1338dd.jpg" alt="舊劇場版劇照：紅色海洋邊的真嗣與明日香" data-i18n-alt="sc13.alt" loading="lazy" decoding="async"><img src="assets/images/img-7a4983b67b.jpg" alt="補完之後的紅色 LCL 海洋邊，真嗣坐在明日香身旁" data-i18n-alt="cx.lcl.alt" loading="lazy" decoding="async"></div>
@@ -291,6 +446,17 @@
           <button class="copybtn" data-copykey="sc26.copy" data-copy="「あなたは死なないわ。私が守るもの。」— 綾波麗（新劇場版《序》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
+      <article class="scene" data-person="kaworu gendo" data-arc="rebuild" data-search="はじめまして お父さん 薰 月面 破 Mark.06|名場面">
+        <img src="assets/images/img-73386a41a8.jpg" alt="新劇場版劇照：Mark.06 懸浮在月球前" data-i18n-alt="sc45.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-03514529e6.jpg" alt="渚薰劇照：近距離特寫，神情平靜而銳利" data-i18n-alt="home.galKaworuAlt" loading="lazy" decoding="async"><img src="assets/images/img-b5bcac96b8.jpg" alt="冬月耕造劇照：穿 NERV 制服，神情嚴肅" data-i18n-alt="sup.fuyutsuki.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc45.src">渚薰 → 碇源堂 ・ 新劇場版《破》月面 Mark.06 建造地</span></p>
+          <blockquote>はじめまして、お父さん。</blockquote>
+          <p class="zh"><span data-i18n="sc45.zh">初次見面，父親。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc45.ctx">薰坐在建造中的 Mark.06 指尖上，對來視察的源堂與冬月回頭說這句。稱源堂為「父親」，暗示他與亞當、與碇家的關係遠超表面——<b>新劇場版的謎，由這句稱呼開始</b>。</span></p>
+          <button class="copybtn" data-copykey="sc45.copy" data-copy="「はじめまして、お父さん。」— 渚薰（新劇場版《破》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
       <article class="scene" data-person="asuka misato" data-arc="rebuild" data-search="原來我會笑 そっか私笑えるんだ 參號機 明日香 破|名場面">
         <img src="assets/images/img-6711c21603.jpg" alt="新劇場版《破》劇照：明日香在駕駛艙內" data-i18n-alt="sc27.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-2717b1932f.jpg" alt="新劇場版破劇照：明日香站在紅色貳號機肩上" data-i18n-alt="rb.gal2alt" loading="lazy" decoding="async"><img src="assets/images/img-7579da1130.jpg" alt="葛城美里劇照：神情嚴肅的特寫" data-i18n-alt="sc12.alt" loading="lazy" decoding="async"></div>
@@ -300,6 +466,17 @@
           <p class="zh"><span data-i18n="sc27.zh">原來，我是會笑的啊。</span></p>
           <p class="ctx spoil"><span data-i18n="sc27.ctx">明日香主動代替麗參加參號機試驗，試驗前打電話給美里，坦承最近覺得與人相處也不錯、跟人說話原來很舒服。坐進駕駛艙發現自己在微笑，輕輕講了這句——然後參號機被使徒侵蝕。<b>她剛學會打開心，就被命運重擊</b>，是《破》最殘忍的轉折。</span></p>
           <button class="copybtn" data-copykey="sc27.copy" data-copy="「そっか、私笑えるんだ。」— 明日香（新劇場版《破》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
+      <article class="scene" data-person="mari asuka" data-arc="rebuild" data-search="モード反転 裏コード ザ・ビースト 真希波 貳號機 破|名場面">
+        <img src="assets/images/img-68a3e3fe98.jpg" alt="新劇場版《破》劇照：獸化形態的貳號機" data-i18n-alt="sc46.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-acc0f445c7.jpg" alt="新劇場版破劇照：真希波近距離特寫" data-i18n-alt="rb.ha.img2alt" loading="lazy" decoding="async"><img src="assets/images/img-222d7d79c4.jpg" alt="紅色貳號機戰鬥特寫" data-i18n-alt="cx.unit02.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc46.src">真希波・真理・伊拉斯特里亞斯 ・ 新劇場版《破》第十使徒戰</span></p>
+          <blockquote>モード反転！裏コード、ザ・ビースト！</blockquote>
+          <p class="zh"><span data-i18n="sc46.zh">模式反轉！裏代碼，The Beast！</span></p>
+          <p class="ctx spoil"><span data-i18n="sc46.ctx">明日香無法出戰，真希波擅自啟動封印中的貳號機，解除限制器令機體獸化。她邊唱歌邊戰鬥、享受痛楚，與其他駕駛員的恐懼完全相反——<b>她是唯一把 EVA 當樂趣的人</b>。</span></p>
+          <button class="copybtn" data-copykey="sc46.copy" data-copy="「モード反転！裏コード、ザ・ビースト！」— 真希波・真理（新劇場版《破》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
       <article class="scene" data-person="shinji rei" data-arc="rebuild" data-search="將麗還俾我 綾波を返せ 破 覺醒|名場面">
@@ -313,15 +490,26 @@
           <button class="copybtn" data-copykey="sc14.copy" data-copy="「綾波を返せ！」— 碇真嗣（新劇場版《破》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
-      <article class="scene" data-person="kaworu shinji" data-arc="rebuild" data-search="今次一定要令你幸福 薰 Q 鋼琴|名場面">
+      <article class="scene" data-person="kaworu shinji" data-arc="rebuild" data-search="今次一定要令你幸福 薰 破 Mark.06 槍|名場面">
         <img src="assets/images/img-e669c3aa71.webp" alt="新劇場版劇照：薰與真嗣" data-i18n-alt="sc15.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-36bf6e4029.jpg" alt="13 號機在地底拔出雙槍發出強光" data-i18n-alt="cx.unit13.alt" loading="lazy" decoding="async"><img src="assets/images/img-03514529e6.jpg" alt="渚薰特寫，神情平靜" data-i18n-alt="cx.tabris.alt" loading="lazy" decoding="async"></div>
         <div class="in">
-          <p class="src"><span data-i18n="sc15.src">渚薰 → 碇真嗣 ・ 新劇場版《Q》（《終》再回望這句）</span></p>
+          <p class="src"><span data-i18n="sc15.src">渚薰 → 碇真嗣 ・ 新劇場版《破》結尾，Mark.06 擲槍阻止近第三次衝擊</span></p>
           <blockquote>今度こそ君だけは幸せにしてみせるよ。</blockquote>
           <p class="zh"><span data-i18n="sc15.zh">今次，我一定要令你幸福。</span></p>
-          <p class="ctx spoil"><span data-i18n="sc15.ctx">「今次」兩個字是整個新劇場版最重的伏筆：暗示薰記得之前的世界。鋼琴合奏那段，薰教真嗣不要想著彈得好，要感受與對方的配合——真嗣第一次體驗<b>不用討好都可以連繫</b>，然後這個人又死在他面前。</span></p>
-          <button class="copybtn" data-copykey="sc15.copy" data-copy="「今度こそ君だけは幸せにしてみせるよ。」— 渚薰（新劇場版《Q》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+          <p class="ctx spoil"><span data-i18n="sc15.ctx">初號機覺醒、近第三次衝擊開始之際，薰駕 Mark.06 擲下卡西烏斯之槍將它停住，留下這句。「今次」兩個字暗示他記得之前的世界——<b>新劇場版最重的伏筆</b>，到《終》才揭曉他一直重複嘗試拯救真嗣。</span></p>
+          <button class="copybtn" data-copykey="sc15.copy" data-copy="「今度こそ君だけは幸せにしてみせるよ。」— 渚薰（新劇場版《破》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
+      <article class="scene" data-person="misato shinji" data-arc="rebuild" data-search="あなたはもう何もしないで 美里 Q 碇シンジ君|名場面">
+        <img src="assets/images/img-b635ec4684.jpg" alt="新劇場版《Q》劇照：戴著艦長帽與護目鏡的美里" data-i18n-alt="sc47.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-01d8ae4403.jpg" alt="WILLE 旗艦 AAA Wunder 在紅色天空下飛行" data-i18n-alt="cx.wille.alt" loading="lazy" decoding="async"><img src="assets/images/img-e669c3aa71.webp" alt="劇照：渚薰與真嗣的場面" data-i18n-alt="s4.alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc47.src">葛城美里 → 碇真嗣 ・ 新劇場版《Q》AAA Wunder 艦橋</span></p>
+          <blockquote>碇シンジ君…あなたはもう、何もしないで。</blockquote>
+          <p class="zh"><span data-i18n="sc47.zh">碇真嗣君……你已經，什麼都不要做了。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc47.ctx">十四年後醒來的真嗣想幫忙駕駛，美里以全名加「君」冷淡拒絕，還給他戴上會爆炸的 DSS 項圈。曾經的家人變成看守——<b>《Q》的殘酷，就是所有人都不再解釋</b>。</span></p>
+          <button class="copybtn" data-copykey="sc47.copy" data-copy="「碇シンジ君…あなたはもう、何もしないで。」— 葛城美里（新劇場版《Q》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
       <article class="scene" data-person="kaworu shinji" data-arc="rebuild" data-search="詛咒由我承擔 リリンの呪い DSS項圈 薰 Q|名場面">
@@ -346,6 +534,28 @@
           <button class="copybtn" data-copykey="sc29.copy" data-copy="「おはよう、おやすみ、ありがとう、さようなら。」— 綾波麗（暫稱）（新劇場版《終》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
+      <article class="scene" data-person="shinji misato" data-arc="rebuild" data-search="ミサトさんが背負ってるもの半分引き受ける 落とし前 終|名場面">
+        <img src="assets/images/img-59266ed676.jpg" alt="新劇場版《終》劇照：戴著 DSS 項圈的真嗣特寫" data-i18n-alt="sc48.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-01d8ae4403.jpg" alt="WILLE 旗艦 AAA Wunder 在紅色天空下飛行" data-i18n-alt="cx.wille.alt" loading="lazy" decoding="async"><img src="assets/images/img-a10cc21d1f.jpg" alt="新劇場版終劇照：貳號機與八號機並肩作戰" data-i18n-alt="rb.thrice.img1alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc48.src">碇真嗣 → 葛城美里 ・ 新劇場版《終》出擊前</span></p>
+          <blockquote>ミサトさんが背負ってるもの、半分引き受けるよ。僕は、僕の落とし前をつけたい。</blockquote>
+          <p class="zh"><span data-i18n="sc48.zh">美里小姐背負的東西，我來分擔一半。我想為自己做個了斷。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc48.ctx">真嗣主動要求再坐初號機、親手戴上 DSS 項圈，去面對父親。《Q》裡美里說「什麼都不要做」，到《終》他第一次不是被命令、也不是逃避，而是<b>自己選擇承擔</b>。</span></p>
+          <button class="copybtn" data-copykey="sc48.copy" data-copy="「ミサトさんが背負ってるもの、半分引き受けるよ。僕は、僕の落とし前をつけたい。」— 碇真嗣（新劇場版《終》）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
+      <article class="scene" data-person="shinji asuka" data-arc="rebuild" data-search="ありがとう僕を好きだと言ってくれて 僕もアスカが好きだったよ 終 海邊 未確認|名場面">
+        <img src="assets/images/img-92986dda45.webp" alt="新劇場版《終》劇照：明日香與麗並肩望向遠方" data-i18n-alt="sc49.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-6711c21603.jpg" alt="明日香劇照：在貳號機駕駛艙裡，神情自信" data-i18n-alt="home.galAsukaAlt" loading="lazy" decoding="async"><img src="assets/images/img-1789c374aa.jpg" alt="新劇場版《終》劇照：真嗣在第 3 村的近鏡" data-i18n-alt="r3.alt2" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc49.src">碇真嗣 → 式波・明日香・蘭格雷 ・ 新劇場版《終》海邊（台詞逐字未確認）</span></p>
+          <blockquote>ありがとう。僕を好きだと言ってくれて。僕も、アスカが好きだったよ。</blockquote>
+          <p class="zh"><span data-i18n="sc49.zh">謝謝你，說喜歡我。我也曾經喜歡明日香。</span></p>
+          <p class="ctx spoil"><span data-i18n="sc49.ctx">與舊劇場版同一個海邊構圖，今次真嗣平靜道謝、承認心意，再送明日香回劍介身邊。過去式「喜歡過」不是拒絕，是<b>把青春好好放下</b>。</span></p>
+          <button class="copybtn" data-copykey="sc49.copy" data-copy="「ありがとう。僕を好きだと言ってくれて。僕も、アスカが好きだったよ。」— 碇真嗣（新劇場版《終》，台詞逐字未確認）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
       <article class="scene" data-person="shinji" data-arc="rebuild" data-search="再見所有EVA さようなら全てのエヴァンゲリオン 終|名場面">
         <img src="assets/images/img-1789c374aa.jpg" alt="新劇場版《終》劇照：真嗣近鏡" data-i18n-alt="sc16.alt" loading="lazy" decoding="async">
         <div class="imgstrip"><img src="assets/images/img-92986dda45.webp" alt="新劇場版《終》劇照：麗與明日香並肩望向遠方" data-i18n-alt="r3.alt" loading="lazy" decoding="async"><img src="assets/images/img-05ded458ff.jpg" alt="新劇場版劇照：第 3 村全景，紅色荒原邊的倖存者聚落" data-i18n-alt="home.vReAlt" loading="lazy" decoding="async"></div>
@@ -357,6 +567,18 @@
           <button class="copybtn" data-copykey="sc16.copy" data-copy="「さようなら、全てのエヴァンゲリオン。」— 新劇場版《終》主題句"><span data-i18n="ui.copyLine">複製台詞</span></button>
         </div>
       </article>
+      <article class="scene" data-person="mari shinji" data-arc="rebuild" data-search="さあ行こうシンジくん 真希波 車站 終 未確認|名場面">
+        <img src="assets/images/img-4c182c8c77.jpg" alt="新劇場版《終》劇照：車站月台上真希波與成年真嗣" data-i18n-alt="sc50.alt" loading="lazy" decoding="async">
+        <div class="imgstrip"><img src="assets/images/img-cbca07bcc0.jpg" alt="新劇場版終劇照：麗與薰在車站月台道別" data-i18n-alt="rb.thrice.img2alt" loading="lazy" decoding="async"><img src="assets/images/img-acc0f445c7.jpg" alt="新劇場版破劇照：真希波近距離特寫" data-i18n-alt="rb.ha.img2alt" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <p class="src"><span data-i18n="sc50.src">真希波・真理 → 碇真嗣 ・ 新劇場版《終》宇部新川站結尾（台詞逐字未確認）</span></p>
+          <blockquote>さあ、行こう、シンジくん。——うん、行こう！</blockquote>
+          <p class="zh"><span data-i18n="sc50.zh">來，走吧，真嗣君。——嗯，走吧！</span></p>
+          <p class="ctx spoil"><span data-i18n="sc50.ctx">成年真嗣在車站等到真希波，她摘下他的 DSS 項圈，牽手跑出車站，畫面轉為實景。二十六年的故事最後不是補完、不是毀滅，而是<b>兩個人一起走進現實生活</b>。</span></p>
+          <button class="copybtn" data-copykey="sc50.copy" data-copy="「さあ、行こう、シンジくん。」「うん、行こう！」— 真希波・真理／碇真嗣（新劇場版《終》，台詞逐字未確認）"><span data-i18n="ui.copyLine">複製台詞</span></button>
+        </div>
+      </article>
+
 
     </div>
     <div class="note"><span data-i18n="sc.note"><b>怎樣用這個庫：</b>重溫之前選一個人物篩選，順著看他的台詞如何變——例如明日香由「你是笨蛋嗎」到「媽媽，望向我」到「真噁心」，三句就是她整條弧線。劇照版權屬 khara／GAINAX 等原權利方。</span></div>
