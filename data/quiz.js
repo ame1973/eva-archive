@@ -1,0 +1,21 @@
+/* Quiz question index: category, i18n key, correct option, level. Question text lives in data/i18n/. */
+window.EVA_QUIZ=[
+    {cat:'ep',k:'qz.q1',a:1,lv:1},{cat:'ep',k:'qz.q2',a:1,lv:2},
+    {cat:'ep',k:'qz.q3',a:1,lv:1},{cat:'ep',k:'qz.q4',a:2,lv:2},
+    {cat:'ep',k:'qz.q5',a:2,lv:1},{cat:'ep',k:'qz.q6',a:1,lv:2},
+    {cat:'ep',k:'qz.q19',a:1,lv:1},{cat:'ep',k:'qz.q20',a:2,lv:2},
+    {cat:'ep',k:'qz.q21',a:0,lv:2},{cat:'ep',k:'qz.q22',a:3,lv:3},
+    {cat:'ep',k:'qz.q23',a:1,lv:1},{cat:'ep',k:'qz.q24',a:2,lv:3},
+    {cat:'people',k:'qz.q7',a:1,lv:2},{cat:'people',k:'qz.q8',a:1,lv:2},
+    {cat:'people',k:'qz.q9',a:1,lv:3},{cat:'people',k:'qz.q10',a:2,lv:2},
+    {cat:'people',k:'qz.q11',a:1,lv:2},{cat:'people',k:'qz.q12',a:3,lv:1},
+    {cat:'people',k:'qz.q25',a:0,lv:1},{cat:'people',k:'qz.q26',a:2,lv:1},
+    {cat:'people',k:'qz.q27',a:1,lv:2},{cat:'people',k:'qz.q28',a:3,lv:2},
+    {cat:'people',k:'qz.q29',a:0,lv:3},{cat:'people',k:'qz.q30',a:1,lv:3},
+    {cat:'angel',k:'qz.q13',a:2,lv:1},{cat:'angel',k:'qz.q14',a:1,lv:2},
+    {cat:'angel',k:'qz.q15',a:1,lv:3},{cat:'angel',k:'qz.q16',a:1,lv:2},
+    {cat:'angel',k:'qz.q17',a:1,lv:3},{cat:'angel',k:'qz.q18',a:1,lv:3},
+    {cat:'angel',k:'qz.q31',a:2,lv:1},{cat:'angel',k:'qz.q32',a:0,lv:1},
+    {cat:'angel',k:'qz.q33',a:3,lv:2},{cat:'angel',k:'qz.q34',a:1,lv:2},
+    {cat:'angel',k:'qz.q35',a:2,lv:3},{cat:'angel',k:'qz.q36',a:0,lv:3}
+  ];
