@@ -923,8 +923,10 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
   details.chapter summary,details.ep summary{padding-left:14px;padding-right:14px}
   details.chapter .body,details.ep .body{padding-left:14px;padding-right:14px}
 }
-.scene,details.ep,.subpanel,.official-section{scroll-margin-top:76px}
-@media(min-width:861px){.scene,details.ep,.subpanel,.official-section{scroll-margin-top:132px}}
+.scene,details.ep,.subpanel,.official-section,[data-newspager]{scroll-margin-top:76px}
+@media(min-width:861px){.scene,details.ep,.subpanel,.official-section,[data-newspager]{scroll-margin-top:132px}}
+[data-newspager]{scroll-margin-top:196px}
+@media(min-width:861px){[data-newspager]{scroll-margin-top:150px}}
 .backtop,body.has-sub .backtop,body.has-sub2 .backtop{bottom:calc(78px + var(--safe-b))}
 @media(min-width:861px){.backtop,body.has-sub .backtop,body.has-sub2 .backtop{bottom:24px}}
 
@@ -974,6 +976,17 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 .seg-region{margin-top:-8px}
 .seg-region button{padding:8px 13px;font-size:14px;min-height:40px}
 .newsempty{color:var(--ink-dim,var(--ink));text-align:center;padding:28px 12px;font-size:15px}
+.newspager{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:16px 0 4px}
+.newspager button{background:var(--chip);color:var(--ink);border:1px solid var(--line);clip-path:var(--cut-sm);
+  min-width:44px;min-height:44px;padding:8px 12px;font-size:14.5px;font-weight:700;font-family:var(--mono)}
+.newspager button:hover:not(:disabled){border-color:var(--acc);color:var(--acc)}
+.newspager button[aria-current="page"]{background:var(--acc);border-color:var(--acc);color:#000}
+.newspager button:disabled{opacity:.38;cursor:default}
+.newspager .pgnav{font-family:inherit;letter-spacing:.04em}
+.newspager .pgellipsis{color:var(--mut);font-family:var(--mono);padding:0 2px}
+.newspageinfo{text-align:center;color:var(--mut);font-family:var(--mono);font-size:13.5px;letter-spacing:.06em;margin:8px 0 0}
+@media(max-width:560px){.newspager{gap:5px}.newspager button{min-width:42px;padding:8px 9px;font-size:14px}}
+
 
 @media (max-width:640px){.hero .cap{padding-right:52px}.hero .vert{right:10px;font-size:13px}}
 

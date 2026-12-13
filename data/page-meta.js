@@ -30,13 +30,13 @@ window.EVA_PAGE_META={
       'EVA 最新消息：主要来源 EVA INFO JP，逐篇翻译摘要收录最新文章，附原文链接与日期；另有 30 周年活动、全新系列、Netflix 上架与高桥洋子巡演等精选重点。',
       'Latest Evangelion news, sourced primarily from EVA INFO JP: every new article as a translated summary with its original link and date, plus picks on the 30th anniversary, the new series, Netflix and the Yoko Takahashi tour.',
       'エヴァ最新情報：主な情報源はEVA INFO JPで、最新記事を翻訳要約で収録。原文リンクと日付付き。30周年・完全新作・Netflix配信・高橋洋子ツアーなどのピックアップも。','주로 EVA INFO JP에서 가져온 최신 에반게리온 뉴스: 새 기사마다 원본 링크와 날짜가 있는 번역 요약, 30주년, 새 시리즈, 넷플릭스, 타카하시 요코 투어 선정.','Últimas noticias de Evangelion, procedentes principalmente de EVA INFO JP: cada artículo nuevo como resumen traducido con enlace original y fecha, más selecciones sobre el 30 aniversario, la nueva serie, Netflix y la gira de Yoko Takahashi.','Dernières actualités Evangelion, sourcées principalement d\'EVA INFO JP : chaque nouvel article en résumé traduit avec lien original et date, plus des sélections sur le 30e anniversaire, la nouvelle série, Netflix et la tournée de Yoko Takahashi.']},
-    story:{img:'assets/images/home-heroalt-001.webp',name:['劇情分章','劇情分章','剧情分章','Story Chapters','ストーリー章立て','이야기 챕터','Capítulos de la historia','Chapitres de l\'histoire'],desc:[
+    story:{img:'assets/images/img-36f73e5194.webp',name:['劇情分章','劇情分章','剧情分章','Story Chapters','ストーリー章立て','이야기 챕터','Capítulos de la historia','Chapitres de l\'histoire'],desc:[
       'EVA 劇情九章整理：TV 版、舊劇場版《The End of Evangelion》與新劇場版四部曲，逐章拆解使徒戰、人類補完計劃與三個結局。',
       'EVA 劇情九章整理：TV 版、舊劇場版《The End of Evangelion》同新劇場版四部曲，逐章拆解使徒戰、人類補完計劃同三個結局。',
       'EVA 剧情九章整理：TV 版、旧剧场版《The End of Evangelion》与新剧场版四部曲，逐章拆解使徒战、人类补完计划与三个结局。',
       'The EVA story in nine chapters: TV series, The End of Evangelion and the Rebuild films — Angel battles, the Human Instrumentality Project and three endings.',
       'エヴァの物語を9章で整理。TV版・旧劇場版・新劇場版、使徒戦と人類補完計画、3つの結末を章ごとに解説。','아홉 챕터 EVA 이야기: TV 시리즈, 《엔드 오브 에반게리온》, 신극장판 — 사도 전투, 인류보완계획, 세 결말.','La historia EVA en nueve capítulos: serie TV, The End of Evangelion y películas Rebuild — batallas contra Ángeles, el Proyecto de Complementación Humana y tres finales.','L\'histoire EVA en neuf chapitres : série TV, The End of Evangelion et films Rebuild — batailles contre les Anges, le Projet de Complémentarité de l\'Homme et trois fins.']},
-    episodes:{img:'assets/images/s1-009.webp',name:['TV 逐集導讀','TV 逐集導讀','TV 逐集导读','TV Episode Guide','TV版 各話ガイド','TV 화별 가이드','Guía de episodios TV','Guide des épisodes TV'],desc:[
+    episodes:{img:'assets/images/img-1718c59147.webp',name:['TV 逐集導讀','TV 逐集導讀','TV 逐集导读','TV Episode Guide','TV版 各話ガイド','TV 화별 가이드','Guía de episodios TV','Guide des épisodes TV'],desc:[
       '《新世紀福音戰士》TV 版 26 集逐集導讀：每集重點、伏筆、代表畫面與新劇場版對應位置，由第 1 話《使徒，襲來》到第 26 話。',
       '《新世紀福音戰士》TV 版 26 集逐集導讀：每集重點、伏筆、代表畫面同新劇場版對應位置，由第 1 話《使徒，襲來》到第 26 話。',
       '《新世纪福音战士》TV 版 26 集逐集导读：每集重点、伏笔、代表画面与新剧场版对应位置，由第 1 话《使徒，袭来》到第 26 话。',
@@ -114,7 +114,7 @@ window.EVA_PAGE_META={
       'EVA 的影响：日本社会、动漫业界、时尚、品牌联乘、音乐与科技机构六大领域，逐个事件标明年份、关联品牌或机构与出处，未确认事项明确标示。',
       'The impact of Evangelion across Japanese society, the anime industry, fashion, brand collaborations, music and tech institutions — each event with year, organisation and sources; unconfirmed items marked.',
       'エヴァの影響：日本社会、アニメ業界、ファッション、ブランドコラボ、音楽、科技機関の6領域を、年・関係ブランド／機関・出典付きで事件ごとに紹介。未確認は明示。','EVA의 영향: 일본 사회, 애니메이션 업계, 패션, 브랜드 콜라보, 음악, 기술 기관 6개 영역을 연도·관련 브랜드/기관·출처와 함께 사건별로 소개. 미확인은 명시.','El impacto de Evangelion en la sociedad japonesa, la industria del anime, la moda, las colaboraciones de marcas, la música y las instituciones tecnológicas, evento a evento con año, organización y fuentes; lo no confirmado, marcado.','L’impact d’Evangelion sur la société japonaise, l’industrie anime, la mode, les collaborations de marques, la musique et les institutions tech, événement par événement avec année, organisation et sources ; non confirmé signalé.']},
-    manga:{img:'assets/images/r3-016.webp',name:['漫畫版與外傳','漫畫版同外傳','漫画版与外传','Manga & Spin-offs','漫画版と外伝','만화와 스핀오프','Manga y spin-offs','Manga et spin-offs'],desc:[
+    manga:{img:'assets/images/img-92986dda45.webp',name:['漫畫版與外傳','漫畫版同外傳','漫画版与外传','Manga & Spin-offs','漫画版と外伝','만화와 스핀오프','Manga y spin-offs','Manga et spin-offs'],desc:[
       'EVA 漫畫版與外傳：貞本義行漫畫版的第四個結局與動畫對照、ANIMA、碇真嗣育成計劃等外傳簡介、閱讀次序與正史／平行標明。',
       'EVA 漫畫版同外傳：貞本義行漫畫版嘅第四個結局同動畫對照、ANIMA、碇真嗣育成計劃等外傳簡介、閱讀次序同正史／平行標明。',
       'EVA 漫画版与外传：贞本义行漫画版的第四个结局与动画对照、ANIMA、碇真嗣育成计划等外传简介、阅读次序与正史／平行标明。',
