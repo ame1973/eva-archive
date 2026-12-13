@@ -1,7 +1,7 @@
-/* Site navigation structure: view list and main-group -> sub-navigation mapping. */
+/* Site navigation structure. */
 window.EVA_VIEWS=['home','about','news','bookmarks','official','story','episodes','rebuild','watch','codex','people','scenes','music','quiz','analysis','symbols','pilgrimage','anno','manga','behind','sources'];
 window.EVA_GROUPS={
-    home:[['home','nav.home'],['news','sub.news'],['official','sub.official'],['about','sub.about'],['bookmarks','sub.bookmarks']],
+    home:[['home','sub.home'],['news','sub.news'],['official','sub.official'],['about','sub.about'],['bookmarks','sub.bookmarks']],
     story:[['story','sub.story'],['episodes','sub.episodes'],['rebuild','sub.rebuild'],['watch','sub.watch']],
     codex:[['people','sub.people'],['codex','sub.codex']],
     scenes:[['scenes','sub.scenes'],['music','sub.music'],['quiz','sub.quiz'],['pilgrimage','sub.pilgrimage'],['manga','sub.manga']],

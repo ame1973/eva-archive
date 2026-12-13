@@ -1,19 +1,10 @@
-/*
- * EVA Archive main application logic.
- * Navigation, filters, spoiler toggle, search, relationship graph,
- * quiz, font size, random scene, lightbox, back-to-top, language redraw.
- * Data: data/navigation.js, data/quiz.js, data/i18n/*.js
- */
+/* EVA Archive main application logic. Data: data/navigation.js, data/quiz.js, data/i18n/*.js */
 (function(){
   var t=window.EVA_T;
-  var views=window.EVA_VIEWS;
-  var GROUPS=window.EVA_GROUPS;
-  var GROUP_LABEL=window.EVA_GROUP_LABEL;
-  var QUIZ=window.EVA_QUIZ;
-  
+  var views=window.EVA_VIEWS;;
   /* 主分類 -> sub nav：入口再多都收得埋 */
-  
-  
+  var GROUPS=window.EVA_GROUPS;;
+  var GROUP_LABEL=window.EVA_GROUP_LABEL;;
   var groupOf={},lastInGroup={};
   Object.keys(GROUPS).forEach(function(g){
     lastInGroup[g]=GROUPS[g][0][0];
@@ -37,17 +28,40 @@
       b.addEventListener('click',function(){ showView(it[0],null,true); });
       subnav.appendChild(b);
     });
-    /* 麵包屑：主分類 › 目前頁，首頁本身不顯示 */
+    /* 麵包屑：首頁 › 主分類 › 目前頁（› 子頁），上層可點返回；首頁本身不顯示 */
     if(crumb){
       if(name==='home'){ crumb.textContent=''; crumb.hidden=true; }
       else{
         crumb.hidden=false;
         var cur=items.filter(function(it){return it[0]===name;})[0];
         crumb.innerHTML='';
-        var gspan=document.createElement('span'); gspan.textContent=t(GROUP_LABEL[g]);
-        var sep=document.createElement('span'); sep.className='sep'; sep.textContent='›'; sep.setAttribute('aria-hidden','true');
-        var cspan=document.createElement('span'); cspan.className='cur'; cspan.textContent=cur?t(cur[1]):'';
-        crumb.appendChild(gspan); crumb.appendChild(sep); crumb.appendChild(cspan);
+        function crumbBtn(label,target){
+          var b=document.createElement('button'); b.type='button'; b.textContent=label;
+          b.addEventListener('click',function(){ showView(target,null,true); });
+          return b;
+        }
+        function crumbSep(){
+          var sep=document.createElement('span'); sep.className='sep'; sep.textContent='›';
+          sep.setAttribute('aria-hidden','true'); return sep;
+        }
+        crumb.appendChild(crumbBtn(t('sub.home'),'home'));
+        crumb.appendChild(crumbSep());
+        crumb.appendChild(crumbBtn(t(GROUP_LABEL[g]),GROUPS[g][0][0]));
+        crumb.appendChild(crumbSep());
+        var subBtn=currentSub?document.querySelector('.seg button[data-target="'+currentSub+'"]'):null;
+        if(subBtn){
+          crumb.appendChild(crumbBtn(cur?t(cur[1]):'',name));
+          crumb.appendChild(crumbSep());
+          var sspan=document.createElement('span'); sspan.className='sub';
+          sspan.setAttribute('aria-current','page');
+          sspan.textContent=subBtn.textContent.replace(/\s+/g,' ').trim();
+          crumb.appendChild(sspan);
+        }else{
+          var cspan=document.createElement('span'); cspan.className='cur';
+          cspan.setAttribute('aria-current','page');
+          cspan.textContent=cur?t(cur[1]):'';
+          crumb.appendChild(cspan);
+        }
       }
     }
     if(activeBtn&&subnav.scrollWidth>subnav.clientWidth){
@@ -70,7 +84,7 @@
     });
   }
 
-  var currentView='home',scrollPos={};
+  var currentView='home',currentSub=null,scrollPos={};
   document.querySelectorAll('[data-official-jump]').forEach(function(b){
     b.addEventListener('click',function(){
       var el=document.getElementById(b.getAttribute('data-official-jump'));
@@ -92,6 +106,7 @@
       document.getElementById('view-'+v).hidden = v!==name;
     });
     lastInGroup[groupOf[name]]=name;
+    currentSub=sub||null;
     navBtns.forEach(function(b){
       b.setAttribute('aria-selected', b.getAttribute('data-group')===groupOf[name] ? 'true':'false');
     });
@@ -107,7 +122,8 @@
     }
     if(updateHash){
       var h='#'+name+(sub?'/'+sub:'');
-      if(location.hash!==h) history.replaceState(null,'',h);
+      /* pushState：瀏覽器返回鍵可沿路徑逐頁返回 */
+      if(location.hash!==h) history.pushState(null,'',h);
     }
   }
 
@@ -133,9 +149,12 @@
   document.querySelectorAll('.seg button[data-target]').forEach(function(b){
     b.addEventListener('click',function(){
       activateSub(b.getAttribute('data-target'));
+      currentSub=b.getAttribute('data-target');
+      renderSubnav(currentView);
       var viewEl=b.closest('.view');
       if(viewEl){
-        history.replaceState(null,'','#'+viewEl.id.replace('view-','')+'/'+b.getAttribute('data-target'));
+        var h='#'+viewEl.id.replace('view-','')+'/'+b.getAttribute('data-target');
+        if(location.hash!==h) history.pushState(null,'',h);
       }
     });
   });
@@ -255,8 +274,8 @@
   /* 選擇性遮罩：含結局／死亡／真相／後期劇情的段落（key 清單） */
   var SPOIL_KEYS={};
   [
-    /* 首頁：一句話補完說明、輪迴解讀、結局圖注、薰身份圖注 */
-    'home.oneLine','home.oneLineLead','home.vLoopP','home.vLoopCap','home.vTvCap','home.vReCap','home.galKaworu',
+    /* 首頁：輪迴解讀、結局圖注、薰身份圖注（收錄範圍屬基本資訊，不遮罩） */
+    'home.vLoopP','home.vLoopCap','home.vTvCap','home.vReCap','home.galKaworu',
     /* 逐集：第 14–26 話簡介與圖注（後期劇情）；標題不遮，第 1–13 話簡介不遮 */
     'ep14.main','ep14.cap','ep15.main','ep15.cap','ep16.main','ep16.cap','ep17.main','ep17.cap',
     'ep18.main','ep18.cap','ep19.main','ep19.cap','ep20.main','ep20.cap','ep21.main','ep21.cap',
@@ -568,7 +587,9 @@
     var go=ginfo.querySelector('button[data-person]');
     if(go) go.addEventListener('click',function(){
       activateSub(go.getAttribute('data-person'));
-      history.replaceState(null,'','#people/'+go.getAttribute('data-person'));
+      currentSub=go.getAttribute('data-person');
+      renderSubnav(currentView);
+      history.pushState(null,'','#people/'+go.getAttribute('data-person'));
       var panel=document.getElementById(go.getAttribute('data-person'));
       if(panel) panel.scrollIntoView({block:'start'});
     });
@@ -588,7 +609,7 @@
 
 
   /* ---------- EVA 小測驗 ---------- */
-  
+  var QUIZ=window.EVA_QUIZ;;
   var quizCat='mix',quizLv=0,quizShuffle=false,quizList=[],quizIdx=0,quizScore=0,quizAnswered=false;
   var quizBody=document.getElementById('quizbody');
   var quizProg=document.getElementById('quizprog');
@@ -738,14 +759,28 @@
 
   /* ---------- 隨機名場面 ---------- */
   var sceneCards=[].slice.call(document.querySelectorAll('#scenegrid .scene'));
-  var lastRandom=-1,randomBusy=false;
+  var lastRandom=-1,randomBusy=false,sceneBag=[];
   var randomPanel=document.getElementById('randomPanel');
   var randomBody=document.getElementById('randomBody');
   var randomSys=document.getElementById('randomSys');
+  /* 洗牌袋：全部名場面洗勻放入袋逐張抽，抽完先重新洗牌；
+     同一輪內不重複，新一輪第一張亦避開上一輪最後一張，永不連續相同 */
+  function refillBag(){
+    sceneBag=sceneCards.map(function(_,i){ return i; });
+    for(var i=sceneBag.length-1;i>0;i--){
+      var j=Math.floor(Math.random()*(i+1)),tmp=sceneBag[i];
+      sceneBag[i]=sceneBag[j]; sceneBag[j]=tmp;
+    }
+    if(sceneBag.length>1&&sceneBag[sceneBag.length-1]===lastRandom){
+      var k=Math.floor(Math.random()*(sceneBag.length-1)),t2=sceneBag[sceneBag.length-1];
+      sceneBag[sceneBag.length-1]=sceneBag[k]; sceneBag[k]=t2;
+    }
+  }
   function pickRandom(){
-    if(sceneCards.length<2) return 0;
-    var i;
-    do{ i=Math.floor(Math.random()*sceneCards.length); }while(i===lastRandom);
+    if(!sceneCards.length) return 0;
+    if(sceneCards.length===1){ lastRandom=0; return 0; }
+    if(!sceneBag.length) refillBag();
+    var i=sceneBag.pop();
     lastRandom=i; return i;
   }
   function renderRandom(card,idx){
@@ -917,7 +952,7 @@
 
   function fromHash(){
     var h=location.hash.replace('#','');
-    if(!h) return;
+    if(!h){ showView('home',null,false); return; }
     var parts=h.split('/');
     showView(parts[0],parts[1]||null,false);
   }

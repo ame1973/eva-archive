@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/images/logo.png" alt="EVA Archive logo" width="160"></p>
+
 # EVA Archive
 
 An unofficial Evangelion archive covering story, characters, codex and latest

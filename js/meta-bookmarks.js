@@ -2,13 +2,12 @@
 /* ===== 分享卡 / SEO：每個分頁專屬標題、描述、預覽圖（跟語言切換）＋ 收藏書籤 ===== */
 (function(){
   var LANGS=['zh-Hant','yue','zh-Hans','en','ja','ko','es','fr'];
-  var META=window.EVA_PAGE_META;
   var LOCALES=['zh_HK','yue_HK','zh_CN','en_US','ja_JP','ko_KR','es_ES','fr_FR'];
   function li(){ var i=LANGS.indexOf(window.EVA_LANG); return i<0?0:i; }
   function t(k,v){ return window.EVA_T?window.EVA_T(k,v):k; }
 
   /* 每個分頁：[繁, 粵, 简, EN, 日] 標題名 + 描述 + 分享圖 */
-  
+  var META=window.EVA_PAGE_META;;
   function setMeta(sel,attr,val){ var el=document.querySelector(sel); if(el) el.setAttribute(attr,val); }
   function metaUpdate(view){
     var m=META[view]||META.home, i=li();
@@ -34,7 +33,7 @@
   function persist(){ try{ localStorage.setItem(KEY,JSON.stringify(saved)); }catch(e){} }
   function isSaved(id){ return saved.indexOf(id)>=0; }
 
-  /* 收集可收藏項目：人物 8 / 名場面 16 / 集數 26 */
+  /* 收集可收藏項目：人物 8 / 名場面 30 / 集數 26 */
   var items={}; /* id -> {kind, el, panelId} */
   document.querySelectorAll('#view-people .subpanel[id^="p-"]').forEach(function(panel){
     var person=panel.querySelector('.person'); if(!person) return;
