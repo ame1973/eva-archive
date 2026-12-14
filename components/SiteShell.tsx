@@ -215,9 +215,24 @@ export default function SiteShell({ children }: { children: ReactNode }) {
     const m = PAGE_META[view] ?? PAGE_META.home;
     const i = langIndex(lang);
     const site = t('ui.title');
-    const title = m.name ? m.name[i] + (i === 3 ? ' | ' : '｜') + site : site;
-    const desc = m.desc[i];
-    const img = m.img.startsWith('assets/') ? '/' + m.img : m.img;
+    let title = m.name ? m.name[i] + (i === 3 ? ' | ' : '｜') + site : site;
+    let desc = m.desc[i];
+    let img = m.img.startsWith('assets/') ? '/' + m.img : m.img;
+    /* Detail pages (/news/<id>/ etc.) carry per-item eight-language
+       meta in data-detail-* attributes; prefer it over the listing
+       page meta so shared/indexed items keep their own title. */
+    const detailEl = document.querySelector('[data-detail-titles]');
+    if (detailEl) {
+      try {
+        const titles = JSON.parse(detailEl.getAttribute('data-detail-titles') ?? '[]') as string[];
+        const descs = JSON.parse(detailEl.getAttribute('data-detail-descs') ?? '[]') as string[];
+        if (titles[i] || titles[3]) title = (titles[i] || titles[3]) + ' | EVA ARCHIVE';
+        if (descs[i] || descs[3]) desc = descs[i] || descs[3];
+        img = detailEl.getAttribute('data-detail-image') ?? img;
+      } catch {
+        /* keep listing meta */
+      }
+    }
     const applyMeta = () => {
       document.title = title;
       const setMeta = (sel: string, val: string) => {
@@ -240,7 +255,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
       cancelAnimationFrame(raf);
       clearTimeout(timer);
     };
-  }, [view, lang]);
+  }, [view, lang, pathname]);
 
   /* Sub-panel state follows page-runtime activation. The page runtime
      (child effect) activates the initial sub-panel before this shell's

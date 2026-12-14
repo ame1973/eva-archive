@@ -3,6 +3,13 @@ import JsonLd from '../../../components/JsonLd';
 import PageView from '../../../components/PageView';
 import { getPage, pageJsonLdFor, pageMetadata } from '../../../lib/pages';
 import news, { NEWS_PAGES } from '../../../lib/news';
+import {
+  detailItems,
+  detailJsonLd,
+  detailMetadata,
+  detailPageHtml,
+  getDetail,
+} from '../../../lib/details';
 
 /* Static pagination routes for the news view: /news/1/ ... /news/N/
    render the same news page with that initial page selected; the
@@ -10,7 +17,12 @@ import news, { NEWS_PAGES } from '../../../lib/news';
    SEO: every paginated route canonicalises to /news/ (identical full
    list, client-side pager) and is excluded from the sitemap. */
 export function generateStaticParams(): { page: string }[] {
-  return Array.from({ length: NEWS_PAGES }, (_, i) => ({ page: String(i + 1) }));
+  /* Pagination numbers plus one detail route per news record
+     (/news/<id>/, SEO + share links landing on the item itself). */
+  return [
+    ...Array.from({ length: NEWS_PAGES }, (_, i) => ({ page: String(i + 1) })),
+    ...detailItems('news').map((d) => ({ page: d.id })),
+  ];
 }
 
 export const dynamicParams = false;
@@ -21,6 +33,8 @@ export async function generateMetadata({
   params: Promise<{ page: string }>;
 }): Promise<Metadata> {
   const { page } = await params;
+  const item = getDetail('news', page);
+  if (item) return detailMetadata(item);
   const base = pageMetadata('news', '/news/');
   return page === '1'
     ? base
@@ -41,7 +55,7 @@ function newsItemListJsonLd(): object {
       '@type': 'ListItem',
       position: i + 1,
       name: r.i18n.t[3],
-      url: r.link,
+      url: `https://eva.huanxiang.io/news/${r.id}/`,
     })),
   };
 }
@@ -52,6 +66,15 @@ export default async function NewsPageRoute({
   params: Promise<{ page: string }>;
 }) {
   const { page } = await params;
+  const item = getDetail('news', page);
+  if (item) {
+    return (
+      <>
+        <JsonLd data={detailJsonLd(item)} />
+        <PageView view="news" html={detailPageHtml(item)} />
+      </>
+    );
+  }
   const content = getPage('news')!;
   return (
     <>

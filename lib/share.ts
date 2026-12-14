@@ -1,7 +1,7 @@
 /**
 * Share feature: per-card share buttons that generate a branded
 * image card (canvas, 1080x1350) plus promotional copy, both carrying
-* the site identity (EVA Archive / EVA 整理站, eva.huanxiang.io, A1
+* the site identity (EVA ARCHIVE, eva.huanxiang.io, A1
 * logo). Sharing uses the Web Share API (with the image file where
 * supported); fallbacks are download-image and copy-text.
 * Buttons are injected by the page runtime into news / codex /
@@ -40,23 +40,6 @@ generating: [
 '生成圖片中…', '生成緊圖片…', '生成图片中…', 'Generating image…',
 '画像を生成中…', '이미지 생성 중…', 'Generando imagen…', "Génération de l'image…",
 ],
-siteName: [
-'EVA 整理站', 'EVA 整理站', 'EVA 整理站', 'EVA Archive',
-'EVA 整理站', 'EVA 아카이브', 'EVA Archive', 'EVA Archive',
-],
-tagline: [
-'非官方 EVA 資訊站：劇情、人物、圖鑑、名場面與最新消息',
-'非官方 EVA 資訊站：劇情、人物、圖鑑、名場面同最新消息',
-'非官方 EVA 资讯站：剧情、人物、图鉴、名场面与最新消息',
-'Unofficial EVA information site: story, characters, atlas, iconic scenes and latest news',
-'非公式EVA情報サイト：物語・人物・図鑑・名場面・最新情報',
-'비공식 EVA 정보 사이트: 스토리, 인물, 도감, 명장면, 최신 소식',
-'Sitio no oficial de información de EVA: historia, personajes, atlas, escenas icónicas y noticias',
-"Site d'information EVA non officiel: histoire, personnages, atlas, scènes cultes et actualités",
-],
-via: [
-'來自', '來自', '来自', 'From', '出典', '출처', 'Desde', 'Depuis',
-],
 igNote: [
 'Instagram 無網頁分享連結：手機撳 Instagram 會開系統分享揀 IG 附圖；桌面請下載圖片再上傳，文案可複製貼上。',
 'Instagram 無網頁分享連結：手機撳 Instagram 會開系統分享揀 IG 附圖；桌面請下載圖片再上傳，文案可複製貼上。',
@@ -67,13 +50,6 @@ igNote: [
 'Instagram no tiene enlace web para compartir: en móvil toca Instagram para enviar la imagen con la hoja del sistema; en escritorio descarga la imagen, súbela y pega el texto copiado.',
 "Instagram n'a pas de lien de partage web : sur mobile, touchez Instagram pour envoyer l'image via le partage système ; sur ordinateur, téléchargez l'image, publiez-la et collez le texte copié.",
 ],
-section: {
-news: ['最新消息', '最新消息', '最新消息', 'Latest news', '最新情報', '최신 소식', 'Noticias', 'Actualités'],
-codex: ['圖鑑', '圖鑑', '图鉴', 'Atlas', '図鑑', '도감', 'Atlas', 'Atlas'],
-impact: ['EVA 的影響', 'EVA 嘅影響', 'EVA 的影响', "EVA's impact", 'EVAの影響', 'EVA의 영향', 'El impacto de EVA', "L'impact d'EVA"],
-scenes: ['名場面', '名場面', '名场面', 'Iconic scenes', '名場面', '명장면', 'Escenas icónicas', 'Scènes cultes'],
-about: ['關於本站', '關於本站', '关于本站', 'About this site', 'このサイトについて', '사이트 소개', 'Acerca de este sitio', 'À propos'],
-} as Record<string, string[]>,
 };
 
 function s(arr: string[]): string {
@@ -92,24 +68,41 @@ function clean(el: Element | null): string {
 return (el?.textContent || '').replace(/\s+/g, ' ').trim();
 }
 
+/** Independent detail URL for the card (SEO + share landing page). */
+function detailPath(card: Element, section: string): string {
+const newsId = card.getAttribute('data-news-id');
+if (section === 'news' && newsId) return `/news/${newsId}/`;
+if (section === 'codex' && card.id.startsWith('cx-'))
+return `/codex/${card.id.slice(3)}/`;
+const keyed = card.querySelector('[data-i18n]');
+const key = keyed?.getAttribute('data-i18n') ?? '';
+if (section === 'impact') {
+const m = key.match(/^im\.([a-z]+\d+)\.t$/);
+if (m) return `/impact/${m[1]}/`;
+}
+if (section === 'scenes') {
+const m = card.innerHTML.match(/data-i18n="(sc\d+)\.src"/);
+if (m) return `/scenes/${m[1]}/`;
+}
+return `/${section}/`;
+}
+
 function extract(card: Element, section: string): ShareData {
 const title =
 clean(card.querySelector('h3')) ||
 clean(card.querySelector('h2')) ||
-s(STR.siteName);
+'EVA ARCHIVE';
 const paras = Array.from(card.querySelectorAll('p'))
 .map((p) => clean(p))
 .filter((x) => x.length > 20 &&!x.startsWith(title));
 const excerpt = (paras.sort((a, b) => b.length - a.length)[0] || '').slice(0, 220);
 const img = card.querySelector('img');
-const id = card.id || card.getAttribute('data-news-id') || '';
-const path = location.pathname.replace(/\/\d+\/$/, '/');
 return {
 section,
 title,
 excerpt,
 image: img? img.getAttribute('src'): null,
-url: SITE_URL + path + (id? '#' + id: ''),
+url: SITE_URL + detailPath(card, section),
 };
 }
 
@@ -117,7 +110,7 @@ function shareText(d: ShareData): string {
 return [
 `${d.title}`,
 d.excerpt,
-`${s(STR.via)} ${s(STR.siteName)}（${s(STR.tagline)}）`,
+'EVA ARCHIVE',
 d.url,
 ]
 .filter(Boolean)
@@ -161,7 +154,9 @@ return lines;
 
 async function renderCard(d: ShareData): Promise<Blob | null> {
 const W = 1080;
-const H = 1350;
+const contentImg = d.image? await loadImage(d.image): null;
+/* No content image: shorter card, no empty image space. */
+const H = contentImg? 1350: 920;
 const cv = document.createElement('canvas');
 cv.width = W;
 cv.height = H;
@@ -198,14 +193,14 @@ const logo = await loadImage('/assets/images/logo.png');
 if (logo) ctx.drawImage(logo, 64, 64, 120, 120);
 ctx.fillStyle = '#ffffff';
 ctx.font = font(700, 54);
-ctx.fillText(s(STR.siteName) + ' EVA ARCHIVE', 216, 122);
+ctx.fillText('EVA ARCHIVE', 216, 122);
 ctx.fillStyle = '#9be15d';
 ctx.font = font(500, 34);
 ctx.fillText(SITE_HOST, 216, 172);
 
 /* content image */
 let y = 224;
-const img = d.image? await loadImage(d.image): null;
+const img = contentImg;
 if (img) {
 const ih = 500;
 const scale = Math.max(W / img.width, ih / img.height);
@@ -222,11 +217,6 @@ y += ih + 48;
 y += 24;
 }
 
-/* section label */
-ctx.fillStyle = '#f5821f';
-ctx.font = font(700, 36);
-ctx.fillText('> ' + s(STR.section[d.section] || STR.siteName), 64, y);
-y += 66;
 
 /* title */
 ctx.fillStyle = '#ffffff';
@@ -240,7 +230,7 @@ y += 10;
 /* excerpt */
 ctx.fillStyle = '#c9c9d4';
 ctx.font = font(400, 38);
-for (const line of wrap(ctx, d.excerpt, W - 128, 4)) {
+for (const line of wrap(ctx, d.excerpt, W - 128, img? 4: 7)) {
 if (y > H - 210) break;
 ctx.fillText(line, 64, y);
 y += 54;
@@ -254,11 +244,22 @@ ctx.font = font(700, 40);
 ctx.fillText(SITE_HOST, 64, H - 116);
 ctx.fillStyle = '#9a9aa8';
 ctx.font = font(400, 30);
-const tag = wrap(ctx, s(STR.tagline), W - 128, 1)[0] || '';
-ctx.fillText(tag, 64, H - 66);
+ctx.fillText('EVA ARCHIVE', 64, H - 66);
 
 return new Promise((resolve) => cv.toBlob(resolve, 'image/png'));
 }
+
+
+/* Platform brand icons (inline SVG, currentColor). */
+const ICONS: Record<string, string> = {
+WhatsApp: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>',
+Facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4.5h-3c-2.2 0-4 1.8-4 4V11H7v3.5h3V22h3.5v-7.5h3l.5-3.5h-3.5V8.7c0-.4.3-.7.5-.7Z"/></svg>',
+X: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.3l-4.9-6.4L5.2 21H2.1l7.3-8.3L2 3h6.4l4.4 5.9L17.8 3Zm-1.1 16.1h1.7L7.6 4.8H5.8l10.9 14.3Z"/></svg>',
+Threads: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c4.6 0 8.5-3.1 9.7-7.3-.3.1-.7.2-1 .2-1.2 3.4-4.5 5.8-8.3 5.8-4.9 0-8.9-4-8.9-8.9S7.5 3.9 12.4 3.9c3.9 0 7.2 2.5 8.4 6-.4.1-.9.2-1.3.2-1-2.7-3.6-4.6-6.7-4.6-3.9 0-7 3.2-7 7s3.1 7 7 7c2.9 0 5.4-1.8 6.5-4.3.3.6.5 1.3.5 2 0 .8-.2 1.6-.5 2.3.9-.7 1.6-1.6 2.1-2.7.3-.7.5-1.5.5-2.3 0-1.2-.4-2.4-1-3.4C20.9 8.4 17 5 12.4 5c-.1 0-.3 0-.4 0Z" transform="translate(-.4 0)"/></svg>',
+Telegram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.4 18.8 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.4-4.7 8.5-7.7c.4-.3-.1-.5-.6-.2L7 13.1 2.4 11.7c-1-.3-1-1 .2-1.5l18-6.9c.8-.3 1.6.2 1.3 1.1Z"/></svg>',
+LINE: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.5 7.3 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1 1c0 .3-.2 1.2 1 .6 1.3-.6 6.8-4 9.3-6.9C23.1 13.3 22 3 12 3Zm-4.9 9.9H5.4c-.3 0-.5-.2-.5-.5V8.6c0-.3.2-.5.5-.5s.5.2.5.5v3.3h1.2c.3 0 .5.2.5.5s-.2.5-.5.5Zm2.6-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.6c0-.3.2-.5.5-.5s.5.2.5.5v3.8Zm5.5 0c0 .2-.1.4-.3.5-.1 0-.2.1-.3 0-.2 0-.3-.1-.4-.2l-2.3-3.1v2.8c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.6c0-.2.1-.4.3-.5.2-.1.5 0 .6.2l2.3 3.1V8.6c0-.3.2-.5.5-.5s.5.2.5.5v3.8Zm3.4-3.3h-1.7v1h1.7c.3 0 .5.2.5.5s-.2.5-.5.5h-1.7v1h1.7c.3 0 .5.2.5.5s-.2.5-.5.5h-2.2c-.3 0-.5-.2-.5-.5V8.6c0-.3.2-.5.5-.5h2.2c.3 0 .5.2.5.5s-.2.5-.5.5Z"/></svg>',
+Instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9 0 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3 0-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9 0-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2Zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4Zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9Z"/></svg>',
+};
 
 /* ---------------- modal ---------------- */
 
@@ -278,11 +279,12 @@ modal.setAttribute('role', 'dialog');
 modal.setAttribute('aria-label', s(STR.shareCard));
 modal.innerHTML =
 '<div class="sharebox">' +
+'<div class="sharehead"><span class="sharehead-logo"></span><span class="sharehead-name">EVA ARCHIVE</span><span class="sharehead-host">' + SITE_HOST + '</span></div>' +
 '<button class="shareclose" aria-label="' + s(STR.close) + '">×</button>' +
 '<div class="sharepreview"><p class="sharegen">' + s(STR.generating) + '</p></div>' +
 '<textarea class="sharetext" readonly rows="6"></textarea>' +
 '<div class="shareplatforms">' +
-['WhatsApp','Facebook','X','Threads','Telegram','LINE','Instagram'].map((n)=>'<button class="shareplat" data-plat="'+n+'">'+n+'</button>').join('') +
+['WhatsApp','Facebook','X','Threads','Telegram','LINE','Instagram'].map((n)=>'<button class="shareplat" data-plat="'+n+'">'+ICONS[n]+'<span>'+n+'</span></button>').join('') +
 '</div><p class="shareignote">' + s(STR.igNote) + '</p>' +
 '<div class="shareactions">' +
 '<button class="offbtn primary" data-act="share">' + s(typeof navigator.share === 'function' ? STR.sysShare : STR.share) + '</button>' +
@@ -393,7 +395,7 @@ if (card.querySelector(':scope > .sharebtn')) return;
 const btn = document.createElement('button');
 btn.type = 'button';
 btn.className = 'sharebtn';
-btn.textContent = '↗ ' + s(STR.share);
+btn.textContent = '> ' + s(STR.share) + ' ↗';
 btn.setAttribute('aria-label', s(STR.shareCard));
 btn.addEventListener('click', () => void openShare(extract(card, section)));
 card.appendChild(btn);
@@ -405,12 +407,12 @@ if (lead &&!document.querySelector('.sharebtn-about')) {
 const btn = document.createElement('button');
 btn.type = 'button';
 btn.className = 'offbtn primary sharebtn-about';
-btn.textContent = '↗ ' + s(STR.shareCard);
+btn.textContent = '> ' + s(STR.shareCard) + ' ↗';
 btn.addEventListener('click', () => {
 const root = document.querySelector('#view-about')!;
 void openShare({
 section: 'about',
-title: s(STR.siteName) + ' EVA ARCHIVE',
+title: 'EVA ARCHIVE',
 excerpt: clean(lead),
 image:
 root.querySelector('.gallery img')?.getAttribute('src') ||
