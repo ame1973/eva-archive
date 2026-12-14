@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import type { ReactNode } from 'react';
 import SiteShell from '../components/SiteShell';
+import ServiceWorker from '../components/ServiceWorker';
 import { absoluteLanguageAlternates } from '../lib/seo';
 /* Original stylesheets, verbatim and in the original order
    (components/content/features are placeholder comments; all rules
@@ -24,6 +25,7 @@ export const metadata: Metadata = {
   keywords:
     'EVA,EVA資訊站,EVA Archive,資訊,非官方,新世紀福音戰士,Neon Genesis Evangelion,エヴァンゲリオン,劇情解析,人物解析,逐集導讀,使徒,初號機,綾波麗,明日香,碇真嗣,人類補完計劃,死海文書,生命之樹,朗基努斯之槍,莉莉絲,舊劇場版,新劇場版,名場面,名台詞,庵野秀明,王立宇宙軍,藍寶石之謎,新哥斯拉,新超人,新幪面超人',
   robots: 'index,follow,max-image-preview:large',
+  appleWebApp: { capable: true, title: 'EVA Archive', statusBarStyle: 'black-translucent' },
   alternates: {
     canonical: '/',
     languages: absoluteLanguageAlternates('/'),
@@ -122,6 +124,7 @@ export default function RootLayout({
       </head>
       <body>
         <SiteShell>{children}</SiteShell>
+        <ServiceWorker />
       </body>
     </html>
   );
