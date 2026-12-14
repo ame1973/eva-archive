@@ -27,6 +27,11 @@ import {
   type Lang,
 } from '../lib/i18n';
 import {
+  OG_LOCALES,
+  pathInLang,
+  splitLocalePath,
+} from '../lib/locale';
+import {
   GROUPS,
   GROUP_LABEL,
   GROUP_OF,
@@ -43,7 +48,6 @@ const PAGE_META = pageMeta as unknown as Record<
   string,
   { img: string; name: string[] | null; desc: string[] }
 >;
-const LOCALES = ['zh_HK', 'yue_HK', 'zh_CN', 'en_US', 'ja_JP', 'ko_KR', 'es_ES', 'fr_FR'];
 const CATKEY: Record<string, string> = {
   '劇情分章': 'cat.story', '逐集導讀': 'cat.episodes', '邊度睇': 'cat.watch',
   '使徒圖鑑': 'cat.angelCodex', '機體圖鑑': 'cat.evaCodex', '組織圖鑑': 'cat.orgCodex',
@@ -122,6 +126,10 @@ export default function SiteShell({ children }: { children: ReactNode }) {
   const subnavRef = useRef<HTMLDivElement>(null);
   const viewRef = useRef(view);
   viewRef.current = view;
+  const langRef = useRef(lang);
+  langRef.current = lang;
+  const pathnameRef = useRef(pathname);
+  pathnameRef.current = pathname;
 
   eva.lang = lang;
   eva.view = view;
@@ -136,7 +144,9 @@ export default function SiteShell({ children }: { children: ReactNode }) {
       }
       if (!VIEWS.includes(dest)) dest = 'home';
       const current = viewRef.current;
-      if (dest === current) {
+      const atListing =
+        splitLocalePath(pathnameRef.current ?? '/').path === viewPath(dest);
+      if (dest === current && atListing) {
         if (destSub) {
           eva.activateSub?.(destSub);
           const h = '#' + dest + '/' + destSub;
@@ -162,9 +172,11 @@ export default function SiteShell({ children }: { children: ReactNode }) {
         /* ignore */
       }
       setSub(destSub);
-      router.push(viewPath(dest) + (destSub ? '#' + dest + '/' + destSub : ''), {
-        scroll: false,
-      });
+      router.push(
+        viewPath(dest, langRef.current) +
+          (destSub ? '#' + dest + '/' + destSub : ''),
+        { scroll: false },
+      );
     },
     [router],
   );
@@ -173,11 +185,14 @@ export default function SiteShell({ children }: { children: ReactNode }) {
   /* Initial language/font from the preferences-init inline script
      (which already applied them to <html> before first paint). */
   useEffect(() => {
-    let savedLang: string | null = null;
-    try {
-      savedLang = localStorage.getItem('eva-lang');
-    } catch {
-      /* ignore */
+    const urlLang = splitLocalePath(location.pathname).lang;
+    let savedLang: string | null = urlLang;
+    if (!savedLang) {
+      try {
+        savedLang = localStorage.getItem('eva-lang');
+      } catch {
+        /* ignore */
+      }
     }
     if (!isLang(savedLang)) {
       savedLang = document.documentElement.getAttribute('data-lang');
@@ -206,6 +221,14 @@ export default function SiteShell({ children }: { children: ReactNode }) {
       /* ignore */
     }
   }, [lang]);
+
+  /* Keep language in step with the URL on back/forward navigation
+     between locale URLs (unprefixed = English). */
+  useEffect(() => {
+    const urlLang = splitLocalePath(pathname ?? '/').lang ?? 'en';
+    if (urlLang !== langRef.current) setLang(urlLang);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pathname]);
 
   /* Per-view title/meta in the current language (metaUpdate port).
      Next's head manager re-applies the route's static (English)
@@ -243,7 +266,15 @@ export default function SiteShell({ children }: { children: ReactNode }) {
       setMeta('meta[property="og:title"]', title);
       setMeta('meta[property="og:description"]', desc);
       setMeta('meta[property="og:image"]', img);
-      setMeta('meta[property="og:locale"]', LOCALES[i]);
+      setMeta('meta[property="og:locale"]', OG_LOCALES[lang]);
+      setMeta(
+        'meta[property="og:url"]',
+        location.origin + location.pathname,
+      );
+      const canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) {
+        canonical.setAttribute('href', location.origin + location.pathname);
+      }
       setMeta('meta[name="twitter:title"]', title);
       setMeta('meta[name="twitter:description"]', desc);
       setMeta('meta[name="twitter:image"]', img);
@@ -578,7 +609,14 @@ export default function SiteShell({ children }: { children: ReactNode }) {
               data-i18n-aria="ui.language"
               value={lang}
               onChange={(e) => {
-                if (isLang(e.target.value)) setLang(e.target.value);
+                if (!isLang(e.target.value)) return;
+                const nextLang = e.target.value;
+                setLang(nextLang);
+                const target =
+                  pathInLang(pathname ?? '/', nextLang) + location.hash;
+                if (target !== location.pathname + location.hash) {
+                  router.push(target, { scroll: false });
+                }
               }}
             >
               <option value="en">English</option>

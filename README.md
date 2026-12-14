@@ -26,7 +26,17 @@ translated summaries and links to the original articles.
 - Spanish
 - French
 
-The chosen language is stored in the browser and reused on the next visit.
+English keeps the original unprefixed URLs (`/`, `/story/`,
+`/news/<id>/`, ...); every other language has locale-prefixed URLs
+(`/zh-Hant/story/`, `/ja/news/<id>/`, ...) for the main views and
+detail pages, each with its own canonical and hreflang alternates
+(English is also x-default, and `/en/...` redirects to the
+unprefixed form). The chosen language is stored in the browser;
+opening an old unprefixed link redirects to the stored language's
+equivalent URL, and the language switcher navigates to the same
+page in the chosen language. News pagination (`/news/2/`, ...) has
+no locale forms — it canonicalises to the news listing in each
+language.
 Latest-news items carry region tags (Japan, mainland China, Hong Kong,
 Taiwan, Korea, global/online) with a region filter.
 
@@ -41,6 +51,8 @@ app/                        Routes, one per view (home, story, episodes,
                             quiz, analysis, symbols, pilgrimage, anno,
                             manga, behind, impact, news, sources, search,
                             bookmarks, about), plus static news pagination
+                            and locale-prefixed forms of every view and
+                            detail page (app/[locale]/...)
 components/                 Shell, navigation, cards and interactive pieces
 content/                    Page content modules
 data/

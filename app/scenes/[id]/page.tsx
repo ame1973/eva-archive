@@ -1,16 +1,13 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import JsonLd from '../../../components/JsonLd';
-import PageView from '../../../components/PageView';
 import {
-  detailItems,
-  detailJsonLd,
-  detailMetadata,
-  detailPageHtml,
-  getDetail,
-} from '../../../lib/details';
+  detailRouteMetadata,
+  renderDetailRoute,
+} from '../../../lib/route-pages';
+import { detailItems } from '../../../lib/details';
 
-/* Independent detail URL per shareable scenes item (SEO + share links). */
+/* Independent detail URL per shareable scenes item (SEO + share
+   links). Locale forms live under app/[locale]/[view]/[id]. */
 export function generateStaticParams(): { id: string }[] {
   return detailItems('scenes').map((d) => ({ id: d.id }));
 }
@@ -23,8 +20,7 @@ export async function generateMetadata({
   params: Promise<{ id: string }>;
 }): Promise<Metadata> {
   const { id } = await params;
-  const item = getDetail('scenes', id);
-  return item ? detailMetadata(item) : {};
+  return detailRouteMetadata('scenes', id);
 }
 
 export default async function DetailPage({
@@ -33,12 +29,7 @@ export default async function DetailPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const item = getDetail('scenes', id);
-  if (!item) notFound();
-  return (
-    <>
-      <JsonLd data={detailJsonLd(item)} />
-      <PageView view="scenes" html={detailPageHtml(item)} />
-    </>
-  );
+  const rendered = renderDetailRoute('scenes', id);
+  if (!rendered) notFound();
+  return rendered;
 }

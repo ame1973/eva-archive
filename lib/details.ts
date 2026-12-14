@@ -1,7 +1,8 @@
 /**
  * Detail pages for every shareable item: news records, codex cards,
  * impact cards and iconic-scene cards each get an independent static
- * URL (/news/<id>/, /codex/<id>/, /impact/<id>/, /scenes/<id>/) with
+ * URL (/news/<id>/, /codex/<id>/, /impact/<id>/, /scenes/<id>/,
+ * plus locale-prefixed forms such as /ja/news/<id>/) with
  * per-item metadata, so shared links land directly on the content
  * and search engines can index each item. Card HTML is extracted
  * verbatim from the existing content partials / news records — no
@@ -9,7 +10,17 @@
  */
 import type { Metadata } from 'next';
 import news, { newsCardHtml, type NewsRecord } from './news';
-import { absoluteUrl, LANGUAGES } from './seo';
+import { absoluteLanguageAlternates, absoluteUrl } from './seo';
+import { localizeHtml } from './localize';
+import {
+  DEFAULT_LANG,
+  LANGS,
+  OG_LOCALES,
+  localizedPath,
+  pickLang,
+  type Lang,
+} from './locale';
+import pageMeta from '../data/page-meta.json';
 import codexHtml from '../content/pages/codex';
 import impactHtml from '../content/pages/impact';
 import scenesHtml from '../content/pages/scenes';
@@ -237,27 +248,38 @@ export function getDetail(
 
 const FALLBACK_IMAGE = '/assets/images/logo.png';
 
-/** Per-item SEO metadata (English default, as elsewhere; the shell
- *  re-applies title/meta in the reader's language from the
- *  data-detail-* attributes rendered by detailPageHtml). */
-export function detailMetadata(item: DetailItem): Metadata {
-  const title = `${item.titles[3]} | EVA ARCHIVE`;
-  const desc = (item.descs[3] || item.titles[3]).slice(0, 300);
+/** Per-item SEO metadata in one language: localised
+ *  title/description, self-canonical for that language's detail
+ *  URL and hreflang alternates for all eight (the shell also
+ *  re-applies title/meta from the data-detail-* attributes). */
+export function detailMetadata(
+  item: DetailItem,
+  lang: Lang = DEFAULT_LANG,
+): Metadata {
+  const itemTitle = pickLang(item.titles, lang);
+  const title = `${itemTitle} | EVA ARCHIVE`;
+  const desc = (pickLang(item.descs, lang) || itemTitle).slice(0, 300);
   const img = item.image ?? FALLBACK_IMAGE;
+  const canonical = localizedPath(item.path, lang);
   return {
     title,
     description: desc,
-    alternates: { canonical: item.path },
+    alternates: {
+      canonical,
+      languages: absoluteLanguageAlternates(item.path),
+    },
     robots: { index: true, follow: true, 'max-image-preview': 'large' },
     openGraph: {
       type: 'article',
       siteName: 'EVA ARCHIVE',
       title,
       description: desc,
-      url: absoluteUrl(item.path),
-      locale: 'en_US',
-      alternateLocale: ['zh_HK', 'yue_HK', 'zh_CN', 'ja_JP', 'ko_KR', 'es_ES', 'fr_FR'],
-      images: [{ url: img, alt: item.titles[3] }],
+      url: absoluteUrl(canonical),
+      locale: OG_LOCALES[lang],
+      alternateLocale: LANGS.filter((l) => l !== lang).map(
+        (l) => OG_LOCALES[l],
+      ),
+      images: [{ url: img, alt: itemTitle }],
       ...(item.date ? { publishedTime: item.date } : {}),
     },
     twitter: {
@@ -269,8 +291,22 @@ export function detailMetadata(item: DetailItem): Metadata {
   };
 }
 
-export function detailJsonLd(item: DetailItem): object {
-  const url = absoluteUrl(item.path);
+export function detailJsonLd(
+  item: DetailItem,
+  lang: Lang = DEFAULT_LANG,
+): object {
+  const url = absoluteUrl(localizedPath(item.path, lang));
+  const homeUrl = absoluteUrl(localizedPath('/', lang));
+  const sectionMeta = (
+    pageMeta as unknown as Record<
+      string,
+      { name: string[] | null } | undefined
+    >
+  )[item.section];
+  const sectionName = sectionMeta?.name
+    ? pickLang(sectionMeta.name, lang)
+    : item.section;
+  const itemTitle = pickLang(item.titles, lang);
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -278,10 +314,10 @@ export function detailJsonLd(item: DetailItem): object {
         '@type': 'WebPage',
         '@id': url + '#webpage',
         url,
-        name: item.titles[3],
-        description: (item.descs[3] || '').slice(0, 300),
-        inLanguage: [...LANGUAGES],
-        isPartOf: { '@type': 'WebSite', name: 'EVA ARCHIVE', url: absoluteUrl('/') },
+        name: itemTitle,
+        description: (pickLang(item.descs, lang) || '').slice(0, 300),
+        inLanguage: lang,
+        isPartOf: { '@type': 'WebSite', name: 'EVA ARCHIVE', url: homeUrl },
         primaryImageOfPage: absoluteUrl(item.image ?? FALLBACK_IMAGE),
         breadcrumb: { '@id': url + '#breadcrumb' },
       },
@@ -289,14 +325,14 @@ export function detailJsonLd(item: DetailItem): object {
         '@type': 'BreadcrumbList',
         '@id': url + '#breadcrumb',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'EVA ARCHIVE', item: absoluteUrl('/') },
+          { '@type': 'ListItem', position: 1, name: 'EVA ARCHIVE', item: homeUrl },
           {
             '@type': 'ListItem',
             position: 2,
-            name: item.section,
-            item: absoluteUrl(`/${item.section}/`),
+            name: sectionName,
+            item: absoluteUrl(localizedPath(`/${item.section}/`, lang)),
           },
-          { '@type': 'ListItem', position: 3, name: item.titles[3], item: url },
+          { '@type': 'ListItem', position: 3, name: itemTitle, item: url },
         ],
       },
     ],
@@ -307,16 +343,20 @@ export function detailJsonLd(item: DetailItem): object {
  *  section shell, with a back link to the listing. The data-detail-*
  *  attributes carry eight-language title/description/image so the
  *  shell can localise document meta on language switch. */
-export function detailPageHtml(item: DetailItem): string {
+export function detailPageHtml(
+  item: DetailItem,
+  lang: Lang = DEFAULT_LANG,
+): string {
   const titles = escAttr(JSON.stringify(item.titles));
   const descs = escAttr(JSON.stringify(item.descs.map((d) => d.slice(0, 300))));
   const img = escAttr(item.image ?? FALLBACK_IMAGE);
-  return (
+  return localizeHtml(
     `<section class="view detailview" id="view-${item.section}" ` +
-    `data-detail-titles="${titles}" data-detail-descs="${descs}" data-detail-image="${img}">` +
-    `<div class="wrap">` +
-    `<p class="detailback"><a class="offbtn" href="/${item.section}/">← EVA ARCHIVE</a></p>` +
-    `<div class="detailcard">${item.html}</div>` +
-    `</div></section>`
+      `data-detail-titles="${titles}" data-detail-descs="${descs}" data-detail-image="${img}">` +
+      `<div class="wrap">` +
+      `<p class="detailback"><a class="offbtn" href="/${item.section}/">← EVA ARCHIVE</a></p>` +
+      `<div class="detailcard">${item.html}</div>` +
+      `</div></section>`,
+    lang,
   );
 }

@@ -1,0 +1,159 @@
+/**
+ * Server-side localisation of page HTML for locale-prefixed routes.
+ *
+ * The content partials carry English text with data-i18n keys; the
+ * client runtime swaps in the reader's language after mount. For a
+ * locale URL (/ja/story/, ...) the same swap is done at build time
+ * so crawlers and no-JS readers get that language's content, title
+ * and internal links directly. English (unprefixed) HTML is returned
+ * unchanged. Server-only: news-record strings come from data/news.
+ */
+import ui from '../data/i18n/ui.json';
+import homeStory from '../data/i18n/home-story.json';
+import episodesCodex from '../data/i18n/episodes-codex.json';
+import peopleScenes from '../data/i18n/people-scenes.json';
+import analysis from '../data/i18n/analysis.json';
+import pilgrimageManga from '../data/i18n/pilgrimage-manga.json';
+import rebuild from '../data/i18n/rebuild.json';
+import episodesDetail from '../data/i18n/episodes-detail.json';
+import scenesDetail from '../data/i18n/scenes-detail.json';
+import behindNewsQuiz from '../data/i18n/behind-news-quiz.json';
+import impact from '../data/i18n/impact.json';
+import news from './news';
+import { DEFAULT_LANG, langIndex, localizedPath, type Lang } from './locale';
+
+type Dict = Record<string, readonly string[]>;
+
+const DICT: Dict = Object.assign(
+  {},
+  ui,
+  homeStory,
+  episodesCodex,
+  peopleScenes,
+  analysis,
+  pilgrimageManga,
+  rebuild,
+  episodesDetail,
+  scenesDetail,
+  behindNewsQuiz,
+  impact,
+) as Dict;
+
+/* News-record strings (nw.r.*), derived from data/news records so
+   adding news stays add-record-only. */
+for (const record of news) {
+  for (const [suffix, values] of Object.entries(record.i18n)) {
+    DICT[`nw.r.${record.id}.${suffix}`] = values;
+  }
+}
+
+function dictValue(key: string, lang: Lang): string | null {
+  const entry = DICT[key];
+  if (!entry) return null;
+  return entry[langIndex(lang)] || entry[langIndex(DEFAULT_LANG)] || '';
+}
+
+function escAttr(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+/* Replace the inner HTML of every element carrying data-i18n with
+   that key's text in `lang`, mirroring applyLangToDocument (an
+   outer keyed element wins over keyed descendants, which it
+   replaces wholesale). */
+function localizeInnerHtml(html: string, lang: Lang): string {
+  const openRe =
+    /<([a-zA-Z][\w-]*)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>/g;
+  let out = '';
+  let copied = 0;
+  let match: RegExpExecArray | null;
+  while ((match = openRe.exec(html)) !== null) {
+    const [openTag, tag, key] = match;
+    if (openTag.endsWith('/>')) continue;
+    const value = dictValue(key, lang);
+    if (value == null) continue;
+    /* Find the matching close tag, counting nested same-name tags. */
+    const tagRe = new RegExp(`<${tag}\\b[^>]*>|</${tag}\\s*>`, 'g');
+    tagRe.lastIndex = match.index;
+    let depth = 0;
+    let closeStart = -1;
+    let closeEnd = -1;
+    let token: RegExpExecArray | null;
+    while ((token = tagRe.exec(html)) !== null) {
+      if (token[0].startsWith('</')) {
+        depth -= 1;
+        if (depth === 0) {
+          closeStart = token.index;
+          closeEnd = tagRe.lastIndex;
+          break;
+        }
+      } else if (!token[0].endsWith('/>')) {
+        depth += 1;
+      }
+    }
+    if (closeStart < 0) continue;
+    const text = key.endsWith('.full')
+      ? value.replace(/\n\n+/g, '<br><br>')
+      : value;
+    out += html.slice(copied, match.index) + openTag + text;
+    copied = closeStart;
+    openRe.lastIndex = closeEnd;
+    /* The close tag itself is copied by the next slice. */
+    out += html.slice(closeStart, closeEnd);
+    copied = closeEnd;
+  }
+  return out + html.slice(copied);
+}
+
+const ATTR_KEYS: [string, string][] = [
+  ['data-i18n-aria', 'aria-label'],
+  ['data-i18n-ph', 'placeholder'],
+  ['data-i18n-alt', 'alt'],
+  ['data-i18n-h', 'data-h'],
+  ['data-copykey', 'data-copy'],
+];
+
+/* Localise keyed attributes and point internal links at the same
+   language's URL space. Asset and generated-file URLs stay put. */
+function localizeAttributes(html: string, lang: Lang): string {
+  return html.replace(/<[a-zA-Z][^>]*>/g, (tag) => {
+    let next = tag;
+    for (const [keyAttr, targetAttr] of ATTR_KEYS) {
+      const keyMatch = next.match(
+        new RegExp(`\\b${keyAttr}="([^"]+)"`),
+      );
+      if (!keyMatch) continue;
+      const value = dictValue(keyMatch[1], lang);
+      if (value == null) continue;
+      const plain = value.replace(/<[^>]+>/g, '');
+      const attrRe = new RegExp(`\\b${targetAttr}="[^"]*"`);
+      next = attrRe.test(next)
+        ? next.replace(attrRe, `${targetAttr}="${escAttr(plain)}"`)
+        : next.replace(/\/?>$/, ` ${targetAttr}="${escAttr(plain)}"$&`);
+    }
+    next = next.replace(/\bhref="(\/[^"]*)"/g, (whole, href: string) => {
+      if (
+        href.startsWith('//') ||
+        href.startsWith('/assets/') ||
+        href.startsWith('/_next/') ||
+        /\.(?:json|js|css|png|jpg|jpeg|gif|svg|ico|xml|txt|webmanifest)(?:[?#]|$)/.test(
+          href,
+        )
+      ) {
+        return whole;
+      }
+      const [path, ...rest] = href.split(/(?=[?#])/);
+      return `href="${localizedPath(path, lang)}${rest.join('')}"`;
+    });
+    return next;
+  });
+}
+
+export function localizeHtml(html: string, lang: Lang): string {
+  if (lang === DEFAULT_LANG) return html;
+  return localizeAttributes(localizeInnerHtml(html, lang), lang);
+}
