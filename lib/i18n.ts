@@ -6,7 +6,7 @@
  * [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr]. Default: English;
  * the reader's choice is stored in localStorage ('eva-lang').
  * News-record strings (nw.r.*) are not in these files: they are derived
- * from data/news-data records at build time and registered per page via
+ * from data/news records at build time and registered per page via
  * registerExtraDict(), keeping news updates add-record-only.
  */
 import ui from '../data/i18n/ui.json';
@@ -102,8 +102,15 @@ export function applyLangToDocument(lang: Lang): void {
   document.documentElement.lang = lang;
   document.documentElement.setAttribute('data-lang', lang);
   document.querySelectorAll('[data-i18n]').forEach((el) => {
-    const v = DICT[el.getAttribute('data-i18n') ?? ''];
-    if (v) el.innerHTML = v[langIndex(lang)] || v[3];
+    const key = el.getAttribute('data-i18n') ?? '';
+    const v = DICT[key];
+    if (v) {
+      const text = v[langIndex(lang)] || v[3];
+      /* News full text: blank lines become paragraph breaks. */
+      el.innerHTML = key.endsWith('.full')
+        ? text.replace(/\n\n+/g, '<br><br>')
+        : text;
+    }
   });
   document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
     el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria') ?? ''));

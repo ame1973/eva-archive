@@ -46,9 +46,15 @@ content/                    Page content modules
 data/
   i18n/                     Translation dictionaries, split by topic.
                             Values are [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr].
-  news-data/                Latest-news records, one JSON file per month.
-                            Adding news means adding a record here only;
-                            pages and pagination are generated at build time.
+  news/                     Latest-news records, one JSON file per item
+                            (data/news/<id>.json). Adding news means adding
+                            one such file only — no code changes; list,
+                            pagination, detail pages and search strings are
+                            generated at build time. Each record carries
+                            i18n.short (brief summary for lists/share) and
+                            i18n.full (detailed translated summary / key
+                            points for the detail page; never a verbatim
+                            repost — always link the original source).
 lib/                        Shared logic, SEO metadata and data loading
 public/
   assets/images/            Images as individual files, referenced by path

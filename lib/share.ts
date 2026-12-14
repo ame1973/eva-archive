@@ -62,6 +62,8 @@ title: string;
 excerpt: string;
 image: string | null;
 url: string;
+/** Dialogue/quote shown prominently (famous scenes). */
+quote?: string;
 }
 
 function clean(el: Element | null): string {
@@ -84,6 +86,8 @@ if (section === 'scenes') {
 const m = card.innerHTML.match(/data-i18n="(sc\d+)\.src"/);
 if (m) return `/scenes/${m[1]}/`;
 }
+if (section === 'people' && card.id.startsWith('p-'))
+return `/people/${card.id.slice(2)}/`;
 return `/${section}/`;
 }
 
@@ -97,18 +101,27 @@ const paras = Array.from(card.querySelectorAll('p'))
 .filter((x) => x.length > 20 &&!x.startsWith(title));
 const excerpt = (paras.sort((a, b) => b.length - a.length)[0] || '').slice(0, 220);
 const img = card.querySelector('img');
+const quote =
+section === 'scenes'
+? clean(card.querySelector('blockquote')) +
+(clean(card.querySelector('.zh'))
+? '\n' + clean(card.querySelector('.zh'))
+: '')
+: undefined;
 return {
 section,
 title,
 excerpt,
 image: img? img.getAttribute('src'): null,
 url: SITE_URL + detailPath(card, section),
+quote,
 };
 }
 
 function shareText(d: ShareData): string {
 return [
 `${d.title}`,
+d.quote,
 d.excerpt,
 'EVA ARCHIVE',
 d.url,
@@ -218,6 +231,21 @@ y += 24;
 }
 
 
+/* dialogue quote, prominent (famous scenes) */
+if (d.quote) {
+ctx.fillStyle = '#9be15d';
+ctx.font = font(700, 64);
+for (const part of d.quote.split('\n')) {
+for (const line of wrap(ctx, part, W - 128, 3)) {
+if (y > H - 300) break;
+ctx.fillText(line, 64, y);
+y += 82;
+}
+y += 6;
+}
+y += 18;
+}
+
 /* title */
 ctx.fillStyle = '#ffffff';
 ctx.font = font(700, 58);
@@ -270,7 +298,7 @@ modal?.remove();
 modal = null;
 }
 
-async function openShare(d: ShareData): Promise<void> {
+export async function openShare(d: ShareData): Promise<void> {
 closeModal();
 const text = shareText(d);
 modal = document.createElement('div');
@@ -386,6 +414,7 @@ const TARGETS: [string, string][] = [
 ['#codexgrid .cx', 'codex'],
 ['.impactcard', 'impact'],
 ['#scenegrid .scene', 'scenes'],
+['#view-people .subpanel', 'people'],
 ];
 
 export function initShare(view: string): void {

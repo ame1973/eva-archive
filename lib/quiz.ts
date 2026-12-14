@@ -6,6 +6,7 @@
  */
 import quizData from '../data/quiz.json';
 import { esc, eva, t } from './eva';
+import { openShare } from './share';
 
 interface QuizQuestion {
   cat: string;
@@ -192,10 +193,23 @@ export function initQuiz(): () => void {
       '<div class="quizresult"><div class="big-score">' + quizScore + ' / ' +
       quizList.length + '</div><p>' + esc(msg) +
       '</p><button class="quiznext" id="quizrestart">' +
-      esc(t(quizShuffle ? 'qz.reshuffle' : 'ui.quizRestart')) + '</button></div>';
+      esc(t(quizShuffle ? 'qz.reshuffle' : 'ui.quizRestart')) +
+      '</button> <button class="sharebtn" id="quizshare">&gt; ' +
+      esc(t('qz.shareResult')) + ' \u2197</button></div>';
     document
       .getElementById('quizrestart')!
       .addEventListener('click', () => startQuiz());
+    document.getElementById('quizshare')!.addEventListener('click', () => {
+      const score = quizScore + ' / ' + quizList.length;
+      void openShare({
+        section: 'quiz',
+        title: score,
+        excerpt: msg,
+        quote: score,
+        image: null,
+        url: 'https://eva.huanxiang.io/quiz/',
+      });
+    });
   }
 
   document.querySelectorAll('.seg button[data-quizcat]').forEach((b) => {

@@ -2,7 +2,7 @@
  * Page registry: view id -> verbatim partial HTML (content/pages/*.ts,
  * generated from the original pages/*.html) plus any page-scoped
  * dictionary strings. Server-only: news cards/dictionary are derived
- * from data/news-data records here at build time.
+ * from data/news records here at build time.
  */
 import { newsPageHtml } from './news';
 import pageMeta from '../data/page-meta.json';

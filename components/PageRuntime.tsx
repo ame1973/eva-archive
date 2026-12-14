@@ -19,7 +19,7 @@ interface PageRuntimeProps {
 export default function PageRuntime({ view, newsPage }: PageRuntimeProps) {
   useEffect(() => {
     /* News-record strings (nw.r.*) live in /news-dict.json, generated
-       from data/news-data records at build time; only home (latest
+       from data/news records at build time; only home (latest
        cards) and news reference them. Cards carry English text until
        the dictionary arrives, then the language is re-applied. */
     if (view === 'home' || view === 'news') {
