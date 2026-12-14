@@ -381,15 +381,15 @@ await navigator.clipboard.writeText(text).catch(() => undefined);
 
 const TARGETS: [string, string][] = [
 ['.newscard', 'news'],
-['#codexgrid.cx', 'codex'],
+['#codexgrid .cx', 'codex'],
 ['.impactcard', 'impact'],
-['#scenegrid.scene', 'scenes'],
+['#scenegrid .scene', 'scenes'],
 ];
 
 export function initShare(view: string): void {
 for (const [sel, section] of TARGETS) {
 document.querySelectorAll(sel).forEach((card) => {
-if (card.querySelector(':scope.sharebtn')) return;
+if (card.querySelector(':scope > .sharebtn')) return;
 const btn = document.createElement('button');
 btn.type = 'button';
 btn.className = 'sharebtn';
@@ -400,7 +400,7 @@ card.appendChild(btn);
 });
 }
 if (view === 'about') {
-const lead = document.querySelector('#view-about.lead');
+const lead = document.querySelector('#view-about .lead');
 if (lead &&!document.querySelector('.sharebtn-about')) {
 const btn = document.createElement('button');
 btn.type = 'button';
