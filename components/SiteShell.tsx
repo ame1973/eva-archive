@@ -28,6 +28,7 @@ import {
 } from '../lib/i18n';
 import {
   OG_LOCALES,
+  localizedPath,
   pathInLang,
   splitLocalePath,
 } from '../lib/locale';
@@ -58,6 +59,51 @@ const CATKEY: Record<string, string> = {
   '漫畫・外傳': 'cat.manga', '來源': 'cat.sources',
 };
 
+/* News-record categories (search filter chips), dictionary keys. */
+const NEWS_CATKEY: Record<string, string> = {
+  new: 'nw.cNew',
+  stream: 'nw.cStream',
+  event: 'nw.cEvent',
+  food: 'nw.cFood',
+  live: 'nw.cLive',
+  goods: 'nw.cGoods',
+  official: 'nw.cOfficial',
+};
+
+/* Search filter / hot-keyword labels, dictionary order:
+   [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr]. */
+const SEARCH_STR = {
+  hot: ['熱門關鍵字', '熱門關鍵字', '热门关键词', 'Hot keywords', '人気キーワード', '인기 키워드', 'Palabras clave', 'Mots-clés populaires'],
+  content: ['內容', '內容', '内容', 'Content', 'コンテンツ', '콘텐츠', 'Contenido', 'Contenu'],
+  allCategories: ['全部分類', '全部分類', '全部分类', 'All categories', '全カテゴリ', '모든 카테고리', 'Todas las categorías', 'Toutes les catégories'],
+  type: ['類型', '類型', '类型', 'Type', 'タイプ', '유형', 'Tipo', 'Type'],
+  category: ['分類', '分類', '分类', 'Category', 'カテゴリ', '카테고리', 'Categoría', 'Catégorie'],
+  results: ['{n} 個結果', '{n} 個結果', '{n} 个结果', '{n} results', '{n}件', '결과 {n}개', '{n} resultados', '{n} résultats'],
+};
+
+/* Hot keywords: label and query per language (the query is what
+   actually matches the index in that language). */
+const HOT_KEYWORDS: { label: string[]; query: string[] }[] = [
+  { label: ['綾波麗', '綾波麗', '绫波丽', 'Rei', 'レイ', '레이', 'Rei', 'Rei'],
+    query: ['綾波麗', '綾波麗', '绫波丽', 'Rei', 'レイ', '레이', 'Rei', 'Rei'] },
+  { label: ['明日香', '明日香', '明日香', 'Asuka', 'アスカ', '아스카', 'Asuka', 'Asuka'],
+    query: ['明日香', '明日香', '明日香', 'Asuka', 'アスカ', '아스카', 'Asuka', 'Asuka'] },
+  { label: ['碇真嗣', '碇真嗣', '碇真嗣', 'Shinji', 'シンジ', '신지', 'Shinji', 'Shinji'],
+    query: ['碇真嗣', '碇真嗣', '碇真嗣', 'Shinji', 'シンジ', '신지', 'Shinji', 'Shinji'] },
+  { label: ['渚薰', '渚薰', '渚薰', 'Kaworu', 'カヲル', '카오루', 'Kaworu', 'Kaworu'],
+    query: ['渚薰', '渚薰', '渚薰', 'Kaworu', 'カヲル', '카오루', 'Kaworu', 'Kaworu'] },
+  { label: ['初號機', '初號機', '初号机', 'Unit-01', '初号機', '초호기', 'Unidad-01', 'Unité-01'],
+    query: ['初號機', '初號機', '初号机', 'Unit-01', '初号機', '초호기', 'Unidad-01', 'Unité-01'] },
+  { label: ['使徒', '使徒', '使徒', 'Angels', '使徒', '사도', 'Ángeles', 'Anges'],
+    query: ['使徒', '使徒', '使徒', 'Angel', '使徒', '사도', 'Ángel', 'Ange'] },
+  { label: ['人類補完計劃', '人類補完計劃', '人类补完计划', 'Instrumentality', '人類補完計画', '인류보완계획', 'Complementación', 'Complémentarité'],
+    query: ['人類補完計劃', '人類補完計劃', '人类补完计划', 'Instrumentality', '人類補完計画', '인류보완계획', 'Complementación', 'Complémentarité'] },
+  { label: ['新劇場版', '新劇場版', '新剧场版', 'Rebuild', '新劇場版', '신극장판', 'Rebuild', 'Rebuild'],
+    query: ['新劇場版', '新劇場版', '新剧场版', 'Rebuild', '新劇場版', '신극장판', 'Rebuild', 'Rebuild'] },
+  { label: ['周邊聯乘', '周邊聯乘', '周边联乘', 'Goods & Collabs', 'グッズ・コラボ', '굿즈・콜라보', 'Productos y colaboraciones', 'Produits et collaborations'],
+    query: ['周邊', '周邊', '周边', 'goods', 'グッズ', '굿즈', 'productos', 'produits'] },
+];
+
 interface SearchEntry {
   view: string;
   sub: string | null;
@@ -65,6 +111,14 @@ interface SearchEntry {
   details: boolean;
   title: string[];
   text: string[];
+  /* News-record entries (generated from data/news records). */
+  type?: string;
+  id?: string;
+  newsCat?: string;
+  regions?: string[];
+  date?: string;
+  path?: string;
+  removed?: boolean;
 }
 
 interface LightboxState {
@@ -119,6 +173,13 @@ export default function SiteShell({ children }: { children: ReactNode }) {
   const [query, setQuery] = useState('');
   const [resultsOpen, setResultsOpen] = useState(false);
   const [searchIndex, setSearchIndex] = useState<SearchEntry[] | null>(null);
+  const [searchHaystacks, setSearchHaystacks] = useState<string[] | null>(
+    null,
+  );
+  const [searchType, setSearchType] = useState<'all' | 'news' | 'content'>(
+    'all',
+  );
+  const [searchCat, setSearchCat] = useState('all');
   const [lightbox, setLightbox] = useState<LightboxState | null>(null);
   const [backTopVisible, setBackTopVisible] = useState(false);
   const prevLang = useRef<Lang | null>(null);
@@ -448,8 +509,21 @@ export default function SiteShell({ children }: { children: ReactNode }) {
     if (searchIndex) return;
     fetch('/search-index.json')
       .then((r) => r.json())
-      .then((data: SearchEntry[]) => setSearchIndex(data))
-      .catch(() => setSearchIndex([]));
+      .then((data: SearchEntry[]) => {
+        setSearchIndex(data);
+        /* Lowercased all-language haystack per entry, built once:
+           matching is case-insensitive and works whichever
+           language the query is typed in. */
+        setSearchHaystacks(
+          data.map((entry) =>
+            [...entry.title, ...entry.text].join('\n').toLowerCase(),
+          ),
+        );
+      })
+      .catch(() => {
+        setSearchIndex([]);
+        setSearchHaystacks([]);
+      });
   }, [searchIndex]);
   useEffect(() => {
     const onDocClick = (e: Event) => {
@@ -461,13 +535,84 @@ export default function SiteShell({ children }: { children: ReactNode }) {
 
   const li = langIndex(lang);
   const q = query.trim();
-  const hits =
-    q && searchIndex
+  const qLower = q.toLowerCase();
+  /* Latin-script queries match at a word start, so "Angel" does
+     not match every "Evangelion" and "Rei" skips "their". */
+  const qPattern = /^[a-z0-9][a-z0-9\s-]*$/i.test(q)
+    ? new RegExp(
+        '(?<![a-z0-9])' + qLower.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
+      )
+    : null;
+  const matchesQuery = (lowerText: string) =>
+    qPattern ? qPattern.test(lowerText) : lowerText.includes(qLower);
+  const entryType = (entry: SearchEntry) =>
+    entry.type === 'news' || entry.view === 'news' ? 'news' : 'content';
+  const entryCatKey = (entry: SearchEntry) =>
+    entryType(entry) === 'news'
+      ? `news:${entry.newsCat ?? 'official'}`
+      : entry.cat;
+  const catLabelOf = (entry: SearchEntry) => {
+    if (entryType(entry) === 'news') {
+      const key = NEWS_CATKEY[entry.newsCat ?? 'official'];
+      return key ? t(key) : t('cat.news');
+    }
+    return CATKEY[entry.cat]
+      ? t(CATKEY[entry.cat])
+      : entry.cat.startsWith('cat.')
+        ? t(entry.cat)
+        : entry.cat;
+  };
+  const matched =
+    q && searchIndex && searchHaystacks
       ? searchIndex
           .map((entry, idx) => ({ entry, idx }))
-          .filter(({ entry }) => entry.text[li].includes(q))
-          .slice(0, 12)
+          .filter(
+            ({ entry, idx }) =>
+              !entry.removed && matchesQuery(searchHaystacks[idx]),
+          )
+          .sort((a, b) => {
+            const rank = (entry: SearchEntry) =>
+              matchesQuery(entry.title[li].toLowerCase())
+                ? 0
+                : entry.title.some((title) =>
+                      matchesQuery(title.toLowerCase()),
+                    )
+                  ? 1
+                  : 2;
+            return (
+              rank(a.entry) - rank(b.entry) ||
+              (b.entry.date ?? '').localeCompare(a.entry.date ?? '') ||
+              a.idx - b.idx
+            );
+          })
       : [];
+  const typeMatched = matched.filter(
+    ({ entry }) => searchType === 'all' || entryType(entry) === searchType,
+  );
+  const searchCategories = (() => {
+    const counts = new Map<string, { label: string; count: number }>();
+    for (const { entry } of typeMatched) {
+      const key = entryCatKey(entry);
+      const current = counts.get(key);
+      if (current) current.count += 1;
+      else counts.set(key, { label: catLabelOf(entry), count: 1 });
+    }
+    return [...counts.entries()]
+      .map(([key, value]) => ({ key, ...value }))
+      .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label))
+      .slice(0, 12);
+  })();
+  const effectiveSearchCat = searchCategories.some(
+    (category) => category.key === searchCat,
+  )
+    ? searchCat
+    : 'all';
+  const filteredHits = typeMatched.filter(
+    ({ entry }) =>
+      effectiveSearchCat === 'all' ||
+      entryCatKey(entry) === effectiveSearchCat,
+  );
+  const hits = filteredHits.slice(0, 20);
 
   const group = GROUP_OF[view] ?? 'home';
   const subItems = GROUPS[group];
@@ -575,9 +720,13 @@ export default function SiteShell({ children }: { children: ReactNode }) {
               data-i18n-aria="ui.searchLabel"
               autoComplete="off"
               value={query}
-              onFocus={ensureSearchIndex}
+              onFocus={() => {
+                setResultsOpen(true);
+                ensureSearchIndex();
+              }}
               onChange={(e) => {
                 setQuery(e.target.value);
+                setSearchCat('all');
                 setResultsOpen(true);
                 ensureSearchIndex();
               }}
@@ -655,37 +804,141 @@ export default function SiteShell({ children }: { children: ReactNode }) {
             <span className="flag" aria-hidden="true">⚑</span>
             <span data-i18n="rp.toolbar">糾錯</span>
           </button>
-          <div className="results" id="results" hidden={!resultsOpen || !q}>
-            {q && searchIndex && hits.length === 0 ? (
-              <div className="none">{t('ui.searchNone', { q })}</div>
+          <div className="results" id="results" hidden={!resultsOpen}>
+            {!q ? (
+              <div className="hotkeys">
+                <p className="searchfilterlabel">{SEARCH_STR.hot[li]}</p>
+                <div className="searchchips">
+                  {HOT_KEYWORDS.map((keyword) => (
+                    <button
+                      key={keyword.query[3]}
+                      type="button"
+                      className="searchchip"
+                      onClick={() => {
+                        setQuery(keyword.query[li]);
+                        setSearchType('all');
+                        setSearchCat('all');
+                        setResultsOpen(true);
+                        ensureSearchIndex();
+                        document.getElementById('search')?.focus();
+                      }}
+                    >
+                      {keyword.label[li]}
+                    </button>
+                  ))}
+                </div>
+              </div>
             ) : (
-              hits.map(({ entry, idx }) => {
-                const text = entry.text[li];
-                const i = text.indexOf(q);
-                const snip = text.slice(Math.max(0, i - 24), i + 64);
-                const catLabel = CATKEY[entry.cat]
-                  ? t(CATKEY[entry.cat])
-                  : entry.cat.startsWith('cat.')
-                    ? t(entry.cat)
-                    : entry.cat;
-                return (
-                  <button
-                    key={idx}
-                    onClick={() => {
-                      setResultsOpen(false);
-                      requestJump({
-                        view: entry.view,
-                        sub: entry.sub,
-                        searchIdx: idx,
-                        openDetails: entry.details,
-                      });
-                    }}
+              <>
+                <div className="searchfilters">
+                  <div
+                    className="searchchips"
+                    role="group"
+                    aria-label={SEARCH_STR.type[li]}
                   >
-                    <span className="cat">{catLabel}</span> {entry.title[li]}
-                    <span className={'snip' + (!showSpoilers ? ' spoil' : '')}>{'…' + snip + '…'}</span>
-                  </button>
-                );
-              })
+                    {(
+                      [
+                        ['all', t('ui.all')],
+                        ['news', t('cat.news')],
+                        ['content', SEARCH_STR.content[li]],
+                      ] as const
+                    ).map(([value, label]) => (
+                      <button
+                        key={value}
+                        type="button"
+                        className="searchchip"
+                        aria-pressed={searchType === value}
+                        onClick={() => {
+                          setSearchType(value);
+                          setSearchCat('all');
+                        }}
+                      >
+                        {label}
+                      </button>
+                    ))}
+                    <span className="searchcount">
+                      {SEARCH_STR.results[li].replace(
+                        '{n}',
+                        String(filteredHits.length),
+                      )}
+                    </span>
+                  </div>
+                  {searchCategories.length > 1 && (
+                    <div
+                      className="searchchips"
+                      role="group"
+                      aria-label={SEARCH_STR.category[li]}
+                    >
+                      <button
+                        type="button"
+                        className="searchchip"
+                        aria-pressed={effectiveSearchCat === 'all'}
+                        onClick={() => setSearchCat('all')}
+                      >
+                        {SEARCH_STR.allCategories[li]}
+                      </button>
+                      {searchCategories.map((category) => (
+                        <button
+                          key={category.key}
+                          type="button"
+                          className="searchchip"
+                          aria-pressed={effectiveSearchCat === category.key}
+                          onClick={() => setSearchCat(category.key)}
+                        >
+                          {category.label} {category.count}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+                {searchIndex && hits.length === 0 ? (
+                  <div className="none">{t('ui.searchNone', { q })}</div>
+                ) : (
+                  hits.map(({ entry, idx }) => {
+                    const text = entry.text[li] || entry.text[3] || '';
+                    const i = qPattern
+                      ? text.toLowerCase().search(qPattern)
+                      : text.toLowerCase().indexOf(qLower);
+                    const snip =
+                      i >= 0
+                        ? text.slice(Math.max(0, i - 24), i + 64)
+                        : text.slice(0, 88);
+                    return (
+                      <button
+                        key={idx}
+                        type="button"
+                        className="searchhit"
+                        onClick={() => {
+                          setResultsOpen(false);
+                          if (entryType(entry) === 'news' && entry.path) {
+                            router.push(localizedPath(entry.path, lang), {
+                              scroll: false,
+                            });
+                          } else {
+                            requestJump({
+                              view: entry.view,
+                              sub: entry.sub,
+                              searchIdx: idx,
+                              openDetails: entry.details,
+                            });
+                          }
+                        }}
+                      >
+                        <span className="cat">{catLabelOf(entry)}</span>{' '}
+                        {entry.title[li] || entry.title[3]}
+                        {entry.date && (
+                          <span className="searchdate"> {entry.date}</span>
+                        )}
+                        <span
+                          className={'snip' + (!showSpoilers ? ' spoil' : '')}
+                        >
+                          {'…' + snip + '…'}
+                        </span>
+                      </button>
+                    );
+                  })
+                )}
+              </>
             )}
           </div>
         </div>
