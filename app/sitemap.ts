@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import news from '../lib/news';
 import { VIEWS } from '../lib/navigation';
 import { absoluteUrl, routePath } from '../lib/seo';
+import { detailItems } from '../lib/details';
 
 /* Static export: emitted as out/sitemap.xml at build time.
    News pagination (/news/2/ ...) is intentionally excluded — those
@@ -24,11 +25,19 @@ const PRIORITY: Record<string, number> = {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const latestNews = news[0]?.date ? new Date(news[0].date + 'T00:00:00Z') : undefined;
-  return VIEWS.filter((view) => view !== 'bookmarks').map((view) => ({
+  const detailUrls = detailItems().map((d) => ({
+    url: absoluteUrl(d.path),
+    ...(d.date
+      ? { lastModified: new Date(d.date + 'T00:00:00Z') }
+      : {}),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }));
+  return [...VIEWS.filter((view) => view !== 'bookmarks').map((view) => ({
     url: absoluteUrl(routePath(view)),
     ...(view === 'home' || view === 'news'
       ? { lastModified: latestNews, changeFrequency: 'daily' as const }
       : { changeFrequency: 'monthly' as const }),
     priority: PRIORITY[view] ?? 0.6,
-  }));
+  })), ...detailUrls];
 }
