@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     alternateLocale: ['zh_HK', 'yue_HK', 'zh_CN', 'ja_JP', 'ko_KR', 'es_ES', 'fr_FR'],
     images: [
       {
-        url: '/assets/images/img-3e59a0d16d.jpg',
+        url: '/assets/images/img-3e59a0d16d.webp',
         width: 1200,
         height: 630,
         alt: 'EVA 資訊站：明日香在貳號機駕駛艙內的劇照與標題',
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: 'EVA Archive',
     description:
       'An unofficial Evangelion information site: story and episode guides, characters, codex, iconic scenes, music, latest news and official channels.',
-    images: ['/assets/images/img-3e59a0d16d.jpg'],
+    images: ['/assets/images/img-3e59a0d16d.webp'],
   },
 };
 
@@ -114,7 +114,7 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&family=Share+Tech+Mono&display=swap"
           rel="stylesheet"
         />
-        <link rel="preload" as="image" href="/assets/images/img-57663b1cbf.jpg" fetchPriority="high" />
+        <link rel="preload" as="image" href="/assets/images/img-57663b1cbf.webp" fetchPriority="high" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON_LD }}
