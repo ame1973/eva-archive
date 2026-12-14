@@ -1,1 +1,14 @@
 /* features styles are included in base.css. */
+
+/* Share feature (lib/share.ts) */
+.sharebtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;margin:10px 0 2px;padding:7px 16px;border:1px solid var(--acc,#9be15d);border-radius:999px;background:transparent;color:var(--acc,#9be15d);font:inherit;font-size:calc(14px*var(--fscale,1));cursor:pointer}
+.sharebtn:hover,.sharebtn:focus-visible{background:var(--acc,#9be15d);color:#000}
+.sharebtn-about{margin:6px 0 18px}
+.sharemodal{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.72)}
+.sharebox{position:relative;width:min(480px,100%);max-height:92dvh;overflow:auto;border-radius:14px;background:#14141c;color:#f2f2f5;padding:18px;box-shadow:0 18px 60px rgba(0,0,0,.6)}
+.shareclose{position:absolute;top:8px;right:12px;border:0;background:transparent;color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.sharepreview img{width:100%;height:auto;border-radius:8px;display:block}
+.sharegen{color:#9a9aa8;text-align:center;padding:40px 0}
+.sharetext{width:100%;margin-top:14px;border-radius:8px;border:1px solid #333;background:#0b0b10;color:#e8e8ee;padding:10px;font:inherit;font-size:14px;resize:vertical;box-sizing:border-box}
+.shareactions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.shareactions .offbtn{flex:1 1 auto}
