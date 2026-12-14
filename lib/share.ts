@@ -285,7 +285,7 @@ modal.innerHTML =
 ['WhatsApp','Facebook','X','Threads','Telegram','LINE','Instagram'].map((n)=>'<button class="shareplat" data-plat="'+n+'">'+n+'</button>').join('') +
 '</div><p class="shareignote">' + s(STR.igNote) + '</p>' +
 '<div class="shareactions">' +
-'<button class="offbtn primary" data-act="share">' + s(navigator.share ? STR.sysShare : STR.share) + '</button>' +
+'<button class="offbtn primary" data-act="share">' + s(typeof navigator.share === 'function' ? STR.sysShare : STR.share) + '</button>' +
 '<button class="offbtn" data-act="download">' + s(STR.download) + '</button>' +
 '<button class="offbtn" data-act="copy">' + s(STR.copyText) + '</button>' +
 '</div></div>';
