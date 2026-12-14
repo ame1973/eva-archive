@@ -17,6 +17,7 @@ const SITE_HOST = 'eva.huanxiang.io';
 /* [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr] */
 const STR = {
 share: ['分享', '分享', '分享', 'Share', '共有', '공유', 'Compartir', 'Partager'],
+sysShare: ['系統分享（附圖）', '系統分享（附圖）', '系统分享（附图）', 'System share (with image)', 'システム共有（画像付き）', '시스템 공유(이미지 포함)', 'Compartir del sistema (con imagen)', 'Partage système (avec image)'],
 shareCard: [
 '分享圖文', '分享圖文', '分享图文', 'Share image & text',
 '画像とテキストを共有', '이미지와 텍스트 공유',
@@ -284,7 +285,7 @@ modal.innerHTML =
 ['WhatsApp','Facebook','X','Threads','Telegram','LINE','Instagram'].map((n)=>'<button class="shareplat" data-plat="'+n+'">'+n+'</button>').join('') +
 '</div><p class="shareignote">' + s(STR.igNote) + '</p>' +
 '<div class="shareactions">' +
-'<button class="offbtn primary" data-act="share">' + s(STR.share) + '</button>' +
+'<button class="offbtn primary" data-act="share">' + s(navigator.share ? STR.sysShare : STR.share) + '</button>' +
 '<button class="offbtn" data-act="download">' + s(STR.download) + '</button>' +
 '<button class="offbtn" data-act="copy">' + s(STR.copyText) + '</button>' +
 '</div></div>';
