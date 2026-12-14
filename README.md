@@ -40,6 +40,12 @@ language.
 Latest-news items carry region tags (Japan, mainland China, Hong Kong,
 Taiwan, Korea, global/online) with a region filter.
 
+Site search covers the guide content and every latest-news record
+(title, short and full summaries in all eight languages, regenerated
+from the records at build time), with type (news/content) and
+category filters plus hot-keyword shortcuts; news results open the
+record's detail page in the current language.
+
 ## Project structure
 
 Built with React, Next.js and TypeScript, exported as a fully static site
