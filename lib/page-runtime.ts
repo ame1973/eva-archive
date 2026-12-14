@@ -23,6 +23,7 @@ import {
 import { langIndex } from './i18n';
 import { initGraph } from './graph';
 import { initQuiz } from './quiz';
+import { initShare } from './share';
 
 interface BookmarkInfo {
   kind: 'people' | 'scenes' | 'episodes';
@@ -918,6 +919,7 @@ export function initPageRuntime(
   /* Relationship graph + quiz */
   disposers.push(initGraph());
   disposers.push(initQuiz());
+  initShare(view);
 
   /* Random scene panel (home) + scenes-page random jump */
   if (document.getElementById('randomPanel')) {
