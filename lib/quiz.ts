@@ -7,6 +7,7 @@
 import quizData from '../data/quiz.json';
 import { esc, eva, t } from './eva';
 import { openShare } from './share';
+import { localizedPath } from './locale';
 
 interface QuizQuestion {
   cat: string;
@@ -207,7 +208,7 @@ export function initQuiz(): () => void {
         excerpt: msg,
         quote: score,
         image: null,
-        url: 'https://eva.huanxiang.io/quiz/',
+        url: 'https://eva.huanxiang.io' + localizedPath('/quiz/', eva.lang),
       });
     });
   }

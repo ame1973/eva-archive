@@ -10,6 +10,7 @@
 */
 import { eva} from './eva';
 import { langIndex} from './i18n';
+import { localizedPath} from './locale';
 
 const SITE_URL = 'https://eva.huanxiang.io';
 const SITE_HOST = 'eva.huanxiang.io';
@@ -115,7 +116,7 @@ section,
 title,
 excerpt,
 image: img? img.getAttribute('src'): null,
-url: SITE_URL + detailPath(card, section),
+url: SITE_URL + localizedPath(detailPath(card, section), eva.lang),
 quote,
 };
 }
@@ -526,7 +527,7 @@ excerpt: clean(lead),
 image:
 root.querySelector('.gallery img')?.getAttribute('src') ||
 '/assets/images/logo.png',
-url: SITE_URL + '/about/',
+url: SITE_URL + localizedPath('/about/', eva.lang),
 });
 });
 lead.after(btn);

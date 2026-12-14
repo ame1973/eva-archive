@@ -6,7 +6,22 @@
  */
 import { newsPageHtml } from './news';
 import pageMeta from '../data/page-meta.json';
-import { absoluteUrl, pageJsonLd, routePath } from './seo';
+import uiDict from '../data/i18n/ui.json';
+import {
+  absoluteLanguageAlternates,
+  absoluteUrl,
+  pageJsonLd,
+  routePath,
+} from './seo';
+import { localizeHtml } from './localize';
+import {
+  DEFAULT_LANG,
+  LANGS,
+  OG_LOCALES,
+  localizedPath,
+  pickLang,
+  type Lang,
+} from './locale';
 
 import home from '../content/pages/home';
 import about from '../content/pages/about';
@@ -112,9 +127,30 @@ const PAGES: Record<string, () => PageContent> = {
   sources: () => ({ html: sources }),
 };
 
-export function getPage(view: string): PageContent | null {
+/* Base (English) and localised HTML are cached per view/language:
+   news pagination alone renders the news view dozens of times. */
+const baseCache = new Map<string, PageContent>();
+const localisedCache = new Map<string, PageContent>();
+
+export function getPage(
+  view: string,
+  lang: Lang = DEFAULT_LANG,
+): PageContent | null {
   const make = PAGES[view];
-  return make ? make() : null;
+  if (!make) return null;
+  let base = baseCache.get(view);
+  if (!base) {
+    base = make();
+    baseCache.set(view, base);
+  }
+  if (lang === DEFAULT_LANG) return base;
+  const cacheKey = `${lang}:${view}`;
+  let localised = localisedCache.get(cacheKey);
+  if (!localised) {
+    localised = { html: localizeHtml(base.html, lang) };
+    localisedCache.set(cacheKey, localised);
+  }
+  return localised;
 }
 
 export interface PageMetaEntry {
@@ -124,22 +160,34 @@ export interface PageMetaEntry {
 }
 export const PAGE_META = pageMeta as unknown as Record<string, PageMetaEntry>;
 
-/** English-default share/SEO metadata for a view (the client runtime
- *  re-applies title/meta in the reader's language, as the original
- *  metaUpdate did). `canonicalPath` overrides the self-canonical for
- *  duplicate-content routes (news pagination canonicalises to
- *  /news/). No hreflang: see the limitation note in lib/seo.ts. */
-export function pageMetadata(view: string, canonicalPath?: string) {
+/** Share/SEO metadata for a view in one language: localised
+ *  title/description, self-canonical for that language's URL and
+ *  hreflang alternates for all eight. `canonicalPath` (unprefixed)
+ *  overrides the self-canonical for duplicate-content routes (news
+ *  pagination canonicalises to /news/ in each language). */
+export function pageMetadata(
+  view: string,
+  canonicalPath?: string,
+  lang: Lang = DEFAULT_LANG,
+) {
   const m = PAGE_META[view] ?? PAGE_META.home;
-  const site = 'EVA Archive';
-  const title = m.name ? m.name[3] + ' | ' + site : site;
-  const desc = m.desc[3];
+  const site = pickLang(
+    (uiDict as Record<string, string[]>)['ui.title'],
+    lang,
+  );
+  const name = m.name ? pickLang(m.name, lang) : null;
+  const title = name ? name + (lang === 'en' ? ' | ' : '｜') + site : site;
+  const desc = pickLang(m.desc, lang);
   const img = m.img.startsWith('assets/') ? '/' + m.img : m.img;
-  const canonical = canonicalPath ?? routePath(view);
+  const unprefixedCanonical = canonicalPath ?? routePath(view);
+  const canonical = localizedPath(unprefixedCanonical, lang);
   return {
     title,
     description: desc,
-    alternates: { canonical },
+    alternates: {
+      canonical,
+      languages: absoluteLanguageAlternates(unprefixedCanonical),
+    },
     // Bookmarks hold only the reader's own local data: keep the page
     // reachable but out of search indexes.
     robots:
@@ -152,8 +200,10 @@ export function pageMetadata(view: string, canonicalPath?: string) {
       title,
       description: desc,
       url: absoluteUrl(canonical),
-      locale: 'en_US',
-      alternateLocale: ['zh_HK', 'yue_HK', 'zh_CN', 'ja_JP', 'ko_KR', 'es_ES', 'fr_FR'],
+      locale: OG_LOCALES[lang],
+      alternateLocale: LANGS.filter((l) => l !== lang).map(
+        (l) => OG_LOCALES[l],
+      ),
       images: [{ url: img, width: 1200, height: 630, alt: title }],
     },
     twitter: {
@@ -166,13 +216,17 @@ export function pageMetadata(view: string, canonicalPath?: string) {
 }
 
 /** Per-route WebPage/BreadcrumbList JSON-LD from the same meta. */
-export function pageJsonLdFor(view: string): object {
+export function pageJsonLdFor(
+  view: string,
+  lang: Lang = DEFAULT_LANG,
+): object {
   const m = PAGE_META[view] ?? PAGE_META.home;
   const img = m.img.startsWith('assets/') ? '/' + m.img : m.img;
   return pageJsonLd({
     view,
-    name: m.name ? m.name[3] : 'EVA Archive',
-    description: m.desc[3],
+    name: m.name ? pickLang(m.name, lang) : 'EVA Archive',
+    description: pickLang(m.desc, lang),
     image: img,
+    lang,
   });
 }

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import type { ReactNode } from 'react';
 import SiteShell from '../components/SiteShell';
+import { absoluteLanguageAlternates } from '../lib/seo';
 /* Original stylesheets, verbatim and in the original order
    (components/content/features are placeholder comments; all rules
    live in base.css). */
@@ -11,9 +12,10 @@ import './styles/content.css';
 import './styles/features.css';
 
 /* Head metadata carried over from the original index.html. Per-view
-   title/description/share image are set by each route's
-   generateMetadata (English default) and re-applied in the reader's
-   language by the shell runtime, as the original metaUpdate did. */
+   title/description/share image, canonical and hreflang alternates
+   are set by each route's generateMetadata in that route's
+   language and re-applied by the shell runtime on language switch,
+   as the original metaUpdate did. */
 export const metadata: Metadata = {
   metadataBase: new URL('https://eva.huanxiang.io'),
   title: 'EVA Archive',
@@ -22,6 +24,10 @@ export const metadata: Metadata = {
   keywords:
     'EVA,EVA資訊站,EVA Archive,資訊,非官方,新世紀福音戰士,Neon Genesis Evangelion,エヴァンゲリオン,劇情解析,人物解析,逐集導讀,使徒,初號機,綾波麗,明日香,碇真嗣,人類補完計劃,死海文書,生命之樹,朗基努斯之槍,莉莉絲,舊劇場版,新劇場版,名場面,名台詞,庵野秀明,王立宇宙軍,藍寶石之謎,新哥斯拉,新超人,新幪面超人',
   robots: 'index,follow,max-image-preview:large',
+  alternates: {
+    canonical: '/',
+    languages: absoluteLanguageAlternates('/'),
+  },
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -67,10 +73,31 @@ export const viewport: Viewport = {
 const JSON_LD =
   '{"@context":"https://schema.org","@type":"WebSite","name":"EVA Archive","alternateName":["EVA 資訊站","エヴァ情報サイト","EVA 정보 사이트"],"inLanguage":["en","zh-Hant","yue","zh-Hans","ja","ko","es","fr"],"description":"EVA Archive: an unofficial Evangelion information site covering the TV series, original films and Rebuild films — story and episode guides, characters, codex, iconic scenes, music, latest news and official channels. Not affiliated with khara, GAINAX or other official bodies.","about":{"@type":"TVSeries","name":"新世紀福音戰士","alternateName":["Neon Genesis Evangelion","新世紀エヴァンゲリオン"]},"hasPart":[{"@type":"WebPage","name":"About"},{"@type":"WebPage","name":"Story Chapters"},{"@type":"WebPage","name":"TV Episode Guide"},{"@type":"WebPage","name":"Rebuild Films Guide"},{"@type":"WebPage","name":"Where to Watch & Versions"},{"@type":"WebPage","name":"Angels, EVAs, Organisations & Locations"},{"@type":"WebPage","name":"Character Analysis"},{"@type":"WebPage","name":"Iconic Scenes & Lines"},{"@type":"WebPage","name":"Music & Playlist"},{"@type":"WebPage","name":"EVA Quiz"},{"@type":"WebPage","name":"Analysis"},{"@type":"WebPage","name":"Religious & Philosophical Symbols"},{"@type":"WebPage","name":"Hideaki Anno’s Works"},{"@type":"WebPage","name":"Manga & Spin-offs"},{"@type":"WebPage","name":"Trivia & Behind the Scenes"},{"@type":"WebPage","name":"Sources & Verification"},{"@type":"WebPage","name":"Official Channels"},{"@type":"WebPage","name":"Latest News"}]}';
 
-/* Verbatim from the original js/preferences-init.js: apply saved
-   font size / language to <html> before first paint. */
-const PREFERENCES_INIT =
-  "try{var _f=localStorage.getItem('eva-font-size');if(_f==='small'||_f==='large')document.documentElement.setAttribute('data-font',_f);var _l=localStorage.getItem('eva-lang');if(['zh-Hant','yue','zh-Hans','en','ja','ko','es','fr'].indexOf(_l)<0)_l='en';document.documentElement.lang=_l;document.documentElement.setAttribute('data-lang',_l);}catch(e){document.documentElement.lang='en';}";
+/* Language/font before first paint (extends the original
+   js/preferences-init.js): a locale prefix in the URL wins and is
+   remembered; /en/... redirects to the unprefixed English URL;
+   an unprefixed URL with a saved non-English language redirects to
+   that language's equivalent URL, so old links keep landing in the
+   reader's language. Unknown paths are left for the not-found
+   route. */
+const PREFERENCES_INIT = [
+  "try{var _f=localStorage.getItem('eva-font-size');",
+  "if(_f==='small'||_f==='large')document.documentElement.setAttribute('data-font',_f);}catch(e){}",
+  "try{var _seg=location.pathname.split('/').filter(Boolean)[0]||'';",
+  "var _pre=['zh-Hant','yue','zh-Hans','ja','ko','es','fr'];var _lang='en';",
+  "if(_pre.indexOf(_seg)>=0){_lang=_seg;try{localStorage.setItem('eva-lang',_lang);}catch(e){}}",
+  "else if(_seg==='en'){var _rest=location.pathname.slice(3)||'/';",
+  "if(_rest.charAt(0)!=='/')_rest='/'+_rest;",
+  "location.replace(_rest+location.search+location.hash);}",
+  "else{var _saved=null;try{_saved=localStorage.getItem('eva-lang');}catch(e){}",
+  "if(_pre.indexOf(_saved)>=0){_lang=_saved;",
+  "var _known=/^\\/$|^\\/(?:about|news|bookmarks|official|story|episodes|rebuild|watch|codex|people|scenes|music|quiz|analysis|symbols|pilgrimage|anno|manga|impact|behind|sources)\\/$|^\\/(?:news|codex|impact|scenes|people)\\/[a-z0-9-]+\\/$/;",
+  "if(/^\\/news\\/[0-9]+\\/$/.test(location.pathname))location.replace('/'+_lang+'/news/'+location.search+location.hash);",
+  "else if(_known.test(location.pathname))location.replace('/'+_lang+(location.pathname==='/'?'/':location.pathname)+location.search+location.hash);}}",
+  "document.documentElement.lang=_lang;",
+  "document.documentElement.setAttribute('data-lang',_lang);",
+  "}catch(e){document.documentElement.lang='en';}",
+].join('');
 
 export default function RootLayout({
   children,

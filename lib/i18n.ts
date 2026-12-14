@@ -4,7 +4,8 @@
  * data/i18n/*.js by scripts/convert-from-site.py.
  * Values are 8-element arrays in dictionary order:
  * [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr]. Default: English;
- * the reader's choice is stored in localStorage ('eva-lang').
+ * the reader's choice is stored in localStorage ('eva-lang') and
+ * reflected in the URL (see lib/locale.ts).
  * News-record strings (nw.r.*) are not in these files: they are derived
  * from data/news records at build time and registered per page via
  * registerExtraDict(), keeping news updates add-record-only.
@@ -20,18 +21,9 @@ import episodesDetail from '../data/i18n/episodes-detail.json';
 import scenesDetail from '../data/i18n/scenes-detail.json';
 import behindNewsQuiz from '../data/i18n/behind-news-quiz.json';
 import impact from '../data/i18n/impact.json';
+import { LANGS, isLang, langIndex, type Lang } from './locale';
 
-export const LANGS = [
-  'zh-Hant',
-  'yue',
-  'zh-Hans',
-  'en',
-  'ja',
-  'ko',
-  'es',
-  'fr',
-] as const;
-export type Lang = (typeof LANGS)[number];
+export { LANGS, isLang, langIndex, type Lang };
 export type LocalizedText = readonly [
   string,
   string,
@@ -43,14 +35,6 @@ export type LocalizedText = readonly [
   string,
 ];
 export type Dict = Record<string, LocalizedText>;
-
-export function isLang(value: string | null | undefined): value is Lang {
-  return value != null && (LANGS as readonly string[]).includes(value);
-}
-
-export function langIndex(lang: Lang): number {
-  return LANGS.indexOf(lang);
-}
 
 const DICT: Dict = Object.assign(
   {},

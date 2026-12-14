@@ -5,6 +5,12 @@
  * sub-navigation mapping are unchanged.
  */
 import nav from '../data/navigation.json';
+import {
+  DEFAULT_LANG,
+  localizedPath,
+  splitLocalePath,
+  type Lang,
+} from './locale';
 
 export type ViewId = string;
 
@@ -21,12 +27,13 @@ for (const g of Object.keys(GROUPS)) {
   for (const [view] of GROUPS[g]) GROUP_OF[view] = g;
 }
 
-export function viewPath(view: ViewId): string {
-  return view === 'home' ? '/' : '/' + view + '/';
+export function viewPath(view: ViewId, lang: Lang = DEFAULT_LANG): string {
+  return localizedPath(view === 'home' ? '/' : '/' + view + '/', lang);
 }
 
+/** View for a pathname in any language (/ja/story/ -> story). */
 export function viewFromPathname(pathname: string): ViewId {
-  const seg = pathname.split('/').filter(Boolean)[0];
+  const seg = splitLocalePath(pathname).path.split('/').filter(Boolean)[0];
   if (!seg) return 'home';
   return VIEWS.includes(seg) ? seg : 'home';
 }

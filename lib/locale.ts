@@ -1,0 +1,110 @@
+/**
+ * Locale routing.
+ *
+ * English is the default language and keeps the original unprefixed
+ * URLs (/, /story/, /news/<id>/, ...), which are also the x-default
+ * alternates. Every other language has its own crawlable URL space
+ * (/zh-Hant/story/, /ja/news/<id>/, ...), statically generated from
+ * the same content. Dictionary order everywhere is LANGS order:
+ * [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr].
+ */
+export const LANGS = [
+  'zh-Hant',
+  'yue',
+  'zh-Hans',
+  'en',
+  'ja',
+  'ko',
+  'es',
+  'fr',
+] as const;
+export type Lang = (typeof LANGS)[number];
+
+export const DEFAULT_LANG: Lang = 'en';
+
+/** Languages with a URL prefix (all except the English default). */
+export const PREFIXED_LANGS: Lang[] = LANGS.filter(
+  (lang) => lang !== DEFAULT_LANG,
+);
+
+export function isLang(value: string | null | undefined): value is Lang {
+  return value != null && (LANGS as readonly string[]).includes(value);
+}
+
+export function isPrefixedLang(
+  value: string | null | undefined,
+): value is Lang {
+  return isLang(value) && value !== DEFAULT_LANG;
+}
+
+export function langIndex(lang: Lang): number {
+  return LANGS.indexOf(lang);
+}
+
+/** Pick a language's string from a dictionary-order array. */
+export function pickLang(values: readonly string[], lang: Lang): string {
+  return values[langIndex(lang)] || values[langIndex(DEFAULT_LANG)] || '';
+}
+
+/**
+ * Localised form of an unprefixed site path: English keeps the path
+ * as-is, other languages gain their prefix (/ja/ for the home page).
+ */
+export function localizedPath(path: string, lang: Lang): string {
+  const clean = path.startsWith('/') ? path : `/${path}`;
+  if (lang === DEFAULT_LANG) return clean;
+  return clean === '/' ? `/${lang}/` : `/${lang}${clean}`;
+}
+
+/** Split a pathname into its locale prefix (if any) and the
+ *  equivalent unprefixed path. */
+export function splitLocalePath(pathname: string): {
+  lang: Lang | null;
+  path: string;
+} {
+  const seg = pathname.split('/').filter(Boolean)[0];
+  if (!isPrefixedLang(seg)) return { lang: null, path: pathname || '/' };
+  const rest = pathname.slice(seg.length + 1);
+  return { lang: seg, path: rest === '' ? '/' : rest };
+}
+
+/** The same page in another language, from any current pathname. */
+export function pathInLang(pathname: string, lang: Lang): string {
+  const path = splitLocalePath(pathname).path;
+  /* News pagination has no locale forms (each paginated route
+     duplicates the full 268-card listing; seven more copies would
+     add hundreds of MB to the static export). It canonicalises to
+     the listing, so switching language lands there instead. */
+  if (lang !== DEFAULT_LANG && /^\/news\/\d+\/$/.test(path)) {
+    return localizedPath('/news/', lang);
+  }
+  return localizedPath(path, lang);
+}
+
+/**
+ * hreflang alternates for an unprefixed path: one entry per
+ * language (English at the unprefixed URL) plus x-default pointing
+ * at the English default.
+ */
+export function languageAlternates(
+  unprefixedPath: string,
+): Record<string, string> {
+  const alternates: Record<string, string> = {};
+  for (const lang of LANGS) {
+    alternates[lang] = localizedPath(unprefixedPath, lang);
+  }
+  alternates['x-default'] = unprefixedPath;
+  return alternates;
+}
+
+/** Open Graph locale per language (dictionary order). */
+export const OG_LOCALES: Record<Lang, string> = {
+  'zh-Hant': 'zh_HK',
+  yue: 'yue_HK',
+  'zh-Hans': 'zh_CN',
+  en: 'en_US',
+  ja: 'ja_JP',
+  ko: 'ko_KR',
+  es: 'es_ES',
+  fr: 'fr_FR',
+};
