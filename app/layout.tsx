@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
 import SiteShell from '../components/SiteShell';
 import ServiceWorker from '../components/ServiceWorker';
 import { absoluteLanguageAlternates } from '../lib/seo';
+import { LATEST_NEWS_DATE } from '../lib/news';
 /* Original stylesheets, verbatim and in the original order
    (components/content/features are placeholder comments; all rules
    live in base.css). */
@@ -123,7 +124,7 @@ export default function RootLayout({
         </Script>
       </head>
       <body>
-        <SiteShell>{children}</SiteShell>
+        <SiteShell latestNewsDate={LATEST_NEWS_DATE}>{children}</SiteShell>
         <ServiceWorker />
       </body>
     </html>

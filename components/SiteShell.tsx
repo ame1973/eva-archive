@@ -160,7 +160,33 @@ const GROUP_ICONS: Record<string, ReactNode> = {
   ),
 };
 
-export default function SiteShell({ children }: { children: ReactNode }) {
+
+/* Footer last-updated: build instant frozen in next.config env,
+   rendered deterministically in Hong Kong time (UTC+8) so server
+   and client agree. */
+const BUILD_TIME = process.env.NEXT_PUBLIC_BUILD_TIME || '';
+function formatBuildTime(iso: string): string {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return '';
+  const hkt = new Date(d.getTime() + 8 * 60 * 60 * 1000);
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return (
+    hkt.getUTCFullYear() +
+    '-' + pad(hkt.getUTCMonth() + 1) +
+    '-' + pad(hkt.getUTCDate()) +
+    ' ' + pad(hkt.getUTCHours()) +
+    ':' + pad(hkt.getUTCMinutes()) +
+    ' HKT'
+  );
+}
+
+export default function SiteShell({
+  children,
+  latestNewsDate,
+}: {
+  children: ReactNode;
+  latestNewsDate?: string | null;
+}) {
   const router = useRouter();
   const pathname = usePathname();
   const view = viewFromPathname(pathname ?? '/');
@@ -1020,7 +1046,26 @@ export default function SiteShell({ children }: { children: ReactNode }) {
         <span data-i18n="ui.footer">
           劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有；本站為非官方資訊站，僅供參考與評論用途。劇情整理以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，非官方設定。
         </span>
-        <br />
+        <p className="footmeta">
+          <span className="footbrand">EVA ARCHIVE</span>
+          {' · '}
+          <span data-i18n="ui.unofficialSite">{t('ui.unofficialSite')}</span>
+          {BUILD_TIME && (
+            <>
+              {' · '}
+              <span data-i18n="ui.lastUpdated">{t('ui.lastUpdated')}</span>{' '}
+              <time dateTime={BUILD_TIME}>{formatBuildTime(BUILD_TIME)}</time>
+            </>
+          )}
+          {latestNewsDate && (
+            <>
+              {' · '}
+              <span>
+                {t('ui.latestNewsTo', { date: latestNewsDate })}
+              </span>
+            </>
+          )}
+        </p>
         <nav className="footnav" aria-label={t('ui.footerNav')} data-i18n-aria="ui.footerNav">
           <button data-goto="home" onClick={() => navigate('home', null, {})}>
             <span data-i18n="sub.home">首頁</span>
