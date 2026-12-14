@@ -62,6 +62,19 @@ export function mountPilgrimageMap(
   };
 
   rows.forEach((row, index) => {
+    /* Keyboard access: the place name becomes a real button
+       (the row itself is a list item containing the jump button). */
+    const nameEl = row.querySelector<HTMLElement>('.pilrowname');
+    if (nameEl && nameEl.tagName !== 'BUTTON') {
+      const nameBtn = document.createElement('button');
+      nameBtn.type = 'button';
+      nameBtn.className = 'pilrowname pilrownamebtn';
+      for (const attr of Array.from(nameEl.attributes)) {
+        if (attr.name !== 'class') nameBtn.setAttribute(attr.name, attr.value);
+      }
+      nameBtn.innerHTML = nameEl.innerHTML;
+      nameEl.replaceWith(nameBtn);
+    }
     const btn = row.querySelector('.piljump');
     const onJump = (e: Event) => {
       e.stopPropagation();
@@ -87,6 +100,13 @@ export function mountPilgrimageMap(
     });
   });
 
+  if (mapEl) {
+    mapEl.setAttribute('role', 'region');
+    const heading = document.querySelector('#view-pilgrimage h2');
+    if (heading?.textContent) {
+      mapEl.setAttribute('aria-label', heading.textContent.trim());
+    }
+  }
   if (!mapEl || places.length === 0) {
     showStatic();
     return () => cleanups.forEach((fn) => fn());

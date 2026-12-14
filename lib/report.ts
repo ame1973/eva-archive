@@ -173,14 +173,32 @@ export function initReport(): () => void {
     if (e.target === modal) closeReport();
   });
   const onKeydown = (e: KeyboardEvent) => {
-    if (!modal!.hidden && e.key === 'Escape') closeReport();
+    if (modal!.hidden) return;
+    if (e.key === 'Escape') closeReport();
+    else if (e.key === 'Tab') {
+      const focusables = Array.from(
+        modal!.querySelectorAll<HTMLElement>(
+          'button, select, textarea, input, a[href]',
+        ),
+      ).filter((el) => el.offsetParent !== null);
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
   };
   document.addEventListener('keydown', onKeydown);
   document.querySelectorAll('.seg button[data-rptype]').forEach((b) => {
     b.addEventListener('click', () => {
       rpType = b.getAttribute('data-rptype')!;
       document.querySelectorAll('.seg button[data-rptype]').forEach((x) => {
-        x.setAttribute('aria-selected', x === b ? 'true' : 'false');
+        x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
       });
     });
   });

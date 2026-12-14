@@ -498,6 +498,24 @@ export default function SiteShell({ children }: { children: ReactNode }) {
       if (e.key === 'Escape') closeLb();
       else if (e.key === 'ArrowLeft') stepLb(-1);
       else if (e.key === 'ArrowRight') stepLb(1);
+      else if (e.key === 'Tab') {
+        const box = document.getElementById('lightbox');
+        const focusables = box
+          ? Array.from(
+              box.querySelectorAll<HTMLElement>('button:not([style*="display: none"])'),
+            ).filter((el) => el.offsetParent !== null)
+          : [];
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     };
     document.addEventListener('keydown', onKeydown);
     return () => document.removeEventListener('keydown', onKeydown);
@@ -669,6 +687,9 @@ export default function SiteShell({ children }: { children: ReactNode }) {
 
   return (
     <>
+      <a className="skiplink" href="#main" data-i18n="ui.skipToContent">
+        {t('ui.skipToContent')}
+      </a>
       <nav className="mainnav" aria-label="主導航" data-i18n-aria="ui.mainNav">
         <button
           className="brand"
@@ -680,13 +701,12 @@ export default function SiteShell({ children }: { children: ReactNode }) {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img className="brandlogo" src="/assets/images/logo.png" alt="EVA ARCHIVE" width={512} height={512} />
         </button>
-        <div className="row" role="tablist" aria-label="主分類" data-i18n-aria="ui.mainCats">
+        <div className="row" role="group" aria-label="主分類" data-i18n-aria="ui.mainCats">
           {GROUP_ORDER.map((g) => (
             <button
               key={g}
-              role="tab"
               data-group={g}
-              aria-selected={group === g}
+              aria-current={group === g ? 'true' : undefined}
               onClick={() => onGroupClick(g)}
             >
               {GROUP_ICONS[g]}
@@ -768,14 +788,14 @@ export default function SiteShell({ children }: { children: ReactNode }) {
                 }
               }}
             >
-              <option value="en">English</option>
-              <option value="zh-Hant">繁體中文</option>
-              <option value="yue">廣東話</option>
-              <option value="zh-Hans">简体中文</option>
-              <option value="ja">日本語</option>
-              <option value="ko">한국어</option>
-              <option value="es">Español</option>
-              <option value="fr">Français</option>
+              <option value="en" lang="en">English</option>
+              <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+              <option value="yue" lang="yue">廣東話</option>
+              <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+              <option value="ja" lang="ja">日本語</option>
+              <option value="ko" lang="ko">한국어</option>
+              <option value="es" lang="es">Español</option>
+              <option value="fr" lang="fr">Français</option>
             </select>
           </div>
           <div className="fontseg" role="group" aria-label="字體大小" data-i18n-aria="ui.fontSize">
@@ -856,7 +876,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
                         {label}
                       </button>
                     ))}
-                    <span className="searchcount">
+                    <span className="searchcount" aria-live="polite">
                       {SEARCH_STR.results[li].replace(
                         '{n}',
                         String(filteredHits.length),
@@ -976,7 +996,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
           <div
             className="subrow"
             id="subnav"
-            role="tablist"
+            role="group"
             aria-label={t('ui.subNav')}
             data-i18n-aria="ui.subNav"
             ref={subnavRef}
@@ -984,8 +1004,6 @@ export default function SiteShell({ children }: { children: ReactNode }) {
             {subItems.map(([target, labelKey]) => (
               <button
                 key={target}
-                role="tab"
-                aria-selected={target === view}
                 aria-current={target === view ? 'page' : undefined}
                 onClick={() => navigate(target, null, {})}
               >
@@ -996,14 +1014,14 @@ export default function SiteShell({ children }: { children: ReactNode }) {
         </div>
       </div>
 
-      {children}
+      <main id="main" tabIndex={-1}>{children}</main>
 
       <footer className="sitefooter">
         <span data-i18n="ui.footer">
           劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有；本站為非官方資訊站，僅供參考與評論用途。劇情整理以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，非官方設定。
         </span>
         <br />
-        <nav className="footnav" aria-label="頁尾導航">
+        <nav className="footnav" aria-label={t('ui.footerNav')} data-i18n-aria="ui.footerNav">
           <button data-goto="home" onClick={() => navigate('home', null, {})}>
             <span data-i18n="sub.home">首頁</span>
           </button>
@@ -1040,11 +1058,11 @@ export default function SiteShell({ children }: { children: ReactNode }) {
           <p className="lead"><span data-i18n="rp.lead"></span></p>
           <div className="rpfield">
             <span className="rplabel" id="rpTypeLabel"><span data-i18n="rp.type">回報類型</span></span>
-            <div className="seg tight" role="tablist" aria-labelledby="rpTypeLabel" style={{ margin: 0 }}>
-              <button role="tab" data-rptype="content" aria-selected="true"><span data-i18n="rp.tContent">內容錯誤</span></button>
-              <button role="tab" data-rptype="trans" aria-selected="false"><span data-i18n="rp.tTrans">譯文不順</span></button>
-              <button role="tab" data-rptype="link" aria-selected="false"><span data-i18n="rp.tLink">連結失效</span></button>
-              <button role="tab" data-rptype="other" aria-selected="false"><span data-i18n="rp.tOther">其他建議</span></button>
+            <div className="seg tight" role="group" aria-labelledby="rpTypeLabel" style={{ margin: 0 }}>
+              <button data-rptype="content" aria-pressed="true"><span data-i18n="rp.tContent">內容錯誤</span></button>
+              <button data-rptype="trans" aria-pressed="false"><span data-i18n="rp.tTrans">譯文不順</span></button>
+              <button data-rptype="link" aria-pressed="false"><span data-i18n="rp.tLink">連結失效</span></button>
+              <button data-rptype="other" aria-pressed="false"><span data-i18n="rp.tOther">其他建議</span></button>
             </div>
           </div>
           <div className="rpfield">

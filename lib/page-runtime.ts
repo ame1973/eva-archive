@@ -88,7 +88,7 @@ function activateSub(targetId: string): void {
     .querySelectorAll('.seg button[data-group="' + group + '"]')
     .forEach((b) => {
       const on = b === btn;
-      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
       const pp = document.getElementById(b.getAttribute('data-target')!);
       if (pp) pp.hidden = !on;
     });
@@ -115,13 +115,13 @@ function resetSceneFilters(): void {
   sceneArc = 'all';
   document.querySelectorAll('.seg button[data-personfilter]').forEach((x) => {
     x.setAttribute(
-      'aria-selected',
+      'aria-pressed',
       x.getAttribute('data-personfilter') === 'all' ? 'true' : 'false',
     );
   });
   document.querySelectorAll('.seg button[data-arcfilter]').forEach((x) => {
     x.setAttribute(
-      'aria-selected',
+      'aria-pressed',
       x.getAttribute('data-arcfilter') === 'all' ? 'true' : 'false',
     );
   });
@@ -641,7 +641,7 @@ function handleJump(jump: JumpTarget): void {
     if (jump.view === 'episodes') {
       document.querySelectorAll('.seg button[data-epfilter]').forEach((x) => {
         x.setAttribute(
-          'aria-selected',
+          'aria-pressed',
           x.getAttribute('data-epfilter') === 'all' ? 'true' : 'false',
         );
       });
@@ -655,7 +655,7 @@ function handleJump(jump: JumpTarget): void {
       });
       document.querySelectorAll('.seg button[data-cxfilter]').forEach((x) => {
         x.setAttribute(
-          'aria-selected',
+          'aria-pressed',
           x.getAttribute('data-cxfilter') === 'all' ? 'true' : 'false',
         );
       });
@@ -674,13 +674,13 @@ function handleJump(jump: JumpTarget): void {
       newsRegion = 'all';
       document.querySelectorAll('.seg button[data-newsfilter]').forEach((x) => {
         x.setAttribute(
-          'aria-selected',
+          'aria-pressed',
           x.getAttribute('data-newsfilter') === 'all' ? 'true' : 'false',
         );
       });
       document.querySelectorAll('.seg button[data-regionfilter]').forEach((x) => {
         x.setAttribute(
-          'aria-selected',
+          'aria-pressed',
           x.getAttribute('data-regionfilter') === 'all' ? 'true' : 'false',
         );
       });
@@ -720,6 +720,21 @@ export function initPageRuntime(
   disposers.push(() => {
     if (eva.activateSub === activateSub) eva.activateSub = null;
     if (eva.handleJump === handleJump) eva.handleJump = null;
+  });
+
+  /* Accessibility: generated content marks filter/sub-panel button
+     groups as tablist/tab, but they are toggle buttons (no tabpanels
+     or arrow-key tab pattern). Normalise to group + aria-pressed. */
+  document.querySelectorAll('[role="tablist"]').forEach((el) => {
+    el.setAttribute('role', 'group');
+  });
+  document.querySelectorAll('[role="tab"]').forEach((el) => {
+    el.removeAttribute('role');
+    const selected = el.getAttribute('aria-selected');
+    if (selected !== null) {
+      el.setAttribute('aria-pressed', selected);
+      el.removeAttribute('aria-selected');
+    }
   });
 
   /* Sub-panel segment buttons */
@@ -772,8 +787,8 @@ export function initPageRuntime(
     const btns = document.querySelectorAll('.seg button[' + attr + ']');
     btns.forEach((b) => {
       b.addEventListener('click', () => {
-        btns.forEach((x) => x.setAttribute('aria-selected', 'false'));
-        b.setAttribute('aria-selected', 'true');
+        btns.forEach((x) => x.setAttribute('aria-pressed', 'false'));
+        b.setAttribute('aria-pressed', 'true');
         const f = b.getAttribute(attr)!;
         document.querySelectorAll(itemSel).forEach((it) => {
           it.classList.toggle('hide', !matchFn(it, f));
@@ -806,9 +821,9 @@ export function initPageRuntime(
   document.querySelectorAll('.seg button[data-personfilter]').forEach((b) => {
     b.addEventListener('click', () => {
       document.querySelectorAll('.seg button[data-personfilter]').forEach((x) => {
-        x.setAttribute('aria-selected', 'false');
+        x.setAttribute('aria-pressed', 'false');
       });
-      b.setAttribute('aria-selected', 'true');
+      b.setAttribute('aria-pressed', 'true');
       scenePerson = b.getAttribute('data-personfilter')!;
       applySceneFilter();
     });
@@ -816,9 +831,9 @@ export function initPageRuntime(
   document.querySelectorAll('.seg button[data-arcfilter]').forEach((b) => {
     b.addEventListener('click', () => {
       document.querySelectorAll('.seg button[data-arcfilter]').forEach((x) => {
-        x.setAttribute('aria-selected', 'false');
+        x.setAttribute('aria-pressed', 'false');
       });
-      b.setAttribute('aria-selected', 'true');
+      b.setAttribute('aria-pressed', 'true');
       sceneArc = b.getAttribute('data-arcfilter')!;
       applySceneFilter();
     });
@@ -826,13 +841,13 @@ export function initPageRuntime(
   if (document.getElementById('scenegrid')) {
     document.querySelectorAll('.seg button[data-personfilter]').forEach((x) => {
       x.setAttribute(
-        'aria-selected',
+        'aria-pressed',
         x.getAttribute('data-personfilter') === scenePerson ? 'true' : 'false',
       );
     });
     document.querySelectorAll('.seg button[data-arcfilter]').forEach((x) => {
       x.setAttribute(
-        'aria-selected',
+        'aria-pressed',
         x.getAttribute('data-arcfilter') === sceneArc ? 'true' : 'false',
       );
     });
@@ -909,6 +924,27 @@ export function initPageRuntime(
   };
   document.addEventListener('click', onSpoilClick, true);
   disposers.push(() => document.removeEventListener('click', onSpoilClick, true));
+  /* Keyboard spoiler reveal: blurred blocks without interactive
+     descendants become focusable buttons (Enter/Space reveals). */
+  document.querySelectorAll<HTMLElement>('.spoil').forEach((el) => {
+    if (el.querySelector('a, button, summary, input, select, textarea')) return;
+    el.setAttribute('tabindex', '0');
+    el.setAttribute('role', 'button');
+    el.setAttribute('aria-label', t('ui.spoilerReveal'));
+  });
+  const onSpoilKey = (e: KeyboardEvent) => {
+    if (!document.body.classList.contains('hide-spoil')) return;
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const target = e.target as Element;
+    const s = target.closest?.('.spoil:not(.revealed)');
+    if (s && target === s) {
+      s.classList.add('revealed');
+      s.removeAttribute('aria-label');
+      e.preventDefault();
+    }
+  };
+  document.addEventListener('keydown', onSpoilKey, true);
+  disposers.push(() => document.removeEventListener('keydown', onSpoilKey, true));
 
   /* Zoomable images (click handling lives in the shell lightbox) */
   document
@@ -937,28 +973,28 @@ export function initPageRuntime(
     if (opts.newsPage != null) newsPage = opts.newsPage;
     document.querySelectorAll('.seg button[data-newsfilter]').forEach((b) => {
       b.setAttribute(
-        'aria-selected',
+        'aria-pressed',
         b.getAttribute('data-newsfilter') === newsCat ? 'true' : 'false',
       );
       b.addEventListener('click', () => {
         newsCat = b.getAttribute('data-newsfilter')!;
         newsPage = 1;
         document.querySelectorAll('.seg button[data-newsfilter]').forEach((x) => {
-          x.setAttribute('aria-selected', x === b ? 'true' : 'false');
+          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
         });
         applyNewsFilter();
       });
     });
     document.querySelectorAll('.seg button[data-regionfilter]').forEach((b) => {
       b.setAttribute(
-        'aria-selected',
+        'aria-pressed',
         b.getAttribute('data-regionfilter') === newsRegion ? 'true' : 'false',
       );
       b.addEventListener('click', () => {
         newsRegion = b.getAttribute('data-regionfilter')!;
         newsPage = 1;
         document.querySelectorAll('.seg button[data-regionfilter]').forEach((x) => {
-          x.setAttribute('aria-selected', x === b ? 'true' : 'false');
+          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
         });
         applyNewsFilter();
       });

@@ -3,7 +3,7 @@
    明朝體標題（Matisse 式標題卡）＋ 等寬系統字 ＋ 切角面板 */
 :root{
   --bg:#050505; --bg2:#0c0c0e; --card:#101013; --ink:#f2efe6; --mut:#c4bfb2;
-  --line:#37332b; --acc:#ff7b00; --acc-dim:#8a4a12; --acc2:#9be15d;
+  --line:#37332b; --acc:#ff7b00; --acc-dim:#a35a14; --acc2:#9be15d;
   --red:#ff3b30; --redbg:#c8000f; --amber:#ffb000; --chip:#17171b;
   --purple:#7b3fd4; --navbg:rgba(5,5,5,.96);
   --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;
@@ -15,7 +15,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 body{margin:0;color:var(--ink);
   background-color:var(--bg);
   background-image:
@@ -52,7 +52,7 @@ nav.mainnav .row button{background:none;border:0;border-right:1px solid #221f19;
 nav.mainnav .row button:last-child{border-right:0}
 nav.mainnav .row button svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:square;stroke-linejoin:miter}
 nav.mainnav .row button:hover{color:var(--ink)}
-nav.mainnav .row button[aria-selected="true"]{color:#000;background:var(--acc)}
+nav.mainnav .row button[aria-current="true"]{color:#000;background:var(--acc)}
 /* sub nav：手機喺主導航上面一排（近拇指），桌面喺主導航下面一排 */
 nav.mainnav .subrow{display:flex;max-width:880px;width:100%;margin:0 auto;
   border-bottom:1px solid #221f19;background:rgba(10,10,12,.97)}
@@ -62,8 +62,8 @@ nav.mainnav .subrow button{flex:1;min-width:0;background:none;border:0;color:var
   border-right:1px solid #221f19;position:relative;white-space:nowrap}
 nav.mainnav .subrow button:last-child{border-right:0}
 nav.mainnav .subrow button:hover{color:var(--ink)}
-nav.mainnav .subrow button[aria-selected="true"]{color:var(--acc);background:#1a1206}
-nav.mainnav .subrow button[aria-selected="true"]::after{content:"";position:absolute;
+nav.mainnav .subrow button[aria-current="true"]{color:var(--acc);background:#1a1206}
+nav.mainnav .subrow button[aria-current="true"]::after{content:"";position:absolute;
   left:0;right:0;bottom:0;height:3px;background:var(--acc)}
 /* 解析組 7 個子入口：手機分兩行，避免英文長標籤溢出 */
 @media(max-width:860px){
@@ -126,8 +126,8 @@ figcaption::before{content:"▸ ";color:var(--acc);font-family:var(--mono)}
 .seg button{background:var(--chip);color:var(--ink);border:1px solid var(--line);
   clip-path:var(--cut-sm);padding:10px 16px;font-size:15px;min-height:44px;font-weight:700;letter-spacing:.03em}
 .seg button:hover{border-color:var(--acc);color:var(--acc)}
-.seg button[aria-selected="true"]{background:var(--acc);border-color:var(--acc);color:#000}
-.seg button[aria-selected="true"]:hover{color:#000}
+.seg button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#000}
+.seg button[aria-pressed="true"]:hover{color:#000}
 
 /* ---------- 總覽 ---------- */
 .hero{position:relative;background:#000;border-bottom:1px solid var(--line)}
@@ -279,7 +279,7 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 .searchbox:focus-within{border-color:var(--acc)}
 .searchbox svg{width:19px;height:19px;stroke:var(--acc);fill:none;stroke-width:2;stroke-linecap:square;flex:0 0 auto}
 .searchbox input{flex:1;min-width:0;background:none;border:0;color:var(--ink);font-size:16px;font-family:inherit;outline:none}
-.searchbox input::placeholder{color:#8d8778}
+.searchbox input::placeholder{color:#a8a191}
 .spoilbtn{flex:0 0 auto;display:flex;align-items:center;gap:8px;background:var(--redbg);color:#fff;
   border:1px solid var(--redbg);clip-path:var(--cut-sm);padding:8px 12px;min-height:44px;
   font-size:14px;font-weight:700;letter-spacing:.1em}
@@ -878,7 +878,7 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
   clip-path:var(--cut-sm);min-height:40px;padding:8px 16px;font-size:14.5px;font-weight:700;
   letter-spacing:.05em;white-space:nowrap}
 .pagehead .subrow button:hover{color:var(--ink);border-color:var(--acc-dim)}
-.pagehead .subrow button[aria-selected="true"]{background:var(--acc);border-color:var(--acc);color:#000}
+.pagehead .subrow button[aria-current="page"]{background:var(--acc);border-color:var(--acc);color:#000}
 
 /* 首頁目錄分組 */
 .entries{grid-template-columns:1fr}
@@ -1027,7 +1027,7 @@ details.chapter summary .sub,details.ep summary .sub{display:inline-block;
   background:rgba(200,0,15,.18);padding:1px 8px;clip-path:var(--cut-sm)}
 .point{background:linear-gradient(90deg,rgba(123,63,212,.16),rgba(155,225,93,.05) 70%,transparent);
   padding:12px 14px;clip-path:var(--cut-sm)}
-.seg button[aria-selected="true"]{background-image:repeating-linear-gradient(45deg,#000 0 8px,transparent 8px 16px);
+.seg button[aria-pressed="true"]{background-image:repeating-linear-gradient(45deg,#000 0 8px,transparent 8px 16px);
   background-size:100% 6px;background-repeat:no-repeat;background-position:bottom}
 table th{font-family:var(--mono);letter-spacing:.08em;color:var(--acc)}
 a:hover{color:var(--acc2)}
@@ -1105,3 +1105,12 @@ nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}
 .homenews{margin:26px 0 6px}.homenews-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .orgline{margin:2px 0 8px}.unconf{display:inline-block;border:1px solid var(--acc);color:var(--acc);border-radius:4px;padding:0 6px;font-size:.78em;margin-left:8px;vertical-align:middle}
 .impactcard h3{margin-bottom:4px}.mhcard img{width:100%;height:auto;display:block}
+
+/* ---------- 無障礙：skip link / 焦點 ---------- */
+.skiplink{position:fixed;left:12px;top:-60px;z-index:200;background:var(--acc);color:#000;
+  font-weight:700;padding:10px 18px;text-decoration:none;transition:top .15s}
+.skiplink:focus{top:12px;color:#000}
+main:focus{outline:none}
+.pilrownamebtn{flex:1;min-width:0;background:none;border:0;color:inherit;font:inherit;
+  font-weight:700;text-align:left;padding:0;cursor:pointer}
+body.hide-spoil .spoil:not(.revealed):focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
