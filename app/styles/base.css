@@ -942,6 +942,9 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 @media(min-width:861px){.backtop,body.has-sub .backtop,body.has-sub2 .backtop{bottom:24px}}
 
 /* 頁尾目錄 */
+.footmeta{margin:14px 0 0;font-family:var(--mono);font-size:13px;color:var(--mut);letter-spacing:.04em}
+.footbrand{color:var(--acc);font-weight:700;letter-spacing:.18em}
+.footmeta time{color:var(--ink)}
 .footnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .footnav button{background:var(--chip);border:1px solid var(--line);color:var(--ink);
   clip-path:var(--cut-sm);min-height:40px;padding:8px 15px;font-size:14px;font-weight:700}
