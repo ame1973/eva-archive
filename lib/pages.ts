@@ -35,8 +35,60 @@ export interface PageContent {
   html: string;
 }
 
+/** Wrap card titles in links to their independent detail pages
+ *  (build-time, so crawlers and no-JS readers get them too). */
+function linkifyTitles(view: string, html: string): string {
+  switch (view) {
+    case 'home':
+      return html.replace(
+        /<h3>(<span data-i18n="nw\.r\.([a-z0-9-]+)\.t">)/g,
+        '<h3><a class="cardtitlelink" href="/news/$2/">$1',
+      ).replace(
+        /(<span data-i18n="nw\.r\.[a-z0-9-]+\.t">[^<]*<\/span>)<\/h3>/g,
+        '$1</a></h3>',
+      );
+    case 'codex':
+      return html.replace(
+        /<h3>(<span data-i18n="cx\.([a-z0-9-]+)\.name">)/g,
+        '<h3><a class="cardtitlelink" href="/codex/$2/">$1',
+      ).replace(
+        /(<span data-i18n="cx\.[a-z0-9-]+\.name">[^<]*<\/span>)<\/h3>/g,
+        '$1</a></h3>',
+      );
+    case 'impact':
+      return html.replace(
+        /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
+        '<h3><a class="cardtitlelink" href="/impact/$2/">$1',
+      ).replace(
+        /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>)<\/h3>/g,
+        '$1</a></h3>',
+      );
+    case 'people':
+      return html.replace(
+        'style="font-size:20px;',
+        'style="font-size:calc(20px*var(--fscale,1));',
+      ).replace(
+        /<h3>(<span data-i18n="pp\.([a-z]+)\.name">)/g,
+        '<h3><a class="cardtitlelink" href="/people/$2/">$1',
+      ).replace(
+        /(<span data-i18n="pp\.[a-z]+\.name">[^<]*<\/span>)<\/h3>/g,
+        '$1</a></h3>',
+      );
+    case 'scenes':
+      return html.replace(
+        /<p class="src">(<span data-i18n="(sc\d+)\.src">)/g,
+        '<p class="src"><a class="cardtitlelink" href="/scenes/$2/">$1',
+      ).replace(
+        /(<span data-i18n="sc\d+\.src">[^<]*<\/span>)<\/p>/g,
+        '$1</a></p>',
+      );
+    default:
+      return html;
+  }
+}
+
 const PAGES: Record<string, () => PageContent> = {
-  home: () => ({ html: home }),
+  home: () => ({ html: linkifyTitles('home', home) }),
   about: () => ({ html: about }),
   news: () => ({ html: newsPageHtml(newsSkeleton) }),
   bookmarks: () => ({ html: bookmarks }),
@@ -45,9 +97,9 @@ const PAGES: Record<string, () => PageContent> = {
   episodes: () => ({ html: episodes }),
   rebuild: () => ({ html: rebuild }),
   watch: () => ({ html: watch }),
-  codex: () => ({ html: codex }),
-  people: () => ({ html: people }),
-  scenes: () => ({ html: scenes }),
+  codex: () => ({ html: linkifyTitles('codex', codex) }),
+  people: () => ({ html: linkifyTitles('people', people) }),
+  scenes: () => ({ html: linkifyTitles('scenes', scenes) }),
   music: () => ({ html: music }),
   quiz: () => ({ html: quiz }),
   analysis: () => ({ html: analysis }),
@@ -55,7 +107,7 @@ const PAGES: Record<string, () => PageContent> = {
   pilgrimage: () => ({ html: pilgrimage }),
   anno: () => ({ html: anno }),
   manga: () => ({ html: manga }),
-  impact: () => ({ html: impact }),
+  impact: () => ({ html: linkifyTitles('impact', impact) }),
   behind: () => ({ html: behind }),
   sources: () => ({ html: sources }),
 };

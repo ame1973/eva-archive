@@ -231,19 +231,44 @@ y += 24;
 }
 
 
-/* dialogue quote, prominent (famous scenes) */
+/* dialogue quote: same title-card div as the original scene card
+   (black block, white serif 900 centred, translation in orange) */
 if (d.quote) {
-ctx.fillStyle = '#9be15d';
-ctx.font = font(700, 64);
-for (const part of d.quote.split('\n')) {
-for (const line of wrap(ctx, part, W - 128, 3)) {
-if (y > H - 300) break;
-ctx.fillText(line, 64, y);
-y += 82;
+const serif = (px: number) =>
+`900 ${px}px "Noto Serif TC","Noto Serif JP","Noto Serif KR","Songti TC","Hiragino Mincho ProN",serif`;
+const parts = d.quote.split('\n').filter(Boolean);
+ctx.font = serif(62);
+const jpLines = parts[0] ? wrap(ctx, parts[0], W - 224, 3) : [];
+ctx.font = font(700, 40);
+const zhLines = parts[1] ? wrap(ctx, parts[1], W - 224, 2) : [];
+const boxH =
+48 + jpLines.length * 84 + (zhLines.length ? 18 + zhLines.length * 56 : 0) + 40;
+ctx.fillStyle = '#000000';
+ctx.fillRect(64, y, W - 128, boxH);
+ctx.strokeStyle = '#221f19';
+ctx.lineWidth = 2;
+ctx.strokeRect(64, y, W - 128, boxH);
+ctx.textAlign = 'center';
+let qy = y + 48;
+ctx.fillStyle = '#ffffff';
+ctx.font = serif(62);
+for (const line of jpLines) {
+qy += 62;
+ctx.fillText(line, W / 2, qy);
+qy += 22;
 }
-y += 6;
+if (zhLines.length) {
+qy += 18;
+ctx.fillStyle = '#ff7b00';
+ctx.font = font(700, 40);
+for (const line of zhLines) {
+qy += 40;
+ctx.fillText(line, W / 2, qy);
+qy += 16;
 }
-y += 18;
+}
+ctx.textAlign = 'left';
+y += boxH + 40;
 }
 
 /* title */

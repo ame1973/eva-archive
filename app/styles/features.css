@@ -26,3 +26,212 @@
 .shareignote{color:var(--mut);font-size:12.5px;line-height:1.5;margin:10px 0 0}
 .detailback{margin:18px 0 14px}
 .detailcard .card,.detailcard .cx,.detailcard .scene{max-width:760px}
+
+/* Card titles link to independent detail pages */
+.cardtitlelink{color:inherit;text-decoration:none}
+.cardtitlelink:hover,.cardtitlelink:focus-visible{color:var(--acc);text-decoration:underline;text-underline-offset:4px}
+.scene .src .cardtitlelink:hover{color:var(--amber)}
+/* Scene detail: dialogue keeps the original title-card div/font
+   (black block, white serif) even outside the scenes grid */
+.detailcard .scene blockquote{margin:0;background:#000;border:1px solid #221f19;padding:20px 16px;font-family:var(--serif);font-size:calc(21px*var(--fscale,1));line-height:1.6;font-weight:900;letter-spacing:.05em;text-align:center;color:#fff}
+.detailcard .scene .zh{color:var(--acc);font-weight:700;text-align:center;margin:10px 0 8px}
+.detailcard .scene .src{color:var(--acc2);font-family:var(--mono);font-size:calc(13px*var(--fscale,1));font-weight:700;letter-spacing:.08em;text-align:center;margin:0 0 10px}
+
+/* Global font-size scaling: every fixed font-size (incl. nav/header/modal) scales with --fscale */
+body{font-size:calc((16px)*var(--fscale,1))}
+nav.mainnav .row button{font-size:calc((13px)*var(--fscale,1))}
+nav.mainnav .subrow button{font-size:calc((14px)*var(--fscale,1))}
+@media(max-width:860px){
+nav.mainnav .subrow button{font-size:calc((13.5px)*var(--fscale,1))}
+body.has-sub5 nav.mainnav .subrow button{font-size:calc((13px)*var(--fscale,1))}
+}
+@media(min-width:861px){
+nav.mainnav .row button{font-size:calc((15.5px)*var(--fscale,1))}
+}
+h1{font-size:calc((clamp(30px,6.5vw,52px))*var(--fscale,1))}
+h2{font-size:calc((clamp(23px,4.5vw,33px))*var(--fscale,1))}
+h3{font-size:calc((19px)*var(--fscale,1))}
+.tag{font-size:calc((13px)*var(--fscale,1))}
+.big{font-size:calc((clamp(18px,3.4vw,24px))*var(--fscale,1))}
+figcaption{font-size:calc((13.5px)*var(--fscale,1))}
+.seg button{font-size:calc((15px)*var(--fscale,1))}
+.hero .sysline{font-size:calc((12.5px)*var(--fscale,1))}
+.hero .vert{font-size:calc((15px)*var(--fscale,1))}
+@media(max-width:640px){
+.hero .vert{font-size:calc((13px)*var(--fscale,1))}
+.hero .sysline{font-size:calc((10.5px)*var(--fscale,1))}
+}
+.stat b{font-size:calc((27px)*var(--fscale,1))}
+.stat span{font-size:calc((13.5px)*var(--fscale,1))}
+.entry p{font-size:calc((15px)*var(--fscale,1))}
+.entry .go{font-size:calc((24px)*var(--fscale,1))}
+details.chapter summary .sub{font-size:calc((13px)*var(--fscale,1))}
+details.chapter summary .t,details.ep summary .t{font-size:calc((18px)*var(--fscale,1))}
+details.ep summary .t{font-size:calc((17px)*var(--fscale,1))}
+details.chapter summary .chev,details.ep summary .chev{font-size:calc((20px)*var(--fscale,1))}
+details.ep .no{font-size:calc((14px)*var(--fscale,1))}
+details.ep .no small{font-size:calc((11px)*var(--fscale,1))}
+.chips button{font-size:calc((13.5px)*var(--fscale,1))}
+.person h3{font-size:calc((26px)*var(--fscale,1))}
+.person .role{font-size:calc((13.5px)*var(--fscale,1))}
+.tl .yr{font-size:calc((16px)*var(--fscale,1))}
+.tl .epref{font-size:calc((12.5px)*var(--fscale,1))}
+.tl .src{font-size:calc((12.5px)*var(--fscale,1))}
+.term h3{font-size:calc((18px)*var(--fscale,1))}
+@media(max-width:700px){
+td:first-child{font-size:calc((18px)*var(--fscale,1))}
+}
+footer{font-size:calc((13.5px)*var(--fscale,1))}
+.sitepanel h2{font-size:calc((clamp(19px,3vw,23px))*var(--fscale,1))}
+.nervlabel{font-size:calc((19px)*var(--fscale,1))}
+.searchbox input{font-size:calc((16px)*var(--fscale,1))}
+.spoilbtn{font-size:calc((14px)*var(--fscale,1))}
+.results button{font-size:calc((15px)*var(--fscale,1))}
+.results .cat{font-size:calc((12.5px)*var(--fscale,1))}
+.results .snip{font-size:calc((13.5px)*var(--fscale,1))}
+@media(max-width:560px){
+.searchbox input{font-size:calc((15px)*var(--fscale,1))}
+.spoilbtn{font-size:calc((13px)*var(--fscale,1))}
+}
+.cx h3{font-size:calc((21px)*var(--fscale,1))}
+.cx .meta{font-size:calc((13.5px)*var(--fscale,1))}
+.gnode text{font-size:calc((15px)*var(--fscale,1))}
+.gedge text{font-size:calc((10.5px)*var(--fscale,1))}
+.ginfo li button{font-size:calc((15px)*var(--fscale,1))}
+.ginfo .go-person{font-size:calc((15px)*var(--fscale,1))}
+.filterlabel{font-size:calc((13px)*var(--fscale,1))}
+.seg.tight button{font-size:calc((14px)*var(--fscale,1))}
+.countline{font-size:calc((14px)*var(--fscale,1))}
+.scene .src{font-size:calc((13px)*var(--fscale,1))}
+.scene blockquote{font-size:calc((21px)*var(--fscale,1))}
+.copybtn{font-size:calc((13.5px)*var(--fscale,1))}
+.track h3{font-size:calc((20px)*var(--fscale,1))}
+.track .artist{font-size:calc((14px)*var(--fscale,1))}
+.track .era{font-size:calc((12.5px)*var(--fscale,1))}
+.track dt{font-size:calc((14.5px)*var(--fscale,1))}
+.srclist{font-size:calc((14.5px)*var(--fscale,1))}
+.trivia h3{font-size:calc((19px)*var(--fscale,1))}
+.staff h3{font-size:calc((22px)*var(--fscale,1))}
+.staff .role{font-size:calc((13.5px)*var(--fscale,1))}
+.quizmeta{font-size:calc((13.5px)*var(--fscale,1))}
+.quizq{font-size:calc((clamp(20px,4vw,26px))*var(--fscale,1))}
+.quizopts button{font-size:calc((16px)*var(--fscale,1))}
+.quiznext{font-size:calc((16px)*var(--fscale,1))}
+.quizresult .big-score{font-size:calc((clamp(44px,10vw,68px))*var(--fscale,1))}
+.gotobtn{font-size:calc((15px)*var(--fscale,1))}
+.pill{font-size:calc((12.5px)*var(--fscale,1))}
+.offmeta{font-size:calc((12.5px)*var(--fscale,1))}
+.offbtn{font-size:calc((14.5px)*var(--fscale,1))}
+.offdomain{font-size:calc((12px)*var(--fscale,1))}
+.fontseg button{font-size:calc((14px)*var(--fscale,1))}
+@media(max-width:560px){
+.fontseg button{font-size:calc((13px)*var(--fscale,1))}
+}
+.randompanel .rhead .sys{font-size:calc((13.5px)*var(--fscale,1))}
+.randompanel .rhead .again{font-size:calc((15px)*var(--fscale,1))}
+.randompanel .src{font-size:calc((13px)*var(--fscale,1))}
+.lightbox .lbcount{font-size:calc((14px)*var(--fscale,1))}
+.lightbox .lbhint{font-size:calc((13px)*var(--fscale,1))}
+.lightbox .lbclose{font-size:calc((20px)*var(--fscale,1))}
+.lightbox .lbnav{font-size:calc((26px)*var(--fscale,1))}
+.lightbox .lbcap{font-size:calc((14.5px)*var(--fscale,1))}
+.backtop{font-size:calc((14px)*var(--fscale,1))}
+.langwrap .langlabel{font-size:calc((12px)*var(--fscale,1))}
+.langsel{font-size:calc((15px)*var(--fscale,1))}
+@media(max-width:640px){
+.langsel{font-size:calc((14px)*var(--fscale,1))}
+}
+@media(max-width:860px){
+html[lang="en"] nav.mainnav .row button{font-size:calc((11.5px)*var(--fscale,1))}
+}
+.gallery figcaption{font-size:calc((13px)*var(--fscale,1))}
+.bmbtn{font-size:calc((13.5px)*var(--fscale,1))}
+.bmbtn .star{font-size:calc((15px)*var(--fscale,1))}
+.ep summary .bmbtn{font-size:calc((12.5px)*var(--fscale,1))}
+.bmtoolbar{font-size:calc((14px)*var(--fscale,1))}
+.bmtoolbar .star{font-size:calc((16px)*var(--fscale,1))}
+.bmtoolbar .bmbadge{font-size:calc((12px)*var(--fscale,1))}
+@media(max-width:640px){
+.bmtoolbar{font-size:calc((13px)*var(--fscale,1))}
+}
+.bmgroup{font-size:calc((14px)*var(--fscale,1))}
+.bmitem .kind{font-size:calc((11.5px)*var(--fscale,1))}
+.bmitem h3{font-size:calc((17px)*var(--fscale,1))}
+.bmitem .sub{font-size:calc((13.5px)*var(--fscale,1))}
+.bmitem .acts button{font-size:calc((13px)*var(--fscale,1))}
+.bmempty .star{font-size:calc((34px)*var(--fscale,1))}
+.bmbar .cnt{font-size:calc((13.5px)*var(--fscale,1))}
+.bmbar .clear{font-size:calc((13px)*var(--fscale,1))}
+.filmhead .meta{font-size:calc((13.5px)*var(--fscale,1))}
+@media(max-width:560px){
+.symseg button{font-size:calc((13.5px)*var(--fscale,1))}
+}
+.symtree text.n{font-size:calc((13px)*var(--fscale,1))}
+.symtree text.t{font-size:calc((10.5px)*var(--fscale,1))}
+.symtree figcaption{font-size:calc((13px)*var(--fscale,1))}
+@media(max-width:640px){
+nav.mainnav .subrow button{font-size:calc((12px)*var(--fscale,1))}
+}
+@media(max-width:560px){
+.pilseg button{font-size:calc((13.5px)*var(--fscale,1))}
+}
+.pilnum{font-size:calc((14px)*var(--fscale,1))}
+.pilattr{font-size:calc((12px)*var(--fscale,1))}
+.piljump{font-size:calc((13px)*var(--fscale,1))}
+.pilmap .pin{font-size:calc((14px)*var(--fscale,1))}
+.pilmap .pin--on{font-size:calc((16px)*var(--fscale,1))}
+.newshead{font-size:calc((21px)*var(--fscale,1))}
+.newshead .cnt{font-size:calc((12.5px)*var(--fscale,1))}
+.newspts{font-size:calc((14px)*var(--fscale,1))}
+.newsdate{font-size:calc((12.5px)*var(--fscale,1))}
+.newstag{font-size:calc((12px)*var(--fscale,1))}
+.quizcontrols .lvlabel{font-size:calc((13px)*var(--fscale,1))}
+.shufflebtn{font-size:calc((15px)*var(--fscale,1))}
+.poolinfo{font-size:calc((13px)*var(--fscale,1))}
+.rpbtn{font-size:calc((14.5px)*var(--fscale,1))}
+.rpbtn .flag{font-size:calc((15px)*var(--fscale,1))}
+.rpfield>label,.rpfield>.rplabel{font-size:calc((13px)*var(--fscale,1))}
+.rppanel textarea,.rppanel select{font-size:calc((15.5px)*var(--fscale,1))}
+.rpstatus{font-size:calc((14.5px)*var(--fscale,1))}
+.rpnote{font-size:calc((13.5px)*var(--fscale,1))}
+.rpitem p{font-size:calc((14.5px)*var(--fscale,1))}
+.rpitem .rpmeta{font-size:calc((12.5px)*var(--fscale,1))}
+@media(max-width:860px){
+html[lang="es"] nav.mainnav .row button,html[lang="fr"] nav.mainnav .row button{font-size:calc((10.5px)*var(--fscale,1))}
+html[lang="ko"] nav.mainnav .row button{font-size:calc((11.5px)*var(--fscale,1))}
+nav.mainnav .row button{font-size:calc((12.5px)*var(--fscale,1))}
+html[lang="en"] nav.mainnav .row button,html[lang="ja"] nav.mainnav .row button{font-size:calc((11px)*var(--fscale,1))}
+}
+@media(min-width:641px) and (max-width:860px){
+nav.mainnav .row button{font-size:calc((14px)*var(--fscale,1))}
+}
+@media(min-width:861px){
+nav.mainnav .brandmark{font-size:calc((14px)*var(--fscale,1))}
+nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
+}
+.crumb{font-size:calc((13px)*var(--fscale,1))}
+.pagehead .subrow button{font-size:calc((14.5px)*var(--fscale,1))}
+.dirhead{font-size:calc((14px)*var(--fscale,1))}
+.footnav button{font-size:calc((14px)*var(--fscale,1))}
+.gedge .elabel text{font-size:calc((12.5px)*var(--fscale,1))}
+.regiontag{font-size:calc((12px)*var(--fscale,1))}
+.seg-region button{font-size:calc((14px)*var(--fscale,1))}
+.newsempty{font-size:calc((15px)*var(--fscale,1))}
+.newspager button{font-size:calc((14.5px)*var(--fscale,1))}
+.newspageinfo{font-size:calc((13.5px)*var(--fscale,1))}
+@media(max-width:560px){
+.newspager button{font-size:calc((14px)*var(--fscale,1))}
+}
+@media (max-width:640px){
+.hero .vert{font-size:calc((13px)*var(--fscale,1))}
+}
+@media(max-width:700px){
+.crumb{font-size:calc((12px)*var(--fscale,1))}
+}
+.sitefooter{font-size:calc((14px)*var(--fscale,1))}
+.sharehead-name{font-size:calc((19px)*var(--fscale,1))}
+.sharehead-host{font-size:calc((13px)*var(--fscale,1))}
+.shareclose{font-size:calc((20px)*var(--fscale,1))}
+.sharetext{font-size:calc((14px)*var(--fscale,1))}
+.shareplat{font-size:calc((13px)*var(--fscale,1))}
+.shareignote{font-size:calc((12.5px)*var(--fscale,1))}

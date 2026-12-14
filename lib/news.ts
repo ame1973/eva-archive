@@ -117,7 +117,11 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
   out.push(
     `        <p class="newsmeta">${tags}<span class="newsdate"><span data-i18n="nw.r.${rid}.date">${esc(en('date'))}</span></span></p>`,
   );
-  out.push(`        <h3><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></h3>`);
+  out.push(
+    full
+      ? `        <h3><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></h3>`
+      : `        <h3><a class="cardtitlelink" href="/news/${esc(rid)}/"><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></a></h3>`,
+  );
   if (full) {
     /* Detail page: full detailed summary, paragraph per blank line. */
     out.push(
