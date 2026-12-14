@@ -13,12 +13,13 @@ import { absoluteUrl, LANGUAGES } from './seo';
 import codexHtml from '../content/pages/codex';
 import impactHtml from '../content/pages/impact';
 import scenesHtml from '../content/pages/scenes';
+import peopleHtml from '../content/pages/people';
 import episodesCodex from '../data/i18n/episodes-codex.json';
 import peopleScenes from '../data/i18n/people-scenes.json';
 import scenesDetail from '../data/i18n/scenes-detail.json';
 import impactDict from '../data/i18n/impact.json';
 
-export type DetailSection = 'news' | 'codex' | 'impact' | 'scenes';
+export type DetailSection = 'news' | 'codex' | 'impact' | 'scenes' | 'people';
 
 export interface DetailItem {
   section: DetailSection;
@@ -118,14 +119,14 @@ function newsItem(r: NewsRecord): DetailItem {
     id: r.id,
     path: `/news/${r.id}/`,
     titles: [...r.i18n.t],
-    descs: [...r.i18n.d],
+    descs: [...r.i18n.short],
     image: r.image
       ? r.image.startsWith('assets/')
         ? '/' + r.image
         : r.image
       : null,
     date: r.date,
-    html: newsCardHtml(r),
+    html: newsCardHtml(r, true),
   };
 }
 
@@ -193,11 +194,34 @@ function sceneItems(): DetailItem[] {
   );
 }
 
+function peopleItems(): DetailItem[] {
+  return extractCards(
+    peopleHtml,
+    /<(div)\b[^>]*class="subpanel"[^>]*id="p-[a-z]+"[^>]*>/,
+  ).flatMap((card) => {
+    const idm = card.match(/\bid="p-([a-z]+)"/);
+    if (!idm) return [];
+    const id = idm[1];
+    return [
+      {
+        section: 'people' as const,
+        id,
+        path: `/people/${id}/`,
+        titles: dictText(`pp.${id}.name`),
+        descs: dictText(`pp.${id}.role`).map(stripTags),
+        image: firstImage(card),
+        html: card,
+      },
+    ];
+  });
+}
+
 const ALL: DetailItem[] = [
   ...news.map(newsItem),
   ...codexItems(),
   ...impactItems(),
   ...sceneItems(),
+  ...peopleItems(),
 ];
 
 export function detailItems(section?: DetailSection): DetailItem[] {

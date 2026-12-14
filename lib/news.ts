@@ -4,12 +4,13 @@ import type { LocalizedText } from './i18n';
 import newsSearchIdx from '../data/news-search-idx.json';
 
 /**
- * Latest-news records. Adding news = add a record to
- * data/news-data/YYYY-MM.json (create the file for a new month);
- * cards, pagination counts and the nw.r.* dictionary strings are all
- * derived here at build time. No other code changes — same contract as
- * the original scripts/generate-news.py, which this replaces.
- * Server-only (reads the filesystem); never import from client code.
+ * Latest-news records, one JSON file per item: data/news/<id>.json.
+ * Adding news = add one such file only (fields: id, date, category,
+ * regions, search, image, link, source, i18n{date,t,short,full,d,p1..};
+ * short = brief summary for lists/share, full = detailed translated
+ * summary/key points for the detail page — never a verbatim repost,
+ * always link the original). Cards, pagination and nw.r.* strings
+ * are derived at build time. Server-only; never import client-side.
  */
 export interface NewsRecord {
   id: string;
@@ -23,6 +24,10 @@ export interface NewsRecord {
   i18n: {
     date: LocalizedText;
     t: LocalizedText;
+    /** Brief summary (list cards, share copy, meta description). */
+    short: LocalizedText;
+    /** Detailed translated summary / key points (detail page). */
+    full: LocalizedText;
     d: LocalizedText;
     [key: string]: LocalizedText;
   };
@@ -48,7 +53,7 @@ const REGKEY: Record<string, string> = {
 };
 
 function loadNews(): NewsRecord[] {
-  const dir = path.join(process.cwd(), 'data', 'news-data');
+  const dir = path.join(process.cwd(), 'data', 'news');
   if (!fs.existsSync(dir)) return [];
   const records: NewsRecord[] = [];
   for (const file of fs
@@ -58,10 +63,14 @@ function loadNews(): NewsRecord[] {
     const parsed: unknown = JSON.parse(
       fs.readFileSync(path.join(dir, file), 'utf8'),
     );
-    if (!Array.isArray(parsed)) {
-      throw new Error(`data/news-data/${file} must contain an array of records`);
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+      throw new Error(`data/news/${file} must contain one record object`);
     }
-    records.push(...(parsed as NewsRecord[]));
+    const r = parsed as NewsRecord;
+    if (r.id !== file.replace(/\.json$/, '')) {
+      throw new Error(`data/news/${file}: id must match the file name`);
+    }
+    records.push(r);
   }
   // Same order as the original generator: (date, id) descending.
   return records.sort(
@@ -87,7 +96,7 @@ function esc(x: unknown): string {
 /** Card markup identical to scripts/generate-news.py card() in the
  *  original site, except asset URLs are root-absolute and the card
  *  carries its search-index position. */
-export function newsCardHtml(r: NewsRecord): string {
+export function newsCardHtml(r: NewsRecord, full = false): string {
   const rid = r.id;
   const en = (suf: string): string => (r.i18n[suf] ?? ['', '', '', ''])[3];
   const idx = (newsSearchIdx as Record<string, number>)[rid];
@@ -109,12 +118,21 @@ export function newsCardHtml(r: NewsRecord): string {
     `        <p class="newsmeta">${tags}<span class="newsdate"><span data-i18n="nw.r.${rid}.date">${esc(en('date'))}</span></span></p>`,
   );
   out.push(`        <h3><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></h3>`);
-  out.push(
-    `        <p class="newsbody"><span data-i18n="nw.r.${rid}.d">${esc(en('d'))}</span></p>`,
-  );
-  const pts = Object.keys(r.i18n)
-    .filter((k) => /^p\d+$/.test(k))
-    .sort();
+  if (full) {
+    /* Detail page: full detailed summary, paragraph per blank line. */
+    out.push(
+      `        <p class="newsbody newsfull"><span data-i18n="nw.r.${rid}.full">${esc(en('full')).replace(/\n\n+/g, '<br><br>')}</span></p>`,
+    );
+  } else {
+    out.push(
+      `        <p class="newsbody"><span data-i18n="nw.r.${rid}.short">${esc(en('short'))}</span></p>`,
+    );
+  }
+  const pts = full
+    ? []
+    : Object.keys(r.i18n)
+        .filter((k) => /^p\d+$/.test(k))
+        .sort();
   if (pts.length) {
     const lis = pts
       .map((k) => `<li><span data-i18n="nw.r.${rid}.${k}">${esc(en(k))}</span></li>`)
@@ -133,6 +151,6 @@ export function newsCardHtml(r: NewsRecord): string {
 /** Fill the news page skeleton (content/pages/news.ts) from records. */
 export function newsPageHtml(skeleton: string): string {
   return skeleton
-    .replace('<!--NEWS_CARDS-->', () => '\n' + news.map(newsCardHtml).join('\n') + '\n      ')
+    .replace('<!--NEWS_CARDS-->', () => '\n' + news.map((r) => newsCardHtml(r)).join('\n') + '\n      ')
     .replace('<!--NEWS_TOTAL-->', String(news.length));
 }
