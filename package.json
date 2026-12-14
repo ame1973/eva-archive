@@ -11,6 +11,7 @@
     "predev": "node scripts/generate-news-dict.mjs"
   },
   "dependencies": {
+    "maplibre-gl": "^6.22.0",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
