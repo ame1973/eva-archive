@@ -95,11 +95,13 @@ function extract(card: Element, section: string): ShareData {
 const title =
 clean(card.querySelector('h3')) ||
 clean(card.querySelector('h2')) ||
+clean(card.querySelector('.src')) ||
 'EVA ARCHIVE';
 const paras = Array.from(card.querySelectorAll('p'))
 .map((p) => clean(p))
 .filter((x) => x.length > 20 &&!x.startsWith(title));
-const excerpt = (paras.sort((a, b) => b.length - a.length)[0] || '').slice(0, 220);
+const longest = paras.sort((a, b) => b.length - a.length)[0] || '';
+const excerpt = longest.length > 220 ? longest.slice(0, 220).replace(/\s+\S*$/, '') + '…' : longest;
 const img = card.querySelector('img');
 const quote =
 section === 'scenes'
@@ -141,42 +143,103 @@ im.src = src;
 });
 }
 
+/** Curly apostrophes render with a wide fallback advance in some
+ *  CJK font stacks ("mustn' t"); normalise for canvas text. */
+function canvasText(text: string): string {
+return text.replace(/[‘’]/g, "'").replace(/[“”]/g, '"');
+}
+
 function wrap(
 ctx: CanvasRenderingContext2D,
 text: string,
 maxWidth: number,
 maxLines: number,
 ): string[] {
+/* Word-aware for Latin (keeps "mustn't" whole), char-break for CJK. */
+const tokens = canvasText(text).match(/[A-Za-z0-9]+(?:['-][A-Za-z0-9]+)*|\s+|./gs) || [];
 const lines: string[] = [];
 let line = '';
-for (const ch of text) {
-if (ctx.measureText(line + ch).width > maxWidth && line) {
-lines.push(line);
-line = ch.trimStart();
-if (lines.length === maxLines) break;
+let truncated = false;
+for (const tok of tokens) {
+if (!line && /^\s+$/.test(tok)) continue;
+if (ctx.measureText(line + tok).width > maxWidth && line.trim()) {
+lines.push(line.trimEnd());
+line = /^\s+$/.test(tok) ? '' : tok;
+if (lines.length === maxLines) { truncated = true; break; }
 } else {
-line += ch;
+line += tok;
 }
 }
-if (lines.length < maxLines && line) lines.push(line);
-if (lines.length === maxLines) {
-lines[maxLines - 1] = lines[maxLines - 1].replace(/.$/, '…');
+if (!truncated && line.trim() && lines.length < maxLines) lines.push(line.trim());
+else if (line.trim() && lines.length === maxLines) truncated = true;
+if (truncated && lines.length) {
+let last = lines[lines.length - 1];
+while (last && ctx.measureText(last + '…').width > maxWidth) last = last.slice(0, -1);
+last = last.trimEnd();
+const sp = last.lastIndexOf(' ');
+if (sp > last.length * 0.6) last = last.slice(0, sp);
+lines[lines.length - 1] = last + '…';
 }
 return lines;
 }
 
 async function renderCard(d: ShareData): Promise<Blob | null> {
 const W = 1080;
-const contentImg = d.image? await loadImage(d.image): null;
-/* No content image: shorter card, no empty image space. */
-const H = contentImg? 1350: 920;
+const PAD = 64;
+const FOOTER_H = 176;
+const contentImg = d.image ? await loadImage(d.image) : null;
+const logo = await loadImage('/assets/images/logo.png');
+const font = (w: number, px: number) =>
+`${w} ${px}px "Helvetica Neue",Arial,"Noto Sans TC","Noto Sans JP","Noto Sans KR",system-ui,sans-serif`;
+const serif = (px: number) =>
+`900 ${px}px "Noto Serif TC","Noto Serif JP","Noto Serif KR","Songti TC","Hiragino Mincho ProN",serif`;
+
+/* ---- measure every block first; canvas height adapts so the
+   footer can never overlap title / quote / excerpt ---- */
+const meas = document.createElement('canvas').getContext('2d');
+if (!meas) return null;
+const imgH = contentImg ? (d.quote ? 420 : 500) : 0;
+
+let jpLines: string[] = [];
+let zhLines: string[] = [];
+let quoteBoxH = 0;
+if (d.quote) {
+const parts = d.quote.split('\n').filter(Boolean);
+meas.font = serif(58);
+jpLines = parts[0] ? wrap(meas, parts[0], W - 224, 3) : [];
+meas.font = font(700, 38);
+zhLines = parts[1] ? wrap(meas, parts[1], W - 224, 3) : [];
+quoteBoxH =
+44 + jpLines.length * 80 + (zhLines.length ? 16 + zhLines.length * 54 : 0) + 40;
+}
+
+/* Skip a title that just repeats the brand (header/footer carry it). */
+const showTitle = d.title.trim().toUpperCase() !== 'EVA ARCHIVE';
+const titlePx = d.quote ? 40 : 56;
+meas.font = font(700, titlePx);
+const titleLines = showTitle ? wrap(meas, d.title, W - PAD * 2, 3) : [];
+const titleLH = d.quote ? 54 : 72;
+
+meas.font = font(400, 38);
+const excerptLines = d.excerpt
+? wrap(meas, d.excerpt, W - PAD * 2, d.quote ? 3 : contentImg ? 4 : 7)
+: [];
+
+let contentH = 224; /* header */
+if (contentImg) contentH += imgH + 44;
+else contentH += 20;
+if (quoteBoxH) contentH += quoteBoxH + 40;
+if (titleLines.length) contentH += titleLines.length * titleLH + 14;
+if (excerptLines.length) contentH += excerptLines.length * 54;
+const H = Math.max(contentImg ? 1350 : 920, contentH + 36 + FOOTER_H);
+
 const cv = document.createElement('canvas');
 cv.width = W;
 cv.height = H;
 const ctx = cv.getContext('2d');
 if (!ctx) return null;
-const font = (w: number, px: number) =>
-`${w} ${px}px "Noto Sans TC","Noto Sans JP","Noto Sans KR",system-ui,sans-serif`;
+ctx.textBaseline = 'alphabetic';
+try { (ctx as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = '0px'; } catch { /* older engines */ }
 
 ctx.fillStyle = '#0b0b10';
 ctx.fillRect(0, 0, W, H);
@@ -202,8 +265,8 @@ stripe(0);
 stripe(H - 26);
 
 /* header: logo + site name */
-const logo = await loadImage('/assets/images/logo.png');
-if (logo) ctx.drawImage(logo, 64, 64, 120, 120);
+if (logo) ctx.drawImage(logo, PAD, 64, 120, 120);
+ctx.textAlign = 'left';
 ctx.fillStyle = '#ffffff';
 ctx.font = font(700, 54);
 ctx.fillText('EVA ARCHIVE', 216, 122);
@@ -213,91 +276,83 @@ ctx.fillText(SITE_HOST, 216, 172);
 
 /* content image */
 let y = 224;
-const img = contentImg;
-if (img) {
-const ih = 500;
-const scale = Math.max(W / img.width, ih / img.height);
-const dw = img.width * scale;
-const dh = img.height * scale;
+if (contentImg) {
+const scale = Math.max(W / contentImg.width, imgH / contentImg.height);
+const dw = contentImg.width * scale;
+const dh = contentImg.height * scale;
 ctx.save();
 ctx.beginPath();
-ctx.rect(0, y, W, ih);
+ctx.rect(0, y, W, imgH);
 ctx.clip();
-ctx.drawImage(img, (W - dw) / 2, y + (ih - dh) / 2, dw, dh);
+ctx.drawImage(contentImg, (W - dw) / 2, y + (imgH - dh) / 2, dw, dh);
 ctx.restore();
-y += ih + 48;
+y += imgH + 44;
 } else {
-y += 24;
+y += 20;
 }
-
 
 /* dialogue quote: same title-card div as the original scene card
    (black block, white serif 900 centred, translation in orange) */
-if (d.quote) {
-const serif = (px: number) =>
-`900 ${px}px "Noto Serif TC","Noto Serif JP","Noto Serif KR","Songti TC","Hiragino Mincho ProN",serif`;
-const parts = d.quote.split('\n').filter(Boolean);
-ctx.font = serif(62);
-const jpLines = parts[0] ? wrap(ctx, parts[0], W - 224, 3) : [];
-ctx.font = font(700, 40);
-const zhLines = parts[1] ? wrap(ctx, parts[1], W - 224, 2) : [];
-const boxH =
-48 + jpLines.length * 84 + (zhLines.length ? 18 + zhLines.length * 56 : 0) + 40;
+if (quoteBoxH) {
 ctx.fillStyle = '#000000';
-ctx.fillRect(64, y, W - 128, boxH);
+ctx.fillRect(PAD, y, W - PAD * 2, quoteBoxH);
 ctx.strokeStyle = '#221f19';
 ctx.lineWidth = 2;
-ctx.strokeRect(64, y, W - 128, boxH);
+ctx.strokeRect(PAD, y, W - PAD * 2, quoteBoxH);
 ctx.textAlign = 'center';
-let qy = y + 48;
+let qy = y + 44;
 ctx.fillStyle = '#ffffff';
-ctx.font = serif(62);
+ctx.font = serif(58);
 for (const line of jpLines) {
-qy += 62;
+qy += 58;
 ctx.fillText(line, W / 2, qy);
 qy += 22;
 }
 if (zhLines.length) {
-qy += 18;
+qy += 16;
 ctx.fillStyle = '#ff7b00';
-ctx.font = font(700, 40);
+ctx.font = font(700, 38);
 for (const line of zhLines) {
-qy += 40;
+qy += 38;
 ctx.fillText(line, W / 2, qy);
 qy += 16;
 }
 }
 ctx.textAlign = 'left';
-y += boxH + 40;
+y += quoteBoxH + 40;
 }
 
-/* title */
+/* title (baseline = top of block + font size) */
+if (titleLines.length) {
 ctx.fillStyle = '#ffffff';
-ctx.font = font(700, 58);
-for (const line of wrap(ctx, d.title, W - 128, 3)) {
-ctx.fillText(line, 64, y);
-y += 74;
+ctx.font = font(700, titlePx);
+for (const line of titleLines) {
+ctx.fillText(line, PAD, y + titlePx);
+y += titleLH;
 }
-y += 10;
+y += 14;
+}
 
 /* excerpt */
+if (excerptLines.length) {
 ctx.fillStyle = '#c9c9d4';
 ctx.font = font(400, 38);
-for (const line of wrap(ctx, d.excerpt, W - 128, img? 4: 7)) {
-if (y > H - 210) break;
-ctx.fillText(line, 64, y);
+for (const line of excerptLines) {
+ctx.fillText(line, PAD, y + 38);
 y += 54;
 }
+}
 
-/* footer */
+/* footer: single block, anchored to canvas bottom, clear of content */
+const fy = H - FOOTER_H;
 ctx.fillStyle = '#e60012';
-ctx.fillRect(64, H - 176, W - 128, 4);
+ctx.fillRect(PAD, fy, W - PAD * 2, 4);
 ctx.fillStyle = '#ffffff';
 ctx.font = font(700, 40);
-ctx.fillText(SITE_HOST, 64, H - 116);
+ctx.fillText(SITE_HOST, PAD, fy + 62);
 ctx.fillStyle = '#9a9aa8';
 ctx.font = font(400, 30);
-ctx.fillText('EVA ARCHIVE', 64, H - 66);
+ctx.fillText('EVA ARCHIVE', PAD, fy + 112);
 
 return new Promise((resolve) => cv.toBlob(resolve, 'image/png'));
 }
