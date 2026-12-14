@@ -85,6 +85,8 @@ export function initGraph(): () => void {
   const svg = document.getElementById('relgraph') as unknown as SVGSVGElement | null;
   const ginfo = document.getElementById('ginfo');
   if (!svg || !ginfo) return () => {};
+  svg.setAttribute('role', 'group');
+  svg.setAttribute('aria-label', t('ui.graphLabel'));
   let edgeEls: EdgeEls[] = [];
   let nodeEls: Record<string, SVGGElement> = {};
 

@@ -74,13 +74,13 @@ export function initQuiz(): () => void {
   function updateQuizControls(): void {
     document.querySelectorAll('.seg button[data-quizcat]').forEach((b) => {
       b.setAttribute(
-        'aria-selected',
+        'aria-pressed',
         b.getAttribute('data-quizcat') === quizCat ? 'true' : 'false',
       );
     });
     document.querySelectorAll('.seg button[data-quizlv]').forEach((b) => {
       b.setAttribute(
-        'aria-selected',
+        'aria-pressed',
         parseInt(b.getAttribute('data-quizlv')!, 10) === quizLv ? 'true' : 'false',
       );
     });
