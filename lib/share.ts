@@ -56,6 +56,16 @@ tagline: [
 via: [
 '來自', '來自', '来自', 'From', '出典', '출처', 'Desde', 'Depuis',
 ],
+igNote: [
+'Instagram 無網頁分享連結：手機撳 Instagram 會開系統分享揀 IG 附圖；桌面請下載圖片再上傳，文案可複製貼上。',
+'Instagram 無網頁分享連結：手機撳 Instagram 會開系統分享揀 IG 附圖；桌面請下載圖片再上傳，文案可複製貼上。',
+'Instagram 无网页分享链接：手机点 Instagram 会打开系统分享选 IG 附图；桌面请下载图片再上传，文案可复制粘贴。',
+'Instagram has no web share link: on mobile, tap Instagram to share the image via the system sheet; on desktop, download the image and upload it, then paste the copied caption.',
+'InstagramにはWeb共有リンクがありません。モバイルではInstagramを押してシステム共有から画像を送り、デスクトップでは画像を保存してアップロードし、コピーした文面を貼ってください。',
+'Instagram은 웹 공유 링크가 없습니다. 모바일에서는 Instagram을 눌러 시스템 공유로 이미지를 보내고, 데스크톱에서는 이미지를 다운로드해 업로드한 뒤 복사한 문구를 붙여넣으세요.',
+'Instagram no tiene enlace web para compartir: en móvil toca Instagram para enviar la imagen con la hoja del sistema; en escritorio descarga la imagen, súbela y pega el texto copiado.',
+"Instagram n'a pas de lien de partage web : sur mobile, touchez Instagram pour envoyer l'image via le partage système ; sur ordinateur, téléchargez l'image, publiez-la et collez le texte copié.",
+],
 section: {
 news: ['最新消息', '最新消息', '最新消息', 'Latest news', '最新情報', '최신 소식', 'Noticias', 'Actualités'],
 codex: ['圖鑑', '圖鑑', '图鉴', 'Atlas', '図鑑', '도감', 'Atlas', 'Atlas'],
@@ -270,6 +280,9 @@ modal.innerHTML =
 '<button class="shareclose" aria-label="' + s(STR.close) + '">×</button>' +
 '<div class="sharepreview"><p class="sharegen">' + s(STR.generating) + '</p></div>' +
 '<textarea class="sharetext" readonly rows="6"></textarea>' +
+'<div class="shareplatforms">' +
+['WhatsApp','Facebook','X','Threads','Telegram','LINE','Instagram'].map((n)=>'<button class="shareplat" data-plat="'+n+'">'+n+'</button>').join('') +
+'</div><p class="shareignote">' + s(STR.igNote) + '</p>' +
 '<div class="shareactions">' +
 '<button class="offbtn primary" data-act="share">' + s(STR.share) + '</button>' +
 '<button class="offbtn" data-act="download">' + s(STR.download) + '</button>' +
@@ -296,6 +309,38 @@ prev.appendChild(im);
 file = new File([blob], 'eva-archive-share.png', { type: 'image/png'});
 }
 
+modal.querySelectorAll('.shareplat').forEach((b) => {
+b.addEventListener('click', async () => {
+const plat = b.getAttribute('data-plat');
+const enc = encodeURIComponent;
+const urls: Record<string, string> = {
+WhatsApp: 'https://wa.me/?text=' + enc(text),
+Facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + enc(d.url) + '&quote=' + enc(text),
+X: 'https://twitter.com/intent/tweet?text=' + enc(text),
+Threads: 'https://www.threads.net/intent/post?text=' + enc(text),
+Telegram: 'https://t.me/share/url?url=' + enc(d.url) + '&text=' + enc(text),
+LINE: 'https://social-plugins.line.me/lineit/share?url=' + enc(d.url) + '&text=' + enc(text),
+};
+if (plat === 'Instagram') {
+const nav = navigator as Navigator & { canShare?: (x: { files?: File[] }) => boolean };
+try {
+if (file && nav.canShare?.({ files: [file] })) {
+await nav.share({ title: d.title, text, files: [file] });
+return;
+}
+} catch { return; }
+await navigator.clipboard.writeText(text).catch(() => undefined);
+if (blob) {
+const a = document.createElement('a');
+a.href = URL.createObjectURL(blob);
+a.download = 'eva-archive-share.png';
+a.click();
+}
+return;
+}
+if (plat && urls[plat]) window.open(urls[plat], '_blank', 'noopener,width=640,height=640');
+});
+});
 modal.querySelector('[data-act="download"]')!.addEventListener('click', () => {
 if (!blob) return;
 const a = document.createElement('a');
