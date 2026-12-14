@@ -744,6 +744,8 @@ img{height:auto}
   transform:rotate(-45deg);background:var(--acc);color:#000;font-family:var(--mono);font-weight:700;font-size:14px;
   border:2px solid #000;box-shadow:0 2px 8px rgba(0,0,0,.55);cursor:pointer}
 .pilmap .pin--on{background:var(--acc2);width:34px;height:34px;font-size:16px}
+.pilmap .pilpin{background:none;border:0;padding:0;line-height:0}
+.pilmap .pin>span{transform:rotate(45deg)}
 
 /* ---------- 最新消息 / 糾錯回報 / 測驗擴充 ---------- */
 .newshead{font-family:var(--serif);font-weight:900;letter-spacing:.04em;font-size:21px;margin:26px 0 4px;display:flex;align-items:center;gap:12px;color:var(--ink)}

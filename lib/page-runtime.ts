@@ -55,7 +55,6 @@ let newsPage = 1;
 let lastRandom = -1;
 let randomBusy = false;
 let sceneBag: number[] = [];
-let pilgrimageMounts = 0;
 
 const NEWS_PER_PAGE = 10;
 const BM_KEY = 'eva-bookmarks-v1';
@@ -970,21 +969,44 @@ export function initPageRuntime(
   /* Bookmarks (buttons on people/scenes/episodes, list on bookmarks) */
   initBookmarks(disposers);
 
-  /* Pilgrimage map: bundled runtime carried over verbatim
-     (public/pilgrimage-map.js); it wires the legend rows and mounts
-     the interactive map, keeping the static image as fallback. */
+  /* Pilgrimage map: MapLibre GL JS 6.x from npm, code-split and
+     loaded only on this view (lib/pilgrimage-map.ts); it wires the
+     legend rows and mounts the interactive map, keeping the static
+     image + legend list as fallback. */
   if (view === 'pilgrimage') {
-    const w = window as unknown as Record<string, unknown>;
-    w.EVA_PLACES = placesData;
-    w.__evaShow = (v: string, sub: string | null) => {
-      if (v === eva.view && sub) activateSub(sub);
-      else eva.navigate(v, sub, { keepScroll: true });
+    let disposeMap: (() => void) | null = null;
+    let cancelled = false;
+    const jumpToCard = (row: HTMLElement) => {
+      const seg = row.getAttribute('data-pil-seg');
+      const card = document.getElementById(
+        row.getAttribute('data-pil-card') || '',
+      );
+      if (seg) activateSub(seg);
+      if (card) {
+        setTimeout(() => {
+          card.scrollIntoView({ block: 'center' });
+          card.classList.remove('bm-flash');
+          void card.offsetWidth;
+          card.classList.add('bm-flash');
+          setTimeout(() => card.classList.remove('bm-flash'), 1800);
+        }, 60);
+      }
     };
-    pilgrimageMounts++;
-    const script = document.createElement('script');
-    script.src = '/pilgrimage-map.js?mount=' + pilgrimageMounts;
-    document.body.appendChild(script);
-    disposers.push(() => script.remove());
+    import('./pilgrimage-map')
+      .then((mod) => {
+        if (cancelled) return;
+        disposeMap = mod.mountPilgrimageMap(
+          placesData as never,
+          jumpToCard,
+        );
+      })
+      .catch(() => {
+        /* static image + legend list remain as fallback */
+      });
+    disposers.push(() => {
+      cancelled = true;
+      disposeMap?.();
+    });
   }
 
   /* Language-change refresh for dynamic regions on this page */
