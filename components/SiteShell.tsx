@@ -210,6 +210,7 @@ export default function SiteShell({
     'all',
   );
   const [searchCat, setSearchCat] = useState('all');
+  const [toolsOpen, setToolsOpen] = useState(false);
   const [lightbox, setLightbox] = useState<LightboxState | null>(null);
   const [backTopVisible, setBackTopVisible] = useState(false);
   const prevLang = useRef<Lang | null>(null);
@@ -307,6 +308,7 @@ export default function SiteShell({
   /* Keep language in step with the URL on back/forward navigation
      between locale URLs (unprefixed = English). */
   useEffect(() => {
+    setToolsOpen(false);
     const urlLang = splitLocalePath(pathname ?? '/').lang ?? 'en';
     if (urlLang !== langRef.current) setLang(urlLang);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -838,6 +840,22 @@ export default function SiteShell({
               }}
             />
           </label>
+          {/* Mobile only: secondary controls fold behind this toggle
+              so the header stays one row (logo + search + tools).
+              On desktop the toggle is hidden and .toolpanel is
+              display:contents, leaving the toolbar unchanged. */}
+          <button
+            type="button"
+            className="toolstoggle"
+            aria-expanded={toolsOpen}
+            aria-controls="toolPanel"
+            onClick={() => setToolsOpen((open) => !open)}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2.2" /><circle cx="10" cy="17" r="2.2" /></svg>
+            <span data-i18n="ui.tools">{t('ui.tools')}</span>
+            <span className="chev" aria-hidden="true">▾</span>
+          </button>
+          <div className="toolpanel" id="toolPanel" data-open={toolsOpen}>
           <button
             className="spoilbtn"
             id="spoilToggle"
@@ -904,6 +922,7 @@ export default function SiteShell({
             <span className="flag" aria-hidden="true">⚑</span>
             <span data-i18n="rp.toolbar">{t('rp.toolbar')}</span>
           </button>
+          </div>
           <div className="results" id="results" hidden={!resultsOpen}>
             {!q ? (
               <div className="hotkeys">
