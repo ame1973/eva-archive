@@ -133,7 +133,13 @@ function newsSearchEntry(r) {
 
 const indexPath = path.join(root, 'public', 'search-index.json');
 const mapPath = path.join(root, 'data', 'news-search-idx.json');
-const index = JSON.parse(fs.readFileSync(indexPath, 'utf8'));
+/* Reconstruct from the tracked non-news base entries (with their
+   stable positions); the full index itself is generated/gitignored. */
+const base = JSON.parse(
+  fs.readFileSync(path.join(root, 'data', 'search-base.json'), 'utf8'),
+);
+const index = [];
+for (const { pos, entry } of base) index[pos] = entry;
 const positions = JSON.parse(fs.readFileSync(mapPath, 'utf8'));
 const recordIds = new Set(records.map((r) => r.id));
 let appended = 0;
@@ -141,7 +147,7 @@ let appended = 0;
 for (const r of records) {
   const entry = newsSearchEntry(r);
   const pos = positions[r.id];
-  if (pos != null && index[pos] && index[pos].view === 'news') {
+  if (pos != null && (!index[pos] || index[pos].view === 'news')) {
     index[pos] = entry;
   } else {
     positions[r.id] = index.length;
@@ -166,6 +172,16 @@ for (const [id, pos] of Object.entries(positions)) {
   delete positions[id];
 }
 
+for (let i = 0; i < index.length; i++) {
+  if (!index[i]) {
+    index[i] = {
+      view: 'news', sub: null, cat: 'cat.news', details: false,
+      type: 'news', removed: true,
+      title: ['', '', '', '', '', '', '', ''],
+      text: ['', '', '', '', '', '', '', ''],
+    };
+  }
+}
 fs.writeFileSync(indexPath, JSON.stringify(index) + '\n');
 fs.writeFileSync(mapPath, JSON.stringify(positions) + '\n');
 console.log(
