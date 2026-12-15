@@ -192,14 +192,10 @@ export function pageMetadata(
   const name = m.name ? pickLang(m.name, lang) : null;
   const title = name ? name + (lang === 'en' ? ' | ' : '｜') + site : site;
   const desc = pickLang(m.desc, lang);
-  // Homepage share image is the logo-based OG card in the route's
-  // language (English on the unprefixed route), not the cover art.
-  const img =
-    view === 'home'
-      ? `/assets/images/og-${lang}.png`
-      : m.img.startsWith('assets/')
-        ? '/' + m.img
-        : m.img;
+  // Every section page shares with the designed brand OG card in
+  // the route's language (English on the unprefixed route).
+  // Detail pages keep their own item image (lib/details.ts).
+  const img = `/assets/images/og-${lang}.png`;
   const unprefixedCanonical = canonicalPath ?? routePath(view);
   const canonical = localizedPath(unprefixedCanonical, lang);
   return {
@@ -242,12 +238,7 @@ export function pageJsonLdFor(
   lang: Lang = DEFAULT_LANG,
 ): object {
   const m = PAGE_META[view] ?? PAGE_META.home;
-  const img =
-    view === 'home'
-      ? `/assets/images/og-${lang}.png`
-      : m.img.startsWith('assets/')
-        ? '/' + m.img
-        : m.img;
+  const img = `/assets/images/og-${lang}.png`;
   return pageJsonLd({
     view,
     name: m.name ? pickLang(m.name, lang) : siteName(lang),
