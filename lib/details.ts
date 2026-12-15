@@ -23,6 +23,7 @@ import {
 import pageMeta from '../data/page-meta.json';
 import codexHtml from '../content/pages/codex';
 import impactHtml from '../content/pages/impact';
+import collabHtml from '../content/pages/collab';
 import scenesHtml from '../content/pages/scenes';
 import peopleHtml from '../content/pages/people';
 import episodesCodex from '../data/i18n/episodes-codex.json';
@@ -30,7 +31,13 @@ import peopleScenes from '../data/i18n/people-scenes.json';
 import scenesDetail from '../data/i18n/scenes-detail.json';
 import impactDict from '../data/i18n/impact.json';
 
-export type DetailSection = 'news' | 'codex' | 'impact' | 'scenes' | 'people';
+export type DetailSection =
+  | 'news'
+  | 'codex'
+  | 'impact'
+  | 'collab'
+  | 'scenes'
+  | 'people';
 
 export interface DetailItem {
   section: DetailSection;
@@ -184,6 +191,28 @@ function impactItems(): DetailItem[] {
   });
 }
 
+function collabItems(): DetailItem[] {
+  return extractCards(
+    collabHtml,
+    /<(div)\b[^>]*class="[^"]*\bcollabcard\b[^"]*"[^>]*>/,
+  ).flatMap((card) => {
+    const km = card.match(/data-i18n="im\.([a-z]+\d+)\.t"/);
+    if (!km) return [];
+    const id = km[1];
+    return [
+      {
+        section: 'collab' as const,
+        id,
+        path: `/collab/${id}/`,
+        titles: dictText(`im.${id}.t`),
+        descs: dictText(`im.${id}.p`).map(stripTags),
+        image: firstImage(card),
+        html: card,
+      },
+    ];
+  });
+}
+
 function sceneItems(): DetailItem[] {
   return extractCards(scenesHtml, /<(article)\b[^>]*class="scene"[^>]*>/).flatMap(
     (card) => {
@@ -231,6 +260,7 @@ const ALL: DetailItem[] = [
   ...news.map(newsItem),
   ...codexItems(),
   ...impactItems(),
+  ...collabItems(),
   ...sceneItems(),
   ...peopleItems(),
 ];

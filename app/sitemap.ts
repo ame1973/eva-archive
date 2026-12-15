@@ -25,6 +25,7 @@ const PRIORITY: Record<string, number> = {
   people: 0.8,
   scenes: 0.8,
   impact: 0.8,
+  collab: 0.8,
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

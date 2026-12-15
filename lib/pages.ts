@@ -43,6 +43,7 @@ import pilgrimage from '../content/pages/pilgrimage';
 import anno from '../content/pages/anno';
 import manga from '../content/pages/manga';
 import impact from '../content/pages/impact';
+import collab from '../content/pages/collab';
 import behind from '../content/pages/behind';
 import sources from '../content/pages/sources';
 
@@ -74,6 +75,14 @@ function linkifyTitles(view: string, html: string): string {
       return html.replace(
         /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
         '<h3><a class="cardtitlelink" href="/impact/$2/">$1',
+      ).replace(
+        /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>)<\/h3>/g,
+        '$1</a></h3>',
+      );
+    case 'collab':
+      return html.replace(
+        /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
+        '<h3><a class="cardtitlelink" href="/collab/$2/">$1',
       ).replace(
         /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>)<\/h3>/g,
         '$1</a></h3>',
@@ -123,6 +132,7 @@ const PAGES: Record<string, () => PageContent> = {
   anno: () => ({ html: anno }),
   manga: () => ({ html: manga }),
   impact: () => ({ html: linkifyTitles('impact', impact) }),
+  collab: () => ({ html: linkifyTitles('collab', collab) }),
   behind: () => ({ html: behind }),
   sources: () => ({ html: sources }),
 };

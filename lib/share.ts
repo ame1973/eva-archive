@@ -79,6 +79,10 @@ if (section === 'codex' && card.id.startsWith('cx-'))
 return `/codex/${card.id.slice(3)}/`;
 const keyed = card.querySelector('[data-i18n]');
 const key = keyed?.getAttribute('data-i18n') ?? '';
+if (section === 'collab') {
+const m = key.match(/^im\.([a-z]+\d+)\.t$/);
+if (m) return `/collab/${m[1]}/`;
+}
 if (section === 'impact') {
 const m = key.match(/^im\.([a-z]+\d+)\.t$/);
 if (m) return `/impact/${m[1]}/`;
@@ -493,6 +497,7 @@ await navigator.clipboard.writeText(text).catch(() => undefined);
 const TARGETS: [string, string][] = [
 ['.newscard', 'news'],
 ['#codexgrid .cx', 'codex'],
+['#view-collab .impactcard', 'collab'],
 ['.impactcard', 'impact'],
 ['#scenegrid .scene', 'scenes'],
 ['#view-people .subpanel', 'people'],
