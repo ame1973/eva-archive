@@ -1,9 +1,24 @@
 /* features styles are included in base.css. */
 
-/* Share feature (lib/share.ts) — NERV terminal style */
-.sharebtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;margin:12px 0 2px;padding:7px 16px;border:1px solid var(--acc);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(14px*var(--fscale,1));letter-spacing:.14em;clip-path:var(--cut-sm);cursor:pointer}
-.sharebtn:hover,.sharebtn:focus-visible{background:var(--acc);color:#000}
-.sharebtn-about{margin:6px 0 18px}
+/* Share feature (lib/share.ts) — one small, discreet button style
+   site-wide (news/codex/impact/collab/scenes/people/about/quiz and
+   detail pages), sitting in the card footer: right-aligned under
+   the source row, inside the card's padding, never stretched to
+   card width or flush with the card edge. */
+.sharebtn{display:inline-flex;align-items:center;gap:6px;align-self:flex-end;min-height:32px;margin:10px 0 0;padding:4px 11px;border:1px solid var(--acc);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(12px*var(--fscale,1));letter-spacing:.1em;clip-path:var(--cut-sm);cursor:pointer;opacity:.8}
+.sharebtn:hover,.sharebtn:focus-visible{background:var(--acc);color:#000;opacity:1}
+.sharebtn-about{margin:2px 0 18px}
+/* Scene cards: button inside the padded .in block, right-aligned.
+   Codex cards: .in scrolls internally, so the button is a card
+   footer below it, inset by the card padding. People: right-
+   aligned footer under the person card (its .in also scrolls). */
+.scene .in>.sharebtn{display:flex;width:fit-content;margin-left:auto}
+.cx>.sharebtn{margin:10px 18px 16px}
+#view-people .subpanel>.sharebtn{display:flex;width:fit-content;margin-left:auto}
+/* Impact/collab detail pages: single card, same footer alignment. */
+.impactcard{display:flex;flex-direction:column}
+.quizresult .quiznext{vertical-align:middle}
+.quizresult .sharebtn{margin:14px 0 0 8px;vertical-align:middle}
 .sharemodal{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.82)}
 .sharebox{position:relative;width:min(480px,100%);max-height:92dvh;overflow:auto;background:#0a0a0c;color:var(--ink);padding:0 18px 18px;border:1px solid var(--acc-dim);clip-path:var(--cut);box-shadow:0 18px 60px rgba(0,0,0,.7)}
 .sharebox::before{content:"";display:block;height:8px;margin:0 -18px 14px;background:var(--stripe)}
@@ -248,8 +263,10 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .synlabel{color:var(--amber);font-family:var(--mono);font-weight:700;font-size:calc(13px*var(--fscale,1));letter-spacing:.12em;padding-top:3px;white-space:nowrap}
 .synseg:last-child .synlabel{color:var(--acc2)}
 .syntext{color:var(--ink)}
-.sharebtn-sm{align-self:flex-end;min-height:30px;margin:10px 0 0;padding:3px 10px;font-size:calc(12px*var(--fscale,1));letter-spacing:.1em;opacity:.75}
-.sharebtn-sm:hover,.sharebtn-sm:focus-visible{opacity:1}
+/* Same small share button as everywhere else, pinned to the card
+   bottom so equal-height summary cards align their buttons. */
+.synthcard>p:not(.org){margin-bottom:10px}
+.synthcard>.sharebtn{margin-top:auto}
 @media(max-width:560px){.synseg{grid-template-columns:3em 1fr;gap:8px}}
 
 /* Collab/impact card grids: ordered masonry (lib/masonry.ts).
@@ -265,7 +282,6 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
    Mobile single column. */
 #view-collab .grid.g2,#view-impact .subpanel .grid.g2{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;row-gap:14px;align-items:start}
 #view-collab .grid.g2>.impactcard,#view-impact .subpanel .grid.g2>.impactcard{display:flex;flex-direction:column;margin:0;width:100%;box-sizing:border-box;min-width:0}
-#view-collab .grid.g2>.impactcard>.sharebtn,#view-impact .subpanel .grid.g2>.impactcard>.sharebtn{align-self:flex-start}
 #view-collab .grid.g2.masonry-on,#view-impact .subpanel .grid.g2.masonry-on{display:block;position:relative}
 #view-collab .grid.g2.masonry-on>.impactcard,#view-impact .subpanel .grid.g2.masonry-on>.impactcard{position:absolute}
 @media(max-width:760px){#view-collab .grid.g2,#view-impact .subpanel .grid.g2{grid-template-columns:1fr}}

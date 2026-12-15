@@ -496,10 +496,10 @@ await navigator.clipboard.writeText(text).catch(() => undefined);
 
 const TARGETS: [string, string][] = [
 ['.newscard', 'news'],
-['#codexgrid .cx', 'codex'],
+['#codexgrid .cx, .detailcard .cx', 'codex'],
 ['#view-collab .impactcard', 'collab'],
 ['.impactcard', 'impact'],
-['#scenegrid .scene', 'scenes'],
+['#scenegrid .scene, .detailcard .scene', 'scenes'],
 ['#view-people .subpanel', 'people'],
 ];
 
@@ -523,17 +523,25 @@ function formatSynthCards(): void {
 
 export function initShare(view: string): void {
 formatSynthCards();
-if (!synthHooked) { synthHooked = true; eva.onLangCallbacks.add(() => { formatSynthCards(); document.querySelectorAll('.sharebtn').forEach((b) => { b.textContent = '> ' + s(STR.share) + ' ↗'; }); }); }
+if (!synthHooked) { synthHooked = true; eva.onLangCallbacks.add(() => { formatSynthCards(); document.querySelectorAll('.sharebtn:not(.sharebtn-about):not(#quizshare)').forEach((b) => { b.textContent = '> ' + s(STR.share) + ' ↗'; }); document.querySelectorAll('.sharebtn-about').forEach((b) => { b.textContent = '> ' + s(STR.shareCard) + ' ↗'; }); }); }
 for (const [sel, section] of TARGETS) {
 document.querySelectorAll(sel).forEach((card) => {
-if (card.querySelector(':scope > .sharebtn')) return;
+/* Footer placement: scene cards keep the button inside their
+   padded text block; codex/people text blocks scroll internally
+   (max-height + overflow), so their button must sit in the card
+   footer outside the scroll area. Other cards take it directly. */
+const host =
+section === 'scenes'
+? (card.querySelector(':scope > .in') ?? card)
+: card;
+if (host.querySelector(':scope > .sharebtn')) return;
 const btn = document.createElement('button');
 btn.type = 'button';
-btn.className = card.classList.contains('synthcard') ? 'sharebtn sharebtn-sm' : 'sharebtn';
+btn.className = 'sharebtn';
 btn.textContent = '> ' + s(STR.share) + ' ↗';
 btn.setAttribute('aria-label', s(STR.shareCard));
 btn.addEventListener('click', () => void openShare(extract(card, section)));
-card.appendChild(btn);
+host.appendChild(btn);
 });
 }
 if (view === 'about') {
@@ -541,7 +549,7 @@ const lead = document.querySelector('#view-about .lead');
 if (lead &&!document.querySelector('.sharebtn-about')) {
 const btn = document.createElement('button');
 btn.type = 'button';
-btn.className = 'offbtn primary sharebtn-about';
+btn.className = 'sharebtn sharebtn-about';
 btn.textContent = '> ' + s(STR.shareCard) + ' ↗';
 btn.addEventListener('click', () => {
 const root = document.querySelector('#view-about')!;
