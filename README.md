@@ -42,11 +42,14 @@ collaboration.
   sources and verification page.
 
 Site-wide tools include search with type and category filters, on-device
-bookmarks, a spoiler toggle, font-size settings, share cards (generated
-image plus text, landing on the item's own detail URL), PWA offline
-support, and error reporting via GitHub Issues. Language, font size,
-spoiler setting, bookmarks and report lists stay in the reader's browser
-and are never uploaded.
+bookmarks (characters, iconic scenes, episodes, latest news and
+collaboration records), a spoiler toggle, font-size settings, share cards
+(generated image plus text, landing on the item's own detail URL), PWA
+offline support, and error reporting via GitHub Issues. Language, font
+size, spoiler setting, bookmarks and report lists stay in the reader's
+browser and are never uploaded. Bookmarks can be exported as a JSON
+backup and imported in another browser; importing merges with the
+bookmarks already there.
 
 ## Languages and URLs
 
@@ -182,16 +185,19 @@ public/
   sw.js, offline.html       PWA service worker and offline page
   CNAME                     GitHub Pages custom domain
 scripts/                    Generators for the news/runtime dictionaries,
-                            detail-page slugs and brand images
+                            bookmark metadata, detail-page slugs and
+                            brand images
 ```
 
 Content, data and logic are kept separate: copy lives in
 `content/pages/` plus `data/i18n/`, structured data lives in `data/`,
 and behaviour lives in `components/` and `lib/`. The generated
 dictionaries (`data/i18n-runtime.json`, `data/i18n-quiz.json`,
-`data/i18n-graph.json`, `public/news-dict.json`) are committed because
+`data/i18n-graph.json`, `public/news-dict.json`) and bookmark metadata
+(`data/bookmarks.json`, `data/bookmark-ids.json`) are committed because
 CI typechecks before building; `prebuild`/`predev` regenerate them so
-builds never ship stale keys.
+builds never ship stale keys or miss newly added news/collaboration
+records.
 
 ## Running locally
 

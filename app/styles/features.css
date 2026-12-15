@@ -173,7 +173,7 @@ html[lang="en"] nav.mainnav .row button{font-size:calc((11.5px)*var(--fscale,1))
 .bmitem .kind{font-size:calc((11.5px)*var(--fscale,1))}
 .bmitem h3{font-size:calc((17px)*var(--fscale,1))}
 .bmitem .sub{font-size:calc((13.5px)*var(--fscale,1))}
-.bmitem .acts button{font-size:calc((13px)*var(--fscale,1))}
+.bmitem .acts button,.bmitem .acts a{font-size:calc((13px)*var(--fscale,1))}
 .bmempty .star{font-size:calc((34px)*var(--fscale,1))}
 .bmbar .cnt{font-size:calc((13.5px)*var(--fscale,1))}
 .bmbar .clear{font-size:calc((13px)*var(--fscale,1))}

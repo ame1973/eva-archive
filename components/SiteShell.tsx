@@ -497,11 +497,18 @@ export default function SiteShell({
   /* Report modal wiring (once). */
   useEffect(() => initReport(), []);
 
-  /* Bookmark badge. */
+  /* Bookmark badge (including changes made in another tab). */
   useEffect(() => {
     const onBm = () => setBmCount(bookmarkCount());
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === 'eva-bookmarks-v1' || e.key === null) onBm();
+    };
     window.addEventListener('eva:bookmarks', onBm);
-    return () => window.removeEventListener('eva:bookmarks', onBm);
+    window.addEventListener('storage', onStorage);
+    return () => {
+      window.removeEventListener('eva:bookmarks', onBm);
+      window.removeEventListener('storage', onStorage);
+    };
   }, []);
 
   /* Back-to-top + per-view scroll tracking. */

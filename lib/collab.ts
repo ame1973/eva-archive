@@ -127,7 +127,7 @@ export function collabCardHtml(r: CollabRecord): string {
     )
     .join('');
   return (
-    `<div class="card trivia impactcard collabcard" data-region="${r.regions.join(' ')}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}">` +
+    `<div class="card trivia impactcard collabcard" data-collab-id="${esc(r.id)}" data-region="${r.regions.join(' ')}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}">` +
     `<h3><span data-i18n="im.${r.id}.t">${esc(r.titleFallback)}</span>` +
     (r.unconfirmed
       ? ' <span class="klabel"><span data-i18n="im.unconf">未確認</span></span>'

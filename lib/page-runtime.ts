@@ -20,20 +20,29 @@ import {
   type JumpTarget,
 } from './eva';
 import { langIndex } from './i18n';
+import { localizedPath } from './locale';
 import { initOrderedMasonry } from './masonry';
 import { initShare } from './share';
 
+type BookmarkKind = 'people' | 'scenes' | 'episodes' | 'news' | 'collab';
+
 interface BookmarkInfo {
-  kind: 'people' | 'scenes' | 'episodes';
+  kind: BookmarkKind;
   panelId?: string;
+  /** Unprefixed detail URL for news/collaboration bookmarks. */
+  href?: string;
   img: string | null;
-  alt: (string | null)[];
+  alt?: (string | null)[];
   title: string[];
   sub: string[];
 }
-/* Full bookmark/scene data (8 languages) loads lazily, only on
-   pages that use it — bundling it everywhere cost ~460 KB of JSON
-   parse on the homepage (see lib/i18n.ts). */
+
+const BOOKMARK_IDS = new Set(bookmarkIds as string[]);
+
+/* Full bookmark metadata (8 languages) loads lazily, only on the
+   bookmarks page. Buttons elsewhere need only the item ID, which is
+   already present in the card markup, so list/detail pages do not
+   download metadata for hundreds of news/collaboration records. */
 let BOOKMARKS: Record<string, BookmarkInfo> = {};
 let bookmarksPromise: Promise<void> | null = null;
 function ensureBookmarks(): Promise<void> {
@@ -83,14 +92,15 @@ function loadBookmarks(): string[] {
   try {
     const raw = localStorage.getItem(BM_KEY);
     const parsed = raw ? JSON.parse(raw) : [];
-    return Array.isArray(parsed) ? parsed : [];
+    if (!Array.isArray(parsed)) return [];
+    return [...new Set(parsed.filter((id): id is string => typeof id === 'string'))];
   } catch {
     return [];
   }
 }
 
 export function bookmarkCount(): number {
-  return loadBookmarks().filter((id) => bookmarkIds.includes(id)).length;
+  return loadBookmarks().filter((id) => BOOKMARK_IDS.has(id)).length;
 }
 
 function activateSub(targetId: string): void {
@@ -338,36 +348,20 @@ function gotoNewsPage(pg: number): void {
 }
 
 /* ---------------- bookmarks ---------------- */
-function initBookmarks(disposers: (() => void)[]): void {
-  /* Only people/scenes/episodes (buttons) and bookmarks (list)
-     need the full bookmark data; skip the chunk elsewhere. */
-  const needed =
-    document.getElementById('bmList') ||
-    document.querySelector('#view-people .subpanel, #scenegrid .scene, #eplist details.ep');
-  if (!needed) return;
-  let disposed = false;
-  disposers.push(() => {
-    disposed = true;
-  });
-  void ensureBookmarks().then(() => {
-    if (!disposed) initBookmarksInner(disposers);
-  });
+interface BookmarkItem {
+  kind: BookmarkKind;
+  el: Element;
+  titleEl: Element | null;
 }
 
-function initBookmarksInner(disposers: (() => void)[]): void {
-  let saved = loadBookmarks();
-  const isSaved = (id: string) => saved.includes(id);
-  const persist = () => {
-    try {
-      localStorage.setItem(BM_KEY, JSON.stringify(saved));
-    } catch {
-      /* ignore */
-    }
-    window.dispatchEvent(new CustomEvent('eva:bookmarks'));
-  };
+function initBookmarks(disposers: (() => void)[]): void {
+  const listWrap = document.getElementById('bmList');
 
-  /* Collect bookmarkable elements on this page (same ids as original). */
-  const items: Record<string, { kind: string; el: Element; panelId?: string }> = {};
+  /* Collect bookmarkable elements on this page. News and
+     collaboration cards carry their record ID in markup, so their
+     buttons work on list, home and detail pages without loading the
+     full bookmark metadata chunk. */
+  const items: Record<string, BookmarkItem> = {};
   document
     .querySelectorAll('#view-people .subpanel[id^="p-"]')
     .forEach((panel) => {
@@ -376,7 +370,7 @@ function initBookmarksInner(disposers: (() => void)[]): void {
       items['person:' + panel.id.slice(2)] = {
         kind: 'people',
         el: person,
-        panelId: panel.id,
+        titleEl: person.querySelector('h3'),
       };
     });
   document.querySelectorAll('#scenegrid .scene').forEach((card, idx) => {
@@ -384,55 +378,170 @@ function initBookmarksInner(disposers: (() => void)[]): void {
     const key = cb
       ? cb.getAttribute('data-copykey')!.replace(/\.copy$/, '')
       : 'sc' + (idx + 1);
-    items['scene:' + key] = { kind: 'scenes', el: card };
+    items['scene:' + key] = {
+      kind: 'scenes',
+      el: card,
+      titleEl: card.querySelector('.src'),
+    };
   });
   document.querySelectorAll('#eplist details.ep').forEach((ep, idx) => {
     const no = ep.querySelector('summary [data-i18n$=".no"]');
     const key = no
       ? no.getAttribute('data-i18n')!.replace(/\.no$/, '')
       : 'ep' + (idx + 1);
-    items['ep:' + key] = { kind: 'episodes', el: ep };
+    items['ep:' + key] = {
+      kind: 'episodes',
+      el: ep,
+      titleEl: ep.querySelector('summary'),
+    };
   });
+  document
+    .querySelectorAll('.newscard[data-news-id]')
+    .forEach((card) => {
+      const id = card.getAttribute('data-news-id');
+      if (!id) return;
+      items['news:' + id] = {
+        kind: 'news',
+        el: card,
+        titleEl: card.querySelector('h3'),
+      };
+    });
+  document
+    .querySelectorAll('.collabcard[data-collab-id]')
+    .forEach((card) => {
+      const id = card.getAttribute('data-collab-id');
+      if (!id) return;
+      items['collab:' + id] = {
+        kind: 'collab',
+        el: card,
+        titleEl: card.querySelector('h3'),
+      };
+    });
+
+  if (!listWrap && !Object.keys(items).length) return;
+
+  let saved = loadBookmarks();
+  let metadataReady = false;
+  let disposed = false;
+  let clearArmed = false;
+  let clearTimer: ReturnType<typeof setTimeout> | null = null;
+  let status: {
+    key: string;
+    vars?: Record<string, string | number>;
+    error?: boolean;
+  } | null = null;
+  let noticeText: HTMLElement | null = null;
+  let exportBtn: HTMLButtonElement | null = null;
+  let importBtn: HTMLButtonElement | null = null;
+  let importInput: HTMLInputElement | null = null;
+  let statusEl: HTMLElement | null = null;
+
+  const isSaved = (id: string) => saved.includes(id);
+  const knownSaved = () => saved.filter((id) => BOOKMARK_IDS.has(id));
+
+  function renderStatus(): void {
+    if (!statusEl) return;
+    statusEl.textContent = status
+      ? t(status.key, status.vars)
+      : t('bm.importHint');
+    statusEl.classList.toggle('error', !!status?.error);
+  }
+
+  function setStatus(
+    key: string,
+    vars?: Record<string, string | number>,
+    error = false,
+  ): void {
+    status = { key, vars, error };
+    renderStatus();
+  }
+
+  const persist = (): boolean => {
+    try {
+      localStorage.setItem(BM_KEY, JSON.stringify(saved));
+    } catch {
+      return false;
+    }
+    window.dispatchEvent(new CustomEvent('eva:bookmarks'));
+    return true;
+  };
+
+  const updateSaved = (next: string[]): boolean => {
+    const previous = saved;
+    saved = [...new Set(next)];
+    if (persist()) return true;
+    saved = previous;
+    setStatus('bm.saveError', undefined, true);
+    return false;
+  };
+
+  function itemTitle(id: string, item: BookmarkItem): string {
+    const info = BOOKMARKS[id];
+    if (info) {
+      return info.title[langIndex(eva.lang)] || info.title[3] || id;
+    }
+    if (!item.titleEl) return id;
+    const clone = item.titleEl.cloneNode(true) as Element;
+    clone
+      .querySelectorAll('.bmbtn, .sharebtn, .chev, .klabel')
+      .forEach((el) => el.remove());
+    return (clone.textContent || '').replace(/\s+/g, ' ').trim() || id;
+  }
 
   const bmBtns: HTMLButtonElement[] = [];
-  Object.keys(items).forEach((id) => {
-    if (items[id].el.querySelector('[data-bmid]')) return;
-    const it = items[id];
+  Object.entries(items).forEach(([id, item]) => {
+    if (item.el.querySelector('[data-bmid]')) return;
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'bmbtn';
     b.setAttribute('data-bmid', id);
-    b.innerHTML = '<span class="star" aria-hidden="true">☆</span><span class="bmtx"></span>';
+    b.innerHTML =
+      '<span class="star" aria-hidden="true">☆</span><span class="bmtx"></span>';
     b.addEventListener('click', (e) => {
       e.preventDefault();
       e.stopPropagation();
-      saved = isSaved(id) ? saved.filter((x) => x !== id) : [...saved, id];
-      persist();
+      updateSaved(
+        isSaved(id) ? saved.filter((x) => x !== id) : [...saved, id],
+      );
       refresh();
     });
-    if (it.kind === 'people') {
-      const h = it.el.querySelector('h3');
+
+    if (item.kind === 'people') {
+      const h = item.el.querySelector('h3');
       if (h?.parentNode) h.parentNode.insertBefore(b, h.nextSibling);
-      else it.el.appendChild(b);
-    } else if (it.kind === 'scenes') {
-      const copy = it.el.querySelector('.copybtn');
+      else item.el.appendChild(b);
+    } else if (item.kind === 'scenes') {
+      const copy = item.el.querySelector('.copybtn');
       if (copy?.parentNode) {
         const row = document.createElement('div');
         row.className = 'bmrow';
         copy.parentNode.insertBefore(row, copy);
         row.appendChild(copy);
         row.appendChild(b);
-      } else it.el.appendChild(b);
-    } else {
-      const sum = it.el.querySelector('summary');
+      } else item.el.appendChild(b);
+    } else if (item.kind === 'episodes') {
+      const sum = item.el.querySelector('summary');
       const chev = sum?.querySelector('.chev');
       if (sum) sum.insertBefore(b, chev ?? null);
+    } else {
+      /* News/collaboration: sit beside the share button in one
+         right-aligned card-footer row. initBookmarks runs before
+         the collab masonry layout, so the row is included in the
+         measured card height. */
+      const row = document.createElement('div');
+      row.className = 'cardactions';
+      const share = item.el.querySelector(':scope > .sharebtn');
+      if (share) {
+        item.el.insertBefore(row, share);
+        row.appendChild(b);
+        row.appendChild(share);
+      } else {
+        row.appendChild(b);
+        item.el.appendChild(row);
+      }
     }
     bmBtns.push(b);
   });
-
-  let clearArmed = false;
-  let clearTimer: ReturnType<typeof setTimeout> | null = null;
 
   function gotoItem(id: string): void {
     const info = BOOKMARKS[id];
@@ -453,7 +562,7 @@ function initBookmarksInner(disposers: (() => void)[]): void {
         flashClass: 'bm-flash',
         block: 'start',
       });
-    } else {
+    } else if (info.kind === 'episodes') {
       requestJump({
         view: 'episodes',
         bookmarkId: id,
@@ -465,22 +574,185 @@ function initBookmarksInner(disposers: (() => void)[]): void {
     }
   }
 
+  function exportBookmarks(): void {
+    const ids = knownSaved();
+    if (!ids.length) return;
+    const payload = {
+      app: 'EVA ARCHIVE',
+      type: 'eva-bookmarks',
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      bookmarks: ids,
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2) + '\n'], {
+      type: 'application/json',
+    });
+    const url = URL.createObjectURL(blob);
+    const now = new Date();
+    const stamp = [
+      now.getFullYear(),
+      String(now.getMonth() + 1).padStart(2, '0'),
+      String(now.getDate()).padStart(2, '0'),
+    ].join('-');
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `eva-archive-bookmarks-${stamp}.json`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setStatus('bm.exported', { n: ids.length });
+  }
+
+  async function importBookmarks(file: File): Promise<void> {
+    try {
+      if (file.size > 2_000_000) throw new Error('bookmark file too large');
+      const parsed: unknown = JSON.parse(await file.text());
+      const raw = Array.isArray(parsed)
+        ? parsed
+        : parsed &&
+            typeof parsed === 'object' &&
+            Array.isArray((parsed as { bookmarks?: unknown }).bookmarks)
+          ? ((parsed as { bookmarks: unknown[] }).bookmarks as unknown[])
+          : null;
+      if (!raw) throw new Error('not a bookmarks file');
+      if (
+        parsed &&
+        typeof parsed === 'object' &&
+        !Array.isArray(parsed) &&
+        'type' in parsed &&
+        (parsed as { type?: unknown }).type !== 'eva-bookmarks'
+      ) {
+        throw new Error('not a bookmarks file');
+      }
+
+      const incoming = raw.filter(
+        (id): id is string => typeof id === 'string',
+      );
+      const valid = [...new Set(incoming)].filter((id) =>
+        BOOKMARK_IDS.has(id),
+      );
+      const added = valid.filter((id) => !saved.includes(id));
+      const skipped = raw.length - added.length;
+      if (!added.length) {
+        setStatus('bm.importNone');
+      } else if (updateSaved([...saved, ...added])) {
+        setStatus('bm.imported', { added: added.length, skipped });
+      }
+    } catch {
+      setStatus('bm.importError', undefined, true);
+    }
+    refresh();
+  }
+
+  function setupListControls(): void {
+    const view = document.getElementById('view-bookmarks');
+    if (!view) return;
+
+    let notice = view.querySelector<HTMLElement>('.bmnotice');
+    if (!notice) {
+      notice = document.createElement('div');
+      notice.className = 'bmnotice';
+      const star = document.createElement('span');
+      star.className = 'star';
+      star.setAttribute('aria-hidden', 'true');
+      star.textContent = '☆';
+      noticeText = document.createElement('p');
+      notice.appendChild(star);
+      notice.appendChild(noticeText);
+      const lead = view.querySelector('.lead');
+      if (lead) lead.after(notice);
+      else view.querySelector('.wrap')?.prepend(notice);
+    } else {
+      noticeText = notice.querySelector('p');
+    }
+
+    const bar = view.querySelector<HTMLElement>('.bmbar');
+    if (!bar) return;
+    let tools = bar.querySelector<HTMLElement>('.bmtools');
+    if (!tools) {
+      tools = document.createElement('div');
+      tools.className = 'bmtools';
+
+      exportBtn = document.createElement('button');
+      exportBtn.type = 'button';
+      exportBtn.className = 'bmtool';
+      exportBtn.innerHTML =
+        '<span aria-hidden="true">⇩</span> <span class="bmtool-label"></span>';
+      exportBtn.addEventListener('click', exportBookmarks);
+
+      importBtn = document.createElement('button');
+      importBtn.type = 'button';
+      importBtn.className = 'bmtool';
+      importBtn.innerHTML =
+        '<span aria-hidden="true">⇪</span> <span class="bmtool-label"></span>';
+
+      importInput = document.createElement('input');
+      importInput.type = 'file';
+      importInput.accept = 'application/json,.json';
+      importInput.hidden = true;
+      importInput.addEventListener('change', () => {
+        const file = importInput?.files?.[0];
+        if (importInput) importInput.value = '';
+        if (file) void importBookmarks(file);
+      });
+      importBtn.addEventListener('click', () => importInput?.click());
+
+      tools.appendChild(exportBtn);
+      tools.appendChild(importBtn);
+      tools.appendChild(importInput);
+      const clearBtn = bar.querySelector('#bmClear');
+      if (clearBtn) bar.insertBefore(tools, clearBtn);
+      else bar.appendChild(tools);
+    } else {
+      const buttons = tools.querySelectorAll<HTMLButtonElement>('.bmtool');
+      exportBtn = buttons[0] ?? null;
+      importBtn = buttons[1] ?? null;
+      importInput = tools.querySelector<HTMLInputElement>('input[type="file"]');
+    }
+
+    statusEl = view.querySelector<HTMLElement>('.bmstatus');
+    if (!statusEl) {
+      statusEl = document.createElement('p');
+      statusEl.className = 'bmstatus';
+      statusEl.setAttribute('aria-live', 'polite');
+      bar.after(statusEl);
+    }
+  }
+
   function renderList(): void {
     const wrap = document.getElementById('bmList');
     if (!wrap) return;
     const li = langIndex(eva.lang);
-    wrap.innerHTML = '';
-    const valid = saved.filter((id) => !!BOOKMARKS[id]);
+    const known = knownSaved();
     const cnt = document.getElementById('bmCount');
-    if (cnt) cnt.textContent = valid.length ? t('bm.count', { n: valid.length }) : '';
-    const clearBtn = document.getElementById('bmClear') as HTMLButtonElement | null;
+    if (cnt) {
+      cnt.textContent = known.length
+        ? t('bm.count', { n: known.length })
+        : '';
+    }
+    const clearBtn = document.getElementById(
+      'bmClear',
+    ) as HTMLButtonElement | null;
     if (clearBtn) {
-      clearBtn.hidden = !valid.length;
+      clearBtn.hidden = !known.length;
       if (!clearArmed) {
         const span = clearBtn.querySelector('span');
         if (span) span.textContent = t('bm.clear');
       }
     }
+    if (exportBtn) exportBtn.disabled = !known.length;
+
+    wrap.innerHTML = '';
+    if (!metadataReady) {
+      const loading = document.createElement('div');
+      loading.className = 'bmempty';
+      loading.textContent = t('bm.loading');
+      wrap.appendChild(loading);
+      return;
+    }
+
+    const valid = saved.filter((id) => !!BOOKMARKS[id]);
     if (!valid.length) {
       const empty = document.createElement('div');
       empty.className = 'bmempty';
@@ -502,83 +774,111 @@ function initBookmarksInner(disposers: (() => void)[]): void {
       wrap.appendChild(empty);
       return;
     }
-    (['people', 'scenes', 'episodes'] as const).forEach((kind) => {
-      const group = valid.filter((id) => BOOKMARKS[id].kind === kind);
-      if (!group.length) return;
-      const gh = document.createElement('p');
-      gh.className = 'bmgroup';
-      gh.textContent = '// ' + t('bm.' + kind) + ' (' + group.length + ')';
-      wrap.appendChild(gh);
-      const list = document.createElement('div');
-      list.className = 'bmlist';
-      group.forEach((id) => {
-        const d = BOOKMARKS[id];
-        const card = document.createElement('article');
-        card.className = 'bmitem';
-        if (d.img) {
-          const im = document.createElement('img');
-          im.src = d.img;
-          im.alt = d.alt[li] ?? d.title[li];
-          im.loading = 'lazy';
-          im.decoding = 'async';
-          card.appendChild(im);
-        }
-        const tx = document.createElement('div');
-        tx.className = 'tx';
-        const k = document.createElement('p');
-        k.className = 'kind';
-        k.textContent = t('bm.' + kind);
-        const h = document.createElement('h3');
-        h.textContent = d.title[li];
-        const sub = document.createElement('p');
-        sub.className = 'sub';
-        sub.textContent = d.sub[li];
-        const acts = document.createElement('div');
-        acts.className = 'acts';
-        const go = document.createElement('button');
-        go.type = 'button';
-        go.textContent = t('bm.goto');
-        go.setAttribute('aria-label', t('bm.goto') + ' ' + d.title[li]);
-        go.addEventListener('click', () => gotoItem(id));
-        const rm = document.createElement('button');
-        rm.type = 'button';
-        rm.className = 'rm';
-        rm.textContent = '★ ' + t('bm.remove');
-        rm.setAttribute('aria-label', t('bm.removeLabel', { title: d.title[li] }));
-        rm.addEventListener('click', () => {
-          saved = saved.filter((x) => x !== id);
-          persist();
-          refresh();
+
+    (['news', 'collab', 'people', 'scenes', 'episodes'] as const).forEach(
+      (kind) => {
+        const group = valid.filter((id) => BOOKMARKS[id].kind === kind);
+        if (!group.length) return;
+        const gh = document.createElement('p');
+        gh.className = 'bmgroup';
+        gh.textContent = '// ' + t('bm.' + kind) + ' (' + group.length + ')';
+        wrap.appendChild(gh);
+        const list = document.createElement('div');
+        list.className = 'bmlist';
+        group.forEach((id) => {
+          const d = BOOKMARKS[id];
+          const title = d.title[li] || d.title[3] || id;
+          const sub = d.sub[li] || d.sub[3] || '';
+          const card = document.createElement('article');
+          card.className = 'bmitem';
+          if (d.img) {
+            const im = document.createElement('img');
+            im.src = d.img;
+            im.alt = d.alt?.[li] ?? title;
+            im.loading = 'lazy';
+            im.decoding = 'async';
+            card.appendChild(im);
+          }
+          const tx = document.createElement('div');
+          tx.className = 'tx';
+          const k = document.createElement('p');
+          k.className = 'kind';
+          k.textContent = t('bm.' + kind);
+          const h = document.createElement('h3');
+          h.textContent = title;
+          const subEl = document.createElement('p');
+          subEl.className = 'sub';
+          subEl.textContent = sub;
+          const acts = document.createElement('div');
+          acts.className = 'acts';
+          if (d.href) {
+            const go = document.createElement('a');
+            go.className = 'go';
+            go.href = localizedPath(d.href, eva.lang);
+            go.textContent = t('bm.goto');
+            go.setAttribute('aria-label', t('bm.goto') + ' ' + title);
+            acts.appendChild(go);
+          } else {
+            const go = document.createElement('button');
+            go.type = 'button';
+            go.textContent = t('bm.goto');
+            go.setAttribute('aria-label', t('bm.goto') + ' ' + title);
+            go.addEventListener('click', () => gotoItem(id));
+            acts.appendChild(go);
+          }
+          const rm = document.createElement('button');
+          rm.type = 'button';
+          rm.className = 'rm';
+          rm.textContent = '★ ' + t('bm.remove');
+          rm.setAttribute(
+            'aria-label',
+            t('bm.removeLabel', { title }),
+          );
+          rm.addEventListener('click', () => {
+            updateSaved(saved.filter((x) => x !== id));
+            refresh();
+          });
+          acts.appendChild(rm);
+          tx.appendChild(k);
+          tx.appendChild(h);
+          tx.appendChild(subEl);
+          tx.appendChild(acts);
+          card.appendChild(tx);
+          list.appendChild(card);
         });
-        acts.appendChild(go);
-        acts.appendChild(rm);
-        tx.appendChild(k);
-        tx.appendChild(h);
-        tx.appendChild(sub);
-        tx.appendChild(acts);
-        card.appendChild(tx);
-        list.appendChild(card);
-      });
-      wrap.appendChild(list);
-    });
+        wrap.appendChild(list);
+      },
+    );
   }
 
   function refresh(): void {
-    const li = langIndex(eva.lang);
     bmBtns.forEach((b) => {
       const id = b.getAttribute('data-bmid')!;
+      const item = items[id];
       const on = isSaved(id);
-      const d = BOOKMARKS[id];
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       b.querySelector('.star')!.textContent = on ? '★' : '☆';
-      b.querySelector('.bmtx')!.textContent = on ? t('bm.saved') : t('bm.add');
+      b.querySelector('.bmtx')!.textContent = on
+        ? t('bm.saved')
+        : t('bm.add');
       b.setAttribute(
         'aria-label',
-        t(on ? 'bm.removeLabel' : 'bm.addLabel', { title: d ? d.title[li] : id }),
+        t(on ? 'bm.removeLabel' : 'bm.addLabel', {
+          title: item ? itemTitle(id, item) : id,
+        }),
       );
     });
+    if (noticeText) noticeText.textContent = t('bm.notice');
+    const exportLabel = exportBtn?.querySelector('.bmtool-label');
+    if (exportLabel) exportLabel.textContent = t('bm.export');
+    const importLabel = importBtn?.querySelector('.bmtool-label');
+    if (importLabel) importLabel.textContent = t('bm.import');
+    if (importInput) importInput.setAttribute('aria-label', t('bm.import'));
+    renderStatus();
     renderList();
   }
+
+  if (listWrap) setupListControls();
 
   const clearBtn = document.getElementById('bmClear');
   clearBtn?.addEventListener('click', () => {
@@ -594,15 +894,42 @@ function initBookmarksInner(disposers: (() => void)[]): void {
     }
     if (clearTimer) clearTimeout(clearTimer);
     clearArmed = false;
-    saved = [];
-    persist();
+    if (updateSaved([])) status = null;
     refresh();
   });
 
   const onLang = () => refresh();
+  const onStorage = (e: StorageEvent) => {
+    if (e.key !== BM_KEY && e.key !== null) return;
+    saved = loadBookmarks();
+    refresh();
+    window.dispatchEvent(new CustomEvent('eva:bookmarks'));
+  };
   eva.onLangCallbacks.add(onLang);
-  disposers.push(() => eva.onLangCallbacks.delete(onLang));
+  window.addEventListener('storage', onStorage);
+  disposers.push(() => {
+    disposed = true;
+    eva.onLangCallbacks.delete(onLang);
+    window.removeEventListener('storage', onStorage);
+    if (clearTimer) clearTimeout(clearTimer);
+  });
+
   refresh();
+
+  if (listWrap) {
+    void ensureBookmarks()
+      .then(() => {
+        if (disposed) return;
+        metadataReady = true;
+        refresh();
+      })
+      .catch(() => {
+        if (disposed) return;
+        metadataReady = true;
+        setStatus('bm.loadError', undefined, true);
+        refresh();
+      });
+  }
 }
 
 /* ---------------- spoiler marking (original key lists) ---------------- */
@@ -1142,8 +1469,12 @@ export function initPageRuntime(
     });
   }
   initShare(view);
-  /* Ordered masonry for collab/impact card grids (after share
-     buttons exist, since they contribute to card height). */
+  /* Bookmarks (buttons on people/scenes/episodes/news/collab, list
+     and export/import on bookmarks). This runs before masonry so
+     bookmark/share footer rows are included in card heights. */
+  initBookmarks(disposers);
+  /* Ordered masonry for collab/impact card grids (after share and
+     bookmark buttons exist, since they contribute to card height). */
   disposers.push(initOrderedMasonry());
 
   /* Random scene panel (home) + scenes-page random jump. The scene
@@ -1216,9 +1547,6 @@ export function initPageRuntime(
     });
     applyNewsFilter();
   }
-
-  /* Bookmarks (buttons on people/scenes/episodes, list on bookmarks) */
-  initBookmarks(disposers);
 
   /* Pilgrimage map: MapLibre GL JS 6.x from npm, code-split and
      loaded only on this view (lib/pilgrimage-map.ts); it wires the
