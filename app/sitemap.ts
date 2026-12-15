@@ -52,5 +52,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
   );
-  return [...viewUrls, ...detailUrls];
+  const feedUrls = LANGS.map((lang) => ({
+    url: absoluteUrl(localizedPath('/feed.xml', lang)),
+    alternates: { languages: absoluteLanguageAlternates('/feed.xml') },
+    lastModified: latestNews,
+    changeFrequency: 'daily' as const,
+    priority: 0.5,
+  }));
+  return [...viewUrls, ...detailUrls, ...feedUrls];
 }
