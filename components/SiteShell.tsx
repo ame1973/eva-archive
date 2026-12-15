@@ -1158,6 +1158,12 @@ export default function SiteShell({
           <button data-goto="analysis" onClick={() => navigate('analysis', null, {})}>
             <span data-i18n="nav.analysis">{t('nav.analysis')}</span>
           </button>
+          <button data-goto="impact" onClick={() => navigate('impact', null, {})}>
+            <span data-i18n="sub.impact">{t('sub.impact')}</span>
+          </button>
+          <button data-goto="collab" onClick={() => navigate('collab', null, {})}>
+            <span data-i18n="sub.collab">{t('sub.collab')}</span>
+          </button>
           <button data-goto="news" onClick={() => navigate('news', null, {})}>
             <span data-i18n="sub.news">{t('sub.news')}</span>
           </button>
@@ -1170,8 +1176,17 @@ export default function SiteShell({
           <button data-goto="bookmarks" onClick={() => navigate('bookmarks', null, {})}>
             <span data-i18n="sub.bookmarks">{t('sub.bookmarks')}</span>
           </button>
-          <a href={lang === 'en' ? '/feed.xml' : `/${lang}/feed.xml`}>
-            RSS
+          <a
+            className="footrss"
+            href={lang === 'en' ? '/feed.xml' : `/${lang}/feed.xml`}
+            aria-label={t('ui.rssFeed')}
+            title={t('ui.rssFeed')}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+              <circle cx="5" cy="19" r="2.2" fill="currentColor" />
+            </svg>
+            <span data-i18n="ui.rssFeed">{t('ui.rssFeed')}</span>
           </a>
         </nav>
       </footer>

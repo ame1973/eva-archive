@@ -227,7 +227,7 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .crumb{font-size:calc((13px)*var(--fscale,1))}
 .pagehead .subrow button{font-size:calc((14.5px)*var(--fscale,1))}
 .dirhead{font-size:calc((14px)*var(--fscale,1))}
-.footnav button{font-size:calc((14px)*var(--fscale,1))}
+.footnav button,.footnav a.footrss{font-size:calc((14px)*var(--fscale,1))}
 .gedge .elabel text{font-size:calc((12.5px)*var(--fscale,1))}
 .regiontag{font-size:calc((12px)*var(--fscale,1))}
 .seg-region button{font-size:calc((14px)*var(--fscale,1))}
