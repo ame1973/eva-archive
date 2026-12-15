@@ -195,9 +195,9 @@ const FOOTER_H = 176;
 const contentImg = d.image ? await loadImage(d.image) : null;
 const logo = await loadImage('/assets/images/logo.png');
 const font = (w: number, px: number) =>
-`${w} ${px}px "Helvetica Neue",Arial,"Noto Sans TC","Noto Sans JP","Noto Sans KR",system-ui,sans-serif`;
+`${w} ${px}px "Abril Fatface","Shippori Mincho B1","Noto Serif TC","Noto Serif JP","Noto Serif KR",serif`;
 const serif = (px: number) =>
-`900 ${px}px "Noto Serif TC","Noto Serif JP","Noto Serif KR","Songti TC","Hiragino Mincho ProN",serif`;
+`900 ${px}px "Abril Fatface","Shippori Mincho B1","Noto Serif TC","Noto Serif JP","Noto Serif KR",serif`;
 
 /* ---- measure every block first; canvas height adapts so the
    footer can never overlap title / quote / excerpt ---- */

@@ -9,6 +9,7 @@ import { LATEST_NEWS_DATE } from '../lib/news';
 /* Original stylesheets, verbatim and in the original order
    (components/content/features are placeholder comments; all rules
    live in base.css). */
+import '../app/styles/fonts.css';
 import '../app/styles/base.css';
 import '../app/styles/components.css';
 import '../app/styles/content.css';
@@ -67,16 +68,16 @@ export const ROOT_METADATA: Metadata = {
 };
 
 const FONT_HREF: Record<Lang, string> = {
-  en: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Share+Tech+Mono&display=swap',
+  en: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap',
   'zh-Hant':
-    'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&family=Share+Tech+Mono&display=swap',
-  yue: 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&family=Share+Tech+Mono&display=swap',
+    'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap',
+  yue: 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap',
   'zh-Hans':
-    'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900&family=Share+Tech+Mono&display=swap',
-  ja: 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&family=Share+Tech+Mono&display=swap',
-  ko: 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&family=Share+Tech+Mono&display=swap',
-  es: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Share+Tech+Mono&display=swap',
-  fr: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Share+Tech+Mono&display=swap',
+    'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900&display=swap',
+  ja: 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&display=swap',
+  ko: 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap',
+  es: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap',
+  fr: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap',
 };
 
 export const ROOT_VIEWPORT: Viewport = {
