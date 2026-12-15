@@ -2,20 +2,53 @@
 
 # EVA Archive
 
-An unofficial Evangelion archive covering story, characters, codex and latest
-news in eight languages. Live site: <https://eva.huanxiang.io>
+An unofficial Evangelion archive in eight languages: story, characters,
+codex, iconic scenes, music, analysis, cultural impact, collaboration
+records and the latest news. Live site: <https://eva.huanxiang.io>
 
-EVA Archive brings together material on the TV series, the original films and
-the Rebuild films in one place: story summaries and timelines, episode and
-film guides, character profiles and relationships, an Angels / EVA units /
-organisations / locations codex, notable scenes and lines, music, production
-notes and voice cast, religious and philosophical symbols, pilgrimage
-locations, and the wider works of Hideaki Anno.
+EVA Archive brings material that is otherwise scattered — the TV series,
+the original films and the Rebuild films, official announcements,
+collaboration records and verifiable public sources — into one archive
+organised by theme. Lists use short introductions for quick browsing;
+major items each have their own detail page with an article-length text,
+background, key points and source links. It is written for a general
+audience: first-time viewers finding their way between versions, and
+returning viewers looking up an episode, a line, a setting or a past
+collaboration.
 
-Latest news is curated from official sources, primarily EVA INFO JP, with
-translated summaries and links to the original articles.
+## What is covered
 
-## Languages
+- **Story and versions** — TV chapters, a 26-episode guide, film-by-film
+  guides to the original and Rebuild films, where to watch, and how the
+  versions differ.
+- **Characters and codex** — 21 character profiles with a clickable
+  relationship graph, plus a 36-entry codex of Angels, EVA units,
+  organisations and locations.
+- **Scenes, music and quiz** — 51 iconic scenes and lines with sources,
+  albums, singles and songs, and a 36-question quiz with difficulty
+  levels.
+- **Analysis and behind the scenes** — world terminology, themes,
+  religious and philosophical symbols, a pilgrimage map (MapLibre),
+  Hideaki Anno's works, manga and spin-offs, production notes and voice
+  cast.
+- **Impact** — analysis of the process and results of Evangelion's
+  influence on society, industry, music, academia, overseas audiences
+  and later works, kept separate from activity listings.
+- **Collaboration records** — brand, food, transport, fashion, game,
+  exhibition and other collaborations, listed by category and date with
+  descriptive records and their own detail pages.
+- **Latest news and official channels** — translated news (below),
+  official site, streaming, music, shop and publisher links, and a
+  sources and verification page.
+
+Site-wide tools include search with type and category filters, on-device
+bookmarks, a spoiler toggle, font-size settings, share cards (generated
+image plus text, landing on the item's own detail URL), PWA offline
+support, and error reporting via GitHub Issues. Language, font size,
+spoiler setting, bookmarks and report lists stay in the reader's browser
+and are never uploaded.
+
+## Languages and URLs
 
 - English (default) — EVA Archive
 - Traditional Chinese — EVA 檔案
@@ -27,61 +60,125 @@ translated summaries and links to the original articles.
 - French — Archives EVA
 
 English keeps the original unprefixed URLs (`/`, `/story/`,
-`/news/<id>/`, ...); every other language has locale-prefixed URLs
-(`/zh-Hant/story/`, `/ja/news/<id>/`, ...) for the main views and
-detail pages, each with its own canonical and hreflang alternates
-(English is also x-default, and `/en/...` redirects to the
-unprefixed form). The chosen language is stored in the browser;
-opening an old unprefixed link redirects to the stored language's
-equivalent URL, and the language switcher navigates to the same
-page in the chosen language. News pagination (`/news/2/`, ...) has
-no locale forms — it canonicalises to the news listing in each
-language.
-Latest-news items carry region tags (Japan, mainland China, Hong Kong,
-Taiwan, Korea, global/online) with a region filter.
+`/news/<slug>/`, ...); every other language has locale-prefixed URLs
+(`/zh-Hant/story/`, `/ja/news/<slug>/`, ...) for the main views and
+detail pages, each with its own canonical, hreflang alternates (English
+is also x-default, and `/en/...` redirects to the unprefixed form),
+Open Graph/Twitter metadata and JSON-LD. The chosen language is stored
+in the browser; opening an old unprefixed link redirects to the stored
+language's equivalent URL, and the language switcher navigates to the
+same page in the chosen language. News pagination (`/news/2/`, ...) has
+no locale forms — it canonicalises to the news listing in each language.
 
-Site search covers the guide content and every latest-news record
-(title, short and full summaries in all eight languages, regenerated
-from the records at build time), with type (news/content) and
-category filters plus hot-keyword shortcuts; news results open the
-record's detail page in the current language.
+Detail pages (news, codex, impact, collaborations, scenes, people) use
+descriptive SEO slugs from `data/slugs.json`; earlier id-based URLs
+redirect to the current slug, so shared links keep working.
+
+Terminology in each language follows that region's official Evangelion
+usage rather than literal translation.
+
+## Latest news, collaborations and impact updates
+
+First-party sources — primarily EVA INFO JP and the official Evangelion
+China Weibo — are checked twice a day. Each new item is added as one
+JSON record with a short introduction for lists and sharing and a
+detail article summarised and rewritten from the source in all eight
+languages, with its date, region tags (Japan, mainland China, Hong Kong,
+Taiwan, Korea, global/online), category and a link to the original.
+News is never reposted word for word. When an item involves a brand
+collaboration, an event or cultural impact, the Collaboration Records
+and Impact sections are updated alongside the news item.
+
+Each language has an RSS 2.0 feed: `/feed.xml` for English and
+`/<locale>/feed.xml` for the other seven languages, linked from the
+page head and footer and listed in the sitemap.
+
+## Editorial principles
+
+- **Facts and interpretation are kept apart.** Plot facts follow the
+  publicly broadcast and released versions; interpretation is labelled
+  as audience reading, not official canon, and gaps are not filled by
+  speculation.
+- **First-party sources first.** Official announcements and primary
+  documents from the organisation or brand itself take priority.
+  Second-hand reporting is a lead only: it is traced to a first-party
+  source before use, and anything that cannot be confirmed is labelled
+  unconfirmed.
+- **Short introductions, article-length details.** List introductions
+  stay brief; detail pages are written as articles summarised and
+  rewritten from their sources, with source links.
+- **Images that match, without duplicates.** Images must match their
+  subject and come from the related first-party source where possible;
+  non-first-party images are cross-checked against at least two
+  sources, and different items do not share the same image.
+- **Spoilers under the reader's control.** The site defaults to full
+  spoilers, with a toolbar toggle covering endings, deaths and truths
+  without hiding basic settings.
+
+This is not an official news source, a shop or a ticket seller: event
+dates, prices, stock and sales schedules follow official announcements,
+and collaboration records are curation only. No derivative works are
+published or sold here, and no pirated content is provided.
 
 ## Project structure
 
-Built with React, Next.js and TypeScript, exported as a fully static site
-(`output: 'export'`) for GitHub Pages.
+Built with React, Next.js and TypeScript, exported as a fully static
+site (`output: 'export'`) for GitHub Pages.
 
 ```
-app/                        Routes, one per view (home, story, episodes,
-                            rebuild, watch, people, atlas, scenes, music,
-                            quiz, analysis, symbols, pilgrimage, anno,
-                            manga, behind, impact, news, sources, search,
-                            bookmarks, about), plus static news pagination
-                            and locale-prefixed forms of every view and
-                            detail page (app/[locale]/...)
+app/                        Routes: one per view (home, about, news,
+                            bookmarks, official, story, episodes,
+                            rebuild, watch, codex, people, scenes,
+                            music, quiz, analysis, symbols,
+                            pilgrimage, anno, manga, impact, collab,
+                            behind, sources), detail pages
+                            under codex/collab/impact/news/people/
+                            scenes, static news pagination, locale-
+                            prefixed forms (app/[locale]/...), RSS
+                            feeds (app/feed.xml, app/[locale]/feed.xml),
+                            sitemap, robots and PWA manifest
 components/                 Shell, navigation, cards and interactive pieces
-content/                    Page content modules
+content/pages/              Page content modules, one per view
 data/
   i18n/                     Translation dictionaries, split by topic.
-                            Values are [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr].
+                            Values are [zh-Hant, yue, zh-Hans, en, ja,
+                            ko, es, fr].
   news/                     Latest-news records, one JSON file per item
-                            (data/news/<id>.json). Adding news means adding
-                            one such file only — no code changes; list,
-                            pagination, detail pages and search strings are
-                            generated at build time. Each record carries
-                            i18n.short (brief summary for lists/share) and
-                            i18n.full (detailed translated summary / key
-                            points for the detail page; never a verbatim
-                            repost — always link the original source).
-lib/                        Shared logic, SEO metadata and data loading
+                            (data/news/<id>.json). Adding news means
+                            adding one such file only — no code changes;
+                            list, pagination, detail pages, RSS and
+                            search strings are generated at build time.
+                            Each record carries i18n.short (brief
+                            introduction for lists/share) and i18n.full
+                            (detail article summarised from the source;
+                            never a verbatim repost — always link the
+                            original).
+  navigation.json           Views and navigation groups
+  page-meta.json            Per-view names, descriptions and images
+  slugs.json                SEO slugs for every detail page
+  scenes.json, music.json,  Structured data for scenes, music, quiz,
+  quiz.json, ...            pilgrimage places and bookmarks
+lib/                        Shared logic: i18n/localisation, SEO metadata,
+                            news and detail-page generation, slugs, RSS,
+                            share cards, search, pilgrimage map
 public/
   assets/images/            Images as individual files, referenced by path
+  assets/fonts/             Self-hosted open-license fonts (see below)
+  search-index.json         Cross-page search index (committed; news
+                            entries regenerated at build time)
+  sw.js, offline.html       PWA service worker and offline page
   CNAME                     GitHub Pages custom domain
+scripts/                    Generators for the news/runtime dictionaries,
+                            detail-page slugs and brand images
 ```
 
-Content, data and logic are kept separate: copy lives in `content/` plus
-`data/i18n/`, structured data lives in `data/`, and behaviour lives in
-`components/` and `lib/`.
+Content, data and logic are kept separate: copy lives in
+`content/pages/` plus `data/i18n/`, structured data lives in `data/`,
+and behaviour lives in `components/` and `lib/`. The generated
+dictionaries (`data/i18n-runtime.json`, `data/i18n-quiz.json`,
+`data/i18n-graph.json`, `public/news-dict.json`) are committed because
+CI typechecks before building; `prebuild`/`predev` regenerate them so
+builds never ship stale keys.
 
 ## Running locally
 
@@ -95,31 +192,37 @@ Production build (static export to `out/`):
 
 ```sh
 npm run build
+npm run typecheck
 ```
 
 ## Deployment
 
 GitHub Actions builds the static export and publishes it to GitHub Pages
 from the `main` branch, with the custom domain in `public/CNAME`
-(`eva.huanxiang.io`). CI runs dependency audit, typecheck and build;
-Dependabot keeps dependencies current.
+(`eva.huanxiang.io`). CI runs dependency audit, typecheck and build on
+pushes and pull requests; a Lighthouse workflow checks the built site,
+and Dependabot keeps dependencies current.
 
-## Brand images
+## Brand images and fonts
 
 Logo, icons and per-language share (OG) images are generated by
 `scripts/generate-brand-images.py` using only free/open-license fonts:
-Playfair Display Bold (vendored in `scripts/fonts/` with its license)
-and Noto Sans/Serif CJK Bold, both under the SIL Open Font License 1.1.
-No commercial or proprietary fonts are used. The icon is the A1 square
-with Playfair lettering, wider hazard stripes and a faint hexagon
-honeycomb; the wide OG cards add the 機密 stamp. English/Latin text on
-the site itself is also set in Playfair Display, self-hosted as a Latin
-subset in `public/assets/fonts/` (license alongside it).
+Playfair Display (vendored in `scripts/fonts/` with its license) and
+Noto Sans/Serif CJK, both under the SIL Open Font License 1.1. The icon
+is the A1 square with Playfair lettering, wider hazard stripes and a
+faint hexagon honeycomb; the wide OG cards add the 機密 stamp. No
+commercial or proprietary fonts are used anywhere.
+
+Site text is set in Abril Fatface for Latin and Shippori Mincho B1
+(weight 800) for CJK, self-hosted as subsets in `public/assets/fonts/`
+with their OFL license texts alongside.
 
 ## Disclaimer
 
-This is an unofficial, non-commercial archive. Evangelion and all related
-names, images and material are the property of their respective rights
-holders, including khara. No affiliation or endorsement is implied. News
-summaries link back to their original sources. See `LICENSE` for the
-distinction between site code and content rights.
+This is an unofficial, non-commercial archive. It is not run by khara,
+GAINAX, EVANGELION STORE or any official body, and no affiliation or
+endorsement is implied. Evangelion and all related names, images and
+material are the property of their respective rights holders, including
+khara and the brands concerned. News summaries link back to their
+original sources. See `LICENSE` for the distinction between site code
+and content rights.
