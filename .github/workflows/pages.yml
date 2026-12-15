@@ -1,11 +1,14 @@
 name: Deploy to GitHub Pages
 
-# Prepared for the Next.js cutover (app at repo root). Not yet live:
-# cutover needs user approval. CI checks (audit/typecheck) run in the
-# build job so a failing check blocks deployment.
+# Build job gates deployment: data validation, then `npm run build`
+# (prebuild generates indexes/shards once, next build type-checks,
+# post-build writes redirect stubs). Audit runs in CI (PR + weekly),
+# not on the deploy path.
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - '**.md'
   workflow_dispatch:
 
 permissions:
@@ -26,11 +29,15 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - run: npm ci
-      - run: npm audit --audit-level=high
+      - uses: actions/cache@v4
+        with:
+          path: .next/cache
+          key: ${{ runner.os }}-next-${{ hashFiles('package-lock.json') }}-${{ hashFiles('app/**/*.tsx', 'components/**/*.tsx', 'lib/**/*.ts', 'app/**/*.css') }}
+          restore-keys: |
+            ${{ runner.os }}-next-${{ hashFiles('package-lock.json') }}-
+            ${{ runner.os }}-next-
+      - run: npm ci --prefer-offline --no-audit --no-fund
       - run: npm run validate
-      - run: npm run generate
-      - run: npm run typecheck
       - run: npm run build
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
