@@ -372,3 +372,12 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .edmeta{color:var(--mut);font-family:var(--mono);font-size:calc(12px*var(--fscale,1));overflow-wrap:anywhere}
 .edsrclink{color:var(--mut);text-decoration:none}
 .edsrclink:hover,.edsrclink:focus-visible{color:var(--acc)}
+
+/* Article-form detail text (all detail pages): lead summary plus
+   headed, multi-paragraph body — never a single paragraph. */
+.detailview .impactcard .shortdesc{display:block;font-size:calc(17px*var(--fscale,1));line-height:1.75;color:#e8e2d4;border-left:3px solid var(--acc);padding-left:12px;margin:10px 0 4px}
+.articlebody h4,.newsfull h4,.cx .in h4,.scene .ctx h4{font-family:var(--serif);font-size:calc(16.5px*var(--fscale,1));letter-spacing:.06em;color:var(--acc);margin:18px 0 6px}
+.articlebody p,.newsfull p{line-height:1.85;margin:0 0 10px}
+.detailcard .person dl dt{font-family:var(--serif);color:var(--acc);letter-spacing:.06em;margin-top:16px}
+.detailcard .person dl dd{line-height:1.85;margin:4px 0 0}
+.albumcard .albnote{line-height:1.8}
