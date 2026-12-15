@@ -26,18 +26,12 @@ export function generateStaticParams(): {
   view: string;
   id: string;
 }[] {
+  /* Real detail pages only. Old code-id URLs and moved-collab
+     impact URLs are tiny post-build redirect stubs
+     (scripts/generate-redirects.mjs), not Next routes: as routes
+     they doubled the static page count (~35k shell pages). */
   const details = DETAIL_SECTIONS.flatMap((section) =>
-    detailItems(section).flatMap((item) => [
-      { view: section, id: item.slug },
-      { view: section, id: item.id },
-    ]),
-  );
-  /* Redirect stubs for collab items at their old locale impact URLs. */
-  details.push(
-    ...detailItems('collab').flatMap((item) => [
-      { view: 'impact' as const, id: item.slug },
-      { view: 'impact' as const, id: item.id },
-    ]),
+    detailItems(section).map((item) => ({ view: section, id: item.slug })),
   );
   const newsPages = Array.from({ length: NEWS_PAGES }, (_, i) => ({
     view: 'news',

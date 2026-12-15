@@ -9,7 +9,9 @@ import { detailItems } from '../../../../lib/details';
 /* Independent detail URL per shareable codex item (SEO + share
    links). Locale forms live under app/[locale]/[view]/[id]. */
 export function generateStaticParams(): { id: string }[] {
-  return detailItems('codex').flatMap((d) => [{ id: d.slug }, { id: d.id }]);
+  /* Old code-id URLs are tiny post-build redirect stubs
+     (scripts/generate-redirects.mjs), not Next routes. */
+  return detailItems('codex').map((d) => ({ id: d.slug }));
 }
 
 export const dynamicParams = false;

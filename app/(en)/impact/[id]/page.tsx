@@ -12,13 +12,9 @@ import { detailItems } from '../../../../lib/details';
 /* Independent detail URL per shareable impact item (SEO + share
    links). Locale forms live under app/[locale]/[view]/[id]. */
 export function generateStaticParams(): { id: string }[] {
-  /* Impact items plus redirect stubs for collab items that used to
-     live at /impact/<id>/ before moving to /collab/<id>/. */
-  const ids = new Set([
-    ...detailItems('impact').flatMap((d) => [d.slug, d.id]),
-    ...detailItems('collab').flatMap((d) => [d.slug, d.id]),
-  ]);
-  return [...ids].map((id) => ({ id }));
+  /* Old code-id and moved-collab URLs are tiny post-build
+     redirect stubs (scripts/generate-redirects.mjs). */
+  return detailItems('impact').map((d) => ({ id: d.slug }));
 }
 
 export const dynamicParams = false;
