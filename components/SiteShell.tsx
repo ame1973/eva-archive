@@ -324,7 +324,12 @@ export default function SiteShell({
     const site = t('ui.title');
     let title = m.name ? m.name[i] + (i === 3 ? ' | ' : '｜') + site : site;
     let desc = m.desc[i];
-    let img = m.img.startsWith('assets/') ? '/' + m.img : m.img;
+    let img =
+      view === 'home'
+        ? `/assets/images/og-${lang}.png`
+        : m.img.startsWith('assets/')
+          ? '/' + m.img
+          : m.img;
     /* Detail pages (/news/<id>/ etc.) carry per-item eight-language
        meta in data-detail-* attributes; prefer it over the listing
        page meta so shared/indexed items keep their own title. */

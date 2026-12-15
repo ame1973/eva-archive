@@ -190,7 +190,14 @@ export function pageMetadata(
   const name = m.name ? pickLang(m.name, lang) : null;
   const title = name ? name + (lang === 'en' ? ' | ' : '｜') + site : site;
   const desc = pickLang(m.desc, lang);
-  const img = m.img.startsWith('assets/') ? '/' + m.img : m.img;
+  // Homepage share image is the logo-based OG card in the route's
+  // language (English on the unprefixed route), not the cover art.
+  const img =
+    view === 'home'
+      ? `/assets/images/og-${lang}.png`
+      : m.img.startsWith('assets/')
+        ? '/' + m.img
+        : m.img;
   const unprefixedCanonical = canonicalPath ?? routePath(view);
   const canonical = localizedPath(unprefixedCanonical, lang);
   return {
@@ -233,7 +240,12 @@ export function pageJsonLdFor(
   lang: Lang = DEFAULT_LANG,
 ): object {
   const m = PAGE_META[view] ?? PAGE_META.home;
-  const img = m.img.startsWith('assets/') ? '/' + m.img : m.img;
+  const img =
+    view === 'home'
+      ? `/assets/images/og-${lang}.png`
+      : m.img.startsWith('assets/')
+        ? '/' + m.img
+        : m.img;
   return pageJsonLd({
     view,
     name: m.name ? pickLang(m.name, lang) : 'EVA Archive',
