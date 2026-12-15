@@ -992,6 +992,7 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 /* news region tags + filter */
 .regiontag{display:inline-block;background:transparent;border:1px solid var(--line);color:var(--ink-dim,var(--ink));
   font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.06em;padding:2px 9px;clip-path:var(--cut-sm)}
+.regionline{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
 .seg-region{margin-top:-8px}
 .seg-region button{padding:8px 13px;font-size:14px;min-height:40px}
 .newsempty{color:var(--ink-dim,var(--ink));text-align:center;padding:28px 12px;font-size:15px}

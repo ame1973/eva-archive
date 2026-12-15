@@ -795,6 +795,71 @@ export function initPageRuntime(
     });
   });
 
+  /* Collab region filter (same region codes/labels as news).
+     A specific region searches across every category: all panels
+     show, non-matching cards and empty panels hide. Choosing a
+     category tab resets the region to all. */
+  const collabRegionBtns = document.querySelectorAll(
+    '#view-collab .seg button[data-collabregion]',
+  );
+  if (collabRegionBtns.length) {
+    const applyCollabRegion = (region: string) => {
+      collabRegionBtns.forEach((x) => {
+        x.setAttribute(
+          'aria-pressed',
+          x.getAttribute('data-collabregion') === region ? 'true' : 'false',
+        );
+      });
+      document
+        .querySelectorAll('#view-collab .collabcard')
+        .forEach((card) => {
+          const ok =
+            region === 'all' ||
+            (card.getAttribute('data-region') || '')
+              .split(' ')
+              .includes(region);
+          card.classList.toggle('hide', !ok);
+        });
+      if (region !== 'all') {
+        document
+          .querySelectorAll('#view-collab .subpanel')
+          .forEach((panel) => {
+            const any = panel.querySelector('.collabcard:not(.hide)');
+            (panel as HTMLElement).hidden = !any;
+          });
+        document
+          .querySelectorAll(
+            '.seg button[data-group="collab"][data-target]',
+          )
+          .forEach((x) => x.setAttribute('aria-pressed', 'false'));
+      }
+      window.dispatchEvent(new CustomEvent('eva:sub', { detail: 'collab-region' }));
+    };
+    collabRegionBtns.forEach((b) => {
+      b.addEventListener('click', () => {
+        const region = b.getAttribute('data-collabregion')!;
+        if (region === 'all') {
+          applyCollabRegion('all');
+          const selected =
+            document.querySelector(
+              '.seg button[data-group="collab"][data-target][aria-pressed="true"]',
+            ) ||
+            document.querySelector(
+              '.seg button[data-group="collab"][data-target]',
+            );
+          if (selected) activateSub(selected.getAttribute('data-target')!);
+        } else {
+          applyCollabRegion(region);
+        }
+      });
+    });
+    document
+      .querySelectorAll('.seg button[data-group="collab"][data-target]')
+      .forEach((b) => {
+        b.addEventListener('click', () => applyCollabRegion('all'));
+      });
+  }
+
   /* In-page jumps (official channels list) */
   document.querySelectorAll('.view [data-official-jump]').forEach((b) => {
     b.addEventListener('click', () => {
