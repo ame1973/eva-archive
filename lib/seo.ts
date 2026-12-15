@@ -17,6 +17,21 @@ import {
 
 export const SITE_URL = 'https://eva.huanxiang.io';
 export const SITE_NAME = 'EVA Archive';
+
+export const SITE_NAMES: Record<Lang, string> = {
+  en: 'EVA Archive',
+  'zh-Hant': 'EVA 檔案',
+  yue: 'EVA 檔案',
+  'zh-Hans': 'EVA 档案',
+  ja: 'EVA アーカイブ',
+  ko: 'EVA 아카이브',
+  es: 'Archivo EVA',
+  fr: 'Archives EVA',
+};
+
+export function siteName(lang: Lang = DEFAULT_LANG): string {
+  return SITE_NAMES[lang];
+}
 export const LANGUAGES = LANGS;
 
 export function routePath(view: string, lang: Lang = DEFAULT_LANG): string {
@@ -59,9 +74,9 @@ export function pageJsonLd({
   const homeUrl = absoluteUrl(routePath('home', lang));
   const breadcrumb =
     view === 'home'
-      ? [{ '@type': 'ListItem', position: 1, name: SITE_NAME, item: homeUrl }]
+      ? [{ '@type': 'ListItem', position: 1, name: siteName(lang), item: homeUrl }]
       : [
-          { '@type': 'ListItem', position: 1, name: SITE_NAME, item: homeUrl },
+          { '@type': 'ListItem', position: 1, name: siteName(lang), item: homeUrl },
           { '@type': 'ListItem', position: 2, name, item: url },
         ];
   return {
@@ -74,7 +89,7 @@ export function pageJsonLd({
         name,
         description,
         inLanguage: lang,
-        isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: homeUrl },
+        isPartOf: { '@type': 'WebSite', name: siteName(lang), url: homeUrl },
         primaryImageOfPage: absoluteUrl(image),
         breadcrumb: { '@id': url + '#breadcrumb' },
       },

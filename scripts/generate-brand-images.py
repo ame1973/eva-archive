@@ -157,14 +157,14 @@ def make_logo(size=1024, maskable=False):
 
 # lang -> (top line, unofficial label, font for top line)
 OG_TEXT = {
-    "en": ("Evangelion Information Archive", "Unofficial", HELV),
-    "zh-Hant": ("EVA 資訊站", "非官方", SANS_CJK),
-    "yue": ("EVA 資訊站", "非官方", SANS_CJK),
-    "zh-Hans": ("EVA 资讯站", "非官方", SANS_CJK),
-    "ja": ("エヴァ情報サイト", "非公式", SANS_CJK),
-    "ko": ("EVA 정보 사이트", "비공식", SANS_CJK),
-    "es": ("Archivo de información de Evangelion", "No oficial", HELV),
-    "fr": ("Archives d'informations Evangelion", "Non officiel", HELV),
+    "en": ("EVA Archive", "Unofficial", HELV),
+    "zh-Hant": ("EVA 檔案", "非官方", SANS_CJK),
+    "yue": ("EVA 檔案", "非官方", SANS_CJK),
+    "zh-Hans": ("EVA 档案", "非官方", SANS_CJK),
+    "ja": ("EVA アーカイブ", "非公式", SANS_CJK),
+    "ko": ("EVA 아카이브", "비공식", SANS_CJK),
+    "es": ("Archivo EVA", "No oficial", HELV),
+    "fr": ("Archives EVA", "Non officiel", HELV),
 }
 
 

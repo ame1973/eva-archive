@@ -11,7 +11,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: 'EVA Archive',
     short_name: 'EVA Archive',
     description:
-      'An unofficial Evangelion information site: story and episode guides, characters, codex, iconic scenes, music, latest news and official channels, in eight languages.',
+      'An unofficial Evangelion archive: story and episode guides, characters, codex, iconic scenes, music, latest news and official channels, in eight languages.',
     lang: 'en',
     start_url: '/',
     scope: '/',
