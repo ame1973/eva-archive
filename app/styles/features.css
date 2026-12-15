@@ -235,3 +235,19 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .sharetext{font-size:calc((14px)*var(--fscale,1))}
 .shareplat{font-size:calc((13px)*var(--fscale,1))}
 .shareignote{font-size:calc((12.5px)*var(--fscale,1))}
+
+/* Impact-chain summary cards: labelled 起點/過程/結果 segments,
+   discreet small share button bottom-right */
+.synthgrid{grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));align-items:stretch;margin:14px 0 18px}
+.synthcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc);clip-path:var(--cut);padding:16px 18px 12px}
+.synthcard h3{margin:0 0 2px;font-size:calc(18px*var(--fscale,1));letter-spacing:.02em}
+.synthcard .org{margin:0 0 12px;color:var(--acc2);font-family:var(--mono);font-size:calc(13px*var(--fscale,1));letter-spacing:.06em}
+.synthcard>p:not(.org){margin:0}
+.synseg{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:8px 0;border-top:1px dashed var(--line);line-height:1.65;font-size:calc(15px*var(--fscale,1))}
+.synseg:first-child{border-top:none;padding-top:0}
+.synlabel{color:var(--amber);font-family:var(--mono);font-weight:700;font-size:calc(13px*var(--fscale,1));letter-spacing:.12em;padding-top:3px;white-space:nowrap}
+.synseg:last-child .synlabel{color:var(--acc2)}
+.syntext{color:var(--ink)}
+.sharebtn-sm{align-self:flex-end;min-height:30px;margin:10px 0 0;padding:3px 10px;font-size:calc(12px*var(--fscale,1));letter-spacing:.1em;opacity:.75}
+.sharebtn-sm:hover,.sharebtn-sm:focus-visible{opacity:1}
+@media(max-width:560px){.synseg{grid-template-columns:3em 1fr;gap:8px}}
