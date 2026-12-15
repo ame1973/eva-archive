@@ -40,11 +40,12 @@ export function generateSitemaps(): { id: string }[] {
   ];
 }
 
-export default function sitemap({
-  id,
+export default async function sitemap({
+  id: idPromise,
 }: {
-  id: string;
-}): MetadataRoute.Sitemap {
+  id: Promise<string>;
+}): Promise<MetadataRoute.Sitemap> {
+  const id = await idPromise;
   const latestNews = news[0]?.date ? new Date(news[0].date + 'T00:00:00Z') : undefined;
   const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
     (view) =>
