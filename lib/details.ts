@@ -250,7 +250,8 @@ function peopleItems(): DetailItem[] {
         titles: dictText(`pp.${id}.name`),
         descs: dictText(`pp.${id}.role`).map(stripTags),
         image: firstImage(card),
-        html: card,
+        // Panels are tab-hidden on the list page; a detail page must show its own.
+        html: card.replace(/\s+hidden(?=[\s>])/, ''),
       },
     ];
   });
