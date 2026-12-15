@@ -338,7 +338,7 @@ export default function SiteShell({
       try {
         const titles = JSON.parse(detailEl.getAttribute('data-detail-titles') ?? '[]') as string[];
         const descs = JSON.parse(detailEl.getAttribute('data-detail-descs') ?? '[]') as string[];
-        if (titles[i] || titles[3]) title = (titles[i] || titles[3]) + ' | EVA ARCHIVE';
+        if (titles[i] || titles[3]) title = (titles[i] || titles[3]) + ' | ' + site;
         if (descs[i] || descs[3]) desc = descs[i] || descs[3];
         img = detailEl.getAttribute('data-detail-image') ?? img;
       } catch {
@@ -1123,7 +1123,7 @@ export default function SiteShell({
       <footer className="sitefooter">
         <span data-i18n="ui.footer">{t('ui.footer')}</span>
         <p className="footmeta">
-          <span className="footbrand">EVA ARCHIVE</span>
+          <span className="footbrand" data-i18n="ui.title">{t('ui.title')}</span>
           {' · '}
           <span data-i18n="ui.unofficialSite">{t('ui.unofficialSite')}</span>
           {BUILD_TIME && (
@@ -1170,6 +1170,9 @@ export default function SiteShell({
           <button data-goto="bookmarks" onClick={() => navigate('bookmarks', null, {})}>
             <span data-i18n="sub.bookmarks">{t('sub.bookmarks')}</span>
           </button>
+          <a href={lang === 'en' ? '/feed.xml' : `/${lang}/feed.xml`}>
+            RSS
+          </a>
         </nav>
       </footer>
 

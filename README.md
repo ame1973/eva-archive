@@ -17,14 +17,14 @@ translated summaries and links to the original articles.
 
 ## Languages
 
-- English (default)
-- Traditional Chinese
-- Cantonese
-- Simplified Chinese
-- Japanese
-- Korean
-- Spanish
-- French
+- English (default) — EVA Archive
+- Traditional Chinese — EVA 檔案
+- Cantonese — EVA 檔案
+- Simplified Chinese — EVA 档案
+- Japanese — EVA アーカイブ
+- Korean — EVA 아카이브
+- Spanish — Archivo EVA
+- French — Archives EVA
 
 English keeps the original unprefixed URLs (`/`, `/story/`,
 `/news/<id>/`, ...); every other language has locale-prefixed URLs
