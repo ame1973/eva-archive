@@ -8,8 +8,7 @@
  * single-page app (scene/news filters, random-scene bag, quiz, graph
  * selection) lives in module state so it survives route changes.
  */
-import bookmarksData from '../data/bookmarks.json';
-import scenesData from '../data/scenes.json';
+import bookmarkIds from '../data/bookmark-ids.json';
 import placesData from '../data/pilgrimage-places.json';
 import {
   esc,
@@ -21,9 +20,7 @@ import {
   type JumpTarget,
 } from './eva';
 import { langIndex } from './i18n';
-import { initGraph } from './graph';
 import { initOrderedMasonry } from './masonry';
-import { initQuiz } from './quiz';
 import { initShare } from './share';
 
 interface BookmarkInfo {
@@ -34,7 +31,17 @@ interface BookmarkInfo {
   title: string[];
   sub: string[];
 }
-const BOOKMARKS = bookmarksData as unknown as Record<string, BookmarkInfo>;
+/* Full bookmark/scene data (8 languages) loads lazily, only on
+   pages that use it — bundling it everywhere cost ~460 KB of JSON
+   parse on the homepage (see lib/i18n.ts). */
+let BOOKMARKS: Record<string, BookmarkInfo> = {};
+let bookmarksPromise: Promise<void> | null = null;
+function ensureBookmarks(): Promise<void> {
+  bookmarksPromise ??= import('../data/bookmarks.json').then((m) => {
+    BOOKMARKS = m.default as unknown as Record<string, BookmarkInfo>;
+  });
+  return bookmarksPromise;
+}
 
 interface SceneCard {
   img: string | null;
@@ -45,7 +52,14 @@ interface SceneCard {
   ctx: (string | null)[];
   copy: string[];
 }
-const SCENES = scenesData as unknown as SceneCard[];
+let SCENES: SceneCard[] = [];
+let scenesPromise: Promise<void> | null = null;
+function ensureScenes(): Promise<void> {
+  scenesPromise ??= import('../data/scenes.json').then((m) => {
+    SCENES = m.default as unknown as SceneCard[];
+  });
+  return scenesPromise;
+}
 
 /* ---------------- module state (survives route changes) ---------------- */
 let scenePerson = 'all';
@@ -76,7 +90,7 @@ function loadBookmarks(): string[] {
 }
 
 export function bookmarkCount(): number {
-  return loadBookmarks().filter((id) => !!BOOKMARKS[id]).length;
+  return loadBookmarks().filter((id) => bookmarkIds.includes(id)).length;
 }
 
 function activateSub(targetId: string): void {
@@ -325,6 +339,22 @@ function gotoNewsPage(pg: number): void {
 
 /* ---------------- bookmarks ---------------- */
 function initBookmarks(disposers: (() => void)[]): void {
+  /* Only people/scenes/episodes (buttons) and bookmarks (list)
+     need the full bookmark data; skip the chunk elsewhere. */
+  const needed =
+    document.getElementById('bmList') ||
+    document.querySelector('#view-people .subpanel, #scenegrid .scene, #eplist details.ep');
+  if (!needed) return;
+  let disposed = false;
+  disposers.push(() => {
+    disposed = true;
+  });
+  void ensureBookmarks().then(() => {
+    if (!disposed) initBookmarksInner(disposers);
+  });
+}
+
+function initBookmarksInner(disposers: (() => void)[]): void {
   let saved = loadBookmarks();
   const isSaved = (id: string) => saved.includes(id);
   const persist = () => {
@@ -1000,24 +1030,62 @@ export function initPageRuntime(
     .querySelectorAll<HTMLImageElement>('.view img')
     .forEach((img) => wireZoomable(img));
 
-  /* Relationship graph + quiz */
-  disposers.push(initGraph());
-  disposers.push(initQuiz());
+  /* Relationship graph + quiz: lazy chunks (with their qz/gr
+     dictionaries) only on pages that contain them. */
+  let lazyDisposed = false;
+  disposers.push(() => {
+    lazyDisposed = true;
+  });
+  if (document.getElementById('relgraph')) {
+    void import('./graph').then((m) => {
+      if (!lazyDisposed) disposers.push(m.initGraph());
+    });
+  }
+  if (document.getElementById('quizbody')) {
+    void import('./quiz').then((m) => {
+      if (!lazyDisposed) disposers.push(m.initQuiz());
+    });
+  }
   initShare(view);
   /* Ordered masonry for collab/impact card grids (after share
      buttons exist, since they contribute to card height). */
   disposers.push(initOrderedMasonry());
 
-  /* Random scene panel (home) + scenes-page random jump */
-  if (document.getElementById('randomPanel')) {
-    if (lastRandom >= 0) renderRandom(lastRandom);
-    else drawRandom(false);
+  /* Random scene panel (home) + scenes-page random jump. The scene
+     data chunk loads when the panel approaches the viewport, not
+     during initial hydration (it sits well below the fold). */
+  const randomPanelEl = document.getElementById('randomPanel');
+  if (randomPanelEl) {
+    const loadRandom = () => {
+      void ensureScenes().then(() => {
+        if (lazyDisposed) return;
+        if (lastRandom >= 0) renderRandom(lastRandom);
+        else drawRandom(false);
+      });
+    };
+    if (typeof IntersectionObserver !== 'undefined') {
+      const io = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            io.disconnect();
+            loadRandom();
+          }
+        },
+        { rootMargin: '600px' },
+      );
+      io.observe(randomPanelEl);
+      disposers.push(() => io.disconnect());
+    } else {
+      loadRandom();
+    }
     document
       .getElementById('randomAgain')
       ?.addEventListener('click', () => drawRandom(true));
   }
   document.getElementById('sceneRandomJump')?.addEventListener('click', () => {
-    requestJump({ view: 'scenes', sceneIdx: pickRandom(), resetFilters: true });
+    void ensureScenes().then(() => {
+      requestJump({ view: 'scenes', sceneIdx: pickRandom(), resetFilters: true });
+    });
   });
 
   /* News filter + pager */

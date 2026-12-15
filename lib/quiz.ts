@@ -5,7 +5,12 @@
  * survives route changes, as it did across view switches originally.
  */
 import quizData from '../data/quiz.json';
+import quizDict from '../data/i18n-quiz.json';
 import { esc, eva, t } from './eva';
+import { registerExtraDict, type Dict } from './i18n';
+
+/* qz strings ship with this chunk only (see lib/i18n.ts). */
+registerExtraDict(quizDict as unknown as Dict);
 import { openShare } from './share';
 import { localizedPath } from './locale';
 

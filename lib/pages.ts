@@ -161,7 +161,6 @@ export function getPage(
     base = make();
     baseCache.set(view, base);
   }
-  if (lang === DEFAULT_LANG) return base;
   const cacheKey = `${lang}:${view}`;
   let localised = localisedCache.get(cacheKey);
   if (!localised) {

@@ -1,12 +1,11 @@
 /**
  * Server-side localisation of page HTML for locale-prefixed routes.
  *
- * The content partials carry English text with data-i18n keys; the
- * client runtime swaps in the reader's language after mount. For a
- * locale URL (/ja/story/, ...) the same swap is done at build time
- * so crawlers and no-JS readers get that language's content, title
- * and internal links directly. English (unprefixed) HTML is returned
- * unchanged. Server-only: news-record strings come from data/news.
+ * The content partials carry data-i18n keys (some elements empty);
+ * the swap to the URL's language — English included — is done at
+ * build time so first paint, crawlers and no-JS readers all get the
+ * final text and the browser bundle needs no content dictionary.
+ * Server-only: news-record strings come from data/news.
  */
 import ui from '../data/i18n/ui.json';
 import homeStory from '../data/i18n/home-story.json';
@@ -156,6 +155,10 @@ function localizeAttributes(html: string, lang: Lang): string {
 }
 
 export function localizeHtml(html: string, lang: Lang): string {
-  if (lang === DEFAULT_LANG) return html;
+  /* English too: many keyed elements ship empty in the partials and
+     were only filled by the client runtime after mount, which kept
+     the full dictionary in the browser bundle and left no-JS/crawler
+     readers with blanks. Filling at build time matches what
+     applyLangToDocument produced after hydration. */
   return localizeAttributes(localizeInnerHtml(html, lang), lang);
 }
