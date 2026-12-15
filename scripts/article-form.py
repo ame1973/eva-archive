@@ -152,18 +152,24 @@ def ids_in(page: str) -> set[str]:
 def do_impact() -> int:
     path = ROOT / "data" / "i18n" / "impact.json"
     data = load(path)
-    collab, impact = ids_in("collab"), ids_in("impact")
     changed = 0
     for key, values in data.items():
-        m = re.fullmatch(r"im\.([a-z]+\d+)\.p", key)
-        if not m:
+        if not re.fullmatch(r"im\.[a-z]+\d+\.p", key):
             continue
-        kind = "collab" if m.group(1) in collab else "impact"
-        new = [article(v, kind, i) for i, v in enumerate(values)]
+        new = [article(v, "impact", i) for i, v in enumerate(values)]
         if new != values:
             data[key] = new
             changed += 1
     save(path, data)
+    # Collaboration detail text lives in per-record data files.
+    for rec_path in sorted((ROOT / "data" / "collab").glob("*.json")):
+        rec = load(rec_path)
+        values = rec["i18n"]["p"]
+        new = [article(v, "collab", i) for i, v in enumerate(values)]
+        if new != values:
+            rec["i18n"]["p"] = new
+            save(rec_path, rec)
+            changed += 1
     return changed
 
 

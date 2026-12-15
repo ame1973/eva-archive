@@ -20,6 +20,7 @@ import behindNewsQuiz from '../data/i18n/behind-news-quiz.json';
 import impact from '../data/i18n/impact.json';
 import musicDict from '../data/i18n/music.json';
 import news from './news';
+import collab from './collab';
 import { DEFAULT_LANG, langIndex, localizedPath, type Lang } from './locale';
 
 type Dict = Record<string, readonly string[]>;
@@ -45,6 +46,15 @@ const DICT: Dict = Object.assign(
 for (const record of news) {
   for (const [suffix, values] of Object.entries(record.i18n)) {
     DICT[`nw.r.${record.id}.${suffix}`] = values;
+  }
+}
+
+/* Collaboration-record strings (im.<id>.*), derived from
+   data/collab records so adding a collaboration stays
+   add-record-only. */
+for (const record of collab) {
+  for (const [suffix, values] of Object.entries(record.i18n)) {
+    DICT[`im.${record.id}.${suffix}`] = values;
   }
 }
 

@@ -23,7 +23,7 @@ import {
 import pageMeta from '../data/page-meta.json';
 import codexHtml from '../content/pages/codex';
 import impactHtml from '../content/pages/impact';
-import collabHtml from '../content/pages/collab';
+import collab, { collabCardHtml } from './collab';
 import scenesHtml from '../content/pages/scenes';
 import peopleHtml from '../content/pages/people';
 import episodesCodex from '../data/i18n/episodes-codex.json';
@@ -197,26 +197,16 @@ function impactItems(): DetailItem[] {
 }
 
 function collabItems(): DetailItem[] {
-  return extractCards(
-    collabHtml,
-    /<(div)\b[^>]*class="[^"]*\bcollabcard\b[^"]*"[^>]*>/,
-  ).flatMap((card) => {
-    const km = card.match(/data-i18n="im\.([a-z]+\d+)\.t"/);
-    if (!km) return [];
-    const id = km[1];
-    return [
-      {
-        section: 'collab' as const,
-        id,
-        slug: slugFor('collab', id),
-        path: `/collab/${slugFor('collab', id)}/`,
-        titles: dictText(`im.${id}.t`),
-        descs: dictText(`im.${id}.s`).map(stripTags),
-        image: firstImage(card),
-        html: card,
-      },
-    ];
-  });
+  return collab.map((r) => ({
+    section: 'collab' as const,
+    id: r.id,
+    slug: slugFor('collab', r.id),
+    path: `/collab/${slugFor('collab', r.id)}/`,
+    titles: [...r.i18n.t],
+    descs: r.i18n.s.map(stripTags),
+    image: r.images[0]?.src ?? null,
+    html: collabCardHtml(r),
+  }));
 }
 
 function sceneItems(): DetailItem[] {

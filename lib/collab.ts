@@ -1,0 +1,167 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import type { LocalizedText } from './i18n';
+
+/**
+ * Collaboration records, one JSON file per item:
+ * data/collab/<id>.json — the same data-source pattern as latest
+ * news (data/news + lib/news.ts). Adding a collaboration = add one
+ * such file only (fields: id, category, order, regions, search,
+ * searchIdx, unconfirmed, titleFallback, images, sources,
+ * i18n{t,o,s,p,alt,alt2?}; s = short list description, p = article-
+ * form detail text, o = related brand/organisation). Cards and
+ * im.<id>.* dictionary strings are derived at build time.
+ * Server-only; never import client-side.
+ */
+export type CollabCategory =
+  | 'brands'
+  | 'fashion'
+  | 'games'
+  | 'travel'
+  | 'products'
+  | 'events';
+
+export interface CollabRecord {
+  id: string;
+  category: CollabCategory;
+  /** Position within the whole archive (category panels keep it). */
+  order: number;
+  regions: string[];
+  search: string;
+  searchIdx: number;
+  unconfirmed: boolean;
+  /** Server-rendered fallback title (localised at build time). */
+  titleFallback: string;
+  images: { src: string; alt: string; altKey: string; strip: number }[];
+  sources: { href: string; label: string }[];
+  /** One legacy card carries an extra closing tag; preserved so
+   *  the generated markup stays byte-identical to the original. */
+  extraCloseDiv?: boolean;
+  i18n: {
+    t: LocalizedText;
+    o: LocalizedText;
+    s: LocalizedText;
+    p: LocalizedText;
+    alt: LocalizedText;
+    [key: string]: LocalizedText;
+  };
+}
+
+export const COLLAB_CATEGORIES: CollabCategory[] = [
+  'brands',
+  'fashion',
+  'games',
+  'travel',
+  'products',
+  'events',
+];
+
+const REGKEY: Record<string, string> = {
+  jp: 'nw.rJp',
+  cn: 'nw.rCn',
+  hk: 'nw.rHk',
+  tw: 'nw.rTw',
+  kr: 'nw.rKr',
+  sg: 'nw.rSg',
+  global: 'nw.rGlobal',
+};
+
+function loadCollab(): CollabRecord[] {
+  const dir = path.join(process.cwd(), 'data', 'collab');
+  if (!fs.existsSync(dir)) return [];
+  const records: CollabRecord[] = [];
+  for (const file of fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith('.json'))
+    .sort()) {
+    const parsed: unknown = JSON.parse(
+      fs.readFileSync(path.join(dir, file), 'utf8'),
+    );
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+      throw new Error(`data/collab/${file} must contain one record object`);
+    }
+    const r = parsed as CollabRecord;
+    if (r.id !== file.replace(/\.json$/, '')) {
+      throw new Error(`data/collab/${file}: id must match the file name`);
+    }
+    records.push(r);
+  }
+  return records.sort((a, b) => a.order - b.order);
+}
+
+const collab: CollabRecord[] = loadCollab();
+export default collab;
+
+function esc(x: unknown): string {
+  return String(x ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+/** Card markup identical to the original content partial. */
+export function collabCardHtml(r: CollabRecord): string {
+  const strips = [...new Set(r.images.map((im) => im.strip))].sort(
+    (a, b) => a - b,
+  );
+  const imgHtml = strips
+    .map(
+      (si) =>
+        '<div class="imgstrip">' +
+        r.images
+          .filter((im) => im.strip === si)
+          .map(
+            (im) =>
+              `<figure><img src="${im.src}" alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async"></figure>`,
+          )
+          .join('') +
+        '</div>',
+    )
+    .join('');
+  const regionTags = r.regions
+    .filter((g) => g in REGKEY)
+    .map(
+      (g) =>
+        `<span class="regiontag"><span data-i18n="${REGKEY[g]}"></span></span>`,
+    )
+    .join('');
+  return (
+    `<div class="card trivia impactcard collabcard" data-region="${r.regions.join(' ')}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}">` +
+    `<h3><span data-i18n="im.${r.id}.t">${esc(r.titleFallback)}</span>` +
+    (r.unconfirmed
+      ? ' <span class="klabel"><span data-i18n="im.unconf">未確認</span></span>'
+      : '') +
+    '</h3>' +
+    imgHtml +
+    `<p class="regionline">${regionTags}</p>` +
+    `<p class="orgline"><span class="klabel"><span data-i18n="im.org">關聯品牌／機構</span></span> <span data-i18n="im.${r.id}.o"></span></p>` +
+    `<p class="shortdesc"><span data-i18n="im.${r.id}.s"></span></p>` +
+    `<div class="fulldesc articlebody"><span data-i18n="im.${r.id}.p"></span></div>` +
+    '<div class="offlinks">' +
+    r.sources
+      .map(
+        (s) =>
+          `<a class="offbtn" href="${s.href}" target="_blank" rel="noopener"><span data-i18n="im.src">出處</span> · ${esc(s.label)}↗</a>`,
+      )
+      .join('') +
+    '</div></div>' +
+    (r.extraCloseDiv ? '</div>' : '')
+  );
+}
+
+/** Fill the collab page skeleton (content/pages/collab.ts) from records. */
+export function collabPageHtml(skeleton: string): string {
+  let html = skeleton;
+  for (const cat of COLLAB_CATEGORIES) {
+    html = html.replace(
+      `<!--COLLAB_CARDS:${cat}-->`,
+      () =>
+        collab
+          .filter((r) => r.category === cat)
+          .map(collabCardHtml)
+          .join(''),
+    );
+  }
+  return html;
+}
