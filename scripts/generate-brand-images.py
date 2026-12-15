@@ -5,9 +5,9 @@ Logo lettering follows the approved 2026-12-15 Playfair design
 (option2b2-playfair5): Playfair Display Bold, all caps, tight
 tracking, mechanically compressed horizontally, V-A kerned closer
 (E-V normal spacing). OG card = faint hex background, green >EVA,
-red line, ARCHIVE, hazard stripe, 機密 stamp. Icon = original A1
-square with only the lettering font changed to Playfair (no stamp,
-no hex background).
+red line, ARCHIVE, hazard stripe, 機密 stamp. Icon = approved icon-final-v2: original A1 square, Playfair
+lettering one size down from full-bleed, wider hazard stripes,
+faint hexagon honeycomb kept, no stamp.
 
 Font licensing: only free/open-license fonts are used — Playfair
 Display (vendored in scripts/fonts/ with its license) and Noto
@@ -86,28 +86,72 @@ def hexpts(cx, cy, r):
     return [(cx + r * math.cos(math.radians(30 + 60 * i)),
              cy + r * math.sin(math.radians(30 + 60 * i))) for i in range(6)]
 
+def _paste_fit(img, text, y, target_w, fill, tracking, stretch_y):
+    """Render Playfair caps at a reference size, then scale to an
+    exact width (full-bleed icon lettering) with vertical stretch."""
+    S = img.width
+    f = font(HELV, 1000)
+    try:
+        f.set_variation_by_axes([700])
+    except Exception:
+        pass
+    tmp = Image.new("RGBA", (S * 3, 2000), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tmp)
+    x, prev = 10, ""
+    for c in text.upper():
+        if prev == "V" and c == "A":
+            x -= int(1000 * 0.128)  # approved V-A kern, E-V normal
+        d.text((x, 10), c, font=f, fill=fill + (255,))
+        x += d.textlength(c, font=f) + tracking
+        prev = c
+    tmp = tmp.crop(tmp.getbbox())
+    tmp = tmp.resize((max(1, int(tmp.width * 0.80)), tmp.height),
+                     Image.LANCZOS)
+    h = int(tmp.height * target_w / tmp.width * stretch_y)
+    tmp = tmp.resize((target_w, h), Image.LANCZOS)
+    img.paste(tmp, ((S - target_w) // 2, y), tmp)
+    return h
+
+
 def make_logo(size=1024, maskable=False):
-    """Original A1 square icon, only the lettering font changed to
-    Playfair Display Bold: black square, orange hazard stripes
-    top/bottom, green >EVA, red line, white ARCHIVE. No stamp,
-    no hex background."""
-    S = size * 2
+    """Approved icon-final-v2 (2026-12-15): original A1 square,
+    Playfair Display Bold lettering one size down from full-bleed
+    (>EVA 1760/2048 width, ARCHIVE 1680/2048), wider hazard
+    stripes (150/2048), faint hexagon honeycomb stronger to
+    the right (kept from the OG design), no 機密 stamp."""
+    S = 2048
     img = Image.new("RGB", (S, S), BLACK)
     d = ImageDraw.Draw(img)
-    shrink = 0.82 if maskable else 1.0
-    off = int(S * (1 - shrink) / 2)
-    stripe = int(S * 0.055)
-    hazard(d, 0, stripe, S)
-    hazard(d, S - stripe, stripe, S)
-    # >EVA centred, Playfair, V-A kerned (helv applies it)
-    w, h = helv(img, (S // 2, off + int(S * 0.24 * shrink)), ">EVA",
-                int(S * 0.34 * shrink), GREEN, anchor="ma", tracking=-4)
-    ly = off + int(S * 0.24 * shrink) + h + int(S * 0.05 * shrink)
-    d.rectangle([S // 2 - w // 2 + int(S * 0.07), ly,
-                 S // 2 + w // 2 - int(S * 0.02), ly + int(S * 0.028)],
-                fill=RED)
-    helv(img, (S // 2, ly + int(S * 0.07 * shrink)), "Archive",
-         int(S * 0.15 * shrink), WHITE, anchor="ma", tracking=-2)
+    for yy in range(0, S, 8):
+        d.line([(0, yy), (S, yy)], fill=(10, 14, 10))
+    ov = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    r = 170
+    dx, dy = r * 1.74, r * 1.5
+    for row in range(-1, 12):
+        for col in range(-1, 10):
+            cx = col * dx + (dx / 2 if row % 2 else 0)
+            cy = row * dy
+            a = int(14 + 40 * max(0.0, (cx - S * 0.5) / (S * 0.5)) ** 1.5) \
+                if cx > S * 0.5 else 14
+            od.polygon(hexpts(cx, cy, r), outline=(255, 102, 0, a), width=7)
+    img = Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
+    d = ImageDraw.Draw(img)
+    h1 = _paste_fit(img, ">EVA", 240, 1760, GREEN, tracking=-16,
+                    stretch_y=1.24)
+    line_y = 240 + h1 + 75
+    d.rectangle([170, line_y, S - 170, line_y + 58], fill=RED)
+    _paste_fit(img, "Archive", line_y + 125, 1680, WHITE, tracking=-8,
+               stretch_y=1.38)
+    hazard(d, 0, 150, S)
+    hazard(d, S - 150, 150, S)
+    if maskable:
+        # Keep the full-bleed artwork inside the maskable safe zone.
+        inner = img.resize((int(S * 0.82), int(S * 0.82)), Image.LANCZOS)
+        canvas = Image.new("RGB", (S, S), BLACK)
+        canvas.paste(inner, ((S - inner.width) // 2,
+                             (S - inner.height) // 2))
+        img = canvas
     return img.resize((size, size), Image.LANCZOS)
 
 
