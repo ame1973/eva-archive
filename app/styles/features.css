@@ -252,8 +252,15 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .sharebtn-sm:hover,.sharebtn-sm:focus-visible{opacity:1}
 @media(max-width:560px){.synseg{grid-template-columns:3em 1fr;gap:8px}}
 
-/* Collab/impact card grids: masonry columns so uneven card heights
-   leave no blank gaps (mobile single column) */
-#view-collab .grid.g2,#view-impact .subpanel .grid.g2{display:block;columns:2;column-gap:14px}
-#view-collab .grid.g2>.impactcard,#view-impact .subpanel .grid.g2>.impactcard{break-inside:avoid;margin:0 0 14px;width:100%;box-sizing:border-box}
-@media(max-width:760px){#view-collab .grid.g2,#view-impact .subpanel .grid.g2{columns:1}}
+/* Collab/impact card grids: strict row-wise grid — cards read
+   left-to-right, then the next row, so chronological order is
+   unambiguous. CSS columns / masonry packing must not be used here:
+   they fill down one column (or tuck later cards into earlier gaps)
+   and scramble the time order. Rows stretch to the taller card and
+   the share button pins to the card bottom, so height differences
+   become breathing room inside the card instead of blank gaps
+   between cards. Mobile single column. */
+#view-collab .grid.g2,#view-impact .subpanel .grid.g2{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;row-gap:14px;align-items:stretch}
+#view-collab .grid.g2>.impactcard,#view-impact .subpanel .grid.g2>.impactcard{display:flex;flex-direction:column;margin:0;width:100%;box-sizing:border-box;min-width:0}
+#view-collab .grid.g2>.impactcard>.sharebtn,#view-impact .subpanel .grid.g2>.impactcard>.sharebtn{align-self:flex-start;margin-top:auto}
+@media(max-width:760px){#view-collab .grid.g2,#view-impact .subpanel .grid.g2{grid-template-columns:1fr}}
