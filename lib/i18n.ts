@@ -21,6 +21,7 @@ import episodesDetail from '../data/i18n/episodes-detail.json';
 import scenesDetail from '../data/i18n/scenes-detail.json';
 import behindNewsQuiz from '../data/i18n/behind-news-quiz.json';
 import impact from '../data/i18n/impact.json';
+import musicDict from '../data/i18n/music.json';
 import { LANGS, isLang, langIndex, type Lang } from './locale';
 
 export { LANGS, isLang, langIndex, type Lang };
@@ -49,6 +50,7 @@ const DICT: Dict = Object.assign(
   scenesDetail,
   behindNewsQuiz,
   impact,
+  musicDict,
 ) as Dict;
 
 /** Merge page-scoped strings (news records) into the dictionary. */

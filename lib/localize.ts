@@ -19,6 +19,7 @@ import episodesDetail from '../data/i18n/episodes-detail.json';
 import scenesDetail from '../data/i18n/scenes-detail.json';
 import behindNewsQuiz from '../data/i18n/behind-news-quiz.json';
 import impact from '../data/i18n/impact.json';
+import musicDict from '../data/i18n/music.json';
 import news from './news';
 import { DEFAULT_LANG, langIndex, localizedPath, type Lang } from './locale';
 
@@ -37,6 +38,7 @@ const DICT: Dict = Object.assign(
   scenesDetail,
   behindNewsQuiz,
   impact,
+  musicDict,
 ) as Dict;
 
 /* News-record strings (nw.r.*), derived from data/news records so

@@ -1,0 +1,932 @@
+{
+ "md.h.disc": [
+  "完整專輯目錄",
+  "完整專輯目錄",
+  "完整专辑目录",
+  "Complete Album Discography",
+  "アルバム完全目録",
+  "앨범 전체 목록",
+  "Discografía completa de álbumes",
+  "Discographie complète des albums"
+ ],
+ "md.discLead": [
+  "按發行日期排列。平台按鈕只列已核實連結；「全平台」為唱片公司官方整合連結（涵蓋 Spotify、Apple Music、LINE MUSIC、Amazon Music、YouTube Music、KKBOX 等，實際供應視地區而定）。標「未確認」者為第一方來源未齊。",
+  "按發行日期排。平台掣只列核實咗嘅連結；「全平台」係唱片公司官方整合連結（包 Spotify、Apple Music、LINE MUSIC、Amazon Music、YouTube Music、KKBOX 等，實際供應睇地區）。標「未確認」即係第一方來源未齊。",
+  "按发行日期排列。平台按钮只列已核实链接；「全平台」为唱片公司官方整合链接（涵盖 Spotify、Apple Music、LINE MUSIC、Amazon Music、YouTube Music、KKBOX 等，实际供应视地区而定）。标「未确认」者为第一方来源未齐。",
+  "In release order. Platform buttons list verified links only; “All platforms” is the label’s official smart link (Spotify, Apple Music, LINE MUSIC, Amazon Music, YouTube Music, KKBOX and more; availability varies by region). Items marked “Unconfirmed” lack a complete first-party source.",
+  "発売順。プラットフォームボタンは確認済みリンクのみ。「全プラットフォーム」はレーベル公式の統合リンク（Spotify、Apple Music、LINE MUSIC、Amazon Music、YouTube Music、KKBOX等。配信状況は地域により異なる）。「未確認」は一次情報が揃っていないもの。",
+  "발매 순. 플랫폼 버튼은 확인된 링크만 표시. “전체 플랫폼”은 음반사의 공식 통합 링크(Spotify, Apple Music, LINE MUSIC, Amazon Music, YouTube Music, KKBOX 등, 지역별 제공 상이). “미확인”은 1차 출처가 완전하지 않은 항목.",
+  "Por orden de lanzamiento. Los botones solo muestran enlaces verificados; «Todas las plataformas» es el enlace oficial de la discográfica (Spotify, Apple Music, LINE MUSIC, Amazon Music, YouTube Music, KKBOX y más; disponibilidad según región). «Sin confirmar» indica falta de fuente primaria completa.",
+  "Par ordre de sortie. Les boutons ne montrent que des liens vérifiés ; « Toutes plateformes » est le lien officiel du label (Spotify, Apple Music, LINE MUSIC, Amazon Music, YouTube Music, KKBOX, etc. ; disponibilité selon la région). « Non confirmé » signale une source primaire incomplète."
+ ],
+ "md.h.singles": [
+  "單曲與 EP",
+  "單曲同 EP",
+  "单曲与 EP",
+  "Singles & EPs",
+  "シングル・EP",
+  "싱글·EP",
+  "Sencillos y EP",
+  "Singles et EP"
+ ],
+ "md.h.songs": [
+  "重點歌曲一覽",
+  "重點歌曲一覽",
+  "重点歌曲一览",
+  "Key Songs at a Glance",
+  "主要楽曲一覧",
+  "주요 곡 목록",
+  "Canciones clave",
+  "Chansons essentielles"
+ ],
+ "md.songsLead": [
+  "主題歌、插曲與代表性配樂：演唱／作曲／作詞與使用位置。",
+  "主題歌、插曲同代表性配樂：演唱／作曲／作詞同使用位置。",
+  "主题歌、插曲与代表性配乐：演唱／作曲／作词与使用位置。",
+  "Theme songs, insert songs and signature score cues: vocalist, composer, lyricist and where each is used.",
+  "主題歌・挿入歌・代表的な劇伴：歌唱／作曲／作詞と使用場面。",
+  "주제가·삽입곡·대표 BGM: 가수/작곡/작사와 사용 장면.",
+  "Temas principales, canciones insertadas y piezas representativas: intérprete, compositor, letrista y dónde suenan.",
+  "Thèmes, chansons insérées et morceaux emblématiques : interprète, compositeur, parolier et utilisation."
+ ],
+ "md.tracklist": [
+  "曲目",
+  "曲目",
+  "曲目",
+  "Tracklist",
+  "収録曲",
+  "수록곡",
+  "Lista de temas",
+  "Titres"
+ ],
+ "md.unconf": [
+  "未確認",
+  "未確認",
+  "未确认",
+  "Unconfirmed",
+  "未確認",
+  "미확인",
+  "Sin confirmar",
+  "Non confirmé"
+ ],
+ "md.source": [
+  "來源 ↗",
+  "來源 ↗",
+  "来源 ↗",
+  "Source ↗",
+  "出典 ↗",
+  "출처 ↗",
+  "Fuente ↗",
+  "Source ↗"
+ ],
+ "md.allPlatforms": [
+  "全平台 ↗",
+  "全平台 ↗",
+  "全平台 ↗",
+  "All platforms ↗",
+  "全プラットフォーム ↗",
+  "전체 플랫폼 ↗",
+  "Todas las plataformas ↗",
+  "Toutes plateformes ↗"
+ ],
+ "md.col.song": [
+  "歌曲",
+  "歌曲",
+  "歌曲",
+  "Song",
+  "楽曲",
+  "곡",
+  "Canción",
+  "Chanson"
+ ],
+ "md.col.artist": [
+  "演唱／演奏",
+  "演唱／演奏",
+  "演唱／演奏",
+  "Vocal / Performer",
+  "歌唱／演奏",
+  "가수/연주",
+  "Intérprete",
+  "Interprète"
+ ],
+ "md.col.credits": [
+  "作曲・作詞",
+  "作曲・作詞",
+  "作曲・作词",
+  "Music · Lyrics",
+  "作曲・作詞",
+  "작곡·작사",
+  "Música · Letra",
+  "Musique · Paroles"
+ ],
+ "md.col.where": [
+  "使用位置",
+  "使用位置",
+  "使用位置",
+  "Used in",
+  "使用場面",
+  "사용 장면",
+  "Aparece en",
+  "Utilisation"
+ ],
+ "md.era.tv": [
+  "TV／舊劇場版時期（1995–2005）",
+  "TV／舊劇場版時期（1995–2005）",
+  "TV／旧剧场版时期（1995–2005）",
+  "TV & Original Films (1995–2005)",
+  "TV・旧劇場版期（1995–2005）",
+  "TV·구 극장판 시기 (1995–2005)",
+  "TV y películas originales (1995–2005)",
+  "TV et films originaux (1995–2005)"
+ ],
+ "md.era.rebuild": [
+  "新劇場版與之後（2007– ）",
+  "新劇場版同之後（2007– ）",
+  "新剧场版与之后（2007– ）",
+  "Rebuild Films & Later (2007– )",
+  "新劇場版以降（2007– ）",
+  "신극장판 이후 (2007– )",
+  "Películas Rebuild y después (2007– )",
+  "Films Rebuild et après (2007– )"
+ ],
+ "md.ost1.note": [
+  "TV 原聲第一集。發行日有 12 月 6 日與 16 日兩說，未確認。",
+  "TV 原聲第一集。發行日有 12 月 6 號同 16 號兩講法，未確認。",
+  "TV 原声第一集。发行日有 12 月 6 日与 16 日两说，未确认。",
+  "First TV soundtrack. Release date is reported as both 6 and 16 December — unconfirmed.",
+  "TVサントラ第1弾。発売日は12月6日と16日の両説あり未確認。",
+  "TV 사운드트랙 1집. 발매일이 12월 6일과 16일로 엇갈려 미확인.",
+  "Primera banda sonora de TV. La fecha se cita como 6 y 16 de diciembre: sin confirmar.",
+  "Première bande originale TV. Date citée au 6 et au 16 décembre : non confirmé."
+ ],
+ "md.ost2.note": [
+  "TV 原聲第二集，收錄多個 Fly Me to the Moon 版本。",
+  "TV 原聲第二集，收錄好多個 Fly Me to the Moon 版本。",
+  "TV 原声第二集，收录多个 Fly Me to the Moon 版本。",
+  "Second TV soundtrack, with several Fly Me to the Moon versions.",
+  "TVサントラ第2弾。FLY ME TO THE MOONの複数バージョン収録。",
+  "TV 사운드트랙 2집. Fly Me to the Moon 여러 버전 수록.",
+  "Segunda banda sonora de TV, con varias versiones de Fly Me to the Moon.",
+  "Deuxième bande originale TV, avec plusieurs versions de Fly Me to the Moon."
+ ],
+ "md.ost3.note": [
+  "TV 原聲第三集，後半為大量片尾版本。",
+  "TV 原聲第三集，後半係大量片尾版本。",
+  "TV 原声第三集，后半为大量片尾版本。",
+  "Third TV soundtrack; the second half collects many ending versions.",
+  "TVサントラ第3弾。後半はエンディングの各バージョン集。",
+  "TV 사운드트랙 3집. 후반부는 엔딩 버전 모음.",
+  "Tercera banda sonora de TV; la segunda mitad reúne muchas versiones del ending.",
+  "Troisième bande originale TV ; la seconde moitié rassemble de nombreuses versions du générique de fin."
+ ],
+ "md.addition.note": [
+  "聲優合唱版主題歌、廣播劇與古典選段；限定盤附劇場版門票。",
+  "聲優合唱版主題歌、廣播劇同古典選段；限定盤附劇場版飛。",
+  "声优合唱版主题歌、广播剧与古典选段；限定盘附剧场版门票。",
+  "Cast-chorus theme, audio drama and classical excerpts; the limited edition included a film ticket.",
+  "声優合唱の主題歌、ドラマ、古典選曲。限定盤は劇場版チケット付き。",
+  "성우 합창 주제가, 드라마, 클래식 발췌. 한정판은 극장판 티켓 포함.",
+  "Tema cantado por el reparto, radiodrama y clásicos; la edición limitada incluía entrada de cine.",
+  "Thème chanté par les voix, drama audio et extraits classiques ; l’édition limitée incluait un billet de cinéma."
+ ],
+ "md.death.note": [
+  "《死與新生》Death 篇原聲，弦樂四重奏框架與古典樂為主。",
+  "《死與新生》Death 篇原聲，弦樂四重奏框架同古典樂為主。",
+  "《死与新生》Death 篇原声，弦乐四重奏框架与古典乐为主。",
+  "Soundtrack to the Death part of Death and Rebirth, built on the string-quartet frame and classical pieces.",
+  "『シト新生』Death編サントラ。弦楽四重奏の枠組みと古典曲中心。",
+  "《사도신생》 Death 편 사운드트랙. 현악 사중주 틀과 클래식 중심.",
+  "Banda sonora de la parte Death de Death and Rebirth, sobre el marco del cuarteto de cuerda y piezas clásicas.",
+  "Bande originale de la partie Death de Death and Rebirth, autour du quatuor à cordes et de pièces classiques."
+ ],
+ "md.eoe.note": [
+  "舊劇場版《Air／真心為你》原聲。",
+  "舊劇場版《Air／真心為你》原聲。",
+  "旧剧场版《Air／真心为你》原声。",
+  "Soundtrack to The End of Evangelion (Air / Magokoro wo, Kimi ni).",
+  "旧劇場版『Air/まごころを、君に』サントラ。",
+  "구 극장판 《Air/진심을 너에게》 사운드트랙.",
+  "Banda sonora de The End of Evangelion.",
+  "Bande originale de The End of Evangelion."
+ ],
+ "md.refrain-album.note": [
+  "高橋洋子 EVA 歌曲改編專輯；末曲為隱藏曲。",
+  "高橋洋子 EVA 歌曲改編專輯；尾曲係隱藏曲。",
+  "高桥洋子 EVA 歌曲改编专辑；末曲为隐藏曲。",
+  "Yoko Takahashi album reworking her Evangelion songs; the last track is a hidden track.",
+  "高橋洋子によるEVA楽曲のリアレンジ盤。最終曲はシークレットトラック。",
+  "타카하시 요코의 EVA 곡 리어레인지 앨범. 마지막 곡은 히든 트랙.",
+  "Álbum de Yoko Takahashi que reelabora sus canciones de Evangelion; el último tema es oculto.",
+  "Album de Yoko Takahashi retravaillant ses chansons d’Evangelion ; dernier titre caché."
+ ],
+ "md.vox.note": [
+  "鷺巢詩郎主理的英式人聲／饒舌改編專輯，日本銷量約 20 萬（King Records）。",
+  "鷺巢詩郎主理嘅英式人聲／饒舌改編專輯，日本銷量約 20 萬（King Records）。",
+  "鹭巢诗郎主理的英式人声／饶舌改编专辑，日本销量约 20 万（King Records）。",
+  "UK-flavoured vocal and rap arrangements produced by Shiro Sagisu; about 200,000 copies sold in Japan (King Records).",
+  "鷺巣詩郎プロデュースのUKテイストのボーカル／ラップ・アレンジ盤。国内約20万枚（キングレコード）。",
+  "사기스 시로 프로듀스의 영국풍 보컬/랩 어레인지 앨범. 일본 약 20만 장(King Records).",
+  "Arreglos vocales y rap de estilo británico producidos por Shiro Sagisu; unas 200.000 copias en Japón (King Records).",
+  "Arrangements vocaux et rap d’inspiration britannique produits par Shiro Sagisu ; environ 200 000 exemplaires au Japon (King Records)."
+ ],
+ "md.symphony.note": [
+  "Bunkamura Orchard Hall 管弦樂現場錄音，2 碟；Disc 2 末曲標題各來源不一，未確認。",
+  "Bunkamura Orchard Hall 管弦樂現場錄音，2 碟；Disc 2 尾曲標題各來源唔同，未確認。",
+  "Bunkamura Orchard Hall 管弦乐现场录音，2 碟；Disc 2 末曲标题各来源不一，未确认。",
+  "Orchestral live recording at Bunkamura Orchard Hall, 2 discs; sources differ on the final Disc 2 track title — unconfirmed.",
+  "Bunkamuraオーチャードホールでの管弦楽ライブ録音、2枚組。Disc2最終曲の曲名は情報源により異なり未確認。",
+  "Bunkamura Orchard Hall 관현악 라이브 녹음, 2장. Disc 2 마지막 곡 제목은 출처마다 달라 미확인.",
+  "Grabación orquestal en directo en el Bunkamura Orchard Hall, 2 discos; el título final del Disco 2 varía según la fuente: sin confirmar.",
+  "Enregistrement orchestral en concert au Bunkamura Orchard Hall, 2 disques ; le titre final du disque 2 varie selon les sources : non confirmé."
+ ],
+ "md.s2works.note": [
+  "TV 與舊劇場版完整配樂集，含未使用曲，6 碟加特典碟；完整曲目未經第一方核實，未確認。",
+  "TV 同舊劇場版完整配樂集，含未使用曲，6 碟加特典碟；完整曲目未經第一方核實，未確認。",
+  "TV 与旧剧场版完整配乐集，含未使用曲，6 碟加特典碟；完整曲目未经第一方核实，未确认。",
+  "Complete TV and original-film score collection including unused cues, 6 discs plus a bonus disc; the full tracklist is not verified from a first-party source — unconfirmed.",
+  "TV・旧劇場版の劇伴大全集。未使用曲含む6枚＋特典盤。完全な曲目は一次情報で未確認。",
+  "TV·구 극장판 BGM 대전집. 미사용 곡 포함 6장+특전 디스크. 전체 수록곡은 1차 출처로 미확인.",
+  "Colección completa de la música de TV y películas originales, con temas no usados, 6 discos más uno extra; lista completa sin verificar en fuente primaria.",
+  "Collection complète des musiques TV et films originaux, inédits inclus, 6 disques plus un bonus ; liste complète non vérifiée en source primaire."
+ ],
+ "md.day-second-impact.note": [
+  "精選集，全部為已發行曲目，無新歌。",
+  "精選集，全部係已發行曲目，無新歌。",
+  "精选集，全部为已发行曲目，无新歌。",
+  "Compilation of previously released tracks only; no new songs.",
+  "既発曲のみのコンピレーション。新曲なし。",
+  "기존 발매곡만 모은 컴필레이션. 신곡 없음.",
+  "Recopilación solo con temas ya publicados; sin canciones nuevas.",
+  "Compilation de titres déjà parus uniquement ; aucun inédit."
+ ],
+ "md.birthday-rei.note": [
+  "以綾波麗為主題的精選集，含林原惠演唱版本。",
+  "以綾波麗為主題嘅精選集，含林原惠演唱版本。",
+  "以绫波丽为主题的精选集，含林原惠演唱版本。",
+  "Rei Ayanami-themed compilation including Megumi Hayashibara vocal versions.",
+  "綾波レイをテーマにしたコンピレーション。林原めぐみ歌唱バージョン収録。",
+  "아야나미 레이를 테마로 한 컴필레이션. 하야시바라 메구미 보컬 버전 수록.",
+  "Recopilación temática de Rei Ayanami con versiones cantadas por Megumi Hayashibara.",
+  "Compilation autour de Rei Ayanami, avec des versions chantées par Megumi Hayashibara."
+ ],
+ "md.refrain-of.note": [
+  "TV 與舊劇場版精選，末曲為未使用於舊劇場版的 Everything you’ve ever dreamed。",
+  "TV 同舊劇場版精選，尾曲係未用喺舊劇場版嘅 Everything you’ve ever dreamed。",
+  "TV 与旧剧场版精选，末曲为未使用于旧剧场版的 Everything you’ve ever dreamed。",
+  "TV and original-film compilation closing with Everything you’ve ever dreamed, unused in the film.",
+  "TV・旧劇場版コンピレーション。最終曲は劇場版未使用のEverything you’ve ever dreamed。",
+  "TV·구 극장판 컴필레이션. 마지막 곡은 극장판 미사용곡 Everything you’ve ever dreamed.",
+  "Recopilación de TV y películas originales que cierra con Everything you’ve ever dreamed, no usada en la película.",
+  "Compilation TV et films originaux, conclue par Everything you’ve ever dreamed, inutilisée dans le film."
+ ],
+ "md.decade.note": [
+  "10 周年歌唱精選，含 10th Anniversary 版本與新歌〈天国の記憶〉。",
+  "10 周年歌唱精選，含 10th Anniversary 版本同新歌〈天国の記憶〉。",
+  "10 周年歌唱精选，含 10th Anniversary 版本与新歌〈天国の記憶〉。",
+  "10th-anniversary vocal compilation with 10th Anniversary versions and the new song 天国の記憶.",
+  "10周年ボーカル・コンピレーション。10TH ANNIVERSARY VERSIONと新曲「天国の記憶」収録。",
+  "10주년 보컬 컴필레이션. 10TH ANNIVERSARY 버전과 신곡 〈天国の記憶〉 수록.",
+  "Recopilación vocal del 10.º aniversario con versiones 10th Anniversary y la nueva 天国の記憶.",
+  "Compilation vocale du 10e anniversaire, avec versions 10th Anniversary et l’inédit 天国の記憶."
+ ],
+ "md.music-1.note": [
+  "《序》配樂完整版，含示範音源特典曲。",
+  "《序》配樂完整版，含示範音源特典曲。",
+  "《序》配乐完整版，含示范音源特典曲。",
+  "Full-length score for Evangelion:1.0, with demo bonus tracks.",
+  "『序』の劇伴フルサイズ盤。デモ音源のボーナス曲収録。",
+  "《서》 BGM 풀사이즈반. 데모 보너스 곡 수록.",
+  "Música completa de Evangelion:1.0, con demos extra.",
+  "Musique intégrale d’Evangelion:1.0, avec démos bonus."
+ ],
+ "md.ost-jo.note": [
+  "《序》電影剪輯版原聲，含宇多田光主題歌與三石琴乃演唱曲。",
+  "《序》電影剪輯版原聲，含宇多田光主題歌同三石琴乃演唱曲。",
+  "《序》电影剪辑版原声，含宇多田光主题歌与三石琴乃演唱曲。",
+  "Film-edit soundtrack for Evangelion:1.0, with Hikaru Utada’s theme and Kotono Mitsuishi vocals.",
+  "『序』の映画編集版サントラ。宇多田ヒカルの主題歌と三石琴乃の歌唱曲収録。",
+  "《서》 영화 편집판 사운드트랙. 우타다 히카루 주제가와 미츠이시 코토노 보컬 수록.",
+  "Banda sonora en montaje de película de Evangelion:1.0, con el tema de Hikaru Utada y voces de Kotono Mitsuishi.",
+  "Bande originale en montage film d’Evangelion:1.0, avec le thème d’Hikaru Utada et Kotono Mitsuishi au chant."
+ ],
+ "md.ost-ha.note": [
+  "《破》電影剪輯版原聲；SPECIAL EDITION 附 Music from 2.0 為第二碟。",
+  "《破》電影剪輯版原聲；SPECIAL EDITION 附 Music from 2.0 做第二碟。",
+  "《破》电影剪辑版原声；SPECIAL EDITION 附 Music from 2.0 为第二碟。",
+  "Film-edit soundtrack for Evangelion:2.0; the SPECIAL EDITION adds Music from 2.0 as disc 2.",
+  "『破』の映画編集版サントラ。SPECIAL EDITIONはMusic from 2.0を2枚目に収録。",
+  "《파》 영화 편집판 사운드트랙. SPECIAL EDITION은 Music from 2.0을 2번째 디스크로 수록.",
+  "Banda sonora en montaje de película de Evangelion:2.0; la SPECIAL EDITION añade Music from 2.0 como disco 2.",
+  "Bande originale en montage film d’Evangelion:2.0 ; la SPECIAL EDITION ajoute Music from 2.0 en disque 2."
+ ],
+ "md.music-2.note": [
+  "《破》配樂完整版，原為 SPECIAL EDITION 第二碟，串流另行發行。",
+  "《破》配樂完整版，原本係 SPECIAL EDITION 第二碟，串流另外發行。",
+  "《破》配乐完整版，原为 SPECIAL EDITION 第二碟，串流另行发行。",
+  "Full-length score for Evangelion:2.0, originally disc 2 of the SPECIAL EDITION; also streaming separately.",
+  "『破』の劇伴フルサイズ盤。SPECIAL EDITIONの2枚目で、配信でも単独発売。",
+  "《파》 BGM 풀사이즈반. 원래 SPECIAL EDITION 2번째 디스크, 스트리밍 별도 발매.",
+  "Música completa de Evangelion:2.0, disco 2 de la SPECIAL EDITION; también en streaming por separado.",
+  "Musique intégrale d’Evangelion:2.0, disque 2 de la SPECIAL EDITION ; aussi en streaming séparément."
+ ],
+ "md.wind1.note": [
+  "吹奏樂改編第一集，附 TV 原版重製曲對照。",
+  "吹奏樂改編第一集，附 TV 原版重製曲對照。",
+  "吹奏乐改编第一集，附 TV 原版重制曲对照。",
+  "Wind-orchestra arrangements, volume 1, with remastered TV originals for comparison.",
+  "吹奏楽アレンジ第1弾。TV原曲のリマスターも対照収録。",
+  "취주악 어레인지 1집. TV 원곡 리마스터도 대조 수록.",
+  "Arreglos para banda, volumen 1, con originales de TV remasterizados para comparar.",
+  "Arrangements pour orchestre d’harmonie, volume 1, avec originaux TV remasterisés en regard."
+ ],
+ "md.wind2.note": [
+  "吹奏樂改編第二集。",
+  "吹奏樂改編第二集。",
+  "吹奏乐改编第二集。",
+  "Wind-orchestra arrangements, volume 2.",
+  "吹奏楽アレンジ第2弾。",
+  "취주악 어레인지 2집.",
+  "Arreglos para banda, volumen 2.",
+  "Arrangements pour orchestre d’harmonie, volume 2."
+ ],
+ "md.music-3.note": [
+  "《Q》配樂完整版，2 碟含特典曲。",
+  "《Q》配樂完整版，2 碟含特典曲。",
+  "《Q》配乐完整版，2 碟含特典曲。",
+  "Full-length score for Evangelion:3.0, 2 discs including bonus tracks.",
+  "『Q』の劇伴フルサイズ盤。ボーナス曲含む2枚組。",
+  "《Q》 BGM 풀사이즈반. 보너스 곡 포함 2장.",
+  "Música completa de Evangelion:3.0, 2 discos con temas extra.",
+  "Musique intégrale d’Evangelion:3.0, 2 disques avec bonus."
+ ],
+ "md.ost-q.note": [
+  "《Q》電影剪輯版原聲，初回限定 Blu-ray／DVD 附贈碟；含〈桜流し〉。",
+  "《Q》電影剪輯版原聲，初回限定 Blu-ray／DVD 附贈碟；含〈桜流し〉。",
+  "《Q》电影剪辑版原声，初回限定 Blu-ray／DVD 附赠碟；含〈桜流し〉。",
+  "Film-edit soundtrack for Evangelion:3.0, bundled with first-press Blu-ray/DVD; includes Sakura Nagashi.",
+  "『Q』の映画編集版サントラ。初回限定Blu-ray/DVD付属盤。「桜流し」収録。",
+  "《Q》 영화 편집판 사운드트랙. 초회한정 Blu-ray/DVD 부속 디스크. 〈桜流し〉 수록.",
+  "Banda sonora en montaje de película de Evangelion:3.0, incluida con el Blu-ray/DVD de primera edición; incluye Sakura Nagashi.",
+  "Bande originale en montage film d’Evangelion:3.0, jointe au Blu-ray/DVD première édition ; inclut Sakura Nagashi."
+ ],
+ "md.piano-forte.note": [
+  "鋼琴改編專輯，由鷺巢詩郎監製、多位鋼琴家演奏。",
+  "鋼琴改編專輯，由鷺巢詩郎監製、多位鋼琴家演奏。",
+  "钢琴改编专辑，由鹭巢诗郎监制、多位钢琴家演奏。",
+  "Piano arrangement album produced by Shiro Sagisu, played by several pianists.",
+  "鷺巣詩郎プロデュースのピアノ・アレンジ盤。複数のピアニストが演奏。",
+  "사기스 시로 프로듀스의 피아노 어레인지 앨범. 여러 피아니스트 연주.",
+  "Álbum de arreglos para piano producido por Shiro Sagisu, con varios pianistas.",
+  "Album d’arrangements pour piano produit par Shiro Sagisu, joué par plusieurs pianistes."
+ ],
+ "md.outtakes.note": [
+  "未使用曲與別混音集；發行日與編號未經第一方核實，未確認。",
+  "未使用曲同別混音集；發行日同編號未經第一方核實，未確認。",
+  "未使用曲与别混音集；发行日与编号未经第一方核实，未确认。",
+  "Unused cues and alternate mixes; release date and catalog number not verified from a first-party source — unconfirmed.",
+  "未使用曲と別ミックス集。発売日・品番は一次情報で未確認。",
+  "미사용 곡과 별도 믹스 모음. 발매일·품번은 1차 출처로 미확인.",
+  "Temas no usados y mezclas alternativas; fecha y catálogo sin verificar en fuente primaria.",
+  "Inédits et mixages alternatifs ; date et référence non vérifiées en source primaire."
+ ],
+ "md.extreme.note": [
+  "高橋洋子迷你專輯，收錄柏青哥／柏青嫂歌曲與新歌。",
+  "高橋洋子迷你專輯，收錄柏青哥／柏青嫂歌曲同新歌。",
+  "高桥洋子迷你专辑，收录柏青哥／柏青嫂歌曲与新歌。",
+  "Yoko Takahashi mini-album with pachinko/pachislot songs and a new track.",
+  "高橋洋子のミニアルバム。パチンコ／パチスロ楽曲と新曲収録。",
+  "타카하시 요코 미니앨범. 파칭코/파치슬로 곡과 신곡 수록.",
+  "Miniálbum de Yoko Takahashi con canciones de pachinko/pachislot y un tema nuevo.",
+  "Mini-album de Yoko Takahashi avec chansons pachinko/pachislot et un inédit."
+ ],
+ "md.25th-box.note": [
+  "25 周年 5 碟套裝：OST I／II／III、DEATH、舊劇場版，含 2020 新錄與特典曲，共 120 曲。",
+  "25 周年 5 碟套裝：OST I／II／III、DEATH、舊劇場版，含 2020 新錄同特典曲，共 120 曲。",
+  "25 周年 5 碟套装：OST I／II／III、DEATH、旧剧场版，含 2020 新录与特典曲，共 120 曲。",
+  "25th-anniversary 5-disc box: OST I/II/III, DEATH and The End of Evangelion, with 2020 recordings and bonus tracks — 120 tracks.",
+  "25周年記念5枚組BOX。OST I/II/III、DEATH、旧劇場版に2020年新録・ボーナス曲を加えた全120曲。",
+  "25주년 5장 박스: OST I/II/III, DEATH, 구 극장판에 2020년 신녹음·보너스 곡 포함 총 120곡.",
+  "Caja de 5 discos del 25.º aniversario: OST I/II/III, DEATH y The End of Evangelion, con grabaciones de 2020 y extras: 120 temas.",
+  "Coffret 5 disques du 25e anniversaire : OST I/II/III, DEATH et The End of Evangelion, avec enregistrements 2020 et bonus — 120 titres."
+ ],
+ "md.finally.note": [
+  "歷代主題歌與插曲精選，後半為特典曲；限定盤附電影門票。",
+  "歷代主題歌同插曲精選，後半係特典曲；限定盤附電影飛。",
+  "历代主题歌与插曲精选，后半为特典曲；限定盘附电影门票。",
+  "Theme and insert-song compilation across the series, with bonus tracks in the second half; limited edition included a film ticket.",
+  "歴代主題歌・挿入歌のコンピレーション。後半はボーナス曲、限定盤は映画チケット付き。",
+  "역대 주제가·삽입곡 컴필레이션. 후반부는 보너스 곡, 한정판은 영화 티켓 포함.",
+  "Recopilación de temas e insertos de toda la serie, con extras en la segunda mitad; edición limitada con entrada de cine.",
+  "Compilation des thèmes et chansons de la série, bonus en seconde moitié ; édition limitée avec billet de cinéma."
+ ],
+ "md.music-shin.note": [
+  "《終》配樂完整版，3 碟 54 曲。",
+  "《終》配樂完整版，3 碟 54 曲。",
+  "《终》配乐完整版，3 碟 54 曲。",
+  "Full-length score for Shin Evangelion, 3 discs, 54 tracks.",
+  "『シン・エヴァンゲリオン』劇伴フルサイズ盤。3枚組54曲。",
+  "《신 에반게리온》 BGM 풀사이즈반. 3장 54곡.",
+  "Música completa de Shin Evangelion, 3 discos, 54 temas.",
+  "Musique intégrale de Shin Evangelion, 3 disques, 54 titres."
+ ],
+ "md.infinity.note": [
+  "歷代「決戰」主題 EM20／E-1 變奏大全，3 碟；CD 版含 4 首隱藏曲，串流版 56 曲。",
+  "歷代「決戰」主題 EM20／E-1 變奏大全，3 碟；CD 版含 4 首隱藏曲，串流版 56 曲。",
+  "历代「决战」主题 EM20／E-1 变奏大全，3 碟；CD 版含 4 首隐藏曲，串流版 56 曲。",
+  "Every generation of the EM20/E-1 battle theme in one 3-disc set; the CD adds 4 secret tracks, streaming has 56.",
+  "歴代の決戦テーマEM20/E-1変奏大全、3枚組。CD版はシークレット4曲追加、配信版は56曲。",
+  "역대 결전 테마 EM20/E-1 변주 대전집, 3장. CD판은 시크릿 4곡 추가, 스트리밍판 56곡.",
+  "Todas las generaciones del tema de batalla EM20/E-1 en 3 discos; el CD añade 4 temas secretos, el streaming tiene 56.",
+  "Toutes les générations du thème de bataille EM20/E-1 en 3 disques ; le CD ajoute 4 titres secrets, le streaming en compte 56."
+ ],
+ "md.ost-shin.note": [
+  "《終》電影剪輯版原聲，2 碟 48 曲，為限定 Blu-ray／DVD 附贈碟；編號未經第一方核實，未確認。",
+  "《終》電影剪輯版原聲，2 碟 48 曲，係限定 Blu-ray／DVD 附贈碟；編號未經第一方核實，未確認。",
+  "《终》电影剪辑版原声，2 碟 48 曲，为限定 Blu-ray／DVD 附赠碟；编号未经第一方核实，未确认。",
+  "Film-edit soundtrack for Evangelion:3.0+1.0, 2 discs, 48 tracks, bundled with the limited Blu-ray/DVD; catalog number not verified from a first-party source — unconfirmed.",
+  "『シン・エヴァンゲリオン』映画編集版サントラ。限定Blu-ray/DVD付属の2枚組48曲。品番は一次情報で未確認。",
+  "《신 에반게리온》 영화 편집판 사운드트랙. 한정 Blu-ray/DVD 부속 2장 48곡. 품번은 1차 출처로 미확인.",
+  "Banda sonora en montaje de película de Evangelion:3.0+1.0, 2 discos, 48 temas, con el Blu-ray/DVD limitado; catálogo sin verificar en fuente primaria.",
+  "Bande originale en montage film d’Evangelion:3.0+1.0, 2 disques, 48 titres, jointe au Blu-ray/DVD limité ; référence non vérifiée en source primaire."
+ ],
+ "md.flashback.note": [
+  "高橋洋子 30 周年 EVA 歌曲精選，末曲為新錄音。",
+  "高橋洋子 30 周年 EVA 歌曲精選，尾曲係新錄音。",
+  "高桥洋子 30 周年 EVA 歌曲精选，末曲为新录音。",
+  "Yoko Takahashi 30th-anniversary Evangelion best album, closing with a new recording.",
+  "高橋洋子30周年記念のEVA楽曲ベスト盤。最終曲は新録音。",
+  "타카하시 요코 30주년 EVA 곡 베스트 앨범. 마지막 곡은 신녹음.",
+  "Grandes éxitos de Evangelion de Yoko Takahashi por su 30.º aniversario, con grabación nueva al final.",
+  "Best-of Evangelion de Yoko Takahashi pour ses 30 ans, conclu par un nouvel enregistrement."
+ ],
+ "md.white1.note": [
+  "30 周年新錄改編第一集；黑膠發行日與編號未確認。",
+  "30 周年新錄改編第一集；黑膠發行日同編號未確認。",
+  "30 周年新录改编第一集；黑胶发行日与编号未确认。",
+  "30th-anniversary newly recorded arrangements, volume 1; vinyl date and catalog unconfirmed.",
+  "30周年記念の新録アレンジ第1弾。アナログ盤の発売日・品番は未確認。",
+  "30주년 신녹음 어레인지 1집. 바이닐 발매일·품번 미확인.",
+  "Arreglos recién grabados del 30.º aniversario, volumen 1; fecha y catálogo del vinilo sin confirmar.",
+  "Arrangements nouvellement enregistrés du 30e anniversaire, volume 1 ; date et référence du vinyle non confirmées."
+ ],
+ "md.white2.note": [
+  "30 周年新錄改編第二集；黑膠發行日與編號未確認。",
+  "30 周年新錄改編第二集；黑膠發行日同編號未確認。",
+  "30 周年新录改编第二集；黑胶发行日与编号未确认。",
+  "30th-anniversary newly recorded arrangements, volume 2; vinyl date and catalog unconfirmed.",
+  "30周年記念の新録アレンジ第2弾。アナログ盤の発売日・品番は未確認。",
+  "30주년 신녹음 어레인지 2집. 바이닐 발매일·품번 미확인.",
+  "Arreglos recién grabados del 30.º aniversario, volumen 2; fecha y catálogo del vinilo sin confirmar.",
+  "Arrangements nouvellement enregistrés du 30e anniversaire, volume 2 ; date et référence du vinyle non confirmées."
+ ],
+ "md.single-zankoku.note": [
+  "TV 片頭主題歌單曲，B 面〈月の迷宮〉。",
+  "TV 片頭主題歌單曲，B 面〈月の迷宮〉。",
+  "TV 片头主题歌单曲，B 面〈月の迷宮〉。",
+  "TV opening-theme single; B-side 月の迷宮.",
+  "TVオープニング主題歌シングル。B面「月の迷宮」。",
+  "TV 오프닝 주제가 싱글. B면 〈月の迷宮〉.",
+  "Sencillo del tema de apertura de TV; cara B 月の迷宮.",
+  "Single du générique d’ouverture TV ; face B 月の迷宮."
+ ],
+ "md.single-zankoku-fly.note": [
+  "片頭與片尾兩曲合輯單曲。",
+  "片頭同片尾兩曲合輯單曲。",
+  "片头与片尾两曲合辑单曲。",
+  "Opening and ending themes on one single.",
+  "オープニングとエンディングを収めたシングル。",
+  "오프닝과 엔딩을 담은 싱글.",
+  "Temas de apertura y cierre en un solo sencillo.",
+  "Génériques d’ouverture et de fin sur un même single."
+ ],
+ "md.single-rufuran.note": [
+  "《死與新生》主題歌與形象歌單曲。",
+  "《死與新生》主題歌同形象歌單曲。",
+  "《死与新生》主题歌与形象歌单曲。",
+  "Death and Rebirth theme and image song single.",
+  "『シト新生』主題歌／イメージソングのシングル。",
+  "《사도신생》 주제가/이미지송 싱글.",
+  "Sencillo con el tema y la canción imagen de Death and Rebirth.",
+  "Single du thème et de la chanson image de Death and Rebirth."
+ ],
+ "md.single-eoe.note": [
+  "舊劇場版人聲曲單曲；編號未確認。",
+  "舊劇場版人聲曲單曲；編號未確認。",
+  "旧剧场版人声曲单曲；编号未确认。",
+  "Vocal songs from The End of Evangelion; catalog number unconfirmed.",
+  "旧劇場版ボーカル曲シングル。品番未確認。",
+  "구 극장판 보컬 곡 싱글. 품번 미확인.",
+  "Canciones vocales de The End of Evangelion; catálogo sin confirmar.",
+  "Chansons de The End of Evangelion ; référence non confirmée."
+ ],
+ "md.single-beautiful.note": [
+  "《序》主題歌單曲，含預告曲 Fly Me To The Moon 2007 MIX。",
+  "《序》主題歌單曲，含預告曲 Fly Me To The Moon 2007 MIX。",
+  "《序》主题歌单曲，含预告曲 Fly Me To The Moon 2007 MIX。",
+  "Evangelion:1.0 theme single, with the trailer song Fly Me To The Moon 2007 MIX.",
+  "『序』主題歌シングル。予告曲Fly Me To The Moon 2007 MIX収録。",
+  "《서》 주제가 싱글. 예고편 곡 Fly Me To The Moon 2007 MIX 수록.",
+  "Sencillo del tema de Evangelion:1.0, con Fly Me To The Moon 2007 MIX del tráiler.",
+  "Single du thème d’Evangelion:1.0, avec Fly Me To The Moon 2007 MIX de la bande-annonce."
+ ],
+ "md.single-shuketsu.note": [
+  "柏青哥 CR 新世紀福音戰士形象歌。",
+  "柏青哥 CR 新世紀福音戰士形象歌。",
+  "柏青哥 CR 新世纪福音战士形象歌。",
+  "Image song for the CR Neon Genesis Evangelion pachinko machine.",
+  "パチンコCR新世紀エヴァンゲリオンのイメージソング。",
+  "파칭코 CR 신세기 에반게리온 이미지송.",
+  "Canción imagen del pachinko CR Neon Genesis Evangelion.",
+  "Chanson image du pachinko CR Neon Genesis Evangelion."
+ ],
+ "md.single-planitb.note": [
+  "《破》片尾版本，數位單曲。",
+  "《破》片尾版本，數位單曲。",
+  "《破》片尾版本，数字单曲。",
+  "Evangelion:2.0 ending version, digital single.",
+  "『破』エンディング版。配信シングル。",
+  "《파》 엔딩 버전. 디지털 싱글.",
+  "Versión del final de Evangelion:2.0, sencillo digital.",
+  "Version du générique de fin d’Evangelion:2.0, single numérique."
+ ],
+ "md.single-sakura.note": [
+  "《Q》主題歌，數位單曲。",
+  "《Q》主題歌，數位單曲。",
+  "《Q》主题歌，数字单曲。",
+  "Evangelion:3.0 theme song, digital single.",
+  "『Q』主題歌。配信シングル。",
+  "《Q》 주제가. 디지털 싱글.",
+  "Tema de Evangelion:3.0, sencillo digital.",
+  "Thème d’Evangelion:3.0, single numérique."
+ ],
+ "md.single-welcome.note": [
+  "決戰主題人聲版 TENSIONS 與《真・哥斯拉》Who will know 三個版本。",
+  "決戰主題人聲版 TENSIONS 同《真・哥斯拉》Who will know 三個版本。",
+  "决战主题人声版 TENSIONS 与《真・哥斯拉》Who will know 三个版本。",
+  "Vocal version of the battle theme (TENSIONS) plus three versions of Who will know from Shin Godzilla.",
+  "決戦テーマのボーカル版TENSIONSと、『シン・ゴジラ』のWho will know 3バージョン。",
+  "결전 테마 보컬판 TENSIONS와 《신 고질라》 Who will know 3개 버전.",
+  "Versión vocal del tema de batalla (TENSIONS) y tres versiones de Who will know de Shin Godzilla.",
+  "Version chantée du thème de bataille (TENSIONS) et trois versions de Who will know de Shin Godzilla."
+ ],
+ "md.single-onelastkiss.note": [
+  "《終》主題歌 EP，收齊宇多田光歷代 EVA 歌曲重製版。",
+  "《終》主題歌 EP，收齊宇多田光歷代 EVA 歌曲重製版。",
+  "《终》主题歌 EP，收齐宇多田光历代 EVA 歌曲重制版。",
+  "Shin Evangelion theme EP collecting remasters of all Hikaru Utada’s Evangelion songs.",
+  "『シン・エヴァンゲリオン』主題歌EP。宇多田ヒカルの歴代EVA楽曲リマスター集。",
+  "《신 에반게리온》 주제가 EP. 우타다 히카루 역대 EVA 곡 리마스터 모음.",
+  "EP del tema de Shin Evangelion con remasterizaciones de todas las canciones de Evangelion de Hikaru Utada.",
+  "EP du thème de Shin Evangelion, avec les remasters de toutes les chansons Evangelion d’Hikaru Utada."
+ ],
+ "md.single-eternally.note": [
+  "高橋洋子 EVA 相關歌曲單曲，含 what if? 人聲版。",
+  "高橋洋子 EVA 相關歌曲單曲，含 what if? 人聲版。",
+  "高桥洋子 EVA 相关歌曲单曲，含 what if? 人声版。",
+  "Yoko Takahashi Evangelion-related single including the vocal what if?.",
+  "高橋洋子のEVA関連シングル。what if?ボーカル版収録。",
+  "타카하시 요코 EVA 관련 싱글. what if? 보컬 버전 수록.",
+  "Sencillo de Yoko Takahashi relacionado con Evangelion, con what if? cantada.",
+  "Single de Yoko Takahashi lié à Evangelion, avec what if? chantée."
+ ],
+ "md.song.zankoku.where": [
+  "TV 片頭",
+  "TV 片頭",
+  "TV 片头",
+  "TV opening",
+  "TVオープニング",
+  "TV 오프닝",
+  "Apertura de TV",
+  "Générique d’ouverture TV"
+ ],
+ "md.song.fly.where": [
+  "TV 片尾（多版本）；《序》預告（宇多田光版）",
+  "TV 片尾（多版本）；《序》預告（宇多田光版）",
+  "TV 片尾（多版本）；《序》预告（宇多田光版）",
+  "TV ending (many versions); Evangelion:1.0 trailer (Utada version)",
+  "TVエンディング（複数版）；『序』予告（宇多田版）",
+  "TV 엔딩(여러 버전); 《서》 예고편(우타다 버전)",
+  "Cierre de TV (muchas versiones); tráiler de Evangelion:1.0 (versión Utada)",
+  "Générique de fin TV (nombreuses versions) ; bande-annonce d’Evangelion:1.0 (version Utada)"
+ ],
+ "md.song.tsuki.where": [
+  "TV 形象歌（單曲 B 面）",
+  "TV 形象歌（單曲 B 面）",
+  "TV 形象歌（单曲 B 面）",
+  "TV image song (single B-side)",
+  "TVイメージソング（シングルB面）",
+  "TV 이미지송(싱글 B면)",
+  "Canción imagen de TV (cara B)",
+  "Chanson image TV (face B)"
+ ],
+ "md.song.rufuran.where": [
+  "《死與新生》主題歌",
+  "《死與新生》主題歌",
+  "《死与新生》主题歌",
+  "Death and Rebirth theme",
+  "『シト新生』主題歌",
+  "《사도신생》 주제가",
+  "Tema de Death and Rebirth",
+  "Thème de Death and Rebirth"
+ ],
+ "md.song.kokoro.where": [
+  "《死與新生》形象歌（未用於戲中）",
+  "《死與新生》形象歌（未用喺戲入面）",
+  "《死与新生》形象歌（未用于戏中）",
+  "Death and Rebirth image song (not used in the film)",
+  "『シト新生』イメージソング（劇中未使用）",
+  "《사도신생》 이미지송(극 중 미사용)",
+  "Canción imagen de Death and Rebirth (no usada en la película)",
+  "Chanson image de Death and Rebirth (inutilisée dans le film)"
+ ],
+ "md.song.komm.where": [
+  "舊劇場版補完段落",
+  "舊劇場版補完段落",
+  "旧剧场版补完段落",
+  "The End of Evangelion, Instrumentality sequence",
+  "旧劇場版・補完シーン",
+  "구 극장판 보완 장면",
+  "The End of Evangelion, secuencia de la Instrumentalidad",
+  "The End of Evangelion, séquence de l’Instrumentalité"
+ ],
+ "md.song.thanatos-vocal.where": [
+  "舊劇場版片尾",
+  "舊劇場版片尾",
+  "旧剧场版片尾",
+  "The End of Evangelion ending",
+  "旧劇場版エンディング",
+  "구 극장판 엔딩",
+  "Final de The End of Evangelion",
+  "Générique de fin de The End of Evangelion"
+ ],
+ "md.song.everything.where": [
+  "舊劇場版未使用曲",
+  "舊劇場版未使用曲",
+  "旧剧场版未使用曲",
+  "Unused song for The End of Evangelion",
+  "旧劇場版未使用曲",
+  "구 극장판 미사용곡",
+  "Canción no usada de The End of Evangelion",
+  "Chanson inutilisée de The End of Evangelion"
+ ],
+ "md.song.yokan.where": [
+  "OST II 開場曲",
+  "OST II 開場曲",
+  "OST II 开场曲",
+  "OST II opening track",
+  "OST II冒頭曲",
+  "OST II 오프닝 곡",
+  "Tema inicial del OST II",
+  "Titre d’ouverture de l’OST II"
+ ],
+ "md.song.shiawase.where": [
+  "OST III 開場曲",
+  "OST III 開場曲",
+  "OST III 开场曲",
+  "OST III opening track",
+  "OST III冒頭曲",
+  "OST III 오프닝 곡",
+  "Tema inicial del OST III",
+  "Titre d’ouverture de l’OST III"
+ ],
+ "md.song.mugen.where": [
+  "OST III",
+  "OST III",
+  "OST III",
+  "OST III",
+  "OST III",
+  "OST III",
+  "OST III",
+  "OST III"
+ ],
+ "md.song.tengoku.where": [
+  "DECADE 新歌（麗）",
+  "DECADE 新歌（麗）",
+  "DECADE 新歌（丽）",
+  "New song on DECADE (Rei)",
+  "DECADE新曲（レイ）",
+  "DECADE 신곡(레이)",
+  "Canción nueva en DECADE (Rei)",
+  "Inédit sur DECADE (Rei)"
+ ],
+ "md.song.beautiful.where": [
+  "《序》主題歌；《破》片尾為 PLANiTb Acoustica Mix",
+  "《序》主題歌；《破》片尾係 PLANiTb Acoustica Mix",
+  "《序》主题歌；《破》片尾为 PLANiTb Acoustica Mix",
+  "Evangelion:1.0 theme; PLANiTb Acoustica Mix ends Evangelion:2.0",
+  "『序』主題歌；『破』エンディングはPLANiTb Acoustica Mix",
+  "《서》 주제가; 《파》 엔딩은 PLANiTb Acoustica Mix",
+  "Tema de Evangelion:1.0; el PLANiTb Acoustica Mix cierra Evangelion:2.0",
+  "Thème d’Evangelion:1.0 ; le PLANiTb Acoustica Mix conclut Evangelion:2.0"
+ ],
+ "md.song.kyou.where": [
+  "《破》參號機事件插曲",
+  "《破》參號機事件插曲",
+  "《破》参号机事件插曲",
+  "Evangelion:2.0, Unit-03 incident insert song",
+  "『破』3号機事件の挿入歌",
+  "《파》 3호기 사건 삽입곡",
+  "Evangelion:2.0, inserto del incidente de la Unidad-03",
+  "Evangelion:2.0, chanson de l’incident de l’Unité-03"
+ ],
+ "md.song.tsubasa.where": [
+  "《破》插曲",
+  "《破》插曲",
+  "《破》插曲",
+  "Evangelion:2.0 insert song",
+  "『破』挿入歌",
+  "《파》 삽입곡",
+  "Inserto de Evangelion:2.0",
+  "Chanson insérée d’Evangelion:2.0"
+ ],
+ "md.song.sakura.where": [
+  "《Q》主題歌",
+  "《Q》主題歌",
+  "《Q》主题歌",
+  "Evangelion:3.0 theme",
+  "『Q』主題歌",
+  "《Q》 주제가",
+  "Tema de Evangelion:3.0",
+  "Thème d’Evangelion:3.0"
+ ],
+ "md.song.onelastkiss.where": [
+  "《終》主題歌",
+  "《終》主題歌",
+  "《终》主题歌",
+  "Shin Evangelion theme",
+  "『シン・エヴァンゲリオン』主題歌",
+  "《신 에반게리온》 주제가",
+  "Tema de Shin Evangelion",
+  "Thème de Shin Evangelion"
+ ],
+ "md.song.beautiful-dacapo.where": [
+  "《終》片尾",
+  "《終》片尾",
+  "《终》片尾",
+  "Shin Evangelion end roll",
+  "『シン・エヴァンゲリオン』エンドロール",
+  "《신 에반게리온》 엔드롤",
+  "Créditos finales de Shin Evangelion",
+  "Générique de fin de Shin Evangelion"
+ ],
+ "md.song.voyager.where": [
+  "《終》插曲",
+  "《終》插曲",
+  "《终》插曲",
+  "Shin Evangelion insert song",
+  "『シン・エヴァンゲリオン』挿入歌",
+  "《신 에반게리온》 삽입곡",
+  "Inserto de Shin Evangelion",
+  "Chanson insérée de Shin Evangelion"
+ ],
+ "md.song.whatif.where": [
+  "《終》",
+  "《終》",
+  "《终》",
+  "Shin Evangelion",
+  "『シン・エヴァンゲリオン』",
+  "《신 에반게리온》",
+  "Shin Evangelion",
+  "Shin Evangelion"
+ ],
+ "md.song.tensions.where": [
+  "決戰主題（EM20）人聲版",
+  "決戰主題（EM20）人聲版",
+  "决战主题（EM20）人声版",
+  "Vocal version of the battle theme (EM20)",
+  "決戦テーマ（EM20）ボーカル版",
+  "결전 테마(EM20) 보컬 버전",
+  "Versión vocal del tema de batalla (EM20)",
+  "Version chantée du thème de bataille (EM20)"
+ ],
+ "md.song.shuketsu.where": [
+  "柏青哥形象歌",
+  "柏青哥形象歌",
+  "柏青哥形象歌",
+  "Pachinko image song",
+  "パチンコイメージソング",
+  "파칭코 이미지송",
+  "Canción imagen de pachinko",
+  "Chanson image pachinko"
+ ],
+ "md.song.decisive.where": [
+  "TV／新劇場版決戰配樂",
+  "TV／新劇場版決戰配樂",
+  "TV／新剧场版决战配乐",
+  "Battle cue of the TV series and Rebuild films",
+  "TV・新劇場版の決戦劇伴",
+  "TV·신극장판 결전 BGM",
+  "Tema de batalla de TV y películas Rebuild",
+  "Thème de bataille TV et films Rebuild"
+ ],
+ "md.song.rei-theme.where": [
+  "麗的主題；Rei I 亦為海外版片尾",
+  "麗嘅主題；Rei I 亦係海外版片尾",
+  "丽的主题；Rei I 亦为海外版片尾",
+  "Rei’s theme; Rei I is also the overseas ending",
+  "レイのテーマ。Rei Iは海外版エンディングでも使用",
+  "레이의 테마. Rei I은 해외판 엔딩에도 사용",
+  "Tema de Rei; Rei I es también el cierre en el extranjero",
+  "Thème de Rei ; Rei I sert aussi de générique de fin à l’étranger"
+ ],
+ "md.song.hedgehog.where": [
+  "TV 日常／內心戲配樂",
+  "TV 日常／內心戲配樂",
+  "TV 日常／内心戏配乐",
+  "TV everyday / introspection cue",
+  "TV日常・内面シーンの劇伴",
+  "TV 일상·내면 장면 BGM",
+  "Tema de cotidianidad e introspección en TV",
+  "Thème du quotidien et de l’introspection (TV)"
+ ],
+ "md.song.thanatos-bgm.where": [
+  "TV 沉重場面配樂",
+  "TV 沉重場面配樂",
+  "TV 沉重场面配乐",
+  "TV cue for grave scenes",
+  "TVの重い場面の劇伴",
+  "TV 무거운 장면 BGM",
+  "Tema de escenas graves en TV",
+  "Thème des scènes graves (TV)"
+ ],
+ "md.song.angel-attack.where": [
+  "TV 使徒來襲配樂",
+  "TV 使徒來襲配樂",
+  "TV 使徒来袭配乐",
+  "TV Angel-attack cue",
+  "TV使徒襲来の劇伴",
+  "TV 사도 습격 BGM",
+  "Tema de ataque de ángel en TV",
+  "Thème d’attaque d’ange (TV)"
+ ],
+ "md.song.eva01.where": [
+  "TV 初號機配樂",
+  "TV 初號機配樂",
+  "TV 初号机配乐",
+  "TV Unit-01 cue",
+  "TV初号機の劇伴",
+  "TV 초호기 BGM",
+  "Tema de la Unidad-01 en TV",
+  "Thème de l’Unité-01 (TV)"
+ ],
+ "md.song.beast.where": [
+  "TV 暴走／戰鬥配樂",
+  "TV 暴走／戰鬥配樂",
+  "TV 暴走／战斗配乐",
+  "TV berserk / battle cue",
+  "TV暴走・戦闘の劇伴",
+  "TV 폭주·전투 BGM",
+  "Tema de berserk y batalla en TV",
+  "Thème de berserk et de combat (TV)"
+ ],
+ "md.song.next-ep.where": [
+  "TV 下集預告配樂",
+  "TV 下集預告配樂",
+  "TV 下集预告配乐",
+  "TV next-episode preview cue",
+  "TV次回予告の劇伴",
+  "TV 다음 화 예고 BGM",
+  "Tema del avance del próximo episodio",
+  "Thème de l’aperçu du prochain épisode"
+ ],
+ "md.song.borderline.where": [
+  "TV 內心戲配樂",
+  "TV 內心戲配樂",
+  "TV 内心戏配乐",
+  "TV introspection cue",
+  "TV内面シーンの劇伴",
+  "TV 내면 장면 BGM",
+  "Tema de introspección en TV",
+  "Thème d’introspection (TV)"
+ ],
+ "md.song.mother.where": [
+  "TV 母性主題配樂",
+  "TV 母性主題配樂",
+  "TV 母性主题配乐",
+  "TV motherhood-theme cue",
+  "TV母性テーマの劇伴",
+  "TV 모성 테마 BGM",
+  "Tema de la maternidad en TV",
+  "Thème de la maternité (TV)"
+ ],
+ "md.song.heady.where": [
+  "第 26 話主題歌變奏",
+  "第 26 話主題歌變奏",
+  "第 26 话主题歌变奏",
+  "Episode 26 variations on the opening theme",
+  "第26話の主題歌変奏",
+  "26화 주제가 변주",
+  "Variaciones del tema de apertura en el episodio 26",
+  "Variations du générique d’ouverture (épisode 26)"
+ ],
+ "md.song.classical.where": [
+  "第 24 話歡樂頌；第 22 話哈利路亞；《死與新生》卡農",
+  "第 24 話歡樂頌；第 22 話哈利路亞；《死與新生》卡農",
+  "第 24 话欢乐颂；第 22 话哈利路亚；《死与新生》卡农",
+  "Ode to Joy (ep.24); Hallelujah (ep.22); Canon (Death and Rebirth)",
+  "第24話「歓喜の歌」；第22話ハレルヤ；『シト新生』カノン",
+  "24화 환희의 송가; 22화 할렐루야; 《사도신생》 캐논",
+  "Oda a la alegría (ep.24); Aleluya (ep.22); Canon (Death and Rebirth)",
+  "Ode à la joie (ép.24) ; Hallelujah (ép.22) ; Canon (Death and Rebirth)"
+ ]
+}
