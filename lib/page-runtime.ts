@@ -22,6 +22,7 @@ import {
 } from './eva';
 import { langIndex } from './i18n';
 import { initGraph } from './graph';
+import { initOrderedMasonry } from './masonry';
 import { initQuiz } from './quiz';
 import { initShare } from './share';
 
@@ -955,6 +956,9 @@ export function initPageRuntime(
   disposers.push(initGraph());
   disposers.push(initQuiz());
   initShare(view);
+  /* Ordered masonry for collab/impact card grids (after share
+     buttons exist, since they contribute to card height). */
+  disposers.push(initOrderedMasonry());
 
   /* Random scene panel (home) + scenes-page random jump */
   if (document.getElementById('randomPanel')) {
