@@ -5,7 +5,7 @@
  * from data/news records here at build time.
  */
 import { newsPageHtml } from './news';
-import { musicDiscographyHtml } from './music';
+import { musicPageHtml } from './music';
 import pageMeta from '../data/page-meta.json';
 import uiDict from '../data/i18n/ui.json';
 import {
@@ -127,12 +127,7 @@ const PAGES: Record<string, () => PageContent> = {
   codex: () => ({ html: linkifyTitles('codex', codex) }),
   people: () => ({ html: linkifyTitles('people', people) }),
   scenes: () => ({ html: linkifyTitles('scenes', scenes) }),
-  music: () => ({
-    html: music.replace(
-      '<h2><span data-i18n="h.playlist">',
-      musicDiscographyHtml() + '<h2 id="music-playlist"><span data-i18n="h.playlist">',
-    ),
-  }),
+  music: () => ({ html: musicPageHtml(music) }),
   quiz: () => ({ html: quiz }),
   analysis: () => ({ html: analysis }),
   symbols: () => ({ html: symbols }),

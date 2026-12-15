@@ -302,7 +302,8 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .albumcard{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);padding:16px;display:flex;flex-direction:column}
 .albumcard .head{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
 .albumcard h3{font-family:var(--serif);font-weight:900;font-size:calc(18px*var(--fscale,1));margin:0;letter-spacing:.02em;overflow-wrap:anywhere}
-.albmeta{font-family:var(--mono);color:var(--acc);font-size:calc(12.5px*var(--fscale,1));letter-spacing:.04em;margin:8px 0 2px;overflow-wrap:anywhere}
+.albmeta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.metachip{font-family:var(--mono);color:var(--acc);font-size:calc(12px*var(--fscale,1));letter-spacing:.04em;border:1px solid var(--line);background:#000;padding:2px 8px;overflow-wrap:anywhere}
 .albartist{color:var(--acc2);font-weight:700;font-size:calc(13.5px*var(--fscale,1));margin:0 0 6px}
 .albnote{color:var(--mut);font-size:calc(14px*var(--fscale,1));line-height:1.55;margin:0 0 10px}
 .trackdetails{margin:0 0 10px}
@@ -312,7 +313,13 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .trackol{margin:4px 0 8px;padding-left:26px;color:var(--mut);font-size:calc(13.5px*var(--fscale,1));line-height:1.5}
 .trackol li{margin-bottom:2px;overflow-wrap:anywhere}
 .trackol li::marker{color:var(--acc);font-family:var(--mono);font-size:.85em}
-.platrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.platblock{margin-top:auto;padding-top:8px}
+.platlabel{display:block;font-family:var(--mono);color:var(--amber);letter-spacing:.08em;font-size:calc(12.5px*var(--fscale,1));margin-bottom:6px}
+.platrow{display:flex;flex-wrap:wrap;gap:8px}
+.moreplat{margin-top:8px}
+.moreplat summary{cursor:pointer;font-family:var(--mono);color:var(--mut);letter-spacing:.06em;font-size:calc(12.5px*var(--fscale,1));padding:4px 0}
+.moreplat summary:hover,.moreplat summary:focus-visible{color:var(--acc)}
+.moreplat .platrow{margin-top:6px}
 .platbtn{display:inline-flex;align-items:center;min-height:34px;padding:5px 12px;border:1px solid var(--acc-dim);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(12.5px*var(--fscale,1));letter-spacing:.06em;text-decoration:none;clip-path:var(--cut-sm)}
 .platbtn:hover,.platbtn:focus-visible{background:var(--acc);color:#000}
 .platall{border-color:var(--acc2);color:var(--acc2)}
@@ -324,24 +331,35 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .songtable th{font-family:var(--mono);color:var(--amber);letter-spacing:.08em;text-align:left;padding:10px;border-bottom:2px solid var(--acc-dim);white-space:nowrap}
 .songtable td{color:var(--mut);padding:10px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
 .songtable .songtitle{color:var(--ink);font-weight:700;min-width:180px}
-.songtable .platrow{margin-top:8px}
+.songtable .platblock{margin-top:8px;padding-top:0}
+.songcell-label{display:none}
 @media(max-width:720px){
 .albumgrid{grid-template-columns:1fr}
 .albumcard{padding:14px}
-.songtable{min-width:640px}
+.songtablewrap{overflow-x:visible}
+.songtable,.songtable tbody,.songtable tr,.songtable td{display:block;width:100%}
+.songtable thead{display:none}
+.songtable tbody tr{border:1px solid var(--line);background:var(--card);padding:12px 14px;margin-bottom:10px}
+.songtable td{border-bottom:0;padding:3px 0}
+.songtable .songtitle{min-width:0;font-size:calc(16px*var(--fscale,1));margin-bottom:4px}
+.songcell-label{display:inline;font-family:var(--mono);color:var(--amber);letter-spacing:.06em;font-size:calc(12px*var(--fscale,1));margin-right:8px}
 }
 
 /* Music sub-navigation + discography filters */
-.musicnav{position:sticky;top:124px;z-index:20;display:flex;flex-wrap:wrap;gap:8px;padding:10px 0;margin:18px 0 6px;background:var(--bg)}
+.musicnav{position:sticky;top:var(--eva-musicnav-top,124px);z-index:20;display:flex;flex-wrap:wrap;gap:8px;padding:10px 0;margin:18px 0 6px;background:var(--bg)}
 .musicnav a{display:inline-flex;align-items:center;min-height:38px;padding:6px 14px;border:1px solid var(--acc-dim);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(13px*var(--fscale,1));letter-spacing:.06em;text-decoration:none;clip-path:var(--cut-sm)}
 .musicnav a:hover,.musicnav a:focus-visible{background:var(--acc);color:#000}
 .discfilters{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}
 .discfilters .seg{margin:6px 0}
+.filtergroup{display:flex;align-items:flex-start;gap:12px}
+.filterlabel{flex:0 0 108px;white-space:nowrap;padding-top:14px;font-family:var(--mono);color:var(--amber);letter-spacing:.08em;font-size:calc(12.5px*var(--fscale,1))}
+.musicsec .seccount{flex:0 0 auto;font-family:var(--mono);font-size:calc(13px*var(--fscale,1));color:var(--amber);border:1px solid var(--acc-dim);background:#000;padding:2px 10px;letter-spacing:.06em}
+@media(max-width:720px){.filtergroup{flex-direction:column;gap:0}.filterlabel{flex:none;padding-top:8px}}
 .discsearch{width:100%;max-width:520px;min-height:42px;padding:8px 12px;background:#000;color:var(--ink);border:1px solid var(--line);font-size:calc(14px*var(--fscale,1))}
 .discsearch:focus{outline:2px solid var(--acc);outline-offset:1px}
 .discnone{color:var(--mut);font-family:var(--mono);letter-spacing:.06em}
-#music-albums,#music-singles,#music-songs,#music-playlist{scroll-margin-top:196px}
-@media(max-width:760px){.musicnav{top:54px}#music-albums,#music-singles,#music-songs,#music-playlist{scroll-margin-top:126px}}
+#music-albums,#music-singles,#music-songs,#music-featured,#music-playlist{scroll-margin-top:calc(var(--eva-musicnav-top,124px) + 72px)}
+@media(max-width:760px){.musicnav{top:var(--eva-musicnav-top,148px);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.musicnav::-webkit-scrollbar{display:none}.musicnav a{flex:0 0 auto}#music-albums,#music-singles,#music-songs,#music-featured,#music-playlist{scroll-margin-top:calc(var(--eva-musicnav-top,148px) + 72px)}}
 .albtop{display:flex;gap:14px;align-items:flex-start;margin-bottom:8px}
 .albcover{flex:0 0 104px;width:104px;height:104px;object-fit:contain;background:#000;border:1px solid var(--line)}
 .albhead{min-width:0}
