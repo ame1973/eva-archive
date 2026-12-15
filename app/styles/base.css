@@ -1,12 +1,17 @@
 /* ===== EVA / NERV 終端機風格 =====
    純黑底（標題卡）＋ NERV 橙 ＋ 警戒紅 ＋ 初號機綠
    明朝體標題（Matisse 式標題卡）＋ 等寬系統字 ＋ 切角面板 */
+/* Playfair Display (SIL OFL 1.1, self-hosted Latin subset):
+   English/Latin text site-wide, matching the approved OG/icon
+   lettering. CJK glyphs fall through to the Noto stacks. */
+@font-face{font-family:"Playfair Display";src:url(/assets/fonts/playfair-display-latin.woff2) format("woff2");font-weight:400 900;font-style:normal;font-display:swap;
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
   --bg:#050505; --bg2:#0c0c0e; --card:#101013; --ink:#f2efe6; --mut:#c4bfb2;
   --line:#37332b; --acc:#ff7b00; --acc-dim:#a35a14; --acc2:#9be15d;
   --red:#ff3b30; --redbg:#c8000f; --amber:#ffb000; --chip:#17171b;
   --purple:#7b3fd4; --navbg:rgba(5,5,5,.96);
-  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --serif:"Playfair Display","Noto Serif TC","Songti TC","PMingLiU",serif;
   --mono:"Share Tech Mono",ui-monospace,"SF Mono",Menlo,monospace;
   --cut:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));
   --cut-sm:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,9px 100%,0 calc(100% - 9px));
@@ -22,7 +27,7 @@ body{margin:0;color:var(--ink);
     linear-gradient(rgba(255,123,0,.04) 1px,transparent 1px),
     linear-gradient(90deg,rgba(255,123,0,.04) 1px,transparent 1px);
   background-size:56px 56px;
-  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  font-family:"Playfair Display","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
   line-height:1.8;font-size:16px;padding-bottom:calc(66px + var(--safe-b))}
 body.has-sub{padding-bottom:calc(112px + var(--safe-b))}
 /* MAGI 螢幕掃描線 */
@@ -602,11 +607,11 @@ body.has-sub .backtop{bottom:calc(124px + var(--safe-b))}
 @media(min-width:861px){.backtop,body.has-sub .backtop{bottom:24px;right:22px}}
 
 /* ---------- 多語言（第 1 步：介面＋總覽＋劇情五語） ---------- */
-html[lang="zh-Hans"]{--serif:"Noto Serif SC","Songti SC","SimSun",serif}
-html[lang="zh-Hans"] body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
-html[lang="ja"]{--serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
-html[lang="ja"] body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif}
-html[lang="en"]{--serif:"Noto Serif TC",Georgia,"Times New Roman",serif}
+html[lang="zh-Hans"]{--serif:"Playfair Display","Noto Serif SC","Songti SC","SimSun",serif}
+html[lang="zh-Hans"] body{font-family:"Playfair Display","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+html[lang="ja"]{--serif:"Playfair Display","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
+html[lang="ja"] body{font-family:"Playfair Display","Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif}
+html[lang="en"]{--serif:"Playfair Display","Noto Serif TC",Georgia,"Times New Roman",serif}
 .toolbar .in{flex-wrap:wrap}
 .langwrap{flex:0 0 auto;display:flex;align-items:center;gap:6px}
 .langwrap .langlabel{font-family:var(--mono);color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.18em}
@@ -803,8 +808,8 @@ img{height:auto}
   clip-path:var(--cut-sm);min-height:40px;padding:7px 13px;font-weight:700}
 .rpitem button:hover{border-color:var(--red)}
 
-html[lang="ko"]{--serif:"Noto Serif KR","Apple SD Gothic Neo",serif}
-html[lang="ko"] body{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+html[lang="ko"]{--serif:"Playfair Display","Noto Serif KR","Apple SD Gothic Neo",serif}
+html[lang="ko"] body{font-family:"Playfair Display","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
 html[lang="es"] nav.mainnav .row button,html[lang="fr"] nav.mainnav .row button{letter-spacing:0}
 @media(max-width:860px){html[lang="es"] nav.mainnav .row button,html[lang="fr"] nav.mainnav .row button{font-size:10.5px}
   html[lang="ko"] nav.mainnav .row button{font-size:11.5px;letter-spacing:0}}
