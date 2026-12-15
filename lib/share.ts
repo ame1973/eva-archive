@@ -535,7 +535,11 @@ const host =
 section === 'scenes'
 ? (card.querySelector(':scope > .in') ?? card)
 : card;
-if (host.querySelector(':scope > .sharebtn')) return;
+/* Descendant, not just direct child: the bookmark wiring moves
+   the share button into a .cardactions footer, and a direct-child
+   check would add a second button on the next initShare pass
+   (paginated lists re-run it for each loaded batch). */
+if (host.querySelector('.sharebtn')) return;
 const btn = document.createElement('button');
 btn.type = 'button';
 btn.className = 'sharebtn';
