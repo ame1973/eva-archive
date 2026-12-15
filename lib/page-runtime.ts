@@ -503,6 +503,20 @@ function renderPager(): void {
   });
   const totalEl = document.getElementById('newsTotal');
   if (totalEl && newsTotal) totalEl.textContent = String(newsTotal);
+  const headEl = document.querySelector('.newshead [data-i18n="nw.listHead"]');
+  if (headEl) {
+    const catKeys: Record<string, string> = {
+      new: 'nw.cNew',
+      stream: 'nw.cStream',
+      event: 'nw.cEvent',
+      food: 'nw.cFood',
+      live: 'nw.cLive',
+      goods: 'nw.cGoods',
+      official: 'nw.cOfficial',
+    };
+    headEl.textContent =
+      newsCat === 'all' ? t('nw.listHead') : t(catKeys[newsCat] ?? 'nw.listHead');
+  }
   const empty = document.querySelector<HTMLElement>('[data-newsempty]');
   if (empty) empty.hidden = newsTotal > 0;
 }
@@ -905,6 +919,8 @@ function initCollabList(disposers: (() => void)[]): void {
       moreBtn.textContent = t('ui.loadMore');
     } else {
       moreBtn.hidden = true;
+      moreBtn.disabled = false;
+      moreBtn.textContent = t('ui.loadMore');
     }
     status.textContent = state.error
       ? t('ui.loadError')
