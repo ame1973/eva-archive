@@ -16,7 +16,7 @@ export function generateStaticParams(): { page: string }[] {
      (/news/<id>/, SEO + share links landing on the item itself). */
   return [
     ...Array.from({ length: NEWS_PAGES }, (_, i) => ({ page: String(i + 1) })),
-    ...detailItems('news').flatMap((d) => [{ page: d.slug }, { page: d.id }]),
+    ...detailItems('news').map((d) => ({ page: d.slug })),
   ];
 }
 
