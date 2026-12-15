@@ -252,15 +252,20 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .sharebtn-sm:hover,.sharebtn-sm:focus-visible{opacity:1}
 @media(max-width:560px){.synseg{grid-template-columns:3em 1fr;gap:8px}}
 
-/* Collab/impact card grids: strict row-wise grid — cards read
-   left-to-right, then the next row, so chronological order is
-   unambiguous. CSS columns / masonry packing must not be used here:
-   they fill down one column (or tuck later cards into earlier gaps)
-   and scramble the time order. Rows stretch to the taller card and
-   the share button pins to the card bottom, so height differences
-   become breathing room inside the card instead of blank gaps
-   between cards. Mobile single column. */
-#view-collab .grid.g2,#view-impact .subpanel .grid.g2{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;row-gap:14px;align-items:stretch}
+/* Collab/impact card grids: ordered masonry (lib/masonry.ts).
+   Cards are chronological, so packing must preserve reading order:
+   JS places each card in DOM order into the shorter of two columns,
+   which keeps card tops non-decreasing in time order while every
+   card keeps its natural height — tight stacking, no blank inside
+   cards, no large gaps between them. CSS columns must not be used
+   (they fill down one column and scramble the time order), and
+   rows must not stretch short cards to the row height.
+   Fallback without JS / before layout: plain two-column grid with
+   natural heights (align-items:start), still chronological.
+   Mobile single column. */
+#view-collab .grid.g2,#view-impact .subpanel .grid.g2{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;row-gap:14px;align-items:start}
 #view-collab .grid.g2>.impactcard,#view-impact .subpanel .grid.g2>.impactcard{display:flex;flex-direction:column;margin:0;width:100%;box-sizing:border-box;min-width:0}
-#view-collab .grid.g2>.impactcard>.sharebtn,#view-impact .subpanel .grid.g2>.impactcard>.sharebtn{align-self:flex-start;margin-top:auto}
+#view-collab .grid.g2>.impactcard>.sharebtn,#view-impact .subpanel .grid.g2>.impactcard>.sharebtn{align-self:flex-start}
+#view-collab .grid.g2.masonry-on,#view-impact .subpanel .grid.g2.masonry-on{display:block;position:relative}
+#view-collab .grid.g2.masonry-on>.impactcard,#view-impact .subpanel .grid.g2.masonry-on>.impactcard{position:absolute}
 @media(max-width:760px){#view-collab .grid.g2,#view-impact .subpanel .grid.g2{grid-template-columns:1fr}}
