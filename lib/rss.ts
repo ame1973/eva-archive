@@ -2,7 +2,8 @@
  * RSS 2.0 feeds, one per language: /feed.xml (English) and
  * /<locale>/feed.xml for the seven prefixed languages.
  *
- * Each feed carries every detail page (news, codex, impact, collab,
+ * The main feed carries the latest 100 dated items; the archive
+ * feed (/feed-archive.xml) carries every detail page (news, codex, impact, collab,
  * scenes, people) in that language, newest news first; undated
  * archive items follow without a pubDate rather than a fabricated
  * one. Generated at build time from the same detail data as the
@@ -50,15 +51,15 @@ function cdata(x: string): string {
   return `<![CDATA[${x.replace(/\]\]>/g, ']]]]><![CDATA[>')}]]>`;
 }
 
-export function buildFeed(lang: Lang): string {
+export function buildFeed(lang: Lang, archive = false): string {
   const items = detailItems();
   const dated = items
     .filter((d) => d.date)
     .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
   const undated = items.filter((d) => !d.date);
-  const ordered = [...dated, ...undated];
+  const ordered = archive ? [...dated, ...undated] : dated.slice(0, 100);
   const home = absoluteUrl(localizedPath('/', lang));
-  const self = absoluteUrl(feedPath(lang));
+  const self = absoluteUrl(localizedPath(archive ? '/feed-archive.xml' : '/feed.xml', lang));
   const lastBuild = dated[0]?.date
     ? new Date(dated[0].date + 'T00:00:00Z').toUTCString()
     : new Date(0).toUTCString();
@@ -107,8 +108,8 @@ ${itemXml}
 `;
 }
 
-export function feedResponse(lang: Lang): Response {
-  return new Response(buildFeed(lang), {
+export function feedResponse(lang: Lang, archive = false): Response {
+  return new Response(buildFeed(lang, archive), {
     headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' },
   });
 }
