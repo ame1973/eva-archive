@@ -137,6 +137,11 @@ export default function RootLayout({
       <body>
         <SiteShell initialLang={lang} latestNewsDate={LATEST_NEWS_DATE}>{children}</SiteShell>
         <ServiceWorker />
+        <script
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "e39f52014d76465b882ba416f86095c4"}'
+        />
       </body>
     </html>
   );
