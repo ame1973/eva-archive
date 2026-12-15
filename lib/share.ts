@@ -503,13 +503,33 @@ const TARGETS: [string, string][] = [
 ['#view-people .subpanel', 'people'],
 ];
 
+
+/* Impact-chain summary cards: split the single 起點/過程/結果
+   paragraph into labelled segments (re-run on language change,
+   after applyLangToDocument restores the plain text). */
+let synthHooked = false;
+function formatSynthCards(): void {
+  document.querySelectorAll('.synthcard > p:not(.org) > span').forEach((span) => {
+    const text = span.textContent || '';
+    if (span.querySelector('.synseg')) return;
+    const parts = text.split(/(?:^|。\s*|\.\s+)([^。.:：]{2,14})[:：]\s*/);
+    if (parts.length !== 7) return;
+    span.innerHTML = [1, 3, 5].map((i) =>
+      '<span class="synseg"><span class="synlabel">' + parts[i].trim() +
+      '</span><span class="syntext">' + parts[i + 1].trim() + '</span></span>'
+    ).join('');
+  });
+}
+
 export function initShare(view: string): void {
+formatSynthCards();
+if (!synthHooked) { synthHooked = true; eva.onLangCallbacks.add(() => { formatSynthCards(); document.querySelectorAll('.sharebtn').forEach((b) => { b.textContent = '> ' + s(STR.share) + ' ↗'; }); }); }
 for (const [sel, section] of TARGETS) {
 document.querySelectorAll(sel).forEach((card) => {
 if (card.querySelector(':scope > .sharebtn')) return;
 const btn = document.createElement('button');
 btn.type = 'button';
-btn.className = 'sharebtn';
+btn.className = card.classList.contains('synthcard') ? 'sharebtn sharebtn-sm' : 'sharebtn';
 btn.textContent = '> ' + s(STR.share) + ' ↗';
 btn.setAttribute('aria-label', s(STR.shareCard));
 btn.addEventListener('click', () => void openShare(extract(card, section)));
