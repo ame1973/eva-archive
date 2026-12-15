@@ -4,7 +4,7 @@
  * “My Bookmarks”.
  *
  * Characters, iconic scenes and episodes are curated entries already
- * present in data/bookmarks.json and are preserved as-is. Latest-news
+ * present in data/bookmarks-curated.json and are preserved as-is. Latest-news
  * and collaboration entries are derived from their one-record-per-file
  * data sources, so adding data/news/<id>.json or data/collab/<id>.json
  * is enough to make the new item bookmarkable after the next build.
@@ -83,7 +83,8 @@ function loadRecords(dirName) {
     });
 }
 
-const existing = fs.existsSync(outputPath) ? readJson(outputPath) : {};
+const curatedPath = path.join(dataDir, 'bookmarks-curated.json');
+const existing = fs.existsSync(curatedPath) ? readJson(curatedPath) : {};
 const bookmarks = {};
 const legacyKinds = new Set(['people', 'scenes', 'episodes']);
 for (const [id, info] of Object.entries(existing)) {
