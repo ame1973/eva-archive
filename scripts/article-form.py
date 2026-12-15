@@ -78,7 +78,7 @@ HEADINGS = {
 }
 
 SENT_RE = re.compile(
-    r"(?<=[。！？])\s*|(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Þ가-힯0-9《\"'“«(])|(?<=;)\s+(?=[A-Z])"
+    r"(?<=[。！？])\s*|(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Þ가-힯0-9《<\"'“«(])|(?<=;)\s+(?=[A-Z])"
 )
 
 
@@ -136,7 +136,12 @@ def load(p: Path):
 
 
 def save(p: Path, data) -> None:
-    p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # Preserve each file's existing layout (compact one-line vs indent-1).
+    head = p.read_text(encoding="utf-8")[:200] if p.exists() else ""
+    if "\n" not in head.strip():
+        p.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    else:
+        p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def ids_in(page: str) -> set[str]:
@@ -182,24 +187,23 @@ def do_rest() -> int:
     release data, editions and tracklists, so they need no regrouping;
     their article styling lives in CSS."""
     changed = 0
-    path = ROOT / "data" / "i18n" / "episodes-codex.json"
-    data = load(path)
-    for key, values in data.items():
-        if re.fullmatch(r"cx\.[a-z0-9]+\.desc", key):
-            new = [article(v, "codex", i) for i, v in enumerate(values)]
+    for path in sorted((ROOT / "data" / "i18n").glob("*.json")):
+        data = load(path)
+        touched = False
+        for key, values in data.items():
+            if re.fullmatch(r"cx\.[a-z0-9]+\.desc", key):
+                kind = "codex"
+            elif re.fullmatch(r"sc\d+\.ctx", key):
+                kind = "scenes"
+            else:
+                continue
+            new = [article(v, kind, i) for i, v in enumerate(values)]
             if new != values:
                 data[key] = new
                 changed += 1
-    save(path, data)
-    path = ROOT / "data" / "i18n" / "home-story.json"
-    data = load(path)
-    for key, values in data.items():
-        if re.fullmatch(r"sc\d+\.ctx", key):
-            new = [article(v, "scenes", i) for i, v in enumerate(values)]
-            if new != values:
-                data[key] = new
-                changed += 1
-    save(path, data)
+                touched = True
+        if touched:
+            save(path, data)
     return changed
 
 

@@ -160,6 +160,7 @@ function releaseCard(r: Release): string {
   <p class="albmeta"><span class="metachip">${esc(r.date)}</span><span class="metachip">${esc(r.label)}</span><span class="metachip">${esc(r.catalog)}</span></p>
   <p class="albartist">${esc(r.artist)}</p>
   </div></div>
+  <h4 class="albh"><span data-i18n="md.h.about">About this release</span></h4>
   <p class="albnote"><span data-i18n="${esc(r.noteKey)}">${en(r.noteKey)}</span></p>
   ${editionsHtml(r)}
   <details class="trackdetails"><summary><span data-i18n="md.tracklist">Tracklist</span> (${trackCount})</summary>${disks}</details>
