@@ -80,8 +80,7 @@ Evangelion / ACG usage rather than translated word for word.
 
 ## Latest news, collaborations and impact updates
 
-First-party sources — primarily EVA INFO JP and the official Evangelion
-China Weibo — are checked twice a day. Each new item is added as one
+Official channels are checked twice a day. Each new item is added as one
 JSON record with a short introduction for lists and sharing and a
 detail article summarised and rewritten from the source in all eight
 languages, with its date, region tags (Japan, mainland China, Hong Kong,
