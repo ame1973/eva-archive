@@ -157,6 +157,15 @@ data/
                             (detail article summarised from the source;
                             never a verbatim repost — always link the
                             original).
+  collab/                   Collaboration records, one JSON file per
+                            item (data/collab/<id>.json), same pattern
+                            as news: adding a collaboration means
+                            adding one such file only — category,
+                            region tags, images, sources and the
+                            eight-language short introduction (i18n.s)
+                            and detail article (i18n.p) live in the
+                            record; cards and detail pages are
+                            generated at build time.
   navigation.json           Views and navigation groups
   page-meta.json            Per-view names, descriptions and images
   slugs.json                SEO slugs for every detail page

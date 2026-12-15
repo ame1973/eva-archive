@@ -57,9 +57,11 @@ def main():
         items['news'][r['id']] = r['i18n']['t'][3]
     for i in content_ids('codex', r'id=\\"cx-([^\\"]+)\\"'):
         items['codex'][i] = en(f'cx.{i}.name')
-    for section in ('impact', 'collab'):
-        for i in content_ids(section, r'data-i18n=\\"im\.([a-z]+\d+)\.t\\"'):
-            items[section][i] = en(f'im.{i}.t')
+    for i in content_ids('impact', r'data-i18n=\\"im\.([a-z]+\d+)\.t\\"'):
+        items['impact'][i] = en(f'im.{i}.t')
+    for path in sorted(glob.glob(f'{ROOT}/data/collab/*.json')):
+        r = json.load(open(path, encoding='utf-8'))
+        items['collab'][r['id']] = r['i18n']['t'][3]
     for i in content_ids('scenes', r'data-i18n=\\"(sc\d+)\.src\\"'):
         items['scenes'][i] = en(f'{i}.src')
     for i in content_ids('people', r'id=\\"p-([a-z]+)\\"'):

@@ -5,6 +5,7 @@
  * from data/news records here at build time.
  */
 import { newsPageHtml } from './news';
+import { collabPageHtml } from './collab';
 import { musicPageHtml } from './music';
 import pageMeta from '../data/page-meta.json';
 import uiDict from '../data/i18n/ui.json';
@@ -46,7 +47,7 @@ import pilgrimage from '../content/pages/pilgrimage';
 import anno from '../content/pages/anno';
 import manga from '../content/pages/manga';
 import impact from '../content/pages/impact';
-import collab from '../content/pages/collab';
+import collabSkeleton from '../content/pages/collab';
 import behind from '../content/pages/behind';
 import sources from '../content/pages/sources';
 
@@ -137,7 +138,7 @@ const PAGES: Record<string, () => PageContent> = {
   anno: () => ({ html: anno }),
   manga: () => ({ html: manga }),
   impact: () => ({ html: linkifyTitles('impact', impact) }),
-  collab: () => ({ html: linkifyTitles('collab', collab) }),
+  collab: () => ({ html: linkifyTitles('collab', collabPageHtml(collabSkeleton)) }),
   behind: () => ({ html: behind }),
   sources: () => ({ html: sources }),
 };
