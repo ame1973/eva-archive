@@ -258,16 +258,24 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .synthcard h3{margin:0 0 2px;font-size:calc(18px*var(--fscale,1));letter-spacing:.02em}
 .synthcard .org{margin:0 0 12px;color:var(--acc2);font-family:var(--mono);font-size:calc(13px*var(--fscale,1));letter-spacing:.06em}
 .synthcard>p:not(.org){margin:0}
-.synseg{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:8px 0;border-top:1px dashed var(--line);line-height:1.65;font-size:calc(15px*var(--fscale,1))}
-.synseg:first-child{border-top:none;padding-top:0}
-.synlabel{color:var(--amber);font-family:var(--mono);font-weight:700;font-size:calc(13px*var(--fscale,1));letter-spacing:.12em;padding-top:3px;white-space:nowrap}
+/* Label column sized to the longest label in the current language
+   (max-content): CJK labels are 2 chars, but en Process/Outcome,
+   es Resultado and fr Processus overflowed a fixed narrow column
+   and overlapped the text. Segments are display:contents so all
+   three rows share the one column and text stays aligned. */
+.synthcard>p:not(.org)>span{display:grid;grid-template-columns:max-content 1fr;column-gap:10px;line-height:1.65;font-size:calc(15px*var(--fscale,1))}
+.synseg{display:contents}
+.synlabel,.syntext{padding:8px 0;border-top:1px dashed var(--line)}
+.synseg:first-child .synlabel,.synseg:first-child .syntext{border-top:none;padding-top:0}
+.synlabel{color:var(--amber);font-family:var(--mono);font-weight:700;font-size:calc(13px*var(--fscale,1));letter-spacing:.12em;padding-top:11px;white-space:nowrap}
+.synseg:first-child .synlabel{padding-top:3px}
 .synseg:last-child .synlabel{color:var(--acc2)}
-.syntext{color:var(--ink)}
+.syntext{color:var(--ink);min-width:0}
 /* Same small share button as everywhere else, pinned to the card
    bottom so equal-height summary cards align their buttons. */
 .synthcard>p:not(.org){margin-bottom:10px}
 .synthcard>.sharebtn{margin-top:auto}
-@media(max-width:560px){.synseg{grid-template-columns:3em 1fr;gap:8px}}
+@media(max-width:560px){.synthcard>p:not(.org)>span{column-gap:8px}}
 
 /* Collab/impact card grids: ordered masonry (lib/masonry.ts).
    Cards are chronological, so packing must preserve reading order:
