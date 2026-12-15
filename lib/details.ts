@@ -10,7 +10,7 @@
  */
 import type { Metadata } from 'next';
 import news, { newsCardHtml, type NewsRecord } from './news';
-import { absoluteLanguageAlternates, absoluteUrl } from './seo';
+import { absoluteLanguageAlternates, absoluteUrl, siteName } from './seo';
 import { localizeHtml } from './localize';
 import {
   DEFAULT_LANG,
@@ -30,6 +30,7 @@ import episodesCodex from '../data/i18n/episodes-codex.json';
 import peopleScenes from '../data/i18n/people-scenes.json';
 import scenesDetail from '../data/i18n/scenes-detail.json';
 import impactDict from '../data/i18n/impact.json';
+import { slugFor } from './slugs';
 
 export type DetailSection =
   | 'news'
@@ -42,6 +43,7 @@ export type DetailSection =
 export interface DetailItem {
   section: DetailSection;
   id: string;
+  slug: string;
   path: string;
   /** Eight-language title / description (dictionary order). */
   titles: string[];
@@ -135,7 +137,8 @@ function newsItem(r: NewsRecord): DetailItem {
   return {
     section: 'news',
     id: r.id,
-    path: `/news/${r.id}/`,
+    slug: slugFor('news', r.id),
+    path: `/news/${slugFor('news', r.id)}/`,
     titles: [...r.i18n.t],
     descs: [...r.i18n.short],
     image: r.image
@@ -158,7 +161,8 @@ function codexItems(): DetailItem[] {
         {
           section: 'codex' as const,
           id,
-          path: `/codex/${id}/`,
+          slug: slugFor('codex', id),
+          path: `/codex/${slugFor('codex', id)}/`,
           titles: dictText(`cx.${id}.name`),
           descs: dictText(`cx.${id}.desc`).map(stripTags),
           image: firstImage(card),
@@ -181,7 +185,8 @@ function impactItems(): DetailItem[] {
       {
         section: 'impact' as const,
         id,
-        path: `/impact/${id}/`,
+        slug: slugFor('impact', id),
+        path: `/impact/${slugFor('impact', id)}/`,
         titles: dictText(`im.${id}.t`),
         descs: dictText(`im.${id}.s`).map(stripTags),
         image: firstImage(card),
@@ -203,7 +208,8 @@ function collabItems(): DetailItem[] {
       {
         section: 'collab' as const,
         id,
-        path: `/collab/${id}/`,
+        slug: slugFor('collab', id),
+        path: `/collab/${slugFor('collab', id)}/`,
         titles: dictText(`im.${id}.t`),
         descs: dictText(`im.${id}.s`).map(stripTags),
         image: firstImage(card),
@@ -223,7 +229,8 @@ function sceneItems(): DetailItem[] {
         {
           section: 'scenes' as const,
           id,
-          path: `/scenes/${id}/`,
+          slug: slugFor('scenes', id),
+          path: `/scenes/${slugFor('scenes', id)}/`,
           titles: dictText(`${id}.src`),
           descs: dictText(`${id}.ctx`).map(stripTags),
           image: firstImage(card),
@@ -246,7 +253,8 @@ function peopleItems(): DetailItem[] {
       {
         section: 'people' as const,
         id,
-        path: `/people/${id}/`,
+        slug: slugFor('people', id),
+        path: `/people/${slugFor('people', id)}/`,
         titles: dictText(`pp.${id}.name`),
         descs: dictText(`pp.${id}.role`).map(stripTags),
         image: firstImage(card),
@@ -274,7 +282,11 @@ export function getDetail(
   section: DetailSection,
   id: string,
 ): DetailItem | null {
-  return ALL.find((d) => d.section === section && d.id === id) ?? null;
+  return (
+    ALL.find(
+      (d) => d.section === section && (d.slug === id || d.id === id),
+    ) ?? null
+  );
 }
 
 const FALLBACK_IMAGE = '/assets/images/logo.png';
@@ -288,7 +300,7 @@ export function detailMetadata(
   lang: Lang = DEFAULT_LANG,
 ): Metadata {
   const itemTitle = pickLang(item.titles, lang);
-  const title = `${itemTitle} | EVA ARCHIVE`;
+  const title = `${itemTitle} | ${siteName(lang)}`;
   const desc = (pickLang(item.descs, lang) || itemTitle).slice(0, 300);
   const img = item.image ?? FALLBACK_IMAGE;
   const canonical = localizedPath(item.path, lang);
@@ -302,7 +314,7 @@ export function detailMetadata(
     robots: { index: true, follow: true, 'max-image-preview': 'large' },
     openGraph: {
       type: 'article',
-      siteName: 'EVA ARCHIVE',
+      siteName: siteName(lang),
       title,
       description: desc,
       url: absoluteUrl(canonical),
@@ -348,7 +360,7 @@ export function detailJsonLd(
         name: itemTitle,
         description: (pickLang(item.descs, lang) || '').slice(0, 300),
         inLanguage: lang,
-        isPartOf: { '@type': 'WebSite', name: 'EVA ARCHIVE', url: homeUrl },
+        isPartOf: { '@type': 'WebSite', name: siteName(lang), url: homeUrl },
         primaryImageOfPage: absoluteUrl(item.image ?? FALLBACK_IMAGE),
         breadcrumb: { '@id': url + '#breadcrumb' },
       },
@@ -356,7 +368,7 @@ export function detailJsonLd(
         '@type': 'BreadcrumbList',
         '@id': url + '#breadcrumb',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'EVA ARCHIVE', item: homeUrl },
+          { '@type': 'ListItem', position: 1, name: siteName(lang), item: homeUrl },
           {
             '@type': 'ListItem',
             position: 2,
@@ -385,7 +397,7 @@ export function detailPageHtml(
     `<section class="view detailview" id="view-${item.section}" ` +
       `data-detail-titles="${titles}" data-detail-descs="${descs}" data-detail-image="${img}">` +
       `<div class="wrap">` +
-      `<p class="detailback"><a class="offbtn" href="/${item.section}/">← EVA ARCHIVE</a></p>` +
+      `<p class="detailback"><a class="offbtn" href="/${item.section}/">← ${siteName(lang)}</a></p>` +
       `<div class="detailcard">${item.html}</div>` +
       `</div></section>`,
     lang,

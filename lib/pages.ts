@@ -13,8 +13,10 @@ import {
   absoluteUrl,
   pageJsonLd,
   routePath,
+  siteName,
 } from './seo';
 import { localizeHtml } from './localize';
+import { slugFor } from './slugs';
 import {
   DEFAULT_LANG,
   LANGS,
@@ -59,7 +61,7 @@ function linkifyTitles(view: string, html: string): string {
     case 'home':
       return html.replace(
         /<h3>(<span data-i18n="nw\.r\.([a-z0-9-]+)\.t">)/g,
-        '<h3><a class="cardtitlelink" href="/news/$2/">$1',
+        (_m, span, id) => `<h3><a class="cardtitlelink" href="/news/${slugFor('news', id)}/">${span}`,
       ).replace(
         /(<span data-i18n="nw\.r\.[a-z0-9-]+\.t">[^<]*<\/span>)<\/h3>/g,
         '$1</a></h3>',
@@ -67,7 +69,7 @@ function linkifyTitles(view: string, html: string): string {
     case 'codex':
       return html.replace(
         /<h3>(<span data-i18n="cx\.([a-z0-9-]+)\.name">)/g,
-        '<h3><a class="cardtitlelink" href="/codex/$2/">$1',
+        (_m, span, id) => `<h3><a class="cardtitlelink" href="/codex/${slugFor('codex', id)}/">${span}`,
       ).replace(
         /(<span data-i18n="cx\.[a-z0-9-]+\.name">[^<]*<\/span>)<\/h3>/g,
         '$1</a></h3>',
@@ -75,7 +77,7 @@ function linkifyTitles(view: string, html: string): string {
     case 'impact':
       return html.replace(
         /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
-        '<h3><a class="cardtitlelink" href="/impact/$2/">$1',
+        (_m, span, id) => `<h3><a class="cardtitlelink" href="/impact/${slugFor('impact', id)}/">${span}`,
       ).replace(
         // Some titles carry an unconfirmed badge after the title
         // span; the link must close after it, not be left open.
@@ -85,7 +87,7 @@ function linkifyTitles(view: string, html: string): string {
     case 'collab':
       return html.replace(
         /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
-        '<h3><a class="cardtitlelink" href="/collab/$2/">$1',
+        (_m, span, id) => `<h3><a class="cardtitlelink" href="/collab/${slugFor('collab', id)}/">${span}`,
       ).replace(
         /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>(?:\s*<span class="(?:klabel|unconf)"><span data-i18n="im\.unconf">[^<]*<\/span><\/span>)?)<\/h3>/g,
         '$1</a></h3>',
@@ -96,7 +98,7 @@ function linkifyTitles(view: string, html: string): string {
         'style="font-size:calc(20px*var(--fscale,1));',
       ).replace(
         /<h3>(<span data-i18n="pp\.([a-z]+)\.name">)/g,
-        '<h3><a class="cardtitlelink" href="/people/$2/">$1',
+        (_m, span, id) => `<h3><a class="cardtitlelink" href="/people/${slugFor('people', id)}/">${span}`,
       ).replace(
         /(<span data-i18n="pp\.[a-z]+\.name">[^<]*<\/span>)<\/h3>/g,
         '$1</a></h3>',
@@ -104,7 +106,7 @@ function linkifyTitles(view: string, html: string): string {
     case 'scenes':
       return html.replace(
         /<p class="src">(<span data-i18n="(sc\d+)\.src">)/g,
-        '<p class="src"><a class="cardtitlelink" href="/scenes/$2/">$1',
+        (_m, span, id) => `<p class="src"><a class="cardtitlelink" href="/scenes/${slugFor('scenes', id)}/">${span}`,
       ).replace(
         /(<span data-i18n="sc\d+\.src">[^<]*<\/span>)<\/p>/g,
         '$1</a></p>',
@@ -215,7 +217,7 @@ export function pageMetadata(
         : { index: true, follow: true, 'max-image-preview': 'large' as const },
     openGraph: {
       type: 'website' as const,
-      siteName: 'EVA Archive',
+      siteName: siteName(lang),
       title,
       description: desc,
       url: absoluteUrl(canonical),
@@ -248,7 +250,7 @@ export function pageJsonLdFor(
         : m.img;
   return pageJsonLd({
     view,
-    name: m.name ? pickLang(m.name, lang) : 'EVA Archive',
+    name: m.name ? pickLang(m.name, lang) : siteName(lang),
     description: pickLang(m.desc, lang),
     image: img,
     lang,

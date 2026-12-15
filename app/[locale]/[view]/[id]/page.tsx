@@ -25,14 +25,17 @@ export function generateStaticParams(): {
   id: string;
 }[] {
   const details = DETAIL_SECTIONS.flatMap((section) =>
-    detailItems(section).map((item) => ({ view: section, id: item.id })),
+    detailItems(section).flatMap((item) => [
+      { view: section, id: item.slug },
+      { view: section, id: item.id },
+    ]),
   );
   /* Redirect stubs for collab items at their old locale impact URLs. */
   details.push(
-    ...detailItems('collab').map((item) => ({
-      view: 'impact' as const,
-      id: item.id,
-    })),
+    ...detailItems('collab').flatMap((item) => [
+      { view: 'impact' as const, id: item.slug },
+      { view: 'impact' as const, id: item.id },
+    ]),
   );
   return PREFIXED_LANGS.flatMap((locale) =>
     details.map((entry) => ({ locale, ...entry })),

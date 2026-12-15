@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Generate SEO slugs for every detail page from its English title.
+
+Output: data/slugs.json  {section: {internal-id: slug}}
+Slugs are descriptive English keywords, lowercase, hyphenated,
+unique within their section. Internal ids stay unchanged (data,
+i18n keys, bookmarks); only URLs use slugs. Re-run after adding
+items; existing slugs are preserved so URLs never churn.
+"""
+import glob
+import json
+import re
+import unicodedata
+
+ROOT = __file__.rsplit('/scripts/', 1)[0]
+
+
+def load(path):
+    with open(f'{ROOT}/{path}', encoding='utf-8') as f:
+        return json.load(f)
+
+
+def content_ids(page, pattern):
+    text = open(f'{ROOT}/content/pages/{page}.ts', encoding='utf-8').read()
+    seen, out = set(), []
+    for m in re.finditer(pattern, text):
+        if m.group(1) not in seen:
+            seen.add(m.group(1))
+            out.append(m.group(1))
+    return out
+
+
+def slugify(title):
+    s = unicodedata.normalize('NFKD', title)
+    s = s.encode('ascii', 'ignore').decode()
+    s = s.replace('&', ' and ').replace("'", '').replace('’', '')
+    s = re.sub(r'[^a-zA-Z0-9]+', '-', s).strip('-').lower()
+    s = re.sub(r'-+', '-', s)
+    if len(s) > 80:
+        s = s[:80].rsplit('-', 1)[0]
+    return s or 'evangelion'
+
+
+def main():
+    dicts = {}
+    for path in glob.glob(f'{ROOT}/data/i18n/*.json'):
+        dicts.update(json.load(open(path, encoding='utf-8')))
+
+    def en(key):
+        v = dicts.get(key) or []
+        return v[3] if len(v) > 3 and v[3] else key
+
+    items = {'news': {}, 'codex': {}, 'impact': {}, 'collab': {},
+             'scenes': {}, 'people': {}}
+    for path in sorted(glob.glob(f'{ROOT}/data/news/*.json')):
+        r = json.load(open(path, encoding='utf-8'))
+        items['news'][r['id']] = r['i18n']['t'][3]
+    for i in content_ids('codex', r'id=\\"cx-([^\\"]+)\\"'):
+        items['codex'][i] = en(f'cx.{i}.name')
+    for section in ('impact', 'collab'):
+        for i in content_ids(section, r'data-i18n=\\"im\.([a-z]+\d+)\.t\\"'):
+            items[section][i] = en(f'im.{i}.t')
+    for i in content_ids('scenes', r'data-i18n=\\"(sc\d+)\.src\\"'):
+        items['scenes'][i] = en(f'{i}.src')
+    for i in content_ids('people', r'id=\\"p-([a-z]+)\\"'):
+        items['people'][i] = en(f'pp.{i}.name')
+
+    try:
+        existing = load('data/slugs.json')
+    except FileNotFoundError:
+        existing = {}
+
+    out = {}
+    for section, titles in items.items():
+        used, slugs = set(), {}
+        for i, title in titles.items():
+            slug = existing.get(section, {}).get(i) or slugify(title)
+            base, n = slug, 2
+            while slug in used:
+                slug = f'{base}-{n}'
+                n += 1
+            used.add(slug)
+            slugs[i] = slug
+        out[section] = slugs
+        print(section, len(slugs))
+
+    with open(f'{ROOT}/data/slugs.json', 'w', encoding='utf-8') as f:
+        json.dump(out, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write('\n')
+
+
+if __name__ == '__main__':
+    main()
