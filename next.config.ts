@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   env: { NEXT_PUBLIC_BUILD_TIME: new Date().toISOString() },
   images: { unoptimized: true },
   trailingSlash: true,
+  /* app/global-not-found.tsx: the two root layouts (English +
+     locale) leave no single layout for a top-level not-found. */
+  experimental: { globalNotFound: true },
 };
 
 export default nextConfig;

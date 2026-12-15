@@ -181,16 +181,20 @@ function formatBuildTime(iso: string): string {
 }
 
 export default function SiteShell({
+  initialLang,
   children,
   latestNewsDate,
 }: {
+  /* The URL's language, server-rendered by the root layout for this
+     locale — the shell's first paint is already in this language. */
+  initialLang: Lang;
   children: ReactNode;
   latestNewsDate?: string | null;
 }) {
   const router = useRouter();
   const pathname = usePathname();
   const view = viewFromPathname(pathname ?? '/');
-  const [lang, setLang] = useState<Lang>('en');
+  const [lang, setLang] = useState<Lang>(initialLang);
   const [sub, setSub] = useState<string | null>(null);
   const [subLabel, setSubLabel] = useState('');
   const [showSpoilers, setShowSpoilers] = useState(true);
@@ -269,22 +273,13 @@ export default function SiteShell({
   );
   eva.navigate = navigate;
 
-  /* Initial language/font from the preferences-init inline script
-     (which already applied them to <html> before first paint). */
+  /* Initial font size from the preferences-init inline script
+     (which already applied it to <html> before first paint). The
+     language itself is the URL's, server-rendered by the root
+     layout; a saved non-English language on an unprefixed URL was
+     already redirected to that language's URL by the same script,
+     before first paint. */
   useEffect(() => {
-    const urlLang = splitLocalePath(location.pathname).lang;
-    let savedLang: string | null = urlLang;
-    if (!savedLang) {
-      try {
-        savedLang = localStorage.getItem('eva-lang');
-      } catch {
-        /* ignore */
-      }
-    }
-    if (!isLang(savedLang)) {
-      savedLang = document.documentElement.getAttribute('data-lang');
-    }
-    if (isLang(savedLang)) setLang(savedLang);
     const savedFont = document.documentElement.getAttribute('data-font');
     if (savedFont === 'small' || savedFont === 'large') setFontSizeState(savedFont);
     setBmCount(bookmarkCount());
@@ -434,6 +429,59 @@ export default function SiteShell({
     return () => window.removeEventListener('hashchange', fromHash);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  /* Internal content links (card titles, detail back links, ...)
+     are plain anchors in the server-rendered HTML, so following one
+     used to reload the whole page. Turn same-language internal
+     links into client navigation instead: the shell persists, the
+     language never re-applies, and there is no reload flash. Links
+     into another language keep the full load, so that language's
+     root layout server-renders its shell. An unprefixed link met
+     while reading another language is rewritten into the current
+     language rather than dropping the reader into English. */
+  useEffect(() => {
+    const DETAIL_SECTIONS = ['news', 'codex', 'impact', 'collab', 'scenes', 'people'];
+    const onClick = (e: MouseEvent) => {
+      if (
+        e.defaultPrevented ||
+        e.button !== 0 ||
+        e.metaKey ||
+        e.ctrlKey ||
+        e.shiftKey ||
+        e.altKey
+      ) {
+        return;
+      }
+      const a = (e.target as Element).closest?.(
+        'a[href]',
+      ) as HTMLAnchorElement | null;
+      if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+      const href = a.getAttribute('href') ?? '';
+      if (!href.startsWith('/') || href.startsWith('//')) return;
+      const url = new URL(a.href);
+      if (url.origin !== location.origin) return;
+      const { lang: urlLang, path } = splitLocalePath(url.pathname);
+      if (urlLang && urlLang !== langRef.current) return;
+      const segs = path.split('/').filter(Boolean);
+      const isRoute =
+        segs.length === 0 ||
+        (segs.length === 1 && VIEWS.includes(segs[0])) ||
+        (segs.length === 2 && DETAIL_SECTIONS.includes(segs[0]));
+      if (!isRoute) return;
+      const targetPath = urlLang
+        ? url.pathname
+        : pathInLang(url.pathname, langRef.current);
+      e.preventDefault();
+      if (targetPath === location.pathname && !url.hash) {
+        window.scrollTo(0, 0);
+        return;
+      }
+      saveScrollPos(viewRef.current, window.scrollY);
+      router.push(targetPath + url.search + url.hash);
+    };
+    document.addEventListener('click', onClick);
+    return () => document.removeEventListener('click', onClick);
+  }, [router]);
 
   /* Report modal wiring (once). */
   useEffect(() => initReport(), []);
@@ -716,18 +764,18 @@ export default function SiteShell({
       <a className="skiplink" href="#main" data-i18n="ui.skipToContent">
         {t('ui.skipToContent')}
       </a>
-      <nav className="mainnav" aria-label="主導航" data-i18n-aria="ui.mainNav">
+      <nav className="mainnav" aria-label={t('ui.mainNav')} data-i18n-aria="ui.mainNav">
         <button
           className="brand"
           data-goto="home"
-          aria-label="EVA Archive — Home"
+          aria-label={t('ui.brandHome')}
           data-i18n-aria="ui.brandHome"
           onClick={() => navigate('home', null, {})}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img className="brandlogo" src="/assets/images/logo.png" alt="EVA ARCHIVE" width={512} height={512} />
         </button>
-        <div className="row" role="group" aria-label="主分類" data-i18n-aria="ui.mainCats">
+        <div className="row" role="group" aria-label={t('ui.mainCats')} data-i18n-aria="ui.mainCats">
           {GROUP_ORDER.map((g) => (
             <button
               key={g}
@@ -747,7 +795,7 @@ export default function SiteShell({
           <button
             className="brandlogo-btn"
             data-goto="home"
-            aria-label="EVA Archive — Home"
+            aria-label={t('ui.brandHome')}
             data-i18n-aria="ui.brandHome"
             onClick={() => navigate('home', null, {})}
           >
@@ -760,8 +808,8 @@ export default function SiteShell({
             <input
               id="search"
               type="search"
-              placeholder="搜尋使徒、漫畫、平台、集數、台詞…"
-              aria-label="搜尋全站內容"
+              placeholder={t('ui.searchPh')}
+              aria-label={t('ui.searchLabel')}
               data-i18n-ph="ui.searchPh"
               data-i18n-aria="ui.searchLabel"
               autoComplete="off"
@@ -788,7 +836,7 @@ export default function SiteShell({
             className="spoilbtn"
             id="spoilToggle"
             aria-pressed={showSpoilers}
-            aria-label="劇透開關"
+            aria-label={t('ui.spoilerToggle')}
             data-i18n-aria="ui.spoilerToggle"
             onClick={onSpoilerToggle}
           >
@@ -800,7 +848,7 @@ export default function SiteShell({
             <select
               className="langsel"
               id="langSel"
-              aria-label="Language"
+              aria-label={t('ui.language')}
               data-i18n-aria="ui.language"
               value={lang}
               onChange={(e) => {
@@ -824,31 +872,31 @@ export default function SiteShell({
               <option value="fr" lang="fr">Français</option>
             </select>
           </div>
-          <div className="fontseg" role="group" aria-label="字體大小" data-i18n-aria="ui.fontSize">
-            <button data-fontsize="small" aria-pressed={fontSize === 'small'} aria-label="小字體" data-i18n-aria="ui.fontSmallLabel" onClick={() => onFontSize('small')}>
-              <span data-i18n="ui.fontSmall">小</span>
+          <div className="fontseg" role="group" aria-label={t('ui.fontSize')} data-i18n-aria="ui.fontSize">
+            <button data-fontsize="small" aria-pressed={fontSize === 'small'} aria-label={t('ui.fontSmallLabel')} data-i18n-aria="ui.fontSmallLabel" onClick={() => onFontSize('small')}>
+              <span data-i18n="ui.fontSmall">{t('ui.fontSmall')}</span>
             </button>
-            <button data-fontsize="medium" aria-pressed={fontSize === 'medium'} aria-label="中字體" data-i18n-aria="ui.fontMediumLabel" onClick={() => onFontSize('medium')}>
-              <span data-i18n="ui.fontMedium">中</span>
+            <button data-fontsize="medium" aria-pressed={fontSize === 'medium'} aria-label={t('ui.fontMediumLabel')} data-i18n-aria="ui.fontMediumLabel" onClick={() => onFontSize('medium')}>
+              <span data-i18n="ui.fontMedium">{t('ui.fontMedium')}</span>
             </button>
-            <button data-fontsize="large" aria-pressed={fontSize === 'large'} aria-label="大字體" data-i18n-aria="ui.fontLargeLabel" onClick={() => onFontSize('large')}>
-              <span data-i18n="ui.fontLarge">大</span>
+            <button data-fontsize="large" aria-pressed={fontSize === 'large'} aria-label={t('ui.fontLargeLabel')} data-i18n-aria="ui.fontLargeLabel" onClick={() => onFontSize('large')}>
+              <span data-i18n="ui.fontLarge">{t('ui.fontLarge')}</span>
             </button>
           </div>
           <button
             className="bmtoolbar"
             id="bmToolbar"
-            aria-label="我的收藏"
+            aria-label={t('bm.title')}
             data-i18n-aria="bm.title"
             onClick={() => navigate('bookmarks', null, {})}
           >
             <span className="star" aria-hidden="true">★</span>
-            <span className="bmlabel" data-i18n="bm.toolbar">收藏</span>
+            <span className="bmlabel" data-i18n="bm.toolbar">{t('bm.toolbar')}</span>
             <span className="bmbadge" id="bmBadge" hidden={bmCount === 0}>{bmCount}</span>
           </button>
-          <button className="rpbtn" id="rpToolbar" aria-label="回報錯處或譯文問題" data-i18n-aria="rp.openLabel">
+          <button className="rpbtn" id="rpToolbar" aria-label={t('rp.openLabel')} data-i18n-aria="rp.openLabel">
             <span className="flag" aria-hidden="true">⚑</span>
-            <span data-i18n="rp.toolbar">糾錯</span>
+            <span data-i18n="rp.toolbar">{t('rp.toolbar')}</span>
           </button>
           <div className="results" id="results" hidden={!resultsOpen}>
             {!q ? (
@@ -1043,9 +1091,7 @@ export default function SiteShell({
       <main id="main" tabIndex={-1}>{children}</main>
 
       <footer className="sitefooter">
-        <span data-i18n="ui.footer">
-          劇照為各版本作品截圖，版權屬 khara／GAINAX 等原權利方所有；本站為非官方資訊站，僅供參考與評論用途。劇情整理以公開播出／上映版本為準；標明「解讀」之處屬觀眾詮釋，非官方設定。
-        </span>
+        <span data-i18n="ui.footer">{t('ui.footer')}</span>
         <p className="footmeta">
           <span className="footbrand">EVA ARCHIVE</span>
           {' · '}
@@ -1068,70 +1114,70 @@ export default function SiteShell({
         </p>
         <nav className="footnav" aria-label={t('ui.footerNav')} data-i18n-aria="ui.footerNav">
           <button data-goto="home" onClick={() => navigate('home', null, {})}>
-            <span data-i18n="sub.home">首頁</span>
+            <span data-i18n="sub.home">{t('sub.home')}</span>
           </button>
           <button data-goto="story" onClick={() => navigate('story', null, {})}>
-            <span data-i18n="nav.story">劇情</span>
+            <span data-i18n="nav.story">{t('nav.story')}</span>
           </button>
           <button data-goto="people" onClick={() => navigate('people', null, {})}>
-            <span data-i18n="nav.codex">人物・圖鑑</span>
+            <span data-i18n="nav.codex">{t('nav.codex')}</span>
           </button>
           <button data-goto="scenes" onClick={() => navigate('scenes', null, {})}>
-            <span data-i18n="nav.scenes">精選・延伸</span>
+            <span data-i18n="nav.scenes">{t('nav.scenes')}</span>
           </button>
           <button data-goto="analysis" onClick={() => navigate('analysis', null, {})}>
-            <span data-i18n="nav.analysis">解析</span>
+            <span data-i18n="nav.analysis">{t('nav.analysis')}</span>
           </button>
           <button data-goto="news" onClick={() => navigate('news', null, {})}>
-            <span data-i18n="sub.news">最新消息</span>
+            <span data-i18n="sub.news">{t('sub.news')}</span>
           </button>
           <button data-goto="official" onClick={() => navigate('official', null, {})}>
-            <span data-i18n="sub.official">官方渠道</span>
+            <span data-i18n="sub.official">{t('sub.official')}</span>
           </button>
           <button data-goto="about" onClick={() => navigate('about', null, {})}>
-            <span data-i18n="sub.about">關於本站</span>
+            <span data-i18n="sub.about">{t('sub.about')}</span>
           </button>
           <button data-goto="bookmarks" onClick={() => navigate('bookmarks', null, {})}>
-            <span data-i18n="sub.bookmarks">收藏</span>
+            <span data-i18n="sub.bookmarks">{t('sub.bookmarks')}</span>
           </button>
         </nav>
       </footer>
 
       <div className="rpmodal" id="rpModal" hidden role="dialog" aria-modal="true" aria-labelledby="rpTitle">
         <div className="rppanel">
-          <h2 id="rpTitle"><span data-i18n="rp.title">糾錯回報</span></h2>
-          <p className="lead"><span data-i18n="rp.lead"></span></p>
+          <h2 id="rpTitle"><span data-i18n="rp.title">{t('rp.title')}</span></h2>
+          <p className="lead"><span data-i18n="rp.lead">{t('rp.lead')}</span></p>
           <div className="rpfield">
-            <span className="rplabel" id="rpTypeLabel"><span data-i18n="rp.type">回報類型</span></span>
+            <span className="rplabel" id="rpTypeLabel"><span data-i18n="rp.type">{t('rp.type')}</span></span>
             <div className="seg tight" role="group" aria-labelledby="rpTypeLabel" style={{ margin: 0 }}>
-              <button data-rptype="content" aria-pressed="true"><span data-i18n="rp.tContent">內容錯誤</span></button>
-              <button data-rptype="trans" aria-pressed="false"><span data-i18n="rp.tTrans">譯文不順</span></button>
-              <button data-rptype="link" aria-pressed="false"><span data-i18n="rp.tLink">連結失效</span></button>
-              <button data-rptype="other" aria-pressed="false"><span data-i18n="rp.tOther">其他建議</span></button>
+              <button data-rptype="content" aria-pressed="true"><span data-i18n="rp.tContent">{t('rp.tContent')}</span></button>
+              <button data-rptype="trans" aria-pressed="false"><span data-i18n="rp.tTrans">{t('rp.tTrans')}</span></button>
+              <button data-rptype="link" aria-pressed="false"><span data-i18n="rp.tLink">{t('rp.tLink')}</span></button>
+              <button data-rptype="other" aria-pressed="false"><span data-i18n="rp.tOther">{t('rp.tOther')}</span></button>
             </div>
           </div>
           <div className="rpfield">
-            <label htmlFor="rpPage"><span data-i18n="rp.page">所在頁面</span></label>
+            <label htmlFor="rpPage"><span data-i18n="rp.page">{t('rp.page')}</span></label>
             <select id="rpPage"></select>
           </div>
           <div className="rpfield">
-            <label htmlFor="rpQuote"><span data-i18n="rp.quote">出問題的原文</span></label>
-            <textarea id="rpQuote" rows={3} data-i18n-ph="rp.quotePh" placeholder="貼上或輸入出問題的句子…"></textarea>
+            <label htmlFor="rpQuote"><span data-i18n="rp.quote">{t('rp.quote')}</span></label>
+            <textarea id="rpQuote" rows={3} data-i18n-ph="rp.quotePh" placeholder={t('rp.quotePh')}></textarea>
           </div>
           <div className="rpfield">
-            <label htmlFor="rpDetail"><span data-i18n="rp.detail">問題說明與建議改法</span></label>
-            <textarea id="rpDetail" rows={4} data-i18n-ph="rp.detailPh" placeholder="例如：第 6 話導讀的年份寫錯，應該是…"></textarea>
+            <label htmlFor="rpDetail"><span data-i18n="rp.detail">{t('rp.detail')}</span></label>
+            <textarea id="rpDetail" rows={4} data-i18n-ph="rp.detailPh" placeholder={t('rp.detailPh')}></textarea>
           </div>
           <div className="rpactions">
-            <button className="gotobtn" id="rpGithub" style={{ margin: 0 }}><span data-i18n="rp.github">在 GitHub Issues 提交</span></button>
-            <button className="shufflebtn" id="rpCopy"><span data-i18n="rp.copy">複製回報內容（後備）</span></button>
-            <button className="shufflebtn" id="rpSave"><span data-i18n="rp.save">儲存到本機清單</span></button>
-            <button className="shufflebtn" id="rpClose"><span data-i18n="rp.close">關閉</span></button>
+            <button className="gotobtn" id="rpGithub" style={{ margin: 0 }}><span data-i18n="rp.github">{t('rp.github')}</span></button>
+            <button className="shufflebtn" id="rpCopy"><span data-i18n="rp.copy">{t('rp.copy')}</span></button>
+            <button className="shufflebtn" id="rpSave"><span data-i18n="rp.save">{t('rp.save')}</span></button>
+            <button className="shufflebtn" id="rpClose"><span data-i18n="rp.close">{t('rp.close')}</span></button>
           </div>
           <p className="rpstatus" id="rpStatus" aria-live="polite"></p>
-          <p className="rpnote"><span data-i18n="rp.ghNote">提交 GitHub Issue 需要 GitHub 帳號；按下提交後會在新分頁開啟已預填標題與內容的 Issue，檢查無誤後再按 GitHub 頁面上的提交按鈕。沒有 GitHub 帳號時，可用「複製回報內容」作後備。</span></p>
+          <p className="rpnote"><span data-i18n="rp.ghNote">{t('rp.ghNote')}</span></p>
           <div className="rpfield">
-            <span className="rplabel"><span data-i18n="rp.listTitle">本機已儲存的回報</span></span>
+            <span className="rplabel"><span data-i18n="rp.listTitle">{t('rp.listTitle')}</span></span>
             <div className="rplist" id="rpList"></div>
           </div>
         </div>
@@ -1143,7 +1189,7 @@ export default function SiteShell({
         hidden={!lightbox}
         role="dialog"
         aria-modal="true"
-        aria-label="劇照大圖檢視"
+        aria-label={t('ui.lbLabel')}
         data-i18n-aria="ui.lbLabel"
         onClick={(e) => {
           if (e.target === e.currentTarget || (e.target as Element).id === 'lbStage') {
@@ -1170,14 +1216,14 @@ export default function SiteShell({
           <span className="lbcount" id="lbCount">
             {lightbox ? lightbox.idx + 1 + ' / ' + lightbox.list.length : ''}
           </span>
-          <span className="lbhint"><span data-i18n="ui.lbHint">左右滑動或方向鍵切換・Esc 或點擊背景關閉</span></span>
-          <button className="lbclose" id="lbClose" aria-label="關閉大圖" data-i18n-aria="ui.lbClose" onClick={closeLb}>✕</button>
+          <span className="lbhint"><span data-i18n="ui.lbHint">{t('ui.lbHint')}</span></span>
+          <button className="lbclose" id="lbClose" aria-label={t('ui.lbClose')} data-i18n-aria="ui.lbClose" onClick={closeLb}>✕</button>
         </div>
         <div className="lbstage" id="lbStage">
           <button
             className="lbnav lbprev"
             id="lbPrev"
-            aria-label="上一張"
+            aria-label={t('ui.lbPrev')}
             data-i18n-aria="ui.lbPrev"
             style={{ display: lightbox && lightbox.list.length > 1 ? '' : 'none' }}
             onClick={(e) => {
@@ -1196,7 +1242,7 @@ export default function SiteShell({
           <button
             className="lbnav lbnext"
             id="lbNext"
-            aria-label="下一張"
+            aria-label={t('ui.lbNext')}
             data-i18n-aria="ui.lbNext"
             style={{ display: lightbox && lightbox.list.length > 1 ? '' : 'none' }}
             onClick={(e) => {
@@ -1213,14 +1259,14 @@ export default function SiteShell({
       <button
         className={'backtop' + (backTopVisible ? ' show' : '')}
         id="backTop"
-        aria-label="返回頂部"
+        aria-label={t('ui.backTopLabel')}
         data-i18n-aria="ui.backTopLabel"
         hidden={!backTopVisible}
         onClick={() => {
           window.scrollTo({ top: 0, behavior: reducedMotion() ? 'auto' : 'smooth' });
         }}
       >
-        <span data-i18n="ui.backTop">↑ 返回頂部</span>
+        <span data-i18n="ui.backTop">{t('ui.backTop')}</span>
       </button>
     </>
   );
