@@ -94,7 +94,7 @@ export default collab;
 
 /** Cards per batch on the list page (first batch server-rendered
  *  for the default category; the rest load from list shards). */
-export const COLLAB_BATCH = 12;
+export const COLLAB_BATCH = 30;
 export const COLLAB_DEFAULT_CATEGORY: CollabCategory = 'brands';
 
 function esc(x: unknown): string {

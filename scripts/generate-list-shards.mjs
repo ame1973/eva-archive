@@ -30,8 +30,8 @@ const outRoot = path.join(root, 'public', 'data', 'list');
 const LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
 const EN = 3;
 
-const NEWS_PER_PAGE = 20;
-const COLLAB_BATCH = 12;
+const NEWS_PER_PAGE = 30;
+const COLLAB_BATCH = 30;
 
 const NEWS_CATEGORIES = [
   'all',
