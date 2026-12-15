@@ -50,10 +50,10 @@ export const ROOT_METADATA: Metadata = {
     alternateLocale: ['zh_HK', 'yue_HK', 'zh_CN', 'ja_JP', 'ko_KR', 'es_ES', 'fr_FR'],
     images: [
       {
-        url: '/assets/images/img-3e59a0d16d.webp',
+        url: '/assets/images/og-en.png',
         width: 1200,
         height: 630,
-        alt: 'EVA 資訊站：明日香在貳號機駕駛艙內的劇照與標題',
+        alt: 'EVA Archive',
       },
     ],
   },
@@ -62,7 +62,7 @@ export const ROOT_METADATA: Metadata = {
     title: 'EVA Archive',
     description:
       'An unofficial Evangelion information site: story and episode guides, characters, codex, iconic scenes, music, latest news and official channels.',
-    images: ['/assets/images/img-3e59a0d16d.webp'],
+    images: ['/assets/images/og-en.png'],
   },
 };
 
