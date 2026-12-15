@@ -421,7 +421,7 @@ function initBookmarks(disposers: (() => void)[]): void {
   if (!listWrap && !Object.keys(items).length) return;
 
   let saved = loadBookmarks();
-  let metadataReady = false;
+  let metadataReady = Object.keys(BOOKMARKS).length > 0;
   let disposed = false;
   let clearArmed = false;
   let clearTimer: ReturnType<typeof setTimeout> | null = null;
