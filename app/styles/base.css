@@ -1117,3 +1117,46 @@ main:focus{outline:none}
 .pilrownamebtn{flex:1;min-width:0;background:none;border:0;color:inherit;font:inherit;
   font-weight:700;text-align:left;padding:0;cursor:pointer}
 body.hide-spoil .spoil:not(.revealed):focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+
+/* ===== 手機 header 緊湊化 =====
+   手機／平板（≤860px）：工具列收成一行（logo＋搜尋＋設定掣），
+   劇透／語言／字體／收藏／糾錯摺入設定面板，撳掣先展開；
+   子導航單行橫向捲動，唔再換行佔兩三行。
+   桌面：設定掣隱藏、面板 display:contents，版面不變。 */
+.toolstoggle{display:none}
+.toolpanel{display:contents}
+@media(max-width:860px){
+  .toolbar .in{padding:8px 12px 10px;gap:8px;row-gap:8px;align-items:center}
+  .toolbar .brandlogo-btn{padding:2px}
+  .toolbar .brandlogo-btn img{height:38px;width:38px}
+  .toolbar .searchbox{flex:1 1 0;min-width:0;min-height:42px;padding:0 11px}
+  .toolstoggle{flex:0 0 auto;display:flex;align-items:center;gap:6px;min-height:42px;
+    padding:8px 11px;background:var(--chip);color:var(--ink);border:1px solid var(--line);
+    clip-path:var(--cut-sm);font-size:14px;font-weight:700;letter-spacing:.06em}
+  .toolstoggle svg{width:18px;height:18px;stroke:var(--acc);fill:none;stroke-width:1.9;
+    stroke-linecap:square}
+  .toolstoggle .chev{color:var(--acc);font-size:12px;transition:transform .18s}
+  .toolstoggle[aria-expanded="true"]{background:var(--acc);color:#000;border-color:var(--acc)}
+  .toolstoggle[aria-expanded="true"] svg{stroke:#000}
+  .toolstoggle[aria-expanded="true"] .chev{color:#000;transform:rotate(180deg)}
+  .toolpanel{display:none}
+  .toolpanel[data-open="true"]{display:flex;flex:1 1 100%;flex-wrap:wrap;gap:8px;
+    padding-top:2px}
+  .toolpanel .spoilbtn{flex:1 1 150px;justify-content:center;min-height:42px}
+  .toolpanel .langwrap{flex:1 1 140px}
+  .toolpanel .langsel{width:100%;min-height:42px}
+  .toolpanel .fontseg{flex:0 0 auto}
+  .toolpanel .fontseg button{min-height:42px}
+  .toolpanel .bmtoolbar{flex:1 1 110px;justify-content:center;min-height:42px}
+  .toolpanel .bmtoolbar .bmlabel{display:inline}
+  .toolpanel .rpbtn{flex:1 1 110px;justify-content:center;min-height:42px}
+  .toolbar .results{left:12px;right:12px;top:calc(100% + 6px)}
+  .pagehead .in{padding:6px 12px;gap:10px}
+  .pagehead .subrow{flex-wrap:nowrap;overflow-x:auto;padding:2px}
+  .pagehead .subrow button{min-height:38px;padding:6px 13px;font-size:13.5px}
+}
+@media(max-width:700px){
+  /* 麵包屑手機隱藏：子導航已標示目前頁，省一行高度 */
+  .pagehead .crumb{display:none}
+  .pagehead .subrow{flex:1 1 100%}
+}
