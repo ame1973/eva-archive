@@ -215,7 +215,7 @@ function collabItems(): DetailItem[] {
     titles: [...r.i18n.t],
     descs: r.i18n.s.map(stripTags),
     image: r.images[0]?.src ?? null,
-    html: collabCardHtml(r),
+    html: collabCardHtml(r, true),
   }));
 }
 

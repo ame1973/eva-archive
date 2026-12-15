@@ -5,10 +5,11 @@ import { NEWS_PAGES } from '../../../../lib/news';
 import { detailItems } from '../../../../lib/details';
 
 /* Static pagination routes for the news view: /news/1/ ... /news/N/
-   render the same news page with that initial page selected; the
-   in-page category/region filter + pager behave as before.
-   SEO: every paginated route canonicalises to /news/ (identical full
-   list, client-side pager) and is excluded from the sitemap.
+   each render only that page's slice of cards (20 per page), with
+   real pager links between them. Filtered views load on demand
+   from the list shards (scripts/generate-list-shards.mjs).
+   SEO: each paginated route self-canonicalises; pagination is
+   excluded from the sitemap and discovered via the pager links.
    Locale forms live under app/[locale]/[view]/[id]. */
 export function generateStaticParams(): { page: string }[] {
   /* Pagination numbers plus one detail route per news record

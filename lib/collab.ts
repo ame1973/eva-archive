@@ -92,6 +92,11 @@ function loadCollab(): CollabRecord[] {
 const collab: CollabRecord[] = loadCollab();
 export default collab;
 
+/** Cards per batch on the list page (first batch server-rendered
+ *  for the default category; the rest load from list shards). */
+export const COLLAB_BATCH = 12;
+export const COLLAB_DEFAULT_CATEGORY: CollabCategory = 'brands';
+
 function esc(x: unknown): string {
   return String(x ?? '')
     .replace(/&/g, '&amp;')
@@ -100,8 +105,11 @@ function esc(x: unknown): string {
     .replace(/"/g, '&quot;');
 }
 
-/** Card markup identical to the original content partial. */
-export function collabCardHtml(r: CollabRecord): string {
+/** Card markup identical to the original content partial. The
+ *  list version omits the article-form full text (hidden on the
+ *  list page, shown on the detail page): shipping it in every
+ *  list card was most of the list page's weight. */
+export function collabCardHtml(r: CollabRecord, full = false): string {
   const strips = [...new Set(r.images.map((im) => im.strip))].sort(
     (a, b) => a - b,
   );
@@ -137,7 +145,9 @@ export function collabCardHtml(r: CollabRecord): string {
     `<p class="regionline">${regionTags}</p>` +
     `<p class="orgline"><span class="klabel"><span data-i18n="im.org">關聯品牌／機構</span></span> <span data-i18n="im.${r.id}.o"></span></p>` +
     `<p class="shortdesc"><span data-i18n="im.${r.id}.s"></span></p>` +
-    `<div class="fulldesc articlebody"><span data-i18n="im.${r.id}.p"></span></div>` +
+    (full
+      ? `<div class="fulldesc articlebody"><span data-i18n="im.${r.id}.p"></span></div>`
+      : '') +
     '<div class="offlinks">' +
     r.sources
       .map(
@@ -150,17 +160,23 @@ export function collabCardHtml(r: CollabRecord): string {
   );
 }
 
-/** Fill the collab page skeleton (content/pages/collab.ts) from records. */
+/** Fill the collab page skeleton (content/pages/collab.ts). Only
+ *  the default category's first batch is server-rendered; other
+ *  categories, later batches and region views load on demand from
+ *  the list shards (scripts/generate-list-shards.mjs), so the list
+ *  page no longer ships every card. Detail pages still render the
+ *  full card via collabCardHtml(r, true). */
 export function collabPageHtml(skeleton: string): string {
   let html = skeleton;
   for (const cat of COLLAB_CATEGORIES) {
-    html = html.replace(
-      `<!--COLLAB_CARDS:${cat}-->`,
-      () =>
-        collab
-          .filter((r) => r.category === cat)
-          .map(collabCardHtml)
-          .join(''),
+    html = html.replace(`<!--COLLAB_CARDS:${cat}-->`, () =>
+      cat === COLLAB_DEFAULT_CATEGORY
+        ? collab
+            .filter((r) => r.category === cat)
+            .slice(0, COLLAB_BATCH)
+            .map((r) => collabCardHtml(r))
+            .join('')
+        : '',
     );
   }
   return html;
