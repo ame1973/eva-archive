@@ -768,6 +768,20 @@ export function initPageRuntime(
     }
   });
 
+  /* Sync initial sub-panel visibility with the selected tab, so the
+     default filter state always matches what is shown. */
+  const seenGroups = new Set<string>();
+  document.querySelectorAll('.seg button[data-target]').forEach((b) => {
+    const group = b.getAttribute('data-group') || '';
+    if (seenGroups.has(group)) return;
+    seenGroups.add(group);
+    const selected =
+      document.querySelector(
+        '.seg button[data-group="' + group + '"][aria-pressed="true"]',
+      ) || b;
+    activateSub(selected.getAttribute('data-target')!);
+  });
+
   /* Sub-panel segment buttons */
   document.querySelectorAll('.seg button[data-target]').forEach((b) => {
     b.addEventListener('click', () => {

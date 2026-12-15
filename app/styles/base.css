@@ -2,9 +2,10 @@
    純黑底（標題卡）＋ NERV 橙 ＋ 警戒紅 ＋ 初號機綠
    明朝體標題（Matisse 式標題卡）＋ 等寬系統字 ＋ 切角面板 */
 /* Playfair Display (SIL OFL 1.1, self-hosted Latin subset):
-   English/Latin text site-wide, matching the approved OG/icon
-   lettering. CJK glyphs fall through to the Noto stacks. */
-@font-face{font-family:"Playfair Display";src:url(/assets/fonts/playfair-display-latin.woff2) format("woff2");font-weight:400 900;font-style:normal;font-display:swap;
+   English/Latin text site-wide at weight 900 only (single-face
+   declaration, so Latin glyphs always render 900 while CJK
+   fall-through keeps its own weights), matching the OG/icon mood. */
+@font-face{font-family:"Playfair Display";src:url(/assets/fonts/playfair-display-latin.woff2) format("woff2");font-weight:900;font-style:normal;font-display:swap;
   unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
   --bg:#050505; --bg2:#0c0c0e; --card:#101013; --ink:#f2efe6; --mut:#c4bfb2;
