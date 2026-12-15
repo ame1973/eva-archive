@@ -124,7 +124,7 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
       : `        <h3><a class="cardtitlelink" href="/news/${esc(rid)}/"><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></a></h3>`,
   );
   if (full) {
-    /* Detail page: full detailed summary, paragraph per blank line. */
+    /* Detail page: article-form full text (headed sections). */
     out.push(
       `        <p class="newsbody newsfull"><span data-i18n="nw.r.${rid}.full">${esc(en('full')).replace(/\n\n+/g, '<br><br>')}</span></p>`,
     );
