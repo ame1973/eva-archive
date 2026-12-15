@@ -5,8 +5,9 @@ Logo lettering follows the approved 2026-12-15 Playfair design
 (option2b2-playfair5): Playfair Display Bold, all caps, tight
 tracking, mechanically compressed horizontally, V-A kerned closer
 (E-V normal spacing). OG card = faint hex background, green >EVA,
-red line, ARCHIVE, hazard stripe, 機密 stamp. Icon = same elements
-in a square (icon-playfair).
+red line, ARCHIVE, hazard stripe, 機密 stamp. Icon = original A1
+square with only the lettering font changed to Playfair (no stamp,
+no hex background).
 
 Font licensing: only free/open-license fonts are used — Playfair
 Display (vendored in scripts/fonts/ with its license) and Noto
@@ -86,64 +87,28 @@ def hexpts(cx, cy, r):
              cy + r * math.sin(math.radians(30 + 60 * i))) for i in range(6)]
 
 def make_logo(size=1024, maskable=False):
-    """Square icon based on approved icon-playfair: hex background,
-    centred green >EVA (Playfair), red line, ARCHIVE, hazard stripes
-    top/bottom, small 機密 stamp top-right."""
-    S = size * 2  # supersample
+    """Original A1 square icon, only the lettering font changed to
+    Playfair Display Bold: black square, orange hazard stripes
+    top/bottom, green >EVA, red line, white ARCHIVE. No stamp,
+    no hex background."""
+    S = size * 2
     img = Image.new("RGB", (S, S), BLACK)
     d = ImageDraw.Draw(img)
-    for yy in range(0, S, 8):
-        d.line([(0, yy), (S, yy)], fill=(10, 14, 10))
-    ov = Image.new("RGBA", (S, S), (0, 0, 0, 0))
-    od = ImageDraw.Draw(ov)
-    r = S * 0.083
-    dx, dy = r * 1.74, r * 1.5
-    for row in range(-1, 12):
-        for col in range(-1, 10):
-            cx = col * dx + (dx / 2 if row % 2 else 0)
-            cy = row * dy
-            a = int(12 + 34 * max(0.0, (cx - S * 0.55) / (S * 0.45)) ** 1.5) \
-                if cx > S * 0.55 else 12
-            od.polygon(hexpts(cx, cy, r), outline=(255, 102, 0, a), width=6)
-    img = Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
-    d = ImageDraw.Draw(img)
     shrink = 0.82 if maskable else 1.0
-    cy_off = int(S * (1 - shrink) / 2)
-    helv(img, (S // 2, cy_off + int(S * 0.21 * shrink)), ">EVA",
-         int(S * 0.37 * shrink), GREEN, anchor="ma",
-         tracking=int(-12 * shrink * S / 2048) or -1)
-    ly = cy_off + int(S * 0.61 * shrink)
-    d.rectangle([S * 0.146, ly, S * 0.854, ly + S * 0.025], fill=RED)
-    helv(img, (S // 2, cy_off + int(S * 0.674 * shrink)), "Archive",
-         int(S * 0.146 * shrink), WHITE, anchor="ma", tracking=-3)
-    hazard(d, 0, int(S * 0.054), S)
-    hazard(d, int(S - S * 0.054), int(S * 0.054), S)
-    if not maskable:
-        SW, SH = int(S * 0.176), int(S * 0.083)
-        stamp = Image.new("RGBA", (SW + 40, SH + 40), (0, 0, 0, 0))
-        sd = ImageDraw.Draw(stamp)
-        ink = (220, 10, 24, 235)
-        sd.rectangle([20, 20, 20 + SW, 20 + SH], outline=ink, width=9)
-        sd.rectangle([34, 34, 20 + SW - 14, 20 + SH - 14], outline=ink,
-                     width=4)
-        f = font(MINCHO, int(S * 0.051))
-        sd.text((20 + SW / 2 - S * 0.03, 20 + SH / 2), "機", font=f,
-                fill=ink, anchor="mm")
-        sd.text((20 + SW / 2 + S * 0.03, 20 + SH / 2), "密", font=f,
-                fill=ink, anchor="mm")
-        random.seed(7)
-        px = stamp.load()
-        for _ in range(500):
-            x = random.randrange(stamp.width)
-            y = random.randrange(stamp.height)
-            if px[x, y][3] > 0:
-                px[x, y] = (0, 0, 0, 0)
-        stamp = stamp.rotate(3, expand=True, resample=Image.BICUBIC)
-        img.paste(stamp, (S - int(S * 0.044) - stamp.width,
-                          int(S * 0.083)), stamp)
+    off = int(S * (1 - shrink) / 2)
+    stripe = int(S * 0.055)
+    hazard(d, 0, stripe, S)
+    hazard(d, S - stripe, stripe, S)
+    # >EVA centred, Playfair, V-A kerned (helv applies it)
+    w, h = helv(img, (S // 2, off + int(S * 0.24 * shrink)), ">EVA",
+                int(S * 0.34 * shrink), GREEN, anchor="ma", tracking=-4)
+    ly = off + int(S * 0.24 * shrink) + h + int(S * 0.05 * shrink)
+    d.rectangle([S // 2 - w // 2 + int(S * 0.07), ly,
+                 S // 2 + w // 2 - int(S * 0.02), ly + int(S * 0.028)],
+                fill=RED)
+    helv(img, (S // 2, ly + int(S * 0.07 * shrink)), "Archive",
+         int(S * 0.15 * shrink), WHITE, anchor="ma", tracking=-2)
     return img.resize((size, size), Image.LANCZOS)
-
-
 
 
 # lang -> (top line, unofficial label, font for top line)
