@@ -26,6 +26,7 @@ import impactHtml from '../content/pages/impact';
 import collab, { collabCardHtml } from './collab';
 import scenesHtml from '../content/pages/scenes';
 import peopleHtml from '../content/pages/people';
+import homeStory from '../data/i18n/home-story.json';
 import episodesCodex from '../data/i18n/episodes-codex.json';
 import peopleScenes from '../data/i18n/people-scenes.json';
 import scenesDetail from '../data/i18n/scenes-detail.json';
@@ -54,8 +55,12 @@ export interface DetailItem {
 }
 
 type Dict = Record<string, string[]>;
+/* home-story carries the older scenes' sc*.src/ctx strings;
+   people-scenes / scenes-detail override where they redefine a
+   key (same merge order as lib/localize.ts). */
 const DICT: Dict = Object.assign(
   {},
+  homeStory,
   episodesCodex,
   peopleScenes,
   scenesDetail,
@@ -157,14 +162,19 @@ function codexItems(): DetailItem[] {
       const idm = card.match(/\bid="cx-([^"]+)"/);
       if (!idm) return [];
       const id = idm[1];
+      /* Organisation/place cards key their strings without the
+         org-/place- id prefix (cx.nerv.name, not cx.org-nerv.name),
+         so take the dictionary key from the card markup itself. */
+      const keym = card.match(/data-i18n="(cx\.[a-z0-9-]+)\.name"/);
+      const key = keym ? keym[1] : `cx.${id}`;
       return [
         {
           section: 'codex' as const,
           id,
           slug: slugFor('codex', id),
           path: `/codex/${slugFor('codex', id)}/`,
-          titles: dictText(`cx.${id}.name`),
-          descs: dictText(`cx.${id}.desc`).map(stripTags),
+          titles: dictText(`${key}.name`),
+          descs: dictText(`${key}.desc`).map(stripTags),
           image: firstImage(card),
           html: card,
         },
@@ -474,10 +484,16 @@ function latestNews(item: DetailItem, count: number): DetailItem[] {
 }
 
 function sideItemHtml(d: DetailItem, lang: Lang, hidden: boolean): string {
-  const title = stripTags(pickLang(d.titles, lang));
-  const meta = d.date
+  /* A missing dictionary entry falls back to its raw key; never
+     show that to readers. */
+  const keyLike = (s: string) =>
+    /^[a-z][a-z0-9-]*(\.[a-z0-9-]+)+$/.test(s.trim());
+  const rawTitle = stripTags(pickLang(d.titles, lang));
+  const title = keyLike(rawTitle) ? sectionName(d.section, lang) : rawTitle;
+  const rawMeta = d.date
     ? d.date
     : stripTags(pickLang(d.descs, lang)).slice(0, 46);
+  const meta = keyLike(rawMeta) ? '' : rawMeta;
   const src = d.image
     ? d.image.startsWith('assets/')
       ? '/' + d.image
