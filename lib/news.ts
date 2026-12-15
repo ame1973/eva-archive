@@ -126,7 +126,7 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
   if (full) {
     /* Detail page: article-form full text (headed sections). */
     out.push(
-      `        <p class="newsbody newsfull"><span data-i18n="nw.r.${rid}.full">${esc(en('full')).replace(/\n\n+/g, '<br><br>')}</span></p>`,
+      `        <div class="newsbody newsfull articlebody"><span data-i18n="nw.r.${rid}.full">${esc(en('full')).replace(/\n\n+/g, '<br><br>')}</span></div>`,
     );
   } else {
     out.push(
