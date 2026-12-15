@@ -330,3 +330,15 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .albumcard{padding:14px}
 .songtable{min-width:640px}
 }
+
+/* Music sub-navigation + discography filters */
+.musicnav{position:sticky;top:124px;z-index:20;display:flex;flex-wrap:wrap;gap:8px;padding:10px 0;margin:18px 0 6px;background:var(--bg)}
+.musicnav a{display:inline-flex;align-items:center;min-height:38px;padding:6px 14px;border:1px solid var(--acc-dim);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(13px*var(--fscale,1));letter-spacing:.06em;text-decoration:none;clip-path:var(--cut-sm)}
+.musicnav a:hover,.musicnav a:focus-visible{background:var(--acc);color:#000}
+.discfilters{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}
+.discfilters .seg{margin:6px 0}
+.discsearch{width:100%;max-width:520px;min-height:42px;padding:8px 12px;background:#000;color:var(--ink);border:1px solid var(--line);font-size:calc(14px*var(--fscale,1))}
+.discsearch:focus{outline:2px solid var(--acc);outline-offset:1px}
+.discnone{color:var(--mut);font-family:var(--mono);letter-spacing:.06em}
+#music-albums,#music-singles,#music-songs,#music-playlist{scroll-margin-top:196px}
+@media(max-width:760px){.musicnav{top:54px}#music-albums,#music-singles,#music-songs,#music-playlist{scroll-margin-top:126px}}

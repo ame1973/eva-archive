@@ -802,6 +802,54 @@ export function initPageRuntime(
   wireFilter('data-cxfilter', '#codexgrid .cx', (it, f) => f === 'all' || it.getAttribute('data-kind') === f);
   wireFilter('data-mfilter', '#musiclist .track', (it, f) => f === 'all' || it.getAttribute('data-era') === f);
 
+  /* Music discography: category x era x search, plus song filter */
+  if (document.getElementById('discsearch')) {
+    let discCat = 'all';
+    let discEra = 'all';
+    const applyDisc = () => {
+      const q = (document.getElementById('discsearch') as HTMLInputElement).value
+        .trim()
+        .toLowerCase();
+      let visible = 0;
+      document.querySelectorAll<HTMLElement>('.albumcard').forEach((card) => {
+        const show =
+          (discCat === 'all' || card.getAttribute('data-cat') === discCat) &&
+          (discEra === 'all' || card.getAttribute('data-era') === discEra) &&
+          (!q || (card.getAttribute('data-discsearch') ?? '').includes(q));
+        card.classList.toggle('hide', !show);
+        if (show) visible += 1;
+      });
+      document.querySelectorAll<HTMLElement>('[data-eragrid]').forEach((grid) => {
+        const any = grid.querySelector('.albumcard:not(.hide)');
+        grid.classList.toggle('hide', !any);
+        const head = document.querySelector(
+          '[data-erahead="' + grid.getAttribute('data-eragrid') + '"]',
+        );
+        if (head) head.classList.toggle('hide', !any);
+      });
+      document.getElementById('discnone')?.classList.toggle('hide', visible > 0);
+    };
+    const wireDisc = (attr: string, set: (v: string) => void) => {
+      const btns = document.querySelectorAll('.seg button[' + attr + ']');
+      btns.forEach((b) => {
+        b.addEventListener('click', () => {
+          btns.forEach((x) => x.setAttribute('aria-pressed', 'false'));
+          b.setAttribute('aria-pressed', 'true');
+          set(b.getAttribute(attr)!);
+          applyDisc();
+        });
+      });
+    };
+    wireDisc('data-discfilter', (v) => (discCat = v));
+    wireDisc('data-discera', (v) => (discEra = v));
+    document.getElementById('discsearch')!.addEventListener('input', applyDisc);
+  }
+  wireFilter(
+    'data-songfilter',
+    '.songtable tbody tr',
+    (it, f) => f === 'all' || it.getAttribute('data-songcat') === f,
+  );
+
   /* Pending codex filter from a data-cxgo goto on another page */
   if (view === 'codex') {
     try {
