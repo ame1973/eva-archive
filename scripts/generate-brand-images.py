@@ -189,7 +189,7 @@ def make_og(lang):
     d = ImageDraw.Draw(img)
     helv(img, (92, 74), top, 34, (120, 170, 120), tracking=0,
          font_path=top_font, compress=0.80 if top_font == HELV else 1.0)
-    helv(img, (92, 118), ">EVA", 250, GREEN, tracking=-4)
+    helv(img, (92, 154), ">EVA", 250, GREEN, tracking=-4)
     d.rectangle([92, 392, 760, 408], fill=RED)
     helv(img, (92, 432), "Archive", 96, WHITE, tracking=-2)
     helv(img, (1090, 462), "eva.huanxiang.io", 30, ORANGE, anchor="ra",
