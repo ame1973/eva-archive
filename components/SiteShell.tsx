@@ -109,8 +109,9 @@ interface SearchEntry {
   sub: string | null;
   cat: string;
   details: boolean;
-  title: string[];
-  text: string[];
+  idx: number;
+  title: string;
+  text: string;
   /* News-record entries (generated from data/news records). */
   type?: string;
   id?: string;
@@ -615,26 +616,38 @@ export default function SiteShell({
   const lbTouch = useRef<{ x: number; y: number } | null>(null);
 
   /* Search: index lazy-loaded on first focus. */
+  const searchLangRef = useRef<string | null>(null);
   const ensureSearchIndex = useCallback(() => {
-    if (searchIndex) return;
-    fetch('/search-index.json')
+    if (searchLangRef.current === lang) return;
+    searchLangRef.current = lang;
+    setSearchIndex(null);
+    setSearchHaystacks(null);
+    /* Sharded by language/year: load current language only,
+       content + newest years first, results appear progressively. */
+    fetch(`/data/search/${lang}/manifest.json`)
       .then((r) => r.json())
-      .then((data: SearchEntry[]) => {
-        setSearchIndex(data);
-        /* Lowercased all-language haystack per entry, built once:
-           matching is case-insensitive and works whichever
-           language the query is typed in. */
-        setSearchHaystacks(
-          data.map((entry) =>
-            [...entry.title, ...entry.text].join('\n').toLowerCase(),
-          ),
-        );
+      .then(async (manifest: { shards: string[] }) => {
+        const all: SearchEntry[] = [];
+        for (const shard of manifest.shards) {
+          if (searchLangRef.current !== lang) return;
+          const data: SearchEntry[] = await fetch(
+            `/data/search/${lang}/${shard}`,
+          ).then((r) => r.json());
+          all.push(...data);
+          setSearchIndex([...all]);
+          setSearchHaystacks(
+            all.map((entry) =>
+              `${entry.title}\n${entry.text}`.toLowerCase(),
+            ),
+          );
+        }
       })
       .catch(() => {
+        if (searchLangRef.current !== lang) return;
         setSearchIndex([]);
         setSearchHaystacks([]);
       });
-  }, [searchIndex]);
+  }, [lang]);
   useEffect(() => {
     const onDocClick = (e: Event) => {
       if (!(e.target as Element).closest('.toolbar')) setResultsOpen(false);
@@ -682,11 +695,9 @@ export default function SiteShell({
           )
           .sort((a, b) => {
             const rank = (entry: SearchEntry) =>
-              matchesQuery(entry.title[li].toLowerCase())
+              matchesQuery(entry.title.toLowerCase())
                 ? 0
-                : entry.title.some((title) =>
-                      matchesQuery(title.toLowerCase()),
-                    )
+                : false
                   ? 1
                   : 2;
             return (
@@ -1029,7 +1040,7 @@ export default function SiteShell({
                   <div className="none">{t('ui.searchNone', { q })}</div>
                 ) : (
                   hits.map(({ entry, idx }) => {
-                    const text = entry.text[li] || entry.text[3] || '';
+                    const text = entry.text || '';
                     const i = qPattern
                       ? text.toLowerCase().search(qPattern)
                       : text.toLowerCase().indexOf(qLower);
@@ -1052,14 +1063,14 @@ export default function SiteShell({
                             requestJump({
                               view: entry.view,
                               sub: entry.sub,
-                              searchIdx: idx,
+                              searchIdx: entry.idx,
                               openDetails: entry.details,
                             });
                           }
                         }}
                       >
                         <span className="cat">{catLabelOf(entry)}</span>{' '}
-                        {entry.title[li] || entry.title[3]}
+                        {entry.title}
                         {entry.date && (
                           <span className="searchdate"> {entry.date}</span>
                         )}
