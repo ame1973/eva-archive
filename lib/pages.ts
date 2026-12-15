@@ -76,7 +76,9 @@ function linkifyTitles(view: string, html: string): string {
         /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
         '<h3><a class="cardtitlelink" href="/impact/$2/">$1',
       ).replace(
-        /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>)<\/h3>/g,
+        // Some titles carry an unconfirmed badge after the title
+        // span; the link must close after it, not be left open.
+        /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>(?:\s*<span class="(?:klabel|unconf)"><span data-i18n="im\.unconf">[^<]*<\/span><\/span>)?)<\/h3>/g,
         '$1</a></h3>',
       );
     case 'collab':
@@ -84,7 +86,7 @@ function linkifyTitles(view: string, html: string): string {
         /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
         '<h3><a class="cardtitlelink" href="/collab/$2/">$1',
       ).replace(
-        /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>)<\/h3>/g,
+        /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>(?:\s*<span class="(?:klabel|unconf)"><span data-i18n="im\.unconf">[^<]*<\/span><\/span>)?)<\/h3>/g,
         '$1</a></h3>',
       );
     case 'people':
