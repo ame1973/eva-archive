@@ -14,7 +14,7 @@ const PAGEKEYS: [string, string][] = [
   ['scenes', 'sub.scenes'], ['music', 'sub.music'], ['quiz', 'sub.quiz'],
   ['analysis', 'sub.analysis'], ['symbols', 'sub.symbols'],
   ['pilgrimage', 'sub.pilgrimage'], ['anno', 'sub.anno'], ['manga', 'sub.manga'],
-  ['impact', 'sub.impact'], ['behind', 'sub.behind'], ['sources', 'sub.sources'],
+  ['impact', 'sub.impact'], ['collab', 'sub.collab'], ['behind', 'sub.behind'], ['sources', 'sub.sources'],
 ];
 const TYPEKEYS: Record<string, string> = {
   content: 'rp.tContent',

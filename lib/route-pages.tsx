@@ -22,6 +22,7 @@ export const DETAIL_SECTIONS: DetailSection[] = [
   'news',
   'codex',
   'impact',
+  'collab',
   'scenes',
   'people',
 ];
