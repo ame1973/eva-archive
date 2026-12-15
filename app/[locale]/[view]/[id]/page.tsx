@@ -1,7 +1,10 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import {
+  collabRedirectMetadata,
   DETAIL_SECTIONS,
+  isMovedCollabId,
+  renderCollabRedirect,
   isDetailSection,
   newsRouteMetadata,
   renderDetailRoute,
@@ -24,6 +27,13 @@ export function generateStaticParams(): {
   const details = DETAIL_SECTIONS.flatMap((section) =>
     detailItems(section).map((item) => ({ view: section, id: item.id })),
   );
+  /* Redirect stubs for collab items at their old locale impact URLs. */
+  details.push(
+    ...detailItems('collab').map((item) => ({
+      view: 'impact' as const,
+      id: item.id,
+    })),
+  );
   return PREFIXED_LANGS.flatMap((locale) =>
     details.map((entry) => ({ locale, ...entry })),
   );
@@ -38,6 +48,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, view, id } = await params;
   if (!isPrefixedLang(locale) || !isDetailSection(view)) return {};
+  if (view === 'impact' && isMovedCollabId(id))
+    return collabRedirectMetadata(id, locale);
   return view === 'news'
     ? newsRouteMetadata(id, locale)
     : detailRouteMetadata(view, id, locale);
@@ -50,6 +62,8 @@ export default async function LocaleDetailPage({
 }) {
   const { locale, view, id } = await params;
   if (!isPrefixedLang(locale) || !isDetailSection(view)) notFound();
+  if (view === 'impact' && isMovedCollabId(id))
+    return renderCollabRedirect(id, locale);
   const rendered =
     view === 'news'
       ? renderNewsRoute(id, locale)

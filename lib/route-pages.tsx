@@ -134,3 +134,45 @@ export function renderNewsRoute(page: string, lang: Lang = DEFAULT_LANG) {
     </>
   );
 }
+
+/* Concrete collaboration/activity/product cards moved from the
+   impact archive to /collab/<id>/; their old /impact/<id>/ detail
+   URLs (shared/indexed before the move) redirect to the new home.
+   Static export has no server redirects, so these are generated
+   meta-refresh pages with a canonical to the target. */
+export function isMovedCollabId(id: string): boolean {
+  return !getDetail('impact', id) && getDetail('collab', id) != null;
+}
+
+export function collabRedirectMetadata(
+  id: string,
+  lang: Lang = DEFAULT_LANG,
+): Metadata {
+  const target = localizedPath(`/collab/${id}/`, lang);
+  return {
+    title: 'EVA ARCHIVE',
+    alternates: { canonical: absoluteUrl(target) },
+    robots: { index: false, follow: true },
+    other: { refresh: `0; url=${target}` },
+  };
+}
+
+export function renderCollabRedirect(
+  id: string,
+  lang: Lang = DEFAULT_LANG,
+) {
+  const target = localizedPath(`/collab/${id}/`, lang);
+  return (
+    <main style={{ padding: '2rem', fontFamily: 'monospace' }}>
+      <meta httpEquiv="refresh" content={`0; url=${target}`} />
+      <script
+        dangerouslySetInnerHTML={{
+          __html: `location.replace(${JSON.stringify(target)});`,
+        }}
+      />
+      <p>
+        <a href={target}>EVA ARCHIVE — {target}</a>
+      </p>
+    </main>
+  );
+}
