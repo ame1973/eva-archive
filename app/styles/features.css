@@ -342,3 +342,7 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .discnone{color:var(--mut);font-family:var(--mono);letter-spacing:.06em}
 #music-albums,#music-singles,#music-songs,#music-playlist{scroll-margin-top:196px}
 @media(max-width:760px){.musicnav{top:54px}#music-albums,#music-singles,#music-songs,#music-playlist{scroll-margin-top:126px}}
+.albtop{display:flex;gap:14px;align-items:flex-start;margin-bottom:8px}
+.albcover{flex:0 0 104px;width:104px;height:104px;object-fit:contain;background:#000;border:1px solid var(--line)}
+.albhead{min-width:0}
+@media(max-width:720px){.albcover{flex-basis:84px;width:84px;height:84px}}
