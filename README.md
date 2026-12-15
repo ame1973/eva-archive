@@ -74,8 +74,9 @@ Detail pages (news, codex, impact, collaborations, scenes, people) use
 descriptive SEO slugs from `data/slugs.json`; earlier id-based URLs
 redirect to the current slug, so shared links keep working.
 
-Terminology in each language follows that region's official Evangelion
-usage rather than literal translation.
+Translations are proofread and polished with AI assistance, and
+terminology in each language is checked against that region's official
+Evangelion / ACG usage rather than translated word for word.
 
 ## Latest news, collaborations and impact updates
 
@@ -111,6 +112,10 @@ page head and footer and listed in the sitemap.
   subject and come from the related first-party source where possible;
   non-first-party images are cross-checked against at least two
   sources, and different items do not share the same image.
+- **Terminology and translation.** Translations in all eight languages
+  are proofread and polished with AI assistance, and checked against
+  each region's official Evangelion / ACG terminology rather than
+  translated word for word.
 - **Spoilers under the reader's control.** The site defaults to full
   spoilers, with a toolbar toggle covering endings, deaths and truths
   without hiding basic settings.
