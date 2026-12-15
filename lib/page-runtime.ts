@@ -190,6 +190,42 @@ function wireZoomable(img: HTMLImageElement | null): void {
   );
 }
 
+/* Detail-page sidebar random blocks: the server renders a pool
+   larger than the visible count; shuffle it on every visit (and on
+   換一批) and reveal only the first data-show items, so non-news
+   sections show genuinely random picks while latest-news blocks
+   stay in date order. */
+function shuffleSideList(list: HTMLElement): void {
+  const show = Number(list.getAttribute('data-show')) || 4;
+  const items = Array.from(list.children) as HTMLElement[];
+  for (let i = items.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [items[i], items[j]] = [items[j], items[i]];
+  }
+  items.forEach((el, i) => {
+    el.hidden = i >= show;
+    list.appendChild(el);
+  });
+}
+
+function initDetailSidebar(disposers: (() => void)[]): void {
+  document
+    .querySelectorAll<HTMLElement>('[data-side-random]')
+    .forEach((list) => shuffleSideList(list));
+  document
+    .querySelectorAll<HTMLButtonElement>('[data-side-shuffle]')
+    .forEach((btn) => {
+      const onClick = () => {
+        const list = btn
+          .closest('.sideblock')
+          ?.querySelector<HTMLElement>('[data-side-random]');
+        if (list) shuffleSideList(list);
+      };
+      btn.addEventListener('click', onClick);
+      disposers.push(() => btn.removeEventListener('click', onClick));
+    });
+}
+
 function renderRandom(idx: number): void {
   const randomBody = document.getElementById('randomBody');
   const randomSys = document.getElementById('randomSys');
@@ -1447,10 +1483,14 @@ export function initPageRuntime(
   document.addEventListener('keydown', onSpoilKey, true);
   disposers.push(() => document.removeEventListener('keydown', onSpoilKey, true));
 
-  /* Zoomable images (click handling lives in the shell lightbox) */
+  /* Zoomable images (click handling lives in the shell lightbox).
+     Sidebar thumbnails are links, not zoom targets. */
   document
-    .querySelectorAll<HTMLImageElement>('.view img')
+    .querySelectorAll<HTMLImageElement>('.view img:not(.sidethumbimg)')
     .forEach((img) => wireZoomable(img));
+
+  /* Detail-page sidebar: random blocks shuffle per visit. */
+  initDetailSidebar(disposers);
 
   /* Relationship graph + quiz: lazy chunks (with their qz/gr
      dictionaries) only on pages that contain them. */

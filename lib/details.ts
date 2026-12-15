@@ -372,10 +372,209 @@ export function detailJsonLd(
   };
 }
 
+/* ---------------- detail-page sidebar ----------------
+ * The detail card is capped at reading width, which left the right
+ * half of wide screens empty. The sidebar fills it with discovery
+ * blocks: the item's own section first (latest for news, random
+ * picks for every other section), then the latest news and random
+ * collaborations (random scenes on collaboration pages, where the
+ * first block already covers collaborations).
+ *
+ * Random blocks render a larger pool than they show; the client
+ * runtime shuffles the pool on every visit and reveals the first
+ * few, so picks differ per visit while the static HTML (and no-JS
+ * readers) still get a deterministic, per-item selection. The
+ * 換一批 button re-shuffles the same pool. */
+
+const SIDE_LABELS = {
+  related: [
+    '相關內容', '相關內容', '相关内容', 'Related content',
+    '関連コンテンツ', '관련 콘텐츠', 'Contenido relacionado',
+    'Contenu associé',
+  ],
+  latest: [
+    '最新', '最新', '最新', 'Latest',
+    '最新', '최신', 'Último', 'Récent',
+  ],
+  random: [
+    '隨機', '隨機', '随机', 'Random',
+    'ランダム', '랜덤', 'Aleatorio', 'Aléatoire',
+  ],
+  shuffle: [
+    '換一批', '換一批', '换一批', 'Shuffle',
+    'シャッフル', '다시 뽑기', 'Mezclar', 'Mélanger',
+  ],
+  viewAll: [
+    '查看全部', '睇全部', '查看全部', 'View all',
+    'すべて見る', '모두 보기', 'Ver todo', 'Tout voir',
+  ],
+} as const;
+
+function sectionName(section: DetailSection, lang: Lang): string {
+  const meta = (
+    pageMeta as unknown as Record<
+      string,
+      { name: string[] | null } | undefined
+    >
+  )[section];
+  return meta?.name ? pickLang(meta.name, lang) : section;
+}
+
+/** Deterministic PRNG (mulberry32) seeded from a string, so the
+ *  server-rendered pool is stable across builds and languages. */
+function seededRng(seed: string): () => number {
+  let h = 2166136261;
+  for (let i = 0; i < seed.length; i++) {
+    h ^= seed.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  let a = h >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+const poolCache = new Map<string, DetailItem[]>();
+
+/** Random pool from one section, excluding the current item. */
+function randomPool(
+  item: DetailItem,
+  section: DetailSection,
+  poolSize: number,
+): DetailItem[] {
+  const key = `${item.section}:${item.id}:${section}`;
+  const cached = poolCache.get(key);
+  if (cached) return cached;
+  const candidates = ALL.filter(
+    (d) =>
+      d.section === section &&
+      !(d.section === item.section && d.id === item.id),
+  );
+  const rng = seededRng(key);
+  for (let i = candidates.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [candidates[i], candidates[j]] = [candidates[j], candidates[i]];
+  }
+  const pool = candidates.slice(0, poolSize);
+  poolCache.set(key, pool);
+  return pool;
+}
+
+/** Newest news first (ALL keeps news in date-descending order). */
+function latestNews(item: DetailItem, count: number): DetailItem[] {
+  return ALL.filter(
+    (d) =>
+      d.section === 'news' &&
+      !(item.section === 'news' && d.id === item.id),
+  ).slice(0, count);
+}
+
+function sideItemHtml(d: DetailItem, lang: Lang, hidden: boolean): string {
+  const title = stripTags(pickLang(d.titles, lang));
+  const meta = d.date
+    ? d.date
+    : stripTags(pickLang(d.descs, lang)).slice(0, 46);
+  const src = d.image
+    ? d.image.startsWith('assets/')
+      ? '/' + d.image
+      : d.image
+    : null;
+  const thumb = src
+    ? `<img class="sidethumbimg" src="${escAttr(src)}" alt="" loading="lazy" decoding="async">`
+    : `<span class="sidethumbimg sidethumbempty" aria-hidden="true">EVA</span>`;
+  return (
+    `<a class="sideitem" href="${d.path}"${hidden ? ' hidden' : ''}>` +
+    thumb +
+    `<span class="sidetext"><span class="sidetitle">${escAttr(title)}</span>` +
+    (meta ? `<span class="sidemeta">${escAttr(meta)}</span>` : '') +
+    `</span></a>`
+  );
+}
+
+interface SideBlock {
+  section: DetailSection;
+  items: DetailItem[];
+  show: number;
+  random: boolean;
+}
+
+function sideBlockHtml(block: SideBlock, lang: Lang): string {
+  if (!block.items.length) return '';
+  const tag = pickLang(
+    block.random ? SIDE_LABELS.random : SIDE_LABELS.latest,
+    lang,
+  );
+  const shuffleBtn = block.random
+    ? `<button type="button" class="sideshuffle" data-side-shuffle>` +
+      `↻ ${escAttr(pickLang(SIDE_LABELS.shuffle, lang))}</button>`
+    : '';
+  const listAttrs = block.random
+    ? ` data-side-random data-show="${block.show}"`
+    : '';
+  return (
+    `<div class="sideblock">` +
+    `<div class="sidehead"><h2>${escAttr(sectionName(block.section, lang))}</h2>` +
+    `<span class="sidetag">${escAttr(tag)}</span>${shuffleBtn}</div>` +
+    `<div class="sidelist"${listAttrs}>` +
+    block.items
+      .map((d, i) => sideItemHtml(d, lang, i >= block.show))
+      .join('') +
+    `</div>` +
+    `<a class="sidemore" href="/${block.section}/">` +
+    `${escAttr(pickLang(SIDE_LABELS.viewAll, lang))} ›</a>` +
+    `</div>`
+  );
+}
+
+function detailSidebarHtml(item: DetailItem, lang: Lang): string {
+  const blocks: SideBlock[] = [
+    item.section === 'news'
+      ? {
+          section: 'news',
+          items: latestNews(item, 5),
+          show: 5,
+          random: false,
+        }
+      : {
+          section: item.section,
+          items: randomPool(item, item.section, 12),
+          show: 5,
+          random: true,
+        },
+  ];
+  if (item.section !== 'news') {
+    blocks.push({
+      section: 'news',
+      items: latestNews(item, 4),
+      show: 4,
+      random: false,
+    });
+  }
+  const crossSection: DetailSection =
+    item.section === 'collab' ? 'scenes' : 'collab';
+  blocks.push({
+    section: crossSection,
+    items: randomPool(item, crossSection, 10),
+    show: 4,
+    random: true,
+  });
+  return (
+    `<aside class="detailside" aria-label="${escAttr(pickLang(SIDE_LABELS.related, lang))}">` +
+    blocks.map((b) => sideBlockHtml(b, lang)).join('') +
+    `</aside>`
+  );
+}
+
 /** Detail page body: the item's own card inside the parent view's
- *  section shell, with a back link to the listing. The data-detail-*
- *  attributes carry eight-language title/description/image so the
- *  shell can localise document meta on language switch. */
+ *  section shell, with a back link to the listing and a discovery
+ *  sidebar beside the card on wide screens (below it on narrow
+ *  ones). The data-detail-* attributes carry eight-language
+ *  title/description/image so the shell can localise document meta
+ *  on language switch. */
 export function detailPageHtml(
   item: DetailItem,
   lang: Lang = DEFAULT_LANG,
@@ -388,7 +587,9 @@ export function detailPageHtml(
       `data-detail-titles="${titles}" data-detail-descs="${descs}" data-detail-image="${img}">` +
       `<div class="wrap">` +
       `<p class="detailback"><a class="offbtn" href="/${item.section}/">← ${siteName(lang)}</a></p>` +
-      `<div class="detailcard">${item.html}</div>` +
+      `<div class="detailgrid"><div class="detailcard">${item.html}</div>` +
+      detailSidebarHtml(item, lang) +
+      `</div>` +
       `</div></section>`,
     lang,
   );
