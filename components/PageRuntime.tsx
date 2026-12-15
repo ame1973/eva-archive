@@ -1,14 +1,13 @@
 'use client';
 
 /**
- * Wires one view's interactions (markup is server-rendered by PageView).
- * On mount: register page-scoped dictionary strings, initialise the
- * page runtime, apply the current language, then honour (in order) a
- * pending cross-page jump, a sub-panel hash, or scroll restoration.
+ * Wires one view's interactions (markup is server-rendered by
+ * PageView in the URL's language, so no client language pass or
+ * news-dictionary fetch is needed on mount). Then honour (in order)
+ * a pending cross-page jump, a sub-panel hash, or scroll restoration.
  */
 import { useEffect } from 'react';
-import { eva, readScrollPos, runOnLangCallbacks, takePendingJump } from '../lib/eva';
-import { applyLangToDocument, registerExtraDict, type Dict } from '../lib/i18n';
+import { eva, readScrollPos, takePendingJump } from '../lib/eva';
 import { initPageRuntime } from '../lib/page-runtime';
 
 interface PageRuntimeProps {
@@ -18,23 +17,7 @@ interface PageRuntimeProps {
 
 export default function PageRuntime({ view, newsPage }: PageRuntimeProps) {
   useEffect(() => {
-    /* News-record strings (nw.r.*) live in /news-dict.json, generated
-       from data/news records at build time; only home (latest
-       cards) and news reference them. Cards carry English text until
-       the dictionary arrives, then the language is re-applied. */
-    if (view === 'home' || view === 'news') {
-      fetch('/news-dict.json')
-        .then((r) => r.json())
-        .then((dict: Dict) => {
-          registerExtraDict(dict);
-          applyLangToDocument(eva.lang);
-          runOnLangCallbacks();
-        })
-        .catch(() => {});
-    }
     const cleanup = initPageRuntime(view, { newsPage });
-    applyLangToDocument(eva.lang);
-    runOnLangCallbacks();
 
     const jump = takePendingJump(view);
     const hash = location.hash.replace('#', '');

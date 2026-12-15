@@ -349,13 +349,19 @@ export default function SiteShell({
       setMeta('meta[property="og:description"]', desc);
       setMeta('meta[property="og:image"]', img);
       setMeta('meta[property="og:locale"]', OG_LOCALES[lang]);
+      /* Canonical/og:url always point at the production origin,
+         never location.origin (preview/localhost origins must not
+         become the canonical). */
       setMeta(
         'meta[property="og:url"]',
-        location.origin + location.pathname,
+        'https://eva.huanxiang.io' + location.pathname,
       );
       const canonical = document.querySelector('link[rel="canonical"]');
       if (canonical) {
-        canonical.setAttribute('href', location.origin + location.pathname);
+        canonical.setAttribute(
+          'href',
+          'https://eva.huanxiang.io' + location.pathname,
+        );
       }
       setMeta('meta[name="twitter:title"]', title);
       setMeta('meta[name="twitter:description"]', desc);
@@ -773,7 +779,7 @@ export default function SiteShell({
           onClick={() => navigate('home', null, {})}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="brandlogo" src="/assets/images/logo.png" alt="EVA ARCHIVE" width={512} height={512} />
+          <img className="brandlogo" src="/assets/images/logo-96.png" alt="EVA ARCHIVE" width={96} height={96} />
         </button>
         <div className="row" role="group" aria-label={t('ui.mainCats')} data-i18n-aria="ui.mainCats">
           {GROUP_ORDER.map((g) => (
@@ -800,7 +806,7 @@ export default function SiteShell({
             onClick={() => navigate('home', null, {})}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/assets/images/logo.png" alt="EVA ARCHIVE" width={512} height={512} />
+            <img src="/assets/images/logo-96.png" alt="EVA ARCHIVE" width={96} height={96} />
           </button>
           <span className="nervlabel" aria-hidden="true">NERV</span>
           <label className="searchbox">

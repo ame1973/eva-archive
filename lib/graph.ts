@@ -5,7 +5,12 @@
  * wide containers use the horizontal layout, narrow (mobile) vertical.
  * Layer order: edges (bottom) -> name nodes -> relation labels (top).
  */
+import graphDict from '../data/i18n-graph.json';
 import { esc, eva, t } from './eva';
+import { registerExtraDict, type Dict } from './i18n';
+
+/* gr strings ship with this chunk only (see lib/i18n.ts). */
+registerExtraDict(graphDict as unknown as Dict);
 
 interface GraphNode {
   w: [number, number];
