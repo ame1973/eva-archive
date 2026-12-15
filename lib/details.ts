@@ -274,19 +274,32 @@ const ALL: DetailItem[] = [
   ...peopleItems(),
 ];
 
+/* Indexed lookups: static generation resolves every detail route
+   (metadata + render, eight languages), so a linear scan of ALL
+   per lookup costs hundreds of millions of comparisons per build. */
+const BY_SECTION = new Map<DetailSection, DetailItem[]>();
+const BY_KEY = new Map<string, DetailItem>();
+for (const item of ALL) {
+  const list = BY_SECTION.get(item.section);
+  if (list) list.push(item);
+  else BY_SECTION.set(item.section, [item]);
+  /* First item wins, matching the previous Array.find semantics
+     if a slug ever collides with another item's id. */
+  if (!BY_KEY.has(`${item.section}:${item.slug}`))
+    BY_KEY.set(`${item.section}:${item.slug}`, item);
+  if (!BY_KEY.has(`${item.section}:${item.id}`))
+    BY_KEY.set(`${item.section}:${item.id}`, item);
+}
+
 export function detailItems(section?: DetailSection): DetailItem[] {
-  return section ? ALL.filter((d) => d.section === section) : ALL;
+  return section ? (BY_SECTION.get(section) ?? []) : ALL;
 }
 
 export function getDetail(
   section: DetailSection,
   id: string,
 ): DetailItem | null {
-  return (
-    ALL.find(
-      (d) => d.section === section && (d.slug === id || d.id === id),
-    ) ?? null
-  );
+  return BY_KEY.get(`${section}:${id}`) ?? null;
 }
 
 const FALLBACK_IMAGE = '/assets/images/logo.png';
@@ -459,10 +472,8 @@ function randomPool(
   const key = `${item.section}:${item.id}:${section}`;
   const cached = poolCache.get(key);
   if (cached) return cached;
-  const candidates = ALL.filter(
-    (d) =>
-      d.section === section &&
-      !(d.section === item.section && d.id === item.id),
+  const candidates = (BY_SECTION.get(section) ?? []).filter(
+    (d) => !(d.section === item.section && d.id === item.id),
   );
   const rng = seededRng(key);
   for (let i = candidates.length - 1; i > 0; i--) {
@@ -476,11 +487,9 @@ function randomPool(
 
 /** Newest news first (ALL keeps news in date-descending order). */
 function latestNews(item: DetailItem, count: number): DetailItem[] {
-  return ALL.filter(
-    (d) =>
-      d.section === 'news' &&
-      !(item.section === 'news' && d.id === item.id),
-  ).slice(0, count);
+  return (BY_SECTION.get('news') ?? [])
+    .filter((d) => !(item.section === 'news' && d.id === item.id))
+    .slice(0, count);
 }
 
 function sideItemHtml(d: DetailItem, lang: Lang, hidden: boolean): string {
