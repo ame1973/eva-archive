@@ -131,7 +131,7 @@ function newsSearchEntry(r) {
   };
 }
 
-const indexPath = path.join(root, 'public', 'search-index.json');
+const indexPath = path.join(root, '.generated', 'search-index.json');
 const mapPath = path.join(root, 'data', 'news-search-idx.json');
 /* Reconstruct from the tracked non-news base entries (with their
    stable positions); the full index itself is generated/gitignored. */
@@ -182,6 +182,7 @@ for (let i = 0; i < index.length; i++) {
     };
   }
 }
+fs.mkdirSync(path.dirname(indexPath), { recursive: true });
 fs.writeFileSync(indexPath, JSON.stringify(index) + '\n');
 fs.writeFileSync(mapPath, JSON.stringify(positions) + '\n');
 console.log(
