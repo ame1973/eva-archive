@@ -29,7 +29,22 @@ const PRIORITY: Record<string, number> = {
   collab: 0.8,
 };
 
-export default function sitemap(): MetadataRoute.Sitemap {
+/* Split into a sitemap index: views/feeds, undated content, and
+   news by year — no single multi-MB sitemap file. */
+export function generateSitemaps(): { id: string }[] {
+  const years = [...new Set(news.map((r) => r.date.slice(0, 4)))].sort();
+  return [
+    { id: 'views' },
+    { id: 'content' },
+    ...years.map((y) => ({ id: `news-${y}` })),
+  ];
+}
+
+export default function sitemap({
+  id,
+}: {
+  id: string;
+}): MetadataRoute.Sitemap {
   const latestNews = news[0]?.date ? new Date(news[0].date + 'T00:00:00Z') : undefined;
   const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
     (view) =>
@@ -42,7 +57,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: PRIORITY[view] ?? 0.6,
       })),
   );
-  const detailUrls = detailItems().flatMap((d) =>
+  const items =
+    id === 'views'
+      ? []
+      : id === 'content'
+        ? detailItems().filter((d) => d.section !== 'news')
+        : detailItems('news').filter(
+            (d) => d.date?.slice(0, 4) === id.replace('news-', ''),
+          );
+  const detailUrls = items.flatMap((d) =>
     LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath(d.path, lang)),
       alternates: { languages: absoluteLanguageAlternates(d.path) },
@@ -60,5 +83,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: 'daily' as const,
     priority: 0.5,
   }));
-  return [...viewUrls, ...detailUrls, ...feedUrls];
+  return id === 'views' ? [...viewUrls, ...feedUrls] : detailUrls;
 }
