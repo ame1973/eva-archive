@@ -87,6 +87,8 @@ export function initOrderedMasonry(): () => void {
     const bottoms = [0, 0];
     let prevTop = 0;
     cards.forEach((card, i) => {
+      /* Region-filtered-out cards take no space. */
+      if (card.classList.contains('hide')) return;
       /* Shorter column wins; a tie goes left so equal tops still
          read left-to-right. The max() is a belt-and-braces guard:
          shortest-column placement already yields non-decreasing
