@@ -49,6 +49,24 @@ const data = musicData as unknown as {
 
 const DICT = musicDict as unknown as Record<string, string[]>;
 
+/** Release category for the discography filter. */
+const CATEGORY: Record<string, string> = {
+  'refrain-album': 'vocal', vox: 'vocal', 'day-second-impact': 'vocal',
+  'birthday-rei': 'vocal', 'refrain-of': 'vocal', decade: 'vocal',
+  finally: 'vocal', infinity: 'vocal', flashback: 'vocal',
+  white1: 'vocal', white2: 'vocal',
+  symphony: 'arrange', wind1: 'arrange', wind2: 'arrange',
+  'piano-forte': 'arrange', extreme: 'arrange',
+  '25th-box': 'box',
+};
+function categoryOf(r: Release): string {
+  return CATEGORY[r.id] ?? 'soundtrack';
+}
+function songCategory(s: Song): string {
+  if (s.id === 'classical') return 'classical';
+  return s.artist === 'Shiro Sagisu' ? 'bgm' : 'vocal';
+}
+
 /** English fallback text inside keyed spans (dictionary index 3),
  *  so the unprefixed page reads correctly before/without the
  *  client-side language swap. */
@@ -91,7 +109,9 @@ function releaseCard(r: Release): string {
   const source = r.source
     ? `<a class="srclink" href="${esc(r.source)}" target="_blank" rel="noopener noreferrer"><span data-i18n="md.source">Source ↗</span></a>`
     : '';
-  return `<article class="albumcard" id="album-${esc(r.id)}">
+  const era = r.date < '2007-01-01' ? 'tv' : 'rebuild';
+  const search = esc(`${r.title} ${r.artist} ${r.catalog} ${r.date}`.toLowerCase());
+  return `<article class="albumcard" id="album-${esc(r.id)}" data-cat="${categoryOf(r)}" data-era="${era}" data-discsearch="${search}">
   <div class="head"><h3>${esc(r.title)}</h3>${unconf}</div>
   <p class="albmeta">${esc(r.date)} · ${esc(r.label)} · ${esc(r.catalog)}</p>
   <p class="albartist">${esc(r.artist)}</p>
@@ -105,7 +125,7 @@ function releaseCard(r: Release): string {
 function songRows(): string {
   return data.songs
     .map(
-      (s) => `<tr>
+      (s) => `<tr data-songcat="${songCategory(s)}">
   <td class="songtitle">${esc(s.title)}${platformButtons(s.platforms)}</td>
   <td>${esc(s.artist)}</td>
   <td>${esc(s.credits)}</td>
@@ -120,17 +140,49 @@ function songRows(): string {
 export function musicDiscographyHtml(): string {
   const tv = data.albums.filter((a) => a.date < '2007-01-01');
   const rebuild = data.albums.filter((a) => a.date >= '2007-01-01');
+  const chip = (key: string, fallback: string) =>
+    `<span data-i18n="${key}">${fallback}</span>`;
+  const filterBtn = (attr: string, value: string, key: string, fallback: string, pressed = false) =>
+    `<button type="button" ${attr}="${value}" aria-pressed="${pressed}">${chip(key, fallback)}</button>`;
   return `
-    <h2><span data-i18n="md.h.disc">Complete Album Discography</span></h2>
+    <nav class="musicnav" aria-label="Music sections">
+      <a href="#music-albums">${chip('md.nav.albums', 'Albums')} (${data.albums.length})</a>
+      <a href="#music-singles">${chip('md.nav.singles', 'Singles / EP')} (${data.singles.length})</a>
+      <a href="#music-songs">${chip('md.nav.songs', 'Key songs')} (${data.songs.length})</a>
+      <a href="#music-playlist">${chip('md.nav.playlist', 'Playlist')}</a>
+    </nav>
+    <h2 id="music-albums"><span data-i18n="md.h.disc">Complete Album Discography</span></h2>
     <p class="lead"><span data-i18n="md.discLead">${en('md.discLead')}</span></p>
-    <h3 class="discera"><span data-i18n="md.era.tv">TV &amp; Original Films (1995–2005)</span></h3>
-    <div class="albumgrid">${tv.map(releaseCard).join('\n')}</div>
-    <h3 class="discera"><span data-i18n="md.era.rebuild">Rebuild Films &amp; Later (2007– )</span></h3>
-    <div class="albumgrid">${rebuild.map(releaseCard).join('\n')}</div>
-    <h2><span data-i18n="md.h.singles">Singles &amp; EPs</span></h2>
-    <div class="albumgrid">${data.singles.map(releaseCard).join('\n')}</div>
-    <h2><span data-i18n="md.h.songs">Key Songs at a Glance</span></h2>
+    <div class="discfilters">
+      <div class="seg tight" role="group" aria-label="Album category">
+        ${filterBtn('data-discfilter', 'all', 'md.filter.all', 'All', true)}
+        ${filterBtn('data-discfilter', 'soundtrack', 'md.filter.soundtrack', 'Soundtracks')}
+        ${filterBtn('data-discfilter', 'vocal', 'md.filter.vocal', 'Vocal / compilations')}
+        ${filterBtn('data-discfilter', 'arrange', 'md.filter.arrange', 'Orchestral / arrangements')}
+        ${filterBtn('data-discfilter', 'box', 'md.filter.box', 'Box sets')}
+      </div>
+      <div class="seg tight" role="group" aria-label="Album era">
+        ${filterBtn('data-discera', 'all', 'md.filter.all', 'All', true)}
+        ${filterBtn('data-discera', 'tv', 'md.filter.tv', 'TV / original films')}
+        ${filterBtn('data-discera', 'rebuild', 'md.filter.rebuild', 'Rebuild & later')}
+      </div>
+      <input type="search" id="discsearch" class="discsearch" data-i18n-ph="md.searchPh" placeholder="Search albums, singles, catalog no.…">
+    </div>
+    <p class="discnone hide" id="discnone"><span data-i18n="md.noResults">No matching releases.</span></p>
+    <h3 class="discera" data-erahead="tv"><span data-i18n="md.era.tv">TV &amp; Original Films (1995–2005)</span></h3>
+    <div class="albumgrid" data-eragrid="tv">${tv.map(releaseCard).join('\n')}</div>
+    <h3 class="discera" data-erahead="rebuild"><span data-i18n="md.era.rebuild">Rebuild Films &amp; Later (2007– )</span></h3>
+    <div class="albumgrid" data-eragrid="rebuild">${rebuild.map(releaseCard).join('\n')}</div>
+    <h2 id="music-singles"><span data-i18n="md.h.singles">Singles &amp; EPs</span></h2>
+    <div class="albumgrid" data-eragrid="singles">${data.singles.map(releaseCard).join('\n')}</div>
+    <h2 id="music-songs"><span data-i18n="md.h.songs">Key Songs at a Glance</span></h2>
     <p class="lead"><span data-i18n="md.songsLead">${en('md.songsLead')}</span></p>
+    <div class="seg tight" role="group" aria-label="Song category">
+      ${filterBtn('data-songfilter', 'all', 'md.filter.all', 'All', true)}
+      ${filterBtn('data-songfilter', 'vocal', 'md.songFilter.vocal', 'Vocal songs')}
+      ${filterBtn('data-songfilter', 'bgm', 'md.songFilter.bgm', 'Score cues')}
+      ${filterBtn('data-songfilter', 'classical', 'md.songFilter.classical', 'Classical')}
+    </div>
     <div class="songtablewrap"><table class="songtable">
       <thead><tr>
         <th><span data-i18n="md.col.song">Song</span></th>

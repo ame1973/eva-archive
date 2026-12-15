@@ -130,7 +130,7 @@ const PAGES: Record<string, () => PageContent> = {
   music: () => ({
     html: music.replace(
       '<h2><span data-i18n="h.playlist">',
-      musicDiscographyHtml() + '<h2><span data-i18n="h.playlist">',
+      musicDiscographyHtml() + '<h2 id="music-playlist"><span data-i18n="h.playlist">',
     ),
   }),
   quiz: () => ({ html: quiz }),
