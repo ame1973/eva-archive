@@ -87,10 +87,9 @@
     {
      "formatKey": "md.fmt.lp",
      "date": "2023-08-25",
-     "catalog": "UPC 196588128219",
      "note": "Milan Records 2LP, translucent blue/black smoke vinyl",
      "source": "https://www.animenewsnetwork.com/press-release/2023-08-25/neon-genesis-evangelion-original-soundtrack-now-available-in-vinyl-format/.201642",
-     "unconfirmed": true
+     "unconfirmed": false
     },
     {
      "formatKey": "md.fmt.hr",
@@ -623,10 +622,9 @@
       "MC-3",
       "BORDERLINE CASE (A-4)",
       "MOTHER IS THE FIRST OTHER (A-10)",
-      "FLY ME TO THE MOON",
+      "FLY ME TO THE MOON～MISATO(B-16)～FLY ME TO THE MOON",
       "MC-4",
-      "Handel: Messiah “Hallelujah”",
-      "(encore / hidden track)"
+      "Handel: Messiah “Hallelujah”"
      ]
     }
    ],
@@ -636,8 +634,8 @@
      "url": "https://music.apple.com/jp/album/261049429"
     }
    ],
-   "source": null,
-   "unconfirmed": true,
+   "source": "https://www.kingrecords.co.jp/cs/g/gKICA-390/",
+   "unconfirmed": false,
    "cover": "/assets/images/covers/symphony.webp",
    "editions": [
     {
@@ -878,7 +876,7 @@
      "url": "https://mora.jp/package/43000014/KICA-718/"
     }
    ],
-   "source": "https://www.oricon.co.jp/prof/34397/products/618286/1/",
+   "source": "https://store.kingrecords.co.jp/shop/artist/artist.aspx?sort=rd&dtype=CDALBUM&artist=44875",
    "unconfirmed": false,
    "cover": "/assets/images/covers/decade.webp",
    "editions": [
@@ -1888,8 +1886,8 @@
      "url": "https://lnk.to/EVANGELION-SSofE"
     }
    ],
-   "source": null,
-   "unconfirmed": true,
+   "source": "https://www.kingrecords.co.jp/cs/g/gKICA-3262/",
+   "unconfirmed": false,
    "cover": "/assets/images/covers/outtakes.webp",
    "editions": [
     {
@@ -2119,8 +2117,7 @@
      "formatKey": "md.fmt.lp",
      "date": "2021-02",
      "note": "Milan Records 2LP, colour variants",
-     "unconfirmed": true,
-     "catalog": "19439843151",
+     "unconfirmed": false,
      "source": "https://milanrecords.com/release/evangelion-finally/"
     },
     {
@@ -2272,7 +2269,7 @@
     },
     {
      "formatKey": "md.fmt.lp",
-     "note": "Milan Records 3LP, tracks selected by Shiro Sagisu",
+     "note": "Milan Records 3LP, tracks selected by Shiro Sagisu; pre-order announced 2024-08-15, release date/catalog unconfirmed",
      "source": "https://www.milanrecords.com/shin-evangelion-evangelion-3-0-1-0-shiro-sagisu-pre-order/",
      "unconfirmed": true
     },
@@ -2518,8 +2515,13 @@
      ]
     }
    ],
-   "platforms": [],
-   "source": "https://www.oricon.co.jp/prof/207507/products/1548378/1/",
+   "platforms": [
+    {
+     "name": "__ALL__",
+     "url": "https://EVA30th.lnk.to/EVANGELION_FLASHBACK"
+    }
+   ],
+   "source": "https://news.kingrecords.co.jp/2025/08/41959/",
    "unconfirmed": false,
    "cover": "/assets/images/covers/flashback.webp",
    "editions": [
@@ -2527,6 +2529,9 @@
      "formatKey": "md.fmt.cd",
      "date": "2025-10-29",
      "catalog": "KICA-2641"
+    },
+    {
+     "formatKey": "md.fmt.streaming"
     }
    ]
   },
@@ -2608,8 +2613,9 @@
    "editions": [
     {
      "formatKey": "md.fmt.lp",
-     "date": "2026-03-25",
-     "catalog": "RJLP-2601"
+     "catalog": "RJLP-2601",
+     "unconfirmed": true,
+     "note": "vinyl date/catalog unconfirmed"
     },
     {
      "formatKey": "md.fmt.streaming",
@@ -2698,8 +2704,9 @@
    "editions": [
     {
      "formatKey": "md.fmt.lp",
-     "date": "2026-03-25",
-     "catalog": "RJLP-2602"
+     "catalog": "RJLP-2602",
+     "unconfirmed": true,
+     "note": "vinyl date/catalog unconfirmed"
     },
     {
      "formatKey": "md.fmt.streaming",
@@ -3083,8 +3090,8 @@
     {
      "formatKey": "md.fmt.dvd",
      "date": "2012-12-26",
-     "source": "https://www.billboard-japan.com/goods/detail/244581",
-     "unconfirmed": true
+     "source": "https://www.sonymusic.co.jp/Music/Info/utadahikaru/profile/",
+     "unconfirmed": false
     }
    ]
   },
@@ -3206,10 +3213,17 @@
     },
     {
      "formatKey": "md.fmt.lpColor",
-     "date": "2021",
-     "note": "EU blue vinyl / US clear vinyl",
-     "source": "https://www.sonymusicshop.jp/m/arti/artiItm.php?cd=70002593",
-     "unconfirmed": true
+     "date": "2021-09-10",
+     "catalog": "1943989279-1",
+     "note": "US clear vinyl",
+     "source": "https://www.sonymusic.co.jp/Music/Info/utadahikaru/en/music/album/title_20.html"
+    },
+    {
+     "formatKey": "md.fmt.lpColor",
+     "date": "2021-11-26",
+     "catalog": "1943986621-1",
+     "note": "EU blue vinyl",
+     "source": "https://www.sonymusic.co.jp/Music/Info/utadahikaru/en/music/album/title_20.html"
     }
    ]
   },
