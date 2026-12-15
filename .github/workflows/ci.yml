@@ -1,9 +1,14 @@
 name: CI
 
+# Pushes to main are already validated + built by the Pages deploy
+# workflow, so CI runs on pull requests (full build gate) and weekly
+# (dependency audit) instead of building the whole site a second
+# time on every push.
 on:
-  push:
-    branches: [main]
   pull_request:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -17,9 +22,14 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: .next/cache
+          key: ${{ runner.os }}-next-${{ hashFiles('package-lock.json') }}-${{ hashFiles('app/**/*.tsx', 'components/**/*.tsx', 'lib/**/*.ts', 'app/**/*.css') }}
+          restore-keys: |
+            ${{ runner.os }}-next-${{ hashFiles('package-lock.json') }}-
+            ${{ runner.os }}-next-
+      - run: npm ci --prefer-offline --no-audit --no-fund
       - run: npm audit --audit-level=high
       - run: npm run validate
-      - run: npm run generate
-      - run: npm run typecheck
       - run: npm run build

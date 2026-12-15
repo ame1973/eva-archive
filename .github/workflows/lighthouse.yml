@@ -1,8 +1,11 @@
 name: Lighthouse
 
+# A full build per push just to audit the homepage tripled the
+# build work on every commit (CI + Pages + Lighthouse). Run weekly
+# and on demand instead.
 on:
-  push:
-    branches: [main]
+  schedule:
+    - cron: '43 3 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -17,7 +20,14 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: .next/cache
+          key: ${{ runner.os }}-next-${{ hashFiles('package-lock.json') }}-${{ hashFiles('app/**/*.tsx', 'components/**/*.tsx', 'lib/**/*.ts', 'app/**/*.css') }}
+          restore-keys: |
+            ${{ runner.os }}-next-${{ hashFiles('package-lock.json') }}-
+            ${{ runner.os }}-next-
+      - run: npm ci --prefer-offline --no-audit --no-fund
       - run: npm run build
       - name: Run Lighthouse CI
         uses: treosh/lighthouse-ci-action@v13
