@@ -30,8 +30,17 @@ interface Release {
   disks: Disk[];
   platforms: Platform[];
   cover?: string;
+  editions?: Edition[];
   source: string | null;
   unconfirmed: boolean;
+}
+interface Edition {
+  formatKey: string;
+  date?: string;
+  catalog?: string;
+  note?: string;
+  source?: string;
+  unconfirmed?: boolean;
 }
 interface Song {
   id: string;
@@ -95,6 +104,23 @@ function platformButtons(platforms: Platform[]): string {
   return `<div class="platrow">${btns}</div>`;
 }
 
+function editionsHtml(r: Release): string {
+  if (!r.editions?.length) return '';
+  const items = r.editions
+    .map((e) => {
+      const meta = [e.date, e.catalog, e.note].filter(Boolean).join(' · ');
+      const unconf = e.unconfirmed
+        ? ` <span class="unconf"><span data-i18n="md.unconf">Unconfirmed</span></span>`
+        : '';
+      const src = e.source
+        ? ` <a class="edsrclink" href="${esc(e.source)}" target="_blank" rel="noopener noreferrer">↗</a>`
+        : '';
+      return `<li><span class="edfmt"><span data-i18n="${esc(e.formatKey)}">${en(e.formatKey)}</span></span>${meta ? ` <span class="edmeta">${esc(meta)}</span>` : ''}${unconf}${src}</li>`;
+    })
+    .join('');
+  return `<div class="editions"><span class="edlabel"><span data-i18n="md.editions">Editions</span></span><ul>${items}</ul></div>`;
+}
+
 function releaseCard(r: Release): string {
   const trackCount = r.disks.reduce((n, d) => n + d.tracks.length, 0);
   const disks = r.disks
@@ -122,6 +148,7 @@ function releaseCard(r: Release): string {
   <p class="albartist">${esc(r.artist)}</p>
   </div></div>
   <p class="albnote"><span data-i18n="${esc(r.noteKey)}">${en(r.noteKey)}</span></p>
+  ${editionsHtml(r)}
   <details class="trackdetails"><summary><span data-i18n="md.tracklist">Tracklist</span> (${trackCount})</summary>${disks}</details>
   ${platformButtons(r.platforms)}
   ${source}
