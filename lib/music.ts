@@ -29,6 +29,7 @@ interface Release {
   noteKey: string;
   disks: Disk[];
   platforms: Platform[];
+  cover?: string;
   source: string | null;
   unconfirmed: boolean;
 }
@@ -111,10 +112,15 @@ function releaseCard(r: Release): string {
     : '';
   const era = r.date < '2007-01-01' ? 'tv' : 'rebuild';
   const search = esc(`${r.title} ${r.artist} ${r.catalog} ${r.date}`.toLowerCase());
+  const cover = r.cover
+    ? `<img class="albcover" src="${esc(r.cover)}" alt="${esc(r.title)}" loading="lazy" decoding="async" width="480" height="480">`
+    : '';
   return `<article class="albumcard" id="album-${esc(r.id)}" data-cat="${categoryOf(r)}" data-era="${era}" data-discsearch="${search}">
+  <div class="albtop">${cover}<div class="albhead">
   <div class="head"><h3>${esc(r.title)}</h3>${unconf}</div>
   <p class="albmeta">${esc(r.date)} · ${esc(r.label)} · ${esc(r.catalog)}</p>
   <p class="albartist">${esc(r.artist)}</p>
+  </div></div>
   <p class="albnote"><span data-i18n="${esc(r.noteKey)}">${en(r.noteKey)}</span></p>
   <details class="trackdetails"><summary><span data-i18n="md.tracklist">Tracklist</span> (${trackCount})</summary>${disks}</details>
   ${platformButtons(r.platforms)}
