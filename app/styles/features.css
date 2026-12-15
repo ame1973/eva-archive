@@ -251,3 +251,9 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .sharebtn-sm{align-self:flex-end;min-height:30px;margin:10px 0 0;padding:3px 10px;font-size:calc(12px*var(--fscale,1));letter-spacing:.1em;opacity:.75}
 .sharebtn-sm:hover,.sharebtn-sm:focus-visible{opacity:1}
 @media(max-width:560px){.synseg{grid-template-columns:3em 1fr;gap:8px}}
+
+/* Collab/impact card grids: masonry columns so uneven card heights
+   leave no blank gaps (mobile single column) */
+#view-collab .grid.g2,#view-impact .subpanel .grid.g2{display:block;columns:2;column-gap:14px}
+#view-collab .grid.g2>.impactcard,#view-impact .subpanel .grid.g2>.impactcard{break-inside:avoid;margin:0 0 14px;width:100%;box-sizing:border-box}
+@media(max-width:760px){#view-collab .grid.g2,#view-impact .subpanel .grid.g2{columns:1}}
