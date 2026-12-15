@@ -36,12 +36,10 @@ for (const r of byFile) {
     dict[`nw.r.${r.id}.${suf}`] = vals;
   }
 }
-fs.mkdirSync(path.join(root, 'public'), { recursive: true });
-fs.writeFileSync(
-  path.join(root, 'public', 'news-dict.json'),
-  JSON.stringify(dict) + '\n',
-);
-console.log(`news-dict: ${records.length} records, ${Object.keys(dict).length} keys`);
+/* nw.r.* strings are localised server-side from the records
+   (lib/localize.ts); no client fetch needs this dictionary, so it
+   is no longer written to public/ (was a 26MB shipped file). */
+console.log(`news-dict: ${records.length} records, ${Object.keys(dict).length} keys (server-side only)`);
 
 /* ---- search index: one entry per news record, eight languages ---- */
 

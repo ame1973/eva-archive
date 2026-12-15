@@ -170,5 +170,12 @@ export function localizeHtml(html: string, lang: Lang): string {
      the full dictionary in the browser bundle and left no-JS/crawler
      readers with blanks. Filling at build time matches what
      applyLangToDocument produced after hydration. */
-  return localizeAttributes(localizeInnerHtml(html, lang), lang);
+  const localized = localizeAttributes(localizeInnerHtml(html, lang), lang);
+  /* Detail/list record keys (nw.r.*, im.*) are not in the client
+     runtime dictionary, so applyLangToDocument cannot use them;
+     strip the attributes to slim every generated page. */
+  return localized.replace(
+    /\sdata-i18n(?:-alt|-aria|-ph|-h)?="(?:nw\.r\.|im\.)[^"]*"/g,
+    '',
+  );
 }
