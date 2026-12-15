@@ -8,7 +8,7 @@
    - Everything else same-origin GET: stale-while-revalidate.
    Bump VERSION when this file's logic changes; old caches are
    deleted on activate. */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL_CACHE = 'eva-shell-' + VERSION;
 const ASSET_CACHE = 'eva-assets-' + VERSION;
 const PAGE_CACHE = 'eva-pages-' + VERSION;
@@ -95,6 +95,31 @@ self.addEventListener('fetch', (event) => {
           .catch(() => cached);
         return cached || network;
       }),
+    );
+    return;
+  }
+
+  /* Paginated list shards: network-first so a new deploy's
+     pagination is never mixed with a stale shard; visited shards
+     remain available offline. */
+  if (url.pathname.startsWith('/data/list/')) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches
+              .open(PAGE_CACHE)
+              .then((cache) => cache.put(request, copy))
+              .catch(() => {});
+          }
+          return response;
+        })
+        .catch(async () => {
+          const cached = await caches.match(request);
+          if (cached) return cached;
+          throw new Error('offline and shard not cached');
+        }),
     );
     return;
   }

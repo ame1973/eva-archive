@@ -117,10 +117,10 @@ function linkifyTitles(view: string, html: string): string {
   }
 }
 
-const PAGES: Record<string, () => PageContent> = {
+const PAGES: Record<string, (variant?: number) => PageContent> = {
   home: () => ({ html: linkifyTitles('home', home) }),
   about: () => ({ html: about }),
-  news: () => ({ html: newsPageHtml(newsSkeleton) }),
+  news: (page) => ({ html: newsPageHtml(newsSkeleton, page ?? 1) }),
   bookmarks: () => ({ html: bookmarks }),
   official: () => ({ html: official }),
   story: () => ({ html: story }),
@@ -143,23 +143,26 @@ const PAGES: Record<string, () => PageContent> = {
   sources: () => ({ html: sources }),
 };
 
-/* Base (English) and localised HTML are cached per view/language:
-   news pagination alone renders the news view dozens of times. */
+/* Base (English) and localised HTML are cached per view/language
+   (and per news page variant: each pagination route renders only
+   its own slice of cards). */
 const baseCache = new Map<string, PageContent>();
 const localisedCache = new Map<string, PageContent>();
 
 export function getPage(
   view: string,
   lang: Lang = DEFAULT_LANG,
+  variant?: number,
 ): PageContent | null {
   const make = PAGES[view];
   if (!make) return null;
-  let base = baseCache.get(view);
+  const baseKey = variant == null ? view : `${view}:${variant}`;
+  let base = baseCache.get(baseKey);
   if (!base) {
-    base = make();
-    baseCache.set(view, base);
+    base = make(variant);
+    baseCache.set(baseKey, base);
   }
-  const cacheKey = `${lang}:${view}`;
+  const cacheKey = `${lang}:${baseKey}`;
   let localised = localisedCache.get(cacheKey);
   if (!localised) {
     localised = { html: localizeHtml(base.html, lang) };

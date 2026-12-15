@@ -71,13 +71,6 @@ export function splitLocalePath(pathname: string): {
 /** The same page in another language, from any current pathname. */
 export function pathInLang(pathname: string, lang: Lang): string {
   const path = splitLocalePath(pathname).path;
-  /* News pagination has no locale forms (each paginated route
-     duplicates the full 268-card listing; seven more copies would
-     add hundreds of MB to the static export). It canonicalises to
-     the listing, so switching language lands there instead. */
-  if (lang !== DEFAULT_LANG && /^\/news\/\d+\/$/.test(path)) {
-    return localizedPath('/news/', lang);
-  }
   return localizedPath(path, lang);
 }
 

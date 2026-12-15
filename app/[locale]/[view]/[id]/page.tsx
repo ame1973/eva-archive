@@ -12,12 +12,14 @@ import {
   detailRouteMetadata,
 } from '../../../../lib/route-pages';
 import { detailItems } from '../../../../lib/details';
+import { NEWS_PAGES } from '../../../../lib/news';
 import { PREFIXED_LANGS, isPrefixedLang } from '../../../../lib/locale';
 
 /**
  * Locale-prefixed detail pages (/ja/news/<id>/, /fr/codex/<id>/,
- * ...), mirroring the unprefixed detail routes. News pagination
- * has no locale forms (see pathInLang in lib/locale.ts).
+ * ...), mirroring the unprefixed detail routes, plus locale news
+ * pagination (/ja/news/2/ ...), each rendering only its own slice
+ * of cards.
  */
 export function generateStaticParams(): {
   locale: string;
@@ -37,8 +39,12 @@ export function generateStaticParams(): {
       { view: 'impact' as const, id: item.id },
     ]),
   );
+  const newsPages = Array.from({ length: NEWS_PAGES }, (_, i) => ({
+    view: 'news',
+    id: String(i + 1),
+  }));
   return PREFIXED_LANGS.flatMap((locale) =>
-    details.map((entry) => ({ locale, ...entry })),
+    [...details, ...newsPages].map((entry) => ({ locale, ...entry })),
   );
 }
 

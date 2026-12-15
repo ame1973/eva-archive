@@ -79,8 +79,15 @@ let newsPage = 1;
 let lastRandom = -1;
 let randomBusy = false;
 let sceneBag: number[] = [];
+/* Registered by initBookmarks / the list initialisers so cards
+ * inserted later (pagination shards, collab batches) get their
+ * bookmark buttons, and search jumps can load a card that is not
+ * in the DOM yet. */
+let addBookmarkButtons: ((scope: ParentNode) => void) | null = null;
+let ensureListCard:
+  | ((view: string, searchIdx: number) => Promise<Element | null>)
+  | null = null;
 
-const NEWS_PER_PAGE = 10;
 const BM_KEY = 'eva-bookmarks-v1';
 const BM_CONFIRM = [
   '再點一次確認清除', '再撳一次確認清除', '再点一次确认清除',
@@ -282,20 +289,122 @@ function drawRandom(animate: boolean): void {
   } else renderRandom(idx);
 }
 
-/* ---------------- news filter + pager ---------------- */
-function newsCards(): HTMLElement[] {
-  return Array.from(
-    document.querySelectorAll<HTMLElement>('#newsGrid .newscard[data-newscat]'),
-  );
+/* ---------------- paginated lists (news + collab) ----------------
+ * List pages server-render only their first page / batch. Other
+ * news pages, filtered news views, other collab categories,
+ * later collab batches and collab region views are fetched on
+ * demand from the build-generated shards under /data/list/
+ * (scripts/generate-list-shards.mjs): one language, list-card
+ * fields only. */
+
+interface NewsShardItem {
+  id: string;
+  slug: string;
+  cat: string;
+  regions: string[];
+  searchIdx: number | null;
+  image: string | null;
+  link: string;
+  source: string;
+  date: string;
+  title: string;
+  short: string;
+  points: string[];
+  catLabel: string;
+  regionLabels: string[];
+  readOriginal: string;
 }
 
-function filteredNews(cards: HTMLElement[]): HTMLElement[] {
-  return cards.filter((c) => {
-    const catOk = newsCat === 'all' || c.getAttribute('data-newscat') === newsCat;
-    const regs = (c.getAttribute('data-region') || '').split(' ');
-    const regOk = newsRegion === 'all' || regs.includes(newsRegion);
-    return catOk && regOk;
-  });
+interface NewsShard {
+  total: number;
+  pages: number;
+  page: number;
+  perPage: number;
+  items: NewsShardItem[];
+}
+
+interface NewsManifest {
+  perPage: number;
+  total: number;
+  pages: number;
+  filters: Record<string, { total: number; pages: number }>;
+  jump: Record<string, { page: number; id: string }>;
+}
+
+interface CollabShardItem {
+  id: string;
+  slug: string;
+  cat: string;
+  regions: string[];
+  searchIdx: number | null;
+  unconfirmed: boolean;
+  title: string;
+  org: string;
+  short: string;
+  images: { src: string; strip: number; alt: string }[];
+  sources: { href: string; label: string }[];
+  regionLabels: string[];
+  orgLabel: string;
+  srcLabel: string;
+  unconfLabel: string;
+}
+
+interface CollabShard {
+  total: number;
+  batches: number;
+  batch: number;
+  batchSize: number;
+  items: CollabShardItem[];
+}
+
+interface CollabManifest {
+  batchSize: number;
+  total: number;
+  categories: Record<string, number>;
+  regions: Record<string, number>;
+  jump: Record<string, { key: string; batch: number; id: string }>;
+}
+
+const shardCache = new Map<string, Promise<unknown>>();
+
+function fetchShard<T>(url: string): Promise<T> {
+  let cached = shardCache.get(url) as Promise<T> | undefined;
+  if (!cached) {
+    cached = fetch(url).then((r) => {
+      if (!r.ok) throw new Error(`shard ${url}: ${r.status}`);
+      return r.json() as Promise<T>;
+    });
+    /* A failed shard must be retryable, not cached forever. */
+    cached.catch(() => shardCache.delete(url));
+    shardCache.set(url, cached);
+  }
+  return cached;
+}
+
+function escAttr(s: string): string {
+  return esc(s).replace(/"/g, '&quot;');
+}
+
+/* Wire share/bookmark buttons and zoomable images into cards that
+ * were inserted after the initial page runtime ran, and let the
+ * masonry layout know the card set changed. */
+function wireDynamicCards(scope: ParentNode, view: string): void {
+  initShare(view);
+  addBookmarkButtons?.(scope);
+  scope
+    .querySelectorAll<HTMLImageElement>('img:not(.sidethumbimg)')
+    .forEach((img) => wireZoomable(img));
+  window.dispatchEvent(new CustomEvent('eva:cards-changed'));
+}
+
+/* ---------------- news filter + pager ---------------- */
+
+let newsPages = 1;
+let newsTotal = 0;
+let newsRequestSeq = 0;
+
+function newsGridEl(): HTMLElement | null {
+  return document.getElementById('newsGrid');
 }
 
 function pageNumbers(page: number, pages: number): (number | string)[] {
@@ -320,25 +429,55 @@ function pageNumbers(page: number, pages: number): (number | string)[] {
   return seq;
 }
 
-function renderPager(page: number, pages: number, total: number): void {
+/** URL for the current news state: unfiltered pages keep their
+ *  static /news/N/ URLs; filtered views are query state on the
+ *  listing so they stay shareable without generating a static
+ *  page per filter combination. */
+function newsStateUrl(cat: string, region: string, page: number): string {
+  if (cat === 'all' && region === 'all') {
+    return localizedPath(page <= 1 ? '/news/' : `/news/${page}/`, eva.lang);
+  }
+  const q = new URLSearchParams({ cat, region, page: String(page) });
+  return localizedPath('/news/', eva.lang) + '?' + q.toString();
+}
+
+function renderPager(): void {
+  const page = newsPage;
+  const pages = newsPages;
   document.querySelectorAll('[data-newspager]').forEach((nav) => {
     nav.innerHTML = '';
-    const btn = (
+    const link = (
       label: string,
       pg: number,
       opts: { cls?: string; disabled?: boolean; current?: boolean; aria?: string } = {},
     ) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.textContent = label;
-      if (opts.cls) b.className = opts.cls;
-      if (opts.disabled) b.disabled = true;
-      if (opts.current) b.setAttribute('aria-current', 'page');
-      if (opts.aria) b.setAttribute('aria-label', opts.aria);
-      b.addEventListener('click', () => gotoNewsPage(pg));
-      nav.appendChild(b);
+      if (opts.disabled) {
+        const sp = document.createElement('span');
+        sp.className = (opts.cls ?? '') + ' pgdisabled';
+        sp.setAttribute('aria-disabled', 'true');
+        sp.textContent = label;
+        nav.appendChild(sp);
+        return;
+      }
+      const a = document.createElement('a');
+      if (opts.cls) a.className = opts.cls;
+      a.href = newsStateUrl(newsCat, newsRegion, pg);
+      a.textContent = label;
+      if (opts.current) a.setAttribute('aria-current', 'page');
+      if (opts.aria) a.setAttribute('aria-label', opts.aria);
+      a.addEventListener('click', (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+          return;
+        }
+        e.preventDefault();
+        void loadNewsPage(pg, { push: true, scroll: true });
+      });
+      nav.appendChild(a);
     };
-    btn('‹ ' + t('nw.pagePrev'), page - 1, { cls: 'pgnav', disabled: page <= 1 });
+    link('‹ ' + t('nw.pagePrev'), page - 1, {
+      cls: 'pgnav',
+      disabled: page <= 1,
+    });
     pageNumbers(page, pages).forEach((n) => {
       if (n === '…') {
         const sp = document.createElement('span');
@@ -346,41 +485,646 @@ function renderPager(page: number, pages: number, total: number): void {
         sp.textContent = '…';
         nav.appendChild(sp);
       } else {
-        btn(String(n), n as number, { current: n === page, aria: t('nw.pageGo', { page: n }) });
+        link(String(n), n as number, {
+          current: n === page,
+          aria: t('nw.pageGo', { page: n }),
+        });
       }
     });
-    btn(t('nw.pageNext') + ' ›', page + 1, { cls: 'pgnav', disabled: page >= pages });
+    link(t('nw.pageNext') + ' ›', page + 1, {
+      cls: 'pgnav',
+      disabled: page >= pages,
+    });
   });
   document.querySelectorAll('[data-newspageinfo]').forEach((el) => {
-    el.textContent = total ? t('nw.pageInfo', { page, pages, total }) : '';
+    el.textContent = newsTotal
+      ? t('nw.pageInfo', { page, pages, total: newsTotal })
+      : '';
   });
-}
-
-function applyNewsFilter(): void {
-  const cards = newsCards();
-  if (!cards.length) return;
-  const list = filteredNews(cards);
-  const pages = Math.max(1, Math.ceil(list.length / NEWS_PER_PAGE));
-  if (newsPage > pages) newsPage = pages;
-  if (newsPage < 1) newsPage = 1;
-  const from = (newsPage - 1) * NEWS_PER_PAGE;
-  const to = from + NEWS_PER_PAGE;
-  cards.forEach((c) => {
-    c.hidden = true;
-  });
-  list.slice(from, to).forEach((c) => {
-    c.hidden = false;
-  });
+  const totalEl = document.getElementById('newsTotal');
+  if (totalEl && newsTotal) totalEl.textContent = String(newsTotal);
   const empty = document.querySelector<HTMLElement>('[data-newsempty]');
-  if (empty) empty.hidden = list.length > 0;
-  renderPager(newsPage, pages, list.length);
+  if (empty) empty.hidden = newsTotal > 0;
 }
 
-function gotoNewsPage(pg: number): void {
-  newsPage = pg;
-  applyNewsFilter();
-  const anchor = document.querySelector('[data-newspager]');
-  if (anchor) anchor.scrollIntoView({ block: 'start' });
+/* Client twin of newsCardHtml in lib/news.ts (same classes and
+ * data-i18n keys, so share/bookmark/search-jump keep working). */
+function newsCardClientHtml(item: NewsShardItem): string {
+  const parts: string[] = [
+    `<article class="card newscard" data-news-id="${escAttr(item.id)}" data-newscat="${escAttr(item.cat)}" data-region="${escAttr(item.regions.join(' '))}"${
+      item.searchIdx != null ? ` data-search-idx="${item.searchIdx}"` : ''
+    }>`,
+  ];
+  if (item.image) {
+    parts.push(
+      `<figure class="cardimg"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></figcaption></figure>`,
+    );
+  }
+  const tags =
+    `<span class="newstag"><span>${item.catLabel}</span></span>` +
+    item.regionLabels
+      .map((label) => `<span class="regiontag"><span>${label}</span></span>`)
+      .join('');
+  parts.push(
+    `<p class="newsmeta">${tags}<span class="newsdate"><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></span></p>`,
+  );
+  parts.push(
+    `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><span data-i18n="nw.r.${escAttr(item.id)}.t">${item.title}</span></a></h3>`,
+  );
+  parts.push(
+    `<p class="newsbody"><span data-i18n="nw.r.${escAttr(item.id)}.short">${item.short}</span></p>`,
+  );
+  if (item.points.length) {
+    parts.push(
+      '<ul class="newspts">' +
+        item.points
+          .map(
+            (point, i) =>
+              `<li><span data-i18n="nw.r.${escAttr(item.id)}.p${i + 1}">${point}</span></li>`,
+          )
+          .join('') +
+        '</ul>',
+    );
+  }
+  if (item.link) {
+    parts.push(
+      `<div class="offlinks"><a class="offbtn primary" href="${escAttr(item.link)}" target="_blank" rel="noopener"><span>${item.readOriginal}</span> · ${esc(item.source)} ↗</a></div>`,
+    );
+  }
+  parts.push('</article>');
+  return parts.join('');
+}
+
+function setNewsError(show: boolean, retryPage?: number): void {
+  let bar = document.querySelector<HTMLElement>('[data-newserror]');
+  if (!show) {
+    if (bar) bar.hidden = true;
+    return;
+  }
+  const grid = newsGridEl();
+  if (!grid) return;
+  if (!bar) {
+    bar = document.createElement('p');
+    bar.className = 'newsempty';
+    bar.setAttribute('data-newserror', '');
+    bar.setAttribute('role', 'alert');
+    grid.after(bar);
+  }
+  bar.innerHTML = '';
+  const text = document.createElement('span');
+  text.textContent = t('ui.loadError') + ' ';
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'offbtn';
+  btn.textContent = t('ui.retry');
+  btn.addEventListener('click', () => {
+    void loadNewsPage(retryPage ?? newsPage, { scroll: false });
+  });
+  bar.appendChild(text);
+  bar.appendChild(btn);
+  bar.hidden = false;
+}
+
+async function loadNewsPage(
+  page: number,
+  opts: { push?: boolean; replace?: boolean; scroll?: boolean } = {},
+): Promise<boolean> {
+  const grid = newsGridEl();
+  if (!grid) return false;
+  const seq = ++newsRequestSeq;
+  const cat = newsCat;
+  const region = newsRegion;
+  grid.setAttribute('aria-busy', 'true');
+  try {
+    const shard = await fetchShard<NewsShard>(
+      `/data/list/news/${eva.lang}/${cat}-${region}/${page}.json`,
+    );
+    if (seq !== newsRequestSeq || !newsGridEl()) return false;
+    newsPage = shard.page;
+    newsPages = shard.pages;
+    newsTotal = shard.total;
+    grid.innerHTML = shard.items.map(newsCardClientHtml).join('');
+    wireDynamicCards(grid, 'news');
+    setNewsError(false);
+    renderPager();
+    const url = newsStateUrl(cat, region, shard.page);
+    if (opts.push) {
+      history.pushState({ evaNews: { cat, region, page: shard.page } }, '', url);
+    } else if (opts.replace) {
+      history.replaceState(
+        { evaNews: { cat, region, page: shard.page } },
+        '',
+        url,
+      );
+    }
+    if (opts.scroll) {
+      document
+        .querySelector('[data-newspager]')
+        ?.scrollIntoView({ block: 'start' });
+    }
+    return true;
+  } catch {
+    if (seq === newsRequestSeq) setNewsError(true, page);
+    return false;
+  } finally {
+    if (seq === newsRequestSeq) grid.removeAttribute('aria-busy');
+  }
+}
+
+/* Language-change refresh: labels re-render; a filtered view
+ * reloads its shard in the new language (the shell navigates to
+ * the locale URL right after, so this is only a bridge). */
+function applyNewsFilter(): void {
+  if (!newsGridEl()) return;
+  if (newsCat !== 'all' || newsRegion !== 'all') {
+    void loadNewsPage(newsPage);
+  } else {
+    renderPager();
+  }
+}
+
+function syncNewsFilterButtons(): void {
+  document.querySelectorAll('.seg button[data-newsfilter]').forEach((x) => {
+    x.setAttribute(
+      'aria-pressed',
+      x.getAttribute('data-newsfilter') === newsCat ? 'true' : 'false',
+    );
+  });
+  document.querySelectorAll('.seg button[data-regionfilter]').forEach((x) => {
+    x.setAttribute(
+      'aria-pressed',
+      x.getAttribute('data-regionfilter') === newsRegion ? 'true' : 'false',
+    );
+  });
+}
+
+function initNewsList(disposers: (() => void)[], initialPage?: number): void {
+  const grid = newsGridEl();
+  if (!grid) return;
+
+  /* Server-rendered state (unfiltered slice for this route). */
+  const ssrPage = Number(grid.getAttribute('data-news-page')) || initialPage || 1;
+  newsPages = Number(grid.getAttribute('data-news-pages')) || 1;
+  newsTotal = Number(grid.getAttribute('data-news-total')) || 0;
+
+  /* Filtered state arrives as query parameters on the listing. */
+  const query = new URLSearchParams(location.search);
+  const queryCat = query.get('cat');
+  const queryRegion = query.get('region');
+  const queryPage = Number(query.get('page'));
+  const validCat = (value: string | null) =>
+    value != null &&
+    ['all', 'new', 'stream', 'event', 'food', 'live', 'goods', 'official'].includes(
+      value,
+    );
+  const validRegion = (value: string | null) =>
+    value != null &&
+    ['all', 'jp', 'cn', 'hk', 'tw', 'kr', 'sg', 'global'].includes(value);
+  newsCat = validCat(queryCat) ? queryCat! : 'all';
+  newsRegion = validRegion(queryRegion) ? queryRegion! : 'all';
+  newsPage =
+    Number.isInteger(queryPage) && queryPage > 0 ? queryPage : ssrPage;
+  syncNewsFilterButtons();
+
+  document.querySelectorAll('.seg button[data-newsfilter]').forEach((b) => {
+    b.addEventListener('click', () => {
+      newsCat = b.getAttribute('data-newsfilter')!;
+      syncNewsFilterButtons();
+      void loadNewsPage(1, { push: true });
+    });
+  });
+  document.querySelectorAll('.seg button[data-regionfilter]').forEach((b) => {
+    b.addEventListener('click', () => {
+      newsRegion = b.getAttribute('data-regionfilter')!;
+      syncNewsFilterButtons();
+      void loadNewsPage(1, { push: true });
+    });
+  });
+
+  const onPopState = () => {
+    if (!newsGridEl()) return;
+    const q = new URLSearchParams(location.search);
+    const pathPage = location.pathname.match(/\/news\/(\d+)\/$/);
+    newsCat = validCat(q.get('cat')) ? q.get('cat')! : 'all';
+    newsRegion = validRegion(q.get('region')) ? q.get('region')! : 'all';
+    const page = Number(q.get('page')) || (pathPage ? Number(pathPage[1]) : 1);
+    syncNewsFilterButtons();
+    void loadNewsPage(page, { scroll: false });
+  };
+  window.addEventListener('popstate', onPopState);
+  disposers.push(() => window.removeEventListener('popstate', onPopState));
+
+  /* Search jump to a card that is not on the rendered page:
+     resolve its unfiltered page from the manifest, load it. */
+  ensureListCard = async (view, searchIdx) => {
+    if (view !== 'news') return null;
+    const manifest = await fetchShard<NewsManifest>(
+      `/data/list/news/${eva.lang}/manifest.json`,
+    );
+    const target = manifest.jump[String(searchIdx)];
+    if (!target) return null;
+    newsCat = 'all';
+    newsRegion = 'all';
+    syncNewsFilterButtons();
+    const ok = await loadNewsPage(target.page, { push: true });
+    if (!ok) return null;
+    return document.querySelector(
+      `.newscard[data-news-id="${target.id}"]`,
+    );
+  };
+  disposers.push(() => {
+    ensureListCard = null;
+  });
+
+  if (newsCat !== 'all' || newsRegion !== 'all' || newsPage !== ssrPage) {
+    void loadNewsPage(newsPage, { replace: true });
+  } else {
+    renderPager();
+    history.replaceState(
+      { evaNews: { cat: newsCat, region: newsRegion, page: newsPage } },
+      '',
+      location.href,
+    );
+  }
+}
+
+/* ---------------- collab batches ---------------- */
+
+interface CollabListState {
+  loadedBatches: number;
+  total: number | null;
+  loading: boolean;
+  error: boolean;
+}
+
+function collabCardClientHtml(item: CollabShardItem): string {
+  const strips = [...new Set(item.images.map((im) => im.strip))].sort(
+    (a, b) => a - b,
+  );
+  const imgHtml = strips
+    .map(
+      (si) =>
+        '<div class="imgstrip">' +
+        item.images
+          .filter((im) => im.strip === si)
+          .map(
+            (im) =>
+              `<figure><img src="${escAttr(im.src)}" alt="${escAttr(im.alt)}" loading="lazy" decoding="async"></figure>`,
+          )
+          .join('') +
+        '</div>',
+    )
+    .join('');
+  const regionTags = item.regionLabels
+    .map((label) => `<span class="regiontag"><span>${label}</span></span>`)
+    .join('');
+  return (
+    `<div class="card trivia impactcard collabcard" data-collab-id="${escAttr(item.id)}" data-region="${escAttr(item.regions.join(' '))}"${
+      item.searchIdx != null ? ` data-search-idx="${item.searchIdx}"` : ''
+    }>` +
+    `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/collab/${item.slug}/`, eva.lang))}"><span data-i18n="im.${escAttr(item.id)}.t">${item.title}</span>${
+      item.unconfirmed
+        ? ` <span class="klabel"><span>${item.unconfLabel}</span></span>`
+        : ''
+    }</a></h3>` +
+    imgHtml +
+    `<p class="regionline">${regionTags}</p>` +
+    `<p class="orgline"><span class="klabel"><span>${item.orgLabel}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +
+    `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${item.short}</span></p>` +
+    '<div class="offlinks">' +
+    item.sources
+      .map(
+        (s) =>
+          `<a class="offbtn" href="${escAttr(s.href)}" target="_blank" rel="noopener"><span>${item.srcLabel}</span> · ${esc(s.label)}↗</a>`,
+      )
+      .join('') +
+    '</div></div>'
+  );
+}
+
+function initCollabList(disposers: (() => void)[]): void {
+  const view = document.getElementById('view-collab');
+  if (!view) return;
+  const wrap = view.querySelector('.wrap') ?? view;
+  const categoryBtns = Array.from(
+    view.querySelectorAll<HTMLElement>(
+      '.seg button[data-group="collab"][data-target]',
+    ),
+  );
+  const regionBtns = Array.from(
+    view.querySelectorAll<HTMLElement>('.seg button[data-collabregion]'),
+  );
+  const panels = new Map<string, HTMLElement>();
+  const grids = new Map<string, HTMLElement>();
+  categoryBtns.forEach((btn) => {
+    const target = btn.getAttribute('data-target')!;
+    const cat = target.replace(/^co-/, '');
+    const panel = document.getElementById(target);
+    const grid = panel?.querySelector<HTMLElement>('.grid');
+    if (panel && grid) {
+      panels.set(`cat-${cat}`, panel);
+      grids.set(`cat-${cat}`, grid);
+    }
+  });
+
+  /* Region views get their own panel/grid per region (cards in
+     archive order across categories, batched like a category),
+     created on first use so switching back keeps loaded batches. */
+  const regionPanels = new Map<string, HTMLElement>();
+  function regionPanelFor(region: string): HTMLElement {
+    let panel = regionPanels.get(region);
+    if (!panel) {
+      panel = document.createElement('div');
+      panel.className = 'subpanel';
+      panel.id = `co-region-${region}`;
+      panel.hidden = true;
+      const grid = document.createElement('div');
+      grid.className = 'grid g2';
+      panel.appendChild(grid);
+      wrap.appendChild(panel);
+      regionPanels.set(region, panel);
+      grids.set(`region-${region}`, grid);
+    }
+    return panel;
+  }
+
+  /* Load-more bar: button (always available) + status, and the
+     IntersectionObserver sentinel for scroll loading. */
+  const bar = document.createElement('div');
+  bar.className = 'listloadmore';
+  const status = document.createElement('p');
+  status.className = 'listloadstatus';
+  status.setAttribute('aria-live', 'polite');
+  const moreBtn = document.createElement('button');
+  moreBtn.type = 'button';
+  moreBtn.className = 'offbtn listmorebtn';
+  bar.appendChild(moreBtn);
+  bar.appendChild(status);
+  wrap.appendChild(bar);
+
+  const states = new Map<string, CollabListState>();
+  const stateFor = (key: string): CollabListState => {
+    let state = states.get(key);
+    if (!state) {
+      state = {
+        /* The default category's first batch is server-rendered. */
+        loadedBatches: key === 'cat-brands' ? 1 : 0,
+        total: null,
+        loading: false,
+        error: false,
+      };
+      states.set(key, state);
+    }
+    return state;
+  };
+  const shownCount = (key: string) =>
+    grids.get(key)?.querySelectorAll('.collabcard').length ?? 0;
+  const hasMore = (key: string) => {
+    const state = stateFor(key);
+    return state.total != null && shownCount(key) < state.total;
+  };
+
+  let activeKey = 'cat-brands';
+  let lastCategory = 'brands';
+  let manifest: CollabManifest | null = null;
+
+  function renderBar(): void {
+    const state = stateFor(activeKey);
+    const shown = shownCount(activeKey);
+    if (state.loading) {
+      moreBtn.hidden = false;
+      moreBtn.disabled = true;
+      moreBtn.textContent = t('ui.loading');
+    } else if (state.error) {
+      moreBtn.hidden = false;
+      moreBtn.disabled = false;
+      moreBtn.textContent = t('ui.retry');
+    } else if (hasMore(activeKey)) {
+      moreBtn.hidden = false;
+      moreBtn.disabled = false;
+      moreBtn.textContent = t('ui.loadMore');
+    } else {
+      moreBtn.hidden = true;
+    }
+    status.textContent = state.error
+      ? t('ui.loadError')
+      : state.total != null && state.total > 0
+        ? t('ui.showingCount', { shown, total: state.total })
+        : '';
+  }
+
+  async function loadNextBatch(key: string): Promise<boolean> {
+    const state = stateFor(key);
+    const grid = grids.get(key);
+    if (!grid || state.loading) return false;
+    if (state.total != null && shownCount(key) >= state.total) return true;
+    state.loading = true;
+    state.error = false;
+    if (key === activeKey) renderBar();
+    try {
+      const shard = await fetchShard<CollabShard>(
+        `/data/list/collab/${eva.lang}/${key}/${state.loadedBatches + 1}.json`,
+      );
+      state.total = shard.total;
+      state.loadedBatches = shard.batch;
+      grid.insertAdjacentHTML(
+        'beforeend',
+        shard.items.map(collabCardClientHtml).join(''),
+      );
+      wireDynamicCards(grid, 'collab');
+      return true;
+    } catch {
+      state.error = true;
+      return false;
+    } finally {
+      state.loading = false;
+      if (key === activeKey) renderBar();
+      window.dispatchEvent(
+        new CustomEvent('eva:sub', { detail: 'collab-batch' }),
+      );
+      maybeAutoLoad();
+    }
+  }
+
+  /* Keep loading while the bar stays within reach of the
+     viewport (short batches on tall screens); the observer alone
+     would not re-fire while the bar remains intersecting. */
+  let autoLoadTimer: ReturnType<typeof setTimeout> | null = null;
+  function maybeAutoLoad(): void {
+    if (autoLoadTimer) return;
+    /* Wait for the masonry layout (and lazy images) to settle
+       before deciding the bar is still near the viewport;
+       checking immediately chains batch after batch while the
+       new cards still have no height. */
+    autoLoadTimer = setTimeout(() => {
+      autoLoadTimer = null;
+      const state = stateFor(activeKey);
+      if (state.loading || state.error || !hasMore(activeKey)) return;
+      const rect = bar.getBoundingClientRect();
+      if (rect.top < window.innerHeight + 200) {
+        void loadNextBatch(activeKey);
+      }
+    }, 350);
+  }
+
+  function showOnlyPanel(key: string): void {
+    panels.forEach((panel, panelKey) => {
+      panel.hidden = panelKey !== key;
+    });
+    regionPanels.forEach((panel, region) => {
+      panel.hidden = key !== `region-${region}`;
+    });
+  }
+
+  function activateCategory(cat: string): void {
+    lastCategory = cat;
+    activeKey = `cat-${cat}`;
+    regionBtns.forEach((b) =>
+      b.setAttribute(
+        'aria-pressed',
+        b.getAttribute('data-collabregion') === 'all' ? 'true' : 'false',
+      ),
+    );
+    showOnlyPanel(activeKey);
+    renderBar();
+    if (shownCount(activeKey) === 0) void loadNextBatch(activeKey);
+    window.dispatchEvent(new CustomEvent('eva:sub', { detail: activeKey }));
+  }
+
+  function activateRegion(region: string): void {
+    if (region === 'all') {
+      activateSub(`co-${lastCategory}`);
+      activateCategory(lastCategory);
+      return;
+    }
+    activeKey = `region-${region}`;
+    regionPanelFor(region);
+    categoryBtns.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    showOnlyPanel(activeKey);
+    renderBar();
+    if (shownCount(activeKey) === 0) void loadNextBatch(activeKey);
+    window.dispatchEvent(new CustomEvent('eva:sub', { detail: activeKey }));
+  }
+
+  categoryBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cat = btn.getAttribute('data-target')!.replace(/^co-/, '');
+      activateCategory(cat);
+    });
+  });
+  regionBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const region = btn.getAttribute('data-collabregion')!;
+      regionBtns.forEach((b) =>
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'),
+      );
+      activateRegion(region);
+      const hash =
+        region === 'all' ? '#collab' : `#collab/region-${region}`;
+      if (location.hash !== hash) history.pushState(null, '', hash);
+    });
+  });
+  moreBtn.addEventListener('click', () => {
+    void loadNextBatch(activeKey);
+  });
+
+  /* Scroll loading: fetch the next batch as the bar approaches.
+     The button remains for keyboard/no-observer readers. */
+  let observer: IntersectionObserver | null = null;
+  if (typeof IntersectionObserver !== 'undefined') {
+    observer = new IntersectionObserver(
+      (entries) => {
+        if (
+          entries.some((e) => e.isIntersecting) &&
+          hasMore(activeKey) &&
+          !stateFor(activeKey).loading &&
+          !stateFor(activeKey).error
+        ) {
+          void loadNextBatch(activeKey);
+        }
+      },
+      { rootMargin: '600px' },
+    );
+    observer.observe(bar);
+    disposers.push(() => observer?.disconnect());
+  }
+
+  const onLang = () => renderBar();
+  eva.onLangCallbacks.add(onLang);
+  disposers.push(() => eva.onLangCallbacks.delete(onLang));
+
+  /* Search jump to a card in a batch that is not loaded yet:
+     activate its category and load batches up to it. */
+  ensureListCard = async (viewName, searchIdx) => {
+    if (viewName !== 'collab') return null;
+    const m =
+      manifest ??
+      (await fetchShard<CollabManifest>(
+        `/data/list/collab/${eva.lang}/manifest.json`,
+      ));
+    manifest = m;
+    const target = m.jump[String(searchIdx)];
+    if (!target) return null;
+    const cat = target.key.replace(/^cat-/, '');
+    activateSub(`co-${cat}`);
+    activateCategory(cat);
+    while (stateFor(target.key).loadedBatches < target.batch) {
+      const ok = await loadNextBatch(target.key);
+      if (!ok) break;
+    }
+    return document.querySelector(
+      `.collabcard[data-collab-id="${target.id}"]`,
+    );
+  };
+  disposers.push(() => {
+    ensureListCard = null;
+  });
+
+  /* Initial state from the hash (#collab/co-games is also applied
+     by the generic sub-panel wiring; #collab/region-jp is ours). */
+  const hashParts = location.hash.replace('#', '').split('/');
+  if (hashParts[0] === 'collab' && hashParts[1]?.startsWith('region-')) {
+    const region = hashParts[1].replace(/^region-/, '');
+    if (
+      regionBtns.some(
+        (b) => b.getAttribute('data-collabregion') === region,
+      )
+    ) {
+      regionBtns.forEach((b) =>
+        b.setAttribute(
+          'aria-pressed',
+          b.getAttribute('data-collabregion') === region ? 'true' : 'false',
+        ),
+      );
+      activateRegion(region);
+    }
+  } else if (hashParts[0] === 'collab' && hashParts[1]?.startsWith('co-')) {
+    const cat = hashParts[1].replace(/^co-/, '');
+    if (panels.has(`cat-${cat}`)) activateCategory(cat);
+  }
+
+  renderBar();
+  void fetchShard<CollabManifest>(
+    `/data/list/collab/${eva.lang}/manifest.json`,
+  )
+    .then((m) => {
+      manifest = m;
+      for (const [cat, total] of Object.entries(m.categories)) {
+        stateFor(`cat-${cat}`).total = total;
+      }
+      for (const [region, total] of Object.entries(m.regions)) {
+        stateFor(`region-${region}`).total = total;
+      }
+      renderBar();
+      /* If the bar is already in view (short first batch), the
+         observer may have fired before totals were known. */
+      maybeAutoLoad();
+    })
+    .catch(() => {
+      /* Totals stay unknown; the button still loads batches and
+         each shard reports its own total. */
+      renderBar();
+    });
 }
 
 /* ---------------- bookmarks ---------------- */
@@ -397,64 +1141,79 @@ function initBookmarks(disposers: (() => void)[]): void {
      collaboration cards carry their record ID in markup, so their
      buttons work on list, home and detail pages without loading the
      full bookmark metadata chunk. */
-  const items: Record<string, BookmarkItem> = {};
-  document
-    .querySelectorAll('#view-people .subpanel[id^="p-"]')
-    .forEach((panel) => {
+  function collectItems(
+    scope: ParentNode,
+  ): [string, BookmarkItem][] {
+    const found: Record<string, BookmarkItem> = {};
+    document
+      .querySelectorAll('#view-people .subpanel[id^="p-"]')
+      .forEach((panel) => {
       const person = panel.querySelector('.person');
       if (!person) return;
-      items['person:' + panel.id.slice(2)] = {
+      found['person:' + panel.id.slice(2)] = {
         kind: 'people',
         el: person,
         titleEl: person.querySelector('h3'),
       };
     });
-  document.querySelectorAll('#scenegrid .scene').forEach((card, idx) => {
+    document.querySelectorAll('#scenegrid .scene').forEach((card, idx) => {
     const cb = card.querySelector('[data-copykey]');
     const key = cb
       ? cb.getAttribute('data-copykey')!.replace(/\.copy$/, '')
       : 'sc' + (idx + 1);
-    items['scene:' + key] = {
+    found['scene:' + key] = {
       kind: 'scenes',
       el: card,
       titleEl: card.querySelector('.src'),
     };
-  });
-  document.querySelectorAll('#eplist details.ep').forEach((ep, idx) => {
+    });
+    document.querySelectorAll('#eplist details.ep').forEach((ep, idx) => {
     const no = ep.querySelector('summary [data-i18n$=".no"]');
     const key = no
       ? no.getAttribute('data-i18n')!.replace(/\.no$/, '')
       : 'ep' + (idx + 1);
-    items['ep:' + key] = {
+    found['ep:' + key] = {
       kind: 'episodes',
       el: ep,
       titleEl: ep.querySelector('summary'),
     };
-  });
-  document
-    .querySelectorAll('.newscard[data-news-id]')
-    .forEach((card) => {
+    });
+    scope
+      .querySelectorAll('.newscard[data-news-id]')
+      .forEach((card) => {
       const id = card.getAttribute('data-news-id');
       if (!id) return;
-      items['news:' + id] = {
+      found['news:' + id] = {
         kind: 'news',
         el: card,
         titleEl: card.querySelector('h3'),
       };
     });
-  document
-    .querySelectorAll('.collabcard[data-collab-id]')
-    .forEach((card) => {
+    scope
+      .querySelectorAll('.collabcard[data-collab-id]')
+      .forEach((card) => {
       const id = card.getAttribute('data-collab-id');
       if (!id) return;
-      items['collab:' + id] = {
+      found['collab:' + id] = {
         kind: 'collab',
         el: card,
         titleEl: card.querySelector('h3'),
       };
     });
+    return Object.entries(found);
+  }
 
-  if (!listWrap && !Object.keys(items).length) return;
+  const items: Record<string, BookmarkItem> = Object.fromEntries(
+    collectItems(document),
+  );
+
+  if (
+    !listWrap &&
+    !Object.keys(items).length &&
+    !document.querySelector('#newsGrid, #view-collab')
+  ) {
+    return;
+  }
 
   let saved = loadBookmarks();
   let metadataReady = Object.keys(BOOKMARKS).length > 0;
@@ -525,59 +1284,62 @@ function initBookmarks(disposers: (() => void)[]): void {
   }
 
   const bmBtns: HTMLButtonElement[] = [];
-  Object.entries(items).forEach(([id, item]) => {
-    if (item.el.querySelector('[data-bmid]')) return;
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'bmbtn';
-    b.setAttribute('data-bmid', id);
-    b.innerHTML =
-      '<span class="star" aria-hidden="true">☆</span><span class="bmtx"></span>';
-    b.addEventListener('click', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      updateSaved(
-        isSaved(id) ? saved.filter((x) => x !== id) : [...saved, id],
-      );
-      refresh();
-    });
+  function addButtons(entries: [string, BookmarkItem][]): void {
+    entries.forEach(([id, item]) => {
+      if (item.el.querySelector('[data-bmid]')) return;
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'bmbtn';
+      b.setAttribute('data-bmid', id);
+      b.innerHTML =
+        '<span class="star" aria-hidden="true">☆</span><span class="bmtx"></span>';
+      b.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        updateSaved(
+          isSaved(id) ? saved.filter((x) => x !== id) : [...saved, id],
+        );
+        refresh();
+      });
 
-    if (item.kind === 'people') {
-      const h = item.el.querySelector('h3');
-      if (h?.parentNode) h.parentNode.insertBefore(b, h.nextSibling);
-      else item.el.appendChild(b);
-    } else if (item.kind === 'scenes') {
-      const copy = item.el.querySelector('.copybtn');
-      if (copy?.parentNode) {
-        const row = document.createElement('div');
-        row.className = 'bmrow';
-        copy.parentNode.insertBefore(row, copy);
-        row.appendChild(copy);
-        row.appendChild(b);
-      } else item.el.appendChild(b);
-    } else if (item.kind === 'episodes') {
-      const sum = item.el.querySelector('summary');
-      const chev = sum?.querySelector('.chev');
-      if (sum) sum.insertBefore(b, chev ?? null);
-    } else {
-      /* News/collaboration: sit beside the share button in one
-         right-aligned card-footer row. initBookmarks runs before
-         the collab masonry layout, so the row is included in the
-         measured card height. */
-      const row = document.createElement('div');
-      row.className = 'cardactions';
-      const share = item.el.querySelector(':scope > .sharebtn');
-      if (share) {
-        item.el.insertBefore(row, share);
-        row.appendChild(b);
-        row.appendChild(share);
+      if (item.kind === 'people') {
+        const h = item.el.querySelector('h3');
+        if (h?.parentNode) h.parentNode.insertBefore(b, h.nextSibling);
+        else item.el.appendChild(b);
+      } else if (item.kind === 'scenes') {
+        const copy = item.el.querySelector('.copybtn');
+        if (copy?.parentNode) {
+          const row = document.createElement('div');
+          row.className = 'bmrow';
+          copy.parentNode.insertBefore(row, copy);
+          row.appendChild(copy);
+          row.appendChild(b);
+        } else item.el.appendChild(b);
+      } else if (item.kind === 'episodes') {
+        const sum = item.el.querySelector('summary');
+        const chev = sum?.querySelector('.chev');
+        if (sum) sum.insertBefore(b, chev ?? null);
       } else {
-        row.appendChild(b);
-        item.el.appendChild(row);
+        /* News/collaboration: sit beside the share button in one
+           right-aligned card-footer row. initBookmarks runs before
+           the collab masonry layout, so the row is included in the
+           measured card height. */
+        const row = document.createElement('div');
+        row.className = 'cardactions';
+        const share = item.el.querySelector(':scope > .sharebtn');
+        if (share) {
+          item.el.insertBefore(row, share);
+          row.appendChild(b);
+          row.appendChild(share);
+        } else {
+          row.appendChild(b);
+          item.el.appendChild(row);
+        }
       }
-    }
-    bmBtns.push(b);
-  });
+      bmBtns.push(b);
+    });
+  }
+  addButtons(Object.entries(items));
 
   function gotoItem(id: string): void {
     const info = BOOKMARKS[id];
@@ -914,6 +1676,23 @@ function initBookmarks(disposers: (() => void)[]): void {
     renderList();
   }
 
+  /* Cards inserted later by the paginated lists get buttons too. */
+  const dynamicButtons = (scope: ParentNode) => {
+    const entries = collectItems(scope).filter(
+      ([, item]) => !item.el.querySelector('[data-bmid]'),
+    );
+    if (!entries.length) return;
+    entries.forEach(([id, item]) => {
+      items[id] = item;
+    });
+    addButtons(entries);
+    refresh();
+  };
+  addBookmarkButtons = dynamicButtons;
+  disposers.push(() => {
+    if (addBookmarkButtons === dynamicButtons) addBookmarkButtons = null;
+  });
+
   if (listWrap) setupListControls();
 
   const clearBtn = document.getElementById('bmClear');
@@ -1055,33 +1834,20 @@ function handleJump(jump: JumpTarget): void {
       });
     }
   }
-  if (!target) return;
-  target.classList.remove('hide');
-  /* News cards are paged: bring the target card's page into view.
-     (The original left off-page cards hidden after a search jump;
-     this makes the jump land where the reader expects.) */
-  if (target.classList.contains('newscard') && target.hasAttribute('data-newscat')) {
-    const cards = newsCards();
-    const pos = cards.indexOf(target as HTMLElement);
-    if (pos >= 0) {
-      newsCat = 'all';
-      newsRegion = 'all';
-      document.querySelectorAll('.seg button[data-newsfilter]').forEach((x) => {
-        x.setAttribute(
-          'aria-pressed',
-          x.getAttribute('data-newsfilter') === 'all' ? 'true' : 'false',
-        );
-      });
-      document.querySelectorAll('.seg button[data-regionfilter]').forEach((x) => {
-        x.setAttribute(
-          'aria-pressed',
-          x.getAttribute('data-regionfilter') === 'all' ? 'true' : 'false',
-        );
-      });
-      newsPage = Math.floor(pos / NEWS_PER_PAGE) + 1;
-      applyNewsFilter();
+  if (!target) {
+    /* Paginated lists: the card may live on a news page or collab
+       batch that has not been loaded yet. Load it, then retry. */
+    if (jump.searchIdx != null && ensureListCard) {
+      const searchIdx = jump.searchIdx;
+      void ensureListCard(jump.view, searchIdx)
+        .then((loaded) => {
+          if (loaded) handleJump({ ...jump, sub: undefined });
+        })
+        .catch(() => {});
     }
+    return;
   }
+  target.classList.remove('hide');
   const det =
     target.tagName === 'DETAILS'
       ? (target as HTMLDetailsElement)
@@ -1158,70 +1924,9 @@ export function initPageRuntime(
     });
   });
 
-  /* Collab region filter (same region codes/labels as news).
-     A specific region searches across every category: all panels
-     show, non-matching cards and empty panels hide. Choosing a
-     category tab resets the region to all. */
-  const collabRegionBtns = document.querySelectorAll(
-    '#view-collab .seg button[data-collabregion]',
-  );
-  if (collabRegionBtns.length) {
-    const applyCollabRegion = (region: string) => {
-      collabRegionBtns.forEach((x) => {
-        x.setAttribute(
-          'aria-pressed',
-          x.getAttribute('data-collabregion') === region ? 'true' : 'false',
-        );
-      });
-      document
-        .querySelectorAll('#view-collab .collabcard')
-        .forEach((card) => {
-          const ok =
-            region === 'all' ||
-            (card.getAttribute('data-region') || '')
-              .split(' ')
-              .includes(region);
-          card.classList.toggle('hide', !ok);
-        });
-      if (region !== 'all') {
-        document
-          .querySelectorAll('#view-collab .subpanel')
-          .forEach((panel) => {
-            const any = panel.querySelector('.collabcard:not(.hide)');
-            (panel as HTMLElement).hidden = !any;
-          });
-        document
-          .querySelectorAll(
-            '.seg button[data-group="collab"][data-target]',
-          )
-          .forEach((x) => x.setAttribute('aria-pressed', 'false'));
-      }
-      window.dispatchEvent(new CustomEvent('eva:sub', { detail: 'collab-region' }));
-    };
-    collabRegionBtns.forEach((b) => {
-      b.addEventListener('click', () => {
-        const region = b.getAttribute('data-collabregion')!;
-        if (region === 'all') {
-          applyCollabRegion('all');
-          const selected =
-            document.querySelector(
-              '.seg button[data-group="collab"][data-target][aria-pressed="true"]',
-            ) ||
-            document.querySelector(
-              '.seg button[data-group="collab"][data-target]',
-            );
-          if (selected) activateSub(selected.getAttribute('data-target')!);
-        } else {
-          applyCollabRegion(region);
-        }
-      });
-    });
-    document
-      .querySelectorAll('.seg button[data-group="collab"][data-target]')
-      .forEach((b) => {
-        b.addEventListener('click', () => applyCollabRegion('all'));
-      });
-  }
+  /* Collaboration list: batched loading per category/region
+     (first batch of the default category is server-rendered). */
+  initCollabList(disposers);
 
   /* In-page jumps (official channels list) */
   document.querySelectorAll('.view [data-official-jump]').forEach((b) => {
@@ -1554,39 +2259,8 @@ export function initPageRuntime(
     });
   });
 
-  /* News filter + pager */
-  if (document.getElementById('newsGrid')) {
-    if (opts.newsPage != null) newsPage = opts.newsPage;
-    document.querySelectorAll('.seg button[data-newsfilter]').forEach((b) => {
-      b.setAttribute(
-        'aria-pressed',
-        b.getAttribute('data-newsfilter') === newsCat ? 'true' : 'false',
-      );
-      b.addEventListener('click', () => {
-        newsCat = b.getAttribute('data-newsfilter')!;
-        newsPage = 1;
-        document.querySelectorAll('.seg button[data-newsfilter]').forEach((x) => {
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
-        });
-        applyNewsFilter();
-      });
-    });
-    document.querySelectorAll('.seg button[data-regionfilter]').forEach((b) => {
-      b.setAttribute(
-        'aria-pressed',
-        b.getAttribute('data-regionfilter') === newsRegion ? 'true' : 'false',
-      );
-      b.addEventListener('click', () => {
-        newsRegion = b.getAttribute('data-regionfilter')!;
-        newsPage = 1;
-        document.querySelectorAll('.seg button[data-regionfilter]').forEach((x) => {
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
-        });
-        applyNewsFilter();
-      });
-    });
-    applyNewsFilter();
-  }
+  /* News list: static pagination + shard-loaded filtered views. */
+  initNewsList(disposers, opts.newsPage);
 
   /* Pilgrimage map: MapLibre GL JS 6.x from npm, code-split and
      loaded only on this view (lib/pilgrimage-map.ts); it wires the

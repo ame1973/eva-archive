@@ -35,17 +35,26 @@ interface GridState {
 }
 
 export function initOrderedMasonry(): () => void {
-  const grids: GridState[] = Array.from(
-    document.querySelectorAll<HTMLElement>(GRID_SELECTOR),
-  ).map((grid) => ({
-    grid,
-    cards: Array.from(grid.children).filter(
-      (el): el is HTMLElement => el instanceof HTMLElement,
-    ),
-    heights: [],
-    width: 0,
-  }));
-  if (!grids.length) return () => {};
+  const grids: GridState[] = [];
+  function scanGrids(): void {
+    document
+      .querySelectorAll<HTMLElement>(GRID_SELECTOR)
+      .forEach((grid) => {
+        const cards = Array.from(grid.children).filter(
+          (el): el is HTMLElement => el instanceof HTMLElement,
+        );
+        const existing = grids.find((g) => g.grid === grid);
+        if (existing) {
+          existing.cards = cards;
+        } else {
+          grids.push({ grid, cards, heights: [], width: 0 });
+        }
+      });
+  }
+  scanGrids();
+  if (!grids.length && !document.getElementById('view-collab')) {
+    return () => {};
+  }
 
   let raf = 0;
   let disposed = false;
@@ -155,6 +164,16 @@ export function initOrderedMasonry(): () => void {
 
   const onResize = () => schedule();
   const onSub = () => schedule();
+  /* Batched list loading appends cards (and region grids) after
+     init: rescan, observe the new cards, then re-pack. */
+  const onCardsChanged = () => {
+    scanGrids();
+    grids.forEach((state) => {
+      ro?.observe(state.grid);
+      state.cards.forEach((card) => ro?.observe(card));
+    });
+    schedule();
+  };
   /* Language switch reflows card text; callbacks run after the new
      language is applied to the document. */
   const onLang = () => schedule();
@@ -171,6 +190,7 @@ export function initOrderedMasonry(): () => void {
 
   window.addEventListener('resize', onResize);
   window.addEventListener('eva:sub', onSub);
+  window.addEventListener('eva:cards-changed', onCardsChanged);
   document.addEventListener('load', onLoad, true);
   eva.onLangCallbacks.add(onLang);
   if (document.fonts?.ready) document.fonts.ready.then(schedule).catch(() => {});
@@ -184,6 +204,7 @@ export function initOrderedMasonry(): () => void {
     mo.disconnect();
     window.removeEventListener('resize', onResize);
     window.removeEventListener('eva:sub', onSub);
+    window.removeEventListener('eva:cards-changed', onCardsChanged);
     document.removeEventListener('load', onLoad, true);
     eva.onLangCallbacks.delete(onLang);
     grids.forEach(clearGrid);

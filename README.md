@@ -70,8 +70,12 @@ is also x-default, and `/en/...` redirects to the unprefixed form),
 Open Graph/Twitter metadata and JSON-LD. The chosen language is stored
 in the browser; opening an old unprefixed link redirects to the stored
 language's equivalent URL, and the language switcher navigates to the
-same page in the chosen language. News pagination (`/news/2/`, ...) has
-no locale forms — it canonicalises to the news listing in each language.
+same page in the chosen language. News pagination (`/news/2/`, ...) is
+generated in every language (`/ja/news/2/`, ...); each page renders
+only its own 20 cards and self-canonicalises. Filtered news views and
+later collaboration batches load on demand from build-generated list
+shards under `/data/list/` (see `scripts/generate-list-shards.mjs`), so
+list pages never ship every card in their HTML.
 
 Detail pages (news, codex, impact, collaborations, scenes, people) use
 descriptive SEO slugs from `data/slugs.json`; earlier id-based URLs

@@ -7,7 +7,7 @@ import type { Metadata } from 'next';
 import JsonLd from '../components/JsonLd';
 import PageView from '../components/PageView';
 import { getPage, pageJsonLdFor, pageMetadata } from './pages';
-import news, { NEWS_PAGES } from './news';
+import news, { NEWS_PAGES, NEWS_PER_PAGE } from './news';
 import {
   detailJsonLd,
   detailMetadata,
@@ -132,19 +132,24 @@ export function renderDetailRoute(
 /* ItemList of the most recent records, linking to their detail
    pages in this language. Deliberately not NewsArticle: this site
    publishes translated summaries, not the articles themselves. */
-function newsItemListJsonLd(lang: Lang): object {
+function newsItemListJsonLd(lang: Lang, page = 1): object {
+  const start = (page - 1) * NEWS_PER_PAGE;
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: 'Latest Evangelion News',
     numberOfItems: news.length,
     itemListOrder: 'https://schema.org/ItemListOrderDescending',
-    itemListElement: news.slice(0, 20).map((record, i) => ({
-      '@type': 'ListItem',
-      position: i + 1,
-      name: pickLang(record.i18n.t, lang),
-      url: absoluteUrl(localizedPath(`/news/${slugFor('news', record.id)}/`, lang)),
-    })),
+    itemListElement: news
+      .slice(start, start + NEWS_PER_PAGE)
+      .map((record, i) => ({
+        '@type': 'ListItem',
+        position: start + i + 1,
+        name: pickLang(record.i18n.t, lang),
+        url: absoluteUrl(
+          localizedPath(`/news/${slugFor('news', record.id)}/`, lang),
+        ),
+      })),
   };
 }
 
@@ -156,11 +161,15 @@ export function newsRouteMetadata(
     return detailRedirectMetadata('news', page, lang);
   const item = getDetail('news', page);
   if (item) return detailMetadata(item, lang);
-  /* Pagination canonicalises to the news listing in each language. */
-  const base = pageMetadata('news', '/news/', lang);
-  return page === '1'
-    ? base
-    : { ...base, title: `Latest News (page ${page}) | ${siteName(lang)}` };
+  /* Each pagination page is a unique slice of the listing, so it
+     self-canonicalises (page 1 is the listing itself) with
+     hreflang alternates to the same page in every language. */
+  const pageNumber = Number(page);
+  if (!Number.isInteger(pageNumber) || pageNumber <= 1) {
+    return pageMetadata('news', '/news/', lang);
+  }
+  const base = pageMetadata('news', `/news/${pageNumber}/`, lang);
+  return { ...base, title: `${base.title} · ${pageNumber}` };
 }
 
 export function renderNewsRoute(page: string, lang: Lang = DEFAULT_LANG) {
@@ -176,11 +185,19 @@ export function renderNewsRoute(page: string, lang: Lang = DEFAULT_LANG) {
   ) {
     return null;
   }
-  const content = getPage('news', lang)!;
+  const content = getPage('news', lang, pageNumber)!;
+  const pagePath = (n: number) =>
+    localizedPath(n <= 1 ? '/news/' : `/news/${n}/`, lang);
   return (
     <>
+      {pageNumber > 1 ? (
+        <link rel="prev" href={absoluteUrl(pagePath(pageNumber - 1))} />
+      ) : null}
+      {pageNumber < NEWS_PAGES ? (
+        <link rel="next" href={absoluteUrl(pagePath(pageNumber + 1))} />
+      ) : null}
       <JsonLd data={pageJsonLdFor('news', lang)} />
-      <JsonLd data={newsItemListJsonLd(lang)} />
+      <JsonLd data={newsItemListJsonLd(lang, pageNumber)} />
       <PageView view="news" html={content.html} newsPage={pageNumber} />
     </>
   );

@@ -890,8 +890,13 @@ export default function SiteShell({
                 const nextLang = e.target.value;
                 setLang(nextLang);
                 const target =
-                  pathInLang(pathname ?? '/', nextLang) + location.hash;
-                if (target !== location.pathname + location.hash) {
+                  pathInLang(pathname ?? '/', nextLang) +
+                  location.search +
+                  location.hash;
+                if (
+                  target !==
+                  location.pathname + location.search + location.hash
+                ) {
                   router.push(target, { scroll: false });
                 }
               }}

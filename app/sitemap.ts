@@ -10,7 +10,8 @@ import { LANGS, localizedPath } from '../lib/locale';
    unprefixed, the rest locale-prefixed), each entry carrying
    hreflang alternates for all eight languages plus x-default.
    News pagination (/news/2/ ... and locale forms) is intentionally
-   excluded — those routes canonicalise to the news listing.
+   excluded — each page self-canonicalises and is discovered via
+   the listing's pager links.
    Bookmarks is excluded (noindex, reader-local data only).
    lastModified is only claimed where a real date exists (latest
    news record); other pages omit it rather than fake freshness. */
