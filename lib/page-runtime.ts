@@ -834,6 +834,22 @@ export function initPageRuntime(
 
   /* Music discography: category x era x search, plus song filter */
   if (document.getElementById('discsearch')) {
+    /* The sticky page head height varies by language and viewport
+       (wrapped sub-navigation), so publish its stuck bottom edge
+       for the music sub-navigation offset and anchor scroll margin. */
+    const pagehead = document.querySelector<HTMLElement>('.pagehead');
+    if (pagehead) {
+      const publishPagehead = () => {
+        const stuckTop = Number.parseFloat(getComputedStyle(pagehead).top) || 0;
+        document.documentElement.style.setProperty(
+          '--eva-musicnav-top',
+          `${Math.round(stuckTop + pagehead.offsetHeight + 5)}px`,
+        );
+      };
+      publishPagehead();
+      if ('ResizeObserver' in window) new ResizeObserver(publishPagehead).observe(pagehead);
+      window.addEventListener('resize', publishPagehead);
+    }
     let discCat = 'all';
     let discEra = 'all';
     const applyDisc = () => {
