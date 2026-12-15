@@ -83,7 +83,7 @@ const news: NewsRecord[] = loadNews();
 export default news;
 
 export const LATEST_NEWS_DATE: string | null = news[0]?.date ?? null;
-export const NEWS_PER_PAGE = 20;
+export const NEWS_PER_PAGE = 30;
 export const NEWS_PAGES = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
 
 function esc(x: unknown): string {
