@@ -1107,7 +1107,10 @@ nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}
 
 .homenews{margin:26px 0 6px}.homenews-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .orgline{margin:2px 0 8px}.unconf{display:inline-block;border:1px solid var(--acc);color:var(--acc);border-radius:4px;padding:0 6px;font-size:.78em;margin-left:8px;vertical-align:middle}
-.impactcard h3{margin-bottom:4px}.mhcard img{width:100%;height:auto;display:block}
+.impactcard h3{margin-bottom:4px}
+.impactcard .fulldesc{display:none}
+.detailview .impactcard .fulldesc{display:block}
+.detailview .impactcard .shortdesc{display:none}.mhcard img{width:100%;height:auto;display:block}
 
 /* ---------- 無障礙：skip link / 焦點 ---------- */
 .skiplink{position:fixed;left:12px;top:-60px;z-index:200;background:var(--acc);color:#000;
