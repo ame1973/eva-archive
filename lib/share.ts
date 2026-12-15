@@ -11,6 +11,7 @@
 import { eva} from './eva';
 import { langIndex} from './i18n';
 import { localizedPath} from './locale';
+import { slugFor } from './slugs';
 
 const SITE_URL = 'https://eva.huanxiang.io';
 const SITE_HOST = 'eva.huanxiang.io';
@@ -74,25 +75,25 @@ return (el?.textContent || '').replace(/\s+/g, ' ').trim();
 /** Independent detail URL for the card (SEO + share landing page). */
 function detailPath(card: Element, section: string): string {
 const newsId = card.getAttribute('data-news-id');
-if (section === 'news' && newsId) return `/news/${newsId}/`;
+if (section === 'news' && newsId) return `/news/${slugFor('news', newsId)}/`;
 if (section === 'codex' && card.id.startsWith('cx-'))
-return `/codex/${card.id.slice(3)}/`;
+return `/codex/${slugFor('codex', card.id.slice(3))}/`;
 const keyed = card.querySelector('[data-i18n]');
 const key = keyed?.getAttribute('data-i18n') ?? '';
 if (section === 'collab') {
 const m = key.match(/^im\.([a-z]+\d+)\.t$/);
-if (m) return `/collab/${m[1]}/`;
+if (m) return `/collab/${slugFor('collab', m[1])}/`;
 }
 if (section === 'impact') {
 const m = key.match(/^im\.([a-z]+\d+)\.t$/);
-if (m) return `/impact/${m[1]}/`;
+if (m) return `/impact/${slugFor('impact', m[1])}/`;
 }
 if (section === 'scenes') {
 const m = card.innerHTML.match(/data-i18n="(sc\d+)\.src"/);
-if (m) return `/scenes/${m[1]}/`;
+if (m) return `/scenes/${slugFor('scenes', m[1])}/`;
 }
 if (section === 'people' && card.id.startsWith('p-'))
-return `/people/${card.id.slice(2)}/`;
+return `/people/${slugFor('people', card.id.slice(2))}/`;
 return `/${section}/`;
 }
 

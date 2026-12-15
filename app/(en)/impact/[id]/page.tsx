@@ -15,8 +15,8 @@ export function generateStaticParams(): { id: string }[] {
   /* Impact items plus redirect stubs for collab items that used to
      live at /impact/<id>/ before moving to /collab/<id>/. */
   const ids = new Set([
-    ...detailItems('impact').map((d) => d.id),
-    ...detailItems('collab').map((d) => d.id),
+    ...detailItems('impact').flatMap((d) => [d.slug, d.id]),
+    ...detailItems('collab').flatMap((d) => [d.slug, d.id]),
   ]);
   return [...ids].map((id) => ({ id }));
 }

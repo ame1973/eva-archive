@@ -9,7 +9,7 @@ import { detailItems } from '../../../../lib/details';
 /* Independent detail URL per shareable people item (SEO + share
    links). Locale forms live under app/[locale]/[view]/[id]. */
 export function generateStaticParams(): { id: string }[] {
-  return detailItems('people').map((d) => ({ id: d.id }));
+  return detailItems('people').flatMap((d) => [{ id: d.slug }, { id: d.id }]);
 }
 
 export const dynamicParams = false;

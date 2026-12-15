@@ -9,7 +9,7 @@ import { detailItems } from '../../../../lib/details';
 /* Independent detail URL per shareable collab item (SEO + share
    links). Locale forms live under app/[locale]/[view]/[id]. */
 export function generateStaticParams(): { id: string }[] {
-  return detailItems('collab').map((d) => ({ id: d.id }));
+  return detailItems('collab').flatMap((d) => [{ id: d.slug }, { id: d.id }]);
 }
 
 export const dynamicParams = false;

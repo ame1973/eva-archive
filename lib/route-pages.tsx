@@ -15,8 +15,9 @@ import {
   getDetail,
   type DetailSection,
 } from './details';
-import { absoluteUrl } from './seo';
+import { absoluteUrl, siteName } from './seo';
 import { DEFAULT_LANG, localizedPath, pickLang, type Lang } from './locale';
+import { slugFor } from './slugs';
 
 export const DETAIL_SECTIONS: DetailSection[] = [
   'news',
@@ -55,11 +56,55 @@ export function renderViewRoute(view: string, lang: Lang = DEFAULT_LANG) {
   );
 }
 
+export function isOldDetailId(section: DetailSection, id: string): boolean {
+  const item = getDetail(section, id);
+  return item != null && item.slug !== id;
+}
+
+export function detailRedirectMetadata(
+  section: DetailSection,
+  id: string,
+  lang: Lang = DEFAULT_LANG,
+): Metadata {
+  const item = getDetail(section, id)!;
+  const target = localizedPath(item.path, lang);
+  return {
+    title: 'EVA ARCHIVE',
+    alternates: { canonical: absoluteUrl(target) },
+    robots: { index: false, follow: true },
+    other: { refresh: `0; url=${target}` },
+  };
+}
+
+export function renderDetailRedirect(
+  section: DetailSection,
+  id: string,
+  lang: Lang = DEFAULT_LANG,
+) {
+  const item = getDetail(section, id)!;
+  const target = localizedPath(item.path, lang);
+  return (
+    <main style={{ padding: '2rem', fontFamily: 'monospace' }}>
+      <meta httpEquiv="refresh" content={`0; url=${target}`} />
+      <script
+        dangerouslySetInnerHTML={{
+          __html: `location.replace(${JSON.stringify(target)});`,
+        }}
+      />
+      <p>
+        <a href={target}>EVA ARCHIVE — {target}</a>
+      </p>
+    </main>
+  );
+}
+
 export function detailRouteMetadata(
   section: DetailSection,
   id: string,
   lang: Lang = DEFAULT_LANG,
 ): Metadata {
+  if (isOldDetailId(section, id))
+    return detailRedirectMetadata(section, id, lang);
   const item = getDetail(section, id);
   return item ? detailMetadata(item, lang) : {};
 }
@@ -69,6 +114,8 @@ export function renderDetailRoute(
   id: string,
   lang: Lang = DEFAULT_LANG,
 ) {
+  if (isOldDetailId(section, id))
+    return renderDetailRedirect(section, id, lang);
   const item = getDetail(section, id);
   if (!item) return null;
   return (
@@ -96,7 +143,7 @@ function newsItemListJsonLd(lang: Lang): object {
       '@type': 'ListItem',
       position: i + 1,
       name: pickLang(record.i18n.t, lang),
-      url: absoluteUrl(localizedPath(`/news/${record.id}/`, lang)),
+      url: absoluteUrl(localizedPath(`/news/${slugFor('news', record.id)}/`, lang)),
     })),
   };
 }
@@ -105,16 +152,20 @@ export function newsRouteMetadata(
   page: string,
   lang: Lang = DEFAULT_LANG,
 ): Metadata {
+  if (isOldDetailId('news', page))
+    return detailRedirectMetadata('news', page, lang);
   const item = getDetail('news', page);
   if (item) return detailMetadata(item, lang);
   /* Pagination canonicalises to the news listing in each language. */
   const base = pageMetadata('news', '/news/', lang);
   return page === '1'
     ? base
-    : { ...base, title: `Latest News (page ${page}) | EVA Archive` };
+    : { ...base, title: `Latest News (page ${page}) | ${siteName(lang)}` };
 }
 
 export function renderNewsRoute(page: string, lang: Lang = DEFAULT_LANG) {
+  if (isOldDetailId('news', page))
+    return renderDetailRedirect('news', page, lang);
   const item = getDetail('news', page);
   if (item) return renderDetailRoute('news', page, lang);
   const pageNumber = Number(page);
@@ -148,9 +199,9 @@ export function collabRedirectMetadata(
   id: string,
   lang: Lang = DEFAULT_LANG,
 ): Metadata {
-  const target = localizedPath(`/collab/${id}/`, lang);
+  const target = localizedPath(`/collab/${slugFor('collab', id)}/`, lang);
   return {
-    title: 'EVA ARCHIVE',
+    title: siteName(lang),
     alternates: { canonical: absoluteUrl(target) },
     robots: { index: false, follow: true },
     other: { refresh: `0; url=${target}` },
@@ -161,7 +212,7 @@ export function renderCollabRedirect(
   id: string,
   lang: Lang = DEFAULT_LANG,
 ) {
-  const target = localizedPath(`/collab/${id}/`, lang);
+  const target = localizedPath(`/collab/${slugFor('collab', id)}/`, lang);
   return (
     <main style={{ padding: '2rem', fontFamily: 'monospace' }}>
       <meta httpEquiv="refresh" content={`0; url=${target}`} />
@@ -171,7 +222,7 @@ export function renderCollabRedirect(
         }}
       />
       <p>
-        <a href={target}>EVA ARCHIVE — {target}</a>
+        <a href={target}>{siteName(lang)} — {target}</a>
       </p>
     </main>
   );

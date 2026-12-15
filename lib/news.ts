@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { LocalizedText } from './i18n';
 import newsSearchIdx from '../data/news-search-idx.json';
+import { slugFor } from './slugs';
 
 /**
  * Latest-news records, one JSON file per item: data/news/<id>.json.
@@ -121,7 +122,7 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
   out.push(
     full
       ? `        <h3><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></h3>`
-      : `        <h3><a class="cardtitlelink" href="/news/${esc(rid)}/"><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></a></h3>`,
+      : `        <h3><a class="cardtitlelink" href="/news/${slugFor('news', rid)}/"><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></a></h3>`,
   );
   if (full) {
     /* Detail page: article-form full text (headed sections). */
