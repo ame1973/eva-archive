@@ -48,6 +48,7 @@ const news = defineCollection({
     id: z.string().min(1),
     /* News always carries a full publish date. */
     publishedAt: isoDate,
+    releaseAt: isoDate.nullable().optional(),
     publishedStatus,
     eventPeriod,
     sources,
@@ -64,6 +65,16 @@ const news = defineCollection({
     regions: z.array(z.string()),
     search: z.string(),
     image: z.string().nullable(),
+    images: z
+      .array(z.object({ src: z.string(), altKey: z.string() }))
+      .optional(),
+    coverage: z
+      .object({
+        sourceImages: z.number().int(),
+        detailsChecked: z.boolean(),
+        imagesOmitted: z.string().optional(),
+      })
+      .optional(),
     link: z.string(),
     source: z.string(),
     i18n: z
@@ -86,6 +97,7 @@ const collab = defineCollection({
     id: z.string().min(1),
     /* Collab publish date may be partial or unconfirmed (null). */
     publishedAt: partialDate.nullable(),
+    releaseAt: isoDate.nullable().optional(),
     publishedStatus,
     eventPeriod,
     category: z.enum([

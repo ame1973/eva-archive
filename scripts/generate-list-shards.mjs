@@ -142,12 +142,12 @@ function newsItem(r, li) {
         : r.image
       : null,
     publishedAt: r.publishedAt,
+    releaseAt: r.releaseAt ?? null,
     eventPeriod: r.eventPeriod ?? null,
     publishedStatus: r.publishedStatus,
-    dateUnconfirmedLabel: label('date.unconfirmed', li),    title: pick(r.i18n.t, li),
+    title: pick(r.i18n.t, li),
     short: pick(r.i18n.short, li),
-    points,
-  };
+    points,  };
 }
 
 /* ---------------- collab ---------------- */
@@ -165,6 +165,7 @@ function collabItem(r, li) {
     searchIdx: r.searchIdx ?? null,
     unconfirmed: Boolean(r.unconfirmed),
     publishedAt: r.publishedAt ?? null,
+    releaseAt: r.releaseAt ?? null,
     publishedStatus: r.publishedStatus,
     eventPeriod: r.eventPeriod ?? null,
     title: pick(r.i18n.t, li) || r.titleFallback || '',
@@ -234,6 +235,7 @@ for (const [li, lang] of LANGS.entries()) {
       date: {
         published: label('date.published', li),
         provisional: label('date.provisional', li),
+        release: label('date.release', li),
         period: label('date.period', li),
         unconfirmed: label('date.unconfirmed', li),
       },
@@ -285,6 +287,7 @@ for (const [li, lang] of LANGS.entries()) {
       date: {
         published: label('date.published', li),
         provisional: label('date.provisional', li),
+        release: label('date.release', li),
         period: label('date.period', li),
         unconfirmed: label('date.unconfirmed', li),
       },

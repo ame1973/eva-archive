@@ -8,9 +8,10 @@ import { dateLineHtml, type EventPeriod, type PublishedStatus, type SourceRef } 
  * news (data/news + lib/news.ts). Adding a collaboration = add one
  * such file only (fields: id, category, order, regions, search,
  * searchIdx, unconfirmed, titleFallback, images, sources,
- * publishedAt, eventPeriod — publishedAt is the earliest source
- * publication date shown on cards, eventPeriod the collaboration
- * period shown separately, never conflated (lib/dates.ts);
+ * publishedAt, releaseAt?, eventPeriod — publishedAt is the
+ * earliest source publication date shown on cards, releaseAt the
+ * single-day release date and eventPeriod the collaboration
+ * period, each shown separately, never conflated (lib/dates.ts);
  * i18n{t,o,s,p,alt,alt2?}; s = short list description, p = article-
  * form detail text, o = related brand/organisation). Cards and
  * im.<id>.* dictionary strings are derived at build time.
@@ -40,6 +41,9 @@ export interface CollabRecord {
   /** Earliest source publication date; null = unconfirmed. */
   publishedAt: string | null;
   publishedStatus: PublishedStatus;
+  /** Single-day release date (YYYY-MM-DD), when confirmed;
+   *  absent/null otherwise. */
+  releaseAt?: string | null;
   /** Collaboration period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;
   /** One legacy card carries an extra closing tag; preserved so
@@ -120,9 +124,13 @@ function esc(x: unknown): string {
  *  list page, shown on the detail page): shipping it in every
  *  list card was most of the list page's weight. */
 export function collabCardHtml(r: CollabRecord, full = false): string {
-  const strips = [...new Set(r.images.map((im) => im.strip))].sort(
+  /* List cards show only the first image strip; the detail page
+     shows every strip (additional source images live there, like
+     the news gallery — keeps list pages light). */
+  const allStrips = [...new Set(r.images.map((im) => im.strip))].sort(
     (a, b) => a - b,
   );
+  const strips = full ? allStrips : allStrips.slice(0, 1);
   const imgHtml = strips
     .map(
       (si) =>
@@ -159,9 +167,9 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     (full
       ? `<div class="fulldesc articlebody"><span data-i18n="im.${r.id}.p"></span></div>`
       : '') +
-    /* Sources show on detail pages only, never list cards. */
-    (full
-      ? '<div class="offlinks">' +
+    /* Sources show on the detail page only, never on list cards
+       (Huan, 2026-12-16). */
+    (full && r.sources.length      ? '<div class="offlinks">' +
         r.sources
           .map(
             (s) =>

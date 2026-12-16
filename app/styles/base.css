@@ -779,6 +779,11 @@ img{height:auto}
 .newscard{display:flex;flex-direction:column;min-width:0}
 .newscard[hidden]{display:none!important}
 .newscard figure.cardimg img{aspect-ratio:16/8;object-fit:cover;object-position:center 28%;width:100%}
+.newsgallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 4px}
+@media(max-width:700px){.newsgallery{grid-template-columns:repeat(2,1fr)}}
+.newsgallery figure{margin:0}
+.newsgallery img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#111;border:1px solid var(--line)}
+.newsgallery figcaption{font-size:12.5px;color:var(--mut);line-height:1.5;margin-top:4px}
 .newscard .newsbody{flex:1}
 .newsmeta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px}
 .newspts{margin:0 0 14px;padding-left:18px;display:grid;gap:4px;font-size:14px;line-height:1.55;color:var(--ink-2,var(--ink))}
@@ -1019,9 +1024,11 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 .gnode.sel rect{stroke:var(--red);stroke-width:3.5}
 .gnode.dim{opacity:.55}
 .gring{fill:none;stroke:#574e38;stroke-width:1.2;stroke-dasharray:2 5;opacity:.85;pointer-events:none}
+.gsector{fill-opacity:.055;stroke-opacity:.25;stroke-width:1;stroke-dasharray:3 6;pointer-events:none}
+.gseclab{font-size:13px;font-weight:700;letter-spacing:.18em;text-anchor:middle;dominant-baseline:central;opacity:.75;pointer-events:none}
 .gedge path{fill:none;stroke:#5c574c;stroke-width:1.3;opacity:.5;pointer-events:none}
 .glabel{pointer-events:none}
-.gedge.dim{opacity:.07}
+.gedge.dim{opacity:0}
 .gedge.hot path{stroke:var(--red);stroke-width:2.4;opacity:1}
 .gedge .elabel{display:none;pointer-events:none}
 .gedge.hot .elabel{display:block}

@@ -506,6 +506,19 @@ for (const lang of LANGS) {
       'related cross-link rendering present (no related data yet)',
     );
   }
+  /* releaseAt: single-day release date, separate from
+     publishedAt and eventPeriod, shown in the dateline. */
+  ok(
+    newsManifest.labels.date?.release,
+    'manifest carries release-date label',
+  );
+  const withRelease = block0.find((item) => item.releaseAt);
+  if (withRelease) {
+    ok(
+      /^\d{4}-\d{2}-\d{2}$/.test(withRelease.releaseAt),
+      'shard releaseAt is a full date',
+    );
+  }
   const zhDetail = read(`zh-Hant/news/${newsSlug}/index.html`);
   ok(
     zhDetail.includes('發佈日期') || zhDetail.includes('发布日期'),

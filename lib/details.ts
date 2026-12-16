@@ -24,7 +24,7 @@ import pageMeta from '../data/page-meta.json';
 import codexHtml from '../content/pages/codex';
 import impactHtml from '../content/pages/impact';
 import collab, { collabCardHtml } from './collab';
-import { impactDateMeta, injectImpactDates } from './impact';
+import { impactDateMeta, impactDetailCardHtml } from './impact';
 import scenesHtml from '../content/pages/scenes';
 import peopleHtml from '../content/pages/people';
 import homeStory from '../data/i18n/home-story.json';
@@ -214,7 +214,7 @@ function impactItems(): DetailItem[] {
         publishedAt: impactDateMeta(id).publishedAt ?? undefined,
         eventPeriod: impactDateMeta(id).eventPeriod,
         related: impactDateMeta(id).related,
-        html: injectImpactDates(card, { detailId: id }),
+        html: impactDetailCardHtml(card, id),
       },
     ];
   });
