@@ -66,9 +66,17 @@ export const GET: APIRoute = ({ params }) => {
     'var tops=' + JSON.stringify(tops) + ';' +
     'var foot=' + JSON.stringify(shellFootHtml(lang, BUILD_TIME)) + ';' +
     'var side=' + JSON.stringify(side) + ';' +
-    'var font=document.createElement("link");' +
-    'font.rel="stylesheet";font.href=' + JSON.stringify(FONT_HREF[lang]) + ';' +
-    'document.head.appendChild(font);' +
+    /* Font stylesheet plus the non-SEO head links slim pages omit
+       (icons, manifest, theme colour): injected before <main> is
+       parsed, so PWA/install and browser-chrome behaviour match
+       the server-rendered view pages. */
+    'var headLinks=[["stylesheet",' + JSON.stringify(FONT_HREF[lang]) + '],' +
+    '["icon","/favicon.ico"],["apple-touch-icon","/apple-touch-icon.png"],' +
+    '["manifest","/manifest.webmanifest"]];' +
+    'headLinks.forEach(function(pair){var link=document.createElement("link");' +
+    'link.rel=pair[0];link.href=pair[1];document.head.appendChild(link);});' +
+    'var theme=document.createElement("meta");theme.name="theme-color";' +
+    'theme.content="#050505";document.head.appendChild(theme);' +
     'var view=(document.currentScript&&document.currentScript.dataset.view)||"home";' +
     'document.body.insertAdjacentHTML("afterbegin",tops[view]||tops.home);' +
     'window.__evaShell={side:side,foot:function(){' +

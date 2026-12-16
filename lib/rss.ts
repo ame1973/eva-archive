@@ -93,19 +93,23 @@ export function buildFeed(lang: Lang, archive = false): string {
     })
     .join('\n');
 
-  return `<?xml version="1.0" encoding="UTF-8"?>
+  /* No indentation: the archive feed repeats the item template
+     for every detail page in every language, so pretty-printing
+     whitespace alone was over a megabyte of dist. */
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
-  <channel>
-    <title>${esc(SITE_NAMES[lang])}</title>
-    <link>${esc(home)}</link>
-    <description>${esc(DESCRIPTIONS[lang])}</description>
-    <language>${esc(lang)}</language>
-    <lastBuildDate>${lastBuild}</lastBuildDate>
-    <atom:link href="${esc(self)}" rel="self" type="application/rss+xml" />
+<channel>
+<title>${esc(SITE_NAMES[lang])}</title>
+<link>${esc(home)}</link>
+<description>${esc(DESCRIPTIONS[lang])}</description>
+<language>${esc(lang)}</language>
+<lastBuildDate>${lastBuild}</lastBuildDate>
+<atom:link href="${esc(self)}" rel="self" type="application/rss+xml" />
 ${itemXml}
-  </channel>
+</channel>
 </rss>
 `;
+  return xml.replace(/\n +</g, '<');
 }
 
 export function feedResponse(lang: Lang, archive = false): Response {
