@@ -78,6 +78,29 @@ for (const {file,id,r} of records('collab')) {
 }
 const impactMeta = read(path.join(root,'data','impact-meta.json'));
 for (const [id, r] of Object.entries(impactMeta)) checkDates(`data/impact-meta.json#${id}`, r, { requirePublished: false });
+/* Cross-links: related entries are "section:id" or a bare
+   same-section id, and must point at a real record (split
+   sessions/regions/phases are separate, cross-linked records). */
+const recordIds = {
+  news: new Set(records('news').map(({id}) => id)),
+  collab: new Set(records('collab').map(({id}) => id)),
+  impact: new Set(Object.keys(impactMeta)),
+};
+function checkRelated(file, section, r) {
+  if (r.related == null) return;
+  if (!Array.isArray(r.related)) { errors.push(`${file}: related must be an array`); return; }
+  for (const entry of r.related) {
+    const [sec, id] = String(entry).includes(':')
+      ? String(entry).split(/:(.+)/).filter(Boolean)
+      : [section, entry];
+    if (!recordIds[sec]?.has(id))
+      errors.push(`${file}: related target ${entry} not found`);
+  }
+}
+for (const {file,r} of records('news')) checkRelated(file, 'news', r);
+for (const {file,r} of records('collab')) checkRelated(file, 'collab', r);
+for (const [id, r] of Object.entries(impactMeta))
+  checkRelated(`data/impact-meta.json#${id}`, 'impact', r);
 const slugs = read(path.join(root,'data','slugs.json'));
 for (const [section, map] of Object.entries(slugs)) {
   const seen = new Map();

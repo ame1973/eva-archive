@@ -56,6 +56,10 @@ export interface DetailItem {
    *  The event period is separate and never used here. */
   publishedAt?: string;
   eventPeriod?: EventPeriod | null;
+  /** Cross-links to related records ("section:id" or same-section id):
+   *  different sessions/regions/phases are separate records linked
+   *  to each other, never merged into one card. */
+  related?: string[];
   html: string;
 }
 
@@ -157,7 +161,9 @@ function newsItem(r: NewsRecord): DetailItem {
         : r.image
       : null,
     publishedAt: publishedAtOf(r),
-    eventPeriod: r.eventPeriod,    html: newsCardHtml(r, true),
+    eventPeriod: r.eventPeriod,
+    related: r.related,
+    html: newsCardHtml(r, true),
   };
 }
 
@@ -207,7 +213,8 @@ function impactItems(): DetailItem[] {
         image: firstImage(card),
         publishedAt: impactDateMeta(id).publishedAt ?? undefined,
         eventPeriod: impactDateMeta(id).eventPeriod,
-        html: injectImpactDates(card),
+        related: impactDateMeta(id).related,
+        html: injectImpactDates(card, { detailId: id }),
       },
     ];
   });
@@ -224,6 +231,7 @@ function collabItems(): DetailItem[] {
     image: r.images[0]?.src ?? null,
     publishedAt: r.publishedAt ?? undefined,
     eventPeriod: r.eventPeriod,
+    related: r.related,
     html: collabCardHtml(r, true),
   }));
 }
@@ -638,6 +646,32 @@ function detailSidebarHtml(item: DetailItem, lang: Lang): string {
  *  ones). The data-detail-* attributes carry eight-language
  *  title/description/image so the shell can localise document meta
  *  on language switch. */
+/** Cross-links between related records (split sessions/regions/
+ *  phases stay separate records and link to each other). Entries
+ *  are "section:id" or a bare id in the same section; unknown
+ *  targets are skipped rather than linking nowhere. */
+function relatedLinksHtml(item: DetailItem, lang: Lang): string {
+  if (!item.related?.length) return '';
+  const all = detailItems();
+  const links = item.related.flatMap((entry) => {
+    const [section, id] = entry.includes(':')
+      ? entry.split(/:(.+)/).filter(Boolean)
+      : [item.section, entry];
+    const target = all.find((d) => d.section === section && d.id === id);
+    if (!target || target === item) return [];
+    const title = stripTags(pickLang(target.titles, lang)) || target.id;
+    return [
+      `<li><a href="${localizedPath(target.path, lang)}">${escAttr(title)}</a></li>`,
+    ];
+  });
+  if (!links.length) return '';
+  return (
+    `<nav class="relatedlinks" aria-label="${escAttr(pickLang(SIDE_LABELS.related, lang))}">` +
+    `<h2>${escAttr(pickLang(SIDE_LABELS.related, lang))}</h2>` +
+    `<ul>${links.join('')}</ul></nav>`
+  );
+}
+
 export function detailPageHtml(
   item: DetailItem,
   lang: Lang = DEFAULT_LANG,
@@ -650,7 +684,7 @@ export function detailPageHtml(
       `data-detail-titles="${titles}" data-detail-descs="${descs}" data-detail-image="${img}">` +
       `<div class="wrap">` +
       `<p class="detailback"><a class="offbtn" href="/${item.section}/">← ${siteName(lang)}</a></p>` +
-      `<div class="detailgrid"><div class="detailcard">${item.html}</div>` +
+      `<div class="detailgrid"><div class="detailcard">${item.html}${relatedLinksHtml(item, lang)}</div>` +
       detailSidebarHtml(item, lang) +
       `</div>` +
       `</div></section>`,
