@@ -5,7 +5,9 @@ import { absoluteLanguageAlternates, absoluteUrl, routePath } from '../lib/seo';
 import { detailItems } from '../lib/details';
 import { LANGS, localizedPath } from '../lib/locale';
 
-/* Static export: emitted as out/sitemap.xml at build time.
+/* Static export: shards are emitted as out/sitemap/<id>.xml at
+   build time; scripts/generate-sitemap-index.mjs then writes the
+   index at out/sitemap.xml (Next does not emit one itself).
    Every view and detail page is listed once per language (English
    unprefixed, the rest locale-prefixed), each entry carrying
    hreflang alternates for all eight languages plus x-default.

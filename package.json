@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/generate-redirects.mjs",
+    "build": "next build && node scripts/generate-redirects.mjs && node scripts/generate-sitemap-index.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "prebuild": "node scripts/generate-bookmarks.mjs && node scripts/generate-news-dict.mjs && node scripts/generate-runtime-dict.mjs && node scripts/generate-search-shards.mjs && node scripts/generate-list-shards.mjs",
