@@ -989,7 +989,7 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 .footnav a.footrss svg{width:16px;height:16px;flex:none}
 .footnav a.footrss:hover{border-color:var(--acc);background:#1a1206}
 
-/* 人物關係圖：藥丸節點＋只顯示選中人物嘅關係標籤（底板防遮蓋） */
+/* 人物關係圖：同心圓環佈局（真嗣中心、主要內環、配角外環）＋藥丸節點＋只顯示選中人物嘅關係標籤（底板防遮蓋） */
 .graphlayout{display:grid;gap:16px;align-items:start;margin:6px 0 22px}
 @media(min-width:981px){.graphlayout{grid-template-columns:1.55fr 1fr}
   .graphlayout .ginfo{position:sticky;top:132px}}
@@ -1016,11 +1016,12 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 .gnode:hover rect{stroke:var(--amber)}
 .gnode:focus-visible rect{stroke:var(--acc2);stroke-width:3}
 .gnode.sel rect{stroke:var(--red);stroke-width:3.5}
-.gnode.dim{opacity:.3}
-.gedge line{stroke:#5c574c;stroke-width:1.6;opacity:.8;pointer-events:none}
+.gnode.dim{opacity:.55}
+.gring{fill:none;stroke:#574e38;stroke-width:1.2;stroke-dasharray:2 5;opacity:.85;pointer-events:none}
+.gedge path{fill:none;stroke:#5c574c;stroke-width:1.3;opacity:.5;pointer-events:none}
 .glabel{pointer-events:none}
-.gedge.dim{opacity:.16}
-.gedge.hot line{stroke:var(--red);stroke-width:2.6;opacity:1}
+.gedge.dim{opacity:.07}
+.gedge.hot path{stroke:var(--red);stroke-width:2.4;opacity:1}
 .gedge .elabel{display:none;pointer-events:none}
 .gedge.hot .elabel{display:block}
 .gedge .elabel rect{fill:#171006;stroke:var(--acc-dim);stroke-width:1}

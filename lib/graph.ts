@@ -2,8 +2,11 @@
  * Character relationship graph — all 21 profiled characters (main cast
  * solid pills, supporting cast dashed, smaller). Node pills auto-size
  * to label length; relation labels show only for the selected
- * character, on a backing plate; wide containers use the horizontal
- * layout, narrow (mobile) vertical.
+ * character, on a backing plate. Layout is concentric rings around
+ * Shinji: main cast on the inner ring, supporting cast on the outer
+ * ring, evenly spaced by affinity sector, over faint guide ellipses.
+ * Non-spoke edges curve toward the centre so chords stay separable;
+ * unselected edges fade right back.
  * Interactive: drag background to pan, pinch / ctrl-wheel / buttons /
  * double-click to zoom, drag a node to rearrange it (edges follow),
  * toggle between all characters and the main cast. Selecting a name
@@ -19,8 +22,10 @@ import { registerExtraDict, type Dict } from './i18n';
 registerExtraDict(graphDict as unknown as Dict);
 
 interface GraphNode {
-  w: [number, number];
-  n: [number, number];
+  /** 0 = centre (Shinji), 1 = main cast, 2 = supporting cast. */
+  ring: 0 | 1 | 2;
+  /** Degrees, 0 = right, -90 = top. Evenly spaced within each ring. */
+  angle: number;
   label: string;
   main?: boolean;
   /** Main-cast node: stays visible in the main-only view. */
@@ -30,40 +35,54 @@ interface GraphNode {
 }
 
 const NODES: Record<string, GraphNode> = {
-  keel: { w: [540, 56], n: [320, 52], label: 'gr.keel.label', person: 'p-keel', desc: 'gr.keel.desc' },
-  yui: { w: [300, 152], n: [150, 140], label: 'gr.yui.label', core: true, person: 'p-yui', desc: 'gr.yui.desc' },
-  gendo: { w: [540, 152], n: [320, 140], label: 'gr.gendo.label', core: true, person: 'p-gendo', desc: 'gr.gendo.desc' },
-  fuyutsuki: { w: [780, 152], n: [490, 140], label: 'gr.fuyutsuki.label', person: 'p-fuyutsuki', desc: 'gr.fuyutsuki.desc' },
-  kaji: { w: [128, 272], n: [110, 240], label: 'gr.kaji.label', core: true, person: 'p-kaji', desc: 'gr.kaji.desc' },
-  ritsuko: { w: [300, 272], n: [250, 240], label: 'gr.ritsuko.label', core: true, person: 'p-ritsuko', desc: 'gr.ritsuko.desc' },
-  rei: { w: [780, 272], n: [430, 240], label: 'gr.rei.label', core: true, person: 'p-rei', desc: 'gr.rei.desc' },
-  kaworu: { w: [952, 272], n: [560, 240], label: 'gr.kaworu.label', core: true, person: 'p-kaworu', desc: 'gr.kaworu.desc' },
-  misato: { w: [128, 452], n: [110, 380], label: 'gr.misato.label', core: true, person: 'p-misato', desc: 'gr.misato.desc' },
-  shinji: { w: [540, 452], n: [320, 380], label: 'gr.shinji.label', main: true, core: true, person: 'p-shinji', desc: 'gr.shinji.desc' },
-  mari: { w: [720, 560], n: [430, 470], label: 'gr.mari.label', core: true, person: 'p-mari', desc: 'gr.mari.desc' },
-  asuka: { w: [940, 360], n: [540, 360], label: 'gr.asuka.label', core: true, person: 'p-asuka', desc: 'gr.asuka.desc' },
-  penpen: { w: [128, 612], n: [100, 520], label: 'gr.penpen.label', person: 'p-penpen', desc: 'gr.penpen.desc' },
-  toji: { w: [320, 612], n: [230, 540], label: 'gr.toji.label', person: 'p-toji', desc: 'gr.toji.desc' },
-  kensuke: { w: [500, 652], n: [360, 600], label: 'gr.kensuke.label', person: 'p-kensuke', desc: 'gr.kensuke.desc' },
-  aoba: { w: [170, 764], n: [110, 700], label: 'gr.aoba.label', person: 'p-aoba', desc: 'gr.aoba.desc' },
-  sakura: { w: [320, 756], n: [260, 800], label: 'gr.sakura.label', person: 'p-sakura', desc: 'gr.sakura.desc' },
-  midori: { w: [660, 652], n: [400, 800], label: 'gr.midori.label', person: 'p-midori', desc: 'gr.midori.desc' },
-  sumire: { w: [860, 640], n: [540, 800], label: 'gr.sumire.label', person: 'p-sumire', desc: 'gr.sumire.desc' },
-  tama: { w: [968, 540], n: [340, 920], label: 'gr.tama.label', person: 'p-tama', desc: 'gr.tama.desc' },
-  takao: { w: [968, 724], n: [500, 920], label: 'gr.takao.label', person: 'p-takao', desc: 'gr.takao.desc' },
+  keel: { ring: 2, angle: -90, label: 'gr.keel.label', person: 'p-keel', desc: 'gr.keel.desc' },
+  yui: { ring: 1, angle: -130, label: 'gr.yui.label', core: true, person: 'p-yui', desc: 'gr.yui.desc' },
+  gendo: { ring: 1, angle: -90, label: 'gr.gendo.label', core: true, person: 'p-gendo', desc: 'gr.gendo.desc' },
+  fuyutsuki: { ring: 2, angle: -122.7, label: 'gr.fuyutsuki.label', person: 'p-fuyutsuki', desc: 'gr.fuyutsuki.desc' },
+  kaji: { ring: 1, angle: 150, label: 'gr.kaji.label', core: true, person: 'p-kaji', desc: 'gr.kaji.desc' },
+  ritsuko: { ring: 1, angle: -170, label: 'gr.ritsuko.label', core: true, person: 'p-ritsuko', desc: 'gr.ritsuko.desc' },
+  rei: { ring: 1, angle: -50, label: 'gr.rei.label', core: true, person: 'p-rei', desc: 'gr.rei.desc' },
+  kaworu: { ring: 1, angle: 70, label: 'gr.kaworu.label', core: true, person: 'p-kaworu', desc: 'gr.kaworu.desc' },
+  misato: { ring: 1, angle: 110, label: 'gr.misato.label', core: true, person: 'p-misato', desc: 'gr.misato.desc' },
+  shinji: { ring: 0, angle: 0, label: 'gr.shinji.label', main: true, core: true, person: 'p-shinji', desc: 'gr.shinji.desc' },
+  mari: { ring: 1, angle: 30, label: 'gr.mari.label', core: true, person: 'p-mari', desc: 'gr.mari.desc' },
+  asuka: { ring: 1, angle: -10, label: 'gr.asuka.label', core: true, person: 'p-asuka', desc: 'gr.asuka.desc' },
+  penpen: { ring: 2, angle: 171.8, label: 'gr.penpen.label', person: 'p-penpen', desc: 'gr.penpen.desc' },
+  toji: { ring: 2, angle: -57.3, label: 'gr.toji.label', person: 'p-toji', desc: 'gr.toji.desc' },
+  kensuke: { ring: 2, angle: -24.5, label: 'gr.kensuke.label', person: 'p-kensuke', desc: 'gr.kensuke.desc' },
+  aoba: { ring: 2, angle: -155.5, label: 'gr.aoba.label', person: 'p-aoba', desc: 'gr.aoba.desc' },
+  sakura: { ring: 2, angle: 8.2, label: 'gr.sakura.label', person: 'p-sakura', desc: 'gr.sakura.desc' },
+  midori: { ring: 2, angle: 40.9, label: 'gr.midori.label', person: 'p-midori', desc: 'gr.midori.desc' },
+  sumire: { ring: 2, angle: 73.6, label: 'gr.sumire.label', person: 'p-sumire', desc: 'gr.sumire.desc' },
+  tama: { ring: 2, angle: 106.4, label: 'gr.tama.label', person: 'p-tama', desc: 'gr.tama.desc' },
+  takao: { ring: 2, angle: 139.1, label: 'gr.takao.label', person: 'p-takao', desc: 'gr.takao.desc' },
 };
+
+/* Ring geometry per mode: centre + [rx, ry] for rings 0/1/2. */
+const LAYOUT = {
+  w: { cx: 540, cy: 420, rings: [[0, 0], [265, 210], [435, 350]] },
+  n: { cx: 320, cy: 490, rings: [[0, 0], [180, 235], [260, 395]] },
+} as const;
+
+function nodePos(id: string, mode: 'w' | 'n'): [number, number] {
+  const n = NODES[id];
+  const L = LAYOUT[mode];
+  const [rx, ry] = L.rings[n.ring];
+  const rad = (n.angle * Math.PI) / 180;
+  return [L.cx + rx * Math.cos(rad), L.cy + ry * Math.sin(rad)];
+}
 
 /* [a, b, label key, position t along the line (default .5), offset side] */
 const EDGES: [string, string, string, number, number][] = [
-  ['shinji', 'gendo', 'gr.e1', 0.5, 1], ['shinji', 'yui', 'gr.e2', 0.45, -1], ['shinji', 'rei', 'gr.e3', 0.4, 1],
+  ['shinji', 'gendo', 'gr.e1', 0.5, 1], ['shinji', 'yui', 'gr.e2', 0.45, -1], ['shinji', 'rei', 'gr.e3', 0.35, 1],
   ['shinji', 'asuka', 'gr.e4', 0.55, -1], ['shinji', 'kaworu', 'gr.e5', 0.62, 1], ['shinji', 'misato', 'gr.e6', 0.5, -1],
   ['shinji', 'mari', 'gr.e7', 0.42, 1], ['gendo', 'yui', 'gr.e8', 0.5, -1], ['gendo', 'rei', 'gr.e9', 0.5, 1],
   ['gendo', 'ritsuko', 'gr.e10', 0.42, -1], ['yui', 'rei', 'gr.e11', 0.5, -1], ['yui', 'mari', 'gr.e12', 0.34, 1],
   ['asuka', 'kaji', 'gr.e13', 0.5, 1], ['misato', 'kaji', 'gr.e14', 0.5, -1], ['misato', 'ritsuko', 'gr.e15', 0.5, -1],
   ['misato', 'asuka', 'gr.e16', 0.4, 1], ['mari', 'asuka', 'gr.e17', 0.5, 1], ['rei', 'asuka', 'gr.e18', 0.5, 1],
   ['fuyutsuki', 'gendo', 'gr.e19', 0.5, -1], ['fuyutsuki', 'yui', 'gr.e20', 0.5, -1],
-  ['fuyutsuki', 'shinji', 'gr.e21', 0.35, 1], ['keel', 'gendo', 'gr.e22', 0.5, 1],
-  ['keel', 'kaworu', 'gr.e23', 0.42, 1], ['toji', 'shinji', 'gr.e24', 0.36, -1],
+  ['fuyutsuki', 'shinji', 'gr.e21', 0.6, 1], ['keel', 'gendo', 'gr.e22', 0.5, 1],
+  ['keel', 'kaworu', 'gr.e23', 0.42, 1], ['toji', 'shinji', 'gr.e24', 0.6, -1],
   ['toji', 'kensuke', 'gr.e25', 0.5, 1], ['toji', 'sakura', 'gr.e26', 0.5, -1],
   ['kensuke', 'shinji', 'gr.e27', 0.38, 1], ['kensuke', 'asuka', 'gr.e28', 0.5, -1],
   ['sakura', 'shinji', 'gr.e29', 0.35, -1], ['sakura', 'midori', 'gr.e30', 0.5, 1],
@@ -117,7 +136,7 @@ function wrapLabel(str: string, maxW: number, fs: number): string[] {
 interface Geom { nw: number; nh: number; cx: number; cy: number }
 interface EdgeEls {
   line: SVGGElement;
-  lineEl: SVGLineElement;
+  lineEl: SVGPathElement;
   label: SVGGElement;
   labelRect: SVGRectElement;
   labelTexts: SVGTextElement[];
@@ -233,7 +252,7 @@ export function initGraph(): () => void {
   function resetView(): void {
     /* Restore the designed layout as well as the framing. */
     Object.keys(NODES).forEach((id) => {
-      const p = NODES[id][graphMode || 'w'];
+      const p = nodePos(id, graphMode || 'w');
       if (geom[id]) { geom[id].cx = p[0]; geom[id].cy = p[1]; }
     });
     layoutGraph();
@@ -367,17 +386,35 @@ export function initGraph(): () => void {
       const uy = dy / len;
       const da = pillEdgeDist(ga, ux, uy);
       const db = pillEdgeDist(gb, -ux, -uy);
-      ed.lineEl.setAttribute('x1', String(ga.cx + ux * da));
-      ed.lineEl.setAttribute('y1', String(ga.cy + uy * da));
-      ed.lineEl.setAttribute('x2', String(gb.cx - ux * db));
-      ed.lineEl.setAttribute('y2', String(gb.cy - uy * db));
+      const ax = ga.cx + ux * da;
+      const ay = ga.cy + uy * da;
+      const bx = gb.cx - ux * db;
+      const by = gb.cy - uy * db;
+      /* Spokes from the centre stay straight; chords bow toward the
+         centre so overlapping lines separate instead of stacking. */
+      const spoke = ed.a === 'shinji' || ed.b === 'shinji';
+      const pull = spoke ? 0 : 0.22;
+      const cxp = (ax + bx) / 2 + (W / 2 - (ax + bx) / 2) * pull;
+      const cyp = (ay + by) / 2 + (H / 2 - (ay + by) / 2) * pull;
+      ed.lineEl.setAttribute(
+        'd',
+        'M ' + ax + ' ' + ay + ' Q ' + cxp + ' ' + cyp + ' ' + bx + ' ' + by,
+      );
       const lw = Number(ed.labelRect.getAttribute('width'));
       const lh = Number(ed.labelRect.getAttribute('height'));
-      let mx = ga.cx + dx * ed.tt;
-      let my = ga.cy + dy * ed.tt;
+      const tt = ed.tt;
+      const mt = 1 - tt;
+      let mx = mt * mt * ax + 2 * mt * tt * cxp + tt * tt * bx;
+      let my = mt * mt * ay + 2 * mt * tt * cyp + tt * tt * by;
+      /* Tangent of the quadratic at tt, for the label offset side. */
+      let txv = 2 * mt * (cxp - ax) + 2 * tt * (bx - cxp);
+      let tyv = 2 * mt * (cyp - ay) + 2 * tt * (by - cyp);
+      const tlen = Math.hypot(txv, tyv) || 1;
+      txv /= tlen;
+      tyv /= tlen;
       const off = ed.side * (lh / 2 + 7);
-      mx += -uy * off;
-      my += ux * off;
+      mx += -tyv * off;
+      my += txv * off;
       mx = Math.max(lw / 2 + 3, Math.min(W - lw / 2 - 3, mx));
       my = Math.max(lh / 2 + 3, Math.min(H - lh / 2 - 3, my));
       ed.labelRect.setAttribute('x', String(mx - lw / 2));
@@ -411,6 +448,16 @@ export function initGraph(): () => void {
     nodesLayer.setAttribute('class', 'glayer-nodes');
     const labelsLayer = document.createElementNS(NS, 'g');
     labelsLayer.setAttribute('class', 'glayer-labels');
+    const L = LAYOUT[graphMode!];
+    [1, 2].forEach((ring) => {
+      const guide = document.createElementNS(NS, 'ellipse');
+      guide.setAttribute('class', 'gring');
+      guide.setAttribute('cx', String(L.cx));
+      guide.setAttribute('cy', String(L.cy));
+      guide.setAttribute('rx', String(L.rings[ring][0]));
+      guide.setAttribute('ry', String(L.rings[ring][1]));
+      viewport!.appendChild(guide);
+    });
     viewport.appendChild(edgesLayer);
     viewport.appendChild(nodesLayer);
     viewport.appendChild(labelsLayer);
@@ -420,7 +467,7 @@ export function initGraph(): () => void {
     geom = {};
     Object.keys(NODES).forEach((id) => {
       const n = NODES[id];
-      const p = n[graphMode!];
+      const p = nodePos(id, graphMode!);
       const fs = n.core ? 15 : 13.5;
       let nw = Math.max(n.core ? 60 : 54, estTextW(t(n.label), fs) + (n.core ? 30 : 26));
       const nh = n.main ? 48 : n.core ? 42 : 36;
@@ -440,7 +487,7 @@ export function initGraph(): () => void {
       g.dataset.a = e[0];
       g.dataset.b = e[1];
       g.dataset.key = e[2];
-      const line = document.createElementNS(NS, 'line');
+      const line = document.createElementNS(NS, 'path');
       g.appendChild(line);
       edgesLayer.appendChild(g);
 
