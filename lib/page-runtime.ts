@@ -480,8 +480,8 @@ function drawRandom(animate: boolean): void {
 
 /* ---------------- paginated lists (news + collab) ----------------
  * List pages server-render only their first page / batch. Other
- * news pages, filtered news views, other collab categories,
- * later collab batches and collab region views are fetched on
+ * news pages, filtered news views, other collab category/region
+ * combinations and later collab batches are fetched on
  * demand from the build-generated shards under /data/list/
  * (scripts/generate-list-shards.mjs): one language, list-card
  * fields only. */
@@ -547,8 +547,11 @@ interface CollabShardItem {
 interface CollabManifest {
   batchSize: number;
   total: number;
-  categories: Record<string, number[]>;
-  regions: Record<string, number[]>;
+  /* Ordered item positions per combined category x region
+     filter, keyed "<category>-<region>" ('all' = unrestricted
+     on that side). Items themselves are stored once in
+     items.json, not duplicated per filter combination. */
+  filters: Record<string, number[]>;
   jump: Record<string, { key: string; batch: number; id: string }>;
   labels: {
     org: string;
@@ -1135,42 +1138,61 @@ function initCollabList(disposers: (() => void)[]): void {
   const regionBtns = Array.from(
     view.querySelectorAll<HTMLElement>('.seg button[data-collabregion]'),
   );
+  const categories = categoryBtns.map((btn) =>
+    btn.getAttribute('data-target')!.replace(/^co-/, ''),
+  );
+  const regions = regionBtns.map(
+    (btn) => btn.getAttribute('data-collabregion')!,
+  );
+
+  /* Category and region are two independent filter groups that
+     combine (AND), like the news list: the active view is the
+     "<category>-<region>" pair, with 'all' meaning unrestricted
+     on that side. Each combination gets its own panel/grid on
+     first use so switching back keeps its loaded batches; the
+     unfiltered-by-region combinations reuse the server-rendered
+     category panels (the default category's first batch is
+     already in its grid). */
   const panels = new Map<string, HTMLElement>();
   const grids = new Map<string, HTMLElement>();
-  categoryBtns.forEach((btn) => {
-    const target = btn.getAttribute('data-target')!;
-    const cat = target.replace(/^co-/, '');
-    const panel = document.getElementById(target);
-    const grid = panel?.querySelector<HTMLElement>('.grid');
-    if (panel && grid) {
-      panels.set(`cat-${cat}`, panel);
-      grids.set(`cat-${cat}`, grid);
-    }
-  });
-
-  /* Region views get their own panel/grid per region (cards in
-     archive order across categories, batched like a category),
-     created on first use so switching back keeps loaded batches. */
-  const regionPanels = new Map<string, HTMLElement>();
-  function regionPanelFor(region: string): HTMLElement {
-    let panel = regionPanels.get(region);
+  /* Dynamic combination panels insert before the load-more bar
+     (set once the bar exists), never after it. */
+  let barAnchor: HTMLElement | null = null;
+  function panelFor(cat: string, region: string): HTMLElement {
+    const key = `${cat}-${region}`;
+    let panel = panels.get(key);
     if (!panel) {
-      panel = document.createElement('div');
-      panel.className = 'subpanel';
-      panel.id = `co-region-${region}`;
-      panel.hidden = true;
-      const grid = document.createElement('div');
-      grid.className = 'grid g2';
-      panel.appendChild(grid);
-      wrap.appendChild(panel);
-      regionPanels.set(region, panel);
-      grids.set(`region-${region}`, grid);
+      panel =
+        (region === 'all'
+          ? document.getElementById(`co-${cat}`)
+          : null) ?? document.createElement('div');
+      if (!panel.id) {
+        panel.className = 'subpanel';
+        panel.id = `co-${cat}-${region}`;
+        panel.hidden = true;
+        const grid = document.createElement('div');
+        grid.className = 'grid g2';
+        panel.appendChild(grid);
+        if (barAnchor) wrap.insertBefore(panel, barAnchor);
+        else wrap.appendChild(panel);
+      }
+      const grid = panel.querySelector<HTMLElement>('.grid');
+      if (grid) grids.set(key, grid);
+      panels.set(key, panel);
     }
     return panel;
   }
+  categories.forEach((cat) => panelFor(cat, 'all'));
 
-  /* Load-more bar: button (always available) + status, and the
-     IntersectionObserver sentinel for scroll loading. */
+  /* Load-more bar: button (always available) + status, the
+     empty-combination note, and the IntersectionObserver
+     sentinel for scroll loading. */
+  const empty = document.createElement('p');
+  empty.className = 'newsempty';
+  empty.setAttribute('data-collabempty', '');
+  empty.hidden = true;
+  wrap.appendChild(empty);
+  barAnchor = empty;
   const bar = document.createElement('div');
   bar.className = 'listloadmore';
   const status = document.createElement('p');
@@ -1189,7 +1211,7 @@ function initCollabList(disposers: (() => void)[]): void {
     if (!state) {
       state = {
         /* The default category's first batch is server-rendered. */
-        loadedBatches: key === 'cat-brands' ? 1 : 0,
+        loadedBatches: key === 'brands-all' ? 1 : 0,
         total: null,
         loading: false,
         error: false,
@@ -1205,8 +1227,9 @@ function initCollabList(disposers: (() => void)[]): void {
     return state.total != null && shownCount(key) < state.total;
   };
 
-  let activeKey = 'cat-brands';
-  let lastCategory = 'brands';
+  let activeCat = 'brands';
+  let activeRegion = 'all';
+  let activeKey = 'brands-all';
   let manifest: CollabManifest | null = null;
 
   function renderBar(): void {
@@ -1234,6 +1257,8 @@ function initCollabList(disposers: (() => void)[]): void {
       : state.total != null && state.total > 0
         ? t('ui.showingCount', { shown, total: state.total })
         : '';
+    empty.textContent = t('ui.noResults');
+    empty.hidden = state.total !== 0;
   }
 
   async function loadNextBatch(key: string): Promise<boolean> {
@@ -1255,9 +1280,7 @@ function initCollabList(disposers: (() => void)[]): void {
       ]);
       manifest = m;
       collabLabels = m.labels;
-      const positions = key.startsWith('cat-')
-        ? (m.categories[key.slice(4)] ?? [])
-        : (m.regions[key.slice(7)] ?? []);
+      const positions = m.filters[key] ?? [];
       state.total = positions.length;
       const batchPositions = positions.slice(
         state.loadedBatches * m.batchSize,
@@ -1281,7 +1304,7 @@ function initCollabList(disposers: (() => void)[]): void {
       state.loading = false;
       if (key === activeKey) renderBar();
       window.dispatchEvent(
-        new CustomEvent('eva:sub', { detail: 'collab-batch' }),
+        new CustomEvent('eva:sub', { detail: `co-${activeCat}` }),
       );
       maybeAutoLoad();
     }
@@ -1308,61 +1331,69 @@ function initCollabList(disposers: (() => void)[]): void {
     }, 350);
   }
 
-  function showOnlyPanel(key: string): void {
-    panels.forEach((panel, panelKey) => {
-      panel.hidden = panelKey !== key;
-    });
-    regionPanels.forEach((panel, region) => {
-      panel.hidden = key !== `region-${region}`;
-    });
+  /* Shareable state as query parameters, like the news list;
+     the default view keeps the plain listing URL. */
+  function stateUrl(cat: string, region: string): string {
+    if (cat === 'brands' && region === 'all') {
+      return localizedPath('/collab/', eva.lang);
+    }
+    const q = new URLSearchParams({ cat, region });
+    return localizedPath('/collab/', eva.lang) + '?' + q.toString();
   }
 
-  function activateCategory(cat: string): void {
-    lastCategory = cat;
-    activeKey = `cat-${cat}`;
+  function activate(
+    cat: string,
+    region: string,
+    opts: { push?: boolean; replace?: boolean } = {},
+  ): void {
+    activeCat = cat;
+    activeRegion = region;
+    activeKey = `${cat}-${region}`;
+    panelFor(cat, region);
+    panels.forEach((panel, key) => {
+      panel.hidden = key !== activeKey;
+    });
+    categoryBtns.forEach((b) =>
+      b.setAttribute(
+        'aria-pressed',
+        b.getAttribute('data-target') === `co-${cat}` ? 'true' : 'false',
+      ),
+    );
     regionBtns.forEach((b) =>
       b.setAttribute(
         'aria-pressed',
-        b.getAttribute('data-collabregion') === 'all' ? 'true' : 'false',
+        b.getAttribute('data-collabregion') === region ? 'true' : 'false',
       ),
     );
-    showOnlyPanel(activeKey);
-    renderBar();
-    if (shownCount(activeKey) === 0) void loadNextBatch(activeKey);
-    window.dispatchEvent(new CustomEvent('eva:sub', { detail: activeKey }));
-  }
-
-  function activateRegion(region: string): void {
-    if (region === 'all') {
-      activateSub(`co-${lastCategory}`);
-      activateCategory(lastCategory);
-      return;
+    eva.sub = `co-${cat}`;
+    const url = stateUrl(cat, region);
+    if (opts.push && location.pathname + location.search !== url) {
+      history.pushState({ evaCollab: { cat, region } }, '', url);
+    } else if (opts.replace) {
+      history.replaceState({ evaCollab: { cat, region } }, '', url);
     }
-    activeKey = `region-${region}`;
-    regionPanelFor(region);
-    categoryBtns.forEach((b) => b.setAttribute('aria-pressed', 'false'));
-    showOnlyPanel(activeKey);
     renderBar();
     if (shownCount(activeKey) === 0) void loadNextBatch(activeKey);
-    window.dispatchEvent(new CustomEvent('eva:sub', { detail: activeKey }));
+    window.dispatchEvent(
+      new CustomEvent('eva:sub', { detail: `co-${cat}` }),
+    );
   }
 
   categoryBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
       const cat = btn.getAttribute('data-target')!.replace(/^co-/, '');
-      activateCategory(cat);
+      /* The generic sub-panel wiring already ran (it is registered
+         first) and pushed a #collab/co-<cat> hash entry; replace
+         that entry with the combined-filter URL so one click is
+         one history entry and the region selection survives. */
+      activate(cat, activeRegion, { replace: true });
     });
   });
   regionBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
-      const region = btn.getAttribute('data-collabregion')!;
-      regionBtns.forEach((b) =>
-        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'),
-      );
-      activateRegion(region);
-      const hash =
-        region === 'all' ? '#collab' : `#collab/region-${region}`;
-      if (location.hash !== hash) history.pushState(null, '', hash);
+      activate(activeCat, btn.getAttribute('data-collabregion')!, {
+        push: true,
+      });
     });
   });
   moreBtn.addEventListener('click', () => {
@@ -1395,7 +1426,8 @@ function initCollabList(disposers: (() => void)[]): void {
   disposers.push(() => eva.onLangCallbacks.delete(onLang));
 
   /* Search jump to a card in a batch that is not loaded yet:
-     activate its category and load batches up to it. */
+     activate its category unfiltered by region and load batches
+     up to it. */
   ensureListCard = async (viewName, searchIdx) => {
     if (viewName !== 'collab') return null;
     const m =
@@ -1406,9 +1438,8 @@ function initCollabList(disposers: (() => void)[]): void {
     manifest = m;
     const target = m.jump[String(searchIdx)];
     if (!target) return null;
-    const cat = target.key.replace(/^cat-/, '');
-    activateSub(`co-${cat}`);
-    activateCategory(cat);
+    const cat = target.key.replace(/-all$/, '');
+    activate(cat, 'all', { push: true });
     while (stateFor(target.key).loadedBatches < target.batch) {
       const ok = await loadNextBatch(target.key);
       if (!ok) break;
@@ -1421,41 +1452,64 @@ function initCollabList(disposers: (() => void)[]): void {
     ensureListCard = null;
   });
 
-  /* Initial state from the hash (#collab/co-games is also applied
-     by the generic sub-panel wiring; #collab/region-jp is ours). */
-  const hashParts = location.hash.replace('#', '').split('/');
-  if (hashParts[0] === 'collab' && hashParts[1]?.startsWith('region-')) {
-    const region = hashParts[1].replace(/^region-/, '');
-    if (
-      regionBtns.some(
-        (b) => b.getAttribute('data-collabregion') === region,
-      )
-    ) {
-      regionBtns.forEach((b) =>
-        b.setAttribute(
-          'aria-pressed',
-          b.getAttribute('data-collabregion') === region ? 'true' : 'false',
-        ),
-      );
-      activateRegion(region);
+  /* Initial state: ?cat=&region= query parameters, or the legacy
+     hash forms (#collab/co-games, #collab/region-jp — the latter
+     meant that region across all categories, i.e. cat=all — and
+     #collab/co-games/region-jp). A legacy hash is replaced with
+     the query form so back/forward stays in one scheme. */
+  function stateFromUrl(): { cat: string; region: string; legacy: boolean } {
+    const query = new URLSearchParams(location.search);
+    const qCat = query.get('cat');
+    const qRegion = query.get('region');
+    if (qCat && categories.includes(qCat)) {
+      return {
+        cat: qCat,
+        region: qRegion && regions.includes(qRegion) ? qRegion : 'all',
+        legacy: false,
+      };
     }
-  } else if (hashParts[0] === 'collab' && hashParts[1]?.startsWith('co-')) {
-    const cat = hashParts[1].replace(/^co-/, '');
-    if (panels.has(`cat-${cat}`)) activateCategory(cat);
+    const parts = location.hash.replace('#', '').split('/');
+    if (parts[0] === 'collab') {
+      let cat = 'brands';
+      let region = 'all';
+      let legacy = false;
+      for (const part of parts.slice(1)) {
+        if (part.startsWith('co-') && categories.includes(part.slice(3))) {
+          cat = part.slice(3);
+          legacy = true;
+        } else if (
+          part.startsWith('region-') &&
+          regions.includes(part.slice(7))
+        ) {
+          region = part.slice(7);
+          if (!parts.some((x) => x.startsWith('co-'))) cat = 'all';
+          legacy = true;
+        }
+      }
+      if (legacy) return { cat, region, legacy };
+    }
+    return { cat: 'brands', region: 'all', legacy: false };
   }
 
-  renderBar();
+  const initial = stateFromUrl();
+  activate(initial.cat, initial.region, { replace: initial.legacy });
+
+  const onPopState = () => {
+    if (!document.getElementById('view-collab')) return;
+    const state = stateFromUrl();
+    activate(state.cat, state.region, { replace: state.legacy });
+  };
+  window.addEventListener('popstate', onPopState);
+  disposers.push(() => window.removeEventListener('popstate', onPopState));
+
   void fetchShard<CollabManifest>(
     `/data/list/collab/${eva.lang}/manifest.json`,
   )
     .then((m) => {
       manifest = m;
       collabLabels = m.labels;
-      for (const [cat, positions] of Object.entries(m.categories)) {
-        stateFor(`cat-${cat}`).total = positions.length;
-      }
-      for (const [region, positions] of Object.entries(m.regions)) {
-        stateFor(`region-${region}`).total = positions.length;
+      for (const [key, positions] of Object.entries(m.filters)) {
+        stateFor(key).total = positions.length;
       }
       renderBar();
       /* If the bar is already in view (short first batch), the

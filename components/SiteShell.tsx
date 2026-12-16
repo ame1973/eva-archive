@@ -1015,6 +1015,9 @@ export default function SiteShell({
                     role="group"
                     aria-label={SEARCH_STR.type[li]}
                   >
+                    <span className="searchfilterlabel">
+                      {SEARCH_STR.type[li]}
+                    </span>
                     {(
                       [
                         ['all', t('ui.all')],
@@ -1048,6 +1051,9 @@ export default function SiteShell({
                       role="group"
                       aria-label={SEARCH_STR.category[li]}
                     >
+                      <span className="searchfilterlabel">
+                        {SEARCH_STR.category[li]}
+                      </span>
                       <button
                         type="button"
                         className="searchchip"

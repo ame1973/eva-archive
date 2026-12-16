@@ -829,7 +829,9 @@ function renderSearch(): void {
   let html =
     '<div class="searchfilters"><div class="searchchips" role="group" aria-label="' +
     escHtml(SEARCH_STR.type[li]) +
-    '">' +
+    '"><span class="searchfilterlabel">' +
+    escHtml(SEARCH_STR.type[li]) +
+    '</span>' +
     typeChips +
     '<span class="searchcount" aria-live="polite">' +
     escHtml(
@@ -840,7 +842,9 @@ function renderSearch(): void {
     html +=
       '<div class="searchchips" role="group" aria-label="' +
       escHtml(SEARCH_STR.category[li]) +
-      '">' +
+      '"><span class="searchfilterlabel">' +
+      escHtml(SEARCH_STR.category[li]) +
+      '</span>' +
       '<button type="button" class="searchchip" data-search-cat="all" aria-pressed="' +
       String(effectiveSearchCat === 'all') +
       '">' +
