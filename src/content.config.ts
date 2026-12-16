@@ -11,8 +11,9 @@
  * Localised strings are eight-element arrays in dictionary order:
  * [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr].
  */
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
 
 const localized = z.array(z.string()).length(8);
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);

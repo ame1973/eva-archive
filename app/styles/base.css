@@ -1114,8 +1114,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--acc2)!important;outli
 /* Mobile sub nav wraps instead of scrolling sideways */
 @media(max-width:700px){.pagehead .subrow{flex-wrap:wrap;overflow-x:visible}}
 
-/* ===== Character / codex card layout: fixed-ratio capped images, text scrolls independently ===== */
-   文本長短唔再改變圖片尺寸；同列卡片等高。 */
+/* ===== Character / codex card layout: fixed-ratio capped images, text scrolls independently =====
+   Text length no longer changes image size; cards in a row match height. */
 .person{align-items:start}
 .person>img{width:100%;height:auto!important;min-height:0!important;aspect-ratio:4/3;
   max-height:400px;object-fit:cover;object-position:center 25%;
