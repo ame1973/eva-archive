@@ -497,7 +497,7 @@ const TARGETS: [string, string][] = [
 ];
 
 
-/* Impact-chain summary cards: split the single 起點/過程/結果
+/* Impact-chain summary cards: split the single start/process/result
    paragraph into labelled segments (re-run on language change,
    after applyLangToDocument restores the plain text). */
 let synthHooked = false;

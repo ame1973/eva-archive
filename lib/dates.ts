@@ -6,7 +6,7 @@
  *    With several sources this is the EARLIEST source date, and it
  *    is the date cards display and lists sort by.
  *  - releaseAt: the single-day release date of goods / a product
- *    (發售日期), shown separately. Period-shaped sales and events
+ *    (release date), shown separately. Period-shaped sales and events
  *    keep using eventPeriod instead; the two may coexist but must
  *    not express the same day twice.
  *  - eventPeriod: when the event / sale / exhibition itself runs,

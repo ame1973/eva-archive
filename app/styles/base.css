@@ -1,6 +1,6 @@
-/* ===== EVA / NERV 終端機風格 =====
-   純黑底（標題卡）＋ NERV 橙 ＋ 警戒紅 ＋ 初號機綠
-   明朝體標題（Matisse 式標題卡）＋ 等寬系統字 ＋ 切角面板 */
+/* ===== EVA / NERV terminal style =====
+   Pure black ground (title cards) + NERV orange + warning red + Unit-01 green;
+   Mincho headings (Matisse-style title cards) + monospace system type + cut-corner panels */
 :root{
   --bg:#050505; --bg2:#0c0c0e; --card:#101013; --ink:#f2efe6; --mut:#c4bfb2;
   --line:#37332b; --acc:#ff7b00; --acc-dim:#a35a14; --acc2:#9be15d;
@@ -25,7 +25,7 @@ body{margin:0;color:var(--ink);
   font-family:"Abril Fatface","Shippori Mincho B1","Noto Serif TC","Songti TC",serif;
   line-height:1.8;font-size:16px;padding-bottom:calc(66px + var(--safe-b))}
 body.has-sub{padding-bottom:calc(112px + var(--safe-b))}
-/* MAGI 螢幕掃描線 */
+/* MAGI screen scanlines */
 body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;
   background:repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0 1px,transparent 1px 3px)}
 @media(min-width:861px){body{padding-bottom:0}}
@@ -41,7 +41,7 @@ button{font-family:inherit;cursor:pointer}
 .view[hidden],.subpanel[hidden]{display:none!important}
 a{color:var(--acc)}
 
-/* ---------- 導航：5 主分類 ＋ sub nav（NERV 控制面板） ---------- */
+/* ---------- Navigation: 5 main groups + sub nav (NERV control panel) ---------- */
 nav.mainnav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--navbg);
   border-top:2px solid var(--acc);padding-bottom:var(--safe-b);
   display:flex;flex-direction:column}
@@ -53,7 +53,7 @@ nav.mainnav .row button:last-child{border-right:0}
 nav.mainnav .row button svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:square;stroke-linejoin:miter}
 nav.mainnav .row button:hover{color:var(--ink)}
 nav.mainnav .row button[aria-current="true"]{color:#000;background:var(--acc)}
-/* sub nav：手機喺主導航上面一排（近拇指），桌面喺主導航下面一排 */
+/* Sub nav: above the main nav on mobile (thumb reach), below it on desktop */
 nav.mainnav .subrow{display:flex;max-width:880px;width:100%;margin:0 auto;
   border-bottom:1px solid #221f19;background:rgba(10,10,12,.97)}
 nav.mainnav .subrow[hidden]{display:none}
@@ -65,14 +65,14 @@ nav.mainnav .subrow button:hover{color:var(--ink)}
 nav.mainnav .subrow button[aria-current="true"]{color:var(--acc);background:#1a1206}
 nav.mainnav .subrow button[aria-current="true"]::after{content:"";position:absolute;
   left:0;right:0;bottom:0;height:3px;background:var(--acc)}
-/* 解析組 7 個子入口：手機分兩行，避免英文長標籤溢出 */
+/* Analysis group, 7 entries: two rows on mobile so long English labels do not overflow */
 @media(max-width:860px){
   nav.mainnav .subrow{flex-wrap:wrap}
   nav.mainnav .subrow button{flex:1 1 23%;white-space:normal;line-height:1.25;
     font-size:13.5px;min-height:42px;padding:6px 2px}
   body.has-sub2{padding-bottom:calc(152px + var(--safe-b))}
   body.has-sub2 .backtop{bottom:calc(166px + var(--safe-b))}
-  /* 首頁組 5 個子入口：手機一排五格，唔好跌到第二行 */
+  /* Home group, 5 entries: one row of five on mobile, never wraps */
   body.has-sub5 nav.mainnav .subrow{flex-wrap:nowrap}
   body.has-sub5 nav.mainnav .subrow button{flex:1 1 0;font-size:13px;padding:6px 1px}
 }
@@ -88,7 +88,7 @@ nav.mainnav .subrow button[aria-current="true"]::after{content:"";position:absol
   nav.mainnav .subrow button{flex:0 0 auto;padding:8px 20px;border-right:0}
 }
 
-/* ---------- 共用 ---------- */
+/* ---------- Shared ---------- */
 h1{margin:0;font-family:var(--serif);font-weight:900;
   font-size:clamp(30px,6.5vw,52px);line-height:1.25;letter-spacing:.06em}
 h2{font-family:var(--serif);font-weight:900;letter-spacing:.05em;
@@ -121,7 +121,7 @@ figcaption::before{content:"▸ ";color:var(--acc);font-family:var(--mono)}
   padding:16px 18px;color:var(--mut);margin-top:16px}
 .note b{color:var(--amber)}
 
-/* 分段切換 */
+/* Segmented switch */
 .seg{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
 .seg button{background:var(--chip);color:var(--ink);border:1px solid var(--line);
   clip-path:var(--cut-sm);padding:10px 16px;font-size:15px;min-height:44px;font-weight:700;letter-spacing:.03em}
@@ -129,7 +129,7 @@ figcaption::before{content:"▸ ";color:var(--acc);font-family:var(--mono)}
 .seg button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#000}
 .seg button[aria-pressed="true"]:hover{color:#000}
 
-/* ---------- 總覽 ---------- */
+/* ---------- Overview ---------- */
 .hero{position:relative;background:#000;border-bottom:1px solid var(--line)}
 .hero>img{width:100%;height:min(52vh,480px);object-fit:cover;object-position:center 35%}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 35%,rgba(0,0,0,.94))}
@@ -163,7 +163,7 @@ figcaption::before{content:"▸ ";color:var(--acc);font-family:var(--mono)}
 .entry p{margin:0;color:var(--mut);font-size:15px}
 .entry .go{margin-left:auto;align-self:center;color:var(--acc);font-size:24px;font-weight:700;font-family:var(--mono)}
 
-/* ---------- 劇情章節 / 逐集（摺疊） ---------- */
+/* ---------- Story chapters / episode guide (collapsible) ---------- */
 details.chapter,details.ep{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);margin-bottom:12px}
 details.chapter[open],details.ep[open]{border-color:var(--acc-dim)}
 details.chapter summary,details.ep summary{list-style:none;cursor:pointer;min-height:60px;
@@ -199,7 +199,7 @@ details.ep .no small{display:block;font-weight:700;font-size:11px;letter-spacing
   padding:7px 13px;font-size:13.5px;min-height:38px;font-weight:700}
 .chips button:hover{border-color:var(--acc2);color:#c6f59a}
 
-/* ---------- 人物 ---------- */
+/* ---------- Characters ---------- */
 .person{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden}
 .person img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 25%}
 @media(min-width:861px){.person{display:grid;grid-template-columns:1fr 1.15fr}
@@ -217,7 +217,7 @@ details.ep .no small{display:block;font-weight:700;font-size:11px;letter-spacing
 .person dd li{margin-bottom:5px}
 .person dd li::marker{color:var(--acc)}
 
-/* ---------- 時間線 ---------- */
+/* ---------- Timeline ---------- */
 .tl{position:relative;margin-left:8px;padding-left:28px;border-left:2px solid var(--acc-dim)}
 .tl article{position:relative;padding:0 0 26px}
 .tl article::before{content:"";position:absolute;left:-37px;top:9px;width:13px;height:13px;
@@ -232,7 +232,7 @@ details.ep .no small{display:block;font-weight:700;font-size:11px;letter-spacing
   padding:1px 8px;margin-left:8px;white-space:nowrap;letter-spacing:.08em}
 .hide{display:none!important}
 
-/* ---------- 解析 ---------- */
+/* ---------- Analysis ---------- */
 .term h3{font-size:18px}
 .term .why{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
 .term .why span{color:var(--amber);font-weight:700}
@@ -255,7 +255,7 @@ ol.watch li::marker{color:var(--acc);font-family:var(--mono);font-weight:700}
 footer{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;
   color:var(--mut);font-size:13.5px}
 footer::before{content:"";display:block;height:6px;background:var(--stripe);margin:-22px 0 16px}
-/* 整理定位面板＋About */
+/* Positioning panel + About */
 .sitepanel{margin-top:20px}
 .sitepanel h2{margin-top:0;font-size:clamp(20px,3.6vw,27px)}
 .sitepanel p{margin:0;color:var(--mut);max-width:860px}
@@ -266,7 +266,7 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 .footlink{display:inline-block;margin-top:10px;background:none;border:0;padding:6px 0;color:var(--acc);font:inherit;font-weight:700;cursor:pointer}
 .footlink:hover{color:var(--amber)}
 
-/* ---------- 工具列：MAGI 搜尋＋劇透開關 ---------- */
+/* ---------- Toolbar: MAGI search + spoiler toggle ---------- */
 .toolbar{position:sticky;top:0;z-index:40;background:var(--navbg);border-bottom:1px solid var(--line)}
 .toolbar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--stripe)}
 @media(min-width:861px){.toolbar{top:var(--navh,58px)}}
@@ -323,7 +323,7 @@ body.hide-spoil .spoilhint{display:block}
   .results{left:10px;right:10px}
 }
 
-/* ---------- 圖鑑 ---------- */
+/* ---------- Codex ---------- */
 .codex{display:grid;gap:14px;align-items:start}
 @media(min-width:701px){.codex{grid-template-columns:1fr 1fr}}
 .cx{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden;
@@ -336,7 +336,7 @@ body.hide-spoil .spoilhint{display:block}
 .cx p{color:var(--mut);margin:7px 0}
 .cx p b{color:var(--ink)}
 
-/* ---------- 人物關係圖 ---------- */
+/* ---------- Character relationship graph ---------- */
 .graphwrap{background-color:#08080a;border:1px solid var(--line);clip-path:var(--cut);
   background-image:linear-gradient(rgba(255,123,0,.05) 1px,transparent 1px),
     linear-gradient(90deg,rgba(255,123,0,.05) 1px,transparent 1px);
@@ -365,7 +365,7 @@ body.hide-spoil .spoilhint{display:block}
 .ginfo .go-person{margin-top:10px;background:var(--acc);color:#000;border:0;clip-path:var(--cut-sm);
   padding:10px 18px;font-size:15px;font-weight:700;min-height:44px}
 
-/* ---------- 名場面／音樂／幕後 ---------- */
+/* ---------- Scenes / music / behind the scenes ---------- */
 .filterlabel{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--acc);
   letter-spacing:.18em;margin:14px 0 2px}
 .filterlabel::before{content:"// "}
@@ -381,7 +381,7 @@ body.hide-spoil .spoilhint{display:block}
 .scene .in{padding:16px 18px 18px}
 .scene .src{color:var(--acc2);font-family:var(--mono);font-size:13px;font-weight:700;
   letter-spacing:.08em;text-align:center;margin:0 0 10px}
-/* 台詞做成 EVA 標題卡：黑底白明朝、置中 */
+/* Dialogue as an EVA title card: white Mincho on black, centred */
 .scene blockquote{margin:0;background:#000;border:1px solid #221f19;padding:20px 16px;
   font-family:var(--serif);font-size:21px;line-height:1.6;font-weight:900;
   letter-spacing:.05em;text-align:center;color:#fff}
@@ -414,11 +414,11 @@ ol.playlist b{color:var(--ink)}
 .verdict{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
 .verdict span{color:var(--amber);font-weight:700}
 
-/* ---------- 逐集代表劇照 ---------- */
+/* ---------- Per-episode stills ---------- */
 details.ep figure{margin:12px 0 4px}
 details.ep figure img{aspect-ratio:16/9;object-fit:cover;object-position:center 30%}
 
-/* ---------- 聲優與製作人員 ---------- */
+/* ---------- Voice cast and staff ---------- */
 .staffgrid{display:grid;gap:14px;align-items:start}
 @media(min-width:701px){.staffgrid{grid-template-columns:1fr 1fr}}
 .staff{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden;transition:border-color .15s}
@@ -432,7 +432,7 @@ details.ep figure img{aspect-ratio:16/9;object-fit:cover;object-position:center 
 .staff .works{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
 .staff .works span{color:var(--amber);font-weight:700}
 
-/* ---------- EVA 小測驗 ---------- */
+/* ---------- EVA quiz ---------- */
 .quizbox{background:var(--card);border:1px solid var(--acc-dim);clip-path:var(--cut);padding:20px 18px;margin-top:6px}
 .quizmeta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--mono);font-size:13.5px;color:var(--acc);letter-spacing:.1em;margin-bottom:12px}
 .quizmeta .score{margin-left:auto;color:var(--acc2);font-weight:700}
@@ -460,7 +460,7 @@ details.ep figure img{aspect-ratio:16/9;object-fit:cover;object-position:center 
 .quizresult .big-score{font-family:var(--mono);font-size:clamp(44px,10vw,68px);color:var(--acc);line-height:1.2}
 .quizresult p{color:var(--mut);max-width:620px;margin:10px auto}
 
-/* ---------- 漫畫・外傳／邊度睇 ---------- */
+/* ---------- Manga and spin-offs / where to watch ---------- */
 .gotobtn{background:var(--acc);color:#000;border:0;clip-path:var(--cut-sm);
   padding:11px 20px;font-size:15px;font-weight:700;min-height:46px;letter-spacing:.05em;margin-top:12px}
 .gotobtn:hover{background:var(--amber)}
@@ -473,7 +473,7 @@ details.ep figure img{aspect-ratio:16/9;object-fit:cover;object-position:center 
 td .pill{margin:2px 4px 2px 0}
 
 
-/* ---------- 官方渠道 ---------- */
+/* ---------- Official channels ---------- */
 .official-jump{margin-top:18px}
 .official-section{scroll-margin-top:158px}
 .offgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:stretch}
@@ -492,7 +492,7 @@ td .pill{margin:2px 4px 2px 0}
 .offbtn.primary:hover,.offbtn.primary:focus-visible{background:var(--amber)}
 .offdomain{display:block;margin-top:10px;font-family:var(--mono);font-size:12px;color:var(--mut);overflow-wrap:anywhere}
 
-/* ---------- 字體大小（大／中／細） ---------- */
+/* ---------- Font size (large / medium / small) ---------- */
 :root{--fscale:1}
 html[data-font="small"]{--fscale:.9}
 html[data-font="large"]{--fscale:1.18}
@@ -539,7 +539,7 @@ footer{font-size:calc(13.5px*var(--fscale))}
 .fontseg button[aria-pressed="true"]{background:var(--acc);color:#000}
 @media(max-width:560px){.fontseg button{min-width:31px;font-size:13px}}
 
-/* ---------- 隨機名場面 ---------- */
+/* ---------- Random scene ---------- */
 .randompanel{background:#0a0a0c;border:1px solid var(--acc-dim);clip-path:var(--cut);
   padding:18px;margin:22px 0 6px;transition:opacity .18s}
 .randompanel.drawing{opacity:.3}
@@ -564,7 +564,7 @@ footer{font-size:calc(13.5px*var(--fscale))}
 .randompanel .rbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .randompanel .rbtns .copybtn{margin-top:0}
 
-/* ---------- 劇照大圖檢視 ---------- */
+/* ---------- Still lightbox ---------- */
 .view img{cursor:zoom-in}
 .hero .shade,.hero .cap,.hero .vert{pointer-events:none}
 .lightbox{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.97);
@@ -589,7 +589,7 @@ footer{font-size:calc(13.5px*var(--fscale))}
   font-size:14.5px;line-height:1.6;text-align:center}
 .lightbox .lbcap::before{content:"▸ ";color:var(--acc);font-family:var(--mono)}
 
-/* ---------- 返回頂部 ---------- */
+/* ---------- Back to top ---------- */
 .backtop{position:fixed;right:14px;z-index:95;
   bottom:calc(78px + var(--safe-b));
   background:rgba(5,5,5,.92);color:var(--acc);border:1px solid var(--acc-dim);clip-path:var(--cut-sm);
@@ -601,7 +601,7 @@ body.has-sub .backtop{bottom:calc(124px + var(--safe-b))}
 .backtop:hover{border-color:var(--acc);color:#fff}
 @media(min-width:861px){.backtop,body.has-sub .backtop{bottom:24px;right:22px}}
 
-/* ---------- 多語言（第 1 步：介面＋總覽＋劇情五語） ---------- */
+/* ---------- Multilingual layout ---------- */
 html[lang="zh-Hans"]{--serif:"Abril Fatface","Shippori Mincho B1","Noto Serif SC","Songti SC","SimSun",serif}
 html[lang="zh-Hans"] body{font-family:"Abril Fatface","Shippori Mincho B1","Noto Serif SC","Songti SC",serif}
 html[lang="ja"]{--serif:"Abril Fatface","Shippori Mincho B1","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
@@ -629,7 +629,7 @@ html[lang="en"] nav.mainnav .row button{letter-spacing:.02em}
 .card figure.cardimg img{border:0;border-bottom:3px solid var(--acc)}
 .card figure.cardimg figcaption{padding:0 18px}
 
-/* ---------- 人物／名場面補圖 ---------- */
+/* ---------- Character / scene supplementary images ---------- */
 .imgstrip{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
 .imgstrip img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 25%;border:1px solid var(--line)}
 .person .imgstrip img{height:auto;min-height:0}
@@ -637,7 +637,7 @@ html[lang="en"] nav.mainnav .row button{letter-spacing:.02em}
 .scene .imgstrip img{border-bottom:1px solid var(--line)}
 .supcard figure.cardimg img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 22%}
 
-/* ---------- 收藏書籤 ---------- */
+/* ---------- Bookmarks ---------- */
 .bmbtn{background:#000;color:var(--mut);border:1px solid var(--line);clip-path:var(--cut-sm);
   padding:8px 14px;font-size:13.5px;font-weight:700;min-height:40px;letter-spacing:.06em}
 .bmbtn:hover{border-color:var(--acc);color:var(--acc)}
@@ -705,14 +705,14 @@ html[lang="en"] nav.mainnav .row button{letter-spacing:.02em}
 .bm-flash{animation:bmflash 1.6s ease-out}
 @media (prefers-reduced-motion:reduce){.bm-flash{animation:none;outline:3px solid var(--acc);outline-offset:3px}}
 
-/* width/height 屬性只作比例提示，唔好變實際高度 */
+/* width/height attributes are aspect-ratio hints only, never the rendered height */
 img{height:auto}
 @media(max-width:640px){
   .toolbar .in{flex-wrap:wrap;row-gap:8px}
   .searchbox{flex:1 1 150px;min-width:140px}
 }
 
-/* ---------- 新劇場版逐部導讀 ---------- */
+/* ---------- Rebuild film guides ---------- */
 .filmhead{background:var(--card);border:1px solid var(--acc-dim);clip-path:var(--cut);padding:20px 18px;margin:6px 0 16px}
 .filmhead h3{font-family:var(--serif);font-weight:900;font-size:calc(clamp(24px,5vw,34px)*var(--fscale));letter-spacing:.05em;margin:0;line-height:1.35}
 .filmhead .meta{color:var(--acc2);font-family:var(--mono);font-size:13.5px;font-weight:700;letter-spacing:.06em;margin:8px 0 10px;line-height:1.7}
@@ -721,7 +721,7 @@ img{height:auto}
 .rbseg button{flex:1}
 @media(max-width:560px){.rbseg button{padding:10px 6px}}
 
-/* ---------- 宗教哲學符號 ---------- */
+/* ---------- Religious and philosophical symbols ---------- */
 .symseg button{flex:1}
 @media(max-width:560px){.symseg button{padding:10px 4px;font-size:13.5px}}
 .symcard .imgstrip figure img{aspect-ratio:16/10}
@@ -735,7 +735,7 @@ img{height:auto}
 .symtree figcaption{font-size:13px;color:var(--mut);margin-top:6px}
 @media(max-width:640px){nav.mainnav .subrow button{font-size:12px;letter-spacing:0;padding:8px 2px;overflow:hidden;text-overflow:ellipsis}}
 
-/* ---------- 聖地巡禮地圖 ---------- */
+/* ---------- Pilgrimage map ---------- */
 .pilseg button{flex:1}
 @media(max-width:560px){.pilseg button{padding:10px 4px;font-size:13.5px}}
 .pilcard .imgstrip figure img{aspect-ratio:16/10}
@@ -767,7 +767,7 @@ img{height:auto}
 .pilmap .pilpin{background:none;border:0;padding:0;line-height:0}
 .pilmap .pin>span{transform:rotate(45deg)}
 
-/* ---------- 最新消息 / 糾錯回報 / 測驗擴充 ---------- */
+/* ---------- Latest news / error reporting / quiz extras ---------- */
 .newshead{font-family:var(--serif);font-weight:900;letter-spacing:.04em;font-size:21px;margin:26px 0 4px;display:flex;align-items:center;gap:12px;color:var(--ink)}
 .newshead::after{content:"";flex:1;height:1px;background:var(--acc-dim)}
 .newshead .cnt{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--amber)}
@@ -835,10 +835,10 @@ html[lang="es"] nav.mainnav .row button,html[lang="fr"] nav.mainnav .row button{
 @media(max-width:860px){html[lang="es"] nav.mainnav .row button,html[lang="fr"] nav.mainnav .row button{font-size:10.5px}
   html[lang="ko"] nav.mainnav .row button{font-size:11.5px;letter-spacing:0}}
 
-/* ===== UIUX v2：導航 / 版面 / 關係圖（面向一般瀏覽者） =====
-   主分類：手機固定底部、桌面固定頂部（含站名）；
-   子分類＋麵包屑：內容頂部 sticky 單行，永不換行擠壓；
-   工具列（搜尋・劇透・語言・字體・收藏・糾錯）：頁首靜態列。 */
+/* ===== UI/UX v2: navigation / layout / relationship graph (general audience) =====
+   Main groups: fixed bottom bar on mobile, fixed top bar on desktop (with site name);
+   sub-groups + breadcrumb: one sticky line at the top of the content, never wraps;
+   toolbar (search, spoiler, language, font size, bookmarks, report): static header row. */
 body{padding-bottom:calc(66px + var(--safe-b))}
 body.has-sub,body.has-sub2{padding-bottom:calc(66px + var(--safe-b))}
 @media(min-width:861px){body,body.has-sub,body.has-sub2{padding-bottom:0}}
@@ -846,7 +846,7 @@ body.has-sub,body.has-sub2{padding-bottom:calc(66px + var(--safe-b))}
 @media(min-width:1440px){.wrap{max-width:1240px}}
 @media(max-width:640px){.wrap{padding:0 14px 48px}}
 
-/* 主導航 */
+/* Main navigation */
 nav.mainnav .brand{display:none}
 nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 @media(max-width:860px){
@@ -870,7 +870,7 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
   nav.mainnav .row button{font-size:15.5px;padding:10px 18px;letter-spacing:.08em}
 }
 
-/* 工具列：靜態頁首列，不再與導航爭 sticky */
+/* Toolbar: static header row, no longer competing with the nav for sticky position */
 .toolbar{position:relative;z-index:46}
 @media(min-width:861px){.toolbar{top:auto}}
 .toolbar .in{max-width:1120px;padding:10px 20px 14px;flex-wrap:wrap;row-gap:8px}
@@ -885,7 +885,7 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
   .results{left:14px;right:14px}
 }
 
-/* 子導航＋麵包屑 */
+/* Sub-navigation + breadcrumb */
 .pagehead{position:sticky;top:0;z-index:44;background:var(--navbg);border-bottom:1px solid var(--line)}
 @media(min-width:861px){.pagehead{top:58px}}
 .pagehead .in{max-width:1120px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;gap:16px}
@@ -920,7 +920,7 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 .subnavarrow-left{left:0}
 .subnavarrow-right{right:0}
 
-/* 首頁目錄分組 */
+/* Home directory groups */
 .entries{grid-template-columns:1fr}
 @media(min-width:700px){.entries{grid-template-columns:1fr 1fr}}
 .dirhead{grid-column:1/-1;margin:22px 0 0;font-family:var(--mono);font-size:14px;font-weight:700;
@@ -933,7 +933,7 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 .hero .cap{max-width:1120px;padding-left:20px;padding-right:20px}
 @media(min-width:1440px){.hero .cap{max-width:1240px}}
 
-/* 格線斷點：平板不再跌回單欄 */
+/* Grid breakpoints: tablets no longer fall back to one column */
 .g3{grid-template-columns:1fr}
 @media(min-width:641px){.g3{grid-template-columns:1fr 1fr}.g2{grid-template-columns:1fr 1fr}}
 @media(min-width:981px){.g3{grid-template-columns:repeat(3,1fr)}}
@@ -962,7 +962,7 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 .randompanel .rbody{grid-template-columns:1fr}
 @media(min-width:761px){.randompanel .rbody{grid-template-columns:1fr 1.1fr}}
 
-/* 手機細節 */
+/* Mobile details */
 @media(max-width:640px){
   .card{padding:16px}
   h2{margin:30px 0 8px}
@@ -981,7 +981,7 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 .backtop,body.has-sub .backtop,body.has-sub2 .backtop{bottom:calc(78px + var(--safe-b))}
 @media(min-width:861px){.backtop,body.has-sub .backtop,body.has-sub2 .backtop{bottom:24px}}
 
-/* 頁尾目錄 */
+/* Footer directory */
 .footmeta{margin:14px 0 0;font-family:var(--mono);font-size:13px;color:var(--mut);letter-spacing:.04em}
 .footbrand{color:var(--acc);font-weight:700;letter-spacing:.18em}
 .footmeta time{color:var(--ink)}
@@ -995,7 +995,7 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 .footnav a.footrss svg{width:16px;height:16px;flex:none}
 .footnav a.footrss:hover{border-color:var(--acc);background:#1a1206}
 
-/* 人物關係圖：同心圓環佈局（真嗣中心、主要內環、配角外環）＋藥丸節點＋只顯示選中人物嘅關係標籤（底板防遮蓋） */
+/* Relationship graph: concentric rings (Shinji at centre, main cast inner ring, supporting outer ring), pill nodes, only the selected character's edge labels shown (backing plate prevents overlap) */
 .graphlayout{display:grid;gap:16px;align-items:start;margin:6px 0 22px}
 @media(min-width:981px){.graphlayout{grid-template-columns:1.55fr 1fr}
   .graphlayout .ginfo{position:sticky;top:132px}}
@@ -1077,15 +1077,15 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 
 .newshead[hidden],.newsgrid[hidden],.newsnote[hidden],.newscard[hidden],.newsempty[hidden]{display:none!important}
 
-/* ===== NERV 終端機美學深化（黑底／橙／警告紅／初號機紫綠／明朝標題卡／
-   等寬系統字／切角面板／警戒條紋／MAGI 掃描線／A.T.力場 六角） ===== */
+/* ===== NERV terminal aesthetic (black ground / orange / warning red / Unit-01 purple-green / Mincho title cards /
+   monospace system type / cut-corner panels / hazard stripes / MAGI scanlines / A.T. Field hexagon) ===== */
 body{background-image:
   radial-gradient(900px 420px at 85% -80px,rgba(123,63,212,.16),transparent 60%),
   radial-gradient(700px 380px at -10% 30%,rgba(155,225,93,.05),transparent 60%),
   linear-gradient(rgba(255,123,0,.04) 1px,transparent 1px),
   linear-gradient(90deg,rgba(255,123,0,.04) 1px,transparent 1px)}
 ::selection{background:var(--purple);color:#fff}
-/* 標題卡：明朝體 + 紅色切角標記 + 警戒條紋收尾 */
+/* Title card: Mincho type + red corner mark + hazard-stripe finish */
 .wrap>h2{position:relative;padding:14px 16px 12px;margin-top:34px;
   background:linear-gradient(90deg,rgba(200,0,15,.16),rgba(255,123,0,.07) 45%,transparent 80%);
   border:1px solid var(--line);clip-path:var(--cut)}
@@ -1093,7 +1093,7 @@ body{background-image:
   clip-path:polygon(0 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%)}
 .wrap>h2::after{content:"";flex:1 1 auto;height:7px;min-width:36px;background:var(--stripe);opacity:.85}
 .wrap>h2:first-child{margin-top:18px}
-/* A.T.力場 六角標記 + 等寬系統標籤 */
+/* A.T. Field hexagon mark + monospace system labels */
 .klabel::before{content:"⬡ ";color:var(--acc2)}
 figcaption{font-family:var(--mono);letter-spacing:.02em}
 figcaption::before{content:"▸ ";color:var(--acc);font-weight:700}
@@ -1107,17 +1107,17 @@ table th{font-family:var(--mono);letter-spacing:.08em;color:var(--acc)}
 a:hover{color:var(--acc2)}
 input:focus,select:focus,textarea:focus{border-color:var(--acc2)!important;outline:1px solid rgba(155,225,93,.5)}
 .hero .sysline{text-shadow:0 0 12px rgba(255,123,0,.65)}
-/* 終端機邊框角：卡片四角橙色括號 */
+/* Terminal frame corners: orange brackets on card corners */
 .card,.cx,.staff,details.chapter,details.ep{
   background-image:
    linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc)),
    linear-gradient(var(--acc),var(--acc)),linear-gradient(var(--acc),var(--acc));
   background-size:16px 2px,2px 16px,16px 2px,2px 16px;
   background-position:0 0,0 0,100% 100%,100% 100%;background-repeat:no-repeat}
-/* 手機 sub nav 改換行，唔橫向捲 */
+/* Mobile sub nav wraps instead of scrolling sideways */
 @media(max-width:700px){.pagehead .subrow{flex-wrap:wrap;overflow-x:visible}}
 
-/* ===== 人物／圖鑑卡 layout：圖片固定比例＋尺寸上限，文本獨立捲動 =====
+/* ===== Character / codex card layout: fixed-ratio capped images, text scrolls independently ===== */
    文本長短唔再改變圖片尺寸；同列卡片等高。 */
 .person{align-items:start}
 .person>img{width:100%;height:auto!important;min-height:0!important;aspect-ratio:4/3;
@@ -1158,7 +1158,7 @@ details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-r
   max-height:400px;object-fit:cover;object-position:center 28%}
 .gallery figure img{width:100%;height:auto;max-height:260px;object-fit:cover}
 
-/* ===== 文字 logo（EVA ARCHIVE）＋導航路徑整理 ===== */
+/* ===== Text logo (EVA ARCHIVE) + navigation path cleanup ===== */
 nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}
 .toolbar .brandlogo-btn{display:none;background:#000;border:1px solid var(--line);padding:3px;cursor:pointer;flex:0 0 auto;width:max-content}
 .toolbar .brandlogo-btn img{height:42px;width:42px;display:block}
@@ -1183,7 +1183,7 @@ nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}
 .detailview .impactcard .fulldesc{display:block}
 .detailview .impactcard .shortdesc{display:none}.mhcard img{width:100%;height:auto;display:block}
 
-/* ---------- 無障礙：skip link / 焦點 ---------- */
+/* ---------- Accessibility: skip link / focus ---------- */
 .skiplink{position:fixed;left:12px;top:-60px;z-index:200;background:var(--acc);color:#000;
   font-weight:700;padding:10px 18px;text-decoration:none;transition:top .15s}
 .skiplink:focus{top:12px;color:#000}
@@ -1192,11 +1192,11 @@ main:focus{outline:none}
   font-weight:700;text-align:left;padding:0;cursor:pointer}
 body.hide-spoil .spoil:not(.revealed):focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
 
-/* ===== 手機 header 緊湊化 =====
-   手機／平板（≤860px）：工具列收成一行（logo＋搜尋＋設定掣），
-   劇透／語言／字體／收藏／糾錯摺入設定面板，撳掣先展開；
-   子導航單行橫向捲動，唔再換行佔兩三行。
-   桌面：設定掣隱藏、面板 display:contents，版面不變。 */
+/* ===== Compact mobile header =====
+   Mobile/tablet (<=860px): toolbar collapses to one row (logo + search + settings button);
+   spoiler/language/font/bookmarks/report fold into the settings panel;
+   sub nav scrolls in a single row instead of wrapping over two or three lines.
+   Desktop: settings button hidden, panel display:contents, layout unchanged. */
 .toolstoggle{display:none}
 .toolpanel{display:contents}
 @media(max-width:860px){
@@ -1230,7 +1230,7 @@ body.hide-spoil .spoil:not(.revealed):focus-visible{outline:2px solid var(--acc2
   .pagehead .subrow button{min-height:38px;padding:6px 13px;font-size:13.5px}
 }
 @media(max-width:700px){
-  /* 麵包屑手機隱藏：子導航已標示目前頁，省一行高度 */
+  /* Breadcrumb hidden on mobile: the sub nav already shows the current page */
   .pagehead .crumb{display:none}
   .pagehead .subrow{flex:1 1 100%}
 }

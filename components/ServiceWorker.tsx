@@ -1,3 +1,7 @@
+/**
+ * Legacy Next.js service-worker registration. The Astro client
+ * runtime (src/scripts/client.ts) registers /sw.js directly.
+ */
 'use client';
 
 import { useEffect } from 'react';

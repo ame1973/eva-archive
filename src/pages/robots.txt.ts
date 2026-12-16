@@ -1,3 +1,7 @@
+/**
+ * robots.txt endpoint: allows crawling and points at the sitemap
+ * index.
+ */
 import type { APIRoute } from 'astro';
 import { SITE_URL } from '../../lib/seo';
 

@@ -1,3 +1,9 @@
+/**
+ * Legacy Next.js site shell (header, navigation, toolbar, footer).
+ * The Astro build renders the equivalent markup from
+ * src/components/SiteShell.astro + src/scripts/client.ts; this file
+ * remains only until the Astro version is accepted as production.
+ */
 'use client';
 
 /**

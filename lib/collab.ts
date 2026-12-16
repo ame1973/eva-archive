@@ -1,3 +1,12 @@
+/**
+ * Collaboration record loading (build time only).
+ *
+ * One JSON file per record in data/collab/, mirroring lib/news.ts:
+ * category, region tags, images, sources and the eight-language
+ * short/detail text live in the record; cards and detail pages are
+ * generated from it. Collab copy is purely descriptive (impact
+ * analysis lives in the impact section).
+ */
 import fs from 'node:fs';
 import path from 'node:path';
 import type { LocalizedText } from './i18n';

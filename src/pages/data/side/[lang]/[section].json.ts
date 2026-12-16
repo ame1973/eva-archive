@@ -1,3 +1,8 @@
+/**
+ * Detail-page sidebar pool endpoint: latest/random picks per
+ * language and section, fetched lazily by the client runtime so
+ * detail pages stay slim.
+ */
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { sidePoolItems, type DetailSection } from '../../../../../lib/details';
 import { LANGS, type Lang } from '../../../../../lib/locale';

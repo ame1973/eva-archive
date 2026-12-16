@@ -1,3 +1,9 @@
+/**
+ * Sitemap shard endpoint: one XML file per section/language/year
+ * group, referenced by the sitemap index (see
+ * scripts/generate-sitemap-index.mjs). Keeps every shard well under
+ * search-engine size limits despite tens of thousands of URLs.
+ */
 import type { APIRoute, GetStaticPaths } from 'astro';
 import news from '../../../lib/news';
 import { VIEWS } from '../../../lib/navigation';

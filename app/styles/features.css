@@ -280,7 +280,7 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .shareplat{font-size:calc((13px)*var(--fscale,1))}
 .shareignote{font-size:calc((12.5px)*var(--fscale,1))}
 
-/* Impact-chain summary cards: labelled 起點/過程/結果 segments,
+/* Impact-chain summary cards: labelled start/process/result segments,
    discreet small share button bottom-right */
 .synthgrid{grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));align-items:stretch;margin:14px 0 18px}
 .synthcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc);clip-path:var(--cut);padding:16px 18px 12px}

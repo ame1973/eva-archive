@@ -315,7 +315,7 @@ for (const lang of LANGS) {
   );
 }
 
-/* ---- no Fan/粉絲/影迷 branding on view pages ---- */
+/* ---- no fan-club branding on view pages ---- */
 for (const lang of LANGS) {
   for (const view of ['home', 'about', 'official']) {
     const html = read(
