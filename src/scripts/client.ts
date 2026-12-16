@@ -39,6 +39,11 @@ import {
 } from '../../lib/navigation';
 import { bookmarkCount, initPageRuntime } from '../../lib/page-runtime';
 import { CATKEY, HOT_KEYWORDS, NEWS_CATKEY, SEARCH_STR } from '../lib/shell';
+import {
+  decodeSearchShard,
+  type SearchEntry,
+  type SearchEntryTuple,
+} from '../../lib/search-entry';
 
 const main = document.getElementById('main');
 const view = main?.getAttribute('data-view') ?? 'home';
@@ -635,22 +640,6 @@ document.getElementById('lbNext')?.addEventListener('click', (e) => {
 
 /* ---------------- search (sharded index) ---------------- */
 
-interface SearchEntry {
-  view: string;
-  sub: string | null;
-  cat: string;
-  details: boolean;
-  idx: number;
-  title: string;
-  text: string;
-  type?: string;
-  id?: string;
-  newsCat?: string;
-  regions?: string[];
-  date?: string;
-  path?: string;
-  removed?: boolean;
-}
 
 let searchIndex: SearchEntry[] | null = null;
 let searchHaystacks: string[] | null = null;
@@ -673,9 +662,11 @@ function ensureSearchIndex(): void {
       const all: SearchEntry[] = [];
       for (const shard of manifest.shards) {
         if (searchLoadedFor !== lang) return;
-        const data: SearchEntry[] = await fetch(
-          `/data/search/${lang}/${shard}`,
-        ).then((r) => r.json());
+        const data = decodeSearchShard(
+          (await fetch(`/data/search/${lang}/${shard}`).then((r) =>
+            r.json(),
+          )) as SearchEntryTuple[],
+        );
         all.push(...data);
         searchIndex = [...all];
         searchHaystacks = all.map((entry) =>

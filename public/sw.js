@@ -3,12 +3,18 @@
    - Navigations (HTML): network-first, falling back to the cached
      page, then the offline page. New deploys are picked up on the
      next online visit; nothing stale is served while online.
-   - Hashed build assets (/_next/static/) and images: cache-first
-     (immutable, content-hashed names), refreshed in background.
-   - Everything else same-origin GET: stale-while-revalidate.
+   - Hashed build assets (/_astro/, /_next/static/): cache-first,
+     no revalidation (content-hashed names are immutable; a new
+     deploy references new names from network-first HTML).
+   - Images/fonts: cache-first, refreshed in background.
+   - Generated data (/data/list/, /data/side/, /data/bookmarks/):
+     network-first, so a new deploy's pagination/pools are never
+     mixed with stale shards; visited files stay available offline.
+   - Everything else same-origin GET (search shards, feeds):
+     stale-while-revalidate.
    Bump VERSION when this file's logic changes; old caches are
    deleted on activate. */
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL_CACHE = 'eva-shell-' + VERSION;
 const ASSET_CACHE = 'eva-assets-' + VERSION;
 const PAGE_CACHE = 'eva-pages-' + VERSION;
@@ -44,9 +50,15 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+function isHashedAsset(url) {
+  return (
+    url.pathname.startsWith('/_astro/') ||
+    url.pathname.startsWith('/_next/static/')
+  );
+}
+
 function isImmutableAsset(url) {
   return (
-    url.pathname.startsWith('/_next/static/') ||
     url.pathname.startsWith('/assets/images/') ||
     /\.(?:png|jpe?g|webp|svg|ico|woff2?)$/.test(url.pathname)
   );
@@ -83,6 +95,19 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  if (isHashedAsset(url)) {
+    event.respondWith(
+      caches.open(ASSET_CACHE).then(async (cache) => {
+        const cached = await cache.match(request);
+        if (cached) return cached;
+        const response = await fetch(request);
+        if (response.ok) cache.put(request, response.clone());
+        return response;
+      }),
+    );
+    return;
+  }
+
   if (isImmutableAsset(url)) {
     event.respondWith(
       caches.open(ASSET_CACHE).then(async (cache) => {
@@ -99,10 +124,14 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  /* Paginated list shards: network-first so a new deploy's
-     pagination is never mixed with a stale shard; visited shards
-     remain available offline. */
-  if (url.pathname.startsWith('/data/list/')) {
+  /* Generated data shards: network-first so a new deploy's
+     pagination/pools are never mixed with stale shards; visited
+     files remain available offline. */
+  if (
+    url.pathname.startsWith('/data/list/') ||
+    url.pathname.startsWith('/data/side/') ||
+    url.pathname.startsWith('/data/bookmarks/')
+  ) {
     event.respondWith(
       fetch(request)
         .then((response) => {

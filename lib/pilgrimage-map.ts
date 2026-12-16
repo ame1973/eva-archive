@@ -16,6 +16,7 @@ import {
   NavigationControl,
 } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
+import placesData from '../data/pilgrimage-places.json';
 
 export interface PilgrimagePlace {
   label: string;
@@ -30,9 +31,9 @@ const STYLE_URL =
   'https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json';
 
 export function mountPilgrimageMap(
-  places: PilgrimagePlace[],
   jumpToCard: (row: HTMLElement) => void,
 ): () => void {
+  const places = placesData as PilgrimagePlace[];
   const mapEl = document.getElementById('pilMap');
   const staticImg = document.getElementById('pilMapStatic');
   const rows = Array.from(

@@ -1,11 +1,7 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import news from '../../../lib/news';
 import { VIEWS } from '../../../lib/navigation';
-import {
-  absoluteLanguageAlternates,
-  absoluteUrl,
-  routePath,
-} from '../../../lib/seo';
+import { absoluteUrl, routePath } from '../../../lib/seo';
 import { detailItems } from '../../../lib/details';
 import { LANGS, localizedPath } from '../../../lib/locale';
 
@@ -14,27 +10,15 @@ import { LANGS, localizedPath } from '../../../lib/locale';
  * /sitemap/news-<year>.xml), same split and entries as the Next
  * app/sitemap.ts; scripts/generate-sitemap-index.mjs writes the
  * index at /sitemap.xml after the build. Every view and detail page
- * is listed once per language with hreflang alternates for all
- * eight plus x-default. News pagination and bookmarks are excluded.
+ * is listed once per language as loc + lastmod only: hreflang
+ * alternates live in each page's HTML head (repeating nine of them
+ * per URL was ~47MB of sitemap), and priority/changefreq are
+ * ignored by search engines. News pagination and bookmarks are
+ * excluded. lastmod is the publish date (publishedAt).
  */
-const PRIORITY: Record<string, number> = {
-  home: 1,
-  news: 0.9,
-  story: 0.9,
-  episodes: 0.8,
-  rebuild: 0.8,
-  people: 0.8,
-  scenes: 0.8,
-  impact: 0.8,
-  collab: 0.8,
-};
-
 interface SitemapEntry {
   url: string;
-  alternates: Record<string, string>;
   lastModified?: string;
-  changeFrequency: string;
-  priority: number;
 }
 
 export const getStaticPaths: GetStaticPaths = () => {
@@ -63,19 +47,14 @@ function entriesFor(id: string): SitemapEntry[] {
       (view) =>
         LANGS.map((lang) => ({
           url: absoluteUrl(routePath(view, lang)),
-          alternates: absoluteLanguageAlternates(routePath(view)),
           ...(view === 'home' || view === 'news'
-            ? { lastModified: latestNews, changeFrequency: 'daily' }
-            : { changeFrequency: 'monthly' }),
-          priority: PRIORITY[view] ?? 0.6,
+            ? { lastModified: latestNews }
+            : {}),
         })),
     );
     const feedUrls = LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath('/feed.xml', lang)),
-      alternates: absoluteLanguageAlternates('/feed.xml'),
       lastModified: latestNews,
-      changeFrequency: 'daily',
-      priority: 0.5,
     }));
     return [...viewUrls, ...feedUrls];
   }
@@ -88,12 +67,9 @@ function entriesFor(id: string): SitemapEntry[] {
   return items.flatMap((d) =>
     LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath(d.path, lang)),
-      alternates: absoluteLanguageAlternates(d.path),
       ...(d.publishedAt
         ? { lastModified: new Date(d.publishedAt + 'T00:00:00Z').toISOString() }
         : {}),
-      changeFrequency: 'monthly',
-      priority: 0.7,
     })),
   );
 }
@@ -103,24 +79,16 @@ export const GET: APIRoute = ({ params }) => {
   const urls = entries
     .map((entry) => {
       const lines = ['  <url>', `    <loc>${esc(entry.url)}</loc>`];
-      for (const [hreflang, href] of Object.entries(entry.alternates)) {
-        lines.push(
-          `    <xhtml:link rel="alternate" hreflang="${esc(hreflang)}" href="${esc(href)}" />`,
-        );
-      }
       if (entry.lastModified) {
         lines.push(`    <lastmod>${entry.lastModified}</lastmod>`);
       }
-      lines.push(`    <changefreq>${entry.changeFrequency}</changefreq>`);
-      lines.push(`    <priority>${entry.priority}</priority>`);
       lines.push('  </url>');
       return lines.join('\n');
     })
     .join('\n');
   const xml =
     '<?xml version="1.0" encoding="UTF-8"?>\n' +
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" ' +
-    'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls +
     '\n</urlset>\n';
   return new Response(xml, {

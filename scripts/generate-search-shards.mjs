@@ -18,13 +18,16 @@ for (let li=0; li<LANGS.length; li++) {
     if (e.removed) return;
     const key = e.view==='news' && e.date ? e.date.slice(0,4) : 'content';
     if (!shards.has(key)) shards.set(key, []);
-    shards.get(key).push({
-      idx, view:e.view, sub:e.sub??null, cat:e.cat, details:!!e.details,
-      type:e.type, id:e.id, newsCat:e.newsCat, regions:e.regions,
-      date:e.date, path:e.path,
-      title:(e.title?.[li]||e.title?.[3]||''),
-      text:(e.text?.[li]||e.text?.[3]||''),
-    });
+    /* Tuple form (lib/search-entry.ts): key names repeated per
+       entry were several MB across eight languages. Unused fields
+       (id, regions) are dropped; date is the publish date. */
+    shards.get(key).push([
+      idx, e.view, e.sub ?? null, e.cat, e.details ? 1 : 0,
+      e.type ?? null, e.newsCat ?? null, e.date ?? null,
+      e.path ?? null,
+      e.title?.[li] || e.title?.[3] || '',
+      e.text?.[li] || e.text?.[3] || '',
+    ]);
   });
   const dir = path.join(outRoot, LANGS[li]);
   fs.mkdirSync(dir,{recursive:true});
