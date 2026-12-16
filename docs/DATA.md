@@ -87,6 +87,30 @@ range covered. Fundamentally different collaborations or themes
 are still separate records. When a source cannot be verified,
 mark the record unconfirmed instead of guessing.
 
+## Merging vs splitting records
+
+**News** records distinguish stops, regions and stages: each stop
+or stage gets its own news record with its own title, copy,
+`publishedAt`, `eventPeriod`, `sources` and image.
+
+**Collaboration and impact** records may merge the stops, regions
+or stages of one collaboration/theme into a single card, but the
+title **and** body must then be adjusted to cover every stop —
+for example the afternoon-tea card's title names both the
+Shanghai and Shenzhen stops, and the body gives each stop its own
+section with dates, venue and content. `publishedAt` is the
+earliest source date across all stops; `eventPeriod` spans the
+whole run, with each stop's own period stated in the body.
+
+It is never allowed to write the title/body about one stop and
+tuck another in as a supplementary section (for example a
+trailing 「中國資訊」/"China update" supplement) without adjusting
+the title and body. Series records (multi-year product lines,
+touring exhibitions) must say so in the title, including the year
+range covered. Fundamentally different collaborations or themes
+are still separate records. When a source cannot be verified,
+mark the record unconfirmed instead of guessing.
+
 Record locations:
 
 - News: `data/news/<id>.json` (`publishedAt`, optional
