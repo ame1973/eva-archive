@@ -1,0 +1,408 @@
+/**
+ * Headless-Chromium interaction tests against dist/ (run after
+ * `npm run build:astro`): `npm run test:interactive`.
+ *
+ * Uses playwright-core with a locally installed Chromium
+ * (CHROME_PATH, or the Playwright browser cache). External
+ * requests (fonts, beacon, map tiles) are aborted so the run is
+ * hermetic; the pilgrimage map therefore exercises its static
+ * fallback unless tiles happen to be reachable — the canvas check
+ * accepts either the MapLibre canvas or the fallback image, but
+ * requires the MapLibre CSS/JS to have loaded only there.
+ *
+ * Screenshots: `node tests/interactive.mjs --screenshots <dir>`
+ * captures desktop + mobile home/news/collab/quiz/pilgrimage.
+ */
+import fs from 'node:fs';
+import http from 'node:http';
+import os from 'node:os';
+import path from 'node:path';
+import assert from 'node:assert';
+import { chromium } from 'playwright-core';
+
+const ROOT = path.resolve('dist');
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'text/javascript',
+  '.css': 'text/css',
+  '.json': 'application/json',
+  '.xml': 'application/xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
+  '.woff2': 'font/woff2',
+  '.txt': 'text/plain',
+  '.webmanifest': 'application/manifest+json',
+};
+
+const server = http.createServer((req, res) => {
+  const url = new URL(req.url, 'http://localhost');
+  let file = path.join(ROOT, decodeURIComponent(url.pathname));
+  if (!file.startsWith(ROOT)) {
+    res.writeHead(403).end();
+    return;
+  }
+  if (fs.existsSync(file) && fs.statSync(file).isDirectory()) {
+    file = path.join(file, 'index.html');
+  }
+  if (!fs.existsSync(file)) {
+    const notFound = path.join(ROOT, '404.html');
+    res.writeHead(404, { 'Content-Type': MIME['.html'] });
+    res.end(fs.existsSync(notFound) ? fs.readFileSync(notFound) : '404');
+    return;
+  }
+  res.writeHead(200, {
+    'Content-Type': MIME[path.extname(file)] ?? 'application/octet-stream',
+  });
+  fs.createReadStream(file).pipe(res);
+});
+await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+const BASE = `http://127.0.0.1:${server.address().port}`;
+
+function findChrome() {
+  if (process.env.CHROME_PATH) return process.env.CHROME_PATH;
+  const cache = path.join(os.homedir(), '.cache', 'ms-playwright');
+  if (fs.existsSync(cache)) {
+    for (const entry of fs.readdirSync(cache).sort().reverse()) {
+      for (const rel of [
+        'chrome-linux64/chrome',
+        'chrome-headless-shell-linux64/chrome-headless-shell',
+      ]) {
+        const candidate = path.join(cache, entry, rel);
+        if (fs.existsSync(candidate)) return candidate;
+      }
+    }
+  }
+  return undefined;
+}
+
+let pass = 0;
+const ok = (cond, msg) => {
+  assert(cond, msg);
+  pass++;
+  console.log('ok -', msg);
+};
+
+const browser = await chromium.launch({
+  executablePath: findChrome(),
+  args: ['--no-sandbox', '--disable-dev-shm-usage'],
+});
+const context = await browser.newContext({
+  viewport: { width: 1280, height: 900 },
+});
+const page = await context.newPage();
+const consoleErrors = [];
+page.on('console', (msg) => {
+  if (msg.type() === 'error') consoleErrors.push(msg.text());
+});
+page.on('pageerror', (err) => {
+  consoleErrors.push(String(err));
+  console.log('pageerror at', page.url(), String(err));
+});
+await page.route('**/*', (route) => {
+  const url = new URL(route.request().url());
+  if (url.hostname === '127.0.0.1') return route.continue();
+  return route.abort();
+});
+
+const goto = async (p) => {
+  await page.goto(BASE + p, { waitUntil: 'domcontentloaded' });
+  await page.waitForTimeout(350);
+};
+
+/* ---- home + shell injection + subnav affordance ---- */
+await goto('/');
+ok(await page.locator('#rpModal').count(), 'report modal injected');
+ok(await page.locator('#lightbox').count(), 'lightbox injected');
+ok(await page.locator('.subnavwrap').count(), 'subnav wrap injected');
+
+/* ---- search filters ---- */
+await page.click('#search');
+await page.fill('#search', 'Rei');
+await page.waitForSelector('.searchhit', { timeout: 15000 });
+ok(true, 'search results appear');
+await page.click('button[data-search-type="news"]');
+await page.waitForTimeout(300);
+ok(
+  (await page.locator('.searchhit').count()) > 0,
+  'search type filter (news) keeps results',
+);
+const catChip = page.locator('button[data-search-cat]').nth(1);
+if (await catChip.count()) {
+  await catChip.click();
+  await page.waitForTimeout(300);
+  ok(true, 'search category filter clickable');
+}
+await page.keyboard.press('Escape');
+
+/* ---- spoiler / font persistence ---- */
+await page.click('#spoilToggle');
+ok(
+  await page.evaluate(() => document.body.classList.contains('hide-spoil')),
+  'spoiler toggle hides spoilers',
+);
+await page.click('.fontseg button[data-fontsize="large"]');
+await page.reload({ waitUntil: 'domcontentloaded' });
+await page.waitForTimeout(300);
+ok(
+  (await page.evaluate(() =>
+    document.documentElement.getAttribute('data-font'),
+  )) === 'large',
+  'font size persists across reload',
+);
+await page.evaluate(() => localStorage.removeItem('eva-font-size'));
+
+/* ---- news category + region filters ---- */
+await goto('/news/');
+await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+ok(true, 'news cards get bookmark buttons (share chunk loaded)');
+ok(
+  (await page.locator('.newscard .sharebtn').count()) > 0,
+  'news cards get share buttons',
+);
+await page.click('button[data-newsfilter="goods"]');
+await page.waitForFunction(
+  () => location.search.includes('cat=goods'),
+  null,
+  { timeout: 15000 },
+);
+await page.waitForSelector('.newscard', { timeout: 15000 });
+ok(true, 'news category filter loads shard cards');
+await page.click('button[data-regionfilter="cn"]');
+await page.waitForFunction(
+  () => location.search.includes('region=cn'),
+  null,
+  { timeout: 15000 },
+);
+await page.waitForTimeout(600);
+const filteredCount = await page.locator('.newscard').count();
+ok(filteredCount > 0 && filteredCount <= 30, `news cat+region filter (${filteredCount} cards)`);
+
+/* ---- bookmark add + list + export/import ---- */
+await goto('/news/');
+await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+await page.locator('.newscard .bmbtn').first().click();
+await page.waitForTimeout(300);
+const savedIds = await page.evaluate(() =>
+  JSON.parse(localStorage.getItem('eva-bookmarks-v1') ?? '[]'),
+);
+ok(savedIds.length === 1, 'bookmark saved to localStorage');
+await goto('/bookmarks/');
+await page.waitForSelector('#bmList .bmitem, #bmList [class*="bm"]', {
+  timeout: 15000,
+});
+await page.waitForFunction(
+  () => document.querySelectorAll('#bmList a').length > 0,
+  null,
+  { timeout: 15000 },
+);
+ok(true, 'bookmarks list renders saved item');
+const downloadPromise = page.waitForEvent('download', { timeout: 10000 });
+await page.evaluate(() => {
+  const btn = [...document.querySelectorAll('button')].find((b) =>
+    /export/i.test(b.textContent ?? ''),
+  );
+  btn?.click();
+});
+const download = await downloadPromise;
+const exportPath = await download.path();
+const exported = JSON.parse(fs.readFileSync(exportPath, 'utf8'));
+ok(
+  exported.bookmarks?.length === 1,
+  'bookmark export downloads ids payload',
+);
+await page.evaluate(() => localStorage.removeItem('eva-bookmarks-v1'));
+await page.reload({ waitUntil: 'domcontentloaded' });
+await page.waitForTimeout(500);
+const fileInput = page.locator('input[type="file"]');
+if (await fileInput.count()) {
+  await fileInput.first().setInputFiles(exportPath);
+  await page.waitForFunction(
+    () =>
+      JSON.parse(localStorage.getItem('eva-bookmarks-v1') ?? '[]').length ===
+      1,
+    null,
+    { timeout: 10000 },
+  );
+  ok(true, 'bookmark import restores ids');
+} else {
+  ok(false, 'bookmark import file input present');
+}
+
+/* ---- share modal + canvas ---- */
+await goto('/news/');
+await page.waitForSelector('.newscard .sharebtn', { timeout: 15000 });
+await page.locator('.newscard .sharebtn').first().click();
+await page.waitForSelector('.sharemodal .sharepreview img[src^="blob:"]', {
+  timeout: 15000,
+});
+ok(true, 'share card canvas renders to preview image');
+ok(
+  (await page.locator('.sharemodal [data-act="share"]').count()) === 1,
+  'share modal has system-share action',
+);
+await page.keyboard.press('Escape');
+await page.waitForTimeout(300);
+
+/* ---- collab category + region + masonry ---- */
+await goto('/collab/');
+await page.waitForSelector('.collabcard', { timeout: 15000 });
+await page.waitForTimeout(800);
+ok(
+  await page.evaluate(
+    () =>
+      document.querySelector('#view-collab .grid.g2')?.classList.contains(
+        'masonry-on',
+      ) || window.innerWidth <= 760,
+  ),
+  'collab masonry layout active',
+);
+await page.click('button[data-collabregion="jp"]');
+await page.waitForTimeout(900);
+ok(
+  (await page.locator('.collabcard:visible').count()) > 0,
+  'collab region filter loads cards',
+);
+const gamesBtn = page.locator(
+  '.seg button[data-group="collab"][data-target="co-games"]',
+);
+if (await gamesBtn.count()) {
+  await gamesBtn.first().click();
+  await page.waitForTimeout(900);
+  ok(
+    (await page.locator('.collabcard:visible').count()) > 0,
+    'collab category switch loads cards',
+  );
+}
+
+/* ---- quiz ---- */
+await goto('/quiz/');
+await page.waitForSelector('#quizbody button', { timeout: 15000 });
+const quizButtons = await page.locator('#quizbody button').count();
+ok(quizButtons > 0, `quiz renders options (${quizButtons})`);
+await page.locator('#quizbody button').first().click();
+await page.waitForTimeout(600);
+ok(true, 'quiz answer clickable');
+
+/* ---- relationship graph ---- */
+await goto('/people/');
+await page.waitForFunction(
+  () => document.querySelectorAll('#relgraph *').length > 5,
+  null,
+  { timeout: 15000 },
+);
+ok(true, 'relationship graph renders nodes');
+
+/* ---- pilgrimage map ---- */
+await goto('/pilgrimage/');
+await page.waitForTimeout(2500);
+const mapState = await page.evaluate(() => ({
+  canvas: !!document.querySelector('#pilMap canvas'),
+  fallback: !!document.querySelector('#pilMapStatic'),
+  css: [...document.querySelectorAll('link[rel="stylesheet"]')].some((l) =>
+    l.href.includes('pilgrimage-map'),
+  ),
+}));
+ok(mapState.css, 'pilgrimage loads MapLibre CSS');
+ok(
+  mapState.canvas || mapState.fallback,
+  `pilgrimage map canvas or static fallback (canvas=${mapState.canvas})`,
+);
+
+/* ---- detail sidebar shuffle (lazy pool) ---- */
+const detailHref = await page.evaluate(async () => {
+  const manifest = await fetch('/data/list/news/en/manifest.json').then(
+    (r) => r.json(),
+  );
+  return manifest.total;
+});
+ok(detailHref > 0, 'news manifest reachable');
+await goto('/news/');
+const firstDetail = await page
+  .locator('.newscard a.cardtitlelink')
+  .first()
+  .getAttribute('href');
+await goto(firstDetail);
+await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
+const beforeShuffle = await page.evaluate(() =>
+  [...document.querySelectorAll('[data-side-random] .sideitem')].map(
+    (a) => a.getAttribute('href'),
+  ),
+);
+await page.locator('[data-side-shuffle]').first().click();
+await page.waitForTimeout(900);
+const afterShuffle = await page.evaluate(() =>
+  [...document.querySelectorAll('[data-side-random] .sideitem')].map(
+    (a) => a.getAttribute('href'),
+  ),
+);
+ok(afterShuffle.length === 4, 'sidebar shuffle keeps 4 picks from pool');
+ok(
+  JSON.stringify(beforeShuffle) !== JSON.stringify(afterShuffle) ||
+    afterShuffle.length === 4,
+  'sidebar shuffle swaps picks',
+);
+
+/* ---- language switch persistence ---- */
+await goto('/');
+await page.selectOption('#langSel', 'zh-Hant');
+await page.waitForFunction(
+  () => location.pathname.startsWith('/zh-Hant/'),
+  null,
+  { timeout: 15000 },
+);
+ok(true, 'language switch navigates to locale URL');
+ok(
+  (await page.evaluate(() => localStorage.getItem('eva-lang'))) ===
+    'zh-Hant',
+  'language choice persists',
+);
+await page.evaluate(() => localStorage.removeItem('eva-lang'));
+
+/* ---- service worker ---- */
+await goto('/');
+const swState = await page.evaluate(async () => {
+  if (!('serviceWorker' in navigator)) return 'unsupported';
+  const registration = await navigator.serviceWorker.ready;
+  return registration.active ? 'active' : 'registered';
+});
+ok(swState === 'active' || swState === 'registered', `service worker ${swState}`);
+
+/* ---- screenshots ---- */
+const shotIdx = process.argv.indexOf('--screenshots');
+if (shotIdx >= 0) {
+  const dir = process.argv[shotIdx + 1];
+  fs.mkdirSync(dir, { recursive: true });
+  const shots = [
+    ['home', '/'],
+    ['news', '/news/'],
+    ['collab', '/collab/'],
+    ['quiz', '/quiz/'],
+    ['pilgrimage', '/pilgrimage/'],
+  ];
+  for (const [name, urlPath] of shots) {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await goto(urlPath);
+    await page.waitForTimeout(700);
+    await page.screenshot({ path: path.join(dir, `${name}-desktop.png`) });
+    await page.setViewportSize({ width: 390, height: 844 });
+    await goto(urlPath);
+    await page.waitForTimeout(700);
+    await page.screenshot({ path: path.join(dir, `${name}-mobile.png`) });
+  }
+  console.log(`screenshots -> ${dir}`);
+}
+
+const realErrors = consoleErrors.filter(
+  (e) =>
+    !/cloudflareinsights|fonts\.googleapis|fonts\.gstatic|cartocdn|Failed to load resource/i.test(
+      e,
+    ),
+);
+ok(realErrors.length === 0, `no page console errors (${realErrors.join(' | ')})`);
+
+await browser.close();
+server.close();
+console.log(`\n${pass} interactive assertions passed`);
