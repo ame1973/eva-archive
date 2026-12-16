@@ -111,6 +111,11 @@ for (const {file,id,r} of records('news')) {
       errors.push(`${file}: coverage.sourceImages must be a non-negative integer`);
     else if (included < r.coverage.sourceImages && !r.coverage.imagesOmitted)
       errors.push(`${file}: ${r.coverage.sourceImages - included} source image(s) omitted without coverage.imagesOmitted reason`);
+    /* A retrieval failure is not an omission reason (DATA.md):
+       read the raw page HTML / direct image URLs and try the
+       download before omitting anything. */
+    if (/could not be retrieved|not retrieved|拎唔到|抓取失敗|detail_missing/i.test(r.coverage.imagesOmitted || ''))
+      errors.push(`${file}: coverage.imagesOmitted cites a retrieval failure — retry via raw HTML/direct image URLs, or leave pending re-audit`);
     if (r.coverage.detailsChecked !== true)
       errors.push(`${file}: coverage.detailsChecked must be true once audited`);
   }
