@@ -994,13 +994,25 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
 @media(min-width:981px){.graphlayout{grid-template-columns:1.55fr 1fr}
   .graphlayout .ginfo{position:sticky;top:132px}}
 .graphwrap{margin:0;padding:12px 8px}
-.graphwrap svg{max-width:none}
-.gnode{cursor:pointer;outline:none}
+.graphwrap svg{max-width:none;touch-action:none;cursor:grab}
+.graphwrap svg:active{cursor:grabbing}
+.graphwrap svg:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.graphtools{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 4px 8px}
+.graphtools .gtools{display:flex;gap:6px;flex-wrap:wrap}
+.graphtools button{background:var(--chip);border:1px solid var(--line);color:var(--ink);
+  clip-path:var(--cut-sm);min-height:38px;min-width:42px;padding:6px 13px;
+  font-size:13.5px;font-weight:700;font-family:inherit;cursor:pointer}
+.graphtools button:hover{border-color:var(--amber);color:var(--amber)}
+.graphtools button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#000}
+.graphtools button[aria-pressed="true"]:hover{color:#000}
+.gnode{cursor:grab;outline:none}
 .gnode rect{fill:#000;stroke:var(--acc);stroke-width:2}
 .gnode text{fill:var(--ink);font-family:var(--serif);font-size:15px;font-weight:900;
   text-anchor:middle;dominant-baseline:central;pointer-events:none;letter-spacing:.04em}
 .gnode.main rect{fill:var(--acc);stroke:var(--acc)}
 .gnode.main text{fill:#000}
+.gnode.support rect{stroke:var(--acc-dim);stroke-dasharray:5 4}
+.gnode.support text{fill:var(--ink-dim,var(--ink));font-size:13.5px}
 .gnode:hover rect{stroke:var(--amber)}
 .gnode:focus-visible rect{stroke:var(--acc2);stroke-width:3}
 .gnode.sel rect{stroke:var(--red);stroke-width:3.5}
