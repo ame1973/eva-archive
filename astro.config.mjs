@@ -6,8 +6,10 @@
 // seven languages are locale-prefixed, and every page is a
 // directory with an index.html (trailing-slash URLs).
 import { defineConfig } from 'astro/config';
-import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import sharp from 'sharp';
 
 /**
  * Drop the quotes around attribute values that do not need them
@@ -83,6 +85,71 @@ const SLIM_PAGE =
  *   elsewhere (the CSS file itself stays in dist/_astro).
  * - Slim pages get attribute quotes dropped (see unquoteAttrs).
  */
+
+/**
+ * Dist image optimization: backfill batches add tens of MB of
+ * source WebP per merge (tall infographics at 1000-1200px wide,
+ * quality ~80), which pushed dist back over the 400MB budget
+ * even after the HTML slimming. Source assets stay untouched
+ * (main keeps the originals); the dist copies over 50KB are
+ * capped at 900px wide and re-encoded at WebP quality 70 —
+ * card display width is at most ~760px, and the lightbox still
+ * gets a 900px image. Results are cached by content hash in
+ * .cache/image-opt (CI caches that directory), so repeat builds
+ * only process new or changed images. Animated WebP is skipped.
+ */
+const IMAGE_CACHE = join(process.cwd(), '.cache', 'image-opt');
+async function optimizeImages(root, logger) {
+  const dir = join(root, 'assets', 'images');
+  let names;
+  try {
+    names = await readdir(dir);
+  } catch {
+    return { count: 0, before: 0, after: 0 };
+  }
+  await mkdir(IMAGE_CACHE, { recursive: true });
+  const targets = names.filter((name) => name.endsWith('.webp'));
+  let count = 0;
+  let before = 0;
+  let after = 0;
+  let index = 0;
+  const worker = async () => {
+    while (index < targets.length) {
+      const name = targets[index++];
+      const file = join(dir, name);
+      const input = await readFile(file);
+      if (input.length <= 50 * 1024) continue;
+      const hash = createHash('sha256')
+        .update(input)
+        .update('cap900-q70')
+        .digest('hex')
+        .slice(0, 24);
+      const cached = join(IMAGE_CACHE, `${hash}.webp`);
+      let output;
+      try {
+        output = await readFile(cached);
+      } catch {
+        const image = sharp(input, { animated: true });
+        const meta = await image.metadata();
+        if ((meta.pages ?? 1) > 1) continue;
+        output = await sharp(input)
+          .resize({ width: 900, withoutEnlargement: true })
+          .webp({ quality: 70 })
+          .toBuffer();
+        await writeFile(cached, output);
+      }
+      if (output.length < input.length) {
+        await writeFile(file, output);
+        count++;
+        before += input.length;
+        after += output.length;
+      }
+    }
+  };
+  await Promise.all(Array.from({ length: 8 }, worker));
+  return { count, before, after };
+}
+
 const slimPages = {
   name: 'slim-pages',
   hooks: {
@@ -129,9 +196,13 @@ const slimPages = {
         }
       };
       await Promise.all(Array.from({ length: 32 }, worker));
+      const images = await optimizeImages(root, logger);
       logger.info(
         `slim-pages: removed MapLibre CSS link from ${pruned} pages, ` +
-          `unquoted attributes on ${unquoted} slim pages`,
+          `unquoted attributes on ${unquoted} slim pages, ` +
+          `optimized ${images.count} images ` +
+          `(${(images.before / 1e6).toFixed(1)}MB -> ` +
+          `${(images.after / 1e6).toFixed(1)}MB)`,
       );
     },
   },

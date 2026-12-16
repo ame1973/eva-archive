@@ -36,6 +36,15 @@ jobs:
           key: ${{ runner.os }}-astro-${{ hashFiles('package-lock.json') }}
           restore-keys: |
             ${{ runner.os }}-astro-
+      # Optimized dist images, keyed by content hash in the build
+      # (astro.config.mjs); restore-keys lets a backfill batch
+      # reuse every unchanged image's optimized copy.
+      - uses: actions/cache@v4
+        with:
+          path: .cache/image-opt
+          key: ${{ runner.os }}-image-opt-${{ hashFiles('public/assets/images/**') }}
+          restore-keys: |
+            ${{ runner.os }}-image-opt-
       - run: npm ci --prefer-offline --no-audit --no-fund
       - run: npm run validate
       - name: Build (Astro)
