@@ -37,10 +37,10 @@ non-commercial archive; please keep contributions in that spirit.
 
 ```sh
 npm ci
-npm run dev:astro      # local Astro dev server
+npm run dev      # local Astro dev server
 npm run validate       # data schema validation
 npm run typecheck
-npm run build:astro    # production build into dist/
+npm run build    # production build into dist/
 npm test               # static-output tests (needs a build first)
 ```
 
