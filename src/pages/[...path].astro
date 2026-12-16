@@ -1,0 +1,101 @@
+---
+/**
+ * Every HTML route, statically generated:
+ *   - all views x 8 locales (English unprefixed, the rest prefixed)
+ *   - all detail pages x 8 (news/codex/impact/collab/scenes/people,
+ *     slug URLs from lib/details.ts + data/slugs.json)
+ *   - news pagination x 8 (30 per page, /news/1/ ... /news/N/)
+ * A single catch-all keeps the English view routes, locale routes
+ * and detail routes from colliding as rival dynamic patterns; the
+ * path list is enumerated explicitly here. Old code-id URLs and
+ * moved-collab impact URLs are tiny post-build redirect stubs
+ * (scripts/generate-redirects.mjs), not routes.
+ */
+import { getCollection } from 'astro:content';
+import EvaPage from '../components/EvaPage.astro';
+import { LANGS, type Lang } from '../../lib/locale';
+import { VIEWS } from '../../lib/navigation';
+import { detailItems, type DetailSection } from '../../lib/details';
+import { NEWS_PAGES } from '../../lib/news';
+import {
+  DETAIL_SECTIONS,
+  renderDetail,
+  renderNewsPage,
+  renderView,
+  type RenderedPage,
+} from '../lib/routes';
+
+type RouteProps =
+  | { kind: 'view'; lang: Lang; view: string }
+  | { kind: 'detail'; lang: Lang; section: DetailSection; id: string }
+  | { kind: 'newsPage'; lang: Lang; page: number };
+
+export async function getStaticPaths() {
+  /* Content Collections validate every news/collab record at build
+     time; assert they agree with the lib data flow that renders
+     the pages, so a record can never validate in one and vanish
+     from the other. */
+  const [newsCollection, collabCollection] = await Promise.all([
+    getCollection('news'),
+    getCollection('collab'),
+  ]);
+  const assertCollection = (
+    name: string,
+    collection: { data: { id: string } }[],
+    section: DetailSection,
+  ) => {
+    const items = detailItems(section);
+    const collectionIds = new Set(collection.map((entry) => entry.data.id));
+    if (
+      collection.length !== items.length ||
+      items.some((item) => !collectionIds.has(item.id))
+    ) {
+      throw new Error(
+        `${name} collection (${collection.length}) disagrees with lib ${section} records (${items.length})`,
+      );
+    }
+  };
+  assertCollection('news', newsCollection, 'news');
+  assertCollection('collab', collabCollection, 'collab');
+
+  const paths: { params: { path: string | undefined }; props: RouteProps }[] =
+    [];
+  for (const lang of LANGS) {
+    const prefix = lang === 'en' ? '' : `${lang}/`;
+    for (const view of VIEWS) {
+      const path =
+        view === 'home'
+          ? prefix === ''
+            ? undefined
+            : prefix.replace(/\/$/, '')
+          : `${prefix}${view}`;
+      paths.push({ params: { path }, props: { kind: 'view', lang, view } });
+    }
+    for (const section of DETAIL_SECTIONS) {
+      for (const item of detailItems(section)) {
+        paths.push({
+          params: { path: `${prefix}${section}/${item.slug}` },
+          props: { kind: 'detail', lang, section, id: item.slug },
+        });
+      }
+    }
+    for (let page = 1; page <= NEWS_PAGES; page++) {
+      paths.push({
+        params: { path: `${prefix}news/${page}` },
+        props: { kind: 'newsPage', lang, page },
+      });
+    }
+  }
+  return paths;
+}
+
+const props = Astro.props as RouteProps;
+let page: RenderedPage | null;
+if (props.kind === 'view') page = renderView(props.view, props.lang);
+else if (props.kind === 'detail')
+  page = renderDetail(props.section, props.id, props.lang);
+else page = renderNewsPage(props.page, props.lang);
+if (!page) throw new Error(`No page rendered for ${JSON.stringify(props)}`);
+---
+
+<EvaPage lang={props.lang} page={page} />
