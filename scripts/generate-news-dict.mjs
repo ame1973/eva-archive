@@ -17,6 +17,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  publishedAtOf,
+  formatLocalizedDate,
+  eventPeriodLocalized,
+} from './dates.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const dir = path.join(root, 'data', 'news');
@@ -25,9 +30,12 @@ const byFile = fs
   .filter((f) => f.endsWith('.json'))
   .sort()
   .map((file) => JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')));
-/* Newest first, matching the news listing order. */
+/* Newest published first, matching the news listing order
+   (publishedAt, never the event period). */
 const records = [...byFile].sort(
-  (a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id),
+  (a, b) =>
+    publishedAtOf(b).localeCompare(publishedAtOf(a)) ||
+    b.id.localeCompare(a.id),
 );
 
 const dict = {};
@@ -100,7 +108,14 @@ function newsSearchEntry(r) {
         ...r.regions
           .filter((g) => g in REGKEY)
           .map((g) => plain(at(labelDict[REGKEY[g]]))),
-        plain(at(r.i18n.date)),
+        /* Publish date display (publishedAt), plus the event
+           period as searchable text only — never as the date. */
+        plain(
+          r.publishedAt
+            ? formatLocalizedDate(r.publishedAt)[i]
+            : at(r.i18n.date),
+        ),
+        plain(eventPeriodLocalized(r.eventPeriod)?.[i] ?? ''),
         plain(at(r.i18n.t)),
         /* short + full: full usually opens with the short text,
            so only prepend short when it adds anything. */
@@ -122,7 +137,7 @@ function newsSearchEntry(r) {
     id: r.id,
     newsCat: r.category,
     regions: r.regions,
-    date: r.date,
+    date: publishedAtOf(r),
     path: `/news/${r.id}/`,
     title: r.i18n.t,
     text,

@@ -38,7 +38,7 @@ interface SitemapEntry {
 }
 
 export const getStaticPaths: GetStaticPaths = () => {
-  const years = [...new Set(news.map((r) => r.date.slice(0, 4)))].sort();
+  const years = [...new Set(news.map((r) => (r.publishedAt ?? r.date).slice(0, 4)))].sort();
   return [
     { params: { id: 'views' } },
     { params: { id: 'content' } },
@@ -55,8 +55,8 @@ function esc(x: string): string {
 }
 
 function entriesFor(id: string): SitemapEntry[] {
-  const latestNews = news[0]?.date
-    ? new Date(news[0].date + 'T00:00:00Z').toISOString()
+  const latestNews = (news[0]?.publishedAt ?? news[0]?.date)
+    ? new Date((news[0].publishedAt ?? news[0].date) + 'T00:00:00Z').toISOString()
     : undefined;
   if (id === 'views') {
     const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
@@ -83,14 +83,14 @@ function entriesFor(id: string): SitemapEntry[] {
     id === 'content'
       ? detailItems().filter((d) => d.section !== 'news')
       : detailItems('news').filter(
-          (d) => d.date?.slice(0, 4) === id.replace('news-', ''),
+          (d) => d.publishedAt?.slice(0, 4) === id.replace('news-', ''),
         );
   return items.flatMap((d) =>
     LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath(d.path, lang)),
       alternates: absoluteLanguageAlternates(d.path),
-      ...(d.date
-        ? { lastModified: new Date(d.date + 'T00:00:00Z').toISOString() }
+      ...(d.publishedAt
+        ? { lastModified: new Date(d.publishedAt + 'T00:00:00Z').toISOString() }
         : {}),
       changeFrequency: 'monthly',
       priority: 0.7,

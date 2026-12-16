@@ -22,6 +22,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  publishedAtOf,
+  formatLocalizedDate,
+  eventPeriodLocalized,
+} from './dates.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const outRoot = path.join(root, 'public', 'data', 'list');
@@ -117,7 +122,9 @@ function chunks(list, size) {
 
 const newsSearchIdx = readJson(path.join(root, 'data', 'news-search-idx.json'));
 const news = loadRecords(path.join(root, 'data', 'news')).sort(
-  (a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id),
+  (a, b) =>
+    publishedAtOf(b).localeCompare(publishedAtOf(a)) ||
+    b.id.localeCompare(a.id),
 );
 
 function newsItem(r, li) {
@@ -139,7 +146,12 @@ function newsItem(r, li) {
       : null,
     link: r.link || '',
     source: r.source || '',
-    date: pick(r.i18n.date, li),
+    /* Card date is publishedAt; eventPeriod travels separately. */
+    date: r.publishedAt
+      ? formatLocalizedDate(r.publishedAt)[li]
+      : pick(r.i18n.date, li),
+    publishedAt: publishedAtOf(r),
+    eventPeriod: eventPeriodLocalized(r.eventPeriod)?.[li] ?? null,
     title: pick(r.i18n.t, li),
     short: pick(r.i18n.short, li),
     points,
@@ -165,6 +177,11 @@ function collabItem(r, li) {
     regions: r.regions,
     searchIdx: r.searchIdx ?? null,
     unconfirmed: Boolean(r.unconfirmed),
+    publishedAt: r.publishedAt ?? null,
+    publishedDisplay: r.publishedAt
+      ? formatLocalizedDate(r.publishedAt)[li]
+      : null,
+    eventPeriod: eventPeriodLocalized(r.eventPeriod)?.[li] ?? null,
     title: pick(r.i18n.t, li) || r.titleFallback || '',
     org: pick(r.i18n.o, li),
     short: pick(r.i18n.s, li),

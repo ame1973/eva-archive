@@ -2,10 +2,10 @@
  * RSS 2.0 feeds, one per language: /feed.xml (English) and
  * /<locale>/feed.xml for the seven prefixed languages.
  *
- * The main feed carries the latest 100 dated items; the archive
+ * The main feed carries the latest 100 published items; the archive
  * feed (/feed-archive.xml) carries every detail page (news, codex, impact, collab,
- * scenes, people) in that language, newest news first; undated
- * archive items follow without a pubDate rather than a fabricated
+ * scenes, people) in that language, newest news first; items without a
+ * publishedAt follow without a pubDate rather than a fabricated
  * one. Generated at build time from the same detail data as the
  * sitemap, so new records appear automatically. Server-only.
  */
@@ -53,15 +53,15 @@ function cdata(x: string): string {
 
 export function buildFeed(lang: Lang, archive = false): string {
   const items = detailItems();
-  const dated = items
-    .filter((d) => d.date)
-    .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
-  const undated = items.filter((d) => !d.date);
-  const ordered = archive ? [...dated, ...undated] : dated.slice(0, 100);
+  const published = items
+    .filter((d) => d.publishedAt)
+    .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''));
+  const unpublished = items.filter((d) => !d.publishedAt);
+  const ordered = archive ? [...published, ...unpublished] : published.slice(0, 100);
   const home = absoluteUrl(localizedPath('/', lang));
   const self = absoluteUrl(localizedPath(archive ? '/feed-archive.xml' : '/feed.xml', lang));
-  const lastBuild = dated[0]?.date
-    ? new Date(dated[0].date + 'T00:00:00Z').toUTCString()
+  const lastBuild = published[0]?.publishedAt
+    ? new Date(published[0].publishedAt + 'T00:00:00Z').toUTCString()
     : new Date(0).toUTCString();
 
   const itemXml = ordered
@@ -76,9 +76,9 @@ export function buildFeed(lang: Lang, archive = false): string {
         `      <guid isPermaLink="true">${esc(url)}</guid>`,
         `      <category>${esc(d.section)}</category>`,
       ];
-      if (d.date) {
+      if (d.publishedAt) {
         lines.push(
-          `      <pubDate>${new Date(d.date + 'T00:00:00Z').toUTCString()}</pubDate>`,
+          `      <pubDate>${new Date(d.publishedAt + 'T00:00:00Z').toUTCString()}</pubDate>`,
         );
       }
       if (desc) lines.push(`      <description>${cdata(desc)}</description>`);
