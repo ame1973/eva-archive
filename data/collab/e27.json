@@ -1,126 +1,753 @@
 {
- "id": "e27",
- "category": "events",
- "order": 214,
- "regions": [
-  "cn"
- ],
- "search": "EVA 藝術與潮流遇見EVA 上海展 2024 |cat.collab",
- "searchIdx": 1262,
- "unconfirmed": false,
- "titleFallback": "「藝術與潮流・遇見 EVA」中國首展上海站",
- "images": [
-  {
-   "src": "/assets/images/img-545d45c515.webp",
-   "alt": "「藝術與潮流・遇見 EVA」中國首展上海站 — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://weibo.com/3173412402/OlYlrBweZ",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-07-04"
-  },
-  {
-   "href": "https://weibo.com/3173412402/OnbPIm15L",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-07-12"
-  },
-  {
-   "href": "https://weibo.com/3173412402/OnmCCEr9T",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-07-13"
-  },
-  {
-   "href": "https://weibo.com/3173412402/OnZtFlLT9",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-07-17"
-  },
-  {
-   "href": "https://weibo.com/3173412402/OoKBVwcac",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-07-22"
-  },
-  {
-   "href": "https://weibo.com/3173412402/Op3s5g79Q",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-07-24"
-  },
-  {
-   "href": "https://weibo.com/3173412402/OqrjIqw6i",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-08-02"
-  },
-  {
-   "href": "https://weibo.com/3173412402/OqrM2AjR6",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-08-02"
-  },
-  {
-   "href": "https://weibo.com/3173412402/Ot0KLtcyS",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-08-19"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "「藝術與潮流・遇見 EVA」中國首展上海站",
-   "「藝術與潮流・遇見 EVA」中國首展上海站",
-   "「艺术与潮流・遇见 EVA」中国首展上海站",
-   "“Art and Trend: Meet EVA” Shanghai exhibition",
-   "「芸術と潮流・遇見EVA」上海展",
-   "「예술과 조류・EVA를 만나다」 상하이 전시",
-   "Exposición Meet EVA en Shanghái",
-   "Exposition Meet EVA à Shanghai"
+  "id": "e27",
+  "category": "events",
+  "order": 214,
+  "regions": [
+    "cn"
   ],
-  "o": [
-   "上海靜安大悅城",
-   "上海靜安大悅城",
-   "上海静安大悦城",
-   "Shanghai Jing’an Joy City",
-   "上海静安大悦城",
-   "상하이 징안 조이시티",
-   "Shanghái Jing’an Joy City",
-   "Shanghai Jing’an Joy City"
+  "search": "EVA 藝術與潮流遇見EVA 上海展 2024 |cat.collab",
+  "searchIdx": 1262,
+  "unconfirmed": false,
+  "titleFallback": "「藝術與潮流・遇見 EVA」中國首展上海站",
+  "images": [
+    {
+      "src": "/assets/images/img-545d45c515.webp",
+      "alt": "「藝術與潮流・遇見 EVA」中國首展上海站 — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "/assets/images/img-8672562746.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 1",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-2319d50a93.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 2",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-5ad993e73d.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 3",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-c3ee4ec475.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 4",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-a8bc6abe8e.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 5",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-2495650727.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 6",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-dbbe00509c.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 7",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-bb444ed2ec.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 8",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-a41e50c9de.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 9",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-ea9ff0780b.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 10",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-55e4e214fb.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 11",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-a10b37010e.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 12",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-1cd3b299b8.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 13",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-848d81f022.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 14",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-1ead496eeb.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 15",
+      "altKey": "gal15",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-cb3c5e245a.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 16",
+      "altKey": "gal16",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-7bfc038b46.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 17",
+      "altKey": "gal17",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-6207b0f432.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 18",
+      "altKey": "gal18",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-f9c73d8acf.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 19",
+      "altKey": "gal19",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-fef61cbfec.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 20",
+      "altKey": "gal20",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-cbf0597758.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 21",
+      "altKey": "gal21",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-581920e270.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 22",
+      "altKey": "gal22",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-d2c325f797.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 23",
+      "altKey": "gal23",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-8aa98bca5b.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 24",
+      "altKey": "gal24",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-32b3723715.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 25",
+      "altKey": "gal25",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-f5459fd687.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 26",
+      "altKey": "gal26",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-df031fbcb8.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 27",
+      "altKey": "gal27",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-2fccec862c.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 28",
+      "altKey": "gal28",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-0e7ce45f5e.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 29",
+      "altKey": "gal29",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-48d023b614.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 30",
+      "altKey": "gal30",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-9e38b01214.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 31",
+      "altKey": "gal31",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-75df690f0a.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 32",
+      "altKey": "gal32",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-8680568930.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 33",
+      "altKey": "gal33",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-6b17abd1c2.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 34",
+      "altKey": "gal34",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-60f3519b1d.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 35",
+      "altKey": "gal35",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-5559ff43ab.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 36",
+      "altKey": "gal36",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-a8af04f9e1.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 37",
+      "altKey": "gal37",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-01974e7085.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 38",
+      "altKey": "gal38",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-0bef1d5e6f.webp",
+      "alt": "藝術與潮流·遇見 EVA 上海站 — 圖 39",
+      "altKey": "gal39",
+      "strip": 1
+    }
   ],
-  "s": [
-   "「藝術與潮流・遇見 EVA」中國首展 2024 年 8 月 2 日至 10 月 7 日於上海靜安大悅城北座 5F 中庭展出，7 月 12 日開票。",
-   "「藝術與潮流・遇見 EVA」中國首展 2024 年 8 月 2 日至 10 月 7 日於上海靜安大悅城北座 5F 中庭展出，7 月 12 日開票。",
-   "「艺术与潮流・遇见 EVA」中国首展 2024 年 8 月 2 日至 10 月 7 日于上海静安大悦城北座 5F 中庭展出，7 月 12 日开票。",
-   "The “Art and Trend: Meet EVA” China debut ran 2 Aug–7 Oct 2024 at Shanghai Jing’an Joy City North 5F atrium; tickets opened 12 July.",
-   "「芸術と潮流・遇見EVA」中国初展が2024年8月2日〜10月7日に上海静安大悦城北座5Fで開催。7月12日チケット発売。",
-   "「예술과 조류・EVA를 만나다」 중국 첫 전시가 2024년 8월 2일~10월 7일 상하이 징안 조이시티 북관 5F에서 개최. 7월 12일 티켓 오픈.",
-   "Exposición Meet EVA en Shanghái del 2 ago al 7 oct 2024.",
-   "Exposition Meet EVA à Shanghai du 2 août au 7 oct. 2024."
+  "sources": [
+    {
+      "href": "https://weibo.com/3173412402/OlYlrBweZ",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-07-04"
+    },
+    {
+      "href": "https://weibo.com/3173412402/OnbPIm15L",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-07-12"
+    },
+    {
+      "href": "https://weibo.com/3173412402/OnmCCEr9T",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-07-13"
+    },
+    {
+      "href": "https://weibo.com/3173412402/OnZtFlLT9",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-07-17"
+    },
+    {
+      "href": "https://weibo.com/3173412402/OoKBVwcac",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-07-22"
+    },
+    {
+      "href": "https://weibo.com/3173412402/Op3s5g79Q",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-07-24"
+    },
+    {
+      "href": "https://weibo.com/3173412402/OqrjIqw6i",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-08-02"
+    },
+    {
+      "href": "https://weibo.com/3173412402/OqrM2AjR6",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-08-02"
+    },
+    {
+      "href": "https://weibo.com/3173412402/Ot0KLtcyS",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-08-19"
+    }
   ],
-  "p": [
-   "<h4>聯動概要</h4><p>「藝術與潮流・遇見 EVA」中國首展 2024 年 8 月 2 日至 10 月 7 日於上海靜安大悅城北座 5F 中庭展出，7 月 12 日開票。</p><h4>內容與展開</h4><p>展出逾 300 幅手稿、分鏡與設定，《Q》《終》原畫中國大陸首展、駕駛艙燈光秀與近 200 款限定周邊；8 月 2 至 5 日需預約，其後免預約。限定商品分三彈公開，含上海城市限定立牌。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p>",
-   "<h4>聯動概要</h4><p>「藝術與潮流・遇見 EVA」中國首展 2024 年 8 月 2 日至 10 月 7 日於上海靜安大悅城北座 5F 中庭展出，7 月 12 日開票。</p><h4>內容與展開</h4><p>展出逾 300 幅手稿、分鏡與設定，《Q》《終》原畫中國大陸首展、駕駛艙燈光秀與近 200 款限定周邊；8 月 2 至 5 日需預約，其後免預約。限定商品分三彈公開，含上海城市限定立牌。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p>",
-   "<h4>联动概要</h4><p>「艺术与潮流・遇见 EVA」中国首展 2024 年 8 月 2 日至 10 月 7 日于上海静安大悦城北座 5F 中庭展出，7 月 12 日开票。</p><h4>内容与展开</h4><p>展出逾 300 幅手稿、分镜与设定，《Q》《终》原画中国大陆首展、驾驶舱灯光秀与近 200 款限定周边；8 月 2 至 5 日需预约，其后免预约。限定商品分三弹公开，含上海城市限定立牌。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p>",
-   "<h4>Overview</h4><p>The “Art and Trend: Meet EVA” China debut ran 2 Aug–7 Oct 2024 at Shanghai Jing’an Joy City North 5F atrium; tickets opened 12 July.</p><h4>Content</h4><p>Over 300 sketches, storyboards and settings, mainland debuts of 3.0/3.0+1.0 art, a cockpit light show and nearly 200 limited goods; reservations required 2–5 Aug, then walk-in. Goods arrived in three waves including Shanghai city stands.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p>",
-   "<h4>概要</h4><p>「芸術と潮流・遇見EVA」中国初展が2024年8月2日〜10月7日に上海静安大悦城北座5Fで開催。7月12日チケット発売。</p><h4>内容と展開</h4><p>300点超の原画・絵コンテ・設定、Q・終原画の中国本土初展示、コックピット演出、限定商品約200種。8月2〜5日は予約制、以降は予約不要。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p>",
-   "<h4>개요</h4><p>「예술과 조류・EVA를 만나다」 중국 첫 전시가 2024년 8월 2일~10월 7일 상하이 징안 조이시티 북관 5F에서 개최. 7월 12일 티켓 오픈.</p><h4>내용과 전개</h4><p>300점 넘는 원화・콘티・설정, Q・종 원화 중국 본토 첫 전시, 콕핏 라이트쇼, 한정 상품 약 200종. 8월 2~5일 예약제, 이후 예약 불필요.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p>",
-   "<h4>Resumen</h4><p>Exposición Meet EVA en Shanghái del 2 ago al 7 oct 2024.</p><h4>Contenido</h4><p>Más de 300 piezas, arte de Q y 3.0+1.0 y casi 200 productos limitados.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p>",
-   "<h4>Aperçu</h4><p>Exposition Meet EVA à Shanghai du 2 août au 7 oct. 2024.</p><h4>Contenu</h4><p>Plus de 300 pièces, art de Q et 3.0+1.0 et près de 200 produits limités.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p>"
-  ],
-  "alt": [
-   "「藝術與潮流・遇見 EVA」中國首展上海站 — 相關圖片",
-   "「藝術與潮流・遇見 EVA」中國首展上海站 — 相關圖片",
-   "「艺术与潮流・遇见 EVA」中国首展上海站 — 相關圖片",
-   "“Art and Trend: Meet EVA” Shanghai exhibition — 相關圖片",
-   "「芸術と潮流・遇見EVA」上海展 — 相關圖片",
-   "「예술과 조류・EVA를 만나다」 상하이 전시 — 相關圖片",
-   "Exposición Meet EVA en Shanghái — 相關圖片",
-   "Exposition Meet EVA à Shanghai — 相關圖片"
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "「藝術與潮流・遇見 EVA」中國首展上海站",
+      "「藝術與潮流・遇見 EVA」中國首展上海站",
+      "「艺术与潮流・遇见 EVA」中国首展上海站",
+      "“Art and Trend: Meet EVA” Shanghai exhibition",
+      "「芸術と潮流・遇見EVA」上海展",
+      "「예술과 조류・EVA를 만나다」 상하이 전시",
+      "Exposición Meet EVA en Shanghái",
+      "Exposition Meet EVA à Shanghai"
+    ],
+    "o": [
+      "上海靜安大悅城",
+      "上海靜安大悅城",
+      "上海静安大悦城",
+      "Shanghai Jing’an Joy City",
+      "上海静安大悦城",
+      "상하이 징안 조이시티",
+      "Shanghái Jing’an Joy City",
+      "Shanghai Jing’an Joy City"
+    ],
+    "s": [
+      "「藝術與潮流・遇見 EVA」中國首展 2024 年 8 月 2 日至 10 月 7 日於上海靜安大悅城北座 5F 中庭展出，7 月 12 日開票。",
+      "「藝術與潮流・遇見 EVA」中國首展 2024 年 8 月 2 日至 10 月 7 日於上海靜安大悅城北座 5F 中庭展出，7 月 12 日開票。",
+      "「艺术与潮流・遇见 EVA」中国首展 2024 年 8 月 2 日至 10 月 7 日于上海静安大悦城北座 5F 中庭展出，7 月 12 日开票。",
+      "The “Art and Trend: Meet EVA” China debut ran 2 Aug–7 Oct 2024 at Shanghai Jing’an Joy City North 5F atrium; tickets opened 12 July.",
+      "「芸術と潮流・遇見EVA」中国初展が2024年8月2日〜10月7日に上海静安大悦城北座5Fで開催。7月12日チケット発売。",
+      "「예술과 조류・EVA를 만나다」 중국 첫 전시가 2024년 8월 2일~10월 7일 상하이 징안 조이시티 북관 5F에서 개최. 7월 12일 티켓 오픈.",
+      "Exposición Meet EVA en Shanghái del 2 ago al 7 oct 2024.",
+      "Exposition Meet EVA à Shanghai du 2 août au 7 oct. 2024."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>「藝術與潮流・遇見 EVA」中國首展 2024 年 8 月 2 日至 10 月 7 日於上海靜安大悅城北座 5F 中庭展出，7 月 12 日開票。</p><h4>內容與展開</h4><p>展出逾 300 幅手稿、分鏡與設定，《Q》《終》原畫中國大陸首展、駕駛艙燈光秀與近 200 款限定周邊；8 月 2 至 5 日需預約，其後免預約。限定商品分三彈公開，含上海城市限定立牌。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><p>2024 年 9 月 29 日公布上海站進入倒計時，靜安大悅城 5F 免預約、現場購票入場；展期至 2024 年 10 月 7 日。</p>",
+      "<h4>聯動概要</h4><p>「藝術與潮流・遇見 EVA」中國首展 2024 年 8 月 2 日至 10 月 7 日於上海靜安大悅城北座 5F 中庭展出，7 月 12 日開票。</p><h4>內容與展開</h4><p>展出逾 300 幅手稿、分鏡與設定，《Q》《終》原畫中國大陸首展、駕駛艙燈光秀與近 200 款限定周邊；8 月 2 至 5 日需預約，其後免預約。限定商品分三彈公開，含上海城市限定立牌。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><p>2024 年 9 月 29 日公布上海站進入倒計時，靜安大悅城 5F 免預約、現場購票入場；展期至 2024 年 10 月 7 日。</p>",
+      "<h4>联动概要</h4><p>「艺术与潮流・遇见 EVA」中国首展 2024 年 8 月 2 日至 10 月 7 日于上海静安大悦城北座 5F 中庭展出，7 月 12 日开票。</p><h4>内容与展开</h4><p>展出逾 300 幅手稿、分镜与设定，《Q》《终》原画中国大陆首展、驾驶舱灯光秀与近 200 款限定周边；8 月 2 至 5 日需预约，其后免预约。限定商品分三弹公开，含上海城市限定立牌。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><p>2024 年 9 月 29 日公布上海站进入倒计时，静安大悦城 5F 免预约、现场购票入场；展期至 2024 年 10 月 7 日。</p>",
+      "<h4>Overview</h4><p>The “Art and Trend: Meet EVA” China debut ran 2 Aug–7 Oct 2024 at Shanghai Jing’an Joy City North 5F atrium; tickets opened 12 July.</p><h4>Content</h4><p>Over 300 sketches, storyboards and settings, mainland debuts of 3.0/3.0+1.0 art, a cockpit light show and nearly 200 limited goods; reservations required 2–5 Aug, then walk-in. Goods arrived in three waves including Shanghai city stands.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><p>On 29 September 2024 the Shanghai run entered its countdown, with no-reservation on-site ticket entry at Jing'an Joy City 5F; it ran until 7 October 2024.</p>",
+      "<h4>概要</h4><p>「芸術と潮流・遇見EVA」中国初展が2024年8月2日〜10月7日に上海静安大悦城北座5Fで開催。7月12日チケット発売。</p><h4>内容と展開</h4><p>300点超の原画・絵コンテ・設定、Q・終原画の中国本土初展示、コックピット演出、限定商品約200種。8月2〜5日は予約制、以降は予約不要。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><p>2024年9月29日に上海展はカウントダウン入りし、静安大悦城5Fで予約不要・現地購入入場となった。会期は2024年10月7日まで。</p>",
+      "<h4>개요</h4><p>「예술과 조류・EVA를 만나다」 중국 첫 전시가 2024년 8월 2일~10월 7일 상하이 징안 조이시티 북관 5F에서 개최. 7월 12일 티켓 오픈.</p><h4>내용과 전개</h4><p>300점 넘는 원화・콘티・설정, Q・종 원화 중국 본토 첫 전시, 콕핏 라이트쇼, 한정 상품 약 200종. 8월 2~5일 예약제, 이후 예약 불필요.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><p>2024년 9월 29일 상하이전은 카운트다운에 들어가 징안 조이시티 5F에서 예약 없이 현장 구매 입장이 됐고 2024년 10월 7일까지 열렸다.</p>",
+      "<h4>Resumen</h4><p>Exposición Meet EVA en Shanghái del 2 ago al 7 oct 2024.</p><h4>Contenido</h4><p>Más de 300 piezas, arte de Q y 3.0+1.0 y casi 200 productos limitados.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><p>El 29 de septiembre de 2024 la exposición de Shanghái entró en cuenta atrás, con entrada sin reserva en Jing'an Joy City planta 5; hasta el 7 de octubre de 2024.</p>",
+      "<h4>Aperçu</h4><p>Exposition Meet EVA à Shanghai du 2 août au 7 oct. 2024.</p><h4>Contenu</h4><p>Plus de 300 pièces, art de Q et 3.0+1.0 et près de 200 produits limités.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><p>Le 29 septembre 2024, l'exposition de Shanghai est entrée en compte à rebours, entrée sans réservation au Jing'an Joy City 5e étage ; jusqu'au 7 octobre 2024.</p>"
+    ],
+    "alt": [
+      "「藝術與潮流・遇見 EVA」中國首展上海站 — 相關圖片",
+      "「藝術與潮流・遇見 EVA」中國首展上海站 — 相關圖片",
+      "「艺术与潮流・遇见 EVA」中国首展上海站 — 相關圖片",
+      "“Art and Trend: Meet EVA” Shanghai exhibition — 相關圖片",
+      "「芸術と潮流・遇見EVA」上海展 — 相關圖片",
+      "「예술과 조류・EVA를 만나다」 상하이 전시 — 相關圖片",
+      "Exposición Meet EVA en Shanghái — 相關圖片",
+      "Exposition Meet EVA à Shanghai — 相關圖片"
+    ],
+    "gal1": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 1",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 1",
+      "藝術與潮流·遇見 EVA 上海站 — 图 1",
+      "藝術與潮流·遇見 EVA 上海站 — image 1",
+      "藝術與潮流·遇見 EVA 上海站 — 画像1",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 1",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 1",
+      "藝術與潮流·遇見 EVA 上海站 — image 1"
+    ],
+    "gal2": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 2",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 2",
+      "藝術與潮流·遇見 EVA 上海站 — 图 2",
+      "藝術與潮流·遇見 EVA 上海站 — image 2",
+      "藝術與潮流·遇見 EVA 上海站 — 画像2",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 2",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 2",
+      "藝術與潮流·遇見 EVA 上海站 — image 2"
+    ],
+    "gal3": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 3",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 3",
+      "藝術與潮流·遇見 EVA 上海站 — 图 3",
+      "藝術與潮流·遇見 EVA 上海站 — image 3",
+      "藝術與潮流·遇見 EVA 上海站 — 画像3",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 3",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 3",
+      "藝術與潮流·遇見 EVA 上海站 — image 3"
+    ],
+    "gal4": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 4",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 4",
+      "藝術與潮流·遇見 EVA 上海站 — 图 4",
+      "藝術與潮流·遇見 EVA 上海站 — image 4",
+      "藝術與潮流·遇見 EVA 上海站 — 画像4",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 4",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 4",
+      "藝術與潮流·遇見 EVA 上海站 — image 4"
+    ],
+    "gal5": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 5",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 5",
+      "藝術與潮流·遇見 EVA 上海站 — 图 5",
+      "藝術與潮流·遇見 EVA 上海站 — image 5",
+      "藝術與潮流·遇見 EVA 上海站 — 画像5",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 5",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 5",
+      "藝術與潮流·遇見 EVA 上海站 — image 5"
+    ],
+    "gal6": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 6",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 6",
+      "藝術與潮流·遇見 EVA 上海站 — 图 6",
+      "藝術與潮流·遇見 EVA 上海站 — image 6",
+      "藝術與潮流·遇見 EVA 上海站 — 画像6",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 6",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 6",
+      "藝術與潮流·遇見 EVA 上海站 — image 6"
+    ],
+    "gal7": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 7",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 7",
+      "藝術與潮流·遇見 EVA 上海站 — 图 7",
+      "藝術與潮流·遇見 EVA 上海站 — image 7",
+      "藝術與潮流·遇見 EVA 上海站 — 画像7",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 7",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 7",
+      "藝術與潮流·遇見 EVA 上海站 — image 7"
+    ],
+    "gal8": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 8",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 8",
+      "藝術與潮流·遇見 EVA 上海站 — 图 8",
+      "藝術與潮流·遇見 EVA 上海站 — image 8",
+      "藝術與潮流·遇見 EVA 上海站 — 画像8",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 8",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 8",
+      "藝術與潮流·遇見 EVA 上海站 — image 8"
+    ],
+    "gal9": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 9",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 9",
+      "藝術與潮流·遇見 EVA 上海站 — 图 9",
+      "藝術與潮流·遇見 EVA 上海站 — image 9",
+      "藝術與潮流·遇見 EVA 上海站 — 画像9",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 9",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 9",
+      "藝術與潮流·遇見 EVA 上海站 — image 9"
+    ],
+    "gal10": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 10",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 10",
+      "藝術與潮流·遇見 EVA 上海站 — 图 10",
+      "藝術與潮流·遇見 EVA 上海站 — image 10",
+      "藝術與潮流·遇見 EVA 上海站 — 画像10",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 10",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 10",
+      "藝術與潮流·遇見 EVA 上海站 — image 10"
+    ],
+    "gal11": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 11",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 11",
+      "藝術與潮流·遇見 EVA 上海站 — 图 11",
+      "藝術與潮流·遇見 EVA 上海站 — image 11",
+      "藝術與潮流·遇見 EVA 上海站 — 画像11",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 11",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 11",
+      "藝術與潮流·遇見 EVA 上海站 — image 11"
+    ],
+    "gal12": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 12",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 12",
+      "藝術與潮流·遇見 EVA 上海站 — 图 12",
+      "藝術與潮流·遇見 EVA 上海站 — image 12",
+      "藝術與潮流·遇見 EVA 上海站 — 画像12",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 12",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 12",
+      "藝術與潮流·遇見 EVA 上海站 — image 12"
+    ],
+    "gal13": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 13",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 13",
+      "藝術與潮流·遇見 EVA 上海站 — 图 13",
+      "藝術與潮流·遇見 EVA 上海站 — image 13",
+      "藝術與潮流·遇見 EVA 上海站 — 画像13",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 13",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 13",
+      "藝術與潮流·遇見 EVA 上海站 — image 13"
+    ],
+    "gal14": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 14",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 14",
+      "藝術與潮流·遇見 EVA 上海站 — 图 14",
+      "藝術與潮流·遇見 EVA 上海站 — image 14",
+      "藝術與潮流·遇見 EVA 上海站 — 画像14",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 14",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 14",
+      "藝術與潮流·遇見 EVA 上海站 — image 14"
+    ],
+    "gal15": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 15",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 15",
+      "藝術與潮流·遇見 EVA 上海站 — 图 15",
+      "藝術與潮流·遇見 EVA 上海站 — image 15",
+      "藝術與潮流·遇見 EVA 上海站 — 画像15",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 15",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 15",
+      "藝術與潮流·遇見 EVA 上海站 — image 15"
+    ],
+    "gal16": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 16",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 16",
+      "藝術與潮流·遇見 EVA 上海站 — 图 16",
+      "藝術與潮流·遇見 EVA 上海站 — image 16",
+      "藝術與潮流·遇見 EVA 上海站 — 画像16",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 16",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 16",
+      "藝術與潮流·遇見 EVA 上海站 — image 16"
+    ],
+    "gal17": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 17",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 17",
+      "藝術與潮流·遇見 EVA 上海站 — 图 17",
+      "藝術與潮流·遇見 EVA 上海站 — image 17",
+      "藝術與潮流·遇見 EVA 上海站 — 画像17",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 17",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 17",
+      "藝術與潮流·遇見 EVA 上海站 — image 17"
+    ],
+    "gal18": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 18",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 18",
+      "藝術與潮流·遇見 EVA 上海站 — 图 18",
+      "藝術與潮流·遇見 EVA 上海站 — image 18",
+      "藝術與潮流·遇見 EVA 上海站 — 画像18",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 18",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 18",
+      "藝術與潮流·遇見 EVA 上海站 — image 18"
+    ],
+    "gal19": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 19",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 19",
+      "藝術與潮流·遇見 EVA 上海站 — 图 19",
+      "藝術與潮流·遇見 EVA 上海站 — image 19",
+      "藝術與潮流·遇見 EVA 上海站 — 画像19",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 19",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 19",
+      "藝術與潮流·遇見 EVA 上海站 — image 19"
+    ],
+    "gal20": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 20",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 20",
+      "藝術與潮流·遇見 EVA 上海站 — 图 20",
+      "藝術與潮流·遇見 EVA 上海站 — image 20",
+      "藝術與潮流·遇見 EVA 上海站 — 画像20",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 20",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 20",
+      "藝術與潮流·遇見 EVA 上海站 — image 20"
+    ],
+    "gal21": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 21",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 21",
+      "藝術與潮流·遇見 EVA 上海站 — 图 21",
+      "藝術與潮流·遇見 EVA 上海站 — image 21",
+      "藝術與潮流·遇見 EVA 上海站 — 画像21",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 21",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 21",
+      "藝術與潮流·遇見 EVA 上海站 — image 21"
+    ],
+    "gal22": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 22",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 22",
+      "藝術與潮流·遇見 EVA 上海站 — 图 22",
+      "藝術與潮流·遇見 EVA 上海站 — image 22",
+      "藝術與潮流·遇見 EVA 上海站 — 画像22",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 22",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 22",
+      "藝術與潮流·遇見 EVA 上海站 — image 22"
+    ],
+    "gal23": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 23",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 23",
+      "藝術與潮流·遇見 EVA 上海站 — 图 23",
+      "藝術與潮流·遇見 EVA 上海站 — image 23",
+      "藝術與潮流·遇見 EVA 上海站 — 画像23",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 23",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 23",
+      "藝術與潮流·遇見 EVA 上海站 — image 23"
+    ],
+    "gal24": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 24",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 24",
+      "藝術與潮流·遇見 EVA 上海站 — 图 24",
+      "藝術與潮流·遇見 EVA 上海站 — image 24",
+      "藝術與潮流·遇見 EVA 上海站 — 画像24",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 24",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 24",
+      "藝術與潮流·遇見 EVA 上海站 — image 24"
+    ],
+    "gal25": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 25",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 25",
+      "藝術與潮流·遇見 EVA 上海站 — 图 25",
+      "藝術與潮流·遇見 EVA 上海站 — image 25",
+      "藝術與潮流·遇見 EVA 上海站 — 画像25",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 25",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 25",
+      "藝術與潮流·遇見 EVA 上海站 — image 25"
+    ],
+    "gal26": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 26",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 26",
+      "藝術與潮流·遇見 EVA 上海站 — 图 26",
+      "藝術與潮流·遇見 EVA 上海站 — image 26",
+      "藝術與潮流·遇見 EVA 上海站 — 画像26",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 26",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 26",
+      "藝術與潮流·遇見 EVA 上海站 — image 26"
+    ],
+    "gal27": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 27",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 27",
+      "藝術與潮流·遇見 EVA 上海站 — 图 27",
+      "藝術與潮流·遇見 EVA 上海站 — image 27",
+      "藝術與潮流·遇見 EVA 上海站 — 画像27",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 27",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 27",
+      "藝術與潮流·遇見 EVA 上海站 — image 27"
+    ],
+    "gal28": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 28",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 28",
+      "藝術與潮流·遇見 EVA 上海站 — 图 28",
+      "藝術與潮流·遇見 EVA 上海站 — image 28",
+      "藝術與潮流·遇見 EVA 上海站 — 画像28",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 28",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 28",
+      "藝術與潮流·遇見 EVA 上海站 — image 28"
+    ],
+    "gal29": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 29",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 29",
+      "藝術與潮流·遇見 EVA 上海站 — 图 29",
+      "藝術與潮流·遇見 EVA 上海站 — image 29",
+      "藝術與潮流·遇見 EVA 上海站 — 画像29",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 29",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 29",
+      "藝術與潮流·遇見 EVA 上海站 — image 29"
+    ],
+    "gal30": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 30",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 30",
+      "藝術與潮流·遇見 EVA 上海站 — 图 30",
+      "藝術與潮流·遇見 EVA 上海站 — image 30",
+      "藝術與潮流·遇見 EVA 上海站 — 画像30",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 30",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 30",
+      "藝術與潮流·遇見 EVA 上海站 — image 30"
+    ],
+    "gal31": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 31",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 31",
+      "藝術與潮流·遇見 EVA 上海站 — 图 31",
+      "藝術與潮流·遇見 EVA 上海站 — image 31",
+      "藝術與潮流·遇見 EVA 上海站 — 画像31",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 31",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 31",
+      "藝術與潮流·遇見 EVA 上海站 — image 31"
+    ],
+    "gal32": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 32",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 32",
+      "藝術與潮流·遇見 EVA 上海站 — 图 32",
+      "藝術與潮流·遇見 EVA 上海站 — image 32",
+      "藝術與潮流·遇見 EVA 上海站 — 画像32",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 32",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 32",
+      "藝術與潮流·遇見 EVA 上海站 — image 32"
+    ],
+    "gal33": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 33",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 33",
+      "藝術與潮流·遇見 EVA 上海站 — 图 33",
+      "藝術與潮流·遇見 EVA 上海站 — image 33",
+      "藝術與潮流·遇見 EVA 上海站 — 画像33",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 33",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 33",
+      "藝術與潮流·遇見 EVA 上海站 — image 33"
+    ],
+    "gal34": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 34",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 34",
+      "藝術與潮流·遇見 EVA 上海站 — 图 34",
+      "藝術與潮流·遇見 EVA 上海站 — image 34",
+      "藝術與潮流·遇見 EVA 上海站 — 画像34",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 34",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 34",
+      "藝術與潮流·遇見 EVA 上海站 — image 34"
+    ],
+    "gal35": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 35",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 35",
+      "藝術與潮流·遇見 EVA 上海站 — 图 35",
+      "藝術與潮流·遇見 EVA 上海站 — image 35",
+      "藝術與潮流·遇見 EVA 上海站 — 画像35",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 35",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 35",
+      "藝術與潮流·遇見 EVA 上海站 — image 35"
+    ],
+    "gal36": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 36",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 36",
+      "藝術與潮流·遇見 EVA 上海站 — 图 36",
+      "藝術與潮流·遇見 EVA 上海站 — image 36",
+      "藝術與潮流·遇見 EVA 上海站 — 画像36",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 36",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 36",
+      "藝術與潮流·遇見 EVA 上海站 — image 36"
+    ],
+    "gal37": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 37",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 37",
+      "藝術與潮流·遇見 EVA 上海站 — 图 37",
+      "藝術與潮流·遇見 EVA 上海站 — image 37",
+      "藝術與潮流·遇見 EVA 上海站 — 画像37",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 37",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 37",
+      "藝術與潮流·遇見 EVA 上海站 — image 37"
+    ],
+    "gal38": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 38",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 38",
+      "藝術與潮流·遇見 EVA 上海站 — 图 38",
+      "藝術與潮流·遇見 EVA 上海站 — image 38",
+      "藝術與潮流·遇見 EVA 上海站 — 画像38",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 38",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 38",
+      "藝術與潮流·遇見 EVA 上海站 — image 38"
+    ],
+    "gal39": [
+      "藝術與潮流·遇見 EVA 上海站 — 圖 39",
+      "藝術與潮流·遇見 EVA 上海站 — 圖 39",
+      "藝術與潮流·遇見 EVA 上海站 — 图 39",
+      "藝術與潮流·遇見 EVA 上海站 — image 39",
+      "藝術與潮流·遇見 EVA 上海站 — 画像39",
+      "藝術與潮流·遇見 EVA 上海站 — 이미지 39",
+      "藝術與潮流·遇見 EVA 上海站 — imagen 39",
+      "藝術與潮流·遇見 EVA 上海站 — image 39"
+    ]
+  },
+  "publishedAt": "2024-07-04",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2024-08-02",
+    "end": "2024-10-07"
+  },
+  "related": [
+    "news:weibo-meet-eva-shanghai-exhibition-20240704"
   ]
- },
- "publishedAt": "2024-07-04",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2024-08-02",
-  "end": "2024-10-07"
- }
 }
