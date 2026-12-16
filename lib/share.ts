@@ -11,7 +11,6 @@
 import { eva} from './eva';
 import { langIndex} from './i18n';
 import { localizedPath} from './locale';
-import { slugFor } from './slugs';
 
 const SITE_URL = 'https://eva.huanxiang.io';
 const SITE_HOST = 'eva.huanxiang.io';
@@ -74,10 +73,6 @@ return (el?.textContent || '').replace(/\s+/g, ' ').trim();
 
 /** Independent detail URL for the card (SEO + share landing page). */
 function detailPath(card: Element, section: string): string {
-const newsId = card.getAttribute('data-news-id');
-if (section === 'news' && newsId) return `/news/${slugFor('news', newsId)}/`;
-if (section === 'codex' && card.id.startsWith('cx-'))
-return `/codex/${slugFor('codex', card.id.slice(3))}/`;
 /* Cards link their title to the detail page; that href (minus any
    locale prefix) is the share landing URL. data-i18n keys are not
    used: the Astro build strips them after server localisation. */
@@ -88,17 +83,9 @@ const unprefixed = href.replace(/^\/(?:zh-Hant|yue|zh-Hans|ja|ko|es|fr)(?=\/)/, 
 if (/^\/(?:news|codex|impact|collab|scenes|people)\/[^/]+\/$/.test(unprefixed))
 return unprefixed;
 }
-const collabId = card.getAttribute('data-collab-id');
-if (section === 'collab' && collabId)
-return `/collab/${slugFor('collab', collabId)}/`;
-const keyed = card.querySelector('[data-i18n]');
-const key = keyed?.getAttribute('data-i18n') ?? '';
-if (section === 'scenes') {
-const m = card.innerHTML.match(/data-i18n="(sc\d+)\.src"/);
-if (m) return `/scenes/${slugFor('scenes', m[1])}/`;
-}
-if (section === 'people' && card.id.startsWith('p-'))
-return `/people/${slugFor('people', card.id.slice(2))}/`;
+/* No title link: fall back to the section listing rather than
+   bundling the whole slug table (316KB) into the share chunk
+   for an id->slug lookup. */
 return `/${section}/`;
 }
 
