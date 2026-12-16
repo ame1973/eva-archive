@@ -24,9 +24,16 @@ non-commercial archive; please keep contributions in that spirit.
 
 - News and collaboration records are one JSON file per item in
   `data/news/` and `data/collab/`; adding an item means adding one
-  file, no code changes. Follow `docs/DATA.md` for the date model
-  (`publishedAt` / `releaseAt` / `eventPeriod`), source records and
-  completeness rules.
+  file, no code changes. Dates use three distinct fields:
+  `publishedAt` (earliest source publication date, shown on
+  cards), `releaseAt` (single-day product release) and
+  `eventPeriod` (the event/sale run, shown separately); never
+  conflate them, and never invent an unconfirmed date. Every
+  source is listed in `sources[]` with its own publication
+  date, the full text covers every actionable detail in the
+  source, and every distinct source image is included (main
+  image plus gallery), with any omission explained in
+  `coverage.imagesOmitted`.
 - Different sessions, regions or phases are separate records,
   cross-linked; merge records only when they describe the same event,
   and then the title and body must cover every source in full.

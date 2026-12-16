@@ -117,7 +117,7 @@ export function dateLineHtml(meta: DateMeta): string {
 /* ---- Astro branch helpers (server localisation) ---- */
 import type { LocalizedText } from './i18n';
 
-/** Publish date of a record under the docs/DATA.md model: the
+/** Publish date of a record under the date model: the
  *  record's publishedAt (earliest source date), falling back to
  *  the earliest dated source. There is no legacy date field. */
 export function publishedAtOf(record: {

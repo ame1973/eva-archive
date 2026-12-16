@@ -18,10 +18,10 @@ import { z } from 'astro/zod';
 const localized = z.array(z.string()).length(8);
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 /* Partial dates (YYYY, YYYY-MM) where only that precision is
-   confirmed (docs/DATA.md). */
+   confirmed. */
 const partialDate = z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/);
 
-/* Date model (docs/DATA.md, lib/dates.ts): publishedAt is the
+/* Date model (see lib/dates.ts): publishedAt is the
    earliest source date, shown on cards and used for
    sorting/RSS/sitemap; eventPeriod is the separate event run
    and must never be used as the publish date. There is no
