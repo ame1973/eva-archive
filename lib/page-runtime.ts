@@ -228,14 +228,17 @@ function wireZoomable(img: HTMLImageElement | null): void {
   if (!img || img.dataset.zoomWired) return;
   /* The home hero is a background cover and sidebar thumbnails
      are links: neither is a zoom target, so neither becomes a
-     focusable button. List-card covers are not zoom targets
-     either (Huan, 2026-12-17): zoom lives in the detail-page
-     gallery, whose first image is the cover. Keep in sync with
-     lbExcluded in the shell lightbox (src/scripts/client.ts). */
+     focusable button. News / collab / impact list-card images
+     are not zoom targets either (Huan, 2026-12-17): zoom lives
+     in the detail-page gallery, whose first image is the
+     cover. Other sections keep zoom; their card covers link
+     to the detail page (wrapCardCovers) and are excluded as
+     links. Keep in sync with lbExcluded in the shell lightbox
+     (src/scripts/client.ts). */
   if (img.closest('.hero, .detailside, #bmList, a[href]')) return;
   if (
     !img.closest('.detailcard') &&
-    img.closest('.card, .cx, .scene, .impactcard, .subpanel')
+    img.closest('.newscard, .collabcard, .impactcard')
   )
     return;
   img.dataset.zoomWired = '1';
@@ -245,6 +248,32 @@ function wireZoomable(img: HTMLImageElement | null): void {
     'aria-label',
     t('ui.zoomAlt', { alt: img.getAttribute('alt') || t('ui.still') }),
   );
+}
+
+/* Card cover = first image of a card that has a detail page:
+   clicking it goes to the detail page, like the title link
+   (Huan, 2026-12-17), in every section. Remaining card images
+   keep their section behaviour (lightbox outside news /
+   collab / impact). Detail pages themselves are untouched:
+   there the cover opens the gallery lightbox. */
+function wrapCardCovers(scope: ParentNode): void {
+  scope
+    .querySelectorAll<HTMLElement>(
+      '.collabcard, .impactcard, .cx, .scene, .person',
+    )
+    .forEach((card) => {
+      if (card.closest('.detailcard')) return;
+      const link = card.querySelector<HTMLAnchorElement>(
+        'a.cardtitlelink[href]',
+      );
+      const img = card.querySelector<HTMLImageElement>('img');
+      if (!link || !img || img.closest('a[href]')) return;
+      const a = document.createElement('a');
+      a.className = 'cardimglink';
+      a.href = link.href;
+      img.replaceWith(a);
+      a.appendChild(img);
+    });
 }
 
 /* Detail-page sidebar random blocks: the server renders only the
@@ -685,6 +714,7 @@ function escAttr(s: string): string {
  * were inserted after the initial page runtime ran, and let the
  * masonry layout know the card set changed. */
 function wireDynamicCards(scope: ParentNode, view: string): void {
+  wrapCardCovers(scope);
   scope
     .querySelectorAll<HTMLImageElement>('img:not(.sidethumbimg)')
     .forEach((img) => wireZoomable(img));
@@ -2612,8 +2642,10 @@ export function initPageRuntime(
   document.addEventListener('keydown', onSpoilKey, true);
   disposers.push(() => document.removeEventListener('keydown', onSpoilKey, true));
 
-  /* Zoomable images (click handling lives in the shell lightbox).
-     Sidebar thumbnails are links, not zoom targets. */
+  /* Card covers link to detail pages; then zoomable images
+     (click handling lives in the shell lightbox). Sidebar
+     thumbnails are links, not zoom targets. */
+  wrapCardCovers(document);
   document
     .querySelectorAll<HTMLImageElement>('.view img:not(.sidethumbimg)')
     .forEach((img) => wireZoomable(img));
