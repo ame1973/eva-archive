@@ -559,10 +559,18 @@ function renderLightbox(): void {
 /* Images that are not lightbox material: the home hero is a
    background cover, detail-sidebar thumbnails are navigation
    links, and any image wrapped in a link should follow the link.
-   They neither open the lightbox nor join its cycle. */
+   List-card covers never open the lightbox either (Huan,
+   2026-12-17): zoom is unified in the detail-page gallery,
+   whose first image is the cover. Cards inside a detail page
+   are that page's own content, so they stay zoomable. They
+   neither open the lightbox nor join its cycle. */
 const LB_EXCLUDE = '.hero, .detailside, #bmList, .lightbox, a[href]';
 function lbExcluded(img: HTMLImageElement): boolean {
-  return !!img.closest(LB_EXCLUDE);
+  if (img.closest(LB_EXCLUDE)) return true;
+  return (
+    !img.closest('.detailcard') &&
+    !!img.closest('.card, .cx, .scene, .impactcard, .subpanel')
+  );
 }
 
 function openLb(img: HTMLImageElement): void {
@@ -575,9 +583,20 @@ function openLb(img: HTMLImageElement): void {
   let list = Array.from(scope.querySelectorAll<HTMLImageElement>('img')).filter(
     (im) => im.getClientRects().length > 0 && !lbExcluded(im),
   );
+  /* Detail cover = first gallery image (Huan, 2026-12-17): the
+     top cover duplicates gallery image 1, so when a gallery is
+     present the cycle is the gallery only and clicking the top
+     cover opens it at index 0 instead of cycling the cover
+     twice. */
+  const gallery = list.filter((im) => im.closest('.newsgallery'));
+  let idx = Math.max(0, list.indexOf(img));
+  if (gallery.length) {
+    idx = img.dataset.lbCover ? 0 : Math.max(0, gallery.indexOf(img));
+    list = gallery;
+  }
   if (!list.length) list = [img];
   lbReturnFocus = document.activeElement;
-  lightbox = { list, idx: Math.max(0, list.indexOf(img)) };
+  lightbox = { list, idx };
   document.body.style.overflow = 'hidden';
   renderLightbox();
   requestAnimationFrame(() => document.getElementById('lbClose')?.focus());

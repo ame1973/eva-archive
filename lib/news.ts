@@ -154,8 +154,16 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
     /* No date caption under the image: the labelled dateline
        below already shows the published date (Huan, 2026-12-16:
        do not show the published date twice). */
+    /* List-card covers never open the lightbox (Huan,
+       2026-12-17): they link to the detail page, where the
+       same image is the first gallery image and zoom lives
+       in the gallery. The detail cover stays at the top and
+       is marked so the lightbox maps it to gallery index 0
+       instead of cycling it twice. */
     out.push(
-      `        <figure class="cardimg"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></figure>`,
+      full
+        ? `        <figure class="cardimg detailcover"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" data-lb-cover="1" loading="lazy" decoding="async"></figure>`
+        : `        <figure class="cardimg"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   }
   let tags = `<span class="newstag"><span data-i18n="${CATKEY[r.category] ?? 'nw.cOfficial'}"></span></span>`;
@@ -181,11 +189,18 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
     );
   }
   if (full && r.images?.length) {
-    /* Detail-page gallery: every additional source image, in
-       source order. No link wrapper: the shell lightbox opens
-       .view images in place with prev/next. List cards keep the
-       single main image. */
-    const figs = r.images
+    /* Detail-page gallery: the cover image first (same image
+       as the top cover, Huan 2026-12-17), then every
+       additional source image in source order, so zoom is
+       one gallery browsed in sequence. No link wrapper: the
+       shell lightbox opens .view images in place with
+       prev/next. List cards keep the single main image. */
+    const coverFig = r.image
+      ? `<figure><img src="${esc(r.image.startsWith('assets/') ? '/' + r.image : r.image)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></figcaption></figure>`
+      : '';
+    const figs =
+      coverFig +
+      r.images
       .map((im) => {
         const src = im.src.startsWith('assets/') ? '/' + im.src : im.src;
         return `<figure><img src="${esc(src)}" alt="${esc(en(im.altKey))}" data-i18n-alt="nw.r.${rid}.${im.altKey}" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${rid}.${im.altKey}">${esc(en(im.altKey))}</span></figcaption></figure>`;

@@ -228,9 +228,16 @@ function wireZoomable(img: HTMLImageElement | null): void {
   if (!img || img.dataset.zoomWired) return;
   /* The home hero is a background cover and sidebar thumbnails
      are links: neither is a zoom target, so neither becomes a
-     focusable button. Keep in sync with LB_EXCLUDE in the shell
-     lightbox (src/scripts/client.ts). */
+     focusable button. List-card covers are not zoom targets
+     either (Huan, 2026-12-17): zoom lives in the detail-page
+     gallery, whose first image is the cover. Keep in sync with
+     lbExcluded in the shell lightbox (src/scripts/client.ts). */
   if (img.closest('.hero, .detailside, #bmList, a[href]')) return;
+  if (
+    !img.closest('.detailcard') &&
+    img.closest('.card, .cx, .scene, .impactcard, .subpanel')
+  )
+    return;
   img.dataset.zoomWired = '1';
   img.setAttribute('tabindex', '0');
   img.setAttribute('role', 'button');
@@ -864,7 +871,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
     /* No date caption under the image: the labelled dateline
        below already shows the published date. */
     parts.push(
-      `<figure class="cardimg"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></figure>`,
+      `<figure class="cardimg"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   }
   const tags =
