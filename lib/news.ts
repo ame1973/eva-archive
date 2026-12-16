@@ -151,8 +151,12 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
   ];
   if (r.image) {
     const src = r.image.startsWith('assets/') ? '/' + r.image : r.image;
+    /* No date caption under the image: the labelled dateline
+       below already shows the published date (Huan, 2026-12-16:
+       do not show the published date twice). */
     out.push(
-      `        <figure class="cardimg"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"><figcaption><time datetime="${esc(r.publishedAt)}">${esc(r.publishedAt)}</time></figcaption></figure>`,    );
+      `        <figure class="cardimg"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></figure>`,
+    );
   }
   let tags = `<span class="newstag"><span data-i18n="${CATKEY[r.category] ?? 'nw.cOfficial'}"></span></span>`;
   tags += r.regions

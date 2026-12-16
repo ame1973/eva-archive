@@ -516,7 +516,17 @@ for (const lang of LANGS) {
     Array.isArray(block0[0]) && Array.isArray(collabItems[0]),
     'list shards carry no sources',
   );
+  /* Published date shows once per card: in the labelled
+     dateline only, never again as an image caption. */
+  ok(
+    !read('news/index.html').includes('<figcaption><time'),
+    'news list cards show the published date only in the dateline',
+  );
   const newsDetailHtml = requote(read(`news/${newsSlug}/index.html`));
+  ok(
+    !newsDetailHtml.includes('<figcaption><time'),
+    'news detail shows the published date only in the dateline',
+  );
   ok(
     newsDetailHtml.includes('class="offlinks"') &&
       record.sources.every(

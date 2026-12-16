@@ -815,8 +815,11 @@ function newsCardClientHtml(item: NewsShardItem): string {
     }>`,
   ];
   if (item.image) {
+    /* No date caption under the image: the labelled dateline
+       below already shows the published date. */
     parts.push(
-      `<figure class="cardimg"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"><figcaption><time datetime="${escAttr(item.publishedAt)}">${esc(item.publishedAt)}</time></figcaption></figure>`,    );
+      `<figure class="cardimg"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></figure>`,
+    );
   }
   const tags =
     `<span class="newstag"><span>${esc(newsLabels?.cat[item.cat] ?? item.cat)}</span></span>` +
