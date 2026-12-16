@@ -390,12 +390,12 @@ interface NewsShardItem {
   image: string | null;
   /** Earliest source date (card date); eventPeriod is separate. */
   publishedAt: string;
+  releaseAt?: string | null;
   publishedStatus: string;
   eventPeriod: { start: string; end?: string | null } | null;
   title: string;
   short: string;
-  points: string[];
-}
+  points: string[];}
 
 /* Items are stored once per language in blocks; the manifest maps
    each category x region filter to ordered item positions and
@@ -416,6 +416,7 @@ interface NewsManifest {
 interface DateLabels {
   published: string;
   provisional: string;
+  release: string;
   period: string;
   unconfirmed: string;
 }
@@ -429,6 +430,7 @@ interface CollabShardItem {
   searchIdx: number | null;
   unconfirmed: boolean;
   publishedAt: string | null;
+  releaseAt?: string | null;
   publishedStatus: string;
   eventPeriod: { start: string; end?: string | null } | null;
   title: string;
@@ -622,12 +624,12 @@ function renderPager(): void {
 function dateLineClientHtml(
   item: {
     publishedAt: string | null;
+    releaseAt?: string | null;
     eventPeriod: { start: string; end?: string | null } | null;
     publishedStatus: string;
   },
   labels: DateLabels | undefined,
-): string {
-  const period = item.eventPeriod?.start
+): string {  const period = item.eventPeriod?.start
     ? item.eventPeriod.end && item.eventPeriod.end !== item.eventPeriod.start
       ? `${item.eventPeriod.start} – ${item.eventPeriod.end}`
       : item.eventPeriod.start
@@ -641,6 +643,9 @@ function dateLineClientHtml(
           : '')
       : esc(labels?.unconfirmed ?? 'Unconfirmed')) +
     `</span>` +
+    (item.releaseAt
+      ? `<span class="dateitem"><span class="klabel">${esc(labels?.release ?? 'Release date')}</span> <time datetime="${escAttr(item.releaseAt)}">${esc(item.releaseAt)}</time></span>`
+      : '') +
     (period
       ? `<span class="dateitem"><span class="klabel">${esc(labels?.period ?? 'Event period')}</span> <time datetime="${escAttr(item.eventPeriod!.start)}">${esc(period)}</time></span>`
       : '') +
@@ -962,8 +967,7 @@ function collabCardClientHtml(item: CollabShardItem): string {
     imgHtml +
     `<p class="regionline">${regionTags}</p>` +
     dateLineClientHtml(item, collabLabels?.date) +
-    `<p class="orgline"><span class="klabel"><span>${esc(collabLabels?.org ?? '')}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +    `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${item.short}</span></p>` +
-    '</div>'
+    `<p class="orgline"><span class="klabel"><span>${esc(collabLabels?.org ?? '')}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +    `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${item.short}</span></p>` +    '</div>'
   );
 }
 
