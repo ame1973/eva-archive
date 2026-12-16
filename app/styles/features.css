@@ -48,6 +48,14 @@
    stacked below the card on narrow screens. */
 .detailgrid{display:grid;grid-template-columns:minmax(0,760px) minmax(250px,1fr);gap:30px;align-items:start}
 .detailside{display:flex;flex-direction:column;gap:22px;min-width:0}
+/* Desktop: sidebar follows the scroll beside the card. The top
+   offset is set by initStickySidebar (lib/page-runtime.ts) so a
+   sidebar taller than the viewport sticks by its bottom edge
+   instead of hiding its lower blocks; 140px clears the sticky
+   nav when it fits. */
+@media(min-width:1021px){
+.detailside{position:sticky;top:140px}
+}
 .sideblock{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);padding:14px 14px 10px}
 .sidehead{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:6px}
 .sidehead h2{font-size:calc(16px*var(--fscale,1));margin:0;letter-spacing:.05em;color:var(--ink);flex:1;min-width:0}
