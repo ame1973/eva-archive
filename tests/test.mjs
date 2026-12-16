@@ -19,6 +19,10 @@ const ok = (cond, msg) => {
   console.log('ok -', msg);
 };
 const read = (p) => fs.readFileSync(path.join(D, p), 'utf8');
+/* Slim pages drop attribute quotes where HTML allows; re-quote
+   unquoted values so assertions can use one spelling. */
+const requote = (html) =>
+  html.replace(/([a-zA-Z-]+)=([^\s>"']+)(?=[\s>])/g, '$1="$2"');
 const exists = (p) => fs.existsSync(path.join(D, p));
 
 const LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
@@ -128,7 +132,7 @@ ok(
   newsList.includes(`data-news-pages="${NEWS_PAGES}"`),
   'news pages attribute',
 );
-const newsPage2 = read('news/2/index.html');
+const newsPage2 = requote(read('news/2/index.html'));
 ok(
   newsPage2.includes(
     '<link rel="canonical" href="https://eva.huanxiang.io/news/2/">',
@@ -146,7 +150,7 @@ ok(
   'news page 2 next',
 );
 ok(/<title>[^<]*· 2<\/title>/.test(newsPage2), 'news page 2 title suffix');
-const newsPage1 = read('news/1/index.html');
+const newsPage1 = requote(read('news/1/index.html'));
 ok(
   newsPage1.includes(
     '<link rel="canonical" href="https://eva.huanxiang.io/news/">',
@@ -207,7 +211,7 @@ ok(!jaStory.includes('name="keywords"'), 'non-home pages omit keywords');
 ok(home.includes('name="keywords"'), 'home keeps keywords');
 
 const newsSlug = slugs.news['eva-10005'];
-const detail = read(`zh-Hant/news/${newsSlug}/index.html`);
+const detail = requote(read(`zh-Hant/news/${newsSlug}/index.html`));
 ok(
   detail.includes(
     `<link rel="canonical" href="https://eva.huanxiang.io/zh-Hant/news/${newsSlug}/">`,
@@ -252,7 +256,7 @@ const homeLd = [...home.matchAll(/application\/ld\+json">([^<]+)/g)];
 ok(homeLd.length === 2, 'home keeps site + page JSON-LD');
 
 const collabSlug = slugs.collab['b1'];
-const collabDetail = read(`collab/${collabSlug}/index.html`);
+const collabDetail = requote(read(`collab/${collabSlug}/index.html`));
 ok(collabDetail.includes('data-collab-id="b1"'), 'collab detail card');
 ok(
   collabDetail.includes(
@@ -330,7 +334,7 @@ ok(!home.includes('_next') && !home.includes('__NEXT_DATA__'), 'no Next runtime 
 /* ---- client bundle: localStorage/sessionStorage keys ---- */
 const astroAssets = fs.readdirSync(path.join(D, '_astro'));
 const mainJs = astroAssets.find(
-  (f) => f.startsWith('BaseLayout') && f.endsWith('.js'),
+  (f) => f.startsWith('client.') && f.endsWith('.js'),
 );
 ok(!!mainJs, 'client JS bundle present');
 const js = read(`_astro/${mainJs}`);
@@ -449,7 +453,7 @@ for (const lang of LANGS) {
   const publishedAt = record.publishedAt;
   ok(
     detail.includes(`article:published_time" content="${publishedAt}"`) ||
-      read(`news/${newsSlug}/index.html`).includes(
+      requote(read(`news/${newsSlug}/index.html`)).includes(
         `datetime="${publishedAt}"`,
       ),
     'detail published date is publishedAt',
@@ -467,7 +471,7 @@ for (const lang of LANGS) {
   );
   ok(Boolean(withPeriod), 'collab shard has eventPeriod records');
   if (withPeriod) {
-    const collabDetail = read(`collab/${withPeriod.slug}/index.html`);
+    const collabDetail = requote(read(`collab/${withPeriod.slug}/index.html`));
     ok(
       collabDetail.includes('class="dateline"') &&
         collabDetail.includes(`datetime="${withPeriod.publishedAt}"`) &&
@@ -495,7 +499,7 @@ for (const lang of LANGS) {
     !('sources' in block0[0]) && !('sources' in collabItems[0]),
     'list shards carry no sources',
   );
-  const newsDetailHtml = read(`news/${newsSlug}/index.html`);
+  const newsDetailHtml = requote(read(`news/${newsSlug}/index.html`));
   ok(
     newsDetailHtml.includes('class="offlinks"') &&
       record.sources.every(
@@ -506,7 +510,7 @@ for (const lang of LANGS) {
     'news detail shows sources with publishedAt',
   );
   if (withPeriod) {
-    const collabDetailHtml = read(`collab/${withPeriod.slug}/index.html`);
+    const collabDetailHtml = requote(read(`collab/${withPeriod.slug}/index.html`));
     ok(
       collabDetailHtml.includes('class="offlinks"'),
       'collab detail shows sources',
@@ -526,7 +530,7 @@ for (const lang of LANGS) {
   for (const [section, r] of relatedRecords.slice(0, 3)) {
     const slug = slugs[section][r.id] ?? r.id;
     ok(
-      read(`${section}/${slug}/index.html`).includes(
+      requote(read(`${section}/${slug}/index.html`)).includes(
         'class="relatedlinks"',
       ),
       `${section} detail renders related cross-links`,
@@ -553,7 +557,7 @@ for (const lang of LANGS) {
       'shard releaseAt is a full date',
     );
   }
-  const zhDetail = read(`zh-Hant/news/${newsSlug}/index.html`);
+  const zhDetail = requote(read(`zh-Hant/news/${newsSlug}/index.html`));
   ok(
     zhDetail.includes('發佈日期') || zhDetail.includes('发布日期'),
     'zh-Hant detail dateline label localised',
@@ -600,14 +604,14 @@ ok(exists('sw.js') && exists('offline.html') && exists('CNAME'), 'PWA shell file
 for (const lang of LANGS) {
   ok(exists(`assets/images/og-${lang}.png`), `og image ${lang}`);
 }
-const stub = read('zh-Hant/news/eva-10005/index.html');
+const stub = requote(read('zh-Hant/news/eva-10005/index.html'));
 ok(
   stub.includes('noindex') &&
     stub.includes('http-equiv="refresh"') &&
     stub.includes(newsSlug),
   'old news id redirect stub',
 );
-const movedStub = read(`impact/${collabSlug}/index.html`);
+const movedStub = requote(read(`impact/${collabSlug}/index.html`));
 ok(
   movedStub.includes(`/collab/${collabSlug}/`),
   'moved collab impact redirect stub',
@@ -618,7 +622,9 @@ for (const sample of ['index.html', `zh-Hant/news/${newsSlug}/index.html`, 'zh-H
   const html = read(sample);
   const hrefs = [
     ...new Set(
-      [...html.matchAll(/href="(\/[^"#]+)"/g)].map((m) => m[1]),
+      [...html.matchAll(/href="?([^"#\s>]+)"?/g)]
+        .map((m) => m[1])
+        .filter((href) => href.startsWith('/')),
     ),
   ].slice(0, 60);
   for (const href of hrefs) {

@@ -30,9 +30,10 @@ const { lang, page } = Astro.props;
     id="main"
     tabindex="-1"
     data-view={page.runtimeView}
-    data-shell-view={page.shellView}
+    data-shell-view={
+      page.shellView === page.runtimeView ? undefined : page.shellView
+    }
     data-news-page={page.newsPage}
-  >
-    <div set:html={page.html} />
-  </main>
+    set:html={page.html}
+  />
 </BaseLayout>

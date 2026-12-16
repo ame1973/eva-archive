@@ -57,7 +57,24 @@ export function slimHtml(html: string): string {
     .replace(/\sdata-i18n-(?:aria|ph|alt|h)="[^"]*"/g, '')
     .replace(/\sdata-i18n="([^"]*)"/g, (whole, key: string) =>
       KEEP_I18N(key) ? whole : '',
-    );
+    )
+    /* Card templates are indented template literals; the newline
+       indentation between tags is dead weight across tens of
+       thousands of pages (compressHTML does not touch set:html
+       bodies). Only whitespace containing a newline is collapsed,
+       so meaningful inline spacing is preserved. */
+    .replace(/>\s*\n\s*</g, '><')
+    /* Bare <span> wrappers the i18n layer used for in-page
+       re-translation, in the card patterns where no CSS or
+       runtime hook targets the inner span. Text-only content. */
+    .replace(
+      /(<span class="(?:newstag|regiontag|klabel)">)<span>([^<]*)<\/span>/g,
+      '$1$2',
+    )
+    .replace(/(<li>)<span>([^<]*)<\/span>/g, '$1$2')
+    .replace(/(<a class="cardtitlelink"[^>]*>)<span>([^<]*)<\/span>/g, '$1$2')
+    .replace(/(<p class="newsbody">)<span>([^<]*)<\/span>/g, '$1$2')
+    .replace(/(<h3>)<span>([^<]*)<\/span>/g, '$1$2');
 }
 
 export interface RenderedPage {
@@ -79,9 +96,10 @@ export interface RenderedPage {
 
 /**
  * Concise JSON-LD for slim pages: keep the WebPage identity
- * (name, description, language, publish date) and the breadcrumb
- * trail, drop the @id/url duplication, isPartOf and
- * primaryImageOfPage (canonical + og:image already carry those).
+ * (name, language, publish date) and the breadcrumb trail, drop
+ * the @id/url duplication, description, isPartOf and
+ * primaryImageOfPage (canonical, meta description and og:image
+ * already carry those).
  * View pages keep the full graph from lib/seo.ts.
  */
 export function conciseJsonLd(data: object): object {
@@ -93,7 +111,6 @@ export function conciseJsonLd(data: object): object {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     name: page.name,
-    description: page.description,
     inLanguage: page.inLanguage,
   };
   if (page.datePublished) out.datePublished = page.datePublished;
@@ -157,7 +174,14 @@ export function renderDetail(
   return {
     runtimeView: section === 'people' ? 'codex' : section,
     shellView: section,
-    html: slimHtml(stripSidebar(detailPageHtml(item, lang), section)),
+    html: slimHtml(
+      stripSidebar(detailPageHtml(item, lang), section),
+    ).replace(
+      /* The detail card's first image is the page hero: lazy
+         loading it only delays LCP. List cards keep lazy. */
+      ' loading="lazy" decoding="async"',
+      '',
+    ),
     metadata: detailMetadata(item, lang) as unknown as EvaMetadata,
     jsonLd: [conciseJsonLd(detailJsonLd(item, lang))],
     slim: true,

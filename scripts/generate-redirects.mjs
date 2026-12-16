@@ -32,14 +32,16 @@ const PREFIXES = ['', 'zh-Hant', 'yue', 'zh-Hans', 'ja', 'ko', 'es', 'fr'];
 const ORIGIN = 'https://eva.huanxiang.io';
 
 function stubHtml(target) {
+  /* ~38k stubs: the target URL is carried once by the canonical
+     and once by the refresh; no script (meta refresh works
+     without JS and is the redirect search engines follow) and a
+     short anchor label. ASCII-only, so no charset declaration. */
   return (
-    '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">' +
-    `<title>EVA Archive</title>` +
-    `<link rel="canonical" href="${ORIGIN}${target}">` +
-    '<meta name="robots" content="noindex,follow">' +
-    `<meta http-equiv="refresh" content="0; url=${target}">` +
-    `<script>location.replace(${JSON.stringify(target)});</script>` +
-    `</head><body><p><a href="${target}">EVA Archive — ${target}</a></p></body></html>\n`
+    '<!DOCTYPE html><html><head><title>EVA Archive</title>' +
+    `<link rel=canonical href="${ORIGIN}${target}">` +
+    '<meta name=robots content="noindex,follow">' +
+    `<meta http-equiv=refresh content="0;url=${target}">` +
+    `</head><body><a href="${target}">EVA Archive</a></body></html>\n`
   );
 }
 

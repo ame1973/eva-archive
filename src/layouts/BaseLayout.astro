@@ -81,8 +81,14 @@ const jsonLdText = (data: object) =>
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    {!slim && <meta name="color-scheme" content="dark" />}
-    <meta name="theme-color" content="#050505" />
+    {
+      !slim && (
+        <Fragment>
+          <meta name="color-scheme" content="dark" />
+          <meta name="theme-color" content="#050505" />
+        </Fragment>
+      )
+    }
     <title>{metadata.title}</title>
     <meta name="description" content={metadata.description} />
     {view === 'home' && <meta name="keywords" content={KEYWORDS} />}
@@ -113,7 +119,7 @@ const jsonLdText = (data: object) =>
     <meta property="og:title" content={og.title} />
     <meta property="og:description" content={og.description} />
     {!slim && <meta property="og:url" content={og.url} />}
-    <meta property="og:locale" content={og.locale} />
+    {!slim && <meta property="og:locale" content={og.locale} />}
     {
       ogImage && (
         <meta property="og:image" content={absoluteUrl(ogImage.url)} />
@@ -127,17 +133,17 @@ const jsonLdText = (data: object) =>
     {/* Twitter/X falls back to the Open Graph title, description
         and image above; only the card type is its own. */}
     <meta name="twitter:card" content={metadata.twitter.card} />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
     {
       !slim && (
         <Fragment>
+          <link rel="icon" href="/favicon.ico" sizes="any" />
           <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
           <link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16" />
+          <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+          <link rel="manifest" href="/manifest.webmanifest" />
         </Fragment>
       )
     }
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/manifest.webmanifest" />
     {
       !slim && (
         <Fragment>
