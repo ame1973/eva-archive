@@ -381,12 +381,13 @@ for (const lang of LANGS) {
   );
   const block0 = JSON.parse(read('data/list/news/en/items/0.json'));
   ok(block0.length === newsManifest.blockSize, 'news item block size');
+  /* Tuple order: [id, slug, cat, regions, searchIdx, image,
+     publishedAt, releaseAt, eventPeriod, publishedStatus, ...] */
   ok(
-    /^\d{4}-\d{2}-\d{2}$/.test(block0[0].publishedAt) &&
-      !('date' in block0[0]) &&
-      'eventPeriod' in block0[0] &&
-      !('sources' in block0[0]),
-    'news shard item date model (publishedAt/eventPeriod, no sources)',
+    Array.isArray(block0[0]) &&
+      /^\d{4}-\d{2}-\d{2}$/.test(block0[0][6]) &&
+      block0[0].length === 13,
+    'news shard tuple date model (publishedAt/eventPeriod, no sources)',
   );
   ok(
     newsManifest.labels.date?.published &&
@@ -415,7 +416,7 @@ for (const lang of LANGS) {
     'bookmarks per-language file',
   );
   ok(
-    typeof Object.values(bookmarksEn)[0].title === 'string',
+    typeof Object.values(bookmarksEn)[0][5] === 'string',
     'bookmark title single language',
   );
   const chunks = fs.readdirSync(path.join(D, '_astro'));
@@ -466,9 +467,17 @@ for (const lang of LANGS) {
   );
   /* A record with an event period shows both dates, separately
      labelled, and the period never becomes the publish date. */
-  const withPeriod = collabItems.find(
-    (item) => item.eventPeriod?.start && item.publishedAt,
+  /* Collab tuple: [id, slug, cat, regions, searchIdx,
+     unconfirmed, publishedAt, releaseAt, publishedStatus,
+     eventPeriod, ...]; eventPeriod is [start, end]. */
+  const withPeriodTuple = collabItems.find(
+    (item) => item[9]?.[0] && item[6],
   );
+  const withPeriod = withPeriodTuple && {
+    slug: withPeriodTuple[1],
+    publishedAt: withPeriodTuple[6],
+    eventPeriod: { start: withPeriodTuple[9][0] },
+  };
   ok(Boolean(withPeriod), 'collab shard has eventPeriod records');
   if (withPeriod) {
     const collabDetail = requote(read(`collab/${withPeriod.slug}/index.html`));
@@ -496,7 +505,7 @@ for (const lang of LANGS) {
     'impact list cards show no sources',
   );
   ok(
-    !('sources' in block0[0]) && !('sources' in collabItems[0]),
+    Array.isArray(block0[0]) && Array.isArray(collabItems[0]),
     'list shards carry no sources',
   );
   const newsDetailHtml = requote(read(`news/${newsSlug}/index.html`));
@@ -550,10 +559,10 @@ for (const lang of LANGS) {
     newsManifest.labels.date?.release,
     'manifest carries release-date label',
   );
-  const withRelease = block0.find((item) => item.releaseAt);
+  const withRelease = block0.find((item) => item[7]);
   if (withRelease) {
     ok(
-      /^\d{4}-\d{2}-\d{2}$/.test(withRelease.releaseAt),
+      /^\d{4}-\d{2}-\d{2}$/.test(withRelease[7]),
       'shard releaseAt is a full date',
     );
   }

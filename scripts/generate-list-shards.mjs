@@ -124,30 +124,46 @@ const newsSearchIdx = readJson(path.join(root, 'data', 'news-search-idx.json'));
 const news = loadRecords(path.join(root, 'data', 'news')).sort(
   (a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id),);
 
+/* Items are tuples, not objects: repeating the field names for
+   every record in every language cost ~4.4MB of dist. Field
+   order (decoded in lib/page-runtime.ts):
+   news:   [id, slug, cat, regions, searchIdx, image,
+            publishedAt, releaseAt, eventPeriod, publishedStatus,
+            title, short, points]
+   collab: [id, slug, cat, regions, searchIdx, unconfirmed,
+            publishedAt, releaseAt, publishedStatus, eventPeriod,
+            title, org, short, images]
+   eventPeriod is [start, end] or null; images are
+   [src, strip, alt] tuples. No sources: list cards never show
+   them (detail pages carry sources with publishedAt). */
+const periodTuple = (period) =>
+  period ? [period.start, period.end ?? null] : null;
+
 function newsItem(r, li) {
   const points = Object.keys(r.i18n)
     .filter((k) => /^p\d+$/.test(k))
     .sort()
     .map((k) => pick(r.i18n[k], li))
     .filter(Boolean);
-  return {
-    id: r.id,
-    slug: slugFor('news', r.id),
-    cat: r.category,
-    regions: r.regions,
-    searchIdx: newsSearchIdx[r.id] ?? null,
-    image: r.image
+  return [
+    r.id,
+    slugFor('news', r.id),
+    r.category,
+    r.regions,
+    newsSearchIdx[r.id] ?? null,
+    r.image
       ? r.image.startsWith('assets/')
         ? '/' + r.image
         : r.image
       : null,
-    publishedAt: r.publishedAt,
-    releaseAt: r.releaseAt ?? null,
-    eventPeriod: r.eventPeriod ?? null,
-    publishedStatus: r.publishedStatus,
-    title: pick(r.i18n.t, li),
-    short: pick(r.i18n.short, li),
-    points,  };
+    r.publishedAt,
+    r.releaseAt ?? null,
+    periodTuple(r.eventPeriod),
+    r.publishedStatus,
+    pick(r.i18n.t, li),
+    pick(r.i18n.short, li),
+    points,
+  ];
 }
 
 /* ---------------- collab ---------------- */
@@ -157,26 +173,26 @@ const collab = loadRecords(path.join(root, 'data', 'collab')).sort(
 );
 
 function collabItem(r, li) {
-  return {
-    id: r.id,
-    slug: slugFor('collab', r.id),
-    cat: r.category,
-    regions: r.regions,
-    searchIdx: r.searchIdx ?? null,
-    unconfirmed: Boolean(r.unconfirmed),
-    publishedAt: r.publishedAt ?? null,
-    releaseAt: r.releaseAt ?? null,
-    publishedStatus: r.publishedStatus,
-    eventPeriod: r.eventPeriod ?? null,
-    title: pick(r.i18n.t, li) || r.titleFallback || '',
-    org: pick(r.i18n.o, li),
-    short: pick(r.i18n.s, li),
-    images: (r.images ?? []).map((im) => ({
-      src: im.src,
-      strip: im.strip ?? 0,
-      alt: pick(r.i18n[im.altKey], li) || im.alt || '',
-    })),
-  };
+  return [
+    r.id,
+    slugFor('collab', r.id),
+    r.category,
+    r.regions,
+    r.searchIdx ?? null,
+    Boolean(r.unconfirmed),
+    r.publishedAt ?? null,
+    r.releaseAt ?? null,
+    r.publishedStatus,
+    periodTuple(r.eventPeriod),
+    pick(r.i18n.t, li) || r.titleFallback || '',
+    pick(r.i18n.o, li),
+    pick(r.i18n.s, li),
+    (r.images ?? []).map((im) => [
+      im.src,
+      im.strip ?? 0,
+      pick(r.i18n[im.altKey], li) || im.alt || '',
+    ]),
+  ];
 }
 
 /* ---------------- generate ---------------- */

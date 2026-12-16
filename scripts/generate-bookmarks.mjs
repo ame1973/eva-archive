@@ -151,15 +151,19 @@ for (const [li, lang] of LANGS.entries()) {
     Array.isArray(values) ? values[li] || values[3] || '' : values;
   const localized = {};
   for (const [id, info] of Object.entries(bookmarks)) {
-    localized[id] = {
-      kind: info.kind,
-      ...(info.panelId ? { panelId: info.panelId } : {}),
-      ...(info.href ? { href: info.href } : {}),
-      img: info.img ?? null,
-      ...(info.alt ? { alt: pick(info.alt) } : {}),
-      title: pick(info.title),
-      sub: pick(info.sub),
-    };
+    /* Tuple, not object: field names repeated per entry per
+       language cost over a megabyte of dist. Order (decoded in
+       lib/page-runtime.ts):
+       [kind, panelId, href, img, alt, title, sub] */
+    localized[id] = [
+      info.kind,
+      info.panelId ?? null,
+      info.href ?? null,
+      info.img ?? null,
+      info.alt ? pick(info.alt) : null,
+      pick(info.title),
+      pick(info.sub),
+    ];
   }
   fs.writeFileSync(
     path.join(outDir, `${lang}.json`),
