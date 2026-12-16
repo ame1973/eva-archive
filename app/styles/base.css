@@ -570,6 +570,13 @@ footer{font-size:calc(13.5px*var(--fscale))}
    neither opens the lightbox, so neither shows the zoom cursor. */
 .view .hero>img{cursor:default}
 .view .detailside img{cursor:pointer}
+/* List-card covers do not zoom (Huan, 2026-12-17): no magnifier
+   cursor. News covers link to the detail page (pointer); other
+   card images are inert (default). Detail-page cards keep the
+   zoom cursor, where the gallery lightbox lives. */
+.view .card img,.view .cx img,.view .scene img,.view .impactcard img,.view .subpanel img{cursor:default}
+.view a.cardimglink img{cursor:pointer}
+.view .detailcard .card img,.view .detailcard .cx img,.view .detailcard .scene img,.view .detailcard .impactcard img,.view .detailcard .subpanel img{cursor:zoom-in}
 .hero .shade,.hero .cap,.hero .vert{pointer-events:none}
 .lightbox{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.97);
   display:flex;flex-direction:column;padding:14px 14px calc(14px + var(--safe-b))}
