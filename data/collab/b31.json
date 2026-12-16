@@ -15,6 +15,24 @@
    "alt": "花王 Success × EVA「頭皮護理作戰」聯乘（2025） — 相關圖片",
    "altKey": "alt",
    "strip": 0
+  },
+  {
+   "src": "/assets/images/img-965f3960d5.webp",
+   "alt": "花王 Success × EVA「頭皮護理作戰」概要圖",
+   "altKey": "gal1",
+   "strip": 1
+  },
+  {
+   "src": "/assets/images/img-658f29ad7b.webp",
+   "alt": "花王 Success × EVA X 追蹤活動圖",
+   "altKey": "gal2",
+   "strip": 1
+  },
+  {
+   "src": "/assets/images/img-81d854f4a1.webp",
+   "alt": "《新世紀福音戰士》× 花王 Success「頭皮護理作戰」6 月 1 日開始",
+   "altKey": "gal3",
+   "strip": 1
   }
  ],
  "sources": [
@@ -27,11 +45,6 @@
    "href": "https://www.eva-info.jp/24308",
    "label": "EVA INFO JP",
    "publishedAt": "2025-07-01"
-  },
-  {
-   "href": "https://www.kao.co.jp/success/cp2507_evangelion/",
-   "label": "花王 Success",
-   "publishedAt": null
   }
  ],
  "i18n": {
@@ -84,13 +97,52 @@
    "카오 석세스 × 에반게리온 「두피 케어 작전」 (2025) — 관련 이미지",
    "Kao Success × Evangelion: «Operación cuidado del cuero cabelludo» (2025) — imagen relacionada",
    "Kao Success × Evangelion : « Opération soin du cuir chevelu » (2025) — image associée"
+  ],
+  "gal1": [
+   "「頭皮護理作戰」概要圖（NERV 本部戰術作戰部）",
+   "「頭皮護理作戰」概要圖（NERV 本部戰術作戰部）",
+   "「头皮护理作战」概要图（NERV 本部战术作战部）",
+   "“Scalp Care Operation” overview graphic (NERV HQ)",
+   "「頭皮ケア作戦」概要図（NERV本部）",
+   "「두피 케어 작전」 개요도(NERV 본부)",
+   "Gráfico de la «Operación cuidado del cuero cabelludo» (NERV)",
+   "Graphique « Opération soin du cuir chevelu » (NERV)"
+  ],
+  "gal2": [
+   "X 追蹤＋引用轉發活動圖（美里與加持壁紙）",
+   "X 追蹤＋引用轉發活動圖（美里同加持壁紙）",
+   "X 追踪＋引用转发活动图（美里与加持壁纸）",
+   "X follow + quote-repost graphic (Misato and Kaji wallpaper)",
+   "Xフォロー＆引用リポスト図（ミサト＆加持壁紙）",
+   "X 팔로우+인용 리포스트 이미지(미사토·카지 배경화면)",
+   "Gráfico de la campaña en X (fondo de Misato y Kaji)",
+   "Visuel de la campagne X (fond Misato et Kaji)"
+  ],
+  "gal3": [
+   "《新世紀福音戰士》× 花王 Success「頭皮護理作戰」6 月 1 日開始",
+   "《新世紀福音戰士》× 花王 Success「頭皮護理作戰」6 月 1 日開始",
+   "《新世纪福音战士》× 花王 Success“头皮护理作战”6 月 1 日开始",
+   "Evangelion x Kao Success Scalp Care Operation Campaign from 1 June",
+   "『エヴァンゲリオン』と花王「サクセス」がコラボ！「頭皮ケア作戦」キャンペーンが6月1日(日)から開始。7月からは商品購入で限定オリジナルグッズが当たるキャンペーンも！",
+   "『에반게리온』 × 가오 석세스 '두피 케어 작전' 6월 1일 시작",
+   "Evangelion x Kao Success Operación Cuidado del Cuero Cabelludo desde el 1 de junio",
+   "Evangelion x Kao Success Opération Soin du Cuir Chevelu dès le 1er juin"
   ]
  },
  "extraCloseDiv": false,
  "publishedAt": "2025-06-01",
- "publishedStatus": "provisional",
+ "publishedStatus": "confirmed",
  "eventPeriod": {
   "start": "2025-06-01",
   "end": "2025-09-05"
- }
+ },
+ "coverage": {
+  "sourceImages": 4,
+  "detailsChecked": true,
+  "imagesOmitted": "Kao special page returned 404 when checked 2026-12-17; removed from sources."
+ },
+ "related": [
+  "news:eva-24029",
+  "news:eva-24308"
+ ]
 }
