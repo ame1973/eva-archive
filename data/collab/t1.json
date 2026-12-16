@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://www.itmedia.co.jp/news/articles/1909/02/news071.html",
-   "label": "ITmedia "
+   "label": "ITmedia",
+   "publishedAt": "2019-09-02"
   },
   {
    "href": "https://www.itmedia.co.jp/news/spv/2009/01/news106.html",
-   "label": "ITmedia "
+   "label": "ITmedia",
+   "publishedAt": "2020-09-01"
   },
   {
    "href": "https://www.cas.go.jp/jp/seisaku/kokudo_kyoujinka/r2_minkan/pdf/018.pdf",
-   "label": "內閣府 PDF "
+   "label": "內閣府 PDF",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "L'application de catastrophe « Agence spéciale NERV » (2019) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2019-09-02",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2019",
+  "end": null
+ }
 }

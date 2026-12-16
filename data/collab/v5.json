@@ -26,15 +26,18 @@
  "sources": [
   {
    "href": "http://www.fujikyu.co.jp/data/news_pdf/pdf_file2_1618286791.pdf",
-   "label": "www.fujikyu.co.jp "
+   "label": "www.fujikyu.co.jp",
+   "publishedAt": null
   },
   {
    "href": "https://www.fujikyu.co.jp/data/news_pdf/20100728103552_HLevangelion20100726.pdf",
-   "label": "富士急行 "
+   "label": "富士急行",
+   "publishedAt": "2010-07-28"
   },
   {
    "href": "https://www.j-cast.com/2021/05/10411104.html",
-   "label": "J-CAST "
+   "label": "J-CAST",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -99,5 +102,11 @@
    "Pavillon permanent Evangelion:World à Fuji-Q Highland (2010–2021) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2010-07-28",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2010",
+  "end": "2021"
+ }
 }

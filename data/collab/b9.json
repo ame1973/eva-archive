@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://www.meitetsu.co.jp/profile/news/2019/__icsFiles/afieldfile/2021/08/11/release191219_evangelion.pdf",
-   "label": "名古屋鐵道 公式 "
+   "label": "名古屋鐵道 公式",
+   "publishedAt": "2019-12-19"
   },
   {
    "href": "https://news.mynavi.jp/article/20191219-942809/",
-   "label": "マイナビニュース "
+   "label": "マイナビニュース",
+   "publishedAt": "2019-12-19"
   },
   {
    "href": "https://news.mynavi.jp/article/20200114-meitetsu2000eva/",
-   "label": "マイナビニュース "
+   "label": "マイナビニュース",
+   "publishedAt": "2020-01-14"
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Train EVA Meitetsu en service : livrée violet-vert et emblème NERV"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2019-12-19",
+ "publishedStatus": "confirmed",
+ "eventPeriod": {
+  "start": "2020-01-14",
+  "end": "2020-03-09"
+ }
 }

@@ -21,15 +21,18 @@
  "sources": [
   {
    "href": "https://www.takaratomy-arts.co.jp/specials/evabf/",
-   "label": "www.takaratomy-arts.co.jp "
+   "label": "www.takaratomy-arts.co.jp",
+   "publishedAt": null
   },
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000023.000048241.html",
-   "label": "LIONA 公式新聞稿 "
+   "label": "LIONA 公式新聞稿",
+   "publishedAt": null
   },
   {
    "href": "https://www.animenewsnetwork.com/news/2020-03-31/evangelion-battlefields-smartphone-game-debuts-on-april-2/.158143",
-   "label": "Anime News Network "
+   "label": "Anime News Network",
+   "publishedAt": "2020-03-31"
   }
  ],
  "i18n": {
@@ -84,5 +87,11 @@
    "Mobile maison : Evangelion Battlefields et Breaking Dawn en Chine (2020) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2020-03-31",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2020",
+  "end": null
+ }
 }

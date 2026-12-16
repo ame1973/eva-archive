@@ -33,10 +33,7 @@ const byFile = fs
 /* Newest published first, matching the news listing order
    (publishedAt, never the event period). */
 const records = [...byFile].sort(
-  (a, b) =>
-    publishedAtOf(b).localeCompare(publishedAtOf(a)) ||
-    b.id.localeCompare(a.id),
-);
+  (a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id),);
 
 const dict = {};
 for (const r of byFile) {
@@ -137,8 +134,7 @@ function newsSearchEntry(r) {
     id: r.id,
     newsCat: r.category,
     regions: r.regions,
-    date: publishedAtOf(r),
-    path: `/news/${r.id}/`,
+    date: r.publishedAt,    path: `/news/${r.id}/`,
     title: r.i18n.t,
     text,
   };

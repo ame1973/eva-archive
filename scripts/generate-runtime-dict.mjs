@@ -31,7 +31,7 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()
 }
 
 const RUNTIME_PREFIXES = new Set([
-  'ui', 'rp', 'bm', 'cat', 'sub', 'nav', 'seg', 'name', 'aria', 'h',
+  'ui', 'rp', 'bm', 'cat', 'sub', 'nav', 'seg', 'name', 'aria', 'h', 'date',
 ]);
 const runtime = {};
 const quiz = {};

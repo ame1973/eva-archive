@@ -23,11 +23,13 @@
  "sources": [
   {
    "href": "https://natalie.mu/comic/news/383472",
-   "label": "natalie.mu "
+   "label": "natalie.mu",
+   "publishedAt": null
   },
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000116.000011182.html",
-   "label": "GU 公式新聞稿 "
+   "label": "GU 公式新聞稿",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -82,5 +84,11 @@
    "Deuxième collection GU, aussi en Chine, à Taïwan et à Hong Kong (2020) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2020",
+  "end": null
+ }
 }

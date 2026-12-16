@@ -13,15 +13,18 @@
  "sources": [
   {
    "href": "https://www.sega.jp/topics/detail/190917_3/",
-   "label": "www.sega.jp "
+   "label": "www.sega.jp",
+   "publishedAt": "2019-09-17"
   },
   {
    "href": "https://gw.sega.jp/gw/news/index.html?category=4&id=448",
-   "label": "gw.sega.jp "
+   "label": "gw.sega.jp",
+   "publishedAt": null
   },
   {
    "href": "https://pso2.jp/es/players/news/?id=6263&amp;page=38",
-   "label": "SEGA 公式 "
+   "label": "SEGA 公式",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -76,5 +79,11 @@
    "Collaborations Phantasy Star de Sega : de Portable 2 à PSO2 (2009 / 2019) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2019-09-17",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2009",
+  "end": "2019"
+ }
 }

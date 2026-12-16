@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://www.gavas.jp/products/list.php?maker_id=134",
-   "label": "www.gavas.jp "
+   "label": "www.gavas.jp",
+   "publishedAt": null
   },
   {
    "href": "https://www.sega.jp/history/hard/segasaturn/software.html",
-   "label": "SEGA 公式 "
+   "label": "SEGA 公式",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Girlfriend of Steel et le party game Eva and Good Friends (1997–1998) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "1997",
+  "end": "1998"
+ }
 }

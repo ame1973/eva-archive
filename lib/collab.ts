@@ -1,18 +1,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { LocalizedText } from './i18n';
-import {
-  eventPeriodLocalized,
-  formatLocalizedDate,
-  type EventPeriod,
-} from './dates';
-
+import { dateLineHtml, type EventPeriod, type PublishedStatus, type SourceRef } from './dates';
 /**
  * Collaboration records, one JSON file per item:
  * data/collab/<id>.json — the same data-source pattern as latest
  * news (data/news + lib/news.ts). Adding a collaboration = add one
  * such file only (fields: id, category, order, regions, search,
  * searchIdx, unconfirmed, titleFallback, images, sources,
+ * publishedAt, eventPeriod — publishedAt is the earliest source
+ * publication date shown on cards, eventPeriod the collaboration
+ * period shown separately, never conflated (lib/dates.ts);
  * i18n{t,o,s,p,alt,alt2?}; s = short list description, p = article-
  * form detail text, o = related brand/organisation). Cards and
  * im.<id>.* dictionary strings are derived at build time.
@@ -28,12 +26,6 @@ export type CollabCategory =
 
 export interface CollabRecord {
   id: string;
-  /** Earliest source date, when known; shown on the card and used
-   *  as the RSS/sitemap date. Never the event period. */
-  publishedAt?: string;
-  /** Separate event/collaboration run; displayed on its own line,
-   *  never used as the publish date (see lib/dates.ts). */
-  eventPeriod?: EventPeriod;
   category: CollabCategory;
   /** Position within the whole archive (category panels keep it). */
   order: number;
@@ -44,7 +36,12 @@ export interface CollabRecord {
   /** Server-rendered fallback title (localised at build time). */
   titleFallback: string;
   images: { src: string; alt: string; altKey: string; strip: number }[];
-  sources: { href: string; label: string }[];
+  sources: SourceRef[];
+  /** Earliest source publication date; null = unconfirmed. */
+  publishedAt: string | null;
+  publishedStatus: PublishedStatus;
+  /** Collaboration period, when confirmed; else null. */
+  eventPeriod: EventPeriod | null;
   /** One legacy card carries an extra closing tag; preserved so
    *  the generated markup stays byte-identical to the original. */
   extraCloseDiv?: boolean;
@@ -154,14 +151,9 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     '</h3>' +
     imgHtml +
     `<p class="regionline">${regionTags}</p>` +
+    dateLineHtml(r) +
     `<p class="orgline"><span class="klabel"><span data-i18n="im.org">關聯品牌／機構</span></span> <span data-i18n="im.${r.id}.o"></span></p>` +
     `<p class="shortdesc"><span data-i18n="im.${r.id}.s"></span></p>` +
-    (r.publishedAt
-      ? `<p class="newsmeta"><time class="newsdate" datetime="${esc(r.publishedAt)}"><span data-i18n="im.${r.id}.publishedAt">${esc(formatLocalizedDate(r.publishedAt)[3])}</span></time></p>`
-      : '') +
-    (full && r.eventPeriod
-      ? `<p class="eventperiod"><span class="klabel"><span data-i18n="nw.eventPeriod">Event period</span></span> <span data-i18n="im.${r.id}.eventPeriod">${esc(eventPeriodLocalized(r.eventPeriod)[3])}</span></p>`
-      : '') +
     (full
       ? `<div class="fulldesc articlebody"><span data-i18n="im.${r.id}.p"></span></div>`
       : '') +
@@ -169,7 +161,7 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     r.sources
       .map(
         (s) =>
-          `<a class="offbtn" href="${s.href}" target="_blank" rel="noopener"><span data-i18n="im.src">出處</span> · ${esc(s.label)}↗</a>`,
+          `<a class="offbtn" href="${s.href}" target="_blank" rel="noopener"><span data-i18n="im.src">出處</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}↗</a>`,
       )
       .join('') +
     '</div></div>' +

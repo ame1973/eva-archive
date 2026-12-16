@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://www.walkerplus.com/article/1006245/",
-   "label": "www.walkerplus.com "
+   "label": "www.walkerplus.com",
+   "publishedAt": null
   },
   {
    "href": "https://www.mint.go.jp/coin/data/data_proof_set_index.html",
-   "label": "造幣局（日本） "
+   "label": "造幣局（日本）",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Coffret proof Evangelion 2020 de la Monnaie du Japon"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2020-08-28",
+  "end": "2020-09-17"
+ }
 }

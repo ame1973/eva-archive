@@ -16,25 +16,41 @@ import { glob } from 'astro/loaders';
 
 const localized = z.array(z.string()).length(8);
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+/* Partial dates (YYYY, YYYY-MM) where only that precision is
+   confirmed (docs/DATA.md). */
+const partialDate = z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/);
 
-/* Date rule (lib/dates.ts): publishedAt is the earliest source
-   date, shown on cards and used for sorting/RSS/sitemap;
-   eventPeriod is the separate event run and must never be used
-   as the publish date. */
-const eventPeriod = z.object({
-  start: isoDate.optional(),
-  end: isoDate.optional(),
-  label: localized.optional(),
-});
+/* Date model (docs/DATA.md, lib/dates.ts): publishedAt is the
+   earliest source date, shown on cards and used for
+   sorting/RSS/sitemap; eventPeriod is the separate event run
+   and must never be used as the publish date. There is no
+   legacy date field. Sources carry their own publishedAt
+   (null = unconfirmed, never invented), and publishedStatus
+   records how certain the earliest date is. */
+const eventPeriod = z
+  .object({
+    start: partialDate,
+    end: partialDate.nullable().optional(),
+  })
+  .nullable();
+const publishedStatus = z.enum(['confirmed', 'provisional', 'unconfirmed']);
+const sources = z.array(
+  z.object({
+    href: z.string(),
+    label: z.string(),
+    publishedAt: partialDate.nullable(),
+  }),
+);
 
 const news = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './data/news' }),
   schema: z.object({
     id: z.string().min(1),
-    /* Legacy name for publishedAt (earliest source date). */
-    date: isoDate,
-    publishedAt: isoDate.optional(),
-    eventPeriod: eventPeriod.optional(),
+    /* News always carries a full publish date. */
+    publishedAt: isoDate,
+    publishedStatus,
+    eventPeriod,
+    sources,
     category: z.enum([
       'new',
       'stream',
@@ -67,8 +83,10 @@ const collab = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './data/collab' }),
   schema: z.object({
     id: z.string().min(1),
-    publishedAt: isoDate.optional(),
-    eventPeriod: eventPeriod.optional(),
+    /* Collab publish date may be partial or unconfirmed (null). */
+    publishedAt: partialDate.nullable(),
+    publishedStatus,
+    eventPeriod,
     category: z.enum([
       'brands',
       'fashion',
@@ -91,12 +109,7 @@ const collab = defineCollection({
         strip: z.number().int(),
       }),
     ),
-    sources: z.array(
-      z.object({
-        href: z.string(),
-        label: z.string(),
-      }),
-    ),
+    sources,
     extraCloseDiv: z.boolean().optional(),
     i18n: z
       .object({

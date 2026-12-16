@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://www.westjr.co.jp/press/article/2015/07/page_7409.html",
-   "label": "JR西日本 公式 "
+   "label": "JR西日本 公式",
+   "publishedAt": null
   },
   {
    "href": "https://travel.watch.impress.co.jp/docs/news/1102169.html",
-   "label": "Travel Watch "
+   "label": "Travel Watch",
+   "publishedAt": null
   },
   {
    "href": "https://www.kobe-np.co.jp/news/odekake-plus/news/detail.shtml?url=news/odekake-plus/news/pickup/201804/11150587",
-   "label": "神戶新聞 "
+   "label": "神戶新聞",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Shinkansen « 500 TYPE EVA » de JR West (2015–2018) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2015",
+  "end": "2018"
+ }
 }

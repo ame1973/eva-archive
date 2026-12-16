@@ -26,11 +26,13 @@
  "sources": [
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000704.000042346.html",
-   "label": "prtimes.jp "
+   "label": "prtimes.jp",
+   "publishedAt": null
   },
   {
    "href": "https://store.alpen-group.jp/corporate/news/files/pdf/20261009.pdf",
-   "label": "Alpen "
+   "label": "Alpen",
+   "publishedAt": "2026-10-09"
   }
  ],
  "i18n": {
@@ -95,5 +97,11 @@
    "Collection running TIGORA × Evangelion (Alpen, 2026) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2026-10-09",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2026",
+  "end": null
+ }
 }

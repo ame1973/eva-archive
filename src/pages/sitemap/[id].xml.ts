@@ -22,7 +22,7 @@ interface SitemapEntry {
 }
 
 export const getStaticPaths: GetStaticPaths = () => {
-  const years = [...new Set(news.map((r) => (r.publishedAt ?? r.date).slice(0, 4)))].sort();
+  const years = [...new Set(news.map((r) => r.publishedAt.slice(0, 4)))].sort();
   return [
     { params: { id: 'views' } },
     { params: { id: 'content' } },
@@ -39,8 +39,8 @@ function esc(x: string): string {
 }
 
 function entriesFor(id: string): SitemapEntry[] {
-  const latestNews = (news[0]?.publishedAt ?? news[0]?.date)
-    ? new Date((news[0].publishedAt ?? news[0].date) + 'T00:00:00Z').toISOString()
+  const latestNews = news[0]?.publishedAt
+    ? new Date(news[0].publishedAt + 'T00:00:00Z').toISOString()
     : undefined;
   if (id === 'views') {
     const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
@@ -67,7 +67,7 @@ function entriesFor(id: string): SitemapEntry[] {
   return items.flatMap((d) =>
     LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath(d.path, lang)),
-      ...(d.publishedAt
+      ...(d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt)
         ? { lastModified: new Date(d.publishedAt + 'T00:00:00Z').toISOString() }
         : {}),
     })),

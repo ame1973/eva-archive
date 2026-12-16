@@ -24,6 +24,7 @@ import pageMeta from '../data/page-meta.json';
 import codexHtml from '../content/pages/codex';
 import impactHtml from '../content/pages/impact';
 import collab, { collabCardHtml } from './collab';
+import { impactDateMeta, injectImpactDates } from './impact';
 import scenesHtml from '../content/pages/scenes';
 import peopleHtml from '../content/pages/people';
 import homeStory from '../data/i18n/home-story.json';
@@ -54,7 +55,7 @@ export interface DetailItem {
   /** Earliest source date; card/RSS/sitemap/published_time date.
    *  The event period is separate and never used here. */
   publishedAt?: string;
-  eventPeriod?: EventPeriod;
+  eventPeriod?: EventPeriod | null;
   html: string;
 }
 
@@ -156,8 +157,7 @@ function newsItem(r: NewsRecord): DetailItem {
         : r.image
       : null,
     publishedAt: publishedAtOf(r),
-    eventPeriod: r.eventPeriod,
-    html: newsCardHtml(r, true),
+    eventPeriod: r.eventPeriod,    html: newsCardHtml(r, true),
   };
 }
 
@@ -205,7 +205,9 @@ function impactItems(): DetailItem[] {
         titles: dictText(`im.${id}.t`),
         descs: dictText(`im.${id}.s`).map(stripTags),
         image: firstImage(card),
-        html: card,
+        publishedAt: impactDateMeta(id).publishedAt ?? undefined,
+        eventPeriod: impactDateMeta(id).eventPeriod,
+        html: injectImpactDates(card),
       },
     ];
   });
@@ -220,7 +222,7 @@ function collabItems(): DetailItem[] {
     titles: [...r.i18n.t],
     descs: r.i18n.s.map(stripTags),
     image: r.images[0]?.src ?? null,
-    publishedAt: r.publishedAt,
+    publishedAt: r.publishedAt ?? undefined,
     eventPeriod: r.eventPeriod,
     html: collabCardHtml(r, true),
   }));
@@ -343,8 +345,9 @@ export function detailMetadata(
         (l) => OG_LOCALES[l],
       ),
       images: [{ url: img, alt: itemTitle }],
-      ...(item.publishedAt ? { publishedTime: item.publishedAt } : {}),
-    },
+      ...(item.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(item.publishedAt)
+        ? { publishedTime: item.publishedAt }
+        : {}),    },
     twitter: {
       card: 'summary_large_image',
       title,

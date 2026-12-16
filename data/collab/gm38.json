@@ -27,15 +27,18 @@
  "sources": [
   {
    "href": "https://www.gamer.ne.jp/news/202511050040/",
-   "label": "www.gamer.ne.jp "
+   "label": "www.gamer.ne.jp",
+   "publishedAt": "2025-11-05"
   },
   {
    "href": "https://www.gamedeveloper.com/press-release/goddess-of-victory-nikke-x-evangelion-round-two-collaboration-begins-on-february-20",
-   "label": "Game Developer "
+   "label": "Game Developer",
+   "publishedAt": null
   },
   {
    "href": "https://granbluefantasy.com/ja/news/p63523/",
-   "label": "Granblue Fantasy 公式 "
+   "label": "Granblue Fantasy 公式",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -100,5 +103,11 @@
    "Deuxième vague Nikke et collaboration Granblue Fantasy (2025) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2025-11-05",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2025",
+  "end": null
+ }
 }

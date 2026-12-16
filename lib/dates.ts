@@ -1,38 +1,115 @@
 /**
- * Date rule for records (news, collaborations):
+ * Date model shared by news / collab / impact records.
  *
- * - `publishedAt` is the earliest source date (when the source
- *   published the announcement). It is the date shown on cards,
- *   the sort key, the RSS pubDate, the sitemap lastmod and the
- *   article:published_time. The legacy `date` field on news
- *   records already carries this meaning; `publishedAt`, when
- *   present, overrides it.
- * - `eventPeriod` is the separate period the event / sale /
- *   exhibition itself runs. It is displayed on the detail page
- *   as its own line and must never be used as the publish date
- *   (not for sorting, RSS, sitemap or card dates), however
- *   prominently the title states it.
+ * Two different dates must never be conflated (Huan, 2026-12-16):
+ *  - publishedAt: when the source message itself was published.
+ *    With several sources this is the EARLIEST source date, and it
+ *    is the date cards display and lists sort by.
+ *  - eventPeriod: when the event / sale / exhibition itself runs,
+ *    shown separately and labelled as the event period.
+ * Dates may be partial (YYYY or YYYY-MM) when only that precision
+ * is confirmed; unknown dates stay null and render as unconfirmed,
+ * never invented. Every source carries its own publishedAt when
+ * known (null when not).
  */
-import type { LocalizedText } from './i18n';
-
-export interface EventPeriod {
-  /** ISO date (YYYY-MM-DD) the event starts, if known. */
-  start?: string;
-  /** ISO date (YYYY-MM-DD) the event ends, if known. */
-  end?: string;
-  /** Localised display text, when the period is not a plain
-   *  date range (e.g. "from 18 December, while stocks last").
-   *  Wins over start/end for display. */
-  label?: LocalizedText;
+export interface SourceRef {
+  href: string;
+  label: string;
+  publishedAt: string | null;
 }
 
-/** The publish date of a record: explicit publishedAt wins over
- *  the legacy date field, which carries the same meaning. */
+export interface EventPeriod {
+  start: string;
+  end?: string | null;
+}
+
+export type PublishedStatus = 'confirmed' | 'provisional' | 'unconfirmed';
+
+export interface DateMeta {
+  publishedAt: string | null;
+  /** confirmed = every source dated (earliest is certain);
+   *  provisional = earliest known, an undated source may be
+   *  earlier; unconfirmed = no source date known. */
+  publishedStatus?: PublishedStatus;
+  eventPeriod?: EventPeriod | null;
+  sources?: SourceRef[];
+}
+
+/** Sortable form of a possibly-partial date (missing parts = 00). */
+export function dateSortKey(d: string | null | undefined): string {
+  if (!d) return '';
+  const [y = '', m = '00', day = '00'] = d.split('-');
+  return `${y}-${m}-${day}`;
+}
+
+/** Earliest confirmed date among sources, or null. */
+export function earliestSourceDate(
+  sources: SourceRef[] | undefined,
+): string | null {
+  const dates = (sources ?? [])
+    .map((s) => s.publishedAt)
+    .filter((d): d is string => Boolean(d))
+    .sort((a, b) => dateSortKey(a).localeCompare(dateSortKey(b)));
+  return dates[0] ?? null;
+}
+
+export function formatEventPeriod(
+  period: EventPeriod | null | undefined,
+): string | null {
+  if (!period?.start) return null;
+  return period.end && period.end !== period.start
+    ? `${period.start} – ${period.end}`
+    : period.start;
+}
+
+function esc(x: unknown): string {
+  return String(x ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+/**
+ * Card/detail date line: published date first (earliest source),
+ * event period second and separately labelled. Label text is
+ * localised via data-i18n keys (date.published / date.period /
+ * date.unconfirmed in data/i18n/impact.json); the English fallback
+ * text renders before localisation.
+ */
+export function dateLineHtml(meta: DateMeta): string {
+  const published = meta.publishedAt ?? earliestSourceDate(meta.sources);
+  const period = formatEventPeriod(meta.eventPeriod);
+  const parts: string[] = [
+    `<span class="dateitem"><span class="klabel"><span data-i18n="date.published">Published</span></span> ` +
+      (published
+        ? `<time datetime="${esc(published)}">${esc(published)}</time>` +
+          (meta.publishedStatus === 'provisional'
+            ? ` <span data-i18n="date.provisional">(earliest known)</span>`
+            : '')
+        : `<span data-i18n="date.unconfirmed">Unconfirmed</span>`) +
+      `</span>`,
+  ];
+  if (period) {
+    parts.push(
+      `<span class="dateitem"><span class="klabel"><span data-i18n="date.period">Event period</span></span> ` +
+        `<time datetime="${esc(meta.eventPeriod?.start)}">${esc(period)}</time></span>`,
+    );
+  }
+  return `<p class="dateline">${parts.join('')}</p>`;
+}
+
+/* ---- Astro branch helpers (server localisation) ---- */
+import type { LocalizedText } from './i18n';
+
+/** Publish date of a record under the docs/DATA.md model: the
+ *  record's publishedAt (earliest source date), falling back to
+ *  the earliest dated source. There is no legacy date field. */
 export function publishedAtOf(record: {
-  date?: string;
-  publishedAt?: string;
+  publishedAt?: string | null;
+  sources?: SourceRef[];
 }): string | undefined {
-  return record.publishedAt ?? record.date;
+  return record.publishedAt ?? earliestSourceDate(record.sources) ?? undefined;
 }
 
 const MONTHS_EN = [
@@ -50,9 +127,22 @@ const MONTHS_FR = [
 
 /** Localised display date in dictionary order
  *  [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr], matching the
- *  i18n.date strings the records already carry. */
+ *  i18n.date strings the records already carry. Partial dates
+ *  (YYYY, YYYY-MM) display at that precision. */
 export function formatLocalizedDate(iso: string): LocalizedText {
   const [y, m, d] = iso.split('-').map(Number);
+  if (!m) return Array(8).fill(String(y)) as unknown as LocalizedText;
+  if (!d) {
+    const zh = `${y} 年 ${m} 月`;
+    return [
+      zh, zh, zh,
+      `${MONTHS_EN[m - 1]} ${y}`,
+      `${y}年${m}月`,
+      `${y}년 ${m}월`,
+      `${MONTHS_ES[m - 1]} ${y}`,
+      `${MONTHS_FR[m - 1]} ${y}`,
+    ] as LocalizedText;
+  }
   const zh = `${y} 年 ${m} 月 ${d} 日`;
   return [
     zh,
@@ -66,18 +156,16 @@ export function formatLocalizedDate(iso: string): LocalizedText {
   ] as LocalizedText;
 }
 
-/** Localised event-period display text (label wins, else the
- *  start–end range). Never a publish date. */
+/** Localised event-period display text (start–end range).
+ *  Never a publish date. */
 export function eventPeriodLocalized(
   period: EventPeriod,
 ): LocalizedText {
-  if (period.label) return period.label;
-  const start = period.start ? formatLocalizedDate(period.start) : null;
+  const start = formatLocalizedDate(period.start);
   const end = period.end ? formatLocalizedDate(period.end) : null;
-  return Array.from({ length: 8 }, (_, i) => {
-    if (start && end) return `${start[i]} – ${end[i]}`;
-    if (start) return start[i];
-    if (end) return `– ${end[i]}`;
-    return '';
-  }) as unknown as LocalizedText;
+  return Array.from({ length: 8 }, (_, i) =>
+    end && period.end !== period.start
+      ? `${start[i]} – ${end[i]}`
+      : start[i],
+  ) as unknown as LocalizedText;
 }

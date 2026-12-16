@@ -13,15 +13,18 @@
  "sources": [
   {
    "href": "https://puyopuyoquest.sega-net.com/news/180820_55201.html",
-   "label": "puyopuyoquest.sega-net.com "
+   "label": "puyopuyoquest.sega-net.com",
+   "publishedAt": "2018-08-20"
   },
   {
    "href": "https://www.a-tm.co.jp/news/service-8578/",
-   "label": "www.a-tm.co.jp "
+   "label": "www.a-tm.co.jp",
+   "publishedAt": null
   },
   {
    "href": "https://www.a-tm.co.jp/en/news/service-9224/",
-   "label": "Ateam "
+   "label": "Ateam",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -76,5 +79,11 @@
    "Collaborations Puyo Puyo Quest et Valkyrie Connect (2018) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2018-08-20",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2018",
+  "end": null
+ }
 }

@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://info-chunithm.sega.jp/1151/",
-   "label": "info-chunithm.sega.jp "
+   "label": "info-chunithm.sega.jp",
+   "publishedAt": null
   },
   {
    "href": "https://info-maimai.sega.jp/3852/",
-   "label": "info-maimai.sega.jp "
+   "label": "info-maimai.sega.jp",
+   "publishedAt": null
   },
   {
    "href": "https://switch.taiko-ch.net/songlist/",
-   "label": "太鼓之達人 公式 "
+   "label": "太鼓之達人 公式",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Classique des jeux de rythme : de Taiko no Tatsujin à maimai / CHUNITHM (2002–2023) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2002",
+  "end": "2023"
+ }
 }

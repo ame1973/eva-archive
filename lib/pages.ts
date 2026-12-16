@@ -4,8 +4,9 @@
  * dictionary strings. Server-only: news cards/dictionary are derived
  * from data/news records here at build time.
  */
-import { newsPageHtml } from './news';
+import news, { newsCardHtml, newsPageHtml } from './news';
 import { collabPageHtml } from './collab';
+import { injectImpactDates } from './impact';
 import { musicPageHtml } from './music';
 import pageMeta from '../data/page-meta.json';
 import uiDict from '../data/i18n/ui.json';
@@ -118,7 +119,18 @@ function linkifyTitles(view: string, html: string): string {
 }
 
 const PAGES: Record<string, (variant?: number) => PageContent> = {
-  home: () => ({ html: linkifyTitles('home', home) }),
+  home: () => ({
+    html: linkifyTitles(
+      'home',
+      home.replace(
+        /<!-- HOME_NEWS_START -->[\s\S]*?<!-- HOME_NEWS_END -->/,
+        () =>
+          '<!-- HOME_NEWS_START -->\n' +
+          news.slice(0, 4).map((r) => newsCardHtml(r)).join('\n') +
+          '\n<!-- HOME_NEWS_END -->',
+      ),
+    ),
+  }),
   about: () => ({ html: about }),
   news: (page) => ({ html: newsPageHtml(newsSkeleton, page ?? 1) }),
   bookmarks: () => ({ html: bookmarks }),
@@ -137,7 +149,7 @@ const PAGES: Record<string, (variant?: number) => PageContent> = {
   pilgrimage: () => ({ html: pilgrimage }),
   anno: () => ({ html: anno }),
   manga: () => ({ html: manga }),
-  impact: () => ({ html: linkifyTitles('impact', impact) }),
+  impact: () => ({ html: injectImpactDates(linkifyTitles('impact', impact)) }),
   collab: () => ({ html: linkifyTitles('collab', collabPageHtml(collabSkeleton)) }),
   behind: () => ({ html: behind }),
   sources: () => ({ html: sources }),

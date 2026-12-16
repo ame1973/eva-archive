@@ -101,8 +101,7 @@ const news = loadRecords('news')
   .map(({ record, file }) => ({ record, file }))
   .sort(
     (a, b) =>
-      publishedAtOf(b.record).localeCompare(publishedAtOf(a.record)) ||
-      b.record.id.localeCompare(a.record.id),
+      b.record.publishedAt.localeCompare(a.record.publishedAt) ||      b.record.id.localeCompare(a.record.id),
   );
 for (const { record, file } of news) {
   const image = record.image

@@ -32,11 +32,13 @@
  "sources": [
   {
    "href": "https://www.holdings.toppan.com/ja/news/2025/09/newsrelease250930_1.html",
-   "label": "TOPPAN "
+   "label": "TOPPAN",
+   "publishedAt": "2025-09-30"
   },
   {
    "href": "https://www.eva-info.jp/26938",
-   "label": "EVA INFO JP "
+   "label": "EVA INFO JP",
+   "publishedAt": "2026-06-12"
   }
  ],
  "i18n": {
@@ -101,5 +103,11 @@
    "Collaboration Evangelion × Sanrio Characters (2013 / 2025) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2025-09-30",
+ "publishedStatus": "confirmed",
+ "eventPeriod": {
+  "start": "2013",
+  "end": "2025"
+ }
 }

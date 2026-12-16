@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://store.steampowered.com/app/382467/Tales_of_Zestiria__Evangelion_Costume_Set/",
-   "label": "store.steampowered.com "
+   "label": "store.steampowered.com",
+   "publishedAt": null
   },
   {
    "href": "https://blog.ja.playstation.com/2015/01/22/20150122-toz/",
-   "label": "blog.ja.playstation.com "
+   "label": "blog.ja.playstation.com",
+   "publishedAt": "2015-01-22"
   },
   {
    "href": "https://store.steampowered.com/app/382467?l=english&amp;cc=ie",
-   "label": "Steam "
+   "label": "Steam",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "DLC de costumes Evangelion dans Tales of Zestiria (2015) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2015-01-22",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2015",
+  "end": null
+ }
 }
