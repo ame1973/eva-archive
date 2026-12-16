@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 /** CI schema validation: news/collab/impact date model + slugs.
  * Date rule (2026-12-16): publishedAt (earliest source publication
- * date, shown on cards) is distinct from eventPeriod (event/sale
- * period, shown separately). Sources carry per-source publishedAt
+ * date, shown on cards) is distinct from releaseAt (single-day
+ * goods release date, optional; full YYYY-MM-DD when present) and
+ * from eventPeriod (event/sale period, shown separately). Sources
+ * carry per-source publishedAt
  * (null = unconfirmed, never invented); a record's publishedAt
  * must equal the earliest confirmed source date when any source
  * date is known. Partial dates (YYYY / YYYY-MM) are allowed where
@@ -26,6 +28,13 @@ function checkI18n(file, r, fields) {
 }
 
 const DATE_RE = /^\d{4}(-\d{2}(-\d{2})?)?$/;
+const FULL_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const isRealFullDate = (d) => {
+  if (!FULL_DATE_RE.test(d || '')) return false;
+  const [y, m, day] = d.split('-').map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, day));
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === m - 1 && dt.getUTCDate() === day;
+};
 const sortKey = (d) => { const [y,m='00',day='00'] = String(d).split('-'); return `${y}-${m}-${day}`; };
 function checkDates(file, r, { requirePublished }) {
   if (requirePublished && !DATE_RE.test(r.publishedAt || ''))
@@ -33,6 +42,10 @@ function checkDates(file, r, { requirePublished }) {
   if (!requirePublished && r.publishedAt != null && !DATE_RE.test(r.publishedAt))
     errors.push(`${file}: bad publishedAt`);
   if ('date' in r) errors.push(`${file}: legacy date field must be replaced by publishedAt/eventPeriod`);
+  /* releaseAt is optional (older records omit it); when present
+   * and non-null it must be one real, full YYYY-MM-DD day. */
+  if (r.releaseAt != null && !isRealFullDate(r.releaseAt))
+    errors.push(`${file}: bad releaseAt (must be a real YYYY-MM-DD date)`);
   const ep = r.eventPeriod;
   if (ep != null) {
     if (!DATE_RE.test(ep.start || '')) errors.push(`${file}: bad eventPeriod.start`);

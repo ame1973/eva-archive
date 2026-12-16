@@ -8,10 +8,11 @@ import { dateLineHtml, dateSortKey, type EventPeriod, type PublishedStatus, type
 /**
  * Latest-news records, one JSON file per item: data/news/<id>.json.
  * Adding news = add one such file only (fields: id, publishedAt,
- * eventPeriod, sources, category, regions, search, image, link,
- * source, i18n{date,t,short,full,d,p1..}; publishedAt is the
- * earliest source publication date and is what cards show and
- * lists sort by; eventPeriod is the event/sale period, shown
+ * releaseAt?, eventPeriod, sources, category, regions, search,
+ * image, link, source, i18n{date,t,short,full,d,p1..};
+ * publishedAt is the earliest source publication date and is what
+ * cards show and lists sort by; releaseAt is the single-day goods
+ * release date and eventPeriod the event/sale period, each shown
  * separately — never conflated (see lib/dates.ts);
  * short = brief summary for lists/share, full = detailed translated
  * summary/key points for the detail page — never a verbatim repost,
@@ -23,6 +24,9 @@ export interface NewsRecord {
   /** Earliest source publication date (YYYY-MM-DD). */
   publishedAt: string;
   publishedStatus: PublishedStatus;
+  /** Single-day release date (YYYY-MM-DD) for goods, when
+   *  confirmed; absent/null otherwise. */
+  releaseAt?: string | null;
   /** Event/sale/exhibition period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;
   /** Every source with its own publication date (null = unknown). */
