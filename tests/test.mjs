@@ -240,7 +240,27 @@ ok(
 ok(exists('data/side/en/collab.json'), 'side pool collab en');
 ok(exists('data/side/zh-Hant/scenes.json'), 'side pool scenes zh-Hant');
 const sidePool = JSON.parse(read('data/side/en/collab.json'));
-ok(sidePool.length === collabCount, 'side pool collab count');
+ok(
+  sidePool.length <= 6,
+  'side pool collab is latest-only, not every record',
+);
+const latestCollabDates = fs
+  .readdirSync('data/collab')
+  .filter((f) => f.endsWith('.json'))
+  .map(
+    (f) =>
+      JSON.parse(fs.readFileSync(path.join('data/collab', f), 'utf8'))
+        .publishedAt,
+  )
+  .filter(Boolean)
+  .sort()
+  .reverse()
+  .slice(0, sidePool.length);
+ok(
+  JSON.stringify(sidePool.map((item) => item.meta)) ===
+    JSON.stringify(latestCollabDates),
+  'side pool collab newest publishedAt first',
+);
 const ldBlocks = [...detail.matchAll(/application\/ld\+json">([^<]+)/g)].map(
   (m) => JSON.parse(m[1]),
 );

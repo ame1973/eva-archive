@@ -1,7 +1,7 @@
 import { sidePoolItems, type DetailSection } from '../../../../../lib/details';
 import { LANGS, isLang } from '../../../../../lib/locale';
 
-/* Detail-sidebar random pool, statically exported as
+/* Detail-sidebar pool, statically exported as
    out/data/side/<lang>/<section>.json (Astro twin:
    src/pages/data/side/[lang]/[section].json.ts). */
 export const dynamic = 'force-static';

@@ -407,7 +407,7 @@ ok(
   `pilgrimage map canvas or static fallback (canvas=${mapState.canvas})`,
 );
 
-/* ---- detail sidebar shuffle (lazy pool) ---- */
+/* ---- detail sidebar latest collab + shuffle (lazy pool) ---- */
 const detailHref = await page.evaluate(async () => {
   const manifest = await fetch('/data/list/news/en/manifest.json').then(
     (r) => r.json(),
@@ -422,6 +422,56 @@ const firstDetail = await page
   .getAttribute('href');
 await goto(firstDetail);
 await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
+/* News detail: collaborations block is latest-first, not random. */
+const collabPool = await page.evaluate(async () =>
+  fetch('/data/side/en/collab.json').then((r) => r.json()),
+);
+const newsSideCollab = await page.evaluate(() => {
+  const block = document.querySelectorAll('.detailside .sideblock')[1];
+  return {
+    hrefs: [...block.querySelectorAll('.sideitem')].map((a) =>
+      a.getAttribute('href'),
+    ),
+    tag: block.querySelector('.sidetag')?.textContent,
+    random: !!block.querySelector('[data-side-random]'),
+    shuffle: !!block.querySelector('[data-side-shuffle]'),
+  };
+});
+ok(
+  JSON.stringify(newsSideCollab.hrefs) ===
+    JSON.stringify(collabPool.slice(0, 4).map((item) => item.href)),
+  'news sidebar collaborations are latest 4',
+);
+ok(
+  newsSideCollab.tag === 'Latest' &&
+    !newsSideCollab.random &&
+    !newsSideCollab.shuffle,
+  'news sidebar collaborations have no shuffle',
+);
+/* Collaboration detail: own block is latest 5 (excluding itself);
+   the scenes block stays random/shuffleable. */
+await goto(collabPool[0].href);
+await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
+const collabSide = await page.evaluate(() => {
+  const block = document.querySelectorAll('.detailside .sideblock')[0];
+  return {
+    hrefs: [...block.querySelectorAll('.sideitem')].map((a) =>
+      a.getAttribute('href'),
+    ),
+    tag: block.querySelector('.sidetag')?.textContent,
+    random: !!block.querySelector('[data-side-random]'),
+    shuffle: !!block.querySelector('[data-side-shuffle]'),
+  };
+});
+ok(
+  JSON.stringify(collabSide.hrefs) ===
+    JSON.stringify(collabPool.slice(1, 6).map((item) => item.href)),
+  'collab sidebar collaborations are latest 5 excluding current',
+);
+ok(
+  collabSide.tag === 'Latest' && !collabSide.random && !collabSide.shuffle,
+  'collab sidebar collaborations have no shuffle',
+);
 const beforeShuffle = await page.evaluate(() =>
   [...document.querySelectorAll('[data-side-random] .sideitem')].map(
     (a) => a.getAttribute('href'),
@@ -455,7 +505,7 @@ const sideCounts = await page.evaluate(() =>
 );
 ok(
   JSON.stringify(sideCounts) === JSON.stringify([5, 4]),
-  `detail sidebar blocks latest5 + random4 (${sideCounts})`,
+  `detail sidebar blocks latest news5 + latest collab4 (${sideCounts})`,
 );
 ok(
   (await page.locator('.detailside .sidemore').count()) === 2,
