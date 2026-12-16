@@ -161,11 +161,15 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
       .join('');
     out.push(`        <ul class="newspts">${lis}</ul>`);
   }
-  const srcs = r.sources?.length
-    ? r.sources
-    : r.link
-      ? [{ href: r.link, label: r.source ?? '', publishedAt: r.publishedAt }]
-      : [];
+  /* Sources show on the detail page only, never on list cards
+     (home / news list / filtered views) — Huan, 2026-12-16. */
+  const srcs = !full
+    ? []
+    : r.sources?.length
+      ? r.sources
+      : r.link
+        ? [{ href: r.link, label: r.source ?? '', publishedAt: r.publishedAt }]
+        : [];
   if (srcs.length) {
     out.push(
       '        <div class="offlinks">' +

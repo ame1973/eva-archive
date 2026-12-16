@@ -36,3 +36,43 @@ export function injectImpactDates(html: string): string {
     (whole, _h3, id: string) => whole + dateLineHtml(impactDateMeta(id)),
   );
 }
+
+function esc(x: unknown): string {
+  return String(x ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+/* Sources show on detail pages only, never on list cards
+ * (Huan, 2026-12-16). The impact list page reuses the same card
+ * HTML as the detail pages, so the list strips the source block
+ * and the detail page rebuilds it from impact-meta (every source,
+ * each with its own publication date when known). */
+export function stripImpactSources(html: string): string {
+  return html.replace(
+    /<div class="offlinks">(?:(?!<div class="offlinks">)[\s\S])*?<\/div>/g,
+    '',
+  );
+}
+
+export function impactDetailCardHtml(card: string, id: string): string {
+  const meta = impactDateMeta(id);
+  const sources = meta.sources.length
+    ? '<div class="offlinks">' +
+      meta.sources
+        .map(
+          (s) =>
+            `<a class="offbtn" href="${esc(s.href)}" target="_blank" rel="noopener"><span data-i18n="im.src">出處</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}↗</a>`,
+        )
+        .join('') +
+      '</div>'
+    : '';
+  const stripped = stripImpactSources(card);
+  /* Insert before the card's final closing tag when possible. */
+  const withSources = sources
+    ? stripped.replace(/<\/div>\s*$/, `${sources}</div>`)
+    : stripped;
+  return injectImpactDates(withSources);
+}
