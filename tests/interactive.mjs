@@ -118,6 +118,49 @@ ok(await page.locator('#rpModal').count(), 'report modal injected');
 ok(await page.locator('#lightbox').count(), 'lightbox injected');
 ok(await page.locator('.subnavwrap').count(), 'subnav wrap injected');
 
+/* Subnav arrows: hidden while the tabs fit (desktop width), shown
+   flanking the row without overlaying it once they overflow. */
+await goto('/zh-Hant/impact/');
+ok(
+  !(await page.locator('.subnavarrow-left').isVisible()) &&
+    !(await page.locator('.subnavarrow-right').isVisible()),
+  'subnav arrows hidden when tabs fit at desktop width',
+);
+await page.setViewportSize({ width: 390, height: 844 });
+await page.waitForTimeout(350);
+ok(
+  (await page.locator('.subnavarrow-left').isVisible()) &&
+    (await page.locator('.subnavarrow-right').isVisible()),
+  'subnav arrows shown when tabs overflow at phone width',
+);
+const subnavGeom = await page.evaluate(() => {
+  const box = (sel) => {
+    const r = document.querySelector(sel).getBoundingClientRect();
+    return { left: r.left, right: r.right };
+  };
+  return {
+    left: box('.subnavarrow-left'),
+    row: box('#subnav'),
+    right: box('.subnavarrow-right'),
+    scrollLeft: document.getElementById('subnav').scrollLeft,
+  };
+});
+ok(
+  subnavGeom.left.right <= subnavGeom.row.left &&
+    subnavGeom.right.left >= subnavGeom.row.right,
+  'subnav arrows flank the row without overlaying tabs',
+);
+await page.click('.subnavarrow-right');
+await page.waitForTimeout(600);
+ok(
+  (await page.evaluate(
+    () => document.getElementById('subnav').scrollLeft,
+  )) > subnavGeom.scrollLeft,
+  'subnav right arrow scrolls the row',
+);
+await page.setViewportSize({ width: 1280, height: 900 });
+await goto('/');
+
 /* ---- search filters ---- */
 await page.click('#search');
 await page.fill('#search', 'Rei');

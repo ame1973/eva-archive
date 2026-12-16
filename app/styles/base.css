@@ -905,20 +905,17 @@ nav.mainnav .row button{letter-spacing:.06em;white-space:nowrap}
   letter-spacing:.05em;white-space:nowrap}
 .pagehead .subrow button:hover{color:var(--ink);border-color:var(--acc-dim)}
 .pagehead .subrow button[aria-current="page"]{background:var(--acc);border-color:var(--acc);color:#000}
-/* Subnav overflow affordance: edge fade + arrow on whichever side
-   still hides tabs, so the row reads as horizontally scrollable
-   on touch screens (its scrollbar is hidden). */
-.pagehead .subnavwrap{flex:1;min-width:0;position:relative;display:flex}
-.pagehead .subnavwrap::before,.pagehead .subnavwrap::after{content:"";position:absolute;top:0;bottom:0;width:52px;z-index:2;pointer-events:none;opacity:0;transition:opacity .2s}
-.pagehead .subnavwrap::before{left:0;background:linear-gradient(to right,var(--navbg) 30%,transparent)}
-.pagehead .subnavwrap::after{right:0;background:linear-gradient(to left,var(--navbg) 30%,transparent)}
-.pagehead .subnavwrap[data-overflow-left]::before{opacity:1}
-.pagehead .subnavwrap[data-overflow-right]::after{opacity:1}
+/* Subnav overflow affordance: arrows flank the row in normal flow
+   (never overlaying the tabs) and render only while the tabs do
+   not fit the available width, so wide desktop/tablet rows show
+   no arrows at all. The row's scrollbar is hidden, so without
+   them nothing would read as scrollable on touch screens. */
+.pagehead .subnavwrap{flex:1;min-width:0;display:flex;align-items:center;gap:6px}
 .pagehead .subrow{scroll-snap-type:x proximity}
 .pagehead .subrow button{scroll-snap-align:start}
-.subnavarrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:34px;height:42px;display:flex;align-items:center;justify-content:center;background:var(--chip);border:1px solid var(--acc-dim);color:var(--acc);font-size:22px;line-height:1;cursor:pointer;clip-path:var(--cut-sm)}
-.subnavarrow-left{left:0}
-.subnavarrow-right{right:0}
+.subnavarrow{display:none;flex:0 0 34px;height:42px;align-items:center;justify-content:center;background:var(--chip);border:1px solid var(--acc-dim);color:var(--acc);font-size:22px;line-height:1;cursor:pointer;clip-path:var(--cut-sm)}
+.pagehead .subnavwrap[data-overflow] .subnavarrow{display:flex}
+.subnavarrow:disabled{opacity:.3;cursor:default}
 
 /* Home directory groups */
 .entries{grid-template-columns:1fr}

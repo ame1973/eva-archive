@@ -310,18 +310,18 @@ window.addEventListener('eva:sub', (e) => {
 });
 
 /* Centre the active subnav tab when it overflows, and show the
-   overflow affordance ported from the Next shell: edge fades plus
-   tappable arrows on whichever side still hides tabs (the row's
-   scrollbar is hidden, so otherwise nothing reads as scrollable).
-   The wrap/arrows are injected here rather than server-rendered
-   into every page. */
+   overflow affordance ported from the Next shell: tappable arrows
+   flanking the row in normal flow, so they never overlay the
+   tabs, and only while the tabs do not fit the available width
+   (the row's scrollbar is hidden, so otherwise nothing reads as
+   scrollable). The wrap/arrows are injected here rather than
+   server-rendered into every page. */
 {
   const nav = document.getElementById('subnav');
   if (nav) {
     const wrap = document.createElement('div');
     wrap.className = 'subnavwrap';
     nav.parentNode?.insertBefore(wrap, nav);
-    wrap.appendChild(nav);
     const mkArrow = (dir: 1 | -1, labelKey: string, glyph: string) => {
       const b = document.createElement('button');
       b.type = 'button';
@@ -329,24 +329,28 @@ window.addEventListener('eva:sub', (e) => {
         'subnavarrow ' + (dir < 0 ? 'subnavarrow-left' : 'subnavarrow-right');
       b.setAttribute('aria-label', t(labelKey));
       b.textContent = glyph;
-      b.hidden = true;
       b.addEventListener('click', () => {
         nav.scrollBy({ left: dir * nav.clientWidth * 0.7, behavior: 'smooth' });
       });
-      wrap.appendChild(b);
       return b;
     };
     const leftArrow = mkArrow(-1, 'ui.subNavPrev', '‹');
     const rightArrow = mkArrow(1, 'ui.subNavNext', '›');
+    wrap.append(leftArrow, nav, rightArrow);
     const updateEdges = () => {
+      /* Fit is judged against the wrap's full width, not the row's
+         current width: showing the arrows shrinks the row, and
+         judging by the shrunken width would keep them up in the
+         band where the tabs alone would have fitted. */
+      const overflow = nav.scrollWidth > wrap.clientWidth + 4;
       const max = nav.scrollWidth - nav.clientWidth;
-      const left = nav.scrollLeft > 4;
-      const right = nav.scrollLeft < max - 4;
-      wrap.toggleAttribute('data-overflow-left', left);
-      wrap.toggleAttribute('data-overflow-right', right);
-      leftArrow.hidden = !left;
-      rightArrow.hidden = !right;
+      wrap.toggleAttribute('data-overflow', overflow);
+      leftArrow.disabled = nav.scrollLeft <= 4;
+      rightArrow.disabled = nav.scrollLeft >= max - 4;
     };
+    /* Show/hide the arrows first so centring uses the row's final
+       width, then refresh the arrows' enabled state. */
+    updateEdges();
     const active = nav.querySelector<HTMLElement>(
       'button[aria-current="page"]',
     );

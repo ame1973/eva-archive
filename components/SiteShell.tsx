@@ -206,7 +206,11 @@ export default function SiteShell({
   );
   const [searchCat, setSearchCat] = useState('all');
   const [toolsOpen, setToolsOpen] = useState(false);
-  const [subnavEdges, setSubnavEdges] = useState({ left: false, right: false });
+  const [subnavEdges, setSubnavEdges] = useState({
+    overflow: false,
+    left: false,
+    right: false,
+  });
   const [lightbox, setLightbox] = useState<LightboxState | null>(null);
   const [backTopVisible, setBackTopVisible] = useState(false);
   const prevLang = useRef<Lang | null>(null);
@@ -401,18 +405,26 @@ export default function SiteShell({
     if (btn) setSubLabel((btn.textContent ?? '').replace(/\s+/g, ' ').trim());
   }, [lang, sub]);
 
-  /* Subnav overflow affordance: edge fades + arrows appear only
-     on the side that still has hidden tabs, so a horizontally
+  /* Subnav overflow affordance: arrows flank the row in normal
+     flow (never overlaying the tabs) and appear only while the
+     tabs do not fit the available width, so a horizontally
      scrollable row reads as scrollable on touch screens (the
-     scrollbar itself is hidden). */
+     scrollbar itself is hidden). Fit is judged against the wrap's
+     full width, not the row's current width: showing the arrows
+     shrinks the row, and judging by the shrunken width would keep
+     them up where the tabs alone would have fitted. */
   const updateSubnavEdges = useCallback(() => {
     const nav = subnavRef.current;
     if (!nav) return;
+    const wrapWidth = nav.parentElement?.clientWidth ?? nav.clientWidth;
+    const overflow = nav.scrollWidth > wrapWidth + 4;
     const max = nav.scrollWidth - nav.clientWidth;
     const left = nav.scrollLeft > 4;
     const right = nav.scrollLeft < max - 4;
     setSubnavEdges((prev) =>
-      prev.left === left && prev.right === right ? prev : { left, right },
+      prev.overflow === overflow && prev.left === left && prev.right === right
+        ? prev
+        : { overflow, left, right },
     );
   }, []);
 
@@ -1166,9 +1178,17 @@ export default function SiteShell({
           </p>
           <div
             className="subnavwrap"
-            data-overflow-left={subnavEdges.left || undefined}
-            data-overflow-right={subnavEdges.right || undefined}
+            data-overflow={subnavEdges.overflow || undefined}
           >
+            <button
+              type="button"
+              className="subnavarrow subnavarrow-left"
+              aria-label={t('ui.subNavPrev')}
+              disabled={!subnavEdges.left}
+              onClick={() => scrollSubnav(-1)}
+            >
+              ‹
+            </button>
             <div
               className="subrow"
               id="subnav"
@@ -1188,26 +1208,15 @@ export default function SiteShell({
                 </button>
               ))}
             </div>
-            {subnavEdges.left && (
-              <button
-                type="button"
-                className="subnavarrow subnavarrow-left"
-                aria-label={t('ui.subNavPrev')}
-                onClick={() => scrollSubnav(-1)}
-              >
-                ‹
-              </button>
-            )}
-            {subnavEdges.right && (
-              <button
-                type="button"
-                className="subnavarrow subnavarrow-right"
-                aria-label={t('ui.subNavNext')}
-                onClick={() => scrollSubnav(1)}
-              >
-                ›
-              </button>
-            )}
+            <button
+              type="button"
+              className="subnavarrow subnavarrow-right"
+              aria-label={t('ui.subNavNext')}
+              disabled={!subnavEdges.right}
+              onClick={() => scrollSubnav(1)}
+            >
+              ›
+            </button>
           </div>
         </div>
       </div>
