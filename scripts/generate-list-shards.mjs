@@ -137,13 +137,10 @@ function newsItem(r, li) {
         ? '/' + r.image
         : r.image
       : null,
-    link: r.link || '',
-    source: r.source || '',
     date: pick(r.i18n.date, li),
     publishedAt: r.publishedAt,
     releaseAt: r.releaseAt ?? null,
     eventPeriod: r.eventPeriod ?? null,
-    sources: r.sources ?? [],
     publishedLabel: label('date.published', li),
     publishedStatus: r.publishedStatus,
     provisionalLabel: label('date.provisional', li),
@@ -157,7 +154,6 @@ function newsItem(r, li) {
     regionLabels: r.regions
       .filter((g) => g in REGKEY)
       .map((g) => label(REGKEY[g], li)),
-    readOriginal: label('nw.readOriginal', li),
   };
 }
 
@@ -183,7 +179,6 @@ function collabItem(r, li) {
       strip: im.strip ?? 0,
       alt: pick(r.i18n[im.altKey], li) || im.alt || '',
     })),
-    sources: r.sources ?? [],
     publishedAt: r.publishedAt ?? null,
     releaseAt: r.releaseAt ?? null,
     eventPeriod: r.eventPeriod ?? null,
@@ -197,7 +192,6 @@ function collabItem(r, li) {
       .filter((g) => g in REGKEY)
       .map((g) => label(REGKEY[g], li)),
     orgLabel: label('im.org', li),
-    srcLabel: label('im.src', li),
     unconfLabel: label('im.unconf', li),
   };
 }

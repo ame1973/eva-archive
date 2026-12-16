@@ -304,13 +304,10 @@ interface NewsShardItem {
   regions: string[];
   searchIdx: number | null;
   image: string | null;
-  link: string;
-  source: string;
   date: string;
   publishedAt: string;
   releaseAt?: string | null;
   eventPeriod: { start: string; end?: string | null } | null;
-  sources: { href: string; label: string; publishedAt: string | null }[];
   publishedLabel: string;
   publishedStatus: string;
   provisionalLabel: string;
@@ -322,7 +319,6 @@ interface NewsShardItem {
   points: string[];
   catLabel: string;
   regionLabels: string[];
-  readOriginal: string;
 }
 
 interface NewsShard {
@@ -352,7 +348,6 @@ interface CollabShardItem {
   org: string;
   short: string;
   images: { src: string; strip: number; alt: string }[];
-  sources: { href: string; label: string; publishedAt: string | null }[];
   publishedAt: string | null;
   releaseAt?: string | null;
   eventPeriod: { start: string; end?: string | null } | null;
@@ -364,7 +359,6 @@ interface CollabShardItem {
   dateUnconfirmedLabel: string;
   regionLabels: string[];
   orgLabel: string;
-  srcLabel: string;
   unconfLabel: string;
 }
 
@@ -616,23 +610,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
         '</ul>',
     );
   }
-  const srcs = item.sources?.length
-    ? item.sources
-    : item.link
-      ? [{ href: item.link, label: item.source, publishedAt: item.publishedAt }]
-      : [];
-  if (srcs.length) {
-    parts.push(
-      '<div class="offlinks">' +
-        srcs
-          .map(
-            (src, i) =>
-              `<a class="offbtn${i === 0 ? ' primary' : ''}" href="${escAttr(src.href)}" target="_blank" rel="noopener"><span>${item.readOriginal}</span> · ${esc(src.label)}${src.publishedAt ? ` · ${esc(src.publishedAt)}` : ''} ↗</a>`,
-          )
-          .join('') +
-        '</div>',
-    );
-  }
+  /* Sources show on the detail page only (2026-12-16). */
   parts.push('</article>');
   return parts.join('');
 }
@@ -874,14 +852,8 @@ function collabCardClientHtml(item: CollabShardItem): string {
     dateLineClientHtml(item) +
     `<p class="orgline"><span class="klabel"><span>${item.orgLabel}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +
     `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${item.short}</span></p>` +
-    '<div class="offlinks">' +
-    item.sources
-      .map(
-        (s) =>
-          `<a class="offbtn" href="${escAttr(s.href)}" target="_blank" rel="noopener"><span>${item.srcLabel}</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}↗</a>`,
-      )
-      .join('') +
-    '</div></div>'
+    /* Sources show on the detail page only (2026-12-16). */
+    '</div>'
   );
 }
 

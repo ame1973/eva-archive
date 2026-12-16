@@ -162,14 +162,19 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     (full
       ? `<div class="fulldesc articlebody"><span data-i18n="im.${r.id}.p"></span></div>`
       : '') +
-    '<div class="offlinks">' +
-    r.sources
-      .map(
-        (s) =>
-          `<a class="offbtn" href="${s.href}" target="_blank" rel="noopener"><span data-i18n="im.src">出處</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}↗</a>`,
-      )
-      .join('') +
-    '</div></div>' +
+    /* Sources show on the detail page only, never on list cards
+       (Huan, 2026-12-16). */
+    (full && r.sources.length
+      ? '<div class="offlinks">' +
+        r.sources
+          .map(
+            (s) =>
+              `<a class="offbtn" href="${s.href}" target="_blank" rel="noopener"><span data-i18n="im.src">出處</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}↗</a>`,
+          )
+          .join('') +
+        '</div>'
+      : '') +
+    '</div>' +
     (r.extraCloseDiv ? '</div>' : '')
   );
 }

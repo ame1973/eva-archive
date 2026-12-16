@@ -6,7 +6,7 @@
  */
 import news, { newsCardHtml, newsPageHtml } from './news';
 import { collabPageHtml } from './collab';
-import { injectImpactDates } from './impact';
+import { injectImpactDates, stripImpactSources } from './impact';
 import { musicPageHtml } from './music';
 import pageMeta from '../data/page-meta.json';
 import uiDict from '../data/i18n/ui.json';
@@ -149,7 +149,10 @@ const PAGES: Record<string, (variant?: number) => PageContent> = {
   pilgrimage: () => ({ html: pilgrimage }),
   anno: () => ({ html: anno }),
   manga: () => ({ html: manga }),
-  impact: () => ({ html: injectImpactDates(linkifyTitles('impact', impact)) }),
+  /* List cards show no sources; detail pages do (2026-12-16). */
+  impact: () => ({
+    html: stripImpactSources(injectImpactDates(linkifyTitles('impact', impact))),
+  }),
   collab: () => ({ html: linkifyTitles('collab', collabPageHtml(collabSkeleton)) }),
   behind: () => ({ html: behind }),
   sources: () => ({ html: sources }),
