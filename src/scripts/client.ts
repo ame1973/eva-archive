@@ -1052,11 +1052,13 @@ initPageRuntime(view, { newsPage });
   window.addEventListener('hashchange', fromHash);
 }
 
-/* Cloudflare beacon: view pages carry the script tag
-   server-side; slim pages get it injected here instead of
-   repeating the tag in tens of thousands of pages. */
+/* Cloudflare Web Analytics beacon, injected client-side instead of
+   repeating the tag in tens of thousands of pages. Production
+   hostname only, so forks and local builds never report into the
+   production analytics property. */
 if (
   import.meta.env.PROD &&
+  location.hostname === 'eva.huanxiang.io' &&
   !document.querySelector('script[src*="cloudflareinsights"]')
 ) {
   const beacon = document.createElement('script');

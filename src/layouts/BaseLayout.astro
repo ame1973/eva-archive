@@ -201,14 +201,6 @@ const jsonLdText = (data: object) =>
     <script>
       import '../scripts/client';
     </script>
-    {
-      !slim && (
-        <script
-          defer
-          src="https://static.cloudflareinsights.com/beacon.min.js"
-          data-cf-beacon='{"token": "e39f52014d76465b882ba416f86095c4"}'
-        />
-      )
-    }
+    <!-- Analytics beacon is injected by src/scripts/client.ts on the production hostname only. -->
   </body>
 </html>

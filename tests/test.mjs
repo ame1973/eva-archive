@@ -176,7 +176,7 @@ ok(
 );
 ok(home.includes('name="twitter:card" content="summary_large_image"'), 'home twitter card');
 ok(home.includes('application/rss+xml') && home.includes('href="/feed.xml"'), 'home RSS autodiscovery');
-ok(home.includes('static.cloudflareinsights.com/beacon.min.js'), 'cloudflare beacon');
+ok(!home.includes('static.cloudflareinsights.com/beacon.min.js'), 'analytics beacon not hard-coded in HTML (client-injected, production hostname only)');
 ok(home.includes("localStorage.getItem('eva-lang')"), 'preferences-init eva-lang');
 ok(home.includes("localStorage.getItem('eva-font-size')"), 'preferences-init eva-font-size');
 
