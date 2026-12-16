@@ -226,6 +226,11 @@ function pickRandom(): number {
 
 function wireZoomable(img: HTMLImageElement | null): void {
   if (!img || img.dataset.zoomWired) return;
+  /* The home hero is a background cover and sidebar thumbnails
+     are links: neither is a zoom target, so neither becomes a
+     focusable button. Keep in sync with LB_EXCLUDE in the shell
+     lightbox (src/scripts/client.ts). */
+  if (img.closest('.hero, .detailside, #bmList, a[href]')) return;
   img.dataset.zoomWired = '1';
   img.setAttribute('tabindex', '0');
   img.setAttribute('role', 'button');
@@ -401,7 +406,41 @@ function buildLazySidebar(aside: HTMLElement): void {
     });
 }
 
+/* Desktop detail sidebar follows the scroll (position:sticky in
+   features.css). The sidebar is usually taller than the viewport,
+   so a fixed top offset would strand its lower blocks below the
+   fold: when it does not fit, stick by its bottom edge instead —
+   it scrolls with the page until the bottom is visible, then
+   follows. Recomputed as the lazy blocks load and on resize. */
+function initStickySidebar(
+  aside: HTMLElement,
+  disposers: (() => void)[],
+): void {
+  const mq = window.matchMedia('(min-width:1021px)');
+  const update = () => {
+    if (!mq.matches) {
+      aside.style.top = '';
+      return;
+    }
+    const navOffset = 140;
+    aside.style.top =
+      Math.min(navOffset, window.innerHeight - aside.offsetHeight - 16) +
+      'px';
+  };
+  update();
+  window.addEventListener('resize', update);
+  disposers.push(() => window.removeEventListener('resize', update));
+  if (typeof ResizeObserver !== 'undefined') {
+    const ro = new ResizeObserver(update);
+    ro.observe(aside);
+    disposers.push(() => ro.disconnect());
+  }
+}
+
 function initDetailSidebar(disposers: (() => void)[]): void {
+  document
+    .querySelectorAll<HTMLElement>('.detailside')
+    .forEach((aside) => initStickySidebar(aside, disposers));
   document
     .querySelectorAll<HTMLElement>('[data-side-lazy]')
     .forEach((aside) => buildLazySidebar(aside));

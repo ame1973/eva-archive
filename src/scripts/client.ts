@@ -556,11 +556,24 @@ function renderLightbox(): void {
   }
 }
 
+/* Images that are not lightbox material: the home hero is a
+   background cover, detail-sidebar thumbnails are navigation
+   links, and any image wrapped in a link should follow the link.
+   They neither open the lightbox nor join its cycle. */
+const LB_EXCLUDE = '.hero, .detailside, #bmList, .lightbox, a[href]';
+function lbExcluded(img: HTMLImageElement): boolean {
+  return !!img.closest(LB_EXCLUDE);
+}
+
 function openLb(img: HTMLImageElement): void {
-  const viewEl = img.closest('.view');
-  const scope: ParentNode = viewEl ?? document;
+  if (lbExcluded(img)) return;
+  /* On a detail page the cycle is that item's own images only —
+     the sidebar's discovery thumbnails are unrelated. Elsewhere
+     the whole view is the gallery. */
+  const scope: ParentNode =
+    img.closest('.detailcard') ?? img.closest('.view') ?? document;
   let list = Array.from(scope.querySelectorAll<HTMLImageElement>('img')).filter(
-    (im) => im.getClientRects().length > 0 && !im.closest('#bmList'),
+    (im) => im.getClientRects().length > 0 && !lbExcluded(im),
   );
   if (!list.length) list = [img];
   lbReturnFocus = document.activeElement;
@@ -588,7 +601,7 @@ function stepLb(d: number): void {
 document.addEventListener('click', (e) => {
   const target = e.target as Element;
   const img = target.closest?.('.view img') as HTMLImageElement | null;
-  if (!img || img.closest('#bmList') || img.closest('.lightbox')) return;
+  if (!img || lbExcluded(img)) return;
   if (
     document.body.classList.contains('hide-spoil') &&
     img.closest('.spoil:not(.revealed)')
@@ -603,7 +616,7 @@ document.addEventListener('keydown', (e) => {
     (e.key === 'Enter' || e.key === ' ') &&
     target.tagName === 'IMG' &&
     target.closest('.view') &&
-    !target.closest('#bmList')
+    !lbExcluded(target as HTMLImageElement)
   ) {
     e.preventDefault();
     openLb(target as HTMLImageElement);

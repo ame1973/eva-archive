@@ -118,6 +118,20 @@ ok(await page.locator('#rpModal').count(), 'report modal injected');
 ok(await page.locator('#lightbox').count(), 'lightbox injected');
 ok(await page.locator('.subnavwrap').count(), 'subnav wrap injected');
 
+/* Home hero cover is background: not a zoom target, no lightbox. */
+const heroImg = page.locator('.hero > img');
+ok(
+  !(await heroImg.getAttribute('tabindex')) &&
+    (await heroImg.getAttribute('role')) !== 'button',
+  'home hero cover is not a zoom target',
+);
+await heroImg.click({ position: { x: 60, y: 140 } });
+await page.waitForTimeout(250);
+ok(
+  await page.locator('#lightbox').evaluate((el) => el.hidden),
+  'clicking home hero cover does not open the lightbox',
+);
+
 /* Subnav arrows: hidden while the tabs fit (desktop width), shown
    flanking the row without overlaying it once they overflow. */
 await goto('/zh-Hant/impact/');
@@ -453,6 +467,85 @@ await page.fill('#search', 'Rei');
 await page.waitForSelector('.searchhit', { timeout: 15000 });
 ok(true, 'detail search results appear');
 await page.keyboard.press('Escape');
+
+/* ---- detail lightbox scope + sticky sidebar ----
+   eva-28373 carries a multi-image gallery, so the cycle can be
+   checked against the card's own images with sidebar thumbnails
+   present on the same page. */
+await goto('/news/eva-28373/');
+await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
+const lbScope = await page.evaluate(() => ({
+  detail: [...document.querySelectorAll('.detailcard img')]
+    .filter((im) => im.getClientRects().length > 0)
+    .map((im) => im.getAttribute('src')),
+  side: document.querySelectorAll('.detailside img').length,
+}));
+ok(
+  lbScope.detail.length >= 2 && lbScope.side > 0,
+  `detail gallery + sidebar thumbs present (${lbScope.detail.length} + ${lbScope.side})`,
+);
+await page.locator('.detailcard img').first().click();
+await page.waitForTimeout(250);
+ok(
+  !(await page.locator('#lightbox').evaluate((el) => el.hidden)),
+  'detail image opens the lightbox',
+);
+ok(
+  (await page.locator('#lbCount').textContent()) ===
+    `1 / ${lbScope.detail.length}`,
+  'lightbox cycle counts only the detail images, not the sidebar',
+);
+const cycled = [];
+for (let i = 0; i < lbScope.detail.length; i++) {
+  cycled.push(
+    await page.evaluate(
+      () => new URL(document.getElementById('lbImg').src).pathname,
+    ),
+  );
+  await page.locator('#lbNext').click();
+  await page.waitForTimeout(120);
+}
+ok(
+  JSON.stringify([...cycled].sort()) ===
+    JSON.stringify([...lbScope.detail].sort()),
+  'lightbox cycles through exactly the detail images',
+);
+await page.keyboard.press('Escape');
+await page.waitForTimeout(200);
+ok(
+  await page.locator('#lightbox').evaluate((el) => el.hidden),
+  'Escape closes the detail lightbox',
+);
+
+/* Desktop sidebar follows the scroll; taller than the viewport,
+   it sticks by its bottom edge so no block is stranded. */
+const sideGeom = () =>
+  page.evaluate(() => {
+    const aside = document.querySelector('.detailside');
+    const r = aside.getBoundingClientRect();
+    return {
+      position: getComputedStyle(aside).position,
+      top: r.top,
+      bottom: r.bottom,
+      height: r.height,
+      vh: window.innerHeight,
+    };
+  });
+ok((await sideGeom()).position === 'sticky', 'desktop sidebar is sticky');
+await page.evaluate(() => window.scrollTo(0, 1600));
+await page.waitForTimeout(350);
+const stuck = await sideGeom();
+ok(
+  stuck.bottom <= stuck.vh + 2 && stuck.bottom > stuck.vh - 120,
+  `sidebar bottom follows into view while scrolling (bottom ${Math.round(stuck.bottom)} of ${stuck.vh})`,
+);
+await page.setViewportSize({ width: 390, height: 844 });
+await page.waitForTimeout(350);
+ok(
+  (await sideGeom()).position === 'static',
+  'mobile sidebar stacks without sticking',
+);
+await page.setViewportSize({ width: 1280, height: 900 });
 
 /* ---- no-JS detail page: content + noscript nav ---- */
 {
