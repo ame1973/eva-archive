@@ -45,6 +45,18 @@
    "alt": "RADIO EVA 活動 — 圖 5",
    "altKey": "gal5",
    "strip": 1
+  },
+  {
+   "src": "/assets/images/img-db93561efa.webp",
+   "alt": "廣島POP UP STORE — 圖 6",
+   "altKey": "gal6",
+   "strip": 1
+  },
+  {
+   "src": "/assets/images/img-44f92f1fdb.webp",
+   "alt": "廣島POP UP STORE — 圖 7",
+   "altKey": "gal7",
+   "strip": 1
   }
  ],
  "sources": [
@@ -52,6 +64,11 @@
    "href": "https://www.marion.co.jp/collaboration/1211/",
    "label": "MARION",
    "publishedAt": null
+  },
+  {
+   "href": "https://www.eva-info.jp/16530",
+   "label": "EVA INFO JP",
+   "publishedAt": "2022-04-12"
   }
  ],
  "i18n": {
@@ -154,17 +171,37 @@
    "RADIO EVA 캠페인 — 이미지 5",
    "Campaña RADIO EVA — Imagen 5",
    "Campagne RADIO EVA — Image 5"
+  ],
+  "gal6": [
+   "廣島POP UP STORE — 圖 6",
+   "廣島POP UP STORE — 圖 6",
+   "广岛POP UP STORE — 图 6",
+   "Hiroshima pop-up store — Image 6",
+   "広島POP UP STORE — 画像 6",
+   "히로시마 팝업 스토어 — 이미지 6",
+   "Pop-up Hiroshima — Imagen 6",
+   "Pop-up Hiroshima — Image 6"
+  ],
+  "gal7": [
+   "廣島POP UP STORE — 圖 7",
+   "廣島POP UP STORE — 圖 7",
+   "广岛POP UP STORE — 图 7",
+   "Hiroshima pop-up store — Image 7",
+   "広島POP UP STORE — 画像 7",
+   "히로시마 팝업 스토어 — 이미지 7",
+   "Pop-up Hiroshima — Imagen 7",
+   "Pop-up Hiroshima — Image 7"
   ]
  },
  "extraCloseDiv": false,
- "publishedAt": null,
- "publishedStatus": "unconfirmed",
+ "publishedAt": "2022-04-12",
+ "publishedStatus": "provisional",
  "eventPeriod": {
   "start": "2008",
   "end": null
  },
  "coverage": {
-  "sourceImages": 6,
+  "sourceImages": 8,
   "detailsChecked": true
  }
 }
