@@ -348,9 +348,8 @@ for (const lang of LANGS) {
     /^\d{4}-\d{2}-\d{2}$/.test(block0[0].publishedAt) &&
       !('date' in block0[0]) &&
       'eventPeriod' in block0[0] &&
-      Array.isArray(block0[0].sources) &&
-      block0[0].sources.every((src) => 'publishedAt' in src),
-    'news shard item date model (publishedAt/eventPeriod/sources)',
+      !('sources' in block0[0]),
+    'news shard item date model (publishedAt/eventPeriod, no sources)',
   );
   ok(
     newsManifest.labels.date?.published &&
