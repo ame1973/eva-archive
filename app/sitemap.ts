@@ -34,7 +34,7 @@ const PRIORITY: Record<string, number> = {
 /* Split into a sitemap index: views/feeds, undated content, and
    news by year — no single multi-MB sitemap file. */
 export function generateSitemaps(): { id: string }[] {
-  const years = [...new Set(news.map((r) => r.date.slice(0, 4)))].sort();
+  const years = [...new Set(news.map((r) => r.publishedAt.slice(0, 4)))].sort();
   return [
     { id: 'views' },
     { id: 'content' },
@@ -48,7 +48,7 @@ export default async function sitemap({
   id: Promise<string>;
 }): Promise<MetadataRoute.Sitemap> {
   const id = await idPromise;
-  const latestNews = news[0]?.date ? new Date(news[0].date + 'T00:00:00Z') : undefined;
+  const latestNews = news[0]?.publishedAt ? new Date(news[0].publishedAt + 'T00:00:00Z') : undefined;
   const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
     (view) =>
       LANGS.map((lang) => ({
@@ -72,7 +72,7 @@ export default async function sitemap({
     LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath(d.path, lang)),
       alternates: { languages: absoluteLanguageAlternates(d.path) },
-      ...(d.date
+      ...(d.date && /^\d{4}-\d{2}-\d{2}$/.test(d.date)
         ? { lastModified: new Date(d.date + 'T00:00:00Z') }
         : {}),
       changeFrequency: 'monthly' as const,

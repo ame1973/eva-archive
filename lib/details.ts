@@ -24,6 +24,7 @@ import pageMeta from '../data/page-meta.json';
 import codexHtml from '../content/pages/codex';
 import impactHtml from '../content/pages/impact';
 import collab, { collabCardHtml } from './collab';
+import { impactDateMeta, injectImpactDates } from './impact';
 import scenesHtml from '../content/pages/scenes';
 import peopleHtml from '../content/pages/people';
 import homeStory from '../data/i18n/home-story.json';
@@ -151,7 +152,7 @@ function newsItem(r: NewsRecord): DetailItem {
         ? '/' + r.image
         : r.image
       : null,
-    date: r.date,
+    date: r.publishedAt,
     html: newsCardHtml(r, true),
   };
 }
@@ -200,7 +201,8 @@ function impactItems(): DetailItem[] {
         titles: dictText(`im.${id}.t`),
         descs: dictText(`im.${id}.s`).map(stripTags),
         image: firstImage(card),
-        html: card,
+        date: impactDateMeta(id).publishedAt ?? undefined,
+        html: injectImpactDates(card),
       },
     ];
   });
@@ -215,6 +217,7 @@ function collabItems(): DetailItem[] {
     titles: [...r.i18n.t],
     descs: r.i18n.s.map(stripTags),
     image: r.images[0]?.src ?? null,
+    date: r.publishedAt ?? undefined,
     html: collabCardHtml(r, true),
   }));
 }
@@ -336,7 +339,7 @@ export function detailMetadata(
         (l) => OG_LOCALES[l],
       ),
       images: [{ url: img, alt: itemTitle }],
-      ...(item.date ? { publishedTime: item.date } : {}),
+      ...(item.date && /^\d{4}-\d{2}-\d{2}$/.test(item.date) ? { publishedTime: item.date } : {}),
     },
     twitter: {
       card: 'summary_large_image',
@@ -375,6 +378,7 @@ export function detailJsonLd(
         inLanguage: lang,
         isPartOf: { '@type': 'WebSite', name: siteName(lang), url: homeUrl },
         primaryImageOfPage: absoluteUrl(item.image ?? FALLBACK_IMAGE),
+        ...(item.date ? { datePublished: item.date } : {}),
         breadcrumb: { '@id': url + '#breadcrumb' },
       },
       {

@@ -159,6 +159,10 @@ data/
                             adding one such file only — no code changes;
                             list, pagination, detail pages, RSS and
                             search strings are generated at build time.
+                            Dates follow docs/DATA.md: publishedAt
+                            (earliest source publication date, shown
+                            on cards) is distinct from eventPeriod
+                            (the event/sale period, shown separately).
                             Each record carries i18n.short (brief
                             introduction for lists/share) and i18n.full
                             (detail article summarised from the source;

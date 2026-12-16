@@ -98,7 +98,7 @@ const news = loadRecords('news')
   .map(({ record, file }) => ({ record, file }))
   .sort(
     (a, b) =>
-      b.record.date.localeCompare(a.record.date) ||
+      b.record.publishedAt.localeCompare(a.record.publishedAt) ||
       b.record.id.localeCompare(a.record.id),
   );
 for (const { record, file } of news) {
