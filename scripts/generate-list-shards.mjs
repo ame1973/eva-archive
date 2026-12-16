@@ -141,11 +141,8 @@ function newsItem(r, li) {
         ? '/' + r.image
         : r.image
       : null,
-    link: r.link || '',
-    source: r.source || '',
     publishedAt: r.publishedAt,
     eventPeriod: r.eventPeriod ?? null,
-    sources: r.sources ?? [],
     publishedStatus: r.publishedStatus,
     dateUnconfirmedLabel: label('date.unconfirmed', li),    title: pick(r.i18n.t, li),
     short: pick(r.i18n.short, li),
@@ -178,7 +175,6 @@ function collabItem(r, li) {
       strip: im.strip ?? 0,
       alt: pick(r.i18n[im.altKey], li) || im.alt || '',
     })),
-    sources: r.sources ?? [],
   };
 }
 
@@ -235,7 +231,6 @@ for (const [li, lang] of LANGS.entries()) {
           label(key, li),
         ]),
       ),
-      readOriginal: label('nw.readOriginal', li),
       date: {
         published: label('date.published', li),
         provisional: label('date.provisional', li),

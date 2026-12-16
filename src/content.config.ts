@@ -51,6 +51,7 @@ const news = defineCollection({
     publishedStatus,
     eventPeriod,
     sources,
+    related: z.array(z.string()).optional(),
     category: z.enum([
       'new',
       'stream',
@@ -110,6 +111,7 @@ const collab = defineCollection({
       }),
     ),
     sources,
+    related: z.array(z.string()).optional(),
     extraCloseDiv: z.boolean().optional(),
     i18n: z
       .object({

@@ -388,13 +388,10 @@ interface NewsShardItem {
   regions: string[];
   searchIdx: number | null;
   image: string | null;
-  link: string;
-  source: string;
   /** Earliest source date (card date); eventPeriod is separate. */
   publishedAt: string;
   publishedStatus: string;
   eventPeriod: { start: string; end?: string | null } | null;
-  sources: { href: string; label: string; publishedAt: string | null }[];
   title: string;
   short: string;
   points: string[];
@@ -413,7 +410,6 @@ interface NewsManifest {
   labels: {
     cat: Record<string, string>;
     region: Record<string, string>;
-    readOriginal: string;
     date: DateLabels;
   };
 }
@@ -439,7 +435,6 @@ interface CollabShardItem {
   org: string;
   short: string;
   images: { src: string; strip: number; alt: string }[];
-  sources: { href: string; label: string; publishedAt: string | null }[];
 }
 
 interface CollabManifest {
@@ -692,22 +687,6 @@ function newsCardClientHtml(item: NewsShardItem): string {
           .join('') +
         '</ul>',
     );
-  }
-  const srcs = item.sources?.length
-    ? item.sources
-    : item.link
-      ? [{ href: item.link, label: item.source, publishedAt: item.publishedAt }]
-      : [];
-  if (srcs.length) {
-    parts.push(
-      '<div class="offlinks">' +
-        srcs
-          .map(
-            (src, i) =>
-              `<a class="offbtn${i === 0 ? ' primary' : ''}" href="${escAttr(src.href)}" target="_blank" rel="noopener"><span>${esc(newsLabels?.readOriginal ?? '')}</span> · ${esc(src.label)}${src.publishedAt ? ` · ${esc(src.publishedAt)}` : ''} ↗</a>`,
-          )
-          .join('') +
-        '</div>',    );
   }
   parts.push('</article>');
   return parts.join('');
@@ -984,13 +963,7 @@ function collabCardClientHtml(item: CollabShardItem): string {
     `<p class="regionline">${regionTags}</p>` +
     dateLineClientHtml(item, collabLabels?.date) +
     `<p class="orgline"><span class="klabel"><span>${esc(collabLabels?.org ?? '')}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +    `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${item.short}</span></p>` +
-    '<div class="offlinks">' +
-    item.sources
-      .map(
-        (s) =>
-          `<a class="offbtn" href="${escAttr(s.href)}" target="_blank" rel="noopener"><span>${esc(collabLabels?.src ?? '')}</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}↗</a>`,      )
-      .join('') +
-    '</div></div>'
+    '</div>'
   );
 }
 

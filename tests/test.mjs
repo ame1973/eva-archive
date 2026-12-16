@@ -444,6 +444,69 @@ for (const lang of LANGS) {
       'collab detail dateline separates publishedAt and eventPeriod',
     );
   }
+  /* Source display rule: list cards show no sources; detail
+     pages show every source with its publishedAt. */
+  ok(
+    !read('news/index.html').includes('class="offlinks"'),
+    'news list cards show no sources',
+  );
+  ok(
+    !read('collab/index.html').includes('class="offlinks"'),
+    'collab list cards show no sources',
+  );
+  ok(
+    !read('impact/index.html').includes('class="offlinks"'),
+    'impact list cards show no sources',
+  );
+  ok(
+    !('sources' in block0[0]) && !('sources' in collabItems[0]),
+    'list shards carry no sources',
+  );
+  const newsDetailHtml = read(`news/${newsSlug}/index.html`);
+  ok(
+    newsDetailHtml.includes('class="offlinks"') &&
+      record.sources.every(
+        (src) =>
+          newsDetailHtml.includes(src.label) &&
+          (!src.publishedAt || newsDetailHtml.includes(src.publishedAt)),
+      ),
+    'news detail shows sources with publishedAt',
+  );
+  if (withPeriod) {
+    const collabDetailHtml = read(`collab/${withPeriod.slug}/index.html`);
+    ok(
+      collabDetailHtml.includes('class="offlinks"'),
+      'collab detail shows sources',
+    );
+  }
+  /* Cross-links: any record carrying related[] must render
+     related links on its detail page (split records). */
+  const relatedRecords = [];
+  for (const section of ['news', 'collab']) {
+    for (const file of fs.readdirSync(`data/${section}`)) {
+      const r = JSON.parse(
+        fs.readFileSync(`data/${section}/${file}`, 'utf8'),
+      );
+      if (r.related?.length) relatedRecords.push([section, r]);
+    }
+  }
+  for (const [section, r] of relatedRecords.slice(0, 3)) {
+    const slug = slugs[section][r.id] ?? r.id;
+    ok(
+      read(`${section}/${slug}/index.html`).includes(
+        'class="relatedlinks"',
+      ),
+      `${section} detail renders related cross-links`,
+    );
+  }
+  if (!relatedRecords.length) {
+    ok(
+      fs
+        .readFileSync('lib/details.ts', 'utf8')
+        .includes('relatedLinksHtml'),
+      'related cross-link rendering present (no related data yet)',
+    );
+  }
   const zhDetail = read(`zh-Hant/news/${newsSlug}/index.html`);
   ok(
     zhDetail.includes('發佈日期') || zhDetail.includes('发布日期'),

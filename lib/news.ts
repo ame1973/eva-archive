@@ -25,7 +25,10 @@ export interface NewsRecord {
   /** Event/sale/exhibition period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;
   /** Every source with its own publication date (null = unknown). */
-  sources: SourceRef[];  category: string;
+  sources: SourceRef[];
+  /** Cross-links to related records ("section:id" or same-section id). */
+  related?: string[];
+  category: string;
   regions: string[];
   search: string;
   image: string | null;
@@ -157,7 +160,8 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
     : r.link
       ? [{ href: r.link, label: r.source ?? '', publishedAt: r.publishedAt }]
       : [];
-  if (srcs.length) {
+  /* Sources show on detail pages only, never list cards. */
+  if (full && srcs.length) {
     out.push(
       '        <div class="offlinks">' +
         srcs
