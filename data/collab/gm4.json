@@ -26,15 +26,18 @@
  "sources": [
   {
    "href": "https://www.animenewsnetwork.com/press-release/2021-01-07/honkai-impact-3rd-announces-collaboration-with-neon-genesis-evangelion-and-reveals-concept-trailer/.168190",
-   "label": "www.animenewsnetwork.com "
+   "label": "www.animenewsnetwork.com",
+   "publishedAt": "2021-01-07"
   },
   {
    "href": "https://www.gamer.ne.jp/news/202101210060/",
-   "label": "www.gamer.ne.jp "
+   "label": "www.gamer.ne.jp",
+   "publishedAt": "2021-01-21"
   },
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000048.000048345.html",
-   "label": "miHoYo 公式新聞稿 "
+   "label": "miHoYo 公式新聞稿",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -99,5 +102,11 @@
    "Honkai Impact 3rd × EVA : Asuka en Valkyrie limitée (2020–2021) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2021-01-07",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2020",
+  "end": "2021"
+ }
 }

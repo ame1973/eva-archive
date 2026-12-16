@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000894.000025063.html",
-   "label": "prtimes.jp "
+   "label": "prtimes.jp",
+   "publishedAt": null
   },
   {
    "href": "https://pad.gungho.jp/member/collabo/evangelion/200626/memorial.html",
-   "label": "GungHo 公式 "
+   "label": "GungHo 公式",
+   "publishedAt": "2020-06-26"
   },
   {
    "href": "http://www.inside-games.jp/article/2013/05/24/66800.html",
-   "label": "INSIDE "
+   "label": "INSIDE",
+   "publishedAt": "2013-05-24"
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Collaborations EVA répétées dans Puzzle & Dragons (2013–2020) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2013-05-24",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2013",
+  "end": "2020"
+ }
 }

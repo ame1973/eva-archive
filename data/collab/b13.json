@@ -26,15 +26,18 @@
  "sources": [
   {
    "href": "https://1daini.doorblog.jp/archives/51650505.html",
-   "label": "1daini.doorblog.jp "
+   "label": "1daini.doorblog.jp",
+   "publishedAt": null
   },
   {
    "href": "https://www.sendenkaigi.com/marketing/media/hansokukaigi/003758/",
-   "label": "www.sendenkaigi.com "
+   "label": "www.sendenkaigi.com",
+   "publishedAt": null
   },
   {
    "href": "https://www.animenewsnetwork.com/news/2007-09-06/pizza-hut-launches-evangelion-movie-campaign-in-japan",
-   "label": "Anime News Network "
+   "label": "Anime News Network",
+   "publishedAt": "2007-09-06"
   }
  ],
  "i18n": {
@@ -99,5 +102,11 @@
    "Campagne Pizza Hut Japon × Evangelion: 1.0 (2007 / 2012) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2007-09-06",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2007-09-06",
+  "end": "2007-10-17"
+ }
 }

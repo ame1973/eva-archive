@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "http://av.watch.impress.co.jp/docs/news/726507.html",
-   "label": "av.watch.impress.co.jp "
+   "label": "av.watch.impress.co.jp",
+   "publishedAt": null
   },
   {
    "href": "https://mantan-web.jp/movie/Cw_Zqs9Bj7s.html",
-   "label": "まんたんウェブ "
+   "label": "まんたんウェブ",
+   "publishedAt": null
   },
   {
    "href": "http://www.joqr.co.jp/blog/lalala-info/2015/10/30lalala.html",
-   "label": "文化放送 "
+   "label": "文化放送",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Campagnes nationales 7-Eleven Japon (2014–2015) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2014",
+  "end": "2015"
+ }
 }

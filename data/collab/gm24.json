@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://www.a-tm.co.jp/news/service-1657/",
-   "label": "www.a-tm.co.jp "
+   "label": "www.a-tm.co.jp",
+   "publishedAt": null
   },
   {
    "href": "http://www.gamer.ne.jp/news/201605160056/",
-   "label": "www.gamer.ne.jp "
+   "label": "www.gamer.ne.jp",
+   "publishedAt": "2016-05-16"
   },
   {
    "href": "https://prtimes.jp/main/html/rd/p/000002045.000001348.html",
-   "label": "Ateam 公式新聞稿 "
+   "label": "Ateam 公式新聞稿",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Collaborations Unison League et Kai-Ri-Sei Million Arthur (2016) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2016-05-16",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2016",
+  "end": null
+ }
 }

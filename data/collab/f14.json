@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://www.evangelion95.jp/view/company",
-   "label": "www.evangelion95.jp "
+   "label": "www.evangelion95.jp",
+   "publishedAt": null
   },
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000001.000143064.html",
-   "label": "PR TIMES "
+   "label": "PR TIMES",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Lancement de la marque de vêtements officielle Evangelion:95 (2025) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2025",
+  "end": null
+ }
 }

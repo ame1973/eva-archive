@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://www.fashionsnap.com/article/2026-02-19/zozovilla-evangelion/",
-   "label": "www.fashionsnap.com "
+   "label": "www.fashionsnap.com",
+   "publishedAt": "2026-02-19"
   },
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000500.000096287.html",
-   "label": "ZOZO／PR TIMES "
+   "label": "ZOZO／PR TIMES",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Collaboration mode ZOZO des 30 ans : 14 marques + ZOZOVILLA (2026) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2026-02-19",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2026-02-20",
+  "end": "2026-03-16"
+ }
 }

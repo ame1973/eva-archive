@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://www.500type-eva.jp/evangelion-pachinko-history/",
-   "label": "www.500type-eva.jp "
+   "label": "www.500type-eva.jp",
+   "publishedAt": null
   },
   {
    "href": "https://www.sankyo-fever.jp/collection/989/",
-   "label": "SANKYO 公式 "
+   "label": "SANKYO 公式",
+   "publishedAt": null
   },
   {
    "href": "https://pachipass.com/en/guides/evangelion-pachinko-pachislot-machines/",
-   "label": "Pachipass "
+   "label": "Pachipass",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Série pachinko / pachislot sur vingt ans : du premier pachislot de 2005 au smart pachinko de 2025 (2005–2025) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2005",
+  "end": "2025"
+ }
 }

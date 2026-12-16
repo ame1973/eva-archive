@@ -20,23 +20,28 @@
  "sources": [
   {
    "href": "https://akadencollabo.tenhama.co.jp/",
-   "label": "天竜浜名湖鉄道 公式 "
+   "label": "天竜浜名湖鉄道 公式",
+   "publishedAt": null
   },
   {
    "href": "https://www.city.hamamatsu.shizuoka.jp/kanko/hamaeva.html",
-   "label": "濱松市 公式 "
+   "label": "濱松市 公式",
+   "publishedAt": null
   },
   {
    "href": "https://www.asahi.com/articles/ASP863TJJP85UTPB00R.html?iref=pc_rellink_01",
-   "label": "朝日新聞 "
+   "label": "朝日新聞",
+   "publishedAt": null
   },
   {
    "href": "https://www.chunichi.co.jp/article/302658",
-   "label": "中日新聞 "
+   "label": "中日新聞",
+   "publishedAt": null
   },
   {
    "href": "https://www.nikkansports.com/m/general/nikkan/news/amp/202111180000406.html",
-   "label": "日刊スポーツ "
+   "label": "日刊スポーツ",
+   "publishedAt": "2021-11-18"
   }
  ],
  "i18n": {
@@ -91,5 +96,11 @@
    "Dépôt de Tenryu-Futamata : quatre trains devant la remise, modèle du Village-3"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2021-11-18",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2021-08-01",
+  "end": "2021-09-26"
+ }
 }

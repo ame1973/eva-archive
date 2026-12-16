@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://game.watch.impress.co.jp/docs/news/1312504.html",
-   "label": "game.watch.impress.co.jp "
+   "label": "game.watch.impress.co.jp",
+   "publishedAt": null
   },
   {
    "href": "https://www.asahi.com/event/evangelion/vw/outline.html",
-   "label": "朝日新聞社 "
+   "label": "朝日新聞社",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Evangelion Exhibition: Visual Works, tournée (2021–2023) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2021-03-26",
+  "end": "2021-05-23"
+ }
 }

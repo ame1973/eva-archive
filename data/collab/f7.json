@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000048.000027384.html",
-   "label": "JINS 公式新聞稿 "
+   "label": "JINS 公式新聞稿",
+   "publishedAt": null
   },
   {
    "href": "https://www.itmedia.co.jp/style/articles/1108/04/news079.html",
-   "label": "ITmedia Style "
+   "label": "ITmedia Style",
+   "publishedAt": "2011-08-04"
   },
   {
    "href": "https://game.watch.impress.co.jp/docs/news/1309403.html",
-   "label": "GAME Watch "
+   "label": "GAME Watch",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Collaborations lunettes JINS sur une décennie (2011–2021) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2011-08-04",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2021-03-08",
+  "end": "2021-03-29"
+ }
 }

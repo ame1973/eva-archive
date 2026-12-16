@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://www.animenewsnetwork.com/news/2014-11-05/evangelion-gets-1st-4d-project-with-brand-new-story/.80691",
-   "label": "www.animenewsnetwork.com "
+   "label": "www.animenewsnetwork.com",
+   "publishedAt": "2014-11-05"
   },
   {
    "href": "https://www.usj.co.jp/company/news/2016/pdf/1018.pdf",
-   "label": "USJ "
+   "label": "USJ",
+   "publishedAt": "2016-10-18"
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Enseigne d'entrée du XR Ride EVA à USJ : Unité-01 et hexagones rouges EMERGENCY"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2014-11-05",
+ "publishedStatus": "confirmed",
+ "eventPeriod": {
+  "start": "2015",
+  "end": "2019"
+ }
 }

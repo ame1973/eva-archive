@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://www.gamer.ne.jp/news/201511180061/",
-   "label": "www.gamer.ne.jp "
+   "label": "www.gamer.ne.jp",
+   "publishedAt": "2015-11-18"
   },
   {
    "href": "https://www.4gamer.net/games/034/G003450/20150722085/",
-   "label": "www.4gamer.net "
+   "label": "www.4gamer.net",
+   "publishedAt": "2015-07-22"
   },
   {
    "href": "https://www.siliconera.com/monster-hunter-frontiers-brings-in-neon-genesis-evangelion/",
-   "label": "Siliconera "
+   "label": "Siliconera",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Collaboration d'équipement Monster Hunter Frontier G × EVA (2015) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2015-07-22",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2015",
+  "end": null
+ }
 }

@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://digital.asahi.com/culture/evangelion/",
-   "label": "digital.asahi.com "
+   "label": "digital.asahi.com",
+   "publishedAt": null
   },
   {
    "href": "https://ci.nii.ac.jp/ncid/BB13372621",
-   "label": "CiNii "
+   "label": "CiNii",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Evangelion Exhibition, exposition itinérante à Matsuya Ginza (2013–2014, non confirmé) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2013-08-07",
+  "end": "2013-08-26"
+ }
 }

@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://www.eva-info.jp/25053",
-   "label": "EVA INFO JP "
+   "label": "EVA INFO JP",
+   "publishedAt": "2025-10-02"
   },
   {
    "href": "https://deagostini.jp/ev1_asuka/evainfo",
-   "label": "DeAgostini "
+   "label": "DeAgostini",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "DeAgostini hebdomadaire « Construire l’EVA Unité-02 » (2026) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2025-10-02",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2026",
+  "end": null
+ }
 }

@@ -21,15 +21,18 @@
  "sources": [
   {
    "href": "https://www.4gamer.net/games/193/G019360/20180316037/",
-   "label": "www.4gamer.net "
+   "label": "www.4gamer.net",
+   "publishedAt": "2018-03-16"
   },
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000618.000036495.html",
-   "label": "PONOS 公式新聞稿 "
+   "label": "PONOS 公式新聞稿",
+   "publishedAt": null
   },
   {
    "href": "https://www.animenewsnetwork.com/press-release/2018-04-20/crossover-event-the-battle-cats-join-forces-with-evangelion/.130615",
-   "label": "Anime News Network "
+   "label": "Anime News Network",
+   "publishedAt": "2018-04-20"
   }
  ],
  "i18n": {
@@ -84,5 +87,11 @@
    "Collaborations MapleStory et The Battle Cats (2018) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2018-03-16",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2018",
+  "end": null
+ }
 }

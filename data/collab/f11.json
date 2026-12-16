@@ -32,19 +32,23 @@
  "sources": [
   {
    "href": "https://www.eva-info.jp/17225",
-   "label": "EVA INFO JP（CITIZEN）"
+   "label": "EVA INFO JP（CITIZEN）",
+   "publishedAt": "2022-07-14"
   },
   {
    "href": "https://www.eva-info.jp/17709",
-   "label": "EVA INFO JP（ANA-DIGI）"
+   "label": "EVA INFO JP（ANA-DIGI）",
+   "publishedAt": "2022-09-08"
   },
   {
    "href": "https://www.eva-info.jp/25717",
-   "label": "EVA INFO JP（SEIKO）"
+   "label": "EVA INFO JP（SEIKO）",
+   "publishedAt": "2025-12-11"
   },
   {
    "href": "https://www.eva-info.jp/27079",
-   "label": "EVA INFO JP "
+   "label": "EVA INFO JP",
+   "publishedAt": "2026-07-02"
   }
  ],
  "i18n": {
@@ -109,5 +113,11 @@
    "Lignes de montres Evangelion Citizen et Seiko (2022 / 2025) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2022-07-14",
+ "publishedStatus": "confirmed",
+ "eventPeriod": {
+  "start": "2022",
+  "end": "2025"
+ }
 }

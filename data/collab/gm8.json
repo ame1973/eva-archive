@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://hobby.dengeki.com/news/1206040/",
-   "label": "hobby.dengeki.com "
+   "label": "hobby.dengeki.com",
+   "publishedAt": null
   },
   {
    "href": "https://p-bandai.com/hk/item/A2510399001",
-   "label": "Premium Bandai "
+   "label": "Premium Bandai",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Jeu de cartes Carddass Evangelion de Bandai (1996) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "1996",
+  "end": null
+ }
 }
