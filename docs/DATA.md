@@ -102,3 +102,38 @@ audit that introduced this model (dry-run by default).
 `scripts/extract-release-dates.py` conservatively extracts
 explicit single-day release dates from news copy into `releaseAt`
 (dry-run by default; `--apply` writes).
+
+## Completeness: details and images (2026-12-16)
+
+A record is not done when its headline facts are present. For every
+news item, collaboration update and merged source:
+
+- **`i18n.full` covers every actionable detail in the source** —
+  dates and times, venues with names and addresses, prices and what
+  they include, registration/booking method and deadlines, capacity,
+  eligibility and other conditions, and the relevant links. A short
+  summary that drops these is a defect, not a style choice.
+  `i18n.short` still leads with the main points for lists/share.
+- **Every distinct source image is included.** The main image goes
+  in `image`; all remaining source images go in `images[]`
+  (`{src, altKey}`, alt/caption strings in `i18n.gal1..`), in source
+  order, rendered as a gallery on the news detail page. Look at each
+  image: details that exist only inside an image (designs, sizes,
+  variants) belong in the text too. Collaboration cards likewise
+  carry the additional images in `images[]` (later strips show on
+  the detail page only).
+- **`coverage` records the audit**: `{sourceImages, detailsChecked}`
+  on every news record published from 2026-12-16 on. If an image is
+  genuinely unusable (duplicate, unrelated, broken), say so in
+  `coverage.imagesOmitted` instead of silently dropping it.
+  `npm run validate` enforces this, including that gallery files
+  exist and alt strings are present in all eight languages.
+- When a source links to an official detail/booking page, follow it
+  and fold its concrete details (itinerary, conditions) into `full`
+  with the link, instead of stopping at the announcement summary.
+
+Older records predate `coverage`; the full re-audit (every article
+against its first-party source: detail completeness, source-image
+count vs included images, image/content match, source validity)
+adds it batch by batch. A record without `coverage` is unaudited,
+not verified.
