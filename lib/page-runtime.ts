@@ -238,7 +238,7 @@ function wireZoomable(img: HTMLImageElement | null): void {
 /* Detail-page sidebar random blocks: the server renders only the
    visible picks; the section pool is fetched lazily from
    /data/side/<lang>/<section>.json and fresh random picks are
-   swapped in on every visit and on 換一批. Latest-news blocks stay
+   swapped in on every visit and on shuffle. Latest-news blocks stay
    in date order. A failed fetch leaves the server picks in place
    (reshuffled). */
 interface SidePoolItem {

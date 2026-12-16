@@ -1,3 +1,7 @@
+/**
+ * Legacy Next.js root layout. The Astro counterpart is
+ * src/layouts/BaseLayout.astro; see components/SiteShell.tsx.
+ */
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import type { ReactNode } from 'react';

@@ -427,7 +427,7 @@ export function detailJsonLd(
  * Random blocks render only the picks they show (a deterministic,
  * per-item selection for no-JS readers); the client runtime then
  * fetches the section pool (/data/side/<lang>/<section>.json) and
- * swaps in fresh random picks on every visit and on 換一批, so
+ * swaps in fresh random picks on every visit and on shuffle, so
  * tens of thousands of detail pages do not each ship a hidden
  * pool of extra items. */
 

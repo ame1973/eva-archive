@@ -1,3 +1,12 @@
+/**
+ * News record loading (build time only).
+ *
+ * One JSON file per record in data/news/ is the single source of
+ * truth (see docs/DATA.md for the date model and completeness
+ * rules). This module reads, sorts and localises those records for
+ * list cards, detail pages, RSS, search and bookmarks; adding a
+ * news item never requires code changes here.
+ */
 import fs from 'node:fs';
 import path from 'node:path';
 import type { LocalizedText } from './i18n';

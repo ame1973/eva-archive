@@ -1,3 +1,7 @@
+/**
+ * Legacy Next.js per-page runtime wiring. The Astro counterpart is
+ * src/scripts/client.ts together with lib/page-runtime.ts.
+ */
 'use client';
 
 /**

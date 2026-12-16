@@ -1,3 +1,9 @@
+/**
+ * Per-language shell dictionary endpoint (/shell/<lang>.js):
+ * the localised strings the client runtime needs for navigation,
+ * search and detail-page sidebars, generated at build time so each
+ * page ships only its own language.
+ */
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { LANGS, pickLang, type Lang } from '../../../lib/locale';
 import {

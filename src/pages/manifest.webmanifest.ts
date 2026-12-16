@@ -1,3 +1,6 @@
+/**
+ * PWA web app manifest (name, icons, theme) as a static endpoint.
+ */
 import type { APIRoute } from 'astro';
 
 /* PWA manifest, same content as the Next app/manifest.ts. Icons
