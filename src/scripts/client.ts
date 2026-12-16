@@ -164,6 +164,15 @@ function navigate(
       eva.activateSub?.(destSub);
       const h = '#' + dest + '/' + destSub;
       if (location.hash !== h) history.pushState(null, '', h);
+    } else if (location.hash || location.search) {
+      /* Breadcrumb / subnav / group click back to this view's
+         plain listing: drop the sub-panel hash or filter query
+         so the click visibly resets to the default selection
+         instead of only scrolling (which read as "not
+         clickable" when already at the top). */
+      saveScrollPos(dest, 0);
+      location.assign(viewPath(dest, lang));
+      return;
     }
     if (!opts.keepScroll) {
       saveScrollPos(dest, 0);
@@ -197,13 +206,13 @@ document.addEventListener('click', (e) => {
      data-group for their panel group (e.g. collab categories). */
   const groupBtn = target.closest?.('.mainnav button[data-group]');
   if (groupBtn) {
+    /* A group button always goes to the group's first view, even
+       when the current page is another view in the same group
+       (e.g. About -> the home/info group): treating "same group"
+       as scroll-to-top made those buttons look unclickable. When
+       already on the first view, navigate() resets/scrolls. */
     const g = groupBtn.getAttribute('data-group') ?? 'home';
-    if (GROUP_OF[shellView] === g) {
-      saveScrollPos(shellView, 0);
-      window.scrollTo(0, 0);
-    } else {
-      navigate(GROUPS[g][0][0], null, {});
-    }
+    navigate(GROUPS[g][0][0], null, {});
     return;
   }
   const gotoBtn = target.closest?.('button[data-goto]');
@@ -291,11 +300,21 @@ function renderCrumb(sub: string | null): void {
     mkBtn(GROUPS[group][0][0], t(GROUP_LABEL[group])),
     sep(),
   );
-  if (sub && subLabel) {
+  /* Leaf below the view level: a sub-panel selection, a detail
+     page's own title, or a news pagination page number. With a
+     leaf present the view level is a button back to the listing
+     (on detail pages it used to be the current-page span, so the
+     section name was not clickable). */
+  const leaf =
+    sub && subLabel
+      ? subLabel
+      : main?.getAttribute('data-crumb-title') ||
+        (newsPage && newsPage > 1 ? String(newsPage) : '');
+  if (leaf) {
     const cur = document.createElement('span');
     cur.className = 'sub';
     cur.setAttribute('aria-current', 'page');
-    cur.textContent = subLabel;
+    cur.textContent = leaf;
     crumb.append(mkBtn(shellView, curItem ? t(curItem[1]) : ''), sep(), cur);
   } else {
     const cur = document.createElement('span');
@@ -1061,7 +1080,10 @@ initPageRuntime(view, { newsPage });
     window.scrollTo(0, 0);
   }
   /* Direct load / refresh: leave scroll where the browser put it. */
-  if (eva.sub) renderCrumb(eva.sub);
+  /* Always re-render: detail / pagination pages need their leaf
+     (title / page number) added to the generic shell breadcrumb,
+     and multi-group pages need any stale sub label cleared. */
+  renderCrumb(eva.sub);
 }
 
 /* Legacy hash URLs (#view/sub) from the single-page site. */

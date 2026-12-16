@@ -34,6 +34,7 @@ const { lang, page } = Astro.props;
       page.shellView === page.runtimeView ? undefined : page.shellView
     }
     data-news-page={page.newsPage}
+    data-crumb-title={page.crumbTitle}
     set:html={page.html}
   />
 </BaseLayout>
