@@ -15,7 +15,7 @@ import {
   type DetailSection,
 } from '../../lib/details';
 import { absoluteUrl } from '../../lib/seo';
-import { localizedPath, type Lang } from '../../lib/locale';
+import { localizedPath, pickLang, type Lang } from '../../lib/locale';
 import type { EvaMetadata } from './metadata';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from '../../lib/spoil-keys';
 
@@ -86,6 +86,9 @@ export interface RenderedPage {
   metadata: EvaMetadata;
   jsonLd: object[];
   newsPage?: number;
+  /** Detail-page breadcrumb leaf (the item's own title); the
+   *  section level above it links back to the listing. */
+  crumbTitle?: string;
   prevHref?: string | null;
   nextHref?: string | null;
   /** Detail / news-pagination pages: essential SEO head only, shell
@@ -189,6 +192,10 @@ export function renderDetail(
     ),
     metadata: detailMetadata(item, lang) as unknown as EvaMetadata,
     jsonLd: [conciseJsonLd(detailJsonLd(item, lang))],
+    crumbTitle: pickLang(item.titles, lang)
+      .replace(/<[^>]+>/g, '')
+      .replace(/\s+/g, ' ')
+      .trim(),
     slim: true,
   };
 }

@@ -175,6 +175,56 @@ ok(
 await page.setViewportSize({ width: 1280, height: 900 });
 await goto('/');
 
+/* ---- breadcrumb / nav active state ----
+   People merges two independent sub-panel groups (main +
+   supporting cast): neither may claim the breadcrumb, so it
+   stops at the view level instead of showing the supporting
+   group's default (Ritsuko). */
+await goto('/zh-Hant/people/');
+const peopleCrumb = await page.locator('#crumb').innerText();
+ok(
+  peopleCrumb.includes('人物・圖鑑') &&
+    peopleCrumb.trimEnd().endsWith('人物') &&
+    !peopleCrumb.includes('赤木律子'),
+  'people breadcrumb stops at view level (multi-group page)',
+);
+ok(
+  (await page
+    .locator('#subnav button[aria-current="page"]')
+    .getAttribute('data-goto')) === 'people',
+  'people subnav active state',
+);
+/* Detail page: section level is a button back to the listing,
+   the item title is the current leaf. */
+await goto('/zh-Hant/people/ritsuko-akagi/');
+const detailCrumb = await page.locator('#crumb').innerText();
+ok(
+  detailCrumb.trimEnd().endsWith('赤木律子'),
+  'detail breadcrumb leaf is the item title',
+);
+ok(
+  (await page
+    .locator('#crumb button[data-goto="people"]')
+    .count()) >= 1,
+  'detail breadcrumb section level is clickable',
+);
+await page.click('#crumb button[data-goto="people"] >> nth=-1');
+await page.waitForTimeout(600);
+ok(
+  page.url().endsWith('/zh-Hant/people/'),
+  'detail breadcrumb section click returns to listing',
+);
+/* Main-nav group button from another view in the same group
+   navigates to the group's first view (not scroll-only). */
+await goto('/zh-Hant/about/');
+await page.click('.mainnav button[data-group="home"]');
+await page.waitForTimeout(600);
+ok(
+  page.url().endsWith('/zh-Hant/'),
+  'main-nav group click navigates within the same group',
+);
+await goto('/');
+
 /* ---- search filters ---- */
 await page.click('#search');
 await page.fill('#search', 'Rei');

@@ -162,6 +162,19 @@ function activateSub(targetId: string): void {
       const pp = document.getElementById(b.getAttribute('data-target')!);
       if (pp) pp.hidden = !on;
     });
+  /* Pages that merge several independent sub-panel groups (e.g.
+     people: main cast + supporting cast, both visible at once)
+     have no single page-level "current" panel: announcing one
+     group's selection would let whichever group ran last claim
+     the breadcrumb (it showed the supporting group's default,
+     Ritsuko, on the people list). Only a page with exactly one
+     sub-panel group announces its selection; multi-group pages
+     keep the breadcrumb at view level. */
+  const segGroups = new Set<string>();
+  document
+    .querySelectorAll('.seg button[data-target]')
+    .forEach((b) => segGroups.add(b.getAttribute('data-group') || ''));
+  if (segGroups.size > 1) return;
   eva.sub = targetId;
   window.dispatchEvent(new CustomEvent('eva:sub', { detail: targetId }));
 }
