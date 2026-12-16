@@ -559,9 +559,12 @@ function renderLightbox(): void {
 /* Images that are not lightbox material: the home hero is a
    background cover, detail-sidebar thumbnails are navigation
    links, and any image wrapped in a link should follow the link.
-   List-card covers never open the lightbox either (Huan,
-   2026-12-17): zoom is unified in the detail-page gallery,
-   whose first image is the cover. Cards inside a detail page
+   News / collab / impact list-card images never open the
+   lightbox either (Huan, 2026-12-17): zoom is unified in the
+   detail-page gallery, whose first image is the cover. Other
+   sections keep lightbox zoom; a card cover with a detail
+   page links there instead (wrapped in a link by the page
+   runtime, so excluded above). Cards inside a detail page
    are that page's own content, so they stay zoomable. They
    neither open the lightbox nor join its cycle. */
 const LB_EXCLUDE = '.hero, .detailside, #bmList, .lightbox, a[href]';
@@ -569,7 +572,7 @@ function lbExcluded(img: HTMLImageElement): boolean {
   if (img.closest(LB_EXCLUDE)) return true;
   return (
     !img.closest('.detailcard') &&
-    !!img.closest('.card, .cx, .scene, .impactcard, .subpanel')
+    !!img.closest('.newscard, .collabcard, .impactcard')
   );
 }
 
