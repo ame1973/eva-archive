@@ -78,16 +78,21 @@ const newsId = card.getAttribute('data-news-id');
 if (section === 'news' && newsId) return `/news/${slugFor('news', newsId)}/`;
 if (section === 'codex' && card.id.startsWith('cx-'))
 return `/codex/${slugFor('codex', card.id.slice(3))}/`;
+/* Cards link their title to the detail page; that href (minus any
+   locale prefix) is the share landing URL. data-i18n keys are not
+   used: the Astro build strips them after server localisation. */
+const titleLink = card.querySelector<HTMLAnchorElement>('a.cardtitlelink[href]');
+if (titleLink) {
+const href = titleLink.getAttribute('href') ?? '';
+const unprefixed = href.replace(/^\/(?:zh-Hant|yue|zh-Hans|ja|ko|es|fr)(?=\/)/, '');
+if (/^\/(?:news|codex|impact|collab|scenes|people)\/[^/]+\/$/.test(unprefixed))
+return unprefixed;
+}
+const collabId = card.getAttribute('data-collab-id');
+if (section === 'collab' && collabId)
+return `/collab/${slugFor('collab', collabId)}/`;
 const keyed = card.querySelector('[data-i18n]');
 const key = keyed?.getAttribute('data-i18n') ?? '';
-if (section === 'collab') {
-const m = key.match(/^im\.([a-z]+\d+)\.t$/);
-if (m) return `/collab/${slugFor('collab', m[1])}/`;
-}
-if (section === 'impact') {
-const m = key.match(/^im\.([a-z]+\d+)\.t$/);
-if (m) return `/impact/${slugFor('impact', m[1])}/`;
-}
 if (section === 'scenes') {
 const m = card.innerHTML.match(/data-i18n="(sc\d+)\.src"/);
 if (m) return `/scenes/${slugFor('scenes', m[1])}/`;

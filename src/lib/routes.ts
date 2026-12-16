@@ -18,6 +18,7 @@ import { absoluteUrl } from '../../lib/seo';
 import { localizedPath, pickLang, type Lang } from '../../lib/locale';
 import { slugFor } from '../../lib/slugs';
 import type { EvaMetadata } from './metadata';
+import { SPOIL_DT_KEYS, SPOIL_KEYS } from '../../lib/spoil-keys';
 
 export const DETAIL_SECTIONS: DetailSection[] = [
   'news',
@@ -27,6 +28,38 @@ export const DETAIL_SECTIONS: DetailSection[] = [
   'scenes',
   'people',
 ];
+
+
+/**
+ * Slim the server-localised body HTML for the Astro build.
+ *
+ * Language switching is a full-page navigation to the locale URL,
+ * so the data-i18n keys the Next shell used for in-page
+ * re-translation are dead weight here (several KB per page across
+ * tens of thousands of pages). The runtime hooks that remain:
+ * spoiler marking (lib/spoil-keys), the news list heading
+ * (nw.listHead, rewritten per category), episode numbers
+ * (summary [data-i18n$=".no"]) and scene share URLs (sc<N>.src).
+ * data-detail-* carried eight-language meta for the Next shell's
+ * in-page language switch; Astro renders meta per locale already.
+ * data-search duplicated the search shards and has no reader.
+ */
+const KEEP_I18N = (key: string): boolean =>
+  SPOIL_KEYS.has(key) ||
+  SPOIL_DT_KEYS.has(key) ||
+  key === 'nw.listHead' ||
+  key.endsWith('.no') ||
+  /^sc\d+\.src$/.test(key);
+
+export function slimHtml(html: string): string {
+  return html
+    .replace(/\sdata-detail-(?:titles|descs|image)="[^"]*"/g, '')
+    .replace(/\sdata-search="[^"]*"/g, '')
+    .replace(/\sdata-i18n-(?:aria|ph|alt|h)="[^"]*"/g, '')
+    .replace(/\sdata-i18n="([^"]*)"/g, (whole, key: string) =>
+      KEEP_I18N(key) ? whole : '',
+    );
+}
 
 export interface RenderedPage {
   /** View id the client runtime wires (people details wire codex). */
@@ -47,7 +80,7 @@ export function renderView(view: string, lang: Lang): RenderedPage | null {
   return {
     runtimeView: view,
     shellView: view,
-    html: page.html,
+    html: slimHtml(page.html),
     metadata: pageMetadata(view, undefined, lang) as EvaMetadata,
     jsonLd: [pageJsonLdFor(view, lang)],
   };
@@ -63,7 +96,7 @@ export function renderDetail(
   return {
     runtimeView: section === 'people' ? 'codex' : section,
     shellView: section,
-    html: detailPageHtml(item, lang),
+    html: slimHtml(detailPageHtml(item, lang)),
     metadata: detailMetadata(item, lang) as unknown as EvaMetadata,
     jsonLd: [detailJsonLd(item, lang)],
   };
@@ -120,7 +153,7 @@ export function renderNewsPage(
   return {
     runtimeView: 'news',
     shellView: 'news',
-    html: content.html,
+    html: slimHtml(content.html),
     metadata,
     jsonLd: [pageJsonLdFor('news', lang), newsItemListJsonLd(lang, pageNumber)],
     newsPage: pageNumber,

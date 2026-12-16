@@ -403,11 +403,12 @@ export function detailJsonLd(
  * collaborations (random scenes on collaboration pages, where the
  * first block already covers collaborations).
  *
- * Random blocks render a larger pool than they show; the client
- * runtime shuffles the pool on every visit and reveals the first
- * few, so picks differ per visit while the static HTML (and no-JS
- * readers) still get a deterministic, per-item selection. The
- * 換一批 button re-shuffles the same pool. */
+ * Random blocks render only the picks they show (a deterministic,
+ * per-item selection for no-JS readers); the client runtime then
+ * fetches the section pool (/data/side/<lang>/<section>.json) and
+ * swaps in fresh random picks on every visit and on 換一批, so
+ * tens of thousands of detail pages do not each ship a hidden
+ * pool of extra items. */
 
 const SIDE_LABELS = {
   related: [
@@ -492,24 +493,48 @@ function latestNews(item: DetailItem, count: number): DetailItem[] {
     .slice(0, count);
 }
 
-function sideItemHtml(d: DetailItem, lang: Lang, hidden: boolean): string {
+interface SideItemData {
+  href: string;
+  title: string;
+  meta: string;
+  img: string | null;
+}
+
+function sideItemData(d: DetailItem, lang: Lang): SideItemData {
   /* A missing dictionary entry falls back to its raw key; never
      show that to readers. */
-  const keyLike = (s: string) =>
-    /^[a-z][a-z0-9-]*(\.[a-z0-9-]+)+$/.test(s.trim());
+  const keyLike = (x: string) =>
+    /^[a-z][a-z0-9-]*(\.[a-z0-9-]+)+$/.test(x.trim());
   const rawTitle = stripTags(pickLang(d.titles, lang));
   const title = keyLike(rawTitle) ? sectionName(d.section, lang) : rawTitle;
   const rawMeta = d.date
     ? d.date
     : stripTags(pickLang(d.descs, lang)).slice(0, 46);
   const meta = keyLike(rawMeta) ? '' : rawMeta;
-  const src = d.image
+  const img = d.image
     ? d.image.startsWith('assets/')
       ? '/' + d.image
       : d.image
     : null;
-  const thumb = src
-    ? `<img class="sidethumbimg" src="${escAttr(src)}" alt="" loading="lazy" decoding="async">`
+  return { href: localizedPath(d.path, lang), title, meta, img };
+}
+
+/** Every item of a section as sidebar data, for the lazy random
+ *  pool (/data/side/<lang>/<section>.json): detail pages render
+ *  only the visible picks, the runtime fetches this pool to
+ *  shuffle in fresh ones instead of shipping a hidden pool in
+ *  every page's HTML. */
+export function sidePoolItems(
+  section: DetailSection,
+  lang: Lang,
+): SideItemData[] {
+  return (BY_SECTION.get(section) ?? []).map((d) => sideItemData(d, lang));
+}
+
+function sideItemHtml(d: DetailItem, lang: Lang, hidden: boolean): string {
+  const { title, meta, img } = sideItemData(d, lang);
+  const thumb = img
+    ? `<img class="sidethumbimg" src="${escAttr(img)}" alt="" loading="lazy" decoding="async">`
     : `<span class="sidethumbimg sidethumbempty" aria-hidden="true">EVA</span>`;
   return (
     `<a class="sideitem" href="${d.path}"${hidden ? ' hidden' : ''}>` +
@@ -538,7 +563,7 @@ function sideBlockHtml(block: SideBlock, lang: Lang): string {
       `↻ ${escAttr(pickLang(SIDE_LABELS.shuffle, lang))}</button>`
     : '';
   const listAttrs = block.random
-    ? ` data-side-random data-show="${block.show}"`
+    ? ` data-side-random data-side-section="${block.section}" data-show="${block.show}"`
     : '';
   return (
     `<div class="sideblock">` +
@@ -566,7 +591,7 @@ function detailSidebarHtml(item: DetailItem, lang: Lang): string {
         }
       : {
           section: item.section,
-          items: randomPool(item, item.section, 12),
+          items: randomPool(item, item.section, 5),
           show: 5,
           random: true,
         },
@@ -583,7 +608,7 @@ function detailSidebarHtml(item: DetailItem, lang: Lang): string {
     item.section === 'collab' ? 'scenes' : 'collab';
   blocks.push({
     section: crossSection,
-    items: randomPool(item, crossSection, 10),
+    items: randomPool(item, crossSection, 4),
     show: 4,
     random: true,
   });

@@ -95,7 +95,7 @@ const jsonLdText = (data: object) =>
     <meta name="theme-color" content="#050505" />
     <title>{metadata.title}</title>
     <meta name="description" content={metadata.description} />
-    <meta name="keywords" content={KEYWORDS} />
+    {view === 'home' && <meta name="keywords" content={KEYWORDS} />}
     <meta name="robots" content={robots} />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -119,11 +119,6 @@ const jsonLdText = (data: object) =>
     <meta property="og:url" content={og.url} />
     <meta property="og:locale" content={og.locale} />
     {
-      og.alternateLocale.map((locale) => (
-        <meta property="og:locale:alternate" content={locale} />
-      ))
-    }
-    {
       ogImage && (
         <Fragment>
           <meta property="og:image" content={absoluteUrl(ogImage.url)} />
@@ -133,7 +128,6 @@ const jsonLdText = (data: object) =>
           {ogImage.height && (
             <meta property="og:image:height" content={String(ogImage.height)} />
           )}
-          {ogImage.alt && <meta property="og:image:alt" content={ogImage.alt} />}
         </Fragment>
       )
     }
@@ -142,17 +136,9 @@ const jsonLdText = (data: object) =>
         <meta property="article:published_time" content={og.publishedTime} />
       )
     }
+    {/* Twitter/X falls back to the Open Graph title, description
+        and image above; only the card type is its own. */}
     <meta name="twitter:card" content={metadata.twitter.card} />
-    <meta name="twitter:title" content={metadata.twitter.title} />
-    <meta name="twitter:description" content={metadata.twitter.description} />
-    {
-      metadata.twitter.images[0] && (
-        <meta
-          name="twitter:image"
-          content={absoluteUrl(metadata.twitter.images[0])}
-        />
-      )
-    }
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16" />
@@ -168,7 +154,9 @@ const jsonLdText = (data: object) =>
       title="EVA Archive RSS"
       href={lang === 'en' ? '/feed.xml' : `/${lang}/feed.xml`}
     />
-    <script type="application/ld+json" set:html={SITE_JSON_LD} />
+    {view === 'home' && (
+      <script type="application/ld+json" set:html={SITE_JSON_LD} />
+    )}
     {
       jsonLd.map((data) => (
         <script type="application/ld+json" set:html={jsonLdText(data)} />

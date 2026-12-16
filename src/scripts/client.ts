@@ -38,7 +38,6 @@ import {
   viewPath,
 } from '../../lib/navigation';
 import { bookmarkCount, initPageRuntime } from '../../lib/page-runtime';
-import { initReport } from '../../lib/report';
 import { CATKEY, HOT_KEYWORDS, NEWS_CATKEY, SEARCH_STR } from '../lib/shell';
 
 const main = document.getElementById('main');
@@ -51,6 +50,73 @@ const lang = (document.documentElement.getAttribute('data-lang') ??
 
 eva.lang = lang;
 eva.view = view;
+
+/* ---------------- JS-only overlays (injected, not server-rendered) ----
+   The report modal and lightbox only exist with JS, so their markup
+   is built here instead of shipping in every generated page. The
+   report module itself loads on first use. */
+function injectOverlays(): void {
+  if (document.getElementById('rpModal')) return;
+  const wrap = document.createElement('div');
+  wrap.innerHTML =
+    '<div class="rpmodal" id="rpModal" hidden role="dialog" aria-modal="true" aria-labelledby="rpTitle">' +
+    '<div class="rppanel">' +
+    '<h2 id="rpTitle"><span>' + escHtml(t('rp.title')) + '</span></h2>' +
+    '<p class="lead"><span>' + escHtml(t('rp.lead')) + '</span></p>' +
+    '<div class="rpfield"><span class="rplabel" id="rpTypeLabel"><span>' +
+    escHtml(t('rp.type')) + '</span></span>' +
+    '<div class="seg tight" role="group" aria-labelledby="rpTypeLabel" style="margin: 0">' +
+    '<button data-rptype="content" aria-pressed="true"><span>' + escHtml(t('rp.tContent')) + '</span></button>' +
+    '<button data-rptype="trans" aria-pressed="false"><span>' + escHtml(t('rp.tTrans')) + '</span></button>' +
+    '<button data-rptype="link" aria-pressed="false"><span>' + escHtml(t('rp.tLink')) + '</span></button>' +
+    '<button data-rptype="other" aria-pressed="false"><span>' + escHtml(t('rp.tOther')) + '</span></button>' +
+    '</div></div>' +
+    '<div class="rpfield"><label for="rpPage"><span>' + escHtml(t('rp.page')) + '</span></label>' +
+    '<select id="rpPage"></select></div>' +
+    '<div class="rpfield"><label for="rpQuote"><span>' + escHtml(t('rp.quote')) + '</span></label>' +
+    '<textarea id="rpQuote" rows="3" placeholder="' + escHtml(t('rp.quotePh')) + '"></textarea></div>' +
+    '<div class="rpfield"><label for="rpDetail"><span>' + escHtml(t('rp.detail')) + '</span></label>' +
+    '<textarea id="rpDetail" rows="4" placeholder="' + escHtml(t('rp.detailPh')) + '"></textarea></div>' +
+    '<div class="rpactions">' +
+    '<button class="gotobtn" id="rpGithub" style="margin: 0"><span>' + escHtml(t('rp.github')) + '</span></button>' +
+    '<button class="shufflebtn" id="rpCopy"><span>' + escHtml(t('rp.copy')) + '</span></button>' +
+    '<button class="shufflebtn" id="rpSave"><span>' + escHtml(t('rp.save')) + '</span></button>' +
+    '<button class="shufflebtn" id="rpClose"><span>' + escHtml(t('rp.close')) + '</span></button>' +
+    '</div>' +
+    '<p class="rpstatus" id="rpStatus" aria-live="polite"></p>' +
+    '<p class="rpnote"><span>' + escHtml(t('rp.ghNote')) + '</span></p>' +
+    '<div class="rpfield"><span class="rplabel"><span>' + escHtml(t('rp.listTitle')) + '</span></span>' +
+    '<div class="rplist" id="rpList"></div></div>' +
+    '</div></div>' +
+    '<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="' +
+    escHtml(t('ui.lbLabel')) + '">' +
+    '<div class="lbtop"><span class="lbcount" id="lbCount"></span>' +
+    '<span class="lbhint"><span>' + escHtml(t('ui.lbHint')) + '</span></span>' +
+    '<button class="lbclose" id="lbClose" aria-label="' + escHtml(t('ui.lbClose')) + '">✕</button></div>' +
+    '<div class="lbstage" id="lbStage">' +
+    '<button class="lbnav lbprev" id="lbPrev" aria-label="' + escHtml(t('ui.lbPrev')) +
+    '" style="display: none">‹</button>' +
+    '<img id="lbImg" alt="" />' +
+    '<button class="lbnav lbnext" id="lbNext" aria-label="' + escHtml(t('ui.lbNext')) +
+    '" style="display: none">›</button>' +
+    '</div><p class="lbcap" id="lbCap"></p></div>';
+  while (wrap.firstChild) document.body.appendChild(wrap.firstChild);
+}
+injectOverlays();
+
+let reportLoaded = false;
+document.getElementById('rpToolbar')?.addEventListener('click', () => {
+  if (reportLoaded) return;
+  reportLoaded = true;
+  void import('../../lib/report')
+    .then((m) => {
+      m.initReport();
+      document.getElementById('rpToolbar')?.click();
+    })
+    .catch(() => {
+      reportLoaded = false;
+    });
+});
 
 /* ---------------- navigation (full-page) ---------------- */
 
@@ -353,9 +419,6 @@ backTop?.addEventListener('click', () => {
   );
 }
 
-/* ---------------- report modal ---------------- */
-
-initReport();
 
 /* ---------------- lightbox ---------------- */
 

@@ -1,14 +1,16 @@
 ---
 /**
- * Site shell — header/nav/toolbar/breadcrumb/footer/report modal/
- * lightbox, server-rendered in the URL's language with the same
- * markup, classes, ids and data-i18n keys as components/SiteShell.tsx
- * (the Next.js shell). Behaviour lives in src/scripts/client.ts
+ * Site shell — header/nav/toolbar/breadcrumb/footer,
+ * server-rendered in the URL's language with the same markup,
+ * classes and ids as components/SiteShell.tsx (the Next.js shell),
+ * minus the data-i18n hooks (language switching navigates to the
+ * locale URL, nothing re-translates in place) and the JS-only
+ * report modal / lightbox (injected by the client). Behaviour
+ * lives in src/scripts/client.ts
  * (vanilla JS island); buttons carry data-goto/data-group hooks for
  * its delegated click handling.
  */
 import { translate, type Lang } from '../../lib/i18n';
-import { langIndex } from '../../lib/locale';
 import {
   GROUPS,
   GROUP_LABEL,
@@ -16,7 +18,7 @@ import {
   GROUP_ORDER,
 } from '../../lib/navigation';
 import { LATEST_NEWS_DATE } from '../../lib/news';
-import { FOOTER_NAV, GROUP_ICONS, HOT_KEYWORDS, SEARCH_STR } from '../lib/shell';
+import { FOOTER_NAV, GROUP_ICONS } from '../lib/shell';
 
 interface Props {
   lang: Lang;
@@ -26,7 +28,6 @@ interface Props {
 const { lang, view, buildTime } = Astro.props;
 const t = (key: string, vars?: Record<string, string | number>) =>
   translate(lang, key, vars);
-const li = langIndex(lang);
 const group = GROUP_OF[view] ?? 'home';
 const subItems = GROUPS[group];
 const curItem = subItems.find((it) => it[0] === view);
@@ -50,24 +51,24 @@ function formatBuildTime(iso: string): string {
 }
 ---
 
-<a class="skiplink" href="#main" data-i18n="ui.skipToContent">{t('ui.skipToContent')}</a>
-<nav class="mainnav" aria-label={t('ui.mainNav')} data-i18n-aria="ui.mainNav">
+<a class="skiplink" href="#main">{t('ui.skipToContent')}</a>
+<nav class="mainnav" aria-label={t('ui.mainNav')}>
   <button
     class="brand"
     data-goto="home"
     aria-label={t('ui.brandHome')}
-    data-i18n-aria="ui.brandHome"
+   
   >
     <img class="brandlogo" src="/assets/images/logo-96.png" alt="EVA ARCHIVE" width="96" height="96" />
   </button>
-  <div class="row" role="group" aria-label={t('ui.mainCats')} data-i18n-aria="ui.mainCats">
+  <div class="row" role="group" aria-label={t('ui.mainCats')}>
     {GROUP_ORDER.map((g) => (
       <button
         data-group={g}
         aria-current={group === g ? 'true' : undefined}
       >
         <Fragment set:html={GROUP_ICONS[g]} />
-        <span data-i18n={GROUP_LABEL[g]}>{t(GROUP_LABEL[g])}</span>
+        <span>{t(GROUP_LABEL[g])}</span>
       </button>
     ))}
   </div>
@@ -79,7 +80,7 @@ function formatBuildTime(iso: string): string {
       class="brandlogo-btn"
       data-goto="home"
       aria-label={t('ui.brandHome')}
-      data-i18n-aria="ui.brandHome"
+     
     >
       <img src="/assets/images/logo-96.png" alt="EVA ARCHIVE" width="96" height="96" />
     </button>
@@ -91,8 +92,8 @@ function formatBuildTime(iso: string): string {
         type="search"
         placeholder={t('ui.searchPh')}
         aria-label={t('ui.searchLabel')}
-        data-i18n-ph="ui.searchPh"
-        data-i18n-aria="ui.searchLabel"
+       
+       
         autocomplete="off"
       />
     </label>
@@ -106,7 +107,7 @@ function formatBuildTime(iso: string): string {
       aria-controls="toolPanel"
     >
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2.2" /><circle cx="10" cy="17" r="2.2" /></svg>
-      <span data-i18n="ui.tools">{t('ui.tools')}</span>
+      <span>{t('ui.tools')}</span>
       <span class="chev" aria-hidden="true">▾</span>
     </button>
     <div class="toolpanel" id="toolPanel" data-open="false">
@@ -115,7 +116,7 @@ function formatBuildTime(iso: string): string {
         id="spoilToggle"
         aria-pressed="true"
         aria-label={t('ui.spoilerToggle')}
-        data-i18n-aria="ui.spoilerToggle"
+       
       >
         <span id="spoilLabel">{t('ui.spoilerOn')}</span>
         <span class="sw" aria-hidden="true"></span>
@@ -126,7 +127,7 @@ function formatBuildTime(iso: string): string {
           class="langsel"
           id="langSel"
           aria-label={t('ui.language')}
-          data-i18n-aria="ui.language"
+         
         >
           <option value="en" lang="en" selected={lang === 'en'}>English</option>
           <option value="zh-Hant" lang="zh-Hant" selected={lang === 'zh-Hant'}>繁體中文</option>
@@ -138,15 +139,15 @@ function formatBuildTime(iso: string): string {
           <option value="fr" lang="fr" selected={lang === 'fr'}>Français</option>
         </select>
       </div>
-      <div class="fontseg" role="group" aria-label={t('ui.fontSize')} data-i18n-aria="ui.fontSize">
-        <button data-fontsize="small" aria-pressed="false" aria-label={t('ui.fontSmallLabel')} data-i18n-aria="ui.fontSmallLabel">
-          <span data-i18n="ui.fontSmall">{t('ui.fontSmall')}</span>
+      <div class="fontseg" role="group" aria-label={t('ui.fontSize')}>
+        <button data-fontsize="small" aria-pressed="false" aria-label={t('ui.fontSmallLabel')}>
+          <span>{t('ui.fontSmall')}</span>
         </button>
-        <button data-fontsize="medium" aria-pressed="true" aria-label={t('ui.fontMediumLabel')} data-i18n-aria="ui.fontMediumLabel">
-          <span data-i18n="ui.fontMedium">{t('ui.fontMedium')}</span>
+        <button data-fontsize="medium" aria-pressed="true" aria-label={t('ui.fontMediumLabel')}>
+          <span>{t('ui.fontMedium')}</span>
         </button>
-        <button data-fontsize="large" aria-pressed="false" aria-label={t('ui.fontLargeLabel')} data-i18n-aria="ui.fontLargeLabel">
-          <span data-i18n="ui.fontLarge">{t('ui.fontLarge')}</span>
+        <button data-fontsize="large" aria-pressed="false" aria-label={t('ui.fontLargeLabel')}>
+          <span>{t('ui.fontLarge')}</span>
         </button>
       </div>
       <button
@@ -154,33 +155,18 @@ function formatBuildTime(iso: string): string {
         id="bmToolbar"
         data-goto="bookmarks"
         aria-label={t('bm.title')}
-        data-i18n-aria="bm.title"
+       
       >
         <span class="star" aria-hidden="true">★</span>
-        <span class="bmlabel" data-i18n="bm.toolbar">{t('bm.toolbar')}</span>
+        <span class="bmlabel">{t('bm.toolbar')}</span>
         <span class="bmbadge" id="bmBadge" hidden>0</span>
       </button>
-      <button class="rpbtn" id="rpToolbar" aria-label={t('rp.openLabel')} data-i18n-aria="rp.openLabel">
+      <button class="rpbtn" id="rpToolbar" aria-label={t('rp.openLabel')}>
         <span class="flag" aria-hidden="true">⚑</span>
-        <span data-i18n="rp.toolbar">{t('rp.toolbar')}</span>
+        <span>{t('rp.toolbar')}</span>
       </button>
     </div>
-    <div class="results" id="results" hidden>
-      <div class="hotkeys">
-        <p class="searchfilterlabel">{SEARCH_STR.hot[li]}</p>
-        <div class="searchchips">
-          {HOT_KEYWORDS.map((keyword) => (
-            <button
-              type="button"
-              class="searchchip"
-              data-hot-query={keyword.query[li]}
-            >
-              {keyword.label[li]}
-            </button>
-          ))}
-        </div>
-      </div>
-    </div>
+    <div class="results" id="results" hidden></div>
   </div>
 </div>
 
@@ -202,7 +188,7 @@ function formatBuildTime(iso: string): string {
       id="subnav"
       role="group"
       aria-label={t('ui.subNav')}
-      data-i18n-aria="ui.subNav"
+     
     >
       {subItems.map(([target, labelKey]) => (
         <button
@@ -219,15 +205,15 @@ function formatBuildTime(iso: string): string {
 <slot />
 
 <footer class="sitefooter">
-  <span data-i18n="ui.footer">{t('ui.footer')}</span>
+  <span>{t('ui.footer')}</span>
   <p class="footmeta">
-    <span class="footbrand" data-i18n="ui.title">{t('ui.title')}</span>
+    <span class="footbrand">{t('ui.title')}</span>
     {' · '}
-    <span data-i18n="ui.unofficialSite">{t('ui.unofficialSite')}</span>
+    <span>{t('ui.unofficialSite')}</span>
     {buildTime && (
       <Fragment>
         {' · '}
-        <span data-i18n="ui.lastUpdated">{t('ui.lastUpdated')}</span>{' '}
+        <span>{t('ui.lastUpdated')}</span>{' '}
         <time datetime={buildTime}>{formatBuildTime(buildTime)}</time>
       </Fragment>
     )}
@@ -238,10 +224,10 @@ function formatBuildTime(iso: string): string {
       </Fragment>
     )}
   </p>
-  <nav class="footnav" aria-label={t('ui.footerNav')} data-i18n-aria="ui.footerNav">
+  <nav class="footnav" aria-label={t('ui.footerNav')}>
     {FOOTER_NAV.map(([target, labelKey]) => (
       <button data-goto={target}>
-        <span data-i18n={labelKey}>{t(labelKey)}</span>
+        <span>{t(labelKey)}</span>
       </button>
     ))}
     <a
@@ -254,95 +240,21 @@ function formatBuildTime(iso: string): string {
         <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
         <circle cx="5" cy="19" r="2.2" fill="currentColor" />
       </svg>
-      <span data-i18n="ui.rssFeed">{t('ui.rssFeed')}</span>
+      <span>{t('ui.rssFeed')}</span>
     </a>
   </nav>
 </footer>
 
-<div class="rpmodal" id="rpModal" hidden role="dialog" aria-modal="true" aria-labelledby="rpTitle">
-  <div class="rppanel">
-    <h2 id="rpTitle"><span data-i18n="rp.title">{t('rp.title')}</span></h2>
-    <p class="lead"><span data-i18n="rp.lead">{t('rp.lead')}</span></p>
-    <div class="rpfield">
-      <span class="rplabel" id="rpTypeLabel"><span data-i18n="rp.type">{t('rp.type')}</span></span>
-      <div class="seg tight" role="group" aria-labelledby="rpTypeLabel" style="margin: 0">
-        <button data-rptype="content" aria-pressed="true"><span data-i18n="rp.tContent">{t('rp.tContent')}</span></button>
-        <button data-rptype="trans" aria-pressed="false"><span data-i18n="rp.tTrans">{t('rp.tTrans')}</span></button>
-        <button data-rptype="link" aria-pressed="false"><span data-i18n="rp.tLink">{t('rp.tLink')}</span></button>
-        <button data-rptype="other" aria-pressed="false"><span data-i18n="rp.tOther">{t('rp.tOther')}</span></button>
-      </div>
-    </div>
-    <div class="rpfield">
-      <label for="rpPage"><span data-i18n="rp.page">{t('rp.page')}</span></label>
-      <select id="rpPage"></select>
-    </div>
-    <div class="rpfield">
-      <label for="rpQuote"><span data-i18n="rp.quote">{t('rp.quote')}</span></label>
-      <textarea id="rpQuote" rows="3" data-i18n-ph="rp.quotePh" placeholder={t('rp.quotePh')}></textarea>
-    </div>
-    <div class="rpfield">
-      <label for="rpDetail"><span data-i18n="rp.detail">{t('rp.detail')}</span></label>
-      <textarea id="rpDetail" rows="4" data-i18n-ph="rp.detailPh" placeholder={t('rp.detailPh')}></textarea>
-    </div>
-    <div class="rpactions">
-      <button class="gotobtn" id="rpGithub" style="margin: 0"><span data-i18n="rp.github">{t('rp.github')}</span></button>
-      <button class="shufflebtn" id="rpCopy"><span data-i18n="rp.copy">{t('rp.copy')}</span></button>
-      <button class="shufflebtn" id="rpSave"><span data-i18n="rp.save">{t('rp.save')}</span></button>
-      <button class="shufflebtn" id="rpClose"><span data-i18n="rp.close">{t('rp.close')}</span></button>
-    </div>
-    <p class="rpstatus" id="rpStatus" aria-live="polite"></p>
-    <p class="rpnote"><span data-i18n="rp.ghNote">{t('rp.ghNote')}</span></p>
-    <div class="rpfield">
-      <span class="rplabel"><span data-i18n="rp.listTitle">{t('rp.listTitle')}</span></span>
-      <div class="rplist" id="rpList"></div>
-    </div>
-  </div>
-</div>
-
-<div
-  class="lightbox"
-  id="lightbox"
-  hidden
-  role="dialog"
-  aria-modal="true"
-  aria-label={t('ui.lbLabel')}
-  data-i18n-aria="ui.lbLabel"
->
-  <div class="lbtop">
-    <span class="lbcount" id="lbCount"></span>
-    <span class="lbhint"><span data-i18n="ui.lbHint">{t('ui.lbHint')}</span></span>
-    <button class="lbclose" id="lbClose" aria-label={t('ui.lbClose')} data-i18n-aria="ui.lbClose">✕</button>
-  </div>
-  <div class="lbstage" id="lbStage">
-    <button
-      class="lbnav lbprev"
-      id="lbPrev"
-      aria-label={t('ui.lbPrev')}
-      data-i18n-aria="ui.lbPrev"
-      style="display: none"
-    >
-      ‹
-    </button>
-    <img id="lbImg" alt="" />
-    <button
-      class="lbnav lbnext"
-      id="lbNext"
-      aria-label={t('ui.lbNext')}
-      data-i18n-aria="ui.lbNext"
-      style="display: none"
-    >
-      ›
-    </button>
-  </div>
-  <p class="lbcap" id="lbCap"></p>
-</div>
+{/* Report modal + lightbox: injected by src/scripts/client.ts
+    (JS-only overlays; shipping their markup in every generated
+    page cost several KB x tens of thousands of pages). */}
 
 <button
   class="backtop"
   id="backTop"
   aria-label={t('ui.backTopLabel')}
-  data-i18n-aria="ui.backTopLabel"
+ 
   hidden
 >
-  <span data-i18n="ui.backTop">{t('ui.backTop')}</span>
+  <span>{t('ui.backTop')}</span>
 </button>

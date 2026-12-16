@@ -23,6 +23,7 @@ import { langIndex } from './i18n';
 import { localizedPath } from './locale';
 import { initOrderedMasonry } from './masonry';
 import { initShare } from './share';
+import { SPOIL_DT_KEYS, SPOIL_KEYS } from './spoil-keys';
 
 type BookmarkKind = 'people' | 'scenes' | 'episodes' | 'news' | 'collab';
 
@@ -197,11 +198,32 @@ function wireZoomable(img: HTMLImageElement | null): void {
   );
 }
 
-/* Detail-page sidebar random blocks: the server renders a pool
-   larger than the visible count; shuffle it on every visit (and on
-   換一批) and reveal only the first data-show items, so non-news
-   sections show genuinely random picks while latest-news blocks
-   stay in date order. */
+/* Detail-page sidebar random blocks: the server renders only the
+   visible picks; the section pool is fetched lazily from
+   /data/side/<lang>/<section>.json and fresh random picks are
+   swapped in on every visit and on 換一批. Latest-news blocks stay
+   in date order. A failed fetch leaves the server picks in place
+   (reshuffled). */
+interface SidePoolItem {
+  href: string;
+  title: string;
+  meta: string;
+  img: string | null;
+}
+const sidePoolCache = new Map<string, Promise<SidePoolItem[]>>();
+function ensureSidePool(section: string): Promise<SidePoolItem[]> {
+  const key = eva.lang + '/' + section;
+  let pending = sidePoolCache.get(key);
+  if (!pending) {
+    pending = fetch('/data/side/' + key + '.json').then((r) => {
+      if (!r.ok) throw new Error('side pool ' + r.status);
+      return r.json() as Promise<SidePoolItem[]>;
+    });
+    sidePoolCache.set(key, pending);
+  }
+  return pending;
+}
+
 function shuffleSideList(list: HTMLElement): void {
   const show = Number(list.getAttribute('data-show')) || 4;
   const items = Array.from(list.children) as HTMLElement[];
@@ -215,10 +237,50 @@ function shuffleSideList(list: HTMLElement): void {
   });
 }
 
+function renderSidePicks(list: HTMLElement, pool: SidePoolItem[]): void {
+  const show = Number(list.getAttribute('data-show')) || 4;
+  const candidates = pool.filter((item) => item.href !== location.pathname);
+  for (let i = candidates.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [candidates[i], candidates[j]] = [candidates[j], candidates[i]];
+  }
+  const picks = candidates.slice(0, show);
+  if (!picks.length) return;
+  list.innerHTML = picks
+    .map(
+      (item) =>
+        '<a class="sideitem" href="' + escAttr(item.href) + '">' +
+        (item.img
+          ? '<img class="sidethumbimg" src="' + escAttr(item.img) +
+            '" alt="" loading="lazy" decoding="async">'
+          : '<span class="sidethumbimg sidethumbempty" aria-hidden="true">EVA</span>') +
+        '<span class="sidetext"><span class="sidetitle">' +
+        esc(item.title) + '</span>' +
+        (item.meta
+          ? '<span class="sidemeta">' + esc(item.meta) + '</span>'
+          : '') +
+        '</span></a>',
+    )
+    .join('');
+}
+
+function refreshSideList(list: HTMLElement): void {
+  const section = list.getAttribute('data-side-section');
+  if (!section) {
+    shuffleSideList(list);
+    return;
+  }
+  void ensureSidePool(section)
+    .then((pool) => {
+      if (list.isConnected) renderSidePicks(list, pool);
+    })
+    .catch(() => shuffleSideList(list));
+}
+
 function initDetailSidebar(disposers: (() => void)[]): void {
   document
     .querySelectorAll<HTMLElement>('[data-side-random]')
-    .forEach((list) => shuffleSideList(list));
+    .forEach((list) => refreshSideList(list));
   document
     .querySelectorAll<HTMLButtonElement>('[data-side-shuffle]')
     .forEach((btn) => {
@@ -226,7 +288,7 @@ function initDetailSidebar(disposers: (() => void)[]): void {
         const list = btn
           .closest('.sideblock')
           ?.querySelector<HTMLElement>('[data-side-random]');
-        if (list) shuffleSideList(list);
+        if (list) refreshSideList(list);
       };
       btn.addEventListener('click', onClick);
       disposers.push(() => btn.removeEventListener('click', onClick));
@@ -1770,42 +1832,15 @@ function markSpoilers(): void {
       'details.chapter .body, #tl article p, #a-endings table, #a-themes .card p, .term > p, #view-manga table',
     )
     .forEach((el) => el.classList.add('spoil'));
-  const SPOIL_DT: Record<string, boolean> = {
-    'pp.dtWound': true, 'pp.dtCore': true, 'pp.dtRel': true,
-    'pp.dtChoice': true, 'pp.dtVer': true,
-  };
   document.querySelectorAll('.person dt').forEach((dt) => {
     const span = dt.querySelector('[data-i18n]');
-    if (span && SPOIL_DT[span.getAttribute('data-i18n')!]) {
+    if (span && SPOIL_DT_KEYS.has(span.getAttribute('data-i18n')!)) {
       const dd = dt.nextElementSibling;
       if (dd) dd.classList.add('spoil');
     }
   });
-  const SPOIL_KEYS: Record<string, boolean> = {};
-  [
-    'home.vLoopP', 'home.vLoopCap', 'home.vTvCap', 'home.vReCap', 'home.galKaworu',
-    'ep14.main', 'ep14.cap', 'ep15.main', 'ep15.cap', 'ep16.main', 'ep16.cap',
-    'ep17.main', 'ep17.cap', 'ep18.main', 'ep18.cap', 'ep19.main', 'ep19.cap',
-    'ep20.main', 'ep20.cap', 'ep21.main', 'ep21.cap', 'ep22.main', 'ep22.cap',
-    'ep23.main', 'ep23.cap', 'ep24.main', 'ep24.cap', 'ep25.main', 'ep25.cap',
-    'ep26.main', 'ep26.cap', 'ep.gal4',
-    'cx.lead', 'cx.bardiel.desc', 'cx.arael.desc', 'cx.armisael.desc',
-    'cx.tabris.desc', 'cx.lilith.desc', 'cx.unit01.desc', 'cx.unit02.desc',
-    'cx.unit03.desc', 'cx.mp.desc', 'cx.mark06.desc', 'cx.unit13.desc',
-    'cx.seele.desc', 'cx.wille.desc', 'cx.terminal.desc', 'cx.lcl.desc',
-    'cx.village.desc',
-    'pp.rei.role', 'pp.kaworu.role', 'pp.yui.role', 'pp.misato.role',
-    'pp.rei.one', 'pp.kaworu.one', 'pp.yui.one',
-    'sup.ritsuko.body', 'sup.kaji.body', 'sup.fuyutsuki.body', 'sup.toji.body',
-    'sup.kensuke.body', 'sup.keel.body',
-    'mg.007', 'mg.013', 'mg.gal2', 'mg.gal4',
-    'bh.004', 'bh.017', 'bh.042', 'bh.046', 'bh.058',
-    'an.092', 'an.093', 'an.094', 'an.095', 'an.096', 'an.097',
-  ].forEach((k) => {
-    SPOIL_KEYS[k] = true;
-  });
   document.querySelectorAll('[data-i18n]').forEach((el) => {
-    if (!SPOIL_KEYS[el.getAttribute('data-i18n')!]) return;
+    if (!SPOIL_KEYS.has(el.getAttribute('data-i18n')!)) return;
     const block = el.closest('p,li,figcaption,dd,td');
     (block || el).classList.add('spoil');
   });
