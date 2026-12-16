@@ -74,9 +74,16 @@ export function buildFeed(lang: Lang, archive = false): string {
         '    <item>',
         `      <title>${esc(title)}</title>`,
         `      <link>${esc(url)}</link>`,
-        `      <guid isPermaLink="true">${esc(url)}</guid>`,
-        `      <category>${esc(d.section)}</category>`,
       ];
+      /* The archive feed repeats every detail item in every
+         language; guid (a copy of link) and category there cost
+         several MB of dist. The main feed keeps both. */
+      if (!archive) {
+        lines.push(
+          `      <guid isPermaLink="true">${esc(url)}</guid>`,
+          `      <category>${esc(d.section)}</category>`,
+        );
+      }
       if (d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt)) {        lines.push(
           `      <pubDate>${new Date(d.publishedAt + 'T00:00:00Z').toUTCString()}</pubDate>`,
         );

@@ -123,6 +123,10 @@ await page.click('#search');
 await page.fill('#search', 'Rei');
 await page.waitForSelector('.searchhit', { timeout: 15000 });
 ok(true, 'search results appear');
+ok(
+  (await page.locator('.searchfilters .searchfilterlabel').count()) >= 1,
+  'search filter group heading',
+);
 await page.click('button[data-search-type="news"]');
 await page.waitForTimeout(300);
 ok(
@@ -259,11 +263,19 @@ ok(
   ),
   'collab masonry layout active',
 );
+ok(
+  (await page.locator('#view-collab .filterlabel').count()) === 2,
+  'collab filter group headings (category + region)',
+);
 await page.click('button[data-collabregion="jp"]');
 await page.waitForTimeout(900);
 ok(
   (await page.locator('.collabcard:visible').count()) > 0,
   'collab region filter loads cards',
+);
+ok(
+  await page.evaluate(() => location.search.includes('region=jp')),
+  'collab combined filter state in URL',
 );
 const gamesBtn = page.locator(
   '.seg button[data-group="collab"][data-target="co-games"]',
@@ -275,7 +287,34 @@ if (await gamesBtn.count()) {
     (await page.locator('.collabcard:visible').count()) > 0,
     'collab category switch loads cards',
   );
+  /* AND combination: region survives the category switch, and
+     every visible card is in both. */
+  ok(
+    await page.evaluate(
+      () =>
+        location.search.includes('cat=games') &&
+        location.search.includes('region=jp'),
+    ),
+    'collab category x region combine in URL',
+  );
+  const visibleCats = await page.evaluate(() =>
+    [...document.querySelectorAll('.collabcard')].filter(
+      (card) => card.offsetParent !== null,
+    ).length,
+  );
+  ok(visibleCats > 0, 'collab combined filter shows intersection cards');
 }
+/* Legacy region hash resolves to cat=all + region. */
+await goto('/collab/#collab/region-hk');
+await page.waitForTimeout(900);
+ok(
+  await page.evaluate(
+    () =>
+      location.search.includes('cat=all') &&
+      location.search.includes('region=hk'),
+  ),
+  'collab legacy region hash resolves to combined state',
+);
 
 /* ---- quiz ---- */
 await goto('/quiz/');

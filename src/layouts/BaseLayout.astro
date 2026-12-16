@@ -117,7 +117,12 @@ const jsonLdText = (data: object) =>
     <meta property="og:type" content={og.type} />
     {!slim && <meta property="og:site_name" content={og.siteName} />}
     <meta property="og:title" content={og.title} />
-    <meta property="og:description" content={og.description} />
+    {
+      /* Slim pages omit og:description: scrapers fall back to the
+         meta description above, and repeating it in ~36k pages
+         cost several MB of dist. */
+      !slim && <meta property="og:description" content={og.description} />
+    }
     {!slim && <meta property="og:url" content={og.url} />}
     {!slim && <meta property="og:locale" content={og.locale} />}
     {
