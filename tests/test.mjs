@@ -344,7 +344,19 @@ for (const lang of LANGS) {
   );
   const block0 = JSON.parse(read('data/list/news/en/items/0.json'));
   ok(block0.length === newsManifest.blockSize, 'news item block size');
-  ok(block0[0].publishedAt && block0[0].date, 'news item publishedAt + display date');
+  ok(
+    /^\d{4}-\d{2}-\d{2}$/.test(block0[0].publishedAt) &&
+      !('date' in block0[0]) &&
+      'eventPeriod' in block0[0] &&
+      Array.isArray(block0[0].sources) &&
+      block0[0].sources.every((src) => 'publishedAt' in src),
+    'news shard item date model (publishedAt/eventPeriod/sources)',
+  );
+  ok(
+    newsManifest.labels.date?.published &&
+      newsManifest.labels.date?.period,
+    'news manifest carries shared date labels',
+  );
   const collabManifest = JSON.parse(read('data/list/collab/en/manifest.json'));
   const collabItems = JSON.parse(read('data/list/collab/en/items.json'));
   ok(collabItems.length === collabCount, 'collab items stored once');
@@ -388,12 +400,20 @@ for (const lang of LANGS) {
   const sw = read('sw.js');
   ok(sw.includes("VERSION = 'v3'"), 'service worker v3');
   ok(sw.includes('/_astro/') && sw.includes('/data/bookmarks/'), 'sw cache strategies');
-  /* Date rule: card/RSS/published_time use publishedAt (legacy
-     date), never an event period. */
+  /* Date model (docs/DATA.md): publishedAt is the earliest source
+     date; eventPeriod is separate; no legacy date field. */
   const record = JSON.parse(
     fs.readFileSync('data/news/eva-10005.json', 'utf8'),
   );
-  const publishedAt = record.publishedAt ?? record.date;
+  ok(!('date' in record), 'news record has no legacy date field');
+  ok(
+    ['confirmed', 'provisional', 'unconfirmed'].includes(
+      record.publishedStatus,
+    ) &&
+      record.sources.every((src) => 'publishedAt' in src),
+    'news record publishedStatus + per-source publishedAt',
+  );
+  const publishedAt = record.publishedAt;
   ok(
     detail.includes(`article:published_time" content="${publishedAt}"`) ||
       read(`news/${newsSlug}/index.html`).includes(
@@ -406,6 +426,28 @@ for (const lang of LANGS) {
       `<pubDate>${new Date(publishedAt + 'T00:00:00Z').toUTCString()}</pubDate>`,
     ),
     'archive feed pubDate is publishedAt',
+  );
+  /* A record with an event period shows both dates, separately
+     labelled, and the period never becomes the publish date. */
+  const withPeriod = collabItems.find(
+    (item) => item.eventPeriod?.start && item.publishedAt,
+  );
+  ok(Boolean(withPeriod), 'collab shard has eventPeriod records');
+  if (withPeriod) {
+    const collabDetail = read(`collab/${withPeriod.slug}/index.html`);
+    ok(
+      collabDetail.includes('class="dateline"') &&
+        collabDetail.includes(`datetime="${withPeriod.publishedAt}"`) &&
+        collabDetail.includes(
+          `datetime="${withPeriod.eventPeriod.start}"`,
+        ),
+      'collab detail dateline separates publishedAt and eventPeriod',
+    );
+  }
+  const zhDetail = read(`zh-Hant/news/${newsSlug}/index.html`);
+  ok(
+    zhDetail.includes('發佈日期') || zhDetail.includes('发布日期'),
+    'zh-Hant detail dateline label localised',
   );
 }
 

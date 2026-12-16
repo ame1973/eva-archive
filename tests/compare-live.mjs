@@ -110,64 +110,69 @@ const VIEWS = [
 ];
 const MOBILE_VIEWS = ['/', '/news/', '/collab/', '/quiz/', '/pilgrimage/'];
 
-/* Chromium does not read *_proxy env vars; pass them through so
-   the live site is reachable from proxied environments. */
-const proxyUrl = process.env.https_proxy ?? process.env.HTTPS_PROXY;
-const proxy = proxyUrl
-  ? (() => {
-      const u = new URL(proxyUrl);
-      return {
-        server: `${u.protocol}//${u.host}`,
-        username: decodeURIComponent(u.username) || undefined,
-        password: decodeURIComponent(u.password) || undefined,
-        bypass: '127.0.0.1,localhost',
-      };
-    })()
-  : undefined;
 const browser = await chromium.launch({
   executablePath: findChrome(),
   args: ['--no-sandbox', '--disable-dev-shm-usage'],
-  proxy,
 });
 
+/* Live HTML is fetched with Node fetch (honours *_proxy env vars,
+   which Chromium's CONNECT tunnel may not survive in proxied
+   environments) and parsed in Chromium via setContent with all
+   subresource requests aborted. That compares server-rendered
+   content/structure; layout is covered by the local screenshots
+   and interactive suite (same CSS source as live). */
+async function fetchHtml(base, urlPath) {
+  const response = await fetch(base + urlPath, {
+    signal: AbortSignal.timeout(45000),
+  });
+  return { status: response.status, html: await response.text() };
+}
+
 async function probe(base, urlPath, viewport) {
+  let fetched;
+  try {
+    fetched = await fetchHtml(base, urlPath);
+  } catch (error) {
+    return { status: 0, error: String(error).slice(0, 160) };
+  }
   const context = await browser.newContext({ viewport });
   const page = await context.newPage();
+  await page.route('**/*', (route) => route.abort());
   try {
-    const response = await page.goto(base + urlPath, {
-      waitUntil: 'domcontentloaded',
-      timeout: 45000,
-    });
-    await page.waitForTimeout(900);
+    await page.setContent(fetched.html, { waitUntil: 'domcontentloaded' });
     const data = await page.evaluate(() => {
       const text = (el) =>
         (el?.textContent ?? '').replace(/\s+/g, ' ').trim();
-      const visible = (sel) =>
-        [...document.querySelectorAll(sel)].filter(
-          (el) => el.offsetParent !== null || el.getClientRects().length,
-        ).length;
       return {
         title: document.title,
         h1: text(document.querySelector('h1')),
         headings: [...document.querySelectorAll('main h2')]
           .slice(0, 8)
           .map(text),
-        mainChars: text(document.querySelector('main')).length,
-        cards: visible(
+        /* Exclude scripts (live Next inlines JSON-LD in body,
+           Astro puts it in head) and hidden pools (live ships
+           hidden sidebar pools, Astro fetches them lazily). */
+        mainChars: (() => {
+          const main = document.querySelector('main')?.cloneNode(true);
+          if (!main) return 0;
+          main
+            .querySelectorAll('script,style,noscript,template,[hidden]')
+            .forEach((el) => el.remove());
+          return text(main).length;
+        })(),
+        cards: document.querySelectorAll(
           '.newscard,.collabcard,.card,.scene,.personcard,.codexcard',
-        ),
+        ).length,
+        datelines: document.querySelectorAll('.dateline').length,
         images: document.querySelectorAll('main img').length,
-        overflow:
-          document.documentElement.scrollWidth >
-          document.documentElement.clientWidth + 1,
         navGroups: [...document.querySelectorAll('.mainnav [data-group]')]
           .map(text)
           .join('|'),
       };
     });
-    return { status: response?.status() ?? 0, ...data };
+    return { status: fetched.status, ...data };
   } catch (error) {
-    return { status: 0, error: String(error).slice(0, 160) };
+    return { status: fetched.status, error: String(error).slice(0, 160) };
   } finally {
     await context.close();
   }
@@ -176,10 +181,10 @@ async function probe(base, urlPath, viewport) {
 let compared = 0;
 let diffs = 0;
 async function compare(urlPath, viewport, label) {
-  const [live, local] = [
-    await probe(LIVE, urlPath, viewport),
-    await probe(LOCAL, urlPath, viewport),
-  ];
+  const [live, local] = await Promise.all([
+    probe(LIVE, urlPath, viewport),
+    probe(LOCAL, urlPath, viewport),
+  ]);
   compared++;
   const problems = [];
   if (live.error || local.error) {
@@ -207,9 +212,10 @@ async function compare(urlPath, viewport, label) {
       problems.push(`cards live=${live.cards} local=${local.cards}`);
     if (live.navGroups !== local.navGroups)
       problems.push(`nav live="${live.navGroups}" local="${local.navGroups}"`);
-    if (local.overflow) problems.push('local horizontal overflow');
-    if (live.overflow && !local.overflow)
-      problems.push('live overflows, local does not');
+    if (live.datelines !== local.datelines)
+      problems.push(
+        `datelines live=${live.datelines} local=${local.datelines}`,
+      );
   }
   if (problems.length) {
     diffs++;
@@ -246,14 +252,17 @@ if (SHOTS) {
   for (const view of MOBILE_VIEWS) {
     const name = view === '/' ? 'home' : view.replaceAll('/', '');
     try {
-      await page.goto(LIVE + view, { waitUntil: 'domcontentloaded' });
-      await page.waitForTimeout(900);
-      await page.screenshot({
-        path: path.join(SHOTS, `live-${name}-desktop.png`),
+      await page.goto(LOCAL + view, {
+        waitUntil: 'domcontentloaded',
+        timeout: 20000,
       });
     } catch {
-      console.log(`live screenshot failed: ${view}`);
+      /* Map tiles etc. may stall domcontentloaded; shoot anyway. */
     }
+    await page.waitForTimeout(900);
+    await page.screenshot({
+      path: path.join(SHOTS, `local-${name}-desktop.png`),
+    });
   }
   await context.close();
 }
