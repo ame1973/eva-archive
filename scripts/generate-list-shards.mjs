@@ -5,8 +5,7 @@
  *
  *   public/data/list/news/<lang>/<category>-<region>/<page>.json
  *   public/data/list/news/<lang>/manifest.json
- *   public/data/list/collab/<lang>/cat-<category>/<batch>.json
- *   public/data/list/collab/<lang>/region-<region>/<batch>.json
+ *   public/data/list/collab/<lang>/<category>-<region>/<batch>.json
  *   public/data/list/collab/<lang>/manifest.json
  *
  * The list pages themselves server-render only their first page /
@@ -246,9 +245,10 @@ for (const [li, lang] of LANGS.entries()) {
     jump,
   });
 
-  /* Collab: one shard set per category, one per region. */
-  const categories = {};
-  const regions = {};
+  /* Collab: one shard set per category x region filter (the two
+     filter groups combine, like news; 'all' on either side means
+     no restriction on that side). */
+  const collabFilters = {};
   const collabJump = {};
   const writeCollabSet = (key, list) => {
     const batches = chunks(list, COLLAB_BATCH);
@@ -264,30 +264,34 @@ for (const [li, lang] of LANGS.entries()) {
     });
     return list.length;
   };
-  for (const cat of COLLAB_CATEGORIES) {
-    const list = collab.filter((r) => r.category === cat);
-    categories[cat] = writeCollabSet(`cat-${cat}`, list);
-    list.forEach((r, i) => {
-      if (r.searchIdx != null) {
-        collabJump[r.searchIdx] = {
-          key: `cat-${cat}`,
-          batch: Math.floor(i / COLLAB_BATCH) + 1,
-          id: r.id,
-        };
+  for (const cat of ['all', ...COLLAB_CATEGORIES]) {
+    for (const region of REGIONS) {
+      const list = collab.filter(
+        (r) =>
+          (cat === 'all' || r.category === cat) &&
+          (region === 'all' || r.regions.includes(region)),
+      );
+      const key = `${cat}-${region}`;
+      collabFilters[key] = writeCollabSet(key, list);
+      /* Search-jump map: position within the record's own
+         category, unfiltered by region. */
+      if (cat !== 'all' && region === 'all') {
+        list.forEach((r, i) => {
+          if (r.searchIdx != null) {
+            collabJump[r.searchIdx] = {
+              key,
+              batch: Math.floor(i / COLLAB_BATCH) + 1,
+              id: r.id,
+            };
+          }
+        });
       }
-    });
-  }
-  for (const region of REGIONS.filter((g) => g !== 'all')) {
-    regions[region] = writeCollabSet(
-      `region-${region}`,
-      collab.filter((r) => r.regions.includes(region)),
-    );
+    }
   }
   writeJson(path.join(outRoot, 'collab', lang, 'manifest.json'), {
     batchSize: COLLAB_BATCH,
     total: collab.length,
-    categories,
-    regions,
+    filters: collabFilters,
     jump: collabJump,
   });
 }
