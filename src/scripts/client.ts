@@ -172,7 +172,9 @@ eva.navigate = navigate;
 /* Shell buttons (brand, groups, subnav, breadcrumb, footer). */
 document.addEventListener('click', (e) => {
   const target = e.target as Element;
-  const groupBtn = target.closest?.('button[data-group]');
+  /* Only shell nav group buttons: in-page .seg switches reuse
+     data-group for their panel group (e.g. collab categories). */
+  const groupBtn = target.closest?.('.mainnav button[data-group]');
   if (groupBtn) {
     const g = groupBtn.getAttribute('data-group') ?? 'home';
     if (GROUP_OF[shellView] === g) {
