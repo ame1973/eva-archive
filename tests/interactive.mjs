@@ -525,11 +525,20 @@ await page.keyboard.press('Escape');
 await goto('/news/eva-28373/');
 await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
 const lbScope = await page.evaluate(() => ({
-  detail: [...document.querySelectorAll('.detailcard img')]
+  /* Gallery = cover first + additional images; the top cover
+     duplicates gallery image 1 and is not cycled twice. */
+  detail: [...document.querySelectorAll('.detailcard .newsgallery img')]
     .filter((im) => im.getClientRects().length > 0)
     .map((im) => im.getAttribute('src')),
+  cover: document
+    .querySelector('.detailcard [data-lb-cover]')
+    ?.getAttribute('src'),
   side: document.querySelectorAll('.detailside img').length,
 }));
+ok(
+  lbScope.cover === lbScope.detail[0],
+  'detail cover is the first gallery image',
+);
 ok(
   lbScope.detail.length >= 2 && lbScope.side > 0,
   `detail gallery + sidebar thumbs present (${lbScope.detail.length} + ${lbScope.side})`,
@@ -558,7 +567,7 @@ for (let i = 0; i < lbScope.detail.length; i++) {
 ok(
   JSON.stringify([...cycled].sort()) ===
     JSON.stringify([...lbScope.detail].sort()),
-  'lightbox cycles through exactly the detail images',
+  'lightbox cycles through exactly the gallery images',
 );
 await page.keyboard.press('Escape');
 await page.waitForTimeout(200);
