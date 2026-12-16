@@ -118,6 +118,23 @@ export function conciseJsonLd(data: object): object {
   return out;
 }
 
+
+/**
+ * Detail sidebar is discovery content, identical in structure on
+ * every page of a section: shipping its ~4.4KB of picks in each
+ * of ~35k detail pages cost ~152MB of dist. Slim pages carry an
+ * empty placeholder; the runtime builds the same blocks from the
+ * /data/side/<lang>/<section>.json pools (latest news in date
+ * order, random blocks shuffled per visit, as before). No-JS
+ * readers keep the card, related cross-links and sources.
+ */
+export function stripSidebar(html: string, section: string): string {
+  return html.replace(
+    /<aside class="detailside" aria-label="([^"]*)">[\s\S]*?<\/aside>/,
+    `<aside class="detailside" data-side-lazy="${section}" aria-label="$1"></aside>`,
+  );
+}
+
 export function renderView(view: string, lang: Lang): RenderedPage | null {
   const page = getPage(view, lang);
   if (!page) return null;
@@ -140,7 +157,7 @@ export function renderDetail(
   return {
     runtimeView: section === 'people' ? 'codex' : section,
     shellView: section,
-    html: slimHtml(detailPageHtml(item, lang)),
+    html: slimHtml(stripSidebar(detailPageHtml(item, lang), section)),
     metadata: detailMetadata(item, lang) as unknown as EvaMetadata,
     jsonLd: [conciseJsonLd(detailJsonLd(item, lang))],
     slim: true,

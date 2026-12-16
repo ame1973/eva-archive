@@ -220,10 +220,18 @@ for (const lang of LANGS) {
 ok(detail.includes('property="og:type" content="article"'), 'news detail og:type article');
 ok(detail.includes('article:published_time'), 'news detail published_time');
 ok(!detail.includes('data-detail-'), 'news detail data-detail attrs stripped');
-ok(detail.includes('class="detailside"'), 'news detail sidebar');
 ok(
-  (detail.match(/class="sideitem"/g) ?? []).length === 9,
-  'news detail sidebar renders visible picks only (5 latest + 4 random)',
+  detail.includes('class="detailside" data-side-lazy="news"'),
+  'news detail lazy sidebar placeholder',
+);
+ok(
+  !(detail.match(/class="sideitem"/g) ?? []).length,
+  'news detail sidebar picks not server-rendered (pool-built)',
+);
+ok(exists('data/side/en/news.json'), 'side pool news en');
+ok(
+  JSON.parse(read('data/side/en/news.json')).length <= 6,
+  'side pool news is latest-only, not every record',
 );
 ok(exists('data/side/en/collab.json'), 'side pool collab en');
 ok(exists('data/side/zh-Hant/scenes.json'), 'side pool scenes zh-Hant');

@@ -259,6 +259,22 @@ function shuffleSideList(list: HTMLElement): void {
   });
 }
 
+function sideItemClientHtml(item: SidePoolItem): string {
+  return (
+    '<a class="sideitem" href="' + escAttr(item.href) + '">' +
+    (item.img
+      ? '<img class="sidethumbimg" src="' + escAttr(item.img) +
+        '" alt="" loading="lazy" decoding="async">'
+      : '<span class="sidethumbimg sidethumbempty" aria-hidden="true">EVA</span>') +
+    '<span class="sidetext"><span class="sidetitle">' +
+    esc(item.title) + '</span>' +
+    (item.meta
+      ? '<span class="sidemeta">' + esc(item.meta) + '</span>'
+      : '') +
+    '</span></a>'
+  );
+}
+
 function renderSidePicks(list: HTMLElement, pool: SidePoolItem[]): void {
   const show = Number(list.getAttribute('data-show')) || 4;
   const candidates = pool.filter((item) => item.href !== location.pathname);
@@ -268,22 +284,17 @@ function renderSidePicks(list: HTMLElement, pool: SidePoolItem[]): void {
   }
   const picks = candidates.slice(0, show);
   if (!picks.length) return;
-  list.innerHTML = picks
-    .map(
-      (item) =>
-        '<a class="sideitem" href="' + escAttr(item.href) + '">' +
-        (item.img
-          ? '<img class="sidethumbimg" src="' + escAttr(item.img) +
-            '" alt="" loading="lazy" decoding="async">'
-          : '<span class="sidethumbimg sidethumbempty" aria-hidden="true">EVA</span>') +
-        '<span class="sidetext"><span class="sidetitle">' +
-        esc(item.title) + '</span>' +
-        (item.meta
-          ? '<span class="sidemeta">' + esc(item.meta) + '</span>'
-          : '') +
-        '</span></a>',
-    )
-    .join('');
+  list.innerHTML = picks.map(sideItemClientHtml).join('');
+}
+
+/* Latest-first block (news): pool order is date-descending. */
+function renderLatestPicks(list: HTMLElement, pool: SidePoolItem[]): void {
+  const show = Number(list.getAttribute('data-show')) || 4;
+  const picks = pool
+    .filter((item) => item.href !== location.pathname)
+    .slice(0, show);
+  if (!picks.length) return;
+  list.innerHTML = picks.map(sideItemClientHtml).join('');
 }
 
 function refreshSideList(list: HTMLElement): void {
@@ -299,7 +310,86 @@ function refreshSideList(list: HTMLElement): void {
     .catch(() => shuffleSideList(list));
 }
 
+interface SideLabels {
+  related: string;
+  latest: string;
+  random: string;
+  shuffle: string;
+  viewAll: string;
+  sections: Record<string, string>;
+}
+
+/* Slim detail pages carry an empty sidebar placeholder instead of
+   server-rendered picks (see stripSidebar in src/lib/routes.ts).
+   Build the same blocks lib/details.ts renders for the Next
+   build — own section first (latest for news, random otherwise),
+   latest news, then random collaborations (random scenes on
+   collaboration pages) — from the section pools. Labels come
+   from the per-language shell asset. */
+function buildLazySidebar(aside: HTMLElement): void {
+  const section = aside.getAttribute('data-side-lazy') ?? 'news';
+  const labels = (
+    window as unknown as { __evaShell?: { side: SideLabels } }
+  ).__evaShell?.side;
+  if (!labels) return;
+  const blocks: { section: string; show: number; random: boolean }[] =
+    section === 'news'
+      ? [{ section: 'news', show: 5, random: false }]
+      : [
+          { section, show: 5, random: true },
+          { section: 'news', show: 4, random: false },
+        ];
+  blocks.push({
+    section: section === 'collab' ? 'scenes' : 'collab',
+    show: 4,
+    random: true,
+  });
+  aside.innerHTML = blocks
+    .map(
+      (block) =>
+        '<div class="sideblock"><div class="sidehead"><h2>' +
+        esc(labels.sections[block.section] ?? block.section) +
+        '</h2><span class="sidetag">' +
+        esc(block.random ? labels.random : labels.latest) +
+        '</span>' +
+        (block.random
+          ? '<button type="button" class="sideshuffle" data-side-shuffle>↻ ' +
+            esc(labels.shuffle) +
+            '</button>'
+          : '') +
+        '</div><div class="sidelist"' +
+        (block.random
+          ? ' data-side-random data-side-section="' + block.section +
+            '" data-show="' + block.show + '"'
+          : ' data-side-latest data-side-section="' + block.section +
+            '" data-show="' + block.show + '"') +
+        '></div><a class="sidemore" href="' +
+        escAttr(localizedPath('/' + block.section + '/', eva.lang)) +
+        '">' +
+        esc(labels.viewAll) +
+        ' ›</a></div>',
+    )
+    .join('');
+  aside
+    .querySelectorAll<HTMLElement>('[data-side-latest]')
+    .forEach((list) => {
+      const poolSection = list.getAttribute('data-side-section');
+      if (!poolSection) return;
+      void ensureSidePool(poolSection)
+        .then((pool) => {
+          if (list.isConnected) renderLatestPicks(list, pool);
+        })
+        .catch(() => {
+          /* Pool unavailable: leave the block empty rather than
+             breaking the page; the card itself is unaffected. */
+        });
+    });
+}
+
 function initDetailSidebar(disposers: (() => void)[]): void {
+  document
+    .querySelectorAll<HTMLElement>('[data-side-lazy]')
+    .forEach((aside) => buildLazySidebar(aside));
   document
     .querySelectorAll<HTMLElement>('[data-side-random]')
     .forEach((list) => refreshSideList(list));

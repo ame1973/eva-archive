@@ -3,11 +3,15 @@ import { sidePoolItems, type DetailSection } from '../../../../../lib/details';
 import { LANGS, type Lang } from '../../../../../lib/locale';
 
 /**
- * Detail-sidebar random pool (/data/side/<lang>/<section>.json),
- * fetched by the runtime to shuffle fresh picks into the sidebar.
- * News is excluded: its sidebar block is latest-first, never random.
+ * Detail-sidebar pool (/data/side/<lang>/<section>.json), fetched
+ * by the runtime to build the lazy sidebar on slim detail pages:
+ * random blocks shuffle fresh picks from the full section pool;
+ * the news block is latest-first, so its pool is only the newest
+ * few items (enough to fill the block after excluding the
+ * current page), not every news record.
  */
 const SECTIONS: DetailSection[] = [
+  'news',
   'codex',
   'impact',
   'collab',
@@ -21,10 +25,9 @@ export const getStaticPaths: GetStaticPaths = () =>
   );
 
 export const GET: APIRoute = ({ params }) => {
-  const items = sidePoolItems(
-    params.section as DetailSection,
-    params.lang as Lang,
-  );
+  const section = params.section as DetailSection;
+  const pool = sidePoolItems(section, params.lang as Lang);
+  const items = section === 'news' ? pool.slice(0, 6) : pool;
   return new Response(JSON.stringify(items) + '\n', {
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
   });
