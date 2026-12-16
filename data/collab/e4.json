@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://natalie.mu/comic/news/582813",
-   "label": "natalie.mu "
+   "label": "natalie.mu",
+   "publishedAt": null
   },
   {
    "href": "https://eva-x-expo.exhibit.jp/",
-   "label": "EVANGELION CROSSING EXPO 公式 "
+   "label": "EVANGELION CROSSING EXPO 公式",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Evangelion Crossing Expo, exposition itinérante (2022–2024) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2024-09-13",
+  "end": "2024-10-22"
+ }
 }

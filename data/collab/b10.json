@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "http://www.post.japanpost.jp/kitte_hagaki/stamp/tokusyu/2006/h190223_t.html",
-   "label": "www.post.japanpost.jp "
+   "label": "www.post.japanpost.jp",
+   "publishedAt": "2007-02-23"
   },
   {
    "href": "https://natalie.mu/comic/news/614612",
-   "label": "コミックナタリー "
+   "label": "コミックナタリー",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Timbres EVA de Japan Post, de 2007 au coffret doré du 30e anniversaire (2007/2025) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2007-02-23",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2007",
+  "end": "2025"
+ }
 }

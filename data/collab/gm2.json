@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://srw.wiki.cre.jp/wiki/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%A4%A7%E6%88%A6F",
-   "label": "srw.wiki.cre.jp "
+   "label": "srw.wiki.cre.jp",
+   "publishedAt": null
   },
   {
    "href": "https://www.suparobo.jp/srw_lineup",
-   "label": "超級機器人大戰 公式 "
+   "label": "超級機器人大戰 公式",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "EVA rejoint Super Robot Wars F (1997) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "1997",
+  "end": null
+ }
 }

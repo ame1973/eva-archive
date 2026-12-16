@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000172.000084968.html",
-   "label": "Level Infinite 公式新聞稿 "
+   "label": "Level Infinite 公式新聞稿",
+   "publishedAt": null
   },
   {
    "href": "https://www.gamedeveloper.com/press-release/tower-of-fantasy-confirms-evangelion-collab-evangelion-fantasy-to-land-on-aida-on-march-12",
-   "label": "Game Developer "
+   "label": "Game Developer",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Visuel clé Tower of Fantasy × EVA : Asuka et l'Unité-02"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2024",
+  "end": null
+ }
 }

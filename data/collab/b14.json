@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://natalie.mu/comic/news/146863",
-   "label": "natalie.mu "
+   "label": "natalie.mu",
+   "publishedAt": null
   },
   {
    "href": "https://gigazine.net/amp/20150512-schick-eva-shave-impact-goods/",
-   "label": "gigazine.net "
+   "label": "gigazine.net",
+   "publishedAt": "2015-05-12"
   },
   {
    "href": "https://www.animenewsnetwork.com/interest/2013-04-24/evangelion-gendo-interviewed-in-schick-razor-campaign",
-   "label": "Anime News Network "
+   "label": "Anime News Network",
+   "publishedAt": "2013-04-24"
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Campagne rasoirs Schick Shave Impact (2012–2020) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2013-04-24",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2012",
+  "end": "2020"
+ }
 }

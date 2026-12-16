@@ -22,15 +22,18 @@
  "sources": [
   {
    "href": "https://www.evastore.jp/shop/pages/evangelionstore20th_timeline.aspx",
-   "label": "EVANGELION STORE "
+   "label": "EVANGELION STORE",
+   "publishedAt": null
   },
   {
    "href": "https://www.eva-info.jp/2899",
-   "label": "EVA INFO JP "
+   "label": "EVA INFO JP",
+   "publishedAt": "2017-06-09"
   },
   {
    "href": "https://www.evastore.jp/shop/pages/store.aspx",
-   "label": "EVANGELION STORE "
+   "label": "EVANGELION STORE",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -85,5 +88,11 @@
    "Réseau Evangelion Store et tournée mondiale (2005–2017) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2017-06-09",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2005",
+  "end": "2017"
+ }
 }

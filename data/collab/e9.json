@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://www.khara.co.jp/history-en/",
-   "label": "www.khara.co.jp "
+   "label": "www.khara.co.jp",
+   "publishedAt": null
   },
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000001.000022124.html",
-   "label": "khara／PR TIMES "
+   "label": "khara／PR TIMES",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Exposition des 10 ans de khara (2016) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2016-11-23",
+  "end": "2016-11-30"
+ }
 }

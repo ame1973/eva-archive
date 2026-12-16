@@ -13,15 +13,18 @@
  "sources": [
   {
    "href": "https://www.odakyu.jp/news/o5oaa1000001ny07-att/o5oaa1000001ny0e.pdf",
-   "label": "www.odakyu.jp "
+   "label": "www.odakyu.jp",
+   "publishedAt": null
   },
   {
    "href": "https://game.watch.impress.co.jp/docs/news/1228478.html",
-   "label": "game.watch.impress.co.jp "
+   "label": "game.watch.impress.co.jp",
+   "publishedAt": null
   },
   {
    "href": "https://www.odakyu.jp/news/o5oaa1000001mrxl-att/o5oaa1000001mrxs.pdf",
-   "label": "小田急電鐵 "
+   "label": "小田急電鐵",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -76,5 +79,11 @@
    "Evangelion × Hakone 2020 : Meet Evangelion in Hakone (2020) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2020-01-10",
+  "end": "2020-06-30"
+ }
 }
