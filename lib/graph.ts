@@ -5,8 +5,9 @@
  * character, on a backing plate. Layout is concentric rings around
  * Shinji: main cast on the inner ring, supporting cast on the outer
  * ring, evenly spaced by affinity sector, over faint guide ellipses.
- * Non-spoke edges curve toward the centre so chords stay separable;
- * unselected edges fade right back.
+ * Four faint sector wedges group the cast (SEELE/NERV, pilots and
+ * classmates, WILLE, adults and the apartment). Non-spoke edges curve
+ * toward the centre; only the selected character's edges are drawn.
  * Interactive: drag background to pan, pinch / ctrl-wheel / buttons /
  * double-click to zoom, drag a node to rearrange it (edges follow),
  * toggle between all characters and the main cast. Selecting a name
@@ -60,9 +61,18 @@ const NODES: Record<string, GraphNode> = {
 
 /* Ring geometry per mode: centre + [rx, ry] for rings 0/1/2. */
 const LAYOUT = {
-  w: { cx: 540, cy: 420, rings: [[0, 0], [265, 210], [435, 350]] },
+  w: { cx: 540, cy: 430, rings: [[0, 0], [248, 200], [422, 360]] },
   n: { cx: 320, cy: 490, rings: [[0, 0], [180, 235], [260, 395]] },
 } as const;
+
+/* Sector wedges behind the rings: [label key, from angle, to angle,
+   label angle, colour]. Angles match the node placement sectors. */
+const SECTORS: Array<[string, number, number, number, string]> = [
+  ['gr.secNerv', -165, -35, -104, '#ff8c1a'],
+  ['gr.secPilots', -35, 55, -18, '#4da3ff'],
+  ['gr.secWille', 55, 145, 88, '#7dd87d'],
+  ['gr.secAdults', 145, 195, 157, '#c792ea'],
+];
 
 function nodePos(id: string, mode: 'w' | 'n'): [number, number] {
   const n = NODES[id];
@@ -393,7 +403,7 @@ export function initGraph(): () => void {
       /* Spokes from the centre stay straight; chords bow toward the
          centre so overlapping lines separate instead of stacking. */
       const spoke = ed.a === 'shinji' || ed.b === 'shinji';
-      const pull = spoke ? 0 : 0.22;
+      const pull = spoke ? 0 : 0.38;
       const cxp = (ax + bx) / 2 + (W / 2 - (ax + bx) / 2) * pull;
       const cyp = (ay + by) / 2 + (H / 2 - (ay + by) / 2) * pull;
       ed.lineEl.setAttribute(
@@ -449,6 +459,36 @@ export function initGraph(): () => void {
     const labelsLayer = document.createElementNS(NS, 'g');
     labelsLayer.setAttribute('class', 'glayer-labels');
     const L = LAYOUT[graphMode!];
+    /* Sector wedges first, then guide ellipses, then edges. */
+    const wedgeRx = L.rings[2][0] + 30;
+    const wedgeRy = L.rings[2][1] + 32;
+    SECTORS.forEach(([key, a1, a2, labelAngle, color]) => {
+      const pt = (deg: number, rx: number, ry: number): [number, number] => [
+        L.cx + rx * Math.cos((deg * Math.PI) / 180),
+        L.cy + ry * Math.sin((deg * Math.PI) / 180),
+      ];
+      const [x1, y1] = pt(a1, wedgeRx, wedgeRy);
+      const [x2, y2] = pt(a2, wedgeRx, wedgeRy);
+      const wedge = document.createElementNS(NS, 'path');
+      wedge.setAttribute('class', 'gsector');
+      wedge.setAttribute(
+        'd',
+        'M ' + L.cx + ' ' + L.cy +
+          ' L ' + x1 + ' ' + y1 +
+          ' A ' + wedgeRx + ' ' + wedgeRy + ' 0 0 1 ' + x2 + ' ' + y2 + ' Z',
+      );
+      wedge.setAttribute('fill', color);
+      wedge.setAttribute('stroke', color);
+      viewport!.appendChild(wedge);
+      const [lx, ly] = pt(labelAngle, wedgeRx - 88, wedgeRy - 78);
+      const label = document.createElementNS(NS, 'text');
+      label.setAttribute('class', 'gseclab');
+      label.setAttribute('x', String(lx));
+      label.setAttribute('y', String(ly));
+      label.setAttribute('fill', color);
+      label.textContent = t(key);
+      viewport!.appendChild(label);
+    });
     [1, 2].forEach((ring) => {
       const guide = document.createElementNS(NS, 'ellipse');
       guide.setAttribute('class', 'gring');
