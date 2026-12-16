@@ -5,6 +5,10 @@
  *  - publishedAt: when the source message itself was published.
  *    With several sources this is the EARLIEST source date, and it
  *    is the date cards display and lists sort by.
+ *  - releaseAt: the single-day release date of goods / a product
+ *    (發售日期), shown separately. Period-shaped sales and events
+ *    keep using eventPeriod instead; the two may coexist but must
+ *    not express the same day twice.
  *  - eventPeriod: when the event / sale / exhibition itself runs,
  *    shown separately and labelled as the event period.
  * Dates may be partial (YYYY or YYYY-MM) when only that precision
@@ -31,6 +35,10 @@ export interface DateMeta {
    *  provisional = earliest known, an undated source may be
    *  earlier; unconfirmed = no source date known. */
   publishedStatus?: PublishedStatus;
+  /** Single-day release date (full YYYY-MM-DD) for goods, when
+   *  confirmed; absent/null otherwise. Never a period — that is
+   *  eventPeriod. */
+  releaseAt?: string | null;
   eventPeriod?: EventPeriod | null;
   sources?: SourceRef[];
 }
@@ -71,11 +79,12 @@ function esc(x: unknown): string {
 }
 
 /**
- * Card/detail date line: published date first (earliest source),
- * event period second and separately labelled. Label text is
- * localised via data-i18n keys (date.published / date.period /
- * date.unconfirmed in data/i18n/impact.json); the English fallback
- * text renders before localisation.
+ * Card/detail date line, in order: published date (earliest
+ * source), release date when present, then event period — each
+ * separately labelled. Label text is localised via data-i18n keys
+ * (date.published / date.release / date.period / date.unconfirmed
+ * in data/i18n/impact.json); the English fallback text renders
+ * before localisation.
  */
 export function dateLineHtml(meta: DateMeta): string {
   const published = meta.publishedAt ?? earliestSourceDate(meta.sources);
@@ -90,6 +99,12 @@ export function dateLineHtml(meta: DateMeta): string {
         : `<span data-i18n="date.unconfirmed">Unconfirmed</span>`) +
       `</span>`,
   ];
+  if (meta.releaseAt) {
+    parts.push(
+      `<span class="dateitem"><span class="klabel"><span data-i18n="date.release">Release date</span></span> ` +
+        `<time datetime="${esc(meta.releaseAt)}">${esc(meta.releaseAt)}</time></span>`,
+    );
+  }
   if (period) {
     parts.push(
       `<span class="dateitem"><span class="klabel"><span data-i18n="date.period">Event period</span></span> ` +

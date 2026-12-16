@@ -308,11 +308,13 @@ interface NewsShardItem {
   source: string;
   date: string;
   publishedAt: string;
+  releaseAt?: string | null;
   eventPeriod: { start: string; end?: string | null } | null;
   sources: { href: string; label: string; publishedAt: string | null }[];
   publishedLabel: string;
   publishedStatus: string;
   provisionalLabel: string;
+  releaseLabel?: string;
   periodLabel: string;
   dateUnconfirmedLabel: string;
   title: string;
@@ -352,10 +354,12 @@ interface CollabShardItem {
   images: { src: string; strip: number; alt: string }[];
   sources: { href: string; label: string; publishedAt: string | null }[];
   publishedAt: string | null;
+  releaseAt?: string | null;
   eventPeriod: { start: string; end?: string | null } | null;
   publishedLabel: string;
   publishedStatus: string;
   provisionalLabel: string;
+  releaseLabel?: string;
   periodLabel: string;
   dateUnconfirmedLabel: string;
   regionLabels: string[];
@@ -537,13 +541,16 @@ function renderPager(): void {
 }
 
 /* Client twin of dateLineHtml in lib/dates.ts: published date
- * (earliest source) first, event period separately labelled. */
+ * (earliest source) first, release date when present, then event
+ * period — each separately labelled. */
 function dateLineClientHtml(item: {
   publishedAt: string | null;
+  releaseAt?: string | null;
   eventPeriod: { start: string; end?: string | null } | null;
   publishedLabel: string;
   publishedStatus: string;
   provisionalLabel: string;
+  releaseLabel?: string;
   periodLabel: string;
   dateUnconfirmedLabel: string;
 }): string {
@@ -561,6 +568,9 @@ function dateLineClientHtml(item: {
           : '')
       : esc(item.dateUnconfirmedLabel)) +
     `</span>` +
+    (item.releaseAt
+      ? `<span class="dateitem"><span class="klabel">${esc(item.releaseLabel ?? 'Release date')}</span> <time datetime="${escAttr(item.releaseAt)}">${esc(item.releaseAt)}</time></span>`
+      : '') +
     (period
       ? `<span class="dateitem"><span class="klabel">${esc(item.periodLabel)}</span> <time datetime="${escAttr(item.eventPeriod!.start)}">${esc(period)}</time></span>`
       : '') +

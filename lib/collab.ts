@@ -9,9 +9,10 @@ import { dateLineHtml, type EventPeriod, type PublishedStatus, type SourceRef } 
  * news (data/news + lib/news.ts). Adding a collaboration = add one
  * such file only (fields: id, category, order, regions, search,
  * searchIdx, unconfirmed, titleFallback, images, sources,
- * publishedAt, eventPeriod — publishedAt is the earliest source
- * publication date shown on cards, eventPeriod the collaboration
- * period shown separately, never conflated (lib/dates.ts);
+ * publishedAt, releaseAt?, eventPeriod — publishedAt is the
+ * earliest source publication date shown on cards, releaseAt the
+ * single-day release date and eventPeriod the collaboration
+ * period, each shown separately, never conflated (lib/dates.ts);
  * i18n{t,o,s,p,alt,alt2?}; s = short list description, p = article-
  * form detail text, o = related brand/organisation). Cards and
  * im.<id>.* dictionary strings are derived at build time.
@@ -41,6 +42,9 @@ export interface CollabRecord {
   /** Earliest source publication date; null = unconfirmed. */
   publishedAt: string | null;
   publishedStatus: PublishedStatus;
+  /** Single-day release date (YYYY-MM-DD), when confirmed;
+   *  absent/null otherwise. */
+  releaseAt?: string | null;
   /** Collaboration period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;
   /** One legacy card carries an extra closing tag; preserved so
