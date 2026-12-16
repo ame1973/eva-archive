@@ -379,6 +379,14 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .musicnav a{display:inline-flex;align-items:center;min-height:38px;padding:6px 14px;border:1px solid var(--acc-dim);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(13px*var(--fscale,1));letter-spacing:.06em;text-decoration:none;clip-path:var(--cut-sm)}
 .musicnav a:hover,.musicnav a:focus-visible{background:var(--acc);color:#000}
 .discfilters{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}
+/* Multi-group filters (news/collab category x region, quiz
+   category x difficulty, scenes person x episode): a small
+   heading over each group so the groups read as separate axes
+   that combine, not one long row of buttons. */
+.filterlabel+.seg{margin-top:6px}
+#view-news .filterlabel,#view-collab .filterlabel,#view-quiz .filterlabel{padding-top:0;margin-top:16px}
+#view-news .seg-region,#view-collab .seg-region{margin-top:6px;margin-bottom:14px}
+.results .searchchips .searchfilterlabel{margin:0 2px 0 0}
 .discfilters .seg{margin:6px 0}
 .filtergroup{display:flex;align-items:flex-start;gap:12px}
 .filterlabel{flex:0 0 108px;white-space:nowrap;padding-top:14px;font-family:var(--mono);color:var(--amber);letter-spacing:.08em;font-size:calc(12.5px*var(--fscale,1))}

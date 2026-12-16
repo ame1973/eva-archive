@@ -258,34 +258,34 @@ for (const [li, lang] of LANGS.entries()) {
     },
   });
 
-  /* Collab: one items file per language (the whole archive is
-     ~160 records); the manifest maps category/region to positions. */
+  /* Collab: items once per language; the manifest maps every
+     combined category x region filter ('all' = unrestricted on
+     that side) to ordered item positions, so the AND filter
+     does not duplicate records per combination. */
   writeJson(
     path.join(outRoot, 'collab', lang, 'items.json'),
     collab.map((r) => collabItem(r, li)),
   );
   shardFiles++;
-  const positions = (match) =>
-    collab.flatMap((r, pos) => (match(r) ? [pos] : []));
-  const categories = Object.fromEntries(
-    COLLAB_CATEGORIES.map((cat) => [
-      cat,
-      positions((r) => r.category === cat),
-    ]),
-  );
-  const regions = Object.fromEntries(
-    REGIONS.filter((g) => g !== 'all').map((region) => [
-      region,
-      positions((r) => r.regions.includes(region)),
-    ]),
-  );
+  const collabFilters = {};
+  for (const cat of ['all', ...COLLAB_CATEGORIES]) {
+    for (const region of REGIONS) {
+      collabFilters[`${cat}-${region}`] = collab.flatMap((r, pos) =>
+        (cat === 'all' || r.category === cat) &&
+        (region === 'all' || r.regions.includes(region))
+          ? [pos]
+          : [],
+      );
+    }
+  }
   const collabJump = {};
   collab.forEach((r) => {
     if (r.searchIdx != null) {
-      const inCat = categories[r.category];
+      const inCat = collabFilters[`${r.category}-all`];
       collabJump[r.searchIdx] = {
-        key: `cat-${r.category}`,
-        batch: Math.floor(inCat.indexOf(collab.indexOf(r)) / COLLAB_BATCH) + 1,
+        key: `${r.category}-all`,
+        batch:
+          Math.floor(inCat.indexOf(collab.indexOf(r)) / COLLAB_BATCH) + 1,
         id: r.id,
       };
     }
@@ -293,8 +293,7 @@ for (const [li, lang] of LANGS.entries()) {
   writeJson(path.join(outRoot, 'collab', lang, 'manifest.json'), {
     batchSize: COLLAB_BATCH,
     total: collab.length,
-    categories,
-    regions,
+    filters: collabFilters,
     jump: collabJump,
     labels: {
       org: label('im.org', li),
