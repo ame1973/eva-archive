@@ -1,0 +1,942 @@
+/**
+ * Vanilla-JS shell behaviour + per-page runtime wiring.
+ *
+ * This is the Astro counterpart of components/SiteShell.tsx and
+ * components/PageRuntime.tsx: the shell markup is server-rendered in
+ * the URL's language (src/components/SiteShell.astro), so language
+ * switching and view navigation are full-page navigations to the
+ * equivalent URL instead of React state changes. Everything else is
+ * ported as-is: nav/subnav/breadcrumb, sharded search, spoiler
+ * toggle, font size, bookmark badge, mobile tools panel, lightbox,
+ * back-to-top, report modal (lib/report.ts), and the per-page
+ * runtime (lib/page-runtime.ts) with the same eva-nav / eva-jump /
+ * scroll-position sessionStorage semantics. localStorage keys are
+ * unchanged (eva-lang, eva-font-size, eva-bookmarks-v1,
+ * eva-reports-v1).
+ */
+import {
+  eva,
+  readScrollPos,
+  reducedMotion,
+  requestJump,
+  saveScrollPos,
+  t,
+  takePendingJump,
+  type NavigateOptions,
+} from '../../lib/eva';
+import { isLang, langIndex, type Lang } from '../../lib/i18n';
+import {
+  localizedPath,
+  pathInLang,
+  splitLocalePath,
+} from '../../lib/locale';
+import {
+  GROUPS,
+  GROUP_LABEL,
+  GROUP_OF,
+  VIEWS,
+  viewPath,
+} from '../../lib/navigation';
+import { bookmarkCount, initPageRuntime } from '../../lib/page-runtime';
+import { initReport } from '../../lib/report';
+import { CATKEY, HOT_KEYWORDS, NEWS_CATKEY, SEARCH_STR } from '../lib/shell';
+
+const main = document.getElementById('main');
+const view = main?.getAttribute('data-view') ?? 'home';
+const shellView = main?.getAttribute('data-shell-view') ?? view;
+const newsPageAttr = main?.getAttribute('data-news-page');
+const newsPage = newsPageAttr ? Number(newsPageAttr) : undefined;
+const lang = (document.documentElement.getAttribute('data-lang') ??
+  'en') as Lang;
+
+eva.lang = lang;
+eva.view = view;
+
+/* ---------------- navigation (full-page) ---------------- */
+
+function navigate(
+  target: string,
+  targetSub?: string | null,
+  opts: NavigateOptions = {},
+): void {
+  let dest = target;
+  let destSub = targetSub ?? null;
+  if (dest === 'timeline') {
+    dest = 'behind';
+    destSub = destSub || 'behind-timeline';
+  }
+  if (!VIEWS.includes(dest)) dest = 'home';
+  const atListing = splitLocalePath(location.pathname).path === viewPath(dest);
+  if (dest === shellView && atListing) {
+    if (destSub) {
+      eva.activateSub?.(destSub);
+      const h = '#' + dest + '/' + destSub;
+      if (location.hash !== h) history.pushState(null, '', h);
+    }
+    if (!opts.keepScroll) {
+      saveScrollPos(dest, 0);
+      window.scrollTo(0, 0);
+    }
+    return;
+  }
+  saveScrollPos(shellView, window.scrollY);
+  try {
+    sessionStorage.setItem(
+      'eva-nav',
+      JSON.stringify({
+        view: dest,
+        keepScroll: !!opts.keepScroll,
+        restore: !destSub && !opts.jump && !opts.keepScroll,
+      }),
+    );
+  } catch {
+    /* ignore */
+  }
+  location.assign(
+    viewPath(dest, lang) + (destSub ? '#' + dest + '/' + destSub : ''),
+  );
+}
+eva.navigate = navigate;
+
+/* Shell buttons (brand, groups, subnav, breadcrumb, footer). */
+document.addEventListener('click', (e) => {
+  const target = e.target as Element;
+  const groupBtn = target.closest?.('button[data-group]');
+  if (groupBtn) {
+    const g = groupBtn.getAttribute('data-group') ?? 'home';
+    if (GROUP_OF[shellView] === g) {
+      saveScrollPos(shellView, 0);
+      window.scrollTo(0, 0);
+    } else {
+      navigate(GROUPS[g][0][0], null, {});
+    }
+    return;
+  }
+  const gotoBtn = target.closest?.('button[data-goto]');
+  if (gotoBtn) {
+    navigate(gotoBtn.getAttribute('data-goto') ?? 'home', null, {});
+  }
+});
+
+/* Internal content links are plain anchors in the server-rendered
+   HTML. An unprefixed link met while reading another language is
+   rewritten into the current language rather than dropping the
+   reader into English; scroll position is saved for restoration. */
+document.addEventListener('click', (e) => {
+  if (
+    e.defaultPrevented ||
+    e.button !== 0 ||
+    e.metaKey ||
+    e.ctrlKey ||
+    e.shiftKey ||
+    e.altKey
+  ) {
+    return;
+  }
+  const a = (e.target as Element).closest?.(
+    'a[href]',
+  ) as HTMLAnchorElement | null;
+  if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+  const href = a.getAttribute('href') ?? '';
+  if (!href.startsWith('/') || href.startsWith('//')) return;
+  const url = new URL(a.href);
+  if (url.origin !== location.origin) return;
+  const { lang: urlLang, path } = splitLocalePath(url.pathname);
+  if (urlLang && urlLang !== lang) return;
+  const DETAIL_SECTIONS = ['news', 'codex', 'impact', 'collab', 'scenes', 'people'];
+  const segs = path.split('/').filter(Boolean);
+  const isRoute =
+    segs.length === 0 ||
+    (segs.length === 1 && VIEWS.includes(segs[0])) ||
+    (segs.length === 2 && DETAIL_SECTIONS.includes(segs[0]));
+  if (!isRoute) return;
+  const targetPath = urlLang ? url.pathname : pathInLang(url.pathname, lang);
+  saveScrollPos(shellView, window.scrollY);
+  if (targetPath === location.pathname && !url.hash) {
+    e.preventDefault();
+    window.scrollTo(0, 0);
+    return;
+  }
+  if (targetPath !== url.pathname) {
+    e.preventDefault();
+    location.assign(targetPath + url.search + url.hash);
+  }
+});
+
+/* ---------------- breadcrumb sub-panel label ---------------- */
+
+const group = GROUP_OF[shellView] ?? 'home';
+const curItem = GROUPS[group].find((it) => it[0] === shellView);
+
+function renderCrumb(sub: string | null): void {
+  const crumb = document.getElementById('crumb');
+  if (!crumb || shellView === 'home') return;
+  const btn = sub
+    ? document.querySelector('.seg button[data-target="' + sub + '"]')
+    : null;
+  const subLabel = btn
+    ? (btn.textContent ?? '').replace(/\s+/g, ' ').trim()
+    : '';
+  const mkBtn = (goto: string, label: string) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-goto', goto);
+    b.textContent = label;
+    return b;
+  };
+  const sep = () => {
+    const s = document.createElement('span');
+    s.className = 'sep';
+    s.setAttribute('aria-hidden', 'true');
+    s.textContent = '›';
+    return s;
+  };
+  crumb.replaceChildren(
+    mkBtn('home', t('sub.home')),
+    sep(),
+    mkBtn(GROUPS[group][0][0], t(GROUP_LABEL[group])),
+    sep(),
+  );
+  if (sub && subLabel) {
+    const cur = document.createElement('span');
+    cur.className = 'sub';
+    cur.setAttribute('aria-current', 'page');
+    cur.textContent = subLabel;
+    crumb.append(mkBtn(shellView, curItem ? t(curItem[1]) : ''), sep(), cur);
+  } else {
+    const cur = document.createElement('span');
+    cur.className = 'cur';
+    cur.setAttribute('aria-current', 'page');
+    cur.textContent = curItem ? t(curItem[1]) : '';
+    crumb.append(cur);
+  }
+}
+window.addEventListener('eva:sub', (e) => {
+  renderCrumb((e as CustomEvent<string>).detail);
+});
+
+/* Centre the active subnav tab when it overflows. */
+{
+  const nav = document.getElementById('subnav');
+  const active = nav?.querySelector<HTMLElement>(
+    'button[aria-current="page"]',
+  );
+  if (nav && active && nav.scrollWidth > nav.clientWidth) {
+    const target =
+      active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
+    nav.scrollLeft = Math.max(0, target);
+  }
+}
+
+/* ---------------- toolbar: tools / spoiler / font / language -------- */
+
+const toolsToggle = document.querySelector<HTMLButtonElement>('.toolstoggle');
+const toolPanel = document.getElementById('toolPanel');
+toolsToggle?.addEventListener('click', () => {
+  const open = toolPanel?.getAttribute('data-open') !== 'true';
+  toolPanel?.setAttribute('data-open', String(open));
+  toolsToggle.setAttribute('aria-expanded', String(open));
+});
+
+let showSpoilers = true;
+document.getElementById('spoilToggle')?.addEventListener('click', () => {
+  showSpoilers = !showSpoilers;
+  eva.showSpoilers = showSpoilers;
+  document.body.classList.toggle('hide-spoil', !showSpoilers);
+  const btn = document.getElementById('spoilToggle');
+  btn?.setAttribute('aria-pressed', String(showSpoilers));
+  const label = document.getElementById('spoilLabel');
+  if (label) label.textContent = showSpoilers ? t('ui.spoilerOn') : t('ui.spoilerOff');
+  const spoilTag = document.getElementById('spoilTag');
+  if (spoilTag) {
+    spoilTag.textContent = showSpoilers
+      ? t('ui.spoilerAll')
+      : t('ui.spoilerHidden');
+  }
+  if (showSpoilers) {
+    document
+      .querySelectorAll('.spoil.revealed')
+      .forEach((el) => el.classList.remove('revealed'));
+  }
+  renderSearch();
+});
+
+function syncFontButtons(): void {
+  const saved = document.documentElement.getAttribute('data-font');
+  const size = saved === 'small' || saved === 'large' ? saved : 'medium';
+  document
+    .querySelectorAll<HTMLButtonElement>('.fontseg button[data-fontsize]')
+    .forEach((b) => {
+      b.setAttribute(
+        'aria-pressed',
+        String(b.getAttribute('data-fontsize') === size),
+      );
+    });
+}
+syncFontButtons();
+document
+  .querySelectorAll<HTMLButtonElement>('.fontseg button[data-fontsize]')
+  .forEach((b) => {
+    b.addEventListener('click', () => {
+      const size = b.getAttribute('data-fontsize') ?? 'medium';
+      if (size === 'small' || size === 'large') {
+        document.documentElement.setAttribute('data-font', size);
+      } else {
+        document.documentElement.removeAttribute('data-font');
+      }
+      try {
+        localStorage.setItem('eva-font-size', size);
+      } catch {
+        /* ignore */
+      }
+      syncFontButtons();
+    });
+  });
+
+document
+  .getElementById('langSel')
+  ?.addEventListener('change', (e) => {
+    const next = (e.target as HTMLSelectElement).value;
+    if (!isLang(next)) return;
+    try {
+      localStorage.setItem('eva-lang', next);
+    } catch {
+      /* ignore */
+    }
+    const target =
+      pathInLang(location.pathname, next) + location.search + location.hash;
+    if (target !== location.pathname + location.search + location.hash) {
+      saveScrollPos(shellView, window.scrollY);
+      location.assign(target);
+    }
+  });
+
+/* ---------------- bookmark badge ---------------- */
+
+function syncBookmarkBadge(): void {
+  const badge = document.getElementById('bmBadge');
+  if (!badge) return;
+  const count = bookmarkCount();
+  badge.textContent = String(count);
+  badge.hidden = count === 0;
+}
+syncBookmarkBadge();
+window.addEventListener('eva:bookmarks', syncBookmarkBadge);
+window.addEventListener('storage', (e) => {
+  if (e.key === 'eva-bookmarks-v1' || e.key === null) syncBookmarkBadge();
+});
+
+/* ---------------- back-to-top + scroll tracking ---------------- */
+
+const backTop = document.getElementById('backTop');
+backTop?.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: reducedMotion() ? 'auto' : 'smooth' });
+});
+{
+  let tick = false;
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (tick) return;
+      tick = true;
+      requestAnimationFrame(() => {
+        tick = false;
+        const visible = window.scrollY > 600;
+        if (backTop) {
+          backTop.hidden = !visible;
+          backTop.classList.toggle('show', visible);
+        }
+        saveScrollPos(shellView, window.scrollY);
+      });
+    },
+    { passive: true },
+  );
+}
+
+/* ---------------- report modal ---------------- */
+
+initReport();
+
+/* ---------------- lightbox ---------------- */
+
+interface LightboxState {
+  list: HTMLImageElement[];
+  idx: number;
+}
+let lightbox: LightboxState | null = null;
+let lbReturnFocus: Element | null = null;
+
+function captionOf(img: HTMLImageElement): string {
+  const fig = img.closest('figure');
+  if (fig) {
+    const fc = fig.querySelector('figcaption');
+    if (fc) return fc.textContent ?? '';
+  }
+  const card = img.closest('.scene,.cx,.person,.staff,.randompanel');
+  if (card) {
+    const src = card.querySelector('.src');
+    if (src && img.closest('.scene,.randompanel')) return src.textContent ?? '';
+    const h = card.querySelector('h3');
+    if (h) return h.textContent ?? '';
+  }
+  return img.getAttribute('alt') || '';
+}
+
+function renderLightbox(): void {
+  const box = document.getElementById('lightbox');
+  if (!box) return;
+  box.hidden = !lightbox;
+  const img = lightbox ? lightbox.list[lightbox.idx] : null;
+  const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
+  if (lbImg && img) {
+    lbImg.src = img.currentSrc || img.getAttribute('src') || '';
+    lbImg.alt = img.getAttribute('alt') ?? '';
+  }
+  const count = document.getElementById('lbCount');
+  if (count) {
+    count.textContent = lightbox
+      ? lightbox.idx + 1 + ' / ' + lightbox.list.length
+      : '';
+  }
+  const cap = document.getElementById('lbCap');
+  if (cap) cap.textContent = img ? captionOf(img) : '';
+  const multi = !!lightbox && lightbox.list.length > 1;
+  for (const id of ['lbPrev', 'lbNext']) {
+    const b = document.getElementById(id);
+    if (b) b.style.display = multi ? '' : 'none';
+  }
+  if (lightbox) {
+    [lightbox.idx - 1, lightbox.idx + 1].forEach((i) => {
+      const n =
+        lightbox!.list[(i + lightbox!.list.length) % lightbox!.list.length];
+      if (n) {
+        const pre = new Image();
+        pre.src = n.getAttribute('src') ?? '';
+      }
+    });
+  }
+}
+
+function openLb(img: HTMLImageElement): void {
+  const viewEl = img.closest('.view');
+  const scope: ParentNode = viewEl ?? document;
+  let list = Array.from(scope.querySelectorAll<HTMLImageElement>('img')).filter(
+    (im) => im.getClientRects().length > 0 && !im.closest('#bmList'),
+  );
+  if (!list.length) list = [img];
+  lbReturnFocus = document.activeElement;
+  lightbox = { list, idx: Math.max(0, list.indexOf(img)) };
+  document.body.style.overflow = 'hidden';
+  renderLightbox();
+  requestAnimationFrame(() => document.getElementById('lbClose')?.focus());
+}
+function closeLb(): void {
+  lightbox = null;
+  document.body.style.overflow = '';
+  renderLightbox();
+  const back = lbReturnFocus as HTMLElement | null;
+  if (back?.focus) back.focus();
+}
+function stepLb(d: number): void {
+  if (lightbox && lightbox.list.length >= 2) {
+    lightbox = {
+      list: lightbox.list,
+      idx: (lightbox.idx + d + lightbox.list.length) % lightbox.list.length,
+    };
+    renderLightbox();
+  }
+}
+document.addEventListener('click', (e) => {
+  const target = e.target as Element;
+  const img = target.closest?.('.view img') as HTMLImageElement | null;
+  if (!img || img.closest('#bmList') || img.closest('.lightbox')) return;
+  if (
+    document.body.classList.contains('hide-spoil') &&
+    img.closest('.spoil:not(.revealed)')
+  ) {
+    return; /* spoiler reveal handles this click first */
+  }
+  openLb(img);
+});
+document.addEventListener('keydown', (e) => {
+  const target = e.target as Element;
+  if (
+    (e.key === 'Enter' || e.key === ' ') &&
+    target.tagName === 'IMG' &&
+    target.closest('.view') &&
+    !target.closest('#bmList')
+  ) {
+    e.preventDefault();
+    openLb(target as HTMLImageElement);
+    return;
+  }
+  if (!lightbox) return;
+  if (e.key === 'Escape') closeLb();
+  else if (e.key === 'ArrowLeft') stepLb(-1);
+  else if (e.key === 'ArrowRight') stepLb(1);
+  else if (e.key === 'Tab') {
+    const box = document.getElementById('lightbox');
+    const focusables = box
+      ? Array.from(
+          box.querySelectorAll<HTMLElement>(
+            'button:not([style*="display: none"])',
+          ),
+        ).filter((el) => el.offsetParent !== null)
+      : [];
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  }
+});
+document.getElementById('lbClose')?.addEventListener('click', closeLb);
+document.getElementById('lbPrev')?.addEventListener('click', (e) => {
+  e.stopPropagation();
+  stepLb(-1);
+});
+document.getElementById('lbNext')?.addEventListener('click', (e) => {
+  e.stopPropagation();
+  stepLb(1);
+});
+{
+  const box = document.getElementById('lightbox');
+  let touch: { x: number; y: number } | null = null;
+  box?.addEventListener('click', (e) => {
+    if (e.target === e.currentTarget || (e.target as Element).id === 'lbStage') {
+      closeLb();
+    }
+  });
+  box?.addEventListener('touchstart', (e) => {
+    touch = { x: e.changedTouches[0].clientX, y: e.changedTouches[0].clientY };
+  });
+  box?.addEventListener('touchend', (e) => {
+    if (!touch) return;
+    const dx = e.changedTouches[0].clientX - touch.x;
+    const dy = e.changedTouches[0].clientY - touch.y;
+    touch = null;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      stepLb(dx < 0 ? 1 : -1);
+    } else if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.4) closeLb();
+  });
+}
+
+/* ---------------- search (sharded index) ---------------- */
+
+interface SearchEntry {
+  view: string;
+  sub: string | null;
+  cat: string;
+  details: boolean;
+  idx: number;
+  title: string;
+  text: string;
+  type?: string;
+  id?: string;
+  newsCat?: string;
+  regions?: string[];
+  date?: string;
+  path?: string;
+  removed?: boolean;
+}
+
+let searchIndex: SearchEntry[] | null = null;
+let searchHaystacks: string[] | null = null;
+let searchLoadedFor: string | null = null;
+let query = '';
+let resultsOpen = false;
+let searchType: 'all' | 'news' | 'content' = 'all';
+let searchCat = 'all';
+
+function ensureSearchIndex(): void {
+  if (searchLoadedFor === lang) return;
+  searchLoadedFor = lang;
+  searchIndex = null;
+  searchHaystacks = null;
+  /* Sharded by language/year: load current language only, content +
+     newest years first, results appear progressively. */
+  fetch(`/data/search/${lang}/manifest.json`)
+    .then((r) => r.json())
+    .then(async (manifest: { shards: string[] }) => {
+      const all: SearchEntry[] = [];
+      for (const shard of manifest.shards) {
+        if (searchLoadedFor !== lang) return;
+        const data: SearchEntry[] = await fetch(
+          `/data/search/${lang}/${shard}`,
+        ).then((r) => r.json());
+        all.push(...data);
+        searchIndex = [...all];
+        searchHaystacks = all.map((entry) =>
+          `${entry.title}\n${entry.text}`.toLowerCase(),
+        );
+        renderSearch();
+      }
+    })
+    .catch(() => {
+      if (searchLoadedFor !== lang) return;
+      searchIndex = [];
+      searchHaystacks = [];
+      renderSearch();
+    });
+}
+
+function escHtml(s: string): string {
+  return s
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function renderSearch(): void {
+  const results = document.getElementById('results');
+  if (!results) return;
+  results.hidden = !resultsOpen;
+  if (!resultsOpen) return;
+  const li = langIndex(lang);
+  const q = query.trim();
+  if (!q) {
+    results.innerHTML =
+      '<div class="hotkeys"><p class="searchfilterlabel">' +
+      escHtml(SEARCH_STR.hot[li]) +
+      '</p><div class="searchchips">' +
+      HOT_KEYWORDS.map(
+        (keyword) =>
+          '<button type="button" class="searchchip" data-hot-query="' +
+          escHtml(keyword.query[li]) +
+          '">' +
+          escHtml(keyword.label[li]) +
+          '</button>',
+      ).join('') +
+      '</div></div>';
+    return;
+  }
+  const qLower = q.toLowerCase();
+  /* Latin-script queries match at a word start, so "Angel" does not
+     match every "Evangelion" and "Rei" skips "their". */
+  const qPattern = /^[a-z0-9][a-z0-9\s-]*$/i.test(q)
+    ? new RegExp(
+        '(?<![a-z0-9])' + qLower.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
+      )
+    : null;
+  const matchesQuery = (lowerText: string) =>
+    qPattern ? qPattern.test(lowerText) : lowerText.includes(qLower);
+  const entryType = (entry: SearchEntry) =>
+    entry.type === 'news' || entry.view === 'news' ? 'news' : 'content';
+  const entryCatKey = (entry: SearchEntry) =>
+    entryType(entry) === 'news'
+      ? `news:${entry.newsCat ?? 'official'}`
+      : entry.cat;
+  const catLabelOf = (entry: SearchEntry) => {
+    if (entryType(entry) === 'news') {
+      const key = NEWS_CATKEY[entry.newsCat ?? 'official'];
+      return key ? t(key) : t('cat.news');
+    }
+    return CATKEY[entry.cat]
+      ? t(CATKEY[entry.cat])
+      : entry.cat.startsWith('cat.')
+        ? t(entry.cat)
+        : entry.cat;
+  };
+  const matched =
+    searchIndex && searchHaystacks
+      ? searchIndex
+          .map((entry, idx) => ({ entry, idx }))
+          .filter(
+            ({ entry, idx }) =>
+              !entry.removed && matchesQuery(searchHaystacks![idx]),
+          )
+          .sort((a, b) => {
+            const rank = (entry: SearchEntry) =>
+              matchesQuery(entry.title.toLowerCase()) ? 0 : 2;
+            return (
+              rank(a.entry) - rank(b.entry) ||
+              (b.entry.date ?? '').localeCompare(a.entry.date ?? '') ||
+              a.idx - b.idx
+            );
+          })
+      : [];
+  const typeMatched = matched.filter(
+    ({ entry }) => searchType === 'all' || entryType(entry) === searchType,
+  );
+  const counts = new Map<string, { label: string; count: number }>();
+  for (const { entry } of typeMatched) {
+    const key = entryCatKey(entry);
+    const current = counts.get(key);
+    if (current) current.count += 1;
+    else counts.set(key, { label: catLabelOf(entry), count: 1 });
+  }
+  const searchCategories = [...counts.entries()]
+    .map(([key, value]) => ({ key, ...value }))
+    .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label))
+    .slice(0, 12);
+  const effectiveSearchCat = searchCategories.some(
+    (category) => category.key === searchCat,
+  )
+    ? searchCat
+    : 'all';
+  const filteredHits = typeMatched.filter(
+    ({ entry }) =>
+      effectiveSearchCat === 'all' ||
+      entryCatKey(entry) === effectiveSearchCat,
+  );
+  const hits = filteredHits.slice(0, 20);
+
+  const typeChips = (
+    [
+      ['all', t('ui.all')],
+      ['news', t('cat.news')],
+      ['content', SEARCH_STR.content[li]],
+    ] as const
+  )
+    .map(
+      ([value, label]) =>
+        '<button type="button" class="searchchip" data-search-type="' +
+        value +
+        '" aria-pressed="' +
+        String(searchType === value) +
+        '">' +
+        escHtml(label) +
+        '</button>',
+    )
+    .join('');
+  let html =
+    '<div class="searchfilters"><div class="searchchips" role="group" aria-label="' +
+    escHtml(SEARCH_STR.type[li]) +
+    '">' +
+    typeChips +
+    '<span class="searchcount" aria-live="polite">' +
+    escHtml(
+      SEARCH_STR.results[li].replace('{n}', String(filteredHits.length)),
+    ) +
+    '</span></div>';
+  if (searchCategories.length > 1) {
+    html +=
+      '<div class="searchchips" role="group" aria-label="' +
+      escHtml(SEARCH_STR.category[li]) +
+      '">' +
+      '<button type="button" class="searchchip" data-search-cat="all" aria-pressed="' +
+      String(effectiveSearchCat === 'all') +
+      '">' +
+      escHtml(SEARCH_STR.allCategories[li]) +
+      '</button>' +
+      searchCategories
+        .map(
+          (category) =>
+            '<button type="button" class="searchchip" data-search-cat="' +
+            escHtml(category.key) +
+            '" aria-pressed="' +
+            String(effectiveSearchCat === category.key) +
+            '">' +
+            escHtml(category.label) +
+            ' ' +
+            category.count +
+            '</button>',
+        )
+        .join('') +
+      '</div>';
+  }
+  html += '</div>';
+  if (searchIndex && hits.length === 0) {
+    html += '<div class="none">' + escHtml(t('ui.searchNone', { q })) + '</div>';
+  } else {
+    html += hits
+      .map(({ entry, idx }) => {
+        const text = entry.text || '';
+        const i = qPattern
+          ? text.toLowerCase().search(qPattern)
+          : text.toLowerCase().indexOf(qLower);
+        const snip =
+          i >= 0 ? text.slice(Math.max(0, i - 24), i + 64) : text.slice(0, 88);
+        return (
+          '<button type="button" class="searchhit" data-search-idx="' +
+          idx +
+          '"><span class="cat">' +
+          escHtml(catLabelOf(entry)) +
+          '</span> ' +
+          escHtml(entry.title) +
+          (entry.date
+            ? '<span class="searchdate"> ' + escHtml(entry.date) + '</span>'
+            : '') +
+          '<span class="snip' +
+          (!showSpoilers ? ' spoil' : '') +
+          '">…' +
+          escHtml(snip) +
+          '…</span></button>'
+        );
+      })
+      .join('');
+  }
+  results.innerHTML = html;
+}
+
+const searchInput = document.getElementById('search') as HTMLInputElement | null;
+searchInput?.addEventListener('focus', () => {
+  resultsOpen = true;
+  ensureSearchIndex();
+  renderSearch();
+});
+searchInput?.addEventListener('input', () => {
+  query = searchInput.value;
+  searchCat = 'all';
+  resultsOpen = true;
+  ensureSearchIndex();
+  renderSearch();
+});
+searchInput?.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    resultsOpen = false;
+    renderSearch();
+    searchInput.blur();
+  }
+});
+document.addEventListener('click', (e) => {
+  const target = e.target as Element;
+  if (!target.closest('.toolbar')) {
+    if (resultsOpen) {
+      resultsOpen = false;
+      renderSearch();
+    }
+    return;
+  }
+  const hot = target.closest?.('button[data-hot-query]');
+  if (hot) {
+    query = hot.getAttribute('data-hot-query') ?? '';
+    if (searchInput) searchInput.value = query;
+    searchType = 'all';
+    searchCat = 'all';
+    resultsOpen = true;
+    ensureSearchIndex();
+    renderSearch();
+    searchInput?.focus();
+    return;
+  }
+  const typeBtn = target.closest?.('button[data-search-type]');
+  if (typeBtn) {
+    searchType = typeBtn.getAttribute('data-search-type') as typeof searchType;
+    searchCat = 'all';
+    renderSearch();
+    return;
+  }
+  const catBtn = target.closest?.('button[data-search-cat]');
+  if (catBtn) {
+    searchCat = catBtn.getAttribute('data-search-cat') ?? 'all';
+    renderSearch();
+    return;
+  }
+  const hit = target.closest?.('button.searchhit[data-search-idx]');
+  if (hit && searchIndex) {
+    const entry = searchIndex[Number(hit.getAttribute('data-search-idx'))];
+    if (!entry) return;
+    resultsOpen = false;
+    renderSearch();
+    if (
+      (entry.type === 'news' || entry.view === 'news') &&
+      entry.path
+    ) {
+      saveScrollPos(shellView, window.scrollY);
+      location.assign(localizedPath(entry.path, lang));
+    } else {
+      requestJump({
+        view: entry.view,
+        sub: entry.sub,
+        searchIdx: entry.idx,
+        openDetails: entry.details,
+      });
+    }
+  }
+});
+
+/* ---------------- per-page runtime + entry semantics ---------------- */
+
+initPageRuntime(view, { newsPage });
+
+/* Honour (in order) a pending cross-page jump, a sub-panel hash, or
+   scroll restoration — same order as components/PageRuntime.tsx. */
+{
+  const jump = takePendingJump(view);
+  const hash = location.hash.replace('#', '');
+  const hashParts = hash.split('/');
+  const hashSub =
+    hashParts.length === 2 && hashParts[0] === view
+      ? hashParts[1]
+      : hashParts.length === 1 && hashParts[0]
+        ? hashParts[0]
+        : null;
+
+  let nav: { view?: string; keepScroll?: boolean; restore?: boolean } | null =
+    null;
+  try {
+    const raw = sessionStorage.getItem('eva-nav');
+    if (raw) nav = JSON.parse(raw);
+    sessionStorage.removeItem('eva-nav');
+  } catch {
+    nav = null;
+  }
+  const fromNav = nav?.view === view || nav?.view === shellView;
+
+  if (jump) {
+    eva.handleJump?.(jump);
+  } else if (
+    hashSub &&
+    document.querySelector('.seg button[data-target="' + hashSub + '"]')
+  ) {
+    eva.activateSub?.(hashSub);
+    if (!fromNav || !nav?.keepScroll) window.scrollTo(0, 0);
+  } else if (fromNav && nav?.keepScroll) {
+    /* keep current scroll position */
+  } else if (fromNav && nav?.restore) {
+    const y = readScrollPos(shellView);
+    window.scrollTo(0, y ?? 0);
+  } else if (fromNav) {
+    window.scrollTo(0, 0);
+  }
+  /* Direct load / refresh: leave scroll where the browser put it. */
+  if (eva.sub) renderCrumb(eva.sub);
+}
+
+/* Legacy hash URLs (#view/sub) from the single-page site. */
+{
+  const fromHash = () => {
+    const h = location.hash.replace('#', '');
+    if (!h) return;
+    const parts = h.split('/');
+    let dest = parts[0];
+    let destSub = parts[1] || null;
+    if (dest === 'timeline') {
+      dest = 'behind';
+      destSub = destSub || 'behind-timeline';
+    }
+    if (!VIEWS.includes(dest)) return;
+    if (dest !== shellView) {
+      navigate(dest, destSub, {});
+    } else if (destSub) {
+      eva.activateSub?.(destSub);
+    }
+  };
+  /* The entry block above already honoured a same-view sub hash;
+     only cross-view legacy hashes still need the redirect. */
+  const h = location.hash.replace('#', '');
+  const dest = h.split('/')[0];
+  if (dest && dest !== shellView && dest !== view) fromHash();
+  window.addEventListener('hashchange', fromHash);
+}
+
+/* ---------------- service worker (production only) ---------------- */
+
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  const register = () => {
+    navigator.serviceWorker
+      .register('/sw.js', { scope: '/', updateViaCache: 'none' })
+      .catch(() => {
+        /* offline support is progressive enhancement */
+      });
+  };
+  if (document.readyState === 'complete') register();
+  else window.addEventListener('load', register, { once: true });
+}
