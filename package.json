@@ -10,7 +10,11 @@
     "prebuild": "node scripts/generate-bookmarks.mjs && node scripts/generate-news-dict.mjs && node scripts/generate-runtime-dict.mjs && node scripts/generate-search-shards.mjs && node scripts/generate-list-shards.mjs",
     "predev": "node scripts/generate-bookmarks.mjs && node scripts/generate-news-dict.mjs && node scripts/generate-runtime-dict.mjs && node scripts/generate-search-shards.mjs && node scripts/generate-list-shards.mjs",
     "generate": "node scripts/generate-bookmarks.mjs && node scripts/generate-news-dict.mjs && node scripts/generate-runtime-dict.mjs && node scripts/generate-search-shards.mjs && node scripts/generate-list-shards.mjs",
-    "validate": "node scripts/validate-data.mjs"
+    "validate": "node scripts/validate-data.mjs",
+    "dev:astro": "npm run generate && astro dev",
+    "build:astro": "npm run generate && astro build && node scripts/generate-redirects.mjs dist && node scripts/generate-sitemap-index.mjs dist",
+    "preview": "astro preview",
+    "test": "node tests/test.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^6.22.0",
@@ -22,6 +26,7 @@
     "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
+    "astro": "^5.18.2",
     "typescript": "7.0.2"
   }
 }

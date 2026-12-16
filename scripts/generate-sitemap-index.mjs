@@ -6,8 +6,10 @@ import { readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const SITE_URL = 'https://eva.huanxiang.io';
-const shardDir = join(process.cwd(), 'out', 'sitemap');
-const indexPath = join(process.cwd(), 'out', 'sitemap.xml');
+/* Output directory: Next export (out/, default) or Astro (dist/). */
+const outDir = process.argv[2] ?? 'out';
+const shardDir = join(process.cwd(), outDir, 'sitemap');
+const indexPath = join(process.cwd(), outDir, 'sitemap.xml');
 
 const order = (name) =>
   name === 'views.xml' ? 0 : name === 'content.xml' ? 1 : 2;
@@ -39,4 +41,4 @@ const xml = [
 ].join('\n');
 
 writeFileSync(indexPath, xml);
-console.log(`sitemap index: ${shards.length} shards -> out/sitemap.xml`);
+console.log(`sitemap index: ${shards.length} shards -> ${outDir}/sitemap.xml`);
