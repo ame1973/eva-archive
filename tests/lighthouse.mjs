@@ -2,7 +2,7 @@
  * Local Lighthouse against dist/ (run after `npm run build:astro`):
  * `npm run lighthouse`. Serves dist on localhost and audits home,
  * a news detail page and the collab list. Prints category scores;
- * full JSON reports land in /tmp/eva-lighthouse/.
+ * full JSON reports land in /tmp/eva-lighthouse/ (EVA_LH_OUT overrides).
  */
 import fs from 'node:fs';
 import http from 'node:http';
@@ -80,7 +80,7 @@ const chrome = await chromeLauncher.launch({
   chromePath: findChrome(),
   chromeFlags: ['--headless=new', '--no-sandbox', '--disable-dev-shm-usage'],
 });
-const outDir = '/tmp/eva-lighthouse';
+const outDir = process.env.EVA_LH_OUT || '/tmp/eva-lighthouse';
 fs.mkdirSync(outDir, { recursive: true });
 try {
   for (const [name, urlPath] of pages) {
