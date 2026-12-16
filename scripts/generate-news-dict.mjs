@@ -27,7 +27,7 @@ const byFile = fs
   .map((file) => JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')));
 /* Newest first, matching the news listing order. */
 const records = [...byFile].sort(
-  (a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id),
+  (a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id),
 );
 
 const dict = {};
@@ -122,7 +122,7 @@ function newsSearchEntry(r) {
     id: r.id,
     newsCat: r.category,
     regions: r.regions,
-    date: r.date,
+    date: r.publishedAt,
     path: `/news/${r.id}/`,
     title: r.i18n.t,
     text,

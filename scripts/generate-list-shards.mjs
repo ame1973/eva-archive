@@ -117,7 +117,7 @@ function chunks(list, size) {
 
 const newsSearchIdx = readJson(path.join(root, 'data', 'news-search-idx.json'));
 const news = loadRecords(path.join(root, 'data', 'news')).sort(
-  (a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id),
+  (a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id),
 );
 
 function newsItem(r, li) {
@@ -140,6 +140,14 @@ function newsItem(r, li) {
     link: r.link || '',
     source: r.source || '',
     date: pick(r.i18n.date, li),
+    publishedAt: r.publishedAt,
+    eventPeriod: r.eventPeriod ?? null,
+    sources: r.sources ?? [],
+    publishedLabel: label('date.published', li),
+    publishedStatus: r.publishedStatus,
+    provisionalLabel: label('date.provisional', li),
+    periodLabel: label('date.period', li),
+    dateUnconfirmedLabel: label('date.unconfirmed', li),
     title: pick(r.i18n.t, li),
     short: pick(r.i18n.short, li),
     points,
@@ -174,6 +182,13 @@ function collabItem(r, li) {
       alt: pick(r.i18n[im.altKey], li) || im.alt || '',
     })),
     sources: r.sources ?? [],
+    publishedAt: r.publishedAt ?? null,
+    eventPeriod: r.eventPeriod ?? null,
+    publishedLabel: label('date.published', li),
+    publishedStatus: r.publishedStatus,
+    provisionalLabel: label('date.provisional', li),
+    periodLabel: label('date.period', li),
+    dateUnconfirmedLabel: label('date.unconfirmed', li),
     regionLabels: r.regions
       .filter((g) => g in REGKEY)
       .map((g) => label(REGKEY[g], li)),

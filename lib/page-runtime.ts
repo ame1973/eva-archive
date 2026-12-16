@@ -307,6 +307,14 @@ interface NewsShardItem {
   link: string;
   source: string;
   date: string;
+  publishedAt: string;
+  eventPeriod: { start: string; end?: string | null } | null;
+  sources: { href: string; label: string; publishedAt: string | null }[];
+  publishedLabel: string;
+  publishedStatus: string;
+  provisionalLabel: string;
+  periodLabel: string;
+  dateUnconfirmedLabel: string;
   title: string;
   short: string;
   points: string[];
@@ -342,7 +350,14 @@ interface CollabShardItem {
   org: string;
   short: string;
   images: { src: string; strip: number; alt: string }[];
-  sources: { href: string; label: string }[];
+  sources: { href: string; label: string; publishedAt: string | null }[];
+  publishedAt: string | null;
+  eventPeriod: { start: string; end?: string | null } | null;
+  publishedLabel: string;
+  publishedStatus: string;
+  provisionalLabel: string;
+  periodLabel: string;
+  dateUnconfirmedLabel: string;
   regionLabels: string[];
   orgLabel: string;
   srcLabel: string;
@@ -521,6 +536,38 @@ function renderPager(): void {
   if (empty) empty.hidden = newsTotal > 0;
 }
 
+/* Client twin of dateLineHtml in lib/dates.ts: published date
+ * (earliest source) first, event period separately labelled. */
+function dateLineClientHtml(item: {
+  publishedAt: string | null;
+  eventPeriod: { start: string; end?: string | null } | null;
+  publishedLabel: string;
+  publishedStatus: string;
+  provisionalLabel: string;
+  periodLabel: string;
+  dateUnconfirmedLabel: string;
+}): string {
+  const period = item.eventPeriod?.start
+    ? item.eventPeriod.end && item.eventPeriod.end !== item.eventPeriod.start
+      ? `${item.eventPeriod.start} – ${item.eventPeriod.end}`
+      : item.eventPeriod.start
+    : null;
+  return (
+    `<p class="dateline"><span class="dateitem"><span class="klabel">${esc(item.publishedLabel)}</span> ` +
+    (item.publishedAt
+      ? `<time datetime="${escAttr(item.publishedAt)}">${esc(item.publishedAt)}</time>` +
+        (item.publishedStatus === 'provisional'
+          ? ` ${esc(item.provisionalLabel)}`
+          : '')
+      : esc(item.dateUnconfirmedLabel)) +
+    `</span>` +
+    (period
+      ? `<span class="dateitem"><span class="klabel">${esc(item.periodLabel)}</span> <time datetime="${escAttr(item.eventPeriod!.start)}">${esc(period)}</time></span>`
+      : '') +
+    `</p>`
+  );
+}
+
 /* Client twin of newsCardHtml in lib/news.ts (same classes and
  * data-i18n keys, so share/bookmark/search-jump keep working). */
 function newsCardClientHtml(item: NewsShardItem): string {
@@ -531,7 +578,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
   ];
   if (item.image) {
     parts.push(
-      `<figure class="cardimg"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></figcaption></figure>`,
+      `<figure class="cardimg"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"><figcaption><time datetime="${escAttr(item.publishedAt)}">${esc(item.publishedAt)}</time></figcaption></figure>`,
     );
   }
   const tags =
@@ -539,9 +586,8 @@ function newsCardClientHtml(item: NewsShardItem): string {
     item.regionLabels
       .map((label) => `<span class="regiontag"><span>${label}</span></span>`)
       .join('');
-  parts.push(
-    `<p class="newsmeta">${tags}<span class="newsdate"><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></span></p>`,
-  );
+  parts.push(`<p class="newsmeta">${tags}</p>`);
+  parts.push(dateLineClientHtml(item));
   parts.push(
     `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><span data-i18n="nw.r.${escAttr(item.id)}.t">${item.title}</span></a></h3>`,
   );
@@ -560,9 +606,21 @@ function newsCardClientHtml(item: NewsShardItem): string {
         '</ul>',
     );
   }
-  if (item.link) {
+  const srcs = item.sources?.length
+    ? item.sources
+    : item.link
+      ? [{ href: item.link, label: item.source, publishedAt: item.publishedAt }]
+      : [];
+  if (srcs.length) {
     parts.push(
-      `<div class="offlinks"><a class="offbtn primary" href="${escAttr(item.link)}" target="_blank" rel="noopener"><span>${item.readOriginal}</span> · ${esc(item.source)} ↗</a></div>`,
+      '<div class="offlinks">' +
+        srcs
+          .map(
+            (src, i) =>
+              `<a class="offbtn${i === 0 ? ' primary' : ''}" href="${escAttr(src.href)}" target="_blank" rel="noopener"><span>${item.readOriginal}</span> · ${esc(src.label)}${src.publishedAt ? ` · ${esc(src.publishedAt)}` : ''} ↗</a>`,
+          )
+          .join('') +
+        '</div>',
     );
   }
   parts.push('</article>');
@@ -803,13 +861,14 @@ function collabCardClientHtml(item: CollabShardItem): string {
     }</a></h3>` +
     imgHtml +
     `<p class="regionline">${regionTags}</p>` +
+    dateLineClientHtml(item) +
     `<p class="orgline"><span class="klabel"><span>${item.orgLabel}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +
     `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${item.short}</span></p>` +
     '<div class="offlinks">' +
     item.sources
       .map(
         (s) =>
-          `<a class="offbtn" href="${escAttr(s.href)}" target="_blank" rel="noopener"><span>${item.srcLabel}</span> · ${esc(s.label)}↗</a>`,
+          `<a class="offbtn" href="${escAttr(s.href)}" target="_blank" rel="noopener"><span>${item.srcLabel}</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}↗</a>`,
       )
       .join('') +
     '</div></div>'

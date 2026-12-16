@@ -54,9 +54,9 @@ function cdata(x: string): string {
 export function buildFeed(lang: Lang, archive = false): string {
   const items = detailItems();
   const dated = items
-    .filter((d) => d.date)
+    .filter((d) => d.date && /^\d{4}-\d{2}-\d{2}$/.test(d.date))
     .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
-  const undated = items.filter((d) => !d.date);
+  const undated = items.filter((d) => !d.date || !/^\d{4}-\d{2}-\d{2}$/.test(d.date));
   const ordered = archive ? [...dated, ...undated] : dated.slice(0, 100);
   const home = absoluteUrl(localizedPath('/', lang));
   const self = absoluteUrl(localizedPath(archive ? '/feed-archive.xml' : '/feed.xml', lang));
@@ -76,7 +76,7 @@ export function buildFeed(lang: Lang, archive = false): string {
         `      <guid isPermaLink="true">${esc(url)}</guid>`,
         `      <category>${esc(d.section)}</category>`,
       ];
-      if (d.date) {
+      if (d.date && /^\d{4}-\d{2}-\d{2}$/.test(d.date)) {
         lines.push(
           `      <pubDate>${new Date(d.date + 'T00:00:00Z').toUTCString()}</pubDate>`,
         );
