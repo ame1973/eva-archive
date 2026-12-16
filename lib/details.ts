@@ -419,10 +419,11 @@ export function detailJsonLd(
 /* ---------------- detail-page sidebar ----------------
  * The detail card is capped at reading width, which left the right
  * half of wide screens empty. The sidebar fills it with discovery
- * blocks: the item's own section first (latest for news, random
- * picks for every other section), then the latest news and random
- * collaborations (random scenes on collaboration pages, where the
- * first block already covers collaborations).
+ * blocks: the item's own section first (latest for news and
+ * collaborations, random picks for every other section), then the
+ * latest news and latest collaborations (random scenes on
+ * collaboration pages, where the first block already covers
+ * collaborations).
  *
  * Random blocks render only the picks they show (a deterministic,
  * per-item selection for no-JS readers); the client runtime then
@@ -514,6 +515,26 @@ function latestNews(item: DetailItem, count: number): DetailItem[] {
     .slice(0, count);
 }
 
+/* Collaborations in listing order are not date order, so sort a
+   copy once by publishedAt descending (records without a confirmed
+   date last; ties keep listing order) for the latest blocks. */
+const LATEST_COLLAB: DetailItem[] = (BY_SECTION.get('collab') ?? [])
+  .map((d, i) => ({ d, i }))
+  .sort((a, b) => {
+    const da = a.d.publishedAt ?? '';
+    const db = b.d.publishedAt ?? '';
+    if (da !== db) return da < db ? 1 : -1;
+    return a.i - b.i;
+  })
+  .map(({ d }) => d);
+
+/** Newest collaborations first, excluding the current item. */
+function latestCollab(item: DetailItem, count: number): DetailItem[] {
+  return LATEST_COLLAB.filter(
+    (d) => !(item.section === 'collab' && d.id === item.id),
+  ).slice(0, count);
+}
+
 interface SideItemData {
   href: string;
   title: string;
@@ -540,16 +561,19 @@ function sideItemData(d: DetailItem, lang: Lang): SideItemData {
   return { href: localizedPath(d.path, lang), title, meta, img };
 }
 
-/** Every item of a section as sidebar data, for the lazy random
- *  pool (/data/side/<lang>/<section>.json): detail pages render
- *  only the visible picks, the runtime fetches this pool to
- *  shuffle in fresh ones instead of shipping a hidden pool in
- *  every page's HTML. */
+/** Every item of a section as sidebar data, for the lazy pool
+ *  (/data/side/<lang>/<section>.json): detail pages render only
+ *  the visible picks, the runtime fetches this pool to shuffle in
+ *  fresh random ones (or take the newest, for news/collaborations)
+ *  instead of shipping a hidden pool in every page's HTML.
+ *  Collaborations are returned newest-first by publishedAt. */
 export function sidePoolItems(
   section: DetailSection,
   lang: Lang,
 ): SideItemData[] {
-  return (BY_SECTION.get(section) ?? []).map((d) => sideItemData(d, lang));
+  const items =
+    section === 'collab' ? LATEST_COLLAB : (BY_SECTION.get(section) ?? []);
+  return items.map((d) => sideItemData(d, lang));
 }
 
 function sideItemHtml(d: DetailItem, lang: Lang, hidden: boolean): string {
@@ -610,12 +634,19 @@ function detailSidebarHtml(item: DetailItem, lang: Lang): string {
           show: 5,
           random: false,
         }
-      : {
-          section: item.section,
-          items: randomPool(item, item.section, 5),
-          show: 5,
-          random: true,
-        },
+      : item.section === 'collab'
+        ? {
+            section: 'collab',
+            items: latestCollab(item, 5),
+            show: 5,
+            random: false,
+          }
+        : {
+            section: item.section,
+            items: randomPool(item, item.section, 5),
+            show: 5,
+            random: true,
+          },
   ];
   if (item.section !== 'news') {
     blocks.push({
@@ -625,14 +656,21 @@ function detailSidebarHtml(item: DetailItem, lang: Lang): string {
       random: false,
     });
   }
-  const crossSection: DetailSection =
-    item.section === 'collab' ? 'scenes' : 'collab';
-  blocks.push({
-    section: crossSection,
-    items: randomPool(item, crossSection, 4),
-    show: 4,
-    random: true,
-  });
+  if (item.section === 'collab') {
+    blocks.push({
+      section: 'scenes',
+      items: randomPool(item, 'scenes', 4),
+      show: 4,
+      random: true,
+    });
+  } else {
+    blocks.push({
+      section: 'collab',
+      items: latestCollab(item, 4),
+      show: 4,
+      random: false,
+    });
+  }
   return (
     `<aside class="detailside" aria-label="${escAttr(pickLang(SIDE_LABELS.related, lang))}">` +
     blocks.map((b) => sideBlockHtml(b, lang)).join('') +

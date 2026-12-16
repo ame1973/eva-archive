@@ -243,8 +243,9 @@ function wireZoomable(img: HTMLImageElement | null): void {
 /* Detail-page sidebar random blocks: the server renders only the
    visible picks; the section pool is fetched lazily from
    /data/side/<lang>/<section>.json and fresh random picks are
-   swapped in on every visit and on shuffle. Latest-news blocks stay
-   in date order. A failed fetch leaves the server picks in place
+   swapped in on every visit and on shuffle. Latest blocks (news
+   and collaborations) stay in publishedAt-descending pool order.
+   A failed fetch leaves the server picks in place
    (reshuffled). */
 interface SidePoolItem {
   href: string;
@@ -307,7 +308,8 @@ function renderSidePicks(list: HTMLElement, pool: SidePoolItem[]): void {
   list.innerHTML = picks.map(sideItemClientHtml).join('');
 }
 
-/* Latest-first block (news): pool order is date-descending. */
+/* Latest-first block (news/collaborations): pool order is
+   publishedAt-descending. */
 function renderLatestPicks(list: HTMLElement, pool: SidePoolItem[]): void {
   const show = Number(list.getAttribute('data-show')) || 4;
   const picks = pool
@@ -342,9 +344,10 @@ interface SideLabels {
 /* Slim detail pages carry an empty sidebar placeholder instead of
    server-rendered picks (see stripSidebar in src/lib/routes.ts).
    Build the same blocks lib/details.ts renders for the Next
-   build — own section first (latest for news, random otherwise),
-   latest news, then random collaborations (random scenes on
-   collaboration pages) — from the section pools. Labels come
+   build — own section first (latest for news/collaborations,
+   random otherwise), latest news, then latest collaborations
+   (random scenes on collaboration pages) — from the section
+   pools. Labels come
    from the per-language shell asset. */
 function buildLazySidebar(aside: HTMLElement): void {
   const section = aside.getAttribute('data-side-lazy') ?? 'news';
@@ -356,14 +359,18 @@ function buildLazySidebar(aside: HTMLElement): void {
     section === 'news'
       ? [{ section: 'news', show: 5, random: false }]
       : [
-          { section, show: 5, random: true },
+          {
+            section,
+            show: 5,
+            random: section !== 'collab',
+          },
           { section: 'news', show: 4, random: false },
         ];
-  blocks.push({
-    section: section === 'collab' ? 'scenes' : 'collab',
-    show: 4,
-    random: true,
-  });
+  blocks.push(
+    section === 'collab'
+      ? { section: 'scenes', show: 4, random: true }
+      : { section: 'collab', show: 4, random: false },
+  );
   aside.innerHTML = blocks
     .map(
       (block) =>
@@ -2604,7 +2611,8 @@ export function initPageRuntime(
     .querySelectorAll<HTMLImageElement>('.view img:not(.sidethumbimg)')
     .forEach((img) => wireZoomable(img));
 
-  /* Detail-page sidebar: random blocks shuffle per visit. */
+  /* Detail-page sidebar: latest blocks in date order, random
+     blocks shuffle per visit. */
   initDetailSidebar(disposers);
 
   /* Relationship graph + quiz: lazy chunks (with their qz/gr

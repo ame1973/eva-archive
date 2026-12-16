@@ -145,8 +145,9 @@ export function conciseJsonLd(data: object): object {
  * every page of a section: shipping its ~4.4KB of picks in each
  * of ~35k detail pages cost ~152MB of dist. Slim pages carry an
  * empty placeholder; the runtime builds the same blocks from the
- * /data/side/<lang>/<section>.json pools (latest news in date
- * order, random blocks shuffled per visit, as before). No-JS
+ * /data/side/<lang>/<section>.json pools (latest news and
+ * collaborations in publishedAt order, other blocks shuffled per
+ * visit). No-JS
  * readers keep the card, related cross-links and sources.
  */
 export function stripSidebar(html: string, section: string): string {
