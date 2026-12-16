@@ -248,7 +248,7 @@ ok(ldBlocks.length === 1, 'news detail one JSON-LD block (page only)');
 ok(
   ldBlocks[0]['@type'] === 'WebPage' &&
     ldBlocks[0].breadcrumb?.['@type'] === 'BreadcrumbList' &&
-    ldBlocks[0].breadcrumb.itemListElement.length === 3 &&
+    ldBlocks[0].breadcrumb.itemListElement.length === 2 &&
     ldBlocks[0].datePublished,
   'news detail concise JSON-LD (WebPage + breadcrumb)',
 );
@@ -398,9 +398,17 @@ for (const lang of LANGS) {
   const collabItems = JSON.parse(read('data/list/collab/en/items.json'));
   ok(collabItems.length === collabCount, 'collab items stored once');
   ok(
-    Object.values(collabManifest.categories).reduce((a, p) => a + p.length, 0) ===
-      collabCount,
-    'collab category positions cover all records once',
+    collabManifest.filters['all-all'].length === collabCount &&
+      Object.keys(collabManifest.filters).length === 7 * 8,
+    'collab combined category x region filter positions',
+  );
+  ok(
+    collabManifest.filters['brands-jp'].length <=
+      collabManifest.filters['brands-all'].length &&
+      collabManifest.filters['brands-jp'].every((pos) =>
+        collabManifest.filters['all-jp'].includes(pos),
+      ),
+    'collab AND filter is the intersection of its sides',
   );
   const searchManifest = JSON.parse(read('data/search/en/manifest.json'));
   const firstShard = JSON.parse(

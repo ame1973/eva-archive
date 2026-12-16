@@ -29,16 +29,14 @@ const slugs = JSON.parse(
   fs.readFileSync(path.join(root, 'data', 'slugs.json'), 'utf8'),
 );
 const PREFIXES = ['', 'zh-Hant', 'yue', 'zh-Hans', 'ja', 'ko', 'es', 'fr'];
-const ORIGIN = 'https://eva.huanxiang.io';
 
 function stubHtml(target) {
-  /* ~38k stubs: the target URL is carried once by the canonical
-     and once by the refresh; no script (meta refresh works
-     without JS and is the redirect search engines follow) and a
-     short anchor label. ASCII-only, so no charset declaration. */
+  /* ~38k stubs: a zero-second meta refresh is the redirect
+     search engines follow (treated as permanent), so no script
+     and no duplicate canonical; short anchor label. ASCII-only,
+     so no charset declaration. */
   return (
     '<!DOCTYPE html><html><head><title>EVA Archive</title>' +
-    `<link rel=canonical href="${ORIGIN}${target}">` +
     '<meta name=robots content="noindex,follow">' +
     `<meta http-equiv=refresh content="0;url=${target}">` +
     `</head><body><a href="${target}">EVA Archive</a></body></html>\n`

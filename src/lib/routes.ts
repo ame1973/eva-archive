@@ -117,19 +117,23 @@ export function conciseJsonLd(data: object): object {
   if (crumbs) {
     out.breadcrumb = {
       '@type': 'BreadcrumbList',
+      /* Section + current page only: the home item repeats the
+         site name and root URL in every detail page. */
       itemListElement: (
         crumbs.itemListElement as Record<string, unknown>[]
-      ).map((item, i, all) => {
-        const entry: Record<string, unknown> = {
-          '@type': 'ListItem',
-          position: item.position,
-          name: item.name,
-        };
-        /* The current page's own URL is the canonical; Google
-           accepts a breadcrumb whose last item omits `item`. */
-        if (i < all.length - 1) entry.item = item.item;
-        return entry;
-      }),
+      )
+        .slice(-2)
+        .map((item, i, all) => {
+          const entry: Record<string, unknown> = {
+            '@type': 'ListItem',
+            position: i + 1,
+            name: item.name,
+          };
+          /* The current page's own URL is the canonical; Google
+             accepts a breadcrumb whose last item omits `item`. */
+          if (i < all.length - 1) entry.item = item.item;
+          return entry;
+        }),
     };
   }
   return out;
