@@ -169,12 +169,13 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
   }
   if (full && r.images?.length) {
     /* Detail-page gallery: every additional source image, in
-       source order, click opens the full-size file. List cards
-       keep the single main image. */
+       source order. No link wrapper: the shell lightbox opens
+       .view images in place with prev/next. List cards keep the
+       single main image. */
     const figs = r.images
       .map((im) => {
         const src = im.src.startsWith('assets/') ? '/' + im.src : im.src;
-        return `<figure><a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="${esc(en(im.altKey))}" data-i18n-alt="nw.r.${rid}.${im.altKey}" loading="lazy" decoding="async"></a><figcaption><span data-i18n="nw.r.${rid}.${im.altKey}">${esc(en(im.altKey))}</span></figcaption></figure>`;
+        return `<figure><img src="${esc(src)}" alt="${esc(en(im.altKey))}" data-i18n-alt="nw.r.${rid}.${im.altKey}" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${rid}.${im.altKey}">${esc(en(im.altKey))}</span></figcaption></figure>`;
       })
       .join('');
     out.push(`        <div class="newsgallery">${figs}</div>`);
