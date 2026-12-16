@@ -1,0 +1,70 @@
+name: Astro migration
+
+# Branch-only pipeline for the Astro migration: validate, build,
+# test and report the dist size. Production deploys stay on the
+# Pages workflow (main, Next.js) and are not touched here.
+on:
+  push:
+    branches: [feat/astro-migration]
+    paths-ignore:
+      - '**.md'
+  pull_request:
+    branches: [feat/astro-migration]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: astro-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/cache@v4
+        with:
+          path: |
+            node_modules
+            .astro
+          key: ${{ runner.os }}-astro-${{ hashFiles('package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-astro-
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - run: npm run validate
+      - name: Build (Astro)
+        run: |
+          start=$(date +%s)
+          npm run build:astro
+          echo "BUILD_SECONDS=$(( $(date +%s) - start ))" >> "$GITHUB_ENV"
+      - run: npm test
+      - name: Dist size report
+        run: |
+          {
+            echo "## Astro dist report"
+            echo ""
+            echo "- Build time: ${BUILD_SECONDS}s"
+            echo "- Total: $(du -sh dist | cut -f1) ($(find dist -type f | wc -l) files)"
+            echo "- HTML: $(find dist -name '*.html' | wc -l) files"
+            echo ""
+            echo "| Path | Size |"
+            echo "| --- | --- |"
+            for d in dist/data dist/assets dist/sitemap dist/_astro dist/news; do
+              echo "| $d | $(du -sh "$d" | cut -f1) |"
+            done
+            echo ""
+            echo "Largest JS/CSS chunks:"
+            echo '```'
+            ls -S dist/_astro | head -10 | while read -r f; do
+              echo "$(du -h "dist/_astro/$f" | cut -f1)  $f"
+            done
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          du -sh dist
+          find dist -type f | wc -l
