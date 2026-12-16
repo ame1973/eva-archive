@@ -63,7 +63,7 @@ const walk = (dir, rel) => {
       if (PREFIXED.includes(segs[0])) lang = segs.shift();
       if (segs.length === 2 && DETAIL_SECTIONS.includes(segs[0])) {
         const size = fs.statSync(path.join(dir, entry.name)).size;
-        if (size > 4000) {
+        if (size > 2000) {
           const key = `${lang}:${segs[0]}`;
           realDetail[key] = (realDetail[key] ?? 0) + 1;
         } else {
@@ -234,8 +234,11 @@ const ldBlocks = [...detail.matchAll(/application\/ld\+json">([^<]+)/g)].map(
 );
 ok(ldBlocks.length === 1, 'news detail one JSON-LD block (page only)');
 ok(
-  ldBlocks[0]['@graph']?.[1]?.['@type'] === 'BreadcrumbList',
-  'news detail breadcrumb JSON-LD',
+  ldBlocks[0]['@type'] === 'WebPage' &&
+    ldBlocks[0].breadcrumb?.['@type'] === 'BreadcrumbList' &&
+    ldBlocks[0].breadcrumb.itemListElement.length === 3 &&
+    ldBlocks[0].datePublished,
+  'news detail concise JSON-LD (WebPage + breadcrumb)',
 );
 const homeLd = [...home.matchAll(/application\/ld\+json">([^<]+)/g)];
 ok(homeLd.length === 2, 'home keeps site + page JSON-LD');
@@ -249,6 +252,28 @@ ok(
   ),
   'collab detail canonical',
 );
+
+/* ---- slim pages: shell from cached asset, noscript nav ---- */
+ok(
+  detail.includes('<script src="/shell/zh-Hant.js" data-view="news"></script>'),
+  'news detail loads shell asset',
+);
+ok(!detail.includes('class="mainnav"'), 'news detail shell not server-rendered');
+ok(!detail.includes('cloudflareinsights'), 'news detail beacon client-injected');
+ok(
+  detail.includes('<noscript><nav class="nsnav"') &&
+    detail.includes('href="/zh-Hant/news/"'),
+  'news detail noscript nav',
+);
+ok(detail.includes('<title>') && detail.includes('class="offlinks"'), 'news detail content server-rendered');
+for (const lang of LANGS) {
+  const shellJs = read(`shell/${lang}.js`);
+  ok(shellJs.includes('mainnav') && shellJs.includes('toolbar'), `${lang} shell asset mainnav`);
+  ok(shellJs.includes('langSel') && shellJs.includes('spoilToggle'), `${lang} shell asset search + language`);
+  ok(shellJs.includes("localStorage.getItem('eva-lang')"), `${lang} shell asset preferences init`);
+  ok(shellJs.includes('fonts.googleapis.com'), `${lang} shell asset font stylesheet`);
+  ok(shellJs.includes('sitefooter') && shellJs.includes('backTop'), `${lang} shell asset footer`);
+}
 
 const bookmarks = read('bookmarks/index.html');
 ok(
@@ -397,7 +422,8 @@ for (const lang of LANGS) {
   ok(pilgrimage.includes('pilgrimage-map') && pilgrimage.includes('.css'), 'pilgrimage keeps MapLibre CSS');
   ok(!home.includes('pilgrimage-map'), 'home has no MapLibre CSS/JS');
   const sw = read('sw.js');
-  ok(sw.includes("VERSION = 'v3'"), 'service worker v3');
+  ok(sw.includes("VERSION = 'v4'"), 'service worker v4');
+  ok(sw.includes('/shell/'), 'sw shell asset network-first');
   ok(sw.includes('/_astro/') && sw.includes('/data/bookmarks/'), 'sw cache strategies');
   /* Date model (docs/DATA.md): publishedAt is the earliest source
      date; eventPeriod is separate; no legacy date field. */

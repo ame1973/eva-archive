@@ -45,6 +45,27 @@ import {
   type SearchEntryTuple,
 } from '../../lib/search-entry';
 
+/* Slim pages (detail / news pagination) load the shell top from
+   the cached per-language asset; the footer is appended here,
+   before any shell control is wired below. View pages render the
+   whole shell server-side and have no __evaShell. */
+declare global {
+  interface Window {
+    __evaShell?: {
+      foot: () => void;
+      side: {
+        related: string;
+        latest: string;
+        random: string;
+        shuffle: string;
+        viewAll: string;
+        sections: Record<string, string>;
+      };
+    };
+  }
+}
+window.__evaShell?.foot();
+
 const main = document.getElementById('main');
 const view = main?.getAttribute('data-view') ?? 'home';
 const shellView = main?.getAttribute('data-shell-view') ?? view;
@@ -1025,6 +1046,20 @@ initPageRuntime(view, { newsPage });
   const dest = h.split('/')[0];
   if (dest && dest !== shellView && dest !== view) fromHash();
   window.addEventListener('hashchange', fromHash);
+}
+
+/* Cloudflare beacon: view pages carry the script tag
+   server-side; slim pages get it injected here instead of
+   repeating the tag in tens of thousands of pages. */
+if (
+  import.meta.env.PROD &&
+  !document.querySelector('script[src*="cloudflareinsights"]')
+) {
+  const beacon = document.createElement('script');
+  beacon.defer = true;
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.dataset.cfBeacon = '{"token": "e39f52014d76465b882ba416f86095c4"}';
+  document.body.appendChild(beacon);
 }
 
 /* ---------------- service worker (production only) ---------------- */

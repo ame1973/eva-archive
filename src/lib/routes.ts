@@ -71,6 +71,51 @@ export interface RenderedPage {
   newsPage?: number;
   prevHref?: string | null;
   nextHref?: string | null;
+  /** Detail / news-pagination pages: essential SEO head only, shell
+   *  injected from the cached per-language asset (see BaseLayout). */
+  slim?: boolean;
+}
+
+
+/**
+ * Concise JSON-LD for slim pages: keep the WebPage identity
+ * (name, description, language, publish date) and the breadcrumb
+ * trail, drop the @id/url duplication, isPartOf and
+ * primaryImageOfPage (canonical + og:image already carry those).
+ * View pages keep the full graph from lib/seo.ts.
+ */
+export function conciseJsonLd(data: object): object {
+  const graph = (data as { '@graph'?: Record<string, unknown>[] })['@graph'];
+  if (!Array.isArray(graph)) return data;
+  const page = graph.find((node) => node['@type'] === 'WebPage') ?? {};
+  const crumbs = graph.find((node) => node['@type'] === 'BreadcrumbList');
+  const out: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: page.name,
+    description: page.description,
+    inLanguage: page.inLanguage,
+  };
+  if (page.datePublished) out.datePublished = page.datePublished;
+  if (crumbs) {
+    out.breadcrumb = {
+      '@type': 'BreadcrumbList',
+      itemListElement: (
+        crumbs.itemListElement as Record<string, unknown>[]
+      ).map((item, i, all) => {
+        const entry: Record<string, unknown> = {
+          '@type': 'ListItem',
+          position: item.position,
+          name: item.name,
+        };
+        /* The current page's own URL is the canonical; Google
+           accepts a breadcrumb whose last item omits `item`. */
+        if (i < all.length - 1) entry.item = item.item;
+        return entry;
+      }),
+    };
+  }
+  return out;
 }
 
 export function renderView(view: string, lang: Lang): RenderedPage | null {
@@ -97,7 +142,8 @@ export function renderDetail(
     shellView: section,
     html: slimHtml(detailPageHtml(item, lang)),
     metadata: detailMetadata(item, lang) as unknown as EvaMetadata,
-    jsonLd: [detailJsonLd(item, lang)],
+    jsonLd: [conciseJsonLd(detailJsonLd(item, lang))],
+    slim: true,
   };
 }
 
@@ -131,7 +177,8 @@ export function renderNewsPage(
     shellView: 'news',
     html: slimHtml(content.html),
     metadata,
-    jsonLd: [pageJsonLdFor('news', lang)],
+    jsonLd: [conciseJsonLd(pageJsonLdFor('news', lang))],
+    slim: true,
     newsPage: pageNumber,
     prevHref:
       pageNumber > 1 ? absoluteUrl(pagePath(pageNumber - 1)) : null,

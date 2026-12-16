@@ -412,3 +412,9 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .albumcard .albnote{line-height:1.8}
 .albumcard .albh{font-family:var(--serif);color:var(--acc);letter-spacing:.06em;margin:14px 0 4px;font-size:calc(15.5px*var(--fscale,1))}
 .card p,.cx p,.scene p{line-height:1.8}
+
+/* Minimal no-JS navigation on slim pages (detail / news
+   pagination), where the full shell is client-injected. */
+.nsnav{display:flex;flex-wrap:wrap;gap:8px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.nsnav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);padding:6px 12px}
+.nsnav a:hover{border-color:var(--acc);color:var(--acc)}
