@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://srw.wiki.cre.jp/wiki/%E3%82%B2%E3%83%BC%E3%83%A0",
-   "label": "srw.wiki.cre.jp "
+   "label": "srw.wiki.cre.jp",
+   "publishedAt": null
   },
   {
    "href": "https://otakumode.com/otapedia/anime/neon_genesis_evangelion/games",
-   "label": "Tokyo Otaku Mode "
+   "label": "Tokyo Otaku Mode",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Secret of Evangelion, Detective Evangelion et Battle Orchestra (2006–2007) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2006",
+  "end": "2007"
+ }
 }

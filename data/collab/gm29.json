@@ -21,15 +21,18 @@
  "sources": [
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000279.000025121.html",
-   "label": "prtimes.jp "
+   "label": "prtimes.jp",
+   "publishedAt": null
   },
   {
    "href": "https://Www.globenewswire.com/news-release/2019/02/01/1709054/0/en/Ragnarok-M-Eternal-Love-in-Collaboration-with-Neon-Genesis-Evangelion-and-Preliminary-Unaudited-4Q-2018-Revenue.html",
-   "label": "GlobeNewswire "
+   "label": "GlobeNewswire",
+   "publishedAt": "2019-02-01"
   },
   {
    "href": "https://www.oricon.co.jp/pressrelease/3058265/",
-   "label": "Oricon "
+   "label": "Oricon",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -84,5 +87,11 @@
    "Collaborations Ragnarok M et Kotodaman (2019) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2019-02-01",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2019",
+  "end": null
+ }
 }

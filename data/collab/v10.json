@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://hobby.watch.impress.co.jp/docs/news/1257534.html",
-   "label": "hobby.watch.impress.co.jp "
+   "label": "hobby.watch.impress.co.jp",
+   "publishedAt": null
   },
   {
    "href": "https://www.nippon.com/ja/articles/-/7659",
-   "label": "www.nippon.com "
+   "label": "www.nippon.com",
+   "publishedAt": null
   },
   {
    "href": "https://smallworlds.jp/en/area/eva_hangar/",
-   "label": "SMALL WORLDS "
+   "label": "SMALL WORLDS",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Small Worlds Tokyo : hangar Evangelion et Tokyo-III (2020) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2020",
+  "end": null
+ }
 }

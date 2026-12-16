@@ -22,11 +22,13 @@
  "sources": [
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000096.000047942.html",
-   "label": "Tencent Games 公式新聞稿 "
+   "label": "Tencent Games 公式新聞稿",
+   "publishedAt": null
   },
   {
    "href": "https://www.animenewsnetwork.com/press-release/2021-04-15/suit-up-angels-are-invading-today-in-dragon-raja-x-evangelion-crossover-event/.171748",
-   "label": "Anime News Network "
+   "label": "Anime News Network",
+   "publishedAt": "2021-04-15"
   }
  ],
  "i18n": {
@@ -81,5 +83,11 @@
    "Collaborations Dragon Raja et Shironeko Project (2021) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2021-04-15",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2021",
+  "end": null
+ }
 }

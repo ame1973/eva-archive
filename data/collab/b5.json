@@ -26,19 +26,23 @@
  "sources": [
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000005.000145046.html",
-   "label": "PR TIMES "
+   "label": "PR TIMES",
+   "publishedAt": null
   },
   {
    "href": "https://hobby.dengeki.com/news/3019131/",
-   "label": "電撃ホビーウェブ "
+   "label": "電撃ホビーウェブ",
+   "publishedAt": null
   },
   {
    "href": "https://www.evastore.jp/shop/",
-   "label": "EVANGELION STORE "
+   "label": "EVANGELION STORE",
+   "publishedAt": null
   },
   {
    "href": "https://www.eva-info.jp/26564",
-   "label": "EVA INFO JP "
+   "label": "EVA INFO JP",
+   "publishedAt": "2026-04-17"
   }
  ],
  "i18n": {
@@ -93,5 +97,11 @@
    "Visuel des pelles A.T.FIELD EVANGELION WORK × Kinzo : violet-vert Unité-01 et rouge Unité-02"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2026-04-17",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2024",
+  "end": null
+ }
 }

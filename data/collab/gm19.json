@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://game.watch.impress.co.jp/docs/news/457313.html",
-   "label": "game.watch.impress.co.jp "
+   "label": "game.watch.impress.co.jp",
+   "publishedAt": null
   },
   {
    "href": "https://www.bandainamcoent.co.jp/corporate/press/pdf/20110825-2.pdf",
-   "label": "Bandai Namco 公式新聞稿 "
+   "label": "Bandai Namco 公式新聞稿",
+   "publishedAt": "2011-08-25"
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Jeu de rythme-action PSP Evangelion: 3nd Impact (2011) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2011-08-25",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2011",
+  "end": null
+ }
 }

@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://prtimes.jp/main/html/rd/p/000000002.000005894.html",
-   "label": "PR TIMES "
+   "label": "PR TIMES",
+   "publishedAt": null
   },
   {
    "href": "https://gigazine.net/news/20121009-jra-evangelion/",
-   "label": "GIGAZINE "
+   "label": "GIGAZINE",
+   "publishedAt": "2012-10-09"
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "« Projet d'Instrumentalité » JRA : EVA et les courses hippiques (2012) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2012-10-09",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2012",
+  "end": null
+ }
 }

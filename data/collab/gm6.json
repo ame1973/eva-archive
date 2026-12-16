@@ -20,11 +20,13 @@
  "sources": [
   {
    "href": "https://bandai-a.akamaihd.net/corp/press/100000922373405.pdf",
-   "label": "Bandai "
+   "label": "Bandai",
+   "publishedAt": null
   },
   {
    "href": "https://news.mynavi.jp/article/20200416-1018332/",
-   "label": "マイナビニュース "
+   "label": "マイナビニュース",
+   "publishedAt": "2020-04-16"
   }
  ],
  "i18n": {
@@ -79,5 +81,11 @@
    "Evatchi : élever des Anges dans un Tamagotchi (2020) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2020-04-16",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2020",
+  "end": null
+ }
 }

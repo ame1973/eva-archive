@@ -23,7 +23,7 @@ export const dynamic = 'force-static';
 /* Split into a sitemap index: views/feeds, undated content, and
    news by year — no single multi-MB sitemap file. */
 export function generateSitemaps(): { id: string }[] {
-  const years = [...new Set(news.map((r) => (r.publishedAt ?? r.date).slice(0, 4)))].sort();
+  const years = [...new Set(news.map((r) => r.publishedAt.slice(0, 4)))].sort();
   return [
     { id: 'views' },
     { id: 'content' },
@@ -37,7 +37,9 @@ export default async function sitemap({
   id: Promise<string>;
 }): Promise<MetadataRoute.Sitemap> {
   const id = await idPromise;
-  const latestNews = (news[0]?.publishedAt ?? news[0]?.date) ? new Date((news[0].publishedAt ?? news[0].date) + 'T00:00:00Z') : undefined;
+  const latestNews = news[0]?.publishedAt
+    ? new Date(news[0].publishedAt + 'T00:00:00Z')
+    : undefined;
   const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
     (view) =>
       LANGS.map((lang) => ({
@@ -58,7 +60,7 @@ export default async function sitemap({
   const detailUrls = items.flatMap((d) =>
     LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath(d.path, lang)),
-      ...(d.publishedAt
+      ...(d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt)
         ? { lastModified: new Date(d.publishedAt + 'T00:00:00Z') }
         : {}),
     })),

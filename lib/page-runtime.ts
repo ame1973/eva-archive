@@ -390,10 +390,11 @@ interface NewsShardItem {
   image: string | null;
   link: string;
   source: string;
-  date: string;
-  /** ISO publish date (card date); eventPeriod is separate. */
-  publishedAt?: string;
-  eventPeriod?: string | null;
+  /** Earliest source date (card date); eventPeriod is separate. */
+  publishedAt: string;
+  publishedStatus: string;
+  eventPeriod: { start: string; end?: string | null } | null;
+  sources: { href: string; label: string; publishedAt: string | null }[];
   title: string;
   short: string;
   points: string[];
@@ -413,7 +414,14 @@ interface NewsManifest {
     cat: Record<string, string>;
     region: Record<string, string>;
     readOriginal: string;
+    date: DateLabels;
   };
+}
+interface DateLabels {
+  published: string;
+  provisional: string;
+  period: string;
+  unconfirmed: string;
 }
 let newsLabels: NewsManifest['labels'] | null = null;
 
@@ -424,14 +432,14 @@ interface CollabShardItem {
   regions: string[];
   searchIdx: number | null;
   unconfirmed: boolean;
-  publishedAt?: string | null;
-  publishedDisplay?: string | null;
-  eventPeriod?: string | null;
+  publishedAt: string | null;
+  publishedStatus: string;
+  eventPeriod: { start: string; end?: string | null } | null;
   title: string;
   org: string;
   short: string;
   images: { src: string; strip: number; alt: string }[];
-  sources: { href: string; label: string }[];
+  sources: { href: string; label: string; publishedAt: string | null }[];
 }
 
 interface CollabManifest {
@@ -445,6 +453,7 @@ interface CollabManifest {
     src: string;
     unconf: string;
     region: Record<string, string>;
+    date: DateLabels;
   };
 }
 let collabLabels: CollabManifest['labels'] | null = null;
@@ -613,6 +622,37 @@ function renderPager(): void {
   if (empty) empty.hidden = newsTotal > 0;
 }
 
+/* Client twin of dateLineHtml in lib/dates.ts: published date
+ * (earliest source) first, event period separately labelled. */
+function dateLineClientHtml(
+  item: {
+    publishedAt: string | null;
+    eventPeriod: { start: string; end?: string | null } | null;
+    publishedStatus: string;
+  },
+  labels: DateLabels | undefined,
+): string {
+  const period = item.eventPeriod?.start
+    ? item.eventPeriod.end && item.eventPeriod.end !== item.eventPeriod.start
+      ? `${item.eventPeriod.start} – ${item.eventPeriod.end}`
+      : item.eventPeriod.start
+    : null;
+  return (
+    `<p class="dateline"><span class="dateitem"><span class="klabel">${esc(labels?.published ?? 'Published')}</span> ` +
+    (item.publishedAt
+      ? `<time datetime="${escAttr(item.publishedAt)}">${esc(item.publishedAt)}</time>` +
+        (item.publishedStatus === 'provisional'
+          ? ` ${esc(labels?.provisional ?? '(earliest known)')}`
+          : '')
+      : esc(labels?.unconfirmed ?? 'Unconfirmed')) +
+    `</span>` +
+    (period
+      ? `<span class="dateitem"><span class="klabel">${esc(labels?.period ?? 'Event period')}</span> <time datetime="${escAttr(item.eventPeriod!.start)}">${esc(period)}</time></span>`
+      : '') +
+    `</p>`
+  );
+}
+
 /* Client twin of newsCardHtml in lib/news.ts (same classes and
  * data-i18n keys, so share/bookmark/search-jump keep working). */
 function newsCardClientHtml(item: NewsShardItem): string {
@@ -623,8 +663,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
   ];
   if (item.image) {
     parts.push(
-      `<figure class="cardimg"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"><figcaption><time datetime="${escAttr(item.publishedAt ?? '')}"><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></time></figcaption></figure>`,
-    );
+      `<figure class="cardimg"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"><figcaption><time datetime="${escAttr(item.publishedAt)}">${esc(item.publishedAt)}</time></figcaption></figure>`,    );
   }
   const tags =
     `<span class="newstag"><span>${esc(newsLabels?.cat[item.cat] ?? item.cat)}</span></span>` +
@@ -635,10 +674,8 @@ function newsCardClientHtml(item: NewsShardItem): string {
           `<span class="regiontag"><span>${esc(newsLabels!.region[g])}</span></span>`,
       )
       .join('');
-  parts.push(
-    `<p class="newsmeta">${tags}<time class="newsdate" datetime="${escAttr(item.publishedAt ?? '')}"><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></time></p>`,
-  );
-  parts.push(
+  parts.push(`<p class="newsmeta">${tags}</p>`);
+  parts.push(dateLineClientHtml(item, newsLabels?.date));  parts.push(
     `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><span data-i18n="nw.r.${escAttr(item.id)}.t">${item.title}</span></a></h3>`,
   );
   parts.push(
@@ -656,10 +693,21 @@ function newsCardClientHtml(item: NewsShardItem): string {
         '</ul>',
     );
   }
-  if (item.link) {
+  const srcs = item.sources?.length
+    ? item.sources
+    : item.link
+      ? [{ href: item.link, label: item.source, publishedAt: item.publishedAt }]
+      : [];
+  if (srcs.length) {
     parts.push(
-      `<div class="offlinks"><a class="offbtn primary" href="${escAttr(item.link)}" target="_blank" rel="noopener"><span>${esc(newsLabels?.readOriginal ?? '')}</span> · ${esc(item.source)} ↗</a></div>`,
-    );
+      '<div class="offlinks">' +
+        srcs
+          .map(
+            (src, i) =>
+              `<a class="offbtn${i === 0 ? ' primary' : ''}" href="${escAttr(src.href)}" target="_blank" rel="noopener"><span>${esc(newsLabels?.readOriginal ?? '')}</span> · ${esc(src.label)}${src.publishedAt ? ` · ${esc(src.publishedAt)}` : ''} ↗</a>`,
+          )
+          .join('') +
+        '</div>',    );
   }
   parts.push('</article>');
   return parts.join('');
@@ -934,17 +982,13 @@ function collabCardClientHtml(item: CollabShardItem): string {
     }</a></h3>` +
     imgHtml +
     `<p class="regionline">${regionTags}</p>` +
-    `<p class="orgline"><span class="klabel"><span>${esc(collabLabels?.org ?? '')}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +
-    `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${item.short}</span></p>` +
-    (item.publishedAt
-      ? `<p class="newsmeta"><time class="newsdate" datetime="${escAttr(item.publishedAt)}">${esc(item.publishedDisplay ?? item.publishedAt)}</time></p>`
-      : '') +
+    dateLineClientHtml(item, collabLabels?.date) +
+    `<p class="orgline"><span class="klabel"><span>${esc(collabLabels?.org ?? '')}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +    `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${item.short}</span></p>` +
     '<div class="offlinks">' +
     item.sources
       .map(
         (s) =>
-          `<a class="offbtn" href="${escAttr(s.href)}" target="_blank" rel="noopener"><span>${esc(collabLabels?.src ?? '')}</span> · ${esc(s.label)}↗</a>`,
-      )
+          `<a class="offbtn" href="${escAttr(s.href)}" target="_blank" rel="noopener"><span>${esc(collabLabels?.src ?? '')}</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}↗</a>`,      )
       .join('') +
     '</div></div>'
   );

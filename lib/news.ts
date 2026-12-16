@@ -3,37 +3,29 @@ import path from 'node:path';
 import type { LocalizedText } from './i18n';
 import newsSearchIdx from '../data/news-search-idx.json';
 import { slugFor } from './slugs';
-import {
-  eventPeriodLocalized,
-  formatLocalizedDate,
-  publishedAtOf,
-  type EventPeriod,
-} from './dates';
-
-export type { EventPeriod };
+import { dateLineHtml, dateSortKey, type EventPeriod, type PublishedStatus, type SourceRef } from './dates';
 
 /**
  * Latest-news records, one JSON file per item: data/news/<id>.json.
- * Adding news = add one such file only (fields: id, date, category,
- * publishedAt?, eventPeriod? — see lib/dates.ts for the date rule:
- * publishedAt/date is the earliest source date shown on cards and
- * used for sorting/RSS/sitemap; eventPeriod is the separate event
- * run and is never a publish date,
- * regions, search, image, link, source, i18n{date,t,short,full,d,p1..};
- * short = brief summary for lists/share, full = detailed translated
+ * Adding news = add one such file only (fields: id, publishedAt,
+ * eventPeriod, sources, category, regions, search, image, link,
+ * source, i18n{date,t,short,full,d,p1..}; publishedAt is the
+ * earliest source publication date and is what cards show and
+ * lists sort by; eventPeriod is the event/sale period, shown
+ * separately — never conflated (see lib/dates.ts); * short = brief summary for lists/share, full = detailed translated
  * summary/key points for the detail page — never a verbatim repost,
  * always link the original). Cards, pagination and nw.r.* strings
  * are derived at build time. Server-only; never import client-side.
  */
 export interface NewsRecord {
   id: string;
-  /** Earliest source date (legacy name for publishedAt). */
-  date: string;
-  /** Explicit publish date; overrides `date` when present. */
-  publishedAt?: string;
-  /** Separate event run; never used as the publish date. */
-  eventPeriod?: EventPeriod;
-  category: string;
+  /** Earliest source publication date (YYYY-MM-DD). */
+  publishedAt: string;
+  publishedStatus: PublishedStatus;
+  /** Event/sale/exhibition period, when confirmed; else null. */
+  eventPeriod: EventPeriod | null;
+  /** Every source with its own publication date (null = unknown). */
+  sources: SourceRef[];  category: string;
   regions: string[];
   search: string;
   image: string | null;
@@ -90,21 +82,17 @@ function loadNews(): NewsRecord[] {
     }
     records.push(r);
   }
-  // Newest published first: (publishedAt, id) descending. The
-  // event period never affects ordering.
+  // Newest published first: (publishedAt, id) descending.
   return records.sort(
     (a, b) =>
-      (publishedAtOf(b) ?? '').localeCompare(publishedAtOf(a) ?? '') ||
-      b.id.localeCompare(a.id),
+      dateSortKey(b.publishedAt).localeCompare(dateSortKey(a.publishedAt)) ||      b.id.localeCompare(a.id),
   );
 }
 
 const news: NewsRecord[] = loadNews();
 export default news;
 
-export const LATEST_NEWS_DATE: string | null =
-  (news[0] && publishedAtOf(news[0])) || null;
-export const NEWS_PER_PAGE = 30;
+export const LATEST_NEWS_DATE: string | null = news[0]?.publishedAt ?? null;export const NEWS_PER_PAGE = 30;
 export const NEWS_PAGES = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
 
 function esc(x: unknown): string {
@@ -122,15 +110,6 @@ function esc(x: unknown): string {
 export function newsCardHtml(r: NewsRecord, full = false): string {
   const rid = r.id;
   const en = (suf: string): string => (r.i18n[suf] ?? ['', '', '', ''])[3];
-  /* Card date is the publish date (earliest source date). When an
-     explicit publishedAt overrides the legacy date, the display
-     string is derived from it (lib/localize.ts does the same for
-     the other languages); the event period is shown separately
-     on the detail page only. */
-  const publishedAt = publishedAtOf(r) ?? r.date;
-  const publishedDisplay = r.publishedAt
-    ? formatLocalizedDate(r.publishedAt)[3]
-    : en('date');
   const idx = (newsSearchIdx as Record<string, number>)[rid];
   const out: string[] = [
     `      <article class="card newscard" data-news-id="${esc(rid)}" data-newscat="${esc(r.category)}" data-region="${esc(r.regions.join(' '))}" data-search="${esc(r.search)}"${idx != null ? ` data-search-idx="${idx}"` : ''}>`,
@@ -138,27 +117,20 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
   if (r.image) {
     const src = r.image.startsWith('assets/') ? '/' + r.image : r.image;
     out.push(
-      `        <figure class="cardimg"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"><figcaption><time datetime="${esc(publishedAt)}"><span data-i18n="nw.r.${rid}.date">${esc(publishedDisplay)}</span></time></figcaption></figure>`,
-    );
+      `        <figure class="cardimg"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"><figcaption><time datetime="${esc(r.publishedAt)}">${esc(r.publishedAt)}</time></figcaption></figure>`,    );
   }
   let tags = `<span class="newstag"><span data-i18n="${CATKEY[r.category] ?? 'nw.cOfficial'}"></span></span>`;
   tags += r.regions
     .filter((g) => g in REGKEY)
     .map((g) => `<span class="regiontag"><span data-i18n="${REGKEY[g]}"></span></span>`)
     .join('');
-  out.push(
-    `        <p class="newsmeta">${tags}<span class="newsdate"><span data-i18n="nw.r.${rid}.date">${esc(en('date'))}</span></span></p>`,
-  );
+  out.push(`        <p class="newsmeta">${tags}</p>`);
+  out.push('        ' + dateLineHtml(r));
   out.push(
     full
       ? `        <h3><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></h3>`
       : `        <h3><a class="cardtitlelink" href="/news/${slugFor('news', rid)}/"><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></a></h3>`,
   );
-  if (full && r.eventPeriod) {
-    out.push(
-      `        <p class="eventperiod"><span class="klabel"><span data-i18n="nw.eventPeriod">Event period</span></span> <span data-i18n="nw.r.${rid}.eventPeriod">${esc(eventPeriodLocalized(r.eventPeriod)[3])}</span></p>`,
-    );
-  }
   if (full) {
     /* Detail page: article-form full text (headed sections). */
     out.push(
@@ -180,9 +152,21 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
       .join('');
     out.push(`        <ul class="newspts">${lis}</ul>`);
   }
-  if (r.link) {
+  const srcs = r.sources?.length
+    ? r.sources
+    : r.link
+      ? [{ href: r.link, label: r.source ?? '', publishedAt: r.publishedAt }]
+      : [];
+  if (srcs.length) {
     out.push(
-      `        <div class="offlinks"><a class="offbtn primary" href="${esc(r.link)}" target="_blank" rel="noopener"><span data-i18n="nw.readOriginal">Read original</span> · ${esc(r.source ?? '')} ↗</a></div>`,
+      '        <div class="offlinks">' +
+        srcs
+          .map(
+            (s, i) =>
+              `<a class="offbtn${i === 0 ? ' primary' : ''}" href="${esc(s.href)}" target="_blank" rel="noopener"><span data-i18n="nw.readOriginal">Read original</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''} ↗</a>`,
+          )
+          .join('') +
+        '</div>',
     );
   }
   out.push('      </article>');

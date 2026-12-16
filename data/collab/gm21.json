@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://www.monster-strike.com/news/20200427_3.html",
-   "label": "www.monster-strike.com "
+   "label": "www.monster-strike.com",
+   "publishedAt": "2020-04-27"
   },
   {
    "href": "https://www.4gamer.net/games/236/G023612/20150501077/",
-   "label": "4Gamer "
+   "label": "4Gamer",
+   "publishedAt": "2015-05-01"
   },
   {
    "href": "https://static.monster-strike.com/news/20151113_1.html",
-   "label": "Monster Strike 公式 "
+   "label": "Monster Strike 公式",
+   "publishedAt": "2015-11-13"
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Visuel clé Monster Strike × EVA : Shinji et l'Unité-01"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": "2015-05-01",
+ "publishedStatus": "confirmed",
+ "eventPeriod": {
+  "start": "2015",
+  "end": "2021"
+ }
 }

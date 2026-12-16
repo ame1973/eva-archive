@@ -20,15 +20,18 @@
  "sources": [
   {
    "href": "https://hobby.dengeki.com/news/2654/",
-   "label": "hobby.dengeki.com "
+   "label": "hobby.dengeki.com",
+   "publishedAt": null
   },
   {
    "href": "https://www.kadokawa.co.jp/product/201203000606/",
-   "label": "KADOKAWA "
+   "label": "KADOKAWA",
+   "publishedAt": null
   },
   {
    "href": "https://www.nact.jp/artcommons/user/detail/41323",
-   "label": "國立新美術館 Art Commons "
+   "label": "國立新美術館 Art Commons",
+   "publishedAt": null
   }
  ],
  "i18n": {
@@ -83,5 +86,11 @@
    "Evangelion et les sabres japonais : exposition des maîtres forgerons (2012–2014) — image associée"
   ]
  },
- "extraCloseDiv": false
+ "extraCloseDiv": false,
+ "publishedAt": null,
+ "publishedStatus": "unconfirmed",
+ "eventPeriod": {
+  "start": "2013-11-23",
+  "end": "2013-12-23"
+ }
 }
