@@ -61,10 +61,25 @@ function ensureBookmarks(): Promise<void> {
     bookmarksPromise = fetch(`/data/bookmarks/${eva.lang}.json`)
       .then((r) => {
         if (!r.ok) throw new Error(`bookmarks ${r.status}`);
-        return r.json() as Promise<Record<string, BookmarkInfo>>;
+        return r.json() as Promise<Record<string, unknown[]>>;
       })
       .then((data) => {
-        BOOKMARKS = data;
+        /* Tuple entries: [kind, panelId, href, img, alt, title,
+           sub] (scripts/generate-bookmarks.mjs). */
+        BOOKMARKS = Object.fromEntries(
+          Object.entries(data).map(([id, tuple]) => [
+            id,
+            {
+              kind: tuple[0] as BookmarkKind,
+              panelId: (tuple[1] as string | null) ?? undefined,
+              href: (tuple[2] as string | null) ?? undefined,
+              img: tuple[3] as string | null,
+              alt: tuple[4] as string | null,
+              title: tuple[5] as string,
+              sub: tuple[6] as string,
+            },
+          ]),
+        );
       })
       .catch((error) => {
         bookmarksLang = null;
@@ -545,6 +560,51 @@ interface CollabManifest {
 }
 let collabLabels: CollabManifest['labels'] | null = null;
 
+/* Shard items are tuples (field order in
+   scripts/generate-list-shards.mjs); decode once at fetch. */
+type PeriodTuple = [string, string | null] | null;
+const decodePeriod = (period: PeriodTuple) =>
+  period ? { start: period[0], end: period[1] } : null;
+
+function decodeNewsItem(tuple: unknown[]): NewsShardItem {
+  return {
+    id: tuple[0] as string,
+    slug: tuple[1] as string,
+    cat: tuple[2] as string,
+    regions: tuple[3] as string[],
+    searchIdx: tuple[4] as number | null,
+    image: tuple[5] as string | null,
+    publishedAt: tuple[6] as string,
+    releaseAt: tuple[7] as string | null,
+    eventPeriod: decodePeriod(tuple[8] as PeriodTuple),
+    publishedStatus: tuple[9] as string,
+    title: tuple[10] as string,
+    short: tuple[11] as string,
+    points: tuple[12] as string[],
+  };
+}
+
+function decodeCollabItem(tuple: unknown[]): CollabShardItem {
+  return {
+    id: tuple[0] as string,
+    slug: tuple[1] as string,
+    cat: tuple[2] as string,
+    regions: tuple[3] as string[],
+    searchIdx: tuple[4] as number | null,
+    unconfirmed: tuple[5] as boolean,
+    publishedAt: tuple[6] as string | null,
+    releaseAt: tuple[7] as string | null,
+    publishedStatus: tuple[8] as string,
+    eventPeriod: decodePeriod(tuple[9] as PeriodTuple),
+    title: tuple[10] as string,
+    org: tuple[11] as string,
+    short: tuple[12] as string,
+    images: (tuple[13] as [string, number, string][]).map(
+      ([src, strip, alt]) => ({ src, strip, alt }),
+    ),
+  };
+}
+
 const shardCache = new Map<string, Promise<unknown>>();
 
 function fetchShard<T>(url: string): Promise<T> {
@@ -848,9 +908,11 @@ async function loadNewsPage(
       blockIds.map(async (blockId) => {
         blocks.set(
           blockId,
-          await fetchShard<NewsShardItem[]>(
-            `/data/list/news/${eva.lang}/items/${blockId}.json`,
-          ),
+          (
+            await fetchShard<unknown[][]>(
+              `/data/list/news/${eva.lang}/items/${blockId}.json`,
+            )
+          ).map(decodeNewsItem),
         );
       }),
     );
@@ -1187,9 +1249,9 @@ function initCollabList(disposers: (() => void)[]): void {
         fetchShard<CollabManifest>(
           `/data/list/collab/${eva.lang}/manifest.json`,
         ),
-        fetchShard<CollabShardItem[]>(
+        fetchShard<unknown[][]>(
           `/data/list/collab/${eva.lang}/items.json`,
-        ),
+        ).then((tuples) => tuples.map(decodeCollabItem)),
       ]);
       manifest = m;
       collabLabels = m.labels;
