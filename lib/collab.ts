@@ -123,9 +123,13 @@ function esc(x: unknown): string {
  *  list page, shown on the detail page): shipping it in every
  *  list card was most of the list page's weight. */
 export function collabCardHtml(r: CollabRecord, full = false): string {
-  const strips = [...new Set(r.images.map((im) => im.strip))].sort(
+  /* List cards show only the first image strip; the detail page
+     shows every strip (additional source images live there, like
+     the news gallery — keeps list pages light). */
+  const allStrips = [...new Set(r.images.map((im) => im.strip))].sort(
     (a, b) => a - b,
   );
+  const strips = full ? allStrips : allStrips.slice(0, 1);
   const imgHtml = strips
     .map(
       (si) =>

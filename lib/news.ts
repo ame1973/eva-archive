@@ -9,14 +9,20 @@ import { dateLineHtml, dateSortKey, type EventPeriod, type PublishedStatus, type
  * Latest-news records, one JSON file per item: data/news/<id>.json.
  * Adding news = add one such file only (fields: id, publishedAt,
  * releaseAt?, eventPeriod, sources, category, regions, search,
- * image, link, source, i18n{date,t,short,full,d,p1..};
+ * image, images, coverage, link, source,
+ * i18n{date,t,short,full,d,p1..,gal1..};
  * publishedAt is the earliest source publication date and is what
  * cards show and lists sort by; releaseAt is the single-day goods
  * release date and eventPeriod the event/sale period, each shown
  * separately — never conflated (see lib/dates.ts);
  * short = brief summary for lists/share, full = detailed translated
  * summary/key points for the detail page — never a verbatim repost,
- * always link the original). Cards, pagination and nw.r.* strings
+ * always link the original. full must cover every actionable detail
+ * in the source (dates, venues/addresses, prices, registration,
+ * conditions, links) and images[] must carry every source image
+ * beyond the main image, shown as a gallery on the detail page;
+ * coverage records the source-image count so omissions are explicit
+ * (see docs/DATA.md). Cards, pagination and nw.r.* strings
  * are derived at build time. Server-only; never import client-side.
  */
 export interface NewsRecord {
@@ -35,6 +41,19 @@ export interface NewsRecord {
   regions: string[];
   search: string;
   image: string | null;
+  /** Additional source images beyond the main image, in source
+   *  order; rendered as a gallery on the detail page only.
+   *  altKey names the record's i18n alt/caption strings (gal1..). */
+  images?: { src: string; altKey: string }[];
+  /** Completeness audit against the first-party source:
+   *  sourceImages = distinct images in the source article/post,
+   *  detailsChecked = full text verified detail-by-detail.
+   *  Omitted images need an explicit reason. */
+  coverage?: {
+    sourceImages: number;
+    detailsChecked: boolean;
+    imagesOmitted?: string;
+  };
   link: string;
   source: string;
   i18n: {
@@ -149,6 +168,18 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
     out.push(
       `        <p class="newsbody"><span data-i18n="nw.r.${rid}.short">${esc(en('short'))}</span></p>`,
     );
+  }
+  if (full && r.images?.length) {
+    /* Detail-page gallery: every additional source image, in
+       source order, click opens the full-size file. List cards
+       keep the single main image. */
+    const figs = r.images
+      .map((im) => {
+        const src = im.src.startsWith('assets/') ? '/' + im.src : im.src;
+        return `<figure><a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="${esc(en(im.altKey))}" data-i18n-alt="nw.r.${rid}.${im.altKey}" loading="lazy" decoding="async"></a><figcaption><span data-i18n="nw.r.${rid}.${im.altKey}">${esc(en(im.altKey))}</span></figcaption></figure>`;
+      })
+      .join('');
+    out.push(`        <div class="newsgallery">${figs}</div>`);
   }
   const pts = full
     ? []

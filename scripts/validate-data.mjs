@@ -77,12 +77,44 @@ function checkDates(file, r, { requirePublished }) {
   }
 }
 
+const assetExists = (src) =>
+  /^https?:\/\//.test(String(src)) ||
+  fs.existsSync(path.join(root, 'public', String(src).replace(/^\//, '')));
 for (const {file,id,r} of records('news')) {
   if (r.id !== id) errors.push(`${file}: id mismatch`);
   checkDates(file, r, { requirePublished: true });
   for (const f of ['category','source']) if (!r[f]) errors.push(`${file}: missing ${f}`);
   if (!Array.isArray(r.regions) || !r.regions.length) errors.push(`${file}: regions empty`);
   checkI18n(file, r, ['date','t','short','full']);
+  /* Completeness (2026-12-16): full must cover every actionable
+     source detail and every source image must be included (main
+     image + detail gallery) or explicitly omitted with a reason.
+     Records published from 2026-12-16 on must carry coverage;
+     older records gain it during the full re-audit. */
+  const gallery = r.images ?? [];
+  if (!Array.isArray(gallery)) errors.push(`${file}: images must be an array`);
+  else {
+    const seen = new Set(r.image ? [r.image] : []);
+    for (const im of gallery) {
+      if (!im.src || !im.altKey) { errors.push(`${file}: gallery image missing src/altKey`); continue; }
+      if (seen.has(im.src)) errors.push(`${file}: duplicate image ${im.src}`);
+      seen.add(im.src);
+      if (!assetExists(im.src)) errors.push(`${file}: gallery image not found ${im.src}`);
+      checkI18n(file, r, [im.altKey]);
+    }
+  }
+  if (r.image && !assetExists(r.image)) errors.push(`${file}: image not found ${r.image}`);
+  if (r.publishedAt >= '2026-12-16' && !r.coverage)
+    errors.push(`${file}: missing coverage (sourceImages/detailsChecked)`);
+  if (r.coverage) {
+    const included = (r.image ? 1 : 0) + (Array.isArray(gallery) ? gallery.length : 0);
+    if (!Number.isInteger(r.coverage.sourceImages) || r.coverage.sourceImages < 0)
+      errors.push(`${file}: coverage.sourceImages must be a non-negative integer`);
+    else if (included < r.coverage.sourceImages && !r.coverage.imagesOmitted)
+      errors.push(`${file}: ${r.coverage.sourceImages - included} source image(s) omitted without coverage.imagesOmitted reason`);
+    if (r.coverage.detailsChecked !== true)
+      errors.push(`${file}: coverage.detailsChecked must be true once audited`);
+  }
 }
 for (const {file,id,r} of records('collab')) {
   if (r.id !== id) errors.push(`${file}: id mismatch`);
@@ -90,6 +122,10 @@ for (const {file,id,r} of records('collab')) {
   if (!r.category) errors.push(`${file}: missing category`);
   if (!Array.isArray(r.regions) || !r.regions.length) errors.push(`${file}: regions empty`);
   checkI18n(file, r, ['t','o','s','p']);
+  for (const im of r.images ?? []) {
+    if (!im.src || !assetExists(im.src)) errors.push(`${file}: collab image not found ${im.src}`);
+    if (im.altKey) checkI18n(file, r, [im.altKey]);
+  }
 }
 const impactMeta = read(path.join(root,'data','impact-meta.json'));
 for (const [id, r] of Object.entries(impactMeta)) checkDates(`data/impact-meta.json#${id}`, r, { requirePublished: false });
