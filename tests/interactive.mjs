@@ -257,7 +257,7 @@ await page.waitForTimeout(800);
 ok(
   await page.evaluate(
     () =>
-      document.querySelector('#view-collab .grid.g2')?.classList.contains(
+      document.querySelector('#co-brands .grid.g2')?.classList.contains(
         'masonry-on',
       ) || window.innerWidth <= 760,
   ),
