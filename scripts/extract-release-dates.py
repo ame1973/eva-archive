@@ -22,7 +22,7 @@ them is a confirmed single release day:
   products / waves — ambiguous, needs a human);
 - a candidate day already expressed by the record's eventPeriod
   (releaseAt and eventPeriod must not express the same day
-  twice; see docs/DATA.md);
+  twice);
 - records that already carry releaseAt.
 
 Dry-run by default: prints candidate counts, skip reasons and a

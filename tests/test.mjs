@@ -446,7 +446,7 @@ for (const lang of LANGS) {
   ok(sw.includes("VERSION = 'v4'"), 'service worker v4');
   ok(sw.includes('/shell/'), 'sw shell asset network-first');
   ok(sw.includes('/_astro/') && sw.includes('/data/bookmarks/'), 'sw cache strategies');
-  /* Date model (docs/DATA.md): publishedAt is the earliest source
+  /* Date model: publishedAt is the earliest source
      date; eventPeriod is separate; no legacy date field. */
   const record = JSON.parse(
     fs.readFileSync('data/news/eva-10005.json', 'utf8'),

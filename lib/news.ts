@@ -2,8 +2,8 @@
  * News record loading (build time only).
  *
  * One JSON file per record in data/news/ is the single source of
- * truth (see docs/DATA.md for the date model and completeness
- * rules). This module reads, sorts and localises those records for
+ * truth, under the date model and completeness rules
+ * summarised below. This module reads, sorts and localises those records for
  * list cards, detail pages, RSS, search and bookmarks; adding a
  * news item never requires code changes here.
  */
@@ -30,7 +30,7 @@ import { dateLineHtml, dateSortKey, type EventPeriod, type PublishedStatus, type
  * conditions, links) and images[] must carry every source image
  * beyond the main image, shown as a gallery on the detail page;
  * coverage records the source-image count so omissions are explicit
- * (see docs/DATA.md). Cards, pagination and nw.r.* strings
+ * explicitly. Cards, pagination and nw.r.* strings
  * are derived at build time. Server-only; never import client-side.
  */
 export interface NewsRecord {

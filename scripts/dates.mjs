@@ -2,7 +2,7 @@
  * Date rule for the build scripts (mirror of lib/dates.ts; the
  * scripts are plain .mjs and cannot import the TypeScript lib):
  * publishedAt is the earliest source date shown on cards and
- * used for sorting/RSS/sitemap (docs/DATA.md; no legacy date
+ * used for sorting/RSS/sitemap (no legacy date
  * field); eventPeriod is the separate event run and is never a
  * publish date. Dates may be partial (YYYY, YYYY-MM).
  */
