@@ -1,0 +1,27 @@
+---
+/**
+ * Unknown routes redirect home, preserving a legacy #view/sub hash
+ * for the shell to honour — the same behaviour as the Next
+ * app/global-not-found.tsx (the original single-page site fell back
+ * to the home view for any unrecognised hash). The home page's
+ * preferences-init script then lands readers with a saved language
+ * in that language.
+ */
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EVA ARCHIVE</title>
+    <meta name="robots" content="noindex" />
+    <style>
+      html {
+        background: #050505;
+      }
+    </style>
+    <script is:inline>location.replace('/' + location.hash);</script>
+  </head>
+  <body></body>
+</html>
