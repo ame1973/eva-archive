@@ -139,8 +139,8 @@ per-record JSON data against a schema at build time, and Astro's i18n
 routing serves English unprefixed plus seven locale-prefixed
 languages. (The `app/`, `components/` and `lib/` directories still
 hold the shared page-content modules and logic the Astro build
-renders from; the former Next.js runtime is being retired on this
-branch and production switches only after acceptance.)
+renders from; the former Next.js runtime remains only as a legacy fallback
+(`npm run build:next`).)
 
 ```
 src/                        Astro routes, layout, shell and client
@@ -219,7 +219,7 @@ builds never ship stale keys or miss newly added records. See
 
 ```sh
 npm ci
-npm run dev:astro
+npm run dev
 # then open the local URL Astro prints
 ```
 
@@ -228,7 +228,7 @@ Production build (static site to `dist/`), validation and tests:
 ```sh
 npm run validate
 npm run typecheck
-npm run build:astro
+npm run build
 npm test
 ```
 
@@ -241,11 +241,11 @@ for your own deployment.
 
 GitHub Actions builds the static site and publishes it to GitHub Pages
 from the `main` branch, with the custom domain in `public/CNAME`
-(`eva.huanxiang.io`). On the Astro migration branch, the Astro
-workflow validates data, builds, runs the test suite and reports the
-dist size without touching production. CI runs dependency audit,
-typecheck and build; a Lighthouse workflow checks the built site, and
-Dependabot keeps dependencies current.
+(`eva.huanxiang.io`). The Pages workflow validates data, builds with Astro, runs the
+static-output test suite, reports the dist size and publishes
+`dist/`. CI runs dependency audit, validation, build and tests on
+pull requests (and weekly); a Lighthouse workflow checks the built
+site weekly, and Dependabot keeps dependencies current.
 
 ## Brand images and fonts
 

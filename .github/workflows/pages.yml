@@ -1,9 +1,9 @@
 name: Deploy to GitHub Pages
 
-# Build job gates deployment: data validation, then `npm run build`
-# (prebuild generates indexes/shards once, next build type-checks,
-# post-build writes redirect stubs). Audit runs in CI (PR + weekly),
-# not on the deploy path.
+# Astro static build: validate data, build into dist/, run the
+# static-output test suite, then publish dist/ to GitHub Pages.
+# cancel-in-progress stays false and the deploy timeout stays
+# 600000 (owner's explicit settings — do not change).
 on:
   push:
     branches: [main]
@@ -31,18 +31,42 @@ jobs:
           cache: npm
       - uses: actions/cache@v4
         with:
-          path: .next/cache
-          key: ${{ runner.os }}-next-${{ hashFiles('package-lock.json') }}-${{ hashFiles('app/**/*.tsx', 'components/**/*.tsx', 'lib/**/*.ts', 'app/**/*.css') }}
+          path: |
+            node_modules
+            .astro
+          key: ${{ runner.os }}-astro-${{ hashFiles('package-lock.json') }}
           restore-keys: |
-            ${{ runner.os }}-next-${{ hashFiles('package-lock.json') }}-
-            ${{ runner.os }}-next-
+            ${{ runner.os }}-astro-
+      # Optimized dist images are keyed by content hash in the build
+      # (astro.config.mjs); restore-keys lets a data batch reuse every
+      # unchanged image's optimized copy.
+      - uses: actions/cache@v4
+        with:
+          path: .cache/image-opt
+          key: ${{ runner.os }}-image-opt-${{ hashFiles('public/assets/images/**') }}
+          restore-keys: |
+            ${{ runner.os }}-image-opt-
       - run: npm ci --prefer-offline --no-audit --no-fund
       - run: npm run validate
-      - run: npm run build
+      - name: Build (Astro)
+        run: |
+          start=$(date +%s)
+          npm run build
+          echo "BUILD_SECONDS=$(( $(date +%s) - start ))" >> "$GITHUB_ENV"
+      - run: npm test
+      - name: Dist size report
+        run: |
+          {
+            echo "## Astro dist report"
+            echo ""
+            echo "- Build time: ${BUILD_SECONDS}s"
+            echo "- Total: $(du -sh dist | cut -f1) ($(find dist -type f | wc -l) files)"
+            echo "- HTML: $(find dist -name '*.html' | wc -l) files"
+          } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: out
+          path: dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
