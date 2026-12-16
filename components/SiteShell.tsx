@@ -212,6 +212,7 @@ export default function SiteShell({
   );
   const [searchCat, setSearchCat] = useState('all');
   const [toolsOpen, setToolsOpen] = useState(false);
+  const [subnavEdges, setSubnavEdges] = useState({ left: false, right: false });
   const [lightbox, setLightbox] = useState<LightboxState | null>(null);
   const [backTopVisible, setBackTopVisible] = useState(false);
   const prevLang = useRef<Lang | null>(null);
@@ -406,6 +407,27 @@ export default function SiteShell({
     if (btn) setSubLabel((btn.textContent ?? '').replace(/\s+/g, ' ').trim());
   }, [lang, sub]);
 
+  /* Subnav overflow affordance: edge fades + arrows appear only
+     on the side that still has hidden tabs, so a horizontally
+     scrollable row reads as scrollable on touch screens (the
+     scrollbar itself is hidden). */
+  const updateSubnavEdges = useCallback(() => {
+    const nav = subnavRef.current;
+    if (!nav) return;
+    const max = nav.scrollWidth - nav.clientWidth;
+    const left = nav.scrollLeft > 4;
+    const right = nav.scrollLeft < max - 4;
+    setSubnavEdges((prev) =>
+      prev.left === left && prev.right === right ? prev : { left, right },
+    );
+  }, []);
+
+  const scrollSubnav = useCallback((dir: 1 | -1) => {
+    const nav = subnavRef.current;
+    if (!nav) return;
+    nav.scrollBy({ left: dir * nav.clientWidth * 0.7, behavior: 'smooth' });
+  }, []);
+
   /* Centre the active subnav tab when it overflows (renderSubnav port). */
   useEffect(() => {
     const nav = subnavRef.current;
@@ -415,7 +437,29 @@ export default function SiteShell({
       const target = active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
       nav.scrollLeft = Math.max(0, target);
     }
-  }, [view, lang]);
+    updateSubnavEdges();
+  }, [view, lang, updateSubnavEdges]);
+
+  useEffect(() => {
+    updateSubnavEdges();
+    /* Re-check after fonts/layout settle and whenever the row
+       itself resizes (language, font size, rotation). */
+    const raf = requestAnimationFrame(updateSubnavEdges);
+    const timer = setTimeout(updateSubnavEdges, 350);
+    const nav = subnavRef.current;
+    const ro =
+      nav && typeof ResizeObserver !== 'undefined'
+        ? new ResizeObserver(updateSubnavEdges)
+        : null;
+    if (nav && ro) ro.observe(nav);
+    window.addEventListener('resize', updateSubnavEdges);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(timer);
+      ro?.disconnect();
+      window.removeEventListener('resize', updateSubnavEdges);
+    };
+  }, [updateSubnavEdges]);
 
   /* Legacy hash URLs (#view/sub) from the single-page site. */
   useEffect(() => {
@@ -1119,22 +1163,49 @@ export default function SiteShell({
             )}
           </p>
           <div
-            className="subrow"
-            id="subnav"
-            role="group"
-            aria-label={t('ui.subNav')}
-            data-i18n-aria="ui.subNav"
-            ref={subnavRef}
+            className="subnavwrap"
+            data-overflow-left={subnavEdges.left || undefined}
+            data-overflow-right={subnavEdges.right || undefined}
           >
-            {subItems.map(([target, labelKey]) => (
+            <div
+              className="subrow"
+              id="subnav"
+              role="group"
+              aria-label={t('ui.subNav')}
+              data-i18n-aria="ui.subNav"
+              ref={subnavRef}
+              onScroll={updateSubnavEdges}
+            >
+              {subItems.map(([target, labelKey]) => (
+                <button
+                  key={target}
+                  aria-current={target === view ? 'page' : undefined}
+                  onClick={() => navigate(target, null, {})}
+                >
+                  {t(labelKey)}
+                </button>
+              ))}
+            </div>
+            {subnavEdges.left && (
               <button
-                key={target}
-                aria-current={target === view ? 'page' : undefined}
-                onClick={() => navigate(target, null, {})}
+                type="button"
+                className="subnavarrow subnavarrow-left"
+                aria-label={t('ui.subNavPrev')}
+                onClick={() => scrollSubnav(-1)}
               >
-                {t(labelKey)}
+                ‹
               </button>
-            ))}
+            )}
+            {subnavEdges.right && (
+              <button
+                type="button"
+                className="subnavarrow subnavarrow-right"
+                aria-label={t('ui.subNavNext')}
+                onClick={() => scrollSubnav(1)}
+              >
+                ›
+              </button>
+            )}
           </div>
         </div>
       </div>
