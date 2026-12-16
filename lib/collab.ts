@@ -1,6 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { LocalizedText } from './i18n';
+import {
+  eventPeriodLocalized,
+  formatLocalizedDate,
+  type EventPeriod,
+} from './dates';
 
 /**
  * Collaboration records, one JSON file per item:
@@ -23,6 +28,12 @@ export type CollabCategory =
 
 export interface CollabRecord {
   id: string;
+  /** Earliest source date, when known; shown on the card and used
+   *  as the RSS/sitemap date. Never the event period. */
+  publishedAt?: string;
+  /** Separate event/collaboration run; displayed on its own line,
+   *  never used as the publish date (see lib/dates.ts). */
+  eventPeriod?: EventPeriod;
   category: CollabCategory;
   /** Position within the whole archive (category panels keep it). */
   order: number;
@@ -145,6 +156,12 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     `<p class="regionline">${regionTags}</p>` +
     `<p class="orgline"><span class="klabel"><span data-i18n="im.org">關聯品牌／機構</span></span> <span data-i18n="im.${r.id}.o"></span></p>` +
     `<p class="shortdesc"><span data-i18n="im.${r.id}.s"></span></p>` +
+    (r.publishedAt
+      ? `<p class="newsmeta"><time class="newsdate" datetime="${esc(r.publishedAt)}"><span data-i18n="im.${r.id}.publishedAt">${esc(formatLocalizedDate(r.publishedAt)[3])}</span></time></p>`
+      : '') +
+    (full && r.eventPeriod
+      ? `<p class="eventperiod"><span class="klabel"><span data-i18n="nw.eventPeriod">Event period</span></span> <span data-i18n="im.${r.id}.eventPeriod">${esc(eventPeriodLocalized(r.eventPeriod)[3])}</span></p>`
+      : '') +
     (full
       ? `<div class="fulldesc articlebody"><span data-i18n="im.${r.id}.p"></span></div>`
       : '') +

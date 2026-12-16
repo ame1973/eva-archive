@@ -20,6 +20,10 @@ import behindNewsQuiz from '../data/i18n/behind-news-quiz.json';
 import impact from '../data/i18n/impact.json';
 import musicDict from '../data/i18n/music.json';
 import news from './news';
+import {
+  eventPeriodLocalized,
+  formatLocalizedDate,
+} from './dates';
 import collab from './collab';
 import { DEFAULT_LANG, langIndex, localizedPath, type Lang } from './locale';
 
@@ -47,6 +51,20 @@ for (const record of news) {
   for (const [suffix, values] of Object.entries(record.i18n)) {
     DICT[`nw.r.${record.id}.${suffix}`] = values;
   }
+  /* Date rule (lib/dates.ts): the card date is publishedAt (the
+     earliest source date); an explicit publishedAt overrides the
+     legacy i18n.date display, and the event period gets its own
+     string so it is never rendered as the publish date. */
+  if (record.publishedAt) {
+    DICT[`nw.r.${record.id}.date`] = formatLocalizedDate(
+      record.publishedAt,
+    );
+  }
+  if (record.eventPeriod) {
+    DICT[`nw.r.${record.id}.eventPeriod`] = eventPeriodLocalized(
+      record.eventPeriod,
+    );
+  }
 }
 
 /* Collaboration-record strings (im.<id>.*), derived from
@@ -55,6 +73,16 @@ for (const record of news) {
 for (const record of collab) {
   for (const [suffix, values] of Object.entries(record.i18n)) {
     DICT[`im.${record.id}.${suffix}`] = values;
+  }
+  if (record.publishedAt) {
+    DICT[`im.${record.id}.publishedAt`] = formatLocalizedDate(
+      record.publishedAt,
+    );
+  }
+  if (record.eventPeriod) {
+    DICT[`im.${record.id}.eventPeriod`] = eventPeriodLocalized(
+      record.eventPeriod,
+    );
   }
 }
 

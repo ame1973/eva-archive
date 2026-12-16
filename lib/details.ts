@@ -32,6 +32,7 @@ import peopleScenes from '../data/i18n/people-scenes.json';
 import scenesDetail from '../data/i18n/scenes-detail.json';
 import impactDict from '../data/i18n/impact.json';
 import { slugFor } from './slugs';
+import { publishedAtOf, type EventPeriod } from './dates';
 
 export type DetailSection =
   | 'news'
@@ -50,7 +51,10 @@ export interface DetailItem {
   titles: string[];
   descs: string[];
   image: string | null;
-  date?: string;
+  /** Earliest source date; card/RSS/sitemap/published_time date.
+   *  The event period is separate and never used here. */
+  publishedAt?: string;
+  eventPeriod?: EventPeriod;
   html: string;
 }
 
@@ -151,7 +155,8 @@ function newsItem(r: NewsRecord): DetailItem {
         ? '/' + r.image
         : r.image
       : null,
-    date: r.date,
+    publishedAt: publishedAtOf(r),
+    eventPeriod: r.eventPeriod,
     html: newsCardHtml(r, true),
   };
 }
@@ -215,6 +220,8 @@ function collabItems(): DetailItem[] {
     titles: [...r.i18n.t],
     descs: r.i18n.s.map(stripTags),
     image: r.images[0]?.src ?? null,
+    publishedAt: r.publishedAt,
+    eventPeriod: r.eventPeriod,
     html: collabCardHtml(r, true),
   }));
 }
@@ -336,7 +343,7 @@ export function detailMetadata(
         (l) => OG_LOCALES[l],
       ),
       images: [{ url: img, alt: itemTitle }],
-      ...(item.date ? { publishedTime: item.date } : {}),
+      ...(item.publishedAt ? { publishedTime: item.publishedAt } : {}),
     },
     twitter: {
       card: 'summary_large_image',
@@ -373,6 +380,9 @@ export function detailJsonLd(
         name: itemTitle,
         description: (pickLang(item.descs, lang) || '').slice(0, 300),
         inLanguage: lang,
+        ...(item.publishedAt
+          ? { datePublished: item.publishedAt }
+          : {}),
         isPartOf: { '@type': 'WebSite', name: siteName(lang), url: homeUrl },
         primaryImageOfPage: absoluteUrl(item.image ?? FALLBACK_IMAGE),
         breadcrumb: { '@id': url + '#breadcrumb' },
@@ -507,8 +517,8 @@ function sideItemData(d: DetailItem, lang: Lang): SideItemData {
     /^[a-z][a-z0-9-]*(\.[a-z0-9-]+)+$/.test(x.trim());
   const rawTitle = stripTags(pickLang(d.titles, lang));
   const title = keyLike(rawTitle) ? sectionName(d.section, lang) : rawTitle;
-  const rawMeta = d.date
-    ? d.date
+  const rawMeta = d.publishedAt
+    ? d.publishedAt
     : stripTags(pickLang(d.descs, lang)).slice(0, 46);
   const meta = keyLike(rawMeta) ? '' : rawMeta;
   const img = d.image

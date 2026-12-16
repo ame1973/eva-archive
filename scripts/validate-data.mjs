@@ -17,15 +17,43 @@ function checkI18n(file, r, fields) {
       errors.push(`${file}: i18n.${f} must be 8 strings`);
   }
 }
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+/* Date rule: publishedAt = earliest source date (card/RSS/sort);
+   eventPeriod = separate event run, never a publish date. */
+function checkDates(file, r) {
+  if (r.publishedAt != null && !ISO_DATE.test(r.publishedAt))
+    errors.push(`${file}: bad publishedAt`);
+  const ep = r.eventPeriod;
+  if (ep != null) {
+    if (typeof ep !== 'object' || Array.isArray(ep))
+      errors.push(`${file}: eventPeriod must be an object`);
+    else {
+      if (ep.start != null && !ISO_DATE.test(ep.start))
+        errors.push(`${file}: bad eventPeriod.start`);
+      if (ep.end != null && !ISO_DATE.test(ep.end))
+        errors.push(`${file}: bad eventPeriod.end`);
+      if (ep.start && ep.end && ep.end < ep.start)
+        errors.push(`${file}: eventPeriod.end before start`);
+      if (ep.label != null &&
+          (!Array.isArray(ep.label) || ep.label.length !== 8 ||
+           ep.label.some(x => typeof x !== 'string')))
+        errors.push(`${file}: eventPeriod.label must be 8 strings`);
+      if (!ep.start && !ep.end && !ep.label)
+        errors.push(`${file}: eventPeriod needs start, end or label`);
+    }
+  }
+}
 for (const {file,id,r} of records('news')) {
   if (r.id !== id) errors.push(`${file}: id mismatch`);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(r.date||'')) errors.push(`${file}: bad date`);
+  if (!ISO_DATE.test(r.date||'')) errors.push(`${file}: bad date`);
+  checkDates(file, r);
   for (const f of ['category','source']) if (!r[f]) errors.push(`${file}: missing ${f}`);
   if (!Array.isArray(r.regions) || !r.regions.length) errors.push(`${file}: regions empty`);
   checkI18n(file, r, ['date','t','short','full']);
 }
 for (const {file,id,r} of records('collab')) {
   if (r.id !== id) errors.push(`${file}: id mismatch`);
+  checkDates(file, r);
   if (!r.category) errors.push(`${file}: missing category`);
   if (!Array.isArray(r.regions) || !r.regions.length) errors.push(`${file}: regions empty`);
   checkI18n(file, r, ['t','o','s','p']);

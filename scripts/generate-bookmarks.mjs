@@ -16,6 +16,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { publishedAtOf, formatLocalizedDate } from './dates.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const dataDir = path.join(root, 'data');
@@ -98,7 +99,7 @@ const news = loadRecords('news')
   .map(({ record, file }) => ({ record, file }))
   .sort(
     (a, b) =>
-      b.record.date.localeCompare(a.record.date) ||
+      publishedAtOf(b.record).localeCompare(publishedAtOf(a.record)) ||
       b.record.id.localeCompare(a.record.id),
   );
 for (const { record, file } of news) {
@@ -112,7 +113,19 @@ for (const { record, file } of news) {
     href: `/news/${slugFor('news', record.id)}/`,
     img: image,
     title: localized(record, 't', file),
-    sub: localizedSub(record, 'date', 'short', file),
+    sub: record.publishedAt
+      ? localizedSub(
+          {
+            i18n: {
+              ...record.i18n,
+              date: formatLocalizedDate(record.publishedAt),
+            },
+          },
+          'date',
+          'short',
+          file,
+        )
+      : localizedSub(record, 'date', 'short', file),
   };
 }
 

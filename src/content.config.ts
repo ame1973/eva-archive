@@ -15,12 +15,26 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 const localized = z.array(z.string()).length(8);
+const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+
+/* Date rule (lib/dates.ts): publishedAt is the earliest source
+   date, shown on cards and used for sorting/RSS/sitemap;
+   eventPeriod is the separate event run and must never be used
+   as the publish date. */
+const eventPeriod = z.object({
+  start: isoDate.optional(),
+  end: isoDate.optional(),
+  label: localized.optional(),
+});
 
 const news = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './data/news' }),
   schema: z.object({
     id: z.string().min(1),
-    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    /* Legacy name for publishedAt (earliest source date). */
+    date: isoDate,
+    publishedAt: isoDate.optional(),
+    eventPeriod: eventPeriod.optional(),
     category: z.enum([
       'new',
       'stream',
@@ -53,6 +67,8 @@ const collab = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './data/collab' }),
   schema: z.object({
     id: z.string().min(1),
+    publishedAt: isoDate.optional(),
+    eventPeriod: eventPeriod.optional(),
     category: z.enum([
       'brands',
       'fashion',

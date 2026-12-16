@@ -369,6 +369,9 @@ interface NewsShardItem {
   link: string;
   source: string;
   date: string;
+  /** ISO publish date (card date); eventPeriod is separate. */
+  publishedAt?: string;
+  eventPeriod?: string | null;
   title: string;
   short: string;
   points: string[];
@@ -400,6 +403,9 @@ interface CollabShardItem {
   regions: string[];
   searchIdx: number | null;
   unconfirmed: boolean;
+  publishedAt?: string | null;
+  publishedDisplay?: string | null;
+  eventPeriod?: string | null;
   title: string;
   org: string;
   short: string;
@@ -593,7 +599,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
   ];
   if (item.image) {
     parts.push(
-      `<figure class="cardimg"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></figcaption></figure>`,
+      `<figure class="cardimg"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"><figcaption><time datetime="${escAttr(item.publishedAt ?? '')}"><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></time></figcaption></figure>`,
     );
   }
   const tags =
@@ -602,7 +608,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
       .map((label) => `<span class="regiontag"><span>${label}</span></span>`)
       .join('');
   parts.push(
-    `<p class="newsmeta">${tags}<span class="newsdate"><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></span></p>`,
+    `<p class="newsmeta">${tags}<time class="newsdate" datetime="${escAttr(item.publishedAt ?? '')}"><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></time></p>`,
   );
   parts.push(
     `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><span data-i18n="nw.r.${escAttr(item.id)}.t">${item.title}</span></a></h3>`,

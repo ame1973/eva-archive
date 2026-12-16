@@ -34,7 +34,7 @@ const PRIORITY: Record<string, number> = {
 /* Split into a sitemap index: views/feeds, undated content, and
    news by year — no single multi-MB sitemap file. */
 export function generateSitemaps(): { id: string }[] {
-  const years = [...new Set(news.map((r) => r.date.slice(0, 4)))].sort();
+  const years = [...new Set(news.map((r) => (r.publishedAt ?? r.date).slice(0, 4)))].sort();
   return [
     { id: 'views' },
     { id: 'content' },
@@ -48,7 +48,7 @@ export default async function sitemap({
   id: Promise<string>;
 }): Promise<MetadataRoute.Sitemap> {
   const id = await idPromise;
-  const latestNews = news[0]?.date ? new Date(news[0].date + 'T00:00:00Z') : undefined;
+  const latestNews = (news[0]?.publishedAt ?? news[0]?.date) ? new Date((news[0].publishedAt ?? news[0].date) + 'T00:00:00Z') : undefined;
   const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
     (view) =>
       LANGS.map((lang) => ({
@@ -66,14 +66,14 @@ export default async function sitemap({
       : id === 'content'
         ? detailItems().filter((d) => d.section !== 'news')
         : detailItems('news').filter(
-            (d) => d.date?.slice(0, 4) === id.replace('news-', ''),
+            (d) => d.publishedAt?.slice(0, 4) === id.replace('news-', ''),
           );
   const detailUrls = items.flatMap((d) =>
     LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath(d.path, lang)),
       alternates: { languages: absoluteLanguageAlternates(d.path) },
-      ...(d.date
-        ? { lastModified: new Date(d.date + 'T00:00:00Z') }
+      ...(d.publishedAt
+        ? { lastModified: new Date(d.publishedAt + 'T00:00:00Z') }
         : {}),
       changeFrequency: 'monthly' as const,
       priority: 0.7,

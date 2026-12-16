@@ -784,6 +784,7 @@ img{height:auto}
 .newspts{margin:0 0 14px;padding-left:18px;display:grid;gap:4px;font-size:14px;line-height:1.55;color:var(--ink-2,var(--ink))}
 .newspts li::marker{color:var(--amber)}
 .newsdate{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--amber)}
+.eventperiod{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:var(--mut)}
 .newstag{display:inline-block;background:#1a1206;border:1px solid var(--acc-dim);color:var(--acc);
   font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.12em;padding:2px 9px;clip-path:var(--cut-sm)}
 .quizcontrols{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 4px}
