@@ -51,7 +51,7 @@ for (const [key, value] of Object.entries(all)) {
 /* Bookmark ids only, for the shell badge count without the full
    8-language bookmark data. */
 const bookmarkIds = Object.keys(
-  JSON.parse(fs.readFileSync(path.join(root, 'data', 'bookmarks.json'), 'utf8')),
+  JSON.parse(fs.readFileSync(path.join(root, 'public', 'data', 'bookmarks', 'en.json'), 'utf8')),
 ).sort();
 fs.writeFileSync(
   path.join(root, 'data', 'bookmark-ids.json'),

@@ -42,6 +42,11 @@ import {
   viewPath,
 } from '../lib/navigation';
 import { bookmarkCount } from '../lib/page-runtime';
+import {
+  decodeSearchShard,
+  type SearchEntry,
+  type SearchEntryTuple,
+} from '../lib/search-entry';
 import { initReport } from '../lib/report';
 import pageMeta from '../data/page-meta.json';
 
@@ -104,23 +109,6 @@ const HOT_KEYWORDS: { label: string[]; query: string[] }[] = [
     query: ['周邊', '周邊', '周边', 'goods', 'グッズ', '굿즈', 'productos', 'produits'] },
 ];
 
-interface SearchEntry {
-  view: string;
-  sub: string | null;
-  cat: string;
-  details: boolean;
-  idx: number;
-  title: string;
-  text: string;
-  /* News-record entries (generated from data/news records). */
-  type?: string;
-  id?: string;
-  newsCat?: string;
-  regions?: string[];
-  date?: string;
-  path?: string;
-  removed?: boolean;
-}
 
 interface LightboxState {
   list: HTMLImageElement[];
@@ -674,9 +662,11 @@ export default function SiteShell({
         const all: SearchEntry[] = [];
         for (const shard of manifest.shards) {
           if (searchLangRef.current !== lang) return;
-          const data: SearchEntry[] = await fetch(
-            `/data/search/${lang}/${shard}`,
-          ).then((r) => r.json());
+          const data = decodeSearchShard(
+            (await fetch(`/data/search/${lang}/${shard}`).then((r) =>
+              r.json(),
+            )) as SearchEntryTuple[],
+          );
           all.push(...data);
           setSearchIndex([...all]);
           setSearchHaystacks(

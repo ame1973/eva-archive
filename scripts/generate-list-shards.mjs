@@ -3,11 +3,16 @@
  * Generate the paginated list shards consumed by the news and
  * collaboration list pages:
  *
- *   public/data/list/news/<lang>/<category>-<region>/<page>.json
+ *   public/data/list/news/<lang>/items/<block>.json
  *   public/data/list/news/<lang>/manifest.json
- *   public/data/list/collab/<lang>/cat-<category>/<batch>.json
- *   public/data/list/collab/<lang>/region-<region>/<batch>.json
+ *   public/data/list/collab/<lang>/items.json
  *   public/data/list/collab/<lang>/manifest.json
+ *
+ * Items are stored once per language. The manifests carry, per
+ * filter, the ordered item positions that match it, so a filtered
+ * page fetches only the item blocks its 30 cards live in instead
+ * of shipping a copy of every record under every category x
+ * region combination (that duplication was ~78MB of dist).
  *
  * The list pages themselves server-render only their first page /
  * first batch; every other page or batch is fetched on demand from
@@ -155,11 +160,6 @@ function newsItem(r, li) {
     title: pick(r.i18n.t, li),
     short: pick(r.i18n.short, li),
     points,
-    catLabel: label(CATKEY[r.category] ?? 'nw.cOfficial', li),
-    regionLabels: r.regions
-      .filter((g) => g in REGKEY)
-      .map((g) => label(REGKEY[g], li)),
-    readOriginal: label('nw.readOriginal', li),
   };
 }
 
@@ -191,12 +191,6 @@ function collabItem(r, li) {
       alt: pick(r.i18n[im.altKey], li) || im.alt || '',
     })),
     sources: r.sources ?? [],
-    regionLabels: r.regions
-      .filter((g) => g in REGKEY)
-      .map((g) => label(REGKEY[g], li)),
-    orgLabel: label('im.org', li),
-    srcLabel: label('im.src', li),
-    unconfLabel: label('im.unconf', li),
   };
 }
 
@@ -204,37 +198,31 @@ function collabItem(r, li) {
 
 fs.rmSync(outRoot, { recursive: true, force: true });
 
+/* News item blocks: small enough that a sparse filtered page
+   fetching one block per card stays bounded, large enough that
+   an unfiltered page needs only two. */
+const NEWS_BLOCK = 15;
 let shardFiles = 0;
 
 for (const [li, lang] of LANGS.entries()) {
-  /* News: one shard set per category x region filter. */
+  /* News: items once, in published order, blocked; the manifest
+     maps every category x region filter to matching positions. */
+  const items = news.map((r) => newsItem(r, li));
+  chunks(items, NEWS_BLOCK).forEach((block, i) => {
+    writeJson(path.join(outRoot, 'news', lang, 'items', `${i}.json`), block);
+    shardFiles++;
+  });
   const filters = {};
   for (const cat of NEWS_CATEGORIES) {
     for (const region of REGIONS) {
-      const list = news.filter(
-        (r) =>
-          (cat === 'all' || r.category === cat) &&
-          (region === 'all' || r.regions.includes(region)),
+      filters[`${cat}-${region}`] = news.flatMap((r, pos) =>
+        (cat === 'all' || r.category === cat) &&
+        (region === 'all' || r.regions.includes(region))
+          ? [pos]
+          : [],
       );
-      const pages = chunks(list, NEWS_PER_PAGE);
-      const key = `${cat}-${region}`;
-      filters[key] = { total: list.length, pages: pages.length };
-      pages.forEach((pageItems, i) => {
-        writeJson(
-          path.join(outRoot, 'news', lang, key, `${i + 1}.json`),
-          {
-            total: list.length,
-            pages: pages.length,
-            page: i + 1,
-            perPage: NEWS_PER_PAGE,
-            items: pageItems.map((r) => newsItem(r, li)),
-          },
-        );
-        shardFiles++;
-      });
     }
   }
-  /* Search-jump map: search-index position -> unfiltered page. */
   const jump = {};
   news.forEach((r, i) => {
     const idx = newsSearchIdx[r.id];
@@ -246,53 +234,72 @@ for (const [li, lang] of LANGS.entries()) {
     perPage: NEWS_PER_PAGE,
     total: news.length,
     pages: Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE)),
+    blockSize: NEWS_BLOCK,
     filters,
     jump,
+    labels: {
+      cat: Object.fromEntries(
+        Object.entries(CATKEY).map(([cat, key]) => [cat, label(key, li)]),
+      ),
+      region: Object.fromEntries(
+        Object.entries(REGKEY).map(([region, key]) => [
+          region,
+          label(key, li),
+        ]),
+      ),
+      readOriginal: label('nw.readOriginal', li),
+    },
   });
 
-  /* Collab: one shard set per category, one per region. */
-  const categories = {};
-  const regions = {};
+  /* Collab: one items file per language (the whole archive is
+     ~160 records); the manifest maps category/region to positions. */
+  writeJson(
+    path.join(outRoot, 'collab', lang, 'items.json'),
+    collab.map((r) => collabItem(r, li)),
+  );
+  shardFiles++;
+  const positions = (match) =>
+    collab.flatMap((r, pos) => (match(r) ? [pos] : []));
+  const categories = Object.fromEntries(
+    COLLAB_CATEGORIES.map((cat) => [
+      cat,
+      positions((r) => r.category === cat),
+    ]),
+  );
+  const regions = Object.fromEntries(
+    REGIONS.filter((g) => g !== 'all').map((region) => [
+      region,
+      positions((r) => r.regions.includes(region)),
+    ]),
+  );
   const collabJump = {};
-  const writeCollabSet = (key, list) => {
-    const batches = chunks(list, COLLAB_BATCH);
-    batches.forEach((batchItems, i) => {
-      writeJson(path.join(outRoot, 'collab', lang, key, `${i + 1}.json`), {
-        total: list.length,
-        batches: batches.length,
-        batch: i + 1,
-        batchSize: COLLAB_BATCH,
-        items: batchItems.map((r) => collabItem(r, li)),
-      });
-      shardFiles++;
-    });
-    return list.length;
-  };
-  for (const cat of COLLAB_CATEGORIES) {
-    const list = collab.filter((r) => r.category === cat);
-    categories[cat] = writeCollabSet(`cat-${cat}`, list);
-    list.forEach((r, i) => {
-      if (r.searchIdx != null) {
-        collabJump[r.searchIdx] = {
-          key: `cat-${cat}`,
-          batch: Math.floor(i / COLLAB_BATCH) + 1,
-          id: r.id,
-        };
-      }
-    });
-  }
-  for (const region of REGIONS.filter((g) => g !== 'all')) {
-    regions[region] = writeCollabSet(
-      `region-${region}`,
-      collab.filter((r) => r.regions.includes(region)),
-    );
-  }
+  collab.forEach((r) => {
+    if (r.searchIdx != null) {
+      const inCat = categories[r.category];
+      collabJump[r.searchIdx] = {
+        key: `cat-${r.category}`,
+        batch: Math.floor(inCat.indexOf(collab.indexOf(r)) / COLLAB_BATCH) + 1,
+        id: r.id,
+      };
+    }
+  });
   writeJson(path.join(outRoot, 'collab', lang, 'manifest.json'), {
     batchSize: COLLAB_BATCH,
     total: collab.length,
     categories,
     regions,
     jump: collabJump,
+    labels: {
+      org: label('im.org', li),
+      src: label('im.src', li),
+      unconf: label('im.unconf', li),
+      region: Object.fromEntries(
+        Object.entries(REGKEY).map(([region, key]) => [
+          region,
+          label(key, li),
+        ]),
+      ),
+    },
   });
 }
 

@@ -9,7 +9,6 @@
  * selection) lives in module state so it survives route changes.
  */
 import bookmarkIds from '../data/bookmark-ids.json';
-import placesData from '../data/pilgrimage-places.json';
 import {
   esc,
   eva,
@@ -21,8 +20,16 @@ import {
 } from './eva';
 import { langIndex } from './i18n';
 import { localizedPath } from './locale';
-import { initOrderedMasonry } from './masonry';
-import { initShare } from './share';
+/* Share and masonry are lazy chunks: pages without shareable
+   cards / masonry grids never download them. */
+let sharePromise: Promise<typeof import('./share')> | null = null;
+function ensureShare(): Promise<typeof import('./share')> {
+  sharePromise ??= import('./share');
+  return sharePromise;
+}
+const SHARE_TARGET_SELECTOR =
+  '.newscard, #codexgrid .cx, .detailcard .cx, .impactcard, ' +
+  '#scenegrid .scene, .detailcard .scene, #view-people .subpanel';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from './spoil-keys';
 
 type BookmarkKind = 'people' | 'scenes' | 'episodes' | 'news' | 'collab';
@@ -33,24 +40,39 @@ interface BookmarkInfo {
   /** Unprefixed detail URL for news/collaboration bookmarks. */
   href?: string;
   img: string | null;
-  alt?: (string | null)[];
-  title: string[];
-  sub: string[];
+  alt?: string | null;
+  title: string;
+  sub: string;
 }
 
 const BOOKMARK_IDS = new Set(bookmarkIds as string[]);
 
-/* Full bookmark metadata (8 languages) loads lazily, only on the
-   bookmarks page. Buttons elsewhere need only the item ID, which is
-   already present in the card markup, so list/detail pages do not
-   download metadata for hundreds of news/collaboration records. */
+/* Bookmark metadata loads lazily, only on the bookmarks page, and
+   only the current language's file (~1MB, not the old 8.3MB
+   all-language chunk). Buttons elsewhere need only the item ID,
+   which is already present in the card markup, so list/detail
+   pages do not download metadata for thousands of records. */
 let BOOKMARKS: Record<string, BookmarkInfo> = {};
+let bookmarksLang: string | null = null;
 let bookmarksPromise: Promise<void> | null = null;
 function ensureBookmarks(): Promise<void> {
-  bookmarksPromise ??= import('../data/bookmarks.json').then((m) => {
-    BOOKMARKS = m.default as unknown as Record<string, BookmarkInfo>;
-  });
-  return bookmarksPromise;
+  if (bookmarksLang !== eva.lang) {
+    bookmarksLang = eva.lang;
+    bookmarksPromise = fetch(`/data/bookmarks/${eva.lang}.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error(`bookmarks ${r.status}`);
+        return r.json() as Promise<Record<string, BookmarkInfo>>;
+      })
+      .then((data) => {
+        BOOKMARKS = data;
+      })
+      .catch((error) => {
+        bookmarksLang = null;
+        bookmarksPromise = null;
+        throw error;
+      });
+  }
+  return bookmarksPromise ?? Promise.resolve();
 }
 
 interface SceneCard {
@@ -375,26 +397,25 @@ interface NewsShardItem {
   title: string;
   short: string;
   points: string[];
-  catLabel: string;
-  regionLabels: string[];
-  readOriginal: string;
 }
 
-interface NewsShard {
-  total: number;
-  pages: number;
-  page: number;
-  perPage: number;
-  items: NewsShardItem[];
-}
-
+/* Items are stored once per language in blocks; the manifest maps
+   each category x region filter to ordered item positions and
+   carries the shared labels (scripts/generate-list-shards.mjs). */
 interface NewsManifest {
   perPage: number;
   total: number;
   pages: number;
-  filters: Record<string, { total: number; pages: number }>;
+  blockSize: number;
+  filters: Record<string, number[]>;
   jump: Record<string, { page: number; id: string }>;
+  labels: {
+    cat: Record<string, string>;
+    region: Record<string, string>;
+    readOriginal: string;
+  };
 }
+let newsLabels: NewsManifest['labels'] | null = null;
 
 interface CollabShardItem {
   id: string;
@@ -411,27 +432,22 @@ interface CollabShardItem {
   short: string;
   images: { src: string; strip: number; alt: string }[];
   sources: { href: string; label: string }[];
-  regionLabels: string[];
-  orgLabel: string;
-  srcLabel: string;
-  unconfLabel: string;
-}
-
-interface CollabShard {
-  total: number;
-  batches: number;
-  batch: number;
-  batchSize: number;
-  items: CollabShardItem[];
 }
 
 interface CollabManifest {
   batchSize: number;
   total: number;
-  categories: Record<string, number>;
-  regions: Record<string, number>;
+  categories: Record<string, number[]>;
+  regions: Record<string, number[]>;
   jump: Record<string, { key: string; batch: number; id: string }>;
+  labels: {
+    org: string;
+    src: string;
+    unconf: string;
+    region: Record<string, string>;
+  };
 }
+let collabLabels: CollabManifest['labels'] | null = null;
 
 const shardCache = new Map<string, Promise<unknown>>();
 
@@ -457,12 +473,20 @@ function escAttr(s: string): string {
  * were inserted after the initial page runtime ran, and let the
  * masonry layout know the card set changed. */
 function wireDynamicCards(scope: ParentNode, view: string): void {
-  initShare(view);
-  addBookmarkButtons?.(scope);
   scope
     .querySelectorAll<HTMLImageElement>('img:not(.sidethumbimg)')
     .forEach((img) => wireZoomable(img));
-  window.dispatchEvent(new CustomEvent('eva:cards-changed'));
+  /* Share buttons first, then bookmark buttons (which move the
+     share button into the card footer row), then masonry. */
+  void ensureShare()
+    .then((m) => {
+      m.initShare(view);
+    })
+    .catch(() => {})
+    .finally(() => {
+      addBookmarkButtons?.(scope);
+      window.dispatchEvent(new CustomEvent('eva:cards-changed'));
+    });
 }
 
 /* ---------------- news filter + pager ---------------- */
@@ -603,9 +627,13 @@ function newsCardClientHtml(item: NewsShardItem): string {
     );
   }
   const tags =
-    `<span class="newstag"><span>${item.catLabel}</span></span>` +
-    item.regionLabels
-      .map((label) => `<span class="regiontag"><span>${label}</span></span>`)
+    `<span class="newstag"><span>${esc(newsLabels?.cat[item.cat] ?? item.cat)}</span></span>` +
+    item.regions
+      .filter((g) => newsLabels?.region[g])
+      .map(
+        (g) =>
+          `<span class="regiontag"><span>${esc(newsLabels!.region[g])}</span></span>`,
+      )
       .join('');
   parts.push(
     `<p class="newsmeta">${tags}<time class="newsdate" datetime="${escAttr(item.publishedAt ?? '')}"><span data-i18n="nw.r.${escAttr(item.id)}.date">${item.date}</span></time></p>`,
@@ -630,7 +658,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
   }
   if (item.link) {
     parts.push(
-      `<div class="offlinks"><a class="offbtn primary" href="${escAttr(item.link)}" target="_blank" rel="noopener"><span>${item.readOriginal}</span> · ${esc(item.source)} ↗</a></div>`,
+      `<div class="offlinks"><a class="offbtn primary" href="${escAttr(item.link)}" target="_blank" rel="noopener"><span>${esc(newsLabels?.readOriginal ?? '')}</span> · ${esc(item.source)} ↗</a></div>`,
     );
   }
   parts.push('</article>');
@@ -678,23 +706,54 @@ async function loadNewsPage(
   const region = newsRegion;
   grid.setAttribute('aria-busy', 'true');
   try {
-    const shard = await fetchShard<NewsShard>(
-      `/data/list/news/${eva.lang}/${cat}-${region}/${page}.json`,
+    const manifest = await fetchShard<NewsManifest>(
+      `/data/list/news/${eva.lang}/manifest.json`,
+    );
+    newsLabels = manifest.labels;
+    const positions = manifest.filters[`${cat}-${region}`] ?? [];
+    const total = positions.length;
+    const pages = Math.max(1, Math.ceil(total / manifest.perPage));
+    const clampedPage = Math.min(Math.max(1, page), pages);
+    const pagePositions = positions.slice(
+      (clampedPage - 1) * manifest.perPage,
+      clampedPage * manifest.perPage,
+    );
+    const blockIds = [
+      ...new Set(pagePositions.map((pos) => Math.floor(pos / manifest.blockSize))),
+    ];
+    const blocks = new Map<number, NewsShardItem[]>();
+    await Promise.all(
+      blockIds.map(async (blockId) => {
+        blocks.set(
+          blockId,
+          await fetchShard<NewsShardItem[]>(
+            `/data/list/news/${eva.lang}/items/${blockId}.json`,
+          ),
+        );
+      }),
     );
     if (seq !== newsRequestSeq || !newsGridEl()) return false;
-    newsPage = shard.page;
-    newsPages = shard.pages;
-    newsTotal = shard.total;
-    grid.innerHTML = shard.items.map(newsCardClientHtml).join('');
+    const items = pagePositions
+      .map(
+        (pos) =>
+          blocks.get(Math.floor(pos / manifest.blockSize))?.[
+            pos % manifest.blockSize
+          ],
+      )
+      .filter((item): item is NewsShardItem => !!item);
+    newsPage = clampedPage;
+    newsPages = pages;
+    newsTotal = total;
+    grid.innerHTML = items.map(newsCardClientHtml).join('');
     wireDynamicCards(grid, 'news');
     setNewsError(false);
     renderPager();
-    const url = newsStateUrl(cat, region, shard.page);
+    const url = newsStateUrl(cat, region, clampedPage);
     if (opts.push) {
-      history.pushState({ evaNews: { cat, region, page: shard.page } }, '', url);
+      history.pushState({ evaNews: { cat, region, page: clampedPage } }, '', url);
     } else if (opts.replace) {
       history.replaceState(
-        { evaNews: { cat, region, page: shard.page } },
+        { evaNews: { cat, region, page: clampedPage } },
         '',
         url,
       );
@@ -857,8 +916,12 @@ function collabCardClientHtml(item: CollabShardItem): string {
         '</div>',
     )
     .join('');
-  const regionTags = item.regionLabels
-    .map((label) => `<span class="regiontag"><span>${label}</span></span>`)
+  const regionTags = item.regions
+    .filter((g) => collabLabels?.region[g])
+    .map(
+      (g) =>
+        `<span class="regiontag"><span>${esc(collabLabels!.region[g])}</span></span>`,
+    )
     .join('');
   return (
     `<div class="card trivia impactcard collabcard" data-collab-id="${escAttr(item.id)}" data-region="${escAttr(item.regions.join(' '))}"${
@@ -866,18 +929,21 @@ function collabCardClientHtml(item: CollabShardItem): string {
     }>` +
     `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/collab/${item.slug}/`, eva.lang))}"><span data-i18n="im.${escAttr(item.id)}.t">${item.title}</span>${
       item.unconfirmed
-        ? ` <span class="klabel"><span>${item.unconfLabel}</span></span>`
+        ? ` <span class="klabel"><span>${esc(collabLabels?.unconf ?? '')}</span></span>`
         : ''
     }</a></h3>` +
     imgHtml +
     `<p class="regionline">${regionTags}</p>` +
-    `<p class="orgline"><span class="klabel"><span>${item.orgLabel}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +
+    `<p class="orgline"><span class="klabel"><span>${esc(collabLabels?.org ?? '')}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +
     `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${item.short}</span></p>` +
+    (item.publishedAt
+      ? `<p class="newsmeta"><time class="newsdate" datetime="${escAttr(item.publishedAt)}">${esc(item.publishedDisplay ?? item.publishedAt)}</time></p>`
+      : '') +
     '<div class="offlinks">' +
     item.sources
       .map(
         (s) =>
-          `<a class="offbtn" href="${escAttr(s.href)}" target="_blank" rel="noopener"><span>${item.srcLabel}</span> · ${esc(s.label)}↗</a>`,
+          `<a class="offbtn" href="${escAttr(s.href)}" target="_blank" rel="noopener"><span>${esc(collabLabels?.src ?? '')}</span> · ${esc(s.label)}↗</a>`,
       )
       .join('') +
     '</div></div>'
@@ -1006,14 +1072,32 @@ function initCollabList(disposers: (() => void)[]): void {
     state.error = false;
     if (key === activeKey) renderBar();
     try {
-      const shard = await fetchShard<CollabShard>(
-        `/data/list/collab/${eva.lang}/${key}/${state.loadedBatches + 1}.json`,
+      const [m, allItems] = await Promise.all([
+        fetchShard<CollabManifest>(
+          `/data/list/collab/${eva.lang}/manifest.json`,
+        ),
+        fetchShard<CollabShardItem[]>(
+          `/data/list/collab/${eva.lang}/items.json`,
+        ),
+      ]);
+      manifest = m;
+      collabLabels = m.labels;
+      const positions = key.startsWith('cat-')
+        ? (m.categories[key.slice(4)] ?? [])
+        : (m.regions[key.slice(7)] ?? []);
+      state.total = positions.length;
+      const batchPositions = positions.slice(
+        state.loadedBatches * m.batchSize,
+        (state.loadedBatches + 1) * m.batchSize,
       );
-      state.total = shard.total;
-      state.loadedBatches = shard.batch;
+      state.loadedBatches += 1;
       grid.insertAdjacentHTML(
         'beforeend',
-        shard.items.map(collabCardClientHtml).join(''),
+        batchPositions
+          .map((pos) => allItems[pos])
+          .filter((item): item is CollabShardItem => !!item)
+          .map(collabCardClientHtml)
+          .join(''),
       );
       wireDynamicCards(grid, 'collab');
       return true;
@@ -1193,11 +1277,12 @@ function initCollabList(disposers: (() => void)[]): void {
   )
     .then((m) => {
       manifest = m;
-      for (const [cat, total] of Object.entries(m.categories)) {
-        stateFor(`cat-${cat}`).total = total;
+      collabLabels = m.labels;
+      for (const [cat, positions] of Object.entries(m.categories)) {
+        stateFor(`cat-${cat}`).total = positions.length;
       }
-      for (const [region, total] of Object.entries(m.regions)) {
-        stateFor(`region-${region}`).total = total;
+      for (const [region, positions] of Object.entries(m.regions)) {
+        stateFor(`region-${region}`).total = positions.length;
       }
       renderBar();
       /* If the bar is already in view (short first batch), the
@@ -1205,8 +1290,7 @@ function initCollabList(disposers: (() => void)[]): void {
       maybeAutoLoad();
     })
     .catch(() => {
-      /* Totals stay unknown; the button still loads batches and
-         each shard reports its own total. */
+      /* Totals stay unknown; the button still loads batches. */
       renderBar();
     });
 }
@@ -1357,7 +1441,7 @@ function initBookmarks(disposers: (() => void)[]): void {
   function itemTitle(id: string, item: BookmarkItem): string {
     const info = BOOKMARKS[id];
     if (info) {
-      return info.title[langIndex(eva.lang)] || info.title[3] || id;
+      return info.title || id;
     }
     if (!item.titleEl) return id;
     const clone = item.titleEl.cloneNode(true) as Element;
@@ -1669,14 +1753,14 @@ function initBookmarks(disposers: (() => void)[]): void {
         list.className = 'bmlist';
         group.forEach((id) => {
           const d = BOOKMARKS[id];
-          const title = d.title[li] || d.title[3] || id;
-          const sub = d.sub[li] || d.sub[3] || '';
+          const title = d.title || id;
+          const sub = d.sub || '';
           const card = document.createElement('article');
           card.className = 'bmitem';
           if (d.img) {
             const im = document.createElement('img');
             im.src = d.img;
-            im.alt = d.alt?.[li] ?? title;
+            im.alt = d.alt ?? title;
             im.loading = 'lazy';
             im.decoding = 'async';
             card.appendChild(im);
@@ -2270,14 +2354,35 @@ export function initPageRuntime(
       if (!lazyDisposed) disposers.push(m.initQuiz());
     });
   }
-  initShare(view);
-  /* Bookmarks (buttons on people/scenes/episodes/news/collab, list
-     and export/import on bookmarks). This runs before masonry so
-     bookmark/share footer rows are included in card heights. */
-  initBookmarks(disposers);
-  /* Ordered masonry for collab/impact card grids (after share and
-     bookmark buttons exist, since they contribute to card height). */
-  disposers.push(initOrderedMasonry());
+  /* Share (lazy chunk, only where shareable cards exist), then
+     bookmarks (buttons on people/scenes/episodes/news/collab,
+     list and export/import on bookmarks), then ordered masonry
+     for collab/impact grids — in that order so bookmark/share
+     footer rows are included in card heights. */
+  const initShareBookmarksMasonry = () => {
+    if (lazyDisposed) return;
+    initBookmarks(disposers);
+    if (
+      document.querySelector(
+        '#view-collab .grid.g2, #view-impact .subpanel .grid.g2',
+      ) ||
+      document.getElementById('view-collab')
+    ) {
+      void import('./masonry').then((m) => {
+        if (!lazyDisposed) disposers.push(m.initOrderedMasonry());
+      });
+    }
+  };
+  if (view === 'about' || document.querySelector(SHARE_TARGET_SELECTOR)) {
+    void ensureShare()
+      .then((m) => {
+        if (!lazyDisposed) m.initShare(view);
+      })
+      .catch(() => {})
+      .finally(initShareBookmarksMasonry);
+  } else {
+    initShareBookmarksMasonry();
+  }
 
   /* Random scene panel (home) + scenes-page random jump. The scene
      data chunk loads when the panel approaches the viewport, not
@@ -2345,10 +2450,7 @@ export function initPageRuntime(
     import('./pilgrimage-map')
       .then((mod) => {
         if (cancelled) return;
-        disposeMap = mod.mountPilgrimageMap(
-          placesData as never,
-          jumpToCard,
-        );
+        disposeMap = mod.mountPilgrimageMap(jumpToCard);
       })
       .catch(() => {
         /* static image + legend list remain as fallback */
