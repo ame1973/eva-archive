@@ -18,9 +18,10 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const outDir = path.join(root, 'out');
+/* Output directory: Next export (out/, default) or Astro (dist/). */
+const outDir = path.join(root, process.argv[2] ?? 'out');
 if (!fs.existsSync(outDir)) {
-  console.error('generate-redirects: out/ missing, run next build first');
+  console.error(`generate-redirects: ${process.argv[2] ?? 'out'}/ missing, run the build first`);
   process.exit(1);
 }
 

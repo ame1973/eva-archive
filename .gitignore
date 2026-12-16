@@ -1,6 +1,9 @@
 node_modules/
 .next/
 out/
+# Astro build output and generated types
+dist/
+.astro/
 *.tsbuildinfo
 .DS_Store
 public/data/list/
