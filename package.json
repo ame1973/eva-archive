@@ -14,7 +14,9 @@
     "dev:astro": "npm run generate && astro dev",
     "build:astro": "npm run generate && astro build && node scripts/generate-redirects.mjs dist && node scripts/generate-sitemap-index.mjs dist",
     "preview": "astro preview",
-    "test": "node tests/test.mjs"
+    "test": "node tests/test.mjs",
+    "test:interactive": "node tests/interactive.mjs",
+    "lighthouse": "node tests/lighthouse.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^6.22.0",
@@ -27,6 +29,8 @@
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "astro": "^5.18.2",
+    "lighthouse": "^13.8.0",
+    "playwright-core": "^1.66.0",
     "typescript": "7.0.2"
   }
 }

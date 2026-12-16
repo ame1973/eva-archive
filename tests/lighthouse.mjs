@@ -1,0 +1,114 @@
+/**
+ * Local Lighthouse against dist/ (run after `npm run build:astro`):
+ * `npm run lighthouse`. Serves dist on localhost and audits home,
+ * a news detail page and the collab list. Prints category scores;
+ * full JSON reports land in /tmp/eva-lighthouse/.
+ */
+import fs from 'node:fs';
+import http from 'node:http';
+import os from 'node:os';
+import path from 'node:path';
+import lighthouse from 'lighthouse';
+import * as chromeLauncher from 'chrome-launcher';
+
+const ROOT = path.resolve('dist');
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'text/javascript',
+  '.css': 'text/css',
+  '.json': 'application/json',
+  '.xml': 'application/xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
+  '.woff2': 'font/woff2',
+  '.txt': 'text/plain',
+  '.webmanifest': 'application/manifest+json',
+};
+
+const server = http.createServer((req, res) => {
+  const url = new URL(req.url, 'http://localhost');
+  let file = path.join(ROOT, decodeURIComponent(url.pathname));
+  if (fs.existsSync(file) && fs.statSync(file).isDirectory()) {
+    file = path.join(file, 'index.html');
+  }
+  if (!file.startsWith(ROOT) || !fs.existsSync(file)) {
+    res.writeHead(404).end();
+    return;
+  }
+  res.writeHead(200, {
+    'Content-Type': MIME[path.extname(file)] ?? 'application/octet-stream',
+  });
+  fs.createReadStream(file).pipe(res);
+});
+await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+const BASE = `http://127.0.0.1:${server.address().port}`;
+
+function findChrome() {
+  if (process.env.CHROME_PATH) return process.env.CHROME_PATH;
+  const cache = path.join(os.homedir(), '.cache', 'ms-playwright');
+  if (fs.existsSync(cache)) {
+    for (const entry of fs.readdirSync(cache).sort().reverse()) {
+      const candidate = path.join(cache, entry, 'chrome-linux64/chrome');
+      if (fs.existsSync(candidate)) return candidate;
+    }
+  }
+  return undefined;
+}
+
+/* A real news detail page (not a pagination or stub page). */
+const newsDetail = fs
+  .readdirSync(path.join(ROOT, 'news'))
+  .find((name) => {
+    const index = path.join(ROOT, 'news', name, 'index.html');
+    return (
+      !/^\d+$/.test(name) &&
+      fs.existsSync(index) &&
+      fs.statSync(index).size > 10000
+    );
+  });
+
+const pages = [
+  ['home', '/'],
+  ['news-detail', `/news/${newsDetail}/`],
+  ['collab', '/collab/'],
+];
+
+const chrome = await chromeLauncher.launch({
+  chromePath: findChrome(),
+  chromeFlags: ['--headless=new', '--no-sandbox', '--disable-dev-shm-usage'],
+});
+const outDir = '/tmp/eva-lighthouse';
+fs.mkdirSync(outDir, { recursive: true });
+try {
+  for (const [name, urlPath] of pages) {
+    const result = await lighthouse(BASE + urlPath, {
+      port: chrome.port,
+      output: 'json',
+      logLevel: 'error',
+      onlyCategories: [
+        'performance',
+        'accessibility',
+        'best-practices',
+        'seo',
+      ],
+    });
+    const categories = result.lhr.categories;
+    const scores = Object.fromEntries(
+      Object.entries(categories).map(([key, cat]) => [
+        key,
+        Math.round((cat.score ?? 0) * 100),
+      ]),
+    );
+    fs.writeFileSync(
+      path.join(outDir, `${name}.json`),
+      JSON.stringify(result.lhr, null, 2),
+    );
+    console.log(name, urlPath, JSON.stringify(scores));
+  }
+} finally {
+  await chrome.kill();
+  server.close();
+}

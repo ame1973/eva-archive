@@ -200,9 +200,11 @@ ok(
 );
 ok(jaStory.includes('property="og:locale" content="ja_JP"'), 'ja og:locale');
 ok(
-  (jaStory.match(/og:locale:alternate/g) ?? []).length === 7,
-  'ja og:locale:alternate x7',
+  !(jaStory.match(/og:locale:alternate/g) ?? []).length,
+  'ja no og:locale:alternate (hreflang covers alternates)',
 );
+ok(!jaStory.includes('name="keywords"'), 'non-home pages omit keywords');
+ok(home.includes('name="keywords"'), 'home keeps keywords');
 
 const newsSlug = slugs.news['eva-10005'];
 const detail = read(`zh-Hant/news/${newsSlug}/index.html`);
@@ -217,16 +219,26 @@ for (const lang of LANGS) {
 }
 ok(detail.includes('property="og:type" content="article"'), 'news detail og:type article');
 ok(detail.includes('article:published_time'), 'news detail published_time');
-ok(detail.includes('data-detail-titles'), 'news detail data-detail attrs');
+ok(!detail.includes('data-detail-'), 'news detail data-detail attrs stripped');
 ok(detail.includes('class="detailside"'), 'news detail sidebar');
+ok(
+  (detail.match(/class="sideitem"/g) ?? []).length === 9,
+  'news detail sidebar renders visible picks only (5 latest + 4 random)',
+);
+ok(exists('data/side/en/collab.json'), 'side pool collab en');
+ok(exists('data/side/zh-Hant/scenes.json'), 'side pool scenes zh-Hant');
+const sidePool = JSON.parse(read('data/side/en/collab.json'));
+ok(sidePool.length === collabCount, 'side pool collab count');
 const ldBlocks = [...detail.matchAll(/application\/ld\+json">([^<]+)/g)].map(
   (m) => JSON.parse(m[1]),
 );
-ok(ldBlocks.length === 2, 'news detail two JSON-LD blocks (site + page)');
+ok(ldBlocks.length === 1, 'news detail one JSON-LD block (page only)');
 ok(
-  ldBlocks[1]['@graph']?.[1]?.['@type'] === 'BreadcrumbList',
+  ldBlocks[0]['@graph']?.[1]?.['@type'] === 'BreadcrumbList',
   'news detail breadcrumb JSON-LD',
 );
+const homeLd = [...home.matchAll(/application\/ld\+json">([^<]+)/g)];
+ok(homeLd.length === 2, 'home keeps site + page JSON-LD');
 
 const collabSlug = slugs.collab['b1'];
 const collabDetail = read(`collab/${collabSlug}/index.html`);
@@ -248,9 +260,7 @@ ok(
 const SHELL_IDS = [
   'search', 'results', 'toolPanel', 'spoilToggle', 'spoilLabel', 'langSel',
   'bmToolbar', 'bmBadge', 'rpToolbar', 'pagehead', 'crumb', 'subnav', 'main',
-  'rpModal', 'rpTitle', 'rpPage', 'rpQuote', 'rpDetail', 'rpGithub', 'rpCopy',
-  'rpSave', 'rpClose', 'rpStatus', 'rpList', 'lightbox', 'lbCount', 'lbClose',
-  'lbStage', 'lbPrev', 'lbImg', 'lbNext', 'lbCap', 'backTop',
+  'backTop',
 ];
 for (const lang of LANGS) {
   const html = read(`${prefix(lang)}index.html`);
@@ -260,7 +270,8 @@ for (const lang of LANGS) {
   for (const cls of ['mainnav', 'toolbar', 'toolstoggle', 'sitefooter', 'footnav', 'skiplink']) {
     ok(html.includes(`class="${cls}"`), `${lang} shell class ${cls}`);
   }
-  ok(html.includes('data-i18n="ui.title"'), `${lang} shell data-i18n`);
+  ok(!html.includes('id="rpModal"'), `${lang} report modal not server-rendered`);
+  ok(!html.includes('id="lightbox"'), `${lang} lightbox not server-rendered`);
   ok(
     html.includes(`<option value="${lang}" lang="${lang}" selected>`),
     `${lang} language select selected`,
@@ -290,6 +301,11 @@ const mainJs = astroAssets.find(
 );
 ok(!!mainJs, 'client JS bundle present');
 const js = read(`_astro/${mainJs}`);
+/* Storage keys may live in lazy chunks (report, share, ...). */
+const allJs = astroAssets
+  .filter((f) => f.endsWith('.js'))
+  .map((f) => read(`_astro/${f}`))
+  .join('\n');
 for (const key of [
   'eva-lang',
   'eva-font-size',
@@ -299,7 +315,7 @@ for (const key of [
   'eva-jump',
   'eva-scroll-pos',
 ]) {
-  ok(js.includes(key), `client JS keeps storage key ${key}`);
+  ok(allJs.includes(key), `client JS keeps storage key ${key}`);
 }
 ok(js.includes('/data/search/'), 'client JS loads search shards');
 ok(home.includes(`src="/_astro/${mainJs}"`), 'home loads client JS');
@@ -312,6 +328,85 @@ for (const lang of LANGS) {
   ok(manifest.total > newsCount, `${lang} search shard total ${manifest.total}`);
   ok(exists(`data/list/news/${lang}/manifest.json`), `${lang} news list shards`);
   ok(exists(`data/list/collab/${lang}/manifest.json`), `${lang} collab list shards`);
+}
+
+/* ---- deduped shards, bookmarks, chunks, date rule ---- */
+{
+  const newsManifest = JSON.parse(read('data/list/news/en/manifest.json'));
+  ok(
+    newsManifest.filters['all-all'].length === newsCount,
+    'news manifest all-all positions = news count',
+  );
+  ok(
+    newsManifest.filters['goods-cn'].length > 0 &&
+      newsManifest.filters['goods-cn'].length < newsCount,
+    'news manifest filtered positions subset',
+  );
+  const block0 = JSON.parse(read('data/list/news/en/items/0.json'));
+  ok(block0.length === newsManifest.blockSize, 'news item block size');
+  ok(block0[0].publishedAt && block0[0].date, 'news item publishedAt + display date');
+  const collabManifest = JSON.parse(read('data/list/collab/en/manifest.json'));
+  const collabItems = JSON.parse(read('data/list/collab/en/items.json'));
+  ok(collabItems.length === collabCount, 'collab items stored once');
+  ok(
+    Object.values(collabManifest.categories).reduce((a, p) => a + p.length, 0) ===
+      collabCount,
+    'collab category positions cover all records once',
+  );
+  const searchManifest = JSON.parse(read('data/search/en/manifest.json'));
+  const firstShard = JSON.parse(
+    read(`data/search/en/${searchManifest.shards[0]}`),
+  );
+  ok(
+    Array.isArray(firstShard[0]) && firstShard[0].length === 11,
+    'search shard tuple entries',
+  );
+  const bookmarksEn = JSON.parse(read('data/bookmarks/en.json'));
+  ok(
+    Object.keys(bookmarksEn).length > newsCount,
+    'bookmarks per-language file',
+  );
+  ok(
+    typeof Object.values(bookmarksEn)[0].title === 'string',
+    'bookmark title single language',
+  );
+  const chunks = fs.readdirSync(path.join(D, '_astro'));
+  ok(
+    !chunks.some((f) => f.startsWith('bookmarks.')),
+    'no all-language bookmarks chunk',
+  );
+  ok(chunks.some((f) => f.startsWith('share.')), 'share lazy chunk');
+  ok(chunks.some((f) => f.startsWith('masonry.')), 'masonry lazy chunk');
+  ok(chunks.some((f) => f.startsWith('report.')), 'report lazy chunk');
+  const mainSize = fs.statSync(path.join(D, '_astro', mainJs)).size;
+  ok(mainSize < 560_000, `main JS ${mainSize} bytes`);
+  ok(js.includes('subnavwrap'), 'client subnav overflow affordance');
+  ok(js.includes('rpModal') && js.includes('lightbox'), 'client injects overlays');
+  const pilgrimage = read('pilgrimage/index.html');
+  ok(pilgrimage.includes('pilgrimage-map') && pilgrimage.includes('.css'), 'pilgrimage keeps MapLibre CSS');
+  ok(!home.includes('pilgrimage-map'), 'home has no MapLibre CSS/JS');
+  const sw = read('sw.js');
+  ok(sw.includes("VERSION = 'v3'"), 'service worker v3');
+  ok(sw.includes('/_astro/') && sw.includes('/data/bookmarks/'), 'sw cache strategies');
+  /* Date rule: card/RSS/published_time use publishedAt (legacy
+     date), never an event period. */
+  const record = JSON.parse(
+    fs.readFileSync('data/news/eva-10005.json', 'utf8'),
+  );
+  const publishedAt = record.publishedAt ?? record.date;
+  ok(
+    detail.includes(`article:published_time" content="${publishedAt}"`) ||
+      read(`news/${newsSlug}/index.html`).includes(
+        `datetime="${publishedAt}"`,
+      ),
+    'detail published date is publishedAt',
+  );
+  ok(
+    read('feed-archive.xml').includes(
+      `<pubDate>${new Date(publishedAt + 'T00:00:00Z').toUTCString()}</pubDate>`,
+    ),
+    'archive feed pubDate is publishedAt',
+  );
 }
 
 /* ---- feeds, sitemap, manifest, robots, 404, stubs ---- */
@@ -338,7 +433,7 @@ ok(
     (VIEWS.length - 1 + 1) * LANGS.length,
   'sitemap views shard url count',
 );
-ok(viewsShard.includes('hreflang="x-default"'), 'sitemap hreflang alternates');
+ok(!viewsShard.includes('hreflang'), 'sitemap loc+lastmod only, no hreflang');
 const contentShard = read('sitemap/content.xml');
 ok(
   (contentShard.match(/<url>/g) ?? []).length ===
