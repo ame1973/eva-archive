@@ -345,6 +345,57 @@ ok(
   'sidebar shuffle swaps picks',
 );
 
+/* ---- slim detail page: injected shell + lazy sidebar ---- */
+await goto(firstDetail);
+ok(await page.locator('.mainnav').count(), 'detail shell top injected');
+ok(await page.locator('#search').count(), 'detail search injected');
+ok(await page.locator('#langSel').count(), 'detail language select injected');
+ok(await page.locator('.sitefooter').count(), 'detail footer appended');
+ok(await page.locator('#backTop').count(), 'detail back-to-top appended');
+const sideCounts = await page.evaluate(() =>
+  [...document.querySelectorAll('.detailside .sideblock')].map(
+    (block) => block.querySelectorAll('.sideitem').length,
+  ),
+);
+ok(
+  JSON.stringify(sideCounts) === JSON.stringify([5, 4]),
+  `detail sidebar blocks latest5 + random4 (${sideCounts})`,
+);
+ok(
+  (await page.locator('.detailside .sidemore').count()) === 2,
+  'detail sidebar view-all links',
+);
+/* Search works from a slim page too. */
+await page.click('#search');
+await page.fill('#search', 'Rei');
+await page.waitForSelector('.searchhit', { timeout: 15000 });
+ok(true, 'detail search results appear');
+await page.keyboard.press('Escape');
+
+/* ---- no-JS detail page: content + noscript nav ---- */
+{
+  const noJs = await browser.newContext({
+    viewport: { width: 1280, height: 900 },
+    javaScriptEnabled: false,
+  });
+  const noJsPage = await noJs.newPage();
+  await noJsPage.goto(BASE + firstDetail, { waitUntil: 'domcontentloaded' });
+  ok(
+    (await noJsPage.locator('.nsnav a').count()) >= 5,
+    'no-JS detail noscript nav links',
+  );
+  ok(
+    (await noJsPage.title()).length > 0 &&
+      (await noJsPage.locator('.detailcard').count()) === 1,
+    'no-JS detail title + content server-rendered',
+  );
+  ok(
+    (await noJsPage.locator('.offlinks a').count()) >= 1,
+    'no-JS detail source links present',
+  );
+  await noJs.close();
+}
+
 /* ---- language switch persistence ---- */
 await goto('/');
 await page.selectOption('#langSel', 'zh-Hant');
@@ -378,6 +429,7 @@ if (shotIdx >= 0) {
   const shots = [
     ['home', '/'],
     ['news', '/news/'],
+    ['detail', firstDetail],
     ['collab', '/collab/'],
     ['quiz', '/quiz/'],
     ['pilgrimage', '/pilgrimage/'],

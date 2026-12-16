@@ -66,7 +66,7 @@ const newsDetail = fs
     return (
       !/^\d+$/.test(name) &&
       fs.existsSync(index) &&
-      fs.statSync(index).size > 10000
+      fs.statSync(index).size > 3000
     );
   });
 

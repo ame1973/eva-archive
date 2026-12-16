@@ -74,7 +74,7 @@ function firstDetail(section) {
       return (
         !/^\d+$/.test(n) &&
         fs.existsSync(index) &&
-        fs.statSync(index).size > 10000
+        fs.statSync(index).size > 3000
       );
     });
   return `/${section}/${name}/`;
@@ -129,17 +129,51 @@ async function fetchHtml(base, urlPath) {
 }
 
 async function probe(base, urlPath, viewport) {
+  /* Only slim pages (detail) need a real local load; view pages
+     compare server-rendered markup on both sides, as before, so
+     runtime-rendered quiz/graph/bookmark content does not count
+     on one side only. */
+  const isLocal =
+    base === LOCAL &&
+    /^\/(?:zh-Hant\/)?(?:news|codex|impact|collab|scenes|people)\/[^/]+\/$/.test(
+      urlPath,
+    );
   let fetched;
-  try {
-    fetched = await fetchHtml(base, urlPath);
-  } catch (error) {
-    return { status: 0, error: String(error).slice(0, 160) };
+  if (!isLocal) {
+    try {
+      fetched = await fetchHtml(base, urlPath);
+    } catch (error) {
+      return { status: 0, error: String(error).slice(0, 160) };
+    }
   }
   const context = await browser.newContext({ viewport });
   const page = await context.newPage();
-  await page.route('**/*', (route) => route.abort());
+  /* Live HTML is parsed with subresources aborted (see below).
+     Local slim pages inject the shell and build the sidebar
+     client-side, so they are loaded for real with same-origin
+     subresources allowed and external ones aborted; the sidebar
+     picks are awaited so mainChars compares like with like. */
+  await page.route('**/*', (route) => {
+    if (isLocal && new URL(route.request().url()).hostname === '127.0.0.1') {
+      return route.continue();
+    }
+    return route.abort();
+  });
   try {
-    await page.setContent(fetched.html, { waitUntil: 'domcontentloaded' });
+    let status = fetched?.status;
+    if (isLocal) {
+      const response = await page.goto(base + urlPath, {
+        waitUntil: 'domcontentloaded',
+        timeout: 30000,
+      });
+      status = response?.status() ?? 0;
+      await page
+        .waitForSelector('.detailside .sideitem', { timeout: 4000 })
+        .catch(() => {});
+      await page.waitForTimeout(250);
+    } else {
+      await page.setContent(fetched.html, { waitUntil: 'domcontentloaded' });
+    }
     const data = await page.evaluate(() => {
       const text = (el) =>
         (el?.textContent ?? '').replace(/\s+/g, ' ').trim();
@@ -155,8 +189,14 @@ async function probe(base, urlPath, viewport) {
         mainChars: (() => {
           const main = document.querySelector('main')?.cloneNode(true);
           if (!main) return 0;
+          /* Sidebar picks are random per visit locally and
+             server-seeded live; their text length is noise here.
+             Sidebar structure/counts are asserted by the
+             interactive suite instead. */
           main
-            .querySelectorAll('script,style,noscript,template,[hidden]')
+            .querySelectorAll(
+              'script,style,noscript,template,[hidden],.detailside',
+            )
             .forEach((el) => el.remove());
           return text(main).length;
         })(),
@@ -170,9 +210,9 @@ async function probe(base, urlPath, viewport) {
           .join('|'),
       };
     });
-    return { status: fetched.status, ...data };
+    return { status, ...data };
   } catch (error) {
-    return { status: fetched.status, error: String(error).slice(0, 160) };
+    return { status: fetched?.status ?? 0, error: String(error).slice(0, 160) };
   } finally {
     await context.close();
   }
