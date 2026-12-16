@@ -431,7 +431,7 @@ export function detailJsonLd(
  * tens of thousands of detail pages do not each ship a hidden
  * pool of extra items. */
 
-const SIDE_LABELS = {
+export const SIDE_LABELS = {
   related: [
     '相關內容', '相關內容', '相关内容', 'Related content',
     '関連コンテンツ', '관련 콘텐츠', 'Contenido relacionado',
@@ -455,7 +455,7 @@ const SIDE_LABELS = {
   ],
 } as const;
 
-function sectionName(section: DetailSection, lang: Lang): string {
+export function sectionName(section: DetailSection, lang: Lang): string {
   const meta = (
     pageMeta as unknown as Record<
       string,

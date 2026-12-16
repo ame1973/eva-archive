@@ -7,14 +7,15 @@
      no revalidation (content-hashed names are immutable; a new
      deploy references new names from network-first HTML).
    - Images/fonts: cache-first, refreshed in background.
-   - Generated data (/data/list/, /data/side/, /data/bookmarks/):
-     network-first, so a new deploy's pagination/pools are never
-     mixed with stale shards; visited files stay available offline.
+   - Generated data (/data/list/, /data/side/, /data/bookmarks/)
+     and the per-language shell asset (/shell/): network-first,
+     so a new deploy's pagination/pools/shell are never mixed
+     with stale copies; visited files stay available offline.
    - Everything else same-origin GET (search shards, feeds):
      stale-while-revalidate.
    Bump VERSION when this file's logic changes; old caches are
    deleted on activate. */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const SHELL_CACHE = 'eva-shell-' + VERSION;
 const ASSET_CACHE = 'eva-assets-' + VERSION;
 const PAGE_CACHE = 'eva-pages-' + VERSION;
@@ -130,7 +131,8 @@ self.addEventListener('fetch', (event) => {
   if (
     url.pathname.startsWith('/data/list/') ||
     url.pathname.startsWith('/data/side/') ||
-    url.pathname.startsWith('/data/bookmarks/')
+    url.pathname.startsWith('/data/bookmarks/') ||
+    url.pathname.startsWith('/shell/')
   ) {
     event.respondWith(
       fetch(request)
