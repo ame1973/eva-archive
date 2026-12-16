@@ -17,3 +17,9 @@ data/i18n-runtime.json
 data/i18n-quiz.json
 data/i18n-graph.json
 .cache/
+
+# Local environment and secrets — never commit
+.env
+.env.*
+!.env.example
+*.local

@@ -1,15 +1,49 @@
-EVA Archive — rights note
-==========================
+MIT License
 
-Site code (HTML structure, CSS and JavaScript in this repository) may be
-reused with attribution.
+Copyright (c) 2026 HuanXiang
 
-Content is different: Evangelion names, artwork, stills, posters and other
-related material remain the property of their respective rights holders,
-including khara. Translated news summaries are original summaries that link
-back to their sources (primarily EVA INFO JP); the underlying articles remain
-the property of their publishers.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Content and third-party material
+--------------------------------
+
+The MIT License above covers the site code in this repository (HTML
+structure, CSS, JavaScript/TypeScript, build scripts and tooling) and the
+original editorial text written for this archive. It does not grant any
+rights in third-party material included for reference and commentary:
+
+- Evangelion names, artwork, stills, posters, logos and other related
+  material remain the property of their respective rights holders,
+  including khara and GAINAX. Product, event and collaboration images
+  remain the property of the brands and organisations concerned.
+- Translated news items are original summaries that link back to their
+  sources; the underlying articles remain the property of their
+  publishers.
+- Fonts are distributed under their own licences (SIL Open Font
+  License 1.1); the licence texts are kept next to the font files in
+  public/assets/fonts/ and scripts/fonts/.
+- Dependencies are distributed under their own licences as declared in
+  package-lock.json.
 
 This is an unofficial, non-commercial archive. No affiliation with or
-endorsement by khara or any other rights holder is implied. Rights holders
-may request removal of material at any time.
+endorsement by khara or any other rights holder is implied. Rights
+holders may request removal of material at any time via the repository's
+issue tracker.
