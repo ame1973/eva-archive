@@ -145,7 +145,9 @@ news item, collaboration update and merged source:
   image: details that exist only inside an image (designs, sizes,
   variants) belong in the text too. Collaboration cards likewise
   carry the additional images in `images[]` (later strips show on
-  the detail page only).
+  the detail page only). Downloaded images are stored as WebP,
+  quality ~80, max width 1200px (never upscale, keep aspect ratio);
+  gallery images open in the in-page lightbox, never a new tab.
 - **`coverage` records the audit**: `{sourceImages, detailsChecked}`
   on every news record published from 2026-12-16 on. If an image is
   genuinely unusable (duplicate, unrelated, broken), say so in
