@@ -6,7 +6,7 @@
  * pageJsonLdFor / detailJsonLd. Server-only (build time).
  */
 import { getPage, pageJsonLdFor, pageMetadata } from '../../lib/pages';
-import news, { NEWS_PAGES, NEWS_PER_PAGE } from '../../lib/news';
+import { NEWS_PAGES } from '../../lib/news';
 import {
   detailJsonLd,
   detailMetadata,
@@ -15,8 +15,7 @@ import {
   type DetailSection,
 } from '../../lib/details';
 import { absoluteUrl } from '../../lib/seo';
-import { localizedPath, pickLang, type Lang } from '../../lib/locale';
-import { slugFor } from '../../lib/slugs';
+import { localizedPath, type Lang } from '../../lib/locale';
 import type { EvaMetadata } from './metadata';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from '../../lib/spoil-keys';
 
@@ -102,29 +101,6 @@ export function renderDetail(
   };
 }
 
-/* ItemList of the page's records, linking to their detail pages in
-   this language (same as the Next news route). */
-function newsItemListJsonLd(lang: Lang, page = 1): object {
-  const start = (page - 1) * NEWS_PER_PAGE;
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'ItemList',
-    name: 'Latest Evangelion News',
-    numberOfItems: news.length,
-    itemListOrder: 'https://schema.org/ItemListOrderDescending',
-    itemListElement: news
-      .slice(start, start + NEWS_PER_PAGE)
-      .map((record, i) => ({
-        '@type': 'ListItem',
-        position: start + i + 1,
-        name: pickLang(record.i18n.t, lang),
-        url: absoluteUrl(
-          localizedPath(`/news/${slugFor('news', record.id)}/`, lang),
-        ),
-      })),
-  };
-}
-
 /** News listing page N (1 is also served at /news/). Each pagination
  *  page self-canonicalises with hreflang to the same page in every
  *  language, as in the Next route. */
@@ -155,7 +131,7 @@ export function renderNewsPage(
     shellView: 'news',
     html: slimHtml(content.html),
     metadata,
-    jsonLd: [pageJsonLdFor('news', lang), newsItemListJsonLd(lang, pageNumber)],
+    jsonLd: [pageJsonLdFor('news', lang)],
     newsPage: pageNumber,
     prevHref:
       pageNumber > 1 ? absoluteUrl(pagePath(pageNumber - 1)) : null,

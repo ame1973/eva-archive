@@ -61,23 +61,19 @@ const SITE_JSON_LD =
    /en/... redirects to the unprefixed English URL; an unprefixed
    URL with a saved non-English language redirects to that
    language's equivalent URL. Unknown paths are left for the 404. */
-const PREFERENCES_INIT = [
-  "try{var _f=localStorage.getItem('eva-font-size');",
-  "if(_f==='small'||_f==='large')document.documentElement.setAttribute('data-font',_f);}catch(e){}",
-  "try{var _seg=location.pathname.split('/').filter(Boolean)[0]||'';",
-  "var _pre=['zh-Hant','yue','zh-Hans','ja','ko','es','fr'];var _lang='en';",
-  "if(_pre.indexOf(_seg)>=0){_lang=_seg;try{localStorage.setItem('eva-lang',_lang);}catch(e){}}",
-  "else if(_seg==='en'){var _rest=location.pathname.slice(3)||'/';",
-  "if(_rest.charAt(0)!=='/')_rest='/'+_rest;",
-  "location.replace(_rest+location.search+location.hash);}",
-  "else{var _saved=null;try{_saved=localStorage.getItem('eva-lang');}catch(e){}",
-  "if(_pre.indexOf(_saved)>=0){_lang=_saved;",
-  "var _known=/^\\/$|^\\/(?:about|news|bookmarks|official|story|episodes|rebuild|watch|codex|people|scenes|music|quiz|analysis|symbols|pilgrimage|anno|manga|impact|collab|behind|sources)\\/$|^\\/(?:news|codex|impact|collab|scenes|people)\\/[a-z0-9-]+\\/$/;",
-  "if(_known.test(location.pathname))location.replace('/'+_lang+(location.pathname==='/'?'/':location.pathname)+location.search+location.hash);}}",
-  "document.documentElement.lang=_lang;",
-  "document.documentElement.setAttribute('data-lang',_lang);",
-  "}catch(e){document.documentElement.lang='en';}",
-].join('');
+const PREFERENCES_INIT =
+  "try{var f=localStorage.getItem('eva-font-size');" +
+  "if(f=='small'||f=='large')document.documentElement.dataset.font=f}catch(e){}" +
+  "try{var s=location.pathname.split('/')[1]||''," +
+  "p=['zh-Hant','yue','zh-Hans','ja','ko','es','fr'],l='en';" +
+  "if(p.includes(s)){l=s;try{localStorage.setItem('eva-lang',l)}catch(e){}}" +
+  "else if(s=='en')location.replace((location.pathname.slice(3)||'/')+location.search+location.hash);" +
+  "else{var v=null;try{v=localStorage.getItem('eva-lang')}catch(e){}" +
+  "if(p.includes(v)){l=v;" +
+  "if(/^\\/$|^\\/(?:about|news|bookmarks|official|story|episodes|rebuild|watch|codex|people|scenes|music|quiz|analysis|symbols|pilgrimage|anno|manga|impact|collab|behind|sources)\\/$|^\\/(?:news|codex|impact|collab|scenes|people)\\/[a-z0-9-]+\\/$/.test(location.pathname))" +
+  "location.replace('/'+l+(location.pathname=='/'?'/':location.pathname)+location.search+location.hash)}}" +
+  "document.documentElement.lang=l;document.documentElement.dataset.lang=l" +
+  "}catch(e){document.documentElement.lang='en'}";
 
 const jsonLdText = (data: object) =>
   JSON.stringify(data).replace(/</g, '\\u003c');
@@ -122,12 +118,6 @@ const jsonLdText = (data: object) =>
       ogImage && (
         <Fragment>
           <meta property="og:image" content={absoluteUrl(ogImage.url)} />
-          {ogImage.width && (
-            <meta property="og:image:width" content={String(ogImage.width)} />
-          )}
-          {ogImage.height && (
-            <meta property="og:image:height" content={String(ogImage.height)} />
-          )}
         </Fragment>
       )
     }
