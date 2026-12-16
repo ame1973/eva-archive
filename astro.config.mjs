@@ -218,21 +218,38 @@ export default defineConfig({
   },
   // Collapse inter-tag whitespace: with tens of thousands of pages
   // the indentation alone was tens of MB of dist. No <pre> content
-  // exists in the partials, so visible text is unaffected.
+  // exists in the partials, so visible text is unaffected. Keep
+  // `true` (HTML-aware, preserves a space between inline elements)
+  // rather than the Astro 7 default 'jsx', which strips that space.
   compressHTML: true,
   integrations: [slimPages],
   vite: {
-    build: {
-      rollupOptions: {
-        output: {
-          /* The client entry chunk name is repeated in every
-             generated page's script tag; Astro's default
-             (BaseLayout.astro_astro_type_script_index_0_lang)
-             cost ~1.6MB of dist across ~36k pages. */
-          entryFileNames: (chunk) =>
-            chunk.name.includes('BaseLayout')
-              ? '_astro/client.[hash].js'
-              : '_astro/[name].[hash].js',
+    environments: {
+      client: {
+        build: {
+          // Vite 8 minifies CSS with Lightning CSS; without a
+          // target it assumes the latest browsers and drops
+          // vendor prefixes (e.g. -webkit-line-clamp) that older
+          // Safari still needs. These are Vite's default targets.
+          cssTarget: [
+            'chrome111',
+            'edge111',
+            'firefox114',
+            'safari16.4',
+            'ios16.4',
+          ],
+          rollupOptions: {
+            output: {
+              /* The client entry chunk name is repeated in every
+                 generated page's script tag; Astro's default
+                 (BaseLayout.astro_astro_type_script_index_0_lang)
+                 cost ~1.6MB of dist across ~36k pages. */
+              entryFileNames: (chunk) =>
+                chunk.name.includes('BaseLayout')
+                  ? '_astro/client.[hash].js'
+                  : '_astro/[name].[hash].js',
+            },
+          },
         },
       },
     },
