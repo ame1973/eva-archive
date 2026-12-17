@@ -389,7 +389,10 @@ for (const lang of LANGS) {
 
 /* ---- deduped shards, bookmarks, chunks, date rule ---- */
 {
-  const newsManifest = JSON.parse(read('data/list/news/en/manifest.json'));
+  const newsManifest = {
+    ...JSON.parse(read('data/list/news/shared.json')),
+    ...JSON.parse(read('data/list/news/en/manifest.json')),
+  };
   ok(
     newsManifest.filters['all-all'].length === newsCount,
     'news manifest all-all positions = news count',
@@ -414,7 +417,10 @@ for (const lang of LANGS) {
       newsManifest.labels.date?.period,
     'news manifest carries shared date labels',
   );
-  const collabManifest = JSON.parse(read('data/list/collab/en/manifest.json'));
+  const collabManifest = {
+    ...JSON.parse(read('data/list/collab/shared.json')),
+    ...JSON.parse(read('data/list/collab/en/manifest.json')),
+  };
   const collabItems = JSON.parse(read('data/list/collab/en/items.json'));
   ok(collabItems.length === collabCount, 'collab items stored once');
   ok(
