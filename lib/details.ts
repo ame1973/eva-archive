@@ -706,7 +706,11 @@ function relatedLinksHtml(item: DetailItem, lang: Lang): string {
     if (!target || target === item) return [];
     const title = stripTags(pickLang(target.titles, lang)) || target.id;
     return [
-      `<li><a href="${localizedPath(target.path, lang)}">${escAttr(title)}</a></li>`,
+      /* Unprefixed path: detailPageHtml runs the whole body through
+         localizeHtml, which adds the locale prefix (same as the
+         sidebar items). Pre-localising here produced duplicated
+         /zh-Hant/zh-Hant/ links. */
+      `<li><a href="${target.path}">${escAttr(title)}</a></li>`,
     ];
   });
   if (!links.length) return '';

@@ -51,7 +51,16 @@ export function pickLang(values: readonly string[], lang: Lang): string {
  * as-is, other languages gain their prefix (/ja/ for the home page).
  */
 export function localizedPath(path: string, lang: Lang): string {
-  const clean = path.startsWith('/') ? path : `/${path}`;
+  let clean = path.startsWith('/') ? path : `/${path}`;
+  /* Idempotent: strip any existing locale prefix(es) first, so a
+     path that was already localised (e.g. a related-content link
+     passing through localizeHtml a second time) never gains a
+     duplicated /zh-Hant/zh-Hant/ prefix. */
+  for (;;) {
+    const seg = clean.split('/')[1] ?? '';
+    if (!isLang(seg)) break;
+    clean = clean.slice(seg.length + 1) || '/';
+  }
   if (lang === DEFAULT_LANG) return clean;
   return clean === '/' ? `/${lang}/` : `/${lang}${clean}`;
 }
