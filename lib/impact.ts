@@ -34,12 +34,20 @@ export function impactDateMeta(id: string): ImpactDateMeta {
 }
 
 /** Insert the published/release/event date line after each evidence
- *  card's title in the impact page / detail card HTML. */
+ *  card's title in the impact page / detail card HTML, and tag each
+ *  strip figure with --img so CSS can fill the letterbox around the
+ *  uncropped image with a blurred copy of itself (base.css, same
+ *  treatment as news/collab cards). */
 export function injectImpactDates(html: string): string {
-  return html.replace(
-    /(<h3>(?:<a class="cardtitlelink"[^>]*>)?<span data-i18n="im\.([a-z]+\d+)\.t">[\s\S]*?<\/h3>)/g,
-    (whole, _h3, id: string) => whole + dateLineHtml(impactDateMeta(id)),
-  );
+  return html
+    .replace(
+      /(<h3>(?:<a class="cardtitlelink"[^>]*>)?<span data-i18n="im\.([a-z]+\d+)\.t">[\s\S]*?<\/h3>)/g,
+      (whole, _h3, id: string) => whole + dateLineHtml(impactDateMeta(id)),
+    )
+    .replace(
+      /<div class="imgstrip"><figure><img src="([^"]+)"/g,
+      '<div class="imgstrip"><figure style="--img:url(\'$1\')"><img src="$1"',
+    );
 }
 
 function esc(x: unknown): string {

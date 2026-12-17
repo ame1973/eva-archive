@@ -271,10 +271,13 @@ function wireZoomable(img: HTMLImageElement | null): void {
 
 /* Card cover = first image of a card that has a detail page:
    clicking it goes to the detail page, like the title link
-   (Huan, 2026-12-17), in every section. Remaining card images
-   keep their section behaviour (lightbox outside news /
-   collab / impact). Detail pages themselves are untouched:
-   there the cover opens the gallery lightbox. */
+   (Huan, 2026-12-17), in every section. Collab / impact list
+   cards link every shown image (at most two, "+N" badge
+   included) since none of them opens a lightbox (Huan,
+   2026-12-18); other sections' remaining card images keep
+   their section behaviour (lightbox). Detail pages
+   themselves are untouched: there the cover opens the
+   gallery lightbox. */
 function wrapCardCovers(scope: ParentNode): void {
   scope
     .querySelectorAll<HTMLElement>(
@@ -285,13 +288,22 @@ function wrapCardCovers(scope: ParentNode): void {
       const link = card.querySelector<HTMLAnchorElement>(
         'a.cardtitlelink[href]',
       );
-      const img = card.querySelector<HTMLImageElement>('img');
-      if (!link || !img || img.closest('a[href]')) return;
-      const a = document.createElement('a');
-      a.className = 'cardimglink';
-      a.href = link.href;
-      img.replaceWith(a);
-      a.appendChild(img);
+      if (!link) return;
+      const imgs = card.matches('.collabcard, .impactcard')
+        ? [...card.querySelectorAll<HTMLImageElement>('.cardimgs img, .imgstrip img')]
+        : [card.querySelector<HTMLImageElement>('img')].filter(
+            (img): img is HTMLImageElement => img !== null,
+          );
+      imgs.forEach((img) => {
+        if (img.closest('a[href]')) return;
+        const a = document.createElement('a');
+        a.className = 'cardimglink';
+        a.href = link.href;
+        img.replaceWith(a);
+        a.appendChild(img);
+        const badge = a.parentElement?.querySelector('.imgmore');
+        if (badge) a.appendChild(badge);
+      });
     });
 }
 
@@ -1218,7 +1230,7 @@ function collabCardClientHtml(item: CollabShardItem): string {
       shown
         .map(
           (im, i) =>
-            `<figure><img src="${escAttr(im.src)}" alt="${escAttr(im.alt)}" loading="lazy" decoding="async">${
+            `<figure style="--img:url('${escAttr(im.src)}')"><img src="${escAttr(im.src)}" alt="${escAttr(im.alt)}" loading="lazy" decoding="async">${
               i === 1 && more > 0
                 ? `<span class="imgmore" aria-hidden="true">+${more}</span>`
                 : ''
