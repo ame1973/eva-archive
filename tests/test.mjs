@@ -356,9 +356,12 @@ ok(!home.includes('_next') && !home.includes('__NEXT_DATA__'), 'no Next runtime 
 
 /* ---- client bundle: localStorage/sessionStorage keys ---- */
 const astroAssets = fs.readdirSync(path.join(D, '_astro'));
-const mainJs = astroAssets.find(
-  (f) => f.startsWith('client.') && f.endsWith('.js'),
-);
+/* The client entry may be a small shim re-exporting a hashed
+   chunk, and several client.* assets can exist; the one the home
+   page actually loads is the entry. */
+const mainJs =
+  home.match(/src="?\/_astro\/(client\.[^" >]+\.js)/)?.[1] ??
+  astroAssets.find((f) => f.startsWith('client.') && f.endsWith('.js'));
 ok(!!mainJs, 'client JS bundle present');
 const js = read(`_astro/${mainJs}`);
 /* Storage keys may live in lazy chunks (report, share, ...). */
@@ -366,6 +369,8 @@ const allJs = astroAssets
   .filter((f) => f.endsWith('.js'))
   .map((f) => read(`_astro/${f}`))
   .join('\n');
+/* Entry may be a shim; content checks run over every chunk. */
+const jsAll = js + '\n' + allJs;
 for (const key of [
   'eva-lang',
   'eva-font-size',
@@ -377,8 +382,8 @@ for (const key of [
 ]) {
   ok(allJs.includes(key), `client JS keeps storage key ${key}`);
 }
-ok(js.includes('/data/search/'), 'client JS loads search shards');
-ok(home.includes(`src="/_astro/${mainJs}"`), 'home loads client JS');
+ok(allJs.includes('/data/search/'), 'client JS loads search shards');
+ok(home.includes(`src="/_astro/${mainJs}"`) || home.includes(`src=/_astro/${mainJs}`), 'home loads client JS');
 const cssRef = home.match(/href="(\/_astro\/[^"]+\.css)"/);
 ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');
 
@@ -466,8 +471,8 @@ for (const lang of LANGS) {
   ok(chunks.some((f) => f.startsWith('report.')), 'report lazy chunk');
   const mainSize = fs.statSync(path.join(D, '_astro', mainJs)).size;
   ok(mainSize < 560_000, `main JS ${mainSize} bytes`);
-  ok(js.includes('subnavwrap'), 'client subnav overflow affordance');
-  ok(js.includes('rpModal') && js.includes('lightbox'), 'client injects overlays');
+  ok(jsAll.includes('subnavwrap'), 'client subnav overflow affordance');
+  ok(jsAll.includes('rpModal') && jsAll.includes('lightbox'), 'client injects overlays');
   const pilgrimage = read('pilgrimage/index.html');
   ok(pilgrimage.includes('pilgrimage-map') && pilgrimage.includes('.css'), 'pilgrimage keeps MapLibre CSS');
   ok(!home.includes('pilgrimage-map'), 'home has no MapLibre CSS/JS');
