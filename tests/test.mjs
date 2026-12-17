@@ -131,6 +131,20 @@ ok(
   'news list renders 30 cards',
 );
 ok(newsList.includes(`data-news-total="${newsCount}"`), 'news total attribute');
+/* Every news card has a cover: records without a source image
+   show the brand OG card in the route's language instead of an
+   empty cover area (presentation only, records stay image:null). */
+ok(
+  (newsList.match(/<figure class="cardimg"/g) ?? []).length === 30,
+  'every news card renders a cover figure',
+);
+const zhNewsLast = requote(read(`zh-Hant/news/${NEWS_PAGES}/index.html`));
+ok(
+  zhNewsLast.includes('data-og-fallback') &&
+    zhNewsLast.includes('/assets/images/og-zh-Hant.png') &&
+    !/data-og-fallback[^>]*og-en\.png/.test(zhNewsLast),
+  'no-image news cards use the zh-Hant OG card on zh-Hant routes',
+);
 ok(
   newsList.includes(`data-news-pages="${NEWS_PAGES}"`),
   'news pages attribute',

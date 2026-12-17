@@ -1047,6 +1047,13 @@ function newsCardClientHtml(item: NewsShardItem): string {
     parts.push(
       `<figure class="cardimg" style="--img:url('${escAttr(item.image)}')"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img src="${escAttr(item.image)}"${dimAttrs} alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></a></figure>`,
     );
+  } else {
+    /* No source image: brand OG card in the current language as
+       the cover, mirroring the server card in lib/news.ts. */
+    const og = `/assets/images/og-${eva.lang}.png`;
+    parts.push(
+      `<figure class="cardimg" data-og-fallback="1" style="--img:url('${og}')"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img src="${og}" width="1200" height="630" data-og-fallback="1" alt="" loading="lazy" decoding="async"></a></figure>`,
+    );
   }
   const tags =
     `<span class="newstag"><span>${esc(newsLabels?.cat[item.cat] ?? item.cat)}</span></span>` +
