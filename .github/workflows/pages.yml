@@ -48,12 +48,15 @@ jobs:
             ${{ runner.os }}-image-opt-
       - run: npm ci --prefer-offline --no-audit --no-fund
       - run: npm run validate
+      - run: npm run check:encoding
       - name: Build (Astro)
         run: |
           start=$(date +%s)
           npm run build
           echo "BUILD_SECONDS=$(( $(date +%s) - start ))" >> "$GITHUB_ENV"
       - run: npm test
+      # Second encoding check on the built output, before anything deploys.
+      - run: node scripts/check-encoding.mjs dist
       - name: Dist size report
         run: |
           {

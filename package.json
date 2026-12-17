@@ -10,6 +10,7 @@
     "build": "npm run generate && astro build && node scripts/generate-redirects.mjs dist && node scripts/generate-sitemap-index.mjs dist",
     "preview": "astro preview",
     "validate": "node scripts/validate-data.mjs",
+    "check:encoding": "node scripts/check-encoding.mjs data content src",
     "typecheck": "tsc --noEmit",
     "test": "node tests/test.mjs",
     "test:interactive": "node tests/interactive.mjs",
