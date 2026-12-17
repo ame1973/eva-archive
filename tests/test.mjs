@@ -18,11 +18,14 @@ const ok = (cond, msg) => {
   pass++;
   console.log('ok -', msg);
 };
-const read = (p) => fs.readFileSync(path.join(D, p), 'utf8');
-/* Slim pages drop attribute quotes where HTML allows; re-quote
-   unquoted values so assertions can use one spelling. */
+/* Generated pages drop attribute quotes where HTML allows;
+   re-quote unquoted values so assertions can use one spelling. */
 const requote = (html) =>
   html.replace(/([a-zA-Z-]+)=([^\s>"']+)(?=[\s>])/g, '$1="$2"');
+const read = (p) => {
+  const text = fs.readFileSync(path.join(D, p), 'utf8');
+  return p.endsWith('.html') ? requote(text) : text;
+};
 const exists = (p) => fs.existsSync(path.join(D, p));
 
 const LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
@@ -122,7 +125,7 @@ for (const lang of LANGS) {
     `${lang} no news page ${NEWS_PAGES + 1}`,
   );
 }
-const newsList = read('news/index.html');
+const newsList = requote(read('news/index.html'));
 ok(
   (newsList.match(/class="card newscard"/g) ?? []).length === 30,
   'news list renders 30 cards',
