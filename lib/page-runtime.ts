@@ -725,6 +725,19 @@ function fetchShard<T>(url: string): Promise<T> {
   return cached;
 }
 
+/* Manifest filters/jump are language-independent and stored once
+   in shared.json; the per-language manifest carries only labels
+   and paging metadata (scripts/generate-list-shards.mjs). */
+async function loadListManifest<T>(section: 'news' | 'collab'): Promise<T> {
+  const [shared, local] = await Promise.all([
+    fetchShard<Record<string, unknown>>(`/data/list/${section}/shared.json`),
+    fetchShard<Record<string, unknown>>(
+      `/data/list/${section}/${eva.lang}/manifest.json`,
+    ),
+  ]);
+  return { ...shared, ...local } as T;
+}
+
 function escAttr(s: string): string {
   return esc(s).replace(/"/g, '&quot;');
 }
@@ -996,9 +1009,7 @@ async function loadNewsPage(
   const region = newsRegion;
   grid.setAttribute('aria-busy', 'true');
   try {
-    const manifest = await fetchShard<NewsManifest>(
-      `/data/list/news/${eva.lang}/manifest.json`,
-    );
+    const manifest = await loadListManifest<NewsManifest>('news');
     newsLabels = manifest.labels;
     const positions = manifest.filters[`${cat}-${region}`] ?? [];
     const total = positions.length;
@@ -1151,9 +1162,7 @@ function initNewsList(disposers: (() => void)[], initialPage?: number): void {
      resolve its unfiltered page from the manifest, load it. */
   ensureListCard = async (view, searchIdx) => {
     if (view !== 'news') return null;
-    const manifest = await fetchShard<NewsManifest>(
-      `/data/list/news/${eva.lang}/manifest.json`,
-    );
+    const manifest = await loadListManifest<NewsManifest>('news');
     const target = manifest.jump[String(searchIdx)];
     if (!target) return null;
     newsCat = 'all';
@@ -1376,9 +1385,7 @@ function initCollabList(disposers: (() => void)[]): void {
     if (key === activeKey) renderBar();
     try {
       const [m, allItems] = await Promise.all([
-        fetchShard<CollabManifest>(
-          `/data/list/collab/${eva.lang}/manifest.json`,
-        ),
+        loadListManifest<CollabManifest>('collab'),
         fetchShard<unknown[][]>(
           `/data/list/collab/${eva.lang}/items.json`,
         ).then((tuples) => tuples.map(decodeCollabItem)),
@@ -1537,9 +1544,7 @@ function initCollabList(disposers: (() => void)[]): void {
     if (viewName !== 'collab') return null;
     const m =
       manifest ??
-      (await fetchShard<CollabManifest>(
-        `/data/list/collab/${eva.lang}/manifest.json`,
-      ));
+      (await loadListManifest<CollabManifest>('collab'));
     manifest = m;
     const target = m.jump[String(searchIdx)];
     if (!target) return null;
@@ -1607,9 +1612,7 @@ function initCollabList(disposers: (() => void)[]): void {
   window.addEventListener('popstate', onPopState);
   disposers.push(() => window.removeEventListener('popstate', onPopState));
 
-  void fetchShard<CollabManifest>(
-    `/data/list/collab/${eva.lang}/manifest.json`,
-  )
+  void loadListManifest<CollabManifest>('collab')
     .then((m) => {
       manifest = m;
       collabLabels = m.labels;

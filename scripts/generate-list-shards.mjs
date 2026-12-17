@@ -4,9 +4,11 @@
  * collaboration list pages:
  *
  *   public/data/list/news/<lang>/items/<block>.json
- *   public/data/list/news/<lang>/manifest.json
+ *   public/data/list/news/<lang>/manifest.json (labels only)
+ *   public/data/list/news/shared.json (filters/jump, once)
  *   public/data/list/collab/<lang>/items.json
- *   public/data/list/collab/<lang>/manifest.json
+ *   public/data/list/collab/<lang>/manifest.json (labels only)
+ *   public/data/list/collab/shared.json (filters/jump, once)
  *
  * Items are stored once per language. The manifests carry, per
  * filter, the ordered item positions that match it, so a filtered
@@ -199,6 +201,58 @@ function collabItem(r, li) {
 
 fs.rmSync(outRoot, { recursive: true, force: true });
 
+/* Filters and jump maps are language-independent: store them
+   once in shared.json instead of repeating ~280KB in each of the
+   eight per-language manifests. */
+const newsFilters = {};
+for (const cat of NEWS_CATEGORIES) {
+  for (const region of REGIONS) {
+    newsFilters[`${cat}-${region}`] = news.flatMap((r, pos) =>
+      (cat === 'all' || r.category === cat) &&
+      (region === 'all' || r.regions.includes(region))
+        ? [pos]
+        : [],
+    );
+  }
+}
+const newsJump = {};
+news.forEach((r, i) => {
+  const idx = newsSearchIdx[r.id];
+  if (idx != null) {
+    newsJump[idx] = { page: Math.floor(i / NEWS_PER_PAGE) + 1, id: r.id };
+  }
+});
+writeJson(path.join(outRoot, 'news', 'shared.json'), {
+  filters: newsFilters,
+  jump: newsJump,
+});
+const collabFilters = {};
+for (const cat of ['all', ...COLLAB_CATEGORIES]) {
+  for (const region of REGIONS) {
+    collabFilters[`${cat}-${region}`] = collab.flatMap((r, pos) =>
+      (cat === 'all' || r.category === cat) &&
+      (region === 'all' || r.regions.includes(region))
+        ? [pos]
+        : [],
+    );
+  }
+}
+const collabJump = {};
+collab.forEach((r, pos) => {
+  if (r.searchIdx != null) {
+    const inCat = collabFilters[`${r.category}-all`];
+    collabJump[r.searchIdx] = {
+      key: `${r.category}-all`,
+      batch: Math.floor(inCat.indexOf(pos) / COLLAB_BATCH) + 1,
+      id: r.id,
+    };
+  }
+});
+writeJson(path.join(outRoot, 'collab', 'shared.json'), {
+  filters: collabFilters,
+  jump: collabJump,
+});
+
 /* News item blocks: small enough that a sparse filtered page
    fetching one block per card stays bounded, large enough that
    an unfiltered page needs only two. */
@@ -213,31 +267,11 @@ for (const [li, lang] of LANGS.entries()) {
     writeJson(path.join(outRoot, 'news', lang, 'items', `${i}.json`), block);
     shardFiles++;
   });
-  const filters = {};
-  for (const cat of NEWS_CATEGORIES) {
-    for (const region of REGIONS) {
-      filters[`${cat}-${region}`] = news.flatMap((r, pos) =>
-        (cat === 'all' || r.category === cat) &&
-        (region === 'all' || r.regions.includes(region))
-          ? [pos]
-          : [],
-      );
-    }
-  }
-  const jump = {};
-  news.forEach((r, i) => {
-    const idx = newsSearchIdx[r.id];
-    if (idx != null) {
-      jump[idx] = { page: Math.floor(i / NEWS_PER_PAGE) + 1, id: r.id };
-    }
-  });
   writeJson(path.join(outRoot, 'news', lang, 'manifest.json'), {
     perPage: NEWS_PER_PAGE,
     total: news.length,
     pages: Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE)),
     blockSize: NEWS_BLOCK,
-    filters,
-    jump,
     labels: {
       cat: Object.fromEntries(
         Object.entries(CATKEY).map(([cat, key]) => [cat, label(key, li)]),
@@ -267,34 +301,9 @@ for (const [li, lang] of LANGS.entries()) {
     collab.map((r) => collabItem(r, li)),
   );
   shardFiles++;
-  const collabFilters = {};
-  for (const cat of ['all', ...COLLAB_CATEGORIES]) {
-    for (const region of REGIONS) {
-      collabFilters[`${cat}-${region}`] = collab.flatMap((r, pos) =>
-        (cat === 'all' || r.category === cat) &&
-        (region === 'all' || r.regions.includes(region))
-          ? [pos]
-          : [],
-      );
-    }
-  }
-  const collabJump = {};
-  collab.forEach((r) => {
-    if (r.searchIdx != null) {
-      const inCat = collabFilters[`${r.category}-all`];
-      collabJump[r.searchIdx] = {
-        key: `${r.category}-all`,
-        batch:
-          Math.floor(inCat.indexOf(collab.indexOf(r)) / COLLAB_BATCH) + 1,
-        id: r.id,
-      };
-    }
-  });
   writeJson(path.join(outRoot, 'collab', lang, 'manifest.json'), {
     batchSize: COLLAB_BATCH,
     total: collab.length,
-    filters: collabFilters,
-    jump: collabJump,
     labels: {
       org: label('im.org', li),
       src: label('im.src', li),
