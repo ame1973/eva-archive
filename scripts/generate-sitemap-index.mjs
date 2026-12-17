@@ -1,8 +1,12 @@
-/* Next.js static export emits the generateSitemaps() shards as
-   out/sitemap/<id>.xml but no index at out/sitemap.xml, which is
-   where robots.txt points. Generate that index after `next build`
-   from whatever shards were actually emitted. */
-import { readdirSync, statSync, writeFileSync } from 'node:fs';
+/* Static export emits the sitemap shards as <out>/sitemap/<id>.xml
+   but no index at <out>/sitemap.xml, which is where robots.txt
+   points. Generate that index after the build from whatever shards
+   were actually emitted. Each shard's index lastmod is the newest
+   <lastmod> inside the shard itself (a content date), never the
+   shard file's mtime: build time would claim every shard changed
+   on every deploy. A shard with no lastmod gets none in the index
+   either, rather than a fabricated date. */
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const SITE_URL = 'https://eva.huanxiang.io';
@@ -22,12 +26,29 @@ if (shards.length === 0) {
   throw new Error(`No sitemap shards found in ${shardDir}`);
 }
 
+/* Newest valid <lastmod> value in a shard, kept in its original
+   form (shards emit date-only YYYY-MM-DD). Unparseable values are
+   ignored; returns null when the shard carries no lastmod. */
+function newestLastmod(name) {
+  const xml = readFileSync(join(shardDir, name), 'utf8');
+  let best = null;
+  let bestTime = -Infinity;
+  for (const [, value] of xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)) {
+    const time = Date.parse(value.trim());
+    if (!Number.isNaN(time) && time > bestTime) {
+      best = value.trim();
+      bestTime = time;
+    }
+  }
+  return best;
+}
+
 const entries = shards.map((name) => {
-  const lastmod = statSync(join(shardDir, name)).mtime.toISOString();
+  const lastmod = newestLastmod(name);
   return [
     '  <sitemap>',
     `    <loc>${SITE_URL}/sitemap/${name}</loc>`,
-    `    <lastmod>${lastmod}</lastmod>`,
+    ...(lastmod ? [`    <lastmod>${lastmod}</lastmod>`] : []),
     '  </sitemap>',
   ].join('\n');
 });

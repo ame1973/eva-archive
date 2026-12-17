@@ -55,6 +55,10 @@ export interface DetailItem {
   /** Earliest source date; card/RSS/sitemap/published_time date.
    *  The event period is separate and never used here. */
   publishedAt?: string;
+  /** Last substantive content update (YYYY-MM-DD) from the source
+   *  record, when recorded; sitemap lastmod is the later of this
+   *  and publishedAt. */
+  updatedAt?: string;
   eventPeriod?: EventPeriod | null;
   /** Cross-links to related records ("section:id" or same-section id):
    *  different sessions/regions/phases are separate records linked
@@ -161,6 +165,7 @@ function newsItem(r: NewsRecord): DetailItem {
         : r.image
       : null,
     publishedAt: publishedAtOf(r),
+    updatedAt: r.updatedAt ?? undefined,
     eventPeriod: r.eventPeriod,
     related: r.related,
     html: newsCardHtml(r, true),
@@ -212,6 +217,7 @@ function impactItems(): DetailItem[] {
         descs: dictText(`im.${id}.s`).map(stripTags),
         image: firstImage(card),
         publishedAt: impactDateMeta(id).publishedAt ?? undefined,
+        updatedAt: impactDateMeta(id).updatedAt ?? undefined,
         eventPeriod: impactDateMeta(id).eventPeriod,
         related: impactDateMeta(id).related,
         html: impactDetailCardHtml(card, id),
@@ -230,6 +236,7 @@ function collabItems(): DetailItem[] {
     descs: r.i18n.s.map(stripTags),
     image: r.images[0]?.src ?? null,
     publishedAt: r.publishedAt ?? undefined,
+    updatedAt: r.updatedAt ?? undefined,
     eventPeriod: r.eventPeriod,
     related: r.related,
     html: collabCardHtml(r, true),

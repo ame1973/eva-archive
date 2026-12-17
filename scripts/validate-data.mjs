@@ -46,6 +46,11 @@ function checkDates(file, r, { requirePublished }) {
    * and non-null it must be one real, full YYYY-MM-DD day. */
   if (r.releaseAt != null && !isRealFullDate(r.releaseAt))
     errors.push(`${file}: bad releaseAt (must be a real YYYY-MM-DD date)`);
+  /* updatedAt is optional (absent until a record is substantively
+   * updated); when present and non-null it must be one real, full
+   * YYYY-MM-DD day. It only feeds the sitemap lastmod. */
+  if (r.updatedAt != null && !isRealFullDate(r.updatedAt))
+    errors.push(`${file}: bad updatedAt (must be a real YYYY-MM-DD date)`);
   const ep = r.eventPeriod;
   if (ep != null) {
     if (!DATE_RE.test(ep.start || '')) errors.push(`${file}: bad eventPeriod.start`);

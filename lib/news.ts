@@ -41,6 +41,9 @@ export interface NewsRecord {
   /** Single-day release date (YYYY-MM-DD) for goods, when
    *  confirmed; absent/null otherwise. */
   releaseAt?: string | null;
+  /** Last substantive content update (YYYY-MM-DD); absent/null
+   *  when never updated. Sitemap lastmod only (see lib/dates.ts). */
+  updatedAt?: string | null;
   /** Event/sale/exhibition period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;
   /** Every source with its own publication date (null = unknown). */

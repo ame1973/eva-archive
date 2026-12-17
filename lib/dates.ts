@@ -39,6 +39,12 @@ export interface DateMeta {
    *  confirmed; absent/null otherwise. Never a period — that is
    *  eventPeriod. */
   releaseAt?: string | null;
+  /** Date of the last substantive content update to the record
+   *  itself (full YYYY-MM-DD), when one is recorded; absent/null
+   *  otherwise. Feeds the sitemap lastmod (max of publishedAt and
+   *  updatedAt) so corrected pages can signal freshness without
+   *  moving the displayed publish date. */
+  updatedAt?: string | null;
   eventPeriod?: EventPeriod | null;
   sources?: SourceRef[];
 }

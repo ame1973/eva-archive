@@ -16,8 +16,9 @@ import { LANGS, localizedPath } from '../lib/locale';
    excluded — each page self-canonicalises and is discovered via
    the listing's pager links.
    Bookmarks is excluded (noindex, reader-local data only).
-   lastModified is only claimed where a real date exists (latest
-   news record); other pages omit it rather than fake freshness. */
+   lastModified is only claimed where a real date exists (the
+   later of a record's publishedAt and updatedAt); other pages
+   omit it rather than fake freshness. */
 export const dynamic = 'force-static';
 
 /* Split into a sitemap index: views/feeds, undated content, and
@@ -31,15 +32,31 @@ export function generateSitemaps(): { id: string }[] {
   ];
 }
 
+/* Sitemap lastmod for one record: the later of publishedAt and
+   updatedAt, full YYYY-MM-DD dates only. Mirrors the Astro shard
+   endpoint (src/pages/sitemap/[id].xml.ts). */
+function lastModifiedOf(d: {
+  publishedAt?: string | null;
+  updatedAt?: string | null;
+}): Date | undefined {
+  const dates = [d.publishedAt, d.updatedAt].filter(
+    (x): x is string => !!x && /^\d{4}-\d{2}-\d{2}$/.test(x),
+  );
+  const latest = dates.length ? dates.sort().at(-1) : undefined;
+  return latest ? new Date(latest + 'T00:00:00Z') : undefined;
+}
+
 export default async function sitemap({
   id: idPromise,
 }: {
   id: Promise<string>;
 }): Promise<MetadataRoute.Sitemap> {
   const id = await idPromise;
-  const latestNews = news[0]?.publishedAt
-    ? new Date(news[0].publishedAt + 'T00:00:00Z')
-    : undefined;
+  const latestNews = news
+    .map((r) => lastModifiedOf(r))
+    .filter((x): x is Date => !!x)
+    .sort((a, b) => a.getTime() - b.getTime())
+    .at(-1);
   const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
     (view) =>
       LANGS.map((lang) => ({
@@ -57,14 +74,13 @@ export default async function sitemap({
         : detailItems('news').filter(
             (d) => d.publishedAt?.slice(0, 4) === id.replace('news-', ''),
           );
-  const detailUrls = items.flatMap((d) =>
-    LANGS.map((lang) => ({
+  const detailUrls = items.flatMap((d) => {
+    const lastModified = lastModifiedOf(d);
+    return LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath(d.path, lang)),
-      ...(d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt)
-        ? { lastModified: new Date(d.publishedAt + 'T00:00:00Z') }
-        : {}),
-    })),
-  );
+      ...(lastModified ? { lastModified } : {}),
+    }));
+  });
   const feedUrls = LANGS.map((lang) => ({
     url: absoluteUrl(localizedPath('/feed.xml', lang)),
     lastModified: latestNews,

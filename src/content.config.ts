@@ -50,6 +50,8 @@ const news = defineCollection({
     /* News always carries a full publish date. */
     publishedAt: isoDate,
     releaseAt: isoDate.nullable().optional(),
+    /* Last substantive content update; sitemap lastmod only. */
+    updatedAt: isoDate.nullable().optional(),
     publishedStatus,
     eventPeriod,
     sources,
@@ -99,6 +101,8 @@ const collab = defineCollection({
     /* Collab publish date may be partial or unconfirmed (null). */
     publishedAt: partialDate.nullable(),
     releaseAt: isoDate.nullable().optional(),
+    /* Last substantive content update; sitemap lastmod only. */
+    updatedAt: isoDate.nullable().optional(),
     publishedStatus,
     eventPeriod,
     category: z.enum([

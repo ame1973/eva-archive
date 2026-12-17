@@ -20,7 +20,9 @@ import { LANGS, localizedPath } from '../../../lib/locale';
  * alternates live in each page's HTML head (repeating nine of them
  * per URL was ~47MB of sitemap), and priority/changefreq are
  * ignored by search engines. News pagination and bookmarks are
- * excluded. lastmod is the publish date (publishedAt).
+ * excluded. lastmod is the later of the publish date
+ * (publishedAt) and the record's last substantive update
+ * (updatedAt), when recorded.
  */
 interface SitemapEntry {
   url: string;
@@ -44,10 +46,29 @@ function esc(x: string): string {
     .replace(/"/g, '&quot;');
 }
 
+/* Sitemap lastmod for one record: the later of publishedAt and
+   updatedAt, considering full YYYY-MM-DD dates only (partial
+   publish dates claim no lastmod). Undefined when neither is a
+   full date. YYYY-MM-DD strings compare chronologically. */
+function lastModifiedOf(d: {
+  publishedAt?: string | null;
+  updatedAt?: string | null;
+}): string | undefined {
+  const dates = [d.publishedAt, d.updatedAt].filter(
+    (x): x is string => !!x && /^\d{4}-\d{2}-\d{2}$/.test(x),
+  );
+  return dates.length ? dates.sort().at(-1) : undefined;
+}
+
 function entriesFor(id: string): SitemapEntry[] {
-  const latestNews = news[0]?.publishedAt
-    ? news[0].publishedAt
-    : undefined;
+  /* Home/news views and the feeds change with the newest news
+     activity, publish or update alike. Without any updatedAt this
+     is news[0].publishedAt, as before. */
+  const latestNews = news
+    .map((r) => lastModifiedOf(r))
+    .filter((x): x is string => !!x)
+    .sort()
+    .at(-1);
   if (id === 'views') {
     const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
       (view) =>
@@ -70,14 +91,13 @@ function entriesFor(id: string): SitemapEntry[] {
       : detailItems('news').filter(
           (d) => d.publishedAt?.slice(0, 4) === id.replace('news-', ''),
         );
-  return items.flatMap((d) =>
-    LANGS.map((lang) => ({
+  return items.flatMap((d) => {
+    const lastModified = lastModifiedOf(d);
+    return LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath(d.path, lang)),
-      ...(d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt)
-        ? { lastModified: d.publishedAt }
-        : {}),
-    })),
-  );
+      ...(lastModified ? { lastModified } : {}),
+    }));
+  });
 }
 
 export const GET: APIRoute = ({ params }) => {
