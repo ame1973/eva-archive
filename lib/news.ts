@@ -12,6 +12,7 @@ import path from 'node:path';
 import type { LocalizedText } from './i18n';
 import newsSearchIdx from '../data/news-search-idx.json';
 import { slugFor } from './slugs';
+import { imageSize } from './image-size';
 import { dateLineHtml, dateSortKey, type EventPeriod, type PublishedStatus, type SourceRef } from './dates';
 
 /**
@@ -140,50 +141,6 @@ function esc(x: unknown): string {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#x27;');
-}
-
-/* Natural image size from the file header (WebP/JPEG only, which
-   is all news covers use), cached per path. Cards carry
-   width/height attributes so the browser reserves the natural
-   ratio before the lazy image loads, and the client row-sync
-   (lib/page-runtime.ts) reads the same attributes to equalise
-   image-area heights per row. The shard generator carries its
-   own copy of this parser (scripts/generate-list-shards.mjs). */
-const imageSizeCache = new Map<string, [number, number] | null>();
-function imageSize(src: string): [number, number] | null {
-  const cached = imageSizeCache.get(src);
-  if (cached !== undefined) return cached;
-  let size: [number, number] | null = null;
-  try {
-    const fd = fs.openSync(path.join(process.cwd(), 'public', src), 'r');
-    const buf = Buffer.alloc(65536);
-    const n = fs.readSync(fd, buf, 0, buf.length, 0);
-    fs.closeSync(fd);
-    const b = buf.subarray(0, n);
-    if (b.length > 30 && b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
-      const kind = b.toString('ascii', 12, 16);
-      if (kind === 'VP8X') size = [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1];
-      else if (kind === 'VP8L') {
-        const v = b.readUInt32LE(21);
-        size = [(v & 0x3fff) + 1, ((v >> 14) & 0x3fff) + 1];
-      } else if (kind === 'VP8 ') {
-        size = [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
-      }
-    } else if (b.length > 4 && b[0] === 0xff && b[1] === 0xd8) {
-      let i = 2;
-      while (i + 9 < b.length) {
-        if (b[i] !== 0xff) { i++; continue; }
-        const marker = b[i + 1];
-        if (marker >= 0xc0 && marker <= 0xcf && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc) {
-          size = [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)];
-          break;
-        }
-        i += 2 + b.readUInt16BE(i + 2);
-      }
-    }
-  } catch { /* missing file: no size attributes, layout still works */ }
-  imageSizeCache.set(src, size);
-  return size;
 }
 
 /** Card markup identical to scripts/generate-news.py card() in the

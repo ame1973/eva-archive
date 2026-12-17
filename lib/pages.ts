@@ -7,6 +7,7 @@
 import news, { newsCardHtml, newsPageHtml } from './news';
 import { collabPageHtml } from './collab';
 import { injectImpactDates, stripImpactSources } from './impact';
+import { uncroppedCardImages } from './card-images';
 import { musicPageHtml } from './music';
 import pageMeta from '../data/page-meta.json';
 import uiDict from '../data/i18n/ui.json';
@@ -174,7 +175,7 @@ export function getPage(
   const baseKey = variant == null ? view : `${view}:${variant}`;
   let base = baseCache.get(baseKey);
   if (!base) {
-    base = make(variant);
+    base = { html: uncroppedCardImages(make(variant).html) };
     baseCache.set(baseKey, base);
   }
   const cacheKey = `${lang}:${baseKey}`;
