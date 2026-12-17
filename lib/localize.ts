@@ -161,6 +161,16 @@ const ATTR_KEYS: [string, string][] = [
 function localizeAttributes(html: string, lang: Lang): string {
   return html.replace(/<[a-zA-Z][^>]*>/g, (tag) => {
     let next = tag;
+    /* News cards without a source image carry the brand OG card
+       as their cover (lib/news.ts); point it at this route's
+       language card, in both the <img src> and the figure's
+       blurred-backdrop --img. */
+    if (next.includes('data-og-fallback')) {
+      next = next.replaceAll(
+        '/assets/images/og-en.png',
+        `/assets/images/og-${lang}.png`,
+      );
+    }
     for (const [keyAttr, targetAttr] of ATTR_KEYS) {
       const keyMatch = next.match(
         new RegExp(`\\b${keyAttr}="([^"]+)"`),

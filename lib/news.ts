@@ -220,6 +220,18 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
         ? `        <figure class="cardimg detailcover" style="--img:url('${esc(src)}')"><img src="${esc(src)}"${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" data-lb-cover="1" loading="lazy" decoding="async"></figure>`
         : `        <figure class="cardimg" style="--img:url('${esc(src)}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${esc(src)}"${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
     );
+  } else if (!full) {
+    /* No source image (most records): the list card shows the
+       designed brand OG card instead of an empty cover area
+       (Huan, 2026-12-18). Presentation only — the record keeps
+       image: null, so coverage/source-image counts are untouched
+       and the detail page gains no fabricated cover. The English
+       card is the placeholder; lib/localize.ts swaps in the
+       route language's card (og-<lang>.png) at build time. */
+    const og = '/assets/images/og-en.png';
+    out.push(
+      `        <figure class="cardimg" data-og-fallback="1" style="--img:url('${og}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${og}" width="1200" height="630" data-og-fallback="1" alt="" loading="lazy" decoding="async"></a></figure>`,
+    );
   }
   let tags = `<span class="newstag"><span data-i18n="${CATKEY[r.category] ?? 'nw.cOfficial'}"></span></span>`;
   tags += r.regions
