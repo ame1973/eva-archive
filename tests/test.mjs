@@ -413,11 +413,12 @@ for (const lang of LANGS) {
   const block0 = JSON.parse(read('data/list/news/en/items/0.json'));
   ok(block0.length === newsManifest.blockSize, 'news item block size');
   /* Tuple order: [id, slug, cat, regions, searchIdx, image,
-     publishedAt, releaseAt, eventPeriod, publishedStatus, ...] */
+     publishedAt, releaseAt, eventPeriod, publishedStatus, ...,
+     imageSize] */
   ok(
     Array.isArray(block0[0]) &&
       /^\d{4}-\d{2}-\d{2}$/.test(block0[0][6]) &&
-      block0[0].length === 13,
+      block0[0].length === 14,
     'news shard tuple date model (publishedAt/eventPeriod, no sources)',
   );
   ok(

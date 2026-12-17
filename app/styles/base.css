@@ -818,30 +818,35 @@ img{height:auto}
 .newsnote{color:var(--mut);margin:0 0 14px;max-width:860px}
 .newsnote b{color:var(--amber)}
 .newsnote a{color:var(--acc)}
-.newsgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;align-items:stretch;margin-top:6px}
-@media(max-width:760px){.newsgrid{grid-template-columns:1fr}}
+.newsgrid{--newsimgcap:520px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px;align-items:stretch;margin-top:6px}
+@media(max-width:760px){.newsgrid{--newsimgcap:440px;grid-template-columns:1fr}}
 .newscard{display:flex;flex-direction:column;min-width:0}
 .newscard[hidden]{display:none!important}
 /* News list-card covers show the whole image, never cropped
-   (posters/products carry text at the edges): fixed 4/3 frame,
-   contain, with a blurred darkened copy of the same image
-   filling the letterbox (no extra download). The detail cover
-   keeps its natural ratio under a height cap instead. */
-.newscard figure.cardimg:not(.detailcover){position:relative;aspect-ratio:4/3;overflow:hidden;background:#111}
+   (posters/products carry text at the edges), with no fixed
+   frame (Huan, 2026-12-18): the image area follows the natural
+   ratio, equalised per row to the tallest image under the
+   --newsimgcap height cap (row-sync in lib/page-runtime.ts),
+   so most images fill the card width edge-to-edge and the
+   blurred copy of the image (--img, no extra download) only
+   fills the letterbox of the shorter or capped image, centred.
+   The detail cover is the same treatment full-width. */
+.newscard figure.cardimg:not(.detailcover){position:relative;display:flex;justify-content:center;align-items:center;overflow:hidden;background:#111;border-bottom:3px solid var(--acc);max-height:var(--newsimgcap,520px)}
 /* Shared letterbox fill for uncropped card/detail images:
    blurred darkened copy of the same image (--img on the figure,
    no extra download), behind the centred image and badge. */
 .newscard figure.cardimg:not(.detailcover)::before,
+.newscard figure.detailcover::before,
 .cardimgs figure::before,
 .detailfirst::before,
 .detailimgs figure::before,
 .impactcard:not(.collabcard) .imgstrip figure::before{content:"";position:absolute;inset:-24px;
   background-image:var(--img);background-size:cover;background-position:center;
   filter:blur(22px) brightness(.55) saturate(1.1);pointer-events:none}
-.newscard figure.cardimg:not(.detailcover) a.cardimglink{display:block;height:100%;position:relative;z-index:1}
-.newscard figure.cardimg:not(.detailcover) img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;position:relative;z-index:1}
-.newscard figure.detailcover{background:#111}
-.newscard figure.detailcover img{width:100%;height:auto;aspect-ratio:auto;max-height:min(640px,70vh);object-fit:contain}
+.newscard figure.cardimg:not(.detailcover) a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
+.newscard figure.cardimg:not(.detailcover) img{width:auto;max-width:100%;height:auto;max-height:min(var(--newsimgcap,520px),100%);aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
+.newscard figure.detailcover{position:relative;display:flex;justify-content:center;align-items:center;overflow:hidden;background:#111;border-bottom:3px solid var(--acc)}
+.newscard figure.detailcover img{width:auto;max-width:100%;height:auto;aspect-ratio:auto;max-height:min(640px,70vh);object-fit:contain;border:0;position:relative;z-index:1}
 .newsgallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 4px}
 @media(max-width:700px){.newsgallery{grid-template-columns:repeat(2,1fr)}}
 .newsgallery figure{margin:0}

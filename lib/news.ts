@@ -142,6 +142,50 @@ function esc(x: unknown): string {
     .replace(/'/g, '&#x27;');
 }
 
+/* Natural image size from the file header (WebP/JPEG only, which
+   is all news covers use), cached per path. Cards carry
+   width/height attributes so the browser reserves the natural
+   ratio before the lazy image loads, and the client row-sync
+   (lib/page-runtime.ts) reads the same attributes to equalise
+   image-area heights per row. The shard generator carries its
+   own copy of this parser (scripts/generate-list-shards.mjs). */
+const imageSizeCache = new Map<string, [number, number] | null>();
+function imageSize(src: string): [number, number] | null {
+  const cached = imageSizeCache.get(src);
+  if (cached !== undefined) return cached;
+  let size: [number, number] | null = null;
+  try {
+    const fd = fs.openSync(path.join(process.cwd(), 'public', src), 'r');
+    const buf = Buffer.alloc(65536);
+    const n = fs.readSync(fd, buf, 0, buf.length, 0);
+    fs.closeSync(fd);
+    const b = buf.subarray(0, n);
+    if (b.length > 30 && b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const kind = b.toString('ascii', 12, 16);
+      if (kind === 'VP8X') size = [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1];
+      else if (kind === 'VP8L') {
+        const v = b.readUInt32LE(21);
+        size = [(v & 0x3fff) + 1, ((v >> 14) & 0x3fff) + 1];
+      } else if (kind === 'VP8 ') {
+        size = [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+      }
+    } else if (b.length > 4 && b[0] === 0xff && b[1] === 0xd8) {
+      let i = 2;
+      while (i + 9 < b.length) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const marker = b[i + 1];
+        if (marker >= 0xc0 && marker <= 0xcf && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc) {
+          size = [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)];
+          break;
+        }
+        i += 2 + b.readUInt16BE(i + 2);
+      }
+    }
+  } catch { /* missing file: no size attributes, layout still works */ }
+  imageSizeCache.set(src, size);
+  return size;
+}
+
 /** Card markup identical to scripts/generate-news.py card() in the
  *  original site, except asset URLs are root-absolute and the card
  *  carries its search-index position. */
@@ -162,14 +206,19 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
        same image is the first gallery image and zoom lives
        in the gallery. The detail cover stays at the top and
        is marked so the lightbox maps it to gallery index 0
-       instead of cycling it twice. Covers are never cropped:
-       list cards contain the whole image in a 4/3 frame over a
-       blurred copy of itself (--img), the detail cover keeps
-       its natural ratio under a height cap (base.css). */
+       instead of cycling it twice. Covers are never cropped
+       and carry no fixed frame (Huan, 2026-12-18): the image
+       area follows the natural ratio, equalised per row to
+       the tallest image under a height cap, the shorter or
+       capped image centred over a blurred copy of itself
+       (--img; base.css + row-sync in lib/page-runtime.ts).
+       The detail cover is the same treatment full-width. */
+    const dim = imageSize(src);
+    const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
     out.push(
       full
-        ? `        <figure class="cardimg detailcover"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" data-lb-cover="1" loading="lazy" decoding="async"></figure>`
-        : `        <figure class="cardimg" style="--img:url('${esc(src)}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
+        ? `        <figure class="cardimg detailcover" style="--img:url('${esc(src)}')"><img src="${esc(src)}"${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" data-lb-cover="1" loading="lazy" decoding="async"></figure>`
+        : `        <figure class="cardimg" style="--img:url('${esc(src)}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${esc(src)}"${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   }
   let tags = `<span class="newstag"><span data-i18n="${CATKEY[r.category] ?? 'nw.cOfficial'}"></span></span>`;
