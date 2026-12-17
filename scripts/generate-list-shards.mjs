@@ -90,10 +90,23 @@ function readJson(file) {
    loads and the row-sync equalises image-area heights per row.
    lib/news.ts carries its own copy for server-rendered cards. */
 const imageSizeCache = new Map();
+/* CDN images have no local file; dimensions come from
+   data/cdn-image-sizes.json (see lib/image-size.ts). */
+const cdnSizes = JSON.parse(
+  fs.readFileSync(path.join(root, 'data', 'cdn-image-sizes.json'), 'utf8'),
+);
 function imageSize(src) {
   const cached = imageSizeCache.get(src);
   if (cached !== undefined) return cached;
   let size = null;
+  const cdn = src.match(
+    /^https:\/\/[a-z]+\.cdn\.huanxiang\.io\/eva\/v1\/(?:480|1600)\/(img-[0-9a-f]{32})\.webp$/,
+  );
+  if (cdn) {
+    size = cdnSizes[cdn[1]] ?? null;
+    imageSizeCache.set(src, size);
+    return size;
+  }
   try {
     const fd = fs.openSync(path.join(root, 'public', src), 'r');
     const buf = Buffer.alloc(65536);

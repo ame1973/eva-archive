@@ -39,6 +39,8 @@ export function routePath(view: string, lang: Lang = DEFAULT_LANG): string {
 }
 
 export function absoluteUrl(path: string): string {
+  /* Already-absolute URLs (CDN image URLs) pass through. */
+  if (/^https?:\/\//.test(path)) return path;
   return SITE_URL + (path.startsWith('/') ? path : `/${path}`);
 }
 

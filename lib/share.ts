@@ -135,6 +135,10 @@ d.url,
 function loadImage(src: string): Promise<HTMLImageElement | null> {
 return new Promise((resolve) => {
 const im = new Image();
+/* CDN images are cross-origin; without CORS mode the canvas is
+   tainted and toBlob throws. The shards send
+   Access-Control-Allow-Origin: *. */
+if (/^https?:\/\//.test(src)) im.crossOrigin = 'anonymous';
 im.onload = () => resolve(im);
 im.onerror = () => resolve(null);
 im.src = src;
