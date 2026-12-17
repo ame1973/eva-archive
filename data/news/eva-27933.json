@@ -1,93 +1,175 @@
 {
- "id": "eva-27933",
- "publishedAt": "2026-10-29",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/27933",
-   "label": "EVA INFO JP",
-   "publishedAt": "2026-10-29"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "手機遊戲《コトダマン》聯乘第 3 彈開始 Mobile Game Kotodaman Collaboration Vol.3 Begins 『エヴァンゲリオン』×スマホアプリ『コトダマン』コラボ第3弾、2026年10月30日(金)より開催！|cat.news",
- "image": "assets/images/img-83ad37fad6.jpg",
- "link": "https://www.eva-info.jp/27933",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2026 年 10 月 29 日",
-   "2026 年 10 月 29 日",
-   "2026 年 10 月 29 日",
-   "29 Oct 2026",
-   "2026年10月29日",
-   "2026년 10월 29일",
-   "29 oct 2026",
-   "29 oct. 2026"
+  "id": "eva-27933",
+  "publishedAt": "2026-10-29",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2026-10-30",
+    "end": "2026-11-20"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/27933",
+      "label": "EVA INFO JP",
+      "publishedAt": "2026-10-29"
+    }
   ],
-  "t": [
-   "手機遊戲《コトダマン》聯乘第 3 彈開始",
-   "手機遊戲《コトダマン》聯乘第 3 彈開始",
-   "手机游戏《コトダマン》联乘第 3 弹开始",
-   "Mobile Game Kotodaman Collaboration Vol.3 Begins",
-   "『エヴァンゲリオン』×スマホアプリ『コトダマン』コラボ第3弾、2026年10月30日(金)より開催！",
-   "모바일 게임 코토다망 콜라보 제3탄 시작",
-   "Colaboración vol. 3 con el juego móvil Kotodaman",
-   "Collaboration vol. 3 avec le jeu mobile Kotodaman"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "文字戰鬥 RPG《共闘ことばRPG コトダマン》與 EVANGELION 聯乘第 3 彈，2026 年 10 月 30 日起舉行，登入玩家可獲「麗＆ムオン」。",
-   "文字戰鬥 RPG《共闘ことばRPG コトダマン》同 EVANGELION 聯乘第 3 彈，2026 年 10 月 30 日起舉行，登入玩家可獲「麗＆ムオン」。",
-   "文字战斗 RPG《共闘ことばRPG コトダマン》与 EVANGELION 联乘第 3 弹，2026 年 10 月 30 日起举行，登入玩家可获「丽＆ムオン」。",
-   "Word-battle RPG Kotodaman holds its third Evangelion collaboration from 30 October 2026, with Rei & Muon for all who log in.",
-   "スマホアプリの「ことば」で闘う新感覚RPG「共闘ことばRPG コトダマン」(以下コトダマン)において、『エヴァンゲリオン』とのコラボ第3弾、10月30日(金)より開催します。",
-   "말로 싸우는 RPG 코토다망이 에반게리온 콜라보 제3탄을 2026년 10월 30일부터 열어 로그인하면 레이＆무온을 준다.",
-   "El RPG de palabras Kotodaman celebra su tercera colaboración con Evangelion desde el 30 de octubre de 2026, con Rei y Muon al iniciar sesión.",
-   "Le RPG de mots Kotodaman tient sa troisième collaboration Evangelion dès le 30 octobre 2026, avec Rei et Muon à la connexion."
+  "search": "コトダマン Kotodaman 共闘ことばRPG コトダマン EVANGELION 聯乘第3彈 レイ(長髪) 長髮綾波麗 シンジvsゲンドウ カヲル(司令服) レイ＆ムオン 一撃コンプ召喚 ミラクルコトダマン|cat.news",
+  "image": "assets/images/img-83ad37fad6.jpg",
+  "link": "https://www.eva-info.jp/27933",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2026 年 10 月 29 日",
+      "2026 年 10 月 29 日",
+      "2026 年 10 月 29 日",
+      "29 Oct 2026",
+      "2026年10月29日",
+      "2026년 10월 29일",
+      "29 oct 2026",
+      "29 oct. 2026"
+    ],
+    "t": [
+      "手機遊戲《コトダマン》聯乘第 3 彈開始",
+      "手機遊戲《コトダマン》聯乘第 3 彈開始",
+      "手机游戏《コトダマン》联乘第 3 弹开始",
+      "Mobile Game Kotodaman Collaboration Vol.3 Begins",
+      "『エヴァンゲリオン』×スマホアプリ『コトダマン』コラボ第3弾、2026年10月30日(金)より開催！",
+      "모바일 게임 코토다망 콜라보 제3탄 시작",
+      "Colaboración vol. 3 con el juego móvil Kotodaman",
+      "Collaboration vol. 3 avec le jeu mobile Kotodaman"
+    ],
+    "short": [
+      "文字戰鬥 RPG《共闘ことばRPG コトダマン》與 EVANGELION 聯乘第 3 彈，2026 年 10 月 30 日起舉行，登入玩家可獲「麗＆ムオン」。",
+      "文字戰鬥 RPG《共闘ことばRPG コトダマン》同 EVANGELION 聯乘第 3 彈，2026 年 10 月 30 日起舉行，登入玩家可獲「麗＆ムオン」。",
+      "文字战斗 RPG《共闘ことばRPG コトダマン》与 EVANGELION 联乘第 3 弹，2026 年 10 月 30 日起举行，登入玩家可获「丽＆ムオン」。",
+      "Word-battle RPG Kotodaman holds its third Evangelion collaboration from 30 October 2026, with Rei & Muon for all who log in.",
+      "スマホアプリの「ことば」で闘う新感覚RPG「共闘ことばRPG コトダマン」(以下コトダマン)において、『エヴァンゲリオン』とのコラボ第3弾、10月30日(金)より開催します。",
+      "말로 싸우는 RPG 코토다망이 에반게리온 콜라보 제3탄을 2026년 10월 30일부터 열어 로그인하면 레이＆무온을 준다.",
+      "El RPG de palabras Kotodaman celebra su tercera colaboración con Evangelion desde el 30 de octubre de 2026, con Rei y Muon al iniciar sesión.",
+      "Le RPG de mots Kotodaman tient sa troisième collaboration Evangelion dès le 30 octobre 2026, avec Rei et Muon à la connexion."
+    ],
+    "full": [
+      "<h4>概要</h4><p>手機文字戰鬥 RPG《共闘ことばRPG コトダマン》與 EVANGELION 聯乘第 3 彈，活動期間為 2026 年 10 月 30 日（星期五）16:00 至 11 月 20 日（星期五）14:59（主視覺圖列明；原文未註明時區）。新特別角色「ミラクルコトダマン」為長髮綾波麗（★6），聯乘召喚另有真嗣 vs 碇源堂、真嗣（蓋烏斯之槍）、明日香（大和作戰）、葛城美里（大和作戰）、真希波·真理（大和作戰）與赤木律子＆伊吹摩耶（WILLE），共 7 名新角色。</p><h4>詳情</h4><p>應用內購買聯乘紀念「渚薰（司令服）禮包」可取得★6 渚薰（司令服）；第 1、2 彈聯乘召喚與聯乘任務（包括使徒機體等任務角色）亦復刻。「EVANGELION 聯乘第 3 彈 一撃コンプ召喚」免費最多 30 連，登場角色為今次 7 名新角色；在該召喚取得長髮綾波麗，或在第 3 彈聯乘票券交換所交換她，會出現「クリティカルボーナス召喚」取得其餘 6 名；一般「EVANGELION 聯乘召喚 第 3 彈」取得她則不會出現。期間內登入玩家全員可獲★6 特別角色「綾波麗＆ムオン」。詳情見《コトダマン》官方網站（<a href=\"https://kotodaman.jp/\">kotodaman.jp</a>）。</p>",
+      "<h4>概要</h4><p>手機文字戰鬥 RPG《共闘ことばRPG コトダマン》同 EVANGELION 聯乘第 3 彈，2026 年 10 月 30 日（星期五）16:00 至 11 月 20 日（星期五）14:59（主視覺列明，時區未註明）。新角色「ミラクルコトダマン」係長髮綾波麗（★6），召喚另有真嗣 vs 碇源堂、真嗣（蓋烏斯之槍）、明日香、葛城美里、真希波·真理（大和作戰）同赤木律子＆伊吹摩耶（WILLE），共 7 名。</p><h4>詳情</h4><p>買「渚薰（司令服）禮包」攞★6 渚薰（司令服）；第 1、2 彈召喚同任務復刻。「一撃コンプ召喚」免費最多 30 連，喺嗰度攞到或票券交換長髮綾波麗先會出「クリティカルボーナス召喚」攞其餘 6 名，一般召喚攞到唔會出。期間登入全員攞★6「綾波麗＆ムオン」。詳情睇<a href=\"https://kotodaman.jp/\">官方網站</a>。</p>",
+      "<h4>概要</h4><p>手机文字战斗 RPG《共斗ことばRPG コトダマン》与 EVANGELION 联乘第 3 弹，活动期间为 2026 年 10 月 30 日（星期五）16:00 至 11 月 20 日（星期五）14:59（主视觉列明，时区未注明）。新特别角色“ミラクルコトダマン”为长发绫波丽（★6），联乘召唤另有真嗣 vs 碇源堂、真嗣（盖乌斯之枪）、明日香（大和作战）、葛城美里（大和作战）、真希波·真理（大和作战）与赤木律子＆伊吹摩耶（WILLE），共 7 名。</p><h4>详情</h4><p>购买“渚薰（司令服）礼包”可取得★6 渚薰（司令服）；第 1、2 弹召唤与任务复刻。“一撃コンプ召唤”免费最多 30 连，在该召唤取得或票券交换长发绫波丽才会出现“クリティカルボーナス召唤”取得其余 6 名，一般召唤取得则不会。期间登入全员可获★6“绫波丽＆ムオン”。详情见<a href=\"https://kotodaman.jp/\">官方网站</a>。</p>",
+      "<h4>Overview</h4><p>The third Evangelion collaboration in the mobile word-battle RPG Kotodaman ran from 16:00 on Friday 30 October to 14:59 on Friday 20 November 2026 (times shown on the key visual; timezone not stated). The new Miracle Kotodaman was long-haired Rei (★6); the collaboration summon also featured Shinji vs Gendo, Shinji (Spear of Gaius), Asuka (Yamato Operation), Misato (Yamato Operation), Mari (Yamato Operation) and Ritsuko & Maya (WILLE) — seven new characters in all.</p><h4>Details</h4><p>Buying the Kaworu (commander uniform) pack granted ★6 Kaworu (commander uniform); first- and second-round summons and quests also returned. The free up-to-30-pull “one-shot complete” summon featured the seven new characters; obtaining long-haired Rei there, or exchanging her at the round-three ticket exchange, triggered a Critical Bonus summon for the other six, while obtaining her in the regular round-three summon did not. Everyone who logged in during the period received ★6 Rei & Muon. See the <a href=\"https://kotodaman.jp/\">official Kotodaman site</a>.</p>",
+      "<h4>概要</h4><p>スマホアプリ「共闘ことばRPG コトダマン」の『エヴァンゲリオン』コラボ第3弾は、2026年10月30日（金）16:00～11月20日（金）14:59に開催された（主視覚に明記、タイムゾーン未記載）。新たな特別キャラクター「ミラクルコトダマン」はレイ（長髪）（★6）で、コラボ召喚にはシンジvsゲンドウ、シンジ（ガイウスの槍）、アスカ（ヤマト作戦）、ミサト（ヤマト作戦）、マリ（ヤマト作戦）、リツコ＆マヤ（WILLE）の計7体が登場した。</p><h4>詳細</h4><p>「カヲル（司令服）パック」購入で★6カヲル（司令服）を入手でき、第1弾・第2弾の召喚とクエストも復刻した。「一撃コンプ召喚」は無料30連までで、同召喚でレイ（長髪）を獲得するかチケット交換所で交換した場合のみ「クリティカルボーナス召喚」が出現し残り6体を獲得できた。期間中ログイン全員に★6「レイ＆ムオン」がプレゼントされた。詳細は<a href=\"https://kotodaman.jp/\">公式サイト</a>。</p>",
+      "<h4>개요</h4><p>모바일 단어 배틀 RPG 코토다망의 에반게리온 콜라보 제3탄은 2026년 10월 30일(금) 16:00부터 11월 20일(금) 14:59까지 열렸다(주 비주얼 명기, 시간대 미기재). 새 특별 캐릭터 “미라클 코토다망”은 긴 머리 레이(★6)이며, 콜라보 소환에는 신지 vs 겐도, 신지(가이우스의 창), 아스카·미사토·마리(야마토 작전), 리츠코＆마야(WILLE) 등 총 7명이 등장했다.</p><h4>상세</h4><p>“카오루(사령복) 팩” 구매 시 ★6 카오루(사령복)를 얻을 수 있었고 1·2탄 소환과 퀘스트도 복각했다. 무료 최대 30연 “일격 컴플리트 소환”에서 긴 머리 레이를 얻거나 티켓 교환소에서 교환한 경우에만 크리티컬 보너스 소환이 나타나 나머지 6명을 얻을 수 있었다. 기간 중 로그인한 전원에게 ★6 레이＆무온이 지급됐다. <a href=\"https://kotodaman.jp/\">공식 사이트</a> 참조.</p>",
+      "<h4>Resumen</h4><p>La tercera colaboración de Evangelion en el RPG móvil de palabras Kotodaman se celebró del viernes 30 de octubre de 2026 a las 16:00 al viernes 20 de noviembre a las 14:59 (horas del visual principal; zona horaria no indicada). El nuevo Miracle Kotodaman fue Rei de pelo largo (★6); la invocación incluyó a Shinji vs Gendo, Shinji (Lanza de Gaius), Asuka, Misato y Mari (Operación Yamato) y Ritsuko y Maya (WILLE): siete personajes nuevos.</p><h4>Detalles</h4><p>El pack de Kaworu (uniforme de comandante) daba a Kaworu ★6; también volvieron invocaciones y misiones de las rondas 1 y 2. La invocación gratuita de hasta 30 tiradas incluía a los siete; obtener a Rei allí o canjearla en la tienda de tickets activaba la invocación Critical Bonus para los otros seis. Quienes iniciaron sesión recibieron a Rei y Muon ★6. Ver el <a href=\"https://kotodaman.jp/\">sitio oficial</a>.</p>",
+      "<h4>Résumé</h4><p>La troisième collaboration Evangelion du RPG mobile de mots Kotodaman a eu lieu du vendredi 30 octobre 2026 à 16 h au vendredi 20 novembre à 14 h 59 (horaires du visuel principal ; fuseau non indiqué). Le nouveau Miracle Kotodaman était Rei aux cheveux longs (★6) ; l’invocation comprenait Shinji vs Gendo, Shinji (Lance de Gaius), Asuka, Misato et Mari (opération Yamato) et Ritsuko et Maya (WILLE) : sept nouveaux personnages.</p><h4>Détails</h4><p>Le pack Kaworu (uniforme de commandant) donnait Kaworu ★6 ; les invocations et quêtes des rounds 1 et 2 revenaient aussi. L’invocation gratuite jusqu’à 30 tirages comprenait les sept ; obtenir Rei là ou l’échanger contre des tickets déclenchait l’invocation Critical Bonus pour les six autres. Toute connexion pendant la période donnait Rei et Muon ★6. Voir le <a href=\"https://kotodaman.jp/\">site officiel</a>.</p>"
+    ],
+    "d": [
+      "文字戰鬥 RPG《共闘ことばRPG コトダマン》與 EVANGELION 聯乘第 3 彈，2026 年 10 月 30 日起舉行，登入玩家可獲「麗＆ムオン」。",
+      "文字戰鬥 RPG《共闘ことばRPG コトダマン》同 EVANGELION 聯乘第 3 彈，2026 年 10 月 30 日起舉行，登入玩家可獲「麗＆ムオン」。",
+      "文字战斗 RPG《共闘ことばRPG コトダマン》与 EVANGELION 联乘第 3 弹，2026 年 10 月 30 日起举行，登入玩家可获「丽＆ムオン」。",
+      "Word-battle RPG Kotodaman holds its third Evangelion collaboration from 30 October 2026, with Rei & Muon for all who log in.",
+      "スマホアプリの「ことば」で闘う新感覚RPG「共闘ことばRPG コトダマン」(以下コトダマン)において、『エヴァンゲリオン』とのコラボ第3弾、10月30日(金)より開催します。",
+      "말로 싸우는 RPG 코토다망이 에반게리온 콜라보 제3탄을 2026년 10월 30일부터 열어 로그인하면 레이＆무온을 준다.",
+      "El RPG de palabras Kotodaman celebra su tercera colaboración con Evangelion desde el 30 de octubre de 2026, con Rei y Muon al iniciar sesión.",
+      "Le RPG de mots Kotodaman tient sa troisième collaboration Evangelion dès le 30 octobre 2026, avec Rei et Muon à la connexion."
+    ],
+    "p1": [
+      "活動期間：2026-10-30 16:00 至 2026-11-20 14:59",
+      "活動期間：2026-10-30 16:00 至 2026-11-20 14:59",
+      "活動期間：2026-10-30 16:00 至 2026-11-20 14:59",
+      "30 Oct 2026 16:00 – 20 Nov 2026 14:59",
+      "2026年10月30日16:00～11月20日14:59",
+      "2026년 10월 30일 16:00–11월 20일 14:59",
+      "30 oct 2026 16:00 – 20 nov 2026 14:59",
+      "30 oct. 2026 16 h – 20 nov. 2026 14 h 59"
+    ],
+    "p2": [
+      "登入特典：綾波麗＆ムオン（★6）",
+      "登入特典：綾波麗＆ムオン（★6）",
+      "登入特典：綾波麗＆ムオン（★6）",
+      "Login bonus: Rei & Muon (★6)",
+      "ログイン特典：レイ＆ムオン（★6）",
+      "로그인 특전: 레이＆무온(★6)",
+      "Bonus: Rei y Muon (★6)",
+      "Bonus : Rei et Muon (★6)"
+    ],
+    "gal1": [
+      "聯乘召喚第 3 彈角色一覽（★6）",
+      "聯乘召喚第 3 彈角色一覽（★6）",
+      "聯乘召喚第 3 彈角色一覽（★6）",
+      "Round-three summon characters (★6)",
+      "コラボ召喚第3弾キャラ一覧",
+      "Round-three summon characters (★6)",
+      "Round-three summon characters (★6)",
+      "Round-three summon characters (★6)"
+    ],
+    "gal2": [
+      "渚薰（司令服）禮包（★6）",
+      "渚薰（司令服）禮包（★6）",
+      "渚薰（司令服）禮包（★6）",
+      "Kaworu (commander uniform) pack (★6)",
+      "カヲル（司令服）パック",
+      "Kaworu (commander uniform) pack (★6)",
+      "Kaworu (commander uniform) pack (★6)",
+      "Kaworu (commander uniform) pack (★6)"
+    ],
+    "gal3": [
+      "聯乘任務第 3 彈角色",
+      "聯乘任務第 3 彈角色",
+      "聯乘任務第 3 彈角色",
+      "Round-three collaboration quest characters",
+      "コラボクエスト第3弾",
+      "Round-three collaboration quest characters",
+      "Round-three collaboration quest characters",
+      "Round-three collaboration quest characters"
+    ],
+    "gal4": [
+      "一撃コンプ召喚",
+      "一撃コンプ召喚",
+      "一撃コンプ召喚",
+      "One-shot complete summon",
+      "一撃コンプ召喚",
+      "One-shot complete summon",
+      "One-shot complete summon",
+      "One-shot complete summon"
+    ],
+    "gal5": [
+      "登入特典綾波麗＆ムオン（★6）",
+      "登入特典綾波麗＆ムオン（★6）",
+      "登入特典綾波麗＆ムオン（★6）",
+      "Login bonus Rei & Muon (★6)",
+      "ログイン特典レイ＆ムオン",
+      "Login bonus Rei & Muon (★6)",
+      "Login bonus Rei & Muon (★6)",
+      "Login bonus Rei & Muon (★6)"
+    ]
+  },
+  "images": [
+    {
+      "src": "assets/images/img-9953443526.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "assets/images/img-800949537d.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "assets/images/img-6e02e95ad0.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "assets/images/img-8fe5330143.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "assets/images/img-d6a5d37197.webp",
+      "altKey": "gal5"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>手機文字戰鬥 RPG《共鬥ことばRPG コトダマン》與 EVANGELION 的聯乘第 3 彈於 2026 年 10 月 30 日開始。今次新登場的特別角色「Miracle Kotodaman」為長髮綾波麗，聯乘召喚另有真嗣 vs 碇源堂、真嗣（蓋烏斯之槍）、明日香（大和作戰）、葛城美里（大和作戰）、真希波·真理（大和作戰）與赤木律子＆伊吹摩耶（WILLE）等角色。</p><p>在應用內購買聯乘紀念「渚薰（司令服）禮包」可取得渚薰（司令服）；過去第 1、2 彈的聯乘召喚與聯乘任務亦會復刻。</p><h4>詳情</h4><p>另設「EVANGELION 聯乘第 3 彈 一擊齊集召喚」，免費最多可抽 30 連，登場角色為今次聯乘召喚新角色共 7 名；在該召喚取得長髮綾波麗時，會出現「Critical Bonus 召喚」，可取得其餘 6 名第 3 彈角色。須注意，Critical Bonus 召喚只在「一擊齊集召喚」取得長髮綾波麗，或在第 3 彈聯乘票券交換所交換長髮綾波麗時出現；在一般「EVANGELION 聯乘召喚 第 3 彈」取得她則不會出現。</p><h4>相關資訊</h4><p>期間內登入的玩家全員可獲特別角色「綾波麗＆ムオン」。活動詳情見《コトダマン》官方網站，原文未列結束日期。</p>",
-   "<h4>概要</h4><p>手機文字戰鬥 RPG《共鬥ことばRPG コトダマン》同 EVANGELION 嘅聯乘第 3 彈喺 2026 年 10 月 30 日開始。今次新登場嘅特別角色「Miracle Kotodaman」係長髮綾波麗，聯乘召喚另有真嗣 vs 碇源堂、真嗣（蓋烏斯之槍）、明日香（大和作戰）、葛城美里（大和作戰）、真希波·真理（大和作戰）同赤木律子＆伊吹摩耶（WILLE）等角色。</p><p>喺應用內購買聯乘紀念「渚薰（司令服）禮包」可以攞渚薰（司令服）；過去第 1、2 彈嘅聯乘召喚同聯乘任務亦會復刻。</p><h4>詳情</h4><p>另設「EVANGELION 聯乘第 3 彈 一擊齊集召喚」，免費最多可以抽 30 連，登場角色係今次聯乘召喚新角色共 7 名；喺該召喚攞到長髮綾波麗嗰陣，會出現「Critical Bonus 召喚」，可以攞其餘 6 名第 3 彈角色。要留意，Critical Bonus 召喚只喺「一擊齊集召喚」攞到長髮綾波麗，或者喺第 3 彈聯乘票券交換所交換長髮綾波麗嗰陣出現；喺一般「EVANGELION 聯乘召喚 第 3 彈」攞到佢就唔會出現。</p><h4>相關資訊</h4><p>期間內登入嘅玩家全員可以攞特別角色「綾波麗＆ムオン」。活動詳情睇《コトダマン》官方網站，原文冇列結束日期。</p>",
-   "<h4>概要</h4><p>手机文字战斗 RPG《共斗ことばRPG コトダマン》与 EVANGELION 的联乘第 3 弹于 2026 年 10 月 30 日开始。今次新登场的特别角色“Miracle Kotodaman”为长发绫波丽，联乘召唤另有真嗣 vs 碇源堂、真嗣（盖乌斯之枪）、明日香（大和作战）、葛城美里（大和作战）、真希波·真理（大和作战）与赤木律子＆伊吹摩耶（WILLE）等角色。</p><p>在应用内购买联乘纪念“渚薰（司令服）礼包”可取得渚薰（司令服）；过去第 1、2 弹的联乘召唤与联乘任务亦会复刻。</p><h4>详情</h4><p>另设“EVANGELION 联乘第 3 弹 一击齐集召唤”，免费最多可抽 30 连，登场角色为今次联乘召唤新角色共 7 名；在该召唤取得长发绫波丽时，会出现“Critical Bonus 召唤”，可取得其余 6 名第 3 弹角色。须注意，Critical Bonus 召唤只在“一击齐集召唤”取得长发绫波丽，或在第 3 弹联乘票券交换所交换长发绫波丽时出现；在一般“EVANGELION 联乘召唤 第 3 弹”取得她则不会出现。</p><h4>相关信息</h4><p>期间内登入的玩家全员可获特别角色“绫波丽＆ムオン”。活动详情见《コトダマン》官方网站，原文未列结束日期。</p>",
-   "<h4>Overview</h4><p>The third Evangelion collaboration in the smartphone word-battle RPG Kotodaman began on 30 October 2026.The new special Miracle Kotodaman character is long-haired Rei, and the collaboration summon also features Shinji vs Gendo, Shinji (Spear of Gaius), Asuka (Operation Yamato), Misato (Operation Yamato), Mari (Operation Yamato) and Ritsuko & Maya (WILLE).</p><p>Buying the in-app collaboration Kaworu (Commander Uniform) Pack grants Kaworu in commander uniform, and the first and second collaborations' summons and quests also return.</p><h4>Details</h4><p>A separate Evangelion Collaboration Part 3 One-Shot Complete Summon offers up to 30 free pulls featuring all seven new collaboration summon characters; obtaining long-haired Rei there triggers a Critical Bonus Summon granting the other six Part 3 characters.Note that the Critical Bonus Summon appears only when long-haired Rei is obtained in the One-Shot Complete Summon or exchanged at the Part 3 ticket exchange; obtaining her in the regular Evangelion Collaboration Summon Part 3 does not trigger it.</p><h4>Related information</h4><p>Everyone logging in during the period receives the special Kotodaman Rei & Muon. See the official Kotodaman site for details; the article gave no end date.</p>",
-   "<h4>概要</h4><p>スマホアプリの「ことば」で闘うRPG「共闘ことばRPG コトダマン」において、『エヴァンゲリオン』とのコラボ第3弾が2026年10月30日から開催されました。新たな特別キャラクター「ミラクルコトダマン」としてレイ（長髪）が登場するほか、コラボ召喚にはシンジvsゲンドウ、シンジ（ガイウスの槍）、アスカ（ヤマト作戦）、ミサト（ヤマト作戦）、マリ（ヤマト作戦）、リツコ＆マヤ（WILLE）などが登場します。</p><p>アプリ内でコラボ記念「カヲル（司令服）パック」を購入するとカヲル（司令服）を入手でき、過去の第1弾・第2弾のコラボ召喚やコラボクエストも復刻登場します。</p><h4>詳細</h4><p>また「エヴァンゲリオンコラボ第3弾 一撃コンプ召喚」が登場し、コラボ召喚の新キャラクター計7体が登場する無料30連まで引ける召喚で、同召喚でレイ（長髪）を獲得すると「クリティカルボーナス召喚」が出現し、レイ（長髪）を除く第3弾キャラクター計6体も獲得できます。クリティカルボーナス召喚が出現するのは、一撃コンプ召喚でレイ（長髪）を獲得した場合と、第3弾チケット交換所でレイ（長髪）を交換した場合のみで、「エヴァンゲリオンコラボ召喚 第3弾」で獲得した場合は出現しません。</p><h4>関連情報</h4><p>期間中ログインした全員にスペシャルコトダマン「レイ＆ムオン」がプレゼントされます。詳細は公式サイトで確認でき、記事に終了日の記載はありません。</p>",
-   "<h4>개요</h4><p>스마트폰 말로 싸우는 RPG 공투 코토다 RPG 코토다맨에서 에반게리온 콜라보 3탄이 2026년 10월 30일부터 열렸습니다.새로운 특별 캐릭터 미라클 코토다맨으로 긴 머리 레이가 등장하고, 콜라보 소환에는 신지 vs 겐도, 신지(가이우스의 창), 아스카(야마토 작전), 미사토(야마토 작전), 마리(야마토 작전), 리츠코 & 마야(WILLE) 등이 등장합니다.</p><p>앱 안에서 콜라보 기념 카오루(사령복) 팩을 구매하면 카오루(사령복)를 얻을 수 있고, 과거 1·2탄 콜라보 소환과 콜라보 퀘스트도 복각 등장합니다.</p><h4>상세</h4><p>또 에반게리온 콜라보 3탄 일격 컴플리트 소환이 등장해 콜라보 소환 신규 캐릭터 총 7명이 나오는 무료 30연차까지 뽑을 수 있으며, 이 소환에서 긴 머리 레이를 얻으면 크리티컬 보너스 소환이 나타나 긴 머리 레이를 제외한 3탄 캐릭터 총 6명도 얻을 수 있습니다.크리티컬 보너스 소환은 일격 컴플리트 소환에서 긴 머리 레이를 얻은 경우와 3탄 티켓 교환소에서 긴 머리 레이를 교환한 경우에만 나타나며, 에반게리온 콜라보 소환 3탄에서 얻은 경우에는 나타나지 않습니다.</p><h4>관련 정보</h4><p>기간 중 로그인한 전원에게 스페셜 코토다맨 레이 & 무온이 증정됩니다.자세한 내용은 공식 사이트에서 확인할 수 있고 기사에는 종료일이 없습니다.</p>",
-   "<h4>Resumen</h4><p>La tercera colaboración con Evangelion en el RPG de batalla de palabras para móvil Kotodaman comenzó el 30 de octubre de 2026.El nuevo personaje especial Miracle Kotodaman es Rei de pelo largo, y la invocación de colaboración también incluye Shinji vs Gendo, Shinji (Lanza de Gaius), Asuka (Operación Yamato), Misato (Operación Yamato), Mari (Operación Yamato) y Ritsuko y Maya (WILLE).</p><p>Comprar en la app el pack Kaworu (Uniforme de Comandante) otorga a Kaworu con uniforme de comandante, y también vuelven las invocaciones y misiones de la primera y segunda colaboración.</p><h4>Detalles</h4><p>Una invocación separada, Evangelion Collaboration Part 3 One-Shot Complete Summon, ofrece hasta 30 tiradas gratis con los siete personajes nuevos; obtener allí a Rei de pelo largo activa una Critical Bonus Summon que otorga los otros seis personajes de la Parte 3.La Critical Bonus Summon solo aparece si Rei de pelo largo se obtiene en la One-Shot Complete Summon o se canjea en el intercambio de boletos de la Parte 3; obtenerla en la invocación normal Evangelion Collaboration Summon Part 3 no la activa.</p><h4>Información relacionada</h4><p>Quienes inicien sesión en el periodo reciben el Kotodaman especial Rei y Muon. Detalles en el sitio oficial de Kotodaman; el artículo no daba fecha de fin.</p>",
-   "<h4>Aperçu</h4><p>La troisième collaboration Evangelion dans le RPG de bataille de mots sur mobile Kotodaman a débuté le 30 octobre 2026.Le nouveau personnage spécial Miracle Kotodaman est Rei aux cheveux longs, et l'invocation de collaboration comprend aussi Shinji vs Gendo, Shinji (Lance de Gaius), Asuka (Opération Yamato), Misato (Opération Yamato), Mari (Opération Yamato) et Ritsuko et Maya (WILLE).</p><p>Acheter dans l'app le pack Kaworu (Uniforme de Commandant) donne Kaworu en uniforme de commandant, et les invocations et quêtes des première et deuxième collaborations reviennent aussi.</p><h4>Détails</h4><p>Une invocation séparée, Evangelion Collaboration Part 3 One-Shot Complete Summon, offre jusqu'à 30 tirages gratuits avec les sept nouveaux personnages ; y obtenir Rei aux cheveux longs déclenche une Critical Bonus Summon donnant les six autres personnages de la Partie 3.La Critical Bonus Summon n'apparaît que si Rei aux cheveux longs est obtenue dans la One-Shot Complete Summon ou échangée à l'échange de tickets de la Partie 3 ; l'obtenir dans l'invocation normale Evangelion Collaboration Summon Part 3 ne la déclenche pas.</p><h4>Informations liées</h4><p>Toute connexion pendant la période donne le Kotodaman spécial Rei et Muon. Détails sur le site officiel de Kotodaman ; l'article ne donnait pas de date de fin.</p>"
-  ],
-  "d": [
-   "文字戰鬥 RPG《共闘ことばRPG コトダマン》與 EVANGELION 聯乘第 3 彈，2026 年 10 月 30 日起舉行，登入玩家可獲「麗＆ムオン」。",
-   "文字戰鬥 RPG《共闘ことばRPG コトダマン》同 EVANGELION 聯乘第 3 彈，2026 年 10 月 30 日起舉行，登入玩家可獲「麗＆ムオン」。",
-   "文字战斗 RPG《共闘ことばRPG コトダマン》与 EVANGELION 联乘第 3 弹，2026 年 10 月 30 日起举行，登入玩家可获「丽＆ムオン」。",
-   "Word-battle RPG Kotodaman holds its third Evangelion collaboration from 30 October 2026, with Rei & Muon for all who log in.",
-   "スマホアプリの「ことば」で闘う新感覚RPG「共闘ことばRPG コトダマン」(以下コトダマン)において、『エヴァンゲリオン』とのコラボ第3弾、10月30日(金)より開催します。",
-   "말로 싸우는 RPG 코토다망이 에반게리온 콜라보 제3탄을 2026년 10월 30일부터 열어 로그인하면 레이＆무온을 준다.",
-   "El RPG de palabras Kotodaman celebra su tercera colaboración con Evangelion desde el 30 de octubre de 2026, con Rei y Muon al iniciar sesión.",
-   "Le RPG de mots Kotodaman tient sa troisième collaboration Evangelion dès le 30 octobre 2026, avec Rei et Muon à la connexion."
-  ],
-  "p1": [
-   "發布日期：2026-10-29",
-   "發布日期：2026-10-29",
-   "发布日期：2026-10-29",
-   "Published: 2026-10-29",
-   "掲載日：2026-10-29",
-   "게시일：2026-10-29",
-   "Publicado: 2026-10-29",
-   "Publié: 2026-10-29"
-  ],
-  "p2": [
-   "來源：EVA INFO JP",
-   "來源：EVA INFO JP",
-   "来源：EVA INFO JP",
-   "Source: EVA INFO JP",
-   "出典：EVA INFO JP",
-   "출처：EVA INFO JP",
-   "Fuente: EVA INFO JP",
-   "Source: EVA INFO JP"
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true
+  },
+  "related": [
+    "collab:gm160"
   ]
- }
 }
