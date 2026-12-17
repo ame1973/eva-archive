@@ -152,11 +152,16 @@ for (const { pos, entry } of base) index[pos] = entry;
 const positions = JSON.parse(fs.readFileSync(mapPath, 'utf8'));
 const recordIds = new Set(records.map((r) => r.id));
 let appended = 0;
+const claimed = new Set();
 
 for (const r of records) {
   const entry = newsSearchEntry(r);
   const pos = positions[r.id];
-  if (pos != null && (!index[pos] || index[pos].view === 'news')) {
+  /* A position already claimed by another record (parallel batches
+     appending the same position) must not shadow that record's
+     entry: append this one instead and heal the map. */
+  if (pos != null && !claimed.has(pos) && (!index[pos] || index[pos].view === 'news')) {
+    claimed.add(pos);
     index[pos] = entry;
   } else {
     positions[r.id] = index.length;

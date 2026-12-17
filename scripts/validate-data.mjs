@@ -173,6 +173,51 @@ for (const {file,r} of records('news')) checkRelated(file, 'news', r);
 for (const {file,r} of records('collab')) checkRelated(file, 'collab', r);
 for (const [id, r] of Object.entries(impactMeta))
   checkRelated(`data/impact-meta.json#${id}`, 'impact', r);
+/* Search-index positions must be unique and aligned: a duplicate
+   position shadows one record's search entry and sends jumps to
+   the wrong card (parallel batches appending the same position
+   caused this for news, collab and several static sections). */
+const newsPos = read(path.join(root,'data','news-search-idx.json'));
+{
+  const seen = new Map();
+  for (const [id, pos] of Object.entries(newsPos)) {
+    if (seen.has(pos)) errors.push(`news-search-idx: duplicate position ${pos} (${seen.get(pos)}, ${id})`);
+    seen.set(pos, id);
+    if (!recordIds.news.has(id)) errors.push(`news-search-idx: unknown record ${id}`);
+  }
+  for (const id of recordIds.news)
+    if (!(id in newsPos)) errors.push(`news-search-idx: missing position for ${id}`);
+}
+{
+  const seen = new Map();
+  for (const {file,id,r} of records('collab')) {
+    if (!Number.isInteger(r.searchIdx)) { errors.push(`${file}: searchIdx must be an integer`); continue; }
+    if (seen.has(r.searchIdx)) errors.push(`${file}: duplicate collab searchIdx ${r.searchIdx} (${seen.get(r.searchIdx)}, ${id})`);
+    seen.set(r.searchIdx, id);
+  }
+}
+{
+  const base = read(path.join(root,'data','search-base.json'));
+  const posByView = new Map();
+  for (const {pos, entry} of base) {
+    if (!posByView.has(entry.view)) posByView.set(entry.view, []);
+    posByView.get(entry.view).push(pos);
+  }
+  for (const [view, positions] of posByView) {
+    const pageFile = path.join(root,'content','pages',`${view}.ts`);
+    if (!fs.existsSync(pageFile)) continue;
+    const html = fs.readFileSync(pageFile,'utf8');
+    const cards = [...html.matchAll(/data-search-idx=\\"(\d+)\\"/g)].map(m=>Number(m[1]));
+    if (!cards.length) continue;
+    const cardSet = new Set(cards), posSet = new Set(positions);
+    if (cardSet.size !== cards.length)
+      errors.push(`content/pages/${view}.ts: duplicate data-search-idx on cards`);
+    for (const pos of positions)
+      if (!cardSet.has(pos)) errors.push(`content/pages/${view}.ts: no card for search position ${pos}`);
+    for (const idx of cards)
+      if (!posSet.has(idx)) errors.push(`content/pages/${view}.ts: card data-search-idx ${idx} has no search-base entry`);
+  }
+}
 const slugs = read(path.join(root,'data','slugs.json'));
 for (const [section, map] of Object.entries(slugs)) {
   const seen = new Map();
