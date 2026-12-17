@@ -642,7 +642,11 @@ interface CollabShardItem {
   title: string;
   org: string;
   short: string;
+  /* At most the first two images (list cards never show more);
+     imageTotal is the record's full image count for the "+N"
+     badge. The rest live on the detail page. */
   images: { src: string; strip: number; alt: string }[];
+  imageTotal: number;
 }
 
 interface CollabManifest {
@@ -706,6 +710,9 @@ function decodeCollabItem(tuple: unknown[]): CollabShardItem {
     images: (tuple[13] as [string, number, string][]).map(
       ([src, strip, alt]) => ({ src, strip, alt }),
     ),
+    imageTotal:
+      (tuple[14] as number) ??
+      (tuple[13] as [string, number, string][]).length,
   };
 }
 
@@ -1199,24 +1206,27 @@ interface CollabListState {
   error: boolean;
 }
 
+/* Client twin of the list markup in collabCardHtml
+   (lib/collab.ts): at most two images at natural ratio, "+N"
+   badge when the detail page holds more. Rendering every
+   strip here was the 1-2-2 all-images list layout. */
 function collabCardClientHtml(item: CollabShardItem): string {
-  const strips = [...new Set(item.images.map((im) => im.strip))].sort(
-    (a, b) => a - b,
-  );
-  const imgHtml = strips
-    .map(
-      (si) =>
-        '<div class="imgstrip">' +
-        item.images
-          .filter((im) => im.strip === si)
-          .map(
-            (im) =>
-              `<figure><img src="${escAttr(im.src)}" alt="${escAttr(im.alt)}" loading="lazy" decoding="async"></figure>`,
-          )
-          .join('') +
-        '</div>',
-    )
-    .join('');
+  const shown = item.images.slice(0, 2);
+  const more = item.imageTotal - shown.length;
+  const imgHtml = shown.length
+    ? `<div class="cardimgs${shown.length > 1 ? ' two' : ''}">` +
+      shown
+        .map(
+          (im, i) =>
+            `<figure><img src="${escAttr(im.src)}" alt="${escAttr(im.alt)}" loading="lazy" decoding="async">${
+              i === 1 && more > 0
+                ? `<span class="imgmore" aria-hidden="true">+${more}</span>`
+                : ''
+            }</figure>`,
+        )
+        .join('') +
+      '</div>'
+    : '';
   const regionTags = item.regions
     .filter((g) => collabLabels?.region[g])
     .map(

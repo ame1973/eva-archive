@@ -134,10 +134,13 @@ const news = loadRecords(path.join(root, 'data', 'news')).sort(
             title, short, points]
    collab: [id, slug, cat, regions, searchIdx, unconfirmed,
             publishedAt, releaseAt, publishedStatus, eventPeriod,
-            title, org, short, images]
+            title, org, short, images, imageTotal]
    eventPeriod is [start, end] or null; images are
-   [src, strip, alt] tuples. No sources: list cards never show
-   them (detail pages carry sources with publishedAt). */
+   [src, strip, alt] tuples, trimmed to the first two (list
+   cards show at most two; imageTotal feeds the "+N" badge and
+   the rest live on the detail page). No sources: list cards
+   never show them (detail pages carry sources with
+   publishedAt). */
 const periodTuple = (period) =>
   period ? [period.start, period.end ?? null] : null;
 
@@ -189,11 +192,12 @@ function collabItem(r, li) {
     pick(r.i18n.t, li) || r.titleFallback || '',
     pick(r.i18n.o, li),
     pick(r.i18n.s, li),
-    (r.images ?? []).map((im) => [
+    (r.images ?? []).slice(0, 2).map((im) => [
       im.src,
       im.strip ?? 0,
       pick(r.i18n[im.altKey], li) || im.alt || '',
     ]),
+    (r.images ?? []).length,
   ];
 }
 
