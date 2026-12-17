@@ -130,18 +130,41 @@ function injectOverlays(): void {
 }
 injectOverlays();
 
-let reportLoaded = false;
-document.getElementById('rpToolbar')?.addEventListener('click', () => {
-  if (reportLoaded) return;
-  reportLoaded = true;
+/* The report module is lazy-loaded on first use, so every entry
+   point must be able to trigger that load: the toolbar button and
+   any in-page [data-report-open] button (about / sources). The
+   handlers inside lib/report.ts only exist after initReport(), so
+   the first click loads the module and re-clicks the same trigger
+   to open the modal. reportState is already 'ready' by then, so
+   these bootstrap handlers no-op on the re-click (and on every
+   later click, which report.ts handles itself) — no double init,
+   no double open. A failed load resets to 'idle' so the next
+   click retries. */
+let reportState: 'idle' | 'loading' | 'ready' = 'idle';
+function loadReport(trigger: HTMLElement): void {
+  if (reportState !== 'idle') return;
+  reportState = 'loading';
   void import('../../lib/report')
     .then((m) => {
       m.initReport();
-      document.getElementById('rpToolbar')?.click();
+      reportState = 'ready';
+      const target = trigger.isConnected
+        ? trigger
+        : document.getElementById('rpToolbar');
+      target?.click();
     })
     .catch(() => {
-      reportLoaded = false;
+      reportState = 'idle';
     });
+}
+document.getElementById('rpToolbar')?.addEventListener('click', (e) => {
+  loadReport(e.currentTarget as HTMLElement);
+});
+document.addEventListener('click', (e) => {
+  const target = e.target;
+  if (!(target instanceof Element)) return;
+  const trigger = target.closest<HTMLElement>('[data-report-open]');
+  if (trigger) loadReport(trigger);
 });
 
 /* ---------------- navigation (full-page) ---------------- */
