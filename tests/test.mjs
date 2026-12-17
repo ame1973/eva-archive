@@ -444,7 +444,7 @@ for (const lang of LANGS) {
     'bookmarks per-language file',
   );
   ok(
-    typeof Object.values(bookmarksEn)[0][5] === 'string',
+    typeof Object.values(bookmarksEn)[0][1] === 'string',
     'bookmark title single language',
   );
   const chunks = fs.readdirSync(path.join(D, '_astro'));

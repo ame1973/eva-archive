@@ -58,29 +58,35 @@ let bookmarksPromise: Promise<void> | null = null;
 function ensureBookmarks(): Promise<void> {
   if (bookmarksLang !== eva.lang) {
     bookmarksLang = eva.lang;
-    bookmarksPromise = fetch(`/data/bookmarks/${eva.lang}.json`)
-      .then((r) => {
+    const fetchJson = (url: string) =>
+      fetch(url).then((r) => {
         if (!r.ok) throw new Error(`bookmarks ${r.status}`);
         return r.json() as Promise<Record<string, unknown[]>>;
-      })
-      .then((data) => {
-        /* Tuple entries: [kind, panelId, href, img, alt, title,
-           sub] (scripts/generate-bookmarks.mjs). */
-        BOOKMARKS = Object.fromEntries(
-          Object.entries(data).map(([id, tuple]) => [
+      });
+    bookmarksPromise = Promise.all([
+      fetchJson('/data/bookmarks/shared.json'),
+      fetchJson(`/data/bookmarks/${eva.lang}.json`),
+    ]).then(([shared, data]) => {
+      /* Tuple entries (scripts/generate-bookmarks.mjs): shared
+         [kind, panelId, href, img], per-language [alt, title, sub]. */
+      BOOKMARKS = Object.fromEntries(
+        Object.entries(data).map(([id, tuple]) => {
+          const base = shared[id] ?? [];
+          return [
             id,
             {
-              kind: tuple[0] as BookmarkKind,
-              panelId: (tuple[1] as string | null) ?? undefined,
-              href: (tuple[2] as string | null) ?? undefined,
-              img: tuple[3] as string | null,
-              alt: tuple[4] as string | null,
-              title: tuple[5] as string,
-              sub: tuple[6] as string,
+              kind: base[0] as BookmarkKind,
+              panelId: (base[1] as string | null) ?? undefined,
+              href: (base[2] as string | null) ?? undefined,
+              img: base[3] as string | null,
+              alt: tuple[0] as string | null,
+              title: tuple[1] as string,
+              sub: tuple[2] as string,
             },
-          ]),
-        );
-      })
+          ];
+        }),
+      );
+    })
       .catch((error) => {
         bookmarksLang = null;
         bookmarksPromise = null;
