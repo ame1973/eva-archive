@@ -655,7 +655,16 @@ ok(read('robots.txt').includes('Sitemap: https://eva.huanxiang.io/sitemap.xml'),
 const manifest = JSON.parse(read('manifest.webmanifest'));
 ok(manifest.name === 'EVA Archive' && manifest.icons.length === 4, 'PWA manifest');
 const notFound = read('404.html');
-ok(notFound.includes('noindex') && notFound.includes('location.replace'), '404 redirects home');
+ok(
+  notFound.includes('noindex') &&
+    notFound.includes('404') &&
+    notFound.includes('nf-nav'),
+  '404 shows a proper not-found page with nav (no silent home bounce)',
+);
+ok(
+  notFound.includes('LOCALES') && notFound.includes('location.replace'),
+  '404 collapses duplicated locale prefixes to the single-locale URL',
+);
 ok(exists('sw.js') && exists('offline.html') && exists('CNAME'), 'PWA shell files copied');
 for (const lang of LANGS) {
   ok(exists(`assets/images/og-${lang}.png`), `og image ${lang}`);
@@ -689,6 +698,22 @@ for (const sample of ['index.html', `zh-Hant/news/${newsSlug}/index.html`, 'zh-H
       : href.slice(1);
     ok(exists(p), `${sample} link ${href}`);
   }
+}
+
+/* ---- no duplicated locale prefixes in generated links ---- */
+for (const sample of [
+  `zh-Hant/news/${newsSlug}/index.html`,
+  `zh-Hant/collab/${collabSlug}/index.html`,
+  'zh-Hant/collab/index.html',
+  'ja/news/index.html',
+]) {
+  const html = read(sample);
+  ok(
+    !/\/(zh-Hant|yue|zh-Hans|en|ja|ko|es|fr)\/(zh-Hant|yue|zh-Hans|en|ja|ko|es|fr)\//.test(
+      html,
+    ),
+    `${sample} has no duplicated locale prefix links`,
+  );
 }
 
 console.log(`\n${pass} assertions passed`);
