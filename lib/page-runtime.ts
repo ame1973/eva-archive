@@ -2399,7 +2399,12 @@ function handleJump(jump: JumpTarget): void {
   if (jump.sub) activateSub(jump.sub);
   let target: Element | null = null;
   if (jump.searchIdx != null) {
-    target = document.querySelector('[data-search-idx="' + jump.searchIdx + '"]');
+    /* Search-hit buttons carry the same data-search-idx and stay in
+       the (hidden) results DOM, ahead of the card: exclude them or
+       a same-page jump flashes the hidden button and never scrolls. */
+    target = document.querySelector(
+      '[data-search-idx="' + jump.searchIdx + '"]:not(.searchhit)',
+    );
   } else if (jump.elementId) {
     target = document.getElementById(jump.elementId);
   } else if (jump.sceneIdx != null) {
