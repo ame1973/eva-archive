@@ -840,7 +840,9 @@ img{height:auto}
 .cardimgs figure::before,
 .detailfirst::before,
 .detailimgs figure::before,
-.impactcard:not(.collabcard) .imgstrip figure::before{content:"";position:absolute;inset:-24px;
+.coverimg::before,
+.gallery .galimg::before,
+.imgstrip figure::before{content:"";position:absolute;inset:-24px;
   background-image:var(--img);background-size:cover;background-position:center;
   filter:blur(22px) brightness(.55) saturate(1.1);pointer-events:none}
 .newscard figure.cardimg:not(.detailcover) a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
@@ -1223,6 +1225,47 @@ input:focus,select:focus,textarea:focus{border-color:var(--acc2)!important;outli
 details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-ratio:16/9;
   max-height:400px;object-fit:cover;object-position:center 28%}
 .gallery figure img{width:100%;height:auto;max-height:260px;object-fit:cover}
+
+/* ===== Uncropped card covers + gallery/strip thumbs (2026-12-18) =====
+   People/codex/scene/staff covers follow the news-card rule:
+   natural ratio, image area equalised per row to the tallest
+   image (row-sync in lib/page-runtime.ts) under --cardimgcap,
+   shorter/capped images centred over a blurred copy of
+   themselves (.coverimg carries --img, injected at build time
+   by lib/card-images.ts), otherwise full-bleed. Two-column
+   grids cap lower than news (denser cards); people cards are
+   one per row with a sticky image column, so they keep the
+   news cap. Detail-page codex/scene covers cap like the news
+   detail cover. Gallery and supplementary-strip thumbs keep
+   their tidy cells but contain instead of crop. */
+.codex,.scenes,.staffgrid{--cardimgcap:340px}
+@media(max-width:760px){.codex,.scenes,.staffgrid{--cardimgcap:300px}}
+.person{--cardimgcap:520px}
+@media(max-width:640px){.person{--cardimgcap:440px}}
+.detailcard .cx,.detailcard .scene{--cardimgcap:640px}
+.coverimg{position:relative;display:flex;justify-content:center;align-items:center;
+  overflow:hidden;background:#111;border-bottom:3px solid var(--acc);
+  max-height:var(--cardimgcap,340px);flex:0 0 auto}
+.coverimg img{width:auto;max-width:100%;height:auto;min-height:0;
+  max-height:min(var(--cardimgcap,340px),100%);aspect-ratio:auto;
+  object-fit:contain;border:0;position:relative;z-index:1}
+.coverimg a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;
+  align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
+.person>.coverimg{align-self:start;width:100%}
+@media(min-width:981px){.person>.coverimg{position:sticky;top:158px;
+  border-bottom:0;border-right:3px solid var(--acc)}}
+@media(min-width:641px) and (max-width:980px){.person>.coverimg{position:sticky;
+  top:16px;border-bottom:0;border-right:3px solid var(--acc)}}
+.gallery .galimg{position:relative;display:flex;justify-content:center;align-items:center;
+  overflow:hidden;background:#111;aspect-ratio:4/3;
+  border:1px solid var(--line);border-bottom:3px solid var(--acc)}
+.gallery .galimg img{width:auto;max-width:100%;height:auto;max-height:100%;
+  aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
+.imgstrip figure{position:relative;display:flex;justify-content:center;align-items:center;
+  overflow:hidden;background:#111}
+.imgstrip figure:only-child{grid-column:1/-1}
+.imgstrip figure img,.person .imgstrip figure img,.scene .imgstrip figure img{
+  object-fit:contain;position:relative;z-index:1}
 
 /* ===== Text logo (EVA ARCHIVE) + navigation path cleanup ===== */
 nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}

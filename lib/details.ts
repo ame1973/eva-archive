@@ -34,6 +34,7 @@ import scenesDetail from '../data/i18n/scenes-detail.json';
 import impactDict from '../data/i18n/impact.json';
 import { slugFor } from './slugs';
 import { publishedAtOf, type EventPeriod } from './dates';
+import { uncroppedCardImages } from './card-images';
 
 export type DetailSection =
   | 'news'
@@ -733,7 +734,7 @@ export function detailPageHtml(
       `data-detail-titles="${titles}" data-detail-descs="${descs}" data-detail-image="${img}">` +
       `<div class="wrap">` +
       `<p class="detailback"><a class="offbtn" href="/${item.section}/">← ${siteName(lang)}</a></p>` +
-      `<div class="detailgrid"><div class="detailcard">${item.html}${relatedLinksHtml(item, lang)}</div>` +
+      `<div class="detailgrid"><div class="detailcard">${uncroppedCardImages(item.html)}${relatedLinksHtml(item, lang)}</div>` +
       detailSidebarHtml(item, lang) +
       `</div>` +
       `</div></section>`,
