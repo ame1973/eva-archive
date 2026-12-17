@@ -46,7 +46,7 @@ function esc(x: string): string {
 
 function entriesFor(id: string): SitemapEntry[] {
   const latestNews = news[0]?.publishedAt
-    ? new Date(news[0].publishedAt + 'T00:00:00Z').toISOString()
+    ? news[0].publishedAt
     : undefined;
   if (id === 'views') {
     const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
@@ -74,7 +74,7 @@ function entriesFor(id: string): SitemapEntry[] {
     LANGS.map((lang) => ({
       url: absoluteUrl(localizedPath(d.path, lang)),
       ...(d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt)
-        ? { lastModified: new Date(d.publishedAt + 'T00:00:00Z').toISOString() }
+        ? { lastModified: d.publishedAt }
         : {}),
     })),
   );
@@ -82,21 +82,24 @@ function entriesFor(id: string): SitemapEntry[] {
 
 export const GET: APIRoute = ({ params }) => {
   const entries = entriesFor(params.id ?? 'views');
+  /* No indentation and date-only lastmod: tens of thousands of
+     URLs made pretty-printing whitespace and the T00:00:00.000Z
+     suffix over a megabyte of dist. */
   const urls = entries
-    .map((entry) => {
-      const lines = ['  <url>', `    <loc>${esc(entry.url)}</loc>`];
-      if (entry.lastModified) {
-        lines.push(`    <lastmod>${entry.lastModified}</lastmod>`);
-      }
-      lines.push('  </url>');
-      return lines.join('\n');
-    })
-    .join('\n');
+    .map(
+      (entry) =>
+        `<url><loc>${esc(entry.url)}</loc>` +
+        (entry.lastModified
+          ? `<lastmod>${entry.lastModified}</lastmod>`
+          : '') +
+        '</url>',
+    )
+    .join('');
   const xml =
-    '<?xml version="1.0" encoding="UTF-8"?>\n' +
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    '<?xml version="1.0" encoding="UTF-8"?>' +
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
     urls +
-    '\n</urlset>\n';
+    '</urlset>\n';
   return new Response(xml, {
     headers: { 'Content-Type': 'application/xml; charset=utf-8' },
   });

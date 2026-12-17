@@ -88,8 +88,13 @@ export function buildFeed(lang: Lang, archive = false): string {
           `      <pubDate>${new Date(d.publishedAt + 'T00:00:00Z').toUTCString()}</pubDate>`,
         );
       }
-      if (desc) lines.push(`      <description>${cdata(desc)}</description>`);
-      if (d.image) {
+      /* Archive feed: title/link/date only. Repeating every
+         description and image URL in eight languages was most of
+         its ~18MB; the main feed keeps both for the latest 100. */
+      if (!archive && desc) {
+        lines.push(`      <description>${cdata(desc)}</description>`);
+      }
+      if (!archive && d.image) {
         const img = d.image.startsWith('http')
           ? d.image
           : absoluteUrl(d.image.startsWith('/') ? d.image : `/${d.image}`);

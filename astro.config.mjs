@@ -16,9 +16,9 @@ import sharp from 'sharp';
  * (valid HTML: unquoted values may not contain whitespace or
  * " ' = < > `). Tag-aware scan: script/style contents are copied
  * verbatim, and quoted values containing ">" are respected.
- * Applied to slim pages only (detail + news pagination), where
- * ~100 attributes per page across ~36k pages made the quotes
- * alone several MB of dist.
+ * Applied to every generated page, where ~100 attributes per
+ * page across tens of thousands of pages made the quotes alone
+ * several MB of dist.
  */
 const SAFE_UNQUOTED = /^[^\s"'=<>`]+$/;
 function unquoteAttrs(html) {
@@ -72,18 +72,13 @@ function unquoteAttrs(html) {
   return out;
 }
 
-/* Slim pages: detail + news pagination (not view pages, not the
-   tiny redirect stubs written after the build). */
-const SLIM_PAGE =
-  /^(?:(?:zh-Hant|yue|zh-Hans|ja|ko|es|fr)\/)?(?:news|codex|impact|collab|scenes|people)\/[^/]+\/index\.html$/;
-
 /**
  * Post-build page slimming, one walk over dist:
  * - The pilgrimage map is a dynamic import, but Astro hoists its
  *   MapLibre stylesheet into every page that loads the client
  *   bundle. Only pilgrimage pages may carry that <link>; strip it
  *   elsewhere (the CSS file itself stays in dist/_astro).
- * - Slim pages get attribute quotes dropped (see unquoteAttrs).
+ * - Pages get attribute quotes dropped (see unquoteAttrs).
  */
 
 /**
@@ -184,7 +179,7 @@ const slimPages = {
                 );
                 if (next !== html) pruned++;
               }
-              if (SLIM_PAGE.test(childRel) && html.length > 2000) {
+              if (html.length > 2000) {
                 const slimmed = unquoteAttrs(next);
                 if (slimmed !== next) unquoted++;
                 next = slimmed;
@@ -199,7 +194,7 @@ const slimPages = {
       const images = await optimizeImages(root, logger);
       logger.info(
         `slim-pages: removed MapLibre CSS link from ${pruned} pages, ` +
-          `unquoted attributes on ${unquoted} slim pages, ` +
+          `unquoted attributes on ${unquoted} pages, ` +
           `optimized ${images.count} images ` +
           `(${(images.before / 1e6).toFixed(1)}MB -> ` +
           `${(images.after / 1e6).toFixed(1)}MB)`,
