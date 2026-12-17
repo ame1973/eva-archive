@@ -2,7 +2,10 @@
  "id": "eva-3101",
  "publishedAt": "2017-08-03",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2017-08-10",
+  "end": "2017-08-14"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/3101",
@@ -12,7 +15,7 @@
  ],
  "category": "event",
  "regions": [
-  "global"
+  "tw"
  ],
  "search": "EVANGELION STORE 世界巡迴！8 月 10 日起於台灣「台灣漫畫博覽會」登場 Evangelion Store World Tour: Appearing at Taiwan's Comic Exhibition from 10 August EVANGELION STORE ワールドツアー！8月10日より台湾で開催される「台湾漫画博」にエヴァストアが登場|cat.news",
  "image": null,
@@ -79,5 +82,9 @@
    "Fecha / periodo: 2017-08-03",
    "Date / période : 2017-08-03"
   ]
- }
+ },
+ "related": [
+  "eva-2899",
+  "collab:b12"
+ ]
 }
