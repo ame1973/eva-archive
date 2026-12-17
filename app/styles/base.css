@@ -650,7 +650,9 @@ html[lang="en"] nav.mainnav .row button{letter-spacing:.02em}
 .supcard figure.cardimg img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 22%}
 
 /* Collab / impact card images are never cropped: natural ratio
-   under a height cap, centred on a dark ground when capped.
+   under a height cap, centred in their cell, with a blurred
+   darkened copy of the image filling the letterbox (the shared
+   ::before rule with news cards below; figures carry --img).
    List cards carry at most two images (.cardimgs, equal-height
    row when two, "+N" badge for the rest); detail pages show
    the first image full-width (.detailfirst) and the remainder
@@ -658,21 +660,27 @@ html[lang="en"] nav.mainnav .row button{letter-spacing:.02em}
    most one strip image, so the same treatment applies to
    their .imgstrip directly. */
 .cardimgs{margin-top:14px}
-.cardimgs figure{position:relative;display:flex;justify-content:center;background:#111;border:1px solid var(--line);overflow:hidden}
-.cardimgs img{width:auto;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0}
+.cardimgs figure{position:relative;display:flex;justify-content:center;align-items:center;background:#111;border:1px solid var(--line);overflow:hidden}
+.cardimgs img{width:auto;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .cardimgs.two{display:flex;gap:8px}
-.cardimgs.two figure{flex:1 1 0;min-width:0;align-items:flex-start}
+.cardimgs.two figure{flex:1 1 0;min-width:0}
 .cardimgs.two img{max-height:340px}
+/* List-card image links fill their cell (badge included), so
+   the whole cell — image, letterbox and "+N" — is clickable. */
+.cardimgs figure a.cardimglink,
+.impactcard:not(.collabcard) .imgstrip figure a.cardimglink{
+  flex:1;align-self:stretch;display:flex;align-items:center;justify-content:center;
+  position:relative;z-index:1;cursor:pointer}
 .imgmore{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.78);color:#fff;
   font-family:var(--mono);font-size:12px;font-weight:700;padding:3px 9px;border:1px solid var(--acc);z-index:2}
-.detailfirst{margin-top:14px;display:flex;justify-content:center;background:#111;border:1px solid var(--line)}
-.detailfirst img{width:auto;max-width:100%;height:auto;max-height:min(640px,70vh);aspect-ratio:auto;object-fit:contain;border:0}
+.detailfirst{margin-top:14px;position:relative;display:flex;justify-content:center;align-items:center;background:#111;border:1px solid var(--line);overflow:hidden}
+.detailfirst img{width:auto;max-width:100%;height:auto;max-height:min(640px,70vh);aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .detailimgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:8px}
-.detailimgs figure{display:flex;justify-content:center;align-items:flex-start;background:#111;border:1px solid var(--line);overflow:hidden}
-.detailimgs img{width:auto;max-width:100%;height:auto;max-height:480px;aspect-ratio:auto;object-fit:contain;border:0}
+.detailimgs figure{position:relative;display:flex;justify-content:center;align-items:center;background:#111;border:1px solid var(--line);overflow:hidden}
+.detailimgs img{width:auto;max-width:100%;height:auto;max-height:480px;aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .impactcard:not(.collabcard) .imgstrip{grid-template-columns:1fr}
-.impactcard:not(.collabcard) .imgstrip figure{display:flex;justify-content:center;background:#111;border:1px solid var(--line)}
-.impactcard:not(.collabcard) .imgstrip img{width:auto;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0}
+.impactcard:not(.collabcard) .imgstrip figure{position:relative;display:flex;justify-content:center;align-items:center;background:#111;border:1px solid var(--line);overflow:hidden}
+.impactcard:not(.collabcard) .imgstrip img{width:auto;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .detailview .impactcard:not(.collabcard) .imgstrip img{max-height:min(640px,70vh)}
 
 /* ---------- Bookmarks ---------- */
@@ -822,9 +830,16 @@ img{height:auto}
    filling the letterbox (no extra download). The detail cover
    keeps its natural ratio under a height cap instead. */
 .newscard figure.cardimg:not(.detailcover){position:relative;aspect-ratio:4/3;overflow:hidden;background:#111}
-.newscard figure.cardimg:not(.detailcover)::before{content:"";position:absolute;inset:-24px;
+/* Shared letterbox fill for uncropped card/detail images:
+   blurred darkened copy of the same image (--img on the figure,
+   no extra download), behind the centred image and badge. */
+.newscard figure.cardimg:not(.detailcover)::before,
+.cardimgs figure::before,
+.detailfirst::before,
+.detailimgs figure::before,
+.impactcard:not(.collabcard) .imgstrip figure::before{content:"";position:absolute;inset:-24px;
   background-image:var(--img);background-size:cover;background-position:center;
-  filter:blur(22px) brightness(.55) saturate(1.1)}
+  filter:blur(22px) brightness(.55) saturate(1.1);pointer-events:none}
 .newscard figure.cardimg:not(.detailcover) a.cardimglink{display:block;height:100%;position:relative;z-index:1}
 .newscard figure.cardimg:not(.detailcover) img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;position:relative;z-index:1}
 .newscard figure.detailcover{background:#111}

@@ -149,7 +149,7 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     cls = '',
     badge = '',
   ): string =>
-    `<figure${cls ? ` class="${cls}"` : ''}><img src="${im.src}" alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
+    `<figure${cls ? ` class="${cls}"` : ''} style="--img:url('${esc(im.src)}')"><img src="${im.src}" alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
   let imgHtml = '';
   if (full) {
     if (r.images.length) {
