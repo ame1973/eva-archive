@@ -78,3 +78,13 @@ jobs:
         uses: actions/deploy-pages@v5
         with:
           timeout: 600000
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - run: node scripts/indexnow.mjs
