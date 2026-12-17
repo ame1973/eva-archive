@@ -53,6 +53,9 @@ export interface CollabRecord {
   /** Single-day release date (YYYY-MM-DD), when confirmed;
    *  absent/null otherwise. */
   releaseAt?: string | null;
+  /** Last substantive content update (YYYY-MM-DD); absent/null
+   *  when never updated. Sitemap lastmod only (see lib/dates.ts). */
+  updatedAt?: string | null;
   /** Collaboration period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;
   /** One legacy card carries an extra closing tag; preserved so
