@@ -38,7 +38,7 @@ collaboration.
   exhibition and other collaborations, listed by category and date with
   descriptive records and their own detail pages.
 - **Latest news and official channels** — translated news (below),
-  official site, streaming, music, shop and publisher links, and a
+  official site, streaming, shop and publisher links, and a
   sources and verification page.
 
 Site-wide tools include search with type and category filters, on-device
