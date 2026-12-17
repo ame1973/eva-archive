@@ -1,88 +1,565 @@
 {
- "id": "b56",
- "category": "brands",
- "order": 211,
- "regions": [
-  "cn"
- ],
- "search": "EVA WASA EVA206 聯名系列 2024 |cat.collab",
- "searchIdx": 1259,
- "unconfirmed": false,
- "titleFallback": "WASA × EVA206 聯名系列發售",
- "images": [
-  {
-   "src": "/assets/images/img-1a46334450.webp",
-   "alt": "WASA × EVA206 聯名系列發售 — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://weibo.com/3173412402/OwvMmx1R9",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-09-11"
+  "id": "b56",
+  "category": "brands",
+  "order": 211,
+  "regions": [
+    "cn"
+  ],
+  "search": "EVA WASA EVA206 聯名系列 2024 |cat.collab",
+  "searchIdx": 1259,
+  "unconfirmed": false,
+  "titleFallback": "WASA × EVA206 聯名系列發售",
+  "images": [
+    {
+      "src": "/assets/images/img-1a46334450.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "/assets/images/img-9f1a895022.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 1 (2024-09-11)",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-fe7e1ff4ed.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 2 (2024-09-11)",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-6f76ff67e4.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 3 (2024-09-11)",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-f5fb3ea0b3.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 4 (2024-09-11)",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-b82c003324.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 5 (2024-09-11)",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-2283865df3.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 6 (2024-09-11)",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-414cc1e82e.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 7 (2024-09-11)",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-80a64ce21f.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 8 (2024-09-11)",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-7e6d6ed437.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 9 (2024-09-11)",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-3554b61f17.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 10 (2024-09-11)",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-ed9aebb5a4.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 11 (2024-09-11)",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-a931bcf5a8.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 12 (2024-09-11)",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-b561075956.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 13 (2024-09-11)",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-fc4115935f.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 14 (2024-09-11)",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-fc021bac30.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 15 (2024-09-11)",
+      "altKey": "gal15",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-a3ce9031f9.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 16 (2024-10-19)",
+      "altKey": "gal16",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-1374bf7e3a.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 17 (2024-10-19)",
+      "altKey": "gal17",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-53dbeb9d2d.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 18 (2024-10-19)",
+      "altKey": "gal18",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-76a53b5c2f.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 19 (2024-10-19)",
+      "altKey": "gal19",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-22bececd3f.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 20 (2024-10-19)",
+      "altKey": "gal20",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-e4ec36f888.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 21 (2024-10-19)",
+      "altKey": "gal21",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-a7905bd6d1.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 22 (2024-10-19)",
+      "altKey": "gal22",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-ea405b0770.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 23 (2024-10-19)",
+      "altKey": "gal23",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-a0eae65e64.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 24 (2024-10-19)",
+      "altKey": "gal24",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-c5f068707e.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 25 (2024-10-19)",
+      "altKey": "gal25",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-17db1c8418.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 26 (2024-10-19)",
+      "altKey": "gal26",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-e69390560b.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 27 (2024-10-19)",
+      "altKey": "gal27",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-dcd115d293.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 28 (2024-10-19)",
+      "altKey": "gal28",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-67e069cd02.webp",
+      "alt": "WASA × EVA206 聯名系列發售 — 來源圖 29 (2024-10-19)",
+      "altKey": "gal29",
+      "strip": 1
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://weibo.com/3173412402/OwvMmx1R9",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-09-11"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5077486587871963",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-09-11"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5078928586969786",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-09-15"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5091159179530547",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2024-10-19"
+    }
+  ],
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "WASA × EVA206 聯名系列發售",
+      "WASA × EVA206 聯名系列發售",
+      "WASA × EVA206 联名系列发售",
+      "WASA × EVA206 collaboration series",
+      "WASA×EVA206コラボシリーズ発売",
+      "WASA × EVA206 콜라보 시리즈 발매",
+      "Serie WASA × EVA206",
+      "Série WASA × EVA206"
+    ],
+    "o": [
+      "WASA",
+      "WASA",
+      "WASA",
+      "WASA",
+      "WASA",
+      "WASA",
+      "WASA",
+      "WASA"
+    ],
+    "s": [
+      "WASA × EVA206 聯名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 開始發售，龍形機器 WASA EVA206 與 6 位 WASA 龍駕駛員同步進化；售價未確認。",
+      "WASA × EVA206 聯名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 開始發售，龍形機器 WASA EVA206 與 6 位 WASA 龍駕駛員同步進化；售價未確認。",
+      "WASA × EVA206 联名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 开始发售，龙形机器 WASA EVA206 与 6 位 WASA 龙驾驶员同步进化；售价未确认。",
+      "The WASA × EVA206 collaboration was announced 11 Sep 2024, on sale 20 Sep 20:00, with dragon machines synced to six WASA dragon pilots; price unconfirmed.",
+      "WASA×EVA206コラボが2024年9月11日に発表、9月20日20時発売。龍型マシンと6体のWASA龍。価格は未確認。",
+      "WASA × EVA206 콜라보가 2024년 9월 11일 발표, 9월 20일 20시 발매. 용형 머신과 6명의 WASA 용. 가격 미확인.",
+      "Serie WASA × EVA206 desde el 20 sep 2024; precio sin confirmar.",
+      "Série WASA × EVA206 dès le 20 sept. 2024 ; prix non confirmé."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>WASA × EVA206 聯名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 開始發售，龍形機器 WASA EVA206 與 6 位 WASA 龍駕駛員同步進化；售價未確認。</p><h4>內容與展開</h4><p>9 月 15 日宣傳動畫上線，10 月 19 日全機體壁紙公開。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p>",
+      "<h4>聯動概要</h4><p>WASA × EVA206 聯名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 開始發售，龍形機器 WASA EVA206 與 6 位 WASA 龍駕駛員同步進化；售價未確認。</p><h4>內容與展開</h4><p>9 月 15 日宣傳動畫上線，10 月 19 日全機體壁紙公開。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p>",
+      "<h4>联动概要</h4><p>WASA × EVA206 联名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 开始发售，龙形机器 WASA EVA206 与 6 位 WASA 龙驾驶员同步进化；售价未确认。</p><h4>内容与展开</h4><p>9 月 15 日宣传动画上线，10 月 19 日全机体壁纸公开。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p>",
+      "<h4>Overview</h4><p>The WASA × EVA206 collaboration was announced 11 Sep 2024, on sale 20 Sep 20:00, with dragon machines synced to six WASA dragon pilots; price unconfirmed.</p><h4>Content</h4><p>Promotional animation on 15 Sep and full-lineup wallpapers on 19 Oct.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p>",
+      "<h4>概要</h4><p>WASA×EVA206コラボが2024年9月11日に発表、9月20日20時発売。龍型マシンと6体のWASA龍。価格は未確認。</p><h4>内容と展開</h4><p>9月15日に宣伝アニメ、10月19日に全機体壁紙公開。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p>",
+      "<h4>개요</h4><p>WASA × EVA206 콜라보가 2024년 9월 11일 발표, 9월 20일 20시 발매. 용형 머신과 6명의 WASA 용. 가격 미확인.</p><h4>내용과 전개</h4><p>9월 15일 홍보 애니메이션, 10월 19일 전 기체 배경화면 공개.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p>",
+      "<h4>Resumen</h4><p>Serie WASA × EVA206 desde el 20 sep 2024; precio sin confirmar.</p><h4>Contenido</h4><p>Animación promocional y fondos de pantalla.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p>",
+      "<h4>Aperçu</h4><p>Série WASA × EVA206 dès le 20 sept. 2024 ; prix non confirmé.</p><h4>Contenu</h4><p>Animation promotionnelle et fonds d’écran.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p>"
+    ],
+    "alt": [
+      "WASA × EVA206 聯名系列發售 — 相關圖片",
+      "WASA × EVA206 聯名系列發售 — 相關圖片",
+      "WASA × EVA206 联名系列发售 — 相關圖片",
+      "WASA × EVA206 collaboration series — 相關圖片",
+      "WASA×EVA206コラボシリーズ発売 — 相關圖片",
+      "WASA × EVA206 콜라보 시리즈 발매 — 相關圖片",
+      "Serie WASA × EVA206 — 相關圖片",
+      "Série WASA × EVA206 — 相關圖片"
+    ],
+    "gal1": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 1 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 1 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 1 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 1 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 1 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 1 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 1 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 1 (2024-09-11)"
+    ],
+    "gal2": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 2 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 2 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 2 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 2 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 2 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 2 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 2 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 2 (2024-09-11)"
+    ],
+    "gal3": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 3 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 3 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 3 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 3 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 3 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 3 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 3 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 3 (2024-09-11)"
+    ],
+    "gal4": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 4 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 4 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 4 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 4 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 4 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 4 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 4 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 4 (2024-09-11)"
+    ],
+    "gal5": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 5 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 5 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 5 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 5 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 5 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 5 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 5 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 5 (2024-09-11)"
+    ],
+    "gal6": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 6 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 6 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 6 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 6 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 6 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 6 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 6 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 6 (2024-09-11)"
+    ],
+    "gal7": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 7 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 7 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 7 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 7 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 7 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 7 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 7 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 7 (2024-09-11)"
+    ],
+    "gal8": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 8 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 8 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 8 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 8 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 8 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 8 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 8 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 8 (2024-09-11)"
+    ],
+    "gal9": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 9 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 9 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 9 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 9 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 9 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 9 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 9 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 9 (2024-09-11)"
+    ],
+    "gal10": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 10 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 10 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 10 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 10 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 10 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 10 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 10 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 10 (2024-09-11)"
+    ],
+    "gal11": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 11 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 11 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 11 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 11 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 11 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 11 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 11 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 11 (2024-09-11)"
+    ],
+    "gal12": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 12 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 12 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 12 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 12 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 12 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 12 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 12 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 12 (2024-09-11)"
+    ],
+    "gal13": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 13 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 13 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 13 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 13 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 13 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 13 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 13 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 13 (2024-09-11)"
+    ],
+    "gal14": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 14 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 14 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 14 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 14 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 14 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 14 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 14 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 14 (2024-09-11)"
+    ],
+    "gal15": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 15 (2024-09-11)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 15 (2024-09-11)",
+      "WASA × EVA206 联名系列发售 — 来源图 15 (2024-09-11)",
+      "WASA × EVA206 collaboration series — Source image 15 (2024-09-11)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 15 (2024-09-11)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 15 (2024-09-11)",
+      "Serie WASA × EVA206 — Imagen de la fuente 15 (2024-09-11)",
+      "Série WASA × EVA206 — Image source 15 (2024-09-11)"
+    ],
+    "gal16": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 16 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 16 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 16 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 16 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 16 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 16 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 16 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 16 (2024-10-19)"
+    ],
+    "gal17": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 17 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 17 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 17 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 17 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 17 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 17 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 17 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 17 (2024-10-19)"
+    ],
+    "gal18": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 18 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 18 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 18 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 18 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 18 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 18 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 18 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 18 (2024-10-19)"
+    ],
+    "gal19": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 19 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 19 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 19 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 19 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 19 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 19 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 19 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 19 (2024-10-19)"
+    ],
+    "gal20": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 20 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 20 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 20 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 20 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 20 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 20 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 20 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 20 (2024-10-19)"
+    ],
+    "gal21": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 21 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 21 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 21 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 21 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 21 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 21 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 21 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 21 (2024-10-19)"
+    ],
+    "gal22": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 22 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 22 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 22 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 22 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 22 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 22 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 22 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 22 (2024-10-19)"
+    ],
+    "gal23": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 23 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 23 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 23 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 23 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 23 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 23 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 23 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 23 (2024-10-19)"
+    ],
+    "gal24": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 24 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 24 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 24 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 24 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 24 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 24 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 24 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 24 (2024-10-19)"
+    ],
+    "gal25": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 25 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 25 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 25 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 25 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 25 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 25 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 25 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 25 (2024-10-19)"
+    ],
+    "gal26": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 26 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 26 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 26 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 26 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 26 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 26 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 26 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 26 (2024-10-19)"
+    ],
+    "gal27": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 27 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 27 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 27 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 27 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 27 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 27 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 27 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 27 (2024-10-19)"
+    ],
+    "gal28": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 28 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 28 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 28 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 28 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 28 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 28 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 28 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 28 (2024-10-19)"
+    ],
+    "gal29": [
+      "WASA × EVA206 聯名系列發售 — 來源圖 29 (2024-10-19)",
+      "WASA × EVA206 聯名系列發售 — 來源圖 29 (2024-10-19)",
+      "WASA × EVA206 联名系列发售 — 来源图 29 (2024-10-19)",
+      "WASA × EVA206 collaboration series — Source image 29 (2024-10-19)",
+      "WASA×EVA206コラボシリーズ発売 — 出典画像 29 (2024-10-19)",
+      "WASA × EVA206 콜라보 시리즈 발매 — 출처 이미지 29 (2024-10-19)",
+      "Serie WASA × EVA206 — Imagen de la fuente 29 (2024-10-19)",
+      "Série WASA × EVA206 — Image source 29 (2024-10-19)"
+    ]
   },
-  {
-   "href": "https://m.weibo.cn/detail/5077486587871963",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2024-09-11"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "WASA × EVA206 聯名系列發售",
-   "WASA × EVA206 聯名系列發售",
-   "WASA × EVA206 联名系列发售",
-   "WASA × EVA206 collaboration series",
-   "WASA×EVA206コラボシリーズ発売",
-   "WASA × EVA206 콜라보 시리즈 발매",
-   "Serie WASA × EVA206",
-   "Série WASA × EVA206"
-  ],
-  "o": [
-   "WASA",
-   "WASA",
-   "WASA",
-   "WASA",
-   "WASA",
-   "WASA",
-   "WASA",
-   "WASA"
-  ],
-  "s": [
-   "WASA × EVA206 聯名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 開始發售，龍形機器 WASA EVA206 與 6 位 WASA 龍駕駛員同步進化；售價未確認。",
-   "WASA × EVA206 聯名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 開始發售，龍形機器 WASA EVA206 與 6 位 WASA 龍駕駛員同步進化；售價未確認。",
-   "WASA × EVA206 联名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 开始发售，龙形机器 WASA EVA206 与 6 位 WASA 龙驾驶员同步进化；售价未确认。",
-   "The WASA × EVA206 collaboration was announced 11 Sep 2024, on sale 20 Sep 20:00, with dragon machines synced to six WASA dragon pilots; price unconfirmed.",
-   "WASA×EVA206コラボが2024年9月11日に発表、9月20日20時発売。龍型マシンと6体のWASA龍。価格は未確認。",
-   "WASA × EVA206 콜라보가 2024년 9월 11일 발표, 9월 20일 20시 발매. 용형 머신과 6명의 WASA 용. 가격 미확인.",
-   "Serie WASA × EVA206 desde el 20 sep 2024; precio sin confirmar.",
-   "Série WASA × EVA206 dès le 20 sept. 2024 ; prix non confirmé."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>WASA × EVA206 聯名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 開始發售，龍形機器 WASA EVA206 與 6 位 WASA 龍駕駛員同步進化；售價未確認。</p><h4>內容與展開</h4><p>9 月 15 日宣傳動畫上線，10 月 19 日全機體壁紙公開。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p>",
-   "<h4>聯動概要</h4><p>WASA × EVA206 聯名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 開始發售，龍形機器 WASA EVA206 與 6 位 WASA 龍駕駛員同步進化；售價未確認。</p><h4>內容與展開</h4><p>9 月 15 日宣傳動畫上線，10 月 19 日全機體壁紙公開。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p>",
-   "<h4>联动概要</h4><p>WASA × EVA206 联名系列 2024 年 9 月 11 日公布，9 月 20 日 20:00 开始发售，龙形机器 WASA EVA206 与 6 位 WASA 龙驾驶员同步进化；售价未确认。</p><h4>内容与展开</h4><p>9 月 15 日宣传动画上线，10 月 19 日全机体壁纸公开。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p>",
-   "<h4>Overview</h4><p>The WASA × EVA206 collaboration was announced 11 Sep 2024, on sale 20 Sep 20:00, with dragon machines synced to six WASA dragon pilots; price unconfirmed.</p><h4>Content</h4><p>Promotional animation on 15 Sep and full-lineup wallpapers on 19 Oct.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p>",
-   "<h4>概要</h4><p>WASA×EVA206コラボが2024年9月11日に発表、9月20日20時発売。龍型マシンと6体のWASA龍。価格は未確認。</p><h4>内容と展開</h4><p>9月15日に宣伝アニメ、10月19日に全機体壁紙公開。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p>",
-   "<h4>개요</h4><p>WASA × EVA206 콜라보가 2024년 9월 11일 발표, 9월 20일 20시 발매. 용형 머신과 6명의 WASA 용. 가격 미확인.</p><h4>내용과 전개</h4><p>9월 15일 홍보 애니메이션, 10월 19일 전 기체 배경화면 공개.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p>",
-   "<h4>Resumen</h4><p>Serie WASA × EVA206 desde el 20 sep 2024; precio sin confirmar.</p><h4>Contenido</h4><p>Animación promocional y fondos de pantalla.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p>",
-   "<h4>Aperçu</h4><p>Série WASA × EVA206 dès le 20 sept. 2024 ; prix non confirmé.</p><h4>Contenu</h4><p>Animation promotionnelle et fonds d’écran.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p>"
-  ],
-  "alt": [
-   "WASA × EVA206 聯名系列發售 — 相關圖片",
-   "WASA × EVA206 聯名系列發售 — 相關圖片",
-   "WASA × EVA206 联名系列发售 — 相關圖片",
-   "WASA × EVA206 collaboration series — 相關圖片",
-   "WASA×EVA206コラボシリーズ発売 — 相關圖片",
-   "WASA × EVA206 콜라보 시리즈 발매 — 相關圖片",
-   "Serie WASA × EVA206 — 相關圖片",
-   "Série WASA × EVA206 — 相關圖片"
+  "publishedAt": "2024-09-11",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "related": [
+    "news:weibo-wasa-eva206-series-20240911"
   ]
- },
- "publishedAt": "2024-09-11",
- "publishedStatus": "confirmed",
- "eventPeriod": null
 }
