@@ -80,8 +80,20 @@ function checkDates(file, r, { requirePublished }) {
 const assetExists = (src) =>
   /^https?:\/\//.test(String(src)) ||
   fs.existsSync(path.join(root, 'public', String(src).replace(/^\//, '')));
+/* Internal discovery provenance (which second-hand lead surfaced
+   an item) is editorial bookkeeping, not public data: this repo is
+   public, so such fields must never enter a record file. They are
+   kept in a private ledger outside the repo. Reject them here so
+   they cannot leak via the repo, rendering, search, RSS or
+   sitemap. */
+function checkNoInternalFields(file, r) {
+  for (const k of Object.keys(r))
+    if (/^(discovery|provenance|internal)/i.test(k))
+      errors.push(`${file}: internal field "${k}" must not be in a public record (keep provenance in the private ledger)`);
+}
 for (const {file,id,r} of records('news')) {
   if (r.id !== id) errors.push(`${file}: id mismatch`);
+  checkNoInternalFields(file, r);
   checkDates(file, r, { requirePublished: true });  for (const f of ['category','source']) if (!r[f]) errors.push(`${file}: missing ${f}`);
   if (!Array.isArray(r.regions) || !r.regions.length) errors.push(`${file}: regions empty`);
   checkI18n(file, r, ['date','t','short','full']);
@@ -122,6 +134,7 @@ for (const {file,id,r} of records('news')) {
 }
 for (const {file,id,r} of records('collab')) {
   if (r.id !== id) errors.push(`${file}: id mismatch`);
+  checkNoInternalFields(file, r);
   checkDates(file, r, { requirePublished: false });  if (!r.category) errors.push(`${file}: missing category`);
   if (!Array.isArray(r.regions) || !r.regions.length) errors.push(`${file}: regions empty`);
   checkI18n(file, r, ['t','o','s','p']);
@@ -131,7 +144,7 @@ for (const {file,id,r} of records('collab')) {
   }
 }
 const impactMeta = read(path.join(root,'data','impact-meta.json'));
-for (const [id, r] of Object.entries(impactMeta)) checkDates(`data/impact-meta.json#${id}`, r, { requirePublished: false });
+for (const [id, r] of Object.entries(impactMeta)) { checkDates(`data/impact-meta.json#${id}`, r, { requirePublished: false }); checkNoInternalFields(`data/impact-meta.json#${id}`, r); }
 /* Cross-links: related entries are "section:id" or a bare
    same-section id, and must point at a real record (split
    sessions/regions/phases are separate, cross-linked records). */
