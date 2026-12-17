@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 /**
- * Generate public/data/bookmarks/<lang>.json, the lazy-loaded
- * metadata behind “My Bookmarks” — one language per file, so the
- * bookmarks page downloads ~1MB instead of an 8.3MB all-language
- * JS chunk.
+ * Generate public/data/bookmarks/<lang>.json plus shared.json,
+ * the lazy-loaded metadata behind “My Bookmarks” — one language
+ * per file, so the bookmarks page downloads ~1MB instead of an
+ * 8.3MB all-language JS chunk. Language-independent fields
+ * (kind, panelId, href, img) live once in shared.json instead of
+ * repeating in all eight language files.
  *
  * Characters, iconic scenes and episodes are curated entries already
  * present in data/bookmarks-curated.json and are preserved as-is. Latest-news
@@ -146,20 +148,26 @@ for (const { record, file } of collab) {
 const LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
+/* Tuples, not objects: field names repeated per entry per
+   language cost over a megabyte of dist. Order (decoded in
+   lib/page-runtime.ts): shared [kind, panelId, href, img],
+   per-language [alt, title, sub]. */
+const shared = {};
+for (const [id, info] of Object.entries(bookmarks)) {
+  shared[id] = [
+    info.kind,
+    info.panelId ?? null,
+    info.href ?? null,
+    info.img ?? null,
+  ];
+}
+fs.writeFileSync(path.join(outDir, 'shared.json'), `${JSON.stringify(shared)}\n`);
 for (const [li, lang] of LANGS.entries()) {
   const pick = (values) =>
     Array.isArray(values) ? values[li] || values[3] || '' : values;
   const localized = {};
   for (const [id, info] of Object.entries(bookmarks)) {
-    /* Tuple, not object: field names repeated per entry per
-       language cost over a megabyte of dist. Order (decoded in
-       lib/page-runtime.ts):
-       [kind, panelId, href, img, alt, title, sub] */
     localized[id] = [
-      info.kind,
-      info.panelId ?? null,
-      info.href ?? null,
-      info.img ?? null,
       info.alt ? pick(info.alt) : null,
       pick(info.title),
       pick(info.sub),
