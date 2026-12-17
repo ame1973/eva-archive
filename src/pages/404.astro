@@ -1,68 +1,114 @@
 ---
 /**
- * Proper 404 page (no silent bounce to the homepage).
+ * Proper 404 page: a NERV case-file dossier inside the normal site
+ * shell (no silent bounce to the homepage).
  *
- * One recovery redirect: a duplicated locale prefix
- * (the same locale segment twice) is
- * collapsed to the single-locale URL. Legacy #view/sub hashes
- * still land on the home shell that honours them. Everything
- * else shows this page, localised from the URL's first segment
- * (or the saved language), with home / news / collab links.
+ * GitHub Pages serves this one file for every unknown URL, so the
+ * language is resolved in the browser (URL prefix, else the saved
+ * language, else English) and the matching per-language shell asset
+ * (/shell/<lang>.js, the same one slim pages use) is loaded with
+ * document.write so the shell is in place before <main> is parsed.
+ * Dossier strings and the latest-news recommendations are embedded
+ * for all eight languages and swapped in by the inline script.
+ *
+ * One recovery redirect: a duplicated locale prefix (the same
+ * locale segment twice) is collapsed to the single-locale URL.
+ * Legacy #view/sub hashes still land on the home shell.
  */
+import news, { newsCardHtml } from '../../lib/news';
+import { localizeHtml } from '../../lib/localize';
+import { LANGS } from '../../lib/locale';
+import '../../app/styles/fonts.css';
+import '../../app/styles/base.css';
+import '../../app/styles/components.css';
+import '../../app/styles/content.css';
+import '../../app/styles/features.css';
+
+const latestCards = news.slice(0, 3).map((r) => newsCardHtml(r)).join('\n');
+const recommendations = Object.fromEntries(
+  LANGS.map((lang) => [lang, localizeHtml(latestCards, lang)]),
+);
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#050505" />
     <title>404 — EVA ARCHIVE</title>
     <meta name="robots" content="noindex" />
-    <style>
-      html {
-        background: #050505;
-        color: #e8e8e8;
-        font-family: Georgia, 'Times New Roman', serif;
-      }
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        padding: 24px;
-        box-sizing: border-box;
-      }
-      main {
-        max-width: 560px;
-        text-align: center;
-      }
-      .code {
-        font-size: 72px;
-        line-height: 1;
-        color: #7ee787;
-        margin: 0 0 8px;
-      }
-      h1 {
-        font-size: 22px;
-        font-weight: normal;
-        margin: 0 0 12px;
-      }
-      p {
-        color: #aaa;
-        margin: 0 0 24px;
-        word-break: break-all;
-      }
-      nav a {
-        display: inline-block;
-        margin: 4px 6px;
-        padding: 8px 18px;
-        border: 1px solid #444;
-        color: #e8e8e8;
-        text-decoration: none;
-      }
-      nav a:hover {
-        border-color: #7ee787;
-        color: #7ee787;
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <style is:global>
+      /* 404 dossier: site tokens/classes only, plus the case-file
+         frame, metadata table, record box and stamp placement. */
+      .nf-wrap{max-width:760px;margin:0 auto;padding:28px 18px 8px}
+      .nf-dossier{position:relative;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.03),transparent),#0a0a0a;padding:28px 28px 26px;overflow:hidden}
+      .nf-hazard{height:10px;background:repeating-linear-gradient(45deg,var(--acc) 0 14px,#111 14px 28px);margin:-34px -30px 26px}
+      .nf-meta{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin:0 0 8px;position:relative;z-index:1;background:rgba(0,0,0,.35)}
+      .nf-meta div{padding:10px 14px;border-left:1px solid var(--line)}
+      .nf-meta div:first-child{border-left:0}
+      .nf-meta dt{color:var(--acc);font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 2px}
+      .nf-meta dd{margin:0;color:var(--ink);font-weight:700;letter-spacing:.04em}
+      .nf-meta dd.nf-deleted{color:var(--red)}
+      .nf-head{display:grid;grid-template-columns:1fr 230px;align-items:center;gap:18px;position:relative;z-index:1}
+      .nf-file{color:var(--acc);letter-spacing:.18em;font-size:12px;text-transform:uppercase;margin:0}
+      .nf-dossier .nf-code{font-family:var(--serif);letter-spacing:.06em;color:var(--ink);font-size:clamp(54px,10vw,88px);line-height:.95;margin:6px 0 0;font-weight:900}
+      .nf-rule{height:4px;background:var(--acc);width:180px;margin:14px 0 18px}
+      .nf-stamp{width:230px;max-width:100%;margin:0 auto;transform:rotate(-3deg);opacity:.92;pointer-events:none;mix-blend-mode:screen}
+      .nf-dossier h1{font-size:clamp(22px,4vw,30px);margin:0 0 10px;color:#f0f0f0}
+      .nf-record{border:1px solid var(--line);background:rgba(0,0,0,.45);padding:18px 22px;margin-top:18px;position:relative;z-index:1}
+      .nf-row{display:flex;align-items:center;gap:22px;padding:7px 0}
+      .nf-label{flex:0 0 64px;color:var(--mut);font-size:13px;letter-spacing:.22em;white-space:nowrap}
+      .nf-record .nf-path{color:var(--ink);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:1px;font-style:normal;letter-spacing:.02em;word-break:break-all}
+      .nf-result{color:var(--ink);font-weight:700;letter-spacing:.03em}
+      .nf-redacted{flex:1;display:flex;gap:10px;align-items:center}
+      .nf-redacted i{display:block;height:14px;background:#232b23}
+      .nf-search{display:flex;gap:8px;margin:20px 0 6px;position:relative;z-index:1}
+      .nf-search .searchbox{flex:1}
+      .nf-search button{background:#000;border:1px solid var(--acc-dim);clip-path:var(--cut-sm);color:var(--ink);font-family:inherit;font-weight:700;padding:0 22px;cursor:pointer}
+      .nf-search button:hover{border-color:var(--acc);color:var(--acc)}
+      .nf-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;position:relative;z-index:1}
+      .nf-links a{border:1px solid var(--acc-dim);clip-path:var(--cut-sm);background:#000;color:var(--ink);text-decoration:none;padding:8px 16px}
+      .nf-links a:hover{border-color:var(--acc);color:var(--acc)}
+      .nf-rec{max-width:760px;margin:0 auto;padding:10px 18px 36px}
+      .nf-rec h2{font-size:19px;color:#eee}
+      .nf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+      @media(max-width:720px){
+        .nf-wrap{padding:16px 12px 4px}
+        .nf-dossier{padding:20px 16px 22px}
+        .nf-hazard{margin:-20px -16px 16px}
+        .nf-meta{grid-template-columns:1fr 1fr;margin-bottom:18px}
+        .nf-meta div{padding:8px 10px;border-top:1px solid var(--line)}
+        .nf-meta div:nth-child(-n+2){border-top:0}
+        .nf-meta div:nth-child(3){border-left:0}
+        .nf-meta dt{font-size:10px;letter-spacing:.08em;white-space:nowrap}
+        .nf-meta dd{font-size:14px}
+        .nf-head{grid-template-columns:1fr}
+        .nf-file{font-size:11px;letter-spacing:.14em}
+        .nf-dossier .nf-code{font-size:52px;margin-top:4px}
+        .nf-rule{width:120px;margin:10px 0 0}
+        .nf-head .nf-stamp{width:min(190px,68%);margin:22px auto 30px}
+        .nf-dossier h1{font-size:20px;line-height:1.4;margin:0 0 14px}
+        .nf-record{padding:10px 14px;margin-top:0}
+        .nf-row{gap:12px;padding:8px 0;align-items:flex-start}
+        .nf-label{flex:0 0 52px;font-size:12px;letter-spacing:.1em;padding-top:2px}
+        .nf-path,.nf-result{font-size:13.5px;line-height:1.55;min-width:0}
+        .nf-redacted{gap:6px;padding-top:3px}
+        .nf-redacted i{height:12px}
+        .nf-search{flex-direction:column;gap:8px;margin-top:16px}
+        .nf-search .searchbox{width:100%;box-sizing:border-box}
+        .nf-search button{width:100%;padding:11px 0}
+        .nf-links{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+        .nf-links a{text-align:center;padding:10px 2px;font-size:14px;white-space:nowrap}
+        .nf-rec{padding:14px 12px 32px}
+        .nf-grid{grid-template-columns:1fr;gap:12px}
       }
     </style>
     <script is:inline>
@@ -70,14 +116,21 @@
         var LOCALES = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
         var segs = location.pathname.split('/').filter(Boolean);
         /* Collapse consecutive locale segments: a doubled prefix
-           means the first locale page.
-        if (segs.length > 1 && LOCALES.indexOf(segs[0]) >= 0 && LOCALES.indexOf(segs[1]) >= 0) {
+           means the first locale page. */
+        if (
+          segs.length > 1 &&
+          LOCALES.indexOf(segs[0]) >= 0 &&
+          LOCALES.indexOf(segs[1]) >= 0
+        ) {
           var rest = segs.slice(1);
           while (rest.length && LOCALES.indexOf(rest[0]) >= 0) rest.shift();
           var prefix = segs[0] === 'en' ? '' : '/' + segs[0];
           location.replace(
-            prefix + '/' + (rest.length ? rest.join('/') + '/' : '') +
-              location.search + location.hash,
+            prefix +
+              '/' +
+              (rest.length ? rest.join('/') + '/' : '') +
+              location.search +
+              location.hash,
           );
           return;
         }
@@ -86,16 +139,6 @@
           location.replace('/' + location.hash);
           return;
         }
-        var STRINGS = {
-          en: ['Page not found', 'Home', 'Latest news', 'Collaborations'],
-          'zh-Hant': ['找不到這個頁面', '首頁', '最新消息', '聯動記錄'],
-          yue: ['搵唔到呢個頁面', '首頁', '最新消息', '聯動記錄'],
-          'zh-Hans': ['找不到这个页面', '首页', '最新消息', '联动记录'],
-          ja: ['ページが見つかりません', 'ホーム', '最新情報', 'コラボ記録'],
-          ko: ['페이지를 찾을 수 없습니다', '홈', '최신 소식', '콜라보 기록'],
-          es: ['Página no encontrada', 'Inicio', 'Noticias', 'Colaboraciones'],
-          fr: ['Page introuvable', 'Accueil', 'Actualités', 'Collaborations'],
-        };
         var lang = LOCALES.indexOf(segs[0]) >= 0 ? segs[0] : null;
         if (!lang) {
           try {
@@ -103,33 +146,191 @@
             if (LOCALES.indexOf(saved) >= 0) lang = saved;
           } catch (e) {}
         }
-        lang = lang || 'en';
-        var prefix = lang === 'en' ? '' : '/' + lang;
-        document.documentElement.lang = lang;
-        document.addEventListener('DOMContentLoaded', function () {
-          var s = STRINGS[lang];
-          document.getElementById('nf-title').textContent = s[0];
-          document.getElementById('nf-path').textContent = location.pathname;
-          var links = document.querySelectorAll('#nf-nav a');
-          var targets = [prefix + '/', prefix + '/news/', prefix + '/collab/'];
-          for (var i = 0; i < links.length; i++) {
-            links[i].textContent = s[i + 1];
-            links[i].href = targets[i];
-          }
-        });
+        window.__eva404Lang = lang || 'en';
       })();
     </script>
   </head>
   <body>
-    <main>
-      <p class="code">404</p>
-      <h1 id="nf-title">Page not found</h1>
-      <p id="nf-path"></p>
-      <nav id="nf-nav">
-        <a href="/">Home</a>
-        <a href="/news/">Latest news</a>
-        <a href="/collab/">Collaborations</a>
-      </nav>
+    <script is:inline>
+      /* Load this language's shell (nav/toolbar/breadcrumb/footer
+         strings) before <main> is parsed, like slim pages do. */
+      if (window.__eva404Lang) {
+        document.write(
+          '<script src="/shell/' +
+            window.__eva404Lang +
+            '.js" data-view="home"><\/script>',
+        );
+      }
+    </script>
+    <main id="main" tabindex="-1" data-view="home" data-shell-view="home">
+      <section class="nf-wrap">
+        <div class="nf-dossier">
+          <div class="nf-hazard" aria-hidden="true"></div>
+          <dl class="nf-meta">
+            <div><dt id="nf-file-label">File No.</dt><dd>EVA-404</dd></div>
+            <div><dt id="nf-system-label">Search system</dt><dd>MAGI</dd></div>
+            <div><dt id="nf-lang-label">Language</dt><dd id="nf-lang-name">English</dd></div>
+            <div>
+              <dt id="nf-status-label">Status</dt>
+              <dd class="nf-deleted" id="nf-deleted">DELETED</dd>
+            </div>
+          </dl>
+          <div class="nf-head">
+            <div>
+              <p class="nf-file">EVA ARCHIVE // CASE FILE 404</p>
+              <p class="nf-code">404</p>
+              <div class="nf-rule" aria-hidden="true"></div>
+            </div>
+            <img
+              class="nf-stamp"
+              id="nf-stamp"
+              src="/assets/images/stamp-not-found.webp"
+              alt="抹消 NOT FOUND"
+              width="1400"
+              height="620"
+            />
+          </div>
+          <h1 id="nf-title">This file does not exist, or has been removed</h1>
+          <div class="nf-record">
+            <div class="nf-row">
+              <span class="nf-label" id="nf-path-label">Failed path</span>
+              <span class="nf-path" id="nf-path"></span>
+            </div>
+            <div class="nf-row">
+              <span class="nf-label" id="nf-result-label">Result</span>
+              <span class="nf-result" id="nf-result"
+                >MAGI: NO MATCHING RECORD</span
+              >
+            </div>
+            <div class="nf-row">
+              <span class="nf-label" id="nf-note-label">Notes</span>
+              <span
+                class="nf-redacted"
+                id="nf-redacted"
+                role="img"
+                aria-label="Notes redacted"
+              >
+                <i style="width:38%"></i><i style="width:24%"></i><i
+                  style="width:30%"></i>
+              </span>
+            </div>
+          </div>
+          <div class="nf-search">
+            <label class="searchbox">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M20 20l-3.5-3.5"></path>
+              </svg>
+              <input
+                id="nf-search-input"
+                type="search"
+                placeholder="Search Angels, characters, collabs, episodes…"
+                aria-label="Search the whole site"
+                autocomplete="off"
+              />
+            </label>
+            <button id="nf-search-go" type="button">Search</button>
+          </div>
+          <nav class="nf-links" id="nf-nav">
+            <a href="/">Home</a>
+            <a href="/news/">Latest news</a>
+            <a href="/collab/">Collaborations</a>
+          </nav>
+        </div>
+      </section>
+      <section class="nf-rec">
+        <h2 id="nf-rec-title">Latest news</h2>
+        <div class="nf-grid" id="nf-rec-grid"></div>
+      </section>
     </main>
+    <script is:inline define:vars={{ recommendations }}>
+      (function () {
+        var lang = window.__eva404Lang || 'en';
+        /* [title, fileNo, system, languageLabel, languageName, status,
+           deleted, failedPath, resultLabel, result, notes,
+           redactedAria, searchPlaceholder, searchAria, searchButton,
+           home, news, collab, recommendations] */
+        var STRINGS = {
+          en: ['This file does not exist, or has been removed', 'File No.', 'Search system', 'Language', 'English', 'Status', 'DELETED', 'Failed path', 'Result', 'MAGI: NO MATCHING RECORD', 'Notes', 'Notes redacted', 'Search Angels, characters, collabs, episodes…', 'Search the whole site', 'Search', 'Home', 'Latest news', 'Collaborations', 'Latest news'],
+          'zh-Hant': ['這份檔案不存在，或已被移除', '檔案編號 FILE NO.', '檢索系統', '語言', '繁體中文', '狀態 STATUS', '抹消 DELETED', '失效路徑', '檢索結果', 'MAGI：無相符記錄 — NO MATCHING RECORD', '備註', '備註已抹消', '搜尋使徒、人物、聯動、集數…', '搜尋全站內容', '搜尋', '首頁', '最新消息', '聯動記錄', '最新消息推薦'],
+          yue: ['呢份檔案唔存在，或者已經被移除', '檔案編號 FILE NO.', '檢索系統', '語言', '廣東話', '狀態 STATUS', '抹消 DELETED', '失效路徑', '檢索結果', 'MAGI：無相符記錄 — NO MATCHING RECORD', '備註', '備註已抹消', '搜尋使徒、人物、聯動、集數…', '搜尋全站內容', '搜尋', '首頁', '最新消息', '聯動記錄', '最新消息推薦'],
+          'zh-Hans': ['这份档案不存在，或已被移除', '档案编号 FILE NO.', '检索系统', '语言', '简体中文', '状态 STATUS', '抹消 DELETED', '失效路径', '检索结果', 'MAGI：无相符记录 — NO MATCHING RECORD', '备注', '备注已抹消', '搜索使徒、人物、联动、集数…', '搜索全站内容', '搜索', '首页', '最新消息', '联动记录', '最新消息推荐'],
+          ja: ['このファイルは存在しないか、削除されています', 'ファイル番号 FILE NO.', '検索システム', '言語', '日本語', '状態 STATUS', '抹消 DELETED', '無効なパス', '検索結果', 'MAGI：該当記録なし — NO MATCHING RECORD', '備考', '備考は抹消済み', '使徒・人物・コラボ・話数を検索…', 'サイト全体を検索', '検索', 'ホーム', '最新情報', 'コラボ記録', '最新情報'],
+          ko: ['이 파일은 존재하지 않거나 삭제되었습니다', '파일 번호 FILE NO.', '검색 시스템', '언어', '한국어', '상태 STATUS', '抹消 DELETED', '실패한 경로', '검색 결과', 'MAGI: 일치하는 기록 없음 — NO MATCHING RECORD', '비고', '비고 말소됨', '사도, 인물, 콜라보, 화수 검색…', '사이트 전체 검색', '검색', '홈', '최신 소식', '콜라보 기록', '최신 소식'],
+          es: ['Este archivo no existe o ha sido eliminado', 'N.º de archivo', 'Sistema de búsqueda', 'Idioma', 'Español', 'Estado', 'ELIMINADO', 'Ruta no válida', 'Resultado', 'MAGI: SIN REGISTRO COINCIDENTE', 'Notas', 'Notas tachadas', 'Busca Ángeles, personajes, colaboraciones, episodios…', 'Buscar en todo el sitio', 'Buscar', 'Inicio', 'Noticias', 'Colaboraciones', 'Últimas noticias'],
+          fr: ['Ce fichier n’existe pas ou a été supprimé', 'N° de dossier', 'Système de recherche', 'Langue', 'Français', 'Statut', 'SUPPRIMÉ', 'Chemin invalide', 'Résultat', 'MAGI : AUCUN ENREGISTREMENT CORRESPONDANT', 'Notes', 'Notes caviardées', 'Rechercher Anges, personnages, collaborations, épisodes…', 'Rechercher sur tout le site', 'Rechercher', 'Accueil', 'Actualités', 'Collaborations', 'Dernières actualités'],
+        };
+        var s = STRINGS[lang] || STRINGS.en;
+        var prefix = lang === 'en' ? '' : '/' + lang;
+        document.title = '404 — ' + s[0] + ' — EVA ARCHIVE';
+        var set = function (id, text) {
+          var el = document.getElementById(id);
+          if (el) el.textContent = text;
+        };
+        set('nf-title', s[0]);
+        set('nf-file-label', s[1]);
+        set('nf-system-label', s[2]);
+        set('nf-lang-label', s[3]);
+        set('nf-lang-name', s[4]);
+        set('nf-status-label', s[5]);
+        set('nf-deleted', s[6]);
+        set('nf-path-label', s[7]);
+        set('nf-path', location.pathname);
+        set('nf-result-label', s[8]);
+        set('nf-result', s[9]);
+        set('nf-note-label', s[10]);
+        set('nf-rec-title', s[18]);
+        var redacted = document.getElementById('nf-redacted');
+        if (redacted) redacted.setAttribute('aria-label', s[11]);
+        var stamp = document.getElementById('nf-stamp');
+        if (stamp) stamp.alt = '抹消 NOT FOUND — ' + s[6];
+        var input = document.getElementById('nf-search-input');
+        if (input) {
+          input.placeholder = s[12];
+          input.setAttribute('aria-label', s[13]);
+        }
+        set('nf-search-go', s[14]);
+        var links = document.querySelectorAll('#nf-nav a');
+        var targets = [prefix + '/', prefix + '/news/', prefix + '/collab/'];
+        for (var i = 0; i < links.length; i++) {
+          links[i].textContent = s[15 + i];
+          links[i].href = targets[i];
+        }
+        var grid = document.getElementById('nf-rec-grid');
+        if (grid) grid.innerHTML = recommendations[lang] || recommendations.en;
+        /* Breadcrumb: home shell ships none; show Home › 404. The
+           button is wired by the client runtime like other shell
+           buttons. */
+        var crumb = document.getElementById('crumb');
+        if (crumb && !crumb.children.length) {
+          crumb.innerHTML =
+            '<button type="button" data-goto="home"></button>' +
+            '<span class="sep" aria-hidden="true">›</span>' +
+            '<span class="cur" aria-current="page">404</span>';
+          crumb.querySelector('button').textContent = s[15];
+        }
+        /* Dossier search hands the query to the shell search, which
+           owns the sharded index and results panel. */
+        var go = function (event) {
+          if (event) event.stopPropagation();
+          var shell = document.getElementById('search');
+          if (!shell || !input) return;
+          shell.value = input.value;
+          window.scrollTo(0, 0);
+          shell.focus();
+          shell.dispatchEvent(new Event('input', { bubbles: true }));
+        };
+        var button = document.getElementById('nf-search-go');
+        if (button) button.addEventListener('click', go);
+        if (input) {
+          input.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') go(event);
+          });
+        }
+      })();
+    </script>
+    <script>
+      import '../scripts/client';
+    </script>
   </body>
 </html>
