@@ -82,9 +82,31 @@ function checkDates(file, r, { requirePublished }) {
   }
 }
 
-const assetExists = (src) =>
-  /^https?:\/\//.test(String(src)) ||
-  fs.existsSync(path.join(root, 'public', String(src).replace(/^\//, '')));
+/* Image references are either a local asset path (file must
+   exist under public/) or a CDN shard URL. CDN URLs are checked
+   by shape only — host must be one of the sixteen shard
+   codenames, the codename must match the image id's first hex
+   digit, and the path must be a v1 derivative — never by HTTP
+   request, which would slow validation to a crawl. Other
+   absolute URLs are legacy hotlinks and pass unchecked. */
+const CDN_CODENAMES = {
+  0: 'adam', 1: 'lilith', 2: 'sachiel', 3: 'shamshel',
+  4: 'ramiel', 5: 'gaghiel', 6: 'israfel', 7: 'sandalphon',
+  8: 'matarael', 9: 'sahaquiel', a: 'iruel', b: 'leliel',
+  c: 'bardiel', d: 'zeruel', e: 'arael', f: 'armisael',
+};
+const assetExists = (src) => {
+  const s = String(src);
+  const cdn = s.match(
+    /^https:\/\/([a-z]+)\.cdn\.huanxiang\.io\/eva\/v1\/(?:480|1600)\/img-([0-9a-f])[0-9a-f]{31}\.webp$/,
+  );
+  if (cdn) return CDN_CODENAMES[cdn[2]] === cdn[1];
+  if (s.includes('.cdn.huanxiang.io')) return false;
+  return (
+    /^https?:\/\//.test(s) ||
+    fs.existsSync(path.join(root, 'public', s.replace(/^\//, '')))
+  );
+};
 /* Internal discovery provenance (which second-hand lead surfaced
    an item) is editorial bookkeeping, not public data: this repo is
    public, so such fields must never enter a record file. They are

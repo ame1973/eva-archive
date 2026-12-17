@@ -9,6 +9,16 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import cdnImageSizes from '../data/cdn-image-sizes.json';
+
+/* Images served from the CDN shards have no local file to read a
+ * header from; their 1600px derivative dimensions are recorded in
+ * data/cdn-image-sizes.json (keyed by image id) when the image is
+ * ingested. The shard generator carries the same lookup. */
+const CDN_SIZES = cdnImageSizes as unknown as Record<
+  string,
+  [number, number]
+>;
 
 const imageSizeCache = new Map<string, [number, number] | null>();
 
@@ -16,6 +26,14 @@ export function imageSize(src: string): [number, number] | null {
   const cached = imageSizeCache.get(src);
   if (cached !== undefined) return cached;
   let size: [number, number] | null = null;
+  const cdn = src.match(
+    /^https:\/\/[a-z]+\.cdn\.huanxiang\.io\/eva\/v1\/(?:480|1600)\/(img-[0-9a-f]{32})\.webp$/,
+  );
+  if (cdn) {
+    size = CDN_SIZES[cdn[1]] ?? null;
+    imageSizeCache.set(src, size);
+    return size;
+  }
   try {
     const fd = fs.openSync(path.join(process.cwd(), 'public', src), 'r');
     const buf = Buffer.alloc(65536);
