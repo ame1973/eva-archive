@@ -162,11 +162,14 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
        same image is the first gallery image and zoom lives
        in the gallery. The detail cover stays at the top and
        is marked so the lightbox maps it to gallery index 0
-       instead of cycling it twice. */
+       instead of cycling it twice. Covers are never cropped:
+       list cards contain the whole image in a 4/3 frame over a
+       blurred copy of itself (--img), the detail cover keeps
+       its natural ratio under a height cap (base.css). */
     out.push(
       full
         ? `        <figure class="cardimg detailcover"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" data-lb-cover="1" loading="lazy" decoding="async"></figure>`
-        : `        <figure class="cardimg"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
+        : `        <figure class="cardimg" style="--img:url('${esc(src)}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${esc(src)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   }
   let tags = `<span class="newstag"><span data-i18n="${CATKEY[r.category] ?? 'nw.cOfficial'}"></span></span>`;
