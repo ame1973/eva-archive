@@ -66,7 +66,7 @@ const recommendations = Object.fromEntries(
       .nf-record{border:1px solid var(--line);background:rgba(0,0,0,.45);padding:18px 22px;margin-top:18px;position:relative;z-index:1}
       .nf-row{display:flex;align-items:center;gap:22px;padding:7px 0}
       .nf-label{flex:0 0 64px;color:var(--mut);font-size:13px;letter-spacing:.22em;white-space:nowrap}
-      .nf-record .nf-path{color:var(--ink);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:1px;font-style:normal;letter-spacing:.02em;word-break:break-all}
+      .nf-record .nf-path{color:var(--ink);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:3px;text-decoration-skip-ink:none;font-style:normal;letter-spacing:.02em;word-break:break-all}
       .nf-result{color:var(--ink);font-weight:700;letter-spacing:.03em}
       .nf-redacted{flex:1;display:flex;gap:10px;align-items:center}
       .nf-redacted i{display:block;height:14px;background:#232b23}
@@ -77,7 +77,10 @@ const recommendations = Object.fromEntries(
       .nf-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;position:relative;z-index:1}
       .nf-links a{border:1px solid var(--acc-dim);clip-path:var(--cut-sm);background:#000;color:var(--ink);text-decoration:none;padding:8px 16px}
       .nf-links a:hover{border-color:var(--acc);color:var(--acc)}
-      .nf-rec{max-width:760px;margin:0 auto;padding:10px 18px 36px}
+      /* Recommendations use the full site container width (same
+         as .wrap), decoupled from the narrower 760px dossier. */
+      .nf-rec{max-width:1120px;margin:0 auto;padding:10px 20px 36px}
+      @media(min-width:1440px){.nf-rec{max-width:1240px}}
       .nf-rec h2{font-size:19px;color:#eee}
       .nf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
       @media(max-width:720px){
