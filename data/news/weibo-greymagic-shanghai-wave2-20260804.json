@@ -1,121 +1,593 @@
 {
- "id": "weibo-greymagic-shanghai-wave2-20260804",
- "publishedAt": "2026-06-15",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2026-07-04",
-  "end": "2026-08-30"
- },
- "sources": [
-  {
-   "href": "https://m.weibo.cn/detail/5310011258439162",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-06-15"
+  "id": "weibo-greymagic-shanghai-wave2-20260804",
+  "publishedAt": "2026-06-15",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2026-07-04",
+    "end": "2026-08-30"
   },
-  {
-   "href": "https://m.weibo.cn/detail/5310373638440902",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-06-16"
+  "sources": [
+    {
+      "href": "https://m.weibo.cn/detail/5310011258439162",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-06-15"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5310373638440902",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-06-16"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5310736026304724",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-06-17"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5311249408853968",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-06-18"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5319177904589508",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-07-10"
+    },
+    {
+      "href": "https://weibo.com/3173412402/RbRxmD4PI",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-08-04"
+    }
+  ],
+  "category": "food",
+  "regions": [
+    "cn"
+  ],
+  "search": "灰魔法 GreyMagic EVANGELION 英式下午茶 上海高島屋 第二彈 yurushito 24K金 巧克力 預約 中國|cat.news",
+  "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-73304d8356c609a783f85af4efcda72a.webp",
+  "link": "https://weibo.com/3173412402/RbRxmD4PI",
+  "source": "微博 @新世纪福音战士_中国",
+  "i18n": {
+    "date": [
+      "2026 年 6 月 15 日",
+      "2026 年 6 月 15 日",
+      "2026 年 6 月 15 日",
+      "15 Jun 2026",
+      "2026年6月15日",
+      "2026년 6월 15일",
+      "15 jun 2026",
+      "15 juin 2026"
+    ],
+    "t": [
+      "EVANGELION × 灰魔法英式下午茶上海高島屋（第二彈）",
+      "EVANGELION × 灰魔法英式下午茶上海高島屋（第二彈）",
+      "EVANGELION × 灰魔法英式下午茶上海高岛屋（第二弹）",
+      "EVANGELION × GreyMagic English afternoon tea, Shanghai Takashimaya (wave two)",
+      "EVANGELION×灰魔法 英国式アフタヌーンティー上海高島屋（第2弾）",
+      "EVANGELION × 그레이매직 영국식 애프터눈티 상하이 다카시마야 (2탄)",
+      "Té inglés EVANGELION × GreyMagic en Shanghai Takashimaya (segunda oleada)",
+      "Thé anglais EVANGELION × GreyMagic à Shanghai Takashimaya (deuxième vague)"
+    ],
+    "short": [
+      "灰魔法 EVA 英式下午茶 2026 年 7 月 4 日至 8 月 30 日上海高島屋舉行，第二彈 8 月 8 日開啟，零與明日香套餐、周邊及 8 月 9 日 yurushito 合影登場。",
+      "灰魔法 EVA 英式下午茶 2026 年 7 月 4 日至 8 月 30 日上海高島屋舉行，第二彈 8 月 8 日開啟，零與明日香套餐、周邊及 8 月 9 日 yurushito 合影登場。",
+      "灰魔法 EVA 英式下午茶 2026 年 7 月 4 日至 8 月 30 日上海高岛屋举行，第二弹 8 月 8 日开启，零与明日香套餐、周边及 8 月 9 日 yurushito 合影登场。",
+      "GreyMagic's EVA English afternoon tea ran 4 July–30 August 2026 at Shanghai Takashimaya; wave two opened 8 August with Rei/Asuka sets, goods and a 9 August yurushito photo event.",
+      "灰魔法EVA英国式アフタヌーンティーは2026年7月4日〜8月30日に上海高島屋で開催。第2弾は8月8日開始、レイとアスカのセット、グッズ、8月9日yurushito撮影会。",
+      "그레이매직 EVA 영국식 애프터눈티는 2026년 7월 4일–8월 30일 상하이 다카시마야에서 열렸다. 2탄은 8월 8일 시작, 레이·아스카 세트와 굿즈, 8월 9일 yurushito 촬영회.",
+      "El té inglés EVA de GreyMagic funcionó del 4 de julio al 30 de agosto de 2026 en Shanghai Takashimaya; la segunda oleada abrió el 8 de agosto con sets de Rei/Asuka, productos y fotos con yurushito el 9 de agosto.",
+      "Le thé anglais EVA de GreyMagic a eu lieu du 4 juillet au 30 août 2026 à Shanghai Takashimaya ; deuxième vague dès le 8 août avec sets Rei/Asuka, produits et photos yurushito le 9 août."
+    ],
+    "full": [
+      "<h4>概要</h4><p>灰魔法 GreyMagic 主辦、SCLA 新創華授權的「EVANGELION 英式下午茶主題餐廳」2026 年 7 月 4 日至 8 月 30 日在上海高島屋百貨舉行，4F 主題下午茶室、1F 限定周邊販售區。公布節奏：6 月 15 日預告、16 日主角團立繪、17 日 Q 版立繪、18 日完整公告、7 月 10 日影片導覽、8 月 4 日第二彈公布；第二彈 8 月 8 日開啟至 8 月 30 日。</p><h4>詳情</h4><p>菜單（人民幣）：真嗣與薰下午茶 Full Set ¥328、甜品 Set ¥228（附英式手帕盲袋，Full 2 份、甜品 1 份；Full 含初號機&13 號機慕斯杯、NERV 基地法式甜品、第四使徒馬卡龍、司康配橙醬奶油、第八使徒草莓塔、編號小漢堡、火腿芝士可頌，茶三選一伯爵/錫蘭紅茶或薄荷綠茶）；零海洋茶飲 ¥48、明日香莓果舒芙蕾 ¥78、真理童謠茶飲 ¥48、Penpen 特調 ¥38、Penpen 溫泉時光 ¥48、NERV 基地法式甜品 ¥42、yurushito 阿芙加朵 ¥38；機體特調 ¥38/款（初號機、2、零、8、13 號機，每日隨機供應 1 款）、使徒瑪奇朵 ¥35/款（第四、五、八、十使徒）；法芙娜 BONBON 巧克力禮盒 ¥298 限量 300 盒，每盒隨機附亞克力典藏卡盲袋 1 張。第二彈：零椰香芝士蛋糕套餐 ¥99（蛋糕+海洋茶飲）、明日香莓果奶霜舒芙蕾套餐 ¥108（舒芙蕾+日出特調），套餐附角色亞克力打卡棒；單品零蛋糕與明日香日出特調亦有售，價格公布未列。周邊 1F：燙金方徽章盲袋 ¥28、英式絲巾 ¥49/¥79、彩窗屏風立牌 ¥68、浮雕金屬冰箱貼 ¥58、高透亞克力立牌 ¥65、光柵卡盲袋 ¥22、餐廳場景立牌 ¥78、滑鼠墊 ¥68、拍立得投影卡 ¥20、A4 文件夾 ¥18、和紙徽章 ¥26、皮質杯墊 ¥28、T 恤黑/白 ¥108、景深亞克力磚 ¥68、Q 版旋轉茶杯立牌 ¥58、Q 版茶杯亞克力夾 ¥18、瓷盤 ¥98、長柄傘 ¥128、杜邦托特包 ¥78、yurushito 擦手巾 ¥68/托特包 ¥88/濃縮咖啡杯 ¥58/皮革門禁卡套（監修中，價格未列）、24K 金徽章盲袋 ¥88、24K 金杯碟零/明日香款（預約加購，價格未列）；第二彈周邊彩窗筆記本、下午茶時光書籤、棉花娃娃價格未列。滿贈：4F 實付滿 ¥188 贈餐墊盲袋、滿 ¥388 加贈典藏卡盲袋 2 張+Penpen 特調、滿 ¥688 加贈拿鐵風桌牌盲袋；1F 滿 ¥88 贈購物袋、¥188 加餐墊、¥388 加典藏卡 2 張+Penpen 特調、¥688 加桌牌；按單筆實付、不可跨單累計，數量有限。預約：7 月 4 至 10 日茶室預約制，6 月 26 日 10:00 起經 GreyMagic 灰魔法小程式預約，每用戶同時 1 個有效訂單、每次上限 4 人、預約金 ¥30/人（入場核銷後單筆全額抵扣）；預約者可加購 24K 金杯碟與巧克力禮盒，每單每款限 1；場次前可取消退款，T+3 工作日原路退回，加購品須場次開始後 45 分鐘內核銷領取，逾期自動取消退款。1F 周邊區免預約，商品或設限購以現場公告為準。</p><h4>相關資訊</h4><p>yurushito 合影活動 2026 年 8 月 9 日兩場 13:30–14:00、15:30–16:00，地點高島屋 1F 東南門入口內：當日 10:00–16:00 於 4F 茶室或 1F 周邊區單筆實付滿 ¥288 可換合影名額 1 次（每人限 1 次、單人或雙人、不可多單疊加），每場限 50 組先到先得，第一場派完才派第二場；須有序排隊、不可觸碰拉拽 yurushito。餐品最終圖案以實物為準。</p>",
+      "<h4>概要</h4><p>灰魔法 GreyMagic 主辦「EVANGELION 英式下午茶主題餐廳」2026 年 7 月 4 日至 8 月 30 日喺上海高島屋舉行，4F 茶室、1F 周邊區。第二彈 8 月 8 日開啟至 8 月 30 日；公布節奏 6 月 15 日預告、16 日立繪、17 日 Q 版、18 日完整公告、7 月 10 日影片、8 月 4 日第二彈。</p><h4>詳情</h4><p>菜單人民幣：Full Set ¥328、甜品 Set ¥228（附手帕盲袋）；零茶飲 ¥48、明日香舒芙蕾 ¥78、真理茶飲 ¥48、Penpen 特調 ¥38、機體特調 ¥38（每日隨機 1 款）、使徒瑪奇朵 ¥35、巧克力禮盒 ¥298 限 300 盒。第二彈零蛋糕套餐 ¥99、明日香舒芙蕾套餐 ¥108，附打卡棒。周邊價格 ¥18–¥128（徽章、立牌、絲巾、T 恤、傘、托特包、24K 金徽章 ¥88 等，詳見圖集清單）；第二彈筆記本、書籤、棉花娃娃價格未列。滿贈 4F ¥188/388/688、1F ¥88/188/388/688 分級贈餐墊、典藏卡、Penpen 特調、桌牌、購物袋。預約：7 月 4–10 日茶室預約制，6 月 26 日 10:00 小程式預約，上限 4 人、預約金 ¥30/人可抵扣，可取消 T+3 退款；1F 免預約。</p><h4>相關資訊</h4><p>yurushito 合影 8 月 9 日 13:30–14:00、15:30–16:00 喺 1F 東南門入口，當日單筆滿 ¥288 換名額 1 次，每場 50 組先到先得。</p>",
+      "<h4>概要</h4><p>灰魔法 GreyMagic 主办「EVANGELION 英式下午茶主题餐厅」2026 年 7 月 4 日至 8 月 30 日在上海高岛屋举行，4F 茶室、1F 周边区。第二弹 8 月 8 日开启至 8 月 30 日；公布节奏 6 月 15 日预告、16 日立绘、17 日 Q 版、18 日完整公告、7 月 10 日影片、8 月 4 日第二弹。</p><h4>详情</h4><p>菜单人民币：Full Set ¥328、甜品 Set ¥228（附手帕盲袋）；零茶饮 ¥48、明日香舒芙蕾 ¥78、真理茶饮 ¥48、Penpen 特调 ¥38、机体特调 ¥38（每日随机 1 款）、使徒玛奇朵 ¥35、巧克力礼盒 ¥298 限 300 盒。第二弹零蛋糕套餐 ¥99、明日香舒芙蕾套餐 ¥108，附打卡棒。周边价格 ¥18–¥128（徽章、立牌、丝巾、T 恤、伞、托特包、24K 金徽章 ¥88 等，详见图集清单）；第二弹笔记本、书签、棉花娃娃价格未列。满赠 4F ¥188/388/688、1F ¥88/188/388/688 分级赠餐垫、典藏卡、Penpen 特调、桌牌、购物袋。预约：7 月 4–10 日茶室预约制，6 月 26 日 10:00 小程序预约，上限 4 人、预约金 ¥30/人可抵扣，可取消 T+3 退款；1F 免预约。</p><h4>相关资讯</h4><p>yurushito 合影 8 月 9 日 13:30–14:00、15:30–16:00 在 1F 东南门入口，当日单笔满 ¥288 换名额 1 次，每场 50 组先到先得。</p>",
+      "<h4>Overview</h4><p>GreyMagic's EVANGELION English afternoon-tea restaurant ran 4 July–30 August 2026 at Shanghai Takashimaya, tearoom on 4F and limited goods on 1F, licensed by SCLA. Announcements: teaser 15 June, key art 16 June, chibi art 17 June, full details 18 June, video tour 10 July, wave two announced 4 August and running 8–30 August.</p><h4>Details</h4><p>Menu (RMB): Shinji & Kaworu Full Set ¥328, Dessert Set ¥228, both with handkerchief blind bags; Rei ocean tea ¥48, Asuka berry soufflé ¥78, Mari nursery-rhyme tea ¥48, Penpen special ¥38, Eva-unit drinks ¥38 (one random design served daily), Angel macchiatos ¥35, Valrhona BONBON chocolate box ¥298 limited to 300 with a random acrylic card. Wave two: Rei coconut cheesecake set ¥99 and Asuka berry-cream soufflé set ¥108, each with an acrylic photo stick. Goods ranged ¥18–¥128 (badges, stands, scarves, T-shirts, umbrella, totes, 24K gold badge ¥88 and more; full price lists in the gallery); wave-two notebook, bookmarks and cotton dolls had no listed prices. Spend gifts: 4F at ¥188/388/688 and 1F at ¥88/188/388/688 for placemats, collector cards, Penpen drink, table signs and a shopping bag, per single receipt. Reservations: tearoom reservation-only 4–10 July, booking from 10:00 on 26 June via the GreyMagic mini-program, max 4 people, ¥30 per person deposit deductible on entry, cancellable with T+3 working-day refunds; 1F needed no reservation.</p><h4>Related information</h4><p>yurushito photo sessions ran 9 August 2026, 13:30–14:00 and 15:30–16:00 inside the 1F south-east entrance: one photo slot per person for a single ¥288+ receipt that day, 50 groups per session, first come first served.</p>",
+      "<h4>概要</h4><p>灰魔法GreyMagic主催「EVANGELION英国式アフタヌーンティー主題レストラン」が2026年7月4日〜8月30日に上海高島屋で開催された。4Fティールーム、1F限定グッズ。発表は6月15日予告、16日描き下ろし、17日Q版、18日詳細、7月10日動画、8月4日第2弾発表で、第2弾は8月8日〜30日。</p><h4>詳細</h4><p>メニュー（人民元）：Full Set ¥328、デザートSet ¥228（ハンカチ盲袋付き）、レイの海洋茶 ¥48、アスカのベリースフレ ¥78、マリの童謡茶 ¥48、Penpen特調 ¥38、機体特調 ¥38（毎日ランダム1種）、使徒マキアート ¥35、ヴァローナBONBONチョコ ¥298・300箱限定。第2弾はレイのココナッツチーズケーキセット ¥99、アスカのベリークリームスフレセット ¥108、アクリルフォトスティック付き。グッズは¥18〜¥128（バッジ、スタンド、スカーフ、Tシャツ、傘、トート、24K金バッジ¥88など、価格表はギャラリー参照）。購入特典は4F ¥188/388/688、1F ¥88/188/388/688。予約は7月4〜10日のティールーム予約制、6月26日10:00からミニプログラム、最大4名、予約金¥30/名は入場時に充当、キャンセルはT+3営業日返金。1Fは予約不要。</p><h4>関連情報</h4><p>yurushito撮影会は2026年8月9日13:30–14:00と15:30–16:00、1F南東入口内。当日単一レシート¥288以上で1回、各回50組先着。</p>",
+      "<h4>개요</h4><p>그레이매직 GreyMagic의 EVANGELION 영국식 애프터눈티 레스토랑이 2026년 7월 4일–8월 30일 상하이 다카시마야에서 열렸다. 4F 티룸, 1F 한정 굿즈. 발표는 6월 15일 예고, 16일 일러스트, 17일 Q판, 18일 상세, 7월 10일 영상, 8월 4일 2탄 발표, 2탄은 8월 8–30일.</p><h4>상세</h4><p>메뉴(위안): Full Set ¥328, 디저트 Set ¥228(손수건 블라인드백 포함), 레이 해양차 ¥48, 아스카 베리 수플레 ¥78, 마리 동요차 ¥48, Penpen 특조 ¥38, 기체 특조 ¥38(매일 랜덤 1종), 사도 마키아토 ¥35, 발로나 BONBON 초콜릿 ¥298·300박스 한정. 2탄 레이 코코넛 치즈케이크 세트 ¥99, 아스카 베리크림 수플레 세트 ¥108, 아크릴 포토스틱 포함. 굿즈 ¥18–¥128(배지, 스탠드, 스카프, 티셔츠, 우산, 토트, 24K 금 배지 ¥88 등). 구매 특전 4F ¥188/388/688, 1F ¥88/188/388/688. 예약은 7월 4–10일 티룸 예약제, 6월 26일 10:00 미니프로그램, 최대 4명, 예약금 ¥30/명 차감 가능, 취소 시 T+3 영업일 환불. 1F는 예약 불필요.</p><h4>관련 정보</h4><p>yurushito 촬영회는 2026년 8월 9일 13:30–14:00, 15:30–16:00, 1F 남동 입구 안. 당일 단일 영수증 ¥288 이상 시 1회, 회당 50조 선착순.</p>",
+      "<h4>Resumen</h4><p>El restaurante temático de té inglés EVANGELION de GreyMagic funcionó del 4 de julio al 30 de agosto de 2026 en Shanghai Takashimaya, salón en 4F y productos en 1F. Anuncios: 15, 16, 17 y 18 de junio, vídeo el 10 de julio y segunda oleada anunciada el 4 de agosto para el 8–30 de agosto.</p><h4>Detalles</h4><p>Menú (RMB): Full Set ¥328, Dessert Set ¥228 con pañuelos sorpresa; té de Rei ¥48, suflé de Asuka ¥78, té de Mari ¥48, especial Penpen ¥38, bebidas Eva ¥38 (un diseño aleatorio al día), macchiatos de Ángeles ¥35, caja de chocolate Valrhona ¥298 limitada a 300. Segunda oleada: set de tarta de queso y coco de Rei ¥99 y set de suflé de Asuka ¥108 con palo acrílico para fotos. Productos de ¥18 a ¥128; regalos por gasto en 4F ¥188/388/688 y 1F ¥88/188/388/688. Reservas del salón del 4 al 10 de julio desde el 26 de junio a las 10:00 por miniprograma, máximo 4 personas, depósito ¥30 deducible y reembolso T+3; 1F sin reserva.</p><h4>Información relacionada</h4><p>Fotos con yurushito el 9 de agosto de 2026, 13:30–14:00 y 15:30–16:00 en la entrada sureste de 1F: una sesión por recibo único de ¥288+, 50 grupos por sesión.</p>",
+      "<h4>Aperçu</h4><p>Le restaurant de thé anglais EVANGELION de GreyMagic a eu lieu du 4 juillet au 30 août 2026 à Shanghai Takashimaya, salon au 4F et produits au 1F. Annonces les 15, 16, 17 et 18 juin, vidéo le 10 juillet, deuxième vague annoncée le 4 août pour les 8–30 août.</p><h4>Détails</h4><p>Menu (RMB) : Full Set ¥328, Dessert Set ¥228 avec mouchoirs surprises ; thé de Rei ¥48, soufflé d'Asuka ¥78, thé de Mari ¥48, spécial Penpen ¥38, boissons Eva ¥38 (un modèle aléatoire par jour), macchiatos Anges ¥35, coffret chocolat Valrhona ¥298 limité à 300. Deuxième vague : set cheesecake coco de Rei ¥99 et set soufflé d'Asuka ¥108 avec bâton photo acrylique. Produits de ¥18 à ¥128 ; cadeaux d'achat 4F ¥188/388/688 et 1F ¥88/188/388/688. Réservations du salon du 4 au 10 juillet dès le 26 juin 10 h via mini-programme, 4 personnes max, acompte ¥30 déductible, remboursement T+3 ; 1F sans réservation.</p><h4>Informations associées</h4><p>Photos avec yurushito le 9 août 2026, 13 h 30–14 h et 15 h 30–16 h à l'entrée sud-est du 1F : une séance par reçu unique de ¥288+, 50 groupes par séance.</p>"
+    ],
+    "d": [
+      "灰魔法 EVA 英式下午茶 2026 年 7 月 4 日至 8 月 30 日上海高島屋舉行，第二彈 8 月 8 日開啟，零與明日香套餐、周邊及 8 月 9 日 yurushito 合影登場。",
+      "灰魔法 EVA 英式下午茶 2026 年 7 月 4 日至 8 月 30 日上海高島屋舉行，第二彈 8 月 8 日開啟，零與明日香套餐、周邊及 8 月 9 日 yurushito 合影登場。",
+      "灰魔法 EVA 英式下午茶 2026 年 7 月 4 日至 8 月 30 日上海高岛屋举行，第二弹 8 月 8 日开启，零与明日香套餐、周边及 8 月 9 日 yurushito 合影登场。",
+      "GreyMagic's EVA English afternoon tea ran 4 July–30 August 2026 at Shanghai Takashimaya; wave two opened 8 August with Rei/Asuka sets, goods and a 9 August yurushito photo event.",
+      "灰魔法EVA英国式アフタヌーンティーは2026年7月4日〜8月30日に上海高島屋で開催。第2弾は8月8日開始、レイとアスカのセット、グッズ、8月9日yurushito撮影会。",
+      "그레이매직 EVA 영국식 애프터눈티는 2026년 7월 4일–8월 30일 상하이 다카시마야에서 열렸다. 2탄은 8월 8일 시작, 레이·아스카 세트와 굿즈, 8월 9일 yurushito 촬영회.",
+      "El té inglés EVA de GreyMagic funcionó del 4 de julio al 30 de agosto de 2026 en Shanghai Takashimaya; la segunda oleada abrió el 8 de agosto con sets de Rei/Asuka, productos y fotos con yurushito el 9 de agosto.",
+      "Le thé anglais EVA de GreyMagic a eu lieu du 4 juillet au 30 août 2026 à Shanghai Takashimaya ; deuxième vague dès le 8 août avec sets Rei/Asuka, produits et photos yurushito le 9 août."
+    ],
+    "p1": [
+      "檔期：2026 年 7 月 4 日至 8 月 30 日，上海高島屋",
+      "檔期：2026 年 7 月 4 日至 8 月 30 日，上海高島屋",
+      "档期：2026 年 7 月 4 日至 8 月 30 日，上海高岛屋",
+      "Run: 4 July–30 August 2026, Shanghai Takashimaya",
+      "期間：2026年7月4日〜8月30日、上海高島屋",
+      "기간: 2026년 7월 4일–8월 30일, 상하이 다카시마야",
+      "Fechas: 4 de julio–30 de agosto de 2026, Shanghai Takashimaya",
+      "Dates : 4 juillet–30 août 2026, Shanghai Takashimaya"
+    ],
+    "p2": [
+      "第二彈：8 月 8 日起；yurushito 合影 8 月 9 日",
+      "第二彈：8 月 8 日起；yurushito 合影 8 月 9 日",
+      "第二弹：8 月 8 日起；yurushito 合影 8 月 9 日",
+      "Wave two from 8 Aug; yurushito photos 9 Aug",
+      "第2弾：8月8日より；yurushito撮影8月9日",
+      "2탄: 8월 8일부터; yurushito 촬영 8월 9일",
+      "Segunda oleada desde el 8 de agosto; fotos yurushito el 9",
+      "Deuxième vague dès le 8 août ; photos yurushito le 9"
+    ],
+    "gal1": [
+      "英式下午茶主題立繪：零",
+      "英式下午茶主題立繪：零",
+      "英式下午茶主题立繪：零",
+      "English afternoon-tea key art: Rei",
+      "英国式アフタヌーンティー描き下ろし：Rei",
+      "영국식 애프터눈티 일러스트: Rei",
+      "Arte del té inglés: Rei",
+      "Illustration thé anglais : Rei"
+    ],
+    "gal2": [
+      "英式下午茶主題立繪：明日香",
+      "英式下午茶主題立繪：明日香",
+      "英式下午茶主题立繪：明日香",
+      "English afternoon-tea key art: Asuka",
+      "英国式アフタヌーンティー描き下ろし：Asuka",
+      "영국식 애프터눈티 일러스트: Asuka",
+      "Arte del té inglés: Asuka",
+      "Illustration thé anglais : Asuka"
+    ],
+    "gal3": [
+      "英式下午茶主題立繪：薰",
+      "英式下午茶主題立繪：薰",
+      "英式下午茶主题立繪：薰",
+      "English afternoon-tea key art: Kaworu",
+      "英国式アフタヌーンティー描き下ろし：Kaworu",
+      "영국식 애프터눈티 일러스트: Kaworu",
+      "Arte del té inglés: Kaworu",
+      "Illustration thé anglais : Kaworu"
+    ],
+    "gal4": [
+      "英式下午茶主題立繪：真理",
+      "英式下午茶主題立繪：真理",
+      "英式下午茶主题立繪：真理",
+      "English afternoon-tea key art: Mari",
+      "英国式アフタヌーンティー描き下ろし：Mari",
+      "영국식 애프터눈티 일러스트: Mari",
+      "Arte del té inglés: Mari",
+      "Illustration thé anglais : Mari"
+    ],
+    "gal5": [
+      "英式下午茶主題立繪：Penpen",
+      "英式下午茶主題立繪：Penpen",
+      "英式下午茶主题立繪：Penpen",
+      "English afternoon-tea key art: Penpen",
+      "英国式アフタヌーンティー描き下ろし：Penpen",
+      "영국식 애프터눈티 일러스트: Penpen",
+      "Arte del té inglés: Penpen",
+      "Illustration thé anglais : Penpen"
+    ],
+    "gal6": [
+      "英式下午茶 Q 版立繪：真嗣與茶杯",
+      "英式下午茶 Q 版立繪：真嗣與茶杯",
+      "英式下午茶 Q 版立繪：真嗣與茶杯",
+      "Chibi afternoon-tea art: Shinji with teacup",
+      "Q版アフタヌーンティー描き下ろし：Shinjiとティーカップ",
+      "Q판 애프터눈티 일러스트: Shinji와 찻잔",
+      "Arte chibi del té: Shinji con taza",
+      "Illustration chibi du thé : Shinji et tasse"
+    ],
+    "gal7": [
+      "英式下午茶 Q 版立繪：零與茶杯",
+      "英式下午茶 Q 版立繪：零與茶杯",
+      "英式下午茶 Q 版立繪：零與茶杯",
+      "Chibi afternoon-tea art: Rei with teacup",
+      "Q版アフタヌーンティー描き下ろし：Reiとティーカップ",
+      "Q판 애프터눈티 일러스트: Rei와 찻잔",
+      "Arte chibi del té: Rei con taza",
+      "Illustration chibi du thé : Rei et tasse"
+    ],
+    "gal8": [
+      "英式下午茶 Q 版立繪：明日香與茶杯",
+      "英式下午茶 Q 版立繪：明日香與茶杯",
+      "英式下午茶 Q 版立繪：明日香與茶杯",
+      "Chibi afternoon-tea art: Asuka with teacup",
+      "Q版アフタヌーンティー描き下ろし：Asukaとティーカップ",
+      "Q판 애프터눈티 일러스트: Asuka와 찻잔",
+      "Arte chibi del té: Asuka con taza",
+      "Illustration chibi du thé : Asuka et tasse"
+    ],
+    "gal9": [
+      "英式下午茶 Q 版立繪：薰與茶杯",
+      "英式下午茶 Q 版立繪：薰與茶杯",
+      "英式下午茶 Q 版立繪：薰與茶杯",
+      "Chibi afternoon-tea art: Kaworu with teacup",
+      "Q版アフタヌーンティー描き下ろし：Kaworuとティーカップ",
+      "Q판 애프터눈티 일러스트: Kaworu와 찻잔",
+      "Arte chibi del té: Kaworu con taza",
+      "Illustration chibi du thé : Kaworu et tasse"
+    ],
+    "gal10": [
+      "英式下午茶 Q 版立繪：真理與茶杯",
+      "英式下午茶 Q 版立繪：真理與茶杯",
+      "英式下午茶 Q 版立繪：真理與茶杯",
+      "Chibi afternoon-tea art: Mari with teacup",
+      "Q版アフタヌーンティー描き下ろし：Mariとティーカップ",
+      "Q판 애프터눈티 일러스트: Mari와 찻잔",
+      "Arte chibi del té: Mari con taza",
+      "Illustration chibi du thé : Mari et tasse"
+    ],
+    "gal11": [
+      "英式下午茶 Q 版立繪：Penpen與茶杯",
+      "英式下午茶 Q 版立繪：Penpen與茶杯",
+      "英式下午茶 Q 版立繪：Penpen與茶杯",
+      "Chibi afternoon-tea art: Penpen with teacup",
+      "Q版アフタヌーンティー描き下ろし：Penpenとティーカップ",
+      "Q판 애프터눈티 일러스트: Penpen와 찻잔",
+      "Arte chibi del té: Penpen con taza",
+      "Illustration chibi du thé : Penpen et tasse"
+    ],
+    "gal12": [
+      "上海高島屋英式下午茶主題餐廳主視覺與檔期",
+      "上海高島屋英式下午茶主題餐廳主視覺與檔期",
+      "上海高岛屋英式下午茶主题餐厅主視覺與檔期",
+      "Shanghai Takashimaya afternoon-tea restaurant key visual and dates",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal13": [
+      "真嗣與薰下午茶套餐 Full Set 內容圖",
+      "真嗣與薰下午茶套餐 Full Set 內容圖",
+      "真嗣與薰下午茶套餐 Full Set 内容图",
+      "Shinji and Kaworu afternoon-tea Full Set contents",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal14": [
+      "主角團特別菜單與價格圖",
+      "主角團特別菜單與價格圖",
+      "主角團特別菜单與价格图",
+      "Main-cast special menu and prices",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal15": [
+      "主題創意餐品與巧克力禮盒價格圖",
+      "主題創意餐品與巧克力禮盒價格圖",
+      "主题创意餐品與巧克力禮盒价格图",
+      "Themed creative dishes and chocolate gift box prices",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal16": [
+      "主題限定調飲與使徒瑪奇朵價格圖",
+      "主題限定調飲與使徒瑪奇朵價格圖",
+      "主题限定調飲與使徒瑪奇朵价格图",
+      "Limited themed drinks and Angel macchiato prices",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal17": [
+      "4F 餐飲滿贈特典門檻圖",
+      "4F 餐飲滿贈特典門檻圖",
+      "4F 餐飲满赠特典门檻图",
+      "4F dining spend-gift thresholds",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal18": [
+      "主題立繪周邊清單一與價格",
+      "主題立繪周邊清單一與價格",
+      "主题立繪周边清单一與价格",
+      "Themed goods list 1 with prices",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal19": [
+      "主題立繪周邊清單二與價格",
+      "主題立繪周邊清單二與價格",
+      "主题立繪周边清单二與价格",
+      "Themed goods list 2 with prices",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal20": [
+      "主題立繪周邊清單三與價格",
+      "主題立繪周邊清單三與價格",
+      "主题立繪周边清单三與价格",
+      "Themed goods list 3 with prices",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal21": [
+      "24K 金限量徽章盲袋圖",
+      "24K 金限量徽章盲袋圖",
+      "24K 金限量徽章盲袋图",
+      "24K gold limited badge blind bag",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal22": [
+      "24K 金限量杯碟零款圖",
+      "24K 金限量杯碟零款圖",
+      "24K 金限量杯碟零款图",
+      "24K gold limited cup and saucer, Rei design",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal23": [
+      "24K 金限量杯碟明日香款圖",
+      "24K 金限量杯碟明日香款圖",
+      "24K 金限量杯碟明日香款图",
+      "24K gold limited cup and saucer, Asuka design",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal24": [
+      "主題限定特典清單圖",
+      "主題限定特典清單圖",
+      "主题限定特典清单图",
+      "Limited bonus items list",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal25": [
+      "1F 周邊滿贈特典門檻圖",
+      "1F 周邊滿贈特典門檻圖",
+      "1F 周边满赠特典门檻图",
+      "1F goods spend-gift thresholds",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal26": [
+      "預約常見 Q&A 全文圖",
+      "預約常見 Q&A 全文圖",
+      "预约常见 Q&A 全文图",
+      "Reservation FAQ full text",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal27": [
+      "第二彈商品 8 月初登場預告圖",
+      "第二彈商品 8 月初登場預告圖",
+      "第二弹商品 8 月初登场预告图",
+      "Wave-two goods early-August teaser",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal28": [
+      "第二彈零的椰香芝士蛋糕套餐 ¥99 圖",
+      "第二彈零的椰香芝士蛋糕套餐 ¥99 圖",
+      "第二弹零的椰香芝士蛋糕套餐 ¥99 图",
+      "Wave-two Rei coconut cheesecake set, ¥99",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal29": [
+      "第二彈明日香莓果奶霜舒芙蕾套餐 ¥108 圖",
+      "第二彈明日香莓果奶霜舒芙蕾套餐 ¥108 圖",
+      "第二弹明日香莓果奶霜舒芙蕾套餐 ¥108 图",
+      "Wave-two Asuka berry-cream soufflé set, ¥108",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal30": [
+      "第二彈彩窗筆記本圖",
+      "第二彈彩窗筆記本圖",
+      "第二弹彩窗筆記本图",
+      "Wave-two stained-glass notebook",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal31": [
+      "第二彈下午茶時光書籤圖",
+      "第二彈下午茶時光書籤圖",
+      "第二弹下午茶時光書籤图",
+      "Wave-two afternoon-tea bookmarks",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal32": [
+      "第二彈棉花娃娃圖",
+      "第二彈棉花娃娃圖",
+      "第二弹棉花娃娃图",
+      "Wave-two cotton dolls",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ],
+    "gal33": [
+      "yurushito 合影活動時間地點規則圖",
+      "yurushito 合影活動時間地點規則圖",
+      "yurushito 合影活动時间地点規則图",
+      "yurushito photo event times, place and rules",
+      "EVANGELION Afternoon Tea 上海高島屋 画像",
+      "EVANGELION Afternoon Tea 상하이 다카시마야 이미지",
+      "Imagen del té EVANGELION en Shanghái Takashimaya",
+      "Image du thé EVANGELION à Shanghai Takashimaya"
+    ]
   },
-  {
-   "href": "https://m.weibo.cn/detail/5310736026304724",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-06-17"
+  "related": [
+    "collab:v19"
+  ],
+  "images": [
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-ceae77c3406901e954588e5034405b0b.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-189cdd0b957c0e1edaa9546db114eb24.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c5423a4888b4c36136718bea6347c86c.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-43dfe455c04fe71f7134ea9f0be00443.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-472c25fa253cd254547d62788da65e40.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3d6318de37f70c10d7ec05ab920f3033.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a7de7db4fefa41e06f38320cbc20f764.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d7abfc0257be3e5fb99f791f79de71d9.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-da317081a64077cc5ff17d50ee47b745.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3f831b7086c6dce79233d06dd33f6456.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2d7c7238f6e4cea97274ade110e4ee2e.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-16c472368630f67e0e343f69968fd917.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3b6f1a302209d09dd76d6f663af13f0.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9cb366ecc4015cde4f0e8a565e844061.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7ca81bd1b9ff4a5bb54400d77819221d.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9a7662773a2b6c18b01faa413381884a.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a2dd7f3f4190c73e451637cc6183a2a4.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-602b1bd7963a24b1788f2236b6106119.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f6392785ef3e926a6096065e33cb4df1.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c5962756b0a3beac7ff7ae1497c3379b.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-45a6b5b004e9ee0d35d338ea5b5bb216.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a16344da6da12a14306603ddc69a0915.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a28840e5fbaabb783c480a44459a369e.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e9480d789ab71d9aa1a05e89266945b9.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0dcfff689b6e6bdb232de4e41ba6ade1.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b88ea9ade90514e48c1a72173e7fb673.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6c7254f1ee36cbcd24c26a827e1afdf8.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-252cb48df4ba4622fcaa765dde2a7df3.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1abff74ccbbb33a3a5bb1a48b4646e88.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-405dc1db755e157171d515b578eb948e.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1de88fe1ed3968b53c4a13fcae206724.webp",
+      "altKey": "gal31"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b3d78ab0ae849d77560c7d28ed7ba089.webp",
+      "altKey": "gal32"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4d5c19266b0aa2782a5ebcfbad8f0f73.webp",
+      "altKey": "gal33"
+    }
+  ],
+  "coverage": {
+    "sourceImages": 34,
+    "detailsChecked": true
   },
-  {
-   "href": "https://m.weibo.cn/detail/5311249408853968",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-06-18"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5319177904589508",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-07-10"
-  },
-  {
-   "href": "https://weibo.com/3173412402/RbRxmD4PI",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-08-04"
-  }
- ],
- "category": "food",
- "regions": [
-  "cn"
- ],
- "search": "灰魔法 GreyMagic EVA 英式下午茶 上海高島屋 第二彈 yurushito 中國 微博|cat.news",
- "image": "assets/images/img-252cb48df4.webp",
- "link": "https://weibo.com/3173412402/RbRxmD4PI",
- "source": "微博 @新世纪福音战士_中国",
- "i18n": {
-  "date": [
-   "2026 年 6 月 15 日",
-   "2026 年 6 月 15 日",
-   "2026 年 6 月 15 日",
-   "15 Jun 2026",
-   "2026年6月15日",
-   "2026년 6월 15일",
-   "15 jun 2026",
-   "15 juin 2026"
-  ],
-  "t": [
-   "EVANGELION × 灰魔法下午茶第二彈上海高島屋登場",
-   "EVANGELION × 灰魔法下午茶第二彈上海高島屋登場",
-   "EVANGELION × 灰魔法下午茶第二弹上海高岛屋登场",
-   "EVANGELION × GreyMagic afternoon tea wave two at Shanghai Takashimaya",
-   "EVANGELION×灰魔法アフタヌーンティー第2弾 上海高島屋",
-   "에반게리온 × 그레이매직 애프터눈티 2탄 상하이 다카시마야",
-   "Té de la tarde EVANGELION × GreyMagic oleada dos en Shanghái",
-   "Thé EVANGELION × GreyMagic vague deux à Shanghai"
-  ],
-  "short": [
-   "EVA 英式下午茶主題餐廳第二彈 2026 年 8 月 8 日於上海高島屋開啟，零與明日香限定餐品、第二彈周邊及 8 月 9 日 yurushito 見面會登場，至 8 月 30 日。",
-   "EVA 英式下午茶主題餐廳第二彈 2026 年 8 月 8 日於上海高島屋開啟，零與明日香限定餐品、第二彈周邊及 8 月 9 日 yurushito 見面會登場，至 8 月 30 日。",
-   "EVA 英式下午茶主题餐厅第二弹 2026 年 8 月 8 日于上海高岛屋开启，零与明日香限定餐品、第二弹周边及 8 月 9 日 yurushito 见面会登场，至 8 月 30 日。",
-   "Wave two of China’s first EVA English afternoon-tea restaurant opened 8 Aug 2026 at Shanghai Takashimaya, with Rei and Asuka menu items, wave-two goods and a yurushito meet on 9 August, running to 30 August.",
-   "中国初のEVA英国式アフタヌーンティー第2弾が2026年8月8日に上海高島屋で開始。レイとアスカのメニュー、第2弾グッズ、8月9日yurushito交流会、8月30日まで。",
-   "중국 최초 EVA 영국식 애프터눈티 2탄이 2026년 8월 8일 상하이 다카시마야에서 시작. 레이와 아스카 메뉴, 2탄 굿즈, 8월 9일 yurushito 만남, 8월 30일까지.",
-   "La oleada dos del primer restaurante de té inglés EVA en China abrió el 8 ago 2026 en Shanghai Takashimaya, menú Rei/Asuka, productos y encuentro yurushito el 9 de agosto, hasta el 30.",
-   "La vague deux du premier restaurant de thé anglais EVA en Chine a ouvert le 8 août 2026 à Shanghai Takashimaya, menu Rei/Asuka, produits et rencontre yurushito le 9 août, jusqu’au 30."
-  ],
-  "full": [
-   "<h4>概要</h4><p>EVA 英式下午茶主題餐廳第二彈 2026 年 8 月 8 日於上海高島屋開啟，零與明日香限定餐品、第二彈周邊及 8 月 9 日 yurushito 見面會登場，至 8 月 30 日。</p><h4>詳情</h4><p>4F 主題下午茶室新品：零的椰香芝士蛋糕套餐、明日香的莓果奶霜舒芙蕾套餐、零的椰香芝士蛋糕、明日香的日出特調，套餐附角色亞克力打卡棒。1F 限定周邊有彩窗筆記本、書籤與棉花娃娃。整體檔期 7 月 4 日至 8 月 30 日；</p><h4>相關資訊</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>中國資訊</h4><p>上海站完整公告補充：灰魔法主辦全國首檔 EVA 英式下午茶主題餐廳 2026 年 7 月 4 日至 8 月 30 日登陸上海高島屋，6 月 16 日公開主角團立繪、6 月 17 日 Q 版立繪、6 月 18 日完整公告（菜單、24K 金杯碟與徽章、7 月 4 至 10 日預約制、巧克力禮盒限量 300）；7 月 10 日影片導覽。微博原文：https://weibo.com/3173412402/R4IEcB9jW</p>",
-   "<h4>概要</h4><p>EVA 英式下午茶主題餐廳第二彈 2026 年 8 月 8 日於上海高島屋開啟，零與明日香限定餐品、第二彈周邊及 8 月 9 日 yurushito 見面會登場，至 8 月 30 日。</p><h4>詳情</h4><p>4F 主題下午茶室新品：零的椰香芝士蛋糕套餐、明日香的莓果奶霜舒芙蕾套餐、零的椰香芝士蛋糕、明日香的日出特調，套餐附角色亞克力打卡棒。1F 限定周邊有彩窗筆記本、書籤與棉花娃娃。整體檔期 7 月 4 日至 8 月 30 日；</p><h4>相關資訊</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>中國資訊</h4><p>上海站完整公告補充：灰魔法主辦全國首檔 EVA 英式下午茶主題餐廳 2026 年 7 月 4 日至 8 月 30 日登陸上海高島屋，6 月 16 日公開主角團立繪、6 月 17 日 Q 版立繪、6 月 18 日完整公告（菜單、24K 金杯碟與徽章、7 月 4 至 10 日預約制、巧克力禮盒限量 300）；7 月 10 日影片導覽。微博原文：https://weibo.com/3173412402/R4IEcB9jW</p>",
-   "<h4>概要</h4><p>EVA 英式下午茶主题餐厅第二弹 2026 年 8 月 8 日于上海高岛屋开启，零与明日香限定餐品、第二弹周边及 8 月 9 日 yurushito 见面会登场，至 8 月 30 日。</p><h4>详情</h4><p>4F 主题下午茶室新品：零的椰香芝士蛋糕套餐、明日香的莓果奶霜舒芙蕾套餐、零的椰香芝士蛋糕、明日香的日出特调，套餐附角色亚克力打卡棒。1F 限定周边有彩窗笔记本、书签与棉花娃娃。整体档期 7 月 4 日至 8 月 30 日；</p><h4>相关信息</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>中国信息</h4><p>上海站完整公告补充：灰魔法主办全国首档 EVA 英式下午茶主题餐厅 2026 年 7 月 4 日至 8 月 30 日登陆上海高岛屋，6 月 16 日公开主角团立绘、6 月 17 日 Q 版立绘、6 月 18 日完整公告（菜单、24K 金杯碟与徽章、7 月 4 至 10 日预约制、巧克力礼盒限量 300）；7 月 10 日视频导览。微博原文：https://weibo.com/3173412402/R4IEcB9jW</p>",
-   "<h4>Overview</h4><p>Wave two of China’s first EVA English afternoon-tea restaurant opened 8 Aug 2026 at Shanghai Takashimaya, with Rei and Asuka menu items, wave-two goods and a yurushito meet on 9 August, running to 30 August.</p><h4>Details</h4><p>4F menu: Rei coconut cheesecake set, Asuka berry-cream soufflé set, Rei coconut cheesecake and Asuka sunrise drink, sets with acrylic photo sticks. 1F goods: stained-glass notebook, bookmark and cotton doll. Overall run 4 July–30 August;</p><h4>Information</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>China update</h4><p>Shanghai announcement: GreyMagic’s first EVA English afternoon-tea restaurant ran 4 Jul–30 Aug 2026 at Shanghai Takashimaya; key art 16 June, chibi art 17 June, full menu/details 18 June (24K gold cup set and badge, reservations 4–10 July, chocolate box limited to 300); video tour 10 July. Weibo: https://weibo.com/3173412402/R4IEcB9jW</p>",
-   "<h4>概要</h4><p>中国初のEVA英国式アフタヌーンティー第2弾が2026年8月8日に上海高島屋で開始。レイとアスカのメニュー、第2弾グッズ、8月9日yurushito交流会、8月30日まで。</p><h4>詳細</h4><p>4Fメニュー：レイのココナッツチーズケーキセット、アスカのベリークリームスフレセットなど、セットにアクリル撮影棒。1Fグッズはステンドグラスノート、しおり、ぬいぐるみ。</p><h4>関連情報</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>中国情報</h4><p>上海発表：灰魔法主催のEVA英国式アフタヌーンティーが2026年7月4日〜8月30日に上海高島屋で開催。6月16日キービジュアル、17日ちび絵、18日詳細（24K金カップセットとバッジ、7月4〜10日予約制、チョコボックス300限定）、7月10日動画。微博：https://weibo.com/3173412402/R4IEcB9jW</p>",
-   "<h4>개요</h4><p>중국 최초 EVA 영국식 애프터눈티 2탄이 2026년 8월 8일 상하이 다카시마야에서 시작. 레이와 아스카 메뉴, 2탄 굿즈, 8월 9일 yurushito 만남, 8월 30일까지.</p><h4>상세</h4><p>4F 메뉴: 레이 코코넛 치즈케이크 세트, 아스카 베리 크림 수플레 세트 등, 세트에 아크릴 촬영봉. 1F 굿즈는 스테인드글라스 노트, 책갈피, 솜인형.</p><h4>관련 정보</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>중국 정보</h4><p>상하이 발표: 회마법 주최 EVA 영국식 애프터눈티가 2026년 7월 4일~8월 30일 상하이 다카시마야에서 개최. 6월 16일 키 비주얼, 17일 치비 그림, 18일 상세(24K 금 컵 세트와 배지, 7월 4~10일 예약제, 초콜릿 박스 300 한정), 7월 10일 영상. 웨이보: https://weibo.com/3173412402/R4IEcB9jW</p>",
-   "<h4>Resumen</h4><p>La oleada dos del primer restaurante de té inglés EVA en China abrió el 8 ago 2026 en Shanghai Takashimaya, menú Rei/Asuka, productos y encuentro yurushito el 9 de agosto, hasta el 30.</p><h4>Detalles</h4><p>Menú 4F: set cheesecake de coco de Rei, set soufflé de bayas de Asuka y más, con palitos acrílicos. Productos 1F: cuaderno vitral, marcapáginas y muñeco. Del 4 de julio al 30 de agosto;</p><h4>Información</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>Actualización China</h4><p>Shanghái: té inglés EVA de GreyMagic, 4 jul–30 ago 2026 en Shanghai Takashimaya; arte 16 jun, chibi 17 jun, detalles 18 jun, video 10 jul. Weibo: https://weibo.com/3173412402/R4IEcB9jW</p>",
-   "<h4>Aperçu</h4><p>La vague deux du premier restaurant de thé anglais EVA en Chine a ouvert le 8 août 2026 à Shanghai Takashimaya, menu Rei/Asuka, produits et rencontre yurushito le 9 août, jusqu’au 30.</p><h4>Détails</h4><p>Menu 4F : set cheesecake coco de Rei, set soufflé baies d’Asuka, etc., bâtons acryliques. Produits 1F : carnet vitrail, marque-page, peluche. Du 4 juillet au 30 août ;</p><h4>Informations</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>Infos Chine</h4><p>Shanghai : thé anglais EVA de GreyMagic, 4 juil.–30 août 2026 à Shanghai Takashimaya ; visuels 16–17 juin, détails 18 juin, vidéo 10 juil. Weibo : https://weibo.com/3173412402/R4IEcB9jW</p>"
-  ],
-  "d": [
-   "EVA 英式下午茶主題餐廳第二彈 2026 年 8 月 8 日於上海高島屋開啟，零與明日香限定餐品、第二彈周邊及 8 月 9 日 yurushito 見面會登場，至 8 月 30 日。",
-   "EVA 英式下午茶主題餐廳第二彈 2026 年 8 月 8 日於上海高島屋開啟，零與明日香限定餐品、第二彈周邊及 8 月 9 日 yurushito 見面會登場，至 8 月 30 日。",
-   "EVA 英式下午茶主题餐厅第二弹 2026 年 8 月 8 日于上海高岛屋开启，零与明日香限定餐品、第二弹周边及 8 月 9 日 yurushito 见面会登场，至 8 月 30 日。",
-   "Wave two of China’s first EVA English afternoon-tea restaurant opened 8 Aug 2026 at Shanghai Takashimaya, with Rei and Asuka menu items, wave-two goods and a yurushito meet on 9 August, running to 30 August.",
-   "中国初のEVA英国式アフタヌーンティー第2弾が2026年8月8日に上海高島屋で開始。レイとアスカのメニュー、第2弾グッズ、8月9日yurushito交流会、8月30日まで。",
-   "중국 최초 EVA 영국식 애프터눈티 2탄이 2026년 8월 8일 상하이 다카시마야에서 시작. 레이와 아스카 메뉴, 2탄 굿즈, 8월 9일 yurushito 만남, 8월 30일까지.",
-   "La oleada dos del primer restaurante de té inglés EVA en China abrió el 8 ago 2026 en Shanghai Takashimaya, menú Rei/Asuka, productos y encuentro yurushito el 9 de agosto, hasta el 30.",
-   "La vague deux du premier restaurant de thé anglais EVA en Chine a ouvert le 8 août 2026 à Shanghai Takashimaya, menu Rei/Asuka, produits et rencontre yurushito le 9 août, jusqu’au 30."
-  ],
-  "p1": [
-   "第二彈：2026 年 8 月 8 日起，上海高島屋",
-   "第二彈：2026 年 8 月 8 日起，上海高島屋",
-   "第二弹：2026 年 8 月 8 日起，上海高岛屋",
-   "Wave two from 8 Aug, Shanghai Takashimaya",
-   "第2弾8月8日から上海高島屋",
-   "2탄 8월 8일부터 상하이 다카시마야",
-   "Oleada dos desde 8 ago, Shanghái",
-   "Vague deux dès le 8 août, Shanghai"
-  ],
-  "p2": [
-   "檔期：2026 年 7 月 4 日至 8 月 30 日",
-   "檔期：2026 年 7 月 4 日至 8 月 30 日",
-   "档期：2026 年 7 月 4 日至 8 月 30 日",
-   "4 Jul–30 Aug 2026",
-   "2026年7月4日〜8月30日",
-   "2026년 7월 4일~8월 30일",
-   "4 jul–30 ago 2026",
-   "4 juil.–30 août 2026"
-  ]
- }
+  "updatedAt": "2026-12-18"
 }
