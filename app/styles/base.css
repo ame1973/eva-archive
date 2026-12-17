@@ -790,7 +790,19 @@ img{height:auto}
 @media(max-width:760px){.newsgrid{grid-template-columns:1fr}}
 .newscard{display:flex;flex-direction:column;min-width:0}
 .newscard[hidden]{display:none!important}
-.newscard figure.cardimg img{aspect-ratio:16/8;object-fit:cover;object-position:center 28%;width:100%}
+/* News list-card covers show the whole image, never cropped
+   (posters/products carry text at the edges): fixed 4/3 frame,
+   contain, with a blurred darkened copy of the same image
+   filling the letterbox (no extra download). The detail cover
+   keeps its natural ratio under a height cap instead. */
+.newscard figure.cardimg:not(.detailcover){position:relative;aspect-ratio:4/3;overflow:hidden;background:#111}
+.newscard figure.cardimg:not(.detailcover)::before{content:"";position:absolute;inset:-24px;
+  background-image:var(--img);background-size:cover;background-position:center;
+  filter:blur(22px) brightness(.55) saturate(1.1)}
+.newscard figure.cardimg:not(.detailcover) a.cardimglink{display:block;height:100%;position:relative;z-index:1}
+.newscard figure.cardimg:not(.detailcover) img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;position:relative;z-index:1}
+.newscard figure.detailcover{background:#111}
+.newscard figure.detailcover img{width:100%;height:auto;aspect-ratio:auto;max-height:min(640px,70vh);object-fit:contain}
 .newsgallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 4px}
 @media(max-width:700px){.newsgallery{grid-template-columns:repeat(2,1fr)}}
 .newsgallery figure{margin:0}

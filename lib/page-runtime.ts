@@ -933,7 +933,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
     /* No date caption under the image: the labelled dateline
        below already shows the published date. */
     parts.push(
-      `<figure class="cardimg"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></a></figure>`,
+      `<figure class="cardimg" style="--img:url('${escAttr(item.image)}')"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img src="${escAttr(item.image)}" alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   }
   const tags =
