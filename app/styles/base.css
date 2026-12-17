@@ -649,6 +649,32 @@ html[lang="en"] nav.mainnav .row button{letter-spacing:.02em}
 .scene .imgstrip img{border-bottom:1px solid var(--line)}
 .supcard figure.cardimg img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 22%}
 
+/* Collab / impact card images are never cropped: natural ratio
+   under a height cap, centred on a dark ground when capped.
+   List cards carry at most two images (.cardimgs, equal-height
+   row when two, "+N" badge for the rest); detail pages show
+   the first image full-width (.detailfirst) and the remainder
+   in a natural-ratio grid (.detailimgs). Impact cards hold at
+   most one strip image, so the same treatment applies to
+   their .imgstrip directly. */
+.cardimgs{margin-top:14px}
+.cardimgs figure{position:relative;display:flex;justify-content:center;background:#111;border:1px solid var(--line);overflow:hidden}
+.cardimgs img{width:auto;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0}
+.cardimgs.two{display:flex;gap:8px}
+.cardimgs.two figure{flex:1 1 0;min-width:0;align-items:flex-start}
+.cardimgs.two img{max-height:340px}
+.imgmore{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.78);color:#fff;
+  font-family:var(--mono);font-size:12px;font-weight:700;padding:3px 9px;border:1px solid var(--acc);z-index:2}
+.detailfirst{margin-top:14px;display:flex;justify-content:center;background:#111;border:1px solid var(--line)}
+.detailfirst img{width:auto;max-width:100%;height:auto;max-height:min(640px,70vh);aspect-ratio:auto;object-fit:contain;border:0}
+.detailimgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:8px}
+.detailimgs figure{display:flex;justify-content:center;align-items:flex-start;background:#111;border:1px solid var(--line);overflow:hidden}
+.detailimgs img{width:auto;max-width:100%;height:auto;max-height:480px;aspect-ratio:auto;object-fit:contain;border:0}
+.impactcard:not(.collabcard) .imgstrip{grid-template-columns:1fr}
+.impactcard:not(.collabcard) .imgstrip figure{display:flex;justify-content:center;background:#111;border:1px solid var(--line)}
+.impactcard:not(.collabcard) .imgstrip img{width:auto;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0}
+.detailview .impactcard:not(.collabcard) .imgstrip img{max-height:min(640px,70vh)}
+
 /* ---------- Bookmarks ---------- */
 .bmbtn{background:#000;color:var(--mut);border:1px solid var(--line);clip-path:var(--cut-sm);
   padding:8px 14px;font-size:13.5px;font-weight:700;min-height:40px;letter-spacing:.06em}

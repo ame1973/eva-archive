@@ -136,27 +136,50 @@ function esc(x: unknown): string {
  *  list page, shown on the detail page): shipping it in every
  *  list card was most of the list page's weight. */
 export function collabCardHtml(r: CollabRecord, full = false): string {
-  /* List cards show only the first image strip; the detail page
-     shows every strip (additional source images live there, like
-     the news gallery — keeps list pages light). */
-  const allStrips = [...new Set(r.images.map((im) => im.strip))].sort(
-    (a, b) => a - b,
-  );
-  const strips = full ? allStrips : allStrips.slice(0, 1);
-  const imgHtml = strips
-    .map(
-      (si) =>
-        '<div class="imgstrip">' +
-        r.images
-          .filter((im) => im.strip === si)
-          .map(
-            (im) =>
-              `<figure><img src="${im.src}" alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async"></figure>`,
-          )
-          .join('') +
-        '</div>',
-    )
-    .join('');
+  /* Images are never cropped (posters/products carry text at
+     the edges). List cards show at most the first two images
+     at natural ratio under a height cap, with a numeric "+N"
+     badge when more wait on the detail page; the detail page
+     shows every image: the first full-width like a cover, the
+     rest in a natural-ratio grid (base.css). Keep the list
+     markup in sync with collabCardClientHtml in
+     lib/page-runtime.ts. */
+  const fig = (
+    im: CollabRecord['images'][number],
+    cls = '',
+    badge = '',
+  ): string =>
+    `<figure${cls ? ` class="${cls}"` : ''}><img src="${im.src}" alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
+  let imgHtml = '';
+  if (full) {
+    if (r.images.length) {
+      imgHtml =
+        fig(r.images[0], 'detailfirst') +
+        (r.images.length > 1
+          ? `<div class="detailimgs">${r.images
+              .slice(1)
+              .map((im) => fig(im))
+              .join('')}</div>`
+          : '');
+    }
+  } else if (r.images.length) {
+    const shown = r.images.slice(0, 2);
+    const more = r.images.length - shown.length;
+    imgHtml =
+      `<div class="cardimgs${shown.length > 1 ? ' two' : ''}">` +
+      shown
+        .map((im, i) =>
+          fig(
+            im,
+            '',
+            i === 1 && more > 0
+              ? `<span class="imgmore" aria-hidden="true">+${more}</span>`
+              : '',
+          ),
+        )
+        .join('') +
+      '</div>';
+  }
   const regionTags = r.regions
     .filter((g) => g in REGKEY)
     .map(
