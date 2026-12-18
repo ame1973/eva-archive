@@ -1,108 +1,470 @@
 {
- "id": "t27",
- "category": "products",
- "order": 180,
- "regions": [
-  "cn"
- ],
- "search": "EVA MelGeek 蜜氪 鼠標 鼠標墊 2026 |cat.collab",
- "searchIdx": 1228,
- "unconfirmed": false,
- "titleFallback": "MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線",
- "images": [
-  {
-   "src": "/assets/images/img-6d7bb8e25c.webp",
-   "alt": "MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線 — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://weibo.com/3173412402/Qms0K9wMK",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-10"
-  },
-  {
-   "href": "https://weibo.com/3173412402/QiEkknCQe",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-12-16"
-  },
-  {
-   "href": "https://weibo.com/3173412402/QhM7tnLoc",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-12-10"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5242365515663712",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-12-10"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5244449245630854",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-12-16"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5253508942270982",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-10"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線",
-   "MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線",
-   "MelGeek 联名荷鲁斯鼠标与电竞鼠标垫上线",
-   "MelGeek Horus mouse and gaming mousepads launched",
-   "MelGeekホルス マウスとゲーミングマウスパッド開始",
-   "MelGeek 호루스 마우스와 게이밍 마우스패드 시작",
-   "Ratón Horus y alfombrillas MelGeek",
-   "Souris Horus et tapis MelGeek"
+  "id": "t27",
+  "category": "products",
+  "order": 180,
+  "regions": [
+    "cn"
   ],
-  "o": [
-   "MelGeek 蜜氪",
-   "MelGeek 蜜氪",
-   "MelGeek 蜜氪",
-   "MelGeek",
-   "MelGeek",
-   "MelGeek",
-   "MelGeek",
-   "MelGeek"
+  "search": "EVA MelGeek 蜜氪 鼠標 鼠標墊 2026 HORUS 荷魯斯 奇點60 奇点60 奇點80 奇点80 磁軸鍵盤 磁轴键盘 HIVE 超控島 電競裝備補完計劃 マウス マウスパッド|cat.collab",
+  "searchIdx": 1228,
+  "unconfirmed": false,
+  "titleFallback": "MelGeek 蜜氪 × EVANGELION 聯名電競裝備：奇點 80／60 鍵盤、荷魯斯鼠標與鼠標墊（2025–2026）",
+  "images": [
+    {
+      "src": "/assets/images/img-6d7bb8e25c.webp",
+      "alt": "MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線 — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a48ba9ee6df776bba31b03a073dec846.webp",
+      "alt": "奇點80 綾波麗款鍵盤主圖",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-ff0fe56bca270df36da5e88d2bc1e833.webp",
+      "alt": "磁軸方案與延遲宣稱圖",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-00ee722b010c4e6437e96821248bd094.webp",
+      "alt": "鍵盤與禮盒包裝",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-521778defc5340e91f63d1cb7ecaa274.webp",
+      "alt": "鍵帽設計標註圖",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ed537a851509a88c6d4342400283787d.webp",
+      "alt": "機身銘牌與底部刻字",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f7a6e66e2151d72f975923cd2d76e0fa.webp",
+      "alt": "禮盒內容清單圖",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-50f6565620a1b71a9182234a79be16a0.webp",
+      "alt": "超控島屏幕與專屬壁紙",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-79d3954fb68a88e4746aadf21322a38e.webp",
+      "alt": "MelGeek 奇點60明日香款主圖",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-622912e8328aacd0d63a1fc4ed28cf03.webp",
+      "alt": "開機燈效與磁軸規格圖",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-84083577edb2f76490166c34fa4340f9.webp",
+      "alt": "明日香主題禮盒全家福",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6500d3bab12c5bab54a387eb0ac45e38.webp",
+      "alt": "鍵盤細節標註圖",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6e2a5fa32a89a1cd00b3634071970393.webp",
+      "alt": "全鋁合金機身與銘牌圖",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-02061683c8904979679502c5a9dbedd7.webp",
+      "alt": "禮盒內容清單圖",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6d7bb8e25c3418dba341424142302f08.webp",
+      "alt": "MelGeek 聯名鼠標三款主圖",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b0f6216b58c06c53a2b8cbe4a3d3d2b0.webp",
+      "alt": "明日香款鼠標",
+      "altKey": "gal15",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-99f2c650e63508c36b079cdab9cc44df.webp",
+      "alt": "零款鼠標",
+      "altKey": "gal16",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5688b6d8e713659a8236fb4352a5cc10.webp",
+      "alt": "初號機款鼠標",
+      "altKey": "gal17",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9f6b1185e194eae9759f2958f0291a36.webp",
+      "alt": "聯名鼠標墊兩款",
+      "altKey": "gal18",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b808279bc8a67e5f2170a5921b64c910.webp",
+      "alt": "鼠標墊雙款販售圖",
+      "altKey": "gal19",
+      "strip": 1
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2e7481604cd3b0f483d42809a968b87e.webp",
+      "alt": "明日香款鼠標墊",
+      "altKey": "gal20",
+      "strip": 1
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dcfe9e78329596e772edd7dbf5ba323a.webp",
+      "alt": "零款鼠標墊",
+      "altKey": "gal21",
+      "strip": 1
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a184acb33e5b33be144081d85be2c3d0.webp",
+      "alt": "鼠標墊參數報告",
+      "altKey": "gal22",
+      "strip": 1
+    }
   ],
-  "s": [
-   "EVA × MelGeek 蜜氪聯名鼠標與鼠標墊 2026 年 1 月 10 日上線：荷魯斯輕量化鼠標初號機／明日香／零款，鼠標墊明日香／零款；售價未確認。",
-   "EVA × MelGeek 蜜氪聯名鼠標與鼠標墊 2026 年 1 月 10 日上線：荷魯斯輕量化鼠標初號機／明日香／零款，鼠標墊明日香／零款；售價未確認。",
-   "EVA × MelGeek 蜜氪联名鼠标与鼠标垫 2026 年 1 月 10 日上线：荷鲁斯轻量化鼠标初号机／明日香／零款，鼠标垫明日香／零款；售价未确认。",
-   "EVA × MelGeek mouse and mousepads launched 10 Jan 2026: Horus lightweight mouse in Unit-01, Asuka and Rei designs, mousepads in Asuka and Rei designs; price unconfirmed.",
-   "EVA×MelGeekマウスとマウスパッドが2026年1月10日に開始。ホルス軽量マウスは初号機・アスカ・レイ、マウスパッドはアスカ・レイ。価格は未確認。",
-   "EVA×MelGeek 마우스와 마우스패드가 2026년 1월 10일 시작됐다. 호루스 경량 마우스는 초호기·아스카·레이, 마우스패드는 아스카·레이. 가격 미확인.",
-   "Ratón y alfombrillas EVA × MelGeek el 10 ene 2026: Horus Unidad-01/Asuka/Rei, alfombrillas Asuka/Rei; precio sin confirmar.",
-   "Souris et tapis EVA × MelGeek le 10 janv. 2026 : Horus Unité-01/Asuka/Rei, tapis Asuka/Rei ; prix non confirmé."
+  "sources": [
+    {
+      "href": "https://weibo.com/3173412402/Qms0K9wMK",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-10"
+    },
+    {
+      "href": "https://weibo.com/3173412402/QiEkknCQe",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-12-16"
+    },
+    {
+      "href": "https://weibo.com/3173412402/QhM7tnLoc",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-12-10"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5242365515663712",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-12-10"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5244449245630854",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-12-16"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5253508942270982",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-10"
+    }
   ],
-  "p": [
-   "<h4>聯動概要</h4><p>EVA × MelGeek 蜜氪聯名鼠標與鼠標墊 2026 年 1 月 10 日上線：荷魯斯輕量化鼠標初號機／明日香／零款，鼠標墊明日香／零款；售價未確認。</p><h4>內容與展開</h4><p>鼠標稱全系旗艦配置、原版立繪加字符滾輪與手寫體全名，配聯名專屬禮盒；鼠標墊明日香紅與零純淨配色，精密調校墊面配結界式鎖邊。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>中國資訊</h4><p>中國官方微博補充：MelGeek 奇點 80 綾波零款磁軸鍵盤 2025 年 12 月 10 日公布，全鋁合金、超控島屏幕壁紙；奇點 60 明日香款 12 月 16 日公布，可自訂開機動效與 HIVE 驅動。微博原文：https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p>",
-   "<h4>聯動概要</h4><p>EVA × MelGeek 蜜氪聯名鼠標與鼠標墊 2026 年 1 月 10 日上線：荷魯斯輕量化鼠標初號機／明日香／零款，鼠標墊明日香／零款；售價未確認。</p><h4>內容與展開</h4><p>鼠標稱全系旗艦配置、原版立繪加字符滾輪與手寫體全名，配聯名專屬禮盒；鼠標墊明日香紅與零純淨配色，精密調校墊面配結界式鎖邊。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>中國資訊</h4><p>中國官方微博補充：MelGeek 奇點 80 綾波零款磁軸鍵盤 2025 年 12 月 10 日公布，全鋁合金、超控島屏幕壁紙；奇點 60 明日香款 12 月 16 日公布，可自訂開機動效與 HIVE 驅動。微博原文：https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p>",
-   "<h4>联动概要</h4><p>EVA × MelGeek 蜜氪联名鼠标与鼠标垫 2026 年 1 月 10 日上线：荷鲁斯轻量化鼠标初号机／明日香／零款，鼠标垫明日香／零款；售价未确认。</p><h4>内容与展开</h4><p>鼠标称全系旗舰配置、原版立绘加字符滚轮与手写体全名，配联名专属礼盒；鼠标垫明日香红与零纯净配色，精密调校垫面配结界式锁边。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>中国信息</h4><p>中国官方微博补充：MelGeek 奇点 80 绫波零款磁轴键盘 2025 年 12 月 10 日公布，全铝合金、超控岛屏幕壁纸；奇点 60 明日香款 12 月 16 日公布，可自定义开机动效与 HIVE 驱动。微博原文：https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p>",
-   "<h4>Overview</h4><p>EVA × MelGeek mouse and mousepads launched 10 Jan 2026: Horus lightweight mouse in Unit-01, Asuka and Rei designs, mousepads in Asuka and Rei designs; price unconfirmed.</p><h4>Content</h4><p>Mouse promoted with flagship specs, original art, character scroll wheel, handwritten full names and a collaboration gift box; pads in Asuka red and Rei pale tones with tuned surfaces and barrier-style stitched edges.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>China update</h4><p>China update: MelGeek Singularity 80 Rei keyboard announced 10 Dec 2025, aluminium with control-island wallpapers; Singularity 60 Asuka on 16 Dec with custom boot animation and HIVE driver. Weibo: https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p>",
-   "<h4>概要</h4><p>EVA×MelGeekマウスとマウスパッドが2026年1月10日に開始。ホルス軽量マウスは初号機・アスカ・レイ、マウスパッドはアスカ・レイ。価格は未確認。</p><h4>内容と展開</h4><p>マウスは旗艦仕様、原画、文字ホイール、手書きフルネーム、専用ギフトボックス。パッドはアスカの赤とレイの淡色、調整済み表面と結界風縫製縁。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>中国情報</h4><p>中国情報：MelGeek奇点80綾波レイが2025年12月10日、全アルミと画面壁紙。奇点60アスカが16日、起動演出自作とHIVE。微博：https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p>",
-   "<h4>개요</h4><p>EVA×MelGeek 마우스와 마우스패드가 2026년 1월 10일 시작됐다. 호루스 경량 마우스는 초호기·아스카·레이, 마우스패드는 아스카·레이. 가격 미확인.</p><h4>내용과 전개</h4><p>마우스는 플래그십 사양, 원화, 문자 휠, 손글씨 풀네임, 전용 기프트 박스. 패드는 아스카 레드와 레이 연한 색, 조정 표면과 결계풍 박음질 가장자리.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>중국 정보</h4><p>중국 정보: MelGeek 싱귤래리티 80 아야나미 레이가 2025년 12월 10일, 풀 알루미늄과 화면 배경화면. 싱귤래리티 60 아스카가 16일, 부팅 효과와 HIVE. 웨이보: https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p>",
-   "<h4>Resumen</h4><p>Ratón y alfombrillas EVA × MelGeek el 10 ene 2026: Horus Unidad-01/Asuka/Rei, alfombrillas Asuka/Rei; precio sin confirmar.</p><h4>Contenido</h4><p>Ratón con especificaciones insignia, arte original y caja de regalo; alfombrillas roja Asuka y pálida Rei con bordes cosidos.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>Actualización China</h4><p>China: Singularity 80 Rei el 10 dic 2025 y Singularity 60 Asuka el 16 dic. Weibo: https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p>",
-   "<h4>Aperçu</h4><p>Souris et tapis EVA × MelGeek le 10 janv. 2026 : Horus Unité-01/Asuka/Rei, tapis Asuka/Rei ; prix non confirmé.</p><h4>Contenu</h4><p>Souris haut de gamme, art original et coffret cadeau ; tapis rouge Asuka et pâle Rei à bords cousus.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>Infos Chine</h4><p>Chine : Singularity 80 Rei le 10 déc. 2025 et Singularity 60 Asuka le 16 déc. Weibo : https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p>"
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "MelGeek 蜜氪 × EVANGELION 聯名電競裝備：奇點 80／60 鍵盤、荷魯斯鼠標與鼠標墊（2025–2026）",
+      "MelGeek 蜜氪 × EVANGELION 聯名電競裝備：奇點 80／60 鍵盤、荷魯斯鼠標同鼠標墊（2025–2026）",
+      "MelGeek 蜜氪 × EVANGELION 联名电竞装备：奇点 80／60 键盘、荷鲁斯鼠标与鼠标垫（2025–2026）",
+      "MelGeek × Evangelion Gaming Gear: Singularity 80/60 Keyboards, Horus Mouse and Mousepads (2025–2026)",
+      "MelGeek × エヴァンゲリオン ゲーミングギア：奇点80／60キーボード、ホルスマウスとマウスパッド（2025〜2026）",
+      "MelGeek × 에반게리온 게이밍 기어: 싱귤래리티 80/60 키보드, 호루스 마우스와 마우스패드 (2025–2026)",
+      "Equipamiento gaming MelGeek × Evangelion: teclados Singularity 80/60, ratón Horus y alfombrillas (2025–2026)",
+      "Équipement gaming MelGeek × Evangelion : claviers Singularity 80/60, souris Horus et tapis (2025–2026)"
+    ],
+    "o": [
+      "MelGeek 蜜氪",
+      "MelGeek 蜜氪",
+      "MelGeek 蜜氪",
+      "MelGeek",
+      "MelGeek",
+      "MelGeek",
+      "MelGeek",
+      "MelGeek"
+    ],
+    "s": [
+      "EVA × MelGeek 蜜氪聯名鼠標與鼠標墊 2026 年 1 月 10 日上線：荷魯斯輕量化鼠標初號機／明日香／零款，鼠標墊明日香／零款；售價未確認。 MelGeek 奇點 80 綾波麗款聯名磁軸鍵盤 2025 年 12 月 10 日公布發售，全鋁合金機身、超控島屏幕預設專屬壁紙；售價未確認。 MelGeek 奇點 60 明日香款聯名磁軸鍵盤 2025 年 12 月 16 日公布發售，可自訂開機動效、HIVE 驅動一鍵開啟；售價未確認。",
+      "EVA × MelGeek 蜜氪聯名鼠標與鼠標墊 2026 年 1 月 10 日上線：荷魯斯輕量化鼠標初號機／明日香／零款，鼠標墊明日香／零款；售價未確認。 MelGeek 奇點 80 綾波麗款聯名磁軸鍵盤 2025 年 12 月 10 日公布發售，全鋁合金機身、超控島屏幕預設專屬壁紙；售價未確認。 MelGeek 奇點 60 明日香款聯名磁軸鍵盤 2025 年 12 月 16 日公布發售，可自訂開機動效、HIVE 驅動一鍵開啟；售價未確認。",
+      "EVA × MelGeek 蜜氪联名鼠标与鼠标垫 2026 年 1 月 10 日上线：荷鲁斯轻量化鼠标初号机／明日香／零款，鼠标垫明日香／零款；售价未确认。 MelGeek 奇点 80 綾波丽款联名磁軸鍵盘 2025 年 12 月 10 日公布发售，全鋁合金机身、超控島屏幕预设专属壁紙；售价未確认。 MelGeek 奇点 60 明日香款联名磁轴键盘 2025 年 12 月 16 日公布发售，可自定义开机动效、HIVE 驱动一键开启；售价未确认。",
+      "EVA × MelGeek mouse and mousepads launched 10 Jan 2026: Horus lightweight mouse in Unit-01, Asuka and Rei designs, mousepads in Asuka and Rei designs; price unconfirmed. MelGeek Singularity 80 Rei Ayanami magnetic-switch keyboard announced 10 Dec 2025, full aluminium body; price unconfirmed. The MelGeek Singularity 60 Asuka magnetic-switch keyboard was announced 16 Dec 2025, with customisable boot animation and one-click HIVE driver; price unconfirmed.",
+      "EVA×MelGeekマウスとマウスパッドが2026年1月10日に開始。ホルス軽量マウスは初号機・アスカ・レイ、マウスパッドはアスカ・レイ。価格は未確認。 MelGeek奇点80綾波レイ磁軸キーボードが2025年12月10日に発表された。全アルミボディ、価格未確認。 MelGeek奇点60アスカ磁気軸キーボードが2025年12月16日に発表。起動アニメーション自作、HIVEドライバ一押し起動。価格は未確認。",
+      "EVA×MelGeek 마우스와 마우스패드가 2026년 1월 10일 시작됐다. 호루스 경량 마우스는 초호기·아스카·레이, 마우스패드는 아스카·레이. 가격 미확인. MelGeek 싱귤래리티80 아야나미 레이 자축 키보드가 2025년 12월 10일 발표됐다. 풀 알루미늄, 가격 미확인. MelGeek 싱귤래리티 60 아스카 자석축 키보드가 2025년 12월 16일 발표됐다. 부팅 애니메이션 커스텀, HIVE 드라이버 원클릭. 가격 미확인.",
+      "Ratón y alfombrillas EVA × MelGeek el 10 ene 2026: Horus Unidad-01/Asuka/Rei, alfombrillas Asuka/Rei; precio sin confirmar. Teclado MelGeek Singularity 80 Rei Ayanami anunciado el 10 dic 2025, aluminio; precio sin confirmar. Teclado MelGeek Singularity 60 Asuka anunciado el 16 dic 2025, animación de arranque y driver HIVE; precio sin confirmar.",
+      "Souris et tapis EVA × MelGeek le 10 janv. 2026 : Horus Unité-01/Asuka/Rei, tapis Asuka/Rei ; prix non confirmé. Clavier MelGeek Singularity 80 Rei Ayanami annoncé le 10 déc. 2025, aluminium ; prix non confirmé. Clavier MelGeek Singularity 60 Asuka annoncé le 16 déc. 2025, animation de démarrage et pilote HIVE ; prix non confirmé."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>EVA × MelGeek 蜜氪聯名鼠標與鼠標墊 2026 年 1 月 10 日上線：荷魯斯輕量化鼠標初號機／明日香／零款，鼠標墊明日香／零款；售價未確認。</p><h4>內容與展開</h4><p>鼠標稱全系旗艦配置、原版立繪加字符滾輪與手寫體全名，配聯名專屬禮盒；鼠標墊明日香紅與零純淨配色，精密調校墊面配結界式鎖邊。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>中國資訊</h4><p>中國官方微博補充：MelGeek 奇點 80 綾波零款磁軸鍵盤 2025 年 12 月 10 日公布，全鋁合金、超控島屏幕壁紙；奇點 60 明日香款 12 月 16 日公布，可自訂開機動效與 HIVE 驅動。微博原文：https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p><h4>2025-12-10｜MelGeek 奇點 80 綾波零款磁軸鍵盤發售</h4><h4>概要</h4><p>MelGeek（蜜氪）× EVANGELION「奇點 80·綾波麗款」聯名磁軸鍵盤（EVA 正版聯名款、旗艦級磁軸鍵盤）於 2025 年 12 月 10 日（星期三）公布發售，以零號機與綾波麗為主題。</p><h4>詳情</h4><p>全鋁合金鍵盤機身，底部精雕綾波麗手寫體全名與「約定證明」收藏印記，另有專屬銘牌、鐳射禮袋與經典造型線稿。超控島屏幕呈現互動窗口，預設多款綾波麗專屬壁紙並支援自訂顯示其他壁紙；鍵帽有零號機出擊、綾波麗標誌性髮色、EVA 零號機全稱、N2 彈鍵帽、綾波麗專屬屏保、屏幕下印刷與綾波麗款綁色按鈕等設計。品牌宣稱：自研第三代磁軸方案、可自訂開機動態燈效、全鍵延遲波動小於 0.1ms、0.01mm RT（以上為品牌宣稱，未獨立核實）。禮盒內容（圖示）：鍵盤 ×1、「THE FIRST GIRL」鐳射禮袋 ×1、綾波麗款專屬禮盒 ×1、納米鍵盤保護皮套 ×1、綾波麗款鍵盤包裝盒 ×1、綾波麗款信封 ×1、定制版拔鍵器 ×1、高性能定制數據線 ×1。</p><h4>相關資訊</h4><p>原文未列售價、具體發售日期與購買渠道，未確認。</p><h4>2025-12-16｜MelGeek 奇點 60 明日香款磁軸鍵盤發售</h4><h4>概要</h4><p>MelGeek（蜜蜂）「新世紀福音戰士 × MelGeek｜奇點60·明日香款聯名磁軸鍵盤」於2025年12月16日（星期二）12:00公布發售，以「明日香紅」與貳號機意象設計：全鋁合金機身、明日香紅配色經十餘次調色，鍵帽有貳號機全稱、機體服橙色鍵帽、玫瑰金鋁合金旋鈕、明日香髮色按鍵與高振動粒子刀圖案，側面明日香專屬銘牌、明日香手寫體全名鐳射、專屬產品資訊與經典造型。</p><h4>詳情</h4><p>功能：可自訂開機動態燈效，HIVE 驅動一鍵開啟；圖中標示品牌宣稱「源點星鏈」全自研第三代磁軸方案、全鍵延遲波動小於0.1ms、0.01mm RT。禮盒內容（圖中清單）：鍵盤×1、THE FIRST GIRL 鐳射禮袋×1、明日香專屬禮盒（納米鍵盤保護皮套）×1、明日香專屬鍵盤包裝盒×1、訂製拔軸拔鍵器（高性能訂製數據線）×1。售價、發售渠道、鍵盤尺寸／配列／軸體規格、限購安排均未在原帖列出，未確認；上述延遲與 RT 數字為品牌宣稱。</p><h4>2026-01-10｜MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線</h4><h4>概要</h4><p>EVA × MelGeek 蜜氪聯名鼠標與鼠標墊於2026年1月10日（星期六）上線，屬「電競裝備補完計劃」。荷魯斯（HORUS）輕量化賽事遊戲鼠標共3款：初號機款（紫色）、明日香款（紅色）、零款（白色），品牌稱全系旗艦配置、原版立繪加字符滾輪與手寫體全名，配聯名專屬禮盒。</p><h4>詳情</h4><p>聯名遊戲電競鼠標墊共2款：明日香款（紅色）與零款（白色），品牌稱精密調校墊面配結界式鎖邊。圖中參數報告列明：類型中性型，面料平織纖維，底膠 SCR，防滑平紋印止滑膠，鎖邊密鎖平壓，可燃、不可防水，可清水擦拭清潔，尺寸約490（長）×420（寬）mm，厚度4mm（±0.3mm）。鼠標的重量、傳感器、連接方式等規格，以及兩類產品的售價與購買渠道，原文未列，未確認。</p>",
+      "<h4>聯動概要</h4><p>EVA × MelGeek 蜜氪聯名鼠標與鼠標墊 2026 年 1 月 10 日上線：荷魯斯輕量化鼠標初號機／明日香／零款，鼠標墊明日香／零款；售價未確認。</p><h4>內容與展開</h4><p>鼠標稱全系旗艦配置、原版立繪加字符滾輪與手寫體全名，配聯名專屬禮盒；鼠標墊明日香紅與零純淨配色，精密調校墊面配結界式鎖邊。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>中國資訊</h4><p>中國官方微博補充：MelGeek 奇點 80 綾波零款磁軸鍵盤 2025 年 12 月 10 日公布，全鋁合金、超控島屏幕壁紙；奇點 60 明日香款 12 月 16 日公布，可自訂開機動效與 HIVE 驅動。微博原文：https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p><h4>2025-12-10｜MelGeek 奇點 80 綾波零款磁軸鍵盤發售</h4><h4>概要</h4><p>MelGeek（蜜氪）× EVANGELION「奇點 80·綾波麗款」聯名磁軸鍵盤（EVA 正版聯名款、旗艦級磁軸鍵盤）於 2025 年 12 月 10 日（星期三）公布發售，以零號機同綾波麗為主題。</p><h4>詳情</h4><p>全鋁合金鍵盤機身，底部精雕綾波麗手寫體全名同「約定證明」收藏印記，另有專屬銘牌、鐳射禮袋同經典造型線稿。超控島屏幕呈現互動窗口，預設多款綾波麗專屬壁紙並支援自訂顯示其他壁紙；鍵帽有零號機出擊、綾波麗標誌性髮色、EVA 零號機全稱、N2 彈鍵帽、綾波麗專屬屏保、屏幕下印刷同綾波麗款綁色按鈕等設計。品牌宣稱：自研第三代磁軸方案、可自訂開機動態燈效、全鍵延遲波動小於 0.1ms、0.01mm RT（以上為品牌宣稱，未獨立核實）。禮盒內容（圖示）：鍵盤 ×1、「THE FIRST GIRL」鐳射禮袋 ×1、綾波麗款專屬禮盒 ×1、納米鍵盤保護皮套 ×1、綾波麗款鍵盤包裝盒 ×1、綾波麗款信封 ×1、定制版拔鍵器 ×1、高性能定制數據線 ×1。</p><h4>相關資訊</h4><p>原文未列售價、具體發售日期同購買渠道，未確認。</p><h4>2025-12-16｜MelGeek 奇點 60 明日香款磁軸鍵盤發售</h4><h4>概要</h4><p>MelGeek（蜜蜂）「新世紀福音戰士 × MelGeek｜奇點60·明日香款聯名磁軸鍵盤」於2025年12月16日（星期二）12:00公布發售，以「明日香紅」同貳號機意象設計：全鋁合金機身、明日香紅配色經十餘次調色，鍵帽有貳號機全稱、機體服橙色鍵帽、玫瑰金鋁合金旋鈕、明日香髮色按鍵同高振動粒子刀圖案，側面明日香專屬銘牌、明日香手寫體全名鐳射、專屬產品資訊同經典造型。</p><h4>詳情</h4><p>功能：可自訂開機動態燈效，HIVE 驅動一鍵開啟；圖中標示品牌宣稱「源點星鏈」全自研第三代磁軸方案、全鍵延遲波動小於0.1ms、0.01mm RT。禮盒內容（圖中清單）：鍵盤×1、THE FIRST GIRL 鐳射禮袋×1、明日香專屬禮盒（納米鍵盤保護皮套）×1、明日香專屬鍵盤包裝盒×1、訂製拔軸拔鍵器（高性能訂製數據線）×1。售價、發售渠道、鍵盤尺寸／配列／軸體規格、限購安排均未喺原帖列出，未確認；上述延遲同 RT 數字為品牌宣稱。</p><h4>2026-01-10｜MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線</h4><h4>概要</h4><p>EVA × MelGeek 蜜氪聯名鼠標同鼠標墊於2026年1月10日（星期六）上線，屬「電競裝備補完計劃」。荷魯斯（HORUS）輕量化賽事遊戲鼠標共3款：初號機款（紫色）、明日香款（紅色）、零款（白色），品牌稱全系旗艦配置、原版立繪加字符滾輪同手寫體全名，配聯名專屬禮盒。</p><h4>詳情</h4><p>聯名遊戲電競鼠標墊共2款：明日香款（紅色）同零款（白色），品牌稱精密調校墊面配結界式鎖邊。圖中參數報告列明：類型中性型，面料平織纖維，底膠 SCR，防滑平紋印止滑膠，鎖邊密鎖平壓，可燃、唔可防水，可清水擦拭清潔，尺寸約490（長）×420（寬）mm，厚度4mm（±0.3mm）。鼠標嘅重量、傳感器、連接方式等規格，以及兩類產品嘅售價同購買渠道，原文未列，未確認。</p>",
+      "<h4>联动概要</h4><p>EVA × MelGeek 蜜氪联名鼠标与鼠标垫 2026 年 1 月 10 日上线：荷鲁斯轻量化鼠标初号机／明日香／零款，鼠标垫明日香／零款；售价未确认。</p><h4>内容与展开</h4><p>鼠标称全系旗舰配置、原版立绘加字符滚轮与手写体全名，配联名专属礼盒；鼠标垫明日香红与零纯净配色，精密调校垫面配结界式锁边。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>中国信息</h4><p>中国官方微博补充：MelGeek 奇点 80 绫波零款磁轴键盘 2025 年 12 月 10 日公布，全铝合金、超控岛屏幕壁纸；奇点 60 明日香款 12 月 16 日公布，可自定义开机动效与 HIVE 驱动。微博原文：https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p><h4>2025-12-10｜MelGeek 奇点 80 绫波零款磁轴键盘发售</h4><h4>概要</h4><p>MelGeek（蜜氪）× EVANGELION「奇点 80·綾波丽款」联名磁軸鍵盘（EVA 正版联名款、旗艦級磁軸鍵盘）于 2025 年 12 月 10 日（星期三）公布发售，以零号机与綾波丽为主题。</p><h4>详情</h4><p>全鋁合金鍵盘机身，底部精雕綾波丽手寫体全名与「约定证明」收藏印记，另有专属銘牌、鐳射禮袋与經典造型線稿。超控島屏幕呈现互动窗口，预设多款綾波丽专属壁紙并支援自订显示其他壁紙；鍵帽有零号机出击、綾波丽标志性发色、EVA 零号机全稱、N2 彈鍵帽、綾波丽专属屏保、屏幕下印刷与綾波丽款綁色按鈕等设計。品牌宣稱：自研第三代磁軸方案、可自订开机动態燈效、全鍵延遲波动小于 0.1ms、0.01mm RT（以上为品牌宣稱，未獨立核實）。禮盒内容（图示）：鍵盘 ×1、「THE FIRST GIRL」鐳射禮袋 ×1、綾波丽款专属禮盒 ×1、納米鍵盘保護皮套 ×1、綾波丽款鍵盘包装盒 ×1、綾波丽款信封 ×1、定制版拔鍵器 ×1、高性能定制數据線 ×1。</p><h4>相关信息</h4><p>原文未列售价、具体发售日期与购买渠道，未確认。</p><h4>2025-12-16｜MelGeek 奇点 60 明日香款磁轴键盘发售</h4><h4>概要</h4><p>MelGeek（蜜蜂）「新世紀福音战士 × MelGeek｜奇点60·明日香款联名磁轴键盘」于2025年12月16日（星期二）12:00公布发售，以「明日香红」与貳号机意象设计：全铝合金机身、明日香红配色經十餘次調色，键帽有貳号机全稱、机体服橙色键帽、玫瑰金铝合金旋鈕、明日香发色按键与高振动粒子刀图案，側面明日香专属銘牌、明日香手寫体全名鐳射、专属产品资訊与經典造型。</p><h4>详情</h4><p>功能：可自订开机动態灯效，HIVE 驱动一键开启；图中标示品牌宣稱「源点星鏈」全自研第三代磁轴方案、全键延遲波动小于0.1ms、0.01mm RT。礼盒内容（图中清單）：键盘×1、THE FIRST GIRL 鐳射礼袋×1、明日香专属礼盒（納米键盘保護皮套）×1、明日香专属键盘包装盒×1、订制拔轴拔键器（高性能订制數据线）×1。售价、发售渠道、键盘尺寸／配列／轴体規格、限购安排均未在原帖列出，未確认；上述延遲与 RT 數字为品牌宣稱。</p><h4>2026-01-10｜MelGeek 联名荷鲁斯鼠标与电竞鼠标垫上线</h4><h4>概要</h4><p>EVA × MelGeek 蜜氪联名鼠标与鼠标垫于2026年1月10日（星期六）上线，属「电競装備补完计划」。荷鲁斯（HORUS）轻量化赛事遊戲鼠标共3款：初号机款（紫色）、明日香款（红色）、零款（白色），品牌称全系旗艦配置、原版立绘加字符滾輪与手写体全名，配联名专属礼盒。</p><h4>详情</h4><p>联名遊戲电競鼠标垫共2款：明日香款（红色）与零款（白色），品牌称精密调校垫面配结界式锁边。图中参數报告列明：类型中性型，面料平织纤维，底胶 SCR，防滑平紋印止滑胶，锁边密锁平压，可燃、不可防水，可清水擦拭清洁，尺寸约490（长）×420（宽）mm，厚度4mm（±0.3mm）。鼠标的重量、传感器、连接方式等規格，以及两类产品的售价与购买渠道，原文未列，未確认。</p>",
+      "<h4>Overview</h4><p>EVA × MelGeek mouse and mousepads launched 10 Jan 2026: Horus lightweight mouse in Unit-01, Asuka and Rei designs, mousepads in Asuka and Rei designs; price unconfirmed.</p><h4>Content</h4><p>Mouse promoted with flagship specs, original art, character scroll wheel, handwritten full names and a collaboration gift box; pads in Asuka red and Rei pale tones with tuned surfaces and barrier-style stitched edges.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>China update</h4><p>China update: MelGeek Singularity 80 Rei keyboard announced 10 Dec 2025, aluminium with control-island wallpapers; Singularity 60 Asuka on 16 Dec with custom boot animation and HIVE driver. Weibo: https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p><h4>2025-12-10｜MelGeek Singularity 80 Rei magnetic keyboard</h4><h4>Overview</h4><p>MelGeek x EVANGELION Singularity 80 Rei Ayanami magnetic-switch keyboard (official EVA collaboration, flagship magnetic keyboard) was announced for release on Wednesday 10 December 2025, themed on Unit-00 and Rei Ayanami.</p><h4>Details</h4><p>Full aluminium body with Rei's handwritten full name engraved underneath and a 'proof of promise' collector's mark, exclusive nameplate, laser gift bag and classic line art. The control-island screen shows an interactive window with preset Rei wallpapers and custom wallpaper support; keycaps feature Unit-00 launch, Rei's hair colour, EVA Unit-00 full name, N2 bomb cap, Rei screen guard, under-screen print and Rei-colour button. Brand claims: third-generation in-house magnetic-switch solution, customisable boot lighting, full-key latency fluctuation under 0.1ms, 0.01mm RT (brand claims, not independently verified). Box contents shown: keyboard x1, THE FIRST GIRL laser gift bag x1, Rei gift box x1, nano keyboard case x1, Rei keyboard packaging x1, Rei envelope x1, custom keycap puller x1, custom data cable x1.</p><h4>Related</h4><p>Price, exact release date and sales channels were not stated and are unconfirmed.</p><h4>2025-12-16｜MelGeek Singularity 60 Asuka magnetic keyboard</h4><h4>Overview</h4><p>MelGeek's Singularity 60 Asuka collaboration magnetic-switch keyboard was announced for sale at 12:00 on Tuesday 16 December 2025, in Asuka red with Unit-02 motifs: all-aluminium body colour-tuned over ten rounds, Unit-02 name and plugsuit-orange keycaps, rose-gold aluminium knob, Asuka hair-colour keys and Progressive Knife artwork, Asuka nameplate and handwritten full-name laser engraving.</p><h4>Details</h4><p>Customisable boot lighting animation and one-click HIVE driver; images state brand claims of a third-generation magnetic-switch design, full-key latency fluctuation under 0.1ms and 0.01mm RT. Gift-box contents listed in the image: keyboard, THE FIRST GIRL laser gift bag, Asuka gift box with nano keyboard case, Asuka keyboard packaging, and custom switch/key puller with custom cable. Price, sales channel, dimensions/layout/switch specifications and purchase limits were not stated and are unconfirmed; latency and RT figures are brand claims.</p><h4>2026-01-10｜MelGeek Horus mouse and gaming mousepads launched</h4><h4>Overview</h4><p>The EVA x MelGeek mouse and mousepad launched on Saturday 10 January 2026 under an esports gear completion plan. The HORUS lightweight esports mouse came in three types: Unit-01 (purple), Asuka (red) and Rei (white), with flagship configuration claimed by the brand, original artwork, character scroll wheel, handwritten full names and a collaboration gift box.</p><h4>Details</h4><p>The esports mousepad came in Asuka (red) and Rei (white) types. The parameter report in the images lists: neutral type, plain-weave fibre surface, SCR base rubber, plain-print anti-slip glue, dense flat-pressed stitched edge, flammable, not waterproof, wipe-clean with water, about 490x420mm, 4mm thick (plus/minus 0.3mm). Mouse weight, sensor and connectivity, and prices and purchase channels, were not stated and are unconfirmed.</p>",
+      "<h4>概要</h4><p>EVA×MelGeekマウスとマウスパッドが2026年1月10日に開始。ホルス軽量マウスは初号機・アスカ・レイ、マウスパッドはアスカ・レイ。価格は未確認。</p><h4>内容と展開</h4><p>マウスは旗艦仕様、原画、文字ホイール、手書きフルネーム、専用ギフトボックス。パッドはアスカの赤とレイの淡色、調整済み表面と結界風縫製縁。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>中国情報</h4><p>中国情報：MelGeek奇点80綾波レイが2025年12月10日、全アルミと画面壁紙。奇点60アスカが16日、起動演出自作とHIVE。微博：https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p><h4>2025-12-10｜MelGeek奇点80綾波レイ磁気軸キーボード発売</h4><h4>概要</h4><p>MelGeek×EVANGELION「奇点80・綾波レイ」磁軸キーボードが2025年12月10日（水）に発表された。零号機と綾波レイがテーマ。</p><h4>詳細</h4><p>全アルミ合金ボディ、底面に綾波レイ手書きフルネーム刻印、専用銘板とレーザーギフトバッグ。画面は専用壁紙プリセットとカスタム表示対応。ブランド主張：第三世代磁軸、全キー遅延変動0.1ms未満、0.01mm RT（未検証）。同梱品はキーボード、ギフトバッグ、ギフトボックス、ケース、包装箱、封筒、キーキャッププラー、ケーブル各1。</p><h4>関連情報</h4><p>価格・発売日・販売チャネルは未確認。</p><h4>2025-12-16｜MelGeek奇点60アスカ磁気軸キーボード発売</h4><h4>概要</h4><p>MelGeek「奇点60・アスカ磁気軸キーボード」が2025年12月16日（火）12:00に発売発表された。アスカレッドと2号機モチーフ、全アルミ合金ボディ、2号機名称・プラグスーツ橙キー、ローズゴールドノブ、アスカ髪色キー、プログレッシブナイフ柄、アスカ銘板と手書きフルネームレーザー。</p><h4>詳細</h4><p>起動アニメーション自作、HIVEドライバ一押し起動。画像では第三世代磁気軸、全キー遅延変動0.1ms未満、0.01mm RTとブランド主張。ギフト内容：キーボード、THE FIRST GIRLレーザー袋、専用ギフトボックス（ナノケース）、包装箱、抜軸・抜キー工具とケーブル。価格、販売渠道、寸法／配列／軸仕様、購入制限は未掲載で未確認。</p><h4>2026-01-10｜MelGeekホルス マウスとゲーミングマウスパッド開始</h4><h4>概要</h4><p>EVA×MelGeek蜜氪のマウスとマウスパッドが2026年1月10日（土）に発売。HORUS軽量ゲーミングマウスは初号機（紫）・アスカ（赤）・レイ（白）の3種、専用ギフトボックス付き。</p><h4>詳細</h4><p>マウスパッドはアスカ（赤）とレイ（白）の2種。画像のパラメータ表：平織繊維、SCR底ゴム、約490×420mm、厚さ4mm（±0.3mm）、防水不可、水拭き可。マウスの重量・センサー・接続方式、価格と購入経路は未掲載で未確認。</p>",
+      "<h4>개요</h4><p>EVA×MelGeek 마우스와 마우스패드가 2026년 1월 10일 시작됐다. 호루스 경량 마우스는 초호기·아스카·레이, 마우스패드는 아스카·레이. 가격 미확인.</p><h4>내용과 전개</h4><p>마우스는 플래그십 사양, 원화, 문자 휠, 손글씨 풀네임, 전용 기프트 박스. 패드는 아스카 레드와 레이 연한 색, 조정 표면과 결계풍 박음질 가장자리.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>중국 정보</h4><p>중국 정보: MelGeek 싱귤래리티 80 아야나미 레이가 2025년 12월 10일, 풀 알루미늄과 화면 배경화면. 싱귤래리티 60 아스카가 16일, 부팅 효과와 HIVE. 웨이보: https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p><h4>2025-12-10｜MelGeek 싱귤래리티 80 아야나미 레이 자석축 키보드 발매</h4><h4>개요</h4><p>MelGeek 싱귤래리티80 아야나미 레이 자축 키보드가 2025년 12월 10일 발표됐다.</p><h4>상세</h4><p>풀 알루미늄, 화면 전용 배경화면, 브랜드 주장 지연 0.1ms 미만·0.01mm RT. 구성품 8종.</p><h4>관련 정보</h4><p>가격·발매일·채널 미확인.</p><h4>2025-12-16｜MelGeek 싱귤래리티 60 아스카 자석축 키보드 발매</h4><h4>개요</h4><p>MelGeek 싱귤래리티 60 아스카 자석축 키보드가 2025년 12월 16일 12:00 발매 발표됐다. 전 알루미늄, 아스카 레드와 2호기 모티브.</p><h4>상세</h4><p>부팅 애니메이션 커스텀, HIVE 드라이버, 브랜드 주장 지연 0.1ms 미만·0.01mm RT. 가격·판매처·규격 미확인.</p><h4>2026-01-10｜MelGeek 호루스 마우스와 게이밍 마우스패드 시작</h4><h4>개요</h4><p>EVA x MelGeek 마우스·마우스패드 2026년 1월 10일 출시. HORUS 마우스 초호기·아스카·레이 3종.</p><h4>상세</h4><p>마우스패드 아스카·레이 2종, 약 490x420mm, 두께 4mm. 가격과 구매 경로는 미확인.</p>",
+      "<h4>Resumen</h4><p>Ratón y alfombrillas EVA × MelGeek el 10 ene 2026: Horus Unidad-01/Asuka/Rei, alfombrillas Asuka/Rei; precio sin confirmar.</p><h4>Contenido</h4><p>Ratón con especificaciones insignia, arte original y caja de regalo; alfombrillas roja Asuka y pálida Rei con bordes cosidos.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>Actualización China</h4><p>China: Singularity 80 Rei el 10 dic 2025 y Singularity 60 Asuka el 16 dic. Weibo: https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p><h4>2025-12-10｜Teclado magnético MelGeek Singularity 80 Rei</h4><h4>Resumen</h4><p>Teclado MelGeek Singularity 80 Rei Ayanami anunciado el 10 de diciembre de 2025.</p><h4>Detalles</h4><p>Aluminio, pantalla con fondos de Rei; afirmaciones de marca: latencia <0,1 ms, RT 0,01 mm.</p><h4>Relacionado</h4><p>Precio y canales sin confirmar.</p><h4>2025-12-16｜Teclado magnético MelGeek Singularity 60 Asuka</h4><h4>Resumen</h4><p>Teclado MelGeek Singularity 60 Asuka anunciado el 16 de diciembre de 2025 a las 12:00, aluminio rojo Asuka con motivos Unidad-02.</p><h4>Detalles</h4><p>Animación de arranque, driver HIVE, afirmaciones de marca <0,1 ms y 0,01 mm RT. Precio, canal y especificaciones sin confirmar.</p><h4>2026-01-10｜Ratón Horus y alfombrillas MelGeek</h4><h4>Resumen</h4><p>Ratón y alfombrilla EVA x MelGeek lanzados el 10 de enero de 2026; ratón HORUS en tres versiones.</p><h4>Detalles</h4><p>Alfombrilla Asuka y Rei, unos 490x420 mm y 4 mm de grosor. Precios y canal de compra sin confirmar.</p>",
+      "<h4>Aperçu</h4><p>Souris et tapis EVA × MelGeek le 10 janv. 2026 : Horus Unité-01/Asuka/Rei, tapis Asuka/Rei ; prix non confirmé.</p><h4>Contenu</h4><p>Souris haut de gamme, art original et coffret cadeau ; tapis rouge Asuka et pâle Rei à bords cousus.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>Infos Chine</h4><p>Chine : Singularity 80 Rei le 10 déc. 2025 et Singularity 60 Asuka le 16 déc. Weibo : https://weibo.com/3173412402/QhM7tnLoc https://weibo.com/3173412402/QiEkknCQe</p><h4>2025-12-10｜Clavier magnétique MelGeek Singularity 80 Rei</h4><h4>Aperçu</h4><p>Clavier MelGeek Singularity 80 Rei Ayanami annoncé le 10 décembre 2025.</p><h4>Détails</h4><p>Aluminium, écran avec fonds Rei ; allégations de marque : latence <0,1 ms, RT 0,01 mm.</p><h4>Liens</h4><p>Prix et canaux non confirmés.</p><h4>2025-12-16｜Clavier magnétique MelGeek Singularity 60 Asuka</h4><h4>Aperçu</h4><p>Clavier MelGeek Singularity 60 Asuka annoncé le 16 décembre 2025 à 12h00, aluminium rouge Asuka aux motifs Unité-02.</p><h4>Détails</h4><p>Animation de démarrage, pilote HIVE, affirmations de marque <0,1 ms et 0,01 mm RT. Prix, canal et spécifications non confirmés.</p><h4>2026-01-10｜Souris Horus et tapis MelGeek</h4><h4>Aperçu</h4><p>Souris et tapis EVA x MelGeek lancés le 10 janvier 2026 ; souris HORUS en trois versions.</p><h4>Détails</h4><p>Tapis Asuka et Rei, environ 490x420 mm et 4 mm d'épaisseur. Prix et canal d'achat non confirmés.</p>"
+    ],
+    "alt": [
+      "MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線 — 相關圖片",
+      "MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線 — 相關圖片",
+      "MelGeek 联名荷鲁斯鼠标与电竞鼠标垫上线 — 相關圖片",
+      "MelGeek Horus mouse and gaming mousepads launched — 相關圖片",
+      "MelGeekホルス マウスとゲーミングマウスパッド開始 — 相關圖片",
+      "MelGeek 호루스 마우스와 게이밍 마우스패드 시작 — 相關圖片",
+      "Ratón Horus y alfombrillas MelGeek — 相關圖片",
+      "Souris Horus et tapis MelGeek — 相關圖片"
+    ],
+    "gal1": [
+      "奇點80 綾波麗款鍵盤主圖",
+      "奇點80 綾波麗款鍵盤主圖",
+      "奇点80 綾波丽款鍵盘主图",
+      "Singularity 80 Rei keyboard key visual",
+      "Singularity 80 Rei keyboard key visualの画像",
+      "Singularity 80 Rei keyboard key visual 이미지",
+      "Imagen: Singularity 80 Rei keyboard key visual",
+      "Image : Singularity 80 Rei keyboard key visual"
+    ],
+    "gal2": [
+      "磁軸方案與延遲宣稱圖",
+      "磁軸方案與延遲宣稱圖",
+      "磁軸方案与延遲宣稱图",
+      "Magnetic-switch and latency claims graphic",
+      "Magnetic-switch and latency claims graphicの画像",
+      "Magnetic-switch and latency claims graphic 이미지",
+      "Imagen: Magnetic-switch and latency claims graphic",
+      "Image : Magnetic-switch and latency claims graphic"
+    ],
+    "gal3": [
+      "鍵盤與禮盒包裝",
+      "鍵盤與禮盒包裝",
+      "鍵盘与禮盒包装",
+      "Keyboard and gift-box packaging",
+      "Keyboard and gift-box packagingの画像",
+      "Keyboard and gift-box packaging 이미지",
+      "Imagen: Keyboard and gift-box packaging",
+      "Image : Keyboard and gift-box packaging"
+    ],
+    "gal4": [
+      "鍵帽設計標註圖",
+      "鍵帽設計標註圖",
+      "鍵帽设計标註图",
+      "Keycap design annotations",
+      "Keycap design annotationsの画像",
+      "Keycap design annotations 이미지",
+      "Imagen: Keycap design annotations",
+      "Image : Keycap design annotations"
+    ],
+    "gal5": [
+      "機身銘牌與底部刻字",
+      "機身銘牌與底部刻字",
+      "机身銘牌与底部刻字",
+      "Body nameplate and underside engraving",
+      "Body nameplate and underside engravingの画像",
+      "Body nameplate and underside engraving 이미지",
+      "Imagen: Body nameplate and underside engraving",
+      "Image : Body nameplate and underside engraving"
+    ],
+    "gal6": [
+      "禮盒內容清單圖",
+      "禮盒內容清單圖",
+      "禮盒内容清單图",
+      "Box contents list graphic",
+      "Box contents list graphicの画像",
+      "Box contents list graphic 이미지",
+      "Imagen: Box contents list graphic",
+      "Image : Box contents list graphic"
+    ],
+    "gal7": [
+      "超控島屏幕與專屬壁紙",
+      "超控島屏幕與專屬壁紙",
+      "超控島屏幕与专属壁紙",
+      "Control-island screen and Rei wallpapers",
+      "Control-island screen and Rei wallpapersの画像",
+      "Control-island screen and Rei wallpapers 이미지",
+      "Imagen: Control-island screen and Rei wallpapers",
+      "Image : Control-island screen and Rei wallpapers"
+    ],
+    "gal8": [
+      "MelGeek 奇點60明日香款主圖",
+      "MelGeek 奇點60明日香款主圖",
+      "MelGeek 奇点60明日香款主图",
+      "MelGeek Singularity 60 Asuka key visual",
+      "MelGeek Singularity 60 Asuka key visualの画像",
+      "MelGeek Singularity 60 Asuka key visual 이미지",
+      "Imagen: MelGeek Singularity 60 Asuka key visual",
+      "Image : MelGeek Singularity 60 Asuka key visual"
+    ],
+    "gal9": [
+      "開機燈效與磁軸規格圖",
+      "開機燈效與磁軸規格圖",
+      "开机灯效与磁轴規格图",
+      "Boot lighting and magnetic-switch specifications",
+      "Boot lighting and magnetic-switch specificationsの画像",
+      "Boot lighting and magnetic-switch specifications 이미지",
+      "Imagen: Boot lighting and magnetic-switch specifications",
+      "Image : Boot lighting and magnetic-switch specifications"
+    ],
+    "gal10": [
+      "明日香主題禮盒全家福",
+      "明日香主題禮盒全家福",
+      "明日香主題礼盒全家福",
+      "Asuka themed gift box set",
+      "Asuka themed gift box setの画像",
+      "Asuka themed gift box set 이미지",
+      "Imagen: Asuka themed gift box set",
+      "Image : Asuka themed gift box set"
+    ],
+    "gal11": [
+      "鍵盤細節標註圖",
+      "鍵盤細節標註圖",
+      "键盘細节标註图",
+      "Keyboard detail callouts",
+      "Keyboard detail calloutsの画像",
+      "Keyboard detail callouts 이미지",
+      "Imagen: Keyboard detail callouts",
+      "Image : Keyboard detail callouts"
+    ],
+    "gal12": [
+      "全鋁合金機身與銘牌圖",
+      "全鋁合金機身與銘牌圖",
+      "全铝合金机身与銘牌图",
+      "Aluminium body and nameplate",
+      "Aluminium body and nameplateの画像",
+      "Aluminium body and nameplate 이미지",
+      "Imagen: Aluminium body and nameplate",
+      "Image : Aluminium body and nameplate"
+    ],
+    "gal13": [
+      "禮盒內容清單圖",
+      "禮盒內容清單圖",
+      "礼盒内容清單图",
+      "Gift box contents list",
+      "Gift box contents listの画像",
+      "Gift box contents list 이미지",
+      "Imagen: Gift box contents list",
+      "Image : Gift box contents list"
+    ],
+    "gal14": [
+      "MelGeek 聯名鼠標三款主圖",
+      "MelGeek 聯名鼠標三款主圖",
+      "MelGeek 联名鼠标三款主图",
+      "MelGeek collaboration mouse three types key visual",
+      "MelGeek collaboration mouse three types key visualの画像",
+      "MelGeek collaboration mouse three types key visual 이미지",
+      "Imagen: MelGeek collaboration mouse three types key visual",
+      "Image : MelGeek collaboration mouse three types key visual"
+    ],
+    "gal15": [
+      "明日香款鼠標",
+      "明日香款鼠標",
+      "明日香款鼠标",
+      "Asuka type mouse",
+      "Asuka type mouseの画像",
+      "Asuka type mouse 이미지",
+      "Imagen: Asuka type mouse",
+      "Image : Asuka type mouse"
+    ],
+    "gal16": [
+      "零款鼠標",
+      "零款鼠標",
+      "零款鼠标",
+      "Rei type mouse",
+      "Rei type mouseの画像",
+      "Rei type mouse 이미지",
+      "Imagen: Rei type mouse",
+      "Image : Rei type mouse"
+    ],
+    "gal17": [
+      "初號機款鼠標",
+      "初號機款鼠標",
+      "初号机款鼠标",
+      "Unit-01 type mouse",
+      "Unit-01 type mouseの画像",
+      "Unit-01 type mouse 이미지",
+      "Imagen: Unit-01 type mouse",
+      "Image : Unit-01 type mouse"
+    ],
+    "gal18": [
+      "聯名鼠標墊兩款",
+      "聯名鼠標墊兩款",
+      "联名鼠标垫两款",
+      "Collaboration mousepads, two types",
+      "Collaboration mousepads, two typesの画像",
+      "Collaboration mousepads, two types 이미지",
+      "Imagen: Collaboration mousepads, two types",
+      "Image : Collaboration mousepads, two types"
+    ],
+    "gal19": [
+      "鼠標墊雙款販售圖",
+      "鼠標墊雙款販售圖",
+      "鼠标垫双款贩售图",
+      "Mousepad two types sales visual",
+      "Mousepad two types sales visualの画像",
+      "Mousepad two types sales visual 이미지",
+      "Imagen: Mousepad two types sales visual",
+      "Image : Mousepad two types sales visual"
+    ],
+    "gal20": [
+      "明日香款鼠標墊",
+      "明日香款鼠標墊",
+      "明日香款鼠标垫",
+      "Asuka type mousepad",
+      "Asuka type mousepadの画像",
+      "Asuka type mousepad 이미지",
+      "Imagen: Asuka type mousepad",
+      "Image : Asuka type mousepad"
+    ],
+    "gal21": [
+      "零款鼠標墊",
+      "零款鼠標墊",
+      "零款鼠标垫",
+      "Rei type mousepad",
+      "Rei type mousepadの画像",
+      "Rei type mousepad 이미지",
+      "Imagen: Rei type mousepad",
+      "Image : Rei type mousepad"
+    ],
+    "gal22": [
+      "鼠標墊參數報告",
+      "鼠標墊參數報告",
+      "鼠标垫参數报告",
+      "Mousepad parameter report",
+      "Mousepad parameter reportの画像",
+      "Mousepad parameter report 이미지",
+      "Imagen: Mousepad parameter report",
+      "Image : Mousepad parameter report"
+    ]
+  },
+  "publishedAt": "2025-12-10",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "related": [
+    "news:weibo-melgeek-singularity80-rei-20251210",
+    "news:weibo-melgeek-singularity60-asuka-20251216",
+    "news:weibo-melgeek-mouse-mousepad-20260110"
   ],
-  "alt": [
-   "MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線 — 相關圖片",
-   "MelGeek 聯名荷魯斯鼠標與電競鼠標墊上線 — 相關圖片",
-   "MelGeek 联名荷鲁斯鼠标与电竞鼠标垫上线 — 相關圖片",
-   "MelGeek Horus mouse and gaming mousepads launched — 相關圖片",
-   "MelGeekホルス マウスとゲーミングマウスパッド開始 — 相關圖片",
-   "MelGeek 호루스 마우스와 게이밍 마우스패드 시작 — 相關圖片",
-   "Ratón Horus y alfombrillas MelGeek — 相關圖片",
-   "Souris Horus et tapis MelGeek — 相關圖片"
-  ]
- },
- "publishedAt": "2025-12-10",
- "publishedStatus": "confirmed",
- "eventPeriod": null
+  "coverage": {
+    "sourceImages": 23,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-18"
 }
