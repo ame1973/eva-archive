@@ -1,83 +1,139 @@
 {
- "id": "eva-25101",
- "publishedAt": "2025-09-25",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/25101",
-   "label": "EVA INFO JP",
-   "publishedAt": "2025-09-25"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVANGELION RACING 合作電單車於台場 Rental 819 出租 Evangelion Racing Bikes for Rent at Rental 819 Odaiba エヴァンゲリオンレーシングコラボバイク「レンタル819お台場」に登場！2025年10月4日(土)よりレンタル開始|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/25101",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2025 年 9 月 25 日",
-   "2025 年 9 月 25 日",
-   "2025 年 9 月 25 日",
-   "25 Sep 2025",
-   "2025年9月25日",
-   "2025년 9월 25일",
-   "25 sep 2025",
-   "25 sept. 2025"
+  "id": "eva-25101",
+  "publishedAt": "2025-09-25",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2025-10-04",
+    "end": "2025-11-30"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/25101",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-09-25"
+    },
+    {
+      "href": "https://rental819.com/lp/EVAR2509/",
+      "label": "レンタル819",
+      "publishedAt": null
+    }
   ],
-  "t": [
-   "EVANGELION RACING 合作電單車於台場 Rental 819 出租",
-   "EVANGELION RACING 合作電單車喺台場 Rental 819 出租",
-   "EVANGELION RACING 合作摩托车于台场 Rental 819 出租",
-   "Evangelion Racing Bikes for Rent at Rental 819 Odaiba",
-   "エヴァンゲリオンレーシングコラボバイク、レンタル819お台場に登場",
-   "에반게리온 레이싱 협업 바이크, 렌탈819 오다이바 등장",
-   "Motos Evangelion Racing en Rental 819 Odaiba",
-   "Motos Evangelion Racing chez Rental 819 Odaiba"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "初號機、2 號機及零號機塗裝電單車自 2025 年 10 月 4 日起在台場 Rental 819 出租。",
-   "初號機、2 號機同零號機塗裝電單車由 2025 年 10 月 4 日起喺台場 Rental 819 出租。",
-   "初号机、2 号机及零号机涂装摩托车自 2025 年 10 月 4 日起在台场 Rental 819 出租。",
-   "Unit-01, 02 and 00 wrapped bikes were rented at Rental 819 Odaiba from 4 Oct 2025.",
-   "初号機・2号機・零号機ラッピングバイクが2025年10月4日からレンタル819お台場で貸し出された。",
-   "초호기·2호기·영호기 래핑 바이크가 2025년 10월 4일부터 렌탈819 오다이바에서 대여됐다.",
-   "Motos con diseños Unidad-01, 02 y 00 se alquilaron en Rental 819 Odaiba desde el 4 oct. 2025.",
-   "Des motos Unités-01, 02 et 00 se louaient chez Rental 819 Odaiba dès le 4 oct. 2025."
+  "search": "エヴァンゲリオンレーシング EVANGELION RACING レンタル819 Rental819 お台場 台場 YZF-R7 Ninja250 CBR250RR ラッピングバイク キズキレンタルサービス |cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e656a3ef1d135461fd90f552144e6791.webp",
+  "link": "https://www.eva-info.jp/25101",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2025 年 9 月 25 日",
+      "2025 年 9 月 25 日",
+      "2025 年 9 月 25 日",
+      "25 Sep 2025",
+      "2025年9月25日",
+      "2025년 9월 25일",
+      "25 sep 2025",
+      "25 sept. 2025"
+    ],
+    "t": [
+      "EVANGELION RACING 合作電單車於台場 Rental 819 出租",
+      "EVANGELION RACING 合作電單車喺台場 Rental 819 出租",
+      "EVANGELION RACING 合作摩托车于台场 Rental 819 出租",
+      "Evangelion Racing Bikes for Rent at Rental 819 Odaiba",
+      "エヴァンゲリオンレーシングコラボバイク、レンタル819お台場に登場",
+      "에반게리온 레이싱 협업 바이크, 렌탈819 오다이바 등장",
+      "Motos Evangelion Racing en Rental 819 Odaiba",
+      "Motos Evangelion Racing chez Rental 819 Odaiba"
+    ],
+    "short": [
+      "初號機、2 號機及零號機塗裝電單車自 2025 年 10 月 4 日起在台場 Rental 819 出租。",
+      "初號機、2 號機同零號機塗裝電單車由 2025 年 10 月 4 日起喺台場 Rental 819 出租。",
+      "初号机、2 号机及零号机涂装摩托车自 2025 年 10 月 4 日起在台场 Rental 819 出租。",
+      "Unit-01, 02 and 00 wrapped bikes were rented at Rental 819 Odaiba from 4 Oct 2025.",
+      "初号機・2号機・零号機ラッピングバイクが2025年10月4日からレンタル819お台場で貸し出された。",
+      "초호기·2호기·영호기 래핑 바이크가 2025년 10월 4일부터 렌탈819 오다이바에서 대여됐다.",
+      "Motos con diseños Unidad-01, 02 y 00 se alquilaron en Rental 819 Odaiba desde el 4 oct. 2025.",
+      "Des motos Unités-01, 02 et 00 se louaient chez Rental 819 Odaiba dès le 4 oct. 2025."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION RACING 聯乘塗裝電單車2025年9月25日（星期四）公布，2025年10月4日（星期六）11:00至11月30日（星期日）閉店在 Rental 819 台場店（レンタル819お台場）限定出租，預約期2025年9月25日（星期四）11:00至11月30日（星期日）。店址：〒135-0091 東京都港區台場1-6-1，電話03-3599-2235。租金、所需駕照資格與保險條款公布未列，未確認。</p><h4>詳情</h4><p>車款3台：初號機塗裝 YAMAHA YZF-R7（688cc、188kg、座高835mm、13L油箱）、2號機塗裝 KAWASAKI Ninja250（248cc、166kg、座高795mm、14L）、零號機塗裝 HONDA CBR250RR（249cc、168kg、座高790mm、14L），均為2人座。規格來自 Rental 819 專用頁（2026年12月18日查閱）。圖示三車分別標示「エヴァ RT 初号機 YZF-R7」「エヴァ RT2号機 Ninja250」「エヴァ RT 零号機 CBR250RR」；另有EVANGELION 30th Anniv.與EVANGELION RACING 15th Anniversary（SINCE 2010）兩個週年標誌。</p><h4>詳情</h4><p>使用條款（專用頁）：特別塗裝限定車輛，適用 Rental 819 一般貸渡約款；只可在公共道路行駛，禁止賽道與危險駕駛；塗裝損傷不屬一般跌車損害基準，可能按特約另收費用；禁止交通違規或危險行為拍攝。EVANGELION RACING 由 Rana Entertainment 於2010年4月15日因《福音戰士新劇場版》宣傳聯乘組建，2025年為15周年；Rental 819 全國109據點。</p><h4>相關資訊</h4><p>專用頁：<a href=\"https://rental819.com/lp/EVAR2509/\">rental819.com/lp/EVAR2509</a>。</p>",
+      "<h4>概要</h4><p>EVANGELION RACING 聯乘塗裝電單車2025年9月25日（星期四）公布，2025年10月4日（星期六）11:00至11月30日（星期日）閉店喺 Rental 819 台場店（レンタル819お台場）限定出租，預約期2025年9月25日（星期四）11:00至11月30日（星期日）。店址：〒135-0091 東京都港區台場1-6-1，電話03-3599-2235。租金、所需駕照資格同保險條款公布未列，未確認。</p><h4>詳情</h4><p>車款3台：初號機塗裝 YAMAHA YZF-R7（688cc、188kg、座高835mm、13L油箱）、2號機塗裝 KAWASAKI Ninja250（248cc、166kg、座高795mm、14L）、零號機塗裝 HONDA CBR250RR（249cc、168kg、座高790mm、14L），均為2人座。規格來自 Rental 819 專用頁（2026年12月18日查閱）。圖示三車分別標示「エヴァ RT 初号機 YZF-R7」「エヴァ RT2号機 Ninja250」「エヴァ RT 零号機 CBR250RR」；另有EVANGELION 30th Anniv.同EVANGELION RACING 15th Anniversary（SINCE 2010）兩個週年標誌。</p><h4>詳情</h4><p>使用條款（專用頁）：特別塗裝限定車輛，適用 Rental 819 一般貸渡約款；只可喺公共道路行駛，禁止賽道同危險駕駛；塗裝損傷唔屬一般跌車損害基準，可能按特約另收費用；禁止交通違規或危險行為拍攝。EVANGELION RACING 由 Rana Entertainment 於2010年4月15日因《福音戰士新劇場版》宣傳聯乘組建，2025年為15周年；Rental 819 全國109據點。</p><h4>相關資訊</h4><p>專用頁：<a href=\"https://rental819.com/lp/EVAR2509/\">rental819.com/lp/EVAR2509</a>。</p>",
+      "<h4>概要</h4><p>EVANGELION RACING 联乘塗装电單车2025年9月25日（星期四）公布，2025年10月4日（星期六）11:00至11月30日（星期日）闭店在 Rental 819 台场店（レンタル819お台场）限定出租，预约期2025年9月25日（星期四）11:00至11月30日（星期日）。店址：〒135-0091 東京都港区台场1-6-1，电话03-3599-2235。租金、所需驾照资格与保險条款公布未列，未確认。</p><h4>详情</h4><p>车款3台：初号机塗装 YAMAHA YZF-R7（688cc、188kg、座高835mm、13L油箱）、2号机塗装 KAWASAKI Ninja250（248cc、166kg、座高795mm、14L）、零号机塗装 HONDA CBR250RR（249cc、168kg、座高790mm、14L），均为2人座。規格来自 Rental 819 专用页（2026年12月18日查阅）。图示三车分别标示「エヴァ RT 初号機 YZF-R7」「エヴァ RT2号機 Ninja250」「エヴァ RT 零号機 CBR250RR」；另有EVANGELION 30th Anniv.与EVANGELION RACING 15th Anniversary（SINCE 2010）两个周年标志。</p><h4>详情</h4><p>使用条款（专用页）：特別塗装限定车輛，适用 Rental 819 一般貸渡约款；只可在公共道路行驶，禁止赛道与危險驾驶；塗装损傷不属一般跌车损害基準，可能按特约另收费用；禁止交通違規或危險行为拍攝。EVANGELION RACING 由 Rana Entertainment 于2010年4月15日因《福音戰士新劇场版》宣傳联乘組建，2025年为15周年；Rental 819 全国109据点。</p><h4>相关信息</h4><p>专用页：<a href=\"https://rental819.com/lp/EVAR2509/\">rental819.com/lp/EVAR2509</a>。</p>",
+      "<h4>Overview</h4><p>Evangelion Racing wrapped motorcycles were announced Thursday 25 September 2025 and rented only at Rental 819 Odaiba from 11:00 on Saturday 4 October to closing on Sunday 30 November 2025, with reservations from 11:00 on Thursday 25 September to Sunday 30 November 2025. Store: 1-6-1 Daiba, Minato, Tokyo 135-0091; tel. 03-3599-2235. Rental prices, licence requirements and insurance terms were not stated and are unconfirmed.</p><h4>Details</h4><p>Three bikes: Unit-01 YAMAHA YZF-R7 (688cc, 188kg, 835mm seat, 13L tank), Unit-02 KAWASAKI Ninja250 (248cc, 166kg, 795mm seat, 14L), Unit-00 HONDA CBR250RR (249cc, 168kg, 790mm seat, 14L), all two-seaters. Specifications from the Rental 819 campaign page checked 18 December 2026. The diagram labels the bikes Eva RT Unit-01 YZF-R7, Eva RT Unit-02 Ninja250 and Eva RT Unit-00 CBR250RR, with EVANGELION 30th Anniv. and EVANGELION RACING 15th Anniversary (SINCE 2010) logos.</p><h4>Details</h4><p>Terms: specially wrapped limited vehicles under Rental 819's standard rental agreement; public roads only, no circuits or dangerous riding; wrapping damage falls outside standard fall-damage criteria and may incur extra charges under a special agreement; filming involving traffic violations or dangerous acts was prohibited. Evangelion Racing was formed by Rana Entertainment on 15 April 2010 for the Rebuild films and marked 15 years in 2025; Rental 819 had 109 locations nationwide.</p><h4>Related</h4><p>Campaign page: <a href=\"https://rental819.com/lp/EVAR2509/\">rental819.com/lp/EVAR2509</a>.</p>",
+      "<h4>概要</h4><p>エヴァンゲリオンレーシングコラボバイクが2025年9月25日（木）に発表され、2025年10月4日（土）11:00〜11月30日（日）閉店までレンタル819お台場で限定レンタルされた。予約期間は2025年9月25日（木）11:00〜11月30日（日）。店舗は〒135-0091東京都港区台場1-6-1、電話03-3599-2235。レンタル料金・免許資格・保険条件は未掲載で未確認。</p><h4>詳細</h4><p>対象車両は初号機YAMAHA YZF-R7（688cc、188kg、シート高835mm、13L）、2号機KAWASAKI Ninja250（248cc、166kg、シート高795mm、14L）、零号機HONDA CBR250RR（249cc、168kg、シート高790mm、14L）で、いずれも2人乗り。仕様はレンタル819専用ページ（2026年12月18日確認）による。図にはエヴァ RT 初号機 YZF-R7、エヴァ RT2号機 Ninja250、エヴァ RT 零号機 CBR250RRと明記され、EVANGELION 30th Anniv.とEVANGELION RACING 15th Anniversary（SINCE 2010）のロゴも掲載されている。</p><h4>詳細</h4><p>注意事項：特別ラッピングの限定車両で通常のレンタル819貸渡約款が適用され、公道のみ走行可能、サーキットや危険走行は禁止。ラッピング損傷は通常の転倒損害基準の対象外で特約により別途費用がかかる場合があり、交通違反や危険行為を伴う撮影は不可。エヴァンゲリオンレーシングは2010年4月15日にラナエンタテインメントが結成し2025年で15周年、レンタル819は全国109拠点。</p><h4>関連情報</h4><p>専用ページ：<a href=\"https://rental819.com/lp/EVAR2509/\">rental819.com/lp/EVAR2509</a>。</p>",
+      "<h4>개요</h4><p>에반게리온 레이싱 래핑 바이크가 2025년 10월 4일-11월 30일 렌탈819 오다이바에서 한정 대여됐다. 예약 9월 25일 11:00부터.</p><h4>상세</h4><p>초호기 YZF-R7, 2호기 Ninja250, 영호기 CBR250RR. 주소 도쿄 미나토구 다이바 1-6-1. 도식에는 에바 RT 초호기 YZF-R7, 에바 RT 2호기 Ninja250, 에바 RT 영호기 CBR250RR로 표기되고 EVANGELION 30th Anniv.와 EVANGELION RACING 15th Anniversary(SINCE 2010) 로고도 있다.</p><h4>상세</h4><p>공공도로만 주행 가능, 래핑 손상 별도 비용 가능. 요금·면허 조건 미확인.</p><h4>관련 정보</h4><p>전용 페이지 rental819.com/lp/EVAR2509.</p>",
+      "<h4>Resumen</h4><p>Motos Evangelion Racing en alquiler solo en Rental 819 Odaiba del 4 de octubre al 30 de noviembre de 2025; reservas desde el 25 de septiembre.</p><h4>Detalles</h4><p>Unidad-01 YZF-R7, Unidad-02 Ninja250, Unidad-00 CBR250RR. Daiba 1-6-1, Minato, Tokio. El diagrama rotula Eva RT Unidad-01 YZF-R7, Eva RT Unidad-02 Ninja250 y Eva RT Unidad-00 CBR250RR, con logos EVANGELION 30th Anniv. y EVANGELION RACING 15th Anniversary (SINCE 2010).</p><h4>Detalles</h4><p>Solo vías públicas; daños al vinilo con coste extra posible. Precios y licencia sin confirmar.</p><h4>Relacionado</h4><p>Página rental819.com/lp/EVAR2509.</p>",
+      "<h4>Aperçu</h4><p>Motos Evangelion Racing en location uniquement chez Rental 819 Odaiba du 4 octobre au 30 novembre 2025 ; réservations dès le 25 septembre.</p><h4>Détails</h4><p>Unité-01 YZF-R7, Unité-02 Ninja250, Unité-00 CBR250RR. Daiba 1-6-1, Minato, Tokyo. Le schéma nomme Eva RT Unité-01 YZF-R7, Eva RT Unité-02 Ninja250 et Eva RT Unité-00 CBR250RR, avec les logos EVANGELION 30th Anniv. et EVANGELION RACING 15th Anniversary (SINCE 2010).</p><h4>Détails</h4><p>Voies publiques uniquement ; dommages au covering facturables. Prix et permis non confirmés.</p><h4>Liens</h4><p>Page rental819.com/lp/EVAR2509.</p>"
+    ],
+    "d": [
+      "初號機、2 號機及零號機塗裝電單車自 2025 年 10 月 4 日起在台場 Rental 819 出租。",
+      "初號機、2 號機同零號機塗裝電單車由 2025 年 10 月 4 日起喺台場 Rental 819 出租。",
+      "初号机、2 号机及零号机涂装摩托车自 2025 年 10 月 4 日起在台场 Rental 819 出租。",
+      "Unit-01, 02 and 00 wrapped bikes were rented at Rental 819 Odaiba from 4 Oct 2025.",
+      "初号機・2号機・零号機ラッピングバイクが2025年10月4日からレンタル819お台場で貸し出された。",
+      "초호기·2호기·영호기 래핑 바이크가 2025년 10월 4일부터 렌탈819 오다이바에서 대여됐다.",
+      "Motos con diseños Unidad-01, 02 y 00 se alquilaron en Rental 819 Odaiba desde el 4 oct. 2025.",
+      "Des motos Unités-01, 02 et 00 se louaient chez Rental 819 Odaiba dès le 4 oct. 2025."
+    ],
+    "p1": [
+      "出租期：2025-10-04–2025-11-30",
+      "出租期：2025-10-04–2025-11-30",
+      "出租期：2025-10-04–2025-11-30",
+      "Rental: 4 Oct–30 Nov 2025",
+      "レンタル期間：2025-10-04～2025-11-30",
+      "대여 기간: 2025-10-04-2025-11-30",
+      "Alquiler: 4 oct-30 nov 2025",
+      "Location : 4 oct.-30 nov. 2025"
+    ],
+    "p2": [
+      "地點：Rental 819 台場店",
+      "地點：Rental 819 台場店",
+      "地点：Rental 819 台场店",
+      "Venue: Rental 819 Odaiba",
+      "店舗：レンタル819お台場",
+      "장소: 렌탈819 오다이바",
+      "Lugar: Rental 819 Odaiba",
+      "Lieu : Rental 819 Odaiba"
+    ],
+    "gal1": [
+      "三車圖示：エヴァ RT 初号機 YZF-R7、エヴァ RT2号機 Ninja250、エヴァ RT 零号機 CBR250RR",
+      "三車圖示：エヴァ RT 初号機 YZF-R7、エヴァ RT2号機 Ninja250、エヴァ RT 零号機 CBR250RR",
+      "三车图示：エヴァ RT 初号机 YZF-R7、エヴァ RT2号机 Ninja250、エヴァ RT 零号机 CBR250RR",
+      "Three-bike diagram: Eva RT Unit-01 YZF-R7, Eva RT Unit-02 Ninja250, Eva RT Unit-00 CBR250RR",
+      "3車両図：エヴァ RT 初号機 YZF-R7、エヴァ RT2号機 Ninja250、エヴァ RT 零号機 CBR250RR",
+      "세 바이크 도식: 에바 RT 초호기 YZF-R7, 에바 RT 2호기 Ninja250, 에바 RT 영호기 CBR250RR",
+      "Diagrama de tres motos: Eva RT Unidad-01 YZF-R7, Eva RT Unidad-02 Ninja250, Eva RT Unidad-00 CBR250RR",
+      "Schéma des trois motos : Eva RT Unité-01 YZF-R7, Eva RT Unité-02 Ninja250, Eva RT Unité-00 CBR250RR"
+    ],
+    "gal2": [
+      "EVANGELION 30th Anniv. 與 EVANGELION RACING 15th Anniversary（SINCE 2010）週年標誌",
+      "EVANGELION 30th Anniv. 與 EVANGELION RACING 15th Anniversary（SINCE 2010）週年標誌",
+      "EVANGELION 30th Anniv. 与 EVANGELION RACING 15th Anniversary（SINCE 2010）周年标志",
+      "EVANGELION 30th Anniv. and EVANGELION RACING 15th Anniversary (SINCE 2010) logos",
+      "EVANGELION 30th Anniv.とEVANGELION RACING 15th Anniversary（SINCE 2010）のロゴ",
+      "EVANGELION 30th Anniv.와 EVANGELION RACING 15th Anniversary(SINCE 2010) 로고",
+      "Logos EVANGELION 30th Anniv. y EVANGELION RACING 15th Anniversary (SINCE 2010)",
+      "Logos EVANGELION 30th Anniv. et EVANGELION RACING 15th Anniversary (SINCE 2010)"
+    ]
+  },
+  "related": [
+    "collab:v67"
   ],
-  "full": [
-   "<h4>概要</h4><p>初號機、2 號機及零號機塗裝電單車自 2025 年 10 月 4 日起在台場 Rental 819 出租。</p><h4>詳情</h4><p>車款分別為 Yamaha YZF-R7、Kawasaki Ninja 250 及 Honda CBR250RR；預約及使用期至 11 月 30 日。</p>",
-   "<h4>概要</h4><p>初號機、2 號機同零號機塗裝電單車由 2025 年 10 月 4 日起喺台場 Rental 819 出租。</p><h4>詳情</h4><p>車款分別係 Yamaha YZF-R7、Kawasaki Ninja 250 同 Honda CBR250RR；預約同使用期至 11 月 30 日。</p>",
-   "<h4>概要</h4><p>初号机、2 号机及零号机涂装摩托车自 2025 年 10 月 4 日起在台场 Rental 819 出租。</p><h4>详情</h4><p>车款分别为 Yamaha YZF-R7、Kawasaki Ninja 250 及 Honda CBR250RR；预约及使用期至 11 月 30 日。</p>",
-   "<h4>Overview</h4><p>Unit-01, 02 and 00 wrapped bikes were rented at Rental 819 Odaiba from 4 Oct 2025.</p><h4>Details</h4><p>Models were Yamaha YZF-R7, Kawasaki Ninja 250 and Honda CBR250RR respectively; reservations and rentals ran to 30 November.</p>",
-   "<h4>概要</h4><p>初号機・2号機・零号機ラッピングバイクが2025年10月4日からレンタル819お台場で貸し出された。</p><h4>詳細</h4><p>車両はそれぞれYAMAHA YZF-R7、KAWASAKI Ninja250、HONDA CBR250RRで、予約・利用期間は11月30日までだった。</p>",
-   "<h4>개요</h4><p>초호기·2호기·영호기 래핑 바이크가 2025년 10월 4일부터 렌탈819 오다이바에서 대여됐다.</p><h4>상세</h4><p>차종은 각각 YAMAHA YZF-R7, KAWASAKI Ninja250, HONDA CBR250RR이며 예약·이용 기간은 11월 30일까지였다.</p>",
-   "<h4>Resumen</h4><p>Motos con diseños Unidad-01, 02 y 00 se alquilaron en Rental 819 Odaiba desde el 4 oct. 2025.</p><h4>Detalles</h4><p>Modelos: Yamaha YZF-R7, Kawasaki Ninja 250 y Honda CBR250RR; reservas y alquiler hasta el 30 nov.</p>",
-   "<h4>Aperçu</h4><p>Des motos Unités-01, 02 et 00 se louaient chez Rental 819 Odaiba dès le 4 oct. 2025.</p><h4>Détails</h4><p>Modèles : Yamaha YZF-R7, Kawasaki Ninja 250, Honda CBR250RR ; réservations et location jusqu'au 30 nov.</p>"
+  "images": [
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3847a52149c63d6df709b5dcf6c68874.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-acfc6192c92c04cde3a8e18e76eb0d72.webp",
+      "altKey": "gal2"
+    }
   ],
-  "d": [
-   "初號機、2 號機及零號機塗裝電單車自 2025 年 10 月 4 日起在台場 Rental 819 出租。",
-   "初號機、2 號機同零號機塗裝電單車由 2025 年 10 月 4 日起喺台場 Rental 819 出租。",
-   "初号机、2 号机及零号机涂装摩托车自 2025 年 10 月 4 日起在台场 Rental 819 出租。",
-   "Unit-01, 02 and 00 wrapped bikes were rented at Rental 819 Odaiba from 4 Oct 2025.",
-   "初号機・2号機・零号機ラッピングバイクが2025年10月4日からレンタル819お台場で貸し出された。",
-   "초호기·2호기·영호기 래핑 바이크가 2025년 10월 4일부터 렌탈819 오다이바에서 대여됐다.",
-   "Motos con diseños Unidad-01, 02 y 00 se alquilaron en Rental 819 Odaiba desde el 4 oct. 2025.",
-   "Des motos Unités-01, 02 et 00 se louaient chez Rental 819 Odaiba dès le 4 oct. 2025."
-  ],
-  "p1": [
-   "日期／期間：2025-09-25",
-   "日期／期間：2025-09-25",
-   "日期／期间：2025-09-25",
-   "Date / Period: 2025-09-25",
-   "日付・期間：2025-09-25",
-   "날짜·기간：2025-09-25",
-   "Fecha / periodo: 2025-09-25",
-   "Date / période: 2025-09-25"
-  ]
- }
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-18"
 }
