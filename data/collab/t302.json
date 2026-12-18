@@ -45,6 +45,24 @@
       "alt": "限定版外盒與封底金屬質感仕樣",
       "altKey": "gal5",
       "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c7e65dfc96fb7cb47830e3847f6fbcaa.webp",
+      "alt": "《貞本義行畫集 EVANGELION》限定版主視覺",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7ea62f0111f5803b44afc6a76374065c.webp",
+      "alt": "限定版三大特點宣傳圖",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-305a9bfa58a371b5f63ab17a69bb814c.webp",
+      "alt": "限定版宣傳海報",
+      "altKey": "gal8",
+      "strip": 1
     }
   ],
   "sources": [
@@ -62,6 +80,11 @@
       "href": "https://www.eva-info.jp/28006",
       "label": "EVA INFO JP",
       "publishedAt": "2026-11-10"
+    },
+    {
+      "href": "https://promo.kadokawa.co.jp/sadamoto-eva-gashu/",
+      "label": "KADOKAWA",
+      "publishedAt": "2026-04-03"
     }
   ],
   "i18n": {
@@ -164,6 +187,36 @@
       "Metallic limited box and back cover",
       "Metallic limited box and back cover",
       "Metallic limited box and back cover"
+    ],
+    "gal6": [
+      "《貞本義行畫集 EVANGELION》限定版主視覺",
+      "《貞本義行畫集 EVANGELION》限定版主視覺",
+      "《貞本义行画集 EVANGELION》限定版主視覺",
+      "Yoshiyuki Sadamoto Art Book EVANGELION limited edition key visual",
+      "『貞本義行画集 EVANGELION』限定版キービジュアル",
+      "Yoshiyuki Sadamoto Art Book EVANGELION limited edition key visual 사진",
+      "Yoshiyuki Sadamoto Art Book EVANGELION limited edition key visual foto",
+      "Yoshiyuki Sadamoto Art Book EVANGELION limited edition key visual photo"
+    ],
+    "gal7": [
+      "限定版三大特點宣傳圖",
+      "限定版三大特點宣傳圖",
+      "限定版三大特點宣傳图",
+      "Limited edition three features promotional image",
+      "限定版3つの特徴告知画像",
+      "Limited edition three features promotional image 사진",
+      "Limited edition three features promotional image foto",
+      "Limited edition three features promotional image photo"
+    ],
+    "gal8": [
+      "限定版宣傳海報",
+      "限定版宣傳海報",
+      "限定版宣傳海報",
+      "Limited edition promotional poster",
+      "限定版告知ポスター",
+      "Limited edition promotional poster 사진",
+      "Limited edition promotional poster foto",
+      "Limited edition promotional poster photo"
     ]
   },
   "extraCloseDiv": false,
@@ -173,12 +226,12 @@
   "eventPeriod": null,
   "coverage": {
     "sourceImages": 9,
-    "detailsChecked": true,
-    "imagesOmitted": "eva-26490 main image and eva-28006 gal3/gal4 (mini shikishi and Kadostore clear-file set) repeat subjects already shown in the eva-27248 images; included once."
+    "detailsChecked": true
   },
   "related": [
     "news:eva-26490",
     "news:eva-27248",
     "news:eva-28006"
-  ]
+  ],
+  "updatedAt": "2026-12-18"
 }
