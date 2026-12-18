@@ -1,88 +1,208 @@
 {
- "id": "b50",
- "category": "brands",
- "order": 193,
- "regions": [
-  "cn"
- ],
- "search": "EVA TOPTOY 武器系列盲盒 2025 |cat.collab",
- "searchIdx": 1241,
- "unconfirmed": false,
- "titleFallback": "EVA × TOPTOY 武器系列盲盒公布，每隻 69 元",
- "images": [
-  {
-   "src": "/assets/images/img-4bd61eebe8.webp",
-   "alt": "EVA × TOPTOY 武器系列盲盒公布，每隻 69 元 — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://weibo.com/3173412402/PBGBNlCS6",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-07-18"
+  "id": "b50",
+  "category": "brands",
+  "order": 193,
+  "regions": [
+    "cn"
+  ],
+  "search": "EVA TOPTOY 武器系列盲盒 2025 碇真嗣 明日香 綾波麗 真理 渚薰 朗基努斯之槍 69元 414元|cat.collab",
+  "searchIdx": 1241,
+  "unconfirmed": false,
+  "titleFallback": "EVA × TOPTOY 武器系列盲盒（2025）：每隻 69 元、整端 414 元",
+  "images": [
+    {
+      "src": "/assets/images/img-4bd61eebe8.webp",
+      "alt": "EVA × TOPTOY 武器系列盲盒公布，每隻 69 元 — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-61e8762d13eadd7c9ba9d50bc90ef826.webp",
+      "alt": "眼罩明日香雙刀款",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f774cb117a17a16705500e52e1535960.webp",
+      "alt": "紅色插入栓服明日香款",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b4ad82e388513eda99c7259602f80b16.webp",
+      "alt": "綾波麗持盾款",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74de76157a730075ea1c73cddbc601e5.webp",
+      "alt": "長髮綾波麗持槍款",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ebbe2db0eeba7530382c63d11fe608bb.webp",
+      "alt": "真理持步槍款",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cd09670a769d06bc8eefa9b6241ca23e.webp",
+      "alt": "渚薰持朗基努斯之槍款",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-58429b4c85be621f4e95b77d58cfdce7.webp",
+      "alt": "全7款合照",
+      "altKey": "gal7",
+      "strip": 1
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://weibo.com/3173412402/PBGBNlCS6",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-07-18"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5189819275154314",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-07-18"
+    }
+  ],
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "EVA × TOPTOY 武器系列盲盒（2025）：每隻 69 元、整端 414 元",
+      "EVA × TOPTOY 武器系列盲盒（2025）：每隻 69 元、整端 414 元",
+      "EVA × TOPTOY 武器系列盲盒（2025）：每只 69 元、整端 414 元",
+      "EVA × TOPTOY Weapon Blind Box (2025): 69 Yuan Each, 414 Yuan per Case",
+      "EVA×TOPTOY武器ブラインドボックス（2025）：1個69元、1ケース414元",
+      "EVA × TOPTOY 무기 블라인드박스 (2025): 개당 69위안, 케이스 414위안",
+      "Blind box de armas EVA × TOPTOY (2025): 69 yuanes, 414 por caja",
+      "Blind box armes EVA × TOPTOY (2025) : 69 yuans, 414 par carton"
+    ],
+    "o": [
+      "TOPTOY",
+      "TOPTOY",
+      "TOPTOY",
+      "TOPTOY",
+      "TOPTOY",
+      "TOPTOY",
+      "TOPTOY",
+      "TOPTOY"
+    ],
+    "s": [
+      "EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日在中國公布，售價每隻 69 元人民幣、整端 414 元（價格行未能由存檔原文再核實，屬未確認細節）。公布圖 7 款：真嗣持朗基努斯之槍、眼罩明日香雙刀、紅色插入栓服明日香、綾波麗持盾、長髮綾波麗持槍、真理持步槍、渚薰持朗基努斯之槍；轉發抽獎 2 名得獎者 2025 年 8 月 6 日公布。隱藏款、材質尺寸、正式發售日與渠道未確認。",
+      "EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日喺中國公布，售價每隻 69 元人民幣、整端 414 元（價格行未能由存檔原文再核實，屬未確認細節）。公布圖 7 款：真嗣持朗基努斯之槍、眼罩明日香雙刀、紅色插入栓服明日香、綾波麗持盾、長髮綾波麗持槍、真理持步槍、渚薰持朗基努斯之槍；轉發抽獎 2 名得獎者 2025 年 8 月 6 日公布。隱藏款、材質尺寸、正式發售日同渠道未確認。",
+      "EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日在中国公布，售价每只 69 元人民币、整端 414 元（价格行未能由存档原文再核实，属未确认细节）。公布图 7 款：真嗣持朗基努斯之枪、眼罩明日香双刀、红色插入栓服明日香、绫波丽持盾、长发绫波丽持枪、真理持步枪、渚薰持朗基努斯之枪；转发抽奖 2 名得奖者 2025 年 8 月 6 日公布。隐藏款、材质尺寸、正式发售日与渠道未确认。",
+      "The EVA × TOPTOY weapon-series blind box was announced in China on 18 July 2025 at 69 yuan each or 414 yuan per case (the price line could not be re-verified from the archived post and is unconfirmed). Seven designs shown: Shinji and Kaworu with the Spear of Longinus, eyepatch Asuka with twin blades, Asuka in red plugsuit, Rei with shield, long-haired Rei with spear and Mari with rifle; two repost-draw winners were announced on 6 August 2025. Hidden design, materials, size, release date and channels unconfirmed.",
+      "EVA×TOPTOY武器シリーズブラインドボックスは2025年7月18日に中国で発表。1個69元、1ケース414元（価格行はアーカイブ原文で再確認できず未確認）。公開画像は7種：ロンギヌスの槍のシンジとカヲル、双刀の眼帯アスカ、赤プラグスーツのアスカ、盾のレイ、槍の長髪レイ、ライフルのマリ。リポスト抽選の当選者2名は2025年8月6日に発表。シークレット、素材・サイズ、発売日と販路は未確認。",
+      "EVA × TOPTOY 무기 시리즈 블라인드박스는 2025년 7월 18일 중국에서 발표됐습니다. 개당 69위안, 케이스 414위안(가격 행은 아카이브 원문으로 재확인되지 않아 미확인). 공개된 7종은 롱기누스의 창 신지와 카오루, 쌍검 안대 아스카, 붉은 플러그슈트 아스카, 방패 레이, 창 든 긴 머리 레이, 라이플 마리이며 리포스트 추첨 당첨자 2명은 2025년 8월 6일 발표됐습니다. 히든 디자인, 재질·크기, 발매일과 판매처는 미확인입니다.",
+      "El blind box de armas EVA × TOPTOY se anunció en China el 18 de julio de 2025 a 69 yuanes o 414 por caja (la línea de precio no pudo reverificarse en la publicación archivada y está sin confirmar). Siete diseños: Shinji y Kaworu con la Lanza de Longinus, Asuka con parche y dobles cuchillas, Asuka con plugsuit rojo, Rei con escudo, Rei de pelo largo con lanza y Mari con rifle; los dos ganadores del sorteo se anunciaron el 6 de agosto de 2025. Diseño oculto, materiales, tamaño, fecha y canales sin confirmar.",
+      "Le blind box armes EVA × TOPTOY a été annoncé en Chine le 18 juillet 2025 à 69 yuans ou 414 par carton (la ligne de prix n’a pas pu être revérifiée dans la publication archivée, non confirmée). Sept modèles : Shinji et Kaworu avec la Lance de Longinus, Asuka au cache-œil et doubles lames, Asuka en plugsuit rouge, Rei au bouclier, Rei cheveux longs à la lance et Mari au fusil ; les deux gagnants du tirage ont été annoncés le 6 août 2025. Modèle caché, matériaux, taille, date et canaux non confirmés."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日公布，售價每隻 69 元、整端 414 元，豐富角色姿勢還原動畫名場面。</p><h4>內容與展開</h4><p>系列新增角色與機體對應配件，圖中真嗣手持朗基努斯之槍。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>2025-07-18｜EVA × TOPTOY 武器系列盲盒公布，每隻 69 元</h4><h4>概要</h4><p>EVA × TOPTOY 武器系列盲盒2025年7月18日（星期五）在中國公布，售價每隻69元人民幣、整端414元。系列以豐富角色姿勢與新增的角色、機體對應配件還原動畫名場面；公布圖共7款角色：碇真嗣手持朗基努斯之槍、眼罩明日香雙刀、紅色插入栓服明日香、綾波麗持盾、長髮綾波麗持槍、真希波・真理・伊拉絲多莉亞斯持步槍、渚薰持朗基努斯之槍，另有7款合照。哪款屬隱藏款、材質尺寸與正式發售日、販售渠道原文未列，未確認。</p><h4>詳情</h4><p>公布帖同時舉行轉發加關注抽獎，抽2位各送1盒 EVA 武器系列；2025年8月6日（星期三）已公布2名得獎者。</p><h4>相關資訊</h4><p>價格行在存檔帖文截斷處之後，69元／414元沿用原記錄與聯動卡記載，未能於2026年12月19日重檢時由原文全文再核實，屬未確認細節。</p>",
+      "<h4>聯動概要</h4><p>EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日公布，售價每隻 69 元、整端 414 元，豐富角色姿勢還原動畫名場面。</p><h4>內容與展開</h4><p>系列新增角色與機體對應配件，圖中真嗣手持朗基努斯之槍。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>2025-07-18｜EVA × TOPTOY 武器系列盲盒公布，每隻 69 元</h4><h4>概要</h4><p>EVA × TOPTOY 武器系列盲盒2025年7月18日（星期五）喺中國公布，售價每隻69元人民幣、整端414元。系列以豐富角色姿勢同新增嘅角色、機體對應配件還原動畫名場面；公布圖共7款角色：碇真嗣手持朗基努斯之槍、眼罩明日香雙刀、紅色插入栓服明日香、綾波麗持盾、長髮綾波麗持槍、真希波・真理・伊拉絲多莉亞斯持步槍、渚薰持朗基努斯之槍，另有7款合照。哪款屬隱藏款、材質尺寸同正式發售日、販售渠道原文未列，未確認。</p><h4>詳情</h4><p>公布帖同時舉行轉發加關注抽獎，抽2位各送1盒 EVA 武器系列；2025年8月6日（星期三）已公布2名得獎者。</p><h4>相關資訊</h4><p>價格行喺存檔帖文截斷處之後，69元／414元沿用原記錄同聯動卡記載，未能於2026年12月19日重檢時由原文全文再核實，屬未確認細節。</p>",
+      "<h4>联动概要</h4><p>EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日公布，售价每只 69 元、整端 414 元，丰富角色姿势还原动画名场面。</p><h4>内容与展开</h4><p>系列新增角色与机体对应配件，图中真嗣手持朗基努斯之枪。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>2025-07-18｜EVA × TOPTOY 武器系列盲盒公布，每只 69 元</h4><h4>概要</h4><p>EVA × TOPTOY 武器系列盲盒2025年7月18日（星期五）在中国公布，售价每只69元人民幣、整端414元。系列以豐富角色姿勢与新增的角色、机体对应配件还原动画名场面；公布图共7款角色：碇真嗣手持朗基努斯之枪、眼罩明日香双刀、紅色插入栓服明日香、绫波丽持盾、长发绫波丽持枪、真希波・真理・伊拉絲多莉亞斯持步枪、渚薰持朗基努斯之枪，另有7款合照。哪款属隐藏款、材质尺寸与正式发售日、贩售渠道原文未列，未確认。</p><h4>详情</h4><p>公布帖同时举行转发加关注抽奖，抽2位各送1盒 EVA 武器系列；2025年8月6日（星期三）已公布2名得奖者。</p><h4>相关信息</h4><p>价格行在存檔帖文截斷处之后，69元／414元沿用原记录与联动卡记载，未能于2026年12月19日重檢时由原文全文再核實，属未確认細節。</p>",
+      "<h4>Overview</h4><p>The EVA × TOPTOY weapon series blind box was announced 18 Jul 2025 at 69 yuan each or 414 yuan per case, recreating famous scenes.</p><h4>Content</h4><p>New character and Eva accessories are included; Shinji holds the Spear of Longinus in the image.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>2025-07-18｜EVA × TOPTOY weapon blind box, 69 yuan each</h4><h4>Overview</h4><p>The EVA x TOPTOY weapon-series blind box was announced in China on Friday 18 July 2025 at 69 yuan each or 414 yuan per case, recreating famous scenes with varied poses and new character and unit accessories. The seven designs shown are Shinji with the Spear of Longinus, eyepatch Asuka with twin blades, Asuka in red plugsuit, Rei with shield, long-haired Rei with spear, Mari with rifle and Kaworu with the Spear of Longinus, plus a group shot. Which design is hidden, materials, size, release date and channels were not stated and are unconfirmed.</p><h4>Details</h4><p>The announcement post ran a repost-and-follow draw giving one box each to two winners, announced on Wednesday 6 August 2025.</p><h4>Related</h4><p>The price line falls after the truncation point in the archived post text; 69/414 yuan is retained from the existing record and collab card and could not be re-verified from the full original on 19 December 2026, so it is unconfirmed.</p>",
+      "<h4>概要</h4><p>EVA×TOPTOY武器シリーズが2025年7月18日に発表。1個69元、1ケース414元で名場面を再現。</p><h4>内容と展開</h4><p>キャラと機体の新規パーツ付き。画像はロンギヌスの槍を持つシンジ。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>2025-07-18｜EVA×TOPTOY武器ブラインドボックス、69元</h4><h4>概要</h4><p>EVA×TOPTOY武器シリーズブラインドボックスが2025年7月18日（金）に中国で発表され、1個69元、1ケース414元。シンジ（ロンギヌスの槍）、眼帯アスカ、赤プラグスーツのアスカ、レイ（盾）、長髪レイ（槍）、マリ（ライフル）、カヲル（ロンギヌスの槍）の7種と集合写真が公開された。シークレット、素材、サイズ、発売日、販売渠道は未掲載で未確認。</p><h4>詳細</h4><p>発表投稿では転載＋フォロー抽選で2名に各1箱が贈られ、2025年8月6日（水）に当選者が発表された。</p><h4>関連情報</h4><p>価格は既存記録の記載を保持し、2026年12月19日に原文全文で再確認できなかったため未確認。</p>",
+      "<h4>개요</h4><p>EVA × TOPTOY 무기 시리즈가 2025년 7월 18일 발표. 개당 69위안, 케이스 414위안으로 명장면 재현.</p><h4>내용과 전개</h4><p>캐릭터와 기체 신규 파츠 포함. 이미지는 롱기누스의 창을 든 신지.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>2025-07-18｜EVA × TOPTOY 무기 블라인드박스, 69위안</h4><h4>개요</h4><p>EVA × TOPTOY 무기 시리즈 블라인드박스 2025년 7월 18일 중국 발표, 개당 69위안·케이스 414위안. 신지, 아스카 2종, 레이 2종, 마리, 카오루 전 7종.</p><h4>상세</h4><p>리포스트+팔로우 추첨으로 2명에게 각 1박스, 8월 6일 당첨자 발표.</p><h4>관련 정보</h4><p>가격은 기존 기록 유지, 원문 전문 재확인 불가로 미확정.</p>",
+      "<h4>Resumen</h4><p>Blind box de armas EVA × TOPTOY anunciado el 18 jul 2025, 69 yuanes o 414 por caja.</p><h4>Contenido</h4><p>Nuevos accesorios; Shinji con la Lanza de Longinus.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>2025-07-18｜Blind box de armas TOPTOY, 69 yuanes</h4><h4>Resumen</h4><p>Blind box de armas EVA x TOPTOY anunciado en China el 18 de julio de 2025, 69 yuanes o 414 por caja, con siete diseños de Shinji, Asuka, Rei, Mari y Kaworu.</p><h4>Detalles</h4><p>Sorteo por republicar y seguir: dos ganadores, anunciados el 6 de agosto de 2025.</p><h4>Relacionado</h4><p>Precio retenido del registro existente, sin re-verificar en el original completo.</p>",
+      "<h4>Aperçu</h4><p>Blind box armes EVA × TOPTOY annoncé le 18 juil. 2025, 69 yuans ou 414 par carton.</p><h4>Contenu</h4><p>Nouveaux accessoires ; Shinji avec la Lance de Longinus.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>2025-07-18｜Blind box armes TOPTOY, 69 yuans</h4><h4>Aperçu</h4><p>Blind box armes EVA x TOPTOY annoncé en Chine le 18 juillet 2025, 69 yuans ou 414 par carton, sept modèles Shinji, Asuka, Rei, Mari et Kaworu.</p><h4>Détails</h4><p>Tirage par republication et suivi : deux gagnants annoncés le 6 août 2025.</p><h4>Liens</h4><p>Prix conservé du registre existant, non revérifié dans l'original complet.</p>"
+    ],
+    "alt": [
+      "EVA × TOPTOY 武器系列盲盒公布，每隻 69 元 — 相關圖片",
+      "EVA × TOPTOY 武器系列盲盒公布，每隻 69 元 — 相關圖片",
+      "EVA × TOPTOY 武器系列盲盒公布，每只 69 元 — 相關圖片",
+      "EVA × TOPTOY weapon blind box, 69 yuan each — 相關圖片",
+      "EVA×TOPTOY武器ブラインドボックス、69元 — 相關圖片",
+      "EVA × TOPTOY 무기 블라인드박스, 69위안 — 相關圖片",
+      "Blind box de armas TOPTOY, 69 yuanes — 相關圖片",
+      "Blind box armes TOPTOY, 69 yuans — 相關圖片"
+    ],
+    "gal1": [
+      "眼罩明日香雙刀款",
+      "眼罩明日香雙刀款",
+      "眼罩明日香双刀款",
+      "Eyepatch Asuka twin-blades design",
+      "Eyepatch Asuka twin-blades designの画像",
+      "Eyepatch Asuka twin-blades design 이미지",
+      "Imagen: Eyepatch Asuka twin-blades design",
+      "Image : Eyepatch Asuka twin-blades design"
+    ],
+    "gal2": [
+      "紅色插入栓服明日香款",
+      "紅色插入栓服明日香款",
+      "紅色插入栓服明日香款",
+      "Asuka in red plugsuit design",
+      "Asuka in red plugsuit designの画像",
+      "Asuka in red plugsuit design 이미지",
+      "Imagen: Asuka in red plugsuit design",
+      "Image : Asuka in red plugsuit design"
+    ],
+    "gal3": [
+      "綾波麗持盾款",
+      "綾波麗持盾款",
+      "绫波丽持盾款",
+      "Rei with shield design",
+      "Rei with shield designの画像",
+      "Rei with shield design 이미지",
+      "Imagen: Rei with shield design",
+      "Image : Rei with shield design"
+    ],
+    "gal4": [
+      "長髮綾波麗持槍款",
+      "長髮綾波麗持槍款",
+      "长发绫波丽持枪款",
+      "Long-haired Rei with spear design",
+      "Long-haired Rei with spear designの画像",
+      "Long-haired Rei with spear design 이미지",
+      "Imagen: Long-haired Rei with spear design",
+      "Image : Long-haired Rei with spear design"
+    ],
+    "gal5": [
+      "真理持步槍款",
+      "真理持步槍款",
+      "真理持步枪款",
+      "Mari with rifle design",
+      "Mari with rifle designの画像",
+      "Mari with rifle design 이미지",
+      "Imagen: Mari with rifle design",
+      "Image : Mari with rifle design"
+    ],
+    "gal6": [
+      "渚薰持朗基努斯之槍款",
+      "渚薰持朗基努斯之槍款",
+      "渚薰持朗基努斯之枪款",
+      "Kaworu with Spear of Longinus design",
+      "Kaworu with Spear of Longinus designの画像",
+      "Kaworu with Spear of Longinus design 이미지",
+      "Imagen: Kaworu with Spear of Longinus design",
+      "Image : Kaworu with Spear of Longinus design"
+    ],
+    "gal7": [
+      "全7款合照",
+      "全7款合照",
+      "全7款合照",
+      "All seven designs group shot",
+      "All seven designs group shotの画像",
+      "All seven designs group shot 이미지",
+      "Imagen: All seven designs group shot",
+      "Image : All seven designs group shot"
+    ]
   },
-  {
-   "href": "https://m.weibo.cn/detail/5189819275154314",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-07-18"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "EVA × TOPTOY 武器系列盲盒公布，每隻 69 元",
-   "EVA × TOPTOY 武器系列盲盒公布，每隻 69 元",
-   "EVA × TOPTOY 武器系列盲盒公布，每只 69 元",
-   "EVA × TOPTOY weapon blind box, 69 yuan each",
-   "EVA×TOPTOY武器ブラインドボックス、69元",
-   "EVA × TOPTOY 무기 블라인드박스, 69위안",
-   "Blind box de armas TOPTOY, 69 yuanes",
-   "Blind box armes TOPTOY, 69 yuans"
+  "publishedAt": "2025-07-18",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "related": [
+    "news:weibo-toptoy-weapon-blind-box-20250718"
   ],
-  "o": [
-   "TOPTOY",
-   "TOPTOY",
-   "TOPTOY",
-   "TOPTOY",
-   "TOPTOY",
-   "TOPTOY",
-   "TOPTOY",
-   "TOPTOY"
-  ],
-  "s": [
-   "EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日公布，售價每隻 69 元、整端 414 元，豐富角色姿勢還原動畫名場面。",
-   "EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日公布，售價每隻 69 元、整端 414 元，豐富角色姿勢還原動畫名場面。",
-   "EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日公布，售价每只 69 元、整端 414 元，丰富角色姿势还原动画名场面。",
-   "The EVA × TOPTOY weapon series blind box was announced 18 Jul 2025 at 69 yuan each or 414 yuan per case, recreating famous scenes.",
-   "EVA×TOPTOY武器シリーズが2025年7月18日に発表。1個69元、1ケース414元で名場面を再現。",
-   "EVA × TOPTOY 무기 시리즈가 2025년 7월 18일 발표. 개당 69위안, 케이스 414위안으로 명장면 재현.",
-   "Blind box de armas EVA × TOPTOY anunciado el 18 jul 2025, 69 yuanes o 414 por caja.",
-   "Blind box armes EVA × TOPTOY annoncé le 18 juil. 2025, 69 yuans ou 414 par carton."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日公布，售價每隻 69 元、整端 414 元，豐富角色姿勢還原動畫名場面。</p><h4>內容與展開</h4><p>系列新增角色與機體對應配件，圖中真嗣手持朗基努斯之槍。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p>",
-   "<h4>聯動概要</h4><p>EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日公布，售價每隻 69 元、整端 414 元，豐富角色姿勢還原動畫名場面。</p><h4>內容與展開</h4><p>系列新增角色與機體對應配件，圖中真嗣手持朗基努斯之槍。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p>",
-   "<h4>联动概要</h4><p>EVA × TOPTOY 武器系列盲盒 2025 年 7 月 18 日公布，售价每只 69 元、整端 414 元，丰富角色姿势还原动画名场面。</p><h4>内容与展开</h4><p>系列新增角色与机体对应配件，图中真嗣手持朗基努斯之枪。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p>",
-   "<h4>Overview</h4><p>The EVA × TOPTOY weapon series blind box was announced 18 Jul 2025 at 69 yuan each or 414 yuan per case, recreating famous scenes.</p><h4>Content</h4><p>New character and Eva accessories are included; Shinji holds the Spear of Longinus in the image.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p>",
-   "<h4>概要</h4><p>EVA×TOPTOY武器シリーズが2025年7月18日に発表。1個69元、1ケース414元で名場面を再現。</p><h4>内容と展開</h4><p>キャラと機体の新規パーツ付き。画像はロンギヌスの槍を持つシンジ。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p>",
-   "<h4>개요</h4><p>EVA × TOPTOY 무기 시리즈가 2025년 7월 18일 발표. 개당 69위안, 케이스 414위안으로 명장면 재현.</p><h4>내용과 전개</h4><p>캐릭터와 기체 신규 파츠 포함. 이미지는 롱기누스의 창을 든 신지.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p>",
-   "<h4>Resumen</h4><p>Blind box de armas EVA × TOPTOY anunciado el 18 jul 2025, 69 yuanes o 414 por caja.</p><h4>Contenido</h4><p>Nuevos accesorios; Shinji con la Lanza de Longinus.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p>",
-   "<h4>Aperçu</h4><p>Blind box armes EVA × TOPTOY annoncé le 18 juil. 2025, 69 yuans ou 414 par carton.</p><h4>Contenu</h4><p>Nouveaux accessoires ; Shinji avec la Lance de Longinus.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p>"
-  ],
-  "alt": [
-   "EVA × TOPTOY 武器系列盲盒公布，每隻 69 元 — 相關圖片",
-   "EVA × TOPTOY 武器系列盲盒公布，每隻 69 元 — 相關圖片",
-   "EVA × TOPTOY 武器系列盲盒公布，每只 69 元 — 相關圖片",
-   "EVA × TOPTOY weapon blind box, 69 yuan each — 相關圖片",
-   "EVA×TOPTOY武器ブラインドボックス、69元 — 相關圖片",
-   "EVA × TOPTOY 무기 블라인드박스, 69위안 — 相關圖片",
-   "Blind box de armas TOPTOY, 69 yuanes — 相關圖片",
-   "Blind box armes TOPTOY, 69 yuans — 相關圖片"
-  ]
- },
- "publishedAt": "2025-07-18",
- "publishedStatus": "confirmed",
- "eventPeriod": null
+  "coverage": {
+    "sourceImages": 8,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-19"
 }
