@@ -60,7 +60,7 @@ function writeStub(prefix, section, id, targetPath) {
 
 for (const [section, items] of Object.entries(slugs)) {
   for (const [id, slug] of Object.entries(items)) {
-    if (id === slug) continue;
+    if (typeof slug !== 'string' || id === slug) continue;
     for (const prefix of PREFIXES) {
       writeStub(prefix, section, id, `/${section}/${slug}/`);
     }
@@ -68,6 +68,7 @@ for (const [section, items] of Object.entries(slugs)) {
 }
 /* Collaboration cards that used to live under /impact/. */
 for (const [id, slug] of Object.entries(slugs.collab ?? {})) {
+  if (typeof slug !== 'string') continue;
   for (const prefix of PREFIXES) {
     writeStub(prefix, 'impact', slug, `/collab/${slug}/`);
     if (id !== slug) writeStub(prefix, 'impact', id, `/collab/${slug}/`);
