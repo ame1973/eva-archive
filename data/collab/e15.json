@@ -1,178 +1,307 @@
 {
- "id": "e15",
- "category": "events",
- "order": 142,
- "regions": [
-  "jp"
- ],
- "search": "EVA FM EVA 30.0 TOKYO FM JFN 電台 廣播 高橋洋子 緒方惠美 壇蜜 乃木坂46 2025 2026 |cat.collab",
- "searchIdx": 1190,
- "unconfirmed": false,
- "titleFallback": "TOKYO FM《FM EVA 30.0》電台節目（2025–2026）",
- "images": [
-  {
-   "src": "/assets/images/collab-e15.webp",
-   "alt": "TOKYO FM《FM EVA 30.0》電台節目（2025–2026） — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  },
-  {
-   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5e8f8114cb83cce9cc6bf0a184acdbae.webp",
-   "alt": "FM EVA 30.0 周邊 vol.2 主視覺 — 圖 1",
-   "altKey": "gal1",
-   "strip": 1
-  },
-  {
-   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c969a89aca5fbee3c3505a71ea20bc4e.webp",
-   "alt": "FM EVA 30.0 小袋全 7 種 — 圖 2",
-   "altKey": "gal2",
-   "strip": 1
-  },
-  {
-   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-61ef64e4119ffbe8a225437379443bc0.webp",
-   "alt": "FM EVA 30.0 手巾全 8 種 — 圖 3",
-   "altKey": "gal3",
-   "strip": 1
-  },
-  {
-   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-84e7d900ae279782b2afd76112148ea6.webp",
-   "alt": "FM EVA 30.0 亞克力磚、透明文件夾與貼紙 — 圖 4",
-   "altKey": "gal4",
-   "strip": 1
-  }
- ],
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/24093",
-   "label": "EVA INFO JP",
-   "publishedAt": "2025-06-06"
-  },
-  {
-   "href": "https://www.eva-info.jp/25105",
-   "label": "EVA INFO JP",
-   "publishedAt": "2025-09-25"
-  },
-  {
-   "href": "https://www.eva-info.jp/25369",
-   "label": "EVA INFO JP",
-   "publishedAt": "2025-10-24"
-  },
-  {
-   "href": "https://www.eva-info.jp/25600",
-   "label": "EVA INFO JP",
-   "publishedAt": "2025-11-21"
-  },
-  {
-   "href": "https://www.eva-info.jp/26643",
-   "label": "EVA INFO JP",
-   "publishedAt": "2026-04-27"
-  }
- ],
- "i18n": {
-  "t": [
-   "TOKYO FM《FM EVA 30.0》電台節目（2025–2026）",
-   "TOKYO FM《FM EVA 30.0》電台節目（2025–2026）",
-   "TOKYO FM《FM EVA 30.0》电台节目（2025–2026）",
-   "TOKYO FM Radio Programme FM EVA 30.0 (2025–2026)",
-   "TOKYO FM レギュラーラジオ『FM EVA 30.0』（2025–2026）",
-   "TOKYO FM 라디오 프로그램 『FM EVA 30.0』 (2025–2026)",
-   "Programa de radio FM EVA 30.0 de TOKYO FM (2025–2026)",
-   "Émission de radio FM EVA 30.0 de TOKYO FM (2025–2026)"
+  "id": "e15",
+  "category": "events",
+  "order": 142,
+  "regions": [
+    "jp"
   ],
-  "o": [
-   "TOKYO FM／JFN 全國 38 台",
-   "TOKYO FM／JFN 全國 38 台",
-   "TOKYO FM／JFN 全国 38 台",
-   "TOKYO FM / JFN 38 stations",
-   "TOKYO FM／JFN全国38局",
-   "TOKYO FM／JFN 전국 38국",
-   "TOKYO FM / 38 emisoras JFN",
-   "TOKYO FM / 38 stations JFN"
+  "search": "EVA FM EVA 30.0 TOKYO FM JFN 電台 廣播 高橋洋子 緒方惠美 壇蜜 乃木坂46 2025 2026 東京タワー 東京鐵塔 ライトアップ 亮燈 Club333 松澤ネキ 芦沢ムネト #FMEVA30 Amazon Music podcast|cat.collab",
+  "searchIdx": 1190,
+  "unconfirmed": false,
+  "titleFallback": "TOKYO FM《FM EVA 30.0》電台節目（2025–2026）",
+  "images": [
+    {
+      "src": "/assets/images/collab-e15.webp",
+      "alt": "TOKYO FM《FM EVA 30.0》電台節目（2025–2026） — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5e8f8114cb83cce9cc6bf0a184acdbae.webp",
+      "alt": "FM EVA 30.0 周邊 vol.2 主視覺 — 圖 1",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c969a89aca5fbee3c3505a71ea20bc4e.webp",
+      "alt": "FM EVA 30.0 小袋全 7 種 — 圖 2",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-61ef64e4119ffbe8a225437379443bc0.webp",
+      "alt": "FM EVA 30.0 手巾全 8 種 — 圖 3",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-84e7d900ae279782b2afd76112148ea6.webp",
+      "alt": "FM EVA 30.0 亞克力磚、透明文件夾與貼紙 — 圖 4",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63822553a5df0c472d20c74c0227dcb7.webp",
+      "alt": "FM EVA 30.0 慶典前夕特別篇主視覺，松澤ネキ與芦沢ムネト，2026 年 2 月 7 日 22:30 播出",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-51d49268ea057819ee50c220b23a8062.webp",
+      "alt": "FM EVA 30.0 × 東京鐵塔 2026.2.21 亮燈主視覺",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-81819bad98e0e1581c19579dafba3479.webp",
+      "alt": "東京鐵塔初號機配色亮燈效果圖",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-85554b121f905479b1899d02edeef05e.webp",
+      "alt": "「FM EVA 30.0」節目原創貼紙（非賣品）",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7142ca64709535efbc773934157a4d11.webp",
+      "alt": "第 2 彈視覺：五位駕駛員在電台錄音室",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7ae16f9868fab98f1784ea864af82d0b.webp",
+      "alt": "第 3 彈視覺：NERV 職員在導播室",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-36048a73706a59a8f6527d4fb8bea4ff.webp",
+      "alt": "「FM EVA 30.0」聯乘周邊：T 恤、手提袋、亞克力磚",
+      "altKey": "gal11",
+      "strip": 1
+    }
   ],
-  "s": [
-   "開台 55 周年的 TOKYO FM 與 30 周年的 EVA 合作，2025 年 10 月 4 日起逢周六 22:30 於 38 台播《FM EVA 30.0》至 2026 年 3 月。 Amazon Music 獨家配信播客《FM EVA 30.0》節目周邊 vol.2，2026 年 4 月 28 日 15 時起預售；節目原為 2025 年 10 月至 2026 年 3 月 JFN 38 台聯播的 30 周年電台節目。",
-   "開台 55 周年嘅 TOKYO FM 同 30 周年嘅 EVA 合作，2025 年 10 月 4 日起逢周六 22:30 喺 38 台播《FM EVA 30.0》至 2026 年 3 月。 Amazon Music 獨家配信播客《FM EVA 30.0》節目周邊 vol.2，4 月 28 日 15 時起預售；節目原為 2025 年 10 月至 2026 年 3 月 JFN 38 台聯播嘅 30 周年電台節目。",
-   "开台 55 周年的 TOKYO FM 与 30 周年的 EVA 合作，2025 年 10 月 4 日起逢周六 22:30 于 38 台播《FM EVA 30.0》至 2026 年 3 月。 Amazon Music 独家配信播客《FM EVA 30.0》节目周边 vol.2，2026 年 4 月 28 日 15 时起预售；节目原为 2025 年 10 月至 2026 年 3 月 JFN 38 台联播的 30 周年电台节目。",
-   "TOKYO FM, marking 55 years, collaborated with 30th-anniversary Evangelion on FM EVA 30.0, Saturdays 22:30 on 38 stations from 4 October 2025 to March 2026. Goods vol.2 for podcast FM EVA 30.0, exclusive on Amazon Music, go on pre-sale 28 April at 15:00; it aired Oct 2025–Mar 2026 on 38 JFN stations for the 30th anniversary.",
-   "開局55周年のTOKYO FMと30周年のエヴァンゲリオンがコラボし、レギュラーラジオ『FM EVA 30.0』を2025年10月4日より毎週土曜22:30に全国38局で2026年3月まで放送。 Amazon Musicで独占配信中のポッドキャスト番組『FM EVA 30.0』の番組グッズ vol.2の予約販売が4月28日(火) 15:00よりスタートします！",
-   "개국 55주년 TOKYO FM과 30주년 에반게리온이 협업해 정규 라디오 『FM EVA 30.0』을 2025년 10월 4일부터 매주 토요일 22:30 전국 38국에서 2026년 3월까지 방송했다. Amazon Music 독점 팟캐스트 FM EVA 30.0 프로그램 굿즈 vol.2가 4월 28일 15시부터 예약 판매되며 프로그램은 2025년 10월~2026년 3월 JFN 38국에서 방송됐다.",
-   "TOKYO FM, en su 55.º aniversario, colaboró con Evangelion en su 30.º aniversario en FM EVA 30.0, los sábados a las 22:30 en 38 emisoras desde el 4 de octubre de 2025 hasta marzo de 2026. Productos vol. 2 del podcast FM EVA 30.0, exclusivo en Amazon Music, en preventa el 28 de abril; se emitió en 38 emisoras JFN.",
-   "TOKYO FM, pour ses 55 ans, a collaboré avec Evangelion pour ses 30 ans dans FM EVA 30.0, le samedi à 22 h 30 sur 38 stations du 4 octobre 2025 à mars 2026. Produits vol. 2 du podcast FM EVA 30.0, exclusif Amazon Music, en prévente le 28 avril ; diffusé sur 38 stations JFN."
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/24093",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-06-06"
+    },
+    {
+      "href": "https://www.eva-info.jp/25105",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-09-25"
+    },
+    {
+      "href": "https://www.eva-info.jp/25369",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-10-24"
+    },
+    {
+      "href": "https://www.eva-info.jp/25600",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-11-21"
+    },
+    {
+      "href": "https://www.eva-info.jp/26643",
+      "label": "EVA INFO JP",
+      "publishedAt": "2026-04-27"
+    },
+    {
+      "href": "https://www.eva-info.jp/26034",
+      "label": "EVA INFO JP",
+      "publishedAt": "2026-02-03"
+    },
+    {
+      "href": "https://www.eva-info.jp/26081",
+      "label": "EVA INFO JP",
+      "publishedAt": "2026-02-10"
+    },
+    {
+      "href": "https://tfm.co.jp/fmeva30/",
+      "label": "TOKYO FM「FM EVA 30.0」",
+      "publishedAt": null
+    }
   ],
-  "p": [
-   "<h4>聯動概要</h4><p>2025 年 4 月開台 55 周年的 TOKYO FM 與同年 10 月迎來 30 周年的《新世紀福音戰士》系列合作。TOKYO FM 以官方媒體夥伴身分參與 2026 年 2 月舉行的 30 周年活動「EVANGELION:30+」，並製作特別節目；其後公布常規電台節目《FM EVA 30.0》，自 2025 年 10 月 4 日起逢星期六 22:30 於 TOKYO FM 等 JFN 全國 38 台播出，播至 2026 年 3 月。首集嘉賓為演唱 TV 版主題曲「殘酷天使的行動綱領」的高橋洋子，10 月 4 日亦正好是 1995 年 TV 版首播日；節目公開了初號機與夜間東京鐵塔並立的新繪插圖，Amazon Music 則逢翌周三中午獨家配信特別剪輯播客版。</p><h4>內容與展開</h4><p>節目邀請與作品有關的創作者、歌手及聲優談製作秘話與個人體驗。2025 年 10 月公開第二彈聯乘插圖，描繪五名駕駛員到訪 TOKYO FM 錄音室；10 月 25 日一集播出碇真嗣聲優緒方惠美與壇蜜的首次對談，壇蜜談實時追看 TV 版的衝擊與喜愛場景台詞，緒方則稱 EVA 如另一段 14 歲記憶。11 月 22 日第 8 回由乃木坂46 井上和與賀喜遙香報道在東京 City View 舉行的 30 周年展「ALL OF EVANGELION」，ATAC 研究員辻壯一講解展覽重點與檔案保存；該集 11 月 26 日中午另於 Amazon Music 以播客配信，展覽至 2026 年 1 月 12 日。</p><h4>2026-04-27｜FM EVA 30.0 節目周邊 vol.2 預售開始</h4><p>Amazon Music 獨家配信播客《FM EVA 30.0》節目周邊 vol.2，已於 2026 年 4 月 28 日（星期二）15:00 起在 TOKYO FM 官方購物網站預售。節目原於 2025 年 10 月至 2026 年 3 月，每週六 22:30–22:55 在 TOKYO FM 等 JFN 38 台播出，以紀念系列 30 周年，現以特別編輯版在 Amazon Music 配信。</p><p>周邊使用為節目新繪的 3 種插圖，陣容包括小袋（全 7 種，約 W330×H240mm，聚酯／TPU，2,500 日圓）、手巾（全 8 種，W250×H250mm，1,500 日圓）、亞克力磚（全 2 種，約 W148×H100×D20mm，4,500 日圓）、A4 透明文件夾 3 張套裝（1,500 日圓）及貼紙 3 張套裝（60×85mm，1,200 日圓），價格均含稅。小袋與手巾另備角色別設計。</p><p>亞克力磚除曾在 2 月「EVANGELION:30+;」會場先行販售並受歡迎的第 2 彈視覺外，今次加入第 3 彈視覺，描繪角色身處 TOKYO FM 錄音室。數量有限，售完即止，規格可能未經預告變更。</p><p>小袋為昇華轉寫印刷，手巾為噴墨全彩印刷，貼紙為全彩印刷，亞克力磚為 20mm 厚透明亞克力。TOKYO FM 官方購物網站的預約商品頁列明：預約自 2026 年 4 月 28 日（星期二）15:00 起，2026 年 6 月 25 日（星期四）起陸續發貨（可能因製造／發貨情況前後調整）；FM EVA 30.0 官方周邊不可與其他商品同捆發貨，須分開結帳。圖片為示意圖。節目網站：<a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>；購物頁：<a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>；播客：<a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>。</p>",
-   "<h4>聯動概要</h4><p>2025 年 4 月開台 55 周年嘅 TOKYO FM 同同年 10 月迎來 30 周年嘅《新世紀福音戰士》系列合作。TOKYO FM 以官方媒體夥伴身分參與 2026 年 2 月舉行嘅 30 周年活動「EVANGELION:30+」，並製作特別節目；之後公布常規電台節目《FM EVA 30.0》，自 2025 年 10 月 4 日起逢星期六 22:30 喺 TOKYO FM 等 JFN 全國 38 台播出，播至 2026 年 3 月。首集嘉賓係唱 TV 版主題曲「殘酷天使的行動綱領」嘅高橋洋子，10 月 4 日亦正好係 1995 年 TV 版首播日；節目公開咗初號機同夜間東京鐵塔並立嘅新繪插圖，Amazon Music 就逢下周三中午獨家配信特別剪輯播客版。</p><h4>內容與展開</h4><p>節目邀請同作品有關嘅創作者、歌手同聲優談製作秘話同個人體驗。2025 年 10 月公開第二彈聯乘插圖，描繪五名駕駛員到訪 TOKYO FM 錄音室；10 月 25 日一集播出碇真嗣聲優緒方惠美同壇蜜嘅首次對談，壇蜜談實時追看 TV 版嘅衝擊同喜愛場景台詞，緒方就話 EVA 好似另一段 14 歲記憶。11 月 22 日第 8 回由乃木坂46 井上和同賀喜遙香報道喺東京 City View 舉行嘅 30 周年展「ALL OF EVANGELION」，ATAC 研究員辻壯一講解展覽重點同檔案保存；嗰集 11 月 26 日中午另喺 Amazon Music 以播客配信，展覽至 2026 年 1 月 12 日。</p><h4>2026-04-27｜FM EVA 30.0 節目周邊 vol.2 預售開始</h4><p>Amazon Music 獨家配信播客《FM EVA 30.0》節目周邊 vol.2，已喺 2026 年 4 月 28 日（星期二）15:00 起喺 TOKYO FM 官方購物網站預售。節目原本喺 2025 年 10 月至 2026 年 3 月，每星期六 22:30–22:55 喺 TOKYO FM 等 JFN 38 台播出，以紀念系列 30 周年，而家以特別編輯版喺 Amazon Music 配信。</p><p>周邊用為節目新畫嘅 3 種插圖，陣容包括小袋（全 7 種，約 W330×H240mm，聚酯／TPU，2,500 日圓）、手巾（全 8 種，W250×H250mm，1,500 日圓）、亞克力磚（全 2 種，約 W148×H100×D20mm，4,500 日圓）、A4 透明文件夾 3 張套裝（1,500 日圓）同貼紙 3 張套裝（60×85mm，1,200 日圓），價格全部含稅。小袋同手巾另外有角色別設計。</p><p>亞克力磚除咗曾經喺 2 月「EVANGELION:30+;」會場先行販售兼受歡迎嘅第 2 彈視覺之外，今次加入第 3 彈視覺，描繪角色身處 TOKYO FM 錄音室。數量有限，賣完就完，規格可能會未經預告更改。</p><p>小袋係昇華轉寫印刷，手巾係噴墨全彩印刷，貼紙係全彩印刷，亞克力磚係 20mm 厚透明亞克力。TOKYO FM 官方購物網站嘅預約商品頁列明：預約由 2026 年 4 月 28 日（星期二）15:00 起，2026 年 6 月 25 日（星期四）起陸續發貨（可能因製造／發貨情況前後調整）；FM EVA 30.0 官方周邊唔可以同其他商品同捆發貨，要分開結帳。圖片係示意圖。節目網站：<a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>；購物頁：<a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>；播客：<a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>。</p>",
-   "<h4>联动概要</h4><p>2025 年 4 月开台 55 周年的 TOKYO FM 与同年 10 月迎来 30 周年的《新世纪福音战士》系列合作。TOKYO FM 以官方媒体伙伴身份参与 2026 年 2 月举行的 30 周年活动“EVANGELION:30+”，并制作特别节目；其后公布常规电台节目《FM EVA 30.0》，自 2025 年 10 月 4 日起逢星期六 22:30 于 TOKYO FM 等 JFN 全国 38 台播出，播至 2026 年 3 月。首集嘉宾为演唱 TV 版主题曲“残酷天使的行动纲领”的高桥洋子，10 月 4 日亦正好是 1995 年 TV 版首播日；节目公开了初号机与夜间东京塔并立的新绘插图，Amazon Music 则逢翌周三中午独家配信特别剪辑播客版。</p><h4>内容与展开</h4><p>节目邀请与作品有关的创作者、歌手及声优谈制作秘话与个人体验。2025 年 10 月公开第二弹联动插图，描绘五名驾驶员到访 TOKYO FM 录音室；10 月 25 日一集播出碇真嗣声优绪方惠美与坛蜜的首次对谈，坛蜜谈实时追看 TV 版的冲击与喜爱场景台词，绪方则称 EVA 如另一段 14 岁记忆。11 月 22 日第 8 回由乃木坂46 井上和与贺喜遥香报道在东京 City View 举行的 30 周年展“ALL OF EVANGELION”，ATAC 研究员辻壮一讲解展览重点与档案保存；该集 11 月 26 日中午另于 Amazon Music 以播客配信，展览至 2026 年 1 月 12 日。</p><h4>2026-04-27｜FM EVA 30.0 节目周边 vol.2 预售开始</h4><p>Amazon Music 独家配信播客《FM EVA 30.0》节目周边 vol.2，已于 2026 年 4 月 28 日（星期二）15:00 起在 TOKYO FM 官方购物网站预售。节目原于 2025 年 10 月至 2026 年 3 月，每周六 22:30–22:55 在 TOKYO FM 等 JFN 38 台播出，以纪念系列 30 周年，现以特别编辑版在 Amazon Music 配信。</p><p>周边使用为节目新绘的 3 种插图，阵容包括小包（全 7 种，约 W330×H240mm，聚酯／TPU，2,500 日元）、手巾（全 8 种，W250×H250mm，1,500 日元）、亚克力砖（全 2 种，约 W148×H100×D20mm，4,500 日元）、A4 透明文件夹 3 张套装（1,500 日元）及贴纸 3 张套装（60×85mm，1,200 日元），价格均含税。小包与手巾另备角色别设计。</p><p>亚克力砖除曾在 2 月“EVANGELION:30+;”会场先行贩售并受欢迎的第 2 弹视觉外，今次加入第 3 弹视觉，描绘角色身处 TOKYO FM 录音室。数量有限，售完即止，规格可能未经预告变更。</p><p>小包为升华转写印刷，手巾为喷墨全彩印刷，贴纸为全彩印刷，亚克力砖为 20mm 厚透明亚克力。TOKYO FM 官方购物网站的预约商品页列明：预约自 2026 年 4 月 28 日（星期二）15:00 起，2026 年 6 月 25 日（星期四）起陆续发货（可能因制造／发货情况前后调整）；FM EVA 30.0 官方周边不可与其他商品同捆发货，须分开结账。图片为示意图。节目网站：<a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>；购物页：<a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>；播客：<a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>。</p>",
-   "<h4>Collaboration overview</h4><p>TOKYO FM, which marked its 55th anniversary in April 2025, collaborated with the Evangelion series in its 30th-anniversary year. TOKYO FM joined the February 2026 anniversary event EVANGELION:30+ as official media partner and planned special programmes; the regular radio show FM EVA 30.0 then ran on Saturdays at 22:30 on TOKYO FM and 38 JFN stations nationwide from 4 October 2025 to March 2026. The first guest was Yoko Takahashi, singer of the TV theme “A Cruel Angel’s Thesis”, and 4 October was also the 1995 TV premiere date; a new illustration showed Unit-01 beside Tokyo Tower at night, and Amazon Music streamed a specially edited podcast edition exclusively at noon the following Wednesday.</p><h4>Contents and rollout</h4><p>The programme invited creators, singers and voice actors connected with the work to discuss production stories and their own experiences. A second collaboration illustration in October 2025 showed the five pilots visiting the TOKYO FM studio; the 25 October episode featured the first talk between Shinji’s voice actor Megumi Ogata and Danmitsu, who recalled the impact of watching the TV series as it aired and her favourite scenes and lines, while Ogata called Evangelion like another memory of being 14. Episode 8 on 22 November had Nogizaka46’s Nagi Inoue and Haruka Kaki reporting on the 30th-anniversary exhibition ALL OF EVANGELION at Tokyo City View, with ATAC researcher Soichi Tsuji explaining highlights and archive preservation; that episode reached Amazon Music as a podcast at noon on 26 November, and the exhibition ran to 12 January 2026.</p><h4>2026-04-27｜FM EVA 30.0 Programme Goods Vol.2 Pre-sale</h4><p>Programme goods vol.2 for FM EVA 30.0, the podcast streaming exclusively on Amazon Music, go on pre-order at 15:00 on 28 April 2026 on the TOKYO FM official shopping site.The show originally aired Saturdays 22:30–22:55 from October 2025 to March 2026 on TOKYO FM and 38 JFN stations for the series' 30th anniversary, and now streams in a special edited edition on Amazon Music.</p><p>Using three illustrations drawn for the programme, the line-up includes pouches (7 designs, about W330×H240mm, polyester/TPU, ¥2,500), hand towels (8 designs, W250×H250mm, ¥1,500), acrylic blocks (2 designs, about W148×H100×D20mm, ¥4,500), a set of three A4 clear files (¥1,500) and a set of three stickers (60×85mm, ¥1,200), all including tax.Pouches and towels also come in per-character designs.</p><p>Alongside the second visual, first sold at the February EVANGELION:30+; venue, the acrylic blocks add the third visual, showing the characters in the TOKYO FM studio.Quantities are limited and specifications may change without notice.</p><p>The pouches use sublimation printing, the hand towels full-colour inkjet, the stickers full colour, and the acrylic blocks 20mm clear acrylic. The TOKYO FM official shop listed pre-orders from 15:00 on Tuesday 28 April 2026, shipping sequentially from Thursday 25 June 2026 (subject to production/shipping shifts); FM EVA 30.0 goods could not be combined with other items and required separate checkout. Images are illustrative. Programme site: <a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>; shop: <a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>; podcast: <a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>.</p>",
-   "<h4>コラボ概要</h4><p>2025年4月に開局55周年を迎えたTOKYO FMと、同年10月に30周年を迎える『エヴァンゲリオン』シリーズがコラボレーション。TOKYO FMは2026年2月開催の30周年イベント「EVANGELION:30+」にオフィシャルメディアパートナーとして参画し、スペシャルプログラムを制作。レギュラーラジオ『FM EVA 30.0』は2025年10月4日より毎週土曜22:30にTOKYO FMほかJFN全国38局で2026年3月まで放送された。初回ゲストはTVシリーズ主題歌「残酷な天使のテーゼ」を担当した高橋洋子で、10月4日は1995年のTVシリーズ初回放送日でもある。夜の東京タワーと共にそびえ立つ初号機の描き下ろしイラストも公開され、Amazon Musicでは翌週水曜正午に特別編集版ポッドキャストが独占配信された。</p><h4>内容と展開</h4><p>番組では作品にゆかりのあるクリエイターや歌手・声優を迎え、制作秘話や自身の『エヴァンゲリオン』体験を語った。2025年10月にはコラボビジュアル第2弾として、5人のパイロットがTOKYO FMのスタジオに登場する描き下ろしイラストを公開。10月25日の放送では碇シンジ役・緒方恵美と壇蜜の初対談を届け、壇蜜はTVシリーズをリアルタイムで見た衝撃や好きなシーン・台詞を語り、緒方は『エヴァ』を「もうひとつの14歳の記憶」と表現した。11月22日の第8回では乃木坂46の井上和と賀喜遥香が東京シティビュー開催の30周年記念展「ALL OF EVANGELION」をレポートし、ATAC研究員の辻壮一が見どころとアーカイブ保存を解説。その模様は11月26日正午にAmazon Musicでポッドキャスト配信され、展覧会は2026年1月12日まで開催された。</p><h4>2026-04-27｜ラジオ番組『FM EVA 30.0』 番組グッズ vol.2の予約販売がスタート！</h4><p>Amazon Musicで独占配信中のポッドキャスト『FM EVA 30.0』の番組グッズvol.2が、2026年4月28日15時からTOKYO FM公式ショッピングサイトで予約販売される。番組はシリーズ30周年を記念し、2025年10月から2026年3月まで毎週土曜22:30～22:55にTOKYO FMをはじめJFN38局で放送され、現在は特別編集版がAmazon Musicで配信されている。</p><p>番組のために描き下ろされた3種類のイラストを用い、ポーチ（全7種、約W330×H240mm、ポリエステル・TPU、税込2,500円）、ハンドタオル（全8種、W250×H250mm、税込1,500円）、アクリルブロック（計2種、約W148×H100×D20mm、税込4,500円）、A4クリアファイル3枚セット（税込1,500円）、ステッカー3枚セット（60×85mm、税込1,200円）が並ぶ。ポーチとハンドタオルにはキャラクターごとのデザインもある。</p><p>アクリルブロックは2月の「EVANGELION:30+；」会場で先行販売された第2弾ビジュアルに加え、TOKYO FMのスタジオにいるキャラクターを描いた第3弾ビジュアルも登場する。数量限定で、仕様は予告なく変更になる場合がある。</p><p>ポーチは昇華転写印刷、ハンドタオルはインクジェットフルカラー、ステッカーはフルカラー、アクリルブロックは透明アクリル20mm厚。TOKYO FM公式ショッピングサイトでは予約開始が2026年4月28日（火）15:00、発送開始は2026年6月25日（木）から順次（製造・発送の関係で前後する場合あり）とされ、FM EVA 30.0公式グッズ以外との同梱発送は不可で別決済が必要だった。画像はイメージ。番組サイト：<a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>／ショップ：<a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>／ポッドキャスト：<a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>。</p>",
-   "<h4>협업 개요</h4><p>2025년 4월 개국 55주년을 맞은 TOKYO FM과 같은 해 10월 30주년을 맞는 『에반게리온』 시리즈가 협업했다. TOKYO FM은 2026년 2월 30주년 행사 ‘EVANGELION:30+’에 공식 미디어 파트너로 참여해 특별 프로그램을 제작했고, 정규 라디오 『FM EVA 30.0』은 2025년 10월 4일부터 매주 토요일 22:30 TOKYO FM 등 JFN 전국 38국에서 2026년 3월까지 방송됐다. 첫 게스트는 TV 시리즈 주제가 ‘잔혹한 천사의 테제’를 부른 다카하시 요코였으며, 10월 4일은 1995년 TV 시리즈 첫 방송일이기도 하다. 밤의 도쿄타워와 함께 선 초호기 신규 일러스트가 공개됐고, Amazon Music에서는 다음 주 수요일 정오에 특별 편집 팟캐스트가 독점配信됐다.</p><h4>내용과 전개</h4><p>프로그램은 작품과 인연 있는 크리에이터·가수·성우를 초대해 제작 비화와 각자의 『에반게리온』 경험을 이야기했다. 2025년 10월에는 파일럿 5명이 TOKYO FM 스튜디오를 찾은 두 번째 협업 일러스트가 공개됐다. 10월 25일 방송에서는 이카리 신지 성우 오가타 메구미와 단미츠의 첫 대담이 나갔고, 단미츠는 TV 시리즈를 실시간으로 본 충격과 좋아하는 장면·대사를, 오가타는 에바를 ‘또 하나의 14세 기억’이라고 말했다. 11월 22일 제8회에서는 노기자카46 이노우에 나기와 카키 하루카가 도쿄 시티뷰의 30주년 전시 ‘ALL OF EVANGELION’을 리포트했고 ATAC 연구원 츠지 소이치가 볼거리와 아카이브 보존을 설명했다. 해당 회차는 11월 26일 정오 Amazon Music 팟캐스트로도배포됐으며 전시는 2026년 1월 12일까지 열렸다.</p><h4>2026-04-27｜FM EVA 30.0 프로그램 굿즈 vol.2 예약 판매 시작</h4><p>Amazon Music에서 독점배포 중인 팟캐스트 『FM EVA 30.0』 프로그램 굿즈 vol.2가 2026년 4월 28일 15시부터 TOKYO FM 공식 쇼핑 사이트에서 예약 판매된다.프로그램은 시리즈 30주년을 기념해 2025년 10월부터 2026년 3월까지 매주 토요일 22:30~22:55에 TOKYO FM 등 JFN 38개 방송국에서 방송됐고, 현재는 특별 편집판이 Amazon Music에서배포되고 있다.</p><p>프로그램을 위해 새로 그린 3종 일러스트를 사용해 파우치(전 7종, 약 W330×H240mm, 폴리에스터·TPU, 세금 포함 2,500엔), 핸드 타월(전 8종, W250×H250mm, 1,500엔), 아크릴 블록(총 2종, 약 W148×H100×D20mm, 4,500엔), A4 클리어 파일 3매 세트(1,500엔), 스티커 3매 세트(60×85mm, 1,200엔)가 마련된다.파우치와 핸드 타월에는 캐릭터별 디자인도 있다.</p><p>아크릴 블록은 2월 ‘EVANGELION:30+;’ 현장에서 선행 판매된 제2탄 비주얼에 더해, TOKYO FM 스튜디오에 있는 캐릭터를 그린 제3탄 비주얼도 등장한다.수량 한정이며 사양은 예고 없이 변경될 수 있다.</p><p>파우치는 승화 전사 인쇄, 핸드타월은 풀컬러 잉크젯, 스티커는 풀컬러, 아크릴 블록은 20mm 투명 아크릴이다. TOKYO FM 공식 쇼핑 사이트는 예약 시작 2026년 4월 28일(화) 15:00, 발송은 2026년 6월 25일(목)부터 순차(제조·발송 사정으로 변동 가능)로 안내했고, FM EVA 30.0 공식 굿즈는 다른 상품과 합배송할 수 없어 별도 결제가 필요했다. 이미지는 예시다. 프로그램 사이트: <a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>, 쇼핑: <a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>, 팟캐스트: <a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>.</p>",
-   "<h4>Resumen de la colaboración</h4><p>TOKYO FM, que cumplió 55 años en abril de 2025, colaboró con la serie Evangelion en su 30.º aniversario. TOKYO FM participó como socio mediático oficial en el evento EVANGELION:30+ de febrero de 2026 y preparó programas especiales; el programa regular FM EVA 30.0 se emitió los sábados a las 22:30 en TOKYO FM y 38 emisoras JFN de todo el país desde el 4 de octubre de 2025 hasta marzo de 2026. La primera invitada fue Yoko Takahashi, intérprete del tema de TV «A Cruel Angel’s Thesis», y el 4 de octubre era también la fecha del estreno televisivo de 1995; se publicó una ilustración nueva de la Unidad-01 junto a la Torre de Tokio de noche, y Amazon Music ofreció en exclusiva una edición podcast especialmente editada al mediodía del miércoles siguiente.</p><h4>Contenido y despliegue</h4><p>El programa invitó a creadores, cantantes y actores de voz vinculados a la obra a hablar de secretos de producción y de su propia experiencia. En octubre de 2025 se publicó una segunda ilustración con los cinco pilotos visitando el estudio de TOKYO FM; el episodio del 25 de octubre ofreció la primera conversación entre Megumi Ogata, voz de Shinji, y Danmitsu, que recordó el impacto de ver la serie en su emisión original y sus escenas y frases favoritas, mientras Ogata describió Evangelion como otro recuerdo de tener 14 años. El episodio 8, el 22 de noviembre, contó con Nagi Inoue y Haruka Kaki, de Nogizaka46, informando sobre la exposición del 30.º aniversario ALL OF EVANGELION en Tokyo City View, con el investigador de ATAC Soichi Tsuji explicando lo destacado y la conservación de archivos; ese episodio llegó a Amazon Music como podcast al mediodía del 26 de noviembre y la exposición duró hasta el 12 de enero de 2026.</p><h4>2026-04-27｜Productos del programa FM EVA 30.0 vol. 2 en preventa</h4><p>El merchandising vol.2 de FM EVA 30.0, el pódcast en exclusiva en Amazon Music, se pondrá en reserva el 28 de abril de 2026 a las 15:00 en la tienda oficial de TOKYO FM.El programa se emitió los sábados de 22:30 a 22:55, de octubre de 2025 a marzo de 2026, en TOKYO FM y 38 emisoras JFN por el 30.º aniversario, y ahora se escucha en edición especial en Amazon Music.</p><p>Con tres ilustraciones creadas para el programa, la colección incluye neceseres (7 diseños, unos W330×H240 mm, poliéster/TPU, 2.500 yenes), toallas de mano (8 diseños, W250×H250 mm, 1.500 yenes), bloques acrílicos (2 diseños, unos W148×H100×D20 mm, 4.500 yenes), un juego de tres carpetas transparentes A4 (1.500 yenes) y uno de tres pegatinas (60×85 mm, 1.200 yenes), impuestos incluidos.Neceseres y toallas también tienen diseños por personaje.</p><p>Junto a la segunda ilustración, vendida antes en el recinto de EVANGELION:30+; en febrero, los bloques añaden la tercera, con los personajes en el estudio de TOKYO FM.Cantidades limitadas y especificaciones sujetas a cambios sin aviso.</p><p>Las bolsas usan sublimación, las toallas de mano inyección de tinta a todo color, las pegatinas todo color y los bloques acrílico transparente de 20 mm. La tienda oficial de TOKYO FM indicó preventa desde las 15:00 del martes 28 de abril de 2026 y envíos secuenciales desde el jueves 25 de junio de 2026 (sujetos a cambios de producción/envío); los productos FM EVA 30.0 no podían combinarse con otros artículos y requerían pago separado. Imágenes ilustrativas. Sitio del programa: <a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>; tienda: <a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>; pódcast: <a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>TOKYO FM, qui a fêté ses 55 ans en avril 2025, a collaboré avec la série Evangelion pour son 30e anniversaire. TOKYO FM a rejoint l’événement EVANGELION:30+ de février 2026 comme partenaire média officiel et préparé des programmes spéciaux ; l’émission régulière FM EVA 30.0 a ensuite été diffusée le samedi à 22 h 30 sur TOKYO FM et 38 stations JFN dans tout le pays, du 4 octobre 2025 à mars 2026. La première invitée était Yoko Takahashi, interprète du générique TV « A Cruel Angel’s Thesis », et le 4 octobre était aussi la date de la première diffusion TV en 1995 ; une nouvelle illustration montrait l’Unité-01 près de la tour de Tokyo la nuit, et Amazon Music diffusait en exclusivité une édition podcast spécialement montée le mercredi suivant à midi.</p><h4>Contenu et déploiement</h4><p>L’émission invitait créateurs, chanteurs et comédiens de doublage liés à l’œuvre à évoquer les coulisses et leur propre expérience. Une deuxième illustration, en octobre 2025, montrait les cinq pilotes en visite au studio de TOKYO FM ; l’épisode du 25 octobre proposait le premier échange entre Megumi Ogata, voix de Shinji, et Danmitsu, qui a raconté le choc de la série vue à sa diffusion et ses scènes et répliques préférées, tandis qu’Ogata décrivait Evangelion comme un autre souvenir de ses 14 ans. L’épisode 8, le 22 novembre, voyait Nagi Inoue et Haruka Kaki, de Nogizaka46, rendre compte de l’exposition du 30e anniversaire ALL OF EVANGELION à Tokyo City View, avec le chercheur de l’ATAC Soichi Tsuji expliquant les points forts et la conservation des archives ; cet épisode est arrivé sur Amazon Music en podcast le 26 novembre à midi, et l’exposition a duré jusqu’au 12 janvier 2026.</p><h4>2026-04-27｜Produits de l'émission FM EVA 30.0 vol. 2 en prévente</h4><p>Les produits vol.2 de FM EVA 30.0, le podcast en exclusivité sur Amazon Music, seront en précommande le 28 avril 2026 à 15 h sur la boutique officielle de TOKYO FM.L'émission a été diffusée le samedi de 22 h 30 à 22 h 55, d'octobre 2025 à mars 2026, sur TOKYO FM et 38 stations JFN pour les 30 ans, et s'écoute désormais en édition spéciale sur Amazon Music.</p><p>Avec trois illustrations réalisées pour l'émission, la gamme comprend des pochettes (7 modèles, environ L330×H240 mm, polyester/TPU, 2 500 yens), des serviettes de main (8 modèles, L250×H250 mm, 1 500 yens), des blocs acryliques (2 modèles, environ L148×H100×P20 mm, 4 500 yens), un lot de trois chemises transparentes A4 (1 500 yens) et un lot de trois stickers (60×85 mm, 1 200 yens), taxes comprises.Pochettes et serviettes existent aussi par personnage.</p><p>À côté du deuxième visuel, vendu en avant-première au festival EVANGELION:30+; en février, les blocs ajoutent le troisième, montrant les personnages dans le studio de TOKYO FM.Quantités limitées, spécifications modifiables sans préavis.</p><p>Les pochettes sont en sublimation, les serviettes en jet d’encre couleur, les autocollants en couleur et les blocs en acrylique transparent de 20 mm. La boutique officielle TOKYO FM indiquait des précommandes dès 15 h le mardi 28 avril 2026 et des envois progressifs dès le jeudi 25 juin 2026 (sous réserve de production/expédition) ; les produits FM EVA 30.0 ne pouvaient pas être regroupés avec d’autres articles. Images non contractuelles. Site : <a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a> ; boutique : <a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a> ; podcast : <a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>.</p>"
+  "i18n": {
+    "t": [
+      "TOKYO FM《FM EVA 30.0》電台節目（2025–2026）",
+      "TOKYO FM《FM EVA 30.0》電台節目（2025–2026）",
+      "TOKYO FM《FM EVA 30.0》电台节目（2025–2026）",
+      "TOKYO FM Radio Programme FM EVA 30.0 (2025–2026)",
+      "TOKYO FM レギュラーラジオ『FM EVA 30.0』（2025–2026）",
+      "TOKYO FM 라디오 프로그램 『FM EVA 30.0』 (2025–2026)",
+      "Programa de radio FM EVA 30.0 de TOKYO FM (2025–2026)",
+      "Émission de radio FM EVA 30.0 de TOKYO FM (2025–2026)"
+    ],
+    "o": [
+      "TOKYO FM／JFN 全國 38 台",
+      "TOKYO FM／JFN 全國 38 台",
+      "TOKYO FM／JFN 全国 38 台",
+      "TOKYO FM / JFN 38 stations",
+      "TOKYO FM／JFN全国38局",
+      "TOKYO FM／JFN 전국 38국",
+      "TOKYO FM / 38 emisoras JFN",
+      "TOKYO FM / 38 stations JFN"
+    ],
+    "s": [
+      "開台 55 周年的 TOKYO FM 與 30 周年的 EVA 合作，2025 年 10 月 4 日起逢周六 22:30 於 38 台播《FM EVA 30.0》至 2026 年 3 月。 Amazon Music 獨家配信播客《FM EVA 30.0》節目周邊 vol.2，2026 年 4 月 28 日 15 時起預售；節目原為 2025 年 10 月至 2026 年 3 月 JFN 38 台聯播的 30 周年電台節目。 TOKYO FM／JFN 38 台聯播的 30 周年電台節目「FM EVA 30.0」，2026 年 2 月 7 日 22:30 播出慶典前夕特別篇，松澤ネキ與芦沢ムネト登場。 配合 30 週年慶典，東京鐵塔於 2026 年 2 月 21 日晚一日限定以初號機配色亮燈；TOKYO FM 節目「FM EVA 30.0」同日在主甲板派發非賣品貼紙、投映新繪視覺，並在 Foot Town 3 樓販售聯乘周邊。",
+      "開台 55 周年嘅 TOKYO FM 同 30 周年嘅 EVA 合作，2025 年 10 月 4 日起逢周六 22:30 喺 38 台播《FM EVA 30.0》至 2026 年 3 月。 Amazon Music 獨家配信播客《FM EVA 30.0》節目周邊 vol.2，4 月 28 日 15 時起預售；節目原為 2025 年 10 月至 2026 年 3 月 JFN 38 台聯播嘅 30 周年電台節目。 TOKYO FM／JFN 38 台聯播嘅 30 周年電台節目「FM EVA 30.0」，2026 年 2 月 7 日 22:30 播出慶典前夕特別篇，松澤ネキ同芦沢ムネト登場。 配合 30 週年慶典，東京鐵塔喺 2026 年 2 月 21 日晚一日限定以初號機配色亮燈；TOKYO FM 節目「FM EVA 30.0」同日喺主甲板派發非賣品貼紙、投映新繪視覺，並喺 Foot Town 3 樓販售聯乘周邊。",
+      "开台 55 周年的 TOKYO FM 与 30 周年的 EVA 合作，2025 年 10 月 4 日起逢周六 22:30 于 38 台播《FM EVA 30.0》至 2026 年 3 月。 Amazon Music 独家配信播客《FM EVA 30.0》节目周边 vol.2，2026 年 4 月 28 日 15 时起预售；节目原为 2025 年 10 月至 2026 年 3 月 JFN 38 台联播的 30 周年电台节目。 TOKYO FM／JFN 38 台联播的 30 周年电台节目「FM EVA 30.0」，2026 年 2 月 7 日 22:30 播出庆典前夕特别篇，松泽ネキ与芦泽ムネト登场。 配合 30 周年庆典，东京铁塔于 2026 年 2 月 21 日晚一日限定以初号机配色亮灯；TOKYO FM 节目“FM EVA 30.0”同日在主甲板派发非卖品贴纸、投映新绘视觉，并在 Foot Town 3 楼贩售联乘周边。",
+      "TOKYO FM, marking 55 years, collaborated with 30th-anniversary Evangelion on FM EVA 30.0, Saturdays 22:30 on 38 stations from 4 October 2025 to March 2026. Goods vol.2 for podcast FM EVA 30.0, exclusive on Amazon Music, go on pre-sale 28 April at 15:00; it aired Oct 2025–Mar 2026 on 38 JFN stations for the 30th anniversary. The 30th anniversary radio programme FM EVA 30.0, on TOKYO FM and the 38-station JFN network, aired a pre-festival special on 7 February 2026 at 22:30 with Matsuzawa Neki and Ashizawa Muneto. For the 30th-anniversary festival, Tokyo Tower lit up in Unit-01 colours for one night on 21 February 2026; TOKYO FM's “FM EVA 30.0” gave Main Deck visitors a not-for-sale sticker, projected new visuals, and sold collaboration goods on Foot Town 3F.",
+      "開局55周年のTOKYO FMと30周年のエヴァンゲリオンがコラボし、レギュラーラジオ『FM EVA 30.0』を2025年10月4日より毎週土曜22:30に全国38局で2026年3月まで放送。 Amazon Musicで独占配信中のポッドキャスト番組『FM EVA 30.0』の番組グッズ vol.2の予約販売が4月28日(火) 15:00よりスタートします！ TOKYO FM／JFN38局ネットの30周年ラジオ番組「FM EVA30.0」が、2026年2月7日22:30よりエヴァフェス直前スペシャルを放送し、松澤ネキと芦沢ムネトが登場しました。 30周年フェスにあわせ、東京タワーは2026年2月21日夜に1日限定でエヴァンゲリオン初号機カラーにライトアップされ、TOKYO FM「FM EVA 30.0」は同日メインデッキで非売品ステッカーを配布し描き下ろしビジュアルを投映、フットタウン3階でコラボグッズを販売した。",
+      "개국 55주년 TOKYO FM과 30주년 에반게리온이 협업해 정규 라디오 『FM EVA 30.0』을 2025년 10월 4일부터 매주 토요일 22:30 전국 38국에서 2026년 3월까지 방송했다. Amazon Music 독점 팟캐스트 FM EVA 30.0 프로그램 굿즈 vol.2가 4월 28일 15시부터 예약 판매되며 프로그램은 2025년 10월~2026년 3월 JFN 38국에서 방송됐다. TOKYO FM/JFN 38국 네트워크의 30주년 라디오 프로그램 「FM EVA 30.0」이 2026년 2월 7일 22:30에 페스 직전 스페셜을 방송했으며, 마쓰자와 네키와 아시자와 무네토가 등장했습니다. 30주년 페스에 맞춰 도쿄타워는 2026년 2월 21일 밤 하루 한정으로 초호기 색상 점등됐고, TOKYO FM 「FM EVA 30.0」는 같은 날 메인 데크에서 비매품 스티커를 배포하고 새 비주얼을 투영했으며 풋타운 3층에서 콜라보 굿즈를 판매했다.",
+      "TOKYO FM, en su 55.º aniversario, colaboró con Evangelion en su 30.º aniversario en FM EVA 30.0, los sábados a las 22:30 en 38 emisoras desde el 4 de octubre de 2025 hasta marzo de 2026. Productos vol. 2 del podcast FM EVA 30.0, exclusivo en Amazon Music, en preventa el 28 de abril; se emitió en 38 emisoras JFN. El programa de radio del 30.º aniversario FM EVA 30.0, en TOKYO FM y la red JFN de 38 emisoras, emitió un especial previo al festival el 7 de febrero de 2026 a las 22:30 con Matsuzawa Neki y Ashizawa Muneto. Para el festival del 30.º aniversario, la Torre de Tokio se iluminó con los colores de la Unidad-01 una sola noche, el 21 de febrero de 2026; «FM EVA 30.0» de TOKYO FM repartió una pegatina no venal en la plataforma principal, proyectó nuevos visuales y vendió productos en Foot Town 3F.",
+      "TOKYO FM, pour ses 55 ans, a collaboré avec Evangelion pour ses 30 ans dans FM EVA 30.0, le samedi à 22 h 30 sur 38 stations du 4 octobre 2025 à mars 2026. Produits vol. 2 du podcast FM EVA 30.0, exclusif Amazon Music, en prévente le 28 avril ; diffusé sur 38 stations JFN. L'émission radio du 30e anniversaire FM EVA 30.0, sur TOKYO FM et le réseau JFN de 38 stations, a diffusé un spécial pré-festival le 7 février 2026 à 22 h 30 avec Matsuzawa Neki et Ashizawa Muneto. Pour le festival des 30 ans, la tour de Tokyo s'est illuminée aux couleurs de l'Unité-01 pour une seule nuit le 21 février 2026 ; « FM EVA 30.0 » de TOKYO FM a offert un sticker hors commerce sur la plateforme principale, projeté de nouveaux visuels et vendu des produits au Foot Town 3F."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>2025 年 4 月開台 55 周年的 TOKYO FM 與同年 10 月迎來 30 周年的《新世紀福音戰士》系列合作。TOKYO FM 以官方媒體夥伴身分參與 2026 年 2 月舉行的 30 周年活動「EVANGELION:30+」，並製作特別節目；其後公布常規電台節目《FM EVA 30.0》，自 2025 年 10 月 4 日起逢星期六 22:30 於 TOKYO FM 等 JFN 全國 38 台播出，播至 2026 年 3 月。首集嘉賓為演唱 TV 版主題曲「殘酷天使的行動綱領」的高橋洋子，10 月 4 日亦正好是 1995 年 TV 版首播日；節目公開了初號機與夜間東京鐵塔並立的新繪插圖，Amazon Music 則逢翌周三中午獨家配信特別剪輯播客版。</p><h4>內容與展開</h4><p>節目邀請與作品有關的創作者、歌手及聲優談製作秘話與個人體驗。2025 年 10 月公開第二彈聯乘插圖，描繪五名駕駛員到訪 TOKYO FM 錄音室；10 月 25 日一集播出碇真嗣聲優緒方惠美與壇蜜的首次對談，壇蜜談實時追看 TV 版的衝擊與喜愛場景台詞，緒方則稱 EVA 如另一段 14 歲記憶。11 月 22 日第 8 回由乃木坂46 井上和與賀喜遙香報道在東京 City View 舉行的 30 周年展「ALL OF EVANGELION」，ATAC 研究員辻壯一講解展覽重點與檔案保存；該集 11 月 26 日中午另於 Amazon Music 以播客配信，展覽至 2026 年 1 月 12 日。</p><h4>2026-04-27｜FM EVA 30.0 節目周邊 vol.2 預售開始</h4><p>Amazon Music 獨家配信播客《FM EVA 30.0》節目周邊 vol.2，已於 2026 年 4 月 28 日（星期二）15:00 起在 TOKYO FM 官方購物網站預售。節目原於 2025 年 10 月至 2026 年 3 月，每週六 22:30–22:55 在 TOKYO FM 等 JFN 38 台播出，以紀念系列 30 周年，現以特別編輯版在 Amazon Music 配信。</p><p>周邊使用為節目新繪的 3 種插圖，陣容包括小袋（全 7 種，約 W330×H240mm，聚酯／TPU，2,500 日圓）、手巾（全 8 種，W250×H250mm，1,500 日圓）、亞克力磚（全 2 種，約 W148×H100×D20mm，4,500 日圓）、A4 透明文件夾 3 張套裝（1,500 日圓）及貼紙 3 張套裝（60×85mm，1,200 日圓），價格均含稅。小袋與手巾另備角色別設計。</p><p>亞克力磚除曾在 2 月「EVANGELION:30+;」會場先行販售並受歡迎的第 2 彈視覺外，今次加入第 3 彈視覺，描繪角色身處 TOKYO FM 錄音室。數量有限，售完即止，規格可能未經預告變更。</p><p>小袋為昇華轉寫印刷，手巾為噴墨全彩印刷，貼紙為全彩印刷，亞克力磚為 20mm 厚透明亞克力。TOKYO FM 官方購物網站的預約商品頁列明：預約自 2026 年 4 月 28 日（星期二）15:00 起，2026 年 6 月 25 日（星期四）起陸續發貨（可能因製造／發貨情況前後調整）；FM EVA 30.0 官方周邊不可與其他商品同捆發貨，須分開結帳。圖片為示意圖。節目網站：<a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>；購物頁：<a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>；播客：<a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>。</p><h4>2026-02-03｜FM EVA 30.0 慶典前夕特別節目</h4><h4>概要</h4><p>為紀念《福音戰士》系列 30 周年，TOKYO FM 與 JFN 38 間電台聯播的「FM EVA30.0」每逢星期六 22:30–22:55 播出，邀請與作品有關的創作人談鮮為人知的製作秘話，也邀請喜愛作品的人士分享自身的《福音戰士》體驗。節目標籤為 #FMEVA30。</p><h4>詳情</h4><p>2026 年 2 月 7 日（星期六）22:30 播出的一集為活動「EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION」舉行前的特別篇，由松澤ネキ與芦沢ムネト登場；松澤ネキ同時擔任該活動的司儀。</p><h4>相關資訊</h4><p>節目當時徵集「參加 EVA Fes 的幹勁」及「期待的事情、注目的展示或企劃」等訊息，經節目官方網站的訊息表格提交，截止為 2026 年 2 月 4 日（星期三）正午；播出時介紹了聽眾來訊。</p><h4>2026-02-10｜東京鐵塔初號機配色亮燈</h4><h4>概要</h4><p>配合 2026 年 2 月 21 日（六）至 23 日（一・假期）在橫濱體育館舉行的 30 週年慶典「EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION」，東京鐵塔於 2 月 21 日晚一日限定，以紫、綠為主的初號機配色亮燈，時間為日落至 24:00；宣傳照片為效果圖。聯乘源於 TOKYO FM 等 JFN 38 局播出的系列首個常規電台節目「FM EVA 30.0」主視覺中，新繪初號機與夜間東京鐵塔並立的插圖。節目開播記錄見<a href=\"/news/eva-25105/\">2025 年 10 月 4 日開播公告</a>。</p><h4>詳情</h4><p>2 月 21 日前往主甲板（高 150 米）的所有訪客，可獲贈印有主視覺的節目原創貼紙（非賣品，圖中標示 NOT FOR SALE），派發時間 9:00–22:30（主甲板最後入場時間），地點為主甲板電梯乘車處或外樓梯入口；原文未列主甲板入場費。主甲板 1 樓 Club333 的大型屏幕同日投映第 2、3 彈新繪視覺作拍照點：第 2 彈為碇真嗣、綾波麗、式波明日香、真希波、渚薰在電台錄音室，第 3 彈為碇源堂、葛城美里等 NERV 職員在導播室。</p><p>東京鐵塔 Foot Town 3 樓 TOKYO TOWER OFFICIAL SHOP GALAXY 自 2 月 21 日起販售「FM EVA 30.0」聯乘周邊；原文文字提及正面印有初號機與夜間東京鐵塔的 T 恤等，圖中另見黑色 T 恤、手提袋及亞克力磚。原文未列售價與販售結束日；同批周邊較早的預售見<a href=\"/news/eva-25868/\">2026 年 1 月 9 日官方周邊預售記錄</a>。</p><h4>相關資訊</h4><p>第 3 彈視覺描繪五位駕駛員在 TOKYO FM 錄音室錄製節目、NERV 職員在旁，於聯乘公布時公開，並在 2 月 21 日投映於主甲板大型屏幕。節目 2026 年 2 月 14 日（六）一集邀請《新世紀福音戰士新劇場版：終》導演之一鶴卷和哉登場，談系列製作秘話；原文未列該集播出時間。</p><p>後續狀態：2026 年 12 月 18 日查核時，TOKYO FM 節目頁表示「FM EVA 30.0」廣播已結束（未列結束日），並可在 Amazon Music 以 podcast 形式收聽包括廣播未播部分的特別編輯版。官方連結：<a href=\"https://tfm.co.jp/fmeva30/\">TOKYO FM「FM EVA 30.0」節目頁</a>。</p>",
+      "<h4>聯動概要</h4><p>2025 年 4 月開台 55 周年嘅 TOKYO FM 同同年 10 月迎來 30 周年嘅《新世紀福音戰士》系列合作。TOKYO FM 以官方媒體夥伴身分參與 2026 年 2 月舉行嘅 30 周年活動「EVANGELION:30+」，並製作特別節目；之後公布常規電台節目《FM EVA 30.0》，自 2025 年 10 月 4 日起逢星期六 22:30 喺 TOKYO FM 等 JFN 全國 38 台播出，播至 2026 年 3 月。首集嘉賓係唱 TV 版主題曲「殘酷天使的行動綱領」嘅高橋洋子，10 月 4 日亦正好係 1995 年 TV 版首播日；節目公開咗初號機同夜間東京鐵塔並立嘅新繪插圖，Amazon Music 就逢下周三中午獨家配信特別剪輯播客版。</p><h4>內容與展開</h4><p>節目邀請同作品有關嘅創作者、歌手同聲優談製作秘話同個人體驗。2025 年 10 月公開第二彈聯乘插圖，描繪五名駕駛員到訪 TOKYO FM 錄音室；10 月 25 日一集播出碇真嗣聲優緒方惠美同壇蜜嘅首次對談，壇蜜談實時追看 TV 版嘅衝擊同喜愛場景台詞，緒方就話 EVA 好似另一段 14 歲記憶。11 月 22 日第 8 回由乃木坂46 井上和同賀喜遙香報道喺東京 City View 舉行嘅 30 周年展「ALL OF EVANGELION」，ATAC 研究員辻壯一講解展覽重點同檔案保存；嗰集 11 月 26 日中午另喺 Amazon Music 以播客配信，展覽至 2026 年 1 月 12 日。</p><h4>2026-04-27｜FM EVA 30.0 節目周邊 vol.2 預售開始</h4><p>Amazon Music 獨家配信播客《FM EVA 30.0》節目周邊 vol.2，已喺 2026 年 4 月 28 日（星期二）15:00 起喺 TOKYO FM 官方購物網站預售。節目原本喺 2025 年 10 月至 2026 年 3 月，每星期六 22:30–22:55 喺 TOKYO FM 等 JFN 38 台播出，以紀念系列 30 周年，而家以特別編輯版喺 Amazon Music 配信。</p><p>周邊用為節目新畫嘅 3 種插圖，陣容包括小袋（全 7 種，約 W330×H240mm，聚酯／TPU，2,500 日圓）、手巾（全 8 種，W250×H250mm，1,500 日圓）、亞克力磚（全 2 種，約 W148×H100×D20mm，4,500 日圓）、A4 透明文件夾 3 張套裝（1,500 日圓）同貼紙 3 張套裝（60×85mm，1,200 日圓），價格全部含稅。小袋同手巾另外有角色別設計。</p><p>亞克力磚除咗曾經喺 2 月「EVANGELION:30+;」會場先行販售兼受歡迎嘅第 2 彈視覺之外，今次加入第 3 彈視覺，描繪角色身處 TOKYO FM 錄音室。數量有限，賣完就完，規格可能會未經預告更改。</p><p>小袋係昇華轉寫印刷，手巾係噴墨全彩印刷，貼紙係全彩印刷，亞克力磚係 20mm 厚透明亞克力。TOKYO FM 官方購物網站嘅預約商品頁列明：預約由 2026 年 4 月 28 日（星期二）15:00 起，2026 年 6 月 25 日（星期四）起陸續發貨（可能因製造／發貨情況前後調整）；FM EVA 30.0 官方周邊唔可以同其他商品同捆發貨，要分開結帳。圖片係示意圖。節目網站：<a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>；購物頁：<a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>；播客：<a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>。</p><h4>2026-02-03｜FM EVA 30.0 慶典前夕特別節目</h4><h4>概要</h4><p>為紀念《福音戰士》系列 30 周年，TOKYO FM 同 JFN 38 間電台聯播嘅「FM EVA30.0」每逢星期六 22:30–22:55 播出，邀請同作品有關嘅創作人談鮮為人知嘅製作秘話，亦邀請喜愛作品嘅人士分享自身嘅《福音戰士》體驗。節目標籤為 #FMEVA30。</p><h4>詳情</h4><p>2026 年 2 月 7 日（星期六）22:30 播出嘅一集為活動「EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION」舉行前嘅特別篇，由松澤ネキ同芦沢ムネト登場；松澤ネキ同時擔任該活動嘅司儀。</p><h4>相關資訊</h4><p>節目當時徵集「參加 EVA Fes 嘅幹勁」同「期待嘅事情、注目嘅展示或企劃」等訊息，經節目官方網站嘅訊息表格提交，截止為 2026 年 2 月 4 日（星期三）正午；播出時介紹咗聽眾來訊。</p><h4>2026-02-10｜東京鐵塔初號機配色亮燈</h4><h4>概要</h4><p>配合 2026 年 2 月 21 日（六）至 23 日（一・假期）喺橫濱體育館舉行嘅 30 週年慶典「EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION」，東京鐵塔喺 2 月 21 日晚一日限定，以紫、綠為主嘅初號機配色亮燈，時間為日落至 24:00；宣傳相為效果圖。聯乘源於 TOKYO FM 等 JFN 38 局播出嘅系列首個常規電台節目「FM EVA 30.0」主視覺中，新繪初號機同夜間東京鐵塔並立嘅插圖。節目開播記錄見<a href=\"/news/eva-25105/\">2025 年 10 月 4 日開播公告</a>。</p><h4>詳情</h4><p>2 月 21 日去主甲板（高 150 米）嘅所有訪客，可獲贈印有主視覺嘅節目原創貼紙（非賣品，圖中標示 NOT FOR SALE），派發時間 9:00–22:30（主甲板最後入場時間），地點為主甲板電梯乘車處或外樓梯入口；原文未列主甲板入場費。主甲板 1 樓 Club333 嘅大型屏幕同日投映第 2、3 彈新繪視覺作拍照點：第 2 彈為碇真嗣、綾波麗、式波明日香、真希波、渚薰喺電台錄音室，第 3 彈為碇源堂、葛城美里等 NERV 職員喺導播室。</p><p>東京鐵塔 Foot Town 3 樓 TOKYO TOWER OFFICIAL SHOP GALAXY 自 2 月 21 日起販售「FM EVA 30.0」聯乘周邊；原文文字提及正面印有初號機同夜間東京鐵塔嘅 T 恤等，圖中另見黑色 T 恤、手提袋同亞克力磚。原文未列售價同販售結束日；同批周邊較早嘅預售見<a href=\"/news/eva-25868/\">2026 年 1 月 9 日官方周邊預售記錄</a>。</p><h4>相關資訊</h4><p>第 3 彈視覺描繪五位駕駛員喺 TOKYO FM 錄音室錄製節目、NERV 職員喺旁，喺聯乘公布時公開，並喺 2 月 21 日投映於主甲板大型屏幕。節目 2026 年 2 月 14 日（六）一集邀請《新世紀福音戰士新劇場版：終》導演之一鶴卷和哉登場，談系列製作秘話；原文未列該集播出時間。</p><p>後續狀態：2026 年 12 月 18 日查核時，TOKYO FM 節目頁表示「FM EVA 30.0」廣播已結束（未列結束日），並可喺 Amazon Music 以 podcast 形式收聽包括廣播未播部分嘅特別編輯版。官方連結：<a href=\"https://tfm.co.jp/fmeva30/\">TOKYO FM「FM EVA 30.0」節目頁</a>。</p>",
+      "<h4>联动概要</h4><p>2025 年 4 月开台 55 周年的 TOKYO FM 与同年 10 月迎来 30 周年的《新世纪福音战士》系列合作。TOKYO FM 以官方媒体伙伴身份参与 2026 年 2 月举行的 30 周年活动“EVANGELION:30+”，并制作特别节目；其后公布常规电台节目《FM EVA 30.0》，自 2025 年 10 月 4 日起逢星期六 22:30 于 TOKYO FM 等 JFN 全国 38 台播出，播至 2026 年 3 月。首集嘉宾为演唱 TV 版主题曲“残酷天使的行动纲领”的高桥洋子，10 月 4 日亦正好是 1995 年 TV 版首播日；节目公开了初号机与夜间东京塔并立的新绘插图，Amazon Music 则逢翌周三中午独家配信特别剪辑播客版。</p><h4>内容与展开</h4><p>节目邀请与作品有关的创作者、歌手及声优谈制作秘话与个人体验。2025 年 10 月公开第二弹联动插图，描绘五名驾驶员到访 TOKYO FM 录音室；10 月 25 日一集播出碇真嗣声优绪方惠美与坛蜜的首次对谈，坛蜜谈实时追看 TV 版的冲击与喜爱场景台词，绪方则称 EVA 如另一段 14 岁记忆。11 月 22 日第 8 回由乃木坂46 井上和与贺喜遥香报道在东京 City View 举行的 30 周年展“ALL OF EVANGELION”，ATAC 研究员辻壮一讲解展览重点与档案保存；该集 11 月 26 日中午另于 Amazon Music 以播客配信，展览至 2026 年 1 月 12 日。</p><h4>2026-04-27｜FM EVA 30.0 节目周边 vol.2 预售开始</h4><p>Amazon Music 独家配信播客《FM EVA 30.0》节目周边 vol.2，已于 2026 年 4 月 28 日（星期二）15:00 起在 TOKYO FM 官方购物网站预售。节目原于 2025 年 10 月至 2026 年 3 月，每周六 22:30–22:55 在 TOKYO FM 等 JFN 38 台播出，以纪念系列 30 周年，现以特别编辑版在 Amazon Music 配信。</p><p>周边使用为节目新绘的 3 种插图，阵容包括小包（全 7 种，约 W330×H240mm，聚酯／TPU，2,500 日元）、手巾（全 8 种，W250×H250mm，1,500 日元）、亚克力砖（全 2 种，约 W148×H100×D20mm，4,500 日元）、A4 透明文件夹 3 张套装（1,500 日元）及贴纸 3 张套装（60×85mm，1,200 日元），价格均含税。小包与手巾另备角色别设计。</p><p>亚克力砖除曾在 2 月“EVANGELION:30+;”会场先行贩售并受欢迎的第 2 弹视觉外，今次加入第 3 弹视觉，描绘角色身处 TOKYO FM 录音室。数量有限，售完即止，规格可能未经预告变更。</p><p>小包为升华转写印刷，手巾为喷墨全彩印刷，贴纸为全彩印刷，亚克力砖为 20mm 厚透明亚克力。TOKYO FM 官方购物网站的预约商品页列明：预约自 2026 年 4 月 28 日（星期二）15:00 起，2026 年 6 月 25 日（星期四）起陆续发货（可能因制造／发货情况前后调整）；FM EVA 30.0 官方周边不可与其他商品同捆发货，须分开结账。图片为示意图。节目网站：<a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>；购物页：<a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>；播客：<a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>。</p><h4>2026-02-03｜FM EVA 30.0 庆典前夕特别节目</h4><h4>概要</h4><p>为纪念《福音战士》系列 30 周年，TOKYO FM 与 JFN 38 间电台联播的「FM EVA30.0」每逢星期六 22:30–22:55 播出，邀请与作品有关的创作人谈鲜为人知的制作秘话，也邀请喜爱作品的人士分享自身的《福音战士》体验。节目标签为 #FMEVA30。</p><h4>详情</h4><p>2026 年 2 月 7 日（星期六）22:30 播出的一集为活动「EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION」举行前的特别篇，由松泽ネキ与芦沢ムネト登场；松泽ネキ同时担任该活动的司仪。</p><h4>相关信息</h4><p>节目当时征集「参加 EVA Fes 的干劲」及「期待的事情、注目的展示或企划」等讯息，经节目官方网站的讯息表格提交，截止为 2026 年 2 月 4 日（星期三）正午；播出时介绍了听众来讯。</p><h4>2026-02-10｜东京铁塔初号机配色亮灯</h4><h4>概要</h4><p>配合 2026 年 2 月 21 日（六）至 23 日（一・假期）在横滨体育馆举行的 30 周年庆典“EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION”，东京铁塔于 2 月 21 日晚一日限定，以紫、绿为主的初号机配色亮灯，时间为日落至 24:00；宣传照片为效果图。联乘源于 TOKYO FM 等 JFN 38 局播出的系列首个常规电台节目“FM EVA 30.0”主视觉中，新绘初号机与夜间东京铁塔并立的插图。节目开播记录见<a href=\"/news/eva-25105/\">2025 年 10 月 4 日开播公告</a>。</p><h4>详情</h4><p>2 月 21 日前往主甲板（高 150 米）的所有访客，可获赠印有主视觉的节目原创贴纸（非卖品，图中标示 NOT FOR SALE），派发时间 9:00–22:30（主甲板最后入场时间），地点为主甲板电梯乘车处或外楼梯入口；原文未列主甲板入场费。主甲板 1 楼 Club333 的大型屏幕同日投映第 2、3 弹新绘视觉作拍照点：第 2 弹为碇真嗣、绫波丽、式波明日香、真希波、渚薰在电台录音室，第 3 弹为碇源堂、葛城美里等 NERV 职员在导播室。</p><p>东京铁塔 Foot Town 3 楼 TOKYO TOWER OFFICIAL SHOP GALAXY 自 2 月 21 日起贩售“FM EVA 30.0”联乘周边；原文文字提及正面印有初号机与夜间东京铁塔的 T 恤等，图中另见黑色 T 恤、手提袋及亚克力砖。原文未列售价与贩售结束日；同批周边较早的预售见<a href=\"/news/eva-25868/\">2026 年 1 月 9 日官方周边预售记录</a>。</p><h4>相关信息</h4><p>第 3 弹视觉描绘五位驾驶员在 TOKYO FM 录音室录制节目、NERV 职员在旁，于联乘公布时公开，并在 2 月 21 日投映于主甲板大型屏幕。节目 2026 年 2 月 14 日（六）一集邀请《新世纪福音战士新剧场版：终》导演之一鹤卷和哉登场，谈系列制作秘话；原文未列该集播出时间。</p><p>后续状态：2026 年 12 月 18 日查核时，TOKYO FM 节目页表示“FM EVA 30.0”广播已结束（未列结束日），并可在 Amazon Music 以 podcast 形式收听包括广播未播部分的特别编辑版。官方链接：<a href=\"https://tfm.co.jp/fmeva30/\">TOKYO FM“FM EVA 30.0”节目页</a>。</p>",
+      "<h4>Collaboration overview</h4><p>TOKYO FM, which marked its 55th anniversary in April 2025, collaborated with the Evangelion series in its 30th-anniversary year. TOKYO FM joined the February 2026 anniversary event EVANGELION:30+ as official media partner and planned special programmes; the regular radio show FM EVA 30.0 then ran on Saturdays at 22:30 on TOKYO FM and 38 JFN stations nationwide from 4 October 2025 to March 2026. The first guest was Yoko Takahashi, singer of the TV theme “A Cruel Angel’s Thesis”, and 4 October was also the 1995 TV premiere date; a new illustration showed Unit-01 beside Tokyo Tower at night, and Amazon Music streamed a specially edited podcast edition exclusively at noon the following Wednesday.</p><h4>Contents and rollout</h4><p>The programme invited creators, singers and voice actors connected with the work to discuss production stories and their own experiences. A second collaboration illustration in October 2025 showed the five pilots visiting the TOKYO FM studio; the 25 October episode featured the first talk between Shinji’s voice actor Megumi Ogata and Danmitsu, who recalled the impact of watching the TV series as it aired and her favourite scenes and lines, while Ogata called Evangelion like another memory of being 14. Episode 8 on 22 November had Nogizaka46’s Nagi Inoue and Haruka Kaki reporting on the 30th-anniversary exhibition ALL OF EVANGELION at Tokyo City View, with ATAC researcher Soichi Tsuji explaining highlights and archive preservation; that episode reached Amazon Music as a podcast at noon on 26 November, and the exhibition ran to 12 January 2026.</p><h4>2026-04-27｜FM EVA 30.0 Programme Goods Vol.2 Pre-sale</h4><p>Programme goods vol.2 for FM EVA 30.0, the podcast streaming exclusively on Amazon Music, go on pre-order at 15:00 on 28 April 2026 on the TOKYO FM official shopping site.The show originally aired Saturdays 22:30–22:55 from October 2025 to March 2026 on TOKYO FM and 38 JFN stations for the series' 30th anniversary, and now streams in a special edited edition on Amazon Music.</p><p>Using three illustrations drawn for the programme, the line-up includes pouches (7 designs, about W330×H240mm, polyester/TPU, ¥2,500), hand towels (8 designs, W250×H250mm, ¥1,500), acrylic blocks (2 designs, about W148×H100×D20mm, ¥4,500), a set of three A4 clear files (¥1,500) and a set of three stickers (60×85mm, ¥1,200), all including tax.Pouches and towels also come in per-character designs.</p><p>Alongside the second visual, first sold at the February EVANGELION:30+; venue, the acrylic blocks add the third visual, showing the characters in the TOKYO FM studio.Quantities are limited and specifications may change without notice.</p><p>The pouches use sublimation printing, the hand towels full-colour inkjet, the stickers full colour, and the acrylic blocks 20mm clear acrylic. The TOKYO FM official shop listed pre-orders from 15:00 on Tuesday 28 April 2026, shipping sequentially from Thursday 25 June 2026 (subject to production/shipping shifts); FM EVA 30.0 goods could not be combined with other items and required separate checkout. Images are illustrative. Programme site: <a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>; shop: <a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>; podcast: <a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>.</p><h4>2026-02-03｜FM EVA 30.0 Pre-Festival Special Episode</h4><h4>Overview</h4><p>Marking the Evangelion series' 30th anniversary, FM EVA30.0 aired Saturdays 22:30–22:55 on TOKYO FM and the 38-station JFN network, welcoming creators connected to the works to share little-known production stories and guests who love the series to talk about their own Evangelion experiences. The programme hashtag is #FMEVA30.</p><h4>Details</h4><p>The episode broadcast at 22:30 on Saturday 7 February 2026 was a special ahead of the event EVANGELION:30+; 30th ANNIVERSARY OF EVANGELION, featuring Matsuzawa Neki and Ashizawa Muneto; Matsuzawa Neki also served as the event's MC.</p><h4>Related information</h4><p>The programme invited messages about listeners' enthusiasm for attending EVA Fes and what they were looking forward to, submitted via the message form on the official programme site by noon on Wednesday 4 February 2026, and introduced listener messages on air.</p><h4>2026-02-10｜Tokyo Tower Lights Up in Unit-01 Colours</h4><h4>Overview</h4><p>For the 30th-anniversary festival “EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION” at Yokohama Arena on 21 (Sat)–23 (Mon/holiday) February 2026, Tokyo Tower lit up for one night only on 21 February in mainly purple and green Unit-01 colours, from sunset to 24:00; the publicity photo is a rendering. The collaboration grew out of the main visual of “FM EVA 30.0”, the series' first regular radio programme on TOKYO FM and the JFN 38 stations, showing a newly drawn Unit-01 beside Tokyo Tower at night. See the <a href=\"/news/eva-25105/\">4 October 2025 programme launch record</a>.</p><h4>Details</h4><p>Every visitor to the Main Deck (150 m) on 21 February received a not-for-sale programme sticker bearing the main visual (marked NOT FOR SALE in the image), distributed 9:00–22:30 (Main Deck last admission) at the Main Deck lift boarding point or exterior staircase entrance; the source does not state the Main Deck admission fee. The giant screen at Club333 on Main Deck 1F projected the second and third newly drawn visuals as a photo spot the same day: the second shows Shinji Ikari, Rei Ayanami, Asuka Shikinami, Mari Makinami and Kaworu Nagisa in a radio studio, the third Gendo Ikari, Misato Katsuragi and other NERV staff in the director's booth.</p><p>TOKYO TOWER OFFICIAL SHOP GALAXY on Foot Town 3F sold “FM EVA 30.0” collaboration goods from 21 February; the text mentions T-shirts printed on the front with Unit-01 and Tokyo Tower at night, and the image also shows a black T-shirt, a tote bag and an acrylic block. Prices and the sales end date are not stated; for the earlier pre-sale of the same goods see the <a href=\"/news/eva-25868/\">9 January 2026 official goods pre-sale record</a>.</p><h4>Related information</h4><p>The third visual, released with this announcement and projected on the Main Deck screen on 21 February, shows the five pilots presenting the programme in a TOKYO FM studio with NERV staff. The 14 February 2026 (Sat) episode featured Kazuya Tsurumaki, a director of “Shin Evangelion”, talking about production stories from the series; the source does not state that episode's broadcast time.</p><p>Later status: when checked on 18 December 2026, the TOKYO FM programme page stated that “FM EVA 30.0” broadcasts had ended (no end date given) and that a specially edited podcast version including material not broadcast remained available on Amazon Music. Official link: <a href=\"https://tfm.co.jp/fmeva30/\">TOKYO FM “FM EVA 30.0” programme page</a>.</p>",
+      "<h4>コラボ概要</h4><p>2025年4月に開局55周年を迎えたTOKYO FMと、同年10月に30周年を迎える『エヴァンゲリオン』シリーズがコラボレーション。TOKYO FMは2026年2月開催の30周年イベント「EVANGELION:30+」にオフィシャルメディアパートナーとして参画し、スペシャルプログラムを制作。レギュラーラジオ『FM EVA 30.0』は2025年10月4日より毎週土曜22:30にTOKYO FMほかJFN全国38局で2026年3月まで放送された。初回ゲストはTVシリーズ主題歌「残酷な天使のテーゼ」を担当した高橋洋子で、10月4日は1995年のTVシリーズ初回放送日でもある。夜の東京タワーと共にそびえ立つ初号機の描き下ろしイラストも公開され、Amazon Musicでは翌週水曜正午に特別編集版ポッドキャストが独占配信された。</p><h4>内容と展開</h4><p>番組では作品にゆかりのあるクリエイターや歌手・声優を迎え、制作秘話や自身の『エヴァンゲリオン』体験を語った。2025年10月にはコラボビジュアル第2弾として、5人のパイロットがTOKYO FMのスタジオに登場する描き下ろしイラストを公開。10月25日の放送では碇シンジ役・緒方恵美と壇蜜の初対談を届け、壇蜜はTVシリーズをリアルタイムで見た衝撃や好きなシーン・台詞を語り、緒方は『エヴァ』を「もうひとつの14歳の記憶」と表現した。11月22日の第8回では乃木坂46の井上和と賀喜遥香が東京シティビュー開催の30周年記念展「ALL OF EVANGELION」をレポートし、ATAC研究員の辻壮一が見どころとアーカイブ保存を解説。その模様は11月26日正午にAmazon Musicでポッドキャスト配信され、展覧会は2026年1月12日まで開催された。</p><h4>2026-04-27｜ラジオ番組『FM EVA 30.0』 番組グッズ vol.2の予約販売がスタート！</h4><p>Amazon Musicで独占配信中のポッドキャスト『FM EVA 30.0』の番組グッズvol.2が、2026年4月28日15時からTOKYO FM公式ショッピングサイトで予約販売される。番組はシリーズ30周年を記念し、2025年10月から2026年3月まで毎週土曜22:30～22:55にTOKYO FMをはじめJFN38局で放送され、現在は特別編集版がAmazon Musicで配信されている。</p><p>番組のために描き下ろされた3種類のイラストを用い、ポーチ（全7種、約W330×H240mm、ポリエステル・TPU、税込2,500円）、ハンドタオル（全8種、W250×H250mm、税込1,500円）、アクリルブロック（計2種、約W148×H100×D20mm、税込4,500円）、A4クリアファイル3枚セット（税込1,500円）、ステッカー3枚セット（60×85mm、税込1,200円）が並ぶ。ポーチとハンドタオルにはキャラクターごとのデザインもある。</p><p>アクリルブロックは2月の「EVANGELION:30+；」会場で先行販売された第2弾ビジュアルに加え、TOKYO FMのスタジオにいるキャラクターを描いた第3弾ビジュアルも登場する。数量限定で、仕様は予告なく変更になる場合がある。</p><p>ポーチは昇華転写印刷、ハンドタオルはインクジェットフルカラー、ステッカーはフルカラー、アクリルブロックは透明アクリル20mm厚。TOKYO FM公式ショッピングサイトでは予約開始が2026年4月28日（火）15:00、発送開始は2026年6月25日（木）から順次（製造・発送の関係で前後する場合あり）とされ、FM EVA 30.0公式グッズ以外との同梱発送は不可で別決済が必要だった。画像はイメージ。番組サイト：<a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>／ショップ：<a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>／ポッドキャスト：<a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>。</p><h4>2026-02-03｜「FM EVA30.0」 2月7日（土）放送回は松澤ネキ＆芦沢ムネトよる【エヴァフェス直前スペシャル】#FMEVA30</h4><h4>概要</h4><p>『エヴァンゲリオン』シリーズ30周年を記念し、TOKYO FM／JFN38局ネットで毎週土曜日22:30～22:55に放送された「FM EVA30.0」では、作品にゆかりのあるクリエイターを迎えて知られざる制作秘話を伺ったり、作品を愛する方々に自身の『エヴァンゲリオン』体験を語ってもらいました。番組ハッシュタグは #FMEVA30 です。</p><h4>詳細</h4><p>2026年2月7日（土）22:30放送回は、イベント「EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION」直前スペシャルとして、松澤ネキと芦沢ムネトが登場しました。松澤ネキは同イベントのMCも務めました。</p><h4>関連情報</h4><p>番組では「エヴァフェスに参加する意気込み」「楽しみにしていること・注目している展示や企画」といったメッセージを、公式サイトのメッセージフォームで2026年2月4日（水）正午まで募集し、放送で紹介しました。</p><h4>2026-02-10｜『エヴァンゲリオン』シリーズ30周年イベントにあわせて東京タワーがエヴァ初号機カラーにライトアップ！TOKYO FM「FM EVA 30.0」コラボ展開も！</h4><h4>概要</h4><p>2026年2月21日（土）～23日（月・祝）に横浜アリーナで開催された30周年フェス「EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION」にあわせ、東京タワーは2月21日夜に1日限定で紫・緑を中心としたエヴァンゲリオン初号機カラーに、日没～24時までライトアップされた。写真はイメージ。コラボは、TOKYO FMをはじめとするJFN38局で放送されたシリーズ初のレギュラーラジオ番組「FM EVA 30.0」のメインビジュアルで、夜の東京タワーと共にそびえ立つ初号機の描き下ろしイラストが制作されたことがきっかけとなった。番組開始は<a href=\"/news/eva-25105/\">2025年10月4日放送開始の記録</a>を参照。</p><h4>詳細</h4><p>2月21日にメインデッキ（高さ150m）を訪れた来場者全員に、メインビジュアルの番組オリジナルステッカー（非売品、画像にNOT FOR SALE表記）が9時～22時30分（メインデッキ最終入場時間）に、メインデッキ行きエレベーター乗場もしくは外階段入口で配布された。メインデッキ入場料は原文に記載がない。メインデッキ1階Club333の大型ビジョンでは同日、第2弾・第3弾描き下ろしビジュアルがフォトスポットとして投映された。第2弾はラジオスタジオの碇シンジ・綾波レイ・式波・アスカ・ラングレー・真希波・マリ・イラストリアス・渚カヲル、第3弾はラジオディレクターブースの碇ゲンドウや葛城ミサトなどNERV職員である。</p><p>東京タワーフットタウン3階TOKYO TOWER OFFICIAL SHOP GALAXYでは2月21日から「FM EVA 30.0」コラボグッズの販売が始まった。本文は夜の東京タワーと初号機を前面にプリントしたTシャツなどを挙げ、画像には黒いTシャツ、トートバッグ、アクリルブロックも見える。価格と販売終了日は原文に記載がない。同グッズの先行予約は<a href=\"/news/eva-25868/\">2026年1月9日の公式グッズ予約販売記録</a>を参照。</p><h4>関連情報</h4><p>第3弾ビジュアルは、TOKYO FMのスタジオで5人のパイロットが番組を届け、葛城ミサトや碇ゲンドウらNERV職員が描かれたもので、本発表とともに公開され、2月21日にメインデッキの大型ビジョンにも投映された。2026年2月14日（土）の放送には『シン・エヴァンゲリオン劇場版』の監督をつとめた鶴巻和哉が登場し、シリーズの作品制作秘話を語った。放送時間は原文に記載がない。</p><p>その後の状態：2026年12月18日確認時点で、TOKYO FM番組ページは「FM EVA 30.0」の放送が終了したこと（終了日は記載なし）と、放送で届けられなかった部分を含む特別編集版がAmazon Musicでポッドキャストとして楽しめることを案内している。公式リンク：<a href=\"https://tfm.co.jp/fmeva30/\">TOKYO FM「FM EVA 30.0」番組ページ</a>。</p>",
+      "<h4>협업 개요</h4><p>2025년 4월 개국 55주년을 맞은 TOKYO FM과 같은 해 10월 30주년을 맞는 『에반게리온』 시리즈가 협업했다. TOKYO FM은 2026년 2월 30주년 행사 ‘EVANGELION:30+’에 공식 미디어 파트너로 참여해 특별 프로그램을 제작했고, 정규 라디오 『FM EVA 30.0』은 2025년 10월 4일부터 매주 토요일 22:30 TOKYO FM 등 JFN 전국 38국에서 2026년 3월까지 방송됐다. 첫 게스트는 TV 시리즈 주제가 ‘잔혹한 천사의 테제’를 부른 다카하시 요코였으며, 10월 4일은 1995년 TV 시리즈 첫 방송일이기도 하다. 밤의 도쿄타워와 함께 선 초호기 신규 일러스트가 공개됐고, Amazon Music에서는 다음 주 수요일 정오에 특별 편집 팟캐스트가 독점配信됐다.</p><h4>내용과 전개</h4><p>프로그램은 작품과 인연 있는 크리에이터·가수·성우를 초대해 제작 비화와 각자의 『에반게리온』 경험을 이야기했다. 2025년 10월에는 파일럿 5명이 TOKYO FM 스튜디오를 찾은 두 번째 협업 일러스트가 공개됐다. 10월 25일 방송에서는 이카리 신지 성우 오가타 메구미와 단미츠의 첫 대담이 나갔고, 단미츠는 TV 시리즈를 실시간으로 본 충격과 좋아하는 장면·대사를, 오가타는 에바를 ‘또 하나의 14세 기억’이라고 말했다. 11월 22일 제8회에서는 노기자카46 이노우에 나기와 카키 하루카가 도쿄 시티뷰의 30주년 전시 ‘ALL OF EVANGELION’을 리포트했고 ATAC 연구원 츠지 소이치가 볼거리와 아카이브 보존을 설명했다. 해당 회차는 11월 26일 정오 Amazon Music 팟캐스트로도배포됐으며 전시는 2026년 1월 12일까지 열렸다.</p><h4>2026-04-27｜FM EVA 30.0 프로그램 굿즈 vol.2 예약 판매 시작</h4><p>Amazon Music에서 독점배포 중인 팟캐스트 『FM EVA 30.0』 프로그램 굿즈 vol.2가 2026년 4월 28일 15시부터 TOKYO FM 공식 쇼핑 사이트에서 예약 판매된다.프로그램은 시리즈 30주년을 기념해 2025년 10월부터 2026년 3월까지 매주 토요일 22:30~22:55에 TOKYO FM 등 JFN 38개 방송국에서 방송됐고, 현재는 특별 편집판이 Amazon Music에서배포되고 있다.</p><p>프로그램을 위해 새로 그린 3종 일러스트를 사용해 파우치(전 7종, 약 W330×H240mm, 폴리에스터·TPU, 세금 포함 2,500엔), 핸드 타월(전 8종, W250×H250mm, 1,500엔), 아크릴 블록(총 2종, 약 W148×H100×D20mm, 4,500엔), A4 클리어 파일 3매 세트(1,500엔), 스티커 3매 세트(60×85mm, 1,200엔)가 마련된다.파우치와 핸드 타월에는 캐릭터별 디자인도 있다.</p><p>아크릴 블록은 2월 ‘EVANGELION:30+;’ 현장에서 선행 판매된 제2탄 비주얼에 더해, TOKYO FM 스튜디오에 있는 캐릭터를 그린 제3탄 비주얼도 등장한다.수량 한정이며 사양은 예고 없이 변경될 수 있다.</p><p>파우치는 승화 전사 인쇄, 핸드타월은 풀컬러 잉크젯, 스티커는 풀컬러, 아크릴 블록은 20mm 투명 아크릴이다. TOKYO FM 공식 쇼핑 사이트는 예약 시작 2026년 4월 28일(화) 15:00, 발송은 2026년 6월 25일(목)부터 순차(제조·발송 사정으로 변동 가능)로 안내했고, FM EVA 30.0 공식 굿즈는 다른 상품과 합배송할 수 없어 별도 결제가 필요했다. 이미지는 예시다. 프로그램 사이트: <a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>, 쇼핑: <a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>, 팟캐스트: <a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>.</p><h4>2026-02-03｜FM EVA 30.0 페스 직전 스페셜 방송</h4><h4>개요</h4><p>『에반게리온』 시리즈 30주년을 기념해 TOKYO FM/JFN 38국 네트워크에서 매주 토요일 22:30~22:55에 방송된 「FM EVA30.0」은 작품과 인연 있는 크리에이터를 맞이해 알려지지 않은 제작 비화를 듣거나, 작품을 사랑하는 이들이 자신의 『에반게리온』 체험을 이야기하는 프로그램이었습니다. 해시태그는 #FMEVA30입니다.</p><h4>상세</h4><p>2026년 2월 7일(토) 22:30 방송분은 이벤트 「EVANGELION:30+; 30th ANNIVERSARY OF EVANGELION」 직전 스페셜로, 마쓰자와 네키와 아시자와 무네토가 등장했습니다. 마쓰자와 네키는 해당 이벤트의 MC도 맡았습니다.</p><h4>관련 정보</h4><p>프로그램은 「에바 페스에 참가하는 각오」와 「기대하는 것·주목하는 전시나 기획」 같은 메시지를 공식 사이트 메시지 폼으로 2026년 2월 4일(수) 정오까지 모집해 방송에서 소개했습니다.</p><h4>2026-02-10｜도쿄타워 초호기 컬러 라이트업</h4><h4>개요</h4><p>2026년 2월 21일(토)~23일(월·공휴일) 요코하마 아레나에서 열린 30주년 페스 「EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION」에 맞춰 도쿄타워는 2월 21일 밤 하루 한정으로 보라·녹색 중심의 초호기 색상으로 일몰~24시까지 점등됐다. 사진은 연출 이미지다. 콜라보는 TOKYO FM을 비롯한 JFN 38국에서 방송된 시리즈 첫 정규 라디오 프로그램 「FM EVA 30.0」 메인 비주얼에서 밤의 도쿄타워와 함께 선 초호기의 새 일러스트가 제작된 것이 계기가 됐다. 프로그램 시작은 <a href=\"/news/eva-25105/\">2025년 10월 4일 방송 시작 기록</a> 참조.</p><h4>상세</h4><p>2월 21일 메인 데크(높이 150m)를 방문한 모든 방문객에게 메인 비주얼의 프로그램 오리지널 스티커(비매품, 이미지에 NOT FOR SALE 표기)가 9시~22시 30분(메인 데크 최종 입장 시간)에 메인 데크행 엘리베이터 승강장 또는 외부 계단 입구에서 배포됐다. 메인 데크 입장료는 원문에 없다. 메인 데크 1층 Club333 대형 비전에서는 같은 날 제2탄·제3탄 새 비주얼이 포토 스폿으로 투영됐다. 제2탄은 라디오 스튜디오의 이카리 신지·아야나미 레이·시키나미 아스카·마키나미 마리·나기사 카오루, 제3탄은 라디오 디렉터 부스의 이카리 겐도·카츠라기 미사토 등 NERV 직원이다.</p><p>도쿄타워 풋타운 3층 TOKYO TOWER OFFICIAL SHOP GALAXY에서는 2월 21일부터 「FM EVA 30.0」 콜라보 굿즈 판매가 시작됐다. 본문은 밤의 도쿄타워와 초호기를 앞면에 프린트한 티셔츠 등을 들고, 이미지에는 검은 티셔츠, 토트백, 아크릴 블록도 보인다. 가격과 판매 종료일은 원문에 없다. 같은 굿즈의 선행 예약은 <a href=\"/news/eva-25868/\">2026년 1월 9일 공식 굿즈 예약 판매 기록</a> 참조.</p><h4>관련 정보</h4><p>제3탄 비주얼은 TOKYO FM 스튜디오에서 5명의 파일럿이 프로그램을 진행하고 카츠라기 미사토·이카리 겐도 등 NERV 직원이 그려진 것으로, 본 발표와 함께 공개돼 2월 21일 메인 데크 대형 비전에도 투영됐다. 2026년 2월 14일(토) 방송에는 『신 에반게리온 극장판』 감독을 맡은 츠루마키 카즈야가 등장해 시리즈 제작 비화를 이야기했다. 방송 시간은 원문에 없다.</p><p>이후 상태: 2026년 12월 18일 확인 시 TOKYO FM 프로그램 페이지는 「FM EVA 30.0」 방송이 종료됐고(종료일 없음), 방송에서 다루지 못한 부분을 포함한 특별 편집판이 Amazon Music 팟캐스트로 제공된다고 안내하고 있다. 공식 링크: <a href=\"https://tfm.co.jp/fmeva30/\">TOKYO FM 「FM EVA 30.0」 프로그램 페이지</a>.</p>",
+      "<h4>Resumen de la colaboración</h4><p>TOKYO FM, que cumplió 55 años en abril de 2025, colaboró con la serie Evangelion en su 30.º aniversario. TOKYO FM participó como socio mediático oficial en el evento EVANGELION:30+ de febrero de 2026 y preparó programas especiales; el programa regular FM EVA 30.0 se emitió los sábados a las 22:30 en TOKYO FM y 38 emisoras JFN de todo el país desde el 4 de octubre de 2025 hasta marzo de 2026. La primera invitada fue Yoko Takahashi, intérprete del tema de TV «A Cruel Angel’s Thesis», y el 4 de octubre era también la fecha del estreno televisivo de 1995; se publicó una ilustración nueva de la Unidad-01 junto a la Torre de Tokio de noche, y Amazon Music ofreció en exclusiva una edición podcast especialmente editada al mediodía del miércoles siguiente.</p><h4>Contenido y despliegue</h4><p>El programa invitó a creadores, cantantes y actores de voz vinculados a la obra a hablar de secretos de producción y de su propia experiencia. En octubre de 2025 se publicó una segunda ilustración con los cinco pilotos visitando el estudio de TOKYO FM; el episodio del 25 de octubre ofreció la primera conversación entre Megumi Ogata, voz de Shinji, y Danmitsu, que recordó el impacto de ver la serie en su emisión original y sus escenas y frases favoritas, mientras Ogata describió Evangelion como otro recuerdo de tener 14 años. El episodio 8, el 22 de noviembre, contó con Nagi Inoue y Haruka Kaki, de Nogizaka46, informando sobre la exposición del 30.º aniversario ALL OF EVANGELION en Tokyo City View, con el investigador de ATAC Soichi Tsuji explicando lo destacado y la conservación de archivos; ese episodio llegó a Amazon Music como podcast al mediodía del 26 de noviembre y la exposición duró hasta el 12 de enero de 2026.</p><h4>2026-04-27｜Productos del programa FM EVA 30.0 vol. 2 en preventa</h4><p>El merchandising vol.2 de FM EVA 30.0, el pódcast en exclusiva en Amazon Music, se pondrá en reserva el 28 de abril de 2026 a las 15:00 en la tienda oficial de TOKYO FM.El programa se emitió los sábados de 22:30 a 22:55, de octubre de 2025 a marzo de 2026, en TOKYO FM y 38 emisoras JFN por el 30.º aniversario, y ahora se escucha en edición especial en Amazon Music.</p><p>Con tres ilustraciones creadas para el programa, la colección incluye neceseres (7 diseños, unos W330×H240 mm, poliéster/TPU, 2.500 yenes), toallas de mano (8 diseños, W250×H250 mm, 1.500 yenes), bloques acrílicos (2 diseños, unos W148×H100×D20 mm, 4.500 yenes), un juego de tres carpetas transparentes A4 (1.500 yenes) y uno de tres pegatinas (60×85 mm, 1.200 yenes), impuestos incluidos.Neceseres y toallas también tienen diseños por personaje.</p><p>Junto a la segunda ilustración, vendida antes en el recinto de EVANGELION:30+; en febrero, los bloques añaden la tercera, con los personajes en el estudio de TOKYO FM.Cantidades limitadas y especificaciones sujetas a cambios sin aviso.</p><p>Las bolsas usan sublimación, las toallas de mano inyección de tinta a todo color, las pegatinas todo color y los bloques acrílico transparente de 20 mm. La tienda oficial de TOKYO FM indicó preventa desde las 15:00 del martes 28 de abril de 2026 y envíos secuenciales desde el jueves 25 de junio de 2026 (sujetos a cambios de producción/envío); los productos FM EVA 30.0 no podían combinarse con otros artículos y requerían pago separado. Imágenes ilustrativas. Sitio del programa: <a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a>; tienda: <a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a>; pódcast: <a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>.</p><h4>2026-02-03｜Episodio especial previo al festival FM EVA 30.0</h4><h4>Resumen</h4><p>Con motivo del 30.º aniversario de Evangelion, FM EVA30.0 se emitió los sábados de 22:30 a 22:55 en TOKYO FM y la red JFN de 38 emisoras, con creadores vinculados a la obra contando historias de producción poco conocidas e invitados que aman la serie hablando de su propia experiencia. La etiqueta del programa es #FMEVA30.</p><h4>Detalles</h4><p>El episodio emitido a las 22:30 del sábado 7 de febrero de 2026 fue un especial previo al evento EVANGELION:30+; 30th ANNIVERSARY OF EVANGELION, con Matsuzawa Neki y Ashizawa Muneto; Matsuzawa Neki también fue la presentadora del evento.</p><h4>Información relacionada</h4><p>El programa pidió mensajes sobre el entusiasmo por asistir al EVA Fes y lo que el público esperaba, enviados mediante el formulario del sitio oficial antes del mediodía del miércoles 4 de febrero de 2026, y presentó mensajes de oyentes en antena.</p><h4>2026-02-10｜Torre de Tokio se ilumina colores Unidad-01</h4><h4>Resumen</h4><p>Para el festival del 30.º aniversario «EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION» en el Yokohama Arena, del 21 (sáb.) al 23 (lun./festivo) de febrero de 2026, la Torre de Tokio se iluminó una sola noche, el 21 de febrero, con los colores principalmente morado y verde de la Unidad-01, desde el atardecer hasta las 24:00; la foto es una recreación. La colaboración surgió del visual principal de «FM EVA 30.0», primer programa de radio regular de la serie en TOKYO FM y las 38 emisoras JFN, con una nueva ilustración de la Unidad-01 junto a la Torre de Tokio de noche. Véase el <a href=\"/news/eva-25105/\">registro del inicio del programa el 4 de octubre de 2025</a>.</p><h4>Detalles</h4><p>Todos los visitantes de la plataforma principal (150 m) el 21 de febrero recibieron una pegatina original del programa, no venal, con el visual principal (marcada NOT FOR SALE en la imagen), repartida de 9:00 a 22:30 (última admisión) en el embarque del ascensor o la entrada de la escalera exterior; la fuente no indica el precio de admisión. La pantalla gigante del Club333, en la 1.ª planta de la plataforma principal, proyectó ese día el segundo y tercer visuales nuevos como punto fotográfico: el segundo muestra a Shinji Ikari, Rei Ayanami, Asuka Shikinami, Mari Makinami y Kaworu Nagisa en un estudio de radio; el tercero, a Gendo Ikari, Misato Katsuragi y otros miembros de NERV en la cabina del director.</p><p>TOKYO TOWER OFFICIAL SHOP GALAXY, en Foot Town 3F, vendió productos de colaboración «FM EVA 30.0» desde el 21 de febrero; el texto menciona camisetas con la Unidad-01 y la Torre de Tokio de noche impresas en el frente, y la imagen muestra también una camiseta negra, una bolsa tote y un bloque acrílico. No se indican precios ni fecha de fin; para la preventa anterior de los mismos productos, véase el <a href=\"/news/eva-25868/\">registro del 9 de enero de 2026</a>.</p><h4>Información relacionada</h4><p>El tercer visual, publicado con este anuncio y proyectado en la pantalla de la plataforma principal el 21 de febrero, muestra a los cinco pilotos presentando el programa en un estudio de TOKYO FM con personal de NERV. El episodio del 14 de febrero de 2026 (sáb.) contó con Kazuya Tsurumaki, director de «Shin Evangelion», hablando de historias de producción de la serie; la fuente no indica la hora de emisión.</p><p>Estado posterior: al comprobarlo el 18 de diciembre de 2026, la página del programa de TOKYO FM indicaba que las emisiones de «FM EVA 30.0» habían terminado (sin fecha) y que una versión podcast especialmente editada, con material no emitido, seguía disponible en Amazon Music. Enlace oficial: <a href=\"https://tfm.co.jp/fmeva30/\">página del programa «FM EVA 30.0» de TOKYO FM</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>TOKYO FM, qui a fêté ses 55 ans en avril 2025, a collaboré avec la série Evangelion pour son 30e anniversaire. TOKYO FM a rejoint l’événement EVANGELION:30+ de février 2026 comme partenaire média officiel et préparé des programmes spéciaux ; l’émission régulière FM EVA 30.0 a ensuite été diffusée le samedi à 22 h 30 sur TOKYO FM et 38 stations JFN dans tout le pays, du 4 octobre 2025 à mars 2026. La première invitée était Yoko Takahashi, interprète du générique TV « A Cruel Angel’s Thesis », et le 4 octobre était aussi la date de la première diffusion TV en 1995 ; une nouvelle illustration montrait l’Unité-01 près de la tour de Tokyo la nuit, et Amazon Music diffusait en exclusivité une édition podcast spécialement montée le mercredi suivant à midi.</p><h4>Contenu et déploiement</h4><p>L’émission invitait créateurs, chanteurs et comédiens de doublage liés à l’œuvre à évoquer les coulisses et leur propre expérience. Une deuxième illustration, en octobre 2025, montrait les cinq pilotes en visite au studio de TOKYO FM ; l’épisode du 25 octobre proposait le premier échange entre Megumi Ogata, voix de Shinji, et Danmitsu, qui a raconté le choc de la série vue à sa diffusion et ses scènes et répliques préférées, tandis qu’Ogata décrivait Evangelion comme un autre souvenir de ses 14 ans. L’épisode 8, le 22 novembre, voyait Nagi Inoue et Haruka Kaki, de Nogizaka46, rendre compte de l’exposition du 30e anniversaire ALL OF EVANGELION à Tokyo City View, avec le chercheur de l’ATAC Soichi Tsuji expliquant les points forts et la conservation des archives ; cet épisode est arrivé sur Amazon Music en podcast le 26 novembre à midi, et l’exposition a duré jusqu’au 12 janvier 2026.</p><h4>2026-04-27｜Produits de l'émission FM EVA 30.0 vol. 2 en prévente</h4><p>Les produits vol.2 de FM EVA 30.0, le podcast en exclusivité sur Amazon Music, seront en précommande le 28 avril 2026 à 15 h sur la boutique officielle de TOKYO FM.L'émission a été diffusée le samedi de 22 h 30 à 22 h 55, d'octobre 2025 à mars 2026, sur TOKYO FM et 38 stations JFN pour les 30 ans, et s'écoute désormais en édition spéciale sur Amazon Music.</p><p>Avec trois illustrations réalisées pour l'émission, la gamme comprend des pochettes (7 modèles, environ L330×H240 mm, polyester/TPU, 2 500 yens), des serviettes de main (8 modèles, L250×H250 mm, 1 500 yens), des blocs acryliques (2 modèles, environ L148×H100×P20 mm, 4 500 yens), un lot de trois chemises transparentes A4 (1 500 yens) et un lot de trois stickers (60×85 mm, 1 200 yens), taxes comprises.Pochettes et serviettes existent aussi par personnage.</p><p>À côté du deuxième visuel, vendu en avant-première au festival EVANGELION:30+; en février, les blocs ajoutent le troisième, montrant les personnages dans le studio de TOKYO FM.Quantités limitées, spécifications modifiables sans préavis.</p><p>Les pochettes sont en sublimation, les serviettes en jet d’encre couleur, les autocollants en couleur et les blocs en acrylique transparent de 20 mm. La boutique officielle TOKYO FM indiquait des précommandes dès 15 h le mardi 28 avril 2026 et des envois progressifs dès le jeudi 25 juin 2026 (sous réserve de production/expédition) ; les produits FM EVA 30.0 ne pouvaient pas être regroupés avec d’autres articles. Images non contractuelles. Site : <a href=\"https://tfm.co.jp/fmeva30/\">tfm.co.jp/fmeva30</a> ; boutique : <a href=\"https://shop.tfm.co.jp/categories/7098057\">shop.tfm.co.jp</a> ; podcast : <a href=\"https://music.amazon.co.jp/podcasts/e95cde96-1566-49a9-ade5-ea4acc03d0af/fm-eva-30-0\">Amazon Music</a>.</p><h4>2026-02-03｜Épisode spécial pré-festival FM EVA 30.0</h4><h4>Aperçu</h4><p>Pour le 30e anniversaire d'Evangelion, FM EVA30.0 était diffusée le samedi de 22 h 30 à 22 h 55 sur TOKYO FM et le réseau JFN de 38 stations, accueillant des créateurs liés à l'œuvre pour des secrets de production peu connus et des invités passionnés racontant leur propre expérience. Le hashtag de l'émission est #FMEVA30.</p><h4>Détails</h4><p>L'épisode diffusé à 22 h 30 le samedi 7 février 2026 était un spécial avant l'événement EVANGELION:30+; 30th ANNIVERSARY OF EVANGELION, avec Matsuzawa Neki et Ashizawa Muneto ; Matsuzawa Neki était aussi la MC de l'événement.</p><h4>Informations associées</h4><p>L'émission invitait à envoyer des messages sur l'enthousiasme pour l'EVA Fes et les attentes, via le formulaire du site officiel avant midi le mercredi 4 février 2026, et a présenté des messages d'auditeurs à l'antenne.</p><h4>2026-02-10｜Tour de Tokyo illuminée aux couleurs Unité-01</h4><h4>Aperçu</h4><p>Pour le festival des 30 ans « EVANGELION:30+； 30th ANNIVERSARY OF EVANGELION » au Yokohama Arena, du 21 (sam.) au 23 (lun./férié) février 2026, la tour de Tokyo s'est illuminée une seule nuit, le 21 février, aux couleurs principalement violette et verte de l'Unité-01, du coucher du soleil à 24 h ; la photo est une image de synthèse. La collaboration est née du visuel principal de « FM EVA 30.0 », première émission de radio régulière de la série sur TOKYO FM et les 38 stations JFN, montrant une nouvelle illustration de l'Unité-01 près de la tour de Tokyo la nuit. Voir l'<a href=\"/news/eva-25105/\">annonce du lancement le 4 octobre 2025</a>.</p><h4>Détails</h4><p>Tous les visiteurs de la plateforme principale (150 m) le 21 février ont reçu un sticker original de l'émission, hors commerce, portant le visuel principal (mention NOT FOR SALE sur l'image), distribué de 9 h à 22 h 30 (dernière admission) à l'embarquement de l'ascenseur ou à l'entrée de l'escalier extérieur ; la source n'indique pas le prix d'admission. L'écran géant du Club333, au 1er étage de la plateforme principale, a projeté ce jour-là les deuxième et troisième nouveaux visuels comme point photo : le deuxième montre Shinji Ikari, Rei Ayanami, Asuka Shikinami, Mari Makinami et Kaworu Nagisa dans un studio de radio, le troisième Gendo Ikari, Misato Katsuragi et d'autres membres de la NERV dans la cabine du réalisateur.</p><p>TOKYO TOWER OFFICIAL SHOP GALAXY, au Foot Town 3F, a vendu des produits de collaboration « FM EVA 30.0 » dès le 21 février ; le texte mentionne des T-shirts imprimés sur le devant avec l'Unité-01 et la tour de Tokyo la nuit, et l'image montre aussi un T-shirt noir, un sac tote et un bloc acrylique. Prix et date de fin non indiqués ; pour la prévente antérieure des mêmes produits, voir l'<a href=\"/news/eva-25868/\">annonce du 9 janvier 2026</a>.</p><h4>Informations liées</h4><p>Le troisième visuel, publié avec cette annonce et projeté sur l'écran de la plateforme principale le 21 février, montre les cinq pilotes présentant l'émission dans un studio de TOKYO FM avec le personnel de la NERV. L'épisode du 14 février 2026 (sam.) accueillait Kazuya Tsurumaki, réalisateur de « Shin Evangelion », racontant des anecdotes de production de la série ; la source n'indique pas l'heure de diffusion.</p><p>État ultérieur : vérifié le 18 décembre 2026, la page de l'émission de TOKYO FM indiquait que les diffusions de « FM EVA 30.0 » avaient pris fin (sans date) et qu'une version podcast spécialement montée, incluant des passages non diffusés, restait disponible sur Amazon Music. Lien officiel : <a href=\"https://tfm.co.jp/fmeva30/\">page de l'émission « FM EVA 30.0 » de TOKYO FM</a>.</p>"
+    ],
+    "alt": [
+      "TOKYO FM《FM EVA 30.0》電台節目（2025–2026） — 相關圖片",
+      "TOKYO FM《FM EVA 30.0》電台節目（2025–2026） — 相關圖片",
+      "TOKYO FM《FM EVA 30.0》电台节目（2025–2026） — 相关图片",
+      "TOKYO FM Radio Programme FM EVA 30.0 (2025–2026) — related image",
+      "TOKYO FM レギュラーラジオ『FM EVA 30.0』（2025–2026） — 関連画像",
+      "TOKYO FM 라디오 프로그램 『FM EVA 30.0』 (2025–2026) — 관련 이미지",
+      "Programa de radio FM EVA 30.0 de TOKYO FM (2025–2026) — imagen relacionada",
+      "Émission de radio FM EVA 30.0 de TOKYO FM (2025–2026) — image associée"
+    ],
+    "gal1": [
+      "FM EVA 30.0 周邊 vol.2 主視覺 — 圖 1",
+      "FM EVA 30.0 周邊 vol.2 主視覺 — 圖 1",
+      "FM EVA 30.0 周邊 vol.2 主視覺 — 图 1",
+      "FM EVA 30.0 goods vol.2 key visual — image 1",
+      "FM EVA 30.0 goods vol.2 key visual — 画像 1",
+      "FM EVA 30.0 goods vol.2 key visual — 이미지 1",
+      "FM EVA 30.0 goods vol.2 key visual — imagen 1",
+      "FM EVA 30.0 goods vol.2 key visual — image 1"
+    ],
+    "gal2": [
+      "FM EVA 30.0 小袋全 7 種 — 圖 2",
+      "FM EVA 30.0 小袋全 7 種 — 圖 2",
+      "FM EVA 30.0 小袋全 7 種 — 图 2",
+      "FM EVA 30.0 pouches, 7 designs — image 2",
+      "FM EVA 30.0 pouches, 7 designs — 画像 2",
+      "FM EVA 30.0 pouches, 7 designs — 이미지 2",
+      "FM EVA 30.0 pouches, 7 designs — imagen 2",
+      "FM EVA 30.0 pouches, 7 designs — image 2"
+    ],
+    "gal3": [
+      "FM EVA 30.0 手巾全 8 種 — 圖 3",
+      "FM EVA 30.0 手巾全 8 種 — 圖 3",
+      "FM EVA 30.0 手巾全 8 種 — 图 3",
+      "FM EVA 30.0 hand towels, 8 designs — image 3",
+      "FM EVA 30.0 hand towels, 8 designs — 画像 3",
+      "FM EVA 30.0 hand towels, 8 designs — 이미지 3",
+      "FM EVA 30.0 hand towels, 8 designs — imagen 3",
+      "FM EVA 30.0 hand towels, 8 designs — image 3"
+    ],
+    "gal4": [
+      "FM EVA 30.0 亞克力磚、透明文件夾與貼紙 — 圖 4",
+      "FM EVA 30.0 亞克力磚、透明文件夾與貼紙 — 圖 4",
+      "FM EVA 30.0 亞克力磚、透明文件夾与貼紙 — 图 4",
+      "FM EVA 30.0 acrylic blocks, clear files and stickers — image 4",
+      "FM EVA 30.0 acrylic blocks, clear files and stickers — 画像 4",
+      "FM EVA 30.0 acrylic blocks, clear files and stickers — 이미지 4",
+      "FM EVA 30.0 acrylic blocks, clear files and stickers — imagen 4",
+      "FM EVA 30.0 acrylic blocks, clear files and stickers — image 4"
+    ],
+    "gal5": [
+      "FM EVA 30.0 慶典前夕特別篇主視覺，松澤ネキ與芦沢ムネト，2026 年 2 月 7 日 22:30 播出",
+      "FM EVA 30.0 慶典前夕特別篇主視覺，松澤ネキ同芦沢ムネト，2026 年 2 月 7 日 22:30 播出",
+      "FM EVA 30.0 庆典前夕特别篇主视觉，松泽ネキ与芦沢ムネト，2026 年 2 月 7 日 22:30 播出",
+      "FM EVA 30.0 pre-festival special key visual with Matsuzawa Neki and Ashizawa Muneto, aired 7 February 2026 at 22:30",
+      "FM EVA30.0エヴァフェス直前スペシャルキービジュアル、松澤ネキと芦沢ムネト、2026年2月7日22:30放送",
+      "FM EVA 30.0 페스 직전 스페셜 키 비주얼, 마쓰자와 네키와 아시자와 무네토, 2026년 2월 7일 22:30 방송",
+      "Visual principal del especial previo al festival FM EVA 30.0 con Matsuzawa Neki y Ashizawa Muneto, 7 de febrero de 2026 a las 22:30",
+      "Visuel principal du spécial pré-festival FM EVA 30.0 avec Matsuzawa Neki et Ashizawa Muneto, 7 février 2026 à 22 h 30"
+    ],
+    "gal6": [
+      "FM EVA 30.0 × 東京鐵塔 2026.2.21 亮燈主視覺",
+      "FM EVA 30.0 × 東京鐵塔 2026.2.21 亮燈主視覺",
+      "FM EVA 30.0 × 东京铁塔 2026.2.21 亮灯主视觉",
+      "FM EVA 30.0 × Tokyo Tower 2026.2.21 light-up key visual",
+      "FM EVA 30.0 × 東京タワー 2026.2.21 ライトアップ",
+      "FM EVA 30.0 × 도쿄타워 2026.2.21 점등 키 비주얼",
+      "Visual principal FM EVA 30.0 × Torre de Tokio 2026.2.21",
+      "Visuel FM EVA 30.0 × tour de Tokyo 2026.2.21"
+    ],
+    "gal7": [
+      "東京鐵塔初號機配色亮燈效果圖",
+      "東京鐵塔初號機配色亮燈效果圖",
+      "东京铁塔初号机配色亮灯效果图",
+      "Tokyo Tower Unit-01-colour light-up rendering",
+      "東京タワー初号機カラーライトアップ（イメージ）",
+      "도쿄타워 초호기 색상 점등 이미지",
+      "Recreación de la iluminación de la Torre de Tokio con colores de la Unidad-01",
+      "Image de synthèse de l'illumination de la tour de Tokyo aux couleurs de l'Unité-01"
+    ],
+    "gal8": [
+      "「FM EVA 30.0」節目原創貼紙（非賣品）",
+      "「FM EVA 30.0」節目原創貼紙（非賣品）",
+      "“FM EVA 30.0”节目原创贴纸（非卖品）",
+      "“FM EVA 30.0” programme sticker (not for sale)",
+      "「FM EVA 30.0」番組オリジナルステッカー（非売品）",
+      "「FM EVA 30.0」 프로그램 오리지널 스티커(비매품)",
+      "Pegatina original del programa «FM EVA 30.0» (no venal)",
+      "Sticker original de l'émission « FM EVA 30.0 » (hors commerce)"
+    ],
+    "gal9": [
+      "第 2 彈視覺：五位駕駛員在電台錄音室",
+      "第 2 彈視覺：五位駕駛員喺電台錄音室",
+      "第 2 弹视觉：五位驾驶员在电台录音室",
+      "Second visual: the five pilots in a radio studio",
+      "第2弾ビジュアル：ラジオスタジオの5人のパイロット",
+      "제2탄 비주얼: 라디오 스튜디오의 5명 파일럿",
+      "Segundo visual: los cinco pilotos en un estudio de radio",
+      "Deuxième visuel : les cinq pilotes dans un studio de radio"
+    ],
+    "gal10": [
+      "第 3 彈視覺：NERV 職員在導播室",
+      "第 3 彈視覺：NERV 職員喺導播室",
+      "第 3 弹视觉：NERV 职员在导播室",
+      "Third visual: NERV staff in the director's booth",
+      "第3弾ビジュアル：ディレクターブースのNERV職員",
+      "제3탄 비주얼: 디렉터 부스의 NERV 직원",
+      "Tercer visual: personal de NERV en la cabina del director",
+      "Troisième visuel : le personnel de la NERV dans la cabine du réalisateur"
+    ],
+    "gal11": [
+      "「FM EVA 30.0」聯乘周邊：T 恤、手提袋、亞克力磚",
+      "「FM EVA 30.0」聯乘周邊：T 恤、手提袋、亞克力磚",
+      "“FM EVA 30.0”联乘周边：T 恤、手提袋、亚克力砖",
+      "“FM EVA 30.0” collaboration goods: T-shirt, tote bag, acrylic block",
+      "「FM EVA 30.0」コラボグッズ：Tシャツ、トートバッグ、アクリルブロック",
+      "「FM EVA 30.0」 콜라보 굿즈: 티셔츠, 토트백, 아크릴 블록",
+      "Productos «FM EVA 30.0»: camiseta, bolsa tote y bloque acrílico",
+      "Produits « FM EVA 30.0 » : T-shirt, sac tote et bloc acrylique"
+    ]
+  },
+  "extraCloseDiv": false,
+  "publishedAt": "2025-06-06",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2025",
+    "end": "2026"
+  },
+  "related": [
+    "news:eva-26643",
+    "news:eva-26034",
+    "news:eva-26081"
   ],
-  "alt": [
-   "TOKYO FM《FM EVA 30.0》電台節目（2025–2026） — 相關圖片",
-   "TOKYO FM《FM EVA 30.0》電台節目（2025–2026） — 相關圖片",
-   "TOKYO FM《FM EVA 30.0》电台节目（2025–2026） — 相关图片",
-   "TOKYO FM Radio Programme FM EVA 30.0 (2025–2026) — related image",
-   "TOKYO FM レギュラーラジオ『FM EVA 30.0』（2025–2026） — 関連画像",
-   "TOKYO FM 라디오 프로그램 『FM EVA 30.0』 (2025–2026) — 관련 이미지",
-   "Programa de radio FM EVA 30.0 de TOKYO FM (2025–2026) — imagen relacionada",
-   "Émission de radio FM EVA 30.0 de TOKYO FM (2025–2026) — image associée"
-  ],
-  "gal1": [
-   "FM EVA 30.0 周邊 vol.2 主視覺 — 圖 1",
-   "FM EVA 30.0 周邊 vol.2 主視覺 — 圖 1",
-   "FM EVA 30.0 周邊 vol.2 主視覺 — 图 1",
-   "FM EVA 30.0 goods vol.2 key visual — image 1",
-   "FM EVA 30.0 goods vol.2 key visual — 画像 1",
-   "FM EVA 30.0 goods vol.2 key visual — 이미지 1",
-   "FM EVA 30.0 goods vol.2 key visual — imagen 1",
-   "FM EVA 30.0 goods vol.2 key visual — image 1"
-  ],
-  "gal2": [
-   "FM EVA 30.0 小袋全 7 種 — 圖 2",
-   "FM EVA 30.0 小袋全 7 種 — 圖 2",
-   "FM EVA 30.0 小袋全 7 種 — 图 2",
-   "FM EVA 30.0 pouches, 7 designs — image 2",
-   "FM EVA 30.0 pouches, 7 designs — 画像 2",
-   "FM EVA 30.0 pouches, 7 designs — 이미지 2",
-   "FM EVA 30.0 pouches, 7 designs — imagen 2",
-   "FM EVA 30.0 pouches, 7 designs — image 2"
-  ],
-  "gal3": [
-   "FM EVA 30.0 手巾全 8 種 — 圖 3",
-   "FM EVA 30.0 手巾全 8 種 — 圖 3",
-   "FM EVA 30.0 手巾全 8 種 — 图 3",
-   "FM EVA 30.0 hand towels, 8 designs — image 3",
-   "FM EVA 30.0 hand towels, 8 designs — 画像 3",
-   "FM EVA 30.0 hand towels, 8 designs — 이미지 3",
-   "FM EVA 30.0 hand towels, 8 designs — imagen 3",
-   "FM EVA 30.0 hand towels, 8 designs — image 3"
-  ],
-  "gal4": [
-   "FM EVA 30.0 亞克力磚、透明文件夾與貼紙 — 圖 4",
-   "FM EVA 30.0 亞克力磚、透明文件夾與貼紙 — 圖 4",
-   "FM EVA 30.0 亞克力磚、透明文件夾与貼紙 — 图 4",
-   "FM EVA 30.0 acrylic blocks, clear files and stickers — image 4",
-   "FM EVA 30.0 acrylic blocks, clear files and stickers — 画像 4",
-   "FM EVA 30.0 acrylic blocks, clear files and stickers — 이미지 4",
-   "FM EVA 30.0 acrylic blocks, clear files and stickers — imagen 4",
-   "FM EVA 30.0 acrylic blocks, clear files and stickers — image 4"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": "2025-06-06",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2025",
-  "end": "2026"
- },
- "related": [
-  "news:eva-26643"
- ],
- "coverage": {
-  "sourceImages": 5,
-  "detailsChecked": true
- },
- "updatedAt": "2026-12-18"
+  "coverage": {
+    "sourceImages": 12,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-18"
 }
