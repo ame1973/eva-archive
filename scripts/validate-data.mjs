@@ -244,7 +244,7 @@ const slugs = read(path.join(root,'data','slugs.json'));
 for (const [section, map] of Object.entries(slugs)) {
   const seen = new Map();
   for (const [id, slug] of Object.entries(map)) {
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) errors.push(`slugs ${section}/${id}: bad slug ${slug}`);
+    if (typeof slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) errors.push(`slugs ${section}/${id}: bad slug ${slug}`);
     if (seen.has(slug)) errors.push(`slugs ${section}: duplicate ${slug} (${seen.get(slug)}, ${id})`);
     seen.set(slug, id);
   }
