@@ -1,13 +1,18 @@
 {
   "id": "radio-eva-kyugetsu-hagoita-20261216",
-  "publishedAt": "2026-12-16",
-  "publishedStatus": "unconfirmed",
+  "publishedAt": "2026-12-17",
+  "publishedStatus": "provisional",
   "eventPeriod": null,
   "sources": [
     {
       "href": "https://www.radio-eva.jp/view/category/the30_kyugetsu",
       "label": "RADIO EVA 公式ストア",
       "publishedAt": null
+    },
+    {
+      "href": "https://www.eva-info.jp/28383",
+      "label": "EVA INFO JP",
+      "publishedAt": "2026-12-17"
     }
   ],
   "category": "goods",
@@ -46,23 +51,27 @@
     {
       "src": "assets/images/img-51dab7e32b.webp",
       "altKey": "gal7"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-20d23c96fad08eb6183dae6d410a98fa.webp",
+      "altKey": "gal8"
     }
   ],
   "coverage": {
-    "sourceImages": 8,
+    "sourceImages": 9,
     "detailsChecked": true,
-    "imagesOmitted": "Category page 8 design images all included; per-item product-page gallery angle shots could not be verified on 2026-12-17 and are not separately included."
+    "imagesOmitted": "RADIO EVA category page 8 design images plus the EVA INFO JP (2026-12-17) main visual showing Asuka, Unit-01 and Rei are all included (9 distinct images). The generic THE 30 logo on the EVA INFO page is site decoration and not counted; per-item product-page gallery angle shots could not be verified and are not separately included."
   },
   "i18n": {
     "date": [
-      "2026 年 12 月 16 日（未確認）",
-      "2026 年 12 月 16 日（未確認）",
-      "2026 年 12 月 16 日（未确认）",
-      "16 Dec 2026 (unconfirmed)",
-      "2026年12月16日（未確認）",
-      "2026년 12월 16일(미확인)",
-      "16 dic 2026 (sin confirmar)",
-      "16 déc. 2026 (non confirmé)"
+      "2026 年 12 月 17 日",
+      "2026 年 12 月 17 日",
+      "2026 年 12 月 17 日",
+      "17 December 2026",
+      "2026年12月17日",
+      "2026년 12월 17일",
+      "17 de diciembre de 2026",
+      "17 décembre 2026"
     ],
     "t": [
       "RADIO EVA × 久月「福音戰士押繪羽子板飾物」全 8 款，12 月 18 日起受注生產",
@@ -193,9 +202,20 @@
       "마리 오시에 하고이타",
       "Oshie hagoita Mari",
       "Oshie hagoita Mari"
+    ],
+    "gal8": [
+      "EVA INFO 主視覺：明日香、初號機與麗押繪羽子板",
+      "EVA INFO 主視覺：明日香、初號機同麗押繪羽子板",
+      "EVA INFO 主视觉：明日香、初号机与丽押绘羽子板",
+      "EVA INFO key visual: Asuka, Unit-01 and Rei oshie hagoita",
+      "EVA INFO主視覚：アスカ、初号機、レイの押絵羽子板",
+      "EVA INFO 메인 비주얼: 아스카, 초호기, 레이 오시에 하고이타",
+      "Imagen principal de EVA INFO: oshie hagoita de Asuka, Unidad-01 y Rei",
+      "Visuel principal EVA INFO : oshie hagoita d'Asuka, Unité-01 et Rei"
     ]
   },
   "related": [
     "collab:t56"
-  ]
+  ],
+  "updatedAt": "2026-12-18"
 }
