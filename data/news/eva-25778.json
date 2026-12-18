@@ -1,83 +1,177 @@
 {
- "id": "eva-25778",
- "publishedAt": "2025-12-19",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/25778",
-   "label": "EVA INFO JP",
-   "publishedAt": "2025-12-19"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士 × Norton「電子情報防衛裝備 Norton 升空作戰」展開 Evangelion × Norton 'Liftoff Operation' Campaign エヴァンゲリオン×ノートン「電子情報防衛装備ノートン リフトオフ作戦」始動|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/25778",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2025 年 12 月 19 日",
-   "2025 年 12 月 19 日",
-   "2025 年 12 月 19 日",
-   "19 Dec 2025",
-   "2025年12月19日",
-   "2025년 12월 19일",
-   "19 dic 2025",
-   "19 déc. 2025"
+  "id": "eva-25778",
+  "publishedAt": "2025-12-19",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2025-12-05",
+    "end": "2026-03-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/25778",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-12-19"
+    }
   ],
-  "t": [
-   "福音戰士 × Norton「電子情報防衛裝備 Norton 升空作戰」展開",
-   "福音戰士 × Norton「電子情報防衛裝備 Norton 升空作戰」展開",
-   "福音战士 × Norton“电子情报防卫装备 Norton 升空作战”展开",
-   "Evangelion × Norton 'Liftoff Operation' Campaign",
-   "エヴァンゲリオン×ノートン「電子情報防衛装備ノートン リフトオフ作戦」始動",
-   "에반게리온×노턴 '전자정보방위장비 노턴 리프트오프 작전' 시동",
-   "Campaña Evangelion × Norton «Operación Despegue»",
-   "Campagne Evangelion × Norton « Opération Décollage »"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "Norton 合作第 2 彈購買者活動於 2025 年 12 月 5 日 18 時至 2026 年 1 月 31 日舉行。",
-   "Norton 合作第 2 彈購買者活動喺 2025 年 12 月 5 日 18 時至 2026 年 1 月 31 日舉行。",
-   "Norton 合作第 2 弹购买者活动于 2025 年 12 月 5 日 18 时至 2026 年 1 月 31 日举行。",
-   "Norton collab vol. 2 purchaser campaign ran 5 Dec 2025 18:00 to 31 Jan 2026.",
-   "ノートン第二弾購入者キャンペーンは2025年12月5日18時から2026年1月31日まで実施された。",
-   "노턴 제2탄 구매자 캠페인은 2025년 12월 5일 18시부터 2026년 1월 31일까지 실시됐다.",
-   "Campaña para compradores Norton vol. 2 del 5 dic 2025 18:00 al 31 ene 2026.",
-   "Campagne acheteurs Norton vol. 2 du 5 déc. 2025 18 h au 31 janv. 2026."
+  "search": "Norton ノートン 電子情報防衛装備 リフトオフ作戦 MAGI キーボード 置き時計 アクリルスタンド 赤木リツコ 壁紙 WEB CM |cat.news",
+  "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-760a5973a7bcd6c93e19384d8a04b883.webp",
+  "link": "https://www.eva-info.jp/25778",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2025 年 12 月 19 日",
+      "2025 年 12 月 19 日",
+      "2025 年 12 月 19 日",
+      "19 Dec 2025",
+      "2025年12月19日",
+      "2025년 12월 19일",
+      "19 dic 2025",
+      "19 déc. 2025"
+    ],
+    "t": [
+      "福音戰士 × Norton「電子情報防衛裝備 Norton 升空作戰」展開",
+      "福音戰士 × Norton「電子情報防衛裝備 Norton 升空作戰」展開",
+      "福音战士 × Norton“电子情报防卫装备 Norton 升空作战”展开",
+      "Evangelion × Norton 'Liftoff Operation' Campaign",
+      "エヴァンゲリオン×ノートン「電子情報防衛装備ノートン リフトオフ作戦」始動",
+      "에반게리온×노턴 '전자정보방위장비 노턴 리프트오프 작전' 시동",
+      "Campaña Evangelion × Norton «Operación Despegue»",
+      "Campagne Evangelion × Norton « Opération Décollage »"
+    ],
+    "short": [
+      "Norton 合作第 2 彈購買者活動於 2025 年 12 月 5 日 18 時至 2026 年 3 月 31 日舉行。",
+      "Norton 合作第 2 彈購買者活動喺 2025 年 12 月 5 日 18 時至 2026 年 3 月 31 日舉行。",
+      "Norton 合作第 2 弹购买者活动于 2025 年 12 月 5 日 18 时至 2026 年 3 月 31 日举行。",
+      "Norton collab vol. 2 purchaser campaign ran 5 Dec 2025 18:00 to 31 Mar 2026.",
+      "ノートン第二弾購入者キャンペーンは2025年12月5日18時から2026年3月31日まで実施された。",
+      "노턴 제2탄 구매자 캠페인은 2025년 12월 5일 18시부터 2026년 3월 31일까지 실시됐다.",
+      "Campaña para compradores Norton vol. 2 del 5 dic 2025 18:00 al 31 mar 2026.",
+      "Campagne acheteurs Norton vol. 2 du 5 déc. 2025 18 h au 31 mars 2026."
+    ],
+    "full": [
+      "<h4>概要</h4><p>Norton 與《新世紀福音戰士》特別合作第2彈購買者活動「電子情報防衛裝備 Norton 升空作戰」（電子情報防衛装備ノートン リフトオフ作戦）於2025年12月19日（星期五）公布。活動期最初公布為2025年12月5日（星期五）18:00至2026年1月31日（星期六）23:59，其後官方特設網站條款把期間延至2026年3月31日（星期二）23:59；網購以購買證明送達日落在期間內為條件。</p><h4>詳情</h4><p>獎品按購買金額抽選：A賞（購買2,000日圓含稅以上）「サイバー脅威 VS 電子情報防衛装備ノートン」MAGI 系統規格合作鍵盤，10名；B賞（1,000日圓以上）赤木律子活動語音 MAGI 系統造型座枱鐘，30名；C賞（300日圓以上）原創亞克力立牌 B ver.（新繪圖案，公布圖以問號遮蓋），50名。對象為 Norton 360、ID Advisor、AntiTrack、Mobile Security 等年費版產品（月費版、無產品金鑰者不合資格），限日本國內指定官方網店與量販店購買。參加方法：在特設網站「緊急指令：02」輸入25位英數字產品金鑰，填表並上載購買證明（收據／領收書截圖，最多3張、每檔2MB以下）；每張證明1口，可多次參加，同一證明重複參加無效。資格：同意條款、聯絡與獎品送達地址在日本國內，未成年須法定代理人同意。2026年4月上旬抽選，獎品2026年4–5月起順次寄出，以寄出作當選通知。特設網站：<a href=\"https://japan.norton.com/evangelion_cp/\">japan.norton.com/evangelion_cp</a>。</p><h4>詳情</h4><p>另有任何人可下載的原創桌布（電腦與手機版，赤木律子、伊吹摩耶等集合），以及 WEB CM「サイバー脅威 VS 電子情報防衛装備ノートン篇」：赤木律子（山口由里子）、伊吹摩耶（長澤美樹）新錄語音，青葉茂、與日向誠亦登場：<a href=\"https://youtu.be/7p_B9fZXlXc\">YouTube</a>。第1彈記錄：<a href=\"/news/eva-25213/\">Norton 網絡威脅活動啟動</a>。</p>",
+      "<h4>概要</h4><p>Norton 同《新世紀福音戰士》特別合作第2彈購買者活動「電子情報防衛裝備 Norton 升空作戰」（電子情報防衛装備ノートン リフトオフ作戦）於2025年12月19日（星期五）公布。活動期最初公布為2025年12月5日（星期五）18:00至2026年1月31日（星期六）23:59，其後官方特設網站條款把期間延至2026年3月31日（星期二）23:59；網購以購買證明送達日落喺期間內為條件。</p><h4>詳情</h4><p>獎品按購買金額抽選：A賞（購買2,000日圓含稅以上）「サイバー脅威 VS 電子情報防衛装備ノートン」MAGI 系統規格合作鍵盤，10名；B賞（1,000日圓以上）赤木律子活動語音 MAGI 系統造型座枱鐘，30名；C賞（300日圓以上）原創亞克力立牌 B ver.（新繪圖案，公布圖以問號遮蓋），50名。對象為 Norton 360、ID Advisor、AntiTrack、Mobile Security 等年費版產品（月費版、無產品金鑰者唔合資格），限日本國內指定官方網店同量販店購買。參加方法：喺特設網站「緊急指令：02」輸入25位英數字產品金鑰，填表並上載購買證明（收據／領收書截圖，最多3張、每檔2MB以下）；每張證明1口，可多次參加，同一證明重複參加無效。資格：同意條款、聯絡同獎品送達地址喺日本國內，未成年須法定代理人同意。2026年4月上旬抽選，獎品2026年4–5月起順次寄出，以寄出作當選通知。特設網站：<a href=\"https://japan.norton.com/evangelion_cp/\">japan.norton.com/evangelion_cp</a>。</p><h4>詳情</h4><p>另有任何人可下載嘅原創桌布（電腦同手機版，赤木律子、伊吹摩耶等集合），以及 WEB CM「サイバー脅威 VS 電子情報防衛装備ノートン篇」：赤木律子（山口由里子）、伊吹摩耶（長澤美樹）新錄語音，青葉茂、同日向誠亦登場：<a href=\"https://youtu.be/7p_B9fZXlXc\">YouTube</a>。第1彈記錄：<a href=\"/news/eva-25213/\">Norton 網絡威脅活動啟動</a>。</p>",
+      "<h4>概要</h4><p>Norton 与《新世紀福音战士》特別合作第2弹购买者活动「电子情報防衛装備 Norton 升空作战」（电子情報防衛装備ノートン リフトオフ作戦）于2025年12月19日（星期五）公布。活动期最初公布为2025年12月5日（星期五）18:00至2026年1月31日（星期六）23:59，其后官方特设网站条款把期间延至2026年3月31日（星期二）23:59；网购以购买证明送达日落在期间内为条件。</p><h4>详情</h4><p>奖品按购买金额抽选：A賞（购买2,000日圆含税以上）「サイバー脅威 VS 电子情報防衛装備ノートン」MAGI 系统規格合作键盘，10名；B賞（1,000日圆以上）赤木律子活动語音 MAGI 系统造型座枱钟，30名；C賞（300日圆以上）原創亞克力立牌 B ver.（新绘图案，公布图以问号遮蓋），50名。对象为 Norton 360、ID Advisor、AntiTrack、Mobile Security 等年费版产品（月费版、无产品金钥者不合资格），限日本国内指定官方网店与量販店购买。參加方法：在特设网站「緊急指令：02」输入25位英數字产品金钥，填表并上载购买证明（收据／領收书截图，最多3张、每檔2MB以下）；每张证明1口，可多次參加，同一证明重複參加无效。资格：同意条款、联絡与奖品送达地址在日本国内，未成年須法定代理人同意。2026年4月上旬抽选，奖品2026年4–5月起順次寄出，以寄出作当选通知。特设网站：<a href=\"https://japan.norton.com/evangelion_cp/\">japan.norton.com/evangelion_cp</a>。</p><h4>详情</h4><p>另有任何人可下载的原創桌布（电腦与手机版，赤木律子、伊吹摩耶等集合），以及 WEB CM「サイバー脅威 VS 电子情報防衛装備ノートン篇」：赤木律子（山口由里子）、伊吹摩耶（长澤美樹）新录語音，青葉茂、与日向誠亦登场：<a href=\"https://youtu.be/7p_B9fZXlXc\">YouTube</a>。第1弹记录：<a href=\"/news/eva-25213/\">Norton 网絡威脅活动启动</a>。</p>",
+      "<h4>Overview</h4><p>Norton's second Evangelion collaboration purchaser campaign, the Electronic Information Defence Equipment Norton Liftoff Operation, was announced on Friday 19 December 2025. It was first announced for 18:00 on Friday 5 December 2025 to 23:59 on Saturday 31 January 2026; the official campaign terms later extended it to 23:59 on Tuesday 31 March 2026.</p><h4>Details</h4><p>Prizes by spend, by lottery: A prize (¥2,000+ tax included) MAGI-system collaboration keyboard, 10 winners; B prize (¥1,000+) MAGI-system desk clock with Ritsuko Akagi campaign voice, 30; C prize (¥300+) original acrylic stand B ver. (new illustration, masked in the announcement image), 50. Eligible products are annual Norton 360, ID Advisor, AntiTrack, Mobile Security and similar bought in Japan at designated official online and electronics stores; monthly plans and keyless products excluded. Entry: enter the 25-character product key under Emergency Order 02 on the campaign site, complete the form and upload proof of purchase (up to 3 files, 2MB each); one entry per proof, repeat entries allowed, reuse of the same proof invalid. Japan delivery address required; minors need guardian consent. Draw in early April 2026, prizes shipped April-May 2026 as notification. Site: <a href=\"https://japan.norton.com/evangelion_cp/\">japan.norton.com/evangelion_cp</a>.</p><h4>Details</h4><p>A free original wallpaper for PC and smartphone and a web CM with newly recorded Ritsuko Akagi (Yuriko Yamaguchi) and Maya Ibuki (Miki Nagasawa) voices were also released: <a href=\"https://youtu.be/7p_B9fZXlXc\">YouTube</a>. First campaign: <a href=\"/news/eva-25213/\">Norton cyber-threat campaign launch</a>.</p>",
+      "<h4>概要</h4><p>ノートン×エヴァンゲリオン第二弾購入者キャンペーン「電子情報防衛装備ノートン リフトオフ作戦」が2025年12月19日（金）に発表された。当初2025年12月5日（金）18:00～2026年1月31日（土）23:59と発表され、公式特設サイト規約では2026年3月31日（火）23:59まで延長された。</p><h4>詳細</h4><p>A賞（2,000円税込以上購入）MAGIシステム仕様コラボキーボード10名、B賞（1,000円以上）赤木リツコキャンペーンボイス入りMAGIシステム型置き時計30名、C賞（300円以上）オリジナルアクリルスタンドB ver. 50名。対象はノートン360、IDアドバイザー、アンチトラック、モバイルセキュリティ等の年額版で、国内指定公式ストア・家電量販店購入分。参加は特設サイト「緊急指令：02」で25桁プロダクトキーを入力し、購買証明をアップロード（最大3枚・各2MB以下）。2026年4月上旬抽選、4～5月頃発送をもって当選連絡。特設サイト：<a href=\"https://japan.norton.com/evangelion_cp/\">japan.norton.com/evangelion_cp</a>。</p><h4>詳細</h4><p>誰でもダウンロード可能な壁紙（PC・スマートフォン）と、山口由里子・長沢美樹の録り下ろしボイス入りWEB CMも公開：<a href=\"https://youtu.be/7p_B9fZXlXc\">YouTube</a>。第一弾：<a href=\"/news/eva-25213/\">ノートン第一弾キャンペーン</a>。</p>",
+      "<h4>개요</h4><p>노턴 제2탄 구매자 캠페인 리프트오프 작전이 2025년 12월 19일 발표됐다. 기간은 2025년 12월 5일 18:00부터 2026년 3월 31일 23:59까지로 연장됐다.</p><h4>상세</h4><p>A상 MAGI 키보드 10명, B상 리츠코 음성 MAGI 탁상시계 30명, C상 아크릴 스탠드 B 50명. 제품키와 구매 증명 업로드로 응모, 2026년 4월 초 추첨.</p><h4>상세</h4><p>무료 벽지와 신규 녹음 WEB CM도 공개됐다.</p>",
+      "<h4>Resumen</h4><p>Campaña de compradores Norton vol. 2 anunciada el 19 de diciembre de 2025, del 5 de diciembre de 2025 al 31 de marzo de 2026 tras la ampliación.</p><h4>Detalles</h4><p>Premios: teclado MAGI (10), reloj MAGI con voz de Ritsuko (30), stand acrílico B (50), según gasto. Clave de producto y comprobante; sorteo a principios de abril de 2026.</p><h4>Detalles</h4><p>Fondo gratuito y anuncio web con voces nuevas.</p>",
+      "<h4>Aperçu</h4><p>Campagne acheteurs Norton vol. 2 annoncée le 19 décembre 2025, du 5 décembre 2025 au 31 mars 2026 après prolongation.</p><h4>Détails</h4><p>Lots : clavier MAGI (10), horloge MAGI voix de Ritsuko (30), stand acrylique B (50), selon dépense. Clé produit et preuve d'achat ; tirage début avril 2026.</p><h4>Détails</h4><p>Fond d'écran gratuit et spot web aux voix nouvelles.</p>"
+    ],
+    "d": [
+      "Norton 合作第 2 彈購買者活動於 2025 年 12 月 5 日 18 時至 2026 年 1 月 31 日舉行。",
+      "Norton 合作第 2 彈購買者活動喺 2025 年 12 月 5 日 18 時至 2026 年 1 月 31 日舉行。",
+      "Norton 合作第 2 弹购买者活动于 2025 年 12 月 5 日 18 时至 2026 年 1 月 31 日举行。",
+      "Norton collab vol. 2 purchaser campaign ran 5 Dec 2025 18:00 to 31 Jan 2026.",
+      "ノートン第二弾購入者キャンペーンは2025年12月5日18時から2026年1月31日まで実施された。",
+      "노턴 제2탄 구매자 캠페인은 2025년 12월 5일 18시부터 2026년 1월 31일까지 실시됐다.",
+      "Campaña para compradores Norton vol. 2 del 5 dic 2025 18:00 al 31 ene 2026.",
+      "Campagne acheteurs Norton vol. 2 du 5 déc. 2025 18 h au 31 janv. 2026."
+    ],
+    "p1": [
+      "期間：2025-12-05–2026-03-31",
+      "期間：2025-12-05–2026-03-31",
+      "期间：2025-12-05–2026-03-31",
+      "Period: 5 Dec 2025–31 Mar 2026",
+      "期間：2025-12-05～2026-03-31",
+      "기간: 2025-12-05-2026-03-31",
+      "Periodo: 5 dic 2025-31 mar 2026",
+      "Période : 5 déc. 2025-31 mars 2026"
+    ],
+    "p2": [
+      "抽選：鍵盤10／鐘30／立牌50名",
+      "抽選：鍵盤10／鐘30／立牌50名",
+      "抽选：键盘10／钟30／立牌50名",
+      "Lottery: keyboard 10 / clock 30 / stand 50",
+      "抽選：キーボード10／時計30／スタンド50名",
+      "추첨: 키보드 10/시계 30/스탠드 50명",
+      "Sorteo: teclado 10 / reloj 30 / stand 50",
+      "Tirage : clavier 10 / horloge 30 / stand 50"
+    ],
+    "gal1": [
+      "A賞 MAGI 系統規格合作鍵盤（示意圖）",
+      "A賞 MAGI 系統規格合作鍵盤（示意圖）",
+      "A賞 MAGI 系统規格合作键盘（示意图）",
+      "A prize MAGI keyboard (image)",
+      "A prize MAGI keyboard (image)の画像",
+      "A prize MAGI keyboard (image) 이미지",
+      "Imagen: A prize MAGI keyboard (image)",
+      "Image : A prize MAGI keyboard (image)"
+    ],
+    "gal2": [
+      "B賞 MAGI 系統造型座枱鐘（示意圖）",
+      "B賞 MAGI 系統造型座枱鐘（示意圖）",
+      "B賞 MAGI 系统造型座枱钟（示意图）",
+      "B prize MAGI desk clock (image)",
+      "B prize MAGI desk clock (image)の画像",
+      "B prize MAGI desk clock (image) 이미지",
+      "Imagen: B prize MAGI desk clock (image)",
+      "Image : B prize MAGI desk clock (image)"
+    ],
+    "gal3": [
+      "C賞 原創亞克力立牌 B ver.（示意圖）",
+      "C賞 原創亞克力立牌 B ver.（示意圖）",
+      "C賞 原創亞克力立牌 B ver.（示意图）",
+      "C prize acrylic stand B ver. (image)",
+      "C prize acrylic stand B ver. (image)の画像",
+      "C prize acrylic stand B ver. (image) 이미지",
+      "Imagen: C prize acrylic stand B ver. (image)",
+      "Image : C prize acrylic stand B ver. (image)"
+    ],
+    "gal4": [
+      "原創桌布緊急配布圖",
+      "原創桌布緊急配布圖",
+      "原創桌布緊急配布图",
+      "Original wallpaper distribution visual",
+      "Original wallpaper distribution visualの画像",
+      "Original wallpaper distribution visual 이미지",
+      "Imagen: Original wallpaper distribution visual",
+      "Image : Original wallpaper distribution visual"
+    ],
+    "gal5": [
+      "WEB CM 場面圖",
+      "WEB CM 場面圖",
+      "WEB CM 场面图",
+      "Web CM scenes",
+      "Web CM scenesの画像",
+      "Web CM scenes 이미지",
+      "Imagen: Web CM scenes",
+      "Image : Web CM scenes"
+    ]
+  },
+  "related": [
+    "eva-25213",
+    "collab:b32"
   ],
-  "full": [
-   "<h4>概要</h4><p>Norton 合作第 2 彈購買者活動於 2025 年 12 月 5 日 18 時至 2026 年 1 月 31 日舉行。</p><h4>詳情</h4><p>購買指定產品並輸入產品金鑰及上載證明可抽 MAGI 系統圖案商品等；另派發原創壁紙及播出山口由里子、長澤美樹新錄語音的網絡廣告。</p>",
-   "<h4>概要</h4><p>Norton 合作第 2 彈購買者活動喺 2025 年 12 月 5 日 18 時至 2026 年 1 月 31 日舉行。</p><h4>詳情</h4><p>購買指定產品並輸入產品金鑰同上載證明可抽 MAGI 系統圖案商品等；另派發原創壁紙同播出山口由里子、長澤美樹新錄語音嘅網絡廣告。</p>",
-   "<h4>概要</h4><p>Norton 合作第 2 弹购买者活动于 2025 年 12 月 5 日 18 时至 2026 年 1 月 31 日举行。</p><h4>详情</h4><p>购买指定产品并输入产品金钥及上载证明可抽 MAGI 系统图案商品等；另派发原创壁纸及播出山口由里子、长泽美树新录语音的网络广告。</p>",
-   "<h4>Overview</h4><p>Norton collab vol. 2 purchaser campaign ran 5 Dec 2025 18:00 to 31 Jan 2026.</p><h4>Details</h4><p>Buying eligible products and entering the key with proof entered a draw for MAGI-motif goods; free wallpapers and a web CM with new Yuriko Yamaguchi and Miki Nagasawa voices also ran.</p>",
-   "<h4>概要</h4><p>ノートン第二弾購入者キャンペーンは2025年12月5日18時から2026年1月31日まで実施された。</p><h4>詳細</h4><p>対象製品購入とプロダクトキー・購入証明でMAGIモチーフグッズ等が当たる抽選に応募でき、壁紙配布と山口由里子・長沢美樹録り下ろしボイスのWEB CMも公開された。</p>",
-   "<h4>개요</h4><p>노턴 제2탄 구매자 캠페인은 2025년 12월 5일 18시부터 2026년 1월 31일까지 실시됐다.</p><h4>상세</h4><p>대상 제품 구매와 제품 키·구매 증명으로 MAGI 모티브 굿즈 등이 당첨되는 추첨에 응모할 수 있었고 배경화면 배포와 야마구치 유리코·나가사와 미키 신규 보이스 WEB CM도 공개됐다.</p>",
-   "<h4>Resumen</h4><p>Campaña para compradores Norton vol. 2 del 5 dic 2025 18:00 al 31 ene 2026.</p><h4>Detalles</h4><p>Comprar productos elegibles e introducir clave y prueba participaba en sorteo de artículos MAGI; fondos gratuitos y CM web con voces nuevas de Yuriko Yamaguchi y Miki Nagasawa.</p>",
-   "<h4>Aperçu</h4><p>Campagne acheteurs Norton vol. 2 du 5 déc. 2025 18 h au 31 janv. 2026.</p><h4>Détails</h4><p>Acheter un produit éligible et saisir clé et preuve participait au tirage d'articles MAGI ; fonds gratuits et CM web avec voix nouvelles de Yuriko Yamaguchi et Miki Nagasawa.</p>"
+  "images": [
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-811ed5704ade840d745a527e7232bc11.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f9c57ec5e101df2f6593fd6875dd6e44.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-06d58dbefa6c8fb8e432bbce348e699b.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4d5e74cfe222b0b403d75a97a04701b9.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-10a58579d3b975646f2e64967cf74c38.webp",
+      "altKey": "gal5"
+    }
   ],
-  "d": [
-   "Norton 合作第 2 彈購買者活動於 2025 年 12 月 5 日 18 時至 2026 年 1 月 31 日舉行。",
-   "Norton 合作第 2 彈購買者活動喺 2025 年 12 月 5 日 18 時至 2026 年 1 月 31 日舉行。",
-   "Norton 合作第 2 弹购买者活动于 2025 年 12 月 5 日 18 时至 2026 年 1 月 31 日举行。",
-   "Norton collab vol. 2 purchaser campaign ran 5 Dec 2025 18:00 to 31 Jan 2026.",
-   "ノートン第二弾購入者キャンペーンは2025年12月5日18時から2026年1月31日まで実施された。",
-   "노턴 제2탄 구매자 캠페인은 2025년 12월 5일 18시부터 2026년 1월 31일까지 실시됐다.",
-   "Campaña para compradores Norton vol. 2 del 5 dic 2025 18:00 al 31 ene 2026.",
-   "Campagne acheteurs Norton vol. 2 du 5 déc. 2025 18 h au 31 janv. 2026."
-  ],
-  "p1": [
-   "日期／期間：2025-12-19",
-   "日期／期間：2025-12-19",
-   "日期／期间：2025-12-19",
-   "Date / Period: 2025-12-19",
-   "日付・期間：2025-12-19",
-   "날짜·기간：2025-12-19",
-   "Fecha / periodo: 2025-12-19",
-   "Date / période: 2025-12-19"
-  ]
- }
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-18"
 }

@@ -1,88 +1,336 @@
 {
- "id": "b45",
- "category": "brands",
- "order": 181,
- "regions": [
-  "cn"
- ],
- "search": "EVA JOYOUTH 休息日 2025 |cat.collab",
- "searchIdx": 1229,
- "unconfirmed": false,
- "titleFallback": "JOYOUTH「休息日」系列周邊公開",
- "images": [
-  {
-   "src": "/assets/images/img-2d638fbea1.webp",
-   "alt": "JOYOUTH「休息日」系列周邊公開 — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://weibo.com/3173412402/Qk3wVgppv",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-12-25"
+  "id": "b45",
+  "category": "brands",
+  "order": 181,
+  "regions": [
+    "cn"
+  ],
+  "search": "EVA JOYOUTH 休息日 2025 Rest Day 立牌 掛件 徽章 色紙 筆筒 鐳射票 拍立得 杯墊 文件夾|cat.collab",
+  "searchIdx": 1229,
+  "unconfirmed": false,
+  "titleFallback": "JOYOUTH「休息日」系列周邊公開",
+  "images": [
+    {
+      "src": "/assets/images/img-2d638fbea1.webp",
+      "alt": "JOYOUTH「休息日」系列周邊公開 — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5b6bc5939efbaf587c7a28180703ce85.webp",
+      "alt": "休息日Q版徽章",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-47ec3141d8af43099e53ab026949bb07.webp",
+      "alt": "休息日徽章",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-11c5992f956b35fc86e01e80598ebb72.webp",
+      "alt": "休息日鐳射票",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bc5283044841067873a7fceb9e74dd14.webp",
+      "alt": "休息日拍立得",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-332f686d1c9377c2ebd9637bf3900b4d.webp",
+      "alt": "休息日色紙",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ee5b9cb582d72b56406302b9bf302a26.webp",
+      "alt": "休息日亞克力掛件",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-221deae22381504fdd1ad38c87c6ea37.webp",
+      "alt": "休息日雙插立牌",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eaed2860d26cfbb959a11d93f875ac70.webp",
+      "alt": "休息日Q版滿版立牌",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ea7d11352ea7655c9b89a28f25ec91df.webp",
+      "alt": "休息日杯墊",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bb7638dd7229c0add29c34c614f31cea.webp",
+      "alt": "休息日Q版掛件",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7efd3ca6973de5dec4fd5a48909d01a4.webp",
+      "alt": "休息日亞克力筆筒",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-018530fe4aff656c7cabd24bff492eda.webp",
+      "alt": "休息日磁扣本",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fd1fc6af52f21c2be40ef78139b24e4f.webp",
+      "alt": "休息日便籤本",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e7269e9eae20224e5e18faf15b462546.webp",
+      "alt": "休息日證件照貼紙",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bc51c3eb010f19da0b6c39525f8a9903.webp",
+      "alt": "休息日文件夾",
+      "altKey": "gal15",
+      "strip": 1
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://weibo.com/3173412402/Qk3wVgppv",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-12-25"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5247801333910929",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-12-25"
+    }
+  ],
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "JOYOUTH「休息日」系列周邊公開",
+      "JOYOUTH「休息日」系列周邊公開",
+      "JOYOUTH“休息日”系列周边公开",
+      "JOYOUTH “Rest Day” goods revealed",
+      "JOYOUTH「休息日」シリーズグッズ公開",
+      "JOYOUTH “휴식일” 시리즈 굿즈 공개",
+      "Artículos JOYOUTH “Rest Day”",
+      "Articles JOYOUTH « Rest Day »"
+    ],
+    "o": [
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH"
+    ],
+    "s": [
+      "EVA × JOYOUTH「休息日」系列周邊 2025 年 12 月 25 日公開、即將上線：15 款立牌、掛件、徽章、色紙、筆筒等，售價 5 至 49.9 元人民幣；發售日與渠道未確認。",
+      "EVA × JOYOUTH「休息日」系列周邊 2025 年 12 月 25 日公開、即將上線：15 款立牌、掛件、徽章、色紙、筆筒等，售價 5 至 49.9 元人民幣；發售日同渠道未確認。",
+      "EVA × JOYOUTH「休息日」系列周边 2025 年 12 月 25 日公开、即将上线：15 款立牌、挂件、徽章、色纸、笔筒等，售价 5 至 49.9 元人民币；发售日与渠道未确认。",
+      "EVA × JOYOUTH “Rest Day” goods were revealed on 25 December 2025 as coming soon: 15 items including stands, charms, badges, shikishi and a pen holder, priced 5–49.9 yuan; release date and channels unconfirmed.",
+      "EVA×JOYOUTH「休息日」シリーズグッズは2025年12月25日に公開され、近日発売予定。アクリルスタンド、チャーム、缶バッジ、色紙、ペン立てなど全15種、5〜49.9元。発売日と販路は未確認。",
+      "EVA × JOYOUTH '휴식일' 굿즈는 2025년 12월 25일 공개돼 출시 예정입니다. 스탠드·참·배지·시키시·펜꽂이 등 15종, 5~49.9위안이며 발매일과 판매처는 미확인입니다.",
+      "Los productos EVA × JOYOUTH «Rest Day» se presentaron el 25 de diciembre de 2025 como próximos: 15 artículos (stands, charms, chapas, shikishi, portalápices), de 5 a 49,9 yuanes; fecha y canales sin confirmar.",
+      "Les produits EVA × JOYOUTH « Rest Day » ont été dévoilés le 25 décembre 2025, sortie prochaine : 15 articles (stands, charms, badges, shikishi, pot à crayons), de 5 à 49,9 yuans ; date et canaux non confirmés."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>EVA × JOYOUTH「休息日」系列周邊 2025 年 12 月 25 日公開，含多款立牌掛件；售價與發售日未確認。</p><h4>內容與展開</h4><p>系列以陽光、微風與休息日充電為主題，官方稱更多企劃內容敬請期待。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>2025-12-25｜JOYOUTH「休息日」系列周邊公開</h4><h4>概要</h4><p>EVA × JOYOUTH「休息日」系列周邊於2025年12月25日（星期四）18:00公開，主圖標示「即將上線」，以陽光、微風與休息日充電100%為主題，角色為渚薰、綾波麗、碇真嗣、式波·明日香·蘭格雷、真希波·真理·伊拉絲多莉亞斯。原文稱超多立牌掛件、更多企劃內容敬請期待；發售日與渠道未公布，未確認。</p><h4>詳情</h4><p>商品圖列價（人民幣）：Q版徽章（58×58mm，鐳射工藝）15元/抽；徽章（58×58mm）15元/抽；鐳射票（60×180mm，UV工藝）12.9元/抽；拍立得（60×90mm，鐳射工藝）8元/抽；色紙（160×160mm，UV工藝）19.9元/抽；亞克力掛件（60×90mm，彩窗工藝）29.9元/抽；雙插立牌（約73×170mm，彩窗工藝）49.9元/個；Q版滿版立牌（180×100mm，CNC切割）29.9元/個；杯墊（80×80mm，彩窗工藝）19.9元/抽；Q版掛件（63×67mm，彩窗工藝）19.9元/個；亞克力筆筒（106×60×120mm，CNC切割）48元/個；磁扣本（105×140mm，PU皮磁扣封套）25.9元/個；便籤本（70×70mm）5元/個；證件照貼紙（130×100mm）5元/個；文件夾（210×297mm）12元/個。</p>",
+      "<h4>聯動概要</h4><p>EVA × JOYOUTH「休息日」系列周邊 2025 年 12 月 25 日公開，含多款立牌掛件；售價與發售日未確認。</p><h4>內容與展開</h4><p>系列以陽光、微風與休息日充電為主題，官方稱更多企劃內容敬請期待。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>2025-12-25｜JOYOUTH「休息日」系列周邊公開</h4><h4>概要</h4><p>EVA × JOYOUTH「休息日」系列周邊於2025年12月25日（星期四）18:00公開，主圖標示「即將上線」，以陽光、微風同休息日充電100%為主題，角色為渚薰、綾波麗、碇真嗣、式波·明日香·蘭格雷、真希波·真理·伊拉絲多莉亞斯。原文稱超多立牌掛件、更多企劃內容敬請期待；發售日同渠道未公布，未確認。</p><h4>詳情</h4><p>商品圖列價（人民幣）：Q版徽章（58×58mm，鐳射工藝）15元/抽；徽章（58×58mm）15元/抽；鐳射票（60×180mm，UV工藝）12.9元/抽；拍立得（60×90mm，鐳射工藝）8元/抽；色紙（160×160mm，UV工藝）19.9元/抽；亞克力掛件（60×90mm，彩窗工藝）29.9元/抽；雙插立牌（約73×170mm，彩窗工藝）49.9元/個；Q版滿版立牌（180×100mm，CNC切割）29.9元/個；杯墊（80×80mm，彩窗工藝）19.9元/抽；Q版掛件（63×67mm，彩窗工藝）19.9元/個；亞克力筆筒（106×60×120mm，CNC切割）48元/個；磁扣本（105×140mm，PU皮磁扣封套）25.9元/個；便籤本（70×70mm）5元/個；證件照貼紙（130×100mm）5元/個；文件夾（210×297mm）12元/個。</p>",
+      "<h4>联动概要</h4><p>EVA × JOYOUTH“休息日”系列周边 2025 年 12 月 25 日公开，含多款立牌挂件；售价与发售日未确认。</p><h4>内容与展开</h4><p>系列以阳光、微风与休息日充电为主题，官方称更多企划内容敬请期待。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>2025-12-25｜JOYOUTH“休息日”系列周边公开</h4><h4>概要</h4><p>EVA × JOYOUTH「休息日」系列周边于2025年12月25日（星期四）18:00公开，主图标示「即将上線」，以陽光、微风与休息日充电100%为主题，角色为渚薰、綾波丽、碇真嗣、式波·明日香·蘭格雷、真希波·真理·伊拉絲多莉亞斯。原文稱超多立牌掛件、更多企劃内容敬请期待；发售日与渠道未公布，未確认。</p><h4>详情</h4><p>商品图列价（人民幣）：Q版徽章（58×58mm，鐳射工艺）15元/抽；徽章（58×58mm）15元/抽；鐳射票（60×180mm，UV工艺）12.9元/抽；拍立得（60×90mm，鐳射工艺）8元/抽；色紙（160×160mm，UV工艺）19.9元/抽；亞克力掛件（60×90mm，彩窗工艺）29.9元/抽；双插立牌（约73×170mm，彩窗工艺）49.9元/个；Q版滿版立牌（180×100mm，CNC切割）29.9元/个；杯墊（80×80mm，彩窗工艺）19.9元/抽；Q版掛件（63×67mm，彩窗工艺）19.9元/个；亞克力筆筒（106×60×120mm，CNC切割）48元/个；磁扣本（105×140mm，PU皮磁扣封套）25.9元/个；便籤本（70×70mm）5元/个；证件照貼紙（130×100mm）5元/个；文件夾（210×297mm）12元/个。</p>",
+      "<h4>Overview</h4><p>EVA × JOYOUTH “Rest Day” goods were revealed 25 Dec 2025, including many standees and charms; price and release date unconfirmed.</p><h4>Content</h4><p>Themed on sunshine, breeze and recharging on a rest day, with more project content to follow.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>2025-12-25｜JOYOUTH “Rest Day” goods revealed</h4><h4>Overview</h4><p>EVA x JOYOUTH Rest Day goods were unveiled at 18:00 on Thursday 25 December 2025, marked coming soon, themed on sunshine, breeze and recharging, with Kaworu, Rei, Shinji, Asuka and Mari. Release date and channel were not announced and are unconfirmed.</p><h4>Details</h4><p>Prices in images (RMB): chibi badges 58x58mm ¥15/draw; badges 58x58mm ¥15/draw; laser tickets 60x180mm ¥12.9/draw; instant photos 60x90mm ¥8/draw; shikishi 160x160mm ¥19.9/draw; acrylic charms 60x90mm ¥29.9/draw; double-insert stands about 73x170mm ¥49.9; chibi full stands 180x100mm ¥29.9; coasters 80x80mm ¥19.9/draw; chibi charms 63x67mm ¥19.9; acrylic pen holder 106x60x120mm ¥48; magnetic notebook 105x140mm ¥25.9; memo pad 70x70mm ¥5; ID-photo stickers 130x100mm ¥5; file folder 210x297mm ¥12.</p>",
+      "<h4>概要</h4><p>EVA×JOYOUTH「休息日」シリーズグッズが2025年12月25日に公開され、多くのスタンドとチャームを含む。価格と発売日は未確認。</p><h4>内容と展開</h4><p>日差し、そよ風、休息日の充電がテーマで、追加企画が予告された。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>2025-12-25｜JOYOUTH「休息日」シリーズグッズ公開</h4><h4>概要</h4><p>EVA×JOYOUTH「休息日」シリーズが2025年12月25日（木）18:00に公開。「近日発売」表示で、カヲル・レイ・シンジ・アスカ・マリ。発売日と経路は未発表で未確認。</p><h4>詳細</h4><p>画像価格（人民元）：缶バッジ各15元、レーザーチケット12.9元、チェキ8元、色紙19.9元、アクリルチャーム29.9元、二重スタンド49.9元、ちびスタンド29.9元、コースター19.9元、ペン立て48元、ノート25.9元、メモ帳5元、ステッカー5元、ファイル12元など全15種。</p>",
+      "<h4>개요</h4><p>EVA×JOYOUTH “휴식일” 시리즈 굿즈가 2025년 12월 25일 공개돼 많은 스탠드와 참 포함. 가격과 발매일 미확인.</p><h4>내용과 전개</h4><p>햇살, 산들바람, 휴식일 충전이 테마이며 추가 기획이 예고됐다.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>2025-12-25｜JOYOUTH “휴식일” 시리즈 굿즈 공개</h4><h4>개요</h4><p>EVA x JOYOUTH 휴식일 시리즈가 2025년 12월 25일 공개, 출시 예정 표시. 발매일 미확인.</p><h4>상세</h4><p>이미지 가격: 배지 15위안부터 파일 12위안까지 15종.</p>",
+      "<h4>Resumen</h4><p>Artículos EVA × JOYOUTH “Rest Day” el 25 dic 2025, con figuras acrílicas y colgantes; precio y fecha sin confirmar.</p><h4>Contenido</h4><p>Tema de sol, brisa y recarga en día de descanso; más contenido por venir.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>2025-12-25｜Artículos JOYOUTH “Rest Day”</h4><h4>Resumen</h4><p>Serie Rest Day de EVA x JOYOUTH presentada el 25 de diciembre de 2025, próximamente. Fecha sin confirmar.</p><h4>Detalles</h4><p>Precios en imágenes: de 5 a 49,9 yuanes, 15 artículos.</p>",
+      "<h4>Aperçu</h4><p>Articles EVA × JOYOUTH « Rest Day » le 25 déc. 2025, stands et charms ; prix et date non confirmés.</p><h4>Contenu</h4><p>Thème soleil, brise et recharge un jour de repos ; suite à venir.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>2025-12-25｜Articles JOYOUTH « Rest Day »</h4><h4>Aperçu</h4><p>Série Rest Day EVA x JOYOUTH dévoilée le 25 décembre 2025, bientôt disponible. Date non confirmée.</p><h4>Détails</h4><p>Prix en images : de 5 à 49,9 yuans, 15 articles.</p>"
+    ],
+    "alt": [
+      "JOYOUTH「休息日」系列周邊公開 — 相關圖片",
+      "JOYOUTH「休息日」系列周邊公開 — 相關圖片",
+      "JOYOUTH“休息日”系列周边公开 — 相關圖片",
+      "JOYOUTH “Rest Day” goods revealed — 相關圖片",
+      "JOYOUTH「休息日」シリーズグッズ公開 — 相關圖片",
+      "JOYOUTH “휴식일” 시리즈 굿즈 공개 — 相關圖片",
+      "Artículos JOYOUTH “Rest Day” — 相關圖片",
+      "Articles JOYOUTH « Rest Day » — 相關圖片"
+    ],
+    "gal1": [
+      "休息日Q版徽章",
+      "休息日Q版徽章",
+      "休息日Q版徽章",
+      "Rest Day Chibi badges",
+      "Rest Day Chibi badgesの画像",
+      "Rest Day Chibi badges 이미지",
+      "Imagen: Rest Day Chibi badges",
+      "Image : Rest Day Chibi badges"
+    ],
+    "gal2": [
+      "休息日徽章",
+      "休息日徽章",
+      "休息日徽章",
+      "Rest Day Badges",
+      "Rest Day Badgesの画像",
+      "Rest Day Badges 이미지",
+      "Imagen: Rest Day Badges",
+      "Image : Rest Day Badges"
+    ],
+    "gal3": [
+      "休息日鐳射票",
+      "休息日鐳射票",
+      "休息日鐳射票",
+      "Rest Day Laser tickets",
+      "Rest Day Laser ticketsの画像",
+      "Rest Day Laser tickets 이미지",
+      "Imagen: Rest Day Laser tickets",
+      "Image : Rest Day Laser tickets"
+    ],
+    "gal4": [
+      "休息日拍立得",
+      "休息日拍立得",
+      "休息日拍立得",
+      "Rest Day Instant photos",
+      "Rest Day Instant photosの画像",
+      "Rest Day Instant photos 이미지",
+      "Imagen: Rest Day Instant photos",
+      "Image : Rest Day Instant photos"
+    ],
+    "gal5": [
+      "休息日色紙",
+      "休息日色紙",
+      "休息日色紙",
+      "Rest Day Shikishi",
+      "Rest Day Shikishiの画像",
+      "Rest Day Shikishi 이미지",
+      "Imagen: Rest Day Shikishi",
+      "Image : Rest Day Shikishi"
+    ],
+    "gal6": [
+      "休息日亞克力掛件",
+      "休息日亞克力掛件",
+      "休息日亞克力掛件",
+      "Rest Day Acrylic charms",
+      "Rest Day Acrylic charmsの画像",
+      "Rest Day Acrylic charms 이미지",
+      "Imagen: Rest Day Acrylic charms",
+      "Image : Rest Day Acrylic charms"
+    ],
+    "gal7": [
+      "休息日雙插立牌",
+      "休息日雙插立牌",
+      "休息日双插立牌",
+      "Rest Day Double-insert stands",
+      "Rest Day Double-insert standsの画像",
+      "Rest Day Double-insert stands 이미지",
+      "Imagen: Rest Day Double-insert stands",
+      "Image : Rest Day Double-insert stands"
+    ],
+    "gal8": [
+      "休息日Q版滿版立牌",
+      "休息日Q版滿版立牌",
+      "休息日Q版滿版立牌",
+      "Rest Day Chibi full stands",
+      "Rest Day Chibi full standsの画像",
+      "Rest Day Chibi full stands 이미지",
+      "Imagen: Rest Day Chibi full stands",
+      "Image : Rest Day Chibi full stands"
+    ],
+    "gal9": [
+      "休息日杯墊",
+      "休息日杯墊",
+      "休息日杯墊",
+      "Rest Day Coasters",
+      "Rest Day Coastersの画像",
+      "Rest Day Coasters 이미지",
+      "Imagen: Rest Day Coasters",
+      "Image : Rest Day Coasters"
+    ],
+    "gal10": [
+      "休息日Q版掛件",
+      "休息日Q版掛件",
+      "休息日Q版掛件",
+      "Rest Day Chibi charms",
+      "Rest Day Chibi charmsの画像",
+      "Rest Day Chibi charms 이미지",
+      "Imagen: Rest Day Chibi charms",
+      "Image : Rest Day Chibi charms"
+    ],
+    "gal11": [
+      "休息日亞克力筆筒",
+      "休息日亞克力筆筒",
+      "休息日亞克力筆筒",
+      "Rest Day Acrylic pen holder",
+      "Rest Day Acrylic pen holderの画像",
+      "Rest Day Acrylic pen holder 이미지",
+      "Imagen: Rest Day Acrylic pen holder",
+      "Image : Rest Day Acrylic pen holder"
+    ],
+    "gal12": [
+      "休息日磁扣本",
+      "休息日磁扣本",
+      "休息日磁扣本",
+      "Rest Day Magnetic notebook",
+      "Rest Day Magnetic notebookの画像",
+      "Rest Day Magnetic notebook 이미지",
+      "Imagen: Rest Day Magnetic notebook",
+      "Image : Rest Day Magnetic notebook"
+    ],
+    "gal13": [
+      "休息日便籤本",
+      "休息日便籤本",
+      "休息日便籤本",
+      "Rest Day Memo pad",
+      "Rest Day Memo padの画像",
+      "Rest Day Memo pad 이미지",
+      "Imagen: Rest Day Memo pad",
+      "Image : Rest Day Memo pad"
+    ],
+    "gal14": [
+      "休息日證件照貼紙",
+      "休息日證件照貼紙",
+      "休息日证件照貼紙",
+      "Rest Day ID-photo stickers",
+      "Rest Day ID-photo stickersの画像",
+      "Rest Day ID-photo stickers 이미지",
+      "Imagen: Rest Day ID-photo stickers",
+      "Image : Rest Day ID-photo stickers"
+    ],
+    "gal15": [
+      "休息日文件夾",
+      "休息日文件夾",
+      "休息日文件夾",
+      "Rest Day File folder",
+      "Rest Day File folderの画像",
+      "Rest Day File folder 이미지",
+      "Imagen: Rest Day File folder",
+      "Image : Rest Day File folder"
+    ]
   },
-  {
-   "href": "https://m.weibo.cn/detail/5247801333910929",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-12-25"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "JOYOUTH「休息日」系列周邊公開",
-   "JOYOUTH「休息日」系列周邊公開",
-   "JOYOUTH“休息日”系列周边公开",
-   "JOYOUTH “Rest Day” goods revealed",
-   "JOYOUTH「休息日」シリーズグッズ公開",
-   "JOYOUTH “휴식일” 시리즈 굿즈 공개",
-   "Artículos JOYOUTH “Rest Day”",
-   "Articles JOYOUTH « Rest Day »"
+  "publishedAt": "2025-12-25",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "related": [
+    "news:weibo-joyouth-rest-day-20251225"
   ],
-  "o": [
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH"
-  ],
-  "s": [
-   "EVA × JOYOUTH「休息日」系列周邊 2025 年 12 月 25 日公開，含多款立牌掛件；售價與發售日未確認。",
-   "EVA × JOYOUTH「休息日」系列周邊 2025 年 12 月 25 日公開，含多款立牌掛件；售價與發售日未確認。",
-   "EVA × JOYOUTH“休息日”系列周边 2025 年 12 月 25 日公开，含多款立牌挂件；售价与发售日未确认。",
-   "EVA × JOYOUTH “Rest Day” goods were revealed 25 Dec 2025, including many standees and charms; price and release date unconfirmed.",
-   "EVA×JOYOUTH「休息日」シリーズグッズが2025年12月25日に公開され、多くのスタンドとチャームを含む。価格と発売日は未確認。",
-   "EVA×JOYOUTH “휴식일” 시리즈 굿즈가 2025년 12월 25일 공개돼 많은 스탠드와 참 포함. 가격과 발매일 미확인.",
-   "Artículos EVA × JOYOUTH “Rest Day” el 25 dic 2025, con figuras acrílicas y colgantes; precio y fecha sin confirmar.",
-   "Articles EVA × JOYOUTH « Rest Day » le 25 déc. 2025, stands et charms ; prix et date non confirmés."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>EVA × JOYOUTH「休息日」系列周邊 2025 年 12 月 25 日公開，含多款立牌掛件；售價與發售日未確認。</p><h4>內容與展開</h4><p>系列以陽光、微風與休息日充電為主題，官方稱更多企劃內容敬請期待。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p>",
-   "<h4>聯動概要</h4><p>EVA × JOYOUTH「休息日」系列周邊 2025 年 12 月 25 日公開，含多款立牌掛件；售價與發售日未確認。</p><h4>內容與展開</h4><p>系列以陽光、微風與休息日充電為主題，官方稱更多企劃內容敬請期待。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p>",
-   "<h4>联动概要</h4><p>EVA × JOYOUTH“休息日”系列周边 2025 年 12 月 25 日公开，含多款立牌挂件；售价与发售日未确认。</p><h4>内容与展开</h4><p>系列以阳光、微风与休息日充电为主题，官方称更多企划内容敬请期待。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p>",
-   "<h4>Overview</h4><p>EVA × JOYOUTH “Rest Day” goods were revealed 25 Dec 2025, including many standees and charms; price and release date unconfirmed.</p><h4>Content</h4><p>Themed on sunshine, breeze and recharging on a rest day, with more project content to follow.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p>",
-   "<h4>概要</h4><p>EVA×JOYOUTH「休息日」シリーズグッズが2025年12月25日に公開され、多くのスタンドとチャームを含む。価格と発売日は未確認。</p><h4>内容と展開</h4><p>日差し、そよ風、休息日の充電がテーマで、追加企画が予告された。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p>",
-   "<h4>개요</h4><p>EVA×JOYOUTH “휴식일” 시리즈 굿즈가 2025년 12월 25일 공개돼 많은 스탠드와 참 포함. 가격과 발매일 미확인.</p><h4>내용과 전개</h4><p>햇살, 산들바람, 휴식일 충전이 테마이며 추가 기획이 예고됐다.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p>",
-   "<h4>Resumen</h4><p>Artículos EVA × JOYOUTH “Rest Day” el 25 dic 2025, con figuras acrílicas y colgantes; precio y fecha sin confirmar.</p><h4>Contenido</h4><p>Tema de sol, brisa y recarga en día de descanso; más contenido por venir.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p>",
-   "<h4>Aperçu</h4><p>Articles EVA × JOYOUTH « Rest Day » le 25 déc. 2025, stands et charms ; prix et date non confirmés.</p><h4>Contenu</h4><p>Thème soleil, brise et recharge un jour de repos ; suite à venir.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p>"
-  ],
-  "alt": [
-   "JOYOUTH「休息日」系列周邊公開 — 相關圖片",
-   "JOYOUTH「休息日」系列周邊公開 — 相關圖片",
-   "JOYOUTH“休息日”系列周边公开 — 相關圖片",
-   "JOYOUTH “Rest Day” goods revealed — 相關圖片",
-   "JOYOUTH「休息日」シリーズグッズ公開 — 相關圖片",
-   "JOYOUTH “휴식일” 시리즈 굿즈 공개 — 相關圖片",
-   "Artículos JOYOUTH “Rest Day” — 相關圖片",
-   "Articles JOYOUTH « Rest Day » — 相關圖片"
-  ]
- },
- "publishedAt": "2025-12-25",
- "publishedStatus": "confirmed",
- "eventPeriod": null
+  "coverage": {
+    "sourceImages": 16,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-18"
 }
