@@ -1,83 +1,766 @@
 {
- "id": "eva-25003",
- "publishedAt": "2025-09-19",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/25003",
-   "label": "EVA INFO JP",
-   "publishedAt": "2025-09-19"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "UNDERSON UNDERSON 與 EVANGELION 推出和紙內衣系列 UNDERSON UNDERSON Launches Evangelion Washi Collection 和紙の肌着「UNDERSON UNDERSON」と「エヴァンゲリオン」のスペシャルコレクションが登場。|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/25003",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2025 年 9 月 19 日",
-   "2025 年 9 月 19 日",
-   "2025 年 9 月 19 日",
-   "19 Sep 2025",
-   "2025年9月19日",
-   "2025년 9월 19일",
-   "19 sep 2025",
-   "19 sept. 2025"
+  "id": "eva-25003",
+  "publishedAt": "2025-09-19",
+  "publishedStatus": "provisional",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/25003",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-09-19"
+    },
+    {
+      "href": "https://undersonunderson.com/Page/feature/2025/250919_eva/?plan=UU250919eva",
+      "label": "UNDERSON UNDERSON",
+      "publishedAt": null
+    }
   ],
-  "t": [
-   "UNDERSON UNDERSON 與 EVANGELION 推出和紙內衣系列",
-   "UNDERSON UNDERSON 同 EVANGELION 推出和紙內衣系列",
-   "UNDERSON UNDERSON 与 EVANGELION 推出和纸内衣系列",
-   "UNDERSON UNDERSON Launches Evangelion Washi Collection",
-   "UNDERSON UNDERSONとエヴァンゲリオンのスペシャルコレクション登場",
-   "UNDERSON UNDERSON과 에반게리온 스페셜 컬렉션 출시",
-   "UNDERSON UNDERSON lanza colección Evangelion de papel washi",
-   "UNDERSON UNDERSON lance une collection Evangelion en washi"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "和紙內衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特別系列，涵蓋內衣、家居服及 T 恤。",
-   "和紙內衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特別系列，涵蓋內衣、家居服同 T 恤。",
-   "和纸内衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特别系列，涵盖内衣、家居服及 T 恤。",
-   "UNDERSON UNDERSON released an Evangelion washi underwear, loungewear and tee line.",
-   "和紙肌着ブランドUNDERSON UNDERSONから、インナー・ルームウェア・Tシャツのエヴァンゲリオンコレクションが登場した。",
-   "와시 속옷 브랜드 UNDERSON UNDERSON에서 속옷·룸웨어·티셔츠 에반게리온 컬렉션이 출시됐다.",
-   "UNDERSON UNDERSON lanzó ropa interior washi, de casa y camisetas Evangelion.",
-   "UNDERSON UNDERSON, marque washi, a lancé sous-vêtements, homewear et T-shirts Evangelion."
+  "search": "UNDERSON UNDERSON アンダーソン アンダーソン 和紙 肌着 エヴァンゲリオン スペシャルコレクション ショートボクサー フルジッププルオーバー グラフィックTシャツ ジオフロント レギュラーソックス ルームウェア カップインキャミソール ブラ ショーツ ランドリーネット 渋谷パルコ NEWoMan新宿 福岡パルコ ジェイアール名古屋タカシマヤ USAGI ONLINE RADIO EVA STORE 綾波レイ ステッカー|cat.news",
+  "image": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b5a305b1bb1d489fc8bc82ca9eb10012.webp",
+  "link": "https://www.eva-info.jp/25003",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2025 年 9 月 19 日",
+      "2025 年 9 月 19 日",
+      "2025 年 9 月 19 日",
+      "19 Sep 2025",
+      "2025年9月19日",
+      "2025년 9월 19일",
+      "19 sep 2025",
+      "19 sept. 2025"
+    ],
+    "t": [
+      "UNDERSON UNDERSON 與 EVANGELION 推出和紙內衣系列",
+      "UNDERSON UNDERSON 同 EVANGELION 推出和紙內衣系列",
+      "UNDERSON UNDERSON 与 EVANGELION 推出和纸内衣系列",
+      "UNDERSON UNDERSON Launches Evangelion Washi Collection",
+      "UNDERSON UNDERSONとエヴァンゲリオンのスペシャルコレクション登場",
+      "UNDERSON UNDERSON과 에반게리온 스페셜 컬렉션 출시",
+      "UNDERSON UNDERSON lanza colección Evangelion de papel washi",
+      "UNDERSON UNDERSON lance une collection Evangelion en washi"
+    ],
+    "short": [
+      "和紙內衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特別系列，涵蓋內衣、家居服及 T 恤。",
+      "和紙內衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特別系列，涵蓋內衣、家居服同 T 恤。",
+      "和纸内衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特别系列，涵盖内衣、家居服及 T 恤。",
+      "UNDERSON UNDERSON released an Evangelion washi underwear, loungewear and tee line.",
+      "和紙肌着ブランドUNDERSON UNDERSONから、インナー・ルームウェア・Tシャツのエヴァンゲリオンコレクションが登場した。",
+      "와시 속옷 브랜드 UNDERSON UNDERSON에서 속옷·룸웨어·티셔츠 에반게리온 컬렉션이 출시됐다.",
+      "UNDERSON UNDERSON lanzó ropa interior washi, de casa y camisetas Evangelion.",
+      "UNDERSON UNDERSON, marque washi, a lancé sous-vêtements, homewear et T-shirts Evangelion."
+    ],
+    "full": [
+      "<h4>概要</h4><p>和紙內衣品牌 UNDERSON UNDERSON 2025年9月19日（星期五）公布與《福音戰士》的特別系列，以日本動畫結合傳統和紙素材，推出略帶灰調的成人配色內衣、家居服與 T 恤。全11款，價格2,200至24,200日圓（原文未註明含稅與否；官方特設頁標示為未稅價加稅）。</p><h4>詳情</h4><p>商品（編號／價格／尺寸／顏色）：短版四角褲 UUMGG255001，7,920日圓，M、L、XL，紫、淺藍、紅、深藍、粉紅；全拉鏈套頭上衣 UUUCT255010，19,800日圓，M、L，同5色；圖案 T 恤 UUUCT255018，19,800日圓，M、L，白、黑；漸變圖案 T 恤 UUUCT255020，19,800日圓，M、L，白、黑；GEOFRONT 圖案 T 恤 UUUCT255019，19,800日圓，M、L，白、黑；圖案長袖 T 恤 UUUCT255021，24,200日圓，M、L，白、黑；常規襪 UUUGG255022，2,970日圓，M、L，同5色；附罩杯家居服套裝 UUWCT255002，19,800日圓，F，同5色；附罩杯吊帶背心 UUWCT255003，9,900日圓，F，同5色；胸圍與內褲套裝 UUWGG255004，16,500日圓，S、M、L，同5色；洗衣網袋 UUUGG255005，2,200日圓，F，同5色（網袋印 NERV 標誌）。</p><h4>詳情</h4><p>販售渠道：UNDERSON UNDERSON 官方網店、USAGI ONLINE，以及期間限定店——澀谷 PARCO 店2025年10月1日（星期三）至13日（星期一）、NEWoMan 新宿店10月2日（星期四）至13日（星期一）、福岡 PARCO 店10月8日（星期三）至14日（星期二）、JR 名古屋高島屋店10月22日（星期三）至28日（星期二）。網店開售日原文未列，未確認。</p><h4>相關資訊</h4><p>特典：上述4間限定店消費滿17,000日圓（含稅）先到先得贈特別貼紙1張；碇真嗣或渚薰款由各店開售日起派發，式波・明日香・蘭格雷或真希波・真理・伊拉絲多莉亞斯款澀谷 PARCO 與 NEWoMan 新宿10月8日（星期三）、福岡 PARCO 10月11日（星期六）、JR 名古屋高島屋10月25日（星期六）起派發。澀谷限定聯動：於澀谷 PARCO 限定店與 RADIO EVA STORE 各購買1件以上，先到先得贈綾波麗貼紙1張（任一店領取，部分商品除外）。購買商品附特別購物袋。官方特設頁：<a href=\"https://undersonunderson.com/Page/feature/2025/250919_eva/?plan=UU250919eva\">UNDERSON UNDERSON</a>。特典貼紙圖片註明實物為全息規格。</p>",
+      "<h4>概要</h4><p>和紙內衣品牌 UNDERSON UNDERSON 2025年9月19日（星期五）公布同《福音戰士》嘅特別系列，以日本動畫結合傳統和紙素材，推出略帶灰調嘅成人配色內衣、家居服同 T 恤。全11款，價格2,200至24,200日圓（原文未註明含稅同否；官方特設頁標示為未稅價加稅）。</p><h4>詳情</h4><p>商品（編號／價格／尺寸／顏色）：短版四角褲 UUMGG255001，7,920日圓，M、L、XL，紫、淺藍、紅、深藍、粉紅；全拉鏈套頭上衣 UUUCT255010，19,800日圓，M、L，同5色；圖案 T 恤 UUUCT255018，19,800日圓，M、L，白、黑；漸變圖案 T 恤 UUUCT255020，19,800日圓，M、L，白、黑；GEOFRONT 圖案 T 恤 UUUCT255019，19,800日圓，M、L，白、黑；圖案長袖 T 恤 UUUCT255021，24,200日圓，M、L，白、黑；常規襪 UUUGG255022，2,970日圓，M、L，同5色；附罩杯家居服套裝 UUWCT255002，19,800日圓，F，同5色；附罩杯吊帶背心 UUWCT255003，9,900日圓，F，同5色；胸圍同內褲套裝 UUWGG255004，16,500日圓，S、M、L，同5色；洗衣網袋 UUUGG255005，2,200日圓，F，同5色（網袋印 NERV 標誌）。</p><h4>詳情</h4><p>販售渠道：UNDERSON UNDERSON 官方網店、USAGI ONLINE，以及期間限定店——澀谷 PARCO 店2025年10月1日（星期三）至13日（星期一）、NEWoMan 新宿店10月2日（星期四）至13日（星期一）、福岡 PARCO 店10月8日（星期三）至14日（星期二）、JR 名古屋高島屋店10月22日（星期三）至28日（星期二）。網店開售日原文未列，未確認。</p><h4>相關資訊</h4><p>特典：上述4間限定店消費滿17,000日圓（含稅）先到先得贈特別貼紙1張；碇真嗣或渚薰款由各店開售日起派發，式波・明日香・蘭格雷或真希波・真理・伊拉絲多莉亞斯款澀谷 PARCO 同 NEWoMan 新宿10月8日（星期三）、福岡 PARCO 10月11日（星期六）、JR 名古屋高島屋10月25日（星期六）起派發。澀谷限定聯動：於澀谷 PARCO 限定店同 RADIO EVA STORE 各購買1件以上，先到先得贈綾波麗貼紙1張（任一店領取，部分商品除外）。購買商品附特別購物袋。官方特設頁：<a href=\"https://undersonunderson.com/Page/feature/2025/250919_eva/?plan=UU250919eva\">UNDERSON UNDERSON</a>。特典貼紙圖片註明實物為全息規格。</p>",
+      "<h4>概要</h4><p>和紙内衣品牌 UNDERSON UNDERSON 2025年9月19日（星期五）公布与《福音戰士》的特別系列，以日本动画结合傳统和紙素材，推出略帶灰調的成人配色内衣、家居服与 T 恤。全11款，价格2,200至24,200日圆（原文未註明含税与否；官方特设页标示为未税价加税）。</p><h4>详情</h4><p>商品（編号／价格／尺寸／颜色）：短版四角褲 UUMGG255001，7,920日圆，M、L、XL，紫、淺藍、紅、深藍、粉紅；全拉鏈套头上衣 UUUCT255010，19,800日圆，M、L，同5色；图案 T 恤 UUUCT255018，19,800日圆，M、L，白、黑；漸變图案 T 恤 UUUCT255020，19,800日圆，M、L，白、黑；GEOFRONT 图案 T 恤 UUUCT255019，19,800日圆，M、L，白、黑；图案长袖 T 恤 UUUCT255021，24,200日圆，M、L，白、黑；常規襪 UUUGG255022，2,970日圆，M、L，同5色；附罩杯家居服套装 UUWCT255002，19,800日圆，F，同5色；附罩杯吊帶背心 UUWCT255003，9,900日圆，F，同5色；胸圍与内褲套装 UUWGG255004，16,500日圆，S、M、L，同5色；洗衣网袋 UUUGG255005，2,200日圆，F，同5色（网袋印 NERV 标志）。</p><h4>详情</h4><p>販售渠道：UNDERSON UNDERSON 官方网店、USAGI ONLINE，以及期间限定店——涩谷 PARCO 店2025年10月1日（星期三）至13日（星期一）、NEWoMan 新宿店10月2日（星期四）至13日（星期一）、福岡 PARCO 店10月8日（星期三）至14日（星期二）、JR 名古屋高島屋店10月22日（星期三）至28日（星期二）。网店开售日原文未列，未確认。</p><h4>相关信息</h4><p>特典：上述4间限定店消费滿17,000日圆（含税）先到先得贈特別貼紙1张；碇真嗣或渚薰款由各店开售日起派发，式波・明日香・蘭格雷或真希波・真理・伊拉絲多莉亞斯款涩谷 PARCO 与 NEWoMan 新宿10月8日（星期三）、福岡 PARCO 10月11日（星期六）、JR 名古屋高島屋10月25日（星期六）起派发。涩谷限定联动：于涩谷 PARCO 限定店与 RADIO EVA STORE 各购买1件以上，先到先得贈綾波丽貼紙1张（任一店领取，部分商品除外）。购买商品附特別购物袋。官方特设页：<a href=\"https://undersonunderson.com/Page/feature/2025/250919_eva/?plan=UU250919eva\">UNDERSON UNDERSON</a>。特典贴纸图片注明实物为全息规格。</p>",
+      "<h4>Overview</h4><p>Washi underwear brand UNDERSON UNDERSON announced its Evangelion special collection on Friday 19 September 2025, combining Japanese animation with traditional washi paper fabric in muted adult colours: underwear, loungewear and T-shirts, eleven items at ¥2,200-24,200 (official feature page lists pre-tax prices).</p><h4>Details</h4><p>Items (code/price/sizes/colours): Short Boxer UUMGG255001 ¥7,920 M/L/XL purple, light blue, red, dark navy, pink; Full-zip Pullover UUUCT255010 ¥19,800 M/L same five colours; Graphic T-shirt UUUCT255018 ¥19,800 M/L white/black; Gradient Graphic T-shirt UUUCT255020 ¥19,800 M/L white/black; Geo Front Graphic T-shirt UUUCT255019 ¥19,800 M/L white/black; Graphic Long T-shirt UUUCT255021 ¥24,200 M/L white/black; Regular Socks UUUGG255022 ¥2,970 M/L five colours; Room Wear Set with cups UUWCT255002 ¥19,800 F five colours; Cup-in Camisole UUWCT255003 ¥9,900 F five colours; Bra and Shorts Set UUWGG255004 ¥16,500 S/M/L five colours; Laundry Net UUUGG255005 ¥2,200 F five colours (NERV logo).</p><h4>Details</h4><p>Sold via the UNDERSON UNDERSON official online store and USAGI ONLINE, plus limited concept stores: Shibuya Parco 1-13 Oct 2025, NEWoMan Shinjuku 2-13 Oct, Fukuoka Parco 8-14 Oct, JR Nagoya Takashimaya 22-28 Oct. Online launch date not stated, unconfirmed.</p><h4>Related</h4><p>Bonus: purchases of ¥17,000 or more including tax at the four limited stores earned one special sticker first-come; Shinji or Kaworu from each store's opening, Asuka or Mari from 8 Oct at Shibuya/NEWoMan, 11 Oct at Fukuoka, 25 Oct at Nagoya. Shibuya-only tie-in: buying at least one item at both the Shibuya Parco limited store and RADIO EVA STORE earned a Rei sticker first-come (collect at either, some items excluded). Purchases came with a special shopper bag. <a href=\"https://undersonunderson.com/Page/feature/2025/250919_eva/?plan=UU250919eva\">Official feature page</a>.Sticker images note the actual stickers have a hologram finish.</p>",
+      "<h4>概要</h4><p>和紙の肌着ブランドUNDERSON UNDERSONが2025年9月19日（金）に『エヴァンゲリオン』スペシャルコレクションを発表。アニメーションと和紙を掛け合わせ、少しくすみのある大人なカラーのインナー、ルームウェア、Tシャツ全11アイテム、2,200〜24,200円。</p><h4>詳細</h4><p>商品：ショートボクサーUUMGG255001 7,920円 M・L・XL、フルジッププルオーバーUUUCT255010 19,800円 M・L、グラフィックTシャツUUUCT255018／グラデーションUUUCT255020／ジオフロントUUUCT255019 各19,800円 M・L 白・黒、グラフィックロングTシャツUUUCT255021 24,200円 M・L 白・黒、レギュラーソックスUUUGG255022 2,970円 M・L、ルームウェアセット（カップ付き）UUWCT255002 19,800円 F、カップインキャミソールUUWCT255003 9,900円 F、ブラ×ショーツセットUUWGG255004 16,500円 S・M・L、ランドリーネットUUUGG255005 2,200円 F。Tシャツ以外はパープル・Lブルー・レッド・Dネイビー・ピンクの5色。</p><h4>詳細</h4><p>販売：公式オンラインストア、USAGI ONLINE、渋谷パルコ（2025年10月1日〜13日）、NEWoMan新宿（10月2日〜13日）、福岡パルコ（10月8日〜14日）、ジェイアール名古屋タカシマヤ（10月22日〜28日）のリミテッドコンセプトストア。</p><h4>関連情報</h4><p>ノベルティ：4店舗で17,000円（税込）以上購入で先着スペシャルステッカー1枚。碇シンジ／渚カヲルは各店販売開始日から、式波・アスカ・ラングレー／真希波・マリ・イラストリアスは渋谷・新宿10月8日、福岡10月11日、名古屋10月25日から。渋谷限定で両店各1点以上購入者に綾波レイステッカー、購入者にはスペシャルショッパー付き。<a href=\"https://undersonunderson.com/Page/feature/2025/250919_eva/?plan=UU250919eva\">公式特設ページ</a>。ステッカー画像には実物がホログラム仕様と注記されている。</p>",
+      "<h4>개요</h4><p>와시 속옷 브랜드 UNDERSON UNDERSON이 2025년 9월 19일 에반게리온 스페셜 컬렉션 11종(2,200~24,200엔)을 발표했다.</p><h4>상세</h4><p>쇼트 복서 7,920엔, 풀집 풀오버·그래픽 티셔츠 3종·룸웨어 세트 각 19,800엔, 롱 티셔츠 24,200엔, 양말 2,970엔, 컵인 캐미솔 9,900엔, 브라×쇼츠 세트 16,500엔, 세탁망 2,200엔. 티셔츠는 백·흑, 나머지는 5색.</p><h4>상세</h4><p>공식 온라인 스토어, USAGI ONLINE, 시부야 파르코(10월 1~13일), NEWoMan 신주쿠(10월 2~13일), 후쿠오카 파르코(10월 8~14일), JR 나고야 타카시마야(10월 22~28일) 한정 매장 판매.</p><h4>관련 정보</h4><p>한정 매장 17,000엔 이상 구매 시 선착순 스티커, 시부야 RADIO EVA STORE 연계 레이 스티커, 구매 시 쇼퍼백 증정.스티커 이미지에는 실물이 홀로그램 사양이라고 표기돼 있다.</p>",
+      "<h4>Resumen</h4><p>UNDERSON UNDERSON anunció el 19 de septiembre de 2025 su colección Evangelion de washi: once artículos de 2.200 a 24.200 yenes.</p><h4>Detalles</h4><p>Bóxer corto 7.920 yenes; sudadera con cremallera, tres camisetas gráficas y conjunto de casa 19.800; camiseta larga 24.200; calcetines 2.970; camisola 9.900; conjunto sujetador y braguita 16.500; red de lavandería 2.200. Camisetas blanco/negro, resto cinco colores.</p><h4>Detalles</h4><p>Venta en tienda oficial, USAGI ONLINE y tiendas limitadas: Shibuya Parco 1-13 oct, NEWoMan Shinjuku 2-13 oct, Fukuoka Parco 8-14 oct, JR Nagoya Takashimaya 22-28 oct 2025.</p><h4>Relacionado</h4><p>Pegatina de regalo por compras desde 17.000 yenes en tiendas limitadas; pegatina de Rei en Shibuya con RADIO EVA STORE; bolsa especial con la compra.Las imágenes indican que las pegatinas reales tienen acabado holográfico.</p>",
+      "<h4>Aperçu</h4><p>UNDERSON UNDERSON a annoncé le 19 septembre 2025 sa collection Evangelion en washi : onze articles de 2 200 à 24 200 yens.</p><h4>Détails</h4><p>Boxer court 7 920 yens ; pull zippé, trois T-shirts graphiques et ensemble homewear 19 800 ; T-shirt long 24 200 ; chaussettes 2 970 ; caraco 9 900 ; ensemble soutien-gorge et shorty 16 500 ; filet à linge 2 200. T-shirts blanc/noir, reste cinq coloris.</p><h4>Détails</h4><p>Vente sur la boutique officielle, USAGI ONLINE et boutiques limitées : Shibuya Parco 1-13 oct., NEWoMan Shinjuku 2-13 oct., Fukuoka Parco 8-14 oct., JR Nagoya Takashimaya 22-28 oct. 2025.</p><h4>Liens</h4><p>Autocollant offert dès 17 000 yens en boutiques limitées ; autocollant Rei à Shibuya avec RADIO EVA STORE ; sac spécial offert.Les images indiquent que les autocollants réels ont une finition holographique.</p>"
+    ],
+    "d": [
+      "和紙內衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特別系列，涵蓋內衣、家居服及 T 恤。",
+      "和紙內衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特別系列，涵蓋內衣、家居服同 T 恤。",
+      "和纸内衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特别系列，涵盖内衣、家居服及 T 恤。",
+      "UNDERSON UNDERSON released an Evangelion washi underwear, loungewear and tee line.",
+      "和紙肌着ブランドUNDERSON UNDERSONから、インナー・ルームウェア・Tシャツのエヴァンゲリオンコレクションが登場した。",
+      "와시 속옷 브랜드 UNDERSON UNDERSON에서 속옷·룸웨어·티셔츠 에반게리온 컬렉션이 출시됐다.",
+      "UNDERSON UNDERSON lanzó ropa interior washi, de casa y camisetas Evangelion.",
+      "UNDERSON UNDERSON, marque washi, a lancé sous-vêtements, homewear et T-shirts Evangelion."
+    ],
+    "p1": [
+      "公布：2025-09-19；限定店 2025-10-01 至 10-28",
+      "公布：2025-09-19；限定店 2025-10-01 至 10-28",
+      "公布：2025-09-19；限定店 2025-10-01 至 10-28",
+      "Announced 19 Sep 2025; limited stores 1-28 Oct 2025",
+      "発表：2025-09-19、限定店2025-10-01〜10-28",
+      "발표 2025-09-19, 한정 매장 10월 1~28일",
+      "Anuncio 19 sep 2025; tiendas limitadas 1-28 oct",
+      "Annonce 19 sept. 2025 ; boutiques limitées 1-28 oct."
+    ],
+    "p2": [
+      "11 款／2,200–24,200 日圓；官方網店、USAGI ONLINE、4 間限定店",
+      "11 款／2,200–24,200 日圓；官方網店、USAGI ONLINE、4 間限定店",
+      "11 款／2,200–24,200 日元；官方网店、USAGI ONLINE、4 间限定店",
+      "11 items, ¥2,200-24,200; official store, USAGI ONLINE, 4 limited stores",
+      "全11種・2,200〜24,200円、公式ストア／USAGI ONLINE／限定4店",
+      "11종 2,200~24,200엔, 공식 스토어·USAGI ONLINE·한정 4매장",
+      "11 artículos, 2.200-24.200 yenes",
+      "11 articles, 2 200-24 200 yens"
+    ],
+    "gal1": [
+      "短版四角褲 紫",
+      "短版四角褲 紫",
+      "短版四角褲 紫",
+      "Short Boxer purple",
+      "Short Boxer purpleの画像",
+      "Short Boxer purple 이미지",
+      "Imagen: Short Boxer purple",
+      "Image : Short Boxer purple"
+    ],
+    "gal2": [
+      "短版四角褲 淺藍",
+      "短版四角褲 淺藍",
+      "短版四角褲 淺藍",
+      "Short Boxer light blue",
+      "Short Boxer light blueの画像",
+      "Short Boxer light blue 이미지",
+      "Imagen: Short Boxer light blue",
+      "Image : Short Boxer light blue"
+    ],
+    "gal3": [
+      "短版四角褲 紅",
+      "短版四角褲 紅",
+      "短版四角褲 紅",
+      "Short Boxer red",
+      "Short Boxer redの画像",
+      "Short Boxer red 이미지",
+      "Imagen: Short Boxer red",
+      "Image : Short Boxer red"
+    ],
+    "gal4": [
+      "短版四角褲 深藍",
+      "短版四角褲 深藍",
+      "短版四角褲 深藍",
+      "Short Boxer dark navy",
+      "Short Boxer dark navyの画像",
+      "Short Boxer dark navy 이미지",
+      "Imagen: Short Boxer dark navy",
+      "Image : Short Boxer dark navy"
+    ],
+    "gal5": [
+      "短版四角褲 粉紅",
+      "短版四角褲 粉紅",
+      "短版四角褲 粉紅",
+      "Short Boxer pink",
+      "Short Boxer pinkの画像",
+      "Short Boxer pink 이미지",
+      "Imagen: Short Boxer pink",
+      "Image : Short Boxer pink"
+    ],
+    "gal6": [
+      "全拉鏈套頭上衣 紫",
+      "全拉鏈套頭上衣 紫",
+      "全拉鏈套头上衣 紫",
+      "Full-zip Pullover purple",
+      "Full-zip Pullover purpleの画像",
+      "Full-zip Pullover purple 이미지",
+      "Imagen: Full-zip Pullover purple",
+      "Image : Full-zip Pullover purple"
+    ],
+    "gal7": [
+      "全拉鏈套頭上衣 淺藍",
+      "全拉鏈套頭上衣 淺藍",
+      "全拉鏈套头上衣 淺藍",
+      "Full-zip Pullover light blue",
+      "Full-zip Pullover light blueの画像",
+      "Full-zip Pullover light blue 이미지",
+      "Imagen: Full-zip Pullover light blue",
+      "Image : Full-zip Pullover light blue"
+    ],
+    "gal8": [
+      "全拉鏈套頭上衣 紅",
+      "全拉鏈套頭上衣 紅",
+      "全拉鏈套头上衣 紅",
+      "Full-zip Pullover red",
+      "Full-zip Pullover redの画像",
+      "Full-zip Pullover red 이미지",
+      "Imagen: Full-zip Pullover red",
+      "Image : Full-zip Pullover red"
+    ],
+    "gal9": [
+      "全拉鏈套頭上衣 深藍",
+      "全拉鏈套頭上衣 深藍",
+      "全拉鏈套头上衣 深藍",
+      "Full-zip Pullover dark navy",
+      "Full-zip Pullover dark navyの画像",
+      "Full-zip Pullover dark navy 이미지",
+      "Imagen: Full-zip Pullover dark navy",
+      "Image : Full-zip Pullover dark navy"
+    ],
+    "gal10": [
+      "全拉鏈套頭上衣 粉紅",
+      "全拉鏈套頭上衣 粉紅",
+      "全拉鏈套头上衣 粉紅",
+      "Full-zip Pullover pink",
+      "Full-zip Pullover pinkの画像",
+      "Full-zip Pullover pink 이미지",
+      "Imagen: Full-zip Pullover pink",
+      "Image : Full-zip Pullover pink"
+    ],
+    "gal11": [
+      "圖案 T 恤 白",
+      "圖案 T 恤 白",
+      "图案 T 恤 白",
+      "Graphic T-shirt white",
+      "Graphic T-shirt whiteの画像",
+      "Graphic T-shirt white 이미지",
+      "Imagen: Graphic T-shirt white",
+      "Image : Graphic T-shirt white"
+    ],
+    "gal12": [
+      "圖案 T 恤 黑",
+      "圖案 T 恤 黑",
+      "图案 T 恤 黑",
+      "Graphic T-shirt black",
+      "Graphic T-shirt blackの画像",
+      "Graphic T-shirt black 이미지",
+      "Imagen: Graphic T-shirt black",
+      "Image : Graphic T-shirt black"
+    ],
+    "gal13": [
+      "漸變圖案 T 恤 白",
+      "漸變圖案 T 恤 白",
+      "漸變图案 T 恤 白",
+      "Gradient Graphic T-shirt white",
+      "Gradient Graphic T-shirt whiteの画像",
+      "Gradient Graphic T-shirt white 이미지",
+      "Imagen: Gradient Graphic T-shirt white",
+      "Image : Gradient Graphic T-shirt white"
+    ],
+    "gal14": [
+      "漸變圖案 T 恤 黑",
+      "漸變圖案 T 恤 黑",
+      "漸變图案 T 恤 黑",
+      "Gradient Graphic T-shirt black",
+      "Gradient Graphic T-shirt blackの画像",
+      "Gradient Graphic T-shirt black 이미지",
+      "Imagen: Gradient Graphic T-shirt black",
+      "Image : Gradient Graphic T-shirt black"
+    ],
+    "gal15": [
+      "GEOFRONT 圖案 T 恤 白",
+      "GEOFRONT 圖案 T 恤 白",
+      "GEOFRONT 图案 T 恤 白",
+      "Geo Front Graphic T-shirt white",
+      "Geo Front Graphic T-shirt whiteの画像",
+      "Geo Front Graphic T-shirt white 이미지",
+      "Imagen: Geo Front Graphic T-shirt white",
+      "Image : Geo Front Graphic T-shirt white"
+    ],
+    "gal16": [
+      "GEOFRONT 圖案 T 恤 黑",
+      "GEOFRONT 圖案 T 恤 黑",
+      "GEOFRONT 图案 T 恤 黑",
+      "Geo Front Graphic T-shirt black",
+      "Geo Front Graphic T-shirt blackの画像",
+      "Geo Front Graphic T-shirt black 이미지",
+      "Imagen: Geo Front Graphic T-shirt black",
+      "Image : Geo Front Graphic T-shirt black"
+    ],
+    "gal17": [
+      "圖案長袖 T 恤 白",
+      "圖案長袖 T 恤 白",
+      "图案长袖 T 恤 白",
+      "Graphic Long T-shirt white",
+      "Graphic Long T-shirt whiteの画像",
+      "Graphic Long T-shirt white 이미지",
+      "Imagen: Graphic Long T-shirt white",
+      "Image : Graphic Long T-shirt white"
+    ],
+    "gal18": [
+      "圖案長袖 T 恤 黑",
+      "圖案長袖 T 恤 黑",
+      "图案长袖 T 恤 黑",
+      "Graphic Long T-shirt black",
+      "Graphic Long T-shirt blackの画像",
+      "Graphic Long T-shirt black 이미지",
+      "Imagen: Graphic Long T-shirt black",
+      "Image : Graphic Long T-shirt black"
+    ],
+    "gal19": [
+      "常規襪 紫",
+      "常規襪 紫",
+      "常規襪 紫",
+      "Regular Socks purple",
+      "Regular Socks purpleの画像",
+      "Regular Socks purple 이미지",
+      "Imagen: Regular Socks purple",
+      "Image : Regular Socks purple"
+    ],
+    "gal20": [
+      "常規襪 淺藍",
+      "常規襪 淺藍",
+      "常規襪 淺藍",
+      "Regular Socks light blue",
+      "Regular Socks light blueの画像",
+      "Regular Socks light blue 이미지",
+      "Imagen: Regular Socks light blue",
+      "Image : Regular Socks light blue"
+    ],
+    "gal21": [
+      "常規襪 紅",
+      "常規襪 紅",
+      "常規襪 紅",
+      "Regular Socks red",
+      "Regular Socks redの画像",
+      "Regular Socks red 이미지",
+      "Imagen: Regular Socks red",
+      "Image : Regular Socks red"
+    ],
+    "gal22": [
+      "常規襪 深藍",
+      "常規襪 深藍",
+      "常規襪 深藍",
+      "Regular Socks dark navy",
+      "Regular Socks dark navyの画像",
+      "Regular Socks dark navy 이미지",
+      "Imagen: Regular Socks dark navy",
+      "Image : Regular Socks dark navy"
+    ],
+    "gal23": [
+      "常規襪 粉紅",
+      "常規襪 粉紅",
+      "常規襪 粉紅",
+      "Regular Socks pink",
+      "Regular Socks pinkの画像",
+      "Regular Socks pink 이미지",
+      "Imagen: Regular Socks pink",
+      "Image : Regular Socks pink"
+    ],
+    "gal24": [
+      "附罩杯家居服套裝 紫",
+      "附罩杯家居服套裝 紫",
+      "附罩杯家居服套装 紫",
+      "Room Wear Set purple",
+      "Room Wear Set purpleの画像",
+      "Room Wear Set purple 이미지",
+      "Imagen: Room Wear Set purple",
+      "Image : Room Wear Set purple"
+    ],
+    "gal25": [
+      "附罩杯家居服套裝 淺藍",
+      "附罩杯家居服套裝 淺藍",
+      "附罩杯家居服套装 淺藍",
+      "Room Wear Set light blue",
+      "Room Wear Set light blueの画像",
+      "Room Wear Set light blue 이미지",
+      "Imagen: Room Wear Set light blue",
+      "Image : Room Wear Set light blue"
+    ],
+    "gal26": [
+      "附罩杯家居服套裝 紅",
+      "附罩杯家居服套裝 紅",
+      "附罩杯家居服套装 紅",
+      "Room Wear Set red",
+      "Room Wear Set redの画像",
+      "Room Wear Set red 이미지",
+      "Imagen: Room Wear Set red",
+      "Image : Room Wear Set red"
+    ],
+    "gal27": [
+      "附罩杯家居服套裝 粉紅",
+      "附罩杯家居服套裝 粉紅",
+      "附罩杯家居服套装 粉紅",
+      "Room Wear Set pink",
+      "Room Wear Set pinkの画像",
+      "Room Wear Set pink 이미지",
+      "Imagen: Room Wear Set pink",
+      "Image : Room Wear Set pink"
+    ],
+    "gal28": [
+      "附罩杯家居服套裝 深藍",
+      "附罩杯家居服套裝 深藍",
+      "附罩杯家居服套装 深藍",
+      "Room Wear Set dark navy",
+      "Room Wear Set dark navyの画像",
+      "Room Wear Set dark navy 이미지",
+      "Imagen: Room Wear Set dark navy",
+      "Image : Room Wear Set dark navy"
+    ],
+    "gal29": [
+      "附罩杯吊帶背心 紫",
+      "附罩杯吊帶背心 紫",
+      "附罩杯吊帶背心 紫",
+      "Cup-in Camisole purple",
+      "Cup-in Camisole purpleの画像",
+      "Cup-in Camisole purple 이미지",
+      "Imagen: Cup-in Camisole purple",
+      "Image : Cup-in Camisole purple"
+    ],
+    "gal30": [
+      "附罩杯吊帶背心 淺藍",
+      "附罩杯吊帶背心 淺藍",
+      "附罩杯吊帶背心 淺藍",
+      "Cup-in Camisole light blue",
+      "Cup-in Camisole light blueの画像",
+      "Cup-in Camisole light blue 이미지",
+      "Imagen: Cup-in Camisole light blue",
+      "Image : Cup-in Camisole light blue"
+    ],
+    "gal31": [
+      "附罩杯吊帶背心 紅",
+      "附罩杯吊帶背心 紅",
+      "附罩杯吊帶背心 紅",
+      "Cup-in Camisole red",
+      "Cup-in Camisole redの画像",
+      "Cup-in Camisole red 이미지",
+      "Imagen: Cup-in Camisole red",
+      "Image : Cup-in Camisole red"
+    ],
+    "gal32": [
+      "附罩杯吊帶背心 深藍",
+      "附罩杯吊帶背心 深藍",
+      "附罩杯吊帶背心 深藍",
+      "Cup-in Camisole dark navy",
+      "Cup-in Camisole dark navyの画像",
+      "Cup-in Camisole dark navy 이미지",
+      "Imagen: Cup-in Camisole dark navy",
+      "Image : Cup-in Camisole dark navy"
+    ],
+    "gal33": [
+      "附罩杯吊帶背心 粉紅",
+      "附罩杯吊帶背心 粉紅",
+      "附罩杯吊帶背心 粉紅",
+      "Cup-in Camisole pink",
+      "Cup-in Camisole pinkの画像",
+      "Cup-in Camisole pink 이미지",
+      "Imagen: Cup-in Camisole pink",
+      "Image : Cup-in Camisole pink"
+    ],
+    "gal34": [
+      "胸圍與內褲套裝 紫",
+      "胸圍與內褲套裝 紫",
+      "胸圍与内褲套装 紫",
+      "Bra and Shorts Set purple",
+      "Bra and Shorts Set purpleの画像",
+      "Bra and Shorts Set purple 이미지",
+      "Imagen: Bra and Shorts Set purple",
+      "Image : Bra and Shorts Set purple"
+    ],
+    "gal35": [
+      "胸圍與內褲套裝 淺藍",
+      "胸圍與內褲套裝 淺藍",
+      "胸圍与内褲套装 淺藍",
+      "Bra and Shorts Set light blue",
+      "Bra and Shorts Set light blueの画像",
+      "Bra and Shorts Set light blue 이미지",
+      "Imagen: Bra and Shorts Set light blue",
+      "Image : Bra and Shorts Set light blue"
+    ],
+    "gal36": [
+      "胸圍與內褲套裝 紅",
+      "胸圍與內褲套裝 紅",
+      "胸圍与内褲套装 紅",
+      "Bra and Shorts Set red",
+      "Bra and Shorts Set redの画像",
+      "Bra and Shorts Set red 이미지",
+      "Imagen: Bra and Shorts Set red",
+      "Image : Bra and Shorts Set red"
+    ],
+    "gal37": [
+      "胸圍與內褲套裝 深藍",
+      "胸圍與內褲套裝 深藍",
+      "胸圍与内褲套装 深藍",
+      "Bra and Shorts Set dark navy",
+      "Bra and Shorts Set dark navyの画像",
+      "Bra and Shorts Set dark navy 이미지",
+      "Imagen: Bra and Shorts Set dark navy",
+      "Image : Bra and Shorts Set dark navy"
+    ],
+    "gal38": [
+      "胸圍與內褲套裝 粉紅",
+      "胸圍與內褲套裝 粉紅",
+      "胸圍与内褲套装 粉紅",
+      "Bra and Shorts Set pink",
+      "Bra and Shorts Set pinkの画像",
+      "Bra and Shorts Set pink 이미지",
+      "Imagen: Bra and Shorts Set pink",
+      "Image : Bra and Shorts Set pink"
+    ],
+    "gal39": [
+      "洗衣網袋 紫 NERV 標誌",
+      "洗衣網袋 紫 NERV 標誌",
+      "洗衣网袋 紫 NERV 标志",
+      "Laundry Net purple NERV logo",
+      "Laundry Net purple NERV logoの画像",
+      "Laundry Net purple NERV logo 이미지",
+      "Imagen: Laundry Net purple NERV logo",
+      "Image : Laundry Net purple NERV logo"
+    ],
+    "gal40": [
+      "洗衣網袋 淺藍 NERV 標誌",
+      "洗衣網袋 淺藍 NERV 標誌",
+      "洗衣网袋 淺藍 NERV 标志",
+      "Laundry Net light blue NERV logo",
+      "Laundry Net light blue NERV logoの画像",
+      "Laundry Net light blue NERV logo 이미지",
+      "Imagen: Laundry Net light blue NERV logo",
+      "Image : Laundry Net light blue NERV logo"
+    ],
+    "gal41": [
+      "洗衣網袋 紅 NERV 標誌",
+      "洗衣網袋 紅 NERV 標誌",
+      "洗衣网袋 紅 NERV 标志",
+      "Laundry Net red NERV logo",
+      "Laundry Net red NERV logoの画像",
+      "Laundry Net red NERV logo 이미지",
+      "Imagen: Laundry Net red NERV logo",
+      "Image : Laundry Net red NERV logo"
+    ],
+    "gal42": [
+      "洗衣網袋 深藍 NERV 標誌",
+      "洗衣網袋 深藍 NERV 標誌",
+      "洗衣网袋 深藍 NERV 标志",
+      "Laundry Net dark navy NERV logo",
+      "Laundry Net dark navy NERV logoの画像",
+      "Laundry Net dark navy NERV logo 이미지",
+      "Imagen: Laundry Net dark navy NERV logo",
+      "Image : Laundry Net dark navy NERV logo"
+    ],
+    "gal43": [
+      "洗衣網袋 粉紅 NERV 標誌",
+      "洗衣網袋 粉紅 NERV 標誌",
+      "洗衣网袋 粉紅 NERV 标志",
+      "Laundry Net pink NERV logo",
+      "Laundry Net pink NERV logoの画像",
+      "Laundry Net pink NERV logo 이미지",
+      "Imagen: Laundry Net pink NERV logo",
+      "Image : Laundry Net pink NERV logo"
+    ],
+    "gal44": [
+      "特典貼紙 碇真嗣與渚薰",
+      "特典貼紙 碇真嗣與渚薰",
+      "特典貼紙 碇真嗣与渚薰",
+      "Bonus stickers Shinji and Kaworu",
+      "Bonus stickers Shinji and Kaworuの画像",
+      "Bonus stickers Shinji and Kaworu 이미지",
+      "Imagen: Bonus stickers Shinji and Kaworu",
+      "Image : Bonus stickers Shinji and Kaworu"
+    ],
+    "gal45": [
+      "特典貼紙 明日香與真理",
+      "特典貼紙 明日香與真理",
+      "特典貼紙 明日香与真理",
+      "Bonus stickers Asuka and Mari",
+      "Bonus stickers Asuka and Mariの画像",
+      "Bonus stickers Asuka and Mari 이미지",
+      "Imagen: Bonus stickers Asuka and Mari",
+      "Image : Bonus stickers Asuka and Mari"
+    ],
+    "gal46": [
+      "澀谷聯動綾波麗貼紙",
+      "澀谷聯動綾波麗貼紙",
+      "涩谷联动綾波丽貼紙",
+      "Shibuya tie-in Rei sticker",
+      "Shibuya tie-in Rei stickerの画像",
+      "Shibuya tie-in Rei sticker 이미지",
+      "Imagen: Shibuya tie-in Rei sticker",
+      "Image : Shibuya tie-in Rei sticker"
+    ],
+    "gal47": [
+      "特別購物袋 紫色",
+      "特別購物袋 紫色",
+      "特別购物袋 紫色",
+      "Special shopper bag purple",
+      "Special shopper bag purpleの画像",
+      "Special shopper bag purple 이미지",
+      "Imagen: Special shopper bag purple",
+      "Image : Special shopper bag purple"
+    ]
+  },
+  "related": [
+    "collab:f15"
   ],
-  "full": [
-   "<h4>概要</h4><p>和紙內衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特別系列，涵蓋內衣、家居服及 T 恤。</p><h4>詳情</h4><p>商品 2,200 至 24,200 日圓，於官方網店、USAGI ONLINE 及澀谷、新宿、福岡、名古屋期間限定店發售；指定店消費滿 17,000 日圓贈角色貼紙。</p>",
-   "<h4>概要</h4><p>和紙內衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特別系列，涵蓋內衣、家居服同 T 恤。</p><h4>詳情</h4><p>商品 2,200 至 24,200 日圓，喺官方網店、USAGI ONLINE 同澀谷、新宿、福岡、名古屋期間限定店發售；指定店消費滿 17,000 日圓送角色貼紙。</p>",
-   "<h4>概要</h4><p>和纸内衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特别系列，涵盖内衣、家居服及 T 恤。</p><h4>详情</h4><p>商品 2,200 至 24,200 日元，于官方网店、USAGI ONLINE 及涩谷、新宿、福冈、名古屋期间限定店发售；指定店消费满 17,000 日元赠角色贴纸。</p>",
-   "<h4>Overview</h4><p>UNDERSON UNDERSON released an Evangelion washi underwear, loungewear and tee line.</p><h4>Details</h4><p>Priced 2,200–24,200 yen, it sold via the official store, USAGI ONLINE and limited shops in Shibuya, Shinjuku, Fukuoka and Nagoya, with character stickers over 17,000 yen at specified stores.</p>",
-   "<h4>概要</h4><p>和紙肌着ブランドUNDERSON UNDERSONから、インナー・ルームウェア・Tシャツのエヴァンゲリオンコレクションが登場した。</p><h4>詳細</h4><p>2,200～24,200円で公式オンライン、USAGI ONLINE、渋谷・新宿・福岡・名古屋の限定店で販売され、対象店では17,000円以上でキャラクターステッカーが配布された。</p>",
-   "<h4>개요</h4><p>와시 속옷 브랜드 UNDERSON UNDERSON에서 속옷·룸웨어·티셔츠 에반게리온 컬렉션이 출시됐다.</p><h4>상세</h4><p>2,200~24,200엔으로 공식 온라인, USAGI ONLINE, 시부야·신주쿠·후쿠오카·나고야 한정 매장에서 판매됐고 대상 매장에서는 17,000엔 이상 구매 시 캐릭터 스티커를 줬다.</p>",
-   "<h4>Resumen</h4><p>UNDERSON UNDERSON lanzó ropa interior washi, de casa y camisetas Evangelion.</p><h4>Detalles</h4><p>De 2.200 a 24.200 yenes, en tienda oficial, USAGI ONLINE y tiendas temporales de Shibuya, Shinjuku, Fukuoka y Nagoya, con pegatinas desde 17.000 yenes.</p>",
-   "<h4>Aperçu</h4><p>UNDERSON UNDERSON, marque washi, a lancé sous-vêtements, homewear et T-shirts Evangelion.</p><h4>Détails</h4><p>De 2 200 à 24 200 yens, boutique officielle, USAGI ONLINE et boutiques temporaires à Shibuya, Shinjuku, Fukuoka, Nagoya, autocollants dès 17 000 yens.</p>"
+  "images": [
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a20b6cf0abe85dd059fb83b75262da38.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63d8513e95020c0817c6c3991275edb3.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-15b6300b6d77ca5bba4c2b9dfb77f66e.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4a5eb8dd092db1e398ef99700a145090.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8a00192c21de66c01ed39d6394a83f67.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b333d1eb4ca463bbb859993058f2f9aa.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f0d8c541c0ad1267d0c0887e9cbb7645.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8452990e0b8917429270365599c5d9d4.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63b4d2ed560a186b6f73a59fe9e44328.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0a05140b66784e05d18dd0a791df1569.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c2f4210ffd0dbfd0ccb8eca75e56d7f2.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b79106ce85cb3e1b90298fed8112ca76.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6a0c663f3ff60617b39bc6b7681ebc5b.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0bd8aa9d82cebb488178def2d125c930.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0362449e8dec49603eba4ab8c764a995.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c5c21cd0ece6b5d8ff97e72d6ac33d5d.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fba80226c91bf1197f1190fd35ea0013.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cf8ef8b0807b2c0d42f5f1ddda4c16a4.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7acbf4ba95be89d08f00ea9449eb87c8.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1b31f549c9ffcfeb161bfcf7282aced2.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5fb8632a19dfce17328fc2d55255ccd4.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-70b872e5f0acd49971135fdb4f83c78d.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3651584cb2f83c3278ab3e548201dfc1.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0389d9afeb50ce18edb85c4a20c5b87d.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0cdf00e1056d5990097e752c1c0f457a.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f2dfb696caf5948e2ed8b5d90bee7ca7.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5d20943d919fb1e5a80dada59bb08d53.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c824408824b85f1d3b10e775109a358.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e88069677cd9a87626dd3642008d28ae.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-07bf13afd748f51cccd5df1bdb67eee9.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9339f0e7c5af7a17bbf84cc48de0d2e0.webp",
+      "altKey": "gal31"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7f6a326a66e190f65cb248aadc9ecfa4.webp",
+      "altKey": "gal32"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4a8148740da92c4a3957fd6fef8fa1b8.webp",
+      "altKey": "gal33"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-71082c1b856e547c5b8233dd9a96a14e.webp",
+      "altKey": "gal34"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-146d074995e03ecbeb52596150b13882.webp",
+      "altKey": "gal35"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fdea3fca287dd3dca57d2653b831f32d.webp",
+      "altKey": "gal36"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-20fe6fa7dba1104cd15e5687d1029be0.webp",
+      "altKey": "gal37"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6461776b78b63846a2c10e571e25db9d.webp",
+      "altKey": "gal38"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eeba888b1e0c2e5348dab611f7fb0e24.webp",
+      "altKey": "gal39"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d0ee31a126a7d18f4d7f4212e6ac01cf.webp",
+      "altKey": "gal40"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-91e305a1424d4c69ee7819335cbd60aa.webp",
+      "altKey": "gal41"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-91f538799c7d7d918b1dee93b487db72.webp",
+      "altKey": "gal42"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-accea0c2c69f282e5be65cde79b5a9cd.webp",
+      "altKey": "gal43"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-69cbbadc7104fb91ac7b25babf6c77a3.webp",
+      "altKey": "gal44"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c215aebd2c354046973e147b975496d9.webp",
+      "altKey": "gal45"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5b7f0e8eba306c3b799ac4418fa18de6.webp",
+      "altKey": "gal46"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac6191307e98521d4475eac91060e247.webp",
+      "altKey": "gal47"
+    }
   ],
-  "d": [
-   "和紙內衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特別系列，涵蓋內衣、家居服及 T 恤。",
-   "和紙內衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特別系列，涵蓋內衣、家居服同 T 恤。",
-   "和纸内衣品牌 UNDERSON UNDERSON 推出 EVANGELION 特别系列，涵盖内衣、家居服及 T 恤。",
-   "UNDERSON UNDERSON released an Evangelion washi underwear, loungewear and tee line.",
-   "和紙肌着ブランドUNDERSON UNDERSONから、インナー・ルームウェア・Tシャツのエヴァンゲリオンコレクションが登場した。",
-   "와시 속옷 브랜드 UNDERSON UNDERSON에서 속옷·룸웨어·티셔츠 에반게리온 컬렉션이 출시됐다.",
-   "UNDERSON UNDERSON lanzó ropa interior washi, de casa y camisetas Evangelion.",
-   "UNDERSON UNDERSON, marque washi, a lancé sous-vêtements, homewear et T-shirts Evangelion."
-  ],
-  "p1": [
-   "日期／期間：2025-09-19",
-   "日期／期間：2025-09-19",
-   "日期／期间：2025-09-19",
-   "Date / Period: 2025-09-19",
-   "日付・期間：2025-09-19",
-   "날짜·기간：2025-09-19",
-   "Fecha / periodo: 2025-09-19",
-   "Date / période: 2025-09-19"
-  ]
- }
+  "coverage": {
+    "sourceImages": 48,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-18"
 }
