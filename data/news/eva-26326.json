@@ -1,96 +1,177 @@
 {
- "id": "eva-26326",
- "publishedAt": "2026-03-06",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/26326",
-   "label": "EVA INFO JP",
-   "publishedAt": "2026-03-06"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "RADIO EVA 藝術展最終回有樂町 Marui 舉行 RADIO EVA Art Exhibition Final at Yurakucho Marui ついに終幕！「RADIO EVAアート展ファイナル」が有楽町マルイにて3月28日(土)より開催！|cat.news",
- "image": "assets/images/img-0f20df7df3.webp",
- "link": "https://www.eva-info.jp/26326",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2026 年 3 月 6 日",
-   "2026 年 3 月 6 日",
-   "2026 年 3 月 6 日",
-   "6 Mar 2026",
-   "2026年3月6日",
-   "2026년 3월 6일",
-   "6 mar 2026",
-   "6 mars 2026"
+  "id": "eva-26326",
+  "publishedAt": "2026-03-06",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2026-03-28",
+    "end": "2026-04-19"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/26326",
+      "label": "EVA INFO JP",
+      "publishedAt": "2026-03-06"
+    }
   ],
-  "t": [
-   "RADIO EVA 藝術展最終回有樂町 Marui 舉行",
-   "RADIO EVA 藝術展最終回有樂町 Marui 舉行",
-   "RADIO EVA 艺术展最终回有乐町 Marui 举行",
-   "RADIO EVA Art Exhibition Final at Yurakucho Marui",
-   "ついに終幕！「RADIO EVAアート展ファイナル」が有楽町マルイにて3月28日(土)より開催！",
-   "RADIO EVA 아트전 파이널 유라쿠초 마루이 개최",
-   "Exposición de arte RADIO EVA final en Yurakucho Marui",
-   "Exposition d'art RADIO EVA finale à Yurakucho Marui"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "官方服裝品牌 RADIO EVA 畫布藝術展售會迎來最終回，3 月 28 日起在有樂町 Marui 舉行，展出歷來全種類並接受訂購。",
-   "官方服裝品牌 RADIO EVA 畫布藝術展售會迎來最終回，3 月 28 日起喺有樂町 Marui 舉行，展出歷來全種類並接受訂購。",
-   "官方服装品牌 RADIO EVA 画布艺术展售会迎来最终回，3 月 28 日起在有乐町 Marui 举行，展出历来全种类并接受订购。",
-   "Official apparel brand RADIO EVA's canvas art exhibition sale reaches its final at Yurakucho Marui from 28 March, showing all past types with orders taken.",
-   "エヴァンゲリオンの公式アパレルブランドRADIO EVAが展開するキャンバスアートの展示販売会「RADIO EVAアート展」がついにファイナルを迎えます。",
-   "공식 의류 브랜드 RADIO EVA 캔버스 아트 전시 판매회가 파이널을 맞아 3월 28일부터 유라쿠초 마루이에서 역대 전 종류 전시와 주문을 받는다.",
-   "La exposición venta de arte en lienzo RADIO EVA llega a su final en Yurakucho Marui desde el 28 de marzo con todos los tipos.",
-   "L'exposition vente d'art sur toile RADIO EVA atteint sa finale à Yurakucho Marui dès le 28 mars avec tous les types."
+  "search": "RADIO EVA アート展 ファイナル 有樂町マルイ 有樂町丸井 キャンバスアート 帆布畫 平松禎史 コヤマシゲト 米山舞 NERV Tote Bag |cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e99dd4594bf6d4eaae3387dfbcf5a5ce.webp",
+  "link": "https://www.eva-info.jp/26326",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2026 年 3 月 6 日",
+      "2026 年 3 月 6 日",
+      "2026 年 3 月 6 日",
+      "6 Mar 2026",
+      "2026年3月6日",
+      "2026년 3월 6일",
+      "6 mar 2026",
+      "6 mars 2026"
+    ],
+    "t": [
+      "RADIO EVA 藝術展最終回有樂町 Marui 舉行",
+      "RADIO EVA 藝術展最終回有樂町 Marui 舉行",
+      "RADIO EVA 艺术展最终回有乐町 Marui 举行",
+      "RADIO EVA Art Exhibition Final at Yurakucho Marui",
+      "ついに終幕！「RADIO EVAアート展ファイナル」が有楽町マルイにて3月28日(土)より開催！",
+      "RADIO EVA 아트전 파이널 유라쿠초 마루이 개최",
+      "Exposición de arte RADIO EVA final en Yurakucho Marui",
+      "Exposition d'art RADIO EVA finale à Yurakucho Marui"
+    ],
+    "short": [
+      "官方服裝品牌 RADIO EVA 畫布藝術展售會迎來最終回，3 月 28 日起在有樂町 Marui 舉行，展出歷來全種類並接受訂購。",
+      "官方服裝品牌 RADIO EVA 畫布藝術展售會迎來最終回，3 月 28 日起喺有樂町 Marui 舉行，展出歷來全種類並接受訂購。",
+      "官方服装品牌 RADIO EVA 画布艺术展售会迎来最终回，3 月 28 日起在有乐町 Marui 举行，展出历来全种类并接受订购。",
+      "Official apparel brand RADIO EVA's canvas art exhibition sale reaches its final at Yurakucho Marui from 28 March, showing all past types with orders taken.",
+      "エヴァンゲリオンの公式アパレルブランドRADIO EVAが展開するキャンバスアートの展示販売会「RADIO EVAアート展」がついにファイナルを迎えます。",
+      "공식 의류 브랜드 RADIO EVA 캔버스 아트 전시 판매회가 파이널을 맞아 3월 28일부터 유라쿠초 마루이에서 역대 전 종류 전시와 주문을 받는다.",
+      "La exposición venta de arte en lienzo RADIO EVA llega a su final en Yurakucho Marui desde el 28 de marzo con todos los tipos.",
+      "L'exposition vente d'art sur toile RADIO EVA atteint sa finale à Yurakucho Marui dès le 28 mars avec tous les types."
+    ],
+    "full": [
+      "<h4>概要</h4><p>官方服飾品牌 RADIO EVA 的帆布畫展示販售會「RADIO EVA 藝術展」（RADIO EVAアート展）迎來最終章「RADIO EVAアート展ファイナル」。以「融入日常的福音戰士」為主題、邁入第18年的 RADIO EVA，一直將歷來聯乘藝術製成帆布畫，販售於2026年4月19日（星期日）結束；配合結束，有樂町丸井舉行最終展示會，展出歷來全部種類並於會場接受訂購（受注販売）。平松禎史、コヤマシゲト、米山舞等插畫家與動畫師描繪駕駛員日常生活的插畫齊聚，店內亦設 RADIO EVA 服飾、雜貨等 EVA 商品特設區。</p><h4>詳情</h4><p>特典：會場每購買1幅帆布畫，贈「RADIO EVA 藝術展 Final 限定迷你貼紙（60mm×60mm，全5種）」1張，圖案隨機，送完即止；會場消費（含訂製商品）每滿3,000日圓（含稅）贈 RADIO EVA 原創明信片1張，最多10張，圖案隨機，送完即止。會場限定色托特包「RADIO EVA A240 NERV Tote Bag（SAFARI，藝術展限定）」少量販售，附贈徽章（圖案當日揭曉），3,850日圓（含稅）。</p><h4>相關資訊</h4><p>「RADIO EVA 藝術展 Final @ 有樂町丸井」2026年3月28日（星期六）至4月19日（星期日）11:00–19:00，東京都千代田區有樂町2-7-1 有樂町丸井7F活動空間，入場免費，電話03-3212-0101；場內亦販售 EVA 商品與官方書籍。帆布畫訂購條款（訂金、取消、交貨期）原文未列，未確認。會場展出帆布畫亦可於 EVANGELION STORE 網購及 RADIO EVA 網上商店訂購，受理至4月19日23:59：<a href=\"https://www.evastore.jp/shop/c/c4050/\">EVANGELION STORE</a>／<a href=\"https://radio-eva.jp/view/search?search_keyword=Canvas+Art\">RADIO EVA</a>。後續訂購截止記錄：<a href=\"/news/eva-26574/\">RADIO EVA 畫布藝術訂購 4 月 19 日截止</a>。</p>",
+      "<h4>概要</h4><p>官方服飾品牌 RADIO EVA 嘅帆布畫展示販售會「RADIO EVA 藝術展」（RADIO EVAアート展）迎來最終章「RADIO EVAアート展ファイナル」。以「融入日常嘅福音戰士」為主題、邁入第18年嘅 RADIO EVA，一直將歷來聯乘藝術製成帆布畫，販售於2026年4月19日（星期日）結束；配合結束，有樂町丸井舉行最終展示會，展出歷來全部種類並於會場接受訂購（受注販売）。平松禎史、コヤマシゲト、米山舞等插畫家同動畫師描繪駕駛員日常生活嘅插畫齊聚，店內亦設 RADIO EVA 服飾、雜貨等 EVA 商品特設區。</p><h4>詳情</h4><p>特典：會場每購買1幅帆布畫，贈「RADIO EVA 藝術展 Final 限定迷你貼紙（60mm×60mm，全5種）」1張，圖案隨機，送完即止；會場消費（含訂製商品）每滿3,000日圓（含稅）贈 RADIO EVA 原創明信片1張，最多10張，圖案隨機，送完即止。會場限定色托特包「RADIO EVA A240 NERV Tote Bag（SAFARI，藝術展限定）」少量販售，附贈徽章（圖案當日揭曉），3,850日圓（含稅）。</p><h4>相關資訊</h4><p>「RADIO EVA 藝術展 Final @ 有樂町丸井」2026年3月28日（星期六）至4月19日（星期日）11:00–19:00，東京都千代田區有樂町2-7-1 有樂町丸井7F活動空間，入場免費，電話03-3212-0101；場內亦販售 EVA 商品同官方書籍。帆布畫訂購條款（訂金、取消、交貨期）原文未列，未確認。會場展出帆布畫亦可於 EVANGELION STORE 網購及 RADIO EVA 網上商店訂購，受理至4月19日23:59：<a href=\"https://www.evastore.jp/shop/c/c4050/\">EVANGELION STORE</a>／<a href=\"https://radio-eva.jp/view/search?search_keyword=Canvas+Art\">RADIO EVA</a>。後續訂購截止記錄：<a href=\"/news/eva-26574/\">RADIO EVA 畫布藝術訂購 4 月 19 日截止</a>。</p>",
+      "<h4>概要</h4><p>官方服饰品牌 RADIO EVA 的帆布画展示販售会「RADIO EVA 艺术展」（RADIO EVAアート展）迎来最終章「RADIO EVAアート展ファイナル」。以「融入日常的福音戰士」为主题、邁入第18年的 RADIO EVA，一直将历来联乘艺术制成帆布画，販售于2026年4月19日（星期日）结束；配合结束，有乐町丸井举行最終展示会，展出历来全部种类并于会场接受订购（受注販売）。平松禎史、コヤマシゲト、米山舞等插画家与动画师描绘驾驶员日常生活的插画齐聚，店内亦设 RADIO EVA 服饰、杂貨等 EVA 商品特设区。</p><h4>详情</h4><p>特典：会场每购买1幅帆布画，贈「RADIO EVA 艺术展 Final 限定迷你貼紙（60mm×60mm，全5种）」1张，图案随机，送完即止；会场消费（含订制商品）每滿3,000日圆（含税）贈 RADIO EVA 原創明信片1张，最多10张，图案随机，送完即止。会场限定色托特包「RADIO EVA A240 NERV Tote Bag（SAFARI，艺术展限定）」少量販售，附贈徽章（图案当日揭曉），3,850日圆（含税）。</p><h4>相关信息</h4><p>「RADIO EVA 艺术展 Final @ 有乐町丸井」2026年3月28日（星期六）至4月19日（星期日）11:00–19:00，東京都千代田区有乐町2-7-1 有乐町丸井7F活动空间，入场免费，电话03-3212-0101；场内亦販售 EVA 商品与官方书籍。帆布画订购条款（订金、取消、交貨期）原文未列，未確认。会场展出帆布画亦可于 EVANGELION STORE 网购及 RADIO EVA 网上商店订购，受理至4月19日23:59：<a href=\"https://www.evastore.jp/shop/c/c4050/\">EVANGELION STORE</a>／<a href=\"https://radio-eva.jp/view/search?search_keyword=Canvas+Art\">RADIO EVA</a>。后续订购截止记录：<a href=\"/news/eva-26574/\">RADIO EVA 画布艺术订购 4 月 19 日截止</a>。</p>",
+      "<h4>Overview</h4><p>Official apparel brand RADIO EVA's canvas art exhibition sale reached its final, RADIO EVA Art Exhibition Final. RADIO EVA, in its 18th year under the theme of Evangelion in daily life, ended canvas art sales on Sunday 19 April 2026; the final exhibition at Yurakucho Marui showed every past type and took orders. Illustrations of pilots' daily life by Tadashi Hiramatsu, Shigeto Koyama, Mai Yoneyama and others gathered, with a RADIO EVA apparel and goods corner.</p><h4>Details</h4><p>Bonuses: one Final limited mini sticker (60x60mm, five types, random, while stocks last) per canvas bought at the venue; one RADIO EVA original postcard per ¥3,000 tax included spent at the venue including made-to-order items, up to ten, random, while stocks last. Venue-limited tote RADIO EVA A240 NERV Tote Bag (SAFARI) sold in small numbers with a badge, ¥3,850 tax included.</p><h4>Related</h4><p>RADIO EVA Art Exhibition Final at Yurakucho Marui ran Saturday 28 March to Sunday 19 April 2026, 11:00-19:00, 7F event space, Yurakucho Marui, 2-7-1 Yurakucho, Chiyoda, Tokyo; free admission, tel 03-3212-0101; EVA goods and official books also sold. Order terms (deposit, cancellation, delivery) were not stated and are unconfirmed. Canvases could also be ordered via EVANGELION STORE and RADIO EVA online until 23:59 on 19 April. Follow-up: <a href=\"/news/eva-26574/\">canvas art orders closing 19 April</a>.</p>",
+      "<h4>概要</h4><p>RADIO EVAのキャンバスアート展示販売会「RADIO EVAアート展」がファイナルを迎えた。18年目のRADIO EVAのキャンバスアート販売は2026年4月19日（日）終了。有楽町マルイで全種類展示と会場受注販売。平松禎史、コヤマシゲト、米山舞らのパイロットの日常イラストが集結。</p><h4>詳細</h4><p>会場でキャンバス1枚毎に限定ミニステッカー（60mm×60mm、全5種、ランダム）1枚、税込3,000円毎にオリジナルポストカード1枚（最大10枚、ランダム）、いずれもなくなり次第終了。会場限定トート「RADIO EVA A240 NERV Tote Bag（SAFARI）」は缶バッチ付き3,850円（税込）。</p><h4>関連情報</h4><p>2026年3月28日（土）～4月19日（日）11:00～19:00、東京都千代田区有楽町2-7-1 有楽町マルイ7Fイベントスペース、入場無料、電話03-3212-0101。受注条件（入金・取消・納期）は未掲載で未確認。オンライン受注は4月19日23:59まで。後続：<a href=\"/news/eva-26574/\">キャンバスアート受注4月19日終了</a>。</p>",
+      "<h4>개요</h4><p>RADIO EVA 캔버스 아트전 파이널. 역대 전 종류 전시와 주문 접수.</p><h4>상세</h4><p>캔버스 1점마다 한정 미니 스티커, 3,000엔마다 포스트카드, 한정 토트백 3,850엔.</p><h4>관련 정보</h4><p>2026년 3월 28일-4월 19일 11:00-19:00 유라쿠초 마루이 7F, 입장 무료. 온라인 주문 4월 19일 23:59까지.</p>",
+      "<h4>Resumen</h4><p>Exposición final de arte en lienzo RADIO EVA con todos los tipos y pedidos.</p><h4>Detalles</h4><p>Pegatina limitada por lienzo, postal por cada 3.000 yenes, bolso limitado 3.850 yenes.</p><h4>Relacionado</h4><p>28 de marzo-19 de abril de 2026, 11:00-19:00, Yurakucho Marui 7F, entrada gratuita.</p>",
+      "<h4>Aperçu</h4><p>Exposition finale d'art sur toile RADIO EVA avec tous les types et commandes.</p><h4>Détails</h4><p>Sticker limité par toile, carte postale par tranche de 3 000 yens, tote bag limité 3 850 yens.</p><h4>Liens</h4><p>28 mars-19 avril 2026, 11h00-19h00, Yurakucho Marui 7F, entrée gratuite.</p>"
+    ],
+    "d": [
+      "官方服裝品牌 RADIO EVA 畫布藝術展售會迎來最終回，3 月 28 日起在有樂町 Marui 舉行，展出歷來全種類並接受訂購。",
+      "官方服裝品牌 RADIO EVA 畫布藝術展售會迎來最終回，3 月 28 日起喺有樂町 Marui 舉行，展出歷來全種類並接受訂購。",
+      "官方服装品牌 RADIO EVA 画布艺术展售会迎来最终回，3 月 28 日起在有乐町 Marui 举行，展出历来全种类并接受订购。",
+      "Official apparel brand RADIO EVA's canvas art exhibition sale reaches its final at Yurakucho Marui from 28 March, showing all past types with orders taken.",
+      "エヴァンゲリオンの公式アパレルブランドRADIO EVAが展開するキャンバスアートの展示販売会「RADIO EVAアート展」がついにファイナルを迎えます。",
+      "공식 의류 브랜드 RADIO EVA 캔버스 아트 전시 판매회가 파이널을 맞아 3월 28일부터 유라쿠초 마루이에서 역대 전 종류 전시와 주문을 받는다.",
+      "La exposición venta de arte en lienzo RADIO EVA llega a su final en Yurakucho Marui desde el 28 de marzo con todos los tipos.",
+      "L'exposition vente d'art sur toile RADIO EVA atteint sa finale à Yurakucho Marui dès le 28 mars avec tous les types."
+    ],
+    "p1": [
+      "期間：2026-03-28–2026-04-19",
+      "期間：2026-03-28–2026-04-19",
+      "期间：2026-03-28–2026-04-19",
+      "Period: 28 Mar–19 Apr 2026",
+      "期間：2026-03-28～2026-04-19",
+      "기간: 2026-03-28-2026-04-19",
+      "Periodo: 28 mar-19 abr 2026",
+      "Période : 28 mars-19 avr. 2026"
+    ],
+    "p2": [
+      "發布日期：2026-03-06",
+      "發布日期：2026-03-06",
+      "发布日期：2026-03-06",
+      "Published: 2026-03-06",
+      "掲載日：2026-03-06",
+      "게시일：2026-03-06",
+      "Publicado: 2026-03-06",
+      "Publié: 2026-03-06"
+    ],
+    "gal1": [
+      "帆布畫作品一覽",
+      "帆布畫作品一覽",
+      "帆布画作品一覽",
+      "Canvas art works overview",
+      "Canvas art works overviewの画像",
+      "Canvas art works overview 이미지",
+      "Imagen: Canvas art works overview",
+      "Image : Canvas art works overview"
+    ],
+    "gal2": [
+      "帆布畫作品（玫瑰等）",
+      "帆布畫作品（玫瑰等）",
+      "帆布画作品（玫瑰等）",
+      "Canvas art works including roses",
+      "Canvas art works including rosesの画像",
+      "Canvas art works including roses 이미지",
+      "Imagen: Canvas art works including roses",
+      "Image : Canvas art works including roses"
+    ],
+    "gal3": [
+      "帆布畫作品（抽象等）",
+      "帆布畫作品（抽象等）",
+      "帆布画作品（抽象等）",
+      "Canvas art works including abstract pieces",
+      "Canvas art works including abstract piecesの画像",
+      "Canvas art works including abstract pieces 이미지",
+      "Imagen: Canvas art works including abstract pieces",
+      "Image : Canvas art works including abstract pieces"
+    ],
+    "gal4": [
+      "限定迷你貼紙全5種",
+      "限定迷你貼紙全5種",
+      "限定迷你貼紙全5种",
+      "Limited mini stickers, five types",
+      "Limited mini stickers, five typesの画像",
+      "Limited mini stickers, five types 이미지",
+      "Imagen: Limited mini stickers, five types",
+      "Image : Limited mini stickers, five types"
+    ],
+    "gal5": [
+      "藝術展限定 NERV 托特包",
+      "藝術展限定 NERV 托特包",
+      "艺术展限定 NERV 托特包",
+      "Art exhibition limited NERV tote bag",
+      "Art exhibition limited NERV tote bagの画像",
+      "Art exhibition limited NERV tote bag 이미지",
+      "Imagen: Art exhibition limited NERV tote bag",
+      "Image : Art exhibition limited NERV tote bag"
+    ]
+  },
+  "related": [
+    "eva-26574",
+    "collab:e158"
   ],
-  "full": [
-   "<h4>概要</h4><p>官方服飾品牌 RADIO EVA 的帆布畫展示販售會「RADIO EVA 藝術展」迎來最終章。以「融入日常的福音戰士」為主題、邁入第 18 年的官方企劃 RADIO EVA，一直將歷來發表的聯乘藝術製成可輕鬆掛於房間的帆布畫，販售將於 2026 年 4 月 19 日（星期日）結束。</p><p>配合販售結束，有樂町丸井將舉行最終展示會，展出歷來販售的全部種類，並於會場接受訂購。</p><h4>詳情</h4><p>平松禎史、コヤマシゲト、米山舞等著名插畫家與動畫師筆下、捕捉劇中未見的駕駛員日常生活的插畫將齊聚一堂；店內亦設 RADIO EVA 服飾、雜貨等 EVA 商品特設區。會場每購買 1 幅帆布畫，即贈「RADIO EVA 藝術展 Final 限定迷你貼紙（60mm×60mm，全 5 種）」1 張（圖案隨機，送完即止）；會場消費（含訂製商品）每滿 3,000 日圓（含稅）贈 RADIO EVA 原創明信片 1 張，最多 10 張（圖案隨機，送完即止）。</p><p>另有會場限定色托特包「RADIO EVA A240 NERV Tote Bag（SAFARI，藝術展限定）」少量販售，附贈徽章，售價 3,850 日圓（含稅）。</p><h4>相關資訊</h4><p>「RADIO EVA 藝術展 Final @ 有樂町丸井」於 2026 年 3 月 28 日（星期六）至 4 月 19 日（星期日）11:00–19:00 在東京都千代田區有樂町 2-7-1 有樂町丸井 7F 活動空間舉行，入場免費，電話 03-3212-0101；場內亦販售 EVA 商品與官方書籍。會場展出的帆布畫亦可於 EVANGELION STORE 網購及 RADIO EVA 網上商店訂購，受理至 4 月 19 日 23:59。</p>",
-   "<h4>概要</h4><p>官方服飾品牌 RADIO EVA 嘅帆布畫展示販售會「RADIO EVA 藝術展」迎來最終章。以「融入日常嘅福音戰士」為主題、邁入第 18 年嘅官方企劃 RADIO EVA，一直將歷來發表嘅聯乘藝術製成可輕鬆掛喺房間嘅帆布畫，販售會喺 2026 年 4 月 19 日（星期日）結束。</p><p>配合販售結束，有樂町丸井會舉行最終展示會，展出歷來販售嘅全部種類，並喺會場接受訂購。</p><h4>詳情</h4><p>平松禎史、コヤマシゲト、米山舞等著名插畫家同動畫師筆下、捕捉劇中未見嘅駕駛員日常生活嘅插畫會齊聚一堂；店內亦設 RADIO EVA 服飾、雜貨等 EVA 商品特設區。會場每購買 1 幅帆布畫，即贈「RADIO EVA 藝術展 Final 限定迷你貼紙（60mm×60mm，全 5 種）」1 張（圖案隨機，送完即止）；會場消費（含訂製商品）每滿 3,000 日圓（含稅）贈 RADIO EVA 原創明信片 1 張，最多 10 張（圖案隨機，送完即止）。</p><p>另有會場限定色托特包「RADIO EVA A240 NERV Tote Bag（SAFARI，藝術展限定）」少量販售，附贈徽章，售價 3,850 日圓（含稅）。</p><h4>相關資訊</h4><p>「RADIO EVA 藝術展 Final @ 有樂町丸井」喺 2026 年 3 月 28 日（星期六）至 4 月 19 日（星期日）11:00–19:00 喺東京都千代田區有樂町 2-7-1 有樂町丸井 7F 活動空間舉行，入場免費，電話 03-3212-0101；場內亦販售 EVA 商品同官方書籍。會場展出嘅帆布畫亦可喺 EVANGELION STORE 網購同 RADIO EVA 網上商店訂購，受理至 4 月 19 日 23:59。</p>",
-   "<h4>概要</h4><p>官方服饰品牌 RADIO EVA 的帆布画展示贩售会“RADIO EVA 艺术展”迎来最终章。以“融入日常的福音战士”为主题、迈入第 18 年的官方企划 RADIO EVA，一直将历来发表的联乘艺术制成可轻松挂于房间的帆布画，贩售将于 2026 年 4 月 19 日（星期日）结束。</p><p>配合贩售结束，有乐町丸井将举行最终展示会，展出历来贩售的全部种类，并于会场接受订购。</p><h4>详情</h4><p>平松祯史、コヤマシゲト、米山舞等著名插画家与动画师笔下、捕捉剧中未见的驾驶员日常生活的插画将齐聚一堂；店内亦设 RADIO EVA 服饰、杂货等 EVA 商品特设区。会场每购买 1 幅帆布画，即赠“RADIO EVA 艺术展 Final 限定迷你贴纸（60mm×60mm，全 5 种）”1 张（图案随机，送完即止）；会场消费（含订制商品）每满 3,000 日元（含税）赠 RADIO EVA 原创明信片 1 张，最多 10 张（图案随机，送完即止）。</p><p>另有会场限定色托特包“RADIO EVA A240 NERV Tote Bag（SAFARI，艺术展限定）”少量贩售，附赠徽章，售价 3,850 日元（含税）。</p><h4>相关信息</h4><p>“RADIO EVA 艺术展 Final @ 有乐町丸井”于 2026 年 3 月 28 日（星期六）至 4 月 19 日（星期日）11:00–19:00 在东京都千代田区有乐町 2-7-1 有乐町丸井 7F 活动空间举行，入场免费，电话 03-3212-0101；场内亦贩售 EVA 商品与官方书籍。会场展出的帆布画亦可于 EVANGELION STORE 网购及 RADIO EVA 网上商店订购，受理至 4 月 19 日 23:59。</p>",
-   "<h4>Overview</h4><p>The canvas art exhibition and sale “RADIO EVA Art Exhibition” by official apparel brand RADIO EVA reaches its final. RADIO EVA, the official project now in its 18th year under the theme of Evangelion blending into daily life, has turned its past collaboration art into canvas art that can be hung easily in a room, and sales end on Sunday 19 April 2026.</p><p>To mark the end of sales, a final exhibition is held at Yurakucho Marui, showing every type sold so far with orders taken at the venue. Illustrations by noted illustrators and animators including Tadashi Hiramatsu, Shigeto Koyama and Mai Yoneyama, capturing the pilots' daily lives not seen in the work, are gathered together; the store also has a special corner for RADIO EVA apparel, sundries and other Eva goods.</p><h4>Details</h4><p>For each canvas art bought at the venue, one “RADIO EVA Art Exhibition Final limited mini sticker (60 mm × 60 mm, five types)” is given (random design, while stocks last); for every ¥3,000 including tax spent at the venue, including made-to-order items, one RADIO EVA original postcard is given, up to ten (random design, while stocks last).A venue-limited colour tote bag, “RADIO EVA A240 NERV Tote Bag (SAFARI, Art Exhibition LIMITED)”, is also sold in small numbers with a gift badge, for ¥3,850 including tax.</p><p>“RADIO EVA Art Exhibition Final @ Yurakucho Marui” runs from Saturday 28 March to Sunday 19 April 2026, 11:00–19:00, in the 7F event space of Yurakucho Marui, 2-7-1 Yurakucho, Chiyoda-ku, Tokyo, with free admission, tel.</p><h4>Related information</h4><p>03-3212-0101;Eva goods and official books are also sold there.</p><p>Canvas art exhibited at the venue can also be ordered via EVANGELION STORE mail order and the RADIO EVA online store until 23:59 on 19 April.</p>",
-   "<h4>概要</h4><p>公式アパレルブランドRADIO EVAが展開するキャンバスアートの展示販売会「RADIO EVAアート展」がついにファイナルを迎えます。「日常に溶け込むエヴァンゲリオン」をテーマに立ち上げから18年を迎える公式プロジェクトRADIO EVAは、これまで発表してきたコラボアートを気軽に部屋に飾れるキャンバスアートとして展開してきましたが、2026年4月19日（日）に販売終了します。</p><p>販売終了にあわせ、有楽町マルイで最終展示会が開催され、これまで販売されてきた全種類を展示し、会場にて受注販売します。平松禎史氏、コヤマシゲト氏、米山舞氏をはじめ名だたるイラストレーター・アニメーターが描いた、劇中では見せないパイロットの日常生活を切り取ったイラストが集結します。</p><h4>詳細</h4><p>店内にはRADIO EVAのアパレルや雑貨をはじめとしたエヴァグッズの特設コーナーも展開されます。会場でキャンバスアート1枚購入ごとに「RADIO EVAアート展ファイナル限定ミニステッカー（60mm×60mm、全5種）」を1枚プレゼント（絵柄はランダム、なくなり次第終了）。</p><p>会場で受注生産品も含め購入額税込3,000円ごとにRADIO EVAオリジナルポストカード1枚をプレゼントします（最大10枚、絵柄はランダム、なくなり次第終了）。会場限定カラーのトートバッグ「RADIO EVA A240 NERV Tote Bag（SAFARI、Art Exhibition LIMITED）」も若干数販売され、プレゼントバッジ付きで価格は3,850円（税込）です。</p><h4>関連情報</h4><p>「RADIO EVAアート展Final@有楽町マルイ」は2026年3月28日（土）～4月19日（日）11:00～19:00、東京都千代田区有楽町2-7-1、有楽町マルイ7Fイベントスペースで開催され、入場無料、電話03-3212-0101です。エヴァグッズや公式書籍も販売されます。</p><p>会場展示のキャンバスアートはEVANGELION STORE通販およびRADIO EVAオンラインストアでも注文でき、受付終了は4月19日23:59です。</p>",
-   "<h4>개요</h4><p>공식 어패럴 브랜드 RADIO EVA의 캔버스 아트 전시 판매회 'RADIO EVA 아트전'이 마침내 파이널을 맞습니다.'일상에 녹아드는 에반게리온'을 테마로 시작 18년째인 공식 프로젝트 RADIO EVA는 그동안 발표한 컬래버 아트를 부담 없이 방에 장식할 수 있는 캔버스 아트로 전개해 왔으나, 2026년 4월 19일(일)에 판매를 종료합니다.</p><p>판매 종료에 맞춰 유라쿠초 마루이에서 최종 전시회가 열려 그동안 판매된 전 종류를 전시하고 현장에서 주문 판매합니다.히라마츠 타다시, 코야마 시게토, 요네야마 마이를 비롯한 유명 일러스트레이터·애니메이터가 그린, 극중에서는 볼 수 없는 파일럿의 일상생활을 담은 일러스트가 모입니다.</p><h4>상세</h4><p>매장에는 RADIO EVA 어패럴과 잡화를 비롯한 에바 상품 특설 코너도 마련됩니다.현장에서 캔버스 아트 1점 구매마다 'RADIO EVA 아트전 파이널 한정 미니 스티커(60mm×60mm, 총 5종)' 1장을 증정하고(디자인 랜덤, 소진 시 종료), 현장에서 주문 제작품 포함 세금 포함 3,000엔 구매마다 RADIO EVA 오리지널 엽서 1장을 최대 10장까지 증정합니다(디자인 랜덤, 소진 시 종료).</p><p>현장 한정 컬러 토트백 'RADIO EVA A240 NERV Tote Bag(SAFARI, Art Exhibition LIMITED)'도 소량 판매되며 선물 배지가 붙어 가격은 3,850엔(세금 포함)입니다.</p><h4>관련 정보</h4><p>'RADIO EVA 아트전 Final @ 유라쿠초 마루이'는 2026년 3월 28일(토)~4월 19일(일) 11:00~19:00, 도쿄도 치요다구 유라쿠초 2-7-1 유라쿠초 마루이 7F 이벤트 스페이스에서 열리며 입장 무료, 전화 03-3212-0101입니다.에바 상품과 공식 서적도 판매됩니다.</p><p>현장 전시 캔버스 아트는 EVANGELION STORE 통신판매와 RADIO EVA 온라인 스토어에서도 주문할 수 있으며 접수 종료는 4월 19일 23:59입니다.</p>",
-   "<h4>Resumen</h4><p>La exposición y venta de arte en lienzo «RADIO EVA Art Exhibition» de la marca oficial de ropa RADIO EVA llega a su final. RADIO EVA, el proyecto oficial que cumple 18 años con el tema de Evangelion integrado en la vida diaria, ha convertido su arte de colaboración anterior en lienzos fáciles de colgar en una habitación, y las ventas terminan el domingo 19 de abril de 2026.</p><p>Para marcar el fin de las ventas se celebra una exposición final en Yurakucho Marui, con todos los tipos vendidos hasta ahora y pedidos en el recinto.</p><h4>Detalles</h4><p>Se reúnen ilustraciones de destacados ilustradores y animadores como Tadashi Hiramatsu, Shigeto Koyama y Mai Yoneyama, que captan la vida diaria de los pilotos no vista en la obra; la tienda también tiene un rincón especial de ropa RADIO EVA, artículos varios y otros productos Eva. Por cada lienzo comprado en el recinto se regala una «pegatina mini limitada RADIO EVA Art Exhibition Final (60 mm × 60 mm, cinco tipos)» (diseño aleatorio, hasta agotar existencias); por cada 3.000 yenes con impuestos gastados en el recinto, incluidos artículos bajo pedido, se regala una postal original RADIO EVA, hasta diez (diseño aleatorio, hasta agotar existencias).</p><p>También se vende en pequeñas cantidades un bolso tote de color limitado del recinto, «RADIO EVA A240 NERV Tote Bag (SAFARI, Art Exhibition LIMITED)», con chapa de regalo, por 3.850 yenes con impuestos.</p><h4>Información relacionada</h4><p>«RADIO EVA Art Exhibition Final @ Yurakucho Marui» se celebra del sábado 28 de marzo al domingo 19 de abril de 2026, de 11:00 a 19:00, en el espacio de eventos de la 7.ª planta de Yurakucho Marui, 2-7-1 Yurakucho, Chiyoda-ku, Tokio, con entrada gratuita, tel.03-3212-0101; también se venden productos Eva y libros oficiales.</p><p>Los lienzos expuestos pueden pedirse también por correo en EVANGELION STORE y en la tienda en línea RADIO EVA hasta las 23:59 del 19 de abril.</p>",
-   "<h4>Aperçu</h4><p>L'exposition-vente d'art sur toile « RADIO EVA Art Exhibition » de la marque officielle de vêtements RADIO EVA arrive à son final. RADIO EVA, le projet officiel qui fête ses 18 ans sur le thème d'Evangelion fondu dans la vie quotidienne, a transformé ses arts de collaboration passés en toiles faciles à accrocher dans une pièce, et les ventes se terminent le dimanche 19 avril 2026.</p><p>Pour marquer la fin des ventes, une exposition finale a lieu à Yurakucho Marui, montrant tous les types vendus jusqu'ici avec commandes sur place.</p><h4>Détails</h4><p>Des illustrations d'illustrateurs et animateurs renommés dont Tadashi Hiramatsu, Shigeto Koyama et Mai Yoneyama, captant la vie quotidienne des pilotes invisible dans l'œuvre, sont réunies ; le magasin a aussi un coin spécial pour les vêtements RADIO EVA, articles divers et autres produits Eva. Pour chaque toile achetée sur place, un « mini-autocollant limité RADIO EVA Art Exhibition Final (60 mm × 60 mm, cinq types) » est offert (motif aléatoire, jusqu'à épuisement) ; pour chaque tranche de 3 000 yens taxes comprises dépensée sur place, articles sur commande inclus, une carte postale originale RADIO EVA est offerte, jusqu'à dix (motif aléatoire, jusqu'à épuisement).</p><p>Un tote bag couleur limitée au lieu, « RADIO EVA A240 NERV Tote Bag (SAFARI, Art Exhibition LIMITED) », est aussi vendu en petit nombre avec un badge cadeau, pour 3 850 yens taxes comprises.</p><h4>Informations liées</h4><p>« RADIO EVA Art Exhibition Final @ Yurakucho Marui » a lieu du samedi 28 mars au dimanche 19 avril 2026, de 11 h à 19 h, dans l'espace événementiel du 7e étage de Yurakucho Marui, 2-7-1 Yurakucho, Chiyoda-ku, Tokyo, entrée gratuite, tél.03-3212-0101 ; des produits Eva et livres officiels y sont aussi vendus.</p><p>Les toiles exposées peuvent aussi être commandées via la vente par correspondance EVANGELION STORE et la boutique en ligne RADIO EVA jusqu'au 19 avril à 23 h 59.</p>"
+  "images": [
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6d25e7e31ef5b5115869b4552961caea.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5309e8cd619c6e4d2590c4372f6f8697.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1215efc59937b8fc39245dd8a19ae312.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-72a65b7d34082400c86e75b2c04e5c56.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0695e0f492f4f390863b82018a808adc.webp",
+      "altKey": "gal5"
+    }
   ],
-  "d": [
-   "官方服裝品牌 RADIO EVA 畫布藝術展售會迎來最終回，3 月 28 日起在有樂町 Marui 舉行，展出歷來全種類並接受訂購。",
-   "官方服裝品牌 RADIO EVA 畫布藝術展售會迎來最終回，3 月 28 日起喺有樂町 Marui 舉行，展出歷來全種類並接受訂購。",
-   "官方服装品牌 RADIO EVA 画布艺术展售会迎来最终回，3 月 28 日起在有乐町 Marui 举行，展出历来全种类并接受订购。",
-   "Official apparel brand RADIO EVA's canvas art exhibition sale reaches its final at Yurakucho Marui from 28 March, showing all past types with orders taken.",
-   "エヴァンゲリオンの公式アパレルブランドRADIO EVAが展開するキャンバスアートの展示販売会「RADIO EVAアート展」がついにファイナルを迎えます。",
-   "공식 의류 브랜드 RADIO EVA 캔버스 아트 전시 판매회가 파이널을 맞아 3월 28일부터 유라쿠초 마루이에서 역대 전 종류 전시와 주문을 받는다.",
-   "La exposición venta de arte en lienzo RADIO EVA llega a su final en Yurakucho Marui desde el 28 de marzo con todos los tipos.",
-   "L'exposition vente d'art sur toile RADIO EVA atteint sa finale à Yurakucho Marui dès le 28 mars avec tous les types."
-  ],
-  "p1": [
-   "價格：¥3,000–¥3,850",
-   "價格：¥3,000–¥3,850",
-   "价格：¥3,000–¥3,850",
-   "Price: ¥3,000–¥3,850",
-   "価格：¥3,000–¥3,850",
-   "가격：¥3,000–¥3,850",
-   "Precio: ¥3,000–¥3,850",
-   "Prix: ¥3,000–¥3,850"
-  ],
-  "p2": [
-   "發布日期：2026-03-06",
-   "發布日期：2026-03-06",
-   "发布日期：2026-03-06",
-   "Published: 2026-03-06",
-   "掲載日：2026-03-06",
-   "게시일：2026-03-06",
-   "Publicado: 2026-03-06",
-   "Publié: 2026-03-06"
-  ]
- },
- "related": [
-  "eva-26574"
- ]
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-18"
 }
