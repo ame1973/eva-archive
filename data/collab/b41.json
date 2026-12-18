@@ -1,103 +1,356 @@
 {
- "id": "b41",
- "category": "brands",
- "order": 171,
- "regions": [
-  "cn"
- ],
- "search": "EVA KAKALOK 磁吸毛絨 2026 |cat.collab",
- "searchIdx": 1219,
- "unconfirmed": false,
- "titleFallback": "EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售",
- "images": [
-  {
-   "src": "/assets/images/img-37daff62d0.webp",
-   "alt": "EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售 — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://weibo.com/3173412402/QzZ9G1v1v",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-12-06"
-  },
-  {
-   "href": "https://weibo.com/3173412402/QyCct7ssH",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-12-06"
-  },
-  {
-   "href": "https://weibo.com/3173412402/Qp2hbo0i4",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-18"
-  },
-  {
-   "href": "https://weibo.com/3173412402/QnFqImTmE",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-27"
-  },
-  {
-   "href": "https://weibo.com/3173412402/Qh83nnAuB",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-04-09"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售",
-   "EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售",
-   "EVA × KAKALOK 磁吸毛绒 fitcheck 系列开售",
-   "EVA × KAKALOK magnetic plush fitcheck series on sale",
-   "EVA×KAKALOK磁石ぬいぐるみfitcheckシリーズ発売",
-   "EVA×KAKALOK 자석 인형 fitcheck 시리즈 발매",
-   "Peluches magnéticos EVA × KAKALOK fitcheck",
-   "Peluches magnétiques EVA × KAKALOK fitcheck"
+  "id": "b41",
+  "category": "brands",
+  "order": 171,
+  "regions": [
+    "cn"
   ],
-  "o": [
-   "KAKALOK",
-   "KAKALOK",
-   "KAKALOK",
-   "KAKALOK",
-   "KAKALOK",
-   "KAKALOK",
-   "KAKALOK",
-   "KAKALOK"
+  "search": "EVA KAKALOK 磁吸毛絨 2026 fitcheck 咔咔毛絨 咔咔扣 咔咔盤 上海 靜安大悅城 快閃 轉運牌 第一彈 第二彈|cat.collab",
+  "searchIdx": 1219,
+  "unconfirmed": false,
+  "titleFallback": "EVA × KAKALOK 磁吸毛絨 fitcheck 系列：第一彈、上海快閃與第二彈（2025–2026）",
+  "images": [
+    {
+      "src": "/assets/images/img-37daff62d0.webp",
+      "alt": "EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售 — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c8f3837c750cb4269df9eee7d1e52895.webp",
+      "alt": "fitcheck 聯動公布主視覺（剪影）",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0815a62abb97d17e7241e0878384ef68.webp",
+      "alt": "明日香與零款配咔咔盤、咔咔扣",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-43fc4d7807c029c0e3d133a0f592b4ce.webp",
+      "alt": "明日香與零款洞洞板陳列",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b3e552b2d6e85476ba81ccb3cf89b0b4.webp",
+      "alt": "明日香與零款磁吸手機示意",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cda1c7f13c2b2f7622fecf2d8ea83f43.webp",
+      "alt": "快閃特典轉運牌與58cm徽章圖",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b78fffbff66efb091a7881cf815485d0.webp",
+      "alt": "新年快閃線下首發主圖",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-16efda4f95ee8d6c41875545a23c1e7f.webp",
+      "alt": "新年快閃線下首發實拍圖",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3388cdac7569fc0ed4402dcabb90c425.webp",
+      "alt": "零、明日香、真理款街景實拍",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cfc44152578bc7868ba644891d41888c.webp",
+      "alt": "薰、真嗣、PENPEN款街景實拍",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f566e5218ee78bbbe6dbde71c7a4912c.webp",
+      "alt": "真嗣款磁吸手機背面",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-12fc5beffef94c63ce519e712a51d0c2.webp",
+      "alt": "真嗣款作手機支架手持示意",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-57285d1f517a0ff3d9f3ad5e5f0101ef.webp",
+      "alt": "全6款掛袋穿搭示意",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7b2290080aa9f6850906bb90c0eeb13f.webp",
+      "alt": "全6款洞洞板陳列",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-812910042ea292a73dd3ce6a99098cb9.webp",
+      "alt": "全6款街景陳列實拍",
+      "altKey": "gal14",
+      "strip": 1
+    }
   ],
-  "s": [
-   "EVA × KAKALOK 磁吸毛絨 2026 年 4 月 9 日開售；fitcheck 系列咔咔毛絨第二彈 3 月 31 日預告，休閒造型 6 款，4 月發售。售價未確認。",
-   "EVA × KAKALOK 磁吸毛絨 2026 年 4 月 9 日開售；fitcheck 系列咔咔毛絨第二彈 3 月 31 日預告，休閒造型 6 款，4 月發售。售價未確認。",
-   "EVA × KAKALOK 磁吸毛绒 2026 年 4 月 9 日开售；fitcheck 系列咔咔毛绒第二弹 3 月 31 日预告，休闲造型 6 款，4 月发售。售价未确认。",
-   "EVA × KAKALOK magnetic plush went on sale 9 Apr 2026; the fitcheck second wave was teased 31 March with six casual-look designs for April. Price unconfirmed.",
-   "EVA×KAKALOK磁石ぬいぐるみが2026年4月9日に発売。fitcheck第2弾は3月31日に予告され、カジュアル姿6種が4月発売。価格は未確認。",
-   "EVA×KAKALOK 자석 인형이 2026년 4월 9일 발매됐다. fitcheck 2탄은 3월 31일 예고돼 캐주얼 모습 6종이 4월 발매. 가격 미확인.",
-   "Peluches magnéticos EVA × KAKALOK desde el 9 abr 2026; segunda oleada fitcheck anunciada el 31 mar, seis diseños casuales. Precio sin confirmar.",
-   "Peluches magnétiques EVA × KAKALOK dès le 9 avr. 2026 ; deuxième vague fitcheck annoncée le 31 mars, six modèles décontractés. Prix non confirmé."
+  "sources": [
+    {
+      "href": "https://weibo.com/3173412402/QzZ9G1v1v",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-12-06"
+    },
+    {
+      "href": "https://weibo.com/3173412402/QyCct7ssH",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-12-06"
+    },
+    {
+      "href": "https://weibo.com/3173412402/Qp2hbo0i4",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-18"
+    },
+    {
+      "href": "https://weibo.com/3173412402/QnFqImTmE",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-27"
+    },
+    {
+      "href": "https://weibo.com/3173412402/Qh83nnAuB",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-04-09"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5240825375621825",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-12-06"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5256408045456040",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-18"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5259669535720992",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-27"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5282499971777707",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-03-31"
+    }
   ],
-  "p": [
-   "<h4>聯動概要</h4><p>EVA × KAKALOK 磁吸毛絨 2026 年 4 月 9 日開售；fitcheck 系列咔咔毛絨第二彈 3 月 31 日預告，休閒造型 6 款，4 月發售。售價未確認。</p><h4>內容與展開</h4><p>款式為明日香、零、真理、真嗣、薰與 PENPEN；順時針旋轉鎖定、逆時針解鎖，另有咔咔盤單售，搭配可作手機支架。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>中國資訊</h4><p>中國資訊補充：fitcheck 系列咔咔毛絨明日香款與零款 2026 年 1 月先行，1 月 18 日公布新品、1 月 27 日發售倒計時，線下首發於 KAKALOK 新年快閃，上海靜安大悅城南座 3F 玻璃窗旁，1 月 30 日至 3 月 1 日；不同套組分別搭載咔咔盤與咔咔扣，可變手機支架與包掛。快閃特典：購買該 IP 任意咔咔扣／咔咔盤聯名商品獲咔咔轉運牌一張，1% 機率獲 58cm 超大吧唧隨機一款，共 400 張、贈完即止。微博原文：https://weibo.com/3173412402/Qp2hbo0i4 ；https://weibo.com/3173412402/QnFqImTmE</p><h4>中國資訊</h4><p>中國官方微博先行公布：EVA × KAKALOK 聯動 2025 年 12 月 6 日公開，系列產品隨心替換自由搭配，手機支架、磁吸毛絨與創意配飾 fitcheck 即將上線。微博原文：https://weibo.com/3173412402/Qh83nnAuB</p>",
-   "<h4>聯動概要</h4><p>EVA × KAKALOK 磁吸毛絨 2026 年 4 月 9 日開售；fitcheck 系列咔咔毛絨第二彈 3 月 31 日預告，休閒造型 6 款，4 月發售。售價未確認。</p><h4>內容與展開</h4><p>款式為明日香、零、真理、真嗣、薰與 PENPEN；順時針旋轉鎖定、逆時針解鎖，另有咔咔盤單售，搭配可作手機支架。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>中國資訊</h4><p>中國資訊補充：fitcheck 系列咔咔毛絨明日香款與零款 2026 年 1 月先行，1 月 18 日公布新品、1 月 27 日發售倒計時，線下首發於 KAKALOK 新年快閃，上海靜安大悅城南座 3F 玻璃窗旁，1 月 30 日至 3 月 1 日；不同套組分別搭載咔咔盤與咔咔扣，可變手機支架與包掛。快閃特典：購買該 IP 任意咔咔扣／咔咔盤聯名商品獲咔咔轉運牌一張，1% 機率獲 58cm 超大吧唧隨機一款，共 400 張、贈完即止。微博原文：https://weibo.com/3173412402/Qp2hbo0i4 ；https://weibo.com/3173412402/QnFqImTmE</p><h4>中國資訊</h4><p>中國官方微博先行公布：EVA × KAKALOK 聯動 2025 年 12 月 6 日公開，系列產品隨心替換自由搭配，手機支架、磁吸毛絨與創意配飾 fitcheck 即將上線。微博原文：https://weibo.com/3173412402/Qh83nnAuB</p>",
-   "<h4>联动概要</h4><p>EVA × KAKALOK 磁吸毛绒 2026 年 4 月 9 日开售；fitcheck 系列咔咔毛绒第二弹 3 月 31 日预告，休闲造型 6 款，4 月发售。售价未确认。</p><h4>内容与展开</h4><p>款式为明日香、零、真理、真嗣、薰与 PENPEN；顺时针旋转锁定、逆时针解锁，另有咔咔盘单售，搭配可作手机支架。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>中国信息</h4><p>中国信息补充：fitcheck 系列咔咔毛绒明日香款与零款 2026 年 1 月先行，1 月 18 日公布新品、1 月 27 日发售倒计时，线下首发于 KAKALOK 新年快闪，上海静安大悦城南座 3F 玻璃窗旁，1 月 30 日至 3 月 1 日；不同套组分别搭载咔咔盘与咔咔扣，可变手机支架与包挂。快闪特典：购买该 IP 任意咔咔扣／咔咔盘联名商品获咔咔转运牌一张，1% 概率获 58cm 超大吧唧随机一款，共 400 张、赠完即止。微博原文：https://weibo.com/3173412402/Qp2hbo0i4 ；https://weibo.com/3173412402/QnFqImTmE</p><h4>中国信息</h4><p>中国官方微博先行公布：EVA × KAKALOK 联动 2025 年 12 月 6 日公开，系列产品随心替换自由搭配，手机支架、磁吸毛绒与创意配饰 fitcheck 即将上线。微博原文：https://weibo.com/3173412402/Qh83nnAuB</p>",
-   "<h4>Overview</h4><p>EVA × KAKALOK magnetic plush went on sale 9 Apr 2026; the fitcheck second wave was teased 31 March with six casual-look designs for April. Price unconfirmed.</p><h4>Content</h4><p>Designs: Asuka, Rei, Mari, Shinji, Kaworu and Pen Pen; twist clockwise to lock and anticlockwise to release, with a separate disc that doubles as a phone stand.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>China update</h4><p>China update: fitcheck Asuka and Rei plush came first in January 2026, announced 18 January with a countdown 27 January, debuting offline at the KAKALOK New Year pop-up by the glass wall, Jing’an Joy City South Building 3F, Shanghai, 30 Jan–1 Mar; sets carried disc or clasp for phone-stand and bag-charm use. Bonus: a lucky charm card with any collaboration clasp/disc purchase, 1% chance of a random 58cm giant badge, 400 cards while stocks lasted. Weibo: https://weibo.com/3173412402/Qp2hbo0i4 ; https://weibo.com/3173412402/QnFqImTmE</p><h4>China update</h4><p>China update: EVA × KAKALOK collaboration was revealed 6 Dec 2025, interchangeable series with phone stands, magnetic plush and creative accessories for fitcheck coming soon. Weibo: https://weibo.com/3173412402/Qh83nnAuB</p>",
-   "<h4>概要</h4><p>EVA×KAKALOK磁石ぬいぐるみが2026年4月9日に発売。fitcheck第2弾は3月31日に予告され、カジュアル姿6種が4月発売。価格は未確認。</p><h4>内容と展開</h4><p>アスカ、レイ、マリ、シンジ、カヲル、ペンペンの6種。時計回りでロック、反時計回りで解除。別売りディスクでスマホスタンドにもなる。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>中国情報</h4><p>中国情報：fitcheckアスカ・レイぬいぐるみが2026年1月に先行し、1月18日発表、27日カウントダウン、KAKALOK新年ポップアップ（上海静安大悦城南座3Fガラス壁そば、1月30日〜3月1日）でオフライン初登場。ディスク／クラスプでスマホスタンドとバッグチャームに。特典は対象購入で開運カード1枚、1%で58cm巨大バッジ、全400枚。微博：https://weibo.com/3173412402/Qp2hbo0i4 ；https://weibo.com/3173412402/QnFqImTmE</p><h4>中国情報</h4><p>中国情報：EVA×KAKALOKコラボが2025年12月6日に公開され、交換可能なスマホスタンド、磁石ぬいぐるみ、アクセサリーfitcheckが近日登場。微博：https://weibo.com/3173412402/Qh83nnAuB</p>",
-   "<h4>개요</h4><p>EVA×KAKALOK 자석 인형이 2026년 4월 9일 발매됐다. fitcheck 2탄은 3월 31일 예고돼 캐주얼 모습 6종이 4월 발매. 가격 미확인.</p><h4>내용과 전개</h4><p>아스카, 레이, 마리, 신지, 카오루, 펜펜 6종. 시계 방향 잠금, 반시계 방향 해제. 별매 디스크로 휴대폰 거치대도 된다.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>중국 정보</h4><p>중국 정보: fitcheck 아스카·레이 인형이 2026년 1월 선행돼 1월 18일 발표, 27일 카운트다운, KAKALOK 신년 팝업(상하이 징안 대열성 남좌 3F 유리벽 옆, 1월 30일~3월 1일)에서 오프라인 첫 등장. 디스크/클래스프로 휴대폰 거치대와 가방 참 가능. 특전은 대상 구매 시 행운 카드 1장, 1% 확률 58cm 대형 배지, 총 400장. 웨이보: https://weibo.com/3173412402/Qp2hbo0i4 ; https://weibo.com/3173412402/QnFqImTmE</p><h4>중국 정보</h4><p>중국 정보: EVA×KAKALOK 콜라보가 2025년 12월 6일 공개돼 교체 가능한 휴대폰 거치대, 자석 인형, 액세서리 fitcheck 출시 예정. 웨이보: https://weibo.com/3173412402/Qh83nnAuB</p>",
-   "<h4>Resumen</h4><p>Peluches magnéticos EVA × KAKALOK desde el 9 abr 2026; segunda oleada fitcheck anunciada el 31 mar, seis diseños casuales. Precio sin confirmar.</p><h4>Contenido</h4><p>Asuka, Rei, Mari, Shinji, Kaworu y Pen Pen; giro horario para bloquear, disco aparte como soporte de móvil.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>Actualización China</h4><p>China: peluches fitcheck Asuka y Rei en enero 2026, debut en pop-up KAKALOK de Shanghái 30 ene–1 mar, con disco/cierre para soporte y colgante; tarjeta de la suerte de regalo, 400 unidades. Weibo: https://weibo.com/3173412402/Qp2hbo0i4 ; https://weibo.com/3173412402/QnFqImTmE</p><h4>Actualización China</h4><p>China: colaboración EVA × KAKALOK revelada el 6 dic 2025, soportes, peluches magnéticos y accesorios. Weibo: https://weibo.com/3173412402/Qh83nnAuB</p>",
-   "<h4>Aperçu</h4><p>Peluches magnétiques EVA × KAKALOK dès le 9 avr. 2026 ; deuxième vague fitcheck annoncée le 31 mars, six modèles décontractés. Prix non confirmé.</p><h4>Contenu</h4><p>Asuka, Rei, Mari, Shinji, Kaworu et Pen Pen ; rotation horaire pour verrouiller, disque séparé support de téléphone.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>Infos Chine</h4><p>Chine : peluches fitcheck Asuka et Rei en janv. 2026, début au pop-up KAKALOK de Shanghai 30 janv.–1er mars, disque/fermoir support et charm ; carte porte-bonheur offerte, 400 exemplaires. Weibo : https://weibo.com/3173412402/Qp2hbo0i4 ; https://weibo.com/3173412402/QnFqImTmE</p><h4>Infos Chine</h4><p>Chine : collaboration EVA × KAKALOK révélée le 6 déc. 2025, supports, peluches magnétiques et accessoires. Weibo : https://weibo.com/3173412402/Qh83nnAuB</p>"
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "EVA × KAKALOK 磁吸毛絨 fitcheck 系列：第一彈、上海快閃與第二彈（2025–2026）",
+      "EVA × KAKALOK 磁吸毛絨 fitcheck 系列：第一彈、上海快閃同第二彈（2025–2026）",
+      "EVA × KAKALOK 磁吸毛绒 fitcheck 系列：第一弹、上海快闪与第二弹（2025–2026）",
+      "EVA × KAKALOK Magnetic Plush fitcheck: First Wave, Shanghai Pop-up and Second Wave (2025–2026)",
+      "EVA×KAKALOK磁石ぬいぐるみfitcheckシリーズ：第1弾・上海ポップアップ・第2弾（2025–2026）",
+      "EVA × KAKALOK 자석 인형 fitcheck 시리즈: 1탄·상하이 팝업·2탄 (2025–2026)",
+      "Peluches magnéticos EVA × KAKALOK fitcheck: primera oleada, pop-up de Shanghái y segunda oleada (2025–2026)",
+      "Peluches magnétiques EVA × KAKALOK fitcheck : première vague, pop-up de Shanghai et deuxième vague (2025–2026)"
+    ],
+    "o": [
+      "KAKALOK",
+      "KAKALOK",
+      "KAKALOK",
+      "KAKALOK",
+      "KAKALOK",
+      "KAKALOK",
+      "KAKALOK",
+      "KAKALOK"
+    ],
+    "s": [
+      "EVA × KAKALOK 磁吸毛絨 fitcheck 系列第一彈（明日香、零）2025 年 12 月 6 日公布，線下首發於上海靜安大悅城新年快閃（2026 年 1 月 30 日至 3 月 1 日）；第二彈休閒造型 6 款 2026 年 3 月 31 日預告、4 月 9 日開售。售價未確認。",
+      "EVA × KAKALOK 磁吸毛絨 fitcheck 系列第一彈（明日香、零）2025 年 12 月 6 日公布，線下首發於上海靜安大悅城新年快閃（2026 年 1 月 30 日至 3 月 1 日）；第二彈休閒造型 6 款 2026 年 3 月 31 日預告、4 月 9 日開售。售價未確認。",
+      "EVA × KAKALOK 磁吸毛绒 fitcheck 系列第一弹（明日香、零）2025 年 12 月 6 日公布，线下首发于上海静安大悦城新年快闪（2026 年 1 月 30 日至 3 月 1 日）；第二弹休闲造型 6 款 2026 年 3 月 31 日预告、4 月 9 日开售。售价未确认。",
+      "The EVA × KAKALOK magnetic plush fitcheck first wave (Asuka, Rei) was announced on 6 December 2025, debuting offline at the Shanghai Jing'an Joy City New Year pop-up (30 January–1 March 2026); the six-design casual-look second wave was teased on 31 March 2026 and went on sale on 9 April. Price unconfirmed.",
+      "EVA×KAKALOK磁石ぬいぐるみfitcheckシリーズ第1弾（アスカ、レイ）は2025年12月6日に発表され、上海・静安大悦城の新年ポップアップ（2026年1月30日〜3月1日）で先行発売。第2弾カジュアル姿6種は2026年3月31日に予告され、4月9日に発売。価格は未確認。",
+      "EVA × KAKALOK 자석 인형 fitcheck 시리즈 1탄(아스카, 레이)은 2025년 12월 6일 발표돼 상하이 징안 다웨청 신년 팝업(2026년 1월 30일~3월 1일)에서 먼저 출시됐고, 캐주얼 모습 6종의 2탄은 2026년 3월 31일 예고돼 4월 9일 발매됐습니다. 가격은 미확인입니다.",
+      "La primera oleada fitcheck de peluches magnéticos EVA × KAKALOK (Asuka, Rei) se anunció el 6 de diciembre de 2025 y debutó en el pop-up de Año Nuevo de Jing'an Joy City, Shanghái (30 ene–1 mar 2026); la segunda oleada de seis diseños casuales se anunció el 31 de marzo de 2026 y salió el 9 de abril. Precio sin confirmar.",
+      "La première vague fitcheck des peluches magnétiques EVA × KAKALOK (Asuka, Rei) a été annoncée le 6 décembre 2025, en avant-première au pop-up du Nouvel An de Jing'an Joy City à Shanghai (30 janv.–1er mars 2026) ; la deuxième vague de six modèles décontractés a été annoncée le 31 mars 2026 et mise en vente le 9 avril. Prix non confirmé."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>EVA × KAKALOK 磁吸毛絨 2026 年 4 月 9 日開售；fitcheck 系列咔咔毛絨第二彈 3 月 31 日預告，休閒造型 6 款，4 月發售。售價未確認。</p><h4>內容與展開</h4><p>款式為明日香、零、真理、真嗣、薰與 PENPEN；順時針旋轉鎖定、逆時針解鎖，另有咔咔盤單售，搭配可作手機支架。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>中國資訊</h4><p>中國資訊補充：fitcheck 系列咔咔毛絨明日香款與零款 2026 年 1 月先行，1 月 18 日公布新品、1 月 27 日發售倒計時，線下首發於 KAKALOK 新年快閃，上海靜安大悅城南座 3F 玻璃窗旁，1 月 30 日至 3 月 1 日；不同套組分別搭載咔咔盤與咔咔扣，可變手機支架與包掛。快閃特典：購買該 IP 任意咔咔扣／咔咔盤聯名商品獲咔咔轉運牌一張，1% 機率獲 58cm 超大吧唧隨機一款，共 400 張、贈完即止。微博原文：https://weibo.com/3173412402/Qp2hbo0i4 ；https://weibo.com/3173412402/QnFqImTmE</p><h4>中國資訊</h4><p>中國官方微博先行公布：EVA × KAKALOK 聯動 2025 年 12 月 6 日公開，系列產品隨心替換自由搭配，手機支架、磁吸毛絨與創意配飾 fitcheck 即將上線。微博原文：https://weibo.com/3173412402/Qh83nnAuB</p><h4>2025-12-06｜EVA × KAKALOK 磁吸毛絨 fitcheck 第一彈先行</h4><h4>概要</h4><p>《新世紀福音戰士》× KAKALOK 聯動2025年12月6日（星期六）公布，fitcheck 系列磁吸毛絨（咔咔毛絨）第一彈為明日香款與零（綾波麗）款，2026年1月18日（星期日）公布新品、1月27日（星期二）發售倒計時，線下首發於 KAKALOK 新年快閃。第二彈全6款記錄：<a href=\"/news/weibo-kakalok-magnetic-plush-20260409/\">fitcheck 第二彈（2026年4月9日開售）</a>。</p><h4>詳情</h4><p>不同套組分別搭載「咔咔盤」與「咔咔扣」，組件通用，可變手機支架或包掛，系列產品可隨心替換搭配。快閃地點上海靜安大悅城南座3樓玻璃窗旁，2026年1月30日（星期五）至3月1日（星期日）。快閃特典：購買該 IP 任意一款咔咔扣／咔咔盤聯名商品，獲「新世紀福音戰士咔咔轉運牌」1張，1%概率獲58cm超大徽章隨機一款，共400張，贈完即止（圖示徽章為明日香與零款）。1月18日帖另有互動活動「連抓 get 磁吸咔咔，明日香或零自選」，參加方法以原帖為準。售價、尺寸與材質原文及圖片均未列，未確認。</p><h4>相關資訊</h4><p>圖片為產品實拍示意，實際以實物為準（圖上註明）。</p><h4>2026-03-31｜EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售</h4><h4>概要</h4><p>KAKALOK ×《新世紀福音戰士》fitcheck 系列咔咔毛絨第二彈2026年3月31日（星期二）預告、4月9日（星期四）開售。休閒造型全6款：明日香、零（綾波麗）、真理、真嗣、薰、PENPEN（圖示均戴帽及太陽眼鏡，配斜孭小袋等配件）。第一彈明日香與零款先行記錄：<a href=\"/news/weibo-kakalok-magnetic-plush-first-wave-20251206/\">fitcheck 第一彈（2025年12月6日起）</a>。</p><h4>詳情</h4><p>磁吸毛絨以咔咔扣順時針旋轉鎖定、逆時針旋轉解鎖，可掛袋或作手機支架（圖示）；咔咔盤另售，搭配磁吸毛絨可解鎖手機支架功能。預告帖同時舉辦互動抽獎：2026年4月20日抽3人，送咔咔扣毛絨隨機款（參加方法以原帖為準）。售價、尺寸、材質與販售渠道原文及圖片均未列，未確認。</p><h4>相關資訊</h4><p>圖片為產品實拍示意，實際以實物為準（圖上註明）。</p>",
+      "<h4>聯動概要</h4><p>EVA × KAKALOK 磁吸毛絨 2026 年 4 月 9 日開售；fitcheck 系列咔咔毛絨第二彈 3 月 31 日預告，休閒造型 6 款，4 月發售。售價未確認。</p><h4>內容與展開</h4><p>款式為明日香、零、真理、真嗣、薰與 PENPEN；順時針旋轉鎖定、逆時針解鎖，另有咔咔盤單售，搭配可作手機支架。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>中國資訊</h4><p>中國資訊補充：fitcheck 系列咔咔毛絨明日香款與零款 2026 年 1 月先行，1 月 18 日公布新品、1 月 27 日發售倒計時，線下首發於 KAKALOK 新年快閃，上海靜安大悅城南座 3F 玻璃窗旁，1 月 30 日至 3 月 1 日；不同套組分別搭載咔咔盤與咔咔扣，可變手機支架與包掛。快閃特典：購買該 IP 任意咔咔扣／咔咔盤聯名商品獲咔咔轉運牌一張，1% 機率獲 58cm 超大吧唧隨機一款，共 400 張、贈完即止。微博原文：https://weibo.com/3173412402/Qp2hbo0i4 ；https://weibo.com/3173412402/QnFqImTmE</p><h4>中國資訊</h4><p>中國官方微博先行公布：EVA × KAKALOK 聯動 2025 年 12 月 6 日公開，系列產品隨心替換自由搭配，手機支架、磁吸毛絨與創意配飾 fitcheck 即將上線。微博原文：https://weibo.com/3173412402/Qh83nnAuB</p><h4>2025-12-06｜EVA × KAKALOK 磁吸毛絨 fitcheck 第一彈先行</h4><h4>概要</h4><p>《新世紀福音戰士》× KAKALOK 聯動2025年12月6日（星期六）公布，fitcheck 系列磁吸毛絨（咔咔毛絨）第一彈為明日香款同零（綾波麗）款，2026年1月18日（星期日）公布新品、1月27日（星期二）發售倒計時，線下首發於 KAKALOK 新年快閃。第二彈全6款記錄：<a href=\"/news/weibo-kakalok-magnetic-plush-20260409/\">fitcheck 第二彈（2026年4月9日開售）</a>。</p><h4>詳情</h4><p>唔同套組分別搭載「咔咔盤」同「咔咔扣」，組件通用，可變手機支架或包掛，系列產品可隨心替換搭配。快閃地點上海靜安大悅城南座3樓玻璃窗旁，2026年1月30日（星期五）至3月1日（星期日）。快閃特典：購買該 IP 任意一款咔咔扣／咔咔盤聯名商品，獲「新世紀福音戰士咔咔轉運牌」1張，1%概率獲58cm超大徽章隨機一款，共400張，贈完即止（圖示徽章為明日香同零款）。1月18日帖另有互動活動「連抓 get 磁吸咔咔，明日香或零自選」，參加方法以原帖為準。售價、尺寸同材質原文及圖片均未列，未確認。</p><h4>相關資訊</h4><p>圖片為產品實拍示意，實際以實物為準（圖上註明）。</p><h4>2026-03-31｜EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售</h4><h4>概要</h4><p>KAKALOK ×《新世紀福音戰士》fitcheck 系列咔咔毛絨第二彈2026年3月31日（星期二）預告、4月9日（星期四）開售。休閒造型全6款：明日香、零（綾波麗）、真理、真嗣、薰、PENPEN（圖示均戴帽及太陽眼鏡，配斜孭小袋等配件）。第一彈明日香同零款先行記錄：<a href=\"/news/weibo-kakalok-magnetic-plush-first-wave-20251206/\">fitcheck 第一彈（2025年12月6日起）</a>。</p><h4>詳情</h4><p>磁吸毛絨以咔咔扣順時針旋轉鎖定、逆時針旋轉解鎖，可掛袋或作手機支架（圖示）；咔咔盤另售，搭配磁吸毛絨可解鎖手機支架功能。預告帖同時舉辦互動抽獎：2026年4月20日抽3人，送咔咔扣毛絨隨機款（參加方法以原帖為準）。售價、尺寸、材質同販售渠道原文及圖片均未列，未確認。</p><h4>相關資訊</h4><p>圖片為產品實拍示意，實際以實物為準（圖上註明）。</p>",
+      "<h4>联动概要</h4><p>EVA × KAKALOK 磁吸毛绒 2026 年 4 月 9 日开售；fitcheck 系列咔咔毛绒第二弹 3 月 31 日预告，休闲造型 6 款，4 月发售。售价未确认。</p><h4>内容与展开</h4><p>款式为明日香、零、真理、真嗣、薰与 PENPEN；顺时针旋转锁定、逆时针解锁，另有咔咔盘单售，搭配可作手机支架。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>中国信息</h4><p>中国信息补充：fitcheck 系列咔咔毛绒明日香款与零款 2026 年 1 月先行，1 月 18 日公布新品、1 月 27 日发售倒计时，线下首发于 KAKALOK 新年快闪，上海静安大悦城南座 3F 玻璃窗旁，1 月 30 日至 3 月 1 日；不同套组分别搭载咔咔盘与咔咔扣，可变手机支架与包挂。快闪特典：购买该 IP 任意咔咔扣／咔咔盘联名商品获咔咔转运牌一张，1% 概率获 58cm 超大吧唧随机一款，共 400 张、赠完即止。微博原文：https://weibo.com/3173412402/Qp2hbo0i4 ；https://weibo.com/3173412402/QnFqImTmE</p><h4>中国信息</h4><p>中国官方微博先行公布：EVA × KAKALOK 联动 2025 年 12 月 6 日公开，系列产品随心替换自由搭配，手机支架、磁吸毛绒与创意配饰 fitcheck 即将上线。微博原文：https://weibo.com/3173412402/Qh83nnAuB</p><h4>2025-12-06｜EVA × KAKALOK 磁吸毛绒 fitcheck 第一弹先行</h4><h4>概要</h4><p>《新世紀福音戰士》× KAKALOK 联动2025年12月6日（星期六）公布，fitcheck 系列磁吸毛絨（咔咔毛絨）第一彈为明日香款与零（綾波丽）款，2026年1月18日（星期日）公布新品、1月27日（星期二）发售倒計时，線下首发于 KAKALOK 新年快閃。第二彈全6款记录：<a href=\"/news/weibo-kakalok-magnetic-plush-20260409/\">fitcheck 第二彈（2026年4月9日开售）</a>。</p><h4>详情</h4><p>不同套組分別搭载「咔咔盘」与「咔咔扣」，組件通用，可變手机支架或包掛，系列產品可随心替換搭配。快閃地点上海静安大悅城南座3樓玻璃窗旁，2026年1月30日（星期五）至3月1日（星期日）。快閃特典：购买该 IP 任意一款咔咔扣／咔咔盘联名商品，獲「新世紀福音戰士咔咔转运牌」1张，1%概率獲58cm超大徽章随机一款，共400张，贈完即止（图示徽章为明日香与零款）。1月18日帖另有互动活动「连抓 get 磁吸咔咔，明日香或零自选」，參加方法以原帖为準。售价、尺寸与材质原文及图片均未列，未確认。</p><h4>相关信息</h4><p>图片为產品實拍示意，實际以實物为準（图上註明）。</p><h4>2026-03-31｜EVA × KAKALOK 磁吸毛绒 fitcheck 系列开售</h4><h4>概要</h4><p>KAKALOK ×《新世紀福音戰士》fitcheck 系列咔咔毛絨第二彈2026年3月31日（星期二）预告、4月9日（星期四）开售。休閒造型全6款：明日香、零（綾波丽）、真理、真嗣、薰、PENPEN（图示均戴帽及太陽眼鏡，配斜孭小袋等配件）。第一彈明日香与零款先行记录：<a href=\"/news/weibo-kakalok-magnetic-plush-first-wave-20251206/\">fitcheck 第一彈（2025年12月6日起）</a>。</p><h4>详情</h4><p>磁吸毛絨以咔咔扣顺时針旋转鎖定、逆时針旋转解鎖，可掛袋或作手机支架（图示）；咔咔盘另售，搭配磁吸毛絨可解鎖手机支架功能。预告帖同时举办互动抽獎：2026年4月20日抽3人，送咔咔扣毛絨随机款（參加方法以原帖为準）。售价、尺寸、材质与販售渠道原文及图片均未列，未確认。</p><h4>相关信息</h4><p>图片为產品實拍示意，實际以實物为準（图上註明）。</p>",
+      "<h4>Overview</h4><p>EVA × KAKALOK magnetic plush went on sale 9 Apr 2026; the fitcheck second wave was teased 31 March with six casual-look designs for April. Price unconfirmed.</p><h4>Content</h4><p>Designs: Asuka, Rei, Mari, Shinji, Kaworu and Pen Pen; twist clockwise to lock and anticlockwise to release, with a separate disc that doubles as a phone stand.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>China update</h4><p>China update: fitcheck Asuka and Rei plush came first in January 2026, announced 18 January with a countdown 27 January, debuting offline at the KAKALOK New Year pop-up by the glass wall, Jing’an Joy City South Building 3F, Shanghai, 30 Jan–1 Mar; sets carried disc or clasp for phone-stand and bag-charm use. Bonus: a lucky charm card with any collaboration clasp/disc purchase, 1% chance of a random 58cm giant badge, 400 cards while stocks lasted. Weibo: https://weibo.com/3173412402/Qp2hbo0i4 ; https://weibo.com/3173412402/QnFqImTmE</p><h4>China update</h4><p>China update: EVA × KAKALOK collaboration was revealed 6 Dec 2025, interchangeable series with phone stands, magnetic plush and creative accessories for fitcheck coming soon. Weibo: https://weibo.com/3173412402/Qh83nnAuB</p><h4>2025-12-06｜EVA × KAKALOK magnetic plush fitcheck first wave</h4><h4>Overview</h4><p>The Evangelion x KAKALOK collaboration was announced on Saturday 6 December 2025. Fitcheck magnetic plush vol.1 comprised Asuka and Rei designs, revealed 18 January 2026 with a sale countdown on 27 January, debuting offline at the KAKALOK New Year pop-up. Vol.2 record: <a href=\"/news/weibo-kakalok-magnetic-plush-20260409/\">fitcheck vol.2 on sale 9 April 2026</a>.</p><h4>Details</h4><p>Sets carried either the Kakalok disc or clasp, with interchangeable components for phone-stand or bag-charm use. Pop-up: by the glass window, 3F South Block, Jing'an Joy City, Shanghai, Friday 30 January to Sunday 1 March 2026. Buying any Evangelion clasp/disc collaboration item earned one Evangelion Kakalok fortune card, with 1% chance of a random 58cm oversized badge (Asuka/Rei shown), 400 cards while stocks lasted. Price, size and material unconfirmed.</p><h4>Related</h4><p>Images are product photography for illustration; actual product governs.</p><h4>2026-03-31｜EVA × KAKALOK magnetic plush fitcheck series on sale</h4><h4>Overview</h4><p>KAKALOK x Evangelion fitcheck magnetic plush vol.2 was previewed on Tuesday 31 March 2026 and went on sale Thursday 9 April 2026. Six casual-look designs: Asuka, Rei, Mari, Shinji, Kaworu and Pen Pen, shown with caps, sunglasses and small crossbody bags. First-wave record: <a href=\"/news/weibo-kakalok-magnetic-plush-first-wave-20251206/\">fitcheck vol.1 from 6 December 2025</a>.</p><h4>Details</h4><p>The magnetic plush locks by rotating the Kakalok clasp clockwise and unlocks counter-clockwise, for bag hanging or phone-stand use as shown; the Kakalok disc was sold separately and enables the phone-stand function with the plush. The preview post ran a giveaway drawing three winners on 20 April 2026 for a random clasp plush. Price, size, material and sales channels were not stated and are unconfirmed.</p><h4>Related</h4><p>Images are product photography for illustration; actual product governs.</p>",
+      "<h4>概要</h4><p>EVA×KAKALOK磁石ぬいぐるみが2026年4月9日に発売。fitcheck第2弾は3月31日に予告され、カジュアル姿6種が4月発売。価格は未確認。</p><h4>内容と展開</h4><p>アスカ、レイ、マリ、シンジ、カヲル、ペンペンの6種。時計回りでロック、反時計回りで解除。別売りディスクでスマホスタンドにもなる。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>中国情報</h4><p>中国情報：fitcheckアスカ・レイぬいぐるみが2026年1月に先行し、1月18日発表、27日カウントダウン、KAKALOK新年ポップアップ（上海静安大悦城南座3Fガラス壁そば、1月30日〜3月1日）でオフライン初登場。ディスク／クラスプでスマホスタンドとバッグチャームに。特典は対象購入で開運カード1枚、1%で58cm巨大バッジ、全400枚。微博：https://weibo.com/3173412402/Qp2hbo0i4 ；https://weibo.com/3173412402/QnFqImTmE</p><h4>中国情報</h4><p>中国情報：EVA×KAKALOKコラボが2025年12月6日に公開され、交換可能なスマホスタンド、磁石ぬいぐるみ、アクセサリーfitcheckが近日登場。微博：https://weibo.com/3173412402/Qh83nnAuB</p><h4>2025-12-06｜EVA×KAKALOK マグネットぬいぐるみ fitcheck 第1弾先行</h4><h4>概要</h4><p>エヴァンゲリオン×KAKALOK聯動が2025年12月6日（土）に発表され、fitcheck磁吸ぬいぐるみ第1弾はアスカ款とレイ款。2026年1月18日に新品公開、1月27日に発売カウントダウン、KAKALOK新年ポップアップでオフライン先行発売。第2弾：<a href=\"/news/weibo-kakalok-magnetic-plush-20260409/\">fitcheck第2弾</a>。</p><h4>詳細</h4><p>咔咔盤と咔咔扣の異なるセットで、スマホスタンドやバッグチャームに使える。会場は上海静安大悦城南座3F、2026年1月30日〜3月1日。対象商品購入で転運牌1枚、1%確率で58cm特大缶バッジ、全400枚。価格・サイズ・素材は未確認。</p><h4>関連情報</h4><p>画像は製品実拍の示意。</p><h4>2026-03-31｜EVA×KAKALOK磁石ぬいぐるみfitcheckシリーズ発売</h4><h4>概要</h4><p>KAKALOK×エヴァンゲリオン fitcheckシリーズ磁吸ぬいぐるみ第2弾が2026年3月31日（火）に予告され、4月9日（木）に発売された。カジュアル造型全6種：アスカ、レイ、マリ、シンジ、カヲル、PENPEN。第一弾記録：<a href=\"/news/weibo-kakalok-magnetic-plush-first-wave-20251206/\">fitcheck第1弾</a>。</p><h4>詳細</h4><p>咔咔扣を時計回りに回してロック、反時計回りで解除し、バッグ掛けやスマホスタンドに使える（画像より）。咔咔盤は別売り。予告投稿では2026年4月20日に3名へランダム款を贈る抽選も行われた。価格・サイズ・素材・販売渠道は未確認。</p><h4>関連情報</h4><p>画像は製品実拍の示意で、実物が基準。</p>",
+      "<h4>개요</h4><p>EVA×KAKALOK 자석 인형이 2026년 4월 9일 발매됐다. fitcheck 2탄은 3월 31일 예고돼 캐주얼 모습 6종이 4월 발매. 가격 미확인.</p><h4>내용과 전개</h4><p>아스카, 레이, 마리, 신지, 카오루, 펜펜 6종. 시계 방향 잠금, 반시계 방향 해제. 별매 디스크로 휴대폰 거치대도 된다.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>중국 정보</h4><p>중국 정보: fitcheck 아스카·레이 인형이 2026년 1월 선행돼 1월 18일 발표, 27일 카운트다운, KAKALOK 신년 팝업(상하이 징안 대열성 남좌 3F 유리벽 옆, 1월 30일~3월 1일)에서 오프라인 첫 등장. 디스크/클래스프로 휴대폰 거치대와 가방 참 가능. 특전은 대상 구매 시 행운 카드 1장, 1% 확률 58cm 대형 배지, 총 400장. 웨이보: https://weibo.com/3173412402/Qp2hbo0i4 ; https://weibo.com/3173412402/QnFqImTmE</p><h4>중국 정보</h4><p>중국 정보: EVA×KAKALOK 콜라보가 2025년 12월 6일 공개돼 교체 가능한 휴대폰 거치대, 자석 인형, 액세서리 fitcheck 출시 예정. 웨이보: https://weibo.com/3173412402/Qh83nnAuB</p><h4>2025-12-06｜EVA × KAKALOK 자석 봉제 fitcheck 1차 선행</h4><h4>개요</h4><p>KAKALOK fitcheck 제1탄 아스카·레이가 2025년 12월 6일 발표, 2026년 1월 30일-3월 1일 상하이 팝업에서 오프라인 선행 발매.</p><h4>상세</h4><p>디스크/클라스프 세트, 스마트폰 스탠드·백참 겸용. 구매 시 카드 1장, 1% 확률 58cm 배지, 총 400장. 가격 미확인.</p><h4>관련 정보</h4><p>이미지는 제품 사진 예시.</p><h4>2026-03-31｜EVA×KAKALOK 자석 인형 fitcheck 시리즈 발매</h4><h4>개요</h4><p>KAKALOK fitcheck 자석 인형 제2탄이 2026년 3월 31일 예고, 4월 9일 발매. 아스카·레이·마리·신지·카오루·PENPEN 전 6종.</p><h4>상세</h4><p>시계 방향 회전 잠금, 반시계 방향 해제. 디스크 별매. 4월 20일 3명 추첨 증정. 가격·크기·판매처 미확인.</p><h4>관련 정보</h4><p>이미지는 제품 실물 사진 예시.</p>",
+      "<h4>Resumen</h4><p>Peluches magnéticos EVA × KAKALOK desde el 9 abr 2026; segunda oleada fitcheck anunciada el 31 mar, seis diseños casuales. Precio sin confirmar.</p><h4>Contenido</h4><p>Asuka, Rei, Mari, Shinji, Kaworu y Pen Pen; giro horario para bloquear, disco aparte como soporte de móvil.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>Actualización China</h4><p>China: peluches fitcheck Asuka y Rei en enero 2026, debut en pop-up KAKALOK de Shanghái 30 ene–1 mar, con disco/cierre para soporte y colgante; tarjeta de la suerte de regalo, 400 unidades. Weibo: https://weibo.com/3173412402/Qp2hbo0i4 ; https://weibo.com/3173412402/QnFqImTmE</p><h4>Actualización China</h4><p>China: colaboración EVA × KAKALOK revelada el 6 dic 2025, soportes, peluches magnéticos y accesorios. Weibo: https://weibo.com/3173412402/Qh83nnAuB</p><h4>2025-12-06｜Primera oleada fitcheck de peluches magnéticos EVA × KAKALOK</h4><h4>Resumen</h4><p>KAKALOK fitcheck vol.1 (Asuka y Rei) se anunció el 6 dic 2025 y debutó en el pop-up de Shanghái del 30 ene al 1 mar 2026.</p><h4>Detalles</h4><p>Sets con disco o cierre, soporte de móvil o colgante. Tarjeta por compra, 1% de insignia de 58 cm, 400 en total. Precio sin confirmar.</p><h4>Relacionado</h4><p>Fotos de producto ilustrativas.</p><h4>2026-03-31｜Peluches magnéticos EVA × KAKALOK fitcheck</h4><h4>Resumen</h4><p>Peluches magnéticos KAKALOK fitcheck vol.2: avance el 31 mar 2026 y venta el 9 abr 2026, seis diseños.</p><h4>Detalles</h4><p>Cierre girando en sentido horario; disco vendido por separado. Sorteo de tres el 20 abr. Precio y canales sin confirmar.</p><h4>Relacionado</h4><p>Fotos de producto ilustrativas.</p>",
+      "<h4>Aperçu</h4><p>Peluches magnétiques EVA × KAKALOK dès le 9 avr. 2026 ; deuxième vague fitcheck annoncée le 31 mars, six modèles décontractés. Prix non confirmé.</p><h4>Contenu</h4><p>Asuka, Rei, Mari, Shinji, Kaworu et Pen Pen ; rotation horaire pour verrouiller, disque séparé support de téléphone.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>Infos Chine</h4><p>Chine : peluches fitcheck Asuka et Rei en janv. 2026, début au pop-up KAKALOK de Shanghai 30 janv.–1er mars, disque/fermoir support et charm ; carte porte-bonheur offerte, 400 exemplaires. Weibo : https://weibo.com/3173412402/Qp2hbo0i4 ; https://weibo.com/3173412402/QnFqImTmE</p><h4>Infos Chine</h4><p>Chine : collaboration EVA × KAKALOK révélée le 6 déc. 2025, supports, peluches magnétiques et accessoires. Weibo : https://weibo.com/3173412402/Qh83nnAuB</p><h4>2025-12-06｜Première vague fitcheck des peluches magnétiques EVA × KAKALOK</h4><h4>Aperçu</h4><p>KAKALOK fitcheck vol.1 (Asuka et Rei) annoncé le 6 déc. 2025, début au pop-up de Shanghai du 30 janv. au 1er mars 2026.</p><h4>Détails</h4><p>Sets disque ou fermoir, support téléphone ou breloque. Carte par achat, 1 % de badge 58 cm, 400 au total. Prix non confirmé.</p><h4>Liens</h4><p>Photos de produit à titre indicatif.</p><h4>2026-03-31｜Peluches magnétiques EVA × KAKALOK fitcheck</h4><h4>Aperçu</h4><p>Peluches magnétiques KAKALOK fitcheck vol.2 : aperçu le 31 mars 2026, vente le 9 avr. 2026, six modèles.</p><h4>Détails</h4><p>Verrouillage par rotation horaire ; disque vendu séparément. Tirage de trois le 20 avr. Prix et canaux non confirmés.</p><h4>Liens</h4><p>Photos de produit à titre indicatif.</p>"
+    ],
+    "alt": [
+      "EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售 — 相關圖片",
+      "EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售 — 相關圖片",
+      "EVA × KAKALOK 磁吸毛绒 fitcheck 系列开售 — 相關圖片",
+      "EVA × KAKALOK magnetic plush fitcheck series on sale — 相關圖片",
+      "EVA×KAKALOK磁石ぬいぐるみfitcheckシリーズ発売 — 相關圖片",
+      "EVA×KAKALOK 자석 인형 fitcheck 시리즈 발매 — 相關圖片",
+      "Peluches magnéticos EVA × KAKALOK fitcheck — 相關圖片",
+      "Peluches magnétiques EVA × KAKALOK fitcheck — 相關圖片"
+    ],
+    "gal1": [
+      "fitcheck 聯動公布主視覺（剪影）",
+      "fitcheck 聯動公布主視覺（剪影）",
+      "fitcheck 联动公布主視覺（剪影）",
+      "fitcheck collaboration announcement key visual (silhouettes)",
+      "fitcheck collaboration announcement key visual (silhouettes)の画像",
+      "fitcheck collaboration announcement key visual (silhouettes) 이미지",
+      "Imagen: fitcheck collaboration announcement key visual (silhouettes)",
+      "Image : fitcheck collaboration announcement key visual (silhouettes)"
+    ],
+    "gal2": [
+      "明日香與零款配咔咔盤、咔咔扣",
+      "明日香與零款配咔咔盤、咔咔扣",
+      "明日香与零款配咔咔盘、咔咔扣",
+      "Asuka and Rei designs with disc and clasp",
+      "Asuka and Rei designs with disc and claspの画像",
+      "Asuka and Rei designs with disc and clasp 이미지",
+      "Imagen: Asuka and Rei designs with disc and clasp",
+      "Image : Asuka and Rei designs with disc and clasp"
+    ],
+    "gal3": [
+      "明日香與零款洞洞板陳列",
+      "明日香與零款洞洞板陳列",
+      "明日香与零款洞洞板陳列",
+      "Asuka and Rei designs on pegboard",
+      "Asuka and Rei designs on pegboardの画像",
+      "Asuka and Rei designs on pegboard 이미지",
+      "Imagen: Asuka and Rei designs on pegboard",
+      "Image : Asuka and Rei designs on pegboard"
+    ],
+    "gal4": [
+      "明日香與零款磁吸手機示意",
+      "明日香與零款磁吸手機示意",
+      "明日香与零款磁吸手机示意",
+      "Asuka and Rei designs attached to phones",
+      "Asuka and Rei designs attached to phonesの画像",
+      "Asuka and Rei designs attached to phones 이미지",
+      "Imagen: Asuka and Rei designs attached to phones",
+      "Image : Asuka and Rei designs attached to phones"
+    ],
+    "gal5": [
+      "快閃特典轉運牌與58cm徽章圖",
+      "快閃特典轉運牌與58cm徽章圖",
+      "快閃特典转运牌与58cm徽章图",
+      "Pop-up fortune card and 58cm badge graphic",
+      "Pop-up fortune card and 58cm badge graphicの画像",
+      "Pop-up fortune card and 58cm badge graphic 이미지",
+      "Imagen: Pop-up fortune card and 58cm badge graphic",
+      "Image : Pop-up fortune card and 58cm badge graphic"
+    ],
+    "gal6": [
+      "新年快閃線下首發主圖",
+      "新年快閃線下首發主圖",
+      "新年快閃線下首发主图",
+      "New Year pop-up offline debut graphic",
+      "New Year pop-up offline debut graphicの画像",
+      "New Year pop-up offline debut graphic 이미지",
+      "Imagen: New Year pop-up offline debut graphic",
+      "Image : New Year pop-up offline debut graphic"
+    ],
+    "gal7": [
+      "新年快閃線下首發實拍圖",
+      "新年快閃線下首發實拍圖",
+      "新年快閃線下首发實拍图",
+      "New Year pop-up offline debut photo graphic",
+      "New Year pop-up offline debut photo graphicの画像",
+      "New Year pop-up offline debut photo graphic 이미지",
+      "Imagen: New Year pop-up offline debut photo graphic",
+      "Image : New Year pop-up offline debut photo graphic"
+    ],
+    "gal8": [
+      "零、明日香、真理款街景實拍",
+      "零、明日香、真理款街景實拍",
+      "零、明日香、真理款街景實拍",
+      "Rei, Asuka and Mari designs street photo",
+      "Rei, Asuka and Mari designs street photoの画像",
+      "Rei, Asuka and Mari designs street photo 이미지",
+      "Imagen: Rei, Asuka and Mari designs street photo",
+      "Image : Rei, Asuka and Mari designs street photo"
+    ],
+    "gal9": [
+      "薰、真嗣、PENPEN款街景實拍",
+      "薰、真嗣、PENPEN款街景實拍",
+      "薰、真嗣、PENPEN款街景實拍",
+      "Kaworu, Shinji and Pen Pen designs street photo",
+      "Kaworu, Shinji and Pen Pen designs street photoの画像",
+      "Kaworu, Shinji and Pen Pen designs street photo 이미지",
+      "Imagen: Kaworu, Shinji and Pen Pen designs street photo",
+      "Image : Kaworu, Shinji and Pen Pen designs street photo"
+    ],
+    "gal10": [
+      "真嗣款磁吸手機背面",
+      "真嗣款磁吸手機背面",
+      "真嗣款磁吸手机背面",
+      "Shinji design attached to phone back",
+      "Shinji design attached to phone backの画像",
+      "Shinji design attached to phone back 이미지",
+      "Imagen: Shinji design attached to phone back",
+      "Image : Shinji design attached to phone back"
+    ],
+    "gal11": [
+      "真嗣款作手機支架手持示意",
+      "真嗣款作手機支架手持示意",
+      "真嗣款作手机支架手持示意",
+      "Shinji design as phone stand in hand",
+      "Shinji design as phone stand in handの画像",
+      "Shinji design as phone stand in hand 이미지",
+      "Imagen: Shinji design as phone stand in hand",
+      "Image : Shinji design as phone stand in hand"
+    ],
+    "gal12": [
+      "全6款掛袋穿搭示意",
+      "全6款掛袋穿搭示意",
+      "全6款掛袋穿搭示意",
+      "All six designs as bag charms outfit photo",
+      "All six designs as bag charms outfit photoの画像",
+      "All six designs as bag charms outfit photo 이미지",
+      "Imagen: All six designs as bag charms outfit photo",
+      "Image : All six designs as bag charms outfit photo"
+    ],
+    "gal13": [
+      "全6款洞洞板陳列",
+      "全6款洞洞板陳列",
+      "全6款洞洞板陳列",
+      "All six designs on pegboard",
+      "All six designs on pegboardの画像",
+      "All six designs on pegboard 이미지",
+      "Imagen: All six designs on pegboard",
+      "Image : All six designs on pegboard"
+    ],
+    "gal14": [
+      "全6款街景陳列實拍",
+      "全6款街景陳列實拍",
+      "全6款街景陳列實拍",
+      "All six designs street display photo",
+      "All six designs street display photoの画像",
+      "All six designs street display photo 이미지",
+      "Imagen: All six designs street display photo",
+      "Image : All six designs street display photo"
+    ]
+  },
+  "publishedAt": "2025-12-06",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "related": [
+    "news:weibo-kakalok-magnetic-plush-first-wave-20251206",
+    "news:weibo-kakalok-magnetic-plush-20260409"
   ],
-  "alt": [
-   "EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售 — 相關圖片",
-   "EVA × KAKALOK 磁吸毛絨 fitcheck 系列開售 — 相關圖片",
-   "EVA × KAKALOK 磁吸毛绒 fitcheck 系列开售 — 相關圖片",
-   "EVA × KAKALOK magnetic plush fitcheck series on sale — 相關圖片",
-   "EVA×KAKALOK磁石ぬいぐるみfitcheckシリーズ発売 — 相關圖片",
-   "EVA×KAKALOK 자석 인형 fitcheck 시리즈 발매 — 相關圖片",
-   "Peluches magnéticos EVA × KAKALOK fitcheck — 相關圖片",
-   "Peluches magnétiques EVA × KAKALOK fitcheck — 相關圖片"
-  ]
- },
- "publishedAt": "2025-12-06",
- "publishedStatus": "confirmed",
- "eventPeriod": null
+  "coverage": {
+    "sourceImages": 15,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-18"
 }

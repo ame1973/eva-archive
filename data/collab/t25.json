@@ -1,103 +1,693 @@
 {
- "id": "t25",
- "category": "products",
- "order": 174,
- "regions": [
-  "cn"
- ],
- "search": "EVA 麥和 時間補完計劃 腕表 2026 |cat.collab",
- "searchIdx": 1222,
- "unconfirmed": false,
- "titleFallback": "EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁",
- "images": [
-  {
-   "src": "/assets/images/img-c99d0af0e9.webp",
-   "alt": "EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁 — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://weibo.com/3173412402/QuQSb9VKA",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-11-28"
-  },
-  {
-   "href": "https://weibo.com/3173412402/QixfXm2oz",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-11-28"
-  },
-  {
-   "href": "https://weibo.com/3173412402/QfUDofTFX",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-11-30"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5244177455252427",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-12-15"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5273530872366948",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-03-06"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁",
-   "EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁",
-   "EVANGELION × 麦和“时间补完计划”番外隐腕表解禁",
-   "EVANGELION × Maihe “Time Completion” secret watch revealed",
-   "EVANGELION×麦和「時間補完計画」番外隠し時計解禁",
-   "EVANGELION×마이허 “시간 보완 계획” 히든 시계 공개",
-   "Reloj secreto EVANGELION × Maihe",
-   "Montre secrète EVANGELION × Maihe"
+  "id": "t25",
+  "category": "products",
+  "order": 174,
+  "regions": [
+    "cn"
   ],
-  "o": [
-   "麥和",
-   "麥和",
-   "麥和",
-   "Maihe",
-   "Maihe",
-   "Maihe",
-   "Maihe",
-   "Maihe"
+  "search": "EVA 麥和 時間補完計劃 腕表 2026 幾盒番 BOXFUN 小隱藏 大隱藏 番外隱 兌換卡 1/1440 時間補完計劃腕表|cat.collab",
+  "searchIdx": 1222,
+  "unconfirmed": false,
+  "titleFallback": "EVANGELION × 麥和「時間補完計劃」腕表發售與番外隱解禁（2025–2026）",
+  "images": [
+    {
+      "src": "/assets/images/img-c99d0af0e9.webp",
+      "alt": "EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁 — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3864a04bd2f96798a5f3fbe49b08f35a.webp",
+      "alt": "全16款總覽圖（真嗣至番外隱）",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-840ea744ff4959343b9f39a89df5d1ea.webp",
+      "alt": "真嗣款腕表海報",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c0e6fa1726d8a7bc739021c018336c03.webp",
+      "alt": "薰款腕表海報",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0c07ff0281760f1ea919d4e43baf960d.webp",
+      "alt": "麗款腕表海報",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac2be2fb987728a89b23c53862d4e0e1.webp",
+      "alt": "明日香款腕表海報",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-38d6b3be75cea312fdfe883557eb8704.webp",
+      "alt": "真理款腕表海報",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-15bd36fe134144dae46239e213724323.webp",
+      "alt": "美里款腕表海報",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-93d091c4bc89d33331dd99d1dee10297.webp",
+      "alt": "第四使徒款腕表海報",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c149fc53212848f0994ca76d5a31087c.webp",
+      "alt": "NERV款腕表海報（人類補完計劃字樣）",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8dd94aa80fb777c9d50869f25a9beea5.webp",
+      "alt": "零號機款腕表海報",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c8ca8ba126407ea6a101657f6af66e7.webp",
+      "alt": "初號機款腕表海報",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-564b160e888bd11b2806d53389441c37.webp",
+      "alt": "2號機款腕表海報",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dd636647aed58b415cd8dfc0e88f62af.webp",
+      "alt": "小隱藏初號機吊墜款海報",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6fc7219af65263f3f392a2295e689d78.webp",
+      "alt": "小隱藏初號機覺醒款海報",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bc8555c38ac9a44b61deeec7cf04e6fe.webp",
+      "alt": "大隱藏麗懷表款海報",
+      "altKey": "gal15",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c9b569af23913bc1bc4c2ab9ed52d6b5.webp",
+      "alt": "大隱藏明日香懷表款海報",
+      "altKey": "gal16",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3a46c57bb9c10956684060b884ad07ab.webp",
+      "alt": "真嗣款實拍",
+      "altKey": "gal17",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8ce1975535505ab52494912f8b5d30fe.webp",
+      "alt": "薰款實拍",
+      "altKey": "gal18",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-66e8779ab9afa486f1050892e0242e8a.webp",
+      "alt": "麗款實拍",
+      "altKey": "gal19",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0845b06d4da8f981d70208a82f846406.webp",
+      "alt": "明日香款實拍",
+      "altKey": "gal20",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cb5546a3a8db1d5b1c598929ba9786b8.webp",
+      "alt": "真理款實拍",
+      "altKey": "gal21",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-03f7b570779785f83b1cfe387619dcdf.webp",
+      "alt": "美里款實拍",
+      "altKey": "gal22",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8db05edaf01605ec12d9bc30bd091701.webp",
+      "alt": "第四使徒款實拍",
+      "altKey": "gal23",
+      "strip": 1
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ad8f64ecc2ffd6a32dbcc042c920abdb.webp",
+      "alt": "NERV款實拍",
+      "altKey": "gal24",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-326dffc7e9dec0ece1125485a4e19ad2.webp",
+      "alt": "初號機款實拍",
+      "altKey": "gal25",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-841267922c01dbec459a5acc8e18b0a8.webp",
+      "alt": "模特兒佩戴小隱藏初號機吊墜實拍",
+      "altKey": "gal26",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0c95c3c8a80fa38d6480ff7b36ebb505.webp",
+      "alt": "模特兒佩戴腕表實拍一",
+      "altKey": "gal27",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f4c7d73b31e44b0cb0c5b507c0b06088.webp",
+      "alt": "模特兒佩戴小隱藏覺醒款實拍",
+      "altKey": "gal28",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0daa8e8ae0b06b25b1341391d3d5c5ff.webp",
+      "alt": "手持麗大隱藏懷表實拍",
+      "altKey": "gal29",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6ef7787add1a6fc75966d31c81655ca4.webp",
+      "alt": "雙模特兒佩戴明日香與零號機款實拍",
+      "altKey": "gal30",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b28ba4a9096c206498ecb081c9ff4d8b.webp",
+      "alt": "手持明日香大隱藏懷表實拍",
+      "altKey": "gal31",
+      "strip": 1
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c93edb27bd608eb44cea86f697fdea3.webp",
+      "alt": "模特兒佩戴麗款實拍",
+      "altKey": "gal32",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-602823b47c1b54a4a6b027cca6ca533d.webp",
+      "alt": "模特兒佩戴腕表實拍二",
+      "altKey": "gal33",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b9d4bf3af3bde5cbb02bdfde93d6a9c2.webp",
+      "alt": "模特兒佩戴小隱藏吊墜實拍",
+      "altKey": "gal34",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0aa875ab2c275c061d38c3514f8d36b5.webp",
+      "alt": "番外隱禮盒配置與規格（表圈、鋼帶、Miyota 2115機芯）",
+      "altKey": "gal35",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-72b339fc16cfd756dce18076369b33e4.webp",
+      "alt": "番外隱典藏禮盒外盒（時間補完計劃字樣）",
+      "altKey": "gal36",
+      "strip": 1
+    }
   ],
-  "s": [
-   "EVANGELION × 麥和「時間補完計劃」系列腕表番外隱 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，憑盒內隨機兌換卡兌換禮盒；售價未確認。",
-   "EVANGELION × 麥和「時間補完計劃」系列腕表番外隱 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，憑盒內隨機兌換卡兌換禮盒；售價未確認。",
-   "EVANGELION × 麦和“时间补完计划”系列腕表番外隐 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，凭盒内随机兑换卡兑换礼盒；售价未确认。",
-   "The EVANGELION × Maihe “Time Completion Project” secret watch was revealed 6 Mar 2026, limited to 500 worldwide at 1/1440 odds, redeemed with a random in-box card; price unconfirmed.",
-   "EVANGELION×麦和「時間補完計画」番外隠し時計が2026年3月6日に解禁。世界500個限定、確率1/1440、箱内ランダム交換カードでギフトボックスと交換。価格は未確認。",
-   "EVANGELION×마이허 “시간 보완 계획” 히든 시계가 2026년 3월 6일 공개됐다. 전 세계 500개 한정, 확률 1/1440, 박스 내 랜덤 교환 카드로 기프트박스 교환. 가격 미확인.",
-   "Reloj secreto EVANGELION × Maihe revelado el 6 mar 2026, 500 en el mundo, probabilidad 1/1440, canje con tarjeta; precio sin confirmar.",
-   "Montre secrète EVANGELION × Maihe révélée le 6 mars 2026, 500 exemplaires, probabilité 1/1440, échange par carte ; prix non confirmé."
+  "sources": [
+    {
+      "href": "https://weibo.com/3173412402/QuQSb9VKA",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-11-28"
+    },
+    {
+      "href": "https://weibo.com/3173412402/QixfXm2oz",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-11-28"
+    },
+    {
+      "href": "https://weibo.com/3173412402/QfUDofTFX",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-11-30"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5244177455252427",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-12-15"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5273530872366948",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-03-06"
+    },
+    {
+      "href": "https://weibo.com/3173412402/QgduobabQ",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-11-30"
+    }
   ],
-  "p": [
-   "<h4>聯動概要</h4><p>EVANGELION × 麥和「時間補完計劃」系列腕表番外隱 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，憑盒內隨機兌換卡兌換禮盒；售價未確認。</p><h4>內容與展開</h4><p>番外隱本體不入盲盒，兌換卡隨機附於線上／線下授權店售賣的系列腕表盒內，每支僅兌換一次；禮盒含典藏禮盒、可替換手表主體、3 個表圈、不鏽鋼帶、身份卡與操作手冊。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>中國資訊</h4><p>中國官方微博補充：EVANGELION × 麥和幾盒番 BOXFUN 時間補完計劃腕表 2025 年 11 月 28 日起發售，渠道為幾盒番旗艦店與麥和潮玩旗艦店，其後麥和旗艦店等渠道公布；12 月 15 日公開實拍圖，番外隱本體不入盒，盒內隨機附番外隱兌換卡，憑卡於購買處或 BOXFUN 客服預約兌換禮盒。微博原文：https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p>",
-   "<h4>聯動概要</h4><p>EVANGELION × 麥和「時間補完計劃」系列腕表番外隱 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，憑盒內隨機兌換卡兌換禮盒；售價未確認。</p><h4>內容與展開</h4><p>番外隱本體不入盲盒，兌換卡隨機附於線上／線下授權店售賣的系列腕表盒內，每支僅兌換一次；禮盒含典藏禮盒、可替換手表主體、3 個表圈、不鏽鋼帶、身份卡與操作手冊。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>中國資訊</h4><p>中國官方微博補充：EVANGELION × 麥和幾盒番 BOXFUN 時間補完計劃腕表 2025 年 11 月 28 日起發售，渠道為幾盒番旗艦店與麥和潮玩旗艦店，其後麥和旗艦店等渠道公布；12 月 15 日公開實拍圖，番外隱本體不入盒，盒內隨機附番外隱兌換卡，憑卡於購買處或 BOXFUN 客服預約兌換禮盒。微博原文：https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p>",
-   "<h4>联动概要</h4><p>EVANGELION × 麦和“时间补完计划”系列腕表番外隐 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，凭盒内随机兑换卡兑换礼盒；售价未确认。</p><h4>内容与展开</h4><p>番外隐本体不入盲盒，兑换卡随机附于线上／线下授权店售卖的系列腕表盒内，每支仅兑换一次；礼盒含典藏礼盒、可替换手表主体、3 个表圈、不锈钢带、身份卡与操作手册。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>中国信息</h4><p>中国官方微博补充：EVANGELION × 麦和几盒番 BOXFUN 时间补完计划腕表 2025 年 11 月 28 日起发售，渠道为几盒番旗舰店与麦和潮玩旗舰店，其后麦和旗舰店等渠道公布；12 月 15 日公开实拍图，番外隐本体不入盒，盒内随机附番外隐兑换卡，凭卡于购买处或 BOXFUN 客服预约兑换礼盒。微博原文：https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p>",
-   "<h4>Overview</h4><p>The EVANGELION × Maihe “Time Completion Project” secret watch was revealed 6 Mar 2026, limited to 500 worldwide at 1/1440 odds, redeemed with a random in-box card; price unconfirmed.</p><h4>Content</h4><p>The secret watch itself is not in blind boxes; redemption cards are randomly packed in series watches at authorised online/offline stores, one redemption each. The gift box includes the watch body, three bezels, steel strap, identity card and manual.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>China update</h4><p>China update: EVANGELION × Maihe BOXFUN Time Completion watches went on sale 28 Nov 2025 via BOXFUN and Maihe flagship stores; photos followed 15 Dec, the secret watch is not boxed, a random redemption card inside exchanges for its gift box via seller or BOXFUN service. Weibo: https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p>",
-   "<h4>概要</h4><p>EVANGELION×麦和「時間補完計画」番外隠し時計が2026年3月6日に解禁。世界500個限定、確率1/1440、箱内ランダム交換カードでギフトボックスと交換。価格は未確認。</p><h4>内容と展開</h4><p>番外隠し本体はブラインドボックスに入らず、交換カードが正規オンライン／店舗のシリーズ時計にランダム封入、各1回のみ交換可。ギフトボックスに本体、ベゼル3個、ステンレスバンド、IDカード、手冊が入る。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>中国情報</h4><p>中国情報：EVANGELION×麦和BOXFUN時間補完計画腕時計が2025年11月28日に発売、BOXFUNと麦和旗艦店。12月15日に実写公開、番外隠本体は箱に入らず、ランダム引換カードで販売店かBOXFUN客服から礼盒交換。微博：https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p>",
-   "<h4>개요</h4><p>EVANGELION×마이허 “시간 보완 계획” 히든 시계가 2026년 3월 6일 공개됐다. 전 세계 500개 한정, 확률 1/1440, 박스 내 랜덤 교환 카드로 기프트박스 교환. 가격 미확인.</p><h4>내용과 전개</h4><p>히든 시계 본체는 블라인드박스에 없고 교환 카드가 공식 온라인/오프라인 시리즈 시계에 랜덤 봉입, 각 1회 교환. 기프트박스에 본체, 베젤 3개, 스테인리스 스트랩, ID 카드, 설명서 포함.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>중국 정보</h4><p>중국 정보: EVANGELION×마이허 BOXFUN 시간 보완 계획 시계가 2025년 11월 28일 발매, BOXFUN과 마이허 플래그십. 12월 15일 실물 사진, 번외 히든 본체는 상자에 없고 랜덤 교환 카드로 판매처나 BOXFUN 고객센터에서 선물 상자 교환. 웨이보: https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p>",
-   "<h4>Resumen</h4><p>Reloj secreto EVANGELION × Maihe revelado el 6 mar 2026, 500 en el mundo, probabilidad 1/1440, canje con tarjeta; precio sin confirmar.</p><h4>Contenido</h4><p>El reloj no va en la caja ciega; tarjeta aleatoria en relojes de la serie, un canje por reloj. Caja con cuerpo, tres biseles, correa de acero, tarjeta y manual.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>Actualización China</h4><p>China: relojes Time Completion desde el 28 nov 2025 en BOXFUN y Maihe; fotos el 15 dic, secreto con tarjeta de canje. Weibo: https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p>",
-   "<h4>Aperçu</h4><p>Montre secrète EVANGELION × Maihe révélée le 6 mars 2026, 500 exemplaires, probabilité 1/1440, échange par carte ; prix non confirmé.</p><h4>Contenu</h4><p>La montre n’est pas dans la blind box ; carte aléatoire dans les montres de la série, un échange par montre. Coffret avec corps, trois lunettes, bracelet acier, carte et manuel.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>Infos Chine</h4><p>Chine : montres Time Completion dès le 28 nov. 2025 chez BOXFUN et Maihe ; photos le 15 déc., secret par carte d’échange. Weibo : https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p>"
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "EVANGELION × 麥和「時間補完計劃」腕表發售與番外隱解禁（2025–2026）",
+      "EVANGELION × 麥和「時間補完計劃」腕表發售同番外隱解禁（2025–2026）",
+      "EVANGELION × 麦和“时间补完计划”腕表发售与番外隐解禁（2025–2026）",
+      "EVANGELION × Maihe “Time Completion Project” Watches: Launch and Secret Reveal (2025–2026)",
+      "EVANGELION×麦和「時間補完計画」時計発売と番外隠し解禁（2025〜2026）",
+      "EVANGELION×마이허 “시간 보완 계획” 시계 발매와 히든 공개 (2025~2026)",
+      "Relojes EVANGELION × Maihe «Time Completion»: lanzamiento y secreto (2025–2026)",
+      "Montres EVANGELION × Maihe « Time Completion » : lancement et secret (2025–2026)"
+    ],
+    "o": [
+      "麥和／幾盒番 BOXFUN",
+      "麥和／幾盒番 BOXFUN",
+      "麦和／几盒番 BOXFUN",
+      "Maihe / BOXFUN",
+      "麦和／BOXFUN",
+      "마이허 / BOXFUN",
+      "Maihe / BOXFUN",
+      "Maihe / BOXFUN"
+    ],
+    "s": [
+      "EVANGELION × 麥和幾盒番 BOXFUN「時間補完計劃」腕表 2025 年 11 月 28 日起發售，全 16 款含小隱藏、大隱藏與番外隱；番外隱 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，憑盒內隨機兌換卡兌換禮盒，售價未確認。",
+      "EVANGELION × 麥和幾盒番 BOXFUN「時間補完計劃」腕表 2025 年 11 月 28 日起發售，全 16 款含小隱藏、大隱藏同番外隱；番外隱 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，憑盒內隨機兌換卡兌換禮盒，售價未確認。",
+      "EVANGELION × 麦和几盒番 BOXFUN“时间补完计划”腕表 2025 年 11 月 28 日起发售，全 16 款含小隐藏、大隐藏与番外隐；番外隐 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，凭盒内随机兑换卡兑换礼盒，售价未确认。",
+      "The EVANGELION × Maihe BOXFUN “Time Completion Project” watches launched on 28 November 2025 in 16 designs including small-hidden, big-hidden and secret variants; the secret was revealed on 6 March 2026, limited to 500 worldwide at 1/1440 odds, redeemed with a random in-box card; price unconfirmed.",
+      "EVANGELION×麦和BOXFUN「時間補完計画」時計は2025年11月28日に発売。全16種で小隠し・大隠し・番外隠しを含み、番外隠しは2026年3月6日に解禁。世界500個限定、確率1/1440、箱内ランダム交換カードでギフトボックスと交換。価格は未確認。",
+      "EVANGELION×마이허 BOXFUN “시간 보완 계획” 시계는 2025년 11월 28일 발매됐습니다. 소히든·대히든·히든을 포함한 전 16종이며, 히든은 2026년 3월 6일 공개됐습니다. 전 세계 500개 한정, 확률 1/1440, 박스 내 랜덤 교환 카드로 기프트박스 교환. 가격은 미확인입니다.",
+      "Los relojes EVANGELION × Maihe BOXFUN «Time Completion Project» salieron el 28 de noviembre de 2025 en 16 diseños con variantes oculta pequeña, grande y secreta; el secreto se reveló el 6 de marzo de 2026, 500 en el mundo con probabilidad 1/1440, canjeable con tarjeta aleatoria; precio sin confirmar.",
+      "Les montres EVANGELION × Maihe BOXFUN « Time Completion Project » sont sorties le 28 novembre 2025 en 16 modèles dont petit caché, grand caché et secret ; le secret a été révélé le 6 mars 2026, 500 exemplaires dans le monde, probabilité 1/1440, échange par carte aléatoire ; prix non confirmé."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>EVANGELION × 麥和「時間補完計劃」系列腕表番外隱 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，憑盒內隨機兌換卡兌換禮盒；售價未確認。</p><h4>內容與展開</h4><p>番外隱本體不入盲盒，兌換卡隨機附於線上／線下授權店售賣的系列腕表盒內，每支僅兌換一次；禮盒含典藏禮盒、可替換手表主體、3 個表圈、不鏽鋼帶、身份卡與操作手冊。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>中國資訊</h4><p>中國官方微博補充：EVANGELION × 麥和幾盒番 BOXFUN 時間補完計劃腕表 2025 年 11 月 28 日起發售，渠道為幾盒番旗艦店與麥和潮玩旗艦店，其後麥和旗艦店等渠道公布；12 月 15 日公開實拍圖，番外隱本體不入盒，盒內隨機附番外隱兌換卡，憑卡於購買處或 BOXFUN 客服預約兌換禮盒。微博原文：https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p><h4>2025-11-28｜EVANGELION × 麥和「時間補完計劃」腕表發售</h4><h4>概要</h4><p>EVANGELION × 麥和幾盒番 BOXFUN「時間補完計劃」（Time Instrumentality Project）系列腕表2025年11月28日（星期五）起發售，首發渠道為淘寶幾盒番旗艦店與小紅書麥和潮玩旗艦店；11月30日（星期日）官方再以產品展示影片公布，12月15日（星期一）公開實拍圖，發售渠道同時列出抖音麥和潮玩旗艦店與天貓麥和旗艦店。</p><h4>詳情</h4><p>全系列16款（總覽圖）：真嗣、薰、麗、明日香、真理、美里、第四使徒、NERV、零號機、初號機、2號機、小隱藏2款（初號機吊墜款、初號機覺醒款）、大隱藏2款（麗、明日香懷表款）及番外隱（Extra Secret，發售時未公開造型）。角色款多附吊飾；圖片為產品展示效果，以實物為準。售價、盲盒概率（番外隱除外）與尺寸原文未列，未確認。</p><h4>詳情</h4><p>番外隱本體不放入盒中，盒內除常規配置外隨機附贈番外隱兌換卡一張，憑卡在購買處聯絡商家預約兌換，或聯絡 BOXFUN 客服兌換番外隱手表禮盒。</p><h4>相關資訊</h4><p>後續記錄：<a href=\"/news/weibo-maihe-time-completion-secret-20260306/\">番外隱腕表解禁</a>（2026年3月6日，全球限量500只、概率1/1440）。</p><h4>2026-03-06｜EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁</h4><h4>概要</h4><p>EVANGELION × 麥和「時間補完計劃」（Time Instrumentality Project）系列腕表的「番外隱」（Extra Secret）2026年3月6日（星期五）解禁。產品為系列腕表番外隱型號，全球限量500只，出現概率1/1440。</p><h4>詳情</h4><p>兌換規則：番外隱手表本體不放入盲盒；在線上或線下授權店購買系列腕表時，盒內除常規盲盒配置外隨機附贈番外隱兌換卡一張，憑卡在購買處聯絡商家預約兌換，或聯絡 BOXFUN 客服（麥和小助理）兌換番外隱手表禮盒。每支番外隱僅可兌換一次，兌換卡及編碼須妥善保管。</p><h4>詳情</h4><p>禮盒配置：典藏紀念禮盒1個、番外隱可替換手表主體1只、可替換表圈3個、可替換實心不鏽鋼帶1條、專屬身份卡1張、專屬操作手冊1本。規格（海報圖）：不鏽鋼表殼、鋁表圈電染工藝、炫彩玻璃、圈口螺旋結構三表圈可替換、內外雙色超纖壓紋皮革表帶、日本進口 Miyota 2115 單曆機芯。圖片為展示效果，以實物為準；售價原文未列，未確認。</p><h4>相關資訊</h4><p>前期發售記錄：<a href=\"/news/weibo-maihe-time-completion-watches-launch-20251128/\">EVANGELION × 麥和「時間補完計劃」腕表發售</a>（2025年11月28日起）。</p>",
+      "<h4>聯動概要</h4><p>EVANGELION × 麥和「時間補完計劃」系列腕表番外隱 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，憑盒內隨機兌換卡兌換禮盒；售價未確認。</p><h4>內容與展開</h4><p>番外隱本體不入盲盒，兌換卡隨機附於線上／線下授權店售賣的系列腕表盒內，每支僅兌換一次；禮盒含典藏禮盒、可替換手表主體、3 個表圈、不鏽鋼帶、身份卡與操作手冊。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>中國資訊</h4><p>中國官方微博補充：EVANGELION × 麥和幾盒番 BOXFUN 時間補完計劃腕表 2025 年 11 月 28 日起發售，渠道為幾盒番旗艦店與麥和潮玩旗艦店，其後麥和旗艦店等渠道公布；12 月 15 日公開實拍圖，番外隱本體不入盒，盒內隨機附番外隱兌換卡，憑卡於購買處或 BOXFUN 客服預約兌換禮盒。微博原文：https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p><h4>2025-11-28｜EVANGELION × 麥和「時間補完計劃」腕表發售</h4><h4>概要</h4><p>EVANGELION × 麥和幾盒番 BOXFUN「時間補完計劃」（Time Instrumentality Project）系列腕表2025年11月28日（星期五）起發售，首發渠道為淘寶幾盒番旗艦店同小紅書麥和潮玩旗艦店；11月30日（星期日）官方再以產品展示影片公布，12月15日（星期一）公開實拍圖，發售渠道同時列出抖音麥和潮玩旗艦店同天貓麥和旗艦店。</p><h4>詳情</h4><p>全系列16款（總覽圖）：真嗣、薰、麗、明日香、真理、美里、第四使徒、NERV、零號機、初號機、2號機、小隱藏2款（初號機吊墜款、初號機覺醒款）、大隱藏2款（麗、明日香懷表款）及番外隱（Extra Secret，發售時未公開造型）。角色款多附吊飾；圖片為產品展示效果，以實物為準。售價、盲盒概率（番外隱除外）同尺寸原文未列，未確認。</p><h4>詳情</h4><p>番外隱本體唔放入盒中，盒內除常規配置外隨機附贈番外隱兌換卡一張，憑卡喺購買處聯絡商家預約兌換，或聯絡 BOXFUN 客服兌換番外隱手表禮盒。</p><h4>相關資訊</h4><p>後續記錄：<a href=\"/news/weibo-maihe-time-completion-secret-20260306/\">番外隱腕表解禁</a>（2026年3月6日，全球限量500只、概率1/1440）。</p><h4>2026-03-06｜EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁</h4><h4>概要</h4><p>EVANGELION × 麥和「時間補完計劃」（Time Instrumentality Project）系列腕表嘅「番外隱」（Extra Secret）2026年3月6日（星期五）解禁。產品為系列腕表番外隱型號，全球限量500只，出現概率1/1440。</p><h4>詳情</h4><p>兌換規則：番外隱手表本體唔放入盲盒；喺線上或線下授權店購買系列腕表時，盒內除常規盲盒配置外隨機附贈番外隱兌換卡一張，憑卡喺購買處聯絡商家預約兌換，或聯絡 BOXFUN 客服（麥和小助理）兌換番外隱手表禮盒。每支番外隱僅可兌換一次，兌換卡及編碼須妥善保管。</p><h4>詳情</h4><p>禮盒配置：典藏紀念禮盒1個、番外隱可替換手表主體1只、可替換表圈3個、可替換實心唔鏽鋼帶1條、專屬身份卡1張、專屬操作手冊1本。規格（海報圖）：唔鏽鋼表殼、鋁表圈電染工藝、炫彩玻璃、圈口螺旋結構三表圈可替換、內外雙色超纖壓紋皮革表帶、日本進口 Miyota 2115 單曆機芯。圖片為展示效果，以實物為準；售價原文未列，未確認。</p><h4>相關資訊</h4><p>前期發售記錄：<a href=\"/news/weibo-maihe-time-completion-watches-launch-20251128/\">EVANGELION × 麥和「時間補完計劃」腕表發售</a>（2025年11月28日起）。</p>",
+      "<h4>联动概要</h4><p>EVANGELION × 麦和“时间补完计划”系列腕表番外隐 2026 年 3 月 6 日解禁，全球限量 500 只、概率 1/1440，凭盒内随机兑换卡兑换礼盒；售价未确认。</p><h4>内容与展开</h4><p>番外隐本体不入盲盒，兑换卡随机附于线上／线下授权店售卖的系列腕表盒内，每支仅兑换一次；礼盒含典藏礼盒、可替换手表主体、3 个表圈、不锈钢带、身份卡与操作手册。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>中国信息</h4><p>中国官方微博补充：EVANGELION × 麦和几盒番 BOXFUN 时间补完计划腕表 2025 年 11 月 28 日起发售，渠道为几盒番旗舰店与麦和潮玩旗舰店，其后麦和旗舰店等渠道公布；12 月 15 日公开实拍图，番外隐本体不入盒，盒内随机附番外隐兑换卡，凭卡于购买处或 BOXFUN 客服预约兑换礼盒。微博原文：https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p><h4>2025-11-28｜EVANGELION × 麦和「时间补完计划」腕表发售</h4><h4>概要</h4><p>EVANGELION × 麦和幾盒番 BOXFUN「时间補完計劃」（Time Instrumentality Project）系列腕表2025年11月28日（星期五）起发售，首发渠道为淘寶幾盒番旗艦店与小紅书麦和潮玩旗艦店；11月30日（星期日）官方再以產品展示影片公布，12月15日（星期一）公开实拍图，发售渠道同时列出抖音麦和潮玩旗艦店与天貓麦和旗艦店。</p><h4>详情</h4><p>全系列16款（总览图）：真嗣、薰、丽、明日香、真理、美里、第四使徒、NERV、零号机、初号机、2号机、小隐藏2款（初号机吊坠款、初号机觉醒款）、大隐藏2款（丽、明日香怀表款）及番外隐（Extra Secret，发售时未公开造型）。角色款多附吊饰；图片为產品展示效果，以实物为準。售价、盲盒概率（番外隐除外）与尺寸原文未列，未確认。</p><h4>详情</h4><p>番外隐本体不放入盒中，盒内除常規配置外随机附贈番外隐兌換卡一张，憑卡在购买处联絡商家预约兌換，或联絡 BOXFUN 客服兌換番外隐手表禮盒。</p><h4>相关信息</h4><p>后续记录：<a href=\"/news/weibo-maihe-time-completion-secret-20260306/\">番外隐腕表解禁</a>（2026年3月6日，全球限量500只、概率1/1440）。</p><h4>2026-03-06｜EVANGELION × 麦和“时间补完计划”番外隐腕表解禁</h4><h4>概要</h4><p>EVANGELION × 麦和「时间補完計劃」（Time Instrumentality Project）系列腕表的「番外隐」（Extra Secret）2026年3月6日（星期五）解禁。產品为系列腕表番外隐型号，全球限量500只，出现概率1/1440。</p><h4>详情</h4><p>兌換規則：番外隐手表本体不放入盲盒；在線上或線下授權店购买系列腕表时，盒内除常規盲盒配置外随机附贈番外隐兌換卡一张，憑卡在购买处联絡商家预约兌換，或联絡 BOXFUN 客服（麦和小助理）兌換番外隐手表禮盒。每支番外隐僅可兌換一次，兌換卡及編碼须妥善保管。</p><h4>详情</h4><p>禮盒配置：典藏紀念禮盒1个、番外隐可替換手表主体1只、可替換表圈3个、可替換实心不鏽鋼帶1条、专属身份卡1张、专属操作手冊1本。規格（海報图）：不鏽鋼表殼、鋁表圈电染工艺、炫彩玻璃、圈口螺旋结構三表圈可替換、内外双色超纖壓紋皮革表帶、日本进口 Miyota 2115 單曆机芯。图片为展示效果，以实物为準；售价原文未列，未確认。</p><h4>相关信息</h4><p>前期发售记录：<a href=\"/news/weibo-maihe-time-completion-watches-launch-20251128/\">EVANGELION × 麦和「时间補完計劃」腕表发售</a>（2025年11月28日起）。</p>",
+      "<h4>Overview</h4><p>The EVANGELION × Maihe “Time Completion Project” secret watch was revealed 6 Mar 2026, limited to 500 worldwide at 1/1440 odds, redeemed with a random in-box card; price unconfirmed.</p><h4>Content</h4><p>The secret watch itself is not in blind boxes; redemption cards are randomly packed in series watches at authorised online/offline stores, one redemption each. The gift box includes the watch body, three bezels, steel strap, identity card and manual.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>China update</h4><p>China update: EVANGELION × Maihe BOXFUN Time Completion watches went on sale 28 Nov 2025 via BOXFUN and Maihe flagship stores; photos followed 15 Dec, the secret watch is not boxed, a random redemption card inside exchanges for its gift box via seller or BOXFUN service. Weibo: https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p><h4>2025-11-28｜EVANGELION × Maihe “Time Completion” watches on sale</h4><h4>Overview</h4><p>The EVANGELION x Maihe BOXFUN Time Instrumentality Project watch series went on sale from Friday 28 November 2025 via the BOXFUN Taobao flagship and Maihe Xiaohongshu flagship; a product video followed on Sunday 30 November, and real-product photos on Monday 15 December listing the Maihe Douyin and Tmall flagships as channels.</p><h4>Details</h4><p>Sixteen designs in the overview grid: Shinji, Kaworu, Rei, Asuka, Mari, Misato, 4th Angel, NERV, EVA-00, EVA-01, EVA-02, two Secret designs (Unit-01 pendant and awakened Unit-01), two Super Secret pocket watches (Rei and Asuka) and the Extra Secret, unrevealed at launch. Character models mostly carry charms; images are display renders. Price, blind-box odds (except Extra Secret) and sizes were not stated and are unconfirmed.</p><h4>Details</h4><p>The Extra Secret watch is not in the box; a redemption card is randomly included on top of the regular contents, redeemable by booking at the place of purchase or via BOXFUN customer service.</p><h4>Related</h4><p>Follow-up: <a href=\"/news/weibo-maihe-time-completion-secret-20260306/\">Extra Secret revealed</a> on 6 March 2026, 500 worldwide at 1/1440 odds.</p><h4>2026-03-06｜EVANGELION × Maihe “Time Completion” secret watch revealed</h4><h4>Overview</h4><p>The Extra Secret watch in the EVANGELION x Maihe Time Instrumentality Project series was revealed on Friday 6 March 2026: a secret model limited to 500 pieces worldwide, at 1/1440 odds.</p><h4>Details</h4><p>Redemption: the watch itself is not inside the blind box. Boxes bought at authorised online or offline stores randomly include an Extra Secret redemption card on top of the regular blind-box contents; holders book redemption at the place of purchase or via BOXFUN customer service (Maihe assistant) for the Extra Secret gift box. Each piece redeems once only; keep the card and its code safe.</p><h4>Details</h4><p>Gift box: collector's gift box, one interchangeable Extra Secret watch body, three interchangeable bezels, one solid stainless-steel strap, identity card and manual. Specifications from the poster: stainless-steel case, electro-dyed aluminium bezels, iridescent glass, screw-down bezel mount with three swappable bezels, two-tone microfibre embossed strap, Japanese Miyota 2115 single-calendar movement. Images are display renders; price was not stated and is unconfirmed.</p><h4>Related</h4><p>Earlier stage: <a href=\"/news/weibo-maihe-time-completion-watches-launch-20251128/\">Time Completion watches on sale</a> from 28 November 2025.</p>",
+      "<h4>概要</h4><p>EVANGELION×麦和「時間補完計画」番外隠し時計が2026年3月6日に解禁。世界500個限定、確率1/1440、箱内ランダム交換カードでギフトボックスと交換。価格は未確認。</p><h4>内容と展開</h4><p>番外隠し本体はブラインドボックスに入らず、交換カードが正規オンライン／店舗のシリーズ時計にランダム封入、各1回のみ交換可。ギフトボックスに本体、ベゼル3個、ステンレスバンド、IDカード、手冊が入る。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>中国情報</h4><p>中国情報：EVANGELION×麦和BOXFUN時間補完計画腕時計が2025年11月28日に発売、BOXFUNと麦和旗艦店。12月15日に実写公開、番外隠本体は箱に入らず、ランダム引換カードで販売店かBOXFUN客服から礼盒交換。微博：https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p><h4>2025-11-28｜EVANGELION×麦和「時間補完計画」腕時計発売</h4><h4>概要</h4><p>EVANGELION×麦和幾盒番BOXFUN「時間補完計画」（Time Instrumentality Project）シリーズ腕時計が2025年11月28日（金）から発売。初回渠道は淘宝・幾盒番旗艦店と小紅書・麦和潮玩旗艦店。11月30日（日）に製品動画、12月15日（月）に実写写真を公開し、抖音・麦和潮玩旗艦店と天猫・麦和旗艦店も渠道に挙げた。</p><h4>詳細</h4><p>全16種：シンジ、カヲル、レイ、アスカ、マリ、ミサト、第四使徒、NERV、零号機、初号機、2号機、小隠蔵2種（初号機ペンダント、初号機覚醒）、大隠蔵2種（レイ、アスカの懐中時計）、番外隠（発売時未公開）。価格・確率（番外隠除く）・サイズは未掲載で未確認。</p><h4>詳細</h4><p>番外隠本体は箱に入らず、交換カードがランダム封入され、購入先予約またはBOXFUNカスタマーサービスでギフトボックスと交換。</p><h4>関連情報</h4><p>後続：<a href=\"/news/weibo-maihe-time-completion-secret-20260306/\">番外隠解禁</a>（2026年3月6日、世界500個、1/1440）。</p><h4>2026-03-06｜EVANGELION×麦和「時間補完計画」番外隠し時計解禁</h4><h4>概要</h4><p>EVANGELION×麦和「時間補完計画」（Time Instrumentality Project）シリーズ腕時計の「番外隠」（Extra Secret）が2026年3月6日（金）に解禁。世界500個限定、確率1/1440。</p><h4>詳細</h4><p>交換ルール：本体はブラインドボックスに入らず、オンライン・実店舗の正規店で購入した箱に通常配置に加え交換カードがランダム封入。購入先で予約するか BOXFUN カスタマーサービス（麦和小助理）でギフトボックスと交換。各個体1回のみ交換可、カードとコードを保管すること。</p><h4>詳細</h4><p>ギフトボックス内容：典蔵記念ボックス、可換式本体1個、交換ベゼル3個、実心ステンレスバンド1本、専用IDカード、操作マニュアル。仕様（ポスター）：ステンレスケース、アルミベゼル電染加工、虹色ガラス、ねじ込み式でベゼル3種交換可、内外2色マイクロファイバー型押しストラップ、日本製 Miyota 2115 単暦ムーブメント。価格は未掲載で未確認。</p><h4>関連情報</h4><p>前期記録：<a href=\"/news/weibo-maihe-time-completion-watches-launch-20251128/\">時間補完計画腕時計発売</a>（2025年11月28日から）。</p>",
+      "<h4>개요</h4><p>EVANGELION×마이허 “시간 보완 계획” 히든 시계가 2026년 3월 6일 공개됐다. 전 세계 500개 한정, 확률 1/1440, 박스 내 랜덤 교환 카드로 기프트박스 교환. 가격 미확인.</p><h4>내용과 전개</h4><p>히든 시계 본체는 블라인드박스에 없고 교환 카드가 공식 온라인/오프라인 시리즈 시계에 랜덤 봉입, 각 1회 교환. 기프트박스에 본체, 베젤 3개, 스테인리스 스트랩, ID 카드, 설명서 포함.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>중국 정보</h4><p>중국 정보: EVANGELION×마이허 BOXFUN 시간 보완 계획 시계가 2025년 11월 28일 발매, BOXFUN과 마이허 플래그십. 12월 15일 실물 사진, 번외 히든 본체는 상자에 없고 랜덤 교환 카드로 판매처나 BOXFUN 고객센터에서 선물 상자 교환. 웨이보: https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p><h4>2025-11-28｜EVANGELION × 마이허 「시간 보완 계획」 손목시계 발매</h4><h4>개요</h4><p>EVANGELION×마이허 BOXFUN 시간 보완 계획 시계가 2025년 11월 28일부터 타오바오 지허판·샤오홍슈 마이허 플래그십에서 발매됐고, 11월 30일 영상, 12월 15일 실물 사진과 더우인·티몰 채널이 공개됐다.</p><h4>상세</h4><p>전 16종: 신지, 카오루, 레이, 아스카, 마리, 미사토, 제4사도, NERV, 0호기, 초호기, 2호기, 시크릿 2종, 슈퍼 시크릿 회중시계 2종, 번외 히든. 가격·확률·크기 미확인.</p><h4>상세</h4><p>번외 히든 본체는 상자에 없고 교환 카드가 무작위 동봉된다.</p><h4>관련 정보</h4><p>후속 기록은 관련 링크 참조.</p><h4>2026-03-06｜EVANGELION×마이허 “시간 보완 계획” 히든 시계 공개</h4><h4>개요</h4><p>EVANGELION×마이허 시간 보완 계획 시리즈의 번외 히든 시계가 2026년 3월 6일 공개됐다. 전 세계 500개 한정, 확률 1/1440.</p><h4>상세</h4><p>본체는 블라인드 박스에 들어가지 않고, 정규 온·오프라인 매장 구매 상자에 교환 카드가 무작위 동봉된다. 구매처 예약 또는 BOXFUN 고객센터로 기프트박스 교환, 개체당 1회만 가능.</p><h4>상세</h4><p>구성: 기념 박스, 교체형 본체, 베젤 3개, 스테인리스 스트랩, ID 카드, 매뉴얼. 스테인리스 케이스, 알루미늄 베젤, 무지갯빛 유리, 미요타 2115 무브먼트. 가격 미확인.</p><h4>관련 정보</h4><p>전기 기록은 관련 링크 참조.</p>",
+      "<h4>Resumen</h4><p>Reloj secreto EVANGELION × Maihe revelado el 6 mar 2026, 500 en el mundo, probabilidad 1/1440, canje con tarjeta; precio sin confirmar.</p><h4>Contenido</h4><p>El reloj no va en la caja ciega; tarjeta aleatoria en relojes de la serie, un canje por reloj. Caja con cuerpo, tres biseles, correa de acero, tarjeta y manual.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>Actualización China</h4><p>China: relojes Time Completion desde el 28 nov 2025 en BOXFUN y Maihe; fotos el 15 dic, secreto con tarjeta de canje. Weibo: https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p><h4>2025-11-28｜Relojes EVANGELION × Maihe “Time Completion” a la venta</h4><h4>Resumen</h4><p>La serie EVANGELION × Maihe BOXFUN Time Instrumentality Project salió a la venta el viernes 28 de noviembre de 2025 en Taobao BOXFUN y Xiaohongshu Maihe; vídeo el 30 de noviembre y fotos reales el 15 de diciembre con canales Douyin y Tmall.</p><h4>Detalles</h4><p>Dieciséis diseños: Shinji, Kaworu, Rei, Asuka, Mari, Misato, 4.º Ángel, NERV, EVA-00, EVA-01, EVA-02, dos Secret, dos Super Secret de bolsillo y Extra Secret. Precio y probabilidades sin confirmar.</p><h4>Detalles</h4><p>El Extra Secret no va en la caja; tarjeta de canje aleatoria.</p><h4>Relacionado</h4><p>Continuación en el enlace relacionado.</p><h4>2026-03-06｜Reloj secreto EVANGELION × Maihe</h4><h4>Resumen</h4><p>El reloj Extra Secret de EVANGELION × Maihe Time Instrumentality Project se reveló el viernes 6 de marzo de 2026: 500 piezas en el mundo, probabilidad 1/1440.</p><h4>Detalles</h4><p>El reloj no va en la caja ciega; las cajas de tiendas autorizadas incluyen al azar una tarjeta de canje para reservar la caja de regalo en la tienda o vía BOXFUN. Un solo canje por pieza.</p><h4>Detalles</h4><p>Caja: estuche, cuerpo intercambiable, tres biseles, correa de acero, tarjeta de identidad y manual. Caja de acero, biseles de aluminio, cristal iridiscente, movimiento Miyota 2115. Precio sin confirmar.</p><h4>Relacionado</h4><p>Etapa anterior en el enlace relacionado.</p>",
+      "<h4>Aperçu</h4><p>Montre secrète EVANGELION × Maihe révélée le 6 mars 2026, 500 exemplaires, probabilité 1/1440, échange par carte ; prix non confirmé.</p><h4>Contenu</h4><p>La montre n’est pas dans la blind box ; carte aléatoire dans les montres de la série, un échange par montre. Coffret avec corps, trois lunettes, bracelet acier, carte et manuel.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>Infos Chine</h4><p>Chine : montres Time Completion dès le 28 nov. 2025 chez BOXFUN et Maihe ; photos le 15 déc., secret par carte d’échange. Weibo : https://weibo.com/3173412402/QfUDofTFX https://weibo.com/3173412402/QixfXm2oz</p><h4>2025-11-28｜Montres EVANGELION × Maihe « Time Completion » en vente</h4><h4>Aperçu</h4><p>La série EVANGELION × Maihe BOXFUN Time Instrumentality Project est en vente depuis le vendredi 28 novembre 2025 via Taobao BOXFUN et Xiaohongshu Maihe ; vidéo le 30 novembre, photos réelles le 15 décembre avec Douyin et Tmall.</p><h4>Détails</h4><p>Seize modèles : Shinji, Kaworu, Rei, Asuka, Mari, Misato, 4e Ange, NERV, EVA-00, EVA-01, EVA-02, deux Secret, deux Super Secret gousset et Extra Secret. Prix et probabilités non confirmés.</p><h4>Détails</h4><p>L'Extra Secret n'est pas dans la boîte ; carte d'échange aléatoire.</p><h4>Liens</h4><p>Suite dans le lien lié.</p><h4>2026-03-06｜Montre secrète EVANGELION × Maihe</h4><h4>Aperçu</h4><p>La montre Extra Secret EVANGELION × Maihe Time Instrumentality Project a été révélée le vendredi 6 mars 2026 : 500 exemplaires, probabilité 1/1440.</p><h4>Détails</h4><p>La montre n'est pas dans la boîte aveugle ; une carte d'échange aléatoire permet de réserver le coffret en magasin ou via BOXFUN. Un seul échange par pièce.</p><h4>Détails</h4><p>Coffret : écrin, corps interchangeable, trois lunettes, bracelet acier, carte d'identité et manuel. Boîtier acier, lunettes aluminium, verre iridescent, mouvement Miyota 2115. Prix non confirmé.</p><h4>Liens</h4><p>Étape antérieure dans le lien lié.</p>"
+    ],
+    "alt": [
+      "EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁 — 相關圖片",
+      "EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁 — 相關圖片",
+      "EVANGELION × 麦和“时间补完计划”番外隐腕表解禁 — 相關圖片",
+      "EVANGELION × Maihe “Time Completion” secret watch revealed — 相關圖片",
+      "EVANGELION×麦和「時間補完計画」番外隠し時計解禁 — 相關圖片",
+      "EVANGELION×마이허 “시간 보완 계획” 히든 시계 공개 — 相關圖片",
+      "Reloj secreto EVANGELION × Maihe — 相關圖片",
+      "Montre secrète EVANGELION × Maihe — 相關圖片"
+    ],
+    "gal1": [
+      "全16款總覽圖（真嗣至番外隱）",
+      "全16款總覽圖（真嗣至番外隱）",
+      "全16款总览图（真嗣至番外隐）",
+      "All 16 designs overview grid, Shinji to Extra Secret",
+      "All 16 designs overview grid, Shinji to Extra Secretの画像",
+      "All 16 designs overview grid, Shinji to Extra Secret 이미지",
+      "Imagen: All 16 designs overview grid, Shinji to Extra Secret",
+      "Image : All 16 designs overview grid, Shinji to Extra Secret"
+    ],
+    "gal2": [
+      "真嗣款腕表海報",
+      "真嗣款腕表海報",
+      "真嗣款腕表海報",
+      "Shinji watch poster",
+      "Shinji watch posterの画像",
+      "Shinji watch poster 이미지",
+      "Imagen: Shinji watch poster",
+      "Image : Shinji watch poster"
+    ],
+    "gal3": [
+      "薰款腕表海報",
+      "薰款腕表海報",
+      "薰款腕表海報",
+      "Kaworu watch poster",
+      "Kaworu watch posterの画像",
+      "Kaworu watch poster 이미지",
+      "Imagen: Kaworu watch poster",
+      "Image : Kaworu watch poster"
+    ],
+    "gal4": [
+      "麗款腕表海報",
+      "麗款腕表海報",
+      "丽款腕表海報",
+      "Rei watch poster",
+      "Rei watch posterの画像",
+      "Rei watch poster 이미지",
+      "Imagen: Rei watch poster",
+      "Image : Rei watch poster"
+    ],
+    "gal5": [
+      "明日香款腕表海報",
+      "明日香款腕表海報",
+      "明日香款腕表海報",
+      "Asuka watch poster",
+      "Asuka watch posterの画像",
+      "Asuka watch poster 이미지",
+      "Imagen: Asuka watch poster",
+      "Image : Asuka watch poster"
+    ],
+    "gal6": [
+      "真理款腕表海報",
+      "真理款腕表海報",
+      "真理款腕表海報",
+      "Mari watch poster",
+      "Mari watch posterの画像",
+      "Mari watch poster 이미지",
+      "Imagen: Mari watch poster",
+      "Image : Mari watch poster"
+    ],
+    "gal7": [
+      "美里款腕表海報",
+      "美里款腕表海報",
+      "美里款腕表海報",
+      "Misato watch poster",
+      "Misato watch posterの画像",
+      "Misato watch poster 이미지",
+      "Imagen: Misato watch poster",
+      "Image : Misato watch poster"
+    ],
+    "gal8": [
+      "第四使徒款腕表海報",
+      "第四使徒款腕表海報",
+      "第四使徒款腕表海報",
+      "4th Angel watch poster",
+      "4th Angel watch posterの画像",
+      "4th Angel watch poster 이미지",
+      "Imagen: 4th Angel watch poster",
+      "Image : 4th Angel watch poster"
+    ],
+    "gal9": [
+      "NERV款腕表海報（人類補完計劃字樣）",
+      "NERV款腕表海報（人類補完計劃字樣）",
+      "NERV款腕表海報（人类補完計劃字樣）",
+      "NERV watch poster with Human Instrumentality Project lettering",
+      "NERV watch poster with Human Instrumentality Project letteringの画像",
+      "NERV watch poster with Human Instrumentality Project lettering 이미지",
+      "Imagen: NERV watch poster with Human Instrumentality Project lettering",
+      "Image : NERV watch poster with Human Instrumentality Project lettering"
+    ],
+    "gal10": [
+      "零號機款腕表海報",
+      "零號機款腕表海報",
+      "零号机款腕表海報",
+      "EVA-00 watch poster",
+      "EVA-00 watch posterの画像",
+      "EVA-00 watch poster 이미지",
+      "Imagen: EVA-00 watch poster",
+      "Image : EVA-00 watch poster"
+    ],
+    "gal11": [
+      "初號機款腕表海報",
+      "初號機款腕表海報",
+      "初号机款腕表海報",
+      "EVA-01 watch poster",
+      "EVA-01 watch posterの画像",
+      "EVA-01 watch poster 이미지",
+      "Imagen: EVA-01 watch poster",
+      "Image : EVA-01 watch poster"
+    ],
+    "gal12": [
+      "2號機款腕表海報",
+      "2號機款腕表海報",
+      "2号机款腕表海報",
+      "EVA-02 watch poster",
+      "EVA-02 watch posterの画像",
+      "EVA-02 watch poster 이미지",
+      "Imagen: EVA-02 watch poster",
+      "Image : EVA-02 watch poster"
+    ],
+    "gal13": [
+      "小隱藏初號機吊墜款海報",
+      "小隱藏初號機吊墜款海報",
+      "小隐藏初号机吊坠款海報",
+      "Secret Unit-01 pendant poster",
+      "Secret Unit-01 pendant posterの画像",
+      "Secret Unit-01 pendant poster 이미지",
+      "Imagen: Secret Unit-01 pendant poster",
+      "Image : Secret Unit-01 pendant poster"
+    ],
+    "gal14": [
+      "小隱藏初號機覺醒款海報",
+      "小隱藏初號機覺醒款海報",
+      "小隐藏初号机觉醒款海報",
+      "Secret awakened Unit-01 watch poster",
+      "Secret awakened Unit-01 watch posterの画像",
+      "Secret awakened Unit-01 watch poster 이미지",
+      "Imagen: Secret awakened Unit-01 watch poster",
+      "Image : Secret awakened Unit-01 watch poster"
+    ],
+    "gal15": [
+      "大隱藏麗懷表款海報",
+      "大隱藏麗懷表款海報",
+      "大隐藏丽怀表款海報",
+      "Super Secret Rei pocket watch poster",
+      "Super Secret Rei pocket watch posterの画像",
+      "Super Secret Rei pocket watch poster 이미지",
+      "Imagen: Super Secret Rei pocket watch poster",
+      "Image : Super Secret Rei pocket watch poster"
+    ],
+    "gal16": [
+      "大隱藏明日香懷表款海報",
+      "大隱藏明日香懷表款海報",
+      "大隐藏明日香怀表款海報",
+      "Super Secret Asuka pocket watch poster",
+      "Super Secret Asuka pocket watch posterの画像",
+      "Super Secret Asuka pocket watch poster 이미지",
+      "Imagen: Super Secret Asuka pocket watch poster",
+      "Image : Super Secret Asuka pocket watch poster"
+    ],
+    "gal17": [
+      "真嗣款實拍",
+      "真嗣款實拍",
+      "真嗣款实拍",
+      "Shinji watch product photo",
+      "Shinji watch product photoの画像",
+      "Shinji watch product photo 이미지",
+      "Imagen: Shinji watch product photo",
+      "Image : Shinji watch product photo"
+    ],
+    "gal18": [
+      "薰款實拍",
+      "薰款實拍",
+      "薰款实拍",
+      "Kaworu watch product photo",
+      "Kaworu watch product photoの画像",
+      "Kaworu watch product photo 이미지",
+      "Imagen: Kaworu watch product photo",
+      "Image : Kaworu watch product photo"
+    ],
+    "gal19": [
+      "麗款實拍",
+      "麗款實拍",
+      "丽款实拍",
+      "Rei watch product photo",
+      "Rei watch product photoの画像",
+      "Rei watch product photo 이미지",
+      "Imagen: Rei watch product photo",
+      "Image : Rei watch product photo"
+    ],
+    "gal20": [
+      "明日香款實拍",
+      "明日香款實拍",
+      "明日香款实拍",
+      "Asuka watch product photo",
+      "Asuka watch product photoの画像",
+      "Asuka watch product photo 이미지",
+      "Imagen: Asuka watch product photo",
+      "Image : Asuka watch product photo"
+    ],
+    "gal21": [
+      "真理款實拍",
+      "真理款實拍",
+      "真理款实拍",
+      "Mari watch product photo",
+      "Mari watch product photoの画像",
+      "Mari watch product photo 이미지",
+      "Imagen: Mari watch product photo",
+      "Image : Mari watch product photo"
+    ],
+    "gal22": [
+      "美里款實拍",
+      "美里款實拍",
+      "美里款实拍",
+      "Misato watch product photo",
+      "Misato watch product photoの画像",
+      "Misato watch product photo 이미지",
+      "Imagen: Misato watch product photo",
+      "Image : Misato watch product photo"
+    ],
+    "gal23": [
+      "第四使徒款實拍",
+      "第四使徒款實拍",
+      "第四使徒款实拍",
+      "4th Angel watch product photo",
+      "4th Angel watch product photoの画像",
+      "4th Angel watch product photo 이미지",
+      "Imagen: 4th Angel watch product photo",
+      "Image : 4th Angel watch product photo"
+    ],
+    "gal24": [
+      "NERV款實拍",
+      "NERV款實拍",
+      "NERV款实拍",
+      "NERV watch product photo",
+      "NERV watch product photoの画像",
+      "NERV watch product photo 이미지",
+      "Imagen: NERV watch product photo",
+      "Image : NERV watch product photo"
+    ],
+    "gal25": [
+      "初號機款實拍",
+      "初號機款實拍",
+      "初号机款实拍",
+      "EVA-01 watch product photo",
+      "EVA-01 watch product photoの画像",
+      "EVA-01 watch product photo 이미지",
+      "Imagen: EVA-01 watch product photo",
+      "Image : EVA-01 watch product photo"
+    ],
+    "gal26": [
+      "模特兒佩戴小隱藏初號機吊墜實拍",
+      "模特兒佩戴小隱藏初號機吊墜實拍",
+      "模特儿佩戴小隐藏初号机吊坠实拍",
+      "Model wearing Secret Unit-01 pendant",
+      "Model wearing Secret Unit-01 pendantの画像",
+      "Model wearing Secret Unit-01 pendant 이미지",
+      "Imagen: Model wearing Secret Unit-01 pendant",
+      "Image : Model wearing Secret Unit-01 pendant"
+    ],
+    "gal27": [
+      "模特兒佩戴腕表實拍一",
+      "模特兒佩戴腕表實拍一",
+      "模特儿佩戴腕表实拍一",
+      "Model wearing watch, photo 1",
+      "Model wearing watch, photo 1の画像",
+      "Model wearing watch, photo 1 이미지",
+      "Imagen: Model wearing watch, photo 1",
+      "Image : Model wearing watch, photo 1"
+    ],
+    "gal28": [
+      "模特兒佩戴小隱藏覺醒款實拍",
+      "模特兒佩戴小隱藏覺醒款實拍",
+      "模特儿佩戴小隐藏觉醒款实拍",
+      "Model wearing Secret awakened watch",
+      "Model wearing Secret awakened watchの画像",
+      "Model wearing Secret awakened watch 이미지",
+      "Imagen: Model wearing Secret awakened watch",
+      "Image : Model wearing Secret awakened watch"
+    ],
+    "gal29": [
+      "手持麗大隱藏懷表實拍",
+      "手持麗大隱藏懷表實拍",
+      "手持丽大隐藏怀表实拍",
+      "Hand holding Rei Super Secret pocket watch",
+      "Hand holding Rei Super Secret pocket watchの画像",
+      "Hand holding Rei Super Secret pocket watch 이미지",
+      "Imagen: Hand holding Rei Super Secret pocket watch",
+      "Image : Hand holding Rei Super Secret pocket watch"
+    ],
+    "gal30": [
+      "雙模特兒佩戴明日香與零號機款實拍",
+      "雙模特兒佩戴明日香與零號機款實拍",
+      "双模特儿佩戴明日香与零号机款实拍",
+      "Two models wearing Asuka and EVA-00 watches",
+      "Two models wearing Asuka and EVA-00 watchesの画像",
+      "Two models wearing Asuka and EVA-00 watches 이미지",
+      "Imagen: Two models wearing Asuka and EVA-00 watches",
+      "Image : Two models wearing Asuka and EVA-00 watches"
+    ],
+    "gal31": [
+      "手持明日香大隱藏懷表實拍",
+      "手持明日香大隱藏懷表實拍",
+      "手持明日香大隐藏怀表实拍",
+      "Hand holding Asuka Super Secret pocket watch",
+      "Hand holding Asuka Super Secret pocket watchの画像",
+      "Hand holding Asuka Super Secret pocket watch 이미지",
+      "Imagen: Hand holding Asuka Super Secret pocket watch",
+      "Image : Hand holding Asuka Super Secret pocket watch"
+    ],
+    "gal32": [
+      "模特兒佩戴麗款實拍",
+      "模特兒佩戴麗款實拍",
+      "模特儿佩戴丽款实拍",
+      "Model wearing Rei watch",
+      "Model wearing Rei watchの画像",
+      "Model wearing Rei watch 이미지",
+      "Imagen: Model wearing Rei watch",
+      "Image : Model wearing Rei watch"
+    ],
+    "gal33": [
+      "模特兒佩戴腕表實拍二",
+      "模特兒佩戴腕表實拍二",
+      "模特儿佩戴腕表实拍二",
+      "Model wearing watch, photo 2",
+      "Model wearing watch, photo 2の画像",
+      "Model wearing watch, photo 2 이미지",
+      "Imagen: Model wearing watch, photo 2",
+      "Image : Model wearing watch, photo 2"
+    ],
+    "gal34": [
+      "模特兒佩戴小隱藏吊墜實拍",
+      "模特兒佩戴小隱藏吊墜實拍",
+      "模特儿佩戴小隐藏吊坠实拍",
+      "Model wearing Secret pendant",
+      "Model wearing Secret pendantの画像",
+      "Model wearing Secret pendant 이미지",
+      "Imagen: Model wearing Secret pendant",
+      "Image : Model wearing Secret pendant"
+    ],
+    "gal35": [
+      "番外隱禮盒配置與規格（表圈、鋼帶、Miyota 2115機芯）",
+      "番外隱禮盒配置與規格（表圈、鋼帶、Miyota 2115機芯）",
+      "番外隐禮盒配置与規格（表圈、鋼帶、Miyota 2115机芯）",
+      "Extra Secret gift box contents and specifications, bezels, steel strap, Miyota 2115",
+      "Extra Secret gift box contents and specifications, bezels, steel strap, Miyota 2115の画像",
+      "Extra Secret gift box contents and specifications, bezels, steel strap, Miyota 2115 이미지",
+      "Imagen: Extra Secret gift box contents and specifications, bezels, steel strap, Miyota 2115",
+      "Image : Extra Secret gift box contents and specifications, bezels, steel strap, Miyota 2115"
+    ],
+    "gal36": [
+      "番外隱典藏禮盒外盒（時間補完計劃字樣）",
+      "番外隱典藏禮盒外盒（時間補完計劃字樣）",
+      "番外隐典藏禮盒外盒（时间補完計劃字樣）",
+      "Extra Secret collector's outer box with Time Instrumentality Project lettering",
+      "Extra Secret collector's outer box with Time Instrumentality Project letteringの画像",
+      "Extra Secret collector's outer box with Time Instrumentality Project lettering 이미지",
+      "Imagen: Extra Secret collector's outer box with Time Instrumentality Project lettering",
+      "Image : Extra Secret collector's outer box with Time Instrumentality Project lettering"
+    ]
+  },
+  "publishedAt": "2025-11-28",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "related": [
+    "news:weibo-maihe-time-completion-watches-launch-20251128",
+    "news:weibo-maihe-time-completion-secret-20260306"
   ],
-  "alt": [
-   "EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁 — 相關圖片",
-   "EVANGELION × 麥和「時間補完計劃」番外隱腕表解禁 — 相關圖片",
-   "EVANGELION × 麦和“时间补完计划”番外隐腕表解禁 — 相關圖片",
-   "EVANGELION × Maihe “Time Completion” secret watch revealed — 相關圖片",
-   "EVANGELION×麦和「時間補完計画」番外隠し時計解禁 — 相關圖片",
-   "EVANGELION×마이허 “시간 보완 계획” 히든 시계 공개 — 相關圖片",
-   "Reloj secreto EVANGELION × Maihe — 相關圖片",
-   "Montre secrète EVANGELION × Maihe — 相關圖片"
-  ]
- },
- "publishedAt": "2025-11-28",
- "publishedStatus": "confirmed",
- "eventPeriod": null
+  "coverage": {
+    "sourceImages": 37,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-18"
 }

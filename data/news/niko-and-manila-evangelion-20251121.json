@@ -30,7 +30,7 @@
   "coverage": {
     "sourceImages": 0,
     "detailsChecked": true,
-    "imagesOmitted": "Official Instagram post images are carousel/video frames without stable direct files; no first-party still image included rather than using an expiring signed thumbnail."
+    "imagesOmitted": "First official Instagram post is a single key-visual image and a second post exists, but no stable direct image files were exposed and the second post could not be read in this run; total source image count unconfirmed, none kept rather than using expiring signed thumbnails. sourceImages 0 here means none kept, not zero in source."
   },
   "related": [
     "collab:t291",
@@ -109,5 +109,6 @@
       "Sede: niko and ..., SM Mall of Asia centro principal nivel 3",
       "Lieu : niko and ..., SM Mall of Asia centre principal niveau 3"
     ]
-  }
+  },
+  "updatedAt": "2026-12-18"
 }
