@@ -1,88 +1,325 @@
 {
- "id": "t24",
- "category": "products",
- "order": 172,
- "regions": [
-  "cn"
- ],
- "search": "EVA WEART 靈動創想 穿戴表 2026 |cat.collab",
- "searchIdx": 1220,
- "unconfirmed": false,
- "titleFallback": "EVA & 靈動創想 WEART 聯名限定穿戴表",
- "images": [
-  {
-   "src": "/assets/images/img-4604e2720b.webp",
-   "alt": "EVA & 靈動創想 WEART 聯名限定穿戴表 — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://weibo.com/3173412402/QyEyAAGPH",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-03-31"
+  "id": "t24",
+  "category": "products",
+  "order": 172,
+  "regions": [
+    "cn"
+  ],
+  "search": "EVA WEART 靈動創想 穿戴表 2026 |cat.collab 40mm 盲盒 配比 鋅合金 矽膠 夜光 13號機 8號機β 新2號機α 靈動創想 LDCX",
+  "searchIdx": 1220,
+  "unconfirmed": false,
+  "titleFallback": "EVA & 靈動創想 WEART 聯名限定穿戴表",
+  "images": [
+    {
+      "src": "/assets/images/img-4604e2720b.webp",
+      "alt": "EVA & 靈動創想 WEART 聯名限定穿戴表 — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4604e2720bd32b5c9328dc3ac9b90bcf.webp",
+      "alt": "WEART 穿戴手表主視覺",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-77539e54a3a3a4d53ce942796d7ad4aa.webp",
+      "alt": "WEART 產品細節展示",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-53333b84c39a6733d946e0ed82ee5635.webp",
+      "alt": "真嗣款",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-44d2889f36e585f3b814eb583d214654.webp",
+      "alt": "明日香款",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a99b09bc7c3e08706a316c9961462b67.webp",
+      "alt": "零（暫稱）款",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3f108d9bd0905249dcffd3cef534e156.webp",
+      "alt": "真理款",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3dc8e9a6cf5efbb7483441abfe244b94.webp",
+      "alt": "8 號機β款",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cf7d99c6d65bc40c686ebf7595fb6976.webp",
+      "alt": "新 2 號機α款",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f5786d58d3095aaf53ba3795089ff84a.webp",
+      "alt": "隱藏款 13 號機",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d5d8790e55e58c375ade50ab572a361a.webp",
+      "alt": "WEART 穿戴效果展示（實物）",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d30bda977984bdbbde771dce4291cadc.webp",
+      "alt": "WEART 夜光效果展示（實物）",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c8750cd9bc10c821f7f3e7093e808374.webp",
+      "alt": "WEART 全 7 款展示",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-04caa148b4d4a0e14a6dc433494794af.webp",
+      "alt": "WEART 專屬手表鐵盒",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a2afa66cd962ab7a160f56f9ba8e9e7e.webp",
+      "alt": "WEART 產品資訊及配比",
+      "altKey": "gal14",
+      "strip": 1
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://weibo.com/3173412402/QyEyAAGPH",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-03-31"
+    },
+    {
+      "href": "https://weibo.com/3173412402/QBofxtXoL",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-03-31"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5289113557139843",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-04-18"
+    }
+  ],
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "EVA & 靈動創想 WEART 聯名限定穿戴表",
+      "EVA & 靈動創想 WEART 聯名限定穿戴表",
+      "EVA & 灵动创想 WEART 联名限定穿戴表",
+      "EVA & Artverse WEART limited wearable watch",
+      "EVA＆霊動創想WEART限定ウェアラブル時計",
+      "EVA & 영동창상 WEART 한정 웨어러블 시계",
+      "Reloj WEART EVA & Artverse",
+      "Montre WEART EVA & Artverse"
+    ],
+    "o": [
+      "WEART",
+      "WEART",
+      "WEART",
+      "WEART",
+      "WEART",
+      "WEART",
+      "WEART",
+      "WEART"
+    ],
+    "s": [
+      "EVA & 靈動創想 WEART 聯名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常規＋1 隱藏），夜光表盤、鋅合金表盤配矽膠表帶；4 月 18 日影片再宣傳。售價未確認。",
+      "EVA & 靈動創想 WEART 聯名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常規＋1 隱藏），夜光表盤、鋅合金表盤配矽膠表帶；4 月 18 日影片再宣傳。售價未確認。",
+      "EVA & 灵动创想 WEART 联名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常规＋1 隐藏），夜光表盘、锌合金表盘配硅胶表带；4 月 18 日视频再宣传。售价未确认。",
+      "The EVA & Artverse WEART limited wearable watch was announced 31 Mar 2026 in seven designs (six regular plus one secret), luminous dial, zinc-alloy case and silicone strap; a video followed 18 April. Price unconfirmed.",
+      "EVA＆霊動創想WEART限定時計が2026年3月31日に発表。全7種（通常6＋シークレット1）、夜光文字盤、亜鉛合金ケースとシリコンバンド。4月18日に動画。価格は未確認。",
+      "EVA & 영동창상 WEART 한정 시계가 2026년 3월 31일 발표됐다. 전 7종(일반 6+히든 1), 야광 다이얼, 아연 합금 케이스와 실리콘 스트랩. 4월 18일 영상. 가격 미확인.",
+      "Reloj WEART EVA & Artverse anunciado el 31 mar 2026, siete diseños (seis y uno secreto), esfera luminosa; video el 18 abr. Precio sin confirmar.",
+      "Montre WEART EVA & Artverse annoncée le 31 mars 2026, sept modèles (six et un secret), cadran lumineux ; vidéo le 18 avr. Prix non confirmé."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>EVA & 靈動創想 WEART 聯名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常規＋1 隱藏），夜光表盤、鋅合金表盤配矽膠表帶；4 月 18 日影片再宣傳。售價未確認。</p><h4>內容與展開</h4><p>款式為真嗣、明日香、零、真理、8 號機β、新 2 號機與隱藏款 13 號機；官方稱進口電池 3 年續航。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>EVA & 靈動創想 WEART 聯名限定穿戴表</h4><h4>概要</h4><p>「新世紀福音戰士 & 靈動創想 WEART 聯名限定穿戴表」於 2026 年 3 月 31 日（星期二）18:00 公布，2026 年 4 月 18 日（星期六）18:00 再以影片宣傳。產品品名為「WEART 藝術穿戴手表－新世紀福音戰士新劇場版：終 系列」，屬盲盒產品。</p><h4>詳情</h4><p>共 7 款（6 常規＋1 隱藏）：真嗣、明日香、零（暫稱）、真理、8 號機β、新 2 號機α，以及隱藏款 13 號機（附掛扣）。圖示配比為常規款各 1:6、真嗣款 23:144、13 號機隱藏款 1:144，整盒款式不重複，並提醒理性消費。規格：表盤直徑 40mm，表殼鋅合金，表帶材質包括聚酯纖維／矽膠／尼龍織帶／PU 皮帶／金屬／不鏽鋼／ABS（按款式而異，原文未逐款對應）。夜光表盤、進口電池 3 年續航為品牌宣稱。包裝內容為 WEART 穿戴手表－EVA 系列第 1 彈手表 1 隻、說明書保修卡 1 張、身份卡 1 張，另有專屬手表鐵盒（單盒及整盒包裝圖示）。圖示有 0–3 歲不適用標誌。</p><h4>相關資訊</h4><p>原文未列售價、發售日期與購買渠道，未確認。品牌標誌同時見 LDCX 靈動創想與 SCLA 新創華。</p><p><a href=\"/news/weibo-weart-watch-20260331/\">EVA & 靈動創想 WEART 聯名限定穿戴表</a></p>",
+      "<h4>聯動概要</h4><p>EVA & 靈動創想 WEART 聯名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常規＋1 隱藏），夜光表盤、鋅合金表盤配矽膠表帶；4 月 18 日影片再宣傳。售價未確認。</p><h4>內容與展開</h4><p>款式為真嗣、明日香、零、真理、8 號機β、新 2 號機與隱藏款 13 號機；官方稱進口電池 3 年續航。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>EVA & 靈動創想 WEART 聯名限定穿戴表</h4><h4>概要</h4><p>「新世紀福音戰士 & 靈動創想 WEART 聯名限定穿戴表」2026 年 3 月 31 日（星期二）18:00 公布，4 月 18 日（星期六）18:00 再出影片宣傳。品名「WEART 藝術穿戴手表－新世紀福音戰士新劇場版：終 系列」，盲盒產品。</p><h4>詳情</h4><p>7 款（6 常規＋1 隱藏）：真嗣、明日香、零（暫稱）、真理、8 號機β、新 2 號機α、隱藏 13 號機（附掛扣）。配比常規各 1:6、真嗣 23:144、隱藏 1:144，整盒唔重複。表盤直徑 40mm，鋅合金表殼，表帶材質聚酯纖維／矽膠／尼龍織帶／PU 皮帶／金屬／不鏽鋼／ABS。夜光、進口電池 3 年續航係品牌宣稱。包裝有手表 1 隻、說明書保修卡、身份卡，另有鐵盒。圖示 0–3 歲不適用。</p><h4>相關資訊</h4><p>原文冇售價、發售日期同渠道，未確認。標誌有 LDCX 靈動創想同 SCLA 新創華。</p><p><a href=\"/news/weibo-weart-watch-20260331/\">EVA & 靈動創想 WEART 聯名限定穿戴表</a></p>",
+      "<h4>联动概要</h4><p>EVA & 灵动创想 WEART 联名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常规＋1 隐藏），夜光表盘、锌合金表盘配硅胶表带；4 月 18 日视频再宣传。售价未确认。</p><h4>内容与展开</h4><p>款式为真嗣、明日香、零、真理、8 号机β、新 2 号机与隐藏款 13 号机；官方称进口电池 3 年续航。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>EVA & 灵动创想 WEART 联名限定穿戴表</h4><h4>概要</h4><p>“新世纪福音战士 & 灵动创想 WEART 联名限定穿戴表”于 2026 年 3 月 31 日（星期二）18:00 公布，2026 年 4 月 18 日（星期六）18:00 再以视频宣传。产品品名为“WEART 艺术穿戴手表－新世纪福音战士新剧场版：终 系列”，属盲盒产品。</p><h4>详情</h4><p>共 7 款（6 常规＋1 隐藏）：真嗣、明日香、零（暂称）、真理、8 号机β、新 2 号机α，以及隐藏款 13 号机（附挂扣）。图示配比为常规款各 1:6、真嗣款 23:144、13 号机隐藏款 1:144，整盒款式不重复，并提醒理性消费。规格：表盘直径 40mm，表壳锌合金，表带材质包括聚酯纤维／硅胶／尼龙织带／PU 皮带／金属／不锈钢／ABS（按款式而异，原文未逐款对应）。夜光表盘、进口电池 3 年续航为品牌宣称。包装内容为 WEART 穿戴手表－EVA 系列第 1 弹手表 1 只、说明书保修卡 1 张、身份卡 1 张，另有专属手表铁盒（单盒及整盒包装图示）。图示有 0–3 岁不适用标志。</p><h4>相关信息</h4><p>原文未列售价、发售日期与购买渠道，未确认。品牌标志同时见 LDCX 灵动创想与 SCLA 新创华。</p><p><a href=\"/news/weibo-weart-watch-20260331/\">EVA & 灵动创想 WEART 联名限定穿戴表</a></p>",
+      "<h4>Overview</h4><p>The EVA & Artverse WEART limited wearable watch was announced 31 Mar 2026 in seven designs (six regular plus one secret), luminous dial, zinc-alloy case and silicone strap; a video followed 18 April. Price unconfirmed.</p><h4>Content</h4><p>Designs: Shinji, Asuka, Rei, Mari, Unit-08β, New Unit-02 and secret Unit-13; the post claims three-year battery life.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>EVA & Artverse WEART limited wearable watch</h4><h4>Overview</h4><p>The “Neon Genesis Evangelion & LDCX WEART limited wearable watch” was announced at 18:00 on Tuesday 31 March 2026, with a further video at 18:00 on Saturday 18 April 2026. The product name is “WEART Art Wearable Watch – Evangelion: 3.0+1.0 series”, a blind-box product.</p><h4>Details</h4><p>Seven designs (six regular plus one secret): Shinji, Asuka, Rei (tentative name), Mari, Unit-08β, New Unit-02α and secret Unit-13 (with a clasp charm). The sheet gave ratios of 1:6 for regular designs, 23:144 for Shinji and 1:144 for secret Unit-13, no duplicates in a full case, with a rational-consumption reminder. Dial diameter 40 mm, zinc-alloy case, strap materials polyester fibre / silicone / nylon webbing / PU strap / metal / stainless steel / ABS depending on design, not itemised per design. Luminous dial and three-year imported-battery life are brand claims. Contents: one WEART EVA Series Vol. 1 watch, instruction/warranty card and identity card, with a dedicated tin box shown for single and full-case packaging. A not-for-ages-0–3 mark was shown.</p><h4>Information</h4><p>The source gave no price, release date or purchase channel; unconfirmed. Logos for both LDCX and SCLA appeared.</p><p><a href=\"/news/weibo-weart-watch-20260331/\">EVA & Artverse WEART limited wearable watch</a></p>",
+      "<h4>概要</h4><p>EVA＆霊動創想WEART限定時計が2026年3月31日に発表。全7種（通常6＋シークレット1）、夜光文字盤、亜鉛合金ケースとシリコンバンド。4月18日に動画。価格は未確認。</p><h4>内容と展開</h4><p>シンジ、アスカ、レイ、マリ、8号機β、新2号機、シークレット13号機。電池は3年持続とされる。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>EVA＆霊動創想WEART限定ウェアラブル時計</h4><h4>概要</h4><p>「新世紀エヴァンゲリオン＆霊動創想 WEART限定ウェアラブル時計」は2026年3月31日（火）18:00に発表され、4月18日（土）18:00に動画で再び紹介されました。製品名は「WEART芸術ウェアラブル時計－ヱヴァンゲリヲン新劇場版：終シリーズ」で、ブラインドボックス製品です。</p><h4>詳細</h4><p>全7種（通常6＋シークレット1）：シンジ、アスカ、レイ（暫称）、マリ、8号機β、新2号機α、シークレット13号機（留め具付き）。比率は通常各1:6、シンジ23:144、13号機シークレット1:144、箱買いでは重複なしとされ、理性的な消費が呼びかけられました。文字盤直径40mm、亜鉛合金ケース、バンド素材はポリエステル繊維／シリコン／ナイロン織帯／PUベルト／金属／ステンレス／ABS（デザイン別、個別対応は未記載）。夜光文字盤と輸入電池3年持続はブランドの主張です。内容物はWEART EVAシリーズ第1弾時計1個、説明書・保証カード、身分カードで、専用ブリキ箱も示されました。0～3歳不適マークがありました。</p><h4>関連情報</h4><p>原文に価格、発売日、購入渠道の記載はなく未確認です。LDCX霊動創想とSCLA新創華のロゴが併記されていました。</p><p><a href=\"/news/weibo-weart-watch-20260331/\">EVA＆霊動創想WEART限定ウェアラブル時計</a></p>",
+      "<h4>개요</h4><p>EVA & 영동창상 WEART 한정 시계가 2026년 3월 31일 발표됐다. 전 7종(일반 6+히든 1), 야광 다이얼, 아연 합금 케이스와 실리콘 스트랩. 4월 18일 영상. 가격 미확인.</p><h4>내용과 전개</h4><p>신지, 아스카, 레이, 마리, 8호기β, 신 2호기, 히든 13호기. 배터리 3년 지속이라고 한다.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>EVA & 영동창상 WEART 한정 웨어러블 시계</h4><h4>개요</h4><p>‘신세기 에반게리온 & LDCX WEART 한정 웨어러블 시계’는 2026년 3월 31일(화) 18:00에 발표됐고 4월 18일(토) 18:00에 영상으로 다시 소개됐다. 제품명은 ‘WEART 아트 웨어러블 시계 - 에반게리온 신극장판: 종 시리즈’로 블라인드 박스 제품이다.</p><h4>상세</h4><p>전 7종(일반 6+히든 1): 신지, 아스카, 레이(가칭), 마리, 8호기β, 신 2호기α, 히든 13호기(걸쇠 포함). 비율은 일반 각 1:6, 신지 23:144, 13호기 히든 1:144, 풀박스 중복 없음으로 표시됐고 합리적 소비 안내가 있었다. 다이얼 지름 40mm, 아연 합금 케이스, 스트랩 소재는 폴리에스터 섬유/실리콘/나일론 웨빙/PU 스트랩/금속/스테인리스/ABS(디자인별, 개별 대응 미기재). 야광 다이얼과 수입 배터리 3년 지속은 브랜드 주장이다. 구성품은 WEART EVA 시리즈 1탄 시계 1개, 설명서·보증 카드, 신분 카드이며 전용 틴 박스도 표시됐다. 0~3세 부적합 표시가 있었다.</p><h4>관련 정보</h4><p>원문에 가격, 발매일, 구매渠道 기재가 없어 미확인이다. LDCX와 SCLA 로고가 함께 있었다.</p><p><a href=\"/news/weibo-weart-watch-20260331/\">EVA & 영동창상 WEART 한정 웨어러블 시계</a></p>",
+      "<h4>Resumen</h4><p>Reloj WEART EVA & Artverse anunciado el 31 mar 2026, siete diseños (seis y uno secreto), esfera luminosa; video el 18 abr. Precio sin confirmar.</p><h4>Contenido</h4><p>Shinji, Asuka, Rei, Mari, Unidad-08β, Nueva Unidad-02 y secreta Unidad-13; batería de tres años según el anuncio.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>Reloj WEART EVA & Artverse</h4><h4>Resumen</h4><p>El «reloj wearable limitado Neon Genesis Evangelion & LDCX WEART» se anunció a las 18:00 del martes 31 de marzo de 2026, con otro video a las 18:00 del sábado 18 de abril de 2026. El nombre del producto es «WEART Art Wearable Watch – serie Evangelion: 3.0+1.0», una caja sorpresa.</p><h4>Detalles</h4><p>Siete diseños (seis normales y uno secreto): Shinji, Asuka, Rei (nombre provisional), Mari, Unidad-08β, Nueva Unidad-02α y Unidad-13 secreta (con broche). Las proporciones indicadas eran 1:6 para los normales, 23:144 para Shinji y 1:144 para la Unidad-13 secreta, sin duplicados en caja completa, con aviso de consumo racional. Esfera de 40 mm, caja de aleación de zinc, correas de fibra de poliéster / silicona / cinta de nailon / PU / metal / acero inoxidable / ABS según diseño, sin detalle por modelo. Esfera luminosa y batería importada de tres años son afirmaciones de la marca. Contenido: un reloj WEART EVA Series Vol. 1, tarjeta de instrucciones/garantía y tarjeta de identidad, con caja de hojalata dedicada. Se mostraba marca de no apto para 0–3 años.</p><h4>Información</h4><p>La fuente no daba precio, fecha de lanzamiento ni canal de compra; sin confirmar. Aparecían logotipos de LDCX y SCLA.</p><p><a href=\"/news/weibo-weart-watch-20260331/\">Reloj WEART EVA & Artverse</a></p>",
+      "<h4>Aperçu</h4><p>Montre WEART EVA & Artverse annoncée le 31 mars 2026, sept modèles (six et un secret), cadran lumineux ; vidéo le 18 avr. Prix non confirmé.</p><h4>Contenu</h4><p>Shinji, Asuka, Rei, Mari, Unité-08β, Nouvelle Unité-02 et secrète Unité-13 ; batterie trois ans selon l’annonce.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>Montre WEART EVA & Artverse</h4><h4>Aperçu</h4><p>La « montre wearable limitée Neon Genesis Evangelion & LDCX WEART » a été annoncée à 18 h le mardi 31 mars 2026, avec une nouvelle vidéo à 18 h le samedi 18 avril 2026. Nom du produit : « WEART Art Wearable Watch – série Evangelion: 3.0+1.0 », en boîte aveugle.</p><h4>Détails</h4><p>Sept modèles (six normaux et un secret) : Shinji, Asuka, Rei (nom provisoire), Mari, Unité-08β, Nouvelle Unité-02α et Unité-13 secrète (avec fermoir). Proportions indiquées : 1:6 pour les normaux, 23:144 pour Shinji et 1:144 pour l’Unité-13 secrète, sans doublon en carton complet, avec rappel de consommation rationnelle. Cadran de 40 mm, boîtier en alliage de zinc, bracelets en fibre de polyester / silicone / sangle nylon / PU / métal / acier inoxydable / ABS selon le modèle, sans détail par modèle. Cadran lumineux et batterie importée de trois ans sont des affirmations de la marque. Contenu : une montre WEART EVA Series Vol. 1, carte instructions/garantie et carte d’identité, avec boîte en fer-blanc dédiée. Marque non adapté aux 0–3 ans affichée.</p><h4>Informations</h4><p>La source ne donnait ni prix, ni date de sortie, ni canal d’achat ; non confirmé. Les logos LDCX et SCLA apparaissaient.</p><p><a href=\"/news/weibo-weart-watch-20260331/\">Montre WEART EVA & Artverse</a></p>"
+    ],
+    "alt": [
+      "EVA & 靈動創想 WEART 聯名限定穿戴表 — 相關圖片",
+      "EVA & 靈動創想 WEART 聯名限定穿戴表 — 相關圖片",
+      "EVA & 灵动创想 WEART 联名限定穿戴表 — 相關圖片",
+      "EVA & Artverse WEART limited wearable watch — 相關圖片",
+      "EVA＆霊動創想WEART限定ウェアラブル時計 — 相關圖片",
+      "EVA & 영동창상 WEART 한정 웨어러블 시계 — 相關圖片",
+      "Reloj WEART EVA & Artverse — 相關圖片",
+      "Montre WEART EVA & Artverse — 相關圖片"
+    ],
+    "gal1": [
+      "WEART 穿戴手表主視覺",
+      "WEART 穿戴手表主視覺",
+      "WEART 穿戴手表主視覺",
+      "WEART wearable watch key visual",
+      "WEARTウェアラブル時計キービジュアル",
+      "WEART wearable watch key visual 사진",
+      "WEART wearable watch key visual foto",
+      "WEART wearable watch key visual photo"
+    ],
+    "gal2": [
+      "WEART 產品細節展示",
+      "WEART 產品細節展示",
+      "WEART 產品細節展示",
+      "WEART product details",
+      "WEART製品詳細",
+      "WEART product details 사진",
+      "WEART product details foto",
+      "WEART product details photo"
+    ],
+    "gal3": [
+      "真嗣款",
+      "真嗣款",
+      "真嗣款",
+      "Shinji design",
+      "シンジ",
+      "Shinji design 사진",
+      "Shinji design foto",
+      "Shinji design photo"
+    ],
+    "gal4": [
+      "明日香款",
+      "明日香款",
+      "明日香款",
+      "Asuka design",
+      "アスカ",
+      "Asuka design 사진",
+      "Asuka design foto",
+      "Asuka design photo"
+    ],
+    "gal5": [
+      "零（暫稱）款",
+      "零（暫稱）款",
+      "零（暫稱）款",
+      "Rei (tentative name) design",
+      "レイ（暫称）",
+      "Rei (tentative name) design 사진",
+      "Rei (tentative name) design foto",
+      "Rei (tentative name) design photo"
+    ],
+    "gal6": [
+      "真理款",
+      "真理款",
+      "真理款",
+      "Mari design",
+      "マリ",
+      "Mari design 사진",
+      "Mari design foto",
+      "Mari design photo"
+    ],
+    "gal7": [
+      "8 號機β款",
+      "8 號機β款",
+      "8 号机β款",
+      "Unit-08β design",
+      "8号機β",
+      "Unit-08β design 사진",
+      "Unit-08β design foto",
+      "Unit-08β design photo"
+    ],
+    "gal8": [
+      "新 2 號機α款",
+      "新 2 號機α款",
+      "新 2 号机α款",
+      "New Unit-02α design",
+      "新2号機α",
+      "New Unit-02α design 사진",
+      "New Unit-02α design foto",
+      "New Unit-02α design photo"
+    ],
+    "gal9": [
+      "隱藏款 13 號機",
+      "隱藏款 13 號機",
+      "隐藏款 13 号机",
+      "Secret Unit-13 design",
+      "シークレット13号機",
+      "Secret Unit-13 design 사진",
+      "Secret Unit-13 design foto",
+      "Secret Unit-13 design photo"
+    ],
+    "gal10": [
+      "WEART 穿戴效果展示（實物）",
+      "WEART 穿戴效果展示（實物）",
+      "WEART 穿戴效果展示（实物）",
+      "WEART worn display (actual product)",
+      "WEART着用展示（実物）",
+      "WEART worn display (actual product) 사진",
+      "WEART worn display (actual product) foto",
+      "WEART worn display (actual product) photo"
+    ],
+    "gal11": [
+      "WEART 夜光效果展示（實物）",
+      "WEART 夜光效果展示（實物）",
+      "WEART 夜光效果展示（实物）",
+      "WEART luminous display (actual product)",
+      "WEART夜光展示（実物）",
+      "WEART luminous display (actual product) 사진",
+      "WEART luminous display (actual product) foto",
+      "WEART luminous display (actual product) photo"
+    ],
+    "gal12": [
+      "WEART 全 7 款展示",
+      "WEART 全 7 款展示",
+      "WEART 全 7 款展示",
+      "WEART all seven designs",
+      "WEART全7種",
+      "WEART all seven designs 사진",
+      "WEART all seven designs foto",
+      "WEART all seven designs photo"
+    ],
+    "gal13": [
+      "WEART 專屬手表鐵盒",
+      "WEART 專屬手表鐵盒",
+      "WEART 专属手表铁盒",
+      "WEART dedicated tin box",
+      "WEART専用ブリキ箱",
+      "WEART dedicated tin box 사진",
+      "WEART dedicated tin box foto",
+      "WEART dedicated tin box photo"
+    ],
+    "gal14": [
+      "WEART 產品資訊及配比",
+      "WEART 產品資訊及配比",
+      "WEART 產品資訊及配比",
+      "WEART product information and ratios",
+      "WEART製品情報と比率",
+      "WEART product information and ratios 사진",
+      "WEART product information and ratios foto",
+      "WEART product information and ratios photo"
+    ]
   },
-  {
-   "href": "https://weibo.com/3173412402/QBofxtXoL",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-03-31"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "EVA & 靈動創想 WEART 聯名限定穿戴表",
-   "EVA & 靈動創想 WEART 聯名限定穿戴表",
-   "EVA & 灵动创想 WEART 联名限定穿戴表",
-   "EVA & Artverse WEART limited wearable watch",
-   "EVA＆霊動創想WEART限定ウェアラブル時計",
-   "EVA & 영동창상 WEART 한정 웨어러블 시계",
-   "Reloj WEART EVA & Artverse",
-   "Montre WEART EVA & Artverse"
+  "publishedAt": "2026-03-31",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "related": [
+    "news:weibo-weart-watch-20260331"
   ],
-  "o": [
-   "WEART",
-   "WEART",
-   "WEART",
-   "WEART",
-   "WEART",
-   "WEART",
-   "WEART",
-   "WEART"
-  ],
-  "s": [
-   "EVA & 靈動創想 WEART 聯名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常規＋1 隱藏），夜光表盤、鋅合金表盤配矽膠表帶；4 月 18 日影片再宣傳。售價未確認。",
-   "EVA & 靈動創想 WEART 聯名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常規＋1 隱藏），夜光表盤、鋅合金表盤配矽膠表帶；4 月 18 日影片再宣傳。售價未確認。",
-   "EVA & 灵动创想 WEART 联名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常规＋1 隐藏），夜光表盘、锌合金表盘配硅胶表带；4 月 18 日视频再宣传。售价未确认。",
-   "The EVA & Artverse WEART limited wearable watch was announced 31 Mar 2026 in seven designs (six regular plus one secret), luminous dial, zinc-alloy case and silicone strap; a video followed 18 April. Price unconfirmed.",
-   "EVA＆霊動創想WEART限定時計が2026年3月31日に発表。全7種（通常6＋シークレット1）、夜光文字盤、亜鉛合金ケースとシリコンバンド。4月18日に動画。価格は未確認。",
-   "EVA & 영동창상 WEART 한정 시계가 2026년 3월 31일 발표됐다. 전 7종(일반 6+히든 1), 야광 다이얼, 아연 합금 케이스와 실리콘 스트랩. 4월 18일 영상. 가격 미확인.",
-   "Reloj WEART EVA & Artverse anunciado el 31 mar 2026, siete diseños (seis y uno secreto), esfera luminosa; video el 18 abr. Precio sin confirmar.",
-   "Montre WEART EVA & Artverse annoncée le 31 mars 2026, sept modèles (six et un secret), cadran lumineux ; vidéo le 18 avr. Prix non confirmé."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>EVA & 靈動創想 WEART 聯名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常規＋1 隱藏），夜光表盤、鋅合金表盤配矽膠表帶；4 月 18 日影片再宣傳。售價未確認。</p><h4>內容與展開</h4><p>款式為真嗣、明日香、零、真理、8 號機β、新 2 號機與隱藏款 13 號機；官方稱進口電池 3 年續航。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p>",
-   "<h4>聯動概要</h4><p>EVA & 靈動創想 WEART 聯名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常規＋1 隱藏），夜光表盤、鋅合金表盤配矽膠表帶；4 月 18 日影片再宣傳。售價未確認。</p><h4>內容與展開</h4><p>款式為真嗣、明日香、零、真理、8 號機β、新 2 號機與隱藏款 13 號機；官方稱進口電池 3 年續航。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p>",
-   "<h4>联动概要</h4><p>EVA & 灵动创想 WEART 联名限定穿戴表 2026 年 3 月 31 日公布，共 7 款（6 常规＋1 隐藏），夜光表盘、锌合金表盘配硅胶表带；4 月 18 日视频再宣传。售价未确认。</p><h4>内容与展开</h4><p>款式为真嗣、明日香、零、真理、8 号机β、新 2 号机与隐藏款 13 号机；官方称进口电池 3 年续航。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p>",
-   "<h4>Overview</h4><p>The EVA & Artverse WEART limited wearable watch was announced 31 Mar 2026 in seven designs (six regular plus one secret), luminous dial, zinc-alloy case and silicone strap; a video followed 18 April. Price unconfirmed.</p><h4>Content</h4><p>Designs: Shinji, Asuka, Rei, Mari, Unit-08β, New Unit-02 and secret Unit-13; the post claims three-year battery life.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p>",
-   "<h4>概要</h4><p>EVA＆霊動創想WEART限定時計が2026年3月31日に発表。全7種（通常6＋シークレット1）、夜光文字盤、亜鉛合金ケースとシリコンバンド。4月18日に動画。価格は未確認。</p><h4>内容と展開</h4><p>シンジ、アスカ、レイ、マリ、8号機β、新2号機、シークレット13号機。電池は3年持続とされる。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p>",
-   "<h4>개요</h4><p>EVA & 영동창상 WEART 한정 시계가 2026년 3월 31일 발표됐다. 전 7종(일반 6+히든 1), 야광 다이얼, 아연 합금 케이스와 실리콘 스트랩. 4월 18일 영상. 가격 미확인.</p><h4>내용과 전개</h4><p>신지, 아스카, 레이, 마리, 8호기β, 신 2호기, 히든 13호기. 배터리 3년 지속이라고 한다.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p>",
-   "<h4>Resumen</h4><p>Reloj WEART EVA & Artverse anunciado el 31 mar 2026, siete diseños (seis y uno secreto), esfera luminosa; video el 18 abr. Precio sin confirmar.</p><h4>Contenido</h4><p>Shinji, Asuka, Rei, Mari, Unidad-08β, Nueva Unidad-02 y secreta Unidad-13; batería de tres años según el anuncio.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p>",
-   "<h4>Aperçu</h4><p>Montre WEART EVA & Artverse annoncée le 31 mars 2026, sept modèles (six et un secret), cadran lumineux ; vidéo le 18 avr. Prix non confirmé.</p><h4>Contenu</h4><p>Shinji, Asuka, Rei, Mari, Unité-08β, Nouvelle Unité-02 et secrète Unité-13 ; batterie trois ans selon l’annonce.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p>"
-  ],
-  "alt": [
-   "EVA & 靈動創想 WEART 聯名限定穿戴表 — 相關圖片",
-   "EVA & 靈動創想 WEART 聯名限定穿戴表 — 相關圖片",
-   "EVA & 灵动创想 WEART 联名限定穿戴表 — 相關圖片",
-   "EVA & Artverse WEART limited wearable watch — 相關圖片",
-   "EVA＆霊動創想WEART限定ウェアラブル時計 — 相關圖片",
-   "EVA & 영동창상 WEART 한정 웨어러블 시계 — 相關圖片",
-   "Reloj WEART EVA & Artverse — 相關圖片",
-   "Montre WEART EVA & Artverse — 相關圖片"
-  ]
- },
- "publishedAt": "2026-03-31",
- "publishedStatus": "confirmed",
- "eventPeriod": null
+  "coverage": {
+    "sourceImages": 15,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-18"
 }

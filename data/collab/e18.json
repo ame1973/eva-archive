@@ -1,86 +1,179 @@
 {
- "id": "e18",
- "category": "events",
- "order": 145,
- "regions": [
-  "jp"
- ],
- "search": "EVA BACK TO NEON GENESIS 音樂會 鷺巣詩郎 橫濱 大阪 東京 2026 |cat.collab",
- "searchIdx": 1193,
- "unconfirmed": false,
- "titleFallback": "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026）",
- "images": [
-  {
-   "src": "/assets/images/collab-e18.webp",
-   "alt": "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026） — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
+  "id": "e18",
+  "category": "events",
+  "order": 145,
+  "regions": [
+    "jp"
+  ],
+  "search": "EVA BACK TO NEON GENESIS 音樂會 鷺巣詩郎 橫濱 大阪 東京 2026 |cat.collab",
+  "searchIdx": 1193,
+  "unconfirmed": false,
+  "titleFallback": "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026）",
+  "images": [
+    {
+      "src": "/assets/images/collab-e18.webp",
+      "alt": "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026） — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fe83928b0ce8feeabd0a49df2d69ac93.webp",
+      "alt": "BACK TO NEON GENESIS 東京公演報告與 2026 音樂公演情報",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d130f470eadf22629ecc5d37f7928612.webp",
+      "alt": "東京公演舞台與映像 — 圖 2",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5686ff89e8a80cce37cae193808cd7dd.webp",
+      "alt": "東京公演全景 — 圖 3",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5b73384ffee3034edfc87f39dca44641.webp",
+      "alt": "鷺巣詩郎指揮 — 圖 4",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f3adb23088cd4ebf758fb8d90f60711.webp",
+      "alt": "高橋洋子與管弦樂團 — 圖 5",
+      "altKey": "gal5",
+      "strip": 1
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/25861",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-12-29"
+    },
+    {
+      "href": "https://www.eva-info.jp/26634",
+      "label": "EVA INFO JP",
+      "publishedAt": "2026-04-22"
+    }
+  ],
+  "i18n": {
+    "t": [
+      "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026）",
+      "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026）",
+      "「BACK TO NEON GENESIS」EVANGELION 映像音乐会（2026）",
+      "BACK TO NEON GENESIS: Evangelion Film Concert (2026)",
+      "『BACK TO NEON GENESIS』エヴァンゲリオン映像コンサート（2026）",
+      "「BACK TO NEON GENESIS」에반게리온 영상 콘서트 (2026)",
+      "BACK TO NEON GENESIS: concierto con imágenes de Evangelion (2026)",
+      "BACK TO NEON GENESIS : concert avec images Evangelion (2026)"
+    ],
+    "o": [
+      "khara／Hands On Entertainment",
+      "khara／Hands On Entertainment",
+      "khara／Hands On Entertainment",
+      "khara / Hands On Entertainment",
+      "カラー／ハンズオン・エンタテインメント",
+      "카라 / 핸즈온 엔터테인먼트",
+      "khara / Hands On Entertainment",
+      "khara / Hands On Entertainment"
+    ],
+    "s": [
+      "系列首個映像音樂會：鷺巣詩郎指揮、原班樂手為主的管弦樂團，2026 年於橫濱預演，再到大阪、東京完整上演。",
+      "系列首個映像音樂會：鷺巣詩郎指揮、原班樂手為主嘅管弦樂團，2026 年喺橫濱預演，再去大阪、東京完整上演。",
+      "系列首个映像音乐会：鹭巢诗郎指挥、原班乐手为主的管弦乐团，2026 年于横滨预演，再到大阪、东京完整上演。",
+      "Original-session musicians led by Shiro Sagisu perform to re-edited scenes in 2026.",
+      "鷺巣詩郎指揮、劇伴録音参加者を中心としたオーケストラが再編集映像と共演。2026年横浜・大阪・東京公演。",
+      "사기스 시로 지휘, 원 녹음 참여자 중심 오케스트라가 재편집 영상과 함께 2026년 요코하마·오사카·도쿄에서 공연한다.",
+      "Concierto con imágenes dirigido por Shiro Sagisu en Yokohama, Osaka y Tokio en 2026.",
+      "Concert avec images dirigé par Shiro Sagisu à Yokohama, Osaka et Tokyo en 2026."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>《EVANGELION》系列首個可配合映像欣賞的音樂會「BACK TO NEON GENESIS」公布公演。管弦樂團以 30 年前參與原作配樂錄音的樂手為中心編成，現場演奏配合從本編精選場面重新剪輯的映像，並由系列音樂作曲家鷺巣詩郎指揮全部節目。企劃為 khara，製作為 Hands On Entertainment。</p><h4>內容與展開</h4><p>世界首演預演版「EVANGELION:30+；」場次於 2026 年 2 月 21 日 17:30 在橫濱體育館舞台區舉行，須持當日 STAGE AREA 門票入場。其後完整版加入橫濱場因時間所限刪去的樂曲：3 月 28 日在大阪國際會議場（Grand Cube Osaka）主會堂、4 月 19 日在東京國際論壇 Hall A 上演。完整版門票 S 席 12,000 日圓、A 席 11,000 日圓，預定全席附公演標誌壓克力立牌；學齡前兒童不可入場。</p><h4>BACK TO NEON GENESIS 東京公演報告與 2026 音樂公演情報（2026-04-22）</h4><h4>概要</h4><p>系列首個結合映像的音樂會「BACK TO NEON GENESIS」大阪場於 2026 年 3 月 28 日（星期六）舉行，約 2,700 人滿座；東京國際論壇 Hall A 場於 4 月 19 日（星期日）舉行，約 5,000 人滿座。舞台上傾斜放置的映像管電視播出《新世紀福音戰士》片頭，鷺巣詩郎指揮、高橋洋子演唱，The Studio Legends Orchestra 演奏，成員包括參與原作 BGM 錄音的渡嘉敷祐一、岡澤章、芳野藤丸、Eric Miyashiro，以及自 1997 年劇場版起參與錄音的中西康晴、齋藤 Nobu、小池修等。</p><h4>詳情</h4><p>曲目由「殘酷天使的行動綱領」展開，繼而演奏「ANGEL ATTACK」「TOKYO-3」「DECISIVE BATTLE」「MISATO」等 BGM；下半場包括以 DECISIVE BATTLE 動機構成的「half in five」、「甘き死よ、来たれ」衍生的「La Faucheuse」與巴洛克風「Come Sweet Death -baroque」，高橋洋子以古典唱法演唱。尾聲由第 14 使徒力天使戰的「THE BEAST II」接「FLY ME TO THE MOON」與次回預告，再以橫濱 Arena 預演未演奏的「偽りの、再生」連接「魂之輪迴」，重現《新世紀福音戰士劇場版：死與新生》結尾。</p>",
+      "<h4>聯動概要</h4><p>《EVANGELION》系列首個可以配合映像欣賞嘅音樂會「BACK TO NEON GENESIS」公布公演。管弦樂團以 30 年前參與原作配樂錄音嘅樂手為中心編成，現場演奏配合由本編精選場面重新剪輯嘅映像，並由系列音樂作曲家鷺巣詩郎指揮全部節目。企劃係 khara，製作係 Hands On Entertainment。</p><h4>內容與展開</h4><p>世界首演預演版「EVANGELION:30+；」場次喺 2026 年 2 月 21 日 17:30 於橫濱體育館舞台區舉行，要持當日 STAGE AREA 門票入場。之後完整版加入橫濱場因時間所限刪去嘅樂曲：3 月 28 日喺大阪國際會議場（Grand Cube Osaka）主會堂、4 月 19 日喺東京國際論壇 Hall A 上演。完整版門票 S 席 12,000 日圓、A 席 11,000 日圓，預定全席附公演標誌壓克力立牌；學齡前兒童唔可以入場。</p><h4>BACK TO NEON GENESIS 東京公演報告與 2026 音樂公演情報（2026-04-22）</h4><h4>概要</h4><p>系列首個結合映像嘅音樂會「BACK TO NEON GENESIS」大阪場喺 2026 年 3 月 28 日舉行，約 2,700 人滿座；東京國際論壇 Hall A 場喺 4 月 19 日舉行，約 5,000 人滿座。舞台上面傾斜放置嘅映像管電視播出《新世紀福音戰士》片頭，鷺巣詩郎指揮、高橋洋子演唱，The Studio Legends Orchestra 演奏，成員包括參與原作 BGM 錄音嘅渡嘉敷祐一、岡澤章、芳野藤丸、Eric Miyashiro，同埋自 1997 年劇場版起參與錄音嘅中西康晴、齋藤 Nobu、小池修等。</p><h4>詳情</h4><p>曲目由「殘酷天使的行動綱領」展開，繼而演奏「ANGEL ATTACK」「TOKYO-3」「DECISIVE BATTLE」「MISATO」等 BGM；下半場包括以 DECISIVE BATTLE 動機構成嘅「half in five」、「甘き死よ、来たれ」衍生嘅「La Faucheuse」同巴洛克風「Come Sweet Death -baroque」，高橋洋子以古典唱法演唱。尾聲由第 14 使徒力天使戰嘅「THE BEAST II」接「FLY ME TO THE MOON」同次回預告，再以橫濱 Arena 預演未演奏嘅「偽りの、再生」連接「魂之輪迴」，重現《新世紀福音戰士劇場版：死與新生》結尾。</p>",
+      "<h4>联动概要</h4><p>《EVANGELION》系列首个可配合映像欣赏的音乐会「BACK TO NEON GENESIS」公布公演。管弦乐团以 30 年前参与原作配乐录音的乐手为中心编成，现场演奏配合从本编精选场面重新剪辑的映像，并由系列音乐作曲家鹭巢诗郎指挥全部节目。企划为 khara，制作为 Hands On Entertainment。</p><h4>内容与展开</h4><p>世界首演预演版「EVANGELION:30+；」场次于 2026 年 2 月 21 日 17:30 在横滨体育馆舞台区举行，须持当日 STAGE AREA 门票入场。其后完整版加入横滨场因时间所限删去的乐曲：3 月 28 日在大阪国际会议场（Grand Cube Osaka）主会堂、4 月 19 日在东京国际论坛 Hall A 上演。完整版门票 S 席 12,000 日元、A 席 11,000 日元，预定全席附公演标志亚克力立牌；学龄前儿童不可入场。</p><h4>BACK TO NEON GENESIS 东京公演报告与 2026 音乐公演情报（2026-04-22）</h4><h4>概要</h4><p>系列首个结合映像的音乐会“BACK TO NEON GENESIS”大阪场于 2026 年 3 月 28 日（星期六）举行，约 2,700 人满座；东京国际论坛 Hall A 场于 4 月 19 日举行，约 5,000 人满座。舞台上倾斜放置的映像管电视播出《新世纪福音战士》片头，鹭巣诗郎指挥、高桥洋子演唱，The Studio Legends Orchestra 演奏，成员包括参与原作 BGM 录音的渡嘉敷祐一、冈泽章、芳野藤丸、Eric Miyashiro，以及自 1997 年剧场版起参与录音的中西康晴、斋藤 Nobu、小池修等。</p><h4>详情</h4><p>曲目由“残酷天使的行动纲领”展开，继而演奏“ANGEL ATTACK”“TOKYO-3”“DECISIVE BATTLE”“MISATO”等 BGM；下半场包括以 DECISIVE BATTLE 动机构成的“half in five”、“甘き死よ、来たれ”衍生的“La Faucheuse”与巴洛克风“Come Sweet Death -baroque”，高桥洋子以古典唱法演唱。尾声由第 14 使徒力天使战的“THE BEAST II”接“FLY ME TO THE MOON”与次回预告，再以横滨 Arena 预演未演奏的“伪りの、再生”连接“魂之轮回”，重现《新世纪福音战士剧场版：死与新生》结尾。</p>",
+      "<h4>Collaboration overview</h4><p>BACK TO NEON GENESIS, the Evangelion series' first concert presented with film, pairs a live orchestra centred on musicians who took part in the original soundtrack recording 30 years earlier with specially re-edited scenes from the work. Series composer Shiro Sagisu conducts the full programme. The concert is planned by khara and produced by Hands On Entertainment.</p><h4>Contents and rollout</h4><p>A world-premiere preview version plays the stage area of Yokohama Arena at 17:30 on 21 February 2026 during EVANGELION:30+;, accessible with that day's STAGE AREA ticket. The complete version, restoring pieces cut in Yokohama for time, follows at Grand Cube Osaka's main hall on 28 March and Tokyo International Forum Hall A on 19 April. Tickets are ¥12,000 for S seats and ¥11,000 for A seats, with a concert-logo acrylic stand planned for every seat; preschool children are not admitted.</p><h4>BACK TO NEON GENESIS Tokyo Report and 2026 Music Concert News（2026-04-22）</h4><h4>Overview</h4><p>The series' first film concert with visuals, BACK TO NEON GENESIS, played Osaka on 28 March 2026 to a full house of about 2,700 and Tokyo International Forum Hall A on 19 April to about 5,000.A tilted CRT television on stage showed the Neon Genesis Evangelion opening;</p><p>Shirō Sagisu conducted, Yoko Takahashi sang, and The Studio Legends Orchestra played, including original BGM recording members Yuichi Togashiki, Akira Okazawa, Fujimaru Yoshino and Eric Miyashiro, plus Yasuharu Nakanishi, Nobu Saito and Osamu Koike, who have recorded since the 1997 films.</p><h4>Details</h4><p>The programme opened with “A Cruel Angel's Thesis”, then BGM such as “ANGEL ATTACK”, “TOKYO-3”, “DECISIVE BATTLE” and “MISATO”.After the interval came “half in five”, built on the DECISIVE BATTLE motif, “La Faucheuse”, derived from “Komm, süsser Tod”, and the baroque “Come Sweet Death -baroque”, sung classically by Takahashi.</p><p>The finale moved from “THE BEAST II” for the 14th Angel Zeruel battle to “FLY ME TO THE MOON” and the next-episode preview, then “Itsuwari no, Saisei”, not played at the Yokohama Arena preview, into “Tamashii no Refrain”, recreating the end of Evangelion: Death & Rebirth.</p>",
+      "<h4>コラボ概要</h4><p>『エヴァンゲリオン』シリーズ初となる、映像とともに楽しめるコンサート「BACK TO NEON GENESIS」の公演が決定した。30年前にオリジナルの劇伴録音に参加したミュージシャンを中心に編成されたオーケストラの生演奏に、本編から厳選したシーンを再編集した映像を合わせ、全演目をシリーズの音楽で知られる作曲家・鷺巣詩郎が指揮する。企画はカラー、制作はハンズオン・エンタテインメント。</p><h4>内容と展開</h4><p>世界初演プレver.として位置付けられた「EVANGELION:30+；」公演は2026年2月21日17:30より横浜アリーナ内ステージエリアで上演され、当日のSTAGE AREAチケットで入場できる。その後、横浜公演で時間の都合により削られた楽曲も含む完全版が、3月28日にグランキューブ大阪（大阪国際会議場）メインホール、4月19日に東京国際フォーラム ホールAで上演される。完全版チケットはS席12,000円・A席11,000円で、全席種に公演タイトルロゴアクスタ付き（予定）。未就学児は入場できない。</p><h4>大熱狂のうちに幕を閉じた「BACK TO NEON GENESIS」東京公演レポート&2026年の最新音楽公演情報も！（2026-04-22）</h4><h4>概要</h4><p>シリーズ初の映像とともに楽しめるコンサート「BACK TO NEON GENESIS」は、2026年3月28日の大阪公演が約2,700人満員、4月19日の東京国際フォーラム ホールA公演が約5,000人満員となりました。ステージ上に傾けて置かれたブラウン管テレビに『新世紀エヴァンゲリオン』のオープニングが映し出され、鷺巣詩郎の指揮、高橋洋子の歌唱、The Studio Legends Orchestraの演奏で届けられました。</p><p>演奏者にはオリジナルBGM録音メンバーの渡嘉敷祐一、岡沢章、芳野藤丸、エリック・ミヤシロ、97年劇場版から録音に参加する中西康晴、斉藤ノヴ、小池修らが名を連ねました。</p><h4>詳細</h4><p>「残酷な天使のテーゼ」から始まり、「ANGEL ATTACK」「TOKYO-3」「DECISIVE BATTLE」「MISATO」などのBGMが映像とともに演奏されました。休憩後はDECISIVE BATTLEのモチーフによる「half in five」、「甘き死よ、来たれ」の派生「La Faucheuse」、バロック調「Come Sweet Death-baroque」で高橋がクラシカルに歌唱しました。</p><p>終盤は第14使徒ゼルエル戦の「THE BEAST II」から「FLY ME TO THE MOON」「次回予告」へ続き、横浜アリーナでは演奏されなかった「偽りの、再生」から「魂のルフラン」へつなぎ、『シト新生』のラストを再現しました。</p>",
+      "<h4>협업 개요</h4><p>「에반게리온」 시리즈 최초로 영상과 함께 즐기는 콘서트 「BACK TO NEON GENESIS」 공연이 결정됐다. 30년 전 오리지널 배경음악 녹음에 참여한 음악가를 중심으로 편성된 오케스트라의 라이브 연주에 본편에서 엄선한 장면을 재편집한 영상을 맞추며, 전 프로그램은 시리즈 음악 작곡가 사기스 시로가 지휘한다. 기획은 카라, 제작은 핸즈온 엔터테인먼트다.</p><h4>내용과 전개</h4><p>세계 초연 프리뷰 버전으로 자리매김한 「EVANGELION:30+；」 공연은 2026년 2월 21일 17:30 요코하마 아레나 스테이지 구역에서 열리며 당일 STAGE AREA 티켓으로 입장할 수 있다. 이후 요코하마 공연에서 시간상 제외된 곡까지 포함한 완전판이 3월 28일 그랑큐브 오사카(오사카 국제회의장) 메인홀, 4월 19일 도쿄 국제포럼 홀 A에서 공연된다. 완전판 티켓은 S석 12,000엔, A석 11,000엔이며 전 좌석에 공연 로고 아크릴 스탠드가 제공될 예정이다. 미취학 아동은 입장할 수 없다.</p><h4>BACK TO NEON GENESIS 도쿄 공연 리포트와 2026 음악 공연 정보（2026-04-22）</h4><h4>개요</h4><p>시리즈 최초의 영상과 함께 즐기는 콘서트 'BACK TO NEON GENESIS'는 2026년 3월 28일 오사카 공연이 약 2,700명 만원, 4월 19일 도쿄 국제포럼 홀 A 공연이 약 5,000명 만원이었다.무대 위에 기울여 놓인 브라운관 TV에 『신세기 에반게리온』 오프닝이 비치고 사기스 시로 지휘, 다카하시 요코 노래, The Studio Legends Orchestra 연주로 진행됐다.</p><p>연주자에는 오리지널 BGM 녹음 멤버인 도가시키 유이치, 오카자와 아키라, 요시노 후지마루, 에릭 미야시로와 97년 극장판부터 녹음에 참여한 나카니시 야스하루, 사이토 노부, 고이케 오사무 등이 이름을 올렸다.</p><h4>상세</h4><p>'잔혹한 천사의 테제'로 시작해 'ANGEL ATTACK' 'TOKYO-3' 'DECISIVE BATTLE' 'MISATO' 등 BGM이 영상과 함께 연주됐다.휴식 후에는 DECISIVE BATTLE 모티프의 'half in five', '달콤한 죽음이여 오라'의 파생곡 'La Faucheuse', 바로크풍 'Come Sweet Death-baroque'를 다카하시가 클래식하게 불렀다.</p><p>종반은 제14사도 제르엘전의 'THE BEAST II'에서 'FLY ME TO THE MOON' '다음 회 예고'로 이어지고 요코하마 아레나에서 연주되지 않았던 '거짓된 재생'에서 '혼의 르프랑'으로 연결해 『시토 신생』의 마지막을 재현했다.</p>",
+      "<h4>Resumen de la colaboración</h4><p>BACK TO NEON GENESIS, el primer concierto de la serie Evangelion presentado con imágenes, combina una orquesta en directo formada en torno a músicos que participaron en la grabación original de la banda sonora hace 30 años con escenas especialmente reeditadas de la obra. El compositor de la serie, Shiro Sagisu, dirige todo el programa. El concierto está planificado por khara y producido por Hands On Entertainment.</p><h4>Contenido y despliegue</h4><p>Una versión previa de estreno mundial se representará en la zona escénica del Yokohama Arena el 21 de febrero de 2026 a las 17:30 durante EVANGELION:30+;, con acceso mediante la entrada STAGE AREA de ese día. La versión completa, que recupera piezas recortadas en Yokohama por tiempo, seguirá el 28 de marzo en la sala principal del Grand Cube Osaka y el 19 de abril en el Hall A del Tokyo International Forum. Las entradas cuestan 12.000 yenes en zona S y 11.000 en zona A, con un soporte acrílico con el logotipo previsto para todas las localidades; no se admite a menores en edad preescolar.</p><h4>Informe de Tokio BACK TO NEON GENESIS y conciertos 2026（2026-04-22）</h4><h4>Resumen</h4><p>El primer concierto con imágenes de la serie, BACK TO NEON GENESIS, se celebró en Osaka el 28 de marzo de 2026 con unas 2.700 personas y en el Tokyo International Forum Hall A el 19 de abril con unas 5.000, ambos llenos.Un televisor CRT inclinado en el escenario mostró el opening de Neon Genesis Evangelion; dirigió Shirō Sagisu, cantó Yoko Takahashi y tocó The Studio Legends Orchestra, con miembros originales de grabación de BGM como Yuichi Togashiki, Akira Okazawa, Fujimaru Yoshino y Eric Miyashiro, además de Yasuharu Nakanishi, Nobu Saito y Osamu Koike, presentes desde las películas de 1997.</p><p>El programa abrió con “A Cruel Angel's Thesis” y siguió con BGM como “ANGEL ATTACK”, “TOKYO-3”, “DECISIVE BATTLE” y “MISATO”.</p><h4>Detalles</h4><p>Tras el descanso llegaron “half in five”, construida sobre el motivo de DECISIVE BATTLE, “La Faucheuse”, derivada de “Komm, süsser Tod”, y la barroca “Come Sweet Death -baroque”, cantada clásicamente por Takahashi. El final pasó de “THE BEAST II” de la batalla contra Zeruel, 14.º Ángel, a “FLY ME TO THE MOON” y el avance del próximo episodio, y luego “Itsuwari no, Saisei”, no tocada en Yokohama Arena, enlazada con “Tamashii no Refrain”, recreando el final de Evangelion: Death & Rebirth.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>BACK TO NEON GENESIS, premier concert de la série Evangelion présenté avec des images, associe un orchestre en direct centré sur des musiciens ayant participé à l'enregistrement original de la bande-son il y a 30 ans à des scènes spécialement remontées de l'œuvre. Le compositeur de la série, Shiro Sagisu, dirige l'ensemble du programme. Le concert est conçu par khara et produit par Hands On Entertainment.</p><h4>Contenu et déploiement</h4><p>Une version préliminaire en première mondiale sera jouée dans la zone scénique de la Yokohama Arena le 21 février 2026 à 17 h 30 pendant EVANGELION:30+;, accessible avec le billet STAGE AREA du jour. La version complète, réintégrant les morceaux retirés à Yokohama faute de temps, suivra le 28 mars dans la grande salle du Grand Cube Osaka et le 19 avril au Hall A du Tokyo International Forum. Les billets coûtent 12 000 yens en catégorie S et 11 000 yens en catégorie A, avec un présentoir acrylique au logo du concert prévu pour chaque place ; les enfants d'âge préscolaire ne sont pas admis.</p><h4>Rapport Tokyo BACK TO NEON GENESIS et concerts 2026（2026-04-22）</h4><h4>Aperçu</h4><p>Premier concert avec images de la série, BACK TO NEON GENESIS a joué à Osaka le 28 mars 2026 devant environ 2 700 personnes et au Tokyo International Forum Hall A le 19 avril devant environ 5 000, à guichets fermés.Un téléviseur cathodique incliné sur scène montrait l'opening de Neon Genesis Evangelion ;</p><p>Shirō Sagisu dirigeait, Yoko Takahashi chantait et The Studio Legends Orchestra jouait, avec des membres originaux des enregistrements BGM comme Yuichi Togashiki, Akira Okazawa, Fujimaru Yoshino et Eric Miyashiro, plus Yasuharu Nakanishi, Nobu Saito et Osamu Koike, présents depuis les films de 1997.</p><h4>Détails</h4><p>Le programme s'ouvrait sur « A Cruel Angel's Thesis », puis des BGM comme « ANGEL ATTACK », « TOKYO-3 », « DECISIVE BATTLE » et « MISATO ».Après l'entracte, « half in five », construit sur le motif DECISIVE BATTLE, « La Faucheuse », dérivé de « Komm, süsser Tod », et le baroque « Come Sweet Death -baroque », chanté classiquement par Takahashi.</p><p>Le final allait de « THE BEAST II » du combat contre Zeruel, 14e Ange, à « FLY ME TO THE MOON » et l'aperçu du prochain épisode, puis « Itsuwari no, Saisei », non joué à Yokohama Arena, enchaîné à « Tamashii no Refrain », recréant la fin d'Evangelion: Death & Rebirth.</p>"
+    ],
+    "alt": [
+      "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026） — 相關圖片",
+      "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026） — 相關圖片",
+      "「BACK TO NEON GENESIS」EVANGELION 映像音乐会（2026） — 相关图片",
+      "BACK TO NEON GENESIS: Evangelion Film Concert (2026) — related image",
+      "『BACK TO NEON GENESIS』エヴァンゲリオン映像コンサート（2026） — 関連画像",
+      "「BACK TO NEON GENESIS」에반게리온 영상 콘서트 (2026) — 관련 이미지",
+      "BACK TO NEON GENESIS: concierto con imágenes de Evangelion (2026) — imagen relacionada",
+      "BACK TO NEON GENESIS : concert avec images Evangelion (2026) — image associée"
+    ],
+    "gal1": [
+      "BACK TO NEON GENESIS 東京公演報告與 2026 音樂公演情報",
+      "BACK TO NEON GENESIS 東京公演報告與 2026 音樂公演情報",
+      "BACK TO NEON GENESIS 东京公演报告与 2026 音乐公演情报",
+      "BACK TO NEON GENESIS Tokyo Report and 2026 Music Concert News",
+      "大熱狂のうちに幕を閉じた「BACK TO NEON GENESIS」東京公演レポート&2026年の最新音楽公演情報も！",
+      "BACK TO NEON GENESIS 도쿄 공연 리포트와 2026 음악 공연 정보",
+      "Informe de Tokio BACK TO NEON GENESIS y conciertos 2026",
+      "Rapport Tokyo BACK TO NEON GENESIS et concerts 2026"
+    ],
+    "gal2": [
+      "東京公演舞台與映像 — 圖 2",
+      "東京公演舞台與映像 — 圖 2",
+      "東京公演舞台与映像 — 图 2",
+      "Tokyo performance stage and screen — image 2",
+      "Tokyo performance stage and screen — 画像 2",
+      "Tokyo performance stage and screen — 이미지 2",
+      "Tokyo performance stage and screen — imagen 2",
+      "Tokyo performance stage and screen — image 2"
+    ],
+    "gal3": [
+      "東京公演全景 — 圖 3",
+      "東京公演全景 — 圖 3",
+      "東京公演全景 — 图 3",
+      "Tokyo performance wide shot — image 3",
+      "Tokyo performance wide shot — 画像 3",
+      "Tokyo performance wide shot — 이미지 3",
+      "Tokyo performance wide shot — imagen 3",
+      "Tokyo performance wide shot — image 3"
+    ],
+    "gal4": [
+      "鷺巣詩郎指揮 — 圖 4",
+      "鷺巣詩郎指揮 — 圖 4",
+      "鷺巣詩郎指揮 — 图 4",
+      "Shiro Sagisu conducting — image 4",
+      "Shiro Sagisu conducting — 画像 4",
+      "Shiro Sagisu conducting — 이미지 4",
+      "Shiro Sagisu conducting — imagen 4",
+      "Shiro Sagisu conducting — image 4"
+    ],
+    "gal5": [
+      "高橋洋子與管弦樂團 — 圖 5",
+      "高橋洋子與管弦樂團 — 圖 5",
+      "高橋洋子与管弦樂團 — 图 5",
+      "Yoko Takahashi with orchestra — image 5",
+      "Yoko Takahashi with orchestra — 画像 5",
+      "Yoko Takahashi with orchestra — 이미지 5",
+      "Yoko Takahashi with orchestra — imagen 5",
+      "Yoko Takahashi with orchestra — image 5"
+    ]
+  },
+  "extraCloseDiv": false,
+  "publishedAt": "2025-12-29",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2026",
+    "end": null
+  },
+  "related": [
+    "news:eva-26634"
+  ],
+  "updatedAt": "2026-12-18",
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true
   }
- ],
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/25861",
-   "label": "EVA INFO JP",
-   "publishedAt": "2025-12-29"
-  }
- ],
- "i18n": {
-  "t": [
-   "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026）",
-   "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026）",
-   "「BACK TO NEON GENESIS」EVANGELION 映像音乐会（2026）",
-   "BACK TO NEON GENESIS: Evangelion Film Concert (2026)",
-   "『BACK TO NEON GENESIS』エヴァンゲリオン映像コンサート（2026）",
-   "「BACK TO NEON GENESIS」에반게리온 영상 콘서트 (2026)",
-   "BACK TO NEON GENESIS: concierto con imágenes de Evangelion (2026)",
-   "BACK TO NEON GENESIS : concert avec images Evangelion (2026)"
-  ],
-  "o": [
-   "khara／Hands On Entertainment",
-   "khara／Hands On Entertainment",
-   "khara／Hands On Entertainment",
-   "khara / Hands On Entertainment",
-   "カラー／ハンズオン・エンタテインメント",
-   "카라 / 핸즈온 엔터테인먼트",
-   "khara / Hands On Entertainment",
-   "khara / Hands On Entertainment"
-  ],
-  "s": [
-   "系列首個映像音樂會：鷺巣詩郎指揮、原班樂手為主的管弦樂團，2026 年於橫濱預演，再到大阪、東京完整上演。",
-   "系列首個映像音樂會：鷺巣詩郎指揮、原班樂手為主嘅管弦樂團，2026 年喺橫濱預演，再去大阪、東京完整上演。",
-   "系列首个映像音乐会：鹭巢诗郎指挥、原班乐手为主的管弦乐团，2026 年于横滨预演，再到大阪、东京完整上演。",
-   "Original-session musicians led by Shiro Sagisu perform to re-edited scenes in 2026.",
-   "鷺巣詩郎指揮、劇伴録音参加者を中心としたオーケストラが再編集映像と共演。2026年横浜・大阪・東京公演。",
-   "사기스 시로 지휘, 원 녹음 참여자 중심 오케스트라가 재편집 영상과 함께 2026년 요코하마·오사카·도쿄에서 공연한다.",
-   "Concierto con imágenes dirigido por Shiro Sagisu en Yokohama, Osaka y Tokio en 2026.",
-   "Concert avec images dirigé par Shiro Sagisu à Yokohama, Osaka et Tokyo en 2026."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>《EVANGELION》系列首個可配合映像欣賞的音樂會「BACK TO NEON GENESIS」公布公演。管弦樂團以 30 年前參與原作配樂錄音的樂手為中心編成，現場演奏配合從本編精選場面重新剪輯的映像，並由系列音樂作曲家鷺巣詩郎指揮全部節目。企劃為 khara，製作為 Hands On Entertainment。</p><h4>內容與展開</h4><p>世界首演預演版「EVANGELION:30+；」場次於 2026 年 2 月 21 日 17:30 在橫濱體育館舞台區舉行，須持當日 STAGE AREA 門票入場。其後完整版加入橫濱場因時間所限刪去的樂曲：3 月 28 日在大阪國際會議場（Grand Cube Osaka）主會堂、4 月 19 日在東京國際論壇 Hall A 上演。完整版門票 S 席 12,000 日圓、A 席 11,000 日圓，預定全席附公演標誌壓克力立牌；學齡前兒童不可入場。</p>",
-   "<h4>聯動概要</h4><p>《EVANGELION》系列首個可以配合映像欣賞嘅音樂會「BACK TO NEON GENESIS」公布公演。管弦樂團以 30 年前參與原作配樂錄音嘅樂手為中心編成，現場演奏配合由本編精選場面重新剪輯嘅映像，並由系列音樂作曲家鷺巣詩郎指揮全部節目。企劃係 khara，製作係 Hands On Entertainment。</p><h4>內容與展開</h4><p>世界首演預演版「EVANGELION:30+；」場次喺 2026 年 2 月 21 日 17:30 於橫濱體育館舞台區舉行，要持當日 STAGE AREA 門票入場。之後完整版加入橫濱場因時間所限刪去嘅樂曲：3 月 28 日喺大阪國際會議場（Grand Cube Osaka）主會堂、4 月 19 日喺東京國際論壇 Hall A 上演。完整版門票 S 席 12,000 日圓、A 席 11,000 日圓，預定全席附公演標誌壓克力立牌；學齡前兒童唔可以入場。</p>",
-   "<h4>联动概要</h4><p>《EVANGELION》系列首个可配合映像欣赏的音乐会「BACK TO NEON GENESIS」公布公演。管弦乐团以 30 年前参与原作配乐录音的乐手为中心编成，现场演奏配合从本编精选场面重新剪辑的映像，并由系列音乐作曲家鹭巢诗郎指挥全部节目。企划为 khara，制作为 Hands On Entertainment。</p><h4>内容与展开</h4><p>世界首演预演版「EVANGELION:30+；」场次于 2026 年 2 月 21 日 17:30 在横滨体育馆舞台区举行，须持当日 STAGE AREA 门票入场。其后完整版加入横滨场因时间所限删去的乐曲：3 月 28 日在大阪国际会议场（Grand Cube Osaka）主会堂、4 月 19 日在东京国际论坛 Hall A 上演。完整版门票 S 席 12,000 日元、A 席 11,000 日元，预定全席附公演标志亚克力立牌；学龄前儿童不可入场。</p>",
-   "<h4>Collaboration overview</h4><p>BACK TO NEON GENESIS, the Evangelion series' first concert presented with film, pairs a live orchestra centred on musicians who took part in the original soundtrack recording 30 years earlier with specially re-edited scenes from the work. Series composer Shiro Sagisu conducts the full programme. The concert is planned by khara and produced by Hands On Entertainment.</p><h4>Contents and rollout</h4><p>A world-premiere preview version plays the stage area of Yokohama Arena at 17:30 on 21 February 2026 during EVANGELION:30+;, accessible with that day's STAGE AREA ticket. The complete version, restoring pieces cut in Yokohama for time, follows at Grand Cube Osaka's main hall on 28 March and Tokyo International Forum Hall A on 19 April. Tickets are ¥12,000 for S seats and ¥11,000 for A seats, with a concert-logo acrylic stand planned for every seat; preschool children are not admitted.</p>",
-   "<h4>コラボ概要</h4><p>『エヴァンゲリオン』シリーズ初となる、映像とともに楽しめるコンサート「BACK TO NEON GENESIS」の公演が決定した。30年前にオリジナルの劇伴録音に参加したミュージシャンを中心に編成されたオーケストラの生演奏に、本編から厳選したシーンを再編集した映像を合わせ、全演目をシリーズの音楽で知られる作曲家・鷺巣詩郎が指揮する。企画はカラー、制作はハンズオン・エンタテインメント。</p><h4>内容と展開</h4><p>世界初演プレver.として位置付けられた「EVANGELION:30+；」公演は2026年2月21日17:30より横浜アリーナ内ステージエリアで上演され、当日のSTAGE AREAチケットで入場できる。その後、横浜公演で時間の都合により削られた楽曲も含む完全版が、3月28日にグランキューブ大阪（大阪国際会議場）メインホール、4月19日に東京国際フォーラム ホールAで上演される。完全版チケットはS席12,000円・A席11,000円で、全席種に公演タイトルロゴアクスタ付き（予定）。未就学児は入場できない。</p>",
-   "<h4>협업 개요</h4><p>「에반게리온」 시리즈 최초로 영상과 함께 즐기는 콘서트 「BACK TO NEON GENESIS」 공연이 결정됐다. 30년 전 오리지널 배경음악 녹음에 참여한 음악가를 중심으로 편성된 오케스트라의 라이브 연주에 본편에서 엄선한 장면을 재편집한 영상을 맞추며, 전 프로그램은 시리즈 음악 작곡가 사기스 시로가 지휘한다. 기획은 카라, 제작은 핸즈온 엔터테인먼트다.</p><h4>내용과 전개</h4><p>세계 초연 프리뷰 버전으로 자리매김한 「EVANGELION:30+；」 공연은 2026년 2월 21일 17:30 요코하마 아레나 스테이지 구역에서 열리며 당일 STAGE AREA 티켓으로 입장할 수 있다. 이후 요코하마 공연에서 시간상 제외된 곡까지 포함한 완전판이 3월 28일 그랑큐브 오사카(오사카 국제회의장) 메인홀, 4월 19일 도쿄 국제포럼 홀 A에서 공연된다. 완전판 티켓은 S석 12,000엔, A석 11,000엔이며 전 좌석에 공연 로고 아크릴 스탠드가 제공될 예정이다. 미취학 아동은 입장할 수 없다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>BACK TO NEON GENESIS, el primer concierto de la serie Evangelion presentado con imágenes, combina una orquesta en directo formada en torno a músicos que participaron en la grabación original de la banda sonora hace 30 años con escenas especialmente reeditadas de la obra. El compositor de la serie, Shiro Sagisu, dirige todo el programa. El concierto está planificado por khara y producido por Hands On Entertainment.</p><h4>Contenido y despliegue</h4><p>Una versión previa de estreno mundial se representará en la zona escénica del Yokohama Arena el 21 de febrero de 2026 a las 17:30 durante EVANGELION:30+;, con acceso mediante la entrada STAGE AREA de ese día. La versión completa, que recupera piezas recortadas en Yokohama por tiempo, seguirá el 28 de marzo en la sala principal del Grand Cube Osaka y el 19 de abril en el Hall A del Tokyo International Forum. Las entradas cuestan 12.000 yenes en zona S y 11.000 en zona A, con un soporte acrílico con el logotipo previsto para todas las localidades; no se admite a menores en edad preescolar.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>BACK TO NEON GENESIS, premier concert de la série Evangelion présenté avec des images, associe un orchestre en direct centré sur des musiciens ayant participé à l'enregistrement original de la bande-son il y a 30 ans à des scènes spécialement remontées de l'œuvre. Le compositeur de la série, Shiro Sagisu, dirige l'ensemble du programme. Le concert est conçu par khara et produit par Hands On Entertainment.</p><h4>Contenu et déploiement</h4><p>Une version préliminaire en première mondiale sera jouée dans la zone scénique de la Yokohama Arena le 21 février 2026 à 17 h 30 pendant EVANGELION:30+;, accessible avec le billet STAGE AREA du jour. La version complète, réintégrant les morceaux retirés à Yokohama faute de temps, suivra le 28 mars dans la grande salle du Grand Cube Osaka et le 19 avril au Hall A du Tokyo International Forum. Les billets coûtent 12 000 yens en catégorie S et 11 000 yens en catégorie A, avec un présentoir acrylique au logo du concert prévu pour chaque place ; les enfants d'âge préscolaire ne sont pas admis.</p>"
-  ],
-  "alt": [
-   "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026） — 相關圖片",
-   "「BACK TO NEON GENESIS」EVANGELION 映像音樂會（2026） — 相關圖片",
-   "「BACK TO NEON GENESIS」EVANGELION 映像音乐会（2026） — 相关图片",
-   "BACK TO NEON GENESIS: Evangelion Film Concert (2026) — related image",
-   "『BACK TO NEON GENESIS』エヴァンゲリオン映像コンサート（2026） — 関連画像",
-   "「BACK TO NEON GENESIS」에반게리온 영상 콘서트 (2026) — 관련 이미지",
-   "BACK TO NEON GENESIS: concierto con imágenes de Evangelion (2026) — imagen relacionada",
-   "BACK TO NEON GENESIS : concert avec images Evangelion (2026) — image associée"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": "2025-12-29",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2026",
-  "end": null
- }
 }
