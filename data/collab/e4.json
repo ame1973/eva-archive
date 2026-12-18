@@ -1,568 +1,719 @@
 {
- "id": "e4",
- "category": "events",
- "order": 131,
- "regions": [
-  "jp"
- ],
- "search": "EVA 影響 CROSSING EXPO 大博覽會 聯乘商品 巡迴 |cat.impact",
- "searchIdx": 876,
- "unconfirmed": false,
- "titleFallback": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024）",
- "images": [
-  {
-   "src": "/assets/images/img-d5ed584137.webp",
-   "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
+  "id": "e4",
+  "category": "events",
+  "order": 131,
+  "regions": [
+    "jp"
+  ],
+  "search": "EVA 影響 CROSSING EXPO 大博覽會 聯乘商品 巡迴 |cat.impact 鹿児島 鹿兒島 Kagoshima Li-Ka1920 ライカ南国ホール 岩川醸造 おやっとさぁ 彼女の家 日本橋天丼一心|cat.collab",
+  "searchIdx": 876,
+  "unconfirmed": false,
+  "titleFallback": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2025，鹿兒島終章）",
+  "images": [
+    {
+      "src": "/assets/images/img-d5ed584137.webp",
+      "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "/assets/images/img-08c1ff08f3.webp",
+      "alt": "大博覽會澀谷會場 — 圖 1",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-a88f188699.webp",
+      "alt": "大博覽會澀谷會場 — 圖 2",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-40ceb7f434.webp",
+      "alt": "大博覽會澀谷會場 — 圖 3",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-2e33fb0a0c.webp",
+      "alt": "大博覽會澀谷會場 — 圖 4",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-949330baf4.webp",
+      "alt": "大博覽會澀谷會場 — 圖 5",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-2be042d3c1.webp",
+      "alt": "大博覽會澀谷會場 — 圖 6",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-938a5959be.webp",
+      "alt": "大博覽會澀谷會場 — 圖 7",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-8a65aca2f3.webp",
+      "alt": "大博覽會澀谷會場 — 圖 8",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-4129a450e2.webp",
+      "alt": "大博覽會澀谷會場 — 圖 9",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-0e79158ab6.webp",
+      "alt": "大博覽會澀谷會場 — 圖 10",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-c7cefe0157.webp",
+      "alt": "澀谷 Hikarie 聯動 — 圖 11",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-481942d252.webp",
+      "alt": "澀谷 Hikarie 聯動 — 圖 12",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-3a2619e9e0.webp",
+      "alt": "澀谷 Hikarie 聯動 — 圖 13",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-c290dc9009.webp",
+      "alt": "澀谷 Hikarie 聯動 — 圖 14",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-8b1454ae5a.webp",
+      "alt": "澀谷 Hikarie 聯動 — 圖 15",
+      "altKey": "gal15",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-5ab248f5b9.webp",
+      "alt": "澀谷 Hikarie 聯動 — 圖 16",
+      "altKey": "gal16",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-b3841b2e63.webp",
+      "alt": "澀谷 Hikarie 聯動 — 圖 17",
+      "altKey": "gal17",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-0594391f8d.webp",
+      "alt": "澀谷大博覽會公布 — 圖 18",
+      "altKey": "gal18",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-d3fe52c4fc.webp",
+      "alt": "澀谷大博覽會公布 — 圖 19",
+      "altKey": "gal19",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-8d97104169.webp",
+      "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 20",
+      "altKey": "gal20",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-ea1fad6e75.webp",
+      "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 21",
+      "altKey": "gal21",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-637f94daaa.webp",
+      "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 22",
+      "altKey": "gal22",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-7853b8a9cf.webp",
+      "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 23",
+      "altKey": "gal23",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-2501187ee3.webp",
+      "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 24",
+      "altKey": "gal24",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-f6a5c63b0f.webp",
+      "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 25",
+      "altKey": "gal25",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-378c1b0d9f.webp",
+      "alt": "EVA 博覽會登陸秋田，橫手市增田漫畫美術館 7 月 1 日開幕",
+      "altKey": "gal26",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-dc3dabc866.webp",
+      "alt": "橫手市增田漫畫美術館外觀",
+      "altKey": "gal27",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-84b556632c.webp",
+      "alt": "大阪會場展品陳列（補圖）",
+      "altKey": "gal28",
+      "strip": 1
+    },
+    {
+      "src": "/assets/images/img-8f83031f18.webp",
+      "alt": "大阪會場展示柱（補圖）",
+      "altKey": "gal29",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-82d5c3900b09d6bf65d87d1cf9aaeff8.webp",
+      "alt": "大博覽會鹿兒島站主視覺",
+      "altKey": "gal30",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-351b9bc5186cc650b24a8373e974ccd0.webp",
+      "alt": "飲食店聯動計劃海報",
+      "altKey": "gal31",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-913fd9bd6377ee52925dd4f684ec526a.webp",
+      "alt": "初號機與 KTS 角色ぽよ合作貼紙",
+      "altKey": "gal32",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b19ff3599d437e9781e8da7a488c1fd3.webp",
+      "alt": "かごランふれ愛ランドリー合作宣傳單",
+      "altKey": "gal33",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f3b2c2b2b2b2f7b0185d28a15b4b9c5.webp",
+      "alt": "零號機版黃熊刨冰",
+      "altKey": "gal34",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-947853f2f379359c364db3e65de9e38a.webp",
+      "alt": "朗基努斯之槍梳乎厘",
+      "altKey": "gal35",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-884ef7e0df6def02ab18e9555914c859.webp",
+      "alt": "綾波麗梳打",
+      "altKey": "gal36",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e18b017c22f560465f0a4b9aee487fd1.webp",
+      "alt": "明日香梳打",
+      "altKey": "gal37",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-170c60a2253c9f1d4a48f0018c4eecdb.webp",
+      "alt": "NERV 西冷天丼初號機梳打套餐",
+      "altKey": "gal38",
+      "strip": 1
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://natalie.mu/comic/news/582813",
+      "label": "natalie.mu",
+      "publishedAt": null
+    },
+    {
+      "href": "https://eva-x-expo.exhibit.jp/",
+      "label": "EVANGELION CROSSING EXPO 公式",
+      "publishedAt": null
+    },
+    {
+      "href": "https://www.eva-info.jp/21533",
+      "label": "EVA INFO JP",
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "href": "https://www.eva-info.jp/24501",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-07-26"
+    }
+  ],
+  "i18n": {
+    "t": [
+      "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2025，鹿兒島終章）",
+      "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2025，鹿兒島終章）",
+      "《EVANGELION CROSSING EXPO》大博览会巡回（2022–2025，鹿儿岛终章）",
+      "Evangelion Crossing Expo Touring Exhibition (2022–2025, Kagoshima Finale)",
+      "「EVANGELION CROSSING EXPO」エヴァンゲリオン大博覧会巡回（2022–2025、鹿児島フィナーレ）",
+      "《EVANGELION CROSSING EXPO》대박람회 순회（2022–2025, 가고시마 피날레）",
+      "Evangelion Crossing Expo, exposición itinerante (2022–2025, final en Kagoshima)",
+      "Evangelion Crossing Expo, exposition itinérante (2022–2025, finale à Kagoshima)"
+    ],
+    "o": [
+      "EVANGELION CROSSING EXPO",
+      "EVANGELION CROSSING EXPO",
+      "EVANGELION CROSSING EXPO",
+      "Evangelion Crossing Expo",
+      "EVANGELION CROSSING EXPO",
+      "EVANGELION CROSSING EXPO",
+      "Evangelion Crossing Expo",
+      "Evangelion Crossing Expo"
+    ],
+    "s": [
+      "《EVANGELION CROSSING EXPO》匯集歷年聯乘商品，2022年由澀谷起步巡迴日本，2024年凱旋東京六本木展出約4,000件。 巡迴終章鹿兒島站於 2025 年 7 月 26 日至 9 月 7 日在 Li-Ka1920 ライカ南国ホール舉行，展品約 4,000 件，並有餐飲合作與會場限定商品。",
+      "《EVANGELION CROSSING EXPO》匯集歷年聯乘商品，2022年由澀谷起步巡迴日本，2024年凱旋東京六本木展出約4,000件。 巡迴終章鹿兒島站喺 2025 年 7 月 26 日至 9 月 7 日喺 Li-Ka1920 ライカ南国ホール舉行，展品約 4,000 件，並有餐飲合作同會場限定商品。",
+      "《EVANGELION CROSSING EXPO》汇集历年联乘商品，2022年由涩谷起步巡回日本，2024年凯旋东京六本木展出约4,000件。 巡回终章鹿儿岛站于 2025 年 7 月 26 日至 9 月 7 日在 Li-Ka1920 ライカ南国ホール举行，展品约 4,000 件，并有餐饮合作与会场限定商品。",
+      "EVANGELION CROSSING EXPO gathered years of collaboration goods, touring Japan from Shibuya in 2022 and returning to Roppongi in 2024 with 4,000 items. The tour finale in Kagoshima ran 26 July–7 September 2025 at Li-Ka1920 Laika Nangoku Hall, with about 4,000 exhibits, dining collaborations and venue-limited goods.",
+      "『EVANGELION CROSSING EXPO』は歴代コラボ商品を集め、2022年に渋谷から全国を巡回し、2024年に六本木へ約4,000点で凱旋した。 巡回フィナーレの鹿児島会場は2025年7月26日から9月7日までLi-Ka1920ライカ南国ホールで開催され、展示約4,000点、飲食コラボと会場限定グッズがありました。",
+      "《EVANGELION CROSSING EXPO》는 역대 콜라보 상품을 모아 2022년 시부야에서 일본을 순회하고 2024년 롯폰기에 약 4,000점으로 개선했다. 순회 피날레 가고시마 전시는 2025년 7월 26일부터 9월 7일까지 Li-Ka1920 라이카 난고쿠 홀에서 열렸고 전시품 약 4,000점, 음식 협업과 회장 한정 굿즈가 있었습니다.",
+      "EVANGELION CROSSING EXPO reunió productos de colaboración, giró por Japón desde Shibuya en 2022 y volvió a Roppongi en 2024 con 4.000 piezas. El final de la gira en Kagoshima fue del 26 de julio al 7 de septiembre de 2025 en el Laika Nangoku Hall de Li-Ka1920, con unas 4.000 piezas, colaboraciones gastronómicas y productos exclusivos.",
+      "EVANGELION CROSSING EXPO a réuni des produits de collaboration, tourné au Japon depuis Shibuya en 2022 et revenu à Roppongi en 2024 avec 4 000 pièces. La finale de la tournée à Kagoshima a eu lieu du 26 juillet au 7 septembre 2025 au Laika Nangoku Hall de Li-Ka1920, avec environ 4 000 pièces, des collaborations restauration et des produits exclusifs."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>「EVANGELION CROSSING EXPO —EVANGELION大博覽會」以EVA「物」與「事」的聯乘歷史為題，2022年7月在東京澀谷Hikarie起步，其後巡迴大阪、福岡、秋田、新潟、愛知、青森共七地。</p><h4>內容與展開</h4><p>展品包括UNDERCOVER聯乘服裝、光岡自動車唯一一台超級跑車「大蛇」、2019年青森睡魔祭初號機燈籠、村上隆版畫等跨界作品。</p><h4>記錄要點</h4><p>2024年9月13日至10月22日凱旋東京六本木博物館，展出約4,000件聯乘物品，並新增巨大朗基努斯之槍、綾波麗（暫稱）等身大模型等四件大型展品；其後再赴靜岡展出。</p><h4>相關階段</h4><p>EVANGELION CROSSING EXPO 福音戰士大博覽會於 2024 年 7 月 6 日至 9 月 1 日在青森 New's Hall 舉行，展品約 4,000 件，會期中無休。</p><p><a href=\"/news/eva-21533/\">福音戰士大博覽會確定青森舉行，7 月 6 日 New's Hall 開幕</a></p><h4>2025-07-26｜福音戰士大博覽會鹿兒島站邁向終章，展至 9 月 7 日</h4><h4>概要</h4><p>「EVANGELION CROSSING EXPO ―福音戰士大博覽會―」巡迴終章鹿兒島站於 2025 年 7 月 26 日（星期六）至 9 月 7 日（星期日）在 Li-Ka1920 5 樓ライカ南国ホール舉行，開放 10:00–19:00，最後入場 18:00。展品約 4,000 件，並販售會場限定商品。門票含稅：一般及大學生 1,900 日圓、中高生 1,400 日圓（須出示學生手冊或學生證）、小學生 600 日圓，未就學兒童免費；當日票在會場販售，殘疾人士本人及陪同 1 名以預售價在會場購票。</p><h4>詳情</h4><p>餐飲合作「飲食店完全補完計劃」：憑大博覽會票根在 Li-Ka1920 及 AMU PLAZA 鹿兒島各店期間內享優惠；初號機與 KTS 角色「ぽよ」合作貼紙數量限定，憑票根在 Li-Ka1920 2 樓資訊處、AMU PLAZA 鹿兒島本館 1 樓資訊處各先到先得 1,000 名，另在合作餐廳「彼女の家」「日本橋天丼 一心」點合作餐飲者各店先到先得 200 名。岩川釀造本格芋燒酒「おやっとさぁ」大博覽會合作標籤初號機／貳號機款各 900ml、2,000 日圓（含稅），原定網店受注販售，未成年不可購買，圖片為示意。かごランふれ愛ランドリー在展期內達成使用條件贈透明文件夾或貼紙及洗衣網，具體條件未在原文列明，未確認。</p><h4>相關資訊</h4><p>合作餐飲：「彼女の家」零號機版黃熊刨冰 1,100 日圓、朗基努斯之槍梳乎厘「ロンギヌスフレ」1,200 日圓、綾波麗梳打 880 日圓、明日香梳打 880 日圓；「日本橋天丼 一心」NERV 西冷天丼初號機梳打套餐 2,860 日圓（均含稅，麗／明日香梳打原文未註含稅）。詳情以各店官方 Instagram 為準。</p>",
+      "<h4>聯動概要</h4><p>「EVANGELION CROSSING EXPO —EVANGELION大博覽會」以EVA「物」與「事」的聯乘歷史為題，2022年7月在東京澀谷Hikarie起步，其後巡迴大阪、福岡、秋田、新潟、愛知、青森共七地。</p><h4>內容同展開</h4><p>展品包括UNDERCOVER聯乘服裝、光岡自動車唯一一台超級跑車「大蛇」、2019年青森睡魔祭初號機燈籠、村上隆版畫等跨界作品。</p><h4>記錄要點</h4><p>2024年9月13日至10月22日凱旋東京六本木博物館，展出約4,000件聯乘物品，並新增巨大朗基努斯之槍、綾波麗（暫稱）等身大模型等四件大型展品；其後再赴靜岡展出。</p><h4>相關階段</h4><p>EVANGELION CROSSING EXPO 福音戰士大博覽會於 2024 年 7 月 6 日至 9 月 1 日在青森 New's Hall 舉行，展品約 4,000 件，會期中無休。</p><p><a href=\"/news/eva-21533/\">福音戰士大博覽會確定青森舉行，7 月 6 日 New's Hall 開幕</a></p><h4>2025-07-26｜福音戰士大博覽會鹿兒島站邁向終章，展至 9 月 7 日</h4><h4>概要</h4><p>「EVANGELION CROSSING EXPO ―福音戰士大博覽會―」巡迴終章鹿兒島站於 2025 年 7 月 26 日（星期六）至 9 月 7 日（星期日）喺 Li-Ka1920 5 樓ライカ南国ホール舉行，開放 10:00–19:00，最後入場 18:00。展品約 4,000 件，並販售會場限定商品。門票含稅：一般及大學生 1,900 日圓、中高生 1,400 日圓（須出示學生手冊或學生證）、小學生 600 日圓，未就學兒童免費；當日票喺會場販售，殘疾人士本人及陪同 1 名以預售價喺會場購票。</p><h4>詳情</h4><p>餐飲合作「飲食店完全補完計劃」：憑大博覽會票根喺 Li-Ka1920 及 AMU PLAZA 鹿兒島各店期間內享優惠；初號機同 KTS 角色「ぽよ」合作貼紙數量限定，憑票根喺 Li-Ka1920 2 樓資訊處、AMU PLAZA 鹿兒島本館 1 樓資訊處各先到先得 1,000 名，另喺合作餐廳「彼女の家」「日本橋天丼 一心」點合作餐飲者各店先到先得 200 名。岩川釀造本格芋燒酒「おやっとさぁ」大博覽會合作標籤初號機／貳號機款各 900ml、2,000 日圓（含稅），原定網店受注販售，未成年唔可購買，圖片為示意。かごランふれ愛ランドリー喺展期內達成使用條件贈透明文件夾或貼紙及洗衣網，具體條件未喺原文列明，未確認。</p><h4>相關資訊</h4><p>合作餐飲：「彼女の家」零號機版黃熊刨冰 1,100 日圓、朗基努斯之槍梳乎厘「ロンギヌスフレ」1,200 日圓、綾波麗梳打 880 日圓、明日香梳打 880 日圓；「日本橋天丼 一心」NERV 西冷天丼初號機梳打套餐 2,860 日圓（均含稅，麗／明日香梳打原文未註含稅）。詳情以各店官方 Instagram 為準。</p>",
+      "<h4>联动概要</h4><p>「EVANGELION CROSSING EXPO —EVANGELION大博览会」以EVA「物」与「事」的联乘历史为题，2022年7月在东京涩谷Hikarie起步，其后巡回大阪、福冈、秋田、新潟、爱知、青森共七地。</p><h4>内容与展开</h4><p>展品包括UNDERCOVER联乘服装、光冈自动车唯一一台超级跑车「大蛇」、2019年青森睡魔祭初号机灯笼、村上隆版画等跨界作品。</p><h4>记录要点</h4><p>2024年9月13日至10月22日凯旋东京六本木博物馆，展出约4,000件联乘物品，并新增巨大朗基努斯之枪、绫波丽（暂称）等身大模型等四件大型展品；其后再赴静冈展出。</p><h4>相关阶段</h4><p>EVANGELION CROSSING EXPO 福音战士大博览会于 2024 年 7 月 6 日至 9 月 1 日在青森 New's Hall 举行，展品约 4,000 件，会期中无休。</p><p><a href=\"/news/eva-21533/\">福音战士大博览会确定青森举行，7 月 6 日 New's Hall 开幕</a></p><h4>2025-07-26｜福音战士大博览会鹿儿岛站迈向终章，展至 9 月 7 日</h4><h4>概要</h4><p>「EVANGELION CROSSING EXPO ―福音戰士大博覽会―」巡迴終章鹿儿島站于 2025 年 7 月 26 日（星期六）至 9 月 7 日（星期日）在 Li-Ka1920 5 樓ライカ南国ホール举行，开放 10:00–19:00，最后入场 18:00。展品约 4,000 件，并販售会场限定商品。门票含税：一般及大學生 1,900 日圆、中高生 1,400 日圆（须出示學生手冊或學生证）、小學生 600 日圆，未就學儿童免费；当日票在会场販售，殘疾人士本人及陪同 1 名以预售价在会场购票。</p><h4>详情</h4><p>餐饮合作「饮食店完全補完計劃」：憑大博覽会票根在 Li-Ka1920 及 AMU PLAZA 鹿儿島各店期间内享優惠；初号机与 KTS 角色「ぽよ」合作貼紙數量限定，憑票根在 Li-Ka1920 2 樓资訊处、AMU PLAZA 鹿儿島本馆 1 樓资訊处各先到先得 1,000 名，另在合作餐廳「彼女の家」「日本橋天丼 一心」点合作餐饮者各店先到先得 200 名。岩川釀造本格芋燒酒「おやっとさぁ」大博覽会合作标籤初号机／貳号机款各 900ml、2,000 日圆（含税），原定网店受注販售，未成年不可购买，图片为示意。かごランふれ愛ランドリー在展期内达成使用条件贈透明文件夾或貼紙及洗衣网，具体条件未在原文列明，未確认。</p><h4>相关信息</h4><p>合作餐饮：「彼女の家」零号机版黄熊刨冰 1,100 日圆、朗基努斯之槍梳乎厘「ロンギヌスフレ」1,200 日圆、綾波丽梳打 880 日圆、明日香梳打 880 日圆；「日本橋天丼 一心」NERV 西冷天丼初号机梳打套餐 2,860 日圆（均含税，丽／明日香梳打原文未註含税）。详情以各店官方 Instagram 为準。</p>",
+      "<h4>Collaboration overview</h4><p>EVANGELION CROSSING EXPO, on EVA's history of collaboration in things and events, began at Shibuya Hikarie, Tokyo, in July 2022 and toured seven places: Osaka, Fukuoka, Akita, Niigata, Aichi and Aomori after Tokyo.</p><h4>What was released</h4><p>Exhibits included UNDERCOVER clothing, Mitsuoka's one-off Orochi supercar, the 2019 Aomori Nebuta Unit-01 lantern and Takashi Murakami prints.</p><h4>Record notes</h4><p>It returned to Roppongi Museum, Tokyo, from 13 September to 22 October 2024 with about 4,000 collaboration items and four new large exhibits including a giant Spear of Longinus and life-size Rei Ayanami (tentative name), then moved to Shizuoka.</p><h4>Related stages</h4><p>EVANGELION CROSSING EXPO ran 6 July–1 September 2024 at New's Hall, Aomori, with about 4,000 exhibits and no closing days.</p><p><a href=\"/news/eva-21533/\">Evangelion Crossing Expo Aomori Opens 6 July at New's Hall</a></p><h4>2025-07-26｜Evangelion Crossing Expo Finale in Kagoshima Until 7 September</h4><h4>Overview</h4><p>The Kagoshima finale of EVANGELION CROSSING EXPO ran Saturday 26 July to Sunday 7 September 2025 at Li-Ka Nankoku Hall, 5F Li-Ka1920, open 10:00–19:00 with last entry 18:00. About 4,000 exhibits plus venue-limited goods. Tickets tax included: general/university ¥1,900, junior/senior high ¥1,400 (student ID required), elementary ¥600, preschool free; same-day tickets at the venue, and disabled visitors plus one companion paid the advance price at the venue.</p><h4>Details</h4><p>Local tie-ins: ticket-stub offers at Li-Ka1920 and AMU PLAZA Kagoshima; limited Unit-01 x KTS mascot Poyo stickers for the first 1,000 stub holders at each mall information desk and first 200 collaboration-menu customers at each of Kanojo no Ie and Nihonbashi Tendon Isshin. Iwagawajozo sweet-potato shochu Oyattosaa with Unit-01/Unit-02 expo labels, 900ml, ¥2,000 tax included, planned for made-to-order online sale; minors could not buy. Kagolan Fureai Laundry gave a clear file or sticker plus laundry net for meeting in-period conditions, specifics unconfirmed.</p><h4>Related</h4><p>Food: Kanojo no Ie Unit-00 Kiguma shaved ice ¥1,100, Longinus souffle ¥1,200, Rei soda ¥880, Asuka soda ¥880; Nihonbashi Tendon Isshin NERV sirloin tendon with Unit-01 soda set ¥2,860.</p>",
+      "<h4>コラボ概要</h4><p>『EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―』はEVAの「モノ」と「コト」のコラボ史を題材に、2022年7月に東京・渋谷ヒカリエから始まり、大阪、福岡、秋田、新潟、愛知、青森と全国7カ所を巡回した。UNDERCOVERコラボ服、光岡自動車の世界に1台のスーパーカー「オロチ」、2019年青森ねぶた祭の初号機灯籠、村上隆の版画などが並んだ。</p><h4>内容と展開</h4><p>2024年9月13日～10月22日に東京・六本木ミュージアムへ凱旋し、コラボアイテム約4,000点を展示、巨大ロンギヌスの槍やアヤナミレイ（仮称）等身大フィギュアなど大型4点を追加。</p><h4>記録メモ</h4><p>その後静岡へ移った。</p><h4>関連ステージ</h4><p>EVANGELION CROSSING EXPO -エヴァンゲリオン大博覧会-が2024年7月6日から9月1日まで青森New'sホールで開催され、展示総数約4,000点、会期中無休だった。</p><p><a href=\"/news/eva-21533/\">エヴァ博青森開催決定、New'sホールにて7月6日開幕</a></p><h4>2025-07-26｜エヴァ博が鹿児島でフィナーレへ、ライカ南国ホールで9月7日まで開催</h4><h4>概要</h4><p>「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」鹿児島会場が2025年7月26日（土）〜9月7日（日）、Li-Ka1920 5階ライカ南国ホールで開催された。開場10:00〜19:00、最終入場18:00、展示総数約4,000点。入場料（税込）は一般・大学生1,900円、中高校生1,400円（生徒手帳・学生証提示）、小学生600円、未就学児無料。当日券は会場販売、障がい者本人・付添1名は前売料金（会場販売）。</p><h4>詳細</h4><p>飲食店完全補完計画では半券提示でライカ1920・アミュプラザ鹿児島各店舗のサービス、初号機×KTSキャラクター「ぽよ」コラボシール（各館先着1,000名、コラボフード注文者は各店舗先着200名）が用意された。岩川醸造「おやっとさぁ」初号機／2号機ラベル各900ml・2,000円（税込）はEC受注販売予定で未成年購入不可。かごランふれ愛ランドリーのノベルティ条件詳細は未確認。</p><h4>関連情報</h4><p>コラボフード：彼女の家「黄熊 零号機ver.」1,100円、「ロンギヌスフレ」1,200円、綾波レイソーダ880円、アスカソーダ880円；日本橋天丼一心「ネルフサーロイン天丼 初号機ソーダセット」2,860円。</p>",
+      "<h4>콜라보 개요</h4><p>《EVANGELION CROSSING EXPO ―에반게리온 대박람회―》는 EVA의 '물건'과 '일' 콜라보 역사를 소재로 2022년 7월 도쿄 시부야 히카리에에서 시작해 오사카, 후쿠오카, 아키타, 니가타, 아이치, 아오모리 등 전국 7곳을 순회했다.UNDERCOVER 콜라보 옷, 미쓰오카자동차의 세계 유일 슈퍼카 '오로치', 2019년 아오모리 네부타 축제 초호기 등롱, 무라카미 다카시 판화 등이 놓였다.</p><h4>내용과 전개</h4><p>2024년 9월 13일~10월 22일 도쿄 롯폰기 뮤지엄으로 개선해 콜라보 아이템 약 4,000점을 전시하고 거대 롱기누스의 창과 아야나미 레이(가칭) 등신대 피규어 등 대형 4점을 추가했다.</p><h4>기록 요점</h4><p>이후 시즈오카로 옮겼다.</p><h4>관련 단계</h4><p>EVANGELION CROSSING EXPO 에반게리온 대박람회가 2024년 7월 6일부터 9월 1일까지 아오모리 New's 홀에서 개최돼 전시 약 4,000점, 기간 중 무휴였다.</p><p><a href=\"/news/eva-21533/\">에바 박람회 아오모리 개최 결정, New's 홀에서 7월 6일 개막</a></p><h4>2025-07-26｜에바 박람회가 가고시마에서 피날레로, 라이카 난고쿠 홀에서 9월 7일까지</h4><h4>개요</h4><p>에반게리온 대박람회 가고시마 피날레가 2025년 7월 26일–9월 7일 Li-Ka1920 5층 라이카 난고쿠 홀에서 열렸다. 10:00–19:00, 최종 입장 18:00, 전시 약 4,000점.</p><h4>상세</h4><p>입장료 일반·대학생 1,900엔, 중고생 1,400엔, 초등생 600엔, 미취학 무료. 현지 음식·소주·세탁소 협업도 있었다.</p><h4>관련 정보</h4><p>협업 메뉴 880–2,860엔.</p>",
+      "<h4>Resumen de la colaboración</h4><p>EVANGELION CROSSING EXPO, sobre la historia de colaboraciones EVA en objetos y eventos, comenzó en Shibuya Hikarie, Tokio, en julio de 2022 y giró por siete lugares: Osaka, Fukuoka, Akita, Niigata, Aichi y Aomori tras Tokio.</p><h4>Contenido y despliegue</h4><p>Incluyó ropa UNDERCOVER, el supercoche único Orochi de Mitsuoka, la linterna Unidad-01 del Nebuta de Aomori 2019 y grabados de Takashi Murakami.</p><h4>Notas del registro</h4><p>Volvió al Museo Roppongi del 13 de septiembre al 22 de octubre de 2024 con unas 4.000 piezas y cuatro grandes novedades, Lanza de Longinus gigante y Rei Ayanami (nombre provisional) a tamaño real, luego Shizuoka.</p><h4>Etapas relacionadas</h4><p>EVANGELION CROSSING EXPO se celebró del 6 de julio al 1 de septiembre de 2024 en New's Hall, Aomori, con unas 4.000 piezas y sin días de cierre.</p><p><a href=\"/news/eva-21533/\">Evangelion Crossing Expo en Aomori desde el 6 de julio en New's Hall</a></p><h4>2025-07-26｜Evangelion Crossing Expo cierra en Kagoshima hasta el 7 de septiembre</h4><h4>Resumen</h4><p>Final de EVANGELION CROSSING EXPO en Kagoshima, 26 jul.–7 sep. 2025, Li-Ka1920 planta 5, 10:00–19:00, unas 4.000 piezas.</p><h4>Detalles</h4><p>Entradas: general 1.900 yenes, secundaria 1.400, primaria 600, preescolar gratis. Colaboraciones locales de comida y shochu.</p><h4>Relacionado</h4><p>Menús de colaboración 880–2.860 yenes.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>EVANGELION CROSSING EXPO, sur l'histoire des collaborations EVA en objets et événements, a débuté à Shibuya Hikarie, Tokyo, en juillet 2022 et tourné dans sept lieux : Osaka, Fukuoka, Akita, Niigata, Aichi, Aomori après Tokyo.</p><h4>Contenu et déploiement</h4><p>Vêtements UNDERCOVER, supercar unique Orochi de Mitsuoka, lanterne Unité-01 du Nebuta d'Aomori 2019 et gravures de Takashi Murakami.</p><h4>Notes du registre</h4><p>Retour au musée Roppongi du 13 septembre au 22 octobre 2024 avec quelque 4 000 pièces et quatre grandes nouveautés, Lance de Longinus géante et Rei Ayanami (nom provisoire) grandeur nature, puis Shizuoka.</p><h4>Étapes liées</h4><p>EVANGELION CROSSING EXPO s'est tenue du 6 juillet au 1er septembre 2024 au New's Hall, Aomori, environ 4 000 pièces, sans jour de fermeture.</p><p><a href=\"/news/eva-21533/\">Evangelion Crossing Expo à Aomori dès le 6 juillet au New's Hall</a></p><h4>2025-07-26｜Evangelion Crossing Expo se termine à Kagoshima jusqu'au 7 septembre</h4><h4>Aperçu</h4><p>Finale d'EVANGELION CROSSING EXPO à Kagoshima, 26 juil.–7 sept. 2025, Li-Ka1920 5e étage, 10 h–19 h, environ 4 000 pièces.</p><h4>Détails</h4><p>Billets : général 1 900 yens, collège/lycée 1 400, primaire 600, préscolaire gratuit. Collaborations locales nourriture et shochu.</p><h4>Liens</h4><p>Menus de collaboration 880–2 860 yens.</p>"
+    ],
+    "alt": [
+      "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 相關圖片",
+      "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 相關圖片",
+      "《EVANGELION CROSSING EXPO》大博览会巡回（2022–2024） — 相关图片",
+      "Evangelion Crossing Expo touring exhibition (2022–2024) — related image",
+      "「EVANGELION CROSSING EXPO」エヴァンゲリオン大博覧会巡回（2022–2024） — 関連画像",
+      "《EVANGELION CROSSING EXPO》대박람회 순회（2022–2024） — 관련 이미지",
+      "Evangelion Crossing Expo, exposición itinerante (2022–2024) — imagen relacionada",
+      "Evangelion Crossing Expo, exposition itinérante (2022–2024) — image associée"
+    ],
+    "gal1": [
+      "大博覽會澀谷會場 — 圖 1",
+      "大博覽會澀谷會場 — 圖 1",
+      "大博览会涩谷会场 — 图 1",
+      "Crossing Expo Shibuya venue — Image 1",
+      "大博覧会渋谷会場 — 画像 1",
+      "대박람회 시부야 회장 — 이미지 1",
+      "Expo Crossing Shibuya — Imagen 1",
+      "Expo Crossing Shibuya — Image 1"
+    ],
+    "gal2": [
+      "大博覽會澀谷會場 — 圖 2",
+      "大博覽會澀谷會場 — 圖 2",
+      "大博览会涩谷会场 — 图 2",
+      "Crossing Expo Shibuya venue — Image 2",
+      "大博覧会渋谷会場 — 画像 2",
+      "대박람회 시부야 회장 — 이미지 2",
+      "Expo Crossing Shibuya — Imagen 2",
+      "Expo Crossing Shibuya — Image 2"
+    ],
+    "gal3": [
+      "大博覽會澀谷會場 — 圖 3",
+      "大博覽會澀谷會場 — 圖 3",
+      "大博览会涩谷会场 — 图 3",
+      "Crossing Expo Shibuya venue — Image 3",
+      "大博覧会渋谷会場 — 画像 3",
+      "대박람회 시부야 회장 — 이미지 3",
+      "Expo Crossing Shibuya — Imagen 3",
+      "Expo Crossing Shibuya — Image 3"
+    ],
+    "gal4": [
+      "大博覽會澀谷會場 — 圖 4",
+      "大博覽會澀谷會場 — 圖 4",
+      "大博览会涩谷会场 — 图 4",
+      "Crossing Expo Shibuya venue — Image 4",
+      "大博覧会渋谷会場 — 画像 4",
+      "대박람회 시부야 회장 — 이미지 4",
+      "Expo Crossing Shibuya — Imagen 4",
+      "Expo Crossing Shibuya — Image 4"
+    ],
+    "gal5": [
+      "大博覽會澀谷會場 — 圖 5",
+      "大博覽會澀谷會場 — 圖 5",
+      "大博览会涩谷会场 — 图 5",
+      "Crossing Expo Shibuya venue — Image 5",
+      "大博覧会渋谷会場 — 画像 5",
+      "대박람회 시부야 회장 — 이미지 5",
+      "Expo Crossing Shibuya — Imagen 5",
+      "Expo Crossing Shibuya — Image 5"
+    ],
+    "gal6": [
+      "大博覽會澀谷會場 — 圖 6",
+      "大博覽會澀谷會場 — 圖 6",
+      "大博览会涩谷会场 — 图 6",
+      "Crossing Expo Shibuya venue — Image 6",
+      "大博覧会渋谷会場 — 画像 6",
+      "대박람회 시부야 회장 — 이미지 6",
+      "Expo Crossing Shibuya — Imagen 6",
+      "Expo Crossing Shibuya — Image 6"
+    ],
+    "gal7": [
+      "大博覽會澀谷會場 — 圖 7",
+      "大博覽會澀谷會場 — 圖 7",
+      "大博览会涩谷会场 — 图 7",
+      "Crossing Expo Shibuya venue — Image 7",
+      "大博覧会渋谷会場 — 画像 7",
+      "대박람회 시부야 회장 — 이미지 7",
+      "Expo Crossing Shibuya — Imagen 7",
+      "Expo Crossing Shibuya — Image 7"
+    ],
+    "gal8": [
+      "大博覽會澀谷會場 — 圖 8",
+      "大博覽會澀谷會場 — 圖 8",
+      "大博览会涩谷会场 — 图 8",
+      "Crossing Expo Shibuya venue — Image 8",
+      "大博覧会渋谷会場 — 画像 8",
+      "대박람회 시부야 회장 — 이미지 8",
+      "Expo Crossing Shibuya — Imagen 8",
+      "Expo Crossing Shibuya — Image 8"
+    ],
+    "gal9": [
+      "大博覽會澀谷會場 — 圖 9",
+      "大博覽會澀谷會場 — 圖 9",
+      "大博览会涩谷会场 — 图 9",
+      "Crossing Expo Shibuya venue — Image 9",
+      "大博覧会渋谷会場 — 画像 9",
+      "대박람회 시부야 회장 — 이미지 9",
+      "Expo Crossing Shibuya — Imagen 9",
+      "Expo Crossing Shibuya — Image 9"
+    ],
+    "gal10": [
+      "大博覽會澀谷會場 — 圖 10",
+      "大博覽會澀谷會場 — 圖 10",
+      "大博览会涩谷会场 — 图 10",
+      "Crossing Expo Shibuya venue — Image 10",
+      "大博覧会渋谷会場 — 画像 10",
+      "대박람회 시부야 회장 — 이미지 10",
+      "Expo Crossing Shibuya — Imagen 10",
+      "Expo Crossing Shibuya — Image 10"
+    ],
+    "gal11": [
+      "澀谷 Hikarie 聯動 — 圖 11",
+      "澀谷 Hikarie 聯動 — 圖 11",
+      "涩谷 Hikarie 联动 — 图 11",
+      "Shibuya Hikarie collaboration — Image 11",
+      "渋谷ヒカリエコラボ — 画像 11",
+      "시부야 히카리에 콜라보 — 이미지 11",
+      "Colaboración Shibuya Hikarie — Imagen 11",
+      "Collaboration Shibuya Hikarie — Image 11"
+    ],
+    "gal12": [
+      "澀谷 Hikarie 聯動 — 圖 12",
+      "澀谷 Hikarie 聯動 — 圖 12",
+      "涩谷 Hikarie 联动 — 图 12",
+      "Shibuya Hikarie collaboration — Image 12",
+      "渋谷ヒカリエコラボ — 画像 12",
+      "시부야 히카리에 콜라보 — 이미지 12",
+      "Colaboración Shibuya Hikarie — Imagen 12",
+      "Collaboration Shibuya Hikarie — Image 12"
+    ],
+    "gal13": [
+      "澀谷 Hikarie 聯動 — 圖 13",
+      "澀谷 Hikarie 聯動 — 圖 13",
+      "涩谷 Hikarie 联动 — 图 13",
+      "Shibuya Hikarie collaboration — Image 13",
+      "渋谷ヒカリエコラボ — 画像 13",
+      "시부야 히카리에 콜라보 — 이미지 13",
+      "Colaboración Shibuya Hikarie — Imagen 13",
+      "Collaboration Shibuya Hikarie — Image 13"
+    ],
+    "gal14": [
+      "澀谷 Hikarie 聯動 — 圖 14",
+      "澀谷 Hikarie 聯動 — 圖 14",
+      "涩谷 Hikarie 联动 — 图 14",
+      "Shibuya Hikarie collaboration — Image 14",
+      "渋谷ヒカリエコラボ — 画像 14",
+      "시부야 히카리에 콜라보 — 이미지 14",
+      "Colaboración Shibuya Hikarie — Imagen 14",
+      "Collaboration Shibuya Hikarie — Image 14"
+    ],
+    "gal15": [
+      "澀谷 Hikarie 聯動 — 圖 15",
+      "澀谷 Hikarie 聯動 — 圖 15",
+      "涩谷 Hikarie 联动 — 图 15",
+      "Shibuya Hikarie collaboration — Image 15",
+      "渋谷ヒカリエコラボ — 画像 15",
+      "시부야 히카리에 콜라보 — 이미지 15",
+      "Colaboración Shibuya Hikarie — Imagen 15",
+      "Collaboration Shibuya Hikarie — Image 15"
+    ],
+    "gal16": [
+      "澀谷 Hikarie 聯動 — 圖 16",
+      "澀谷 Hikarie 聯動 — 圖 16",
+      "涩谷 Hikarie 联动 — 图 16",
+      "Shibuya Hikarie collaboration — Image 16",
+      "渋谷ヒカリエコラボ — 画像 16",
+      "시부야 히카리에 콜라보 — 이미지 16",
+      "Colaboración Shibuya Hikarie — Imagen 16",
+      "Collaboration Shibuya Hikarie — Image 16"
+    ],
+    "gal17": [
+      "澀谷 Hikarie 聯動 — 圖 17",
+      "澀谷 Hikarie 聯動 — 圖 17",
+      "涩谷 Hikarie 联动 — 图 17",
+      "Shibuya Hikarie collaboration — Image 17",
+      "渋谷ヒカリエコラボ — 画像 17",
+      "시부야 히카리에 콜라보 — 이미지 17",
+      "Colaboración Shibuya Hikarie — Imagen 17",
+      "Collaboration Shibuya Hikarie — Image 17"
+    ],
+    "gal18": [
+      "澀谷大博覽會公布 — 圖 18",
+      "澀谷大博覽會公布 — 圖 18",
+      "涩谷大博览会公布 — 图 18",
+      "Shibuya Crossing Expo announced — Image 18",
+      "渋谷大博覧会発表 — 画像 18",
+      "시부야 크로싱 엑스포 발표 — 이미지 18",
+      "Crossing Expo Shibuya anunciado — Imagen 18",
+      "Crossing Expo Shibuya annoncé — Image 18"
+    ],
+    "gal19": [
+      "澀谷大博覽會公布 — 圖 19",
+      "澀谷大博覽會公布 — 圖 19",
+      "涩谷大博览会公布 — 图 19",
+      "Shibuya Crossing Expo announced — Image 19",
+      "渋谷大博覧会発表 — 画像 19",
+      "시부야 크로싱 엑스포 발표 — 이미지 19",
+      "Crossing Expo Shibuya anunciado — Imagen 19",
+      "Crossing Expo Shibuya annoncé — Image 19"
+    ],
+    "gal20": [
+      "福音戰士大博覽會確定青森舉行，7 月 6 日 New's Hall 開幕",
+      "福音戰士大博覽會確定青森舉行，7 月 6 日 New's Hall 開幕",
+      "福音战士大博览会确定青森举行，7 月 6 日 New's Hall 开幕",
+      "Evangelion Crossing Expo Aomori Opens 6 July at New's Hall",
+      "エヴァ博青森開催決定、New'sホールにて7月6日開幕",
+      "에바 박람회 아오모리 개최 결정, New's 홀에서 7월 6일 개막",
+      "Evangelion Crossing Expo en Aomori desde el 6 de julio en New's Hall",
+      "Evangelion Crossing Expo à Aomori dès le 6 juillet au New's Hall"
+    ],
+    "gal21": [
+      "東京會場展覽照片 1",
+      "東京會場展覽照片 1",
+      "东京会场展览照片 1",
+      "Tokyo venue exhibition photo 1",
+      "東京会場展示写真 1",
+      "도쿄 회장 전시 사진 1",
+      "Foto 1 de la exposición en Tokio",
+      "Photo 1 de l'exposition à Tokyo"
+    ],
+    "gal22": [
+      "東京會場展覽照片 1",
+      "東京會場展覽照片 1",
+      "东京会场展览照片 1",
+      "Tokyo venue exhibition photo 1",
+      "東京会場の様子 1",
+      "도쿄 회장 전시 사진 1",
+      "Foto de la sede de Tokio 1",
+      "Photo du lieu de Tokyo 1"
+    ],
+    "gal23": [
+      "東京會場展覽照片 2",
+      "東京會場展覽照片 2",
+      "东京会场展览照片 2",
+      "Tokyo venue exhibition photo 2",
+      "東京会場の様子 2",
+      "도쿄 회장 전시 사진 2",
+      "Foto de la sede de Tokio 2",
+      "Photo du lieu de Tokyo 2"
+    ],
+    "gal24": [
+      "東京會場展覽照片 3",
+      "東京會場展覽照片 3",
+      "东京会场展览照片 3",
+      "Tokyo venue exhibition photo 3",
+      "東京会場の様子 3",
+      "도쿄 회장 전시 사진 3",
+      "Foto de la sede de Tokio 3",
+      "Photo du lieu de Tokyo 3"
+    ],
+    "gal25": [
+      "東京會場展覽照片 4",
+      "東京會場展覽照片 4",
+      "东京会场展览照片 4",
+      "Tokyo venue exhibition photo 4",
+      "東京会場の様子 4",
+      "도쿄 회장 전시 사진 4",
+      "Foto de la sede de Tokio 4",
+      "Photo du lieu de Tokyo 4"
+    ],
+    "gal26": [
+      "EVA 博覽會登陸秋田，橫手市增田漫畫美術館 7 月 1 日開幕",
+      "EVA 博覽會登陸秋田，橫手市增田漫畫美術館 7 月 1 日開幕",
+      "EVA 博览会登陆秋田，横手市增田漫画美术馆 7 月 1 日开幕",
+      "Evangelion Expo Comes to Akita, Opening 1 July at Yokote Masuda Manga Museum",
+      "エヴァ博がついに秋田に、横手市増田まんが美術館で7月1日開幕",
+      "에바 박람회 마침내 아키타에, 요코테시 마스다 만화 미술관에서 7월 1일 개막",
+      "La exposición de Evangelion llega a Akita y abre el 1 de julio en el Museo del Manga Masuda de Yokote",
+      "L'exposition Evangelion arrive à Akita et ouvre le 1er juillet au musée du manga Masuda de Yokote"
+    ],
+    "gal27": [
+      "橫手市增田漫畫美術館外觀",
+      "橫手市增田漫畫美術館外觀",
+      "横手市增田漫画美术馆外观",
+      "Yokote Masuda Manga Museum exterior",
+      "横手市増田まんが美術館外観",
+      "요코테시 마스다 만화미술관 외관",
+      "Exterior del Yokote Masuda Manga Museum",
+      "Extérieur du Yokote Masuda Manga Museum"
+    ],
+    "gal28": [
+      "大阪會場展品陳列（補圖）",
+      "大阪會場展品陳列（補圖）",
+      "大阪会场展品陈列（补图）",
+      "Osaka venue displays (supplementary image)",
+      "大阪会場の展示（補足画像）",
+      "오사카 회장 전시(보충 이미지)",
+      "Exhibición en Osaka (imagen complementaria)",
+      "Présentation à Osaka (image complémentaire)"
+    ],
+    "gal29": [
+      "大阪會場展示柱（補圖）",
+      "大阪會場展示柱（補圖）",
+      "大阪会场展示柱（补图）",
+      "Osaka venue display pillar (supplementary image)",
+      "大阪会場の展示柱（補足画像）",
+      "오사카 회장 전시 기둥(보충 이미지)",
+      "Pilar de exposición en Osaka (imagen complementaria)",
+      "Pilier d'exposition à Osaka (image complémentaire)"
+    ],
+    "gal30": [
+      "大博覽會鹿兒島站主視覺",
+      "大博覽會鹿兒島站主視覺",
+      "大博覽会鹿儿島站主視覺",
+      "Crossing Expo Kagoshima key visual",
+      "Crossing Expo Kagoshima key visualの画像",
+      "Crossing Expo Kagoshima key visual 이미지",
+      "Imagen: Crossing Expo Kagoshima key visual",
+      "Image : Crossing Expo Kagoshima key visual"
+    ],
+    "gal31": [
+      "飲食店聯動計劃海報",
+      "飲食店聯動計劃海報",
+      "饮食店联动计划海报",
+      "Food and drink collaboration plan poster",
+      "Food and drink collaboration plan posterの画像",
+      "Food and drink collaboration plan poster 이미지",
+      "Imagen: Food and drink collaboration plan poster",
+      "Image : Food and drink collaboration plan poster"
+    ],
+    "gal32": [
+      "初號機與 KTS 角色ぽよ合作貼紙",
+      "初號機與 KTS 角色ぽよ合作貼紙",
+      "初号机与 KTS 角色ぽよ合作貼紙",
+      "Unit-01 and KTS mascot Poyo collaboration stickers",
+      "Unit-01 and KTS mascot Poyo collaboration stickersの画像",
+      "Unit-01 and KTS mascot Poyo collaboration stickers 이미지",
+      "Imagen: Unit-01 and KTS mascot Poyo collaboration stickers",
+      "Image : Unit-01 and KTS mascot Poyo collaboration stickers"
+    ],
+    "gal33": [
+      "かごランふれ愛ランドリー合作宣傳單",
+      "かごランふれ愛ランドリー合作宣傳單",
+      "かごランふれ愛ランドリー合作宣傳單",
+      "Kagolan Fureai Laundry collaboration flyer",
+      "Kagolan Fureai Laundry collaboration flyerの画像",
+      "Kagolan Fureai Laundry collaboration flyer 이미지",
+      "Imagen: Kagolan Fureai Laundry collaboration flyer",
+      "Image : Kagolan Fureai Laundry collaboration flyer"
+    ],
+    "gal34": [
+      "零號機版黃熊刨冰",
+      "零號機版黃熊刨冰",
+      "零号机版黄熊刨冰",
+      "Unit-00 Kiguma shaved ice",
+      "Unit-00 Kiguma shaved iceの画像",
+      "Unit-00 Kiguma shaved ice 이미지",
+      "Imagen: Unit-00 Kiguma shaved ice",
+      "Image : Unit-00 Kiguma shaved ice"
+    ],
+    "gal35": [
+      "朗基努斯之槍梳乎厘",
+      "朗基努斯之槍梳乎厘",
+      "朗基努斯之槍梳乎厘",
+      "Longinus spear souffle",
+      "Longinus spear souffleの画像",
+      "Longinus spear souffle 이미지",
+      "Imagen: Longinus spear souffle",
+      "Image : Longinus spear souffle"
+    ],
+    "gal36": [
+      "綾波麗梳打",
+      "綾波麗梳打",
+      "綾波丽梳打",
+      "Rei Ayanami soda",
+      "Rei Ayanami sodaの画像",
+      "Rei Ayanami soda 이미지",
+      "Imagen: Rei Ayanami soda",
+      "Image : Rei Ayanami soda"
+    ],
+    "gal37": [
+      "明日香梳打",
+      "明日香梳打",
+      "明日香梳打",
+      "Asuka soda",
+      "Asuka sodaの画像",
+      "Asuka soda 이미지",
+      "Imagen: Asuka soda",
+      "Image : Asuka soda"
+    ],
+    "gal38": [
+      "NERV 西冷天丼初號機梳打套餐",
+      "NERV 西冷天丼初號機梳打套餐",
+      "NERV 西冷天丼初号机梳打套餐",
+      "NERV sirloin tendon with Unit-01 soda set",
+      "NERV sirloin tendon with Unit-01 soda setの画像",
+      "NERV sirloin tendon with Unit-01 soda set 이미지",
+      "Imagen: NERV sirloin tendon with Unit-01 soda set",
+      "Image : NERV sirloin tendon with Unit-01 soda set"
+    ]
   },
-  {
-   "src": "/assets/images/img-08c1ff08f3.webp",
-   "alt": "大博覽會澀谷會場 — 圖 1",
-   "altKey": "gal1",
-   "strip": 1
+  "extraCloseDiv": false,
+  "publishedAt": "2024-04-01",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2022",
+    "end": "2025"
   },
-  {
-   "src": "/assets/images/img-a88f188699.webp",
-   "alt": "大博覽會澀谷會場 — 圖 2",
-   "altKey": "gal2",
-   "strip": 1
+  "coverage": {
+    "sourceImages": 39,
+    "detailsChecked": true
   },
-  {
-   "src": "/assets/images/img-40ceb7f434.webp",
-   "alt": "大博覽會澀谷會場 — 圖 3",
-   "altKey": "gal3",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-2e33fb0a0c.webp",
-   "alt": "大博覽會澀谷會場 — 圖 4",
-   "altKey": "gal4",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-949330baf4.webp",
-   "alt": "大博覽會澀谷會場 — 圖 5",
-   "altKey": "gal5",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-2be042d3c1.webp",
-   "alt": "大博覽會澀谷會場 — 圖 6",
-   "altKey": "gal6",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-938a5959be.webp",
-   "alt": "大博覽會澀谷會場 — 圖 7",
-   "altKey": "gal7",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-8a65aca2f3.webp",
-   "alt": "大博覽會澀谷會場 — 圖 8",
-   "altKey": "gal8",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-4129a450e2.webp",
-   "alt": "大博覽會澀谷會場 — 圖 9",
-   "altKey": "gal9",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-0e79158ab6.webp",
-   "alt": "大博覽會澀谷會場 — 圖 10",
-   "altKey": "gal10",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-c7cefe0157.webp",
-   "alt": "澀谷 Hikarie 聯動 — 圖 11",
-   "altKey": "gal11",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-481942d252.webp",
-   "alt": "澀谷 Hikarie 聯動 — 圖 12",
-   "altKey": "gal12",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-3a2619e9e0.webp",
-   "alt": "澀谷 Hikarie 聯動 — 圖 13",
-   "altKey": "gal13",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-c290dc9009.webp",
-   "alt": "澀谷 Hikarie 聯動 — 圖 14",
-   "altKey": "gal14",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-8b1454ae5a.webp",
-   "alt": "澀谷 Hikarie 聯動 — 圖 15",
-   "altKey": "gal15",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-5ab248f5b9.webp",
-   "alt": "澀谷 Hikarie 聯動 — 圖 16",
-   "altKey": "gal16",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-b3841b2e63.webp",
-   "alt": "澀谷 Hikarie 聯動 — 圖 17",
-   "altKey": "gal17",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-0594391f8d.webp",
-   "alt": "澀谷大博覽會公布 — 圖 18",
-   "altKey": "gal18",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-d3fe52c4fc.webp",
-   "alt": "澀谷大博覽會公布 — 圖 19",
-   "altKey": "gal19",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-8d97104169.webp",
-   "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 20",
-   "altKey": "gal20",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-ea1fad6e75.webp",
-   "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 21",
-   "altKey": "gal21",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-637f94daaa.webp",
-   "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 22",
-   "altKey": "gal22",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-7853b8a9cf.webp",
-   "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 23",
-   "altKey": "gal23",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-2501187ee3.webp",
-   "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 24",
-   "altKey": "gal24",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-f6a5c63b0f.webp",
-   "alt": "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 圖 25",
-   "altKey": "gal25",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-378c1b0d9f.webp",
-   "alt": "EVA 博覽會登陸秋田，橫手市增田漫畫美術館 7 月 1 日開幕",
-   "altKey": "gal26",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-dc3dabc866.webp",
-   "alt": "橫手市增田漫畫美術館外觀",
-   "altKey": "gal27",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-84b556632c.webp",
-   "alt": "大阪會場展品陳列（補圖）",
-   "altKey": "gal28",
-   "strip": 1
-  },
-  {
-   "src": "/assets/images/img-8f83031f18.webp",
-   "alt": "大阪會場展示柱（補圖）",
-   "altKey": "gal29",
-   "strip": 1
-  }
- ],
- "sources": [
-  {
-   "href": "https://natalie.mu/comic/news/582813",
-   "label": "natalie.mu",
-   "publishedAt": null
-  },
-  {
-   "href": "https://eva-x-expo.exhibit.jp/",
-   "label": "EVANGELION CROSSING EXPO 公式",
-   "publishedAt": null
-  },
-  {
-   "href": "https://www.eva-info.jp/21533",
-   "label": "EVA INFO JP",
-   "publishedAt": "2024-04-01"
-  }
- ],
- "i18n": {
-  "t": [
-   "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024）",
-   "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024）",
-   "《EVANGELION CROSSING EXPO》大博览会巡回（2022–2024）",
-   "Evangelion Crossing Expo touring exhibition (2022–2024)",
-   "「EVANGELION CROSSING EXPO」エヴァンゲリオン大博覧会巡回（2022–2024）",
-   "《EVANGELION CROSSING EXPO》대박람회 순회（2022–2024）",
-   "Evangelion Crossing Expo, exposición itinerante (2022–2024)",
-   "Evangelion Crossing Expo, exposition itinérante (2022–2024)"
+  "related": [
+    "news:eva-21533",
+    "news:eva-19028",
+    "news:eva-24501"
   ],
-  "o": [
-   "EVANGELION CROSSING EXPO",
-   "EVANGELION CROSSING EXPO",
-   "EVANGELION CROSSING EXPO",
-   "Evangelion Crossing Expo",
-   "EVANGELION CROSSING EXPO",
-   "EVANGELION CROSSING EXPO",
-   "Evangelion Crossing Expo",
-   "Evangelion Crossing Expo"
-  ],
-  "s": [
-   "《EVANGELION CROSSING EXPO》匯集歷年聯乘商品，2022年由澀谷起步巡迴日本，2024年凱旋東京六本木展出約4,000件。",
-   "《EVANGELION CROSSING EXPO》匯集歷年聯乘商品，2022年由澀谷起步巡迴日本，2024年凱旋東京六本木展出約4,000件。",
-   "《EVANGELION CROSSING EXPO》汇集历年联乘商品，2022年由涩谷起步巡回日本，2024年凯旋东京六本木展出约4,000件。",
-   "EVANGELION CROSSING EXPO gathered years of collaboration goods, touring Japan from Shibuya in 2022 and returning to Roppongi in 2024 with 4,000 items.",
-   "『EVANGELION CROSSING EXPO』は歴代コラボ商品を集め、2022年に渋谷から全国を巡回し、2024年に六本木へ約4,000点で凱旋した。",
-   "《EVANGELION CROSSING EXPO》는 역대 콜라보 상품을 모아 2022년 시부야에서 일본을 순회하고 2024년 롯폰기에 약 4,000점으로 개선했다.",
-   "EVANGELION CROSSING EXPO reunió productos de colaboración, giró por Japón desde Shibuya en 2022 y volvió a Roppongi en 2024 con 4.000 piezas.",
-   "EVANGELION CROSSING EXPO a réuni des produits de collaboration, tourné au Japon depuis Shibuya en 2022 et revenu à Roppongi en 2024 avec 4 000 pièces."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>「EVANGELION CROSSING EXPO —EVANGELION大博覽會」以EVA「物」與「事」的聯乘歷史為題，2022年7月在東京澀谷Hikarie起步，其後巡迴大阪、福岡、秋田、新潟、愛知、青森共七地。</p><h4>內容與展開</h4><p>展品包括UNDERCOVER聯乘服裝、光岡自動車唯一一台超級跑車「大蛇」、2019年青森睡魔祭初號機燈籠、村上隆版畫等跨界作品。</p><h4>記錄要點</h4><p>2024年9月13日至10月22日凱旋東京六本木博物館，展出約4,000件聯乘物品，並新增巨大朗基努斯之槍、綾波麗（暫稱）等身大模型等四件大型展品；其後再赴靜岡展出。</p><h4>相關階段</h4><p>EVANGELION CROSSING EXPO 福音戰士大博覽會於 2024 年 7 月 6 日至 9 月 1 日在青森 New's Hall 舉行，展品約 4,000 件，會期中無休。</p><p><a href=\"/news/eva-21533/\">福音戰士大博覽會確定青森舉行，7 月 6 日 New's Hall 開幕</a></p>",
-   "<h4>聯動概要</h4><p>「EVANGELION CROSSING EXPO —EVANGELION大博覽會」以EVA「物」與「事」的聯乘歷史為題，2022年7月在東京澀谷Hikarie起步，其後巡迴大阪、福岡、秋田、新潟、愛知、青森共七地。</p><h4>內容同展開</h4><p>展品包括UNDERCOVER聯乘服裝、光岡自動車唯一一台超級跑車「大蛇」、2019年青森睡魔祭初號機燈籠、村上隆版畫等跨界作品。</p><h4>記錄要點</h4><p>2024年9月13日至10月22日凱旋東京六本木博物館，展出約4,000件聯乘物品，並新增巨大朗基努斯之槍、綾波麗（暫稱）等身大模型等四件大型展品；其後再赴靜岡展出。</p><h4>相關階段</h4><p>EVANGELION CROSSING EXPO 福音戰士大博覽會於 2024 年 7 月 6 日至 9 月 1 日在青森 New's Hall 舉行，展品約 4,000 件，會期中無休。</p><p><a href=\"/news/eva-21533/\">福音戰士大博覽會確定青森舉行，7 月 6 日 New's Hall 開幕</a></p>",
-   "<h4>联动概要</h4><p>「EVANGELION CROSSING EXPO —EVANGELION大博览会」以EVA「物」与「事」的联乘历史为题，2022年7月在东京涩谷Hikarie起步，其后巡回大阪、福冈、秋田、新潟、爱知、青森共七地。</p><h4>内容与展开</h4><p>展品包括UNDERCOVER联乘服装、光冈自动车唯一一台超级跑车「大蛇」、2019年青森睡魔祭初号机灯笼、村上隆版画等跨界作品。</p><h4>记录要点</h4><p>2024年9月13日至10月22日凯旋东京六本木博物馆，展出约4,000件联乘物品，并新增巨大朗基努斯之枪、绫波丽（暂称）等身大模型等四件大型展品；其后再赴静冈展出。</p><h4>相关阶段</h4><p>EVANGELION CROSSING EXPO 福音战士大博览会于 2024 年 7 月 6 日至 9 月 1 日在青森 New's Hall 举行，展品约 4,000 件，会期中无休。</p><p><a href=\"/news/eva-21533/\">福音战士大博览会确定青森举行，7 月 6 日 New's Hall 开幕</a></p>",
-   "<h4>Collaboration overview</h4><p>EVANGELION CROSSING EXPO, on EVA's history of collaboration in things and events, began at Shibuya Hikarie, Tokyo, in July 2022 and toured seven places: Osaka, Fukuoka, Akita, Niigata, Aichi and Aomori after Tokyo.</p><h4>What was released</h4><p>Exhibits included UNDERCOVER clothing, Mitsuoka's one-off Orochi supercar, the 2019 Aomori Nebuta Unit-01 lantern and Takashi Murakami prints.</p><h4>Record notes</h4><p>It returned to Roppongi Museum, Tokyo, from 13 September to 22 October 2024 with about 4,000 collaboration items and four new large exhibits including a giant Spear of Longinus and life-size Rei Ayanami (tentative name), then moved to Shizuoka.</p><h4>Related stages</h4><p>EVANGELION CROSSING EXPO ran 6 July–1 September 2024 at New's Hall, Aomori, with about 4,000 exhibits and no closing days.</p><p><a href=\"/news/eva-21533/\">Evangelion Crossing Expo Aomori Opens 6 July at New's Hall</a></p>",
-   "<h4>コラボ概要</h4><p>『EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―』はEVAの「モノ」と「コト」のコラボ史を題材に、2022年7月に東京・渋谷ヒカリエから始まり、大阪、福岡、秋田、新潟、愛知、青森と全国7カ所を巡回した。UNDERCOVERコラボ服、光岡自動車の世界に1台のスーパーカー「オロチ」、2019年青森ねぶた祭の初号機灯籠、村上隆の版画などが並んだ。</p><h4>内容と展開</h4><p>2024年9月13日～10月22日に東京・六本木ミュージアムへ凱旋し、コラボアイテム約4,000点を展示、巨大ロンギヌスの槍やアヤナミレイ（仮称）等身大フィギュアなど大型4点を追加。</p><h4>記録メモ</h4><p>その後静岡へ移った。</p><h4>関連ステージ</h4><p>EVANGELION CROSSING EXPO -エヴァンゲリオン大博覧会-が2024年7月6日から9月1日まで青森New'sホールで開催され、展示総数約4,000点、会期中無休だった。</p><p><a href=\"/news/eva-21533/\">エヴァ博青森開催決定、New'sホールにて7月6日開幕</a></p>",
-   "<h4>콜라보 개요</h4><p>《EVANGELION CROSSING EXPO ―에반게리온 대박람회―》는 EVA의 '물건'과 '일' 콜라보 역사를 소재로 2022년 7월 도쿄 시부야 히카리에에서 시작해 오사카, 후쿠오카, 아키타, 니가타, 아이치, 아오모리 등 전국 7곳을 순회했다.UNDERCOVER 콜라보 옷, 미쓰오카자동차의 세계 유일 슈퍼카 '오로치', 2019년 아오모리 네부타 축제 초호기 등롱, 무라카미 다카시 판화 등이 놓였다.</p><h4>내용과 전개</h4><p>2024년 9월 13일~10월 22일 도쿄 롯폰기 뮤지엄으로 개선해 콜라보 아이템 약 4,000점을 전시하고 거대 롱기누스의 창과 아야나미 레이(가칭) 등신대 피규어 등 대형 4점을 추가했다.</p><h4>기록 요점</h4><p>이후 시즈오카로 옮겼다.</p><h4>관련 단계</h4><p>EVANGELION CROSSING EXPO 에반게리온 대박람회가 2024년 7월 6일부터 9월 1일까지 아오모리 New's 홀에서 개최돼 전시 약 4,000점, 기간 중 무휴였다.</p><p><a href=\"/news/eva-21533/\">에바 박람회 아오모리 개최 결정, New's 홀에서 7월 6일 개막</a></p>",
-   "<h4>Resumen de la colaboración</h4><p>EVANGELION CROSSING EXPO, sobre la historia de colaboraciones EVA en objetos y eventos, comenzó en Shibuya Hikarie, Tokio, en julio de 2022 y giró por siete lugares: Osaka, Fukuoka, Akita, Niigata, Aichi y Aomori tras Tokio.</p><h4>Contenido y despliegue</h4><p>Incluyó ropa UNDERCOVER, el supercoche único Orochi de Mitsuoka, la linterna Unidad-01 del Nebuta de Aomori 2019 y grabados de Takashi Murakami.</p><h4>Notas del registro</h4><p>Volvió al Museo Roppongi del 13 de septiembre al 22 de octubre de 2024 con unas 4.000 piezas y cuatro grandes novedades, Lanza de Longinus gigante y Rei Ayanami (nombre provisional) a tamaño real, luego Shizuoka.</p><h4>Etapas relacionadas</h4><p>EVANGELION CROSSING EXPO se celebró del 6 de julio al 1 de septiembre de 2024 en New's Hall, Aomori, con unas 4.000 piezas y sin días de cierre.</p><p><a href=\"/news/eva-21533/\">Evangelion Crossing Expo en Aomori desde el 6 de julio en New's Hall</a></p>",
-   "<h4>Aperçu de la collaboration</h4><p>EVANGELION CROSSING EXPO, sur l'histoire des collaborations EVA en objets et événements, a débuté à Shibuya Hikarie, Tokyo, en juillet 2022 et tourné dans sept lieux : Osaka, Fukuoka, Akita, Niigata, Aichi, Aomori après Tokyo.</p><h4>Contenu et déploiement</h4><p>Vêtements UNDERCOVER, supercar unique Orochi de Mitsuoka, lanterne Unité-01 du Nebuta d'Aomori 2019 et gravures de Takashi Murakami.</p><h4>Notes du registre</h4><p>Retour au musée Roppongi du 13 septembre au 22 octobre 2024 avec quelque 4 000 pièces et quatre grandes nouveautés, Lance de Longinus géante et Rei Ayanami (nom provisoire) grandeur nature, puis Shizuoka.</p><h4>Étapes liées</h4><p>EVANGELION CROSSING EXPO s'est tenue du 6 juillet au 1er septembre 2024 au New's Hall, Aomori, environ 4 000 pièces, sans jour de fermeture.</p><p><a href=\"/news/eva-21533/\">Evangelion Crossing Expo à Aomori dès le 6 juillet au New's Hall</a></p>"
-  ],
-  "alt": [
-   "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 相關圖片",
-   "《EVANGELION CROSSING EXPO》大博覽會巡迴（2022–2024） — 相關圖片",
-   "《EVANGELION CROSSING EXPO》大博览会巡回（2022–2024） — 相关图片",
-   "Evangelion Crossing Expo touring exhibition (2022–2024) — related image",
-   "「EVANGELION CROSSING EXPO」エヴァンゲリオン大博覧会巡回（2022–2024） — 関連画像",
-   "《EVANGELION CROSSING EXPO》대박람회 순회（2022–2024） — 관련 이미지",
-   "Evangelion Crossing Expo, exposición itinerante (2022–2024) — imagen relacionada",
-   "Evangelion Crossing Expo, exposition itinérante (2022–2024) — image associée"
-  ],
-  "gal1": [
-   "大博覽會澀谷會場 — 圖 1",
-   "大博覽會澀谷會場 — 圖 1",
-   "大博览会涩谷会场 — 图 1",
-   "Crossing Expo Shibuya venue — Image 1",
-   "大博覧会渋谷会場 — 画像 1",
-   "대박람회 시부야 회장 — 이미지 1",
-   "Expo Crossing Shibuya — Imagen 1",
-   "Expo Crossing Shibuya — Image 1"
-  ],
-  "gal2": [
-   "大博覽會澀谷會場 — 圖 2",
-   "大博覽會澀谷會場 — 圖 2",
-   "大博览会涩谷会场 — 图 2",
-   "Crossing Expo Shibuya venue — Image 2",
-   "大博覧会渋谷会場 — 画像 2",
-   "대박람회 시부야 회장 — 이미지 2",
-   "Expo Crossing Shibuya — Imagen 2",
-   "Expo Crossing Shibuya — Image 2"
-  ],
-  "gal3": [
-   "大博覽會澀谷會場 — 圖 3",
-   "大博覽會澀谷會場 — 圖 3",
-   "大博览会涩谷会场 — 图 3",
-   "Crossing Expo Shibuya venue — Image 3",
-   "大博覧会渋谷会場 — 画像 3",
-   "대박람회 시부야 회장 — 이미지 3",
-   "Expo Crossing Shibuya — Imagen 3",
-   "Expo Crossing Shibuya — Image 3"
-  ],
-  "gal4": [
-   "大博覽會澀谷會場 — 圖 4",
-   "大博覽會澀谷會場 — 圖 4",
-   "大博览会涩谷会场 — 图 4",
-   "Crossing Expo Shibuya venue — Image 4",
-   "大博覧会渋谷会場 — 画像 4",
-   "대박람회 시부야 회장 — 이미지 4",
-   "Expo Crossing Shibuya — Imagen 4",
-   "Expo Crossing Shibuya — Image 4"
-  ],
-  "gal5": [
-   "大博覽會澀谷會場 — 圖 5",
-   "大博覽會澀谷會場 — 圖 5",
-   "大博览会涩谷会场 — 图 5",
-   "Crossing Expo Shibuya venue — Image 5",
-   "大博覧会渋谷会場 — 画像 5",
-   "대박람회 시부야 회장 — 이미지 5",
-   "Expo Crossing Shibuya — Imagen 5",
-   "Expo Crossing Shibuya — Image 5"
-  ],
-  "gal6": [
-   "大博覽會澀谷會場 — 圖 6",
-   "大博覽會澀谷會場 — 圖 6",
-   "大博览会涩谷会场 — 图 6",
-   "Crossing Expo Shibuya venue — Image 6",
-   "大博覧会渋谷会場 — 画像 6",
-   "대박람회 시부야 회장 — 이미지 6",
-   "Expo Crossing Shibuya — Imagen 6",
-   "Expo Crossing Shibuya — Image 6"
-  ],
-  "gal7": [
-   "大博覽會澀谷會場 — 圖 7",
-   "大博覽會澀谷會場 — 圖 7",
-   "大博览会涩谷会场 — 图 7",
-   "Crossing Expo Shibuya venue — Image 7",
-   "大博覧会渋谷会場 — 画像 7",
-   "대박람회 시부야 회장 — 이미지 7",
-   "Expo Crossing Shibuya — Imagen 7",
-   "Expo Crossing Shibuya — Image 7"
-  ],
-  "gal8": [
-   "大博覽會澀谷會場 — 圖 8",
-   "大博覽會澀谷會場 — 圖 8",
-   "大博览会涩谷会场 — 图 8",
-   "Crossing Expo Shibuya venue — Image 8",
-   "大博覧会渋谷会場 — 画像 8",
-   "대박람회 시부야 회장 — 이미지 8",
-   "Expo Crossing Shibuya — Imagen 8",
-   "Expo Crossing Shibuya — Image 8"
-  ],
-  "gal9": [
-   "大博覽會澀谷會場 — 圖 9",
-   "大博覽會澀谷會場 — 圖 9",
-   "大博览会涩谷会场 — 图 9",
-   "Crossing Expo Shibuya venue — Image 9",
-   "大博覧会渋谷会場 — 画像 9",
-   "대박람회 시부야 회장 — 이미지 9",
-   "Expo Crossing Shibuya — Imagen 9",
-   "Expo Crossing Shibuya — Image 9"
-  ],
-  "gal10": [
-   "大博覽會澀谷會場 — 圖 10",
-   "大博覽會澀谷會場 — 圖 10",
-   "大博览会涩谷会场 — 图 10",
-   "Crossing Expo Shibuya venue — Image 10",
-   "大博覧会渋谷会場 — 画像 10",
-   "대박람회 시부야 회장 — 이미지 10",
-   "Expo Crossing Shibuya — Imagen 10",
-   "Expo Crossing Shibuya — Image 10"
-  ],
-  "gal11": [
-   "澀谷 Hikarie 聯動 — 圖 11",
-   "澀谷 Hikarie 聯動 — 圖 11",
-   "涩谷 Hikarie 联动 — 图 11",
-   "Shibuya Hikarie collaboration — Image 11",
-   "渋谷ヒカリエコラボ — 画像 11",
-   "시부야 히카리에 콜라보 — 이미지 11",
-   "Colaboración Shibuya Hikarie — Imagen 11",
-   "Collaboration Shibuya Hikarie — Image 11"
-  ],
-  "gal12": [
-   "澀谷 Hikarie 聯動 — 圖 12",
-   "澀谷 Hikarie 聯動 — 圖 12",
-   "涩谷 Hikarie 联动 — 图 12",
-   "Shibuya Hikarie collaboration — Image 12",
-   "渋谷ヒカリエコラボ — 画像 12",
-   "시부야 히카리에 콜라보 — 이미지 12",
-   "Colaboración Shibuya Hikarie — Imagen 12",
-   "Collaboration Shibuya Hikarie — Image 12"
-  ],
-  "gal13": [
-   "澀谷 Hikarie 聯動 — 圖 13",
-   "澀谷 Hikarie 聯動 — 圖 13",
-   "涩谷 Hikarie 联动 — 图 13",
-   "Shibuya Hikarie collaboration — Image 13",
-   "渋谷ヒカリエコラボ — 画像 13",
-   "시부야 히카리에 콜라보 — 이미지 13",
-   "Colaboración Shibuya Hikarie — Imagen 13",
-   "Collaboration Shibuya Hikarie — Image 13"
-  ],
-  "gal14": [
-   "澀谷 Hikarie 聯動 — 圖 14",
-   "澀谷 Hikarie 聯動 — 圖 14",
-   "涩谷 Hikarie 联动 — 图 14",
-   "Shibuya Hikarie collaboration — Image 14",
-   "渋谷ヒカリエコラボ — 画像 14",
-   "시부야 히카리에 콜라보 — 이미지 14",
-   "Colaboración Shibuya Hikarie — Imagen 14",
-   "Collaboration Shibuya Hikarie — Image 14"
-  ],
-  "gal15": [
-   "澀谷 Hikarie 聯動 — 圖 15",
-   "澀谷 Hikarie 聯動 — 圖 15",
-   "涩谷 Hikarie 联动 — 图 15",
-   "Shibuya Hikarie collaboration — Image 15",
-   "渋谷ヒカリエコラボ — 画像 15",
-   "시부야 히카리에 콜라보 — 이미지 15",
-   "Colaboración Shibuya Hikarie — Imagen 15",
-   "Collaboration Shibuya Hikarie — Image 15"
-  ],
-  "gal16": [
-   "澀谷 Hikarie 聯動 — 圖 16",
-   "澀谷 Hikarie 聯動 — 圖 16",
-   "涩谷 Hikarie 联动 — 图 16",
-   "Shibuya Hikarie collaboration — Image 16",
-   "渋谷ヒカリエコラボ — 画像 16",
-   "시부야 히카리에 콜라보 — 이미지 16",
-   "Colaboración Shibuya Hikarie — Imagen 16",
-   "Collaboration Shibuya Hikarie — Image 16"
-  ],
-  "gal17": [
-   "澀谷 Hikarie 聯動 — 圖 17",
-   "澀谷 Hikarie 聯動 — 圖 17",
-   "涩谷 Hikarie 联动 — 图 17",
-   "Shibuya Hikarie collaboration — Image 17",
-   "渋谷ヒカリエコラボ — 画像 17",
-   "시부야 히카리에 콜라보 — 이미지 17",
-   "Colaboración Shibuya Hikarie — Imagen 17",
-   "Collaboration Shibuya Hikarie — Image 17"
-  ],
-  "gal18": [
-   "澀谷大博覽會公布 — 圖 18",
-   "澀谷大博覽會公布 — 圖 18",
-   "涩谷大博览会公布 — 图 18",
-   "Shibuya Crossing Expo announced — Image 18",
-   "渋谷大博覧会発表 — 画像 18",
-   "시부야 크로싱 엑스포 발표 — 이미지 18",
-   "Crossing Expo Shibuya anunciado — Imagen 18",
-   "Crossing Expo Shibuya annoncé — Image 18"
-  ],
-  "gal19": [
-   "澀谷大博覽會公布 — 圖 19",
-   "澀谷大博覽會公布 — 圖 19",
-   "涩谷大博览会公布 — 图 19",
-   "Shibuya Crossing Expo announced — Image 19",
-   "渋谷大博覧会発表 — 画像 19",
-   "시부야 크로싱 엑스포 발표 — 이미지 19",
-   "Crossing Expo Shibuya anunciado — Imagen 19",
-   "Crossing Expo Shibuya annoncé — Image 19"
-  ],
-  "gal20": [
-   "福音戰士大博覽會確定青森舉行，7 月 6 日 New's Hall 開幕",
-   "福音戰士大博覽會確定青森舉行，7 月 6 日 New's Hall 開幕",
-   "福音战士大博览会确定青森举行，7 月 6 日 New's Hall 开幕",
-   "Evangelion Crossing Expo Aomori Opens 6 July at New's Hall",
-   "エヴァ博青森開催決定、New'sホールにて7月6日開幕",
-   "에바 박람회 아오모리 개최 결정, New's 홀에서 7월 6일 개막",
-   "Evangelion Crossing Expo en Aomori desde el 6 de julio en New's Hall",
-   "Evangelion Crossing Expo à Aomori dès le 6 juillet au New's Hall"
-  ],
-  "gal21": [
-   "東京會場展覽照片 1",
-   "東京會場展覽照片 1",
-   "东京会场展览照片 1",
-   "Tokyo venue exhibition photo 1",
-   "東京会場展示写真 1",
-   "도쿄 회장 전시 사진 1",
-   "Foto 1 de la exposición en Tokio",
-   "Photo 1 de l'exposition à Tokyo"
-  ],
-  "gal22": [
-   "東京會場展覽照片 1",
-   "東京會場展覽照片 1",
-   "东京会场展览照片 1",
-   "Tokyo venue exhibition photo 1",
-   "東京会場の様子 1",
-   "도쿄 회장 전시 사진 1",
-   "Foto de la sede de Tokio 1",
-   "Photo du lieu de Tokyo 1"
-  ],
-  "gal23": [
-   "東京會場展覽照片 2",
-   "東京會場展覽照片 2",
-   "东京会场展览照片 2",
-   "Tokyo venue exhibition photo 2",
-   "東京会場の様子 2",
-   "도쿄 회장 전시 사진 2",
-   "Foto de la sede de Tokio 2",
-   "Photo du lieu de Tokyo 2"
-  ],
-  "gal24": [
-   "東京會場展覽照片 3",
-   "東京會場展覽照片 3",
-   "东京会场展览照片 3",
-   "Tokyo venue exhibition photo 3",
-   "東京会場の様子 3",
-   "도쿄 회장 전시 사진 3",
-   "Foto de la sede de Tokio 3",
-   "Photo du lieu de Tokyo 3"
-  ],
-  "gal25": [
-   "東京會場展覽照片 4",
-   "東京會場展覽照片 4",
-   "东京会场展览照片 4",
-   "Tokyo venue exhibition photo 4",
-   "東京会場の様子 4",
-   "도쿄 회장 전시 사진 4",
-   "Foto de la sede de Tokio 4",
-   "Photo du lieu de Tokyo 4"
-  ],
-  "gal26": [
-   "EVA 博覽會登陸秋田，橫手市增田漫畫美術館 7 月 1 日開幕",
-   "EVA 博覽會登陸秋田，橫手市增田漫畫美術館 7 月 1 日開幕",
-   "EVA 博览会登陆秋田，横手市增田漫画美术馆 7 月 1 日开幕",
-   "Evangelion Expo Comes to Akita, Opening 1 July at Yokote Masuda Manga Museum",
-   "エヴァ博がついに秋田に、横手市増田まんが美術館で7月1日開幕",
-   "에바 박람회 마침내 아키타에, 요코테시 마스다 만화 미술관에서 7월 1일 개막",
-   "La exposición de Evangelion llega a Akita y abre el 1 de julio en el Museo del Manga Masuda de Yokote",
-   "L'exposition Evangelion arrive à Akita et ouvre le 1er juillet au musée du manga Masuda de Yokote"
-  ],
-  "gal27": [
-   "橫手市增田漫畫美術館外觀",
-   "橫手市增田漫畫美術館外觀",
-   "横手市增田漫画美术馆外观",
-   "Yokote Masuda Manga Museum exterior",
-   "横手市増田まんが美術館外観",
-   "요코테시 마스다 만화미술관 외관",
-   "Exterior del Yokote Masuda Manga Museum",
-   "Extérieur du Yokote Masuda Manga Museum"
-  ],
-  "gal28": [
-   "大阪會場展品陳列（補圖）",
-   "大阪會場展品陳列（補圖）",
-   "大阪会场展品陈列（补图）",
-   "Osaka venue displays (supplementary image)",
-   "大阪会場の展示（補足画像）",
-   "오사카 회장 전시(보충 이미지)",
-   "Exhibición en Osaka (imagen complementaria)",
-   "Présentation à Osaka (image complémentaire)"
-  ],
-  "gal29": [
-   "大阪會場展示柱（補圖）",
-   "大阪會場展示柱（補圖）",
-   "大阪会场展示柱（补图）",
-   "Osaka venue display pillar (supplementary image)",
-   "大阪会場の展示柱（補足画像）",
-   "오사카 회장 전시 기둥(보충 이미지)",
-   "Pilar de exposición en Osaka (imagen complementaria)",
-   "Pilier d'exposition à Osaka (image complémentaire)"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": "2024-04-01",
- "publishedStatus": "provisional",
- "eventPeriod": {
-  "start": "2022",
-  "end": "2024"
- },
- "coverage": {
-  "sourceImages": 30,
-  "detailsChecked": true
- },
- "related": [
-  "news:eva-21533",
-  "news:eva-19028"
- ]
+  "updatedAt": "2026-12-19"
 }
