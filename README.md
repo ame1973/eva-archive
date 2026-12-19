@@ -257,9 +257,12 @@ is the A1 square with Playfair lettering, wider hazard stripes and a
 faint hexagon honeycomb; the wide OG cards add the 機密 stamp. No
 commercial or proprietary fonts are used anywhere.
 
-Site text is set in Abril Fatface for Latin and Shippori Mincho B1
-(weight 800) for CJK, self-hosted as subsets in `public/assets/fonts/`
-with their OFL license texts alongside.
+Headings, the brand and navigation are set in Abril Fatface for
+Latin and Shippori Mincho B1 (weight 800) for CJK, self-hosted as
+subsets in `public/assets/fonts/` with their OFL license texts
+alongside. Body text and labels use the system serif stack (Abril
+Fatface still covers Latin), so list pages no longer download the
+full set of CJK subsets.
 
 ## Disclaimer
 
