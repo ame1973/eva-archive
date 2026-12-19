@@ -226,7 +226,21 @@ ok(
 await goto('/');
 
 /* ---- search filters ---- */
+/* Focus shows hot keywords only: no index shard downloads until
+   the reader types. */
+let searchShardRequests = 0;
+const countSearchShard = (req) => {
+  if (req.url().includes('/data/search/')) searchShardRequests++;
+};
+page.on('request', countSearchShard);
 await page.click('#search');
+await page.waitForTimeout(600);
+ok(
+  searchShardRequests === 0 &&
+    (await page.locator('button[data-hot-query]').count()) > 0,
+  'search focus shows hot keywords without loading the index',
+);
+page.off('request', countSearchShard);
 await page.fill('#search', 'Rei');
 await page.waitForSelector('.searchhit', { timeout: 15000 });
 ok(true, 'search results appear');
@@ -247,6 +261,86 @@ if (await catChip.count()) {
   ok(true, 'search category filter clickable');
 }
 await page.keyboard.press('Escape');
+
+/* A failed shard keeps the loaded results, marks the count
+   incomplete, and is retried on the next query. */
+{
+  const failPage = await context.newPage();
+  let failShard = true;
+  await failPage.route('**/*', (route) => {
+    const url = new URL(route.request().url());
+    if (url.hostname !== '127.0.0.1') return route.abort();
+    if (failShard && url.pathname === '/data/search/en/2025.json') {
+      return route.abort();
+    }
+    return route.continue();
+  });
+  await failPage.goto(BASE + '/', { waitUntil: 'domcontentloaded' });
+  await failPage.waitForTimeout(350);
+  await failPage.fill('#search', 'Rei');
+  await failPage.waitForSelector('.searchhit', { timeout: 15000 });
+  await failPage.waitForFunction(
+    () =>
+      document
+        .querySelector('.searchcount')
+        ?.textContent?.includes('incomplete'),
+    null,
+    { timeout: 15000 },
+  );
+  ok(
+    (await failPage.locator('.searchhit').count()) > 0,
+    'failed search shard keeps partial results and marks incomplete',
+  );
+  failShard = false;
+  await failPage.fill('#search', 'Rei Ayanami');
+  await failPage.waitForFunction(
+    () =>
+      !document
+        .querySelector('.searchcount')
+        ?.textContent?.includes('incomplete'),
+    null,
+    { timeout: 15000 },
+  );
+  ok(true, 'failed search shard retries on the next query');
+  await failPage.close();
+}
+
+/* ---- responsive card images + lightbox full derivative ---- */
+await page.setViewportSize({ width: 390, height: 844 });
+await goto('/zh-Hant/collab/');
+await page.waitForSelector('.collabcard', { timeout: 15000 });
+const cdnCardImg = page
+  .locator('.cardimgs img[data-full]')
+  .first();
+ok((await cdnCardImg.count()) > 0, 'collab list carries CDN srcset images');
+await cdnCardImg.scrollIntoViewIfNeeded();
+await page.waitForTimeout(400);
+ok(
+  (await cdnCardImg.evaluate((img) => img.currentSrc)).includes('/480/'),
+  'mobile collab list image loads the 480px derivative',
+);
+const collabDetailHref = await cdnCardImg.evaluate((img) =>
+  img
+    .closest('.collabcard')
+    ?.querySelector('a.cardtitlelink')
+    ?.getAttribute('href'),
+);
+ok(!!collabDetailHref, 'collab card links to its detail page');
+await goto(collabDetailHref);
+await page.waitForSelector('.detailfirst img, .detailimgs img', {
+  timeout: 15000,
+});
+const detailImg = page.locator('.detailcard img[data-full]').first();
+await detailImg.scrollIntoViewIfNeeded();
+await detailImg.click();
+await page.waitForTimeout(400);
+ok(
+  (await page.locator('#lbImg').getAttribute('src'))?.includes('/1600/'),
+  'lightbox loads the 1600px derivative via data-full',
+);
+await page.keyboard.press('Escape');
+await page.setViewportSize({ width: 1280, height: 900 });
+await goto('/');
 
 /* ---- spoiler / font persistence ---- */
 await page.click('#spoilToggle');
