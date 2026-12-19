@@ -239,9 +239,18 @@ GitHub Actions builds the static site and publishes it to GitHub Pages
 from the `main` branch, with the custom domain in `public/CNAME`
 (`eva.huanxiang.io`). The Pages workflow validates data, builds with Astro, runs the
 static-output test suite, reports the dist size and publishes
-`dist/`. CI runs dependency audit, validation, build and tests on
-pull requests (and weekly); a Lighthouse workflow checks the built
-site weekly, and Dependabot keeps dependencies current.
+`dist/`. The build-generated JSON data (search/list shards, bookmark
+metadata, sidebar pools) is deployed separately to a Cloudflare Pages
+project under a content-hashed `data.cdn.huanxiang.io/v1/<hash>/`
+directory (the last three versions are retained), and `dist/` ships
+without it; the client embeds that versioned base at build time
+(`DATA_BASE`, see `lib/data-base.ts`) and falls back to
+`/v1/current.json` if its version has been retired. Local and CI
+builds need no Cloudflare credentials: without `DATA_BASE` the client
+reads the same-origin `/data/` tree from `dist/`. CI runs dependency
+audit, validation, build and tests on pull requests (and weekly); a
+Lighthouse workflow checks the built site weekly, and Dependabot keeps
+dependencies current.
 
 ## Brand images and fonts
 
