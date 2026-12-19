@@ -22,6 +22,7 @@ import type { Lang } from '../../lib/locale';
 import { absoluteUrl } from '../../lib/seo';
 import { BUILD_TIME, type EvaMetadata } from '../lib/metadata';
 import { PREFERENCES_INIT } from '../lib/prefs';
+import { FONT_HREF } from '../lib/shell';
 import { noscriptNavHtml } from '../lib/shell-html';
 /* Original stylesheets, verbatim and in the original order
    (components/content/features are placeholder comments; all rules
@@ -151,6 +152,15 @@ const jsonLdText = (data: object) =>
     {
       !slim && (
         <Fragment>
+          <link rel="preconnect" href="https://fonts.googleapis.com" />
+          <link
+            rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossorigin="anonymous"
+          />
+          {/* Only this language's families, as in the Next root layout.
+              Slim pages get the same stylesheet from the shell asset. */}
+          <link href={FONT_HREF[lang]} rel="stylesheet" />
           <link
             rel="alternate"
             type="application/rss+xml"

@@ -320,7 +320,7 @@ for (const lang of LANGS) {
   ok(shellJs.includes('mainnav') && shellJs.includes('toolbar'), `${lang} shell asset mainnav`);
   ok(shellJs.includes('langSel') && shellJs.includes('spoilToggle'), `${lang} shell asset search + language`);
   ok(shellJs.includes("localStorage.getItem('eva-lang')"), `${lang} shell asset preferences init`);
-  ok(!shellJs.includes('fonts.googleapis.com'), `${lang} shell asset loads no webfont stylesheet`);
+  ok(shellJs.includes('fonts.googleapis.com'), `${lang} shell asset font stylesheet`);
   ok(shellJs.includes('sitefooter') && shellJs.includes('backTop'), `${lang} shell asset footer`);
 }
 
@@ -405,12 +405,13 @@ ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');
 {
   const css = cssRef ? read(cssRef[1].slice(1)) : '';
   ok(
-    css.includes('--body:') && css.includes('Songti TC'),
-    'body text uses the system serif stack',
+    css.includes('--serif:') &&
+      css.includes('"Shippori Mincho B1","Noto Serif TC"'),
+    'body text uses the Abril + Shippori stack',
   );
   ok(
-    !home.includes('fonts.googleapis.com'),
-    'home loads no Google Fonts stylesheet',
+    home.includes('fonts.googleapis.com'),
+    'home loads the Google Fonts stylesheet',
   );
   const collabList = read('zh-Hant/collab/index.html');
   ok(
