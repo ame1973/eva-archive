@@ -47,6 +47,27 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-image-opt-
       - run: npm ci --prefer-offline --no-audit --no-fund
+      # Shippori subsets cover only the site charset. If a content
+      # batch introduced new characters, regenerate them in this
+      # build so deployment is never blocked; commit the regenerated
+      # files afterwards (the warning says how).
+      - uses: actions/cache@v6
+        with:
+          path: .cache/fonts
+          key: ${{ runner.os }}-shippori-bee99a242f32128e
+      - name: Font charset check
+        run: |
+          set +e
+          python3 scripts/generate-font-subsets.py --check
+          code=$?
+          set -e
+          if [ "$code" -eq 2 ]; then
+            echo "::warning::Site charset changed; regenerating Shippori subsets for this build. Run python3 scripts/generate-font-subsets.py locally and commit the result."
+            pip install --quiet fonttools==4.46.0 brotli==1.1.0
+            python3 scripts/generate-font-subsets.py
+          elif [ "$code" -ne 0 ]; then
+            exit "$code"
+          fi
       - run: npm run validate
       - run: npm run check:encoding
       - name: Build (Astro)
