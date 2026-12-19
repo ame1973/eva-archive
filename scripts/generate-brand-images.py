@@ -159,7 +159,6 @@ def make_logo(size=1024, maskable=False):
 OG_TEXT = {
     "en": ("EVA Archive", "Unofficial", HELV),
     "zh-Hant": ("EVA 檔案", "非官方", SANS_CJK),
-    "yue": ("EVA 檔案", "非官方", SANS_CJK),
     "zh-Hans": ("EVA 档案", "非官方", SANS_CJK),
     "ja": ("EVA アーカイブ", "非公式", SANS_CJK),
     "ko": ("EVA 아카이브", "비공식", SANS_CJK),

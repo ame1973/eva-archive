@@ -46,7 +46,6 @@ function initialLang(): Lang {
   if (typeof document === 'undefined') return 'en';
   const saved = document.documentElement.getAttribute('data-lang');
   return saved === 'zh-Hant' ||
-    saved === 'yue' ||
     saved === 'zh-Hans' ||
     saved === 'en' ||
     saved === 'ja' ||

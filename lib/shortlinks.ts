@@ -44,7 +44,6 @@ export function shortCode(section: string, id: string, salt = 0): string {
 /** One/two-letter language tag keeping the QR payload short. */
 export const LANG_SHORT: Record<Lang, string> = {
   'zh-Hant': 't',
-  yue: 'y',
   'zh-Hans': 's',
   en: 'e',
   ja: 'j',

@@ -52,7 +52,6 @@ export function shellTopHtml(lang: Lang, view: string): string {
     [
       ['en', 'English'],
       ['zh-Hant', '繁體中文'],
-      ['yue', '廣東話'],
       ['zh-Hans', '简体中文'],
       ['ja', '日本語'],
       ['ko', '한국어'],

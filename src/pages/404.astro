@@ -116,7 +116,19 @@ const recommendations = Object.fromEntries(
     </style>
     <script is:inline>
       (function () {
-        var LOCALES = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
+        var LOCALES = ['zh-Hant', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
+        /* Cantonese removed 2026-12-20: legacy /yue/ URLs land on
+           the zh-Hant equivalent. */
+        if (location.pathname === '/yue' || location.pathname.indexOf('/yue/') === 0) {
+          try { localStorage.setItem('eva-lang', 'zh-Hant'); } catch (e) {}
+          location.replace(
+            '/zh-Hant' +
+              (location.pathname.slice(4) || '/') +
+              location.search +
+              location.hash,
+          );
+          return;
+        }
         var segs = location.pathname.split('/').filter(Boolean);
         /* Collapse consecutive locale segments: a doubled prefix
            means the first locale page. */
@@ -256,7 +268,6 @@ const recommendations = Object.fromEntries(
         var STRINGS = {
           en: ['This file does not exist, or has been removed', 'File No.', 'Search system', 'Language', 'English', 'Status', 'DELETED', 'Failed path', 'Result', 'MAGI: NO MATCHING RECORD', 'Notes', 'Notes redacted', 'Search Angels, characters, collabs, episodes…', 'Search the whole site', 'Search', 'Home', 'Latest news', 'Collaborations', 'Latest news'],
           'zh-Hant': ['這份檔案不存在，或已被移除', '檔案編號 FILE NO.', '檢索系統', '語言', '繁體中文', '狀態 STATUS', '抹消 DELETED', '失效路徑', '檢索結果', 'MAGI：無相符記錄 — NO MATCHING RECORD', '備註', '備註已抹消', '搜尋使徒、人物、聯動、集數…', '搜尋全站內容', '搜尋', '首頁', '最新消息', '聯動記錄', '最新消息推薦'],
-          yue: ['呢份檔案唔存在，或者已經被移除', '檔案編號 FILE NO.', '檢索系統', '語言', '廣東話', '狀態 STATUS', '抹消 DELETED', '失效路徑', '檢索結果', 'MAGI：無相符記錄 — NO MATCHING RECORD', '備註', '備註已抹消', '搜尋使徒、人物、聯動、集數…', '搜尋全站內容', '搜尋', '首頁', '最新消息', '聯動記錄', '最新消息推薦'],
           'zh-Hans': ['这份档案不存在，或已被移除', '档案编号 FILE NO.', '检索系统', '语言', '简体中文', '状态 STATUS', '抹消 DELETED', '失效路径', '检索结果', 'MAGI：无相符记录 — NO MATCHING RECORD', '备注', '备注已抹消', '搜索使徒、人物、联动、集数…', '搜索全站内容', '搜索', '首页', '最新消息', '联动记录', '最新消息推荐'],
           ja: ['このファイルは存在しないか、削除されています', 'ファイル番号 FILE NO.', '検索システム', '言語', '日本語', '状態 STATUS', '抹消 DELETED', '無効なパス', '検索結果', 'MAGI：該当記録なし — NO MATCHING RECORD', '備考', '備考は抹消済み', '使徒・人物・コラボ・話数を検索…', 'サイト全体を検索', '検索', 'ホーム', '最新情報', 'コラボ記録', '最新情報'],
           ko: ['이 파일은 존재하지 않거나 삭제되었습니다', '파일 번호 FILE NO.', '검색 시스템', '언어', '한국어', '상태 STATUS', '抹消 DELETED', '실패한 경로', '검색 결과', 'MAGI: 일치하는 기록 없음 — NO MATCHING RECORD', '비고', '비고 말소됨', '사도, 인물, 콜라보, 화수 검색…', '사이트 전체 검색', '검색', '홈', '최신 소식', '콜라보 기록', '최신 소식'],
