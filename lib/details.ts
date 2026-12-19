@@ -9,12 +9,17 @@
  * content changes. Server-only.
  */
 import type { EvaMetadata } from './metadata';
-import news, { newsCardHtml, type NewsRecord } from './news';
+import news, {
+  newsCardHtml,
+  type NewsRecord,
+} from './news';
 import {
   absoluteLanguageAlternates,
   absoluteUrl,
   metaDescription,
   metaTitle,
+  ORGANIZATION,
+  ORG_ID,
   SITE_ID,
   siteName,
 } from './seo';
@@ -69,6 +74,10 @@ export interface DetailItem {
    *  record, when recorded; sitemap lastmod is the later of this
    *  and publishedAt. */
   updatedAt?: string;
+  /** Date this page was first published on this site
+   *  (YYYY-MM-DD), when recorded; Article datePublished only.
+   *  Never the source publishedAt. */
+  addedAt?: string;
   eventPeriod?: EventPeriod | null;
   /** Cross-links to related records ("section:id" or same-section id):
    *  different sessions/regions/phases are separate records linked
@@ -182,6 +191,7 @@ function newsItem(r: NewsRecord): DetailItem {
       : null,
     publishedAt: publishedAtOf(r),
     updatedAt: r.updatedAt ?? undefined,
+    addedAt: r.addedAt ?? undefined,
     eventPeriod: r.eventPeriod,
     related: r.related,
     group: r.category,
@@ -237,6 +247,7 @@ function impactItems(): DetailItem[] {
         image: firstImage(card),
         publishedAt: impactDateMeta(id).publishedAt ?? undefined,
         updatedAt: impactDateMeta(id).updatedAt ?? undefined,
+        addedAt: impactDateMeta(id).addedAt ?? undefined,
         eventPeriod: impactDateMeta(id).eventPeriod,
         related: impactDateMeta(id).related,
         html: impactDetailCardHtml(card, id),
@@ -256,6 +267,7 @@ function collabItems(): DetailItem[] {
     image: r.images[0]?.src ?? null,
     publishedAt: r.publishedAt ?? undefined,
     updatedAt: r.updatedAt ?? undefined,
+    addedAt: r.addedAt ?? undefined,
     eventPeriod: r.eventPeriod,
     related: r.related,
     group: r.category,
@@ -396,6 +408,10 @@ export function detailMetadata(
   };
 }
 
+/* Sections whose detail pages are articles. Codex, scenes and
+   people are reference entries and keep WebPage only. */
+const ARTICLE_SECTIONS: DetailSection[] = ['news', 'collab', 'impact'];
+
 export function detailJsonLd(
   item: DetailItem,
   lang: Lang = DEFAULT_LANG,
@@ -412,39 +428,63 @@ export function detailJsonLd(
     ? pickLang(sectionMeta.name, lang)
     : item.section;
   const itemTitle = pickLang(item.titles, lang);
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
+  const headline = stripTags(itemTitle).replace(/\s+/g, ' ').trim();
+  const description = (pickLang(item.descs, lang) || '').slice(0, 300);
+  const graph: object[] = [
+    {
+      '@type': 'WebPage',
+      '@id': url + '#webpage',
+      url,
+      name: itemTitle,
+      description,
+      inLanguage: lang,
+      ...(item.publishedAt
+        ? { datePublished: item.publishedAt }
+        : {}),
+      isPartOf: { '@id': SITE_ID },
+      primaryImageOfPage: absoluteUrl(item.image ?? FALLBACK_IMAGE),
+      breadcrumb: { '@id': url + '#breadcrumb' },
+    },
+  ];
+  if (ARTICLE_SECTIONS.includes(item.section)) {
+    /* Article datePublished is the date this page was first
+       published here (addedAt), never the source publishedAt;
+       legacy records without addedAt omit it. dateModified is
+       the recorded substantive update. The image is the
+       record's real image only — never the brand fallback. */
+    graph.push(
       {
-        '@type': 'WebPage',
-        '@id': url + '#webpage',
-        url,
-        name: itemTitle,
-        description: (pickLang(item.descs, lang) || '').slice(0, 300),
+        '@type': 'Article',
+        '@id': url + '#article',
+        headline,
+        description,
         inLanguage: lang,
-        ...(item.publishedAt
-          ? { datePublished: item.publishedAt }
-          : {}),
+        mainEntityOfPage: { '@id': url + '#webpage' },
         isPartOf: { '@id': SITE_ID },
-        primaryImageOfPage: absoluteUrl(item.image ?? FALLBACK_IMAGE),
-        breadcrumb: { '@id': url + '#breadcrumb' },
+        author: { '@id': ORG_ID },
+        publisher: { '@id': ORG_ID },
+        ...(item.image ? { image: absoluteUrl(item.image) } : {}),
+        ...(item.addedAt ? { datePublished: item.addedAt } : {}),
+        ...(item.updatedAt ? { dateModified: item.updatedAt } : {}),
       },
+      ORGANIZATION,
+    );
+  }
+  graph.push({
+    '@type': 'BreadcrumbList',
+    '@id': url + '#breadcrumb',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: siteName(lang), item: homeUrl },
       {
-        '@type': 'BreadcrumbList',
-        '@id': url + '#breadcrumb',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: siteName(lang), item: homeUrl },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: sectionName,
-            item: absoluteUrl(localizedPath(`/${item.section}/`, lang)),
-          },
-          { '@type': 'ListItem', position: 3, name: itemTitle, item: url },
-        ],
+        '@type': 'ListItem',
+        position: 2,
+        name: sectionName,
+        item: absoluteUrl(localizedPath(`/${item.section}/`, lang)),
       },
+      { '@type': 'ListItem', position: 3, name: itemTitle, item: url },
     ],
-  };
+  });
+  return { '@context': 'https://schema.org', '@graph': graph };
 }
 
 /* ---------------- detail-page sidebar ----------------
