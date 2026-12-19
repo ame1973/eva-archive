@@ -206,7 +206,7 @@ ok(
 );
 ok(
   (await page
-    .locator('#subnav button[aria-current="page"]')
+    .locator('#subnav a[aria-current="page"]')
     .getAttribute('data-goto')) === 'people',
   'people subnav active state',
 );
@@ -220,11 +220,11 @@ ok(
 );
 ok(
   (await page
-    .locator('#crumb button[data-goto="people"]')
+    .locator('#crumb a[data-goto="people"]')
     .count()) >= 1,
   'detail breadcrumb section level is clickable',
 );
-await page.click('#crumb button[data-goto="people"] >> nth=-1');
+await page.click('#crumb a[data-goto="people"] >> nth=-1');
 await page.waitForTimeout(600);
 ok(
   page.url().endsWith('/zh-Hant/people/'),
@@ -233,7 +233,7 @@ ok(
 /* Main-nav group button from another view in the same group
    navigates to the group's first view (not scroll-only). */
 await goto('/zh-Hant/about/');
-await page.click('.mainnav button[data-group="home"]');
+await page.click('.mainnav a[data-group="home"]');
 await page.waitForTimeout(600);
 ok(
   page.url().endsWith('/zh-Hant/'),
@@ -742,7 +742,9 @@ await page.keyboard.press('Escape');
    eva-28373 carries a multi-image gallery, so the cycle can be
    checked against the card's own images with sidebar thumbnails
    present on the same page. */
-await goto('/news/eva-28373/');
+await goto(
+  `/news/${JSON.parse(fs.readFileSync('data/slugs.json', 'utf8')).news['eva-28373']}/`,
+);
 await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
 const lbScope = await page.evaluate(() => ({
   /* Gallery = cover first + additional images; the top cover

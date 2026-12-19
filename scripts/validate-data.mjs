@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { detailRecordIds } from './detail-records.mjs';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const errors = [];
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -298,8 +299,11 @@ for (const [section, map] of Object.entries(slugs)) {
     h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
     return 4294967296 * (2097151 & h2) + (h1 >>> 0);
   };
-  for (const [section, map] of Object.entries(slugs)) {
-    for (const id of Object.keys(map)) {
+  /* Every real detail record needs a code — enumerating
+     slugs.json here once hid ~178 records whose share QR had
+     no stub (they render at raw-id URLs without a slug). */
+  for (const [section, ids] of Object.entries(detailRecordIds())) {
+    for (const id of ids) {
       const key = `${section}:${id}`;
       const code = byKey.get(key);
       if (!code) { errors.push(`shortlinks: missing code for ${key} (run node scripts/generate-shortlinks.mjs)`); continue; }

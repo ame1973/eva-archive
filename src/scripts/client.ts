@@ -215,13 +215,19 @@ function navigate(
 }
 eva.navigate = navigate;
 
-/* Shell buttons (brand, groups, subnav, breadcrumb, footer). */
+/* Shell navigation links (brand, groups, subnav, breadcrumb,
+   footer). They are real <a href> so crawlers, no-JS readers and
+   middle-click work; a plain left click keeps the navigate()
+   semantics (scroll save/restore, same-view reset). */
 document.addEventListener('click', (e) => {
+  if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)
+    return;
   const target = e.target as Element;
-  /* Only shell nav group buttons: in-page .seg switches reuse
+  /* Only shell nav group links: in-page .seg switches reuse
      data-group for their panel group (e.g. collab categories). */
-  const groupBtn = target.closest?.('.mainnav button[data-group]');
+  const groupBtn = target.closest?.('.mainnav a[data-group]');
   if (groupBtn) {
+    e.preventDefault();
     /* A group button always goes to the group's first view, even
        when the current page is another view in the same group
        (e.g. About -> the home/info group): treating "same group"
@@ -231,8 +237,9 @@ document.addEventListener('click', (e) => {
     navigate(GROUPS[g][0][0], null, {});
     return;
   }
-  const gotoBtn = target.closest?.('button[data-goto]');
+  const gotoBtn = target.closest?.('a[data-goto]');
   if (gotoBtn) {
+    e.preventDefault();
     navigate(gotoBtn.getAttribute('data-goto') ?? 'home', null, {});
   }
 });
@@ -297,8 +304,8 @@ function renderCrumb(sub: string | null): void {
     ? (btn.textContent ?? '').replace(/\s+/g, ' ').trim()
     : '';
   const mkBtn = (goto: string, label: string) => {
-    const b = document.createElement('button');
-    b.type = 'button';
+    const b = document.createElement('a');
+    b.href = viewPath(goto, lang);
     b.setAttribute('data-goto', goto);
     b.textContent = label;
     return b;

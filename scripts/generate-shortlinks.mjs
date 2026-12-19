@@ -19,6 +19,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { detailRecordIds } from './detail-records.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const registryPath = path.join(root, 'data', 'shortlinks.json');
@@ -44,7 +45,10 @@ export function shortCode(section, id, salt = 0) {
 }
 
 function main() {
-  const slugs = JSON.parse(fs.readFileSync(path.join(root, 'data', 'slugs.json'), 'utf8'));
+  /* Enumerate the real detail records, not data/slugs.json:
+     records without a slug entry still render at their raw-id
+     URL and their share QR must resolve too. */
+  const records = detailRecordIds();
   const registry = fs.existsSync(registryPath)
     ? JSON.parse(fs.readFileSync(registryPath, 'utf8'))
     : { codes: {}, exceptions: {} };
@@ -52,8 +56,8 @@ function main() {
   registry.exceptions ??= {};
   const byKey = new Map(Object.entries(registry.codes).map(([code, key]) => [key, code]));
   let added = 0;
-  for (const [section, items] of Object.entries(slugs)) {
-    for (const id of Object.keys(items)) {
+  for (const [section, ids] of Object.entries(records)) {
+    for (const id of ids) {
       const key = `${section}:${id}`;
       if (byKey.has(key)) continue;
       let salt = 0;

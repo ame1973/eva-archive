@@ -12,6 +12,7 @@ import os from 'node:os';
 import path from 'node:path';
 import assert from 'node:assert';
 import { execFileSync } from 'node:child_process';
+import { detailRecordIds } from '../scripts/detail-records.mjs';
 
 const D = 'dist';
 let pass = 0;
@@ -413,6 +414,46 @@ for (const lang of LANGS) {
     html.includes(`<option value="${lang}" lang="${lang}" selected>`),
     `${lang} language select selected`,
   );
+}
+
+/* ---- real navigation links + exactly one H1 ---- */
+for (const lang of LANGS) {
+  const html = read(`${prefix(lang)}index.html`);
+  const p = lang === 'en' ? '' : `/${lang}`;
+  ok(html.includes(`href="${p}/news/" data-goto="news"`), `${lang} subnav news is a real link`);
+  ok(html.includes(`href="${p}/collab/" data-goto="collab"`), `${lang} footer collab is a real link`);
+  ok(html.includes(`class="brand" href="${p}/"`), `${lang} brand logo links home`);
+  ok(!html.includes('<button data-goto') && !html.includes('<button data-group'), `${lang} no goto/group buttons left`);
+  ok((html.match(/<h1[\s>]/g) ?? []).length === 1, `${lang} home exactly one h1`);
+  for (const view of ['news', 'collab', 'people', 'about']) {
+    const page = read(`${prefix(lang)}${view}/index.html`);
+    ok((page.match(/<h1[\s>]/g) ?? []).length === 1, `${lang} ${view} exactly one h1`);
+  }
+}
+{
+  const peopleSlug = slugs.people['shinji'];
+  const person = read(`people/${peopleSlug}/index.html`);
+  ok((person.match(/<h1[\s>]/g) ?? []).length === 1 && person.includes('class="detailh1"'), 'people detail title is the h1');
+  ok((collabDetail.match(/<h1[\s>]/g) ?? []).length === 1, 'collab detail exactly one h1');
+  const sceneSlug = Object.values(slugs.scenes)[0];
+  const scene = read(`scenes/${sceneSlug}/index.html`);
+  ok((scene.match(/<h1[\s>]/g) ?? []).length === 1, 'scene detail exactly one h1');
+}
+
+/* ---- share-QR short links cover every detail record ---- */
+{
+  const registry = JSON.parse(fs.readFileSync('data/shortlinks.json', 'utf8'));
+  const byKey = new Map(Object.entries(registry.codes).map(([code, key]) => [key, code]));
+  let missing = 0;
+  let total = 0;
+  for (const [section, ids] of Object.entries(detailRecordIds())) {
+    for (const id of ids) {
+      total++;
+      const code = byKey.get(`${section}:${id}`);
+      if (!code || !exists(`s/${code}/index.html`)) missing++;
+    }
+  }
+  ok(missing === 0, `every detail record has a short-link stub (${total} records)`);
 }
 
 /* ---- no fan-club branding on view pages ---- */
