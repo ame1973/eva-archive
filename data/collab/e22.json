@@ -1,123 +1,633 @@
 {
- "id": "e22",
- "category": "events",
- "order": 184,
- "regions": [
-  "cn"
- ],
- "search": "EVA 獻血補完計劃 人民公園 2025 |cat.collab",
- "searchIdx": 1232,
- "unconfirmed": false,
- "titleFallback": "「獻血補完計劃」限時重啟：人民公園獻血屋主題空間",
- "images": [
-  {
-   "src": "/assets/images/img-5cbe62f4b6.webp",
-   "alt": "「獻血補完計劃」限時重啟：人民公園獻血屋主題空間 — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://weibo.com/3173412402/QbxoWdhk4",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-06-08"
-  },
-  {
-   "href": "https://weibo.com/3173412402/Pvz9O8kQc",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-06-08"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5175690124855105",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-06-09"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5176441122590895",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-06-11"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5176788525255099",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-06-12"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5177179550781910",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-06-13"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5177037788023958",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-06-13"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5183930476266353",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-07-02"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5227500063164856",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2025-10-30"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "「獻血補完計劃」限時重啟：人民公園獻血屋主題空間",
-   "「獻血補完計劃」限時重啟：人民公園獻血屋主題空間",
-   "“献血补完计划”限时重启：人民公园献血屋主题空间",
-   "Blood Donation Completion Project at People’s Park",
-   "「献血補完計画」人民公園献血屋テーマ空間",
-   "“헌혈 보완 계획” 인민공원 헌혈의 집 테마 공간",
-   "Proyecto de donación de sangre en People’s Park",
-   "Projet don du sang à People’s Park"
+  "id": "e22",
+  "category": "events",
+  "order": 184,
+  "regions": [
+    "cn"
   ],
-  "o": [
-   "人民公園獻血屋",
-   "人民公園獻血屋",
-   "人民公園獻血屋",
-   "People’s Park Blood Donation House",
-   "人民公園献血屋",
-   "인민공원 헌혈의 집",
-   "Casa de donación People’s Park",
-   "Maison du don People’s Park"
+  "search": "EVA 獻血補完計劃 人民公園 2025 上海市血液中心 SECOND IMPACT 新業坊初號機雕像 東方明珠泡泡屋 虹橋藝術中心 玩樂主義盲盒 献血补完计划 #献血补完计划#|cat.collab",
+  "searchIdx": 1232,
+  "unconfirmed": false,
+  "titleFallback": "「獻血補完計劃 SECOND IMPACT」上海無償獻血聯動：2025 年 6 月首輪與 10 月限時重啟",
+  "images": [
+    {
+      "src": "/assets/images/img-5cbe62f4b6.webp",
+      "alt": "「獻血補完計劃 SECOND IMPACT」上海無償獻血聯動：2025 年 6 月首輪與 10 月限時重啟 — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-296386fa7aa1709fb63382d83225391a.webp",
+      "alt": "活動長圖：主視覺、5個指定獻血點、預約與獻血小貼士",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3f2f1c1c9347180dfd7a59718d7544c0.webp",
+      "alt": "志願者招募長圖：服務點與時段",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e00065914c700fc5c21a720f7b0a9e9e.webp",
+      "alt": "志願者服務證書",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-021747af76250457eca225574bf71cf9.webp",
+      "alt": "紀念品全覽：感謝狀、明信片、鼠標墊",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2f94bbaab7d1ec6b4c039b326765348b.webp",
+      "alt": "主題感謝狀",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-26f4616ffe35636493ea0444134109c7.webp",
+      "alt": "主題限定鼠標墊",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-85ddefa3d4725fd2afef3e013485a588.webp",
+      "alt": "公益限定明信片",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-884d03cbb075ac2508097f326ebf502f.webp",
+      "alt": "無償獻血證與印章頁",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-90d0a42d6ab5fdbd2fc00fc2e460cad0.webp",
+      "alt": "限定紙袋",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14a1341eca92829f4c557a6f3c14dfa6.webp",
+      "alt": "電子勳章圖示",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7654f39b2ebd8da0267b9fbf053a6f97.webp",
+      "alt": "活動現場照片 1（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ec8d166e38b8f856d59976c1c6a8e9a1.webp",
+      "alt": "活動現場照片 2（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2c22cd218e788397511a2d7ad9b5d1f.webp",
+      "alt": "活動現場照片 3（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-579d400abac4ccb9fc6784e7afa3f9c2.webp",
+      "alt": "活動現場照片 4（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e58dd7cd263bab365966afea9a1ed004.webp",
+      "alt": "活動現場照片 5（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal15",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cff2941a1b78fbe504731730585b45c8.webp",
+      "alt": "活動現場照片 6（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal16",
+      "strip": 1
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ab578e8d139500b39a01378a22d705f5.webp",
+      "alt": "活動現場照片 7（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal17",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9265346f38d430eb59b9dd5e6e088729.webp",
+      "alt": "活動現場照片 8（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal18",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8d1ebc9aa22a36054984611f043cf961.webp",
+      "alt": "活動現場照片 9（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal19",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-64d5698d436d5a2c35cc8bd539af24d6.webp",
+      "alt": "活動現場照片 10（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal20",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-93dfd5b61dd08b2e016ee6f403f0b02e.webp",
+      "alt": "活動現場照片 11（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal21",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6029fe0392a3588ae01403ab3310b5af.webp",
+      "alt": "活動現場照片 12（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal22",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-87d1ea56d38bf09049268b98645d1cab.webp",
+      "alt": "活動現場照片 13（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal23",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-43456967b52e20ec2589a4c81f3d8880.webp",
+      "alt": "活動現場照片 14（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal24",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-36d06f9c89ea25bfb074215c1e478bdd.webp",
+      "alt": "活動現場照片 15（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal25",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f335bcf8b976e472bae8d5e3f43c5bd.webp",
+      "alt": "活動現場照片 16（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal26",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-433a088651eed5f5363980e7fce6c392.webp",
+      "alt": "活動現場照片 17（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal27",
+      "strip": 1
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ad88440bd2b2a08448ef219395cca1d4.webp",
+      "alt": "活動現場照片 18（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal28",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0dcbe7c2a92dcd8ba1d222ae27acfdd4.webp",
+      "alt": "活動現場照片 19（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal29",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f0630a3935fb0536317efcf16a3e3130.webp",
+      "alt": "活動現場照片 20（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal30",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-80ed3a4e505cb37d7be4ff8e6ce6af66.webp",
+      "alt": "活動現場照片 21（泡泡屋、獻血車、獻血者與紀念品）",
+      "altKey": "gal31",
+      "strip": 1
+    }
   ],
-  "s": [
-   "「獻血補完計劃」2025 年 10 月 30 日公布限時重啟，10 月 31 日至 11 月 2 日人民公園獻血屋化身 EVA 主題空間。",
-   "「獻血補完計劃」2025 年 10 月 30 日公布限時重啟，10 月 31 日至 11 月 2 日人民公園獻血屋化身 EVA 主題空間。",
-   "“献血补完计划”2025 年 10 月 30 日公布限时重启，10 月 31 日至 11 月 2 日人民公园献血屋化身 EVA 主题空间。",
-   "The Blood Donation Completion Project returned for a limited run announced 30 Oct 2025: People’s Park blood-donation house became an EVA themed space 31 Oct–2 Nov.",
-   "「献血補完計画」が2025年10月30日に期間限定復活と発表され、10月31日〜11月2日に人民公園献血屋がEVAテーマ空間になった。",
-   "“헌혈 보완 계획”이 2025년 10월 30일 기간 한정 재개 발표돼 10월 31일~11월 2일 인민공원 헌혈의 집이 EVA 테마 공간이 됐다.",
-   "Proyecto de donación anunciado el 30 oct 2025: espacio EVA en People’s Park del 31 oct al 2 nov.",
-   "Projet don du sang annoncé le 30 oct. 2025 : espace EVA à People’s Park du 31 oct. au 2 nov."
+  "sources": [
+    {
+      "href": "https://weibo.com/3173412402/QbxoWdhk4",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-10-30"
+    },
+    {
+      "href": "https://weibo.com/3173412402/Pvz9O8kQc",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-06-08"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5175690124855105",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-06-09"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5176441122590895",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-06-11"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5176788525255099",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-06-12"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5177179550781910",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-06-13"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5177037788023958",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-06-13"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5183930476266353",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-07-02"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5227500063164856",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-10-30"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5175233161986740",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2025-06-08"
+    }
   ],
-  "p": [
-   "<h4>聯動概要</h4><p>「獻血補完計劃」2025 年 10 月 30 日公布限時重啟，10 月 31 日至 11 月 2 日人民公園獻血屋化身 EVA 主題空間。</p><h4>內容與展開</h4><p>地點在黃浦區人民公園 5 號門大光明電影院對面，聯名印章與感謝狀限時返場，獻血後額外贈玩樂主義 EVA 系列盲盒。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>中國資訊</h4><p>2025 年 6 月首輪：EVA 與上海市血液中心 6 月 13 至 30 日舉行「獻血補完計劃」，6 月 15 日新增虹橋藝術中心點位，初號機主題泡泡屋登場；參加無償獻血可獲主題感謝狀、鼠標墊、明信片、公益印章、電子勳章與限定紙袋，志願者可獲服務證書，活動 7 月 2 日圓滿收官。微博：https://weibo.com/3173412402/Pvz9O8kQc</p>",
-   "<h4>聯動概要</h4><p>「獻血補完計劃」2025 年 10 月 30 日公布限時重啟，10 月 31 日至 11 月 2 日人民公園獻血屋化身 EVA 主題空間。</p><h4>內容與展開</h4><p>地點在黃浦區人民公園 5 號門大光明電影院對面，聯名印章與感謝狀限時返場，獻血後額外贈玩樂主義 EVA 系列盲盒。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>中國資訊</h4><p>2025 年 6 月首輪：EVA 與上海市血液中心 6 月 13 至 30 日舉行「獻血補完計劃」，6 月 15 日新增虹橋藝術中心點位，初號機主題泡泡屋登場；參加無償獻血可獲主題感謝狀、鼠標墊、明信片、公益印章、電子勳章與限定紙袋，志願者可獲服務證書，活動 7 月 2 日圓滿收官。微博：https://weibo.com/3173412402/Pvz9O8kQc</p>",
-   "<h4>联动概要</h4><p>“献血补完计划”2025 年 10 月 30 日公布限时重启，10 月 31 日至 11 月 2 日人民公园献血屋化身 EVA 主题空间。</p><h4>内容与展开</h4><p>地点在黄浦区人民公园 5 号门大光明电影院对面，联名印章与感谢状限时返场，献血后额外赠玩乐主义 EVA 系列盲盒。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>中国信息</h4><p>2025 年 6 月首轮：EVA 与上海市血液中心 6 月 13 至 30 日举行「献血补完计划」，6 月 15 日新增虹桥艺术中心点位，初号机主题泡泡屋登场；参加无偿献血可获主题感谢状、鼠标垫、明信片、公益印章、电子勋章与限定纸袋，志愿者可获服务证书，活动 7 月 2 日圆满收官。微博：https://weibo.com/3173412402/Pvz9O8kQc</p>",
-   "<h4>Overview</h4><p>The Blood Donation Completion Project returned for a limited run announced 30 Oct 2025: People’s Park blood-donation house became an EVA themed space 31 Oct–2 Nov.</p><h4>Content</h4><p>Opposite Shanghai Grand Theatre at People’s Park Gate 5, Huangpu, with collab stamps and certificates returning, plus a Playism EVA blind box after donating.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>China update</h4><p>First run Jun 2025: EVA and Shanghai Blood Center held the Blood Donation Completion Project 13–30 Jun, adding Hongqiao Arts Center on 15 Jun with a Unit-01 bubble house; donors received certificates, mouse pads, postcards, stamps, e-medals and bags, volunteers a service certificate, closing 2 Jul. Weibo: https://weibo.com/3173412402/Pvz9O8kQc</p>",
-   "<h4>概要</h4><p>「献血補完計画」が2025年10月30日に期間限定復活と発表され、10月31日〜11月2日に人民公園献血屋がEVAテーマ空間になった。</p><h4>内容と展開</h4><p>黄浦区人民公園5号門の大光明映画館向かい。コラボ印章と感謝状が復活し、献血後に玩楽主義EVAブラインドボックス進呈。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>中国情報</h4><p>2025年6月第1弾：EVAと上海市血液中心が6月13〜30日に「献血補完計画」を開催。6月15日に虹橋芸術中心を追加、初号機バブルハウス登場。献血者に感謝状、マウスパッド、はがき、印章、電子勲章、紙袋、ボランティアに証明書。7月2日に終了。微博：https://weibo.com/3173412402/Pvz9O8kQc</p>",
-   "<h4>개요</h4><p>“헌혈 보완 계획”이 2025년 10월 30일 기간 한정 재개 발표돼 10월 31일~11월 2일 인민공원 헌혈의 집이 EVA 테마 공간이 됐다.</p><h4>내용과 전개</h4><p>황푸구 인민공원 5번 문 대광명 영화관 맞은편. 콜라보 도장과 감사장이 돌아오고 헌혈 후 완락주의 EVA 블라인드박스 증정.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>중국 정보</h4><p>2025년 6월 1차: EVA와 상하이 혈액센터가 6월 13~30일 「헌혈 보완 계획」 개최. 6월 15일 훙차오 예술센터 추가, 초호기 버블하우스 등장. 헌혈자에게 감사장, 마우스패드, 엽서, 도장, 전자훈장, 종이봉투, 봉사자에게 증서. 7월 2일 종료. 웨이보: https://weibo.com/3173412402/Pvz9O8kQc</p>",
-   "<h4>Resumen</h4><p>Proyecto de donación anunciado el 30 oct 2025: espacio EVA en People’s Park del 31 oct al 2 nov.</p><h4>Contenido</h4><p>Frente al Grand Theatre, puerta 5 de People’s Park, sellos y certificados, blind box tras donar.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>Actualización China</h4><p>Primera edición jun 2025: EVA y el Centro de Sangre de Shanghái, 13–30 jun, con Hongqiao Arts Center desde el 15 jun; recuerdos para donantes y certificado para voluntarios, cierre el 2 jul. Weibo: https://weibo.com/3173412402/Pvz9O8kQc</p>",
-   "<h4>Aperçu</h4><p>Projet don du sang annoncé le 30 oct. 2025 : espace EVA à People’s Park du 31 oct. au 2 nov.</p><h4>Contenu</h4><p>Face au Grand Theatre, porte 5 de People’s Park, tampons et certificats, blind box après don.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>Infos Chine</h4><p>Première édition juin 2025 : EVA et le Centre du sang de Shanghai, 13–30 juin, Hongqiao Arts Center dès le 15 juin ; souvenirs pour donneurs, certificat pour bénévoles, clôture le 2 juil. Weibo : https://weibo.com/3173412402/Pvz9O8kQc</p>"
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "「獻血補完計劃 SECOND IMPACT」上海無償獻血聯動：2025 年 6 月首輪與 10 月限時重啟",
+      "「獻血補完計劃 SECOND IMPACT」上海無償獻血聯動：2025 年 6 月首輪同 10 月限時重啟",
+      "「献血补完计划 SECOND IMPACT」上海无偿献血联动：2025 年 6 月首轮与 10 月限时重启",
+      "Blood Donation Completion Project SECOND IMPACT, Shanghai: June 2025 Run and October Return",
+      "「献血補完計画 SECOND IMPACT」上海献血コラボ：2025年6月と10月の再開",
+      "'헌혈 보완 계획 SECOND IMPACT' 상하이 헌혈 콜라보: 2025년 6월과 10월 재개",
+      "Proyecto de donación de sangre SECOND IMPACT, Shanghái: junio y regreso en octubre de 2025",
+      "Projet don du sang SECOND IMPACT, Shanghai : juin 2025 et retour en octobre"
+    ],
+    "o": [
+      "上海市血液中心",
+      "上海市血液中心",
+      "上海市血液中心",
+      "Shanghai Blood Center",
+      "上海市血液中心",
+      "상하이시 혈액센터",
+      "Centro de Sangre de Shanghái",
+      "Centre de transfusion de Shanghai"
+    ],
+    "s": [
+      "EVA 與上海市血液中心「獻血補完計劃 SECOND IMPACT」2025 年 6 月 13 至 30 日在上海五個指定獻血點舉行（新業坊初號機雕像、血液中心本部、東方明珠泡泡屋、人民公園獻血屋、虹橋藝術中心），7 月 2 日收官；10 月 31 日至 11 月 2 日限時重啟，人民公園獻血屋化身主題空間，獻血贈玩樂主義盲盒。",
+      "EVA 同上海市血液中心「獻血補完計劃 SECOND IMPACT」2025 年 6 月 13 至 30 日喺上海五個指定獻血點舉行（新業坊初號機雕像、血液中心本部、東方明珠泡泡屋、人民公園獻血屋、虹橋藝術中心），7 月 2 日收官；10 月 31 日至 11 月 2 日限時重啟，人民公園獻血屋化身主題空間，獻血贈玩樂主義盲盒。",
+      "EVA 与上海市血液中心「献血补完计划 SECOND IMPACT」2025 年 6 月 13 至 30 日在上海五个指定献血点举行（新业坊初号机雕像、血液中心本部、东方明珠泡泡屋、人民公园献血屋、虹桥艺术中心），7 月 2 日收官；10 月 31 日至 11 月 2 日限时重启，人民公园献血屋化身主题空间，献血赠玩乐主义盲盒。",
+      "EVA × Shanghai Blood Center “Blood Donation Completion Project SECOND IMPACT” ran 13–30 June 2025 at five Shanghai donation points (Xinyefang Unit-01 statue, Blood Center HQ, Oriental Pearl bubble house, People’s Park donation house, Hongqiao Art Center), closing 2 July; it returned 31 October–2 November at the People’s Park donation house as a themed space with a Wanle Zhuyi blind-box gift.",
+      "EVA×上海市血液中心「献血補完計画 SECOND IMPACT」は2025年6月13日から30日まで上海の指定献血ポイント5か所（新業坊初号機像、血液中心本部、東方明珠バブルハウス、人民公園献血屋、虹橋芸術中心）で実施され7月2日に終了。10月31日から11月2日に人民公園献血屋でテーマ空間として再開し、献血者に玩楽主義ブラインドボックスが贈られました。",
+      "EVA × 상하이시 혈액센터 '헌혈 보완 계획 SECOND IMPACT'는 2025년 6월 13일부터 30일까지 상하이 지정 헌혈 지점 5곳(신예방 초호기 동상, 혈액센터 본부, 동방명주 버블하우스, 인민공원 헌혈의 집, 훙차오 예술센터)에서 열려 7월 2일 종료됐고, 10월 31일부터 11월 2일까지 인민공원 헌혈의 집 테마 공간으로 재개돼 헌혈자에게 완러주의 블라인드박스가 증정됐습니다.",
+      "EVA × Centro de Sangre de Shanghái «Blood Donation Completion Project SECOND IMPACT» se celebró del 13 al 30 de junio de 2025 en cinco puntos de Shanghái (estatua Unidad-01 de Xinyefang, sede del centro, burbuja de la Perla Oriental, casa de donación del Parque del Pueblo y Centro de Arte Hongqiao), con cierre el 2 de julio; volvió del 31 de octubre al 2 de noviembre en el Parque del Pueblo con blind box de regalo.",
+      "EVA × Centre de transfusion de Shanghai « Blood Donation Completion Project SECOND IMPACT » a eu lieu du 13 au 30 juin 2025 dans cinq points de Shanghai (statue Unité-01 de Xinyefang, siège du centre, bulle de la Perle de l’Orient, maison du don du parc du Peuple, centre d’art Hongqiao), clôture le 2 juillet ; retour du 31 octobre au 2 novembre au parc du Peuple avec blind box offerte."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>「獻血補完計劃」2025 年 10 月 30 日公布限時重啟，10 月 31 日至 11 月 2 日人民公園獻血屋化身 EVA 主題空間。</p><h4>內容與展開</h4><p>地點在黃浦區人民公園 5 號門大光明電影院對面，聯名印章與感謝狀限時返場，獻血後額外贈玩樂主義 EVA 系列盲盒。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>中國資訊</h4><p>2025 年 6 月首輪：EVA 與上海市血液中心 6 月 13 至 30 日舉行「獻血補完計劃」，6 月 15 日新增虹橋藝術中心點位，初號機主題泡泡屋登場；參加無償獻血可獲主題感謝狀、鼠標墊、明信片、公益印章、電子勳章與限定紙袋，志願者可獲服務證書，活動 7 月 2 日圓滿收官。微博：https://weibo.com/3173412402/Pvz9O8kQc</p><h4>2025-06-08｜「獻血補完計劃 SECOND IMPACT」2025年6月上海無償獻血聯動</h4><h4>概要</h4><p>《新世紀福音戰士》與上海市血液中心（新創華 SCLA 授權）「獻血補完計劃 SECOND IMPACT」（献血补完计划）2025年6月8日（星期日）公布，2025年6月13日（星期五）至6月30日（星期一）在上海舉行無償獻血公益聯動；6月13日啟動帖稱當日冒雨亦有獻血者到場，6月15日（星期日）新增虹橋藝術中心點位，7月2日（星期三）公布圓滿收官（附影片）。指定獻血點（長圖）：1. 新業坊初號機雕像下獻血車10:00–17:00，靜安區萬榮路與中環路交叉口；2. 上海市血液中心本部8:00–16:00，長寧區虹橋路1191號；3. 東方明珠泡泡屋10:00–20:00，浦東新區陸家嘴世紀大道1號東方明珠廣場內（1號門、8號門可入）；4. 人民公園獻血屋9:00–19:00，黃浦區南京西路75號人民公園5號門口；5. 神秘點位其後公布為虹橋藝術中心（地址時間未列，未確認）。初號機主題泡泡屋6月12日（星期四）公布搭建完成。</p><h4>詳情</h4><p>參加方式：經「上海市血液中心」微信公眾號提前預約（每賬號限提交一次，無法前往建議提前2小時取消釋放名額），或經「新世紀福音戰士 EVANGELION」公眾號了解；天熱建議預約減少等候。資格：年滿18歲、男性體重不低於50kg、女性不低於45kg、通過獻血前檢查、兩次全血間隔不少於6個月；獻血前勿空腹、前兩餐少油膩、不劇烈運動、不飲酒、保持睡眠。捐獻全血可加蓋限定印章、線上點亮電子勳章，並獲公益限定明信片、主題限定鼠標墊、主題無償獻血感謝狀及限定紙袋（6月11日紀念品圖透）。</p><h4>詳情</h4><p>志願者招募2025年6月9日（星期一）公布：服務期6月13至30日，每次2小時可報多個時段；服務點為新業坊獻血車11:00–15:00、東方明珠泡泡屋11:00–19:00、人民公園獻血屋10:00–18:00，完成服務獲主題志願者服務證書。</p><h4>相關資訊</h4><p>後續記錄：<a href=\"/news/weibo-blood-donation-completion-20251030/\">「獻血補完計劃」限時重啟：人民公園獻血屋（2025年10月30日公布）</a>。</p><h4>2025-10-30｜「獻血補完計劃」限時重啟：人民公園獻血屋主題空間</h4><h4>概要</h4><p>「獻血補完計劃」（献血补完计划）2025年10月30日（星期四）公布限時重啟：2025年10月31日（星期五）至11月2日（星期日），上海人民公園獻血屋化身 EVA 主題空間。地點為黃浦區人民公園5號門、大光明電影院對面（首輪長圖地址：南京西路75號人民公園5號門口）。海報以《天鷹戰士：最後的衝擊》「獻血屋見」為題，帖文標籤包括 #EVA终定档# 與 #天鹰战士预售开启#。</p><h4>詳情</h4><p>聯名印章與感謝狀同步限時返場；獻血後額外獲贈「玩樂主義 EVA 系列盲盒」（海報作「玩乐主义EVA补完计划」系列盲盒，圖示 Q 版駕駛員與機體模型）。開放時間、預約方式與獻血資格本帖未列，未確認；首輪資格與預約規則見前期記錄。</p><h4>相關資訊</h4><p>前期記錄：<a href=\"/news/weibo-blood-donation-completion-first-run-20250608/\">「獻血補完計劃 SECOND IMPACT」2025年6月上海站（2025年6月8日公布）</a>。</p>",
+      "<h4>聯動概要</h4><p>「獻血補完計劃」2025 年 10 月 30 日公布限時重啟，10 月 31 日至 11 月 2 日人民公園獻血屋化身 EVA 主題空間。</p><h4>內容與展開</h4><p>地點在黃浦區人民公園 5 號門大光明電影院對面，聯名印章與感謝狀限時返場，獻血後額外贈玩樂主義 EVA 系列盲盒。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>中國資訊</h4><p>2025 年 6 月首輪：EVA 與上海市血液中心 6 月 13 至 30 日舉行「獻血補完計劃」，6 月 15 日新增虹橋藝術中心點位，初號機主題泡泡屋登場；參加無償獻血可獲主題感謝狀、鼠標墊、明信片、公益印章、電子勳章與限定紙袋，志願者可獲服務證書，活動 7 月 2 日圓滿收官。微博：https://weibo.com/3173412402/Pvz9O8kQc</p><h4>2025-06-08｜「獻血補完計劃 SECOND IMPACT」2025年6月上海無償獻血聯動</h4><h4>概要</h4><p>《新世紀福音戰士》同上海市血液中心（新創華 SCLA 授權）「獻血補完計劃 SECOND IMPACT」（献血补完计划）2025年6月8日（星期日）公布，2025年6月13日（星期五）至6月30日（星期一）喺上海舉行無償獻血公益聯動；6月13日啟動帖稱當日冒雨亦有獻血者到場，6月15日（星期日）新增虹橋藝術中心點位，7月2日（星期三）公布圓滿收官（附影片）。指定獻血點（長圖）：1. 新業坊初號機雕像下獻血車10:00–17:00，靜安區萬榮路同中環路交叉口；2. 上海市血液中心本部8:00–16:00，長寧區虹橋路1191號；3. 東方明珠泡泡屋10:00–20:00，浦東新區陸家嘴世紀大道1號東方明珠廣場內（1號門、8號門可入）；4. 人民公園獻血屋9:00–19:00，黃浦區南京西路75號人民公園5號門口；5. 神秘點位其後公布為虹橋藝術中心（地址時間未列，未確認）。初號機主題泡泡屋6月12日（星期四）公布搭建完成。</p><h4>詳情</h4><p>參加方式：經「上海市血液中心」微信公眾號提前預約（每賬號限提交一次，無法前往建議提前2小時取消釋放名額），或經「新世紀福音戰士 EVANGELION」公眾號咗解；天熱建議預約減少等候。資格：年滿18歲、男性體重唔低於50kg、女性唔低於45kg、通過獻血前檢查、兩次全血間隔唔少於6個月；獻血前勿空腹、前兩餐少油膩、唔劇烈運動、唔飲酒、保持睡眠。捐獻全血可加蓋限定印章、線上點亮電子勳章，並獲公益限定明信片、主題限定鼠標墊、主題無償獻血感謝狀及限定紙袋（6月11日紀念品圖透）。</p><h4>詳情</h4><p>志願者招募2025年6月9日（星期一）公布：服務期6月13至30日，每次2小時可報多個時段；服務點為新業坊獻血車11:00–15:00、東方明珠泡泡屋11:00–19:00、人民公園獻血屋10:00–18:00，完成服務獲主題志願者服務證書。</p><h4>相關資訊</h4><p>後續記錄：<a href=\"/news/weibo-blood-donation-completion-20251030/\">「獻血補完計劃」限時重啟：人民公園獻血屋（2025年10月30日公布）</a>。</p><h4>2025-10-30｜「獻血補完計劃」限時重啟：人民公園獻血屋主題空間</h4><h4>概要</h4><p>「獻血補完計劃」（献血补完计划）2025年10月30日（星期四）公布限時重啟：2025年10月31日（星期五）至11月2日（星期日），上海人民公園獻血屋化身 EVA 主題空間。地點為黃浦區人民公園5號門、大光明電影院對面（首輪長圖地址：南京西路75號人民公園5號門口）。海報以《天鷹戰士：最後嘅衝擊》「獻血屋見」為題，帖文標籤包括 #EVA终定档# 同 #天鹰战士预售开启#。</p><h4>詳情</h4><p>聯名印章同感謝狀同步限時返場；獻血後額外獲贈「玩樂主義 EVA 系列盲盒」（海報作「玩乐主义EVA补完计划」系列盲盒，圖示 Q 版駕駛員同機體模型）。開放時間、預約方式同獻血資格本帖未列，未確認；首輪資格同預約規則見前期記錄。</p><h4>相關資訊</h4><p>前期記錄：<a href=\"/news/weibo-blood-donation-completion-first-run-20250608/\">「獻血補完計劃 SECOND IMPACT」2025年6月上海站（2025年6月8日公布）</a>。</p>",
+      "<h4>联动概要</h4><p>“献血补完计划”2025 年 10 月 30 日公布限时重启，10 月 31 日至 11 月 2 日人民公园献血屋化身 EVA 主题空间。</p><h4>内容与展开</h4><p>地点在黄浦区人民公园 5 号门大光明电影院对面，联名印章与感谢状限时返场，献血后额外赠玩乐主义 EVA 系列盲盒。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>中国信息</h4><p>2025 年 6 月首轮：EVA 与上海市血液中心 6 月 13 至 30 日举行「献血补完计划」，6 月 15 日新增虹桥艺术中心点位，初号机主题泡泡屋登场；参加无偿献血可获主题感谢状、鼠标垫、明信片、公益印章、电子勋章与限定纸袋，志愿者可获服务证书，活动 7 月 2 日圆满收官。微博：https://weibo.com/3173412402/Pvz9O8kQc</p><h4>2025-06-08｜「獻血補完計劃 SECOND IMPACT」2025年6月上海无償獻血联动</h4><h4>概要</h4><p>《新世紀福音戰士》与上海市血液中心（新創華 SCLA 授權）「獻血補完計劃 SECOND IMPACT」（献血补完计划）2025年6月8日（星期日）公布，2025年6月13日（星期五）至6月30日（星期一）在上海举行无償獻血公益联动；6月13日啟动帖稱当日冒雨亦有獻血者到场，6月15日（星期日）新增虹橋艺术中心点位，7月2日（星期三）公布圆滿收官（附影片）。指定獻血点（长图）：1. 新業坊初号机雕像下獻血车10:00–17:00，静安区万榮路与中環路交叉口；2. 上海市血液中心本部8:00–16:00，长寧区虹橋路1191号；3. 東方明珠泡泡屋10:00–20:00，浦東新区陸家嘴世紀大道1号東方明珠廣场内（1号门、8号门可入）；4. 人民公園獻血屋9:00–19:00，黄浦区南京西路75号人民公園5号门口；5. 神秘点位其后公布为虹橋艺术中心（地址时间未列，未確认）。初号机主题泡泡屋6月12日（星期四）公布搭建完成。</p><h4>详情</h4><p>參加方式：經「上海市血液中心」微信公众号提前预约（每賬号限提交一次，无法前往建議提前2小时取消釋放名额），或經「新世紀福音戰士 EVANGELION」公众号了解；天热建議预约減少等候。资格：年滿18歲、男性体重不低于50kg、女性不低于45kg、通过獻血前檢查、两次全血间隔不少于6个月；獻血前勿空腹、前两餐少油膩、不劇烈运动、不饮酒、保持睡眠。捐獻全血可加蓋限定印章、線上点亮电子勳章，并獲公益限定明信片、主题限定鼠标墊、主题无償獻血感谢狀及限定紙袋（6月11日紀念品图透）。</p><h4>详情</h4><p>志愿者招募2025年6月9日（星期一）公布：服務期6月13至30日，每次2小时可報多个时段；服務点为新業坊獻血车11:00–15:00、東方明珠泡泡屋11:00–19:00、人民公園獻血屋10:00–18:00，完成服務獲主题志愿者服務证书。</p><h4>相关信息</h4><p>后续记录：<a href=\"/news/weibo-blood-donation-completion-20251030/\">「獻血補完計劃」限时重啟：人民公園獻血屋（2025年10月30日公布）</a>。</p><h4>2025-10-30｜「獻血補完計劃」限时重啟：人民公園獻血屋主题空间</h4><h4>概要</h4><p>「獻血補完計劃」（献血补完计划）2025年10月30日（星期四）公布限时重啟：2025年10月31日（星期五）至11月2日（星期日），上海人民公園獻血屋化身 EVA 主题空间。地点为黄浦区人民公園5号门、大光明电影院对面（首輪长图地址：南京西路75号人民公園5号门口）。海報以《天鷹戰士：最后的衝击》「獻血屋见」为题，帖文标籤包括 #EVA终定档# 与 #天鹰战士预售开启#。</p><h4>详情</h4><p>联名印章与感谢狀同步限时返场；獻血后额外獲贈「玩乐主義 EVA 系列盲盒」（海報作「玩乐主义EVA补完计划」系列盲盒，图示 Q 版驾驶员与机体模型）。开放时间、预约方式与獻血资格本帖未列，未確认；首輪资格与预约規則见前期记录。</p><h4>相关信息</h4><p>前期记录：<a href=\"/news/weibo-blood-donation-completion-first-run-20250608/\">「獻血補完計劃 SECOND IMPACT」2025年6月上海站（2025年6月8日公布）</a>。</p>",
+      "<h4>Overview</h4><p>The Blood Donation Completion Project returned for a limited run announced 30 Oct 2025: People’s Park blood-donation house became an EVA themed space 31 Oct–2 Nov.</p><h4>Content</h4><p>Opposite Shanghai Grand Theatre at People’s Park Gate 5, Huangpu, with collab stamps and certificates returning, plus a Playism EVA blind box after donating.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>China update</h4><p>First run Jun 2025: EVA and Shanghai Blood Center held the Blood Donation Completion Project 13–30 Jun, adding Hongqiao Arts Center on 15 Jun with a Unit-01 bubble house; donors received certificates, mouse pads, postcards, stamps, e-medals and bags, volunteers a service certificate, closing 2 Jul. Weibo: https://weibo.com/3173412402/Pvz9O8kQc</p><h4>2025-06-08｜Blood Donation Completion Project SECOND IMPACT, Shanghai June 2025</h4><h4>Overview</h4><p>Evangelion and Shanghai Blood Center (SCLA licence) announced Blood Donation Completion Project SECOND IMPACT on Sunday 8 June 2025, running Friday 13 to Monday 30 June 2025 in Shanghai; the 13 June launch post noted donors arriving in rain, Hongqiao Art Center was added on Sunday 15 June, and completion was announced Wednesday 2 July with a video. Designated points: 1. bloodmobile under the Unit-01 statue at Xinyefang, 10:00-17:00, Wanrong Road/Central Ring Road, Jing'an; 2. Shanghai Blood Center HQ, 08:00-16:00, 1191 Hongqiao Road, Changning; 3. Oriental Pearl bubble house, 10:00-20:00, 1 Century Avenue, Pudong (Gates 1 and 8); 4. People's Park Blood Donation House, 09:00-19:00, 75 Nanjing West Road Gate 5, Huangpu; 5. the mystery point, later revealed as Hongqiao Art Center (address/hours unconfirmed). The Unit-01 themed bubble house was shown completed on Thursday 12 June.</p><h4>Details</h4><p>Booking via the Shanghai Blood Center WeChat account in advance (one submission per account; cancel two hours ahead if unable to attend) or via the Evangelion WeChat account. Eligibility: 18+, men at least 50kg, women at least 45kg, pass pre-donation checks, at least six months between whole-blood donations; eat beforehand, avoid greasy food, strenuous exercise and alcohol, sleep well. Whole-blood donors could stamp the limited seal, light the online medal, and received a charity postcard, themed mouse pad, certificate of thanks and limited paper bag (shown 11 June).</p><h4>Details</h4><p>Volunteers were recruited from Monday 9 June 2025 for 13-30 June, two hours per shift, multiple shifts allowed, at Xinyefang 11:00-15:00, Oriental Pearl 11:00-19:00 and People's Park 10:00-18:00, receiving a themed volunteer certificate.</p><h4>Related</h4><p>Later round: <a href=\"/news/weibo-blood-donation-completion-20251030/\">limited return at People's Park (announced 30 October 2025)</a>.</p><h4>2025-10-30｜Blood Donation Completion Project Returns: People's Park Blood Donation House</h4><h4>Overview</h4><p>The Blood Donation Completion Project announced a limited return on Thursday 30 October 2025: from Friday 31 October to Sunday 2 November 2025, Shanghai's People's Park Blood Donation House became an Evangelion themed space, opposite the Grand Cinema at Gate 5 of People's Park, Huangpu (address in the earlier round: 75 Nanjing West Road, Gate 5). The poster used the line from the film's Chinese title, with hashtags #EVA终定档# and #天鹰战士预售开启#.</p><h4>Details</h4><p>The collaboration stamp and certificate of thanks returned for the period; donors additionally received a Wanle Zhuyi Evangelion series blind box (poster shows chibi pilot and unit figures). Opening hours, booking method and eligibility were not stated in this post and are unconfirmed; see the earlier round for its rules.</p><h4>Related</h4><p>Earlier round: <a href=\"/news/weibo-blood-donation-completion-first-run-20250608/\">Blood Donation Completion Project SECOND IMPACT, Shanghai June 2025 (announced 8 June 2025)</a>.</p>",
+      "<h4>概要</h4><p>「献血補完計画」が2025年10月30日に期間限定復活と発表され、10月31日〜11月2日に人民公園献血屋がEVAテーマ空間になった。</p><h4>内容と展開</h4><p>黄浦区人民公園5号門の大光明映画館向かい。コラボ印章と感謝状が復活し、献血後に玩楽主義EVAブラインドボックス進呈。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>中国情報</h4><p>2025年6月第1弾：EVAと上海市血液中心が6月13〜30日に「献血補完計画」を開催。6月15日に虹橋芸術中心を追加、初号機バブルハウス登場。献血者に感謝状、マウスパッド、はがき、印章、電子勲章、紙袋、ボランティアに証明書。7月2日に終了。微博：https://weibo.com/3173412402/Pvz9O8kQc</p><h4>2025-06-08｜「献血補完計画 SECOND IMPACT」2025年6月上海無償献血コラボ</h4><h4>概要</h4><p>『エヴァンゲリオン』と上海市血液中心の「献血補完計画 SECOND IMPACT」が2025年6月8日（日）に発表、6月13日（金）〜30日（月）に上海で開催。6月15日（日）に虹橋芸術中心が追加され、7月2日（水）に終了が発表された。指定献血点：新業坊初号機像下献血車10:00〜17:00（静安区万栄路・中環路交差点）、上海市血液中心本部8:00〜16:00（長寧区虹橋路1191号）、東方明珠泡泡屋10:00〜20:00（浦東新区陸家嘴世紀大道1号）、人民公園献血屋9:00〜19:00（黄浦区南京西路75号5号門）、神秘点位は後に虹橋芸術中心と発表（住所・時間未確認）。</p><h4>詳細</h4><p>予約は「上海市血液中心」WeChat公式アカウントから（1アカウント1回、キャンセルは2時間前まで）。資格は18歳以上、男性50kg以上・女性45kg以上、献血前検査合格、全血間隔6か月以上。全血献血で限定印章、電子勲章、明信片、マウスパッド、感謝状、限定紙袋が得られた。</p><h4>詳細</h4><p>ボランティアは6月9日（月）から募集、6月13〜30日・1回2時間、修了者にテーマ証明書。</p><h4>関連情報</h4><p>後続記録：<a href=\"/news/weibo-blood-donation-completion-20251030/\">人民公園献血屋での限時再開（2025年10月30日発表）</a>。</p><h4>2025-10-30｜「献血補完計画」限時再開：人民公園献血屋テーマ空間</h4><h4>概要</h4><p>「献血補完計画」が2025年10月30日（木）に限時再開を発表。2025年10月31日（金）〜11月2日（日）、上海・人民公園献血屋（黄浦区人民公園5号門、大光明電影院向かい）がEVAテーマ空間となった。ポスターは『天鷹戦士：最後の衝撃』「献血屋見」の文言を使用。</p><h4>詳細</h4><p>コラボ印章と感謝状も限時復活し、献血後には「玩楽主義EVAシリーズ」ブラインドボックスが追加贈呈された。開場時間・予約方法・献血資格は本投稿に未掲載で未確認。</p><h4>関連情報</h4><p>前回記録：<a href=\"/news/weibo-blood-donation-completion-first-run-20250608/\">「献血補完計画 SECOND IMPACT」2025年6月上海（2025年6月8日発表）</a>。</p>",
+      "<h4>개요</h4><p>“헌혈 보완 계획”이 2025년 10월 30일 기간 한정 재개 발표돼 10월 31일~11월 2일 인민공원 헌혈의 집이 EVA 테마 공간이 됐다.</p><h4>내용과 전개</h4><p>황푸구 인민공원 5번 문 대광명 영화관 맞은편. 콜라보 도장과 감사장이 돌아오고 헌혈 후 완락주의 EVA 블라인드박스 증정.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>중국 정보</h4><p>2025년 6월 1차: EVA와 상하이 혈액센터가 6월 13~30일 「헌혈 보완 계획」 개최. 6월 15일 훙차오 예술센터 추가, 초호기 버블하우스 등장. 헌혈자에게 감사장, 마우스패드, 엽서, 도장, 전자훈장, 종이봉투, 봉사자에게 증서. 7월 2일 종료. 웨이보: https://weibo.com/3173412402/Pvz9O8kQc</p><h4>2025-06-08｜「헌혈 보완 계획 SECOND IMPACT」 2025년 6월 상하이 헌혈 협업</h4><h4>개요</h4><p>에반게리온과 상하이시 혈액센터의 헌혈 보완 계획 SECOND IMPACT가 2025년 6월 8일 발표, 6월 13-30일 상하이 개최. 지정 헌혈점 5곳, 6월 15일 훙차오예술센터 추가, 7월 2일 종료.</p><h4>상세</h4><p>위챗 예약, 18세 이상·남성 50kg·여성 45kg 이상·전혈 간격 6개월 이상. 도장, 전자 메달, 엽서, 마우스패드, 감사장, 종이봉투 증정.</p><h4>상세</h4><p>자원봉사자는 6월 13-30일 회당 2시간, 수료 시 증서.</p><h4>관련 정보</h4><p>후속: 2025년 10월 인민공원 한정 재개.</p><h4>2025-10-30｜「헌혈 보완 계획」 한정 재개: 인민공원 헌혈의 집 테마 공간</h4><h4>개요</h4><p>헌혈 보완 계획이 2025년 10월 30일 한정 재개를 발표, 10월 31일-11월 2일 상하이 인민공원 헌혈의 집이 EVA 테마 공간이 됐다.</p><h4>상세</h4><p>콜라보 도장과 감사장이 돌아오고, 헌혈 후 EVA 블라인드박스 추가 증정. 운영 시간·예약·자격은 미확인.</p><h4>관련 정보</h4><p>이전 기록: 2025년 6월 상하이 SECOND IMPACT.</p>",
+      "<h4>Resumen</h4><p>Proyecto de donación anunciado el 30 oct 2025: espacio EVA en People’s Park del 31 oct al 2 nov.</p><h4>Contenido</h4><p>Frente al Grand Theatre, puerta 5 de People’s Park, sellos y certificados, blind box tras donar.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>Actualización China</h4><p>Primera edición jun 2025: EVA y el Centro de Sangre de Shanghái, 13–30 jun, con Hongqiao Arts Center desde el 15 jun; recuerdos para donantes y certificado para voluntarios, cierre el 2 jul. Weibo: https://weibo.com/3173412402/Pvz9O8kQc</p><h4>2025-06-08｜Proyecto de donación de sangre SECOND IMPACT, Shanghái junio de 2025</h4><h4>Resumen</h4><p>SECOND IMPACT se anunció el 8 de junio de 2025 y se realizó del 13 al 30 de junio en Shanghái en cinco puntos; cierre el 2 de julio.</p><h4>Detalles</h4><p>Reserva por WeChat; 18 años o más, 50 kg hombres y 45 kg mujeres, seis meses entre donaciones. Sello, medalla digital, postal, alfombrilla, certificado y bolsa.</p><h4>Detalles</h4><p>Voluntarios del 13 al 30 de junio, turnos de dos horas, con certificado.</p><h4>Relacionado</h4><p>Regreso limitado en octubre de 2025.</p><h4>2025-10-30｜Regreso del proyecto de donación de sangre: casa de donación de People's Park</h4><h4>Resumen</h4><p>Regreso limitado anunciado el 30 de octubre de 2025: del 31 de octubre al 2 de noviembre, la casa de donación de People's Park en Shanghái fue espacio temático Evangelion.</p><h4>Detalles</h4><p>Volvieron el sello y el certificado; los donantes recibieron además una caja sorpresa Evangelion. Horarios y requisitos sin confirmar.</p><h4>Relacionado</h4><p>Edición anterior: Shanghái, junio de 2025.</p>",
+      "<h4>Aperçu</h4><p>Projet don du sang annoncé le 30 oct. 2025 : espace EVA à People’s Park du 31 oct. au 2 nov.</p><h4>Contenu</h4><p>Face au Grand Theatre, porte 5 de People’s Park, tampons et certificats, blind box après don.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>Infos Chine</h4><p>Première édition juin 2025 : EVA et le Centre du sang de Shanghai, 13–30 juin, Hongqiao Arts Center dès le 15 juin ; souvenirs pour donneurs, certificat pour bénévoles, clôture le 2 juil. Weibo : https://weibo.com/3173412402/Pvz9O8kQc</p><h4>2025-06-08｜Projet don du sang SECOND IMPACT, Shanghai juin 2025</h4><h4>Aperçu</h4><p>SECOND IMPACT annoncé le 8 juin 2025, du 13 au 30 juin à Shanghai sur cinq points ; clôture le 2 juillet.</p><h4>Détails</h4><p>Réservation WeChat ; 18 ans et plus, 50 kg hommes, 45 kg femmes, six mois entre dons. Tampon, médaille numérique, carte, tapis de souris, certificat et sac.</p><h4>Détails</h4><p>Bénévoles du 13 au 30 juin, créneaux de deux heures, certificat offert.</p><h4>Liens</h4><p>Retour limité en octobre 2025.</p><h4>2025-10-30｜Retour du projet don du sang : maison du don de People's Park</h4><h4>Aperçu</h4><p>Retour limité annoncé le 30 octobre 2025 : du 31 octobre au 2 novembre, la maison du don de People's Park à Shanghai est devenue un espace Evangelion.</p><h4>Détails</h4><p>Tampon et certificat de retour ; boîte surprise Evangelion offerte aux donneurs. Horaires et conditions non confirmés.</p><h4>Liens</h4><p>Édition précédente : Shanghai, juin 2025.</p>"
+    ],
+    "alt": [
+      "「獻血補完計劃 SECOND IMPACT」上海無償獻血聯動：2025 年 6 月首輪與 10 月限時重啟 — 相關圖片",
+      "「獻血補完計劃 SECOND IMPACT」上海無償獻血聯動：2025 年 6 月首輪同 10 月限時重啟 — 相關圖片",
+      "「献血补完计划 SECOND IMPACT」上海无偿献血联动：2025 年 6 月首轮与 10 月限时重启 — 相关图片",
+      "Blood Donation Completion Project SECOND IMPACT, Shanghai: June 2025 Run and October Return — related image",
+      "「献血補完計画 SECOND IMPACT」上海献血コラボ：2025年6月と10月の再開 — 関連画像",
+      "'헌혈 보완 계획 SECOND IMPACT' 상하이 헌혈 콜라보: 2025년 6월과 10월 재개 — 관련 이미지",
+      "Proyecto de donación de sangre SECOND IMPACT, Shanghái: junio y regreso en octubre de 2025 — imagen relacionada",
+      "Projet don du sang SECOND IMPACT, Shanghai : juin 2025 et retour en octobre — image associée"
+    ],
+    "gal1": [
+      "活動長圖：主視覺、5個指定獻血點、預約與獻血小貼士",
+      "活動長圖：主視覺、5個指定獻血點、預約與獻血小貼士",
+      "活动长图：主視覺、5个指定獻血点、预约与獻血小貼士",
+      "Event long image: key visual, five points, booking and tips",
+      "Event long image: key visual, five points, booking and tipsの画像",
+      "Event long image: key visual, five points, booking and tips 이미지",
+      "Imagen: Event long image: key visual, five points, booking and tips",
+      "Image : Event long image: key visual, five points, booking and tips"
+    ],
+    "gal2": [
+      "志願者招募長圖：服務點與時段",
+      "志願者招募長圖：服務點與時段",
+      "志愿者招募长图：服務点与时段",
+      "Volunteer recruitment long image: points and shifts",
+      "Volunteer recruitment long image: points and shiftsの画像",
+      "Volunteer recruitment long image: points and shifts 이미지",
+      "Imagen: Volunteer recruitment long image: points and shifts",
+      "Image : Volunteer recruitment long image: points and shifts"
+    ],
+    "gal3": [
+      "志願者服務證書",
+      "志願者服務證書",
+      "志愿者服務证书",
+      "Volunteer service certificate",
+      "Volunteer service certificateの画像",
+      "Volunteer service certificate 이미지",
+      "Imagen: Volunteer service certificate",
+      "Image : Volunteer service certificate"
+    ],
+    "gal4": [
+      "紀念品全覽：感謝狀、明信片、鼠標墊",
+      "紀念品全覽：感謝狀、明信片、鼠標墊",
+      "紀念品全覽：感谢狀、明信片、鼠标墊",
+      "Souvenirs overview: certificate, postcard, mouse pad",
+      "Souvenirs overview: certificate, postcard, mouse padの画像",
+      "Souvenirs overview: certificate, postcard, mouse pad 이미지",
+      "Imagen: Souvenirs overview: certificate, postcard, mouse pad",
+      "Image : Souvenirs overview: certificate, postcard, mouse pad"
+    ],
+    "gal5": [
+      "主題感謝狀",
+      "主題感謝狀",
+      "主题感谢狀",
+      "Themed certificate of thanks",
+      "Themed certificate of thanksの画像",
+      "Themed certificate of thanks 이미지",
+      "Imagen: Themed certificate of thanks",
+      "Image : Themed certificate of thanks"
+    ],
+    "gal6": [
+      "主題限定鼠標墊",
+      "主題限定鼠標墊",
+      "主题限定鼠标墊",
+      "Themed limited mouse pad",
+      "Themed limited mouse padの画像",
+      "Themed limited mouse pad 이미지",
+      "Imagen: Themed limited mouse pad",
+      "Image : Themed limited mouse pad"
+    ],
+    "gal7": [
+      "公益限定明信片",
+      "公益限定明信片",
+      "公益限定明信片",
+      "Charity limited postcard",
+      "Charity limited postcardの画像",
+      "Charity limited postcard 이미지",
+      "Imagen: Charity limited postcard",
+      "Image : Charity limited postcard"
+    ],
+    "gal8": [
+      "無償獻血證與印章頁",
+      "無償獻血證與印章頁",
+      "无償獻血证与印章页",
+      "Blood donation certificate and stamp page",
+      "Blood donation certificate and stamp pageの画像",
+      "Blood donation certificate and stamp page 이미지",
+      "Imagen: Blood donation certificate and stamp page",
+      "Image : Blood donation certificate and stamp page"
+    ],
+    "gal9": [
+      "限定紙袋",
+      "限定紙袋",
+      "限定紙袋",
+      "Limited paper bag",
+      "Limited paper bagの画像",
+      "Limited paper bag 이미지",
+      "Imagen: Limited paper bag",
+      "Image : Limited paper bag"
+    ],
+    "gal10": [
+      "電子勳章圖示",
+      "電子勳章圖示",
+      "电子勳章图示",
+      "Online medal graphic",
+      "Online medal graphicの画像",
+      "Online medal graphic 이미지",
+      "Imagen: Online medal graphic",
+      "Image : Online medal graphic"
+    ],
+    "gal11": [
+      "活動現場照片 1（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 1（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 1（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 1: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 1: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 1: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 1: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 1: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal12": [
+      "活動現場照片 2（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 2（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 2（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 2: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 2: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 2: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 2: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 2: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal13": [
+      "活動現場照片 3（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 3（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 3（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 3: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 3: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 3: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 3: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 3: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal14": [
+      "活動現場照片 4（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 4（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 4（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 4: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 4: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 4: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 4: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 4: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal15": [
+      "活動現場照片 5（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 5（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 5（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 5: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 5: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 5: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 5: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 5: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal16": [
+      "活動現場照片 6（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 6（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 6（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 6: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 6: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 6: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 6: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 6: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal17": [
+      "活動現場照片 7（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 7（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 7（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 7: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 7: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 7: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 7: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 7: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal18": [
+      "活動現場照片 8（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 8（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 8（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 8: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 8: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 8: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 8: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 8: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal19": [
+      "活動現場照片 9（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 9（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 9（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 9: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 9: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 9: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 9: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 9: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal20": [
+      "活動現場照片 10（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 10（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 10（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 10: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 10: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 10: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 10: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 10: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal21": [
+      "活動現場照片 11（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 11（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 11（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 11: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 11: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 11: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 11: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 11: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal22": [
+      "活動現場照片 12（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 12（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 12（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 12: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 12: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 12: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 12: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 12: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal23": [
+      "活動現場照片 13（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 13（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 13（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 13: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 13: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 13: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 13: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 13: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal24": [
+      "活動現場照片 14（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 14（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 14（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 14: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 14: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 14: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 14: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 14: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal25": [
+      "活動現場照片 15（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 15（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 15（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 15: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 15: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 15: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 15: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 15: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal26": [
+      "活動現場照片 16（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 16（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 16（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 16: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 16: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 16: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 16: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 16: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal27": [
+      "活動現場照片 17（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 17（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 17（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 17: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 17: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 17: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 17: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 17: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal28": [
+      "活動現場照片 18（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 18（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 18（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 18: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 18: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 18: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 18: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 18: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal29": [
+      "活動現場照片 19（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 19（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 19（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 19: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 19: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 19: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 19: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 19: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal30": [
+      "活動現場照片 20（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 20（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 20（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 20: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 20: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 20: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 20: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 20: bubble house, bloodmobile, donors and souvenirs"
+    ],
+    "gal31": [
+      "活動現場照片 21（泡泡屋、獻血車、獻血者與紀念品）",
+      "活動現場照片 21（泡泡屋、獻血車、獻血者與紀念品）",
+      "活动现场照片 21（泡泡屋、獻血车、獻血者与紀念品）",
+      "Event photo 21: bubble house, bloodmobile, donors and souvenirs",
+      "Event photo 21: bubble house, bloodmobile, donors and souvenirsの画像",
+      "Event photo 21: bubble house, bloodmobile, donors and souvenirs 이미지",
+      "Imagen: Event photo 21: bubble house, bloodmobile, donors and souvenirs",
+      "Image : Event photo 21: bubble house, bloodmobile, donors and souvenirs"
+    ]
+  },
+  "publishedAt": "2025-06-08",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "related": [
+    "news:weibo-blood-donation-completion-first-run-20250608",
+    "news:weibo-blood-donation-completion-20251030"
   ],
-  "alt": [
-   "「獻血補完計劃」限時重啟：人民公園獻血屋主題空間 — 相關圖片",
-   "「獻血補完計劃」限時重啟：人民公園獻血屋主題空間 — 相關圖片",
-   "“献血补完计划”限时重启：人民公园献血屋主题空间 — 相關圖片",
-   "Blood Donation Completion Project at People’s Park — 相關圖片",
-   "「献血補完計画」人民公園献血屋テーマ空間 — 相關圖片",
-   "“헌혈 보완 계획” 인민공원 헌혈의 집 테마 공간 — 相關圖片",
-   "Proyecto de donación de sangre en People’s Park — 相關圖片",
-   "Projet don du sang à People’s Park — 相關圖片"
-  ]
- },
- "publishedAt": "2025-06-08",
- "publishedStatus": "confirmed",
- "eventPeriod": null
+  "coverage": {
+    "sourceImages": 32,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-19"
 }
