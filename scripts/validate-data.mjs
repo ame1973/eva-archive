@@ -249,5 +249,47 @@ for (const [section, map] of Object.entries(slugs)) {
     seen.set(slug, id);
   }
 }
+/* Short-link registry (share QR codes): every detail record must
+   have exactly one permanent 6-char code, codes must be unique,
+   and each code must match the deterministic hash of
+   "section:id" (lib/shortlinks.ts) unless it is a recorded
+   collision exception. A missing entry means the record's QR
+   would have no redirect stub — run generate-shortlinks. */
+{
+  const registry = read(path.join(root,'data','shortlinks.json'));
+  const codes = registry.codes ?? {};
+  const exceptions = registry.exceptions ?? {};
+  const byKey = new Map();
+  for (const [code, key] of Object.entries(codes)) {
+    if (!/^[0-9a-z]{6}$/.test(code)) errors.push(`shortlinks: bad code ${code}`);
+    if (byKey.has(key)) errors.push(`shortlinks: duplicate entry for ${key}`);
+    byKey.set(key, code);
+  }
+  const cyrb53 = (str) => {
+    let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+    for (let i = 0; i < str.length; i++) {
+      const ch = str.charCodeAt(i);
+      h1 = Math.imul(h1 ^ ch, 2654435761);
+      h2 = Math.imul(h2 ^ ch, 1597334677);
+    }
+    h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+    h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+    return 4294967296 * (2097151 & h2) + (h1 >>> 0);
+  };
+  for (const [section, map] of Object.entries(slugs)) {
+    for (const id of Object.keys(map)) {
+      const key = `${section}:${id}`;
+      const code = byKey.get(key);
+      if (!code) { errors.push(`shortlinks: missing code for ${key} (run node scripts/generate-shortlinks.mjs)`); continue; }
+      const expected = exceptions[key]
+        ?? (cyrb53(key) % 36 ** 6).toString(36).padStart(6, '0');
+      if (code !== expected)
+        errors.push(`shortlinks: ${key} code ${code} != expected ${expected}`);
+    }
+  }
+  const clientExceptions = read(path.join(root,'lib','shortlink-exceptions.json'));
+  if (JSON.stringify(clientExceptions) !== JSON.stringify(exceptions))
+    errors.push('shortlinks: lib/shortlink-exceptions.json out of sync with registry (run node scripts/generate-shortlinks.mjs)');
+}
 if (errors.length) { console.error(errors.slice(0,50).join('\n')); console.error(`validate-data: ${errors.length} errors`); process.exit(1); }
 console.log('validate-data: OK');

@@ -4,6 +4,9 @@
  *
  *   - old code-id detail URLs (/news/eva-12345/) -> slug URLs
  *   - moved collaboration URLs (/impact/<id|slug>/) -> /collab/<slug>/
+ *   - share-QR short links (/s/<code>?l=<lang>) -> detail URLs
+ *     (one stub per record, language chosen by script at runtime
+ *     instead of eight per-language stubs)
  *
  * in every language. These used to be Next routes, which meant
  * ~35k extra statically generated pages (half the build), each
@@ -75,4 +78,45 @@ for (const [id, slug] of Object.entries(slugs.collab ?? {})) {
   }
 }
 
-console.log(`redirect stubs: ${written} written, ${skipped} skipped (existing)`);
+/* Short links: code -> "section:id" from the permanent registry
+   (data/shortlinks.json, maintained by generate-shortlinks.mjs).
+   The stub script maps ?l= (t/y/s/e/j/k/es/fr) to the language
+   prefix, falling back to the reader's stored language, then
+   English; the meta refresh is the no-JS fallback to English.
+   A registry entry whose record no longer exists keeps its code
+   reserved but gets no stub (its QR lands on the 404 dossier). */
+const shortlinks = JSON.parse(
+  fs.readFileSync(path.join(root, 'data', 'shortlinks.json'), 'utf8'),
+);
+let shortWritten = 0;
+for (const [code, key] of Object.entries(shortlinks.codes ?? {})) {
+  const sep = key.indexOf(':');
+  const section = key.slice(0, sep);
+  const id = key.slice(sep + 1);
+  const slug = slugs[section]?.[id];
+  if (typeof slug !== 'string') continue;
+  const targetPath = `/${section}/${slug}/`;
+  const dir = path.join(outDir, 's', code);
+  const file = path.join(dir, 'index.html');
+  if (fs.existsSync(file)) { skipped += 1; continue; }
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(file,
+    '<!DOCTYPE html><html><head><title>EVA Archive</title>' +
+    '<meta name=robots content="noindex,follow">' +
+    `<link rel=canonical href="https://eva.huanxiang.io${targetPath}">` +
+    '<script>(function(){var m={t:"zh-Hant",y:"yue",s:"zh-Hans",e:"",j:"ja",k:"ko",es:"es",fr:"fr"};' +
+    'var l=new URLSearchParams(location.search).get("l");var p;' +
+    /* An explicit ?l= wins and is remembered — otherwise the
+       landing page's preference init would bounce ?l=e (English,
+       unprefixed) back to the stored language. */
+    'if(l!==null&&Object.prototype.hasOwnProperty.call(m,l)){p=m[l];' +
+    'try{localStorage.setItem("eva-lang",p||"en")}catch(e){}}' +
+    'else{var v=null;try{v=localStorage.getItem("eva-lang")}catch(e){}' +
+    'p=v&&v!=="en"&&Object.values(m).includes(v)?v:""}' +
+    `location.replace((p?"/"+p:"")+"${targetPath}")})()</script>` +
+    `<meta http-equiv=refresh content="0;url=${targetPath}">` +
+    `</head><body><a href="${targetPath}">EVA Archive</a></body></html>\n`);
+  shortWritten += 1;
+}
+
+console.log(`redirect stubs: ${written} written, ${skipped} skipped (existing), ${shortWritten} short links`);
