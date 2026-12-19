@@ -570,7 +570,10 @@ function renderLightbox(): void {
   const img = lightbox ? lightbox.list[lightbox.idx] : null;
   const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
   if (lbImg && img) {
-    lbImg.src = img.currentSrc || img.getAttribute('src') || '';
+    /* data-full carries the 1600px derivative: currentSrc is
+       whatever small candidate the slot picked via srcset. */
+    lbImg.src =
+      img.dataset.full || img.currentSrc || img.getAttribute('src') || '';
     lbImg.alt = img.getAttribute('alt') ?? '';
   }
   const count = document.getElementById('lbCount');
@@ -592,7 +595,7 @@ function renderLightbox(): void {
         lightbox!.list[(i + lightbox!.list.length) % lightbox!.list.length];
       if (n) {
         const pre = new Image();
-        pre.src = n.getAttribute('src') ?? '';
+        pre.src = n.dataset.full || n.getAttribute('src') || '';
       }
     });
   }

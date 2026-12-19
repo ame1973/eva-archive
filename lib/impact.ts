@@ -10,6 +10,7 @@
  */
 import impactMeta from '../data/impact-meta.json';
 import { dateLineHtml, type DateMeta } from './dates';
+import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';
 
 export type ImpactDateMeta = Required<DateMeta> & {
   /** Cross-links to related records ("section:id" or same-section id). */
@@ -46,7 +47,8 @@ export function injectImpactDates(html: string): string {
     )
     .replace(
       /<div class="imgstrip"><figure><img src="([^"]+)"/g,
-      '<div class="imgstrip"><figure style="--img:url(\'$1\')"><img src="$1"',
+      (_m, src: string) =>
+        `<div class="imgstrip"><figure style="--img:url('${thumbUrl(src)}')"><img ${responsiveAttrs(src, IMG_SIZES.cardSingle)}`,
     );
 }
 

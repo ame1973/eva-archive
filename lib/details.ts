@@ -35,6 +35,7 @@ import impactDict from '../data/i18n/impact.json';
 import { slugFor } from './slugs';
 import { publishedAtOf, type EventPeriod } from './dates';
 import { uncroppedCardImages } from './card-images';
+import { thumbUrl } from './cdn-image';
 
 export type DetailSection =
   | 'news'
@@ -587,7 +588,7 @@ export function sidePoolItems(
 function sideItemHtml(d: DetailItem, lang: Lang, hidden: boolean): string {
   const { title, meta, img } = sideItemData(d, lang);
   const thumb = img
-    ? `<img class="sidethumbimg" src="${escAttr(img)}" alt="" loading="lazy" decoding="async">`
+    ? `<img class="sidethumbimg" src="${escAttr(thumbUrl(img))}" alt="" loading="lazy" decoding="async">`
     : `<span class="sidethumbimg sidethumbempty" aria-hidden="true">EVA</span>`;
   return (
     `<a class="sideitem" href="${d.path}"${hidden ? ' hidden' : ''}>` +

@@ -31,6 +31,7 @@ const SHARE_TARGET_SELECTOR =
   '.newscard, #codexgrid .cx, .detailcard .cx, .impactcard, ' +
   '#scenegrid .scene, .detailcard .scene, #view-people .subpanel';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from './spoil-keys';
+import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';
 
 type BookmarkKind = 'people' | 'scenes' | 'episodes' | 'news' | 'collab';
 
@@ -351,7 +352,7 @@ function sideItemClientHtml(item: SidePoolItem): string {
   return (
     '<a class="sideitem" href="' + escAttr(item.href) + '">' +
     (item.img
-      ? '<img class="sidethumbimg" src="' + escAttr(item.img) +
+      ? '<img class="sidethumbimg" src="' + escAttr(thumbUrl(item.img)) +
         '" alt="" loading="lazy" decoding="async">'
       : '<span class="sidethumbimg sidethumbempty" aria-hidden="true">EVA</span>') +
     '<span class="sidetext"><span class="sidetitle">' +
@@ -543,8 +544,9 @@ function renderRandom(idx: number): void {
   const li = langIndex(eva.lang);
   randomSys.textContent = t('ui.randomTitle') + ' ' + (idx + 1) + ' / ' + SCENES.length;
   randomBody.innerHTML =
-    '<img loading="lazy" decoding="async" src="' + esc(card.img ?? '') +
-    '" alt="' + esc(card.alt[li] ?? '') + '">' +
+    '<img loading="lazy" decoding="async" ' +
+    responsiveAttrs(card.img ?? '', IMG_SIZES.cardSingle) +
+    ' alt="' + esc(card.alt[li] ?? '') + '">' +
     '<div><p class="src">' + esc(card.src[li]) + '</p>' +
     '<blockquote>' + esc(card.quote[li]) + '</blockquote>' +
     '<p class="zh">' + esc(card.zh[li]) + '</p>' +
@@ -660,7 +662,7 @@ interface CollabShardItem {
   /* At most the first two images (list cards never show more);
      imageTotal is the record's full image count for the "+N"
      badge. The rest live on the detail page. */
-  images: { src: string; strip: number; alt: string }[];
+  images: { src: string; strip: number; alt: string; size: [number, number] | null }[];
   imageTotal: number;
 }
 
@@ -723,9 +725,9 @@ function decodeCollabItem(tuple: unknown[]): CollabShardItem {
     title: tuple[10] as string,
     org: tuple[11] as string,
     short: tuple[12] as string,
-    images: (tuple[13] as [string, number, string][]).map(
-      ([src, strip, alt]) => ({ src, strip, alt }),
-    ),
+    images: (
+      tuple[13] as [string, number, string, [number, number] | null][]
+    ).map(([src, strip, alt, size]) => ({ src, strip, alt, size: size ?? null })),
     imageTotal:
       (tuple[14] as number) ??
       (tuple[13] as [string, number, string][]).length,
@@ -1094,7 +1096,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
       ? ` width="${item.imageSize[0]}" height="${item.imageSize[1]}"`
       : '';
     parts.push(
-      `<figure class="cardimg" style="--img:url('${escAttr(item.image)}')"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img src="${escAttr(item.image)}"${dimAttrs} alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></a></figure>`,
+      `<figure class="cardimg" style="--img:url('${escAttr(thumbUrl(item.image))}')"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img ${responsiveAttrs(item.image, IMG_SIZES.newsCard)}${dimAttrs} alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   } else {
     /* No source image: brand OG card in the current language as
@@ -1380,7 +1382,7 @@ function collabCardClientHtml(item: CollabShardItem): string {
       shown
         .map(
           (im, i) =>
-            `<figure style="--img:url('${escAttr(im.src)}')"><img src="${escAttr(im.src)}" alt="${escAttr(im.alt)}" loading="lazy" decoding="async">${
+            `<figure style="--img:url('${escAttr(thumbUrl(im.src))}')"><img ${responsiveAttrs(im.src, shown.length > 1 ? IMG_SIZES.collabTwo : IMG_SIZES.cardSingle)}${im.size ? ` width="${im.size[0]}" height="${im.size[1]}"` : ''} alt="${escAttr(im.alt)}" loading="lazy" decoding="async">${
               i === 1 && more > 0
                 ? `<span class="imgmore" aria-hidden="true">+${more}</span>`
                 : ''
@@ -2266,7 +2268,7 @@ function initBookmarks(disposers: (() => void)[]): void {
           card.className = 'bmitem';
           if (d.img) {
             const im = document.createElement('img');
-            im.src = d.img;
+            im.src = thumbUrl(d.img);
             im.alt = d.alt ?? title;
             im.loading = 'lazy';
             im.decoding = 'async';

@@ -11,6 +11,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { LocalizedText } from './i18n';
 import { dateLineHtml, type EventPeriod, type PublishedStatus, type SourceRef } from './dates';
+import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';
+import { imageSize } from './image-size';
 /**
  * Collaboration records, one JSON file per item:
  * data/collab/<id>.json — the same data-source pattern as latest
@@ -146,19 +148,23 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
      lib/page-runtime.ts. */
   const fig = (
     im: CollabRecord['images'][number],
+    sizes: string,
     cls = '',
     badge = '',
-  ): string =>
-    `<figure${cls ? ` class="${cls}"` : ''} style="--img:url('${esc(im.src)}')"><img src="${im.src}" alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
+  ): string => {
+    const dim = imageSize(im.src);
+    const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
+    return `<figure${cls ? ` class="${cls}"` : ''} style="--img:url('${esc(thumbUrl(im.src))}')"><img ${responsiveAttrs(im.src, sizes)}${dimAttrs} alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
+  };
   let imgHtml = '';
   if (full) {
     if (r.images.length) {
       imgHtml =
-        fig(r.images[0], 'detailfirst') +
+        fig(r.images[0], IMG_SIZES.detailHero, 'detailfirst') +
         (r.images.length > 1
           ? `<div class="detailimgs">${r.images
               .slice(1)
-              .map((im) => fig(im))
+              .map((im) => fig(im, IMG_SIZES.detailGrid))
               .join('')}</div>`
           : '');
     }
@@ -171,6 +177,7 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
         .map((im, i) =>
           fig(
             im,
+            shown.length > 1 ? IMG_SIZES.collabTwo : IMG_SIZES.cardSingle,
             '',
             i === 1 && more > 0
               ? `<span class="imgmore" aria-hidden="true">+${more}</span>`
