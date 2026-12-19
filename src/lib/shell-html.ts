@@ -19,6 +19,7 @@ import {
   GROUP_LABEL,
   GROUP_OF,
   GROUP_ORDER,
+  viewPath,
 } from '../../lib/navigation';
 import { LATEST_NEWS_DATE } from '../../lib/news';
 import { FOOTER_NAV, GROUP_ICONS } from './shell';
@@ -72,27 +73,27 @@ export function shellTopHtml(lang: Lang, view: string): string {
   const crumb =
     view === 'home'
       ? ''
-      : `<button type="button" data-goto="home">${t('sub.home')}</button>` +
+      : `<a href="${viewPath('home', lang)}" data-goto="home">${t('sub.home')}</a>` +
         `<span class="sep" aria-hidden="true">›</span>` +
-        `<button type="button" data-goto="${GROUPS[group][0][0]}">${t(GROUP_LABEL[group])}</button>` +
+        `<a href="${viewPath(GROUPS[group][0][0], lang)}" data-goto="${GROUPS[group][0][0]}">${t(GROUP_LABEL[group])}</a>` +
         `<span class="sep" aria-hidden="true">›</span>` +
         `<span class="cur" aria-current="page">${curItem ? t(curItem[1]) : ''}</span>`;
   return (
     `<a class="skiplink" href="#main">${t('ui.skipToContent')}</a>` +
     `<nav class="mainnav" aria-label="${t('ui.mainNav')}">` +
-    `<button class="brand" data-goto="home" aria-label="${t('ui.brandHome')}">` +
-    `<img class="brandlogo" src="/assets/images/logo-96.png" alt="EVA ARCHIVE" width="96" height="96"></button>` +
+    `<a class="brand" href="${viewPath('home', lang)}" data-goto="home" aria-label="${t('ui.brandHome')}">` +
+    `<img class="brandlogo" src="/assets/images/logo-96.png" alt="EVA ARCHIVE" width="96" height="96"></a>` +
     `<div class="row" role="group" aria-label="${t('ui.mainCats')}">` +
     GROUP_ORDER.map(
       (g) =>
-        `<button data-group="${g}"${group === g ? ' aria-current="true"' : ''}>` +
+        `<a href="${viewPath(GROUPS[g][0][0], lang)}" data-group="${g}"${group === g ? ' aria-current="true"' : ''}>` +
         GROUP_ICONS[g] +
-        `<span>${t(GROUP_LABEL[g])}</span></button>`,
+        `<span>${t(GROUP_LABEL[g])}</span></a>`,
     ).join('') +
     `</div></nav>` +
     `<div class="toolbar"><div class="in">` +
-    `<button class="brandlogo-btn" data-goto="home" aria-label="${t('ui.brandHome')}">` +
-    `<img src="/assets/images/logo-96.png" alt="EVA ARCHIVE" width="96" height="96"></button>` +
+    `<a class="brandlogo-btn" href="${viewPath('home', lang)}" data-goto="home" aria-label="${t('ui.brandHome')}">` +
+    `<img src="/assets/images/logo-96.png" alt="EVA ARCHIVE" width="96" height="96"></a>` +
     `<span class="nervlabel" aria-hidden="true">NERV</span>` +
     `<label class="searchbox">` +
     `<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>` +
@@ -111,9 +112,9 @@ export function shellTopHtml(lang: Lang, view: string): string {
     `<button data-fontsize="medium" aria-pressed="true" aria-label="${t('ui.fontMediumLabel')}"><span>${t('ui.fontMedium')}</span></button>` +
     `<button data-fontsize="large" aria-pressed="false" aria-label="${t('ui.fontLargeLabel')}"><span>${t('ui.fontLarge')}</span></button>` +
     `</div>` +
-    `<button class="bmtoolbar" id="bmToolbar" data-goto="bookmarks" aria-label="${t('bm.title')}">` +
+    `<a class="bmtoolbar" id="bmToolbar" href="${viewPath('bookmarks', lang)}" data-goto="bookmarks" aria-label="${t('bm.title')}">` +
     `<span class="star" aria-hidden="true">★</span><span class="bmlabel">${t('bm.toolbar')}</span>` +
-    `<span class="bmbadge" id="bmBadge" hidden>0</span></button>` +
+    `<span class="bmbadge" id="bmBadge" hidden>0</span></a>` +
     `<button class="rpbtn" id="rpToolbar" aria-label="${t('rp.openLabel')}">` +
     `<span class="flag" aria-hidden="true">⚑</span><span>${t('rp.toolbar')}</span></button>` +
     `</div>` +
@@ -125,7 +126,7 @@ export function shellTopHtml(lang: Lang, view: string): string {
     subItems
       .map(
         ([target, labelKey]) =>
-          `<button data-goto="${target}"${target === view ? ' aria-current="page"' : ''}>${t(labelKey)}</button>`,
+          `<a href="${viewPath(target, lang)}" data-goto="${target}"${target === view ? ' aria-current="page"' : ''}>${t(labelKey)}</a>`,
       )
       .join('') +
     `</div></div></div>`
@@ -153,7 +154,7 @@ export function shellFootHtml(lang: Lang, buildTime: string): string {
     `<nav class="footnav" aria-label="${t('ui.footerNav')}">` +
     FOOTER_NAV.map(
       ([target, labelKey]) =>
-        `<button data-goto="${target}"><span>${t(labelKey)}</span></button>`,
+        `<a href="${viewPath(target, lang)}" data-goto="${target}"><span>${t(labelKey)}</span></a>`,
     ).join('') +
     `<a class="footrss" href="${lang === 'en' ? '/feed.xml' : `/${lang}/feed.xml`}" aria-label="${t('ui.rssFeed')}" title="${t('ui.rssFeed')}">` +
     `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">` +

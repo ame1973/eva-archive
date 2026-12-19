@@ -2627,9 +2627,20 @@ export function initPageRuntime(
     });
   });
 
-  /* Cross-view goto buttons inside page content */
-  document.querySelectorAll('.view [data-goto]').forEach((el) => {
-    el.addEventListener('click', () => {
+  /* Cross-view goto links inside page content (real anchors;
+     plain left clicks keep navigate() semantics, modified
+     clicks open the href natively). */
+  document.querySelectorAll('.view a[data-goto]').forEach((el) => {
+    el.addEventListener('click', (e) => {
+      if (
+        (e as MouseEvent).button !== 0 ||
+        (e as MouseEvent).metaKey ||
+        (e as MouseEvent).ctrlKey ||
+        (e as MouseEvent).shiftKey ||
+        (e as MouseEvent).altKey
+      )
+        return;
+      e.preventDefault();
       const cxgo = el.getAttribute('data-cxgo');
       if (cxgo) {
         try {

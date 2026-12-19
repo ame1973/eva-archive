@@ -33,8 +33,9 @@ for (const [code, key] of Object.entries(shortlinks.codes ?? {})) {
   const sep = key.indexOf(':');
   const section = key.slice(0, sep);
   const id = key.slice(sep + 1);
-  const slug = slugs[section]?.[id];
-  if (typeof slug !== 'string') continue;
+  /* Records without a slug entry live at their raw-id URL
+     (lib/slugs.ts slugFor fallback); their stub targets it. */
+  const slug = slugs[section]?.[id] ?? id;
   const targetPath = `/${section}/${slug}/`;
   const dir = path.join(outDir, 's', code);
   const file = path.join(dir, 'index.html');

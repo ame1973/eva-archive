@@ -120,6 +120,31 @@ function linkifyTitles(view: string, html: string): string {
   }
 }
 
+/** Cross-view goto controls in content partials are real links:
+ *  crawlers, no-JS readers and middle-click follow the href; the
+ *  runtime intercepts plain left clicks for navigate() semantics
+ *  (data-sub panel, data-cxgo filter). */
+function linkifyGoto(html: string): string {
+  return html.replace(
+    /<button\b([^>]*\bdata-goto="([a-z]+)"[^>]*)>([\s\S]*?)<\/button>/g,
+    (_whole, attrs: string, view: string, inner: string) => {
+      const sub = attrs.match(/\bdata-sub="([^"]+)"/)?.[1];
+      const href =
+        (view === 'home' ? '/' : `/${view}/`) +
+        (sub ? `#${view}/${sub}` : '');
+      return `<a${attrs} href="${href}">${inner}</a>`;
+    },
+  );
+}
+
+/** Exactly one H1 per page: the view's first heading (an h2 in
+ *  the partials) is the page title. CSS renders h1.pageh1 exactly
+ *  like the h2 it replaces. Home already carries its hero h1. */
+function promotePageHeading(view: string, html: string): string {
+  if (view === 'home') return html;
+  return html.replace(/<h2>([\s\S]*?)<\/h2>/, '<h1 class="pageh1">$1</h1>');
+}
+
 const PAGES: Record<string, (variant?: number) => PageContent> = {
   home: () => ({
     html: linkifyTitles(
@@ -176,7 +201,11 @@ export function getPage(
   const baseKey = variant == null ? view : `${view}:${variant}`;
   let base = baseCache.get(baseKey);
   if (!base) {
-    base = { html: uncroppedCardImages(make(variant).html) };
+    base = {
+      html: uncroppedCardImages(
+        promotePageHeading(view, linkifyGoto(make(variant).html)),
+      ),
+    };
     baseCache.set(baseKey, base);
   }
   const cacheKey = `${lang}:${baseKey}`;

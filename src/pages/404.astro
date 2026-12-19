@@ -313,15 +313,15 @@ const recommendations = Object.fromEntries(
         var grid = document.getElementById('nf-rec-grid');
         if (grid) grid.innerHTML = recommendations[lang] || recommendations.en;
         /* Breadcrumb: home shell ships none; show Home › 404. The
-           button is wired by the client runtime like other shell
-           buttons. */
+           link is wired by the client runtime like other shell
+           navigation links. */
         var crumb = document.getElementById('crumb');
         if (crumb && !crumb.children.length) {
           crumb.innerHTML =
-            '<button type="button" data-goto="home"></button>' +
+            '<a data-goto="home" href="' + prefix + '/"></a>' +
             '<span class="sep" aria-hidden="true">›</span>' +
             '<span class="cur" aria-current="page">404</span>';
-          crumb.querySelector('button').textContent = s[15];
+          crumb.querySelector('a').textContent = s[15];
         }
         /* Dossier search hands the query to the shell search, which
            owns the sharded index and results panel. */

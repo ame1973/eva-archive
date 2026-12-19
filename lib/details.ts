@@ -731,6 +731,22 @@ function relatedLinksHtml(item: DetailItem, lang: Lang): string {
   );
 }
 
+/** The detail card's main title is the page H1 (CSS renders
+ *  h1.detailh1 exactly like the h3 / scene source line it
+ *  replaces, so nothing moves visually). */
+function promoteDetailTitle(item: DetailItem): string {
+  if (item.section === 'scenes') {
+    return item.html.replace(
+      /<p class="src">([\s\S]*?)<\/p>/,
+      '<h1 class="src detailh1">$1</h1>',
+    );
+  }
+  return item.html.replace(
+    /<h3>([\s\S]*?)<\/h3>/,
+    '<h1 class="detailh1">$1</h1>',
+  );
+}
+
 export function detailPageHtml(
   item: DetailItem,
   lang: Lang = DEFAULT_LANG,
@@ -752,7 +768,7 @@ export function detailPageHtml(
       `data-detail-titles="${titles}" data-detail-descs="${descs}" data-detail-image="${img}">` +
       `<div class="wrap">` +
       `<p class="detailback"><a class="offbtn" href="/${item.section}/">← ${siteName(lang)}</a></p>` +
-      `<div class="detailgrid"><div class="detailcard">${uncroppedCardImages(item.html)}${relatedLinksHtml(item, lang)}</div>` +
+      `<div class="detailgrid"><div class="detailcard">${uncroppedCardImages(promoteDetailTitle(item))}${relatedLinksHtml(item, lang)}</div>` +
       /* Slim (Astro) pages carry an empty placeholder the runtime
          fills from the /data/side pools; rendering the full picks
          only to strip them again cost a latest-news scan and a
