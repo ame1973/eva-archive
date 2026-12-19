@@ -12,6 +12,7 @@ import { encode as encodeQr } from 'uqr';
 import { eva} from './eva';
 import { langIndex} from './i18n';
 import { localizedPath} from './locale';
+import { shortUrl } from './shortlinks';
 
 const SITE_URL = 'https://eva.huanxiang.io';
 const SITE_HOST = 'eva.huanxiang.io';
@@ -64,6 +65,9 @@ title: string;
 excerpt: string;
 image: string | null;
 url: string;
+/** Short link encoded in the QR code (detail records only);
+ *  the share copy keeps the full detail URL. */
+short?: string;
 /** Dialogue/quote shown prominently (famous scenes). */
 quote?: string;
 }
@@ -92,6 +96,27 @@ function detailPath(card: Element, section: string): string {
   return `/${section}/`;
 }
 
+/** Record id from the card markup, for the short-link code.
+ *  Each section stamps its id differently; detail pages keep the
+ *  same card markup, so this works on list and detail alike. */
+function recordId(card: Element, section: string): string | null {
+  const attr = (name: string) =>
+    card.getAttribute(name) || card.querySelector(`[${name}]`)?.getAttribute(name) || null;
+  if (section === 'news') return attr('data-news-id');
+  if (section === 'collab') return attr('data-collab-id');
+  if (section === 'codex') return card.id.replace(/^cx-/, '') || null;
+  if (section === 'people') return card.id.replace(/^p-/, '') || null;
+  if (section === 'scenes') {
+    const m = card.innerHTML.match(/data-i18n="(sc\d+)\.src"/);
+    return m ? m[1] : null;
+  }
+  if (section === 'impact') {
+    const m = card.innerHTML.match(/data-i18n="im\.([a-z]+\d+)\.t"/);
+    return m ? m[1] : null;
+  }
+  return null;
+}
+
 function extract(card: Element, section: string): ShareData {
 const title =
 clean(card.querySelector('h3')) ||
@@ -117,6 +142,10 @@ title,
 excerpt,
 image: img? img.getAttribute('src'): null,
 url: SITE_URL + localizedPath(detailPath(card, section), eva.lang),
+short: (() => {
+  const id = recordId(card, section);
+  return id ? shortUrl(section, id, eva.lang) : undefined;
+})(),
 quote,
 };
 }
@@ -191,7 +220,7 @@ return lines;
 async function renderCard(d: ShareData): Promise<Blob | null> {
 const W = 1080;
 const PAD = 64;
-const FOOTER_H = 228;
+const FOOTER_H = 252;
 const contentImg = d.image ? await loadImage(d.image) : null;
 const logo = await loadImage('/assets/images/logo.png');
 const font = (w: number, px: number) =>
@@ -378,27 +407,110 @@ ctx.fillText(SITE_HOST, PAD, fy + 62);
 ctx.fillStyle = '#9a9aa8';
 ctx.font = font(400, 30);
 ctx.fillText('EVA ARCHIVE', PAD, fy + 112);
+/* Printed short link under the brand: if a scanner balks at the
+   inverted QR, the address can still be typed by hand. */
+if (d.short) {
+ctx.fillStyle = '#9be15d';
+ctx.font = font(500, 32);
+ctx.fillText(d.short.replace('https://', ''), PAD, fy + 162);
+}
 
 /* QR code (bottom-right) linking back to this item's detail
-   page, so the image alone is an entry point. White quiet zone
-   (2-module border from the encoder) on a white plate keeps it
-   scannable against the dark card; modules are drawn at an
-   integer cell size so edges stay crisp. */
+   page via its short link, so the image alone is an entry
+   point. Unit-01 inverted styling (Huan's pick): black plate,
+   neon-green modules, orange finder eyes, faint hexagon
+   tiling, centre >EVA mark. Inverted codes are the scannability
+   risk — some camera apps only read dark-on-light — so the
+   plate keeps a white outer frame (helps scanners locate the
+   code against the dark card), a full 4-module quiet zone,
+   ECC H (the centre mark occludes ~4% of modules), a larger
+   192px plate, and the printed short link above as fallback.
+   The short payload (37 chars vs ~119 for a full detail URL)
+   keeps modules ~25% larger at the same plate size. */
 try {
-const qr = encodeQr(d.url, { ecc: 'M', border: 2 });
-const plate = 168;
+const qr = encodeQr(d.short ?? d.url, { ecc: 'H', border: 4 });
+const plate = 192;
 const cell = Math.floor(plate / qr.size);
 const qrPx = cell * qr.size;
 const qx = W - PAD - plate;
-const qy = fy + 24;
+const qy = fy + 20;
+/* white frame, then black plate inset */
 ctx.fillStyle = '#ffffff';
+ctx.fillRect(qx - 8, qy - 8, plate + 16, plate + 16);
+ctx.fillStyle = '#050508';
 ctx.fillRect(qx, qy, plate, plate);
-ctx.fillStyle = '#000000';
 const ox = qx + Math.floor((plate - qrPx) / 2);
 const oy = qy + Math.floor((plate - qrPx) / 2);
+/* faint hexagon tiling behind the modules */
+ctx.save();
+ctx.beginPath();
+ctx.rect(qx, qy, plate, plate);
+ctx.clip();
+ctx.strokeStyle = 'rgba(150,130,220,0.20)';
+ctx.lineWidth = 1;
+const hexR = 22;
+for (let row = -1; row < plate / (hexR * 1.5) + 1; row++) {
+for (let col = -1; col < plate / (hexR * 1.732) + 1; col++) {
+const cx = qx + col * hexR * 1.732 + (row % 2 ? hexR * 0.866 : 0);
+const cy = qy + row * hexR * 1.5;
+ctx.beginPath();
+for (let k = 0; k < 6; k++) {
+const a = (Math.PI / 3) * k + Math.PI / 6;
+const px = cx + hexR * Math.cos(a);
+const py = cy + hexR * Math.sin(a);
+if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+}
+ctx.closePath();
+ctx.stroke();
+}
+}
+ctx.restore();
+/* modules; finder-eye zones (7x7 at three corners, inside the
+   quiet-zone border) in orange, the rest neon green */
+const finder = (r: number, c: number) => {
+const n = qr.size - 8; /* modules excluding 4+4 border */
+const rr = r - 4;
+const cc = c - 4;
+return (
+(rr < 7 && cc < 7) || (rr < 7 && cc >= n - 7) || (rr >= n - 7 && cc < 7)
+);
+};
 for (let r = 0; r < qr.size; r++)
-for (let c = 0; c < qr.size; c++)
-if (qr.data[r][c]) ctx.fillRect(ox + c * cell, oy + r * cell, cell, cell);
+for (let c = 0; c < qr.size; c++) {
+if (!qr.data[r][c]) continue;
+ctx.fillStyle = finder(r, c) ? '#f5821f' : '#8ee63a';
+ctx.fillRect(ox + c * cell, oy + r * cell, cell, cell);
+}
+/* centre >EVA mark (A1 logo motif, mini) */
+const logoS = Math.round(plate * 0.21);
+const lx = qx + Math.round((plate - logoS) / 2);
+const ly = qy + Math.round((plate - logoS) / 2);
+ctx.fillStyle = '#000000';
+ctx.fillRect(lx, ly, logoS, logoS);
+ctx.strokeStyle = '#f5821f';
+ctx.lineWidth = 2;
+ctx.strokeRect(lx + 1, ly + 1, logoS - 2, logoS - 2);
+ctx.fillStyle = '#8ee63a';
+ctx.font = `900 ${Math.round(logoS * 0.34)}px "Abril Fatface",serif`;
+ctx.textAlign = 'center';
+ctx.fillText('>EVA', lx + logoS / 2, ly + logoS * 0.52);
+ctx.fillStyle = '#e60012';
+ctx.fillRect(lx + logoS * 0.18, ly + logoS * 0.66, logoS * 0.64, 3);
+ctx.save();
+ctx.beginPath();
+ctx.rect(lx, ly + logoS * 0.8, logoS, logoS * 0.2);
+ctx.clip();
+ctx.fillStyle = '#f5821f';
+for (let x = lx - 12; x < lx + logoS + 12; x += 14) {
+ctx.beginPath();
+ctx.moveTo(x, ly + logoS);
+ctx.lineTo(x + 7, ly + logoS * 0.8);
+ctx.lineTo(x + 14, ly + logoS * 0.8);
+ctx.lineTo(x + 7, ly + logoS);
+ctx.fill();
+}
+ctx.restore();
+ctx.textAlign = 'left';
 } catch { /* URL too long to encode: card still shares without QR */ }
 
 return new Promise((resolve) => cv.toBlob(resolve, 'image/png'));
