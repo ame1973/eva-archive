@@ -87,7 +87,7 @@ export function buildFeed(lang: Lang, archive = false): string {
         );
       }
       /* Archive feed: title/link/date only. Repeating every
-         description and image URL in eight languages was most of
+         description and image URL in seven languages was most of
          its ~18MB; the main feed keeps both for the latest 100. */
       if (!archive && desc) {
         lines.push(`      <description>${cdata(desc)}</description>`);

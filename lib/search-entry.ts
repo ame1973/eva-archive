@@ -6,7 +6,7 @@
  *   [idx, view, sub, cat, details, type, newsCat, date, path,
  *    title, text]
  * instead of an object: the repeated key names were several MB
- * across eight languages. `date` is the publish date
+ * across seven languages. `date` is the publish date
  * (publishedAt; see lib/dates.ts), used for result ordering.
  */
 export interface SearchEntry {

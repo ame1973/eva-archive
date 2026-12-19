@@ -12,7 +12,7 @@ export const GET: APIRoute = () =>
       name: 'EVA Archive',
       short_name: 'EVA Archive',
       description:
-        'An unofficial Evangelion archive: story and episode guides, characters, codex, iconic scenes, music, latest news and official channels, in eight languages.',
+        'An unofficial Evangelion archive: story and episode guides, characters, codex, iconic scenes, music, latest news and official channels, in seven languages.',
       lang: 'en',
       start_url: '/',
       scope: '/',

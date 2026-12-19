@@ -15,7 +15,7 @@
  * for slots the 480px one would have filled. The lightbox
  * derives the 1600px URL from the image URL pattern, so no
  * data-full attribute repeats the long URL on ~76k images
- * across the eight languages.
+ * across the seven languages.
  *
  * Images not yet ingested stay in-repo with a single file; they
  * pass through unchanged (no srcset, no data-full).

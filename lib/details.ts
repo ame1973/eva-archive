@@ -309,7 +309,7 @@ const ALL: DetailItem[] = [
 ];
 
 /* Indexed lookups: static generation resolves every detail route
-   (metadata + render, eight languages), so a linear scan of ALL
+   (metadata + render, seven languages), so a linear scan of ALL
    per lookup costs hundreds of millions of comparisons per build. */
 const BY_SECTION = new Map<DetailSection, DetailItem[]>();
 const BY_KEY = new Map<string, DetailItem>();

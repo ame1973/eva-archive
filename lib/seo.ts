@@ -4,7 +4,7 @@
  * Each language has its own crawlable URL (English unprefixed, the
  * rest locale-prefixed — see lib/locale.ts), so every route emits a
  * self-canonical for its language plus hreflang alternates for all
- * eight languages and x-default. The sitemap carries the same
+ * seven languages and x-default. The sitemap carries the same
  * alternates per URL.
  */
 import {

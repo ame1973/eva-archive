@@ -2,7 +2,7 @@
 
 # EVA Archive
 
-An unofficial Evangelion archive in eight languages: story, characters,
+An unofficial Evangelion archive in seven languages: story, characters,
 codex, iconic scenes, music, analysis, cultural impact, collaboration
 records and the latest news. Live site: <https://eva.huanxiang.io>
 
@@ -55,7 +55,6 @@ bookmarks already there.
 
 - English (default) — EVA Archive
 - Traditional Chinese — EVA 檔案
-- Cantonese — EVA 檔案
 - Simplified Chinese — EVA 档案
 - Japanese — EVA アーカイブ
 - Korean — EVA 아카이브
@@ -89,7 +88,7 @@ Evangelion / ACG usage rather than translated word for word.
 
 Official channels are checked twice a day. Each new item is added as one
 JSON record with a short introduction for lists and sharing and a
-detail article summarised and rewritten from the source in all eight
+detail article summarised and rewritten from the source in all seven
 languages, with its date, region tags (Japan, mainland China, Hong Kong,
 Taiwan, Korea, global/online), category and a link to the original.
 News is never reposted word for word. When an item involves a brand
@@ -118,7 +117,7 @@ page head and footer and listed in the sitemap.
   subject and come from the related first-party source where possible;
   non-first-party images are cross-checked against at least two
   sources, and different items do not share the same image.
-- **Terminology and translation.** Translations in all eight languages
+- **Terminology and translation.** Translations in all seven languages
   are proofread and polished with AI assistance, and checked against
   each region's official Evangelion / ACG terminology rather than
   translated word for word.
@@ -158,7 +157,10 @@ content/pages/              Page content modules, one per view
 data/
   i18n/                     Translation dictionaries, split by topic.
                             Values are [zh-Hant, yue, zh-Hans, en, ja,
-                            ko, es, fr].
+                            ko, es, fr]; the yue slot is a retained
+                            placeholder (Cantonese is no longer
+                            rendered or maintained) and new entries
+                            copy the zh-Hant string into it.
   news/                     Latest-news records, one JSON file per item
                             (data/news/<id>.json). Adding news means
                             adding one such file only — no code changes;
@@ -178,7 +180,7 @@ data/
                             as news: adding a collaboration means
                             adding one such file only — category,
                             region tags, images, sources and the
-                            eight-language short introduction (i18n.s)
+                            short introduction (i18n.s)
                             and detail article (i18n.p) live in the
                             record; cards and detail pages are
                             generated at build time.
