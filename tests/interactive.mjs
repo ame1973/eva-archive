@@ -563,6 +563,36 @@ ok(
   'collab legacy region hash resolves to combined state',
 );
 
+/* Regression (Huan, 2026-12-20): collab detail pages share the
+   view-collab section id; the list waterfall must not run there
+   (it appended collab cards on scroll). The list waterfall
+   itself must keep working. */
+await goto(
+  '/collab/luohua-yingshang-neo-chinese-pop-up-guangzhou-finale/',
+);
+await page.waitForSelector('.detailcard .collabcard', { timeout: 15000 });
+const detailCardsBefore = await page.locator('.collabcard').count();
+await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+await page.waitForTimeout(1200);
+ok(
+  (await page.locator('.collabcard').count()) === detailCardsBefore,
+  'collab detail does not waterfall-load collab cards on scroll',
+);
+ok(
+  (await page.locator('.listloadmore').count()) === 0,
+  'collab detail has no list load-more bar',
+);
+await goto('/collab/');
+await page.waitForSelector('.collabcard', { timeout: 15000 });
+const listCardsBefore = await page.locator('.collabcard').count();
+await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+await page.waitForTimeout(1500);
+ok(
+  (await page.locator('.collabcard').count()) > listCardsBefore ||
+    (await page.locator('.listloadmore').count()) > 0,
+  'collab list waterfall still loads more cards',
+);
+
 /* ---- quiz ---- */
 await goto('/quiz/');
 await page.waitForSelector('#quizbody button', { timeout: 15000 });

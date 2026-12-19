@@ -676,9 +676,8 @@ html[lang="en"] nav.mainnav .row button{letter-spacing:.02em}
    darkened copy of the image filling the letterbox (the shared
    ::before rule with news cards below; figures carry --img).
    List cards carry at most two images (.cardimgs, equal-height
-   row when two, "+N" badge for the rest); detail pages show
-   the first image full-width (.detailfirst) and the remainder
-   in a natural-ratio grid (.detailimgs). Impact cards hold at
+   row when two, "+N" badge for the rest); collab detail pages
+   use the news detail design. Impact cards hold at
    most one strip image, so the same treatment applies to
    their .imgstrip directly. */
 .cardimgs{margin-top:14px}
@@ -695,11 +694,6 @@ html[lang="en"] nav.mainnav .row button{letter-spacing:.02em}
   position:relative;z-index:1;cursor:pointer}
 .imgmore{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.78);color:#fff;
   font-family:var(--mono);font-size:12px;font-weight:700;padding:3px 9px;border:1px solid var(--acc);z-index:2}
-.detailfirst{margin-top:14px;position:relative;display:flex;justify-content:center;align-items:center;background:#111;border:1px solid var(--line);overflow:hidden}
-.detailfirst img{width:auto;max-width:100%;height:auto;max-height:min(640px,70vh);aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
-.detailimgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:8px}
-.detailimgs figure{position:relative;display:flex;justify-content:center;align-items:center;background:#111;border:1px solid var(--line);overflow:hidden}
-.detailimgs img{width:auto;max-width:100%;height:auto;max-height:480px;aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .impactcard:not(.collabcard) .imgstrip{grid-template-columns:1fr}
 .impactcard:not(.collabcard) .imgstrip figure{position:relative;display:flex;justify-content:center;align-items:center;background:#111;border:1px solid var(--line);overflow:hidden}
 .impactcard:not(.collabcard) .imgstrip img{width:100%;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
@@ -862,8 +856,6 @@ img{height:auto}
 .newscard figure.cardimg:not(.detailcover)::before,
 .newscard figure.detailcover::before,
 .cardimgs figure::before,
-.detailfirst::before,
-.detailimgs figure::before,
 .coverimg::before,
 .gallery .galimg::before,
 .imgstrip figure::before{content:"";position:absolute;inset:-24px;

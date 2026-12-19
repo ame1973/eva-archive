@@ -345,6 +345,19 @@ ok(
 const collabSlug = slugs.collab['b1'];
 const collabDetail = requote(read(`collab/${collabSlug}/index.html`));
 ok(collabDetail.includes('data-collab-id="b1"'), 'collab detail card');
+/* Collab detail uses the news detail design/order (Huan,
+   2026-12-20): cover, meta, title, full text, gallery, sources;
+   list cards keep the two-image design. */
+{
+  const order = ['detailcover', 'newsmeta', 'newsfull', 'newsgallery', 'offlinks'].map(
+    (cls) => collabDetail.indexOf(cls),
+  );
+  ok(
+    order.every((v, i) => v >= 0 && (i === 0 || v > order[i - 1])),
+    'collab detail order: cover/meta/full/gallery/sources',
+  );
+  ok(!collabDetail.includes('detailimgs'), 'collab detail has no old image grid');
+}
 ok(
   collabDetail.includes(
     `<link rel="canonical" href="https://eva.huanxiang.io/collab/${collabSlug}/">`,

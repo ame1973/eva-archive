@@ -52,7 +52,7 @@ export function initOrderedMasonry(): () => void {
       });
   }
   scanGrids();
-  if (!grids.length && !document.getElementById('view-collab')) {
+  if (!grids.length) {
     return () => {};
   }
 

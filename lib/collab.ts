@@ -133,23 +133,35 @@ function esc(x: unknown): string {
     .replace(/"/g, '&quot;');
 }
 
-/** Card markup identical to the original content partial. The
- *  list version omits the article-form full text (hidden on the
- *  list page, shown on the detail page): shipping it in every
- *  list card was most of the list page's weight. */
+/** List-card markup identical to the original content partial
+ *  (two-image design retained, Huan 2026-12-20). The detail
+ *  page (full) instead uses the news detail design outright
+ *  (lib/news.ts newsCardHtml full): cover, category/region
+ *  tags, dateline, title, org line, article-form full text,
+ *  then the captioned gallery and sources — content before
+ *  gallery, same order and classes as news. The list version
+ *  omits the article-form full text: shipping it in every list
+ *  card was most of the list page's weight. */
+const CATKEY: Record<CollabCategory, string> = {
+  brands: 'seg.coBrands',
+  fashion: 'seg.coFashion',
+  games: 'seg.coGames',
+  travel: 'seg.coTravel',
+  products: 'seg.coProducts',
+  events: 'seg.coEvents',
+};
+
 export function collabCardHtml(r: CollabRecord, full = false): string {
+  if (full) return collabDetailHtml(r);
   /* Images are never cropped (posters/products carry text at
      the edges). List cards show at most the first two images
      at natural ratio under a height cap, with a numeric "+N"
-     badge when more wait on the detail page; the detail page
-     shows every image: the first full-width like a cover, the
-     rest in a natural-ratio grid (base.css). Keep the list
+     badge when more wait on the detail page. Keep the list
      markup in sync with collabCardClientHtml in
      lib/page-runtime.ts. */
   const fig = (
     im: CollabRecord['images'][number],
     sizes: string,
-    cls = '',
     badge = '',
     fixedThumb = false,
   ): string => {
@@ -161,21 +173,10 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     const attrs = fixedThumb
       ? thumbAttrs(im.src)
       : responsiveAttrs(im.src, sizes, dim?.[0]);
-    return `<figure${cls ? ` class="${cls}"` : ''} style="--img:url('${esc(thumbUrl(im.src))}')"><img ${attrs}${dimAttrs} alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
+    return `<figure style="--img:url('${esc(thumbUrl(im.src))}')"><img ${attrs}${dimAttrs} alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
   };
   let imgHtml = '';
-  if (full) {
-    if (r.images.length) {
-      imgHtml =
-        fig(r.images[0], IMG_SIZES.detailHero, 'detailfirst') +
-        (r.images.length > 1
-          ? `<div class="detailimgs">${r.images
-              .slice(1)
-              .map((im) => fig(im, IMG_SIZES.detailGrid))
-              .join('')}</div>`
-          : '');
-    }
-  } else if (r.images.length) {
+  if (r.images.length) {
     const shown = r.images.slice(0, 2);
     const more = r.images.length - shown.length;
     imgHtml =
@@ -185,7 +186,6 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
           fig(
             im,
             shown.length > 1 ? IMG_SIZES.collabTwo : IMG_SIZES.cardSingle,
-            '',
             i === 1 && more > 0
               ? `<span class="imgmore" aria-hidden="true">+${more}</span>`
               : '',
@@ -214,23 +214,68 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     dateLineHtml(r) +
     `<p class="orgline"><span class="klabel"><span data-i18n="im.org">關聯品牌／機構</span></span> <span data-i18n="im.${r.id}.o"></span></p>` +
     `<p class="shortdesc"><span data-i18n="im.${r.id}.s"></span></p>` +
-    (full
-      ? `<div class="fulldesc articlebody"><span data-i18n="im.${r.id}.p"></span></div>`
-      : '') +
-    /* Sources show on the detail page only, never on list cards
-       (Huan, 2026-12-16). */
-    (full && r.sources.length      ? '<div class="offlinks">' +
-        r.sources
-          .map(
-            (s) =>
-              `<a class="offbtn" href="${s.href}" target="_blank" rel="noopener"><span data-i18n="im.src">出處</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}↗</a>`,
-          )
-          .join('') +
-        '</div>'
-      : '') +
     '</div>' +
     (r.extraCloseDiv ? '</div>' : '')
   );
+}
+
+/** Detail page: news detail design (see collabCardHtml). */
+function collabDetailHtml(r: CollabRecord): string {
+  const out: string[] = [
+    `<article class="card newscard collabcard" data-collab-id="${esc(r.id)}" data-collabcat="${esc(r.category)}" data-region="${esc(r.regions.join(' '))}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}">`,
+  ];
+  const cover = r.images[0];
+  if (cover) {
+    const dim = imageSize(cover.src);
+    const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
+    out.push(
+      `        <figure class="cardimg detailcover" style="--img:url('${esc(thumbUrl(cover.src))}')"><img ${responsiveAttrs(cover.src, IMG_SIZES.detailHero, dim?.[0])}${dimAttrs} alt="${esc(cover.alt)}" data-i18n-alt="im.${r.id}.${cover.altKey}" data-lb-cover="1" loading="lazy" decoding="async"></figure>`,
+    );
+  }
+  let tags = `<span class="newstag"><span data-i18n="${CATKEY[r.category]}"></span></span>`;
+  tags += r.regions
+    .filter((g) => g in REGKEY)
+    .map((g) => `<span class="regiontag"><span data-i18n="${REGKEY[g]}"></span></span>`)
+    .join('');
+  out.push(`        <p class="newsmeta">${tags}</p>`);
+  out.push('        ' + dateLineHtml(r));
+  out.push(
+    `        <h3><span data-i18n="im.${r.id}.t">${esc(r.titleFallback)}</span>${
+      r.unconfirmed
+        ? ' <span class="klabel"><span data-i18n="im.unconf">未確認</span></span>'
+        : ''
+    }</h3>`,
+  );
+  out.push(
+    `        <p class="orgline"><span class="klabel"><span data-i18n="im.org">關聯品牌／機構</span></span> <span data-i18n="im.${r.id}.o"></span></p>`,
+  );
+  out.push(
+    `        <div class="newsbody newsfull articlebody"><span data-i18n="im.${r.id}.p"></span></div>`,
+  );
+  if (r.images.length) {
+    const figs = r.images
+      .map((im) => {
+        const dim = imageSize(im.src);
+        const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
+        return `<figure><img ${responsiveAttrs(im.src, IMG_SIZES.detailGrid, dim?.[0])}${dimAttrs} alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async"><figcaption><span data-i18n="im.${r.id}.${im.altKey}">${esc(im.alt)}</span></figcaption></figure>`;
+      })
+      .join('');
+    out.push(`        <div class="newsgallery">${figs}</div>`);
+  }
+  if (r.sources.length) {
+    out.push(
+      '        <div class="offlinks">' +
+        r.sources
+          .map(
+            (s, i) =>
+              `<a class="offbtn${i === 0 ? ' primary' : ''}" href="${esc(s.href)}" target="_blank" rel="noopener"><span data-i18n="im.src">出處</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}↗</a>`,
+          )
+          .join('') +
+        '</div>',
+    );
+  }
+  out.push('      </article>');
+  return out.join('\n');
 }
 
 /** Fill the collab page skeleton (content/pages/collab.ts). Only
