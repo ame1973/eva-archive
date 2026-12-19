@@ -936,6 +936,7 @@ let searchLang: string | null = null;
 let searchShards: string[] | null = null;
 let searchSlots: (SearchEntry[] | null)[] = [];
 let searchLoading = false;
+let searchRetryQueued = false;
 let searchIncomplete = false;
 
 function publishSearchIndex(): void {
@@ -956,7 +957,11 @@ function ensureSearchIndex(): void {
     searchHaystacks = null;
     searchIncomplete = false;
   }
-  if (searchLoading) return;
+  if (searchLoading) {
+    /* A query typed mid-load still gets its retry pass. */
+    searchRetryQueued = true;
+    return;
+  }
   if (
     searchShards &&
     searchSlots.every((slot) => slot !== null)
@@ -1027,6 +1032,10 @@ function ensureSearchIndex(): void {
       }
     } finally {
       searchLoading = false;
+      if (searchRetryQueued) {
+        searchRetryQueued = false;
+        if (query.trim()) ensureSearchIndex();
+      }
     }
   })();
 }
