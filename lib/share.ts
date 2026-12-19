@@ -412,16 +412,16 @@ ctx.fillText('EVA ARCHIVE', PAD, fy + 112);
    page via its short link, so the image alone is an entry
    point. Unit-01 inverted styling (Huan's pick): black plate,
    neon-green modules, orange finder eyes, faint hexagon
-   tiling, centre >EVA mark. Inverted codes are the scannability
+   tiling, no centre mark. Inverted codes are the scannability
    risk — some camera apps only read dark-on-light — so the
    plate sits frameless on the dark card (Huan's pick), with
-   a full 4-module quiet zone,
-   ECC H (the centre mark occludes ~4% of modules), a larger
-   192px plate.
+   a full 4-module quiet zone and a larger 192px plate.
+   No centre mark, so ECC M suffices and modules stay larger
+   (29x29 vs 37x37 at ECC H for a short link).
    The short payload (37 chars vs ~119 for a full detail URL)
    keeps modules ~25% larger at the same plate size. */
 try {
-const qr = encodeQr(d.short ?? d.url, { ecc: 'H', border: 4 });
+const qr = encodeQr(d.short ?? d.url, { ecc: 'M', border: 4 });
 const plate = 192;
 const cell = Math.floor(plate / qr.size);
 const qrPx = cell * qr.size;
@@ -472,36 +472,6 @@ if (!qr.data[r][c]) continue;
 ctx.fillStyle = finder(r, c) ? '#f5821f' : '#8ee63a';
 ctx.fillRect(ox + c * cell, oy + r * cell, cell, cell);
 }
-/* centre >EVA mark (A1 logo motif, mini) */
-const logoS = Math.round(plate * 0.21);
-const lx = qx + Math.round((plate - logoS) / 2);
-const ly = qy + Math.round((plate - logoS) / 2);
-ctx.fillStyle = '#000000';
-ctx.fillRect(lx, ly, logoS, logoS);
-ctx.strokeStyle = '#f5821f';
-ctx.lineWidth = 2;
-ctx.strokeRect(lx + 1, ly + 1, logoS - 2, logoS - 2);
-ctx.fillStyle = '#8ee63a';
-ctx.font = `900 ${Math.round(logoS * 0.34)}px "Abril Fatface",serif`;
-ctx.textAlign = 'center';
-ctx.fillText('>EVA', lx + logoS / 2, ly + logoS * 0.52);
-ctx.fillStyle = '#e60012';
-ctx.fillRect(lx + logoS * 0.18, ly + logoS * 0.66, logoS * 0.64, 3);
-ctx.save();
-ctx.beginPath();
-ctx.rect(lx, ly + logoS * 0.8, logoS, logoS * 0.2);
-ctx.clip();
-ctx.fillStyle = '#f5821f';
-for (let x = lx - 12; x < lx + logoS + 12; x += 14) {
-ctx.beginPath();
-ctx.moveTo(x, ly + logoS);
-ctx.lineTo(x + 7, ly + logoS * 0.8);
-ctx.lineTo(x + 14, ly + logoS * 0.8);
-ctx.lineTo(x + 7, ly + logoS);
-ctx.fill();
-}
-ctx.restore();
-ctx.textAlign = 'left';
 } catch { /* URL too long to encode: card still shares without QR */ }
 
 return new Promise((resolve) => cv.toBlob(resolve, 'image/png'));
