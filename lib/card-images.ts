@@ -109,5 +109,25 @@ export function uncroppedCardImages(html: string): string {
         }),
   );
 
+  /* Editorial still figures (story chapters, episode guide and
+     any other bare figure+figcaption): same treatment as news
+     cards — the still fills the column width at its natural
+     ratio (small stills scale up to the width, never cropped
+     to a site ratio), height-capped with the blurred backdrop
+     filling any letterbox. Gallery/imgstrip figures above are
+     already transformed, so they no longer match this pattern. */
+  out = out.replace(
+    /<figure>(\s*)(<img\b[^>]*>)/g,
+    (_m, ws: string, img: string) => {
+      const src = srcOf(img);
+      if (!src) return _m;
+      return (
+        `<figure>${ws}<span class="stillimg" style="--img:url('${thumbUrl(src)}')">` +
+        withDims(img, IMG_SIZES.detailHero) +
+        '</span>'
+      );
+    },
+  );
+
   return out;
 }
