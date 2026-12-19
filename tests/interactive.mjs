@@ -354,10 +354,10 @@ const collabDetailHref = await cdnCardImg.evaluate((img) =>
 );
 ok(!!collabDetailHref, 'news card links to its detail page');
 await goto(collabDetailHref);
-await page.waitForSelector('.detailfirst img, .detailimgs img', {
+await page.waitForSelector('.detailcover img, .newsgallery img', {
   timeout: 15000,
 });
-const detailImg = page.locator('.detailcard img[srcset]').first();
+const detailImg = page.locator('.newsgallery img[srcset], .detailcover img[srcset]').first();
 await detailImg.scrollIntoViewIfNeeded();
 await detailImg.click();
 await page.waitForTimeout(400);
