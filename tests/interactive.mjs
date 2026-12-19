@@ -265,7 +265,12 @@ await page.keyboard.press('Escape');
 /* A failed shard keeps the loaded results, marks the count
    incomplete, and is retried on the next query. */
 {
-  const failPage = await context.newPage();
+  /* Fresh context: the main context's service worker would serve
+     the aborted shard from its cache instead of failing. */
+  const failContext = await browser.newContext({
+    viewport: { width: 1280, height: 900 },
+  });
+  const failPage = await failContext.newPage();
   let failShard = true;
   await failPage.route('**/*', (route) => {
     const url = new URL(route.request().url());
@@ -302,7 +307,7 @@ await page.keyboard.press('Escape');
     { timeout: 15000 },
   );
   ok(true, 'failed search shard retries on the next query');
-  await failPage.close();
+  await failContext.close();
 }
 
 /* ---- responsive card images + lightbox full derivative ---- */
