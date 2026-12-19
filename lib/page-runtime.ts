@@ -1096,7 +1096,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
       ? ` width="${item.imageSize[0]}" height="${item.imageSize[1]}"`
       : '';
     parts.push(
-      `<figure class="cardimg" style="--img:url('${escAttr(thumbUrl(item.image))}')"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img ${responsiveAttrs(item.image, IMG_SIZES.newsCard)}${dimAttrs} alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></a></figure>`,
+      `<figure class="cardimg" style="--img:url('${escAttr(thumbUrl(item.image))}')"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img ${responsiveAttrs(item.image, IMG_SIZES.newsCard, item.imageSize?.[0])}${dimAttrs} alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   } else {
     /* No source image: brand OG card in the current language as
@@ -1382,7 +1382,11 @@ function collabCardClientHtml(item: CollabShardItem): string {
       shown
         .map(
           (im, i) =>
-            `<figure style="--img:url('${escAttr(thumbUrl(im.src))}')"><img ${responsiveAttrs(im.src, shown.length > 1 ? IMG_SIZES.collabTwo : IMG_SIZES.cardSingle)}${im.size ? ` width="${im.size[0]}" height="${im.size[1]}"` : ''} alt="${escAttr(im.alt)}" loading="lazy" decoding="async">${
+            `<figure style="--img:url('${escAttr(thumbUrl(im.src))}')"><img ${responsiveAttrs(
+                  im.src,
+                  shown.length > 1 ? IMG_SIZES.collabTwo : IMG_SIZES.cardSingle,
+                  im.size?.[0],
+                )}${im.size ? ` width="${im.size[0]}" height="${im.size[1]}"` : ''} alt="${escAttr(im.alt)}" loading="lazy" decoding="async">${
               i === 1 && more > 0
                 ? `<span class="imgmore" aria-hidden="true">+${more}</span>`
                 : ''

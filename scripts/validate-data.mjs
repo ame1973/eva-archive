@@ -95,12 +95,27 @@ const CDN_CODENAMES = {
   8: 'matarael', 9: 'sahaquiel', a: 'iruel', b: 'leliel',
   c: 'bardiel', d: 'zeruel', e: 'arael', f: 'armisael',
 };
+/* Every referenced CDN image must have its 1600px derivative
+   dimensions recorded in data/cdn-image-sizes.json at ingest
+   time: card width/height attributes and the srcset width
+   descriptors are derived from that table, and a missing entry
+   silently degrades both. */
+const cdnImageSizes = read(path.join(root, 'data/cdn-image-sizes.json'));
+const cdnSizeReported = new Set();
 const assetExists = (src) => {
   const s = String(src);
   const cdn = s.match(
-    /^https:\/\/([a-z]+)\.cdn\.huanxiang\.io\/eva\/v1\/(?:480|1600)\/img-([0-9a-f])[0-9a-f]{31}\.webp$/,
+    /^https:\/\/([a-z]+)\.cdn\.huanxiang\.io\/eva\/v1\/(?:480|1600)\/(img-([0-9a-f])[0-9a-f]{31})\.webp$/,
   );
-  if (cdn) return CDN_CODENAMES[cdn[2]] === cdn[1];
+  if (cdn) {
+    if (!(cdn[2] in cdnImageSizes) && !cdnSizeReported.has(cdn[2])) {
+      cdnSizeReported.add(cdn[2]);
+      errors.push(
+        `cdn-image-sizes: ${cdn[2]} referenced but missing from data/cdn-image-sizes.json (record its 1600px derivative dimensions at ingest)`,
+      );
+    }
+    return CDN_CODENAMES[cdn[3]] === cdn[1];
+  }
   if (s.includes('.cdn.huanxiang.io')) return false;
   return (
     /^https?:\/\//.test(s) ||

@@ -154,7 +154,7 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
   ): string => {
     const dim = imageSize(im.src);
     const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
-    return `<figure${cls ? ` class="${cls}"` : ''} style="--img:url('${esc(thumbUrl(im.src))}')"><img ${responsiveAttrs(im.src, sizes)}${dimAttrs} alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
+    return `<figure${cls ? ` class="${cls}"` : ''} style="--img:url('${esc(thumbUrl(im.src))}')"><img ${responsiveAttrs(im.src, sizes, dim?.[0])}${dimAttrs} alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
   };
   let imgHtml = '';
   if (full) {
