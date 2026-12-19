@@ -125,6 +125,12 @@ jobs:
         env:
           DATA_BASE: ${{ steps.stage.outputs.data_base }}
         run: npm test
+      # Internal-link integrity: every site-internal href in the
+      # built HTML must resolve to a real dist file. Legacy id
+      # URLs no longer redirect, so a stale in-body link is a
+      # reader-facing 404; fail before anything deploys.
+      - name: Internal link check
+        run: node scripts/check-internal-links.mjs dist
       # Deploy the data before the site that references it. If
       # this fails the workflow fails and no HTML pointing at
       # missing data is published. Wrangler is pinned; the token

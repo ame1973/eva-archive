@@ -26,6 +26,7 @@ import {
 } from './dates';
 import collab from './collab';
 import { DEFAULT_LANG, langIndex, localizedPath, type Lang } from './locale';
+import { resolveDetailSegment, resolveInternalPath } from './slugs';
 
 type Dict = Record<string, readonly string[]>;
 
@@ -184,19 +185,37 @@ function localizeAttributes(html: string, lang: Lang): string {
         ? next.replace(attrRe, `${targetAttr}="${escAttr(plain)}"`)
         : next.replace(/\/?>$/, ` ${targetAttr}="${escAttr(plain)}"$&`);
     }
-    next = next.replace(/\bhref="(\/[^"]*)"/g, (whole, href: string) => {
-      if (
-        href.startsWith('//') ||
-        href.startsWith('/assets/') ||
-        /\.(?:json|js|css|png|jpg|jpeg|gif|svg|ico|xml|txt|webmanifest)(?:[?#]|$)/.test(
-          href,
-        )
-      ) {
-        return whole;
-      }
-      const [path, ...rest] = href.split(/(?=[?#])/);
-      return `href="${localizedPath(path, lang)}${rest.join('')}"`;
-    });
+    /* Internal hrefs resolve to the current slug URL before the
+       locale prefix is applied: record bodies still carry legacy
+       id hrefs (/news/eva-25105/) and relative ones
+       (../eva-28313/), and the old id URLs no longer redirect.
+       External, mailto: and pure-anchor hrefs never match. */
+    next = next.replace(
+      /\bhref="((?:\/|\.\.\/|\.\/)[^"]*)"/g,
+      (whole, href: string) => {
+        if (
+          href.startsWith('//') ||
+          href.startsWith('/assets/') ||
+          /\.(?:json|js|css|png|jpg|jpeg|gif|svg|ico|xml|txt|webmanifest)(?:[?#]|$)/.test(
+            href,
+          )
+        ) {
+          return whole;
+        }
+        const [path, ...rest] = href.split(/(?=[?#])/);
+        const suffix = rest.join('');
+        if (path.startsWith('/')) {
+          return `href="${localizedPath(resolveInternalPath(path), lang)}${suffix}"`;
+        }
+        const segment = path.replace(/^(?:\.\.\/|\.\/)+/, '').replace(/\/$/, '');
+        const resolved = /^[a-z0-9-]+$/.test(segment)
+          ? resolveDetailSegment(segment)
+          : null;
+        return resolved
+          ? `href="${localizedPath(resolved, lang)}${suffix}"`
+          : whole;
+      },
+    );
     return next;
   });
 }
