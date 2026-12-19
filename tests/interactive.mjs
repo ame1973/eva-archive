@@ -315,6 +315,24 @@ await page.keyboard.press('Escape');
 await page.setViewportSize({ width: 390, height: 844 });
 await goto('/zh-Hant/collab/');
 await page.waitForSelector('.collabcard', { timeout: 15000 });
+/* Two-image cards carry the single 480px derivative with no
+   srcset, sharing the backdrop download at any DPR. */
+const twoImgs = page.locator('.cardimgs.two img');
+ok((await twoImgs.count()) > 0, 'two-image collab cards present');
+ok(
+  (await page.locator('.cardimgs.two img[srcset]').count()) === 0,
+  'two-image collab cards have no srcset',
+);
+const twoCdnSrcs = await twoImgs.evaluateAll((imgs) =>
+  imgs
+    .map((img) => img.getAttribute('src'))
+    .filter((src) => src?.includes('.cdn.huanxiang.io')),
+);
+ok(
+  twoCdnSrcs.length > 0 &&
+    twoCdnSrcs.every((src) => src.includes('/480/')),
+  'two-image collab cards load only the 480px derivative',
+);
 const cdnCardImg = page
   .locator('.cardimgs img[srcset]')
   .first();
@@ -342,7 +360,7 @@ await detailImg.click();
 await page.waitForTimeout(400);
 ok(
   (await page.locator('#lbImg').getAttribute('src'))?.includes('/1600/'),
-  'lightbox loads the 1600px derivative from the srcset',
+  'lightbox loads the 1600px derivative',
 );
 await page.keyboard.press('Escape');
 await page.setViewportSize({ width: 1280, height: 900 });

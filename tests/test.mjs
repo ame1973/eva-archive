@@ -455,12 +455,61 @@ ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');
     'Shippori subsets cover the whole site charset manifest',
   );
   const collabList = read('zh-Hant/collab/index.html');
-  ok(
-    /srcset="https:\/\/[^"]+\/480\/[^"]+ 480w, https:\/\/[^"]+\/1600\/[^"]+ 1600w"/.test(
-      collabList,
-    ),
-    'collab list images offer 480w + 1600w srcset',
+  /* Srcset descriptors state the derivatives' actual widths
+     (data/cdn-image-sizes.json), never a nominal 1600w for a
+     narrower file; images at most 480px wide offer one
+     candidate. */
+  const cdnSizes = JSON.parse(
+    fs.readFileSync('data/cdn-image-sizes.json', 'utf8'),
   );
+  let srcsetChecked = 0;
+  let srcsetNarrow = 0;
+  for (const m of collabList.matchAll(/srcset="([^"]+)"/g)) {
+    for (const part of m[1].split(', ')) {
+      const cand = part.match(
+        /^https:\/\/[a-z]+\.cdn\.huanxiang\.io\/eva\/v1\/(480|1600)\/(img-[0-9a-f]{32})\.webp (\d+)w$/,
+      );
+      if (!cand) continue;
+      const actual = cdnSizes[cand[2]]?.[0];
+      ok(actual !== undefined, `cdn size recorded for ${cand[2]}`);
+      const expected = cand[1] === '480' ? Math.min(480, actual) : actual;
+      ok(
+        Number(cand[3]) === expected,
+        `srcset descriptor ${cand[3]}w is the actual ${cand[1]} derivative width of ${cand[2]}`,
+      );
+      srcsetChecked++;
+      if (cand[1] === '1600' && actual < 1600) srcsetNarrow++;
+    }
+  }
+  ok(srcsetChecked > 0, `collab list srcset candidates checked (${srcsetChecked})`);
+  ok(
+    srcsetNarrow > 0,
+    `collab list srcset states sub-1600 actual widths (${srcsetNarrow})`,
+  );
+  /* Two-image collab cards: single 480px URL, no srcset, and the
+     blurred backdrop (--img) is that same URL, so high-DPR
+     phones download one derivative, not two. */
+  const twoBlocks = [
+    ...collabList.matchAll(/cardimgs two">([\s\S]*?)<\/div>/g),
+  ].map((m) => m[1]);
+  ok(twoBlocks.length > 0, `two-image collab cards present (${twoBlocks.length})`);
+  let twoCdn = 0;
+  for (const block of twoBlocks) {
+    ok(!block.includes('srcset='), 'two-image collab card has no srcset');
+    for (const fig of block.matchAll(
+      /--img:url\('([^']+)'\)"><img src="([^"]+)"/g,
+    )) {
+      ok(fig[1] === fig[2], 'two-image backdrop and foreground share one URL');
+      if (fig[2].includes('.cdn.huanxiang.io')) {
+        ok(
+          fig[2].includes('/480/'),
+          'two-image collab card loads the 480px derivative',
+        );
+        twoCdn++;
+      }
+    }
+  }
+  ok(twoCdn > 0, `two-image CDN cards checked (${twoCdn})`);
   ok(
     !collabList.includes('data-full='),
     'collab list images do not duplicate the full URL in data-full',
@@ -571,7 +620,43 @@ for (const lang of LANGS) {
   ok(pilgrimage.includes('pilgrimage-map') && pilgrimage.includes('.css'), 'pilgrimage keeps MapLibre CSS');
   ok(!home.includes('pilgrimage-map'), 'home has no MapLibre CSS/JS');
   const sw = read('sw.js');
-  ok(sw.includes("VERSION = 'v4'"), 'service worker v4');
+  ok(sw.includes("VERSION = 'v5'"), 'service worker v5');
+  ok(
+    sw.includes('trimCache') &&
+      sw.includes('PAGE_LIMIT = 60') &&
+      sw.includes('ASSET_LIMIT'),
+    'sw cache size caps with trim',
+  );
+  ok(
+    sw.includes("k.startsWith('eva-')"),
+    'sw only deletes its own caches',
+  );
+  ok(sw.includes('safePut'), 'sw cache writes tolerate quota failures');
+  /* Search haystacks are built once per shard at decode time;
+     publishing only merges slot references. */
+  const clientSrc = fs.readFileSync('src/scripts/client.ts', 'utf8');
+  ok(
+    clientSrc.includes('haystacks: data.map(') &&
+      !/function publishSearchIndex\(\)[^}]*toLowerCase/.test(clientSrc),
+    'search haystacks built incrementally per shard',
+  );
+  ok(
+    clientSrc.includes('CDN_IMG_RE') &&
+      clientSrc.includes('1600${cdn[2]}'),
+    'lightbox derives the 1600px derivative from the URL pattern',
+  );
+  /* CI wiring: interactive suite in ci.yml, per-category dist
+     report with the size gate kept in pages.yml. */
+  const ciYml = fs.readFileSync('.github/workflows/ci.yml', 'utf8');
+  ok(ciYml.includes('npm run test:interactive'), 'ci runs interactive tests');
+  const pagesYml = fs.readFileSync('.github/workflows/pages.yml', 'utf8');
+  ok(
+    pagesYml.includes('Search index') &&
+      pagesYml.includes('List shards') &&
+      pagesYml.includes('950000000') &&
+      pagesYml.includes('850000000'),
+    'pages dist report is per-category with size gate',
+  );
   ok(sw.includes('/shell/'), 'sw shell asset network-first');
   ok(sw.includes('/_astro/') && sw.includes('/data/bookmarks/'), 'sw cache strategies');
   /* Date model: publishedAt is the earliest source
