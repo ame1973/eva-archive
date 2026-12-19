@@ -884,6 +884,7 @@ img{height:auto}
 .cardimgs figure::before,
 .coverimg::before,
 .gallery .galimg::before,
+.stillimg::before,
 .imgstrip figure::before{content:"";position:absolute;inset:-24px;
   background-size:cover;background-position:center;
   filter:blur(22px) brightness(.55) saturate(1.1);pointer-events:none}
@@ -891,6 +892,7 @@ img{height:auto}
 .cardimgs figure.bgon::before,
 .coverimg.bgon::before,
 .gallery .galimg.bgon::before,
+.stillimg.bgon::before,
 .imgstrip figure.bgon::before,
 figure.detailcover::before{background-image:var(--img)}
 .newscard figure.cardimg:not(.detailcover) a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
@@ -1319,6 +1321,32 @@ details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-r
 .imgstrip figure:only-child{grid-column:1/-1}
 .imgstrip figure img,.person .imgstrip figure img,.scene .imgstrip figure img{
   object-fit:contain;position:relative;z-index:1}
+
+/* ===== Editorial stills follow the news/collab card rule
+   (Huan, 2026-12-20): a still fills its column width at its
+   own natural ratio — small stills scale up to the width —
+   never cropped or letterboxed into a site ratio frame.
+   Height caps keep very tall images in check; the blurred
+   backdrop fills only the cap letterbox. Applies to story
+   chapter / episode figures (.stillimg, injected by
+   lib/card-images.ts) and to the gallery/strip cells of the
+   story, episodes, people and scenes sections, whose cells
+   now size to the image instead of a fixed 4:3 / 16:10 box. */
+.stillimg{position:relative;display:flex;justify-content:center;align-items:center;
+  overflow:hidden;background:#111;border:1px solid var(--line);
+  border-bottom:3px solid var(--acc)}
+.stillimg img{width:100%;max-width:100%;height:auto;
+  max-height:min(560px,75vh);aspect-ratio:auto;object-fit:contain;
+  border:0;position:relative;z-index:1}
+details.chapter figure .stillimg,details.ep figure .stillimg{margin:0}
+#view-episodes .gallery{align-items:start}
+#view-episodes .gallery .galimg{aspect-ratio:auto}
+#view-episodes .gallery .galimg img{width:100%;height:auto;max-height:340px}
+#view-people .imgstrip,#view-scenes .imgstrip,
+.detailcard .imgstrip{align-items:start}
+#view-people .imgstrip figure img,#view-scenes .imgstrip figure img,
+.detailcard .imgstrip figure img{width:100%;height:auto;aspect-ratio:auto;
+  max-height:320px}
 
 /* ===== Text logo (EVA ARCHIVE) + navigation path cleanup ===== */
 nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}

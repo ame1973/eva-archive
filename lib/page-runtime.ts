@@ -2608,7 +2608,7 @@ export interface PageRuntimeOptions {
  *  MutationObserver. */
 function initBackdropLazy(disposers: (() => void)[]): void {
   const selector =
-    'figure[style*="--img"]:not(.detailcover), .galimg[style*="--img"]';
+    'figure[style*="--img"]:not(.detailcover), .galimg[style*="--img"], .stillimg[style*="--img"]';
   if (!('IntersectionObserver' in window)) {
     document.querySelectorAll(selector).forEach((el) => el.classList.add('bgon'));
     return;
