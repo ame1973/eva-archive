@@ -1,5 +1,5 @@
 /**
- * Local Lighthouse against dist/ (run after `npm run build:astro`):
+ * Local Lighthouse against dist/ (run after `npm run build`):
  * `npm run lighthouse`. Serves dist on localhost and audits home,
  * a news detail page and the collab list. Prints category scores;
  * full JSON reports land in /tmp/eva-lighthouse/ (EVA_LH_OUT overrides).
