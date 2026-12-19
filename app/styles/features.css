@@ -20,19 +20,20 @@
 .quizresult .quiznext{vertical-align:middle}
 .quizresult .sharebtn{margin:14px 0 0 8px;vertical-align:middle}
 .sharemodal{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.82)}
-.sharebox{position:relative;width:min(480px,100%);max-height:92dvh;overflow:auto;background:#0a0a0c;color:var(--ink);padding:0 18px 18px;border:1px solid var(--acc-dim);clip-path:var(--cut);box-shadow:0 18px 60px rgba(0,0,0,.7)}
+.sharebox{position:relative;width:min(480px,100%);max-height:92dvh;overflow:auto;overscroll-behavior:contain;background:#0a0a0c;color:var(--ink);padding:0 18px 18px;border:1px solid var(--acc-dim);clip-path:var(--cut);box-shadow:0 18px 60px rgba(0,0,0,.7)}
 .sharebox::before{content:"";display:block;height:8px;margin:0 -18px 14px;background:var(--stripe)}
-.sharehead{display:flex;align-items:center;gap:10px;margin-bottom:14px;font-family:var(--mono)}
-.sharehead-logo{width:34px;height:34px;background:url(/assets/images/logo.png) center/contain no-repeat}
-.sharehead-name{color:#fff;font-size:19px;letter-spacing:.18em}
-.sharehead-host{margin-left:auto;color:var(--acc2);font-size:13px;letter-spacing:.08em}
-.shareclose{position:absolute;top:16px;right:12px;border:1px solid var(--line);background:#000;color:var(--acc);width:34px;height:34px;font-size:20px;line-height:1;cursor:pointer;clip-path:var(--cut-sm)}
+.shareclose{display:block;margin:0 0 10px auto;border:1px solid var(--line);background:#000;color:var(--acc);width:34px;height:34px;font-size:20px;line-height:1;cursor:pointer;clip-path:var(--cut-sm)}
 .shareclose:hover{background:var(--redbg);color:#fff;border-color:var(--redbg)}
-.sharepreview img{width:100%;height:auto;display:block;border:1px solid var(--line);border-bottom:3px solid var(--acc)}
+/* Preview height is capped so the text box and buttons stay in
+   the first screen; the downloaded/shared image is full size. */
+.sharepreview img{max-width:100%;max-height:48dvh;width:auto;height:auto;display:block;margin:0 auto;border:1px solid var(--line);border-bottom:3px solid var(--acc)}
+@media(max-width:640px){.sharepreview img{max-height:44dvh}}
 .sharegen{color:var(--acc2);font-family:var(--mono);letter-spacing:.2em;text-align:center;padding:40px 0}
-.sharetext{width:100%;margin-top:14px;border:1px solid var(--line);background:#000;color:var(--ink);padding:10px;font:inherit;font-size:14px;resize:vertical;box-sizing:border-box;clip-path:var(--cut-sm)}
+.sharetext{width:100%;height:8.4em;margin-top:14px;border:1px solid var(--line);background:#000;color:var(--ink);padding:10px;font:inherit;font-size:14px;resize:vertical;box-sizing:border-box;clip-path:var(--cut-sm)}
 .sharetext:focus{border-color:var(--acc2);outline:none}
-.shareactions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+/* Primary actions stick to the modal bottom so they are always
+   reachable without scrolling, whatever the card height. */
+.shareactions{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;padding:12px 0 4px;background:#0a0a0c}
 .shareactions .offbtn{flex:1 1 auto}
 .shareplatforms{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px;margin-top:14px}
 .shareplat{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border:1px solid var(--line);background:#101013;color:var(--ink);font-family:var(--mono);font-size:13px;letter-spacing:.06em;cursor:pointer;clip-path:var(--cut-sm)}
@@ -281,8 +282,6 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .crumb{font-size:calc((12px)*var(--fscale,1))}
 }
 .sitefooter{font-size:calc((14px)*var(--fscale,1))}
-.sharehead-name{font-size:calc((19px)*var(--fscale,1))}
-.sharehead-host{font-size:calc((13px)*var(--fscale,1))}
 .shareclose{font-size:calc((20px)*var(--fscale,1))}
 .sharetext{font-size:calc((14px)*var(--fscale,1))}
 .shareplat{font-size:calc((13px)*var(--fscale,1))}

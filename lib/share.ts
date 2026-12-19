@@ -394,6 +394,7 @@ let modal: HTMLElement | null = null;
 function closeModal(): void {
 modal?.remove();
 modal = null;
+document.body.style.overflow = '';
 }
 
 export async function openShare(d: ShareData): Promise<void> {
@@ -405,7 +406,8 @@ modal.setAttribute('role', 'dialog');
 modal.setAttribute('aria-label', s(STR.shareCard));
 modal.innerHTML =
 '<div class="sharebox">' +
-'<div class="sharehead"><span class="sharehead-logo"></span><span class="sharehead-name">EVA ARCHIVE</span><span class="sharehead-host">' + SITE_HOST + '</span></div>' +
+/* No modal header: the share image itself carries the site
+   logo/name/host, so repeating it here is duplicate branding. */
 '<button class="shareclose" aria-label="' + s(STR.close) + '">×</button>' +
 '<div class="sharepreview"><p class="sharegen">' + s(STR.generating) + '</p></div>' +
 '<textarea class="sharetext" readonly rows="6"></textarea>' +
@@ -420,6 +422,8 @@ modal.innerHTML =
 '<button class="offbtn" data-act="copy">' + s(STR.copyText) + '</button>' +
 '</div></div>';
 document.body.appendChild(modal);
+/* Lock background scroll; the modal box scrolls on its own. */
+document.body.style.overflow = 'hidden';
 const ta = modal.querySelector<HTMLTextAreaElement>('.sharetext')!;
 ta.value = text;
 modal.querySelector('.shareclose')!.addEventListener('click', closeModal);
