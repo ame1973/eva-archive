@@ -420,9 +420,8 @@ ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');
     'collab list images offer 480w + 1600w srcset',
   );
   ok(
-    collabList.includes('data-full="https://') &&
-      collabList.includes('/1600/'),
-    'collab list images carry data-full for the lightbox',
+    !collabList.includes('data-full='),
+    'collab list images do not duplicate the full URL in data-full',
   );
   ok(
     !/--img:url\('https:\/\/[^']+\/1600\//.test(collabList),

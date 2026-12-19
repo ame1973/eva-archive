@@ -310,7 +310,7 @@ await page.setViewportSize({ width: 390, height: 844 });
 await goto('/zh-Hant/collab/');
 await page.waitForSelector('.collabcard', { timeout: 15000 });
 const cdnCardImg = page
-  .locator('.cardimgs img[data-full]')
+  .locator('.cardimgs img[srcset]')
   .first();
 ok((await cdnCardImg.count()) > 0, 'collab list carries CDN srcset images');
 await cdnCardImg.scrollIntoViewIfNeeded();
@@ -330,13 +330,13 @@ await goto(collabDetailHref);
 await page.waitForSelector('.detailfirst img, .detailimgs img', {
   timeout: 15000,
 });
-const detailImg = page.locator('.detailcard img[data-full]').first();
+const detailImg = page.locator('.detailcard img[srcset]').first();
 await detailImg.scrollIntoViewIfNeeded();
 await detailImg.click();
 await page.waitForTimeout(400);
 ok(
   (await page.locator('#lbImg').getAttribute('src'))?.includes('/1600/'),
-  'lightbox loads the 1600px derivative via data-full',
+  'lightbox loads the 1600px derivative from the srcset',
 );
 await page.keyboard.press('Escape');
 await page.setViewportSize({ width: 1280, height: 900 });
