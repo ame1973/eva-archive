@@ -15,7 +15,6 @@ export const GET: APIRoute = () =>
       'Allow: /',
       '',
       `Sitemap: ${SITE_URL}/sitemap.xml`,
-      `Host: ${SITE_URL}`,
       '',
     ].join('\n'),
     { headers: { 'Content-Type': 'text/plain; charset=utf-8' } },
