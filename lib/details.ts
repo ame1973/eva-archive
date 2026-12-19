@@ -10,7 +10,12 @@
  */
 import type { EvaMetadata } from './metadata';
 import news, { newsCardHtml, type NewsRecord } from './news';
-import { absoluteLanguageAlternates, absoluteUrl, siteName } from './seo';
+import {
+  absoluteLanguageAlternates,
+  absoluteUrl,
+  SITE_ID,
+  siteName,
+} from './seo';
 import { localizeHtml } from './localize';
 import {
   DEFAULT_LANG,
@@ -403,7 +408,7 @@ export function detailJsonLd(
         ...(item.publishedAt
           ? { datePublished: item.publishedAt }
           : {}),
-        isPartOf: { '@type': 'WebSite', name: siteName(lang), url: homeUrl },
+        isPartOf: { '@id': SITE_ID },
         primaryImageOfPage: absoluteUrl(item.image ?? FALLBACK_IMAGE),
         breadcrumb: { '@id': url + '#breadcrumb' },
       },

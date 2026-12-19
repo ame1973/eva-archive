@@ -293,6 +293,34 @@ ok(
 );
 const homeLd = [...home.matchAll(/application\/ld\+json">([^<]+)/g)];
 ok(homeLd.length === 2, 'home keeps site + page JSON-LD');
+/* Google site name: one WebSite node on the root homepage only,
+   with the required name + url; locale homepages declare none and
+   every page references the root entity by @id instead. */
+const siteLd = homeLd
+  .map((m) => JSON.parse(m[1]))
+  .find((b) => b['@type'] === 'WebSite');
+ok(
+  siteLd?.name === 'EVA Archive' &&
+    siteLd?.url === 'https://eva.huanxiang.io/' &&
+    siteLd?.['@id'] === 'https://eva.huanxiang.io/#website' &&
+    siteLd?.alternateName?.[0] === 'EVA 檔案' &&
+    siteLd?.alternateName?.at(-1) === 'eva.huanxiang.io',
+  'root WebSite JSON-LD declares EVA Archive site name with url',
+);
+ok(
+  home.includes('property="og:site_name" content="EVA Archive"'),
+  'root og:site_name matches WebSite name',
+);
+const zhHomeLd = [...zhHome.matchAll(/application\/ld\+json">([^<]+)/g)].map(
+  (m) => JSON.parse(m[1]),
+);
+ok(
+  zhHomeLd.length === 1 &&
+    !zhHomeLd.some((b) => b['@type'] === 'WebSite') &&
+    zhHomeLd[0]['@graph']?.[0]?.isPartOf?.['@id'] ===
+      'https://eva.huanxiang.io/#website',
+  'locale homepage declares no WebSite node, references root entity',
+);
 
 const collabSlug = slugs.collab['b1'];
 const collabDetail = requote(read(`collab/${collabSlug}/index.html`));

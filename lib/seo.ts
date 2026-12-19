@@ -17,6 +17,12 @@ import {
 
 export const SITE_URL = 'https://eva.huanxiang.io';
 export const SITE_NAME = 'EVA Archive';
+/* One WebSite entity for the whole subdomain: the full node (name,
+   url, alternate names) is declared once on the root homepage in
+   BaseLayout, and every page references it by @id. Google reads a
+   single site name per subdomain from that root node, so locale
+   homepages must not declare their own WebSite name/url. */
+export const SITE_ID = `${SITE_URL}/#website`;
 
 export const SITE_NAMES: Record<Lang, string> = {
   en: 'EVA Archive',
@@ -91,7 +97,7 @@ export function pageJsonLd({
         name,
         description,
         inLanguage: lang,
-        isPartOf: { '@type': 'WebSite', name: siteName(lang), url: homeUrl },
+        isPartOf: { '@id': SITE_ID },
         primaryImageOfPage: absoluteUrl(image),
         breadcrumb: { '@id': url + '#breadcrumb' },
       },
