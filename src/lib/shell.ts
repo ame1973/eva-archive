@@ -1,8 +1,7 @@
 /**
  * Shell constants shared by the server-rendered Astro shell
  * (src/components/SiteShell.astro) and its vanilla-JS behaviour
- * (src/scripts/client.ts). Values are carried over unchanged from
- * components/SiteShell.tsx (the Next.js shell).
+ * (src/scripts/client.ts).
  */
 
 /* Search-result category labels, dictionary keys. */
@@ -62,7 +61,7 @@ export const HOT_KEYWORDS: { label: string[]; query: string[] }[] = [
     query: ['周邊', '周邊', '周边', 'goods', 'グッズ', '굿즈', 'productos', 'produits'] },
 ];
 
-/* Main-navigation group icons (inline SVG, as in the Next shell). */
+/* Main-navigation group icons (inline SVG). */
 export const GROUP_ICONS: Record<string, string> = {
   home: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 11v5" /><path d="M12 8h.01" /></svg>',
   story: '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z" /><path d="M4 19a2 2 0 0 1 2-2h13" /></svg>',

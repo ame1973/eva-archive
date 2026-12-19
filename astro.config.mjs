@@ -1,7 +1,6 @@
-// Astro build for EVA Archive (migration branch; the Next.js app
-// stays in place until the Astro build is accepted).
+// Astro build for EVA Archive.
 //
-// URL space is identical to the Next static export: English is the
+// English is the
 // default locale and keeps the original unprefixed URLs, the other
 // seven languages are locale-prefixed, and every page is a
 // directory with an index.html (trailing-slash URLs).

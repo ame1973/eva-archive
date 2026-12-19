@@ -6,8 +6,7 @@ import type { APIRoute } from 'astro';
 import { SITE_URL } from '../../lib/seo';
 
 /* Everything crawlable (news pagination stays crawlable so crawlers
-   see its canonical; bookmarks carries a noindex meta). Same rules
-   as the Next app/robots.ts. */
+   see its canonical; bookmarks carries a noindex meta). */
 export const GET: APIRoute = () =>
   new Response(
     [

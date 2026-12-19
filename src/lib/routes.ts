@@ -1,6 +1,5 @@
 /**
- * Astro route rendering data: the same content/metadata the Next
- * routes serve (lib/route-pages.tsx), without React. Page body HTML
+ * Astro route rendering data. Page body HTML
  * comes from lib/pages.ts getPage / lib/details.ts detailPageHtml;
  * metadata from pageMetadata / detailMetadata; JSON-LD from
  * pageJsonLdFor / detailJsonLd. Server-only (build time).
@@ -33,13 +32,13 @@ export const DETAIL_SECTIONS: DetailSection[] = [
  * Slim the server-localised body HTML for the Astro build.
  *
  * Language switching is a full-page navigation to the locale URL,
- * so the data-i18n keys the Next shell used for in-page
+ * so the data-i18n keys once used for in-page
  * re-translation are dead weight here (several KB per page across
  * tens of thousands of pages). The runtime hooks that remain:
  * spoiler marking (lib/spoil-keys), the news list heading
  * (nw.listHead, rewritten per category), episode numbers
  * (summary [data-i18n$=".no"]) and scene share URLs (sc<N>.src).
- * data-detail-* carried eight-language meta for the Next shell's
+ * data-detail-* carried eight-language meta for the old shell's
  * in-page language switch; Astro renders meta per locale already.
  * data-search duplicated the search shards and has no reader.
  */
@@ -193,7 +192,7 @@ export function renderDetail(
 
 /** News listing page N (1 is also served at /news/). Each pagination
  *  page self-canonicalises with hreflang to the same page in every
- *  language, as in the Next route. */
+ *  language. */
 export function renderNewsPage(
   pageNumber: number,
   lang: Lang,

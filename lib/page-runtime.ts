@@ -411,8 +411,8 @@ interface SideLabels {
 
 /* Slim detail pages carry an empty sidebar placeholder instead of
    server-rendered picks (detailPageHtml sidebar: 'lazy').
-   Build the same blocks lib/details.ts renders for the Next
-   build — own section first (latest for news/collaborations,
+   Build the same blocks lib/details.ts renders server-side
+   — own section first (latest for news/collaborations,
    random otherwise), latest news, then latest collaborations
    (random scenes on collaboration pages) — from the section
    pools. Labels come

@@ -49,6 +49,7 @@ npm run validate       # data schema validation
 npm run typecheck
 npm run build    # production build into dist/
 npm test               # static-output tests (needs a build first)
+npm run test:interactive  # headless-browser tests against dist/
 ```
 
 ## Commits and pull requests
