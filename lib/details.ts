@@ -8,7 +8,7 @@
  * verbatim from the existing content partials / news records — no
  * content changes. Server-only.
  */
-import type { Metadata } from 'next';
+import type { EvaMetadata } from './metadata';
 import news, { newsCardHtml, type NewsRecord } from './news';
 import { absoluteLanguageAlternates, absoluteUrl, siteName } from './seo';
 import { localizeHtml } from './localize';
@@ -337,7 +337,7 @@ const FALLBACK_IMAGE = '/assets/images/logo.png';
 export function detailMetadata(
   item: DetailItem,
   lang: Lang = DEFAULT_LANG,
-): Metadata {
+): EvaMetadata {
   const itemTitle = pickLang(item.titles, lang);
   const title = `${itemTitle} | ${siteName(lang)}`;
   const desc = (pickLang(item.descs, lang) || itemTitle).slice(0, 300);

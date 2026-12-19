@@ -10,8 +10,8 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const SITE_URL = 'https://eva.huanxiang.io';
-/* Output directory: Next export (out/, default) or Astro (dist/). */
-const outDir = process.argv[2] ?? 'out';
+/* Output directory (dist/ by default). */
+const outDir = process.argv[2] ?? 'dist';
 const shardDir = join(process.cwd(), outDir, 'sitemap');
 const indexPath = join(process.cwd(), outDir, 'sitemap.xml');
 

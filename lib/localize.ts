@@ -188,7 +188,6 @@ function localizeAttributes(html: string, lang: Lang): string {
       if (
         href.startsWith('//') ||
         href.startsWith('/assets/') ||
-        href.startsWith('/_next/') ||
         /\.(?:json|js|css|png|jpg|jpeg|gif|svg|ico|xml|txt|webmanifest)(?:[?#]|$)/.test(
           href,
         )

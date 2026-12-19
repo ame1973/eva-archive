@@ -11,7 +11,7 @@ import {
   sectionName,
   type DetailSection,
 } from '../../../lib/details';
-import { BUILD_TIME } from '../../lib/metadata';
+import { BUILD_TIME } from '../../../lib/metadata';
 import { PREFERENCES_INIT_FN } from '../../lib/prefs';
 import { FONT_HREF } from '../../lib/shell';
 import { shellFootHtml, shellTopHtml } from '../../lib/shell-html';

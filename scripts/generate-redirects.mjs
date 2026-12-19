@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Write tiny static redirect stubs into out/ after `next build`:
+ * Write tiny static redirect stubs into dist/ after the build:
  *
  *   - old code-id detail URLs (/news/eva-12345/) -> slug URLs
  *   - moved collaboration URLs (/impact/<id|slug>/) -> /collab/<slug>/
@@ -8,12 +8,11 @@
  *     (one stub per record, language chosen by script at runtime
  *     instead of eight per-language stubs)
  *
- * in every language. These used to be Next routes, which meant
- * ~35k extra statically generated pages (half the build), each
- * shipping the full site shell (~76KB per stub directory). A stub
- * only needs a canonical, noindex and a meta refresh, so it is
- * written directly here (~0.5KB) and the Next routes generate
- * only real detail pages. Existing files are never overwritten,
+ * in every language. As generated routes these would be ~35k
+ * extra pages (half the build), each shipping the full site shell
+ * (~76KB per stub directory). A stub only needs a canonical,
+ * noindex and a meta refresh, so it is written directly here
+ * (~0.5KB). Existing files are never overwritten,
  * so a stub can never shadow a real page on an id/slug collision.
  */
 import fs from 'node:fs';
@@ -21,10 +20,10 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-/* Output directory: Next export (out/, default) or Astro (dist/). */
-const outDir = path.join(root, process.argv[2] ?? 'out');
+/* Output directory (dist/ by default). */
+const outDir = path.join(root, process.argv[2] ?? 'dist');
 if (!fs.existsSync(outDir)) {
-  console.error(`generate-redirects: ${process.argv[2] ?? 'out'}/ missing, run the build first`);
+  console.error(`generate-redirects: ${process.argv[2] ?? 'dist'}/ missing, run the build first`);
   process.exit(1);
 }
 
