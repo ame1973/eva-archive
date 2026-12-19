@@ -157,10 +157,7 @@ content/pages/              Page content modules, one per view
 data/
   i18n/                     Translation dictionaries, split by topic.
                             Values are [zh-Hant, yue, zh-Hans, en, ja,
-                            ko, es, fr]; the yue slot is a retained
-                            placeholder (Cantonese is no longer
-                            rendered or maintained) and new entries
-                            copy the zh-Hant string into it.
+                            ko, es, fr].
   news/                     Latest-news records, one JSON file per item
                             (data/news/<id>.json). Adding news means
                             adding one such file only — no code changes;
