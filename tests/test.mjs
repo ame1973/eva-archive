@@ -319,11 +319,14 @@ ok(
 );
 /* Article structured data (2026-12-20): news/collab/impact detail
    pages carry an Article node authored/published by the EVA
-   Archive organisation. datePublished comes only from addedAt
-   (site first-published date), never the source publishedAt;
-   dateModified only from updatedAt; image only when the record
-   has a real image (never the brand fallback). Samples are
-   derived from the data, not hard-coded. */
+   Archive organisation. datePublished is the record's source
+   publishedAt (the visible date), falling back to addedAt and
+   omitted when neither exists; WebPage datePublished and
+   article:published_time report the same date. dateModified
+   only from updatedAt, omitted when it would predate
+   datePublished; image only when the record has a real image
+   (never the brand fallback). Samples are derived from the
+   data, not hard-coded. */
 {
   const readRecords = (dir) =>
     fs
@@ -359,15 +362,25 @@ ok(
       article.headline && article.inLanguage === lang,
       `${section} ${record.id} Article headline + inLanguage`,
     );
+    const expectedPublished = record.publishedAt ?? record.addedAt;
     ok(
-      record.addedAt
-        ? article.datePublished === record.addedAt
+      expectedPublished
+        ? article.datePublished === expectedPublished
         : !('datePublished' in article),
-      `${section} ${record.id} Article datePublished only from addedAt`,
+      `${section} ${record.id} Article datePublished = publishedAt ?? addedAt`,
     );
     ok(
-      record.updatedAt
-        ? article.dateModified === record.updatedAt
+      node('WebPage').datePublished === article.datePublished,
+      `${section} ${record.id} WebPage/Article datePublished agree`,
+    );
+    const expectedModified =
+      record.updatedAt &&
+      (!expectedPublished || record.updatedAt >= expectedPublished)
+        ? record.updatedAt
+        : undefined;
+    ok(
+      expectedModified
+        ? article.dateModified === expectedModified
         : !('dateModified' in article),
       `${section} ${record.id} Article dateModified only from updatedAt`,
     );
@@ -393,6 +406,55 @@ ok(
   ok(!collabNode('Event'), 'collab detail has no Event node');
   const impactId = Object.keys(impactMeta)[0];
   checkArticle('impact', { id: impactId, ...impactMeta[impactId] });
+  /* A legacy (pre-2026) news record carries its source date as
+     datePublished in every language, matching published_time. */
+  const legacyNews = newsRecords.find(
+    (r) => r.publishedAt?.startsWith('2022-') && !r.addedAt,
+  );
+  ok(legacyNews, 'legacy 2022 news sample exists');
+  for (const lang of LANGS) {
+    const { article } = checkArticle('news', legacyNews, lang);
+    ok(
+      article.datePublished === legacyNews.publishedAt,
+      `legacy news Article datePublished = publishedAt (${lang})`,
+    );
+  }
+  const legacyHtml = read(
+    `news/${slugs.news[legacyNews.id] ?? legacyNews.id}/index.html`,
+  );
+  ok(
+    legacyHtml.includes(
+      `property="article:published_time" content="${legacyNews.publishedAt}"`,
+    ),
+    'legacy news article:published_time matches datePublished',
+  );
+  /* No publishedAt and no addedAt: datePublished omitted, never
+     invented (collab + impact samples derived from the data). */
+  const datelessCollab = collabRecords.find(
+    (r) => !r.publishedAt && !r.addedAt,
+  );
+  if (datelessCollab) checkArticle('collab', datelessCollab);
+  const datelessImpactId = Object.keys(slugs.impact).find(
+    (id) => !impactMeta[id]?.publishedAt && !impactMeta[id]?.addedAt,
+  );
+  if (datelessImpactId) {
+    checkArticle('impact', {
+      id: datelessImpactId,
+      ...(impactMeta[datelessImpactId] ?? {}),
+    });
+  }
+  /* Fallback: a record with addedAt but no publishedAt reports
+     addedAt (none in the current data; the derived expectation
+     in checkArticle covers it when one appears). */
+  const fallbackRecord =
+    newsRecords.find((r) => !r.publishedAt && r.addedAt) ??
+    collabRecords.find((r) => !r.publishedAt && r.addedAt);
+  if (fallbackRecord) {
+    checkArticle(
+      newsRecords.includes(fallbackRecord) ? 'news' : 'collab',
+      fallbackRecord,
+    );
+  }
   for (const section of ['codex', 'scenes', 'people']) {
     const id = Object.keys(slugs[section])[0];
     ok(
