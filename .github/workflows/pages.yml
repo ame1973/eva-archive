@@ -145,21 +145,32 @@ jobs:
           DATA_HASH: ${{ steps.stage.outputs.hash }}
         run: |
           base="https://huanxiang-eva-data.pages.dev/v1/$DATA_HASH"
-          for attempt in $(seq 1 24); do
-            headers=$(curl -sS -I -H 'Origin: https://eva.huanxiang.io' "$base/search/en/manifest.json" || true)
-            if echo "$headers" | grep -qi '^HTTP/.* 200'; then break; fi
-            echo "attempt $attempt: manifest not ready yet"
+          # A fresh deployment's assets and _headers rules do not
+          # reach every edge at the same instant, so retry the
+          # whole assertion set for up to three minutes before
+          # failing the workflow.
+          verify() {
+            headers=$(curl -sS -I -H 'Origin: https://eva.huanxiang.io' "$base/search/en/manifest.json") || return 1
+            echo "$headers"
+            echo "$headers" | grep -qi '^HTTP/.* 200' || return 1
+            echo "$headers" | grep -qi '^access-control-allow-origin: https://eva.huanxiang.io' || return 1
+            echo "$headers" | grep -qi '^cache-control:.*immutable' || return 1
+            current_headers=$(curl -sS -I -H 'Origin: https://eva.huanxiang.io' 'https://huanxiang-eva-data.pages.dev/v1/current.json') || return 1
+            echo "$current_headers"
+            echo "$current_headers" | grep -qi '^access-control-allow-origin: https://eva.huanxiang.io' || return 1
+            echo "$current_headers" | grep -qi '^cache-control:.*max-age=60' || return 1
+            curl -sS 'https://huanxiang-eva-data.pages.dev/v1/current.json' | grep -F "\"version\": \"$DATA_HASH\""
+          }
+          for attempt in $(seq 1 36); do
+            if verify; then
+              echo "data deployment verified (attempt $attempt)"
+              exit 0
+            fi
+            echo "attempt $attempt: data deployment not verified yet"
             sleep 5
           done
-          echo "$headers"
-          echo "$headers" | grep -qi '^HTTP/.* 200'
-          echo "$headers" | grep -qi '^access-control-allow-origin: https://eva.huanxiang.io'
-          echo "$headers" | grep -qi '^cache-control:.*immutable'
-          current_headers=$(curl -sS -I -H 'Origin: https://eva.huanxiang.io' 'https://huanxiang-eva-data.pages.dev/v1/current.json')
-          echo "$current_headers"
-          echo "$current_headers" | grep -qi '^access-control-allow-origin: https://eva.huanxiang.io'
-          echo "$current_headers" | grep -qi '^cache-control:.*max-age=60'
-          curl -sS 'https://huanxiang-eva-data.pages.dev/v1/current.json' | grep -F "\"version\": \"$DATA_HASH\""
+          echo "::error::data deployment verification failed after 36 attempts"
+          exit 1
       # The data now lives on the CDN; dist/ ships without it.
       - name: Remove data tree from dist
         env:
