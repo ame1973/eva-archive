@@ -13,9 +13,12 @@
      with stale copies; visited files stay available offline.
    - Everything else same-origin GET (search shards, feeds):
      stale-while-revalidate.
-   Bump VERSION when this file's logic changes; old caches are
-   deleted on activate. */
-const VERSION = 'v4';
+   Cache sizes are capped (oldest entries trimmed first) so
+   browsing the archive cannot grow storage without bound, and
+   only this site's own caches are ever deleted. Bump VERSION
+   when this file's logic changes; old caches are deleted on
+   activate. */
+const VERSION = 'v5';
 const SHELL_CACHE = 'eva-shell-' + VERSION;
 const ASSET_CACHE = 'eva-assets-' + VERSION;
 const PAGE_CACHE = 'eva-pages-' + VERSION;
@@ -44,12 +47,63 @@ self.addEventListener('activate', (event) => {
       .keys()
       .then((keys) =>
         Promise.all(
-          keys.filter((k) => !keep.includes(k)).map((k) => caches.delete(k)),
+          keys
+            .filter((k) => k.startsWith('eva-') && !keep.includes(k))
+            .map((k) => caches.delete(k)),
         ),
       )
       .then(() => self.clients.claim()),
   );
 });
+
+/* Entry caps per cache. PAGE_CACHE also holds data shards, so
+   its page cap counts navigations (HTML) only and shards get a
+   separate allowance; ASSET_CACHE covers hashed JS/CSS, fonts
+   and same-origin images. */
+const PAGE_LIMIT = 60;
+const DATA_LIMIT = 120;
+const ASSET_LIMIT = 300;
+
+function isPageRequest(url) {
+  return url.pathname.endsWith('/') || url.pathname.endsWith('.html');
+}
+
+/* Trim a cache to its cap, oldest entries first (Cache Storage
+   keys are in insertion order). Best-effort: quota or storage
+   errors must never break the fetch that triggered the trim. */
+async function trimCache(cacheName, limit, match) {
+  try {
+    const cache = await caches.open(cacheName);
+    const keys = await cache.keys();
+    const mine = match
+      ? keys.filter((request) => match(new URL(request.url)))
+      : keys;
+    const excess = mine.length - limit;
+    for (let i = 0; i < excess; i++) await cache.delete(mine[i]);
+  } catch {
+    /* storage unavailable: serving continues uncached */
+  }
+}
+
+function trimPageCache() {
+  return Promise.all([
+    trimCache(PAGE_CACHE, PAGE_LIMIT, isPageRequest),
+    trimCache(
+      PAGE_CACHE,
+      DATA_LIMIT,
+      (url) => !isPageRequest(url),
+    ),
+  ]);
+}
+
+/* Cache a response copy without ever rejecting: a full quota
+   or unavailable storage leaves the network response intact. */
+function safePut(cacheName, request, response) {
+  return caches
+    .open(cacheName)
+    .then((cache) => cache.put(request, response))
+    .catch(() => {});
+}
 
 function isHashedAsset(url) {
   return (
@@ -78,11 +132,13 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches
-            .open(PAGE_CACHE)
-            .then((cache) => cache.put(request, copy))
-            .catch(() => {});
+          if (response.ok) {
+            event.waitUntil(
+              safePut(PAGE_CACHE, request, response.clone()).then(
+                trimPageCache,
+              ),
+            );
+          }
           return response;
         })
         .catch(async () => {
@@ -102,7 +158,13 @@ self.addEventListener('fetch', (event) => {
         const cached = await cache.match(request);
         if (cached) return cached;
         const response = await fetch(request);
-        if (response.ok) cache.put(request, response.clone());
+        if (response.ok) {
+          event.waitUntil(
+            safePut(ASSET_CACHE, request, response.clone()).then(() =>
+              trimCache(ASSET_CACHE, ASSET_LIMIT),
+            ),
+          );
+        }
         return response;
       }),
     );
@@ -115,7 +177,13 @@ self.addEventListener('fetch', (event) => {
         const cached = await cache.match(request);
         const network = fetch(request)
           .then((response) => {
-            if (response.ok) cache.put(request, response.clone());
+            if (response.ok) {
+              event.waitUntil(
+                safePut(ASSET_CACHE, request, response.clone()).then(
+                  () => trimCache(ASSET_CACHE, ASSET_LIMIT),
+                ),
+              );
+            }
             return response;
           })
           .catch(() => cached);
@@ -138,11 +206,11 @@ self.addEventListener('fetch', (event) => {
       fetch(request)
         .then((response) => {
           if (response.ok) {
-            const copy = response.clone();
-            caches
-              .open(PAGE_CACHE)
-              .then((cache) => cache.put(request, copy))
-              .catch(() => {});
+            event.waitUntil(
+              safePut(PAGE_CACHE, request, response.clone()).then(
+                trimPageCache,
+              ),
+            );
           }
           return response;
         })
@@ -161,10 +229,15 @@ self.addEventListener('fetch', (event) => {
       const cached = await cache.match(request);
       const network = fetch(request)
         .then((response) => {
-          if (response.ok) cache.put(request, response.clone());
+          if (response.ok) {
+            event.waitUntil(
+              safePut(PAGE_CACHE, request, response.clone()).then(
+                trimPageCache,
+              ),
+            );
+          }
           return response;
         })
-        .catch(() => cached);
       return cached || network;
     }),
   );
