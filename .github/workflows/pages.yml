@@ -72,7 +72,7 @@ jobs:
       - uses: actions/cache@v6
         with:
           path: .cache/fonts
-          key: ${{ runner.os }}-shippori-bee99a242f32128e
+          key: ${{ runner.os }}-fonts-bee99a242f32128e-050080d9255a8680-11f8d5de6f1b7919
       - name: Font charset check
         run: |
           set +e
@@ -80,7 +80,7 @@ jobs:
           code=$?
           set -e
           if [ "$code" -eq 2 ]; then
-            echo "::warning::Site charset changed; regenerating Shippori subsets for this build. Run python3 scripts/generate-font-subsets.py locally and commit the result."
+            echo "::warning::Site charset changed; regenerating font subsets for this build. Run python3 scripts/generate-font-subsets.py locally and commit the result."
             pip install --quiet fonttools==4.46.0 brotli==1.1.0
             python3 scripts/generate-font-subsets.py
           elif [ "$code" -ne 0 ]; then

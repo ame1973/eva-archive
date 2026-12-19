@@ -6,8 +6,8 @@
   --line:#37332b; --acc:#ff7b00; --acc-dim:#a35a14; --acc2:#9be15d;
   --red:#ff3b30; --redbg:#c8000f; --amber:#ffb000; --chip:#17171b;
   --purple:#7b3fd4; --navbg:rgba(5,5,5,.96);
-  --serif:"Abril Fatface","Shippori Mincho B1","Noto Serif TC","Songti TC","PMingLiU",serif;
-  --mono:"Abril Fatface","Shippori Mincho B1","Noto Serif TC",serif;
+  --serif:"Abril Fatface","Shippori Mincho B1","Songti TC","PMingLiU",serif;
+  --mono:"Abril Fatface","Shippori Mincho B1",serif;
   --cut:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));
   --cut-sm:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,9px 100%,0 calc(100% - 9px));
   /* Hazard stripe: solid orange/dark blocks. The dark block must
@@ -31,7 +31,7 @@ body{margin:0;color:var(--ink);
   background-color:var(--bg);
   background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2751.96%27%20height%3D%2790%27%20viewBox%3D%270%200%2051.96%2090%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23ff7b00%27%20stroke-opacity%3D%270.09%27%20stroke-width%3D%271%27%3E%3Cpolygon%20points%3D%2725.98%2C0.00%2051.96%2C15.00%2051.96%2C45.00%2025.98%2C60.00%20-0.00%2C45.00%200.00%2C15.00%27%2F%3E%3Cpolygon%20points%3D%270.00%2C45.00%2025.98%2C60.00%2025.98%2C90.00%200.00%2C105.00%20-25.98%2C90.00%20-25.98%2C60.00%27%2F%3E%3Cpolygon%20points%3D%2751.96%2C45.00%2077.94%2C60.00%2077.94%2C90.00%2051.96%2C105.00%2025.98%2C90.00%2025.98%2C60.00%27%2F%3E%3Cpolygon%20points%3D%270.00%2C-45.00%2025.98%2C-30.00%2025.98%2C-0.00%200.00%2C15.00%20-25.98%2C-0.00%20-25.98%2C-30.00%27%2F%3E%3Cpolygon%20points%3D%2751.96%2C-45.00%2077.94%2C-30.00%2077.94%2C-0.00%2051.96%2C15.00%2025.98%2C-0.00%2025.98%2C-30.00%27%2F%3E%3Cpolygon%20points%3D%2725.98%2C90.00%2051.96%2C105.00%2051.96%2C135.00%2025.98%2C150.00%20-0.00%2C135.00%200.00%2C105.00%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
   background-size:51.96px 90px;
-  font-family:"Abril Fatface","Shippori Mincho B1","Noto Serif TC","Songti TC",serif;
+  font-family:"Abril Fatface","Shippori Mincho B1","Songti TC",serif;
   line-height:1.8;font-size:16px;padding-bottom:calc(66px + var(--safe-b))}
 body.has-sub{padding-bottom:calc(112px + var(--safe-b))}
 /* MAGI screen scanlines */
@@ -658,9 +658,9 @@ body.has-sub .backtop{bottom:calc(124px + var(--safe-b))}
 /* ---------- Multilingual layout ---------- */
 html[lang="zh-Hans"]{--serif:"Abril Fatface","Shippori Mincho B1","Noto Serif SC","Songti SC","SimSun",serif}
 html[lang="zh-Hans"] body{font-family:"Abril Fatface","Shippori Mincho B1","Noto Serif SC","Songti SC",serif}
-html[lang="ja"]{--serif:"Abril Fatface","Shippori Mincho B1","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
-html[lang="ja"] body{font-family:"Abril Fatface","Shippori Mincho B1","Noto Serif JP","Hiragino Mincho ProN",serif}
-html[lang="en"]{--serif:"Abril Fatface","Shippori Mincho B1","Noto Serif TC",Georgia,serif}
+html[lang="ja"]{--serif:"Abril Fatface","Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif}
+html[lang="ja"] body{font-family:"Abril Fatface","Shippori Mincho B1","Hiragino Mincho ProN",serif}
+html[lang="en"]{--serif:"Abril Fatface","Shippori Mincho B1",Georgia,serif}
 .toolbar .in{flex-wrap:wrap}
 .langwrap{flex:0 0 auto;display:flex;align-items:center;gap:6px}
 .langwrap .langlabel{font-family:var(--mono);color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.18em}

@@ -11,7 +11,7 @@
  * Slim pages (detail + news pagination, ~36k generated pages) keep
  * only the essential SEO head server-rendered — title, description,
  * canonical, hreflang, OG/Twitter, concise JSON-LD — and load the
- * shared shell, preferences init and font stylesheet from the
+ * shared shell and preferences init from the
  * cached per-language shell asset (/shell/<lang>.js) instead of
  * repeating them in every page. No-JS readers still get the full
  * content, title and links, plus a minimal noscript nav; the
@@ -22,7 +22,6 @@ import type { Lang } from '../../lib/locale';
 import { absoluteUrl } from '../../lib/seo';
 import { BUILD_TIME, type EvaMetadata } from '../../lib/metadata';
 import { PREFERENCES_INIT } from '../lib/prefs';
-import { FONT_HREF } from '../lib/shell';
 import { noscriptNavHtml } from '../lib/shell-html';
 /* Original stylesheets, verbatim and in the original order
    (components/content/features are placeholder comments; all rules
@@ -157,15 +156,6 @@ const jsonLdText = (data: object) =>
     {
       !slim && (
         <Fragment>
-          <link rel="preconnect" href="https://fonts.googleapis.com" />
-          <link
-            rel="preconnect"
-            href="https://fonts.gstatic.com"
-            crossorigin="anonymous"
-          />
-          {/* Only this language's families.
-              Slim pages get the same stylesheet from the shell asset. */}
-          <link href={FONT_HREF[lang]} rel="stylesheet" />
           <link
             rel="alternate"
             type="application/rss+xml"
@@ -189,7 +179,7 @@ const jsonLdText = (data: object) =>
     {
       slim ? (
         <Fragment>
-          {/* Blocking shell asset: preferences init, font stylesheet
+          {/* Blocking shell asset: preferences init
               and shell top are in place before <main> is parsed, so
               there is no layout shift. The client runtime appends
               the footer via __evaShell.foot(). */}
