@@ -1103,6 +1103,9 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 .footnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .collabcatnav{margin:4px 0 12px}
 .collabcatnav a[aria-current="page"]{background:var(--acc);border-color:var(--acc);color:#000}
+.newsyearnav{margin:4px 0 8px;gap:6px}
+.newsyearnav a{padding:8px 11px;font-family:var(--mono);text-decoration:none}
+.newsyearnav a[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:#000}
 .footnav :is(button,a){background:var(--chip);border:1px solid var(--line);color:var(--ink);
   clip-path:var(--cut-sm);min-height:40px;padding:8px 15px;font-size:14px;font-weight:700}
 .footnav :is(button,a):hover{border-color:var(--acc);color:var(--acc)}

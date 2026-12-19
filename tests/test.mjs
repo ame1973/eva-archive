@@ -13,6 +13,7 @@ import path from 'node:path';
 import assert from 'node:assert';
 import { execFileSync } from 'node:child_process';
 import { detailRecordIds } from '../scripts/detail-records.mjs';
+import { newsYearStarts } from '../scripts/news-years.mjs';
 
 const D = 'dist';
 let pass = 0;
@@ -181,6 +182,135 @@ ok(
   ),
   'news page 1 canonicalises to /news/',
 );
+
+/* ---- news year jumps + pager ±10/±20 (2026-12-20) ---- */
+{
+  /* Fixture: year starting mid-page, two years starting on the
+     same page, last year, invalid dates skipped. */
+  const fixture = [
+    ...Array(35).fill('2026-06-01'),
+    ...Array(10).fill('2025-06-01'),
+    '2024-01-01',
+    '',
+    'unknown',
+  ];
+  assert.deepEqual(newsYearStarts(fixture, 30), [
+    { year: '2026', page: 1 },
+    { year: '2025', page: 2 },
+    { year: '2024', page: 2 },
+  ]);
+  pass++;
+  console.log('ok - newsYearStarts mid-page year boundary fixture');
+  /* Fixture: year starting exactly at a page boundary. */
+  assert.deepEqual(
+    newsYearStarts([...Array(30).fill('2026-01-01'), '2025-12-31'], 30),
+    [
+      { year: '2026', page: 1 },
+      { year: '2025', page: 2 },
+    ],
+  );
+  pass++;
+  console.log('ok - newsYearStarts exact page boundary fixture');
+  assert.deepEqual(newsYearStarts([], 30), []);
+  pass++;
+  console.log('ok - newsYearStarts empty fixture');
+
+  /* Expected starts derived from the data in listing order
+     (publishedAt desc, id desc — lib/news.ts loadNews). */
+  const sortKey = (d) => {
+    const [y = '', m = '00', day = '00'] = String(d ?? '').split('-');
+    return `${y}-${m}-${day}`;
+  };
+  const records = fs
+    .readdirSync('data/news')
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => JSON.parse(fs.readFileSync(`data/news/${f}`, 'utf8')))
+    .sort(
+      (a, b) =>
+        sortKey(b.publishedAt).localeCompare(sortKey(a.publishedAt)) ||
+        b.id.localeCompare(a.id),
+    );
+  const expectedYears = newsYearStarts(
+    records.map((r) => r.publishedAt),
+    30,
+  );
+  const yearHref = (lang, page) =>
+    `/${prefix(lang)}news/${page <= 1 ? '' : `${page}/`}`;
+  const yearLinks = (html) =>
+    [...html.matchAll(/<a href="([^"]+)" data-year="(\d{4})" data-year-page="(\d+)"([^>]*)>/g)].map(
+      (m) => ({ href: m[1], year: m[2], page: Number(m[3]), rest: m[4] }),
+    );
+
+  for (const lang of LANGS) {
+    const html = requote(read(`${prefix(lang)}news/index.html`));
+    const links = yearLinks(html);
+    ok(
+      links.length === expectedYears.length &&
+        links.every(
+          (l, i) =>
+            l.year === expectedYears[i].year &&
+            l.page === expectedYears[i].page &&
+            l.href === yearHref(lang, l.page),
+        ),
+      `${lang} news year jumps match data-derived start pages`,
+    );
+    ok(
+      links[0].rest.includes('aria-current="true"') &&
+        links.slice(1).every((l) => !l.rest.includes('aria-current')),
+      `${lang} news page 1 marks newest year current`,
+    );
+  }
+
+  /* Deep page: current marker is the year section the page is in. */
+  const deep = expectedYears[Math.floor(expectedYears.length / 2)];
+  const deepHtml = requote(read(`zh-Hant/news/${deep.page}/index.html`));
+  const deepCurrent = yearLinks(deepHtml)
+    .filter((l) => l.rest.includes('aria-current="true"'))
+    .map((l) => l.year);
+  ok(
+    deepCurrent.includes(deep.year),
+    `zh-Hant news page ${deep.page} marks ${deep.year} current`,
+  );
+
+  /* Pager jumps: boundaries disabled, in-range targets exact.
+     Both pagers (top/bottom) render, hence counts of 2. */
+  const jumpCount = (html, label) =>
+    (html.match(new RegExp(`>${label.replace('»', '»')}<`, 'g')) ?? []).length;
+  ok(
+    jumpCount(newsList, '«20') === 2 &&
+      newsList.includes('pgjump pgdisabled" aria-disabled="true">«20<') &&
+      newsList.includes('pgjump pgdisabled" aria-disabled="true">«10<'),
+    'news page 1 back jumps disabled',
+  );
+  ok(
+    newsList.includes('href="/news/11/"') &&
+      newsList.includes('>10»<') &&
+      newsList.includes('href="/news/21/"') &&
+      newsList.includes('>20»<'),
+    'news page 1 forward jumps target pages 11 and 21',
+  );
+  const midPage = Math.min(50, NEWS_PAGES - 25);
+  const midHtml = requote(read(`news/${midPage}/index.html`));
+  ok(
+    [`/news/${midPage - 20}/`, `/news/${midPage - 10}/`, `/news/${midPage + 10}/`, `/news/${midPage + 20}/`].every(
+      (h) => midHtml.includes(`href="${h}"`),
+    ) && !midHtml.includes('pgjump pgdisabled'),
+    `news page ${midPage} all four jumps in range`,
+  );
+  const lastHtml = requote(read(`news/${NEWS_PAGES}/index.html`));
+  ok(
+    lastHtml.includes('pgjump pgdisabled" aria-disabled="true">10»<') &&
+      lastHtml.includes('pgjump pgdisabled" aria-disabled="true">20»<') &&
+      lastHtml.includes(`href="/news/${NEWS_PAGES - 10}/"`) &&
+      lastHtml.includes(`href="/news/${NEWS_PAGES - 20}/"`),
+    'news last page forward jumps disabled, back jumps in range',
+  );
+  const zhMid = requote(read(`zh-Hant/news/${midPage}/index.html`));
+  ok(
+    zhMid.includes(`href="/zh-Hant/news/${midPage + 20}/"`),
+    'zh-Hant pager jump href localised',
+  );
+}
 
 /* ---- metadata samples ---- */
 const home = read('index.html');
