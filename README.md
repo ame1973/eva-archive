@@ -259,7 +259,16 @@ commercial or proprietary fonts are used anywhere.
 
 Site text is set in Abril Fatface for Latin and Shippori Mincho B1
 (weight 800) for CJK, self-hosted as subsets in `public/assets/fonts/`
-with their OFL license texts alongside.
+with their OFL license texts alongside. The Shippori subsets are
+sliced by site-charset frequency (only the characters the site
+renders, most frequent first) instead of Google Fonts' Japanese
+slicing, which cut a Traditional Chinese list page from ~4.5 MB of
+font downloads to ~1.1 MB with identical glyphs. Regenerate with
+`python3 scripts/generate-font-subsets.py` (needs fonttools + brotli;
+the full ExtraBold source is downloaded from google/fonts at a pinned
+commit and checksum-verified). CI checks the charset on every build
+and regenerates in-build if new characters appeared, so content
+batches never block on fonts; commit the regenerated files after.
 
 ## Disclaimer
 
