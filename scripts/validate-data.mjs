@@ -140,9 +140,46 @@ function checkNoInternalFields(file, r) {
     if (/^(discovery|provenance|internal)/i.test(k))
       errors.push(`${file}: internal field "${k}" must not be in a public record (keep provenance in the private ledger)`);
 }
+/* Event structured data (news only): a complete eventVenue is
+   the editorial assertion that the record is a single-venue,
+   physical, public event. Malformed venue data fails here so it
+   can never ship as a broken Event node; an absent venue simply
+   means no Event node. Collab/impact cards aggregate stops and
+   must never carry one. */
+const EVENT_STATUSES = ['scheduled', 'cancelled', 'postponed', 'rescheduled'];
+function checkEventFields(file, r, { allow }) {
+  for (const k of ['eventVenue', 'organizer', 'eventStatus']) {
+    if (r[k] != null && !allow)
+      errors.push(`${file}: ${k} is news-only (collab/impact never carry Event data)`);
+  }
+  if (!allow) return;
+  const v = r.eventVenue;
+  if (v != null) {
+    for (const k of ['name', 'streetAddress', 'addressLocality', 'addressCountry'])
+      if (!v[k] || typeof v[k] !== 'string')
+        errors.push(`${file}: eventVenue.${k} is required (complete venue or none)`);
+    if (v.addressCountry && !/^[A-Z]{2}$/.test(v.addressCountry))
+      errors.push(`${file}: eventVenue.addressCountry must be an ISO alpha-2 code`);
+    for (const k of ['addressRegion', 'postalCode'])
+      if (v[k] != null && typeof v[k] !== 'string')
+        errors.push(`${file}: eventVenue.${k} must be a string`);
+    /* Event dates come from eventPeriod and must be full
+       precision; a partial period cannot carry an Event node. */
+    if (!r.eventPeriod || !FULL_DATE_RE.test(r.eventPeriod.start || ''))
+      errors.push(`${file}: eventVenue requires a full-precision eventPeriod.start`);
+    else if (r.eventPeriod.end != null &&
+        (!FULL_DATE_RE.test(r.eventPeriod.end) || r.eventPeriod.end < r.eventPeriod.start))
+      errors.push(`${file}: eventVenue requires eventPeriod.end >= start (full dates)`);
+  }
+  if (r.organizer != null && !r.organizer.name)
+    errors.push(`${file}: organizer.name is required when organizer is present`);
+  if (r.eventStatus != null && !EVENT_STATUSES.includes(r.eventStatus))
+    errors.push(`${file}: eventStatus must be one of ${EVENT_STATUSES.join('/')}`);
+}
 for (const {file,id,r} of records('news')) {
   if (r.id !== id) errors.push(`${file}: id mismatch`);
   checkNoInternalFields(file, r);
+  checkEventFields(file, r, { allow: true });
   checkDates(file, r, { requirePublished: true });  for (const f of ['category','source']) if (!r[f]) errors.push(`${file}: missing ${f}`);
   if (!Array.isArray(r.regions) || !r.regions.length) errors.push(`${file}: regions empty`);
   checkI18n(file, r, ['date','t','short','full']);
@@ -191,6 +228,7 @@ for (const {file,id,r} of records('news')) {
 for (const {file,id,r} of records('collab')) {
   if (r.id !== id) errors.push(`${file}: id mismatch`);
   checkNoInternalFields(file, r);
+  checkEventFields(file, r, { allow: false });
   checkDates(file, r, { requirePublished: false });  if (!r.category) errors.push(`${file}: missing category`);
   if (!Array.isArray(r.regions) || !r.regions.length) errors.push(`${file}: regions empty`);
   checkI18n(file, r, ['t','o','s','p']);
@@ -200,7 +238,7 @@ for (const {file,id,r} of records('collab')) {
   }
 }
 const impactMeta = read(path.join(root,'data','impact-meta.json'));
-for (const [id, r] of Object.entries(impactMeta)) { checkDates(`data/impact-meta.json#${id}`, r, { requirePublished: false }); checkNoInternalFields(`data/impact-meta.json#${id}`, r); }
+for (const [id, r] of Object.entries(impactMeta)) { checkDates(`data/impact-meta.json#${id}`, r, { requirePublished: false }); checkNoInternalFields(`data/impact-meta.json#${id}`, r); checkEventFields(`data/impact-meta.json#${id}`, r, { allow: false }); }
 /* Cross-links: related entries are "section:id" or a bare
    same-section id, and must point at a real record (split
    sessions/regions/phases are separate, cross-linked records). */

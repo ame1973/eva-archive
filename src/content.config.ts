@@ -58,6 +58,30 @@ const news = defineCollection({
     addedAt: isoDate.nullable().optional(),
     publishedStatus,
     eventPeriod,
+    /* Single-venue physical public event venue (news only);
+       presence asserts Event structured-data eligibility. */
+    eventVenue: z
+      .object({
+        name: z.string().min(1),
+        streetAddress: z.string().min(1),
+        addressLocality: z.string().min(1),
+        addressRegion: z.string().optional(),
+        postalCode: z.string().optional(),
+        addressCountry: z.string().regex(/^[A-Z]{2}$/),
+      })
+      .nullable()
+      .optional(),
+    organizer: z
+      .object({
+        name: z.string().min(1),
+        url: z.string().optional(),
+      })
+      .nullable()
+      .optional(),
+    eventStatus: z
+      .enum(['scheduled', 'cancelled', 'postponed', 'rescheduled'])
+      .nullable()
+      .optional(),
     sources,
     related: z.array(z.string()).optional(),
     category: z.enum([

@@ -11,6 +11,8 @@
 import type { EvaMetadata } from './metadata';
 import news, {
   newsCardHtml,
+  type EventStatus,
+  type EventVenue,
   type NewsRecord,
 } from './news';
 import {
@@ -79,6 +81,11 @@ export interface DetailItem {
    *  Never the source publishedAt. */
   addedAt?: string;
   eventPeriod?: EventPeriod | null;
+  /** News only: single-venue physical public event venue. Its
+   *  presence (complete) is what allows an Event node. */
+  eventVenue?: EventVenue | null;
+  organizer?: { name: string; url?: string } | null;
+  eventStatus?: EventStatus | null;
   /** Cross-links to related records ("section:id" or same-section id):
    *  different sessions/regions/phases are separate records linked
    *  to each other, never merged into one card. */
@@ -193,6 +200,9 @@ function newsItem(r: NewsRecord): DetailItem {
     updatedAt: r.updatedAt ?? undefined,
     addedAt: r.addedAt ?? undefined,
     eventPeriod: r.eventPeriod,
+    eventVenue: r.eventVenue ?? undefined,
+    organizer: r.organizer ?? undefined,
+    eventStatus: r.eventStatus ?? undefined,
     related: r.related,
     group: r.category,
     regions: r.regions,
@@ -412,6 +422,70 @@ export function detailMetadata(
    people are reference entries and keep WebPage only. */
 const ARTICLE_SECTIONS: DetailSection[] = ['news', 'collab', 'impact'];
 
+const EVENT_STATUS_URL: Record<EventStatus, string> = {
+  scheduled: 'https://schema.org/EventScheduled',
+  cancelled: 'https://schema.org/EventCancelled',
+  postponed: 'https://schema.org/EventPostponed',
+  rescheduled: 'https://schema.org/EventRescheduled',
+};
+
+const FULL_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Event node for a news record, or null. Emitted only when the
+ *  record carries a complete eventVenue (the editorial assertion
+ *  that it is a single-venue, physical, public event) and a
+ *  full-precision eventPeriod. Dates stay date-only: opening
+ *  times are rarely confirmed and a midnight time would be
+ *  invented. No offers — ticket prices and availability go
+ *  stale, and an offers URL must be a purchasable page. */
+function eventJsonLd(
+  item: DetailItem,
+  url: string,
+  title: string,
+  description: string,
+): object | null {
+  const v = item.eventVenue;
+  const period = item.eventPeriod;
+  if (item.section !== 'news' || !v || !period) return null;
+  if (!v.name || !v.streetAddress || !v.addressLocality || !v.addressCountry)
+    return null;
+  if (!FULL_DATE.test(period.start)) return null;
+  if (period.end && (!FULL_DATE.test(period.end) || period.end < period.start))
+    return null;
+  return {
+    '@type': 'Event',
+    name: title,
+    description,
+    startDate: period.start,
+    ...(period.end ? { endDate: period.end } : {}),
+    eventStatus: EVENT_STATUS_URL[item.eventStatus ?? 'scheduled'],
+    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+    url,
+    location: {
+      '@type': 'Place',
+      name: v.name,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: v.streetAddress,
+        addressLocality: v.addressLocality,
+        ...(v.addressRegion ? { addressRegion: v.addressRegion } : {}),
+        ...(v.postalCode ? { postalCode: v.postalCode } : {}),
+        addressCountry: v.addressCountry,
+      },
+    },
+    ...(item.image ? { image: absoluteUrl(item.image) } : {}),
+    ...(item.organizer?.name
+      ? {
+          organizer: {
+            '@type': 'Organization',
+            name: item.organizer.name,
+            ...(item.organizer.url ? { url: item.organizer.url } : {}),
+          },
+        }
+      : {}),
+  };
+}
+
 export function detailJsonLd(
   item: DetailItem,
   lang: Lang = DEFAULT_LANG,
@@ -469,6 +543,8 @@ export function detailJsonLd(
       },
       ORGANIZATION,
     );
+    const event = eventJsonLd(item, url, headline, description);
+    if (event) graph.push(event);
   }
   graph.push({
     '@type': 'BreadcrumbList',
