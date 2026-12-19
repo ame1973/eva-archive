@@ -1,7 +1,7 @@
 /**
  * Assertions against the Astro build output (dist/).
  *
- * Run after `npm run build:astro` (which also writes the redirect
+ * Run after `npm run build` (which also writes the redirect
  * stubs and sitemap index): `npm test`.
  *
  * Expected counts are derived from the data files, not hard-coded,
@@ -626,7 +626,8 @@ for (const lang of LANGS) {
   ok(pilgrimage.includes('pilgrimage-map') && pilgrimage.includes('.css'), 'pilgrimage keeps MapLibre CSS');
   ok(!home.includes('pilgrimage-map'), 'home has no MapLibre CSS/JS');
   const sw = read('sw.js');
-  ok(sw.includes("VERSION = 'v5'"), 'service worker v5');
+  ok(sw.includes("VERSION = 'v6'"), 'service worker v6');
+  ok(!sw.includes('/_next/'), 'sw has no Next asset rule');
   ok(
     sw.includes('trimCache') &&
       sw.includes('PAGE_LIMIT = 60') &&

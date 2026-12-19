@@ -3,7 +3,7 @@
    - Navigations (HTML): network-first, falling back to the cached
      page, then the offline page. New deploys are picked up on the
      next online visit; nothing stale is served while online.
-   - Hashed build assets (/_astro/, /_next/static/): cache-first,
+   - Hashed build assets (/_astro/): cache-first,
      no revalidation (content-hashed names are immutable; a new
      deploy references new names from network-first HTML).
    - Images/fonts: cache-first, refreshed in background.
@@ -18,7 +18,7 @@
    only this site's own caches are ever deleted. Bump VERSION
    when this file's logic changes; old caches are deleted on
    activate. */
-const VERSION = 'v5';
+const VERSION = 'v6';
 const SHELL_CACHE = 'eva-shell-' + VERSION;
 const ASSET_CACHE = 'eva-assets-' + VERSION;
 const PAGE_CACHE = 'eva-pages-' + VERSION;
@@ -106,10 +106,7 @@ function safePut(cacheName, request, response) {
 }
 
 function isHashedAsset(url) {
-  return (
-    url.pathname.startsWith('/_astro/') ||
-    url.pathname.startsWith('/_next/static/')
-  );
+  return url.pathname.startsWith('/_astro/');
 }
 
 function isImmutableAsset(url) {

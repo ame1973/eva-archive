@@ -1,6 +1,6 @@
 /**
  * Headless-Chromium interaction tests against dist/ (run after
- * `npm run build:astro`): `npm run test:interactive`.
+ * `npm run build`): `npm run test:interactive`.
  *
  * Uses playwright-core with a locally installed Chromium
  * (CHROME_PATH, or the Playwright browser cache). External

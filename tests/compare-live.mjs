@@ -183,9 +183,8 @@ async function probe(base, urlPath, viewport) {
         headings: [...document.querySelectorAll('main h2')]
           .slice(0, 8)
           .map(text),
-        /* Exclude scripts (live Next inlines JSON-LD in body,
-           Astro puts it in head) and hidden pools (live ships
-           hidden sidebar pools, Astro fetches them lazily). */
+        /* Exclude scripts (JSON-LD placement differs between
+           builds) and hidden pools (fetched lazily). */
         mainChars: (() => {
           const main = document.querySelector('main')?.cloneNode(true);
           if (!main) return 0;
