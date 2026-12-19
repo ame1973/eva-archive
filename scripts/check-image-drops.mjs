@@ -33,11 +33,31 @@ try {
   process.exit(2);
 }
 const errors = [];
+// Merge deletions: a deleted record is allowed only when a surviving
+// changed record carries image-drop-evidence naming the deleted id
+// (its distinct images moved there, or none were distinct).
+const evidenceNotes = [];
+for (const file of changed) {
+  const abs = path.join(root, file);
+  if (!fs.existsSync(abs)) continue;
+  try {
+    const cur = JSON.parse(fs.readFileSync(abs, 'utf8'));
+    if (hasEvidence(cur)) evidenceNotes.push(String(cur.coverage.imagesOmitted));
+  } catch { /* validate reports malformed JSON */ }
+}
 for (const file of changed) {
   let old;
   try { old = JSON.parse(git('show', `${base}:${file}`)); } catch { continue; } // new record
   const abs = path.join(root, file);
-  if (!fs.existsSync(abs)) { errors.push(`${file}: record deleted (was ${included(old)} image(s)) — merges must keep images on the surviving record`); continue; }
+  if (!fs.existsSync(abs)) {
+    const deletedId = path.basename(file, '.json');
+    if (evidenceNotes.some((note) => note.includes(deletedId))) {
+      console.log(`${file}: record deleted with merge image-drop-evidence on surviving record`);
+    } else {
+      errors.push(`${file}: record deleted (was ${included(old)} image(s)) — merges must keep images on the surviving record and record image-drop-evidence naming ${deletedId} there`);
+    }
+    continue;
+  }
   const cur = JSON.parse(fs.readFileSync(abs, 'utf8'));
   const drops = [];
   if (included(cur) < included(old)) drops.push(`included images ${included(old)} -> ${included(cur)}`);
