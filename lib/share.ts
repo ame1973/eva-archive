@@ -676,9 +676,9 @@ await navigator.clipboard.writeText(text).catch(() => undefined);
 /* ---------------- button injection ---------------- */
 
 const TARGETS: [string, string][] = [
+['.collabcard', 'collab'],
 ['.newscard', 'news'],
 ['#codexgrid .cx, .detailcard .cx', 'codex'],
-['#view-collab .impactcard', 'collab'],
 ['.impactcard', 'impact'],
 ['#scenegrid .scene, .detailcard .scene', 'scenes'],
 ['#view-people .subpanel', 'people'],

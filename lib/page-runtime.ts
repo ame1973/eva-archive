@@ -1439,7 +1439,13 @@ function collabCardClientHtml(item: CollabShardItem): string {
 
 function initCollabList(disposers: (() => void)[]): void {
   const view = document.getElementById('view-collab');
-  if (!view) return;
+  /* Detail pages share the section id (view-collab) but are not
+     the list: without this guard the list waterfall built its
+     panels/load-more bar on detail pages and appended collab
+     cards on scroll (Huan, 2026-12-20). */
+  if (!view || view.classList.contains('detailview')) return;
+  if (!view.querySelector('.seg button[data-group="collab"][data-target]'))
+    return;
   const wrap = view.querySelector('.wrap') ?? view;
   const categoryBtns = Array.from(
     view.querySelectorAll<HTMLElement>(
@@ -2907,8 +2913,7 @@ export function initPageRuntime(
     if (
       document.querySelector(
         '#view-collab .grid.g2, #view-impact .subpanel .grid.g2',
-      ) ||
-      document.getElementById('view-collab')
+      )
     ) {
       void import('./masonry').then((m) => {
         if (!lazyDisposed) disposers.push(m.initOrderedMasonry());
