@@ -11,6 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { detailRecordIds } from './detail-records.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 /* Output directory (dist/ by default). */
@@ -28,8 +29,18 @@ let skipped = 0;
 const shortlinks = JSON.parse(
   fs.readFileSync(path.join(root, 'data', 'shortlinks.json'), 'utf8'),
 );
+/* Only records that still exist get a stub. A merged/deleted
+   record's code stays in the registry forever (codes are never
+   reused) but must not emit a stub pointing at a 404. */
+const liveKeys = new Set(
+  Object.entries(detailRecordIds()).flatMap(([section, ids]) =>
+    ids.map((id) => `${section}:${id}`),
+  ),
+);
 let shortWritten = 0;
+let stale = 0;
 for (const [code, key] of Object.entries(shortlinks.codes ?? {})) {
+  if (!liveKeys.has(key)) { stale += 1; continue; }
   const sep = key.indexOf(':');
   const section = key.slice(0, sep);
   const id = key.slice(sep + 1);
@@ -60,4 +71,4 @@ for (const [code, key] of Object.entries(shortlinks.codes ?? {})) {
   shortWritten += 1;
 }
 
-console.log(`short-link stubs: ${shortWritten} written, ${skipped} skipped (existing)`);
+console.log(`short-link stubs: ${shortWritten} written, ${skipped} skipped (existing), ${stale} stale codes without a live record`);
