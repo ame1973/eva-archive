@@ -112,43 +112,91 @@ export interface RenderedPage {
  * the @id/url duplication, description, isPartOf and
  * primaryImageOfPage (canonical, meta description and og:image
  * already carry those).
- * View pages keep the full graph from lib/seo.ts.
+ * Article nodes (news/collab/impact detail pages) survive
+ * in compact form: a @graph of WebPage + Article +
+ * BreadcrumbList, with the Organization inlined as
+ * author/publisher instead of a separate node — at ~37k detail
+ * pages the inlined form is smaller than @id references plus a
+ * node definition. View pages keep the full graph from
+ * lib/seo.ts; listing pages have no Article node and keep the
+ * single-object form.
  */
 export function conciseJsonLd(data: object): object {
   const graph = (data as { '@graph'?: Record<string, unknown>[] })['@graph'];
   if (!Array.isArray(graph)) return data;
   const page = graph.find((node) => node['@type'] === 'WebPage') ?? {};
   const crumbs = graph.find((node) => node['@type'] === 'BreadcrumbList');
-  const out: Record<string, unknown> = {
-    '@context': 'https://schema.org',
+  const article = graph.find((node) => node['@type'] === 'Article');
+  const org = graph.find((node) => node['@type'] === 'Organization');
+  const breadcrumb = crumbs
+    ? {
+        '@type': 'BreadcrumbList',
+        /* Section + current page only: the home item repeats the
+           site name and root URL in every detail page. */
+        itemListElement: (
+          crumbs.itemListElement as Record<string, unknown>[]
+        )
+          .slice(-2)
+          .map((item, i, all) => {
+            const entry: Record<string, unknown> = {
+              '@type': 'ListItem',
+              position: i + 1,
+              name: item.name,
+            };
+            /* The current page's own URL is the canonical; Google
+               accepts a breadcrumb whose last item omits `item`. */
+            if (i < all.length - 1) entry.item = item.item;
+            return entry;
+          }),
+      }
+    : undefined;
+  const webPage: Record<string, unknown> = {
     '@type': 'WebPage',
     name: page.name,
     inLanguage: page.inLanguage,
   };
-  if (page.datePublished) out.datePublished = page.datePublished;
-  if (crumbs) {
-    out.breadcrumb = {
-      '@type': 'BreadcrumbList',
-      /* Section + current page only: the home item repeats the
-         site name and root URL in every detail page. */
-      itemListElement: (
-        crumbs.itemListElement as Record<string, unknown>[]
-      )
-        .slice(-2)
-        .map((item, i, all) => {
-          const entry: Record<string, unknown> = {
-            '@type': 'ListItem',
-            position: i + 1,
-            name: item.name,
-          };
-          /* The current page's own URL is the canonical; Google
-             accepts a breadcrumb whose last item omits `item`. */
-          if (i < all.length - 1) entry.item = item.item;
-          return entry;
-        }),
+  if (page.datePublished) webPage.datePublished = page.datePublished;
+  if (!article) {
+    const out: Record<string, unknown> = {
+      '@context': 'https://schema.org',
+      ...webPage,
     };
+    if (breadcrumb) out.breadcrumb = breadcrumb;
+    return out;
   }
-  return out;
+  const author = org
+    ? { '@type': 'Organization', name: org.name, url: org.url }
+    : article.author;
+  const publisher = org
+    ? {
+        '@type': 'Organization',
+        name: org.name,
+        url: org.url,
+        ...(org.logo ? { logo: org.logo } : {}),
+      }
+    : article.publisher;
+  const compactArticle: Record<string, unknown> = {
+    '@type': 'Article',
+    headline: article.headline,
+    description: article.description,
+    inLanguage: article.inLanguage,
+    mainEntityOfPage: page.url,
+    isPartOf: article.isPartOf,
+    author,
+    publisher,
+  };
+  if (article.image) compactArticle.image = article.image;
+  if (article.datePublished)
+    compactArticle.datePublished = article.datePublished;
+  if (article.dateModified) compactArticle.dateModified = article.dateModified;
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      webPage,
+      compactArticle,
+      ...(breadcrumb ? [breadcrumb] : []),
+    ],
+  };
 }
 
 

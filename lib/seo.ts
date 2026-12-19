@@ -23,6 +23,17 @@ export const SITE_NAME = 'EVA Archive';
    single site name per subdomain from that root node, so locale
    homepages must not declare their own WebSite name/url. */
 export const SITE_ID = `${SITE_URL}/#website`;
+/* The archive itself as Article author/publisher (Huan, 2026-12-20:
+   the organisation, never a personal identity). Declared as a node
+   in the full detail graph; the concise slim form inlines it. */
+export const ORG_ID = `${SITE_URL}/#organization`;
+export const ORGANIZATION = {
+  '@type': 'Organization',
+  '@id': ORG_ID,
+  name: SITE_NAME,
+  url: `${SITE_URL}/`,
+  logo: `${SITE_URL}/assets/images/logo.png`,
+};
 
 export const SITE_NAMES: Record<Lang, string> = {
   en: 'EVA Archive',

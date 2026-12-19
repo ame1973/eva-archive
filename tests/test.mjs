@@ -309,13 +309,96 @@ const ldBlocks = [...detail.matchAll(/application\/ld\+json">([^<]+)/g)].map(
   (m) => JSON.parse(m[1]),
 );
 ok(ldBlocks.length === 1, 'news detail one JSON-LD block (page only)');
+const ldGraph = ldBlocks[0]['@graph'] ?? [];
+const ldNode = (type) => ldGraph.find((n) => n['@type'] === type);
 ok(
-  ldBlocks[0]['@type'] === 'WebPage' &&
-    ldBlocks[0].breadcrumb?.['@type'] === 'BreadcrumbList' &&
-    ldBlocks[0].breadcrumb.itemListElement.length === 2 &&
-    ldBlocks[0].datePublished,
+  ldNode('WebPage') &&
+    ldNode('BreadcrumbList')?.itemListElement.length === 2 &&
+    ldNode('WebPage').datePublished,
   'news detail concise JSON-LD (WebPage + breadcrumb)',
 );
+/* Article structured data (2026-12-20): news/collab/impact detail
+   pages carry an Article node authored/published by the EVA
+   Archive organisation. datePublished comes only from addedAt
+   (site first-published date), never the source publishedAt;
+   dateModified only from updatedAt; image only when the record
+   has a real image (never the brand fallback). Samples are
+   derived from the data, not hard-coded. */
+{
+  const readRecords = (dir) =>
+    fs
+      .readdirSync(dir)
+      .filter((f) => f.endsWith('.json'))
+      .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
+  const newsRecords = readRecords('data/news');
+  const collabRecords = readRecords('data/collab');
+  const impactMeta = JSON.parse(
+    fs.readFileSync('data/impact-meta.json', 'utf8'),
+  );
+  const detailLd = (section, id, lang = 'en') => {
+    const slug = slugs[section]?.[id] ?? id;
+    const html = read(`${prefix(lang)}${section}/${slug}/index.html`);
+    const blocks = [...html.matchAll(/application\/ld\+json">([^<]+)/g)].map(
+      (m) => JSON.parse(m[1]),
+    );
+    const graph = blocks.flatMap((b) => b['@graph'] ?? [b]);
+    return (type) => graph.find((n) => n['@type'] === type);
+  };
+  const checkArticle = (section, record, lang = 'en') => {
+    const node = detailLd(section, record.id, lang);
+    const article = node('Article');
+    ok(article, `${section} ${record.id} Article JSON-LD present`);
+    ok(
+      article.author?.['@type'] === 'Organization' &&
+        article.author?.name === 'EVA Archive' &&
+        article.publisher?.name === 'EVA Archive' &&
+        article.publisher?.logo,
+      `${section} ${record.id} Article author/publisher EVA Archive`,
+    );
+    ok(
+      article.headline && article.inLanguage === lang,
+      `${section} ${record.id} Article headline + inLanguage`,
+    );
+    ok(
+      record.addedAt
+        ? article.datePublished === record.addedAt
+        : !('datePublished' in article),
+      `${section} ${record.id} Article datePublished only from addedAt`,
+    );
+    ok(
+      record.updatedAt
+        ? article.dateModified === record.updatedAt
+        : !('dateModified' in article),
+      `${section} ${record.id} Article dateModified only from updatedAt`,
+    );
+    return { article, node };
+  };
+  /* News with image + updatedAt, and news with neither. */
+  const newsFull = newsRecords.find((r) => r.image && r.updatedAt);
+  const { article: newsArticle } = checkArticle('news', newsFull);
+  ok(
+    newsArticle.image && !newsArticle.image.includes('logo.png'),
+    'news Article image is the record image, not the brand fallback',
+  );
+  const newsBare = newsRecords.find((r) => !r.image && !r.updatedAt);
+  const { article: bareArticle, node: bareNode } = checkArticle(
+    'news',
+    newsBare,
+  );
+  ok(!('image' in bareArticle), 'news without image omits Article image');
+  /* Collab + impact carry Article; codex/scenes/people do not. */
+  const collabSample = collabRecords.find((r) => r.images.length);
+  const { node: collabNode } = checkArticle('collab', collabSample);
+  const impactId = Object.keys(impactMeta)[0];
+  checkArticle('impact', { id: impactId, ...impactMeta[impactId] });
+  for (const section of ['codex', 'scenes', 'people']) {
+    const id = Object.keys(slugs[section])[0];
+    ok(
+      !detailLd(section, id)('Article'),
+      `${section} detail has no Article node`,
+    );
+  }
+}
 const homeLd = [...home.matchAll(/application\/ld\+json">([^<]+)/g)];
 ok(homeLd.length === 2, 'home keeps site + page JSON-LD');
 /* Google site name: one WebSite node on the root homepage only,

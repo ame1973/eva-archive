@@ -46,6 +46,10 @@ export interface NewsRecord {
   /** Last substantive content update (YYYY-MM-DD); absent/null
    *  when never updated. Sitemap lastmod only (see lib/dates.ts). */
   updatedAt?: string | null;
+  /** Date this record's page was first published on this site
+   *  (YYYY-MM-DD), stamped at creation from 2026-12-20 on;
+   *  absent on older records. Article datePublished only. */
+  addedAt?: string | null;
   /** Event/sale/exhibition period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;
   /** Every source with its own publication date (null = unknown). */

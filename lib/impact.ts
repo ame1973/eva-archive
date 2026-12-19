@@ -29,6 +29,7 @@ export function impactDateMeta(id: string): ImpactDateMeta {
     publishedStatus: meta?.publishedStatus ?? 'unconfirmed',
     releaseAt: meta?.releaseAt ?? null,
     updatedAt: meta?.updatedAt ?? null,
+    addedAt: meta?.addedAt ?? null,
     eventPeriod: meta?.eventPeriod ?? null,
     sources: meta?.sources ?? [],
     related: meta?.related,

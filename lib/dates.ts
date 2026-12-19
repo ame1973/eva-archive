@@ -11,6 +11,8 @@
  *    not express the same day twice.
  *  - eventPeriod: when the event / sale / exhibition itself runs,
  *    shown separately and labelled as the event period.
+ *  - addedAt: when the record page was first published here
+ *    (structured data only, never displayed, never backfilled).
  * Dates may be partial (YYYY or YYYY-MM) when only that precision
  * is confirmed; unknown dates stay null and render as unconfirmed,
  * never invented. Every source carries its own publishedAt when
@@ -45,6 +47,12 @@ export interface DateMeta {
    *  updatedAt) so corrected pages can signal freshness without
    *  moving the displayed publish date. */
   updatedAt?: string | null;
+  /** Date this record's page was first published on this site
+   *  (full YYYY-MM-DD), stamped at creation from 2026-12-20 on.
+   *  Absent on older records (unknown, never backfilled). Feeds
+   *  only the Article structured-data datePublished; it is not
+   *  displayed and never replaces the source publishedAt. */
+  addedAt?: string | null;
   eventPeriod?: EventPeriod | null;
   sources?: SourceRef[];
 }

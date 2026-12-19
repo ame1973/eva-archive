@@ -59,6 +59,10 @@ export interface CollabRecord {
   /** Last substantive content update (YYYY-MM-DD); absent/null
    *  when never updated. Sitemap lastmod only (see lib/dates.ts). */
   updatedAt?: string | null;
+  /** Date this card's page was first published on this site
+   *  (YYYY-MM-DD), stamped at creation from 2026-12-20 on;
+   *  absent on older cards. Article datePublished only. */
+  addedAt?: string | null;
   /** Collaboration period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;
   /** One legacy card carries an extra closing tag; preserved so

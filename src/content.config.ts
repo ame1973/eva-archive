@@ -52,6 +52,10 @@ const news = defineCollection({
     releaseAt: isoDate.nullable().optional(),
     /* Last substantive content update; sitemap lastmod only. */
     updatedAt: isoDate.nullable().optional(),
+    /* Site first-published date, stamped at creation from
+       2026-12-20 on; absent on older records. Article
+       structured-data datePublished only. */
+    addedAt: isoDate.nullable().optional(),
     publishedStatus,
     eventPeriod,
     sources,
@@ -103,6 +107,10 @@ const collab = defineCollection({
     releaseAt: isoDate.nullable().optional(),
     /* Last substantive content update; sitemap lastmod only. */
     updatedAt: isoDate.nullable().optional(),
+    /* Site first-published date, stamped at creation from
+       2026-12-20 on; absent on older cards. Article
+       structured-data datePublished only. */
+    addedAt: isoDate.nullable().optional(),
     publishedStatus,
     eventPeriod,
     category: z.enum([
