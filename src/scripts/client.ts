@@ -934,17 +934,22 @@ let searchCat = 'all';
    shards that already loaded. */
 let searchLang: string | null = null;
 let searchShards: string[] | null = null;
-let searchSlots: (SearchEntry[] | null)[] = [];
+/* Each slot caches its entries together with the normalized
+   search haystacks built once when the shard decoded, so
+   publishing a newly landed shard only merges references
+   instead of re-lowercasing every entry loaded so far. */
+interface SearchSlot {
+  entries: SearchEntry[];
+  haystacks: string[];
+}
+let searchSlots: (SearchSlot | null)[] = [];
 let searchLoading = false;
 let searchRetryQueued = false;
 let searchIncomplete = false;
 
 function publishSearchIndex(): void {
-  const all = searchSlots.flatMap((slot) => slot ?? []);
-  searchIndex = all;
-  searchHaystacks = all.map((entry) =>
-    `${entry.title}\n${entry.text}`.toLowerCase(),
-  );
+  searchIndex = searchSlots.flatMap((slot) => slot?.entries ?? []);
+  searchHaystacks = searchSlots.flatMap((slot) => slot?.haystacks ?? []);
   renderSearch();
 }
 
@@ -1005,7 +1010,12 @@ function ensureSearchIndex(): void {
               )) as SearchEntryTuple[],
             );
             if (searchLang !== forLang) return;
-            searchSlots[i] = data;
+            searchSlots[i] = {
+              entries: data,
+              haystacks: data.map((entry) =>
+                `${entry.title}\n${entry.text}`.toLowerCase(),
+              ),
+            };
             publishSearchIndex();
           } catch {
             /* Keep whatever already loaded; the next query retries
