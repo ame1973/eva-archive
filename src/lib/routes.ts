@@ -112,8 +112,8 @@ export interface RenderedPage {
  * the @id/url duplication, description, isPartOf and
  * primaryImageOfPage (canonical, meta description and og:image
  * already carry those).
- * Article nodes (news/collab/impact detail pages) survive
- * in compact form: a @graph of WebPage + Article +
+ * Article/Event nodes (news/collab/impact detail pages) survive
+ * in compact form: a @graph of WebPage + Article (+ Event) +
  * BreadcrumbList, with the Organization inlined as
  * author/publisher instead of a separate node — at ~37k detail
  * pages the inlined form is smaller than @id references plus a
@@ -127,6 +127,7 @@ export function conciseJsonLd(data: object): object {
   const page = graph.find((node) => node['@type'] === 'WebPage') ?? {};
   const crumbs = graph.find((node) => node['@type'] === 'BreadcrumbList');
   const article = graph.find((node) => node['@type'] === 'Article');
+  const event = graph.find((node) => node['@type'] === 'Event');
   const org = graph.find((node) => node['@type'] === 'Organization');
   const breadcrumb = crumbs
     ? {
@@ -194,6 +195,7 @@ export function conciseJsonLd(data: object): object {
     '@graph': [
       webPage,
       compactArticle,
+      ...(event ? [event] : []),
       ...(breadcrumb ? [breadcrumb] : []),
     ],
   };

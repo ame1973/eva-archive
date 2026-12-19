@@ -35,6 +35,23 @@ import { dateLineHtml, dateSortKey, type EventPeriod, type PublishedStatus, type
  * explicitly. Cards, pagination and nw.r.* strings
  * are derived at build time. Server-only; never import client-side.
  */
+export interface EventVenue {
+  /** Venue name in its original wording. */
+  name: string;
+  streetAddress: string;
+  addressLocality: string;
+  addressRegion?: string;
+  postalCode?: string;
+  /** ISO 3166-1 alpha-2 country code. */
+  addressCountry: string;
+}
+
+export type EventStatus =
+  | 'scheduled'
+  | 'cancelled'
+  | 'postponed'
+  | 'rescheduled';
+
 export interface NewsRecord {
   id: string;
   /** Earliest source publication date (YYYY-MM-DD). */
@@ -52,6 +69,16 @@ export interface NewsRecord {
   addedAt?: string | null;
   /** Event/sale/exhibition period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;
+  /** Single-venue physical public event venue, captured from the
+   *  first-party source at creation time. Its presence is the
+   *  editorial assertion that this record is one such event and
+   *  may carry Event structured data; absent otherwise (never
+   *  inferred from category). News records only. */
+  eventVenue?: EventVenue | null;
+  /** Event organiser, when the first-party source names one. */
+  organizer?: { name: string; url?: string } | null;
+  /** Event status when it deviates from scheduled. */
+  eventStatus?: EventStatus | null;
   /** Every source with its own publication date (null = unknown). */
   sources: SourceRef[];
   /** Cross-links to related records ("section:id" or same-section id). */

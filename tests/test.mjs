@@ -386,9 +386,11 @@ ok(
     newsBare,
   );
   ok(!('image' in bareArticle), 'news without image omits Article image');
+  ok(!bareNode('Event'), 'news without eventVenue has no Event node');
   /* Collab + impact carry Article; codex/scenes/people do not. */
   const collabSample = collabRecords.find((r) => r.images.length);
   const { node: collabNode } = checkArticle('collab', collabSample);
+  ok(!collabNode('Event'), 'collab detail has no Event node');
   const impactId = Object.keys(impactMeta)[0];
   checkArticle('impact', { id: impactId, ...impactMeta[impactId] });
   for (const section of ['codex', 'scenes', 'people']) {
@@ -396,6 +398,30 @@ ok(
     ok(
       !detailLd(section, id)('Article'),
       `${section} detail has no Article node`,
+    );
+  }
+  /* Event structured data (2026-12-20): only news records with a
+     complete eventVenue carry an Event node, with the venue
+     address and date-only period from the record. */
+  const eventRecords = newsRecords.filter((r) => r.eventVenue);
+  ok(eventRecords.length > 0, 'eventVenue records exist');
+  for (const record of eventRecords) {
+    const node = detailLd('news', record.id);
+    const event = node('Event');
+    ok(event, `news ${record.id} Event JSON-LD present`);
+    ok(
+      event.startDate === record.eventPeriod.start &&
+        (!record.eventPeriod.end ||
+          event.endDate === record.eventPeriod.end) &&
+        event.location?.name === record.eventVenue.name &&
+        event.location?.address?.streetAddress ===
+          record.eventVenue.streetAddress &&
+        event.location?.address?.addressCountry ===
+          record.eventVenue.addressCountry &&
+        event.eventAttendanceMode ===
+          'https://schema.org/OfflineEventAttendanceMode' &&
+        !('offers' in event),
+      `news ${record.id} Event location/dates match record, no offers`,
     );
   }
 }
