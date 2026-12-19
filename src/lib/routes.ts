@@ -160,13 +160,24 @@ export function conciseJsonLd(data: object): object {
  * pools. No-JS readers keep the card, related cross-links and
  * sources. */
 
+/** The first card image on a list page is the LCP candidate:
+ *  promote it out of lazy loading (the rest stay lazy). */
+function promoteFirstImage(html: string): string {
+  return html.replace(
+    'loading="lazy"',
+    'loading="eager" fetchpriority="high"',
+  );
+}
+
 export function renderView(view: string, lang: Lang): RenderedPage | null {
   const page = getPage(view, lang);
   if (!page) return null;
   return {
     runtimeView: view,
     shellView: view,
-    html: slimHtml(page.html),
+    html: slimHtml(
+      view === 'home' ? page.html : promoteFirstImage(page.html),
+    ),
     metadata: pageMetadata(view, undefined, lang),
     jsonLd: [pageJsonLdFor(view, lang)],
   };
@@ -228,7 +239,7 @@ export function renderNewsPage(
   return {
     runtimeView: 'news',
     shellView: 'news',
-    html: slimHtml(content.html),
+    html: slimHtml(promoteFirstImage(content.html)),
     metadata,
     jsonLd: [conciseJsonLd(pageJsonLdFor('news', lang))],
     slim: true,
@@ -271,9 +282,11 @@ export function renderCollabCategoryPage(
     runtimeView: 'collab',
     shellView: 'collab',
     html: slimHtml(
-      localizeHtml(
-        uncroppedCardImages(collabCategoryPageHtml(cat, pageNumber)),
-        lang,
+      promoteFirstImage(
+        localizeHtml(
+          uncroppedCardImages(collabCategoryPageHtml(cat, pageNumber)),
+          lang,
+        ),
       ),
     ),
     metadata,
