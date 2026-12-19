@@ -73,20 +73,22 @@ return (el?.textContent || '').replace(/\s+/g, ' ').trim();
 
 /** Independent detail URL for the card (SEO + share landing page). */
 function detailPath(card: Element, section: string): string {
-/* Cards link their title to the detail page; that href (minus any
-   locale prefix) is the share landing URL. data-i18n keys are not
-   used: the Astro build strips them after server localisation. */
-const titleLink = card.querySelector<HTMLAnchorElement>('a.cardtitlelink[href]');
-if (titleLink) {
-const href = titleLink.getAttribute('href') ?? '';
-const unprefixed = href.replace(/^\/(?:zh-Hant|yue|zh-Hans|ja|ko|es|fr)(?=\/)/, '');
-if (/^\/(?:news|codex|impact|collab|scenes|people)\/[^/]+\/$/.test(unprefixed))
-return unprefixed;
-}
-/* No title link: fall back to the section listing rather than
-   bundling the whole slug table (316KB) into the share chunk
-   for an id->slug lookup. */
-return `/${section}/`;
+  /* List cards link title/cover to the detail page; that href
+     (minus any locale prefix) is the share landing URL. */
+  for (const sel of ['a.cardtitlelink[href]', 'a.cardimglink[href]']) {
+    const href = card.querySelector<HTMLAnchorElement>(sel)?.getAttribute('href') ?? '';
+    const unprefixed = href.replace(/^\/(?:zh-Hant|yue|zh-Hans|ja|ko|es|fr)(?=\/)/, '');
+    if (/^\/(?:news|codex|impact|collab|scenes|people)\/[^/]+\/$/.test(unprefixed))
+      return unprefixed;
+  }
+  /* Detail page: the card is the page itself and carries no
+     self-link, so the current URL is its detail URL. (Falling
+     back to the section listing here was the wrong-link bug.) */
+  if (card.closest('.detailcard')) {
+    const here = location.pathname.replace(/^\/(?:zh-Hant|yue|zh-Hans|ja|ko|es|fr)(?=\/)/, '');
+    if (new RegExp(`^/${section}/[^/]+/$`).test(here)) return here;
+  }
+  return `/${section}/`;
 }
 
 function extract(card: Element, section: string): ShareData {
@@ -200,7 +202,14 @@ const serif = (px: number) =>
    footer can never overlap title / quote / excerpt ---- */
 const meas = document.createElement('canvas').getContext('2d');
 if (!meas) return null;
-const imgH = contentImg ? (d.quote ? 420 : 500) : 0;
+/* Cover follows the site display rule (2026-12-18): natural
+   ratio, never cropped. Height is the image's own ratio at full
+   card width, capped; past the cap the image is contained over
+   a blurred copy of itself instead of being cropped. */
+const imgCap = d.quote ? 640 : 840;
+const imgH = contentImg
+  ? Math.min(imgCap, Math.round((W * contentImg.height) / contentImg.width))
+  : 0;
 
 let jpLines: string[] = [];
 let zhLines: string[] = [];
@@ -279,16 +288,29 @@ ctx.fillText(SITE_HOST, 216, 172);
 /* content image */
 let y = 224;
 if (contentImg) {
-const scale = Math.max(W / contentImg.width, imgH / contentImg.height);
-const dw = contentImg.width * scale;
-const dh = contentImg.height * scale;
-ctx.save();
-ctx.beginPath();
-ctx.rect(0, y, W, imgH);
-ctx.clip();
-ctx.drawImage(contentImg, (W - dw) / 2, y + (imgH - dh) / 2, dw, dh);
-ctx.restore();
-y += imgH + 44;
+  const ratio = contentImg.width / contentImg.height;
+  const containH = Math.min(imgH, W / ratio);
+  const containW = containH * ratio;
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(0, y, W, imgH);
+  ctx.clip();
+  if (containW < W - 1 || containH < imgH - 1) {
+    /* Blurred backdrop fills the capped frame (site cover rule). */
+    const bs = Math.max(W / contentImg.width, imgH / contentImg.height) * 1.15;
+    ctx.filter = 'blur(36px) brightness(0.55)';
+    ctx.drawImage(
+      contentImg,
+      (W - contentImg.width * bs) / 2,
+      y + (imgH - contentImg.height * bs) / 2,
+      contentImg.width * bs,
+      contentImg.height * bs,
+    );
+    ctx.filter = 'none';
+  }
+  ctx.drawImage(contentImg, (W - containW) / 2, y + (imgH - containH) / 2, containW, containH);
+  ctx.restore();
+  y += imgH + 44;
 } else {
 y += 20;
 }
@@ -362,14 +384,8 @@ return new Promise((resolve) => cv.toBlob(resolve, 'image/png'));
 
 /* Platform brand icons (inline SVG, currentColor). */
 const ICONS: Record<string, string> = {
-WhatsApp: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>',
-Facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4.5h-3c-2.2 0-4 1.8-4 4V11H7v3.5h3V22h3.5v-7.5h3l.5-3.5h-3.5V8.7c0-.4.3-.7.5-.7Z"/></svg>',
-X: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.3l-4.9-6.4L5.2 21H2.1l7.3-8.3L2 3h6.4l4.4 5.9L17.8 3Zm-1.1 16.1h1.7L7.6 4.8H5.8l10.9 14.3Z"/></svg>',
-Threads: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c4.6 0 8.5-3.1 9.7-7.3-.3.1-.7.2-1 .2-1.2 3.4-4.5 5.8-8.3 5.8-4.9 0-8.9-4-8.9-8.9S7.5 3.9 12.4 3.9c3.9 0 7.2 2.5 8.4 6-.4.1-.9.2-1.3.2-1-2.7-3.6-4.6-6.7-4.6-3.9 0-7 3.2-7 7s3.1 7 7 7c2.9 0 5.4-1.8 6.5-4.3.3.6.5 1.3.5 2 0 .8-.2 1.6-.5 2.3.9-.7 1.6-1.6 2.1-2.7.3-.7.5-1.5.5-2.3 0-1.2-.4-2.4-1-3.4C20.9 8.4 17 5 12.4 5c-.1 0-.3 0-.4 0Z" transform="translate(-.4 0)"/></svg>',
-Telegram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.4 18.8 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.4-4.7 8.5-7.7c.4-.3-.1-.5-.6-.2L7 13.1 2.4 11.7c-1-.3-1-1 .2-1.5l18-6.9c.8-.3 1.6.2 1.3 1.1Z"/></svg>',
-LINE: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.5 7.3 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1 1c0 .3-.2 1.2 1 .6 1.3-.6 6.8-4 9.3-6.9C23.1 13.3 22 3 12 3Zm-4.9 9.9H5.4c-.3 0-.5-.2-.5-.5V8.6c0-.3.2-.5.5-.5s.5.2.5.5v3.3h1.2c.3 0 .5.2.5.5s-.2.5-.5.5Zm2.6-.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.6c0-.3.2-.5.5-.5s.5.2.5.5v3.8Zm5.5 0c0 .2-.1.4-.3.5-.1 0-.2.1-.3 0-.2 0-.3-.1-.4-.2l-2.3-3.1v2.8c0 .3-.2.5-.5.5s-.5-.2-.5-.5V8.6c0-.2.1-.4.3-.5.2-.1.5 0 .6.2l2.3 3.1V8.6c0-.3.2-.5.5-.5s.5.2.5.5v3.8Zm3.4-3.3h-1.7v1h1.7c.3 0 .5.2.5.5s-.2.5-.5.5h-1.7v1h1.7c.3 0 .5.2.5.5s-.2.5-.5.5h-2.2c-.3 0-.5-.2-.5-.5V8.6c0-.3.2-.5.5-.5h2.2c.3 0 .5.2.5.5s-.2.5-.5.5Z"/></svg>',
 Instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9 0 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3 0-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9 0-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2Zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4Zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9Z"/></svg>',
-};
+}
 
 /* ---------------- modal ---------------- */
 
@@ -393,9 +409,11 @@ modal.innerHTML =
 '<button class="shareclose" aria-label="' + s(STR.close) + '">×</button>' +
 '<div class="sharepreview"><p class="sharegen">' + s(STR.generating) + '</p></div>' +
 '<textarea class="sharetext" readonly rows="6"></textarea>' +
-'<div class="shareplatforms">' +
-['WhatsApp','Facebook','X','Threads','Telegram','LINE','Instagram'].map((n)=>'<button class="shareplat" data-plat="'+n+'">'+ICONS[n]+'<span>'+n+'</span></button>').join('') +
-'</div><p class="shareignote">' + s(STR.igNote) + '</p>' +
+/* Only Instagram needs special handling (no web share link);
+   every other platform goes through the system share sheet
+   instead of a wall of platform buttons. */
+'<div class="shareplatforms"><button class="shareplat" data-plat="Instagram">' + ICONS.Instagram + '<span>Instagram</span></button></div>' +
+'<p class="shareignote">' + s(STR.igNote) + '</p>' +
 '<div class="shareactions">' +
 '<button class="offbtn primary" data-act="share">' + s(typeof navigator.share === 'function' ? STR.sysShare : STR.share) + '</button>' +
 '<button class="offbtn" data-act="download">' + s(STR.download) + '</button>' +
@@ -422,37 +440,21 @@ prev.appendChild(im);
 file = new File([blob], 'eva-archive-share.png', { type: 'image/png'});
 }
 
-modal.querySelectorAll('.shareplat').forEach((b) => {
-b.addEventListener('click', async () => {
-const plat = b.getAttribute('data-plat');
-const enc = encodeURIComponent;
-const urls: Record<string, string> = {
-WhatsApp: 'https://wa.me/?text=' + enc(text),
-Facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + enc(d.url) + '&quote=' + enc(text),
-X: 'https://twitter.com/intent/tweet?text=' + enc(text),
-Threads: 'https://www.threads.net/intent/post?text=' + enc(text),
-Telegram: 'https://t.me/share/url?url=' + enc(d.url) + '&text=' + enc(text),
-LINE: 'https://social-plugins.line.me/lineit/share?url=' + enc(d.url) + '&text=' + enc(text),
-};
-if (plat === 'Instagram') {
-const nav = navigator as Navigator & { canShare?: (x: { files?: File[] }) => boolean };
-try {
-if (file && nav.canShare?.({ files: [file] })) {
-await nav.share({ title: d.title, text, files: [file] });
-return;
-}
-} catch { return; }
-await navigator.clipboard.writeText(text).catch(() => undefined);
-if (blob) {
-const a = document.createElement('a');
-a.href = URL.createObjectURL(blob);
-a.download = 'eva-archive-share.png';
-a.click();
-}
-return;
-}
-if (plat && urls[plat]) window.open(urls[plat], '_blank', 'noopener,width=640,height=640');
-});
+modal.querySelector('[data-plat="Instagram"]')!.addEventListener('click', async () => {
+  const nav = navigator as Navigator & { canShare?: (x: { files?: File[] }) => boolean };
+  try {
+    if (file && nav.canShare?.({ files: [file] })) {
+      await nav.share({ title: d.title, text, files: [file] });
+      return;
+    }
+  } catch { return; }
+  await navigator.clipboard.writeText(text).catch(() => undefined);
+  if (blob) {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'eva-archive-share.png';
+    a.click();
+  }
 });
 modal.querySelector('[data-act="download"]')!.addEventListener('click', () => {
 if (!blob) return;
@@ -476,9 +478,9 @@ canShare?: (data: ShareData & { files?: File[]}) => boolean;
 };
 try {
 if (file && nav.canShare?.({ files: [file]})) {
-await nav.share({ title: d.title, text, url: d.url, files: [file]});
+await nav.share({ title: d.title, text: text.replace(d.url, '').trimEnd(), url: d.url, files: [file]});
 } else if (nav.share) {
-await nav.share({ title: d.title, text, url: d.url});
+await nav.share({ title: d.title, text: text.replace(d.url, '').trimEnd(), url: d.url});
 } else {
 ta.select();
 await navigator.clipboard.writeText(text).catch(() => undefined);
