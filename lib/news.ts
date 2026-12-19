@@ -15,6 +15,7 @@ import { slugFor } from './slugs';
 import { imageSize } from './image-size';
 import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';
 import { dateLineHtml, dateSortKey, type EventPeriod, type PublishedStatus, type SourceRef } from './dates';
+import { newsYearStarts } from '../scripts/news-years.mjs';
 
 /**
  * Latest-news records, one JSON file per item: data/news/<id>.json.
@@ -318,13 +319,57 @@ function newsPageNumbers(page: number, pages: number): (number | string)[] {
   return seq;
 }
 
+export interface NewsYearStart {
+  year: string;
+  /** Listing page holding this year's first (newest) record. */
+  page: number;
+}
+
+/* Derived from the same publishedAt-descending order the listing
+   renders (scripts/news-years.mjs), so year jumps stay correct
+   as records are added — never hard-code page numbers. */
+export const NEWS_YEAR_STARTS: NewsYearStart[] = newsYearStarts(
+  news.map((r) => r.publishedAt),
+  NEWS_PER_PAGE,
+);
+
+/** Year-jump row for the news listing: one static link per year to
+ *  the page where that year starts, so historical records are a
+ *  few clicks from the homepage instead of dozens of pager steps.
+ *  The current section is the year with the greatest start page
+ *  not past `page` (ties mark every year starting on that page).
+ *  Hrefs are localised by lib/localize.ts; the client runtime
+ *  re-marks the current year as it paginates (data-year-page). */
+export function newsYearNavHtml(page: number): string {
+  const href = (n: number) => (n <= 1 ? '/news/' : `/news/${n}/`);
+  const sectionPage = Math.max(
+    0,
+    ...NEWS_YEAR_STARTS.filter((s) => s.page <= page).map((s) => s.page),
+  );
+  const links = NEWS_YEAR_STARTS.map((s) => {
+    const current = s.page === sectionPage ? ' aria-current="true"' : '';
+    return `<a href="${href(s.page)}" data-year="${s.year}" data-year-page="${s.page}"${current}>${s.year}</a>`;
+  }).join('');
+  return `<nav class="footnav newsyearnav" data-newsyears aria-label="Browse news by year" data-i18n-aria="nw.yearLabel">${links}</nav>`;
+}
+
 /** Server-rendered pager links (real URLs, so pagination works
  *  without JS and crawlers can follow it; the client runtime
  *  re-renders the same pager for filtered views). Labels carry
- *  data-i18n keys and hrefs are localised by lib/localize.ts. */
+ *  data-i18n keys and hrefs are localised by lib/localize.ts.
+ *  ±10/±20 jumps sit outside prev/next; out-of-range jumps render
+ *  disabled, matching the prev/next convention. */
 export function newsPagerHtml(page: number, pages: number): string {
   const href = (n: number) => (n <= 1 ? '/news/' : `/news/${n}/`);
+  const jump = (delta: number, label: string, key: string): string => {
+    const target = page + delta;
+    return target >= 1 && target <= pages
+      ? `<a class="pgnav pgjump" href="${href(target)}" aria-label="${label}" data-i18n-aria="${key}">${delta < 0 ? `«${-delta}` : `${delta}»`}</a>`
+      : `<span class="pgnav pgjump pgdisabled" aria-disabled="true">${delta < 0 ? `«${-delta}` : `${delta}»`}</span>`;
+  };
   const parts: string[] = [];
+  parts.push(jump(-20, 'Jump back 20 pages', 'nw.pageBack20'));
+  parts.push(jump(-10, 'Jump back 10 pages', 'nw.pageBack10'));
   parts.push(
     page > 1
       ? `<a class="pgnav" href="${href(page - 1)}" rel="prev">‹ <span data-i18n="nw.pagePrev">Previous</span></a>`
@@ -343,6 +388,8 @@ export function newsPagerHtml(page: number, pages: number): string {
       ? `<a class="pgnav" href="${href(page + 1)}" rel="next"><span data-i18n="nw.pageNext">Next</span> ›</a>`
       : '<span class="pgnav pgdisabled" aria-disabled="true"><span data-i18n="nw.pageNext">Next</span> ›</span>',
   );
+  parts.push(jump(10, 'Jump forward 10 pages', 'nw.pageForward10'));
+  parts.push(jump(20, 'Jump forward 20 pages', 'nw.pageForward20'));
   return parts.join('');
 }
 
@@ -355,6 +402,10 @@ export function newsPageHtml(skeleton: string, page = 1): string {
   const start = (safePage - 1) * NEWS_PER_PAGE;
   const cards = news.slice(start, start + NEWS_PER_PAGE);
   return skeleton
+    .replace(
+      '<nav class="newspager"',
+      () => `${newsYearNavHtml(safePage)}\n    <nav class="newspager"`,
+    )
     .replace(
       '<!--NEWS_CARDS-->',
       () => '\n' + cards.map((r) => newsCardHtml(r)).join('\n') + '\n      ',

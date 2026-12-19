@@ -1019,6 +1019,17 @@ function renderPager(): void {
       });
       nav.appendChild(a);
     };
+    /* ±10/±20 jumps mirror the server pager (lib/news.ts). */
+    link('«20', page - 20, {
+      cls: 'pgnav pgjump',
+      disabled: page - 20 < 1,
+      aria: t('nw.pageBack20'),
+    });
+    link('«10', page - 10, {
+      cls: 'pgnav pgjump',
+      disabled: page - 10 < 1,
+      aria: t('nw.pageBack10'),
+    });
     link('‹ ' + t('nw.pagePrev'), page - 1, {
       cls: 'pgnav',
       disabled: page <= 1,
@@ -1039,6 +1050,39 @@ function renderPager(): void {
     link(t('nw.pageNext') + ' ›', page + 1, {
       cls: 'pgnav',
       disabled: page >= pages,
+    });
+    link('10»', page + 10, {
+      cls: 'pgnav pgjump',
+      disabled: page + 10 > pages,
+      aria: t('nw.pageForward10'),
+    });
+    link('20»', page + 20, {
+      cls: 'pgnav pgjump',
+      disabled: page + 20 > pages,
+      aria: t('nw.pageForward20'),
+    });
+  });
+  /* Year jumps target unfiltered listing pages, so hide the row in
+     filtered views; otherwise re-mark the current year section
+     (greatest start page not past the current page) to match the
+     server-rendered marker in lib/news.ts. */
+  document.querySelectorAll<HTMLElement>('[data-newsyears]').forEach((nav) => {
+    const filtered = newsCat !== 'all' || newsRegion !== 'all';
+    nav.hidden = filtered;
+    if (filtered) return;
+    const links = [...nav.querySelectorAll<HTMLAnchorElement>('[data-year-page]')];
+    const sectionPage = Math.max(
+      0,
+      ...links
+        .map((a) => Number(a.dataset.yearPage))
+        .filter((n) => n <= page),
+    );
+    links.forEach((a) => {
+      if (Number(a.dataset.yearPage) === sectionPage) {
+        a.setAttribute('aria-current', 'true');
+      } else {
+        a.removeAttribute('aria-current');
+      }
     });
   });
   document.querySelectorAll('[data-newspageinfo]').forEach((el) => {
