@@ -20,6 +20,7 @@ import {
 } from './seo';
 import { localizeHtml } from './localize';
 import { slugFor } from './slugs';
+import type { EvaMetadata } from './metadata';
 import {
   DEFAULT_LANG,
   LANGS,
@@ -203,7 +204,7 @@ export function pageMetadata(
   view: string,
   canonicalPath?: string,
   lang: Lang = DEFAULT_LANG,
-) {
+): EvaMetadata {
   const m = PAGE_META[view] ?? PAGE_META.home;
   const site = pickLang(
     (uiDict as Record<string, string[]>)['ui.title'],

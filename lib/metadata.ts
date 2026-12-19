@@ -1,9 +1,7 @@
 /**
  * Shape of the metadata objects produced by lib/pages.ts
- * (pageMetadata) and lib/details.ts (detailMetadata). Those helpers
- * were written for the Next.js Metadata API; the Astro layout
- * renders the same fields as plain head tags, so only the type is
- * restated here — the values come from the shared helpers.
+ * (pageMetadata) and lib/details.ts (detailMetadata). The Astro
+ * layout renders these fields as plain head tags.
  */
 export interface EvaMetadata {
   title: string;
@@ -34,6 +32,5 @@ export interface EvaMetadata {
   };
 }
 
-/** Build instant frozen for the whole build (footer last-updated),
- *  mirroring the Next build's NEXT_PUBLIC_BUILD_TIME. */
+/** Build instant frozen for the whole build (footer last-updated). */
 export const BUILD_TIME = new Date().toISOString();

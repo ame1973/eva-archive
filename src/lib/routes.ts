@@ -16,7 +16,7 @@ import {
 } from '../../lib/details';
 import { absoluteUrl } from '../../lib/seo';
 import { localizedPath, pickLang, type Lang } from '../../lib/locale';
-import type { EvaMetadata } from './metadata';
+import type { EvaMetadata } from '../../lib/metadata';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from '../../lib/spoil-keys';
 
 export const DETAIL_SECTIONS: DetailSection[] = [
@@ -158,7 +158,7 @@ export function renderView(view: string, lang: Lang): RenderedPage | null {
     runtimeView: view,
     shellView: view,
     html: slimHtml(page.html),
-    metadata: pageMetadata(view, undefined, lang) as EvaMetadata,
+    metadata: pageMetadata(view, undefined, lang),
     jsonLd: [pageJsonLdFor(view, lang)],
   };
 }
@@ -181,7 +181,7 @@ export function renderDetail(
       ' loading="lazy" decoding="async"',
       ' fetchpriority="high" decoding="async"',
     ),
-    metadata: detailMetadata(item, lang) as unknown as EvaMetadata,
+    metadata: detailMetadata(item, lang),
     jsonLd: [conciseJsonLd(detailJsonLd(item, lang))],
     crumbTitle: pickLang(item.titles, lang)
       .replace(/<[^>]+>/g, '')
@@ -210,8 +210,8 @@ export function renderNewsPage(
     localizedPath(n <= 1 ? '/news/' : `/news/${n}/`, lang);
   const base =
     pageNumber <= 1
-      ? (pageMetadata('news', '/news/', lang) as EvaMetadata)
-      : (pageMetadata('news', `/news/${pageNumber}/`, lang) as EvaMetadata);
+      ? pageMetadata('news', '/news/', lang)
+      : pageMetadata('news', `/news/${pageNumber}/`, lang);
   const metadata =
     pageNumber <= 1
       ? base
