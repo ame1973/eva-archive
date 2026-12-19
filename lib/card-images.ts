@@ -26,11 +26,14 @@ function srcOf(imgTag: string): string | null {
 function withDims(imgTag: string, sizes: string): string {
   let out = imgTag;
   const src = srcOf(out);
+  const dim = src ? imageSize(src) : null;
   if (src && !/\bsrcset="/.test(out)) {
-    out = out.replace(/\bsrc="[^"]+"/, responsiveAttrs(src, sizes));
+    out = out.replace(
+      /\bsrc="[^"]+"/,
+      responsiveAttrs(src, sizes, dim?.[0]),
+    );
   }
   if (/\bwidth="/.test(out)) return out;
-  const dim = src ? imageSize(src) : null;
   if (!dim) return out;
   return out.replace(
     /<img\b/,

@@ -175,8 +175,8 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
     const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
     out.push(
       full
-        ? `        <figure class="cardimg detailcover" style="--img:url('${esc(thumbUrl(src))}')"><img ${responsiveAttrs(src, IMG_SIZES.detailHero)}${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" data-lb-cover="1" loading="lazy" decoding="async"></figure>`
-        : `        <figure class="cardimg" style="--img:url('${esc(thumbUrl(src))}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img ${responsiveAttrs(src, IMG_SIZES.newsCard)}${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
+        ? `        <figure class="cardimg detailcover" style="--img:url('${esc(thumbUrl(src))}')"><img ${responsiveAttrs(src, IMG_SIZES.detailHero, dim?.[0])}${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" data-lb-cover="1" loading="lazy" decoding="async"></figure>`
+        : `        <figure class="cardimg" style="--img:url('${esc(thumbUrl(src))}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img ${responsiveAttrs(src, IMG_SIZES.newsCard, dim?.[0])}${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   } else if (!full) {
     /* No source image (most records): the list card shows the
@@ -223,7 +223,7 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
     const galFig = (src: string, altKey: string): string => {
       const dim = imageSize(src);
       const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
-      return `<figure><img ${responsiveAttrs(src, IMG_SIZES.detailGrid)}${dimAttrs} alt="${esc(en(altKey))}" data-i18n-alt="nw.r.${rid}.${altKey}" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${rid}.${altKey}">${esc(en(altKey))}</span></figcaption></figure>`;
+      return `<figure><img ${responsiveAttrs(src, IMG_SIZES.detailGrid, dim?.[0])}${dimAttrs} alt="${esc(en(altKey))}" data-i18n-alt="nw.r.${rid}.${altKey}" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${rid}.${altKey}">${esc(en(altKey))}</span></figcaption></figure>`;
     };
     const coverFig = r.image
       ? galFig(r.image.startsWith('assets/') ? '/' + r.image : r.image, 't')
