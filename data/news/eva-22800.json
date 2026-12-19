@@ -1,83 +1,179 @@
 {
- "id": "eva-22800",
- "publishedAt": "2024-11-11",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/22800",
-   "label": "EVA INFO JP",
-   "publishedAt": "2024-11-11"
-  }
- ],
- "category": "event",
- "regions": [
-  "global"
- ],
- "search": "EVANGELION RACING 宣布出戰澳門格蘭披治 2024 Evangelion Racing Announces Entry in Macau Grand Prix 2024 エヴァンゲリオン レーシング「マカオグランプリ2024」参戦発表。初号機カラーのTOYOTA GR86がマカオ市街地を駆ける！！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/22800",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2024 年 11 月 11 日",
-   "2024 年 11 月 11 日",
-   "2024 年 11 月 11 日",
-   "11 Nov 2024",
-   "2024年11月11日",
-   "2024년 11월 11일",
-   "11 nov 2024",
-   "11 nov. 2024"
+  "id": "eva-22800",
+  "publishedAt": "2024-11-11",
+  "publishedStatus": "provisional",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/22800",
+      "label": "EVA INFO JP",
+      "publishedAt": "2024-11-11"
+    },
+    {
+      "href": "https://eva-racing.com/",
+      "label": "EVANGELION RACING 公式サイト",
+      "publishedAt": null
+    }
   ],
-  "t": [
-   "EVANGELION RACING 宣布出戰澳門格蘭披治 2024",
-   "EVANGELION RACING 宣布出戰澳門格蘭披治 2024",
-   "EVANGELION RACING 宣布出战澳门格兰披治 2024",
-   "Evangelion Racing Announces Entry in Macau Grand Prix 2024",
-   "エヴァンゲリオン レーシング「マカオグランプリ2024」参戦発表。初号機カラーのTOYOTA GR86がマカオ市街地を駆ける！！",
-   "에반게리온 레이싱, 마카오 그랑프리 2024 참전 발표",
-   "Evangelion Racing anuncia su participación en el Gran Premio de Macao 2024",
-   "Evangelion Racing annonce sa participation au Grand Prix de Macao 2024"
+  "category": "event",
+  "regions": [
+    "global"
   ],
-  "short": [
-   "EVANGELION RACING 宣布出戰第 71 屆澳門格蘭披治澳門路車賽，駕駛初號機配色的 TOYOTA GR86 在澳門市街賽道比賽。",
-   "EVANGELION RACING 宣布出戰第 71 屆澳門格蘭披治澳門路車賽，駕駛初號機配色嘅 TOYOTA GR86 喺澳門市街賽道比賽。",
-   "EVANGELION RACING 宣布出战第 71 届澳门格兰披治澳门路车赛，驾驶初号机配色的 TOYOTA GR86 在澳门市街赛道比赛。",
-   "Evangelion Racing announced its entry in the Macau Roadsport race at the 71st Macau Grand Prix, driving a Unit-01-coloured Toyota GR86 on Macau's street circuit.",
-   "エヴァンゲリオン レーシングは第71回マカオグランプリのマカオロードスポーツに参戦し、初号機カラーのTOYOTA GR86でマカオ市街地サーキットを走る。",
-   "에반게리온 레이싱은 제71회 마카오 그랑프리 마카오 로드스포츠에 참전해 초호기 컬러의 토요타 GR86으로 마카오 시가지 서킷을 달린다.",
-   "Evangelion Racing anunció su participación en la carrera Macau Roadsport del 71.º Gran Premio de Macao, con un Toyota GR86 de colores de la Unidad-01 en el circuito urbano de Macao.",
-   "Evangelion Racing a annoncé sa participation à la course Macau Roadsport du 71e Grand Prix de Macao, avec une Toyota GR86 aux couleurs de l'Unité-01 sur le circuit urbain de Macao."
+  "search": "EVANGELION RACING エヴァンゲリオン レーシング マカオグランプリ2024 Macau Grand Prix 2024 マカオロードスポーツ Macau Roadsport Macao SAR Establishment Cup ギアサーキット Guia Circuit TOYOTA GR86 GR86 CAP CAR BASIC EVA RT TEST TYPE-01 GREENLIGHT GR86 Chillin Motorsport Management Seto Wing Shun Ivan セト・ウィング・シュン・アイヴァン 57号車 |cat.news",
+  "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3e9368ac2573587bacf3b50cb10f8836.webp",
+  "link": "https://www.eva-info.jp/22800",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2024 年 11 月 11 日",
+      "2024 年 11 月 11 日",
+      "2024 年 11 月 11 日",
+      "11 Nov 2024",
+      "2024年11月11日",
+      "2024년 11월 11일",
+      "11 nov 2024",
+      "11 nov. 2024"
+    ],
+    "t": [
+      "EVANGELION RACING 出戰澳門格蘭披治2024：57號初號機配色 TOYOTA GR86，11月15日排位、11月17日12圈決賽",
+      "EVANGELION RACING 出戰澳門格蘭披治2024：57號初號機配色 TOYOTA GR86，11月15日排位、11月17日12圈決賽",
+      "EVANGELION RACING 出战澳门格兰披治2024：57号初号机配色 TOYOTA GR86，11月15日排位、11月17日12圈决赛",
+      "Evangelion Racing at Macau Grand Prix 2024: No. 57 Unit-01 Toyota GR86, qualifying 15 November and 12-lap final 17 November",
+      "エヴァンゲリオン レーシング「マカオグランプリ2024」参戦：57号車・初号機カラーTOYOTA GR86、11月15日予選・11月17日12周決勝",
+      "에반게리온 레이싱 마카오 그랑프리 2024 참전: 57호 초호기 컬러 토요타 GR86, 11월 15일 예선·11월 17일 12랩 결승",
+      "Evangelion Racing en el Gran Premio de Macao 2024: Toyota GR86 n.º 57 colores Unidad-01, clasificación 15 nov y final de 12 vueltas 17 nov",
+      "Evangelion Racing au Grand Prix de Macao 2024 : Toyota GR86 n°57 couleurs Unité-01, qualifications 15 nov. et finale 12 tours 17 nov."
+    ],
+    "short": [
+      "EVANGELION RACING 第三次挑戰澳門格蘭披治，出戰第71屆澳門路車賽—澳門特別行政區成立紀念盃，與香港車隊 Chillin Motorsport Management 合作，由 Seto Wing Shun Ivan 駕駛57號 EVA RT TEST TYPE-01 GREENLIGHT GR86；排位賽2024年11月15日13:10至13:40，12圈決賽11月17日10:35至11:20，官方 YouTube 直播。",
+      "EVANGELION RACING 第三次挑戰澳門格蘭披治，出戰第71屆澳門路車賽—澳門特別行政區成立紀念盃，同香港車隊 Chillin Motorsport Management 合作，由 Seto Wing Shun Ivan 駕駛57號 EVA RT TEST TYPE-01 GREENLIGHT GR86；排位賽2024年11月15日13:10至13:40，12圈決賽11月17日10:35至11:20，官方 YouTube 直播。",
+      "EVANGELION RACING 第三次挑战澳门格兰披治，出战第71届澳门路车赛—澳门特别行政区成立纪念杯，与香港车队 Chillin Motorsport Management 合作，由 Seto Wing Shun Ivan 驾驶57号 EVA RT TEST TYPE-01 GREENLIGHT GR86；排位赛2024年11月15日13:10至13:40，12圈决赛11月17日10:35至11:20，官方 YouTube 直播。",
+      "Evangelion Racing made its third Macau Grand Prix attempt in the 71st Macau Roadsport – Macao SAR Establishment Cup with Hong Kong team Chillin Motorsport Management, Seto Wing Shun Ivan driving the No. 57 EVA RT Test Type-01 Greenlight GR86; qualifying was 15 November 2024, 13:10–13:40, and the 12-lap final 17 November, 10:35–11:20, streamed on the official YouTube channel.",
+      "エヴァンゲリオン レーシングは3度目のマカオグランプリ挑戦として第71回マカオロードスポーツ－マカオ特別行政区設立記念カップに、香港のChillin Motorsport Managementと組み、セト・ウィング・シュン・アイヴァン選手の57号車 EVA RT TEST TYPE-01 GREENLIGHT GR86で参戦。予選は2024年11月15日13:10～13:40、12周決勝は11月17日10:35～11:20で、公式YouTube配信が予定された。",
+      "에반게리온 레이싱은 세 번째 마카오 그랑프리 도전으로 제71회 마카오 로드스포츠–마카오특별행정구 설립기념컵에 홍콩 팀 Chillin Motorsport Management와 함께, 세토 윙 슌 아이반이 운전하는 57호 EVA RT TEST TYPE-01 GREENLIGHT GR86으로 참전했다. 예선은 2024년 11월 15일 13:10~13:40, 12랩 결승은 11월 17일 10:35~11:20였고 공식 YouTube 생중계가 예정됐다.",
+      "Evangelion Racing hizo su tercer intento en el Gran Premio de Macao, en la Macau Roadsport – Copa del Establecimiento de la RAE de Macao de la 71.ª edición, con el equipo hongkonés Chillin Motorsport Management y Seto Wing Shun Ivan al volante del n.º 57 EVA RT Test Type-01 Greenlight GR86; clasificación el 15 de noviembre de 2024, 13:10–13:40, y final de 12 vueltas el 17 de noviembre, 10:35–11:20, con directo en el YouTube oficial.",
+      "Evangelion Racing a tenté pour la troisième fois le Grand Prix de Macao, en Macau Roadsport – Coupe de l'établissement de la RAS de Macao de la 71e édition, avec l'équipe hongkongaise Chillin Motorsport Management et Seto Wing Shun Ivan au volant de la n°57 EVA RT Test Type-01 Greenlight GR86 ; qualifications le 15 novembre 2024, 13h10–13h40, finale de 12 tours le 17 novembre, 10h35–11h20, en direct sur le YouTube officiel."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 於2024年11月11日（星期一）公布，レーシングチーム EVANGELION RACING 出戰第71屆澳門格蘭披治2024「澳門路車賽—澳門特別行政區成立紀念盃」（Macau Roadsport – Macao SAR Establishment Cup），在澳門市街公道賽道東望洋賽道（Guia Circuit）比賽，目標再登頒獎台。原文一處寫賽事於2024年11月14日（星期四）至11月16日（星期六）舉行，但同一原文的時間表列決賽於11月17日（星期日）；兩處日期不一致，差異未確認，本記錄照錄兩者。車隊2020年首次出戰澳門格蘭披治，在澳門GT盃取得第3名頒獎台；2024年為第三次挑戰。</p><h4>詳情</h4><p>參賽車以「GR86 CAP CAR BASIC」為基礎，施以初號機意象的紫綠配色，車名「EVA RT TEST TYPE-01 GREENLIGHT GR86」，車號57（參賽表圖示：報名者 Chillin Motorsport Management、參賽級別 Macau Roadsport Macao SAR Establishment Cup、基礎車輛 GR86 CAP CAR BASIC）。車隊與在亞洲房車賽經驗豐富的香港車隊 Chillin Motorsport Management 合作；該隊2017至2020年曾出戰24小時耐力房車賽及澳門格蘭披治 TCR 級別，2023年在澳門路車挑戰賽取得第3名。車手為同在2023年澳門路車挑戰賽取得第3名的 Seto Wing Shun Ivan（セト・ウィング・シュン・アイヴァン）。</p><h4>詳情</h4><p>時間表：排位賽2024年11月15日（星期五）13:10至13:40；決賽12圈，2024年11月17日（星期日）10:35至11:20。比賽日安排在澳門格蘭披治官方 YouTube 頻道（@GrandePremiodeMacau）直播57號車賽事。原文未列門票及入場安排，未確認。</p><h4>相關資訊</h4><p>EVANGELION RACING 由ラナ エンタテインメント（Runa Entertainment）於2010年4月15日（星期四）配合《福音戰士新劇場版》宣傳聯乘結成，以初號機配色賽車出戰四輪 SUPER GT 及二輪鈴鹿8小時耐力賽等日本大型賽事，賽道大使以劇中角色為原型。官方網站：<a href=\"https://eva-racing.com/\">eva-racing.com</a>（2026年12月19日查閱時仍為車隊官方網站，現行賽季內容已更新）。</p>",
+      "<h4>概要</h4><p>EVA INFO 喺2024年11月11日（星期一）公布，レーシングチーム EVANGELION RACING 出戰第71屆澳門格蘭披治2024「澳門路車賽—澳門特別行政區成立紀念盃」（Macau Roadsport – Macao SAR Establishment Cup），喺澳門市街公道賽道東望洋賽道（Guia Circuit）比賽，目標再登頒獎台。原文一處寫賽事喺2024年11月14日（星期四）至11月16日（星期六）舉行，但同一原文嘅時間表列決賽喺11月17日（星期日）；兩處日期唔一致，差異未確認，本記錄照錄兩者。車隊2020年首次出戰澳門格蘭披治，喺澳門GT盃取得第3名頒獎台；2024年為第三次挑戰。</p><h4>詳情</h4><p>參賽車以「GR86 CAP CAR BASIC」為基礎，施以初號機意象嘅紫綠配色，車名「EVA RT TEST TYPE-01 GREENLIGHT GR86」，車號57（參賽表圖示：報名者 Chillin Motorsport Management、參賽級別 Macau Roadsport Macao SAR Establishment Cup、基礎車輛 GR86 CAP CAR BASIC）。車隊同喺亞洲房車賽經驗豐富嘅香港車隊 Chillin Motorsport Management 合作；該隊2017至2020年曾出戰24小時耐力房車賽同澳門格蘭披治 TCR 級別，2023年喺澳門路車挑戰賽取得第3名。車手為同喺2023年澳門路車挑戰賽取得第3名嘅 Seto Wing Shun Ivan（セト・ウィング・シュン・アイヴァン）。</p><h4>詳情</h4><p>時間表：排位賽2024年11月15日（星期五）13:10至13:40；決賽12圈，2024年11月17日（星期日）10:35至11:20。比賽日安排喺澳門格蘭披治官方 YouTube 頻道（@GrandePremiodeMacau）直播57號車賽事。原文未列門票同入場安排，未確認。</p><h4>相關資訊</h4><p>EVANGELION RACING 由ラナ エンタテインメント（Runa Entertainment）喺2010年4月15日（星期四）配合《福音戰士新劇場版》宣傳聯乘結成，以初號機配色賽車出戰四輪 SUPER GT 同二輪鈴鹿8小時耐力賽等日本大型賽事，賽道大使以劇中角色為原型。官方網站：<a href=\"https://eva-racing.com/\">eva-racing.com</a>（2026年12月19日查閱時仍為車隊官方網站，現行賽季內容已更新）。</p>",
+      "<h4>概要</h4><p>EVA INFO 于2024年11月11日（星期一）公布，レーシングチーム EVANGELION RACING 出战第71届澳门格兰披治2024「澳门路车赛—澳门特别行政区成立纪念杯」（Macau Roadsport – Macao SAR Establishment Cup），在澳门市街公道赛道东望洋赛道（Guia Circuit）比赛，目标再登颁奖台。原文一处写赛事于2024年11月14日（星期四）至11月16日（星期六）举行，但同一原文的时间表列决赛于11月17日（星期日）；两处日期不一致，差异未确认，本记录照录两者。车队2020年首次出战澳门格兰披治，在澳门GT杯取得第3名颁奖台；2024年为第三次挑战。</p><h4>详情</h4><p>参赛车以「GR86 CAP CAR BASIC」为基础，施以初号机意象的紫绿配色，车名「EVA RT TEST TYPE-01 GREENLIGHT GR86」，车号57（参赛表图示：报名者 Chillin Motorsport Management、参赛级别 Macau Roadsport Macao SAR Establishment Cup、基础车辆 GR86 CAP CAR BASIC）。车队与在亚洲房车赛经验丰富的香港车队 Chillin Motorsport Management 合作；该队2017至2020年曾出战24小时耐力房车赛及澳门格兰披治 TCR 级别，2023年在澳门路车挑战赛取得第3名。车手为同在2023年澳门路车挑战赛取得第3名的 Seto Wing Shun Ivan（セト・ウィング・シュン・アイヴァン）。</p><h4>详情</h4><p>时间表：排位赛2024年11月15日（星期五）13:10至13:40；决赛12圈，2024年11月17日（星期日）10:35至11:20。比赛日安排在澳门格兰披治官方 YouTube 频道（@GrandePremiodeMacau）直播57号车赛事。原文未列门票及入场安排，未确认。</p><h4>相关信息</h4><p>EVANGELION RACING 由ラナ エンタテインメント（Runa Entertainment）于2010年4月15日（星期四）配合《福音战士新剧场版》宣传联乘结成，以初号机配色赛车出战四轮 SUPER GT 及二轮铃鹿8小时耐力赛等日本大型赛事，赛道大使以剧中角色为原型。官方网站：<a href=\"https://eva-racing.com/\">eva-racing.com</a>（2026年12月19日查阅时仍为车队官方网站，现行赛季内容已更新）。</p>",
+      "<h4>Overview</h4><p>EVA INFO announced on Monday 11 November 2024 that Evangelion Racing would contest the Macau Roadsport – Macao SAR Establishment Cup at the 71st Macau Grand Prix 2024, on Macau's Guia Circuit street course, aiming for the podium again. The source states in one place that the event ran Thursday 14 to Saturday 16 November 2024, yet its own timetable lists the final on Sunday 17 November; the two dates conflict, the difference is unconfirmed, and both are recorded here as stated. The team first entered the Macau Grand Prix in 2020, taking third place and a podium in the Macau GT Cup; 2024 was its third attempt.</p><h4>Details</h4><p>The car was based on the 'GR86 CAP CAR BASIC' with purple-and-green Unit-01-inspired colours, named 'EVA RT Test Type-01 Greenlight GR86', car No. 57 (entry table pictured: entrant Chillin Motorsport Management, class Macau Roadsport Macao SAR Establishment Cup, base car GR86 CAP CAR BASIC). The team partnered Hong Kong's Chillin Motorsport Management, experienced in Asian touring-car racing; it contested 24-hour endurance touring-car races and the Macau Grand Prix TCR class from 2017 to 2020 and took third in the 2023 Macau Roadsport Challenge. The driver was Seto Wing Shun Ivan, who also took third in the 2023 Macau Roadsport Challenge.</p><h4>Details</h4><p>Timetable: qualifying Friday 15 November 2024, 13:10–13:40; the 12-lap final Sunday 17 November 2024, 10:35–11:20. Race-day live streaming of car No. 57 was planned on the Macau Grand Prix official YouTube channel (@GrandePremiodeMacau). Ticket and admission arrangements were not stated and are unconfirmed.</p><h4>Related</h4><p>Evangelion Racing was formed by Runa Entertainment on Thursday 15 April 2010 as a promotional tie-up with the Rebuild of Evangelion films, racing Unit-01-coloured machines in major Japanese events including four-wheel Super GT and the two-wheel Suzuka 8 Hours, with circuit mates modelled on characters from the films. Official site: <a href=\"https://eva-racing.com/\">eva-racing.com</a> (still the team's official site when checked 19 December 2026, with current-season content).</p>",
+      "<h4>概要</h4><p>EVA INFOは2024年11月11日（月）、エヴァンゲリオン レーシングが第71回マカオグランプリ2024「マカオロードスポーツ－マカオ特別行政区設立記念カップ」に参戦し、マカオ市街地公道サーキットのギアサーキットで再び表彰台を目指すと発表した。原文は一か所で開催を2024年11月14日（木）～11月16日（土）としながら、同じ原文のタイムスケジュールでは決勝を11月17日（日）としており、両日付は一致せず差異は未確認のため、本記録では両方を照録する。チームは2020年にマカオグランプリ初参戦しマカオGTカップで3位表彰台を獲得、2024年は3度目の挑戦だった。</p><h4>詳細</h4><p>参戦車両は「GR86 CAP CAR BASIC」をベースに初号機をイメージした紫と緑のカラーリングを施した「EVA RT TEST TYPE-01 GREENLIGHT GR86」、車両番号57（参戦体制表の画像：エントラント Chillin Motorsport Management、参戦クラス Macau Roadsport Macao SAR Establishment Cup、ベース車両 GR86 CAP CAR BASIC）。アジアのツーリングカーレースで経験豊富な香港のChillin Motorsport Managementとタッグを組み、同チームは2017年から2020年に24時間耐久ツーリングカーレースやマカオGPのTCRクラスに参戦し、2023年マカオロードスポーツチャレンジで3位表彰台を獲得した。ドライバーは2023年同大会3位のセト・ウィング・シュン・アイヴァン選手だった。</p><h4>詳細</h4><p>タイムスケジュール：予選2024年11月15日（金）13:10～13:40、決勝12周は2024年11月17日（日）10:35～11:20。レース当日はマカオGP公式YouTubeチャンネル（@GrandePremiodeMacau）で57号車のライブ配信が予定された。チケット・入場案内は未掲載で未確認。</p><h4>関連情報</h4><p>エヴァンゲリオン レーシングは2010年4月15日（木）にラナ エンタテインメントが『ヱヴァンゲリヲン新劇場版』とのプロモーションタイアップで結成し、初号機カラーのマシンで四輪SUPER GTや二輪鈴鹿8時間耐久ロードレースなど国内大型レースに参戦、サーキットメイトは劇中キャラクターをモデルとした。公式サイト：<a href=\"https://eva-racing.com/\">eva-racing.com</a>（2026年12月19日確認時もチーム公式サイトで、現行シーズン内容に更新済み）。</p>",
+      "<h4>개요</h4><p>EVA INFO는 2024년 11월 11일(월), 에반게리온 레이싱이 제71회 마카오 그랑프리 2024 '마카오 로드스포츠–마카오특별행정구 설립기념컵'에 참전해 마카오 시가지 공도 서킷인 기아 서킷에서 다시 포디움을 노린다고 발표했다. 원문은 한 곳에서 개최를 2024년 11월 14일(목)~11월 16일(토)라고 하면서 같은 원문의 타임스케줄에서는 결승을 11월 17일(일)로 적어 두 날짜가 일치하지 않으며, 차이는 미확인이라 본 기록에는 둘 다 그대로 적는다. 팀은 2020년 마카오 그랑프리에 처음 참전해 마카오 GT컵 3위 포디움을 얻었고 2024년은 세 번째 도전이었다.</p><h4>상세</h4><p>참전 차량은 'GR86 CAP CAR BASIC'을 베이스로 초호기를 이미지한 보라·초록 컬러링을 입힌 'EVA RT TEST TYPE-01 GREENLIGHT GR86', 차량 번호 57이었다(참전 체제표 이미지: 엔트런트 Chillin Motorsport Management, 참전 클래스 Macau Roadsport Macao SAR Establishment Cup, 베이스 차량 GR86 CAP CAR BASIC). 아시아 투어링카 레이스 경험이 풍부한 홍콩의 Chillin Motorsport Management와 팀을 이뤘고, 그 팀은 2017년부터 2020년까지 24시간 내구 투어링카 레이스와 마카오 GP TCR 클래스에 참전했으며 2023년 마카오 로드스포츠 챌린지에서 3위 포디움을 얻었다. 드라이버는 2023년 같은 대회 3위인 세토 윙 슌 아이반이었다.</p><h4>상세</h4><p>타임스케줄: 예선 2024년 11월 15일(금) 13:10~13:40, 12랩 결승은 2024년 11월 17일(일) 10:35~11:20. 레이스 당일에는 마카오 GP 공식 YouTube 채널(@GrandePremiodeMacau)에서 57호차 생중계가 예정됐다. 티켓·입장 안내는 미게재로 미확인이다.</p><h4>관련 정보</h4><p>에반게리온 레이싱은 2010년 4월 15일(목) 라나 엔터테인먼트가 『에반게리온 신극장판』 프로모션 타이업으로 결성해 초호기 컬러 머신으로 4륜 SUPER GT와 2륜 스즈카 8시간 내구 로드 레이스 등 일본 대형 레이스에 참전했고, 서킷 메이트는 극중 캐릭터를 모델로 했다. 공식 사이트: <a href=\"https://eva-racing.com/\">eva-racing.com</a>(2026년 12월 19일 확인 시에도 팀 공식 사이트였고 현행 시즌 내용으로 갱신돼 있었다).</p>",
+      "<h4>Resumen</h4><p>EVA INFO anunció el lunes 11 de noviembre de 2024 que Evangelion Racing disputaría la Macau Roadsport – Copa del Establecimiento de la RAE de Macao en el 71.º Gran Premio de Macao 2024, en el circuito urbano Guia de Macao, buscando de nuevo el podio. La fuente dice en un punto que el evento fue del jueves 14 al sábado 16 de noviembre de 2024, pero su propio horario pone la final el domingo 17 de noviembre; ambas fechas no coinciden, la diferencia está sin confirmar y aquí se registran las dos tal cual. El equipo debutó en el Gran Premio de Macao en 2020 con un tercer puesto y podio en la Macau GT Cup; 2024 fue su tercer intento.</p><h4>Detalles</h4><p>El coche partía del «GR86 CAP CAR BASIC» con colores morado y verde inspirados en la Unidad-01, llamado «EVA RT Test Type-01 Greenlight GR86», n.º 57 (tabla de inscripción en imagen: participante Chillin Motorsport Management, clase Macau Roadsport Macao SAR Establishment Cup, coche base GR86 CAP CAR BASIC). Se asoció con Chillin Motorsport Management de Hong Kong, con experiencia en turismos asiáticos; compitió de 2017 a 2020 en carreras de resistencia de turismos de 24 horas y en la clase TCR del Gran Premio de Macao, y fue tercero en el Macau Roadsport Challenge 2023. El piloto fue Seto Wing Shun Ivan, también tercero en esa prueba en 2023.</p><h4>Detalles</h4><p>Horario: clasificación el viernes 15 de noviembre de 2024, 13:10–13:40; final de 12 vueltas el domingo 17 de noviembre de 2024, 10:35–11:20. Se planeó directo del coche n.º 57 en el canal oficial de YouTube del Gran Premio de Macao (@GrandePremiodeMacau). Entradas y acceso no constaban y están sin confirmar.</p><h4>Relacionado</h4><p>Evangelion Racing fue creado por Runa Entertainment el jueves 15 de abril de 2010 como promoción de las películas Rebuild of Evangelion, compitiendo con máquinas de colores de la Unidad-01 en grandes pruebas japonesas como Super GT de cuatro ruedas y las 8 Horas de Suzuka de dos ruedas, con circuit mates modeladas en personajes de las películas. Sitio oficial: <a href=\"https://eva-racing.com/\">eva-racing.com</a> (seguía siendo el sitio oficial del equipo al comprobarlo el 19 de diciembre de 2026, con contenido de la temporada actual).</p>",
+      "<h4>Aperçu</h4><p>EVA INFO a annoncé le lundi 11 novembre 2024 qu'Evangelion Racing disputerait la Macau Roadsport – Coupe de l'établissement de la RAS de Macao lors du 71e Grand Prix de Macao 2024, sur le circuit urbain de Guia à Macao, en visant à nouveau le podium. La source indique à un endroit un événement du jeudi 14 au samedi 16 novembre 2024, mais son propre horaire place la finale le dimanche 17 novembre ; les deux dates ne concordent pas, l'écart est non confirmé et les deux sont consignées ici telles quelles. L'équipe avait débuté au Grand Prix de Macao en 2020 avec une troisième place et un podium en Macau GT Cup ; 2024 était sa troisième tentative.</p><h4>Détails</h4><p>La voiture reposait sur la « GR86 CAP CAR BASIC » aux couleurs violet et vert inspirées de l'Unité-01, nommée « EVA RT Test Type-01 Greenlight GR86 », n°57 (tableau d'engagement en image : concurrent Chillin Motorsport Management, classe Macau Roadsport Macao SAR Establishment Cup, voiture de base GR86 CAP CAR BASIC). Elle s'associait à Chillin Motorsport Management de Hong Kong, expérimentée en voitures de tourisme asiatiques ; cette équipe a couru de 2017 à 2020 en endurance tourisme 24 heures et en classe TCR du Grand Prix de Macao, et a fini troisième du Macau Roadsport Challenge 2023. Le pilote était Seto Wing Shun Ivan, lui aussi troisième de cette épreuve en 2023.</p><h4>Détails</h4><p>Horaire : qualifications le vendredi 15 novembre 2024, 13h10–13h40 ; finale de 12 tours le dimanche 17 novembre 2024, 10h35–11h20. Un direct de la voiture n°57 était prévu sur la chaîne YouTube officielle du Grand Prix de Macao (@GrandePremiodeMacau). Billets et accès non indiqués, non confirmés.</p><h4>Liens</h4><p>Evangelion Racing a été fondé par Runa Entertainment le jeudi 15 avril 2010 en promotion des films Rebuild of Evangelion, courant avec des machines aux couleurs de l'Unité-01 dans de grandes épreuves japonaises comme le Super GT quatre-roues et les 8 Heures de Suzuka deux-roues, avec des circuit mates modelées sur les personnages des films. Site officiel : <a href=\"https://eva-racing.com/\">eva-racing.com</a> (toujours le site officiel de l'équipe lors de la vérification du 19 décembre 2026, au contenu de la saison en cours).</p>"
+    ],
+    "d": [
+      "EVANGELION RACING 第三次挑戰澳門格蘭披治，出戰第71屆澳門路車賽—澳門特別行政區成立紀念盃，與香港車隊 Chillin Motorsport Management 合作，由 Seto Wing Shun Ivan 駕駛57號 EVA RT TEST TYPE-01 GREENLIGHT GR86；排位賽2024年11月15日13:10至13:40，12圈決賽11月17日10:35至11:20，官方 YouTube 直播。",
+      "EVANGELION RACING 第三次挑戰澳門格蘭披治，出戰第71屆澳門路車賽—澳門特別行政區成立紀念盃，同香港車隊 Chillin Motorsport Management 合作，由 Seto Wing Shun Ivan 駕駛57號 EVA RT TEST TYPE-01 GREENLIGHT GR86；排位賽2024年11月15日13:10至13:40，12圈決賽11月17日10:35至11:20，官方 YouTube 直播。",
+      "EVANGELION RACING 第三次挑战澳门格兰披治，出战第71届澳门路车赛—澳门特别行政区成立纪念杯，与香港车队 Chillin Motorsport Management 合作，由 Seto Wing Shun Ivan 驾驶57号 EVA RT TEST TYPE-01 GREENLIGHT GR86；排位赛2024年11月15日13:10至13:40，12圈决赛11月17日10:35至11:20，官方 YouTube 直播。",
+      "Evangelion Racing made its third Macau Grand Prix attempt in the 71st Macau Roadsport – Macao SAR Establishment Cup with Hong Kong team Chillin Motorsport Management, Seto Wing Shun Ivan driving the No. 57 EVA RT Test Type-01 Greenlight GR86; qualifying was 15 November 2024, 13:10–13:40, and the 12-lap final 17 November, 10:35–11:20, streamed on the official YouTube channel.",
+      "エヴァンゲリオン レーシングは3度目のマカオグランプリ挑戦として第71回マカオロードスポーツ－マカオ特別行政区設立記念カップに、香港のChillin Motorsport Managementと組み、セト・ウィング・シュン・アイヴァン選手の57号車 EVA RT TEST TYPE-01 GREENLIGHT GR86で参戦。予選は2024年11月15日13:10～13:40、12周決勝は11月17日10:35～11:20で、公式YouTube配信が予定された。",
+      "에반게리온 레이싱은 세 번째 마카오 그랑프리 도전으로 제71회 마카오 로드스포츠–마카오특별행정구 설립기념컵에 홍콩 팀 Chillin Motorsport Management와 함께, 세토 윙 슌 아이반이 운전하는 57호 EVA RT TEST TYPE-01 GREENLIGHT GR86으로 참전했다. 예선은 2024년 11월 15일 13:10~13:40, 12랩 결승은 11월 17일 10:35~11:20였고 공식 YouTube 생중계가 예정됐다.",
+      "Evangelion Racing hizo su tercer intento en el Gran Premio de Macao, en la Macau Roadsport – Copa del Establecimiento de la RAE de Macao de la 71.ª edición, con el equipo hongkonés Chillin Motorsport Management y Seto Wing Shun Ivan al volante del n.º 57 EVA RT Test Type-01 Greenlight GR86; clasificación el 15 de noviembre de 2024, 13:10–13:40, y final de 12 vueltas el 17 de noviembre, 10:35–11:20, con directo en el YouTube oficial.",
+      "Evangelion Racing a tenté pour la troisième fois le Grand Prix de Macao, en Macau Roadsport – Coupe de l'établissement de la RAS de Macao de la 71e édition, avec l'équipe hongkongaise Chillin Motorsport Management et Seto Wing Shun Ivan au volant de la n°57 EVA RT Test Type-01 Greenlight GR86 ; qualifications le 15 novembre 2024, 13h10–13h40, finale de 12 tours le 17 novembre, 10h35–11h20, en direct sur le YouTube officiel."
+    ],
+    "p1": [
+      "排位賽：2024年11月15日（星期五）13:10至13:40；決賽（12圈）：2024年11月17日（星期日）10:35至11:20",
+      "排位賽：2024年11月15日（星期五）13:10至13:40；決賽（12圈）：2024年11月17日（星期日）10:35至11:20",
+      "排位赛：2024年11月15日（星期五）13:10至13:40；决赛（12圈）：2024年11月17日（星期日）10:35至11:20",
+      "Qualifying: Fri 15 Nov 2024, 13:10–13:40; final (12 laps): Sun 17 Nov 2024, 10:35–11:20",
+      "予選：2024年11月15日（金）13:10～13:40；決勝（12周）：2024年11月17日（日）10:35～11:20",
+      "예선: 2024년 11월 15일(금) 13:10~13:40; 결승(12랩): 2024년 11월 17일(일) 10:35~11:20",
+      "Clasificación: vie. 15 nov 2024, 13:10–13:40; final (12 vueltas): dom. 17 nov 2024, 10:35–11:20",
+      "Qualifications : ven. 15 nov. 2024, 13h10–13h40 ; finale (12 tours) : dim. 17 nov. 2024, 10h35–11h20"
+    ],
+    "p2": [
+      "地點：澳門東望洋賽道（市街公道賽道）；57號車，車手 Seto Wing Shun Ivan",
+      "地點：澳門東望洋賽道（市街公道賽道）；57號車，車手 Seto Wing Shun Ivan",
+      "地点：澳门东望洋赛道（市街公道赛道）；57号车，车手 Seto Wing Shun Ivan",
+      "Venue: Guia Circuit street course, Macau; car No. 57, driver Seto Wing Shun Ivan",
+      "会場：マカオ・ギアサーキット（市街地公道コース）；57号車、ドライバーはセト・ウィング・シュン・アイヴァン",
+      "장소: 마카오 기아 서킷(시가지 공도 코스); 57호차, 드라이버 세토 윙 슌 아이반",
+      "Lugar: circuito urbano Guia, Macao; coche n.º 57, piloto Seto Wing Shun Ivan",
+      "Lieu : circuit urbain de Guia, Macao ; voiture n°57, pilote Seto Wing Shun Ivan"
+    ],
+    "gal1": [
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 前側面實車照，車頭01字樣",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 前側面實車照，車頭01字樣",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 前侧面实车照，车头01字样",
+      "EVA RT Test Type-01 Greenlight GR86 real car, front three-quarter view with 01 on the nose",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86実車、前側面と鼻先の01",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 실차, 앞 측면과 앞부분 01",
+      "Coche real EVA RT Test Type-01 Greenlight GR86, tres cuartos delantero con 01 en el morro",
+      "Voiture réelle EVA RT Test Type-01 Greenlight GR86, trois-quarts avant avec 01 sur le nez"
+    ],
+    "gal2": [
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 正側面實車照",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 正側面實車照",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 正侧面实车照",
+      "EVA RT Test Type-01 Greenlight GR86 real car, side view",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86実車、正側面",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 실차, 정측면",
+      "Coche real EVA RT Test Type-01 Greenlight GR86, vista lateral",
+      "Voiture réelle EVA RT Test Type-01 Greenlight GR86, vue de côté"
+    ],
+    "gal3": [
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 後側面實車照",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 後側面實車照",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 后侧面实车照",
+      "EVA RT Test Type-01 Greenlight GR86 real car, rear three-quarter view",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86実車、後側面",
+      "EVA RT TEST TYPE-01 GREENLIGHT GR86 실차, 뒤 측면",
+      "Coche real EVA RT Test Type-01 Greenlight GR86, tres cuartos trasero",
+      "Voiture réelle EVA RT Test Type-01 Greenlight GR86, trois-quarts arrière"
+    ],
+    "gal4": [
+      "GR86 初號機配色塗裝五視圖：兩側、車頂、前後",
+      "GR86 初號機配色塗裝五視圖：兩側、車頂、前後",
+      "GR86 初号机配色涂装五視图：两侧、车顶、前后",
+      "GR86 Unit-01 livery five-view diagram: both sides, roof, front and rear",
+      "GR86初号機カラー塗装の五面図：両側面・上面・前後",
+      "GR86 초호기 컬러 도색 오면도: 양측면·상면·앞뒤",
+      "Diagrama de cinco vistas de la decoración Unidad-01 del GR86: laterales, techo, frente y trasera",
+      "Schéma cinq vues de la livrée Unité-01 du GR86 : côtés, toit, avant et arrière"
+    ],
+    "gal5": [
+      "參賽體制表：Chillin Motorsport Management、澳門路車賽級別、57號、GR86 CAP CAR BASIC、車名及車手",
+      "參賽體制表：Chillin Motorsport Management、澳門路車賽級別、57號、GR86 CAP CAR BASIC、車名同車手",
+      "参赛体制表：Chillin Motorsport Management、澳门路车赛级别、57号、GR86 CAP CAR BASIC、车名及车手",
+      "Entry table: Chillin Motorsport Management, Macau Roadsport class, No. 57, GR86 CAP CAR BASIC, car name and driver",
+      "参戦体制表：Chillin Motorsport Management、マカオロードスポーツ、57号、GR86 CAP CAR BASIC、車両名とドライバー",
+      "참전 체제표: Chillin Motorsport Management, 마카오 로드스포츠, 57호, GR86 CAP CAR BASIC, 차량명과 드라이버",
+      "Tabla de inscripción: Chillin Motorsport Management, clase Macau Roadsport, n.º 57, GR86 CAP CAR BASIC, nombre del coche y piloto",
+      "Tableau d'engagement : Chillin Motorsport Management, classe Macau Roadsport, n°57, GR86 CAP CAR BASIC, nom de la voiture et pilote"
+    ]
+  },
+  "related": [
+    "collab:b6",
+    "eva-20778"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION RACING 宣布出戰第 71 屆澳門格蘭披治澳門路車賽，駕駛初號機配色的 TOYOTA GR86 在澳門市街賽道比賽。</p><h4>詳情</h4><p>這是車隊第三次挑戰澳門格蘭披治，與香港車隊 Chillin Motorsport Management 合作，57 號車由 Seto Wing Shun Ivan 駕駛；排位賽於 11 月 15 日、12 圈決賽於 11 月 17 日舉行，並安排官方 YouTube 直播。</p>",
-   "<h4>概要</h4><p>EVANGELION RACING 宣布出戰第 71 屆澳門格蘭披治澳門路車賽，駕駛初號機配色嘅 TOYOTA GR86 喺澳門市街賽道比賽。</p><h4>詳情</h4><p>呢個係車隊第三次挑戰澳門格蘭披治，同香港車隊 Chillin Motorsport Management 合作，57 號車由 Seto Wing Shun Ivan 駕駛；排位賽喺 11 月 15 日、12 圈決賽喺 11 月 17 日舉行，並安排官方 YouTube 直播。</p>",
-   "<h4>概要</h4><p>EVANGELION RACING 宣布出战第 71 届澳门格兰披治澳门路车赛，驾驶初号机配色的 TOYOTA GR86 在澳门市街赛道比赛。</p><h4>详情</h4><p>这是车队第三次挑战澳门格兰披治，与香港车队 Chillin Motorsport Management 合作，57 号车由 Seto Wing Shun Ivan 驾驶；排位赛于 11 月 15 日、12 圈决赛于 11 月 17 日举行，并安排官方 YouTube 直播。</p>",
-   "<h4>Overview</h4><p>Evangelion Racing announced its entry in the Macau Roadsport race at the 71st Macau Grand Prix, driving a Unit-01-coloured Toyota GR86 on Macau's street circuit.</p><h4>Details</h4><p>This was the team's third Macau Grand Prix challenge, partnering Hong Kong team Chillin Motorsport Management with car No. 57 driven by Seto Wing Shun Ivan; qualifying was on 15 November and the 12-lap final on 17 November, with official YouTube streaming planned.</p>",
-   "<h4>概要</h4><p>エヴァンゲリオン レーシングは第71回マカオグランプリのマカオロードスポーツに参戦し、初号機カラーのTOYOTA GR86でマカオ市街地サーキットを走る。</p><h4>詳細</h4><p>マカオグランプリへの3度目の挑戦で、香港のChillin Motorsport managementと組み、57号車はセト・ウィング・シュン・アイヴァンが運転する。予選は11月15日、12周の決勝は11月17日で、公式YouTube配信も予定された。</p>",
-   "<h4>개요</h4><p>에반게리온 레이싱은 제71회 마카오 그랑프리 마카오 로드스포츠에 참전해 초호기 컬러의 토요타 GR86으로 마카오 시가지 서킷을 달린다.</p><h4>상세</h4><p>마카오 그랑프리 세 번째 도전으로 홍콩의 Chillin Motorsport Management와 함께하며 57호차는 세토 윙 슌 아이반이 운전한다. 예선은 11월 15일, 12랩 결승은 11월 17일이며 공식 유튜브 중계도 예정됐다.</p>",
-   "<h4>Resumen</h4><p>Evangelion Racing anunció su participación en la carrera Macau Roadsport del 71.º Gran Premio de Macao, con un Toyota GR86 de colores de la Unidad-01 en el circuito urbano de Macao.</p><h4>Detalles</h4><p>Era el tercer desafío del equipo en Macao, junto al equipo hongkonés Chillin Motorsport Management, con el coche n.º 57 pilotado por Seto Wing Shun Ivan; la clasificación fue el 15 de noviembre y la final de 12 vueltas el 17, con transmisión oficial en YouTube prevista.</p>",
-   "<h4>Aperçu</h4><p>Evangelion Racing a annoncé sa participation à la course Macau Roadsport du 71e Grand Prix de Macao, avec une Toyota GR86 aux couleurs de l'Unité-01 sur le circuit urbain de Macao.</p><h4>Détails</h4><p>C'était le troisième défi de l'équipe à Macao, avec l'équipe hongkongaise Chillin Motorsport Management, la voiture n°57 pilotée par Seto Wing Shun Ivan ; qualifications le 15 novembre et finale de 12 tours le 17, avec diffusion officielle YouTube prévue.</p>"
+  "images": [
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-32e1505f0f3db4db85d5be2a2a361122.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e94bd21de3696db91de9460b2e8daeeb.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b0589400a96b2b15c2689b9e5b25d6e5.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4a274f6222291f04824c393468c94746.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3dad9a0ec7dbd8b0e443aa2e7258eadc.webp",
+      "altKey": "gal5"
+    }
   ],
-  "d": [
-   "EVANGELION RACING 宣布出戰第 71 屆澳門格蘭披治澳門路車賽，駕駛初號機配色的 TOYOTA GR86 在澳門市街賽道比賽。",
-   "EVANGELION RACING 宣布出戰第 71 屆澳門格蘭披治澳門路車賽，駕駛初號機配色嘅 TOYOTA GR86 喺澳門市街賽道比賽。",
-   "EVANGELION RACING 宣布出战第 71 届澳门格兰披治澳门路车赛，驾驶初号机配色的 TOYOTA GR86 在澳门市街赛道比赛。",
-   "Evangelion Racing announced its entry in the Macau Roadsport race at the 71st Macau Grand Prix, driving a Unit-01-coloured Toyota GR86 on Macau's street circuit.",
-   "エヴァンゲリオン レーシングは第71回マカオグランプリのマカオロードスポーツに参戦し、初号機カラーのTOYOTA GR86でマカオ市街地サーキットを走る。",
-   "에반게리온 레이싱은 제71회 마카오 그랑프리 마카오 로드스포츠에 참전해 초호기 컬러의 토요타 GR86으로 마카오 시가지 서킷을 달린다.",
-   "Evangelion Racing anunció su participación en la carrera Macau Roadsport del 71.º Gran Premio de Macao, con un Toyota GR86 de colores de la Unidad-01 en el circuito urbano de Macao.",
-   "Evangelion Racing a annoncé sa participation à la course Macau Roadsport du 71e Grand Prix de Macao, avec une Toyota GR86 aux couleurs de l'Unité-01 sur le circuit urbain de Macao."
-  ],
-  "p1": [
-   "日期／期間：2024-11-11",
-   "日期／期間：2024-11-11",
-   "日期／期间：2024-11-11",
-   "Date / Period: 2024-11-11",
-   "日付・期間：2024-11-11",
-   "날짜·기간：2024-11-11",
-   "Fecha / periodo: 2024-11-11",
-   "Date / période: 2024-11-11"
-  ]
- }
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-19"
 }
