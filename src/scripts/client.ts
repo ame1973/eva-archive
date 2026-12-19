@@ -903,44 +903,111 @@ document.getElementById('lbNext')?.addEventListener('click', (e) => {
 
 let searchIndex: SearchEntry[] | null = null;
 let searchHaystacks: string[] | null = null;
-let searchLoadedFor: string | null = null;
 let query = '';
 let resultsOpen = false;
 let searchType: 'all' | 'news' | 'content' = 'all';
 let searchCat = 'all';
+/* Index loading state for the current language. Shards land in
+   manifest-order slots so result indices stay stable; a failed
+   shard is retried on the next query instead of discarding the
+   shards that already loaded. */
+let searchLang: string | null = null;
+let searchShards: string[] | null = null;
+let searchSlots: (SearchEntry[] | null)[] = [];
+let searchLoading = false;
+let searchIncomplete = false;
+
+function publishSearchIndex(): void {
+  const all = searchSlots.flatMap((slot) => slot ?? []);
+  searchIndex = all;
+  searchHaystacks = all.map((entry) =>
+    `${entry.title}\n${entry.text}`.toLowerCase(),
+  );
+  renderSearch();
+}
 
 function ensureSearchIndex(): void {
-  if (searchLoadedFor === lang) return;
-  searchLoadedFor = lang;
-  searchIndex = null;
-  searchHaystacks = null;
+  if (searchLang !== lang) {
+    searchLang = lang;
+    searchShards = null;
+    searchSlots = [];
+    searchIndex = null;
+    searchHaystacks = null;
+    searchIncomplete = false;
+  }
+  if (searchLoading) return;
+  if (
+    searchShards &&
+    searchSlots.every((slot) => slot !== null)
+  ) {
+    return;
+  }
+  searchLoading = true;
+  const forLang = lang;
   /* Sharded by language/year: load current language only, content +
-     newest years first, results appear progressively. */
-  fetch(`/data/search/${lang}/manifest.json`)
-    .then((r) => r.json())
-    .then(async (manifest: { shards: string[] }) => {
-      const all: SearchEntry[] = [];
-      for (const shard of manifest.shards) {
-        if (searchLoadedFor !== lang) return;
-        const data = decodeSearchShard(
-          (await fetch(`/data/search/${lang}/${shard}`).then((r) =>
-            r.json(),
-          )) as SearchEntryTuple[],
-        );
-        all.push(...data);
-        searchIndex = [...all];
-        searchHaystacks = all.map((entry) =>
-          `${entry.title}\n${entry.text}`.toLowerCase(),
-        );
+     newest years first, results appear progressively. Three
+     shards in flight; each failure keeps the loaded results and
+     is retried when the next query arrives. */
+  void (async () => {
+    try {
+      if (!searchShards) {
+        const manifest = (await fetch(
+          `/data/search/${forLang}/manifest.json`,
+        ).then((r) => {
+          if (!r.ok) throw new Error(`manifest ${r.status}`);
+          return r.json();
+        })) as { shards: string[] };
+        if (searchLang !== forLang) return;
+        searchShards = manifest.shards;
+        searchSlots = manifest.shards.map(() => null);
+      }
+      const pending = searchShards
+        .map((shard, i) => ({ shard, i }))
+        .filter(({ i }) => searchSlots[i] === null);
+      let cursor = 0;
+      const worker = async (): Promise<void> => {
+        while (cursor < pending.length) {
+          if (searchLang !== forLang) return;
+          const { shard, i } = pending[cursor++];
+          try {
+            const data = decodeSearchShard(
+              (await fetch(`/data/search/${forLang}/${shard}`).then(
+                (r) => {
+                  if (!r.ok) throw new Error(`shard ${r.status}`);
+                  return r.json();
+                },
+              )) as SearchEntryTuple[],
+            );
+            if (searchLang !== forLang) return;
+            searchSlots[i] = data;
+            publishSearchIndex();
+          } catch {
+            /* Keep whatever already loaded; the next query retries
+               this shard (its slot stays empty). */
+            if (searchLang === forLang) searchIncomplete = true;
+          }
+        }
+      };
+      await Promise.all([worker(), worker(), worker()]);
+      if (searchLang === forLang) {
+        searchIncomplete = searchSlots.some((slot) => slot === null);
+        if (searchIndex === null) publishSearchIndex();
+        else renderSearch();
+      }
+    } catch {
+      /* Manifest failed: keep any loaded results, retry next query. */
+      if (searchLang === forLang) {
+        searchIncomplete = true;
+        if (searchIndex === null) {
+          searchIndex = [];
+          searchHaystacks = [];
+        }
         renderSearch();
       }
-    })
-    .catch(() => {
-      if (searchLoadedFor !== lang) return;
-      searchIndex = [];
-      searchHaystacks = [];
-      renderSearch();
-    });
+    } finally {
+      searchLoading = false;
+    }
+  })();
 }
 
 function escHtml(s: string): string {
@@ -1072,7 +1139,8 @@ function renderSearch(): void {
     typeChips +
     '<span class="searchcount" aria-live="polite">' +
     escHtml(
-      SEARCH_STR.results[li].replace('{n}', String(filteredHits.length)),
+      SEARCH_STR.results[li].replace('{n}', String(filteredHits.length)) +
+        (searchIncomplete ? ' ' + SEARCH_STR.incomplete[li] : ''),
     ) +
     '</span></div>';
   if (searchCategories.length > 1) {
@@ -1138,16 +1206,17 @@ function renderSearch(): void {
 }
 
 const searchInput = document.getElementById('search') as HTMLInputElement | null;
+/* Focus only shows the hot keywords; the sharded index (several
+   MB) downloads once the reader actually types or picks one. */
 searchInput?.addEventListener('focus', () => {
   resultsOpen = true;
-  ensureSearchIndex();
   renderSearch();
 });
 searchInput?.addEventListener('input', () => {
   query = searchInput.value;
   searchCat = 'all';
   resultsOpen = true;
-  ensureSearchIndex();
+  if (query.trim()) ensureSearchIndex();
   renderSearch();
 });
 searchInput?.addEventListener('keydown', (e) => {

@@ -36,6 +36,7 @@ export const SEARCH_STR = {
   type: ['類型', '類型', '类型', 'Type', 'タイプ', '유형', 'Tipo', 'Type'],
   category: ['分類', '分類', '分类', 'Category', 'カテゴリ', '카테고리', 'Categoría', 'Catégorie'],
   results: ['{n} 個結果', '{n} 個結果', '{n} 个结果', '{n} results', '{n}件', '결과 {n}개', '{n} resultados', '{n} résultats'],
+  incomplete: ['（部分索引載入失敗，結果可能不完整）', '（部分索引載入失敗，結果可能不完整）', '（部分索引加载失败，结果可能不完整）', '(some index shards failed to load; results may be incomplete)', '（一部の索引を読み込めませんでした。結果が不完全な場合があります）', '(일부 색인을 불러오지 못해 결과가 불완전할 수 있습니다)', '(algunos índices no se cargaron; los resultados pueden estar incompletos)', '(certains index n’ont pas pu être chargés ; résultats peut-être incomplets)'],
 };
 
 /* Hot keywords: label and query per language (the query is what
