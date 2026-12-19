@@ -6,8 +6,10 @@ non-commercial archive; please keep contributions in that spirit.
 ## Ground rules
 
 - **Code, comments and documentation are written in English.**
-  Site content is multilingual (eight languages); content changes
-  must keep all eight languages in step.
+  Site content is multilingual (seven languages); content changes
+  must keep all seven languages in step. Cantonese is no longer
+  rendered or maintained — its data slot is a placeholder copied
+  from Traditional Chinese.
 - **First-party sources first.** Official announcements and primary
   documents take priority. Second-hand reporting is a lead only: trace
   it to a first-party source before using it, and label anything that
