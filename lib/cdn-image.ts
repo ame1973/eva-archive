@@ -6,8 +6,10 @@
  * store the 1600px URL; list markup derives the 480px URL from
  * it and offers both via srcset so the browser picks by slot
  * size and device pixel ratio. The lightbox must not inherit
- * the small candidate the browser picked for the slot, so the
- * full derivative rides along as data-full.
+ * the small candidate the browser picked for the slot, so it
+ * reads the largest candidate back out of the srcset (a separate
+ * data-full attribute would repeat the long URL on ~76k images
+ * across the eight languages).
  *
  * Images not yet ingested stay in-repo with a single file; they
  * pass through unchanged (no srcset, no data-full).
@@ -33,8 +35,8 @@ export function isCdnImage(src: string): boolean {
 }
 
 /**
- * src/srcset/sizes/data-full attributes for an <img> in a slot
- * described by `sizes`. Non-shard sources get a plain src.
+ * src/srcset/sizes attributes for an <img> in a slot described
+ * by `sizes`. Non-shard sources get a plain src.
  * URLs come from validated records and contain no characters
  * that need attribute escaping.
  */
@@ -42,10 +44,7 @@ export function responsiveAttrs(src: string, sizes: string): string {
   if (!isCdnImage(src)) return `src="${src}"`;
   const thumb = thumbUrl(src);
   const full = fullUrl(src);
-  return (
-    `src="${thumb}" srcset="${thumb} 480w, ${full} 1600w" ` +
-    `sizes="${sizes}" data-full="${full}"`
-  );
+  return `src="${thumb}" srcset="${thumb} 480w, ${full} 1600w" sizes="${sizes}"`;
 }
 
 /** Slot sizes shared by server and client list markup. */

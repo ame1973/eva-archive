@@ -563,6 +563,28 @@ function captionOf(img: HTMLImageElement): string {
   return img.getAttribute('alt') || '';
 }
 
+/* Largest srcset candidate (the 1600px derivative), falling back
+   to the displayed source for images without a srcset. */
+function fullSrcOf(img: HTMLImageElement): string {
+  const srcset = img.getAttribute('srcset');
+  if (srcset) {
+    let best = '';
+    let bestW = -1;
+    for (const part of srcset.split(',')) {
+      const [url, descriptor] = part.trim().split(/\s+/);
+      const w = descriptor?.endsWith('w')
+        ? Number(descriptor.slice(0, -1))
+        : 0;
+      if (url && w > bestW) {
+        best = url;
+        bestW = w;
+      }
+    }
+    if (best) return best;
+  }
+  return img.currentSrc || img.getAttribute('src') || '';
+}
+
 function renderLightbox(): void {
   const box = document.getElementById('lightbox');
   if (!box) return;
@@ -570,10 +592,9 @@ function renderLightbox(): void {
   const img = lightbox ? lightbox.list[lightbox.idx] : null;
   const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
   if (lbImg && img) {
-    /* data-full carries the 1600px derivative: currentSrc is
-       whatever small candidate the slot picked via srcset. */
-    lbImg.src =
-      img.dataset.full || img.currentSrc || img.getAttribute('src') || '';
+    /* The largest srcset candidate is the 1600px derivative:
+       currentSrc is whatever small candidate the slot picked. */
+    lbImg.src = fullSrcOf(img);
     lbImg.alt = img.getAttribute('alt') ?? '';
   }
   const count = document.getElementById('lbCount');
@@ -595,7 +616,7 @@ function renderLightbox(): void {
         lightbox!.list[(i + lightbox!.list.length) % lightbox!.list.length];
       if (n) {
         const pre = new Image();
-        pre.src = n.dataset.full || n.getAttribute('src') || '';
+        pre.src = fullSrcOf(n);
       }
     });
   }
