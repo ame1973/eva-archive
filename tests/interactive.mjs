@@ -346,6 +346,9 @@ ok(
 );
 await page.keyboard.press('Escape');
 await page.setViewportSize({ width: 1280, height: 900 });
+/* The zh-Hant pages above persisted the language; restore English
+   so later assertions see the English shell again. */
+await page.evaluate(() => localStorage.removeItem('eva-lang'));
 await goto('/');
 
 /* ---- spoiler / font persistence ---- */
@@ -714,9 +717,15 @@ for (let i = 0; i < lbScope.detail.length; i++) {
   await page.locator('#lbNext').click();
   await page.waitForTimeout(120);
 }
+/* Gallery slots carry the 480px derivative; the lightbox loads
+   the 1600px one, so compare with the derivative swapped. */
 ok(
   JSON.stringify([...cycled].sort()) ===
-    JSON.stringify([...lbScope.detail].sort()),
+    JSON.stringify(
+      lbScope.detail
+        .map((src) => new URL(src, BASE).pathname.replace('/480/', '/1600/'))
+        .sort(),
+    ),
   'lightbox cycles through exactly the gallery images',
 );
 /* Wheel paging: down = next, up = previous, and the inertia lock
