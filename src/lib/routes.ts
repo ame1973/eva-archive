@@ -27,6 +27,11 @@ import { absoluteUrl } from '../../lib/seo';
 import { localizedPath, pickLang, type Lang } from '../../lib/locale';
 import type { EvaMetadata } from '../../lib/metadata';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from '../../lib/spoil-keys';
+import {
+  ENTITY_LINK_SECTIONS,
+  ENTITY_LINK_VIEWS,
+  linkEntities,
+} from '../../lib/entity-links';
 
 export const DETAIL_SECTIONS: DetailSection[] = [
   'news',
@@ -222,12 +227,15 @@ function promoteFirstImage(html: string): string {
 export function renderView(view: string, lang: Lang): RenderedPage | null {
   const page = getPage(view, lang);
   if (!page) return null;
+  const body = slimHtml(
+    view === 'home' ? page.html : promoteFirstImage(page.html),
+  );
   return {
     runtimeView: view,
     shellView: view,
-    html: slimHtml(
-      view === 'home' ? page.html : promoteFirstImage(page.html),
-    ),
+    /* Editorial prose: first mention of a person/codex/scene
+       entity links to its detail page (lib/entity-links.ts). */
+    html: ENTITY_LINK_VIEWS.has(view) ? linkEntities(body, lang) : body,
     metadata: pageMetadata(view, undefined, lang),
     jsonLd: [pageJsonLdFor(view, lang)],
   };
@@ -240,17 +248,22 @@ export function renderDetail(
 ): RenderedPage | null {
   const item = getDetail(section, id);
   if (!item) return null;
-  return {
-    runtimeView: section === 'people' ? 'codex' : section,
-    shellView: section,
-    html: slimHtml(
-      detailPageHtml(item, lang, { sidebar: 'lazy' }),
-    ).replace(
+  const body = slimHtml(
+    detailPageHtml(item, lang, { sidebar: 'lazy' }),
+  ).replace(
       /* The detail card's first image is the page hero: lazy
          loading it only delays LCP. List cards keep lazy. */
       ' loading="lazy" decoding="async"',
       ' fetchpriority="high" decoding="async"',
-    ),
+    );
+  return {
+    runtimeView: section === 'people' ? 'codex' : section,
+    shellView: section,
+    /* People/codex/scenes detail prose links other entities'
+       first mentions; never the page's own entity. */
+    html: ENTITY_LINK_SECTIONS.has(section)
+      ? linkEntities(body, lang, { selfId: `${section}:${item.id}` })
+      : body,
     metadata: detailMetadata(item, lang),
     jsonLd: [conciseJsonLd(detailJsonLd(item, lang))],
     crumbTitle: pickLang(item.titles, lang)

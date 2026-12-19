@@ -1338,4 +1338,58 @@ for (const sample of [
   );
 }
 
+/* ---- entity internal links (lib/entity-links.ts) ---- */
+{
+  const entityHrefs = (html) =>
+    [...html.matchAll(/class="entitylink" href="([^"]+)"/g)].map((m) => m[1]);
+  /* Editorial views link first mentions, once per entity, with
+     locale-correct hrefs. */
+  for (const [sample, prefixPath] of [
+    ['zh-Hant/analysis/index.html', '/zh-Hant/'],
+    ['story/index.html', '/'],
+    ['ja/rebuild/index.html', '/ja/'],
+    ['ko/episodes/index.html', '/ko/'],
+    ['fr/manga/index.html', '/fr/'],
+  ]) {
+    const hrefs = entityHrefs(read(sample));
+    ok(hrefs.length > 0, `${sample} has entity links`);
+    ok(
+      new Set(hrefs).size === hrefs.length,
+      `${sample} entity links are first-mention only`,
+    );
+    ok(
+      hrefs.every((href) => href.startsWith(prefixPath)),
+      `${sample} entity hrefs are locale-correct`,
+    );
+  }
+  /* A detail page never entity-links to itself, but links others. */
+  const shinji = read('ja/people/shinji-ikari/index.html');
+  const shinjiHrefs = entityHrefs(shinji);
+  ok(shinjiHrefs.length > 0, 'people detail page links other entities');
+  ok(
+    !shinjiHrefs.includes('/ja/people/shinji-ikari/'),
+    'people detail page has no entity self-link',
+  );
+  const unit01 = read('ko/codex/unit-01/index.html');
+  ok(
+    !entityHrefs(unit01).includes('/ko/codex/unit-01/'),
+    'codex detail page has no entity self-link',
+  );
+  /* Out of scope: news listing and quiz carry no entity links. */
+  ok(
+    entityHrefs(read('news/index.html')).length === 0,
+    'news listing has no entity links',
+  );
+  ok(
+    entityHrefs(read('quiz/index.html')).length === 0,
+    'quiz has no entity links',
+  );
+  /* No nested anchors anywhere on a linked page. */
+  const story = read('story/index.html');
+  ok(
+    !/<a [^>]*>(?:(?!<\/a>)[\s\S])*<a /.test(story),
+    'story page has no nested links',
+  );
+}
+
 console.log(`\n${pass} assertions passed`);
