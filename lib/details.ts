@@ -726,6 +726,7 @@ function relatedLinksHtml(item: DetailItem, lang: Lang): string {
 export function detailPageHtml(
   item: DetailItem,
   lang: Lang = DEFAULT_LANG,
+  options: { sidebar?: 'full' | 'lazy' } = {},
 ): string {
   const titles = escAttr(JSON.stringify(item.titles));
   const descs = escAttr(JSON.stringify(item.descs.map((d) => d.slice(0, 300))));
@@ -736,7 +737,14 @@ export function detailPageHtml(
       `<div class="wrap">` +
       `<p class="detailback"><a class="offbtn" href="/${item.section}/">← ${siteName(lang)}</a></p>` +
       `<div class="detailgrid"><div class="detailcard">${uncroppedCardImages(item.html)}${relatedLinksHtml(item, lang)}</div>` +
-      detailSidebarHtml(item, lang) +
+      /* Slim (Astro) pages carry an empty placeholder the runtime
+         fills from the /data/side pools; rendering the full picks
+         only to strip them again cost a latest-news scan and a
+         pool shuffle for every detail page. The Next build keeps
+         the server-rendered sidebar. */
+      (options.sidebar === 'lazy'
+        ? `<aside class="detailside" data-side-lazy="${item.section}" aria-label="${escAttr(pickLang(SIDE_LABELS.related, lang))}"></aside>`
+        : detailSidebarHtml(item, lang)) +
       `</div>` +
       `</div></section>`,
     lang,

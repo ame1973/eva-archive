@@ -410,7 +410,7 @@ interface SideLabels {
 }
 
 /* Slim detail pages carry an empty sidebar placeholder instead of
-   server-rendered picks (see stripSidebar in src/lib/routes.ts).
+   server-rendered picks (detailPageHtml sidebar: 'lazy').
    Build the same blocks lib/details.ts renders for the Next
    build — own section first (latest for news/collaborations,
    random otherwise), latest news, then latest collaborations

@@ -143,22 +143,13 @@ export function conciseJsonLd(data: object): object {
 }
 
 
-/**
- * Detail sidebar is discovery content, identical in structure on
+/* Detail sidebar is discovery content, identical in structure on
  * every page of a section: shipping its ~4.4KB of picks in each
- * of ~35k detail pages cost ~152MB of dist. Slim pages carry an
- * empty placeholder; the runtime builds the same blocks from the
- * /data/side/<lang>/<section>.json pools (latest news and
- * collaborations in publishedAt order, other blocks shuffled per
- * visit). No-JS
- * readers keep the card, related cross-links and sources.
- */
-export function stripSidebar(html: string, section: string): string {
-  return html.replace(
-    /<aside class="detailside" aria-label="([^"]*)">[\s\S]*?<\/aside>/,
-    `<aside class="detailside" data-side-lazy="${section}" aria-label="$1"></aside>`,
-  );
-}
+ * detail page cost ~152MB of dist. Slim pages carry the empty
+ * lazy placeholder detailPageHtml emits directly; the runtime
+ * builds the same blocks from the /data/side/<lang>/<section>.json
+ * pools. No-JS readers keep the card, related cross-links and
+ * sources. */
 
 export function renderView(view: string, lang: Lang): RenderedPage | null {
   const page = getPage(view, lang);
@@ -183,12 +174,12 @@ export function renderDetail(
     runtimeView: section === 'people' ? 'codex' : section,
     shellView: section,
     html: slimHtml(
-      stripSidebar(detailPageHtml(item, lang), section),
+      detailPageHtml(item, lang, { sidebar: 'lazy' }),
     ).replace(
       /* The detail card's first image is the page hero: lazy
          loading it only delays LCP. List cards keep lazy. */
       ' loading="lazy" decoding="async"',
-      '',
+      ' fetchpriority="high" decoding="async"',
     ),
     metadata: detailMetadata(item, lang) as unknown as EvaMetadata,
     jsonLd: [conciseJsonLd(detailJsonLd(item, lang))],
