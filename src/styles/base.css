@@ -507,6 +507,11 @@ td .pill{margin:2px 4px 2px 0}
 .offcard p{flex:1}
 .offmeta{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.12em;color:var(--green);margin:0 0 8px;text-transform:uppercase}
 .offlinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.relatedlinks{margin-top:22px}
+.relatedlinks ul{list-style:none;margin:0;padding:0}
+.relatedlinks li{border-top:1px solid var(--line);padding:7px 2px}
+.relatedlinks a{color:var(--ink);text-decoration:none}
+.relatedlinks a:hover{color:var(--acc)}
 .offbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 14px;
   background:#000;border:1px solid var(--acc-dim);clip-path:var(--cut-sm);color:var(--amber);
   font-weight:700;font-size:14.5px;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
@@ -1080,6 +1085,8 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 .footbrand{color:var(--acc);font-weight:700;letter-spacing:.18em}
 .footmeta time{color:var(--ink)}
 .footnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.collabcatnav{margin:4px 0 12px}
+.collabcatnav a[aria-current="page"]{background:var(--acc);border-color:var(--acc);color:#000}
 .footnav :is(button,a){background:var(--chip);border:1px solid var(--line);color:var(--ink);
   clip-path:var(--cut-sm);min-height:40px;padding:8px 15px;font-size:14px;font-weight:700}
 .footnav :is(button,a):hover{border-color:var(--acc);color:var(--acc)}

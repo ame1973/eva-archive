@@ -7,6 +7,16 @@
 import { getPage, pageJsonLdFor, pageMetadata } from '../../lib/pages';
 import { NEWS_PAGES } from '../../lib/news';
 import {
+  COLLAB_CATEGORY_PAGES,
+  collabCategoryKey,
+  collabCategoryPageHtml,
+  collabCategoryPath,
+  type CollabCategory,
+} from '../../lib/collab';
+import { localizeHtml } from '../../lib/localize';
+import { uncroppedCardImages } from '../../lib/card-images';
+import impactDict from '../../data/i18n/impact.json';
+import {
   detailJsonLd,
   detailMetadata,
   detailPageHtml,
@@ -229,5 +239,50 @@ export function renderNewsPage(
       pageNumber < NEWS_PAGES
         ? absoluteUrl(pagePath(pageNumber + 1))
         : null,
+  };
+}
+
+/** Static collab category listing page N (1 is /collab/<cat>/).
+ *  Self-canonical with hreflang to the same page in every
+ *  language, like news pagination; every collab record is
+ *  reachable through these pages' real links. */
+export function renderCollabCategoryPage(
+  cat: CollabCategory,
+  pageNumber: number,
+  lang: Lang,
+): RenderedPage | null {
+  const pages = COLLAB_CATEGORY_PAGES[cat];
+  if (!Number.isInteger(pageNumber) || pageNumber < 1 || pageNumber > pages) {
+    return null;
+  }
+  const label = pickLang(
+    (impactDict as Record<string, string[]>)[collabCategoryKey(cat)],
+    lang,
+  );
+  const base = pageMetadata('collab', collabCategoryPath(cat, pageNumber), lang);
+  const metadata = {
+    ...base,
+    title:
+      `${base.title} · ${label}` + (pageNumber > 1 ? ` · ${pageNumber}` : ''),
+  };
+  const pagePath = (n: number) =>
+    localizedPath(collabCategoryPath(cat, n), lang);
+  return {
+    runtimeView: 'collab',
+    shellView: 'collab',
+    html: slimHtml(
+      localizeHtml(
+        uncroppedCardImages(collabCategoryPageHtml(cat, pageNumber)),
+        lang,
+      ),
+    ),
+    metadata,
+    jsonLd: [conciseJsonLd(pageJsonLdFor('collab', lang))],
+    slim: true,
+    crumbTitle: label,
+    prevHref:
+      pageNumber > 1 ? absoluteUrl(pagePath(pageNumber - 1)) : null,
+    nextHref:
+      pageNumber < pages ? absoluteUrl(pagePath(pageNumber + 1)) : null,
   };
 }

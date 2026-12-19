@@ -100,7 +100,11 @@ for (const lang of LANGS) {
 for (const lang of LANGS) {
   for (const section of DETAIL_SECTIONS) {
     const expected =
-      DETAIL_COUNTS[section] + (section === 'news' ? NEWS_PAGES : 0);
+      DETAIL_COUNTS[section] +
+      (section === 'news' ? NEWS_PAGES : 0) +
+      /* Six collab category landing pages share the
+         /collab/<segment>/ shape with detail pages. */
+      (section === 'collab' ? 6 : 0);
     ok(
       realDetail[`${lang}:${section}`] === expected,
       `${lang} ${section} detail pages ${realDetail[`${lang}:${section}`]} = ${expected}` +
@@ -454,6 +458,56 @@ for (const lang of LANGS) {
     }
   }
   ok(missing === 0, `every detail record has a short-link stub (${total} records)`);
+}
+
+/* ---- collab category pagination + related links ---- */
+{
+  const cats = ['brands', 'fashion', 'games', 'travel', 'products', 'events'];
+  const collabIds = fs.readdirSync('data/collab').filter((f) => f.endsWith('.json'));
+  const byCat = {};
+  for (const f of collabIds) {
+    const r = JSON.parse(fs.readFileSync(`data/collab/${f}`, 'utf8'));
+    (byCat[r.category] ??= []).push(r.id);
+  }
+  const reachable = new Set();
+  let categoryPages = 0;
+  for (const cat of cats) {
+    const pages = Math.ceil(byCat[cat].length / 30);
+    for (let n = 1; n <= pages; n++) {
+      const rel = n <= 1 ? `collab/${cat}/index.html` : `collab/${cat}/${n}/index.html`;
+      ok(exists(rel), `collab category page ${rel}`);
+      categoryPages++;
+      const html = read(rel);
+      for (const m of html.matchAll(/href="\/collab\/([^"/]+)\/"/g)) {
+        if (!cats.includes(m[1])) reachable.add(m[1]);
+      }
+      ok((html.match(/<h1[\s>]/g) ?? []).length === 1, `${rel} exactly one h1`);
+    }
+  }
+  const expected = new Set(
+    collabIds.map((f) => {
+      const id = f.replace(/\.json$/, '');
+      return slugs.collab[id] ?? id;
+    }),
+  );
+  ok(
+    reachable.size === expected.size &&
+      [...expected].every((slug) => reachable.has(slug)),
+    `all ${expected.size} collab records reachable via static category pages (${categoryPages} pages)`,
+  );
+  const collabHome = read('collab/index.html');
+  ok(collabHome.includes('href="/collab/brands/"'), 'collab list links category pages');
+  const viewsSitemap = read('sitemap/views.xml');
+  ok(viewsSitemap.includes('https://eva.huanxiang.io/collab/brands/2/'), 'sitemap lists collab category page 2');
+  ok(viewsSitemap.includes('https://eva.huanxiang.io/zh-Hant/collab/events/'), 'sitemap lists localised collab category page');
+  const locs = [...viewsSitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  ok(new Set(locs).size === locs.length, 'views sitemap has no duplicate URLs');
+  for (const lang of ['en', 'zh-Hant', 'ja']) {
+    const detailPage = read(`${prefix(lang)}collab/f26/index.html`);
+    const related = detailPage.match(/class="relatedlinks"[\s\S]*?<\/nav>/)?.[0] ?? '';
+    const hrefs = [...related.matchAll(/href="[^"]+"/g)];
+    ok(hrefs.length >= 5, `${lang} collab detail server-renders >=5 related links (${hrefs.length})`);
+  }
 }
 
 /* ---- no fan-club branding on view pages ---- */
@@ -1068,10 +1122,18 @@ ok(
   'sitemap index shards',
 );
 const viewsShard = read('sitemap/views.xml');
+const collabCatPages = (() => {
+  const byCat = {};
+  for (const f of fs.readdirSync('data/collab').filter((x) => x.endsWith('.json'))) {
+    const r = JSON.parse(fs.readFileSync(`data/collab/${f}`, 'utf8'));
+    byCat[r.category] = (byCat[r.category] ?? 0) + 1;
+  }
+  return Object.values(byCat).reduce((sum, n) => sum + Math.ceil(n / 30), 0);
+})();
 ok(
   (viewsShard.match(/<url>/g) ?? []).length ===
-    (VIEWS.length - 1) * LANGS.length,
-  'sitemap views shard url count',
+    (VIEWS.length - 1) * LANGS.length + collabCatPages * LANGS.length,
+  'sitemap views shard url count (views + collab category pages)',
 );
 ok(!viewsShard.includes('feed.xml'), 'sitemap excludes feeds');
 ok(!viewsShard.includes('hreflang'), 'sitemap loc+lastmod only, no hreflang');

@@ -74,6 +74,12 @@ export interface DetailItem {
    *  different sessions/regions/phases are separate records linked
    *  to each other, never merged into one card. */
   related?: string[];
+  /** Auto-related grouping key (news/collab category, codex kind,
+   *  scene arc) and organisation (collab), for filling the
+   *  related-links block when manual cross-links are absent. */
+  group?: string;
+  org?: string;
+  regions?: string[];
   html: string;
 }
 
@@ -178,6 +184,8 @@ function newsItem(r: NewsRecord): DetailItem {
     updatedAt: r.updatedAt ?? undefined,
     eventPeriod: r.eventPeriod,
     related: r.related,
+    group: r.category,
+    regions: r.regions,
     html: newsCardHtml(r, true),
   };
 }
@@ -201,6 +209,7 @@ function codexItems(): DetailItem[] {
           path: `/codex/${slugFor('codex', id)}/`,
           titles: dictText(`${key}.name`),
           descs: dictText(`${key}.desc`).map(stripTags),
+          group: card.match(/\bdata-kind="([^"]+)"/)?.[1],
           image: firstImage(card),
           html: card,
         },
@@ -249,6 +258,9 @@ function collabItems(): DetailItem[] {
     updatedAt: r.updatedAt ?? undefined,
     eventPeriod: r.eventPeriod,
     related: r.related,
+    group: r.category,
+    org: r.i18n.o[3]?.trim().toLowerCase() || undefined,
+    regions: r.regions,
     html: collabCardHtml(r, true),
   }));
 }
@@ -267,6 +279,8 @@ function sceneItems(): DetailItem[] {
           path: `/scenes/${slugFor('scenes', id)}/`,
           titles: dictText(`${id}.src`),
           descs: dictText(`${id}.ctx`).map(stripTags),
+          group: card.match(/\bdata-arc="([^"]+)"/)?.[1],
+          org: card.match(/\bdata-person="([^"]+)"/)?.[1],
           image: firstImage(card),
           html: card,
         },
@@ -704,24 +718,83 @@ function detailSidebarHtml(item: DetailItem, lang: Lang): string {
 /** Cross-links between related records (split sessions/regions/
  *  phases stay separate records and link to each other). Entries
  *  are "section:id" or a bare id in the same section; unknown
- *  targets are skipped rather than linking nowhere. */
-function relatedLinksHtml(item: DetailItem, lang: Lang): string {
-  if (!item.related?.length) return '';
-  const all = detailItems();
-  const links = item.related.flatMap((entry) => {
+ *  targets are skipped rather than linking nowhere.
+ *
+ *  Manual cross-links come first. When they number fewer than
+ *  five, the block is filled with deterministic same-section
+ *  neighbours — same organisation/person, same category/kind/
+ *  arc, shared region, then closest publish date (listing-order
+ *  adjacency for undated sections) — so every detail page
+ *  carries crawlable related links in static HTML, not only in
+ *  the JS-built sidebar. No relationship is fabricated: the
+ *  fill is same-section proximity, labelled as related content
+ *  like the sidebar. */
+const RELATED_MIN = 5;
+const relatedCache = new Map<string, DetailItem[]>();
+
+function relatedItems(item: DetailItem): DetailItem[] {
+  const key = `${item.section}:${item.id}`;
+  const cached = relatedCache.get(key);
+  if (cached) return cached;
+  const picked: DetailItem[] = [];
+  const seen = new Set<string>([key]);
+  for (const entry of item.related ?? []) {
     const [section, id] = entry.includes(':')
       ? entry.split(/:(.+)/).filter(Boolean)
       : [item.section, entry];
-    const target = all.find((d) => d.section === section && d.id === id);
-    if (!target || target === item) return [];
+    const target = BY_KEY.get(`${section}:${id}`);
+    if (!target || seen.has(`${target.section}:${target.id}`)) continue;
+    seen.add(`${target.section}:${target.id}`);
+    picked.push(target);
+  }
+  if (picked.length < RELATED_MIN) {
+    const peers = BY_SECTION.get(item.section) ?? [];
+    const selfIndex = peers.indexOf(item);
+    const dateOf = (d: DetailItem) =>
+      d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt)
+        ? Date.parse(d.publishedAt)
+        : null;
+    const selfDate = dateOf(item);
+    const scored = peers
+      .filter((d) => !seen.has(`${d.section}:${d.id}`))
+      .map((d, i) => {
+        let score = 0;
+        if (item.org && d.org) {
+          const mine = new Set(item.org.split(/\s+/));
+          if (d.org.split(/\s+/).some((w) => mine.has(w))) score += 4;
+        }
+        if (item.group && d.group === item.group) score += 2;
+        if (item.regions?.length && d.regions?.length) {
+          if (d.regions.some((r) => item.regions!.includes(r))) score += 1;
+        }
+        const dDate = dateOf(d);
+        const distance =
+          selfDate != null && dDate != null
+            ? Math.abs(selfDate - dDate) / 86400000
+            : Math.abs(i - selfIndex) * 30;
+        return { d, score, distance, i };
+      })
+      .sort(
+        (a, b) =>
+          b.score - a.score || a.distance - b.distance || a.i - b.i,
+      );
+    for (const { d } of scored) {
+      if (picked.length >= RELATED_MIN) break;
+      picked.push(d);
+    }
+  }
+  relatedCache.set(key, picked);
+  return picked;
+}
+
+function relatedLinksHtml(item: DetailItem, lang: Lang): string {
+  const links = relatedItems(item).map((target) => {
     const title = stripTags(pickLang(target.titles, lang)) || target.id;
-    return [
-      /* Unprefixed path: detailPageHtml runs the whole body through
-         localizeHtml, which adds the locale prefix (same as the
-         sidebar items). Pre-localising here produced duplicated
-         /zh-Hant/zh-Hant/ links. */
-      `<li><a href="${target.path}">${escAttr(title)}</a></li>`,
-    ];
+    /* Unprefixed path: detailPageHtml runs the whole body through
+       localizeHtml, which adds the locale prefix (same as the
+       sidebar items). Pre-localising here produced duplicated
+       /zh-Hant/zh-Hant/ links. */
+    return `<li><a href="${target.path}">${escAttr(title)}</a></li>`;
   });
   if (!links.length) return '';
   return (

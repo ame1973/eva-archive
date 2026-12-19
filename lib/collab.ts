@@ -13,6 +13,7 @@ import type { LocalizedText } from './i18n';
 import { dateLineHtml, type EventPeriod, type PublishedStatus, type SourceRef } from './dates';
 import { IMG_SIZES, responsiveAttrs, thumbAttrs, thumbUrl } from './cdn-image';
 import { imageSize } from './image-size';
+import { slugFor } from './slugs';
 /**
  * Collaboration records, one JSON file per item:
  * data/collab/<id>.json — the same data-source pattern as latest
@@ -297,5 +298,111 @@ export function collabPageHtml(skeleton: string): string {
         : '',
     );
   }
-  return html;
+  /* Static category pages are the crawlable entry to every
+     record (the interactive list only server-renders the
+     default category's first batch); link them from the list. */
+  return html.replace(
+    '</section>',
+    () => collabCategoryNavHtml() + '</section>',
+  );
+}
+
+/** Category label dictionary key (seg.co* in data/i18n/impact.json). */
+export function collabCategoryKey(cat: CollabCategory): string {
+  return CATKEY[cat];
+}
+
+export function collabCategoryRecords(cat: CollabCategory): CollabRecord[] {
+  return collab.filter((r) => r.category === cat);
+}
+
+/** Static pages per category at COLLAB_BATCH records each. */
+export const COLLAB_CATEGORY_PAGES: Record<CollabCategory, number> =
+  Object.fromEntries(
+    COLLAB_CATEGORIES.map((cat) => [
+      cat,
+      Math.max(1, Math.ceil(collabCategoryRecords(cat).length / COLLAB_BATCH)),
+    ]),
+  ) as Record<CollabCategory, number>;
+
+/** Unprefixed path of a category page (page 1 is the bare
+ *  category URL, mirroring /news/ vs /news/<n>/). */
+export function collabCategoryPath(cat: CollabCategory, page = 1): string {
+  return page <= 1 ? `/collab/${cat}/` : `/collab/${cat}/${page}/`;
+}
+
+function collabCategoryNavHtml(current?: CollabCategory): string {
+  const links = COLLAB_CATEGORIES.map(
+    (cat) =>
+      `<a href="${collabCategoryPath(cat)}"${cat === current ? ' aria-current="page"' : ''}>` +
+      `<span data-i18n="${CATKEY[cat]}"></span></a>`,
+  ).join('');
+  return `<nav class="footnav collabcatnav" aria-label="Collaboration categories" data-i18n-aria="ui.filterCategory">${links}</nav>`;
+}
+
+function collabPagerHtml(cat: CollabCategory, page: number, pages: number): string {
+  const href = (n: number) => collabCategoryPath(cat, n);
+  const nums = new Set(
+    [1, 2, page - 2, page - 1, page, page + 1, page + 2, pages - 1, pages]
+      .filter((n) => n >= 1 && n <= pages),
+  );
+  const parts: string[] = [
+    page > 1
+      ? `<a class="pgnav" href="${href(page - 1)}" rel="prev">‹ <span data-i18n="nw.pagePrev">Previous</span></a>`
+      : '<span class="pgnav pgdisabled" aria-disabled="true">‹ <span data-i18n="nw.pagePrev">Previous</span></span>',
+  ];
+  let prev = 0;
+  for (const n of [...nums].sort((a, b) => a - b)) {
+    if (prev && n - prev > 1) parts.push('<span class="pgellipsis">…</span>');
+    parts.push(
+      `<a href="${href(n)}"${n === page ? ' aria-current="page"' : ''}>${n}</a>`,
+    );
+    prev = n;
+  }
+  parts.push(
+    page < pages
+      ? `<a class="pgnav" href="${href(page + 1)}" rel="next"><span data-i18n="nw.pageNext">Next</span> ›</a>`
+      : '<span class="pgnav pgdisabled" aria-disabled="true"><span data-i18n="nw.pageNext">Next</span> ›</span>',
+  );
+  return `<nav class="newspager" aria-label="Pagination">${parts.join('')}</nav>`;
+}
+
+/** Static category listing page: every record in the category is
+ *  reachable through real links (30 per page, same batch size as
+ *  the interactive list), so crawlers and no-JS readers are not
+ *  limited to the default category's first batch. The interactive
+ *  filter list stays on /collab/; these pages carry no filter
+ *  controls, so the list runtime leaves them alone. */
+export function collabCategoryPageHtml(
+  cat: CollabCategory,
+  page: number,
+): string {
+  const records = collabCategoryRecords(cat);
+  const pages = COLLAB_CATEGORY_PAGES[cat];
+  const safePage = Math.min(Math.max(1, page), pages);
+  const cards = records
+    .slice((safePage - 1) * COLLAB_BATCH, safePage * COLLAB_BATCH)
+    .map((r) => collabCardHtml(r))
+    .join('')
+    .replace(
+      /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
+      (_m, span, id) =>
+        `<h3><a class="cardtitlelink" href="/collab/${slugFor('collab', id)}/">${span}`,
+    )
+    .replace(
+      /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>(?:\s*<span class="(?:klabel|unconf)"><span data-i18n="im\.unconf">[^<]*<\/span><\/span>)?)<\/h3>/g,
+      '$1</a></h3>',
+    );
+  const pager = collabPagerHtml(cat, safePage, pages);
+  return (
+    `<section class="view" id="view-collab"><div class="wrap">` +
+    /* Single flex item: the pageh1 is a flex row (diamond +
+       title + rule), so the two label spans need one wrapper. */
+    `<h1 class="pageh1"><span><span data-i18n="sub.collab"></span> · <span data-i18n="${CATKEY[cat]}"></span></span></h1>` +
+    collabCategoryNavHtml(cat) +
+    pager +
+    `<div class="grid g2">${cards}</div>` +
+    pager +
+    `</div></section>`
+  );
 }
