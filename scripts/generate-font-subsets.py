@@ -10,8 +10,8 @@ actually renders, ranked by site frequency: the 1,024 most frequent
 characters in 512-char files, the rest in 64-char files. Same glyphs,
 same appearance; a zh-Hant collab page drops to ~32 files / ~1.1 MB.
 
-Charset: every character occurring in data/, content/, lib/, src/,
-app/ and components/ text files, intersected with the font's cmap and
+Charset: every character occurring in data/, content/, lib/ and
+src/ text files, intersected with the font's cmap and
 minus the characters Abril Fatface already serves (its unicode-range
 wins earlier in the font stack). Characters the font does not contain
 keep falling back to system fonts, exactly as before.
@@ -58,7 +58,7 @@ CACHE_DIR = os.environ.get(
 MANIFEST = os.path.join(ROOT, "scripts", "fonts", "shippori-charset.json")
 FONTS_CSS = os.path.join(ROOT, "src", "styles", "fonts.css")
 OUT_DIR = os.path.join(ROOT, "public", "assets", "fonts", "shippori")
-SCAN_DIRS = ("data", "content", "lib", "src", "app", "components")
+SCAN_DIRS = ("data", "content", "lib", "src")
 SCAN_EXTS = {
     ".json", ".ts", ".tsx", ".astro", ".js", ".mjs",
     ".css", ".html", ".md", ".txt", ".xml",
