@@ -59,6 +59,85 @@ function s(arr: string[]): string {
 return arr[langIndex(eva.lang)] || arr[3];
 }
 
+/* Soft backdrop blur matching the article-card CSS
+   (base.css: filter:blur(22px) brightness(.55) saturate(1.1)).
+   CSS filter is applied by the compositor and works in every
+   browser incl. iOS Safari; CanvasRenderingContext2D.filter is
+   a separate API that iOS Safari ignores silently, so the share
+   canvas cannot use it. Instead: cover-crop the source to the
+   frame aspect, draw it at 1/3 scale, apply brightness/saturate
+   per pixel, then three separable box-blur passes (which compose
+   to a near-Gaussian, unlike a single tiny downscale whose
+   bilinear upscale looks blocky/harsh), and draw back up with
+   smoothing. Canvas is 2x CSS scale, so blur(22px) CSS = sigma
+   44 canvas px = ~15px at 1/3 working scale; three box passes
+   of radius 14 give sigma ~= 14.5 there. Edges clamp (CSS uses
+   inset:-24px for the same reason: no dark/transparent rim). */
+function blurredBackdrop(
+img: HTMLImageElement, frameW: number, frameH: number,
+): HTMLCanvasElement | null {
+const scale = 1 / 3;
+const bw = Math.max(2, Math.round(frameW * scale));
+const bh = Math.max(2, Math.round(frameH * scale));
+const cv = document.createElement('canvas');
+cv.width = bw;
+cv.height = bh;
+const bctx = cv.getContext('2d', { willReadFrequently: true });
+if (!bctx) return null;
+const frameRatio = frameW / frameH;
+const srcRatio = img.width / img.height;
+let sw = img.width;
+let sh = img.height;
+if (srcRatio > frameRatio) sw = Math.round(sh * frameRatio);
+else sh = Math.round(sw / frameRatio);
+const sx = Math.round((img.width - sw) / 2);
+const sy = Math.round((img.height - sh) / 2);
+bctx.imageSmoothingEnabled = true;
+bctx.imageSmoothingQuality = 'high';
+bctx.drawImage(img, sx, sy, sw, sh, 0, 0, bw, bh);
+let data: ImageData;
+try { data = bctx.getImageData(0, 0, bw, bh); } catch { return null; }
+const px = data.data;
+/* brightness(.55) saturate(1.1), same order as the CSS filter */
+for (let i = 0; i < px.length; i += 4) {
+const r = px[i] * 0.55;
+const g = px[i + 1] * 0.55;
+const b = px[i + 2] * 0.55;
+const gray = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+px[i] = gray + (r - gray) * 1.1;
+px[i + 1] = gray + (g - gray) * 1.1;
+px[i + 2] = gray + (b - gray) * 1.1;
+}
+const radius = 14;
+const tmp = new Uint8ClampedArray(px.length);
+const pass = (horizontal: boolean) => {
+const src = horizontal ? px : tmp;
+const dst = horizontal ? tmp : px;
+const lines = horizontal ? bh : bw;
+const len = horizontal ? bw : bh;
+for (let line = 0; line < lines; line++) {
+for (let c = 0; c < 3; c++) {
+let acc = 0;
+for (let k = -radius; k <= radius; k++) {
+const p = Math.min(len - 1, Math.max(0, k));
+acc += src[((horizontal ? line * bw + p : p * bw + line) << 2) + c];
+}
+for (let i = 0; i < len; i++) {
+dst[((horizontal ? line * bw + i : i * bw + line) << 2) + c] =
+acc / (2 * radius + 1);
+const out = Math.min(len - 1, Math.max(0, i - radius));
+const inn = Math.min(len - 1, Math.max(0, i + radius + 1));
+acc += src[((horizontal ? line * bw + inn : inn * bw + line) << 2) + c]
+- src[((horizontal ? line * bw + out : out * bw + line) << 2) + c];
+}
+}
+}
+};
+for (let n = 0; n < 3; n++) { pass(true); pass(false); }
+bctx.putImageData(data, 0, 0);
+return cv;
+}
+
 interface ShareData {
 section: string;
 title: string;
@@ -351,52 +430,16 @@ if (contentImg) {
   ctx.rect(0, y, W, imgH);
   ctx.clip();
   if (containW < W - 1 || containH < imgH - 1) {
-    /* Blurred backdrop fills the capped frame (site cover rule).
-       Do NOT use ctx.filter for the blur: iOS Safari ignores
-       CanvasRenderingContext2D.filter silently, so the backdrop
-       was drawn sharp and enlarged behind the contained image —
-       two overlapping copies on mobile. Pre-blur by downscaling
-       instead, which works on every engine: cover-crop the
-       source to the frame aspect, shrink it in steps to a tiny
-       bitmap, then draw it back up with smoothing on. The
-       brightness(0.55) dim becomes a translucent black overlay. */
-    const frameRatio = W / imgH;
-    const srcRatio = contentImg.width / contentImg.height;
-    let sw = contentImg.width;
-    let sh = contentImg.height;
-    if (srcRatio > frameRatio) sw = Math.round(sh * frameRatio);
-    else sh = Math.round(sw / frameRatio);
-    const sx = Math.round((contentImg.width - sw) / 2);
-    const sy = Math.round((contentImg.height - sh) / 2);
-    /* Stepwise shrink (halving) avoids aliasing a single big
-       downscale would leave; end ~36px wide for a strong blur. */
-    let cur: HTMLCanvasElement | HTMLImageElement = contentImg;
-    let cw = sw;
-    let ch = sh;
-    let first = true;
-    while (cw > 72) {
-      const nw = Math.max(36, Math.round(cw / 2));
-      const nh = Math.max(1, Math.round((ch * nw) / cw));
-      const step = document.createElement('canvas');
-      step.width = nw;
-      step.height = nh;
-      const sctx = step.getContext('2d');
-      if (!sctx) break;
-      sctx.imageSmoothingEnabled = true;
-      sctx.imageSmoothingQuality = 'high';
-      if (first) sctx.drawImage(cur, sx, sy, sw, sh, 0, 0, nw, nh);
-      else sctx.drawImage(cur, 0, 0, nw, nh);
-      cur = step;
-      cw = nw;
-      ch = nh;
-      first = false;
+    /* Blurred backdrop fills the capped frame (site cover rule),
+       same strength as the article card: CSS blur(22px)
+       brightness(.55) saturate(1.1), reproduced in software by
+       blurredBackdrop() because iOS Safari ignores ctx.filter. */
+    const backdrop = blurredBackdrop(contentImg, W, imgH);
+    if (backdrop) {
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(backdrop, 0, y, W, imgH);
     }
-    ctx.imageSmoothingEnabled = true;
-    ctx.imageSmoothingQuality = 'high';
-    if (first) ctx.drawImage(cur, sx, sy, sw, sh, 0, y, W, imgH);
-    else ctx.drawImage(cur, 0, y, W, imgH);
-    ctx.fillStyle = 'rgba(0,0,0,0.45)';
-    ctx.fillRect(0, y, W, imgH);
   }
   ctx.drawImage(contentImg, (W - containW) / 2, y + (imgH - containH) / 2, containW, containH);
   ctx.restore();
