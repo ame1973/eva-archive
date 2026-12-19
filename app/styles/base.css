@@ -17,6 +17,12 @@
   --stripe-dark:#1e1e1e;
   --stripe:repeating-linear-gradient(45deg,var(--acc) 0 10px,var(--stripe-dark) 10px 20px);
   --safe-b:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  /* iOS PWA (black-translucent + viewport-fit=cover): the status
+     bar overlays the page, so top/left/right insets must be
+     reserved explicitly; all zero in a normal browser tab. */
+  --safe-t:env(safe-area-inset-top,0px);
+  --safe-l:env(safe-area-inset-left,0px);
+  --safe-r:env(safe-area-inset-right,0px);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -1358,3 +1364,49 @@ body.hide-spoil .spoil:not(.revealed):focus-visible{outline:2px solid var(--acc2
   .pagehead .crumb{display:none}
   .pagehead .subrow{flex:1 1 100%}
 }
+
+/* ===== iOS PWA safe areas (2026-12-19) =====
+   Installed PWA runs black-translucent with viewport-fit=cover, so
+   the iOS status bar / notch overlays the page top: without these
+   reservations the toolbar sat under the status bar. Bottom inset
+   was already handled via --safe-b. Every value is 0 in a normal
+   browser tab, so tab layout is unchanged. */
+/* Solid backdrop behind the status bar: scrolled content and the
+   sticky pagehead slide under it instead of showing through
+   behind the clock/battery. */
+body::before{content:"";position:fixed;top:0;left:0;right:0;
+  height:var(--safe-t);background:var(--navbg);z-index:47;
+  pointer-events:none}
+/* Mobile: toolbar is the topmost in-flow row. */
+@media(max-width:860px){
+  .toolbar{padding-top:var(--safe-t)}
+  .toolbar .in{padding-left:max(12px,var(--safe-l));
+    padding-right:max(12px,var(--safe-r))}
+  .pagehead{top:var(--safe-t)}
+  .pagehead .in{padding-left:max(12px,var(--safe-l));
+    padding-right:max(12px,var(--safe-r))}
+  nav.mainnav{padding-left:var(--safe-l);padding-right:var(--safe-r)}
+  .wrap{padding-left:max(20px,var(--safe-l));
+    padding-right:max(20px,var(--safe-r))}
+  .backtop{right:max(14px,var(--safe-r))}
+}
+/* Desktop/tablet: main nav is the sticky top bar; the sticky
+   pagehead offset grows by the same inset. */
+@media(min-width:861px){
+  nav.mainnav{padding-top:var(--safe-t);
+    padding-left:var(--safe-l);padding-right:var(--safe-r)}
+  .pagehead{top:calc(58px + var(--safe-t))}
+}
+/* Full-screen overlays keep their controls clear of the notch. */
+.lightbox{padding-top:calc(14px + var(--safe-t));
+  padding-left:max(14px,var(--safe-l));
+  padding-right:max(14px,var(--safe-r))}
+.rpmodal{padding-top:var(--safe-t);
+  padding-left:var(--safe-l);padding-right:var(--safe-r)}
+@media(min-width:700px){
+  .rpmodal{padding:calc(20px + var(--safe-t))
+    max(20px,var(--safe-r)) calc(20px + var(--safe-b))
+    max(20px,var(--safe-l))}
+}
+.skiplink{left:max(12px,var(--safe-l))}
+.skiplink:focus{top:calc(12px + var(--safe-t))}
