@@ -13,7 +13,6 @@ import {
 } from '../../../lib/details';
 import { BUILD_TIME } from '../../../lib/metadata';
 import { PREFERENCES_INIT_FN } from '../../lib/prefs';
-import { FONT_HREF } from '../../lib/shell';
 import { shellFootHtml, shellTopHtml } from '../../lib/shell-html';
 
 /**
@@ -23,7 +22,7 @@ import { shellFootHtml, shellTopHtml } from '../../lib/shell-html';
  * that used to each ship the same ~6.9KB header/nav/footer plus
  * ~1KB preferences-init). It runs the preferences init (language
  * redirect / font size, before any body content is parsed),
- * injects this language's font stylesheet and the shell top for
+ * injects the head links and the shell top for
  * the page's view (data-view on the script tag), and exposes
  * __evaShell.foot() for the client runtime to append the footer
  * before it wires shell controls, plus the sidebar labels the
@@ -72,12 +71,13 @@ export const GET: APIRoute = ({ params }) => {
     'var tops=' + JSON.stringify(tops) + ';' +
     'var foot=' + JSON.stringify(shellFootHtml(lang, BUILD_TIME)) + ';' +
     'var side=' + JSON.stringify(side) + ';' +
-    /* Font stylesheet plus the non-SEO head links slim pages omit
-       (icons, manifest, theme colour): injected before <main> is
-       parsed, so PWA/install and browser-chrome behaviour match
-       the server-rendered view pages. */
-    'var headLinks=[["stylesheet",' + JSON.stringify(FONT_HREF[lang]) + '],' +
-    '["icon","/favicon.ico"],["apple-touch-icon","/apple-touch-icon.png"],' +
+    /* Non-SEO head links slim pages omit (icons, manifest, theme
+       colour): injected before <main> is parsed, so PWA/install
+       and browser-chrome behaviour match the server-rendered view
+       pages. Fonts are self-hosted subsets in the site CSS, so no
+       font stylesheet is injected. */
+    'var headLinks=[["icon","/favicon.ico"],' +
+    '["apple-touch-icon","/apple-touch-icon.png"],' +
     '["manifest","/manifest.webmanifest"]];' +
     'headLinks.forEach(function(pair){var link=document.createElement("link");' +
     'link.rel=pair[0];link.href=pair[1];document.head.appendChild(link);});' +

@@ -497,7 +497,7 @@ for (const lang of LANGS) {
   ok(shellJs.includes('mainnav') && shellJs.includes('toolbar'), `${lang} shell asset mainnav`);
   ok(shellJs.includes('langSel') && shellJs.includes('spoilToggle'), `${lang} shell asset search + language`);
   ok(shellJs.includes("localStorage.getItem('eva-lang')"), `${lang} shell asset preferences init`);
-  ok(shellJs.includes('fonts.googleapis.com'), `${lang} shell asset font stylesheet`);
+  ok(!shellJs.includes('fonts.googleapis.com'), `${lang} shell asset loads no Google Fonts`);
   ok(shellJs.includes('sitefooter') && shellJs.includes('backTop'), `${lang} shell asset footer`);
 }
 
@@ -691,54 +691,71 @@ ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');
   const css = cssRef ? read(cssRef[1].slice(1)) : '';
   ok(
     css.includes('--serif:') &&
-      css.includes('"Shippori Mincho B1","Noto Serif TC"'),
-    'body text uses the Abril + Shippori stack',
+      css.includes('"Shippori Mincho B1","Songti TC"') &&
+      css.includes('"Shippori Mincho B1","Noto Serif SC"') &&
+      css.includes('"Shippori Mincho B1","Noto Serif KR"'),
+    'body text uses the Abril + Shippori stack with local Noto Serif SC/KR fallback',
   );
   ok(
-    home.includes('fonts.googleapis.com'),
-    'home loads the Google Fonts stylesheet',
+    !home.includes('fonts.googleapis.com') &&
+      !home.includes('fonts.gstatic.com'),
+    'home loads no Google Fonts stylesheet',
   );
-  /* Shippori subsets are sliced by site charset: every character in
-     the committed manifest must be covered by a unicode-range in the
+  /* Font subsets are sliced by site charset: every character in each
+     committed manifest must be covered by a unicode-range in the
      built CSS, and every referenced subset file must exist. */
-  const fontManifest = JSON.parse(
-    fs.readFileSync('scripts/fonts/shippori-charset.json', 'utf8'),
-  );
   const allCss = fs
     .readdirSync(path.join(D, '_astro'))
     .filter((f) => f.endsWith('.css'))
     .map((f) => read(`_astro/${f}`))
     .join('');
-  const shipporiFaces = [
-    ...allCss.matchAll(
-      /font-family:"?Shippori Mincho B1"?;src:url\(([^)]+)\)[^}]*unicode-range:([^}]+)\}/g,
-    ),
-  ];
   ok(
-    shipporiFaces.length === fontManifest.files,
-    'built CSS carries every Shippori subset face',
+    !allCss.includes('fonts.googleapis.com') &&
+      !allCss.includes('fonts.gstatic.com'),
+    'built CSS references no Google Fonts hosts',
   );
-  const covered = new Set();
-  for (const [, url, ranges] of shipporiFaces) {
-    ok(exists(url.slice(1)), `Shippori subset exists: ${url}`);
-    for (const part of ranges.split(',')) {
-      const range = part.trim().replace('U+', '');
-      if (range.includes('-')) {
-        const [a, b] = range.split('-');
-        for (let cp = parseInt(a, 16); cp <= parseInt(b, 16); cp++) {
-          covered.add(cp);
+  for (const [key, family] of [
+    ['shippori', 'Shippori Mincho B1'],
+    ['notoserifsc', 'Noto Serif SC'],
+    ['notoserifkr', 'Noto Serif KR'],
+  ]) {
+    const fontManifest = JSON.parse(
+      fs.readFileSync(`scripts/fonts/${key}-charset.json`, 'utf8'),
+    );
+    const faces = [
+      ...allCss.matchAll(
+        new RegExp(
+          `font-family:"?${family}"?;src:url\\(([^)]+)\\)[^}]*unicode-range:([^}]+)\\}`,
+          'g',
+        ),
+      ),
+    ];
+    ok(
+      faces.length === fontManifest.files,
+      `built CSS carries every ${family} subset face`,
+    );
+    const covered = new Set();
+    for (const [, url, ranges] of faces) {
+      ok(exists(url.slice(1)), `${family} subset exists: ${url}`);
+      for (const part of ranges.split(',')) {
+        const range = part.trim().replace('U+', '');
+        if (range.includes('-')) {
+          const [a, b] = range.split('-');
+          for (let cp = parseInt(a, 16); cp <= parseInt(b, 16); cp++) {
+            covered.add(cp);
+          }
+        } else if (range) {
+          covered.add(parseInt(range, 16));
         }
-      } else if (range) {
-        covered.add(parseInt(range, 16));
       }
     }
+    ok(
+      [...fontManifest.characters].every((ch) =>
+        covered.has(ch.codePointAt(0)),
+      ),
+      `${family} subsets cover the whole site charset manifest`,
+    );
   }
-  ok(
-    [...fontManifest.characters].every((ch) =>
-      covered.has(ch.codePointAt(0)),
-    ),
-    'Shippori subsets cover the whole site charset manifest',
-  );
   const collabList = read('zh-Hant/collab/index.html');
   /* Srcset descriptors state the derivatives' actual widths
      (data/cdn-image-sizes.json), never a nominal 1600w for a
