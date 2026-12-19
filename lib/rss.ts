@@ -1,6 +1,6 @@
 /**
  * RSS 2.0 feeds, one per language: /feed.xml (English) and
- * /<locale>/feed.xml for the seven prefixed languages.
+ * /<locale>/feed.xml for the six prefixed languages.
  *
  * The main feed carries the latest 100 published items; the archive
  * feed (/feed-archive.xml) carries every detail page (news, codex, impact, collab,
@@ -16,7 +16,6 @@ import { absoluteUrl } from './seo';
 const SITE_NAMES: Record<Lang, string> = {
   en: 'EVA Archive',
   'zh-Hant': 'EVA 檔案',
-  yue: 'EVA 檔案',
   'zh-Hans': 'EVA 档案',
   ja: 'EVA アーカイブ',
   ko: 'EVA 아카이브',
@@ -27,7 +26,6 @@ const SITE_NAMES: Record<Lang, string> = {
 const DESCRIPTIONS: Record<Lang, string> = {
   en: 'Unofficial Evangelion archive: latest news, characters, codex, iconic scenes, impact and collaborations.',
   'zh-Hant': '非官方新世紀福音戰士檔案：最新消息、人物、圖鑑、名場面、影響與聯動。',
-  yue: '非官方新世紀福音戰士檔案：最新消息、人物、圖鑑、名場面、影響同聯動。',
   'zh-Hans': '非官方新世纪福音战士档案：最新消息、人物、图鉴、名场面、影响与联动。',
   ja: '非公式エヴァンゲリオン・アーカイブ：最新ニュース、人物、図鑑、名場面、影響とコラボ。',
   ko: '비공식 에반게리온 아카이브: 최신 소식, 인물, 도감, 명장면, 영향과 콜라보.',

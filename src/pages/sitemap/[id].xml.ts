@@ -61,7 +61,7 @@ function lastModifiedOf(d: {
 }
 
 function entriesFor(id: string): SitemapEntry[] {
-  /* Home/news views and the feeds change with the newest news
+  /* Home/news views change with the newest news
      activity, publish or update alike. Without any updatedAt this
      is news[0].publishedAt, as before. */
   const latestNews = news
@@ -79,11 +79,9 @@ function entriesFor(id: string): SitemapEntry[] {
             : {}),
         })),
     );
-    const feedUrls = LANGS.map((lang) => ({
-      url: absoluteUrl(localizedPath('/feed.xml', lang)),
-      lastModified: latestNews,
-    }));
-    return [...viewUrls, ...feedUrls];
+    /* Feeds are not sitemap entries: RSS autodiscovery already
+       advertises them, and a feed is not a page to index. */
+    return viewUrls;
   }
   const items =
     id === 'content'

@@ -145,7 +145,10 @@ for (const { record, file } of collab) {
   };
 }
 
-const LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
+/* Rendered languages (yue removed 2026-12-20); content arrays keep
+   dictionary order, so li is the DATA_LANGS index. */
+const DATA_LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
+const LANGS = ['zh-Hant', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 /* Tuples, not objects: field names repeated per entry per
@@ -162,7 +165,8 @@ for (const [id, info] of Object.entries(bookmarks)) {
   ];
 }
 fs.writeFileSync(path.join(outDir, 'shared.json'), `${JSON.stringify(shared)}\n`);
-for (const [li, lang] of LANGS.entries()) {
+for (const lang of LANGS) {
+  const li = DATA_LANGS.indexOf(lang);
   const pick = (values) =>
     Array.isArray(values) ? values[li] || values[3] || '' : values;
   const localized = {};
@@ -183,7 +187,7 @@ const counts = Object.values(bookmarks).reduce((acc, info) => {
   return acc;
 }, {});
 console.log(
-  `bookmarks: ${Object.keys(bookmarks).length} items x 8 languages ` +
+  `bookmarks: ${Object.keys(bookmarks).length} items x ${LANGS.length} languages ` +
     `(${Object.entries(counts)
       .map(([kind, count]) => `${kind} ${count}`)
       .join(', ')})`,

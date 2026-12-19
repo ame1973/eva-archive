@@ -34,7 +34,10 @@ const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const outRoot = path.join(root, 'public', 'data', 'list');
 
 /* Dictionary order everywhere: [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr]. */
-const LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
+/* Rendered languages (yue removed 2026-12-20); content arrays keep
+   dictionary order, so li is the DATA_LANGS index. */
+const DATA_LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
+const LANGS = ['zh-Hant', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
 const EN = 3;
 
 const NEWS_PER_PAGE = 30;
@@ -323,7 +326,8 @@ writeJson(path.join(outRoot, 'collab', 'shared.json'), {
 const NEWS_BLOCK = 15;
 let shardFiles = 0;
 
-for (const [li, lang] of LANGS.entries()) {
+for (const lang of LANGS) {
+  const li = DATA_LANGS.indexOf(lang);
   /* News: items once, in published order, blocked; the manifest
      maps every category x region filter to matching positions. */
   const items = news.map((r) => newsItem(r, li));

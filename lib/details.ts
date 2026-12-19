@@ -13,11 +13,14 @@ import news, { newsCardHtml, type NewsRecord } from './news';
 import {
   absoluteLanguageAlternates,
   absoluteUrl,
+  metaDescription,
+  metaTitle,
   SITE_ID,
   siteName,
 } from './seo';
 import { localizeHtml } from './localize';
 import {
+  DATA_LANGS,
   DEFAULT_LANG,
   LANGS,
   OG_LOCALES,
@@ -344,8 +347,8 @@ export function detailMetadata(
   lang: Lang = DEFAULT_LANG,
 ): EvaMetadata {
   const itemTitle = pickLang(item.titles, lang);
-  const title = `${itemTitle} | ${siteName(lang)}`;
-  const desc = (pickLang(item.descs, lang) || itemTitle).slice(0, 300);
+  const title = metaTitle(itemTitle, lang);
+  const desc = metaDescription(pickLang(item.descs, lang) || itemTitle, lang);
   const img = item.image ?? FALLBACK_IMAGE;
   const canonical = localizedPath(item.path, lang);
   return {
@@ -734,7 +737,15 @@ export function detailPageHtml(
   options: { sidebar?: 'full' | 'lazy' } = {},
 ): string {
   const titles = escAttr(JSON.stringify(item.titles));
-  const descs = escAttr(JSON.stringify(item.descs.map((d) => d.slice(0, 300))));
+  const descs = escAttr(
+    JSON.stringify(
+      DATA_LANGS.map((lang, i) =>
+        lang === 'en'
+          ? metaDescription(item.descs[i] ?? '', lang)
+          : (item.descs[i] ?? '').slice(0, 300),
+      ),
+    ),
+  );
   const img = escAttr(item.image ?? FALLBACK_IMAGE);
   return localizeHtml(
     `<section class="view detailview" id="view-${item.section}" ` +

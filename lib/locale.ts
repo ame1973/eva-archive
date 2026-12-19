@@ -5,12 +5,30 @@
  * URLs (/, /story/, /news/<id>/, ...), which are also the x-default
  * alternates. Every other language has its own crawlable URL space
  * (/zh-Hant/story/, /ja/news/<id>/, ...), statically generated from
- * the same content. Dictionary order everywhere is LANGS order:
- * [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr].
+ * the same content. Content arrays keep the historical dictionary
+ * order [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr] (DATA_LANGS);
+ * Cantonese (yue) was removed from the rendered site on 2026-12-20
+ * to cut build/render volume, so LANGS — every route, hreflang,
+ * sitemap, feed and shard the site generates — no longer includes
+ * it. The yue strings stay in the data (index 1) untouched, so
+ * langIndex maps a rendered language to its dictionary position.
+ * Legacy /yue/ URLs redirect to the zh-Hant equivalent (404 page
+ * and preferences init), and a stored yue preference becomes
+ * zh-Hant.
  */
-export const LANGS = [
+export const DATA_LANGS = [
   'zh-Hant',
   'yue',
+  'zh-Hans',
+  'en',
+  'ja',
+  'ko',
+  'es',
+  'fr',
+] as const;
+
+export const LANGS = [
+  'zh-Hant',
   'zh-Hans',
   'en',
   'ja',
@@ -38,7 +56,7 @@ export function isPrefixedLang(
 }
 
 export function langIndex(lang: Lang): number {
-  return LANGS.indexOf(lang);
+  return DATA_LANGS.indexOf(lang);
 }
 
 /** Pick a language's string from a dictionary-order array. */
@@ -58,7 +76,7 @@ export function localizedPath(path: string, lang: Lang): string {
      duplicated /zh-Hant/zh-Hant/ prefix. */
   for (;;) {
     const seg = clean.split('/')[1] ?? '';
-    if (!isLang(seg)) break;
+    if (!isLang(seg) && seg !== 'yue') break;
     clean = clean.slice(seg.length + 1) || '/';
   }
   if (lang === DEFAULT_LANG) return clean;
@@ -72,6 +90,10 @@ export function splitLocalePath(pathname: string): {
   path: string;
 } {
   const seg = pathname.split('/').filter(Boolean)[0];
+  if (seg === 'yue') {
+    const rest = pathname.slice(seg.length + 1);
+    return { lang: 'zh-Hant', path: rest === '' ? '/' : rest };
+  }
   if (!isPrefixedLang(seg)) return { lang: null, path: pathname || '/' };
   const rest = pathname.slice(seg.length + 1);
   return { lang: seg, path: rest === '' ? '/' : rest };
@@ -102,7 +124,6 @@ export function languageAlternates(
 /** Open Graph locale per language (dictionary order). */
 export const OG_LOCALES: Record<Lang, string> = {
   'zh-Hant': 'zh_HK',
-  yue: 'yue_HK',
   'zh-Hans': 'zh_CN',
   en: 'en_US',
   ja: 'ja_JP',

@@ -30,7 +30,7 @@ if (!fs.existsSync(outDir)) {
 const slugs = JSON.parse(
   fs.readFileSync(path.join(root, 'data', 'slugs.json'), 'utf8'),
 );
-const PREFIXES = ['', 'zh-Hant', 'yue', 'zh-Hans', 'ja', 'ko', 'es', 'fr'];
+const PREFIXES = ['', 'zh-Hant', 'zh-Hans', 'ja', 'ko', 'es', 'fr'];
 
 function stubHtml(target) {
   /* ~38k stubs: a zero-second meta refresh is the redirect
@@ -103,7 +103,7 @@ for (const [code, key] of Object.entries(shortlinks.codes ?? {})) {
     '<!DOCTYPE html><html><head><title>EVA Archive</title>' +
     '<meta name=robots content="noindex,follow">' +
     `<link rel=canonical href="https://eva.huanxiang.io${targetPath}">` +
-    '<script>(function(){var m={t:"zh-Hant",y:"yue",s:"zh-Hans",e:"",j:"ja",k:"ko",es:"es",fr:"fr"};' +
+    '<script>(function(){var m={t:"zh-Hant",y:"zh-Hant",s:"zh-Hans",e:"",j:"ja",k:"ko",es:"es",fr:"fr"};' +
     'var l=new URLSearchParams(location.search).get("l");var p;' +
     /* An explicit ?l= wins and is remembered — otherwise the
        landing page's preference init would bounce ?l=e (English,
@@ -111,7 +111,7 @@ for (const [code, key] of Object.entries(shortlinks.codes ?? {})) {
     'if(l!==null&&Object.prototype.hasOwnProperty.call(m,l)){p=m[l];' +
     'try{localStorage.setItem("eva-lang",p||"en")}catch(e){}}' +
     'else{var v=null;try{v=localStorage.getItem("eva-lang")}catch(e){}' +
-    'p=v&&v!=="en"&&Object.values(m).includes(v)?v:""}' +
+    'p=v==="yue"?"zh-Hant":v&&v!=="en"&&Object.values(m).includes(v)?v:""}' +
     `location.replace((p?"/"+p:"")+"${targetPath}")})()</script>` +
     `<meta http-equiv=refresh content="0;url=${targetPath}">` +
     `</head><body><a href="${targetPath}">EVA Archive</a></body></html>\n`);

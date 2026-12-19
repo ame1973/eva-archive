@@ -30,7 +30,7 @@ const read = (p) => {
 };
 const exists = (p) => fs.existsSync(path.join(D, p));
 
-const LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
+const LANGS = ['zh-Hant', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
 const PREFIXED = LANGS.filter((l) => l !== 'en');
 const VIEWS = JSON.parse(
   fs.readFileSync('data/navigation.json', 'utf8'),
@@ -251,6 +251,26 @@ ok(
   !(detail.match(/class="sideitem"/g) ?? []).length,
   'news detail sidebar picks not server-rendered (pool-built)',
 );
+/* English metadata caps: a long English title drops the site-name
+   suffix and the meta description fits 160 chars. Sample derived
+   from the data, not hard-coded. */
+{
+  const sample = fs
+    .readdirSync('data/news')
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => JSON.parse(fs.readFileSync(`data/news/${f}`, 'utf8')))
+    .find((r) => r.i18n.t[3].length > 80 && r.i18n.short[3].length > 160);
+  ok(sample, 'long English metadata sample exists');
+  const page = read(`news/${slugs.news[sample.id]}/index.html`);
+  const title = page.match(/<title>([^<]*)<\/title>/)?.[1] ?? '';
+  ok(
+    title.length > 80 && !title.endsWith('| EVA Archive'),
+    'long English title drops site suffix',
+  );
+  const desc =
+    page.match(/name="description" content="([^"]*)"/)?.[1] ?? '';
+  ok(desc.length > 0 && desc.length <= 160, 'English meta description <=160');
+}
 ok(exists('data/side/en/news.json'), 'side pool news en');
 ok(
   JSON.parse(read('data/side/en/news.json')).length <= 6,
@@ -971,9 +991,10 @@ ok(
 const viewsShard = read('sitemap/views.xml');
 ok(
   (viewsShard.match(/<url>/g) ?? []).length ===
-    (VIEWS.length - 1 + 1) * LANGS.length,
+    (VIEWS.length - 1) * LANGS.length,
   'sitemap views shard url count',
 );
+ok(!viewsShard.includes('feed.xml'), 'sitemap excludes feeds');
 ok(!viewsShard.includes('hreflang'), 'sitemap loc+lastmod only, no hreflang');
 const contentShard = read('sitemap/content.xml');
 ok(
@@ -981,7 +1002,15 @@ ok(
     (detailTotal - newsCount) * LANGS.length,
   'sitemap content shard url count',
 );
-ok(read('robots.txt').includes('Sitemap: https://eva.huanxiang.io/sitemap.xml'), 'robots sitemap');
+const robotsTxt = read('robots.txt');
+ok(robotsTxt.includes('Sitemap: https://eva.huanxiang.io/sitemap.xml'), 'robots sitemap');
+ok(
+  robotsTxt.includes('Disallow: /*?*cat=') &&
+    robotsTxt.includes('Disallow: /*?*region='),
+  'robots blocks faceted filter URLs',
+);
+ok(!exists('yue/index.html'), 'yue locale removed');
+ok(!home.includes('hreflang="yue"'), 'home has no yue hreflang');
 const manifest = JSON.parse(read('manifest.webmanifest'));
 ok(manifest.name === 'EVA Archive' && manifest.icons.length === 4, 'PWA manifest');
 const notFound = read('404.html');

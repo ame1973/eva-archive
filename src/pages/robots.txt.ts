@@ -5,13 +5,20 @@
 import type { APIRoute } from 'astro';
 import { SITE_URL } from '../../lib/seo';
 
-/* Everything crawlable (news pagination stays crawlable so crawlers
-   see its canonical; bookmarks carries a noindex meta). */
+/* Everything crawlable except faceted filter URLs (?cat=/?region=
+   combinations on the news/collab lists): those are shareable
+   views of the same lists, canonicalised to the unfiltered page,
+   and crawling every combination wastes crawl budget. User
+   sharing still works — robots only stops crawlers. News
+   pagination stays crawlable so crawlers see its canonical;
+   bookmarks carries a noindex meta. */
 export const GET: APIRoute = () =>
   new Response(
     [
       'User-agent: *',
       'Allow: /',
+      'Disallow: /*?*cat=',
+      'Disallow: /*?*region=',
       '',
       `Sitemap: ${SITE_URL}/sitemap.xml`,
       '',
