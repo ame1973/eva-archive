@@ -57,15 +57,26 @@ jobs:
       - run: npm test
       # Second encoding check on the built output, before anything deploys.
       - run: node scripts/check-encoding.mjs dist
-      - name: Dist size report
+      # GitHub Pages publishes at most 1 GB. Report the apparent
+      # byte size, warn from 850 MB and fail before upload from
+      # 950 MB so growth is caught while there is still headroom.
+      - name: Dist size report and gate
         run: |
+          bytes=$(du -sb dist | cut -f1)
+          files=$(find dist -type f | wc -l)
           {
             echo "## Astro dist report"
             echo ""
             echo "- Build time: ${BUILD_SECONDS}s"
-            echo "- Total: $(du -sh dist | cut -f1) ($(find dist -type f | wc -l) files)"
+            echo "- Total: $bytes bytes ($(du -sh dist | cut -f1), $files files)"
             echo "- HTML: $(find dist -name '*.html' | wc -l) files"
           } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$bytes" -ge 950000000 ]; then
+            echo "::error::dist is $bytes bytes, over the 950 MB gate (GitHub Pages limit 1 GB)"
+            exit 1
+          elif [ "$bytes" -ge 850000000 ]; then
+            echo "::warning::dist is $bytes bytes, over the 850 MB warning line (GitHub Pages limit 1 GB)"
+          fi
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

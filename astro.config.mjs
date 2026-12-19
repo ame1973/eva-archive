@@ -9,6 +9,7 @@ import { defineConfig } from 'astro/config';
 import { createHash } from 'node:crypto';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
 /**
@@ -149,7 +150,9 @@ const slimPages = {
   name: 'slim-pages',
   hooks: {
     'astro:build:done': async ({ dir, logger }) => {
-      const root = dir.pathname;
+      /* fileURLToPath, not dir.pathname: the pathname of a file
+         URL is not a native path on Windows (ENOENT). */
+      const root = fileURLToPath(dir);
       let pruned = 0;
       let unquoted = 0;
       const queue = [['', root]];
