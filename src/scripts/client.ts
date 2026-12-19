@@ -706,7 +706,7 @@ if (
   !document.querySelector('script[src*="cloudflareinsights"]')
 ) {
   const beacon = document.createElement('script');
-  beacon.defer = true;
+  beacon.type = 'module';
   beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
   beacon.dataset.cfBeacon = '{"token": "e39f52014d76465b882ba416f86095c4"}';
   document.body.appendChild(beacon);
