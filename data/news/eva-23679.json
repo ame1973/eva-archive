@@ -1,83 +1,537 @@
 {
- "id": "eva-23679",
- "publishedAt": "2025-04-18",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/23679",
-   "label": "EVA INFO JP",
-   "publishedAt": "2025-04-18"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "movic 推出「柏青哥福音戰士 20 週年」紀念新商品 movic Releases Goods Marking 20 Years of Evangelion Pachinko ムービックより「パチンコ エヴァンゲリオン20周年」記念新商品が登場|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/23679",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2025 年 4 月 18 日",
-   "2025 年 4 月 18 日",
-   "2025 年 4 月 18 日",
-   "18 Apr 2025",
-   "2025年4月18日",
-   "2025년 4월 18일",
-   "18 abr 2025",
-   "18 avr. 2025"
+  "id": "eva-23679",
+  "publishedAt": "2025-04-18",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/23679",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-04-18"
+    }
   ],
-  "t": [
-   "movic 推出「柏青哥福音戰士 20 週年」紀念新商品",
-   "movic 推出「柏青哥福音戰士 20 週年」紀念新商品",
-   "movic 推出「柏青哥福音战士 20 周年」纪念新商品",
-   "movic Releases Goods Marking 20 Years of Evangelion Pachinko",
-   "ムービックより「パチンコ エヴァンゲリオン20周年」記念新商品が登場",
-   "무빅에서 「파칭코 에반게리온 20주년」 기념 신상품 등장",
-   "movic lanza productos por los 20 años del pachinko de Evangelion",
-   "movic lance des produits pour les 20 ans du pachinko Evangelion"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "movic 推出「柏青哥福音戰士 20 週年」紀念商品，2025 年 7 月 18 日起陸續全國發售，部分網店 4 月 18 日起預訂。",
-   "movic 推出「柏青哥福音戰士 20 週年」紀念商品，2025 年 7 月 18 日起陸續全國發售，部分網店 4 月 18 日起預訂。",
-   "movic 推出「柏青哥福音战士 20 周年」纪念商品，2025 年 7 月 18 日起陆续全国发售，部分网店 4 月 18 日起预订。",
-   "movic pachinko 20th goods go on sale from 18 July 2025; some online pre-orders from 18 April.",
-   "ムービックの「パチンコ エヴァンゲリオン20周年」記念グッズが2025年7月18日以降順次発売され、一部オンラインでは4月18日より予約受付が始まる。",
-   "무빅의 「파칭코 에반게리온 20주년」 기념 굿즈가 2025년 7월 18일부터 순차 발매되고 일부 온라인에서는 4월 18일부터 예약을 받는다.",
-   "Productos movic pachinko 20 años desde el 18 de julio de 2025; reservas desde el 18 de abril.",
-   "Produits movic pachinko 20 ans dès le 18 juillet 2025; précommandes en ligne dès le 18 avril."
+  "search": "ムービック movic パチンコ エヴァンゲリオン20周年 柏青哥 Bisty CR新世紀エヴァンゲリオン 未来への咆哮 シン・エヴァンゲリオン ゴジラ対エヴァンゲリオン アクリルチャーム ぶるぶる保留 |cat.news",
+  "image": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b8f63029e0d3650549b8dc827a43007a.webp",
+  "link": "https://www.eva-info.jp/23679",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2025 年 4 月 18 日",
+      "2025 年 4 月 18 日",
+      "2025 年 4 月 18 日",
+      "18 Apr 2025",
+      "2025年4月18日",
+      "2025년 4월 18일",
+      "18 abr 2025",
+      "18 avr. 2025"
+    ],
+    "t": [
+      "movic「柏青哥福音戰士20週年」紀念商品2025年7月起發售",
+      "movic「柏青哥福音戰士20週年」紀念商品2025年7月起發售",
+      "movic「柏青哥福音戰士20周年」紀念商品2025年7月起发售",
+      "movic Evangelion pachinko 20th anniversary goods from July 2025",
+      "ムービック「パチンコ エヴァンゲリオン20周年」記念商品、2025年7月より発売",
+      "무빅 파칭코 에반게리온 20주년 기념 상품, 2025년 7월부터 발매",
+      "Productos movic pachinko Evangelion 20 años desde julio de 2025",
+      "Produits movic pachinko Evangelion 20 ans dès juillet 2025"
+    ],
+    "short": [
+      "movic「柏青哥福音戰士20週年」紀念商品2025年7月18日起陸續發售，部分網店4月18日起預訂。",
+      "movic「柏青哥福音戰士20週年」紀念商品2025年7月18日起陸續發售，部分網店4月18日起預訂。",
+      "movic「柏青哥福音戰士20周年」紀念商品2025年7月18日起陸续发售，部分网店4月18日起预订。",
+      "movic pachinko 20th goods on sale from 18 July 2025; some online pre-orders from 18 April.",
+      "ムービック「パチンコ エヴァンゲリオン20周年」記念グッズが2025年7月18日以降順次発売され、一部オンラインで4月18日より予約を受け付けた。",
+      "무빅 파칭코 20주년 굿즈가 2025년 7월 18일부터 순차 발매되고 일부 온라인에서 4월 18일부터 예약을 받았다.",
+      "Productos movic pachinko 20 años desde el 18 de julio de 2025; reservas desde el 18 de abril.",
+      "Produits movic pachinko 20 ans dès le 18 juillet 2025; précommandes dès le 18 avril."
+    ],
+    "full": [
+      "<h4>概要</h4><p>movic 紀念2004年12月6日 Bisty 首台《CR新世紀福音戰士》柏青哥機推出20年，推出取材自各機種演出畫面的「パチンコ エヴァンゲリオン20周年」紀念商品。2025年7月18日（星期五）起陸續全國一般發售，部分網店2025年4月18日（星期五）15:00左右起陸續接受預訂；震動保留毛公仔匙扣為7月25日（星期五）起。</p><h4>詳情</h4><p>《P新世紀福音戰士～邁向未來的咆哮～》：震動保留毛公仔匙扣2,750日圓；亞加力吊飾收藏／ST通常畫面・保留全8種，單個605日圓、整盒4,840日圓。《柏青哥 新・福音戰士》：亞加力匙扣各777日圓；亞加力匙扣3個套裝2,475日圓；Step-up預告亞加力匙扣 Vol.1全12種、Vol.2全12種，單個880日圓、整盒10,560日圓；Vol.3全14種，單個880日圓、整盒12,320日圓；亞加力吊飾收藏／保留全15種，單個605日圓、整盒9,075日圓；ころっと亞加力人偶收藏／通常圖案全10種，單個880日圓、整盒8,800日圓；模切貼紙各297日圓；亞加力立體場景2,970日圓；亞加力立牌各1,650日圓；T恤各3,300日圓（均碼，圖示白／黑款）；馬克杯1,650日圓；亞加力面板3,300日圓。</p><h4>詳情</h4><p>《P哥斯拉對福音戰士 SECOND IMPACT G》：亞加力面板3,300日圓；亞加力磚匙扣990日圓；亞加力匙扣（通常圖案／旅館圖案）各777日圓。以上均含稅。</p><h4>相關資訊</h4><p>販售地點：全國 Animate、EVANGELION STORE 網店、TOKYO-01（池袋）、箱根湯本えゔぁ屋及其他動畫商品店；部分店舖未必有售。數量有限，規格可能未預告更改，圖片為示意。</p>",
+      "<h4>概要</h4><p>movic 紀念2004年12月6日 Bisty 首台《CR新世紀福音戰士》柏青哥機推出20年，推出取材自各機種演出畫面嘅「パチンコ エヴァンゲリオン20周年」紀念商品。2025年7月18日（星期五）起陸續全國一般發售，部分網店2025年4月18日（星期五）15:00左右起陸續接受預訂；震動保留毛公仔匙扣為7月25日（星期五）起。</p><h4>詳情</h4><p>《P新世紀福音戰士～邁向未來嘅咆哮～》：震動保留毛公仔匙扣2,750日圓；亞加力吊飾收藏／ST通常畫面・保留全8種，單個605日圓、整盒4,840日圓。《柏青哥 新・福音戰士》：亞加力匙扣各777日圓；亞加力匙扣3個套裝2,475日圓；Step-up預告亞加力匙扣 Vol.1全12種、Vol.2全12種，單個880日圓、整盒10,560日圓；Vol.3全14種，單個880日圓、整盒12,320日圓；亞加力吊飾收藏／保留全15種，單個605日圓、整盒9,075日圓；ころっと亞加力人偶收藏／通常圖案全10種，單個880日圓、整盒8,800日圓；模切貼紙各297日圓；亞加力立體場景2,970日圓；亞加力立牌各1,650日圓；T恤各3,300日圓（均碼，圖示白／黑款）；馬克杯1,650日圓；亞加力面板3,300日圓。</p><h4>詳情</h4><p>《P哥斯拉對福音戰士 SECOND IMPACT G》：亞加力面板3,300日圓；亞加力磚匙扣990日圓；亞加力匙扣（通常圖案／旅館圖案）各777日圓。以上均含稅。</p><h4>相關資訊</h4><p>販售地點：全國 Animate、EVANGELION STORE 網店、TOKYO-01（池袋）、箱根湯本えゔぁ屋及其他動畫商品店；部分店舖未必有售。數量有限，規格可能未預告更改，圖片為示意。</p>",
+      "<h4>概要</h4><p>movic 紀念2004年12月6日 Bisty 首台《CR新世紀福音戰士》柏青哥机推出20年，推出取材自各机种演出画面的「パチンコ エヴァンゲリオン20周年」紀念商品。2025年7月18日（星期五）起陸续全国一般发售，部分网店2025年4月18日（星期五）15:00左右起陸续接受预订；震动保留毛公仔匙扣为7月25日（星期五）起。</p><h4>详情</h4><p>《P新世紀福音戰士～邁向未来的咆哮～》：震动保留毛公仔匙扣2,750日圆；亞加力吊饰收藏／ST通常画面・保留全8种，單个605日圆、整盒4,840日圆。《柏青哥 新・福音戰士》：亞加力匙扣各777日圆；亞加力匙扣3个套装2,475日圆；Step-up预告亞加力匙扣 Vol.1全12种、Vol.2全12种，單个880日圆、整盒10,560日圆；Vol.3全14种，單个880日圆、整盒12,320日圆；亞加力吊饰收藏／保留全15种，單个605日圆、整盒9,075日圆；ころっと亞加力人偶收藏／通常图案全10种，單个880日圆、整盒8,800日圆；模切貼紙各297日圆；亞加力立体场景2,970日圆；亞加力立牌各1,650日圆；T恤各3,300日圆（均碼，图示白／黑款）；马克杯1,650日圆；亞加力面板3,300日圆。</p><h4>详情</h4><p>《P哥斯拉对福音戰士 SECOND IMPACT G》：亞加力面板3,300日圆；亞加力磚匙扣990日圆；亞加力匙扣（通常图案／旅馆图案）各777日圆。以上均含税。</p><h4>相关信息</h4><p>贩售地点：全国 Animate、EVANGELION STORE 网店、TOKYO-01（池袋）、箱根湯本えゔぁ屋及其他动画商品店；部分店舖未必有售。數量有限，規格可能未预告更改，图片为示意。</p>",
+      "<h4>Overview</h4><p>movic marked 20 years since Bisty's first Evangelion pachinko machine CR Neon Genesis Evangelion on 6 December 2004 with goods based on in-machine presentation scenes. General sale nationwide from Friday 18 July 2025 in stages; some online shops took pre-orders from about 15:00 on Friday 18 April 2025; the vibrating reserve plush keychain followed from Friday 25 July.</p><h4>Details</h4><p>P Neon Genesis Evangelion - Roar to the Future: vibrating reserve plush keychain ¥2,750; acrylic charm collection ST normal screen/reserve, 8 designs, ¥605 each / ¥4,840 box. Pachinko Shin Evangelion: acrylic keyholders ¥777 each; set of three ¥2,475; Step-up Notice acrylic keyholders Vol.1 (12) and Vol.2 (12) ¥880 / ¥10,560 box, Vol.3 (14) ¥880 / ¥12,320; acrylic charm collection reserve (15) ¥605 / ¥9,075; Korotto acrylic figures normal designs (10) ¥880 / ¥8,800; die-cut stickers ¥297; acrylic diorama ¥2,970; acrylic stands ¥1,650; T-shirts ¥3,300 free size (white/black shown); mug ¥1,650; acrylic panel ¥3,300.</p><h4>Details</h4><p>P Godzilla vs Evangelion Second Impact G: acrylic panel ¥3,300; acrylic block keyholder ¥990; acrylic keyholders (normal/ryokan designs) ¥777 each. All tax included.</p><h4>Related</h4><p>Sold at Animate nationwide, EVANGELION STORE online, TOKYO-01 Ikebukuro, Hakone-Yumoto Eva-ya and other anime goods shops; some shops might not stock items. Limited quantity, specifications could change, images illustrative.</p>",
+      "<h4>概要</h4><p>ムービックが2004年12月6日にBistyが送り出した『CR新世紀エヴァンゲリオン』から20年を記念し、各機種の演出を商品化した。2025年7月18日（金）以降順次全国一般発売、一部オンラインでは2025年4月18日（金）15時頃より予約を受け付け、ぶるぶる保留ぬいぐるみキーホルダーのみ7月25日（金）以降発売された。</p><h4>詳細</h4><p>「P 新世紀エヴァンゲリオン ～未来への咆哮～」：ぶるぶる保留ぬいぐるみキーホルダー2,750円、アクリルチャームコレクション／ST通常画面_保留（全8種）605円／BOX4,840円。「ぱちんこ シン・エヴァンゲリオン」：アクリルキーホルダー各777円、3個セット2,475円、ステップアップ予告アクリルキーホルダーVol.1（全12種）・Vol.2（全12種）880円／BOX10,560円、Vol.3（全14種）880円／BOX12,320円、アクリルチャームコレクション／保留（全15種）605円／BOX9,075円、ころっとアクリルフィギュアコレクション／通常図柄（全10種）880円／BOX8,800円、ダイカットステッカー各297円、アクリルジオラマ2,970円、アクリルスタンド各1,650円、Tシャツ各3,300円（フリーサイズ）、マグカップ1,650円、アクリルパネル3,300円。</p><h4>詳細</h4><p>「Pゴジラ対エヴァンゲリオンセカンドインパクトG」：アクリルパネル3,300円、アクリルブロックキーホルダー990円、アクリルキーホルダー（通常図柄／旅館図柄）各777円。全て税込。</p><h4>関連情報</h4><p>全国アニメイト、EVANGELION STOREオンライン、TOKYO-01（池袋）、箱根湯本えゔぁ屋、その他アニメグッズ取扱店舗で販売された。</p>",
+      "<h4>개요</h4><p>무빅 파칭코 에반게리온 20주년 상품이 2025년 7월 18일부터 순차 발매됐다. 일부 온라인 예약 4월 18일 15시부터.</p><h4>상세</h4><p>봉제 키홀더 2,750엔, 아크릴 참·키홀더·스탠드·티셔츠·머그·패널 등 297-12,320엔.</p><h4>상세</h4><p>고질라 대 에반게리온 패널 3,300엔, 블록 키홀더 990엔, 키홀더 777엔.</p><h4>관련 정보</h4><p>전국 애니메이트, EVANGELION STORE 등.</p>",
+      "<h4>Resumen</h4><p>Productos movic por los 20 años del pachinko Evangelion desde el 18 de julio de 2025; reservas desde el 18 de abril.</p><h4>Detalles</h4><p>Llavero peluche 2.750 yenes y amplia línea acrílica, camisetas, taza y paneles, 297-12.320 yenes.</p><h4>Detalles</h4><p>Godzilla vs Evangelion: panel 3.300, llavero bloque 990, llaveros 777 yenes.</p><h4>Relacionado</h4><p>Animate, EVANGELION STORE y otras tiendas.</p>",
+      "<h4>Aperçu</h4><p>Produits movic 20 ans du pachinko Evangelion dès le 18 juillet 2025; précommandes dès le 18 avril.</p><h4>Détails</h4><p>Porte-clés peluche 2 750 yens et large gamme acrylique, T-shirts, mug et panneaux, 297-12 320 yens.</p><h4>Détails</h4><p>Godzilla vs Evangelion: panneau 3 300, porte-clés bloc 990, porte-clés 777 yens.</p><h4>Liens</h4><p>Animate, EVANGELION STORE et autres boutiques.</p>"
+    ],
+    "d": [
+      "movic「柏青哥福音戰士20週年」紀念商品2025年7月18日起陸續發售，部分網店4月18日起預訂。",
+      "movic「柏青哥福音戰士20週年」紀念商品2025年7月18日起陸續發售，部分網店4月18日起預訂。",
+      "movic「柏青哥福音戰士20周年」紀念商品2025年7月18日起陸续发售，部分网店4月18日起预订。",
+      "movic pachinko 20th goods on sale from 18 July 2025; some online pre-orders from 18 April.",
+      "ムービック「パチンコ エヴァンゲリオン20周年」記念グッズが2025年7月18日以降順次発売され、一部オンラインで4月18日より予約を受け付けた。",
+      "무빅 파칭코 20주년 굿즈가 2025년 7월 18일부터 순차 발매되고 일부 온라인에서 4월 18일부터 예약을 받았다.",
+      "Productos movic pachinko 20 años desde el 18 de julio de 2025; reservas desde el 18 de abril.",
+      "Produits movic pachinko 20 ans dès le 18 juillet 2025; précommandes dès le 18 avril."
+    ],
+    "p1": [
+      "發售：2025-07-18起陸續（毛公仔匙扣7月25日起）",
+      "發售：2025-07-18起陸續（毛公仔匙扣7月25日起）",
+      "发售：2025-07-18起陸续（毛公仔匙扣7月25日起）",
+      "Release: from 18 Jul 2025 (plush keychain 25 Jul)",
+      "発売：2025-07-18以降順次（ぬいぐるみキーホルダー7月25日以降）",
+      "발매: 2025-07-18부터 (봉제 키홀더 7월 25일부터)",
+      "Salida: desde 18 jul. 2025",
+      "Sortie: dès le 18 juill. 2025"
+    ],
+    "p2": [
+      "預訂：部分網店2025-04-18 15:00起",
+      "預訂：部分網店2025-04-18 15:00起",
+      "预订：部分网店2025-04-18 15:00起",
+      "Pre-orders: some online shops from 18 Apr 2025 15:00",
+      "予約：一部オンライン2025-04-18 15時頃より",
+      "예약: 일부 온라인 2025-04-18 15시부터",
+      "Reservas: desde 18 abr. 2025",
+      "Précommandes: dès le 18 avr. 2025"
+    ],
+    "gal1": [
+      "震動保留毛公仔匙扣（EMERGENCY圖案特寫）",
+      "震動保留毛公仔匙扣（EMERGENCY圖案特寫）",
+      "震动保留毛公仔匙扣（EMERGENCY图案特写）",
+      "Vibrating reserve plush keychain EMERGENCY close-up",
+      "Vibrating reserve plush keychain EMERGENCY close-upの画像",
+      "Vibrating reserve plush keychain EMERGENCY close-up 이미지",
+      "Imagen: Vibrating reserve plush keychain EMERGENCY close-up",
+      "Image : Vibrating reserve plush keychain EMERGENCY close-up"
+    ],
+    "gal2": [
+      "震動保留毛公仔匙扣（EMERGENCY圖案）",
+      "震動保留毛公仔匙扣（EMERGENCY圖案）",
+      "震动保留毛公仔匙扣（EMERGENCY图案）",
+      "Vibrating reserve plush keychain, EMERGENCY design",
+      "Vibrating reserve plush keychain, EMERGENCY designの画像",
+      "Vibrating reserve plush keychain, EMERGENCY design 이미지",
+      "Imagen: Vibrating reserve plush keychain, EMERGENCY design",
+      "Image : Vibrating reserve plush keychain, EMERGENCY design"
+    ],
+    "gal3": [
+      "亞加力吊飾全8種",
+      "亞加力吊飾全8種",
+      "亞加力吊饰全8种",
+      "Acrylic charms, eight designs",
+      "Acrylic charms, eight designsの画像",
+      "Acrylic charms, eight designs 이미지",
+      "Imagen: Acrylic charms, eight designs",
+      "Image : Acrylic charms, eight designs"
+    ],
+    "gal4": [
+      "亞加力匙扣多款（角色與數字圖案）",
+      "亞加力匙扣多款（角色與數字圖案）",
+      "亚加力匙扣多款（角色与数字图案）",
+      "Acrylic keyholders, character and number designs",
+      "Acrylic keyholders, character and number designsの画像",
+      "Acrylic keyholders, character and number designs 이미지",
+      "Imagen: Acrylic keyholders, character and number designs",
+      "Image : Acrylic keyholders, character and number designs"
+    ],
+    "gal5": [
+      "亞加力匙扣（碇真嗣通常圖案）手持圖",
+      "亞加力匙扣（碇真嗣通常圖案）手持圖",
+      "亞加力匙扣（碇真嗣通常图案）手持图",
+      "Acrylic keyholder Shinji normal design in hand",
+      "Acrylic keyholder Shinji normal design in handの画像",
+      "Acrylic keyholder Shinji normal design in hand 이미지",
+      "Imagen: Acrylic keyholder Shinji normal design in hand",
+      "Image : Acrylic keyholder Shinji normal design in hand"
+    ],
+    "gal6": [
+      "亞加力匙扣3個套裝（葛城美里、綾波麗、式波・明日香・蘭格雷）",
+      "亞加力匙扣3個套裝（葛城美里、綾波麗、式波・明日香・蘭格雷）",
+      "亚加力匙扣3个套装（葛城美里、绫波丽、式波・明日香・兰格雷）",
+      "Acrylic keyholder set of three, Misato Rei and Asuka",
+      "Acrylic keyholder set of three, Misato Rei and Asukaの画像",
+      "Acrylic keyholder set of three, Misato Rei and Asuka 이미지",
+      "Imagen: Acrylic keyholder set of three, Misato Rei and Asuka",
+      "Image : Acrylic keyholder set of three, Misato Rei and Asuka"
+    ],
+    "gal7": [
+      "亞加力匙扣3個套裝範例手持圖",
+      "亞加力匙扣3個套裝範例手持圖",
+      "亞加力匙扣3个套装範例手持图",
+      "Acrylic keyholder set example in hand",
+      "Acrylic keyholder set example in handの画像",
+      "Acrylic keyholder set example in hand 이미지",
+      "Imagen: Acrylic keyholder set example in hand",
+      "Image : Acrylic keyholder set example in hand"
+    ],
+    "gal8": [
+      "Step-up預告匙扣 Vol.1 全12種",
+      "Step-up預告匙扣 Vol.1 全12種",
+      "Step-up预告匙扣 Vol.1 全12种",
+      "Step-up Notice keyholder Vol.1, all twelve designs",
+      "Step-up Notice keyholder Vol.1, all twelve designsの画像",
+      "Step-up Notice keyholder Vol.1, all twelve designs 이미지",
+      "Imagen: Step-up Notice keyholder Vol.1, all twelve designs",
+      "Image : Step-up Notice keyholder Vol.1, all twelve designs"
+    ],
+    "gal9": [
+      "Step-up預告匙扣 Vol.1 範例（綾波麗）",
+      "Step-up預告匙扣 Vol.1 範例（綾波麗）",
+      "Step-up预告匙扣 Vol.1 範例（绫波丽）",
+      "Step-up Notice keyholder Vol.1 Rei example",
+      "Step-up Notice keyholder Vol.1 Rei exampleの画像",
+      "Step-up Notice keyholder Vol.1 Rei example 이미지",
+      "Imagen: Step-up Notice keyholder Vol.1 Rei example",
+      "Image : Step-up Notice keyholder Vol.1 Rei example"
+    ],
+    "gal10": [
+      "Step-up預告匙扣 Vol.2 全12種",
+      "Step-up預告匙扣 Vol.2 全12種",
+      "Step-up预告匙扣 Vol.2 全12种",
+      "Step-up Notice keyholder Vol.2, all twelve designs",
+      "Step-up Notice keyholder Vol.2, all twelve designsの画像",
+      "Step-up Notice keyholder Vol.2, all twelve designs 이미지",
+      "Imagen: Step-up Notice keyholder Vol.2, all twelve designs",
+      "Image : Step-up Notice keyholder Vol.2, all twelve designs"
+    ],
+    "gal11": [
+      "Step-up預告匙扣 Vol.2 範例（渚薰）",
+      "Step-up預告匙扣 Vol.2 範例（渚薰）",
+      "Step-up预告匙扣 Vol.2 範例（渚薰）",
+      "Step-up Notice keyholder Vol.2 Kaworu example",
+      "Step-up Notice keyholder Vol.2 Kaworu exampleの画像",
+      "Step-up Notice keyholder Vol.2 Kaworu example 이미지",
+      "Imagen: Step-up Notice keyholder Vol.2 Kaworu example",
+      "Image : Step-up Notice keyholder Vol.2 Kaworu example"
+    ],
+    "gal12": [
+      "Step-up預告匙扣 Vol.3 全14種",
+      "Step-up預告匙扣 Vol.3 全14種",
+      "Step-up预告匙扣 Vol.3 全14种",
+      "Step-up Notice keyholder Vol.3, all fourteen designs",
+      "Step-up Notice keyholder Vol.3, all fourteen designsの画像",
+      "Step-up Notice keyholder Vol.3, all fourteen designs 이미지",
+      "Imagen: Step-up Notice keyholder Vol.3, all fourteen designs",
+      "Image : Step-up Notice keyholder Vol.3, all fourteen designs"
+    ],
+    "gal13": [
+      "Step-up預告匙扣 Vol.3 範例手持圖",
+      "Step-up預告匙扣 Vol.3 範例手持圖",
+      "Step-up预告匙扣 Vol.3 範例手持图",
+      "Step-up Notice keyholder Vol.3 example in hand",
+      "Step-up Notice keyholder Vol.3 example in handの画像",
+      "Step-up Notice keyholder Vol.3 example in hand 이미지",
+      "Imagen: Step-up Notice keyholder Vol.3 example in hand",
+      "Image : Step-up Notice keyholder Vol.3 example in hand"
+    ],
+    "gal14": [
+      "亞加力吊飾／保留全15種全款",
+      "亞加力吊飾／保留全15種全款",
+      "亚加力吊饰／保留全15种全款",
+      "Acrylic charm reserve collection, all fifteen designs",
+      "Acrylic charm reserve collection, all fifteen designsの画像",
+      "Acrylic charm reserve collection, all fifteen designs 이미지",
+      "Imagen: Acrylic charm reserve collection, all fifteen designs",
+      "Image : Acrylic charm reserve collection, all fifteen designs"
+    ],
+    "gal15": [
+      "亞加力吊飾／保留全15種",
+      "亞加力吊飾／保留全15種",
+      "亞加力吊饰／保留全15种",
+      "Acrylic charm reserve collection, fifteen designs",
+      "Acrylic charm reserve collection, fifteen designsの画像",
+      "Acrylic charm reserve collection, fifteen designs 이미지",
+      "Imagen: Acrylic charm reserve collection, fifteen designs",
+      "Image : Acrylic charm reserve collection, fifteen designs"
+    ],
+    "gal16": [
+      "ころっと亞加力人偶全10種",
+      "ころっと亞加力人偶全10種",
+      "ころっと亞加力人偶全10种",
+      "Korotto acrylic figures, ten designs",
+      "Korotto acrylic figures, ten designsの画像",
+      "Korotto acrylic figures, ten designs 이미지",
+      "Imagen: Korotto acrylic figures, ten designs",
+      "Image : Korotto acrylic figures, ten designs"
+    ],
+    "gal17": [
+      "模切貼紙全款",
+      "模切貼紙全款",
+      "模切貼紙全款",
+      "Die-cut stickers lineup",
+      "Die-cut stickers lineupの画像",
+      "Die-cut stickers lineup 이미지",
+      "Imagen: Die-cut stickers lineup",
+      "Image : Die-cut stickers lineup"
+    ],
+    "gal18": [
+      "亞加力立體場景（綾波麗）",
+      "亞加力立體場景（綾波麗）",
+      "亞加力立体场景（绫波丽）",
+      "Acrylic diorama with Rei",
+      "Acrylic diorama with Reiの画像",
+      "Acrylic diorama with Rei 이미지",
+      "Imagen: Acrylic diorama with Rei",
+      "Image : Acrylic diorama with Rei"
+    ],
+    "gal19": [
+      "亞加力立牌（綾波麗）",
+      "亞加力立牌（綾波麗）",
+      "亚加力立牌（绫波丽）",
+      "Acrylic stand, Rei Ayanami",
+      "Acrylic stand, Rei Ayanamiの画像",
+      "Acrylic stand, Rei Ayanami 이미지",
+      "Imagen: Acrylic stand, Rei Ayanami",
+      "Image : Acrylic stand, Rei Ayanami"
+    ],
+    "gal20": [
+      "亞加力立牌（渚薰）",
+      "亞加力立牌（渚薰）",
+      "亞加力立牌（渚薰）",
+      "Acrylic stand Kaworu",
+      "Acrylic stand Kaworuの画像",
+      "Acrylic stand Kaworu 이미지",
+      "Imagen: Acrylic stand Kaworu",
+      "Image : Acrylic stand Kaworu"
+    ],
+    "gal21": [
+      "T恤黑款（綾波麗圖案）穿著圖",
+      "T恤黑款（綾波麗圖案）穿著圖",
+      "T恤黑款（绫波丽图案）穿着图",
+      "Black T-shirt with Rei design worn",
+      "Black T-shirt with Rei design wornの画像",
+      "Black T-shirt with Rei design worn 이미지",
+      "Imagen: Black T-shirt with Rei design worn",
+      "Image : Black T-shirt with Rei design worn"
+    ],
+    "gal22": [
+      "T恤白款（綾波麗圖案）穿著圖",
+      "T恤白款（綾波麗圖案）穿著圖",
+      "T恤白款（绫波丽图案）穿著图",
+      "White T-shirt Rei design worn",
+      "White T-shirt Rei design wornの画像",
+      "White T-shirt Rei design worn 이미지",
+      "Imagen: White T-shirt Rei design worn",
+      "Image : White T-shirt Rei design worn"
+    ],
+    "gal23": [
+      "T恤黑款穿著圖",
+      "T恤黑款穿著圖",
+      "T恤黑款穿著图",
+      "Black T-shirt worn",
+      "Black T-shirt wornの画像",
+      "Black T-shirt worn 이미지",
+      "Imagen: Black T-shirt worn",
+      "Image : Black T-shirt worn"
+    ],
+    "gal24": [
+      "T恤白款穿著圖",
+      "T恤白款穿著圖",
+      "T恤白款穿著图",
+      "White T-shirt worn",
+      "White T-shirt wornの画像",
+      "White T-shirt worn 이미지",
+      "Imagen: White T-shirt worn",
+      "Image : White T-shirt worn"
+    ],
+    "gal25": [
+      "馬克杯手持圖",
+      "馬克杯手持圖",
+      "马克杯手持图",
+      "Mug held in hand",
+      "Mug held in handの画像",
+      "Mug held in hand 이미지",
+      "Imagen: Mug held in hand",
+      "Image : Mug held in hand"
+    ],
+    "gal26": [
+      "馬克杯（シン・エヴァンゲリオン字樣）",
+      "馬克杯（シン・エヴァンゲリオン字樣）",
+      "马克杯（シン・エヴァンゲリオン字樣）",
+      "Mug with Shin Evangelion logo",
+      "Mug with Shin Evangelion logoの画像",
+      "Mug with Shin Evangelion logo 이미지",
+      "Imagen: Mug with Shin Evangelion logo",
+      "Image : Mug with Shin Evangelion logo"
+    ],
+    "gal27": [
+      "亞加力面板（初號機等）",
+      "亞加力面板（初號機等）",
+      "亞加力面板（初号机等）",
+      "Acrylic panel with Unit-01",
+      "Acrylic panel with Unit-01の画像",
+      "Acrylic panel with Unit-01 이미지",
+      "Imagen: Acrylic panel with Unit-01",
+      "Image : Acrylic panel with Unit-01"
+    ],
+    "gal28": [
+      "哥斯拉對福音戰士亞加力面板",
+      "哥斯拉對福音戰士亞加力面板",
+      "哥斯拉对福音戰士亞加力面板",
+      "Godzilla vs Evangelion acrylic panel",
+      "Godzilla vs Evangelion acrylic panelの画像",
+      "Godzilla vs Evangelion acrylic panel 이미지",
+      "Imagen: Godzilla vs Evangelion acrylic panel",
+      "Image : Godzilla vs Evangelion acrylic panel"
+    ],
+    "gal29": [
+      "亞加力磚匙扣手持圖",
+      "亞加力磚匙扣手持圖",
+      "亞加力磚匙扣手持图",
+      "Acrylic block keyholder",
+      "Acrylic block keyholderの画像",
+      "Acrylic block keyholder 이미지",
+      "Imagen: Acrylic block keyholder",
+      "Image : Acrylic block keyholder"
+    ],
+    "gal30": [
+      "亞加力磚匙扣全款",
+      "亞加力磚匙扣全款",
+      "亚加力砖匙扣全款",
+      "Acrylic block keyholders, all designs",
+      "Acrylic block keyholders, all designsの画像",
+      "Acrylic block keyholders, all designs 이미지",
+      "Imagen: Acrylic block keyholders, all designs",
+      "Image : Acrylic block keyholders, all designs"
+    ],
+    "gal31": [
+      "亞加力匙扣通常／旅館圖案全款",
+      "亞加力匙扣通常／旅館圖案全款",
+      "亞加力匙扣通常／旅馆图案全款",
+      "Acrylic keyholders normal and ryokan designs lineup",
+      "Acrylic keyholders normal and ryokan designs lineupの画像",
+      "Acrylic keyholders normal and ryokan designs lineup 이미지",
+      "Imagen: Acrylic keyholders normal and ryokan designs lineup",
+      "Image : Acrylic keyholders normal and ryokan designs lineup"
+    ]
+  },
+  "related": [
+    "collab:t305"
   ],
-  "full": [
-   "<h4>概要</h4><p>movic 推出「柏青哥福音戰士 20 週年」紀念商品，2025 年 7 月 18 日起陸續全國發售，部分網店 4 月 18 日起預訂。</p><h4>詳情</h4><p>紀念 2004 年 12 月 6 日 Bisty 首台《CR 新世紀福音戰士》柏青哥機推出 20 年，商品取材自各機種演出畫面：《P 新世紀福音戰士～邁向未來的咆哮～》有震動保留毛公仔匙扣（2,750 日圓，7 月 25 日起）及亞克力吊飾（全 8 種）；《柏青哥 新·福音戰士》有亞克力匙扣、立牌、T 恤、馬克杯、面板等；《P 哥斯拉對福音戰士》亦有面板與匙扣。售價 297 至 12,320 日圓（連稅），於 Animate、EVANGELION STORE、箱根湯本えゔぁ屋等發售。</p>",
-   "<h4>概要</h4><p>movic 推出「柏青哥福音戰士 20 週年」紀念商品，2025 年 7 月 18 日起陸續全國發售，部分網店 4 月 18 日起預訂。</p><h4>詳情</h4><p>紀念 2004 年 12 月 6 日 Bisty 首台《CR 新世紀福音戰士》柏青哥機推出 20 年，商品取材自各機種演出畫面：《P 新世紀福音戰士～邁向未來的咆哮～》有震動保留毛公仔匙扣（2,750 日圓，7 月 25 日起）同亞克力吊飾（全 8 種）；《柏青哥 新·福音戰士》有亞克力匙扣、立牌、T 恤、馬克杯、面板等；《P 哥斯拉對福音戰士》亦有面板同匙扣。售價 297 至 12,320 日圓（連稅），喺 Animate、EVANGELION STORE、箱根湯本えゔぁ屋等發售。</p>",
-   "<h4>概要</h4><p>movic 推出「柏青哥福音战士 20 周年」纪念商品，2025 年 7 月 18 日起陆续全国发售，部分网店 4 月 18 日起预订。</p><h4>详情</h4><p>纪念 2004 年 12 月 6 日 Bisty 首台《CR 新世纪福音战士》柏青哥机推出 20 年，商品取材自各机种演出画面：《P 新世纪福音战士～迈向未来的咆哮～》有震动保留毛公仔钥匙扣（2,750 日元，7 月 25 日起）及亚克力吊饰（全 8 种）；《柏青哥 新·福音战士》有亚克力钥匙扣、立牌、T 恤、马克杯、面板等；《P 哥斯拉对福音战士》亦有面板与钥匙扣。售价 297 至 12,320 日元（含税），于 Animate、EVANGELION STORE、箱根汤本えゔぁ屋等发售。</p>",
-   "<h4>Overview</h4><p>movic pachinko 20th goods go on sale from 18 July 2025; some online pre-orders from 18 April.</p><h4>Details</h4><p>Marking 20 years since Bisty's first machine, CR Neon Genesis Evangelion (6 December 2004), the line turns each machine's in-gamepresentation screens into goods: P Neon Genesis Evangelion – Roar to the Future gets a vibrating hold plush keyholder (¥2,750, from 25 July) and acrylic charms (8 types); Pachinko Shin Evangelion gets acrylic keyholders, stands, T-shirts, a mug and panels; P Godzilla vs Evangelion gets panels and keyholders. Prices ¥297–¥12,320 (tax incl.) at Animate, EVANGELION STORE, Hakone Yumoto Eva-ya and more.</p>",
-   "<h4>概要</h4><p>ムービックの「パチンコ エヴァンゲリオン20周年」記念グッズが2025年7月18日以降順次発売され、一部オンラインでは4月18日より予約受付が始まる。</p><h4>詳細</h4><p>2004年12月6日にBistyが送り出した初のパチンコ機『CR新世紀エヴァンゲリオン』から20年を記念し、各機種の演出をグッズ化した。「P 新世紀エヴァンゲリオン ～未来への咆哮～」はぶるぶる保留ぬいぐるみキーホルダー（2,750円、7月25日以降）やアクリルチャーム（全8種）、「ぱちんこ シン・エヴァンゲリオン」はアクリルキーホルダー、スタンド、Tシャツ、マグカップ、パネルなど、「Pゴジラ対エヴァンゲリオン」はパネルやキーホルダーを展開。価格は297円～12,320円（税込）で、アニメイト、EVANGELION STORE、箱根湯本えゔぁ屋などで販売される。</p>",
-   "<h4>개요</h4><p>무빅의 「파칭코 에반게리온 20주년」 기념 굿즈가 2025년 7월 18일부터 순차 발매되고 일부 온라인에서는 4월 18일부터 예약을 받는다.</p><h4>상세</h4><p>2004년 12월 6일 Bisty의 첫 파칭코기 『CR 신세기 에반게리온』 20년을 기념해 각 기종의 연출을 굿즈화했다. 「P 신세기 에반게리온 ~미래로의 포효~」는 진동 홀드 봉제 키홀더(2,750엔, 7월 25일부터)와 아크릴 참(전 8종), 「파칭코 신 에반게리온」은 아크릴 키홀더·스탠드·티셔츠·머그컵·패널 등, 「P 고질라 대 에반게리온」은 패널과 키홀더를 선보인다. 가격은 297~12,320엔(세금 포함)이며 애니메이트, EVANGELION STORE, 하코네 유모토 에바야 등에서 판매된다.</p>",
-   "<h4>Resumen</h4><p>Productos movic pachinko 20 años desde el 18 de julio de 2025; reservas desde el 18 de abril.</p><h4>Detalles</h4><p>En conmemoración de los 20 años de CR Neon Genesis Evangelion de Bisty (6 de diciembre de 2004), la línea convierte las pantallas de cada máquina en productos: P Neon Genesis Evangelion – Roar to the Future trae llavero peluche vibrante (¥2.750, desde el 25 de julio) y charms acrílicos (8 tipos); Pachinko Shin Evangelion, llaveros, soportes, camisetas, taza y paneles; P Godzilla vs Evangelion, paneles y llaveros. Precios ¥297–¥12.320 (impuestos incl.) en Animate, EVANGELION STORE, Hakone Yumoto Eva-ya y más.</p>",
-   "<h4>Aperçu</h4><p>Produits movic pachinko 20 ans dès le 18 juillet 2025; précommandes en ligne dès le 18 avril.</p><h4>Détails</h4><p>Pour les 20 ans de CR Neon Genesis Evangelion de Bisty (6 décembre 2004), la gamme transforme les écrans de chaque machine en produits : P Neon Genesis Evangelion – Roar to the Future propose une peluche porte-clés vibrante (2 750 ¥, dès le 25 juillet) et des charms acryliques (8 types); Pachinko Shin Evangelion des porte-clés, stands, t-shirts, mug et panneaux; P Godzilla vs Evangelion des panneaux et porte-clés. Prix 297–12 320 ¥ (taxes incl.) chez Animate, EVANGELION STORE, Hakone Yumoto Eva-ya, etc.</p>"
+  "images": [
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-089047241e2e0e20615b5305315ffa33.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3d81b9f42424cdb08b1e7f177295a270.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-87a8e3b5fdae98ff01c03414d5e1a7ac.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ae99e24c805df9dbbc13491015fdce8d.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f9f1691175323db5cdcb48c89992d6fa.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e141a45a72732b9394a0f4b258737d08.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d3c02c37d277d2bb67f2c963a00f5edc.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-180592fca544bc72a92b29253cbdc556.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-42b92626d004b0d1593c0021a6240bf4.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ad6b80679aa1e07d48ae254f66f031b5.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3ea149191ce5f4170b8e5580a2fce8ed.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3f05f6d85f43e574a71a68b1b64ef151.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-966375518327caac0a4ef8a8c7a16728.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-45613d6bdbfd9e8b21b71a9f31c617dd.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d221391b38f183ba8c3787fd6ca8a2d2.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-682dc4d566eb22f188eb38fce437c950.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-72678c9a3e14bed6fee16bf876769cc7.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d9337ff47527c8b5de3d328c5aa8351c.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e0304dfd5048ae91722c8b01f3a7b8f7.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d7f9fc29c637cb1351b0cc9b0f5f571c.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-822079b45c9d42dd077e2b9dfd0c7992.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1eb1217f6def11d72359fff47a6f9640.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a866c01ba15851d0214ecbed4170fbf0.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dfbc352d6ed977087a4225a5fd7d794a.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-06b5b8776698f5786d1586c6023065f7.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7cb3cbace1a1c1178fe87e0e21f9eb65.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b9c7cfa357fe592fea5f80260db55344.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-16ef336b611ec88cf27f4bcfb7889dcb.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f0c464fa16ddeb12b7a2f934bfd1c796.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e505421b0afaf5940efe3ca34a8a170e.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e3f23de98d816d6f1dd02f324d7a6093.webp",
+      "altKey": "gal31"
+    }
   ],
-  "d": [
-   "movic 推出「柏青哥福音戰士 20 週年」紀念商品，2025 年 7 月 18 日起陸續全國發售，部分網店 4 月 18 日起預訂。",
-   "movic 推出「柏青哥福音戰士 20 週年」紀念商品，2025 年 7 月 18 日起陸續全國發售，部分網店 4 月 18 日起預訂。",
-   "movic 推出「柏青哥福音战士 20 周年」纪念商品，2025 年 7 月 18 日起陆续全国发售，部分网店 4 月 18 日起预订。",
-   "movic pachinko 20th goods go on sale from 18 July 2025; some online pre-orders from 18 April.",
-   "ムービックの「パチンコ エヴァンゲリオン20周年」記念グッズが2025年7月18日以降順次発売され、一部オンラインでは4月18日より予約受付が始まる。",
-   "무빅의 「파칭코 에반게리온 20주년」 기념 굿즈가 2025년 7월 18일부터 순차 발매되고 일부 온라인에서는 4월 18일부터 예약을 받는다.",
-   "Productos movic pachinko 20 años desde el 18 de julio de 2025; reservas desde el 18 de abril.",
-   "Produits movic pachinko 20 ans dès le 18 juillet 2025; précommandes en ligne dès le 18 avril."
-  ],
-  "p1": [
-   "日期／期間：2025-04-18",
-   "日期／期間：2025-04-18",
-   "日期／期间：2025-04-18",
-   "Date / Period: 2025-04-18",
-   "日付・期間：2025-04-18",
-   "날짜·기간：2025-04-18",
-   "Fecha / periodo: 2025-04-18",
-   "Date / période: 2025-04-18"
-  ]
- }
+  "coverage": {
+    "sourceImages": 32,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-19"
 }
