@@ -3,7 +3,9 @@ name: CI
 # Pushes to main are already validated + built by the Pages deploy
 # workflow, so CI runs on pull requests (full build gate) and weekly
 # (dependency audit) instead of building the whole site a second
-# time on every push.
+# time on every push. CI builds in local data mode (no DATA_BASE,
+# no Cloudflare secrets): the client reads dist/data same-origin,
+# and the interactive suite exercises that path.
 on:
   pull_request:
   schedule:
