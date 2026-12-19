@@ -583,7 +583,10 @@ footer{font-size:calc(13.5px*var(--fscale))}
 .view .detailcard img{cursor:zoom-in}
 .hero .shade,.hero .cap,.hero .vert{pointer-events:none}
 .lightbox{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.97);
-  display:flex;flex-direction:column;padding:14px 14px calc(14px + var(--safe-b))}
+  display:flex;flex-direction:column;padding:14px 14px calc(14px + var(--safe-b));
+  /* Swipe paging is handled in JS: keep the browser from taking
+     the gesture for page scroll / pull-to-refresh. */
+  touch-action:none;overscroll-behavior:contain}
 .lightbox[hidden]{display:none}
 .lightbox .lbtop{display:flex;align-items:center;gap:12px;max-width:1200px;width:100%;margin:0 auto}
 .lightbox .lbcount{font-family:var(--mono);color:var(--acc);font-weight:700;letter-spacing:.18em;font-size:14px}
@@ -594,7 +597,14 @@ footer{font-size:calc(13.5px*var(--fscale))}
 .lightbox .lbstage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;
   position:relative;max-width:1200px;width:100%;margin:10px auto 0}
 .lightbox .lbstage img{max-width:100%;max-height:100%;object-fit:contain;cursor:default;
-  border:1px solid var(--line);border-bottom:3px solid var(--acc)}
+  border:1px solid var(--line);border-bottom:3px solid var(--acc);
+  -webkit-user-drag:none;user-select:none;-webkit-user-select:none;will-change:transform}
+@keyframes lb-in-next{from{transform:translateX(48px);opacity:0}to{transform:none;opacity:1}}
+@keyframes lb-in-prev{from{transform:translateX(-48px);opacity:0}to{transform:none;opacity:1}}
+.lightbox .lbstage img.lb-in-next{animation:lb-in-next .22s ease}
+.lightbox .lbstage img.lb-in-prev{animation:lb-in-prev .22s ease}
+@media(prefers-reduced-motion:reduce){
+  .lightbox .lbstage img.lb-in-next,.lightbox .lbstage img.lb-in-prev{animation:none}}
 .lightbox .lbnav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;
   background:rgba(5,5,5,.82);color:var(--acc);border:1px solid var(--acc-dim);clip-path:var(--cut-sm);
   min-width:48px;min-height:64px;font-size:26px;font-family:var(--mono);font-weight:700}

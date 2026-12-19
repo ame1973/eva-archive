@@ -619,6 +619,85 @@ ok(
     JSON.stringify([...lbScope.detail].sort()),
   'lightbox cycles through exactly the gallery images',
 );
+/* Wheel paging: down = next, up = previous, and the inertia lock
+   swallows an immediate second wheel event. Back at 1 / N after
+   the cycle loop above. */
+const lbCount = () => page.locator('#lbCount').textContent();
+const lbWheel = (deltaY) =>
+  page.evaluate(
+    (dy) =>
+      document
+        .getElementById('lightbox')
+        .dispatchEvent(
+          new WheelEvent('wheel', { deltaY: dy, bubbles: true, cancelable: true }),
+        ),
+    deltaY,
+  );
+await lbWheel(120);
+await lbWheel(120);
+await page.waitForTimeout(150);
+ok(
+  (await lbCount()) === `2 / ${lbScope.detail.length}`,
+  'wheel down pages to the next image once (inertia locked)',
+);
+await page.waitForTimeout(400);
+await lbWheel(-120);
+await page.waitForTimeout(150);
+ok(
+  (await lbCount()) === `1 / ${lbScope.detail.length}`,
+  'wheel up pages back to the previous image',
+);
+/* Touch swipe paging with drag-follow: left = next, right =
+   previous, a short drag snaps back without paging. */
+const lbSwipe = (dx, dy = 0) =>
+  page.evaluate(
+    async ([dx, dy]) => {
+      const box = document.getElementById('lightbox');
+      const img = document.getElementById('lbImg');
+      const mk = (type, x, y) =>
+        new TouchEvent(type, {
+          bubbles: true,
+          cancelable: true,
+          touches:
+            type === 'touchend'
+              ? []
+              : [new Touch({ identifier: 1, target: img, clientX: x, clientY: y })],
+          changedTouches: [
+            new Touch({ identifier: 1, target: img, clientX: x, clientY: y }),
+          ],
+        });
+      const x0 = 200;
+      const y0 = 300;
+      box.dispatchEvent(mk('touchstart', x0, y0));
+      box.dispatchEvent(mk('touchmove', x0 + dx / 2, y0 + dy / 2));
+      const followed = img.style.transform;
+      await new Promise((r) => setTimeout(r, 140));
+      box.dispatchEvent(mk('touchmove', x0 + dx, y0 + dy));
+      box.dispatchEvent(mk('touchend', x0 + dx, y0 + dy));
+      return followed;
+    },
+    [dx, dy],
+  );
+const followed = await lbSwipe(-120);
+await page.waitForTimeout(150);
+ok(
+  followed.includes('translateX(-60px)') &&
+    (await lbCount()) === `2 / ${lbScope.detail.length}`,
+  'swipe left drags the image with the finger and pages next',
+);
+await lbSwipe(120);
+await page.waitForTimeout(150);
+ok(
+  (await lbCount()) === `1 / ${lbScope.detail.length}`,
+  'swipe right pages back to the previous image',
+);
+await lbSwipe(-15);
+await page.waitForTimeout(350);
+ok(
+  (await lbCount()) === `1 / ${lbScope.detail.length}` &&
+    !(await page.locator('#lightbox').evaluate((el) => el.hidden)),
+  'short swipe snaps back without paging or closing',
+);
 await page.keyboard.press('Escape');
 await page.waitForTimeout(200);
 ok(
