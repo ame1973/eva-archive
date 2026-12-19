@@ -10,6 +10,11 @@ import { VIEWS } from '../../../lib/navigation';
 import { absoluteUrl, routePath } from '../../../lib/seo';
 import { detailItems } from '../../../lib/details';
 import { LANGS, localizedPath } from '../../../lib/locale';
+import {
+  COLLAB_CATEGORIES,
+  COLLAB_CATEGORY_PAGES,
+  collabCategoryPath,
+} from '../../../lib/collab';
 
 /**
  * Sitemap shards (/sitemap/views.xml, /sitemap/content.xml,
@@ -79,9 +84,20 @@ function entriesFor(id: string): SitemapEntry[] {
             : {}),
         })),
     );
+    /* Static collab category pages are landing pages (unlike
+       news pagination, which canonicalises into the list), so
+       they belong in the sitemap. */
+    const collabUrls = COLLAB_CATEGORIES.flatMap((cat) =>
+      Array.from({ length: COLLAB_CATEGORY_PAGES[cat] }, (_, i) => i + 1).flatMap(
+        (page) =>
+          LANGS.map((lang) => ({
+            url: absoluteUrl(localizedPath(collabCategoryPath(cat, page), lang)),
+          })),
+      ),
+    );
     /* Feeds are not sitemap entries: RSS autodiscovery already
        advertises them, and a feed is not a page to index. */
-    return viewUrls;
+    return [...viewUrls, ...collabUrls];
   }
   const items =
     id === 'content'
