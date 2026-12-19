@@ -740,8 +740,7 @@ export function detailPageHtml(
       /* Slim (Astro) pages carry an empty placeholder the runtime
          fills from the /data/side pools; rendering the full picks
          only to strip them again cost a latest-news scan and a
-         pool shuffle for every detail page. The Next build keeps
-         the server-rendered sidebar. */
+         pool shuffle for every detail page. */
       (options.sidebar === 'lazy'
         ? `<aside class="detailside" data-side-lazy="${item.section}" aria-label="${escAttr(pickLang(SIDE_LABELS.related, lang))}"></aside>`
         : detailSidebarHtml(item, lang)) +

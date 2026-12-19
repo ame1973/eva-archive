@@ -25,8 +25,7 @@ const esc = (s: string) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 
-/* Footer last-updated, rendered in Hong Kong time (UTC+8) like the
-   Next shell. */
+/* Footer last-updated, rendered in Hong Kong time (UTC+8). */
 export function formatBuildTime(iso: string): string {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return '';

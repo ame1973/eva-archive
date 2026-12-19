@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Convert the current static EVA Archive site into Next.js project inputs.
+"""Convert the original static EVA Archive site into project inputs.
 
 Source of truth: ../eva-archive-site (read-only; never modified here).
 Tech-stack change only: content, data-i18n keys, text, images and CSS are

@@ -44,8 +44,8 @@ export function absoluteUrl(path: string): string {
   return SITE_URL + (path.startsWith('/') ? path : `/${path}`);
 }
 
-/** Absolute hreflang alternates for an unprefixed path, as Next
- *  metadata `alternates.languages` expects. */
+/** Absolute hreflang alternates for an unprefixed path, for the
+ *  metadata `alternates.languages` field. */
 export function absoluteLanguageAlternates(
   unprefixedPath: string,
 ): Record<string, string> {

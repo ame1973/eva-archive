@@ -1,6 +1,6 @@
 ---
 /**
- * Root document, replicating components/RootLayout.tsx: per-language
+ * Root document: per-language
  * font stylesheet, RSS autodiscovery, site JSON-LD, the
  * preferences-init script (language/font before first paint,
  * /en/... and saved-language redirects), PWA manifest/icons, the
@@ -158,7 +158,7 @@ const jsonLdText = (data: object) =>
             href="https://fonts.gstatic.com"
             crossorigin="anonymous"
           />
-          {/* Only this language's families, as in the Next root layout.
+          {/* Only this language's families.
               Slim pages get the same stylesheet from the shell asset. */}
           <link href={FONT_HREF[lang]} rel="stylesheet" />
           <link

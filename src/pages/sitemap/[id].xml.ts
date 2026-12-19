@@ -13,8 +13,8 @@ import { LANGS, localizedPath } from '../../../lib/locale';
 
 /**
  * Sitemap shards (/sitemap/views.xml, /sitemap/content.xml,
- * /sitemap/news-<year>.xml), same split and entries as the Next
- * app/sitemap.ts; scripts/generate-sitemap-index.mjs writes the
+ * /sitemap/news-<year>.xml); scripts/generate-sitemap-index.mjs
+ * writes the
  * index at /sitemap.xml after the build. Every view and detail page
  * is listed once per language as loc + lastmod only: hreflang
  * alternates live in each page's HTML head (repeating nine of them

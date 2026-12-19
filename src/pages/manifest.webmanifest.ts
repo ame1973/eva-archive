@@ -3,8 +3,8 @@
  */
 import type { APIRoute } from 'astro';
 
-/* PWA manifest, same content as the Next app/manifest.ts. Icons
-   derive from the existing A1 logo; colours match theme-color. */
+/* Icons derive from the existing A1 logo; colours match
+   theme-color. */
 export const GET: APIRoute = () =>
   new Response(
     JSON.stringify({

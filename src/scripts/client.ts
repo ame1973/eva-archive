@@ -1,12 +1,10 @@
 /**
  * Vanilla-JS shell behaviour + per-page runtime wiring.
  *
- * This is the Astro counterpart of components/SiteShell.tsx and
- * components/PageRuntime.tsx: the shell markup is server-rendered in
- * the URL's language (src/components/SiteShell.astro), so language
- * switching and view navigation are full-page navigations to the
- * equivalent URL instead of React state changes. Everything else is
- * ported as-is: nav/subnav/breadcrumb, sharded search, spoiler
+ * The shell markup is server-rendered in the URL's language
+ * (src/components/SiteShell.astro), so language switching and view
+ * navigation are full-page navigations to the equivalent URL.
+ * Behaviour: nav/subnav/breadcrumb, sharded search, spoiler
  * toggle, font size, bookmark badge, mobile tools panel, lightbox,
  * back-to-top, report modal (lib/report.ts), and the per-page
  * runtime (lib/page-runtime.ts) with the same eva-nav / eva-jump /
@@ -352,7 +350,7 @@ window.addEventListener('eva:sub', (e) => {
 });
 
 /* Centre the active subnav tab when it overflows, and show the
-   overflow affordance ported from the Next shell: tappable arrows
+   overflow affordance: tappable arrows
    flanking the row in normal flow, so they never overlay the
    tabs, and only while the tabs do not fit the available width
    (the row's scrollbar is hidden, so otherwise nothing reads as
@@ -1335,7 +1333,7 @@ document.addEventListener('click', (e) => {
 initPageRuntime(view, { newsPage });
 
 /* Honour (in order) a pending cross-page jump, a sub-panel hash, or
-   scroll restoration — same order as components/PageRuntime.tsx. */
+   scroll restoration, in that order. */
 {
   const jump = takePendingJump(view);
   const hash = location.hash.replace('#', '');
