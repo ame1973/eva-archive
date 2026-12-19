@@ -8,8 +8,10 @@
  * so adding news/collab records does not break the suite.
  */
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import assert from 'node:assert';
+import { execFileSync } from 'node:child_process';
 
 const D = 'dist';
 let pass = 0;
@@ -396,7 +398,25 @@ for (const key of [
 ]) {
   ok(allJs.includes(key), `client JS keeps storage key ${key}`);
 }
-ok(allJs.includes('/data/search/'), 'client JS loads search shards');
+ok(
+  allJs.includes('search/') && allJs.includes('manifest.json'),
+  'client JS loads search shards',
+);
+/* Data base: production builds embed the versioned data CDN
+   base (DATA_BASE env, set by pages.yml); local/CI builds fall
+   back to the same-origin /data/ tree. */
+if (process.env.DATA_BASE) {
+  ok(
+    allJs.includes(process.env.DATA_BASE),
+    'client JS embeds the DATA_BASE data CDN version',
+  );
+} else {
+  ok(allJs.includes('/data/'), 'client JS falls back to local /data/');
+}
+ok(
+  allJs.includes('/current.json'),
+  'client JS has the retired-version current.json fallback',
+);
 ok(home.includes(`src="/_astro/${mainJs}"`) || home.includes(`src=/_astro/${mainJs}`), 'home loads client JS');
 const cssRef = home.match(/href="(\/_astro\/[^"]+\.css)"/);
 ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');
@@ -626,7 +646,7 @@ for (const lang of LANGS) {
   ok(pilgrimage.includes('pilgrimage-map') && pilgrimage.includes('.css'), 'pilgrimage keeps MapLibre CSS');
   ok(!home.includes('pilgrimage-map'), 'home has no MapLibre CSS/JS');
   const sw = read('sw.js');
-  ok(sw.includes("VERSION = 'v6'"), 'service worker v6');
+  ok(sw.includes("VERSION = 'v7'"), 'service worker v7');
   ok(!sw.includes('/_next/'), 'sw has no Next asset rule');
   ok(
     sw.includes('trimCache') &&
@@ -652,20 +672,111 @@ for (const lang of LANGS) {
       clientSrc.includes('1600${cdn[2]}'),
     'lightbox derives the 1600px derivative from the URL pattern',
   );
-  /* CI wiring: interactive suite in ci.yml, per-category dist
-     report with the size gate kept in pages.yml. */
+  /* CI wiring: interactive suite in ci.yml (local /data mode,
+     no secrets), data CDN deploy + per-category dist report
+     with the size gate in pages.yml. */
   const ciYml = fs.readFileSync('.github/workflows/ci.yml', 'utf8');
   ok(ciYml.includes('npm run test:interactive'), 'ci runs interactive tests');
+  ok(
+    !ciYml.includes('CLOUDFLARE') && !ciYml.includes('wrangler'),
+    'ci needs no Cloudflare secret (local data mode)',
+  );
   const pagesYml = fs.readFileSync('.github/workflows/pages.yml', 'utf8');
   ok(
-    pagesYml.includes('Search index') &&
-      pagesYml.includes('List shards') &&
-      pagesYml.includes('950000000') &&
-      pagesYml.includes('850000000'),
-    'pages dist report is per-category with size gate',
+    pagesYml.includes('950000000') &&
+      pagesYml.includes('850000000') &&
+      pagesYml.includes('cancel-in-progress: false') &&
+      pagesYml.includes('timeout: 600000'),
+    'pages dist size gate and deploy settings kept',
+  );
+  ok(
+    pagesYml.includes('stage-data-cdn.mjs') &&
+      pagesYml.includes('DATA_BASE') &&
+      pagesYml.includes('wrangler@4.176.0 pages deploy') &&
+      pagesYml.includes('huanxiang-eva-data') &&
+      pagesYml.includes('rm -rf dist/data'),
+    'pages deploys versioned data to the CDN and drops it from dist',
   );
   ok(sw.includes('/shell/'), 'sw shell asset network-first');
   ok(sw.includes('/_astro/') && sw.includes('/data/bookmarks/'), 'sw cache strategies');
+  ok(
+    sw.includes('data.cdn.huanxiang.io') &&
+      sw.includes('/v1/current.json'),
+    'sw caches versioned CDN data, current.json network-first',
+  );
+  /* Data CDN staging: content hash is deterministic, _headers
+     scopes CORS to the site and never lets the immutable rule
+     match current.json, and the previous version is retained
+     from the cache alongside the current one. */
+  {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'eva-data-cdn-'));
+    const dataDir = path.join(tmp, 'data');
+    const staging = path.join(tmp, 'staging');
+    const cache = path.join(tmp, 'cache');
+    fs.mkdirSync(path.join(dataDir, 'search', 'en'), { recursive: true });
+    fs.writeFileSync(
+      path.join(dataDir, 'search', 'en', 'manifest.json'),
+      '{"shards":[]}\n',
+    );
+    const stage = () =>
+      execFileSync(
+        process.execPath,
+        ['scripts/stage-data-cdn.mjs', dataDir, staging, '--cache', cache],
+        { encoding: 'utf8' },
+      );
+    const hashOf = (out) => out.match(/data version ([a-f0-9]+)/)[1];
+    const first = hashOf(stage());
+    ok(hashOf(stage()) === first, 'data version hash is deterministic');
+    fs.writeFileSync(
+      path.join(dataDir, 'search', 'en', 'manifest.json'),
+      '{"shards":["2026.json"]}\n',
+    );
+    const second = hashOf(stage());
+    ok(second !== first, 'data version hash follows content');
+    ok(
+      fs.existsSync(path.join(staging, 'v1', first, 'search/en/manifest.json')) &&
+        fs.existsSync(path.join(staging, 'v1', second, 'search/en/manifest.json')),
+      'staging retains the previous data version',
+    );
+    const current = JSON.parse(
+      fs.readFileSync(path.join(staging, 'v1', 'current.json'), 'utf8'),
+    );
+    ok(
+      current.version === second &&
+        current.base === `https://data.cdn.huanxiang.io/v1/${second}`,
+      'current.json points at the current data version',
+    );
+    const headers = fs.readFileSync(path.join(staging, '_headers'), 'utf8');
+    ok(
+      headers.includes('/v1/current.json') &&
+        headers.includes('max-age=60') &&
+        headers.includes('/v1/:version/*') &&
+        headers.includes('max-age=31536000, immutable') &&
+        headers.split('Access-Control-Allow-Origin: https://eva.huanxiang.io')
+          .length === 3,
+      '_headers: immutable versions, short-lived current.json, site CORS',
+    );
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+  /* Client data fetching goes through lib/data-base.ts only:
+     no hard-coded /data/ fetch paths remain in the runtime. */
+  {
+    const runtime = fs.readFileSync('lib/page-runtime.ts', 'utf8');
+    ok(
+      !runtime.includes("'/data/") && !runtime.includes('`/data/'),
+      'page runtime fetches data via DATA_BASE only',
+    );
+    ok(
+      !clientSrc.includes("'/data/") && !clientSrc.includes('`/data/'),
+      'client fetches data via DATA_BASE only',
+    );
+    const dataBase = fs.readFileSync('lib/data-base.ts', 'utf8');
+    ok(
+      dataBase.includes('response.status !== 404') &&
+        dataBase.includes('currentJsonUrl'),
+      'data fetch falls back once on a retired-version 404',
+    );
+  }
   /* Date model: publishedAt is the earliest source
      date; eventPeriod is separate; no legacy date field. */
   const record = JSON.parse(
