@@ -1392,4 +1392,108 @@ for (const sample of [
   );
 }
 
+/* ---- internal href resolution + slim metadata + prefs ----
+   Legacy id hrefs in record bodies resolve to current slug URLs
+   at render time (lib/slugs.ts + lib/localize.ts); the full-site
+   gate is scripts/check-internal-links.mjs in CI. */
+{
+  const slugOf = (section, id) => slugs[section]?.[id] ?? id;
+  /* eva-* legacy id, English + localised prefix. */
+  const srcEn = read(`news/${slugOf('news', 'eva-24093')}/index.html`);
+  ok(
+    srcEn.includes(`href="/news/${slugOf('news', 'eva-25105')}/"`),
+    'legacy /news/eva-25105/ href resolves to slug URL',
+  );
+  ok(!srcEn.includes('/news/eva-25105/'), 'no legacy id href remains (en)');
+  const srcZh = read(`zh-Hant/news/${slugOf('news', 'eva-24093')}/index.html`);
+  ok(
+    srcZh.includes(`href="/zh-Hant/news/${slugOf('news', 'eva-25105')}/"`),
+    'legacy id href resolves with locale prefix',
+  );
+  /* pick-n* legacy id. */
+  const pickSrc = read(`news/${slugOf('news', 'eva-27531')}/index.html`);
+  ok(
+    pickSrc.includes(`href="/news/${slugOf('news', 'pick-n4')}/"`) &&
+      !pickSrc.includes('/news/pick-n4/'),
+    'legacy /news/pick-n4/ href resolves to slug URL',
+  );
+  /* weibo-* legacy id from a collab body (raw-id collab page). */
+  const weiboSrc = read('collab/b283/index.html');
+  ok(
+    !weiboSrc.includes('/news/weibo-fun4yeah-yesterdays-light-wave1-20260321/'),
+    'legacy weibo-* href resolves away from the old id',
+  );
+  /* Relative ../<id>/ href on a collab page means the news record. */
+  const relSrc = read('collab/e149/index.html');
+  ok(
+    relSrc.includes(`href="/news/${slugOf('news', 'eva-28313')}/"`) &&
+      !relSrc.includes('../eva-28313/'),
+    'relative ../eva-28313/ href resolves across sections',
+  );
+  /* Codex dictionary keys link to the org-/place- record slugs. */
+  const codexList = read('codex/index.html');
+  for (const [key, id] of [
+    ['seele', 'org-seele'],
+    ['gehirn', 'org-gehirn'],
+    ['apartment', 'place-apartment'],
+  ]) {
+    ok(
+      codexList.includes(`href="/codex/${slugOf('codex', id)}/"`) &&
+        !codexList.includes(`href="/codex/${key}/"`),
+      `codex ${key} card links to ${slugOf('codex', id)}`,
+    );
+  }
+  /* External source links are never rewritten. */
+  ok(
+    /href="https:\/\/(?!eva\.huanxiang\.io)/.test(srcEn),
+    'external hrefs stay external',
+  );
+
+  /* Slim detail pages carry x-default + full OG set, with
+     og:url identical to the canonical and locale per language. */
+  for (const [sample, locale] of [
+    [`news/${slugOf('news', 'eva-24093')}/index.html`, 'en_US'],
+    [`zh-Hant/news/${slugOf('news', 'eva-24093')}/index.html`, 'zh_HK'],
+    ['collab/b283/index.html', 'en_US'],
+  ]) {
+    const html = read(sample);
+    const canonical = html.match(/rel="canonical" href="([^"]+)"/)?.[1];
+    ok(html.includes('hreflang="x-default"'), `${sample} slim x-default`);
+    ok(
+      canonical != null &&
+        html.includes(`property="og:url" content="${canonical}"`),
+      `${sample} slim og:url matches canonical`,
+    );
+    ok(
+      /property="og:description" content="[^"]+"/.test(html),
+      `${sample} slim og:description`,
+    );
+    ok(
+      html.includes(`property="og:locale" content="${locale}"`),
+      `${sample} slim og:locale ${locale}`,
+    );
+  }
+
+  /* Preference redirect: homepage only. The shell asset (slim
+     pages) and the inline init (view pages) must not carry the
+     old deep-link redirect pattern. */
+  for (const [label, text] of [
+    ['shell/en.js', read('shell/en.js')],
+    ['home', read('index.html')],
+  ]) {
+    ok(
+      text.includes("location.pathname=='/'"),
+      `${label} prefs redirect is homepage-only`,
+    );
+    ok(
+      !text.includes('bookmarks|official'),
+      `${label} prefs has no deep-link redirect pattern`,
+    );
+    ok(
+      text.includes("s=='yue'"),
+      `${label} prefs keeps legacy /yue/ redirect`,
+    );
+  }
+}
+
 console.log(`\n${pass} assertions passed`);
