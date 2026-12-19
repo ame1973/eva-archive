@@ -7,10 +7,17 @@
      no revalidation (content-hashed names are immutable; a new
      deploy references new names from network-first HTML).
    - Images/fonts: cache-first, refreshed in background.
-   - Generated data (/data/list/, /data/side/, /data/bookmarks/)
-     and the per-language shell asset (/shell/): network-first,
-     so a new deploy's pagination/pools/shell are never mixed
-     with stale copies; visited files stay available offline.
+   - Generated data on the data CDN
+     (data.cdn.huanxiang.io/v1/<hash>/...): cache-first, the
+     versioned URLs are immutable; /v1/current.json (the
+     retired-version fallback pointer) is network-first and
+     never served stale while online.
+   - Same-origin generated data (/data/list/, /data/side/,
+     /data/bookmarks/; local builds and pages cached from
+     before the CDN move) and the per-language shell asset
+     (/shell/): network-first, so a new deploy's
+     pagination/pools/shell are never mixed with stale copies;
+     visited files stay available offline.
    - Everything else same-origin GET (search shards, feeds):
      stale-while-revalidate.
    Cache sizes are capped (oldest entries trimmed first) so
@@ -18,7 +25,7 @@
    only this site's own caches are ever deleted. Bump VERSION
    when this file's logic changes; old caches are deleted on
    activate. */
-const VERSION = 'v6';
+const VERSION = 'v7';
 const SHELL_CACHE = 'eva-shell-' + VERSION;
 const ASSET_CACHE = 'eva-assets-' + VERSION;
 const PAGE_CACHE = 'eva-pages-' + VERSION;
@@ -121,8 +128,56 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
 
-  /* Cross-origin (fonts, map tiles): network only, so tile/font
-     updates and provider terms are never masked by a stale cache. */
+  /* Generated data on the data CDN: versioned URLs are
+     immutable, so cache-first (the CORS response is cacheable);
+     current.json is the mutable fallback pointer and stays
+     network-first. Visited shards remain available offline. */
+  if (url.origin === 'https://data.cdn.huanxiang.io') {
+    if (url.pathname === '/v1/current.json') {
+      event.respondWith(
+        fetch(request)
+          .then((response) => {
+            if (response.ok) {
+              event.waitUntil(
+                safePut(PAGE_CACHE, request, response.clone()).then(
+                  trimPageCache,
+                ),
+              );
+            }
+            return response;
+          })
+          .catch(async () => {
+            const cached = await caches.match(request);
+            if (cached) return cached;
+            throw new Error('offline and current.json not cached');
+          }),
+      );
+      return;
+    }
+    if (/^\/v1\/[a-f0-9]+\//.test(url.pathname)) {
+      event.respondWith(
+        caches.open(PAGE_CACHE).then(async (cache) => {
+          const cached = await cache.match(request);
+          if (cached) return cached;
+          const response = await fetch(request);
+          if (response.ok) {
+            event.waitUntil(
+              safePut(PAGE_CACHE, request, response.clone()).then(
+                trimPageCache,
+              ),
+            );
+          }
+          return response;
+        }),
+      );
+      return;
+    }
+    return;
+  }
+
+  /* Other cross-origin (fonts, map tiles): network only, so
+     tile/font updates and provider terms are never masked by a
+     stale cache. */
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === 'navigate') {
