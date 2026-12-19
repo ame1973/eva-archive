@@ -333,23 +333,26 @@ ok(
     twoCdnSrcs.every((src) => src.includes('/480/')),
   'two-image collab cards load only the 480px derivative',
 );
-const cdnCardImg = page
-  .locator('.cardimgs img[srcset]')
-  .first();
-ok((await cdnCardImg.count()) > 0, 'collab list carries CDN srcset images');
+/* Single-image cards keep the responsive srcset; the collab
+   first page may hold only two-image cards, so exercise the
+   srcset + detail + lightbox path from the news list. */
+await goto('/zh-Hant/news/');
+await page.waitForSelector('.newscard', { timeout: 15000 });
+const cdnCardImg = page.locator('.newscard img[srcset]').first();
+ok((await cdnCardImg.count()) > 0, 'news list carries CDN srcset images');
 await cdnCardImg.scrollIntoViewIfNeeded();
 await page.waitForTimeout(400);
 ok(
   (await cdnCardImg.evaluate((img) => img.currentSrc)).includes('/480/'),
-  'mobile collab list image loads the 480px derivative',
+  'mobile news list image loads the 480px derivative',
 );
 const collabDetailHref = await cdnCardImg.evaluate((img) =>
   img
-    .closest('.collabcard')
+    .closest('.newscard')
     ?.querySelector('a.cardtitlelink')
     ?.getAttribute('href'),
 );
-ok(!!collabDetailHref, 'collab card links to its detail page');
+ok(!!collabDetailHref, 'news card links to its detail page');
 await goto(collabDetailHref);
 await page.waitForSelector('.detailfirst img, .detailimgs img', {
   timeout: 15000,

@@ -464,7 +464,13 @@ ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');
   );
   let srcsetChecked = 0;
   let srcsetNarrow = 0;
-  for (const m of collabList.matchAll(/srcset="([^"]+)"/g)) {
+  /* The collab list's first page may carry only two-image cards
+     (no srcset by design); scan the news and impact lists too. */
+  const srcsetPages =
+    collabList +
+    read('zh-Hant/news/index.html') +
+    read('zh-Hant/impact/index.html');
+  for (const m of srcsetPages.matchAll(/srcset="([^"]+)"/g)) {
     for (const part of m[1].split(', ')) {
       const cand = part.match(
         /^https:\/\/[a-z]+\.cdn\.huanxiang\.io\/eva\/v1\/(480|1600)\/(img-[0-9a-f]{32})\.webp (\d+)w$/,
@@ -481,10 +487,10 @@ ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');
       if (cand[1] === '1600' && actual < 1600) srcsetNarrow++;
     }
   }
-  ok(srcsetChecked > 0, `collab list srcset candidates checked (${srcsetChecked})`);
+  ok(srcsetChecked > 0, `list srcset candidates checked (${srcsetChecked})`);
   ok(
     srcsetNarrow > 0,
-    `collab list srcset states sub-1600 actual widths (${srcsetNarrow})`,
+    `list srcset states sub-1600 actual widths (${srcsetNarrow})`,
   );
   /* Two-image collab cards: single 480px URL, no srcset, and the
      blurred backdrop (--img) is that same URL, so high-DPR
