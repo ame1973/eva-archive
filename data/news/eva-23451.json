@@ -1,83 +1,134 @@
 {
- "id": "eva-23451",
- "publishedAt": "2025-03-07",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/23451",
-   "label": "EVA INFO JP",
-   "publishedAt": "2025-03-07"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "「福音戰士感謝祭」於新宿 Marui Annex 舉行 Evangelion Thanksgiving Held at Shinjuku Marui Annex 「エヴァンゲリオン感謝祭」新宿での開催が決定|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/23451",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2025 年 3 月 7 日",
-   "2025 年 3 月 7 日",
-   "2025 年 3 月 7 日",
-   "7 Mar 2025",
-   "2025年3月7日",
-   "2025년 3월 7일",
-   "7 mar 2025",
-   "7 mars 2025"
+  "id": "eva-23451",
+  "publishedAt": "2025-03-07",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2025-03-15",
+    "end": "2025-03-30"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/23451",
+      "label": "EVA INFO JP",
+      "publishedAt": "2025-03-07"
+    }
   ],
-  "t": [
-   "「福音戰士感謝祭」於新宿 Marui Annex 舉行",
-   "「福音戰士感謝祭」喺新宿 Marui Annex 舉行",
-   "「福音战士感谢祭」于新宿 Marui Annex 举行",
-   "Evangelion Thanksgiving Held at Shinjuku Marui Annex",
-   "「エヴァンゲリオン感謝祭」新宿での開催が決定",
-   "「에반게리온 감사제」 신주쿠 마루이 아넥스에서 개최",
-   "Evangelion Thanksgiving en Shinjuku Marui Annex",
-   "Evangelion Thanksgiving au Shinjuku Marui Annex"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "「福音戰士感謝祭」於 2025 年 3 月 15 至 30 日在新宿 Marui Annex 六樓舉行。",
-   "「福音戰士感謝祭」喺 2025 年 3 月 15 至 30 日於新宿 Marui Annex 六樓舉行。",
-   "「福音战士感谢祭」于 2025 年 3 月 15 至 30 日在新宿 Marui Annex 六楼举行。",
-   "Evangelion Thanksgiving ran 15–30 March 2025 at Shinjuku Marui Annex.",
-   "「エヴァンゲリオン感謝祭」が2025年3月15日から30日まで新宿マルイ アネックス6Fで開催された。",
-   "「에반게리온 감사제」가 2025년 3월 15일부터 30일까지 신주쿠 마루이 아넥스 6층에서 열렸다.",
-   "Evangelion Thanksgiving se celebró del 15 al 30 de marzo de 2025 en Shinjuku Marui Annex.",
-   "Evangelion Thanksgiving s'est tenu du 15 au 30 mars 2025 au Shinjuku Marui Annex."
+  "search": "エヴァンゲリオン感謝祭 福音戰士感謝祭 新宿マルイ アネックス ATAC セル画展 賽璐珞畫展 チャリティ販売 エポスカード EPOS |cat.news",
+  "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0b8406f75f30704799d52cceddfc720b.webp",
+  "link": "https://www.eva-info.jp/23451",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2025 年 3 月 7 日",
+      "2025 年 3 月 7 日",
+      "2025 年 3 月 7 日",
+      "7 Mar 2025",
+      "2025年3月7日",
+      "2025년 3월 7일",
+      "7 mar 2025",
+      "7 mars 2025"
+    ],
+    "t": [
+      "「福音戰士感謝祭」於新宿 Marui Annex 舉行",
+      "「福音戰士感謝祭」喺新宿 Marui Annex 舉行",
+      "「福音战士感谢祭」于新宿 Marui Annex 举行",
+      "Evangelion Thanksgiving Held at Shinjuku Marui Annex",
+      "「エヴァンゲリオン感謝祭」新宿での開催が決定",
+      "「에반게리온 감사제」 신주쿠 마루이 아넥스에서 개최",
+      "Evangelion Thanksgiving en Shinjuku Marui Annex",
+      "Evangelion Thanksgiving au Shinjuku Marui Annex"
+    ],
+    "short": [
+      "「福音戰士感謝祭」於 2025 年 3 月 15 至 30 日在新宿 Marui Annex 六樓舉行。",
+      "「福音戰士感謝祭」喺 2025 年 3 月 15 至 30 日於新宿 Marui Annex 六樓舉行。",
+      "「福音战士感谢祭」于 2025 年 3 月 15 至 30 日在新宿 Marui Annex 六楼举行。",
+      "Evangelion Thanksgiving ran 15–30 March 2025 at Shinjuku Marui Annex.",
+      "「エヴァンゲリオン感謝祭」が2025年3月15日から30日まで新宿マルイ アネックス6Fで開催された。",
+      "「에반게리온 감사제」가 2025년 3월 15일부터 30일까지 신주쿠 마루이 아넥스 6층에서 열렸다.",
+      "Evangelion Thanksgiving se celebró del 15 al 30 de marzo de 2025 en Shinjuku Marui Annex.",
+      "Evangelion Thanksgiving s'est tenu du 15 au 30 mars 2025 au Shinjuku Marui Annex."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「福音戰士感謝祭」（エヴァンゲリオン感謝祭）2025年3月15日（星期六）至30日（星期日）在新宿 Marui Annex 6樓舉行，營業時間11:00–19:00（與店舖時間不同），全期每日慈善販售。內容包括 ATAC（動畫特攝檔案機構）主辦的《新世紀福音戰士》賽璐珞畫展，以及相關公司長期保管品「出倉」慈善販售；收益一部分捐助動畫・特攝資料保存。販售品多為已停售、現難入手的產品，亦含非賣品與樣本，經版權方同意販售。3月15至16日部分時段採事前預約（先到先得）；混雜時可能入場管制或派整理券。入場費原文未列，未確認。</p><h4>詳情</h4><p>特別活動：ATAC 研究員展覽導覽2025年3月16日（星期日）11:00–15:00，介紹 ATAC 活動、中間製作物與動畫製作幕後。賽璐珞拍攝體驗（須事前預約，每場最多5人、約30分鐘，各場內容相同）：3月20日（星期四）14:00／16:00、22日（星期六）14:00／16:00、23日（星期日）13:00／15:00／17:30、28日（星期五）17:30、29日（星期六）14:00／16:00、30日（星期日）12:00／15:00／17:00；預約方法經新宿 Marui 動畫活動 X（@marui_shinjuku）公布。</p><h4>詳情</h4><p>購買限制：含稅5,000日圓以上的同一商品每人限購1件（套裝計1件）。特典：單日消費滿10,000日圓（含稅）先到先得隨機贈迷你卡（不可分單、不可合併收據、只限當日收據）；以 EPOS 卡付款滿5,000日圓（含稅）先到先得贈明信片；在會場新加入「福音戰士 EPOS 卡」贈 EPOS 原創徽章全2種套裝（入會金・年費永久免費，圖示）。舊品可能劣化、破損或故障，現品販售不退換、不保證運作、內置電池不可用、禁止轉售目的購買，售完即止；購買前請勿將商品圖上載社交平台。</p>",
+      "<h4>概要</h4><p>「福音戰士感謝祭」（エヴァンゲリオン感謝祭）2025年3月15日（星期六）至30日（星期日）喺新宿 Marui Annex 6樓舉行，營業時間11:00–19:00（同店舖時間唔同），全期每日慈善販售。內容包括 ATAC（動畫特攝檔案機構）主辦嘅《新世紀福音戰士》賽璐珞畫展，以及相關公司長期保管品「出倉」慈善販售；收益一部分捐助動畫・特攝資料保存。販售品多為已停售、現難入手嘅產品，亦含非賣品同樣本，經版權方同意販售。3月15至16日部分時段採事前預約（先到先得）；混雜時可能入場管制或派整理券。入場費原文未列，未確認。</p><h4>詳情</h4><p>特別活動：ATAC 研究員展覽導覽2025年3月16日（星期日）11:00–15:00，介紹 ATAC 活動、中間製作物同動畫製作幕後。賽璐珞拍攝體驗（須事前預約，每場最多5人、約30分鐘，各場內容相同）：3月20日（星期四）14:00／16:00、22日（星期六）14:00／16:00、23日（星期日）13:00／15:00／17:30、28日（星期五）17:30、29日（星期六）14:00／16:00、30日（星期日）12:00／15:00／17:00；預約方法經新宿 Marui 動畫活動 X（@marui_shinjuku）公布。</p><h4>詳情</h4><p>購買限制：含稅5,000日圓以上嘅同一商品每人限購1件（套裝計1件）。特典：單日消費滿10,000日圓（含稅）先到先得隨機贈迷你卡（唔可分單、唔可合併收據、只限當日收據）；以 EPOS 卡付款滿5,000日圓（含稅）先到先得贈明信片；喺會場新加入「福音戰士 EPOS 卡」贈 EPOS 原創徽章全2種套裝（入會金・年費永久免費，圖示）。舊品可能劣化、破損或故障，現品販售唔退換、唔保證運作、內置電池唔可用、禁止轉售目嘅購買，售完即止；購買前請勿將商品圖上載社交平台。</p>",
+      "<h4>概要</h4><p>「福音戰士感谢祭」（エヴァンゲリオン感谢祭）2025年3月15日（星期六）至30日（星期日）在新宿 Marui Annex 6樓举行，營業时间11:00–19:00（与店舖时间不同），全期每日慈善販售。内容包括 ATAC（动画特攝檔案机構）主办的《新世紀福音戰士》赛璐珞画展，以及相关公司长期保管品「出倉」慈善販售；收益一部分捐助动画・特攝资料保存。販售品多为已停售、现难入手的產品，亦含非卖品与樣本，經版權方同意販售。3月15至16日部分时段採事前预约（先到先得）；混杂时可能入场管制或派整理券。入场费原文未列，未確认。</p><h4>详情</h4><p>特別活动：ATAC 研究员展覽導覽2025年3月16日（星期日）11:00–15:00，介紹 ATAC 活动、中间制作物与动画制作幕后。赛璐珞拍攝体验（须事前预约，每场最多5人、约30分鐘，各场内容相同）：3月20日（星期四）14:00／16:00、22日（星期六）14:00／16:00、23日（星期日）13:00／15:00／17:30、28日（星期五）17:30、29日（星期六）14:00／16:00、30日（星期日）12:00／15:00／17:00；预约方法經新宿 Marui 动画活动 X（@marui_shinjuku）公布。</p><h4>详情</h4><p>购买限制：含税5,000日圆以上的同一商品每人限购1件（套装計1件）。特典：單日消费滿10,000日圆（含税）先到先得随机贈迷你卡（不可分單、不可合併收据、只限当日收据）；以 EPOS 卡付款滿5,000日圆（含税）先到先得贈明信片；在会场新加入「福音戰士 EPOS 卡」贈 EPOS 原創徽章全2种套装（入会金・年费永久免费，图示）。舊品可能劣化、破损或故障，现品販售不退換、不保证运作、内置电池不可用、禁止转售目的购买，售完即止；购买前请勿将商品图上载社交平台。</p>",
+      "<h4>Overview</h4><p>Evangelion Kanshasai ran Saturday 15 to Sunday 30 March 2025 at Shinjuku Marui Annex 6F, 11:00-19:00, with charity sales daily. It combined ATAC's Neon Genesis Evangelion cel exhibition with charity sale of long-stored items from related companies, part of proceeds supporting anime/tokusatsu archive preservation. Many items were discontinued, non-sale or sample goods sold with rights-holder consent. Some slots on 15-16 March required advance first-come reservation; entry control or numbered tickets could apply. Admission fee unconfirmed.</p><h4>Details</h4><p>ATAC researcher gallery guide: Sunday 16 March, 11:00-15:00. Cel-photography experience (reservation required, max 5 per session, about 30 minutes): 20 Mar 14:00/16:00, 22 Mar 14:00/16:00, 23 Mar 13:00/15:00/17:30, 28 Mar 17:30, 29 Mar 14:00/16:00, 30 Mar 12:00/15:00/17:00.</p><h4>Details</h4><p>Limit: one per identical item priced ¥5,000+ tax included. Bonuses: random mini card for ¥10,000+ in a day (no split/combined receipts); postcard for ¥5,000+ paid by EPOS card; both EPOS badge designs for new Evangelion EPOS card sign-ups at venue. Old goods sold as-is, no returns, operation not guaranteed, resale-purpose buying prohibited.</p>",
+      "<h4>概要</h4><p>「エヴァンゲリオン感謝祭」が2025年3月15日（土）〜30日（日）、新宿マルイ アネックス6Fで11:00〜19:00に開催された。ATACの『新世紀エヴァンゲリオン セル画展』と関連会社長期保管品のチャリティ販売で、売上の一部をアニメ・特撮資料保存に寄付。3月15・16日は一部時間帯が事前予約（先着）制。入場料は未掲載で未確認。</p><h4>詳細</h4><p>ATAC研究員展示ガイドは3月16日（日）11:00〜15:00。セル画撮影体験会（要予約、1枠5名まで、約30分）は3月20日14:00/16:00、22日14:00/16:00、23日13:00/15:00/17:30、28日17:30、29日14:00/16:00、30日12:00/15:00/17:00。</p><h4>詳細</h4><p>税込5,000円以上の同一商品は1点まで。税込10,000円以上でミニカード、エポスカード決済5,000円以上でポストカードを先着進呈。新規入会でエポスオリジナル缶バッジ全2種セット。現品販売で返品不可、稼働保証なし。</p>",
+      "<h4>개요</h4><p>에반게리온 감사제, 2025년 3월 15-30일 신주쿠 마루이 아넥스 6층 11:00-19:00. ATAC 셀화전과 자선 판매.</p><h4>상세</h4><p>연구자 가이드 3월 16일 11:00-15:00. 셀 촬영 체험은 예약제, 회당 5명, 약 30분.</p><h4>상세</h4><p>5,000엔 이상 동일 상품 1점 제한. 10,000엔 이상 미니카드, EPOS 결제 특전 있음.</p>",
+      "<h4>Resumen</h4><p>Evangelion Kanshasai, 15-30 mar 2025 en Shinjuku Marui Annex, 11:00-19:00: exposición de cels de ATAC y venta benéfica.</p><h4>Detalles</h4><p>Guía ATAC el 16 mar; experiencia fotográfica con cels con reserva, 5 personas, 30 min.</p><h4>Detalles</h4><p>Límite de 1 por artículo de 5.000 yenes o más; obsequios por compra y EPOS.</p>",
+      "<h4>Aperçu</h4><p>Evangelion Kanshasai, 15-30 mars 2025 au Shinjuku Marui Annex, 11h00-19h00 : exposition de cellulos ATAC et vente caritative.</p><h4>Détails</h4><p>Guide ATAC le 16 mars ; atelier photo cellulo sur réservation, 5 personnes, 30 min.</p><h4>Détails</h4><p>Limite d'1 par article dès 5 000 yens ; cadeaux d'achat et EPOS.</p>"
+    ],
+    "d": [
+      "「福音戰士感謝祭」於 2025 年 3 月 15 至 30 日在新宿 Marui Annex 六樓舉行。",
+      "「福音戰士感謝祭」喺 2025 年 3 月 15 至 30 日於新宿 Marui Annex 六樓舉行。",
+      "「福音战士感谢祭」于 2025 年 3 月 15 至 30 日在新宿 Marui Annex 六楼举行。",
+      "Evangelion Thanksgiving ran 15–30 March 2025 at Shinjuku Marui Annex.",
+      "「エヴァンゲリオン感謝祭」が2025年3月15日から30日まで新宿マルイ アネックス6Fで開催された。",
+      "「에반게리온 감사제」가 2025년 3월 15일부터 30일까지 신주쿠 마루이 아넥스 6층에서 열렸다.",
+      "Evangelion Thanksgiving se celebró del 15 al 30 de marzo de 2025 en Shinjuku Marui Annex.",
+      "Evangelion Thanksgiving s'est tenu du 15 au 30 mars 2025 au Shinjuku Marui Annex."
+    ],
+    "p1": [
+      "期間：2025-03-15–2025-03-30",
+      "期間：2025-03-15–2025-03-30",
+      "期間：2025-03-15–2025-03-30",
+      "Period: 15-30 Mar 2025",
+      "期間：2025-03-15～2025-03-30",
+      "기간: 2025-03-15-2025-03-30",
+      "Periodo: 15-30 mar 2025",
+      "Période : 15-30 mars 2025"
+    ],
+    "p2": [
+      "新宿 Marui Annex 6樓 11:00–19:00",
+      "新宿 Marui Annex 6樓 11:00–19:00",
+      "新宿 Marui Annex 6樓 11:00–19:00",
+      "Shinjuku Marui Annex 6F, 11:00-19:00",
+      "新宿マルイ アネックス6F 11:00-19:00",
+      "신주쿠 마루이 아넥스 6층 11:00-19:00",
+      "Shinjuku Marui Annex 6.ª planta, 11:00-19:00",
+      "Shinjuku Marui Annex 6e étage, 11h00-19h00"
+    ],
+    "gal1": [
+      "慈善販售商品例子（樣本圖）",
+      "慈善販售商品例子（樣本圖）",
+      "慈善販售商品例子（樣本图）",
+      "Charity sale item examples (sample image)",
+      "Charity sale item examples (sample image)の画像",
+      "Charity sale item examples (sample image) 이미지",
+      "Imagen: Charity sale item examples (sample image)",
+      "Image : Charity sale item examples (sample image)"
+    ],
+    "gal2": [
+      "EPOS 卡新入會徽章特典圖",
+      "EPOS 卡新入會徽章特典圖",
+      "EPOS 卡新入会徽章特典图",
+      "EPOS card sign-up badge bonus",
+      "EPOS card sign-up badge bonusの画像",
+      "EPOS card sign-up badge bonus 이미지",
+      "Imagen: EPOS card sign-up badge bonus",
+      "Image : EPOS card sign-up badge bonus"
+    ]
+  },
+  "related": [
+    "collab:e156"
   ],
-  "full": [
-   "<h4>概要</h4><p>「福音戰士感謝祭」於 2025 年 3 月 15 至 30 日在新宿 Marui Annex 六樓舉行。</p><h4>詳情</h4><p>慈善活動包括 ATAC 主辦的《新世紀福音戰士》賽璐珞畫展及相關公司長期保管品慈善販售，部分收益捐助動畫特攝資料保存；3 月 15 至 16 日部分時段需預約，另設研究員導覽及賽璐珞拍攝體驗，營業時間 11:00–19:00。</p>",
-   "<h4>概要</h4><p>「福音戰士感謝祭」喺 2025 年 3 月 15 至 30 日於新宿 Marui Annex 六樓舉行。</p><h4>詳情</h4><p>慈善活動包括 ATAC 主辦嘅《新世紀福音戰士》賽璐珞畫展同相關公司長期保管品慈善販售，部分收益捐助動畫特攝資料保存；3 月 15 至 16 日部分時段要預約，另設研究員導覽同賽璐珞拍攝體驗，營業時間 11:00–19:00。</p>",
-   "<h4>概要</h4><p>「福音战士感谢祭」于 2025 年 3 月 15 至 30 日在新宿 Marui Annex 六楼举行。</p><h4>详情</h4><p>慈善活动包括 ATAC 主办的《新世纪福音战士》赛璐珞画展及相关公司长期保管品慈善贩售，部分收益捐助动画特摄资料保存；3 月 15 至 16 日部分时段需预约，另设研究员导览及赛璐珞拍摄体验，营业时间 11:00–19:00。</p>",
-   "<h4>Overview</h4><p>Evangelion Thanksgiving ran 15–30 March 2025 at Shinjuku Marui Annex.</p><h4>Details</h4><p>The charity event combined ATAC's Neon Genesis Evangelion cel exhibition with sales of long-stored items from related companies, donating part of proceeds to anime and tokusatsu archiving; some 15–16 March slots required booking, with researcher guides and cel-photography sessions, open 11:00–19:00.</p>",
-   "<h4>概要</h4><p>「エヴァンゲリオン感謝祭」が2025年3月15日から30日まで新宿マルイ アネックス6Fで開催された。</p><h4>詳細</h4><p>ATACによるセル画展と関連会社の長期保管品のチャリティ販売を行い、売上の一部をアニメ・特撮資料保存へ寄付。3月15・16日の一部は事前予約制で、研究員ガイドやセル画撮影体験もあり、営業時間は11:00～19:00だった。</p>",
-   "<h4>개요</h4><p>「에반게리온 감사제」가 2025년 3월 15일부터 30일까지 신주쿠 마루이 아넥스 6층에서 열렸다.</p><h4>상세</h4><p>ATAC의 셀화 전시와 관련 회사 장기 보관품 자선 판매를 진행해 수익 일부를 애니메이션·특촬 자료 보존에 기부했다. 3월 15·16일 일부 시간은 예약제였고 연구원 가이드와 셀화 촬영 체험도 있었으며 영업시간은 11:00–19:00이었다.</p>",
-   "<h4>Resumen</h4><p>Evangelion Thanksgiving se celebró del 15 al 30 de marzo de 2025 en Shinjuku Marui Annex.</p><h4>Detalles</h4><p>El evento benéfico combinó la exposición de cels de ATAC con la venta de artículos guardados por empresas relacionadas, donando parte a archivos de anime y tokusatsu; algunos horarios del 15 y 16 de marzo requerían reserva, con guías y sesiones de fotografía de cels, de 11:00 a 19:00.</p>",
-   "<h4>Aperçu</h4><p>Evangelion Thanksgiving s'est tenu du 15 au 30 mars 2025 au Shinjuku Marui Annex.</p><h4>Détails</h4><p>L'événement caritatif associait l'exposition de cellulos d'ATAC à la vente d'articles conservés par des sociétés liées, reversant une partie aux archives anime et tokusatsu ; certains créneaux des 15 et 16 mars exigeaient une réservation, avec guides et ateliers photo de cellulos, de 11 h à 19 h.</p>"
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-57812ec5a081897eae57986ec27f95aa.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f8c8f397a834d45f09accc8f0fca25a7.webp",
+      "altKey": "gal2"
+    }
   ],
-  "d": [
-   "「福音戰士感謝祭」於 2025 年 3 月 15 至 30 日在新宿 Marui Annex 六樓舉行。",
-   "「福音戰士感謝祭」喺 2025 年 3 月 15 至 30 日於新宿 Marui Annex 六樓舉行。",
-   "「福音战士感谢祭」于 2025 年 3 月 15 至 30 日在新宿 Marui Annex 六楼举行。",
-   "Evangelion Thanksgiving ran 15–30 March 2025 at Shinjuku Marui Annex.",
-   "「エヴァンゲリオン感謝祭」が2025年3月15日から30日まで新宿マルイ アネックス6Fで開催された。",
-   "「에반게리온 감사제」가 2025년 3월 15일부터 30일까지 신주쿠 마루이 아넥스 6층에서 열렸다.",
-   "Evangelion Thanksgiving se celebró del 15 al 30 de marzo de 2025 en Shinjuku Marui Annex.",
-   "Evangelion Thanksgiving s'est tenu du 15 au 30 mars 2025 au Shinjuku Marui Annex."
-  ],
-  "p1": [
-   "日期／期間：2025-03-07",
-   "日期／期間：2025-03-07",
-   "日期／期间：2025-03-07",
-   "Date / Period: 2025-03-07",
-   "日付・期間：2025-03-07",
-   "날짜·기간：2025-03-07",
-   "Fecha / periodo: 2025-03-07",
-   "Date / période: 2025-03-07"
-  ]
- }
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-19"
 }
