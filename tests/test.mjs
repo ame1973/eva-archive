@@ -413,6 +413,47 @@ ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');
     home.includes('fonts.googleapis.com'),
     'home loads the Google Fonts stylesheet',
   );
+  /* Shippori subsets are sliced by site charset: every character in
+     the committed manifest must be covered by a unicode-range in the
+     built CSS, and every referenced subset file must exist. */
+  const fontManifest = JSON.parse(
+    fs.readFileSync('scripts/fonts/shippori-charset.json', 'utf8'),
+  );
+  const allCss = fs
+    .readdirSync(path.join(D, '_astro'))
+    .filter((f) => f.endsWith('.css'))
+    .map((f) => read(`_astro/${f}`))
+    .join('');
+  const shipporiFaces = [
+    ...allCss.matchAll(
+      /font-family:"?Shippori Mincho B1"?;src:url\(([^)]+)\)[^}]*unicode-range:([^}]+)\}/g,
+    ),
+  ];
+  ok(
+    shipporiFaces.length === fontManifest.files,
+    'built CSS carries every Shippori subset face',
+  );
+  const covered = new Set();
+  for (const [, url, ranges] of shipporiFaces) {
+    ok(exists(url.slice(1)), `Shippori subset exists: ${url}`);
+    for (const part of ranges.split(',')) {
+      const range = part.trim().replace('U+', '');
+      if (range.includes('-')) {
+        const [a, b] = range.split('-');
+        for (let cp = parseInt(a, 16); cp <= parseInt(b, 16); cp++) {
+          covered.add(cp);
+        }
+      } else if (range) {
+        covered.add(parseInt(range, 16));
+      }
+    }
+  }
+  ok(
+    [...fontManifest.characters].every((ch) =>
+      covered.has(ch.codePointAt(0)),
+    ),
+    'Shippori subsets cover the whole site charset manifest',
+  );
   const collabList = read('zh-Hant/collab/index.html');
   ok(
     /srcset="https:\/\/[^"]+\/480\/[^"]+ 480w, https:\/\/[^"]+\/1600\/[^"]+ 1600w"/.test(
