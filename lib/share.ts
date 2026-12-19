@@ -351,17 +351,52 @@ if (contentImg) {
   ctx.rect(0, y, W, imgH);
   ctx.clip();
   if (containW < W - 1 || containH < imgH - 1) {
-    /* Blurred backdrop fills the capped frame (site cover rule). */
-    const bs = Math.max(W / contentImg.width, imgH / contentImg.height) * 1.15;
-    ctx.filter = 'blur(36px) brightness(0.55)';
-    ctx.drawImage(
-      contentImg,
-      (W - contentImg.width * bs) / 2,
-      y + (imgH - contentImg.height * bs) / 2,
-      contentImg.width * bs,
-      contentImg.height * bs,
-    );
-    ctx.filter = 'none';
+    /* Blurred backdrop fills the capped frame (site cover rule).
+       Do NOT use ctx.filter for the blur: iOS Safari ignores
+       CanvasRenderingContext2D.filter silently, so the backdrop
+       was drawn sharp and enlarged behind the contained image —
+       two overlapping copies on mobile. Pre-blur by downscaling
+       instead, which works on every engine: cover-crop the
+       source to the frame aspect, shrink it in steps to a tiny
+       bitmap, then draw it back up with smoothing on. The
+       brightness(0.55) dim becomes a translucent black overlay. */
+    const frameRatio = W / imgH;
+    const srcRatio = contentImg.width / contentImg.height;
+    let sw = contentImg.width;
+    let sh = contentImg.height;
+    if (srcRatio > frameRatio) sw = Math.round(sh * frameRatio);
+    else sh = Math.round(sw / frameRatio);
+    const sx = Math.round((contentImg.width - sw) / 2);
+    const sy = Math.round((contentImg.height - sh) / 2);
+    /* Stepwise shrink (halving) avoids aliasing a single big
+       downscale would leave; end ~36px wide for a strong blur. */
+    let cur: HTMLCanvasElement | HTMLImageElement = contentImg;
+    let cw = sw;
+    let ch = sh;
+    let first = true;
+    while (cw > 72) {
+      const nw = Math.max(36, Math.round(cw / 2));
+      const nh = Math.max(1, Math.round((ch * nw) / cw));
+      const step = document.createElement('canvas');
+      step.width = nw;
+      step.height = nh;
+      const sctx = step.getContext('2d');
+      if (!sctx) break;
+      sctx.imageSmoothingEnabled = true;
+      sctx.imageSmoothingQuality = 'high';
+      if (first) sctx.drawImage(cur, sx, sy, sw, sh, 0, 0, nw, nh);
+      else sctx.drawImage(cur, 0, 0, nw, nh);
+      cur = step;
+      cw = nw;
+      ch = nh;
+      first = false;
+    }
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    if (first) ctx.drawImage(cur, sx, sy, sw, sh, 0, y, W, imgH);
+    else ctx.drawImage(cur, 0, y, W, imgH);
+    ctx.fillStyle = 'rgba(0,0,0,0.45)';
+    ctx.fillRect(0, y, W, imgH);
   }
   ctx.drawImage(contentImg, (W - containW) / 2, y + (imgH - containH) / 2, containW, containH);
   ctx.restore();
