@@ -269,6 +269,7 @@ await page.keyboard.press('Escape');
      the aborted shard from its cache instead of failing. */
   const failContext = await browser.newContext({
     viewport: { width: 1280, height: 900 },
+    serviceWorkers: 'block',
   });
   const failPage = await failContext.newPage();
   let failShard = true;
