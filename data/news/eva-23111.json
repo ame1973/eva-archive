@@ -1,21 +1,29 @@
 {
   "id": "eva-23111",
   "publishedAt": "2025-01-09",
-  "publishedStatus": "confirmed",
-  "eventPeriod": null,
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2025-01-03",
+    "end": "2025-01-31"
+  },
   "sources": [
     {
       "href": "https://www.eva-info.jp/23111",
       "label": "EVA INFO JP",
       "publishedAt": "2025-01-09"
+    },
+    {
+      "href": "https://magazine.radio-eva2.jp/posts/56102939?categoryIds=4130",
+      "label": "RADIO EVA Magazine",
+      "publishedAt": null
     }
   ],
   "category": "event",
   "regions": [
-    "jp"
+    "global"
   ],
-  "search": "RADIO EVA 快閃店於洛杉磯 UCLA STORE 舉行 Radio Eva Pop-Up Store at UCLA Store, Los Angeles RADIO EVA POP UP STORE＠Los Angeles at UCLA STORE開催|cat.news",
-  "image": null,
+  "search": "RADIO EVA POP UP STORE Los Angeles UCLA STORE Ackerman Westwood Plaza 洛杉磯 トレーディングカード 收藏卡 アメリカ限定カラー |cat.news",
+  "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa64140c78d566bc39ae39c9b4d77710.webp",
   "link": "https://www.eva-info.jp/23111",
   "source": "EVA INFO JP",
   "i18n": {
@@ -30,59 +38,104 @@
       "9 janv. 2025"
     ],
     "t": [
-      "RADIO EVA 快閃店於洛杉磯 UCLA STORE 舉行",
-      "RADIO EVA 快閃店喺洛杉磯 UCLA STORE 舉行",
-      "RADIO EVA 快闪店于洛杉矶 UCLA STORE 举行",
-      "Radio Eva Pop-Up Store at UCLA Store, Los Angeles",
-      "RADIO EVA POP UP STORE＠Los Angeles at UCLA STORE開催",
-      "RADIO EVA 팝업 스토어 로스앤젤레스 UCLA STORE 개최",
-      "Pop-up de Radio Eva en UCLA Store, Los Ángeles",
-      "Pop-up Radio Eva au UCLA Store, Los Angeles"
+      "RADIO EVA 快閃店2025年1月3至31日於洛杉磯 UCLA STORE 舉行",
+      "RADIO EVA 快閃店2025年1月3至31日喺洛杉磯 UCLA STORE 舉行",
+      "RADIO EVA 快閃店2025年1月3至31日於洛杉磯 UCLA STORE 举行",
+      "Radio Eva Pop-Up Store at UCLA Store, Los Angeles, 3–31 January 2025",
+      "RADIO EVA POP UP STORE ロサンゼルス UCLA STOREで2025年1月3日～31日開催",
+      "RADIO EVA 팝업 스토어 로스앤젤레스 UCLA STORE 2025년 1월 3~31일 개최",
+      "Pop-up de Radio Eva en UCLA Store, Los Ángeles, 3–31 ene 2025",
+      "Pop-up Radio Eva au UCLA Store, Los Angeles, 3–31 janv. 2025"
     ],
     "short": [
-      "RADIO EVA 快閃店於 2025 年 1 月 3 至 31 日在洛杉磯 UCLA STORE 舉行，為美國第二次舉辦。",
-      "RADIO EVA 快閃店喺 2025 年 1 月 3 至 31 日喺洛杉磯 UCLA STORE 舉行，係美國第二次舉辦。",
-      "RADIO EVA 快闪店于 2025 年 1 月 3 至 31 日在洛杉矶 UCLA STORE 举行，为美国第二次举办。",
-      "The Radio Eva Pop-Up Store ran at UCLA Store in Los Angeles from 3 to 31 January 2025, its second U.S. edition.",
-      "RADIO EVA POP UP STOREが2025年1月3日から31日までロサンゼルスのUCLA STOREで開催され、アメリカでは2度目となった。",
-      "RADIO EVA 팝업 스토어가 2025년 1월 3일부터 31일까지 로스앤젤레스 UCLA STORE에서 개최돼 미국에서는 두 번째였다.",
-      "El pop-up de Radio Eva estuvo en UCLA Store, Los Ángeles, del 3 al 31 de enero de 2025, su segunda edición en EE. UU.",
-      "Le pop-up Radio Eva s'est tenu au UCLA Store de Los Angeles du 3 au 31 janvier 2025, sa deuxième édition aux États-Unis."
+      "RADIO EVA 快閃店於2025年1月3至31日在洛杉磯 UCLA STORE 舉行，為美國第二次、洛杉磯首次舉辦。",
+      "RADIO EVA 快閃店喺2025年1月3至31日喺洛杉磯 UCLA STORE 舉行，為美國第二次、洛杉磯首次舉辦。",
+      "RADIO EVA 快閃店於2025年1月3至31日在洛杉磯 UCLA STORE 举行，为美国第二次、洛杉磯首次举办。",
+      "The Radio Eva Pop-Up Store ran at UCLA Store in Los Angeles from 3 to 31 January 2025, its second U.S. and first Los Angeles edition.",
+      "RADIO EVA POP UP STOREが2025年1月3日から31日までロサンゼルスのUCLA STOREで開催され、アメリカ2度目、ロサンゼルス初開催だった。",
+      "RADIO EVA 팝업 스토어가 2025년 1월 3일부터 31일까지 로스앤젤레스 UCLA STORE에서 개최돼 미국 두 번째, 로스앤젤레스 최초였다.",
+      "El pop-up de Radio Eva estuvo en UCLA Store, Los Ángeles, del 3 al 31 de enero de 2025, segunda edición en EE. UU. y primera en Los Ángeles.",
+      "Le pop-up Radio Eva s'est tenu au UCLA Store de Los Angeles du 3 au 31 janvier 2025, deuxième édition aux États-Unis et première à Los Angeles."
     ],
     "full": [
-      "<h4>概要</h4><p>RADIO EVA 快閃店於 2025 年 1 月 3 至 31 日在洛杉磯 UCLA STORE 舉行，為美國第二次舉辦。</p><h4>詳情</h4><p>地址為 308 Westwood Plaza；每消費滿 30 美元贈隨機原創收藏卡一張（全 20 種），送完即止。</p>",
-      "<h4>概要</h4><p>RADIO EVA 快閃店喺 2025 年 1 月 3 至 31 日喺洛杉磯 UCLA STORE 舉行，係美國第二次舉辦。</p><h4>詳情</h4><p>地址為 308 Westwood Plaza；每消費滿 30 美元送隨機原創收藏卡一張（全 20 種），送完即止。</p>",
-      "<h4>概要</h4><p>RADIO EVA 快闪店于 2025 年 1 月 3 至 31 日在洛杉矶 UCLA STORE 举行，为美国第二次举办。</p><h4>详情</h4><p>地址为 308 Westwood Plaza；每消费满 30 美元赠随机原创收藏卡一张（全 20 种），送完即止。</p>",
-      "<h4>Overview</h4><p>The Radio Eva Pop-Up Store ran at UCLA Store in Los Angeles from 3 to 31 January 2025, its second U.S. edition.</p><h4>Details</h4><p>At 308 Westwood Plaza, each purchase of $30 or more received one random original trading card of 20, while supplies lasted.</p>",
-      "<h4>概要</h4><p>RADIO EVA POP UP STOREが2025年1月3日から31日までロサンゼルスのUCLA STOREで開催され、アメリカでは2度目となった。</p><h4>詳細</h4><p>住所は308 Westwood Plazaで、30ドル以上購入ごとにオリジナルトレーディングカード（全20種）がランダムで1枚配布された（なくなり次第終了）。</p>",
-      "<h4>개요</h4><p>RADIO EVA 팝업 스토어가 2025년 1월 3일부터 31일까지 로스앤젤레스 UCLA STORE에서 개최돼 미국에서는 두 번째였다.</p><h4>상세</h4><p>주소는 308 Westwood Plaza이며 30달러 이상 구매마다 오리지널 트레이딩 카드(전 20종) 1장이 무작위로 증정됐다(소진 시 종료).</p>",
-      "<h4>Resumen</h4><p>El pop-up de Radio Eva estuvo en UCLA Store, Los Ángeles, del 3 al 31 de enero de 2025, su segunda edición en EE. UU.</p><h4>Detalles</h4><p>En 308 Westwood Plaza, cada compra de 30 dólares o más recibía una carta coleccionable original al azar de 20, hasta agotar existencias.</p>",
-      "<h4>Aperçu</h4><p>Le pop-up Radio Eva s'est tenu au UCLA Store de Los Angeles du 3 au 31 janvier 2025, sa deuxième édition aux États-Unis.</p><h4>Détails</h4><p>Au 308 Westwood Plaza, chaque achat de 30 dollars ou plus donnait une carte originale aléatoire sur 20, dans la limite des stocks.</p>"
+      "<h4>概要</h4><p>RADIO EVA POP UP STORE 於2025年1月3日（星期五）至1月31日（星期五）在美國洛杉磯 UCLA STORE 舉行，EVA INFO 於2025年1月9日（星期四）公布舉行中。2025年為《新世紀福音戰士》播出30週年，此為該年首個場地、美國第二次舉辦，亦為洛杉磯首次。原文標題將 Los Angeles 串作「Los Angels」，日期亦誤寫1月31日為星期日，實際為星期五。</p><h4>詳情</h4><p>場地為加州大學洛杉磯分校校內商店 UCLA STORE 的活動空間，地址 Ackerman B-Level, 308 Westwood Plaza, Los Angeles, CA 90095 USA；店內除服飾亦售生活相關商品。紐約舉辦時受歡迎的美國限定色商品再販。會場每消費滿30美元，贈原創收藏卡隨機1張，全20種，送完即止，款式不可選，派發條件與日本國內不同。開放時間原文未列，未確認。</p><h4>相關資訊</h4><p>RADIO EVA 官方詳情：<a href=\"https://magazine.radio-eva2.jp/posts/56102939?categoryIds=4130\">RADIO EVA Magazine</a>；UCLA STORE：<a href=\"https://www.uclastore.com/\">uclastore.com</a>。其後洛杉磯第二度舉辦見相關記錄。</p>",
+      "<h4>概要</h4><p>RADIO EVA POP UP STORE 喺2025年1月3日（星期五）至1月31日（星期五）喺美國洛杉磯 UCLA STORE 舉行，EVA INFO 喺2025年1月9日（星期四）公布舉行中。2025年為《新世紀福音戰士》播出30週年，此為該年首個場地、美國第二次舉辦，亦為洛杉磯首次。原文標題會 Los Angeles 串作「Los Angels」，日期亦誤寫1月31日為星期日，實際為星期五。</p><h4>詳情</h4><p>場地為加州大學洛杉磯分校校內商店 UCLA STORE 嘅活動空間，地址 Ackerman B-Level, 308 Westwood Plaza, Los Angeles, CA 90095 USA；店內除服飾亦售生活相關商品。紐約舉辦時受歡迎嘅美國限定色商品再販。會場每消費滿30美元，贈原創收藏卡隨機1張，全20種，送完即止，款式唔可以選，派發條件同日本國內唔同。開放時間原文未列，未確認。</p><h4>相關資訊</h4><p>RADIO EVA 官方詳情：<a href=\"https://magazine.radio-eva2.jp/posts/56102939?categoryIds=4130\">RADIO EVA Magazine</a>；UCLA STORE：<a href=\"https://www.uclastore.com/\">uclastore.com</a>。其後洛杉磯第二度舉辦見相關記錄。</p>",
+      "<h4>概要</h4><p>RADIO EVA POP UP STORE 於2025年1月3日（星期五）至1月31日（星期五）在美国洛杉磯 UCLA STORE 举行，EVA INFO 於2025年1月9日（星期四）公布举行中。2025年为《新世紀福音戰士》播出30周年，此为该年首个场地、美国第二次举办，亦为洛杉磯首次。原文标題将 Los Angeles 串作「Los Angels」，日期亦誤寫1月31日为星期日，實際为星期五。</p><h4>详情</h4><p>场地为加州大學洛杉磯分校校内商店 UCLA STORE 的活动空间，地址 Ackerman B-Level, 308 Westwood Plaza, Los Angeles, CA 90095 USA；店内除服饰亦售生活相关商品。紐约举办时受欢迎的美国限定色商品再販。会场每消费滿30美元，贈原創收藏卡隨机1张，全20种，送完即止，款式不可选，派髮条件与日本国内不同。开放时间原文未列，未確认。</p><h4>相关信息</h4><p>RADIO EVA 官方详情：<a href=\"https://magazine.radio-eva2.jp/posts/56102939?categoryIds=4130\">RADIO EVA Magazine</a>；UCLA STORE：<a href=\"https://www.uclastore.com/\">uclastore.com</a>。其后洛杉磯第二度举办见相关记录。</p>",
+      "<h4>Overview</h4><p>The Radio Eva Pop-Up Store ran from Friday 3 to Friday 31 January 2025 at UCLA Store in Los Angeles, USA, announced by EVA INFO on Thursday 9 January 2025 as under way. In the 30th anniversary year of Neon Genesis Evangelion it was the first venue of 2025, the second in the United States and the first in Los Angeles. The source title misspelled Los Angeles as Los Angels and called 31 January a Sunday; it was a Friday.</p><h4>Details</h4><p>The venue was the event space of UCLA Store, the on-campus shop of the University of California, Los Angeles, at Ackerman B-Level, 308 Westwood Plaza, Los Angeles, CA 90095 USA, a large store selling lifestyle goods as well as apparel. U.S.-limited colour items popular in New York were resold. For every 30 US dollars spent at the venue, one random original trading card from 20 types was given while stocks lasted, design not selectable, under conditions differing from Japan. Opening hours were not stated and are unconfirmed.</p><h4>Related</h4><p>Radio Eva details: <a href=\"https://magazine.radio-eva2.jp/posts/56102939?categoryIds=4130\">RADIO EVA Magazine</a>; UCLA Store: <a href=\"https://www.uclastore.com/\">uclastore.com</a>. See related record for the later second Los Angeles edition.</p>",
+      "<h4>概要</h4><p>RADIO EVA POP UP STOREが2025年1月3日（金）～1月31日（金）にアメリカ・ロサンゼルスのUCLA STOREで開催され、EVA INFOが2025年1月9日（木）に開催中と発表した。放送30周年の2025年最初の会場で、アメリカ2度目、ロサンゼルス初開催だった。原文タイトルはLos Angelesを「Los Angels」と誤記し、1月31日を日曜としたが実際は金曜である。</p><h4>詳細</h4><p>会場はカリフォルニア大学ロサンゼルス校学内ショップUCLA STOREのイベントスペース、住所Ackerman B-Level, 308 Westwood Plaza, Los Angeles, CA 90095 USA。アパレル以外にライフスタイル商品も扱う大型店舗で、ニューヨークで好評だったアメリカ限定カラーアイテムが再販された。会場で30ドル以上購入ごとにオリジナルトレーディングカード全20種からランダム1枚を配布、無くなり次第終了、絵柄選択不可、日本国内と条件が異なった。営業時間は未掲載で未確認。</p><h4>関連情報</h4><p>公式詳細：<a href=\"https://magazine.radio-eva2.jp/posts/56102939?categoryIds=4130\">RADIO EVA Magazine</a>、UCLA STORE：<a href=\"https://www.uclastore.com/\">uclastore.com</a>。後のロサンゼルス2度目は関連記録を参照。</p>",
+      "<h4>개요</h4><p>RADIO EVA 팝업 스토어가 2025년 1월 3일(금)부터 1월 31일(금)까지 미국 로스앤젤레스 UCLA STORE에서 개최됐고 EVA INFO가 2025년 1월 9일(목) 개최 중이라고 발표했다. 방송 30주년인 2025년 첫 장소이자 미국 두 번째, 로스앤젤레스 최초였다. 원문 제목은 Los Angeles를 Los Angels로 잘못 쓰고 1월 31일을 일요일이라 했으나 실제로는 금요일이다.</p><h4>상세</h4><p>장소는 캘리포니아 대학교 로스앤젤레스 캠퍼스 내 상점 UCLA STORE의 이벤트 공간, 주소 Ackerman B-Level, 308 Westwood Plaza, Los Angeles, CA 90095 USA였다. 의류 외 라이프스타일 상품도 취급하는 대형 매장에서 뉴욕에서 인기였던 미국 한정 컬러 아이템이 재판매됐다. 회장에서 30달러 이상 구매할 때마다 오리지널 트레이딩 카드 전 20종 중 무작위 1장을 소진 시까지 증정했고 디자인 선택 불가, 일본 국내와 조건이 달랐다. 영업시간은 미게재로 미확인이다.</p><h4>관련 정보</h4><p>공식 상세: <a href=\"https://magazine.radio-eva2.jp/posts/56102939?categoryIds=4130\">RADIO EVA Magazine</a>, UCLA STORE: <a href=\"https://www.uclastore.com/\">uclastore.com</a>. 이후 로스앤젤레스 두 번째 개최는 관련 기록 참조.</p>",
+      "<h4>Resumen</h4><p>El pop-up de Radio Eva se celebró del viernes 3 al viernes 31 de enero de 2025 en UCLA Store, Los Ángeles, EE. UU., anunciado por EVA INFO el jueves 9 de enero de 2025 ya en curso. En el 30.º aniversario de Neon Genesis Evangelion fue la primera sede de 2025, la segunda en Estados Unidos y la primera en Los Ángeles. El título original escribió Los Angels y llamó domingo al 31 de enero; fue viernes.</p><h4>Detalles</h4><p>La sede fue el espacio de eventos de UCLA Store, tienda del campus de la Universidad de California en Los Ángeles, Ackerman B-Level, 308 Westwood Plaza, Los Angeles, CA 90095 USA, gran tienda de ropa y productos de estilo de vida. Se revendieron artículos de color limitado de EE. UU. populares en Nueva York. Por cada 30 dólares de compra se regalaba una carta coleccionable original aleatoria de 20 tipos hasta agotar, sin elección de diseño y con condiciones distintas de Japón. Horario no indicado, sin confirmar.</p><h4>Relacionado</h4><p>Detalles Radio Eva: <a href=\"https://magazine.radio-eva2.jp/posts/56102939?categoryIds=4130\">RADIO EVA Magazine</a>; UCLA Store: <a href=\"https://www.uclastore.com/\">uclastore.com</a>. Véase el registro relacionado de la segunda edición en Los Ángeles.</p>",
+      "<h4>Aperçu</h4><p>Le pop-up Radio Eva s'est tenu du vendredi 3 au vendredi 31 janvier 2025 au UCLA Store de Los Angeles, États-Unis, annoncé en cours par EVA INFO le jeudi 9 janvier 2025. Pour les 30 ans de Neon Genesis Evangelion, première étape de 2025, deuxième aux États-Unis et première à Los Angeles. Le titre source écrivait Los Angels et disait le 31 janvier dimanche ; c'était un vendredi.</p><h4>Détails</h4><p>Lieu : espace événementiel du UCLA Store, boutique du campus de l'Université de Californie à Los Angeles, Ackerman B-Level, 308 Westwood Plaza, Los Angeles, CA 90095 USA, grand magasin de vêtements et d'articles de style de vie. Revente des articles coloris limité USA populaires à New York. Pour chaque tranche de 30 dollars d'achat, une carte à collectionner originale aléatoire parmi 20 types, jusqu'à épuisement, motif non choisissable, conditions différentes du Japon. Horaires non indiqués, non confirmés.</p><h4>Liens</h4><p>Détails Radio Eva : <a href=\"https://magazine.radio-eva2.jp/posts/56102939?categoryIds=4130\">RADIO EVA Magazine</a> ; UCLA Store : <a href=\"https://www.uclastore.com/\">uclastore.com</a>. Voir la fiche liée de la deuxième édition à Los Angeles.</p>"
     ],
     "d": [
-      "RADIO EVA 快閃店於 2025 年 1 月 3 至 31 日在洛杉磯 UCLA STORE 舉行，為美國第二次舉辦。",
-      "RADIO EVA 快閃店喺 2025 年 1 月 3 至 31 日喺洛杉磯 UCLA STORE 舉行，係美國第二次舉辦。",
-      "RADIO EVA 快闪店于 2025 年 1 月 3 至 31 日在洛杉矶 UCLA STORE 举行，为美国第二次举办。",
-      "The Radio Eva Pop-Up Store ran at UCLA Store in Los Angeles from 3 to 31 January 2025, its second U.S. edition.",
-      "RADIO EVA POP UP STOREが2025年1月3日から31日までロサンゼルスのUCLA STOREで開催され、アメリカでは2度目となった。",
-      "RADIO EVA 팝업 스토어가 2025년 1월 3일부터 31일까지 로스앤젤레스 UCLA STORE에서 개최돼 미국에서는 두 번째였다.",
-      "El pop-up de Radio Eva estuvo en UCLA Store, Los Ángeles, del 3 al 31 de enero de 2025, su segunda edición en EE. UU.",
-      "Le pop-up Radio Eva s'est tenu au UCLA Store de Los Angeles du 3 au 31 janvier 2025, sa deuxième édition aux États-Unis."
+      "RADIO EVA 快閃店於2025年1月3至31日在洛杉磯 UCLA STORE 舉行，為美國第二次、洛杉磯首次舉辦。",
+      "RADIO EVA 快閃店喺2025年1月3至31日喺洛杉磯 UCLA STORE 舉行，為美國第二次、洛杉磯首次舉辦。",
+      "RADIO EVA 快閃店於2025年1月3至31日在洛杉磯 UCLA STORE 举行，为美国第二次、洛杉磯首次举办。",
+      "The Radio Eva Pop-Up Store ran at UCLA Store in Los Angeles from 3 to 31 January 2025, its second U.S. and first Los Angeles edition.",
+      "RADIO EVA POP UP STOREが2025年1月3日から31日までロサンゼルスのUCLA STOREで開催され、アメリカ2度目、ロサンゼルス初開催だった。",
+      "RADIO EVA 팝업 스토어가 2025년 1월 3일부터 31일까지 로스앤젤레스 UCLA STORE에서 개최돼 미국 두 번째, 로스앤젤레스 최초였다.",
+      "El pop-up de Radio Eva estuvo en UCLA Store, Los Ángeles, del 3 al 31 de enero de 2025, segunda edición en EE. UU. y primera en Los Ángeles.",
+      "Le pop-up Radio Eva s'est tenu au UCLA Store de Los Angeles du 3 au 31 janvier 2025, deuxième édition aux États-Unis et première à Los Angeles."
     ],
     "p1": [
-      "日期／期間：2025-01-09",
-      "日期／期間：2025-01-09",
-      "日期／期间：2025-01-09",
-      "Date / Period: 2025-01-09",
-      "日付・期間：2025-01-09",
-      "날짜·기간：2025-01-09",
-      "Fecha / periodo: 2025-01-09",
-      "Date / période: 2025-01-09"
+      "期間：2025年1月3日（星期五）至31日（星期五）",
+      "期間：2025年1月3日（星期五）至31日（星期五）",
+      "期间：2025年1月3日（星期五）至31日（星期五）",
+      "3 January (Fri) – 31 January 2025 (Fri)",
+      "期間：2025年1月3日（金）～31日（金）",
+      "기간: 2025년 1월 3일(금)~31일(금)",
+      "3 ene (vie.) – 31 ene 2025 (vie.)",
+      "3 janv. (ven.) – 31 janv. 2025 (ven.)"
+    ],
+    "p2": [
+      "地點：UCLA STORE，Ackerman B-Level, 308 Westwood Plaza, Los Angeles",
+      "地點：UCLA STORE，Ackerman B-Level, 308 Westwood Plaza, Los Angeles",
+      "地点：UCLA STORE，Ackerman B-Level, 308 Westwood Plaza, Los Angeles",
+      "Venue: UCLA Store, Ackerman B-Level, 308 Westwood Plaza, Los Angeles",
+      "会場：UCLA STORE、Ackerman B-Level, 308 Westwood Plaza, Los Angeles",
+      "장소: UCLA STORE, Ackerman B-Level, 308 Westwood Plaza, Los Angeles",
+      "Lugar: UCLA Store, Ackerman B-Level, 308 Westwood Plaza, Los Ángeles",
+      "Lieu : UCLA Store, Ackerman B-Level, 308 Westwood Plaza, Los Angeles"
+    ],
+    "gal1": [
+      "美國限定色白色 T 恤",
+      "美國限定色白色 T 恤",
+      "美国限定色白色 T 恤",
+      "U.S.-limited colour white T-shirt",
+      "アメリカ限定カラー白Tシャツ",
+      "미국 한정 컬러 흰 티셔츠",
+      "Camiseta blanca color limitado de EE. UU.",
+      "T-shirt blanc coloris limité USA"
+    ],
+    "gal2": [
+      "原創收藏卡全20種，含2款秘密卡",
+      "原創收藏卡全20種，含2款秘密卡",
+      "原創收藏卡全20种，含2款秘密卡",
+      "Original trading cards, all 20 types including 2 secret cards",
+      "オリジナルトレーディングカード全20種、シークレット2種含む",
+      "오리지널 트레이딩 카드 전 20종, 시크릿 2종 포함",
+      "Cartas coleccionables originales, 20 tipos con 2 secretas",
+      "Cartes à collectionner originales, 20 types dont 2 secrètes"
     ]
   },
   "related": [
     "collab:e170",
     "eva-24370"
   ],
-  "updatedAt": "2026-12-19"
+  "updatedAt": "2026-12-19",
+  "images": [
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-469af72a00f97fdcb49e8b6ba19d20cf.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b9bef9d0d833e5cef695700602cef58b.webp",
+      "altKey": "gal2"
+    }
+  ],
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true,
+    "imagesOmitted": "Image 01 (portrait poster) is the same key art as image 00 in a different crop with text; counted once as near-duplicate, landscape 00 kept."
+  }
 }
