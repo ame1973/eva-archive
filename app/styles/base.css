@@ -674,7 +674,7 @@ html[lang="en"] nav.mainnav .row button{letter-spacing:.02em}
    their .imgstrip directly. */
 .cardimgs{margin-top:14px}
 .cardimgs figure{position:relative;display:flex;justify-content:center;align-items:center;background:#111;border:1px solid var(--line);overflow:hidden}
-.cardimgs img{width:auto;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
+.cardimgs img{width:100%;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .cardimgs.two{display:flex;gap:8px}
 .cardimgs.two figure{flex:1 1 0;min-width:0}
 .cardimgs.two img{max-height:340px}
@@ -693,7 +693,7 @@ html[lang="en"] nav.mainnav .row button{letter-spacing:.02em}
 .detailimgs img{width:auto;max-width:100%;height:auto;max-height:480px;aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .impactcard:not(.collabcard) .imgstrip{grid-template-columns:1fr}
 .impactcard:not(.collabcard) .imgstrip figure{position:relative;display:flex;justify-content:center;align-items:center;background:#111;border:1px solid var(--line);overflow:hidden}
-.impactcard:not(.collabcard) .imgstrip img{width:auto;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
+.impactcard:not(.collabcard) .imgstrip img{width:100%;max-width:100%;height:auto;max-height:420px;aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .detailview .impactcard:not(.collabcard) .imgstrip img{max-height:min(640px,70vh)}
 
 /* ---------- Bookmarks ---------- */
@@ -861,7 +861,7 @@ img{height:auto}
   background-image:var(--img);background-size:cover;background-position:center;
   filter:blur(22px) brightness(.55) saturate(1.1);pointer-events:none}
 .newscard figure.cardimg:not(.detailcover) a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
-.newscard figure.cardimg:not(.detailcover) img{width:auto;max-width:100%;height:auto;max-height:min(var(--newsimgcap,520px),100%);aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
+.newscard figure.cardimg:not(.detailcover) img{width:100%;max-width:100%;height:auto;max-height:min(var(--newsimgcap,520px),100%);aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .newscard figure.detailcover{position:relative;display:flex;justify-content:center;align-items:center;overflow:hidden;background:#111;border-bottom:3px solid var(--acc)}
 .newscard figure.detailcover img{width:auto;max-width:100%;height:auto;aspect-ratio:auto;max-height:min(640px,70vh);object-fit:contain;border:0;position:relative;z-index:1}
 .newsgallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 4px}
@@ -1261,7 +1261,7 @@ details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-r
 .coverimg{position:relative;display:flex;justify-content:center;align-items:center;
   overflow:hidden;background:#111;border-bottom:3px solid var(--acc);
   max-height:var(--cardimgcap,340px);flex:0 0 auto}
-.coverimg img{width:auto;max-width:100%;height:auto;min-height:0;
+.coverimg img{width:100%;max-width:100%;height:auto;min-height:0;
   max-height:min(var(--cardimgcap,340px),100%);aspect-ratio:auto;
   object-fit:contain;border:0;position:relative;z-index:1}
 .coverimg a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;
