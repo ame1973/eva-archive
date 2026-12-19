@@ -401,6 +401,44 @@ ok(home.includes(`src="/_astro/${mainJs}"`) || home.includes(`src=/_astro/${main
 const cssRef = home.match(/href="(\/_astro\/[^"]+\.css)"/);
 ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');
 
+/* ---- responsive images + font stacks ---- */
+{
+  const css = cssRef ? read(cssRef[1].slice(1)) : '';
+  ok(
+    css.includes('--body:') && css.includes('Songti TC'),
+    'body text uses the system serif stack',
+  );
+  ok(
+    !home.includes('fonts.googleapis.com'),
+    'home loads no Google Fonts stylesheet',
+  );
+  const collabList = read('zh-Hant/collab/index.html');
+  ok(
+    /srcset="https:\/\/[^"]+\/480\/[^"]+ 480w, https:\/\/[^"]+\/1600\/[^"]+ 1600w"/.test(
+      collabList,
+    ),
+    'collab list images offer 480w + 1600w srcset',
+  );
+  ok(
+    collabList.includes('data-full="https://') &&
+      collabList.includes('/1600/'),
+    'collab list images carry data-full for the lightbox',
+  );
+  ok(
+    !/--img:url\('https:\/\/[^']+\/1600\//.test(collabList),
+    'collab list blurred backdrops use the 480px derivative',
+  );
+  const newsDetail = read(
+    'news/evangelion-1-11-you-are-not-alone-announced/index.html',
+  );
+  ok(
+    /<aside class="detailside" data-side-lazy="news" aria-label="[^"]*"><\/aside>/.test(
+      newsDetail,
+    ),
+    'news detail carries the empty lazy sidebar placeholder',
+  );
+}
+
 /* ---- search + list shards ---- */
 for (const lang of LANGS) {
   const manifest = JSON.parse(read(`data/search/${lang}/manifest.json`));
