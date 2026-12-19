@@ -282,8 +282,33 @@ if (!ctx) return null;
 ctx.textBaseline = 'alphabetic';
 try { (ctx as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = '0px'; } catch { /* older engines */ }
 
-ctx.fillStyle = '#0b0b10';
+ctx.fillStyle = '#050505';
 ctx.fillRect(0, 0, W, H);
+
+/* Site background: subtle hexagonal tiling across the whole
+   card, same design as the webpage body (orange stroke at 9%
+   opacity, regular hexagons; tile scaled 2x for the 1080px
+   canvas). The QR plate below is transparent, so this pattern
+   shows through it seamlessly. */
+ctx.strokeStyle = 'rgba(255,123,0,0.09)';
+ctx.lineWidth = 2;
+const hexW = 51.96 * 2;
+const hexH = 60 * 2;
+for (let row = -1; row * (hexH * 0.75) < H + hexH; row++) {
+for (let col = -1; col * hexW < W + hexW; col++) {
+const cx = col * hexW + (row % 2 ? hexW / 2 : 0);
+const cy = row * hexH * 0.75;
+ctx.beginPath();
+for (let k = 0; k < 6; k++) {
+const a = (Math.PI / 3) * k - Math.PI / 2;
+const px = cx + (hexH / 2) * Math.cos(a);
+const py = cy + (hexH / 2) * Math.sin(a);
+if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+}
+ctx.closePath();
+ctx.stroke();
+}
+}
 
 /* hazard stripes top/bottom (A1 logo motif) */
 const stripe = (y: number) => {
@@ -410,9 +435,9 @@ ctx.fillText('EVA ARCHIVE', PAD, fy + 112);
 
 /* QR code (bottom-right) linking back to this item's detail
    page via its short link, so the image alone is an entry
-   point. Unit-01 inverted styling (Huan's pick): black plate,
-   neon-green modules, orange finder eyes, faint hexagon
-   tiling, no centre mark. Inverted codes are the scannability
+   point. Unit-01 inverted styling (Huan's pick): transparent plate over the
+   card's site hexagonal background, neon-green modules,
+   orange finder eyes, no centre mark. Inverted codes are the scannability
    risk — some camera apps only read dark-on-light — so the
    plate sits frameless on the dark card (Huan's pick), with
    a full 4-module quiet zone and a larger 192px plate.
@@ -427,35 +452,9 @@ const cell = Math.floor(plate / qr.size);
 const qrPx = cell * qr.size;
 const qx = W - PAD - plate;
 const qy = fy + 20;
-/* black plate, no outer frame */
-ctx.fillStyle = '#050508';
-ctx.fillRect(qx, qy, plate, plate);
+/* transparent plate: card background shows through */
 const ox = qx + Math.floor((plate - qrPx) / 2);
 const oy = qy + Math.floor((plate - qrPx) / 2);
-/* faint hexagon tiling behind the modules */
-ctx.save();
-ctx.beginPath();
-ctx.rect(qx, qy, plate, plate);
-ctx.clip();
-ctx.strokeStyle = 'rgba(150,130,220,0.20)';
-ctx.lineWidth = 1;
-const hexR = 22;
-for (let row = -1; row < plate / (hexR * 1.5) + 1; row++) {
-for (let col = -1; col < plate / (hexR * 1.732) + 1; col++) {
-const cx = qx + col * hexR * 1.732 + (row % 2 ? hexR * 0.866 : 0);
-const cy = qy + row * hexR * 1.5;
-ctx.beginPath();
-for (let k = 0; k < 6; k++) {
-const a = (Math.PI / 3) * k + Math.PI / 6;
-const px = cx + hexR * Math.cos(a);
-const py = cy + hexR * Math.sin(a);
-if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
-}
-ctx.closePath();
-ctx.stroke();
-}
-}
-ctx.restore();
 /* modules; finder-eye zones (7x7 at three corners, inside the
    quiet-zone border) in orange, the rest neon green */
 const finder = (r: number, c: number) => {
