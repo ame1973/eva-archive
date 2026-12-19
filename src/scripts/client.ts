@@ -563,9 +563,16 @@ function captionOf(img: HTMLImageElement): string {
   return img.getAttribute('alt') || '';
 }
 
-/* Largest srcset candidate (the 1600px derivative), falling back
-   to the displayed source for images without a srcset. */
+/* The 1600px derivative for the lightbox: derived from the CDN
+   URL pattern (two-image list cards carry only the 480px URL,
+   no srcset), falling back to the largest srcset candidate,
+   then the displayed source. */
+const CDN_IMG_RE =
+  /^(https:\/\/[a-z]+\.cdn\.huanxiang\.io\/eva\/v1\/)(?:480|1600)(\/img-[0-9a-f]{32}\.webp)$/;
 function fullSrcOf(img: HTMLImageElement): string {
+  const src = img.getAttribute('src') || '';
+  const cdn = src.match(CDN_IMG_RE);
+  if (cdn) return `${cdn[1]}1600${cdn[2]}`;
   const srcset = img.getAttribute('srcset');
   if (srcset) {
     let best = '';
@@ -582,7 +589,7 @@ function fullSrcOf(img: HTMLImageElement): string {
     }
     if (best) return best;
   }
-  return img.currentSrc || img.getAttribute('src') || '';
+  return img.currentSrc || src;
 }
 
 function renderLightbox(): void {
@@ -592,8 +599,8 @@ function renderLightbox(): void {
   const img = lightbox ? lightbox.list[lightbox.idx] : null;
   const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
   if (lbImg && img) {
-    /* The largest srcset candidate is the 1600px derivative:
-       currentSrc is whatever small candidate the slot picked. */
+    /* fullSrcOf derives the 1600px derivative: currentSrc is
+       whatever small candidate the slot picked. */
     lbImg.src = fullSrcOf(img);
     lbImg.alt = img.getAttribute('alt') ?? '';
   }

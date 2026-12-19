@@ -11,7 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { LocalizedText } from './i18n';
 import { dateLineHtml, type EventPeriod, type PublishedStatus, type SourceRef } from './dates';
-import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';
+import { IMG_SIZES, responsiveAttrs, thumbAttrs, thumbUrl } from './cdn-image';
 import { imageSize } from './image-size';
 /**
  * Collaboration records, one JSON file per item:
@@ -151,10 +151,17 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     sizes: string,
     cls = '',
     badge = '',
+    fixedThumb = false,
   ): string => {
     const dim = imageSize(im.src);
     const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
-    return `<figure${cls ? ` class="${cls}"` : ''} style="--img:url('${esc(thumbUrl(im.src))}')"><img ${responsiveAttrs(im.src, sizes, dim?.[0])}${dimAttrs} alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
+    /* Two-image list cards load the single 480px derivative the
+       blurred backdrop already uses; a srcset there made
+       high-DPR phones download the 1600px derivative too. */
+    const attrs = fixedThumb
+      ? thumbAttrs(im.src)
+      : responsiveAttrs(im.src, sizes, dim?.[0]);
+    return `<figure${cls ? ` class="${cls}"` : ''} style="--img:url('${esc(thumbUrl(im.src))}')"><img ${attrs}${dimAttrs} alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async">${badge}</figure>`;
   };
   let imgHtml = '';
   if (full) {
@@ -182,6 +189,7 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
             i === 1 && more > 0
               ? `<span class="imgmore" aria-hidden="true">+${more}</span>`
               : '',
+            shown.length > 1,
           ),
         )
         .join('') +

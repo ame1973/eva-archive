@@ -31,7 +31,7 @@ const SHARE_TARGET_SELECTOR =
   '.newscard, #codexgrid .cx, .detailcard .cx, .impactcard, ' +
   '#scenegrid .scene, .detailcard .scene, #view-people .subpanel';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from './spoil-keys';
-import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';
+import { IMG_SIZES, responsiveAttrs, thumbAttrs, thumbUrl } from './cdn-image';
 
 type BookmarkKind = 'people' | 'scenes' | 'episodes' | 'news' | 'collab';
 
@@ -1382,11 +1382,11 @@ function collabCardClientHtml(item: CollabShardItem): string {
       shown
         .map(
           (im, i) =>
-            `<figure style="--img:url('${escAttr(thumbUrl(im.src))}')"><img ${responsiveAttrs(
-                  im.src,
-                  shown.length > 1 ? IMG_SIZES.collabTwo : IMG_SIZES.cardSingle,
-                  im.size?.[0],
-                )}${im.size ? ` width="${im.size[0]}" height="${im.size[1]}"` : ''} alt="${escAttr(im.alt)}" loading="lazy" decoding="async">${
+            `<figure style="--img:url('${escAttr(thumbUrl(im.src))}')"><img ${
+              shown.length > 1
+                ? thumbAttrs(im.src)
+                : responsiveAttrs(im.src, IMG_SIZES.cardSingle, im.size?.[0])
+            }${im.size ? ` width="${im.size[0]}" height="${im.size[1]}"` : ''} alt="${escAttr(im.alt)}" loading="lazy" decoding="async">${
               i === 1 && more > 0
                 ? `<span class="imgmore" aria-hidden="true">+${more}</span>`
                 : ''
