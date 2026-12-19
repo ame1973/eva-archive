@@ -407,13 +407,6 @@ ctx.fillText(SITE_HOST, PAD, fy + 62);
 ctx.fillStyle = '#9a9aa8';
 ctx.font = font(400, 30);
 ctx.fillText('EVA ARCHIVE', PAD, fy + 112);
-/* Printed short link under the brand: if a scanner balks at the
-   inverted QR, the address can still be typed by hand. */
-if (d.short) {
-ctx.fillStyle = '#9be15d';
-ctx.font = font(500, 32);
-ctx.fillText(d.short.replace('https://', ''), PAD, fy + 162);
-}
 
 /* QR code (bottom-right) linking back to this item's detail
    page via its short link, so the image alone is an entry
@@ -421,10 +414,10 @@ ctx.fillText(d.short.replace('https://', ''), PAD, fy + 162);
    neon-green modules, orange finder eyes, faint hexagon
    tiling, centre >EVA mark. Inverted codes are the scannability
    risk — some camera apps only read dark-on-light — so the
-   plate keeps a white outer frame (helps scanners locate the
-   code against the dark card), a full 4-module quiet zone,
+   plate sits frameless on the dark card (Huan's pick), with
+   a full 4-module quiet zone,
    ECC H (the centre mark occludes ~4% of modules), a larger
-   192px plate, and the printed short link above as fallback.
+   192px plate.
    The short payload (37 chars vs ~119 for a full detail URL)
    keeps modules ~25% larger at the same plate size. */
 try {
@@ -434,9 +427,7 @@ const cell = Math.floor(plate / qr.size);
 const qrPx = cell * qr.size;
 const qx = W - PAD - plate;
 const qy = fy + 20;
-/* white frame, then black plate inset */
-ctx.fillStyle = '#ffffff';
-ctx.fillRect(qx - 8, qy - 8, plate + 16, plate + 16);
+/* black plate, no outer frame */
 ctx.fillStyle = '#050508';
 ctx.fillRect(qx, qy, plate, plate);
 const ox = qx + Math.floor((plate - qrPx) / 2);
