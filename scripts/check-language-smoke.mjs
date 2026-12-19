@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Language smoke gate (DATA.md ch.6). Hard failures:
-//  - mojibake / replacement characters in any locale
+//  - mojibake / replacement characters in any rendered locale (yue slot skipped)
 //  - Traditional-only characters leaked into zh-Hans (locale index 2);
 //    fields containing Japanese kana are exempt (quoted Japanese originals)
 //    but reported as review flags
@@ -35,6 +35,7 @@ function walk(node, file, trail) {
     if (node.length === 8 && node.every(x => typeof x === 'string')) {
       fields++;
       node.forEach((x, idx) => {
+        if (idx === 1) return; // yue: unmaintained zh-Hant placeholder since 2026-12-20
         if (x.includes('\ufffd')) hard.push(`${file} ${trail}[${LOCALES[idx]}] mojibake`);
         if (idx !== 5 && HANGUL.test(x)) flags.push(`${file} ${trail}[${LOCALES[idx]}] Hangul in non-ko field`);
       });
