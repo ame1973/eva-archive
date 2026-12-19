@@ -18,11 +18,11 @@
 import news, { newsCardHtml } from '../../lib/news';
 import { localizeHtml } from '../../lib/localize';
 import { LANGS } from '../../lib/locale';
-import '../../app/styles/fonts.css';
-import '../../app/styles/base.css';
-import '../../app/styles/components.css';
-import '../../app/styles/content.css';
-import '../../app/styles/features.css';
+import '../styles/fonts.css';
+import '../styles/base.css';
+import '../styles/components.css';
+import '../styles/content.css';
+import '../styles/features.css';
 
 const latestCards = news.slice(0, 3).map((r) => newsCardHtml(r)).join('\n');
 const recommendations = Object.fromEntries(

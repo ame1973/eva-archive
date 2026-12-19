@@ -12,7 +12,7 @@ carried over verbatim. The only markup transforms are:
     data/news-data/*.json records (add-record-only contract)
 
 Generated outputs (do not edit by hand; re-run this script instead):
-  app/styles/*.css            verbatim CSS, same order as index.html
+  src/styles/*.css            verbatim CSS, same order as index.html
   public/assets/images/*      all images verbatim
   public/{favicon*,apple-touch-icon.png,CNAME,pilgrimage-map.js}
   data/i18n/*.json            11 dictionaries (news-records is derived from
@@ -231,7 +231,7 @@ def main():
 
     # --- verbatim CSS / images / public files -----------------------------
     for css in ['base.css', 'components.css', 'content.css', 'features.css']:
-        copy(os.path.join(SITE, 'css', css), os.path.join(ROOT, 'app/styles', css))
+        copy(os.path.join(SITE, 'css', css), os.path.join(ROOT, 'src/styles', css))
     img_src = os.path.join(SITE, 'assets/images')
     img_dst = os.path.join(ROOT, 'public/assets/images')
     if os.path.isdir(img_dst):

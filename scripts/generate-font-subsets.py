@@ -18,7 +18,7 @@ keep falling back to system fonts, exactly as before.
 
 The full ExtraBold source is downloaded from the google/fonts
 repository at a pinned commit and verified by SHA-256, so future
-characters can always be added. Subsets, app/styles/fonts.css (the
+characters can always be added. Subsets, src/styles/fonts.css (the
 Shippori section) and scripts/fonts/shippori-charset.json (the
 committed charset manifest) are regenerated together.
 
@@ -56,7 +56,7 @@ CACHE_DIR = os.environ.get(
     "EVA_FONT_CACHE", os.path.join(ROOT, ".cache", "fonts")
 )
 MANIFEST = os.path.join(ROOT, "scripts", "fonts", "shippori-charset.json")
-FONTS_CSS = os.path.join(ROOT, "app", "styles", "fonts.css")
+FONTS_CSS = os.path.join(ROOT, "src", "styles", "fonts.css")
 OUT_DIR = os.path.join(ROOT, "public", "assets", "fonts", "shippori")
 SCAN_DIRS = ("data", "content", "lib", "src", "app", "components")
 SCAN_EXTS = {
