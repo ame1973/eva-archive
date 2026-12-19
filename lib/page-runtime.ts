@@ -2555,6 +2555,54 @@ export interface PageRuntimeOptions {
   newsPage?: number;
 }
 
+/** Blur-backdrop lazy loading: card/gallery figures carry --img
+ *  for the letterbox fill, but the CSS background only applies
+ *  with .bgon. Add it when a figure nears the viewport so
+ *  offscreen card images are not downloaded on initial load
+ *  (backgrounds ignore img loading=lazy). Detail covers are
+ *  exempt in CSS. Shard-loaded cards are picked up through a
+ *  MutationObserver. */
+function initBackdropLazy(disposers: (() => void)[]): void {
+  const selector =
+    'figure[style*="--img"]:not(.detailcover), .galimg[style*="--img"]';
+  if (!('IntersectionObserver' in window)) {
+    document.querySelectorAll(selector).forEach((el) => el.classList.add('bgon'));
+    return;
+  }
+  const io = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('bgon');
+          io.unobserve(entry.target);
+        }
+      }
+    },
+    { rootMargin: '400px 0px' },
+  );
+  const observe = (root: ParentNode) => {
+    root.querySelectorAll?.(selector).forEach((el) => {
+      if (!el.classList.contains('bgon')) io.observe(el);
+    });
+  };
+  observe(document);
+  const mo = new MutationObserver((mutations) => {
+    for (const m of mutations) {
+      m.addedNodes.forEach((node) => {
+        if (node instanceof Element) {
+          if (node.matches(selector)) io.observe(node);
+          observe(node);
+        }
+      });
+    }
+  });
+  mo.observe(document.body, { childList: true, subtree: true });
+  disposers.push(() => {
+    io.disconnect();
+    mo.disconnect();
+  });
+}
+
 export function initPageRuntime(
   view: string,
   opts: PageRuntimeOptions = {},
@@ -2609,6 +2657,8 @@ export function initPageRuntime(
       }
     });
   });
+
+  initBackdropLazy(disposers);
 
   /* Collaboration list: batched loading per category/region
      (first batch of the default category is server-rendered). */

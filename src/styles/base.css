@@ -867,16 +867,28 @@ img{height:auto}
    The detail cover is the same treatment full-width. */
 .newscard figure.cardimg:not(.detailcover){position:relative;display:flex;justify-content:center;align-items:center;overflow:hidden;background:#111;border-bottom:3px solid var(--acc);max-height:var(--newsimgcap,520px)}
 /* Shared letterbox fill for uncropped card/detail images:
-   blurred darkened copy of the same image (--img on the figure,
-   no extra download), behind the centred image and badge. */
+   blurred darkened copy of the same image (--img on the figure),
+   behind the centred image and badge. The background is only
+   applied once the figure nears the viewport (.bgon, added by
+   lib/page-runtime.ts): a CSS background ignores the img's
+   loading=lazy, so applying it eagerly downloaded every
+   offscreen card image up front. The detail cover (LCP
+   candidate) is exempt and always paints. Without JS the
+   letterbox stays the figure's dark background. */
 .newscard figure.cardimg:not(.detailcover)::before,
 .newscard figure.detailcover::before,
 .cardimgs figure::before,
 .coverimg::before,
 .gallery .galimg::before,
 .imgstrip figure::before{content:"";position:absolute;inset:-24px;
-  background-image:var(--img);background-size:cover;background-position:center;
+  background-size:cover;background-position:center;
   filter:blur(22px) brightness(.55) saturate(1.1);pointer-events:none}
+.newscard figure.cardimg.bgon::before,
+.cardimgs figure.bgon::before,
+.coverimg.bgon::before,
+.gallery .galimg.bgon::before,
+.imgstrip figure.bgon::before,
+figure.detailcover::before{background-image:var(--img)}
 .newscard figure.cardimg:not(.detailcover) a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
 .newscard figure.cardimg:not(.detailcover) img{width:100%;max-width:100%;height:auto;max-height:min(var(--newsimgcap,520px),100%);aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .newscard figure.detailcover{position:relative;display:flex;justify-content:center;align-items:center;overflow:hidden;background:#111;border-bottom:3px solid var(--acc)}
