@@ -42,6 +42,7 @@ import {
   type SearchEntry,
   type SearchEntryTuple,
 } from '../../lib/search-entry';
+import { fetchData } from '../../lib/data-base';
 
 /* Slim pages (detail / news pagination) load the shell top from
    the cached per-language asset; the footer is appended here,
@@ -987,8 +988,8 @@ function ensureSearchIndex(): void {
   void (async () => {
     try {
       if (!searchShards) {
-        const manifest = (await fetch(
-          `/data/search/${forLang}/manifest.json`,
+        const manifest = (await fetchData(
+          `search/${forLang}/manifest.json`,
         ).then((r) => {
           if (!r.ok) throw new Error(`manifest ${r.status}`);
           return r.json();
@@ -1007,7 +1008,7 @@ function ensureSearchIndex(): void {
           const { shard, i } = pending[cursor++];
           try {
             const data = decodeSearchShard(
-              (await fetch(`/data/search/${forLang}/${shard}`).then(
+              (await fetchData(`search/${forLang}/${shard}`).then(
                 (r) => {
                   if (!r.ok) throw new Error(`shard ${r.status}`);
                   return r.json();

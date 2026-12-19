@@ -30,6 +30,7 @@ function ensureShare(): Promise<typeof import('./share')> {
 const SHARE_TARGET_SELECTOR =
   '.newscard, #codexgrid .cx, .detailcard .cx, .impactcard, ' +
   '#scenegrid .scene, .detailcard .scene, #view-people .subpanel';
+import { fetchData, fetchDataJson } from './data-base';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from './spoil-keys';
 import { IMG_SIZES, responsiveAttrs, thumbAttrs, thumbUrl } from './cdn-image';
 
@@ -59,14 +60,11 @@ let bookmarksPromise: Promise<void> | null = null;
 function ensureBookmarks(): Promise<void> {
   if (bookmarksLang !== eva.lang) {
     bookmarksLang = eva.lang;
-    const fetchJson = (url: string) =>
-      fetch(url).then((r) => {
-        if (!r.ok) throw new Error(`bookmarks ${r.status}`);
-        return r.json() as Promise<Record<string, unknown[]>>;
-      });
+    const fetchJson = (path: string) =>
+      fetchDataJson<Record<string, unknown[]>>(path, 'bookmarks');
     bookmarksPromise = Promise.all([
-      fetchJson('/data/bookmarks/shared.json'),
-      fetchJson(`/data/bookmarks/${eva.lang}.json`),
+      fetchJson('bookmarks/shared.json'),
+      fetchJson(`bookmarks/${eva.lang}.json`),
     ]).then(([shared, data]) => {
       /* Tuple entries (scripts/generate-bookmarks.mjs): shared
          [kind, panelId, href, img], per-language [alt, title, sub]. */
@@ -326,7 +324,7 @@ function ensureSidePool(section: string): Promise<SidePoolItem[]> {
   const key = eva.lang + '/' + section;
   let pending = sidePoolCache.get(key);
   if (!pending) {
-    pending = fetch('/data/side/' + key + '.json').then((r) => {
+    pending = fetchData('side/' + key + '.json').then((r) => {
       if (!r.ok) throw new Error('side pool ' + r.status);
       return r.json() as Promise<SidePoolItem[]>;
     });
@@ -736,16 +734,16 @@ function decodeCollabItem(tuple: unknown[]): CollabShardItem {
 
 const shardCache = new Map<string, Promise<unknown>>();
 
-function fetchShard<T>(url: string): Promise<T> {
-  let cached = shardCache.get(url) as Promise<T> | undefined;
+function fetchShard<T>(path: string): Promise<T> {
+  let cached = shardCache.get(path) as Promise<T> | undefined;
   if (!cached) {
-    cached = fetch(url).then((r) => {
-      if (!r.ok) throw new Error(`shard ${url}: ${r.status}`);
+    cached = fetchData(path).then((r) => {
+      if (!r.ok) throw new Error(`shard ${path}: ${r.status}`);
       return r.json() as Promise<T>;
     });
     /* A failed shard must be retryable, not cached forever. */
-    cached.catch(() => shardCache.delete(url));
-    shardCache.set(url, cached);
+    cached.catch(() => shardCache.delete(path));
+    shardCache.set(path, cached);
   }
   return cached;
 }
@@ -755,9 +753,9 @@ function fetchShard<T>(url: string): Promise<T> {
    and paging metadata (scripts/generate-list-shards.mjs). */
 async function loadListManifest<T>(section: 'news' | 'collab'): Promise<T> {
   const [shared, local] = await Promise.all([
-    fetchShard<Record<string, unknown>>(`/data/list/${section}/shared.json`),
+    fetchShard<Record<string, unknown>>(`list/${section}/shared.json`),
     fetchShard<Record<string, unknown>>(
-      `/data/list/${section}/${eva.lang}/manifest.json`,
+      `list/${section}/${eva.lang}/manifest.json`,
     ),
   ]);
   return { ...shared, ...local } as T;
@@ -1199,7 +1197,7 @@ async function loadNewsPage(
           blockId,
           (
             await fetchShard<unknown[][]>(
-              `/data/list/news/${eva.lang}/items/${blockId}.json`,
+              `list/news/${eva.lang}/items/${blockId}.json`,
             )
           ).map(decodeNewsItem),
         );
@@ -1565,7 +1563,7 @@ function initCollabList(disposers: (() => void)[]): void {
       const [m, allItems] = await Promise.all([
         loadListManifest<CollabManifest>('collab'),
         fetchShard<unknown[][]>(
-          `/data/list/collab/${eva.lang}/items.json`,
+          `list/collab/${eva.lang}/items.json`,
         ).then((tuples) => tuples.map(decodeCollabItem)),
       ]);
       manifest = m;
