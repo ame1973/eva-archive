@@ -13,6 +13,7 @@
  * eva-reports-v1).
  */
 import {
+  escHtml,
   eva,
   readScrollPos,
   reducedMotion,
@@ -22,7 +23,7 @@ import {
   takePendingJump,
   type NavigateOptions,
 } from '../../lib/eva';
-import { isLang, langIndex, type Lang } from '../../lib/i18n';
+import { isLang, type Lang } from '../../lib/i18n';
 import {
   localizedPath,
   pathInLang,
@@ -36,13 +37,6 @@ import {
   viewPath,
 } from '../../lib/navigation';
 import { bookmarkCount, initPageRuntime } from '../../lib/page-runtime';
-import { CATKEY, HOT_KEYWORDS, NEWS_CATKEY, SEARCH_STR } from '../lib/shell';
-import {
-  decodeSearchShard,
-  type SearchEntry,
-  type SearchEntryTuple,
-} from '../../lib/search-entry';
-import { fetchData } from '../../lib/data-base';
 
 /* Slim pages (detail / news pagination) load the shell top from
    the cached per-language asset; the footer is appended here,
@@ -441,7 +435,7 @@ document.getElementById('spoilToggle')?.addEventListener('click', () => {
       .querySelectorAll('.spoil.revealed')
       .forEach((el) => el.classList.remove('revealed'));
   }
-  renderSearch();
+  if (searchPromise) void searchPromise.then((m) => m.refreshSearch());
 });
 
 function syncFontButtons(): void {
@@ -537,190 +531,42 @@ backTop?.addEventListener('click', () => {
 }
 
 
-/* ---------------- lightbox ---------------- */
+/* ---------------- lightbox (lazy) ---------------- */
 
-interface LightboxState {
-  list: HTMLImageElement[];
-  idx: number;
-}
-let lightbox: LightboxState | null = null;
-let lbReturnFocus: Element | null = null;
-
-function captionOf(img: HTMLImageElement): string {
-  const fig = img.closest('figure');
-  if (fig) {
-    const fc = fig.querySelector('figcaption');
-    if (fc) return fc.textContent ?? '';
-  }
-  const card = img.closest('.scene,.cx,.person,.staff,.randompanel');
-  if (card) {
-    const src = card.querySelector('.src');
-    if (src && img.closest('.scene,.randompanel')) return src.textContent ?? '';
-    const h = card.querySelector('h3');
-    if (h) return h.textContent ?? '';
-  }
-  return img.getAttribute('alt') || '';
-}
-
-/* The 1600px derivative for the lightbox: derived from the CDN
-   URL pattern (two-image list cards carry only the 480px URL,
-   no srcset), falling back to the largest srcset candidate,
-   then the displayed source. */
-const CDN_IMG_RE =
-  /^(https:\/\/[a-z]+\.cdn\.huanxiang\.io\/eva\/v1\/)(?:480|1600)(\/img-[0-9a-f]{32}\.webp)$/;
-function fullSrcOf(img: HTMLImageElement): string {
-  const src = img.getAttribute('src') || '';
-  const cdn = src.match(CDN_IMG_RE);
-  if (cdn) return `${cdn[1]}1600${cdn[2]}`;
-  const srcset = img.getAttribute('srcset');
-  if (srcset) {
-    let best = '';
-    let bestW = -1;
-    for (const part of srcset.split(',')) {
-      const [url, descriptor] = part.trim().split(/\s+/);
-      const w = descriptor?.endsWith('w')
-        ? Number(descriptor.slice(0, -1))
-        : 0;
-      if (url && w > bestW) {
-        best = url;
-        bestW = w;
-      }
-    }
-    if (best) return best;
-  }
-  return img.currentSrc || src;
-}
-
-function renderLightbox(): void {
-  const box = document.getElementById('lightbox');
-  if (!box) return;
-  box.hidden = !lightbox;
-  const img = lightbox ? lightbox.list[lightbox.idx] : null;
-  const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
-  if (lbImg && img) {
-    /* fullSrcOf derives the 1600px derivative: currentSrc is
-       whatever small candidate the slot picked. */
-    lbImg.src = fullSrcOf(img);
-    lbImg.alt = img.getAttribute('alt') ?? '';
-  }
-  const count = document.getElementById('lbCount');
-  if (count) {
-    count.textContent = lightbox
-      ? lightbox.idx + 1 + ' / ' + lightbox.list.length
-      : '';
-  }
-  const cap = document.getElementById('lbCap');
-  if (cap) cap.textContent = img ? captionOf(img) : '';
-  const multi = !!lightbox && lightbox.list.length > 1;
-  for (const id of ['lbPrev', 'lbNext']) {
-    const b = document.getElementById(id);
-    if (b) b.style.display = multi ? '' : 'none';
-  }
-  if (lightbox) {
-    [lightbox.idx - 1, lightbox.idx + 1].forEach((i) => {
-      const n =
-        lightbox!.list[(i + lightbox!.list.length) % lightbox!.list.length];
-      if (n) {
-        const pre = new Image();
-        pre.src = fullSrcOf(n);
-      }
-    });
-  }
-}
-
-/* Images that are not lightbox material: the home hero is a
-   background cover, detail-sidebar thumbnails are navigation
-   links, and any image wrapped in a link should follow the link.
-   News / collab / impact list-card images never open the
-   lightbox either (Huan, 2026-12-17): zoom is unified in the
-   detail-page gallery, whose first image is the cover. Other
-   sections keep lightbox zoom; a card cover with a detail
-   page links there instead (wrapped in a link by the page
-   runtime, so excluded above). Cards inside a detail page
-   are that page's own content, so they stay zoomable. They
-   neither open the lightbox nor join its cycle. */
+/* Thin trigger only: the lightbox itself is a lazy chunk
+   (lib/lightbox.ts) loaded on the first zoomable-image
+   click/keypress. The exclusion rule mirrors lbExcluded there
+   (and wireZoomable in lib/page-runtime.ts) so excluded images
+   never trigger the download. */
 const LB_EXCLUDE = '.hero, .detailside, #bmList, .lightbox, a[href]';
-function lbExcluded(img: HTMLImageElement): boolean {
+function lbTriggerExcluded(img: HTMLImageElement): boolean {
   if (img.closest(LB_EXCLUDE)) return true;
   return (
     !img.closest('.detailcard') &&
     !!img.closest('.newscard, .collabcard, .impactcard')
   );
 }
-
-function openLb(img: HTMLImageElement): void {
-  if (lbExcluded(img)) return;
-  /* On a detail page the cycle is that item's own images only —
-     the sidebar's discovery thumbnails are unrelated. Elsewhere
-     the whole view is the gallery. */
-  const scope: ParentNode =
-    img.closest('.detailcard') ?? img.closest('.view') ?? document;
-  let list = Array.from(scope.querySelectorAll<HTMLImageElement>('img')).filter(
-    (im) => im.getClientRects().length > 0 && !lbExcluded(im),
-  );
-  /* Detail cover = first gallery image (Huan, 2026-12-17): the
-     top cover duplicates gallery image 1, so when a gallery is
-     present the cycle is the gallery only and clicking the top
-     cover opens it at index 0 instead of cycling the cover
-     twice. */
-  const gallery = list.filter((im) => im.closest('.newsgallery'));
-  let idx = Math.max(0, list.indexOf(img));
-  if (gallery.length) {
-    idx = img.dataset.lbCover ? 0 : Math.max(0, gallery.indexOf(img));
-    list = gallery;
-  }
-  if (!list.length) list = [img];
-  lbReturnFocus = document.activeElement;
-  lightbox = { list, idx };
-  document.body.style.overflow = 'hidden';
-  renderLightbox();
-  requestAnimationFrame(() => document.getElementById('lbClose')?.focus());
-}
-function closeLb(): void {
-  lightbox = null;
-  document.body.style.overflow = '';
-  const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
-  if (lbImg) {
-    lbImg.style.transition = '';
-    lbImg.style.transform = '';
-    lbImg.style.opacity = '';
-    lbImg.classList.remove('lb-in-next', 'lb-in-prev');
-  }
-  renderLightbox();
-  const back = lbReturnFocus as HTMLElement | null;
-  if (back?.focus) back.focus();
-}
-function stepLb(d: number): void {
-  if (lightbox && lightbox.list.length >= 2) {
-    lightbox = {
-      list: lightbox.list,
-      idx: (lightbox.idx + d + lightbox.list.length) % lightbox.list.length,
-    };
-    renderLightbox();
-    /* Clear any swipe-drag offset, then slide the new image in
-       from the side it came from. */
-    const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
-    if (lbImg) {
-      lbImg.style.transition = '';
-      lbImg.style.transform = '';
-      lbImg.style.opacity = '';
-      lbImg.classList.remove('lb-in-next', 'lb-in-prev');
-      void lbImg.offsetWidth;
-      lbImg.classList.add(d > 0 ? 'lb-in-next' : 'lb-in-prev');
-    }
-  }
+let lightboxPromise: Promise<typeof import('../../lib/lightbox')> | null =
+  null;
+function openLightboxLazy(img: HTMLImageElement): void {
+  lightboxPromise ??= import('../../lib/lightbox');
+  void lightboxPromise
+    .then((m) => m.openLightbox(img))
+    .catch(() => {
+      lightboxPromise = null;
+    });
 }
 document.addEventListener('click', (e) => {
   const target = e.target as Element;
   const img = target.closest?.('.view img') as HTMLImageElement | null;
-  if (!img || lbExcluded(img)) return;
+  if (!img || lbTriggerExcluded(img)) return;
   if (
     document.body.classList.contains('hide-spoil') &&
     img.closest('.spoil:not(.revealed)')
   ) {
     return; /* spoiler reveal handles this click first */
   }
-  openLb(img);
+  openLightboxLazy(img);
 });
 document.addEventListener('keydown', (e) => {
   const target = e.target as Element;
@@ -728,607 +574,43 @@ document.addEventListener('keydown', (e) => {
     (e.key === 'Enter' || e.key === ' ') &&
     target.tagName === 'IMG' &&
     target.closest('.view') &&
-    !lbExcluded(target as HTMLImageElement)
+    !lbTriggerExcluded(target as HTMLImageElement)
   ) {
     e.preventDefault();
-    openLb(target as HTMLImageElement);
-    return;
-  }
-  if (!lightbox) return;
-  if (e.key === 'Escape') closeLb();
-  else if (e.key === 'ArrowLeft') stepLb(-1);
-  else if (e.key === 'ArrowRight') stepLb(1);
-  else if (e.key === 'Tab') {
-    const box = document.getElementById('lightbox');
-    const focusables = box
-      ? Array.from(
-          box.querySelectorAll<HTMLElement>(
-            'button:not([style*="display: none"])',
-          ),
-        ).filter((el) => el.offsetParent !== null)
-      : [];
-    if (!focusables.length) return;
-    const first = focusables[0];
-    const last = focusables[focusables.length - 1];
-    if (e.shiftKey && document.activeElement === first) {
-      e.preventDefault();
-      last.focus();
-    } else if (!e.shiftKey && document.activeElement === last) {
-      e.preventDefault();
-      first.focus();
-    }
+    openLightboxLazy(target as HTMLImageElement);
   }
 });
-document.getElementById('lbClose')?.addEventListener('click', closeLb);
-document.getElementById('lbPrev')?.addEventListener('click', (e) => {
-  e.stopPropagation();
-  stepLb(-1);
-});
-document.getElementById('lbNext')?.addEventListener('click', (e) => {
-  e.stopPropagation();
-  stepLb(1);
-});
-{
-  const box = document.getElementById('lightbox');
-  const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
-  /* A swipe that ends on the stage background would otherwise
-     fire a click there and close the lightbox it just paged. */
-  let suppressClick = false;
-  box?.addEventListener('click', (e) => {
-    if (suppressClick) {
-      suppressClick = false;
-      return;
-    }
-    if (e.target === e.currentTarget || (e.target as Element).id === 'lbStage') {
-      closeLb();
-    }
+/* ---------------- search (lazy) ---------------- */
+
+/* Thin trigger only: the search UI is a lazy chunk
+   (lib/search-ui.ts) loaded on first focus/input; the sharded
+   index still downloads only once the reader types. */
+const searchInputEl = document.getElementById(
+  'search',
+) as HTMLInputElement | null;
+let searchPromise: Promise<typeof import('../../lib/search-ui')> | null =
+  null;
+function loadSearch(): Promise<typeof import('../../lib/search-ui')> {
+  searchPromise ??= import('../../lib/search-ui').then((m) => {
+    m.initSearch(shellView);
+    return m;
   });
-
-  /* Mouse wheel / trackpad scroll pages through the gallery:
-     down or right is next, up or left is previous. Deltas are
-     accumulated so trackpads (many small events) and notched
-     wheels (one large event) both take one deliberate scroll
-     per image, and a short lock after each step swallows
-     trackpad inertia. Ctrl+wheel stays browser zoom. */
-  let wheelAcc = 0;
-  let wheelAt = 0;
-  let wheelLockUntil = 0;
-  box?.addEventListener(
-    'wheel',
-    (e) => {
-      if (!lightbox || e.ctrlKey) return;
-      e.preventDefault();
-      if (lightbox.list.length < 2) return;
-      const now = performance.now();
-      if (now < wheelLockUntil) return;
-      const unit =
-        e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? window.innerHeight : 1;
-      const delta =
-        (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) *
-        unit;
-      if (now - wheelAt > 250) wheelAcc = 0;
-      wheelAt = now;
-      wheelAcc += delta;
-      if (Math.abs(wheelAcc) >= 40) {
-        stepLb(wheelAcc > 0 ? 1 : -1);
-        wheelAcc = 0;
-        wheelLockUntil = now + 320;
-      }
-    },
-    { passive: false },
-  );
-
-  /* Touch swipe with drag-follow: the image tracks the finger
-     once the gesture commits to an axis, a short flick pages
-     even under the distance threshold, anything less snaps
-     back, and a downward drag past the threshold closes.
-     `touch-action: none` on the lightbox (base.css) keeps the
-     browser from stealing the gesture for scrolling or
-     pull-to-refresh; multi-touch is left alone. */
-  interface TouchTrack {
-    id: number;
-    x: number;
-    y: number;
-    t: number;
-    axis: '' | 'x' | 'y';
-  }
-  let touch: TouchTrack | null = null;
-  const resetDrag = (animate: boolean): void => {
-    if (!lbImg) return;
-    lbImg.style.transition = animate
-      ? 'transform .22s ease, opacity .22s ease'
-      : '';
-    lbImg.style.transform = '';
-    lbImg.style.opacity = '';
-  };
-  box?.addEventListener(
-    'touchstart',
-    (e) => {
-      if (e.touches.length !== 1) {
-        touch = null;
-        resetDrag(true);
-        return;
-      }
-      const t = e.changedTouches[0];
-      touch = {
-        id: t.identifier,
-        x: t.clientX,
-        y: t.clientY,
-        t: performance.now(),
-        axis: '',
-      };
-      if (lbImg) lbImg.style.transition = '';
-    },
-    { passive: true },
-  );
-  box?.addEventListener(
-    'touchmove',
-    (e) => {
-      if (!touch || !lbImg) return;
-      const t = Array.from(e.changedTouches).find(
-        (c) => c.identifier === touch!.id,
-      );
-      if (!t) return;
-      const dx = t.clientX - touch.x;
-      const dy = t.clientY - touch.y;
-      if (!touch.axis) {
-        if (Math.max(Math.abs(dx), Math.abs(dy)) < 10) return;
-        touch.axis = Math.abs(dx) >= Math.abs(dy) ? 'x' : 'y';
-      }
-      if (touch.axis === 'x') {
-        e.preventDefault();
-        /* Resistance when there is nothing to page to. */
-        const single = !lightbox || lightbox.list.length < 2;
-        lbImg.style.transform = `translateX(${single ? dx * 0.25 : dx}px)`;
-        lbImg.style.opacity = String(
-          Math.max(0.35, 1 - Math.abs(dx) / 600),
-        );
-      } else if (dy > 0) {
-        e.preventDefault();
-        lbImg.style.transform = `translateY(${dy}px)`;
-        lbImg.style.opacity = String(Math.max(0.25, 1 - dy / 500));
-      }
-    },
-    { passive: false },
-  );
-  box?.addEventListener('touchend', (e) => {
-    if (!touch) return;
-    const track = touch;
-    touch = null;
-    const t = Array.from(e.changedTouches).find(
-      (c) => c.identifier === track.id,
-    );
-    if (!t) {
-      resetDrag(true);
-      return;
-    }
-    const dx = t.clientX - track.x;
-    const dy = t.clientY - track.y;
-    const vx = dx / Math.max(1, performance.now() - track.t);
-    if (track.axis === 'x' && Math.abs(dx) > 10) suppressClick = true;
-    if (
-      track.axis === 'x' &&
-      (Math.abs(dx) > 56 || (Math.abs(dx) > 24 && Math.abs(vx) > 0.35))
-    ) {
-      stepLb(dx < 0 ? 1 : -1);
-    } else if (track.axis === 'y' && dy > 90) {
-      suppressClick = true;
-      resetDrag(false);
-      closeLb();
-    } else {
-      resetDrag(true);
-    }
-  });
-  box?.addEventListener('touchcancel', () => {
-    touch = null;
-    resetDrag(true);
-  });
+  return searchPromise;
 }
-
-/* ---------------- search (sharded index) ---------------- */
-
-
-let searchIndex: SearchEntry[] | null = null;
-let searchHaystacks: string[] | null = null;
-let query = '';
-let resultsOpen = false;
-let searchType: 'all' | 'news' | 'content' = 'all';
-let searchCat = 'all';
-/* Index loading state for the current language. Shards land in
-   manifest-order slots so result indices stay stable; a failed
-   shard is retried on the next query instead of discarding the
-   shards that already loaded. */
-let searchLang: string | null = null;
-let searchShards: string[] | null = null;
-/* Each slot caches its entries together with the normalized
-   search haystacks built once when the shard decoded, so
-   publishing a newly landed shard only merges references
-   instead of re-lowercasing every entry loaded so far. */
-interface SearchSlot {
-  entries: SearchEntry[];
-  haystacks: string[];
-}
-let searchSlots: (SearchSlot | null)[] = [];
-let searchLoading = false;
-let searchRetryQueued = false;
-let searchIncomplete = false;
-
-function publishSearchIndex(): void {
-  searchIndex = searchSlots.flatMap((slot) => slot?.entries ?? []);
-  searchHaystacks = searchSlots.flatMap((slot) => slot?.haystacks ?? []);
-  renderSearch();
-}
-
-function ensureSearchIndex(): void {
-  if (searchLang !== lang) {
-    searchLang = lang;
-    searchShards = null;
-    searchSlots = [];
-    searchIndex = null;
-    searchHaystacks = null;
-    searchIncomplete = false;
-  }
-  if (searchLoading) {
-    /* A query typed mid-load still gets its retry pass. */
-    searchRetryQueued = true;
-    return;
-  }
-  if (
-    searchShards &&
-    searchSlots.every((slot) => slot !== null)
-  ) {
-    return;
-  }
-  searchLoading = true;
-  const forLang = lang;
-  /* Sharded by language/year: load current language only, content +
-     newest years first, results appear progressively. Three
-     shards in flight; each failure keeps the loaded results and
-     is retried when the next query arrives. */
-  void (async () => {
-    try {
-      if (!searchShards) {
-        const manifest = (await fetchData(
-          `search/${forLang}/manifest.json`,
-        ).then((r) => {
-          if (!r.ok) throw new Error(`manifest ${r.status}`);
-          return r.json();
-        })) as { shards: string[] };
-        if (searchLang !== forLang) return;
-        searchShards = manifest.shards;
-        searchSlots = manifest.shards.map(() => null);
-      }
-      const pending = searchShards
-        .map((shard, i) => ({ shard, i }))
-        .filter(({ i }) => searchSlots[i] === null);
-      let cursor = 0;
-      const worker = async (): Promise<void> => {
-        while (cursor < pending.length) {
-          if (searchLang !== forLang) return;
-          const { shard, i } = pending[cursor++];
-          try {
-            const data = decodeSearchShard(
-              (await fetchData(`search/${forLang}/${shard}`).then(
-                (r) => {
-                  if (!r.ok) throw new Error(`shard ${r.status}`);
-                  return r.json();
-                },
-              )) as SearchEntryTuple[],
-            );
-            if (searchLang !== forLang) return;
-            searchSlots[i] = {
-              entries: data,
-              haystacks: data.map((entry) =>
-                `${entry.title}\n${entry.text}`.toLowerCase(),
-              ),
-            };
-            publishSearchIndex();
-          } catch {
-            /* Keep whatever already loaded; the next query retries
-               this shard (its slot stays empty). */
-            if (searchLang === forLang) searchIncomplete = true;
-          }
-        }
-      };
-      await Promise.all([worker(), worker(), worker()]);
-      if (searchLang === forLang) {
-        searchIncomplete = searchSlots.some((slot) => slot === null);
-        if (searchIndex === null) publishSearchIndex();
-        else renderSearch();
-      }
-    } catch {
-      /* Manifest failed: keep any loaded results, retry next query. */
-      if (searchLang === forLang) {
-        searchIncomplete = true;
-        if (searchIndex === null) {
-          searchIndex = [];
-          searchHaystacks = [];
-        }
-        renderSearch();
-      }
-    } finally {
-      searchLoading = false;
-      if (searchRetryQueued) {
-        searchRetryQueued = false;
-        if (query.trim()) ensureSearchIndex();
-      }
-    }
-  })();
-}
-
-function escHtml(s: string): string {
-  return s
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
-}
-
-function renderSearch(): void {
-  const results = document.getElementById('results');
-  if (!results) return;
-  results.hidden = !resultsOpen;
-  if (!resultsOpen) return;
-  const li = langIndex(lang);
-  const q = query.trim();
-  if (!q) {
-    results.innerHTML =
-      '<div class="hotkeys"><p class="searchfilterlabel">' +
-      escHtml(SEARCH_STR.hot[li]) +
-      '</p><div class="searchchips">' +
-      HOT_KEYWORDS.map(
-        (keyword) =>
-          '<button type="button" class="searchchip" data-hot-query="' +
-          escHtml(keyword.query[li]) +
-          '">' +
-          escHtml(keyword.label[li]) +
-          '</button>',
-      ).join('') +
-      '</div></div>';
-    return;
-  }
-  const qLower = q.toLowerCase();
-  /* Latin-script queries match at a word start, so "Angel" does not
-     match every "Evangelion" and "Rei" skips "their". */
-  const qPattern = /^[a-z0-9][a-z0-9\s-]*$/i.test(q)
-    ? new RegExp(
-        '(?<![a-z0-9])' + qLower.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
-      )
-    : null;
-  const matchesQuery = (lowerText: string) =>
-    qPattern ? qPattern.test(lowerText) : lowerText.includes(qLower);
-  const entryType = (entry: SearchEntry) =>
-    entry.type === 'news' || entry.view === 'news' ? 'news' : 'content';
-  const entryCatKey = (entry: SearchEntry) =>
-    entryType(entry) === 'news'
-      ? `news:${entry.newsCat ?? 'official'}`
-      : entry.cat;
-  const catLabelOf = (entry: SearchEntry) => {
-    if (entryType(entry) === 'news') {
-      const key = NEWS_CATKEY[entry.newsCat ?? 'official'];
-      return key ? t(key) : t('cat.news');
-    }
-    return CATKEY[entry.cat]
-      ? t(CATKEY[entry.cat])
-      : entry.cat.startsWith('cat.')
-        ? t(entry.cat)
-        : entry.cat;
-  };
-  const matched =
-    searchIndex && searchHaystacks
-      ? searchIndex
-          .map((entry, idx) => ({ entry, idx }))
-          .filter(
-            ({ entry, idx }) =>
-              !entry.removed && matchesQuery(searchHaystacks![idx]),
-          )
-          .sort((a, b) => {
-            const rank = (entry: SearchEntry) =>
-              matchesQuery(entry.title.toLowerCase()) ? 0 : 2;
-            return (
-              rank(a.entry) - rank(b.entry) ||
-              (b.entry.date ?? '').localeCompare(a.entry.date ?? '') ||
-              a.idx - b.idx
-            );
-          })
-      : [];
-  const typeMatched = matched.filter(
-    ({ entry }) => searchType === 'all' || entryType(entry) === searchType,
-  );
-  const counts = new Map<string, { label: string; count: number }>();
-  for (const { entry } of typeMatched) {
-    const key = entryCatKey(entry);
-    const current = counts.get(key);
-    if (current) current.count += 1;
-    else counts.set(key, { label: catLabelOf(entry), count: 1 });
-  }
-  const searchCategories = [...counts.entries()]
-    .map(([key, value]) => ({ key, ...value }))
-    .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label))
-    .slice(0, 12);
-  const effectiveSearchCat = searchCategories.some(
-    (category) => category.key === searchCat,
-  )
-    ? searchCat
-    : 'all';
-  const filteredHits = typeMatched.filter(
-    ({ entry }) =>
-      effectiveSearchCat === 'all' ||
-      entryCatKey(entry) === effectiveSearchCat,
-  );
-  const hits = filteredHits.slice(0, 20);
-
-  const typeChips = (
-    [
-      ['all', t('ui.all')],
-      ['news', t('cat.news')],
-      ['content', SEARCH_STR.content[li]],
-    ] as const
-  )
-    .map(
-      ([value, label]) =>
-        '<button type="button" class="searchchip" data-search-type="' +
-        value +
-        '" aria-pressed="' +
-        String(searchType === value) +
-        '">' +
-        escHtml(label) +
-        '</button>',
-    )
-    .join('');
-  let html =
-    '<div class="searchfilters"><div class="searchchips" role="group" aria-label="' +
-    escHtml(SEARCH_STR.type[li]) +
-    '"><span class="searchfilterlabel">' +
-    escHtml(SEARCH_STR.type[li]) +
-    '</span>' +
-    typeChips +
-    '<span class="searchcount" aria-live="polite">' +
-    escHtml(
-      SEARCH_STR.results[li].replace('{n}', String(filteredHits.length)) +
-        (searchIncomplete ? ' ' + SEARCH_STR.incomplete[li] : ''),
-    ) +
-    '</span></div>';
-  if (searchCategories.length > 1) {
-    html +=
-      '<div class="searchchips" role="group" aria-label="' +
-      escHtml(SEARCH_STR.category[li]) +
-      '"><span class="searchfilterlabel">' +
-      escHtml(SEARCH_STR.category[li]) +
-      '</span>' +
-      '<button type="button" class="searchchip" data-search-cat="all" aria-pressed="' +
-      String(effectiveSearchCat === 'all') +
-      '">' +
-      escHtml(SEARCH_STR.allCategories[li]) +
-      '</button>' +
-      searchCategories
-        .map(
-          (category) =>
-            '<button type="button" class="searchchip" data-search-cat="' +
-            escHtml(category.key) +
-            '" aria-pressed="' +
-            String(effectiveSearchCat === category.key) +
-            '">' +
-            escHtml(category.label) +
-            ' ' +
-            category.count +
-            '</button>',
-        )
-        .join('') +
-      '</div>';
-  }
-  html += '</div>';
-  if (searchIndex && hits.length === 0) {
-    html += '<div class="none">' + escHtml(t('ui.searchNone', { q })) + '</div>';
-  } else {
-    html += hits
-      .map(({ entry, idx }) => {
-        const text = entry.text || '';
-        const i = qPattern
-          ? text.toLowerCase().search(qPattern)
-          : text.toLowerCase().indexOf(qLower);
-        const snip =
-          i >= 0 ? text.slice(Math.max(0, i - 24), i + 64) : text.slice(0, 88);
-        return (
-          '<button type="button" class="searchhit" data-search-idx="' +
-          idx +
-          '"><span class="cat">' +
-          escHtml(catLabelOf(entry)) +
-          '</span> ' +
-          escHtml(entry.title) +
-          (entry.date
-            ? '<span class="searchdate"> ' + escHtml(entry.date) + '</span>'
-            : '') +
-          '<span class="snip' +
-          (!showSpoilers ? ' spoil' : '') +
-          '">…' +
-          escHtml(snip) +
-          '…</span></button>'
-        );
-      })
-      .join('');
-  }
-  results.innerHTML = html;
-}
-
-const searchInput = document.getElementById('search') as HTMLInputElement | null;
-/* Focus only shows the hot keywords; the sharded index (several
-   MB) downloads once the reader actually types or picks one. */
-searchInput?.addEventListener('focus', () => {
-  resultsOpen = true;
-  renderSearch();
+searchInputEl?.addEventListener('focus', () => {
+  void loadSearch()
+    .then((m) => m.activateSearch())
+    .catch(() => {
+      searchPromise = null;
+    });
 });
-searchInput?.addEventListener('input', () => {
-  query = searchInput.value;
-  searchCat = 'all';
-  resultsOpen = true;
-  if (query.trim()) ensureSearchIndex();
-  renderSearch();
+searchInputEl?.addEventListener('input', () => {
+  void loadSearch()
+    .then((m) => m.syncSearchInput())
+    .catch(() => {
+      searchPromise = null;
+    });
 });
-searchInput?.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    resultsOpen = false;
-    renderSearch();
-    searchInput.blur();
-  }
-});
-document.addEventListener('click', (e) => {
-  const target = e.target as Element;
-  if (!target.closest('.toolbar')) {
-    if (resultsOpen) {
-      resultsOpen = false;
-      renderSearch();
-    }
-    return;
-  }
-  const hot = target.closest?.('button[data-hot-query]');
-  if (hot) {
-    query = hot.getAttribute('data-hot-query') ?? '';
-    if (searchInput) searchInput.value = query;
-    searchType = 'all';
-    searchCat = 'all';
-    resultsOpen = true;
-    ensureSearchIndex();
-    renderSearch();
-    searchInput?.focus();
-    return;
-  }
-  const typeBtn = target.closest?.('button[data-search-type]');
-  if (typeBtn) {
-    searchType = typeBtn.getAttribute('data-search-type') as typeof searchType;
-    searchCat = 'all';
-    renderSearch();
-    return;
-  }
-  const catBtn = target.closest?.('button[data-search-cat]');
-  if (catBtn) {
-    searchCat = catBtn.getAttribute('data-search-cat') ?? 'all';
-    renderSearch();
-    return;
-  }
-  const hit = target.closest?.('button.searchhit[data-search-idx]');
-  if (hit && searchIndex) {
-    const entry = searchIndex[Number(hit.getAttribute('data-search-idx'))];
-    if (!entry) return;
-    resultsOpen = false;
-    renderSearch();
-    if (
-      (entry.type === 'news' || entry.view === 'news') &&
-      entry.path
-    ) {
-      saveScrollPos(shellView, window.scrollY);
-      location.assign(localizedPath(entry.path, lang));
-    } else {
-      requestJump({
-        view: entry.view,
-        sub: entry.sub,
-        searchIdx: entry.idx,
-        openDetails: entry.details,
-      });
-    }
-  }
-});
-
 /* ---------------- per-page runtime + entry semantics ---------------- */
 
 initPageRuntime(view, { newsPage });
