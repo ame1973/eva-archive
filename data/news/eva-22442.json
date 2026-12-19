@@ -1,83 +1,360 @@
 {
- "id": "eva-22442",
- "publishedAt": "2024-09-13",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/22442",
-   "label": "EVA INFO JP",
-   "publishedAt": "2024-09-13"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "「EVANGELION 大博覽會」東京凱旋開幕，名台詞咖啡登場，至 10 月 22 日 Evangelion Crossing Expo Tokyo Return Opens with Famous-Lines Café, Until 22 October エヴァ博東京凱旋開幕、名セリフカフェ登場、10月22日まで|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/22442",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2024 年 9 月 13 日",
-   "2024 年 9 月 13 日",
-   "2024 年 9 月 13 日",
-   "13 Sep 2024",
-   "2024年9月13日",
-   "2024년 9월 13일",
-   "13 sep 2024",
-   "13 sept. 2024"
+  "id": "eva-22442",
+  "publishedAt": "2024-09-13",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2024-09-13",
+    "end": "2024-10-22"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/22442",
+      "label": "EVA INFO JP",
+      "publishedAt": "2024-09-13"
+    }
   ],
-  "t": [
-   "「EVANGELION 大博覽會」東京凱旋開幕，名台詞咖啡登場，至 10 月 22 日",
-   "「EVANGELION 大博覽會」東京凱旋開幕，名台詞咖啡登場，至 10 月 22 日",
-   "“EVANGELION 大博览会”东京凯旋开幕，名台词咖啡登场，至 10 月 22 日",
-   "Evangelion Crossing Expo Tokyo Return Opens with Famous-Lines Café, Until 22 October",
-   "エヴァ博東京凱旋開幕、名セリフカフェ登場、10月22日まで",
-   "에바 박람회 도쿄 개선 개막, 명대사 카페 등장, 10월 22일까지",
-   "Evangelion Crossing Expo regresa a Tokio con café de frases célebres, hasta el 22 de octubre",
-   "Evangelion Crossing Expo revient à Tokyo avec un café de répliques célèbres, jusqu'au 22 octobre"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "「EVANGELION CROSSING EXPO」東京凱旋於 2024 年 9 月 13 日在六本木博物館開幕，展至 10 月 22 日，並設以名台詞為主題的咖啡。",
-   "「EVANGELION CROSSING EXPO」東京凱旋喺 2024 年 9 月 13 日喺六本木博物館開幕，展至 10 月 22 日，並設以名台詞為主題嘅咖啡。",
-   "“EVANGELION CROSSING EXPO”东京凯旋于 2024 年 9 月 13 日在六本木博物馆开幕，展至 10 月 22 日，并设以名台词为主题的咖啡。",
-   "Evangelion Crossing Expo's Tokyo return opened at Roppongi Museum on 13 September 2024, running to 22 October, with a café themed on famous lines.",
-   "「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」東京凱旋が2024年9月13日に六本木ミュージアムで開幕し、10月22日まで開催され、名セリフカフェも登場した。",
-   "「EVANGELION CROSSING EXPO」 도쿄 개선이 2024년 9월 13일 롯폰기 뮤지엄에서 개막해 10월 22일까지 열렸고 명대사 카페도 등장했다.",
-   "El regreso a Tokio de Evangelion Crossing Expo abrió en el Museo Roppongi el 13 de septiembre de 2024, hasta el 22 de octubre, con un café temático de frases célebres.",
-   "Le retour à Tokyo d'Evangelion Crossing Expo a ouvert au musée de Roppongi le 13 septembre 2024, jusqu'au 22 octobre, avec un café sur le thème des répliques célèbres."
+  "search": "EVANGELION CROSSING EXPO エヴァンゲリオン大博覧会 東京凱旋 六本木ミュージアム 六本木博物館 名セリフカフェ 名台詞咖啡 アマンド リングクッキー 六本木ロゴ Spotify XR CHANNEL カシウスの槍 |cat.news",
+  "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a8edb66a2eae3894483cf1e920750e51.webp",
+  "link": "https://www.eva-info.jp/22442",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2024 年 9 月 13 日",
+      "2024 年 9 月 13 日",
+      "2024 年 9 月 13 日",
+      "13 Sep 2024",
+      "2024年9月13日",
+      "2024년 9월 13일",
+      "13 sep 2024",
+      "13 sept. 2024"
+    ],
+    "t": [
+      "「EVANGELION 大博覽會」東京凱旋開幕，名台詞咖啡登場，至 2024 年 10 月 22 日",
+      "「EVANGELION 大博覽會」東京凱旋開幕，名台詞咖啡登場，至 2024 年 10 月 22 日",
+      "“EVANGELION 大博览会”东京凯旋开幕，名台词咖啡登场，至 2024 年 10 月 22 日",
+      "Evangelion Crossing Expo Tokyo Return Opens with Famous-Lines Café, Until 22 October 2024",
+      "エヴァ博東京凱旋開幕、名セリフカフェ登場、2024年10月22日まで",
+      "에반게리온 대박람회 도쿄 개선 개막, 명대사 카페 등장, 2024년 10월 22일까지",
+      "Evangelion Crossing Expo regresa a Tokio con café de frases célebres, hasta el 22 de octubre de 2024",
+      "Retour à Tokyo d'Evangelion Crossing Expo avec café des répliques célèbres, jusqu'au 22 octobre 2024"
+    ],
+    "short": [
+      "東京凱旋 2024 年 9 月 13 日至 10 月 22 日在六本木博物館舉行，展品逾 4,000 件，設名台詞咖啡、六本木限定商品、AR 初號機及 Spotify 合作。",
+      "東京凱旋 2024 年 9 月 13 日至 10 月 22 日在六本木博物館舉行，展品逾 4,000 件，設名台詞咖啡、六本木限定商品、AR 初號機及 Spotify 合作。",
+      "东京凯旋 2024 年 9 月 13 日至 10 月 22 日在六本木博物馆举行，展品逾 4,000 件，设名台词咖啡、六本木限定商品、AR 初号机及 Spotify 合作。",
+      "The Tokyo return ran 13 September–22 October 2024 at Roppongi Museum with over 4,000 exhibits, a famous-lines café, Roppongi-only goods, AR Unit-01 and a Spotify tie-in.",
+      "東京凱旋は2024年9月13日〜10月22日に六本木ミュージアムで開催、展示4,000点超、名セリフカフェ、六本木限定商品、AR初号機、Spotifyコラボ。",
+      "도쿄 개선은 2024년 9월 13일~10월 22일 롯폰기 뮤지엄에서 열렸고 전시품 4,000점 이상, 명대사 카페, 롯폰기 한정 상품, AR 초호기, Spotify 협업이 있었다.",
+      "El regreso a Tokio fue del 13 de septiembre al 22 de octubre de 2024 en Roppongi Museum, con más de 4.000 piezas, café de frases, productos exclusivos, EVA-01 en RA y Spotify.",
+      "Le retour à Tokyo a eu lieu du 13 septembre au 22 octobre 2024 au Roppongi Museum : plus de 4 000 pièces, café des répliques, produits exclusifs, EVA-01 en RA et Spotify."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」東京凱旋 2024 年 9 月 13 日（星期五）至 10 月 22 日（星期二）在東京六本木博物館（六本木ミュージアム）舉行，期間無休，10:00–18:00、最後入場 17:30。巡迴兩年後重返東京，展品逾 4,000 件，涵蓋模型、服飾、傳統工藝、遊戲、活動、賽車運動、雜貨、地區限定企劃及與其他角色／品牌的聯乘。</p><h4>詳情</h4><p>東京新增 4 件大型展品：以 2013 年 8 月松屋銀座「エヴァンゲリオン展」新繪插圖為原型的「アヤナミレイ（仮称）」等身大模型（博覽會初展）、槍高 3.5 米、重 100 公斤的特大朗基努斯之槍、曾在各地展出的巨大初號機，以及重現刺入使徒核心場面的高振動粒子刀（プログレッシブナイフ）。</p><h4>詳情</h4><p>會場內首設「名台詞咖啡」（エヴァ博“名セリフ”カフェ），只限參觀展覽後入店、不能只去咖啡；會場外有咖啡餐車。菜單（圖示，含稅）：「逃げちゃダメだ、逃げちゃダメだ、逃げちゃダメだ。」真嗣決意的初號機芭菲 1,600 日圓（鮮忌廉加莓醬、抹茶雪糕、藍莓忌廉、粟米片、莓醬、真嗣與插入栓最中餅）；「いいね！いいよ、君との音」二人的連彈蛋包飯 1,750 日圓（黑色鋼琴造型、西蘭花醃菜）；「あんた、バカぁ？」明日香火焰辣芝士熱狗 1,650 日圓（配薯條，碟上明日香貼紙可食用）；「今度こそ君だけは、幸せにしてみせるよ」班戟 1,700 日圓（月面造型、糖珠星空）；飲品各 880 日圓：「笑えばいいと思うよ」真嗣清爽藍檸檬特飲、「泣いているのは私？」麗的眼淚 Calpis 特飲、「仰せのとおりに…お姫さま！」真理臨機應變士多啤梨牛奶特飲；餐車限定西班牙油條各 650 日圓：「そっか…私、笑えるんだ。」明日香甘酸大人階梯（紅桑子味）、「変わらないな、君は。」薰的不變心意（朱古力味）。每點 1 杯聯乘飲品隨機贈名台詞咖啡特製杯墊 1 張。</p><h4>詳情</h4><p>六本木限定商品只在會場販售、無郵購：アマンド六本木店（1964 年開業、2024 年 60 週年）×博覽會「六本木アマンド リングクッキー」1,512 日圓（含稅），粉紅包裝配綾波麗設計，藍色波子汽水味朱古力加紅色乾紅桑子粉；「六本木ロゴ」（六本木商店街振興組合標誌）聯乘 5 款：ROPPONGI 亞加力立牌（隨機 5 款）1,320 日圓、ROPPONGI 金屬透明文件夾 550 日圓、ROPPONGI 亞加力匙扣初號機 1,100 日圓、ROPPONGI 馬克杯 1,980 日圓、ROPPONGI 燙金貼紙 660 日圓（均含稅）。EVANGELION STORE 亦在會場出張出店，售最新及復刻商品與博覽會限定新品；物販消費滿 5,000 日圓贈原創購物袋，限 3,000 個。</p><h4>詳情</h4><p>期間限定 AR：9 月 13 日至 10 月 22 日，用智能手機（圖示 XR CHANNEL 應用程式）觀看全長逾 25 米、手持卡西烏斯之槍的巨大初號機站在博物館屋頂，可合照及立體觀賞長槍。Spotify 期間限定公開官方「エヴァンゲリオン」播放清單的博覽會封面版；入場者每人獲博覽會×Spotify 聯乘貼紙 1 張，派完即止。</p><h4>相關資訊</h4><p>門票：當日券在會場接待處售；預售券在 eplus（イープラス）售至各日前一天 23:39。票價（含稅，括號為預售）：一般／大學生 2,200 日圓（2,000 日圓）、中高生 1,600 日圓（1,400 日圓）、4 歲至中學生 1,000 日圓（800 日圓）；3 歲或以下免費；出示殘疾人士手冊本人半價、同行照顧者 1 人免費；入場時可能查學生證或年齡證明；購票後不退款、不換票種。限定亞加力匙扣附預售券 3,200 日圓（含稅），設計結合 Mark.06 與六本木「6」標誌，eplus 先到先得、售完即止，匙扣只在會場交付、不在商店販售、不適用折扣；9 月 13 日（星期五）至 16 日（星期一、公眾假期）為指定日期時間券，9 月 17 至 22 日為期間有效券。展覽可能因故中止、更改時間或會期。官方網站 eva-x-expo.exhibit.jp 於 2026 年 12 月 20 日查閱時只顯示博覽會已結束。</p>",
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」東京凱旋 2024 年 9 月 13 日（星期五）至 10 月 22 日（星期二）在東京六本木博物館（六本木ミュージアム）舉行，期間無休，10:00–18:00、最後入場 17:30。巡迴兩年後重返東京，展品逾 4,000 件，涵蓋模型、服飾、傳統工藝、遊戲、活動、賽車運動、雜貨、地區限定企劃及與其他角色／品牌的聯乘。</p><h4>詳情</h4><p>東京新增 4 件大型展品：以 2013 年 8 月松屋銀座「エヴァンゲリオン展」新繪插圖為原型的「アヤナミレイ（仮称）」等身大模型（博覽會初展）、槍高 3.5 米、重 100 公斤的特大朗基努斯之槍、曾在各地展出的巨大初號機，以及重現刺入使徒核心場面的高振動粒子刀（プログレッシブナイフ）。</p><h4>詳情</h4><p>會場內首設「名台詞咖啡」（エヴァ博“名セリフ”カフェ），只限參觀展覽後入店、不能只去咖啡；會場外有咖啡餐車。菜單（圖示，含稅）：「逃げちゃダメだ、逃げちゃダメだ、逃げちゃダメだ。」真嗣決意的初號機芭菲 1,600 日圓（鮮忌廉加莓醬、抹茶雪糕、藍莓忌廉、粟米片、莓醬、真嗣與插入栓最中餅）；「いいね！いいよ、君との音」二人的連彈蛋包飯 1,750 日圓（黑色鋼琴造型、西蘭花醃菜）；「あんた、バカぁ？」明日香火焰辣芝士熱狗 1,650 日圓（配薯條，碟上明日香貼紙可食用）；「今度こそ君だけは、幸せにしてみせるよ」班戟 1,700 日圓（月面造型、糖珠星空）；飲品各 880 日圓：「笑えばいいと思うよ」真嗣清爽藍檸檬特飲、「泣いているのは私？」麗的眼淚 Calpis 特飲、「仰せのとおりに…お姫さま！」真理臨機應變士多啤梨牛奶特飲；餐車限定西班牙油條各 650 日圓：「そっか…私、笑えるんだ。」明日香甘酸大人階梯（紅桑子味）、「変わらないな、君は。」薰的不變心意（朱古力味）。每點 1 杯聯乘飲品隨機贈名台詞咖啡特製杯墊 1 張。</p><h4>詳情</h4><p>六本木限定商品只在會場販售、無郵購：アマンド六本木店（1964 年開業、2024 年 60 週年）×博覽會「六本木アマンド リングクッキー」1,512 日圓（含稅），粉紅包裝配綾波麗設計，藍色波子汽水味朱古力加紅色乾紅桑子粉；「六本木ロゴ」（六本木商店街振興組合標誌）聯乘 5 款：ROPPONGI 亞加力立牌（隨機 5 款）1,320 日圓、ROPPONGI 金屬透明文件夾 550 日圓、ROPPONGI 亞加力匙扣初號機 1,100 日圓、ROPPONGI 馬克杯 1,980 日圓、ROPPONGI 燙金貼紙 660 日圓（均含稅）。EVANGELION STORE 亦在會場出張出店，售最新及復刻商品與博覽會限定新品；物販消費滿 5,000 日圓贈原創購物袋，限 3,000 個。</p><h4>詳情</h4><p>期間限定 AR：9 月 13 日至 10 月 22 日，用智能手機（圖示 XR CHANNEL 應用程式）觀看全長逾 25 米、手持卡西烏斯之槍的巨大初號機站在博物館屋頂，可合照及立體觀賞長槍。Spotify 期間限定公開官方「エヴァンゲリオン」播放清單的博覽會封面版；入場者每人獲博覽會×Spotify 聯乘貼紙 1 張，派完即止。</p><h4>相關資訊</h4><p>門票：當日券在會場接待處售；預售券在 eplus（イープラス）售至各日前一天 23:39。票價（含稅，括號為預售）：一般／大學生 2,200 日圓（2,000 日圓）、中高生 1,600 日圓（1,400 日圓）、4 歲至中學生 1,000 日圓（800 日圓）；3 歲或以下免費；出示殘疾人士手冊本人半價、同行照顧者 1 人免費；入場時可能查學生證或年齡證明；購票後不退款、不換票種。限定亞加力匙扣附預售券 3,200 日圓（含稅），設計結合 Mark.06 與六本木「6」標誌，eplus 先到先得、售完即止，匙扣只在會場交付、不在商店販售、不適用折扣；9 月 13 日（星期五）至 16 日（星期一、公眾假期）為指定日期時間券，9 月 17 至 22 日為期間有效券。展覽可能因故中止、更改時間或會期。官方網站 eva-x-expo.exhibit.jp 於 2026 年 12 月 20 日查閱時只顯示博覽會已結束。</p>",
+      "<h4>概要</h4><p>“EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―”东京凯旋 2024 年 9 月 13 日（星期五）至 10 月 22 日（星期二）在东京六本木博物馆（六本木ミュージアム）举行，期间无休，10:00–18:00、最后入场 17:30。巡回两年后重返东京，展品逾 4,000 件，涵盖模型、服饰、传统工艺、游戏、活动、赛车运动、杂货、地区限定企划及与其他角色／品牌的联乘。</p><h4>详情</h4><p>东京新增 4 件大型展品：以 2013 年 8 月松屋银座“エヴァンゲリオン展”新绘插图为原型的“アヤナミレイ（仮称）”等身大模型（博览会初展）、枪高 3.5 米、重 100 公斤的特大朗基努斯之枪、曾在各地展出的巨大初号机，以及重现刺入使徒核心场面的高振动粒子刀（プログレッシブナイフ）。</p><h4>详情</h4><p>会场内首设“名台词咖啡”（エヴァ博“名セリフ”カフェ），只限参观展览后入店、不能只去咖啡；会场外有咖啡餐车。菜单（图示，含税）：“逃げちゃダメだ、逃げちゃダメだ、逃げちゃダメだ。”真嗣决意的初号机芭菲 1,600 日元（鲜忌廉加莓酱、抹茶雪糕、蓝莓忌廉、粟米片、莓酱、真嗣与插入栓最中饼）；“いいね！いいよ、君との音”二人的连弹蛋包饭 1,750 日元（黑色钢琴造型、西兰花腌菜）；“あんた、バカぁ？”明日香火焰辣芝士热狗 1,650 日元（配薯条，碟上明日香贴纸可食用）；“今度こそ君だけは、幸せにしてみせるよ”班戟 1,700 日元（月面造型、糖珠星空）；饮品各 880 日元：“笑えばいいと思うよ”真嗣清爽蓝柠檬特饮、“泣いているのは私？”丽的眼泪 Calpis 特饮、“仰せのとおりに…お姫さま！”真理临机应变士多啤梨牛奶特饮；餐车限定西班牙油条各 650 日元：“そっか…私、笑えるんだ。”明日香甘酸大人阶梯（红桑子味）、“変わらないな、君は。”薰的不变心意（朱古力味）。每点 1 杯联乘饮品随机赠名台词咖啡特制杯垫 1 张。</p><h4>详情</h4><p>六本木限定商品只在会场贩售、无邮购：アマンド六本木店（1964 年开业、2024 年 60 周年）×博览会“六本木アマンド リングクッキー”1,512 日元（含税），粉红包装配绫波丽设计，蓝色波子汽水味朱古力加红色乾红桑子粉；“六本木ロゴ”（六本木商店街振兴组合标志）联乘 5 款：ROPPONGI 亚加力立牌（随机 5 款）1,320 日元、ROPPONGI 金属透明文件夹 550 日元、ROPPONGI 亚加力匙扣初号机 1,100 日元、ROPPONGI 马克杯 1,980 日元、ROPPONGI 烫金贴纸 660 日元（均含税）。EVANGELION STORE 亦在会场出张出店，售最新及复刻商品与博览会限定新品；物贩消费满 5,000 日元赠原创购物袋，限 3,000 个。</p><h4>详情</h4><p>期间限定 AR：9 月 13 日至 10 月 22 日，用智能手机（图示 XR CHANNEL 应用程式）观看全长逾 25 米、手持卡西乌斯之枪的巨大初号机站在博物馆屋顶，可合照及立体观赏长枪。Spotify 期间限定公开官方“エヴァンゲリオン”播放清单的博览会封面版；入场者每人获博览会×Spotify 联乘贴纸 1 张，派完即止。</p><h4>相关信息</h4><p>门票：当日券在会场接待处售；预售券在 eplus（イープラス）售至各日前一天 23:39。票价（含税，括号为预售）：一般／大学生 2,200 日元（2,000 日元）、中高生 1,600 日元（1,400 日元）、4 岁至中学生 1,000 日元（800 日元）；3 岁或以下免费；出示残疾人士手册本人半价、同行照顾者 1 人免费；入场时可能查学生证或年龄证明；购票后不退款、不换票种。限定亚加力匙扣附预售券 3,200 日元（含税），设计结合 Mark.06 与六本木“6”标志，eplus 先到先得、售完即止，匙扣只在会场交付、不在商店贩售、不适用折扣；9 月 13 日（星期五）至 16 日（星期一、公众假期）为指定日期时间券，9 月 17 至 22 日为期间有效券。展览可能因故中止、更改时间或会期。官方网站 eva-x-expo.exhibit.jp 于 2026 年 12 月 20 日查阅时只显示博览会已结束。</p>",
+      "<h4>Overview</h4><p>EVANGELION CROSSING EXPO ―Evangelion Daibakurankai― returned to Tokyo at Roppongi Museum from Friday 13 September to Tuesday 22 October 2024, open daily 10:00–18:00 with last entry 17:30. Back in Tokyo after two years on tour, it showed over 4,000 items spanning figures, apparel, traditional crafts, games, events, motorsport, goods, regional projects and collaborations with other characters and brands.</p><h4>Details</h4><p>Four large exhibits were new in Tokyo: a life-size Ayanami Rei (tentative name) figure based on art drawn for the August 2013 Matsuya Ginza Evangelion exhibition (first shown at this expo), an extra-large Spear of Longinus 3.5 m tall and 100 kg, the giant Unit-01 previously shown in other cities, and a Progressive Knife recreating the scene of piercing an Angel's core.</p><h4>Details</h4><p>The first Famous-Lines Café at the expo opened inside the venue, entry only after viewing the exhibition, never café-only; a café kitchen car stood outside. Menu from images, tax included: 'I mustn't run away' Shinji's resolve Unit-01 parfait ¥1,600 (whipped cream and berry sauce, matcha ice cream, blueberry cream, cornflakes, berry sauce, Shinji and entry-plug monaka); 'That's good! That's good, the sound with you' duet omurice ¥1,750 (black grand-piano shape, marinated broccoli); 'Are you stupid?' Asuka's flaming chili-cheese hot dog ¥1,650 (with fries; the Asuka sticker on the plate was edible); 'This time I'll make you happy' pancake ¥1,700 (moon surface, sugar-bead starry sky); drinks ¥880 each: Shinji's refreshing blue lemonade float, Rei's tears Calpis float, and Mari's quick-witted strawberry-milk float; kitchen-car-only churros ¥650 each: Asuka's sweet-sour adult steps (raspberry) and Kaworu's unchanging feelings (chocolate). Each collaboration drink came with one random special café coaster.</p><h4>Details</h4><p>Roppongi-only goods were sold only at the venue with no mail order: Amand Roppongi (opened 1964, 60th anniversary in 2024) ring cookies ¥1,512 tax included, pink Rei packaging, blue ramune-flavour chocolate with red dried-raspberry powder; five Roppongi Logo (Roppongi shopping-street association mark) items: ROPPONGI acrylic stands (five random designs) ¥1,320, metallic clear file ¥550, Unit-01 acrylic keyholder ¥1,100, mug ¥1,980 and foil sticker ¥660, all tax included. EVANGELION STORE also opened a branch shop at the venue with new, reissued and expo-limited items; purchases of ¥5,000 or more in the shop received an original shopper bag, limited to 3,000.</p><h4>Details</h4><p>Limited AR ran 13 September–22 October: via smartphone (XR CHANNEL app in the image), a giant Unit-01 over 25 m long holding the Spear of Cassius stood over the museum roof for photos and 3D viewing of the spear. Spotify published its official Evangelion playlist with an expo cover for a limited time; each visitor received one expo × Spotify sticker while stocks lasted.</p><h4>Related</h4><p>Tickets: same-day tickets at the venue desk; advance tickets on eplus until 23:39 the day before. Prices tax included (advance in brackets): general/university ¥2,200 (¥2,000), junior/senior high school ¥1,600 (¥1,400), age 4 to junior high ¥1,000 (¥800); age 3 and under free; disability handbook holders half price with one carer free; student ID or age proof could be checked; no refunds or ticket-type changes. Advance ticket with limited acrylic keyholder ¥3,200 tax included, combining Mark.06 with the Roppongi '6' logo, first-come on eplus while stocks lasted, keyholder handed over only at the venue, not sold in the shop, no discount; 13 September (Fri) to 16 September (Mon, holiday) were date/time-designated, 17–22 September period-valid. The exhibition could be cancelled or hours/period changed. The official site eva-x-expo.exhibit.jp showed only that the expo had ended when checked on 20 December 2026.</p>",
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」東京凱旋は2024年9月13日（金）〜10月22日（火）、東京・六本木ミュージアムで会期中無休、10:00〜18:00（最終入場17:30）開催。全国巡回を経て2年ぶりの東京開催で、展示総数4,000点超、フィギュア、アパレル、伝統工芸品、ゲーム、イベント、モータースポーツ、雑貨、地域限定企画、他キャラクターやブランドとのコラボまで集結した。</p><h4>詳細</h4><p>東京で新規追加された大型展示物4点：2013年8月の松屋銀座「エヴァンゲリオン展」描き下ろしイラストを基にした「アヤナミレイ（仮称）」等身大フィギュア（エヴァ博初展示）、槍高3.5m・重さ100kgの特大ロンギヌスの槍、各地で展示された巨大初号機、使徒のコアに突き刺さるシーンを再現したプログレッシブナイフ。</p><h4>詳細</h4><p>会場内にエヴァ博初の「名セリフカフェ」がオープン。展示観覧後の入店のみでカフェのみの入店は不可、会場外にはカフェキッチンカーも出店。メニュー（画像より、税込）：「逃げちゃダメだ、逃げちゃダメだ、逃げちゃダメだ。」シンジの決意の初号機パフェ1,600円（ホイップクリーム＋ベリーソース、抹茶アイス、ブルーベリークリーム、コーンフレーク、ベリーソース、シンジとエントリープラグのもなか）、「いいね！いいよ、君との音」二人の連弾オムライス1,750円（真っ黒なグランドピアノ型、ブロッコリーのマリネ）、「あんた、バカぁ？」アスカの炎のチリチーズホットドッグ1,650円（フライドポテト付き、プレートのアスカステッカーは食用可）、「今度こそ君だけは、幸せにしてみせるよ」パンケーキ1,700円（月面、アラザンの星空）、ドリンク各880円：「笑えばいいと思うよ」シンジの爽やかブルーレモネードフロート、「泣いているのは私？」レイの涙のカルピスフロート、「仰せのとおりに…お姫さま！」マリの臨機応変イチゴミルクフロート、キッチンカー限定チュロス各650円：「そっか…私、笑えるんだ。」アスカの甘酸っぱい大人の階段（ラズベリー）、「変わらないな、君は。」カヲルの不変の想い（チョコレート）。コラボドリンク1つ注文で名セリフカフェ特製コースターをランダムで1枚プレゼント。</p><h4>詳細</h4><p>六本木会場限定商品は会場のみ販売で通信販売なし：アマンド六本木店（1964年オープン、2024年60周年）×エヴァ博「六本木アマンド リングクッキー」1,512円（税込、ピンク包装に綾波レイ、青いラムネフレーバーチョコレートに赤いドライラズベリーパウダー）、「六本木ロゴ」（六本木商店街振興組合のロゴマーク）コラボ5商品：ROPPONGIアクリルスタンド（ランダム5種）1,320円、ROPPONGIメタリッククリアファイル550円、ROPPONGIアクリルキーホルダー初号機1,100円、ROPPONGIマグカップ1,980円、ROPPONGI箔押しステッカー660円（いずれも税込）。EVANGELION STOREも出張出店し、最新・復刻・エヴァ博限定商品を販売、物販で5,000円以上購入者にオリジナルショッパーを3,000枚限定でプレゼント。</p><h4>詳細</h4><p>期間限定ARは9月13日〜10月22日、スマートフォン（画像ではXR CHANNELアプリ）で全長25メートル超、カシウスの槍を手にした巨大初号機がミュージアムの屋根に立つ姿を撮影・立体鑑賞できた。Spotifyでは公式「エヴァンゲリオン」プレイリストがエヴァ博仕様カバーで期間限定公開され、入場者1名につきエヴァ博×Spotifyコラボステッカー1枚を配布（なくなり次第終了）。</p><h4>関連情報</h4><p>チケット：当日券は会場受付、前売りはイープラスで各日前日23:39まで。料金（税込、カッコは前売）：一般・大学生2,200円（2,000円）、中高校生1,600円（1,400円）、4歳〜中学生1,000円（800円）、3歳まで無料、障がい者手帳提示で本人半額・付き添い介護者1名無料、学生証や年齢確認の場合あり、購入後の払い戻し・券種変更不可。限定アクリルキーホルダー付き前売り3,200円（税込、Mark.06と六本木の「6」ロゴのデザイン、イープラス先着限定、キーホルダーは会場渡しのみ・ショップ販売なし・割引適用なし）、9月13日（金）〜16日（月・祝）は日時指定、9月17〜22日は期間中有効券。諸事情で中止や営業時間・会期変更の場合あり。公式サイトeva-x-expo.exhibit.jpは2026年12月20日確認時、終了表示のみだった。</p>",
+      "<h4>개요</h4><p>「EVANGELION CROSSING EXPO ―에반게리온 대박람회―」 도쿄 개선은 2024년 9월 13일(금)~10월 22일(화) 도쿄 롯폰기 뮤지엄에서 휴관 없이 10:00~18:00, 최종 입장 17:30으로 열렸다. 전국 순회 후 2년 만의 도쿄 개최로 전시품 4,000점 이상, 피규어, 의류, 전통 공예품, 게임, 이벤트, 모터스포츠, 잡화, 지역 한정 기획, 다른 캐릭터·브랜드 협업까지 모였다.</p><h4>상세</h4><p>도쿄에서 새로 추가된 대형 전시물 4점: 2013년 8월 마쓰야 긴자 「에반게리온전」 신규 일러스트를 바탕으로 한 「아야나미 레이(가칭)」 등신대 피규어(박람회 첫 전시), 높이 3.5m·무게 100kg의 특대 롱기누스의 창,곳곳에서 전시된 거대 초호기, 사도의 코어에 꽂히는 장면을 재현한 프로그레시브 나이프.</p><h4>상세</h4><p>회장 안에 박람회 최초의 「명대사 카페」가 열렸고 전시 관람 후에만 입장할 수 있으며 카페만 이용은 불가했고, 회장 밖에는 카페 키친카도 있었다. 메뉴(이미지 기준, 세금 포함): 「도망치면 안 돼」 신지의 결의 초호기 파르페 1,600엔(휘핑크림과 베리 소스, 말차 아이스크림, 블루베리 크림, 콘플레이크, 베리 소스, 신지와 엔트리 플러그 모나카), 「좋아! 좋아, 너와의 소리」 두 사람의 연탄 오므라이스 1,750엔(검은 그랜드피아노 모양, 브로콜리 마리네), 「너 바보야?」 아스카의 불꽃 칠리치즈 핫도그 1,650엔(감자튀김 포함, 접시의 아스카 스티커는 식용 가능), 「이번에야말로 너만은 행복하게 해줄게」 팬케이크 1,700엔(달 표면, 설탕 구슬 별하늘), 음료 각 880엔: 신지의 상쾌한 블루 레모네이드 플로트, 레이의 눈물 칼피스 플로트, 마리의 임기응변 딸기우유 플로트, 키친카 한정 추로스 각 650엔: 아스카의 새콤달콤한 어른의 계단(라즈베리), 카오루의 변함없는 마음(초콜릿). 협업 음료 1개 주문 시 명대사 카페 특제 코스터 1장을 무작위로 증정했다.</p><h4>상세</h4><p>롯폰기 회장 한정 상품은 회장에서만 판매하고 통신판매는 없었다: 아망드 롯폰기점(1964년 개업, 2024년 60주년) 링 쿠키 1,512엔(세금 포함, 분홍 포장에 아야나미 레이, 파란 라무네 맛 초콜릿에 붉은 건조 라즈베리 가루), 「롯폰기 로고」(롯폰기 상점가 진흥조합 로고) 협업 5종: ROPPONGI 아크릴 스탠드(무작위 5종) 1,320엔, 메탈릭 클리어 파일 550엔, 초호기 아크릴 키홀더 1,100엔, 머그컵 1,980엔, 박압 스티커 660엔(모두 세금 포함). EVANGELION STORE도 출장 출점해 신상품·복각·박람회 한정 상품을 팔았고, 물품 5,000엔 이상 구매 시 오리지널 쇼퍼백을 3,000개 한정으로 증정했다.</p><h4>상세</h4><p>기간 한정 AR은 9월 13일~10월 22일, 스마트폰(이미지에서는 XR CHANNEL 앱)으로 전장 25m 이상, 카시우스의 창을 든 거대 초호기가 뮤지엄 지붕에 선 모습을 촬영하고 입체로 볼 수 있었다. Spotify에서는 공식 에반게리온 플레이리스트가 박람회 커버로 기간 한정 공개됐고, 입장자 1인당 박람회×Spotify 협업 스티커 1장을 나눠줬다(소진 시 종료).</p><h4>관련 정보</h4><p>티켓: 당일권은 회장 접수, 예매는 이플러스에서 각 전날 23:39까지. 요금(세금 포함, 괄호는 예매): 일반·대학생 2,200엔(2,000엔), 중고등학생 1,600엔(1,400엔), 4세~중학생 1,000엔(800엔), 3세 이하 무료, 장애인 수첩 제시 시 본인 반값·동행 간병인 1명 무료, 학생증이나 연령 확인 가능, 구매 후 환불·권종 변경 불가. 한정 아크릴 키홀더 포함 예매권 3,200엔(세금 포함, Mark.06과 롯폰기 「6」 로고 디자인, 이플러스 선착순 한정, 키홀더는 회장 전달만·숍 판매 없음·할인 없음), 9월 13일(금)~16일(월·공휴일)은 일시 지정, 9월 17~22일은 기간 유효권. 사정에 따라 중지나 시간·회기 변경 가능. 공식 사이트 eva-x-expo.exhibit.jp는 2026년 12월 20일 확인 시 종료 표시만 있었다.</p>",
+      "<h4>Resumen</h4><p>EVANGELION CROSSING EXPO regresó a Tokio en el Roppongi Museum del viernes 13 de septiembre al martes 22 de octubre de 2024, sin días de cierre, de 10:00 a 18:00 con última entrada a las 17:30. Tras dos años de gira reunió más de 4.000 piezas: figuras, ropa, artesanía tradicional, juegos, eventos, motor, artículos, proyectos regionales y colaboraciones con otros personajes y marcas.</p><h4>Detalles</h4><p>Cuatro grandes piezas fueron nuevas en Tokio: figura a tamaño real de Ayanami Rei (nombre provisional) basada en la ilustración de la exposición de Matsuya Ginza de agosto de 2013 (primera vez en esta expo), lanza de Longinus gigante de 3,5 m y 100 kg, el EVA-01 gigante mostrado en otras ciudades y un cuchillo progresivo que recrea el impacto en el núcleo de un Ángel.</p><h4>Detalles</h4><p>Dentro se abrió el primer café de frases célebres de la expo, solo tras ver la exposición, nunca solo café; fuera había un camión cafetería. Menú según imágenes, impuestos incluidos: parfait EVA-01 de la determinación de Shinji «No debo huir» 1.600 yenes (nata y salsa de frutos rojos, helado de matcha, crema de arándanos, copos de maíz, salsa de frutos rojos, monaka de Shinji y del entry plug); omurice a dúo «¡Bien! Bien, el sonido contigo» 1.750 yenes (piano de cola negro, brócoli marinado); perrito chili-queso llameante de Asuka «¿Eres idiota?» 1.650 yenes (con patatas; la pegatina de Asuka del plato era comestible); tortita «Esta vez te haré feliz» 1.700 yenes (superficie lunar, cielo estrellado de azúcar); bebidas a 880 yenes: flotante de limonada azul de Shinji, flotante Calpis de lágrimas de Rei y flotante de leche de fresa de Mari; churros solo del camión a 650 yenes: escalera adulta agridulce de Asuka (frambuesa) y sentimientos inmutables de Kaworu (chocolate). Cada bebida de colaboración incluía un posavasos especial aleatorio.</p><h4>Detalles</h4><p>Los productos exclusivos de Roppongi solo se vendían en el recinto, sin venta por correo: galletas anillo de Amand Roppongi (abierta en 1964, 60.º aniversario en 2024) 1.512 yenes con impuestos, envase rosa con Rei, chocolate azul sabor ramune con polvo rojo de frambuesa seca; cinco artículos del logo de Roppongi (marca de la asociación comercial): soportes acrílicos ROPPONGI (cinco diseños aleatorios) 1.320 yenes, carpeta transparente metálica 550, llavero acrílico EVA-01 1.100, taza 1.980 y pegatina dorada 660, impuestos incluidos. EVANGELION STORE abrió tienda temporal con novedades, reediciones y exclusivos; compras desde 5.000 yenes recibían bolsa original, limitada a 3.000.</p><h4>Detalles</h4><p>La RA limitada fue del 13 de septiembre al 22 de octubre: con el móvil (app XR CHANNEL en la imagen), un EVA-01 gigante de más de 25 m con la lanza de Cassius se alzaba sobre el tejado para fotos y vista 3D. Spotify publicó su lista oficial de Evangelion con portada de la expo por tiempo limitado; cada visitante recibió una pegatina expo × Spotify hasta agotar.</p><h4>Relacionado</h4><p>Entradas: el mismo día en recepción; anticipadas en eplus hasta las 23:39 del día anterior. Precios con impuestos (anticipada entre paréntesis): general/universitario 2.200 yenes (2.000), secundaria 1.600 (1.400), de 4 años a secundaria baja 1.000 (800); hasta 3 años gratis; carné de discapacidad mitad de precio y un acompañante gratis; podían pedir carné de estudiante o prueba de edad; sin reembolsos ni cambios. Anticipada con llavero acrílico limitado 3.200 yenes con impuestos, Mark.06 con el logo «6» de Roppongi, por orden en eplus hasta agotar, llavero solo en el recinto, no vendido en tienda, sin descuento; del 13 (vie) al 16 de septiembre (lun, festivo) con fecha/hora, del 17 al 22 válida en el periodo. Podía cancelarse o cambiar horario/periodo. El sitio oficial eva-x-expo.exhibit.jp solo mostraba el fin de la expo el 20 de diciembre de 2026.</p>",
+      "<h4>Aperçu</h4><p>EVANGELION CROSSING EXPO est revenu à Tokyo au Roppongi Museum du vendredi 13 septembre au mardi 22 octobre 2024, sans fermeture, de 10h00 à 18h00, dernière entrée 17h30. Après deux ans de tournée, plus de 4 000 pièces : figurines, vêtements, artisanat traditionnel, jeux, événements, sport automobile, articles, projets régionaux et collaborations avec d'autres personnages et marques.</p><h4>Détails</h4><p>Quatre grandes pièces étaient nouvelles à Tokyo : figurine grandeur nature d'Ayanami Rei (nom provisoire) d'après l'illustration de l'exposition Matsuya Ginza d'août 2013 (première dans cette expo), lance de Longinus géante de 3,5 m et 100 kg, EVA-01 géant montré dans d'autres villes et couteau progressif recréant l'impact dans le noyau d'un Ange.</p><h4>Détails</h4><p>Le premier café des répliques célèbres de l'expo a ouvert à l'intérieur, uniquement après la visite, jamais café seul ; un camion-café était dehors. Menu d'après les images, taxes incluses : parfait EVA-01 de la détermination de Shinji « Je ne dois pas fuir » 1 600 yens (chantilly et sauce aux fruits rouges, glace matcha, crème myrtille, cornflakes, sauce fruits rouges, monaka Shinji et entry plug) ; omurice en duo « Bien ! Bien, le son avec toi » 1 750 yens (piano à queue noir, brocoli mariné) ; hot-dog chili-fromage enflammé d'Asuka « Tu es idiot ? » 1 650 yens (avec frites ; l'autocollant Asuka de l'assiette était comestible) ; pancake « Cette fois je te rendrai heureux » 1 700 yens (surface lunaire, ciel étoilé en sucre) ; boissons 880 yens : flottant limonade bleue de Shinji, flottant Calpis larmes de Rei, flottant lait-fraise de Mari ; churros du camion uniquement 650 yens : escalier adulte aigre-doux d'Asuka (framboise) et sentiments immuables de Kaworu (chocolat). Chaque boisson de collaboration donnait un dessous de verre spécial aléatoire.</p><h4>Détails</h4><p>Les produits exclusifs de Roppongi n'étaient vendus que sur place, sans vente par correspondance : cookies anneau Amand Roppongi (ouverte en 1964, 60e anniversaire en 2024) 1 512 yens taxes incluses, emballage rose Rei, chocolat bleu goût ramune et poudre rouge de framboise séchée ; cinq articles logo Roppongi (marque de l'association des commerçants) : stands acryliques ROPPONGI (cinq modèles aléatoires) 1 320 yens, pochette transparente métallique 550, porte-clés acrylique EVA-01 1 100, mug 1 980, autocollant doré 660, taxes incluses. EVANGELION STORE a ouvert une boutique éphémère avec nouveautés, rééditions et exclusivités ; dès 5 000 yens d'achat, sac original offert, limité à 3 000.</p><h4>Détails</h4><p>La RA limitée a duré du 13 septembre au 22 octobre : via smartphone (application XR CHANNEL sur l'image), un EVA-01 géant de plus de 25 m tenant la lance de Cassius se dressait sur le toit pour photos et vue 3D. Spotify a publié sa playlist officielle Evangelion avec couverture expo pour une durée limitée ; chaque visiteur recevait un autocollant expo × Spotify jusqu'à épuisement.</p><h4>Liens</h4><p>Billets : le jour même à l'accueil ; en avance sur eplus jusqu'à 23h39 la veille. Prix taxes incluses (avance entre parenthèses) : général/universitaire 2 200 yens (2 000), collège/lycée 1 600 (1 400), 4 ans à collège 1 000 (800) ; 3 ans et moins gratuit ; carte d'invalidité moitié prix et un accompagnant gratuit ; carte étudiante ou preuve d'âge possible ; aucun remboursement ni changement. Billet avance avec porte-clés acrylique limité 3 200 yens taxes incluses, Mark.06 et logo « 6 » de Roppongi, premier arrivé sur eplus jusqu'à épuisement, porte-clés remis uniquement sur place, non vendu en boutique, sans réduction ; 13 (ven) au 16 septembre (lun, férié) date/heure désignées, 17 au 22 valable sur la période. Annulation ou changement d'horaires/période possibles. Le site officiel eva-x-expo.exhibit.jp n'affichait que la fin de l'expo le 20 décembre 2026.</p>"
+    ],
+    "d": [
+      "東京凱旋 2024 年 9 月 13 日至 10 月 22 日在六本木博物館舉行，展品逾 4,000 件，設名台詞咖啡、六本木限定商品、AR 初號機及 Spotify 合作。",
+      "東京凱旋 2024 年 9 月 13 日至 10 月 22 日在六本木博物館舉行，展品逾 4,000 件，設名台詞咖啡、六本木限定商品、AR 初號機及 Spotify 合作。",
+      "东京凯旋 2024 年 9 月 13 日至 10 月 22 日在六本木博物馆举行，展品逾 4,000 件，设名台词咖啡、六本木限定商品、AR 初号机及 Spotify 合作。",
+      "The Tokyo return ran 13 September–22 October 2024 at Roppongi Museum with over 4,000 exhibits, a famous-lines café, Roppongi-only goods, AR Unit-01 and a Spotify tie-in.",
+      "東京凱旋は2024年9月13日〜10月22日に六本木ミュージアムで開催、展示4,000点超、名セリフカフェ、六本木限定商品、AR初号機、Spotifyコラボ。",
+      "도쿄 개선은 2024년 9월 13일~10월 22일 롯폰기 뮤지엄에서 열렸고 전시품 4,000점 이상, 명대사 카페, 롯폰기 한정 상품, AR 초호기, Spotify 협업이 있었다.",
+      "El regreso a Tokio fue del 13 de septiembre al 22 de octubre de 2024 en Roppongi Museum, con más de 4.000 piezas, café de frases, productos exclusivos, EVA-01 en RA y Spotify.",
+      "Le retour à Tokyo a eu lieu du 13 septembre au 22 octobre 2024 au Roppongi Museum : plus de 4 000 pièces, café des répliques, produits exclusifs, EVA-01 en RA et Spotify."
+    ],
+    "p1": [
+      "期間：2024-09-13–2024-10-22 10:00–18:00",
+      "期間：2024-09-13–2024-10-22 10:00–18:00",
+      "期间：2024-09-13–2024-10-22 10:00–18:00",
+      "Period: 13 Sep–22 Oct 2024, 10:00–18:00",
+      "期間：2024-09-13〜2024-10-22 10:00〜18:00",
+      "기간: 2024-09-13~2024-10-22 10:00~18:00",
+      "Periodo: 13 sep–22 oct 2024, 10:00–18:00",
+      "Période : 13 sept.–22 oct. 2024, 10h00–18h00"
+    ],
+    "p2": [
+      "地點：六本木博物館；一般票 ¥2,200",
+      "地點：六本木博物館；一般票 ¥2,200",
+      "地点：六本木博物馆；一般票 ¥2,200",
+      "Venue: Roppongi Museum; general ¥2,200",
+      "会場：六本木ミュージアム；一般2,200円",
+      "장소: 롯폰기 뮤지엄; 일반 2,200엔",
+      "Lugar: Roppongi Museum; general 2.200 yenes",
+      "Lieu : Roppongi Museum ; général 2 200 yens"
+    ],
+    "gal1": [
+      "展場內的綾波麗（暫稱）等身大模型",
+      "展場內的綾波麗（暫稱）等身大模型",
+      "展场内的绫波丽（暂称）等身大模型",
+      "Life-size Ayanami Rei (tentative name) figure in the venue",
+      "会場内のアヤナミレイ（仮称）等身大フィギュア",
+      "회장 안의 아야나미 레이(가칭) 등신대 피규어",
+      "Figura a tamaño real de Ayanami Rei (nombre provisional) en la sala",
+      "Figurine grandeur nature d'Ayanami Rei (nom provisoire) dans la salle"
+    ],
+    "gal2": [
+      "巨大初號機展品",
+      "巨大初號機展品",
+      "巨大初号机展品",
+      "Giant Unit-01 exhibit",
+      "巨大初号機の展示物",
+      "거대 초호기 전시물",
+      "Pieza gigante del EVA-01",
+      "Pièce géante EVA-01"
+    ],
+    "gal3": [
+      "特大朗基努斯之槍與投影展區",
+      "特大朗基努斯之槍與投影展區",
+      "特大朗基努斯之枪与投影展区",
+      "Extra-large Spear of Longinus and projection area",
+      "特大ロンギヌスの槍と投影エリア",
+      "특대 롱기누스의 창과 투영 구역",
+      "Lanza de Longinus gigante y zona de proyección",
+      "Lance de Longinus géante et zone de projection"
+    ],
+    "gal4": [
+      "名台詞咖啡：真嗣決意的初號機芭菲 1,600 日圓",
+      "名台詞咖啡：真嗣決意的初號機芭菲 1,600 日圓",
+      "名台词咖啡：真嗣决意的初号机芭菲 1,600 日元",
+      "Famous-lines café: Shinji's resolve Unit-01 parfait, ¥1,600",
+      "名セリフカフェ：シンジの決意の初号機パフェ1,600円",
+      "명대사 카페: 신지의 결의 초호기 파르페 1,600엔",
+      "Café de frases: parfait EVA-01 de Shinji, 1.600 yenes",
+      "Café des répliques : parfait EVA-01 de Shinji, 1 600 yens"
+    ],
+    "gal5": [
+      "名台詞咖啡：二人的連彈蛋包飯 1,750 日圓",
+      "名台詞咖啡：二人的連彈蛋包飯 1,750 日圓",
+      "名台词咖啡：二人的连弹蛋包饭 1,750 日元",
+      "Famous-lines café: duet omurice, ¥1,750",
+      "名セリフカフェ：二人の連弾オムライス1,750円",
+      "명대사 카페: 두 사람의 연탄 오므라이스 1,750엔",
+      "Café de frases: omurice a dúo, 1.750 yenes",
+      "Café des répliques : omurice en duo, 1 750 yens"
+    ],
+    "gal6": [
+      "名台詞咖啡：明日香火焰辣芝士熱狗 1,650 日圓",
+      "名台詞咖啡：明日香火焰辣芝士熱狗 1,650 日圓",
+      "名台词咖啡：明日香火焰辣芝士热狗 1,650 日元",
+      "Famous-lines café: Asuka flaming chili-cheese hot dog, ¥1,650",
+      "名セリフカフェ：アスカの炎のチリチーズホットドッグ1,650円",
+      "명대사 카페: 아스카 불꽃 칠리치즈 핫도그 1,650엔",
+      "Café de frases: perrito chili-queso de Asuka, 1.650 yenes",
+      "Café des répliques : hot-dog chili-fromage d'Asuka, 1 650 yens"
+    ],
+    "gal7": [
+      "名台詞咖啡：月面班戟 1,700 日圓",
+      "名台詞咖啡：月面班戟 1,700 日圓",
+      "名台词咖啡：月面班戟 1,700 日元",
+      "Famous-lines café: moon-surface pancake, ¥1,700",
+      "名セリフカフェ：月面パンケーキ1,700円",
+      "명대사 카페: 달 표면 팬케이크 1,700엔",
+      "Café de frases: tortita superficie lunar, 1.700 yenes",
+      "Café des répliques : pancake surface lunaire, 1 700 yens"
+    ],
+    "gal8": [
+      "名台詞咖啡：真嗣、麗、真理特飲各 880 日圓",
+      "名台詞咖啡：真嗣、麗、真理特飲各 880 日圓",
+      "名台词咖啡：真嗣、丽、真理特饮各 880 日元",
+      "Famous-lines café: Shinji, Rei and Mari floats, ¥880 each",
+      "名セリフカフェ：シンジ・レイ・マリのフロート各880円",
+      "명대사 카페: 신지·레이·마리 플로트 각 880엔",
+      "Café de frases: flotantes de Shinji, Rei y Mari, 880 yenes",
+      "Café des répliques : flottants Shinji, Rei et Mari, 880 yens"
+    ],
+    "gal9": [
+      "餐車限定：明日香與薰西班牙油條各 650 日圓",
+      "餐車限定：明日香與薰西班牙油條各 650 日圓",
+      "餐车限定：明日香与薰西班牙油条各 650 日元",
+      "Kitchen-car only: Asuka and Kaworu churros, ¥650 each",
+      "キッチンカー限定：アスカとカヲルのチュロス各650円",
+      "키친카 한정: 아스카와 카오루 추로스 각 650엔",
+      "Solo camión: churros de Asuka y Kaworu, 650 yenes",
+      "Camion uniquement : churros Asuka et Kaworu, 650 yens"
+    ],
+    "gal10": [
+      "六本木限定商品組合：文件夾、曲奇、馬克杯與立牌",
+      "六本木限定商品組合：文件夾、曲奇、馬克杯與立牌",
+      "六本木限定商品组合：文件夹、曲奇、马克杯与立牌",
+      "Roppongi-only goods set: file, cookies, mug and stands",
+      "六本木限定商品：クリアファイル、クッキー、マグカップ、スタンド",
+      "롯폰기 한정 상품: 파일, 쿠키, 머그컵, 스탠드",
+      "Productos exclusivos de Roppongi: carpeta, galletas, taza y soportes",
+      "Produits exclusifs Roppongi : pochette, cookies, mug et stands"
+    ],
+    "gal11": [
+      "アマンド六本木店聯乘戒指曲奇粉紅包裝",
+      "アマンド六本木店聯乘戒指曲奇粉紅包裝",
+      "アマンド六本木店联乘戒指曲奇粉红包装",
+      "Amand Roppongi collaboration ring cookies in pink packaging",
+      "アマンド六本木店コラボのリングクッキー、ピンク包装",
+      "아망드 롯폰기점 협업 링 쿠키 분홍 포장",
+      "Galletas anillo Amand Roppongi en envase rosa",
+      "Cookies anneau Amand Roppongi en emballage rose"
+    ],
+    "gal12": [
+      "夜間的六本木標誌",
+      "夜間的六本木標誌",
+      "夜间的六本木标志",
+      "Roppongi logo sign at night",
+      "夜の六本木ロゴ",
+      "밤의 롯폰기 로고",
+      "Logo de Roppongi de noche",
+      "Logo Roppongi de nuit"
+    ],
+    "gal13": [
+      "ROPPONGI 聯乘文件夾、馬克杯、立牌與匙扣",
+      "ROPPONGI 聯乘文件夾、馬克杯、立牌與匙扣",
+      "ROPPONGI 联乘文件夹、马克杯、立牌与匙扣",
+      "ROPPONGI collaboration file, mug, stands and keyholders",
+      "ROPPONGIコラボのクリアファイル、マグカップ、スタンド、キーホルダー",
+      "ROPPONGI 협업 파일, 머그컵, 스탠드, 키홀더",
+      "Colaboración ROPPONGI: carpeta, taza, soportes y llaveros",
+      "Collaboration ROPPONGI : pochette, mug, stands et porte-clés"
+    ],
+    "gal14": [
+      "EVANGELION STORE 出張店內部",
+      "EVANGELION STORE 出張店內部",
+      "EVANGELION STORE 出张店内部",
+      "Inside the EVANGELION STORE branch shop",
+      "EVANGELION STORE出張店の店内",
+      "EVANGELION STORE 출장점 내부",
+      "Interior de la tienda temporal EVANGELION STORE",
+      "Intérieur de la boutique éphémère EVANGELION STORE"
+    ],
+    "gal15": [
+      "AR 巨大初號機站在博物館屋頂",
+      "AR 巨大初號機站在博物館屋頂",
+      "AR 巨大初号机站在博物馆屋顶",
+      "AR giant Unit-01 standing over the museum roof",
+      "AR巨大初号機がミュージアム屋根に立つ姿",
+      "AR 거대 초호기가 뮤지엄 지붕에 선 모습",
+      "EVA-01 gigante en RA sobre el tejado del museo",
+      "EVA-01 géant en RA sur le toit du musée"
+    ],
+    "gal16": [
+      "XR CHANNEL AR 使用說明圖",
+      "XR CHANNEL AR 使用說明圖",
+      "XR CHANNEL AR 使用说明图",
+      "XR CHANNEL AR instructions image",
+      "XR CHANNELのAR利用案内画像",
+      "XR CHANNEL AR 이용 안내 이미지",
+      "Imagen de instrucciones de RA XR CHANNEL",
+      "Image d'instructions RA XR CHANNEL"
+    ],
+    "gal17": [
+      "Spotify 博覽會版播放清單封面",
+      "Spotify 博覽會版播放清單封面",
+      "Spotify 博览会版播放清单封面",
+      "Spotify expo-edition playlist cover",
+      "Spotifyエヴァ博仕様プレイリストカバー",
+      "Spotify 박람회판 플레이리스트 커버",
+      "Portada de la lista Spotify edición expo",
+      "Couverture de la playlist Spotify édition expo"
+    ],
+    "gal18": [
+      "Mark.06 限定亞加力匙扣（樣本圖）",
+      "Mark.06 限定亞加力匙扣（樣本圖）",
+      "Mark.06 限定亚加力匙扣（样本图）",
+      "Mark.06 limited acrylic keyholder (sample image)",
+      "Mark.06限定アクリルキーホルダー（イメージ画像）",
+      "Mark.06 한정 아크릴 키홀더(샘플 이미지)",
+      "Llavero acrílico limitado Mark.06 (imagen de muestra)",
+      "Porte-clés acrylique limité Mark.06 (image d'échantillon)"
+    ]
+  },
+  "related": [
+    "collab:e4"
   ],
-  "full": [
-   "<h4>概要</h4><p>「EVANGELION CROSSING EXPO」東京凱旋於 2024 年 9 月 13 日在六本木博物館開幕，展至 10 月 22 日，並設以名台詞為主題的咖啡。</p><h4>詳情</h4><p>展品逾 4,000 件，東京場新增包括「綾波麗（暫稱）」等身大模型在內的 4 件展品，並售會場限定商品。</p>",
-   "<h4>概要</h4><p>「EVANGELION CROSSING EXPO」東京凱旋喺 2024 年 9 月 13 日喺六本木博物館開幕，展至 10 月 22 日，並設以名台詞為主題嘅咖啡。</p><h4>詳情</h4><p>展品逾 4,000 件，東京場新增包括「綾波麗（暫稱）」等身大模型在內嘅 4 件展品，並售會場限定商品。</p>",
-   "<h4>概要</h4><p>“EVANGELION CROSSING EXPO”东京凯旋于 2024 年 9 月 13 日在六本木博物馆开幕，展至 10 月 22 日，并设以名台词为主题的咖啡。</p><h4>详情</h4><p>展品逾 4,000 件，东京场新增包括“绫波丽（暂称）”等身大模型在内的 4 件展品，并售会场限定商品。</p>",
-   "<h4>Overview</h4><p>Evangelion Crossing Expo's Tokyo return opened at Roppongi Museum on 13 September 2024, running to 22 October, with a café themed on famous lines.</p><h4>Details</h4><p>More than 4,000 items were exhibited; Tokyo added four exhibits including a life-size Rei Ayanami (tentative name) figure, and sold venue-limited goods.</p>",
-   "<h4>概要</h4><p>「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」東京凱旋が2024年9月13日に六本木ミュージアムで開幕し、10月22日まで開催され、名セリフカフェも登場した。</p><h4>詳細</h4><p>展示総数は4000点超で、東京会場では「アヤナミレイ（仮称）」等身大フィギュアを含む新規展示物4点が追加され、会場限定商品も販売された。</p>",
-   "<h4>개요</h4><p>「EVANGELION CROSSING EXPO」 도쿄 개선이 2024년 9월 13일 롯폰기 뮤지엄에서 개막해 10월 22일까지 열렸고 명대사 카페도 등장했다.</p><h4>상세</h4><p>전시품은 4,000점이 넘었고 도쿄 회장에서는 「아야나미 레이(가칭)」 등신대 피규어를 포함한 신규 전시물 4점이 추가됐으며 회장 한정 상품도 판매됐다.</p>",
-   "<h4>Resumen</h4><p>El regreso a Tokio de Evangelion Crossing Expo abrió en el Museo Roppongi el 13 de septiembre de 2024, hasta el 22 de octubre, con un café temático de frases célebres.</p><h4>Detalles</h4><p>Se exhibieron más de 4.000 piezas; Tokio añadió cuatro, incluida una figura a tamaño real de Rei Ayanami (nombre provisional), y vendió productos exclusivos del recinto.</p>",
-   "<h4>Aperçu</h4><p>Le retour à Tokyo d'Evangelion Crossing Expo a ouvert au musée de Roppongi le 13 septembre 2024, jusqu'au 22 octobre, avec un café sur le thème des répliques célèbres.</p><h4>Détails</h4><p>Plus de 4 000 pièces étaient exposées ; Tokyo a ajouté quatre pièces, dont une figurine grandeur nature de Rei Ayanami (nom provisoire), et vendait des produits exclusifs au lieu.</p>"
+  "releaseAt": null,
+  "images": [
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-332cab0eeaf688fa4a9fad91fede5ac5.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-466378c0a743a998037406e2b7b3ae79.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a2f7139da834b918e78572f003120e1.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b49723bec20085c28c72f451fa738606.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e44775ca3fb3bf2419cf4fe18a92bfd1.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-98634b4cecd8dd59c5809c88044d6ac6.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-42ea160d7dc524f40aa09528d391580b.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb8bd17d567acaa5e87b67ed0bde3b22.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e08bf4618dc2ce855b0de3c2546bf4a4.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5cbfe254d3c5002ab1a7f1933a49a38b.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-974ce6f42b97b27c930f08f455ea5a75.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0bebcca435eb4a3cfba4ebcde7216195.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-20ee3ed4f19861cae28f24852093eecb.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8b2b96f4b34196f279a2ddbe3adfaf00.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5d426f04cf70fe3ef20b19742d7350a3.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac7e52cda24b43a9eb67c8c683eb4891.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f311b0848c20d68524e513984987deb2.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6ca362be3a3e58eb80cf1eadd639f261.webp",
+      "altKey": "gal18"
+    }
   ],
-  "d": [
-   "「EVANGELION CROSSING EXPO」東京凱旋於 2024 年 9 月 13 日在六本木博物館開幕，展至 10 月 22 日，並設以名台詞為主題的咖啡。",
-   "「EVANGELION CROSSING EXPO」東京凱旋喺 2024 年 9 月 13 日喺六本木博物館開幕，展至 10 月 22 日，並設以名台詞為主題嘅咖啡。",
-   "“EVANGELION CROSSING EXPO”东京凯旋于 2024 年 9 月 13 日在六本木博物馆开幕，展至 10 月 22 日，并设以名台词为主题的咖啡。",
-   "Evangelion Crossing Expo's Tokyo return opened at Roppongi Museum on 13 September 2024, running to 22 October, with a café themed on famous lines.",
-   "「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」東京凱旋が2024年9月13日に六本木ミュージアムで開幕し、10月22日まで開催され、名セリフカフェも登場した。",
-   "「EVANGELION CROSSING EXPO」 도쿄 개선이 2024년 9월 13일 롯폰기 뮤지엄에서 개막해 10월 22일까지 열렸고 명대사 카페도 등장했다.",
-   "El regreso a Tokio de Evangelion Crossing Expo abrió en el Museo Roppongi el 13 de septiembre de 2024, hasta el 22 de octubre, con un café temático de frases célebres.",
-   "Le retour à Tokyo d'Evangelion Crossing Expo a ouvert au musée de Roppongi le 13 septembre 2024, jusqu'au 22 octobre, avec un café sur le thème des répliques célèbres."
-  ],
-  "p1": [
-   "日期／期間：2024-09-13",
-   "日期／期間：2024-09-13",
-   "日期／期间：2024-09-13",
-   "Date / Period: 2024-09-13",
-   "日付・期間：2024-09-13",
-   "날짜·기간：2024-09-13",
-   "Fecha / periodo: 2024-09-13",
-   "Date / période: 2024-09-13"
-  ]
- }
+  "coverage": {
+    "sourceImages": 22,
+    "detailsChecked": true,
+    "imagesOmitted": "Source body image slots 4, 11 (kitchen-car menu 2) and 17 had no URL in the browser.open Images footnote on 2026-12-20 and could not be downloaded; not claimed absent."
+  },
+  "updatedAt": "2026-12-20"
 }
