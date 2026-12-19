@@ -205,6 +205,25 @@ const slimPages = {
   },
 };
 
+/* Versioned data CDN base for the build-generated JSON data
+   (search/list shards, bookmark metadata, sidebar pools),
+   embedded into the client bundle as __EVA_DATA_BASE__
+   (lib/data-base.ts). The Pages workflow sets DATA_BASE to
+   https://data.cdn.huanxiang.io/v1/<content-hash> for the data
+   version it deploys alongside the site; unset (local dev, CI)
+   the client reads the same-origin /data/ tree from dist/.
+   A malformed value fails the build rather than shipping a
+   site whose data fetches all miss. */
+const DATA_BASE = process.env.DATA_BASE ?? '';
+if (
+  DATA_BASE &&
+  !/^https:\/\/data\.cdn\.huanxiang\.io\/v1\/[a-f0-9]{8,64}$/.test(DATA_BASE)
+) {
+  throw new Error(
+    `DATA_BASE must be https://data.cdn.huanxiang.io/v1/<hash>, got: ${DATA_BASE}`,
+  );
+}
+
 export default defineConfig({
   site: 'https://eva.huanxiang.io',
   trailingSlash: 'always',
@@ -226,6 +245,9 @@ export default defineConfig({
   experimental: { parallelPrerender: true },
   integrations: [slimPages],
   vite: {
+    define: {
+      __EVA_DATA_BASE__: JSON.stringify(DATA_BASE),
+    },
     environments: {
       client: {
         build: {
