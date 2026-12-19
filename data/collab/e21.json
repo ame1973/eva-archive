@@ -1,121 +1,467 @@
 {
- "id": "e21",
- "category": "events",
- "order": 177,
- "regions": [
-  "cn"
- ],
- "search": "EVA 落花盈裳 新中式 快閃 上海 JOYOUTH 2026 |cat.collab",
- "searchIdx": 1225,
- "unconfirmed": false,
- "titleFallback": "「落花盈裳」新中式主題快閃上海站",
- "images": [
-  {
-   "src": "/assets/images/img-7da662a867.webp",
-   "alt": "「落花盈裳」新中式主題快閃上海站 — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
+  "id": "e21",
+  "category": "events",
+  "order": 166,
+  "regions": [
+    "cn"
+  ],
+  "search": "EVA 落花盈裳 新中式 快閃 上海 JOYOUTH 2026 靜安大悅城 PETAL ROBE 摩天輪 集章 滿贈 預約|cat.collab",
+  "searchIdx": 1225,
+  "unconfirmed": false,
+  "titleFallback": "「落花盈裳」新中式主題快閃上海站",
+  "images": [
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7da662a8677ff9f0ca5b3858e29674ae.webp",
+      "alt": "「落花盈裳」新中式主題快閃上海站 — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3e99b15d791ac040f4071abac02ff399.webp",
+      "alt": "落花盈裳剪影預告海報",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8abb5b7dcd1437f3c7335498b26f05d2.webp",
+      "alt": "落花盈裳圖透主視覺",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-050604e9a0d454f18e9377bc0fde4c19.webp",
+      "alt": "特別配色圖透",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-66346148ddb968eac056f9ce44398b2b.webp",
+      "alt": "預約開啟公告（1月17至19日）",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9451830ac25e993219965d080b1907ca.webp",
+      "alt": "線上預約指南",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d8aa5fa84d1ba0b3a64e6e4e0c06c37e.webp",
+      "alt": "商品情報：徽章類",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f9509f0ff61e30368ae9bb44233041ff.webp",
+      "alt": "商品情報：立牌與色紙類",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fc1fdbdb42da7b08189b72c31e36405d.webp",
+      "alt": "商品情報：卡片類",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7ce69f65003236ae36eb4fd7d21f53dc.webp",
+      "alt": "商品情報：掛件類",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7a213b6ab5af02017573f0e8162b9793.webp",
+      "alt": "商品情報：立牌、帆布袋、鐳射票",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-50f602b266fb83a6389656234af99b48.webp",
+      "alt": "商品情報：徽章與掛件",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9ee09d38f63740b34cdc61ce64382b40.webp",
+      "alt": "商品情報：票券類",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6051b2fdfa3046930f64a2b823da5040.webp",
+      "alt": "商品情報：色紙與掛毯類",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-16dc7b9c78d1c46b56ef4de6032289bb.webp",
+      "alt": "商品情報：毛絨類",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-efc1fd1a2abd7cdb4ce8b4baa268868d.webp",
+      "alt": "商品情報：扇與毛絨類",
+      "altKey": "gal15",
+      "strip": 1
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-af0ab242ba6d1549349f7d5d60abf19e.webp",
+      "alt": "滿贈規則（上海站）",
+      "altKey": "gal16",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-105456dabaffb87b4c1efa27f711ebec.webp",
+      "alt": "商品相關Q&A",
+      "altKey": "gal17",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-81d13872125105135af5eb98757b7682.webp",
+      "alt": "限購與臨時缺貨政策",
+      "altKey": "gal18",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-03816e073bcae803537640d0ec890823.webp",
+      "alt": "摩天輪特別打卡點",
+      "altKey": "gal19",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-69805c401faf6d67a5968db65ebb26d7.webp",
+      "alt": "特別活動一覽（打卡與集章）",
+      "altKey": "gal20",
+      "strip": 1
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dffdc6a784470744ca3e0c371eb71fd3.webp",
+      "alt": "延期公告（至3月1日）",
+      "altKey": "gal21",
+      "strip": 1
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://weibo.com/3173412402/QlKfu1RLa",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "href": "https://weibo.com/3173412402/Qn3J8h6Bm",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "href": "https://weibo.com/3173412402/QqAwfuUXA",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-02"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5251826720444984",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-05"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5252526217101684",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-07"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5254958744076956",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-14"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5256164258613161",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-01-17"
+    },
+    {
+      "href": "https://m.weibo.cn/detail/5263369117368798",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2026-02-06"
+    }
+  ],
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "「落花盈裳」新中式主題快閃上海站",
+      "「落花盈裳」新中式主題快閃上海站",
+      "“落花盈裳”新中式主题快闪上海站",
+      "“Luohua Yingshang” neo-Chinese pop-up, Shanghai",
+      "「落花盈裳」新中式テーマポップアップ上海",
+      "“낙화영상” 신중식 테마 팝업 상하이",
+      "Pop-up neo-chino “Luohua Yingshang” en Shanghái",
+      "Pop-up néo-chinois « Luohua Yingshang » à Shanghai"
+    ],
+    "o": [
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH",
+      "JOYOUTH"
+    ],
+    "s": [
+      "EVA「落花盈裳」新中式主題快閃上海站 2026 年 1 月 17 日至 2 月 8 日在靜安大悅城南座 3F 中庭舉行，後延期至 3 月 1 日。",
+      "EVA「落花盈裳」新中式主題快閃上海站 2026 年 1 月 17 日至 2 月 8 日在靜安大悅城南座 3F 中庭舉行，後延期至 3 月 1 日。",
+      "EVA“落花盈裳”新中式主题快闪上海站 2026 年 1 月 17 日至 2 月 8 日在静安大悦城南座 3F 中庭举行，后延期至 3 月 1 日。",
+      "The EVA “Luohua Yingshang” neo-Chinese pop-up ran at Jing’an Joy City South Building 3F atrium, Shanghai, 17 Jan–8 Feb 2026, later extended to 1 March.",
+      "EVA「落花盈裳」新中式ポップアップ上海が2026年1月17日〜2月8日に静安大悦城南座3Fアトリウムで開催され、3月1日まで延長された。",
+      "EVA “낙화영상” 신중식 팝업 상하이가 2026년 1월 17일~2월 8일 징안 대열성 남좌 3F 아트리움에서 열려 3월 1일까지 연장됐다.",
+      "Pop-up neo-chino EVA en Joy City Jing’an, Shanghái, 17 ene–8 feb 2026, ampliado hasta el 1 mar.",
+      "Pop-up néo-chinois EVA à Joy City Jing’an, Shanghai, 17 janv.–8 févr. 2026, prolongé jusqu’au 1er mars."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>EVA「落花盈裳」新中式主題快閃上海站 2026 年 1 月 17 日至 2 月 8 日在靜安大悅城南座 3F 中庭舉行，後延期至 3 月 1 日。</p><h4>內容與展開</h4><p>1 月 5 日公布上海站，1 月 14 日 12:00 開啟 1 月 17 至 19 日時段線上預約；現場超百款新品周邊、打卡集章活動，1 月 17 日有摩天輪主題燈光。2 月 6 日公布延期至 3 月 1 日，卡套與帆布袋為現場預售、經 JOYOUTH 小程序下單，預計 3 月 15 日左右發貨。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p><h4>2026-01-01｜「落花盈裳」新中式主題快閃上海站</h4><h4>概要</h4><p>EVANGELION「落花盈裳」新中式主題快閃（英文名 PETAL ROBE，JOYOUTH 主辦）上海站，2026年1月1日（星期四）以剪影海報預告，1月2日公開圖透，1月5日公布上海站，1月7日公開「特別配色」圖透。原定2026年1月17日（星期六）至2月8日在上海靜安大悅城南座3F中庭舉行，2月6日公布延期至2026年3月1日（星期日）。全新繪製國風主題，現場集結超百款新品周邊。</p><h4>詳情</h4><p>入場預約：2026年1月17至19日須預約，每日10:00–22:00；預約通道2026年1月14日12:00開啟，經微信「上海靜安大悅城」小程序註冊會員，再經服務號選單「活動預約-IP快閃預約-EVANGELION落花盈裳新中式主題快閃1.17預約通道」選日期。每帳號單日限預約一次，預約碼只限所選時段，須提前30分鐘到場核銷，每場結束前20分鐘停止核驗；該三日不開放現場排隊，無預約無法進場，其後無預約可直接入場。最晚入場為閉館前30分鐘。</p><h4>詳情</h4><p>商品與活動：周邊包括徽章（盲抽18–22元人民幣）、亞克力立牌、鐳射票、帆布袋（79元）等，圖中商品情報頁逐項列明款式、尺寸與價格，設計圖僅供參考。限購：單品限3個、盲抽類限3中盒，政策按現場調整；快閃限定商品無通販計劃，售完後不再對外通販，補貨經 JOYOUTH 官方小紅書帳號及群組通知。滿贈（上海站）：單筆滿59元贈主題小購物袋，滿199元贈主題大無紡布袋加集章冊套裝；每滿100元得兌換點1點（可疊加），1點換紙書籤、2點換小徽章、3點換金屬鏡面徽章、6點換紙雕畫（上海站限定，每人限1個），贈品隨機、送完即止。打卡有禮：現場拍至少3張照片或15秒影片，帶話題 #JOYOUTH、#JOYOUTH新世紀福音戰士、#新世紀福音戰士、#EVA 發布至小紅書，可免費得限量特別款明信片1張（共2款，盲抽）；集章冊於單筆實付滿199元取得，於店周圍5處集章。靜安大悅城摩天輪主題燈光2026年1月17日全天點亮，展期內後續與其他內容輪播。延期公告同時說明卡套與帆布袋為現場預售、經 JOYOUTH 小程序下單，預計2026年3月15日左右統一發貨。後續廣州站見：<a href=\"/news/weibo-luohua-yingshang-guangzhou-20260529/\">「落花盈裳」新中式快閃廣州站最終場</a>。</p>",
+      "<h4>聯動概要</h4><p>EVA「落花盈裳」新中式主題快閃上海站 2026 年 1 月 17 日至 2 月 8 日在靜安大悅城南座 3F 中庭舉行，後延期至 3 月 1 日。</p><h4>內容與展開</h4><p>1 月 5 日公布上海站，1 月 14 日 12:00 開啟 1 月 17 至 19 日時段線上預約；現場超百款新品周邊、打卡集章活動，1 月 17 日有摩天輪主題燈光。2 月 6 日公布延期至 3 月 1 日，卡套與帆布袋為現場預售、經 JOYOUTH 小程序下單，預計 3 月 15 日左右發貨。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p><h4>2026-01-01｜「落花盈裳」新中式主題快閃上海站</h4><h4>概要</h4><p>EVANGELION「落花盈裳」新中式主題快閃（英文名 PETAL ROBE，JOYOUTH 主辦）上海站，2026年1月1日（星期四）以剪影海報預告，1月2日公開圖透，1月5日公布上海站，1月7日公開「特別配色」圖透。原定2026年1月17日（星期六）至2月8日喺上海靜安大悅城南座3F中庭舉行，2月6日公布延期至2026年3月1日（星期日）。全新繪製國風主題，現場集結超百款新品周邊。</p><h4>詳情</h4><p>入場預約：2026年1月17至19日須預約，每日10:00–22:00；預約通道2026年1月14日12:00開啟，經微信「上海靜安大悅城」小程序註冊會員，再經服務號選單「活動預約-IP快閃預約-EVANGELION落花盈裳新中式主題快閃1.17預約通道」選日期。每帳號單日限預約一次，預約碼只限所選時段，須提前30分鐘到場核銷，每場結束前20分鐘停止核驗；該三日唔開放現場排隊，無預約無法進場，其後無預約可直接入場。最晚入場為閉館前30分鐘。</p><h4>詳情</h4><p>商品同活動：周邊包括徽章（盲抽18–22元人民幣）、亞克力立牌、鐳射票、帆布袋（79元）等，圖中商品情報頁逐項列明款式、尺寸同價格，設計圖僅供參考。限購：單品限3個、盲抽類限3中盒，政策按現場調整；快閃限定商品無通販計劃，售完後唔再對外通販，補貨經 JOYOUTH 官方小紅書帳號及群組通知。滿贈（上海站）：單筆滿59元贈主題小購物袋，滿199元贈主題大無紡布袋加集章冊套裝；每滿100元得兌換點1點（可疊加），1點換紙書籤、2點換小徽章、3點換金屬鏡面徽章、6點換紙雕畫（上海站限定，每人限1個），贈品隨機、送完即止。打卡有禮：現場拍至少3張照片或15秒影片，帶話題 #JOYOUTH、#JOYOUTH新世紀福音戰士、#新世紀福音戰士、#EVA 發布至小紅書，可免費得限量特別款明信片1張（共2款，盲抽）；集章冊於單筆實付滿199元取得，於店周圍5處集章。靜安大悅城摩天輪主題燈光2026年1月17日全天點亮，展期內後續同其他內容輪播。延期公告同時說明卡套同帆布袋為現場預售、經 JOYOUTH 小程序下單，預計2026年3月15日左右統一發貨。後續廣州站見：<a href=\"/news/weibo-luohua-yingshang-guangzhou-20260529/\">「落花盈裳」新中式快閃廣州站最終場</a>。</p>",
+      "<h4>联动概要</h4><p>EVA“落花盈裳”新中式主题快闪上海站 2026 年 1 月 17 日至 2 月 8 日在静安大悦城南座 3F 中庭举行，后延期至 3 月 1 日。</p><h4>内容与展开</h4><p>1 月 5 日公布上海站，1 月 14 日 12:00 开启 1 月 17 至 19 日时段线上预约；现场超百款新品周边、打卡集章活动，1 月 17 日有摩天轮主题灯光。2 月 6 日公布延期至 3 月 1 日，卡套与帆布袋为现场预售、经 JOYOUTH 小程序下单，预计 3 月 15 日左右发货。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p><h4>2026-01-01｜“落花盈裳”新中式主题快闪上海站</h4><h4>概要</h4><p>EVANGELION「落花盈裳」新中式主题快闪（英文名 PETAL ROBE，JOYOUTH 主办）上海站，2026年1月1日（星期四）以剪影海报预告，1月2日公开图透，1月5日公布上海站，1月7日公开「特别配色」图透。原定2026年1月17日（星期六）至2月8日在上海静安大悦城南座3F中庭举行，2月6日公布延期至2026年3月1日（星期日）。全新绘制国风主题，现场集结超百款新品周边。</p><h4>详情</h4><p>入场预约：2026年1月17至19日须预约，每日10:00–22:00；预约通道2026年1月14日12:00开启，经微信「上海静安大悦城」小程序注册会员，再经服务号选单「活动预约-IP快闪预约-EVANGELION落花盈裳新中式主题快闪1.17预约通道」选日期。每帐号单日限预约一次，预约码只限所选时段，须提前30分钟到场核销，每场结束前20分钟停止核验；该三日不开放现场排队，无预约无法进场，其后无预约可直接入场。最晚入场为闭馆前30分钟。</p><h4>详情</h4><p>商品与活动：周边包括徽章（盲抽18–22元人民币）、亚克力立牌、镭射票、帆布袋（79元）等，图中商品情报页逐项列明款式、尺寸与价格，设计图仅供参考。限购：单品限3个、盲抽类限3中盒，政策按现场调整；快闪限定商品无通贩计划，售完后不再对外通贩，补货经 JOYOUTH 官方小红书帐号及群组通知。满赠（上海站）：单笔满59元赠主题小购物袋，满199元赠主题大无纺布袋加集章册套装；每满100元得兑换点1点（可叠加），1点换纸书签、2点换小徽章、3点换金属镜面徽章、6点换纸雕画（上海站限定，每人限1个），赠品随机、送完即止。打卡有礼：现场拍至少3张照片或15秒影片，带话题 #JOYOUTH、#JOYOUTH新世纪福音战士、#新世纪福音战士、#EVA 发布至小红书，可免费得限量特别款明信片1张（共2款，盲抽）；集章册于单笔实付满199元取得，于店周围5处集章。静安大悦城摩天轮主题灯光2026年1月17日全天点亮，展期内后续与其他内容轮播。延期公告同时说明卡套与帆布袋为现场预售、经 JOYOUTH 小程序下单，预计2026年3月15日左右统一发货。后续广州站见：<a href=\"/news/weibo-luohua-yingshang-guangzhou-20260529/\">「落花盈裳」新中式快闪广州站最终场</a>。</p>",
+      "<h4>Overview</h4><p>The EVA “Luohua Yingshang” neo-Chinese pop-up ran at Jing’an Joy City South Building 3F atrium, Shanghai, 17 Jan–8 Feb 2026, later extended to 1 March.</p><h4>Content</h4><p>Announced 5 January; online reservations for 17–19 January opened 14 January at 12:00. Over a hundred new items, check-in stamp activities and Ferris-wheel lighting on 17 January. Extension to 1 March announced 6 February; card holder and tote were on-site pre-orders via the JOYOUTH mini-program, shipping around 15 March.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p><h4>2026-01-01｜“Luohua Yingshang” neo-Chinese pop-up, Shanghai</h4><h4>Overview</h4><p>The Evangelion Petal Robe (落花盈裳) new-Chinese-style pop-up Shanghai stop, by JOYOUTH, was teased with a silhouette poster on Thursday 1 January 2026, previewed on 2 and 7 January and announced for Shanghai on 5 January. It ran at the 3F atrium, South Block, Jing'an Joy City, Shanghai from Saturday 17 January, originally to 8 February, extended on 6 February to Sunday 1 March 2026, with over a hundred new goods in newly drawn Chinese-style artwork.</p><h4>Details</h4><p>Entry reservations were required for 17-19 January, daily 10:00-22:00; booking opened 12:00 on 14 January via the Jing'an Joy City WeChat mini-program and service account menu. One booking per account per day, codes valid only for the chosen slot, arrive 30 minutes early, check-in stops 20 minutes before each session ends; no walk-in queue those three days, direct entry afterwards. Last entry 30 minutes before closing.</p><h4>Details</h4><p>Goods included blind badges (18-22 yuan), acrylic stands, laser tickets and canvas bags (79 yuan), itemised with sizes and prices in the product images, designs for reference. Limits: 3 per item, 3 middle boxes for blind items. No online sales planned after the pop-up. Spend gifts: 59 yuan for a small shopping bag, 199 yuan for a large tote plus stamp book; one exchange point per 100 yuan for a paper bookmark (1), small badge (2), metal mirror badge (3) or paper sculpture picture (6, Shanghai only, one per person). Posting 3 photos or a 15-second video with #JOYOUTH, #JOYOUTH新世紀福音戰士, #新世紀福音戰士 and #EVA on Xiaohongshu earned a limited postcard (2 types, blind); stamp books came with 199 yuan spend for five stamps around the store. The Joy City Ferris wheel lighting ran all day 17 January. Card holders and canvas bags were on-site pre-sale via the JOYOUTH mini-program, shipping around 15 March 2026. Guangzhou stop: <a href=\"/news/weibo-luohua-yingshang-guangzhou-20260529/\">Petal Robe Guangzhou final stop</a>.</p>",
+      "<h4>概要</h4><p>EVA「落花盈裳」新中式ポップアップ上海が2026年1月17日〜2月8日に静安大悦城南座3Fアトリウムで開催され、3月1日まで延長された。</p><h4>内容と展開</h4><p>1月5日に上海開催発表、1月14日12時に1月17〜19日分オンライン予約開始。100点以上の新商品、チェックインスタンプ、1月17日観覧車ライトアップ。2月6日に3月1日まで延長発表。カードケースとトートはJOYOUTH小程序で現地予約、3月15日頃発送予定。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p><h4>2026-01-01｜「落花盈裳」新中式テーマポップアップ上海</h4><h4>概要</h4><p>EVANGELION「落花盈裳」新中式テーマポップアップ上海站（PETAL ROBE、JOYOUTH）は2026年1月1日にシルエットポスターで予告、1月5日に上海站発表。上海静安大悦城南座3F中庭で1月17日から2月8日予定が、2月6日に3月1日まで延長。新規描き下ろし国風テーマ、100種超の新商品。</p><h4>詳細</h4><p>1月17〜19日は要予約（毎日10:00〜22:00）、予約は1月14日12:00開始、微信「上海静安大悦城」ミニプログラム経由。1アカウント1日1回、30分前到着、終了20分前で受付終了。その後は予約なし入場可。</p><h4>詳細</h4><p>グッズは缶バッジ（18〜22元）、アクリルスタンド、レーザーチケット、帆布バッグ（79元）など、画像に価格・サイズ。購入制限は単品3個、盲抽3中盒。通販予定なし。59元で小バッグ、199元で大トートとスタンプ帳、100元毎に交換ポイント。打卡投稿で限定ポストカード、摩天輪ライトアップは1月17日全日。カードケースと帆布バッグは現地予約販売、2026年3月15日頃発送。</p>",
+      "<h4>개요</h4><p>EVA “낙화영상” 신중식 팝업 상하이가 2026년 1월 17일~2월 8일 징안 대열성 남좌 3F 아트리움에서 열려 3월 1일까지 연장됐다.</p><h4>내용과 전개</h4><p>1월 5일 상하이 개최 발표, 1월 14일 12시 1월 17~19일 온라인 예약 시작. 100종 이상 신상품, 체크인 스탬프, 1월 17일 대관람차 조명. 2월 6일 3월 1일까지 연장 발표. 카드 케이스와 토트백은 JOYOUTH 미니프로그램 현장 예약, 3월 15일경 발송 예정.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p><h4>2026-01-01｜“낙화영상” 신중식 테마 팝업 상하이</h4><h4>개요</h4><p>에반게리온 낙화영裳 신중식 팝업 상하이, 2026년 1월 17일-3월 1일 정안 대열성 남좌 3F.</p><h4>상세</h4><p>1월 17-19일 예약 필수, 1월 14일 12:00 예약 개시. 이후 예약 없이 입장 가능.</p><h4>상세</h4><p>굿즈 100종 이상, 구매 제한, 금액별 증정, 관람차 조명 1월 17일. 카드홀더·캔버스백 3월 15일경 발송.</p>",
+      "<h4>Resumen</h4><p>Pop-up neo-chino EVA en Joy City Jing’an, Shanghái, 17 ene–8 feb 2026, ampliado hasta el 1 mar.</p><h4>Contenido</h4><p>Anunciado el 5 ene; reservas en línea el 14 ene. Más de cien artículos y luces en la noria el 17 ene. Ampliación al 1 mar anunciada el 6 feb; tarjetero y tote en preventa JOYOUTH.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p><h4>2026-01-01｜Pop-up neo-chino “Luohua Yingshang” en Shanghái</h4><h4>Resumen</h4><p>Pop-up Petal Robe de Evangelion en Shanghái, del 17 de enero al 1 de marzo de 2026 en Jing'an Joy City.</p><h4>Detalles</h4><p>Reserva obligatoria del 17 al 19 de enero, apertura el 14 de enero a las 12:00; después entrada directa.</p><h4>Detalles</h4><p>Más de cien productos, límites de compra y regalos por gasto; noria iluminada el 17 de enero.</p>",
+      "<h4>Aperçu</h4><p>Pop-up néo-chinois EVA à Joy City Jing’an, Shanghai, 17 janv.–8 févr. 2026, prolongé jusqu’au 1er mars.</p><h4>Contenu</h4><p>Annoncé le 5 janv. ; réservations en ligne le 14 janv. Plus de cent articles et illumination de la grande roue le 17 janv. Prolongation au 1er mars annoncée le 6 févr. ; porte-cartes et tote en précommande JOYOUTH.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p><h4>2026-01-01｜Pop-up néo-chinois « Luohua Yingshang » à Shanghai</h4><h4>Aperçu</h4><p>Pop-up Petal Robe d'Evangelion à Shanghai, du 17 janvier au 1er mars 2026 au Jing'an Joy City.</p><h4>Détails</h4><p>Réservation obligatoire du 17 au 19 janvier, ouverture le 14 janvier à 12h00 ; entrée directe ensuite.</p><h4>Détails</h4><p>Plus de cent produits, limites d'achat et cadeaux par montant ; grande roue illuminée le 17 janvier.</p>"
+    ],
+    "alt": [
+      "上海站主視覺（1月17日至2月8日）",
+      "上海站主視覺（1月17日至2月8日）",
+      "上海站主视觉（1月17日至2月8日）",
+      "Shanghai stop key visual (17 Jan-8 Feb)",
+      "Shanghai stop key visual (17 Jan-8 Feb)の画像",
+      "Shanghai stop key visual (17 Jan-8 Feb) 이미지",
+      "Imagen: Shanghai stop key visual (17 Jan-8 Feb)",
+      "Image : Shanghai stop key visual (17 Jan-8 Feb)"
+    ],
+    "gal1": [
+      "落花盈裳剪影預告海報",
+      "落花盈裳剪影預告海報",
+      "落花盈裳剪影预告海报",
+      "Petal Robe silhouette teaser poster",
+      "Petal Robe silhouette teaser posterの画像",
+      "Petal Robe silhouette teaser poster 이미지",
+      "Imagen: Petal Robe silhouette teaser poster",
+      "Image : Petal Robe silhouette teaser poster"
+    ],
+    "gal2": [
+      "落花盈裳圖透主視覺",
+      "落花盈裳圖透主視覺",
+      "落花盈裳图透主视觉",
+      "Petal Robe preview key visual",
+      "Petal Robe preview key visualの画像",
+      "Petal Robe preview key visual 이미지",
+      "Imagen: Petal Robe preview key visual",
+      "Image : Petal Robe preview key visual"
+    ],
+    "gal3": [
+      "特別配色圖透",
+      "特別配色圖透",
+      "特别配色图透",
+      "Special colourway preview",
+      "Special colourway previewの画像",
+      "Special colourway preview 이미지",
+      "Imagen: Special colourway preview",
+      "Image : Special colourway preview"
+    ],
+    "gal4": [
+      "預約開啟公告（1月17至19日）",
+      "預約開啟公告（1月17至19日）",
+      "预约开启公告（1月17至19日）",
+      "Reservation opening notice (17-19 Jan)",
+      "Reservation opening notice (17-19 Jan)の画像",
+      "Reservation opening notice (17-19 Jan) 이미지",
+      "Imagen: Reservation opening notice (17-19 Jan)",
+      "Image : Reservation opening notice (17-19 Jan)"
+    ],
+    "gal5": [
+      "線上預約指南",
+      "線上預約指南",
+      "线上预约指南",
+      "Online reservation guide",
+      "Online reservation guideの画像",
+      "Online reservation guide 이미지",
+      "Imagen: Online reservation guide",
+      "Image : Online reservation guide"
+    ],
+    "gal6": [
+      "商品情報：徽章類",
+      "商品情報：徽章類",
+      "商品情报：徽章类",
+      "Product info: badges",
+      "Product info: badgesの画像",
+      "Product info: badges 이미지",
+      "Imagen: Product info: badges",
+      "Image : Product info: badges"
+    ],
+    "gal7": [
+      "商品情報：立牌與色紙類",
+      "商品情報：立牌與色紙類",
+      "商品情报：立牌与色纸类",
+      "Product info: stands and shikishi",
+      "Product info: stands and shikishiの画像",
+      "Product info: stands and shikishi 이미지",
+      "Imagen: Product info: stands and shikishi",
+      "Image : Product info: stands and shikishi"
+    ],
+    "gal8": [
+      "商品情報：卡片類",
+      "商品情報：卡片類",
+      "商品情报：卡片类",
+      "Product info: cards",
+      "Product info: cardsの画像",
+      "Product info: cards 이미지",
+      "Imagen: Product info: cards",
+      "Image : Product info: cards"
+    ],
+    "gal9": [
+      "商品情報：掛件類",
+      "商品情報：掛件類",
+      "商品情报：挂件类",
+      "Product info: charms",
+      "Product info: charmsの画像",
+      "Product info: charms 이미지",
+      "Imagen: Product info: charms",
+      "Image : Product info: charms"
+    ],
+    "gal10": [
+      "商品情報：立牌、帆布袋、鐳射票",
+      "商品情報：立牌、帆布袋、鐳射票",
+      "商品情报：立牌、帆布袋、镭射票",
+      "Product info: stands, canvas bag, laser tickets",
+      "Product info: stands, canvas bag, laser ticketsの画像",
+      "Product info: stands, canvas bag, laser tickets 이미지",
+      "Imagen: Product info: stands, canvas bag, laser tickets",
+      "Image : Product info: stands, canvas bag, laser tickets"
+    ],
+    "gal11": [
+      "商品情報：徽章與掛件",
+      "商品情報：徽章與掛件",
+      "商品情报：徽章与挂件",
+      "Product info: badges and charms",
+      "Product info: badges and charmsの画像",
+      "Product info: badges and charms 이미지",
+      "Imagen: Product info: badges and charms",
+      "Image : Product info: badges and charms"
+    ],
+    "gal12": [
+      "商品情報：票券類",
+      "商品情報：票券類",
+      "商品情报：票券类",
+      "Product info: tickets",
+      "Product info: ticketsの画像",
+      "Product info: tickets 이미지",
+      "Imagen: Product info: tickets",
+      "Image : Product info: tickets"
+    ],
+    "gal13": [
+      "商品情報：色紙與掛毯類",
+      "商品情報：色紙與掛毯類",
+      "商品情报：色纸与挂毯类",
+      "Product info: shikishi and tapestries",
+      "Product info: shikishi and tapestriesの画像",
+      "Product info: shikishi and tapestries 이미지",
+      "Imagen: Product info: shikishi and tapestries",
+      "Image : Product info: shikishi and tapestries"
+    ],
+    "gal14": [
+      "商品情報：毛絨類",
+      "商品情報：毛絨類",
+      "商品情报：毛绒类",
+      "Product info: plush",
+      "Product info: plushの画像",
+      "Product info: plush 이미지",
+      "Imagen: Product info: plush",
+      "Image : Product info: plush"
+    ],
+    "gal15": [
+      "商品情報：扇與毛絨類",
+      "商品情報：扇與毛絨類",
+      "商品情报：扇与毛绒类",
+      "Product info: fans and plush",
+      "Product info: fans and plushの画像",
+      "Product info: fans and plush 이미지",
+      "Imagen: Product info: fans and plush",
+      "Image : Product info: fans and plush"
+    ],
+    "gal16": [
+      "滿贈規則（上海站）",
+      "滿贈規則（上海站）",
+      "满赠规则（上海站）",
+      "Spend-gift rules (Shanghai)",
+      "Spend-gift rules (Shanghai)の画像",
+      "Spend-gift rules (Shanghai) 이미지",
+      "Imagen: Spend-gift rules (Shanghai)",
+      "Image : Spend-gift rules (Shanghai)"
+    ],
+    "gal17": [
+      "商品相關Q&A",
+      "商品相關Q&A",
+      "商品相关Q&A",
+      "Product Q&A",
+      "Product Q&Aの画像",
+      "Product Q&A 이미지",
+      "Imagen: Product Q&A",
+      "Image : Product Q&A"
+    ],
+    "gal18": [
+      "限購與臨時缺貨政策",
+      "限購與臨時缺貨政策",
+      "限购与临时缺货政策",
+      "Purchase limits and stock-out policy",
+      "Purchase limits and stock-out policyの画像",
+      "Purchase limits and stock-out policy 이미지",
+      "Imagen: Purchase limits and stock-out policy",
+      "Image : Purchase limits and stock-out policy"
+    ],
+    "gal19": [
+      "摩天輪特別打卡點",
+      "摩天輪特別打卡點",
+      "摩天轮特别打卡点",
+      "Ferris wheel photo spot",
+      "Ferris wheel photo spotの画像",
+      "Ferris wheel photo spot 이미지",
+      "Imagen: Ferris wheel photo spot",
+      "Image : Ferris wheel photo spot"
+    ],
+    "gal20": [
+      "特別活動一覽（打卡與集章）",
+      "特別活動一覽（打卡與集章）",
+      "特别活动一览（打卡与集章）",
+      "Special activities (check-in and stamps)",
+      "Special activities (check-in and stamps)の画像",
+      "Special activities (check-in and stamps) 이미지",
+      "Imagen: Special activities (check-in and stamps)",
+      "Image : Special activities (check-in and stamps)"
+    ],
+    "gal21": [
+      "延期公告（至3月1日）",
+      "延期公告（至3月1日）",
+      "延期公告（至3月1日）",
+      "Extension notice (to 1 Mar)",
+      "Extension notice (to 1 Mar)の画像",
+      "Extension notice (to 1 Mar) 이미지",
+      "Imagen: Extension notice (to 1 Mar)",
+      "Image : Extension notice (to 1 Mar)"
+    ]
+  },
+  "publishedAt": "2026-01-01",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2026-01-17",
+    "end": "2026-03-01"
+  },
+  "updatedAt": "2026-12-20",
+  "related": [
+    "collab:e20",
+    "news:weibo-luohua-yingshang-shanghai-20260105"
+  ],
+  "coverage": {
+    "sourceImages": 22,
+    "detailsChecked": true,
+    "imagesOmitted": "image-drop-evidence: checked og:image + header + body images of this card on 2026-12-20; no image dropped, 22 Shanghai-stop images moved here from collab card e20 in the per-stop split; former single in-repo image is the same Shanghai main visual, now its CDN version."
   }
- ],
- "sources": [
-  {
-   "href": "https://weibo.com/3173412402/QlKfu1RLa",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-01"
-  },
-  {
-   "href": "https://weibo.com/3173412402/Qn3J8h6Bm",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-01"
-  },
-  {
-   "href": "https://weibo.com/3173412402/QqAwfuUXA",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-02"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5251826720444984",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-05"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5252526217101684",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-07"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5254958744076956",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-14"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5256164258613161",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-01-17"
-  },
-  {
-   "href": "https://m.weibo.cn/detail/5263369117368798",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2026-02-06"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "「落花盈裳」新中式主題快閃上海站",
-   "「落花盈裳」新中式主題快閃上海站",
-   "“落花盈裳”新中式主题快闪上海站",
-   "“Luohua Yingshang” neo-Chinese pop-up, Shanghai",
-   "「落花盈裳」新中式テーマポップアップ上海",
-   "“낙화영상” 신중식 테마 팝업 상하이",
-   "Pop-up neo-chino “Luohua Yingshang” en Shanghái",
-   "Pop-up néo-chinois « Luohua Yingshang » à Shanghai"
-  ],
-  "o": [
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH",
-   "JOYOUTH"
-  ],
-  "s": [
-   "EVA「落花盈裳」新中式主題快閃上海站 2026 年 1 月 17 日至 2 月 8 日在靜安大悅城南座 3F 中庭舉行，後延期至 3 月 1 日。",
-   "EVA「落花盈裳」新中式主題快閃上海站 2026 年 1 月 17 日至 2 月 8 日在靜安大悅城南座 3F 中庭舉行，後延期至 3 月 1 日。",
-   "EVA“落花盈裳”新中式主题快闪上海站 2026 年 1 月 17 日至 2 月 8 日在静安大悦城南座 3F 中庭举行，后延期至 3 月 1 日。",
-   "The EVA “Luohua Yingshang” neo-Chinese pop-up ran at Jing’an Joy City South Building 3F atrium, Shanghai, 17 Jan–8 Feb 2026, later extended to 1 March.",
-   "EVA「落花盈裳」新中式ポップアップ上海が2026年1月17日〜2月8日に静安大悦城南座3Fアトリウムで開催され、3月1日まで延長された。",
-   "EVA “낙화영상” 신중식 팝업 상하이가 2026년 1월 17일~2월 8일 징안 대열성 남좌 3F 아트리움에서 열려 3월 1일까지 연장됐다.",
-   "Pop-up neo-chino EVA en Joy City Jing’an, Shanghái, 17 ene–8 feb 2026, ampliado hasta el 1 mar.",
-   "Pop-up néo-chinois EVA à Joy City Jing’an, Shanghai, 17 janv.–8 févr. 2026, prolongé jusqu’au 1er mars."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>EVA「落花盈裳」新中式主題快閃上海站 2026 年 1 月 17 日至 2 月 8 日在靜安大悅城南座 3F 中庭舉行，後延期至 3 月 1 日。</p><h4>內容與展開</h4><p>1 月 5 日公布上海站，1 月 14 日 12:00 開啟 1 月 17 至 19 日時段線上預約；現場超百款新品周邊、打卡集章活動，1 月 17 日有摩天輪主題燈光。2 月 6 日公布延期至 3 月 1 日，卡套與帆布袋為現場預售、經 JOYOUTH 小程序下單，預計 3 月 15 日左右發貨。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文及主辦方公布為準。</p>",
-   "<h4>聯動概要</h4><p>EVA「落花盈裳」新中式主題快閃上海站 2026 年 1 月 17 日至 2 月 8 日在靜安大悅城南座 3F 中庭舉行，後延期至 3 月 1 日。</p><h4>內容與展開</h4><p>1 月 5 日公布上海站，1 月 14 日 12:00 開啟 1 月 17 至 19 日時段線上預約；現場超百款新品周邊、打卡集章活動，1 月 17 日有摩天輪主題燈光。2 月 6 日公布延期至 3 月 1 日，卡套與帆布袋為現場預售、經 JOYOUTH 小程序下單，預計 3 月 15 日左右發貨。</p><h4>記錄要點</h4><p>消息由中國官方微博公布，詳情以原文同主辦方公布為準。</p>",
-   "<h4>联动概要</h4><p>EVA“落花盈裳”新中式主题快闪上海站 2026 年 1 月 17 日至 2 月 8 日在静安大悦城南座 3F 中庭举行，后延期至 3 月 1 日。</p><h4>内容与展开</h4><p>1 月 5 日公布上海站，1 月 14 日 12:00 开启 1 月 17 至 19 日时段线上预约；现场超百款新品周边、打卡集章活动，1 月 17 日有摩天轮主题灯光。2 月 6 日公布延期至 3 月 1 日，卡套与帆布袋为现场预售、经 JOYOUTH 小程序下单，预计 3 月 15 日左右发货。</p><h4>记录要点</h4><p>消息由中国官方微博公布，详情以原文及主办方公布为准。</p>",
-   "<h4>Overview</h4><p>The EVA “Luohua Yingshang” neo-Chinese pop-up ran at Jing’an Joy City South Building 3F atrium, Shanghai, 17 Jan–8 Feb 2026, later extended to 1 March.</p><h4>Content</h4><p>Announced 5 January; online reservations for 17–19 January opened 14 January at 12:00. Over a hundred new items, check-in stamp activities and Ferris-wheel lighting on 17 January. Extension to 1 March announced 6 February; card holder and tote were on-site pre-orders via the JOYOUTH mini-program, shipping around 15 March.</p><h4>Notes</h4><p>Announced on the official Chinese Weibo; see the original post and organiser for details.</p>",
-   "<h4>概要</h4><p>EVA「落花盈裳」新中式ポップアップ上海が2026年1月17日〜2月8日に静安大悦城南座3Fアトリウムで開催され、3月1日まで延長された。</p><h4>内容と展開</h4><p>1月5日に上海開催発表、1月14日12時に1月17〜19日分オンライン予約開始。100点以上の新商品、チェックインスタンプ、1月17日観覧車ライトアップ。2月6日に3月1日まで延長発表。カードケースとトートはJOYOUTH小程序で現地予約、3月15日頃発送予定。</p><h4>記録</h4><p>中国公式微博で発表。詳細は原文と主催者の発表による。</p>",
-   "<h4>개요</h4><p>EVA “낙화영상” 신중식 팝업 상하이가 2026년 1월 17일~2월 8일 징안 대열성 남좌 3F 아트리움에서 열려 3월 1일까지 연장됐다.</p><h4>내용과 전개</h4><p>1월 5일 상하이 개최 발표, 1월 14일 12시 1월 17~19일 온라인 예약 시작. 100종 이상 신상품, 체크인 스탬프, 1월 17일 대관람차 조명. 2월 6일 3월 1일까지 연장 발표. 카드 케이스와 토트백은 JOYOUTH 미니프로그램 현장 예약, 3월 15일경 발송 예정.</p><h4>기록</h4><p>중국 공식 웨이보 발표. 자세한 내용은 원문과 주최 측 발표를 따른다.</p>",
-   "<h4>Resumen</h4><p>Pop-up neo-chino EVA en Joy City Jing’an, Shanghái, 17 ene–8 feb 2026, ampliado hasta el 1 mar.</p><h4>Contenido</h4><p>Anunciado el 5 ene; reservas en línea el 14 ene. Más de cien artículos y luces en la noria el 17 ene. Ampliación al 1 mar anunciada el 6 feb; tarjetero y tote en preventa JOYOUTH.</p><h4>Notas</h4><p>Anunciado en el Weibo oficial chino; véase la publicación original y el organizador.</p>",
-   "<h4>Aperçu</h4><p>Pop-up néo-chinois EVA à Joy City Jing’an, Shanghai, 17 janv.–8 févr. 2026, prolongé jusqu’au 1er mars.</p><h4>Contenu</h4><p>Annoncé le 5 janv. ; réservations en ligne le 14 janv. Plus de cent articles et illumination de la grande roue le 17 janv. Prolongation au 1er mars annoncée le 6 févr. ; porte-cartes et tote en précommande JOYOUTH.</p><h4>Notes</h4><p>Annoncé sur le Weibo officiel chinois ; voir la publication originale et l’organisateur.</p>"
-  ],
-  "alt": [
-   "「落花盈裳」新中式主題快閃上海站 — 相關圖片",
-   "「落花盈裳」新中式主題快閃上海站 — 相關圖片",
-   "“落花盈裳”新中式主题快闪上海站 — 相关图片",
-   "“Luohua Yingshang” neo-Chinese pop-up, Shanghai — 相關圖片",
-   "「落花盈裳」新中式テーマポップアップ上海 — 相關圖片",
-   "“낙화영상” 신중식 테마 팝업 상하이 — 相關圖片",
-   "Pop-up neo-chino “Luohua Yingshang” en Shanghái — 相關圖片",
-   "Pop-up néo-chinois « Luohua Yingshang » à Shanghai — 相關圖片"
-  ]
- },
- "publishedAt": "2026-01-01",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2026-01-17",
-  "end": "2026-02-08"
- }
 }
