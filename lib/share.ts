@@ -389,12 +389,17 @@ ctx.stroke();
 }
 }
 
-/* hazard stripes top/bottom (A1 logo motif) */
+/* Hazard stripes top/bottom (A1 logo motif): solid orange/dark
+   blocks — fill the whole band with the dark block first so the
+   hexagonal card background never shows through between the
+   orange blocks. Dark matches --stripe-dark in base.css. */
 const stripe = (y: number) => {
 ctx.save();
 ctx.beginPath();
 ctx.rect(0, y, W, 26);
 ctx.clip();
+ctx.fillStyle = '#1e1e1e';
+ctx.fillRect(0, y, W, 26);
 ctx.fillStyle = '#f5821f';
 for (let x = -40; x < W + 40; x += 56) {
 ctx.beginPath();

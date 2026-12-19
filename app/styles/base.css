@@ -10,7 +10,12 @@
   --mono:"Abril Fatface","Shippori Mincho B1","Noto Serif TC",serif;
   --cut:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));
   --cut-sm:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,9px 100%,0 calc(100% - 9px));
-  --stripe:repeating-linear-gradient(45deg,var(--acc) 0 10px,#0a0a0a 10px 20px);
+  /* Hazard stripe: solid orange/dark blocks. The dark block must
+     stay clearly lighter than the page ground (#050505 + hex
+     tiling) so the stripe reads as a solid band and the
+     background never shows through between the orange blocks. */
+  --stripe-dark:#1e1e1e;
+  --stripe:repeating-linear-gradient(45deg,var(--acc) 0 10px,var(--stripe-dark) 10px 20px);
   --safe-b:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
 }
 *{box-sizing:border-box}
@@ -1159,7 +1164,7 @@ body{background-image:
   border:1px solid var(--line);clip-path:var(--cut)}
 .wrap>h2::before{content:"";flex:0 0 auto;width:12px;height:1.15em;background:var(--redbg);
   clip-path:polygon(0 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%)}
-.wrap>h2::after{content:"";flex:1 1 auto;height:7px;min-width:36px;background:var(--stripe);opacity:.85}
+.wrap>h2::after{content:"";flex:1 1 auto;height:7px;min-width:36px;background:var(--stripe)}
 .wrap>h2:first-child{margin-top:18px}
 /* A.T. Field hexagon mark + monospace system labels */
 .klabel::before{content:"⬡ ";color:var(--acc2)}
@@ -1169,7 +1174,7 @@ details.chapter summary .sub,details.ep summary .sub{display:inline-block;
   background:rgba(200,0,15,.18);padding:1px 8px;clip-path:var(--cut-sm)}
 .point{background:linear-gradient(90deg,rgba(123,63,212,.16),rgba(155,225,93,.05) 70%,transparent);
   padding:12px 14px;clip-path:var(--cut-sm)}
-.seg button[aria-pressed="true"]{background-image:repeating-linear-gradient(45deg,#000 0 8px,transparent 8px 16px);
+.seg button[aria-pressed="true"]{background-image:repeating-linear-gradient(45deg,#000 0 8px,var(--acc) 8px 16px);
   background-size:100% 6px;background-repeat:no-repeat;background-position:bottom}
 table th{font-family:var(--mono);letter-spacing:.08em;color:var(--acc)}
 a:hover{color:var(--acc2)}
