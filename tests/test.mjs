@@ -106,7 +106,7 @@ for (const lang of LANGS) {
         (section === 'news' ? ' (incl. pagination)' : ''),
     );
   }
-  ok(stubCount[lang] > 4000, `${lang} redirect stubs ${stubCount[lang]}`);
+  ok((stubCount[lang] ?? 0) === 0, `${lang} no legacy redirect stubs ${stubCount[lang] ?? 0}`);
 }
 const expectedPages =
   VIEWS.length * LANGS.length + detailTotal * LANGS.length + NEWS_PAGES * LANGS.length;
@@ -1066,17 +1066,13 @@ ok(exists('sw.js') && exists('offline.html') && exists('CNAME'), 'PWA shell file
 for (const lang of LANGS) {
   ok(exists(`assets/images/og-${lang}.png`), `og image ${lang}`);
 }
-const stub = requote(read('zh-Hant/news/eva-10005/index.html'));
 ok(
-  stub.includes('noindex') &&
-    stub.includes('http-equiv="refresh"') &&
-    stub.includes(newsSlug),
-  'old news id redirect stub',
+  !exists('zh-Hant/news/eva-10005/index.html'),
+  'legacy code-id URLs have no redirect stub (removed 2026-12-20)',
 );
-const movedStub = requote(read(`impact/${collabSlug}/index.html`));
 ok(
-  movedStub.includes(`/collab/${collabSlug}/`),
-  'moved collab impact redirect stub',
+  !exists(`impact/${collabSlug}/index.html`),
+  'moved collab impact URLs have no redirect stub (removed 2026-12-20)',
 );
 
 /* ---- internal links on sample pages resolve ---- */
