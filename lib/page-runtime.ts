@@ -8,7 +8,6 @@
  * single-page app (scene/news filters, random-scene bag, quiz, graph
  * selection) lives in module state so it survives route changes.
  */
-import bookmarkIds from '../data/bookmark-ids.json';
 import {
   esc,
   eva,
@@ -47,7 +46,27 @@ interface BookmarkInfo {
   sub: string;
 }
 
-const BOOKMARK_IDS = new Set(bookmarkIds as string[]);
+/* Bookmarkable ids, fetched lazily from the data CDN: bundling
+   the ~105 KB list shipped it to every page for a badge count.
+   Until it lands, counts include not-yet-validated saved ids and
+   re-sync when the list arrives. */
+let BOOKMARK_IDS: Set<string> | null = null;
+let bookmarkIdsPromise: Promise<void> | null = null;
+function ensureBookmarkIds(): Promise<void> {
+  bookmarkIdsPromise ??= fetchDataJson<string[]>('bookmarks/ids.json', 'bookmarks')
+    .then((ids) => {
+      BOOKMARK_IDS = new Set(ids);
+      window.dispatchEvent(new CustomEvent('eva:bookmarks'));
+    })
+    .catch(() => {
+      /* Retry on the next need; counts stay unvalidated. */
+      bookmarkIdsPromise = null;
+    });
+  return bookmarkIdsPromise;
+}
+function isKnownBookmark(id: string): boolean {
+  return BOOKMARK_IDS === null || BOOKMARK_IDS.has(id);
+}
 
 /* Bookmark metadata loads lazily, only on the bookmarks page, and
    only the current language's file (~1MB, not the old 8.3MB
@@ -150,7 +169,9 @@ function loadBookmarks(): string[] {
 }
 
 export function bookmarkCount(): number {
-  return loadBookmarks().filter((id) => BOOKMARK_IDS.has(id)).length;
+  const saved = loadBookmarks();
+  if (saved.length) void ensureBookmarkIds();
+  return saved.filter(isKnownBookmark).length;
 }
 
 function activateSub(targetId: string): void {
@@ -1911,7 +1932,7 @@ function initBookmarks(disposers: (() => void)[]): void {
   let statusEl: HTMLElement | null = null;
 
   const isSaved = (id: string) => saved.includes(id);
-  const knownSaved = () => saved.filter((id) => BOOKMARK_IDS.has(id));
+  const knownSaved = () => saved.filter(isKnownBookmark);
 
   function renderStatus(): void {
     if (!statusEl) return;
@@ -2106,9 +2127,8 @@ function initBookmarks(disposers: (() => void)[]): void {
       const incoming = raw.filter(
         (id): id is string => typeof id === 'string',
       );
-      const valid = [...new Set(incoming)].filter((id) =>
-        BOOKMARK_IDS.has(id),
-      );
+      await ensureBookmarkIds();
+      const valid = [...new Set(incoming)].filter(isKnownBookmark);
       const added = valid.filter((id) => !saved.includes(id));
       const skipped = raw.length - added.length;
       if (!added.length) {
@@ -2411,6 +2431,9 @@ function initBookmarks(disposers: (() => void)[]): void {
   refresh();
 
   if (listWrap) {
+    void ensureBookmarkIds().then(() => {
+      if (!disposed) refresh();
+    });
     void ensureBookmarks()
       .then(() => {
         if (disposed) return;

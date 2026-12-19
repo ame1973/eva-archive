@@ -7,7 +7,12 @@
  * of thousands of generated pages. One generator, so the two
  * shells cannot drift apart. Server-only (build time).
  */
-import { translate, type Lang } from '../../lib/i18n';
+import { registerRuntimeDict, translate, type Dict, type Lang } from '../../lib/i18n';
+import runtimeDict from '../../data/i18n-runtime.json';
+
+/* Server-only: the all-language runtime dict for shell rendering.
+   The client registers its single language instead (boot entry). */
+registerRuntimeDict(runtimeDict as unknown as Dict);
 import { localizedPath } from '../../lib/locale';
 import {
   GROUPS,

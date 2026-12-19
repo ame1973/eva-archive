@@ -145,6 +145,10 @@ export function esc(s: string): string {
     .replace(/>/g, '&gt;');
 }
 
+export function escHtml(s: string): string {
+  return esc(s).replace(/"/g, '&quot;');
+}
+
 export function flash(el: Element, cls: 'flash' | 'bm-flash' = 'flash'): void {
   el.classList.remove(cls);
   void (el as HTMLElement).offsetWidth;

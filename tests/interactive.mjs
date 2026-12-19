@@ -113,10 +113,26 @@ const goto = async (p) => {
 };
 
 /* ---- home + shell injection + subnav affordance ---- */
+const jsRequests = [];
+page.on('request', (req) => {
+  const url = req.url();
+  if (url.includes('/_astro/') && url.endsWith('.js')) jsRequests.push(url);
+  if (url.includes('/data/bookmarks/ids.json')) jsRequests.push(url);
+});
 await goto('/');
 ok(await page.locator('#rpModal').count(), 'report modal injected');
 ok(await page.locator('#lightbox').count(), 'lightbox injected');
 ok(await page.locator('.subnavwrap').count(), 'subnav wrap injected');
+/* JS split: search/lightbox chunks and the bookmark id list are
+   not downloaded until first use. */
+ok(
+  !jsRequests.some((u) => /\/_astro\/(lightbox|search-ui)\./.test(u)),
+  'search/lightbox chunks not loaded on home',
+);
+ok(
+  !jsRequests.some((u) => u.includes('/data/bookmarks/ids.json')),
+  'bookmark ids not fetched without saved bookmarks',
+);
 
 /* Home hero cover is background: not a zoom target, no lightbox. */
 const heroImg = page.locator('.hero > img');

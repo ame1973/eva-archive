@@ -710,15 +710,40 @@ for (const lang of LANGS) {
   /* Search haystacks are built once per shard at decode time;
      publishing only merges slot references. */
   const clientSrc = fs.readFileSync('src/scripts/client.ts', 'utf8');
+  const searchSrc = fs.readFileSync('lib/search-ui.ts', 'utf8');
   ok(
-    clientSrc.includes('haystacks: data.map(') &&
-      !/function publishSearchIndex\(\)[^}]*toLowerCase/.test(clientSrc),
+    searchSrc.includes('haystacks: data.map(') &&
+      !/function publishSearchIndex\(\)[^}]*toLowerCase/.test(searchSrc),
     'search haystacks built incrementally per shard',
   );
+  const lightboxSrc = fs.readFileSync('lib/lightbox.ts', 'utf8');
   ok(
-    clientSrc.includes('CDN_IMG_RE') &&
-      clientSrc.includes('1600${cdn[2]}'),
+    lightboxSrc.includes('CDN_IMG_RE') &&
+      lightboxSrc.includes('1600${cdn[2]}'),
     'lightbox derives the 1600px derivative from the URL pattern',
+  );
+  /* JS split: search/lightbox are lazy chunks behind thin
+     triggers, bookmark ids load from the data CDN, and the
+     client dictionary is one language at a time. */
+  ok(
+    clientSrc.includes("import('../../lib/search-ui')") &&
+      clientSrc.includes("import('../../lib/lightbox')") &&
+      !clientSrc.includes('function renderSearch') &&
+      !clientSrc.includes('function renderLightbox'),
+    'search and lightbox lazy-loaded behind thin triggers',
+  );
+  const pageRuntimeSrc = fs.readFileSync('lib/page-runtime.ts', 'utf8');
+  ok(
+    !pageRuntimeSrc.includes('bookmark-ids.json') &&
+      pageRuntimeSrc.includes("fetchDataJson<string[]>('bookmarks/ids.json'"),
+    'bookmark ids fetched lazily, not bundled',
+  );
+  const bootSrc = fs.readFileSync('src/scripts/boot.ts', 'utf8');
+  const i18nSrc = fs.readFileSync('lib/i18n.ts', 'utf8');
+  ok(
+    bootSrc.includes('data/i18n-runtime/${dictLang}.json') &&
+      !i18nSrc.includes("from '../data/i18n-runtime.json'"),
+    'client dictionary split per language',
   );
   /* CI wiring: interactive suite in ci.yml (local /data mode,
      no secrets), data CDN deploy + per-category dist report

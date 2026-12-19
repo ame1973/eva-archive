@@ -12,9 +12,14 @@
  *
  * Outputs (committed, like public/search-index.json, because
  * typecheck runs before build in CI):
- *   data/i18n-runtime.json — shell/dynamic keys, always bundled
+ *   data/i18n-runtime.json — shell/dynamic keys, all languages
+ *     (server-side shell rendering only; never bundled to client)
+ *   data/i18n-runtime/<lang>.json — same keys, one language,
+ *     dynamically imported by the client boot entry
  *   data/i18n-quiz.json    — qz.* keys, loaded with the quiz chunk
  *   data/i18n-graph.json   — gr.* keys, loaded with the graph chunk
+ *   public/data/bookmarks/ids.json — bookmarkable ids, fetched
+ *     lazily from the data CDN (not bundled)
  * Run after editing data/i18n/*.json keys in those namespaces:
  *   node scripts/generate-runtime-dict.mjs
  * (also wired into prebuild/predev so builds never ship stale keys)
@@ -49,15 +54,16 @@ for (const [key, value] of Object.entries(all)) {
 }
 
 /* Bookmark ids only, for the shell badge count without the full
-   8-language bookmark data. */
+   8-language bookmark data. Served from the data CDN and fetched
+   lazily; bundling the id list shipped ~105 KB to every page. */
 const bookmarkIds = Object.keys(
   JSON.parse(fs.readFileSync(path.join(root, 'public', 'data', 'bookmarks', 'en.json'), 'utf8')),
 ).sort();
 fs.writeFileSync(
-  path.join(root, 'data', 'bookmark-ids.json'),
+  path.join(root, 'public', 'data', 'bookmarks', 'ids.json'),
   JSON.stringify(bookmarkIds) + '\n',
 );
-console.log(`bookmark-ids.json: ${bookmarkIds.length} ids`);
+console.log(`bookmarks/ids.json: ${bookmarkIds.length} ids`);
 
 for (const [name, dict] of [
   ['i18n-runtime.json', runtime],
@@ -69,4 +75,33 @@ for (const [name, dict] of [
     JSON.stringify(dict) + '\n',
   );
   console.log(`${name}: ${Object.keys(dict).length} keys`);
+}
+
+/* Per-language runtime dictionaries for the client: one string per
+   key (English fallback baked in, matching translate()), so a page
+   downloads only its own language instead of all eight. */
+/* Dictionary order keeps the Cantonese slot (index 1) even though
+   yue no longer renders; no yue chunk is generated. */
+const LANGS = [
+  ['zh-Hant', 0],
+  ['zh-Hans', 2],
+  ['en', 3],
+  ['ja', 4],
+  ['ko', 5],
+  ['es', 6],
+  ['fr', 7],
+];
+const perLangDir = path.join(root, 'data', 'i18n-runtime');
+fs.mkdirSync(perLangDir, { recursive: true });
+fs.rmSync(path.join(perLangDir, 'yue.json'), { force: true });
+for (const [lang, i] of LANGS) {
+  const dict = {};
+  for (const [key, value] of Object.entries(runtime)) {
+    dict[key] = value[i] || value[3];
+  }
+  fs.writeFileSync(
+    path.join(perLangDir, `${lang}.json`),
+    JSON.stringify(dict) + '\n',
+  );
+  console.log(`i18n-runtime/${lang}.json: ${Object.keys(dict).length} keys`);
 }
