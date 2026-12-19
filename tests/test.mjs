@@ -320,7 +320,7 @@ for (const lang of LANGS) {
   ok(shellJs.includes('mainnav') && shellJs.includes('toolbar'), `${lang} shell asset mainnav`);
   ok(shellJs.includes('langSel') && shellJs.includes('spoilToggle'), `${lang} shell asset search + language`);
   ok(shellJs.includes("localStorage.getItem('eva-lang')"), `${lang} shell asset preferences init`);
-  ok(shellJs.includes('fonts.googleapis.com'), `${lang} shell asset font stylesheet`);
+  ok(!shellJs.includes('fonts.googleapis.com'), `${lang} shell asset loads no webfont stylesheet`);
   ok(shellJs.includes('sitefooter') && shellJs.includes('backTop'), `${lang} shell asset footer`);
 }
 

@@ -86,19 +86,3 @@ export const FOOTER_NAV: [string, string][] = [
   ['bookmarks', 'sub.bookmarks'],
 ];
 
-/* Per-language Google Fonts stylesheet (only this language's
-   families). View pages link it in <head>; slim pages get it
-   injected by the shell asset, so the long URL is not repeated
-   in tens of thousands of generated pages. */
-export const FONT_HREF: Record<string, string> = {
-  en: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap',
-  'zh-Hant':
-    'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap',
-  yue: 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap',
-  'zh-Hans':
-    'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900&display=swap',
-  ja: 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&display=swap',
-  ko: 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap',
-  es: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap',
-  fr: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap',
-};

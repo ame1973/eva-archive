@@ -13,7 +13,6 @@ import {
 } from '../../../lib/details';
 import { BUILD_TIME } from '../../lib/metadata';
 import { PREFERENCES_INIT_FN } from '../../lib/prefs';
-import { FONT_HREF } from '../../lib/shell';
 import { shellFootHtml, shellTopHtml } from '../../lib/shell-html';
 
 /**
@@ -72,11 +71,11 @@ export const GET: APIRoute = ({ params }) => {
     'var tops=' + JSON.stringify(tops) + ';' +
     'var foot=' + JSON.stringify(shellFootHtml(lang, BUILD_TIME)) + ';' +
     'var side=' + JSON.stringify(side) + ';' +
-    /* Font stylesheet plus the non-SEO head links slim pages omit
-       (icons, manifest, theme colour): injected before <main> is
-       parsed, so PWA/install and browser-chrome behaviour match
-       the server-rendered view pages. */
-    'var headLinks=[["stylesheet",' + JSON.stringify(FONT_HREF[lang]) + '],' +
+    /* The non-SEO head links slim pages omit (icons, manifest,
+       theme colour): injected before <main> is parsed, so
+       PWA/install and browser-chrome behaviour match the
+       server-rendered view pages. */
+    'var headLinks=[' +
     '["icon","/favicon.ico"],["apple-touch-icon","/apple-touch-icon.png"],' +
     '["manifest","/manifest.webmanifest"]];' +
     'headLinks.forEach(function(pair){var link=document.createElement("link");' +
