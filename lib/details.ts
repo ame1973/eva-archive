@@ -77,8 +77,9 @@ export interface DetailItem {
    *  and publishedAt. */
   updatedAt?: string;
   /** Date this page was first published on this site
-   *  (YYYY-MM-DD), when recorded; Article datePublished only.
-   *  Never the source publishedAt. */
+   *  (YYYY-MM-DD), stamped at creation for new records. Only a
+   *  fallback for Article/WebPage datePublished when the record
+   *  has no source publishedAt. */
   addedAt?: string;
   eventPeriod?: EventPeriod | null;
   /** News only: single-venue physical public event venue. Its
@@ -374,6 +375,31 @@ export function getDetail(
 
 const FALLBACK_IMAGE = '/assets/images/logo.png';
 
+/**
+ * The one publish date every structured-data surface reports:
+ * the record's source publishedAt — the date the page visibly
+ * shows — falling back to addedAt (site first-published) only
+ * when no source date is recorded, and omitted when neither
+ * exists. Article datePublished, WebPage datePublished and
+ * article:published_time all read from here so they can never
+ * disagree. (Huan, 2026-12-20: datePublished follows the
+ * visible source date for accuracy, reversing the earlier
+ * addedAt-only rule that left most of the archive dateless.)
+ */
+export function publishDateOf(item: DetailItem): string | undefined {
+  return item.publishedAt ?? item.addedAt;
+}
+
+/** dateModified for structured data: the recorded substantive
+ *  update, omitted when it would predate datePublished (a
+ *  contradiction no reader or crawler should be shown). */
+export function modifiedDateOf(item: DetailItem): string | undefined {
+  if (!item.updatedAt) return undefined;
+  const published = publishDateOf(item);
+  if (published && item.updatedAt < published) return undefined;
+  return item.updatedAt;
+}
+
 /** Per-item SEO metadata in one language: localised
  *  title/description, self-canonical for that language's detail
  *  URL and hreflang alternates for all eight (the shell also
@@ -406,9 +432,13 @@ export function detailMetadata(
         (l) => OG_LOCALES[l],
       ),
       images: [{ url: img, alt: itemTitle }],
-      ...(item.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(item.publishedAt)
-        ? { publishedTime: item.publishedAt }
-        : {}),    },
+      ...(() => {
+        const published = publishDateOf(item);
+        return published && /^\d{4}-\d{2}-\d{2}$/.test(published)
+          ? { publishedTime: published }
+          : {};
+      })(),
+    },
     twitter: {
       card: 'summary_large_image',
       title,
@@ -512,8 +542,8 @@ export function detailJsonLd(
       name: itemTitle,
       description,
       inLanguage: lang,
-      ...(item.publishedAt
-        ? { datePublished: item.publishedAt }
+      ...(publishDateOf(item)
+        ? { datePublished: publishDateOf(item) }
         : {}),
       isPartOf: { '@id': SITE_ID },
       primaryImageOfPage: absoluteUrl(item.image ?? FALLBACK_IMAGE),
@@ -521,9 +551,9 @@ export function detailJsonLd(
     },
   ];
   if (ARTICLE_SECTIONS.includes(item.section)) {
-    /* Article datePublished is the date this page was first
-       published here (addedAt), never the source publishedAt;
-       legacy records without addedAt omit it. dateModified is
+    /* Article datePublished is the record's source publishedAt
+       (the visible date), falling back to addedAt, omitted when
+       neither is recorded — see publishDateOf. dateModified is
        the recorded substantive update. The image is the
        record's real image only — never the brand fallback. */
     graph.push(
@@ -538,8 +568,12 @@ export function detailJsonLd(
         author: { '@id': ORG_ID },
         publisher: { '@id': ORG_ID },
         ...(item.image ? { image: absoluteUrl(item.image) } : {}),
-        ...(item.addedAt ? { datePublished: item.addedAt } : {}),
-        ...(item.updatedAt ? { dateModified: item.updatedAt } : {}),
+        ...(publishDateOf(item)
+          ? { datePublished: publishDateOf(item) }
+          : {}),
+        ...(modifiedDateOf(item)
+          ? { dateModified: modifiedDateOf(item) }
+          : {}),
       },
       ORGANIZATION,
     );

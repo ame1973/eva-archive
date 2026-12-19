@@ -61,7 +61,7 @@ export interface CollabRecord {
   updatedAt?: string | null;
   /** Date this card's page was first published on this site
    *  (YYYY-MM-DD), stamped at creation from 2026-12-20 on;
-   *  absent on older cards. Article datePublished only. */
+   *  absent on older cards. Fallback datePublished only. */
   addedAt?: string | null;
   /** Collaboration period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;

@@ -49,9 +49,9 @@ export interface DateMeta {
   updatedAt?: string | null;
   /** Date this record's page was first published on this site
    *  (full YYYY-MM-DD), stamped at creation from 2026-12-20 on.
-   *  Absent on older records (unknown, never backfilled). Feeds
-   *  only the Article structured-data datePublished; it is not
-   *  displayed and never replaces the source publishedAt. */
+   *  Absent on older records (unknown, never backfilled). Not
+   *  displayed; structured-data datePublished falls back to it
+   *  only when the record has no source publishedAt. */
   addedAt?: string | null;
   eventPeriod?: EventPeriod | null;
   sources?: SourceRef[];
