@@ -8,6 +8,7 @@
 * impact / scene cards and the About page, so content partials stay
 * verbatim. All strings are eight-language, picked by current lang.
 */
+import { encode as encodeQr } from 'uqr';
 import { eva} from './eva';
 import { langIndex} from './i18n';
 import { localizedPath} from './locale';
@@ -190,7 +191,7 @@ return lines;
 async function renderCard(d: ShareData): Promise<Blob | null> {
 const W = 1080;
 const PAD = 64;
-const FOOTER_H = 176;
+const FOOTER_H = 228;
 const contentImg = d.image ? await loadImage(d.image) : null;
 const logo = await loadImage('/assets/images/logo.png');
 const font = (w: number, px: number) =>
@@ -377,6 +378,28 @@ ctx.fillText(SITE_HOST, PAD, fy + 62);
 ctx.fillStyle = '#9a9aa8';
 ctx.font = font(400, 30);
 ctx.fillText('EVA ARCHIVE', PAD, fy + 112);
+
+/* QR code (bottom-right) linking back to this item's detail
+   page, so the image alone is an entry point. White quiet zone
+   (2-module border from the encoder) on a white plate keeps it
+   scannable against the dark card; modules are drawn at an
+   integer cell size so edges stay crisp. */
+try {
+const qr = encodeQr(d.url, { ecc: 'M', border: 2 });
+const plate = 168;
+const cell = Math.floor(plate / qr.size);
+const qrPx = cell * qr.size;
+const qx = W - PAD - plate;
+const qy = fy + 24;
+ctx.fillStyle = '#ffffff';
+ctx.fillRect(qx, qy, plate, plate);
+ctx.fillStyle = '#000000';
+const ox = qx + Math.floor((plate - qrPx) / 2);
+const oy = qy + Math.floor((plate - qrPx) / 2);
+for (let r = 0; r < qr.size; r++)
+for (let c = 0; c < qr.size; c++)
+if (qr.data[r][c]) ctx.fillRect(ox + c * cell, oy + r * cell, cell, cell);
+} catch { /* URL too long to encode: card still shares without QR */ }
 
 return new Promise((resolve) => cv.toBlob(resolve, 'image/png'));
 }
