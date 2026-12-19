@@ -66,8 +66,13 @@ const alternates = Object.entries(metadata.alternates.languages).filter(
 const KEYWORDS =
   'EVA,EVA檔案,EVA Archive,資訊,非官方,新世紀福音戰士,Neon Genesis Evangelion,エヴァンゲリオン,劇情解析,人物解析,逐集導讀,使徒,初號機,綾波麗,明日香,碇真嗣,人類補完計劃,死海文書,生命之樹,朗基努斯之槍,莉莉絲,舊劇場版,新劇場版,名場面,名台詞,庵野秀明,王立宇宙軍,藍寶石之謎,新哥斯拉,新超人,新幪面超人';
 
+/* The single WebSite node for the subdomain, emitted only on the
+   root homepage below: Google takes one site name per subdomain
+   from the root URI, and `name` + `url` are both required.
+   Alternate names are the localised site names in preference
+   order, with the subdomain itself as the last fallback. */
 const SITE_JSON_LD =
-  '{"@context":"https://schema.org","@type":"WebSite","name":"EVA Archive","alternateName":["EVA 檔案","EVA 档案","EVA アーカイブ","EVA 아카이브","Archivo EVA","Archives EVA"],"inLanguage":["en","zh-Hant","yue","zh-Hans","ja","ko","es","fr"],"description":"EVA Archive: an unofficial Evangelion archive covering the TV series, original films and Rebuild films — story and episode guides, characters, codex, iconic scenes, music, latest news and official channels. Not affiliated with khara, GAINAX or other official bodies.","about":{"@type":"TVSeries","name":"新世紀福音戰士","alternateName":["Neon Genesis Evangelion","新世紀エヴァンゲリオン"]},"hasPart":[{"@type":"WebPage","name":"About"},{"@type":"WebPage","name":"Story Chapters"},{"@type":"WebPage","name":"TV Episode Guide"},{"@type":"WebPage","name":"Rebuild Films Guide"},{"@type":"WebPage","name":"Where to Watch & Versions"},{"@type":"WebPage","name":"Angels, EVAs, Organisations & Locations"},{"@type":"WebPage","name":"Character Analysis"},{"@type":"WebPage","name":"Iconic Scenes & Lines"},{"@type":"WebPage","name":"Music & Playlist"},{"@type":"WebPage","name":"EVA Quiz"},{"@type":"WebPage","name":"Analysis"},{"@type":"WebPage","name":"Religious & Philosophical Symbols"},{"@type":"WebPage","name":"Hideaki Anno’s Works"},{"@type":"WebPage","name":"Manga & Spin-offs"},{"@type":"WebPage","name":"Trivia & Behind the Scenes"},{"@type":"WebPage","name":"Sources & Verification"},{"@type":"WebPage","name":"Official Channels"},{"@type":"WebPage","name":"Latest News"}]}';
+  '{"@context":"https://schema.org","@type":"WebSite","@id":"https://eva.huanxiang.io/#website","name":"EVA Archive","url":"https://eva.huanxiang.io/","alternateName":["EVA 檔案","EVA 档案","EVA アーカイブ","EVA 아카이브","Archivo EVA","Archives EVA","eva.huanxiang.io"],"inLanguage":["en","zh-Hant","yue","zh-Hans","ja","ko","es","fr"],"description":"EVA Archive: an unofficial Evangelion archive covering the TV series, original films and Rebuild films — story and episode guides, characters, codex, iconic scenes, music, latest news and official channels. Not affiliated with khara, GAINAX or other official bodies.","about":{"@type":"TVSeries","name":"新世紀福音戰士","alternateName":["Neon Genesis Evangelion","新世紀エヴァンゲリオン"]},"hasPart":[{"@type":"WebPage","name":"About"},{"@type":"WebPage","name":"Story Chapters"},{"@type":"WebPage","name":"TV Episode Guide"},{"@type":"WebPage","name":"Rebuild Films Guide"},{"@type":"WebPage","name":"Where to Watch & Versions"},{"@type":"WebPage","name":"Angels, EVAs, Organisations & Locations"},{"@type":"WebPage","name":"Character Analysis"},{"@type":"WebPage","name":"Iconic Scenes & Lines"},{"@type":"WebPage","name":"Music & Playlist"},{"@type":"WebPage","name":"EVA Quiz"},{"@type":"WebPage","name":"Analysis"},{"@type":"WebPage","name":"Religious & Philosophical Symbols"},{"@type":"WebPage","name":"Hideaki Anno’s Works"},{"@type":"WebPage","name":"Manga & Spin-offs"},{"@type":"WebPage","name":"Trivia & Behind the Scenes"},{"@type":"WebPage","name":"Sources & Verification"},{"@type":"WebPage","name":"Official Channels"},{"@type":"WebPage","name":"Latest News"}]}';
 
 const jsonLdText = (data: object) =>
   JSON.stringify(data).replace(/</g, '\\u003c');
@@ -170,7 +175,7 @@ const jsonLdText = (data: object) =>
         </Fragment>
       )
     }
-    {view === 'home' && (
+    {view === 'home' && lang === 'en' && (
       <script type="application/ld+json" set:html={SITE_JSON_LD} />
     )}
     {
