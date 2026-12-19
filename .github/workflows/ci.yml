@@ -68,3 +68,12 @@ jobs:
       - run: npm test
       # Second encoding check on the built output, before anything deploys.
       - run: node scripts/check-encoding.mjs dist
+      # Headless-Chromium interaction tests against dist/ (the
+      # suite serves dist itself; external requests are aborted
+      # inside it). The runner image ships Chrome; point
+      # playwright-core at it via CHROME_PATH.
+      - name: Interactive tests
+        run: |
+          CHROME_PATH=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser)
+          echo "Using Chrome at $CHROME_PATH"
+          CHROME_PATH="$CHROME_PATH" npm run test:interactive

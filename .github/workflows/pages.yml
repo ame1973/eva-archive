@@ -85,13 +85,39 @@ jobs:
         run: |
           bytes=$(du -sb dist | cut -f1)
           files=$(find dist -type f | wc -l)
+          # Per-category breakdown so growth is attributable:
+          # HTML pages, in-repo images, and the generated JSON
+          # (search index, list shards, bookmark data).
+          breakdown=$(find dist -type f -printf '%s %p\n' | awk '
+            {
+              size = $1; path = substr($0, length($1) + 2);
+              sub(/^dist\//, "", path);
+              if (path ~ /\.html$/) cat = "HTML";
+              else if (path ~ /^data\/search\//) cat = "Search index";
+              else if (path ~ /^data\/list\//) cat = "List shards";
+              else if (path ~ /^data\/bookmarks\//) cat = "Bookmarks";
+              else if (path ~ /\.(webp|png|jpe?g|svg|ico|gif|avif)$/) cat = "Images";
+              else cat = "Other";
+              bytes[cat] += size; count[cat]++;
+            }
+            END {
+              split("HTML,Images,Search index,List shards,Bookmarks,Other", order, ",");
+              for (i in order) {
+                cat = order[i];
+                printf "| %s | %d | %.2f MB |\n", cat, count[cat], bytes[cat] / 1000000;
+              }
+            }')
           {
             echo "## Astro dist report"
             echo ""
             echo "- Build time: ${BUILD_SECONDS}s"
             echo "- Total: $bytes bytes ($(du -sh dist | cut -f1), $files files)"
-            echo "- HTML: $(find dist -name '*.html' | wc -l) files"
+            echo ""
+            echo "| Category | Files | Size |"
+            echo "| --- | ---: | ---: |"
+            echo "$breakdown"
           } >> "$GITHUB_STEP_SUMMARY"
+          echo "$breakdown"
           if [ "$bytes" -ge 950000000 ]; then
             echo "::error::dist is $bytes bytes, over the 950 MB gate (GitHub Pages limit 1 GB)"
             exit 1
