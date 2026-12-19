@@ -56,11 +56,12 @@ const robots = metadata.robots.index
   : 'noindex,follow';
 const canonical = absoluteUrl(metadata.alternates.canonical);
 const ogImage = og.images[0];
-/* Slim pages omit the x-default alternate (optional; the eight
-   language alternates plus canonical carry the cluster). */
-const alternates = Object.entries(metadata.alternates.languages).filter(
-  ([hreflang]) => !slim || hreflang !== 'x-default',
-);
+/* Every page, slim included, carries the full hreflang cluster
+   with x-default and the complete OG set (og:description,
+   og:url, og:locale): restored 2026-12-20, reversing the earlier
+   size saving, so share scrapers and language selection see the
+   same metadata on detail pages as on view pages. */
+const alternates = Object.entries(metadata.alternates.languages);
 
 const KEYWORDS =
   'EVA,EVA檔案,EVA Archive,資訊,非官方,新世紀福音戰士,Neon Genesis Evangelion,エヴァンゲリオン,劇情解析,人物解析,逐集導讀,使徒,初號機,綾波麗,明日香,碇真嗣,人類補完計劃,死海文書,生命之樹,朗基努斯之槍,莉莉絲,舊劇場版,新劇場版,名場面,名台詞,庵野秀明,王立宇宙軍,藍寶石之謎,新哥斯拉,新超人,新幪面超人';
@@ -121,14 +122,9 @@ const jsonLdText = (data: object) =>
     <meta property="og:type" content={og.type} />
     {!slim && <meta property="og:site_name" content={og.siteName} />}
     <meta property="og:title" content={og.title} />
-    {
-      /* Slim pages omit og:description: scrapers fall back to the
-         meta description above, and repeating it in ~36k pages
-         cost several MB of dist. */
-      !slim && <meta property="og:description" content={og.description} />
-    }
-    {!slim && <meta property="og:url" content={og.url} />}
-    {!slim && <meta property="og:locale" content={og.locale} />}
+    <meta property="og:description" content={og.description} />
+    <meta property="og:url" content={og.url} />
+    <meta property="og:locale" content={og.locale} />
     {
       ogImage && (
         <meta property="og:image" content={absoluteUrl(ogImage.url)} />
