@@ -157,6 +157,13 @@ for (const {file,id,r} of records('news')) {
       errors.push(`${file}: coverage.imagesOmitted cites a retrieval failure — retry via raw HTML/direct image URLs, or leave pending re-audit`);
     if (r.coverage.detailsChecked !== true)
       errors.push(`${file}: coverage.detailsChecked must be true once audited`);
+    /* Image-drop evidence (2026-12-19 ABEMA incident): removing an
+       existing image or lowering sourceImages needs the evidence
+       note to name the og:image and header checks; the drop itself
+       is gated by scripts/check-image-drops.mjs before commit. */
+    if (/image-drop-evidence:/i.test(r.coverage.imagesOmitted || '') &&
+        !(/og:image/i.test(r.coverage.imagesOmitted) && /header/i.test(r.coverage.imagesOmitted)))
+      errors.push(`${file}: image-drop-evidence must state og:image and header were checked`);
   }
 }
 for (const {file,id,r} of records('collab')) {

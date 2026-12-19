@@ -18,7 +18,8 @@
     "generate": "node scripts/generate-shortlinks.mjs && node scripts/generate-bookmarks.mjs && node scripts/generate-news-dict.mjs && node scripts/generate-runtime-dict.mjs && node scripts/generate-search-shards.mjs && node scripts/generate-list-shards.mjs",
     "dev:next": "next dev",
     "build:next": "npm run generate && next build && node scripts/generate-redirects.mjs && node scripts/generate-sitemap-index.mjs",
-    "start:next": "next start"
+    "start:next": "next start",
+    "check:images": "node scripts/check-image-drops.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^6.22.0",
