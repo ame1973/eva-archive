@@ -122,7 +122,7 @@ function injectOverlays(): void {
     '<div class="lbstage" id="lbStage">' +
     '<button class="lbnav lbprev" id="lbPrev" aria-label="' + escHtml(t('ui.lbPrev')) +
     '" style="display: none">‹</button>' +
-    '<img id="lbImg" alt="" />' +
+    '<img id="lbImg" alt="" draggable="false" />' +
     '<button class="lbnav lbnext" id="lbNext" aria-label="' + escHtml(t('ui.lbNext')) +
     '" style="display: none">›</button>' +
     '</div><p class="lbcap" id="lbCap"></p></div>';
@@ -649,6 +649,13 @@ function openLb(img: HTMLImageElement): void {
 function closeLb(): void {
   lightbox = null;
   document.body.style.overflow = '';
+  const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
+  if (lbImg) {
+    lbImg.style.transition = '';
+    lbImg.style.transform = '';
+    lbImg.style.opacity = '';
+    lbImg.classList.remove('lb-in-next', 'lb-in-prev');
+  }
   renderLightbox();
   const back = lbReturnFocus as HTMLElement | null;
   if (back?.focus) back.focus();
@@ -660,6 +667,17 @@ function stepLb(d: number): void {
       idx: (lightbox.idx + d + lightbox.list.length) % lightbox.list.length,
     };
     renderLightbox();
+    /* Clear any swipe-drag offset, then slide the new image in
+       from the side it came from. */
+    const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
+    if (lbImg) {
+      lbImg.style.transition = '';
+      lbImg.style.transform = '';
+      lbImg.style.opacity = '';
+      lbImg.classList.remove('lb-in-next', 'lb-in-prev');
+      void lbImg.offsetWidth;
+      lbImg.classList.add(d > 0 ? 'lb-in-next' : 'lb-in-prev');
+    }
   }
 }
 document.addEventListener('click', (e) => {
@@ -722,23 +740,158 @@ document.getElementById('lbNext')?.addEventListener('click', (e) => {
 });
 {
   const box = document.getElementById('lightbox');
-  let touch: { x: number; y: number } | null = null;
+  const lbImg = document.getElementById('lbImg') as HTMLImageElement | null;
+  /* A swipe that ends on the stage background would otherwise
+     fire a click there and close the lightbox it just paged. */
+  let suppressClick = false;
   box?.addEventListener('click', (e) => {
+    if (suppressClick) {
+      suppressClick = false;
+      return;
+    }
     if (e.target === e.currentTarget || (e.target as Element).id === 'lbStage') {
       closeLb();
     }
   });
-  box?.addEventListener('touchstart', (e) => {
-    touch = { x: e.changedTouches[0].clientX, y: e.changedTouches[0].clientY };
-  });
+
+  /* Mouse wheel / trackpad scroll pages through the gallery:
+     down or right is next, up or left is previous. Deltas are
+     accumulated so trackpads (many small events) and notched
+     wheels (one large event) both take one deliberate scroll
+     per image, and a short lock after each step swallows
+     trackpad inertia. Ctrl+wheel stays browser zoom. */
+  let wheelAcc = 0;
+  let wheelAt = 0;
+  let wheelLockUntil = 0;
+  box?.addEventListener(
+    'wheel',
+    (e) => {
+      if (!lightbox || e.ctrlKey) return;
+      e.preventDefault();
+      if (lightbox.list.length < 2) return;
+      const now = performance.now();
+      if (now < wheelLockUntil) return;
+      const unit =
+        e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? window.innerHeight : 1;
+      const delta =
+        (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) *
+        unit;
+      if (now - wheelAt > 250) wheelAcc = 0;
+      wheelAt = now;
+      wheelAcc += delta;
+      if (Math.abs(wheelAcc) >= 40) {
+        stepLb(wheelAcc > 0 ? 1 : -1);
+        wheelAcc = 0;
+        wheelLockUntil = now + 320;
+      }
+    },
+    { passive: false },
+  );
+
+  /* Touch swipe with drag-follow: the image tracks the finger
+     once the gesture commits to an axis, a short flick pages
+     even under the distance threshold, anything less snaps
+     back, and a downward drag past the threshold closes.
+     `touch-action: none` on the lightbox (base.css) keeps the
+     browser from stealing the gesture for scrolling or
+     pull-to-refresh; multi-touch is left alone. */
+  interface TouchTrack {
+    id: number;
+    x: number;
+    y: number;
+    t: number;
+    axis: '' | 'x' | 'y';
+  }
+  let touch: TouchTrack | null = null;
+  const resetDrag = (animate: boolean): void => {
+    if (!lbImg) return;
+    lbImg.style.transition = animate
+      ? 'transform .22s ease, opacity .22s ease'
+      : '';
+    lbImg.style.transform = '';
+    lbImg.style.opacity = '';
+  };
+  box?.addEventListener(
+    'touchstart',
+    (e) => {
+      if (e.touches.length !== 1) {
+        touch = null;
+        resetDrag(true);
+        return;
+      }
+      const t = e.changedTouches[0];
+      touch = {
+        id: t.identifier,
+        x: t.clientX,
+        y: t.clientY,
+        t: performance.now(),
+        axis: '',
+      };
+      if (lbImg) lbImg.style.transition = '';
+    },
+    { passive: true },
+  );
+  box?.addEventListener(
+    'touchmove',
+    (e) => {
+      if (!touch || !lbImg) return;
+      const t = Array.from(e.changedTouches).find(
+        (c) => c.identifier === touch!.id,
+      );
+      if (!t) return;
+      const dx = t.clientX - touch.x;
+      const dy = t.clientY - touch.y;
+      if (!touch.axis) {
+        if (Math.max(Math.abs(dx), Math.abs(dy)) < 10) return;
+        touch.axis = Math.abs(dx) >= Math.abs(dy) ? 'x' : 'y';
+      }
+      if (touch.axis === 'x') {
+        e.preventDefault();
+        /* Resistance when there is nothing to page to. */
+        const single = !lightbox || lightbox.list.length < 2;
+        lbImg.style.transform = `translateX(${single ? dx * 0.25 : dx}px)`;
+        lbImg.style.opacity = String(
+          Math.max(0.35, 1 - Math.abs(dx) / 600),
+        );
+      } else if (dy > 0) {
+        e.preventDefault();
+        lbImg.style.transform = `translateY(${dy}px)`;
+        lbImg.style.opacity = String(Math.max(0.25, 1 - dy / 500));
+      }
+    },
+    { passive: false },
+  );
   box?.addEventListener('touchend', (e) => {
     if (!touch) return;
-    const dx = e.changedTouches[0].clientX - touch.x;
-    const dy = e.changedTouches[0].clientY - touch.y;
+    const track = touch;
     touch = null;
-    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+    const t = Array.from(e.changedTouches).find(
+      (c) => c.identifier === track.id,
+    );
+    if (!t) {
+      resetDrag(true);
+      return;
+    }
+    const dx = t.clientX - track.x;
+    const dy = t.clientY - track.y;
+    const vx = dx / Math.max(1, performance.now() - track.t);
+    if (track.axis === 'x' && Math.abs(dx) > 10) suppressClick = true;
+    if (
+      track.axis === 'x' &&
+      (Math.abs(dx) > 56 || (Math.abs(dx) > 24 && Math.abs(vx) > 0.35))
+    ) {
       stepLb(dx < 0 ? 1 : -1);
-    } else if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.4) closeLb();
+    } else if (track.axis === 'y' && dy > 90) {
+      suppressClick = true;
+      resetDrag(false);
+      closeLb();
+    } else {
+      resetDrag(true);
+    }
+  });
+  box?.addEventListener('touchcancel', () => {
+    touch = null;
+    resetDrag(true);
   });
 }
 
