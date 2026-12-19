@@ -11,6 +11,7 @@
  * Server-only; idempotent.
  */
 import { imageSize } from './image-size';
+import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';
 
 function srcOf(imgTag: string): string | null {
   const m = imgTag.match(/\bsrc="([^"]+)"/);
@@ -18,13 +19,20 @@ function srcOf(imgTag: string): string | null {
 }
 
 /** Add width/height attributes (natural-ratio hint, no layout
- *  jump) unless the tag already carries them. */
-function withDims(imgTag: string): string {
-  if (/\bwidth="/.test(imgTag)) return imgTag;
-  const src = srcOf(imgTag);
+ *  jump) unless the tag already carries them, and point shard
+ *  images at the responsive derivative pair for the slot
+ *  (lib/cdn-image.ts). Tags that already carry a srcset are
+ *  left alone. */
+function withDims(imgTag: string, sizes: string): string {
+  let out = imgTag;
+  const src = srcOf(out);
+  if (src && !/\bsrcset="/.test(out)) {
+    out = out.replace(/\bsrc="[^"]+"/, responsiveAttrs(src, sizes));
+  }
+  if (/\bwidth="/.test(out)) return out;
   const dim = src ? imageSize(src) : null;
-  if (!dim) return imgTag;
-  return imgTag.replace(
+  if (!dim) return out;
+  return out.replace(
     /<img\b/,
     `<img width="${dim[0]}" height="${dim[1]}"`,
   );
@@ -45,8 +53,8 @@ export function uncroppedCardImages(html: string): string {
       if (!src) return open + img;
       return (
         open +
-        `<figure class="coverimg" style="--img:url('${src}')">` +
-        withDims(img) +
+        `<figure class="coverimg" style="--img:url('${thumbUrl(src)}')">` +
+        withDims(img, IMG_SIZES.cover) +
         '</figure>'
       );
     },
@@ -64,8 +72,8 @@ export function uncroppedCardImages(html: string): string {
           const src = srcOf(img);
           if (!src) return _m;
           return (
-            `<figure>${ws}<span class="galimg" style="--img:url('${src}')">` +
-            withDims(img) +
+            `<figure>${ws}<span class="galimg" style="--img:url('${thumbUrl(src)}')">` +
+            withDims(img, IMG_SIZES.gallery) +
             '</span>'
           );
         },
@@ -83,7 +91,7 @@ export function uncroppedCardImages(html: string): string {
         .replace(/<figure>(<img\b[^>]*>)/g, (_m, img: string) => {
           const src = srcOf(img);
           if (!src) return _m;
-          return `<figure style="--img:url('${src}')">` + withDims(img);
+          return `<figure style="--img:url('${thumbUrl(src)}')">` + withDims(img, IMG_SIZES.strip);
         })
         /* People/scene strips carry bare <img> children: wrap
            each in the same blurred-backdrop figure. */
@@ -91,8 +99,8 @@ export function uncroppedCardImages(html: string): string {
           const src = srcOf(img);
           if (!src) return _m;
           return (
-            `<figure style="--img:url('${src}')">` +
-            withDims(img) +
+            `<figure style="--img:url('${thumbUrl(src)}')">` +
+            withDims(img, IMG_SIZES.strip) +
             '</figure>'
           );
         }),

@@ -13,6 +13,7 @@ import type { LocalizedText } from './i18n';
 import newsSearchIdx from '../data/news-search-idx.json';
 import { slugFor } from './slugs';
 import { imageSize } from './image-size';
+import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';
 import { dateLineHtml, dateSortKey, type EventPeriod, type PublishedStatus, type SourceRef } from './dates';
 
 /**
@@ -174,8 +175,8 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
     const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
     out.push(
       full
-        ? `        <figure class="cardimg detailcover" style="--img:url('${esc(src)}')"><img src="${esc(src)}"${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" data-lb-cover="1" loading="lazy" decoding="async"></figure>`
-        : `        <figure class="cardimg" style="--img:url('${esc(src)}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${esc(src)}"${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
+        ? `        <figure class="cardimg detailcover" style="--img:url('${esc(thumbUrl(src))}')"><img ${responsiveAttrs(src, IMG_SIZES.detailHero)}${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" data-lb-cover="1" loading="lazy" decoding="async"></figure>`
+        : `        <figure class="cardimg" style="--img:url('${esc(thumbUrl(src))}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img ${responsiveAttrs(src, IMG_SIZES.newsCard)}${dimAttrs} alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   } else if (!full) {
     /* No source image (most records): the list card shows the
@@ -219,17 +220,21 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
        one gallery browsed in sequence. No link wrapper: the
        shell lightbox opens .view images in place with
        prev/next. List cards keep the single main image. */
+    const galFig = (src: string, altKey: string): string => {
+      const dim = imageSize(src);
+      const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
+      return `<figure><img ${responsiveAttrs(src, IMG_SIZES.detailGrid)}${dimAttrs} alt="${esc(en(altKey))}" data-i18n-alt="nw.r.${rid}.${altKey}" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${rid}.${altKey}">${esc(en(altKey))}</span></figcaption></figure>`;
+    };
     const coverFig = r.image
-      ? `<figure><img src="${esc(r.image.startsWith('assets/') ? '/' + r.image : r.image)}" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${rid}.t">${esc(en('t'))}</span></figcaption></figure>`
+      ? galFig(r.image.startsWith('assets/') ? '/' + r.image : r.image, 't')
       : '';
     const figs =
       coverFig +
       r.images
-      .map((im) => {
-        const src = im.src.startsWith('assets/') ? '/' + im.src : im.src;
-        return `<figure><img src="${esc(src)}" alt="${esc(en(im.altKey))}" data-i18n-alt="nw.r.${rid}.${im.altKey}" loading="lazy" decoding="async"><figcaption><span data-i18n="nw.r.${rid}.${im.altKey}">${esc(en(im.altKey))}</span></figcaption></figure>`;
-      })
-      .join('');
+        .map((im) =>
+          galFig(im.src.startsWith('assets/') ? '/' + im.src : im.src, im.altKey),
+        )
+        .join('');
     out.push(`        <div class="newsgallery">${figs}</div>`);
   }
   const pts = full

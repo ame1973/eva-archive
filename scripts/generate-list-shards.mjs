@@ -192,7 +192,7 @@ const news = loadRecords(path.join(root, 'data', 'news')).sort(
             publishedAt, releaseAt, publishedStatus, eventPeriod,
             title, org, short, images, imageTotal]
    eventPeriod is [start, end] or null; images are
-   [src, strip, alt] tuples, trimmed to the first two (list
+   [src, strip, alt, size] tuples, trimmed to the first two (list
    cards show at most two; imageTotal feeds the "+N" badge and
    the rest live on the detail page). No sources: list cards
    never show them (detail pages carry sources with
@@ -255,6 +255,7 @@ function collabItem(r, li) {
       im.src,
       im.strip ?? 0,
       pick(r.i18n[im.altKey], li) || im.alt || '',
+      imageSize(im.src),
     ]),
     (r.images ?? []).length,
   ];
