@@ -65,7 +65,7 @@ export interface NewsRecord {
   updatedAt?: string | null;
   /** Date this record's page was first published on this site
    *  (YYYY-MM-DD), stamped at creation from 2026-12-20 on;
-   *  absent on older records. Article datePublished only. */
+   *  absent on older records. Fallback datePublished only. */
   addedAt?: string | null;
   /** Event/sale/exhibition period, when confirmed; else null. */
   eventPeriod: EventPeriod | null;
