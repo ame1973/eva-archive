@@ -2,6 +2,12 @@ name: Deploy to GitHub Pages
 
 # Astro static build: validate data, build into dist/, run the
 # static-output test suite, then publish dist/ to GitHub Pages.
+# The build-generated JSON data (search/list shards, bookmark
+# metadata, sidebar pools) is deployed separately to the data
+# CDN (Cloudflare Pages, data.cdn.huanxiang.io) under a
+# content-hashed /v1/<hash>/ directory, and dist/ ships without
+# it; the client fetches it cross-origin via the DATA_BASE
+# embedded at build time (lib/data-base.ts).
 # cancel-in-progress stays false and the deploy timeout stays
 # 600000 (owner's explicit settings — do not change).
 on:
@@ -46,6 +52,18 @@ jobs:
           key: ${{ runner.os }}-image-opt-${{ hashFiles('public/assets/images/**') }}
           restore-keys: |
             ${{ runner.os }}-image-opt-
+      # Previous data CDN versions, retained so pages cached from
+      # the last few deploys keep reading their data version. The
+      # key is unique per run so the refreshed cache always saves;
+      # restore-keys picks up the most recent one. A cache miss is
+      # fine: only the current version deploys (stage-data-cdn.mjs
+      # never fails on cache problems).
+      - uses: actions/cache@v6
+        with:
+          path: .cache/data-cdn
+          key: ${{ runner.os }}-eva-data-versions-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-eva-data-versions-
       - run: npm ci --prefer-offline --no-audit --no-fund
       # Shippori subsets cover only the site charset. If a content
       # batch introduced new characters, regenerate them in this
@@ -70,38 +88,113 @@ jobs:
           fi
       - run: npm run validate
       - run: npm run check:encoding
-      - name: Build (Astro)
+      # Two Astro builds: the sidebar pools are an Astro endpoint
+      # (src/pages/data/side/), so the complete data tree only
+      # exists after a build — but its content hash must be known
+      # before the final build embeds DATA_BASE. The first build
+      # therefore only produces the data tree to hash and stage;
+      # the second is the shipped site. The hash check between
+      # them proves the shipped build's data is the staged data.
+      - name: Generate data and probe build
         run: |
           start=$(date +%s)
-          npm run build
-          echo "BUILD_SECONDS=$(( $(date +%s) - start ))" >> "$GITHUB_ENV"
-      - run: npm test
+          echo "BUILD_START=$start" >> "$GITHUB_ENV"
+          npm run generate
+          npx astro build --outDir .cache/data-probe-dist
+      - name: Stage data CDN deployment
+        id: stage
+        run: |
+          node scripts/stage-data-cdn.mjs .cache/data-probe-dist/data .cache/data-staging --cache .cache/data-cdn
+          rm -rf .cache/data-probe-dist
+      - name: Build (Astro, data CDN base embedded)
+        env:
+          DATA_BASE: ${{ steps.stage.outputs.data_base }}
+        run: |
+          npx astro build
+          node scripts/generate-redirects.mjs dist
+          node scripts/generate-sitemap-index.mjs dist
+          staged='${{ steps.stage.outputs.hash }}'
+          built=$(node scripts/stage-data-cdn.mjs --print-hash dist/data)
+          if [ "$built" != "$staged" ]; then
+            echo "::error::dist/data hash $built does not match staged data version $staged"
+            exit 1
+          fi
+          echo "BUILD_SECONDS=$(( $(date +%s) - BUILD_START ))" >> "$GITHUB_ENV"
+      - name: Static tests
+        env:
+          DATA_BASE: ${{ steps.stage.outputs.data_base }}
+        run: npm test
+      # Deploy the data before the site that references it. If
+      # this fails the workflow fails and no HTML pointing at
+      # missing data is published. Wrangler is pinned; the token
+      # comes from repository secrets and is never printed.
+      - name: Deploy data to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@4.176.0 pages project list | grep -F huanxiang-eva-data
+          npx --yes wrangler@4.176.0 pages deploy .cache/data-staging --project-name=huanxiang-eva-data --branch=main --commit-dirty=true
+      # Verify the deployment itself on the pages.dev hostname
+      # (the custom domain's DNS is managed outside CI): the
+      # versioned manifest answers 200 with immutable caching and
+      # the site-scoped CORS header, and current.json points at
+      # this version with a short cache lifetime.
+      - name: Verify data deployment
+        env:
+          DATA_HASH: ${{ steps.stage.outputs.hash }}
+        run: |
+          base="https://huanxiang-eva-data.pages.dev/v1/$DATA_HASH"
+          for attempt in $(seq 1 24); do
+            headers=$(curl -sS -I -H 'Origin: https://eva.huanxiang.io' "$base/search/en/manifest.json" || true)
+            if echo "$headers" | grep -qi '^HTTP/.* 200'; then break; fi
+            echo "attempt $attempt: manifest not ready yet"
+            sleep 5
+          done
+          echo "$headers"
+          echo "$headers" | grep -qi '^HTTP/.* 200'
+          echo "$headers" | grep -qi '^access-control-allow-origin: https://eva.huanxiang.io'
+          echo "$headers" | grep -qi '^cache-control:.*immutable'
+          current_headers=$(curl -sS -I -H 'Origin: https://eva.huanxiang.io' 'https://huanxiang-eva-data.pages.dev/v1/current.json')
+          echo "$current_headers"
+          echo "$current_headers" | grep -qi '^access-control-allow-origin: https://eva.huanxiang.io'
+          echo "$current_headers" | grep -qi '^cache-control:.*max-age=60'
+          curl -sS 'https://huanxiang-eva-data.pages.dev/v1/current.json' | grep -F "\"version\": \"$DATA_HASH\""
+      # The data now lives on the CDN; dist/ ships without it.
+      - name: Remove data tree from dist
+        env:
+          DATA_BASE: ${{ steps.stage.outputs.data_base }}
+        run: |
+          grep -rlF "$DATA_BASE" dist/_astro | grep -q .
+          rm -rf dist/data
+          test ! -e dist/data
       # Second encoding check on the built output, before anything deploys.
       - run: node scripts/check-encoding.mjs dist
       # GitHub Pages publishes at most 1 GB. Report the apparent
       # byte size, warn from 850 MB and fail before upload from
       # 950 MB so growth is caught while there is still headroom.
       - name: Dist size report and gate
+        env:
+          DATA_BASE: ${{ steps.stage.outputs.data_base }}
+          DATA_FILES: ${{ steps.stage.outputs.files }}
+          DATA_BYTES: ${{ steps.stage.outputs.bytes }}
         run: |
           bytes=$(du -sb dist | cut -f1)
           files=$(find dist -type f | wc -l)
-          # Per-category breakdown so growth is attributable:
-          # HTML pages, in-repo images, and the generated JSON
-          # (search index, list shards, bookmark data).
+          # Per-category breakdown so growth is attributable. The
+          # generated JSON data is no longer in dist (it deploys
+          # to the data CDN); it is reported separately below.
           breakdown=$(find dist -type f -printf '%s %p\n' | awk '
             {
               size = $1; path = substr($0, length($1) + 2);
               sub(/^dist\//, "", path);
               if (path ~ /\.html$/) cat = "HTML";
-              else if (path ~ /^data\/search\//) cat = "Search index";
-              else if (path ~ /^data\/list\//) cat = "List shards";
-              else if (path ~ /^data\/bookmarks\//) cat = "Bookmarks";
               else if (path ~ /\.(webp|png|jpe?g|svg|ico|gif|avif)$/) cat = "Images";
               else cat = "Other";
               bytes[cat] += size; count[cat]++;
             }
             END {
-              split("HTML,Images,Search index,List shards,Bookmarks,Other", order, ",");
+              split("HTML,Images,Other", order, ",");
               for (i in order) {
                 cat = order[i];
                 printf "| %s | %d | %.2f MB |\n", cat, count[cat], bytes[cat] / 1000000;
@@ -112,6 +205,7 @@ jobs:
             echo ""
             echo "- Build time: ${BUILD_SECONDS}s"
             echo "- Total: $bytes bytes ($(du -sh dist | cut -f1), $files files)"
+            echo "- Data CDN: $DATA_BASE ($DATA_FILES files, $DATA_BYTES bytes, not in dist)"
             echo ""
             echo "| Category | Files | Size |"
             echo "| --- | ---: | ---: |"
