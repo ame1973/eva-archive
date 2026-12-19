@@ -134,6 +134,22 @@ ok(
   'bookmark ids not fetched without saved bookmarks',
 );
 
+/* Solid goto links keep black text on the orange background, even
+   inside .note panels whose link rule outranks .gotobtn. */
+const solidGoto = await page.evaluate(() =>
+  [...document.querySelectorAll('a.gotobtn:not(.ghost)')].map((el) => {
+    const cs = getComputedStyle(el);
+    return { color: cs.color, bg: cs.backgroundColor };
+  }),
+);
+ok(
+  solidGoto.length > 0 &&
+    solidGoto.every(
+      ({ color, bg }) => color === 'rgb(0, 0, 0)' && color !== bg,
+    ),
+  'solid goto links render black text on orange (home)',
+);
+
 /* Home hero cover is background: not a zoom target, no lightbox. */
 const heroImg = page.locator('.hero > img');
 ok(

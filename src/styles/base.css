@@ -57,6 +57,10 @@ nav.mainnav .subrow a{display:flex;align-items:center;justify-content:center}
 .pagehead .subrow a,.footnav a{display:inline-flex;align-items:center}
 .crumb a{display:inline-block}
 a.gotobtn{display:inline-block}
+/* Solid goto links keep black text: container link rules such as
+   .note a (higher specificity than .gotobtn) would otherwise paint
+   them orange on the orange background. */
+a.gotobtn:not(.ghost){color:#000}
 
 /* ---------- Navigation: 5 main groups + sub nav (NERV control panel) ---------- */
 nav.mainnav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--navbg);
