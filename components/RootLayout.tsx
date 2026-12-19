@@ -71,6 +71,19 @@ export const ROOT_METADATA: Metadata = {
   },
 };
 
+const FONT_HREF: Record<Lang, string> = {
+  en: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap',
+  'zh-Hant':
+    'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap',
+  yue: 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap',
+  'zh-Hans':
+    'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900&display=swap',
+  ja: 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&display=swap',
+  ko: 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap',
+  es: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap',
+  fr: 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap',
+};
+
 export const ROOT_VIEWPORT: Viewport = {
   width: 'device-width',
   initialScale: 1,
@@ -123,6 +136,13 @@ export default function RootLayout({
   return (
     <html lang={lang} data-lang={lang} suppressHydrationWarning>
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        {/* Only this language's families: loading TC+SC+JP+KR on every
+            page was a render-blocking stylesheet for fonts most
+            readers never use. CJK serif headings keep their face;
+            Latin pages keep the TC serif for CJK names/quotes. */}
+        <link href={FONT_HREF[lang]} rel="stylesheet" />
         <link
           rel="alternate"
           type="application/rss+xml"
