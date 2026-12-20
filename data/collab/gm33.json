@@ -1,102 +1,292 @@
 {
- "id": "gm33",
- "category": "games",
- "order": 77,
- "regions": [
-  "jp",
-  "cn",
-  "global"
- ],
- "search": "EVA 影響 Dragon Raja 白貓計劃 Shironeko 聯乘 |cat.impact",
- "searchIdx": 747,
- "unconfirmed": false,
- "titleFallback": "《龍族幻想》與《白貓計劃》聯乘（2021）",
- "images": [
-  {
-   "src": "/assets/images/img-b2e5c8f1c0.webp",
-   "alt": "《龍族幻想》與《白貓計劃》聯乘（2021） — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://prtimes.jp/main/html/rd/p/000000096.000047942.html",
-   "label": "Tencent Games 公式新聞稿",
-   "publishedAt": null
+  "id": "gm33",
+  "category": "games",
+  "order": 77,
+  "regions": [
+    "jp",
+    "cn",
+    "global"
+  ],
+  "search": "EVA 影響 Dragon Raja 白貓計劃 Shironeko 聯乘 |cat.impact 白猫プロジェクト NEW WORLD'S Shironeko 碧海のサマーフェス 碧海夏日祭 COLOPL コロプラ @wcat_project 水着 モードチェンジ|cat.collab",
+  "searchIdx": 747,
+  "unconfirmed": false,
+  "titleFallback": "《龍族幻想》與《白貓計劃》聯乘及 2024 年白貓復刻（2021–2024）",
+  "images": [
+    {
+      "src": "/assets/images/img-b2e5c8f1c0.webp",
+      "alt": "《龍族幻想》與《白貓計劃》聯乘（2021） — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2d692fef2a1dcfe2dcf13a47400cf910.webp",
+      "alt": "「碧海夏日祭」主視覺：五人泳裝造型",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c27109118e90c6cbc58ca34b0b621af7.webp",
+      "alt": "碇真嗣戰鬥服造型與初號機",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-acbdfa7a2751fee319c0f1220a154688.webp",
+      "alt": "綾波麗（暫稱）戰鬥服造型",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3282804fa92a66497f59636b34561043.webp",
+      "alt": "明日香與貳號機造型",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-18aa59f51dfea87dc991334b7fb8ec1b.webp",
+      "alt": "真希波與捌號機造型",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f87a28a7daac13bc921eef6cb6999489.webp",
+      "alt": "渚薰造型",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-44c6c466926db47e02c0afc4bfe046fb.webp",
+      "alt": "碇真嗣泳裝夏日祭版，手持海灘球",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-982b124182e6a9fbd3c48c1ace9f1922.webp",
+      "alt": "綾波麗（暫稱）泳裝夏日祭版",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4a60d313a84900b8239f1d4b558e6486.webp",
+      "alt": "明日香泳裝夏日祭版",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eda39632647aef9187661c249b72dc19.webp",
+      "alt": "真希波泳裝夏日祭版",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0131399f287fe2554ca8b10025e17ffc.webp",
+      "alt": "渚薰泳裝夏日祭版",
+      "altKey": "gal11",
+      "strip": 1
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://prtimes.jp/main/html/rd/p/000000096.000047942.html",
+      "label": "Tencent Games 公式新聞稿",
+      "publishedAt": null
+    },
+    {
+      "href": "https://www.animenewsnetwork.com/press-release/2021-04-15/suit-up-angels-are-invading-today-in-dragon-raja-x-evangelion-crossover-event/.171748",
+      "label": "Anime News Network",
+      "publishedAt": "2021-04-15"
+    },
+    {
+      "href": "https://weibo.com/3173412402/JvZjQ65dt",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2020-11-28"
+    },
+    {
+      "href": "https://www.eva-info.jp/22249",
+      "label": "EVA INFO JP",
+      "publishedAt": "2024-08-09"
+    },
+    {
+      "href": "https://web.archive.org/web/20240813201810/https://colopl.co.jp/shironekoproject/news/details/20240808000100.php",
+      "label": "白猫プロジェクト NEW WORLD'S 公式サイト (archived 2024-08-13)",
+      "publishedAt": "2024-08-08"
+    }
+  ],
+  "i18n": {
+    "t": [
+      "《龍族幻想》與《白貓計劃》聯乘及 2024 年白貓復刻（2021–2024）",
+      "《龍族幻想》與《白貓計劃》聯乘及 2024 年白貓復刻（2021–2024）",
+      "《龙族幻想》与《白猫计划》联乘及 2024 年白猫复刻（2021–2024）",
+      "Dragon Raja and Shironeko Project Collabs and 2024 Shironeko Rerun (2021–2024)",
+      "『ドラゴンレジャ』と『白猫プロジェクト』コラボおよび2024年白猫復刻（2021–2024）",
+      "『드래곤 라자』와 『백묘 프로젝트』 콜라보 및 2024년 백묘 복각 (2021–2024)",
+      "Colaboraciones Dragon Raja y Shironeko Project y reedición Shironeko 2024 (2021–2024)",
+      "Collaborations Dragon Raja et Shironeko Project et retour Shironeko 2024 (2021–2024)"
+    ],
+    "o": [
+      "Archosaur Games／Colopl",
+      "Archosaur Games／Colopl",
+      "Archosaur Games／Colopl",
+      "Archosaur Games／Colopl",
+      "Archosaur Games／Colopl",
+      "Archosaur Games／Colopl",
+      "Archosaur Games／Colopl",
+      "Archosaur Games／Colopl"
+    ],
+    "s": [
+      "2021年《龍族幻想》與《白貓計劃》先後舉辦EVA聯乘，含使徒活動、可操作駕駛員與原創劇情。 《白貓 Project NEW WORLD'S》×《福音戰士》「碧海夏日祭」於 2024 年 8 月 9 日（星期五）16:00 至 8 月 22 日（星期四）15:59 舉行，重辦 2021 年合作活動，五人可換上泳裝「夏日祭版」。",
+      "2021年《龍族幻想》與《白貓計劃》先後舉辦EVA聯乘，含使徒活動、可操作駕駛員與原創劇情。 《白貓 Project NEW WORLD'S》×《福音戰士》「碧海夏日祭」於 2024 年 8 月 9 日（星期五）16:00 至 8 月 22 日（星期四）15:59 舉行，重辦 2021 年合作活動，五人可換上泳裝「夏日祭版」。",
+      "2021年《龙族幻想》与《白猫计划》先后举办EVA联乘，含使徒活动、可操作驾驶员与原创剧情。 《白猫 Project NEW WORLD'S》×《福音战士》“碧海夏日祭”于 2024 年 8 月 9 日（星期五）16:00 至 8 月 22 日（星期四）15:59 举行，重办 2021 年合作活动，五人可换上泳装“夏日祭版”。",
+      "Dragon Raja and Shironeko Project held EVA crossovers in 2021, with Angel events, playable pilots and an original story. Shironeko Project NEW WORLD'S × Evangelion “Azure Sea Summer Fes” ran from 16:00 on Friday 9 August to 15:59 on Thursday 22 August 2024, rerunning the 2021 collaboration, with the five characters able to change into swimsuit “Summer Fes versions”.",
+      "2021年に『ドラゴンレジャ』と『白猫プロジェクト』でEVAコラボが開催され、使徒イベントや操作可能なパイロット、オリジナルストーリーが登場した。 『白猫プロジェクト NEW WORLD’S』×『エヴァンゲリオン』〜碧海のサマーフェス！〜が2024年8月9日（金）16:00〜8月22日（木）15:59に開催され、2021年のコラボイベントが再開催された。5人は水着の「サマーフェスver.」に着せ替えられた。",
+      "2021년 《드래곤 라자》와 《백묘 프로젝트》에서 EVA 콜라보가 열려 사도 이벤트, 플레이 가능한 파일럿, 오리지널 스토리가 등장했다. '백묘 프로젝트 NEW WORLD'S'×'에반게리온' ~벽해의 서머 페스!~가 2024년 8월 9일(금) 16:00~8월 22일(목) 15:59에 열려 2021년 콜라보 이벤트가 재개최됐다. 다섯 명은 수영복 '서머 페스 ver.'로 갈아입을 수 있었다.",
+      "Dragon Raja y Shironeko Project celebraron colaboraciones con EVA en 2021, con Ángeles, pilotos jugables e historia original. Shironeko Project NEW WORLD'S × Evangelion «Festival de verano del mar azul» se celebró de las 16:00 del viernes 9 de agosto a las 15:59 del jueves 22 de agosto de 2024, repitiendo la colaboración de 2021, con los cinco personajes pudiendo cambiarse a versiones en bañador «Summer Fes».",
+      "Dragon Raja et Shironeko Project ont accueilli des collaborations EVA en 2021, avec des Anges, des pilotes jouables et une histoire originale. Shironeko Project NEW WORLD'S × Evangelion « Fête d'été de la mer azur » s'est tenu de 16h00 le vendredi 9 août à 15h59 le jeudi 22 août 2024, reprenant la collaboration de 2021, les cinq personnages pouvant passer en versions maillot « Summer Fes »."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>2021年4至5月，Archosaur Games旗下《龍族幻想》舉辦EVA聯乘活動，玩家在遊戲世界迎擊入侵的使徒，並可取得聯乘服裝及以初號機為造型的載具。同年10至11月，Colopl《白貓計劃》推出EVA聯乘，真嗣、麗、明日香、真希波與薰以全語音可操作角色登場，活動附原創劇情；該聯乘其後於2024年復刻。</p><h4>內容與展開</h4><p>兩款遊戲分別以活動玩法與角色養成呈現EVA元素。</p><h4>記錄要點</h4><p>兩次聯乘相隔約半年，先後在不同類型的手機遊戲中登場，顯示2021年EVA聯乘同時涵蓋活動對戰與角色收集兩種常見的手機遊戲合作形式。</p><h4>2024-08-09｜《白貓 Project NEW WORLD'S》合作 8 月 9 日起舉行，駕駛員換上泳裝</h4><h4>概要</h4><p>《白貓 Project NEW WORLD'S》×《福音戰士》「碧海夏日祭」（白猫プロジェクトNEW WORLD’S×EVANGELION 〜碧海のサマーフェス！〜）於 2024 年 8 月 9 日（星期五）16:00 至 8 月 22 日（星期四）15:59 舉行，重辦 2021 年 10 月的《白貓 Project》×《福音戰士》合作活動。碇真嗣（CV：緒方惠美）、綾波麗（暫稱）（CV：林原惠）、式波・明日香・蘭格雷（CV：宮村優子）、真希波・真理・伊拉絲崔亞斯（CV：坂本真綾）與渚薰（CV：石田彰）重返扭蛋，五人登場的原創故事亦可遊玩。</p><h4>詳情</h4><p>合作扭蛋於活動期間每日觀看影片廣告可免費抽一次；登入送「10+1」免費扭蛋券一張，完成合作活動再送一張，最多共可抽 22 次（白貓 10 周年活動）。新售「附模式切換寶石包」，可將真嗣、綾波麗（暫稱）、明日香、真希波與渚薰換成泳裝「夏日祭版」（原文未列寶石包價格）。COLOPL 官方 YouTube 公開合作 PV；官方網站於 2024 年 8 月 8 日公布壁紙贈送：分享該頁可取得全員集合、真嗣＆渚薰、綾波麗（暫稱）＆明日香＆真希波三款壁紙，各有 1242×2688 與 1920×1080 尺寸。</p><h4>相關資訊</h4><p>官方 X（@wcat_project）舉行轉發活動：轉發附 PV 的指定帖文，抽 10 名送 Amazon 禮品卡 10,000 日圓；轉發角色介紹指定帖文，每款抽 5 名送原創亞克力立牌；參加方法見各活動帖文（原文未列截止日期）。官方網站亦派發合作壁紙。真嗣的通常造型為戰鬥服並與初號機同框，泳裝夏日祭版手持海灘球。</p>",
+      "<h4>聯動概要</h4><p>2021年4至5月，Archosaur Games旗下《龍族幻想》舉辦EVA聯乘活動，玩家在遊戲世界迎擊入侵的使徒，並可取得聯乘服裝及以初號機為造型的載具。同年10至11月，Colopl《白貓計劃》推出EVA聯乘，真嗣、麗、明日香、真希波與薰以全語音可操作角色登場，活動附原創劇情；該聯乘其後於2024年復刻。</p><h4>內容與展開</h4><p>兩款遊戲分別以活動玩法與角色養成呈現EVA元素。</p><h4>記錄要點</h4><p>兩次聯乘相隔約半年，先後在不同類型的手機遊戲中登場，顯示2021年EVA聯乘同時涵蓋活動對戰與角色收集兩種常見的手機遊戲合作形式。</p><h4>2024-08-09｜《白貓 Project NEW WORLD'S》合作 8 月 9 日起舉行，駕駛員換上泳裝</h4><h4>概要</h4><p>《白貓 Project NEW WORLD'S》×《福音戰士》「碧海夏日祭」（白猫プロジェクトNEW WORLD’S×EVANGELION 〜碧海のサマーフェス！〜）於 2024 年 8 月 9 日（星期五）16:00 至 8 月 22 日（星期四）15:59 舉行，重辦 2021 年 10 月的《白貓 Project》×《福音戰士》合作活動。碇真嗣（CV：緒方惠美）、綾波麗（暫稱）（CV：林原惠）、式波・明日香・蘭格雷（CV：宮村優子）、真希波・真理・伊拉絲崔亞斯（CV：坂本真綾）與渚薰（CV：石田彰）重返扭蛋，五人登場的原創故事亦可遊玩。</p><h4>詳情</h4><p>合作扭蛋於活動期間每日觀看影片廣告可免費抽一次；登入送「10+1」免費扭蛋券一張，完成合作活動再送一張，最多共可抽 22 次（白貓 10 周年活動）。新售「附模式切換寶石包」，可將真嗣、綾波麗（暫稱）、明日香、真希波與渚薰換成泳裝「夏日祭版」（原文未列寶石包價格）。COLOPL 官方 YouTube 公開合作 PV；官方網站於 2024 年 8 月 8 日公布壁紙贈送：分享該頁可取得全員集合、真嗣＆渚薰、綾波麗（暫稱）＆明日香＆真希波三款壁紙，各有 1242×2688 與 1920×1080 尺寸。</p><h4>相關資訊</h4><p>官方 X（@wcat_project）舉行轉發活動：轉發附 PV 的指定帖文，抽 10 名送 Amazon 禮品卡 10,000 日圓；轉發角色介紹指定帖文，每款抽 5 名送原創亞克力立牌；參加方法見各活動帖文（原文未列截止日期）。官方網站亦派發合作壁紙。真嗣的通常造型為戰鬥服並與初號機同框，泳裝夏日祭版手持海灘球。</p>",
+      "<h4>联动概要</h4><p>2021年4至5月，Archosaur Games旗下《龙族幻想》举办EVA联乘活动，玩家在游戏世界迎击入侵的使徒，并可取得联乘服装及以初号机为造型的载具。同年10至11月，Colopl《白猫计划》推出EVA联乘，真嗣、丽、明日香、真希波与薰以全语音可操作角色登场，活动附原创剧情；该联乘其后于2024年复刻。</p><h4>内容与展开</h4><p>两款游戏分别以活动玩法与角色养成呈现EVA元素。</p><h4>记录要点</h4><p>两次联乘相隔约半年，先后在不同类型的手机游戏中登场，显示2021年EVA联乘同时涵盖活动对战与角色收集两种常见的手机游戏合作形式。</p><h4>2024-08-09｜《白猫 Project NEW WORLD'S》合作 8 月 9 日起举行，驾驶员换上泳装</h4><h4>概要</h4><p>《白猫 Project NEW WORLD'S》×《福音战士》“碧海夏日祭”（白猫プロジェクトNEW WORLD’S×EVANGELION 〜碧海のサマーフェス！〜）于 2024 年 8 月 9 日（星期五）16:00 至 8 月 22 日（星期四）15:59 举行，重办 2021 年 10 月的《白猫 Project》×《福音战士》合作活动。碇真嗣（CV：绪方惠美）、绫波丽（暂称）（CV：林原惠）、式波・明日香・兰格雷（CV：宫村优子）、真希波・真理・伊拉丝崔亚斯（CV：坂本真绫）与渚薰（CV：石田彰）重返扭蛋，五人登场的原创故事亦可游玩。</p><h4>详情</h4><p>合作扭蛋于活动期间每日观看影片广告可免费抽一次；登入送“10+1”免费扭蛋券一张，完成合作活动再送一张，最多共可抽 22 次（白猫 10 周年活动）。新售“附模式切换宝石包”，可将真嗣、绫波丽（暂称）、明日香、真希波与渚薰换成泳装“夏日祭版”（原文未列宝石包价格）。COLOPL 官方 YouTube 公开合作 PV；官方网站于 2024 年 8 月 8 日公布壁纸赠送：分享该页可取得全员集合、真嗣＆渚薰、绫波丽（暂称）＆明日香＆真希波三款壁纸，各有 1242×2688 与 1920×1080 尺寸。</p><h4>相关信息</h4><p>官方 X（@wcat_project）举行转发活动：转发附 PV 的指定帖文，抽 10 名送 Amazon 礼品卡 10,000 日圆；转发角色介绍指定帖文，每款抽 5 名送原创亚克力立牌；参加方法见各活动帖文（原文未列截止日期）。官方网站亦派发合作壁纸。真嗣的通常造型为战斗服并与初号机同框，泳装夏日祭版手持海滩球。</p>",
+      "<h4>Collaboration overview</h4><p>In April–May 2021, Archosaur Games' Dragon Raja ran an EVA crossover in which Angels invaded the game world, with collaboration outfits and a Unit-01 vehicle.</p><h4>What was released</h4><p>In October–November that year, Colopl's Shironeko Project added fully voiced playable Shinji, Rei, Asuka, Mari and Kaworu with an original story; the event was rerun in 2024.</p><h4>Record notes</h4><p>The two games presented EVA through event gameplay and character collection respectively.About six months apart, the two showed 2021 EVA crossovers spanning both event-battle and character-collection mobile formats.</p><h4>2024-08-09｜Shironeko Project NEW WORLD'S Collaboration from 9 August, Pilots in Swimsuits</h4><h4>Overview</h4><p>Shironeko Project NEW WORLD'S × Evangelion “Azure Sea Summer Fes” (白猫プロジェクトNEW WORLD’S×EVANGELION 〜碧海のサマーフェス！〜) ran from 16:00 on Friday 9 August to 15:59 on Thursday 22 August 2024, rerunning the October 2021 Shironeko Project × Evangelion collaboration event. Shinji Ikari (CV: Megumi Ogata), Rei Ayanami (tentative name) (CV: Megumi Hayashibara), Asuka Shikinami Langley (CV: Yuko Miyamura), Mari Makinami Illustrious (CV: Maaya Sakamoto) and Kaworu Nagisa (CV: Akira Ishida) returned to the gacha, and an original story featuring the five could be played.</p><h4>Details</h4><p>During the event the collaboration gacha could be drawn free once a day by watching a video advertisement; logging in gave one free “10+1” gacha ticket and clearing the collaboration event gave another, for up to 22 draws in total (Shironeko 10th-anniversary campaign). A new “jewel pack with mode change” was sold to change Shinji, Rei Ayanami (tentative name), Asuka, Mari and Kaworu into swimsuit “Summer Fes versions” (pack price not stated in the source). COLOPL's official YouTube published the collaboration PV; the official site announced wallpapers on 8 August 2024: sharing that page gave three wallpapers — all together, Shinji & Kaworu, and Rei Ayanami (tentative name) & Asuka & Mari — each in 1242×2688 and 1920×1080.</p><h4>Related</h4><p>The official X account (@wcat_project) ran repost campaigns: reposting the designated post with the PV entered a draw for 10 winners of a 10,000-yen Amazon gift card, and reposting the designated character-introduction posts entered draws for 5 winners per type of an original acrylic stand; entry details were in each campaign post (no deadline stated in the source). The official site also distributed collaboration wallpapers. Shinji's normal version wears his plugsuit beside Unit-01, and his swimsuit Summer Fes version holds a beach ball.</p>",
+      "<h4>コラボ概要</h4><p>2021年4～5月、Archosaur Gamesの『ドラゴンレジャ』でEVAコラボが開催され、使徒の侵攻イベント、コラボ衣装、初号機モチーフの乗り物が登場した。同年10～11月にはColoplの『白猫プロジェクト』で、フルボイスで操作可能なシンジ、レイ、アスカ、マリ、カヲルとオリジナルストーリーが実装され、2024年に復刻された。</p><h4>内容と展開</h4><p>両作はイベント形式とキャラクター育成でそれぞれEVA要素を取り入れた。</p><h4>記録メモ</h4><p>約半年間隔の両コラボは、2021年のEVAコラボがイベント戦闘とキャラ収集の両形式に及んだことを示す。</p><h4>2024-08-09｜『白猫プロジェクト NEW WORLD’S』とのコラボが8月9日(金)より開催！水着姿にモードチェンジ！</h4><h4>概要</h4><p>『白猫プロジェクト NEW WORLD’S』×『エヴァンゲリオン』〜碧海のサマーフェス！〜が2024年8月9日（金）16:00〜8月22日（木）15:59に開催され、2021年10月の『白猫プロジェクト』×『エヴァンゲリオン』コラボイベントが再開催された。碇シンジ（CV：緒方恵美）、アヤナミレイ（仮称）（CV：林原めぐみ）、式波・アスカ・ラングレー（CV：宮村優子）、真希波・マリ・イラストリアス（CV：坂本真綾）、渚カヲル（CV：石田彰）がガチャに再登場し、5人が登場するオリジナルストーリーも楽しめた。</p><h4>詳細</h4><p>コラボガチャは期間中、動画広告視聴で1日1回無料で引けた。ログインで「10回＋1」ガチャ無料チケット1枚、コラボイベントクリアでもう1枚が得られ、合計最大22回引けた（白猫10周年キャンペーン）。新たに「モードチェンジ付きジュエルパック」が販売され、シンジ、アヤナミレイ（仮称）、アスカ、マリ、カヲルを水着の「サマーフェスver.」に着せ替えられた（原文にパック価格の記載なし）。コロプラ公式YouTubeでコラボPVが公開され、公式サイトでは2024年8月8日に壁紙プレゼントが告知された。そのページをシェアすると全員集合、シンジ＆カヲル、アヤナミレイ（仮称）＆アスカ＆マリの3種の壁紙（各1242×2688と1920×1080）が得られた。</p><h4>関連情報</h4><p>公式X（@wcat_project）ではリポストキャンペーンが実施された。PV付き対象ポストのリポストで10名にAmazonギフトカード1万円分、キャラクター紹介対象ポストのリポストで各5名にオリジナルアクリルスタンドが当たった。応募方法は各キャンペーンポスト参照（原文に締切の記載なし）。公式サイトではコラボ壁紙も配布された。シンジの通常版はプラグスーツで初号機と並び、水着サマーフェス版はビーチボールを持つ。</p>",
+      "<h4>콜라보 개요</h4><p>2021년 4~5월 Archosaur Games의 《드래곤 라자》에서 사도 침공 이벤트, 콜라보 의상, 초호기 탈것이 등장하는 EVA 콜라보가 열렸다.</p><h4>내용과 전개</h4><p>같은 해 10~11월 Colopl의 《백묘 프로젝트》에는 풀보이스 플레이 가능 캐릭터 신지, 레이, 아스카, 마리, 카오루와 오리지널 스토리가 추가됐고 2024년에 복각됐다.</p><h4>기록 요점</h4><p>두 게임은 이벤트 플레이와 캐릭터 수집으로 각각 EVA 요소를 구현했다.약 반년 간격의 두 콜라보는 2021년 EVA 콜라보가 이벤트 전투와 캐릭터 수집 양쪽에 걸쳤음을 보여준다.</p><h4>2024-08-09｜'백묘 프로젝트 NEW WORLD'S' 콜라보 8월 9일부터 개최, 수영복 모드 체인지</h4><h4>개요</h4><p>'백묘 프로젝트 NEW WORLD'S'×'에반게리온' ~벽해의 서머 페스!~(白猫プロジェクトNEW WORLD’S×EVANGELION 〜碧海のサマーフェス！〜)가 2024년 8월 9일(금) 16:00~8월 22일(목) 15:59에 열려 2021년 10월 '백묘 프로젝트'×'에반게리온' 콜라보 이벤트가 재개최됐다. 이카리 신지(CV: 오가타 메구미), 아야나미 레이(가칭)(CV: 하야시바라 메구미), 시키나미 아스카 랑그레이(CV: 미야무라 유코), 마키나미 마리 일러스트리어스(CV: 사카모토 마아야), 나기사 카오루(CV: 이시다 아키라)가 가챠에 재등장했고 다섯 명이 등장하는 오리지널 스토리도 즐길 수 있었다.</p><h4>상세</h4><p>콜라보 가챠는 기간 중 동영상 광고 시청으로 하루 1회 무료로 뽑을 수 있었다. 로그인으로 '10회+1' 가챠 무료 티켓 1장, 콜라보 이벤트 클리어로 또 1장을 얻어 합계 최대 22회 뽑을 수 있었다(백묘 10주년 캠페인). 새로 '모드 체인지 포함 주얼 팩'이 판매돼 신지, 아야나미 레이(가칭), 아스카, 마리, 카오루를 수영복 '서머 페스 ver.'로 갈아입힐 수 있었다(원문에 팩 가격 기재 없음). COLOPL 공식 YouTube에 콜라보 PV가 공개됐고 공식 사이트에서는 2024년 8월 8일 벽지 선물이 공지됐다. 그 페이지를 공유하면 전원 집합, 신지&카오루, 아야나미 레이(가칭)&아스카&마리 3종 벽지(각 1242×2688과 1920×1080)를 얻을 수 있었다.</p><h4>관련 정보</h4><p>공식 X(@wcat_project)에서는 리포스트 캠페인이 실시됐다. PV가 붙은 대상 포스트를 리포스트하면 10명에게 Amazon 기프트카드 1만 엔, 캐릭터 소개 대상 포스트를 리포스트하면 각 5명에게 오리지널 아크릴 스탠드가 당첨됐다. 응모 방법은 각 캠페인 포스트 참조(원문에 마감 기재 없음). 공식 사이트에서는 콜라보 벽지도 배포됐다. 신지의 일반 버전은 플러그슈트 차림으로 초호기와 함께 있고, 수영복 서머 페스 버전은 비치볼을 들고 있다.</p>",
+      "<h4>Resumen de la colaboración</h4><p>En abril-mayo de 2021, Dragon Raja de Archosaur Games celebró un evento EVA con invasión de Ángeles, trajes de colaboración y un vehículo del Eva-01.</p><h4>Contenido y despliegue</h4><p>En octubre-noviembre, Shironeko Project de Colopl añadió a Shinji, Rei, Asuka, Mari y Kaworu jugables con voces completas y una historia original; el evento se repitió en 2024.</p><h4>Notas del registro</h4><p>Ambos juegos presentaron EVA mediante eventos y colección de personajes.Con unos seis meses de diferencia, mostraron cruces EVA de 2021 en formatos de batalla y colección.</p><h4>2024-08-09｜Colaboración Shironeko Project NEW WORLD'S desde el 9 de agosto, pilotos en bañador</h4><h4>Resumen</h4><p>Shironeko Project NEW WORLD'S × Evangelion «Festival de verano del mar azul» (白猫プロジェクトNEW WORLD’S×EVANGELION 〜碧海のサマーフェス！〜) se celebró de las 16:00 del viernes 9 de agosto a las 15:59 del jueves 22 de agosto de 2024, repitiendo el evento de colaboración Shironeko Project × Evangelion de octubre de 2021. Shinji Ikari (CV: Megumi Ogata), Rei Ayanami (nombre provisional) (CV: Megumi Hayashibara), Asuka Shikinami Langley (CV: Yuko Miyamura), Mari Makinami Illustrious (CV: Maaya Sakamoto) y Kaworu Nagisa (CV: Akira Ishida) volvieron al gacha, y podía jugarse una historia original con los cinco.</p><h4>Detalles</h4><p>Durante el evento, el gacha de la colaboración podía tirarse gratis una vez al día viendo un anuncio en vídeo; iniciar sesión daba un boleto gratuito «10+1» y completar el evento de colaboración daba otro, hasta 22 tiradas en total (campaña del 10.º aniversario de Shironeko). Se vendió un nuevo «paquete de joyas con cambio de modo» para cambiar a Shinji, Rei Ayanami (nombre provisional), Asuka, Mari y Kaworu a versiones en bañador «Summer Fes» (precio del paquete no indicado en la fuente). El YouTube oficial de COLOPL publicó el PV de la colaboración; el sitio oficial anunció fondos de pantalla el 8 de agosto de 2024: compartir esa página daba tres fondos — todos juntos, Shinji y Kaworu, y Rei Ayanami (nombre provisional), Asuka y Mari — cada uno en 1242×2688 y 1920×1080.</p><h4>Relacionado</h4><p>La cuenta oficial de X (@wcat_project) realizó campañas de republicación: republicar la publicación designada con el PV participaba en un sorteo de 10 tarjetas regalo de Amazon de 10.000 yenes, y republicar las publicaciones designadas de presentación de personajes participaba en sorteos de 5 soportes acrílicos originales por tipo; los detalles estaban en cada publicación de campaña (sin plazo indicado en la fuente). El sitio oficial también distribuyó fondos de pantalla de la colaboración. La versión normal de Shinji lleva el traje de piloto junto al EVA-01, y su versión en bañador Summer Fes sostiene una pelota de playa.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>En avril-mai 2021, Dragon Raja d'Archosaur Games a proposé un événement EVA avec invasion d'Anges, tenues de collaboration et véhicule Eva-01.</p><h4>Contenu et déploiement</h4><p>En octobre-novembre, Shironeko Project de Colopl a ajouté Shinji, Rei, Asuka, Mari et Kaworu jouables et entièrement doublés, avec une histoire originale ; l'événement a été relancé en 2024.</p><h4>Notes du registre</h4><p>Les deux jeux ont intégré EVA par l'événement et la collection de personnages.À environ six mois d'écart, ils montrent des crossovers EVA 2021 en formats bataille et collection.</p><h4>2024-08-09｜Collaboration Shironeko Project NEW WORLD'S dès le 9 août, pilotes en maillot</h4><h4>Aperçu</h4><p>Shironeko Project NEW WORLD'S × Evangelion « Fête d'été de la mer azur » (白猫プロジェクトNEW WORLD’S×EVANGELION 〜碧海のサマーフェス！〜) s'est tenu de 16h00 le vendredi 9 août à 15h59 le jeudi 22 août 2024, reprenant l'événement de collaboration Shironeko Project × Evangelion d'octobre 2021. Shinji Ikari (CV : Megumi Ogata), Rei Ayanami (nom provisoire) (CV : Megumi Hayashibara), Asuka Shikinami Langley (CV : Yuko Miyamura), Mari Makinami Illustrious (CV : Maaya Sakamoto) et Kaworu Nagisa (CV : Akira Ishida) sont revenus au gacha, et une histoire originale avec les cinq était jouable.</p><h4>Détails</h4><p>Pendant l'événement, le gacha de collaboration pouvait être tiré gratuitement une fois par jour en regardant une publicité vidéo ; la connexion donnait un ticket gratuit « 10+1 » et terminer l'événement de collaboration en donnait un autre, soit jusqu'à 22 tirages au total (campagne des 10 ans de Shironeko). Un nouveau « pack de joyaux avec changement de mode » était vendu pour passer Shinji, Rei Ayanami (nom provisoire), Asuka, Mari et Kaworu en versions maillot « Summer Fes » (prix du pack non indiqué dans la source). Le YouTube officiel de COLOPL a publié le PV de collaboration ; le site officiel a annoncé des fonds d'écran le 8 août 2024 : partager cette page donnait trois fonds — tous ensemble, Shinji et Kaworu, et Rei Ayanami (nom provisoire), Asuka et Mari — chacun en 1242×2688 et 1920×1080.</p><h4>Liens</h4><p>Le compte X officiel (@wcat_project) a mené des campagnes de republication : republier le post désigné avec le PV participait à un tirage pour 10 cartes cadeaux Amazon de 10 000 yens, et republier les posts désignés de présentation des personnages participait à des tirages pour 5 stands acryliques originaux par type ; les modalités figuraient dans chaque post de campagne (aucune date limite indiquée dans la source). Le site officiel distribuait aussi des fonds d'écran de collaboration. La version normale de Shinji porte sa combinaison de pilote près de l'EVA-01, et sa version en maillot Summer Fes tient un ballon de plage.</p>"
+    ],
+    "alt": [
+      "《龍族幻想》與《白貓計劃》聯乘（2021） — 相關圖片",
+      "《龍族幻想》與《白貓計劃》聯乘（2021） — 相關圖片",
+      "《龙族幻想》与《白猫计划》联乘（2021） — 相关图片",
+      "Dragon Raja and Shironeko Project collabs (2021) — related image",
+      "『ドラゴンレジャ』と『白猫プロジェクト』コラボ（2021） — 関連画像",
+      "《드래곤 라자》와 《백묘 프로젝트》 콜라보 (2021) — 관련 이미지",
+      "Colaboraciones Dragon Raja y Shironeko Project (2021) — imagen relacionada",
+      "Collaborations Dragon Raja et Shironeko Project (2021) — image associée"
+    ],
+    "gal1": [
+      "「碧海夏日祭」主視覺：五人泳裝造型",
+      "「碧海夏日祭」主視覺：五人泳裝造型",
+      "“碧海夏日祭”主视觉：五人泳装造型",
+      "Azure Sea Summer Fes key visual: five characters in swimsuits",
+      "「碧海のサマーフェス！」キービジュアル：水着の5人",
+      "「벽해 서머 페스」 키 비주얼: 수영복 차림의 5인",
+      "Visual clave Azure Sea Summer Fes: cinco personajes en bañador",
+      "Visuel clé Azure Sea Summer Fes : cinq personnages en maillot"
+    ],
+    "gal2": [
+      "碇真嗣戰鬥服造型與初號機",
+      "碇真嗣戰鬥服造型與初號機",
+      "碇真嗣战斗服造型与初号机",
+      "Shinji Ikari in plugsuit with Unit-01",
+      "プラグスーツの碇シンジと初号機",
+      "플러그슈트 차림의 이카리 신지와 초호기",
+      "Shinji Ikari con traje de piloto y el EVA-01",
+      "Shinji Ikari en combinaison de pilote avec l'EVA-01"
+    ],
+    "gal3": [
+      "綾波麗（暫稱）戰鬥服造型",
+      "綾波麗（暫稱）戰鬥服造型",
+      "绫波丽（暂称）战斗服造型",
+      "Rei Ayanami (tentative name) in plugsuit",
+      "アヤナミレイ（仮称）プラグスーツ姿",
+      "아야나미 레이(가칭) 플러그슈트 차림",
+      "Rei Ayanami (nombre provisional) con traje de piloto",
+      "Rei Ayanami (nom provisoire) en combinaison"
+    ],
+    "gal4": [
+      "明日香與貳號機造型",
+      "明日香與貳號機造型",
+      "明日香与贰号机造型",
+      "Asuka with Unit-02",
+      "アスカと弐号機",
+      "아스카와 2호기",
+      "Asuka con la Unidad-02",
+      "Asuka avec l'Unité-02"
+    ],
+    "gal5": [
+      "真希波與捌號機造型",
+      "真希波與捌號機造型",
+      "真希波与捌号机造型",
+      "Mari with Unit-08",
+      "マリと8号機",
+      "마리와 8호기",
+      "Mari con la Unidad-08",
+      "Mari avec l'Unité-08"
+    ],
+    "gal6": [
+      "渚薰造型",
+      "渚薰造型",
+      "渚薰造型",
+      "Kaworu Nagisa",
+      "渚カヲル",
+      "나기사 카오루",
+      "Kaworu Nagisa",
+      "Kaworu Nagisa"
+    ],
+    "gal7": [
+      "碇真嗣泳裝夏日祭版，手持海灘球",
+      "碇真嗣泳裝夏日祭版，手持海灘球",
+      "碇真嗣泳装夏日祭版，手持海滩球",
+      "Shinji Ikari swimsuit Summer Fes version holding a beach ball",
+      "水着サマーフェス版の碇シンジ、ビーチボールを持つ",
+      "수영복 서머 페스 버전 이카리 신지, 비치볼을 들고 있음",
+      "Shinji Ikari en bañador versión Summer Fes con una pelota de playa",
+      "Shinji Ikari en maillot version Summer Fes tenant un ballon de plage"
+    ],
+    "gal8": [
+      "綾波麗（暫稱）泳裝夏日祭版",
+      "綾波麗（暫稱）泳裝夏日祭版",
+      "绫波丽（暂称）泳装夏日祭版",
+      "Rei Ayanami (tentative name) swimsuit Summer Fes version",
+      "アヤナミレイ（仮称）水着サマーフェスver.",
+      "아야나미 레이(가칭) 수영복 서머 페스 ver.",
+      "Rei Ayanami (nombre provisional) en bañador versión Summer Fes",
+      "Rei Ayanami (nom provisoire) en maillot version Summer Fes"
+    ],
+    "gal9": [
+      "明日香泳裝夏日祭版",
+      "明日香泳裝夏日祭版",
+      "明日香泳装夏日祭版",
+      "Asuka swimsuit Summer Fes version",
+      "アスカ水着サマーフェスver.",
+      "아스카 수영복 서머 페스 ver.",
+      "Asuka en bañador versión Summer Fes",
+      "Asuka en maillot version Summer Fes"
+    ],
+    "gal10": [
+      "真希波泳裝夏日祭版",
+      "真希波泳裝夏日祭版",
+      "真希波泳装夏日祭版",
+      "Mari swimsuit Summer Fes version",
+      "マリ水着サマーフェスver.",
+      "마리 수영복 서머 페스 ver.",
+      "Mari en bañador versión Summer Fes",
+      "Mari en maillot version Summer Fes"
+    ],
+    "gal11": [
+      "渚薰泳裝夏日祭版",
+      "渚薰泳裝夏日祭版",
+      "渚薰泳装夏日祭版",
+      "Kaworu swimsuit Summer Fes version",
+      "カヲル水着サマーフェスver.",
+      "카오루 수영복 서머 페스 ver.",
+      "Kaworu en bañador versión Summer Fes",
+      "Kaworu en maillot version Summer Fes"
+    ]
   },
-  {
-   "href": "https://www.animenewsnetwork.com/press-release/2021-04-15/suit-up-angels-are-invading-today-in-dragon-raja-x-evangelion-crossover-event/.171748",
-   "label": "Anime News Network",
-   "publishedAt": "2021-04-15"
+  "extraCloseDiv": false,
+  "publishedAt": "2020-11-28",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2021",
+    "end": "2024"
   },
-  {
-   "href": "https://weibo.com/3173412402/JvZjQ65dt",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2020-11-28"
-  }
- ],
- "i18n": {
-  "t": [
-   "《龍族幻想》與《白貓計劃》聯乘（2021）",
-   "《龍族幻想》同《白貓計劃》聯乘（2021）",
-   "《龙族幻想》与《白猫计划》联乘（2021）",
-   "Dragon Raja and Shironeko Project collabs (2021)",
-   "『ドラゴンレジャ』と『白猫プロジェクト』コラボ（2021）",
-   "《드래곤 라자》와 《백묘 프로젝트》 콜라보 (2021)",
-   "Colaboraciones Dragon Raja y Shironeko Project (2021)",
-   "Collaborations Dragon Raja et Shironeko Project (2021)"
+  "coverage": {
+    "sourceImages": 12,
+    "detailsChecked": true
+  },
+  "related": [
+    "news:eva-22249"
   ],
-  "o": [
-   "Archosaur Games／Colopl",
-   "Archosaur Games／Colopl",
-   "Archosaur Games／Colopl",
-   "Archosaur Games／Colopl",
-   "Archosaur Games／Colopl",
-   "Archosaur Games／Colopl",
-   "Archosaur Games／Colopl",
-   "Archosaur Games／Colopl"
-  ],
-  "s": [
-   "2021年《龍族幻想》與《白貓計劃》先後舉辦EVA聯乘，含使徒活動、可操作駕駛員與原創劇情。",
-   "2021年《龍族幻想》同《白貓計劃》先後舉辦EVA聯乘，含使徒活動、可操作駕駛員同原創劇情。",
-   "2021年《龙族幻想》与《白猫计划》先后举办EVA联乘，含使徒活动、可操作驾驶员与原创剧情。",
-   "Dragon Raja and Shironeko Project held EVA crossovers in 2021, with Angel events, playable pilots and an original story.",
-   "2021年に『ドラゴンレジャ』と『白猫プロジェクト』でEVAコラボが開催され、使徒イベントや操作可能なパイロット、オリジナルストーリーが登場した。",
-   "2021년 《드래곤 라자》와 《백묘 프로젝트》에서 EVA 콜라보가 열려 사도 이벤트, 플레이 가능한 파일럿, 오리지널 스토리가 등장했다.",
-   "Dragon Raja y Shironeko Project celebraron colaboraciones con EVA en 2021, con Ángeles, pilotos jugables e historia original.",
-   "Dragon Raja et Shironeko Project ont accueilli des collaborations EVA en 2021, avec des Anges, des pilotes jouables et une histoire originale."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>2021年4至5月，Archosaur Games旗下《龍族幻想》舉辦EVA聯乘活動，玩家在遊戲世界迎擊入侵的使徒，並可取得聯乘服裝及以初號機為造型的載具。同年10至11月，Colopl《白貓計劃》推出EVA聯乘，真嗣、麗、明日香、真希波與薰以全語音可操作角色登場，活動附原創劇情；該聯乘其後於2024年復刻。</p><h4>內容與展開</h4><p>兩款遊戲分別以活動玩法與角色養成呈現EVA元素。</p><h4>記錄要點</h4><p>兩次聯乘相隔約半年，先後在不同類型的手機遊戲中登場，顯示2021年EVA聯乘同時涵蓋活動對戰與角色收集兩種常見的手機遊戲合作形式。</p>",
-   "<h4>聯動概要</h4><p>2021年4至5月，Archosaur Games旗下《龍族幻想》舉辦EVA聯乘活動，玩家在遊戲世界迎擊入侵的使徒，並可取得聯乘服裝及以初號機為造型的載具。同年10至11月，Colopl《白貓計劃》推出EVA聯乘，真嗣、麗、明日香、真希波同薰以全語音可操作角色登場，活動附原創劇情；該聯乘其後於2024年復刻。</p><h4>內容同展開</h4><p>兩款遊戲分別以活動玩法同角色養成呈現EVA元素。</p><h4>記錄要點</h4><p>兩次聯乘相隔約半年，先後在不同類型的手機遊戲中登場，顯示2021年EVA聯乘同時涵蓋活動對戰同角色收集兩種常見的手機遊戲合作形式。</p>",
-   "<h4>联动概要</h4><p>2021年4至5月，Archosaur Games旗下《龙族幻想》举办EVA联乘活动，玩家在游戏世界迎击入侵的使徒，并可取得联乘服装及以初号机为造型的载具。同年10至11月，Colopl《白猫计划》推出EVA联乘，真嗣、丽、明日香、真希波与薰以全语音可操作角色登场，活动附原创剧情；该联乘其后于2024年复刻。</p><h4>内容与展开</h4><p>两款游戏分别以活动玩法与角色养成呈现EVA元素。</p><h4>记录要点</h4><p>两次联乘相隔约半年，先后在不同类型的手机游戏中登场，显示2021年EVA联乘同时涵盖活动对战与角色收集两种常见的手机游戏合作形式。</p>",
-   "<h4>Collaboration overview</h4><p>In April–May 2021, Archosaur Games' Dragon Raja ran an EVA crossover in which Angels invaded the game world, with collaboration outfits and a Unit-01 vehicle.</p><h4>What was released</h4><p>In October–November that year, Colopl's Shironeko Project added fully voiced playable Shinji, Rei, Asuka, Mari and Kaworu with an original story; the event was rerun in 2024.</p><h4>Record notes</h4><p>The two games presented EVA through event gameplay and character collection respectively.About six months apart, the two showed 2021 EVA crossovers spanning both event-battle and character-collection mobile formats.</p>",
-   "<h4>コラボ概要</h4><p>2021年4～5月、Archosaur Gamesの『ドラゴンレジャ』でEVAコラボが開催され、使徒の侵攻イベント、コラボ衣装、初号機モチーフの乗り物が登場した。同年10～11月にはColoplの『白猫プロジェクト』で、フルボイスで操作可能なシンジ、レイ、アスカ、マリ、カヲルとオリジナルストーリーが実装され、2024年に復刻された。</p><h4>内容と展開</h4><p>両作はイベント形式とキャラクター育成でそれぞれEVA要素を取り入れた。</p><h4>記録メモ</h4><p>約半年間隔の両コラボは、2021年のEVAコラボがイベント戦闘とキャラ収集の両形式に及んだことを示す。</p>",
-   "<h4>콜라보 개요</h4><p>2021년 4~5월 Archosaur Games의 《드래곤 라자》에서 사도 침공 이벤트, 콜라보 의상, 초호기 탈것이 등장하는 EVA 콜라보가 열렸다.</p><h4>내용과 전개</h4><p>같은 해 10~11월 Colopl의 《백묘 프로젝트》에는 풀보이스 플레이 가능 캐릭터 신지, 레이, 아스카, 마리, 카오루와 오리지널 스토리가 추가됐고 2024년에 복각됐다.</p><h4>기록 요점</h4><p>두 게임은 이벤트 플레이와 캐릭터 수집으로 각각 EVA 요소를 구현했다.약 반년 간격의 두 콜라보는 2021년 EVA 콜라보가 이벤트 전투와 캐릭터 수집 양쪽에 걸쳤음을 보여준다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>En abril-mayo de 2021, Dragon Raja de Archosaur Games celebró un evento EVA con invasión de Ángeles, trajes de colaboración y un vehículo del Eva-01.</p><h4>Contenido y despliegue</h4><p>En octubre-noviembre, Shironeko Project de Colopl añadió a Shinji, Rei, Asuka, Mari y Kaworu jugables con voces completas y una historia original; el evento se repitió en 2024.</p><h4>Notas del registro</h4><p>Ambos juegos presentaron EVA mediante eventos y colección de personajes.Con unos seis meses de diferencia, mostraron cruces EVA de 2021 en formatos de batalla y colección.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>En avril-mai 2021, Dragon Raja d'Archosaur Games a proposé un événement EVA avec invasion d'Anges, tenues de collaboration et véhicule Eva-01.</p><h4>Contenu et déploiement</h4><p>En octobre-novembre, Shironeko Project de Colopl a ajouté Shinji, Rei, Asuka, Mari et Kaworu jouables et entièrement doublés, avec une histoire originale ; l'événement a été relancé en 2024.</p><h4>Notes du registre</h4><p>Les deux jeux ont intégré EVA par l'événement et la collection de personnages.À environ six mois d'écart, ils montrent des crossovers EVA 2021 en formats bataille et collection.</p>"
-  ],
-  "alt": [
-   "《龍族幻想》與《白貓計劃》聯乘（2021） — 相關圖片",
-   "《龍族幻想》同《白貓計劃》聯乘（2021） — 相關圖片",
-   "《龙族幻想》与《白猫计划》联乘（2021） — 相关图片",
-   "Dragon Raja and Shironeko Project collabs (2021) — related image",
-   "『ドラゴンレジャ』と『白猫プロジェクト』コラボ（2021） — 関連画像",
-   "《드래곤 라자》와 《백묘 프로젝트》 콜라보 (2021) — 관련 이미지",
-   "Colaboraciones Dragon Raja y Shironeko Project (2021) — imagen relacionada",
-   "Collaborations Dragon Raja et Shironeko Project (2021) — image associée"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": "2020-11-28",
- "publishedStatus": "provisional",
- "eventPeriod": {
-  "start": "2021",
-  "end": null
- },
- "coverage": {
-  "sourceImages": 1,
-  "detailsChecked": true
- }
+  "updatedAt": "2026-12-20"
 }

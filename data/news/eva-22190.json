@@ -1,21 +1,26 @@
 {
  "id": "eva-22190",
  "publishedAt": "2024-07-25",
- "publishedStatus": "confirmed",
+ "publishedStatus": "provisional",
  "eventPeriod": null,
  "sources": [
   {
    "href": "https://www.eva-info.jp/22190",
    "label": "EVA INFO JP",
    "publishedAt": "2024-07-25"
+  },
+  {
+   "href": "https://kaiyodo.co.jp/items/plasticmodel/ap040/",
+   "label": "海洋堂",
+   "publishedAt": null
   }
  ],
  "category": "goods",
  "regions": [
   "jp"
  ],
- "search": "海洋堂二號機獸化第 2 形態模型以新成型色再生產，開始預訂 Kaiyodo Unit-02 Beast Model Reissued in New Moulding Colour, Pre-orders Open 海洋堂から、エヴァ2号機ビーストのプラモデルが新成形色で再生産決定！予約開始|cat.news",
- "image": null,
+ "search": "海洋堂 Kaiyodo ARTPLA 二號機獸化第2形態 ザ・ビースト ジオフロント血戦 Geofront Blood Battle ベージュ 米色 吉良かずや 中村豪志 |cat.news",
+ "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0b0c1ac5003bd4e7287115c1cbb94507.webp",
  "link": "https://www.eva-info.jp/22190",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +35,73 @@
    "25 juil. 2024"
   ],
   "t": [
-   "海洋堂二號機獸化第 2 形態模型以新成型色再生產，開始預訂",
-   "海洋堂二號機獸化第 2 形態模型以新成型色再生產，開始預訂",
-   "海洋堂二号机兽化第 2 形态模型以新成型色再生产，开始预订",
-   "Kaiyodo Unit-02 Beast Model Reissued in New Moulding Colour, Pre-orders Open",
-   "海洋堂から、エヴァ2号機ビーストのプラモデルが新成形色で再生産決定！予約開始",
-   "가이요도 2호기 비스트 모델 신규 성형색 재판, 예약 시작",
-   "Modelo Beast de la Unidad-02 de Kaiyodo reeditado en nuevo color, reservas abiertas",
-   "Modèle Beast de l'Unité-02 de Kaiyodo réédité en nouvelle couleur, précommandes ouvertes"
+   "海洋堂 ARTPLA 二號機獸化第 2 形態米色版再生產，2024 年 7 月 25 日起預訂",
+   "海洋堂 ARTPLA 二號機獸化第 2 形態米色版再生產，2024 年 7 月 25 日起預訂",
+   "海洋堂 ARTPLA 二号机兽化第 2 形态米色版再生产，2024 年 7 月 25 日起预订",
+   "Kaiyodo ARTPLA Unit-02 Beast beige version reissued, pre-orders from 25 July 2024",
+   "海洋堂ARTPLAエヴァ2号機獣化第2形態ベージュカラーVer.再生産、2024年7月25日から予約",
+   "가이요도 ARTPLA 에반게리온 2호기 수화 제2형태 베이지 버전 재판, 2024년 7월 25일부터 예약",
+   "ARTPLA Beast de la Unidad-02 beige de Kaiyodo reeditado, reservas desde el 25 de julio de 2024",
+   "ARTPLA Beast de l'Unité-02 beige de Kaiyodo réédité, précommandes dès le 25 juillet 2024"
   ],
   "short": [
-   "海洋堂 ARTPLA 二號機獸化第 2 形態「地底都市血戰」模型改用米色成型色再生產，2024 年 7 月 25 日起接受預訂。",
-   "海洋堂 ARTPLA 二號機獸化第 2 形態「地底都市血戰」模型改用米色成型色再生產，2024 年 7 月 25 日起接受預訂。",
-   "海洋堂 ARTPLA 二号机兽化第 2 形态“地底都市血战”模型改用米色成型色再生产，2024 年 7 月 25 日起接受预订。",
-   "Kaiyodo's ARTPLA Unit-02 Beast “Geofront Blood Battle” kit was reissued in beige moulding colour, with pre-orders from 25 July 2024.",
-   "海洋堂のARTPLA エヴァンゲリオン2号機獣化第2形態ザ・ビースト「ジオフロント血戦」がベージュカラーの新成形色で再生産され、2024年7月25日から予約が開始された。",
-   "가이요도 ARTPLA 에반게리온 2호기 수화 제2형태 더 비스트 '지오프론트 혈전'이 베이지 신규 성형색으로 재판돼 2024년 7월 25일부터 예약이 시작됐다.",
-   "El kit ARTPLA Beast de la Unidad-02 «Batalla sangrienta del Geofront» de Kaiyodo se reeditó en color beige, con reservas desde el 25 de julio de 2024.",
-   "Le kit ARTPLA Beast de l'Unité-02 « Bataille sanglante du Géofront » de Kaiyodo a été réédité en couleur beige, précommandes dès le 25 juillet 2024."
+   "海洋堂 ARTPLA 二號機獸化第 2 形態「地底都市血戰」米色版 2024 年 7 月 25 日（星期四）12:00 起於海洋堂網店預訂，2024 年 10 月發售預定；無比例、高約 170mm、6 板零件、需模型膠，7,150 日圓（含稅）。",
+   "海洋堂 ARTPLA 二號機獸化第 2 形態「地底都市血戰」米色版 2024 年 7 月 25 日（星期四）12:00 起於海洋堂網店預訂，2024 年 10 月發售預定；無比例、高約 170mm、6 板零件、需模型膠，7,150 日圓（含稅）。",
+   "海洋堂 ARTPLA 二号机兽化第 2 形态“地底都市血战”米色版 2024 年 7 月 25 日（星期四）12:00 起于海洋堂网店预订，2024 年 10 月发售预定；无比例、高约 170mm、6 板零件、需模型胶，7,150 日圆（含税）。",
+   "Kaiyodo's ARTPLA Unit-02 Beast Geofront Blood Battle beige version opened for pre-order at the Kaiyodo online store at 12:00 on Thursday 25 July 2024, planned for October 2024 release; non-scale, about 170mm tall, six runners, model glue required, ¥7,150 tax included.",
+   "海洋堂ARTPLAエヴァンゲリオン2号機獣化第2形態ザ・ビースト「ジオフロント血戦」ベージュカラーVer.は2024年7月25日（木）12:00から海洋堂オンラインストアで予約開始、2024年10月発売予定。ノンスケール、全高約170mm、ランナー6枚、模型用接着剤が必要、7,150円税込。",
+   "가이요도 ARTPLA 에반게리온 2호기 수화 제2형태 더 비스트 '지오프론트 혈전' 베이지 버전은 2024년 7월 25일 목요일 12:00부터 가이요도 온라인 스토어에서 예약이 시작됐고 2024년 10월 발매 예정이었다. 논스케일, 전고 약 170mm, 러너 6장, 모형용 접착제 필요, 세금 포함 7,150엔.",
+   "La versión beige ARTPLA Beast de la Unidad-02 Batalla sangrienta del Geofront de Kaiyodo abrió reservas en la tienda en línea de Kaiyodo a las 12:00 del jueves 25 de julio de 2024, con lanzamiento previsto en octubre de 2024; sin escala, unos 170 mm, seis runners, requiere pegamento de modelismo, 7.150 yenes con impuestos.",
+   "La version beige ARTPLA Beast de l'Unité-02 Bataille sanglante du Géofront de Kaiyodo a ouvert ses précommandes sur la boutique en ligne Kaiyodo à 12h00 le jeudi 25 juillet 2024, sortie prévue en octobre 2024 ; sans échelle, environ 170 mm, six grappes, colle de modélisme requise, 7 150 yens taxes incluses."
   ],
   "full": [
-   "<h4>概要</h4><p>海洋堂 ARTPLA 二號機獸化第 2 形態「地底都市血戰」模型改用米色成型色再生產，2024 年 7 月 25 日起接受預訂。</p><h4>詳情</h4><p>成型色由初版鮭魚紅改為米色，只需滲線即可強調陰影，呈木雕般效果，亦可全塗裝。模型高約 170mm，售價 7,150 日圓（含稅），原型由吉良和也製作，盒面插畫由中村豪志繪製。</p>",
-   "<h4>概要</h4><p>海洋堂 ARTPLA 二號機獸化第 2 形態「地底都市血戰」模型改用米色成型色再生產，2024 年 7 月 25 日起接受預訂。</p><h4>詳情</h4><p>成型色由初版鮭魚紅改為米色，只需滲線就可以強調陰影，呈木雕咁嘅效果，亦可以全塗裝。模型高約 170mm，售價 7,150 日圓（含稅），原型由吉良和也製作，盒面插畫由中村豪志繪製。</p>",
-   "<h4>概要</h4><p>海洋堂 ARTPLA 二号机兽化第 2 形态“地底都市血战”模型改用米色成型色再生产，2024 年 7 月 25 日起接受预订。</p><h4>详情</h4><p>成型色由初版鲑鱼红改为米色，只需渗线即可强调阴影，呈木雕般效果，亦可全涂装。模型高约 170mm，售价 7,150 日元（含税），原型由吉良和也制作，盒面插画由中村豪志绘制。</p>",
-   "<h4>Overview</h4><p>Kaiyodo's ARTPLA Unit-02 Beast “Geofront Blood Battle” kit was reissued in beige moulding colour, with pre-orders from 25 July 2024.</p><h4>Details</h4><p>The moulding colour changed from the first edition's salmon red to beige, so panel lining alone emphasises shading like wood carving, though full painting is also possible. The kit is about 170 mm tall, costs ¥7,150 including tax, sculpted by Kazuya Kira with box art by Takeshi Nakamura.</p>",
-   "<h4>概要</h4><p>海洋堂のARTPLA エヴァンゲリオン2号機獣化第2形態ザ・ビースト「ジオフロント血戦」がベージュカラーの新成形色で再生産され、2024年7月25日から予約が開始された。</p><h4>詳細</h4><p>成形色は初版のサーモンレッドからベージュに変更され、スミ入れだけで陰影が強調され木彫のような仕上がりとなり、フル彩色も可能。全高約170mm、価格7,150円（税込）で、原型製作は吉良かずや氏、ボックスアートは中村豪志氏。</p>",
-   "<h4>개요</h4><p>가이요도 ARTPLA 에반게리온 2호기 수화 제2형태 더 비스트 '지오프론트 혈전'이 베이지 신규 성형색으로 재판돼 2024년 7월 25일부터 예약이 시작됐다.</p><h4>상세</h4><p>성형색은 초판의 연어 레드에서 베이지로 변경돼 먹선만으로 음영이 강조돼 목조 같은 마감이 되며 풀 도색도 가능하다. 전고 약 170mm, 가격 7,150엔(세금 포함), 원형 제작은 기라 가즈야, 박스 아트는 나카무라 다케시다.</p>",
-   "<h4>Resumen</h4><p>El kit ARTPLA Beast de la Unidad-02 «Batalla sangrienta del Geofront» de Kaiyodo se reeditó en color beige, con reservas desde el 25 de julio de 2024.</p><h4>Detalles</h4><p>El color cambió del rojo salmón de la primera edición al beige, de modo que solo el panelado resalta las sombras como talla en madera, aunque también puede pintarse por completo. Mide unos 170 mm, cuesta 7.150 yenes con impuestos, esculpido por Kazuya Kira con arte de caja de Takeshi Nakamura.</p>",
-   "<h4>Aperçu</h4><p>Le kit ARTPLA Beast de l'Unité-02 « Bataille sanglante du Géofront » de Kaiyodo a été réédité en couleur beige, précommandes dès le 25 juillet 2024.</p><h4>Détails</h4><p>La couleur passe du rouge saumon de la première édition au beige, si bien qu'un simple encrage souligne les ombres comme une sculpture sur bois, la peinture complète restant possible. Environ 170 mm, 7 150 yens taxes comprises, sculpté par Kazuya Kira, illustration de boîte de Takeshi Nakamura.</p>"
+   "<h4>概要</h4><p>海洋堂 ARTPLA SCULPTURE WORKS「福音戰士二號機獸化第 2 形態 The Beast『地底都市血戰』米色版」因初版受歡迎決定以新成型色再生產，2024 年 7 月 25 日（星期四）公布同日起接受預訂，海洋堂網店於當日 12:00 開放，發售時期預定 2024 年 10 月。成型色由初版鮭魚紅改為能襯托陰影的米色，組裝後只需滲線即可強調陰影、呈木雕般效果，亦可全塗裝。</p><h4>詳情</h4><p>規格：塑膠模型套件、固定姿勢、無比例、全高約 170mm、米色成型色、零件板 6 枚，組裝需要模型用膠水。售價 7,150 日圓（含稅，未稅 6,500 日圓）。原型製作吉良和也（吉良かずや），包裝與說明書設計古賀學，盒面插畫中村豪志。海洋堂官方網站另刊載 12 名模型師的塗裝作例；主圖為海洋堂手辦樣本塗裝負責人楳田哲也的全塗裝完成樣本，並非米色成型色實物，官方亦註明刊載圖片為開發時樣本、可能與實際商品略有差異。</p><h4>相關資訊</h4><p>庫存狀況可能令預訂或購買無法進行。官方產品頁：<a href=\"https://kaiyodo.co.jp/items/plasticmodel/ap040/\">海洋堂 AP040</a>。</p>",
+   "<h4>概要</h4><p>海洋堂 ARTPLA SCULPTURE WORKS「福音戰士二號機獸化第 2 形態 The Beast『地底都市血戰』米色版」因初版受歡迎決定以新成型色再生產，2024 年 7 月 25 日（星期四）公布同日起接受預訂，海洋堂網店於當日 12:00 開放，發售時期預定 2024 年 10 月。成型色由初版鮭魚紅改為能襯托陰影的米色，組裝後只需滲線即可強調陰影、呈木雕般效果，亦可全塗裝。</p><h4>詳情</h4><p>規格：塑膠模型套件、固定姿勢、無比例、全高約 170mm、米色成型色、零件板 6 枚，組裝需要模型用膠水。售價 7,150 日圓（含稅，未稅 6,500 日圓）。原型製作吉良和也（吉良かずや），包裝與說明書設計古賀學，盒面插畫中村豪志。海洋堂官方網站另刊載 12 名模型師的塗裝作例；主圖為海洋堂手辦樣本塗裝負責人楳田哲也的全塗裝完成樣本，並非米色成型色實物，官方亦註明刊載圖片為開發時樣本、可能與實際商品略有差異。</p><h4>相關資訊</h4><p>庫存狀況可能令預訂或購買無法進行。官方產品頁：<a href=\"https://kaiyodo.co.jp/items/plasticmodel/ap040/\">海洋堂 AP040</a>。</p>",
+   "<h4>概要</h4><p>海洋堂 ARTPLA SCULPTURE WORKS“福音战士二号机兽化第 2 形态 The Beast『地底都市血战』米色版”因初版受欢迎决定以新成型色再生产，2024 年 7 月 25 日（星期四）公布同日起接受预订，海洋堂网店于当日 12:00 开放，发售时期预定 2024 年 10 月。成型色由初版鲑鱼红改为能衬托阴影的米色，组装后只需渗线即可强调阴影、呈木雕般效果，亦可全涂装。</p><h4>详情</h4><p>规格：塑胶模型套件、固定姿势、无比例、全高约 170mm、米色成型色、零件板 6 枚，组装需要模型用胶水。售价 7,150 日圆（含税，未税 6,500 日圆）。原型制作吉良和也（吉良かずや），包装与说明书设计古贺学，盒面插画中村豪志。海洋堂官方网站另刊载 12 名模型师的涂装作例；主图为海洋堂手办样本涂装负责人楳田哲也的全涂装完成样本，并非米色成型色实物，官方亦注明刊载图片为开发时样本、可能与实际商品略有差异。</p><h4>相关信息</h4><p>库存状况可能令预订或购买无法进行。官方产品页：<a href=\"https://kaiyodo.co.jp/items/plasticmodel/ap040/\">海洋堂 AP040</a>。</p>",
+   "<h4>Overview</h4><p>Kaiyodo's ARTPLA SCULPTURE WORKS Evangelion Unit-02 Beast Geofront Blood Battle beige version was reissued in a new moulding colour after the first edition's popularity, announced on Thursday 25 July 2024 with pre-orders from the same day, the Kaiyodo online store opening at 12:00, and release planned for October 2024. The moulding colour changed from the first edition's salmon red to beige that shows shading well; after assembly, panel lining alone emphasises shadows for a wood-carving-like finish, and full painting was also possible.</p><h4>Details</h4><p>Specifications: plastic model kit, fixed pose, non-scale, about 170mm tall, beige moulding colour, six runners, model glue required for assembly. Price ¥7,150 tax included (¥6,500 before tax). Sculpted by Kazuya Kira, package and instruction design by Manabu Koga, box art by Takeshi Nakamura. Kaiyodo's official site also carried painted examples by twelve modellers; the main image is the fully painted sample by Tetsuya Umeda, long in charge of Kaiyodo figure sample painting, not the beige moulding itself, and Kaiyodo notes published images are development samples that may differ slightly from the actual product.</p><h4>Related</h4><p>Stock conditions could make pre-order or purchase unavailable. Official product page: <a href=\"https://kaiyodo.co.jp/items/plasticmodel/ap040/\">Kaiyodo AP040</a>.</p>",
+   "<h4>概要</h4><p>海洋堂ARTPLA SCULPTURE WORKS「エヴァンゲリオン2号機獣化第2形態ザ・ビースト“ジオフロント血戦”ベージュカラーVer.」は好評により新色で再販が決定し、2024年7月25日（木）に同日予約開始が発表され、海洋堂オンラインストアは同日12:00にオープン、発売時期は2024年10月予定だった。成形色は初版のサーモンレッドから陰影の映えるベージュに変更され、組み立て後にスミ入れを施すだけで陰影が強調され木彫のような仕上がりとなり、フル彩色でも楽しめた。</p><h4>詳細</h4><p>仕様はプラスチックモデルキット、ポーズ固定モデル、ノンスケール、全高約170mm、成型色ベージュ、ランナー6枚で、組み立てには模型用接着剤が必要だった。価格は7,150円（税込、税別6,500円）。原型制作は吉良かずや、パッケージ・インストラクションデザインは古賀学、ボックスアートは中村豪志。海洋堂公式サイトには12名のモデラーによる塗装作例も掲載された。メイン画像は海洋堂のフィギュア見本塗装を長年担当してきた楳田哲也によるフル塗装仕上げで、ベージュ成形色そのものではなく、掲載画像は開発時サンプルのため実際の商品と多少異なる場合があると注記された。</p><h4>関連情報</h4><p>在庫状況によっては予約・購入できない場合があった。公式商品ページ：<a href=\"https://kaiyodo.co.jp/items/plasticmodel/ap040/\">海洋堂 AP040</a>。</p>",
+   "<h4>개요</h4><p>가이요도 ARTPLA SCULPTURE WORKS '에반게리온 2호기 수화 제2형태 더 비스트 지오프론트 혈전 베이지 버전'은 호평으로 신규 성형색 재판이 결정됐고, 2024년 7월 25일 목요일 같은 날 예약 시작이 발표됐으며 가이요도 온라인 스토어는 그날 12:00에 열렸고 발매 시기는 2024년 10월 예정이었다. 성형색은 초판의 연어빛 빨강에서 음영이 잘 드러나는 베이지로 바뀌었고, 조립 후 먹선만 넣어도 음영이 강조돼 목조 같은 마감이 됐으며 풀도색도 가능했다.</p><h4>상세</h4><p>사양은 플라스틱 모델 키트, 고정 포즈, 논스케일, 전고 약 170mm, 베이지 성형색, 러너 6장이었고 조립에는 모형용 접착제가 필요했다. 가격은 세금 포함 7,150엔(세전 6,500엔). 원형 제작은 키라 카즈야, 패키지·설명서 디자인은 코가 마나부, 박스 아트는 나카무라 타케시. 가이요도 공식 사이트에는 모델러 12명의 도색 작례도게재됐다. 메인 이미지는 가이요도 피규어 견본 도색을 오랫동안 담당한 우메다 테츠야의 풀도색 완성 샘플로 베이지 성형색 자체가 아니며,게재 이미지는 개발 시 샘플이라 실제 상품과 다소 다를 수 있다고 명시됐다.</p><h4>관련 정보</h4><p>재고 상황에 따라 예약·구매가 불가능할 수 있었다. 공식 상품 페이지: <a href=\"https://kaiyodo.co.jp/items/plasticmodel/ap040/\">가이요도 AP040</a>.</p>",
+   "<h4>Resumen</h4><p>La versión beige ARTPLA SCULPTURE WORKS Evangelion Unidad-02 Beast Batalla sangrienta del Geofront de Kaiyodo se reeditó en un nuevo color de molde tras la popularidad de la primera edición, anunciada el jueves 25 de julio de 2024 con reservas desde el mismo día, tienda en línea de Kaiyodo abierta a las 12:00 y lanzamiento previsto en octubre de 2024. El color cambió del rojo salmón inicial a un beige que resalta el sombreado; tras el montaje, solo el panelado acentuaba las sombras con acabado de talla en madera, y también era posible pintarlo por completo.</p><h4>Detalles</h4><p>Especificaciones: kit de modelo de plástico, pose fija, sin escala, unos 170 mm de alto, molde beige, seis runners, pegamento de modelismo necesario. Precio 7.150 yenes con impuestos (6.500 antes de impuestos). Escultura de Kazuya Kira, diseño de caja e instrucciones de Manabu Koga, arte de caja de Takeshi Nakamura. El sitio oficial de Kaiyodo también publicó ejemplos pintados de doce modelistas; la imagen principal es la muestra totalmente pintada por Tetsuya Umeda, encargado durante años de las muestras de figuras Kaiyodo, no el molde beige en sí, y Kaiyodo advierte que las imágenes publicadas son muestras de desarrollo que pueden diferir ligeramente del producto real.</p><h4>Relacionado</h4><p>El stock podía impedir la reserva o la compra. Página oficial: <a href=\"https://kaiyodo.co.jp/items/plasticmodel/ap040/\">Kaiyodo AP040</a>.</p>",
+   "<h4>Aperçu</h4><p>La version beige ARTPLA SCULPTURE WORKS Evangelion Unité-02 Beast Bataille sanglante du Géofront de Kaiyodo a été rééditée dans une nouvelle couleur de moulage après le succès de la première édition, annoncée le jeudi 25 juillet 2024 avec précommandes le jour même, boutique en ligne Kaiyodo ouverte à 12h00 et sortie prévue en octobre 2024. La couleur est passée du rouge saumon initial à un beige qui fait ressortir les ombres ; après assemblage, un simple jus accentuait les ombres pour un fini de sculpture sur bois, et une peinture complète était aussi possible.</p><h4>Détails</h4><p>Spécifications : kit plastique, pose fixe, sans échelle, environ 170 mm, moulage beige, six grappes, colle de modélisme requise. Prix 7 150 yens taxes incluses (6 500 hors taxes). Sculpture de Kazuya Kira, design de boîte et notice de Manabu Koga, illustration de boîte de Takeshi Nakamura. Le site officiel Kaiyodo publiait aussi des exemples peints par douze modélistes ; l'image principale est l'échantillon entièrement peint par Tetsuya Umeda, chargé depuis longtemps des échantillons de figurines Kaiyodo, et non le moulage beige lui-même, Kaiyodo précisant que les images publiées sont des échantillons de développement pouvant différer légèrement du produit réel.</p><h4>Liens</h4><p>Le stock pouvait empêcher précommande ou achat. Page officielle : <a href=\"https://kaiyodo.co.jp/items/plasticmodel/ap040/\">Kaiyodo AP040</a>.</p>"
   ],
   "d": [
-   "海洋堂 ARTPLA 二號機獸化第 2 形態「地底都市血戰」模型改用米色成型色再生產，2024 年 7 月 25 日起接受預訂。",
-   "海洋堂 ARTPLA 二號機獸化第 2 形態「地底都市血戰」模型改用米色成型色再生產，2024 年 7 月 25 日起接受預訂。",
-   "海洋堂 ARTPLA 二号机兽化第 2 形态“地底都市血战”模型改用米色成型色再生产，2024 年 7 月 25 日起接受预订。",
-   "Kaiyodo's ARTPLA Unit-02 Beast “Geofront Blood Battle” kit was reissued in beige moulding colour, with pre-orders from 25 July 2024.",
-   "海洋堂のARTPLA エヴァンゲリオン2号機獣化第2形態ザ・ビースト「ジオフロント血戦」がベージュカラーの新成形色で再生産され、2024年7月25日から予約が開始された。",
-   "가이요도 ARTPLA 에반게리온 2호기 수화 제2형태 더 비스트 '지오프론트 혈전'이 베이지 신규 성형색으로 재판돼 2024년 7월 25일부터 예약이 시작됐다.",
-   "El kit ARTPLA Beast de la Unidad-02 «Batalla sangrienta del Geofront» de Kaiyodo se reeditó en color beige, con reservas desde el 25 de julio de 2024.",
-   "Le kit ARTPLA Beast de l'Unité-02 « Bataille sanglante du Géofront » de Kaiyodo a été réédité en couleur beige, précommandes dès le 25 juillet 2024."
+   "海洋堂 ARTPLA 二號機獸化第 2 形態「地底都市血戰」米色版 2024 年 7 月 25 日（星期四）12:00 起於海洋堂網店預訂，2024 年 10 月發售預定；無比例、高約 170mm、6 板零件、需模型膠，7,150 日圓（含稅）。",
+   "海洋堂 ARTPLA 二號機獸化第 2 形態「地底都市血戰」米色版 2024 年 7 月 25 日（星期四）12:00 起於海洋堂網店預訂，2024 年 10 月發售預定；無比例、高約 170mm、6 板零件、需模型膠，7,150 日圓（含稅）。",
+   "海洋堂 ARTPLA 二号机兽化第 2 形态“地底都市血战”米色版 2024 年 7 月 25 日（星期四）12:00 起于海洋堂网店预订，2024 年 10 月发售预定；无比例、高约 170mm、6 板零件、需模型胶，7,150 日圆（含税）。",
+   "Kaiyodo's ARTPLA Unit-02 Beast Geofront Blood Battle beige version opened for pre-order at the Kaiyodo online store at 12:00 on Thursday 25 July 2024, planned for October 2024 release; non-scale, about 170mm tall, six runners, model glue required, ¥7,150 tax included.",
+   "海洋堂ARTPLAエヴァンゲリオン2号機獣化第2形態ザ・ビースト「ジオフロント血戦」ベージュカラーVer.は2024年7月25日（木）12:00から海洋堂オンラインストアで予約開始、2024年10月発売予定。ノンスケール、全高約170mm、ランナー6枚、模型用接着剤が必要、7,150円税込。",
+   "가이요도 ARTPLA 에반게리온 2호기 수화 제2형태 더 비스트 '지오프론트 혈전' 베이지 버전은 2024년 7월 25일 목요일 12:00부터 가이요도 온라인 스토어에서 예약이 시작됐고 2024년 10월 발매 예정이었다. 논스케일, 전고 약 170mm, 러너 6장, 모형용 접착제 필요, 세금 포함 7,150엔.",
+   "La versión beige ARTPLA Beast de la Unidad-02 Batalla sangrienta del Geofront de Kaiyodo abrió reservas en la tienda en línea de Kaiyodo a las 12:00 del jueves 25 de julio de 2024, con lanzamiento previsto en octubre de 2024; sin escala, unos 170 mm, seis runners, requiere pegamento de modelismo, 7.150 yenes con impuestos.",
+   "La version beige ARTPLA Beast de l'Unité-02 Bataille sanglante du Géofront de Kaiyodo a ouvert ses précommandes sur la boutique en ligne Kaiyodo à 12h00 le jeudi 25 juillet 2024, sortie prévue en octobre 2024 ; sans échelle, environ 170 mm, six grappes, colle de modélisme requise, 7 150 yens taxes incluses."
   ],
   "p1": [
-   "日期／期間：2024-07-25",
-   "日期／期間：2024-07-25",
-   "日期／期间：2024-07-25",
-   "Date / Period: 2024-07-25",
-   "日付・期間：2024-07-25",
-   "날짜·기간：2024-07-25",
-   "Fecha / periodo: 2024-07-25",
-   "Date / période: 2024-07-25"
+   "預訂：2024 年 7 月 25 日（星期四）12:00 起；發售預定：2024 年 10 月",
+   "預訂：2024 年 7 月 25 日（星期四）12:00 起；發售預定：2024 年 10 月",
+   "预订：2024 年 7 月 25 日（星期四）12:00 起；发售预定：2024 年 10 月",
+   "Pre-order: from 12:00 Thu 25 July 2024; planned Oct 2024",
+   "予約：2024年7月25日（木）12:00から、発売予定2024年10月",
+   "예약: 2024년 7월 25일 목요일 12:00부터, 발매 예정 2024년 10월",
+   "Reserva: desde 12:00 jue 25 jul 2024; previsto oct 2024",
+   "Précommande : dès 12h00 jeu 25 juil 2024 ; prévu oct 2024"
+  ],
+  "p2": [
+   "高約 170mm；7,150 日圓（含稅）",
+   "高約 170mm；7,150 日圓（含稅）",
+   "高约 170mm；7,150 日圆（含税）",
+   "About 170mm; ¥7,150 tax incl.",
+   "全高約170mm、7,150円税込",
+   "전고 약 170mm, 7,150엔 세금 포함",
+   "Unos 170 mm; 7.150 yenes con impuestos",
+   "Environ 170 mm ; 7 150 yens taxes incluses"
   ]
- }
+ },
+ "related": [
+  "collab:b332"
+ ],
+ "images": [],
+ "coverage": {
+  "sourceImages": 1,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-20"
 }

@@ -1,21 +1,31 @@
 {
  "id": "eva-22337",
  "publishedAt": "2024-08-23",
- "publishedStatus": "confirmed",
+ "publishedStatus": "provisional",
  "eventPeriod": null,
  "sources": [
   {
    "href": "https://www.eva-info.jp/22337",
    "label": "EVA INFO JP",
    "publishedAt": "2024-08-23"
+  },
+  {
+   "href": "https://evaglobal.jp/goods/rei001-2/index.html",
+   "label": "EVA GLOBAL",
+   "publishedAt": null
+  },
+  {
+   "href": "https://evaglobal.jp/goods/asuka001-2/index.html",
+   "label": "EVA GLOBAL",
+   "publishedAt": null
   }
  ],
  "category": "goods",
  "regions": [
   "global"
  ],
- "search": "EVA GLOBAL 第 4 彈：錦 × EVA GLOBAL「橫須賀夾克」再度登場 EVA GLOBAL Round Four: Nishiki × EVA GLOBAL Sukajan Returns 「EVA GLOBAL」第4弾、オリエンタルブランド錦×EVA GLOBAL「スカジャン」が再登場！|cat.news",
- "image": null,
+ "search": "EVA GLOBAL 第4弾 オリエンタルブランド錦 錦 Nishiki スカジャン 橫須賀夾克 龍と初号機 夜桜と綾波レイ 桜と改2号機γ 式波・アスカ・ラングレー リバーシブル |cat.news",
+ "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b390d955bf2ad6aca986ff806ff7902.webp",
  "link": "https://www.eva-info.jp/22337",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +40,117 @@
    "23 août 2024"
   ],
   "t": [
-   "EVA GLOBAL 第 4 彈：錦 × EVA GLOBAL「橫須賀夾克」再度登場",
-   "EVA GLOBAL 第 4 彈：錦 × EVA GLOBAL「橫須賀夾克」再度登場",
-   "EVA GLOBAL 第 4 弹：锦 × EVA GLOBAL“横须贺夹克”再度登场",
-   "EVA GLOBAL Round Four: Nishiki × EVA GLOBAL Sukajan Returns",
-   "「EVA GLOBAL」第4弾、オリエンタルブランド錦×EVA GLOBAL「スカジャン」が再登場！",
-   "EVA GLOBAL 제4탄, 니시키×EVA GLOBAL 스카잔 재등장",
-   "EVA GLOBAL, cuarta ronda: vuelve la sukajan Nishiki × EVA GLOBAL",
-   "EVA GLOBAL, quatrième vague : retour de la sukajan Nishiki × EVA GLOBAL"
+   "EVA GLOBAL 第 4 彈：錦 × EVA GLOBAL 雙面刺繡橫須賀夾克 2025 年 4 月再販",
+   "EVA GLOBAL 第 4 彈：錦 × EVA GLOBAL 雙面刺繡橫須賀夾克 2025 年 4 月再販",
+   "EVA GLOBAL 第 4 弹：锦 × EVA GLOBAL 双面刺绣横须贺夹克 2025 年 4 月再贩",
+   "EVA GLOBAL Round Four: Nishiki × EVA GLOBAL reversible embroidered sukajan reissued April 2025",
+   "「EVA GLOBAL」第4弾、オリエンタルブランド錦×EVA GLOBALリバーシブル刺繍スカジャン2025年4月再販",
+   "EVA GLOBAL 제4탄, 니시키×EVA GLOBAL 리버서블 자수 스카잔 2025년 4월 재판",
+   "EVA GLOBAL, cuarta ronda: sukajan reversible bordada Nishiki × EVA GLOBAL, reedición en abril de 2025",
+   "EVA GLOBAL, quatrième vague : sukajan réversible brodée Nishiki × EVA GLOBAL, réédition en avril 2025"
   ],
   "short": [
-   "EVA GLOBAL 第 4 彈與和風品牌錦合作的雙面刺繡橫須賀夾克再度發售，預定 2025 年 4 月推出。",
-   "EVA GLOBAL 第 4 彈同和風品牌錦合作嘅雙面刺繡橫須賀夾克再度發售，預定 2025 年 4 月推出。",
-   "EVA GLOBAL 第 4 弹与和风品牌锦合作的双面刺绣横须贺夹克再度发售，预定 2025 年 4 月推出。",
-   "EVA GLOBAL's fourth release, reversible embroidered sukajan jackets with Japanese-style brand Nishiki, returned for planned April 2025 release.",
-   "「EVA GLOBAL」第4弾として、和テイストのオリエンタルブランド錦とコラボしたリバーシブル刺繍スカジャンが再登場し、2025年4月発売予定となった。",
-   "EVA GLOBAL 제4탄으로 일본풍 브랜드 니시키와 콜라보한 리버서블 자수 스카잔이 재등장해 2025년 4월 발매 예정이 됐다.",
-   "La cuarta entrega de EVA GLOBAL, chaquetas sukajan reversibles bordadas con la marca de estilo japonés Nishiki, volvió con lanzamiento previsto en abril de 2025.",
-   "La quatrième sortie EVA GLOBAL, des sukajan réversibles brodées avec la marque de style japonais Nishiki, est revenue pour une sortie prévue en avril 2025."
+   "EVA GLOBAL 第 4 彈與和風品牌錦合作的雙面刺繡橫須賀夾克兩款再販，預定 2025 年 4 月發售，售價 52,800 與 47,300 日圓（含稅）。",
+   "EVA GLOBAL 第 4 彈與和風品牌錦合作的雙面刺繡橫須賀夾克兩款再販，預定 2025 年 4 月發售，售價 52,800 與 47,300 日圓（含稅）。",
+   "EVA GLOBAL 第 4 弹与和风品牌锦合作的双面刺绣横须贺夹克两款再贩，预定 2025 年 4 月发售，售价 52,800 与 47,300 日元（含税）。",
+   "EVA GLOBAL's fourth release, two reversible embroidered sukajan jackets with Japanese-style brand Nishiki, was reissued for planned April 2025 release at ¥52,800 and ¥47,300 tax included.",
+   "「EVA GLOBAL」第4弾、和テイストのオリエンタルブランド錦とコラボしたリバーシブル刺繍スカジャン2種が再販され、2025年4月発売予定、価格は52,800円と47,300円（税込）だった。",
+   "EVA GLOBAL 제4탄으로 일본풍 브랜드 니시키와 콜라보한 리버서블 자수 스카잔 2종이 재판돼 2025년 4월 발매 예정, 가격은 52,800엔과 47,300엔(세금 포함)이었다.",
+   "La cuarta entrega de EVA GLOBAL, dos chaquetas sukajan reversibles bordadas con la marca de estilo japonés Nishiki, se reeditó con lanzamiento previsto en abril de 2025 a 52.800 y 47.300 yenes con impuestos.",
+   "La quatrième sortie EVA GLOBAL, deux sukajan réversibles brodées avec la marque de style japonais Nishiki, a été rééditée pour avril 2025 à 52 800 et 47 300 yens taxes comprises."
   ],
   "full": [
-   "<h4>概要</h4><p>EVA GLOBAL 第 4 彈與和風品牌錦合作的雙面刺繡橫須賀夾克再度發售，預定 2025 年 4 月推出。</p><h4>詳情</h4><p>「龍與初號機 × 夜櫻與綾波麗」款刺繡量為一般橫須賀夾克三倍，售價 52,800 日圓；「櫻與改二號機γ × 式波·明日香」款為兩倍，售價 47,300 日圓。兩款均為 100% 人造絲雙面設計，面向全球發售。</p>",
-   "<h4>概要</h4><p>EVA GLOBAL 第 4 彈同和風品牌錦合作嘅雙面刺繡橫須賀夾克再度發售，預定 2025 年 4 月推出。</p><h4>詳情</h4><p>「龍與初號機 × 夜櫻與綾波麗」款刺繡量為一般橫須賀夾克三倍，售價 52,800 日圓；「櫻與改二號機γ × 式波·明日香」款為兩倍，售價 47,300 日圓。兩款均為 100% 人造絲雙面設計，面向全球發售。</p>",
-   "<h4>概要</h4><p>EVA GLOBAL 第 4 弹与和风品牌锦合作的双面刺绣横须贺夹克再度发售，预定 2025 年 4 月推出。</p><h4>详情</h4><p>“龙与初号机 × 夜樱与绫波丽”款刺绣量为一般横须贺夹克三倍，售价 52,800 日元；“樱与改二号机γ × 式波·明日香”款为两倍，售价 47,300 日元。两款均为 100% 人造丝双面设计，面向全球发售。</p>",
-   "<h4>Overview</h4><p>EVA GLOBAL's fourth release, reversible embroidered sukajan jackets with Japanese-style brand Nishiki, returned for planned April 2025 release.</p><h4>Details</h4><p>The “Dragon and Unit-01 × Night Sakura and Rei” design uses three times the embroidery of a standard sukajan at ¥52,800; “Sakura and Unit-02γ × Asuka” uses twice at ¥47,300. Both are 100% rayon reversible jackets sold worldwide.</p>",
-   "<h4>概要</h4><p>「EVA GLOBAL」第4弾として、和テイストのオリエンタルブランド錦とコラボしたリバーシブル刺繍スカジャンが再登場し、2025年4月発売予定となった。</p><h4>詳細</h4><p>「龍と初号機×夜桜と綾波レイ」は通常の3倍の刺繍で52,800円、「桜と改2号機γ×式波・アスカ・ラングレー」は2倍の刺繍で47,300円。いずれもレーヨン100％のリバーシブルで、全世界向けに販売された。</p>",
-   "<h4>개요</h4><p>EVA GLOBAL 제4탄으로 일본풍 브랜드 니시키와 콜라보한 리버서블 자수 스카잔이 재등장해 2025년 4월 발매 예정이 됐다.</p><h4>상세</h4><p>'용과 초호기×밤벚꽃과 아야나미 레이'는 일반의 3배 자수로 52,800엔, '벚꽃과 개2호기γ×시키나미 아스카'는 2배 자수로 47,300엔이다. 모두 레이온 100% 리버서블로 전 세계에 판매됐다.</p>",
-   "<h4>Resumen</h4><p>La cuarta entrega de EVA GLOBAL, chaquetas sukajan reversibles bordadas con la marca de estilo japonés Nishiki, volvió con lanzamiento previsto en abril de 2025.</p><h4>Detalles</h4><p>El diseño «Dragón y Unidad-01 × Sakura nocturna y Rei» usa el triple de bordado de una sukajan estándar por 52.800 yenes; «Sakura y Unidad-02γ × Asuka» el doble por 47.300. Ambas son reversibles de rayón 100% vendidas en todo el mundo.</p>",
-   "<h4>Aperçu</h4><p>La quatrième sortie EVA GLOBAL, des sukajan réversibles brodées avec la marque de style japonais Nishiki, est revenue pour une sortie prévue en avril 2025.</p><h4>Détails</h4><p>Le modèle « Dragon et Unité-01 × Sakura de nuit et Rei » utilise trois fois la broderie d'une sukajan standard pour 52 800 yens ; « Sakura et Unité-02γ × Asuka » deux fois pour 47 300 yens. Toutes deux réversibles en rayonne 100 %, vendues dans le monde entier.</p>"
+   "<h4>概要</h4><p>EVA GLOBAL 第 4 彈是追求和風與 EVA 融合的東方品牌錦（オリエンタルブランド錦）與向全球展開 EVA 商品的 EVA GLOBAL 的合作，雙面刺繡橫須賀夾克（スカジャン）再登場／再生產，預定 2025 年 4 月發售（未公布日子），發售元 EVA GLOBAL，素材人造絲 100%，正反兩面均以總刺繍設計。原首次發售日期原文未列，未確認。</p><h4>詳情</h4><p>「龍與初號機 × 夜櫻與綾波麗」款參考售價 52,800 日圓（含稅），雙面設計表面黑 × 銀灰、裏面海軍藍 × 香檳金；刺繡量為一般橫須賀夾克 3 倍以上。表面為持朗基努斯之槍的初號機配櫻花與龍，背面為富士山為背景、芦之湖水面月光下的綾波麗，胸前有和風 NERV 標誌等。「櫻與改二號機γ × 式波・明日香・蘭格雷」款參考售價 47,300 日圓（含稅），表面黑 × 酒紅、裏面黑 × 銀灰，刺繡量為一般款 2 倍；表面為櫻花紛飛中持矛的二號機，背面為回望的明日香與龜甲紋 NERV 標誌，胸前有附眼罩的二號機標誌與明日香帽子等圖案。</p><h4>相關資訊</h4><p>尺碼表（M／L／XL／XXL，數值照圖表，單位未標示）：胸圍 88–96／96–104／104–112／112–120，身高 165–175／175–185／175–185／175–185，衣長 63／65／67／70，身寬 53／56／59／63，裄丈 84.5／86.5／88.5／91，衫腳寬 42／45／48／52。EVA GLOBAL 於 2019 年由官方商店 EVANGELION STORE 衍生，向全球販售復刻模型與原創商品，日本國內經 EVANGELION STORE 網店與實體店購買。官方產品頁：<a href=\"https://evaglobal.jp/goods/rei001-2/index.html\">龍與初號機款</a>／<a href=\"https://evaglobal.jp/goods/asuka001-2/index.html\">櫻與改二號機γ款</a>。</p>",
+   "<h4>概要</h4><p>EVA GLOBAL 第 4 彈是追求和風與 EVA 融合的東方品牌錦（オリエンタルブランド錦）與向全球展開 EVA 商品的 EVA GLOBAL 的合作，雙面刺繡橫須賀夾克（スカジャン）再登場／再生產，預定 2025 年 4 月發售（未公布日子），發售元 EVA GLOBAL，素材人造絲 100%，正反兩面均以總刺繍設計。原首次發售日期原文未列，未確認。</p><h4>詳情</h4><p>「龍與初號機 × 夜櫻與綾波麗」款參考售價 52,800 日圓（含稅），雙面設計表面黑 × 銀灰、裏面海軍藍 × 香檳金；刺繡量為一般橫須賀夾克 3 倍以上。表面為持朗基努斯之槍的初號機配櫻花與龍，背面為富士山為背景、芦之湖水面月光下的綾波麗，胸前有和風 NERV 標誌等。「櫻與改二號機γ × 式波・明日香・蘭格雷」款參考售價 47,300 日圓（含稅），表面黑 × 酒紅、裏面黑 × 銀灰，刺繡量為一般款 2 倍；表面為櫻花紛飛中持矛的二號機，背面為回望的明日香與龜甲紋 NERV 標誌，胸前有附眼罩的二號機標誌與明日香帽子等圖案。</p><h4>相關資訊</h4><p>尺碼表（M／L／XL／XXL，數值照圖表，單位未標示）：胸圍 88–96／96–104／104–112／112–120，身高 165–175／175–185／175–185／175–185，衣長 63／65／67／70，身寬 53／56／59／63，裄丈 84.5／86.5／88.5／91，衫腳寬 42／45／48／52。EVA GLOBAL 於 2019 年由官方商店 EVANGELION STORE 衍生，向全球販售復刻模型與原創商品，日本國內經 EVANGELION STORE 網店與實體店購買。官方產品頁：<a href=\"https://evaglobal.jp/goods/rei001-2/index.html\">龍與初號機款</a>／<a href=\"https://evaglobal.jp/goods/asuka001-2/index.html\">櫻與改二號機γ款</a>。</p>",
+   "<h4>概要</h4><p>EVA GLOBAL 第 4 弹是追求和风与 EVA 融合的东方品牌锦（オリエンタルブランド锦）与向全球展开 EVA 商品的 EVA GLOBAL 的合作，双面刺绣横须贺夹克（スカジャン）再登场／再生产，预定 2025 年 4 月发售（未公布日子），发售元 EVA GLOBAL，素材人造丝 100%，正反两面均以总刺绣设计。原首次发售日期原文未列，未确认。</p><h4>详情</h4><p>“龙与初号机 × 夜樱与绫波丽”款参考售价 52,800 日元（含税），双面设计表面黑 × 银灰、里面海军蓝 × 香槟金；刺绣量为一般横须贺夹克 3 倍以上。表面为持朗基努斯之枪的初号机配樱花与龙，背面为富士山为背景、芦之湖水面月光下的绫波丽，胸前有和风 NERV 标志等。“樱与改二号机γ × 式波・明日香・兰格雷”款参考售价 47,300 日元（含税），表面黑 × 酒红、里面黑 × 银灰，刺绣量为一般款 2 倍；表面为樱花纷飞中持矛的二号机，背面为回望的明日香与龟甲纹 NERV 标志，胸前有附眼罩的二号机标志与明日香帽子等图案。</p><h4>相关信息</h4><p>尺码表（M／L／XL／XXL，数值照图表，单位未标示）：胸围 88–96／96–104／104–112／112–120，身高 165–175／175–185／175–185／175–185，衣长 63／65／67／70，身宽 53／56／59／63，裄丈 84.5／86.5／88.5／91，衫脚宽 42／45／48／52。EVA GLOBAL 于 2019 年由官方商店 EVANGELION STORE 衍生，向全球贩售复刻模型与原创商品，日本国内经 EVANGELION STORE 网店与实体店购买。官方产品页：<a href=\"https://evaglobal.jp/goods/rei001-2/index.html\">龙与初号机款</a>／<a href=\"https://evaglobal.jp/goods/asuka001-2/index.html\">樱与改二号机γ款</a>。</p>",
+   "<h4>Overview</h4><p>EVA GLOBAL's fourth release was a collaboration between Oriental Brand Nishiki, which pursues a fusion of Japanese style and Evangelion, and EVA GLOBAL, which sells Evangelion goods worldwide: reversible embroidered sukajan jackets returned as a reissue/reproduction planned for April 2025 (no day announced), released by EVA GLOBAL in 100% rayon with all-over embroidery designs on both sides. The original first-release date was not stated and is unconfirmed.</p><h4>Details</h4><p>'Dragon and Unit-01 × Night Sakura and Rei Ayanami' had a reference price of ¥52,800 tax included, reversible black × silver-grey outside and navy × champagne gold inside, with more than three times the embroidery of a standard sukajan. The front shows Unit-01 holding the Spear of Longinus with sakura and a dragon; the back shows Rei in moonlight on Lake Ashi before Mt Fuji, with Japanese-style NERV marks on the chest. 'Sakura and Unit-02γ × Asuka Shikinami Langley' was ¥47,300 tax included, black × wine red outside and black × silver-grey inside, with twice the embroidery; the front shows Unit-02 holding a spear amid falling sakura, the back Asuka looking back over a tortoiseshell-pattern NERV mark, with an eyepatch Unit-02 mark and Asuka cap motifs on the chest.</p><h4>Related</h4><p>Size table (M/L/XL/XXL, values as charted, unit not labelled): chest 88–96/96–104/104–112/112–120, height 165–175/175–185/175–185/175–185, length 63/65/67/70, body width 53/56/59/63, yukitake sleeve 84.5/86.5/88.5/91, hem width 42/45/48/52. EVA GLOBAL began in 2019 from the official EVANGELION STORE, selling reissued figures and original items worldwide, with Japanese purchases via the EVANGELION STORE online and physical stores. Official product pages: <a href=\"https://evaglobal.jp/goods/rei001-2/index.html\">Dragon and Unit-01</a> / <a href=\"https://evaglobal.jp/goods/asuka001-2/index.html\">Sakura and Unit-02γ</a>.</p>",
+   "<h4>概要</h4><p>「EVA GLOBAL」第4弾は、和テイストとEVAの融合を追求するオリエンタルブランド錦と、全世界へエヴァグッズを展開するEVA GLOBALのコラボレーションで、リバーシブル刺繍スカジャンが再登場・再生産され、2025年4月発売予定（日付未発表）、発売元EVA GLOBAL、素材レーヨン100％、表裏とも総刺繍デザインだった。初回発売日は未掲載で未確認。</p><h4>詳細</h4><p>「龍と初号機×夜桜と綾波レイ」は参考価格52,800円（税込）、表面ブラック×シルバーグレー、裏面ネイビー×シャンパンゴールドで、通常のスカジャンの3倍以上の刺繍。表面はロンギヌスの槍を構える初号機に桜と龍、背面は富士を背景に芦ノ湖の水面に映る月光のレイ、胸元に和柄NERVマークなど。「桜と改2号機γ×式波・アスカ・ラングレー」は47,300円（税込）、表面ブラック×ワインレッド、裏面ブラック×シルバーグレーで刺繍は2倍。表面は舞い散る桜を背にスピアを構える2号機、背面は振り返るアスカと亀甲のNERVマーク、胸元に眼帯の2号機マークやアスカのキャップなどのモチーフ。</p><h4>関連情報</h4><p>サイズ表（M／L／XL／XXL、数値は表のまま、単位未表示）：胸囲88〜96／96〜104／104〜112／112〜120、身長165〜175／175〜185／175〜185／175〜185、着丈63／65／67／70、身巾53／56／59／63、裄丈84.5／86.5／88.5／91、裾巾42／45／48／52。EVA GLOBALは2019年に公式ストアEVANGELION STOREから誕生し、フィギュア復刻やオリジナルアイテムを全世界向けに販売、日本国内はEVANGELION STOREオンライン・リアル店舗で購入できる。公式製品ページ：<a href=\"https://evaglobal.jp/goods/rei001-2/index.html\">龍と初号機</a>／<a href=\"https://evaglobal.jp/goods/asuka001-2/index.html\">桜と改2号機γ</a>。</p>",
+   "<h4>개요</h4><p>EVA GLOBAL 제4탄은 일본풍과 EVA의 융합을 추구하는 오리엔탈 브랜드 니시키와 전 세계에 에바 굿즈를 전개하는 EVA GLOBAL의 콜라보로, 리버서블 자수 스카잔이 재등장·재생산돼 2025년 4월 발매 예정(일자 미발표), 발매원 EVA GLOBAL, 소재 레이온 100%, 양면 모두 총자수 디자인이었다. 최초 발매일은 미게재로 미확인이다.</p><h4>상세</h4><p>'용과 초호기 × 밤벚꽃과 아야나미 레이'는 참고 가격 52,800엔(세금 포함), 겉면 블랙×실버 그레이, 안면 네이비×샴페인 골드로 일반 스카잔의 3배 이상 자수다. 겉면은 롱기누스의 창을 든 초호기에 벚꽃과 용, 뒷면은 후지산을 배경으로 아시노호 수면 달빛 아래 레이, 가슴에는 일본풍 NERV 마크 등이다. '벚꽃과 개2호기γ × 시키나미 아스카 랑그레이'는 47,300엔(세금 포함), 겉면 블랙×와인 레드, 안면 블랙×실버 그레이로 자수는 2배다. 겉면은 흩날리는 벚꽃을 배경으로 창을 든 2호기, 뒷면은 돌아보는 아스카와 거북등무늬 NERV 마크, 가슴에는 안대 2호기 마크와 아스카 캡 모티프가 있다.</p><h4>관련 정보</h4><p>사이즈표(M/L/XL/XXL, 수치는 표 그대로, 단위 미표시): 가슴둘레 88~96/96~104/104~112/112~120, 신장 165~175/175~185/175~185/175~185, 기장 63/65/67/70, 품 53/56/59/63, 유키타케 소매 84.5/86.5/88.5/91, 밑단 너비 42/45/48/52. EVA GLOBAL은 2019년 공식 스토어 EVANGELION STORE에서 탄생해 피규어 복각과 오리지널 아이템을 전 세계에 판매하며 일본 국내는 EVANGELION STORE 온라인·실점포에서 구매할 수 있다. 공식 제품 페이지: <a href=\"https://evaglobal.jp/goods/rei001-2/index.html\">용과 초호기</a> / <a href=\"https://evaglobal.jp/goods/asuka001-2/index.html\">벚꽃과 개2호기γ</a>.</p>",
+   "<h4>Resumen</h4><p>La cuarta entrega de EVA GLOBAL fue una colaboración entre Oriental Brand Nishiki, que busca fusionar el estilo japonés con Evangelion, y EVA GLOBAL, que vende productos Evangelion en todo el mundo: chaquetas sukajan reversibles bordadas que volvieron como reedición prevista para abril de 2025 (sin día anunciado), publicadas por EVA GLOBAL en rayón 100 % con bordado completo en ambas caras. La fecha de lanzamiento original no constaba y está sin confirmar.</p><h4>Detalles</h4><p>«Dragón y Unidad-01 × Sakura nocturno y Rei Ayanami» tenía un precio de referencia de 52.800 yenes con impuestos, reversible negro × gris plateado por fuera y azul marino × dorado champán por dentro, con más del triple de bordado que una sukajan estándar. El frente muestra la Unidad-01 con la Lanza de Longinus, sakura y un dragón; la espalda, a Rei bajo la luna sobre el lago Ashi ante el monte Fuji, con marcas NERV de estilo japonés en el pecho. «Sakura y Unidad-02γ × Asuka Shikinami Langley» costaba 47.300 yenes con impuestos, negro × rojo vino fuera y negro × gris plateado dentro, con el doble de bordado; el frente muestra la Unidad-02 con una lanza entre sakura cayendo, la espalda a Asuka mirando atrás sobre una marca NERV de caparazón de tortuga, con marca de Unidad-02 con parche y motivos de la gorra de Asuka en el pecho.</p><h4>Relacionado</h4><p>Tabla de tallas (M/L/XL/XXL, valores como en la tabla, unidad no indicada): pecho 88–96/96–104/104–112/112–120, altura 165–175/175–185/175–185/175–185, largo 63/65/67/70, ancho 53/56/59/63, manga yukitake 84,5/86,5/88,5/91, bajo 42/45/48/52. EVA GLOBAL nació en 2019 desde la tienda oficial EVANGELION STORE, vendiendo figuras reeditadas y artículos originales en todo el mundo, con compras en Japón vía EVANGELION STORE en línea y tiendas físicas. Páginas oficiales: <a href=\"https://evaglobal.jp/goods/rei001-2/index.html\">Dragón y Unidad-01</a> / <a href=\"https://evaglobal.jp/goods/asuka001-2/index.html\">Sakura y Unidad-02γ</a>.</p>",
+   "<h4>Aperçu</h4><p>La quatrième sortie EVA GLOBAL était une collaboration entre Oriental Brand Nishiki, qui cherche à fusionner style japonais et Evangelion, et EVA GLOBAL, qui vend des produits Evangelion dans le monde entier : des sukajan réversibles brodées revenues en réédition prévue pour avril 2025 (jour non annoncé), publiées par EVA GLOBAL en rayonne 100 % avec broderie intégrale des deux côtés. La date de première sortie n'était pas indiquée et est non confirmée.</p><h4>Détails</h4><p>« Dragon et Unité-01 × Sakura de nuit et Rei Ayanami » avait un prix de référence de 52 800 yens taxes comprises, réversible noir × gris argenté dehors et bleu marine × doré champagne dedans, avec plus de trois fois la broderie d'une sukajan standard. Le devant montre l'Unité-01 tenant la Lance de Longinus avec sakura et dragon ; le dos, Rei au clair de lune sur le lac Ashi devant le mont Fuji, avec marques NERV de style japonais sur la poitrine. « Sakura et Unité-02γ × Asuka Shikinami Langley » coûtait 47 300 yens taxes comprises, noir × rouge vin dehors et noir × gris argenté dedans, avec deux fois la broderie ; le devant montre l'Unité-02 tenant une lance parmi les sakura, le dos Asuka se retournant sur une marque NERV en écaille de tortue, avec marque Unité-02 à cache-œil et motifs de casquette d'Asuka sur la poitrine.</p><h4>Liens</h4><p>Tableau des tailles (M/L/XL/XXL, valeurs telles quelles, unité non indiquée) : poitrine 88–96/96–104/104–112/112–120, taille 165–175/175–185/175–185/175–185, longueur 63/65/67/70, largeur 53/56/59/63, manche yukitake 84,5/86,5/88,5/91, bas 42/45/48/52. EVA GLOBAL est né en 2019 de la boutique officielle EVANGELION STORE, vendant figurines rééditées et articles originaux dans le monde entier, avec achats au Japon via EVANGELION STORE en ligne et en magasin. Pages officielles : <a href=\"https://evaglobal.jp/goods/rei001-2/index.html\">Dragon et Unité-01</a> / <a href=\"https://evaglobal.jp/goods/asuka001-2/index.html\">Sakura et Unité-02γ</a>.</p>"
   ],
   "d": [
-   "EVA GLOBAL 第 4 彈與和風品牌錦合作的雙面刺繡橫須賀夾克再度發售，預定 2025 年 4 月推出。",
-   "EVA GLOBAL 第 4 彈同和風品牌錦合作嘅雙面刺繡橫須賀夾克再度發售，預定 2025 年 4 月推出。",
-   "EVA GLOBAL 第 4 弹与和风品牌锦合作的双面刺绣横须贺夹克再度发售，预定 2025 年 4 月推出。",
-   "EVA GLOBAL's fourth release, reversible embroidered sukajan jackets with Japanese-style brand Nishiki, returned for planned April 2025 release.",
-   "「EVA GLOBAL」第4弾として、和テイストのオリエンタルブランド錦とコラボしたリバーシブル刺繍スカジャンが再登場し、2025年4月発売予定となった。",
-   "EVA GLOBAL 제4탄으로 일본풍 브랜드 니시키와 콜라보한 리버서블 자수 스카잔이 재등장해 2025년 4월 발매 예정이 됐다.",
-   "La cuarta entrega de EVA GLOBAL, chaquetas sukajan reversibles bordadas con la marca de estilo japonés Nishiki, volvió con lanzamiento previsto en abril de 2025.",
-   "La quatrième sortie EVA GLOBAL, des sukajan réversibles brodées avec la marque de style japonais Nishiki, est revenue pour une sortie prévue en avril 2025."
+   "EVA GLOBAL 第 4 彈與和風品牌錦合作的雙面刺繡橫須賀夾克兩款再販，預定 2025 年 4 月發售，售價 52,800 與 47,300 日圓（含稅）。",
+   "EVA GLOBAL 第 4 彈與和風品牌錦合作的雙面刺繡橫須賀夾克兩款再販，預定 2025 年 4 月發售，售價 52,800 與 47,300 日圓（含稅）。",
+   "EVA GLOBAL 第 4 弹与和风品牌锦合作的双面刺绣横须贺夹克两款再贩，预定 2025 年 4 月发售，售价 52,800 与 47,300 日元（含税）。",
+   "EVA GLOBAL's fourth release, two reversible embroidered sukajan jackets with Japanese-style brand Nishiki, was reissued for planned April 2025 release at ¥52,800 and ¥47,300 tax included.",
+   "「EVA GLOBAL」第4弾、和テイストのオリエンタルブランド錦とコラボしたリバーシブル刺繍スカジャン2種が再販され、2025年4月発売予定、価格は52,800円と47,300円（税込）だった。",
+   "EVA GLOBAL 제4탄으로 일본풍 브랜드 니시키와 콜라보한 리버서블 자수 스카잔 2종이 재판돼 2025년 4월 발매 예정, 가격은 52,800엔과 47,300엔(세금 포함)이었다.",
+   "La cuarta entrega de EVA GLOBAL, dos chaquetas sukajan reversibles bordadas con la marca de estilo japonés Nishiki, se reeditó con lanzamiento previsto en abril de 2025 a 52.800 y 47.300 yenes con impuestos.",
+   "La quatrième sortie EVA GLOBAL, deux sukajan réversibles brodées avec la marque de style japonais Nishiki, a été rééditée pour avril 2025 à 52 800 et 47 300 yens taxes comprises."
   ],
   "p1": [
-   "日期／期間：2024-08-23",
-   "日期／期間：2024-08-23",
-   "日期／期间：2024-08-23",
-   "Date / Period: 2024-08-23",
-   "日付・期間：2024-08-23",
-   "날짜·기간：2024-08-23",
-   "Fecha / periodo: 2024-08-23",
-   "Date / période: 2024-08-23"
+   "發售：2025 年 4 月預定",
+   "發售：2025 年 4 月預定",
+   "发售：2025 年 4 月预定",
+   "Planned release: April 2025",
+   "発売：2025年4月予定",
+   "발매: 2025년 4월 예정",
+   "Lanzamiento previsto: abril de 2025",
+   "Sortie prévue : avril 2025"
+  ],
+  "p2": [
+   "兩款；52,800／47,300 日圓（含稅）",
+   "兩款；52,800／47,300 日圓（含稅）",
+   "两款；52,800／47,300 日元（含税）",
+   "Two designs; ¥52,800 / ¥47,300 tax included",
+   "2種、52,800円／47,300円（税込）",
+   "2종, 52,800엔/47,300엔(세금 포함)",
+   "Dos diseños; 52.800 / 47.300 yenes con impuestos",
+   "Deux modèles ; 52 800 / 47 300 yens taxes comprises"
+  ],
+  "gal1": [
+   "橫須賀夾克尺碼表 M 至 XXL：胸圍、身高、衣長、身寬、裄丈與衫腳寬",
+   "橫須賀夾克尺碼表 M 至 XXL：胸圍、身高、衣長、身寬、裄丈與衫腳寬",
+   "横须贺夹克尺码表 M 至 XXL：胸围、身高、衣长、身宽、裄丈与衫脚宽",
+   "Sukajan size table M–XXL: chest, height, length, body width, yukitake sleeve and hem width",
+   "スカジャンサイズ表M〜XXL：胸囲・身長・着丈・身巾・裄丈・裾巾",
+   "스카잔 사이즈표 M~XXL: 가슴둘레·신장·기장·품·유키타케 소매·밑단 너비",
+   "Tabla de tallas de la sukajan M–XXL: pecho, altura, largo, ancho, manga yukitake y bajo",
+   "Tableau des tailles de la sukajan M–XXL : poitrine, taille, longueur, largeur, manche yukitake et bas"
+  ],
+  "gal2": [
+   "「龍與初號機 × 夜櫻與綾波麗」款雙面刺繡橫須賀夾克（再販）",
+   "「龍與初號機 × 夜櫻與綾波麗」款雙面刺繡橫須賀夾克（再販）",
+   "“龙与初号机 × 夜樱与绫波丽”款双面刺绣横须贺夹克（再贩）",
+   "'Dragon and Unit-01 × Night Sakura and Rei Ayanami' reversible embroidered sukajan (reissue)",
+   "「龍と初号機×夜桜と綾波レイ」リバーシブル刺繍スカジャン（再販）",
+   "'용과 초호기 × 밤벚꽃과 아야나미 레이' 리버서블 자수 스카잔(재판)",
+   "Sukajan reversible bordada «Dragón y Unidad-01 × Sakura nocturno y Rei Ayanami» (reedición)",
+   "Sukajan réversible brodée « Dragon et Unité-01 × Sakura de nuit et Rei Ayanami » (réédition)"
+  ],
+  "gal3": [
+   "「櫻與改二號機γ × 式波・明日香・蘭格雷」款雙面刺繡橫須賀夾克（再販）",
+   "「櫻與改二號機γ × 式波・明日香・蘭格雷」款雙面刺繡橫須賀夾克（再販）",
+   "“樱与改二号机γ × 式波・明日香・兰格雷”款双面刺绣横须贺夹克（再贩）",
+   "'Sakura and Unit-02γ × Asuka Shikinami Langley' reversible embroidered sukajan (reissue)",
+   "「桜と改2号機γ×式波・アスカ・ラングレー」リバーシブル刺繍スカジャン（再販）",
+   "'벚꽃과 개2호기γ × 시키나미 아스카 랑그레이' 리버서블 자수 스카잔(재판)",
+   "Sukajan reversible bordada «Sakura y Unidad-02γ × Asuka Shikinami Langley» (reedición)",
+   "Sukajan réversible brodée « Sakura et Unité-02γ × Asuka Shikinami Langley » (réédition)"
   ]
- }
+ },
+ "related": [
+  "collab:f144"
+ ],
+ "images": [
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-949d001bfcbd1657308a7d7d59856b11.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a37e7bf20311b5c106bc0c62a42a6c32.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-35d99f53ec75cbf00da4d09d37cfa347.webp",
+   "altKey": "gal3"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 4,
+  "detailsChecked": true,
+  "imagesOmitted": "EVA GLOBAL brand logo image (evaglobal.jpg, the [Image 5] slot whose footnote URL browser extraction dropped; verified visually 2026-12-20 from raw page img list) is generic brand branding, not depicting the jackets; not counted. | EVANGELION STORE 20th anniversary logo image (29d3bc99193cb0b837fb8cc53f050ae5-2.jpg) in the EVA GLOBAL brand section is generic store branding, not depicting the jackets; not counted. | EVA GLOBAL official product pages each show 24 sample images; gallery not ingested this chunk, supplementary first-party images available at the linked product pages."
+ },
+ "updatedAt": "2026-12-20"
 }
