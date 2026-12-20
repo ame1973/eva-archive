@@ -933,6 +933,7 @@ img{height:auto}
 .coverimg::before,
 .gallery .galimg::before,
 .stillimg::before,
+.quadgrid figure::before,
 .imgstrip figure::before{content:"";position:absolute;inset:-24px;
   background-size:cover;background-position:center;
   filter:blur(22px) brightness(.55) saturate(1.1);pointer-events:none}
@@ -941,6 +942,7 @@ img{height:auto}
 .coverimg.bgon::before,
 .gallery .galimg.bgon::before,
 .stillimg.bgon::before,
+.quadgrid figure.bgon::before,
 .imgstrip figure.bgon::before,
 figure.detailcover::before{background-image:var(--img)}
 .newscard figure.cardimg:not(.detailcover) a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
@@ -1362,10 +1364,9 @@ details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-r
 .detailcard .cx,.detailcard .scene{--cardimgcap:640px}
 .coverimg{position:relative;display:flex;justify-content:center;align-items:center;
   overflow:hidden;background:#111;border-bottom:3px solid var(--acc);
-  max-height:var(--cardimgcap,340px);flex:0 0 auto}
-.coverimg img{width:100%;max-width:100%;height:auto;min-height:0;
-  max-height:min(var(--cardimgcap,340px),100%);aspect-ratio:auto;
-  object-fit:contain;border:0;position:relative;z-index:1}
+  flex:0 0 auto}
+.coverimg img{width:100%;max-width:100%;height:100%;min-height:0;
+  aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .coverimg a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;
   align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
 .person>.coverimg{align-self:start;width:100%}
@@ -1376,7 +1377,7 @@ details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-r
 .gallery .galimg{position:relative;display:flex;justify-content:center;align-items:center;
   overflow:hidden;background:#111;aspect-ratio:4/3;
   border:1px solid var(--line);border-bottom:3px solid var(--acc)}
-.gallery .galimg img{width:auto;max-width:100%;height:auto;max-height:100%;
+.gallery .galimg img{width:100%;max-width:100%;height:100%;
   aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .imgstrip figure{position:relative;display:flex;justify-content:center;align-items:center;
   overflow:hidden;background:#111}
@@ -1398,17 +1399,33 @@ details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-r
   overflow:hidden;background:#111;border:1px solid var(--line);
   border-bottom:3px solid var(--acc)}
 .stillimg img{width:100%;max-width:100%;height:auto;
-  max-height:min(560px,75vh);aspect-ratio:auto;object-fit:contain;
+  aspect-ratio:auto;object-fit:contain;
   border:0;position:relative;z-index:1}
 details.chapter figure .stillimg,details.ep figure .stillimg{margin:0}
-#view-episodes .gallery{align-items:start}
-#view-episodes .gallery .galimg{aspect-ratio:auto}
-#view-episodes .gallery .galimg img{width:100%;height:auto;max-height:340px}
-#view-people .imgstrip,#view-scenes .imgstrip,
-.detailcard .imgstrip{align-items:start}
+#view-people .imgstrip,#view-scenes .imgstrip,#view-story .imgstrip,
+#view-episodes .imgstrip,.detailcard .imgstrip{align-items:start}
 #view-people .imgstrip figure img,#view-scenes .imgstrip figure img,
+#view-story .imgstrip figure img,#view-episodes .imgstrip figure img,
 .detailcard .imgstrip figure img{width:100%;height:auto;aspect-ratio:auto;
-  max-height:320px}
+  max-height:none}
+/* Odd last strip image spans the row instead of leaving an
+   empty slot beside it. */
+#view-people .imgstrip figure:last-child:nth-child(odd),
+#view-story .imgstrip figure:last-child:nth-child(odd),
+#view-episodes .imgstrip figure:last-child:nth-child(odd),
+.detailcard .imgstrip figure:last-child:nth-child(odd){grid-column:1/-1}
+
+/* Four-still quad grid (Huan, 2026-12-20): episode entries
+   show representative frame + three stills as equal 2x2
+   cells; every still scales to fill its cell width (small
+   images scale up), contained over the blurred backdrop. */
+.quadgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 4px}
+.quadgrid figure{position:relative;display:flex;justify-content:center;
+  align-items:center;overflow:hidden;background:#111;aspect-ratio:4/3;
+  border:1px solid var(--line)}
+.quadgrid figure img{width:100%;height:100%;object-fit:contain;
+  border:0;position:relative;z-index:1}
+.quadcap{margin:2px 0 10px}
 
 /* ===== Text logo (EVA ARCHIVE) + navigation path cleanup ===== */
 nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}
