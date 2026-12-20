@@ -4,7 +4,7 @@
  * dictionary strings. Server-only: news cards/dictionary are derived
  * from data/news records here at build time.
  */
-import news, { newsCardHtml, newsPageHtml } from './news';
+import { newsPageHtml } from './news';
 import { collabPageHtml } from './collab';
 import { injectImpactDates, stripImpactSources } from './impact';
 import { uncroppedCardImages } from './card-images';
@@ -62,14 +62,6 @@ export interface PageContent {
  *  (build-time, so crawlers and no-JS readers get them too). */
 function linkifyTitles(view: string, html: string): string {
   switch (view) {
-    case 'home':
-      return html.replace(
-        /<h3>(<span data-i18n="nw\.r\.([a-z0-9-]+)\.t">)/g,
-        (_m, span, id) => `<h3><a class="cardtitlelink" href="/news/${slugFor('news', id)}/">${span}`,
-      ).replace(
-        /(<span data-i18n="nw\.r\.[a-z0-9-]+\.t">[^<]*<\/span>)<\/h3>/g,
-        '$1</a></h3>',
-      );
     case 'codex':
       return html.replace(
         /<div class="articlebody">[\s\S]*?<\/article>/g,
@@ -149,18 +141,7 @@ function promotePageHeading(view: string, html: string): string {
 }
 
 const PAGES: Record<string, (variant?: number) => PageContent> = {
-  home: () => ({
-    html: linkifyTitles(
-      'home',
-      home.replace(
-        /<!-- HOME_NEWS_START -->[\s\S]*?<!-- HOME_NEWS_END -->/,
-        () =>
-          '<!-- HOME_NEWS_START -->\n' +
-          news.slice(0, 4).map((r) => newsCardHtml(r)).join('\n') +
-          '\n<!-- HOME_NEWS_END -->',
-      ),
-    ),
-  }),
+  home: () => ({ html: home }),
   about: () => ({ html: about }),
   news: (page) => ({ html: newsPageHtml(newsSkeleton, page ?? 1) }),
   bookmarks: () => ({ html: bookmarks }),

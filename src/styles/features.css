@@ -112,16 +112,6 @@ h1{font-size:calc((clamp(30px,6.5vw,52px))*var(--fscale,1))}
 .big{font-size:calc((clamp(18px,3.4vw,24px))*var(--fscale,1))}
 figcaption{font-size:calc((13.5px)*var(--fscale,1))}
 .seg button{font-size:calc((15px)*var(--fscale,1))}
-.hero .sysline{font-size:calc((12.5px)*var(--fscale,1))}
-.hero .vert{font-size:calc((15px)*var(--fscale,1))}
-@media(max-width:640px){
-.hero .vert{font-size:calc((13px)*var(--fscale,1))}
-.hero .sysline{font-size:calc((10.5px)*var(--fscale,1))}
-}
-.stat b{font-size:calc((27px)*var(--fscale,1))}
-.stat span{font-size:calc((13.5px)*var(--fscale,1))}
-.entry p{font-size:calc((15px)*var(--fscale,1))}
-.entry .go{font-size:calc((24px)*var(--fscale,1))}
 details.chapter summary .sub{font-size:calc((13px)*var(--fscale,1))}
 details.chapter summary .t,details.ep summary .t{font-size:calc((18px)*var(--fscale,1))}
 details.ep summary .t{font-size:calc((17px)*var(--fscale,1))}
@@ -139,7 +129,6 @@ details.ep .no small{font-size:calc((11px)*var(--fscale,1))}
 td:first-child{font-size:calc((18px)*var(--fscale,1))}
 }
 footer{font-size:calc((13.5px)*var(--fscale,1))}
-.sitepanel h2{font-size:calc((clamp(19px,3vw,23px))*var(--fscale,1))}
 .nervlabel{font-size:calc((19px)*var(--fscale,1))}
 .searchbox input{font-size:calc((16px)*var(--fscale,1))}
 .spoilbtn{font-size:calc((14px)*var(--fscale,1))}
@@ -268,7 +257,6 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 }
 .crumb{font-size:calc((13px)*var(--fscale,1))}
 .pagehead .subrow :is(button,a){font-size:calc((14.5px)*var(--fscale,1))}
-.dirhead{font-size:calc((14px)*var(--fscale,1))}
 .footnav :is(button,a),.footnav a.footrss{font-size:calc((14px)*var(--fscale,1))}
 .gedge .elabel text{font-size:calc((12.5px)*var(--fscale,1))}
 .regiontag{font-size:calc((12px)*var(--fscale,1))}
@@ -278,9 +266,6 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .newspageinfo{font-size:calc((13.5px)*var(--fscale,1))}
 @media(max-width:560px){
 .newspager button{font-size:calc((14px)*var(--fscale,1))}
-}
-@media (max-width:640px){
-.hero .vert{font-size:calc((13px)*var(--fscale,1))}
 }
 @media(max-width:700px){
 .crumb{font-size:calc((12px)*var(--fscale,1))}

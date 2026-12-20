@@ -101,7 +101,10 @@ async function optimizeImages(root, logger) {
     return { count: 0, before: 0, after: 0 };
   }
   await mkdir(IMAGE_CACHE, { recursive: true });
-  const targets = names.filter((name) => name.endsWith('.webp'));
+  // The full-width cover is already encoded at each advertised srcset width.
+  const targets = names.filter(
+    (name) => name.endsWith('.webp') && !name.startsWith('eva-01-tokyo-3-'),
+  );
   let count = 0;
   let before = 0;
   let after = 0;

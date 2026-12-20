@@ -31,6 +31,7 @@ import '../styles/base.css';
 import '../styles/components.css';
 import '../styles/content.css';
 import '../styles/features.css';
+import homeStyles from '../styles/home.css?url';
 
 interface Props {
   lang: Lang;
@@ -97,6 +98,7 @@ const jsonLdText = (data: object) =>
     <title>{metadata.title}</title>
     <meta name="description" content={metadata.description} />
     {view === 'home' && <meta name="keywords" content={KEYWORDS} />}
+    {view === 'home' && <link rel="stylesheet" href={homeStyles} />}
     <meta name="robots" content={robots} />
     {
       !slim && (

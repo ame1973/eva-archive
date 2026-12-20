@@ -167,6 +167,25 @@ export default news;
 export const LATEST_NEWS_DATE: string | null = news[0]?.publishedAt ?? null;export const NEWS_PER_PAGE = 30;
 export const NEWS_PAGES = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
 
+/** Home links straight to the article. Keep the record ID and heading
+ *  so the standard bookmark and share controls can attach. */
+export function newsHeadlineHtml(record: NewsRecord): string {
+  const { id, category, image } = record;
+  const href = `/news/${slugFor('news', id)}/`;
+  const src = image?.startsWith('assets/') ? '/' + image : image;
+  const cover = src ? `src="${esc(thumbUrl(src))}"` : 'src="/assets/images/og-en.png" data-og-fallback="1"';
+  return `<article class="newscard" data-news-id="${esc(id)}">
+    <a class="home-thumbnail" href="${href}" tabindex="-1" aria-hidden="true">
+      <img ${cover} loading="lazy" decoding="async" alt="">
+    </a>
+    <div class="home-news-meta">
+      <span data-i18n="${CATKEY[category] ?? 'nw.cOfficial'}"></span>
+      <span data-i18n="nw.r.${id}.date"></span>
+    </div>
+    <h3><a class="cardtitlelink" href="${href}" data-i18n="nw.r.${id}.t"></a></h3>
+  </article>`;
+}
+
 function esc(x: unknown): string {
   return String(x ?? '')
     .replace(/&/g, '&amp;')
