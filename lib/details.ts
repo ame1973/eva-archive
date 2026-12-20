@@ -49,6 +49,7 @@ import scenesDetail from '../data/i18n/scenes-detail.json';
 import impactDict from '../data/i18n/impact.json';
 import { slugFor } from './slugs';
 import { publishedAtOf, type EventPeriod } from './dates';
+import { EDGES } from './relationships';
 import { uncroppedCardImages } from './card-images';
 import { thumbUrl } from './cdn-image';
 
@@ -312,6 +313,17 @@ function sceneItems(): DetailItem[] {
   );
 }
 
+function characterLinks(id: string): string {
+  const links = EDGES.flatMap(([a, b, label]) => {
+    if (a !== id && b !== id) return [];
+    const other = a === id ? b : a;
+    return [`<a href="/people/${slugFor('people', other)}/">` +
+      `<span data-i18n="gr.${other}.label"></span>` +
+      `<span data-i18n="${label}"></span></a>`];
+  });
+  return `<div class="relationships spoil">${links.join('')}</div>`;
+}
+
 function peopleItems(): DetailItem[] {
   return extractCards(
     peopleHtml,
@@ -329,8 +341,10 @@ function peopleItems(): DetailItem[] {
         titles: dictText(`pp.${id}.name`),
         descs: dictText(`pp.${id}.role`).map(stripTags),
         image: firstImage(card),
-        // Panels are tab-hidden on the list page; a detail page must show its own.
-        html: card.replace(/\s+hidden(?=[\s>])/, ''),
+        html: card.replace(
+          /data-i18n="pp\.dtRel">[^<]*<\/span><\/dt><dd>/,
+          (heading) => heading + characterLinks(id),
+        ),
       },
     ];
   });
@@ -986,12 +1000,15 @@ export function detailPageHtml(
     ),
   );
   const img = escAttr(item.image ?? FALLBACK_IMAGE);
+  const backLabel = item.section === 'people' || item.section === 'codex'
+    ? `<span data-i18n="h.${item.section}"></span>`
+    : siteName(lang);
   return localizeHtml(
     `<section class="view detailview" id="view-${item.section}" ` +
       `data-detail-titles="${titles}" data-detail-descs="${descs}" data-detail-image="${img}">` +
       `<div class="wrap">` +
-      `<p class="detailback"><a class="offbtn" href="/${item.section}/">← ${siteName(lang)}</a></p>` +
-      `<div class="detailgrid"><div class="detailcard">${uncroppedCardImages(promoteDetailTitle(item))}${relatedLinksHtml(item, lang)}</div>` +
+      `<p class="detailback"><a class="offbtn" href="/${item.section}/">← ${backLabel}</a></p>` +
+      `<div class="detailgrid"><div class="detailcard">${uncroppedCardImages(promoteDetailTitle(item), item.section)}${relatedLinksHtml(item, lang)}</div>` +
       /* Slim (Astro) pages carry an empty placeholder the runtime
          fills from the /data/side pools; rendering the full picks
          only to strip them again cost a latest-news scan and a

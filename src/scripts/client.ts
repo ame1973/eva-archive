@@ -649,6 +649,8 @@ initPageRuntime(view, { newsPage });
 
   if (jump) {
     eva.handleJump?.(jump);
+  } else if (hashSub && document.getElementById(hashSub)?.matches('.cast-grid > .subpanel, #eplist > details.ep')) {
+    eva.activateSub?.(hashSub);
   } else if (
     hashSub &&
     document.querySelector('.seg button[data-target="' + hashSub + '"]')

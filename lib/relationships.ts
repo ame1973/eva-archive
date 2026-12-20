@@ -1,0 +1,23 @@
+/* [a, b, label key, position t along the line (default .5), offset side] */
+export const EDGES: [string, string, string, number, number][] = [
+  ['shinji', 'gendo', 'gr.e1', 0.5, 1], ['shinji', 'yui', 'gr.e2', 0.45, -1], ['shinji', 'rei', 'gr.e3', 0.35, 1],
+  ['shinji', 'asuka', 'gr.e4', 0.55, -1], ['shinji', 'kaworu', 'gr.e5', 0.62, 1], ['shinji', 'misato', 'gr.e6', 0.5, -1],
+  ['shinji', 'mari', 'gr.e7', 0.42, 1], ['gendo', 'yui', 'gr.e8', 0.5, -1], ['gendo', 'rei', 'gr.e9', 0.5, 1],
+  ['gendo', 'ritsuko', 'gr.e10', 0.42, -1], ['yui', 'rei', 'gr.e11', 0.5, -1], ['yui', 'mari', 'gr.e12', 0.34, 1],
+  ['asuka', 'kaji', 'gr.e13', 0.5, 1], ['misato', 'kaji', 'gr.e14', 0.5, -1], ['misato', 'ritsuko', 'gr.e15', 0.5, -1],
+  ['misato', 'asuka', 'gr.e16', 0.4, 1], ['mari', 'asuka', 'gr.e17', 0.5, 1], ['rei', 'asuka', 'gr.e18', 0.5, 1],
+  ['fuyutsuki', 'gendo', 'gr.e19', 0.5, -1], ['fuyutsuki', 'yui', 'gr.e20', 0.5, -1],
+  ['fuyutsuki', 'shinji', 'gr.e21', 0.6, 1], ['keel', 'gendo', 'gr.e22', 0.5, 1],
+  ['keel', 'kaworu', 'gr.e23', 0.42, 1], ['toji', 'shinji', 'gr.e24', 0.6, -1],
+  ['toji', 'kensuke', 'gr.e25', 0.5, 1], ['toji', 'sakura', 'gr.e26', 0.5, -1],
+  ['kensuke', 'shinji', 'gr.e27', 0.38, 1], ['kensuke', 'asuka', 'gr.e28', 0.5, -1],
+  ['sakura', 'shinji', 'gr.e29', 0.35, -1], ['sakura', 'midori', 'gr.e30', 0.5, 1],
+  ['midori', 'shinji', 'gr.e31', 0.35, 1], ['midori', 'misato', 'gr.e32', 0.3, 1],
+  ['sumire', 'misato', 'gr.e33', 0.3, -1], ['sumire', 'takao', 'gr.e34', 0.5, 1],
+  ['tama', 'midori', 'gr.e35', 0.5, -1], ['tama', 'takao', 'gr.e36', 0.5, 1],
+  ['takao', 'misato', 'gr.e37', 0.3, 1], ['aoba', 'misato', 'gr.e38', 0.5, -1],
+  ['aoba', 'ritsuko', 'gr.e39', 0.5, -1], ['penpen', 'misato', 'gr.e40', 0.5, -1],
+  ['penpen', 'shinji', 'gr.e41', 0.4, 1], ['penpen', 'asuka', 'gr.e42', 0.5, 1],
+  ['rei', 'kaworu', 'gr.e43', 0.5, -1], ['kaji', 'shinji', 'gr.e44', 0.42, -1],
+  ['sakura', 'misato', 'gr.e45', 0.35, -1], ['sumire', 'ritsuko', 'gr.e46', 0.5, 1],
+];

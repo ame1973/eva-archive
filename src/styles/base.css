@@ -229,16 +229,13 @@ details.ep .no{flex:0 0 auto;background:var(--acc);color:#000;font-family:var(--
   font-weight:700;min-width:54px;text-align:center;padding:6px 4px;font-size:14px;line-height:1.3}
 details.ep .no small{display:block;font-weight:700;font-size:11px;letter-spacing:.1em}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.chips button{background:#000;color:var(--acc2);border:1px solid #3d5a22;clip-path:var(--cut-sm);
+.chips :is(button,a){background:#000;color:var(--acc2);border:1px solid #3d5a22;clip-path:var(--cut-sm);
   padding:7px 13px;font-size:13.5px;min-height:38px;font-weight:700}
-.chips button:hover{border-color:var(--acc2);color:#c6f59a}
+.chips a{display:inline-flex;align-items:center;text-decoration:none;overflow-wrap:anywhere}
+.chips :is(button,a):is(:hover,:focus-visible){border-color:var(--acc2);color:#c6f59a}
 
 /* ---------- Characters ---------- */
 .person{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden}
-.person img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 25%}
-@media(min-width:861px){.person{display:grid;grid-template-columns:1fr 1.15fr}
-  .person img{height:100%;aspect-ratio:auto;min-height:420px}
-  .person.noimg{display:block}}
 .person .in{padding:18px}
 .person :is(h3,h1.detailh1){font-family:var(--serif);font-weight:900;font-size:26px;letter-spacing:.06em;margin:0}
 .person .role{color:var(--acc);font-family:var(--mono);font-size:13.5px;letter-spacing:.12em;margin:4px 0 6px}
@@ -369,7 +366,6 @@ body.hide-spoil .spoilhint{display:block}
 .cx{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden;
   transition:border-color .15s}
 .cx:hover{border-color:var(--acc-dim)}
-.cx img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 30%;border-bottom:3px solid var(--acc)}
 .cx .in{padding:16px 18px 18px}
 .cx :is(h3,h1.detailh1){font-family:var(--serif);font-weight:900;font-size:21px;letter-spacing:.04em;margin:0}
 .cx .meta{color:var(--acc2);font-family:var(--mono);font-size:13.5px;font-weight:700;letter-spacing:.08em;margin:4px 0 8px}
@@ -572,7 +568,7 @@ details.chapter summary .t{font-size:calc(18px*var(--fscale))}
 details.ep summary .t{font-size:calc(17px*var(--fscale))}
 .seg button{font-size:calc(15px*var(--fscale))}
 .seg.tight button{font-size:calc(14px*var(--fscale))}
-.chips button,.copybtn{font-size:calc(13.5px*var(--fscale))}
+.chips :is(button,a),.copybtn{font-size:calc(13.5px*var(--fscale))}
 .gotobtn{font-size:calc(15px*var(--fscale))}
 .offbtn{font-size:calc(14.5px*var(--fscale))}
 .quiznext{font-size:calc(16px*var(--fscale))}
@@ -933,7 +929,6 @@ img{height:auto}
 .coverimg::before,
 .gallery .galimg::before,
 .stillimg::before,
-.quadgrid figure::before,
 .imgstrip figure::before{content:"";position:absolute;inset:-24px;
   background-size:cover;background-position:center;
   filter:blur(22px) brightness(.55) saturate(1.1);pointer-events:none}
@@ -942,7 +937,6 @@ img{height:auto}
 .coverimg.bgon::before,
 .gallery .galimg.bgon::before,
 .stillimg.bgon::before,
-.quadgrid figure.bgon::before,
 .imgstrip figure.bgon::before,
 figure.detailcover::before{background-image:var(--img)}
 .newscard figure.cardimg:not(.detailcover) a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
@@ -1122,10 +1116,6 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 @media(min-width:761px){.bmlist{grid-template-columns:1fr 1fr}}
 .pillegend{grid-template-columns:1fr}
 @media(min-width:761px){.pillegend{grid-template-columns:1fr 1fr}}
-.person{display:block}
-@media(min-width:761px){.person{display:grid;grid-template-columns:1fr 1.15fr}
-  .person img{height:100%;aspect-ratio:auto;min-height:420px}
-  .person.noimg{display:block}}
 .randompanel .rbody{grid-template-columns:1fr}
 @media(min-width:761px){.randompanel .rbody{grid-template-columns:1fr 1.1fr}}
 
@@ -1304,64 +1294,23 @@ input:focus,select:focus,textarea:focus{border-color:var(--acc2)!important;outli
 /* Mobile sub nav wraps instead of scrolling sideways */
 @media(max-width:700px){.pagehead .subrow{flex-wrap:wrap;overflow-x:visible}}
 
-/* ===== Character / codex card layout: fixed-ratio capped images, text scrolls independently =====
-   Text length no longer changes image size; cards in a row match height. */
-.person{align-items:start}
-.person>img{width:100%;height:auto!important;min-height:0!important;aspect-ratio:4/3;
-  max-height:400px;object-fit:cover;object-position:center 25%;
-  border-bottom:3px solid var(--acc)}
-.person .in{min-width:0}
-.person .in::-webkit-scrollbar,.cx .in::-webkit-scrollbar,.staff .in::-webkit-scrollbar{width:8px}
-.person .in::-webkit-scrollbar-thumb,.cx .in::-webkit-scrollbar-thumb,.staff .in::-webkit-scrollbar-thumb{
-  background:#4a2c0d;border:2px solid #0a0a0a}
-@media(min-width:981px){
-  .person{grid-template-columns:minmax(260px,370px) minmax(0,1fr)}
-  .person>img{position:sticky;top:158px;border-bottom:0;border-right:3px solid var(--acc)}
-  .person .in{max-height:min(80vh,840px);overflow-y:auto}
-}
-@media(min-width:641px) and (max-width:980px){
-  .person{grid-template-columns:minmax(220px,300px) minmax(0,1fr)}
-  .person>img{position:sticky;top:16px;max-height:330px;border-bottom:0;border-right:3px solid var(--acc)}
-  .person .in{max-height:min(82vh,760px);overflow-y:auto}
-}
+/* Staff cards retain their independent reading pane. */
+.staffgrid{align-items:stretch}
+.staff{display:flex;flex-direction:column;height:100%}
+.staff>img{flex:0 0 auto;width:100%;height:auto;aspect-ratio:16/9;max-height:235px;object-fit:cover;object-position:center 28%}
+.staff .in{flex:1 1 auto;min-height:0;max-height:335px;overflow-y:auto}
+.staff .in::-webkit-scrollbar{width:8px}
+.staff .in::-webkit-scrollbar-thumb{background:#4a2c0d;border:2px solid #0a0a0a}
 @media(max-width:640px){
-  .person{display:block}
-  .person>img{aspect-ratio:16/9;max-height:290px}
-  .person .in{max-height:none;overflow:visible}
+  .staff>img{max-height:205px}
+  .staff .in{max-height:295px}
 }
-.person .imgstrip img{width:100%;height:auto;min-height:0;aspect-ratio:16/10;max-height:220px;object-fit:cover}
-.codex,.staffgrid{align-items:stretch}
-.cx,.staff{display:flex;flex-direction:column;height:100%}
-.cx>img,.staff>img{flex:0 0 auto;width:100%;height:auto;aspect-ratio:16/9;max-height:235px;
-  object-fit:cover;object-position:center 28%}
-.cx .in,.staff .in{flex:1 1 auto;min-height:0;max-height:335px;overflow-y:auto}
-.cx:not(:has(>img))::before{content:"";display:block;height:9px;background:var(--stripe)}
-.cx:not(:has(>img)) .in{max-height:520px}
-@media(max-width:640px){
-  .cx>img,.staff>img{max-height:205px}
-  .cx .in,.staff .in{max-height:295px}
-}
-details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-ratio:16/9;
-  max-height:400px;object-fit:cover;object-position:center 28%}
 .gallery figure img{width:100%;height:auto;max-height:260px;object-fit:cover}
 
-/* ===== Uncropped card covers + gallery/strip thumbs (2026-12-18) =====
-   People/codex/scene/staff covers follow the news-card rule:
-   natural ratio, image area equalised per row to the tallest
-   image (row-sync in lib/page-runtime.ts) under --cardimgcap,
-   shorter/capped images centred over a blurred copy of
-   themselves (.coverimg carries --img, injected at build time
-   by lib/card-images.ts), otherwise full-bleed. Two-column
-   grids cap lower than news (denser cards); people cards are
-   one per row with a sticky image column, so they keep the
-   news cap. Detail-page codex/scene covers cap like the news
-   detail cover. Gallery and supplementary-strip thumbs keep
-   their tidy cells but contain instead of crop. */
-.codex,.scenes,.staffgrid{--cardimgcap:340px}
-@media(max-width:760px){.codex,.scenes,.staffgrid{--cardimgcap:300px}}
-.person{--cardimgcap:520px}
-@media(max-width:640px){.person{--cardimgcap:440px}}
-.detailcard .cx,.detailcard .scene{--cardimgcap:640px}
+/* Only the scene and staff grids synchronise cover heights. */
+.scenes,.staffgrid{--cardimgcap:340px}
+@media(max-width:760px){.scenes,.staffgrid{--cardimgcap:300px}}
+.detailcard .scene{--cardimgcap:640px}
 .coverimg{position:relative;display:flex;justify-content:center;align-items:center;
   overflow:hidden;background:#111;border-bottom:3px solid var(--acc);
   flex:0 0 auto}
@@ -1369,11 +1318,6 @@ details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-r
   aspect-ratio:auto;object-fit:contain;border:0;position:relative;z-index:1}
 .coverimg a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;
   align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
-.person>.coverimg{align-self:start;width:100%}
-@media(min-width:981px){.person>.coverimg{position:sticky;top:158px;
-  border-bottom:0;border-right:3px solid var(--acc)}}
-@media(min-width:641px) and (max-width:980px){.person>.coverimg{position:sticky;
-  top:16px;border-bottom:0;border-right:3px solid var(--acc)}}
 .gallery .galimg{position:relative;display:flex;justify-content:center;align-items:center;
   overflow:hidden;background:#111;aspect-ratio:4/3;
   border:1px solid var(--line);border-bottom:3px solid var(--acc)}
@@ -1386,16 +1330,7 @@ details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-r
   width:100%;height:auto;max-height:none;aspect-ratio:auto;
   object-fit:contain;position:relative;z-index:1}
 
-/* ===== Editorial stills follow the news/collab card rule
-   (Huan, 2026-12-20): a still fills its column width at its
-   own natural ratio — small stills scale up to the width —
-   never cropped or letterboxed into a site ratio frame.
-   Height caps keep very tall images in check; the blurred
-   backdrop fills only the cap letterbox. Applies to story
-   chapter / episode figures (.stillimg, injected by
-   lib/card-images.ts) and to the gallery/strip cells of the
-   story, episodes, people and scenes sections, whose cells
-   now size to the image instead of a fixed 4:3 / 16:10 box. */
+/* Editorial stills */
 .stillimg{position:relative;display:flex;justify-content:center;align-items:center;
   overflow:hidden;background:#111;border:1px solid var(--line);
   border-bottom:3px solid var(--acc)}
@@ -1416,17 +1351,120 @@ details.chapter figure .stillimg,details.ep figure .stillimg{margin:0}
 #view-episodes .imgstrip figure:last-child:nth-child(odd),
 .detailcard .imgstrip figure:last-child:nth-child(odd){grid-column:1/-1}
 
-/* Four-still quad grid (Huan, 2026-12-20): episode entries
-   show representative frame + three stills as equal 2x2
-   cells; every still scales to fill its cell width (small
-   images scale up), contained over the blurred backdrop. */
-.quadgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 4px}
-.quadgrid figure{position:relative;display:flex;justify-content:center;
-  align-items:center;overflow:hidden;background:#111;aspect-ratio:4/3;
-  border:1px solid var(--line)}
-.quadgrid figure img{width:100%;height:100%;object-fit:contain;
-  border:0;position:relative;z-index:1}
-.quadcap{margin:2px 0 10px}
+/* Reading pages use each file's intrinsic height. Mixed ratios share
+   a baseline by dividing the available width in proportion to w/h. */
+:is(#view-story,#view-episodes,#view-rebuild,#view-watch,#view-people,#view-codex) {
+  & :is(.galimg,.stillimg,.coverimg,.cardimglink,.imgstrip figure) {
+    display:block;
+    height:auto;
+    aspect-ratio:auto;
+    background:none;
+  }
+  & :is(figure,.galimg,.coverimg,.stillimg) img {
+    display:block;
+    width:100%;
+    height:auto;
+    max-height:none;
+    aspect-ratio:auto;
+    object-fit:contain;
+    border:0;
+  }
+  & :is(.galimg,.stillimg,.coverimg,.imgstrip figure,.quadgrid figure)::before { content:none }
+  & :is(.gallery,.imgstrip,.quadgrid>div) {align-items:start;gap:10px}
+  & :is(.gallery,.gallery-pair,.imgstrip,.quadgrid>div)>figure {min-width:0;flex:var(--ratio,1) 1 0;margin:0}
+  & .gallery-pair {display:contents}
+  & :is(.seg button,.gotobtn) {min-height:44px;white-space:normal;line-height:1.45}
+  & .sidethumbimg {height:auto;object-fit:contain}
+  & .grid.g2 {align-items:start}
+  & :is(.card,.filmhead,.in,.body,figure,td) {min-width:0;overflow-wrap:anywhere}
+  @media(min-width:641px) {
+    & .gallery {display:flex;margin-block:20px 28px}
+  }
+  @media(max-width:640px) {
+    & .seg {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+    & .seg button {padding:8px;letter-spacing:.025em}
+    & .seg button:first-child:nth-last-child(odd) {grid-column:1/-1}
+    & .gallery {grid-template-columns:minmax(0,1fr);row-gap:16px}
+    & .gallery-pair {display:flex;gap:10px;align-items:start}
+  }
+}
+#view-episodes .quadgrid {display:grid;gap:6px;margin-top:16px}
+#view-episodes summary .t {min-width:0;overflow-wrap:anywhere;hyphens:auto}
+#view-episodes .quadgrid>div,#view-rebuild .imgstrip {display:flex;gap:6px}
+#view-episodes .quadcap {font-size:calc(14px * var(--fscale,1));margin:8px 0 18px}
+#view-episodes .quadcap::before {content:"▸ ";color:var(--acc)}
+#view-episodes .body,#view-story .body {max-width:900px;margin-inline:auto}
+#view-story .chapter-media {margin:16px 0;display:grid;gap:8px;align-items:start}
+#view-story .chapter-media :is(figure,.imgstrip) {margin:0}
+#view-story .chapter-media .stillimg {border:0}
+#view-story .chapter-media figcaption {margin:0;grid-column:1/-1}
+#view-story .tight li {margin-block:12px;line-height:1.9}
+#view-story .chapter-intro {font-family:var(--serif);font-size:1.1em;color:var(--ink);line-height:1.9}
+.episode-links,.relationships {display:flex;flex-wrap:wrap;gap:8px;margin-block:16px}
+.episode-links a,.relationships a {
+  display:flex;align-items:baseline;gap:8px;padding:9px 12px;color:var(--ink);
+  background:var(--chip);border:1px solid var(--line);text-decoration:none;line-height:1.55;
+}
+.episode-links b,.relationships a span:first-child {color:var(--acc);font-weight:700}
+.relationships a span+span {color:var(--mut);font-size:.88em}
+:is(.episode-links,.relationships) a:is(:hover,:focus-visible) {border-color:var(--acc)}
+@media(min-width:761px) {
+  #view-story .chapter-media {grid-template-columns:minmax(0,1fr) var(--side,33%)}
+  #view-story .chapter-media .imgstrip {grid-template-columns:1fr;gap:8px}
+}
+@media(max-width:640px) {
+  #view-episodes summary {gap:8px;padding-inline:10px}
+  #view-episodes summary .bmbtn {width:44px;min-height:44px}
+  #view-episodes summary .star {margin:0;font-size:19px}
+  #view-episodes summary .bmtx {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  #view-rebuild .imgstrip {display:grid;grid-template-columns:1fr;gap:16px}
+  #view-rebuild .filmhead {padding:14px}
+  #view-story .episode-links {display:grid;gap:6px}
+}
+#view-rebuild .filmhead .imgstrip figcaption {padding-top:3px}
+#view-rebuild .trivia,#view-watch .trivia {height:auto}
+#view-watch td a.pill {display:inline-flex;align-items:center;min-height:36px;text-decoration:underline;text-underline-offset:4px}
+#view-watch td a.pill:hover {color:var(--ink)}
+#view-watch .srclist {overflow-wrap:anywhere}
+
+/* Index entries link to full articles, including their stills and relationships. */
+.cast-grid,#codexgrid {
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));
+  gap:18px;align-items:start;margin-block:16px 30px;
+}
+.cast-grid>.subpanel,#codexgrid .cx {
+  display:flex;flex-wrap:wrap;align-items:center;min-width:0;background:var(--card);
+  border:1px solid var(--line);clip-path:var(--cut);height:auto;
+}
+#codexgrid .cx {flex-direction:column;align-items:stretch}
+.cast-grid .person {flex:0 0 100%;min-width:0;border:0;clip-path:none;background:none}
+.cast-grid .subpanel>.bmbtn {margin:0 0 14px 16px}
+#view-people .cast-grid .subpanel>.sharebtn,#codexgrid .cx>.sharebtn {margin:0 16px 14px auto}
+.cast-grid .person .in,#codexgrid .in {padding:14px 16px}
+.cast-grid .person h3,#codexgrid h3 {font-size:calc(21px * var(--fscale,1));line-height:1.4}
+.cast-grid .role,#codexgrid .meta {margin:6px 0 0;line-height:1.65;letter-spacing:.03em}
+:is(.cast-grid,#codexgrid) .cardtitlelink {display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+:is(.cast-grid,#codexgrid) .cardtitlelink::after {content:"›";color:var(--acc)}
+:is(.cast-grid>.subpanel,#codexgrid .cx):is(:hover,:focus-within) {border-color:var(--acc)}
+#codexgrid .cx:not(:has(.coverimg))::before {content:"";display:block;height:8px;background:var(--stripe)}
+.cast-map {border:1px solid var(--line);margin:16px 0 22px;background:var(--card)}
+.cast-map summary {padding:14px 18px;color:var(--acc);font-weight:700;cursor:pointer}
+.cast-map .graphlayout {margin:0}
+.cast-map .ginfo {position:static}
+.cast-map .ginfo li button {flex-wrap:wrap;gap:2px 10px}
+.cast-map .ginfo li button b {white-space:normal;overflow-wrap:anywhere}
+#view-people .detailcard .person .in,#view-codex .detailcard .cx .in {padding:clamp(16px,3vw,30px)}
+#view-people .detailcard dt {border-top:1px solid var(--line);padding-top:16px}
+#view-people .detailcard .imgstrip {gap:10px}
+.detailcard .cx .org-emblem {max-width:220px;margin:20px auto}
+.detailcard .cx .org-emblem img {background:#101013}
+.detailcard :is(.cx,.person) .articlebody {line-height:1.9}
+@media(max-width:640px) {
+  .cast-grid,#codexgrid {gap:14px;grid-template-columns:minmax(0,1fr)}
+  .relationships {display:grid;gap:6px}
+  .relationships a {justify-content:space-between;flex-wrap:wrap}
+  .cast-map .graphwrap svg {touch-action:pan-y pinch-zoom}
+}
 
 /* ===== Text logo (EVA ARCHIVE) + navigation path cleanup ===== */
 nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}

@@ -182,6 +182,17 @@ export function bookmarkCount(): number {
 function activateSub(targetId: string): void {
   const panel = document.getElementById(targetId);
   if (!panel) return;
+  // Legacy hashes, bookmarks and search hits now target visible cards.
+  if (panel.matches('.cast-grid > .subpanel')) {
+    panel.scrollIntoView({ block: 'center' });
+    return;
+  }
+  if (panel.matches('#eplist > details.ep')) {
+    document.querySelector<HTMLButtonElement>('[data-epfilter="all"]')?.click();
+    (panel as HTMLDetailsElement).open = true;
+    panel.scrollIntoView({ block: 'start' });
+    return;
+  }
   const btn = document.querySelector('.seg button[data-target="' + targetId + '"]');
   if (!btn) return;
   const group = btn.getAttribute('data-group');
@@ -883,13 +894,6 @@ const CARD_IMAGE_GRIDS: {
     fig: 'figure.cardimg:not(.detailcover)',
     capVar: '--newsimgcap',
     fallbackCap: 520,
-  },
-  {
-    grid: '.codex',
-    card: ':scope > .cx',
-    fig: 'figure.coverimg',
-    capVar: '--cardimgcap',
-    fallbackCap: 340,
   },
   {
     grid: '.scenes',
@@ -2251,8 +2255,9 @@ function initBookmarks(disposers: (() => void)[]): void {
       });
 
       if (item.kind === 'people') {
-        const h = item.el.querySelector('h3');
-        if (h?.parentNode) h.parentNode.insertBefore(b, h.nextSibling);
+        const panel = item.el.closest('.subpanel');
+        const share = panel?.querySelector('.sharebtn');
+        if (panel && share) panel.insertBefore(b, share);
         else item.el.appendChild(b);
       } else if (item.kind === 'scenes') {
         const copy = item.el.querySelector('.copybtn');
@@ -3136,17 +3141,6 @@ export function initPageRuntime(
       requestAnimationFrame(() => {
         const y = det.getBoundingClientRect().top + window.scrollY - 84;
         if (Math.abs(window.scrollY - y) > 4) window.scrollTo({ top: y, behavior: 'auto' });
-      });
-    });
-  });
-
-  /* Episode -> codex card jump */
-  document.querySelectorAll('button[data-codex]').forEach((b) => {
-    b.addEventListener('click', () => {
-      requestJump({
-        view: 'codex',
-        elementId: b.getAttribute('data-codex')!,
-        resetFilters: true,
       });
     });
   });

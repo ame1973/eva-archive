@@ -1,15 +1,4 @@
-/**
- * Uncropped card/gallery images for the static content partials
- * (people / codex / scenes / staff cards, .gallery stills and
- * .imgstrip supplementary images), applied at build time to page
- * and detail HTML (Huan, 2026-12-18: no card image is cropped;
- * the image shows at its natural ratio, centred over a blurred
- * copy of itself — --img, no extra download — wherever it does
- * not fill its cell; see base.css and the row-sync in
- * lib/page-runtime.ts). News/collab/impact markup is generated
- * with the same treatment already and passes through untouched.
- * Server-only; idempotent.
- */
+/** Server-side responsive image markup for the static partials. */
 import { imageSize } from './image-size';
 import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';
 
@@ -41,14 +30,35 @@ function withDims(imgTag: string, sizes: string): string {
   );
 }
 
-export function uncroppedCardImages(html: string): string {
+export function uncroppedCardImages(html: string, view = ''): string {
   let out = html;
+  const natural = ['story', 'episodes', 'rebuild', 'watch', 'people', 'codex'].includes(view);
 
-  /* Four-still entries (episode guide: representative frame +
-     three supplementary stills) become a 2x2 quad grid of
-     equal cells instead of one large image over a 3-image
-     strip with an empty slot (Huan, 2026-12-20). The
-     representative caption moves below the grid. */
+  // A full-width frame needs no second request for a blurred backdrop.
+  const backdrop = (src: string) =>
+    natural ? '' : ` style="--img:url('${thumbUrl(src)}')"`;
+
+  function proportion(src: string): string {
+    const dim = natural && imageSize(src);
+    return dim ? ` style="--ratio:${dim[0] / dim[1]}"` : '';
+  }
+
+  // Balance a lead still against two stacked stills, including the row gap.
+  if (view === 'story') {
+    out = out.replace(/<figure class="chapter-media">[\s\S]*?<figcaption>/g, (block) => {
+      const ratios = Array.from(block.matchAll(/<img\b[^>]*src="([^"]+)"/g), ([, src]) => {
+        const size = imageSize(src);
+        return size ? size[0] / size[1] : 0;
+      });
+      if (ratios.length !== 3 || ratios.includes(0)) return block;
+      const [lead, top, bottom] = ratios;
+      const scale = lead * (1 / top + 1 / bottom);
+      const side = `calc((100% - ${8 * (1 + lead)}px) / ${1 + scale})`;
+      return block.replace('class="chapter-media"', `class="chapter-media" style="--side:${side}"`);
+    });
+  }
+
+  // Two proportional pairs keep the caption below the episode stills.
   out = out.replace(
     /<figure>\s*(<img\b[^>]*>)<figcaption>((?:(?!<figure|<\/figcaption>)[\s\S])*?)<\/figcaption><\/figure>\s*<div class="imgstrip">((?:<img\b[^>]*>){3})<\/div>/g,
     (_m, main: string, caption: string, strip: string) => {
@@ -58,13 +68,14 @@ export function uncroppedCardImages(html: string): string {
           const src = srcOf(img);
           if (!src) return `<figure>${img}</figure>`;
           return (
-            `<figure style="--img:url('${thumbUrl(src)}')">` +
+            `<figure${proportion(src)}${backdrop(src)}>` +
             withDims(img, IMG_SIZES.strip) +
             '</figure>'
           );
-        })
-        .join('');
-      return `<div class="quadgrid">${cells}</div><figcaption class="quadcap">${caption}</figcaption>`;
+        });
+      const first = cells.slice(0, 2).join('');
+      const last = cells.slice(2).join('');
+      return `<div class="quadgrid"><div>${first}</div><div>${last}</div></div><p class="quadcap">${caption}</p>`;
     },
   );
 
@@ -80,37 +91,39 @@ export function uncroppedCardImages(html: string): string {
       if (!src) return open + img;
       return (
         open +
-        `<figure class="coverimg" style="--img:url('${thumbUrl(src)}')">` +
+        `<figure class="coverimg"${backdrop(src)}>` +
         withDims(img, IMG_SIZES.cover) +
         '</figure>'
       );
     },
   );
 
-  /* Section stills galleries: keep the tidy 4:3 cells, but the
-     image is contained and centred over its blurred copy
-     instead of cover-cropped (same as the news gallery). */
+  // Keep the caption outside the image frame.
   out = out.replace(
     /<div class="gallery">[\s\S]*?<\/div>/g,
-    (block) =>
-      block.replace(
+    (block) => {
+      const gallery = block.replace(
         /<figure>(\s*)(<img\b[^>]*>)/g,
         (_m, ws: string, img: string) => {
           const src = srcOf(img);
           if (!src) return _m;
           return (
-            `<figure>${ws}<span class="galimg" style="--img:url('${thumbUrl(src)}')">` +
+            `<figure${proportion(src)}>${ws}<span class="galimg"${backdrop(src)}>` +
             withDims(img, IMG_SIZES.gallery) +
             '</span>'
           );
         },
-      ),
+      );
+      if (!natural) return gallery;
+      // A pair shares one row on small screens, even with mixed ratios.
+      return gallery.replace(
+        /(?:<figure\b[^>]*>[\s\S]*?<\/figure>\s*){2}/g,
+        '<div class="gallery-pair">$&</div>',
+      );
+    },
   );
 
-  /* Supplementary image strips (people/scenes/anno/symbols/
-     pilgrimage/film/manga cards): contain + blurred backdrop
-     in the existing cells. Figures that already carry --img
-     (impact) are left alone. */
+  // Strips may have plain images, editorial figures or prepared covers.
   out = out.replace(
     /<div class="imgstrip">[\s\S]*?<\/div>/g,
     (block) =>
@@ -118,35 +131,27 @@ export function uncroppedCardImages(html: string): string {
         .replace(/<figure>(<img\b[^>]*>)/g, (_m, img: string) => {
           const src = srcOf(img);
           if (!src) return _m;
-          return `<figure style="--img:url('${thumbUrl(src)}')">` + withDims(img, IMG_SIZES.strip);
+          return `<figure${proportion(src)}${backdrop(src)}>` + withDims(img, IMG_SIZES.strip);
         })
-        /* People/scene strips carry bare <img> children: wrap
-           each in the same blurred-backdrop figure. */
         .replace(/(?<!<figure[^>]*>)(<img\b[^>]*>)/g, (_m, img: string) => {
           const src = srcOf(img);
           if (!src) return _m;
           return (
-            `<figure style="--img:url('${thumbUrl(src)}')">` +
+            `<figure${proportion(src)}${backdrop(src)}>` +
             withDims(img, IMG_SIZES.strip) +
             '</figure>'
           );
         }),
   );
 
-  /* Editorial still figures (story chapters, episode guide and
-     any other bare figure+figcaption): same treatment as news
-     cards — the still fills the column width at its natural
-     ratio (small stills scale up to the width, never cropped
-     to a site ratio), height-capped with the blurred backdrop
-     filling any letterbox. Gallery/imgstrip figures above are
-     already transformed, so they no longer match this pattern. */
+  // Bare editorial figures, including story chapter leads.
   out = out.replace(
     /<figure>(\s*)(<img\b[^>]*>)/g,
     (_m, ws: string, img: string) => {
       const src = srcOf(img);
       if (!src) return _m;
       return (
-        `<figure>${ws}<span class="stillimg" style="--img:url('${thumbUrl(src)}')">` +
+        `<figure>${ws}<span class="stillimg"${backdrop(src)}>` +
         withDims(img, IMG_SIZES.detailHero) +
         '</span>'
       );

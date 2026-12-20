@@ -72,6 +72,9 @@ function linkifyTitles(view: string, html: string): string {
       );
     case 'codex':
       return html.replace(
+        /<div class="articlebody">[\s\S]*?<\/article>/g,
+        '</div></article>',
+      ).replace(
         /<h3>(<span data-i18n="cx\.([a-z0-9-]+)\.name">)/g,
         (_m, span, id) => `<h3><a class="cardtitlelink" href="/codex/${slugFor('codex', id)}/">${span}`,
       ).replace(
@@ -98,8 +101,8 @@ function linkifyTitles(view: string, html: string): string {
       );
     case 'people':
       return html.replace(
-        'style="font-size:20px;',
-        'style="font-size:calc(20px*var(--fscale,1));',
+        /<dl>[\s\S]*?<\/article>/g,
+        '</div></article>',
       ).replace(
         /<h3>(<span data-i18n="pp\.([a-z]+)\.name">)/g,
         (_m, span, id) => `<h3><a class="cardtitlelink" href="/people/${slugFor('people', id)}/">${span}`,
@@ -204,6 +207,7 @@ export function getPage(
     base = {
       html: uncroppedCardImages(
         promotePageHeading(view, linkifyGoto(make(variant).html)),
+        view,
       ),
     };
     baseCache.set(baseKey, base);
