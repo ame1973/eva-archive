@@ -14,6 +14,7 @@ import runtimeDict from '../../data/i18n-runtime.json';
    The client registers its single language instead (boot entry). */
 registerRuntimeDict(runtimeDict as unknown as Dict);
 import { localizedPath } from '../../lib/locale';
+import { FLAG_SVG } from '../../lib/icons';
 import {
   GROUPS,
   GROUP_LABEL,
@@ -116,7 +117,7 @@ export function shellTopHtml(lang: Lang, view: string): string {
     `<span class="star" aria-hidden="true">★</span><span class="bmlabel">${t('bm.toolbar')}</span>` +
     `<span class="bmbadge" id="bmBadge" hidden>0</span></a>` +
     `<button class="rpbtn" id="rpToolbar" aria-label="${t('rp.openLabel')}">` +
-    `<span class="flag" aria-hidden="true">⚑</span><span>${t('rp.toolbar')}</span></button>` +
+    `<span class="flag" aria-hidden="true">${FLAG_SVG}</span><span>${t('rp.toolbar')}</span></button>` +
     `</div>` +
     `<div class="results" id="results" hidden></div>` +
     `</div></div>` +

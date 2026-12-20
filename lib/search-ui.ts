@@ -5,6 +5,7 @@
  * picks a hot keyword. Behaviour unchanged.
  */
 import { escHtml, eva, requestJump, saveScrollPos, t } from './eva';
+import { extArrowHtml } from './icons';
 import { langIndex } from './i18n';
 import { localizedPath } from './locale';
 import { CATKEY, HOT_KEYWORDS, NEWS_CATKEY, SEARCH_STR } from '../src/lib/shell';
@@ -319,14 +320,14 @@ function renderSearch(): void {
           '"><span class="cat">' +
           escHtml(catLabelOf(entry)) +
           '</span> ' +
-          escHtml(entry.title) +
+          extArrowHtml(escHtml(entry.title)) +
           (entry.date
             ? '<span class="searchdate"> ' + escHtml(entry.date) + '</span>'
             : '') +
           '<span class="snip' +
           (!eva.showSpoilers ? ' spoil' : '') +
           '">…' +
-          escHtml(snip) +
+          extArrowHtml(escHtml(snip)) +
           '…</span></button>'
         );
       })

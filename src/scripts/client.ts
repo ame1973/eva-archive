@@ -23,6 +23,7 @@ import {
   takePendingJump,
   type NavigateOptions,
 } from '../../lib/eva';
+import { CLOSE_SVG } from '../../lib/icons';
 import { isLang, type Lang } from '../../lib/i18n';
 import {
   localizedPath,
@@ -111,7 +112,7 @@ function injectOverlays(): void {
     escHtml(t('ui.lbLabel')) + '">' +
     '<div class="lbtop"><span class="lbcount" id="lbCount"></span>' +
     '<span class="lbhint"><span>' + escHtml(t('ui.lbHint')) + '</span></span>' +
-    '<button class="lbclose" id="lbClose" aria-label="' + escHtml(t('ui.lbClose')) + '">✕</button></div>' +
+    '<button class="lbclose" id="lbClose" aria-label="' + escHtml(t('ui.lbClose')) + '">' + CLOSE_SVG + '</button></div>' +
     '<div class="lbstage" id="lbStage">' +
     '<button class="lbnav lbprev" id="lbPrev" aria-label="' + escHtml(t('ui.lbPrev')) +
     '" style="display: none">‹</button>' +
