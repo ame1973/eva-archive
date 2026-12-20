@@ -492,7 +492,7 @@ details.ep figure img{aspect-ratio:16/9;object-fit:cover;object-position:center 
 .quiznext{margin-top:14px;background:var(--acc);color:#000;border:0;clip-path:var(--cut-sm);
   padding:12px 22px;font-size:16px;font-weight:700;min-height:48px;letter-spacing:.06em}
 .quiznext:hover{background:var(--amber)}
-.quizresult{text-align:center;padding:14px 0 6px}
+.quizresult{text-align:center}
 .quizresult .big-score{font-family:var(--mono);font-size:clamp(44px,10vw,68px);color:var(--acc);line-height:1.2}
 .quizresult p{color:var(--mut);max-width:620px;margin:10px auto}
 

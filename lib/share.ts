@@ -44,6 +44,10 @@ generating: [
 '生成圖片中…', '生成緊圖片…', '生成图片中…', 'Generating image…',
 '画像を生成中…', '이미지 생성 중…', 'Generando imagen…', "Génération de l'image…",
 ],
+unavailable: [
+'圖片產生失敗，請重試。', '圖片產生失敗，請重試。', '图片生成失败，请重试。', 'Could not create the image. Please try again.',
+'画像の生成に失敗しました。もう一度お試しください。', '이미지를 만들 수 없습니다. 다시 시도해 주세요.', 'No se pudo crear la imagen. Vuelve a intentarlo.', 'Impossible de créer l’image. Réessayez.',
+],
 igNote: [
 'Instagram 無網頁分享連結：手機撳 Instagram 會開系統分享揀 IG 附圖；桌面請下載圖片再上傳，文案可複製貼上。',
 'Instagram 無網頁分享連結：手機撳 Instagram 會開系統分享揀 IG 附圖；桌面請下載圖片再上傳，文案可複製貼上。',
@@ -147,10 +151,12 @@ bctx.putImageData(data, 0, 0);
 return cv;
 }
 
-interface ShareData {
+export interface ShareData {
 section: string;
 title: string;
 excerpt: string;
+/** Optional social caption, distinct from the text printed on the card. */
+caption?: string;
 image: string | null;
 url: string;
 /** Short link encoded in the QR code (detail records only);
@@ -239,6 +245,7 @@ quote,
 }
 
 function shareText(d: ShareData): string {
+if (d.caption) return [d.caption, d.url].join('\n\n');
 return [
 `${d.title}`,
 d.quote,
@@ -579,9 +586,41 @@ Instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3
 let modal: HTMLElement | null = null;
 
 function closeModal(): void {
+const preview = modal?.querySelector<HTMLImageElement>('.sharepreview img');
+if (preview) URL.revokeObjectURL(preview.src);
 modal?.remove();
 modal = null;
 document.body.style.overflow = '';
+}
+
+// A result owns one image, even when download and preview start together.
+const cards = new WeakMap<ShareData, Promise<Blob | null>>();
+
+function cardImage(data: ShareData) {
+  const pending = cards.get(data);
+  if (pending) return pending;
+  const image = renderCard(data).catch(() => null).then((blob) => {
+    if (!blob) cards.delete(data);
+    return blob;
+  });
+  cards.set(data, image);
+  return image;
+}
+
+const filename = 'eva-archive-share.png';
+
+function saveImage(blob: Blob) {
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(blob);
+  link.download = filename;
+  link.click();
+  window.setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+}
+
+export async function downloadShare(data: ShareData): Promise<boolean> {
+  const blob = await cardImage(data);
+  if (blob) saveImage(blob);
+  return !!blob;
 }
 
 export async function openShare(d: ShareData): Promise<void> {
@@ -618,9 +657,11 @@ modal.addEventListener('click', (e) => {
 if (e.target === modal) closeModal();
 });
 
-const blob = await renderCard(d);
+const dialog = modal;
+const blob = await cardImage(d);
+if (modal !== dialog) return;
 let file: File | null = null;
-if (blob && modal) {
+if (blob) {
 const url = URL.createObjectURL(blob);
 const prev = modal.querySelector('.sharepreview')!;
 prev.innerHTML = '';
@@ -628,7 +669,11 @@ const im = document.createElement('img');
 im.src = url;
 im.alt = d.title;
 prev.appendChild(im);
-file = new File([blob], 'eva-archive-share.png', { type: 'image/png'});
+file = new File([blob], filename, { type: 'image/png'});
+} else {
+modal.querySelector('.sharegen')!.textContent = s(STR.unavailable);
+modal.querySelector<HTMLButtonElement>('[data-act="download"]')!.disabled = true;
+modal.querySelector('[data-act="share"]')!.textContent = s(STR.share);
 }
 
 modal.querySelector('[data-plat="Instagram"]')!.addEventListener('click', async () => {
@@ -640,28 +685,20 @@ modal.querySelector('[data-plat="Instagram"]')!.addEventListener('click', async 
     }
   } catch { return; }
   await navigator.clipboard.writeText(text).catch(() => undefined);
-  if (blob) {
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = 'eva-archive-share.png';
-    a.click();
-  }
+  if (blob) saveImage(blob);
 });
 modal.querySelector('[data-act="download"]')!.addEventListener('click', () => {
-if (!blob) return;
-const a = document.createElement('a');
-a.href = URL.createObjectURL(blob);
-a.download = 'eva-archive-share.png';
-a.click();
+if (blob) saveImage(blob);
 });
 modal.querySelector('[data-act="copy"]')!.addEventListener('click', async (e) => {
+const copy = e.currentTarget as HTMLElement;
 try {
 await navigator.clipboard.writeText(text);
 } catch {
 ta.select();
 document.execCommand('copy');
 }
-(e.currentTarget as HTMLElement).textContent = s(STR.copied);
+copy.textContent = s(STR.copied);
 });
 modal.querySelector('[data-act="share"]')!.addEventListener('click', async () => {
 const nav = navigator as Navigator & {
