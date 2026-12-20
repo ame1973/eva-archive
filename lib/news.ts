@@ -350,7 +350,16 @@ export function newsYearNavHtml(page: number): string {
     const current = s.page === sectionPage ? ' aria-current="true"' : '';
     return `<a href="${href(s.page)}" data-year="${s.year}" data-year-page="${s.page}"${current}>${s.year}</a>`;
   }).join('');
-  return `<nav class="footnav newsyearnav" data-newsyears aria-label="Browse news by year" data-i18n-aria="nw.yearLabel">${links}</nav>`;
+  const currentYears = NEWS_YEAR_STARTS.filter(
+    (s) => s.page === sectionPage,
+  )
+    .map((s) => s.year)
+    .join(' / ');
+  /* Collapsed by default (native details: opens without JS, the
+     year links stay in the static HTML for crawlers, click depth
+     unchanged). The summary names the current year section; the
+     runtime keeps it in sync as it paginates. */
+  return `<details class="newsyearnav" data-newsyears><summary><span data-i18n="nw.yearLabel">Browse news by year</span> · <span data-yearcurrent>${currentYears}</span></summary><nav class="newsyearlinks" aria-label="Browse news by year" data-i18n-aria="nw.yearLabel">${links}</nav></details>`;
 }
 
 /** Server-rendered pager links (real URLs, so pagination works

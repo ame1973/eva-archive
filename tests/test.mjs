@@ -272,6 +272,42 @@ ok(
     `zh-Hant news page ${deep.page} marks ${deep.year} current`,
   );
 
+  /* Collapsed year row (2026-12-20): native details, closed by
+     default, summary carries the localised label plus the current
+     year section; links stay in the static HTML. */
+  const yearLabels = JSON.parse(
+    fs.readFileSync('data/i18n/behind-news-quiz.json', 'utf8'),
+  )['nw.yearLabel'];
+  const labelIndex = {
+    'zh-Hant': 0,
+    'zh-Hans': 2,
+    en: 3,
+    ja: 4,
+    ko: 5,
+    es: 6,
+    fr: 7,
+  };
+  for (const lang of LANGS) {
+    const html = read(`${prefix(lang)}news/index.html`);
+    ok(
+      html.includes('<details class="newsyearnav" data-newsyears>') &&
+        !html.includes('<details class="newsyearnav" data-newsyears open'),
+      `${lang} news year row is a closed details element`,
+    );
+    ok(
+      html.includes(
+        `<summary><span>${yearLabels[labelIndex[lang]]}</span> · <span data-yearcurrent>${expectedYears[0].year}</span></summary>`,
+      ),
+      `${lang} news year summary label + current year`,
+    );
+  }
+  ok(
+    deepHtml.includes(
+      `<span data-yearcurrent>${deepCurrent.join(' / ')}</span>`,
+    ),
+    `zh-Hant news page ${deep.page} summary shows current year section`,
+  );
+
   /* Pager jumps: boundaries disabled, in-range targets exact.
      Both pagers (top/bottom) render, hence counts of 2. */
   const jumpCount = (html, label) =>
