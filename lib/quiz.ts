@@ -12,6 +12,7 @@ import { registerExtraDict, type Dict } from './i18n';
 /* qz strings ship with this chunk only (see lib/i18n.ts). */
 registerExtraDict(quizDict as unknown as Dict);
 import { openShare } from './share';
+import { EXT_ARROW_SVG } from './icons';
 import { localizedPath } from './locale';
 
 interface QuizQuestion {
@@ -201,7 +202,7 @@ export function initQuiz(): () => void {
       '</p><button class="quiznext" id="quizrestart">' +
       esc(t(quizShuffle ? 'qz.reshuffle' : 'ui.quizRestart')) +
       '</button> <button class="sharebtn" id="quizshare">&gt; ' +
-      esc(t('qz.shareResult')) + ' \u2197</button></div>';
+      esc(t('qz.shareResult')) + ' ' + EXT_ARROW_SVG + '</button></div>';
     document
       .getElementById('quizrestart')!
       .addEventListener('click', () => startQuiz());

@@ -19,6 +19,7 @@ import {
 } from './eva';
 import { langIndex } from './i18n';
 import { localizedPath } from './locale';
+import { extArrowHtml } from './icons';
 /* Share and masonry are lazy chunks: pages without shareable
    cards / masonry grids never download them. */
 let sharePromise: Promise<typeof import('./share')> | null = null;
@@ -375,7 +376,7 @@ function sideItemClientHtml(item: SidePoolItem): string {
         '" alt="" loading="lazy" decoding="async">'
       : '<span class="sidethumbimg sidethumbempty" aria-hidden="true">EVA</span>') +
     '<span class="sidetext"><span class="sidetitle">' +
-    esc(item.title) + '</span>' +
+    extArrowHtml(esc(item.title)) + '</span>' +
     (item.meta
       ? '<span class="sidemeta">' + esc(item.meta) + '</span>'
       : '') +
@@ -1180,10 +1181,10 @@ function newsCardClientHtml(item: NewsShardItem): string {
       .join('');
   parts.push(`<p class="newsmeta">${tags}</p>`);
   parts.push(dateLineClientHtml(item, newsLabels?.date));  parts.push(
-    `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><span data-i18n="nw.r.${escAttr(item.id)}.t">${item.title}</span></a></h3>`,
+    `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><span data-i18n="nw.r.${escAttr(item.id)}.t">${extArrowHtml(item.title)}</span></a></h3>`,
   );
   parts.push(
-    `<p class="newsbody"><span data-i18n="nw.r.${escAttr(item.id)}.short">${item.short}</span></p>`,
+    `<p class="newsbody"><span data-i18n="nw.r.${escAttr(item.id)}.short">${extArrowHtml(item.short)}</span></p>`,
   );
   if (item.points.length) {
     parts.push(
@@ -1191,7 +1192,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
         item.points
           .map(
             (point, i) =>
-              `<li><span data-i18n="nw.r.${escAttr(item.id)}.p${i + 1}">${point}</span></li>`,
+              `<li><span data-i18n="nw.r.${escAttr(item.id)}.p${i + 1}">${extArrowHtml(point)}</span></li>`,
           )
           .join('') +
         '</ul>',
@@ -1469,7 +1470,7 @@ function collabCardClientHtml(item: CollabShardItem): string {
     `<div class="card trivia impactcard collabcard" data-collab-id="${escAttr(item.id)}" data-region="${escAttr(item.regions.join(' '))}"${
       item.searchIdx != null ? ` data-search-idx="${item.searchIdx}"` : ''
     }>` +
-    `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/collab/${item.slug}/`, eva.lang))}"><span data-i18n="im.${escAttr(item.id)}.t">${item.title}</span>${
+    `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/collab/${item.slug}/`, eva.lang))}"><span data-i18n="im.${escAttr(item.id)}.t">${extArrowHtml(item.title)}</span>${
       item.unconfirmed
         ? ` <span class="klabel"><span>${esc(collabLabels?.unconf ?? '')}</span></span>`
         : ''
@@ -1477,7 +1478,7 @@ function collabCardClientHtml(item: CollabShardItem): string {
     imgHtml +
     `<p class="regionline">${regionTags}</p>` +
     dateLineClientHtml(item, collabLabels?.date) +
-    `<p class="orgline"><span class="klabel"><span>${esc(collabLabels?.org ?? '')}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +    `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${item.short}</span></p>` +    '</div>'
+    `<p class="orgline"><span class="klabel"><span>${esc(collabLabels?.org ?? '')}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +    `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${extArrowHtml(item.short)}</span></p>` +    '</div>'
   );
 }
 

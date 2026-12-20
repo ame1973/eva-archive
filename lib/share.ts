@@ -13,6 +13,7 @@ import { eva} from './eva';
 import { langIndex} from './i18n';
 import { localizedPath} from './locale';
 import { shortUrl } from './shortlinks';
+import { EXT_ARROW_SVG } from './icons';
 
 const SITE_URL = 'https://eva.huanxiang.io';
 const SITE_HOST = 'eva.huanxiang.io';
@@ -57,6 +58,14 @@ igNote: [
 
 function s(arr: string[]): string {
 return arr[langIndex(eva.lang)] || arr[3];
+}
+
+/* Share-button label with the SVG external arrow (the ↗ glyph
+   renders as a colour emoji on iOS). Re-labelling replaces the
+   whole content, so the icon never duplicates. */
+function setShareLabel(btn: Element, label: string): void {
+btn.textContent = '> ' + label + ' ';
+btn.insertAdjacentHTML('beforeend', EXT_ARROW_SVG);
 }
 
 /* Soft backdrop blur matching the article-card CSS
@@ -704,7 +713,7 @@ function formatSynthCards(): void {
 
 export function initShare(view: string): void {
 formatSynthCards();
-if (!synthHooked) { synthHooked = true; eva.onLangCallbacks.add(() => { formatSynthCards(); document.querySelectorAll('.sharebtn:not(.sharebtn-about):not(#quizshare)').forEach((b) => { b.textContent = '> ' + s(STR.share) + ' ↗'; }); document.querySelectorAll('.sharebtn-about').forEach((b) => { b.textContent = '> ' + s(STR.shareCard) + ' ↗'; }); }); }
+if (!synthHooked) { synthHooked = true; eva.onLangCallbacks.add(() => { formatSynthCards(); document.querySelectorAll('.sharebtn:not(.sharebtn-about):not(#quizshare)').forEach((b) => setShareLabel(b, s(STR.share))); document.querySelectorAll('.sharebtn-about').forEach((b) => setShareLabel(b, s(STR.shareCard))); }); }
 for (const [sel, section] of TARGETS) {
 document.querySelectorAll(sel).forEach((card) => {
 /* Footer placement: scene cards keep the button inside their
@@ -723,7 +732,7 @@ if (host.querySelector('.sharebtn')) return;
 const btn = document.createElement('button');
 btn.type = 'button';
 btn.className = 'sharebtn';
-btn.textContent = '> ' + s(STR.share) + ' ↗';
+setShareLabel(btn, s(STR.share));
 btn.setAttribute('aria-label', s(STR.shareCard));
 btn.addEventListener('click', () => void openShare(extract(card, section)));
 host.appendChild(btn);
@@ -735,7 +744,7 @@ if (lead &&!document.querySelector('.sharebtn-about')) {
 const btn = document.createElement('button');
 btn.type = 'button';
 btn.className = 'sharebtn sharebtn-about';
-btn.textContent = '> ' + s(STR.shareCard) + ' ↗';
+setShareLabel(btn, s(STR.shareCard));
 btn.addEventListener('click', () => {
 const root = document.querySelector('#view-about')!;
 void openShare({

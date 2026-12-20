@@ -27,6 +27,7 @@ import {
 import collab from './collab';
 import { DEFAULT_LANG, langIndex, localizedPath, type Lang } from './locale';
 import { resolveDetailSegment, resolveInternalPath } from './slugs';
+import { extArrowHtml } from './icons';
 
 type Dict = Record<string, readonly string[]>;
 
@@ -220,6 +221,26 @@ function localizeAttributes(html: string, lang: Lang): string {
   });
 }
 
+/* The ↗ glyph (U+2197) is absent from the Shippori/Abril subsets,
+   so iOS renders it as a colour emoji. Swap it for the inline SVG
+   arrow in text nodes only: attributes (alt, aria-label, copy
+   strings) and script/style bodies keep the plain character. */
+function replaceExtArrows(html: string): string {
+  if (!html.includes('↗')) return html;
+  let rawText = false;
+  return html
+    .split(/(<[^>]*>)/g)
+    .map((part) => {
+      if (part.startsWith('<')) {
+        if (/^<(script|style)\b/i.test(part)) rawText = true;
+        else if (/^<\/(script|style)\s*>/i.test(part)) rawText = false;
+        return part;
+      }
+      return rawText ? part : extArrowHtml(part);
+    })
+    .join('');
+}
+
 export function localizeHtml(html: string, lang: Lang): string {
   /* English too: many keyed elements ship empty in the partials and
      were only filled by the client runtime after mount, which kept
@@ -230,8 +251,10 @@ export function localizeHtml(html: string, lang: Lang): string {
   /* Detail/list record keys (nw.r.*, im.*) are not in the client
      runtime dictionary, so applyLangToDocument cannot use them;
      strip the attributes to slim every generated page. */
-  return localized.replace(
-    /\sdata-i18n(?:-alt|-aria|-ph|-h)?="(?:nw\.r\.|im\.)[^"]*"/g,
-    '',
+  return replaceExtArrows(
+    localized.replace(
+      /\sdata-i18n(?:-alt|-aria|-ph|-h)?="(?:nw\.r\.|im\.)[^"]*"/g,
+      '',
+    ),
   );
 }

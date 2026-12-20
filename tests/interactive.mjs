@@ -150,6 +150,50 @@ ok(
   'solid goto links render black text on orange (home)',
 );
 
+/* Hover/pressed states keep black text (never the global a:hover
+   green): hover is amber, pressed is a darker orange. */
+const solidBtn = page.locator('a.gotobtn:not(.ghost)').first();
+await solidBtn.scrollIntoViewIfNeeded();
+const btnColours = () =>
+  solidBtn.evaluate((el) => {
+    const cs = getComputedStyle(el);
+    return { color: cs.color, bg: cs.backgroundColor };
+  });
+await solidBtn.hover();
+const hoverColours = await btnColours();
+ok(
+  hoverColours.color === 'rgb(0, 0, 0)' &&
+    hoverColours.bg === 'rgb(255, 176, 0)',
+  'solid goto link hover is black text on amber',
+);
+await page.mouse.down();
+const activeColours = await btnColours();
+/* Release off the button so the press does not navigate away. */
+await page.mouse.move(5, 5);
+await page.mouse.up();
+ok(
+  activeColours.color === 'rgb(0, 0, 0)' &&
+    activeColours.bg === 'rgb(217, 106, 0)' &&
+    activeColours.bg !== hoverColours.bg,
+  'solid goto link pressed is black text on darker orange',
+);
+
+/* External-link buttons carry the SVG arrow, never the ↗ glyph
+   (iOS renders the glyph as a colour emoji). */
+ok(
+  await page.evaluate(async () => {
+    const html = await (await fetch('/official/')).text();
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    const btns = [...doc.querySelectorAll('a.offbtn')];
+    return (
+      btns.length > 0 &&
+      btns.every((b) => !b.textContent.includes('\u2197')) &&
+      btns.some((b) => b.querySelector('svg.extarrow'))
+    );
+  }),
+  'external-link buttons use SVG arrow, no bare \u2197 (official)',
+);
+
 /* Home hero cover is background: not a zoom target, no lightbox. */
 const heroImg = page.locator('.hero > img');
 ok(
@@ -428,6 +472,20 @@ ok(true, 'news cards get bookmark buttons (share chunk loaded)');
 ok(
   (await page.locator('.newscard .sharebtn').count()) > 0,
   'news cards get share buttons',
+);
+ok(
+  await page.evaluate(() => {
+    const btns = [...document.querySelectorAll('.newscard .sharebtn')];
+    return (
+      btns.length > 0 &&
+      btns.every(
+        (b) =>
+          b.querySelectorAll('svg.extarrow').length === 1 &&
+          !b.textContent.includes('\u2197'),
+      )
+    );
+  }),
+  'share buttons carry one SVG arrow, no bare \u2197',
 );
 await page.click('button[data-newsfilter="goods"]');
 await page.waitForFunction(

@@ -3,7 +3,7 @@
    Mincho headings (Matisse-style title cards) + monospace system type + cut-corner panels */
 :root{
   --bg:#050505; --bg2:#0c0c0e; --card:#101013; --ink:#f2efe6; --mut:#c4bfb2;
-  --line:#37332b; --acc:#ff7b00; --acc-dim:#a35a14; --acc2:#9be15d;
+  --line:#37332b; --acc:#ff7b00; --acc-press:#d96a00; --acc-dim:#a35a14; --acc2:#9be15d;
   --red:#ff3b30; --redbg:#c8000f; --amber:#ffb000; --chip:#17171b;
   --purple:#7b3fd4; --navbg:rgba(5,5,5,.96);
   --serif:"Abril Fatface","Shippori Mincho B1","Songti TC","PMingLiU",serif;
@@ -289,7 +289,8 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 .sitebtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .sitebtns .gotobtn{margin-top:0}
 .sitebtns .gotobtn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc-dim)}
-.sitebtns .gotobtn.ghost:hover{color:var(--amber);border-color:var(--amber)}
+.sitebtns .gotobtn.ghost:hover,.sitebtns .gotobtn.ghost:focus-visible{color:var(--amber);border-color:var(--amber)}
+.sitebtns .gotobtn.ghost:active{background:rgba(255,123,0,.18);color:var(--amber);border-color:var(--amber)}
 .footlink{display:inline-block;margin-top:10px;background:none;border:0;padding:6px 0;color:var(--acc);font:inherit;font-weight:700;cursor:pointer}
 .footlink:hover{color:var(--amber)}
 
@@ -491,6 +492,17 @@ details.ep figure img{aspect-ratio:16/9;object-fit:cover;object-position:center 
 .gotobtn{background:var(--acc);color:#000;border:0;clip-path:var(--cut-sm);
   padding:11px 20px;font-size:15px;font-weight:700;min-height:46px;letter-spacing:.05em;margin-top:12px}
 .gotobtn:hover{background:var(--amber)}
+/* Explicit link states: black text in every state, so the global
+   a:hover green can never reach a solid orange button; pressed
+   darkens slightly instead of matching hover. */
+a.gotobtn:not(.ghost):hover,a.gotobtn:not(.ghost):focus-visible{background:var(--amber);color:#000}
+a.gotobtn:not(.ghost):active{background:var(--acc-press);color:#000}
+/* Inline SVG symbols replacing glyphs the webfonts do not cover
+   (external-link arrow, flag, close): sized to the text, coloured
+   by currentColor so they track every button state. */
+.extarrow,.inlineicon{width:.92em;height:.92em;vertical-align:-.1em;flex:0 0 auto}
+.extarrow{margin-left:.32em}
+a>.extarrow:only-child,button>.extarrow:only-child,.sharebtn .extarrow{margin-left:0}
 .pill{display:inline-block;font-family:var(--mono);font-size:12.5px;font-weight:700;
   letter-spacing:.08em;padding:2px 10px;white-space:nowrap}
 .pill.now{background:#12240a;color:#c6f59a;border:1px solid #3d5a22}
@@ -521,7 +533,9 @@ td .pill{margin:2px 4px 2px 0}
   font-weight:700;font-size:14.5px;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
 .offbtn:hover,.offbtn:focus-visible{background:var(--acc);color:#000;border-color:var(--acc)}
 .offbtn.primary{background:var(--acc);color:#000;border-color:var(--acc)}
-.offbtn.primary:hover,.offbtn.primary:focus-visible{background:var(--amber)}
+.offbtn.primary:hover,.offbtn.primary:focus-visible{background:var(--amber);color:#000}
+.offbtn:active{background:var(--acc-press);border-color:var(--acc-press);color:#000}
+.offbtn.primary:active{background:var(--acc-press);border-color:var(--acc-press);color:#000}
 .offdomain{display:block;margin-top:10px;font-family:var(--mono);font-size:12px;color:var(--mut);overflow-wrap:anywhere}
 
 /* ---------- Font size (large / medium / small) ---------- */
@@ -1377,6 +1391,7 @@ nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}
 .skiplink{position:fixed;left:12px;top:-60px;z-index:200;background:var(--acc);color:#000;
   font-weight:700;padding:10px 18px;text-decoration:none;transition:top .15s}
 .skiplink:focus{top:12px;color:#000}
+.skiplink:hover{color:#000}
 main:focus{outline:none}
 .pilrownamebtn{flex:1;min-width:0;background:none;border:0;color:inherit;font:inherit;
   font-weight:700;text-align:left;padding:0;cursor:pointer}
