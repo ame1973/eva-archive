@@ -86,7 +86,7 @@ const walk = (dir, rel) => {
 };
 walk(D, '');
 
-/* ---- routes: every view x 8 locales ---- */
+/* ---- routes for each published locale ---- */
 for (const lang of LANGS) {
   for (const view of VIEWS) {
     const p =
@@ -971,13 +971,15 @@ if (process.env.DATA_BASE) {
     allJs.includes(process.env.DATA_BASE),
     'client JS embeds the DATA_BASE data CDN version',
   );
+  ok(
+    allJs.includes('/current.json'),
+    'client JS has the retired-version current.json fallback',
+  );
 } else {
-  ok(allJs.includes('/data/'), 'client JS falls back to local /data/');
+  // The bundler can remove the version lookup when DATA_BASE is empty.
+  ok(/["'`]\/data\//.test(allJs), 'client JS uses root-relative /data/ URLs');
+  ok(!allJs.includes('data.cdn.huanxiang.io/v1/'), 'local build uses no versioned data CDN');
 }
-ok(
-  allJs.includes('/current.json'),
-  'client JS has the retired-version current.json fallback',
-);
 ok(home.includes(`src="/_astro/${mainJs}"`) || home.includes(`src=/_astro/${mainJs}`), 'home loads client JS');
 const cssRef = home.match(/href="(\/_astro\/[^"]+\.css)"/);
 ok(!!cssRef && exists(cssRef[1].slice(1)), 'home CSS asset exists');

@@ -58,7 +58,7 @@ jobs:
           set -e
           if [ "$code" -eq 2 ]; then
             echo "::warning::Site charset changed; regenerating Shippori subsets for this build. Run python3 scripts/generate-font-subsets.py locally and commit the result."
-            pip install --quiet fonttools==4.46.0 brotli==1.1.0
+            pip install --quiet fonttools==4.69.1 brotli==1.2.1
             python3 scripts/generate-font-subsets.py
           elif [ "$code" -ne 0 ]; then
             exit "$code"
