@@ -602,6 +602,143 @@ await page.waitForTimeout(600);
 const filteredCount = await page.locator('.newscard').count();
 ok(filteredCount > 0 && filteredCount <= 30, `news cat+region filter (${filteredCount} cards)`);
 
+/* ---- news year as third filter dimension ---- */
+/* Year row stays visible in filtered views; picking a year keeps
+   category + region and lands in the shareable query state. */
+ok(
+  await page.evaluate(
+    () => !document.querySelector('[data-newsyears]').hidden,
+  ),
+  'news year row visible in filtered view',
+);
+await page.click('[data-newsyears] summary');
+await page.click('[data-newsyears] a[data-year="2025"]');
+await page.waitForFunction(
+  () =>
+    location.search.includes('cat=goods') &&
+    location.search.includes('region=cn') &&
+    location.search.includes('year=2025'),
+  null,
+  { timeout: 15000 },
+);
+await page.waitForTimeout(600);
+ok(
+  await page.evaluate(() => {
+    const dates = [...document.querySelectorAll('.newscard')].map((c) => c.querySelector('time[datetime]')).filter(Boolean);
+    return (
+      dates.length > 0 &&
+      dates.every((d) => d.getAttribute('datetime').startsWith('2025-'))
+    );
+  }),
+  'news cat+region+year filter shows only that year',
+);
+ok(
+  (await page.locator('[data-yearcurrent]').textContent()) === '2025',
+  'news year summary shows selected year',
+);
+/* Changing region keeps the year. */
+await page.click('button[data-regionfilter="hk"]');
+await page.waitForFunction(
+  () =>
+    location.search.includes('region=hk') &&
+    location.search.includes('year=2025'),
+  null,
+  { timeout: 15000 },
+);
+await page.waitForTimeout(600);
+ok(true, 'news region change keeps year filter');
+/* Clearing the year keeps category + region. */
+await page.click('[data-newsyears] summary');
+await page.click('[data-newsyears] a[data-year="all"]');
+await page.waitForFunction(
+  () =>
+    location.search.includes('cat=goods') &&
+    location.search.includes('region=hk') &&
+    location.search.includes('year=all'),
+  null,
+  { timeout: 15000 },
+);
+await page.waitForTimeout(600);
+ok(true, 'news clearing year keeps cat+region filter');
+/* Empty combination: clear empty state, zero count, dimmed year. */
+await goto('/news/?cat=all&region=hk&year=2008&page=1');
+await page.waitForFunction(
+  () => !document.querySelector('[data-newsempty]').hidden,
+  null,
+  { timeout: 15000 },
+);
+ok(
+  (await page.locator('#newsTotal').textContent()) === '0' &&
+    (await page.locator('.newscard').count()) === 0,
+  'news empty year combination shows empty state and zero count',
+);
+await page.click('[data-newsyears] summary');
+ok(
+  await page.evaluate(() => {
+    const chip = document.querySelector(
+      '[data-newsyears] a[data-year="2008"]',
+    );
+    return (
+      chip.classList.contains('yearempty') &&
+      chip.textContent.includes('· 0')
+    );
+  }),
+  'news empty year chip dimmed with zero count',
+);
+/* Year-only query normalises to the static year start page. */
+const year2025Page = await page.evaluate(
+  () =>
+    document.querySelector('[data-newsyears] a[data-year="2025"]').dataset
+      .yearPage,
+);
+await goto('/news/?year=2025');
+await page.waitForFunction(
+  (p) => location.pathname === `/news/${p}/` && !location.search,
+  year2025Page,
+  { timeout: 15000 },
+);
+ok(true, 'news year-only query normalises to static year page');
+/* Clearing cat+region with a year selected lands on its static
+   page; back restores the filtered state. */
+await goto('/news/?cat=goods&region=all&year=2024&page=1');
+await page.waitForFunction(
+  () => location.search.includes('year=2024'),
+  null,
+  { timeout: 15000 },
+);
+await page.waitForTimeout(600);
+const year2024Page = await page.evaluate(
+  () =>
+    document.querySelector('[data-newsyears] a[data-year="2024"]').dataset
+      .yearPage,
+);
+await page.click('button[data-newsfilter="all"]');
+await page.waitForFunction(
+  (p) => location.pathname === `/news/${p}/` && !location.search,
+  year2024Page,
+  { timeout: 15000 },
+);
+ok(true, 'news clearing cat+region with year lands on static year page');
+await page.goBack();
+await page.waitForFunction(
+  () =>
+    location.search.includes('cat=goods') &&
+    location.search.includes('year=2024'),
+  null,
+  { timeout: 15000 },
+);
+await page.waitForTimeout(600);
+ok(
+  await page.evaluate(() => {
+    const dates = [...document.querySelectorAll('.newscard')].map((c) => c.querySelector('time[datetime]')).filter(Boolean);
+    return (
+      dates.length > 0 &&
+      dates.every((d) => d.getAttribute('datetime').startsWith('2024-'))
+    );
+  }),
+  'news back restores cat+year filtered state',
+);
+
 /* ---- bookmark add + list + export/import ---- */
 await goto('/news/');
 await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });

@@ -333,10 +333,14 @@ export const NEWS_YEAR_STARTS: NewsYearStart[] = newsYearStarts(
   NEWS_PER_PAGE,
 );
 
-/** Year-jump row for the news listing: one static link per year to
+/** Year row for the news listing: one static link per year to
  *  the page where that year starts, so historical records are a
  *  few clicks from the homepage instead of dozens of pager steps.
- *  The current section is the year with the greatest start page
+ *  Year is also the third filter dimension: with a category or
+ *  region selected, the runtime intercepts these links and
+ *  filters by year instead of navigating (data-year); the static
+ *  hrefs stay for the unfiltered jump and for crawlers. The
+ *  current section is the year with the greatest start page
  *  not past `page` (ties mark every year starting on that page).
  *  Hrefs are localised by lib/localize.ts; the client runtime
  *  re-marks the current year as it paginates (data-year-page). */
@@ -346,10 +350,12 @@ export function newsYearNavHtml(page: number): string {
     0,
     ...NEWS_YEAR_STARTS.filter((s) => s.page <= page).map((s) => s.page),
   );
-  const links = NEWS_YEAR_STARTS.map((s) => {
-    const current = s.page === sectionPage ? ' aria-current="true"' : '';
-    return `<a href="${href(s.page)}" data-year="${s.year}" data-year-page="${s.page}"${current}>${s.year}</a>`;
-  }).join('');
+  const links =
+    `<a href="/news/" data-year="all" data-year-page="1"><span data-i18n="nw.yearAll">All years</span></a>` +
+    NEWS_YEAR_STARTS.map((s) => {
+      const current = s.page === sectionPage ? ' aria-current="true"' : '';
+      return `<a href="${href(s.page)}" data-year="${s.year}" data-year-page="${s.page}"${current}>${s.year}<span data-yearcount></span></a>`;
+    }).join('');
   const currentYears = NEWS_YEAR_STARTS.filter(
     (s) => s.page === sectionPage,
   )

@@ -13,7 +13,7 @@ import path from 'node:path';
 import assert from 'node:assert';
 import { execFileSync } from 'node:child_process';
 import { detailRecordIds } from '../scripts/detail-records.mjs';
-import { newsYearStarts } from '../scripts/news-years.mjs';
+import { newsYearStarts, newsYearRanges } from '../scripts/news-years.mjs';
 
 const D = 'dist';
 let pass = 0;
@@ -214,6 +214,18 @@ ok(
   assert.deepEqual(newsYearStarts([], 30), []);
   pass++;
   console.log('ok - newsYearStarts empty fixture');
+  /* Year ranges: contiguous slices, invalid dates in no year,
+     last year ends at the record count. */
+  assert.deepEqual(newsYearRanges(fixture), [
+    { year: '2026', start: 0, end: 35 },
+    { year: '2025', start: 35, end: 45 },
+    { year: '2024', start: 45, end: 46 },
+  ]);
+  pass++;
+  console.log('ok - newsYearRanges contiguous slice fixture');
+  assert.deepEqual(newsYearRanges([]), []);
+  pass++;
+  console.log('ok - newsYearRanges empty fixture');
 
   /* Expected starts derived from the data in listing order
      (publishedAt desc, id desc — lib/news.ts loadNews). */
@@ -306,6 +318,62 @@ ok(
       `<span data-yearcurrent>${deepCurrent.join(' / ')}</span>`,
     ),
     `zh-Hant news page ${deep.page} summary shows current year section`,
+  );
+
+  /* Year as third filter dimension: All-years chip first, static
+     hrefs kept; shared.json carries only year position ranges
+     (no third set of filter lists), and intersecting a category
+     x region list with a range matches the data-derived count. */
+  const yearAllLabels = JSON.parse(
+    fs.readFileSync('data/i18n/behind-news-quiz.json', 'utf8'),
+  )['nw.yearAll'];
+  for (const lang of LANGS) {
+    const html = read(`${prefix(lang)}news/index.html`);
+    ok(
+      html.includes(
+        `<a href="/${prefix(lang)}news/" data-year="all" data-year-page="1"><span>${yearAllLabels[labelIndex[lang]]}</span></a>`,
+      ),
+      `${lang} news year row All-years chip with localised label`,
+    );
+  }
+  const shared = JSON.parse(read('data/list/news/shared.json'));
+  const expectedRanges = Object.fromEntries(
+    newsYearRanges(records.map((r) => r.publishedAt)).map((r) => [
+      r.year,
+      [r.start, r.end],
+    ]),
+  );
+  ok(
+    JSON.stringify(shared.years) === JSON.stringify(expectedRanges),
+    'news shared.json year ranges match data-derived slices',
+  );
+  ok(
+    Object.keys(shared.filters).length === 8 * 8,
+    'news filters stay category x region only (no year dimension lists)',
+  );
+  const inRange = (positions, [start, end]) =>
+    positions.filter((p) => p >= start && p < end).length;
+  const goodsYear = expectedYears[1].year;
+  ok(
+    inRange(shared.filters['goods-all'], shared.years[goodsYear]) ===
+      records.filter(
+        (r) =>
+          r.category === 'goods' &&
+          String(r.publishedAt).slice(0, 4) === goodsYear,
+      ).length,
+    `news goods x ${goodsYear} range intersection matches data count`,
+  );
+  const emptyYear = Object.keys(shared.years).find(
+    (y) => inRange(shared.filters['all-hk'], shared.years[y]) === 0,
+  );
+  ok(
+    emptyYear != null &&
+      records.every(
+        (r) =>
+          !r.regions.includes('hk') ||
+          String(r.publishedAt).slice(0, 4) !== emptyYear,
+      ),
+    `news hk x ${emptyYear} is a real empty combination`,
   );
 
   /* Pager jumps: boundaries disabled, in-range targets exact.
