@@ -288,9 +288,14 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 .sitepanel p{margin:0;color:var(--mut);max-width:860px}
 .sitebtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .sitebtns .gotobtn{margin-top:0}
-.sitebtns .gotobtn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc-dim)}
-.sitebtns .gotobtn.ghost:hover,.sitebtns .gotobtn.ghost:focus-visible{color:var(--amber);border-color:var(--amber)}
-.sitebtns .gotobtn.ghost:active{background:rgba(255,123,0,.18);color:var(--amber);border-color:var(--amber)}
+/* Ghost goto buttons are ghost everywhere, not only inside
+   .sitebtns: homenews-head/about/sources instances sit outside
+   that container and previously fell back to solid orange with
+   the global a:hover green text on tap. Specificity (0-2-0 and
+   up) beats .gotobtn, .gotobtn:hover and a:hover. */
+.gotobtn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc-dim)}
+.gotobtn.ghost:hover,.gotobtn.ghost:focus-visible{background:transparent;color:var(--amber);border-color:var(--amber)}
+.gotobtn.ghost:active{background:rgba(255,123,0,.18);color:var(--amber);border-color:var(--amber)}
 .footlink{display:inline-block;margin-top:10px;background:none;border:0;padding:6px 0;color:var(--acc);font:inherit;font-weight:700;cursor:pointer}
 .footlink:hover{color:var(--amber)}
 
@@ -491,7 +496,7 @@ details.ep figure img{aspect-ratio:16/9;object-fit:cover;object-position:center 
 /* ---------- Manga and spin-offs / where to watch ---------- */
 .gotobtn{background:var(--acc);color:#000;border:0;clip-path:var(--cut-sm);
   padding:11px 20px;font-size:15px;font-weight:700;min-height:46px;letter-spacing:.05em;margin-top:12px}
-.gotobtn:hover{background:var(--amber)}
+.gotobtn:not(.ghost):hover{background:var(--amber)}
 /* Explicit link states: black text in every state, so the global
    a:hover green can never reach a solid orange button; pressed
    darkens slightly instead of matching hover. */
@@ -752,6 +757,28 @@ html[lang="en"] nav.mainnav .row :is(button,a){letter-spacing:.02em}
 .cardactions .bmbtn{min-height:32px;padding:4px 11px;font-family:var(--mono);
   font-size:calc(12px*var(--fscale,1));letter-spacing:.1em}
 .cardactions .bmbtn .star{font-size:calc(13px*var(--fscale,1));margin-right:4px}
+/* Saved toast: fixed above the mobile bottom nav (and sub-nav),
+   centred inset on phones, centred on desktop. Below the report
+   modal (120), lightbox (200) and share modal (1200). */
+.bmtoast{position:fixed;left:14px;right:14px;bottom:calc(78px + var(--safe-b));z-index:96;
+  display:flex;align-items:stretch;max-width:520px;margin:0 auto;
+  background:rgba(5,5,5,.96);border:1px solid var(--acc);clip-path:var(--cut-sm);
+  box-shadow:0 8px 28px rgba(0,0,0,.6);animation:bmtoast-in .18s ease-out}
+body.has-sub .bmtoast{bottom:calc(124px + var(--safe-b))}
+@keyframes bmtoast-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.bmtoast{animation:none}}
+@media(min-width:861px){.bmtoast,body.has-sub .bmtoast{bottom:24px}}
+.bmtoast-link{flex:1 1 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;
+  min-height:52px;padding:10px 6px 10px 16px;text-decoration:none;font-family:var(--mono);
+  font-size:14px;font-weight:700;letter-spacing:.06em}
+.bmtoast-saved{color:var(--acc);white-space:nowrap}
+.bmtoast-action{color:var(--ink);text-align:right}
+.bmtoast-link:hover .bmtoast-action,.bmtoast-link:focus-visible .bmtoast-action{color:var(--amber)}
+.bmtoast-close{flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:44px;
+  background:none;border:0;color:var(--mut);cursor:pointer}
+.bmtoast-close svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;
+  stroke-linecap:square}
+.bmtoast-close:hover,.bmtoast-close:focus-visible{color:var(--acc)}
 .bmtoolbar{flex:0 0 auto;display:flex;align-items:center;gap:7px;background:var(--chip);color:var(--ink);
   border:1px solid var(--line);clip-path:var(--cut-sm);padding:8px 12px;min-height:44px;
   font-size:14px;font-weight:700;letter-spacing:.08em}
