@@ -11,7 +11,7 @@
  * the client boot entry): pages are server-rendered in the URL's
  * language (lib/localize.ts), so the browser only translates
  * dynamic regions — shell, search, report, bookmarks, news pager.
- * Quiz/graph strings register themselves when their chunks load;
+ * The quiz fetches a localized bank and the graph registers its strings;
  * content strings arrive with the next locale page on language
  * switch. Bundling the full corpus shipped ~2.2 MB of JSON to
  * every visitor (Lighthouse performance 42); bundling all eight
@@ -39,7 +39,7 @@ export type LangDict = Record<string, string>;
 
 const DICT: Record<string, LocalizedText | string> = {};
 
-/** Merge page-scoped strings (quiz/graph chunks) into the dictionary. */
+/** Merge page-scoped strings into the dictionary. */
 export function registerExtraDict(extra: Dict | undefined): void {
   if (extra) Object.assign(DICT, extra);
 }

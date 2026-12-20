@@ -3193,8 +3193,7 @@ export function initPageRuntime(
      blocks shuffle per visit. */
   initDetailSidebar(disposers);
 
-  /* Relationship graph + quiz: lazy chunks (with their qz/gr
-     dictionaries) only on pages that contain them. */
+  /* Load the relationship graph and quiz only on pages that use them. */
   let lazyDisposed = false;
   disposers.push(() => {
     lazyDisposed = true;

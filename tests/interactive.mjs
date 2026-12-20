@@ -953,12 +953,25 @@ ok(
 
 /* ---- quiz ---- */
 await goto('/quiz/');
-await page.waitForSelector('#quizbody button', { timeout: 15000 });
-const quizButtons = await page.locator('#quizbody button').count();
-ok(quizButtons > 0, `quiz renders options (${quizButtons})`);
-await page.locator('#quizbody button').first().click();
-await page.waitForTimeout(600);
-ok(true, 'quiz answer clickable');
+const quizAction = (name) => page.locator(`#quizbody [data-action="${name}"]`);
+await quizAction('mode:full').click();
+const firstQuestion = await page.locator('#quizbody .quizq').innerText();
+await page.locator('#quizbody [data-opt]').first().click();
+ok(await page.locator('#quizfeed').isVisible(), 'quiz shows feedback');
+await quizAction('home').click();
+await page.reload();
+await quizAction('resume:full').click();
+ok(
+  await page.locator('#quizfeed').isVisible() &&
+    (await page.locator('#quizbody .quizq').innerText()) === firstQuestion,
+  'quiz restores answered question after reload',
+);
+await quizAction('next').click();
+ok(
+  (await page.locator('#quizbody .quizq').innerText()) !== firstQuestion,
+  'quiz advances after resuming',
+);
+await quizAction('home').click();
 
 /* ---- relationship graph ---- */
 await goto('/people/');

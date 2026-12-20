@@ -510,6 +510,27 @@ ok(
     page.match(/name="description" content="([^"]*)"/)?.[1] ?? '';
   ok(desc.length > 0 && desc.length <= 160, 'English meta description <=160');
 }
+/* Quiz progress uses the same question and option IDs in every language. */
+{
+  let expectedSignature;
+  for (const lang of LANGS) {
+    const { questions, labels } = JSON.parse(read(`data/quiz/${lang}.json`));
+    const signature = JSON.stringify(
+      questions.map(({ id, kind, correct, stage }) => [id, kind, correct, stage]),
+    );
+    expectedSignature ??= signature;
+    ok(
+      questions.length === 300 && signature === expectedSignature,
+      `quiz IDs, answer keys and viewing stages consistent in ${lang}`,
+    );
+    ok(
+      questions.every((q) =>
+        labels[q.cat] && labels[q.kind] && exists(prefix(lang) + q.path.slice(1) + 'index.html'),
+      ),
+      `quiz topics, formats and archive links resolve in ${lang}`,
+    );
+  }
+}
 ok(exists('data/side/en/news.json'), 'side pool news en');
 ok(
   JSON.parse(read('data/side/en/news.json')).length <= 6,

@@ -88,7 +88,7 @@ for (const record of collab) {
   }
 }
 
-function dictValue(key: string, lang: Lang): string | null {
+export function dictValue(key: string, lang: Lang): string | null {
   const entry = DICT[key];
   if (!entry) return null;
   return entry[langIndex(lang)] || entry[langIndex(DEFAULT_LANG)] || '';

@@ -16,7 +16,7 @@
  *     (server-side shell rendering only; never bundled to client)
  *   data/i18n-runtime/<lang>.json — same keys, one language,
  *     dynamically imported by the client boot entry
- *   data/i18n-quiz.json    — qz.* keys, loaded with the quiz chunk
+ *   Quiz strings are emitted by src/pages/data/quiz/[lang].json.ts.
  *   data/i18n-graph.json   — gr.* keys, loaded with the graph chunk
  *   public/data/bookmarks/ids.json — bookmarkable ids, fetched
  *     lazily from the data CDN (not bundled)
@@ -39,12 +39,10 @@ const RUNTIME_PREFIXES = new Set([
   'ui', 'rp', 'bm', 'cat', 'sub', 'nav', 'seg', 'name', 'aria', 'h', 'date',
 ]);
 const runtime = {};
-const quiz = {};
 const graph = {};
 for (const [key, value] of Object.entries(all)) {
   const prefix = key.split('.')[0];
-  if (prefix === 'qz') quiz[key] = value;
-  else if (prefix === 'gr') graph[key] = value;
+  if (prefix === 'gr') graph[key] = value;
   else if (
     RUNTIME_PREFIXES.has(prefix) ||
     (key.startsWith('nw.') && !key.startsWith('nw.r.'))
@@ -66,7 +64,6 @@ console.log(`bookmarks/ids.json: ${bookmarkIds.length} ids`);
 
 for (const [name, dict] of [
   ['i18n-runtime.json', runtime],
-  ['i18n-quiz.json', quiz],
   ['i18n-graph.json', graph],
 ]) {
   fs.writeFileSync(

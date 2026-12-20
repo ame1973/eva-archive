@@ -1,267 +1,590 @@
-/**
- * EVA quiz — port of the quiz section of the original js/app.js.
- * Question index: data/quiz.json (from data/quiz.js); question text
- * lives in the i18n dictionaries. State is module-level so progress
- * survives route changes, as it did across view switches originally.
- */
-import quizData from '../data/quiz.json';
-import quizDict from '../data/i18n-quiz.json';
-import { esc, eva, t } from './eva';
-import { registerExtraDict, type Dict } from './i18n';
-
-/* qz strings ship with this chunk only (see lib/i18n.ts). */
-registerExtraDict(quizDict as unknown as Dict);
+import { escHtml as esc, eva, t } from './eva';
+import { localizedPath, type Lang } from './locale';
+import { fetchDataJson } from './data-base';
 import { openShare } from './share';
-import { EXT_ARROW_SVG } from './icons';
-import { localizedPath } from './locale';
+import { categories, modes, stages, type Mode, type Question, type QuizData } from './quiz/types';
+import {
+  advance,
+  answer,
+  current,
+  ended,
+  finish,
+  pool,
+  readProfile,
+  shuffled,
+  start,
+  slot,
+  storageKey,
+  summarize,
+  sync,
+  today,
+  type Profile,
+  type RecordCard,
+  type Session,
+} from './quiz/session';
+import { playMelody, saveCard } from './quiz/media';
+import '../src/styles/quiz.css';
 
-interface QuizQuestion {
-  cat: string;
-  k: string;
-  a: number;
-  lv: number;
+const clock = (n: number) => Math.floor(n / 60) + ':' + String(n % 60).padStart(2, '0');
+const grades = ['SSS', 'SS', 'S', 'A', 'B', 'C', 'D', 'E'];
+const thresholds = [100, 95, 90, 80, 70, 60, 40, 0];
+
+function button(action: string, label: string, style = '', disabled = false) {
+  return `<button type="button" data-action="${esc(action)}" class="${style}" ${disabled ? 'disabled' : ''}>${label}</button>`;
 }
-interface QuizItem {
-  cat: string;
-  k: string;
-  lv: number;
-  opts: number[];
-  ans: number;
-}
-
-const QUIZ = quizData as QuizQuestion[];
-const QUIZCATS: Record<string, string> = {
-  mix: 'ui.quizCatMix',
-  ep: 'ui.quizCatEp',
-  people: 'ui.quizCatPeople',
-  angel: 'ui.quizCatAngel',
-};
-
-let quizCat = 'mix';
-let quizLv = 0;
-let quizShuffle = false;
-let quizList: QuizItem[] = [];
-let quizIdx = 0;
-let quizScore = 0;
-let quizAnswered = false;
-let quizLastAnswer = -1;
-let quizFinished = false;
-let started = false;
-
-function quizPool(): QuizQuestion[] {
-  return QUIZ.filter(
-    (q) => (quizCat === 'mix' || q.cat === quizCat) && (quizLv === 0 || q.lv === quizLv),
-  );
+function metric(name: string, value: string | number) {
+  return `<div><small>${name}</small><strong>${value}</strong></div>`;
 }
 
-function shuffledArr<T>(arr: T[]): T[] {
-  const a = arr.slice();
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-
-/** Initialise the quiz if present on this page. Returns a cleanup fn. */
 export function initQuiz(): () => void {
-  const quizBody = document.getElementById('quizbody');
-  const quizProg = document.getElementById('quizprog');
-  const quizScoreEl = document.getElementById('quizscore');
-  const quizBar = document.getElementById('quizbarfill');
-  const quizCatLabel = document.getElementById('quizcat-label');
-  const quizShuffleBtn = document.getElementById('quizShuffleBtn');
-  const quizShuffleState = document.getElementById('quizShuffleState');
-  const quizPoolInfo = document.getElementById('quizPoolInfo');
-  if (!quizBody || !quizProg || !quizScoreEl || !quizBar || !quizCatLabel) {
-    return () => {};
-  }
+  const root = document.querySelector<HTMLElement>('#quizbody')!;
+  const abort = new AbortController();
+  const events = { signal: abort.signal };
+  let data: QuizData;
+  let bank: Map<string, Question>;
+  let profile: Profile;
+  let language: Lang;
+  let request = 0;
+  let volatile = false;
+  let run: Session | undefined;
+  let result: RecordCard | undefined;
+  let awards: number[] = [];
+  let page = 'dashboard';
+  let personality = 0;
+  let traits: number[] = [];
+  let sound: AudioContext | undefined;
+  let shareLines: string[] = [];
+  const label = (key: string) => esc(data.labels[key]);
+  const back = () => button('home', '‹ ' + label('back'), 'q-back');
+  const rank = (card: RecordCard) => thresholds.findIndex((min) => sync(card) >= min);
+  const quantity = (count: number) => label('quantity').replace('{n}', String(count));
+  const visibleStage = () => (eva.showSpoilers ? profile.settings.stage : 0);
 
-  function updateQuizControls(): void {
-    document.querySelectorAll('.seg button[data-quizcat]').forEach((b) => {
-      b.setAttribute(
-        'aria-pressed',
-        b.getAttribute('data-quizcat') === quizCat ? 'true' : 'false',
-      );
-    });
-    document.querySelectorAll('.seg button[data-quizlv]').forEach((b) => {
-      b.setAttribute(
-        'aria-pressed',
-        parseInt(b.getAttribute('data-quizlv')!, 10) === quizLv ? 'true' : 'false',
-      );
-    });
-    if (quizShuffleBtn) {
-      quizShuffleBtn.setAttribute('aria-pressed', quizShuffle ? 'true' : 'false');
-      quizShuffleBtn.textContent = t(quizShuffle ? 'qz.shuffleOff' : 'qz.shuffleOn');
-    }
-    if (quizShuffleState) {
-      quizShuffleState.textContent = t(
-        quizShuffle ? 'qz.shuffleStateOn' : 'qz.shuffleStateOff',
-      );
-    }
-    if (quizPoolInfo) {
-      quizPoolInfo.textContent = t('qz.poolInfo', { n: quizPool().length });
+  function save() {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(profile));
+      volatile = false;
+    } catch {
+      volatile = true;
     }
   }
-
-  function startQuiz(cat?: string): void {
-    if (cat) quizCat = cat;
-    quizFinished = false;
-    quizLastAnswer = -1;
-    const pool = quizPool();
-    const picked = quizShuffle
-      ? shuffledArr(pool).slice(0, Math.min(10, pool.length))
-      : pool;
-    quizList = picked.map((q) => {
-      const opts = quizShuffle ? shuffledArr([0, 1, 2, 3]) : [0, 1, 2, 3];
-      return { cat: q.cat, k: q.k, lv: q.lv, opts, ans: opts.indexOf(q.a) };
-    });
-    quizIdx = 0;
-    quizScore = 0;
-    started = true;
-    updateQuizControls();
-    renderQuizQ();
-  }
-
-  function quizMetaLabel(): void {
-    const lvName = quizLv === 0 ? t('qz.lvAll') : t('qz.lv' + quizLv);
-    quizCatLabel!.textContent =
-      t('ui.quizSystem') + ' // ' + t(QUIZCATS[quizCat]) + ' // ' +
-      t('ui.quizDiff', { lv: lvName });
-  }
-
-  function renderQuizQ(): void {
-    quizAnswered = false;
-    const q = quizList[quizIdx];
-    quizMetaLabel();
-    quizProg!.textContent = t('ui.quizProgress', { i: quizIdx + 1, n: quizList.length });
-    quizScoreEl!.textContent = t('ui.quizScore', { s: quizScore });
-    quizBar!.style.width = (quizIdx / quizList.length) * 100 + '%';
-    let html = '<p class="quizq">' + esc(t(q.k + '.q')) + '</p><div class="quizopts">';
-    q.opts.forEach((oi, i) => {
-      html +=
-        '<button data-opt="' + i + '">' + 'ABCD'[i] + '. ' +
-        esc(t(q.k + '.o' + (oi + 1))) + '</button>';
-    });
-    html += '</div><div class="quizfeed" id="quizfeed" hidden></div>';
-    quizBody!.innerHTML = html;
-    quizBody!.querySelectorAll('button[data-opt]').forEach((b) => {
-      b.addEventListener('click', () =>
-        answerQuiz(parseInt(b.getAttribute('data-opt')!, 10)),
-      );
-    });
-  }
-
-  function answerQuiz(i: number): void {
-    if (quizAnswered) return;
-    quizAnswered = true;
-    quizLastAnswer = i;
-    const q = quizList[quizIdx];
-    const right = i === q.ans;
-    if (right) quizScore++;
-    quizScoreEl!.textContent = t('ui.quizScore', { s: quizScore });
-    quizBar!.style.width = ((quizIdx + 1) / quizList.length) * 100 + '%';
-    quizBody!.querySelectorAll('button[data-opt]').forEach((b) => {
-      const oi = parseInt(b.getAttribute('data-opt')!, 10);
-      (b as HTMLButtonElement).disabled = true;
-      if (oi === q.ans) b.classList.add('right');
-      else if (oi === i) b.classList.add('wrong');
-    });
-    const feed = document.getElementById('quizfeed')!;
-    const last = quizIdx === quizList.length - 1;
-    feed.innerHTML =
-      '<p class="verdict-line ' + (right ? 'ok' : 'ng') + '">' +
-      esc(right ? t('ui.quizRight') : t('ui.quizWrong', { a: 'ABCD'[q.ans] })) + '</p>' +
-      '<p><b>' + esc(t('ui.quizWhy')) + '</b>' + esc(t(q.k + '.why')) + '</p>' +
-      '<p><b>' + esc(t('ui.quizSrc')) + '</b>' + esc(t(q.k + '.src')) + '</p>' +
-      '<button class="quiznext" id="quiznext">' +
-      esc(last ? t('ui.quizResultBtn') : t('ui.quizNext')) + '</button>';
-    feed.hidden = false;
-    document.getElementById('quiznext')!.addEventListener('click', () => {
-      quizIdx++;
-      if (quizIdx >= quizList.length) renderQuizResult();
-      else renderQuizQ();
-    });
-  }
-
-  function renderQuizResult(): void {
-    quizFinished = true;
-    quizMetaLabel();
-    quizProg!.textContent = t('ui.quizDone');
-    quizScoreEl!.textContent = t('ui.quizScoreTotal', { s: quizScore, n: quizList.length });
-    quizBar!.style.width = '100%';
-    const pct = quizList.length ? quizScore / quizList.length : 0;
-    let msg: string;
-    if (pct === 1) msg = t('qz.resPerfect');
-    else if (pct >= 0.75) msg = t('qz.resGood');
-    else if (pct >= 0.5) msg = t('qz.resPass');
-    else msg = t('qz.resLow');
-    quizBody!.innerHTML =
-      '<div class="quizresult"><div class="big-score">' + quizScore + ' / ' +
-      quizList.length + '</div><p>' + esc(msg) +
-      '</p><button class="quiznext" id="quizrestart">' +
-      esc(t(quizShuffle ? 'qz.reshuffle' : 'ui.quizRestart')) +
-      '</button> <button class="sharebtn" id="quizshare">&gt; ' +
-      esc(t('qz.shareResult')) + ' ' + EXT_ARROW_SVG + '</button></div>';
-    document
-      .getElementById('quizrestart')!
-      .addEventListener('click', () => startQuiz());
-    document.getElementById('quizshare')!.addEventListener('click', () => {
-      const score = quizScore + ' / ' + quizList.length;
-      void openShare({
-        section: 'quiz',
-        title: score,
-        excerpt: msg,
-        quote: score,
-        image: null,
-        url: 'https://eva.huanxiang.io' + localizedPath('/quiz/', eva.lang),
-      });
-    });
-  }
-
-  document.querySelectorAll('.seg button[data-quizcat]').forEach((b) => {
-    b.addEventListener('click', () => startQuiz(b.getAttribute('data-quizcat')!));
-  });
-  document.querySelectorAll('.seg button[data-quizlv]').forEach((b) => {
-    b.addEventListener('click', () => {
-      quizLv = parseInt(b.getAttribute('data-quizlv')!, 10);
-      startQuiz();
-    });
-  });
-  if (quizShuffleBtn) {
-    quizShuffleBtn.addEventListener('click', () => {
-      quizShuffle = !quizShuffle;
-      startQuiz();
-    });
-  }
-
-  const onLang = () => {
-    updateQuizControls();
-    if (quizFinished) renderQuizResult();
-    else if (quizList.length) {
-      const wasAnswered = quizAnswered;
-      const lastAns = quizLastAnswer;
-      if (wasAnswered && lastAns === quizList[quizIdx].ans) quizScore--;
-      renderQuizQ();
-      if (wasAnswered && lastAns >= 0) answerQuiz(lastAns);
+  function suspend() {
+    if (run && !result && run.mode !== 'timed') {
+      run.elapsed += Date.now() - run.start;
+      run.start = Date.now();
     }
-  };
-  eva.onLangCallbacks.add(onLang);
-
-  if (!started) startQuiz('mix');
-  else {
-    updateQuizControls();
-    if (quizFinished) renderQuizResult();
-    else {
-      const wasAnswered = quizAnswered;
-      const lastAns = quizLastAnswer;
-      if (wasAnswered && lastAns === quizList[quizIdx].ans) quizScore--;
-      renderQuizQ();
-      if (wasAnswered && lastAns >= 0) answerQuiz(lastAns);
-    }
+    save();
   }
 
+  function select(
+    field: string,
+    caption: string,
+    keys: readonly string[],
+    value: string | number,
+    optionText = label,
+    numeric = false,
+  ) {
+    return `<label class="q-field">${label(caption)}
+      <select data-field="${field}">${keys
+        .map((k, i) => {
+          const v = String(numeric ? i : k);
+          return `<option value="${esc(v)}" ${String(value) === v ? 'selected' : ''}>${optionText(k)}</option>`;
+        })
+        .join('')}</select></label>`;
+  }
+  function available(mode: Mode) {
+    return pool(mode, data.questions, profile);
+  }
+  function pending(mode: Mode) {
+    const item = profile.runs[slot(mode, visibleStage())];
+    if (!item || (mode === 'daily' && item.date !== today())) return;
+    return item;
+  }
+  function dashboard() {
+    const s = profile.settings;
+    const kinds = ['any', ...new Set(data.questions.map((q) => q.kind))];
+    const count = available('practice').length;
+    const amount = Math.min(s.count || count, count);
+    const daily = profile.history.find(
+      (c) => c.mode === 'daily' && c.date === today() && c.stage === s.stage,
+    );
+    const resume = (mode: Mode) => {
+      const item = pending(mode);
+      return item ? label('resume') + ' · ' + item.answers.length + ' / ' + item.ids.length : '';
+    };
+    const tiles = modes
+      .slice(2)
+      .map((mode) => {
+        const n = available(mode).length;
+        const size = mode === 'exam' ? Math.min(30, n) : n;
+        const note = resume(mode) || label(mode + 'Info');
+        const action = pending(mode) ? 'resume:' : 'mode:';
+        const badge = mode === 'survival' ? '∞' : mode === 'timed' ? '03:00' : String(size);
+        return button(
+          action + mode,
+          `<span>${label(mode)}<small>${note}</small></span><b>${badge}</b>`,
+          'q-tile',
+          !n && !pending(mode),
+        );
+      })
+      .join('');
+    const paused = pending('practice')
+      ? button('resume:practice', resume('practice'), 'q-resume')
+      : '';
+    return `<div class="q-top">
+        ${select('stage', 'stage', eva.showSpoilers ? stages : stages.slice(0, 1), s.stage, label, true)}
+        <div class="q-stats">${metric(label('best'), profile.best + '%')}${metric(label('total'), profile.total)}
+          ${metric(label('streak'), profile.streak)}${metric(label('badges'), profile.badges.length + ' / 12')}</div>
+      </div>
+      <section class="q-daily">
+        <small>${today()} UTC · ${quantity(10)}</small>
+        <h3>${label('daily')}${daily ? ' · ' + sync(daily) + '%' : ''}</h3>
+        <p>${label('dailyInfo')}</p>
+        ${button('mode:daily', (resume('daily') || label(daily ? 'retry' : 'go')) + ' ›', 'q-primary')}
+      </section>
+      <div class="q-grid">
+        <section class="q-practice">
+          <h3>${label('practice')} <small>${quantity(count)}</small></h3>
+          ${select('category', 'topic', ['mix', ...categories], s.category, (k) => label(k) + ' (' + data.questions.filter((q) => q.stage <= s.stage && (k === 'mix' || k === q.cat)).length + ')')}
+          <div class="q-fields">
+            ${select('level', 'level', ['any', 'lv1', 'lv2', 'lv3', 'lv4'], s.level, label, true)}
+            ${select('count', 'size', ['10', '20', '30', '0'], s.count, (k) => (k === '0' ? label('allCount') : k))}
+          </div>
+          ${select('kind', 'kind', kinds, s.kind)}
+          <label class="q-check"><input type="checkbox" data-field="shuffle" ${s.shuffle ? 'checked' : ''}> ${label('shuffle')}</label>
+          ${paused}
+          ${button('start:practice', count ? label('go') + ' · ' + quantity(amount) + ' ›' : label('none'), 'q-primary', !count)}
+        </section>
+        <section><h3>${label('mode')}</h3><div class="q-tiles">${tiles}</div></section>
+      </div>
+      <div class="q-actions">
+        ${button('badges', label('badges') + ' · ' + profile.badges.length + '/12')}
+        ${button('history', label('history'))}
+        ${button('fun', label('fun') + ' ›')}
+      </div>`;
+  }
+
+  function resource(q: Question) {
+    if (visibleStage() < stages.length - 1) return '';
+    return `<a class="q-link" href="${esc(localizedPath(q.path, language))}" target="_blank" rel="noopener">${label('related')} · ${label(q.cat)} ↗</a>`;
+  }
+  const choiceText = (q: Question, indices: number[]) =>
+    indices
+      .map((n, i) => (q.pairs ? esc(q.pairs[i]) + ' → ' : '') + esc(q.options[n]))
+      .join(q.kind === 'order' ? ' → ' : ' / ');
+
+  function questionView(session: Session) {
+    const q = current(session, bank);
+    const { mode, feedback, answers, selected, hints } = session;
+    const score = summarize(session);
+    const open = mode === 'survival' || mode === 'timed';
+    const chooseMany = ['order', 'pair', 'multi'].includes(q.kind);
+    const index = answers.length + (feedback ? 0 : 1);
+    const needed = q.kind === 'multi' ? 1 : q.correct.length;
+    const hint = q.clues
+      ?.slice(0, hints + 1)
+      .map((c) => '<li>' + esc(c) + '</li>')
+      .join('');
+    const media = q.image
+      ? `<img class="q-photo" src="${esc(q.image)}" alt="${label('image')}">`
+      : q.melody
+        ? button('play', '▶ ' + label('play'))
+        : '';
+    const options = session.order
+      .map((n, i) => {
+        const position = selected.indexOf(n);
+        const state = feedback
+          ? q.correct.includes(n)
+            ? 'right'
+            : position >= 0
+              ? 'wrong'
+              : ''
+          : '';
+        const prefix = position >= 0 && chooseMany ? position + 1 : 'ABCD'[i];
+        return `<button data-opt="${n}" aria-pressed="${position >= 0}" class="${state}" ${feedback ? 'disabled' : ''}>
+        <b>${prefix}</b> ${esc(q.options[n])}</button>`;
+      })
+      .join('');
+    let footer = '';
+    if (feedback) {
+      const right = answers.at(-1)!.right;
+      footer = `<div class="quizfeed" id="quizfeed" tabindex="-1">
+        <p class="verdict-line ${right ? 'ok' : 'ng'}">${right ? esc(t('ui.quizRight')) : label('correct') + ' · ' + choiceText(q, q.correct)}</p>
+        <p>${esc(q.why)}</p><small>${esc(t('ui.quizSrc'))} ${esc(q.source)}</small>
+        <div>${resource(q)}</div>
+        ${button('next', esc(t(ended(session) ? 'ui.quizResultBtn' : 'ui.quizNext')), 'q-primary')}
+      </div>`;
+    } else if (chooseMany) {
+      footer = `<div class="q-actions">${button('clear', label('undo'), '', !selected.length)}
+        ${button('submit', label('send'), 'q-primary', selected.length < needed)}</div>`;
+    }
+    return `<div class="q-actions">${back()}${open ? button('finish', label('endRun')) : ''}</div>
+      <div class="quizbox">
+        <div class="quizmeta"><span>${label(mode)} · ${label(q.cat)} · ${label('lv' + q.level)}</span>
+          <span>${index}${open ? '' : ' / ' + session.ids.length}</span>
+          <span class="score">${label('points')} ${score.points} · ✓ ${score.right}</span>
+          ${mode === 'timed' ? '<strong id="q-time"></strong>' : ''}</div>
+        ${open ? '' : '<progress value="' + answers.length + '" max="' + session.ids.length + '"></progress>'}
+        <small>${label(q.kind)}${q.angel && mode === 'battle' ? ' · #' + q.angel : ''}</small>
+        <h3 class="quizq">${esc(q.prompt)}</h3>
+        ${media}
+        ${q.fallback ? '<details class="q-fallback"><summary>' + label('textHint') + '</summary>' + esc(q.fallback) + '</details>' : ''}
+        ${q.pairs ? '<ol class="q-pairs">' + q.pairs.map((p) => '<li>' + esc(p) + '</li>').join('') + '</ol>' : ''}
+        ${hint ? '<ol>' + hint + '</ol>' + (!feedback && hints < 2 ? button('hint', label('hint') + ' (−1)') : '') : ''}
+        <div class="quizopts">${options}</div>${footer}
+      </div>`;
+  }
+
+  function badgeNames() {
+    return [
+      label('goal0'),
+      label('goal1'),
+      label('sync') + ' ≥ 80%',
+      '100% · ≥ ' + quantity(10),
+      label('angel') + ' 30 / 30',
+      label('exam') + ' ≥ 90%',
+      label('streak') + ' ≥ 20',
+      '30 × ' + label('report'),
+      label('goal8'),
+      '300 / 300',
+      label('goal10'),
+      label('secret') + ' · 100%',
+    ];
+  }
+  function badges() {
+    const goals = badgeNames();
+    return (
+      '<div class="q-medals">' +
+      goals
+        .map(
+          (goal, i) => `<div class="${profile.badges.includes(i) ? 'earned' : ''}">
+      <b>${profile.badges.includes(i) ? '✓' : '◇'} ${label('a' + i)}</b><small>${goal}</small></div>`,
+        )
+        .join('') +
+      '</div>'
+    );
+  }
+  function history() {
+    return (
+      profile.history
+        .map(
+          (card) => `<div class="q-row"><span>${esc(card.date)} · ${label(card.mode)}</span>
+      <strong>${card.right}/${card.total} · ${sync(card)}% · ${clock(card.seconds)}</strong></div>`,
+        )
+        .join('') || label('empty')
+    );
+  }
+  function report(card: RecordCard, session: Session) {
+    const pct = sync(card);
+    const grade = grades[rank(card)] + ' · ' + label('rank' + rank(card));
+    const stats = categories
+      .map((cat) => {
+        const list = session.answers.filter((a) => bank.get(a.id)?.cat === cat);
+        const right = list.filter((a) => a.right).length;
+        if (!list.length) return '';
+        return `<div class="q-breakdown"><span>${label(cat)}</span><progress value="${right}" max="${list.length}"></progress><b>${right}/${list.length}</b></div>`;
+      })
+      .join('');
+    const misses = session.answers.filter((a) => !a.right);
+    const reading = new Map<string, Question>();
+    for (const miss of misses) {
+      const q = bank.get(miss.id)!;
+      if (!reading.has(q.cat)) reading.set(q.cat, q);
+    }
+    const recommendations = [...reading.values()].map(resource).filter(Boolean);
+    const review = misses
+      .map((a) => {
+        const q = bank.get(a.id)!;
+        return `<article><h4>${esc(q.prompt)}</h4><p>${label('yours')} · ${choiceText(q, a.choice)}</p>
+        <p><b>${label('correct')} · ${choiceText(q, q.correct)}</b></p><p>${esc(q.why)}</p>${resource(q)}</article>`;
+      })
+      .join('');
+    const votes = ['MELCHIOR', 'BALTHASAR', 'CASPER']
+      .map((name, i) => metric(name, label(pct >= [50, 60, 80][i] ? 'yes' : 'no')))
+      .join('');
+    shareLines = [
+      data.labels[card.mode],
+      pct + '%',
+      grades[rank(card)] + ' · ' + data.labels['rank' + rank(card)],
+      card.right + ' / ' + card.total + '   ·   ' + clock(card.seconds),
+    ];
+    return `${back()}<section class="quizbox quizresult">
+      <small>${label(card.mode)} // ${label('report')}</small>
+      <div class="big-score">${pct}%</div><h3>${grade}</h3>
+      <div class="q-stats">${metric(label('correct'), card.right + '/' + card.total)}${metric(label('time'), clock(card.seconds))}
+        ${metric(label('streak'), card.streak)}${metric(label('points'), card.points)}${metric(label('best'), profile.best + '%')}</div>
+      ${stats}
+      <div class="q-stats q-votes">${votes}</div><h3>${label(pct >= 60 ? 'deploy' : 'train')}</h3>
+      ${awards.map((i) => '<span class="q-award">✦ ' + label('a' + i) + '</span>').join('')}
+      ${recommendations.length ? '<div class="q-actions">' + recommendations.join('') + '</div>' : ''}
+      ${review ? '<details class="q-review"><summary>' + label('wrong') + ' · ' + misses.length + '</summary>' + review + '</details>' : ''}
+      <div class="q-actions">${button('start:' + card.mode, label('retry'), 'q-primary', !available(card.mode).length)}
+        ${misses.length ? button('start:review', label('review')) : ''}${sharing()}</div></section>`;
+  }
+  function sharing() {
+    return button('download', label('download')) + button('share', label('share') + ' ↗');
+  }
+  function fun() {
+    const availableTests = visibleStage() >= 6 ? 6 : visibleStage() >= 3 ? 5 : 4;
+    return (
+      '<div class="q-tiles">' +
+      Array.from({ length: availableTests }, (_, i) =>
+        button('test:' + i, label('p' + i) + ' ›', 'q-tile'),
+      ).join('') +
+      '</div>'
+    );
+  }
+  function scenario() {
+    const title = label('p' + personality);
+    if (traits.length === 5) {
+      const counts = [0, 1, 2].map((i) => traits.filter((x) => x === i).length);
+      const winner = traits.find((n) => counts[n] === Math.max(...counts))!;
+      const value = data.labels['r' + personality].split('／')[winner];
+      shareLines = [data.labels['p' + personality], value, data.labels.fun, 'EVA Archive'];
+      return `${back()}<div class="quizbox quizresult"><small>${title}</small><h3>${esc(value)}</h3>
+        <p>${label('trait' + winner)}</p><div class="q-actions">${button('fun', label('fun'))}${sharing()}</div></div>`;
+    }
+    const i = (traits.length + personality + 7) % 8;
+    const prompt = traits.length === 0 ? 'self' + personality : 's' + i;
+    const options = data.labels[traits.length === 0 ? 'prefs' + personality : 'o' + i].split('／');
+    return `${back()}<div class="quizbox"><small>${title} · ${traits.length + 1} / 5</small>
+      <h3 class="quizq">${label(prompt)}</h3><div class="quizopts">${shuffled([0, 1, 2], i + 40)
+        .map((n) => button('trait:' + n, esc(options[n])))
+        .join('')}</div></div>`;
+  }
+
+  function render(focus = true) {
+    const focused = document.activeElement as HTMLElement | null;
+    const field = focused?.dataset.field;
+    const opt = focused?.dataset.opt;
+    const panels: Record<string, () => string> = { history, badges, fun };
+    let html: string;
+    if (page === 'question' && run) html = questionView(run);
+    else if (result && run) html = report(result, run);
+    else if (page === 'scenario') html = scenario();
+    else if (panels[page]) html = back() + '<h3>' + label(page) + '</h3>' + panels[page]();
+    else html = dashboard();
+    root.innerHTML = (volatile ? '<p role="status">' + label('volatile') + '</p>' : '') + html;
+    root.setAttribute('aria-busy', 'false');
+    const img = root.querySelector('img');
+    if (img)
+      img.onerror = () => {
+        img.hidden = true;
+        const details = root.querySelector('details');
+        if (details) details.open = true;
+      };
+    if (focus) {
+      const target = root.querySelector<HTMLElement>('#quizfeed') || root;
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ block: 'start', behavior: 'instant' });
+    } else if (field || opt) {
+      root
+        .querySelector<HTMLElement>(
+          field ? '[data-field="' + field + '"]' : '[data-opt="' + opt + '"]',
+        )
+        ?.focus({ preventScroll: true });
+    }
+    tick();
+  }
+
+  function complete() {
+    if (!run || result) return;
+    void sound?.close();
+    sound = undefined;
+    const previous = profile.badges.slice();
+    result = finish(profile, run, data.questions);
+    awards = profile.badges.filter((i) => !previous.includes(i));
+    page = 'result';
+    save();
+    render();
+  }
+  function tick() {
+    if (page !== 'question' || run?.mode !== 'timed') return;
+    const left = Math.ceil((run.start + 180000 - Date.now()) / 1000);
+    if (left <= 0) return complete();
+    const timer = root.querySelector('#q-time');
+    if (timer) timer.textContent = clock(left);
+  }
+  function home() {
+    if (run && !result) suspend();
+    void sound?.close();
+    sound = undefined;
+    run = undefined;
+    result = undefined;
+    page = 'dashboard';
+    render();
+  }
+  function launch(mode: Mode, resume: boolean) {
+    const previous = resume ? pending(mode) : undefined;
+    if (!previous && !available(mode).length) return;
+    run = previous || start(mode, data.questions, profile);
+    if (mode !== 'timed') run.start = Date.now();
+    profile.runs[slot(mode, run.stage)] = run;
+    page = 'question';
+    result = undefined;
+    save();
+    render();
+  }
+  function interact(action: string, option?: string) {
+    if (!run || result) return;
+    if (run.mode === 'timed' && Date.now() >= run.start + 180000) return complete();
+    const q = current(run, bank);
+    const needsSubmit = ['order', 'multi', 'pair'].includes(q.kind);
+    let focus = true;
+    if (action === 'play' && q.melody) {
+      try {
+        void sound?.close();
+        sound = playMelody(q.melody);
+      } catch {
+        root.querySelector('details')?.setAttribute('open', '');
+      }
+      return;
+    }
+    if (action === 'finish') return complete();
+    if (action === 'next' && run.feedback) {
+      void sound?.close();
+      sound = undefined;
+      if (ended(run)) return complete();
+      advance(run);
+    } else if (!run.feedback) {
+      if (action === 'hint' && run.hints < 2) run.hints++;
+      if (action === 'clear') run.selected = [];
+      if (option !== undefined) {
+        const n = Number(option);
+        if (run.selected.includes(n)) run.selected = run.selected.filter((x) => x !== n);
+        else run.selected.push(n);
+        focus = !needsSubmit;
+      }
+      if (action === 'submit' || (option !== undefined && !needsSubmit)) {
+        answer(run, q, profile);
+      }
+    }
+    save();
+    render(focus);
+  }
+  root.addEventListener(
+    'click',
+    (event) => {
+      const btn = (event.target as Element).closest('button');
+      if (!btn || btn.disabled) return;
+      const [action, param] = (btn.dataset.action || '').split(':');
+      if (action === 'load') {
+        void loadBank();
+        return;
+      }
+      if (!data) return;
+      switch (action) {
+        case 'home':
+          return home();
+        case 'history':
+        case 'badges':
+        case 'fun':
+          page = action;
+          render();
+          return;
+        case 'mode':
+        case 'resume':
+        case 'start':
+          return launch(param as Mode, action !== 'start');
+        case 'test':
+          personality = Number(param);
+          traits = [];
+          page = 'scenario';
+          render();
+          return;
+        case 'trait':
+          traits.push(Number(param));
+          render();
+          return;
+        case 'download':
+          saveCard(shareLines);
+          return;
+        case 'share':
+          void openShare({
+            section: 'quiz',
+            title: shareLines[0],
+            quote: shareLines[1],
+            excerpt: shareLines.slice(1).join(' · '),
+            image: null,
+            url: 'https://eva.huanxiang.io' + localizedPath('/quiz/', language),
+          });
+          return;
+        default:
+          interact(action, btn.dataset.opt);
+      }
+    },
+    events,
+  );
+  root.addEventListener(
+    'change',
+    (event) => {
+      const input = event.target as HTMLInputElement;
+      const key = input.dataset.field;
+      if (!key) return;
+      const s = profile.settings;
+      if (key === 'stage' || key === 'count' || key === 'level') s[key] = Number(input.value);
+      if (key === 'category' || key === 'kind') s[key] = input.value;
+      if (key === 'shuffle') s.shuffle = input.checked;
+      save();
+      render(false);
+    },
+    events,
+  );
+  document.getElementById('spoilToggle')?.addEventListener(
+    'click',
+    () => {
+      if (!profile) return;
+      if (!eva.showSpoilers) {
+        profile.settings.stage = 0;
+        home();
+      } else render(false);
+    },
+    events,
+  );
+
+  async function loadBank() {
+    const lang = eva.lang;
+    const id = ++request;
+    if (
+      lang === language &&
+      data &&
+      root.querySelector('[data-action]:not([data-action="load"])')
+    ) {
+      root.setAttribute('aria-busy', 'false');
+      return;
+    }
+    root.setAttribute('aria-busy', 'true');
+    try {
+      const next = await fetchDataJson<QuizData>('quiz/' + lang + '.json', 'quiz');
+      if (id !== request || abort.signal.aborted) return;
+      language = lang;
+      data = next;
+      bank = new Map(data.questions.map((q) => [q.id, q]));
+      profile ??= readProfile(bank, stages.length - 1);
+      if (!eva.showSpoilers) profile.settings.stage = 0;
+      render(false);
+    } catch (error) {
+      if (abort.signal.aborted || id !== request) return;
+      console.error(error);
+      root.innerHTML = button('load', esc(t('ui.quizRestart')));
+      root.setAttribute('aria-busy', 'false');
+    }
+  }
+  void loadBank();
+  eva.onLangCallbacks.add(loadBank);
+  const timer = window.setInterval(tick, 500);
+  window.addEventListener(
+    'pagehide',
+    () => {
+      if (run && !result) suspend();
+    },
+    events,
+  );
   return () => {
-    eva.onLangCallbacks.delete(onLang);
+    if (run && !result) suspend();
+    abort.abort();
+    window.clearInterval(timer);
+    void sound?.close();
+    eva.onLangCallbacks.delete(loadBank);
   };
 }
