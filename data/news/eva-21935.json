@@ -1,86 +1,132 @@
 {
- "id": "eva-21935",
- "publishedAt": "2024-06-11",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2024-06-19",
-  "end": "2024-07-22"
- },
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/21935",
-   "label": "EVA INFO JP",
-   "publishedAt": "2024-06-11"
-  }
- ],
- "category": "event",
- "regions": [
-  "global"
- ],
- "search": "RADIO EVA POP UP STORE @ Paris 第 3 彈舉行決定 RADIO EVA Pop-Up Store Paris Vol. 3 Announced RADIO EVA POP UP STORE@Paris vol.3　開催決定！！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/21935",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2024 年 6 月 11 日",
-   "2024 年 6 月 11 日",
-   "2024 年 6 月 11 日",
-   "11 Jun 2024",
-   "2024年6月11日",
-   "2024년 6월 11일",
-   "11 jun 2024",
-   "11 juin 2024"
+  "id": "eva-21935",
+  "publishedAt": "2024-06-11",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2024-06-19",
+    "end": "2024-07-22"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/21935",
+      "label": "EVA INFO JP",
+      "publishedAt": "2024-06-11"
+    },
+    {
+      "href": "https://magazine.radio-eva2.jp/posts/54006371?categoryIds=4130",
+      "label": "RADIO EVA Magazine",
+      "publishedAt": null
+    }
   ],
-  "t": [
-   "RADIO EVA POP UP STORE @ Paris 第 3 彈舉行決定",
-   "RADIO EVA POP UP STORE @ Paris 第 3 彈舉行決定",
-   "RADIO EVA POP UP STORE @ Paris 第 3 弹举行决定",
-   "RADIO EVA Pop-Up Store Paris Vol. 3 Announced",
-   "RADIO EVA POP UP STORE@Paris vol.3　開催決定！！",
-   "RADIO EVA POP UP STORE @ Paris vol.3 개최 결정",
-   "Tienda temporal RADIO EVA París vol. 3 anunciada",
-   "Pop-up RADIO EVA Paris vol. 3 annoncé"
+  "category": "event",
+  "regions": [
+    "fr",
+    "jp"
   ],
-  "short": [
-   "RADIO EVA POP UP STORE 第 3 彈將於 2024 年 6 月 19 日至 7 月 22 日在巴黎 DELFONICS PARIS LOUVRE 舉行。",
-   "RADIO EVA POP UP STORE 第 3 彈將於 2024 年 6 月 19 日至 7 月 22 日喺巴黎 DELFONICS PARIS LOUVRE 舉行。",
-   "RADIO EVA POP UP STORE 第 3 弹将于 2024 年 6 月 19 日至 7 月 22 日在巴黎 DELFONICS PARIS LOUVRE 举行。",
-   "RADIO EVA Pop-Up Store Paris vol. 3 was announced for DELFONICS PARIS LOUVRE from 19 June to 22 July 2024.",
-   "RADIO EVA POP UP STORE @Paris vol.3が2024年6月19日から7月22日までDELFONICS PARIS LOUVREで開催されることが決定した。",
-   "RADIO EVA 팝업스토어 파리 vol.3가 2024년 6월 19일부터 7월 22일까지 DELFONICS PARIS LOUVRE에서 개최된다.",
-   "La tienda temporal RADIO EVA París vol. 3 se anunció en DELFONICS PARIS LOUVRE del 19 de junio al 22 de julio de 2024.",
-   "Le pop-up RADIO EVA Paris vol. 3 a été annoncé chez DELFONICS PARIS LOUVRE du 19 juin au 22 juillet 2024."
+  "search": "RADIO EVA POP UP STORE Paris vol.3 DELFONICS PARIS LOUVRE Carrousel du Louvre Tapestry タペストリー |cat.news",
+  "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-75ae3fd84726e931f541dd941f58e24f.webp",
+  "link": "https://www.eva-info.jp/21935",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2024 年 6 月 11 日",
+      "2024 年 6 月 11 日",
+      "2024 年 6 月 11 日",
+      "11 Jun 2024",
+      "2024年6月11日",
+      "2024년 6월 11일",
+      "11 jun 2024",
+      "11 juin 2024"
+    ],
+    "t": [
+      "RADIO EVA POP UP STORE @ Paris 第 3 彈 2024 年 6 月 19 日至 7 月 22 日",
+      "RADIO EVA POP UP STORE @ Paris 第 3 彈 2024 年 6 月 19 日至 7 月 22 日",
+      "RADIO EVA POP UP STORE @ Paris 第 3 弹 2024 年 6 月 19 日至 7 月 22 日",
+      "RADIO EVA Pop-Up Store Paris Vol.3, 19 June–22 July 2024",
+      "RADIO EVA POP UP STORE@Paris vol.3、2024年6月19日～7月22日開催",
+      "RADIO EVA 팝업스토어 파리 vol.3, 2024년 6월 19일~7월 22일",
+      "Pop-up RADIO EVA París vol.3, 19 de junio–22 de julio de 2024",
+      "Pop-up RADIO EVA Paris vol.3, 19 juin–22 juillet 2024"
+    ],
+    "short": [
+      "RADIO EVA POP UP STORE @ Paris vol.3 2024 年 6 月 19 日（星期三）至 7 月 22 日（星期一）在巴黎 DELFONICS PARIS LOUVRE 舉行；會場掛毯全 5 款同日在法國與日本發售，日本售價 12,500 日圓（未稅）。",
+      "RADIO EVA POP UP STORE @ Paris vol.3 2024 年 6 月 19 日（星期三）至 7 月 22 日（星期一）在巴黎 DELFONICS PARIS LOUVRE 舉行；會場掛毯全 5 款同日在法國與日本發售，日本售價 12,500 日圓（未稅）。",
+      "RADIO EVA POP UP STORE @ Paris vol.3 2024 年 6 月 19 日（星期三）至 7 月 22 日（星期一）在巴黎 DELFONICS PARIS LOUVRE 举行；会场挂毯全 5 款同日在法国与日本发售，日本售价 12,500 日圆（未税）。",
+      "RADIO EVA Pop-Up Store Paris Vol.3 ran Wednesday 19 June to Monday 22 July 2024 at Delfonics Paris Louvre; the venue tapestries, five types, went on sale in France and Japan the same day, ¥12,500 before tax in Japan.",
+      "RADIO EVA POP UP STORE@Paris vol.3が2024年6月19日（水）～7月22日（月）にDELFONICS PARIS LOUVREで開催。会場タペストリー全5種が同日にフランスと日本で発売、日本価格12,500円（税抜）。",
+      "RADIO EVA 팝업스토어 파리 vol.3가 2024년 6월 19일(수)~7월 22일(월) DELFONICS PARIS LOUVRE에서 열렸다. 회장 태피스트리 전 5종이 같은 날 프랑스와 일본에서 발매됐고 일본 가격은 12,500엔(세전)이다.",
+      "El pop-up RADIO EVA París vol.3 fue del miércoles 19 de junio al lunes 22 de julio de 2024 en Delfonics Paris Louvre; los tapices del local, cinco tipos, salieron en Francia y Japón el mismo día, 12.500 yenes sin impuestos en Japón.",
+      "Le pop-up RADIO EVA Paris vol.3 a eu lieu du mercredi 19 juin au lundi 22 juillet 2024 chez Delfonics Paris Louvre ; les tapisseries du lieu, cinq modèles, sont sorties en France et au Japon le même jour, 12 500 yens hors taxes au Japon."
+    ],
+    "full": [
+      "<h4>概要</h4><p>RADIO EVA POP UP STORE @ Paris vol.3 於 2024 年 6 月 19 日（星期三）至 7 月 22 日（星期一）在法國巴黎舉行，正值 2024 年巴黎奧運前夕。會場續用 DELFONICS PARIS LOUVRE，位於羅浮宮地下 Carrousel du Louvre 內的文具店，地址 Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris, France，電話 +33 (0)1 47 03 14 24。巴黎在《新・福音戰士劇場版》中登場，亦以巴黎時裝週與 JAPAN EXPO 聞名；店舖營業時間跟隨各店，公告未列確實時間，未確認。</p><h4>詳情</h4><p>自第 1 彈起備受要求的會場展示掛毯商品化，2024 年 6 月 19 日（星期三）起在法國與日本同時發售。RADIO EVA Tapestry 全 5 款：碇真嗣、綾波麗、式波・明日香・蘭格雷、真希波・真理・伊拉絲多莉亞斯、渚薰（圖示順序為真理、明日香、真嗣、麗、薰）；日本國內售價 12,500 日圓（未稅），法國售價公告未列，未確認。販售地點：RADIO EVA ONLINE STORE、RADIO EVA STORE（澀谷）、RADIO EVA POP UP STORE @ Paris／廣島 PARCO，其後陸續擴大；店舖跟隨各店營業時間（包括巴黎會場），線上約 10:00 開始。</p><h4>相關資訊</h4><p>詳情：<a href=\"https://magazine.radio-eva2.jp/posts/54006371?categoryIds=4130\">RADIO EVA Magazine</a>。</p>",
+      "<h4>概要</h4><p>RADIO EVA POP UP STORE @ Paris vol.3 於 2024 年 6 月 19 日（星期三）至 7 月 22 日（星期一）在法國巴黎舉行，正值 2024 年巴黎奧運前夕。會場續用 DELFONICS PARIS LOUVRE，位於羅浮宮地下 Carrousel du Louvre 內的文具店，地址 Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris, France，電話 +33 (0)1 47 03 14 24。巴黎在《新・福音戰士劇場版》中登場，亦以巴黎時裝週與 JAPAN EXPO 聞名；店舖營業時間跟隨各店，公告未列確實時間，未確認。</p><h4>詳情</h4><p>自第 1 彈起備受要求的會場展示掛毯商品化，2024 年 6 月 19 日（星期三）起在法國與日本同時發售。RADIO EVA Tapestry 全 5 款：碇真嗣、綾波麗、式波・明日香・蘭格雷、真希波・真理・伊拉絲多莉亞斯、渚薰（圖示順序為真理、明日香、真嗣、麗、薰）；日本國內售價 12,500 日圓（未稅），法國售價公告未列，未確認。販售地點：RADIO EVA ONLINE STORE、RADIO EVA STORE（澀谷）、RADIO EVA POP UP STORE @ Paris／廣島 PARCO，其後陸續擴大；店舖跟隨各店營業時間（包括巴黎會場），線上約 10:00 開始。</p><h4>相關資訊</h4><p>詳情：<a href=\"https://magazine.radio-eva2.jp/posts/54006371?categoryIds=4130\">RADIO EVA Magazine</a>。</p>",
+      "<h4>概要</h4><p>RADIO EVA POP UP STORE @ Paris vol.3 于 2024 年 6 月 19 日（星期三）至 7 月 22 日（星期一）在法国巴黎举行，正值 2024 年巴黎奥运前夕。会场续用 DELFONICS PARIS LOUVRE，位于罗浮宫地下 Carrousel du Louvre 内的文具店，地址 Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris, France，电话 +33 (0)1 47 03 14 24。巴黎在《新・福音战士剧场版》中登场，亦以巴黎时装周与 JAPAN EXPO 闻名；店舖营业时间跟随各店，公告未列确实时间，未确认。</p><h4>详情</h4><p>自第 1 弹起备受要求的会场展示挂毯商品化，2024 年 6 月 19 日（星期三）起在法国与日本同时发售。RADIO EVA Tapestry 全 5 款：碇真嗣、绫波丽、式波・明日香・兰格雷、真希波・真理・伊拉丝多莉亚斯、渚薰（图示顺序为真理、明日香、真嗣、丽、薰）；日本国内售价 12,500 日圆（未税），法国售价公告未列，未确认。贩售地点：RADIO EVA ONLINE STORE、RADIO EVA STORE（涩谷）、RADIO EVA POP UP STORE @ Paris／广岛 PARCO，其后陆续扩大；店舖跟随各店营业时间（包括巴黎会场），线上约 10:00 开始。</p><h4>相关信息</h4><p>详情：<a href=\"https://magazine.radio-eva2.jp/posts/54006371?categoryIds=4130\">RADIO EVA Magazine</a>。</p>",
+      "<h4>Overview</h4><p>RADIO EVA Pop-Up Store Paris Vol.3 ran Wednesday 19 June to Monday 22 July 2024 in Paris, France, ahead of the Paris 2024 Olympics. The venue was again Delfonics Paris Louvre, the stationery shop in the Carrousel du Louvre beneath the Louvre Museum, Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris, France, tel +33 (0)1 47 03 14 24. Paris appears in Evangelion: 3.0+1.0 and is known for Paris Fashion Week and Japan Expo; exact opening hours followed the store and were not stated, unconfirmed.</p><h4>Details</h4><p>The venue-displayed tapestries requested since vol.1 were commercialised and sold simultaneously in France and Japan from Wednesday 19 June 2024. RADIO EVA Tapestry, five types: Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious and Kaworu Nagisa (pictured order Mari, Asuka, Shinji, Rei, Kaworu); Japan price ¥12,500 before tax, France price not stated and unconfirmed. Sold at RADIO EVA Online Store, RADIO EVA Store Shibuya, RADIO EVA Pop-Up Store Paris / Hiroshima PARCO, expanding thereafter; stores followed their hours including Paris, online from about 10:00.</p><h4>Related</h4><p>Details: <a href=\"https://magazine.radio-eva2.jp/posts/54006371?categoryIds=4130\">RADIO EVA Magazine</a>.</p>",
+      "<h4>概要</h4><p>RADIO EVA POP UP STORE@Paris vol.3が2024年6月19日（水）～7月22日（月）にフランス・パリで開催された。パリ五輪を控えた時期で、会場は引き続きルーヴル美術館地下カルーゼル・デュ・ルーヴル内のDELFONICS PARIS LOUVRE（Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris, France、TEL +33 (0)1 47 03 14 24）。パリは『シン・エヴァンゲリオン劇場版』にも登場し、パリ・コレクションやJAPAN EXPOで知られる。正確な営業時間は店舗に合わせるとされ未掲載、未確認。</p><h4>詳細</h4><p>第1回開催時から要望の多かった会場展示タペストリーが商品化され、2024年6月19日（水）からフランスと日本で同時発売された。RADIO EVA Tapestry全5種：碇シンジ、綾波レイ、式波・アスカ・ラングレー、真希波・マリ・イラストリアス、渚カヲル（画像順はマリ、アスカ、シンジ、レイ、カヲル）。国内販売価格12,500円（税抜）、フランス価格は未掲載で未確認。販売場所はRADIO EVA ONLINE STORE、RADIO EVA STORE（渋谷）、RADIO EVA POP UP STORE@Paris／広島パルコ、以降順次拡大。店舗は各店営業時間（パリ会場含む）、オンラインは10時頃開始。</p><h4>関連情報</h4><p>詳細：<a href=\"https://magazine.radio-eva2.jp/posts/54006371?categoryIds=4130\">RADIO EVA Magazine</a>。</p>",
+      "<h4>개요</h4><p>RADIO EVA 팝업스토어 파리 vol.3가 2024년 6월 19일(수)~7월 22일(월) 프랑스 파리에서 열렸다. 파리 올림픽을 앞둔 시기로 회장은 루브르 박물관 지하 카루젤 뒤 루브르 내 DELFONICS PARIS LOUVRE(Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris, France, 전화 +33 (0)1 47 03 14 24)를 계속 썼다. 파리는 신 에반게리온 극장판에도 등장하고 파리 패션위크와 재팬 엑스포로 알려져 있다. 정확한 영업시간은 점포에 따른다고만 해 미기재, 미확인이다.</p><h4>상세</h4><p>제1탄 때부터 요청이 많던 회장 전시 태피스트리가 상품화돼 2024년 6월 19일(수)부터 프랑스와 일본에서 동시 발매됐다. RADIO EVA 태피스트리 전 5종: 이카리 신지, 아야나미 레이, 시키나미 아스카 랑그레이, 마키나미 마리 일러스트리어스, 나기사 카오루(이미지 순서는 마리, 아스카, 신지, 레이, 카오루). 일본 가격 12,500엔(세전), 프랑스 가격은 미기재로 미확인이다. 판매 장소는 RADIO EVA ONLINE STORE, RADIO EVA STORE(시부야), RADIO EVA 팝업스토어 파리/히로시마 파르코이며 이후 순차 확대됐다. 점포는 각 점포 영업시간(파리 회장 포함), 온라인은 10시경 시작.</p><h4>관련 정보</h4><p>상세: <a href=\"https://magazine.radio-eva2.jp/posts/54006371?categoryIds=4130\">RADIO EVA Magazine</a>.</p>",
+      "<h4>Resumen</h4><p>El pop-up RADIO EVA París vol.3 fue del miércoles 19 de junio al lunes 22 de julio de 2024 en París, Francia, antes de los Juegos Olímpicos de París 2024. La sede volvió a ser Delfonics Paris Louvre, papelería en el Carrousel du Louvre bajo el Museo del Louvre, Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris, France, tel. +33 (0)1 47 03 14 24. París aparece en Evangelion: 3.0+1.0 y es conocida por la Semana de la Moda y Japan Expo; el horario exacto seguía el de la tienda y no se indicó, sin confirmar.</p><h4>Detalles</h4><p>Los tapices expuestos en el local, pedidos desde el vol.1, se comercializaron en Francia y Japón simultáneamente desde el miércoles 19 de junio de 2024. RADIO EVA Tapestry, cinco tipos: Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious y Kaworu Nagisa (orden en imagen Mari, Asuka, Shinji, Rei, Kaworu); precio en Japón 12.500 yenes sin impuestos, precio en Francia no indicado y sin confirmar. Venta en RADIO EVA Online Store, RADIO EVA Store Shibuya, pop-up París / Hiroshima PARCO, con ampliación posterior; tiendas según su horario incluido París, online desde hacia las 10:00.</p><h4>Relacionado</h4><p>Detalles: <a href=\"https://magazine.radio-eva2.jp/posts/54006371?categoryIds=4130\">RADIO EVA Magazine</a>.</p>",
+      "<h4>Aperçu</h4><p>Le pop-up RADIO EVA Paris vol.3 a eu lieu du mercredi 19 juin au lundi 22 juillet 2024 à Paris, France, avant les Jeux olympiques de Paris 2024. Lieu à nouveau Delfonics Paris Louvre, papeterie du Carrousel du Louvre sous le musée du Louvre, Carrousel du Louvre, 99 rue de Rivoli, 75001 Paris, France, tél. +33 (0)1 47 03 14 24. Paris apparaît dans Evangelion : 3.0+1.0 et est connue pour la Fashion Week et Japan Expo ; horaires exacts selon le magasin, non indiqués et non confirmés.</p><h4>Détails</h4><p>Les tapisseries exposées sur place, demandées depuis le vol.1, ont été commercialisées en France et au Japon simultanément dès le mercredi 19 juin 2024. RADIO EVA Tapestry, cinq modèles : Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious et Kaworu Nagisa (ordre en image Mari, Asuka, Shinji, Rei, Kaworu) ; prix Japon 12 500 yens hors taxes, prix France non indiqué et non confirmé. Vente RADIO EVA Online Store, RADIO EVA Store Shibuya, pop-up Paris / Hiroshima PARCO, extension ensuite ; magasins selon leurs horaires Paris inclus, en ligne vers 10 h.</p><h4>Liens</h4><p>Détails : <a href=\"https://magazine.radio-eva2.jp/posts/54006371?categoryIds=4130\">RADIO EVA Magazine</a>.</p>"
+    ],
+    "d": [
+      "RADIO EVA POP UP STORE @ Paris vol.3 2024 年 6 月 19 日（星期三）至 7 月 22 日（星期一）在巴黎 DELFONICS PARIS LOUVRE 舉行；會場掛毯全 5 款同日在法國與日本發售，日本售價 12,500 日圓（未稅）。",
+      "RADIO EVA POP UP STORE @ Paris vol.3 2024 年 6 月 19 日（星期三）至 7 月 22 日（星期一）在巴黎 DELFONICS PARIS LOUVRE 舉行；會場掛毯全 5 款同日在法國與日本發售，日本售價 12,500 日圓（未稅）。",
+      "RADIO EVA POP UP STORE @ Paris vol.3 2024 年 6 月 19 日（星期三）至 7 月 22 日（星期一）在巴黎 DELFONICS PARIS LOUVRE 举行；会场挂毯全 5 款同日在法国与日本发售，日本售价 12,500 日圆（未税）。",
+      "RADIO EVA Pop-Up Store Paris Vol.3 ran Wednesday 19 June to Monday 22 July 2024 at Delfonics Paris Louvre; the venue tapestries, five types, went on sale in France and Japan the same day, ¥12,500 before tax in Japan.",
+      "RADIO EVA POP UP STORE@Paris vol.3が2024年6月19日（水）～7月22日（月）にDELFONICS PARIS LOUVREで開催。会場タペストリー全5種が同日にフランスと日本で発売、日本価格12,500円（税抜）。",
+      "RADIO EVA 팝업스토어 파리 vol.3가 2024년 6월 19일(수)~7월 22일(월) DELFONICS PARIS LOUVRE에서 열렸다. 회장 태피스트리 전 5종이 같은 날 프랑스와 일본에서 발매됐고 일본 가격은 12,500엔(세전)이다.",
+      "El pop-up RADIO EVA París vol.3 fue del miércoles 19 de junio al lunes 22 de julio de 2024 en Delfonics Paris Louvre; los tapices del local, cinco tipos, salieron en Francia y Japón el mismo día, 12.500 yenes sin impuestos en Japón.",
+      "Le pop-up RADIO EVA Paris vol.3 a eu lieu du mercredi 19 juin au lundi 22 juillet 2024 chez Delfonics Paris Louvre ; les tapisseries du lieu, cinq modèles, sont sorties en France et au Japon le même jour, 12 500 yens hors taxes au Japon."
+    ],
+    "p1": [
+      "期間：2024-06-19 至 07-22",
+      "期間：2024-06-19 至 07-22",
+      "期间：2024-06-19 至 07-22",
+      "Period: 19 June–22 July 2024",
+      "期間：2024年6月19日～7月22日",
+      "기간: 2024년 6월 19일~7월 22일",
+      "Periodo: 19 de junio–22 de julio de 2024",
+      "Période : 19 juin–22 juillet 2024"
+    ],
+    "p2": [
+      "地點：DELFONICS PARIS LOUVRE，巴黎",
+      "地點：DELFONICS PARIS LOUVRE，巴黎",
+      "地点：DELFONICS PARIS LOUVRE，巴黎",
+      "Venue: Delfonics Paris Louvre, Paris",
+      "会場：DELFONICS PARIS LOUVRE、パリ",
+      "장소: DELFONICS PARIS LOUVRE, 파리",
+      "Lugar: Delfonics Paris Louvre, París",
+      "Lieu : Delfonics Paris Louvre, Paris"
+    ],
+    "gal1": [
+      "掛毯全 5 款，真理明日香真嗣麗薰",
+      "掛毯全 5 款，真理明日香真嗣麗薰",
+      "挂毯全 5 款，真理明日香真嗣丽薰",
+      "Five tapestries: Mari, Asuka, Shinji, Rei, Kaworu",
+      "タペストリー全5種、マリ・アスカ・シンジ・レイ・カヲル",
+      "태피스트리 전 5종, 마리·아스카·신지·레이·카오루",
+      "Cinco tapices: Mari, Asuka, Shinji, Rei, Kaworu",
+      "Cinq tapisseries : Mari, Asuka, Shinji, Rei, Kaworu"
+    ]
+  },
+  "related": [],
+  "eventVenue": {
+    "name": "DELFONICS PARIS LOUVRE",
+    "streetAddress": "Carrousel du Louvre, 99 rue de Rivoli",
+    "addressLocality": "Paris",
+    "postalCode": "75001",
+    "addressCountry": "FR"
+  },
+  "images": [
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d14a86f91bcef46d17209200f10497df.webp",
+      "altKey": "gal1"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>RADIO EVA POP UP STORE 第 3 彈將於 2024 年 6 月 19 日至 7 月 22 日在巴黎 DELFONICS PARIS LOUVRE 舉行。</p><h4>詳情</h4><p>會場位於羅浮宮地庫 Carrousel du Louvre；店內掛毯商品化全 5 種，6 月 19 日起在法國與日本同步發售，日本售價 12,500 日圓（未稅）。</p>",
-   "<h4>概要</h4><p>RADIO EVA POP UP STORE 第 3 彈將於 2024 年 6 月 19 日至 7 月 22 日喺巴黎 DELFONICS PARIS LOUVRE 舉行。</p><h4>詳情</h4><p>會場位於羅浮宮地庫 Carrousel du Louvre；店內掛毯商品化全 5 種，6 月 19 日起喺法國同日本同步發售，日本售價 12,500 日圓（未稅）。</p>",
-   "<h4>概要</h4><p>RADIO EVA POP UP STORE 第 3 弹将于 2024 年 6 月 19 日至 7 月 22 日在巴黎 DELFONICS PARIS LOUVRE 举行。</p><h4>详情</h4><p>会场位于卢浮宫地下 Carrousel du Louvre；店内挂毯商品化全 5 种，6 月 19 日起在法国与日本同步发售，日本售价 12,500 日元（未税）。</p>",
-   "<h4>Overview</h4><p>RADIO EVA Pop-Up Store Paris vol. 3 was announced for DELFONICS PARIS LOUVRE from 19 June to 22 July 2024.</p><h4>Details</h4><p>The venue is in the Carrousel du Louvre beneath the Louvre; its tapestries became five products sold simultaneously in France and Japan from 19 June, priced 12,500 yen before tax in Japan.</p>",
-   "<h4>概要</h4><p>RADIO EVA POP UP STORE @Paris vol.3が2024年6月19日から7月22日までDELFONICS PARIS LOUVREで開催されることが決定した。</p><h4>詳細</h4><p>会場はルーヴル美術館地下のカルーゼル・デュ・ルーヴル内。店内タペストリーが全5種で商品化され、6月19日からフランスと日本で同時発売、国内価格は12,500円（税抜）。</p>",
-   "<h4>개요</h4><p>RADIO EVA 팝업스토어 파리 vol.3가 2024년 6월 19일부터 7월 22일까지 DELFONICS PARIS LOUVRE에서 개최된다.</p><h4>상세</h4><p>회장소는 루브르 박물관 지하 카루젤 뒤 루브르 내. 매장 태피스트리가 전 5종으로 상품화돼 6월 19일부터 프랑스와 일본에서 동시 발매, 일본 가격은 12,500엔(세금 별도).</p>",
-   "<h4>Resumen</h4><p>La tienda temporal RADIO EVA París vol. 3 se anunció en DELFONICS PARIS LOUVRE del 19 de junio al 22 de julio de 2024.</p><h4>Detalles</h4><p>El local está en el Carrousel du Louvre, bajo el Louvre; sus tapices se convirtieron en cinco productos vendidos a la vez en Francia y Japón desde el 19 de junio, a 12.500 yenes sin impuestos en Japón.</p>",
-   "<h4>Aperçu</h4><p>Le pop-up RADIO EVA Paris vol. 3 a été annoncé chez DELFONICS PARIS LOUVRE du 19 juin au 22 juillet 2024.</p><h4>Détails</h4><p>Le lieu se trouve au Carrousel du Louvre, sous le Louvre ; ses tapisseries sont devenues cinq produits vendus simultanément en France et au Japon dès le 19 juin, 12 500 yens hors taxes au Japon.</p>"
-  ],
-  "d": [
-   "RADIO EVA POP UP STORE 第 3 彈將於 2024 年 6 月 19 日至 7 月 22 日在巴黎 DELFONICS PARIS LOUVRE 舉行。",
-   "RADIO EVA POP UP STORE 第 3 彈將於 2024 年 6 月 19 日至 7 月 22 日喺巴黎 DELFONICS PARIS LOUVRE 舉行。",
-   "RADIO EVA POP UP STORE 第 3 弹将于 2024 年 6 月 19 日至 7 月 22 日在巴黎 DELFONICS PARIS LOUVRE 举行。",
-   "RADIO EVA Pop-Up Store Paris vol. 3 was announced for DELFONICS PARIS LOUVRE from 19 June to 22 July 2024.",
-   "RADIO EVA POP UP STORE @Paris vol.3が2024年6月19日から7月22日までDELFONICS PARIS LOUVREで開催されることが決定した。",
-   "RADIO EVA 팝업스토어 파리 vol.3가 2024년 6월 19일부터 7월 22일까지 DELFONICS PARIS LOUVRE에서 개최된다.",
-   "La tienda temporal RADIO EVA París vol. 3 se anunció en DELFONICS PARIS LOUVRE del 19 de junio al 22 de julio de 2024.",
-   "Le pop-up RADIO EVA Paris vol. 3 a été annoncé chez DELFONICS PARIS LOUVRE du 19 juin au 22 juillet 2024."
-  ],
-  "p1": [
-   "日期／期間：2024-06-11",
-   "日期／期間：2024-06-11",
-   "日期／期间：2024-06-11",
-   "Date / Period: 2024-06-11",
-   "日付・期間：2024-06-11",
-   "날짜·기간：2024-06-11",
-   "Fecha / periodo: 2024-06-11",
-   "Date / période: 2024-06-11"
-  ]
- }
+  "coverage": {
+    "sourceImages": 2,
+    "detailsChecked": true,
+    "imagesOmitted": "Wide banner version of the same Vol.3 poster (source image 1) is a near-duplicate crop/layout of the portrait poster kept as main; counted once, portrait kept as more informative. Raw HTML verified 2026-12-20: 3 body images, 2 distinct."
+  },
+  "updatedAt": "2026-12-20"
 }
