@@ -29,6 +29,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { newsYearRanges } from './news-years.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const outRoot = path.join(root, 'public', 'data', 'list');
@@ -289,9 +290,20 @@ news.forEach((r, i) => {
     newsJump[idx] = { page: Math.floor(i / NEWS_PER_PAGE) + 1, id: r.id };
   }
 });
+/* Year is the third filter dimension, but not a third set of
+   position lists: listing order is publishedAt-descending, so
+   each year is one contiguous [start, end) slice and the client
+   intersects the category x region positions with it. */
+const newsYears = Object.fromEntries(
+  newsYearRanges(news.map((r) => r.publishedAt)).map((r) => [
+    r.year,
+    [r.start, r.end],
+  ]),
+);
 writeJson(path.join(outRoot, 'news', 'shared.json'), {
   filters: newsFilters,
   jump: newsJump,
+  years: newsYears,
 });
 const collabFilters = {};
 for (const cat of ['all', ...COLLAB_CATEGORIES]) {

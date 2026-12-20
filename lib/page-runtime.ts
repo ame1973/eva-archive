@@ -138,6 +138,10 @@ let scenePerson = 'all';
 let sceneArc = 'all';
 let newsCat = 'all';
 let newsRegion = 'all';
+/* Third filter dimension; 'all' = unrestricted. A year on its
+   own is not a filtered state — it jumps to the static listing
+   page where that year starts (see initNewsList). */
+let newsYear = 'all';
 let newsPage = 1;
 let lastRandom = -1;
 let randomBusy = false;
@@ -650,6 +654,10 @@ interface NewsManifest {
   blockSize: number;
   filters: Record<string, number[]>;
   jump: Record<string, { page: number; id: string }>;
+  /* Year -> contiguous [start, end) position slice in listing
+     order; the year filter intersects with the category x
+     region positions instead of shipping a third dimension. */
+  years?: Record<string, [number, number]>;
   labels: {
     cat: Record<string, string>;
     region: Record<string, string>;
@@ -813,9 +821,41 @@ function wireDynamicCards(scope: ParentNode, view: string): void {
 let newsPages = 1;
 let newsTotal = 0;
 let newsRequestSeq = 0;
+/* Last loaded manifest, so the year row can mark years with no
+   records under the current category x region without refetching. */
+let newsManifest: NewsManifest | null = null;
 
 function newsGridEl(): HTMLElement | null {
   return document.getElementById('newsGrid');
+}
+
+/* Positions are ascending and a year is one contiguous slice,
+   so the year intersection is a binary-searched sub-array. */
+function positionsInYear(
+  positions: number[],
+  range: [number, number] | undefined,
+): number[] {
+  if (!range) return [];
+  const [start, end] = range;
+  let lo = 0;
+  let hi = positions.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1;
+    if (positions[mid] < start) lo = mid + 1;
+    else hi = mid;
+  }
+  const from = lo;
+  hi = positions.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1;
+    if (positions[mid] < end) lo = mid + 1;
+    else hi = mid;
+  }
+  return positions.slice(from, lo);
+}
+
+function newsFiltered(): boolean {
+  return newsCat !== 'all' || newsRegion !== 'all';
 }
 
 /* Card image areas have no fixed frame (Huan, 2026-12-18):
@@ -976,14 +1016,20 @@ function pageNumbers(page: number, pages: number): (number | string)[] {
 }
 
 /** URL for the current news state: unfiltered pages keep their
- *  static /news/N/ URLs; filtered views are query state on the
- *  listing so they stay shareable without generating a static
- *  page per filter combination. */
-function newsStateUrl(cat: string, region: string, page: number): string {
+ *  static /news/N/ URLs (a year on its own jumps to its static
+ *  start page, never a query state); filtered views are query
+ *  state on the listing so they stay shareable without
+ *  generating a static page per filter combination. */
+function newsStateUrl(
+  cat: string,
+  region: string,
+  year: string,
+  page: number,
+): string {
   if (cat === 'all' && region === 'all') {
     return localizedPath(page <= 1 ? '/news/' : `/news/${page}/`, eva.lang);
   }
-  const q = new URLSearchParams({ cat, region, page: String(page) });
+  const q = new URLSearchParams({ cat, region, year, page: String(page) });
   return localizedPath('/news/', eva.lang) + '?' + q.toString();
 }
 
@@ -1007,7 +1053,7 @@ function renderPager(): void {
       }
       const a = document.createElement('a');
       if (opts.cls) a.className = opts.cls;
-      a.href = newsStateUrl(newsCat, newsRegion, pg);
+      a.href = newsStateUrl(newsCat, newsRegion, newsYear, pg);
       a.textContent = label;
       if (opts.current) a.setAttribute('aria-current', 'page');
       if (opts.aria) a.setAttribute('aria-label', opts.aria);
@@ -1063,43 +1109,63 @@ function renderPager(): void {
       aria: t('nw.pageForward20'),
     });
   });
-  /* Year jumps target unfiltered listing pages, so hide the row in
-     filtered views; otherwise re-mark the current year section
-     (greatest start page not past the current page) to match the
-     server-rendered marker in lib/news.ts. */
+  /* Year row: third filter dimension, always visible. Filtered
+     views mark the selected year (or All years) and dim years
+     with no records under the current category x region;
+     unfiltered browsing marks the year section the page is in
+     (greatest start page not past the current page), matching
+     the server-rendered marker in lib/news.ts. */
   document.querySelectorAll<HTMLElement>('[data-newsyears]').forEach((nav) => {
-    const filtered = newsCat !== 'all' || newsRegion !== 'all';
-    nav.hidden = filtered;
-    if (filtered) return;
-    const links = [...nav.querySelectorAll<HTMLAnchorElement>('[data-year-page]')];
+    nav.hidden = false;
+    const filtered = newsFiltered();
+    const links = [...nav.querySelectorAll<HTMLAnchorElement>('[data-year]')];
+    const yearLinks = links.filter((a) => a.dataset.year !== 'all');
     const sectionPage = Math.max(
       0,
-      ...links
+      ...yearLinks
         .map((a) => Number(a.dataset.yearPage))
         .filter((n) => n <= page),
     );
+    const basePositions =
+      filtered && newsManifest
+        ? (newsManifest.filters[`${newsCat}-${newsRegion}`] ?? [])
+        : null;
     links.forEach((a) => {
-      if (Number(a.dataset.yearPage) === sectionPage) {
-        a.setAttribute('aria-current', 'true');
-      } else {
-        a.removeAttribute('aria-current');
+      const year = a.dataset.year!;
+      const current = filtered
+        ? year === newsYear
+        : year !== 'all' && Number(a.dataset.yearPage) === sectionPage;
+      if (current) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+      const countEl = a.querySelector('[data-yearcount]');
+      let empty = false;
+      if (basePositions && year !== 'all') {
+        empty =
+          positionsInYear(basePositions, newsManifest?.years?.[year])
+            .length === 0;
       }
+      a.classList.toggle('yearempty', empty);
+      if (empty) a.setAttribute('aria-disabled', 'true');
+      else a.removeAttribute('aria-disabled');
+      if (countEl) countEl.textContent = empty ? ' · 0' : '';
     });
     const currentEl = nav.querySelector('[data-yearcurrent]');
     if (currentEl) {
-      currentEl.textContent = links
-        .filter((a) => Number(a.dataset.yearPage) === sectionPage)
-        .map((a) => a.dataset.year)
-        .join(' / ');
+      currentEl.textContent = filtered
+        ? newsYear === 'all'
+          ? t('nw.yearAll')
+          : newsYear
+        : yearLinks
+            .filter((a) => Number(a.dataset.yearPage) === sectionPage)
+            .map((a) => a.dataset.year)
+            .join(' / ');
     }
   });
   document.querySelectorAll('[data-newspageinfo]').forEach((el) => {
-    el.textContent = newsTotal
-      ? t('nw.pageInfo', { page, pages, total: newsTotal })
-      : '';
+    el.textContent = t('nw.pageInfo', { page, pages, total: newsTotal });
   });
   const totalEl = document.getElementById('newsTotal');
-  if (totalEl && newsTotal) totalEl.textContent = String(newsTotal);
+  if (totalEl) totalEl.textContent = String(newsTotal);
   const headEl = document.querySelector('.newshead [data-i18n="nw.listHead"]');
   if (headEl) {
     const catKeys: Record<string, string> = {
@@ -1248,11 +1314,17 @@ async function loadNewsPage(
   const seq = ++newsRequestSeq;
   const cat = newsCat;
   const region = newsRegion;
+  const year = newsYear;
   grid.setAttribute('aria-busy', 'true');
   try {
     const manifest = await loadListManifest<NewsManifest>('news');
     newsLabels = manifest.labels;
-    const positions = manifest.filters[`${cat}-${region}`] ?? [];
+    newsManifest = manifest;
+    const basePositions = manifest.filters[`${cat}-${region}`] ?? [];
+    const positions =
+      year === 'all'
+        ? basePositions
+        : positionsInYear(basePositions, manifest.years?.[year]);
     const total = positions.length;
     const pages = Math.max(1, Math.ceil(total / manifest.perPage));
     const clampedPage = Math.min(Math.max(1, page), pages);
@@ -1293,12 +1365,16 @@ async function loadNewsPage(
     syncCardImageRows();
     setNewsError(false);
     renderPager();
-    const url = newsStateUrl(cat, region, clampedPage);
+    const url = newsStateUrl(cat, region, year, clampedPage);
     if (opts.push) {
-      history.pushState({ evaNews: { cat, region, page: clampedPage } }, '', url);
+      history.pushState(
+        { evaNews: { cat, region, year, page: clampedPage } },
+        '',
+        url,
+      );
     } else if (opts.replace) {
       history.replaceState(
-        { evaNews: { cat, region, page: clampedPage } },
+        { evaNews: { cat, region, year, page: clampedPage } },
         '',
         url,
       );
@@ -1322,7 +1398,7 @@ async function loadNewsPage(
  * the locale URL right after, so this is only a bridge). */
 function applyNewsFilter(): void {
   if (!newsGridEl()) return;
-  if (newsCat !== 'all' || newsRegion !== 'all') {
+  if (newsFiltered()) {
     void loadNewsPage(newsPage);
   } else {
     renderPager();
@@ -1354,10 +1430,6 @@ function initNewsList(disposers: (() => void)[], initialPage?: number): void {
   newsTotal = Number(grid.getAttribute('data-news-total')) || 0;
 
   /* Filtered state arrives as query parameters on the listing. */
-  const query = new URLSearchParams(location.search);
-  const queryCat = query.get('cat');
-  const queryRegion = query.get('region');
-  const queryPage = Number(query.get('page'));
   const validCat = (value: string | null) =>
     value != null &&
     ['all', 'new', 'stream', 'event', 'food', 'live', 'goods', 'official'].includes(
@@ -1366,23 +1438,90 @@ function initNewsList(disposers: (() => void)[], initialPage?: number): void {
   const validRegion = (value: string | null) =>
     value != null &&
     ['all', 'jp', 'cn', 'hk', 'tw', 'kr', 'sg', 'global'].includes(value);
-  newsCat = validCat(queryCat) ? queryCat! : 'all';
-  newsRegion = validRegion(queryRegion) ? queryRegion! : 'all';
-  newsPage =
-    Number.isInteger(queryPage) && queryPage > 0 ? queryPage : ssrPage;
+  const yearChips = () => [
+    ...document.querySelectorAll<HTMLAnchorElement>(
+      '[data-newsyears] a[data-year]',
+    ),
+  ];
+  const validYear = (value: string | null) =>
+    value === 'all' ||
+    (value != null && yearChips().some((a) => a.dataset.year === value));
+  const yearStartPage = (year: string) =>
+    Number(yearChips().find((a) => a.dataset.year === year)?.dataset.yearPage) ||
+    1;
+  /* Read cat/region/year from the query into module state and
+     return the page to show. A year with no category/region
+     filter is not a query state: it normalises to the static
+     listing page where that year starts. */
+  const readQueryState = (q: URLSearchParams, fallbackPage: number) => {
+    newsCat = validCat(q.get('cat')) ? q.get('cat')! : 'all';
+    newsRegion = validRegion(q.get('region')) ? q.get('region')! : 'all';
+    const queryPage = Number(q.get('page'));
+    const page =
+      Number.isInteger(queryPage) && queryPage > 0 ? queryPage : fallbackPage;
+    const queryYear = q.get('year');
+    if (newsFiltered()) {
+      newsYear = validYear(queryYear) ? queryYear! : 'all';
+      return page;
+    }
+    newsYear = 'all';
+    if (queryYear && queryYear !== 'all' && validYear(queryYear)) {
+      return yearStartPage(queryYear);
+    }
+    return page;
+  };
+  newsPage = readQueryState(new URLSearchParams(location.search), ssrPage);
   syncNewsFilterButtons();
 
+  /* Changing category/region keeps the year; clearing both
+     while a year is selected lands on that year's static page. */
+  const onFilterChange = () => {
+    syncNewsFilterButtons();
+    if (!newsFiltered() && newsYear !== 'all') {
+      const page = yearStartPage(newsYear);
+      newsYear = 'all';
+      void loadNewsPage(page, { push: true, scroll: true });
+    } else {
+      void loadNewsPage(1, { push: true });
+    }
+  };
   document.querySelectorAll('.seg button[data-newsfilter]').forEach((b) => {
     b.addEventListener('click', () => {
       newsCat = b.getAttribute('data-newsfilter')!;
-      syncNewsFilterButtons();
-      void loadNewsPage(1, { push: true });
+      onFilterChange();
     });
   });
   document.querySelectorAll('.seg button[data-regionfilter]').forEach((b) => {
     b.addEventListener('click', () => {
       newsRegion = b.getAttribute('data-regionfilter')!;
-      syncNewsFilterButtons();
+      onFilterChange();
+    });
+  });
+  /* Year chips are static links: unfiltered, a year navigates to
+     its start page (default link behaviour, no JS needed);
+     filtered, the click becomes the third filter dimension. */
+  yearChips().forEach((a) => {
+    a.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+        return;
+      }
+      const year = a.dataset.year!;
+      if (a.classList.contains('yearempty') && year !== newsYear) {
+        e.preventDefault();
+        return;
+      }
+      if (!newsFiltered()) {
+        if (year === 'all') {
+          e.preventDefault();
+          newsYear = 'all';
+          a.closest('details')?.removeAttribute('open');
+          void loadNewsPage(1, { push: true, scroll: true });
+        }
+        return;
+      }
+      e.preventDefault();
+      newsYear = year;
+      a.closest('details')?.removeAttribute('open');
       void loadNewsPage(1, { push: true });
     });
   });
@@ -1391,11 +1530,9 @@ function initNewsList(disposers: (() => void)[], initialPage?: number): void {
     if (!newsGridEl()) return;
     const q = new URLSearchParams(location.search);
     const pathPage = location.pathname.match(/\/news\/(\d+)\/$/);
-    newsCat = validCat(q.get('cat')) ? q.get('cat')! : 'all';
-    newsRegion = validRegion(q.get('region')) ? q.get('region')! : 'all';
-    const page = Number(q.get('page')) || (pathPage ? Number(pathPage[1]) : 1);
+    const page = readQueryState(q, pathPage ? Number(pathPage[1]) : 1);
     syncNewsFilterButtons();
-    void loadNewsPage(page, { scroll: false });
+    void loadNewsPage(page, { scroll: false, replace: true });
   };
   window.addEventListener('popstate', onPopState);
   disposers.push(() => window.removeEventListener('popstate', onPopState));
@@ -1409,6 +1546,7 @@ function initNewsList(disposers: (() => void)[], initialPage?: number): void {
     if (!target) return null;
     newsCat = 'all';
     newsRegion = 'all';
+    newsYear = 'all';
     syncNewsFilterButtons();
     const ok = await loadNewsPage(target.page, { push: true });
     if (!ok) return null;
@@ -1420,14 +1558,21 @@ function initNewsList(disposers: (() => void)[], initialPage?: number): void {
     ensureListCard = null;
   });
 
-  if (newsCat !== 'all' || newsRegion !== 'all' || newsPage !== ssrPage) {
+  if (newsFiltered() || newsPage !== ssrPage) {
     void loadNewsPage(newsPage, { replace: true });
   } else {
     renderPager();
     history.replaceState(
-      { evaNews: { cat: newsCat, region: newsRegion, page: newsPage } },
+      {
+        evaNews: {
+          cat: newsCat,
+          region: newsRegion,
+          year: newsYear,
+          page: newsPage,
+        },
+      },
       '',
-      location.href,
+      newsStateUrl(newsCat, newsRegion, newsYear, newsPage),
     );
   }
 }
