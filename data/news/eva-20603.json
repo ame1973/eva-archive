@@ -1,83 +1,153 @@
 {
- "id": "eva-20603",
- "publishedAt": "2023-10-13",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/20603",
-   "label": "EVA INFO JP",
-   "publishedAt": "2023-10-13"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA STORE LIMITED＠Coaska Bayside Stores 舉行決定 EVA STORE LIMITED at Coaska Bayside Stores Announced EVA STORE LIMITED@コースカ ベイサイドストアーズが開催決定！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/20603",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2023 年 10 月 13 日",
-   "2023 年 10 月 13 日",
-   "2023 年 10 月 13 日",
-   "13 Oct 2023",
-   "2023年10月13日",
-   "2023년 10월 13일",
-   "13 oct 2023",
-   "13 oct. 2023"
+  "id": "eva-20603",
+  "publishedAt": "2023-10-13",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2023-11-03",
+    "end": "2023-11-19"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/20603",
+      "label": "EVA INFO JP",
+      "publishedAt": "2023-10-13"
+    }
   ],
-  "t": [
-   "EVA STORE LIMITED＠Coaska Bayside Stores 舉行決定",
-   "EVA STORE LIMITED＠Coaska Bayside Stores 舉行決定",
-   "EVA STORE LIMITED＠Coaska Bayside Stores 举行决定",
-   "EVA STORE LIMITED at Coaska Bayside Stores Announced",
-   "EVA STORE LIMITED@コースカ ベイサイドストアーズが開催決定！",
-   "EVA STORE LIMITED@코스카 베이사이드 스토어즈 개최 결정",
-   "Anunciada EVA STORE LIMITED en Coaska Bayside Stores",
-   "EVA STORE LIMITED au Coaska Bayside Stores annoncée"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "期間限定官方商店 EVA STORE LIMITED 於神奈川縣橫須賀市 Coaska Bayside Stores 舉行，日期為 11 月 3 日至 19 日，地點在 3 樓特設會場。",
-   "期間限定官方商店 EVA STORE LIMITED 喺神奈川縣橫須賀市 Coaska Bayside Stores 舉行，日期為 11 月 3 日至 19 日，地點喺 3 樓特設會場。",
-   "期间限定官方商店 EVA STORE LIMITED 于神奈川县横须贺市 Coaska Bayside Stores 举行，日期为 11 月 3 日至 19 日，地点在 3 楼特设会场。",
-   "EVA STORE LIMITED was held at Coaska Bayside Stores in Yokosuka, Kanagawa, from 3 to 19 November in the 3F special venue.",
-   "EVA STORE LIMITEDが神奈川県横須賀市のコースカ ベイサイドストアーズ3F特設会場で11月3日～19日に開催された。",
-   "EVA STORE LIMITED가 가나가와현 요코스카시 코스카 베이사이드 스토어즈 3층 특설 회장에서 11월 3일부터 19일까지 개최됐다.",
-   "EVA STORE LIMITED se celebró en Coaska Bayside Stores, Yokosuka, Kanagawa, del 3 al 19 de noviembre en el espacio especial de la 3.ª planta.",
-   "EVA STORE LIMITED s'est tenue au Coaska Bayside Stores de Yokosuka, Kanagawa, du 3 au 19 novembre dans l'espace spécial du 3e étage."
+  "search": "EVA STORE LIMITED コースカ ベイサイドストアーズ Coaska Bayside Stores 橫須賀 横須賀市 EVANGELION STORE 明信片|cat.news",
+  "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d1c3ebcda4f38712bcf7c6c650783dd7.webp",
+  "link": "https://www.eva-info.jp/20603",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2023 年 10 月 13 日",
+      "2023 年 10 月 13 日",
+      "2023 年 10 月 13 日",
+      "13 Oct 2023",
+      "2023年10月13日",
+      "2023년 10월 13일",
+      "13 oct 2023",
+      "13 oct. 2023"
+    ],
+    "t": [
+      "EVA STORE LIMITED＠Coaska Bayside Stores 2023年11月3日至19日在橫須賀舉行",
+      "EVA STORE LIMITED＠Coaska Bayside Stores 2023年11月3日至19日在橫須賀舉行",
+      "EVA STORE LIMITED＠Coaska Bayside Stores 2023年11月3日至19日在横须贺举行",
+      "EVA STORE LIMITED at Coaska Bayside Stores, Yokosuka, 3–19 November 2023",
+      "EVA STORE LIMITED@コースカ ベイサイドストアーズ、2023年11月3日～19日に横須賀で開催",
+      "EVA STORE LIMITED@코스카 베이사이드 스토어즈, 2023년 11월 3~19일 요코스카 개최",
+      "EVA STORE LIMITED en Coaska Bayside Stores, Yokosuka, del 3 al 19 de noviembre de 2023",
+      "EVA STORE LIMITED au Coaska Bayside Stores, Yokosuka, du 3 au 19 novembre 2023"
+    ],
+    "short": [
+      "期間限定官方商店 EVA STORE LIMITED 2023年11月3日（星期五、公眾假期）至19日（星期日）在神奈川縣橫須賀市 Coaska Bayside Stores 3樓特設會場（GAP 前）舉行，10:00至18:00營業，消費滿1,000日圓（含稅）每筆交易隨機贈原創明信片一張（全2種）。",
+      "期間限定官方商店 EVA STORE LIMITED 2023年11月3日（星期五、公眾假期）至19日（星期日）在神奈川縣橫須賀市 Coaska Bayside Stores 3樓特設會場（GAP 前）舉行，10:00至18:00營業，消費滿1,000日圓（含稅）每筆交易隨機贈原創明信片一張（全2種）。",
+      "期间限定官方商店 EVA STORE LIMITED 2023年11月3日（星期五、公众假期）至19日（星期日）在神奈川县横须贺市 Coaska Bayside Stores 3楼特设会场（GAP 前）举行，10:00至18:00营业，消费满1,000日圆（含税）每笔交易随机赠原创明信片一张（全2种）。",
+      "EVA STORE LIMITED ran from Friday 3 November 2023 (public holiday) to Sunday 19 November at the 3F special venue (in front of GAP) of Coaska Bayside Stores, Yokosuka, Kanagawa, open 10:00–18:00, with one random original postcard (two designs) per transaction of ¥1,000 or more tax included.",
+      "EVA STORE LIMITEDが2023年11月3日（金・祝）～19日（日）に神奈川県横須賀市コースカ ベイサイドストアーズ3F特設会場（GAP前）で開催され、営業時間10:00～18:00、税込1,000円以上購入で1会計につきオリジナルポストカード（全2種）をランダムで1枚進呈した。",
+      "기간 한정 공식 스토어 EVA STORE LIMITED가 2023년 11월 3일(금·공휴일)~19일(일) 가나가와현 요코스카시 코스카 베이사이드 스토어즈 3층 특설 회장(GAP 앞)에서 열렸고 영업시간 10:00~18:00, 세금 포함 1,000엔 이상 구매 시 거래당 오리지널 포스트카드(전 2종) 1장을 무작위로 증정했다.",
+      "EVA STORE LIMITED se celebró del viernes 3 de noviembre de 2023 (festivo) al domingo 19 en el espacio especial de la 3.ª planta (frente a GAP) de Coaska Bayside Stores, Yokosuka, Kanagawa, de 10:00 a 18:00, con una postal original aleatoria (dos diseños) por compra de 1.000 yenes o más impuestos incluidos.",
+      "EVA STORE LIMITED s'est tenue du vendredi 3 novembre 2023 (jour férié) au dimanche 19 dans l'espace spécial du 3e étage (devant GAP) du Coaska Bayside Stores, Yokosuka, Kanagawa, de 10h00 à 18h00, avec une carte postale originale aléatoire (deux designs) par achat de 1 000 yens ou plus TTC."
+    ],
+    "full": [
+      "<h4>概要</h4><p>期間限定官方商店 EVA STORE LIMITED 2023年11月3日（星期五、公眾假期）至11月19日（星期日）在神奈川縣橫須賀市本町2-1-12（郵編238-0041）Coaska Bayside Stores（コースカ ベイサイドストアーズ）3樓特設會場（GAP 前）舉行，營業時間10:00至18:00，電話046-828-8211。會場備有只有 EVANGELION STORE 才可入手的商品及最新 EVA 商品，並設購買者限定特典。</p><h4>詳情</h4><p>會場限定特典：會期中消費滿1,000日圓（含稅），每筆交易隨機贈「原創明信片（全2種）」一張，圖示 A 款為式波・明日香・蘭格雷與綾波麗、B 款為初號機。圖片僅供參考，實際商品可能看起來不同；商品數量有限，售完請諒；規格內容可能未預告變更；經銷商品與庫存請向各店查詢。</p>",
+      "<h4>概要</h4><p>期間限定官方商店 EVA STORE LIMITED 2023年11月3日（星期五、公眾假期）至11月19日（星期日）在神奈川縣橫須賀市本町2-1-12（郵編238-0041）Coaska Bayside Stores（コースカ ベイサイドストアーズ）3樓特設會場（GAP 前）舉行，營業時間10:00至18:00，電話046-828-8211。會場備有只有 EVANGELION STORE 才可入手的商品及最新 EVA 商品，並設購買者限定特典。</p><h4>詳情</h4><p>會場限定特典：會期中消費滿1,000日圓（含稅），每筆交易隨機贈「原創明信片（全2種）」一張，圖示 A 款為式波・明日香・蘭格雷與綾波麗、B 款為初號機。圖片僅供參考，實際商品可能看起來不同；商品數量有限，售完請諒；規格內容可能未預告變更；經銷商品與庫存請向各店查詢。</p>",
+      "<h4>概要</h4><p>期间限定官方商店 EVA STORE LIMITED 2023年11月3日（星期五、公众假期）至11月19日（星期日）在神奈川县横须贺市本町2-1-12（邮编238-0041）Coaska Bayside Stores（コースカ ベイサイドストアーズ）3楼特设会场（GAP 前）举行，营业时间10:00至18:00，电话046-828-8211。会场备有只有 EVANGELION STORE 才可入手的商品及最新 EVA 商品，并设购买者限定特典。</p><h4>详情</h4><p>会场限定特典：会期中消费满1,000日圆（含税），每笔交易随机赠“原创明信片（全2种）”一张，图示 A 款为式波・明日香・兰格雷与绫波丽、B 款为初号机。图片仅供参考，实际商品可能看起来不同；商品数量有限，售完请谅；规格内容可能未预告变更；经销商品与库存请向各店查询。</p>",
+      "<h4>Overview</h4><p>EVA STORE LIMITED, the limited-period official store, ran from Friday 3 November 2023 (public holiday) to Sunday 19 November at the 3F special venue (in front of GAP) of Coaska Bayside Stores, 2-1-12 Honcho, Yokosuka, Kanagawa 238-0041, open 10:00–18:00, telephone 046-828-8211. It stocked items available only from EVANGELION STORE and the latest Evangelion goods, with a purchaser-only bonus.</p><h4>Details</h4><p>Venue bonus: during the run, each transaction of ¥1,000 or more tax included received one random original postcard (two designs), shown as design A with Asuka Shikinami Langley and Rei Ayanami and design B with Unit-01. Images were illustrative and actual products could look different; quantities were limited, specifications could change without notice, and stock enquiries went to each store.</p>",
+      "<h4>概要</h4><p>期間限定オフィシャルストアEVA STORE LIMITEDが2023年11月3日（金・祝）～11月19日（日）に〒238-0041神奈川県横須賀市本町2-1-12コースカ ベイサイドストアーズ3F特設会場（GAP前）で開催され、営業時間は10:00～18:00、電話046-828-8211。EVANGELION STOREでしか手に入らないアイテムや最新のエヴァグッズが用意され、購入者限定特典もあった。</p><h4>詳細</h4><p>会場限定特典として、会期中税込1,000円以上購入すると1会計につき「オリジナルポストカード（全2種）」1枚がランダムで進呈された。画像の特典Aは式波・アスカ・ラングレーと綾波レイ、特典Bは初号機。画像はイメージで実際の商品と異なって見える場合があり、数量限定、仕様・内容は予告なく変更の場合があり、取扱商品・在庫は各店舗へ問い合わせる形だった。</p>",
+      "<h4>개요</h4><p>기간 한정 공식 스토어 EVA STORE LIMITED가 2023년 11월 3일(금·공휴일)~11월 19일(일) 우편번호 238-0041 가나가와현 요코스카시 혼초 2-1-12 코스카 베이사이드 스토어즈 3층 특설 회장(GAP 앞)에서 열렸고 영업시간 10:00~18:00, 전화 046-828-8211이었다. EVANGELION STORE에서만 구할 수 있는 아이템과 최신 에반게리온 굿즈가 준비됐고 구매자 한정 특전도 있었다.</p><h4>상세</h4><p>회장 한정 특전으로 기간 중 세금 포함 1,000엔 이상 구매하면 거래당 오리지널 포스트카드(전 2종) 1장을 무작위로 증정했다. 이미지 특전 A는 시키나미 아스카 랑그레이와 아야나미 레이, 특전 B는 초호기였다. 이미지는 예시로 실제 상품과 다르게 보일 수 있었고 수량 한정, 사양·내용은 예고 없이 변경될 수 있었으며 취급 상품·재고는 각 점포에 문의해야 했다.</p>",
+      "<h4>Resumen</h4><p>EVA STORE LIMITED, tienda oficial por tiempo limitado, se celebró del viernes 3 de noviembre de 2023 (festivo) al domingo 19 en el espacio especial de la 3.ª planta (frente a GAP) de Coaska Bayside Stores, Honcho 2-1-12, Yokosuka, Kanagawa 238-0041, de 10:00 a 18:00, teléfono 046-828-8211. Ofreció artículos solo disponibles en EVANGELION STORE y productos recientes de Evangelion, con regalo para compradores.</p><h4>Detalles</h4><p>Regalo del recinto: durante el periodo, cada compra de 1.000 yenes o más impuestos incluidos recibió una postal original aleatoria (dos diseños), mostrada como A con Asuka Shikinami Langley y Rei Ayanami y B con la Unidad-01. Las imágenes eran ilustrativas, las cantidades limitadas, las especificaciones podían cambiar sin aviso y el stock se consultaba en cada tienda.</p>",
+      "<h4>Aperçu</h4><p>EVA STORE LIMITED, boutique officielle éphémère, s'est tenue du vendredi 3 novembre 2023 (jour férié) au dimanche 19 dans l'espace spécial du 3e étage (devant GAP) du Coaska Bayside Stores, Honcho 2-1-12, Yokosuka, Kanagawa 238-0041, de 10h00 à 18h00, téléphone 046-828-8211. Elle proposait des articles uniquement chez EVANGELION STORE et les derniers produits Evangelion, avec un cadeau réservé aux acheteurs.</p><h4>Détails</h4><p>Cadeau du lieu : pendant la période, chaque achat de 1 000 yens ou plus TTC recevait une carte postale originale aléatoire (deux designs), A avec Asuka Shikinami Langley et Rei Ayanami et B avec l'Unité-01. Images non contractuelles, quantités limitées, spécifications modifiables sans préavis, stock à demander en boutique.</p>"
+    ],
+    "d": [
+      "期間限定官方商店 EVA STORE LIMITED 2023年11月3日（星期五、公眾假期）至19日（星期日）在神奈川縣橫須賀市 Coaska Bayside Stores 3樓特設會場（GAP 前）舉行，10:00至18:00營業，消費滿1,000日圓（含稅）每筆交易隨機贈原創明信片一張（全2種）。",
+      "期間限定官方商店 EVA STORE LIMITED 2023年11月3日（星期五、公眾假期）至19日（星期日）在神奈川縣橫須賀市 Coaska Bayside Stores 3樓特設會場（GAP 前）舉行，10:00至18:00營業，消費滿1,000日圓（含稅）每筆交易隨機贈原創明信片一張（全2種）。",
+      "期间限定官方商店 EVA STORE LIMITED 2023年11月3日（星期五、公众假期）至19日（星期日）在神奈川县横须贺市 Coaska Bayside Stores 3楼特设会场（GAP 前）举行，10:00至18:00营业，消费满1,000日圆（含税）每笔交易随机赠原创明信片一张（全2种）。",
+      "EVA STORE LIMITED ran from Friday 3 November 2023 (public holiday) to Sunday 19 November at the 3F special venue (in front of GAP) of Coaska Bayside Stores, Yokosuka, Kanagawa, open 10:00–18:00, with one random original postcard (two designs) per transaction of ¥1,000 or more tax included.",
+      "EVA STORE LIMITEDが2023年11月3日（金・祝）～19日（日）に神奈川県横須賀市コースカ ベイサイドストアーズ3F特設会場（GAP前）で開催され、営業時間10:00～18:00、税込1,000円以上購入で1会計につきオリジナルポストカード（全2種）をランダムで1枚進呈した。",
+      "기간 한정 공식 스토어 EVA STORE LIMITED가 2023년 11월 3일(금·공휴일)~19일(일) 가나가와현 요코스카시 코스카 베이사이드 스토어즈 3층 특설 회장(GAP 앞)에서 열렸고 영업시간 10:00~18:00, 세금 포함 1,000엔 이상 구매 시 거래당 오리지널 포스트카드(전 2종) 1장을 무작위로 증정했다.",
+      "EVA STORE LIMITED se celebró del viernes 3 de noviembre de 2023 (festivo) al domingo 19 en el espacio especial de la 3.ª planta (frente a GAP) de Coaska Bayside Stores, Yokosuka, Kanagawa, de 10:00 a 18:00, con una postal original aleatoria (dos diseños) por compra de 1.000 yenes o más impuestos incluidos.",
+      "EVA STORE LIMITED s'est tenue du vendredi 3 novembre 2023 (jour férié) au dimanche 19 dans l'espace spécial du 3e étage (devant GAP) du Coaska Bayside Stores, Yokosuka, Kanagawa, de 10h00 à 18h00, avec une carte postale originale aléatoire (deux designs) par achat de 1 000 yens ou plus TTC."
+    ],
+    "p1": [
+      "會期：2023年11月3日至19日 10:00–18:00",
+      "會期：2023年11月3日至19日 10:00–18:00",
+      "会期：2023年11月3日至19日 10:00–18:00",
+      "Period: 3–19 Nov 2023, 10:00–18:00",
+      "会期：2023年11月3日～19日 10:00～18:00",
+      "기간: 2023년 11월 3~19일 10:00~18:00",
+      "Periodo: 3–19 nov 2023, 10:00–18:00",
+      "Période : 3–19 nov. 2023, 10h00–18h00"
+    ],
+    "p2": [
+      "地點：橫須賀 Coaska Bayside Stores 3樓特設會場",
+      "地點：橫須賀 Coaska Bayside Stores 3樓特設會場",
+      "地点：横须贺 Coaska Bayside Stores 3楼特设会场",
+      "Venue: Coaska Bayside Stores 3F, Yokosuka",
+      "会場：横須賀コースカ ベイサイドストアーズ3F特設会場",
+      "장소: 요코스카 코스카 베이사이드 스토어즈 3층 특설 회장",
+      "Lugar: Coaska Bayside Stores 3.ª planta, Yokosuka",
+      "Lieu : Coaska Bayside Stores 3e étage, Yokosuka"
+    ],
+    "gal1": [
+      "EVA STORE LIMITED＠Coaska Bayside Stores 標題圖",
+      "EVA STORE LIMITED＠Coaska Bayside Stores 標題圖",
+      "EVA STORE LIMITED＠Coaska Bayside Stores 标题图",
+      "EVA STORE LIMITED at Coaska Bayside Stores title graphic",
+      "EVA STORE LIMITED@コースカ ベイサイドストアーズのタイトル画像",
+      "EVA STORE LIMITED@코스카 베이사이드 스토어즈 타이틀 이미지",
+      "Gráfico de título EVA STORE LIMITED en Coaska Bayside Stores",
+      "Titre EVA STORE LIMITED au Coaska Bayside Stores"
+    ],
+    "gal2": [
+      "會場特典明信片 A：明日香與麗，正背面",
+      "會場特典明信片 A：明日香與麗，正背面",
+      "会场特典明信片 A：明日香与丽，正背面",
+      "Venue bonus postcard A: Asuka and Rei, front and back",
+      "会場特典ポストカードA：アスカとレイ、表裏",
+      "회장 특전 포스트카드 A: 아스카와 레이, 앞뒤",
+      "Postal regalo A: Asuka y Rei, anverso y reverso",
+      "Carte postale cadeau A : Asuka et Rei, recto verso"
+    ],
+    "gal3": [
+      "會場特典明信片 B：初號機，正背面",
+      "會場特典明信片 B：初號機，正背面",
+      "会场特典明信片 B：初号机，正背面",
+      "Venue bonus postcard B: Unit-01, front and back",
+      "会場特典ポストカードB：初号機、表裏",
+      "회장 특전 포스트카드 B: 초호기, 앞뒤",
+      "Postal regalo B: Unidad-01, anverso y reverso",
+      "Carte postale cadeau B : Unité-01, recto verso"
+    ]
+  },
+  "eventVenue": {
+    "name": "Coaska Bayside Stores 3F特設会場（GAP前）",
+    "streetAddress": "本町2-1-12",
+    "addressLocality": "横須賀市",
+    "postalCode": "238-0041",
+    "addressCountry": "JP"
+  },
+  "related": [],
+  "images": [
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-31106cce9a01630f2b0bbd352bc8cdf7.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3b993a3dca9bb3168ec402c335d82119.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-981abf8d24648f746da11b41987238f3.webp",
+      "altKey": "gal3"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>期間限定官方商店 EVA STORE LIMITED 於神奈川縣橫須賀市 Coaska Bayside Stores 舉行，日期為 11 月 3 日至 19 日，地點在 3 樓特設會場。</p><h4>詳情</h4><p>營業時間 10:00 至 18:00；消費滿 1,000 日圓（含稅），每筆交易可隨機獲原創明信片一張（全 2 種）。</p>",
-   "<h4>概要</h4><p>期間限定官方商店 EVA STORE LIMITED 喺神奈川縣橫須賀市 Coaska Bayside Stores 舉行，日期為 11 月 3 日至 19 日，地點喺 3 樓特設會場。</p><h4>詳情</h4><p>營業時間 10:00 至 18:00；消費滿 1,000 日圓（含稅），每筆交易可隨機獲原創明信片一張（全 2 種）。</p>",
-   "<h4>概要</h4><p>期间限定官方商店 EVA STORE LIMITED 于神奈川县横须贺市 Coaska Bayside Stores 举行，日期为 11 月 3 日至 19 日，地点在 3 楼特设会场。</p><h4>详情</h4><p>营业时间 10:00 至 18:00；消费满 1,000 日元（含税），每笔交易可随机获原创明信片一张（全 2 种）。</p>",
-   "<h4>Overview</h4><p>EVA STORE LIMITED was held at Coaska Bayside Stores in Yokosuka, Kanagawa, from 3 to 19 November in the 3F special venue.</p><h4>Details</h4><p>Hours 10:00–18:00; purchases of ¥1,000 or more received one random original postcard (2 designs) per transaction.</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITEDが神奈川県横須賀市のコースカ ベイサイドストアーズ3F特設会場で11月3日～19日に開催された。</p><h4>詳細</h4><p>営業時間は10:00～18:00で、税込1,000円以上購入すると1会計につきオリジナルポストカード（全2種）がランダムで1枚贈られた。</p>",
-   "<h4>개요</h4><p>EVA STORE LIMITED가 가나가와현 요코스카시 코스카 베이사이드 스토어즈 3층 특설 회장에서 11월 3일부터 19일까지 개최됐다.</p><h4>상세</h4><p>영업시간은 10:00~18:00이며 세금 포함 1,000엔 이상 구매 시 1회 계산당 오리지널 엽서(전 2종) 1장이 무작위로 증정됐다.</p>",
-   "<h4>Resumen</h4><p>EVA STORE LIMITED se celebró en Coaska Bayside Stores, Yokosuka, Kanagawa, del 3 al 19 de noviembre en el espacio especial de la 3.ª planta.</p><h4>Detalles</h4><p>Horario de 10:00 a 18:00; desde 1.000 yenes, una postal original al azar (2 diseños) por transacción.</p>",
-   "<h4>Aperçu</h4><p>EVA STORE LIMITED s'est tenue au Coaska Bayside Stores de Yokosuka, Kanagawa, du 3 au 19 novembre dans l'espace spécial du 3e étage.</p><h4>Détails</h4><p>Ouvert de 10 h à 18 h ; dès 1 000 yens, une carte postale originale aléatoire (2 modèles) par transaction.</p>"
-  ],
-  "d": [
-   "期間限定官方商店 EVA STORE LIMITED 於神奈川縣橫須賀市 Coaska Bayside Stores 舉行，日期為 11 月 3 日至 19 日，地點在 3 樓特設會場。",
-   "期間限定官方商店 EVA STORE LIMITED 喺神奈川縣橫須賀市 Coaska Bayside Stores 舉行，日期為 11 月 3 日至 19 日，地點喺 3 樓特設會場。",
-   "期间限定官方商店 EVA STORE LIMITED 于神奈川县横须贺市 Coaska Bayside Stores 举行，日期为 11 月 3 日至 19 日，地点在 3 楼特设会场。",
-   "EVA STORE LIMITED was held at Coaska Bayside Stores in Yokosuka, Kanagawa, from 3 to 19 November in the 3F special venue.",
-   "EVA STORE LIMITEDが神奈川県横須賀市のコースカ ベイサイドストアーズ3F特設会場で11月3日～19日に開催された。",
-   "EVA STORE LIMITED가 가나가와현 요코스카시 코스카 베이사이드 스토어즈 3층 특설 회장에서 11월 3일부터 19일까지 개최됐다.",
-   "EVA STORE LIMITED se celebró en Coaska Bayside Stores, Yokosuka, Kanagawa, del 3 al 19 de noviembre en el espacio especial de la 3.ª planta.",
-   "EVA STORE LIMITED s'est tenue au Coaska Bayside Stores de Yokosuka, Kanagawa, du 3 au 19 novembre dans l'espace spécial du 3e étage."
-  ],
-  "p1": [
-   "日期／期間：2023-10-13",
-   "日期／期間：2023-10-13",
-   "日期／期间：2023-10-13",
-   "Date / Period: 2023-10-13",
-   "日付・期間：2023-10-13",
-   "날짜·기간：2023-10-13",
-   "Fecha / periodo: 2023-10-13",
-   "Date / période: 2023-10-13"
-  ]
- }
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-21"
 }

@@ -2,7 +2,10 @@
   "id": "eva-20778",
   "publishedAt": "2023-11-07",
   "publishedStatus": "confirmed",
-  "eventPeriod": null,
+  "eventPeriod": {
+    "start": "2023-11-17",
+    "end": "2023-11-19"
+  },
   "sources": [
     {
       "href": "https://www.eva-info.jp/20778",
@@ -12,10 +15,10 @@
   ],
   "category": "event",
   "regions": [
-    "global"
+    "mo"
   ],
-  "search": "EVANGELION RACING 宣布出戰第 70 屆澳門格蘭披治 FIA GT 世界盃 Evangelion Racing to Enter 70th Macau Grand Prix FIA GT World Cup エヴァンゲリオンレーシング、70thマカオグランプリ2023 FIA GTワールドカップ参戦発表|cat.news",
-  "image": null,
+  "search": "エヴァンゲリオンレーシング EVANGELION RACING 70th マカオグランプリ Macau Grand Prix FIA GT World Cup TORO RACING AMG GT3 EVO マーチー・リー Marchy Lee 李英健 霧島聖子|cat.news",
+  "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-50253cd3edb48b5f71523445b7bf9ab5.webp",
   "link": "https://www.eva-info.jp/20778",
   "source": "EVA INFO JP",
   "i18n": {
@@ -30,57 +33,145 @@
       "7 nov. 2023"
     ],
     "t": [
-      "EVANGELION RACING 宣布出戰第 70 屆澳門格蘭披治 FIA GT 世界盃",
-      "EVANGELION RACING 宣布出戰第 70 屆澳門格蘭披治 FIA GT 世界盃",
-      "EVANGELION RACING 宣布出战第 70 届澳门格兰披治 FIA GT 世界杯",
-      "Evangelion Racing to Enter 70th Macau Grand Prix FIA GT World Cup",
-      "エヴァンゲリオンレーシング、70thマカオグランプリ2023 FIA GTワールドカップ参戦発表",
-      "에반게리온 레이싱, 제70회 마카오 그랑프리 FIA GT 월드컵 참전 발표",
-      "Evangelion Racing participará en la Copa Mundial FIA GT del 70.º Gran Premio de Macao",
-      "Evangelion Racing engagée à la Coupe du monde FIA GT du 70e Grand Prix de Macao"
+      "EVANGELION RACING 出戰第70屆澳門格蘭披治 FIA GT 世界盃，初號機配色 AMG GT3 EVO",
+      "EVANGELION RACING 出戰第70屆澳門格蘭披治 FIA GT 世界盃，初號機配色 AMG GT3 EVO",
+      "EVANGELION RACING 出战第70届澳门格兰披治 FIA GT 世界杯，初号机配色 AMG GT3 EVO",
+      "Evangelion Racing entered 70th Macau Grand Prix FIA GT World Cup with Unit-01-coloured AMG GT3 EVO",
+      "エヴァンゲリオンレーシング、70thマカオグランプリ FIA GTワールドカップ参戦、初号機カラー AMG GT3 EVO",
+      "에반게리온 레이싱, 제70회 마카오 그랑프리 FIA GT 월드컵 참전, 초호기 컬러 AMG GT3 EVO",
+      "Evangelion Racing compitió en la Copa Mundial FIA GT del 70.º Gran Premio de Macao con AMG GT3 EVO colores Unidad-01",
+      "Evangelion Racing à la Coupe du monde FIA GT du 70e Grand Prix de Macao avec AMG GT3 EVO aux couleurs de l'Unité-01"
     ],
     "short": [
-      "EVANGELION RACING 與 TORO RACING 組隊，以初號機配色 AMG GT3 EVO 出戰 2023 年 11 月 17 至 19 日澳門格蘭披治。",
-      "EVANGELION RACING 同 TORO RACING 組隊，以初號機配色 AMG GT3 EVO 出戰 2023 年 11 月 17 至 19 日澳門格蘭披治。",
-      "EVANGELION RACING 与 TORO RACING 组队，以初号机配色 AMG GT3 EVO 出战 2023 年 11 月 17 至 19 日澳门格兰披治。",
-      "Evangelion Racing teamed with TORO RACING to race a Unit-01-liveried AMG GT3 EVO at the Macau Grand Prix, 17–19 Nov 2023.",
-      "エヴァンゲリオンレーシングがTORO RACINGとタッグを組み、初号機カラーのAMG GT3 EVOで2023年11月17日～19日のマカオグランプリに参戦する。",
-      "에반게리온 레이싱이 TORO RACING과 팀을 이뤄 초호기 컬러 AMG GT3 EVO로 2023년 11월 17~19일 마카오 그랑프리에 참전한다.",
-      "Evangelion Racing se unió a TORO RACING para correr con un AMG GT3 EVO con los colores de la Unidad-01 en el Gran Premio de Macao, del 17 al 19 de noviembre de 2023.",
-      "Evangelion Racing s'est associée à TORO RACING pour courir avec une AMG GT3 EVO aux couleurs de l'Unité-01 au Grand Prix de Macao, du 17 au 19 novembre 2023."
+      "EVANGELION RACING 與 TORO RACING 組隊，以70號初號機紫綠配色 Mercedes-Benz AMG GT3 EVO 出戰2023年11月17至19日澳門格蘭披治，車手李英健（Marchy Lee）。",
+      "EVANGELION RACING 與 TORO RACING 組隊，以70號初號機紫綠配色 Mercedes-Benz AMG GT3 EVO 出戰2023年11月17至19日澳門格蘭披治，車手李英健（Marchy Lee）。",
+      "EVANGELION RACING 与 TORO RACING 组队，以70号初号机紫绿配色 Mercedes-Benz AMG GT3 EVO 出战2023年11月17至19日澳门格兰披治，车手李英健（Marchy Lee）。",
+      "Evangelion Racing teamed with TORO RACING to enter the No. 70 Unit-01 purple-and-green Mercedes-Benz AMG GT3 EVO in the Macau Grand Prix on 17-19 November 2023, driven by Marchy Lee.",
+      "エヴァンゲリオンレーシングはTORO RACINGと組み、70号車の初号機紫緑カラー Mercedes-Benz AMG GT3 EVOで2023年11月17〜19日のマカオグランプリに参戦し、ドライバーはマーチー・リーだった。",
+      "에반게리온 레이싱은 TORO RACING과 팀을 이뤄 70번 초호기 보라·녹색 컬러 Mercedes-Benz AMG GT3 EVO로 2023년 11월 17~19일 마카오 그랑프리에 참전했으며 드라이버는 마치 리였다.",
+      "Evangelion Racing se unió a TORO RACING para competir con el Mercedes-Benz AMG GT3 EVO n.º 70 en morado y verde Unidad-01 en el Gran Premio de Macao del 17 al 19 de noviembre de 2023, pilotado por Marchy Lee.",
+      "Evangelion Racing s'est associé à TORO RACING pour engager la Mercedes-Benz AMG GT3 EVO n°70 violet et vert Unité-01 au Grand Prix de Macao du 17 au 19 novembre 2023, pilotée par Marchy Lee."
     ],
     "full": [
-      "<h4>概要</h4><p>EVANGELION RACING 與 TORO RACING 組隊，以初號機配色 AMG GT3 EVO 出戰 2023 年 11 月 17 至 19 日澳門格蘭披治。</p><h4>詳情</h4><p>賽事為相隔 4 年舉行的「70th 澳門格蘭披治 2023 Macau GT Cup－FIA GT World Cup」。賽車為 Mercedes-Benz AMG GT3 EVO，採用初號機紫綠配色，名為「EVA RT TEST TYPE-01 AMG GT3 EVO」，將行駛澳門市街賽道；車手為香港車手李英健（Marchy Lee）。車隊 2020 年首次出戰澳門並取得 GT 盃季軍，今次為第二次挑戰。</p>",
-      "<h4>概要</h4><p>EVANGELION RACING 同 TORO RACING 組隊，以初號機配色 AMG GT3 EVO 出戰 2023 年 11 月 17 至 19 日澳門格蘭披治。</p><h4>詳情</h4><p>賽事係相隔 4 年舉行嘅「70th 澳門格蘭披治 2023 Macau GT Cup－FIA GT World Cup」。賽車係 Mercedes-Benz AMG GT3 EVO，採用初號機紫綠配色，名為「EVA RT TEST TYPE-01 AMG GT3 EVO」，會行駛澳門市街賽道；車手係香港車手李英健（Marchy Lee）。車隊 2020 年首次出戰澳門並攞到 GT 盃季軍，今次係第二次挑戰。</p>",
-      "<h4>概要</h4><p>EVANGELION RACING 与 TORO RACING 组队，以初号机配色 AMG GT3 EVO 出战 2023 年 11 月 17 至 19 日澳门格兰披治。</p><h4>详情</h4><p>赛事为相隔 4 年举行的「70th 澳门格兰披治 2023 Macau GT Cup－FIA GT World Cup」。赛车为 Mercedes-Benz AMG GT3 EVO，采用初号机紫绿配色，名为「EVA RT TEST TYPE-01 AMG GT3 EVO」，将行驶澳门市街赛道；车手为香港车手李英健（Marchy Lee）。车队 2020 年首次出战澳门并取得 GT 杯季军，今次为第二次挑战。</p>",
-      "<h4>Overview</h4><p>Evangelion Racing teamed with TORO RACING to race a Unit-01-liveried AMG GT3 EVO at the Macau Grand Prix, 17–19 Nov 2023.</p><h4>Details</h4><p>The event was the 70th Macau Grand Prix 2023 Macau GT Cup – FIA GT World Cup, returning after four years. The Mercedes-Benz AMG GT3 EVO in Unit-01 purple and green, named EVA RT TEST TYPE-01 AMG GT3 EVO, would race the Macau street circuit with Hong Kong driver Marchy Lee. The team had finished third in the GT Cup on its 2020 Macau debut; this was its second attempt.</p>",
-      "<h4>概要</h4><p>エヴァンゲリオンレーシングがTORO RACINGとタッグを組み、初号機カラーのAMG GT3 EVOで2023年11月17日～19日のマカオグランプリに参戦する。</p><h4>詳細</h4><p>4年ぶりの開催となる「70thマカオグランプリ2023 Macau GT Cup-FIA GT World Cup」への参戦。マシンはMercedes-Benz AMG GT3 EVOに初号機の紫と緑のカラーリングを施した「EVA RT TEST TYPE-01 AMG GT3 EVO」でマカオ市街地サーキットを走り、ドライバーは香港出身のマーチー・リー。2020年の初参戦でGTカップ3位を獲得しており、今回は2度目の挑戦となる。</p>",
-      "<h4>개요</h4><p>에반게리온 레이싱이 TORO RACING과 팀을 이뤄 초호기 컬러 AMG GT3 EVO로 2023년 11월 17~19일 마카오 그랑프리에 참전한다.</p><h4>상세</h4><p>4년 만에 열리는 「70th 마카오 그랑프리 2023 Macau GT Cup-FIA GT World Cup」 참전이다. 머신은 Mercedes-Benz AMG GT3 EVO에 초호기의 보라·녹색 컬러링을 입힌 「EVA RT TEST TYPE-01 AMG GT3 EVO」로 마카오 시가지 서킷을 달리며, 드라이버는 홍콩 출신 마치 리다. 2020년 첫 참전에서 GT컵 3위를 차지했고 이번이 두 번째 도전이다.</p>",
-      "<h4>Resumen</h4><p>Evangelion Racing se unió a TORO RACING para correr con un AMG GT3 EVO con los colores de la Unidad-01 en el Gran Premio de Macao, del 17 al 19 de noviembre de 2023.</p><h4>Detalles</h4><p>Era la 70.ª edición del Gran Premio de Macao 2023 Macau GT Cup – Copa Mundial FIA GT, de vuelta tras cuatro años. El Mercedes-Benz AMG GT3 EVO en morado y verde de la Unidad-01, llamado EVA RT TEST TYPE-01 AMG GT3 EVO, correría en el circuito urbano de Macao con el piloto hongkonés Marchy Lee. El equipo fue tercero en la GT Cup en su debut en 2020; era su segundo intento.</p>",
-      "<h4>Aperçu</h4><p>Evangelion Racing s'est associée à TORO RACING pour courir avec une AMG GT3 EVO aux couleurs de l'Unité-01 au Grand Prix de Macao, du 17 au 19 novembre 2023.</p><h4>Détails</h4><p>C'était la 70e édition du Grand Prix de Macao 2023 Macau GT Cup – Coupe du monde FIA GT, de retour après quatre ans. La Mercedes-Benz AMG GT3 EVO violette et verte de l'Unité-01, nommée EVA RT TEST TYPE-01 AMG GT3 EVO, devait courir sur le circuit urbain de Macao avec le pilote hongkongais Marchy Lee. Troisième de la GT Cup lors de ses débuts en 2020, l'équipe tentait sa deuxième participation.</p>"
+      "<h4>概要</h4><p>EVANGELION RACING 宣布出戰2023年11月17日（星期五）至19日（星期日）舉行的「70th 澳門格蘭披治 2023 Macau GT Cup－FIA GT World Cup」，賽事為第70屆、相隔4年舉行。參戰車輛採用 Mercedes-Benz AMG GT3 EVO，施以初號機紫綠配色，名為「EVA RT TEST TYPE-01 AMG GT3 EVO」，車號70，行駛澳門市街公道賽道；車身可見 MENG、Aape 等標誌。車隊與中國車隊 TORO RACING 組隊，車手為香港出身的李英健（Marchy Lee），他曾於2019年 SUPER GT 及2023年超級耐久賽擔任 EVANGELION RACING 車手。</p><h4>詳情</h4><p>TORO RACING 2017年成立，2019、2020年奪 CEC（中國耐久錦標賽）年度冠軍，2020、2021年奪澳門格蘭披治 GT 盃總冠軍。EVANGELION RACING 2020年首次出戰澳門格蘭披治並在澳門 GT 盃取得季軍登上頒獎台，今次第二次挑戰，目標在第70屆紀念大會及相隔4年的 FIA GT World Cup 奪冠。真希波・真理・伊拉絲多莉亞斯角色扮演者霧島聖子以賽車皇后身份到澳門現場，並經社交平台發布現場資訊。</p>",
+      "<h4>概要</h4><p>EVANGELION RACING 宣布出戰2023年11月17日（星期五）至19日（星期日）舉行的「70th 澳門格蘭披治 2023 Macau GT Cup－FIA GT World Cup」，賽事為第70屆、相隔4年舉行。參戰車輛採用 Mercedes-Benz AMG GT3 EVO，施以初號機紫綠配色，名為「EVA RT TEST TYPE-01 AMG GT3 EVO」，車號70，行駛澳門市街公道賽道；車身可見 MENG、Aape 等標誌。車隊與中國車隊 TORO RACING 組隊，車手為香港出身的李英健（Marchy Lee），他曾於2019年 SUPER GT 及2023年超級耐久賽擔任 EVANGELION RACING 車手。</p><h4>詳情</h4><p>TORO RACING 2017年成立，2019、2020年奪 CEC（中國耐久錦標賽）年度冠軍，2020、2021年奪澳門格蘭披治 GT 盃總冠軍。EVANGELION RACING 2020年首次出戰澳門格蘭披治並在澳門 GT 盃取得季軍登上頒獎台，今次第二次挑戰，目標在第70屆紀念大會及相隔4年的 FIA GT World Cup 奪冠。真希波・真理・伊拉絲多莉亞斯角色扮演者霧島聖子以賽車皇后身份到澳門現場，並經社交平台發布現場資訊。</p>",
+      "<h4>概要</h4><p>EVANGELION RACING 宣布出战2023年11月17日（星期五）至19日（星期日）举行的“70th 澳门格兰披治 2023 Macau GT Cup－FIA GT World Cup”，赛事为第70届、相隔4年举行。参战车辆采用 Mercedes-Benz AMG GT3 EVO，施以初号机紫绿配色，名为“EVA RT TEST TYPE-01 AMG GT3 EVO”，车号70，行驶澳门市街公道赛道；车身可见 MENG、Aape 等标志。车队与中国车队 TORO RACING 组队，车手为香港出身的李英健（Marchy Lee），他曾于2019年 SUPER GT 及2023年超级耐久赛担任 EVANGELION RACING 车手。</p><h4>详情</h4><p>TORO RACING 2017年成立，2019、2020年夺 CEC（中国耐久锦标赛）年度冠军，2020、2021年夺澳门格兰披治 GT 杯总冠军。EVANGELION RACING 2020年首次出战澳门格兰披治并在澳门 GT 杯取得季军登上颁奖台，今次第二次挑战，目标在第70届纪念大会及相隔4年的 FIA GT World Cup 夺冠。真希波・真理・伊拉丝多莉亚斯角色扮演者雾岛圣子以赛车皇后身份到澳门现场，并经社交平台发布现场资讯。</p>",
+      "<h4>Overview</h4><p>Evangelion Racing announced entry in the 70th Macau Grand Prix 2023 Macau GT Cup – FIA GT World Cup, held Friday 17 to Sunday 19 November 2023, the 70th edition and first in four years. The car was a Mercedes-Benz AMG GT3 EVO in Unit-01 purple and green, named EVA RT TEST TYPE-01 AMG GT3 EVO, No. 70, racing the Macau street circuit; MENG and Aape markings were visible on the body. The team partnered Chinese team TORO RACING, with Hong Kong driver Marchy Lee, who had driven for Evangelion Racing in 2019 SUPER GT and 2023 Super Taikyu.</p><h4>Details</h4><p>TORO RACING was founded in 2017, won CEC (China Endurance Championship) annual titles in 2019 and 2020, and overall Macau Grand Prix GT Cup wins in 2020 and 2021. Evangelion Racing first raced Macau in 2020 and took a third-place Macau GT Cup podium; this second attempt aimed to win at the 70th anniversary event and first FIA GT World Cup in four years. Seiko Kirishima, in the role of Mari Makinami Illustrious, attended in Macau as race queen and posted on-site information on social media.</p>",
+      "<h4>概要</h4><p>エヴァンゲリオンレーシングは、2023年11月17日（金）〜19日（日）開催の「70thマカオグランプリ2023 Macau GT Cup-FIA GT World Cup」への参戦を発表した。70周年の節目で4年ぶりの開催だった。参戦車両は Mercedes-Benz AMG GT3 EVO に初号機をイメージした紫と緑のカラーリングを施した「EVA RT TEST TYPE-01 AMG GT3 EVO」、車両番号70で、マカオ市街の公道サーキットを走行し、車体にはMENG、Aape等のロゴが見えた。チームは中国のレーシングチームTORO RACINGとタッグを組み、ドライバーは香港出身のマーチー・リーで、2019年SUPER GTと2023年スーパー耐久でエヴァンゲリオンレーシングのドライバーを務めていた。</p><h4>詳細</h4><p>TORO RACINGは2017年設立で、2019年・2020年にCEC（中国耐久選手権）年間チャンピオン、2020年・2021年にマカオGP GTカップ総合優勝を獲得していた。エヴァンゲリオンレーシングは2020年にマカオGP初参戦しマカオGTカップ3位表彰台を獲得、今回は2度目の挑戦で、70回記念大会かつ4年ぶりのFIA GT World Cupでの優勝を目指した。真希波・マリ・イラストリアス役の霧島聖子がレースクイーンとしてマカオ現地に参加し、SNSで現地情報を発信した。</p>",
+      "<h4>개요</h4><p>에반게리온 레이싱은 2023년 11월 17일(금)~19일(일) 개최된 “제70회 마카오 그랑프리 2023 Macau GT Cup-FIA GT World Cup” 참전을 발표했다. 70주년이자 4년 만의 개최였다. 참전 차량은 Mercedes-Benz AMG GT3 EVO에 초호기를 이미지한 보라·녹색 컬러를 입힌 “EVA RT TEST TYPE-01 AMG GT3 EVO”, 차량 번호 70으로 마카오 시가지 공도 서킷을 주행했고 차체에는 MENG, Aape 등 로고가 보였다. 팀은 중국 레이싱 팀 TORO RACING과 협력했고 드라이버는 홍콩 출신 마치 리로 2019년 SUPER GT와 2023년 슈퍼 타이큐에서 에반게리온 레이싱 드라이버를 맡았었다.</p><h4>상세</h4><p>TORO RACING은 2017년 설립되어 2019·2020년 CEC(중국 내구 선수권) 연간 챔피언, 2020·2021년 마카오 GP GT컵 종합 우승을 차지했었다. 에반게리온 레이싱은 2020년 마카오 GP에 처음 참전해 마카오 GT컵 3위 포디엄을 얻었고 이번이 두 번째 도전으로 70회 기념 대회이자 4년 만의 FIA GT World Cup 우승을 노렸다. 마키나미 마리 일러스트리어스 역의 기리시마 세이코가 레이스 퀸으로 마카오 현지에 참가해 SNS로 현지 정보를 발신했다.</p>",
+      "<h4>Resumen</h4><p>Evangelion Racing anunció su participación en el 70.º Gran Premio de Macao 2023 Macau GT Cup – Copa Mundial FIA GT, del viernes 17 al domingo 19 de noviembre de 2023, 70.ª edición y primera en cuatro años. El coche era un Mercedes-Benz AMG GT3 EVO en morado y verde Unidad-01, llamado EVA RT TEST TYPE-01 AMG GT3 EVO, n.º 70, en el circuito urbano de Macao; se veían marcas MENG y Aape en la carrocería. El equipo se asoció con el equipo chino TORO RACING, con el piloto hongkonés Marchy Lee, que había pilotado para Evangelion Racing en SUPER GT 2019 y Super Taikyu 2023.</p><h4>Detalles</h4><p>TORO RACING se fundó en 2017, ganó títulos anuales CEC (Campeonato de Resistencia de China) en 2019 y 2020, y victorias generales de la GT Cup de Macao en 2020 y 2021. Evangelion Racing corrió Macao por primera vez en 2020 y logró podio tercero en la GT Cup; este segundo intento buscaba ganar en el 70.º aniversario y primera Copa Mundial FIA GT en cuatro años. Seiko Kirishima, como Mari Makinami Illustrious, asistió en Macao como race queen y publicó información en redes sociales.</p>",
+      "<h4>Aperçu</h4><p>Evangelion Racing a annoncé sa participation au 70e Grand Prix de Macao 2023 Macau GT Cup – Coupe du monde FIA GT, du vendredi 17 au dimanche 19 novembre 2023, 70e édition et première depuis quatre ans. La voiture était une Mercedes-Benz AMG GT3 EVO violet et vert Unité-01, nommée EVA RT TEST TYPE-01 AMG GT3 EVO, n°70, sur le circuit urbain de Macao ; marques MENG et Aape visibles sur la carrosserie. L'équipe s'est associée à l'équipe chinoise TORO RACING, avec le pilote hongkongais Marchy Lee, qui avait piloté pour Evangelion Racing en SUPER GT 2019 et Super Taikyu 2023.</p><h4>Détails</h4><p>TORO RACING, fondé en 2017, a remporté les titres annuels CEC (championnat d'endurance de Chine) en 2019 et 2020, et les victoires générales de la GT Cup de Macao en 2020 et 2021. Evangelion Racing a couru Macao pour la première fois en 2020 avec un podium troisième en GT Cup ; cette deuxième tentative visait la victoire au 70e anniversaire et première Coupe du monde FIA GT depuis quatre ans. Seiko Kirishima, dans le rôle de Mari Makinami Illustrious, était à Macao comme race queen et publiait des informations sur les réseaux sociaux.</p>"
     ],
     "d": [
-      "EVANGELION RACING 與 TORO RACING 組隊，以初號機配色 AMG GT3 EVO 出戰 2023 年 11 月 17 至 19 日澳門格蘭披治。",
-      "EVANGELION RACING 同 TORO RACING 組隊，以初號機配色 AMG GT3 EVO 出戰 2023 年 11 月 17 至 19 日澳門格蘭披治。",
-      "EVANGELION RACING 与 TORO RACING 组队，以初号机配色 AMG GT3 EVO 出战 2023 年 11 月 17 至 19 日澳门格兰披治。",
-      "Evangelion Racing teamed with TORO RACING to race a Unit-01-liveried AMG GT3 EVO at the Macau Grand Prix, 17–19 Nov 2023.",
-      "エヴァンゲリオンレーシングがTORO RACINGとタッグを組み、初号機カラーのAMG GT3 EVOで2023年11月17日～19日のマカオグランプリに参戦する。",
-      "에반게리온 레이싱이 TORO RACING과 팀을 이뤄 초호기 컬러 AMG GT3 EVO로 2023년 11월 17~19일 마카오 그랑프리에 참전한다.",
-      "Evangelion Racing se unió a TORO RACING para correr con un AMG GT3 EVO con los colores de la Unidad-01 en el Gran Premio de Macao, del 17 al 19 de noviembre de 2023.",
-      "Evangelion Racing s'est associée à TORO RACING pour courir avec une AMG GT3 EVO aux couleurs de l'Unité-01 au Grand Prix de Macao, du 17 au 19 novembre 2023."
+      "EVANGELION RACING 與 TORO RACING 組隊，以70號初號機紫綠配色 Mercedes-Benz AMG GT3 EVO 出戰2023年11月17至19日澳門格蘭披治，車手李英健（Marchy Lee）。",
+      "EVANGELION RACING 與 TORO RACING 組隊，以70號初號機紫綠配色 Mercedes-Benz AMG GT3 EVO 出戰2023年11月17至19日澳門格蘭披治，車手李英健（Marchy Lee）。",
+      "EVANGELION RACING 与 TORO RACING 组队，以70号初号机紫绿配色 Mercedes-Benz AMG GT3 EVO 出战2023年11月17至19日澳门格兰披治，车手李英健（Marchy Lee）。",
+      "Evangelion Racing teamed with TORO RACING to enter the No. 70 Unit-01 purple-and-green Mercedes-Benz AMG GT3 EVO in the Macau Grand Prix on 17-19 November 2023, driven by Marchy Lee.",
+      "エヴァンゲリオンレーシングはTORO RACINGと組み、70号車の初号機紫緑カラー Mercedes-Benz AMG GT3 EVOで2023年11月17〜19日のマカオグランプリに参戦し、ドライバーはマーチー・リーだった。",
+      "에반게리온 레이싱은 TORO RACING과 팀을 이뤄 70번 초호기 보라·녹색 컬러 Mercedes-Benz AMG GT3 EVO로 2023년 11월 17~19일 마카오 그랑프리에 참전했으며 드라이버는 마치 리였다.",
+      "Evangelion Racing se unió a TORO RACING para competir con el Mercedes-Benz AMG GT3 EVO n.º 70 en morado y verde Unidad-01 en el Gran Premio de Macao del 17 al 19 de noviembre de 2023, pilotado por Marchy Lee.",
+      "Evangelion Racing s'est associé à TORO RACING pour engager la Mercedes-Benz AMG GT3 EVO n°70 violet et vert Unité-01 au Grand Prix de Macao du 17 au 19 novembre 2023, pilotée par Marchy Lee."
     ],
     "p1": [
-      "日期／期間：2023-11-07",
-      "日期／期間：2023-11-07",
-      "日期／期间：2023-11-07",
-      "Date / Period: 2023-11-07",
-      "日付・期間：2023-11-07",
-      "날짜·기간：2023-11-07",
-      "Fecha / periodo: 2023-11-07",
-      "Date / période: 2023-11-07"
+      "賽事：2023-11-17至11-19 澳門市街賽道",
+      "賽事：2023-11-17至11-19 澳門市街賽道",
+      "赛事：2023-11-17至11-19 澳门市街赛道",
+      "Race: 17-19 Nov 2023, Macau street circuit",
+      "レース：2023-11-17〜11-19 マカオ市街地サーキット",
+      "레이스: 2023-11-17~11-19 마카오 시가지 서킷",
+      "Carrera: 17-19 nov 2023, circuito urbano de Macao",
+      "Course : 17-19 nov. 2023, circuit urbain de Macao"
+    ],
+    "p2": [
+      "70號 EVA RT TEST TYPE-01 AMG GT3 EVO，車手李英健",
+      "70號 EVA RT TEST TYPE-01 AMG GT3 EVO，車手李英健",
+      "70号 EVA RT TEST TYPE-01 AMG GT3 EVO，车手李英健",
+      "No. 70 EVA RT TEST TYPE-01 AMG GT3 EVO, Marchy Lee",
+      "70号車 EVA RT TEST TYPE-01 AMG GT3 EVO、マーチー・リー",
+      "70번 EVA RT TEST TYPE-01 AMG GT3 EVO, 마치 리",
+      "N.º 70 EVA RT TEST TYPE-01 AMG GT3 EVO, Marchy Lee",
+      "N°70 EVA RT TEST TYPE-01 AMG GT3 EVO, Marchy Lee"
+    ],
+    "gal1": [
+      "賽車前側面，紫綠初號機配色",
+      "賽車前側面，紫綠初號機配色",
+      "赛车前侧面，紫绿初号机配色",
+      "Race car front three-quarter, purple-green Unit-01 colours",
+      "マシン前側面、紫緑の初号機カラー",
+      "레이스카 앞 측면, 보라·녹색 초호기 컬러",
+      "Coche de carreras tres cuartos delantero, morado-verde Unidad-01",
+      "Voiture de course trois quarts avant, violet-vert Unité-01"
+    ],
+    "gal2": [
+      "賽車後側面",
+      "賽車後側面",
+      "赛车后侧面",
+      "Race car rear three-quarter",
+      "マシン後側面",
+      "레이스카 뒤 측면",
+      "Coche de carreras tres cuartos trasero",
+      "Voiture de course trois quarts arrière"
+    ],
+    "gal3": [
+      "參戰體制表與車手李英健照片",
+      "參戰體制表與車手李英健照片",
+      "参战体制表与车手李英健照片",
+      "Entry table and driver Marchy Lee photo",
+      "参戦体制表とドライバー マーチー・リー写真",
+      "참전 체제표와 드라이버 마치 리 사진",
+      "Tabla de participación y foto de Marchy Lee",
+      "Tableau d'engagement et photo de Marchy Lee"
+    ],
+    "gal4": [
+      "賽車五視圖：兩側、正面、背面、俯視",
+      "賽車五視圖：兩側、正面、背面、俯視",
+      "赛车五视图：两侧、正面、背面、俯视",
+      "Race car five views: sides, front, rear, top",
+      "マシン五面図：両側面・正面・背面・上面",
+      "레이스카 오면도: 양측면·정면·뒷면·윗면",
+      "Cinco vistas del coche: laterales, frente, trasera, cenital",
+      "Cinq vues de la voiture : côtés, avant, arrière, dessus"
+    ],
+    "gal5": [
+      "賽車皇后霧島聖子，真希波・真理造型",
+      "賽車皇后霧島聖子，真希波・真理造型",
+      "赛车皇后雾岛圣子，真希波・真理造型",
+      "Race queen Seiko Kirishima as Mari Makinami",
+      "レースクイーン霧島聖子、真希波・マリ役",
+      "레이스 퀸 기리시마 세이코, 마키나미 마리 역",
+      "Race queen Seiko Kirishima como Mari Makinami",
+      "Race queen Seiko Kirishima en Mari Makinami"
     ]
   },
   "related": [
-    "eva-22800"
-  ]
+    "eva-22800",
+    "collab:b6"
+  ],
+  "images": [
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e0959d4bed636334b22576694fc3e8dc.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-400ac28fc6da83a0138ff146009a2b8a.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c031910782d18fe6fa226bbd0dea805.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7794dc820bb295d4d5394f0e4aa0c24a.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-27460c142b4a543abcf90049711b0b83.webp",
+      "altKey": "gal5"
+    }
+  ],
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-21"
 }

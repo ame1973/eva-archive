@@ -1,86 +1,525 @@
 {
- "id": "eva-20725",
- "publishedAt": "2023-11-01",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/20725",
-   "label": "EVA INFO JP",
-   "publishedAt": "2023-11-01"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "EVANGELION STORE ANNIVERSARY 展銷舉行，新商品陸續登場 EVANGELION STORE ANNIVERSARY Fair Held with New Products EVANGELION STORE ANNIVERSARYフェア開催！新商品続々登場！！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/20725",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2023 年 11 月 1 日",
-   "2023 年 11 月 1 日",
-   "2023 年 11 月 1 日",
-   "1 Nov 2023",
-   "2023年11月1日",
-   "2023년 11월 1일",
-   "1 nov 2023",
-   "1 nov. 2023"
+  "id": "eva-20725",
+  "publishedAt": "2023-11-01",
+  "publishedStatus": "confirmed",
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/20725",
+      "label": "EVA INFO JP",
+      "publishedAt": "2023-11-01"
+    }
   ],
-  "t": [
-   "EVANGELION STORE ANNIVERSARY 展銷舉行，新商品陸續登場",
-   "EVANGELION STORE ANNIVERSARY 展銷舉行，新商品陸續登場",
-   "EVANGELION STORE ANNIVERSARY 展销举行，新商品陆续登场",
-   "EVANGELION STORE ANNIVERSARY Fair Held with New Products",
-   "EVANGELION STORE ANNIVERSARYフェア開催！新商品続々登場！！",
-   "EVANGELION STORE ANNIVERSARY 페어 개최, 신상품 속속 등장",
-   "Feria EVANGELION STORE ANNIVERSARY con nuevos productos",
-   "Foire EVANGELION STORE ANNIVERSARY et nouveaux produits"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE 網店迎來 18 週年、池袋 TOKYO-01 店迎來 12 週年，推出新繪周年商品及「ゆるしと」12 週年商品。",
-   "EVANGELION STORE 網店迎來 18 週年、池袋 TOKYO-01 店迎來 12 週年，推出新繪周年商品同「ゆるしと」12 週年商品。",
-   "EVANGELION STORE 网店迎来 18 周年、池袋 TOKYO-01 店迎来 12 周年，推出新绘周年商品及「ゆるしと」12 周年商品。",
-   "For the online store's 18th anniversary and Ikebukuro TOKYO-01's 12th, newly drawn anniversary goods and Yurushito 12th-anniversary items were released.",
-   "EVANGELION STOREオンライン18周年、池袋TOKYO-01 12周年を記念し、描き下ろし商品や「ゆるしと」12周年商品が多数登場した。",
-   "EVANGELION STORE 온라인 18주년, 이케부쿠로 TOKYO-01 12주년을 기념해 신규 일러스트 상품과 「유루시토」 12주년 상품이 다수 등장했다.",
-   "Por el 18.º aniversario de la tienda en línea y el 12.º de TOKYO-01 en Ikebukuro, se lanzaron productos con ilustraciones nuevas y artículos del 12.º aniversario de Yurushito.",
-   "Pour le 18e anniversaire de la boutique en ligne et le 12e de TOKYO-01 à Ikebukuro, des produits à illustrations inédites et des articles des 12 ans de Yurushito sont sortis."
+  "search": "EVANGELION STORE ANNIVERSARYフェア TOKYO-01 池袋 18周年 12周年 Parka style pilot ゆるしと 十二しと バニラクッキー 箱根湯本えゔぁ屋 手ぬぐい |cat.news",
+  "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1777d4e542f5a156c80a6e895b4edb77.webp",
+  "link": "https://www.eva-info.jp/20725",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2023 年 11 月 1 日",
+      "2023 年 11 月 1 日",
+      "2023 年 11 月 1 日",
+      "1 Nov 2023",
+      "2023年11月1日",
+      "2023년 11월 1일",
+      "1 nov 2023",
+      "1 nov. 2023"
+    ],
+    "t": [
+      "EVANGELION STORE ANNIVERSARY展銷：網店18週年、池袋TOKYO-01 12週年新商品2023年11月1日起發售",
+      "EVANGELION STORE ANNIVERSARY展銷：網店18週年、池袋TOKYO-01 12週年新商品2023年11月1日起發售",
+      "EVANGELION STORE ANNIVERSARY展销：网店18周年、池袋TOKYO-01 12周年新商品2023年11月1日起发售",
+      "EVANGELION STORE ANNIVERSARY Fair: online 18th and Ikebukuro TOKYO-01 12th anniversary goods from 1 Nov 2023",
+      "EVANGELION STORE ANNIVERSARYフェア：オンライン18周年・池袋TOKYO-01 12周年新商品 2023年11月1日発売",
+      "EVANGELION STORE ANNIVERSARY 페어: 온라인 18주년·이케부쿠로 TOKYO-01 12주년 신상품 2023년 11월 1일 발매",
+      "Feria EVANGELION STORE ANNIVERSARY: productos del 18.º aniversario en línea y 12.º de TOKYO-01 Ikebukuro desde el 1 nov 2023",
+      "Foire EVANGELION STORE ANNIVERSARY : produits des 18 ans en ligne et 12 ans de TOKYO-01 Ikebukuro dès le 1er nov. 2023"
+    ],
+    "short": [
+      "EVANGELION STORE網店2023年12月15日滿18週年、池袋TOKYO-01與「ゆるしと」11月23日滿12週年；新繪「Parka style pilot」與「十二しと」商品網店11月1日18:00、池袋店11月11日11:00起發售，另有展銷特典、周年手巾與ゆるしと見面活動。",
+      "EVANGELION STORE網店2023年12月15日滿18週年、池袋TOKYO-01與「ゆるしと」11月23日滿12週年；新繪「Parka style pilot」與「十二しと」商品網店11月1日18:00、池袋店11月11日11:00起發售，另有展銷特典、周年手巾與ゆるしと見面活動。",
+      "EVANGELION STORE网店2023年12月15日满18周年、池袋TOKYO-01与“ゆるしと”11月23日满12周年；新绘“Parka style pilot”与“十二しと”商品网店11月1日18:00、池袋店11月11日11:00起发售，另有展销特典、周年手巾与ゆるしと见面活动。",
+      "The online store reached 18 years on 15 Dec 2023 and Ikebukuro TOKYO-01 and Yurushito 12 years on 23 Nov; newly drawn Parka style pilot and Junishito goods went on sale online 1 Nov 18:00 and at Ikebukuro 11 Nov 11:00, with fair bonuses, anniversary tenugui and a Yurushito greeting.",
+      "EVANGELION STOREオンラインは2023年12月15日に18周年、池袋TOKYO-01と「ゆるしと」は11月23日に12周年を迎え、描き下ろし「Parka style pilot」と「十二しと」商品がオンライン11月1日18:00、池袋店11月11日11:00から発売され、フェア特典・周年手ぬぐい・ゆるしとグリーティングも行われた。",
+      "EVANGELION STORE 온라인은 2023년 12월 15일 18주년, 이케부쿠로 TOKYO-01과 「유루시토」는 11월 23일 12주년을 맞아 신규 일러스트 「Parka style pilot」와 「십이지시토」 상품이 온라인 11월 1일 18:00, 이케부쿠로점 11월 11일 11:00부터 발매됐고 페어 특전·주년 테누구이·유루시토 그리팅도 열렸다.",
+      "La tienda en línea cumplió 18 años el 15 de diciembre de 2023 y TOKYO-01 Ikebukuro y Yurushito 12 años el 23 de noviembre; los productos Parka style pilot y Junishito salieron en línea el 1 de noviembre a las 18:00 y en Ikebukuro el 11 de noviembre a las 11:00, con extras de feria, tenugui aniversario y saludo de Yurushito.",
+      "La boutique en ligne a eu 18 ans le 15 décembre 2023, TOKYO-01 Ikebukuro et Yurushito 12 ans le 23 novembre ; les produits Parka style pilot et Junishito sont sortis en ligne le 1er novembre à 18h00 et à Ikebukuro le 11 novembre à 11h00, avec bonus de foire, tenugui d'anniversaire et greeting Yurushito."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE網店於2023年12月15日（星期五）滿18週年，池袋TOKYO-01店與同時誕生的「ゆるしと」於11月23日（星期四、公眾假期）滿12週年。周年新繪商品與ゆるしと12週年商品，網店2023年11月1日（星期三）18:00起、池袋店11月11日（星期六）11:00起發售（下述曲奇除外）。</p><h4>詳情</h4><p>拉鏈連帽外套「Parka style pilot」把插畫中駕駛員穿的派克外套實物化：兩袖印「EVANGELION」與「TOKYO-01」，背面初號機線畫以彩虹漸變加閃亮透明印刷，胸前附可拆橡膠章，拆下後魔術貼部分繡「NERV」。L碼衣長約70cm／身寬約53cm／肩寬約47cm／袖長約63cm，XL碼約73／56／50／63cm，各9,350日圓（含稅）。壓克力立牌（全5種，200×90mm以內，底座上下兩片疊合營造景深）各1,980日圓；襟章套裝（各直徑約57mm）2,200日圓；透明文件夾（310×220mm）440日圓；明信片套裝5枚（100×148mm）1,100日圓。網店透明文件夾與明信片套裝只作套裝販售。</p><h4>詳情</h4><p>「十二しと」搖搖壓克力鑰匙扣（外側直徑70mm、角色部件15×15mm以內模切）1,980日圓；扁平收納包（約H180×W250mm）1,980日圓；透明文件夾（310×220mm）440日圓；半切貼紙（85×188mm以內）550日圓，網店文件夾與貼紙只作套裝販售。雲呢拿曲奇各1,080日圓：池袋店版2023年11月11日11:00起在TOKYO-01發售，箱根湯本えゔぁ屋版同日9:00起在該店發售。</p><h4>詳情</h4><p>ANNIVERSARY展銷特典（透明卡各120×70mm，灰色部分透明）：網店2023年11月1日18:00起，註冊會員並合計消費18,000日圓（含稅）以上贈1套，先到先得、送完即止，每次結帳限1套，特典與商品一併於11月中旬以後寄出。池袋店11月11日11:00起至送完即止，店內每消費3,000日圓（含稅）隨機贈原創透明卡1張（全6種），每次結帳最多6張。周年手巾：池袋店每年11月23日限定派發的手巾，2023年亦計劃在網店舉行，詳情後日公布（本公告未載最終安排）。11月23日ゆるしと到店慶祝見面，詳情後日公布。店舖可能實施入店限制；圖片為示意，數量有限，規格可能未預告變更。</p><h4>相關資訊</h4><p>網店：<a href=\"https://www.evastore.jp\">evastore.jp</a>；池袋店：<a href=\"https://www.evastore2.jp\">evastore2.jp</a>；ゆるしと：<a href=\"https://www.yurushito.jp\">yurushito.jp</a>。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE網店於2023年12月15日（星期五）滿18週年，池袋TOKYO-01店與同時誕生的「ゆるしと」於11月23日（星期四、公眾假期）滿12週年。周年新繪商品與ゆるしと12週年商品，網店2023年11月1日（星期三）18:00起、池袋店11月11日（星期六）11:00起發售（下述曲奇除外）。</p><h4>詳情</h4><p>拉鏈連帽外套「Parka style pilot」把插畫中駕駛員穿的派克外套實物化：兩袖印「EVANGELION」與「TOKYO-01」，背面初號機線畫以彩虹漸變加閃亮透明印刷，胸前附可拆橡膠章，拆下後魔術貼部分繡「NERV」。L碼衣長約70cm／身寬約53cm／肩寬約47cm／袖長約63cm，XL碼約73／56／50／63cm，各9,350日圓（含稅）。壓克力立牌（全5種，200×90mm以內，底座上下兩片疊合營造景深）各1,980日圓；襟章套裝（各直徑約57mm）2,200日圓；透明文件夾（310×220mm）440日圓；明信片套裝5枚（100×148mm）1,100日圓。網店透明文件夾與明信片套裝只作套裝販售。</p><h4>詳情</h4><p>「十二しと」搖搖壓克力鑰匙扣（外側直徑70mm、角色部件15×15mm以內模切）1,980日圓；扁平收納包（約H180×W250mm）1,980日圓；透明文件夾（310×220mm）440日圓；半切貼紙（85×188mm以內）550日圓，網店文件夾與貼紙只作套裝販售。雲呢拿曲奇各1,080日圓：池袋店版2023年11月11日11:00起在TOKYO-01發售，箱根湯本えゔぁ屋版同日9:00起在該店發售。</p><h4>詳情</h4><p>ANNIVERSARY展銷特典（透明卡各120×70mm，灰色部分透明）：網店2023年11月1日18:00起，註冊會員並合計消費18,000日圓（含稅）以上贈1套，先到先得、送完即止，每次結帳限1套，特典與商品一併於11月中旬以後寄出。池袋店11月11日11:00起至送完即止，店內每消費3,000日圓（含稅）隨機贈原創透明卡1張（全6種），每次結帳最多6張。周年手巾：池袋店每年11月23日限定派發的手巾，2023年亦計劃在網店舉行，詳情後日公布（本公告未載最終安排）。11月23日ゆるしと到店慶祝見面，詳情後日公布。店舖可能實施入店限制；圖片為示意，數量有限，規格可能未預告變更。</p><h4>相關資訊</h4><p>網店：<a href=\"https://www.evastore.jp\">evastore.jp</a>；池袋店：<a href=\"https://www.evastore2.jp\">evastore2.jp</a>；ゆるしと：<a href=\"https://www.yurushito.jp\">yurushito.jp</a>。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE网店于2023年12月15日（星期五）满18周年，池袋TOKYO-01店与同时诞生的“ゆるしと”于11月23日（星期四、公众假期）满12周年。周年新绘商品与ゆるしと12周年商品，网店2023年11月1日（星期三）18:00起、池袋店11月11日（星期六）11:00起发售（下述曲奇除外）。</p><h4>详情</h4><p>拉链连帽外套“Parka style pilot”把插画中驾驶员穿的派克外套实物化：两袖印“EVANGELION”与“TOKYO-01”，背面初号机线画以彩虹渐变加闪亮透明印刷，胸前附可拆橡胶章，拆下后魔术贴部分绣“NERV”。L码衣长约70cm／身宽约53cm／肩宽约47cm／袖长约63cm，XL码约73／56／50／63cm，各9,350日元（含税）。压克力立牌（全5种，200×90mm以内，底座上下两片叠合营造景深）各1,980日元；襟章套装（各直径约57mm）2,200日元；透明文件夹（310×220mm）440日元；明信片套装5枚（100×148mm）1,100日元。网店透明文件夹与明信片套装只作套装贩售。</p><h4>详情</h4><p>“十二しと”摇摇压克力钥匙扣（外侧直径70mm、角色部件15×15mm以内模切）1,980日元；扁平收纳包（约H180×W250mm）1,980日元；透明文件夹（310×220mm）440日元；半切贴纸（85×188mm以内）550日元，网店文件夹与贴纸只作套装贩售。云呢拿曲奇各1,080日元：池袋店版2023年11月11日11:00起在TOKYO-01发售，箱根汤本えゔぁ屋版同日9:00起在该店发售。</p><h4>详情</h4><p>ANNIVERSARY展销特典（透明卡各120×70mm，灰色部分透明）：网店2023年11月1日18:00起，注册会员并合计消费18,000日元（含税）以上赠1套，先到先得、送完即止，每次结帐限1套，特典与商品一并于11月中旬以后寄出。池袋店11月11日11:00起至送完即止，店内每消费3,000日元（含税）随机赠原创透明卡1张（全6种），每次结帐最多6张。周年手巾：池袋店每年11月23日限定派发的手巾，2023年亦计划在网店举行，详情后日公布（本公告未载最终安排）。11月23日ゆるしと到店庆祝见面，详情后日公布。店舖可能实施入店限制；图片为示意，数量有限，规格可能未预告变更。</p><h4>相关信息</h4><p>网店：<a href=\"https://www.evastore.jp\">evastore.jp</a>；池袋店：<a href=\"https://www.evastore2.jp\">evastore2.jp</a>；ゆるしと：<a href=\"https://www.yurushito.jp\">yurushito.jp</a>。</p>",
+      "<h4>Overview</h4><p>The EVANGELION STORE online shop reached its 18th anniversary on Friday 15 December 2023; Ikebukuro TOKYO-01 and Yurushito, born with it, reached 12 years on Thursday 23 November (public holiday). Newly drawn anniversary and Yurushito 12th goods went on sale online from 18:00 on Wednesday 1 November 2023 and at Ikebukuro from 11:00 on Saturday 11 November (cookies below excepted).</p><h4>Details</h4><p>Zip-up parka Parka style pilot recreates the parka worn by the pilots in the illustration: sleeves printed EVANGELION and TOKYO-01, Unit-01 line art on the back in rainbow gradation with glitter clear print, detachable rubber patch at the chest with NERV embroidered on the hook-and-loop beneath. L about 70cm length / 53 width / 47 shoulder / 63 sleeve; XL about 73/56/50/63cm; ¥9,350 each tax included. Acrylic stands (5 types, within 200x90mm, two-layer base for depth) ¥1,980 each; can badge set (about 57mm diameter each) ¥2,200; clear file 310x220mm ¥440; postcard set of 5, 100x148mm, ¥1,100. Online, clear file and postcards were sold only as a set.</p><h4>Details</h4><p>Junishito shaka-shaka acrylic keyholder (outer 70mm diameter, character parts die-cut within 15x15mm) ¥1,980; flat pouch about H180xW250mm ¥1,980; clear file 310x220mm ¥440; half-cut sticker within 85x188mm ¥550, online file and sticker only as a set. Vanilla cookies ¥1,080 each: Ikebukuro version from 11:00 on 11 November 2023 at TOKYO-01, Hakone-Yumoto Eva-ya version from 9:00 the same day at that shop.</p><h4>Details</h4><p>Fair bonuses (clear cards 120x70mm, grey parts clear): online from 18:00 on 1 November 2023, registered members spending ¥18,000 or more tax included received one set, first-come while stocks lasted, one set per checkout, shipped with goods from mid-November. Ikebukuro from 11:00 on 11 November until gone: one random original clear card (6 types) per ¥3,000 tax included spent in store, maximum six per checkout. The anniversary tenugui normally given only at Ikebukuro on 23 November was also planned online in 2023, details later (final arrangement not in this announcement). Yurushito greeting on 23 November, details later. Entry restrictions possible; images illustrative, quantities limited, specifications could change without notice.</p><h4>Related</h4><p>Online: <a href=\"https://www.evastore.jp\">evastore.jp</a>; Ikebukuro: <a href=\"https://www.evastore2.jp\">evastore2.jp</a>; Yurushito: <a href=\"https://www.yurushito.jp\">yurushito.jp</a>.</p>",
+      "<h4>概要</h4><p>EVANGELION STOREオンラインは2023年12月15日（金）に18周年、池袋TOKYO-01と同時に生まれた「ゆるしと」は11月23日（木・祝）に12周年を迎えた。描き下ろし周年商品とゆるしと12周年商品はオンライン2023年11月1日（水）18:00、池袋店11月11日（土）11:00から発売された（下記クッキーを除く）。</p><h4>詳細</h4><p>ジップアップパーカー/Parka style pilotはイラストでパイロット達が着ているパーカーの商品化で、両袖に「EVANGELION」「TOKYO-01」、背面に初号機線画のレインボーグラデーション＋キラキラクリアプリント、胸元に取り外し可能なラバーワッペン、ベルクロ部分に「NERV」刺繍。L身丈約70cm/身巾約53cm/肩巾約47cm/袖丈約63cm、XL約73/56/50/63cm、各9,350円（税込）。アクリルスタンド全5種（200×90mm内、台座2枚重ね）各1,980円、缶バッジセット（各直径約57mm）2,200円、クリアファイル310×220mm 440円、ポストカードセット5枚100×148mm 1,100円。オンラインではクリアファイルとポストカードはセット販売のみだった。</p><h4>詳細</h4><p>十二しとシャカシャカアクリルキーホルダー（外側直径70mm、キャラパーツ15×15mm内ダイカット）1,980円、フラットポーチ約H180×W250mm 1,980円、クリアファイル310×220mm 440円、ハーフカットシール85×188mm内550円、オンラインではファイルとシールはセット販売のみ。バニラクッキー各1,080円で、池袋版は2023年11月11日11:00からTOKYO-01、箱根湯本えゔぁ屋版は同日9:00から同店で発売された。</p><h4>詳細</h4><p>フェア特典（クリアカード各120×70mm、グレー部分がクリア）：オンラインは2023年11月1日18:00から会員登録のうえ合計18,000円（税込）以上で1セット、先着・なくなり次第終了、1会計1セットのみ、特典と商品は11月中旬以降発送。池袋店は11月11日11:00からなくなり次第終了、店内3,000円（税込）ごとにオリジナルクリアカード全6種をランダム1枚、1会計最大6枚。周年手ぬぐいは池袋店で毎年11月23日限定配布のものをオンラインでも開催予定で詳細は後日発表とされた（最終形態は本発表に未記載）。11月23日にはゆるしとグリーティングも予定され詳細後日発表。入店制限の場合があり、画像はイメージ、数量限定、仕様は予告なく変更される場合があった。</p><h4>関連情報</h4><p>オンライン：<a href=\"https://www.evastore.jp\">evastore.jp</a>／池袋：<a href=\"https://www.evastore2.jp\">evastore2.jp</a>／ゆるしと：<a href=\"https://www.yurushito.jp\">yurushito.jp</a>。</p>",
+      "<h4>개요</h4><p>EVANGELION STORE 온라인은 2023년 12월 15일(금) 18주년, 이케부쿠로 TOKYO-01과 함께 탄생한 「유루시토」는 11월 23일(목·공휴일) 12주년을 맞았다. 신규 일러스트 주년 상품과 유루시토 12주년 상품은 온라인 2023년 11월 1일(수) 18:00, 이케부쿠로점 11월 11일(토) 11:00부터 발매됐다(아래 쿠키 제외).</p><h4>상세</h4><p>집업 파카 Parka style pilot는 일러스트에서 파일럿들이 입은 파카의 상품화로 양 소매에 「EVANGELION」「TOKYO-01」, 등면에 초호기 선화의 레인보우 그라데이션+반짝이 클리어 프린트, 가슴에 탈착식 러버 와펜, 벨크로 부분에 「NERV」 자수. L 기장 약 70cm/품 약 53cm/어깨 약 47cm/소매 약 63cm, XL 약 73/56/50/63cm, 각 9,350엔(세금 포함). 아크릴 스탠드 전 5종(200×90mm 이내, 받침 2장 겹침) 각 1,980엔, 캔배지 세트(각 지름 약 57mm) 2,200엔, 클리어 파일 310×220mm 440엔, 포스트카드 5장 세트 100×148mm 1,100엔. 온라인에서는 클리어 파일과 포스트카드는 세트로만 판매됐다.</p><h4>상세</h4><p>십이지시토 샤카샤카 아크릴 키홀더(외측 지름 70mm, 캐릭터 파츠 15×15mm 이내 다이컷) 1,980엔, 플랫 파우치 약 H180×W250mm 1,980엔, 클리어 파일 310×220mm 440엔, 하프컷 스티커 85×188mm 이내 550엔, 온라인에서는 파일과 스티커는 세트로만 판매. 바닐라 쿠키 각 1,080엔으로 이케부쿠로판은 2023년 11월 11일 11:00부터 TOKYO-01, 하코네유모토 에바야판은 같은 날 9:00부터 해당 점포에서 발매됐다.</p><h4>상세</h4><p>페어 특전(클리어 카드 각 120×70mm, 회색 부분 투명): 온라인은 2023년 11월 1일 18:00부터 회원 등록 후 합계 18,000엔(세금 포함) 이상 구매 시 1세트, 선착순·소진 시 종료, 1회 결제당 1세트, 특전과 상품은 11월 중순 이후 발송. 이케부쿠로점은 11월 11일 11:00부터 소진 시까지 점내 3,000엔(세금 포함)마다 오리지널 클리어 카드 전 6종 중 랜덤 1장, 1회 결제 최대 6장. 주년 테누구이는 이케부쿠로점에서 매년 11월 23일 한정 배포하던 것을 온라인에서도 개최 예정으로 상세는 후일 발표로 됐다(최종 형태는 본 발표에 미기재). 11월 23일 유루시토 그리팅도 예정돼 상세 후일 발표. 입장 제한이 있을 수 있고 이미지는 예시, 수량 한정, 사양은 예고 없이 변경될 수 있었다.</p><h4>관련 정보</h4><p>온라인: <a href=\"https://www.evastore.jp\">evastore.jp</a> / 이케부쿠로: <a href=\"https://www.evastore2.jp\">evastore2.jp</a> / 유루시토: <a href=\"https://www.yurushito.jp\">yurushito.jp</a>.</p>",
+      "<h4>Resumen</h4><p>La tienda en línea EVANGELION STORE cumplió 18 años el viernes 15 de diciembre de 2023; TOKYO-01 Ikebukuro y Yurushito, nacido con ella, cumplieron 12 el jueves 23 de noviembre (festivo). Los productos aniversario con ilustraciones nuevas y del 12.º de Yurushito salieron en línea desde las 18:00 del miércoles 1 de noviembre de 2023 y en Ikebukuro desde las 11:00 del sábado 11 de noviembre (excepto galletas).</p><h4>Detalles</h4><p>La parka con cremallera Parka style pilot recrea la de los pilotos en la ilustración: mangas con EVANGELION y TOKYO-01, Unidad-01 en la espalda con degradado arcoíris y estampado transparente brillante, parche de goma extraíble en el pecho con NERV bordado debajo. L unos 70 cm largo / 53 ancho / 47 hombro / 63 manga; XL unos 73/56/50/63 cm; 9.350 yenes cada una. Soportes acrílicos (5 tipos, dentro de 200x90 mm, base doble) 1.980 yenes; set de chapas (unos 57 mm) 2.200; carpeta transparente 310x220 mm 440; set de 5 postales 100x148 mm 1.100. En línea carpeta y postales solo en set.</p><h4>Detalles</h4><p>Llavero acrílico Junishito (exterior 70 mm, piezas dentro de 15x15 mm) 1.980 yenes; bolsa plana unos H180xW250 mm 1.980; carpeta 310x220 mm 440; pegatina semicortada dentro de 85x188 mm 550, en línea carpeta y pegatina solo en set. Galletas de vainilla 1.080 yenes: versión Ikebukuro desde las 11:00 del 11 de noviembre de 2023 en TOKYO-01, versión Eva-ya Hakone-Yumoto desde las 9:00 del mismo día en esa tienda.</p><h4>Detalles</h4><p>Extras de feria (tarjetas transparentes 120x70 mm, partes grises transparentes): en línea desde las 18:00 del 1 de noviembre de 2023, miembros registrados con compras de 18.000 yenes o más recibieron un set, por orden de llegada hasta agotar, uno por compra, enviado con los productos desde mediados de noviembre. Ikebukuro desde las 11:00 del 11 de noviembre hasta agotar: una tarjeta transparente original aleatoria (6 tipos) por cada 3.000 yenes en tienda, máximo seis por compra. El tenugui aniversario normalmente solo en Ikebukuro el 23 de noviembre también se planeó en línea en 2023, detalles después (forma final no en este anuncio). Saludo de Yurushito el 23 de noviembre, detalles después. Posible restricción de entrada; imágenes ilustrativas, cantidades limitadas, especificaciones sujetas a cambio sin aviso.</p><h4>Relacionado</h4><p>En línea: <a href=\"https://www.evastore.jp\">evastore.jp</a>; Ikebukuro: <a href=\"https://www.evastore2.jp\">evastore2.jp</a>; Yurushito: <a href=\"https://www.yurushito.jp\">yurushito.jp</a>.</p>",
+      "<h4>Aperçu</h4><p>La boutique en ligne EVANGELION STORE a eu 18 ans le vendredi 15 décembre 2023 ; TOKYO-01 Ikebukuro et Yurushito, né avec elle, ont eu 12 ans le jeudi 23 novembre (jour férié). Les produits d'anniversaire à illustrations inédites et des 12 ans de Yurushito sont sortis en ligne dès 18h00 le mercredi 1er novembre 2023 et à Ikebukuro dès 11h00 le samedi 11 novembre (cookies exceptés).</p><h4>Détails</h4><p>La parka zippée Parka style pilot recrée celle des pilotes de l'illustration : manches EVANGELION et TOKYO-01, Unité-01 au dos en dégradé arc-en-ciel et impression transparente brillante, patch caoutchouc amovible à la poitrine avec NERV brodé dessous. L environ 70 cm longueur / 53 largeur / 47 épaule / 63 manche ; XL environ 73/56/50/63 cm ; 9 350 yens pièce. Supports acryliques (5 types, dans 200x90 mm, base double) 1 980 yens ; set de badges (environ 57 mm) 2 200 ; chemise transparente 310x220 mm 440 ; set de 5 cartes postales 100x148 mm 1 100. En ligne chemise et cartes uniquement en set.</p><h4>Détails</h4><p>Porte-clés acrylique Junishito (extérieur 70 mm, pièces dans 15x15 mm) 1 980 yens ; pochette plate environ H180xW250 mm 1 980 ; chemise 310x220 mm 440 ; autocollant mi-découpé dans 85x188 mm 550, en ligne chemise et autocollant uniquement en set. Cookies vanille 1 080 yens : version Ikebukuro dès 11h00 le 11 novembre 2023 à TOKYO-01, version Eva-ya Hakone-Yumoto dès 9h00 le même jour dans cette boutique.</p><h4>Détails</h4><p>Bonus de foire (cartes transparentes 120x70 mm, parties grises transparentes) : en ligne dès 18h00 le 1er novembre 2023, membres inscrits dépensant 18 000 yens ou plus recevaient un set, dans l'ordre d'arrivée jusqu'à épuisement, un par commande, expédié avec les produits dès mi-novembre. Ikebukuro dès 11h00 le 11 novembre jusqu'à épuisement : une carte transparente originale aléatoire (6 types) par tranche de 3 000 yens en boutique, maximum six par achat. Le tenugui d'anniversaire normalement réservé à Ikebukuro le 23 novembre était aussi prévu en ligne en 2023, détails ultérieurs (forme finale absente de cette annonce). Greeting Yurushito le 23 novembre, détails ultérieurs. Restriction d'entrée possible ; images indicatives, quantités limitées, spécifications modifiables sans préavis.</p><h4>Liens</h4><p>En ligne : <a href=\"https://www.evastore.jp\">evastore.jp</a> ; Ikebukuro : <a href=\"https://www.evastore2.jp\">evastore2.jp</a> ; Yurushito : <a href=\"https://www.yurushito.jp\">yurushito.jp</a>.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE網店2023年12月15日滿18週年、池袋TOKYO-01與「ゆるしと」11月23日滿12週年；新繪「Parka style pilot」與「十二しと」商品網店11月1日18:00、池袋店11月11日11:00起發售，另有展銷特典、周年手巾與ゆるしと見面活動。",
+      "EVANGELION STORE網店2023年12月15日滿18週年、池袋TOKYO-01與「ゆるしと」11月23日滿12週年；新繪「Parka style pilot」與「十二しと」商品網店11月1日18:00、池袋店11月11日11:00起發售，另有展銷特典、周年手巾與ゆるしと見面活動。",
+      "EVANGELION STORE网店2023年12月15日满18周年、池袋TOKYO-01与“ゆるしと”11月23日满12周年；新绘“Parka style pilot”与“十二しと”商品网店11月1日18:00、池袋店11月11日11:00起发售，另有展销特典、周年手巾与ゆるしと见面活动。",
+      "The online store reached 18 years on 15 Dec 2023 and Ikebukuro TOKYO-01 and Yurushito 12 years on 23 Nov; newly drawn Parka style pilot and Junishito goods went on sale online 1 Nov 18:00 and at Ikebukuro 11 Nov 11:00, with fair bonuses, anniversary tenugui and a Yurushito greeting.",
+      "EVANGELION STOREオンラインは2023年12月15日に18周年、池袋TOKYO-01と「ゆるしと」は11月23日に12周年を迎え、描き下ろし「Parka style pilot」と「十二しと」商品がオンライン11月1日18:00、池袋店11月11日11:00から発売され、フェア特典・周年手ぬぐい・ゆるしとグリーティングも行われた。",
+      "EVANGELION STORE 온라인은 2023년 12월 15일 18주년, 이케부쿠로 TOKYO-01과 「유루시토」는 11월 23일 12주년을 맞아 신규 일러스트 「Parka style pilot」와 「십이지시토」 상품이 온라인 11월 1일 18:00, 이케부쿠로점 11월 11일 11:00부터 발매됐고 페어 특전·주년 테누구이·유루시토 그리팅도 열렸다.",
+      "La tienda en línea cumplió 18 años el 15 de diciembre de 2023 y TOKYO-01 Ikebukuro y Yurushito 12 años el 23 de noviembre; los productos Parka style pilot y Junishito salieron en línea el 1 de noviembre a las 18:00 y en Ikebukuro el 11 de noviembre a las 11:00, con extras de feria, tenugui aniversario y saludo de Yurushito.",
+      "La boutique en ligne a eu 18 ans le 15 décembre 2023, TOKYO-01 Ikebukuro et Yurushito 12 ans le 23 novembre ; les produits Parka style pilot et Junishito sont sortis en ligne le 1er novembre à 18h00 et à Ikebukuro le 11 novembre à 11h00, avec bonus de foire, tenugui d'anniversaire et greeting Yurushito."
+    ],
+    "p1": [
+      "發售：網店2023-11-01 18:00／池袋店2023-11-11 11:00",
+      "發售：網店2023-11-01 18:00／池袋店2023-11-11 11:00",
+      "发售：网店2023-11-01 18:00／池袋店2023-11-11 11:00",
+      "Sale: online 1 Nov 2023 18:00 / Ikebukuro 11 Nov 11:00",
+      "発売：オンライン2023-11-01 18:00／池袋店2023-11-11 11:00",
+      "발매: 온라인 2023-11-01 18:00/이케부쿠로점 2023-11-11 11:00",
+      "Venta: en línea 1 nov 2023 18:00 / Ikebukuro 11 nov 11:00",
+      "Vente : en ligne 1er nov. 2023 18h00 / Ikebukuro 11 nov. 11h00"
+    ],
+    "p2": [
+      "地點：EVANGELION STORE網店／池袋TOKYO-01／箱根湯本えゔぁ屋（曲奇）",
+      "地點：EVANGELION STORE網店／池袋TOKYO-01／箱根湯本えゔぁ屋（曲奇）",
+      "地点：EVANGELION STORE网店／池袋TOKYO-01／箱根汤本えゔぁ屋（曲奇）",
+      "Where: online store / Ikebukuro TOKYO-01 / Hakone-Yumoto Eva-ya (cookies)",
+      "販売：オンライン／池袋TOKYO-01／箱根湯本えゔぁ屋（クッキー）",
+      "장소: 온라인/이케부쿠로 TOKYO-01/하코네유모토 에바야(쿠키)",
+      "Dónde: tienda en línea / TOKYO-01 Ikebukuro / Eva-ya Hakone-Yumoto (galletas)",
+      "Où : boutique en ligne / TOKYO-01 Ikebukuro / Eva-ya Hakone-Yumoto (cookies)"
+    ],
+    "gal1": [
+      "五名駕駛員穿派克外套周年新繪主視覺",
+      "五名駕駛員穿派克外套周年新繪主視覺",
+      "五名驾驶员穿派克外套周年新绘主视觉",
+      "Five pilots in parkas anniversary key visual",
+      "パーカー姿のパイロット5人周年キービジュアル",
+      "파카 차림 파일럿 5인 주년 키 비주얼",
+      "Visual aniversario de los cinco pilotos con parka",
+      "Visuel anniversaire des cinq pilotes en parka"
+    ],
+    "gal2": [
+      "ゆるしと12週年十二生肖圍圈主視覺",
+      "ゆるしと12週年十二生肖圍圈主視覺",
+      "ゆるしと12周年十二生肖围圈主视觉",
+      "Yurushito 12th anniversary zodiac circle key visual",
+      "ゆるしと12周年・十二しと円形キービジュアル",
+      "유루시토 12주년 십이지 원형 키 비주얼",
+      "Visual circular zodiacal del 12.º de Yurushito",
+      "Visuel circulaire zodiacal des 12 ans de Yurushito"
+    ],
+    "gal3": [
+      "拉鏈連帽外套正面，袖印TOKYO-01與EVANGELION",
+      "拉鏈連帽外套正面，袖印TOKYO-01與EVANGELION",
+      "拉链连帽外套正面，袖印TOKYO-01与EVANGELION",
+      "Zip parka front, TOKYO-01 and EVANGELION sleeves",
+      "ジップパーカー正面、袖にTOKYO-01とEVANGELION",
+      "집업 파카 정면, 소매 TOKYO-01과 EVANGELION",
+      "Parka con cremallera frontal, mangas TOKYO-01 y EVANGELION",
+      "Parka zippée de face, manches TOKYO-01 et EVANGELION"
+    ],
+    "gal4": [
+      "拉鏈連帽外套背面初號機線畫",
+      "拉鏈連帽外套背面初號機線畫",
+      "拉链连帽外套背面初号机线画",
+      "Zip parka back with Unit-01 line art",
+      "ジップパーカー背面の初号機線画",
+      "집업 파카 등면 초호기 선화",
+      "Espalda de la parka con Unidad-01",
+      "Dos de la parka avec Unité-01"
+    ],
+    "gal5": [
+      "模特穿拉鏈連帽外套正面",
+      "模特穿拉鏈連帽外套正面",
+      "模特穿拉链连帽外套正面",
+      "Model wearing zip parka, front",
+      "ジップパーカー着用正面",
+      "집업 파카 착용 정면",
+      "Modelo con parka, frontal",
+      "Mannequin en parka, de face"
+    ],
+    "gal6": [
+      "模特穿拉鏈連帽外套背面",
+      "模特穿拉鏈連帽外套背面",
+      "模特穿拉链连帽外套背面",
+      "Model wearing zip parka, back",
+      "ジップパーカー着用背面",
+      "집업 파카 착용 등면",
+      "Modelo con parka, espalda",
+      "Mannequin en parka, de dos"
+    ],
+    "gal7": [
+      "可拆橡膠章與NERV魔術貼特寫",
+      "可拆橡膠章與NERV魔術貼特寫",
+      "可拆橡胶章与NERV魔术贴特写",
+      "Detachable rubber patch and NERV hook-and-loop close-up",
+      "取り外しラバーワッペンとNERVベルクロ拡大",
+      "탈착 러버 와펜과 NERV 벨크로 확대",
+      "Parche extraíble y velcro NERV en detalle",
+      "Patch amovible et velcro NERV en gros plan"
+    ],
+    "gal8": [
+      "背面初號機彩虹漸變印刷特寫",
+      "背面初號機彩虹漸變印刷特寫",
+      "背面初号机彩虹渐变印刷特写",
+      "Back Unit-01 rainbow gradation print close-up",
+      "背面初号機レインボーグラデーション印刷拡大",
+      "등면 초호기 레인보우 그라데이션 프린트 확대",
+      "Detalle del estampado arcoíris de la Unidad-01",
+      "Gros plan de l'impression arc-en-ciel de l'Unité-01"
+    ],
+    "gal9": [
+      "碇真嗣壓克力立牌",
+      "碇真嗣壓克力立牌",
+      "碇真嗣压克力立牌",
+      "Shinji Ikari acrylic stand",
+      "碇シンジアクリルスタンド",
+      "이카리 신지 아크릴 스탠드",
+      "Soporte acrílico de Shinji Ikari",
+      "Support acrylique Shinji Ikari"
+    ],
+    "gal10": [
+      "綾波麗壓克力立牌",
+      "綾波麗壓克力立牌",
+      "绫波丽压克力立牌",
+      "Rei Ayanami acrylic stand",
+      "綾波レイアクリルスタンド",
+      "아야나미 레이 아크릴 스탠드",
+      "Soporte acrílico de Rei Ayanami",
+      "Support acrylique Rei Ayanami"
+    ],
+    "gal11": [
+      "式波・明日香・蘭格雷壓克力立牌",
+      "式波・明日香・蘭格雷壓克力立牌",
+      "式波・明日香・兰格雷压克力立牌",
+      "Asuka Shikinami Langley acrylic stand",
+      "式波・アスカ・ラングレーアクリルスタンド",
+      "시키나미 아스카 랑그레이 아크릴 스탠드",
+      "Soporte acrílico de Asuka Shikinami Langley",
+      "Support acrylique Asuka Shikinami Langley"
+    ],
+    "gal12": [
+      "真希波・真理・伊拉絲多莉亞斯壓克力立牌",
+      "真希波・真理・伊拉絲多莉亞斯壓克力立牌",
+      "真希波・真理・伊拉丝多莉亚斯压克力立牌",
+      "Mari Makinami Illustrious acrylic stand",
+      "真希波・マリ・イラストリアスアクリルスタンド",
+      "마키나미 마리 일러스트리어스 아크릴 스탠드",
+      "Soporte acrílico de Mari Makinami Illustrious",
+      "Support acrylique Mari Makinami Illustrious"
+    ],
+    "gal13": [
+      "渚薰壓克力立牌",
+      "渚薰壓克力立牌",
+      "渚薰压克力立牌",
+      "Kaworu Nagisa acrylic stand",
+      "渚カヲルアクリルスタンド",
+      "나기사 카오루 아크릴 스탠드",
+      "Soporte acrílico de Kaworu Nagisa",
+      "Support acrylique Kaworu Nagisa"
+    ],
+    "gal14": [
+      "壓克力立牌雙層底座特寫",
+      "壓克力立牌雙層底座特寫",
+      "压克力立牌双层底座特写",
+      "Acrylic stand two-layer base close-up",
+      "アクリルスタンド台座2枚重ね拡大",
+      "아크릴 스탠드 이중 받침 확대",
+      "Detalle de la base doble del soporte",
+      "Gros plan de la base double du support"
+    ],
+    "gal15": [
+      "真嗣立牌腳部與底座特寫",
+      "真嗣立牌腳部與底座特寫",
+      "真嗣立牌脚部与底座特写",
+      "Shinji stand feet and base close-up",
+      "シンジスタンド足元と台座拡大",
+      "신지 스탠드 발과 받침 확대",
+      "Detalle de pies y base del soporte de Shinji",
+      "Gros plan des pieds et de la base de Shinji"
+    ],
+    "gal16": [
+      "襟章套裝五款駕駛員",
+      "襟章套裝五款駕駛員",
+      "襟章套装五款驾驶员",
+      "Can badge set, five pilots",
+      "缶バッジセット パイロット5種",
+      "캔배지 세트 파일럿 5종",
+      "Set de chapas, cinco pilotos",
+      "Set de badges, cinq pilotes"
+    ],
+    "gal17": [
+      "襟章套裝包裝",
+      "襟章套裝包裝",
+      "襟章套装包装",
+      "Can badge set packaging",
+      "缶バッジセット包装",
+      "캔배지 세트 포장",
+      "Envase del set de chapas",
+      "Emballage du set de badges"
+    ],
+    "gal18": [
+      "透明文件夾正面五名駕駛員",
+      "透明文件夾正面五名駕駛員",
+      "透明文件夹正面五名驾驶员",
+      "Clear file front, five pilots",
+      "クリアファイル表 パイロット5人",
+      "클리어 파일 앞면 파일럿 5인",
+      "Carpeta transparente frontal, cinco pilotos",
+      "Chemise transparente recto, cinq pilotes"
+    ],
+    "gal19": [
+      "透明文件夾背面五人剪影",
+      "透明文件夾背面五人剪影",
+      "透明文件夹背面五人剪影",
+      "Clear file back, five silhouettes",
+      "クリアファイル裏 5人のシルエット",
+      "클리어 파일 뒷면 5인 실루엣",
+      "Carpeta transparente reverso, cinco siluetas",
+      "Chemise transparente verso, cinq silhouettes"
+    ],
+    "gal20": [
+      "明信片套裝五枚",
+      "明信片套裝五枚",
+      "明信片套装五枚",
+      "Postcard set of five",
+      "ポストカードセット5枚",
+      "포스트카드 5장 세트",
+      "Set de cinco postales",
+      "Set de cinq cartes postales"
+    ],
+    "gal21": [
+      "十二しと搖搖壓克力鑰匙扣",
+      "十二しと搖搖壓克力鑰匙扣",
+      "十二しと摇摇压克力钥匙扣",
+      "Junishito shaka-shaka acrylic keyholder",
+      "十二しとシャカシャカアクリルキーホルダー",
+      "십이지시토 샤카샤카 아크릴 키홀더",
+      "Llavero acrílico Junishito",
+      "Porte-clés acrylique Junishito"
+    ],
+    "gal22": [
+      "十二しと扁平收納包正面",
+      "十二しと扁平收納包正面",
+      "十二しと扁平收纳包正面",
+      "Junishito flat pouch front",
+      "十二しとフラットポーチ表",
+      "십이지시토 플랫 파우치 앞면",
+      "Bolsa plana Junishito frontal",
+      "Pochette plate Junishito recto"
+    ],
+    "gal23": [
+      "十二しと扁平收納包背面",
+      "十二しと扁平收納包背面",
+      "十二しと扁平收纳包背面",
+      "Junishito flat pouch back",
+      "十二しとフラットポーチ裏",
+      "십이지시토 플랫 파우치 뒷면",
+      "Bolsa plana Junishito reverso",
+      "Pochette plate Junishito verso"
+    ],
+    "gal24": [
+      "十二しと透明文件夾正面",
+      "十二しと透明文件夾正面",
+      "十二しと透明文件夹正面",
+      "Junishito clear file front",
+      "十二しとクリアファイル表",
+      "십이지시토 클리어 파일 앞면",
+      "Carpeta Junishito frontal",
+      "Chemise Junishito recto"
+    ],
+    "gal25": [
+      "十二しと透明文件夾背面",
+      "十二しと透明文件夾背面",
+      "十二しと透明文件夹背面",
+      "Junishito clear file back",
+      "十二しとクリアファイル裏",
+      "십이지시토 클리어 파일 뒷면",
+      "Carpeta Junishito reverso",
+      "Chemise Junishito verso"
+    ],
+    "gal26": [
+      "十二しと半切貼紙",
+      "十二しと半切貼紙",
+      "十二しと半切贴纸",
+      "Junishito half-cut sticker",
+      "十二しとハーフカットシール",
+      "십이지시토 하프컷 스티커",
+      "Pegatina semicortada Junishito",
+      "Autocollant mi-découpé Junishito"
+    ],
+    "gal27": [
+      "池袋店雲呢拿曲奇禮盒",
+      "池袋店雲呢拿曲奇禮盒",
+      "池袋店云呢拿曲奇礼盒",
+      "Ikebukuro vanilla cookie box",
+      "池袋店バニラクッキー箱",
+      "이케부쿠로점 바닐라 쿠키 상자",
+      "Caja de galletas de vainilla Ikebukuro",
+      "Boîte de cookies vanille Ikebukuro"
+    ],
+    "gal28": [
+      "箱根湯本えゔぁ屋雲呢拿曲奇禮盒",
+      "箱根湯本えゔぁ屋雲呢拿曲奇禮盒",
+      "箱根汤本えゔぁ屋云呢拿曲奇礼盒",
+      "Hakone-Yumoto Eva-ya vanilla cookie box",
+      "箱根湯本えゔぁ屋バニラクッキー箱",
+      "하코네유모토 에바야 바닐라 쿠키 상자",
+      "Caja de galletas Eva-ya Hakone-Yumoto",
+      "Boîte de cookies Eva-ya Hakone-Yumoto"
+    ],
+    "gal29": [
+      "展銷特典透明卡全6種",
+      "展銷特典透明卡全6種",
+      "展销特典透明卡全6种",
+      "Fair bonus clear cards, six types",
+      "フェア特典クリアカード全6種",
+      "페어 특전 클리어 카드 전 6종",
+      "Tarjetas transparentes extra, seis tipos",
+      "Cartes transparentes bonus, six types"
+    ],
+    "gal30": [
+      "ゆるしと布偶揮手",
+      "ゆるしと布偶揮手",
+      "ゆるしと布偶挥手",
+      "Yurushito plush waving",
+      "手を振るゆるしとぬいぐるみ",
+      "손 흔드는 유루시토 인형",
+      "Peluche Yurushito saludando",
+      "Peluche Yurushito faisant signe"
+    ]
+  },
+  "related": [
+    "eva-20697",
+    "weibo-eva-store-anniversary-goods-20231031"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE 網店迎來 18 週年、池袋 TOKYO-01 店迎來 12 週年，推出新繪周年商品及「ゆるしと」12 週年商品。</p><h4>詳情</h4><p>網店 2023 年 12 月 15 日滿 18 週年，池袋店 11 月 23 日滿 12 週年。商品包括 Parka style pilot 拉鏈連帽外套（各 9,350 日圓）、壓克力立牌（1,980 日圓）、襟章套裝（2,200 日圓）等，網店 11 月 1 日 18:00 起、池袋店 11 月 11 日 11:00 起發售；另有十二しと周邊及兩店限定的雲呢拿曲奇（各 1,080 日圓）。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 網店迎來 18 週年、池袋 TOKYO-01 店迎來 12 週年，推出新繪周年商品同「ゆるしと」12 週年商品。</p><h4>詳情</h4><p>網店 2023 年 12 月 15 日滿 18 週年，池袋店 11 月 23 日滿 12 週年。商品包括 Parka style pilot 拉鏈連帽外套（各 9,350 日圓）、壓克力立牌（1,980 日圓）、襟章套裝（2,200 日圓）等，網店 11 月 1 日 18:00 起、池袋店 11 月 11 日 11:00 起發售；另有十二しと周邊同兩店限定嘅雲呢拿曲奇（各 1,080 日圓）。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 网店迎来 18 周年、池袋 TOKYO-01 店迎来 12 周年，推出新绘周年商品及「ゆるしと」12 周年商品。</p><h4>详情</h4><p>网店 2023 年 12 月 15 日满 18 周年，池袋店 11 月 23 日满 12 周年。商品包括 Parka style pilot 拉链连帽外套（各 9,350 日元）、亚克力立牌（1,980 日元）、徽章套装（2,200 日元）等，网店 11 月 1 日 18:00 起、池袋店 11 月 11 日 11:00 起发售；另有十二しと周边及两店限定的香草曲奇（各 1,080 日元）。</p>",
-   "<h4>Overview</h4><p>For the online store's 18th anniversary and Ikebukuro TOKYO-01's 12th, newly drawn anniversary goods and Yurushito 12th-anniversary items were released.</p><h4>Details</h4><p>The online store turned 18 on 15 Dec 2023 and the Ikebukuro store 12 on 23 Nov. Items included the Parka style pilot zip hoodie (¥9,350 each), acrylic stands (¥1,980) and badge sets (¥2,200), on sale online from 18:00 on 1 Nov and in Ikebukuro from 11:00 on 11 Nov, plus Junishito goods and vanilla cookies (¥1,080 each) at the two stores.</p>",
-   "<h4>概要</h4><p>EVANGELION STOREオンライン18周年、池袋TOKYO-01 12周年を記念し、描き下ろし商品や「ゆるしと」12周年商品が多数登場した。</p><h4>詳細</h4><p>オンラインは2023年12月15日に18周年、池袋店は11月23日に12周年を迎えた。Parka style pilotのジップアップパーカー（各9,350円）、アクリルスタンド（1,980円）、缶バッジセット（2,200円）などがオンラインで11月1日18:00から、池袋店で11月11日11:00から発売され、十二しとグッズや両店のバニラクッキー（各1,080円）も登場した。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE 온라인 18주년, 이케부쿠로 TOKYO-01 12주년을 기념해 신규 일러스트 상품과 「유루시토」 12주년 상품이 다수 등장했다.</p><h4>상세</h4><p>온라인은 2023년 12월 15일 18주년, 이케부쿠로점은 11월 23일 12주년을 맞았다. Parka style pilot 지퍼 후디(각 9,350엔), 아크릴 스탠드(1,980엔), 캔배지 세트(2,200엔) 등이 온라인에서 11월 1일 18:00부터, 이케부쿠로점에서 11월 11일 11:00부터 발매됐고, 주니시토 굿즈와 양 점포의 바닐라 쿠키(각 1,080엔)도 등장했다.</p>",
-   "<h4>Resumen</h4><p>Por el 18.º aniversario de la tienda en línea y el 12.º de TOKYO-01 en Ikebukuro, se lanzaron productos con ilustraciones nuevas y artículos del 12.º aniversario de Yurushito.</p><h4>Detalles</h4><p>La tienda en línea cumplió 18 años el 15 de diciembre de 2023 y la de Ikebukuro 12 el 23 de noviembre. Hubo sudadera con cremallera Parka style pilot (9.350 yenes), soportes acrílicos (1.980 yenes) y sets de chapas (2.200 yenes), en línea desde las 18:00 del 1 de noviembre y en Ikebukuro desde las 11:00 del 11 de noviembre, además de productos Junishito y galletas de vainilla (1.080 yenes) en ambas tiendas.</p>",
-   "<h4>Aperçu</h4><p>Pour le 18e anniversaire de la boutique en ligne et le 12e de TOKYO-01 à Ikebukuro, des produits à illustrations inédites et des articles des 12 ans de Yurushito sont sortis.</p><h4>Détails</h4><p>La boutique en ligne a eu 18 ans le 15 décembre 2023 et celle d'Ikebukuro 12 ans le 23 novembre. Sweat zippé Parka style pilot (9 350 yens), supports acryliques (1 980 yens) et sets de badges (2 200 yens) sont sortis en ligne dès 18h le 1er novembre et à Ikebukuro dès 11h le 11 novembre, avec des produits Junishito et des biscuits à la vanille (1 080 yens) dans les deux boutiques.</p>"
+  "releaseAt": "2023-11-01",
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f76052860192aedee539cb1b0688f385.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-52d77a6722d7a44e7c64dad8ca1c3100.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-527d7b5b52da55ff9a9d928466ccc176.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fb168e4a0b20a7d30cdd43c303588441.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2df8e2dd89bde1cdefa3e619b63232e3.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-49bba36cd79ae420df618766a7c6f48b.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9c73d9ce717c2653c2706f6ae2248de3.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0ee2da0d9a64c1159d27e5d324cb17aa.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-98874ce84edd46af44b0b336c77ed028.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-10271326f33a13a4c9fd08157bd31f88.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-62659f8db78fd27cd80ce9659165a497.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74f37888695d2a73bc25bb4c5c5f1426.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4fe53f0b7d1409701ce4e20ea179c71a.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5192095b7a12e6af40d6162e7981b60e.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5a22ff972812994a1d0daa1ce39e8b52.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09f56501d6b6b86e33cebd1f43c4992e.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c106f42a8f11fbff152a39bdfe3f5ce1.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c433456a6dcd8249046d939fcbdffc1.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8156c62a87f9f9b302677900c5184ada.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f56ee9900c5f729e88a6f23d95961d49.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6933906de56b1237b184b52ec19f5070.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d331050d77b1d3d8928b81d019e63364.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-836be1a9a923ee7ad89e033eff0681bd.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e9d0f2de237a0bcea5f93f4fd1828e6f.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c24a29bcacf37ca53664db85baeca98d.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-812996920017b9ae11e33114ce93e5e5.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-13d6712c80f13b7f3b436c43af69ef32.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-efe10c25f52a383c0e8b88e819fbdd51.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dbd162366301a22da172c1ce0830973b.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e598e901756e792ae0330eb04780e87d.webp",
+      "altKey": "gal30"
+    }
   ],
-  "d": [
-   "EVANGELION STORE 網店迎來 18 週年、池袋 TOKYO-01 店迎來 12 週年，推出新繪周年商品及「ゆるしと」12 週年商品。",
-   "EVANGELION STORE 網店迎來 18 週年、池袋 TOKYO-01 店迎來 12 週年，推出新繪周年商品同「ゆるしと」12 週年商品。",
-   "EVANGELION STORE 网店迎来 18 周年、池袋 TOKYO-01 店迎来 12 周年，推出新绘周年商品及「ゆるしと」12 周年商品。",
-   "For the online store's 18th anniversary and Ikebukuro TOKYO-01's 12th, newly drawn anniversary goods and Yurushito 12th-anniversary items were released.",
-   "EVANGELION STOREオンライン18周年、池袋TOKYO-01 12周年を記念し、描き下ろし商品や「ゆるしと」12周年商品が多数登場した。",
-   "EVANGELION STORE 온라인 18주년, 이케부쿠로 TOKYO-01 12주년을 기념해 신규 일러스트 상품과 「유루시토」 12주년 상품이 다수 등장했다.",
-   "Por el 18.º aniversario de la tienda en línea y el 12.º de TOKYO-01 en Ikebukuro, se lanzaron productos con ilustraciones nuevas y artículos del 12.º aniversario de Yurushito.",
-   "Pour le 18e anniversaire de la boutique en ligne et le 12e de TOKYO-01 à Ikebukuro, des produits à illustrations inédites et des articles des 12 ans de Yurushito sont sortis."
-  ],
-  "p1": [
-   "日期／期間：2023-11-01",
-   "日期／期間：2023-11-01",
-   "日期／期间：2023-11-01",
-   "Date / Period: 2023-11-01",
-   "日付・期間：2023-11-01",
-   "날짜·기간：2023-11-01",
-   "Fecha / periodo: 2023-11-01",
-   "Date / période: 2023-11-01"
-  ]
- },
- "related": [
-  "eva-20697"
- ]
+  "coverage": {
+    "sourceImages": 31,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-21",
+  "eventPeriod": null
 }
