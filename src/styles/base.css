@@ -1170,7 +1170,6 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 .newsyearlinks a[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:#000}
 .newsyearlinks a.yearempty{opacity:.38}
 .newsyearlinks a.yearempty:hover{border-color:var(--line);color:var(--ink)}
-.newsyearlinks [data-yearcount]{font-size:11px;opacity:.75}
 .footnav :is(button,a){background:var(--chip);border:1px solid var(--line);color:var(--ink);
   clip-path:var(--cut-sm);min-height:40px;padding:8px 15px;font-size:14px;font-weight:700}
 .footnav :is(button,a):hover{border-color:var(--acc);color:var(--acc)}

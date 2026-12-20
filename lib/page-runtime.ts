@@ -1137,7 +1137,6 @@ function renderPager(): void {
         : year !== 'all' && Number(a.dataset.yearPage) === sectionPage;
       if (current) a.setAttribute('aria-current', 'true');
       else a.removeAttribute('aria-current');
-      const countEl = a.querySelector('[data-yearcount]');
       let empty = false;
       if (basePositions && year !== 'all') {
         empty =
@@ -1145,9 +1144,10 @@ function renderPager(): void {
             .length === 0;
       }
       a.classList.toggle('yearempty', empty);
+      /* Empty years are dimmed and disabled only — no "· 0"
+         label (Huan, 2026-12-20). */
       if (empty) a.setAttribute('aria-disabled', 'true');
       else a.removeAttribute('aria-disabled');
-      if (countEl) countEl.textContent = empty ? ' · 0' : '';
     });
     const currentEl = nav.querySelector('[data-yearcurrent]');
     if (currentEl) {
