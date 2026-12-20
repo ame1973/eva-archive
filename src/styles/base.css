@@ -176,7 +176,14 @@ figcaption::before{content:"▸ ";color:var(--acc);font-family:var(--mono)}
 .stat{position:relative;background:var(--card);border:1px solid var(--line);clip-path:var(--cut);padding:14px;text-align:center}
 .stat::before{content:"";position:absolute;top:0;left:0;width:14px;height:3px;background:var(--acc)}
 .stat b{display:block;font-family:var(--mono);font-size:27px;color:var(--acc);line-height:1.25}
-.stat span{font-size:13.5px;color:var(--mut)}
+.stat>span{display:block;font-size:13.5px;color:var(--mut);text-wrap:balance}
+/* Stat boxes are real links to their sections; explicit state
+   colours so the global a:hover green never leaks in. */
+a.stat{display:block;text-decoration:none;cursor:pointer;transition:border-color .15s,background .15s}
+a.stat:hover,a.stat:focus-visible{border-color:var(--acc);background:#1a1206}
+a.stat:active{background:#241806}
+a.stat:hover b,a.stat:focus-visible b,a.stat:active b{color:var(--amber)}
+a.stat:hover span,a.stat:focus-visible span,a.stat:active span{color:var(--ink)}
 .entries{display:grid;gap:12px;margin-top:14px}
 @media(min-width:861px){.entries{grid-template-columns:1fr 1fr}}
 .entry{display:flex;gap:14px;align-items:flex-start;text-align:left;width:100%;

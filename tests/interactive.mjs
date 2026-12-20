@@ -231,6 +231,50 @@ for (const p of ['/', '/zh-Hant/about/', '/zh-Hant/sources/']) {
 }
 await goto('/');
 
+/* Home stat boxes are real links to their sections, with the
+   verified counts (51 scenes) and no green hover text. */
+await goto('/zh-Hant/');
+const statLinks = await page.evaluate(() =>
+  [...document.querySelectorAll('.stats a.stat')].map((el) => ({
+    href: el.getAttribute('href'),
+    text: el.textContent.replace(/\s+/g, ' ').trim(),
+  })),
+);
+ok(
+  statLinks.length === 4 &&
+    statLinks[0].href === '/zh-Hant/story/' &&
+    statLinks[1].href === '/zh-Hant/episodes/' &&
+    statLinks[2].href === '/zh-Hant/codex/' &&
+    statLinks[3].href === '/zh-Hant/scenes/' &&
+    statLinks[3].text.startsWith('51'),
+  `home stat boxes link to sections with verified counts (${JSON.stringify(statLinks)})`,
+);
+const statBox = page.locator('.stats a.stat').nth(2);
+await statBox.scrollIntoViewIfNeeded();
+await statBox.hover();
+await page.waitForTimeout(300);
+const statHover = await statBox.evaluate((el) => {
+  const cs = getComputedStyle(el);
+  return {
+    border: cs.borderTopColor,
+    num: getComputedStyle(el.querySelector('b')).color,
+    label: getComputedStyle(el.querySelector('span')).color,
+  };
+});
+ok(
+  statHover.border === 'rgb(255, 123, 0)' &&
+    statHover.num === 'rgb(255, 176, 0)' &&
+    statHover.label !== 'rgb(155, 225, 93)',
+  'home stat box hover is orange border, amber number, no green text',
+);
+await statBox.click();
+await page.waitForTimeout(600);
+ok(
+  page.url().includes('/zh-Hant/codex/'),
+  'home stat box click navigates to codex',
+);
+await goto('/');
+
 /* External-link buttons carry the SVG arrow, never the ↗ glyph
    (iOS renders the glyph as a colour emoji). */
 ok(
