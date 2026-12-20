@@ -198,7 +198,7 @@ a.stat:hover span,a.stat:focus-visible span,a.stat:active span{color:var(--ink)}
 .entry .go{margin-left:auto;align-self:center;color:var(--acc);font-size:24px;font-weight:700;font-family:var(--mono)}
 
 /* ---------- Story chapters / episode guide (collapsible) ---------- */
-details.chapter,details.ep{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);margin-bottom:12px}
+details.chapter,details.ep{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);margin-bottom:12px;overflow-anchor:none;scroll-margin-top:118px}
 details.chapter[open],details.ep[open]{border-color:var(--acc-dim)}
 details.chapter summary,details.ep summary{list-style:none;cursor:pointer;min-height:60px;
   display:flex;align-items:center;gap:12px}
@@ -1383,6 +1383,7 @@ details.chapter figure img,details.ep figure img{width:100%;height:auto;aspect-r
   overflow:hidden;background:#111}
 .imgstrip figure:only-child{grid-column:1/-1}
 .imgstrip figure img,.person .imgstrip figure img,.scene .imgstrip figure img{
+  width:100%;height:auto;max-height:none;aspect-ratio:auto;
   object-fit:contain;position:relative;z-index:1}
 
 /* ===== Editorial stills follow the news/collab card rule

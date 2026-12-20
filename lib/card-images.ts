@@ -50,7 +50,7 @@ export function uncroppedCardImages(html: string): string {
      strip with an empty slot (Huan, 2026-12-20). The
      representative caption moves below the grid. */
   out = out.replace(
-    /<figure>\s*(<img\b[^>]*>)<figcaption>([\s\S]*?)<\/figcaption><\/figure>\s*<div class="imgstrip">((?:<img\b[^>]*>){3})<\/div>/g,
+    /<figure>\s*(<img\b[^>]*>)<figcaption>((?:(?!<figure|<\/figcaption>)[\s\S])*?)<\/figcaption><\/figure>\s*<div class="imgstrip">((?:<img\b[^>]*>){3})<\/div>/g,
     (_m, main: string, caption: string, strip: string) => {
       const imgs = [main, ...strip.match(/<img\b[^>]*>/g)!];
       const cells = imgs
