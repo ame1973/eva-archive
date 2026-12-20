@@ -354,7 +354,7 @@ export function newsYearNavHtml(page: number): string {
     `<a href="/news/" data-year="all" data-year-page="1"><span data-i18n="nw.yearAll">All years</span></a>` +
     NEWS_YEAR_STARTS.map((s) => {
       const current = s.page === sectionPage ? ' aria-current="true"' : '';
-      return `<a href="${href(s.page)}" data-year="${s.year}" data-year-page="${s.page}"${current}>${s.year}<span data-yearcount></span></a>`;
+      return `<a href="${href(s.page)}" data-year="${s.year}" data-year-page="${s.page}"${current}>${s.year}</a>`;
     }).join('');
   const currentYears = NEWS_YEAR_STARTS.filter(
     (s) => s.page === sectionPage,

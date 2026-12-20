@@ -680,10 +680,12 @@ ok(
     );
     return (
       chip.classList.contains('yearempty') &&
-      chip.textContent.includes('· 0')
+      chip.getAttribute('aria-disabled') === 'true' &&
+      chip.textContent.trim() === '2008' &&
+      !chip.textContent.includes('· 0')
     );
   }),
-  'news empty year chip dimmed with zero count',
+  'news empty year chip dimmed and disabled, no zero label',
 );
 /* Year-only query normalises to the static year start page. */
 const year2025Page = await page.evaluate(
