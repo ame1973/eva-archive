@@ -1,86 +1,274 @@
 {
- "id": "eva-20990",
- "publishedAt": "2023-12-08",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2023-12-08",
-  "end": "2024-01-28"
- },
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/20990",
-   "label": "EVA INFO JP",
-   "publishedAt": "2023-12-08"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA 博終於在新潟舉行！當地聯動計劃進行中 Evangelion Expo Finally in Niigata, with Local Collaboration Projects エヴァ博ついに新潟で開催！ご当地コラボ企画も進行中！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/20990",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2023 年 12 月 8 日",
-   "2023 年 12 月 8 日",
-   "2023 年 12 月 8 日",
-   "8 Dec 2023",
-   "2023年12月8日",
-   "2023년 12월 8일",
-   "8 dic 2023",
-   "8 déc. 2023"
+  "id": "eva-20990",
+  "publishedAt": "2023-12-08",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2023-12-08",
+    "end": "2024-01-28"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/20990",
+      "label": "EVA INFO JP",
+      "publishedAt": "2023-12-08"
+    }
   ],
-  "t": [
-   "EVA 博終於在新潟舉行！當地聯動計劃進行中",
-   "EVA 博終於喺新潟舉行！當地聯動計劃進行中",
-   "EVA 博终于在新潟举行！当地联动计划进行中",
-   "Evangelion Expo Finally in Niigata, with Local Collaboration Projects",
-   "エヴァ博ついに新潟で開催！ご当地コラボ企画も進行中！",
-   "에바 박람회 드디어 니가타 개최, 현지 컬래버레이션 기획 진행 중",
-   "La expo Evangelion por fin en Niigata, con proyectos locales en marcha",
-   "L'expo Evangelion enfin à Niigata, projets locaux en cours"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION CROSSING EXPO 2023 年 12 月 8 日至 2024 年 1 月 28 日在新潟市漫畫・動畫情報館舉行，展品約 4,000 件。",
-   "EVANGELION CROSSING EXPO 2023 年 12 月 8 日至 2024 年 1 月 28 日喺新潟市漫畫・動畫情報館舉行，展品約 4,000 件。",
-   "EVANGELION CROSSING EXPO 2023 年 12 月 8 日至 2024 年 1 月 28 日在新潟市漫画・动画情报馆举行，展品约 4,000 件。",
-   "EVANGELION CROSSING EXPO ran 8 Dec 2023–28 Jan 2024 at Niigata City Manga & Anime Information Center, about 4,000 exhibits.",
-   "EVANGELION CROSSING EXPOが2023年12月8日から2024年1月28日まで新潟市マンガ・アニメ情報館で開催され、展示総数は約4,000点だった。",
-   "EVANGELION CROSSING EXPO가 2023년 12월 8일부터 2024년 1월 28일까지 니가타시 만화·애니메이션 정보관에서 열렸고 전시 총수는 약 4,000점이었다.",
-   "EVANGELION CROSSING EXPO se celebró del 8 de diciembre de 2023 al 28 de enero de 2024 en el Centro de Información de Manga y Anime de Niigata, unas 4.000 piezas.",
-   "EVANGELION CROSSING EXPO s'est tenue du 8 décembre 2023 au 28 janvier 2024 au Centre d'information manga et anime de Niigata, environ 4 000 pièces."
+  "search": "EVANGELION CROSSING EXPO エヴァンゲリオン大博覧会 新潟市マンガ・アニメ情報館 万代シテイ Bandai City 50周年 QRスタンプラリー 三条市 ニッパ スリーピークス技研 角利産業 |cat.news",
+  "image": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6d4562127c4302bbf0c5dfc8cb19904f.webp",
+  "link": "https://www.eva-info.jp/20990",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2023 年 12 月 8 日",
+      "2023 年 12 月 8 日",
+      "2023 年 12 月 8 日",
+      "8 Dec 2023",
+      "2023年12月8日",
+      "2023년 12월 8일",
+      "8 dic 2023",
+      "8 déc. 2023"
+    ],
+    "t": [
+      "EVANGELION CROSSING EXPO 新潟站2023年12月8日至2024年1月28日，當地聯動計劃進行中",
+      "EVANGELION CROSSING EXPO 新潟站2023年12月8日至2024年1月28日，當地聯動計劃進行中",
+      "EVANGELION CROSSING EXPO 新潟站2023年12月8日至2024年1月28日，当地联动计划进行中",
+      "Evangelion Crossing Expo Niigata, 8 Dec 2023–28 Jan 2024, with local collaboration projects",
+      "エヴァ博新潟会場2023年12月8日〜2024年1月28日、ご当地コラボ企画も進行中",
+      "에반게리온 크로싱 엑스포 니가타, 2023년 12월 8일~2024년 1월 28일, 지역 콜라보 기획 진행",
+      "Evangelion Crossing Expo Niigata, 8 dic 2023–28 ene 2024, con proyectos locales de colaboración",
+      "Evangelion Crossing Expo Niigata, 8 déc. 2023–28 janv. 2024, avec projets locaux de collaboration"
+    ],
+    "short": [
+      "EVANGELION CROSSING EXPO 2023年12月8日至2024年1月28日在新潟市漫畫・動畫情報館舉行，展品約4,000件，一般票1,800日圓。",
+      "EVANGELION CROSSING EXPO 2023年12月8日至2024年1月28日在新潟市漫畫・動畫情報館舉行，展品約4,000件，一般票1,800日圓。",
+      "EVANGELION CROSSING EXPO 2023年12月8日至2024年1月28日在新潟市漫画・动画情报馆举行，展品约4,000件，一般票1,800日元。",
+      "Evangelion Crossing Expo ran at Niigata City Manga and Anime Information Center from 8 Dec 2023 to 28 Jan 2024, about 4,000 exhibits, general admission 1,800 yen.",
+      "EVANGELION CROSSING EXPOが2023年12月8日〜2024年1月28日に新潟市マンガ・アニメ情報館で開催。展示総数約4,000点、一般1,800円。",
+      "에반게리온 크로싱 엑스포가 2023년 12월 8일부터 2024년 1월 28일까지 니가타시 만화·애니메이션 정보관에서 열렸다. 전시 약 4,000점, 일반 1,800엔.",
+      "Evangelion Crossing Expo se celebró en el Centro de Información de Manga y Anime de Niigata del 8 dic 2023 al 28 ene 2024, unas 4.000 piezas, entrada general 1.800 yenes.",
+      "Evangelion Crossing Expo s'est tenue au Centre d'information manga et anime de Niigata du 8 déc. 2023 au 28 janv. 2024, environ 4 000 pièces, entrée générale 1 800 yens."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO ‐エヴァンゲリオン大博覧会‐」於2023年12月8日（星期五）至2024年1月28日（星期日）在新潟市漫畫・動畫情報館（萬代 City BP2 1樓）舉行，展品總數約4,000件，並售活動限定商品。展覽從模型、服飾、地區限定活動以至各種聯乘企劃，透過「物」與「事」解讀25年以上歲月累積的福音戰士魅力。新潟當地聯動計劃亦在進行中，公告時表示續報待公布。</p><h4>詳情</h4><p>新潟限定商品：亞加力鑰匙扣2種，把名台詞改成新潟方言「逃げっとダメらよ」與「おめさんバカでねんだ？」，各600日圓（含稅）。EVA 博限定彈珠機亞加力磚鑰匙扣17種自新潟站登場，圖案為會場亦有展出的彈珠機台，各990日圓（含稅），新潟站之後亦繼續販售。</p><h4>詳情</h4><p>萬代 City 50週年聯動 QR 集章：會場所在的萬代 City 迎來50週年，集章點設於三處設施——Billboard Place 3樓「エヴァ感謝祭」會場、ラブラ萬代3樓（Standard Products 前）、新潟伊勢丹6樓（上行扶手電梯附近），三處均在步行20分鐘範圍內。集齊者入場 EVA 博可獲原創明信片，圖案為象徵萬代 City 的懷舊 Rainbow Tower 與初號機；集齊者中首1,000名在 EVA 博物販會場購物滿5,000日圓，另獲新潟B級美食人氣第一的「EVA 聯動設計巴士中心咖喱（即食包）」1個，數量有限、送完即止。詳情見設置點 POP，入場後亦可憑入場券與購物收據一併出示。</p><h4>詳情</h4><p>新潟限定模型剪鉗：刃物之城新潟縣三條市熟練職人逐把研磨刀刃並調整接合與細部的模型專用剪鉗，限量50把於新潟站登場，製造商為三條市工具廠スリーピークス技研（Three Peaks Giken，昭和15年創業），設計至製造一貫生產。極薄單刃可平滑切斷模型水口與框架、切面少留痕並如薄削塑膠般切割，金屬部有精密雷射刻印；塑膠彈簧柔軟易連續作業，耐久性約為一般線圈彈簧10倍，握柄為易貼合手形的彈性體樹脂，紫色握柄配綠色彈簧並印 EVA CROSSING EXPO NIIGATA。規格：9,515日圓（含稅），約W50×D10×H121mm，約58g，材質刀刃碳素鋼、握柄彈性體、彈簧塑膠，切斷能力塑膠Φ3mm，日本（新潟縣三條市）製。會場內訂購、後日送達，預定2024年3月上旬送達，時期可能變更；發售商角利産業株式會社，查詢新潟市漫畫・動畫情報館電話025-240-4311（11:00–19:00）。商品圖為監修中示意，實際顏色與設計可能不同。</p><h4>相關資訊</h4><p>開館時間平日11:00–19:00、週六日及公眾假期10:00–19:00，最後入場為閉館前30分鐘；2024年1月1日（元旦）與1月16日（星期二）休館，2023年12月31日（星期日）與最終日2024年1月28日17:00閉館（最後入場16:30）。觀覽費一般（高中生以上）1,800日圓、中學生1,300日圓、小學生600日圓（均含稅），只售當日票、無預售票，於會場窗口販售，當日票只限購買當日有效。週六日及假期小中學生由持票保護者陪同可免費入場（免費入場不可使用物販角，如需使用須購票）；中學生入場須出示學生手冊或學生證；物販會場只限已入展覽會場者；未就學兒童免費但須持票保護者陪同；持障礙者手冊、療育手冊者及部分照顧者免費（受付出示手冊或「ミライロID」應用程式）；常設展示亦可觀覽；不可再入場；票券不可變更、交換、換金、再發行或退款，購票不保證可購買所有商品。</p>",
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO ‐エヴァンゲリオン大博覧会‐」於2023年12月8日（星期五）至2024年1月28日（星期日）在新潟市漫畫・動畫情報館（萬代 City BP2 1樓）舉行，展品總數約4,000件，並售活動限定商品。展覽從模型、服飾、地區限定活動以至各種聯乘企劃，透過「物」與「事」解讀25年以上歲月累積的福音戰士魅力。新潟當地聯動計劃亦在進行中，公告時表示續報待公布。</p><h4>詳情</h4><p>新潟限定商品：亞加力鑰匙扣2種，把名台詞改成新潟方言「逃げっとダメらよ」與「おめさんバカでねんだ？」，各600日圓（含稅）。EVA 博限定彈珠機亞加力磚鑰匙扣17種自新潟站登場，圖案為會場亦有展出的彈珠機台，各990日圓（含稅），新潟站之後亦繼續販售。</p><h4>詳情</h4><p>萬代 City 50週年聯動 QR 集章：會場所在的萬代 City 迎來50週年，集章點設於三處設施——Billboard Place 3樓「エヴァ感謝祭」會場、ラブラ萬代3樓（Standard Products 前）、新潟伊勢丹6樓（上行扶手電梯附近），三處均在步行20分鐘範圍內。集齊者入場 EVA 博可獲原創明信片，圖案為象徵萬代 City 的懷舊 Rainbow Tower 與初號機；集齊者中首1,000名在 EVA 博物販會場購物滿5,000日圓，另獲新潟B級美食人氣第一的「EVA 聯動設計巴士中心咖喱（即食包）」1個，數量有限、送完即止。詳情見設置點 POP，入場後亦可憑入場券與購物收據一併出示。</p><h4>詳情</h4><p>新潟限定模型剪鉗：刃物之城新潟縣三條市熟練職人逐把研磨刀刃並調整接合與細部的模型專用剪鉗，限量50把於新潟站登場，製造商為三條市工具廠スリーピークス技研（Three Peaks Giken，昭和15年創業），設計至製造一貫生產。極薄單刃可平滑切斷模型水口與框架、切面少留痕並如薄削塑膠般切割，金屬部有精密雷射刻印；塑膠彈簧柔軟易連續作業，耐久性約為一般線圈彈簧10倍，握柄為易貼合手形的彈性體樹脂，紫色握柄配綠色彈簧並印 EVA CROSSING EXPO NIIGATA。規格：9,515日圓（含稅），約W50×D10×H121mm，約58g，材質刀刃碳素鋼、握柄彈性體、彈簧塑膠，切斷能力塑膠Φ3mm，日本（新潟縣三條市）製。會場內訂購、後日送達，預定2024年3月上旬送達，時期可能變更；發售商角利産業株式會社，查詢新潟市漫畫・動畫情報館電話025-240-4311（11:00–19:00）。商品圖為監修中示意，實際顏色與設計可能不同。</p><h4>相關資訊</h4><p>開館時間平日11:00–19:00、週六日及公眾假期10:00–19:00，最後入場為閉館前30分鐘；2024年1月1日（元旦）與1月16日（星期二）休館，2023年12月31日（星期日）與最終日2024年1月28日17:00閉館（最後入場16:30）。觀覽費一般（高中生以上）1,800日圓、中學生1,300日圓、小學生600日圓（均含稅），只售當日票、無預售票，於會場窗口販售，當日票只限購買當日有效。週六日及假期小中學生由持票保護者陪同可免費入場（免費入場不可使用物販角，如需使用須購票）；中學生入場須出示學生手冊或學生證；物販會場只限已入展覽會場者；未就學兒童免費但須持票保護者陪同；持障礙者手冊、療育手冊者及部分照顧者免費（受付出示手冊或「ミライロID」應用程式）；常設展示亦可觀覽；不可再入場；票券不可變更、交換、換金、再發行或退款，購票不保證可購買所有商品。</p>",
+      "<h4>概要</h4><p>“EVANGELION CROSSING EXPO ‐エヴァンゲリオン大博覧会‐”于2023年12月8日（星期五）至2024年1月28日（星期日）在新潟市漫画・动画情报馆（万代 City BP2 1楼）举行，展品总数约4,000件，并售活动限定商品。展览从模型、服饰、地区限定活动以至各种联乘企划，透过“物”与“事”解读25年以上岁月累积的福音战士魅力。新潟当地联动计划亦在进行中，公告时表示续报待公布。</p><h4>详情</h4><p>新潟限定商品：亚加力钥匙扣2种，把名台词改成新潟方言“逃げっとダメらよ”与“おめさんバカでねんだ？”，各600日元（含税）。EVA 博限定弹珠机亚加力砖钥匙扣17种自新潟站登场，图案为会场亦有展出的弹珠机台，各990日元（含税），新潟站之后亦继续贩售。</p><h4>详情</h4><p>万代 City 50周年联动 QR 集章：会场所在的万代 City 迎来50周年，集章点设于三处设施——Billboard Place 3楼“エヴァ感谢祭”会场、ラブラ万代3楼（Standard Products 前）、新潟伊势丹6楼（上行扶手电梯附近），三处均在步行20分钟范围内。集齐者入场 EVA 博可获原创明信片，图案为象征万代 City 的怀旧 Rainbow Tower 与初号机；集齐者中首1,000名在 EVA 博物贩会场购物满5,000日元，另获新潟B级美食人气第一的“EVA 联动设计巴士中心咖喱（即食包）”1个，数量有限、送完即止。详情见设置点 POP，入场后亦可凭入场券与购物收据一并出示。</p><h4>详情</h4><p>新潟限定模型剪钳：刃物之城新潟县三条市熟练职人逐把研磨刀刃并调整接合与细部的模型专用剪钳，限量50把于新潟站登场，制造商为三条市工具厂スリーピークス技研（Three Peaks Giken，昭和15年创业），设计至制造一贯生产。极薄单刃可平滑切断模型水口与框架、切面少留痕并如薄削塑胶般切割，金属部有精密雷射刻印；塑胶弹簧柔软易连续作业，耐久性约为一般线圈弹簧10倍，握柄为易贴合手形的弹性体树脂，紫色握柄配绿色弹簧并印 EVA CROSSING EXPO NIIGATA。规格：9,515日元（含税），约W50×D10×H121mm，约58g，材质刀刃碳素钢、握柄弹性体、弹簧塑胶，切断能力塑胶Φ3mm，日本（新潟县三条市）制。会场内订购、后日送达，预定2024年3月上旬送达，时期可能变更；发售商角利产业株式会社，查询新潟市漫画・动画情报馆电话025-240-4311（11:00–19:00）。商品图为监修中示意，实际颜色与设计可能不同。</p><h4>相关信息</h4><p>开馆时间平日11:00–19:00、周六日及公众假期10:00–19:00，最后入场为闭馆前30分钟；2024年1月1日（元旦）与1月16日（星期二）休馆，2023年12月31日（星期日）与最终日2024年1月28日17:00闭馆（最后入场16:30）。观览费一般（高中生以上）1,800日元、中学生1,300日元、小学生600日元（均含税），只售当日票、无预售票，于会场窗口贩售，当日票只限购买当日有效。周六日及假期小中学生由持票保护者陪同可免费入场（免费入场不可使用物贩角，如需使用须购票）；中学生入场须出示学生手册或学生证；物贩会场只限已入展览会场者；未就学儿童免费但须持票保护者陪同；持障碍者手册、疗育手册者及部分照顾者免费（受付出示手册或“ミライロID”应用程式）；常设展示亦可观览；不可再入场；票券不可变更、交换、换金、再发行或退款，购票不保证可购买所有商品。</p>",
+      "<h4>Overview</h4><p>Evangelion Crossing Expo ran from Friday 8 December 2023 to Sunday 28 January 2024 at Niigata City Manga and Anime Information Center (Bandai City BP2 1F), with about 4,000 exhibits and event-limited goods. Through objects and events it traced Evangelion's appeal built over more than 25 years, from figures and apparel to regional events and collaborations. Niigata local collaboration projects were also under way, with further news promised at announcement.</p><h4>Details</h4><p>Niigata-limited acrylic keyholders came in two designs turning famous lines into Niigata dialect, 'Nigetto dame ra yo' and 'Omesan baka de nenda?', 600 yen each tax included. Seventeen Evangelion Expo pachinko acrylic block keyholders debuted at Niigata, depicting pachinko machines also exhibited at the venue, 990 yen each tax included, and continued on sale after Niigata.</p><h4>Details</h4><p>Bandai City 50th anniversary QR stamp rally: stamps were placed at three facilities in Bandai City, home of the venue — the Eva Thanksgiving venue on Billboard Place 3F, Lovela Bandai 3F in front of Standard Products, and Niigata Isetan 6F near the up escalator — all within a 20-minute walk. Completing the rally earned an original postcard on entering the expo, showing the nostalgic Rainbow Tower symbolising Bandai City with Unit-01; the first 1,000 completers spending at least 5,000 yen at the expo shop also received one Eva collaboration-design Bus Center curry retort pack, described as Niigata's top B-grade gourmet item, while stocks lasted. Details were on POP signs at stamp points, and tickets plus receipts could be shown after entry.</p><h4>Details</h4><p>Niigata-limited model nippers: skilled craftsmen in Sanjo, Niigata, city of blades, ground and adjusted each pair of model-kit nippers, limited to 50 at Niigata, made by Sanjo tool maker Three Peaks Giken, founded in 1940, with integrated design-to-manufacture production. The ultra-thin single blade smoothly cut gates and runners leaving little mark, shaving plastic thinly, with precision laser engraving on metal; the plastic spring was soft for continuous work with about ten times the durability of ordinary coil springs, and the elastomer grip fitted the hand, purple with a green spring printed EVA CROSSING EXPO NIIGATA. Specifications: 9,515 yen tax included, about W50xD10xH121mm, about 58g, carbon-steel blade, elastomer grip, plastic spring, cutting capacity plastic diameter 3mm, made in Sanjo, Niigata, Japan. Ordered at the venue for later delivery around early March 2024, timing subject to change; seller Kakuri Sangyo, enquiries Niigata City Manga and Anime Information Center 025-240-4311 (11:00–19:00). Product images were under-supervision illustrations; actual colour and design could differ.</p><h4>Related</h4><p>Hours were weekdays 11:00–19:00 and weekends/holidays 10:00–19:00, last entry 30 minutes before closing; closed 1 January 2024 (New Year's Day) and Tuesday 16 January, closing 17:00 on Sunday 31 December 2023 and the final day 28 January 2024 (last entry 16:30). Admission general (high-school age and above) 1,800 yen, junior-high students 1,300 yen, elementary students 600 yen, all tax included, same-day tickets only with no advance sales at the venue window, valid only on the purchase day. On weekends and holidays elementary and junior-high students entered free with a ticket-holding guardian (free entry excluded the shop corner; a ticket was needed to use it); junior-high students showed a student handbook or ID; the shop was only for exhibition entrants; preschool children were free with a ticket-holding guardian; disability or rehabilitation handbook holders and some carers were free on showing the handbook or Mirairo ID app at reception; permanent exhibition included; no re-entry; tickets could not be changed, exchanged, cashed, reissued or refunded, and buying a ticket did not guarantee all goods could be bought.</p>",
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO ‐エヴァンゲリオン大博覧会‐」が2023年12月8日（金）〜2024年1月28日（日）に新潟市マンガ・アニメ情報館（万代シテイBP2 1F）で開催され、展示総数約4,000点とイベント限定グッズ販売が行われた。フィギュアやアパレル、地域限定イベントから様々なコラボレーション企画まで、25年以上の歳月で築かれたエヴァの魅力を「モノ」と「コト」から紐解く内容で、新潟ご当地コラボ企画も進行中と発表された。</p><h4>詳細</h4><p>新潟会場限定アクリルキーホルダー2種は名台詞を新潟弁にした「逃げっとダメらよ」「おめさんバカでねんだ？」で各600円（税込）。エヴァ博限定アクリルブロックキーホルダー17種は会場でも展示されているぱちんこ台がモチーフで新潟会場から登場し、各990円（税込）、新潟会場以降でも販売された。</p><h4>詳細</h4><p>万代シテイ50周年コラボQRスタンプラリーは、会場の地である万代シテイの3施設、ビルボードプレイス3階「エヴァ感謝祭」会場、ラブラ万代3階（スタンダードプロダクツ前）、新潟伊勢丹6階（上りエスカレーター近く）に設置され、3か所全部で徒歩20分圏内だった。スタンプをコンプした方はエヴァ博会場入場で、万代シテイを象徴する懐かしのレインボータワーと初号機のオリジナルポストカードをプレゼントされ、さらに先着1,000名はエヴァ博物販会場で5,000円以上購入で新潟B級グルメ1番人気の「エヴァコラボデザイン バスセンターのカレー（レトルト）」1個も受け取れた。数量限定で無くなり次第終了、詳しくは設置POPで案内され、入場後の入場券と買い物レシート合わせての提示も可能だった。</p><h4>詳細</h4><p>新潟限定プラモデル専用ニッパは、刃物の街・新潟県三条市の熟練職人が一丁一丁刃を研ぎ出し合わせ目や細部を調整したもので、限定50丁が新潟会場に登場。製造は三条市の工具メーカー株式会社スリーピークス技研（昭和15年創業）で設計から製造まで一貫生産。極薄の片刃はゲートやランナーをなめらかに切り、切断面に跡が残りにくくプラスチックを薄く削るように切れ、金属部に精密レーザー刻印。プラスチック製バネは柔らかく連続作業が楽で通常コイルバネの約10倍の耐久性、グリップは手になじむエラストマー樹脂で紫色に緑のバネ、EVA CROSSING EXPO NIIGATA刻印。価格9,515円（税込）、サイズ約W50×D10×H121mm、重量約58g、材質は刃/炭素鋼、グリップ/エラストマー、バネ/プラスチック、切断能力プラスチックΦ3mm、生産国日本（新潟県三条市）。会場内受注で後日お届け、2024年3月上旬頃予定で変更の場合もあり、発売元は角利産業株式会社、問い合わせは新潟市マンガ・アニメ情報館TEL025-240-4311（11:00〜19:00）。商品画像は監修中イメージで実際の色・デザインと異なる場合があった。</p><h4>関連情報</h4><p>開館時間は平日11:00〜19:00、土・日・祝日10:00〜19:00、最終入場は各日閉館30分前まで。2024年1月1日（元日）と1月16日（火）は休館、2023年12月31日（日）と最終日2024年1月28日（日）は17:00閉館（最終入場16:30）。観覧料は一般（高校生以上）1,800円、中学生1,300円、小学生600円（税込）で当日券のみ、前売券販売なし、会場窓口で販売し当日券は購入当日のみ有効。土日祝日のみ小中学生はチケットを持つ保護者同伴で無料入場できたが無料入場では物販コーナー利用不可で希望者は入場券購入が必要、中学生は生徒手帳・学生証等提示、物販会場は展示会場入場者のみ、未就学児は無料でチケットを持つ保護者同伴、障がい者手帳・療育手帳保持者と一部介助者は受付で手帳または「ミライロID」アプリ提示で無料、常設展示も観覧可、再入場不可、チケットの変更・交換・換金・再発行・払い戻し不可、チケット購入は全商品購入を約束するものではなかった。</p>",
+      "<h4>개요</h4><p>「에반게리온 크로싱 엑스포」가 2023년 12월 8일(금)부터 2024년 1월 28일(일)까지 니가타시 만화·애니메이션 정보관(반다이 시티 BP2 1층)에서 열렸고, 전시 총수 약 4,000점과 이벤트 한정 상품 판매가 있었다. 피규어와 의류, 지역 한정 이벤트부터 다양한 콜라보 기획까지 25년 이상 쌓인 에바의 매력을 '물건'과 '일'로 풀어내는 내용으로, 니가타 지역 콜라보 기획도 진행 중이라고 발표됐다.</p><h4>상세</h4><p>니가타 회장 한정 아크릴 키홀더 2종은 명대사를 니가타 방언으로 바꾼 '니겟토 다메 라요'와 '오메산 바카데 넨다?'로 각 600엔(세금 포함)이었다. 에바 엑스포 한정 파칭코 아크릴 블록 키홀더 17종은 회장에도 전시된 파칭코 대가 모티프로 니가타 회장에서 등장했고 각 990엔(세금 포함), 니가타 이후에도 판매됐다.</p><h4>상세</h4><p>반다이 시티 50주년 콜라보 QR 스탬프 랠리는 회장 소재지 반다이 시티의 3개 시설, 빌보드 플레이스 3층 '에바 감사제' 회장, 라브라 반다이 3층(스탠다드 프로덕츠 앞), 니가타 이세탄 6층(상행 에스컬레이터 근처)에 설치됐고 세 곳 모두 도보 20분 범위였다. 스탬프를 완성한 사람은 에바 엑스포 입장 시 반다이 시티를 상징하는 추억의 레인보우 타워와 초호기 오리지널 엽서를 받았고, 선착순 1,000명은 엑스포 상품 매장에서 5,000엔 이상 구매 시 니가타 B급 미식 1위 인기 '에바 콜라보 디자인 버스센터 카레(레토르트)' 1개도 받았다. 수량 한정 소진 시 종료, 상세는 설치 POP로 안내됐고 입장 후 입장권과 구매 영수증을 함께 제시할 수도 있었다.</p><h4>상세</h4><p>니가타 한정 모델용 니퍼는 칼의 도시 니가타현 산조시의 숙련 장인이 한 자루씩 날을 갈고 맞물림과 세부를 조정한 것으로, 한정 50자루가 니가타 회장에 등장했다. 제조는 산조시 공구 메이커 스리피크스 기켄(1940년 창업)으로 설계부터 제조까지 일관 생산했다. 극박 단날은 게이트와 러너를 매끄럽게 자르고 절단면에 자국이 적게 남으며 플라스틱을 얇게 깎듯 자를 수 있고, 금속부에 정밀 레이저 각인이 있다. 플라스틱 스프링은 부드러워 연속 작업이 편하고 일반 코일 스프링의 약 10배 내구성, 그립은 손에 맞는 엘라스토머 수지로 보라색에 녹색 스프링, EVA CROSSING EXPO NIIGATA 각인. 가격 9,515엔(세금 포함), 크기 약 W50×D10×H121mm, 무게 약 58g, 재질 날/탄소강, 그립/엘라스토머, 스프링/플라스틱, 절단 능력 플라스틱 Φ3mm, 생산국 일본(니가타현 산조시). 회장 내 주문 후 후일 배송, 2024년 3월 상순 예정으로 변경될 수 있었고, 발매원은 가쿠리 산업, 문의는 니가타시 만화·애니메이션 정보관 025-240-4311(11:00~19:00). 상품 이미지는 감수 중 이미지로 실제 색상·디자인과 다를 수 있었다.</p><h4>관련 정보</h4><p>개관 시간은 평일 11:00~19:00, 토·일·공휴일 10:00~19:00, 최종 입장은 폐관 30분 전까지였다. 2024년 1월 1일(설날)과 1월 16일(화)은 휴관, 2023년 12월 31일(일)과 마지막 날 2024년 1월 28일(일)은 17:00 폐관(최종 입장 16:30)이었다. 관람료는 일반(고등학생 이상) 1,800엔, 중학생 1,300엔, 초등학생 600엔(세금 포함)으로 당일권만 판매하고 예매권은 없었으며 회장 창구에서 판매해 구매 당일만 유효했다. 토일공휴일에만 초중학생은 티켓을 가진 보호자 동반 시 무료 입장이 가능했지만 무료 입장은 상품 코너 이용이 불가해 희망자는 입장권 구매가 필요했고, 중학생은 학생수첩·학생증 제시, 상품 회장은 전시 입장자만, 미취학 아동은 무료이나 티켓 가진 보호자 동반, 장애인수첩·요육수첩 소지자와 일부 보호자는 접수에서 수첩 또는 '미라이로 ID' 앱 제시 시 무료, 상설 전시도 관람 가능, 재입장 불가, 티켓 변경·교환·현금화·재발행·환불 불가, 티켓 구매가 전 상품 구매를 보장하지 않았다.</p>",
+      "<h4>Resumen</h4><p>Evangelion Crossing Expo se celebró del viernes 8 de diciembre de 2023 al domingo 28 de enero de 2024 en el Centro de Información de Manga y Anime de Niigata (Bandai City BP2 1F), con unas 4.000 piezas y productos limitados del evento. A través de objetos y acontecimientos recorría el atractivo de Evangelion construido durante más de 25 años, desde figuras y ropa hasta eventos regionales y colaboraciones. También había proyectos locales de Niigata en curso, con más noticias prometidas al anunciarse.</p><h4>Detalles</h4><p>Los llaveros acrílicos limitados de Niigata tenían dos diseños que convertían frases famosas al dialecto de Niigata, «Nigetto dame ra yo» y «Omesan baka de nenda?», 600 yenes cada uno con impuestos. Diecisiete llaveros bloque acrílicos de pachinko de la expo debutaron en Niigata, con máquinas también expuestas, 990 yenes cada uno con impuestos, y siguieron vendiéndose después de Niigata.</p><h4>Detalles</h4><p>Rally de sellos QR del 50.º aniversario de Bandai City: sellos en tres instalaciones de Bandai City, sede del recinto: el espacio Eva Thanksgiving en Billboard Place 3F, Lovela Bandai 3F frente a Standard Products y Niigata Isetan 6F cerca de la escalera mecánica ascendente, todo a 20 minutos a pie. Completarlo daba una postal original al entrar, con la nostálgica Rainbow Tower símbolo de Bandai City y la Unidad-01; los primeros 1.000 que gastaran al menos 5.000 yenes en la tienda recibían además un curry retort del Bus Center con diseño Eva, descrito como el plato B más popular de Niigata, hasta agotar existencias. Detalles en los carteles POP, y podían mostrarse entrada y recibo tras entrar.</p><h4>Detalles</h4><p>Alicates para maquetas limitados de Niigata: artesanos expertos de Sanjo, Niigata, ciudad de las hojas, afilaron y ajustaron cada par, limitado a 50 en Niigata, fabricados por Three Peaks Giken de Sanjo, fundada en 1940, con producción integrada de diseño a fabricación. La hoja única ultrafina cortaba compuertas y marcos con suavidad dejando poca marca, afeitando el plástico finamente, con grabado láser de precisión en el metal; el muelle de plástico era suave para trabajo continuo con unas diez veces la durabilidad de muelles helicoidales ordinarios, y el mango de elastómero se adaptaba a la mano, morado con muelle verde impreso EVA CROSSING EXPO NIIGATA. Especificaciones: 9.515 yenes con impuestos, unos W50xD10xH121 mm, unos 58 g, hoja de acero al carbono, mango de elastómero, muelle de plástico, capacidad de corte plástico diámetro 3 mm, fabricado en Sanjo, Niigata, Japón. Pedido en el recinto para entrega posterior hacia principios de marzo de 2024, fecha sujeta a cambio; vendedor Kakuri Sangyo, consultas Centro de Manga y Anime de Niigata 025-240-4311 (11:00–19:00). Imágenes bajo supervisión; color y diseño reales podían diferir.</p><h4>Relacionado</h4><p>Horario laborables 11:00–19:00 y fines de semana/festivos 10:00–19:00, última entrada 30 minutos antes del cierre; cerrado el 1 de enero de 2024 (Año Nuevo) y el martes 16 de enero, cierre a las 17:00 el domingo 31 de diciembre de 2023 y el día final 28 de enero de 2024 (última entrada 16:30). Entrada general (desde bachillerato) 1.800 yenes, secundaria 1.300 yenes, primaria 600 yenes, impuestos incluidos, solo entradas del día sin venta anticipada en taquilla, válidas solo el día de compra. Fines de semana y festivos, alumnos de primaria y secundaria entraban gratis con un tutor con entrada (la entrada gratuita excluía la tienda; hacía falta entrada para usarla); secundaria mostraba libreta o carné; la tienda era solo para visitantes de la exposición; preescolares gratis con tutor con entrada; titulares de libreta de discapacidad o rehabilitación y algunos acompañantes gratis mostrando la libreta o la app Mirairo ID en recepción; exposición permanente incluida; sin reentrada; entradas sin cambio, canje, reembolso ni reemisión, y comprar entrada no garantizaba poder comprar todos los productos.</p>",
+      "<h4>Aperçu</h4><p>Evangelion Crossing Expo s'est tenue du vendredi 8 décembre 2023 au dimanche 28 janvier 2024 au Centre d'information manga et anime de Niigata (Bandai City BP2 1F), avec environ 4 000 pièces et des produits limités. À travers objets et événements, elle retraçait l'attrait d'Evangelion construit en plus de 25 ans, des figurines et vêtements aux événements régionaux et collaborations. Des projets locaux de Niigata étaient aussi en cours, avec d'autres nouvelles promises à l'annonce.</p><h4>Détails</h4><p>Les porte-clés acryliques limités de Niigata comptaient deux motifs transformant des répliques célèbres en dialecte de Niigata, « Nigetto dame ra yo » et « Omesan baka de nenda? », 600 yens chacun TTC. Dix-sept porte-clés blocs acryliques pachinko de l'expo ont débuté à Niigata, figurant des machines aussi exposées, 990 yens chacun TTC, et sont restés en vente après Niigata.</p><h4>Détails</h4><p>Rallye de tampons QR du 50e anniversaire de Bandai City : tampons dans trois installations de Bandai City, lieu de l'expo — l'espace Eva Thanksgiving au Billboard Place 3F, Lovela Bandai 3F devant Standard Products et Niigata Isetan 6F près de l'escalator montant — le tout à 20 minutes à pied. Le compléter donnait une carte postale originale à l'entrée, montrant la nostalgique Rainbow Tower symbole de Bandai City avec l'Unité-01 ; les 1 000 premiers dépensant au moins 5 000 yens à la boutique recevaient aussi un curry retort du Bus Center au design Eva, présenté comme le plat B le plus populaire de Niigata, jusqu'à épuisement. Détails sur les affiches POP, billet et reçu présentables après l'entrée.</p><h4>Détails</h4><p>Pinces pour maquettes limitées de Niigata : des artisans experts de Sanjo, Niigata, ville des lames, ont affûté et ajusté chaque paire, limitée à 50 à Niigata, fabriquées par Three Peaks Giken de Sanjo, fondée en 1940, en production intégrée de la conception à la fabrication. La lame unique ultrafine coupait attaches et grappes en douceur en laissant peu de traces, en raclant finement le plastique, avec gravure laser de précision sur le métal ; le ressort plastique était souple pour un travail continu avec environ dix fois la durabilité des ressorts hélicoïdaux ordinaires, et la poignée élastomère épousait la main, violette avec ressort vert imprimé EVA CROSSING EXPO NIIGATA. Spécifications : 9 515 yens TTC, environ L50xP10xH121 mm, environ 58 g, lame en acier carbone, poignée élastomère, ressort plastique, capacité de coupe plastique diamètre 3 mm, fabriqué à Sanjo, Niigata, Japon. Commande sur place pour livraison ultérieure vers début mars 2024, date susceptible de changer ; vendeur Kakuri Sangyo, renseignements Centre manga et anime de Niigata 025-240-4311 (11h00–19h00). Images sous supervision ; couleur et design réels pouvaient différer.</p><h4>Liens</h4><p>Horaires en semaine 11h00–19h00 et week-ends/jours fériés 10h00–19h00, dernière entrée 30 minutes avant la fermeture ; fermé le 1er janvier 2024 (Nouvel An) et le mardi 16 janvier, fermeture à 17h00 le dimanche 31 décembre 2023 et le dernier jour 28 janvier 2024 (dernière entrée 16h30). Entrée générale (lycée et plus) 1 800 yens, collégiens 1 300 yens, élèves de primaire 600 yens, TTC, billets du jour uniquement sans prévente au guichet, valables le jour d'achat seulement. Week-ends et jours fériés, élèves de primaire et collège entraient gratuitement avec un tuteur muni d'un billet (l'entrée gratuite excluait la boutique ; un billet était nécessaire pour l'utiliser) ; les collégiens montraient carnet ou carte d'élève ; la boutique était réservée aux visiteurs de l'exposition ; les enfants d'âge préscolaire étaient gratuits avec un tuteur muni d'un billet ; les titulaires de carnet de handicap ou de réadaptation et certains accompagnants étaient gratuits en montrant le carnet ou l'application Mirairo ID à l'accueil ; exposition permanente incluse ; pas de réentrée ; billets non modifiables, échangeables, remboursables ni réémis, et l'achat d'un billet ne garantissait pas tous les produits.</p>"
+    ],
+    "d": [
+      "EVANGELION CROSSING EXPO 2023年12月8日至2024年1月28日在新潟市漫畫・動畫情報館舉行，展品約4,000件，一般票1,800日圓。",
+      "EVANGELION CROSSING EXPO 2023年12月8日至2024年1月28日在新潟市漫畫・動畫情報館舉行，展品約4,000件，一般票1,800日圓。",
+      "EVANGELION CROSSING EXPO 2023年12月8日至2024年1月28日在新潟市漫画・动画情报馆举行，展品约4,000件，一般票1,800日元。",
+      "Evangelion Crossing Expo ran at Niigata City Manga and Anime Information Center from 8 Dec 2023 to 28 Jan 2024, about 4,000 exhibits, general admission 1,800 yen.",
+      "EVANGELION CROSSING EXPOが2023年12月8日〜2024年1月28日に新潟市マンガ・アニメ情報館で開催。展示総数約4,000点、一般1,800円。",
+      "에반게리온 크로싱 엑스포가 2023년 12월 8일부터 2024년 1월 28일까지 니가타시 만화·애니메이션 정보관에서 열렸다. 전시 약 4,000점, 일반 1,800엔.",
+      "Evangelion Crossing Expo se celebró en el Centro de Información de Manga y Anime de Niigata del 8 dic 2023 al 28 ene 2024, unas 4.000 piezas, entrada general 1.800 yenes.",
+      "Evangelion Crossing Expo s'est tenue au Centre d'information manga et anime de Niigata du 8 déc. 2023 au 28 janv. 2024, environ 4 000 pièces, entrée générale 1 800 yens."
+    ],
+    "p1": [
+      "期間：2023-12-08至2024-01-28",
+      "期間：2023-12-08至2024-01-28",
+      "期间：2023-12-08至2024-01-28",
+      "Period: 8 Dec 2023–28 Jan 2024",
+      "期間：2023-12-08〜2024-01-28",
+      "기간: 2023-12-08~2024-01-28",
+      "Periodo: 8 dic 2023–28 ene 2024",
+      "Période : 8 déc. 2023–28 janv. 2024"
+    ],
+    "p2": [
+      "地點：新潟市漫畫・動畫情報館",
+      "地點：新潟市漫畫・動畫情報館",
+      "地点：新潟市漫画・动画情报馆",
+      "Venue: Niigata City Manga and Anime Information Center",
+      "会場：新潟市マンガ・アニメ情報館",
+      "장소: 니가타시 만화·애니메이션 정보관",
+      "Lugar: Centro de Manga y Anime de Niigata",
+      "Lieu : Centre manga et anime de Niigata"
+    ],
+    "gal1": [
+      "新潟方言名台詞亞加力鑰匙扣2種",
+      "新潟方言名台詞亞加力鑰匙扣2種",
+      "新潟方言名台词亚加力钥匙扣2种",
+      "Two Niigata-dialect famous-line acrylic keyholders",
+      "新潟弁名台詞アクリルキーホルダー2種",
+      "니가타 방언 명대사 아크릴 키홀더 2종",
+      "Dos llaveros acrílicos con frases en dialecto de Niigata",
+      "Deux porte-clés acryliques en dialecte de Niigata"
+    ],
+    "gal2": [
+      "彈珠機亞加力磚鑰匙扣17種",
+      "彈珠機亞加力磚鑰匙扣17種",
+      "弹珠机亚加力砖钥匙扣17种",
+      "Seventeen pachinko acrylic block keyholders",
+      "ぱちんこアクリルブロックキーホルダー17種",
+      "파칭코 아크릴 블록 키홀더 17종",
+      "Diecisiete llaveros bloque acrílicos de pachinko",
+      "Dix-sept porte-clés blocs acryliques pachinko"
+    ],
+    "gal3": [
+      "彈珠機亞加力磚鑰匙扣堆疊",
+      "彈珠機亞加力磚鑰匙扣堆疊",
+      "弹珠机亚加力砖钥匙扣堆叠",
+      "Pile of pachinko acrylic block keyholders",
+      "ぱちんこアクリルブロックキーホルダーの山",
+      "파칭코 아크릴 블록 키홀더 더미",
+      "Montón de llaveros bloque acrílicos de pachinko",
+      "Tas de porte-clés blocs acryliques pachinko"
+    ],
+    "gal4": [
+      "手持初號機彈珠機亞加力磚鑰匙扣",
+      "手持初號機彈珠機亞加力磚鑰匙扣",
+      "手持初号机弹珠机亚加力砖钥匙扣",
+      "Hand holding Unit-01 pachinko acrylic block keyholder",
+      "手に持つ初号機ぱちんこアクリルブロックキーホルダー",
+      "손에 든 초호기 파칭코 아크릴 블록 키홀더",
+      "Mano con llavero bloque de pachinko Unidad-01",
+      "Main tenant un porte-clés bloc pachinko Unité-01"
+    ],
+    "gal5": [
+      "萬代City50週年QR集章海報",
+      "萬代City50週年QR集章海報",
+      "万代City50周年QR集章海报",
+      "Bandai City 50th anniversary QR stamp rally poster",
+      "万代シテイ50周年QRスタンプラリーポスター",
+      "반다이 시티 50주년 QR 스탬프 랠리 포스터",
+      "Cartel del rally QR del 50.º aniversario de Bandai City",
+      "Affiche du rallye QR du 50e anniversaire de Bandai City"
+    ],
+    "gal6": [
+      "新潟限定模型剪鉗限量50把宣傳圖（監修中）",
+      "新潟限定模型剪鉗限量50把宣傳圖（監修中）",
+      "新潟限定模型剪钳限量50把宣传图（监修中）",
+      "Niigata-limited model nippers, 50 pairs, promo image under supervision",
+      "新潟限定プラモデルニッパ限定50丁告知画像（監修中）",
+      "니가타 한정 모델 니퍼 50자루 홍보 이미지(감수 중)",
+      "Alicates para maquetas limitados de Niigata, 50 pares, imagen bajo supervisión",
+      "Pinces pour maquettes limitées de Niigata, 50 paires, image sous supervision"
+    ],
+    "gal7": [
+      "紫色握柄綠色彈簧模型剪鉗",
+      "紫色握柄綠色彈簧模型剪鉗",
+      "紫色握柄绿色弹簧模型剪钳",
+      "Model nippers with purple grip and green spring",
+      "紫グリップ緑バネのプラモデルニッパ",
+      "보라색 그립 녹색 스프링 모델 니퍼",
+      "Alicates para maquetas con mango morado y muelle verde",
+      "Pinces pour maquettes à poignée violette et ressort vert"
+    ],
+    "gal8": [
+      "職人研磨剪鉗刀刃火花",
+      "職人研磨剪鉗刀刃火花",
+      "职人研磨剪钳刀刃火花",
+      "Craftsman grinding nipper blade with sparks",
+      "職人がニッパ刃を研ぐ火花",
+      "장인이 니퍼 날을 가는 불꽃",
+      "Artesano afilando la hoja con chispas",
+      "Artisan affûtant la lame avec étincelles"
+    ],
+    "gal9": [
+      "模型剪鉗刀刃特寫",
+      "模型剪鉗刀刃特寫",
+      "模型剪钳刀刃特写",
+      "Close-up of model nipper blade",
+      "プラモデルニッパ刃のアップ",
+      "모델 니퍼 날 클로즈업",
+      "Primer plano de la hoja de los alicates",
+      "Gros plan de la lame des pinces"
+    ],
+    "gal10": [
+      "剪鉗金屬部雷射刻印特寫",
+      "剪鉗金屬部雷射刻印特寫",
+      "剪钳金属部雷射刻印特写",
+      "Close-up of laser engraving on nipper metal",
+      "ニッパ金属部レーザー刻印アップ",
+      "니퍼 금속부 레이저 각인 클로즈업",
+      "Primer plano del grabado láser en el metal",
+      "Gros plan de la gravure laser sur le métal"
+    ],
+    "gal11": [
+      "剪鉗綠色塑膠彈簧特寫",
+      "剪鉗綠色塑膠彈簧特寫",
+      "剪钳绿色塑胶弹簧特写",
+      "Close-up of green plastic nipper spring",
+      "ニッパ緑プラスチックバネアップ",
+      "니퍼 녹색 플라스틱 스프링 클로즈업",
+      "Primer plano del muelle de plástico verde",
+      "Gros plan du ressort plastique vert"
+    ],
+    "gal12": [
+      "剪鉗握柄EVA CROSSING EXPO NIIGATA刻字",
+      "剪鉗握柄EVA CROSSING EXPO NIIGATA刻字",
+      "剪钳握柄EVA CROSSING EXPO NIIGATA刻字",
+      "Nipper grip printed EVA CROSSING EXPO NIIGATA",
+      "ニッパグリップのEVA CROSSING EXPO NIIGATA刻字",
+      "니퍼 그립 EVA CROSSING EXPO NIIGATA 각자",
+      "Mango impreso EVA CROSSING EXPO NIIGATA",
+      "Poignée imprimée EVA CROSSING EXPO NIIGATA"
+    ]
+  },
+  "related": [
+    "collab:e4"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION CROSSING EXPO 2023 年 12 月 8 日至 2024 年 1 月 28 日在新潟市漫畫・動畫情報館舉行，展品約 4,000 件。</p><h4>詳情</h4><p>平日 11:00–19:00、週末假日 10:00–19:00，1 月 1、16 日休館。新潟方言名台詞鑰匙扣 2 種各 600 日圓，彈珠機壓克力磚鑰匙扣 17 種各 990 日圓。萬代 City 50 週年 QR 集章完成可獲明信片，首 1,000 名購物滿 5,000 日圓另獲聯動咖喱。另有限量 50 把三條市職人模型剪鉗，9,515 日圓，會場訂購、2024 年 3 月上旬送達。</p>",
-   "<h4>概要</h4><p>EVANGELION CROSSING EXPO 2023 年 12 月 8 日至 2024 年 1 月 28 日喺新潟市漫畫・動畫情報館舉行，展品約 4,000 件。</p><h4>詳情</h4><p>平日 11:00–19:00、週末假日 10:00–19:00，1 月 1、16 日休館。新潟方言名台詞鑰匙扣 2 種各 600 日圓，彈珠機壓克力磚鑰匙扣 17 種各 990 日圓。萬代 City 50 週年 QR 集章完成可獲明信片，首 1,000 名購物滿 5,000 日圓另獲聯動咖喱。另有限量 50 把三條市職人模型剪鉗，9,515 日圓，會場訂購、2024 年 3 月上旬送達。</p>",
-   "<h4>概要</h4><p>EVANGELION CROSSING EXPO 2023 年 12 月 8 日至 2024 年 1 月 28 日在新潟市漫画・动画情报馆举行，展品约 4,000 件。</p><h4>详情</h4><p>平日 11:00–19:00、周末假日 10:00–19:00，1 月 1、16 日休馆。新潟方言名台词钥匙扣 2 种各 600 日元，弹珠机亚克力砖钥匙扣 17 种各 990 日元。万代 City 50 周年 QR 集章完成可获明信片，首 1,000 名购物满 5,000 日元另获联动咖喱。另有限量 50 把三条市职人模型剪钳，9,515 日元，会场订购、2024 年 3 月上旬送达。</p>",
-   "<h4>Overview</h4><p>EVANGELION CROSSING EXPO ran 8 Dec 2023–28 Jan 2024 at Niigata City Manga & Anime Information Center, about 4,000 exhibits.</p><h4>Details</h4><p>Weekdays 11:00–19:00, weekends/holidays 10:00–19:00, closed 1 and 16 Jan. Niigata-dialect quote key holders, 2 types ¥600; pachinko acrylic block key holders, 17 types ¥990. Completing the Bandai City 50th QR stamp rally gave a postcard; first 1,000 spending ¥5,000+ also got collaboration curry. Limited 50 Sanjo craftsman model nippers, ¥9,515, ordered at venue for early Mar 2024 delivery.</p>",
-   "<h4>概要</h4><p>EVANGELION CROSSING EXPOが2023年12月8日から2024年1月28日まで新潟市マンガ・アニメ情報館で開催され、展示総数は約4,000点だった。</p><h4>詳細</h4><p>平日11:00～19:00、土日祝10:00～19:00で1月1日・16日は休館。新潟弁名台詞キーホルダー2種各600円、ぱちんこ台アクリルブロックキーホルダー17種各990円。万代シテイ50周年QRスタンプラリー達成でポストカード、先着1,000名は5,000円以上購入でコラボカレーも。限定50丁の三条市職人プラモデル用ニッパは9,515円で会場受注、2024年3月上旬お届け予定だった。</p>",
-   "<h4>개요</h4><p>EVANGELION CROSSING EXPO가 2023년 12월 8일부터 2024년 1월 28일까지 니가타시 만화·애니메이션 정보관에서 열렸고 전시 총수는 약 4,000점이었다.</p><h4>상세</h4><p>평일 11:00~19:00, 주말·공휴일 10:00~19:00, 1월 1·16일 휴관. 니가타 방언 명대사 키홀더 2종 각 600엔, 파칭코 아크릴 블록 키홀더 17종 각 990엔. 반다이시티 50주년 QR 스탬프 랠리 달성 시 포스트카드, 선착 1,000명은 5,000엔 이상 구매 시 컬래버 카레도. 한정 50개의 산조시 장인 프라모델 니퍼는 9,515엔으로 회장 수주, 2024년 3월 상순 배송 예정이었다.</p>",
-   "<h4>Resumen</h4><p>EVANGELION CROSSING EXPO se celebró del 8 de diciembre de 2023 al 28 de enero de 2024 en el Centro de Información de Manga y Anime de Niigata, unas 4.000 piezas.</p><h4>Detalles</h4><p>Laborables 11:00–19:00, fines de semana/festivos 10:00–19:00, cerrado 1 y 16 de enero. Llaveros con frases en dialecto de Niigata, 2 tipos 600 yenes; llaveros bloque acrílico pachinko, 17 tipos 990 yenes. Completar el rally QR del 50.º aniversario de Bandai City daba una postal; primeros 1.000 con compras de 5.000 yenes o más, también curry de colaboración. Alicates de modelismo de artesanos de Sanjo, limitados a 50, 9.515 yenes, pedido en sede para principios de marzo de 2024.</p>",
-   "<h4>Aperçu</h4><p>EVANGELION CROSSING EXPO s'est tenue du 8 décembre 2023 au 28 janvier 2024 au Centre d'information manga et anime de Niigata, environ 4 000 pièces.</p><h4>Détails</h4><p>Semaine 11h-19h, week-ends/fériés 10h-19h, fermé les 1er et 16 janvier. Porte-clés de répliques en dialecte de Niigata, 2 types 600 yens ; porte-clés bloc acrylique pachinko, 17 types 990 yens. Le rallye QR des 50 ans de Bandai City donnait une carte postale ; les 1 000 premiers achetant 5 000 yens ou plus recevaient aussi un curry de collaboration. Pinces de modélisme d'artisans de Sanjo limitées à 50, 9 515 yens, commande sur place pour début mars 2024.</p>"
+  "images": [
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1b979cf2810094f39bc047dec7f78cf0.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e423c129079575387408851ad858effd.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f1c3325ed9ddf77102dc1bf1db07c659.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a096c197e781179c6b462b937b111fbf.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-01ebf40111abc5c4fbcef0284a875771.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c2a0fd95b97b486f9ea62665cb3c730b.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-746327df5ee408d42cd8b0ad894607b7.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-35c6113fdfd9c03b5c4c93e7298e8928.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-854b399721b4edb4104205b015551158.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-268b7e9305b0e9f672ded110355f7c31.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bfe4d70cedaa0dd472dd540ab3588909.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c379e5799c4a32e7f224b2cbe49a6506.webp",
+      "altKey": "gal12"
+    }
   ],
-  "d": [
-   "EVANGELION CROSSING EXPO 2023 年 12 月 8 日至 2024 年 1 月 28 日在新潟市漫畫・動畫情報館舉行，展品約 4,000 件。",
-   "EVANGELION CROSSING EXPO 2023 年 12 月 8 日至 2024 年 1 月 28 日喺新潟市漫畫・動畫情報館舉行，展品約 4,000 件。",
-   "EVANGELION CROSSING EXPO 2023 年 12 月 8 日至 2024 年 1 月 28 日在新潟市漫画・动画情报馆举行，展品约 4,000 件。",
-   "EVANGELION CROSSING EXPO ran 8 Dec 2023–28 Jan 2024 at Niigata City Manga & Anime Information Center, about 4,000 exhibits.",
-   "EVANGELION CROSSING EXPOが2023年12月8日から2024年1月28日まで新潟市マンガ・アニメ情報館で開催され、展示総数は約4,000点だった。",
-   "EVANGELION CROSSING EXPO가 2023년 12월 8일부터 2024년 1월 28일까지 니가타시 만화·애니메이션 정보관에서 열렸고 전시 총수는 약 4,000점이었다.",
-   "EVANGELION CROSSING EXPO se celebró del 8 de diciembre de 2023 al 28 de enero de 2024 en el Centro de Información de Manga y Anime de Niigata, unas 4.000 piezas.",
-   "EVANGELION CROSSING EXPO s'est tenue du 8 décembre 2023 au 28 janvier 2024 au Centre d'information manga et anime de Niigata, environ 4 000 pièces."
-  ],
-  "p1": [
-   "日期／期間：2023-12-08",
-   "日期／期間：2023-12-08",
-   "日期／期间：2023-12-08",
-   "Date / Period: 2023-12-08",
-   "日付・期間：2023-12-08",
-   "날짜·기간：2023-12-08",
-   "Fecha / periodo: 2023-12-08",
-   "Date / période: 2023-12-08"
-  ]
- }
+  "coverage": {
+    "sourceImages": 13,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-20"
 }

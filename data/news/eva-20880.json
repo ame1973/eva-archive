@@ -2,7 +2,10 @@
  "id": "eva-20880",
  "publishedAt": "2023-12-01",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2023-12-01",
+  "end": "2024-05-31"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/20880",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "U-TREASURE 舉行婚嫁展銷，訂購特典送原創首飾布 U-TREASURE Bridal Fair with Original Jewellery Cloth Bonus ユートレジャーにてブライダルフェアを開催中。ご成約特典として、オリジナルジュエリークロスをプレゼント！|cat.news",
- "image": null,
+ "search": "U-TREASURE ユートレジャー ブライダルフェア BRIDAL FAIR ジュエリークロス 渚薰 池袋 |cat.news",
+ "image": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bb85f9613971fec3363b5844e29f2600.webp",
  "link": "https://www.eva-info.jp/20880",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +33,73 @@
    "1 déc. 2023"
   ],
   "t": [
-   "U-TREASURE 舉行婚嫁展銷，訂購特典送原創首飾布",
-   "U-TREASURE 舉行婚嫁展銷，訂購特典送原創首飾布",
-   "U-TREASURE 举行婚嫁展销，订购特典送原创首饰布",
-   "U-TREASURE Bridal Fair with Original Jewellery Cloth Bonus",
-   "ユートレジャーにてブライダルフェアを開催中。ご成約特典として、オリジナルジュエリークロスをプレゼント！",
-   "U-TREASURE 브라이덜 페어 개최, 계약 특전으로 오리지널 주얼리 클로스 증정",
-   "Feria nupcial U-TREASURE con paño de joyería original de regalo",
-   "Foire nuptiale U-TREASURE avec chiffon à bijoux original offert"
+   "U-TREASURE 婚嫁展銷 2023 年 12 月 1 日至 2024 年 5 月 31 日，訂購特典送原創首飾布",
+   "U-TREASURE 婚嫁展銷 2023 年 12 月 1 日至 2024 年 5 月 31 日，訂購特典送原創首飾布",
+   "U-TREASURE 婚嫁展销 2023 年 12 月 1 日至 2024 年 5 月 31 日，订购特典送原创首饰布",
+   "U-TREASURE Bridal Fair 1 Dec 2023–31 May 2024 with Original Jewellery Cloth Bonus",
+   "ユートレジャーにて2023年12月1日～2024年5月31日にブライダルフェアを開催。ご成約特典としてオリジナルジュエリークロスをプレゼント！",
+   "U-TREASURE 브라이덜 페어 2023년 12월 1일~2024년 5월 31일, 계약 특전 오리지널 주얼리 클로스 증정",
+   "Feria nupcial U-TREASURE del 1 de diciembre de 2023 al 31 de mayo de 2024 con paño de joyería original de regalo",
+   "Foire nuptiale U-TREASURE du 1er décembre 2023 au 31 mai 2024 avec chiffon à bijoux original offert"
   ],
   "short": [
-   "U-TREASURE 婚嫁展銷期間，每訂購 1 件福音戰士婚嫁首飾，贈送非賣品原創首飾布 1 件。",
-   "U-TREASURE 婚嫁展銷期間，每訂購 1 件福音戰士婚嫁首飾，贈送非賣品原創首飾布 1 件。",
-   "U-TREASURE 婚嫁展销期间，每订购 1 件福音战士婚嫁首饰，赠送非卖品原创首饰布 1 件。",
-   "During the U-TREASURE bridal fair, each Evangelion bridal jewellery purchase came with one not-for-sale original jewellery cloth.",
-   "ユートレジャーのブライダルフェアでエヴァンゲリオンのブライダルジュエリーを1点成約ごとに、非売品のオリジナルジュエリークロスが1点プレゼントされた。",
-   "U-TREASURE 브라이덜 페어에서 에반게리온 브라이덜 주얼리를 1점 계약할 때마다 비매품 오리지널 주얼리 클로스가 1점 증정됐다.",
-   "Durante la feria nupcial de U-TREASURE, cada compra de joyería nupcial Evangelion incluía un paño de joyería original no a la venta.",
-   "Pendant la foire nuptiale U-TREASURE, chaque achat de bijou nuptial Evangelion donnait un chiffon à bijoux original hors commerce."
+   "U-TREASURE 婚嫁展銷 2023 年 12 月 1 日至 2024 年 5 月 31 日期間，每訂購 1 件福音戰士婚嫁首飾，贈送非賣品原創首飾布 1 件（銀製品除外，送完即止）。",
+   "U-TREASURE 婚嫁展銷 2023 年 12 月 1 日至 2024 年 5 月 31 日期間，每訂購 1 件福音戰士婚嫁首飾，贈送非賣品原創首飾布 1 件（銀製品除外，送完即止）。",
+   "U-TREASURE 婚嫁展销 2023 年 12 月 1 日至 2024 年 5 月 31 日期间，每订购 1 件福音战士婚嫁首饰，赠送非卖品原创首饰布 1 件（银制品除外，送完即止）。",
+   "During the U-TREASURE bridal fair from 1 Dec 2023 to 31 May 2024, each Evangelion bridal jewellery purchase came with one not-for-sale original jewellery cloth (silver items excluded, while stocks lasted).",
+   "ユートレジャーのブライダルフェア（2023年12月1日～2024年5月31日）でエヴァンゲリオンのブライダルジュエリーを1点成約ごとに、非売品のオリジナルジュエリークロスが1点プレゼントされた（シルバー製品対象外、なくなり次第終了）。",
+   "U-TREASURE 브라이덜 페어(2023년 12월 1일~2024년 5월 31일)에서 에반게리온 브라이덜 주얼리를 1점 계약할 때마다 비매품 오리지널 주얼리 클로스가 1점 증정됐다(실버 제품 제외, 소진 시 종료).",
+   "Durante la feria nupcial de U-TREASURE, del 1 de diciembre de 2023 al 31 de mayo de 2024, cada compra de joyería nupcial Evangelion incluía un paño de joyería original no a la venta (excluidos artículos de plata, hasta agotar existencias).",
+   "Pendant la foire nuptiale U-TREASURE, du 1er décembre 2023 au 31 mai 2024, chaque achat de bijou nuptial Evangelion donnait un chiffon à bijoux original hors commerce (articles en argent exclus, jusqu'à épuisement)."
   ],
   "full": [
-   "<h4>概要</h4><p>U-TREASURE 婚嫁展銷期間，每訂購 1 件福音戰士婚嫁首飾，贈送非賣品原創首飾布 1 件。</p><h4>詳情</h4><p>適用於 U-TREASURE 池袋概念店及網店。</p>",
-   "<h4>概要</h4><p>U-TREASURE 婚嫁展銷期間，每訂購 1 件福音戰士婚嫁首飾，贈送非賣品原創首飾布 1 件。</p><h4>詳情</h4><p>適用於 U-TREASURE 池袋概念店同網店。</p>",
-   "<h4>概要</h4><p>U-TREASURE 婚嫁展销期间，每订购 1 件福音战士婚嫁首饰，赠送非卖品原创首饰布 1 件。</p><h4>详情</h4><p>适用于 U-TREASURE 池袋概念店及网店。</p>",
-   "<h4>Overview</h4><p>During the U-TREASURE bridal fair, each Evangelion bridal jewellery purchase came with one not-for-sale original jewellery cloth.</p><h4>Details</h4><p>Applies at the U-TREASURE Ikebukuro concept store and online shop.</p>",
-   "<h4>概要</h4><p>ユートレジャーのブライダルフェアでエヴァンゲリオンのブライダルジュエリーを1点成約ごとに、非売品のオリジナルジュエリークロスが1点プレゼントされた。</p><h4>詳細</h4><p>対象はユートレジャーコンセプトストア池袋とオンラインショップ。フェア期間や対象商品の価格は示されていない。</p>",
-   "<h4>개요</h4><p>U-TREASURE 브라이덜 페어에서 에반게리온 브라이덜 주얼리를 1점 계약할 때마다 비매품 오리지널 주얼리 클로스가 1점 증정됐다.</p><h4>상세</h4><p>대상은 U-TREASURE 콘셉트스토어 이케부쿠로와 온라인숍. 페어 기간이나 대상 상품 가격은 제시되지 않았다.</p>",
-   "<h4>Resumen</h4><p>Durante la feria nupcial de U-TREASURE, cada compra de joyería nupcial Evangelion incluía un paño de joyería original no a la venta.</p><h4>Detalles</h4><p>Aplicable en la tienda concepto U-TREASURE de Ikebukuro y la tienda en línea.</p>",
-   "<h4>Aperçu</h4><p>Pendant la foire nuptiale U-TREASURE, chaque achat de bijou nuptial Evangelion donnait un chiffon à bijoux original hors commerce.</p><h4>Détails</h4><p>Applicable au concept store U-TREASURE d'Ikebukuro et à la boutique en ligne.</p>"
+   "<h4>概要</h4><p>成人向角色首飾品牌 U-TREASURE（ユートレジャー）2023 年 12 月 1 日（星期五）至 2024 年 5 月 31 日（星期五）舉行「EVANGELION × U-TREASURE BRIDAL FAIR」婚嫁展銷；每訂購 1 件福音戰士婚嫁首飾，贈送非賣品「オリジナル ジュエリークロス」（原創首飾布）1 件。</p><h4>詳情</h4><p>對象店舖為 U-TREASURE 池袋概念店及 U-TREASURE 網店。主視覺顯示渚薰、訂婚戒指與一對結婚戒指，首飾布印有戒指圖案；圖片註明銀製品不屬特典對象，特典送完即止。</p><h4>相關資訊</h4><p>公布來源為 EVA INFO 2023 年 12 月 1 日公告，展銷期與銀製品除外條件來自公告主視覺。</p>",
+   "<h4>概要</h4><p>成人向角色首飾品牌 U-TREASURE（ユートレジャー）2023 年 12 月 1 日（星期五）至 2024 年 5 月 31 日（星期五）舉行「EVANGELION × U-TREASURE BRIDAL FAIR」婚嫁展銷；每訂購 1 件福音戰士婚嫁首飾，贈送非賣品「オリジナル ジュエリークロス」（原創首飾布）1 件。</p><h4>詳情</h4><p>對象店舖為 U-TREASURE 池袋概念店及 U-TREASURE 網店。主視覺顯示渚薰、訂婚戒指與一對結婚戒指，首飾布印有戒指圖案；圖片註明銀製品不屬特典對象，特典送完即止。</p><h4>相關資訊</h4><p>公布來源為 EVA INFO 2023 年 12 月 1 日公告，展銷期與銀製品除外條件來自公告主視覺。</p>",
+   "<h4>概要</h4><p>成人向角色首饰品牌 U-TREASURE（ユートレジャー）2023 年 12 月 1 日（星期五）至 2024 年 5 月 31 日（星期五）举行“EVANGELION × U-TREASURE BRIDAL FAIR”婚嫁展销；每订购 1 件福音战士婚嫁首饰，赠送非卖品“オリジナル ジュエリークロス”（原创首饰布）1 件。</p><h4>详情</h4><p>对象店舖为 U-TREASURE 池袋概念店及 U-TREASURE 网店。主视觉显示渚薰、订婚戒指与一对结婚戒指，首饰布印有戒指图案；图片注明银制品不属特典对象，特典送完即止。</p><h4>相关信息</h4><p>公布来源为 EVA INFO 2023 年 12 月 1 日公告，展销期与银制品除外条件来自公告主视觉。</p>",
+   "<h4>Overview</h4><p>Character jewellery brand U-TREASURE held the EVANGELION × U-TREASURE BRIDAL FAIR from Friday 1 December 2023 to Friday 31 May 2024; each Evangelion bridal jewellery purchase came with one not-for-sale original jewellery cloth.</p><h4>Details</h4><p>Participating stores were the U-TREASURE Ikebukuro concept store and the U-TREASURE online shop. The key visual shows Kaworu Nagisa, an engagement ring and a pair of wedding rings, with ring designs printed on the cloth; the image notes silver items were excluded and the bonus ended when stocks ran out.</p><h4>Related</h4><p>Source: EVA INFO announcement dated 1 December 2023; fair dates and the silver exclusion come from its key visual.</p>",
+   "<h4>概要</h4><p>大人のためのキャラクタージュエリーブランド「ユートレジャー」が2023年12月1日（金）～2024年5月31日（金）に「EVANGELION × U-TREASURE BRIDAL FAIR」を開催し、エヴァンゲリオンのブライダルジュエリー1点成約ごとに非売品「オリジナル ジュエリークロス」1点がプレゼントされた。</p><h4>詳細</h4><p>対象店舗はユートレジャーコンセプトストア池袋とユートレジャーオンラインショップ。キービジュアルには渚カヲル、婚約指輪と結婚指輪一組、指輪図柄入りのジュエリークロスが見え、シルバー製品は対象外で、なくなり次第終了と記されていた。</p><h4>関連情報</h4><p>出典はEVA INFOの2023年12月1日発表で、フェア期間とシルバー対象外はそのキービジュアルによる。</p>",
+   "<h4>개요</h4><p>캐릭터 주얼리 브랜드 U-TREASURE가 2023년 12월 1일(금)~2024년 5월 31일(금) EVANGELION × U-TREASURE BRIDAL FAIR를 개최해 에반게리온 브라이덜 주얼리 1점 계약마다 비매품 오리지널 주얼리 클로스 1점을 증정했다.</p><h4>상세</h4><p>대상 점포는 U-TREASURE 이케부쿠로 콘셉트 스토어와 온라인숍이었다. 키 비주얼에는 나기사 가오루, 약혼반지와 결혼반지 한 쌍, 반지 그림이 인쇄된 주얼리 클로스가 보이며 실버 제품은 제외되고 소진 시 종료라고 적혀 있었다.</p><h4>관련 정보</h4><p>출처는 EVA INFO의 2023년 12월 1일 발표이며 페어 기간과 실버 제외 조건은 그 키 비주얼에 따른다.</p>",
+   "<h4>Resumen</h4><p>La marca de joyería de personajes U-TREASURE celebró EVANGELION × U-TREASURE BRIDAL FAIR del viernes 1 de diciembre de 2023 al viernes 31 de mayo de 2024; cada compra de joyería nupcial Evangelion incluía un paño de joyería original no a la venta.</p><h4>Detalles</h4><p>Tiendas participantes: tienda concepto U-TREASURE Ikebukuro y tienda en línea U-TREASURE. La imagen principal muestra a Kaworu Nagisa, un anillo de compromiso y un par de alianzas, con diseños de anillos impresos en el paño; la imagen indica que los artículos de plata estaban excluidos y el regalo terminaba al agotarse.</p><h4>Relacionado</h4><p>Fuente: anuncio de EVA INFO del 1 de diciembre de 2023; fechas y exclusión de plata proceden de su imagen principal.</p>",
+   "<h4>Aperçu</h4><p>La marque de bijoux de personnages U-TREASURE a tenu l'EVANGELION × U-TREASURE BRIDAL FAIR du vendredi 1er décembre 2023 au vendredi 31 mai 2024 ; chaque achat de bijou nuptial Evangelion donnait un chiffon à bijoux original hors commerce.</p><h4>Détails</h4><p>Boutiques participantes : concept store U-TREASURE Ikebukuro et boutique en ligne U-TREASURE. Le visuel montre Kaworu Nagisa, une bague de fiançailles et une paire d'alliances, avec motifs de bagues imprimés sur le chiffon ; l'image indique que les articles en argent étaient exclus et le cadeau prenait fin à épuisement.</p><h4>Liens</h4><p>Source : annonce EVA INFO du 1er décembre 2023 ; dates et exclusion de l'argent viennent de son visuel.</p>"
   ],
   "d": [
-   "U-TREASURE 婚嫁展銷期間，每訂購 1 件福音戰士婚嫁首飾，贈送非賣品原創首飾布 1 件。",
-   "U-TREASURE 婚嫁展銷期間，每訂購 1 件福音戰士婚嫁首飾，贈送非賣品原創首飾布 1 件。",
-   "U-TREASURE 婚嫁展销期间，每订购 1 件福音战士婚嫁首饰，赠送非卖品原创首饰布 1 件。",
-   "During the U-TREASURE bridal fair, each Evangelion bridal jewellery purchase came with one not-for-sale original jewellery cloth.",
-   "ユートレジャーのブライダルフェアでエヴァンゲリオンのブライダルジュエリーを1点成約ごとに、非売品のオリジナルジュエリークロスが1点プレゼントされた。",
-   "U-TREASURE 브라이덜 페어에서 에반게리온 브라이덜 주얼리를 1점 계약할 때마다 비매품 오리지널 주얼리 클로스가 1점 증정됐다.",
-   "Durante la feria nupcial de U-TREASURE, cada compra de joyería nupcial Evangelion incluía un paño de joyería original no a la venta.",
-   "Pendant la foire nuptiale U-TREASURE, chaque achat de bijou nuptial Evangelion donnait un chiffon à bijoux original hors commerce."
+   "U-TREASURE 婚嫁展銷 2023 年 12 月 1 日至 2024 年 5 月 31 日期間，每訂購 1 件福音戰士婚嫁首飾，贈送非賣品原創首飾布 1 件（銀製品除外，送完即止）。",
+   "U-TREASURE 婚嫁展銷 2023 年 12 月 1 日至 2024 年 5 月 31 日期間，每訂購 1 件福音戰士婚嫁首飾，贈送非賣品原創首飾布 1 件（銀製品除外，送完即止）。",
+   "U-TREASURE 婚嫁展销 2023 年 12 月 1 日至 2024 年 5 月 31 日期间，每订购 1 件福音战士婚嫁首饰，赠送非卖品原创首饰布 1 件（银制品除外，送完即止）。",
+   "During the U-TREASURE bridal fair from 1 Dec 2023 to 31 May 2024, each Evangelion bridal jewellery purchase came with one not-for-sale original jewellery cloth (silver items excluded, while stocks lasted).",
+   "ユートレジャーのブライダルフェア（2023年12月1日～2024年5月31日）でエヴァンゲリオンのブライダルジュエリーを1点成約ごとに、非売品のオリジナルジュエリークロスが1点プレゼントされた（シルバー製品対象外、なくなり次第終了）。",
+   "U-TREASURE 브라이덜 페어(2023년 12월 1일~2024년 5월 31일)에서 에반게리온 브라이덜 주얼리를 1점 계약할 때마다 비매품 오리지널 주얼리 클로스가 1점 증정됐다(실버 제품 제외, 소진 시 종료).",
+   "Durante la feria nupcial de U-TREASURE, del 1 de diciembre de 2023 al 31 de mayo de 2024, cada compra de joyería nupcial Evangelion incluía un paño de joyería original no a la venta (excluidos artículos de plata, hasta agotar existencias).",
+   "Pendant la foire nuptiale U-TREASURE, du 1er décembre 2023 au 31 mai 2024, chaque achat de bijou nuptial Evangelion donnait un chiffon à bijoux original hors commerce (articles en argent exclus, jusqu'à épuisement)."
   ],
   "p1": [
-   "日期／期間：2023-12-01",
-   "日期／期間：2023-12-01",
-   "日期／期间：2023-12-01",
-   "Date / Period: 2023-12-01",
-   "日付・期間：2023-12-01",
-   "날짜·기간：2023-12-01",
-   "Fecha / periodo: 2023-12-01",
-   "Date / période: 2023-12-01"
+   "展銷期：2023-12-01（星期五）至 2024-05-31（星期五）",
+   "展銷期：2023-12-01（星期五）至 2024-05-31（星期五）",
+   "展销期：2023-12-01（星期五）至 2024-05-31（星期五）",
+   "Fair: Fri 1 Dec 2023–Fri 31 May 2024",
+   "フェア期間：2023年12月1日（金）～2024年5月31日（金）",
+   "페어 기간: 2023년 12월 1일(금)~2024년 5월 31일(금)",
+   "Feria: vie. 1 dic. 2023–vie. 31 may. 2024",
+   "Foire : ven. 1er déc. 2023-ven. 31 mai 2024"
+  ],
+  "p2": [
+   "對象店舖：U-TREASURE 池袋概念店及網店",
+   "對象店舖：U-TREASURE 池袋概念店及網店",
+   "对象店舖：U-TREASURE 池袋概念店及网店",
+   "Stores: U-TREASURE Ikebukuro concept store and online shop",
+   "対象店舗：ユートレジャーコンセプトストア池袋、オンラインショップ",
+   "대상 점포: U-TREASURE 이케부쿠로 콘셉트 스토어와 온라인숍",
+   "Tiendas: tienda concepto U-TREASURE Ikebukuro y tienda en línea",
+   "Boutiques : concept store U-TREASURE Ikebukuro et boutique en ligne"
   ]
- }
+ },
+ "related": [
+  "collab:b388"
+ ],
+ "images": [],
+ "coverage": {
+  "sourceImages": 1,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-20"
 }
