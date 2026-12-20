@@ -1,21 +1,12 @@
 #!/usr/bin/env node
 /**
- * Generate public/data/bookmarks/<lang>.json plus shared.json,
- * the lazy-loaded metadata behind “My Bookmarks” — one language
- * per file, so the bookmarks page downloads ~1MB instead of an
- * 8.3MB all-language JS chunk. Language-independent fields
- * (kind, panelId, href, img) live once in shared.json instead of
- * repeating in all eight language files.
+ * Build the public bookmark catalog from data/bookmarks-curated.json
+ * and the individual news and collaboration records. Readers store
+ * their own selection of bookmark IDs in the browser.
  *
- * Characters, iconic scenes and episodes are curated entries already
- * present in data/bookmarks-curated.json and are preserved as-is. Latest-news
- * and collaboration entries are derived from their one-record-per-file
- * data sources, so adding data/news/<id>.json or data/collab/<id>.json
- * is enough to make the new item bookmarkable after the next build.
- *
- * Only bookmark IDs are stored in the reader's browser. This file is
- * public site metadata (title, short introduction, image and detail
- * URL in eight languages), loaded only on the bookmarks page.
+ * Under public/data/bookmarks/, shared.json holds the item type,
+ * panel ID, URL and image. Each published locale gets a separate
+ * file with alternative text, titles and summaries in that language.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -56,7 +47,7 @@ function truncate(value, max = 130) {
 function localized(record, field, file) {
   const values = record.i18n?.[field];
   if (!Array.isArray(values) || values.length !== 8) {
-    throw new Error(`${file}: i18n.${field} must contain eight languages`);
+    throw new Error(`${file}: i18n.${field} must contain eight translation slots`);
   }
   return values.map(cleanText);
 }

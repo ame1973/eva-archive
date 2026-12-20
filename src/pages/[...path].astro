@@ -1,15 +1,11 @@
 ---
 /**
- * Every HTML route, statically generated:
- *   - all views x 8 locales (English unprefixed, the rest prefixed)
- *   - all detail pages x 8 (news/codex/impact/collab/scenes/people,
- *     slug URLs from lib/details.ts + data/slugs.json)
- *   - news pagination x 8 (30 per page, /news/1/ ... /news/N/)
- * A single catch-all keeps the English view routes, locale routes
- * and detail routes from colliding as rival dynamic patterns; the
- * path list is enumerated explicitly here. Old code-id URLs and
- * moved-collab impact URLs are tiny post-build redirect stubs
- * (scripts/generate-redirects.mjs), not routes.
+ * Generate views, detail pages and paginated news and collaboration
+ * lists for each published locale. One route enumerates all paths to
+ * avoid collisions between English and locale-prefixed URLs.
+ *
+ * Detail paths use public slugs from lib/details.ts. After the build,
+ * scripts/generate-redirects.mjs writes the short links used by QR codes.
  */
 import { getCollection } from 'astro:content';
 import EvaPage from '../components/EvaPage.astro';

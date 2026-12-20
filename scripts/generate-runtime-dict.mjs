@@ -53,9 +53,8 @@ for (const [key, value] of Object.entries(all)) {
   }
 }
 
-/* Bookmark ids only, for the shell badge count without the full
-   8-language bookmark data. Served from the data CDN and fetched
-   lazily; bundling the id list shipped ~105 KB to every page. */
+/* The shell fetches the list of valid IDs on demand to calculate
+   the badge count independently of the localized bookmark catalog. */
 const bookmarkIds = Object.keys(
   JSON.parse(fs.readFileSync(path.join(root, 'public', 'data', 'bookmarks', 'en.json'), 'utf8')),
 ).sort();

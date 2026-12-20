@@ -1,67 +1,156 @@
-# Contributing
+# Contributing to EVA Archive
 
-Thanks for helping improve EVA Archive. This is an unofficial,
-non-commercial archive; please keep contributions in that spirit.
+You can help by reporting a broken link, correcting an episode reference,
+improving a translation or submitting a patch. Use English for code,
+comments and repository documentation. The published site has seven
+languages.
 
-## Ground rules
+## Report a problem
 
-- **Code, comments and documentation are written in English.**
-  Site content is multilingual (seven languages); content changes
-  must keep all seven languages in step.
-- **First-party sources first.** Official announcements and primary
-  documents take priority. Second-hand reporting is a lead only: trace
-  it to a first-party source before using it, and label anything that
-  cannot be confirmed as unconfirmed. Never invent dates or details.
-- **No verbatim reposting.** News items are original summaries that
-  link back to the original source.
-- **Images must match their subject** and come from the related
-  first-party source where possible; do not reuse the same image for
-  different items, and do not add material you have no right to share.
-- **No secrets or personal data** in commits (tokens, cookies,
-  private addresses or contact details).
+Search [existing issues](https://github.com/ame1973/eva-archive/issues) for
+the affected page or record. If you open an issue, include the page URL and
+language so a maintainer can find the exact version you saw.
 
-## Data changes
+| Report | Details to include |
+| --- | --- |
+| Bug | Steps to reproduce, expected and actual results, browser and device |
+| Translation | Current text, proposed wording and the context in which it appears |
+| Factual correction | The disputed claim, a primary source and the relevant passage or timestamp |
+| Incorrect image | Page section, current subject, intended subject and episode or film edition |
 
-- News and collaboration records are one JSON file per item in
-  `data/news/` and `data/collab/`; adding an item means adding one
-  file, no code changes. Dates use three distinct fields:
-  `publishedAt` (earliest source publication date, shown on
-  cards), `releaseAt` (single-day product release) and
-  `eventPeriod` (the event/sale run, shown separately); never
-  conflate them, and never invent an unconfirmed date. Every
-  source is listed in `sources[]` with its own publication
-  date, the full text covers every actionable detail in the
-  source, and every distinct source image is included (main
-  image plus gallery), with any omission explained in
-  `coverage.imagesOmitted`.
-- Different sessions, regions or phases are separate records,
-  cross-linked; merge records only when they describe the same event,
-  and then the title and body must cover every source in full.
-- List cards never show sources; detail pages list every source with
-  its own publication date.
+Remove personal details, cookies and credentials from screenshots, logs and
+patches.
 
-## Development
+## Prepare a change
 
-```sh
-npm ci
-npm run dev      # local Astro dev server
-npm run validate       # data schema validation
-npm run typecheck
-npm run build    # production build into dist/
-npm test               # static-output tests (needs a build first)
-npm run test:interactive  # headless-browser tests against dist/
+1. Fork the repository and create a branch from the latest `main`.
+2. Follow the [quick start](README.md#quick-start) with your fork's clone URL.
+3. Make one focused change. Use the [directory guide](docs/development.md#where-to-make-changes)
+   to find the source files.
+4. Check the affected pages locally and run the relevant [checks](#verify-your-change).
+
+### Translations
+
+Keep the seven published languages in sync when the meaning changes. A
+spelling or grammar correction can be limited to the affected language.
+Use the terminology of the relevant regional release. The archive uses
+AI-assisted proofreading, so check names, quoted dialogue and factual
+claims against the source before submitting.
+
+Translation arrays have **eight positions**. Keep this order, including
+the reserved second position, so every language reads the correct string.
+
+```text
+zh-Hant | yue | zh-Hans | en | ja | ko | es | fr
 ```
 
-## Commits and pull requests
+For a new string, copy the Traditional Chinese value into the legacy
+`yue` position. In TypeScript, use `pickLang()` or `langIndex()` from
+[`lib/locale.ts`](lib/locale.ts). Check any related titles, search entries,
+bookmarks, captions and alternative text.
 
-- Use [Conventional Commits](https://www.conventionalcommits.org/)
-  with a clear description, one logical change per commit, e.g.
-  `fix(collab): combine category and region filters`.
-- Keep generated files out of commits (`dist/`, `.generated/`,
-  search/list shards and dictionaries are regenerated at build time).
-- Describe what changed and how you verified it in the pull request.
-  Corrections to facts or translations are welcome via issues too.
+### Editorial sources
 
-By contributing, you agree that your code contributions are licensed
-under the MIT License (see `LICENSE`); third-party material remains
-the property of its rights holders.
+- Cite the relevant episode, film cut or official release for a story detail.
+  Label interpretations and identify details that remain unconfirmed.
+- Trace reports to the publisher, organiser or brand. Write an original
+  summary and link to each primary source. Include practical details such as
+  dates, prices, venues, eligibility and registration links when available.
+- Keep introductions concise. Put the full account and dated source links
+  on the detail page. Cross-link distinct sessions, regions or phases.
+  When combining reports about the same event, retain each source.
+
+### News and collaboration records
+
+Use one JSON file per item in [`data/news/`](data/news/) or
+[`data/collab/`](data/collab/). Match the file name to the record ID.
+Check the [collection schemas](src/content.config.ts) for required fields
+and the [validator](scripts/validate-data.mjs) for cross-record checks.
+
+| Field | Meaning |
+| --- | --- |
+| `sources[].publishedAt` | Publication date of each source. Use `null` for an unknown date. |
+| `publishedAt` | Earliest known source date, used for display and sorting. News requires a full date. |
+| `releaseAt` | A single product release date |
+| `eventPeriod` | Start and end of an event or sales period |
+| `addedAt` | Date the archive first published the record |
+| `updatedAt` | Date of the last substantive edit |
+
+Use `YYYY-MM-DD` for full dates. Keep partial dates only where the schema
+allows them. If a required date is unknown, leave the record pending.
+Use `i18n.short` and `i18n.full` for news summaries and articles, or
+`i18n.s` and `i18n.p` for collaborations.
+
+For new detail pages, generate the slug on a POSIX system with Python 3,
+then refresh the tracked registries before validation.
+
+```sh
+python3 scripts/generate-slugs.py
+npm run generate
+npm run validate
+```
+
+Review changes to [slugs](data/slugs.json), [short links](data/shortlinks.json),
+[short-link exceptions](lib/shortlink-exceptions.json) and
+[news search positions](data/news-search-idx.json). Include relevant
+registry updates in your patch. Preserve existing public URLs and issued
+short codes.
+
+### Images
+
+Use material you have permission to share. Prefer first-party sources,
+identify the subject and edition, and check the full frame at narrow and
+wide screen sizes. Describe what is visible in each language.
+
+For news, put the lead image in `image` and the remaining distinct images
+in `images[]` in source order. Check the lead visual, social preview, body
+and any linked original post. Record the count in `coverage.sourceImages`,
+verify details shown in images and set `coverage.detailsChecked`. Explain
+omissions in `coverage.imagesOmitted`. When removing an image, follow the
+[evidence format](scripts/check-image-drops.mjs) and check for shared uses
+before deleting the file.
+
+For a new CDN reference, use a published 1600-pixel variant and record its
+actual dimensions in [`data/cdn-image-sizes.json`](data/cdn-image-sizes.json).
+Check both size variants before committing. The commands below compare
+uncommitted record changes with `HEAD`. For committed changes, substitute
+the base branch for `HEAD` in both commands.
+
+```sh
+npm run check:images -- HEAD
+npm run check:cdn-images -- --changed HEAD
+```
+
+The CDN comparison reads `data/`. For a URL added directly to a page
+template, pass the image ID to `npm run check:cdn-images --` as an argument.
+
+## Verify your change
+
+For content or code changes, run these commands from the repository root.
+
+```sh
+npm run generate
+npm run validate
+npm run check:language
+npm run check:encoding
+npm run typecheck
+npm run build
+npm test
+npm run check:links
+```
+
+For user interface changes, also run the [browser tests](docs/development.md#browser-tests)
+and check both mobile and desktop layouts. For documentation changes,
+preview the Markdown and check links and command examples.
+
+## Submit a pull request
+
+- Use [Conventional Commits](https://www.conventionalcommits.org/) with a
+  descriptive subject, such as `fix(collab): combine category and region filters`.
+- Review the diff for unrelated files. Keep build output, caches and local
+  configuration out of the patch.
+- Explain the problem, the change and how you verified it. Link related
+  issues and sources. Include screenshots for visible layout changes.
+
+The [project license](LICENSE) covers contributions to the code and
+original editorial text. Third-party material retains its own terms.

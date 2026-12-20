@@ -1,9 +1,7 @@
 // Astro build for EVA Archive.
 //
-// English is the
-// default locale and keeps the original unprefixed URLs, the other
-// seven languages are locale-prefixed, and every page is a
-// directory with an index.html (trailing-slash URLs).
+// English uses the site root. Other published locales use a URL prefix.
+// lib/locale.ts defines the locales emitted by the static route generator.
 import { defineConfig } from 'astro/config';
 import { createHash } from 'node:crypto';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
