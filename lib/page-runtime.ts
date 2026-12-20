@@ -3129,6 +3129,14 @@ export function initPageRuntime(
       scope.querySelectorAll('details').forEach((o) => {
         if (o !== det) o.open = false;
       });
+      /* Closing the previously open chapter above shifts the
+         page, making the new chapter look like it expands
+         upward. Anchor reading at the clicked title so the
+         content opens downward from it. */
+      requestAnimationFrame(() => {
+        const y = det.getBoundingClientRect().top + window.scrollY - 84;
+        if (Math.abs(window.scrollY - y) > 4) window.scrollTo({ top: y, behavior: 'auto' });
+      });
     });
   });
 
