@@ -1119,9 +1119,21 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 .footnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .collabcatnav{margin:4px 0 12px}
 .collabcatnav a[aria-current="page"]{background:var(--acc);border-color:var(--acc);color:#000}
-.newsyearnav{margin:4px 0 8px;gap:6px}
-.newsyearnav a{padding:8px 11px;font-family:var(--mono);text-decoration:none}
-.newsyearnav a[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:#000}
+.newsyearnav{margin:4px 0 8px}
+.newsyearnav summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;
+  background:var(--chip);border:1px solid var(--line);color:var(--ink);clip-path:var(--cut-sm);
+  min-height:40px;padding:8px 14px;font-size:14px;font-weight:700;box-sizing:border-box}
+.newsyearnav summary::-webkit-details-marker{display:none}
+.newsyearnav summary::after{content:"▸";color:var(--acc);font-family:var(--mono)}
+.newsyearnav[open] summary::after{content:"▾"}
+.newsyearnav summary:hover{border-color:var(--acc);color:var(--acc)}
+.newsyearnav [data-yearcurrent]{font-family:var(--mono);color:var(--acc)}
+.newsyearlinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.newsyearlinks a{display:inline-flex;align-items:center;justify-content:center;background:var(--chip);
+  border:1px solid var(--line);color:var(--ink);clip-path:var(--cut-sm);min-height:36px;
+  padding:6px 10px;font-family:var(--mono);font-size:13.5px;font-weight:700;text-decoration:none;box-sizing:border-box}
+.newsyearlinks a:hover{border-color:var(--acc);color:var(--acc)}
+.newsyearlinks a[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:#000}
 .footnav :is(button,a){background:var(--chip);border:1px solid var(--line);color:var(--ink);
   clip-path:var(--cut-sm);min-height:40px;padding:8px 15px;font-size:14px;font-weight:700}
 .footnav :is(button,a):hover{border-color:var(--acc);color:var(--acc)}
@@ -1199,7 +1211,7 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 .newspager .pgnav{font-family:inherit;letter-spacing:.04em}
 .newspager .pgellipsis{color:var(--mut);font-family:var(--mono);padding:0 2px}
 .newspageinfo{text-align:center;color:var(--mut);font-family:var(--mono);font-size:13.5px;letter-spacing:.06em;margin:8px 0 0}
-@media(max-width:560px){.newspager{gap:5px}.newspager button,.newspager a,.newspager .pgdisabled{min-width:42px;padding:8px 9px;font-size:14px}}
+@media(max-width:560px){.newspager{gap:4px}.newspager button,.newspager a,.newspager .pgdisabled{min-width:34px;min-height:38px;padding:6px 7px;font-size:13px}}
 /* Paginated lists: shard loading state + collab load-more bar */
 .newsgrid[aria-busy="true"]{opacity:.55;transition:opacity .15s}
 .listloadmore{display:flex;flex-direction:column;align-items:center;gap:8px;margin:22px 0 6px}

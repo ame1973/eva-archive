@@ -1085,6 +1085,13 @@ function renderPager(): void {
         a.removeAttribute('aria-current');
       }
     });
+    const currentEl = nav.querySelector('[data-yearcurrent]');
+    if (currentEl) {
+      currentEl.textContent = links
+        .filter((a) => Number(a.dataset.yearPage) === sectionPage)
+        .map((a) => a.dataset.year)
+        .join(' / ');
+    }
   });
   document.querySelectorAll('[data-newspageinfo]').forEach((el) => {
     el.textContent = newsTotal
