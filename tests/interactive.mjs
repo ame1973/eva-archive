@@ -178,6 +178,59 @@ ok(
   'solid goto link pressed is black text on darker orange',
 );
 
+/* Ghost goto buttons are ghost everywhere, not only inside
+   .sitebtns: the homenews-head button previously rendered solid
+   amber with global a:hover green text on tap. */
+const ghostBtn = page.locator('.homenews-head a.gotobtn.ghost').first();
+await ghostBtn.scrollIntoViewIfNeeded();
+const ghostColours = () =>
+  ghostBtn.evaluate((el) => {
+    const cs = getComputedStyle(el);
+    return { color: cs.color, bg: cs.backgroundColor };
+  });
+const ghostRest = await ghostColours();
+ok(
+  ghostRest.bg === 'rgba(0, 0, 0, 0)' &&
+    ghostRest.color === 'rgb(255, 123, 0)',
+  'homenews ghost goto link rest is transparent with orange text',
+);
+await ghostBtn.hover();
+const ghostHover = await ghostColours();
+ok(
+  ghostHover.bg === 'rgba(0, 0, 0, 0)' &&
+    ghostHover.color === 'rgb(255, 176, 0)',
+  'homenews ghost goto link hover is transparent with amber text',
+);
+await page.mouse.down();
+const ghostActive = await ghostColours();
+await page.mouse.move(5, 5);
+await page.mouse.up();
+ok(
+  ghostActive.bg === 'rgba(255, 123, 0, 0.18)' &&
+    ghostActive.color === 'rgb(255, 176, 0)',
+  'homenews ghost goto link pressed is orange tint with amber text',
+);
+/* Every ghost goto link on home/about/sources rests transparent
+   with orange text (about and sources sit outside .sitebtns). */
+for (const p of ['/', '/zh-Hant/about/', '/zh-Hant/sources/']) {
+  await goto(p);
+  const ghosts = await page.evaluate(() =>
+    [...document.querySelectorAll('a.gotobtn.ghost')].map((el) => {
+      const cs = getComputedStyle(el);
+      return { color: cs.color, bg: cs.backgroundColor };
+    }),
+  );
+  ok(
+    ghosts.length > 0 &&
+      ghosts.every(
+        ({ color, bg }) =>
+          bg === 'rgba(0, 0, 0, 0)' && color === 'rgb(255, 123, 0)',
+      ),
+    `ghost goto links rest transparent/orange (${p}, ${ghosts.length})`,
+  );
+}
+await goto('/');
+
 /* External-link buttons carry the SVG arrow, never the ↗ glyph
    (iOS renders the glyph as a colour emoji). */
 ok(
@@ -514,7 +567,27 @@ const savedIds = await page.evaluate(() =>
   JSON.parse(localStorage.getItem('eva-bookmarks-v1') ?? '[]'),
 );
 ok(savedIds.length === 1, 'bookmark saved to localStorage');
-await goto('/bookmarks/');
+/* Successful add shows a saved toast linking to the bookmarks
+   list; tapping it navigates there. */
+const toast = page.locator('.bmtoast');
+ok(
+  (await toast.count()) === 1 &&
+    (await toast.getAttribute('role')) === 'status' &&
+    /Bookmarked/.test((await toast.textContent()) ?? '') &&
+    /View bookmarks/.test((await toast.textContent()) ?? ''),
+  'bookmark add shows saved toast with view-list action',
+);
+ok(
+  ((await page.locator('.bmtoast-link').getAttribute('href')) ?? '').endsWith(
+    '/bookmarks/',
+  ),
+  'bookmark toast links to bookmarks page',
+);
+await page.locator('.bmtoast-link').click();
+await page.waitForFunction(() => location.pathname.endsWith('/bookmarks/'), null, {
+  timeout: 15000,
+});
+ok(true, 'bookmark toast tap opens bookmarks list');
 await page.waitForSelector('#bmList .bmitem, #bmList [class*="bm"]', {
   timeout: 15000,
 });
@@ -524,6 +597,34 @@ await page.waitForFunction(
   { timeout: 15000 },
 );
 ok(true, 'bookmarks list renders saved item');
+/* Remove shows no toast; re-add shows it again; close dismisses
+   without navigating. Ends with the item saved for export below. */
+await goto('/news/');
+await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+await page.locator('.newscard .bmbtn').first().click();
+await page.waitForTimeout(300);
+ok(
+  (await page.locator('.bmtoast').count()) === 0,
+  'bookmark remove shows no toast',
+);
+await page.locator('.newscard .bmbtn').first().click();
+await page.waitForTimeout(300);
+ok(
+  (await page.locator('.bmtoast').count()) === 1,
+  'bookmark re-add shows toast again',
+);
+await page.locator('.bmtoast-close').click();
+ok(
+  (await page.locator('.bmtoast').count()) === 0 &&
+    page.url().includes('/news/'),
+  'bookmark toast close dismisses without navigating',
+);
+await goto('/bookmarks/');
+await page.waitForFunction(
+  () => document.querySelectorAll('#bmList a').length > 0,
+  null,
+  { timeout: 15000 },
+);
 const downloadPromise = page.waitForEvent('download', { timeout: 10000 });
 await page.evaluate(() => {
   const btn = [...document.querySelectorAll('button')].find((b) =>

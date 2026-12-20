@@ -2041,6 +2041,48 @@ function initBookmarks(disposers: (() => void)[]): void {
     return (clone.textContent || '').replace(/\s+/g, ' ').trim() || id;
   }
 
+  /* Saved toast: shown only after a successful bookmark ADD via a
+     .bmbtn. The whole label is a link to the bookmarks list in the
+     current language; a small close button dismisses without
+     navigating. Never steals focus, auto-dismisses, and a new add
+     replaces the existing toast instead of stacking. */
+  let bmToast: HTMLElement | null = null;
+  let bmToastTimer: ReturnType<typeof setTimeout> | null = null;
+  const dismissBmToast = (): void => {
+    if (bmToastTimer) clearTimeout(bmToastTimer);
+    bmToastTimer = null;
+    bmToast?.remove();
+    bmToast = null;
+  };
+  const showBmToast = (): void => {
+    dismissBmToast();
+    const toast = document.createElement('div');
+    toast.className = 'bmtoast';
+    toast.setAttribute('role', 'status');
+    toast.setAttribute('aria-live', 'polite');
+    const link = document.createElement('a');
+    link.className = 'bmtoast-link';
+    link.href = localizedPath('/bookmarks/', eva.lang);
+    const savedLabel = document.createElement('span');
+    savedLabel.className = 'bmtoast-saved';
+    savedLabel.textContent = '★ ' + t('bm.saved');
+    const action = document.createElement('span');
+    action.className = 'bmtoast-action';
+    action.textContent = t('bm.viewList');
+    link.append(savedLabel, action);
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'bmtoast-close';
+    close.setAttribute('aria-label', t('bm.toastClose'));
+    close.innerHTML =
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
+    close.addEventListener('click', dismissBmToast);
+    toast.append(link, close);
+    document.body.appendChild(toast);
+    bmToast = toast;
+    bmToastTimer = setTimeout(dismissBmToast, 3500);
+  };
+
   const bmBtns: HTMLButtonElement[] = [];
   function addButtons(entries: [string, BookmarkItem][]): void {
     entries.forEach(([id, item]) => {
@@ -2054,9 +2096,12 @@ function initBookmarks(disposers: (() => void)[]): void {
       b.addEventListener('click', (e) => {
         e.preventDefault();
         e.stopPropagation();
-        updateSaved(
-          isSaved(id) ? saved.filter((x) => x !== id) : [...saved, id],
+        const wasSaved = isSaved(id);
+        const ok = updateSaved(
+          wasSaved ? saved.filter((x) => x !== id) : [...saved, id],
         );
+        if (ok && !wasSaved) showBmToast();
+        else if (ok && wasSaved) dismissBmToast();
         refresh();
       });
 
@@ -2390,7 +2435,8 @@ function initBookmarks(disposers: (() => void)[]): void {
             t('bm.removeLabel', { title }),
           );
           rm.addEventListener('click', () => {
-            updateSaved(saved.filter((x) => x !== id));
+            if (updateSaved(saved.filter((x) => x !== id)))
+              dismissBmToast();
             refresh();
           });
           acts.appendChild(rm);
@@ -2466,7 +2512,7 @@ function initBookmarks(disposers: (() => void)[]): void {
     }
     if (clearTimer) clearTimeout(clearTimer);
     clearArmed = false;
-    if (updateSaved([])) status = null;
+    if (updateSaved([])) { status = null; dismissBmToast(); }
     refresh();
   });
 
@@ -2484,6 +2530,7 @@ function initBookmarks(disposers: (() => void)[]): void {
     eva.onLangCallbacks.delete(onLang);
     window.removeEventListener('storage', onStorage);
     if (clearTimer) clearTimeout(clearTimer);
+    dismissBmToast();
   });
 
   refresh();
