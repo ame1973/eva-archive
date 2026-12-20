@@ -1,21 +1,31 @@
 {
  "id": "eva-22219",
  "publishedAt": "2024-08-01",
- "publishedStatus": "confirmed",
+ "publishedStatus": "provisional",
  "eventPeriod": null,
  "sources": [
   {
    "href": "https://www.eva-info.jp/22219",
    "label": "EVA INFO JP",
    "publishedAt": "2024-08-01"
+  },
+  {
+   "href": "https://www.evastore.jp/shop/e/esummerfes2024/",
+   "label": "EVANGELION STORE オンライン",
+   "publishedAt": null
+  },
+  {
+   "href": "https://www.evastore.jp/shop/e/esummerfes2024/",
+   "label": "EVANGELION STORE オンライン",
+   "publishedAt": null
   }
  ],
  "category": "goods",
  "regions": [
   "jp"
  ],
- "search": "SUMMER FES 2024 閃粉杯墊與玻璃杯登場，特典進入第 2 彈 Glitter Coasters and Glass Join SUMMER FES 2024 as Bonuses Enter Round Two EVANGELION STORE SUMMER FES 2024に「グリッターコースター」と「グラス」が登場！フェア特典も第2弾に！|cat.news",
- "image": null,
+ "search": "EVANGELION STORE SUMMER FES 2024 グリッターコースター グラス 閃粉杯墊 玻璃杯 オリジナルポストカード TOKYO-01 箱根湯本えゔぁ屋|cat.news",
+ "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4ec240d1bccd74899edebb9bec53a376.webp",
  "link": "https://www.eva-info.jp/22219",
  "source": "EVA INFO JP",
  "i18n": {
@@ -31,7 +41,7 @@
   ],
   "t": [
    "SUMMER FES 2024 閃粉杯墊與玻璃杯登場，特典進入第 2 彈",
-   "SUMMER FES 2024 閃粉杯墊同玻璃杯登場，特典進入第 2 彈",
+   "SUMMER FES 2024 閃粉杯墊與玻璃杯登場，特典進入第 2 彈",
    "SUMMER FES 2024 闪粉杯垫与玻璃杯登场，特典进入第 2 弹",
    "Glitter Coasters and Glass Join SUMMER FES 2024 as Bonuses Enter Round Two",
    "EVANGELION STORE SUMMER FES 2024に「グリッターコースター」と「グラス」が登場！フェア特典も第2弾に！",
@@ -40,47 +50,106 @@
    "Dessous de verre à paillettes et verre au SUMMER FES 2024, bonus en deuxième vague"
   ],
   "short": [
-   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日起推出閃粉杯墊（全 5 種）與玻璃杯，贈品亦換為原創明信片。",
-   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日起推出閃粉杯墊（全 5 種）同玻璃杯，贈品亦換為原創明信片。",
-   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日起推出闪粉杯垫（全 5 种）与玻璃杯，赠品亦换为原创明信片。",
-   "EVANGELION STORE SUMMER FES 2024 added glitter coasters (5 types) and a glass from 1 August 2024, with original postcards as the new bonus.",
-   "「EVANGELION STORE SUMMER FES 2024」に2024年8月1日からグリッターコースター（全5種）とグラスが登場し、フェア特典もオリジナルポストカードに切り替わった。",
-   "'EVANGELION STORE SUMMER FES 2024'에 2024년 8월 1일부터 글리터 코스터(전 5종)와 글라스가 등장했고 페어 특전도 오리지널 엽서로 바뀌었다.",
-   "EVANGELION STORE SUMMER FES 2024 añadió posavasos con purpurina (5 tipos) y un vaso desde el 1 de agosto de 2024, con postales originales como nuevo regalo.",
-   "EVANGELION STORE SUMMER FES 2024 a ajouté des dessous de verre à paillettes (5 types) et un verre dès le 1er août 2024, avec des cartes postales originales en nouveau bonus."
+   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日（星期四）11:00 起推出閃粉杯墊（全 5 種）與玻璃杯（全 1 種），特典第 2 彈原創明信片（全 5 種）同日開始派發。",
+   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日（星期四）11:00 起推出閃粉杯墊（全 5 種）與玻璃杯（全 1 種），特典第 2 彈原創明信片（全 5 種）同日開始派發。",
+   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日（星期四）11:00 起推出闪粉杯垫（全 5 种）与玻璃杯（全 1 种），特典第 2 弹原创明信片（全 5 种）同日开始派发。",
+   "EVANGELION STORE SUMMER FES 2024 added glitter coasters (5 types) and a glass (1 type) from 11:00 on Thursday 1 August 2024, with round-two original postcards (5 types) distributed from the same day.",
+   "「EVANGELION STORE SUMMER FES 2024」に2024年8月1日（木）11:00からグリッターコースター（全5種）とグラス（全1種）が登場し、フェア特典第2弾オリジナルポストカード（全5種）も同日から配布された。",
+   "'EVANGELION STORE SUMMER FES 2024'에 2024년 8월 1일(목) 11:00부터 글리터 코스터(전 5종)와 글라스(전 1종)가 등장했고 페어 특전 제2탄 오리지널 엽서(전 5종)도 같은 날부터 배포됐다.",
+   "EVANGELION STORE SUMMER FES 2024 añadió posavasos con purpurina (5 tipos) y un vaso (1 tipo) desde las 11:00 del jueves 1 de agosto de 2024, con postales originales de la segunda ronda (5 tipos) distribuidas desde el mismo día.",
+   "EVANGELION STORE SUMMER FES 2024 a ajouté des dessous de verre à paillettes (5 types) et un verre (1 type) dès 11h00 le jeudi 1er août 2024, avec les cartes postales originales de deuxième vague (5 types) distribuées dès le même jour."
   ],
   "full": [
-   "<h4>概要</h4><p>EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日起推出閃粉杯墊（全 5 種）與玻璃杯，贈品亦換為原創明信片。</p><h4>詳情</h4><p>商品使用為活動新繪的泳裝駕駛員插畫及海邊設計；杯墊各 1,980 日圓，玻璃杯 1,540 日圓，於網店、TOKYO-01 及箱根湯本 Eva 屋發售。TOKYO-01 每滿 3,000 日圓隨機贈明信片一張（全 5 種）；網店訂單滿 7,000 日圓可抽選全套明信片（10 名），活動至 9 月 30 日。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日起推出閃粉杯墊（全 5 種）同玻璃杯，贈品亦換為原創明信片。</p><h4>詳情</h4><p>商品使用為活動新繪嘅泳裝駕駛員插畫同海邊設計；杯墊各 1,980 日圓，玻璃杯 1,540 日圓，喺網店、TOKYO-01 同箱根湯本 Eva 屋發售。TOKYO-01 每滿 3,000 日圓隨機送明信片一張（全 5 種）；網店訂單滿 7,000 日圓可抽選全套明信片（10 名），活動至 9 月 30 日。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日起推出闪粉杯垫（全 5 种）与玻璃杯，赠品亦换为原创明信片。</p><h4>详情</h4><p>商品使用为活动新绘的泳装驾驶员插画及海边设计；杯垫各 1,980 日元，玻璃杯 1,540 日元，于网店、TOKYO-01 及箱根汤本 Eva 屋发售。TOKYO-01 每满 3,000 日元随机赠明信片一张（全 5 种）；网店订单满 7,000 日元可抽选全套明信片（10 名），活动至 9 月 30 日。</p>",
-   "<h4>Overview</h4><p>EVANGELION STORE SUMMER FES 2024 added glitter coasters (5 types) and a glass from 1 August 2024, with original postcards as the new bonus.</p><h4>Details</h4><p>The items use newly drawn swimsuit pilot art and seaside designs; coasters cost ¥1,980 each and the glass ¥1,540, sold online, at TOKYO-01 and Hakone Yumoto Eva-ya. TOKYO-01 gave a random postcard (5 types) per ¥3,000; online orders of ¥7,000 entered a draw for a full postcard set (10 winners) until 30 September.</p>",
-   "<h4>概要</h4><p>「EVANGELION STORE SUMMER FES 2024」に2024年8月1日からグリッターコースター（全5種）とグラスが登場し、フェア特典もオリジナルポストカードに切り替わった。</p><h4>詳細</h4><p>フェスのために描き下ろされた水着姿のパイロットイラストと海辺デザインが使われ、コースターは各1,980円、グラスは1,540円で、オンライン、TOKYO-01、箱根湯本えゔぁ屋で販売された。TOKYO-01では3,000円ごとにポストカード（全5種）がランダム1枚、オンラインでは7,000円以上の注文で全種セットが10名に当たる抽選が9月30日まで実施された。</p>",
-   "<h4>개요</h4><p>'EVANGELION STORE SUMMER FES 2024'에 2024년 8월 1일부터 글리터 코스터(전 5종)와 글라스가 등장했고 페어 특전도 오리지널 엽서로 바뀌었다.</p><h4>상세</h4><p>페스를 위해 새로 그린 수영복 파일럿 일러스트와 해변 디자인이 사용됐으며 코스터는 각 1,980엔, 글라스는 1,540엔으로 온라인, TOKYO-01, 하코네 유모토 에바야에서 판매됐다. TOKYO-01에서는 3,000엔마다 엽서(전 5종) 무작위 1장, 온라인에서는 7,000엔 이상 주문 시 전종 세트가 10명에게 당첨되는 추첨이 9월 30일까지 진행됐다.</p>",
-   "<h4>Resumen</h4><p>EVANGELION STORE SUMMER FES 2024 añadió posavasos con purpurina (5 tipos) y un vaso desde el 1 de agosto de 2024, con postales originales como nuevo regalo.</p><h4>Detalles</h4><p>Los artículos usan ilustraciones nuevas de pilotos en bañador y diseños playeros; los posavasos cuestan 1.980 yenes cada uno y el vaso 1.540, vendidos en línea, en TOKYO-01 y Hakone Yumoto Eva-ya. TOKYO-01 regalaba una postal aleatoria (5 tipos) por cada 3.000 yenes; los pedidos en línea de 7.000 yenes entraban en un sorteo del set completo (10 ganadores) hasta el 30 de septiembre.</p>",
-   "<h4>Aperçu</h4><p>EVANGELION STORE SUMMER FES 2024 a ajouté des dessous de verre à paillettes (5 types) et un verre dès le 1er août 2024, avec des cartes postales originales en nouveau bonus.</p><h4>Détails</h4><p>Les articles utilisent des illustrations inédites des pilotes en maillot et des motifs balnéaires ; dessous de verre 1 980 yens pièce, verre 1 540 yens, vendus en ligne, à TOKYO-01 et Hakone Yumoto Eva-ya. TOKYO-01 offrait une carte postale aléatoire (5 types) par tranche de 3 000 yens ; les commandes en ligne de 7 000 yens participaient à un tirage pour le set complet (10 gagnants) jusqu'au 30 septembre.</p>"
+   "<h4>概要</h4><p>舉行中的「EVANGELION STORE SUMMER FES 2024」於 2024 年 8 月 1 日（星期四）推出新商品「SUMMER FES 閃粉杯墊」（全 5 種）與「SUMMER FES 玻璃杯」（全 1 種），使用為活動新繪的泳裝駕駛員插畫。杯墊散布棕櫚樹、積雨雲等海邊設計，搖動時閃粉閃爍流動，包覆杯墊的矽膠套為各角色配色，兼作防滑並可拆卸；尺寸 Φ100mm、厚 6mm，款式為真嗣／渚薰／麗／明日香／真希波，各 1,980 日圓（含稅）。玻璃杯同採海邊設計，口徑約 76mm、高約 151mm，1,540 日圓（含稅）。</p><h4>詳情</h4><p>發售日：EVANGELION STORE（網店）、EVANGELION STORE TOKYO-01（池袋）與箱根湯本 Eva 屋（箱根）均於 2024 年 8 月 1 日（星期四）11:00 起陸續發售；箱根湯本 Eva 屋並非開店時、而是 11:00 起發售。全商品於上述三處販售。圖片為示意，實際商品可能看起來不同；數量有限，售完即止，規格內容可能未經預告變更，各店取扱商品與庫存請向店舖查詢。</p><h4>相關資訊</h4><p>特典第 2 彈「原創明信片」（全 5 種）：TOKYO-01 店內每滿 3,000 日圓（含稅）於收銀台隨機贈一張，2024 年 8 月 1 日起派發，每次結帳最多 5 張，送完即止；第 1 彈特典在第 2 彈開始後亦平行派發。網店於 2024 年 8 月 1 日（星期四）00:00 至 9 月 30 日（星期一）23:59 期間，註冊會員單次訂單滿 7,000 日圓（含稅）者抽選 10 名贈明信片全 5 種一套；期間內完成訂單（便利店付款須已付款）者，連同預訂商品購買亦合資格。抽選公布以寄送獎品代替，矽膠手帶預定 2024 年 8 月寄送、明信片套裝預定 10 月寄送，僅寄日本國內至訂單填寫地址。</p>",
+   "<h4>概要</h4><p>舉行中的「EVANGELION STORE SUMMER FES 2024」於 2024 年 8 月 1 日（星期四）推出新商品「SUMMER FES 閃粉杯墊」（全 5 種）與「SUMMER FES 玻璃杯」（全 1 種），使用為活動新繪的泳裝駕駛員插畫。杯墊散布棕櫚樹、積雨雲等海邊設計，搖動時閃粉閃爍流動，包覆杯墊的矽膠套為各角色配色，兼作防滑並可拆卸；尺寸 Φ100mm、厚 6mm，款式為真嗣／渚薰／麗／明日香／真希波，各 1,980 日圓（含稅）。玻璃杯同採海邊設計，口徑約 76mm、高約 151mm，1,540 日圓（含稅）。</p><h4>詳情</h4><p>發售日：EVANGELION STORE（網店）、EVANGELION STORE TOKYO-01（池袋）與箱根湯本 Eva 屋（箱根）均於 2024 年 8 月 1 日（星期四）11:00 起陸續發售；箱根湯本 Eva 屋並非開店時、而是 11:00 起發售。全商品於上述三處販售。圖片為示意，實際商品可能看起來不同；數量有限，售完即止，規格內容可能未經預告變更，各店取扱商品與庫存請向店舖查詢。</p><h4>相關資訊</h4><p>特典第 2 彈「原創明信片」（全 5 種）：TOKYO-01 店內每滿 3,000 日圓（含稅）於收銀台隨機贈一張，2024 年 8 月 1 日起派發，每次結帳最多 5 張，送完即止；第 1 彈特典在第 2 彈開始後亦平行派發。網店於 2024 年 8 月 1 日（星期四）00:00 至 9 月 30 日（星期一）23:59 期間，註冊會員單次訂單滿 7,000 日圓（含稅）者抽選 10 名贈明信片全 5 種一套；期間內完成訂單（便利店付款須已付款）者，連同預訂商品購買亦合資格。抽選公布以寄送獎品代替，矽膠手帶預定 2024 年 8 月寄送、明信片套裝預定 10 月寄送，僅寄日本國內至訂單填寫地址。</p>",
+   "<h4>概要</h4><p>举行中的“EVANGELION STORE SUMMER FES 2024”于 2024 年 8 月 1 日（星期四）推出新商品“SUMMER FES 闪粉杯垫”（全 5 种）与“SUMMER FES 玻璃杯”（全 1 种），使用为活动新绘的泳装驾驶员插画。杯垫散布棕榈树、积雨云等海边设计，摇动时闪粉闪烁流动，包复杯垫的矽胶套为各角色配色，兼作防滑并可拆卸；尺寸 Φ100mm、厚 6mm，款式为真嗣／渚薰／丽／明日香／真希波，各 1,980 日圆（含税）。玻璃杯同采海边设计，口径约 76mm、高约 151mm，1,540 日圆（含税）。</p><h4>详情</h4><p>发售日：EVANGELION STORE（网店）、EVANGELION STORE TOKYO-01（池袋）与箱根汤本 Eva 屋（箱根）均于 2024 年 8 月 1 日（星期四）11:00 起陆续发售；箱根汤本 Eva 屋并非开店时、而是 11:00 起发售。全商品于上述三处贩售。图片为示意，实际商品可能看起来不同；数量有限，售完即止，规格内容可能未经预告变更，各店取扱商品与库存请向店舖查询。</p><h4>相关信息</h4><p>特典第 2 弹“原创明信片”（全 5 种）：TOKYO-01 店内每满 3,000 日圆（含税）于收银台随机赠一张，2024 年 8 月 1 日起派发，每次结帐最多 5 张，送完即止；第 1 弹特典在第 2 弹开始后亦平行派发。网店于 2024 年 8 月 1 日（星期四）00:00 至 9 月 30 日（星期一）23:59 期间，注册会员单次订单满 7,000 日圆（含税）者抽选 10 名赠明信片全 5 种一套；期间内完成订单（便利店付款须已付款）者，连同预订商品购买亦合资格。抽选公布以寄送奖品代替，矽胶手带预定 2024 年 8 月寄送、明信片套装预定 10 月寄送，仅寄日本国内至订单填写地址。</p>",
+   "<h4>Overview</h4><p>The ongoing “EVANGELION STORE SUMMER FES 2024” added new products on Thursday 1 August 2024: “SUMMER FES Glitter Coasters” (5 types) and “SUMMER FES Glass” (1 type), using newly drawn swimsuit pilot illustrations for the fair. The coasters scatter seaside motifs such as palm trees and cumulonimbus clouds, glitter sparkles and moves when shaken, and the silicone cover wrapping each coaster is in the character's colour, also serving as anti-slip and removable; size Φ100 mm, 6 mm thick, designs Shinji/Kaworu/Rei/Asuka/Mari, 1,980 yen each including tax. The glass likewise uses a seaside design, mouth diameter about 76 mm and height about 151 mm, at 1,540 yen including tax.</p><h4>Details</h4><p>Release: EVANGELION STORE (online), EVANGELION STORE TOKYO-01 (Ikebukuro) and Hakone Yumoto Eva-ya (Hakone) all sold them successively from 11:00 on Thursday 1 August 2024; Hakone Yumoto Eva-ya sold from 11:00, not from opening. All products were sold at those three places. Images are illustrative and actual products may look different; quantities were limited and sold out when gone, specifications could change without notice, and handled products and stock were to be checked with each store.</p><h4>Related</h4><p>Round-two bonus “Original Postcards” (5 types): at TOKYO-01, one random card was given at the register per 3,000 yen including tax spent in store, distributed from 1 August 2024, up to 5 per transaction, while supplies lasted; round-one bonuses were also distributed in parallel after round two began. Online, from 00:00 on Thursday 1 August to 23:59 on Monday 30 September 2024, registered members with a single order of 7,000 yen or more including tax entered a draw for 10 winners of a full set of 5 postcards; orders completed within the period (convenience-store payment paid) qualified even together with preorder items. Draw announcement was replaced by prize shipment, silicone bands planned for August 2024 shipment and postcard sets for October, shipped only within Japan to the address entered on the order.</p>",
+   "<h4>概要</h4><p>開催中の「EVANGELION STORE SUMMER FES 2024」に2024年8月1日（木）、新商品「SUMMER FES グリッターコースター」（全5種）と「SUMMER FES グラス」（全1種）が登場した。フェスのために描き下ろされた水着姿のパイロットのイラストを使用。コースターにはヤシの木や入道雲など海辺のデザインが散りばめられ、動かすとラメが輝いて動き、ボディを包むシリコンカバーはキャラクターごとのカラーで滑り止めとしても機能し取り外しも可能。サイズΦ100mm・6mm厚、種類はシンジ／カヲル／レイ／アスカ／マリ、各1,980円（税込）。グラスも海辺デザインで、口径約76mm／高さ約151mm、1,540円（税込）。</p><h4>詳細</h4><p>発売日：EVANGELION STORE（オンライン）、EVANGELION STORE TOKYO-01（池袋）、箱根湯本えゔぁ屋（箱根）とも2024年8月1日（木）11:00より順次発売。箱根湯本えゔぁ屋では開店時ではなく11時から発売された。全商品は上記3店舗で販売。画像はイメージで実際の商品と異なって見える場合があり、数には限りがあり品切れ次第終了、仕様・内容は予告なく変更になる場合があり、取扱商品・在庫は各店舗への問い合わせが必要だった。</p><h4>関連情報</h4><p>フェア特典第2弾「オリジナルポストカード」（全5種）：TOKYO-01店内では3,000円（税込）お買い上げごとにレジでランダム1枚が贈られ、配布期間は2024年8月1日から、1会計のお渡しは5枚まで、無くなり次第終了。第1弾の特典も第2弾開始後、平行して配布された。オンラインでは2024年8月1日（木）0:00〜9月30日（月）23:59の期間中、会員登録のうえ1回の注文で7,000円（税込）以上購入した人から抽選で10名にポストカード全5種セットが贈られた。期間中に注文完了（コンビニ払いは入金済）であれば予約商品と一緒の購入も対象。抽選発表は賞品発送をもって代えられ、シリコンバンドは2024年8月中、ポストカードセットは10月中発送予定で、日本国内の注文時住所へのみ発送された。</p>",
+   "<h4>개요</h4><p>개최 중인 'EVANGELION STORE SUMMER FES 2024'에 2024년 8월 1일(목) 신상품 'SUMMER FES 글리터 코스터'(전 5종)와 'SUMMER FES 글라스'(전 1종)가 등장했다. 페어를 위해 새로 그린 수영복 차림 파일럿 일러스트를 사용했다. 코스터에는 야자수와 적란운 등 바닷가 디자인이 흩어져 있고 움직이면 글리터가 반짝이며 움직이고, 본체를 감싸는 실리콘 커버는 캐릭터별 컬러로 미끄럼 방지로도 기능하며 분리도 가능하다. 크기 Φ100mm·두께 6mm, 종류는 신지/카오루/레이/아스카/마리, 각 1,980엔(세금 포함). 글라스도 바닷가 디자인으로 입 지름 약 76mm/높이 약 151mm, 1,540엔(세금 포함).</p><h4>상세</h4><p>발매일: EVANGELION STORE(온라인), EVANGELION STORE TOKYO-01(이케부쿠로), 하코네 유모토 에바야(하코네) 모두 2024년 8월 1일(목) 11:00부터 순차 발매. 하코네 유모토 에바야에서는 개점 시가 아닌 11시부터 발매됐다. 전 상품은 위 3곳에서 판매. 이미지는 이미지로 실제 상품과 다르게 보일 수 있고, 수량에는 한계가 있어 품절 시 종료, 사양·내용은 예고 없이 변경될 수 있으며, 취급 상품·재고는 각 점포에 문의가 필요했다.</p><h4>관련 정보</h4><p>페어 특전 제2탄 '오리지널 엽서'(전 5종): TOKYO-01 매장에서는 3,000엔(세금 포함) 구매마다 계산대에서 랜덤 1장이 증정됐고, 배포 기간은 2024년 8월 1일부터, 1회 결제당 최대 5장, 소진 시 종료. 제1탄 특전도 제2탄 시작 후 병행 배포됐다. 온라인에서는 2024년 8월 1일(목) 0:00~9월 30일(월) 23:59 기간 중 회원 등록 후 1회 주문으로 7,000엔(세금 포함) 이상 구매한 사람 중 추첨으로 10명에게 엽서 전 5종 세트가 증정됐다. 기간 중 주문 완료(편의점 결제는 입금 완료)라면 예약 상품과 함께 구매도 대상. 추첨 발표는 상품 발송으로 대체됐고 실리콘 밴드는 2024년 8월 중, 엽서 세트는 10월 중 발송 예정으로 일본 국내 주문 시 주소로만 발송됐다.</p>",
+   "<h4>Resumen</h4><p>El «EVANGELION STORE SUMMER FES 2024» en curso añadió productos nuevos el jueves 1 de agosto de 2024: «Posavasos con purpurina SUMMER FES» (5 tipos) y «Vaso SUMMER FES» (1 tipo), con ilustraciones nuevas de pilotos en bañador dibujadas para la feria. Los posavasos reparten motivos playeros como palmeras y cumulonimbos, la purpurina brilla y se mueve al agitarlos, y la funda de silicona que envuelve cada posavasos es del color del personaje, sirve también como antideslizante y es desmontable; tamaño Φ100 mm, 6 mm de grosor, diseños Shinji/Kaworu/Rei/Asuka/Mari, 1.980 yenes cada uno con impuestos. El vaso también usa diseño playero, boca de unos 76 mm y altura de unos 151 mm, a 1.540 yenes con impuestos.</p><h4>Detalles</h4><p>Lanzamiento: EVANGELION STORE (en línea), EVANGELION STORE TOKYO-01 (Ikebukuro) y Hakone Yumoto Eva-ya (Hakone) los vendieron sucesivamente desde las 11:00 del jueves 1 de agosto de 2024; Hakone Yumoto Eva-ya vendió desde las 11:00, no desde la apertura. Todos los productos se vendieron en esos tres lugares. Las imágenes son ilustrativas y el producto real puede verse distinto; las cantidades eran limitadas hasta agotar, las especificaciones podían cambiar sin aviso y los productos y existencias debían consultarse en cada tienda.</p><h4>Relacionado</h4><p>Bonus de segunda ronda «Postales originales» (5 tipos): en TOKYO-01 se daba una tarjeta aleatoria en caja por cada 3.000 yenes con impuestos gastados en tienda, distribuidas desde el 1 de agosto de 2024, hasta 5 por transacción, hasta agotar existencias; los bonus de la primera ronda también se distribuyeron en paralelo tras comenzar la segunda. En línea, de las 00:00 del jueves 1 de agosto a las 23:59 del lunes 30 de septiembre de 2024, los miembros registrados con un pedido único de 7.000 yenes o más con impuestos participaban en un sorteo de 10 juegos completos de 5 postales; los pedidos completados en el periodo (pago en tienda de conveniencia pagado) calificaban incluso junto con artículos en reserva. El anuncio del sorteo se sustituyó por el envío del premio, pulseras de silicona previstas para agosto de 2024 y juegos de postales para octubre, enviados solo dentro de Japón a la dirección indicada en el pedido.</p>",
+   "<h4>Aperçu</h4><p>L'« EVANGELION STORE SUMMER FES 2024 » en cours a ajouté de nouveaux produits le jeudi 1er août 2024 : « Dessous de verre à paillettes SUMMER FES » (5 types) et « Verre SUMMER FES » (1 type), avec des illustrations nouvelles de pilotes en maillot dessinées pour la foire. Les dessous de verre parsèment des motifs balnéaires comme palmiers et cumulonimbus, les paillettes brillent et bougent quand on les secoue, et la housse en silicone entourant chaque dessous est aux couleurs du personnage, sert aussi d'antidérapant et est amovible ; taille Φ100 mm, 6 mm d'épaisseur, motifs Shinji/Kaworu/Rei/Asuka/Mari, 1 980 yens pièce taxes comprises. Le verre utilise aussi un design balnéaire, diamètre d'ouverture environ 76 mm et hauteur environ 151 mm, à 1 540 yens taxes comprises.</p><h4>Détails</h4><p>Sortie : EVANGELION STORE (en ligne), EVANGELION STORE TOKYO-01 (Ikebukuro) et Hakone Yumoto Eva-ya (Hakone) les ont vendus successivement dès 11h00 le jeudi 1er août 2024 ; Hakone Yumoto Eva-ya vendait dès 11h00, pas dès l'ouverture. Tous les produits étaient vendus dans ces trois lieux. Les images sont illustratives et le produit réel peut paraître différent ; quantités limitées jusqu'à épuisement, spécifications modifiables sans préavis, produits et stocks à vérifier auprès de chaque boutique.</p><h4>Liens</h4><p>Bonus de deuxième vague « Cartes postales originales » (5 types) : à TOKYO-01, une carte aléatoire était offerte à la caisse par tranche de 3 000 yens taxes comprises dépensés en magasin, distribuées dès le 1er août 2024, jusqu'à 5 par transaction, jusqu'à épuisement ; les bonus de première vague étaient aussi distribués en parallèle après le début de la deuxième. En ligne, de 00h00 le jeudi 1er août à 23h59 le lundi 30 septembre 2024, les membres inscrits avec une commande unique de 7 000 yens ou plus taxes comprises participaient à un tirage pour 10 sets complets de 5 cartes postales ; les commandes terminées pendant la période (paiement en supérette effectué) étaient éligibles même avec des articles en précommande. L'annonce du tirage était remplacée par l'envoi du prix, bracelets en silicone prévus en août 2024 et sets de cartes postales en octobre, expédiés uniquement au Japon à l'adresse saisie sur la commande.</p>"
   ],
   "d": [
-   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日起推出閃粉杯墊（全 5 種）與玻璃杯，贈品亦換為原創明信片。",
-   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日起推出閃粉杯墊（全 5 種）同玻璃杯，贈品亦換為原創明信片。",
-   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日起推出闪粉杯垫（全 5 种）与玻璃杯，赠品亦换为原创明信片。",
-   "EVANGELION STORE SUMMER FES 2024 added glitter coasters (5 types) and a glass from 1 August 2024, with original postcards as the new bonus.",
-   "「EVANGELION STORE SUMMER FES 2024」に2024年8月1日からグリッターコースター（全5種）とグラスが登場し、フェア特典もオリジナルポストカードに切り替わった。",
-   "'EVANGELION STORE SUMMER FES 2024'에 2024년 8월 1일부터 글리터 코스터(전 5종)와 글라스가 등장했고 페어 특전도 오리지널 엽서로 바뀌었다.",
-   "EVANGELION STORE SUMMER FES 2024 añadió posavasos con purpurina (5 tipos) y un vaso desde el 1 de agosto de 2024, con postales originales como nuevo regalo.",
-   "EVANGELION STORE SUMMER FES 2024 a ajouté des dessous de verre à paillettes (5 types) et un verre dès le 1er août 2024, avec des cartes postales originales en nouveau bonus."
+   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日（星期四）11:00 起推出閃粉杯墊（全 5 種）與玻璃杯（全 1 種），特典第 2 彈原創明信片（全 5 種）同日開始派發。",
+   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日（星期四）11:00 起推出閃粉杯墊（全 5 種）與玻璃杯（全 1 種），特典第 2 彈原創明信片（全 5 種）同日開始派發。",
+   "EVANGELION STORE SUMMER FES 2024 自 2024 年 8 月 1 日（星期四）11:00 起推出闪粉杯垫（全 5 种）与玻璃杯（全 1 种），特典第 2 弹原创明信片（全 5 种）同日开始派发。",
+   "EVANGELION STORE SUMMER FES 2024 added glitter coasters (5 types) and a glass (1 type) from 11:00 on Thursday 1 August 2024, with round-two original postcards (5 types) distributed from the same day.",
+   "「EVANGELION STORE SUMMER FES 2024」に2024年8月1日（木）11:00からグリッターコースター（全5種）とグラス（全1種）が登場し、フェア特典第2弾オリジナルポストカード（全5種）も同日から配布された。",
+   "'EVANGELION STORE SUMMER FES 2024'에 2024년 8월 1일(목) 11:00부터 글리터 코스터(전 5종)와 글라스(전 1종)가 등장했고 페어 특전 제2탄 오리지널 엽서(전 5종)도 같은 날부터 배포됐다.",
+   "EVANGELION STORE SUMMER FES 2024 añadió posavasos con purpurina (5 tipos) y un vaso (1 tipo) desde las 11:00 del jueves 1 de agosto de 2024, con postales originales de la segunda ronda (5 tipos) distribuidas desde el mismo día.",
+   "EVANGELION STORE SUMMER FES 2024 a ajouté des dessous de verre à paillettes (5 types) et un verre (1 type) dès 11h00 le jeudi 1er août 2024, avec les cartes postales originales de deuxième vague (5 types) distribuées dès le même jour."
   ],
   "p1": [
-   "日期／期間：2024-08-01",
-   "日期／期間：2024-08-01",
-   "日期／期间：2024-08-01",
-   "Date / Period: 2024-08-01",
-   "日付・期間：2024-08-01",
-   "날짜·기간：2024-08-01",
-   "Fecha / periodo: 2024-08-01",
-   "Date / période: 2024-08-01"
+   "發售：2024 年 8 月 1 日 11:00 起",
+   "發售：2024 年 8 月 1 日 11:00 起",
+   "发售：2024 年 8 月 1 日 11:00 起",
+   "On sale: from 11:00, 1 August 2024",
+   "発売：2024年8月1日11:00から",
+   "발매: 2024년 8월 1일 11:00부터",
+   "Venta: desde las 11:00 del 1 de agosto de 2024",
+   "Sortie : dès 11h00 le 1er août 2024"
+  ],
+  "p2": [
+   "杯墊各 1,980 日圓，玻璃杯 1,540 日圓（含稅）",
+   "杯墊各 1,980 日圓，玻璃杯 1,540 日圓（含稅）",
+   "杯垫各 1,980 日圆，玻璃杯 1,540 日圆（含税）",
+   "Coasters 1,980 yen each; glass 1,540 yen (incl. tax)",
+   "コースター各1,980円、グラス1,540円（税込）",
+   "코스터 각 1,980엔, 글라스 1,540엔(세금 포함)",
+   "Posavasos 1.980 yenes cada uno; vaso 1.540 yenes (con impuestos)",
+   "Dessous de verre 1 980 yens pièce ; verre 1 540 yens (taxes comprises)"
+  ],
+  "gal1": [
+   "閃粉杯墊全 5 種",
+   "閃粉杯墊全 5 種",
+   "闪粉杯垫全 5 种",
+   "Glitter coasters, all 5 types",
+   "グリッターコースター全5種",
+   "글리터 코스터 전 5종",
+   "Posavasos con purpurina, los 5 tipos",
+   "Dessous de verre à paillettes, les 5 types"
+  ],
+  "gal2": [
+   "SUMMER FES 玻璃杯",
+   "SUMMER FES 玻璃杯",
+   "SUMMER FES 玻璃杯",
+   "SUMMER FES glass",
+   "SUMMER FES グラス",
+   "SUMMER FES 글라스",
+   "Vaso SUMMER FES",
+   "Verre SUMMER FES"
+  ],
+  "gal3": [
+   "特典第 2 彈原創明信片派發圖",
+   "特典第 2 彈原創明信片派發圖",
+   "特典第 2 弹原创明信片派发图",
+   "Round-two original postcard distribution graphic",
+   "特典第2弾オリジナルポストカード配布図",
+   "특전 제2탄 오리지널 엽서 배포도",
+   "Gráfico de distribución de postales originales de segunda ronda",
+   "Graphique de distribution des cartes postales originales de deuxième vague"
   ]
  },
  "related": [
   "eva-21823"
- ]
+ ],
+ "images": [
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4d5880b811be19abaa520a29ac122a2e.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9cae31eb9bc814c7aa9ff407d4b3c843.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-52ce8d5699a28fed9186b9f5aa349a67.webp",
+   "altKey": "gal3"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 4,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-20"
 }

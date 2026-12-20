@@ -1,21 +1,29 @@
 {
  "id": "eva-21980",
  "publishedAt": "2024-06-27",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2024-06-27",
+  "end": "2024-07-11"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/21980",
    "label": "EVA INFO JP",
    "publishedAt": "2024-06-27"
+  },
+  {
+   "href": "https://sb.gungho.jp/member/collabo/evangelion-3rd/",
+   "label": "サモンズボード運営サイト",
+   "publishedAt": null
   }
  ],
  "category": "event",
  "regions": [
   "jp"
  ],
- "search": "《Summons Board》福音戰士合作 6 月 27 日起舉行 Summons Board Evangelion Collaboration from 27 June 新世代ボードゲーム・RPG『サモンズボード』とのコラボを6月27日(木)より開催！ゲームにログインしてコラボキャラクターをゲットしよう！|cat.news",
- "image": null,
+ "search": "サモンズボード Summons Board ガンホー GungHo エヴァンゲリオン コラボ シンジ&カヲル 連弾 アスカ&新2号機α |cat.news",
+ "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-18113f2f22bb0dd608b095862e331f92.webp",
  "link": "https://www.eva-info.jp/21980",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +38,326 @@
    "27 juin 2024"
   ],
   "t": [
-   "《Summons Board》福音戰士合作 6 月 27 日起舉行",
-   "《Summons Board》福音戰士合作 6 月 27 日起舉行",
-   "《Summons Board》福音战士合作 6 月 27 日起举行",
-   "Summons Board Evangelion Collaboration from 27 June",
-   "新世代ボードゲーム・RPG『サモンズボード』とのコラボを6月27日(木)より開催！ゲームにログインしてコラボキャラクターをゲットしよう！",
-   "『서먼즈 보드』 에반게리온 협업 6월 27일부터 개최",
-   "Colaboración de Summons Board con Evangelion desde el 27 de junio",
-   "Collaboration Summons Board x Evangelion dès le 27 juin"
+   "手機遊戲《Summons Board》福音戰士聯乘 2024 年 6 月 27 日至 7 月 11 日舉行，相隔約 8 年",
+   "手機遊戲《Summons Board》福音戰士聯乘 2024 年 6 月 27 日至 7 月 11 日舉行，相隔約 8 年",
+   "手机游戏《Summons Board》福音战士联乘 2024 年 6 月 27 日至 7 月 11 日举行，相隔约 8 年",
+   "Mobile game Summons Board Evangelion collaboration 27 June–11 July 2024, first in about eight years",
+   "スマホゲーム『サモンズボード』エヴァンゲリオン コラボ2024年6月27日〜7月11日開催、約8年ぶり",
+   "모바일 게임 『서먼즈 보드』 에반게리온 콜라보 2024년 6월 27일~7월 11일 개최, 약 8년 만",
+   "Colaboración Evangelion del juego móvil Summons Board, 27 de junio–11 de julio de 2024, primera en unos ocho años",
+   "Collaboration Evangelion du jeu mobile Summons Board, 27 juin–11 juillet 2024, première en environ huit ans"
   ],
   "short": [
-   "棋盤遊戲 RPG《Summons Board》與福音戰士相隔約 8 年再度合作，於 2024 年 6 月 27 日維護後至 7 月 11 日 10:59 舉行。",
-   "棋盤遊戲 RPG《Summons Board》同福音戰士相隔約 8 年再度合作，於 2024 年 6 月 27 日維護後至 7 月 11 日 10:59 舉行。",
-   "棋盘游戏 RPG《Summons Board》与福音战士相隔约 8 年再度合作，于 2024 年 6 月 27 日维护后至 7 月 11 日 10:59 举行。",
-   "Board-game RPG Summons Board held its first Evangelion collaboration in about eight years from after maintenance on 27 June to 10:59 on 11 July 2024.",
-   "ボードゲームRPG『サモンズボード』とエヴァンゲリオンの約8年ぶりのコラボが2024年6月27日メンテナンス後から7月11日10:59まで開催された。",
-   "보드게임 RPG 『서먼즈 보드』와 에반게리온의 약 8년 만의 협업이 2024년 6월 27일 점검 후부터 7월 11일 10:59까지 개최됐다.",
-   "El RPG de tablero Summons Board celebró su primera colaboración con Evangelion en unos ocho años, del 27 de junio tras el mantenimiento al 11 de julio a las 10:59 de 2024.",
-   "Le RPG de plateau Summons Board a tenu sa première collaboration Evangelion en environ huit ans, du 27 juin après maintenance au 11 juillet à 10 h 59 en 2024."
+   "棋盤遊戲 RPG《Summons Board》與福音戰士相隔約 8 年再度聯乘，2024 年 6 月 27 日維護後至 7 月 11 日 10:59 舉行，登入可獲新角色等獎勵。",
+   "棋盤遊戲 RPG《Summons Board》與福音戰士相隔約 8 年再度聯乘，2024 年 6 月 27 日維護後至 7 月 11 日 10:59 舉行，登入可獲新角色等獎勵。",
+   "棋盘游戏 RPG《Summons Board》与福音战士相隔约 8 年再度联乘，2024 年 6 月 27 日维护后至 7 月 11 日 10:59 举行，登入可获新角色等奖励。",
+   "Board-game RPG Summons Board held its first Evangelion collaboration in about eight years from after maintenance on 27 June to 10:59 on 11 July 2024, with new login characters and other rewards.",
+   "ボードゲームRPG『サモンズボード』とエヴァンゲリオンの約8年ぶりコラボが2024年6月27日メンテナンス後から7月11日10:59まで開催、新規ログインボーナスキャラクター等を用意。",
+   "보드게임 RPG 『서먼즈 보드』와 에반게리온의 약 8년 만의 콜라보가 2024년 6월 27일 점검 후부터 7월 11일 10:59까지 개최됐고 신규 로그인 캐릭터 등 보상이 있었다.",
+   "El RPG de tablero Summons Board celebró su primera colaboración con Evangelion en unos ocho años, del 27 de junio tras el mantenimiento al 11 de julio a las 10:59 de 2024, con personajes de acceso y más recompensas.",
+   "Le RPG de plateau Summons Board a tenu sa première collaboration Evangelion en environ huit ans, du 27 juin après maintenance au 11 juillet à 10 h 59 en 2024, avec personnages de connexion et autres récompenses."
   ],
   "full": [
-   "<h4>概要</h4><p>棋盤遊戲 RPG《Summons Board》與福音戰士相隔約 8 年再度合作，於 2024 年 6 月 27 日維護後至 7 月 11 日 10:59 舉行。</p><h4>詳情</h4><p>登入可獲新合作角色「真嗣＆薰 連彈」等獎勵，合作扭蛋新增明日香＆新 2 號機 α 等角色，並設新地下城、交換所及 30 名以上過往角色強化回歸。</p>",
-   "<h4>概要</h4><p>棋盤遊戲 RPG《Summons Board》同福音戰士相隔約 8 年再度合作，於 2024 年 6 月 27 日維護後至 7 月 11 日 10:59 舉行。</p><h4>詳情</h4><p>登入可獲新合作角色「真嗣＆薰 連彈」等獎勵，合作扭蛋新增明日香＆新 2 號機 α 等角色，並設新地下城、交換所及 30 名以上過往角色強化回歸。</p>",
-   "<h4>概要</h4><p>棋盘游戏 RPG《Summons Board》与福音战士相隔约 8 年再度合作，于 2024 年 6 月 27 日维护后至 7 月 11 日 10:59 举行。</p><h4>详情</h4><p>登入可获新合作角色「真嗣＆薰 连弹」等奖励，合作扭蛋新增明日香＆新 2 号机 α 等角色，并设新地下城、交换所及 30 名以上过往角色强化回归。</p>",
-   "<h4>Overview</h4><p>Board-game RPG Summons Board held its first Evangelion collaboration in about eight years from after maintenance on 27 June to 10:59 on 11 July 2024.</p><h4>Details</h4><p>Login bonuses included new character Shinji & Kaworu, the collaboration gacha added Asuka & New Unit-02 Alpha and others, with new dungeons, an exchange, and over 30 past characters returning powered up.</p>",
-   "<h4>概要</h4><p>ボードゲームRPG『サモンズボード』とエヴァンゲリオンの約8年ぶりのコラボが2024年6月27日メンテナンス後から7月11日10:59まで開催された。</p><h4>詳細</h4><p>ログインでシンジ＆カヲル連弾などが得られ、コラボガチャにアスカ＆新2号機αなどが追加。新ダンジョンや交換所、過去30体以上のパワーアップ再登場も用意された。</p>",
-   "<h4>개요</h4><p>보드게임 RPG 『서먼즈 보드』와 에반게리온의 약 8년 만의 협업이 2024년 6월 27일 점검 후부터 7월 11일 10:59까지 개최됐다.</p><h4>상세</h4><p>로그인으로 신지&카오루 연탄 등을 얻을 수 있고 협업 가챠에 아스카&신2호기 α 등이 추가됐다. 새 던전과 교환소, 과거 30체 이상의 파워업 재등장도 마련됐다.</p>",
-   "<h4>Resumen</h4><p>El RPG de tablero Summons Board celebró su primera colaboración con Evangelion en unos ocho años, del 27 de junio tras el mantenimiento al 11 de julio a las 10:59 de 2024.</p><h4>Detalles</h4><p>El inicio de sesión daba a Shinji & Kaworu, el gacha añadió a Asuka & Nueva Unidad-02 Alfa y otros, con mazmorras nuevas, intercambio y más de 30 personajes anteriores reforzados.</p>",
-   "<h4>Aperçu</h4><p>Le RPG de plateau Summons Board a tenu sa première collaboration Evangelion en environ huit ans, du 27 juin après maintenance au 11 juillet à 10 h 59 en 2024.</p><h4>Détails</h4><p>La connexion donnait Shinji & Kaworu, le gacha ajoutait Asuka & Nouvelle Unité-02 Alpha et d'autres, avec donjons, échange et plus de 30 anciens personnages renforcés.</p>"
+   "<h4>概要</h4><p>GungHo 手機棋盤遊戲 RPG《サモンズボード》（Summons Board）與《福音戰士》相隔約 8 年的聯乘，2024 年 6 月 27 日（星期四）維護後至 7 月 11 日（星期四）10:59 舉行。登入並經通知郵件可獲新聯乘角色「シンジ＆カヲル 連弾」與「弐蓮装姫アスカ」；登入獎勵扭蛋最多 5 次、「光結晶」最多 15 個（登入獎勵至 7 月 11 日 3:59，日界 4:00）。</p><h4>詳情</h4><p>聯乘扭蛋新增「アスカ＆新2号機α」「シンジ＆希望の初号機」「マリ＆8号機β 臨時戦闘形態」「安堵の微笑みレイ」「カヲル＆Mark.06 奇襲」等。使徒登場的聯乘地下城新增地下城，敵方新登場「冬月＆2番艦エアレーズング」與「ゲンドウ＆絶望の第13号機」。交換所陣容包括「エヴァ4号機 戦闘待機状態」及新增「エヴァ初号機＆第13号機」「アヤナミレイ（仮称）」；官方詳情頁列交換條件，例如初號機＆13 號機 1,000,000 サモンクリスタル、4 號機 800,000、イベントポイント 800 換アヤナミレイ（仮称）。過往 30 名以上聯乘角色強化回歸。另有新ユニークソウル「ガイウスの槍」、宝玉「WILLEのバンダナ」、體力消費與限定任務等多項活動，時段各異，詳見官方聯乘頁。</p><h4>相關資訊</h4><p>官方詳情：<a href=\"https://sb.gungho.jp/member/collabo/evangelion-3rd/\">サモンズボード運営サイト聯乘頁</a>（2026 年 12 月 20 日查閱仍為本聯乘頁）。扭蛋價格與機率原文未列，未確認。</p>",
+   "<h4>概要</h4><p>GungHo 手機棋盤遊戲 RPG《サモンズボード》（Summons Board）與《福音戰士》相隔約 8 年的聯乘，2024 年 6 月 27 日（星期四）維護後至 7 月 11 日（星期四）10:59 舉行。登入並經通知郵件可獲新聯乘角色「シンジ＆カヲル 連弾」與「弐蓮装姫アスカ」；登入獎勵扭蛋最多 5 次、「光結晶」最多 15 個（登入獎勵至 7 月 11 日 3:59，日界 4:00）。</p><h4>詳情</h4><p>聯乘扭蛋新增「アスカ＆新2号機α」「シンジ＆希望の初号機」「マリ＆8号機β 臨時戦闘形態」「安堵の微笑みレイ」「カヲル＆Mark.06 奇襲」等。使徒登場的聯乘地下城新增地下城，敵方新登場「冬月＆2番艦エアレーズング」與「ゲンドウ＆絶望の第13号機」。交換所陣容包括「エヴァ4号機 戦闘待機状態」及新增「エヴァ初号機＆第13号機」「アヤナミレイ（仮称）」；官方詳情頁列交換條件，例如初號機＆13 號機 1,000,000 サモンクリスタル、4 號機 800,000、イベントポイント 800 換アヤナミレイ（仮称）。過往 30 名以上聯乘角色強化回歸。另有新ユニークソウル「ガイウスの槍」、宝玉「WILLEのバンダナ」、體力消費與限定任務等多項活動，時段各異，詳見官方聯乘頁。</p><h4>相關資訊</h4><p>官方詳情：<a href=\"https://sb.gungho.jp/member/collabo/evangelion-3rd/\">サモンズボード運営サイト聯乘頁</a>（2026 年 12 月 20 日查閱仍為本聯乘頁）。扭蛋價格與機率原文未列，未確認。</p>",
+   "<h4>概要</h4><p>GungHo 手机棋盘游戏 RPG《サモンズボード》（Summons Board）与《福音战士》相隔约 8 年的联乘，2024 年 6 月 27 日（星期四）维护后至 7 月 11 日（星期四）10:59 举行。登入并经通知邮件可获新联乘角色“シンジ＆カヲル 连弾”与“弐莲装姫アスカ”；登入奖励扭蛋最多 5 次、“光结晶”最多 15 个（登入奖励至 7 月 11 日 3:59，日界 4:00）。</p><h4>详情</h4><p>联乘扭蛋新增“アスカ＆新2号机α”“シンジ＆希望の初号机”“マリ＆8号机β 临时戦闘形态”“安堵の微笑みレイ”“カヲル＆Mark.06 奇袭”等。使徒登场的联乘地下城新增地下城，敌方新登场“冬月＆2番舰エアレーズング”与“ゲンドウ＆绝望の第13号机”。交换所阵容包括“エヴァ4号机 戦闘待机状态”及新增“エヴァ初号机＆第13号机”“アヤナミレイ（仮称）”；官方详情页列交换条件，例如初号机＆13 号机 1,000,000 サモンクリスタル、4 号机 800,000、イベントポイント 800 换アヤナミレイ（仮称）。过往 30 名以上联乘角色强化回归。另有新ユニークソウル“ガイウスの枪”、宝玉“WILLEのバンダナ”、体力消费与限定任务等多项活动，时段各异，详见官方联乘页。</p><h4>相关信息</h4><p>官方详情：<a href=\"https://sb.gungho.jp/member/collabo/evangelion-3rd/\">サモンズボード运営サイト联乘页</a>（2026 年 12 月 20 日查阅仍为本联乘页）。扭蛋价格与机率原文未列，未确认。</p>",
+   "<h4>Overview</h4><p>GungHo's mobile board-game RPG Summons Board held its first Evangelion collaboration in about eight years from after maintenance on Thursday 27 June to 10:59 on Thursday 11 July 2024. Logging in and using the notice mail gave new collaboration characters Shinji & Kaworu Rendama and Asuka, the Twin Lotus Princess; login-bonus gacha up to five times and up to 15 Light Crystals (login bonus to 03:59 on 11 July, day change 04:00).</p><h4>Details</h4><p>The collaboration gacha added Asuka & New Unit-02 Alpha, Shinji & Unit-01 of Hope, Mari & Unit-08 Beta Temporary Battle Form, Rei of the Relieved Smile, Kaworu & Mark.06 Ambush and more. Angel collaboration dungeons gained a new dungeon with Fuyutsuki & Second Ship Eräsung and Gendo & Unit-13 of Despair as enemies. The exchange line-up included Unit-04 Battle Standby plus new Unit-01 & Unit-13 and Rei Ayanami (tentative name); the official page lists costs such as 1,000,000 Summon Crystals for Unit-01 & Unit-13, 800,000 for Unit-04, and 800 event points for Rei Ayanami (tentative name). Over 30 past collaboration characters returned powered up. A new Unique Soul, Spear of Gaius, the WILLE Bandana jewel, stamina and limited missions also ran on separate schedules; see the official page.</p><h4>Related</h4><p>Official details: <a href=\"https://sb.gungho.jp/member/collabo/evangelion-3rd/\">Summons Board collaboration page</a> (still this collaboration when checked 20 December 2026). Gacha prices and rates were not stated and are unconfirmed.</p>",
+   "<h4>概要</h4><p>ガンホーのスマホボードゲームRPG『サモンズボード』とエヴァンゲリオンの約8年ぶりコラボが2024年6月27日（木）メンテナンス後から7月11日（木）10:59まで開催。ログインしてお知らせメールで新コラボキャラクター「シンジ＆カヲル 連弾」と「弐蓮装姫アスカ」を入手でき、ログボガチャ最大5回、「光結晶」最大15個も用意された（ログインボーナスは7月11日3:59まで、日付切替4:00）。</p><h4>詳細</h4><p>コラボガチャには「アスカ＆新2号機α」「シンジ＆希望の初号機」「マリ＆8号機β 臨時戦闘形態」「安堵の微笑みレイ」「カヲル＆Mark.06 奇襲」などが新たに登場。使徒が登場するコラボダンジョンに新ダンジョンが出現し、「冬月＆2番艦エアレーズング」「ゲンドウ＆絶望の第13号機」が敵として登場。交換所には「エヴァ4号機 戦闘待機状態」の他、新たに「エヴァ初号機＆第13号機」「アヤナミレイ（仮称）」が並び、公式ページでは初号機＆13号機1,000,000サモンクリスタル、4号機800,000、イベントポイント800でアヤナミレイ（仮称）等の交換条件が示された。過去の30体以上のコラボキャラクターがパワーアップして再登場。新ユニークソウル「ガイウスの槍」、宝玉「WILLEのバンダナ」、スタミナ・リミテッドミッション等も期間別に実施、詳細は公式ページ参照。</p><h4>関連情報</h4><p>公式詳細：<a href=\"https://sb.gungho.jp/member/collabo/evangelion-3rd/\">サモンズボード運営サイト コラボページ</a>（2026年12月20日確認時も本コラボ）。ガチャ価格と確率は未掲載で未確認。</p>",
+   "<h4>개요</h4><p>겅호 모바일 보드게임 RPG 『서먼즈 보드』와 에반게리온의 약 8년 만의 콜라보가 2024년 6월 27일 목요일 점검 후부터 7월 11일 목요일 10:59까지 개최됐다. 로그인해 알림 메일로 신규 콜라보 캐릭터 「신지&카오루 연탄」과 「이연장희 아스카」를 얻을 수 있었고 로그인 보너스 가챠 최대 5회, 「광결정」 최대 15개도 있었다(로그인 보너스 7월 11일 3:59까지, 날짜 전환 4:00).</p><h4>상세</h4><p>콜라보 가챠에는 「아스카&신2호기α」「신지&희망의 초호기」「마리&8호기β 임시전투형태」「안도의 미소 레이」「카오루&Mark.06 기습」 등이 새로 등장했다. 사도가 등장하는 콜라보 던전에 새 던전이 생겼고 「후유츠키&2번함 에어레중」「겐도&절망의 제13호기」가 적으로 등장했다. 교환소에는 「에바 4호기 전투대기상태」 외에 「에바 초호기&제13호기」「아야나미 레이(가칭)」가 있었고 공식 페이지에는 초호기&13호기 서먼 크리스털 1,000,000, 4호기 800,000, 이벤트 포인트 800으로 아야나미 레이(가칭) 등 교환 조건이 있었다. 과거 30명 이상 콜라보 캐릭터가 파워업해 재등장했다. 새 유니크 소울 「가이우스의 창」, 보옥 「WILLE의 반다나」, 스태미나·한정 미션 등도 기간별로 진행됐으며 상세는 공식 페이지 참조.</p><h4>관련 정보</h4><p>공식 상세: <a href=\"https://sb.gungho.jp/member/collabo/evangelion-3rd/\">서먼즈 보드 운영 사이트 콜라보 페이지</a>(2026년 12월 20일 확인 시도 본 콜라보). 가챠 가격과 확률은 미기재로 미확인이다.</p>",
+   "<h4>Resumen</h4><p>El RPG de tablero móvil Summons Board de GungHo celebró su primera colaboración con Evangelion en unos ocho años, desde tras el mantenimiento del jueves 27 de junio hasta las 10:59 del jueves 11 de julio de 2024. Al iniciar sesión, el correo de aviso daba los nuevos personajes Shinji & Kaworu Rendama y Asuka Princesa del Doble Loto; gacha de acceso hasta cinco veces y hasta 15 Cristales de Luz (bonus hasta las 03:59 del 11 de julio, cambio de día 04:00).</p><h4>Detalles</h4><p>El gacha de colaboración añadió Asuka & EVA-02 Nuevo Alfa, Shinji & EVA-01 de la Esperanza, Mari & EVA-08 Beta forma temporal, Rei de la Sonrisa Aliviada, Kaworu & Mark.06 Emboscada y más. Las mazmorras de Ángeles ganaron una nueva con Fuyutsuki & Segunda Nave Eräsung y Gendo & EVA-13 de la Desesperación como enemigos. El intercambio incluía EVA-04 en espera de combate y los nuevos EVA-01 & EVA-13 y Rei Ayanami (nombre provisional); la página oficial lista costes como 1.000.000 de Cristales de Invocación por EVA-01 & EVA-13, 800.000 por EVA-04 y 800 puntos de evento por Rei Ayanami (provisional). Más de 30 personajes anteriores volvieron reforzados. También hubo el Alma Única Lanza de Gaius, la joya Bandana WILLE y misiones de resistencia y limitadas en horarios propios; ver página oficial.</p><h4>Relacionado</h4><p>Detalles oficiales: <a href=\"https://sb.gungho.jp/member/collabo/evangelion-3rd/\">página de colaboración de Summons Board</a> (seguía siendo esta el 20 de diciembre de 2026). Precios y probabilidades del gacha sin confirmar.</p>",
+   "<h4>Aperçu</h4><p>Le RPG de plateau mobile Summons Board de GungHo a tenu sa première collaboration Evangelion en environ huit ans, de la fin de maintenance le jeudi 27 juin à 10 h 59 le jeudi 11 juillet 2024. La connexion donnait par courrier d'avis les nouveaux personnages Shinji & Kaworu Rendama et Asuka Princesse du Double Lotus ; gacha de connexion jusqu'à cinq fois et jusqu'à 15 Cristaux de Lumière (bonus jusqu'au 11 juillet 03 h 59, changement de jour 04 h 00).</p><h4>Détails</h4><p>Le gacha de collaboration ajoutait Asuka & EVA-02 Nouvelle Alpha, Shinji & EVA-01 de l'Espoir, Mari & EVA-08 Bêta forme temporaire, Rei du Sourire Soulagé, Kaworu & Mark.06 Embuscade et d'autres. Les donjons d'Anges gagnaient un nouveau donjon avec Fuyutsuki & Deuxième Vaisseau Eräsung et Gendo & EVA-13 du Désespoir en ennemis. L'échange comprenait EVA-04 en attente de combat et les nouveaux EVA-01 & EVA-13 et Rei Ayanami (nom provisoire) ; la page officielle liste par exemple 1 000 000 de Cristaux d'Invocation pour EVA-01 & EVA-13, 800 000 pour EVA-04 et 800 points d'événement pour Rei Ayanami (provisoire). Plus de 30 anciens personnages revenaient renforcés. Âme Unique Lance de Gaius, joyau Bandana WILLE, missions d'endurance et limitées sur leurs propres horaires ; voir la page officielle.</p><h4>Liens</h4><p>Détails officiels : <a href=\"https://sb.gungho.jp/member/collabo/evangelion-3rd/\">page collaboration Summons Board</a> (toujours cette collaboration le 20 décembre 2026). Prix et taux du gacha non confirmés.</p>"
   ],
   "d": [
-   "棋盤遊戲 RPG《Summons Board》與福音戰士相隔約 8 年再度合作，於 2024 年 6 月 27 日維護後至 7 月 11 日 10:59 舉行。",
-   "棋盤遊戲 RPG《Summons Board》同福音戰士相隔約 8 年再度合作，於 2024 年 6 月 27 日維護後至 7 月 11 日 10:59 舉行。",
-   "棋盘游戏 RPG《Summons Board》与福音战士相隔约 8 年再度合作，于 2024 年 6 月 27 日维护后至 7 月 11 日 10:59 举行。",
-   "Board-game RPG Summons Board held its first Evangelion collaboration in about eight years from after maintenance on 27 June to 10:59 on 11 July 2024.",
-   "ボードゲームRPG『サモンズボード』とエヴァンゲリオンの約8年ぶりのコラボが2024年6月27日メンテナンス後から7月11日10:59まで開催された。",
-   "보드게임 RPG 『서먼즈 보드』와 에반게리온의 약 8년 만의 협업이 2024년 6월 27일 점검 후부터 7월 11일 10:59까지 개최됐다.",
-   "El RPG de tablero Summons Board celebró su primera colaboración con Evangelion en unos ocho años, del 27 de junio tras el mantenimiento al 11 de julio a las 10:59 de 2024.",
-   "Le RPG de plateau Summons Board a tenu sa première collaboration Evangelion en environ huit ans, du 27 juin après maintenance au 11 juillet à 10 h 59 en 2024."
+   "棋盤遊戲 RPG《Summons Board》與福音戰士相隔約 8 年再度聯乘，2024 年 6 月 27 日維護後至 7 月 11 日 10:59 舉行，登入可獲新角色等獎勵。",
+   "棋盤遊戲 RPG《Summons Board》與福音戰士相隔約 8 年再度聯乘，2024 年 6 月 27 日維護後至 7 月 11 日 10:59 舉行，登入可獲新角色等獎勵。",
+   "棋盘游戏 RPG《Summons Board》与福音战士相隔约 8 年再度联乘，2024 年 6 月 27 日维护后至 7 月 11 日 10:59 举行，登入可获新角色等奖励。",
+   "Board-game RPG Summons Board held its first Evangelion collaboration in about eight years from after maintenance on 27 June to 10:59 on 11 July 2024, with new login characters and other rewards.",
+   "ボードゲームRPG『サモンズボード』とエヴァンゲリオンの約8年ぶりコラボが2024年6月27日メンテナンス後から7月11日10:59まで開催、新規ログインボーナスキャラクター等を用意。",
+   "보드게임 RPG 『서먼즈 보드』와 에반게리온의 약 8년 만의 콜라보가 2024년 6월 27일 점검 후부터 7월 11일 10:59까지 개최됐고 신규 로그인 캐릭터 등 보상이 있었다.",
+   "El RPG de tablero Summons Board celebró su primera colaboración con Evangelion en unos ocho años, del 27 de junio tras el mantenimiento al 11 de julio a las 10:59 de 2024, con personajes de acceso y más recompensas.",
+   "Le RPG de plateau Summons Board a tenu sa première collaboration Evangelion en environ huit ans, du 27 juin après maintenance au 11 juillet à 10 h 59 en 2024, avec personnages de connexion et autres récompenses."
   ],
   "p1": [
-   "日期／期間：2024-06-27",
-   "日期／期間：2024-06-27",
-   "日期／期间：2024-06-27",
-   "Date / Period: 2024-06-27",
-   "日付・期間：2024-06-27",
-   "날짜·기간：2024-06-27",
-   "Fecha / periodo: 2024-06-27",
-   "Date / période: 2024-06-27"
+   "聯乘期：2024 年 6 月 27 日（星期四）維護後至 7 月 11 日（星期四）10:59",
+   "聯乘期：2024 年 6 月 27 日（星期四）維護後至 7 月 11 日（星期四）10:59",
+   "联乘期：2024 年 6 月 27 日（星期四）维护后至 7 月 11 日（星期四）10:59",
+   "27 June 2024 after maintenance–11 July 10:59",
+   "2024年6月27日（木）メンテナンス後〜7月11日（木）10:59",
+   "2024년 6월 27일 목요일 점검 후~7월 11일 목요일 10:59",
+   "27 jun 2024 tras mantenimiento–11 jul 10:59",
+   "27 juin 2024 après maintenance–11 juil. 10 h 59"
+  ],
+  "p2": [
+   "平台：手機遊戲《Summons Board》（GungHo）",
+   "平台：手機遊戲《Summons Board》（GungHo）",
+   "平台：手机游戏《Summons Board》（GungHo）",
+   "Platform: mobile game Summons Board (GungHo)",
+   "プラットフォーム：スマホゲーム『サモンズボード』（ガンホー）",
+   "플랫폼: 모바일 게임 『서먼즈 보드』(겅호)",
+   "Plataforma: juego móvil Summons Board (GungHo)",
+   "Plateforme : jeu mobile Summons Board (GungHo)"
+  ],
+  "gal1": [
+   "真嗣與薰鋼琴聯乘角色圖（樣本）",
+   "真嗣與薰鋼琴聯乘角色圖（樣本）",
+   "真嗣与薰钢琴联乘角色图（样本）",
+   "Shinji and Kaworu piano collaboration artwork (sample)",
+   "シンジとカヲルのピアノ コラボキャラクター絵（サンプル）",
+   "신지와 카오루 피아노 콜라보 캐릭터 그림(샘플)",
+   "Arte de Shinji y Kaworu al piano (muestra)",
+   "Artwork Shinji et Kaworu au piano (échantillon)"
+  ],
+  "gal2": [
+   "聯乘角色圖 3（樣本）",
+   "聯乘角色圖 3（樣本）",
+   "联乘角色图 3（样本）",
+   "Collaboration character artwork 3 (sample)",
+   "コラボキャラクター絵3（サンプル）",
+   "콜라보 캐릭터 그림 3(샘플)",
+   "Arte de personaje de colaboración 3 (muestra)",
+   "Artwork de personnage de collaboration 3 (échantillon)"
+  ],
+  "gal3": [
+   "聯乘角色圖 4（樣本）",
+   "聯乘角色圖 4（樣本）",
+   "联乘角色图 4（样本）",
+   "Collaboration character artwork 4 (sample)",
+   "コラボキャラクター絵4（サンプル）",
+   "콜라보 캐릭터 그림 4(샘플)",
+   "Arte de personaje de colaboración 4 (muestra)",
+   "Artwork de personnage de collaboration 4 (échantillon)"
+  ],
+  "gal4": [
+   "聯乘角色圖 5（樣本）",
+   "聯乘角色圖 5（樣本）",
+   "联乘角色图 5（样本）",
+   "Collaboration character artwork 5 (sample)",
+   "コラボキャラクター絵5（サンプル）",
+   "콜라보 캐릭터 그림 5(샘플)",
+   "Arte de personaje de colaboración 5 (muestra)",
+   "Artwork de personnage de collaboration 5 (échantillon)"
+  ],
+  "gal5": [
+   "聯乘角色圖 6（樣本）",
+   "聯乘角色圖 6（樣本）",
+   "联乘角色图 6（样本）",
+   "Collaboration character artwork 6 (sample)",
+   "コラボキャラクター絵6（サンプル）",
+   "콜라보 캐릭터 그림 6(샘플)",
+   "Arte de personaje de colaboración 6 (muestra)",
+   "Artwork de personnage de collaboration 6 (échantillon)"
+  ],
+  "gal6": [
+   "聯乘角色圖 7（樣本）",
+   "聯乘角色圖 7（樣本）",
+   "联乘角色图 7（样本）",
+   "Collaboration character artwork 7 (sample)",
+   "コラボキャラクター絵7（サンプル）",
+   "콜라보 캐릭터 그림 7(샘플)",
+   "Arte de personaje de colaboración 7 (muestra)",
+   "Artwork de personnage de collaboration 7 (échantillon)"
+  ],
+  "gal7": [
+   "聯乘角色圖 8（樣本）",
+   "聯乘角色圖 8（樣本）",
+   "联乘角色图 8（样本）",
+   "Collaboration character artwork 8 (sample)",
+   "コラボキャラクター絵8（サンプル）",
+   "콜라보 캐릭터 그림 8(샘플)",
+   "Arte de personaje de colaboración 8 (muestra)",
+   "Artwork de personnage de collaboration 8 (échantillon)"
+  ],
+  "gal8": [
+   "聯乘角色圖 9（樣本）",
+   "聯乘角色圖 9（樣本）",
+   "联乘角色图 9（样本）",
+   "Collaboration character artwork 9 (sample)",
+   "コラボキャラクター絵9（サンプル）",
+   "콜라보 캐릭터 그림 9(샘플)",
+   "Arte de personaje de colaboración 9 (muestra)",
+   "Artwork de personnage de collaboration 9 (échantillon)"
+  ],
+  "gal9": [
+   "聯乘角色圖 10（樣本）",
+   "聯乘角色圖 10（樣本）",
+   "联乘角色图 10（样本）",
+   "Collaboration character artwork 10 (sample)",
+   "コラボキャラクター絵10（サンプル）",
+   "콜라보 캐릭터 그림 10(샘플)",
+   "Arte de personaje de colaboración 10 (muestra)",
+   "Artwork de personnage de collaboration 10 (échantillon)"
+  ],
+  "gal10": [
+   "聯乘角色圖 11（樣本）",
+   "聯乘角色圖 11（樣本）",
+   "联乘角色图 11（样本）",
+   "Collaboration character artwork 11 (sample)",
+   "コラボキャラクター絵11（サンプル）",
+   "콜라보 캐릭터 그림 11(샘플)",
+   "Arte de personaje de colaboración 11 (muestra)",
+   "Artwork de personnage de collaboration 11 (échantillon)"
+  ],
+  "gal11": [
+   "聯乘角色圖 12（樣本）",
+   "聯乘角色圖 12（樣本）",
+   "联乘角色图 12（样本）",
+   "Collaboration character artwork 12 (sample)",
+   "コラボキャラクター絵12（サンプル）",
+   "콜라보 캐릭터 그림 12(샘플)",
+   "Arte de personaje de colaboración 12 (muestra)",
+   "Artwork de personnage de collaboration 12 (échantillon)"
+  ],
+  "gal12": [
+   "聯乘角色圖 13（樣本）",
+   "聯乘角色圖 13（樣本）",
+   "联乘角色图 13（样本）",
+   "Collaboration character artwork 13 (sample)",
+   "コラボキャラクター絵13（サンプル）",
+   "콜라보 캐릭터 그림 13(샘플)",
+   "Arte de personaje de colaboración 13 (muestra)",
+   "Artwork de personnage de collaboration 13 (échantillon)"
+  ],
+  "gal13": [
+   "聯乘角色圖 14（樣本）",
+   "聯乘角色圖 14（樣本）",
+   "联乘角色图 14（样本）",
+   "Collaboration character artwork 14 (sample)",
+   "コラボキャラクター絵14（サンプル）",
+   "콜라보 캐릭터 그림 14(샘플)",
+   "Arte de personaje de colaboración 14 (muestra)",
+   "Artwork de personnage de collaboration 14 (échantillon)"
+  ],
+  "gal14": [
+   "聯乘角色圖 15（樣本）",
+   "聯乘角色圖 15（樣本）",
+   "联乘角色图 15（样本）",
+   "Collaboration character artwork 15 (sample)",
+   "コラボキャラクター絵15（サンプル）",
+   "콜라보 캐릭터 그림 15(샘플)",
+   "Arte de personaje de colaboración 15 (muestra)",
+   "Artwork de personnage de collaboration 15 (échantillon)"
+  ],
+  "gal15": [
+   "聯乘角色圖 16（樣本）",
+   "聯乘角色圖 16（樣本）",
+   "联乘角色图 16（样本）",
+   "Collaboration character artwork 16 (sample)",
+   "コラボキャラクター絵16（サンプル）",
+   "콜라보 캐릭터 그림 16(샘플)",
+   "Arte de personaje de colaboración 16 (muestra)",
+   "Artwork de personnage de collaboration 16 (échantillon)"
+  ],
+  "gal16": [
+   "聯乘角色圖 17（樣本）",
+   "聯乘角色圖 17（樣本）",
+   "联乘角色图 17（样本）",
+   "Collaboration character artwork 17 (sample)",
+   "コラボキャラクター絵17（サンプル）",
+   "콜라보 캐릭터 그림 17(샘플)",
+   "Arte de personaje de colaboración 17 (muestra)",
+   "Artwork de personnage de collaboration 17 (échantillon)"
+  ],
+  "gal17": [
+   "聯乘角色圖 18（樣本）",
+   "聯乘角色圖 18（樣本）",
+   "联乘角色图 18（样本）",
+   "Collaboration character artwork 18 (sample)",
+   "コラボキャラクター絵18（サンプル）",
+   "콜라보 캐릭터 그림 18(샘플)",
+   "Arte de personaje de colaboración 18 (muestra)",
+   "Artwork de personnage de collaboration 18 (échantillon)"
+  ],
+  "gal18": [
+   "聯乘角色圖 19（樣本）",
+   "聯乘角色圖 19（樣本）",
+   "联乘角色图 19（样本）",
+   "Collaboration character artwork 19 (sample)",
+   "コラボキャラクター絵19（サンプル）",
+   "콜라보 캐릭터 그림 19(샘플)",
+   "Arte de personaje de colaboración 19 (muestra)",
+   "Artwork de personnage de collaboration 19 (échantillon)"
   ]
- }
+ },
+ "related": [
+  "collab:gm169"
+ ],
+ "images": [
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-652f910f96a8d12baa92db7cd667c558.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1745cf65f1c26de78b81516d0e6cddc4.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2cb8b8794efc0685ccb28e202691303e.webp",
+   "altKey": "gal3"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3ae4b1c2546b1ec9391a33fe321218b8.webp",
+   "altKey": "gal4"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d95adf8392b3cd9354e1cec79d93e773.webp",
+   "altKey": "gal5"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5acfa952334c4c01b750be669bfafa7a.webp",
+   "altKey": "gal6"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-271c015b16063fde1ea83e84ea658f12.webp",
+   "altKey": "gal7"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c1c145fb0960b5275aa2beb126078afc.webp",
+   "altKey": "gal8"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b23dbc92ff663e4324a437f6d5ae4e93.webp",
+   "altKey": "gal9"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a4760d6292cc5ffc10bc34285c2af602.webp",
+   "altKey": "gal10"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f65b387ba00559488c7a1b986533c01a.webp",
+   "altKey": "gal11"
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-97a0504a60a7edfd3f17b364eeaf1b9e.webp",
+   "altKey": "gal12"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1558c3c3738bdea58981c445be044a47.webp",
+   "altKey": "gal13"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0457660832112f5c28793623e0f17485.webp",
+   "altKey": "gal14"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1da2f25ecf9de3d2d0296c52589bcb83.webp",
+   "altKey": "gal15"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0a6677e4d16448c24547ffe189490bf0.webp",
+   "altKey": "gal16"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ef270fff742fa0e6e985b65ae1286a2c.webp",
+   "altKey": "gal17"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8b0b655ff20925124f883f1f731ef555.webp",
+   "altKey": "gal18"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 19,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-20"
 }
