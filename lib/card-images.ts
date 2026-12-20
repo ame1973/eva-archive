@@ -44,6 +44,30 @@ function withDims(imgTag: string, sizes: string): string {
 export function uncroppedCardImages(html: string): string {
   let out = html;
 
+  /* Four-still entries (episode guide: representative frame +
+     three supplementary stills) become a 2x2 quad grid of
+     equal cells instead of one large image over a 3-image
+     strip with an empty slot (Huan, 2026-12-20). The
+     representative caption moves below the grid. */
+  out = out.replace(
+    /<figure>\s*(<img\b[^>]*>)<figcaption>([\s\S]*?)<\/figcaption><\/figure>\s*<div class="imgstrip">((?:<img\b[^>]*>){3})<\/div>/g,
+    (_m, main: string, caption: string, strip: string) => {
+      const imgs = [main, ...strip.match(/<img\b[^>]*>/g)!];
+      const cells = imgs
+        .map((img) => {
+          const src = srcOf(img);
+          if (!src) return `<figure>${img}</figure>`;
+          return (
+            `<figure style="--img:url('${thumbUrl(src)}')">` +
+            withDims(img, IMG_SIZES.strip) +
+            '</figure>'
+          );
+        })
+        .join('');
+      return `<div class="quadgrid">${cells}</div><figcaption class="quadcap">${caption}</figcaption>`;
+    },
+  );
+
   /* Card covers: the first <img> of a people/codex/scene/staff
      card becomes a .coverimg figure carrying --img. Click
      behaviour is unchanged: wrapCardCovers still wraps the
