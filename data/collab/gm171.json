@@ -1,0 +1,846 @@
+{
+ "id": "gm171",
+ "category": "games",
+ "order": 874,
+ "regions": [
+  "jp"
+ ],
+ "search": "フィールズ Fields ビスティ Bisty e ゴジラ対エヴァンゲリオン WIND BURST スマパチ パチンコ 5D-IMPACT G-BATTLE RUSH 暴風ZONE 哥吉拉 福音戰士 柏青哥 2026 |cat.collab",
+ "searchIdx": 2017,
+ "unconfirmed": false,
+ "titleFallback": "柏青哥《e 哥吉拉對福音戰士～WIND BURST～》（2026）",
+ "images": [
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e3ff476ab916173e2a2f3b51d4f5f527.webp",
+   "alt": "《e 哥吉拉對福音戰士～WIND BURST～》主視覺",
+   "altKey": "alt",
+   "strip": 0
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c6934da154d41c48f1805cce2fa8a512.webp",
+   "alt": "官方遊戲流程圖",
+   "altKey": "gal1",
+   "strip": 1
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d9d9572a74ad139cacb7f4aae623b942.webp",
+   "alt": "G-BATTLE RUSH 雙模式說明圖",
+   "altKey": "gal2",
+   "strip": 1
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-547bde8ce1d965dd2444fa75be664a20.webp",
+   "alt": "各怪獸繼續期待度與出玉期待度圖",
+   "altKey": "gal3",
+   "strip": 1
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-07929ffbf7b06b46826dc78e18d0c6df.webp",
+   "alt": "蓋剛雷克斯急襲（繼續期待度約 90%）",
+   "altKey": "gal4",
+   "strip": 1
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d37a44fc163f1800ec641b4f099d475a.webp",
+   "alt": "G-BATTLE RUSH 對戰說明圖",
+   "altKey": "gal5",
+   "strip": 1
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74a76bda2c4f18c257e54cdb15c6ec18.webp",
+   "alt": "EX 遊戲數 +1 說明圖",
+   "altKey": "gal6",
+   "strip": 1
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fd3f94abcba471db00ae24b1d01c34b6.webp",
+   "alt": "暴風 ATTACK 出玉分配圖",
+   "altKey": "gal7",
+   "strip": 1
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3eab612c9fe0c47c2aa01235e13cca8.webp",
+   "alt": "出玉告知演出說明圖",
+   "altKey": "gal8",
+   "strip": 1
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5765fec6daa71e98bbb62ac0ac96fe57.webp",
+   "alt": "暴風 ZONE 說明圖",
+   "altKey": "gal9",
+   "strip": 1
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4df9f49635c6ee01924f23d21a7fa2e2.webp",
+   "alt": "專用筐體 5D-IMPACT 機台",
+   "altKey": "gal10",
+   "strip": 1
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-219d2c265fcc7ed56701626d3d9717c1.webp",
+   "alt": "通常時分配圖",
+   "altKey": "gal11",
+   "strip": 1
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-365e0c285aa6f1b61704a20847b164be.webp",
+   "alt": "暴風 ATTACK 分配圖",
+   "altKey": "gal12",
+   "strip": 1
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c3286714327c8df098da72bc44bf2bce.webp",
+   "alt": "對機械王者基多拉分配圖（繼續約 71%）",
+   "altKey": "gal13",
+   "strip": 1
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-340e3d2ee62d4c3b07d978001bd24b9a.webp",
+   "alt": "對黑多拉分配圖（繼續約 78%）",
+   "altKey": "gal14",
+   "strip": 1
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2b146a10ba4d843d61c403e96abd3045.webp",
+   "alt": "對戴斯特洛伊亞分配圖（繼續約 80%）",
+   "altKey": "gal15",
+   "strip": 1
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-15ab94d295df125c3f86f2f9bf1f6f37.webp",
+   "alt": "對太空哥吉拉分配圖（繼續約 74%）",
+   "altKey": "gal16",
+   "strip": 1
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8e310fe203b6d3d61a892ef3573d46b6.webp",
+   "alt": "對曼達分配圖（繼續約 81%）",
+   "altKey": "gal17",
+   "strip": 1
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4c808c38783bf9bbb467c467fe0384b0.webp",
+   "alt": "對蓋剛雷克斯分配圖（繼續約 90%）",
+   "altKey": "gal18",
+   "strip": 1
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7a97d894c837ae6ef1df96a79dffa24f.webp",
+   "alt": "官方規格表",
+   "altKey": "gal19",
+   "strip": 1
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2e69a9b37367f7b1480af811726c06bb.webp",
+   "alt": "機械王者基多拉",
+   "altKey": "gal20",
+   "strip": 1
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-31b15e75d6f9fc45409a670a491ccf58.webp",
+   "alt": "擬似真化 G 覺醒初號機",
+   "altKey": "gal21",
+   "strip": 1
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63f10439185531677d498645f28d8366.webp",
+   "alt": "官方角色圖：碇真嗣",
+   "altKey": "gal22",
+   "strip": 1
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dcb7cc257d9d86b08b6960a7ce61dc0a.webp",
+   "alt": "官方角色圖：綾波麗",
+   "altKey": "gal23",
+   "strip": 1
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ad4f9d610f1217f1fa0b551eca98a6af.webp",
+   "alt": "官方角色圖：式波・明日香・蘭格雷",
+   "altKey": "gal24",
+   "strip": 1
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa644f5288ebfe067cf9e2c5422b6f2b.webp",
+   "alt": "官方角色圖：真希波・瑪麗・伊拉絲多莉亞斯",
+   "altKey": "gal25",
+   "strip": 1
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-351ce70db0a95a7fbbd36f997df0afc0.webp",
+   "alt": "官方角色圖：葛城美里",
+   "altKey": "gal26",
+   "strip": 1
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cf2bc5191c59533da83c8fa88bcba202.webp",
+   "alt": "官方角色圖：赤木律子",
+   "altKey": "gal27",
+   "strip": 1
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c6ae7de021d7b0dce785b8b15c438393.webp",
+   "alt": "官方角色圖：碇源堂",
+   "altKey": "gal28",
+   "strip": 1
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d239c46248b1df062fb77a644650ee95.webp",
+   "alt": "官方角色圖：加持良治",
+   "altKey": "gal29",
+   "strip": 1
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2626d9bd82b74829b2bb1fb428571a1.webp",
+   "alt": "官方角色圖：渚薰",
+   "altKey": "gal30",
+   "strip": 1
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3a41b9c9c2697aedcdb549d0577a932.webp",
+   "alt": "官方角色圖：G 覺醒初號機",
+   "altKey": "gal31",
+   "strip": 1
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c0cc0276a7a937ee8d69ae323bcbcb09.webp",
+   "alt": "官方角色圖：初號機",
+   "altKey": "gal32",
+   "strip": 1
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-31455f785c28190fe363279715002299.webp",
+   "alt": "官方角色圖：零號機",
+   "altKey": "gal33",
+   "strip": 1
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-838daf0bf6efdf413b753293eca6eb3a.webp",
+   "alt": "官方角色圖：2 號機",
+   "altKey": "gal34",
+   "strip": 1
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-00d3eeb21fcadc70eaca2e1d045ac82a.webp",
+   "alt": "官方角色圖：8 號機",
+   "altKey": "gal35",
+   "strip": 1
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3f77d726fde5bf7eb00c63159ba5bc3e.webp",
+   "alt": "官方角色圖：福音戰士機體（官方角色圖）",
+   "altKey": "gal36",
+   "strip": 1
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-82ed41236d9828c04e0e752c62e45ff7.webp",
+   "alt": "官方角色圖：哥吉拉",
+   "altKey": "gal37",
+   "strip": 1
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-ce01310fa284c54f1204bf6a0350031c.webp",
+   "alt": "官方角色圖：怪獸（官方角色圖）",
+   "altKey": "gal38",
+   "strip": 1
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-780854f0afd3662bb747af7d974d4e29.webp",
+   "alt": "官方角色圖：黑多拉",
+   "altKey": "gal39",
+   "strip": 1
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-500eb1e0a20fb90916157b8e1c5e437a.webp",
+   "alt": "官方角色圖：曼達",
+   "altKey": "gal40",
+   "strip": 1
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e1a4c02a9901c0454d4e3c8b67f54a0b.webp",
+   "alt": "官方角色圖：太空哥吉拉",
+   "altKey": "gal41",
+   "strip": 1
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c732e254c46d65b44557a1509956fb11.webp",
+   "alt": "官方角色圖：戴斯特洛伊亞",
+   "altKey": "gal42",
+   "strip": 1
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1506a484684486448943faf3fbecbf3e.webp",
+   "alt": "官方角色圖：蓋剛雷克斯",
+   "altKey": "gal43",
+   "strip": 1
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e08634004e486284c7b093a80dcfbcad.webp",
+   "alt": "官方角色圖：機械哥吉拉系怪獸（官方角色圖）",
+   "altKey": "gal44",
+   "strip": 1
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-15327d904584cbd36c098475b0234219.webp",
+   "alt": "導入紀念活動主圖（12 月 16 日至 31 日）",
+   "altKey": "gal45",
+   "strip": 1
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c7c86ade52cae4879a3b780b2103708b.webp",
+   "alt": "導入紀念活動獎品圖",
+   "altKey": "gal46",
+   "strip": 1
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://www.tsuburaya-fields.co.jp/ir/j/files/press/2026/press_20260901a.pdf",
+   "label": "円谷フィールズホールディングス株式会社",
+   "publishedAt": "2026-09-01"
+  },
+  {
+   "href": "https://www.eva-project.jp/e_godzilla_vs_eva_windburst/",
+   "label": "フィールズ公式機種サイト",
+   "publishedAt": null
+  },
+  {
+   "href": "https://www.youtube.com/watch?v=mshFfRDvyWA",
+   "label": "フィールズ公式YouTube（プロモーションムービー第2弾）",
+   "publishedAt": null
+  },
+  {
+   "href": "https://www.eva-project.jp/e_godzilla_vs_eva_windburst/cp/",
+   "label": "フィールズ公式導入記念キャンペーン",
+   "publishedAt": null
+  }
+ ],
+ "publishedAt": "2026-09-01",
+ "publishedStatus": "provisional",
+ "addedAt": "2026-12-20",
+ "eventPeriod": null,
+ "releaseAt": "2026-12-21",
+ "coverage": {
+  "sourceImages": 47,
+  "detailsChecked": true,
+  "imagesOmitted": "Official machine site raw HTML checked 2026-12-20: title/background/logo/link-banner component images are site chrome and excluded; img-kv_pc.jpg is the same key visual as ogp_1.jpg without the title overlay (near-duplicate, titled version kept); campaign cp/img/ogp.png is a composite of cp top+prize images (near-duplicate, both components kept). Press-release PDF carries no distinct item image beyond the key visual."
+ },
+ "related": [
+  "news:e-godzilla-vs-evangelion-wind-burst-20260901",
+  "collab:gm14"
+ ],
+ "i18n": {
+  "t": [
+   "柏青哥《e 哥吉拉對福音戰士～WIND BURST～》（2026）",
+   "柏青哥《e 哥吉拉對福音戰士～WIND BURST～》（2026）",
+   "柏青哥《e 哥吉拉对福音战士～WIND BURST～》（2026）",
+   "Pachinko e Godzilla vs Evangelion ~WIND BURST~ (2026)",
+   "パチンコ『e ゴジラ対エヴァンゲリオン～WIND BURST～』（2026）",
+   "파친코 e 고질라 대 에반게리온 ~WIND BURST~ (2026)",
+   "Pachinko e Godzilla vs Evangelion ~WIND BURST~ (2026)",
+   "Pachinko e Godzilla vs Evangelion ~WIND BURST~ (2026)"
+  ],
+  "o": [
+   "Fields × Bisty",
+   "Fields × Bisty",
+   "Fields × Bisty",
+   "Fields × Bisty",
+   "フィールズ×ビスティ",
+   "필즈 × Bisty",
+   "Fields × Bisty",
+   "Fields × Bisty"
+  ],
+  "s": [
+   "圓谷 Fields Holdings 於 2026 年 9 月 1 日公布，子公司 Fields 以 Bisty 品牌推出智能柏青哥《e 哥吉拉對福音戰士～WIND BURST～》，距 2024 年 12 月前作約兩年；官方其後確認 12 月 21 日起全國導入，專用筐體 5D-IMPACT、新基準 ST「G-BATTLE RUSH」，圖柄揃い約 1/399、TOTAL 繼續期待度約 80.5%。",
+   "圓谷 Fields Holdings 於 2026 年 9 月 1 日公布，子公司 Fields 以 Bisty 品牌推出智能柏青哥《e 哥吉拉對福音戰士～WIND BURST～》，距 2024 年 12 月前作約兩年；官方其後確認 12 月 21 日起全國導入，專用筐體 5D-IMPACT、新基準 ST「G-BATTLE RUSH」，圖柄揃い約 1/399、TOTAL 繼續期待度約 80.5%。",
+   "圆谷 Fields Holdings 于 2026 年 9 月 1 日公布，子公司 Fields 以 Bisty 品牌推出智能柏青哥《e 哥吉拉对福音战士～WIND BURST～》，距 2024 年 12 月前作约两年；官方其后确认 12 月 21 日起全国导入，专用筐体 5D-IMPACT、新基准 ST「G-BATTLE RUSH」，图柄揃い约 1/399、TOTAL 继续期待度约 80.5%。",
+   "Tsuburaya Fields Holdings announced on 1 September 2026 that subsidiary Fields will release the smart pachinko machine e Godzilla vs Evangelion ~WIND BURST~ under the Bisty brand, about two years after the December 2024 predecessor. Official materials later confirmed nationwide introduction from 21 December, the dedicated 5D-IMPACT cabinet, the new-standard ST G-BATTLE RUSH, symbol probability of about 1/399 and total continuation expectation of about 80.5%.",
+   "円谷フィールズホールディングスは2026年9月1日、子会社フィールズがビスティブランドでスマートパチンコ『e ゴジラ対エヴァンゲリオン～WIND BURST～』を発売すると発表。2024年12月の前作から約2年ぶりで、公式資料では12月21日導入開始、専用筐体5D-IMPACT、新基準ST「G-BATTLE RUSH」、図柄揃い約1/399、TOTAL継続期待度約80.5%が確認できる。",
+   "츠부라야 필즈 홀딩스는 2026년 9월 1일 자회사 필즈가 Bisty 브랜드로 스마트 파친코 e 고질라 대 에반게리온 ~WIND BURST~를 발매한다고 발표했다. 2024년 12월 전작 이후 약 2년 만이며, 공식 자료에서 12월 21일 도입, 전용 케이스 5D-IMPACT, 신기준 ST G-BATTLE RUSH, 도병 확률 약 1/399, TOTAL 지속 기대도 약 80.5%가 확인된다.",
+   "Tsuburaya Fields Holdings anunció el 1 de septiembre de 2026 que su filial Fields lanzará la máquina de pachinko inteligente e Godzilla vs Evangelion ~WIND BURST~ bajo la marca Bisty, unos dos años después de la anterior de diciembre de 2024. El material oficial confirmó después la introducción nacional desde el 21 de diciembre, el mueble 5D-IMPACT, el ST de nuevo estándar G-BATTLE RUSH, probabilidad de símbolos de aprox. 1/399 y continuación total de aprox. 80,5 %.",
+   "Tsuburaya Fields Holdings a annoncé le 1er septembre 2026 que sa filiale Fields sortirait la machine de pachinko intelligente e Godzilla vs Evangelion ~WIND BURST~ sous la marque Bisty, environ deux ans après le modèle de décembre 2024. Les documents officiels ont ensuite confirmé une introduction nationale dès le 21 décembre, le meuble 5D-IMPACT, le ST nouvelle norme G-BATTLE RUSH, une probabilité de symboles d'environ 1/399 et une continuation totale d'environ 80,5 %."
+  ],
+  "p": [
+   "<h4>概要</h4><p>圓谷 Fields Holdings（總部東京都澀谷區）2026 年 9 月 1 日公布，連結子公司 Fields 將發售柏青哥新機《e 哥吉拉對福音戰士～WIND BURST～》，銷售品牌為 Bisty，屬智能柏青哥（スマパチ）。公告稱此為 2024 年 12 月導入的《e 哥吉拉對福音戰士 Second Impact G 破壞神覺醒》約兩年後，柏青哥聯乘再度啟動；原定 2026 年 12 月起在全國柏青哥店供遊玩。Fields 官方宣傳影片其後確認 2026 年 12 月 21 日（星期一）起順次導入，專用筐體名為「5D-IMPACT」，搭載新基準 ST「G-BATTLE RUSH」。</p><h4>故事與樂曲</h4><p>官方故事影片稱本機描寫 2026 年 9 月 30 日公開的《L 柏青嫂 哥吉拉對福音戰士 2》之後、只在本機展開的故事：短暫和平之際，太空哥吉拉自宇宙來襲，怪獸群猛攻地球，真嗣能否救地球與麗成為主軸。官方 WEB CM 確認搭載 AiNA THE END 的《Retire》，並首次公開使用其 LIVE 映像的 WEB CM。</p><h4>規格與遊戲性</h4><p>官方規格表：圖柄揃い確率約 1/399、RUSH 突入率約 50.3%、圖柄揃い時出玉 ALL 1,500 個、賞球 1＆1＆5＆1＆15、ST 回數 30 回＋α、繼續期待度（勝率）約 71%～約 90%、暴風 ATTACK 出玉 1,500～7,500 個、TOTAL 繼續期待度約 80.5%（RUSH 平均繼續率約 78% 與暴風 ZONE 拉回率約 14.8% 合算）。通常時 3・7 揃い進入 G 覺醒 BONUS 1,500 個並幾乎確定突入 RUSH；其他圖柄為 G-BONUS 1,500 個後進入暴風挑戰，成功進入 G-BATTLE RUSH；另可經 Charge 突入。通常時分配：1,500 個回通常約 49.7%、1,500 個 ST 30 回＋α 約 49.7%、300 個（Charge 突入）約 0.6%。G-BATTLE RUSH 開始時告知對手怪獸，繼續與出玉期待度隨怪獸變化：機械王者基多拉約 71%（暴風 ATTACK 約 40%）、太空哥吉拉約 74%（約 35%）、黑多拉約 78%（約 30%）、戴斯特洛伊亞約 80%（約 50%，初回必為戴斯特洛伊亞）、曼達約 81%（約 25%）、蓋剛雷克斯急襲約 90%（約 61%）。對戰中 ST 30 回＋α，聽牌時保留會 Charge，怪獸各有弱點；聽牌落空時 EX 遊戲數 +1，ST 剩餘歸零時 EX 發動。暴風 ATTACK 把保留 Charge 至 5 個，分配為 1,500 個約 14%、3,000 個約 35%、4,500 個約 34%、6,000 個約 15%、7,500 個約 2%（含特圖 2 當該變動與保留 4 個的期待值），4,500 個以上佔一半以上；出玉告知演出有勝利角色通常、勝利角色機會、暴風 ATTACK EX、薰共 4 種。RUSH 結束後必入 40 回 CZ「暴風 ZONE」（左打消化）：圖柄揃い約 1/249（含 C 時短當選），圖柄揃い時 RUSH 突入率約 69%。機台附完整（コンプリート）功能；官方註明不依液晶指示可能無法以本來性能遊玩，大當以 V 入賞為限，ST 即時短，出玉為払い出し。</p><h4>導入紀念活動</h4><p>Fields 主辦導入紀念活動，官方主圖標示 2026 年 12 月 16 日 12:00 至 12 月 31 日 23:59。追蹤並轉發指定貼文，抽 30 名送原創 QUO 卡 3,000 日圓；W 機會以指定主題標籤引用貼文，抽 5 名送與「暴風拉桿」相關的家電套裝。參加須年滿 18 歲、居於日本並使用公開 X 帳號；公司及活動關係者不可參加，期間不可更改 X ID，多帳號參加會取消資格。中獎者以官方帳號私訊通知，獎品只寄日本國內，不可轉讓或轉售；活動期間、獎品與參加方法可能未預告變更。</p><h4>相關資訊</h4><p>官方機種站：<a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/\">eva-project.jp/e_godzilla_vs_eva_windburst</a>；活動頁：<a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/cp/\">導入紀念活動</a>。公告另列《福音戰士》官方站與哥吉拉對福音戰士特設站作參考。導入日期以各店公告為準。</p>",
+   "<h4>概要</h4><p>圓谷 Fields Holdings（總部東京都澀谷區）2026 年 9 月 1 日公布，連結子公司 Fields 將發售柏青哥新機《e 哥吉拉對福音戰士～WIND BURST～》，銷售品牌為 Bisty，屬智能柏青哥（スマパチ）。公告稱此為 2024 年 12 月導入的《e 哥吉拉對福音戰士 Second Impact G 破壞神覺醒》約兩年後，柏青哥聯乘再度啟動；原定 2026 年 12 月起在全國柏青哥店供遊玩。Fields 官方宣傳影片其後確認 2026 年 12 月 21 日（星期一）起順次導入，專用筐體名為「5D-IMPACT」，搭載新基準 ST「G-BATTLE RUSH」。</p><h4>故事與樂曲</h4><p>官方故事影片稱本機描寫 2026 年 9 月 30 日公開的《L 柏青嫂 哥吉拉對福音戰士 2》之後、只在本機展開的故事：短暫和平之際，太空哥吉拉自宇宙來襲，怪獸群猛攻地球，真嗣能否救地球與麗成為主軸。官方 WEB CM 確認搭載 AiNA THE END 的《Retire》，並首次公開使用其 LIVE 映像的 WEB CM。</p><h4>規格與遊戲性</h4><p>官方規格表：圖柄揃い確率約 1/399、RUSH 突入率約 50.3%、圖柄揃い時出玉 ALL 1,500 個、賞球 1＆1＆5＆1＆15、ST 回數 30 回＋α、繼續期待度（勝率）約 71%～約 90%、暴風 ATTACK 出玉 1,500～7,500 個、TOTAL 繼續期待度約 80.5%（RUSH 平均繼續率約 78% 與暴風 ZONE 拉回率約 14.8% 合算）。通常時 3・7 揃い進入 G 覺醒 BONUS 1,500 個並幾乎確定突入 RUSH；其他圖柄為 G-BONUS 1,500 個後進入暴風挑戰，成功進入 G-BATTLE RUSH；另可經 Charge 突入。通常時分配：1,500 個回通常約 49.7%、1,500 個 ST 30 回＋α 約 49.7%、300 個（Charge 突入）約 0.6%。G-BATTLE RUSH 開始時告知對手怪獸，繼續與出玉期待度隨怪獸變化：機械王者基多拉約 71%（暴風 ATTACK 約 40%）、太空哥吉拉約 74%（約 35%）、黑多拉約 78%（約 30%）、戴斯特洛伊亞約 80%（約 50%，初回必為戴斯特洛伊亞）、曼達約 81%（約 25%）、蓋剛雷克斯急襲約 90%（約 61%）。對戰中 ST 30 回＋α，聽牌時保留會 Charge，怪獸各有弱點；聽牌落空時 EX 遊戲數 +1，ST 剩餘歸零時 EX 發動。暴風 ATTACK 把保留 Charge 至 5 個，分配為 1,500 個約 14%、3,000 個約 35%、4,500 個約 34%、6,000 個約 15%、7,500 個約 2%（含特圖 2 當該變動與保留 4 個的期待值），4,500 個以上佔一半以上；出玉告知演出有勝利角色通常、勝利角色機會、暴風 ATTACK EX、薰共 4 種。RUSH 結束後必入 40 回 CZ「暴風 ZONE」（左打消化）：圖柄揃い約 1/249（含 C 時短當選），圖柄揃い時 RUSH 突入率約 69%。機台附完整（コンプリート）功能；官方註明不依液晶指示可能無法以本來性能遊玩，大當以 V 入賞為限，ST 即時短，出玉為払い出し。</p><h4>導入紀念活動</h4><p>Fields 主辦導入紀念活動，官方主圖標示 2026 年 12 月 16 日 12:00 至 12 月 31 日 23:59。追蹤並轉發指定貼文，抽 30 名送原創 QUO 卡 3,000 日圓；W 機會以指定主題標籤引用貼文，抽 5 名送與「暴風拉桿」相關的家電套裝。參加須年滿 18 歲、居於日本並使用公開 X 帳號；公司及活動關係者不可參加，期間不可更改 X ID，多帳號參加會取消資格。中獎者以官方帳號私訊通知，獎品只寄日本國內，不可轉讓或轉售；活動期間、獎品與參加方法可能未預告變更。</p><h4>相關資訊</h4><p>官方機種站：<a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/\">eva-project.jp/e_godzilla_vs_eva_windburst</a>；活動頁：<a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/cp/\">導入紀念活動</a>。公告另列《福音戰士》官方站與哥吉拉對福音戰士特設站作參考。導入日期以各店公告為準。</p>",
+   "<h4>概要</h4><p>圆谷 Fields Holdings（总部东京都涩谷区）2026 年 9 月 1 日公布，连结子公司 Fields 将发售柏青哥新机《e 哥吉拉对福音战士～WIND BURST～》，销售品牌为 Bisty，属智能柏青哥（スマパチ）。公告称此为 2024 年 12 月导入的《e 哥吉拉对福音战士 Second Impact G 破坏神觉醒》约两年后，柏青哥联乘再度启动；原定 2026 年 12 月起在全国柏青哥店供游玩。Fields 官方宣传影片其后确认 2026 年 12 月 21 日（星期一）起顺次导入，专用筐体名为「5D-IMPACT」，搭载新基准 ST「G-BATTLE RUSH」。</p><h4>故事与乐曲</h4><p>官方故事影片称本机描写 2026 年 9 月 30 日公开的《L 柏青嫂 哥吉拉对福音战士 2》之后、只在本机展开的故事：短暂和平之际，太空哥吉拉自宇宙来袭，怪兽群猛攻地球，真嗣能否救地球与丽成为主轴。官方 WEB CM 确认搭载 AiNA THE END 的《Retire》，并首次公开使用其 LIVE 映像的 WEB CM。</p><h4>规格与游戏性</h4><p>官方规格表：图柄揃い确率约 1/399、RUSH 突入率约 50.3%、图柄揃い时出玉 ALL 1,500 个、赏球 1＆1＆5＆1＆15、ST 回数 30 回＋α、继续期待度（胜率）约 71%～约 90%、暴风 ATTACK 出玉 1,500～7,500 个、TOTAL 继续期待度约 80.5%（RUSH 平均继续率约 78% 与暴风 ZONE 拉回率约 14.8% 合算）。通常时 3・7 揃い进入 G 觉醒 BONUS 1,500 个并几乎确定突入 RUSH；其他图柄为 G-BONUS 1,500 个后进入暴风挑战，成功进入 G-BATTLE RUSH；另可经 Charge 突入。通常时分配：1,500 个回通常约 49.7%、1,500 个 ST 30 回＋α 约 49.7%、300 个（Charge 突入）约 0.6%。G-BATTLE RUSH 开始时告知对手怪兽，继续与出玉期待度随怪兽变化：机械王者基多拉约 71%（暴风 ATTACK 约 40%）、太空哥吉拉约 74%（约 35%）、黑多拉约 78%（约 30%）、戴斯特洛伊亚约 80%（约 50%，初回必为戴斯特洛伊亚）、曼达约 81%（约 25%）、盖刚雷克斯急袭约 90%（约 61%）。对战中 ST 30 回＋α，听牌时保留会 Charge，怪兽各有弱点；听牌落空时 EX 游戏数 +1，ST 剩余归零时 EX 发动。暴风 ATTACK 把保留 Charge 至 5 个，分配为 1,500 个约 14%、3,000 个约 35%、4,500 个约 34%、6,000 个约 15%、7,500 个约 2%（含特图 2 当该变动与保留 4 个的期待值），4,500 个以上占一半以上；出玉告知演出有胜利角色通常、胜利角色机会、暴风 ATTACK EX、薰共 4 种。RUSH 结束后必入 40 回 CZ「暴风 ZONE」（左打消化）：图柄揃い约 1/249（含 C 时短当选），图柄揃い时 RUSH 突入率约 69%。机台附完整（コンプリート）功能；官方注明不依液晶指示可能无法以本来性能游玩，大当以 V 入赏为限，ST 即时短，出玉为払い出し。</p><h4>导入纪念活动</h4><p>Fields 主办导入纪念活动，官方主图标示 2026 年 12 月 16 日 12:00 至 12 月 31 日 23:59。追踪并转发指定贴文，抽 30 名送原创 QUO 卡 3,000 日圆；W 机会以指定主题标签引用贴文，抽 5 名送与「暴风拉杆」相关的家电套装。参加须年满 18 岁、居于日本并使用公开 X 帐号；公司及活动关系者不可参加，期间不可更改 X ID，多帐号参加会取消资格。中奖者以官方帐号私讯通知，奖品只寄日本国内，不可转让或转售；活动期间、奖品与参加方法可能未预告变更。</p><h4>相关资讯</h4><p>官方机种站：<a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/\">eva-project.jp/e_godzilla_vs_eva_windburst</a>；活动页：<a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/cp/\">导入纪念活动</a>。公告另列《福音战士》官方站与哥吉拉对福音战士特设站作参考。导入日期以各店公告为准。</p>",
+   "<h4>Overview</h4><p>On 1 September 2026 Tsuburaya Fields Holdings (Shibuya, Tokyo) announced that consolidated subsidiary Fields would release the pachinko machine e Godzilla vs Evangelion ~WIND BURST~ under the Bisty sales brand as a smart pachinko machine. The release restarts the pachinko collaboration about two years after e Godzilla vs Evangelion Second Impact G, introduced in December 2024, and was planned for pachinko halls nationwide from December 2026. Fields' official promotional video later confirmed introduction from Monday 21 December 2026, the dedicated 5D-IMPACT cabinet and the new-standard ST G-BATTLE RUSH.</p><h4>Story and song</h4><p>The official story video presents an original story following L Pachislot Godzilla vs Evangelion 2 (story video released 30 September 2026): during a brief peace, SpaceGodzilla arrives from space and monsters assault Earth, leaving whether Shinji can save Earth and Rei as the central question. The official web commercial confirms AiNA THE END's Retire as a featured song, with live footage shown for the first time.</p><h4>Specifications and gameplay</h4><p>Official specifications: symbol probability about 1/399, RUSH entry about 50.3%, all symbol wins pay 1,500 balls, prize balls 1&amp;1&amp;5&amp;1&amp;15, ST 30+alpha spins, continuation expectation (win rate) about 71–90%, Storm Attack 1,500–7,500 balls, and total continuation expectation about 80.5% (RUSH average about 78% plus Storm Zone return about 14.8%). In normal play, 3/7 symbols give G-Awakening Bonus 1,500 and near-certain RUSH entry; other symbols give G-Bonus 1,500 then Storm Challenge, success entering G-BATTLE RUSH; entry via Charge is also possible. Normal distribution: 1,500 back to normal about 49.7%, 1,500 with ST 30+alpha about 49.7%, 300 via Charge about 0.6%. The opposing monster is announced at RUSH start and changes continuation/payout expectations: Mecha-King Ghidorah about 71% (Storm Attack about 40%), SpaceGodzilla about 74% (35%), Hedorah about 78% (30%), Destoroyah about 80% (50%; always first), Manda about 81% (25%), and Gigan Rex ambush about 90% (61%). Battles run ST 30+alpha, holds charge on reaches, and each monster has a weakness; a missed reach adds +1 EX game, activated when ST reaches zero. Storm Attack charges five holds: 1,500 about 14%, 3,000 about 35%, 4,500 about 34%, 6,000 about 15%, 7,500 about 2% (expected value including the current special-symbol-2 spin and four holds), with over half at 4,500+. Four payout-announcement presentations exist. After RUSH, play always enters the 40-spin Storm Zone CZ (left shooting): symbol probability about 1/249 including C time-shortening wins, and about 69% RUSH entry on a symbol win. The machine has a complete function; official notes say ignoring LCD instructions may prevent intended performance, jackpots require V entry, ST means time-shortening, and payouts are balls paid out.</p><h4>Introduction campaign</h4><p>Fields' introduction campaign key image gives 16 December 2026 12:00 to 31 December 23:59. Following and reposting the designated post enters a draw for one of 30 original 3,000-yen QUO cards; the W Chance quote-post with the designated hashtag draws five appliance sets themed on the Storm Lever. Entrants must be 18 or older, live in Japan and use a public X account; company/campaign staff are excluded, X IDs must not change during the period, and multiple accounts void eligibility. Winners are notified by DM, prizes ship within Japan only and may not be transferred or resold; period, prizes and entry method may change without notice.</p><h4>Links</h4><p>Official machine site: <a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/\">eva-project.jp/e_godzilla_vs_eva_windburst</a>; campaign: <a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/cp/\">introduction campaign</a>. The announcement also references the Evangelion official site and the Godzilla vs Evangelion special site. Check each hall for its introduction date.</p>",
+   "<h4>概要</h4><p>円谷フィールズホールディングス（東京都渋谷区）は2026年9月1日、連結子会社フィールズが販売ブランド・ビスティでパチンコ新機種『e ゴジラ対エヴァンゲリオン～WIND BURST～』をスマートパチンコ機として発売すると発表した。2024年12月導入の『e ゴジラ対エヴァンゲリオン セカンドインパクト G 破壊神覚醒』から約2年ぶりの再始動で、2026年12月より全国のパチンコホールでの遊技が予定された。フィールズ公式プロモーションムービーでは2026年12月21日（月）導入開始、専用筐体『5D-IMPACT』、新基準ST「G-BATTLE RUSH」が確認できる。</p><h4>ストーリーと楽曲</h4><p>公式ストーリー映像は、2026年9月30日公開の『Lパチスロ ゴジラ対エヴァンゲリオン2』のその後を描く本機限定ストーリー。束の間の平穏の中、宇宙からスペースゴジラが襲来し怪獣たちが地球を猛攻、シンジが地球とレイを救えるかが軸となる。公式WEB CMでは搭載楽曲アイナ・ジ・エンド「Retire」と、そのLIVE映像の初解禁が確認できる。</p><h4>スペックとゲーム性</h4><p>公式スペック：図柄揃い確率約1/399、RUSH突入率約50.3%、図柄揃い時出玉ALL1500個、賞球1＆1＆5＆1＆15、ST回数30回+α、継続期待度（勝率）約71%～約90%、暴風アタック出玉1500個～7500個、TOTAL継続期待度約80.5%（RUSH平均継続率約78%と暴風ZONE引き戻し率約14.8%の合算）。通常時3・7揃いはG覚醒BONUS1500個でRUSH突入濃厚、それ以外はG-BONUS1500個後に暴風チャレンジ、成功でG-BATTLE RUSHへ。チャージからの突入もある。通常時振り分けは1500個通常へ約49.7%、1500個ST30回+α約49.7%、300個（チャージ突入）約0.6%。G-BATTLE RUSH開始時に対戦怪獣が告知され継続・出玉期待度が変化する：メカキングギドラ約71%（暴風アタック約40%）、スペースゴジラ約74%（約35%）、ヘドラ約78%（約30%）、デストロイア約80%（約50%、初回は必ずデストロイア）、マンダ約81%（約25%）、ガイガンレクス急襲約90%（約61%）。ST30回+αでリーチ時に保留をチャージし怪獣ごとに弱点がある。リーチが外れるとEXゲーム数+1、ST残りゼロでEX発動。暴風アタックは保留5個チャージで1500個約14%、3000個約35%、4500個約34%、6000個約15%、7500個約2%（特図2当該変動と保留4個含む期待値）、4500個超が半分以上。出玉告知演出は勝利キャラノーマル／チャンス、暴風アタックEX、カヲルの4種類。RUSH終了後は必ずCZ40回「暴風ZONE」（左打ち消化）へ入り、図柄揃い約1/249（C時短当り含む）、図柄揃い時RUSH突入率約69%。コンプリート機能搭載。液晶表示に従わない場合本来の性能で遊技できない場合があり、大当りはV入賞に限る、ST＝時短、出玉は払い出しと注記される。</p><h4>導入記念キャンペーン</h4><p>フィールズ主催の導入記念キャンペーンは公式主図で2026年12月16日12:00～12月31日23:59。公式アカウントをフォローし指定投稿をリポストするとオリジナルQUOカード3000円分が合計30名に、Wチャンスは指定ハッシュタグで引用投稿すると「暴風レバー」にちなんだ家電セットが合計5名に当たる。18歳未満不可、日本国内在住・公開Xアカウントが必要で、関係者は応募不可、期間中のID変更不可、複数アカウントは無効。当選連絡はDM、発送は日本国内のみ、譲渡・転売禁止。期間・賞品・応募方法は予告なく変更される場合がある。</p><h4>関連情報</h4><p>公式機種サイト：<a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/\">eva-project.jp/e_godzilla_vs_eva_windburst</a>、キャンペーン：<a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/cp/\">導入記念キャンペーン</a>。発表ではエヴァンゲリオン公式サイトとゴジラ対エヴァンゲリオン特設サイトも参考として挙げられた。導入日は各ホールの告知を確認。</p>",
+   "<h4>개요</h4><p>츠부라야 필즈 홀딩스(도쿄도 시부야구)는 2026년 9월 1일 연결 자회사 필즈가 판매 브랜드 Bisty로 파친코 신기종 e 고질라 대 에반게리온 ~WIND BURST~를 스마트 파친코로 발매한다고 발표했다. 2024년 12월 도입된 전작 이후 약 2년 만의 재시동으로, 2026년 12월부터 전국 파친코 홀에서 즐길 예정이었다. 필즈 공식 프로모션 영상에서는 2026년 12월 21일(월) 도입 시작, 전용 케이스 5D-IMPACT, 신기준 ST G-BATTLE RUSH가 확인된다.</p><h4>스토리와 악곡</h4><p>공식 스토리 영상은 2026년 9월 30일 공개된 L파치슬로 고질라 대 에반게리온 2의 이후를 그리는 본 기종 전용 스토리다. 짧은 평화 속에 스페이스고질라가 우주에서 습격하고 괴수들이 지구를 맹공하며, 신지가 지구와 레이를 구할 수 있는지가 축이다. 공식 WEB CM에서는 탑재곡 AiNA THE END의 Retire와 그 LIVE 영상의 첫 공개가 확인된다.</p><h4>스펙과 게임성</h4><p>공식 스펙: 도병 확률 약 1/399, RUSH 돌입률 약 50.3%, 도병 시 출옥 ALL 1,500개, 상구 1&1&5&1&15, ST 30회+α, 지속 기대도(승률) 약 71~90%, 폭풍 어택 1,500~7,500개, TOTAL 지속 기대도 약 80.5%(RUSH 평균 약 78%와 폭풍 ZONE 복귀 약 14.8% 합산). 통상 시 3·7 도병은 G각성 BONUS 1,500개로 RUSH 돌입이 유력하고, 그 외는 G-BONUS 1,500개 후 폭풍 챌린지 성공 시 G-BATTLE RUSH로 간다. 차지 돌입도 있다. 통상 분배는 1,500개 통상 복귀 약 49.7%, 1,500개 ST 30회+α 약 49.7%, 300개(차지) 약 0.6%. RUSH 시작 시 상대 괴수가 고지되며 지속·출옥 기대도가 변한다: 메카킹기도라 약 71%(폭풍 어택 약 40%), 스페이스고질라 약 74%(35%), 헤도라 약 78%(30%), 데스토로이아 약 80%(50%, 첫 회는 반드시 데스토로이아), 만다 약 81%(25%), 가이간렉스 급습 약 90%(61%). ST 30회+α에서 리치 시 보류를 차지하고 괴수마다 약점이 있다. 리치가 빗나가면 EX 게임 수 +1, ST가 0이 되면 EX 발동. 폭풍 어택은 보류 5개 차지로 1,500개 약 14%, 3,000개 약 35%, 4,500개 약 34%, 6,000개 약 15%, 7,500개 약 2%(특도2 해당 변동과 보류 4개 포함 기대값), 4,500개 초과가 절반 이상이다. 출옥 고지 연출은 승리 캐릭터 노멀/찬스, 폭풍 어택 EX, 카오루 4종. RUSH 종료 후에는 반드시 40회 CZ 폭풍 ZONE(좌타 소화)에 들어가며 도병 약 1/249(C시단 당첨 포함), 도병 시 RUSH 돌입률 약 69%. 컴플리트 기능 탑재. 액정 지시를 따르지 않으면 본래 성능으로 즐길 수 없을 수 있고, 대당은 V입상에 한하며 ST는 시단, 출옥은 지급 기준이라고 주기된다.</p><h4>도입 기념 캠페인</h4><p>필즈 주최 도입 기념 캠페인은 공식 메인 이미지 기준 2026년 12월 16일 12:00~12월 31일 23:59. 공식 계정을 팔로우하고 지정 게시물을 리포스트하면 오리지널 QUO 카드 3,000엔분이 총 30명에게, W찬스는 지정 해시태그로 인용 게시하면 폭풍 레버에서 착안한 가전 세트가 총 5명에게 당첨된다. 18세 미만 불가, 일본 거주·공개 X 계정 필요, 관계자 응모 불가, 기간 중 ID 변경 불가, 복수 계정 무효. 당첨 연락은 DM, 발송은 일본 국내만, 양도·전매 금지. 기간·경품·응모 방법은 예고 없이 변경될 수 있다.</p><h4>관련 정보</h4><p>공식 기종 사이트: <a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/\">eva-project.jp/e_godzilla_vs_eva_windburst</a>, 캠페인: <a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/cp/\">도입 기념 캠페인</a>. 발표에서는 에반게리온 공식 사이트와 고질라 대 에반게리온 특설 사이트도 참고로 제시됐다. 도입일은 각 홀 공지를 확인.</p>",
+   "<h4>Resumen</h4><p>El 1 de septiembre de 2026, Tsuburaya Fields Holdings (Shibuya, Tokio) anunció que su filial Fields lanzaría la máquina de pachinko e Godzilla vs Evangelion ~WIND BURST~ bajo la marca Bisty como pachinko inteligente. Reinicia la colaboración unos dos años después de la máquina introducida en diciembre de 2024 y estaba prevista en salas de todo Japón desde diciembre de 2026. El vídeo promocional oficial de Fields confirmó después la introducción desde el lunes 21 de diciembre de 2026, el mueble dedicado 5D-IMPACT y el ST de nuevo estándar G-BATTLE RUSH.</p><h4>Historia y canción</h4><p>El vídeo oficial de historia presenta una historia exclusiva posterior a L Pachislot Godzilla vs Evangelion 2 (vídeo del 30 de septiembre de 2026): en una breve paz, SpaceGodzilla llega del espacio y los monstruos asaltan la Tierra; la cuestión es si Shinji puede salvar la Tierra y a Rei. El anuncio web oficial confirma Retire de AiNA THE END, con imágenes en directo mostradas por primera vez.</p><h4>Especificaciones y juego</h4><p>Especificaciones oficiales: probabilidad de símbolos aprox. 1/399, entrada a RUSH aprox. 50,3 %, todos los símbolos pagan 1.500 bolas, premios 1&amp;1&amp;5&amp;1&amp;15, ST 30+alfa, continuación aprox. 71–90 %, Storm Attack 1.500–7.500 bolas y continuación total aprox. 80,5 % (media RUSH aprox. 78 % más retorno Storm Zone aprox. 14,8 %). En juego normal, 3/7 da G-Awakening Bonus 1.500 y entrada casi segura; otros símbolos dan G-Bonus 1.500 y Storm Challenge, cuyo éxito entra en G-BATTLE RUSH; también hay entrada por Charge. Distribución normal: 1.500 y vuelta a normal aprox. 49,7 %, 1.500 con ST aprox. 49,7 %, 300 por Charge aprox. 0,6 %. El monstruo rival se anuncia al inicio y cambia las expectativas: Mecha-King Ghidorah aprox. 71 % (Storm Attack 40 %), SpaceGodzilla 74 % (35 %), Hedorah 78 % (30 %), Destoroyah 80 % (50 %; siempre primero), Manda 81 % (25 %) y emboscada Gigan Rex 90 % (61 %). ST 30+alfa, reservas cargadas en reaches y debilidades por monstruo; un reach fallado suma +1 EX, activado al llegar ST a cero. Storm Attack carga cinco reservas: 1.500 aprox. 14 %, 3.000 35 %, 4.500 34 %, 6.000 15 %, 7.500 2 % (valor esperado con el giro actual y cuatro reservas), más de la mitad desde 4.500. Hay cuatro presentaciones de anuncio. Tras RUSH se entra siempre en Storm Zone CZ de 40 giros (tiro izquierdo): símbolos aprox. 1/249 y entrada a RUSH aprox. 69 % al acertar. Tiene función complete; las notas oficiales advierten que ignorar la LCD puede impedir el rendimiento previsto, el premio exige entrada V, ST es acortamiento de tiempo y los pagos son bolas entregadas.</p><h4>Campaña de lanzamiento</h4><p>La imagen oficial de la campaña de Fields indica del 16 de diciembre de 2026 a las 12:00 al 31 de diciembre a las 23:59. Seguir y repostear la publicación designada entra en el sorteo de 30 tarjetas QUO originales de 3.000 yenes; la W Chance con cita y hashtag sortea cinco sets de electrodomésticos inspirados en la palanca Storm. Mayores de 18 años, residentes en Japón y cuenta X pública; personal excluido, sin cambio de ID y cuentas múltiples invalidadas. Aviso por DM, envío solo en Japón, sin cesión ni reventa; periodo, premios y método pueden cambiar sin aviso.</p><h4>Enlaces</h4><p>Sitio oficial: <a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/\">eva-project.jp/e_godzilla_vs_eva_windburst</a>; campaña: <a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/cp/\">campaña de lanzamiento</a>. El anuncio también cita el sitio oficial de Evangelion y el especial Godzilla vs Evangelion. Consulta la fecha en cada sala.</p>",
+   "<h4>Aperçu</h4><p>Le 1er septembre 2026, Tsuburaya Fields Holdings (Shibuya, Tokyo) a annoncé que sa filiale Fields sortirait la machine de pachinko e Godzilla vs Evangelion ~WIND BURST~ sous la marque Bisty, en pachinko intelligent. Elle relance la collaboration environ deux ans après la machine introduite en décembre 2024 et devait arriver dans les salles de tout le Japon dès décembre 2026. La vidéo promotionnelle officielle de Fields a ensuite confirmé une introduction dès le lundi 21 décembre 2026, le meuble dédié 5D-IMPACT et le ST nouvelle norme G-BATTLE RUSH.</p><h4>Histoire et chanson</h4><p>La vidéo d'histoire officielle présente un récit exclusif suivant L Pachislot Godzilla vs Evangelion 2 (vidéo du 30 septembre 2026) : pendant une brève paix, SpaceGodzilla arrive de l'espace et les monstres assaillent la Terre ; Shinji pourra-t-il sauver la Terre et Rei ? Le spot web officiel confirme Retire d'AiNA THE END, avec des images live dévoilées pour la première fois.</p><h4>Spécifications et jeu</h4><p>Spécifications officielles : probabilité de symboles environ 1/399, entrée RUSH environ 50,3 %, tous les symboles paient 1 500 billes, prix 1&amp;1&amp;5&amp;1&amp;15, ST 30+alpha, continuation environ 71–90 %, Storm Attack 1 500–7 500 billes et continuation totale environ 80,5 % (moyenne RUSH environ 78 % plus retour Storm Zone environ 14,8 %). En jeu normal, 3/7 donne G-Awakening Bonus 1 500 et une entrée quasi certaine ; les autres symboles donnent G-Bonus 1 500 puis Storm Challenge, dont le succès entre en G-BATTLE RUSH ; entrée par Charge possible. Répartition normale : 1 500 retour normal environ 49,7 %, 1 500 avec ST environ 49,7 %, 300 par Charge environ 0,6 %. Le monstre adverse est annoncé au début et modifie les espérances : Mecha-King Ghidorah environ 71 % (Storm Attack 40 %), SpaceGodzilla 74 % (35 %), Hedorah 78 % (30 %), Destoroyah 80 % (50 % ; toujours premier), Manda 81 % (25 %) et attaque Gigan Rex 90 % (61 %). ST 30+alpha, réserves chargées sur les reaches et faiblesses par monstre ; un reach manqué ajoute +1 EX, activé quand ST tombe à zéro. Storm Attack charge cinq réserves : 1 500 environ 14 %, 3 000 35 %, 4 500 34 %, 6 000 15 %, 7 500 2 % (valeur attendue avec le tour actuel et quatre réserves), plus de la moitié dès 4 500. Quatre présentations d'annonce existent. Après RUSH, entrée systématique en Storm Zone CZ de 40 tours (tir à gauche) : symboles environ 1/249 et entrée RUSH environ 69 % en cas de symboles. Fonction complete incluse ; les notes officielles précisent qu'ignorer l'écran peut empêcher les performances prévues, que le jackpot exige une entrée V, que ST signifie raccourcissement et que les gains sont des billes versées.</p><h4>Campagne de lancement</h4><p>Le visuel officiel de la campagne Fields indique du 16 décembre 2026 à 12 h au 31 décembre à 23 h 59. Suivre et reposter la publication désignée participe au tirage de 30 cartes QUO originales de 3 000 yens ; la W Chance en citation avec hashtag tire cinq ensembles d'électroménager inspirés du levier Storm. Réservé aux 18 ans et plus résidant au Japon avec un compte X public ; personnel exclu, pas de changement d'ID, comptes multiples invalidés. Notification par DM, envoi au Japon uniquement, cession et revente interdites ; période, lots et méthode peuvent changer sans préavis.</p><h4>Liens</h4><p>Site officiel : <a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/\">eva-project.jp/e_godzilla_vs_eva_windburst</a> ; campagne : <a href=\"https://www.eva-project.jp/e_godzilla_vs_eva_windburst/cp/\">campagne de lancement</a>. L'annonce cite aussi le site officiel Evangelion et le site spécial Godzilla vs Evangelion. Vérifiez la date dans chaque salle.</p>"
+  ],
+  "alt": [
+   "《e 哥吉拉對福音戰士～WIND BURST～》主視覺",
+   "《e 哥吉拉對福音戰士～WIND BURST～》主視覺",
+   "《e 哥吉拉对福音战士～WIND BURST～》主视觉",
+   "Key visual for e Godzilla vs Evangelion ~WIND BURST~",
+   "『e ゴジラ対エヴァンゲリオン～WIND BURST～』キービジュアル",
+   "e 고질라 대 에반게리온 ~WIND BURST~ 키 비주얼",
+   "Imagen principal de e Godzilla vs Evangelion ~WIND BURST~",
+   "Visuel principal de e Godzilla vs Evangelion ~WIND BURST~"
+  ],
+  "gal1": [
+   "官方遊戲流程圖",
+   "官方遊戲流程圖",
+   "官方游戏流程图",
+   "Official game-flow diagram",
+   "公式ゲームフロー図",
+   "공식 게임 흐름도",
+   "Diagrama oficial del flujo de juego",
+   "Schéma officiel du déroulement du jeu"
+  ],
+  "gal2": [
+   "G-BATTLE RUSH 雙模式說明圖",
+   "G-BATTLE RUSH 雙模式說明圖",
+   "G-BATTLE RUSH 双模式说明图",
+   "G-BATTLE RUSH two-mode explanation",
+   "G-BATTLE RUSH 2モード説明図",
+   "G-BATTLE RUSH 두 모드 설명도",
+   "Explicación de los dos modos de G-BATTLE RUSH",
+   "Explication des deux modes du G-BATTLE RUSH"
+  ],
+  "gal3": [
+   "各怪獸繼續期待度與出玉期待度圖",
+   "各怪獸繼續期待度與出玉期待度圖",
+   "各怪兽继续期待度与出玉期待度图",
+   "Continuation and payout expectations by monster",
+   "怪獣ごとの継続・出玉期待度図",
+   "괴수별 지속·출옥 기대도",
+   "Expectativas de continuación y premio por monstruo",
+   "Espérances de continuation et de gain par monstre"
+  ],
+  "gal4": [
+   "蓋剛雷克斯急襲（繼續期待度約 90%）",
+   "蓋剛雷克斯急襲（繼續期待度約 90%）",
+   "盖刚雷克斯急袭（继续期待度约 90%）",
+   "Gigan Rex ambush (about 90% continuation)",
+   "ガイガンレクス急襲（継続期待度約90%）",
+   "가이간렉스 급습(지속 기대도 약 90%)",
+   "Emboscada de Gigan Rex (continuación de aprox. 90 %)",
+   "Attaque surprise de Gigan Rex (continuation d'environ 90 %)"
+  ],
+  "gal5": [
+   "G-BATTLE RUSH 對戰說明圖",
+   "G-BATTLE RUSH 對戰說明圖",
+   "G-BATTLE RUSH 对战说明图",
+   "G-BATTLE RUSH battle explanation",
+   "G-BATTLE RUSH バトル説明図",
+   "G-BATTLE RUSH 배틀 설명도",
+   "Explicación de la batalla G-BATTLE RUSH",
+   "Explication du combat G-BATTLE RUSH"
+  ],
+  "gal6": [
+   "EX 遊戲數 +1 說明圖",
+   "EX 遊戲數 +1 說明圖",
+   "EX 游戏数 +1 说明图",
+   "EX +1 game explanation",
+   "EXゲーム数+1説明図",
+   "EX 게임 수 +1 설명도",
+   "Explicación del +1 de EX",
+   "Explication du +1 d'EX"
+  ],
+  "gal7": [
+   "暴風 ATTACK 出玉分配圖",
+   "暴風 ATTACK 出玉分配圖",
+   "暴风 ATTACK 出玉分配图",
+   "Storm Attack payout distribution",
+   "暴風アタック出玉振り分け図",
+   "폭풍 어택 출옥 분배도",
+   "Distribución de premios del Storm Attack",
+   "Répartition des gains du Storm Attack"
+  ],
+  "gal8": [
+   "出玉告知演出說明圖",
+   "出玉告知演出說明圖",
+   "出玉告知演出说明图",
+   "Payout announcement presentation",
+   "出玉告知演出説明図",
+   "출옥 고지 연출 설명도",
+   "Presentación del anuncio de premio",
+   "Présentation de l'annonce de gain"
+  ],
+  "gal9": [
+   "暴風 ZONE 說明圖",
+   "暴風 ZONE 說明圖",
+   "暴风 ZONE 说明图",
+   "Storm Zone explanation",
+   "暴風ZONE説明図",
+   "폭풍 ZONE 설명도",
+   "Explicación de la Storm Zone",
+   "Explication de la Storm Zone"
+  ],
+  "gal10": [
+   "專用筐體 5D-IMPACT 機台",
+   "專用筐體 5D-IMPACT 機台",
+   "专用筐体 5D-IMPACT 机台",
+   "Dedicated 5D-IMPACT cabinet",
+   "専用筐体5D-IMPACT",
+   "전용 케이스 5D-IMPACT",
+   "Mueble dedicado 5D-IMPACT",
+   "Meuble dédié 5D-IMPACT"
+  ],
+  "gal11": [
+   "通常時分配圖",
+   "通常時分配圖",
+   "通常时分配图",
+   "Normal-play distribution",
+   "通常時振り分け図",
+   "통상 시 분배도",
+   "Distribución en juego normal",
+   "Répartition en jeu normal"
+  ],
+  "gal12": [
+   "暴風 ATTACK 分配圖",
+   "暴風 ATTACK 分配圖",
+   "暴风 ATTACK 分配图",
+   "Storm Attack distribution",
+   "暴風アタック振り分け図",
+   "폭풍 어택 분배도",
+   "Distribución del Storm Attack",
+   "Répartition du Storm Attack"
+  ],
+  "gal13": [
+   "對機械王者基多拉分配圖（繼續約 71%）",
+   "對機械王者基多拉分配圖（繼續約 71%）",
+   "对机械王者基多拉分配图（继续约 71%）",
+   "Vs Mecha-King Ghidorah (about 71%)",
+   "VSメカキングギドラ（約71%）",
+   "VS 메카킹기도라(약 71%)",
+   "Contra Mecha-King Ghidorah (aprox. 71 %)",
+   "Contre Mecha-King Ghidorah (environ 71 %)"
+  ],
+  "gal14": [
+   "對黑多拉分配圖（繼續約 78%）",
+   "對黑多拉分配圖（繼續約 78%）",
+   "对黑多拉分配图（继续约 78%）",
+   "Vs Hedorah (about 78%)",
+   "VSヘドラ（約78%）",
+   "VS 헤도라(약 78%)",
+   "Contra Hedorah (aprox. 78 %)",
+   "Contre Hedorah (environ 78 %)"
+  ],
+  "gal15": [
+   "對戴斯特洛伊亞分配圖（繼續約 80%）",
+   "對戴斯特洛伊亞分配圖（繼續約 80%）",
+   "对戴斯特洛伊亚分配图（继续约 80%）",
+   "Vs Destoroyah (about 80%)",
+   "VSデストロイア（約80%）",
+   "VS 데스토로이아(약 80%)",
+   "Contra Destoroyah (aprox. 80 %)",
+   "Contre Destoroyah (environ 80 %)"
+  ],
+  "gal16": [
+   "對太空哥吉拉分配圖（繼續約 74%）",
+   "對太空哥吉拉分配圖（繼續約 74%）",
+   "对太空哥吉拉分配图（继续约 74%）",
+   "Vs SpaceGodzilla (about 74%)",
+   "VSスペースゴジラ（約74%）",
+   "VS 스페이스고질라(약 74%)",
+   "Contra SpaceGodzilla (aprox. 74 %)",
+   "Contre SpaceGodzilla (environ 74 %)"
+  ],
+  "gal17": [
+   "對曼達分配圖（繼續約 81%）",
+   "對曼達分配圖（繼續約 81%）",
+   "对曼达分配图（继续约 81%）",
+   "Vs Manda (about 81%)",
+   "VSマンダ（約81%）",
+   "VS 만다(약 81%)",
+   "Contra Manda (aprox. 81 %)",
+   "Contre Manda (environ 81 %)"
+  ],
+  "gal18": [
+   "對蓋剛雷克斯分配圖（繼續約 90%）",
+   "對蓋剛雷克斯分配圖（繼續約 90%）",
+   "对盖刚雷克斯分配图（继续约 90%）",
+   "Vs Gigan Rex (about 90%)",
+   "VSガイガンレクス（約90%）",
+   "VS 가이간렉스(약 90%)",
+   "Contra Gigan Rex (aprox. 90 %)",
+   "Contre Gigan Rex (environ 90 %)"
+  ],
+  "gal19": [
+   "官方規格表",
+   "官方規格表",
+   "官方规格表",
+   "Official specification table",
+   "公式スペック表",
+   "공식 스펙표",
+   "Tabla oficial de especificaciones",
+   "Tableau officiel des spécifications"
+  ],
+  "gal20": [
+   "機械王者基多拉",
+   "機械王者基多拉",
+   "机械王者基多拉",
+   "Mecha-King Ghidorah",
+   "メカキングギドラ",
+   "메카킹기도라",
+   "Mecha-King Ghidorah",
+   "Mecha-King Ghidorah"
+  ],
+  "gal21": [
+   "擬似真化 G 覺醒初號機",
+   "擬似真化 G 覺醒初號機",
+   "拟似真化 G 觉醒初号机",
+   "Pseudo-Shin G-Awakened Unit-01",
+   "擬似シン化G覚醒初号機",
+   "유사 신화 G각성 초호기",
+   "Unidad-01 G-Despertada pseudo-Shin",
+   "Unité-01 G-Éveillée pseudo-Shin"
+  ],
+  "gal22": [
+   "官方角色圖：碇真嗣",
+   "官方角色圖：碇真嗣",
+   "官方角色图：碇真嗣",
+   "Official character art: Shinji Ikari",
+   "公式キャラクター図：碇シンジ",
+   "공식 캐릭터 그림: 이카리 신지",
+   "Arte oficial: Shinji Ikari",
+   "Visuel officiel : Shinji Ikari"
+  ],
+  "gal23": [
+   "官方角色圖：綾波麗",
+   "官方角色圖：綾波麗",
+   "官方角色图：绫波丽",
+   "Official character art: Rei Ayanami",
+   "公式キャラクター図：綾波レイ",
+   "공식 캐릭터 그림: 아야나미 레이",
+   "Arte oficial: Rei Ayanami",
+   "Visuel officiel : Rei Ayanami"
+  ],
+  "gal24": [
+   "官方角色圖：式波・明日香・蘭格雷",
+   "官方角色圖：式波・明日香・蘭格雷",
+   "官方角色图：式波・明日香・兰格雷",
+   "Official character art: Asuka Shikinami Langley",
+   "公式キャラクター図：式波・アスカ・ラングレー",
+   "공식 캐릭터 그림: 시키나미 아스카 랑그레이",
+   "Arte oficial: Asuka Shikinami Langley",
+   "Visuel officiel : Asuka Shikinami Langley"
+  ],
+  "gal25": [
+   "官方角色圖：真希波・瑪麗・伊拉絲多莉亞斯",
+   "官方角色圖：真希波・瑪麗・伊拉絲多莉亞斯",
+   "官方角色图：真希波・玛丽・伊拉丝多莉亚斯",
+   "Official character art: Mari Makinami Illustrious",
+   "公式キャラクター図：真希波・マリ・イラストリアス",
+   "공식 캐릭터 그림: 마키나미 마리 일러스트리어스",
+   "Arte oficial: Mari Makinami Illustrious",
+   "Visuel officiel : Mari Makinami Illustrious"
+  ],
+  "gal26": [
+   "官方角色圖：葛城美里",
+   "官方角色圖：葛城美里",
+   "官方角色图：葛城美里",
+   "Official character art: Misato Katsuragi",
+   "公式キャラクター図：葛城ミサト",
+   "공식 캐릭터 그림: 카츠라기 미사토",
+   "Arte oficial: Misato Katsuragi",
+   "Visuel officiel : Misato Katsuragi"
+  ],
+  "gal27": [
+   "官方角色圖：赤木律子",
+   "官方角色圖：赤木律子",
+   "官方角色图：赤木律子",
+   "Official character art: Ritsuko Akagi",
+   "公式キャラクター図：赤木リツコ",
+   "공식 캐릭터 그림: 아카기 리츠코",
+   "Arte oficial: Ritsuko Akagi",
+   "Visuel officiel : Ritsuko Akagi"
+  ],
+  "gal28": [
+   "官方角色圖：碇源堂",
+   "官方角色圖：碇源堂",
+   "官方角色图：碇源堂",
+   "Official character art: Gendo Ikari",
+   "公式キャラクター図：碇ゲンドウ",
+   "공식 캐릭터 그림: 이카리 겐도",
+   "Arte oficial: Gendo Ikari",
+   "Visuel officiel : Gendo Ikari"
+  ],
+  "gal29": [
+   "官方角色圖：加持良治",
+   "官方角色圖：加持良治",
+   "官方角色图：加持良治",
+   "Official character art: Ryoji Kaji",
+   "公式キャラクター図：加持リョウジ",
+   "공식 캐릭터 그림: 카지 료지",
+   "Arte oficial: Ryoji Kaji",
+   "Visuel officiel : Ryoji Kaji"
+  ],
+  "gal30": [
+   "官方角色圖：渚薰",
+   "官方角色圖：渚薰",
+   "官方角色图：渚薰",
+   "Official character art: Kaworu Nagisa",
+   "公式キャラクター図：渚カヲル",
+   "공식 캐릭터 그림: 나기사 카오루",
+   "Arte oficial: Kaworu Nagisa",
+   "Visuel officiel : Kaworu Nagisa"
+  ],
+  "gal31": [
+   "官方角色圖：G 覺醒初號機",
+   "官方角色圖：G 覺醒初號機",
+   "官方角色图：G 觉醒初号机",
+   "Official character art: G-Awakened Unit-01",
+   "公式キャラクター図：G覚醒初号機",
+   "공식 캐릭터 그림: G각성 초호기",
+   "Arte oficial: Unidad-01 G-Despertada",
+   "Visuel officiel : Unité-01 G-Éveillée"
+  ],
+  "gal32": [
+   "官方角色圖：初號機",
+   "官方角色圖：初號機",
+   "官方角色图：初号机",
+   "Official character art: Unit-01",
+   "公式キャラクター図：初号機",
+   "공식 캐릭터 그림: 초호기",
+   "Arte oficial: Unidad-01",
+   "Visuel officiel : Unité-01"
+  ],
+  "gal33": [
+   "官方角色圖：零號機",
+   "官方角色圖：零號機",
+   "官方角色图：零号机",
+   "Official character art: Unit-00",
+   "公式キャラクター図：零号機",
+   "공식 캐릭터 그림: 영호기",
+   "Arte oficial: Unidad-00",
+   "Visuel officiel : Unité-00"
+  ],
+  "gal34": [
+   "官方角色圖：2 號機",
+   "官方角色圖：2 號機",
+   "官方角色图：2 号机",
+   "Official character art: Unit-02",
+   "公式キャラクター図：2号機",
+   "공식 캐릭터 그림: 2호기",
+   "Arte oficial: Unidad-02",
+   "Visuel officiel : Unité-02"
+  ],
+  "gal35": [
+   "官方角色圖：8 號機",
+   "官方角色圖：8 號機",
+   "官方角色图：8 号机",
+   "Official character art: Unit-08",
+   "公式キャラクター図：8号機",
+   "공식 캐릭터 그림: 8호기",
+   "Arte oficial: Unidad-08",
+   "Visuel officiel : Unité-08"
+  ],
+  "gal36": [
+   "官方角色圖：福音戰士機體（官方角色圖）",
+   "官方角色圖：福音戰士機體（官方角色圖）",
+   "官方角色图：福音战士机体（官方角色图）",
+   "Official character art: Evangelion unit (official character art)",
+   "公式キャラクター図：エヴァンゲリオン機体（公式キャラクター図）",
+   "공식 캐릭터 그림: 에반게리온 기체(공식 캐릭터 그림)",
+   "Arte oficial: Unidad Evangelion (arte oficial)",
+   "Visuel officiel : Unité Evangelion (visuel officiel)"
+  ],
+  "gal37": [
+   "官方角色圖：哥吉拉",
+   "官方角色圖：哥吉拉",
+   "官方角色图：哥吉拉",
+   "Official character art: Godzilla",
+   "公式キャラクター図：ゴジラ",
+   "공식 캐릭터 그림: 고질라",
+   "Arte oficial: Godzilla",
+   "Visuel officiel : Godzilla"
+  ],
+  "gal38": [
+   "官方角色圖：怪獸（官方角色圖）",
+   "官方角色圖：怪獸（官方角色圖）",
+   "官方角色图：怪兽（官方角色图）",
+   "Official character art: Monster (official character art)",
+   "公式キャラクター図：怪獣（公式キャラクター図）",
+   "공식 캐릭터 그림: 괴수(공식 캐릭터 그림)",
+   "Arte oficial: Monstruo (arte oficial)",
+   "Visuel officiel : Monstre (visuel officiel)"
+  ],
+  "gal39": [
+   "官方角色圖：黑多拉",
+   "官方角色圖：黑多拉",
+   "官方角色图：黑多拉",
+   "Official character art: Hedorah",
+   "公式キャラクター図：ヘドラ",
+   "공식 캐릭터 그림: 헤도라",
+   "Arte oficial: Hedorah",
+   "Visuel officiel : Hedorah"
+  ],
+  "gal40": [
+   "官方角色圖：曼達",
+   "官方角色圖：曼達",
+   "官方角色图：曼达",
+   "Official character art: Manda",
+   "公式キャラクター図：マンダ",
+   "공식 캐릭터 그림: 만다",
+   "Arte oficial: Manda",
+   "Visuel officiel : Manda"
+  ],
+  "gal41": [
+   "官方角色圖：太空哥吉拉",
+   "官方角色圖：太空哥吉拉",
+   "官方角色图：太空哥吉拉",
+   "Official character art: SpaceGodzilla",
+   "公式キャラクター図：スペースゴジラ",
+   "공식 캐릭터 그림: 스페이스고질라",
+   "Arte oficial: SpaceGodzilla",
+   "Visuel officiel : SpaceGodzilla"
+  ],
+  "gal42": [
+   "官方角色圖：戴斯特洛伊亞",
+   "官方角色圖：戴斯特洛伊亞",
+   "官方角色图：戴斯特洛伊亚",
+   "Official character art: Destoroyah",
+   "公式キャラクター図：デストロイア",
+   "공식 캐릭터 그림: 데스토로이아",
+   "Arte oficial: Destoroyah",
+   "Visuel officiel : Destoroyah"
+  ],
+  "gal43": [
+   "官方角色圖：蓋剛雷克斯",
+   "官方角色圖：蓋剛雷克斯",
+   "官方角色图：盖刚雷克斯",
+   "Official character art: Gigan Rex",
+   "公式キャラクター図：ガイガンレクス",
+   "공식 캐릭터 그림: 가이간렉스",
+   "Arte oficial: Gigan Rex",
+   "Visuel officiel : Gigan Rex"
+  ],
+  "gal44": [
+   "官方角色圖：機械哥吉拉系怪獸（官方角色圖）",
+   "官方角色圖：機械哥吉拉系怪獸（官方角色圖）",
+   "官方角色图：机械哥吉拉系怪兽（官方角色图）",
+   "Official character art: Mechagodzilla-type monster (official art)",
+   "公式キャラクター図：メカゴジラ系怪獣（公式図）",
+   "공식 캐릭터 그림: 메카고질라계 괴수(공식 그림)",
+   "Arte oficial: Monstruo tipo Mechagodzilla (arte oficial)",
+   "Visuel officiel : Monstre type Mechagodzilla (visuel officiel)"
+  ],
+  "gal45": [
+   "導入紀念活動主圖（12 月 16 日至 31 日）",
+   "導入紀念活動主圖（12 月 16 日至 31 日）",
+   "导入纪念活动主图（12 月 16 日至 31 日）",
+   "Introduction campaign key image (16–31 December)",
+   "導入記念キャンペーン主図（12月16日～31日）",
+   "도입 기념 캠페인 메인 이미지(12월 16~31일)",
+   "Imagen de la campaña de lanzamiento (16–31 de diciembre)",
+   "Visuel de la campagne de lancement (16–31 décembre)"
+  ],
+  "gal46": [
+   "導入紀念活動獎品圖",
+   "導入紀念活動獎品圖",
+   "导入纪念活动奖品图",
+   "Introduction campaign prizes",
+   "導入記念キャンペーン賞品図",
+   "도입 기념 캠페인 경품 이미지",
+   "Premios de la campaña de lanzamiento",
+   "Lots de la campagne de lancement"
+  ]
+ },
+ "extraCloseDiv": false,
+ "updatedAt": "2026-12-20"
+}
