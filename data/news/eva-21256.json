@@ -1,83 +1,168 @@
 {
- "id": "eva-21256",
- "publishedAt": "2024-02-08",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/21256",
-   "label": "EVA INFO JP",
-   "publishedAt": "2024-02-08"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士大博覽會登陸名古屋，本地聯名企劃進行中 Evangelion Crossing Expo Opens in Nagoya with Local Collaborations エヴァ博ついに名古屋で開催！ご当地コラボ企画も進行中！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/21256",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2024 年 2 月 8 日",
-   "2024 年 2 月 8 日",
-   "2024 年 2 月 8 日",
-   "8 Feb 2024",
-   "2024年2月8日",
-   "2024년 2월 8일",
-   "8 feb 2024",
-   "8 févr. 2024"
+  "id": "eva-21256",
+  "publishedAt": "2024-02-08",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2024-02-10",
+    "end": "2024-04-07"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/21256",
+      "label": "EVA INFO JP",
+      "publishedAt": "2024-02-08"
+    }
   ],
-  "t": [
-   "福音戰士大博覽會登陸名古屋，本地聯名企劃進行中",
-   "福音戰士大博覽會登陸名古屋，本地聯名企劃進行中",
-   "福音战士大博览会登陆名古屋，本地联名企划进行中",
-   "Evangelion Crossing Expo Opens in Nagoya with Local Collaborations",
-   "エヴァ博ついに名古屋で開催！ご当地コラボ企画も進行中！",
-   "에반게리온 대박람회 나고야 개최, 현지 협업 기획 진행 중",
-   "La Evangelion Crossing Expo llega a Nagoya con colaboraciones locales",
-   "L'Evangelion Crossing Expo arrive à Nagoya avec des collaborations locales"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "「EVANGELION CROSSING EXPO 福音戰士大博覽會」2月10日至4月7日在名古屋 Telepia Hall 舉行，展品約4,000件，門票一般1,800日圓、學生1,200日圓。",
-   "「EVANGELION CROSSING EXPO 福音戰士大博覽會」2月10日至4月7日喺名古屋 Telepia Hall 舉行，展品約4,000件，門票一般1,800日圓、學生1,200日圓。",
-   "「EVANGELION CROSSING EXPO 福音战士大博览会」2月10日至4月7日在名古屋 Telepia Hall 举行，展品约4,000件，门票一般1,800日圆、学生1,200日圆。",
-   "EVANGELION CROSSING EXPO ran 10 February–7 April at Nagoya's Telepia Hall with about 4,000 exhibits; admission ¥1,800 general, ¥1,200 for school students.",
-   "「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」が2月10日から4月7日まで名古屋テレピアホールで開催され展示総数約4,000点。入場料は一般1,800円、小・中・高生1,200円。",
-   "'EVANGELION CROSSING EXPO 에반게리온 대박람회'가 2월 10일부터 4월 7일까지 나고야 테레피아 홀에서 열리며 전시 약 4,000점. 입장료 일반 1,800엔, 초·중·고생 1,200엔.",
-   "EVANGELION CROSSING EXPO estuvo del 10 de febrero al 7 de abril en el Telepia Hall de Nagoya con unas 4.000 piezas; entrada general 1.800 yenes, estudiantes 1.200.",
-   "EVANGELION CROSSING EXPO a eu lieu du 10 février au 7 avril au Telepia Hall de Nagoya avec environ 4 000 pièces ; entrée 1 800 yens, élèves 1 200 yens."
+  "search": "EVANGELION CROSSING EXPO エヴァンゲリオン大博覧会 名古屋 テレピアホール 名鉄商店 青柳総本家 ヨコイ ナカモ|cat.news",
+  "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d07b86c3382761c11651e6c62738d540.webp",
+  "link": "https://www.eva-info.jp/21256",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2024 年 2 月 8 日",
+      "2024 年 2 月 8 日",
+      "2024 年 2 月 8 日",
+      "8 Feb 2024",
+      "2024年2月8日",
+      "2024년 2월 8일",
+      "8 feb 2024",
+      "8 févr. 2024"
+    ],
+    "t": [
+      "福音戰士大博覽會登陸名古屋，本地聯名企劃進行中",
+      "福音戰士大博覽會登陸名古屋，本地聯名企劃進行中",
+      "福音战士大博览会登陆名古屋，本地联名企划进行中",
+      "Evangelion Crossing Expo Opens in Nagoya with Local Collaborations",
+      "エヴァ博ついに名古屋で開催！ご当地コラボ企画も進行中！",
+      "에반게리온 대박람회 나고야 개최, 현지 협업 기획 진행 중",
+      "La Evangelion Crossing Expo llega a Nagoya con colaboraciones locales",
+      "L'Evangelion Crossing Expo arrive à Nagoya avec des collaborations locales"
+    ],
+    "short": [
+      "「EVANGELION CROSSING EXPO 福音戰士大博覽會」2月10日至4月7日在名古屋 Telepia Hall 舉行，展品約4,000件，門票一般1,800日圓、學生1,200日圓。",
+      "「EVANGELION CROSSING EXPO 福音戰士大博覽會」2月10日至4月7日在名古屋 Telepia Hall 舉行，展品約4,000件，門票一般1,800日圓、學生1,200日圓。",
+      "“EVANGELION CROSSING EXPO 福音战士大博览会”2月10日至4月7日在名古屋 Telepia Hall 举行，展品约4,000件，门票一般1,800日圆、学生1,200日圆。",
+      "EVANGELION CROSSING EXPO ran 10 February–7 April at Nagoya's Telepia Hall with about 4,000 exhibits; admission ¥1,800 general, ¥1,200 for school students.",
+      "「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」が2月10日から4月7日まで名古屋テレピアホールで開催され展示総数約4,000点。入場料は一般1,800円、小・中・高生1,200円。",
+      "'EVANGELION CROSSING EXPO 에반게리온 대박람회'가 2월 10일부터 4월 7일까지 나고야 테레피아 홀에서 열리며 전시 약 4,000점. 입장료 일반 1,800엔, 초·중·고생 1,200엔.",
+      "EVANGELION CROSSING EXPO estuvo del 10 de febrero al 7 de abril en el Telepia Hall de Nagoya con unas 4.000 piezas; entrada general 1.800 yenes, estudiantes 1.200.",
+      "EVANGELION CROSSING EXPO a eu lieu du 10 février au 7 avril au Telepia Hall de Nagoya avec environ 4 000 pièces ; entrée 1 800 yens, élèves 1 200 yens."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO 福音戰士大博覽會」2024年2月10日（星期六）至4月7日（星期日）在名古屋 Telepia Hall 舉行，展品約4,000件，10:00至17:00、最後入場16:30；門票一般1,800日圓、小中高生1,200日圓（均含稅，預售與當日同價）。</p><h4>詳情</h4><p>名古屋限定名言方言壓克力鑰匙扣3種各600日圓（含稅）；博覽會限定立牌2種各1,980日圓、SNS 風壓克力鑰匙扣2種各990日圓，均自名古屋站起售並於後續會場續售。物販消費滿5,000日圓贈主視覺與初號機色標誌購物袋，送完即止。名古屋本地聯名（圖示含稅）：Spaghetti House Yokoi 醬汁1,100日圓、Nakamo 味噌200克580日圓、青柳總本家青蛙饅頭6個1,760日圓／一口外郎15個（麗・真理・明日香）2,420日圓／10個（初號機）1,980日圓、名鐵商店加持西瓜糖770日圓（2月下旬起售）、岐阜擔擔麵米菓（麗）與5辛（明日香）各650日圓、使徒棊子麵650日圓、使徒琥珀糖990日圓、白木米菓734日圓／什錦572日圓、Flanders Frits 丸子瓶5支套裝3,500日圓、芋布甸芭菲800日圓；會場外販售 A.T. Field 練切650日圓、Entry Plug 啤酒各990日圓、福音戰士啤酒1,480日圓。Yokoi「初號機 Mirakan」只在直營3店（住吉本店、錦店、KITTE 名古屋店）提供；名鐵商店 A.T. Field 練切與啤酒不在會場販售（網店・店舖）；加持西瓜糖較開幕日晚開售。數量限定售完即止。</p>",
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO 福音戰士大博覽會」2024年2月10日（星期六）至4月7日（星期日）在名古屋 Telepia Hall 舉行，展品約4,000件，10:00至17:00、最後入場16:30；門票一般1,800日圓、小中高生1,200日圓（均含稅，預售與當日同價）。</p><h4>詳情</h4><p>名古屋限定名言方言壓克力鑰匙扣3種各600日圓（含稅）；博覽會限定立牌2種各1,980日圓、SNS 風壓克力鑰匙扣2種各990日圓，均自名古屋站起售並於後續會場續售。物販消費滿5,000日圓贈主視覺與初號機色標誌購物袋，送完即止。名古屋本地聯名（圖示含稅）：Spaghetti House Yokoi 醬汁1,100日圓、Nakamo 味噌200克580日圓、青柳總本家青蛙饅頭6個1,760日圓／一口外郎15個（麗・真理・明日香）2,420日圓／10個（初號機）1,980日圓、名鐵商店加持西瓜糖770日圓（2月下旬起售）、岐阜擔擔麵米菓（麗）與5辛（明日香）各650日圓、使徒棊子麵650日圓、使徒琥珀糖990日圓、白木米菓734日圓／什錦572日圓、Flanders Frits 丸子瓶5支套裝3,500日圓、芋布甸芭菲800日圓；會場外販售 A.T. Field 練切650日圓、Entry Plug 啤酒各990日圓、福音戰士啤酒1,480日圓。Yokoi「初號機 Mirakan」只在直營3店（住吉本店、錦店、KITTE 名古屋店）提供；名鐵商店 A.T. Field 練切與啤酒不在會場販售（網店・店舖）；加持西瓜糖較開幕日晚開售。數量限定售完即止。</p>",
+      "<h4>概要</h4><p>“EVANGELION CROSSING EXPO 福音战士大博览会”2024年2月10日（星期六）至4月7日（星期日）在名古屋 Telepia Hall 举行，展品约4,000件，10:00至17:00、最后入场16:30；门票一般1,800日圆、小中高生1,200日圆（均含税，预售与当日同价）。</p><h4>详情</h4><p>名古屋限定名言方言压克力钥匙扣3种各600日圆（含税）；博览会限定立牌2种各1,980日圆、SNS 风压克力钥匙扣2种各990日圆，均自名古屋站起售并于后续会场续售。物贩消费满5,000日圆赠主视觉与初号机色标志购物袋，送完即止。名古屋本地联名（图示含税）：Spaghetti House Yokoi 酱汁1,100日圆、Nakamo 味噌200克580日圆、青柳总本家青蛙馒头6个1,760日圆／一口外郎15个（丽・真理・明日香）2,420日圆／10个（初号机）1,980日圆、名铁商店加持西瓜糖770日圆（2月下旬起售）、岐阜担担面米菓（丽）与5辛（明日香）各650日圆、使徒棋子面650日圆、使徒琥珀糖990日圆、白木米菓734日圆／什锦572日圆、Flanders Frits 丸子瓶5支套装3,500日圆、芋布甸芭菲800日圆；会场外贩售 A.T. Field 练切650日圆、Entry Plug 啤酒各990日圆、福音战士啤酒1,480日圆。Yokoi“初号机 Mirakan”只在直营3店（住吉本店、锦店、KITTE 名古屋店）提供；名铁商店 A.T. Field 练切与啤酒不在会场贩售（网店・店舖）；加持西瓜糖较开幕日晚开售。数量限定售完即止。</p>",
+      "<h4>Overview</h4><p>EVANGELION CROSSING EXPO ran Saturday 10 February to Sunday 7 April 2024 at Nagoya Telepia Hall with about 4,000 exhibits, 10:00-17:00, last entry 16:30; admission ¥1,800 general, ¥1,200 elementary/junior/high school students, tax included, advance and same-day same price.</p><h4>Details</h4><p>Nagoya-limited dialect quote acrylic keyholders, three types, ¥600 each tax included; Expo acrylic stands two types ¥1,980 each and SNS-style acrylic keyholders two types ¥990 each, debuting in Nagoya and sold at later venues. Purchases of ¥5,000+ at merchandise earned a main-visual/Unit-01-colour logo shopper while stocks lasted. Local collaborations shown, tax included: Spaghetti House Yokoi sauce ¥1,100, Nakamo miso 200g ¥580, Aoyagi frog manju six ¥1,760 / bite-size uiro 15 (Rei/Mari/Asuka) ¥2,420 / 10 (Unit-01) ¥1,980, Meitetsu Shoten Kaji watermelon candy ¥770 (late February), Gifu tantanmen arare (Rei) and level-5 spicy (Asuka) ¥650 each, Angel kishimen ¥650, Angel amber candy ¥990, Shiraki arare ¥734 / assortment ¥572, Flanders Frits dango bottles set of five ¥3,500, sweet-potato pudding parfait ¥800; sold outside venue: A.T. Field nerikiri ¥650, Entry Plug beers ¥990 each, Evangelion beer ¥1,480. Yokoi Unit-01 Mirakan only at three direct stores (Sumiyoshi main, Nishiki, KITTE Nagoya); Meitetsu A.T. Field nerikiri and beers not sold at venue (online/stores); Kaji watermelon candy started after opening. Limited quantities.</p>",
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」が2024年2月10日（土）～4月7日（日）に名古屋テレピアホールで開催され、展示約4,000点、10:00～17:00、最終入場16:30、入場料一般1,800円、小・中・高生1,200円（税込、前売り・当日共通）だった。</p><h4>詳細</h4><p>名古屋限定名言方言アクリルキーホルダー3種各600円（税込）、エヴァ博限定アクリルスタンド2種各1,980円、SNS風アクリルキーホルダー2種各990円は名古屋から登場し以降の会場でも販売。物販5,000円以上でメインビジュアルと初号機カラーロゴのショッパーをプレゼント、なくなり次第終了。ご当地コラボ（画像、税込）：スパゲッティ・ハウス ヨコイのソース1,100円、ナカモつけてみそかけてみそ200g580円、青柳総本家カエルまんじゅう6個1,760円／ひとくち15個（レイ・マリ・アスカ）2,420円／10個（初号機）1,980円、名鉄商店加持さん栽培スイカアメ770円（2月下旬発売）、岐阜タンメンあられ（レイ）・5辛（アスカ）各650円、使徒きしめん650円、使徒琥珀糖990円、白木あられ734円／詰合せ572円、フランダースフリッツお団子瓶5本3,500円、芋プリンパフェ800円、会場外販売A.T.フィールド練り切り650円、エントリープラグビール各990円、エヴァンゲリオンビール1,480円。ヨコイ「初号機ミラカン」は直営3店舗（住吉本店・錦店・KITTE名古屋店）のみ、名鉄商店練り切り・ビールは会場販売なし（EC・店舗）、スイカアメは開幕より遅れて販売。数量限定。</p>",
+      "<h4>개요</h4><p>EVANGELION CROSSING EXPO 에반게리온 대박람회가 2024년 2월 10일(토)~4월 7일(일) 나고야 텔레피아 홀에서 열려 전시 약 4,000점, 10:00~17:00, 최종 입장 16:30, 입장료 일반 1,800엔, 초·중·고생 1,200엔(세금 포함, 예매·당일 동일)이었다.</p><h4>상세</h4><p>나고야 한정 명대사 방언 아크릴 키홀더 3종 각 600엔(세금 포함), 박람회 한정 아크릴 스탠드 2종 각 1,980엔, SNS풍 아크릴 키홀더 2종 각 990엔은 나고야부터 등장해 이후 회장에서도 판매. 물판 5,000엔 이상 구매 시 메인 비주얼·초호기 컬러 로고 쇼핑백 증정, 소진 시 종료. 현지 협업(이미지, 세금 포함): 스파게티 하우스 요코이 소스 1,100엔, 나카모 미소 200g 580엔, 아오야기 개구리 만주 6개 1,760엔/한입 우이로 15개(레이·마리·아스카) 2,420엔/10개(초호기) 1,980엔, 메이테츠 상점 카지 수박 사탕 770엔(2월 하순), 기후 탄탄멘 아라레(레이)·5신(아스카) 각 650엔, 사도 키시멘 650엔, 사도 호박당 990엔, 시라키 아라레 734엔/모둠 572엔, 플랜더스 프리츠 당고병 5개 3,500엔, 고구마 푸딩 파르페 800엔, 회장 외 판매 A.T. 필드 네리키리 650엔, 엔트리 플러그 맥주 각 990엔, 에반게리온 맥주 1,480엔. 요코이 초호기 미라칸은 직영 3점(스미요시 본점·니시키·KITTE 나고야)만, 메이테츠 네리키리·맥주는 회장 판매 없음(온라인·매장), 수박 사탕은 개막 후 늦게 판매. 수량 한정.</p>",
+      "<h4>Resumen</h4><p>EVANGELION CROSSING EXPO estuvo del sábado 10 de febrero al domingo 7 de abril de 2024 en Telepia Hall Nagoya con unas 4.000 piezas, 10:00-17:00, última entrada 16:30; entrada general 1.800 yenes, estudiantes 1.200, impuestos incluidos, anticipada y mismo día igual.</p><h4>Detalles</h4><p>Llaveros acrílicos dialectales de Nagoya, tres tipos, 600 yenes; stands acrílicos Expo dos tipos 1.980 y llaveros estilo SNS dos tipos 990, debut en Nagoya y venta posterior. Compras de 5.000+ yenes daban bolsa visual principal/logo color Unidad-01 hasta agotar. Colaboraciones locales mostradas, impuestos incluidos: salsa Yokoi 1.100, miso Nakamo 200 g 580, manju rana Aoyagi seis 1.760 / uiro 15 (Rei/Mari/Asuka) 2.420 / 10 (Unidad-01) 1.980, caramelo sandía Kaji Meitetsu 770 (finales febrero), arare tantanmen Gifu (Rei) y picante 5 (Asuka) 650, kishimen Ángel 650, caramelo ámbar Ángel 990, arare Shiraki 734 / surtido 572, botellas dango Flanders Frits cinco 3.500, parfait pudin batata 800; fuera del recinto: nerikiri A.T. Field 650, cervezas Entry Plug 990, cerveza Evangelion 1.480. Mirakan Unidad-01 Yokoi solo tres tiendas directas (Sumiyoshi, Nishiki, KITTE Nagoya); nerikiri y cervezas Meitetsu no en recinto (online/tiendas); caramelo sandía tras apertura. Cantidades limitadas.</p>",
+      "<h4>Aperçu</h4><p>EVANGELION CROSSING EXPO a eu lieu du samedi 10 février au dimanche 7 avril 2024 au Telepia Hall Nagoya avec environ 4 000 pièces, 10 h-17 h, dernière entrée 16 h 30; entrée générale 1 800 yens, élèves 1 200, taxes incluses, prévente et jour même identiques.</p><h4>Détails</h4><p>Porte-clés acryliques dialecte Nagoya, trois types, 600 yens; stands acryliques Expo deux types 1 980 et porte-clés style SNS deux types 990, début à Nagoya puis lieux suivants. Achats de 5 000 yens et plus donnaient un sac visuel principal/logo couleur Unité-01 jusqu'à épuisement. Collaborations locales illustrées, taxes incluses: sauce Yokoi 1 100, miso Nakamo 200 g 580, manju grenouille Aoyagi six 1 760 / uiro 15 (Rei/Mari/Asuka) 2 420 / 10 (Unité-01) 1 980, bonbon pastèque Kaji Meitetsu 770 (fin février), arare tantanmen Gifu (Rei) et piquant 5 (Asuka) 650, kishimen Ange 650, bonbon ambre Ange 990, arare Shiraki 734 / assortiment 572, bouteilles dango Flanders Frits cinq 3 500, parfait pudding patate douce 800; hors lieu: nerikiri A.T. Field 650, bières Entry Plug 990, bière Evangelion 1 480. Mirakan Unité-01 Yokoi trois boutiques directes seulement (Sumiyoshi, Nishiki, KITTE Nagoya); nerikiri et bières Meitetsu non vendus sur place (en ligne/boutiques); bonbon pastèque après ouverture. Quantités limitées.</p>"
+    ],
+    "d": [
+      "「EVANGELION CROSSING EXPO 福音戰士大博覽會」2月10日至4月7日在名古屋 Telepia Hall 舉行，展品約4,000件，門票一般1,800日圓、學生1,200日圓。",
+      "「EVANGELION CROSSING EXPO 福音戰士大博覽會」2月10日至4月7日在名古屋 Telepia Hall 舉行，展品約4,000件，門票一般1,800日圓、學生1,200日圓。",
+      "“EVANGELION CROSSING EXPO 福音战士大博览会”2月10日至4月7日在名古屋 Telepia Hall 举行，展品约4,000件，门票一般1,800日圆、学生1,200日圆。",
+      "EVANGELION CROSSING EXPO ran 10 February–7 April at Nagoya's Telepia Hall with about 4,000 exhibits; admission ¥1,800 general, ¥1,200 for school students.",
+      "「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」が2月10日から4月7日まで名古屋テレピアホールで開催され展示総数約4,000点。入場料は一般1,800円、小・中・高生1,200円。",
+      "'EVANGELION CROSSING EXPO 에반게리온 대박람회'가 2월 10일부터 4월 7일까지 나고야 테레피아 홀에서 열리며 전시 약 4,000점. 입장료 일반 1,800엔, 초·중·고생 1,200엔.",
+      "EVANGELION CROSSING EXPO estuvo del 10 de febrero al 7 de abril en el Telepia Hall de Nagoya con unas 4.000 piezas; entrada general 1.800 yenes, estudiantes 1.200.",
+      "EVANGELION CROSSING EXPO a eu lieu du 10 février au 7 avril au Telepia Hall de Nagoya avec environ 4 000 pièces ; entrée 1 800 yens, élèves 1 200 yens."
+    ],
+    "p1": [
+      "期間：2024-02-10至04-07・Telepia Hall",
+      "期間：2024-02-10至04-07・Telepia Hall",
+      "期间：2024-02-10至04-07・Telepia Hall",
+      "10 Feb-7 Apr 2024, Telepia Hall",
+      "2024-02-10～04-07・テレピアホール",
+      "2024-02-10~04-07·텔레피아 홀",
+      "10 feb-7 abr 2024, Telepia Hall",
+      "10 févr.-7 avr. 2024, Telepia Hall"
+    ],
+    "gal1": [
+      "名古屋方言鑰匙扣3種",
+      "名古屋方言鑰匙扣3種",
+      "名古屋方言钥匙扣3种",
+      "Three Nagoya dialect keyholders",
+      "名古屋弁キーホルダー3種",
+      "나고야 방언 키홀더 3종",
+      "Tres llaveros dialecto Nagoya",
+      "Trois porte-clés dialecte Nagoya"
+    ],
+    "gal2": [
+      "博覽會限定立牌2種",
+      "博覽會限定立牌2種",
+      "博览会限定立牌2种",
+      "Two Expo acrylic stands",
+      "エヴァ博限定アクリルスタンド2種",
+      "박람회 한정 아크릴 스탠드 2종",
+      "Dos stands acrílicos Expo",
+      "Deux stands acryliques Expo"
+    ],
+    "gal3": [
+      "SNS風鑰匙扣2種",
+      "SNS風鑰匙扣2種",
+      "SNS风钥匙扣2种",
+      "Two SNS-style keyholders",
+      "SNS風キーホルダー2種",
+      "SNS풍 키홀더 2종",
+      "Dos llaveros estilo SNS",
+      "Deux porte-clés style SNS"
+    ],
+    "gal4": [
+      "特典購物袋正反面",
+      "特典購物袋正反面",
+      "特典购物袋正反面",
+      "Bonus shopper front and back",
+      "特典ショッパー表裏",
+      "특전 쇼핑백 앞뒤",
+      "Bolsa de regalo anverso y reverso",
+      "Sac offert recto verso"
+    ],
+    "gal5": [
+      "名古屋本地聯名商品海報",
+      "名古屋本地聯名商品海報",
+      "名古屋本地联名商品海报",
+      "Nagoya local collaboration products poster",
+      "名古屋ご当地コラボ商品ポスター",
+      "나고야 현지 협업 상품 포스터",
+      "Cartel productos colaboración Nagoya",
+      "Affiche produits collaboration Nagoya"
+    ]
+  },
+  "related": [
+    "collab:e4",
+    "news:eva-21268",
+    "news:eva-21293"
   ],
-  "full": [
-   "<h4>概要</h4><p>「EVANGELION CROSSING EXPO 福音戰士大博覽會」2月10日至4月7日在名古屋 Telepia Hall 舉行，展品約4,000件，門票一般1,800日圓、學生1,200日圓。</p><h4>詳情</h4><p>名古屋限定名言方言壓克力鑰匙扣各600日圓，另有立牌及 SNS 風鑰匙扣；物販消費滿5,000日圓贈購物袋，並販售名古屋本地聯名商品。</p>",
-   "<h4>概要</h4><p>「EVANGELION CROSSING EXPO 福音戰士大博覽會」2月10日至4月7日喺名古屋 Telepia Hall 舉行，展品約4,000件，門票一般1,800日圓、學生1,200日圓。</p><h4>詳情</h4><p>名古屋限定名言方言壓克力鑰匙扣各600日圓，另有立牌同 SNS 風鑰匙扣；物販消費滿5,000日圓贈購物袋，並販售名古屋本地聯名商品。</p>",
-   "<h4>概要</h4><p>「EVANGELION CROSSING EXPO 福音战士大博览会」2月10日至4月7日在名古屋 Telepia Hall 举行，展品约4,000件，门票一般1,800日圆、学生1,200日圆。</p><h4>详情</h4><p>名古屋限定名言方言压克力钥匙扣各600日圆，另有立牌及 SNS 风钥匙扣；物贩消费满5,000日圆赠购物袋，并贩售名古屋本地联名商品。</p>",
-   "<h4>Overview</h4><p>EVANGELION CROSSING EXPO ran 10 February–7 April at Nagoya's Telepia Hall with about 4,000 exhibits; admission ¥1,800 general, ¥1,200 for school students.</p><h4>Details</h4><p>Nagoya-only dialect-quote acrylic keychains were ¥600 each, alongside stands and SNS-style keychains; merchandise purchases over ¥5,000 earned a shopper bag, and local Nagoya collaboration goods were sold.</p>",
-   "<h4>概要</h4><p>「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」が2月10日から4月7日まで名古屋テレピアホールで開催され展示総数約4,000点。入場料は一般1,800円、小・中・高生1,200円。</p><h4>詳細</h4><p>名古屋限定の名台詞方言アクリルキーホルダーは各600円で、アクリルスタンドやSNS風キーホルダーも登場。物販5,000円以上でオリジナルショッパーをプレゼントし、名古屋ご当地コラボ商品も販売。</p>",
-   "<h4>개요</h4><p>'EVANGELION CROSSING EXPO 에반게리온 대박람회'가 2월 10일부터 4월 7일까지 나고야 테레피아 홀에서 열리며 전시 약 4,000점. 입장료 일반 1,800엔, 초·중·고생 1,200엔.</p><h4>상세</h4><p>나고야 한정 명대사 방언 아크릴 키링은 각 600엔, 아크릴 스탠드와 SNS풍 키링도 등장. 굿즈 5,000엔 이상 구매 시 오리지널 쇼퍼 증정, 나고야 현지 협업 상품도 판매.</p>",
-   "<h4>Resumen</h4><p>EVANGELION CROSSING EXPO estuvo del 10 de febrero al 7 de abril en el Telepia Hall de Nagoya con unas 4.000 piezas; entrada general 1.800 yenes, estudiantes 1.200.</p><h4>Detalles</h4><p>Llaveros acrílicos con frases en dialecto de Nagoya a 600 yenes, además de expositores y llaveros estilo red social; compras de merchandising superiores a 5.000 yenes recibían una bolsa, y había productos locales de Nagoya.</p>",
-   "<h4>Aperçu</h4><p>EVANGELION CROSSING EXPO a eu lieu du 10 février au 7 avril au Telepia Hall de Nagoya avec environ 4 000 pièces ; entrée 1 800 yens, élèves 1 200 yens.</p><h4>Détails</h4><p>Porte-clés acryliques de répliques en dialecte de Nagoya à 600 yens, supports et porte-clés style réseau social ; sac offert dès 5 000 yens de merchandising, et produits locaux de Nagoya en vente.</p>"
+  "images": [
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-294b89e35c360fbb0c77bca0fe5ea1a2.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ad7fc1b4e51bd6b5da9e274f93f97a38.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4d9a8f3389cdf7f2c306b7b5ee474023.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb3c0e65819fc0bbeee4bd52c061d80f.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3b81eba6546ba8f43606c9bce65a8fd4.webp",
+      "altKey": "gal5"
+    }
   ],
-  "d": [
-   "「EVANGELION CROSSING EXPO 福音戰士大博覽會」2月10日至4月7日在名古屋 Telepia Hall 舉行，展品約4,000件，門票一般1,800日圓、學生1,200日圓。",
-   "「EVANGELION CROSSING EXPO 福音戰士大博覽會」2月10日至4月7日喺名古屋 Telepia Hall 舉行，展品約4,000件，門票一般1,800日圓、學生1,200日圓。",
-   "「EVANGELION CROSSING EXPO 福音战士大博览会」2月10日至4月7日在名古屋 Telepia Hall 举行，展品约4,000件，门票一般1,800日圆、学生1,200日圆。",
-   "EVANGELION CROSSING EXPO ran 10 February–7 April at Nagoya's Telepia Hall with about 4,000 exhibits; admission ¥1,800 general, ¥1,200 for school students.",
-   "「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」が2月10日から4月7日まで名古屋テレピアホールで開催され展示総数約4,000点。入場料は一般1,800円、小・中・高生1,200円。",
-   "'EVANGELION CROSSING EXPO 에반게리온 대박람회'가 2월 10일부터 4월 7일까지 나고야 테레피아 홀에서 열리며 전시 약 4,000점. 입장료 일반 1,800엔, 초·중·고생 1,200엔.",
-   "EVANGELION CROSSING EXPO estuvo del 10 de febrero al 7 de abril en el Telepia Hall de Nagoya con unas 4.000 piezas; entrada general 1.800 yenes, estudiantes 1.200.",
-   "EVANGELION CROSSING EXPO a eu lieu du 10 février au 7 avril au Telepia Hall de Nagoya avec environ 4 000 pièces ; entrée 1 800 yens, élèves 1 200 yens."
-  ],
-  "p1": [
-   "日期／期間：2024-02-08",
-   "日期／期間：2024-02-08",
-   "日期／期间：2024-02-08",
-   "Date / Period: 2024-02-08",
-   "日付・期間：2024-02-08",
-   "날짜·기간：2024-02-08",
-   "Fecha / periodo: 2024-02-08",
-   "Date / période: 2024-02-08"
-  ]
- }
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-20"
 }
