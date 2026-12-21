@@ -602,16 +602,16 @@ export function buildQuiz(lang: Lang): QuizData {
     'symbols',
     multiple(3),
   );
-  add('world', 'impact', 1, 2, t('impact'), group('2000 1999 2004 2015'), bh(125), 'behind');
+  add('world', 'impact', 1, 2, t('impact'), group('2000 1999 2004 2015'), description('second'), 'timeline');
   add(
     'world',
     'timeline',
     3,
     3,
-    t('world'),
-    [124, 127, 130, 134].map(bh),
-    [125, 128, 131, 135].map(bh).join(' → '),
-    'behind',
+    t('h.timeline') + ' · TV',
+    [1, 6, 8, 24].map(title),
+    [1, 6, 8, 24].map((n) => episode(n) + ' · ' + title(n)).join(' → '),
+    'timeline',
     sequence(),
   );
   add(
@@ -752,7 +752,7 @@ export function buildQuiz(lang: Lang): QuizData {
     3,
     t('year') + ' · ' + t('eoe.t'),
     group('1997 1995 1998 1999'),
-    bh(158),
+    '1997.03 · DEATH AND REBIRTH / 1997.07 · THE END OF EVANGELION',
     'behind',
   );
   add(
@@ -797,14 +797,14 @@ export function buildQuiz(lang: Lang): QuizData {
     t('eoe.airLabel'),
     'story',
   );
-  add('film', 'credit', 3, 3, 'Air · 1997 / 03', yesNo, bh(158), 'behind', check(false));
+  add('film', 'credit', 3, 3, 'Air · 1997 / 03', yesNo, '1997.03 · DEATH AND REBIRTH / 1997.07 · THE END OF EVANGELION', 'behind', check(false));
 
   const films = group('jo ha q thrice');
 
   const years = group('2007 2009 2012 2021');
   const lengths = group('101 112 96 155');
   for (const [i, id] of films.entries()) {
-    const why = t('rb.' + id + '.meta');
+    const why = [movie(id), years[i], lengths[i] + ' min'].join(' · ');
     for (const [k, values] of [years, lengths].entries()) {
       add(
         'rebuild',
@@ -977,7 +977,7 @@ export function buildQuiz(lang: Lang): QuizData {
       7,
       t(i < 8 ? 'voice' : 'staffRole') + ' · ' + role,
       [id, pool[i % pool.length], pool[(i + 2) % pool.length], pool[(i + 4) % pool.length]].map(bh),
-      bh(id + 2),
+      bh(id) + ' · ' + role,
       'behind',
     );
   }
@@ -998,7 +998,7 @@ export function buildQuiz(lang: Lang): QuizData {
     4,
     'khara · ' + t('founded'),
     group('2006 2007 2005 2009'),
-    bh(161),
+    bh(6),
     'behind',
   );
   add(
@@ -1006,9 +1006,9 @@ export function buildQuiz(lang: Lang): QuizData {
     'directors',
     4,
     7,
-    movie('q') + ' · Director',
+    movie('thrice') + ' · Director',
     [76, 80, 64, 88].map(bh),
-    bh(78),
+    [bh(76), bh(80), 'Katsuichi Nakayama'].join(' / '),
     'behind',
     multiple(2),
   );
@@ -1115,9 +1115,9 @@ export function buildQuiz(lang: Lang): QuizData {
     'netflix',
     2,
     8,
-    'Netflix · ' + t('released'),
+    bh(100) + ' · ' + t('released'),
     group('2019 2017 2018 2020'),
-    bh(104),
+    bh(101),
     'behind',
   );
   add(
@@ -1125,9 +1125,9 @@ export function buildQuiz(lang: Lang): QuizData {
     'renewal',
     4,
     8,
-    'Renewal DVD · ' + t('released'),
-    group('2003 2000 1999 2005'),
-    bh(101),
+    'EVANGELION:3.0+1.11 · Blu-ray · ' + t('released'),
+    group('2023 2021 2022 2024'),
+    bh(107),
     'behind',
   );
   add(
