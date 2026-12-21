@@ -1,86 +1,195 @@
 {
- "id": "eva-20115",
- "publishedAt": "2023-07-25",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/20115",
-   "label": "EVA INFO JP",
-   "publishedAt": "2023-07-25"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "【追加資訊】EVA 大博覽會秋田會場聯名商品與雪糕 Additional Info: Akita Expo Collaboration Goods and Ice Cream 【追加情報】エヴァ博ついに秋田上陸！横手市増田まんが美術館で開催中！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/20115",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2023 年 7 月 25 日",
-   "2023 年 7 月 25 日",
-   "2023 年 7 月 25 日",
-   "25 Jul 2023",
-   "2023年7月25日",
-   "2023년 7월 25일",
-   "25 jul 2023",
-   "25 juil. 2023"
+  "id": "eva-20115",
+  "publishedAt": "2023-07-25",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2023-07-01",
+    "end": "2023-09-24"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/20115",
+      "label": "EVA INFO JP",
+      "publishedAt": "2023-07-25"
+    }
   ],
-  "t": [
-   "【追加資訊】EVA 大博覽會秋田會場聯名商品與雪糕",
-   "【追加資訊】EVA 大博覽會秋田會場聯名商品同雪糕",
-   "【追加资讯】EVA 大博览会秋田会场联名商品与雪糕",
-   "Additional Info: Akita Expo Collaboration Goods and Ice Cream",
-   "【追加情報】エヴァ博ついに秋田上陸！横手市増田まんが美術館で開催中！",
-   "추가 정보: 아키타 박람회 협업 상품과 아이스크림",
-   "Info adicional: productos e helado de la exposición de Akita",
-   "Infos supplémentaires : produits et glace de l'exposition d'Akita"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "橫手市增田漫畫美術館的 EVA 大博覽會推出與高橋義廣《銀牙》聯名的商品，並在平日供應杯裝 EVA 雪糕。",
-   "橫手市增田漫畫美術館嘅 EVA 大博覽會推出同高橋義廣《銀牙》聯名嘅商品，並喺平日供應杯裝 EVA 雪糕。",
-   "横手市增田漫画美术馆的 EVA 大博览会推出与高桥义广《银牙》联名的商品，并在平日供应杯装 EVA 雪糕。",
-   "The Evangelion Expo at Yokote Masuda Manga Museum sold collaboration goods with Yoshihiro Takahashi's Ginga and served cup EVA ice cream on weekdays.",
-   "横手市増田まんが美術館のエヴァンゲリオン大博覧会で高橋よしひろ『銀牙』とのコラボ商品が発売され、平日限定でカップアイスも販売された。",
-   "요코테시 마스다 만화미술관의 에반게리온 대박람회에서 타카하시 요시히로 『은아』 협업 상품이 출시되고 평일 한정 컵 아이스크림도 판매됐다.",
-   "La exposición en el Museo de Manga Masuda de Yokote vendió productos con Ginga de Yoshihiro Takahashi y helado EVA en vaso entre semana.",
-   "L'exposition au musée de manga Masuda de Yokote a vendu des produits avec Ginga de Yoshihiro Takahashi et de la glace EVA en pot en semaine."
+  "search": "EVANGELION CROSSING EXPO エヴァンゲリオン大博覧会 横手市増田まんが美術館 高橋よしひろ 銀牙 GINGA エヴァヘラ・アイス |cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eaf6b0493a8101434c6529772151f8e8.webp",
+  "link": "https://www.eva-info.jp/20115",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2023 年 7 月 25 日",
+      "2023 年 7 月 25 日",
+      "2023 年 7 月 25 日",
+      "25 Jul 2023",
+      "2023年7月25日",
+      "2023년 7월 25일",
+      "25 jul 2023",
+      "25 juil. 2023"
+    ],
+    "t": [
+      "【追加資訊】EVA 大博覽會秋田會場（橫手市增田漫畫美術館）聯名商品與杯裝雪糕",
+      "【追加資訊】EVA 大博覽會秋田會場（橫手市增田漫畫美術館）聯名商品與杯裝雪糕",
+      "【追加资讯】EVA 大博览会秋田会场（横手市增田漫画美术馆）联名商品与杯装雪糕",
+      "Additional Info: Evangelion Expo Akita venue (Yokote Masuda Manga Museum) collaboration goods and cup ice cream",
+      "【追加情報】エヴァ博ついに秋田上陸！横手市増田まんが美術館で開催中！",
+      "추가 정보: 에반게리온 대박람회 아키타 회장(요코테시 마스다 만화미술관) 협업 상품과 컵 아이스크림",
+      "Info adicional: exposición Evangelion sede Akita (Museo de Manga Masuda de Yokote), productos e helado en vaso",
+      "Infos supplémentaires : exposition Evangelion d'Akita (musée de manga Masuda de Yokote), produits et glace en pot"
+    ],
+    "short": [
+      "橫手市增田漫畫美術館 EVA 大博覽會秋田會場（2023 年 7 月 1 日至 9 月 24 日）推出與高橋義廣《銀牙》聯名的商品，並在平日供應杯裝 EVA 雪糕（每杯 400 日圓連稅）。",
+      "橫手市增田漫畫美術館 EVA 大博覽會秋田會場（2023 年 7 月 1 日至 9 月 24 日）推出與高橋義廣《銀牙》聯名的商品，並在平日供應杯裝 EVA 雪糕（每杯 400 日圓連稅）。",
+      "横手市增田漫画美术馆 EVA 大博览会秋田会场（2023 年 7 月 1 日至 9 月 24 日）推出与高桥义广《银牙》联名的商品，并在平日供应杯装 EVA 雪糕（每杯 400 日圆连税）。",
+      "The Evangelion Expo Akita venue at Yokote Masuda Manga Museum (1 July–24 September 2023) sold collaboration goods with Yoshihiro Takahashi's Ginga and served cup EVA ice cream on weekdays (¥400 per cup including tax).",
+      "横手市増田まんが美術館のエヴァンゲリオン大博覧会秋田会場（2023年7月1日〜9月24日）で高橋よしひろ『銀牙』とのコラボ商品が発売され、平日限定でカップアイス（1個400円・税込）も販売された。",
+      "요코테시 마스다 만화미술관 에반게리온 대박람회 아키타 회장(2023년 7월 1일~9월 24일)에서 타카하시 요시히로 『은아』 협업 상품이 출시되고 평일 한정 컵 아이스크림(1개 400엔·세금 포함)도 판매됐다.",
+      "La sede de Akita de la exposición Evangelion en el Museo de Manga Masuda de Yokote (1 de julio–24 de septiembre de 2023) vendió productos con Ginga de Yoshihiro Takahashi y helado EVA en vaso entre semana (400 yenes con impuestos).",
+      "L'exposition Evangelion d'Akita au musée de manga Masuda de Yokote (1er juillet–24 septembre 2023) a vendu des produits avec Ginga de Yoshihiro Takahashi et de la glace EVA en pot en semaine (400 yens taxes incluses)."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO -EVANGELION 大博覽會-」秋田會場於橫手市增田漫畫美術館舉行，圖示會期為 2023 年 7 月 1 日（星期六）至 9 月 24 日（星期日）。追加資訊：為紀念大博覽會舉行，與橫手市增田漫畫美術館名譽館長高橋義廣的代表作《銀牙 -流星 銀-》主角「銀」聯名，聯名第一彈商品在館內「EVANGELION EX STORE」販售；大博覽會期間，博物館商店「Straw Hat」以「EVANGELION EX STORE」名義營業，商店使用詳情見漫畫美術館網站，入場前須確認大博覽會注意事項。</p><h4>詳情</h4><p>聯名商品：A4 透明文件夾 550 日圓連稅，尺寸 A4（220×310mm）；B4 迷你海報 1,100 日圓連稅，尺寸 B4（257×364mm）；圖示為設計示意。平日限定杯裝雪糕：原本只在星期六、日及公眾假期於漫畫美術館入口販售、與 Shindo Reito（原文：進藤冷凍）聯名的「EVA Hera Ice」，由 2023 年 7 月 19 日（星期三）起平日限定在漫畫咖啡廳以杯裝販售，只限堂食、不可外帶，無聯名特典；營業時間 10:00–16:00（最後點餐 15:30）。2023 年 8 月 14 日（星期一）至 16 日（星期三）盂蘭盆期間雖為平日，但入口前以散裝形式販售 EVA Hera Ice，漫畫咖啡廳杯裝雪糕暫停。口味圖示三款，每杯 400 日圓連稅：綾波零（梳打×牛奶）、初號機（麝香葡萄×葡萄）、明日香（士多啤梨×香橙）。</p>",
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO -EVANGELION 大博覽會-」秋田會場於橫手市增田漫畫美術館舉行，圖示會期為 2023 年 7 月 1 日（星期六）至 9 月 24 日（星期日）。追加資訊：為紀念大博覽會舉行，與橫手市增田漫畫美術館名譽館長高橋義廣的代表作《銀牙 -流星 銀-》主角「銀」聯名，聯名第一彈商品在館內「EVANGELION EX STORE」販售；大博覽會期間，博物館商店「Straw Hat」以「EVANGELION EX STORE」名義營業，商店使用詳情見漫畫美術館網站，入場前須確認大博覽會注意事項。</p><h4>詳情</h4><p>聯名商品：A4 透明文件夾 550 日圓連稅，尺寸 A4（220×310mm）；B4 迷你海報 1,100 日圓連稅，尺寸 B4（257×364mm）；圖示為設計示意。平日限定杯裝雪糕：原本只在星期六、日及公眾假期於漫畫美術館入口販售、與 Shindo Reito（原文：進藤冷凍）聯名的「EVA Hera Ice」，由 2023 年 7 月 19 日（星期三）起平日限定在漫畫咖啡廳以杯裝販售，只限堂食、不可外帶，無聯名特典；營業時間 10:00–16:00（最後點餐 15:30）。2023 年 8 月 14 日（星期一）至 16 日（星期三）盂蘭盆期間雖為平日，但入口前以散裝形式販售 EVA Hera Ice，漫畫咖啡廳杯裝雪糕暫停。口味圖示三款，每杯 400 日圓連稅：綾波零（梳打×牛奶）、初號機（麝香葡萄×葡萄）、明日香（士多啤梨×香橙）。</p>",
+      "<h4>概要</h4><p>“EVANGELION CROSSING EXPO -EVANGELION 大博览会-”秋田会场于横手市增田漫画美术馆举行，图示会期为 2023 年 7 月 1 日（星期六）至 9 月 24 日（星期日）。追加资讯：为纪念大博览会举行，与横手市增田漫画美术馆名誉馆长高桥义广的代表作《银牙 -流星 银-》主角“银”联名，联名第一弹商品在馆内“EVANGELION EX STORE”贩售；大博览会期间，博物馆商店“Straw Hat”以“EVANGELION EX STORE”名义营业，商店使用详情见漫画美术馆网站，入场前须确认大博览会注意事项。</p><h4>详情</h4><p>联名商品：A4 透明文件夹 550 日圆连税，尺寸 A4（220×310mm）；B4 迷你海报 1,100 日圆连税，尺寸 B4（257×364mm）；图示为设计示意。平日限定杯装雪糕：原本只在星期六、日及公众假期于漫画美术馆入口贩售、与 Shindo Reito（原文：进藤冷冻）联名的“EVA Hera Ice”，由 2023 年 7 月 19 日（星期三）起平日限定在漫画咖啡厅以杯装贩售，只限堂食、不可外带，无联名特典；营业时间 10:00–16:00（最后点餐 15:30）。2023 年 8 月 14 日（星期一）至 16 日（星期三）盂兰盆期间虽为平日，但入口前以散装形式贩售 EVA Hera Ice，漫画咖啡厅杯装雪糕暂停。口味图示三款，每杯 400 日圆连税：绫波零（梳打×牛奶）、初号机（麝香葡萄×葡萄）、明日香（士多啤梨×香橙）。</p>",
+      "<h4>Overview</h4><p>The Evangelion Crossing Expo Akita venue was held at Yokote Masuda Manga Museum, with dates shown as Saturday 1 July to Sunday 24 September 2023. Additional information: to mark the expo, a collaboration with Gin, protagonist of Ginga: Nagareboshi Gin by Yoshihiro Takahashi, honorary director of the museum, was realised, and the first collaboration goods were sold at the in-museum Evangelion EX Store; during the expo the museum shop 'Straw Hat' operated as the Evangelion EX Store, with shop use details on the museum website and expo cautions to be checked before visiting.</p><h4>Details</h4><p>Collaboration goods: A4 clear file ¥550 including tax, A4 size (220×310mm); B4 mini poster ¥1,100 including tax, B4 size (257×364mm); images are design illustrations. Weekday cup ice cream: the Eva Hera Ice collaboration with Shindo Reito, previously sold only on Saturdays, Sundays and holidays at the museum entrance, was sold in cups on weekdays only at the Manga Cafe from Wednesday 19 July 2023, eat-in only with no takeaway and no collaboration bonus; hours 10:00–16:00 (last order 15:30). From Monday 14 to Wednesday 16 August 2023, though weekdays, cup sales at the cafe were suspended during Obon while Eva Hera Ice was sold loose in front of the entrance. Three flavours shown, ¥400 per cup including tax: Rei (soda × milk), Unit-01 (muscat × grape), Asuka (strawberry × orange).</p>",
+      "<h4>概要</h4><p>「EVANGELION CROSSING EXPO -エヴァンゲリオン大博覧会-」秋田会場が横手市増田まんが美術館で開催され、画像の会期は2023年7月1日（土）〜9月24日（日）。追加情報として、開催を記念し横手市増田まんが美術館名誉館長の高橋よしひろ代表作「銀牙ー流れ星 銀ー」の主人公・銀とのコラボレーションが実現し、コラボ第一弾商品がまんが美術館内「EVANGELION EX STORE」で販売された。エヴァ博開催中、ミュージアムショップ「Straw Hat」は「EVANGELION EX STORE」として営業し、ショップ利用はまんが美術館HP、来場前にエヴァ博の注意事項確認が案内された。</p><h4>詳細</h4><p>コラボ商品：A4クリアファイル550円（税込）、サイズA4（220×310mm）。B4ミニポスター1,100円（税込）、サイズB4（257×364mm）。画像はイメージ。平日限定カップアイス：土日祝日限定でまんが美術館入り口で販売されていた進藤冷凍とのコラボ商品「エヴァヘラ・アイス」が、2023年7月19日（水）から平日限定でマンガカフェにてカップ販売された。店内飲食のみで持ち帰り不可、コラボ特典なし。営業時間10:00〜16:00（ラストオーダー15:30）。2023年8月14日（月）〜16日（水）は平日だがお盆期間中は入り口前でバラ盛り販売のため、マンガカフェでのカップアイス販売は休止。味は画像の3種、各400円（税込）：レイ（ソーダ×ミルク）、初号機（マスカット×ブドウ）、アスカ（いちご×オレンジ）。</p>",
+      "<h4>개요</h4><p>'EVANGELION CROSSING EXPO -에반게리온 대박람회-' 아키타 회장이 요코테시 마스다 만화미술관에서 열렸으며 이미지상 회기는 2023년 7월 1일(토)~9월 24일(일). 추가 정보로 개최를 기념해 요코테시 마스다 만화미술관 명예관장 타카하시 요시히로의 대표작 『은아 -유성 은-』 주인공 은과의 협업이 실현돼 협업 제1탄 상품이 미술관 내 'EVANGELION EX STORE'에서 판매됐다. 박람회 기간 뮤지엄 숍 'Straw Hat'은 'EVANGELION EX STORE'로 영업했고, 숍 이용은 만화미술관 홈페이지, 방문 전 박람회 주의사항 확인이 안내됐다.</p><h4>상세</h4><p>협업 상품: A4 클리어 파일 550엔(세금 포함), 크기 A4(220×310mm). B4 미니 포스터 1,100엔(세금 포함), 크기 B4(257×364mm). 이미지는 예시. 평일 한정 컵 아이스크림: 토·일·공휴일 한정으로 만화미술관 입구에서 판매되던 신도 레이토 협업 상품 '에바 헤라 아이스'가 2023년 7월 19일(수)부터 평일 한정으로 만화 카페에서 컵으로 판매됐다. 매장 내 취식만 가능하고 포장 불가, 협업 특전 없음. 영업시간 10:00~16:00(라스트 오더 15:30). 2023년 8월 14일(월)~16일(수)은 평일이지만 오봉 기간 입구 앞에서 벌크 판매를 해 만화 카페 컵 아이스크림 판매는 중단됐다. 맛은 이미지의 3종, 각 400엔(세금 포함): 레이(소다×밀크), 초호기(머스캣×포도), 아스카(딸기×오렌지).</p>",
+      "<h4>Resumen</h4><p>La sede de Akita de Evangelion Crossing Expo se celebró en el Museo de Manga Masuda de Yokote, con fechas en imagen del sábado 1 de julio al domingo 24 de septiembre de 2023. Información adicional: para conmemorar la exposición se realizó una colaboración con Gin, protagonista de Ginga: Nagareboshi Gin de Yoshihiro Takahashi, director honorario del museo, y los primeros productos se vendieron en la Evangelion EX Store del museo; durante la exposición la tienda 'Straw Hat' operó como Evangelion EX Store, con detalles en la web del museo y avisos a revisar antes de visitar.</p><h4>Detalles</h4><p>Productos: carpeta transparente A4 550 yenes con impuestos, tamaño A4 (220×310 mm); minipóster B4 1.100 yenes con impuestos, B4 (257×364 mm); imágenes ilustrativas. Helado en vaso entre semana: el Eva Hera Ice con Shindo Reito, antes solo sábados, domingos y festivos en la entrada, se vendió en vaso solo entre semana en el Manga Cafe desde el miércoles 19 de julio de 2023, solo para consumir allí, sin llevar y sin extra; horario 10:00–16:00 (último pedido 15:30). Del lunes 14 al miércoles 16 de agosto de 2023, aunque laborables, la venta en vaso se suspendió en Obon mientras se vendía suelto ante la entrada. Tres sabores en imagen, 400 yenes por vaso con impuestos: Rei (soda × leche), Unidad-01 (moscatel × uva), Asuka (fresa × naranja).</p>",
+      "<h4>Aperçu</h4><p>L'exposition Evangelion Crossing Expo d'Akita s'est tenue au musée de manga Masuda de Yokote, dates en image du samedi 1er juillet au dimanche 24 septembre 2023. Informations supplémentaires : pour marquer l'exposition, une collaboration avec Gin, héros de Ginga: Nagareboshi Gin de Yoshihiro Takahashi, directeur honoraire du musée, a été réalisée et les premiers produits vendus à l'Evangelion EX Store du musée ; pendant l'exposition, la boutique « Straw Hat » a fonctionné comme Evangelion EX Store, détails sur le site du musée et consignes à vérifier avant la visite.</p><h4>Détails</h4><p>Produits : pochette transparente A4 550 yens taxes incluses, format A4 (220×310 mm) ; mini-affiche B4 1 100 yens taxes incluses, B4 (257×364 mm) ; images d'illustration. Glace en pot en semaine : l'Eva Hera Ice avec Shindo Reito, vendue auparavant samedis, dimanches et jours fériés à l'entrée, a été vendue en pot en semaine uniquement au Manga Cafe dès le mercredi 19 juillet 2023, sur place uniquement, sans emporter ni bonus ; horaires 10 h–16 h (dernière commande 15 h 30). Du lundi 14 au mercredi 16 août 2023, bien qu'en semaine, la vente en pot a été suspendue pendant Obon, la glace étant vendue en vrac devant l'entrée. Trois parfums en image, 400 yens le pot taxes incluses : Rei (soda × lait), Unité-01 (muscat × raisin), Asuka (fraise × orange).</p>"
+    ],
+    "d": [
+      "橫手市增田漫畫美術館 EVA 大博覽會秋田會場（2023 年 7 月 1 日至 9 月 24 日）推出與高橋義廣《銀牙》聯名的商品，並在平日供應杯裝 EVA 雪糕（每杯 400 日圓連稅）。",
+      "橫手市增田漫畫美術館 EVA 大博覽會秋田會場（2023 年 7 月 1 日至 9 月 24 日）推出與高橋義廣《銀牙》聯名的商品，並在平日供應杯裝 EVA 雪糕（每杯 400 日圓連稅）。",
+      "横手市增田漫画美术馆 EVA 大博览会秋田会场（2023 年 7 月 1 日至 9 月 24 日）推出与高桥义广《银牙》联名的商品，并在平日供应杯装 EVA 雪糕（每杯 400 日圆连税）。",
+      "The Evangelion Expo Akita venue at Yokote Masuda Manga Museum (1 July–24 September 2023) sold collaboration goods with Yoshihiro Takahashi's Ginga and served cup EVA ice cream on weekdays (¥400 per cup including tax).",
+      "横手市増田まんが美術館のエヴァンゲリオン大博覧会秋田会場（2023年7月1日〜9月24日）で高橋よしひろ『銀牙』とのコラボ商品が発売され、平日限定でカップアイス（1個400円・税込）も販売された。",
+      "요코테시 마스다 만화미술관 에반게리온 대박람회 아키타 회장(2023년 7월 1일~9월 24일)에서 타카하시 요시히로 『은아』 협업 상품이 출시되고 평일 한정 컵 아이스크림(1개 400엔·세금 포함)도 판매됐다.",
+      "La sede de Akita de la exposición Evangelion en el Museo de Manga Masuda de Yokote (1 de julio–24 de septiembre de 2023) vendió productos con Ginga de Yoshihiro Takahashi y helado EVA en vaso entre semana (400 yenes con impuestos).",
+      "L'exposition Evangelion d'Akita au musée de manga Masuda de Yokote (1er juillet–24 septembre 2023) a vendu des produits avec Ginga de Yoshihiro Takahashi et de la glace EVA en pot en semaine (400 yens taxes incluses)."
+    ],
+    "p1": [
+      "秋田會場：2023-07-01 至 2023-09-24，橫手市增田漫畫美術館",
+      "秋田會場：2023-07-01 至 2023-09-24，橫手市增田漫畫美術館",
+      "秋田会场：2023-07-01 至 2023-09-24，横手市增田漫画美术馆",
+      "Akita venue: 1 Jul–24 Sep 2023, Yokote Masuda Manga Museum",
+      "秋田会場：2023-07-01〜2023-09-24、横手市増田まんが美術館",
+      "아키타 회장: 2023-07-01~2023-09-24, 요코테시 마스다 만화미술관",
+      "Sede Akita: 1 jul–24 sep 2023, Museo de Manga Masuda de Yokote",
+      "Akita : 1er juil.–24 sept. 2023, musée de manga Masuda de Yokote"
+    ],
+    "gal1": [
+      "《銀牙》聯名 A4 透明文件夾 550 日圓與 B4 迷你海報 1,100 日圓",
+      "《銀牙》聯名 A4 透明文件夾 550 日圓與 B4 迷你海報 1,100 日圓",
+      "《银牙》联名 A4 透明文件夹 550 日圆与 B4 迷你海报 1,100 日圆",
+      "Ginga collaboration A4 clear file ¥550 and B4 mini poster ¥1,100",
+      "銀牙コラボA4クリアファイル550円・B4ミニポスター1,100円",
+      "은아 협업 A4 클리어 파일 550엔·B4 미니 포스터 1,100엔",
+      "Carpeta A4 Ginga 550 yenes y minipóster B4 1.100 yenes",
+      "Pochette A4 Ginga 550 yens et mini-affiche B4 1 100 yens"
+    ],
+    "gal2": [
+      "《銀牙》聯名透明文件夾正反面",
+      "《銀牙》聯名透明文件夾正反面",
+      "《银牙》联名透明文件夹正反面",
+      "Ginga collaboration clear file front and back",
+      "銀牙コラボクリアファイル表裏",
+      "은아 협업 클리어 파일 앞뒤",
+      "Carpeta transparente Ginga anverso y reverso",
+      "Pochette transparente Ginga recto verso"
+    ],
+    "gal3": [
+      "《銀牙》聯名 B4 迷你海報圖案",
+      "《銀牙》聯名 B4 迷你海報圖案",
+      "《银牙》联名 B4 迷你海报图案",
+      "Ginga collaboration B4 mini poster artwork",
+      "銀牙コラボB4ミニポスター図柄",
+      "은아 협업 B4 미니 포스터 도안",
+      "Arte del minipóster B4 Ginga",
+      "Illustration de la mini-affiche B4 Ginga"
+    ],
+    "gal4": [
+      "漫畫咖啡廳杯裝 EVA 雪糕三杯",
+      "漫畫咖啡廳杯裝 EVA 雪糕三杯",
+      "漫画咖啡厅杯装 EVA 雪糕三杯",
+      "Three cups of EVA ice cream at the Manga Cafe",
+      "マンガカフェのカップエヴァアイス3個",
+      "만화 카페 컵 에바 아이스크림 3개",
+      "Tres vasos de helado EVA en el Manga Cafe",
+      "Trois pots de glace EVA au Manga Cafe"
+    ],
+    "gal5": [
+      "綾波零杯裝雪糕，梳打×牛奶，每杯 400 日圓",
+      "綾波零杯裝雪糕，梳打×牛奶，每杯 400 日圓",
+      "绫波零杯装雪糕，梳打×牛奶，每杯 400 日圆",
+      "Rei cup ice cream, soda × milk, ¥400",
+      "レイのカップアイス、ソーダ×ミルク、400円",
+      "레이 컵 아이스크림, 소다×밀크, 400엔",
+      "Helado en vaso Rei, soda × leche, 400 yenes",
+      "Glace en pot Rei, soda × lait, 400 yens"
+    ],
+    "gal6": [
+      "初號機杯裝雪糕，麝香葡萄×葡萄，每杯 400 日圓",
+      "初號機杯裝雪糕，麝香葡萄×葡萄，每杯 400 日圓",
+      "初号机杯装雪糕，麝香葡萄×葡萄，每杯 400 日圆",
+      "Unit-01 cup ice cream, muscat × grape, ¥400",
+      "初号機のカップアイス、マスカット×ブドウ、400円",
+      "초호기 컵 아이스크림, 머스캣×포도, 400엔",
+      "Helado en vaso Unidad-01, moscatel × uva, 400 yenes",
+      "Glace en pot Unité-01, muscat × raisin, 400 yens"
+    ],
+    "gal7": [
+      "明日香杯裝雪糕，士多啤梨×香橙，每杯 400 日圓",
+      "明日香杯裝雪糕，士多啤梨×香橙，每杯 400 日圓",
+      "明日香杯装雪糕，士多啤梨×香橙，每杯 400 日圆",
+      "Asuka cup ice cream, strawberry × orange, ¥400",
+      "アスカのカップアイス、いちご×オレンジ、400円",
+      "아스카 컵 아이스크림, 딸기×오렌지, 400엔",
+      "Helado en vaso Asuka, fresa × naranja, 400 yenes",
+      "Glace en pot Asuka, fraise × orange, 400 yens"
+    ]
+  },
+  "related": [
+    "eva-19028",
+    "collab:e4"
   ],
-  "full": [
-   "<h4>概要</h4><p>橫手市增田漫畫美術館的 EVA 大博覽會推出與高橋義廣《銀牙》聯名的商品，並在平日供應杯裝 EVA 雪糕。</p><h4>詳情</h4><p>聯名第一彈包括 A4 透明文件夾（550 日圓連稅）與 B4 迷你海報（1,100 日圓連稅），於館內 EVANGELION EX STORE 發售；杯裝雪糕由 7 月 19 日起平日在漫畫咖啡廳供應，只限堂食。</p>",
-   "<h4>概要</h4><p>橫手市增田漫畫美術館嘅 EVA 大博覽會推出同高橋義廣《銀牙》聯名嘅商品，並喺平日供應杯裝 EVA 雪糕。</p><h4>詳情</h4><p>聯名第一彈包括 A4 透明文件夾（550 日圓連稅）同 B4 迷你海報（1,100 日圓連稅），於館內 EVANGELION EX STORE 發售；杯裝雪糕由 7 月 19 日起平日喺漫畫咖啡廳供應，只限堂食。</p>",
-   "<h4>概要</h4><p>横手市增田漫画美术馆的 EVA 大博览会推出与高桥义广《银牙》联名的商品，并在平日供应杯装 EVA 雪糕。</p><h4>详情</h4><p>联名第一弹包括 A4 透明文件夹（550 日圆连税）与 B4 迷你海报（1,100 日圆连税），于馆内 EVANGELION EX STORE 发售；杯装雪糕由 7 月 19 日起平日在漫画咖啡厅供应，只限堂食。</p>",
-   "<h4>Overview</h4><p>The Evangelion Expo at Yokote Masuda Manga Museum sold collaboration goods with Yoshihiro Takahashi's Ginga and served cup EVA ice cream on weekdays.</p><h4>Details</h4><p>The first collaboration items, an A4 clear file (¥550) and B4 mini poster (¥1,100, tax included), were sold at the in-museum EVANGELION EX STORE; cup ice cream was served on weekdays at the manga café from 19 July, eat-in only.</p>",
-   "<h4>概要</h4><p>横手市増田まんが美術館のエヴァンゲリオン大博覧会で高橋よしひろ『銀牙』とのコラボ商品が発売され、平日限定でカップアイスも販売された。</p><h4>詳細</h4><p>コラボ第一弾のA4クリアファイル（550円税込）とB4ミニポスター（1,100円税込）が館内EVANGELION EX STOREで販売され、カップアイスは7月19日から平日限定でマンガカフェにて店内飲食のみで提供された。</p>",
-   "<h4>개요</h4><p>요코테시 마스다 만화미술관의 에반게리온 대박람회에서 타카하시 요시히로 『은아』 협업 상품이 출시되고 평일 한정 컵 아이스크림도 판매됐다.</p><h4>상세</h4><p>협업 제1탄 A4 클리어 파일(550엔)과 B4 미니 포스터(1,100엔, 세금 포함)가 관내 EVANGELION EX STORE에서 판매됐고, 컵 아이스크림은 7월 19일부터 평일 한정 만화 카페에서 매장 취식만으로 제공됐다.</p>",
-   "<h4>Resumen</h4><p>La exposición en el Museo de Manga Masuda de Yokote vendió productos con Ginga de Yoshihiro Takahashi y helado EVA en vaso entre semana.</p><h4>Detalles</h4><p>Los primeros productos, carpeta A4 (550 yenes) y mini póster B4 (1.100, con impuestos), se vendieron en la EVANGELION EX STORE del museo; el helado en vaso se sirvió entre semana en el café manga desde el 19 de julio, solo para consumir allí.</p>",
-   "<h4>Aperçu</h4><p>L'exposition au musée de manga Masuda de Yokote a vendu des produits avec Ginga de Yoshihiro Takahashi et de la glace EVA en pot en semaine.</p><h4>Détails</h4><p>Premiers produits : pochette A4 (550 yens) et mini-poster B4 (1 100, taxes incluses) à l'EVANGELION EX STORE du musée ; glace en pot servie en semaine au café manga dès le 19 juillet, sur place uniquement.</p>"
+  "images": [
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2ff983ebd76ac91980c3ae788e8e3093.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-262017135a4debca0d8054b13a85afad.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c97d7493a0ce13f43dec1fbfb0c3fb6.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4066994ceadd156526558255a592698b.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e931ecd6e209820cee63202c60a2afbc.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1b38edf662bc0e6c276d00a4d3e6d9ab.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c0c5397750a2a09e1af9a2f9a017b109.webp",
+      "altKey": "gal7"
+    }
   ],
-  "d": [
-   "橫手市增田漫畫美術館的 EVA 大博覽會推出與高橋義廣《銀牙》聯名的商品，並在平日供應杯裝 EVA 雪糕。",
-   "橫手市增田漫畫美術館嘅 EVA 大博覽會推出同高橋義廣《銀牙》聯名嘅商品，並喺平日供應杯裝 EVA 雪糕。",
-   "横手市增田漫画美术馆的 EVA 大博览会推出与高桥义广《银牙》联名的商品，并在平日供应杯装 EVA 雪糕。",
-   "The Evangelion Expo at Yokote Masuda Manga Museum sold collaboration goods with Yoshihiro Takahashi's Ginga and served cup EVA ice cream on weekdays.",
-   "横手市増田まんが美術館のエヴァンゲリオン大博覧会で高橋よしひろ『銀牙』とのコラボ商品が発売され、平日限定でカップアイスも販売された。",
-   "요코테시 마스다 만화미술관의 에반게리온 대박람회에서 타카하시 요시히로 『은아』 협업 상품이 출시되고 평일 한정 컵 아이스크림도 판매됐다.",
-   "La exposición en el Museo de Manga Masuda de Yokote vendió productos con Ginga de Yoshihiro Takahashi y helado EVA en vaso entre semana.",
-   "L'exposition au musée de manga Masuda de Yokote a vendu des produits avec Ginga de Yoshihiro Takahashi et de la glace EVA en pot en semaine."
-  ],
-  "p1": [
-   "日期／期間：2023-07-25",
-   "日期／期間：2023-07-25",
-   "日期／期间：2023-07-25",
-   "Date / Period: 2023-07-25",
-   "日付・期間：2023-07-25",
-   "날짜·기간：2023-07-25",
-   "Fecha / periodo: 2023-07-25",
-   "Date / période: 2023-07-25"
-  ]
- },
- "related": [
-  "eva-19028"
- ]
+  "coverage": {
+    "sourceImages": 8,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-21"
 }

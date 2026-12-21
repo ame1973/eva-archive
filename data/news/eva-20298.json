@@ -1,83 +1,332 @@
 {
- "id": "eva-20298",
- "publishedAt": "2023-08-28",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/20298",
-   "label": "EVA INFO JP",
-   "publishedAt": "2023-08-28"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVANGELION 與《Pokoron Dungeons》首次聯名活動 First Evangelion × Pokoron Dungeons Collaboration Event ｢エヴァンゲリオン｣と｢ポコロンダンジョンズ｣の初コラボイベント開催！ 10連以上確定「シンジ＆レイ(初号機＆零号機)出るまで無料引き放題ガチャ」も開催中！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/20298",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2023 年 8 月 28 日",
-   "2023 年 8 月 28 日",
-   "2023 年 8 月 28 日",
-   "28 Aug 2023",
-   "2023年8月28日",
-   "2023년 8월 28일",
-   "28 ago 2023",
-   "28 août 2023"
+  "id": "eva-20298",
+  "publishedAt": "2023-08-28",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2023-08-28",
+    "end": "2023-09-18"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/20298",
+      "label": "EVA INFO JP",
+      "publishedAt": "2023-08-28"
+    }
   ],
-  "t": [
-   "EVANGELION 與《Pokoron Dungeons》首次聯名活動",
-   "EVANGELION 同《Pokoron Dungeons》首次聯名活動",
-   "EVANGELION 与《Pokoron Dungeons》首次联名活动",
-   "First Evangelion × Pokoron Dungeons Collaboration Event",
-   "｢エヴァンゲリオン｣と｢ポコロンダンジョンズ｣の初コラボイベント開催！ 10連以上確定「シンジ＆レイ(初号機＆零号機)出るまで無料引き放題ガチャ」も開催中！",
-   "에반게리온과 포코론 던전즈 첫 협업 이벤트",
-   "Primer evento Evangelion × Pokoron Dungeons",
-   "Premier événement Evangelion × Pokoron Dungeons"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "手機遊戲《Pokoron Dungeons》於 2023 年 8 月 28 日 12:00 至 9 月 18 日 23:59 舉行首次 EVANGELION 聯名活動。",
-   "手機遊戲《Pokoron Dungeons》於 2023 年 8 月 28 日 12:00 至 9 月 18 日 23:59 舉行首次 EVANGELION 聯名活動。",
-   "手机游戏《Pokoron Dungeons》于 2023 年 8 月 28 日 12:00 至 9 月 18 日 23:59 举行首次 EVANGELION 联名活动。",
-   "Smartphone game Pokoron Dungeons held its first Evangelion collaboration from 12:00 on 28 August to 23:59 on 18 September 2023.",
-   "スマートフォン向けゲーム「ポコロンダンジョンズ」で2023年8月28日12:00から9月18日23:59までエヴァンゲリオン初コラボイベントが開催された。",
-   "스마트폰 게임 포코론 던전즈에서 2023년 8월 28일 12:00부터 9월 18일 23:59까지 에반게리온 첫 협업 이벤트가 열렸다.",
-   "El juego móvil Pokoron Dungeons celebró su primera colaboración con Evangelion del 28 de agosto a las 12:00 al 18 de septiembre de 2023 a las 23:59.",
-   "Le jeu mobile Pokoron Dungeons a tenu sa première collaboration Evangelion du 28 août à 12 h au 18 septembre 2023 à 23 h 59."
+  "search": "ポコロンダンジョンズ Pokoron Dungeons EVANGELION 初コラボ シンジ レイ アスカ カヲル マリ ミサト 加持 ゲンドウ 冬月 使徒 コラボパック 無料引き放題ガチャ 緒方恵美 林原めぐみ |cat.news",
+  "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8241078fe4054a56327f87115495b9a3.webp",
+  "link": "https://www.eva-info.jp/20298",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2023 年 8 月 28 日",
+      "2023 年 8 月 28 日",
+      "2023 年 8 月 28 日",
+      "28 Aug 2023",
+      "2023年8月28日",
+      "2023년 8월 28일",
+      "28 ago 2023",
+      "28 août 2023"
+    ],
+    "t": [
+      "EVANGELION 與手機遊戲《Pokoron Dungeons》首次聯名（2023年8月28日至9月18日）",
+      "EVANGELION 與手機遊戲《Pokoron Dungeons》首次聯名（2023年8月28日至9月18日）",
+      "EVANGELION 与手机游戏《Pokoron Dungeons》首次联名（2023年8月28日至9月18日）",
+      "First Evangelion collaboration with smartphone game Pokoron Dungeons (28 August-18 September 2023)",
+      "｢エヴァンゲリオン｣と｢ポコロンダンジョンズ｣の初コラボイベント（2023年8月28日〜9月18日）",
+      "에반게리온과 스마트폰 게임 포코론 던전즈 첫 협업(2023년 8월 28일~9월 18일)",
+      "Primera colaboración de Evangelion con el juego móvil Pokoron Dungeons (28 ago-18 sep 2023)",
+      "Première collaboration Evangelion avec le jeu mobile Pokoron Dungeons (28 août-18 sept. 2023)"
+    ],
+    "short": [
+      "手機遊戲《Pokoron Dungeons》（ポコロンダンジョンズ）2023年8月28日12:00至9月18日23:59舉行首次 EVANGELION 聯名，含聯名扭蛋、使徒任務及免費抽至真嗣＆麗為止扭蛋。",
+      "手機遊戲《Pokoron Dungeons》（ポコロンダンジョンズ）2023年8月28日12:00至9月18日23:59舉行首次 EVANGELION 聯名，含聯名扭蛋、使徒任務及免費抽至真嗣＆麗為止扭蛋。",
+      "手机游戏《Pokoron Dungeons》（ポコロンダンジョンズ）2023年8月28日12:00至9月18日23:59举行首次 EVANGELION 联名，含联名扭蛋、使徒任务及免费抽至真嗣＆丽为止扭蛋。",
+      "Smartphone game Pokoron Dungeons held its first Evangelion collaboration from 12:00 on 28 August to 23:59 on 18 September 2023, with a collaboration gacha, Angel quests and a free draw-until-Shinji-and-Rei gacha.",
+      "スマートフォン向けゲーム「ポコロンダンジョンズ」で2023年8月28日12:00〜9月18日23:59にエヴァンゲリオン初コラボを開催。コラボガチャ、使徒クエスト、シンジ＆レイが出るまで無料引き放題ガチャを実施した。",
+      "스마트폰 게임 포코론 던전즈에서 2023년 8월 28일 12:00~9월 18일 23:59 에반게리온 첫 협업 개최. 협업 가챠, 사도 퀘스트, 신지&레이가 나올 때까지 무료 가챠 실시.",
+      "El juego móvil Pokoron Dungeons celebró su primera colaboración con Evangelion del 28 de agosto a las 12:00 al 18 de septiembre de 2023 a las 23:59, con gacha de colaboración, misiones de Ángeles y gacha gratuito hasta obtener a Shinji y Rei.",
+      "Le jeu mobile Pokoron Dungeons a tenu sa première collaboration Evangelion du 28 août à 12 h au 18 septembre 2023 à 23 h 59, avec gacha de collaboration, quêtes d'Anges et gacha gratuit jusqu'à Shinji et Rei."
+    ],
+    "full": [
+      "<h4>概要</h4><p>智能手機遊戲《Pokoron Dungeons》（ポコロンダンジョンズ）於2023年8月28日（星期一）12:00至9月18日（星期一）23:59舉行與 EVANGELION 的首次聯名活動。碇真嗣、綾波麗、式波・明日香・蘭格雷、渚薰、真希波・真理・伊拉絲多莉亞斯等角色登場，收錄緒方惠美、林原惠、宮村優子、石田彰、坂本真綾等演員的新錄語音及新劇場版系列音樂；官方亦公開聯名 PV。</p><h4>詳情</h4><p>聯名扭蛋角色全為★7：「真嗣（初號機）」（CV 緒方惠美，新錄）可進化為「真嗣（初號機擬似シン化第1覚醒形態）」，再進化可還原；「麗（零號機）」（林原惠，新錄）、「明日香（2號機）」（宮村優子，新錄）、「真理（臨時5號機）」（坂本真綾，新錄）、「薰（Mark.06）」（石田彰，新錄）、「美里＆加持」（三石琴乃、山寺宏一，均新錄）、「源堂＆冬月（初號機：Dummy System）」（立木文彥新錄、清川元夢）。出售聯名扭蛋角色或以獎牌交換可得「聯名獎牌」，於「聯名獎牌交換所」換取任一聯名扭蛋角色1名。聯名任務出現第4、第6、第8、第9使徒（均★7），通關可取得 Boss 角色，並可製作包括「Progressive Knife ★5」「初號機頭盔 ★5」「初號機裝甲 ★5」在內共11種聯名限定裝備。</p><h4>詳情</h4><p>「聯名禮包」購買後必得「麗＆明日香（制服ver.）★7」（林原惠、宮村優子，新錄），圖示標明運氣25、等級MAX、附語音及內容圖示×1、×1、×50；該角色可進化在火・雷屬性與雷・火屬性之間切換，再進化可還原。紀念首次聯名的「10連以上確定『真嗣＆麗（初號機＆零號機）出るまで無料引き放題ガチャ』」可免費抽至「真嗣＆麗（初號機＆零號機）★7」（緒方惠美、林原惠，新錄）出現為止，保證10連以上，聯名限定角色亦可能出現；期間登入可得抽取權1次，完成遊戲內任務最多可挑戰2次，任務內容見遊戲內公告。《Pokoron Dungeons》是描劃同色拼圖方塊「Pokoron」移動主角與同伴怪物、擊敗敵人攻略地城的智能手機拼圖 RPG，2014年6月推出，2021年9月突破1,800萬下載。官方網站：<a href=\"https://pocodun.grenge.jp/\">ポコロンダンジョンズ</a>。</p>",
+      "<h4>概要</h4><p>智能手機遊戲《Pokoron Dungeons》（ポコロンダンジョンズ）於2023年8月28日（星期一）12:00至9月18日（星期一）23:59舉行與 EVANGELION 的首次聯名活動。碇真嗣、綾波麗、式波・明日香・蘭格雷、渚薰、真希波・真理・伊拉絲多莉亞斯等角色登場，收錄緒方惠美、林原惠、宮村優子、石田彰、坂本真綾等演員的新錄語音及新劇場版系列音樂；官方亦公開聯名 PV。</p><h4>詳情</h4><p>聯名扭蛋角色全為★7：「真嗣（初號機）」（CV 緒方惠美，新錄）可進化為「真嗣（初號機擬似シン化第1覚醒形態）」，再進化可還原；「麗（零號機）」（林原惠，新錄）、「明日香（2號機）」（宮村優子，新錄）、「真理（臨時5號機）」（坂本真綾，新錄）、「薰（Mark.06）」（石田彰，新錄）、「美里＆加持」（三石琴乃、山寺宏一，均新錄）、「源堂＆冬月（初號機：Dummy System）」（立木文彥新錄、清川元夢）。出售聯名扭蛋角色或以獎牌交換可得「聯名獎牌」，於「聯名獎牌交換所」換取任一聯名扭蛋角色1名。聯名任務出現第4、第6、第8、第9使徒（均★7），通關可取得 Boss 角色，並可製作包括「Progressive Knife ★5」「初號機頭盔 ★5」「初號機裝甲 ★5」在內共11種聯名限定裝備。</p><h4>詳情</h4><p>「聯名禮包」購買後必得「麗＆明日香（制服ver.）★7」（林原惠、宮村優子，新錄），圖示標明運氣25、等級MAX、附語音及內容圖示×1、×1、×50；該角色可進化在火・雷屬性與雷・火屬性之間切換，再進化可還原。紀念首次聯名的「10連以上確定『真嗣＆麗（初號機＆零號機）出るまで無料引き放題ガチャ』」可免費抽至「真嗣＆麗（初號機＆零號機）★7」（緒方惠美、林原惠，新錄）出現為止，保證10連以上，聯名限定角色亦可能出現；期間登入可得抽取權1次，完成遊戲內任務最多可挑戰2次，任務內容見遊戲內公告。《Pokoron Dungeons》是描劃同色拼圖方塊「Pokoron」移動主角與同伴怪物、擊敗敵人攻略地城的智能手機拼圖 RPG，2014年6月推出，2021年9月突破1,800萬下載。官方網站：<a href=\"https://pocodun.grenge.jp/\">ポコロンダンジョンズ</a>。</p>",
+      "<h4>概要</h4><p>智能手机游戏《Pokoron Dungeons》（ポコロンダンジョンズ）于2023年8月28日（星期一）12:00至9月18日（星期一）23:59举行与 EVANGELION 的首次联名活动。碇真嗣、绫波丽、式波・明日香・兰格雷、渚薰、真希波・真理・伊拉丝多莉亚斯等角色登场，收录绪方惠美、林原惠、宫村优子、石田彰、坂本真绫等演员的新录语音及新剧场版系列音乐；官方亦公开联名 PV。</p><h4>详情</h4><p>联名扭蛋角色全为★7：“真嗣（初号机）”（CV 绪方惠美，新录）可进化为“真嗣（初号机拟似シン化第1覚醒形态）”，再进化可还原；“丽（零号机）”（林原惠，新录）、“明日香（2号机）”（宫村优子，新录）、“真理（临时5号机）”（坂本真绫，新录）、“薰（Mark.06）”（石田彰，新录）、“美里＆加持”（三石琴乃、山寺宏一，均新录）、“源堂＆冬月（初号机：Dummy System）”（立木文彦新录、清川元梦）。出售联名扭蛋角色或以奖牌交换可得“联名奖牌”，于“联名奖牌交换所”换取任一联名扭蛋角色1名。联名任务出现第4、第6、第8、第9使徒（均★7），通关可取得 Boss 角色，并可制作包括“Progressive Knife ★5”“初号机头盔 ★5”“初号机装甲 ★5”在内共11种联名限定装备。</p><h4>详情</h4><p>“联名礼包”购买后必得“丽＆明日香（制服ver.）★7”（林原惠、宫村优子，新录），图示标明运气25、等级MAX、附语音及内容图示×1、×1、×50；该角色可进化在火・雷属性与雷・火属性之间切换，再进化可还原。纪念首次联名的“10连以上确定『真嗣＆丽（初号机＆零号机）出るまで无料引き放题ガチャ』”可免费抽至“真嗣＆丽（初号机＆零号机）★7”（绪方惠美、林原惠，新录）出现为止，保证10连以上，联名限定角色亦可能出现；期间登入可得抽取权1次，完成游戏内任务最多可挑战2次，任务内容见游戏内公告。《Pokoron Dungeons》是描划同色拼图方块“Pokoron”移动主角与同伴怪物、击败敌人攻略地城的智能手机拼图 RPG，2014年6月推出，2021年9月突破1,800万下载。官方网站：<a href=\"https://pocodun.grenge.jp/\">ポコロンダンジョンズ</a>。</p>",
+      "<h4>Overview</h4><p>Smartphone game Pokoron Dungeons held its first Evangelion collaboration from 12:00 on Monday 28 August to 23:59 on Monday 18 September 2023. Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa, Mari Makinami Illustrious and others appeared, with newly recorded voices by Megumi Ogata, Megumi Hayashibara, Yuko Miyamura, Akira Ishida, Maaya Sakamoto and others plus music from the Rebuild films; a collaboration PV was also released.</p><h4>Details</h4><p>All collaboration gacha characters were ★7: Shinji (Unit-01) (CV Megumi Ogata, new recording), evolvable into Shinji (Unit-01 Pseudo-Shinization First Awakening) and back by evolving again; Rei (Unit-00) (Megumi Hayashibara, new), Asuka (Unit-02) (Yuko Miyamura, new), Mari (Provisional Unit-05) (Maaya Sakamoto, new), Kaworu (Mark.06) (Akira Ishida, new), Misato & Kaji (Kotono Mitsuishi and Koichi Yamadera, both new), and Gendo & Fuyutsuki (Unit-01: Dummy System) (Fumihiko Tachiki, new; Motomu Kiyokawa). Selling collaboration gacha characters or exchanging medals gave Collaboration Medals, exchangeable at the Collaboration Medal Exchange for any one collaboration gacha character. Collaboration quests featured the 4th, 6th, 8th and 9th Angels (all ★7); clearing them could yield boss characters and materials to craft 11 collaboration-limited equipment pieces including the Progressive Knife ★5, Unit-01 Helmet ★5 and Unit-01 Armor ★5.</p><h4>Details</h4><p>Buying the Collaboration Pack guaranteed Rei & Asuka (School Uniform Ver.) ★7 (Megumi Hayashibara and Yuko Miyamura, new recordings); its image stated luck 25, max level and voice included, with contents shown as icons x1, x1 and x50. She could evolve to switch between Fire/Thunder and Thunder/Fire attributes and back. The first-collaboration '10-or-more-pull guaranteed free draw-until-they-appear gacha' let players draw free until Shinji & Rei (Unit-01 & Unit-00) ★7 (Megumi Ogata and Megumi Hayashibara, new recordings) appeared, guaranteeing at least a 10-pull, with collaboration-limited characters also possibly appearing; logging in during the period gave one draw right and clearing in-game missions allowed up to two attempts, with mission details in the in-game notice. Pokoron Dungeons is a smartphone puzzle RPG tracing same-coloured Pokoron blocks to move the hero and monster companions and defeat enemies in dungeons, launched June 2014 and passing 18 million downloads in September 2021. Official site: <a href=\"https://pocodun.grenge.jp/\">Pokoron Dungeons</a>.</p>",
+      "<h4>概要</h4><p>スマートフォン向けゲーム「ポコロンダンジョンズ」で2023年8月28日（月）12:00〜9月18日（月）23:59、エヴァンゲリオンとの初コラボイベントが開催された。碇シンジ、綾波レイ、式波・アスカ・ラングレー、渚カヲル、真希波・マリ・イラストリアスらが登場し、緒方恵美、林原めぐみ、宮村優子、石田彰、坂本真綾らによる録り下ろし含むボイスと新劇場版シリーズの音楽が収録され、コラボPVも公開された。</p><h4>詳細</h4><p>コラボガチャ登場キャラクターは全て★7。「シンジ(初号機)」（CV：緒方恵美、新録）は「シンジ(初号機擬似シン化第1覚醒形態)」へ進化でき、再度進化で戻せる。「レイ(零号機)」（林原めぐみ、新録）、「アスカ(2号機)」（宮村優子、新録）、「マリ(仮設5号機)」（坂本真綾、新録）、「カヲル(Mark.06)」（石田彰、新録）、「ミサト&加持」（三石琴乃・山寺宏一、共に新録）、「ゲンドウ&冬月(初号機：ダミーシステム)」（立木文彦・新録、清川元夢）。コラボガチャキャラクターの売却またはメダル交換で「コラボメダル」を獲得でき、「コラボメダル交換所」で好きなコラボガチャキャラクター1体と交換可能だった。コラボクエストには第4・第6・第8・第9の使徒（全て★7）が登場し、クリアでボスキャラクター入手や「プログレッシブナイフ ★5」「初号機のヘルメット ★5」「初号機のアーマー ★5」を含む計11種類のコラボ限定装備生成ができた。</p><h4>詳細</h4><p>「コラボパック」購入で「レイ&アスカ(制服ver.) ★7」（林原めぐみ・宮村優子、新録）が必ず入手でき、画像には運気25・レベルMAX・ボイス付と内容アイコン×1・×1・×50が示された。進化で火・雷属性から雷・火属性へ切り替え、さらに進化で戻せた。初コラボ記念の10連以上確定「シンジ＆レイ(初号機＆零号機)出るまで無料引き放題ガチャ」は「シンジ＆レイ(初号機＆零号機) ★7」（緒方恵美・林原めぐみ、新録）が出るまで無料で引け、10連以上が確約されコラボ限定キャラクターも出現する可能性があった。期間中ログインで引く権利1回、ゲーム内ミッションクリアで最大2回挑戦でき、ミッション内容はゲーム内お知らせで確認とされた。「ポコロンダンジョンズ」は同じ色のパズルブロック「ポコロン」をなぞって主人公と仲間モンスターを移動させ敵を倒しダンジョンを攻略するスマートフォン向けパズルRPGで、2014年6月提供開始、2021年9月に1800万ダウンロードを突破した。公式サイト：<a href=\"https://pocodun.grenge.jp/\">ポコロンダンジョンズ</a>。</p>",
+      "<h4>개요</h4><p>스마트폰 게임 포코론 던전즈에서 2023년 8월 28일(월) 12:00~9월 18일(월) 23:59 에반게리온과의 첫 협업 이벤트가 열렸다. 이카리 신지, 아야나미 레이, 시키나미 아스카 랑그레이, 나기사 카오루, 마키나미 마리 일러스트리어스 등이 등장했고, 오가타 메구미, 하야시바라 메구미, 미야무라 유코, 이시다 아키라, 사카모토 마아야 등의 신규 녹음 포함 보이스와 신극장판 시리즈 음악이 수록됐으며 협업 PV도 공개됐다.</p><h4>상세</h4><p>협업 가챠 등장 캐릭터는 모두 ★7. '신지(초호기)'(CV 오가타 메구미, 신규 녹음)는 '신지(초호기 유사 신화 제1각성 형태)'로 진화할 수 있고 다시 진화하면 되돌릴 수 있었다. '레이(영호기)'(하야시바라 메구미, 신규), '아스카(2호기)'(미야무라 유코, 신규), '마리(가설 5호기)'(사카모토 마아야, 신규), '카오루(Mark.06)'(이시다 아키라, 신규), '미사토&카지'(미쓰이시 고토노·야마데라 고이치, 모두 신규), '겐도&후유쓰키(초호기: 더미 시스템)'(타치키 후미히코 신규, 기요카와 모토무). 협업 가챠 캐릭터 판매나 메달 교환으로 '협업 메달'을 얻어 '협업 메달 교환소'에서 원하는 협업 가챠 캐릭터 1명과 교환할 수 있었다. 협업 퀘스트에는 제4·제6·제8·제9 사도(모두 ★7)가 등장했고, 클리어하면 보스 캐릭터 획득과 '프로그레시브 나이프 ★5' '초호기 헬멧 ★5' '초호기 아머 ★5'를 포함한 총 11종 협업 한정 장비 제작이 가능했다.</p><h4>상세</h4><p>'협업 팩' 구매 시 '레이&아스카(교복 ver.) ★7'(하야시바라 메구미·미야무라 유코, 신규 녹음)를 반드시 얻을 수 있었고, 이미지에는 운기 25·레벨 MAX·보이스 포함과 내용 아이콘 ×1·×1·×50이 표시됐다. 진화로 화·뇌 속성에서 뇌·화 속성으로 전환하고 다시 진화하면 되돌릴 수 있었다. 첫 협업 기념 10연 이상 확정 '신지&레이(초호기&영호기)가 나올 때까지 무료 무제한 가챠'는 '신지&레이(초호기&영호기) ★7'(오가타 메구미·하야시바라 메구미, 신규 녹음)가 나올 때까지 무료로 뽑을 수 있었고 10연 이상이 보장되며 협업 한정 캐릭터도 등장할 수 있었다. 기간 중 로그인하면 뽑기 권리 1회, 게임 내 미션 클리어 시 최대 2회 도전 가능했고 미션 내용은 게임 내 공지에서 확인하도록 했다. 포코론 던전즈는 같은 색 퍼즐 블록 '포코론'을 그어 주인공과 동료 몬스터를 이동시켜 적을 쓰러뜨리고 던전을 공략하는 스마트폰 퍼즐 RPG로 2014년 6월 출시, 2021년 9월 1,800만 다운로드를 돌파했다. 공식 사이트: <a href=\"https://pocodun.grenge.jp/\">포코론 던전즈</a>.</p>",
+      "<h4>Resumen</h4><p>El juego móvil Pokoron Dungeons celebró su primera colaboración con Evangelion de las 12:00 del lunes 28 de agosto a las 23:59 del lunes 18 de septiembre de 2023. Aparecieron Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa, Mari Makinami Illustrious y otros, con voces recién grabadas de Megumi Ogata, Megumi Hayashibara, Yuko Miyamura, Akira Ishida, Maaya Sakamoto y más, además de música de las películas Rebuild; también se publicó un PV de la colaboración.</p><h4>Detalles</h4><p>Todos los personajes del gacha de colaboración eran ★7: Shinji (Unidad-01) (CV Megumi Ogata, grabación nueva), evolucionable a Shinji (Unidad-01 Pseudo-Shinización Primer Despertar) y de vuelta; Rei (Unidad-00) (Megumi Hayashibara, nueva), Asuka (Unidad-02) (Yuko Miyamura, nueva), Mari (Unidad Provisional-05) (Maaya Sakamoto, nueva), Kaworu (Mark.06) (Akira Ishida, nueva), Misato y Kaji (Kotono Mitsuishi y Koichi Yamadera, ambas nuevas) y Gendo y Fuyutsuki (Unidad-01: Dummy System) (Fumihiko Tachiki, nueva; Motomu Kiyokawa). Vender personajes del gacha o cambiar medallas daba Medallas de Colaboración, canjeables en el Intercambio de Medallas por cualquier personaje del gacha. Las misiones incluían a los Ángeles 4.º, 6.º, 8.º y 9.º (todos ★7); completarlas podía dar personajes jefe y crear 11 equipos limitados, incluidos Cuchillo Progresivo ★5, Casco de la Unidad-01 ★5 y Armadura de la Unidad-01 ★5.</p><h4>Detalles</h4><p>Comprar el Pack de Colaboración garantizaba Rei y Asuka (versión uniforme escolar) ★7 (Megumi Hayashibara y Yuko Miyamura, grabaciones nuevas); su imagen indicaba suerte 25, nivel máximo y voz incluida, con contenidos mostrados como iconos x1, x1 y x50. Podía evolucionar para cambiar entre atributos Fuego/Rayo y Rayo/Fuego y volver. El gacha gratuito conmemorativo, con tirada de 10 o más garantizada, permitía tirar gratis hasta obtener a Shinji y Rei (Unidad-01 y Unidad-00) ★7 (Megumi Ogata y Megumi Hayashibara, grabaciones nuevas), garantizando al menos 10 tiradas y con posible aparición de personajes limitados; iniciar sesión daba un derecho de tirada y completar misiones permitía hasta dos intentos, con detalles en el aviso del juego. Pokoron Dungeons es un RPG de puzles móvil en el que se trazan bloques Pokoron del mismo color para mover al héroe y monstruos aliados y derrotar enemigos en mazmorras, lanzado en junio de 2014 y con más de 18 millones de descargas en septiembre de 2021. Sitio oficial: <a href=\"https://pocodun.grenge.jp/\">Pokoron Dungeons</a>.</p>",
+      "<h4>Aperçu</h4><p>Le jeu mobile Pokoron Dungeons a tenu sa première collaboration Evangelion du lundi 28 août à 12 h au lundi 18 septembre 2023 à 23 h 59. Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa, Mari Makinami Illustrious et d'autres sont apparus, avec des voix nouvellement enregistrées de Megumi Ogata, Megumi Hayashibara, Yuko Miyamura, Akira Ishida, Maaya Sakamoto et d'autres, plus la musique des films Rebuild ; un PV de collaboration a aussi été publié.</p><h4>Détails</h4><p>Tous les personnages du gacha de collaboration étaient ★7 : Shinji (Unité-01) (CV Megumi Ogata, nouvel enregistrement), pouvant évoluer en Shinji (Unité-01 Pseudo-Shinisation Premier Éveil) et revenir ; Rei (Unité-00) (Megumi Hayashibara, nouveau), Asuka (Unité-02) (Yuko Miyamura, nouveau), Mari (Unité Provisoire-05) (Maaya Sakamoto, nouveau), Kaworu (Mark.06) (Akira Ishida, nouveau), Misato et Kaji (Kotono Mitsuishi et Koichi Yamadera, nouveaux) et Gendo et Fuyutsuki (Unité-01 : Dummy System) (Fumihiko Tachiki, nouveau ; Motomu Kiyokawa). Vendre des personnages du gacha ou échanger des médailles donnait des Médailles de Collaboration, échangeables contre n'importe quel personnage du gacha. Les quêtes incluaient les 4e, 6e, 8e et 9e Anges (tous ★7) ; les terminer pouvait donner des boss et créer 11 équipements limités, dont Couteau Progressif ★5, Casque de l'Unité-01 ★5 et Armure de l'Unité-01 ★5.</p><h4>Détails</h4><p>Acheter le Pack de Collaboration garantissait Rei et Asuka (version uniforme scolaire) ★7 (Megumi Hayashibara et Yuko Miyamura, nouveaux enregistrements) ; son image indiquait chance 25, niveau max et voix incluse, contenus montrés en icônes x1, x1 et x50. Elle pouvait évoluer pour passer des attributs Feu/Foudre à Foudre/Feu et revenir. Le gacha gratuit commémoratif, tirage de 10 ou plus garanti, permettait de tirer gratuitement jusqu'à Shinji et Rei (Unité-01 et Unité-00) ★7 (Megumi Ogata et Megumi Hayashibara, nouveaux enregistrements), garantissant au moins 10 tirages, personnages limités possibles ; se connecter donnait un droit de tirage et les missions jusqu'à deux tentatives, détails dans l'avis en jeu. Pokoron Dungeons est un RPG puzzle mobile où l'on trace des blocs Pokoron de même couleur pour déplacer héros et monstres alliés et vaincre des ennemis en donjons, lancé en juin 2014, plus de 18 millions de téléchargements en septembre 2021. Site officiel : <a href=\"https://pocodun.grenge.jp/\">Pokoron Dungeons</a>.</p>"
+    ],
+    "d": [
+      "手機遊戲《Pokoron Dungeons》（ポコロンダンジョンズ）2023年8月28日12:00至9月18日23:59舉行首次 EVANGELION 聯名，含聯名扭蛋、使徒任務及免費抽至真嗣＆麗為止扭蛋。",
+      "手機遊戲《Pokoron Dungeons》（ポコロンダンジョンズ）2023年8月28日12:00至9月18日23:59舉行首次 EVANGELION 聯名，含聯名扭蛋、使徒任務及免費抽至真嗣＆麗為止扭蛋。",
+      "手机游戏《Pokoron Dungeons》（ポコロンダンジョンズ）2023年8月28日12:00至9月18日23:59举行首次 EVANGELION 联名，含联名扭蛋、使徒任务及免费抽至真嗣＆丽为止扭蛋。",
+      "Smartphone game Pokoron Dungeons held its first Evangelion collaboration from 12:00 on 28 August to 23:59 on 18 September 2023, with a collaboration gacha, Angel quests and a free draw-until-Shinji-and-Rei gacha.",
+      "スマートフォン向けゲーム「ポコロンダンジョンズ」で2023年8月28日12:00〜9月18日23:59にエヴァンゲリオン初コラボを開催。コラボガチャ、使徒クエスト、シンジ＆レイが出るまで無料引き放題ガチャを実施した。",
+      "스마트폰 게임 포코론 던전즈에서 2023년 8월 28일 12:00~9월 18일 23:59 에반게리온 첫 협업 개최. 협업 가챠, 사도 퀘스트, 신지&레이가 나올 때까지 무료 가챠 실시.",
+      "El juego móvil Pokoron Dungeons celebró su primera colaboración con Evangelion del 28 de agosto a las 12:00 al 18 de septiembre de 2023 a las 23:59, con gacha de colaboración, misiones de Ángeles y gacha gratuito hasta obtener a Shinji y Rei.",
+      "Le jeu mobile Pokoron Dungeons a tenu sa première collaboration Evangelion du 28 août à 12 h au 18 septembre 2023 à 23 h 59, avec gacha de collaboration, quêtes d'Anges et gacha gratuit jusqu'à Shinji et Rei."
+    ],
+    "p1": [
+      "活動期：2023年8月28日12:00至9月18日23:59",
+      "活動期：2023年8月28日12:00至9月18日23:59",
+      "活动期：2023年8月28日12:00至9月18日23:59",
+      "Period: 12:00 28 August-23:59 18 September 2023",
+      "期間：2023年8月28日12:00〜9月18日23:59",
+      "기간: 2023년 8월 28일 12:00~9월 18일 23:59",
+      "Periodo: 28 ago 12:00-18 sep 2023 23:59",
+      "Période : 28 août 12 h-18 sept. 2023 23 h 59"
+    ],
+    "p2": [
+      "平台：智能手機遊戲《Pokoron Dungeons》",
+      "平台：智能手機遊戲《Pokoron Dungeons》",
+      "平台：智能手机游戏《Pokoron Dungeons》",
+      "Platform: smartphone game Pokoron Dungeons",
+      "プラットフォーム：スマートフォン向けゲーム「ポコロンダンジョンズ」",
+      "플랫폼: 스마트폰 게임 포코론 던전즈",
+      "Plataforma: juego móvil Pokoron Dungeons",
+      "Plateforme : jeu mobile Pokoron Dungeons"
+    ],
+    "gal1": [
+      "真嗣（初號機）★7 樣本圖",
+      "真嗣（初號機）★7 樣本圖",
+      "真嗣（初号机）★7 样本图",
+      "Shinji (Unit-01) ★7 sample art",
+      "シンジ(初号機) ★7 サンプル画像",
+      "신지(초호기) ★7 샘플 이미지",
+      "Arte de muestra de Shinji (Unidad-01) ★7",
+      "Illustration échantillon Shinji (Unité-01) ★7"
+    ],
+    "gal2": [
+      "真嗣（初號機擬似シン化第1覚醒形態）★7 樣本圖",
+      "真嗣（初號機擬似シン化第1覚醒形態）★7 樣本圖",
+      "真嗣（初号机拟似シン化第1覚醒形态）★7 样本图",
+      "Shinji (Unit-01 Pseudo-Shinization First Awakening) ★7 sample art",
+      "シンジ(初号機擬似シン化第1覚醒形態) ★7 サンプル画像",
+      "신지(초호기 유사 신화 제1각성 형태) ★7 샘플 이미지",
+      "Arte de muestra de Shinji (Unidad-01 Pseudo-Shinización Primer Despertar) ★7",
+      "Illustration échantillon Shinji (Unité-01 Pseudo-Shinisation Premier Éveil) ★7"
+    ],
+    "gal3": [
+      "麗（零號機）★7 樣本圖",
+      "麗（零號機）★7 樣本圖",
+      "丽（零号机）★7 样本图",
+      "Rei (Unit-00) ★7 sample art",
+      "レイ(零号機) ★7 サンプル画像",
+      "레이(영호기) ★7 샘플 이미지",
+      "Arte de muestra de Rei (Unidad-00) ★7",
+      "Illustration échantillon Rei (Unité-00) ★7"
+    ],
+    "gal4": [
+      "明日香（2號機）★7 樣本圖",
+      "明日香（2號機）★7 樣本圖",
+      "明日香（2号机）★7 样本图",
+      "Asuka (Unit-02) ★7 sample art",
+      "アスカ(2号機) ★7 サンプル画像",
+      "아스카(2호기) ★7 샘플 이미지",
+      "Arte de muestra de Asuka (Unidad-02) ★7",
+      "Illustration échantillon Asuka (Unité-02) ★7"
+    ],
+    "gal5": [
+      "真理（臨時5號機）★7 樣本圖",
+      "真理（臨時5號機）★7 樣本圖",
+      "真理（临时5号机）★7 样本图",
+      "Mari (Provisional Unit-05) ★7 sample art",
+      "マリ(仮設5号機) ★7 サンプル画像",
+      "마리(가설 5호기) ★7 샘플 이미지",
+      "Arte de muestra de Mari (Unidad Provisional-05) ★7",
+      "Illustration échantillon Mari (Unité Provisoire-05) ★7"
+    ],
+    "gal6": [
+      "薰（Mark.06）★7 樣本圖",
+      "薰（Mark.06）★7 樣本圖",
+      "薰（Mark.06）★7 样本图",
+      "Kaworu (Mark.06) ★7 sample art",
+      "カヲル(Mark.06) ★7 サンプル画像",
+      "카오루(Mark.06) ★7 샘플 이미지",
+      "Arte de muestra de Kaworu (Mark.06) ★7",
+      "Illustration échantillon Kaworu (Mark.06) ★7"
+    ],
+    "gal7": [
+      "美里＆加持 ★7 樣本圖",
+      "美里＆加持 ★7 樣本圖",
+      "美里＆加持 ★7 样本图",
+      "Misato & Kaji ★7 sample art",
+      "ミサト&加持 ★7 サンプル画像",
+      "미사토&카지 ★7 샘플 이미지",
+      "Arte de muestra de Misato y Kaji ★7",
+      "Illustration échantillon Misato et Kaji ★7"
+    ],
+    "gal8": [
+      "源堂＆冬月（初號機：Dummy System）★7 樣本圖",
+      "源堂＆冬月（初號機：Dummy System）★7 樣本圖",
+      "源堂＆冬月（初号机：Dummy System）★7 样本图",
+      "Gendo & Fuyutsuki (Unit-01: Dummy System) ★7 sample art",
+      "ゲンドウ&冬月(初号機：ダミーシステム) ★7 サンプル画像",
+      "겐도&후유쓰키(초호기: 더미 시스템) ★7 샘플 이미지",
+      "Arte de muestra de Gendo y Fuyutsuki (Unidad-01: Dummy System) ★7",
+      "Illustration échantillon Gendo et Fuyutsuki (Unité-01 : Dummy System) ★7"
+    ],
+    "gal9": [
+      "第4使徒 ★7 樣本圖",
+      "第4使徒 ★7 樣本圖",
+      "第4使徒 ★7 样本图",
+      "4th Angel ★7 sample art",
+      "第4の使徒 ★7 サンプル画像",
+      "제4 사도 ★7 샘플 이미지",
+      "Arte de muestra del 4.º Ángel ★7",
+      "Illustration échantillon 4e Ange ★7"
+    ],
+    "gal10": [
+      "第6使徒 ★7 樣本圖",
+      "第6使徒 ★7 樣本圖",
+      "第6使徒 ★7 样本图",
+      "6th Angel ★7 sample art",
+      "第6の使徒 ★7 サンプル画像",
+      "제6 사도 ★7 샘플 이미지",
+      "Arte de muestra del 6.º Ángel ★7",
+      "Illustration échantillon 6e Ange ★7"
+    ],
+    "gal11": [
+      "第8使徒 ★7 樣本圖",
+      "第8使徒 ★7 樣本圖",
+      "第8使徒 ★7 样本图",
+      "8th Angel ★7 sample art",
+      "第8の使徒 ★7 サンプル画像",
+      "제8 사도 ★7 샘플 이미지",
+      "Arte de muestra del 8.º Ángel ★7",
+      "Illustration échantillon 8e Ange ★7"
+    ],
+    "gal12": [
+      "第9使徒 ★7 樣本圖",
+      "第9使徒 ★7 樣本圖",
+      "第9使徒 ★7 样本图",
+      "9th Angel ★7 sample art",
+      "第9の使徒 ★7 サンプル画像",
+      "제9 사도 ★7 샘플 이미지",
+      "Arte de muestra del 9.º Ángel ★7",
+      "Illustration échantillon 9e Ange ★7"
+    ],
+    "gal13": [
+      "聯名禮包圖，麗＆明日香必得、運氣25等級MAX附語音",
+      "聯名禮包圖，麗＆明日香必得、運氣25等級MAX附語音",
+      "联名礼包图，丽＆明日香必得、运气25等级MAX附语音",
+      "Collaboration Pack image: Rei & Asuka guaranteed, luck 25, max level, voice included",
+      "コラボパック画像、レイ&アスカ確定・運気25・レベルMAX・ボイス付",
+      "협업 팩 이미지, 레이&아스카 확정·운기 25·레벨 MAX·보이스 포함",
+      "Imagen del Pack de Colaboración: Rei y Asuka garantizadas, suerte 25, nivel máximo, voz incluida",
+      "Image du Pack de Collaboration : Rei et Asuka garanties, chance 25, niveau max, voix incluse"
+    ],
+    "gal14": [
+      "麗＆明日香（制服ver.）★7 樣本圖",
+      "麗＆明日香（制服ver.）★7 樣本圖",
+      "丽＆明日香（制服ver.）★7 样本图",
+      "Rei & Asuka (School Uniform Ver.) ★7 sample art",
+      "レイ&アスカ(制服ver.) ★7 サンプル画像",
+      "레이&아스카(교복 ver.) ★7 샘플 이미지",
+      "Arte de muestra de Rei y Asuka (uniforme escolar) ★7",
+      "Illustration échantillon Rei et Asuka (uniforme scolaire) ★7"
+    ],
+    "gal15": [
+      "免費抽至真嗣＆麗為止扭蛋宣傳圖",
+      "免費抽至真嗣＆麗為止扭蛋宣傳圖",
+      "免费抽至真嗣＆丽为止扭蛋宣传图",
+      "Free draw-until-Shinji-and-Rei gacha banner",
+      "シンジ＆レイが出るまで無料引き放題ガチャのバナー",
+      "신지&레이가 나올 때까지 무료 무제한 가챠 배너",
+      "Banner del gacha gratuito hasta obtener a Shinji y Rei",
+      "Bannière du gacha gratuit jusqu'à Shinji et Rei"
+    ],
+    "gal16": [
+      "真嗣＆麗（初號機＆零號機）★7 樣本圖",
+      "真嗣＆麗（初號機＆零號機）★7 樣本圖",
+      "真嗣＆丽（初号机＆零号机）★7 样本图",
+      "Shinji & Rei (Unit-01 & Unit-00) ★7 sample art",
+      "シンジ＆レイ(初号機＆零号機) ★7 サンプル画像",
+      "신지&레이(초호기&영호기) ★7 샘플 이미지",
+      "Arte de muestra de Shinji y Rei (Unidad-01 y Unidad-00) ★7",
+      "Illustration échantillon Shinji et Rei (Unité-01 et Unité-00) ★7"
+    ]
+  },
+  "related": [
+    "collab:gm73",
+    "collab:gm45"
   ],
-  "full": [
-   "<h4>概要</h4><p>手機遊戲《Pokoron Dungeons》於 2023 年 8 月 28 日 12:00 至 9 月 18 日 23:59 舉行首次 EVANGELION 聯名活動。</p><h4>詳情</h4><p>碇真嗣、綾波零、明日香、渚薰、真理等以新錄語音登場，聯名扭蛋及第 4／6／8／9 使徒任務舉行；另設保證 10 連以上的免費抽至真嗣＆零為止扭蛋，登入及完成任務最多可挑戰 2 次。</p>",
-   "<h4>概要</h4><p>手機遊戲《Pokoron Dungeons》於 2023 年 8 月 28 日 12:00 至 9 月 18 日 23:59 舉行首次 EVANGELION 聯名活動。</p><h4>詳情</h4><p>碇真嗣、綾波零、明日香、渚薰、真理等以新錄語音登場，聯名扭蛋及第 4／6／8／9 使徒任務舉行；另設保證 10 連以上嘅免費抽至真嗣＆零為止扭蛋，登入及完成任務最多可挑戰 2 次。</p>",
-   "<h4>概要</h4><p>手机游戏《Pokoron Dungeons》于 2023 年 8 月 28 日 12:00 至 9 月 18 日 23:59 举行首次 EVANGELION 联名活动。</p><h4>详情</h4><p>碇真嗣、绫波零、明日香、渚薰、真理等以新录语音登场，联名扭蛋及第 4／6／8／9 使徒任务举行；另设保证 10 连以上的免费抽至真嗣＆零为止扭蛋，登入及完成任务最多可挑战 2 次。</p>",
-   "<h4>Overview</h4><p>Smartphone game Pokoron Dungeons held its first Evangelion collaboration from 12:00 on 28 August to 23:59 on 18 September 2023.</p><h4>Details</h4><p>Shinji, Rei, Asuka, Kaworu, Mari and others appeared with newly recorded voices, with a collaboration gacha and quests featuring the 4th/6th/8th/9th Angels; a free draw-until-Shinji-&-Rei gacha guaranteed 10+ draws, up to two attempts via login and missions.</p>",
-   "<h4>概要</h4><p>スマートフォン向けゲーム「ポコロンダンジョンズ」で2023年8月28日12:00から9月18日23:59までエヴァンゲリオン初コラボイベントが開催された。</p><h4>詳細</h4><p>碇シンジ、綾波レイ、アスカ、カヲル、マリらが新録ボイスで登場し、コラボガチャや第4・6・8・9の使徒クエストが開催。10連以上確定のシンジ＆レイが出るまで無料引き放題ガチャも実施され、ログインとミッションで最大2回挑戦できた。</p>",
-   "<h4>개요</h4><p>스마트폰 게임 포코론 던전즈에서 2023년 8월 28일 12:00부터 9월 18일 23:59까지 에반게리온 첫 협업 이벤트가 열렸다.</p><h4>상세</h4><p>신지, 레이, 아스카, 카오루, 마리 등이 신규 녹음 보이스로 등장하고 협업 가챠와 제4·6·8·9사도 퀘스트가 열렸다. 10연 이상 확정 신지&레이 나올 때까지 무료 가챠도 실시돼 로그인과 미션으로 최대 2회 도전할 수 있었다.</p>",
-   "<h4>Resumen</h4><p>El juego móvil Pokoron Dungeons celebró su primera colaboración con Evangelion del 28 de agosto a las 12:00 al 18 de septiembre de 2023 a las 23:59.</p><h4>Detalles</h4><p>Shinji, Rei, Asuka, Kaworu, Mari y otros con voces nuevas, gacha de colaboración y misiones con los Ángeles 4.º/6.º/8.º/9.º; gacha gratuito hasta Shinji y Rei con 10+ tiradas garantizadas, hasta dos intentos por acceso y misiones.</p>",
-   "<h4>Aperçu</h4><p>Le jeu mobile Pokoron Dungeons a tenu sa première collaboration Evangelion du 28 août à 12 h au 18 septembre 2023 à 23 h 59.</p><h4>Détails</h4><p>Shinji, Rei, Asuka, Kaworu, Mari et autres en voix nouvellement enregistrées, gacha de collaboration et quêtes des 4e/6e/8e/9e Anges ; gacha gratuit jusqu'à Shinji et Rei garantissant 10+ tirages, deux essais via connexion et missions.</p>"
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5096e9dd1f9a8ade640c458b125a906c.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-938e6d25a5665d037f7b67c01687c1cb.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-50396e193c361a2f8e04d031dffdf968.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b1038e5f29dedd167f72415e59135770.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1e68dc32aa95af40f967f5dc1d1c884d.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f2ecc41dde0f6dcb1a5bda0059a856e9.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c03db030027abeebda7cb20a148a38d1.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3e895f0f87d8e8ec98d80b849584b734.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a381215e7f0b39f4504f2e4f02a8c8db.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-538448613441425e3d567c51075aa580.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b967392424a474aa9ac2b6ec82b04583.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-01a07c2e6eec7fc1bc3d0d1bdee47486.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d4efa20df33330da9a70cac7e0cd3a41.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f64f368ef238c6b86d112f5bb7ac5d19.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e333797abf4bac6a9703a311d5ffd883.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4696f124b2571279884bb8529413f605.webp",
+      "altKey": "gal16"
+    }
   ],
-  "d": [
-   "手機遊戲《Pokoron Dungeons》於 2023 年 8 月 28 日 12:00 至 9 月 18 日 23:59 舉行首次 EVANGELION 聯名活動。",
-   "手機遊戲《Pokoron Dungeons》於 2023 年 8 月 28 日 12:00 至 9 月 18 日 23:59 舉行首次 EVANGELION 聯名活動。",
-   "手机游戏《Pokoron Dungeons》于 2023 年 8 月 28 日 12:00 至 9 月 18 日 23:59 举行首次 EVANGELION 联名活动。",
-   "Smartphone game Pokoron Dungeons held its first Evangelion collaboration from 12:00 on 28 August to 23:59 on 18 September 2023.",
-   "スマートフォン向けゲーム「ポコロンダンジョンズ」で2023年8月28日12:00から9月18日23:59までエヴァンゲリオン初コラボイベントが開催された。",
-   "스마트폰 게임 포코론 던전즈에서 2023년 8월 28일 12:00부터 9월 18일 23:59까지 에반게리온 첫 협업 이벤트가 열렸다.",
-   "El juego móvil Pokoron Dungeons celebró su primera colaboración con Evangelion del 28 de agosto a las 12:00 al 18 de septiembre de 2023 a las 23:59.",
-   "Le jeu mobile Pokoron Dungeons a tenu sa première collaboration Evangelion du 28 août à 12 h au 18 septembre 2023 à 23 h 59."
-  ],
-  "p1": [
-   "日期／期間：2023-08-28",
-   "日期／期間：2023-08-28",
-   "日期／期间：2023-08-28",
-   "Date / Period: 2023-08-28",
-   "日付・期間：2023-08-28",
-   "날짜·기간：2023-08-28",
-   "Fecha / periodo: 2023-08-28",
-   "Date / période: 2023-08-28"
-  ]
- }
+  "coverage": {
+    "sourceImages": 17,
+    "detailsChecked": true,
+    "imagesOmitted": "Embedded YouTube PV is a video, not a still image; not counted."
+  },
+  "updatedAt": "2026-12-21"
 }
