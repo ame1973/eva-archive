@@ -444,6 +444,16 @@ export function linkArchiveViews(html: string, view: string, lang: Lang): string
         (anchor, href, text) => references.has(href) ? text : anchor);
     });
   }
+  if (view === 'games') {
+    const features = detailItems('collab').filter((item) => item.archived);
+    const entries = features.map((item) =>
+      '<li>' + link(item.path, stripTags(pickLang(item.titles, lang))) + '</li>',
+    );
+    const label = escAttr(pickLang(pageMeta.collab.name, lang));
+    return html.replace(/<\/section>\s*$/, () =>
+      '<nav class="wrap relatedlinks"><h2>' + label + '</h2><ul>' +
+      entries.join('') + '</ul></nav></section>');
+  }
   const destinations: Record<string, [keyof typeof pageMeta, string][]> = {
     anno: [['story', '#story-tv'], ['rebuild', '#rb-jo']],
     story: [['anno', '#anno-eva']],

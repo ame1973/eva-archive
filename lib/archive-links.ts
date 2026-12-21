@@ -6,6 +6,19 @@ const pilots: Record<string, string[]> = {
   shinji: ['unit01', 'unit13'], rei: ['unit00'], asuka: ['unit02'],
   mari: ['unit05', 'unit08', 'mod08'], kaworu: ['unit13'], toji: ['unit03'],
 };
+// Only connect specific games covered by a historical feature.
+const gameFeatures: Record<string, string[]> = {
+  gm1: ['saturn', 'ayanami-ds'],
+  gm2: ['srw-f', 'srw-f-final'],
+  gm7: ['pixelity-xr'],
+  gm11: ['srw-alpha', 'srw-v'],
+  gm13: ['eva-2'],
+  gm16: ['petit-eva', 'evangelion-jo'],
+  gm19: ['sound-impact'],
+  gm25: ['city-shrouded-in-shadow'],
+  gm26: ['throne-of-souls'],
+  gm32: ['battlefields'],
+};
 const appearances: Record<string, number[]> = {
   sachiel: [1, 2], shamshel: [3], ramiel: [5, 6], gaghiel: [8],
   israfel: [9], sandalphon: [10], matarael: [11], sahaquiel: [12],
@@ -36,6 +49,9 @@ export function archiveLinks(items: DetailItem[]) {
     links.get(b)!.add(a);
   }
   for (const item of items) links.set(item, new Set());
+  for (const [feature, games] of Object.entries(gameFeatures)) {
+    for (const game of games) connect(byId.get('games:' + game), byId.get('collab:' + feature));
+  }
   for (const [person, units] of Object.entries(pilots)) {
     for (const unit of units) connect(byId.get('people:' + person), byId.get('codex:' + unit));
   }
