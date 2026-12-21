@@ -59,7 +59,7 @@ const {
 } = Astro.props;
 const styles = [
   latin,
-  ['zh-Hans', 'zh-Hant', 'ja', 'ko'].includes(lang) && japanese,
+  (view === 'home' || view === 'scenes' || ['zh-Hans', 'zh-Hant', 'ja', 'ko'].includes(lang)) && japanese,
   lang === 'zh-Hans' && simplified,
   lang === 'ko' && korean,
   view === 'home' && homeStyles,

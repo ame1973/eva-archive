@@ -502,7 +502,7 @@ function renderRandom(idx: number): void {
     responsiveAttrs(card.img ?? '', IMG_SIZES.cardSingle) +
     ' alt="' + esc(card.alt[li] ?? '') + '">' +
     '<div><p class="src">' + esc(card.src[li]) + '</p>' +
-    (card.quote[li] ? '<blockquote>' + esc(card.quote[li]) + '</blockquote>' : '') +
+    (card.quote[li] ? '<blockquote lang="ja">' + esc(card.quote[li]) + '</blockquote>' : '') +
     '<p class="zh">' + esc(card.zh[li]) + '</p>' +
     (card.ctx[li] ? '<div class="ctx spoil articlebody">' + card.ctx[li] + '</div>' : '') +
     '<div class="rbtns"><button class="copybtn" id="randomCopy">' +

@@ -18,7 +18,7 @@ const scenes = [];
 const cards = contentHtml('scenes').matchAll(/<article class="scene"[\s\S]*?<\/article>/g);
 for (const [card] of cards) {
   const id = card.match(/data-i18n="(sc\d+)\.src"/)[1];
-  const line = card.match(/<blockquote>([^<]+)<\/blockquote>/)?.[1];
+  const line = card.match(/<blockquote\b[^>]*>([^<]+)<\/blockquote>/)?.[1];
   const src = strings(id + '.src');
   const zh = strings(id + '.zh');
   scenes.push({

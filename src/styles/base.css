@@ -244,9 +244,9 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
   letter-spacing:.08em;text-align:center;margin:0 0 10px}
 /* Dialogue as an EVA title card: white Mincho on black, centred */
 .scene blockquote{margin:0;background:#000;border:1px solid #221f19;padding:20px 16px;
-  font-family:var(--serif);font-size:21px;line-height:1.6;font-weight:900;
+  font-family:var(--display);font-size:21px;line-height:1.6;font-weight:900;
   letter-spacing:.05em;text-align:center;color:#fff}
-.scene .zh{color:var(--acc);font-weight:700;text-align:center;margin:10px 0 8px}
+.scene .zh{font-family:var(--display);color:var(--acc);font-weight:700;text-align:center;margin:10px 0 8px}
 .scene p.ctx{color:var(--mut);margin:8px 0}
 .scene p.ctx b{color:var(--ink)}
 .copybtn{background:#000;color:var(--ink);border:1px solid var(--line);clip-path:var(--cut-sm);
@@ -404,11 +404,11 @@ footer{font-size:calc(13.5px*var(--fscale))}
 .randompanel .src{color:var(--acc2);font-family:var(--mono);font-size:13px;font-weight:700;
   letter-spacing:.08em;text-align:center;margin:0 0 10px}
 .randompanel blockquote{margin:0;background:#000;border:1px solid #221f19;padding:20px 16px;
-  font-family:var(--serif);font-size:calc(21px*var(--fscale));line-height:1.6;font-weight:900;
+  font-family:var(--display);font-size:calc(21px*var(--fscale));line-height:1.6;font-weight:900;
   letter-spacing:.05em;text-align:center;color:#fff}
-.randompanel .zh{color:var(--acc);font-weight:700;text-align:center;margin:10px 0 8px}
-.randompanel p.ctx{color:var(--mut);margin:8px 0}
-.randompanel p.ctx b{color:var(--ink)}
+.randompanel .zh{font-family:var(--display);color:var(--acc);font-weight:700;text-align:center;margin:10px 0 8px}
+.randompanel .ctx{color:var(--mut);margin:8px 0}
+.randompanel .ctx b{color:var(--ink)}
 .randompanel .rbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .randompanel .rbtns .copybtn{margin-top:0}
 

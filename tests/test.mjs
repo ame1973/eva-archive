@@ -101,7 +101,10 @@ for (const lang of LANGS) {
     assert.equal(metadata.width + 'x' + metadata.height, shot.sizes);
   }
   const styles = read(prefix(lang) + 'index.html');
-  assert.equal(styles.includes('/_astro/shippori.'), ['zh-Hant', 'zh-Hans', 'ja', 'ko'].includes(lang));
+  for (const page of ['', 'scenes/', 'scenes/' + slugs.scenes.sc1 + '/']) {
+    assert(read(prefix(lang) + page + 'index.html').includes('/_astro/shippori.'));
+  }
+  assert.equal(read(prefix(lang) + 'about/index.html').includes('/_astro/shippori.'), ['zh-Hant', 'zh-Hans', 'ja', 'ko'].includes(lang));
   assert.equal(styles.includes('/_astro/notoserifkr.'), lang === 'ko');
   assert.equal(styles.includes('/_astro/notoserifsc.'), lang === 'zh-Hans');
   for (const view of ['quiz', 'music', 'pilgrimage']) {
