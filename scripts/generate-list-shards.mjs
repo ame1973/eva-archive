@@ -236,7 +236,7 @@ function newsItem(r, li) {
 
 /* ---------------- collab ---------------- */
 
-const collab = loadRecords(path.join(root, 'data', 'collab')).sort(
+const collab = loadRecords(path.join(root, 'data', 'collab')).filter((r) => !r.gameArchive).sort(
   (a, b) => a.order - b.order,
 );
 

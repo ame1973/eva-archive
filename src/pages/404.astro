@@ -131,6 +131,10 @@ const recommendations = Object.fromEntries(
           return;
         }
         var segs = location.pathname.split('/').filter(Boolean);
+        if (/^\/(?:zh-Hant\/|zh-Hans\/|ja\/|ko\/|es\/|fr\/)?games\/girlfriend-of-steel-2nd\/?$/.test(location.pathname)) {
+          location.replace(location.pathname.split('/games/')[0] + '/manga/#angelic-days');
+          return;
+        }
         /* Collapse consecutive locale segments: a doubled prefix
            means the first locale page. */
         if (

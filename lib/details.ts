@@ -96,6 +96,7 @@ export interface DetailItem {
   /** Auto-related grouping key (news/collab category, codex kind,
    *  scene arc) and organisation (collab), for filling the
    *  related-links block when manual cross-links are absent. */
+  archived?: boolean;
   group?: string;
   org?: string;
   regions?: string[];
@@ -275,6 +276,7 @@ function collabItems(): DetailItem[] {
     org: r.i18n.o[3]?.trim().toLowerCase() || undefined,
     regions: r.regions,
     html: collabCardHtml(r, true),
+    archived: r.gameArchive,
   }));
 }
 
@@ -793,7 +795,7 @@ function randomPool(
   const cached = poolCache.get(key);
   if (cached) return cached;
   const candidates = (BY_SECTION.get(section) ?? []).filter(
-    (d) => !(d.section === item.section && d.id === item.id),
+    (d) => !d.archived && !(d.section === item.section && d.id === item.id),
   );
   const rng = seededRng(key);
   for (let i = candidates.length - 1; i > 0; i--) {
@@ -816,6 +818,7 @@ function latestNews(item: DetailItem, count: number): DetailItem[] {
    copy once by publishedAt descending (records without a confirmed
    date last; ties keep listing order) for the latest blocks. */
 const LATEST_COLLAB: DetailItem[] = (BY_SECTION.get('collab') ?? [])
+  .filter((d) => !d.archived)
   .map((d, i) => ({ d, i }))
   .sort((a, b) => {
     const da = a.d.publishedAt ?? '';
@@ -1015,7 +1018,7 @@ function relatedItems(item: DetailItem): DetailItem[] {
     picked.push(target);
   }
   if (picked.length < RELATED_MIN) {
-    const peers = BY_SECTION.get(item.section) ?? [];
+    const peers = (BY_SECTION.get(item.section) ?? []).filter((d) => !d.archived || d === item);
     const selfIndex = peers.indexOf(item);
     const dateOf = (d: DetailItem) =>
       d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt)

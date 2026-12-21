@@ -40,14 +40,15 @@ const liveKeys = new Set(
 let shortWritten = 0;
 let stale = 0;
 for (const [code, key] of Object.entries(shortlinks.codes ?? {})) {
-  if (!liveKeys.has(key)) { stale += 1; continue; }
+  const movedComic = key === 'games:girlfriend-of-steel-2nd';
+  if (!movedComic && !liveKeys.has(key)) { stale += 1; continue; }
   const sep = key.indexOf(':');
   const section = key.slice(0, sep);
   const id = key.slice(sep + 1);
   /* Records without a slug entry live at their raw-id URL
      (lib/slugs.ts slugFor fallback); their stub targets it. */
   const slug = slugs[section]?.[id] ?? id;
-  const targetPath = `/${section}/${slug}/`;
+  const targetPath = movedComic ? '/manga/#angelic-days' : `/${section}/${slug}/`;
   const dir = path.join(outDir, 's', code);
   const file = path.join(dir, 'index.html');
   if (fs.existsSync(file)) { skipped += 1; continue; }

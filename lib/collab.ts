@@ -45,6 +45,8 @@ export type CollabCategory =
 export interface CollabRecord {
   id: string;
   category: CollabCategory;
+  /** Older release features remain accessible from their original URLs. */
+  gameArchive?: boolean;
   /** Position within the whole archive (category panels keep it). */
   order: number;
   regions: string[];
@@ -138,6 +140,8 @@ function loadCollab(): CollabRecord[] {
 
 const collab: CollabRecord[] = loadCollab();
 export default collab;
+const listed = collab.filter((r) => !r.gameArchive);
+const gameDirectory = '<p class="chips"><a href="/games/"><span data-i18n="games.directory"></span> ›</a></p>';
 
 /** Cards per batch on the list page (first batch server-rendered
  *  for the default all-categories view; the rest load from list shards). */
@@ -250,7 +254,8 @@ function collabDetailHtml(r: CollabRecord): string {
       `        <figure class="cardimg detailcover" style="--img:url('${esc(thumbUrl(cover.src))}')"><img ${responsiveAttrs(cover.src, IMG_SIZES.detailHero, dim?.[0])}${dimAttrs} alt="${esc(cover.alt)}" data-i18n-alt="im.${r.id}.${cover.altKey}" data-lb-cover="1" loading="lazy" decoding="async"></figure>`,
     );
   }
-  let tags = `<span class="newstag"><span data-i18n="${CATKEY[r.category]}"></span></span>`;
+  if (r.gameArchive) out.push(gameDirectory);
+  let tags = `<span class="newstag"><span data-i18n="${r.gameArchive ? "sub.games" : CATKEY[r.category]}"></span></span>`;
   tags += r.regions
     .filter((g) => g in REGKEY)
     .map((g) => `<span class="regiontag"><span data-i18n="${REGKEY[g]}"></span></span>`)
@@ -317,7 +322,7 @@ export function collabPageHtml(skeleton: string): string {
      /collab/ URL (Huan, 2026-12-21): its first batch is
      server-rendered; category panels load on demand. */
   let html = skeleton.replace('<!--COLLAB_CARDS:all-->', () =>
-    collab.slice(0, COLLAB_BATCH).map((r) => collabCardHtml(r)).join(''),
+    listed.slice(0, COLLAB_BATCH).map((r) => collabCardHtml(r)).join(''),
   );
   for (const cat of COLLAB_CATEGORIES) {
     html = html.replace(`<!--COLLAB_CARDS:${cat}-->`, '');
@@ -343,7 +348,7 @@ export function collabCategoryKey(cat: CollabCategory): string {
 }
 
 export function collabCategoryRecords(cat: CollabCategory): CollabRecord[] {
-  return collab.filter((r) => r.category === cat);
+  return listed.filter((r) => r.category === cat);
 }
 
 /** Static pages per category at COLLAB_BATCH records each. */
@@ -447,6 +452,7 @@ export function collabCategoryPageHtml(
     `<h1 class="pageh1"><span><span data-i18n="sub.collab"></span> · <span data-i18n="${CATKEY[cat]}"></span></span></h1>` +
     collabCategoryNavHtml(cat) +
     collabRegionNavHtml(cat) +
+    (cat === 'games' ? gameDirectory : '') +
     pager +
     `<div class="grid g2">${cards}</div>` +
     pager +

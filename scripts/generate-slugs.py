@@ -12,7 +12,9 @@ import json
 import re
 import unicodedata
 
-ROOT = __file__.rsplit('/scripts/', 1)[0]
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def load(path):
