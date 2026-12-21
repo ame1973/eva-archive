@@ -1,0 +1,56 @@
+/* Music discography (lib/music.ts): album/single cards, platform
+   buttons, key-song table. Desktop uses the width in a grid,
+   mobile collapses to one column. */
+.discera{font-family:var(--mono);color:var(--amber);letter-spacing:.08em;margin:26px 0 12px;font-size:calc(16px*var(--fscale,1))}
+.albumgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px;margin-bottom:8px}
+.albumcard{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);padding:16px;display:flex;flex-direction:column}
+.albumcard .head{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.albumcard h3{font-family:var(--serif);font-weight:900;font-size:calc(18px*var(--fscale,1));margin:0;letter-spacing:.02em;overflow-wrap:anywhere}
+.albmeta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.metachip{font-family:var(--mono);color:var(--acc);font-size:calc(12px*var(--fscale,1));letter-spacing:.04em;border:1px solid var(--line);background:#000;padding:2px 8px;overflow-wrap:anywhere}
+.albartist{color:var(--acc2);font-weight:700;font-size:calc(13.5px*var(--fscale,1));margin:0 0 6px}
+.albnote{color:var(--mut);font-size:calc(14px*var(--fscale,1));line-height:1.55;margin:0 0 10px}
+.trackdetails{margin:0 0 10px}
+.trackdetails summary{cursor:pointer;font-family:var(--mono);color:var(--amber);letter-spacing:.08em;font-size:calc(13px*var(--fscale,1));padding:6px 0}
+.trackdetails summary:hover,.trackdetails summary:focus-visible{color:var(--acc)}
+.diskname{font-family:var(--mono);color:var(--acc2);letter-spacing:.08em;margin:10px 0 4px;font-size:calc(12.5px*var(--fscale,1))}
+.trackol{margin:4px 0 8px;padding-left:26px;color:var(--mut);font-size:calc(13.5px*var(--fscale,1));line-height:1.5}
+.trackol li{margin-bottom:2px;overflow-wrap:anywhere}
+.trackol li::marker{color:var(--acc);font-family:var(--mono);font-size:.85em}
+.platblock{margin-top:auto;padding-top:8px}
+.platlabel{display:block;font-family:var(--mono);color:var(--amber);letter-spacing:.08em;font-size:calc(12.5px*var(--fscale,1));margin-bottom:6px}
+.platrow{display:flex;flex-wrap:wrap;gap:8px}
+.moreplat{margin-top:8px}
+.moreplat summary{cursor:pointer;font-family:var(--mono);color:var(--mut);letter-spacing:.06em;font-size:calc(12.5px*var(--fscale,1));padding:4px 0}
+.moreplat summary:hover,.moreplat summary:focus-visible{color:var(--acc)}
+.moreplat .platrow{margin-top:6px}
+.platbtn{display:inline-flex;align-items:center;min-height:34px;padding:5px 12px;border:1px solid var(--acc-dim);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(12.5px*var(--fscale,1));letter-spacing:.06em;text-decoration:none;clip-path:var(--cut-sm)}
+.platbtn:hover,.platbtn:focus-visible{background:var(--acc);color:#000}
+.platall{border-color:var(--acc2);color:var(--acc2)}
+.platall:hover,.platall:focus-visible{background:var(--acc2);color:#000}
+.albumcard .srclink{align-self:flex-end;margin-top:10px;color:var(--mut);font-family:var(--mono);font-size:calc(12px*var(--fscale,1));letter-spacing:.08em;text-decoration:none}
+.albumcard .srclink:hover,.albumcard .srclink:focus-visible{color:var(--acc)}
+.songtablewrap{overflow-x:auto;margin-bottom:8px}
+.songtable{width:100%;border-collapse:collapse;font-size:calc(14px*var(--fscale,1))}
+.songtable th{font-family:var(--mono);color:var(--amber);letter-spacing:.08em;text-align:left;padding:10px;border-bottom:2px solid var(--acc-dim);white-space:nowrap}
+.songtable td{color:var(--mut);padding:10px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+.songtable .songtitle{color:var(--ink);font-weight:700;min-width:180px}
+.songtable .platblock{margin-top:8px;padding-top:0}
+.songcell-label{display:none}
+@media(max-width:720px){
+.albumgrid{grid-template-columns:1fr}
+.albumcard{padding:14px}
+.songtablewrap{overflow-x:visible}
+.songtable,.songtable tbody,.songtable tr,.songtable td{display:block;width:100%}
+.songtable thead{display:none}
+.songtable tbody tr{border:1px solid var(--line);background:var(--card);padding:12px 14px;margin-bottom:10px}
+.songtable td{border-bottom:0;padding:3px 0}
+.songtable .songtitle{min-width:0;font-size:calc(16px*var(--fscale,1));margin-bottom:4px}
+.songcell-label{display:inline;font-family:var(--mono);color:var(--amber);letter-spacing:.06em;font-size:calc(12px*var(--fscale,1));margin-right:8px}
+}
+
+/* Music sub-navigation + discography filters */
+.musicnav{position:sticky;top:var(--eva-musicnav-top,124px);z-index:20;display:flex;flex-wrap:wrap;gap:8px;padding:10px 0;margin:18px 0 6px;background:var(--bg)}
+.musicnav a{display:inline-flex;align-items:center;min-height:38px;padding:6px 14px;border:1px solid var(--acc-dim);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(13px*var(--fscale,1));letter-spacing:.06em;text-decoration:none;clip-path:var(--cut-sm)}
+.musicnav a:hover,.musicnav a:focus-visible{background:var(--acc);color:#000}
+.discfilters{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}

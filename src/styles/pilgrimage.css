@@ -1,0 +1,31 @@
+/* ---------- Pilgrimage map ---------- */
+.pilseg button{flex:1}
+@media(max-width:560px){.pilseg button{padding:10px 4px;font-size:13.5px}}
+.pilcard .imgstrip figure img{aspect-ratio:16/10}
+.pilnum{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;flex:0 0 auto;
+  background:var(--acc);color:#000;font-family:var(--mono);font-weight:700;font-size:14px;
+  clip-path:var(--cut-sm);margin-right:9px;vertical-align:-6px}
+.pildir{margin:10px 0 0}.pildir a{font-weight:700}
+.pilmapwrap{margin:6px 0 8px}
+.pilmap{position:relative;height:440px;background:#07131c;border:1px solid var(--acc-dim);clip-path:var(--cut);overflow:hidden}
+@media(max-width:640px){.pilmap{height:340px}}
+.pilmapstatic{width:100%;height:100%;object-fit:contain;display:block;background:#0b3552}
+.pilmap .maplibregl-map{position:absolute;inset:0}
+.pilattr{font-size:12px;color:var(--mut);margin:6px 2px 0}
+.pilattr a{color:var(--mut)}
+.pillegend{list-style:none;margin:14px 0 4px;padding:0;display:grid;gap:8px}
+@media(min-width:861px){.pillegend{grid-template-columns:1fr 1fr}}
+.pilrow{display:flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);
+  clip-path:var(--cut-sm);padding:9px 12px;cursor:pointer;min-height:48px}
+.pilrow:hover{border-color:var(--acc-dim)}
+.pilrow.map-selected{border-color:var(--acc);background:#1a1206}
+.pilrowname{flex:1;min-width:0;font-weight:700}
+.piljump{background:#000;color:var(--ink);border:1px solid var(--line);clip-path:var(--cut-sm);
+  padding:7px 12px;font-size:13px;font-weight:700;min-height:38px;flex:0 0 auto}
+.piljump:hover{border-color:var(--acc);color:var(--acc)}
+.pilmap .pin{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50% 50% 50% 0;
+  transform:rotate(-45deg);background:var(--acc);color:#000;font-family:var(--mono);font-weight:700;font-size:14px;
+  border:2px solid #000;box-shadow:0 2px 8px rgba(0,0,0,.55);cursor:pointer}
+.pilmap .pin--on{background:var(--acc2);width:34px;height:34px;font-size:16px}
+.pilmap .pilpin{background:none;border:0;padding:0;line-height:0}
+.pilmap .pin>span{transform:rotate(45deg)}

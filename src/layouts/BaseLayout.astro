@@ -23,11 +23,17 @@ import { absoluteUrl } from '../../lib/seo';
 import { BUILD_TIME, type EvaMetadata } from '../../lib/metadata';
 import { PREFERENCES_INIT } from '../lib/prefs';
 import { noscriptNavHtml } from '../lib/shell-html';
-/* Original stylesheets, verbatim and in the original order
-   (components/content/features are placeholder comments; all rules
-   live in base.css). */
-import '../styles/fonts.css';
 import '../styles/base.css';
+import graphStyles from '../styles/graph.css?url';
+import listingStyles from '../styles/listing.css?url';
+import articleStyles from '../styles/article.css?url';
+import musicStyles from '../styles/music.css?url';
+import quizStyles from '../styles/quiz.css?url';
+import mapStyles from '../styles/pilgrimage.css?url';
+import latin from '../../.generated/abril.css?url';
+import japanese from '../../.generated/shippori.css?url';
+import simplified from '../../.generated/notoserifsc.css?url';
+import korean from '../../.generated/notoserifkr.css?url';
 import '../styles/components.css';
 import '../styles/content.css';
 import '../styles/features.css';
@@ -51,6 +57,19 @@ const {
   nextHref,
   slim = false,
 } = Astro.props;
+const styles = [
+  latin,
+  ['zh-Hans', 'zh-Hant', 'ja', 'ko'].includes(lang) && japanese,
+  lang === 'zh-Hans' && simplified,
+  lang === 'ko' && korean,
+  view === 'home' && homeStyles,
+  view === 'quiz' && quizStyles,
+  view === 'music' && musicStyles,
+  view === 'pilgrimage' && mapStyles,
+  view === 'people' && !slim && graphStyles,
+  (view === 'news' || view === 'collab' || view === 'impact') && listingStyles,
+  slim && articleStyles,
+].filter((href): href is string => !!href);
 const og = metadata.openGraph;
 const robots = metadata.robots.index
   ? 'index,follow,max-image-preview:large'
@@ -95,10 +114,13 @@ const jsonLdText = (data: object) =>
         </Fragment>
       )
     }
+    {!slim && (
+      <link rel="preload" href="/assets/fonts/abril/abril-1.woff2" as="font" type="font/woff2" crossorigin />
+    )}
     <title>{metadata.title}</title>
     <meta name="description" content={metadata.description} />
     {view === 'home' && <meta name="keywords" content={KEYWORDS} />}
-    {view === 'home' && <link rel="stylesheet" href={homeStyles} />}
+    {styles.map((href) => <link rel="stylesheet" href={href} />)}
     <meta name="robots" content={robots} />
     {
       !slim && (

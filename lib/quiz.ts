@@ -23,7 +23,7 @@ import {
   type Session,
 } from './quiz/session';
 import { playMelody } from './quiz/media';
-import '../src/styles/quiz.css';
+
 
 const clock = (n: number) => Math.floor(n / 60) + ':' + String(n % 60).padStart(2, '0');
 const grades = ['SSS', 'SS', 'S', 'A', 'B', 'C', 'D', 'E'];

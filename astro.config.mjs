@@ -8,7 +8,10 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { prepareAssets } from './scripts/prepare-assets.mjs';
 import { buildCards } from './scripts/share-cards.mjs';
+
+await prepareAssets();
 
 /**
  * Drop the quotes around attribute values that do not need them
@@ -244,6 +247,7 @@ export default defineConfig({
   site: 'https://eva.huanxiang.io',
   trailingSlash: 'always',
   build: {
+    inlineStylesheets: 'never',
     format: 'directory',
     // Tens of thousands of detail pages; render several at once.
     concurrency: 4,
@@ -267,6 +271,7 @@ export default defineConfig({
     environments: {
       client: {
         build: {
+          assetsInlineLimit: 0,
           // Vite 8 minifies CSS with Lightning CSS; without a
           // target it assumes the latest browsers and drops
           // vendor prefixes (e.g. -webkit-line-clamp) that older

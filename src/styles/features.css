@@ -40,46 +40,6 @@
 .shareplat svg{width:19px;height:19px;fill:currentColor;flex:0 0 auto}
 .shareplat:hover,.shareplat:focus-visible{border-color:var(--acc);color:var(--acc);background:#1a1206}
 .shareignote{color:var(--mut);font-size:12.5px;line-height:1.5;margin:10px 0 0}
-.detailback{margin:18px 0 14px}
-.detailcard .card,.detailcard .cx,.detailcard .scene{max-width:760px}
-
-/* Detail-page sidebar: discovery blocks beside the reading-width
-   card on wide screens (own section — latest for news, random
-   picks elsewhere — plus latest news and random collaborations),
-   stacked below the card on narrow screens. */
-.detailgrid{display:grid;grid-template-columns:minmax(0,760px) minmax(250px,1fr);gap:30px;align-items:start}
-.detailside{display:flex;flex-direction:column;gap:22px;min-width:0}
-/* Desktop: sidebar follows the scroll beside the card. The top
-   offset is set by initStickySidebar (lib/page-runtime.ts) so a
-   sidebar taller than the viewport sticks by its bottom edge
-   instead of hiding its lower blocks; 140px clears the sticky
-   nav when it fits. */
-@media(min-width:1021px){
-.detailside{position:sticky;top:140px}
-}
-.sideblock{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);padding:14px 14px 10px}
-.sidehead{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:6px}
-.sidehead h2{font-size:calc(16px*var(--fscale,1));margin:0;letter-spacing:.05em;color:var(--ink);flex:1;min-width:0}
-.sidetag{flex:0 0 auto;font-family:var(--mono);font-size:calc(11px*var(--fscale,1));letter-spacing:.14em;color:#000;background:var(--acc);padding:2px 7px;clip-path:var(--cut-sm);font-weight:700}
-.sideshuffle{flex:0 0 auto;background:#000;border:1px solid var(--acc-dim);color:var(--amber);font-family:var(--mono);font-size:calc(12px*var(--fscale,1));letter-spacing:.06em;padding:4px 9px;min-height:30px;clip-path:var(--cut-sm);cursor:pointer}
-.sideshuffle:hover,.sideshuffle:focus-visible{background:var(--acc);color:#000}
-.sidelist{display:flex;flex-direction:column}
-.sideitem{display:flex;gap:11px;align-items:center;padding:9px 2px;border-bottom:1px solid #221f19;text-decoration:none;color:var(--ink)}
-.sideitem:last-child{border-bottom:0}
-.sideitem[hidden]{display:none!important}
-.sideitem:hover .sidetitle,.sideitem:focus-visible .sidetitle{color:var(--acc)}
-.sidethumbimg{flex:0 0 64px;width:64px;height:48px;object-fit:cover;background:#000;border:1px solid var(--line)}
-.sidethumbempty{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--acc2)}
-.sidetext{display:flex;flex-direction:column;gap:2px;min-width:0}
-.sidetitle{font-size:calc(14.5px*var(--fscale,1));line-height:1.45;font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.sidemeta{font-size:calc(12px*var(--fscale,1));line-height:1.45;color:var(--mut);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
-.sidemore{display:inline-block;margin-top:8px;font-family:var(--mono);font-size:calc(12.5px*var(--fscale,1));letter-spacing:.08em;color:var(--amber);text-decoration:none}
-.sidemore:hover,.sidemore:focus-visible{color:var(--acc);text-decoration:underline;text-underline-offset:4px}
-@media(max-width:1020px){
-.detailgrid{grid-template-columns:minmax(0,1fr)}
-.detailside{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));align-items:start}
-}
-
 /* Card titles link to independent detail pages */
 .cardtitlelink{color:inherit;text-decoration:none}
 .cardtitlelink:hover,.cardtitlelink:focus-visible{color:var(--acc);text-decoration:underline;text-underline-offset:4px}
@@ -319,62 +279,6 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 #view-collab .grid.g2.masonry-on>.impactcard,#view-impact .subpanel .grid.g2.masonry-on>.impactcard{position:absolute}
 @media(max-width:760px){#view-collab .grid.g2,#view-impact .subpanel .grid.g2{grid-template-columns:1fr}}
 
-/* Music discography (lib/music.ts): album/single cards, platform
-   buttons, key-song table. Desktop uses the width in a grid,
-   mobile collapses to one column. */
-.discera{font-family:var(--mono);color:var(--amber);letter-spacing:.08em;margin:26px 0 12px;font-size:calc(16px*var(--fscale,1))}
-.albumgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px;margin-bottom:8px}
-.albumcard{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);padding:16px;display:flex;flex-direction:column}
-.albumcard .head{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
-.albumcard h3{font-family:var(--serif);font-weight:900;font-size:calc(18px*var(--fscale,1));margin:0;letter-spacing:.02em;overflow-wrap:anywhere}
-.albmeta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
-.metachip{font-family:var(--mono);color:var(--acc);font-size:calc(12px*var(--fscale,1));letter-spacing:.04em;border:1px solid var(--line);background:#000;padding:2px 8px;overflow-wrap:anywhere}
-.albartist{color:var(--acc2);font-weight:700;font-size:calc(13.5px*var(--fscale,1));margin:0 0 6px}
-.albnote{color:var(--mut);font-size:calc(14px*var(--fscale,1));line-height:1.55;margin:0 0 10px}
-.trackdetails{margin:0 0 10px}
-.trackdetails summary{cursor:pointer;font-family:var(--mono);color:var(--amber);letter-spacing:.08em;font-size:calc(13px*var(--fscale,1));padding:6px 0}
-.trackdetails summary:hover,.trackdetails summary:focus-visible{color:var(--acc)}
-.diskname{font-family:var(--mono);color:var(--acc2);letter-spacing:.08em;margin:10px 0 4px;font-size:calc(12.5px*var(--fscale,1))}
-.trackol{margin:4px 0 8px;padding-left:26px;color:var(--mut);font-size:calc(13.5px*var(--fscale,1));line-height:1.5}
-.trackol li{margin-bottom:2px;overflow-wrap:anywhere}
-.trackol li::marker{color:var(--acc);font-family:var(--mono);font-size:.85em}
-.platblock{margin-top:auto;padding-top:8px}
-.platlabel{display:block;font-family:var(--mono);color:var(--amber);letter-spacing:.08em;font-size:calc(12.5px*var(--fscale,1));margin-bottom:6px}
-.platrow{display:flex;flex-wrap:wrap;gap:8px}
-.moreplat{margin-top:8px}
-.moreplat summary{cursor:pointer;font-family:var(--mono);color:var(--mut);letter-spacing:.06em;font-size:calc(12.5px*var(--fscale,1));padding:4px 0}
-.moreplat summary:hover,.moreplat summary:focus-visible{color:var(--acc)}
-.moreplat .platrow{margin-top:6px}
-.platbtn{display:inline-flex;align-items:center;min-height:34px;padding:5px 12px;border:1px solid var(--acc-dim);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(12.5px*var(--fscale,1));letter-spacing:.06em;text-decoration:none;clip-path:var(--cut-sm)}
-.platbtn:hover,.platbtn:focus-visible{background:var(--acc);color:#000}
-.platall{border-color:var(--acc2);color:var(--acc2)}
-.platall:hover,.platall:focus-visible{background:var(--acc2);color:#000}
-.albumcard .srclink{align-self:flex-end;margin-top:10px;color:var(--mut);font-family:var(--mono);font-size:calc(12px*var(--fscale,1));letter-spacing:.08em;text-decoration:none}
-.albumcard .srclink:hover,.albumcard .srclink:focus-visible{color:var(--acc)}
-.songtablewrap{overflow-x:auto;margin-bottom:8px}
-.songtable{width:100%;border-collapse:collapse;font-size:calc(14px*var(--fscale,1))}
-.songtable th{font-family:var(--mono);color:var(--amber);letter-spacing:.08em;text-align:left;padding:10px;border-bottom:2px solid var(--acc-dim);white-space:nowrap}
-.songtable td{color:var(--mut);padding:10px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
-.songtable .songtitle{color:var(--ink);font-weight:700;min-width:180px}
-.songtable .platblock{margin-top:8px;padding-top:0}
-.songcell-label{display:none}
-@media(max-width:720px){
-.albumgrid{grid-template-columns:1fr}
-.albumcard{padding:14px}
-.songtablewrap{overflow-x:visible}
-.songtable,.songtable tbody,.songtable tr,.songtable td{display:block;width:100%}
-.songtable thead{display:none}
-.songtable tbody tr{border:1px solid var(--line);background:var(--card);padding:12px 14px;margin-bottom:10px}
-.songtable td{border-bottom:0;padding:3px 0}
-.songtable .songtitle{min-width:0;font-size:calc(16px*var(--fscale,1));margin-bottom:4px}
-.songcell-label{display:inline;font-family:var(--mono);color:var(--amber);letter-spacing:.06em;font-size:calc(12px*var(--fscale,1));margin-right:8px}
-}
-
-/* Music sub-navigation + discography filters */
-.musicnav{position:sticky;top:var(--eva-musicnav-top,124px);z-index:20;display:flex;flex-wrap:wrap;gap:8px;padding:10px 0;margin:18px 0 6px;background:var(--bg)}
-.musicnav a{display:inline-flex;align-items:center;min-height:38px;padding:6px 14px;border:1px solid var(--acc-dim);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(13px*var(--fscale,1));letter-spacing:.06em;text-decoration:none;clip-path:var(--cut-sm)}
-.musicnav a:hover,.musicnav a:focus-visible{background:var(--acc);color:#000}
-.discfilters{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}
 /* Multi-group filters (news/collab category x region, quiz
    category x difficulty, scenes person x episode): a small
    heading over each group so the groups read as separate axes
@@ -406,13 +310,6 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .edsrclink{color:var(--mut);text-decoration:none}
 .edsrclink:hover,.edsrclink:focus-visible{color:var(--acc)}
 
-/* Article-form detail text (all detail pages): lead summary plus
-   headed, multi-paragraph body — never a single paragraph. */
-.detailview .impactcard .shortdesc{display:block;font-size:calc(17px*var(--fscale,1));line-height:1.75;color:#e8e2d4;border-left:3px solid var(--acc);padding-left:12px;margin:10px 0 4px}
-.articlebody h4,.newsfull h4,.cx .in h4,.scene .ctx h4{font-family:var(--serif);font-size:calc(16.5px*var(--fscale,1));letter-spacing:.06em;color:var(--acc);margin:18px 0 6px}
-.articlebody p,.newsfull p{line-height:1.85;margin:0 0 10px}
-.detailcard .person dl dt{font-family:var(--serif);color:var(--acc);letter-spacing:.06em;margin-top:16px}
-.detailcard .person dl dd{line-height:1.85;margin:4px 0 0}
 .albumcard .albnote{line-height:1.8}
 .albumcard .albh{font-family:var(--serif);color:var(--acc);letter-spacing:.06em;margin:14px 0 4px;font-size:calc(15.5px*var(--fscale,1))}
 .card p,.cx p,.scene p{line-height:1.8}

@@ -1,3 +1,30 @@
+/* ---------- EVA quiz ---------- */
+.quizbox{background:var(--card);border:1px solid var(--acc-dim);clip-path:var(--cut);padding:20px 18px;margin-top:6px}
+.quizmeta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--mono);font-size:13.5px;color:var(--acc);letter-spacing:.1em;margin-bottom:12px}
+.quizmeta .score{margin-left:auto;color:var(--acc2);font-weight:700}
+.quizbar{height:8px;background:#000;border:1px solid var(--line);margin-bottom:18px}
+.quizbar i{display:block;height:100%;background:var(--stripe);width:0;transition:width .3s}
+.quizq{font-family:var(--serif);font-weight:900;font-size:clamp(20px,4vw,26px);line-height:1.55;letter-spacing:.03em;margin:0 0 16px}
+.quizopts{display:grid;gap:10px}
+@media(min-width:701px){.quizopts{grid-template-columns:1fr 1fr}}
+.quizopts button{text-align:left;background:#000;color:var(--ink);border:1px solid var(--line);
+  clip-path:var(--cut-sm);padding:14px 16px;font-size:16px;min-height:56px;line-height:1.5}
+.quizopts button:hover:not(:disabled){border-color:var(--acc);color:var(--acc)}
+.quizopts button:disabled{cursor:default;opacity:.75}
+.quizopts button.right{background:#12240a;border-color:var(--acc2);color:#c6f59a;opacity:1}
+.quizopts button.wrong{background:#2a0505;border-color:var(--red);color:#ffb3ad;opacity:1}
+.quizfeed{margin-top:16px;border:1px solid var(--acc-dim);background:#140f07;clip-path:var(--cut);padding:16px 18px}
+.quizfeed[hidden]{display:none}
+.quizfeed .verdict-line{font-family:var(--mono);font-weight:700;letter-spacing:.14em;margin:0 0 6px}
+.quizfeed .ok{color:var(--acc2)} .quizfeed .ng{color:var(--red)}
+.quizfeed p{color:var(--mut);margin:6px 0}
+.quizfeed p b{color:var(--ink)}
+.quiznext{margin-top:14px;background:var(--acc);color:#000;border:0;clip-path:var(--cut-sm);
+  padding:12px 22px;font-size:16px;font-weight:700;min-height:48px;letter-spacing:.06em}
+.quiznext:hover{background:var(--amber)}
+.quizresult{text-align:center}
+.quizresult .big-score{font-family:var(--mono);font-size:clamp(44px,10vw,68px);color:var(--acc);line-height:1.2}
+.quizresult p{color:var(--mut);max-width:620px;margin:10px auto}
 #quizbody {
   --q-fill: var(--chip);
   --q-dim: var(--mut);

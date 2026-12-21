@@ -91,6 +91,17 @@ const walk = (dir, rel) => {
 };
 walk(D, '');
 await verifyPages(D, LANGS);
+for (const lang of LANGS) {
+  const styles = read(prefix(lang) + 'index.html');
+  assert.equal(styles.includes('/_astro/shippori.'), ['zh-Hant', 'zh-Hans', 'ja', 'ko'].includes(lang));
+  assert.equal(styles.includes('/_astro/notoserifkr.'), lang === 'ko');
+  assert.equal(styles.includes('/_astro/notoserifsc.'), lang === 'zh-Hans');
+  for (const view of ['quiz', 'music', 'pilgrimage']) {
+    const css = '/_astro/' + view + '.';
+    assert(!styles.includes(css) && read(prefix(lang) + view + '/index.html').includes(css));
+  }
+}
+
 
 /* ---- routes for each published locale ---- */
 for (const lang of LANGS) {
@@ -433,6 +444,11 @@ for (const candidate of coverSet.split(',')) {
   const meta = await sharp(path.join(D, src)).metadata();
   ok(`${meta.width}w` === width, `home cover matches ${width} after optimization`);
 }
+ok(
+  /<link rel="preload" href="\/assets\/fonts\/abril\/abril-1\.woff2" as="font"[^>]*crossorigin/.test(home) &&
+    exists('assets/fonts/abril/abril-1.woff2'),
+  'font used by navigation is preloaded on view pages',
+);
 ok(home.includes('<html lang="en" data-lang="en">'), 'en home html lang');
 ok(home.includes('<title>EVA Archive</title>'), 'en home title');
 ok(
@@ -1043,7 +1059,7 @@ ok(homeStyles.length > 0 && homeStyles.every(exists), 'all home CSS assets exist
       css.includes('"Shippori Mincho B1","Songti TC"') &&
       css.includes('"Shippori Mincho B1","Noto Serif SC"') &&
       css.includes('"Shippori Mincho B1","Noto Serif KR"'),
-    'body text uses the Abril + Shippori stack with local Noto Serif SC/KR fallback',
+    'headings retain the display font stack with local Noto Serif SC/KR fallback',
   );
   ok(
     !home.includes('fonts.googleapis.com') &&
