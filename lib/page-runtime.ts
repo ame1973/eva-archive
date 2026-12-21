@@ -765,6 +765,9 @@ function handleJump(jump: JumpTarget): void {
         it.classList.remove('hide');
       });
     }
+    if (jump.view === 'publications') {
+      document.querySelector<HTMLButtonElement>('[data-bookfilter="all"]')?.click();
+    }
     if (jump.view === 'games') {
       document.querySelector<HTMLButtonElement>('[data-gamefilter="all"]')?.click();
     }
@@ -988,6 +991,9 @@ export async function initPageRuntime(
   }
   wireFilter('data-epfilter', '#eplist details.ep', (it, f) => f === 'all' || it.getAttribute('data-arc') === f);
   wireFilter('data-cxfilter', '#codexgrid .cx', (it, f) => f === 'all' || it.getAttribute('data-kind') === f);
+  wireFilter('data-bookfilter', '.bookgrid .bookcard', (it, filter) =>
+    filter === 'all' || it.getAttribute('data-book-kind') === filter,
+  );
   wireFilter('data-gamefilter', '.gamegrid .gamecard', (it, filter) =>
     filter === 'all' || (it.getAttribute('data-game-tags') ?? '').split(' ').includes(filter),
   );

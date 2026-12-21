@@ -244,6 +244,20 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 .artsource:hover{color:var(--acc)}
 #codexgrid .cx:not(:has(img)){border-top:3px solid var(--acc-dim)}
 #codexgrid .cx .articlebody{padding-top:10px;border-top:1px dashed var(--line)}
+.bookfilters{flex-wrap:wrap}
+.bookfilters button[aria-pressed=true]{color:#000;background:var(--acc)}
+.bookgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:16px;margin:20px 0}
+.bookcard{min-width:0;display:grid;grid-template-columns:32% minmax(0,1fr);align-items:start;gap:18px;background:var(--card);border:1px solid var(--line);border-top:2px solid var(--acc-dim);clip-path:var(--cut);padding:18px;scroll-margin-top:140px}
+.bookcard.hide{display:none}
+.bookcard figure{margin:0;background:#0b0b0b}
+.bookcard img{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;object-position:center}
+.bookinfo{overflow-wrap:anywhere}
+.bookinfo h3{font:900 1.16rem/1.45 var(--serif);margin:8px 0 12px}
+.bookinfo p{color:var(--mut);font-size:.92rem;margin:6px 0}
+.bookinfo .bookmeta,.bookinfo .bookisbn{font:700 .83rem/1.5 var(--mono);color:var(--acc2)}
+.bookinfo .bookisbn{color:var(--ink);user-select:all}
+.bookinfo .chips{margin-top:14px}
+@media(max-width:480px){.bookcard{gap:12px;padding:14px;grid-template-columns:29% minmax(0,1fr)}.bookinfo h3{font-size:1.02rem}.bookinfo .bookisbn{font-size:.75rem}}
 .comic-edition{display:flex;align-items:center;gap:16px;overflow-wrap:anywhere;margin:16px 0;font:700 .86rem/1.6 var(--mono)}
 .comic-edition img{width:26%;max-width:128px;height:auto}
 .gamegrid .gamedata{margin:12px 0 0;padding-top:10px;font-size:.88rem}
