@@ -72,11 +72,13 @@ jobs:
             exit "$code"
           fi
       - run: npm audit --audit-level=high
+      - run: npm run typecheck
       - run: npm run validate
       - run: npm run check:language
       - run: npm run check:encoding
       - run: npm run build
       - run: npm test
+      - run: npm run check:links
       # Second encoding check on the built output, before anything deploys.
       - run: node scripts/check-encoding.mjs dist
       # Headless-Chromium interaction tests against dist/ (the

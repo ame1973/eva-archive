@@ -1795,6 +1795,16 @@ ok(!viewsShard.includes('/downloads/'), 'sitemap excludes offline cache page');
 ok(!viewsShard.includes('/bookmarks/'), 'sitemap excludes bookmarks page');
 ok(!viewsShard.includes('hreflang'), 'sitemap loc+lastmod only, no hreflang');
 const contentShard = read('sitemap/content.xml');
+for (const section of ['news', 'collab']) {
+  const source = section === 'news' ? 'evangelion-cross-reflections-special-event-akihabara-20261202' : 'b428';
+  const record = JSON.parse(fs.readFileSync('data/' + section + '/' + source + '.json', 'utf8'));
+  const shard = section === 'news' ? read('sitemap/news-2026.xml') : contentShard;
+  const date = [record.updatedAt, record.addedAt, record.publishedAt].filter(Boolean).sort().at(-1);
+  for (const lang of LANGS) {
+    const suffix = prefix(lang) + section + '/' + slugs[section][source] + '/</loc>';
+    ok(shard.includes(suffix + '<lastmod>' + date + '</lastmod>'), lang + ' sitemap date for ' + source);
+  }
+}
 ok(
   (contentShard.match(/<url>/g) ?? []).length ===
     (detailTotal - newsCount) * LANGS.length,

@@ -1,3 +1,4 @@
+import { staticLinks, verifyReachability } from './navigation.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,7 +13,8 @@ const pages = new Map();
 let duplicates = 0;
 
 export function inspectPage(file, route, lang) {
-  const head = fs.readFileSync(file, 'utf8').split('</head>', 1)[0];
+  const html = fs.readFileSync(file, 'utf8');
+  const head = html.split('</head>', 1)[0];
   if (head.includes('content=noindex')) return;
   assert(head.includes('rel=canonical'), route);
   const canonical = head.match(/rel=canonical href=([^ >]+)/)?.[1];
@@ -25,7 +27,7 @@ export function inspectPage(file, route, lang) {
     .map(([, locale, url]) => [locale, url]));
   assert.equal(alternates.get(lang), canonical, route);
   assert.equal(alternates.get('x-default'), alternates.get('en'), route);
-  pages.set(canonical, { lang, alternates });
+  pages.set(canonical, { lang, alternates, links: staticLinks(html, route) });
   const title = head.match(/<title>(.+?)<\/title>/)?.[1];
   assert(title && !/\bsc\d+\.src\b/.test(title), route);
   const key = lang + '/' + title;
@@ -53,6 +55,7 @@ export function inspectPage(file, route, lang) {
 }
 
 export async function verifyPages(root, langs) {
+  verifyReachability(pages, langs, site);
   for (const [url, { lang, alternates }] of pages) {
     for (const locale of langs) {
       const other = pages.get(alternates.get(locale));

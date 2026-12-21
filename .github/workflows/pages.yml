@@ -94,6 +94,7 @@ jobs:
           elif [ "$code" -ne 0 ]; then
             exit "$code"
           fi
+      - run: npm run typecheck
       - run: npm run validate
       - run: npm run check:language
       - run: npm run check:encoding
