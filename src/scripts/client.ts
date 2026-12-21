@@ -621,7 +621,7 @@ searchInputEl?.addEventListener('input', () => {
 });
 /* ---------------- per-page runtime + entry semantics ---------------- */
 
-initPageRuntime(view, { newsPage });
+await initPageRuntime(view, { newsPage });
 
 /* Honour (in order) a pending cross-page jump, a sub-panel hash, or
    scroll restoration, in that order. */
@@ -648,7 +648,9 @@ initPageRuntime(view, { newsPage });
   const fromNav = nav?.view === view || nav?.view === shellView;
 
   if (jump) {
-    eva.handleJump?.(jump);
+    if (jump.bookmarkId && !document.querySelector('[data-bmid]')) {
+      window.addEventListener('eva:bookmarks-ready', () => eva.handleJump?.(jump), { once: true });
+    } else eva.handleJump?.(jump);
   } else if (hashSub && document.getElementById(hashSub)?.matches('.cast-grid > .subpanel, #eplist > details.ep')) {
     eva.activateSub?.(hashSub);
   } else if (

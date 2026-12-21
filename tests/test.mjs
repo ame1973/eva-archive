@@ -1263,14 +1263,21 @@ for (const lang of LANGS) {
   );
   const chunks = fs.readdirSync(path.join(D, '_astro'));
   ok(
-    !chunks.some((f) => f.startsWith('bookmarks.')),
+    chunks.some((f) => f.startsWith('bookmarks.')) &&
+      chunks.filter((f) => f.startsWith('bookmarks.')).every((f) =>
+        fs.statSync(path.join(D, '_astro', f)).size < 20000),
     'no all-language bookmarks chunk',
   );
   ok(chunks.some((f) => f.startsWith('share.')), 'share lazy chunk');
   ok(chunks.some((f) => f.startsWith('masonry.')), 'masonry lazy chunk');
   ok(chunks.some((f) => f.startsWith('report.')), 'report lazy chunk');
-  const mainSize = fs.statSync(path.join(D, '_astro', mainJs)).size;
-  ok(mainSize < 560_000, `main JS ${mainSize} bytes`);
+  for (const [chunk, limit] of Object.entries({
+    boot: 4000, client: 20000, 'page-runtime': 30000, lists: 24000,
+  })) {
+    const size = chunks.filter((name) => name.startsWith(chunk + '.') && name.endsWith('.js'))
+      .reduce((total, name) => total + fs.statSync(path.join(D, '_astro', name)).size, 0);
+    ok(size > 0 && size < limit, chunk + ' JS ' + size + ' bytes');
+  }
   ok(jsAll.includes('subnavwrap'), 'client subnav overflow affordance');
   ok(jsAll.includes('rpModal') && jsAll.includes('lightbox'), 'client injects overlays');
   const pilgrimage = read('pilgrimage/index.html');
