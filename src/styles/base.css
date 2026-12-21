@@ -840,6 +840,9 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
   letter-spacing:.05em;white-space:nowrap}
 .pagehead .subrow :is(button,a):hover{color:var(--ink);border-color:var(--acc-dim)}
 .pagehead .subrow :is(button,a)[aria-current="page"]{background:var(--acc);border-color:var(--acc);color:#000}
+@media(min-width:701px){
+  .pagehead .subrow:has(> :nth-child(8)) > a{padding-inline:12px}
+}
 /* Subnav overflow affordance: arrows flank the row in normal flow
    (never overlaying the tabs) and render only while the tabs do
    not fit the available width, so wide desktop/tablet rows show

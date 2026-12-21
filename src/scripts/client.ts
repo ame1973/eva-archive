@@ -394,13 +394,10 @@ window.addEventListener('eva:sub', (e) => {
     /* Show/hide the arrows first so centring uses the row's final
        width, then refresh the arrows' enabled state. */
     updateEdges();
-    const active = nav.querySelector<HTMLElement>(
-      'button[aria-current="page"]',
-    );
+    const active = nav.querySelector<HTMLElement>('[aria-current="page"]');
     if (active && nav.scrollWidth > nav.clientWidth) {
-      const target =
-        active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
-      nav.scrollLeft = Math.max(0, target);
+      const offset = active.getBoundingClientRect().left - nav.getBoundingClientRect().left;
+      nav.scrollLeft += offset - (nav.clientWidth - active.offsetWidth) / 2;
     }
     updateEdges();
     nav.addEventListener('scroll', updateEdges, { passive: true });
