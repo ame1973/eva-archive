@@ -1,8 +1,6 @@
 /**
- * Site navigation structure — generated from the original
- * data/navigation.js into data/navigation.json by
- * scripts/convert-from-site.py. View list and main-group ->
- * sub-navigation mapping are unchanged.
+ * Site navigation structure, defined in data/navigation.json.
+ * View list and main-group -> sub-navigation mapping.
  */
 import nav from '../data/navigation.json';
 import {
