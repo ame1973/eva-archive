@@ -962,11 +962,20 @@ await page.waitForTimeout(800);
 ok(
   await page.evaluate(
     () =>
-      document.querySelector('#co-brands .grid.g2')?.classList.contains(
+      document.querySelector('#co-all .grid.g2')?.classList.contains(
         'masonry-on',
       ) || window.innerWidth <= 760,
   ),
   'collab masonry layout active',
+);
+ok(
+  await page.evaluate(
+    () =>
+      location.search === '' &&
+      document.querySelector('.seg a[data-target="co-all"]')?.getAttribute('aria-pressed') === 'true' &&
+      document.querySelector('.seg a[data-target="co-all"]')?.getAttribute('href')?.endsWith('/collab/'),
+  ),
+  'collab default view is all categories at clean URL',
 );
 ok(
   (await page.locator('#view-collab .filterlabel').count()) === 2,

@@ -906,7 +906,7 @@ export function initCollabList(disposers: (() => void)[]): void {
      on that side. Each combination gets its own panel/grid on
      first use so switching back keeps its loaded batches; the
      unfiltered-by-region combinations reuse the server-rendered
-     category panels (the default category's first batch is
+     category panels (the default view's first batch is
      already in its grid). */
   const panels = new Map<string, HTMLElement>();
   const grids = new Map<string, HTMLElement>();
@@ -965,8 +965,8 @@ export function initCollabList(disposers: (() => void)[]): void {
     let state = states.get(key);
     if (!state) {
       state = {
-        /* The default category's first batch is server-rendered. */
-        loadedBatches: key === 'brands-all' ? 1 : 0,
+        /* The default all-categories first batch is server-rendered. */
+        loadedBatches: key === 'all-all' ? 1 : 0,
         total: null,
         loading: false,
         error: false,
@@ -982,9 +982,9 @@ export function initCollabList(disposers: (() => void)[]): void {
     return state.total != null && shownCount(key) < state.total;
   };
 
-  let activeCat = 'brands';
+  let activeCat = 'all';
   let activeRegion = 'all';
-  let activeKey = 'brands-all';
+  let activeKey = 'all-all';
   let manifest: CollabManifest | null = null;
 
   function renderBar(): void {
@@ -1087,7 +1087,7 @@ export function initCollabList(disposers: (() => void)[]): void {
   /* Shareable state as query parameters, like the news list;
      the default view keeps the plain listing URL. */
   function stateUrl(cat: string, region: string): string {
-    if (cat === 'brands' && region === 'all') {
+    if (cat === 'all' && region === 'all') {
       return localizedPath('/collab/', eva.lang);
     }
     const q = new URLSearchParams({ cat, region });
@@ -1217,15 +1217,19 @@ export function initCollabList(disposers: (() => void)[]): void {
     const qCat = query.get('cat');
     const qRegion = query.get('region');
     if (qCat && categories.includes(qCat)) {
+      const region =
+        qRegion && regions.includes(qRegion) ? qRegion : 'all';
       return {
         cat: qCat,
-        region: qRegion && regions.includes(qRegion) ? qRegion : 'all',
-        legacy: false,
+        region,
+        /* The default view lives at the clean URL; rewrite the
+           old explicit ?cat=all&region=all form. */
+        legacy: qCat === 'all' && region === 'all',
       };
     }
     const parts = location.hash.replace('#', '').split('/');
     if (parts[0] === 'collab') {
-      let cat = 'brands';
+      let cat = 'all';
       let region = 'all';
       let legacy = false;
       for (const part of parts.slice(1)) {
@@ -1243,7 +1247,7 @@ export function initCollabList(disposers: (() => void)[]): void {
       }
       if (legacy) return { cat, region, legacy };
     }
-    return { cat: 'brands', region: 'all', legacy: false };
+    return { cat: 'all', region: 'all', legacy: false };
   }
 
   const initial = stateFromUrl();

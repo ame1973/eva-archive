@@ -126,9 +126,8 @@ const collab: CollabRecord[] = loadCollab();
 export default collab;
 
 /** Cards per batch on the list page (first batch server-rendered
- *  for the default category; the rest load from list shards). */
+ *  for the default all-categories view; the rest load from list shards). */
 export const COLLAB_BATCH = 30;
-export const COLLAB_DEFAULT_CATEGORY: CollabCategory = 'brands';
 
 function esc(x: unknown): string {
   return String(x ?? '')
@@ -290,17 +289,14 @@ function collabDetailHtml(r: CollabRecord): string {
  *  page no longer ships every card. Detail pages still render the
  *  full card via collabCardHtml(r, true). */
 export function collabPageHtml(skeleton: string): string {
-  let html = skeleton;
+  /* Default view is all categories + all regions at the clean
+     /collab/ URL (Huan, 2026-12-21): its first batch is
+     server-rendered; category panels load on demand. */
+  let html = skeleton.replace('<!--COLLAB_CARDS:all-->', () =>
+    collab.slice(0, COLLAB_BATCH).map((r) => collabCardHtml(r)).join(''),
+  );
   for (const cat of COLLAB_CATEGORIES) {
-    html = html.replace(`<!--COLLAB_CARDS:${cat}-->`, () =>
-      cat === COLLAB_DEFAULT_CATEGORY
-        ? collab
-            .filter((r) => r.category === cat)
-            .slice(0, COLLAB_BATCH)
-            .map((r) => collabCardHtml(r))
-            .join('')
-        : '',
-    );
+    html = html.replace(`<!--COLLAB_CARDS:${cat}-->`, '');
   }
   /* One category row only (Huan, 2026-12-21): the filter
      controls are real links to the static category pages —
@@ -310,7 +306,7 @@ export function collabPageHtml(skeleton: string): string {
   return html.replace(
     /<button role="tab" data-group="collab" data-target="co-([a-z]+)" aria-selected="(true|false)">/g,
     (_m, cat, sel) =>
-      `<a href="${cat === 'all' ? '/collab/?cat=all&region=all' : collabCategoryPath(cat as CollabCategory)}" data-group="collab" data-target="co-${cat}" aria-pressed="${sel}">`,
+      `<a href="${cat === 'all' ? '/collab/' : collabCategoryPath(cat as CollabCategory)}" data-group="collab" data-target="co-${cat}" aria-pressed="${sel}">`,
   ).replace(
     /(<a href="[^"]*" data-group="collab"[^>]*><span data-i18n="[^"]*">[^<]*<\/span>)<\/button>/g,
     '$1</a>',
@@ -343,7 +339,7 @@ export function collabCategoryPath(cat: CollabCategory, page = 1): string {
 
 function collabCategoryNavHtml(current?: CollabCategory): string {
   const links =
-    `<a href="/collab/?cat=all&region=all"><span data-i18n="ui.all"></span></a>` +
+    `<a href="/collab/"><span data-i18n="ui.all"></span></a>` +
     COLLAB_CATEGORIES.map(
     (cat) =>
       `<a href="${collabCategoryPath(cat)}"${cat === current ? ' aria-current="page"' : ''}>` +
@@ -396,7 +392,7 @@ function collabPagerHtml(cat: CollabCategory, page: number, pages: number): stri
 /** Static category listing page: every record in the category is
  *  reachable through real links (30 per page, same batch size as
  *  the interactive list), so crawlers and no-JS readers are not
- *  limited to the default category's first batch. The interactive
+ *  limited to the default view's first batch. The interactive
  *  filter list stays on /collab/; these pages carry no filter
  *  controls, so the list runtime leaves them alone. */
 export function collabCategoryPageHtml(

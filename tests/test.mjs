@@ -991,6 +991,11 @@ for (const lang of LANGS) {
   );
   const collabHome = read('collab/index.html');
   ok(collabHome.includes('href="/collab/brands/"'), 'collab list links category pages');
+  ok(
+    collabHome.includes('href="/collab/" data-group="collab" data-target="co-all" aria-pressed="true"') &&
+      !collabHome.includes('cat=all&region=all'),
+    'collab default all view at clean URL, no explicit all query',
+  );
   const viewsSitemap = read('sitemap/views.xml');
   ok(viewsSitemap.includes('https://eva.huanxiang.io/collab/brands/2/'), 'sitemap lists collab category page 2');
   ok(viewsSitemap.includes('https://eva.huanxiang.io/zh-Hant/collab/events/'), 'sitemap lists localised collab category page');
