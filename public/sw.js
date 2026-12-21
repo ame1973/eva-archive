@@ -32,7 +32,7 @@ async function trimCache(name) {
     const url = new URL(key.url);
     let remove = index >= ASSET_LIMIT;
     if (name === PAGE_CACHE) {
-      if (/^\/(?:zh-Hant\/|zh-Hans\/|ja\/|ko\/|es\/|fr\/)?(?:bookmarks\/)?$/.test(url.pathname)) continue;
+      if (/^\/(?:zh-Hant\/|zh-Hans\/|ja\/|ko\/|es\/|fr\/)?(?:bookmarks\/|downloads\/)?$/.test(url.pathname)) continue;
       remove = isPage(url) ? ++pages > PAGE_LIMIT : ++data > DATA_LIMIT;
     } else if (name === MEDIA_CACHE) {
       const response = await cache.match(key);
@@ -91,7 +91,7 @@ async function warmPage(path) {
     const locale = url.match(/^\/_astro\/(zh-Hans|zh-Hant|ja|ko|es|fr|en)\./)?.[1];
     if (locale) return locale === lang;
     if (url.includes('/lists.')) return /id="?newsGrid|data-group="?collab/.test(html);
-    if (url.includes('/offline.')) return path.endsWith('/bookmarks/') || html.includes('detailcard');
+    if (url.includes('/offline.')) return path.endsWith('/downloads/') || html.includes('detailcard') || /newscard|collabcard/.test(html);
     if (url.includes('/share.')) return /newscard|impactcard|detailcard|scenegrid|codexgrid|view-people/.test(html);
     return true;
   }));
@@ -105,7 +105,7 @@ async function warmPage(path) {
 
 async function warmStart(url) {
   const prefix = url.pathname.match(/^\/(?:zh-Hant|zh-Hans|ja|ko|es|fr)\//)?.[0] || '/';
-  const paths = new Set([url.pathname, prefix, prefix + 'bookmarks/']);
+  const paths = new Set([url.pathname, prefix, prefix + 'bookmarks/', prefix + 'downloads/']);
   await Promise.allSettled([...paths].map(warmPage));
   await trimCache(ASSET_CACHE);
 }

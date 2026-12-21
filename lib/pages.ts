@@ -34,6 +34,7 @@ import home from '../content/pages/home';
 import about from '../content/pages/about';
 import newsSkeleton from '../content/pages/news';
 import bookmarks from '../content/pages/bookmarks';
+import downloads from '../content/pages/downloads';
 import official from '../content/pages/official';
 import story from '../content/pages/story';
 import episodes from '../content/pages/episodes';
@@ -145,6 +146,7 @@ const PAGES: Record<string, (variant?: number) => PageContent> = {
   about: () => ({ html: about }),
   news: (page) => ({ html: newsPageHtml(newsSkeleton, page ?? 1) }),
   bookmarks: () => ({ html: bookmarks }),
+  downloads: () => ({ html: downloads }),
   official: () => ({ html: official }),
   story: () => ({ html: story }),
   episodes: () => ({ html: episodes }),
@@ -239,10 +241,10 @@ export function pageMetadata(
       canonical,
       languages: absoluteLanguageAlternates(unprefixedCanonical),
     },
-    // Bookmarks hold only the reader's own local data: keep the page
-    // reachable but out of search indexes.
+    // Bookmarks and offline downloads hold only the reader's own
+    // local data: keep the pages reachable but out of search indexes.
     robots:
-      view === 'bookmarks'
+      view === 'bookmarks' || view === 'downloads'
         ? { index: false, follow: true }
         : { index: true, follow: true, 'max-image-preview': 'large' as const },
     openGraph: {

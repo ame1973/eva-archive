@@ -74,7 +74,7 @@ function entriesFor(id: string): SitemapEntry[] {
     .sort()
     .at(-1);
   if (id === 'views') {
-    const viewUrls = VIEWS.filter((view) => view !== 'bookmarks').flatMap(
+    const viewUrls = VIEWS.filter((view) => view !== 'bookmarks' && view !== 'downloads').flatMap(
       (view) =>
         LANGS.map((lang) => ({
           url: absoluteUrl(routePath(view, lang)),

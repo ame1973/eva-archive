@@ -30,7 +30,7 @@
   <h1 id="t">You are offline</h1>
   <p id="d">This page has not been saved for offline reading yet. Pages you have already opened remain available; reconnect and try again for the rest.</p>
   <a href="/" id="b">Back to home</a>
-  <a hidden id="saved" href="/bookmarks/#downloads"></a>
+  <a hidden id="saved" href="/downloads/"></a>
   <section id="recent" hidden><h2></h2></section>
 </main>
 <script>
@@ -59,21 +59,21 @@
   document.getElementById('t').textContent=S[lang][0];
   document.getElementById('d').textContent=S[lang][1];
   document.getElementById('b').textContent=S[lang][2];
-  const labels = {"zh-Hant":["離線收藏","最近閱讀"],"zh-Hans":["离线收藏","最近阅读"],"en":["Offline library","Recently read"],"ja":["オフライン一覧","最近読んだページ"],"ko":["오프라인 보관함","최근 읽은 글"],"es":["Biblioteca sin conexión","Lecturas recientes"],"fr":["Bibliothèque hors ligne","Lectures récentes"]};
+  const labels = {"zh-Hant":["離線下載","最近閱讀"],"zh-Hans":["离线下载","最近阅读"],"en":["Offline downloads","Recently read"],"ja":["オフライン保存","最近読んだページ"],"ko":["오프라인 저장","최근 읽은 글"],"es":["Descargas sin conexión","Lecturas recientes"],"fr":["Téléchargements hors ligne","Lectures récentes"]};
   const prefix = lang === 'en' ? '/' : '/' + lang + '/';
   document.getElementById('b').href = prefix;
   const savedLink = document.getElementById('saved');
   savedLink.textContent = labels[lang][0];
-  savedLink.href = prefix + 'bookmarks/#downloads';
+  savedLink.href = prefix + 'downloads/';
   async function showPages() {
     const recent = document.getElementById('recent');
     recent.querySelector('h2').textContent = labels[lang][1];
     const pages = await caches.open('eva-pages-v7');
     const saved = await caches.open('eva-saved-v1');
-    savedLink.hidden = !await pages.match(prefix + 'bookmarks/') && !await saved.match(prefix + 'bookmarks/');
+    savedLink.hidden = !await pages.match(prefix + 'downloads/') && !await saved.match(prefix + 'downloads/');
     const keys = (await pages.keys()).reverse().filter(key => {
       const path = new URL(key.url).pathname;
-      return path.endsWith('/') && path !== prefix && !path.endsWith('/bookmarks/');
+      return path.endsWith('/') && path !== prefix && !path.endsWith('/bookmarks/') && !path.endsWith('/downloads/');
     });
     for (const key of keys.slice(0, 8)) {
       const response = await pages.match(key);

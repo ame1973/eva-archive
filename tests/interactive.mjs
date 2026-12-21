@@ -519,10 +519,16 @@ await page.waitForSelector('.newscard', { timeout: 15000 });
 const cdnCardImg = page.locator('.newscard img[srcset]').first();
 ok((await cdnCardImg.count()) > 0, 'news list carries CDN srcset images');
 await cdnCardImg.scrollIntoViewIfNeeded();
-await page.waitForTimeout(400);
+await cdnCardImg.evaluate((img) => img.currentSrc
+  || new Promise((resolve) => {
+    img.addEventListener('load', resolve, { once: true });
+    img.addEventListener('error', resolve, { once: true });
+    setTimeout(resolve, 5000);
+  }));
+const mobileCurrentSrc = await cdnCardImg.evaluate((img) => img.currentSrc);
 ok(
-  (await cdnCardImg.evaluate((img) => img.currentSrc)).includes('/480/'),
-  'mobile news list image loads the 480px derivative',
+  mobileCurrentSrc.includes('/480/'),
+  'mobile news list image loads the 480px derivative (' + mobileCurrentSrc + ')',
 );
 const collabDetailHref = await cdnCardImg.evaluate((img) =>
   img
@@ -1425,7 +1431,7 @@ for (const route of ['/', '/zh-Hant' + firstDetail]) {
   await tab.goto(BASE + (route === '/' ? '/about/' : '/zh-Hant/about/'));
   await tab.locator('#saved').waitFor();
   ok(await tab.locator('#saved').getAttribute('href') ===
-    (route === '/' ? '/bookmarks/#downloads' : '/zh-Hant/bookmarks/#downloads'),
+    (route === '/' ? '/downloads/' : '/zh-Hant/downloads/'),
     'uncached offline page links to the localised library');
   if (route !== '/') {
     await tab.locator('#recent a').first().waitFor();
@@ -1457,25 +1463,64 @@ for (const route of ['/', '/zh-Hant' + firstDetail]) {
   const shared = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/bookmarks/shared.json')));
   const [id, [, , href]] = Object.entries(shared).find(([, [kind, , , src]]) =>
     kind === 'news' && src?.includes('.cdn.huanxiang.io/'));
-  await tab.goto(BASE + '/bookmarks/');
+  /* Detail page: download first in the action row, confirmation
+     dialog gates the actual download (Esc cancels, nothing saved). */
+  await tab.goto(BASE + href);
   await tab.waitForFunction(() => !!navigator.serviceWorker.controller);
-  await tab.evaluate((id) => localStorage.setItem('eva-bookmarks-v1', JSON.stringify([id, 'ep:ep01'])), id);
-  await tab.reload();
-  const download = tab.locator('[data-download="' + href + '"]');
+  const download = tab.locator('.detailcard [data-download="' + href + '"]');
+  await download.waitFor();
+  ok(await tab.evaluate(() => [...document.querySelector('.detailcard .cardactions').children]
+    .map((el) => el.className).join(',') === 'dlbtn,bmbtn,sharebtn'),
+    'action row order is download, bookmark, share');
+  ok((await download.textContent()).includes('Download'), 'download button short label with icon');
+  await tab.waitForFunction(() => !document.querySelector('[data-download]').disabled);
   await download.click();
-  await tab.waitForFunction(() => document.querySelector('#downloads [role=status]')?.textContent?.includes('incomplete'));
+  await tab.locator('.dlmodal .dlpanel').waitFor();
+  ok((await tab.locator('#dlDialogBody').textContent()).includes('stored on this device'),
+    'confirmation explains on-device storage');
+  await tab.keyboard.press('Escape');
+  await tab.waitForFunction(() => !document.querySelector('.dlmodal'));
+  ok(await tab.evaluate(async () => !(await (await caches.open('eva-saved-v1')).keys()).length),
+    'cancelling the confirmation downloads nothing');
+  await download.click();
+  await tab.locator('.dlconfirm').click();
+  await tab.locator('.dltoast').waitFor();
+  ok((await tab.locator('.dltoast').textContent()).includes('incomplete'),
+    'failed download reports incomplete');
   ok(await tab.evaluate(async () => !(await (await caches.open('eva-saved-v1')).keys()).length),
     'failed download leaves no partial files');
+  /* Bookmarks page only links to the management page; bulk download
+     lives there and also asks first. */
   unavailable = false;
-  await tab.locator('#downloads > button').first().click();
-  await tab.waitForFunction(() => document.querySelectorAll('#downloads li').length === 2);
+  await tab.goto(BASE + '/bookmarks/');
+  await tab.evaluate((id) => localStorage.setItem('eva-bookmarks-v1', JSON.stringify([id, 'ep:ep01'])), id);
+  await tab.reload();
+  await tab.locator('.dlentry').waitFor();
+  ok(await tab.locator('.dlentry').getAttribute('href') === '/downloads/'
+    && await tab.locator('[data-download]').count() === 0,
+    'bookmarks page links to downloads management, no duplicate controls');
+  await tab.locator('.dlentry').click();
+  await tab.waitForURL(BASE + '/downloads/');
+  await tab.locator('.dlempty, .bmempty').waitFor();
+  ok((await tab.locator('#dlRoot').textContent()).includes('No offline downloads yet'),
+    'management page empty state');
+  await tab.waitForFunction(() => [...document.querySelectorAll('#dlRoot .bmtool')]
+    .some((b) => b.textContent.includes('Download all bookmarks') && !b.disabled));
+  await tab.locator('#dlRoot .bmtool').first().click();
+  await tab.locator('.dlmodal .dlconfirm').click();
+  await tab.waitForFunction(() => document.querySelectorAll('.dllist li').length === 2);
+  ok((await tab.locator('.dlbar .cnt').textContent()).includes('2 article'),
+    'management page shows count and total size');
+  ok(await tab.evaluate(() => [...document.querySelectorAll('.dlmeta')]
+    .every((el) => /\d+(\.\d+)? (KB|MB)/.test(el.textContent))),
+    'management page shows per-item size and date');
   ok(await tab.evaluate(async () => (await (await caches.open('eva-saved-v1')).keys())
     .some(key => key.url.includes('/480/'))), 'bulk downloads include CDN thumbnails');
   workerRevision++;
   await tab.evaluate(async () => (await navigator.serviceWorker.ready).update());
   await tab.locator('.pwa-status button').first().waitFor();
   await Promise.all([tab.waitForEvent('load'), tab.locator('.pwa-status button').first().click()]);
-  await tab.waitForFunction(() => document.querySelectorAll('#downloads li').length === 2);
+  await tab.waitForFunction(() => document.querySelectorAll('.dllist li').length === 2);
   ok(true, 'applying a worker update retains downloads');
   await tab.evaluate(async () => {
     await caches.delete('eva-pages-v7');
@@ -1487,20 +1532,22 @@ for (const route of ['/', '/zh-Hant' + firstDetail]) {
   await tab.close();
   const reopened = await library.newPage();
   reopened.setDefaultTimeout(15000);
-  await reopened.goto(BASE + '/bookmarks/#downloads');
-  await reopened.waitForSelector('#downloads li a');
-  await reopened.locator('#downloads a[href="' + href + '"]').click();
+  await reopened.goto(BASE + '/downloads/');
+  await reopened.waitForSelector('.dllist li a');
+  ok(true, 'management page itself available offline');
+  await reopened.locator('.dllist a[href="' + href + '"]').click();
   await reopened.waitForSelector('.detailcard');
-  await reopened.waitForFunction(() => document.querySelector('[data-download]')?.textContent === 'Remove download');
+  await reopened.waitForFunction(() => document.querySelector('[data-download]')?.textContent.includes('Downloaded'));
   ok(true, 'article download control reads the offline index');
   await reopened.waitForFunction(() => document.querySelector('.detailcard img')?.naturalWidth > 0);
   ok(true, 'offline restart renders article and saved image after ordinary caches are evicted');
-  await reopened.goto(BASE + '/bookmarks/#downloads');
-  await reopened.locator('#downloads li button').first().click();
-  await reopened.waitForFunction(() => document.querySelectorAll('#downloads li').length === 1);
-  reopened.once('dialog', dialog => dialog.accept());
-  await reopened.locator('#downloads > button').last().click();
-  await reopened.waitForFunction(() => document.querySelectorAll('#downloads li').length === 0);
+  await reopened.goto(BASE + '/downloads/');
+  await reopened.locator('.dllist li .dlremove').first().click();
+  await reopened.locator('.dlmodal .dlconfirm').click();
+  await reopened.waitForFunction(() => document.querySelectorAll('.dllist li').length === 1);
+  await reopened.locator('.dlclear').click();
+  await reopened.locator('.dlmodal .dlconfirm').click();
+  await reopened.waitForFunction(() => document.querySelectorAll('.dllist li').length === 0);
   ok(await reopened.evaluate(async () => !(await (await caches.open('eva-saved-v1')).keys()).length),
     'removal and clear release unreferenced resources offline');
   await library.close();

@@ -2,6 +2,7 @@ import { eva, requestJump, t } from './eva';
 import { localizedPath, langIndex } from './locale';
 import { fetchDataJson } from './data-base';
 import { thumbUrl } from './cdn-image';
+import { DOWNLOAD_SVG } from './icons';
 import { BM_KEY, ensureBookmarkIds, isKnownBookmark, loadBookmarks } from './page-runtime';
 
 type BookmarkKind = 'people' | 'scenes' | 'episodes' | 'news' | 'collab';
@@ -11,7 +12,6 @@ interface BookmarkInfo {
   panelId?: string;
   /** Unprefixed detail URL for news/collaboration bookmarks. */
   href?: string;
-  offlineHref?: string;
   img: string | null;
   alt?: string | null;
   title: string;
@@ -47,7 +47,6 @@ function ensureBookmarks(): Promise<void> {
               panelId: (base[1] as string | null) ?? undefined,
               href: (base[2] as string | null) ?? undefined,
               img: base[3] as string | null,
-              offlineHref: (base[4] || base[2]) as string | undefined,
               alt: tuple[0] as string | null,
               title: tuple[1] as string,
               sub: tuple[2] as string,
@@ -318,14 +317,29 @@ export function initBookmarks(disposers: (() => void)[]): void {
         const row = document.createElement('div');
         row.className = 'cardactions';
         const share = item.el.querySelector(':scope > .sharebtn');
-        if (share) {
-          item.el.insertBefore(row, share);
-          row.appendChild(b);
-          row.appendChild(share);
-        } else {
-          row.appendChild(b);
-          item.el.appendChild(row);
+        if (share) item.el.insertBefore(row, share);
+        else item.el.appendChild(row);
+        /* Offline download first, then bookmark, then share. The
+           button is inert until lib/offline.ts wires it (it owns
+           the downloaded state, confirmation and storage); pages
+           without service-worker support never show it. */
+        if ('serviceWorker' in navigator && 'caches' in window && 'indexedDB' in window) {
+          const href = item.el.querySelector<HTMLAnchorElement>(
+            'a.cardtitlelink',
+          )?.pathname ?? location.pathname;
+          const download = document.createElement('button');
+          download.type = 'button';
+          download.className = 'dlbtn';
+          download.disabled = true;
+          download.dataset.download = href;
+          download.dataset.title = itemTitle(id, item);
+          download.innerHTML =
+            DOWNLOAD_SVG + '<span class="dltx"></span>';
+          download.querySelector('.dltx')!.textContent = t('bm.download');
+          row.appendChild(download);
         }
+        row.appendChild(b);
+        if (share) row.appendChild(share);
       }
       bmBtns.push(b);
     });
@@ -487,6 +501,17 @@ export function initBookmarks(disposers: (() => void)[]): void {
       });
       importBtn.addEventListener('click', () => importInput?.click());
 
+      /* Offline downloads are managed on their own page; this is
+         only the entry point, no duplicate list here. */
+      const downloadsLink = document.createElement('a');
+      downloadsLink.className = 'bmtool dlentry';
+      downloadsLink.href = localizedPath('/downloads/', eva.lang);
+      downloadsLink.innerHTML =
+        DOWNLOAD_SVG + '<span class="dlentry-label"></span>';
+      downloadsLink.querySelector('.dlentry-label')!.textContent =
+        t('bm.downloads');
+
+      tools.appendChild(downloadsLink);
       tools.appendChild(exportBtn);
       tools.appendChild(importBtn);
       tools.appendChild(importInput);
@@ -494,7 +519,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
       if (clearBtn) bar.insertBefore(tools, clearBtn);
       else bar.appendChild(tools);
     } else {
-      const buttons = tools.querySelectorAll<HTMLButtonElement>('.bmtool');
+      const buttons = tools.querySelectorAll<HTMLButtonElement>('button.bmtool');
       exportBtn = buttons[0] ?? null;
       importBtn = buttons[1] ?? null;
       importInput = tools.querySelector<HTMLInputElement>('input[type="file"]');
@@ -628,15 +653,6 @@ export function initBookmarks(disposers: (() => void)[]): void {
               dismissBmToast();
             refresh();
           });
-          if (d.offlineHref && 'serviceWorker' in navigator) {
-            const download = document.createElement('button');
-            download.type = 'button';
-            download.disabled = true;
-            download.dataset.download = localizedPath(d.offlineHref, eva.lang);
-            download.dataset.title = title;
-            download.textContent = t('bm.download');
-            acts.appendChild(download);
-          }
           acts.appendChild(rm);
           tx.appendChild(k);
           tx.appendChild(h);
@@ -689,6 +705,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
     });
     addButtons(entries);
     refresh();
+    window.dispatchEvent(new Event('eva:download-buttons'));
   };
   const onCards = (event: Event) => dynamicButtons((event as CustomEvent<ParentNode>).detail);
   window.addEventListener('eva:bookmark-cards', onCards);

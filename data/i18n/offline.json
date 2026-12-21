@@ -1,30 +1,50 @@
 {
   "bm.download": [
-    "儲存供離線閱讀",
-    "儲存供離線閱讀",
-    "保存供离线阅读",
-    "Save offline",
+    "離線下載",
+    "離線下載",
+    "离线下载",
+    "Download",
     "オフライン保存",
     "오프라인 저장",
-    "Guardar sin conexión",
-    "Enregistrer hors ligne"
+    "Descargar",
+    "Télécharger"
+  ],
+  "bm.downloaded": [
+    "已下載",
+    "已下載",
+    "已下载",
+    "Downloaded",
+    "保存済み",
+    "저장됨",
+    "Descargado",
+    "Téléchargé"
+  ],
+  "bm.downloading": [
+    "下載中…",
+    "下載中…",
+    "下载中…",
+    "Downloading…",
+    "ダウンロード中…",
+    "다운로드 중…",
+    "Descargando…",
+    "Téléchargement…"
   ],
   "bm.downloads": [
-    "離線收藏",
-    "離線收藏",
-    "离线收藏",
-    "Offline library",
-    "オフライン一覧",
-    "오프라인 보관함",
-    "Biblioteca sin conexión",
-    "Bibliothèque hors ligne"
+    "離線下載",
+    "離線下載",
+    "离线下载",
+    "Offline downloads",
+    "オフライン保存",
+    "오프라인 저장",
+    "Descargas sin conexión",
+    "Téléchargements hors ligne"
   ],
   "bm.allOffline": [
     "下載全部收藏",
     "下載全部收藏",
     "下载全部收藏",
     "Download all bookmarks",
-    "すべてダウンロード",
+    "ブックマークをすべて保存",
     "북마크 모두 다운로드",
     "Descargar todos los favoritos",
     "Télécharger tous les favoris"
@@ -40,14 +60,164 @@
     "Supprimer le téléchargement"
   ],
   "bm.clearOffline": [
-    "清除離線副本",
-    "清除離線副本",
-    "清空离线副本",
-    "Clear downloads",
+    "清除全部離線副本",
+    "清除全部離線副本",
+    "清空全部离线副本",
+    "Clear all downloads",
     "保存データをすべて削除",
     "다운로드 모두 삭제",
-    "Borrar descargas",
-    "Effacer les téléchargements"
+    "Borrar todas las descargas",
+    "Effacer tous les téléchargements"
+  ],
+  "bm.confirmDownloadTitle": [
+    "下載供離線閱讀？",
+    "下載供離線閱讀？",
+    "下载供离线阅读？",
+    "Download for offline reading?",
+    "オフライン用に保存しますか？",
+    "오프라인용으로 저장할까요?",
+    "¿Descargar para leer sin conexión?",
+    "Télécharger pour lire hors ligne ?"
+  ],
+  "bm.confirmDownloadBody": [
+    "「{title}」的文章與圖片會儲存到這台裝置，佔用裝置空間。之後即使沒有網路也能閱讀，並可隨時在「離線下載」頁刪除。",
+    "「{title}」的文章與圖片會儲存到這台裝置，佔用裝置空間。之後即使沒有網路也能閱讀，並可隨時在「離線下載」頁刪除。",
+    "「{title}」的文章与图片会储存到这台装置，占用装置空间。之后即使没有网络也能阅读，并可随时在「离线下载」页删除。",
+    "The article and images of “{title}” will be stored on this device and use device storage. You can then read it without a connection, and delete it anytime on the Offline downloads page.",
+    "「{title}」の記事と画像をこの端末に保存します。端末の空き容量を使います。保存後は通信がなくても読め、「オフライン保存」ページでいつでも削除できます。",
+    "「{title}」의 글과 이미지를 이 기기에 저장하며 기기 공간을 사용합니다. 저장 후에는 연결 없이 읽을 수 있고, 오프라인 저장 페이지에서 언제든 삭제할 수 있습니다.",
+    "El artículo y las imágenes de «{title}» se guardarán en este dispositivo y ocuparán espacio. Después podrás leerlo sin conexión y borrarlo cuando quieras en la página de descargas sin conexión.",
+    "L’article et les images de « {title} » seront enregistrés sur cet appareil et occuperont de l’espace. Vous pourrez ensuite le lire sans connexion et le supprimer à tout moment sur la page des téléchargements hors ligne."
+  ],
+  "bm.startDownload": [
+    "開始下載",
+    "開始下載",
+    "开始下载",
+    "Start download",
+    "ダウンロード開始",
+    "다운로드 시작",
+    "Empezar descarga",
+    "Commencer le téléchargement"
+  ],
+  "bm.cancel": [
+    "取消",
+    "取消",
+    "取消",
+    "Cancel",
+    "キャンセル",
+    "취소",
+    "Cancelar",
+    "Annuler"
+  ],
+  "bm.confirmRemoveTitle": [
+    "刪除離線副本？",
+    "刪除離線副本？",
+    "删除离线副本？",
+    "Remove this download?",
+    "保存データを削除しますか？",
+    "다운로드를 삭제할까요?",
+    "¿Eliminar esta descarga?",
+    "Supprimer ce téléchargement ?"
+  ],
+  "bm.confirmRemoveBody": [
+    "「{title}」的離線副本會從這台裝置刪除，之後需要網路才能閱讀。",
+    "「{title}」的離線副本會從這台裝置刪除，之後需要網路才能閱讀。",
+    "「{title}」的离线副本会从这台装置删除，之后需要网络才能阅读。",
+    "The offline copy of “{title}” will be deleted from this device; reading it again will need a connection.",
+    "「{title}」の保存データをこの端末から削除します。再び読むには通信が必要です。",
+    "「{title}」의 오프라인 사본을 이 기기에서 삭제합니다. 다시 읽으려면 연결이 필요합니다.",
+    "La copia sin conexión de «{title}» se borrará de este dispositivo; para leerla de nuevo necesitarás conexión.",
+    "La copie hors ligne de « {title} » sera supprimée de cet appareil ; il faudra une connexion pour la relire."
+  ],
+  "bm.confirmClearTitle": [
+    "清除全部離線副本？",
+    "清除全部離線副本？",
+    "清空全部离线副本？",
+    "Clear all downloads?",
+    "保存データをすべて削除しますか？",
+    "다운로드를 모두 삭제할까요?",
+    "¿Borrar todas las descargas?",
+    "Effacer tous les téléchargements ?"
+  ],
+  "bm.confirmClearBody": [
+    "這台裝置上的 {n} 篇離線副本會全部刪除，收藏本身不受影響。",
+    "這台裝置上的 {n} 篇離線副本會全部刪除，收藏本身不受影響。",
+    "这台装置上的 {n} 篇离线副本会全部删除，收藏本身不受影响。",
+    "All {n} offline copies on this device will be deleted. Your bookmarks are not affected.",
+    "この端末の保存データ {n} 件をすべて削除します。ブックマーク自体には影響しません。",
+    "이 기기의 오프라인 사본 {n}개를 모두 삭제합니다. 북마크 자체에는 영향이 없습니다.",
+    "Se borrarán las {n} copias sin conexión de este dispositivo. Tus favoritos no se verán afectados.",
+    "Les {n} copies hors ligne de cet appareil seront supprimées. Vos favoris ne sont pas concernés."
+  ],
+  "bm.confirmAllTitle": [
+    "下載全部收藏？",
+    "下載全部收藏？",
+    "下载全部收藏？",
+    "Download all bookmarks?",
+    "ブックマークをすべて保存しますか？",
+    "북마크를 모두 다운로드할까요?",
+    "¿Descargar todos los favoritos?",
+    "Télécharger tous les favoris ?"
+  ],
+  "bm.confirmAllBody": [
+    "尚未下載的 {n} 項收藏的文章與圖片會儲存到這台裝置，佔用裝置空間，並可隨時在「離線下載」頁刪除。",
+    "尚未下載的 {n} 項收藏的文章與圖片會儲存到這台裝置，佔用裝置空間，並可隨時在「離線下載」頁刪除。",
+    "尚未下载的 {n} 项收藏的文章与图片会储存到这台装置，占用装置空间，并可随时在「离线下载」页删除。",
+    "The articles and images of {n} bookmarks not yet downloaded will be stored on this device and use device storage. You can delete them anytime on the Offline downloads page.",
+    "未保存のブックマーク {n} 件の記事と画像をこの端末に保存します。端末の空き容量を使い、「オフライン保存」ページでいつでも削除できます。",
+    "아직 다운로드하지 않은 북마크 {n}개의 글과 이미지를 이 기기에 저장하며 기기 공간을 사용합니다. 오프라인 저장 페이지에서 언제든 삭제할 수 있습니다.",
+    "Los artículos y las imágenes de {n} favoritos aún no descargados se guardarán en este dispositivo y ocuparán espacio. Podrás borrarlos cuando quieras en la página de descargas sin conexión.",
+    "Les articles et images de {n} favoris pas encore téléchargés seront enregistrés sur cet appareil et occuperont de l’espace. Vous pourrez les supprimer à tout moment sur la page des téléchargements hors ligne."
+  ],
+  "bm.dlEmpty": [
+    "還沒有離線下載",
+    "還沒有離線下載",
+    "还没有离线下载",
+    "No offline downloads yet",
+    "保存データはまだありません",
+    "아직 오프라인 다운로드가 없습니다",
+    "Aún no hay descargas sin conexión",
+    "Aucun téléchargement hors ligne pour l’instant"
+  ],
+  "bm.dlEmptyHint": [
+    "在文章點「離線下載」，就會出現在這裡。",
+    "在文章點「離線下載」，就會出現在這裡。",
+    "在文章点「离线下载」，就会出现在这里。",
+    "Tap “Download” on an article and it will appear here.",
+    "記事で「オフライン保存」を押すと、ここに表示されます。",
+    "글에서 「오프라인 저장」을 누르면 여기에 표시됩니다.",
+    "Toca «Descargar» en un artículo y aparecerá aquí.",
+    "Touchez « Télécharger » sur un article et il apparaîtra ici."
+  ],
+  "bm.dlCount": [
+    "共 {n} 篇 · {size}",
+    "共 {n} 篇 · {size}",
+    "共 {n} 篇 · {size}",
+    "{n} article(s) · {size}",
+    "{n} 件 · {size}",
+    "{n}개 · {size}",
+    "{n} artículo(s) · {size}",
+    "{n} article(s) · {size}"
+  ],
+  "bm.dlDate": [
+    "{date} 下載",
+    "{date} 下載",
+    "{date} 下载",
+    "Downloaded {date}",
+    "{date} 保存",
+    "{date} 저장",
+    "Descargado el {date}",
+    "Téléchargé le {date}"
+  ],
+  "bm.viewDownloads": [
+    "查看離線下載 ›",
+    "查看離線下載 ›",
+    "查看离线下载 ›",
+    "View offline downloads ›",
+    "オフライン保存を見る ›",
+    "오프라인 저장 보기 ›",
+    "Ver descargas sin conexión ›",
+    "Voir les téléchargements hors ligne ›"
   ],
   "bm.offline": [
     "目前離線",

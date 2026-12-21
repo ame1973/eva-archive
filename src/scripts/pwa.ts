@@ -14,7 +14,7 @@ export async function registerPwa() {
     status.replaceChildren();
     if (!navigator.onLine) {
       const link = document.createElement('a');
-      link.href = localizedPath('/bookmarks/', eva.lang) + '#downloads';
+      link.href = localizedPath('/downloads/', eva.lang);
       link.textContent = t('bm.offline') + ' · ' + t('bm.downloads');
       status.append(link);
     } else if (registration.waiting && worker.controller) {
@@ -38,18 +38,18 @@ export async function registerPwa() {
   window.addEventListener('offline', render);
   render();
   const active = (await worker.ready).active;
-  const library = localizedPath('/bookmarks/', eva.lang);
+  const library = localizedPath('/downloads/', eva.lang);
   if (navigator.onLine && (!await caches.match(library) ||
     (firstVisit && !await caches.match(location.pathname)))) {
     active?.postMessage({ type: 'warm' });
   }
-  if (document.querySelector('#bmList, .detailcard')) {
+  if (document.querySelector('#dlRoot, .detailcard, [data-download]')) {
     const { setupDownloads } = await import('../../lib/offline');
     try {
       await setupDownloads();
     } catch {
-      const panel = document.getElementById('downloads');
-      if (panel) panel.textContent = t('bm.offlineFail');
+      const root = document.getElementById('dlRoot');
+      if (root) root.textContent = t('bm.offlineFail');
     }
   }
 }

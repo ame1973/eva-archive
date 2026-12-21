@@ -863,6 +863,16 @@ ok(
   bookmarks.includes('name="robots" content="noindex,follow"'),
   'bookmarks noindex',
 );
+const downloadsPage = read('downloads/index.html');
+ok(
+  downloadsPage.includes('name="robots" content="noindex,follow"')
+    && downloadsPage.includes('id="dlRoot"'),
+  'offline downloads page noindex with management root',
+);
+ok(
+  read('zh-Hant/downloads/index.html').includes('離線下載'),
+  'localised offline downloads page',
+);
 
 /* ---- shell ids/classes on every locale home ---- */
 const SHELL_IDS = [
@@ -898,7 +908,7 @@ for (const lang of LANGS) {
   ok(/<header class="hero">\s*<picture>[\s\S]*?<img[^>]+\salt="[^"]+"/.test(html), `${lang} cover has alt text`);
   const directory = html.match(/<nav id="archive-directory"[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? '';
   ok(
-    VIEWS.every((view) => view === 'home' || directory.includes(`href="${p}/${view}/"`)),
+    VIEWS.every((view) => view === 'home' || view === 'downloads' || directory.includes(`href="${p}/${view}/"`)),
     `${lang} home directory links to every section`,
   );
   const episodes = read(`${prefix(lang)}episodes/index.html`);
@@ -1644,10 +1654,12 @@ const collabCatPages = (() => {
 })();
 ok(
   (viewsShard.match(/<url>/g) ?? []).length ===
-    (VIEWS.length - 1 + NEWS_PAGES - 1 + collabCatPages) * LANGS.length,
+    (VIEWS.length - 2 + NEWS_PAGES - 1 + collabCatPages) * LANGS.length,
   'sitemap views shard url count including canonical news and collab pages',
 );
 ok(!viewsShard.includes('feed.xml'), 'sitemap excludes feeds');
+ok(!viewsShard.includes('/downloads/'), 'sitemap excludes offline downloads page');
+ok(!viewsShard.includes('/bookmarks/'), 'sitemap excludes bookmarks page');
 ok(!viewsShard.includes('hreflang'), 'sitemap loc+lastmod only, no hreflang');
 const contentShard = read('sitemap/content.xml');
 ok(
