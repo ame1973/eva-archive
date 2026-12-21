@@ -81,14 +81,19 @@ function loadRecords(dirName) {
 
 const curatedPath = path.join(dataDir, 'bookmarks-curated.json');
 const existing = fs.existsSync(curatedPath) ? readJson(curatedPath) : {};
+const slugs = readJson(path.join(dataDir, 'slugs.json'));
+const slugFor = (section, id) => slugs[section]?.[id] ?? id;
 const bookmarks = {};
 const legacyKinds = new Set(['people', 'scenes', 'episodes']);
 for (const [id, info] of Object.entries(existing)) {
-  if (legacyKinds.has(info?.kind)) bookmarks[id] = info;
+  if (!legacyKinds.has(info?.kind)) continue;
+  const key = id.split(':')[1];
+  const href = info.kind === 'episodes'
+    ? '/episodes/#' + key
+    : '/' + info.kind + '/' + slugFor(info.kind, key) + '/';
+  bookmarks[id] = { ...info, offlineHref: href };
 }
 
-const slugs = readJson(path.join(dataDir, 'slugs.json'));
-const slugFor = (section, id) => slugs[section]?.[id] ?? id;
 
 const news = loadRecords('news')
   .map(({ record, file }) => ({ record, file }))
@@ -153,6 +158,7 @@ for (const [id, info] of Object.entries(bookmarks)) {
     info.panelId ?? null,
     info.href ?? null,
     info.img ?? null,
+    ...(info.offlineHref ? [info.offlineHref] : []),
   ];
 }
 fs.writeFileSync(path.join(outDir, 'shared.json'), `${JSON.stringify(shared)}\n`);

@@ -11,6 +11,7 @@ interface BookmarkInfo {
   panelId?: string;
   /** Unprefixed detail URL for news/collaboration bookmarks. */
   href?: string;
+  offlineHref?: string;
   img: string | null;
   alt?: string | null;
   title: string;
@@ -46,6 +47,7 @@ function ensureBookmarks(): Promise<void> {
               panelId: (base[1] as string | null) ?? undefined,
               href: (base[2] as string | null) ?? undefined,
               img: base[3] as string | null,
+              offlineHref: (base[4] || base[2]) as string | undefined,
               alt: tuple[0] as string | null,
               title: tuple[1] as string,
               sub: tuple[2] as string,
@@ -626,6 +628,15 @@ export function initBookmarks(disposers: (() => void)[]): void {
               dismissBmToast();
             refresh();
           });
+          if (d.offlineHref && 'serviceWorker' in navigator) {
+            const download = document.createElement('button');
+            download.type = 'button';
+            download.disabled = true;
+            download.dataset.download = localizedPath(d.offlineHref, eva.lang);
+            download.dataset.title = title;
+            download.textContent = t('bm.download');
+            acts.appendChild(download);
+          }
           acts.appendChild(rm);
           tx.appendChild(k);
           tx.appendChild(h);
@@ -664,6 +675,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
     if (importInput) importInput.setAttribute('aria-label', t('bm.import'));
     renderStatus();
     renderList();
+    listWrap?.dispatchEvent(new Event('eva:rendered'));
   }
 
   /* Cards inserted later by the paginated lists get buttons too. */

@@ -1261,5 +1261,13 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;
 .pwa-status:not(:empty){position:fixed;z-index:100;inset:auto 12px calc(128px + var(--safe-b)) auto;
   display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:calc(100% - 24px);
   background:var(--card);color:var(--ink);border:1px solid var(--acc);padding:10px 14px}
-.pwa-status button{margin:4px;padding:8px 12px;background:var(--chip);
+#downloads{margin-block:16px;border:1px solid var(--line);padding:12px;scroll-margin-top:160px}
+#downloads summary{color:var(--acc2);cursor:pointer}
+#downloads button,.pwa-status button{margin:4px;padding:8px 12px;background:var(--chip);
   border:1px solid var(--acc-dim);color:var(--ink);min-height:40px}
+#downloads button:disabled,.bmitem .acts button:disabled{opacity:.6;cursor:default}
+#downloads ul{padding:0;list-style:none}
+#downloads li{display:flex;align-items:center;gap:8px;justify-content:space-between;border-top:1px solid var(--line)}
+#downloads li a{overflow-wrap:anywhere}
+#downloads li button{flex:none;max-width:45%}
+#downloads p:empty,#downloads ul:empty{display:none}

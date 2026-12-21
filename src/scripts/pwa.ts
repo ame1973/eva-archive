@@ -43,4 +43,13 @@ export async function registerPwa() {
     (firstVisit && !await caches.match(location.pathname)))) {
     active?.postMessage({ type: 'warm' });
   }
+  if (document.querySelector('#bmList, .detailcard')) {
+    const { setupDownloads } = await import('../../lib/offline');
+    try {
+      await setupDownloads();
+    } catch {
+      const panel = document.getElementById('downloads');
+      if (panel) panel.textContent = t('bm.offlineFail');
+    }
+  }
 }

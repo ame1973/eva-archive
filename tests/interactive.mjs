@@ -37,6 +37,7 @@ const MIME = {
   '.webmanifest': 'application/manifest+json',
 };
 
+let workerRevision = 0;
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://localhost');
   let file = path.join(ROOT, decodeURIComponent(url.pathname));
@@ -56,6 +57,10 @@ const server = http.createServer((req, res) => {
   res.writeHead(200, {
     'Content-Type': MIME[path.extname(file)] ?? 'application/octet-stream',
   });
+  if (url.pathname === '/sw.js' && workerRevision) {
+    res.end(fs.readFileSync(file, 'utf8').replace(/const VERSION = '[^']+'/, "const VERSION = 'test-" + workerRevision + "'"));
+    return;
+  }
   fs.createReadStream(file).pipe(res);
 });
 await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
@@ -1412,6 +1417,75 @@ for (const route of ['/', '/zh-Hant' + firstDetail]) {
   await fresh.setOffline(false);
   await tab.waitForSelector('#main');
   await fresh.close();
+}
+
+/* Exercise downloads through the real UI. A local WebP stands in for the
+   CDN so the suite can also simulate a failed download without internet. */
+{
+  const library = await browser.newContext();
+  let offline = false;
+  let unavailable = true;
+  const fixture = fs.readFileSync(path.join(ROOT, 'assets/images/eva-01-tokyo-3-1086.webp'));
+  await library.route('**/*', (route) => {
+    const url = new URL(route.request().url());
+    if (url.origin === BASE) return route.continue();
+    if (!offline && !unavailable && url.hostname.endsWith('.cdn.huanxiang.io') && url.pathname.endsWith('.webp')) {
+      return route.fulfill({ body: fixture, contentType: 'image/webp', headers: { 'Access-Control-Allow-Origin': '*' } });
+    }
+    return route.abort();
+  });
+  const tab = await library.newPage();
+  tab.setDefaultTimeout(15000);
+  const shared = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/bookmarks/shared.json')));
+  const [id, [, , href]] = Object.entries(shared).find(([, [kind, , , src]]) =>
+    kind === 'news' && src?.includes('.cdn.huanxiang.io/'));
+  await tab.goto(BASE + '/bookmarks/');
+  await tab.waitForFunction(() => !!navigator.serviceWorker.controller);
+  await tab.evaluate((id) => localStorage.setItem('eva-bookmarks-v1', JSON.stringify([id, 'ep:ep01'])), id);
+  await tab.reload();
+  const download = tab.locator('[data-download="' + href + '"]');
+  await download.click();
+  await tab.waitForFunction(() => document.querySelector('#downloads [role=status]')?.textContent?.includes('incomplete'));
+  ok(await tab.evaluate(async () => !(await (await caches.open('eva-saved-v1')).keys()).length),
+    'failed download leaves no partial files');
+  unavailable = false;
+  await tab.locator('#downloads > button').first().click();
+  await tab.waitForFunction(() => document.querySelectorAll('#downloads li').length === 2);
+  ok(await tab.evaluate(async () => (await (await caches.open('eva-saved-v1')).keys())
+    .some(key => key.url.includes('/480/'))), 'bulk downloads include CDN thumbnails');
+  workerRevision++;
+  await tab.evaluate(async () => (await navigator.serviceWorker.ready).update());
+  await tab.locator('.pwa-status button').first().waitFor();
+  await Promise.all([tab.waitForEvent('load'), tab.locator('.pwa-status button').first().click()]);
+  await tab.waitForFunction(() => document.querySelectorAll('#downloads li').length === 2);
+  ok(true, 'applying a worker update retains downloads');
+  await tab.evaluate(async () => {
+    await caches.delete('eva-pages-v7');
+    await caches.delete('eva-images-v1');
+    await caches.delete('eva-assets-v7');
+  });
+  offline = true;
+  await library.setOffline(true);
+  await tab.close();
+  const reopened = await library.newPage();
+  reopened.setDefaultTimeout(15000);
+  await reopened.goto(BASE + '/bookmarks/#downloads');
+  await reopened.waitForSelector('#downloads li a');
+  await reopened.locator('#downloads a[href="' + href + '"]').click();
+  await reopened.waitForSelector('.detailcard');
+  await reopened.waitForFunction(() => document.querySelector('[data-download]')?.textContent === 'Remove download');
+  ok(true, 'article download control reads the offline index');
+  await reopened.waitForFunction(() => document.querySelector('.detailcard img')?.naturalWidth > 0);
+  ok(true, 'offline restart renders article and saved image after ordinary caches are evicted');
+  await reopened.goto(BASE + '/bookmarks/#downloads');
+  await reopened.locator('#downloads li button').first().click();
+  await reopened.waitForFunction(() => document.querySelectorAll('#downloads li').length === 1);
+  reopened.once('dialog', dialog => dialog.accept());
+  await reopened.locator('#downloads > button').last().click();
+  await reopened.waitForFunction(() => document.querySelectorAll('#downloads li').length === 0);
+  ok(await reopened.evaluate(async () => !(await (await caches.open('eva-saved-v1')).keys()).length),
+    'removal and clear release unreferenced resources offline');
+  await library.close();
 }
 
 /* ---- screenshots ---- */

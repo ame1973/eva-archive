@@ -1302,7 +1302,7 @@ for (const lang of LANGS) {
   ok(chunks.some((f) => f.startsWith('masonry.')), 'masonry lazy chunk');
   ok(chunks.some((f) => f.startsWith('report.')), 'report lazy chunk');
   for (const [chunk, limit] of Object.entries({
-    boot: 4000, client: 20000, 'page-runtime': 30000, lists: 24000,
+    boot: 4000, client: 20000, 'page-runtime': 30000, lists: 24000, offline: 12000,
   })) {
     const size = chunks.filter((name) => name.startsWith(chunk + '.') && name.endsWith('.js'))
       .reduce((total, name) => total + fs.statSync(path.join(D, '_astro', name)).size, 0);
