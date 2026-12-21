@@ -753,14 +753,10 @@ formatSynthCards();
 if (!synthHooked) { synthHooked = true; eva.onLangCallbacks.add(() => { formatSynthCards(); document.querySelectorAll('.sharebtn:not(.sharebtn-about):not(#quizshare)').forEach((b) => setShareLabel(b, s(STR.share))); document.querySelectorAll('.sharebtn-about').forEach((b) => setShareLabel(b, s(STR.shareCard))); }); }
 for (const [sel, section] of TARGETS) {
 document.querySelectorAll(sel).forEach((card) => {
-/* Footer placement: scene cards keep the button inside their
-   padded text block; codex/people text blocks scroll internally
-   (max-height + overflow), so their button must sit in the card
-   footer outside the scroll area. Other cards take it directly. */
-const host =
-section === 'scenes'
-? (card.querySelector(':scope > .in') ?? card)
-: card;
+/* Keep the subpanel as the share data source on profile pages. */
+const host = section === 'people' && card.closest('.detailcard')
+  ? card.querySelector('.person .in') ?? card
+  : section === 'scenes' ? card.querySelector(':scope > .in') ?? card : card;
 /* Descendant, not just direct child: the bookmark wiring moves
    the share button into a .cardactions footer, and a direct-child
    check would add a second button on the next initShare pass

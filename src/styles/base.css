@@ -542,7 +542,8 @@ html[lang="en"] nav.mainnav .row :is(button,a){letter-spacing:.02em}
 .bmbtn:hover{border-color:var(--acc);color:var(--acc)}
 .bmbtn[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#000}
 .bmbtn .star{font-size:15px;margin-right:5px}
-.person .bmbtn{margin:2px 0 4px}
+.person .cardactions{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
+.person .cardactions button{max-width:100%;white-space:normal;overflow-wrap:anywhere;margin:0}
 .scene .bmrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
 .scene .bmrow .copybtn{margin-top:0}
 .ep summary .bmbtn{margin-left:auto;flex:0 0 auto;padding:6px 10px;min-height:36px;font-size:12.5px}

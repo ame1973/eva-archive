@@ -97,7 +97,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
       found['person:' + panel.id.slice(2)] = {
         kind: 'people',
         el: person,
-        titleEl: person.querySelector('h3'),
+        titleEl: person.querySelector('h3, h1.detailh1'),
       };
     });
     document.querySelectorAll('#scenegrid .scene').forEach((card, idx) => {
@@ -289,7 +289,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
         refresh();
       });
 
-      if (item.kind === 'people') {
+      if (item.kind === 'people' && !item.el.closest('.detailcard')) {
         const panel = item.el.closest('.subpanel');
         const share = panel?.querySelector('.sharebtn');
         if (panel && share) panel.insertBefore(b, share);
@@ -308,15 +308,13 @@ export function initBookmarks(disposers: (() => void)[]): void {
         const chev = sum?.querySelector('.chev');
         if (sum) sum.insertBefore(b, chev ?? null);
       } else {
-        /* News/collaboration: sit beside the share button in one
-           right-aligned card-footer row. initBookmarks runs before
-           the collab masonry layout, so the row is included in the
-           measured card height. */
+        const host = item.kind === 'people'
+          ? item.el.querySelector('.in') ?? item.el
+          : item.el;
         const row = document.createElement('div');
         row.className = 'cardactions';
-        const share = item.el.querySelector(':scope > .sharebtn');
-        if (share) item.el.insertBefore(row, share);
-        else item.el.appendChild(row);
+        const share = host.querySelector(':scope > .sharebtn');
+        host.appendChild(row);
         /* Offline cache first, then bookmark, then share — detail
            pages only (Huan, 2026-12-21): list/home/sidebar cards
            get no cache button. The button is inert until
