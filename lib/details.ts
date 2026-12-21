@@ -204,6 +204,10 @@ export function isGlossaryItem(item: DetailItem): boolean {
   return item.section === 'codex' && (item.group === 'tech' || item.group === 'term');
 }
 
+export function detailParent(item: DetailItem): DetailSection | 'glossary' {
+  return isGlossaryItem(item) ? 'glossary' : item.section;
+}
+
 function codexItems(): DetailItem[] {
   // Retain previously shared codex URLs for entries moved to the glossary.
   return extractCards(codexHtml + glossaryHtml, /<(article)\b[^>]*class="cx"[^>]*>/).flatMap(
@@ -669,15 +673,16 @@ export function detailJsonLd(
 ): object {
   const url = absoluteUrl(localizedPath(item.path, lang));
   const homeUrl = absoluteUrl(localizedPath('/', lang));
+  const parent = detailParent(item);
   const sectionMeta = (
     pageMeta as unknown as Record<
       string,
       { name: string[] | null } | undefined
     >
-  )[item.section];
+  )[parent];
   const sectionName = sectionMeta?.name
     ? pickLang(sectionMeta.name, lang)
-    : item.section;
+    : parent;
   const itemTitle = pickLang(item.titles, lang);
   const headline = stripTags(itemTitle).replace(/\s+/g, ' ').trim();
   const description = (pickLang(item.descs, lang) || '').slice(0, 300);
@@ -736,7 +741,7 @@ export function detailJsonLd(
         '@type': 'ListItem',
         position: 2,
         name: sectionName,
-        item: absoluteUrl(localizedPath(`/${item.section}/`, lang)),
+        item: absoluteUrl(localizedPath(`/${parent}/`, lang)),
       },
       { '@type': 'ListItem', position: 3, name: itemTitle, item: url },
     ],
@@ -1139,7 +1144,7 @@ export function detailPageHtml(
     ),
   );
   const img = escAttr(shareImage(item, lang).url);
-  const parent = isGlossaryItem(item) ? 'glossary' : item.section;
+  const parent = detailParent(item);
   const backLabel = ['people', 'codex', 'glossary', 'games', 'music'].includes(parent)
     ? `<span data-i18n="h.${parent}"></span>`
     : siteName(lang);

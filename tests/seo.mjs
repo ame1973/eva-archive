@@ -40,6 +40,12 @@ export function inspectPage(file, route, lang) {
   const crumb = page.breadcrumb?.itemListElement ?? graphs.find(node =>
     node['@type'] === 'BreadcrumbList')?.itemListElement;
   if (crumb) assert(crumb.length >= 2, route);
+  const back = html.match(/<p class=detailback><a [^>]*href=([^ >]+)/)?.[1];
+  if (back) {
+    assert.equal(crumb[0].item, site + back, route + ' breadcrumb');
+    const shell = html.match(/<script src=\/shell\/[^>]+ data-view=([^ >]+)/)?.[1];
+    assert.equal(shell, back.split('/').at(-2), route + ' navigation');
+  }
   if (/\/news\/\d+\/$/.test(route) || /\/collab\/[^/]+\/\d+\/$/.test(route)) {
     assert.equal(page['@type'], 'CollectionPage', route);
     assert.equal(page.url, canonical, route);

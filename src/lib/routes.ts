@@ -21,6 +21,7 @@ import impactDict from '../../data/i18n/impact.json';
 import {
   detailJsonLd,
   detailMetadata,
+  detailParent,
   detailPageHtml,
   getDetail,
   linkArchiveViews,
@@ -283,7 +284,7 @@ export function renderDetail(
     );
   return {
     runtimeView: section === 'people' ? 'codex' : section,
-    shellView: section,
+    shellView: detailParent(item),
     /* People/codex/scenes detail prose links other entities'
        first mentions; never the page's own entity. */
     html: ENTITY_LINK_SECTIONS.has(section)
