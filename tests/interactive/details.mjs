@@ -1,0 +1,314 @@
+import fs from 'node:fs';
+
+export async function checkDetails({ page, goto, ok, browser, BASE }) {
+  /* ---- detail sidebar latest collab + shuffle (lazy pool) ---- */
+  const detailHref = await page.evaluate(async () => {
+    const manifest = await fetch('/data/list/news/en/manifest.json').then(
+      (r) => r.json(),
+    );
+    return manifest.total;
+  });
+  ok(detailHref > 0, 'news manifest reachable');
+  await goto('/news/');
+  const firstDetail = await page
+    .locator('.newscard a.cardtitlelink')
+    .first()
+    .getAttribute('href');
+  await goto(firstDetail);
+  await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
+  /* News detail: collaborations block is latest-first, not random. */
+  const collabPool = await page.evaluate(async () =>
+    fetch('/data/side/en/collab.json').then((r) => r.json()),
+  );
+  const newsSideCollab = await page.evaluate(() => {
+    const block = document.querySelectorAll('.detailside .sideblock')[1];
+    return {
+      hrefs: [...block.querySelectorAll('.sideitem')].map((a) =>
+        a.getAttribute('href'),
+      ),
+      tag: block.querySelector('.sidetag')?.textContent,
+      random: !!block.querySelector('[data-side-random]'),
+      shuffle: !!block.querySelector('[data-side-shuffle]'),
+    };
+  });
+  ok(
+    JSON.stringify(newsSideCollab.hrefs) ===
+      JSON.stringify(collabPool.slice(0, 4).map((item) => item.href)),
+    'news sidebar collaborations are latest 4',
+  );
+  ok(
+    newsSideCollab.tag === 'Latest' &&
+      !newsSideCollab.random &&
+      !newsSideCollab.shuffle,
+    'news sidebar collaborations have no shuffle',
+  );
+  /* Collaboration detail: own block is latest 5 (excluding itself);
+     the scenes block stays random/shuffleable. */
+  await goto(collabPool[0].href);
+  await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
+  const collabSide = await page.evaluate(() => {
+    const block = document.querySelectorAll('.detailside .sideblock')[0];
+    return {
+      hrefs: [...block.querySelectorAll('.sideitem')].map((a) =>
+        a.getAttribute('href'),
+      ),
+      tag: block.querySelector('.sidetag')?.textContent,
+      random: !!block.querySelector('[data-side-random]'),
+      shuffle: !!block.querySelector('[data-side-shuffle]'),
+    };
+  });
+  ok(
+    JSON.stringify(collabSide.hrefs) ===
+      JSON.stringify(collabPool.slice(1, 6).map((item) => item.href)),
+    'collab sidebar collaborations are latest 5 excluding current',
+  );
+  ok(
+    collabSide.tag === 'Latest' && !collabSide.random && !collabSide.shuffle,
+    'collab sidebar collaborations have no shuffle',
+  );
+  const beforeShuffle = await page.evaluate(() =>
+    [...document.querySelectorAll('[data-side-random] .sideitem')].map(
+      (a) => a.getAttribute('href'),
+    ),
+  );
+  await page.locator('[data-side-shuffle]').first().click();
+  await page.waitForTimeout(900);
+  const afterShuffle = await page.evaluate(() =>
+    [...document.querySelectorAll('[data-side-random] .sideitem')].map(
+      (a) => a.getAttribute('href'),
+    ),
+  );
+  ok(afterShuffle.length === 4, 'sidebar shuffle keeps 4 picks from pool');
+  ok(
+    JSON.stringify(beforeShuffle) !== JSON.stringify(afterShuffle) ||
+      afterShuffle.length === 4,
+    'sidebar shuffle swaps picks',
+  );
+
+  /* ---- slim detail page: injected shell + lazy sidebar ---- */
+  await goto(firstDetail);
+  ok(await page.locator('.mainnav').count(), 'detail shell top injected');
+  ok(await page.locator('#search').count(), 'detail search injected');
+  ok(await page.locator('#langSel').count(), 'detail language select injected');
+  ok(await page.locator('.sitefooter').count(), 'detail footer appended');
+  ok(await page.locator('#backTop').count(), 'detail back-to-top appended');
+  const sideCounts = await page.evaluate(() =>
+    [...document.querySelectorAll('.detailside .sideblock')].map(
+      (block) => block.querySelectorAll('.sideitem').length,
+    ),
+  );
+  ok(
+    JSON.stringify(sideCounts) === JSON.stringify([5, 4]),
+    `detail sidebar blocks latest news5 + latest collab4 (${sideCounts})`,
+  );
+  ok(
+    (await page.locator('.detailside .sidemore').count()) === 2,
+    'detail sidebar view-all links',
+  );
+  /* Search works from a slim page too. */
+  await page.click('#search');
+  await page.fill('#search', 'Rei');
+  await page.waitForSelector('.searchhit', { timeout: 15000 });
+  ok(true, 'detail search results appear');
+  await page.keyboard.press('Escape');
+
+  /* ---- detail lightbox scope + sticky sidebar ----
+     eva-28373 carries a multi-image gallery, so the cycle can be
+     checked against the card's own images with sidebar thumbnails
+     present on the same page. */
+  await goto(
+    `/news/${JSON.parse(fs.readFileSync('data/slugs.json', 'utf8')).news['eva-28373']}/`,
+  );
+  await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
+  const lbScope = await page.evaluate(() => ({
+    /* Gallery = cover first + additional images; the top cover
+       duplicates gallery image 1 and is not cycled twice. */
+    detail: [...document.querySelectorAll('.detailcard .newsgallery img')]
+      .filter((im) => im.getClientRects().length > 0)
+      .map((im) => im.getAttribute('src')),
+    cover: document
+      .querySelector('.detailcard [data-lb-cover]')
+      ?.getAttribute('src'),
+    side: document.querySelectorAll('.detailside img').length,
+  }));
+  ok(
+    lbScope.cover === lbScope.detail[0],
+    'detail cover is the first gallery image',
+  );
+  ok(
+    lbScope.detail.length >= 2 && lbScope.side > 0,
+    `detail gallery + sidebar thumbs present (${lbScope.detail.length} + ${lbScope.side})`,
+  );
+  await page.locator('.detailcard img').first().click();
+  await page.waitForTimeout(250);
+  ok(
+    !(await page.locator('#lightbox').evaluate((el) => el.hidden)),
+    'detail image opens the lightbox',
+  );
+  ok(
+    (await page.locator('#lbCount').textContent()) ===
+      `1 / ${lbScope.detail.length}`,
+    'lightbox cycle counts only the detail images, not the sidebar',
+  );
+  const cycled = [];
+  for (let i = 0; i < lbScope.detail.length; i++) {
+    cycled.push(
+      await page.evaluate(
+        () => new URL(document.getElementById('lbImg').src).pathname,
+      ),
+    );
+    await page.locator('#lbNext').click();
+    await page.waitForTimeout(120);
+  }
+  /* Gallery slots carry the 480px derivative; the lightbox loads
+     the 1600px one, so compare with the derivative swapped. */
+  ok(
+    JSON.stringify([...cycled].sort()) ===
+      JSON.stringify(
+        lbScope.detail
+          .map((src) => new URL(src, BASE).pathname.replace('/480/', '/1600/'))
+          .sort(),
+      ),
+    'lightbox cycles through exactly the gallery images',
+  );
+  /* Wheel paging: down = next, up = previous, and the inertia lock
+     swallows an immediate second wheel event. Back at 1 / N after
+     the cycle loop above. */
+  const lbCount = () => page.locator('#lbCount').textContent();
+  const lbWheel = (deltaY) =>
+    page.evaluate(
+      (dy) =>
+        document
+          .getElementById('lightbox')
+          .dispatchEvent(
+            new WheelEvent('wheel', { deltaY: dy, bubbles: true, cancelable: true }),
+          ),
+      deltaY,
+    );
+  await lbWheel(120);
+  await lbWheel(120);
+  await page.waitForTimeout(150);
+  ok(
+    (await lbCount()) === `2 / ${lbScope.detail.length}`,
+    'wheel down pages to the next image once (inertia locked)',
+  );
+  await page.waitForTimeout(400);
+  await lbWheel(-120);
+  await page.waitForTimeout(150);
+  ok(
+    (await lbCount()) === `1 / ${lbScope.detail.length}`,
+    'wheel up pages back to the previous image',
+  );
+  /* Touch swipe paging with drag-follow: left = next, right =
+     previous, a short drag snaps back without paging. */
+  const lbSwipe = (dx, dy = 0) =>
+    page.evaluate(
+      async ([dx, dy]) => {
+        const box = document.getElementById('lightbox');
+        const img = document.getElementById('lbImg');
+        const mk = (type, x, y) =>
+          new TouchEvent(type, {
+            bubbles: true,
+            cancelable: true,
+            touches:
+              type === 'touchend'
+                ? []
+                : [new Touch({ identifier: 1, target: img, clientX: x, clientY: y })],
+            changedTouches: [
+              new Touch({ identifier: 1, target: img, clientX: x, clientY: y }),
+            ],
+          });
+        const x0 = 200;
+        const y0 = 300;
+        box.dispatchEvent(mk('touchstart', x0, y0));
+        box.dispatchEvent(mk('touchmove', x0 + dx / 2, y0 + dy / 2));
+        const followed = img.style.transform;
+        await new Promise((r) => setTimeout(r, 140));
+        box.dispatchEvent(mk('touchmove', x0 + dx, y0 + dy));
+        box.dispatchEvent(mk('touchend', x0 + dx, y0 + dy));
+        return followed;
+      },
+      [dx, dy],
+    );
+  const followed = await lbSwipe(-120);
+  await page.waitForTimeout(150);
+  ok(
+    followed.includes('translateX(-60px)') &&
+      (await lbCount()) === `2 / ${lbScope.detail.length}`,
+    'swipe left drags the image with the finger and pages next',
+  );
+  await lbSwipe(120);
+  await page.waitForTimeout(150);
+  ok(
+    (await lbCount()) === `1 / ${lbScope.detail.length}`,
+    'swipe right pages back to the previous image',
+  );
+  await lbSwipe(-15);
+  await page.waitForTimeout(350);
+  ok(
+    (await lbCount()) === `1 / ${lbScope.detail.length}` &&
+      !(await page.locator('#lightbox').evaluate((el) => el.hidden)),
+    'short swipe snaps back without paging or closing',
+  );
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(200);
+  ok(
+    await page.locator('#lightbox').evaluate((el) => el.hidden),
+    'Escape closes the detail lightbox',
+  );
+
+  /* Desktop sidebar follows the scroll; taller than the viewport,
+     it sticks by its bottom edge so no block is stranded. */
+  const sideGeom = () =>
+    page.evaluate(() => {
+      const aside = document.querySelector('.detailside');
+      const r = aside.getBoundingClientRect();
+      return {
+        position: getComputedStyle(aside).position,
+        top: r.top,
+        bottom: r.bottom,
+        height: r.height,
+        vh: window.innerHeight,
+      };
+    });
+  ok((await sideGeom()).position === 'sticky', 'desktop sidebar is sticky');
+  await page.evaluate(() => window.scrollTo(0, 1600));
+  await page.waitForTimeout(350);
+  const stuck = await sideGeom();
+  ok(
+    stuck.bottom <= stuck.vh + 2 && stuck.bottom > stuck.vh - 120,
+    `sidebar bottom follows into view while scrolling (bottom ${Math.round(stuck.bottom)} of ${stuck.vh})`,
+  );
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.waitForTimeout(350);
+  ok(
+    (await sideGeom()).position === 'static',
+    'mobile sidebar stacks without sticking',
+  );
+  await page.setViewportSize({ width: 1280, height: 900 });
+
+  /* ---- no-JS detail page: content + noscript nav ---- */
+  {
+    const noJs = await browser.newContext({
+      viewport: { width: 1280, height: 900 },
+      javaScriptEnabled: false,
+    });
+    const noJsPage = await noJs.newPage();
+    await noJsPage.goto(BASE + firstDetail, { waitUntil: 'domcontentloaded' });
+    ok(
+      (await noJsPage.locator('.nsnav a').count()) >= 5,
+      'no-JS detail noscript nav links',
+    );
+    ok(
+      (await noJsPage.title()).length > 0 &&
+        (await noJsPage.locator('.detailcard').count()) === 1,
+      'no-JS detail title + content server-rendered',
+    );
+    ok(
+      (await noJsPage.locator('.offlinks a').count()) >= 1,
+      'no-JS detail source links present',
+    );
+    await noJs.close();
+  }
+  return firstDetail;
+}

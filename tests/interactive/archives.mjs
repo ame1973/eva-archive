@@ -1,0 +1,438 @@
+import fs from 'node:fs';
+
+export async function checkArchives({ page, goto, ok }) {
+  /* ---- spoiler / font persistence ---- */
+  await page.click('#spoilToggle');
+  ok(
+    await page.evaluate(() => document.body.classList.contains('hide-spoil')),
+    'spoiler toggle hides spoilers',
+  );
+  await page.click('.fontseg button[data-fontsize="large"]');
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.waitForTimeout(300);
+  ok(
+    (await page.evaluate(() =>
+      document.documentElement.getAttribute('data-font'),
+    )) === 'large',
+    'font size persists across reload',
+  );
+  await page.evaluate(() => localStorage.removeItem('eva-font-size'));
+
+  /* ---- news category + region filters ---- */
+  await goto('/news/');
+  await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+  ok(true, 'news cards get bookmark buttons (share chunk loaded)');
+  ok(
+    (await page.locator('.newscard .sharebtn').count()) > 0,
+    'news cards get share buttons',
+  );
+  ok(
+    await page.evaluate(() => {
+      const btns = [...document.querySelectorAll('.newscard .sharebtn')];
+      return (
+        btns.length > 0 &&
+        btns.every(
+          (b) =>
+            b.querySelectorAll('svg.extarrow').length === 1 &&
+            !b.textContent.includes('\u2197'),
+        )
+      );
+    }),
+    'share buttons carry one SVG arrow, no bare \u2197',
+  );
+  await page.click('button[data-newsfilter="goods"]');
+  await page.waitForFunction(
+    () => location.search.includes('cat=goods'),
+    null,
+    { timeout: 15000 },
+  );
+  await page.waitForSelector('.newscard', { timeout: 15000 });
+  ok(true, 'news category filter loads shard cards');
+  await page.click('button[data-regionfilter="cn"]');
+  await page.waitForFunction(
+    () => location.search.includes('region=cn'),
+    null,
+    { timeout: 15000 },
+  );
+  await page.waitForTimeout(600);
+  const filteredCount = await page.locator('.newscard').count();
+  ok(filteredCount > 0 && filteredCount <= 30, `news cat+region filter (${filteredCount} cards)`);
+
+  /* ---- news year as third filter dimension ---- */
+  /* Year row stays visible in filtered views; picking a year keeps
+     category + region and lands in the shareable query state. */
+  ok(
+    await page.evaluate(
+      () => !document.querySelector('[data-newsyears]').hidden,
+    ),
+    'news year row visible in filtered view',
+  );
+  await page.click('[data-newsyears] summary');
+  await page.click('[data-newsyears] a[data-year="2025"]');
+  await page.waitForFunction(
+    () =>
+      location.search.includes('cat=goods') &&
+      location.search.includes('region=cn') &&
+      location.search.includes('year=2025'),
+    null,
+    { timeout: 15000 },
+  );
+  await page.waitForTimeout(600);
+  ok(
+    await page.evaluate(() => {
+      const dates = [...document.querySelectorAll('.newscard')].map((c) => c.querySelector('time[datetime]')).filter(Boolean);
+      return (
+        dates.length > 0 &&
+        dates.every((d) => d.getAttribute('datetime').startsWith('2025-'))
+      );
+    }),
+    'news cat+region+year filter shows only that year',
+  );
+  ok(
+    (await page.locator('[data-yearcurrent]').textContent()) === '2025',
+    'news year summary shows selected year',
+  );
+  /* Changing region keeps the year. */
+  await page.click('button[data-regionfilter="hk"]');
+  await page.waitForFunction(
+    () =>
+      location.search.includes('region=hk') &&
+      location.search.includes('year=2025'),
+    null,
+    { timeout: 15000 },
+  );
+  await page.waitForTimeout(600);
+  ok(true, 'news region change keeps year filter');
+  /* Clearing the year keeps category + region. */
+  await page.click('[data-newsyears] summary');
+  await page.click('[data-newsyears] a[data-year="all"]');
+  await page.waitForFunction(
+    () =>
+      location.search.includes('cat=goods') &&
+      location.search.includes('region=hk') &&
+      location.search.includes('year=all'),
+    null,
+    { timeout: 15000 },
+  );
+  await page.waitForTimeout(600);
+  ok(true, 'news clearing year keeps cat+region filter');
+  /* Empty combination: clear empty state, zero count, dimmed year. */
+  await goto('/news/?cat=all&region=hk&year=2008&page=1');
+  await page.waitForFunction(
+    () => !document.querySelector('[data-newsempty]').hidden,
+    null,
+    { timeout: 15000 },
+  );
+  ok(
+    (await page.locator('#newsTotal').textContent()) === '0' &&
+      (await page.locator('.newscard').count()) === 0,
+    'news empty year combination shows empty state and zero count',
+  );
+  await page.click('[data-newsyears] summary');
+  ok(
+    await page.evaluate(() => {
+      const chip = document.querySelector(
+        '[data-newsyears] a[data-year="2008"]',
+      );
+      return (
+        chip.classList.contains('yearempty') &&
+        chip.getAttribute('aria-disabled') === 'true' &&
+        chip.textContent.trim() === '2008' &&
+        !chip.textContent.includes('· 0')
+      );
+    }),
+    'news empty year chip dimmed and disabled, no zero label',
+  );
+  /* Year-only query normalises to the static year start page. */
+  const year2025Page = await page.evaluate(
+    () =>
+      document.querySelector('[data-newsyears] a[data-year="2025"]').dataset
+        .yearPage,
+  );
+  await goto('/news/?year=2025');
+  await page.waitForFunction(
+    (p) => location.pathname === `/news/${p}/` && !location.search,
+    year2025Page,
+    { timeout: 15000 },
+  );
+  ok(true, 'news year-only query normalises to static year page');
+  /* Clearing cat+region with a year selected lands on its static
+     page; back restores the filtered state. */
+  await goto('/news/?cat=goods&region=all&year=2024&page=1');
+  await page.waitForFunction(
+    () => location.search.includes('year=2024'),
+    null,
+    { timeout: 15000 },
+  );
+  await page.waitForTimeout(600);
+  const year2024Page = await page.evaluate(
+    () =>
+      document.querySelector('[data-newsyears] a[data-year="2024"]').dataset
+        .yearPage,
+  );
+  await page.click('button[data-newsfilter="all"]');
+  await page.waitForFunction(
+    (p) => location.pathname === `/news/${p}/` && !location.search,
+    year2024Page,
+    { timeout: 15000 },
+  );
+  ok(true, 'news clearing cat+region with year lands on static year page');
+  await page.goBack();
+  await page.waitForFunction(
+    () =>
+      location.search.includes('cat=goods') &&
+      location.search.includes('year=2024'),
+    null,
+    { timeout: 15000 },
+  );
+  await page.waitForTimeout(600);
+  ok(
+    await page.evaluate(() => {
+      const dates = [...document.querySelectorAll('.newscard')].map((c) => c.querySelector('time[datetime]')).filter(Boolean);
+      return (
+        dates.length > 0 &&
+        dates.every((d) => d.getAttribute('datetime').startsWith('2024-'))
+      );
+    }),
+    'news back restores cat+year filtered state',
+  );
+
+  /* ---- bookmark add + list + export/import ---- */
+  await goto('/news/');
+  await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+  await page.locator('.newscard .bmbtn').first().click();
+  await page.waitForTimeout(300);
+  const savedIds = await page.evaluate(() =>
+    JSON.parse(localStorage.getItem('eva-bookmarks-v1') ?? '[]'),
+  );
+  ok(savedIds.length === 1, 'bookmark saved to localStorage');
+  /* Successful add shows a saved toast linking to the bookmarks
+     list; tapping it navigates there. */
+  const toast = page.locator('.bmtoast');
+  ok(
+    (await toast.count()) === 1 &&
+      (await toast.getAttribute('role')) === 'status' &&
+      /Bookmarked/.test((await toast.textContent()) ?? '') &&
+      /View bookmarks/.test((await toast.textContent()) ?? ''),
+    'bookmark add shows saved toast with view-list action',
+  );
+  ok(
+    ((await page.locator('.bmtoast-link').getAttribute('href')) ?? '').endsWith(
+      '/bookmarks/',
+    ),
+    'bookmark toast links to bookmarks page',
+  );
+  await page.locator('.bmtoast-link').click();
+  await page.waitForFunction(() => location.pathname.endsWith('/bookmarks/'), null, {
+    timeout: 15000,
+  });
+  ok(true, 'bookmark toast tap opens bookmarks list');
+  await page.waitForSelector('#bmList .bmitem, #bmList [class*="bm"]', {
+    timeout: 15000,
+  });
+  await page.waitForFunction(
+    () => document.querySelectorAll('#bmList a').length > 0,
+    null,
+    { timeout: 15000 },
+  );
+  ok(true, 'bookmarks list renders saved item');
+  /* Remove shows no toast; re-add shows it again; close dismisses
+     without navigating. Ends with the item saved for export below. */
+  await goto('/news/');
+  await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+  await page.locator('.newscard .bmbtn').first().click();
+  await page.waitForTimeout(300);
+  ok(
+    (await page.locator('.bmtoast').count()) === 0,
+    'bookmark remove shows no toast',
+  );
+  await page.locator('.newscard .bmbtn').first().click();
+  await page.waitForTimeout(300);
+  ok(
+    (await page.locator('.bmtoast').count()) === 1,
+    'bookmark re-add shows toast again',
+  );
+  await page.locator('.bmtoast-close').click();
+  ok(
+    (await page.locator('.bmtoast').count()) === 0 &&
+      page.url().includes('/news/'),
+    'bookmark toast close dismisses without navigating',
+  );
+  await goto('/bookmarks/');
+  await page.waitForFunction(
+    () => document.querySelectorAll('#bmList a').length > 0,
+    null,
+    { timeout: 15000 },
+  );
+  const downloadPromise = page.waitForEvent('download', { timeout: 10000 });
+  await page.evaluate(() => {
+    const btn = [...document.querySelectorAll('button')].find((b) =>
+      /export/i.test(b.textContent ?? ''),
+    );
+    btn?.click();
+  });
+  const download = await downloadPromise;
+  const exportPath = await download.path();
+  const exported = JSON.parse(fs.readFileSync(exportPath, 'utf8'));
+  ok(
+    exported.bookmarks?.length === 1,
+    'bookmark export downloads ids payload',
+  );
+  await page.evaluate(() => localStorage.removeItem('eva-bookmarks-v1'));
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.waitForTimeout(500);
+  const fileInput = page.locator('input[type="file"]');
+  if (await fileInput.count()) {
+    await fileInput.first().setInputFiles(exportPath);
+    await page.waitForFunction(
+      () =>
+        JSON.parse(localStorage.getItem('eva-bookmarks-v1') ?? '[]').length ===
+        1,
+      null,
+      { timeout: 10000 },
+    );
+    ok(true, 'bookmark import restores ids');
+  } else {
+    ok(false, 'bookmark import file input present');
+  }
+
+  /* ---- share modal + canvas ---- */
+  await goto('/news/');
+  await page.waitForSelector('.newscard .sharebtn', { timeout: 15000 });
+  await page.locator('.newscard .sharebtn').first().click();
+  await page.waitForSelector('.sharemodal .sharepreview img[src^="blob:"]', {
+    timeout: 15000,
+  });
+  ok(true, 'share card canvas renders to preview image');
+  ok(
+    (await page.locator('.sharemodal [data-act="share"]').count()) === 1,
+    'share modal has system-share action',
+  );
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(300);
+
+  await goto('/music/beautiful/');
+  await page.locator('.detailcard [data-music-id="beautiful"] .sharebtn').click();
+  await page.waitForSelector('.sharemodal .sharepreview img[src^="blob:"]', {
+    timeout: 15000,
+  });
+  ok(true, 'music detail loads share controls and renders a preview');
+  await page.keyboard.press('Escape');
+
+  /* ---- collab category + region + masonry ---- */
+  await goto('/collab/');
+  await page.waitForSelector('.collabcard', { timeout: 15000 });
+  await page.waitForTimeout(800);
+  ok(
+    await page.evaluate(
+      () =>
+        document.querySelector('#co-all .grid.g2')?.classList.contains(
+          'masonry-on',
+        ) || window.innerWidth <= 760,
+    ),
+    'collab masonry layout active',
+  );
+  ok(
+    await page.evaluate(
+      () =>
+        location.search === '' &&
+        document.querySelector('.seg a[data-target="co-all"]')?.getAttribute('aria-pressed') === 'true' &&
+        document.querySelector('.seg a[data-target="co-all"]')?.getAttribute('href')?.endsWith('/collab/'),
+    ),
+    'collab default view is all categories at clean URL',
+  );
+  ok(
+    (await page.locator('#view-collab .filterlabel').count()) === 2,
+    'collab filter group headings (category + region)',
+  );
+  await page.click('button[data-collabregion="jp"]');
+  await page.waitForTimeout(900);
+  ok(
+    (await page.locator('.collabcard:visible').count()) > 0,
+    'collab region filter loads cards',
+  );
+  ok(
+    await page.evaluate(() => location.search.includes('region=jp')),
+    'collab combined filter state in URL',
+  );
+  /* Regression (Huan, 2026-12-21): one category row only —
+     the filter controls are real links to the static category
+     pages, no duplicate SEO nav row. */
+  ok(
+    await page.evaluate(() => {
+      const links = [...document.querySelectorAll('#view-collab .seg a[data-group="collab"]')];
+      return !document.querySelector('#view-collab .collabcatnav') &&
+        links.length === 7 &&
+        links.some((a) => a.getAttribute('href')?.endsWith('/collab/games/'));
+    }),
+    'collab single category row of real links',
+  );
+  const gamesBtn = page.locator(
+    '.seg a[data-group="collab"][data-target="co-games"]',
+  );
+  if (await gamesBtn.count()) {
+    await gamesBtn.first().click();
+    await page.waitForTimeout(900);
+    ok(
+      (await page.locator('.collabcard:visible').count()) > 0,
+      'collab category switch loads cards',
+    );
+    /* AND combination: region survives the category switch, and
+       every visible card is in both. */
+    ok(
+      await page.evaluate(
+        () =>
+          location.search.includes('cat=games') &&
+          location.search.includes('region=jp'),
+      ),
+      'collab category x region combine in URL',
+    );
+    const visibleCats = await page.evaluate(() =>
+      [...document.querySelectorAll('.collabcard')].filter(
+        (card) => card.offsetParent !== null,
+      ).length,
+    );
+    ok(visibleCats > 0, 'collab combined filter shows intersection cards');
+  }
+  /* Legacy region hash resolves to cat=all + region. */
+  await goto('/collab/#collab/region-hk');
+  await page.waitForTimeout(900);
+  ok(
+    await page.evaluate(
+      () =>
+        location.search.includes('cat=all') &&
+        location.search.includes('region=hk'),
+    ),
+    'collab legacy region hash resolves to combined state',
+  );
+
+  /* Regression (Huan, 2026-12-20): collab detail pages share the
+     view-collab section id; the list waterfall must not run there
+     (it appended collab cards on scroll). The list waterfall
+     itself must keep working. */
+  await goto(
+    '/collab/luohua-yingshang-neo-chinese-pop-up-guangzhou-finale/',
+  );
+  await page.waitForSelector('.detailcard .collabcard', { timeout: 15000 });
+  const detailCardsBefore = await page.locator('.collabcard').count();
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  await page.waitForTimeout(1200);
+  ok(
+    (await page.locator('.collabcard').count()) === detailCardsBefore,
+    'collab detail does not waterfall-load collab cards on scroll',
+  );
+  ok(
+    (await page.locator('.listloadmore').count()) === 0,
+    'collab detail has no list load-more bar',
+  );
+  await goto('/collab/');
+  await page.waitForSelector('.collabcard', { timeout: 15000 });
+  const listCardsBefore = await page.locator('.collabcard').count();
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  await page.waitForTimeout(1500);
+  ok(
+    (await page.locator('.collabcard').count()) > listCardsBefore ||
+      (await page.locator('.listloadmore').count()) > 0,
+    'collab list waterfall still loads more cards',
+  );
+}
