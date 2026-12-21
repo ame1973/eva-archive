@@ -796,9 +796,10 @@ function handleJump(jump: JumpTarget): void {
   if (!target) {
     /* Paginated lists: the card may live on a news page or collab
        batch that has not been loaded yet. Load it, then retry. */
-    if (jump.searchIdx != null && lists?.ensureListCard) {
+    const ensureListCard = lists?.ensureListCard;
+    if (jump.searchIdx != null && ensureListCard) {
       const searchIdx = jump.searchIdx;
-      void lists.ensureListCard(jump.view, searchIdx)
+      void ensureListCard(jump.view, searchIdx)
         .then((loaded) => {
           if (loaded) handleJump({ ...jump, sub: undefined });
         })
