@@ -1,0 +1,618 @@
+{
+  "groups": [
+    {
+      "intro": "<section class=\"view\" id=\"view-codex\">\n  <div class=\"wrap\">\n    <h2><span data-i18n=\"h.codex\"></span></h2>\n    <p class=\"lead\"><span data-i18n=\"cx.lead\"></span></p>\n    <div class=\"gallery\">\n      <figure><img src=\"/assets/images/img-5ab4283cf4.webp\" alt=\"第 13 號機的四眼面甲與胸前紅色圓形結構\" data-i18n-alt=\"cx.gal1alt\" loading=\"lazy\" decoding=\"async\"><figcaption><span data-i18n=\"cx.gal1\">第 13 號機・四眼面甲</span></figcaption></figure>\n      <figure><img src=\"https://adam.cdn.huanxiang.io/eva/v1/1600/img-0ec34515dada5d6e6a3f9dc166bf48ad.webp\" alt=\"藍色八面體雷天使懸浮在樓群之間\" data-i18n-alt=\"imgalt.p048\" loading=\"lazy\" decoding=\"async\"><figcaption><span data-i18n=\"cx.gal2\">雷天使・屋島作戰的對手</span></figcaption></figure>\n      <figure><img src=\"/assets/images/img-a0a6a59eb4.webp\" alt=\"NERV 作戰指揮室：美里在警報紅光下指揮\" data-i18n-alt=\"cx.gal3alt\" loading=\"lazy\" decoding=\"async\"><figcaption><span data-i18n=\"cx.gal3\">NERV 作戰指揮室</span></figcaption></figure>\n      <figure><img src=\"/assets/images/img-9ca8b77a6f.webp\" alt=\"第三新東京市全景：白色高樓群、湖泊與遠山\" data-i18n-alt=\"cx.gal4alt\" loading=\"lazy\" decoding=\"async\"><figcaption><span data-i18n=\"cx.gal4\">第三新東京市・要塞都市</span></figcaption></figure>\n    </div>\n    <div class=\"seg\" role=\"tablist\" aria-label=\"圖鑑篩選\" data-i18n-aria=\"aria.cxFilter\">\n      <button role=\"tab\" data-cxfilter=\"all\" aria-selected=\"true\"><span data-i18n=\"ui.all\">全部</span></button>\n      <button role=\"tab\" data-cxfilter=\"angel\" aria-selected=\"false\"><span data-i18n=\"seg.cxAngel\"></span></button>\n      <button role=\"tab\" data-cxfilter=\"eva\" aria-selected=\"false\"><span data-i18n=\"seg.cxEva\"></span></button>\n      <button role=\"tab\" data-cxfilter=\"org\" aria-selected=\"false\"><span data-i18n=\"seg.cxOrg\"></span></button>\n      <button role=\"tab\" data-cxfilter=\"place\" aria-selected=\"false\"><span data-i18n=\"seg.cxPlace\"></span></button>\n    </div>\n    <div class=\"codex\" id=\"codexgrid\">\n\n      ",
+      "cards": [
+        {
+          "id": "sachiel",
+          "group": "angel",
+          "searchIdx": 53,
+          "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-ddd5ea5e4a5e0e4ad84a504d1a1358ac.webp",
+          "altKey": "imgalt.review23",
+          "title": "水天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"水天使從面具下方射出光束\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Sachiel · 第三使徒 · 出場：TV 第 1–2 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>TV 第 1 話登場的第三使徒，人形，雙臂可伸出光槍，能引發十字形爆炸。聯合國軍的 N² 地雷令它暫時停下，但它很快開始再生，A.T.力場 亦非尋常火力可輕易突破。</p><h4>設定與作用</h4><p>它是最先正式襲來的使徒，編號卻是第三；本站把它的登場讀作定下「使徒不是怪獸，是另一種生命」的基調。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>初號機暴走，突破 A.T.力場，連續攻擊核心；水天使裹住初號機自爆。真嗣生還，初號機頭部裝甲脫落，他在倒影中看見裝甲下的眼睛。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "shamshel",
+          "group": "angel",
+          "searchIdx": 54,
+          "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c071c162b75d6cd1920ed6ee8da1097d.webp",
+          "altKey": "imgalt.review24",
+          "title": "晝天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"晝天使展開兩條發光的長鞭\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Shamshel · 第四使徒 · 出場：TV 第 3 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>昆蟲形使徒，兩條光鞭觸手可以切斷 EVA 電源線與裝甲。</p><h4>設定與作用</h4><p>攻擊模式直接，是給真嗣「違令進攻」的對手。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>真嗣違抗撤退命令衝上前，用高震動粒子刀刺入核心擊殺。東治與劍介在駕駛艙目睹全程。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "ramiel",
+          "group": "angel",
+          "searchIdx": 55,
+          "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0ec34515dada5d6e6a3f9dc166bf48ad.webp",
+          "altKey": "imgalt.p048",
+          "title": "雷天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"藍色八面體雷天使懸浮在樓群之間\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Ramiel · 第五使徒 · 出場：TV 第 5–6 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>巨大八面體，粒子炮一擊打穿初號機、鑽頭直攻 NERV 本部。</p><h4>設定與作用</h4><p>攻防一體，是前期最有壓迫感的使徒，逼出屋島作戰。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>屋島作戰：麗用零號機作盾擋炮，真嗣用全日本電力驅動的陽電子炮第二槍擊碎核心。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "gaghiel",
+          "group": "angel",
+          "searchIdx": 56,
+          "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d53c79f9b8e933dc28ecc4b919028c56.webp",
+          "altKey": "imgalt.review26",
+          "title": "魚天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"魚天使躍出海面襲擊航空母艦的劇照\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Gaghiel · 第六使徒 · 出場：TV 第 8 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>海洋型使徒，鯨魚般巨大身軀，在海上襲擊運送貳號機的艦隊；加持當時攜帶亞當胚胎，有說法推測其目標與亞當有關，未確認。</p><h4>設定與作用</h4><p>明日香貳號機的出道戰對手。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>使徒咬住貳號機，真嗣與明日香合力撐開它的口，兩艘戰艦沉入口中炮擊核心，在海底擊殺。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "israfel",
+          "group": "angel",
+          "searchIdx": 57,
+          "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-58fecc0f32f4d64886588e7f0aec3f56.webp",
+          "altKey": "imgalt.review27",
+          "title": "音樂天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"分裂前的音樂天使展開雙臂\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Israfel · 第七使徒 · 出場：TV 第 9 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>可以分裂成兩個完全同步的個體，單獨擊碎一個核心會再生。</p><h4>設定與作用</h4><p>必須兩邊核心同時被擊碎才會死。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>真嗣與明日香按音樂節拍舞步同步，初號機與貳號機同時擊碎雙核心——雙人合體攻擊的王道高潮。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "sandalphon",
+          "group": "angel",
+          "searchIdx": 58,
+          "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f2eb7457176d9940607880bdf92cab95.webp",
+          "altKey": "imgalt.review28",
+          "title": "胎天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"熔岩中胎天使的暗色輪廓\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Sandalphon · 第八使徒 · 出場：TV 第 10 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>在火山口以胚胎形態被發現，捕獲途中急速成長。</p><h4>設定與作用</h4><p>穿耐熱裝備的明日香險被反噬。</p></span><div class=\"imgstrip\"><img src=\"https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-285b0cb9e24d0f673d55bcbe377666ca.webp\" alt=\"螢幕上的胎天使胚胎\" data-i18n-alt=\"imgalt.review29\" loading=\"lazy\" decoding=\"async\"></div></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>明日香把冷卻液送入胎天使體內，溫差造成的收縮令它露出破綻，再以高振動刀擊破它。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "matarael",
+          "group": "angel",
+          "searchIdx": 59,
+          "image": "/assets/images/img-5e45993feb.webp",
+          "altKey": "cx.matarael.alt",
+          "title": "雨天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"雨天使蜘蛛形身軀懸在第三新東京市上空\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Matarael · 第九使徒 · 出場：TV 第 11 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>蜘蛛形使徒，腹部滴落強酸溶解裝甲。</p><h4>設定與作用</h4><p>趁全市停電襲來，是考驗駕駛員人手操作的一戰。</p></span><div class=\"imgstrip\"><img src=\"https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c35a51201a0f8cd472f885aa6873e9a.webp\" alt=\"TV 第 11 話：雨天使從熔穿的孔洞向下滴落橙色酸液。\" data-i18n-alt=\"imgalt.review31\" loading=\"lazy\" decoding=\"async\"></div></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>貳號機擋住強酸，零號機拾回步槍並傳給初號機，初號機接槍射擊核心，三人分工合力擊倒雨天使。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "sahaquiel",
+          "group": "angel",
+          "searchIdx": 60,
+          "image": "/assets/images/img-08b86dc0c2.webp",
+          "altKey": "cx.sahaquiel.alt",
+          "title": "空天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"空天使在地球軌道上的眼形身軀\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Sahaquiel · 第十使徒 · 出場：TV 第 12 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>衛星軌道上的巨眼形使徒，將自己的一部分當炸彈投落地面，最後整個身軀墜落作自爆式攻擊。</p></span><div class=\"imgstrip\"><img src=\"https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a8ed6979245df26b25269c4665eb30c3.webp\" alt=\"空天使壓向三台 EVA 展開的力場，遠處是山林。\" data-i18n-alt=\"imgalt.review33\" loading=\"lazy\" decoding=\"async\"></div></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>TV 版初號機先接住墜落的使徒，零號機協助中和 A.T.力場，貳號機以刀刺穿核心。《破》中核心會移動，須待零號機將其固定，貳號機才完成攻擊——兩版都有徒手接住使徒的一幕。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "ireul",
+          "group": "angel",
+          "searchIdx": 61,
+          "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1d625673a1592bfb952cba25e02141de.webp",
+          "altKey": "imgalt.review34",
+          "title": "恐怖天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"TV 第 13 話：藍色設施表面出現紅色侵蝕痕跡。\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Ireul · 第十一使徒 · 出場：TV 第 13 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>微生物群使徒，沒有巨大身軀，侵入 MAGI 電腦系統進化、想引爆 NERV 本部。</p><h4>設定與作用</h4><p>唯一「打入系統」的使徒。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>它逐步侵入 MAGI，企圖令本部自爆；律子經尚未失守的 CASPER 反向入侵，送入加速演化的程式，迫它演化至自滅。沒有 EVA 出場，靠人腦贏的一集。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "leliel",
+          "group": "angel",
+          "searchIdx": 62,
+          "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-725dc23276054e1aaabfc86c87839f53.webp",
+          "altKey": "imgalt.review35",
+          "title": "夜天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"樓群之間浮著夜天使的黑白條紋球體\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Leliel · 第十二使徒 · 出場：TV 第 16 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>地面上形似影子的極薄一層才是本體，浮在空中的黑白球體反而是它的影子。</p><h4>設定與作用</h4><p>初號機被吞進本體內部稱為「狄拉克之海」的虛數空間；這一戰攻心多過攻身。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>初號機在裡面暴走，撕開狄拉克之海衝出，夜天使崩潰消失。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "bardiel",
+          "group": "angel",
+          "searchIdx": 63,
+          "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-00ec043b9fdb618a1dadac02ee4e30ec.webp",
+          "altKey": "imgalt.review36",
+          "title": "霰天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"被侵蝕的三號機伸長雙臂襲擊初號機\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Bardiel · 第十三使徒 · 出場：TV 第 18 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>寄生型使徒，侵蝕參號機啟動實驗，令參號機暴走。</p><h4>設定與作用</h4><p>駕駛員東治（新劇場版改為明日香）被困在裡面。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>TV 版中真嗣不肯下手，源堂啟動傀儡系統，初號機捏碎參號機插入栓；東治重傷失去一條腿但生還，父子決裂。《破》中初號機咬碎插入栓，駕駛員是式波明日香。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "zeruel",
+          "group": "angel",
+          "searchIdx": 64,
+          "image": "/assets/images/img-1f3325c2c2.webp",
+          "altKey": "cx.zeruel.alt",
+          "title": "力天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"TV 版第十四使徒力天使的白色面孔與橙色側甲\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Zeruel · 第十四使徒 · 出場：TV 第 19 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>TV 版第十四使徒力天使：紙帶狀手臂重創貳號機，眼部光束打穿地底裝甲；麗與明日香相繼落敗，它突破零號機的攻擊，進入本部。</p><h4>設定與作用</h4><p>《破》中外形、能力與它相近的是第十使徒，編號與 TV 版不同，並非同一編號的延續。</p></span><div class=\"imgstrip\"><img src=\"https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-994f9a3c0cd7f945121e49a00e7771a1.webp\" alt=\"力天使揮動扁平的白色手臂\" data-i18n-alt=\"imgalt.review37\" loading=\"lazy\" decoding=\"async\"></div></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>初號機斷電後暴走，生啖力天使並取得 S² 機關，成為不需要電源的近神存在。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "arael",
+          "group": "angel",
+          "searchIdx": 65,
+          "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d5038422fe159e5709510fe2c0e3b225.webp",
+          "altKey": "imgalt.p063",
+          "title": "鳥天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"鳥天使在地球弧線之上展開光翼\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Arael · 第十五使徒 · 出場：TV 第 22 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>光翼形使徒，在衛星軌道發出精神污染光束，專攻駕駛員的記憶與心靈。</p><h4>設定與作用</h4><p>精神攻擊迫使明日香重溫與母親有關的記憶；其後數話，她與二號機的同步狀況持續惡化。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>麗駕駛零號機投擲朗基努斯之槍，在軌道上擊殺鳥天使——但槍飛走，NERV 失去王牌。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "armisael",
+          "group": "angel",
+          "searchIdx": 66,
+          "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d5def96f34c9062c8baa7ae7be5b12f0.webp",
+          "altKey": "imgalt.review39",
+          "title": "子宮天使",
+          "body": "\n        <img src=\"{{image}}\" alt=\"子宮天使在樹林上空形成雙螺旋光環\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Armisael · 第十六使徒 · 出場：TV 第 23 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>光環形使徒，侵蝕零號機並與麗融合；麗在內心對話中辨認出孤獨，也意識到自己想保護真嗣。</p><h4>設定與作用</h4><p>本站視之為攻心的極致。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>麗選擇自爆零號機，與子宮天使同歸於盡救真嗣。之後的「新麗」沒有這段記憶。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "tabris",
+          "group": "angel",
+          "searchIdx": 67,
+          "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a82387903dbc27407e00a0dd6a2b301d.webp",
+          "altKey": "imgalt.review40",
+          "title": "自由天使（渚薰）",
+          "body": "\n        <img src=\"{{image}}\" alt=\"渚薰微笑的正面特寫\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Tabris · 第十七使徒 · 出場：TV 第 24 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>TV 版最後使徒，亞當靈魂的容器，以少年渚薰的形態出現。</p><h4>設定與作用</h4><p>他向真嗣直接表達好感，又能操縱貳號機；第 24 話錄像版增補他與 SEELE 談論亞當靈魂的段落。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>在地底認出莉莉絲而非亞當後，放棄使命，請真嗣結束自己的生命。真嗣後來向美里傾訴，認為活下來的應該是薰。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "lilith",
+          "group": "angel",
+          "searchIdx": 68,
+          "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8df5ae3285eeecd66110f1f353709cc3.webp",
+          "altKey": "imgalt.p104",
+          "title": "莉莉絲",
+          "body": "\n        <img src=\"{{image}}\" alt=\"TV 第 15 話，戴七眼面具的莉莉絲被釘在紅色十字架上\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Lilith · 第二使徒 · 出場：TV 第 15 話起（地底）</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>TV 版中被釘在 NERV 本部深處的白色巨人。</p><h4>設定與作用</h4><p>加持曾稱它為亞當；第 24 話，薰認出了它的真正身份。舊劇場版中，麗回到莉莉絲身邊並與之合一。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>死因／結局：</b>舊劇場版麗與莉莉絲融合，成為補完的執行者，將選擇權交給真嗣。新劇場版《Q》她與 Mark.06 融合在地底。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "unit00",
+          "group": "eva",
+          "searchIdx": 69,
+          "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb916f1ae6db0ebea2a0531949ed9354.webp",
+          "altKey": "imgalt.review42",
+          "title": "零號機",
+          "body": "\n        <img src=\"{{image}}\" alt=\"初期橙色零號機的正面全身\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">EVA-00 · 駕駛員：綾波麗 · 出場：TV 第 5 話起</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>麗駕駛的試作零號機起初是黃橙色；TV 版在屋島作戰受損，修復後改為藍白配色。新劇場版《破》的改裝型仍以黃橙色為主。穩定性最差，啟動實驗多次暴走。</p><h4>設定與作用</h4><p>麗的專用機，屋島作戰作盾擋炮。</p></span><div class=\"imgstrip\"><img src=\"https://arael.cdn.huanxiang.io/eva/v1/1600/img-efc083a19d274622d16ab2c08bdf4cee.webp\" alt=\"改裝後的藍色零號機\" data-i18n-alt=\"imgalt.review43\" loading=\"lazy\" decoding=\"async\"></div></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>結局：</b>TV 版第 23 話麗自爆零號機與子宮天使同歸於盡。新劇場版《破》被第十使徒吞噬，麗的意識被真嗣救出。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "unit01",
+          "group": "eva",
+          "searchIdx": 70,
+          "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c66b3560c867cd940c6d8b49a75b5479.webp",
+          "altKey": "imgalt.review44",
+          "title": "初號機",
+          "body": "\n        <img src=\"{{image}}\" alt=\"紫綠色初號機的側臉與長角\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">EVA-01 · 駕駛員：碇真嗣 · 出場：TV 第 1 話起</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>試驗機，紫綠配色。TV 版中它曾自行擋下落物保護真嗣；第 19 話電力耗盡後重新活動，吞食力天使取得 S² 機關。結合碇唯的接觸實驗，本站把護住真嗣的舉動讀作母性的表現，而非每次暴走的單一解釋。</p><h4>設定與作用</h4><p>全作核心機體。</p><p>初號機的頭盔有一根長角、一對眼睛和綠色頰甲。第 13 號機也有紫綠色裝甲，面部卻有兩對眼睛，胸前還能展開第二對手臂。</p></span><div class=\"imgstrip\"><img src=\"https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c5ce984ec64ba6de6b0833b245a429d.webp\" alt=\"格納庫內的初號機正面\" data-i18n-alt=\"imgalt.review45\" loading=\"lazy\" decoding=\"async\"></div></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>結局：</b>舊劇場版補完後與唯的靈魂一起漂流宇宙，成為人類存在過的證明。新劇場版被封印 14 年，《終》改寫世界後隨 EVA 一起消失。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "unit02",
+          "group": "eva",
+          "searchIdx": 71,
+          "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-475e708a3127a2cbf1c9ce03522ceb0e.webp",
+          "altKey": "imgalt.review46",
+          "title": "貳號機",
+          "body": "\n        <img src=\"{{image}}\" alt=\"TV 第 8 話：紅色二號機從艦船之間躍出水面。\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">EVA-02 · 駕駛員：明日香 · 出場：TV 第 8 話起</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>正式生產型，紅色。舊作中，惣流・明日香母親的一部分靈魂在裡面。</p><h4>設定與作用</h4><p>《Air》湖底一幕，她感受到母親一直陪著自己，重新投入戰鬥；新劇場版則由式波・明日香駕駛，真希波也曾駕駛它。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>結局：</b>舊劇場版中，二號機迎戰軍隊後一度擊倒九部量產機，隨後被複製槍貫穿，再遭重新活動的量產機撕裂；明日香則在《真心為你》的海灘場景再次出現。新劇場版歷經多次改裝，《終》最終戰後消失。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "unit03",
+          "group": "eva",
+          "searchIdx": 72,
+          "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-84107cc4a1f8a6e10d6273b95dedf7a0.webp",
+          "altKey": "imgalt.review47",
+          "title": "參號機",
+          "body": "\n        <img src=\"{{image}}\" alt=\"三號機深色頭部裝甲的側面\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">EVA-03 · 駕駛員：東治（新版：明日香） · 出場：TV 第 17–18 話</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>美國支部建造的黑色機體。</p><h4>設定與作用</h4><p>啟動實驗被霰天使侵蝕暴走，成為全劇最殘酷一幕的舞台。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>結局：</b>TV 版被傀儡系統操控的初號機捏碎插入栓，東治重傷截肢生還；《破》中插入栓被咬碎，式波獲救後接受隔離，《Q》開場已為 WILLE 作戰。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "unit04",
+          "group": "eva",
+          "searchIdx": 73,
+          "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-553b32c396dae8fd297fa08152d274df.webp",
+          "altKey": "imgalt.review70",
+          "title": "四號機",
+          "body": "\n        <img src=\"{{image}}\" alt=\"TV 第 17 話：四號機事故的監測畫面上，紅色圓形區域向外擴大。\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">EVA-04 · 駕駛員：無 · 出場：TV 第 17 話（提及）</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>由 NERV 美國第二支部負責試驗、搭載實驗性 S² 機關的機體。TV 版透過事故報告介紹它，未清晰展示完整機體。</p><h4>設定與作用</h4><p>封面為事故監測畫面，非機體本身。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>結局：</b>S² 機關搭載試驗期間，四號機與美國第二支部一同消失；參號機隨後被送往日本測試。本站把這場消失讀作 S² 機關危險性的證明。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "mp",
+          "group": "eva",
+          "searchIdx": 74,
+          "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-447a743d239a123d4ab053fe3b5437bd.webp",
+          "altKey": "imgalt.review48",
+          "title": "量產機（EVA 系列）",
+          "body": "\n        <img src=\"{{image}}\" alt=\"白色量產機群展翼飛向本部\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Mass Production EVA · 駕駛員：傀儡系統 · 出場：舊劇場版</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>SEELE 建造的九部白色量產機，用薰的思考模式傀儡系統操控，搭載 S² 機關與仿朗基努斯之槍，可以再生。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>結局：</b>舊劇場版分食貳號機、參與補完儀式；真嗣拒絕補完後，量產機石化墜落。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "mark06",
+          "group": "eva",
+          "searchIdx": 75,
+          "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0e9b2039c6e42f50dac6340c700c1b80.webp",
+          "altKey": "imgalt.review49",
+          "title": "Mark.06",
+          "body": "\n        <img src=\"{{image}}\" alt=\"Mark.06 從滿月前降下\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">EVA Mark.06 · 駕駛員：渚薰 · 出場：新劇場版《破》結尾起</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>新劇場版機體，深藍色，在月球建造，頭頂有光環。</p><h4>設定與作用</h4><p>薰駕駛它由月球降下，制止近第三次衝擊。</p></span><div class=\"imgstrip\"><img src=\"https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3aabba676241c258e86a177febff2ddd.webp\" alt=\"月光下 Mark.06 的頭部與光環\" data-i18n-alt=\"imgalt.review50\" loading=\"lazy\" decoding=\"async\"></div></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>結局：</b>《Q》裡它在地底與莉莉絲融合；13 號機拔出雙槍後，Mark.09 斬下它的頭，第十二使徒從它體內出現，成為觸發第四次衝擊的一環。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "unit08",
+          "group": "eva",
+          "searchIdx": 76,
+          "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a8096a86baac49c19e459f3738aa4e2e.webp",
+          "altKey": "imgalt.archive.unit08",
+          "title": "8 號機",
+          "body": "\n        <img src=\"{{image}}\" alt=\"8 號機 β · KAIYODO EV-013\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}<a class=\"artsource\" href=\"https://kaiyodo.co.jp/items/revoltech/kyd-ev013/\">KAIYODO EV-013 ↗</a>\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">EVA-08 · 駕駛員：真希波 · 出場：新劇場版《Q》《終》</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>粉紅色機體，真希波專用，擅長狙擊與支援，多次改裝（8 號機 β、γ 等）。</p><h4>設定與作用</h4><p>與明日香的貳號機改是 WILLE 的雙主力。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>結局：</b>《終》最終決戰後隨 EVA 消失，真希波彈射生還，最後在車站接真嗣。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "unit13",
+          "group": "eva",
+          "searchIdx": 77,
+          "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a15b20de739cc7203061efc7be341c64.webp",
+          "altKey": "imgalt.review52",
+          "title": "13 號機",
+          "body": "\n        <img src=\"{{image}}\" alt=\"《Q》中十三號機以四臂持雙槍\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">《Q》真嗣與薰雙人駕駛 · 《終》源堂搭乘</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>四臂雙駕駛員機體，源堂為補完準備的王牌。</p><h4>設定與作用</h4><p>真嗣與薰一起駕駛去地底拔出雙槍，以為可以修復世界。</p><p>《Q》裡，兩個插入栓分別容納真嗣與薰。抵達最終教條區時，機體從胸前展開另一對手臂。四眼面甲和四臂是辨別它與初號機的線索。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>結局：</b>《Q》中真嗣不顧薰勸阻拔出雙槍，觸發第四次衝擊；薰死於 DSS 項圈爆炸，真希波隨後彈出真嗣的插入栓。《終》源堂駕駛 13 號機在負宇宙與真嗣對峙對話，最後隨改寫的世界消失。</span></p>\n        </div>\n      </article>"
+        },
+        {
+          "id": "org-seele",
+          "key": "cx.seele",
+          "group": "org",
+          "searchIdx": 78,
+          "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c075d64916c3019189b251929a7e4cf.webp",
+          "altKey": "imgalt.review53",
+          "title": "SEELE",
+          "body": "\n        <img src=\"{{image}}\" alt=\"《Q》中的 SEELE 石碑\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">幕後組織 · 領導：基路・洛倫茲 · 全版本登場</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>掌握死海文書預言的秘密結社。TV 版中，人類補完委員會的會議會顯示與會者面貌，另一些 SEELE 會議則以編號石碑呈現出席者。</p><h4>設定與作用</h4><p>表面出資支持 NERV 打使徒，真正目標是照預言推進<b>人類補完計劃</b>：溶解所有人的心之壁，融合成一個存在。</p><p>TV 版的紋章以倒三角排列七隻眼，莉莉絲的面具也有相近圖案。新劇場版的紋章加入蛇與蘋果，會議中的編號石碑則用來表示發言席位。</p></span><div class=\"imgstrip\"><figure class=\"org-emblem\"><img src=\"https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d22993692939ef250b6586fae124a2e5.webp\" alt=\"SEELE (TV) 徽記\" data-i18n-alt=\"imgalt.review54\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"org-emblem\"><img src=\"https://lilith.cdn.huanxiang.io/eva/v1/1600/img-12525ae6bbd2d4aac837c8df9eb84c0d.webp\" alt=\"SEELE (Rebuild) 徽記\" data-i18n-alt=\"imgalt.review55\" loading=\"lazy\" decoding=\"async\"></figure></div></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>SEELE 是 NERV 的上級，但源堂一直暗中用自己的版本偷換計劃。舊劇場版 SEELE 派軍隊與量產機攻入 NERV 強行啟動補完，最後選擇權落入真嗣手上，計劃被拒絕。新劇場版 SEELE 成員早已捨棄肉身、將靈魂放入石碑；《Q》中源堂向 SEELE 告別，冬月操作設備，石碑逐一熄滅。</span></p>\n          <div class=\"chips\"><a href=\"/codex/org-nerv/\"><span data-i18n=\"{{key}}.rel1\">關係：NERV（下屬機關） ›</span></a><a href=\"/codex/mp/\"><span data-i18n=\"{{key}}.rel2\">關係：量產機 ›</span></a><a href=\"/codex/lilith/\"><span data-i18n=\"{{key}}.rel3\">關係：莉莉絲 ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "org-gehirn",
+          "key": "cx.gehirn",
+          "group": "org",
+          "searchIdx": 79,
+          "image": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bfd8aa3235332c7405b40694aed87560.webp",
+          "altKey": "imgalt.review56",
+          "title": "Gehirn",
+          "body": "\n        <img src=\"{{image}}\" alt=\"TV 第 21 話：接觸實驗期間，冬月和碇源堂在控制台旁觀察。\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">研究機關 · NERV 前身 · 出場：TV 第 21 話回憶</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>德文「腦」的意思，第二次衝擊之後成立的研究機關，負責 EVA 開發與 MAGI 系統。</p><h4>設定與作用</h4><p>碇唯、赤木直子、冬月耕造都在這裡做研究——所有悲劇的種子，都是在 Gehirn 時期種下。</p><p>第 21 話中，冬月跟著源堂走進施工中的地下設施，第一次看見 EVA 的原型。把這段回憶與第 1 話真嗣走進格納庫並讀，可以看出同一座基地從研究設施轉為作戰本部的過程。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>唯在初號機實驗中消失、直子殺死第一個麗之後自殺。2010 年 Gehirn 改組為 NERV，由研究機關變成軍事化的特務機關，源堂坐上司令之位。</span></p>\n          <div class=\"chips\"><a href=\"/codex/org-nerv/\"><span data-i18n=\"{{key}}.rel1\">關係：改組為 NERV ›</span></a><a href=\"/codex/unit01/\"><span data-i18n=\"{{key}}.rel2\">關係：初號機 ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "org-nerv",
+          "key": "cx.nerv",
+          "group": "org",
+          "searchIdx": 80,
+          "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f53fa2768343249b7962f4f0592587dc.webp",
+          "altKey": "imgalt.review57",
+          "title": "NERV",
+          "body": "\n        <img src=\"{{image}}\" alt=\"NERV 總部帶有無花果葉標誌的大門\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">特務機關 · 司令：碇源堂 · 總部：第三新東京市地底</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>聯合國直屬特務機關，表面任務是以 EVA 迎擊使徒、阻止第三次衝擊。德文 NERV 即「神經」。</p><h4>設定與作用</h4><p>標誌上有無花果葉與取自羅伯特・勃朗寧《皮帕走過》的詩句「God’s in his heaven. All’s right with the world.」本站把這句話讀作一句借詩歌來的自我安慰。</p><p>第 1 話裡，美里把印有半片無花果葉的通行資料遞給真嗣。標誌也出現在大門和杯子上。第 11 話停電後，指揮室失去畫面，源堂與職員得親手準備出擊。</p></span><div class=\"imgstrip\"><figure class=\"org-emblem\"><img src=\"https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f26e2e7396cd262a7aa1cee4401890f4.webp\" alt=\"NERV (TV) 徽記\" data-i18n-alt=\"imgalt.review58\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"org-emblem\"><img src=\"https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-20dc27ad6d6aed344c6b110236e2ebd9.webp\" alt=\"NERV (Rebuild) 徽記\" data-i18n-alt=\"imgalt.review59\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"org-emblem\"><img src=\"https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9022d59c44ab01e2d213390bab872991.webp\" alt=\"NERV 紅色幾何圖案徽標，左下角有漢字。\" data-i18n-alt=\"imgalt.nervEmblemRed\" loading=\"lazy\" decoding=\"async\"></figure></div></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>TV 版中 NERV 名義上直屬聯合國，SEELE 在幕後干預其行動；源堂另有自己的補完計劃，想藉此再見唯，連親生兒子都是棋子。舊劇場版 NERV 被軍隊攻陷、職員被屠殺；新劇場版《Q》中本部已高度自動化，真嗣在那裡見到源堂、冬月、薰與綾波麗（暫稱）。</span></p>\n          <div class=\"chips\"><a href=\"/codex/org-seele/\"><span data-i18n=\"{{key}}.rel1\">關係：SEELE（上級） ›</span></a><a href=\"/codex/place-tokyo3/\"><span data-i18n=\"{{key}}.rel2\">關係：第三新東京市 ›</span></a><a href=\"/codex/place-terminal/\"><span data-i18n=\"{{key}}.rel3\">關係：最終教條區 ›</span></a><a href=\"/codex/org-wille/\"><span data-i18n=\"{{key}}.rel4\">關係：WILLE（敵對） ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "org-wille",
+          "key": "cx.wille",
+          "group": "org",
+          "searchIdx": 81,
+          "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2bc515b8730541af8e20148dc4119e6e.webp",
+          "altKey": "imgalt.review60",
+          "title": "WILLE",
+          "body": "\n        <img src=\"{{image}}\" alt=\"WILLE 旗艦 Wunder 的艦橋\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">反 NERV 組織 · 司令：葛城美里 · 出場：新劇場版《Q》起</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>德文「意志」的意思。近第三次衝擊之後對抗 NERV、保護倖存人類的組織；《Q》中美里指揮旗艦 AAA Wunder，律子任副艦長，明日香與真希波駕駛 EVA 作戰。</p><h4>設定與作用</h4><p>旗艦是空中戰艦 AAA Wunder，本身就是一台巨大 EVA 級兵器；《終》補充了加持與組織的淵源。</p><p>艦員制服上的翼形徽記可以和 NERV 的無花果葉對照。《Q》以回收初號機的行動開場，《終》的巴黎作戰轉而保護正在修復封印柱的技術隊。</p></span><div class=\"imgstrip\"><figure class=\"org-emblem\"><img src=\"https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4d4e6f3b601e8b191520eb22198179a8.webp\" alt=\"WILLE 徽記\" data-i18n-alt=\"imgalt.review61\" loading=\"lazy\" decoding=\"async\"></figure><figure class=\"org-emblem\"><img src=\"https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-26597853c5046ea0209e2ee8e84b1303.webp\" alt=\"WILLE 徽記\" data-i18n-alt=\"imgalt.review62\" loading=\"lazy\" decoding=\"async\"></figure></div></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>WILLE 為真嗣戴上 DSS 頸環，以防再次引發衝擊，起初也沒有向他解釋。《終》中美里承擔當年鼓勵他行動的責任，命令船員撤離，獨自駕駛 Wunder 為真嗣送去新的槍，並因此犧牲。</span></p>\n          <div class=\"chips\"><a href=\"/codex/org-nerv/\"><span data-i18n=\"{{key}}.rel1\">關係：NERV（敵對） ›</span></a><a href=\"/codex/place-village/\"><span data-i18n=\"{{key}}.rel2\">關係：第 3 村 ›</span></a><a href=\"/codex/unit08/\"><span data-i18n=\"{{key}}.rel3\">關係：8 號機 ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "org-jsdf",
+          "key": "cx.jsdf",
+          "group": "org",
+          "searchIdx": 82,
+          "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-07e637da8c8ed8d91969dc8630dade9b.webp",
+          "altKey": "imgalt.review63",
+          "title": "戰略自衛隊／聯合國軍",
+          "body": "\n        <img src=\"{{image}}\" alt=\"戰略自衛隊沿 NERV 本部通道前進\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">常規軍事力量 · 出場：TV 版全程、舊劇場版</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><p>TV 第 1 話，聯合國軍動用 N² 地雷，水天使受創後很快再生。第 7 話展示 JET ALONE 的則是日本重化學工業共同體。到了《Air》，攻進 NERV 本部的是日本戰略自衛隊。</p><p>《Air》把視角從城市防衛移到本部走廊。地面部隊一面切斷通道，一面追捕駕駛員。美里得離開指揮席，親自去找真嗣。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>舊劇場版 SEELE 煽動日本政府，戰略自衛隊攻入 NERV 見人就殺，是全作最赤裸的人類自相殘殺——使徒打完，人類自己打自己。明日香一個人擊退軍隊攻勢，卻在量產機再生後落敗。</span></p>\n          <div class=\"chips\"><a href=\"/codex/org-nerv/\"><span data-i18n=\"{{key}}.rel1\">關係：攻入 NERV ›</span></a><a href=\"/codex/org-seele/\"><span data-i18n=\"{{key}}.rel2\">關係：被 SEELE 利用 ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "place-tokyo3",
+          "key": "cx.tokyo3",
+          "group": "place",
+          "searchIdx": 83,
+          "image": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-68a72d48e72ca9e850ca78b299364e26.webp",
+          "altKey": "imgalt.review64",
+          "title": "第三新東京市",
+          "body": "\n        <img src=\"{{image}}\" alt=\"夕陽下的第三新東京市全景\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Tokyo-3 · 要塞都市 · 位於箱根蘆之湖一帶</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>為迎擊使徒而建的要塞都市：成排大廈可以沉入地底避難、升起武器與電源大廈給 EVA 補給。真嗣、麗、明日香讀的第一中學、美里公寓都在這裡。</p><h4>設定與作用</h4><p>日常與戰場是同一個地方——這就是 EVA 的殘酷日常。</p><p>第 2 話，美里帶真嗣看日落，避難後的樓群逐一升起。第 11 話再看同一座城停電，連通往本部的門也得靠人手打開。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>城市正下方就是 GeoFront 與 NERV 總部，選址根本不是為市民，是為守住地底的莉莉絲。力天使戰之後城市大半被毀、居民撤離，TV 第 23 話零號機自爆再令它遭受毀滅性打擊；舊劇場版戰鬥延伸到 GeoFront，整個城市被掀起、化為廢墟。《終》決戰先在南極展開、之後進入負宇宙，真嗣與源堂交手時浮現的熟悉城市景象並非遺跡本身的戰場。</span></p>\n          <div class=\"chips\"><a href=\"/codex/place-geofront/\"><span data-i18n=\"{{key}}.rel1\">關係：正下方 GeoFront ›</span></a><a href=\"/codex/org-nerv/\"><span data-i18n=\"{{key}}.rel2\">關係：NERV 總部 ›</span></a><a href=\"/codex/place-apartment/\"><span data-i18n=\"{{key}}.rel3\">關係：美里公寓 ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "place-geofront",
+          "key": "cx.geofront",
+          "group": "place",
+          "searchIdx": 84,
+          "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ae3add5130602d151d0b14e94c51e955.webp",
+          "altKey": "imgalt.review65",
+          "title": "GeoFront",
+          "body": "\n        <img src=\"{{image}}\" alt=\"地下空洞裡的 NERV 本部金字塔\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">地下大空洞 · 直徑約 6 公里 · NERV 總部所在地</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>第三新東京市地底的巨大空洞，有森林、湖泊與倒懸在天花的城市建築。NERV 總部金字塔就在空洞中央。</p><h4>設定與作用</h4><p>第一次見到這個畫面的震撼，是 EVA 世界觀的招牌：原來整個城市只是蓋住地底秘密的蓋。</p><p>第 1 話從車窗望出去，能看見天頂垂下的樓群。第 19 話力天使穿透裝甲層，戰場便從地表移到這片空洞。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>GeoFront 本身就是莉莉絲乘「黑之月」墜落地球時的卵殼。舊作中美里向真嗣說明人類與莉莉絲的關係——人類是莉莉絲的後代；換句話講，人類住在人類之母的蛋裡，與源於亞當的使徒作戰。舊劇場版補完儀式開始，第三新東京市地下的黑之月升起、GeoFront 崩塌；新劇場版對地貌與衝擊另有安排，《Q》之後它成為紅色荒原的一部分。</span></p>\n          <div class=\"chips\"><a href=\"/codex/place-tokyo3/\"><span data-i18n=\"{{key}}.rel1\">關係：地面第三新東京市 ›</span></a><a href=\"/codex/place-terminal/\"><span data-i18n=\"{{key}}.rel2\">關係：最深處最終教條區 ›</span></a><a href=\"/codex/lilith/\"><span data-i18n=\"{{key}}.rel3\">關係：莉莉絲（黑之月） ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "place-terminal",
+          "key": "cx.terminal",
+          "group": "place",
+          "searchIdx": 85,
+          "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dba75f5f4fd6c28f60a946e6daaefcc5.webp",
+          "altKey": "imgalt.review66",
+          "title": "最終教條區",
+          "body": "\n        <img src=\"{{image}}\" alt=\"葛城美里和加持良治站在紅色十字架前，仰望莉莉絲的下半身。\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">Terminal Dogma · NERV 總部最深處 · 禁區</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>NERV 總部最底層、連美里都沒有權限進入的禁區。</p><h4>設定與作用</h4><p>TV 第 15 話，加持帶美里潛入，見到被朗基努斯之槍釘在十字架上的巨大白色生命體，並稱它為亞當；第 24 話，薰認出那其實是<b>莉莉絲</b>。</p><p>第 22 話，零號機從巨人身上拔出長槍，向軌道上的鳥天使投去。到第 24 話薰抵達時，可以對照巨人的下半身有何變化。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>薰一路追尋亞當，落到這裡才認出眼前的是莉莉絲，隨後請求真嗣殺死自己。麗的備用身體也收在附近。舊劇場版源堂帶麗來這裡啟動補完，麗拒絕他的指示，自行作出選擇——本站把這一幕讀作整個故事的轉捩點，就在最深最暗的地方發生。</span></p>\n          <div class=\"chips\"><a href=\"/codex/lilith/\"><span data-i18n=\"{{key}}.rel1\">關係：莉莉絲 ›</span></a><a href=\"/codex/tabris/\"><span data-i18n=\"{{key}}.rel2\">關係：渚薰到此止步 ›</span></a><a href=\"/codex/place-geofront/\"><span data-i18n=\"{{key}}.rel3\">關係：GeoFront 深處 ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "place-lcl",
+          "key": "cx.lcl",
+          "group": "place",
+          "searchIdx": 86,
+          "image": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-682d31fb4d5df78462b8a4d0f9da5c64.webp",
+          "altKey": "imgalt.review67",
+          "title": "LCL 之海",
+          "body": "\n        <img src=\"{{image}}\" alt=\"《真心為你》結尾的海岸遠景，紅色海面與傾斜的十字架\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">紅色海洋 · 舊劇場版補完後／新劇場版自《序》已現</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>LCL 是充滿插入栓的液體。舊劇場版補完啟動時，人們失去個體邊界、身體化為 LCL，畫面上的海洋呈紅色。</p><h4>設定與作用</h4><p>本站把這片海讀作回到母體、回到原初的意象：安全、沒有痛苦，但也沒有「自己」，亦失去與他人相遇的邊界。</p><p>第 20 話的回收實驗先在插入栓裡提出這個問題。當身體失去形狀，真嗣還能靠甚麼認出自己？電影把問題擴大到所有人。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>舊劇場版結尾真嗣與明日香出現在紅色海岸，本站把這一幕讀作「選擇回到現實」：人類可以憑意志由 LCL 重塑身體歸來。新劇場版《序》開場已有紅海，《破》的海洋研究設施顯示第二次衝擊後的生態變化；同色不足以證明是同一物質，跨版本輪回仍屬推測。《終》改寫世界後，海洋回復藍色。</span></p>\n          <div class=\"chips\"><a href=\"/codex/lilith/\"><span data-i18n=\"{{key}}.rel1\">關係：莉莉絲之血 ›</span></a><a href=\"/codex/place-village/\"><span data-i18n=\"{{key}}.rel2\">關係：第 3 村（紅海邊倖存者） ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "place-village",
+          "key": "cx.village",
+          "group": "place",
+          "searchIdx": 87,
+          "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74f9e1d14764c80dbb2ab95758f06ad8.webp",
+          "altKey": "imgalt.review68",
+          "title": "第 3 村",
+          "body": "\n        <img src=\"{{image}}\" alt=\"《終》第 3 村鐵道基地全景，多條軌道與列車\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">倖存者聚落 · 出場：新劇場版《終》</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>近第三次衝擊之後，倖存者在紅色荒原邊緣共同維持的自給自足聚落。東治在村裡行醫，與洞木光育有女兒燕；劍介負責設備維護等工作，也讓真嗣住進自己家裡。</p><h4>設定與作用</h4><p>真嗣在這裡第一次不用駕駛 EVA、不用被需要，才學會「生活」本身是甚麼。</p><p>綾波型在田裡學插秧，到圖書館借書，也向村民學會道謝和道別。她把這些話帶回真嗣身邊，村子的生活便與兩人的告別連在一起。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>村莊是《終》的情感核心，與 NERV 的冰冷要塞完全相反：這裡沒人要求真嗣做英雄，只給他吃飯、睡覺、慢慢好起來。麗（暫稱）在村裡學會感情與勞動，最後在真嗣面前溶解——日常的重量，不輸給任何一場戰鬥。</span></p>\n          <div class=\"chips\"><a href=\"/codex/org-wille/\"><span data-i18n=\"{{key}}.rel1\">關係：WILLE 保護 ›</span></a><a href=\"/codex/place-lcl/\"><span data-i18n=\"{{key}}.rel2\">關係：紅色海洋邊緣 ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "place-apartment",
+          "key": "cx.apartment",
+          "group": "place",
+          "searchIdx": 88,
+          "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e288737f756e0c2a96207b7888020f01.webp",
+          "altKey": "imgalt.review69",
+          "title": "美里公寓",
+          "body": "\n        <img src=\"{{image}}\" alt=\"美里公寓的餐桌與廚房\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\">\n        <div class=\"in\">\n          {{heading}}\n          <p class=\"meta\"><span data-i18n=\"{{key}}.meta\">葛城美里的家 · 真嗣、明日香同居地 · 還有溫泉企鵝 Pen Pen</span></p>\n          ",
+          "details": "<div class=\"articlebody\"><span data-i18n=\"{{key}}.desc\"><h4>概要</h4><p>全作最重要的「家」。美里收留真嗣、之後明日香搬入，三個人加一隻企鵝，組成一個不完整、但真實存在過的家庭。</p><h4>設定與作用</h4><p>EVA 的日常戲大部分在這裡：吃即食咖喱、搶浴室、不講真心話。</p><p>第 2 話真嗣剛搬進來，飯桌上堆著速食和啤酒。第 9 話客廳成了同步訓練場，明日香與真嗣連日常動作都要配合。</p></span></div>\n          <p class=\"spoil\"><span data-i18n=\"{{key}}.spoil\"><b>關係與結局：</b>這間屋證明了：就算每個人都有心之壁，家仍然可以成立——不需要完美，只需要有人在。後期明日香離家、真嗣獨自留守，公寓由熱鬧變死寂，是全員崩壞最安靜的指標。</span></p>\n          <div class=\"chips\"><a href=\"/codex/place-tokyo3/\"><span data-i18n=\"{{key}}.rel1\">關係：第三新東京市內 ›</span></a><a href=\"/codex/org-nerv/\"><span data-i18n=\"{{key}}.rel2\">關係：美里任職 NERV ›</span></a></div>\n        </div>\n      </article>"
+        },
+        {
+          "id": "adam",
+          "group": "angel",
+          "searchIdx": 5411,
+          "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f0d5ea4ca209754ce36e455ee36df8c4.webp",
+          "altKey": "imgalt.p308",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"手提箱打開，發光內襯中可見亞當的胚胎\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<p class=\"meta\">TV</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/episodes/\">TV ›</a><a href=\"https://www.eva-info.jp/20456\">EVA INFO ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "unit05",
+          "group": "eva",
+          "searchIdx": 5412,
+          "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-79cb844b5ccf9594ea7a1c2f483228e0.webp",
+          "altKey": "imgalt.archive.unit05",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"暫設五號機 · ARTPLA\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<a class=\"artsource\" href=\"https://www.eva-info.jp/24823\">ARTPLA ↗</a><p class=\"meta\">2.0</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 2.0 ›</a><a href=\"https://www.evangelion.jp/news/eva_apv/\">EVANGELION.JP ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "mark09",
+          "group": "eva",
+          "searchIdx": 5413,
+          "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c9c9ccb9a859740a690538e06186ec8.webp",
+          "altKey": "imgalt.archive.mark09",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"EVA Mark.09 · KAIYODO EV-004\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<a class=\"artsource\" href=\"https://kaiyodo.co.jp/items/revoltech/kyd-ev004/\">KAIYODO EV-004 ↗</a><p class=\"meta\">3.0</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 3.0 ›</a><a href=\"https://www.evangelion.jp/news/eva_apv/\">EVANGELION.JP ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "marks",
+          "group": "eva",
+          "searchIdx": 5414,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">3.0+1.0</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 3.0+1.0 ›</a><a href=\"https://www.evastore.jp/shop/g/gC9500305/\">EVA STORE ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "new02",
+          "group": "eva",
+          "searchIdx": 5415,
+          "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3de3fee67fe0ad52b17a7c268d902492.webp",
+          "altKey": "imgalt.archive.new02",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"新二號機 α · MENG MECHA-004M\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<a class=\"artsource\" href=\"https://www.eva-info.jp/18669\">MENG MECHA-004M ↗</a><p class=\"meta\">3.0+1.0</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 3.0+1.0 ›</a><a href=\"https://www.eva-info.jp/23378\">EVA INFO ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "mod08",
+          "group": "eva",
+          "searchIdx": 5416,
+          "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d1167e20a63067181ea39fb36721fc99.webp",
+          "altKey": "imgalt.review51",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"粉紅色改八號機在空中交戰\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<p class=\"meta\">3.0+1.0</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 3.0+1.0 ›</a><a href=\"https://www.eva-info.jp/13416\">EVA INFO ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "beast",
+          "group": "eva",
+          "searchIdx": 5417,
+          "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8da2a36dbb3dabdfcf8f555dbe1b5f49.webp",
+          "altKey": "imgalt.archive.beast",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"二號機・獸化第二形態 · ARTPLA\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<a class=\"artsource\" href=\"https://www.eva-info.jp/19749\">ARTPLA ↗</a><p class=\"meta\">2.0</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 2.0 ›</a><a href=\"https://www.eva-info.jp/20689\">EVA INFO ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "eightalpha",
+          "group": "eva",
+          "searchIdx": 5418,
+          "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3c18a6ad930032d46230d1f5399f670a.webp",
+          "altKey": "imgalt.archive.eightalpha",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"八號機 α · MODEROID\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<a class=\"artsource\" href=\"https://www.eva-info.jp/26714\">MODEROID ↗</a><p class=\"meta\">3.0</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 3.0 ›</a><a href=\"https://www.eva-info.jp/10723\">EVA INFO ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "bethany",
+          "group": "place",
+          "searchIdx": 5426,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">2.0</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 2.0 ›</a><a href=\"https://www.evangelion.jp/news/eva_apv/\">EVANGELION.JP ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "paris",
+          "group": "place",
+          "searchIdx": 5427,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">3.0+1.0</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 3.0+1.0 ›</a><a href=\"https://www.eva-info.jp/13416\">EVA INFO ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "asama",
+          "group": "place",
+          "searchIdx": 5428,
+          "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c0055c99f76053715eb8e8e1e9dc28af.webp",
+          "altKey": "imgalt.p099",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"淺間山火山口內，熔岩與下潛設備\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<p class=\"meta\">TV·10</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/episodes/#ep10\">TV ›</a><a href=\"https://www.b-ch.com/titles/466/010\">Bandai Channel · EP 10 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "matsushiro",
+          "group": "place",
+          "searchIdx": 5429,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">TV·18</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/episodes/#ep18\">TV ›</a><a href=\"https://www.b-ch.com/titles/466/018\">Bandai Channel · EP 18 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "central",
+          "group": "place",
+          "searchIdx": 5430,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">TV·11+15</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/episodes/#ep11\">TV ›</a><a href=\"https://www.b-ch.com/titles/466/011\">Bandai Channel · EP 11 ↗</a><a href=\"https://www.b-ch.com/titles/466/015\">Bandai Channel · EP 15 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "dirac",
+          "group": "place",
+          "searchIdx": 5431,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">TV·16</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/episodes/#ep16\">TV ›</a><a href=\"https://www.b-ch.com/titles/466/016\">Bandai Channel · EP 16 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "branch",
+          "group": "org",
+          "searchIdx": 5432,
+          "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-553b32c396dae8fd297fa08152d274df.webp",
+          "altKey": "imgalt.ep17c",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"TV 第 17 話：四號機事故的監測畫面上，紅色圓形區域向外擴大。\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<p class=\"meta\">TV·17</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/episodes/#ep17\">TV ›</a><a href=\"https://www.b-ch.com/titles/466/017\">Bandai Channel · EP 17 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "marduk",
+          "group": "org",
+          "searchIdx": 5433,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">TV·17</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/episodes/#ep17\">TV ›</a><a href=\"https://www.b-ch.com/titles/466/017\">Bandai Channel · EP 17 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "committee",
+          "group": "org",
+          "searchIdx": 5434,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">TV·14</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/episodes/#ep14\">TV ›</a><a href=\"https://www.b-ch.com/titles/466/014\">Bandai Channel · EP 14 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "fleet",
+          "group": "org",
+          "searchIdx": 5435,
+          "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-475e708a3127a2cbf1c9ce03522ceb0e.webp",
+          "altKey": "imgalt.ep08b",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"TV 第 8 話：紅色二號機從艦船之間躍出水面。\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<p class=\"meta\">TV·08</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/episodes/#ep08\">TV ›</a><a href=\"https://www.b-ch.com/titles/466/008\">Bandai Channel · EP 08 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "un",
+          "group": "org",
+          "searchIdx": 5436,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">TV·01</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/episodes/#ep01\">TV ›</a><a href=\"https://www.b-ch.com/titles/466/001\">Bandai Channel · EP 01 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "jhi",
+          "group": "org",
+          "searchIdx": 5437,
+          "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-27f3ff2e492787757a92e6909d1b86b1.webp",
+          "altKey": "imgalt.archive.jhi",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"JET ALONE · TV · 07\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<p class=\"meta\">TV·07</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/episodes/#ep07\">TV ›</a><a href=\"https://www.b-ch.com/titles/466/007\">Bandai Channel · EP 07 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "angel03",
+          "group": "angel",
+          "searchIdx": 5438,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">2.0</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 2.0 ›</a><a href=\"https://www.evangelion.jp/news/eva_apv/\">EVANGELION.JP ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "angel06",
+          "group": "angel",
+          "searchIdx": 5439,
+          "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d992209651864f7de0242d877e661683.webp",
+          "altKey": "imgalt.s1b",
+          "title": "",
+          "body": "<img src=\"{{image}}\" alt=\"屋島作戰的夜空下，雷天使懸在山間城市上空。\" data-i18n-alt=\"{{altKey}}\" loading=\"lazy\" decoding=\"async\"><div class=\"in\">{{heading}}<p class=\"meta\">1.0</p>",
+          "details": "<div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p><div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 1.0 ›</a><a href=\"https://www.evangelion.jp/news/eva_apv/\">EVANGELION.JP ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "angel07",
+          "group": "angel",
+          "searchIdx": 5440,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">2.0</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 2.0 ›</a><a href=\"https://www.evangelion.jp/news/eva_apv/\">EVANGELION.JP ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "angel08",
+          "group": "angel",
+          "searchIdx": 5441,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">2.0</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 2.0 ›</a><a href=\"https://www.evangelion.jp/news/eva_apv/\">EVANGELION.JP ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "angel09",
+          "group": "angel",
+          "searchIdx": 5442,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"in\">{{heading}}<p class=\"meta\">2.0</p><div class=\"articlebody\"><p class=\"spoil\"><span data-i18n=\"{{key}}.desc\"></span></p>",
+          "details": "<div class=\"chips\"><a href=\"/rebuild/\">EVANGELION 2.0 ›</a><a href=\"https://www.evangelion.jp/news/eva_apv/\">EVANGELION.JP ↗</a></div></div></div></article>"
+        }
+      ]
+    }
+  ],
+  "outro": "\n\n\n\n\n\n\n\n\n\n\n\n\n</div>\n    <div class=\"note\"><span data-i18n=\"cx.note\"></span></div>\n  </div>\n</section>\n"
+}

@@ -22,14 +22,9 @@ def load(path):
         return json.load(f)
 
 
-def content_ids(page, pattern):
-    text = open(f'{ROOT}/content/pages/{page}.ts', encoding='utf-8').read()
-    seen, out = set(), []
-    for m in re.finditer(pattern, text):
-        if m.group(1) not in seen:
-            seen.add(m.group(1))
-            out.append(m.group(1))
-    return out
+def cards(page):
+    for group in load(f'content/cards/{page}.json')['groups']:
+        yield from group['cards']
 
 
 def slugify(title):
@@ -61,18 +56,23 @@ def main():
         r = json.load(open(path, encoding='utf-8'))
         items['news'][r['id']] = r['i18n']['t'][3]
     for view in ('codex', 'glossary'):
-        for i in content_ids(view, r'id=\\"cx-([^\\"]+)\\"'):
-            items['codex'][i] = en(f'cx.{i}.name')
-    for i in content_ids('impact', r'data-i18n=\\"im\.([a-z]+\d+)\.t\\"'):
+        for card in cards(view):
+            key = card.get('key', 'cx.' + card['id'])
+            items['codex'][card['id']] = en(f'{key}.name')
+    for card in cards('impact'):
+        i = card['id']
         items['impact'][i] = en(f'im.{i}.t')
     for path in sorted(glob.glob(f'{ROOT}/data/collab/*.json')):
         r = json.load(open(path, encoding='utf-8'))
         items['collab'][r['id']] = r['i18n']['t'][3]
-    for i in content_ids('scenes', r'data-i18n=\\"(sc\d+)\.src\\"'):
+    for card in cards('scenes'):
+        i = card['id']
         items['scenes'][i] = en(f'{i}.src')
-    for i in content_ids('games', r'data-game-id=\\"([^\\"]+)\\"'):
+    for card in cards('games'):
+        i = card['id']
         items['games'][i] = i
-    for i in content_ids('people', r'id=\\"p-([a-z]+)\\"'):
+    for card in cards('people'):
+        i = card['id']
         items['people'][i] = en(f'pp.{i}.name')
 
     try:

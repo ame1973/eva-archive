@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { contentHtml } from './detail-records.mjs';
+import { contentCards } from './detail-records.mjs';
 
 // Keep the DOM order used by the random panel, scene jumps and the quiz.
 const dir = new URL('../data/i18n/', import.meta.url);
@@ -15,18 +15,15 @@ function strings(key) {
 }
 
 const scenes = [];
-const cards = contentHtml('scenes').matchAll(/<article class="scene"[\s\S]*?<\/article>/g);
-for (const [card] of cards) {
-  const id = card.match(/data-i18n="(sc\d+)\.src"/)[1];
-  const line = card.match(/<blockquote\b[^>]*>([^<]+)<\/blockquote>/)?.[1];
+for (const { id, searchIdx, spoiler, image, altKey, quote: line } of contentCards('scenes')) {
   const src = strings(id + '.src');
   const zh = strings(id + '.zh');
   scenes.push({
     id,
-    searchIdx: Number(card.match(/data-search-idx="(\d+)"/)[1]),
-    spoiler: card.includes('<p class="zh spoil">'),
-    img: card.match(/<img src="([^"]+)"/)?.[1] ?? null,
-    alt: strings(card.match(/data-i18n-alt="([^"]+)"/)[1]),
+    searchIdx,
+    spoiler,
+    img: image,
+    alt: strings(altKey),
     src,
     quote: src.map(() => line ?? ''),
     zh,

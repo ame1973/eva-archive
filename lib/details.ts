@@ -39,15 +39,10 @@ import {
   type Lang,
 } from './locale';
 import pageMeta from '../data/page-meta.json';
-import codexHtml from '../content/pages/codex';
-import glossaryHtml from '../content/pages/glossary';
-import impactHtml from '../content/pages/impact';
 import collab, { collabCardHtml } from './collab';
-import { impactDateMeta, impactDetailCardHtml } from './impact';
-import scenesHtml from '../content/pages/scenes';
+import { impactDateMeta } from './impact';
+import { cardHtml, cardKey, cardsFor, titleKey, type CardView } from './cards';
 import { musicDetails } from './music';
-import gamesHtml from '../content/pages/games';
-import peopleHtml from '../content/pages/people';
 import { slugFor } from './slugs';
 import { publishedAtOf, type EventPeriod } from './dates';
 import { EDGES } from './relationships';
@@ -118,53 +113,6 @@ function escAttr(x: string): string {
     .replace(/"/g, '&quot;');
 }
 
-/** Extract balanced elements whose opening tag matches `openRe`. */
-function extractCards(html: string, openRe: RegExp): string[] {
-  const cards: string[] = [];
-  let m: RegExpExecArray | null;
-  const re = new RegExp(openRe.source, 'g');
-  while ((m = re.exec(html)) !== null) {
-    const tag = m[1];
-    const start = m.index;
-    const tagRe = new RegExp(`<${tag}\\b[^>]*>|</${tag}>`, 'g');
-    tagRe.lastIndex = start;
-    let depth = 0;
-    let t: RegExpExecArray | null;
-    let end = -1;
-    while ((t = tagRe.exec(html)) !== null) {
-      /* Some source cards omit their closing tag (browsers auto-close
-         them); a sibling card opening at depth 1 ends this card. */
-      if (
-        depth === 1 &&
-        t.index > start &&
-        openRe.test(t[0])
-      ) {
-        end = t.index;
-        break;
-      }
-      if (t[0].startsWith('</')) {
-        depth -= 1;
-        if (depth === 0) {
-          end = tagRe.lastIndex;
-          break;
-        }
-      } else if (!t[0].endsWith('/>')) {
-        depth += 1;
-      }
-    }
-    if (end > start) {
-      cards.push(html.slice(start, end));
-      re.lastIndex = end;
-    }
-  }
-  return cards;
-}
-
-function firstImage(cardHtml: string): string | null {
-  const m = cardHtml.match(/<img[^>]+src="([^"]+)"/);
-  return m ? m[1] : null;
-}
-
 function newsItem(r: NewsRecord): DetailItem {
   return {
     section: 'news',
@@ -200,60 +148,64 @@ export function detailParent(item: DetailItem): DetailSection | 'glossary' {
   return isGlossaryItem(item) ? 'glossary' : item.section;
 }
 
-function codexItems(): DetailItem[] {
-  // Retain previously shared codex URLs for entries moved to the glossary.
-  return extractCards(codexHtml + glossaryHtml, /<(article)\b[^>]*class="cx"[^>]*>/).flatMap(
-    (card) => {
-      const idm = card.match(/\bid="cx-([^"]+)"/);
-      if (!idm) return [];
-      const id = idm[1];
-      /* Organisation/place cards key their strings without the
-         org-/place- id prefix (cx.nerv.name, not cx.org-nerv.name),
-         so take the dictionary key from the card markup itself. */
-      const keym = card.match(/data-i18n="(cx\.[a-z0-9-]+)\.name"/);
-      const key = keym ? keym[1] : `cx.${id}`;
-      return [
-        {
-          section: 'codex' as const,
-          id,
-          slug: slugFor('codex', id),
-          path: `/codex/${slugFor('codex', id)}/`,
-          titles: dictText(`${key}.name`),
-          descs: dictText(`${key}.desc`).map(stripTags),
-          group: card.match(/\bdata-kind="([^"]+)"/)?.[1],
-          image: firstImage(card),
-          html: card,
-        },
-      ];
-    },
-  );
-}
-
-function impactItems(): DetailItem[] {
-  return extractCards(
-    impactHtml,
-    /<(div)\b[^>]*class="[^"]*\bimpactcard\b[^"]*"[^>]*>/,
-  ).flatMap((card) => {
-    const km = card.match(/data-i18n="im\.([a-z]+\d+)\.t"/);
-    if (!km) return [];
-    const id = km[1];
-    return [
-      {
-        section: 'impact' as const,
-        id,
-        slug: slugFor('impact', id),
-        path: `/impact/${slugFor('impact', id)}/`,
-        titles: dictText(`im.${id}.t`),
-        descs: dictText(`im.${id}.s`).map(stripTags),
-        image: firstImage(card),
-        publishedAt: impactDateMeta(id).publishedAt ?? undefined,
-        updatedAt: impactDateMeta(id).updatedAt ?? undefined,
-        addedAt: impactDateMeta(id).addedAt ?? undefined,
-        eventPeriod: impactDateMeta(id).eventPeriod,
-        related: impactDateMeta(id).related,
-        html: impactDetailCardHtml(card, id),
-      },
-    ];
+function archiveItems(view: CardView): DetailItem[] {
+  // Entries moved to the glossary retain their original codex URLs.
+  const section = view === 'glossary' ? 'codex' : view;
+  return cardsFor(view).map((card): DetailItem => {
+    const { id, image } = card;
+    const slug = slugFor(section, id);
+    const key = cardKey(view, card);
+    const item = {
+      section, id, slug, image,
+      path: `/${section}/${slug}/`,
+      titles: dictText(titleKey(view, card)),
+      html: cardHtml(view, card, true),
+    };
+    switch (view) {
+      case 'codex':
+      case 'glossary':
+        return { ...item, group: card.group, descs: dictText(key + '.desc').map(stripTags) };
+      case 'games': {
+        const extra = dictText(key + '.extra');
+        return {
+          ...item,
+          group: card.group?.split(' ')[0],
+          descs: dictText(key + '.body').map((text, i) => text + ' · ' + extra[i]),
+        };
+      }
+      case 'impact': {
+        const dates = impactDateMeta(id);
+        return {
+          ...item,
+          descs: dictText(key + '.s').map(stripTags),
+          publishedAt: dates.publishedAt ?? undefined,
+          updatedAt: dates.updatedAt ?? undefined,
+          addedAt: dates.addedAt ?? undefined,
+          eventPeriod: dates.eventPeriod,
+          related: dates.related,
+        };
+      }
+      case 'scenes': {
+        const still = dictText(card.altKey!);
+        return {
+          ...item,
+          group: card.group,
+          org: card.person,
+          descs: dictText(key + '.ctx').map((context, index) =>
+            [still[index], stripTags(context)].filter(Boolean).join(' · '),
+          ),
+        };
+      }
+      case 'people':
+        return {
+          ...item,
+          descs: dictText(key + '.role').map(stripTags),
+          html: item.html.replace(
+            /data-i18n="pp\.dtRel">[^<]*<\/span><\/dt><dd>/,
+            (heading) => heading + characterLinks(id),
+          ),
+        };
+    }
   });
 }
 
@@ -279,33 +231,6 @@ function collabItems(): DetailItem[] {
   }));
 }
 
-function sceneItems(): DetailItem[] {
-  return extractCards(scenesHtml, /<(article)\b[^>]*class="scene"[^>]*>/).flatMap(
-    (card) => {
-      const km = card.match(/data-i18n="(sc\d+)\.src"/);
-      if (!km) return [];
-      const id = km[1];
-      const still = dictText(card.match(/data-i18n-alt="([^"]+)"/)![1]);
-      return [
-        {
-          section: 'scenes' as const,
-          id,
-          slug: slugFor('scenes', id),
-          path: `/scenes/${slugFor('scenes', id)}/`,
-          titles: dictText(`${id}.src`),
-          descs: dictText(id + '.ctx').map((context, index) =>
-            [still[index], stripTags(context)].filter(Boolean).join(' · '),
-          ),
-          group: card.match(/\bdata-arc="([^"]+)"/)?.[1],
-          org: card.match(/\bdata-person="([^"]+)"/)?.[1],
-          image: firstImage(card),
-          html: card,
-        },
-      ];
-    },
-  );
-}
-
 function characterLinks(id: string): string {
   const links = EDGES.flatMap(([a, b, label]) => {
     if (a !== id && b !== id) return [];
@@ -317,52 +242,8 @@ function characterLinks(id: string): string {
   return `<div class="relationships spoil">${links.join('')}</div>`;
 }
 
-function peopleItems(): DetailItem[] {
-  return extractCards(
-    peopleHtml,
-    /<(div)\b[^>]*class="subpanel"[^>]*id="p-[a-z]+"[^>]*>/,
-  ).flatMap((card) => {
-    const idm = card.match(/\bid="p-([a-z]+)"/);
-    if (!idm) return [];
-    const id = idm[1];
-    return [
-      {
-        section: 'people' as const,
-        id,
-        slug: slugFor('people', id),
-        path: `/people/${slugFor('people', id)}/`,
-        titles: dictText(`pp.${id}.name`),
-        descs: dictText(`pp.${id}.role`).map(stripTags),
-        image: firstImage(card),
-        html: card.replace(
-          /data-i18n="pp\.dtRel">[^<]*<\/span><\/dt><dd>/,
-          (heading) => heading + characterLinks(id),
-        ),
-      },
-    ];
-  });
-}
-
-function gameItems(): DetailItem[] {
-  return extractCards(gamesHtml, /<(article) class="gamecard"/).map((card) => {
-    const id = card.match(/data-game-id="([^"]+)"/)![1];
-    const slug = slugFor('games', id);
-    const body = dictText('games.' + id + '.body');
-    const extra = dictText('games.' + id + '.extra');
-    return {
-      section: 'games',
-      id, slug, path: `/games/${slug}/`,
-      titles: dictText('games.' + id + '.title'),
-      descs: body.map((text, i) => text + ' · ' + extra[i]),
-      group: card.match(/data-game-tags="([^ "]+)/)?.[1],
-      image: firstImage(card),
-      html: card,
-    };
-  });
-}
-
 const ALL: DetailItem[] = [
-  ...gameItems(),
+  ...archiveItems('games'),
   ...musicDetails().map(({ id, title, descriptionKey, image, group, html, qualifiers }): DetailItem => {
     const slug = slugFor('music', id);
     return {
@@ -375,11 +256,12 @@ const ALL: DetailItem[] = [
     };
   }),
   ...news.map(newsItem),
-  ...codexItems(),
-  ...impactItems(),
+  ...archiveItems('codex'),
+  ...archiveItems('glossary'),
+  ...archiveItems('impact'),
   ...collabItems(),
-  ...sceneItems(),
-  ...peopleItems(),
+  ...archiveItems('scenes'),
+  ...archiveItems('people'),
 ];
 
 /* Indexed lookups: static generation resolves every detail route

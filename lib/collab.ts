@@ -194,11 +194,11 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     .join('');
   return (
     `<div class="card trivia impactcard collabcard" data-collab-id="${esc(r.id)}" data-region="${r.regions.join(' ')}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}">` +
-    `<h3><span data-i18n="im.${r.id}.t">${esc(r.titleFallback)}</span>` +
+    `<h3><a class="cardtitlelink" href="/collab/${slugFor('collab', r.id)}/"><span data-i18n="im.${r.id}.t">${esc(r.titleFallback)}</span>` +
     (r.unconfirmed
       ? ' <span class="klabel"><span data-i18n="im.unconf">未確認</span></span>'
       : '') +
-    '</h3>' +
+    '</a></h3>' +
     imgHtml +
     `<p class="regionline">${regionTags}</p>` +
     dateLineHtml(r) +
@@ -402,16 +402,7 @@ export function collabCategoryPageHtml(
   const cards = records
     .slice((safePage - 1) * COLLAB_BATCH, safePage * COLLAB_BATCH)
     .map((r) => collabCardHtml(r))
-    .join('')
-    .replace(
-      /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
-      (_m, span, id) =>
-        `<h3><a class="cardtitlelink" href="/collab/${slugFor('collab', id)}/">${span}`,
-    )
-    .replace(
-      /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>(?:\s*<span class="(?:klabel|unconf)"><span data-i18n="im\.unconf">[^<]*<\/span><\/span>)?)<\/h3>/g,
-      '$1</a></h3>',
-    );
+    .join('');
   const pager = collabPagerHtml(cat, safePage, pages);
   return (
     `<section class="view" id="view-collab"><div class="wrap">` +

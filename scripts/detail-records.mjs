@@ -3,10 +3,7 @@
  * Enumerate every detail record from its real source — the same
  * sources lib/details.ts builds detail pages from:
  *   news/collab  data/<section>/<id>.json record files
- *   codex        content/pages/codex.ts   article.cx#cx-<id>
- *   impact       content/pages/impact.ts  im.<id>.t card titles
- *   scenes       content/pages/scenes.ts  sc<N>.src card titles
- *   people       content/pages/people.ts  div.subpanel#p-<id>
+ *   archive cards from grouped records in content/cards/*.json
  *
  * data/slugs.json is NOT a record registry: records without a slug
  * entry still get a detail page at their raw-id URL (lib/slugs.ts
@@ -28,20 +25,13 @@ function recordFileIds(section) {
     .sort();
 }
 
-/* Content partials are a single JSON-escaped string literal. */
-export function contentHtml(view) {
-  const text = fs.readFileSync(
-    path.join(root, 'content', 'pages', `${view}.ts`),
-    'utf8',
-  );
-  const m = text.match(/const html: string = ("(?:[^"\\]|\\.)*");/s);
-  if (!m) throw new Error(`content/pages/${view}.ts: html literal not found`);
-  return JSON.parse(m[1]);
+export function contentCards(view) {
+  const file = path.join(root, 'content', 'cards', `${view}.json`);
+  return JSON.parse(fs.readFileSync(file, 'utf8')).groups.flatMap((group) => group.cards);
 }
 
-function contentIds(view, re) {
-  const ids = [...contentHtml(view).matchAll(re)].map((m) => m[1]);
-  return [...new Set(ids)];
+function contentIds(view) {
+  return contentCards(view).map((card) => card.id);
 }
 
 /** Map of section -> record ids, in detail-page order. */
@@ -49,14 +39,12 @@ export function detailRecordIds() {
   const music = JSON.parse(fs.readFileSync(path.join(root, 'data', 'music.json'), 'utf8'));
   return {
     news: recordFileIds('news'),
-    codex: ['codex', 'glossary'].flatMap((view) =>
-      contentIds(view, /<article\b[^>]*class="cx"[^>]*\bid="cx-([^"]+)"/g),
-    ),
-    impact: contentIds('impact', /data-i18n="im\.([a-z]+\d+)\.t"/g),
+    codex: ['codex', 'glossary'].flatMap(contentIds),
+    impact: contentIds('impact'),
     collab: recordFileIds('collab'),
     music: [...music.albums, ...music.singles, ...music.songs].map((item) => item.id),
-    games: contentIds('games', /data-game-id="([^"]+)"/g),
-    scenes: contentIds('scenes', /data-i18n="(sc\d+)\.src"/g),
-    people: contentIds('people', /<div\b[^>]*class="subpanel"[^>]*\bid="p-([a-z]+)"/g),
+    games: contentIds('games'),
+    scenes: contentIds('scenes'),
+    people: contentIds('people'),
   };
 }

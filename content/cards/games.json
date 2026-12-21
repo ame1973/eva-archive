@@ -1,0 +1,347 @@
+{
+  "groups": [
+    {
+      "intro": "<section class=\"view\" id=\"view-games\">\n  <div class=\"wrap\">\n    <h2><span data-i18n=\"h.games\"></span></h2>\n    <p class=\"lead\"><span data-i18n=\"games.lead\"></span></p>\n    <div class=\"chips\"><a href=\"/collab/games/\"><span data-i18n=\"seg.coGames\"></span> · <span data-i18n=\"games.crosslink\"></span> ›</a></div><div class=\"seg gamefilters\"><button type=\"button\" aria-pressed=\"true\" data-gamefilter=\"all\"><span data-i18n=\"ui.all\"></span></button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"PS\">PS</button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"PS2\">PS2</button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"PSP\">PSP</button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"PS3\">PS3</button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"PS4\">PS4</button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"Vita\">PS Vita</button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"DS\">DS</button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"Saturn\">Saturn</button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"VR\">VR</button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"original\"><span data-i18n=\"games.original\"></span></button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"crossover\"><span data-i18n=\"games.crossover\"></span></button><button type=\"button\" aria-pressed=\"false\" data-gamefilter=\"simulator\"><span data-i18n=\"games.simulator\"></span></button></div><div class=\"gamegrid\">\n",
+      "cards": [
+        {
+          "id": "saturn",
+          "group": "original Saturn",
+          "searchIdx": 5521,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"gamecopy\"><div class=\"gameplatform\">Sega Saturn</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"1996-03-01\">1996-03-01</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.sega.jp/history/hard/segasaturn/software.html/\">sega.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "second-impression",
+          "group": "original Saturn",
+          "searchIdx": 5522,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"gamecopy\"><div class=\"gameplatform\">Sega Saturn</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"1997-03-07\">1997-03-07</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.sega.jp/history/hard/segasaturn/software.html/\">sega.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "digital-card-library",
+          "group": "original Saturn",
+          "searchIdx": 5533,
+          "image": null,
+          "title": "",
+          "body": "<div class=\"gamecopy\"><div class=\"gameplatform\">Sega Saturn</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"1997-09-25\">1997-09-25</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.sega.jp/history/hard/segasaturn/software.html/\">sega.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-f",
+          "group": "crossover PS",
+          "searchIdx": 5553,
+          "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a016e555bac014b017f2f843c16ba15e.webp",
+          "altKey": "games.srw-f.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PlayStation</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"1998-12-10\">1998-12-10</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-f-final",
+          "group": "crossover PS",
+          "searchIdx": 5552,
+          "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d76272f98fb36b74d78f7a671e79c89d.webp",
+          "altKey": "games.srw-f-final.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PlayStation</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"1999-04-15\">1999-04-15</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-alpha",
+          "group": "crossover PS",
+          "searchIdx": 5551,
+          "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a9577b0e846cbceac2bd4d6b24469c9e.webp",
+          "altKey": "games.srw-alpha.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PlayStation</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2000-05-25\">2000-05-25</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-scramble-commander",
+          "group": "crossover PS2",
+          "searchIdx": 5550,
+          "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-51cf9160749966b9f8a64ab4242cda3f.webp",
+          "altKey": "games.srw-scramble-commander.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2003-11-06\">2003-11-06</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "eva-2",
+          "group": "original PS2",
+          "searchIdx": 5534,
+          "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c2aeca7b2841569279a0d255b2d22c3e.webp",
+          "altKey": "games.eva-2.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"><figcaption><span data-i18n=\"games.scene\"></span></figcaption></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2003-11-20\">2003-11-20</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.alfasystem.net/game/eva2/\">alfasystem.net ↗</a><a href=\"https://www.alfasystem.net/game/eva2/product_introduction.html\">Alfa System · GAME ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-mx",
+          "group": "crossover PS2",
+          "searchIdx": 5549,
+          "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c4cef30ac96c64a43f548df1e53c3f3d.webp",
+          "altKey": "games.srw-mx.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2004-05-27\">2004-05-27</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-alpha-3",
+          "group": "crossover PS2",
+          "searchIdx": 5548,
+          "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-38342300f2504e75ced0ba1d778279b8.webp",
+          "altKey": "games.srw-alpha-3.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2005-07-28\">2005-07-28</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-mx-portable",
+          "group": "crossover PSP",
+          "searchIdx": 5547,
+          "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-ceb6b54619228985bebacda88388d5ef.webp",
+          "altKey": "games.srw-mx-portable.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PSP</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2005-12-29\">2005-12-29</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "another-cases",
+          "group": "original PSP",
+          "searchIdx": 5535,
+          "image": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9c99db28e43b2d8eae10f8f5db336a46.webp",
+          "altKey": "games.another-cases.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"><figcaption><span data-i18n=\"games.guide\"></span></figcaption></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PSP</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2006-04-27\">2006-04-27</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.alfasystem.net/smart/product.html\">alfasystem.net ↗</a><a href=\"https://www.kadokawa.co.jp/product/200603000465/\">kadokawa.co.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "second-impact",
+          "group": "simulator PS2",
+          "searchIdx": 5540,
+          "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-200e7026cf902a624c155f19e6d8f25f.webp",
+          "altKey": "games.second-impact.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2006-06-08\">2006-06-08</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.simulator\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.d3p.co.jp/cs/?pl=2\">d3p.co.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "value-of-miracles",
+          "group": "simulator PS2",
+          "searchIdx": 5541,
+          "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ab8f402be6854f8b19c91cc1b0840042.webp",
+          "altKey": "games.value-of-miracles.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2007-06-07\">2007-06-07</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.simulator\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.d3p.co.jp/cs/?pl=2\">d3p.co.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "magokoro",
+          "group": "simulator PS2",
+          "searchIdx": 5542,
+          "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-87a30f18dedf554d21394b8e6456fa1d.webp",
+          "altKey": "games.magokoro.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2007-09-27\">2007-09-27</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.simulator\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.d3p.co.jp/cs/?pl=2\">d3p.co.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "angels-return",
+          "group": "simulator PS2",
+          "searchIdx": 5543,
+          "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-abe7b23d379175641b8c5f5acf8bfaea.webp",
+          "altKey": "games.angels-return.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2008-06-26\">2008-06-26</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.simulator\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.d3p.co.jp/cs/?pl=2\">d3p.co.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "petit-eva",
+          "group": "original DS",
+          "searchIdx": 5561,
+          "image": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-90c04ab9676f415b4dc6b86edab3cd6e.webp",
+          "altKey": "games.petit-eva.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">Nintendo DS</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2008-03-20\">2008-03-20</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.nintendo.co.jp/ds/software/cpej/index.html\">Nintendo ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "ayanami-ds",
+          "group": "original DS",
+          "searchIdx": 5536,
+          "image": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6e7fa9c85eb1fc5704f706915f100f64.webp",
+          "altKey": "games.ayanami-ds.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">Nintendo DS</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2008-08-28\">2008-08-28</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.nintendo.co.jp/ds/software/coij/index.html\">nintendo.co.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "promised-time",
+          "group": "simulator PS2",
+          "searchIdx": 5544,
+          "image": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b9e554b36f3ef310be7a8c02759a90db.webp",
+          "altKey": "games.promised-time.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2008-12-18\">2008-12-18</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.simulator\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.d3p.co.jp/cs/?pl=2\">d3p.co.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "evangelion-jo",
+          "group": "original PS2 PSP",
+          "searchIdx": 5537,
+          "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-55cf2035cc023617139b6bc88ef86fd6.webp",
+          "altKey": "games.evangelion-jo.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2 · PSP</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.announcement\"></span> <time datetime=\"2009-04-03\">2009-04-03</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.evangelion.jp/2_0/news/info_bn_list.html\">EVA · 2009-04-03 ↗</a><a href=\"https://www.evangelion.jp/2_0/link.html\">evangelion.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "last-messenger",
+          "group": "simulator PS2",
+          "searchIdx": 5545,
+          "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f4dfa523d5c49c11716f7a46fd4ff1be.webp",
+          "altKey": "games.last-messenger.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS2</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2009-07-30\">2009-07-30</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.simulator\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.d3p.co.jp/cs/?pl=2\">d3p.co.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-l",
+          "group": "crossover DS",
+          "searchIdx": 5560,
+          "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0aa790ffbe1184ef0b5d3ab9de85fbc2.webp",
+          "altKey": "games.srw-l.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">Nintendo DS</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2010-11-25\">2010-11-25</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "sound-impact",
+          "group": "original PSP",
+          "searchIdx": 5538,
+          "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2f632a862113b46d179234c9eef4f8f9.webp",
+          "altKey": "games.sound-impact.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"><figcaption><span data-i18n=\"games.lite\"></span></figcaption></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PSP</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2011-09-29\">2011-09-29</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.eva-info.jp/361\">eva-info.jp ↗</a><a href=\"https://www.evangelion.jp/2_0/news/det_11176.html\">EVA · Lite ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "pachige-max",
+          "group": "simulator PS3",
+          "searchIdx": 5546,
+          "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8fba7d5c8c9982a761480d1bd2df243e.webp",
+          "altKey": "games.pachige-max.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS3</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.planned\"></span> <time datetime=\"2012-09-06\">2012-09-06</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.simulator\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.tsuburaya-fields.co.jp/ir/j/files/press/2012/press_20120525a.pdf\">tsuburaya-fields.co.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-card-chronicle",
+          "group": "crossover",
+          "searchIdx": 5559,
+          "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a4d43ce502cfd6f556d71d641b75f12d.webp",
+          "altKey": "games.srw-card-chronicle.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">Mobage</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2012-09-13\">2012-09-13</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-z3-jigoku",
+          "group": "crossover PS3 Vita",
+          "searchIdx": 5558,
+          "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cdc338171a7fa9654b07814c62510fa9.webp",
+          "altKey": "games.srw-z3-jigoku.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS3 · PS Vita</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2014-04-10\">2014-04-10</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-z3-tengoku",
+          "group": "crossover PS3 Vita",
+          "searchIdx": 5557,
+          "image": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-94c6a63803d781a779defbb154e325a8.webp",
+          "altKey": "games.srw-z3-tengoku.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS3 · PS Vita</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2015-04-02\">2015-04-02</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-x-omega",
+          "group": "crossover",
+          "searchIdx": 5556,
+          "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a8a291564aa58681fba7755b249ca3da.webp",
+          "altKey": "games.srw-x-omega.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">App Store · Google Play</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2015-10-05\">2015-10-05</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-v",
+          "group": "crossover PS4 Vita",
+          "searchIdx": 5555,
+          "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-074158db89889fc010cf71295d0d06a5.webp",
+          "altKey": "games.srw-v.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS4 · PS Vita</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2017-02-23\">2017-02-23</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a><a href=\"https://srw-v.suparobo.jp/spec/\">SRW V · SPEC ↗</a><a href=\"https://srw-v.suparobo.jp/character/17.php\">SRW V · EVA ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "throne-of-souls",
+          "group": "original VR",
+          "searchIdx": 5562,
+          "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-255b0c9e8a0317b6b1cb75fece797dee.webp",
+          "altKey": "games.throne-of-souls.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">VR ZONE SHINJUKU</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.announcement\"></span> <time datetime=\"2017-05-16\">2017-05-16</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.eva-info.jp/2822\">EVA INFO ↗</a><a href=\"https://www.eva-info.jp/3622\">Mark.06 ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "city-shrouded-in-shadow",
+          "group": "crossover PS4",
+          "searchIdx": 5539,
+          "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ed1493c91057147f22ef250591afa7a2.webp",
+          "altKey": "games.city-shrouded-in-shadow.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"><figcaption><span data-i18n=\"games.scene\"></span></figcaption></figure><div class=\"gamecopy\"><div class=\"gameplatform\">PS4</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.announcement\"></span> <time datetime=\"2017-10-19\">2017-10-19</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.eva-info.jp/3374\">eva-info.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "srw-dd",
+          "group": "crossover",
+          "searchIdx": 5554,
+          "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-822905d0ecf1580532328fa305c3c8d6.webp",
+          "altKey": "games.srw-dd.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">App Store · Google Play</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.release\"></span> <time datetime=\"2019-08-21\">2019-08-21</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.crossover\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.suparobo.jp/srw_lineup\">SRW · LINE UP ↗</a><a href=\"https://www.suparobo.jp/search\">SRW SEARCH ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "battlefields",
+          "group": "original",
+          "searchIdx": 5524,
+          "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7d346fb9fd15573d198551b0c8b19bfd.webp",
+          "altKey": "games.battlefields.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">iOS · Android</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.update\"></span> <time datetime=\"2020-07-30\">2020-07-30</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.eva-info.jp/9920\">eva-info.jp ↗</a></div></div></div></article>"
+        },
+        {
+          "id": "pixelity-xr",
+          "group": "original XR",
+          "searchIdx": 5525,
+          "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-38fea9c81ec61590287b1501dc815350.webp",
+          "altKey": "games.pixelity-xr.title",
+          "title": "",
+          "body": "<figure><img src=\"{{image}}\" loading=\"lazy\" decoding=\"async\" data-i18n-alt=\"{{altKey}}\" alt=\"\"></figure><div class=\"gamecopy\"><div class=\"gameplatform\">XR</div>{{heading}}<p class=\"gamedate\"><span data-i18n=\"games.announcement\"></span> <time datetime=\"2025-02-21\">2025-02-21</time></p><p><span data-i18n=\"{{key}}.body\"></span></p><div class=\"gamedata\"><div class=\"klabel\"><span data-i18n=\"games.original\"></span></div><p><span data-i18n=\"{{key}}.extra\"></span></p>",
+          "details": "<div class=\"gamesources\"><span data-i18n=\"sub.sources\"></span><a href=\"https://www.eva-info.jp/23364\">eva-info.jp ↗</a><a href=\"https://prtimes.jp/main/html/rd/p/000000010.000154840.html\">Pixelity ↗</a></div></div></div></article>"
+        }
+      ]
+    }
+  ],
+  "outro": "\n</div></div></section>\n"
+}

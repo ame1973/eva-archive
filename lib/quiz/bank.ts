@@ -1,6 +1,6 @@
 /** Build one locale at a time. Only the resulting JSON reaches the browser. */
-import codex from '../../content/pages/codex';
-import portraits from '../../content/pages/people';
+import codex from '../../content/cards/codex.json';
+import portraits from '../../content/cards/people.json';
 import original from '../../data/quiz.json';
 import scenes from '../../data/scenes.json';
 import music from '../../data/music.json';
@@ -24,10 +24,11 @@ function plain(value: string) {
 
 // Use the same reviewed cover as the archive, including CDN migrations.
 const covers = new Map<string, string>();
-for (const article of (codex + portraits).split('<article ')) {
-  const key = article.match(/data-i18n="(?:pp|cx)\.([\w-]+)\.name"/)?.[1];
-  const image = article.match(/<img src="([^"]+)"/)?.[1];
-  if (key && image) covers.set(key, image);
+for (const group of [...codex.groups, ...portraits.groups]) {
+  for (const card of group.cards) {
+    const key = 'key' in card && card.key ? card.key.split('.').at(-1)! : card.id;
+    if (card.image) covers.set(key, card.image);
+  }
 }
 
 export function buildQuiz(lang: Lang): QuizData {

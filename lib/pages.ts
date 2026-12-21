@@ -6,7 +6,7 @@
  */
 import { newsPageHtml } from './news';
 import { collabPageHtml } from './collab';
-import { injectImpactDates, stripImpactSources } from './impact';
+import { cardPageHtml } from './cards';
 import { uncroppedCardImages } from './card-images';
 import { musicPageHtml } from './music';
 import pageMeta from '../data/page-meta.json';
@@ -19,7 +19,6 @@ import {
   siteName,
 } from './seo';
 import { localizeHtml } from './localize';
-import { slugFor } from './slugs';
 import type { EvaMetadata } from './metadata';
 import {
   DEFAULT_LANG,
@@ -40,96 +39,25 @@ import story from '../content/pages/story';
 import episodes from '../content/pages/episodes';
 import rebuild from '../content/pages/rebuild';
 import watch from '../content/pages/watch';
-import codex from '../content/pages/codex';
-import people from '../content/pages/people';
-import scenes from '../content/pages/scenes';
 import music from '../content/pages/music';
 import quiz from '../content/pages/quiz';
-import glossary from '../content/pages/glossary';
 import versions from '../content/pages/versions';
 import interval from '../content/pages/interval';
 import timeline from '../content/pages/timeline';
 import series from '../content/pages/series';
 import publications from '../content/pages/publications';
-import games from '../content/pages/games';
 import questions from '../content/pages/questions';
 import analysis from '../content/pages/analysis';
 import symbols from '../content/pages/symbols';
 import pilgrimage from '../content/pages/pilgrimage';
 import anno from '../content/pages/anno';
 import manga from '../content/pages/manga';
-import impact from '../content/pages/impact';
 import collabSkeleton from '../content/pages/collab';
 import behind from '../content/pages/behind';
 import sources from '../content/pages/sources';
 
 export interface PageContent {
   html: string;
-}
-
-/** Wrap card titles in links to their independent detail pages
- *  (build-time, so crawlers and no-JS readers get them too). */
-function linkifyTitles(view: string, html: string): string {
-  switch (view) {
-    case 'games':
-      return html.replace(/<article class="gamecard" data-game-id="([^"]+)"[\s\S]*?<\/article>/g,
-        (card, id) => card
-          .replace(/<div class="gamesources">[\s\S]*$/, '</div></div></article>')
-          .replace('<h3>', `<h3><a class="cardtitlelink" href="/games/${slugFor('games', id)}/">`)
-          .replace('</h3>', '</a></h3>'),
-      );
-    case 'codex':
-      // Text-only cards need their synopsis in place of an illustration.
-      return html.replace(/<article class="cx"[\s\S]*?<\/article>/g, (card) => {
-        if (!card.includes('<img ')) return card.replace(/<div class="chips">[\s\S]*$/, '</div></div></article>');
-        return card.replace(/<div class="articlebody">[\s\S]*$/, '</div></article>');
-      }).replace(
-        /<h3>(<span data-i18n="cx\.([a-z0-9-]+)\.name">)/g,
-        (_m, span, id) => `<h3><a class="cardtitlelink" href="/codex/${slugFor('codex', id)}/">${span}`,
-      ).replace(
-        /(<span data-i18n="cx\.[a-z0-9-]+\.name">[^<]*<\/span>)<\/h3>/g,
-        '$1</a></h3>',
-      );
-    case 'impact':
-      return html.replace(
-        /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
-        (_m, span, id) => `<h3><a class="cardtitlelink" href="/impact/${slugFor('impact', id)}/">${span}`,
-      ).replace(
-        // Some titles carry an unconfirmed badge after the title
-        // span; the link must close after it, not be left open.
-        /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>(?:\s*<span class="(?:klabel|unconf)"><span data-i18n="im\.unconf">[^<]*<\/span><\/span>)?)<\/h3>/g,
-        '$1</a></h3>',
-      );
-    case 'collab':
-      return html.replace(
-        /<h3>(<span data-i18n="im\.([a-z]+\d+)\.t">)/g,
-        (_m, span, id) => `<h3><a class="cardtitlelink" href="/collab/${slugFor('collab', id)}/">${span}`,
-      ).replace(
-        /(<span data-i18n="im\.[a-z]+\d+\.t">[^<]*<\/span>(?:\s*<span class="(?:klabel|unconf)"><span data-i18n="im\.unconf">[^<]*<\/span><\/span>)?)<\/h3>/g,
-        '$1</a></h3>',
-      );
-    case 'people':
-      return html.replace(
-        /<dl>[\s\S]*?<\/article>/g,
-        '</div></article>',
-      ).replace(
-        /<h3>(<span data-i18n="pp\.([a-z]+)\.name">)/g,
-        (_m, span, id) => `<h3><a class="cardtitlelink" href="/people/${slugFor('people', id)}/">${span}`,
-      ).replace(
-        /(<span data-i18n="pp\.[a-z]+\.name">[^<]*<\/span>)<\/h3>/g,
-        '$1</a></h3>',
-      );
-    case 'scenes':
-      return html.replace(
-        /<p class="src">(<span data-i18n="(sc\d+)\.src">)/g,
-        (_m, span, id) => `<p class="src"><a class="cardtitlelink" href="/scenes/${slugFor('scenes', id)}/">${span}`,
-      ).replace(
-        /(<span data-i18n="sc\d+\.src">[^<]*<\/span>)<\/p>/g,
-        '$1</a></p>',
-      );
-    default:
-      return html;
-  }
 }
 
 /** Cross-view goto controls in content partials are real links:
@@ -168,18 +96,18 @@ const PAGES: Record<string, (variant?: number) => PageContent> = {
   episodes: () => ({ html: episodes }),
   rebuild: () => ({ html: rebuild }),
   watch: () => ({ html: watch }),
-  codex: () => ({ html: linkifyTitles('codex', codex) }),
-  people: () => ({ html: linkifyTitles('people', people) }),
-  scenes: () => ({ html: linkifyTitles('scenes', scenes) }),
+  codex: () => ({ html: cardPageHtml('codex') }),
+  people: () => ({ html: cardPageHtml('people') }),
+  scenes: () => ({ html: cardPageHtml('scenes') }),
   music: () => ({ html: musicPageHtml(music) }),
   quiz: () => ({ html: quiz }),
-  glossary: () => ({ html: glossary }),
+  glossary: () => ({ html: cardPageHtml('glossary') }),
   versions: () => ({ html: versions }),
   interval: () => ({ html: interval }),
   timeline: () => ({ html: timeline }),
   series: () => ({ html: series }),
   publications: () => ({ html: publications }),
-  games: () => ({ html: linkifyTitles('games', games) }),
+  games: () => ({ html: cardPageHtml('games') }),
   questions: () => ({ html: questions }),
   analysis: () => ({ html: analysis }),
   symbols: () => ({ html: symbols }),
@@ -188,9 +116,9 @@ const PAGES: Record<string, (variant?: number) => PageContent> = {
   manga: () => ({ html: manga }),
   /* List cards show no sources; detail pages do (2026-12-16). */
   impact: () => ({
-    html: stripImpactSources(injectImpactDates(linkifyTitles('impact', impact))),
+    html: cardPageHtml('impact'),
   }),
-  collab: () => ({ html: linkifyTitles('collab', collabPageHtml(collabSkeleton)) }),
+  collab: () => ({ html: collabPageHtml(collabSkeleton) }),
   behind: () => ({ html: behind }),
   sources: () => ({ html: sources }),
 };

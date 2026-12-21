@@ -1,7 +1,7 @@
 /**
  * Impact-card date metadata: data/impact-meta.json maps each
  * evidence-card id (im.<id>.* in data/i18n/impact.json, cards in
- * content/pages/impact.ts) to its publishedAt (earliest source
+ * content/cards/impact.json) to its publishedAt (earliest source
  * publication date, null = unconfirmed), releaseAt (single-day
  * release date, absent/null when none), eventPeriod (the period
  * the impact evidence itself spans, shown separately) and sources
@@ -41,12 +41,8 @@ export function impactDateMeta(id: string): ImpactDateMeta {
  *  strip figure with --img so CSS can fill the letterbox around the
  *  uncropped image with a blurred copy of itself (base.css, same
  *  treatment as news/collab cards). */
-export function injectImpactDates(html: string): string {
-  return html
-    .replace(
-      /(<h3>(?:<a class="cardtitlelink"[^>]*>)?<span data-i18n="im\.([a-z]+\d+)\.t">[\s\S]*?<\/h3>)/g,
-      (whole, _h3, id: string) => whole + dateLineHtml(impactDateMeta(id)),
-    )
+function withDate(html: string, id: string): string {
+  return html.replace('</h3>', () => '</h3>' + dateLineHtml(impactDateMeta(id)))
     .replace(
       /<div class="imgstrip"><figure><img src="([^"]+)"/g,
       (_m, src: string) =>
@@ -74,7 +70,9 @@ export function stripImpactSources(html: string): string {
   );
 }
 
-export function impactDetailCardHtml(card: string, id: string): string {
+export function impactCardHtml(card: string, id: string, detail: boolean): string {
+  const stripped = stripImpactSources(card);
+  if (!detail) return withDate(stripped, id);
   const meta = impactDateMeta(id);
   const sources = meta.sources.length
     ? '<div class="offlinks">' +
@@ -86,10 +84,9 @@ export function impactDetailCardHtml(card: string, id: string): string {
         .join('') +
       '</div>'
     : '';
-  const stripped = stripImpactSources(card);
   /* Insert before the card's final closing tag when possible. */
   const withSources = sources
     ? stripped.replace(/<\/div>\s*$/, `${sources}</div>`)
     : stripped;
-  return injectImpactDates(withSources);
+  return withDate(withSources, id);
 }
