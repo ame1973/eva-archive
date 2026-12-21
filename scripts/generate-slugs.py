@@ -80,9 +80,11 @@ def main():
     except FileNotFoundError:
         existing = {}
 
+    retired = {entry['slug'] for entry in load('data/news-merges.json').values()}
     out = {}
     for section, titles in items.items():
-        used, slugs = set(), {}
+        used = retired.copy() if section == 'news' else set()
+        slugs = {}
         for i, title in titles.items():
             slug = existing.get(section, {}).get(i) or slugify(title)
             base, n = slug, 2

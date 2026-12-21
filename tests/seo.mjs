@@ -71,8 +71,32 @@ export function inspectPage(file, route, lang) {
   }
 }
 
+function verifyMergedNews(root, langs) {
+  const merges = JSON.parse(fs.readFileSync('data/news-merges.json', 'utf8'));
+  const { news } = JSON.parse(fs.readFileSync('data/slugs.json', 'utf8'));
+  const { codes } = JSON.parse(fs.readFileSync('data/shortlinks.json', 'utf8'));
+  const byKey = new Map(Object.entries(codes).map(([code, key]) => [key, code]));
+  function check(from, to) {
+    const html = fs.readFileSync(path.join(root, from, 'index.html'), 'utf8');
+    assert(html.includes('content="0;url=' + to + '"'), from);
+    assert(html.includes('href="' + site + to + '"'), from);
+    assert(pages.has(site + to), to);
+  }
+  for (const [id, { slug, target }] of Object.entries(merges)) {
+    const dest = '/news/' + (news[target] ?? target) + '/';
+    for (const lang of [...langs, 'yue']) {
+      const prefix = lang === 'en' ? '' : '/' + lang;
+      check(prefix + '/news/' + slug, (lang === 'yue' ? '/zh-Hant' : prefix) + dest);
+    }
+    const code = byKey.get('news:' + id);
+    assert(code, id);
+    check('/s/' + code, dest);
+  }
+}
+
 export async function verifyPages(root, langs) {
   verifyReachability(pages, langs, site);
+  verifyMergedNews(root, langs);
   for (const [url, { lang, alternates }] of pages) {
     for (const locale of langs) {
       const other = pages.get(alternates.get(locale));

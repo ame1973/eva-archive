@@ -258,7 +258,12 @@ const recordIds = {
   impact: new Set(Object.keys(impactMeta)),
 };
 const merges = read(path.join(root, 'data/news-merges.json'));
-for (const [id, { target }] of Object.entries(merges)) {
+const retiredSlugs = new Set();
+for (const [id, { target, slug }] of Object.entries(merges)) {
+  if (typeof slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || retiredSlugs.has(slug)) {
+    errors.push('Invalid or duplicate retired news slug: ' + id);
+  }
+  retiredSlugs.add(slug);
   if (recordIds.news.has(id) || !recordIds.news.has(target)) errors.push('Invalid news merge: ' + id);
 }
 function checkRelated(file, section, r) {
@@ -325,6 +330,9 @@ const newsPos = read(path.join(root,'data','news-search-idx.json'));
   }
 }
 const slugs = read(path.join(root,'data','slugs.json'));
+for (const id of recordIds.news) {
+  if (retiredSlugs.has(slugs.news[id] ?? id)) errors.push('Retired news slug reused by ' + id);
+}
 for (const [section, map] of Object.entries(slugs)) {
   const seen = new Map();
   for (const [id, slug] of Object.entries(map)) {
