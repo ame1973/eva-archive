@@ -176,7 +176,17 @@ function checkEventFields(file, r, { allow }) {
   if (r.eventStatus != null && !EVENT_STATUSES.includes(r.eventStatus))
     errors.push(`${file}: eventStatus must be one of ${EVENT_STATUSES.join('/')}`);
 }
+const newsBodies = new Map();
+const newsSources = new Map();
 for (const {file,id,r} of records('news')) {
+  const body = JSON.stringify(r.i18n?.full?.filter((_, index) => index !== 1));
+  if (body && newsBodies.has(body)) errors.push(file + ': duplicate article body with ' + newsBodies.get(body));
+  newsBodies.set(body, id);
+  for (const source of r.sources ?? []) {
+    const key = JSON.stringify([source.href, r.i18n?.t?.[3], r.publishedAt]);
+    if (newsSources.has(key) && newsSources.get(key) !== id) errors.push(file + ': repeated source and headline with ' + newsSources.get(key));
+    newsSources.set(key, id);
+  }
   if (r.id !== id) errors.push(`${file}: id mismatch`);
   checkNoInternalFields(file, r);
   checkEventFields(file, r, { allow: true });
@@ -247,6 +257,10 @@ const recordIds = {
   collab: new Set(records('collab').map(({id}) => id)),
   impact: new Set(Object.keys(impactMeta)),
 };
+const merges = read(path.join(root, 'data/news-merges.json'));
+for (const [id, { target }] of Object.entries(merges)) {
+  if (recordIds.news.has(id) || !recordIds.news.has(target)) errors.push('Invalid news merge: ' + id);
+}
 function checkRelated(file, section, r) {
   if (r.related == null) return;
   if (!Array.isArray(r.related)) { errors.push(`${file}: related must be an array`); return; }

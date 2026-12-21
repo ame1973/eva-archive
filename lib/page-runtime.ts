@@ -81,13 +81,23 @@ let sceneArc = 'all';
 let lastRandom = -1;
 let randomBusy = false;
 let sceneBag: number[] = [];
+import newsMerges from '../data/news-merges.json';
+
+const mergedBookmarks = new Map(Object.entries(newsMerges).map(([id, { target }]) =>
+  ['news:' + id, 'news:' + target] as const,
+));
+
+export function currentBookmark(id: string): string {
+  return mergedBookmarks.get(id) ?? id;
+}
+
 export const BM_KEY = 'eva-bookmarks-v1';
 export function loadBookmarks(): string[] {
   try {
     const raw = localStorage.getItem(BM_KEY);
     const parsed = raw ? JSON.parse(raw) : [];
     if (!Array.isArray(parsed)) return [];
-    return [...new Set(parsed.filter((id): id is string => typeof id === 'string'))];
+    return [...new Set(parsed.filter((id): id is string => typeof id === 'string').map(currentBookmark))];
   } catch {
     return [];
   }

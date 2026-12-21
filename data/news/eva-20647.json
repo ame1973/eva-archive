@@ -8,6 +8,11 @@
       "href": "https://www.eva-info.jp/20647",
       "label": "EVA INFO JP",
       "publishedAt": "2023-10-20"
+    },
+    {
+      "href": "https://weibo.com/3173412402/NoKe4xerp",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2023-10-20"
     }
   ],
   "category": "goods",
@@ -15,7 +20,7 @@
     "jp",
     "cn"
   ],
-  "search": "HELLO GOOD SMILE 碇真嗣 碇シンジ 渚薰 渚カヲル 校服 制服Ver コヤマシゲト NEQ |cat.news",
+  "search": "HELLO GOOD SMILE 碇真嗣 碇シンジ 渚薰 渚カヲル 校服 制服Ver コヤマシゲト NEQ 微博 |cat.news",
   "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4d7802c02af0dfce774d8bea74638c7d.webp",
   "link": "https://www.eva-info.jp/20647",
   "source": "EVA INFO JP",
@@ -129,11 +134,20 @@
       "카오루 교복 버전 사선",
       "Kaworu uniforme en ángulo",
       "Kaworu uniforme en angle"
+    ],
+    "weiboCover": [
+      "HELLO! GOOD SMILE 碇真嗣、渚薰校服版各1,500日圓，先行中國10月、日本11月發售",
+      "HELLO! GOOD SMILE 碇真嗣、渚薰校服版各1,500日圓，先行中國10月、日本11月發售",
+      "HELLO! GOOD SMILE 碇真嗣、渚薰校服版各1,500日圆，先行中国10月、日本11月发售",
+      "HELLO! GOOD SMILE Shinji and Kaworu school uniforms ¥1,500 each, China October then Japan November 2023",
+      "HELLO! GOOD SMILE碇シンジ・渚カヲル制服Ver.各1,500円、中国10月先行・日本11月発売",
+      "HELLO! GOOD SMILE 신지·카오루 교복 버전 각 1,500엔, 중국 10월 선행·일본 11월 발매",
+      "HELLO! GOOD SMILE Shinji y Kaworu uniforme escolar, 1.500 yenes, China octubre y Japón noviembre 2023",
+      "HELLO! GOOD SMILE Shinji et Kaworu uniformes scolaires, 1 500 yens, Chine octobre puis Japon novembre 2023"
     ]
   },
   "related": [
-    "collab:b180",
-    "news:weibo-hello-good-smile-school-uniform-20231020"
+    "collab:b180"
   ],
   "images": [
     {
@@ -151,11 +165,32 @@
     {
       "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f34292d8d4b50f46b7139486f68be69a.webp",
       "altKey": "gal4"
+    },
+    {
+      "src": "assets/images/img-3756a644e8.webp",
+      "altKey": "weiboCover"
+    },
+    {
+      "src": "assets/images/img-9f9a5f99c3.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "assets/images/img-3684d027cd.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "assets/images/img-971ee3d5fe.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "assets/images/img-f51989217a.webp",
+      "altKey": "gal4"
     }
   ],
   "coverage": {
-    "sourceImages": 5,
-    "detailsChecked": true
+    "sourceImages": 10,
+    "detailsChecked": true,
+    "imagesOmitted": "image-drop-evidence: merged weibo-hello-good-smile-school-uniform-20231020 (https://weibo.com/3173412402/NoKe4xerp) on 2026-12-22. Compared both archive pages, including og:image, header and body galleries. All distinct record images retained."
   },
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -3,7 +3,7 @@ import { localizedPath, langIndex } from './locale';
 import { fetchDataJson } from './data-base';
 import { thumbUrl } from './cdn-image';
 import { DOWNLOAD_SVG } from './icons';
-import { BM_KEY, ensureBookmarkIds, isKnownBookmark, loadBookmarks } from './page-runtime';
+import { BM_KEY, currentBookmark, ensureBookmarkIds, isKnownBookmark, loadBookmarks } from './page-runtime';
 
 type BookmarkKind = 'people' | 'scenes' | 'episodes' | 'news' | 'collab';
 
@@ -438,7 +438,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
         (id): id is string => typeof id === 'string',
       );
       await ensureBookmarkIds();
-      const valid = [...new Set(incoming)].filter(isKnownBookmark);
+      const valid = [...new Set(incoming.map(currentBookmark))].filter(isKnownBookmark);
       const added = valid.filter((id) => !saved.includes(id));
       const skipped = raw.length - added.length;
       if (!added.length) {

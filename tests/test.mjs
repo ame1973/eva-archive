@@ -68,6 +68,7 @@ const prefix = (lang) => (lang === 'en' ? '' : `${lang}/`);
 
 /* ---- walk dist once: classify every index.html ---- */
 const realDetail = {}; // `${lang}:${section}` -> count (full pages)
+const merges = JSON.parse(fs.readFileSync('data/news-merges.json', 'utf8'));
 const stubCount = {}; // lang -> redirect stubs
 let htmlFiles = 0;
 const walk = (dir, rel) => {
@@ -145,7 +146,7 @@ for (const lang of LANGS) {
         (section === 'news' ? ' (incl. pagination)' : ''),
     );
   }
-  ok((stubCount[lang] ?? 0) === 0, `${lang} no legacy redirect stubs ${stubCount[lang] ?? 0}`);
+  ok((stubCount[lang] ?? 0) === Object.keys(merges).length, `${lang} only merged news redirects ${stubCount[lang] ?? 0}`);
 }
 const expectedPages =
   VIEWS.length * LANGS.length + detailTotal * LANGS.length + NEWS_PAGES * LANGS.length;
