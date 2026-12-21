@@ -1496,10 +1496,10 @@ for (const lang of LANGS) {
       !clientSrc.includes('function renderLightbox'),
     'search and lightbox lazy-loaded behind thin triggers',
   );
-  const pageRuntimeSrc = fs.readFileSync('lib/page-runtime.ts', 'utf8');
+  const bookmarkStorage = fs.readFileSync('lib/bookmarks/storage.ts', 'utf8');
   ok(
-    !pageRuntimeSrc.includes('bookmark-ids.json') &&
-      pageRuntimeSrc.includes("fetchDataJson<string[]>('bookmarks/ids.json'"),
+    !bookmarkStorage.includes('bookmark-ids.json') &&
+      bookmarkStorage.includes("fetchDataJson<string[]>('bookmarks/ids.json'"),
     'bookmark ids fetched lazily, not bundled',
   );
   const bootSrc = fs.readFileSync('src/scripts/boot.ts', 'utf8');

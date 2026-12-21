@@ -1,68 +1,10 @@
 import { eva, requestJump, t } from './eva';
 import { localizedPath, langIndex } from './locale';
-import { fetchDataJson } from './data-base';
 import { thumbUrl } from './cdn-image';
 import { DOWNLOAD_SVG } from './icons';
-import { BM_KEY, currentBookmark, ensureBookmarkIds, isKnownBookmark, loadBookmarks } from './page-runtime';
-
-type BookmarkKind = 'people' | 'scenes' | 'episodes' | 'news' | 'collab';
-
-interface BookmarkInfo {
-  kind: BookmarkKind;
-  panelId?: string;
-  /** Unprefixed detail URL for news/collaboration bookmarks. */
-  href?: string;
-  img: string | null;
-  alt?: string | null;
-  title: string;
-  sub: string;
-}
-
-/* Bookmark metadata loads lazily, only on the bookmarks page, and
-   only the current language's file (~1MB, not the old 8.3MB
-   all-language chunk). Buttons elsewhere need only the item ID,
-   which is already present in the card markup, so list/detail
-   pages do not download metadata for thousands of records. */
-let BOOKMARKS: Record<string, BookmarkInfo> = {};
-let bookmarksLang: string | null = null;
-let bookmarksPromise: Promise<void> | null = null;
-function ensureBookmarks(): Promise<void> {
-  if (bookmarksLang !== eva.lang) {
-    bookmarksLang = eva.lang;
-    const fetchJson = (path: string) =>
-      fetchDataJson<Record<string, unknown[]>>(path, 'bookmarks');
-    bookmarksPromise = Promise.all([
-      fetchJson('bookmarks/shared.json'),
-      fetchJson(`bookmarks/${eva.lang}.json`),
-    ]).then(([shared, data]) => {
-      /* Tuple entries (scripts/generate-bookmarks.mjs): shared
-         [kind, panelId, href, img], per-language [alt, title, sub]. */
-      BOOKMARKS = Object.fromEntries(
-        Object.entries(data).map(([id, tuple]) => {
-          const base = shared[id] ?? [];
-          return [
-            id,
-            {
-              kind: base[0] as BookmarkKind,
-              panelId: (base[1] as string | null) ?? undefined,
-              href: (base[2] as string | null) ?? undefined,
-              img: base[3] as string | null,
-              alt: tuple[0] as string | null,
-              title: tuple[1] as string,
-              sub: tuple[2] as string,
-            },
-          ];
-        }),
-      );
-    })
-      .catch((error) => {
-        bookmarksLang = null;
-        bookmarksPromise = null;
-        throw error;
-      });
-  }
-  return bookmarksPromise ?? Promise.resolve();
-}
+import { BM_KEY, ensureBookmarkIds, isKnownBookmark, loadBookmarks, saveBookmarks } from './bookmarks/storage';
+import { BOOKMARKS, ensureBookmarks, type BookmarkKind } from './bookmarks/metadata';
+import { downloadBookmarks, readBookmarks } from './bookmarks/files';
 
 const BM_CONFIRM = [
   '再點一次確認清除', '再撳一次確認清除', '再点一次确认清除',
@@ -193,20 +135,10 @@ export function initBookmarks(disposers: (() => void)[]): void {
     renderStatus();
   }
 
-  const persist = (): boolean => {
-    try {
-      localStorage.setItem(BM_KEY, JSON.stringify(saved));
-    } catch {
-      return false;
-    }
-    window.dispatchEvent(new CustomEvent('eva:bookmarks'));
-    return true;
-  };
-
   const updateSaved = (next: string[]): boolean => {
     const previous = saved;
     saved = [...new Set(next)];
-    if (persist()) return true;
+    if (saveBookmarks(saved)) return true;
     saved = previous;
     setStatus('bm.saveError', undefined, true);
     return false;
@@ -385,62 +317,15 @@ export function initBookmarks(disposers: (() => void)[]): void {
   function exportBookmarks(): void {
     const ids = knownSaved();
     if (!ids.length) return;
-    const payload = {
-      app: 'EVA ARCHIVE',
-      type: 'eva-bookmarks',
-      version: 1,
-      exportedAt: new Date().toISOString(),
-      bookmarks: ids,
-    };
-    const blob = new Blob([JSON.stringify(payload, null, 2) + '\n'], {
-      type: 'application/json',
-    });
-    const url = URL.createObjectURL(blob);
-    const now = new Date();
-    const stamp = [
-      now.getFullYear(),
-      String(now.getMonth() + 1).padStart(2, '0'),
-      String(now.getDate()).padStart(2, '0'),
-    ].join('-');
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `eva-archive-bookmarks-${stamp}.json`;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    downloadBookmarks(ids);
     setStatus('bm.exported', { n: ids.length });
   }
 
   async function importBookmarks(file: File): Promise<void> {
     try {
-      if (file.size > 2_000_000) throw new Error('bookmark file too large');
-      const parsed: unknown = JSON.parse(await file.text());
-      const raw = Array.isArray(parsed)
-        ? parsed
-        : parsed &&
-            typeof parsed === 'object' &&
-            Array.isArray((parsed as { bookmarks?: unknown }).bookmarks)
-          ? ((parsed as { bookmarks: unknown[] }).bookmarks as unknown[])
-          : null;
-      if (!raw) throw new Error('not a bookmarks file');
-      if (
-        parsed &&
-        typeof parsed === 'object' &&
-        !Array.isArray(parsed) &&
-        'type' in parsed &&
-        (parsed as { type?: unknown }).type !== 'eva-bookmarks'
-      ) {
-        throw new Error('not a bookmarks file');
-      }
-
-      const incoming = raw.filter(
-        (id): id is string => typeof id === 'string',
-      );
-      await ensureBookmarkIds();
-      const valid = [...new Set(incoming.map(currentBookmark))].filter(isKnownBookmark);
-      const added = valid.filter((id) => !saved.includes(id));
-      const skipped = raw.length - added.length;
+      const { ids, total } = await readBookmarks(file);
+      const added = ids.filter((id) => !saved.includes(id));
+      const skipped = total - added.length;
       if (!added.length) {
         setStatus('bm.importNone');
       } else if (updateSaved([...saved, ...added])) {
