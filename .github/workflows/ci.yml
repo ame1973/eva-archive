@@ -41,6 +41,14 @@ jobs:
           key: ${{ runner.os }}-image-opt-${{ hashFiles('public/assets/images/**') }}
           restore-keys: |
             ${{ runner.os }}-image-opt-
+      - name: Install CJK fonts for share cards
+        run: sudo apt-get install -y fonts-noto-cjk
+      - uses: actions/cache@v6
+        with:
+          path: .cache/share-cards-v1
+          key: ${{ runner.os }}-cards-v1-${{ hashFiles('data/news/**', 'data/collab/**', 'scripts/share-cards.mjs') }}
+          restore-keys: |
+            ${{ runner.os }}-cards-v1-
       - run: npm ci --prefer-offline --no-audit --no-fund
       # Shippori subsets cover only the site charset. If a content
       # batch introduced new characters, regenerate them in this

@@ -64,6 +64,14 @@ jobs:
           key: ${{ runner.os }}-eva-data-versions-${{ github.run_id }}
           restore-keys: |
             ${{ runner.os }}-eva-data-versions-
+      - name: Install CJK fonts for share cards
+        run: sudo apt-get install -y fonts-noto-cjk
+      - uses: actions/cache@v6
+        with:
+          path: .cache/share-cards-v1
+          key: ${{ runner.os }}-cards-v1-${{ hashFiles('data/news/**', 'data/collab/**', 'scripts/share-cards.mjs') }}
+          restore-keys: |
+            ${{ runner.os }}-cards-v1-
       - run: npm ci --prefer-offline --no-audit --no-fund
       # Shippori subsets cover only the site charset. If a content
       # batch introduced new characters, regenerate them in this
@@ -152,6 +160,7 @@ jobs:
           DATA_HASH: ${{ steps.stage.outputs.hash }}
         run: |
           base="https://huanxiang-eva-data.pages.dev/v1/$DATA_HASH"
+          card=$(node -e "const fs=require('node:fs'), dir='dist/data/cards/'; console.log(fs.readFileSync(dir+fs.readdirSync(dir)[0]).toString('ascii',0,16))")
           # A fresh deployment's assets and _headers rules do not
           # reach every edge at the same instant, so retry the
           # whole assertion set for up to three minutes before
@@ -162,6 +171,9 @@ jobs:
             echo "$headers" | grep -qi '^HTTP/.* 200' || return 1
             echo "$headers" | grep -qi '^access-control-allow-origin: https://eva.huanxiang.io' || return 1
             echo "$headers" | grep -qi '^cache-control:.*immutable' || return 1
+            card_headers=$(curl -fsSI "$base/og/$card.jpg") || return 1
+            echo "$card_headers" | grep -qi '^content-type: image/jpeg' || return 1
+            echo "$card_headers" | grep -qi '^cache-control:.*immutable' || return 1
             current_headers=$(curl -sS -I -H 'Origin: https://eva.huanxiang.io' 'https://huanxiang-eva-data.pages.dev/v1/current.json') || return 1
             echo "$current_headers"
             echo "$current_headers" | grep -qi '^access-control-allow-origin: https://eva.huanxiang.io' || return 1

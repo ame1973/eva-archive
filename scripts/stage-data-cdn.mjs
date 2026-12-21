@@ -182,6 +182,15 @@ function stage(dataDir, stagingDir, cacheDir) {
   );
   fs.writeFileSync(path.join(stagingDir, '_headers'), headersFile());
 
+  if (fs.existsSync(path.join(dataDir, 'cards'))) {
+    fs.copyFileSync(fileURLToPath(new URL('./card-worker.mjs', import.meta.url)), path.join(stagingDir, '_worker.js'));
+    fs.writeFileSync(path.join(stagingDir, '_routes.json'), JSON.stringify({
+      version: 1,
+      include: [current.hash, ...retained].map((hash) => '/v1/' + hash + '/og/*'),
+      exclude: [],
+    }));
+  }
+
   /* Refresh the cache: current version first, then the retained
      previous ones; anything older drops out of the next deploy. */
   if (cacheDir) {

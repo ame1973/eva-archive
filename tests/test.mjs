@@ -12,11 +12,12 @@ import os from 'node:os';
 import path from 'node:path';
 import assert from 'node:assert';
 import sharp from 'sharp';
+import { inspectPage, verifyPages } from './seo.mjs';
 import { execFileSync } from 'node:child_process';
 import { detailRecordIds } from '../scripts/detail-records.mjs';
 import { newsYearStarts, newsYearRanges } from '../scripts/news-years.mjs';
 
-const D = 'dist';
+const D = process.argv[2] ?? 'dist';
 let pass = 0;
 const ok = (cond, msg) => {
   assert(cond, msg);
@@ -73,6 +74,9 @@ const walk = (dir, rel) => {
       const segs = childRel.split('/').slice(0, -1);
       let lang = 'en';
       if (PREFIXED.includes(segs[0])) lang = segs.shift();
+      if (segs[0] !== 's' && segs[0] !== 'yue') {
+        inspectPage(path.join(dir, entry.name), '/' + childRel.slice(0, -10), lang);
+      }
       if (segs.length === 2 && DETAIL_SECTIONS.includes(segs[0])) {
         const size = fs.statSync(path.join(dir, entry.name)).size;
         if (size > 2000) {
@@ -86,6 +90,7 @@ const walk = (dir, rel) => {
   }
 };
 walk(D, '');
+await verifyPages(D, LANGS);
 
 /* ---- routes for each published locale ---- */
 for (const lang of LANGS) {

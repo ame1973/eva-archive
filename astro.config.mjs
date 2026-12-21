@@ -8,6 +8,7 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { buildCards } from './scripts/share-cards.mjs';
 
 /**
  * Drop the quotes around attribute values that do not need them
@@ -153,6 +154,7 @@ const slimPages = {
       /* fileURLToPath, not dir.pathname: the pathname of a file
          URL is not a native path on Windows (ENOENT). */
       const root = fileURLToPath(dir);
+      const cards = new Map();
       let pruned = 0;
       let unquoted = 0;
       const queue = [['', root]];
@@ -175,6 +177,17 @@ const slimPages = {
               const file = join(current, entry.name);
               const html = await readFile(file, 'utf8');
               let next = html;
+              const card = html.match(/property="og:image" content="[^"]*\/og\/([a-f0-9]{16})\.jpg"/);
+              if (card) {
+                const graph = JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/s)[1]);
+                const article = graph['@graph'].find((node) => node['@type'] === 'Article');
+                cards.set(card[1], {
+                  headline: article.headline,
+                  section: childRel.split('/').at(-3),
+                  date: article.datePublished,
+                  lang: article.inLanguage,
+                });
+              }
               if (!/(^|\/)pilgrimage\/index\.html$/.test(childRel)) {
                 next = next.replace(
                   /<link rel="stylesheet" href="\/_astro\/pilgrimage-map\.[^"]+\.css">/g,
@@ -194,6 +207,8 @@ const slimPages = {
         }
       };
       await Promise.all(Array.from({ length: 32 }, worker));
+      const production = !!DATA_BASE || root.includes('data-probe-dist');
+      await buildCards(root, cards, production);
       const images = await optimizeImages(root, logger);
       logger.info(
         `slim-pages: removed MapLibre CSS link from ${pruned} pages, ` +

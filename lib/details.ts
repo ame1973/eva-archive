@@ -8,7 +8,9 @@
  * verbatim from the existing content partials / news records — no
  * content changes. Server-only.
  */
+import { createHash } from 'node:crypto';
 import { archiveLinks } from './archive-links';
+import { imageSize } from './image-size';
 import type { EvaMetadata } from './metadata';
 import news, {
   newsCardHtml,
@@ -407,7 +409,23 @@ export function linkArchiveViews(html: string, view: string, lang: Lang): string
     '<nav class="wrap relatedlinks" aria-label="' + label + '">' + links.join(' · ') + '</nav></section>');
 }
 
-const FALLBACK_IMAGE = '/assets/images/logo.png';
+function shareImage(item: DetailItem, lang: Lang) {
+  const alt = stripTags(pickLang(item.titles, lang)).replace(/\s+/g, ' ').trim();
+  const source = item.image || archive.related(item).find((peer) =>
+    (item.section === 'news' || item.section === 'collab') && peer.image,
+  )?.image;
+  if (source) {
+    // Local WebP files can be resized during the build.
+    const [width, height] = source.includes('/1600/') ? imageSize(source) ?? [] : [];
+    return { url: source, width, height, alt };
+  }
+  if (!ARTICLE_SECTIONS.includes(item.section)) {
+    return { url: '/assets/images/og-' + lang + '.png', width: 1200, height: 630, alt: siteName(lang) };
+  }
+  const card = { headline: alt, section: item.section, date: publishDateOf(item) || '', lang };
+  const id = createHash('sha256').update(JSON.stringify(card)).digest('hex').slice(0, 16);
+  return { url: (process.env.DATA_BASE ?? '') + '/og/' + id + '.jpg', width: 1200, height: 630, alt };
+}
 
 /**
  * The one publish date every structured-data surface reports:
@@ -453,7 +471,7 @@ export function detailMetadata(
   const desc = metaDescription(item.section === 'collab'
     ? [label, date, summary].filter(Boolean).join(' · ')
     : repeated ? [item.publishedAt, summary].filter(Boolean).join(' · ') : summary, lang);
-  const img = item.image ?? FALLBACK_IMAGE;
+  const image = shareImage(item, lang);
   const canonical = localizedPath(item.path, lang);
   return {
     title,
@@ -473,7 +491,7 @@ export function detailMetadata(
       alternateLocale: LANGS.filter((l) => l !== lang).map(
         (l) => OG_LOCALES[l],
       ),
-      images: [{ url: img, alt: itemTitle }],
+      images: [image],
       ...(() => {
         const published = publishDateOf(item);
         return published && /^\d{4}-\d{2}-\d{2}$/.test(published)
@@ -485,7 +503,7 @@ export function detailMetadata(
       card: 'summary_large_image',
       title,
       description: desc,
-      images: [img],
+      images: [image.url],
     },
   };
 }
@@ -588,7 +606,7 @@ export function detailJsonLd(
         ? { datePublished: publishDateOf(item) }
         : {}),
       isPartOf: { '@id': SITE_ID },
-      primaryImageOfPage: absoluteUrl(item.image ?? FALLBACK_IMAGE),
+      primaryImageOfPage: absoluteUrl(shareImage(item, lang).url),
       breadcrumb: { '@id': url + '#breadcrumb' },
     },
   ];
@@ -1032,7 +1050,7 @@ export function detailPageHtml(
       ),
     ),
   );
-  const img = escAttr(item.image ?? FALLBACK_IMAGE);
+  const img = escAttr(shareImage(item, lang).url);
   const backLabel = item.section === 'people' || item.section === 'codex'
     ? `<span data-i18n="h.${item.section}"></span>`
     : siteName(lang);
