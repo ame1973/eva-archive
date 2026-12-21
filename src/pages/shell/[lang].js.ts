@@ -37,6 +37,7 @@ const SLIM_VIEWS = [
   'collab',
   'scenes',
   'people',
+  'games',
 ];
 const SECTIONS: DetailSection[] = [
   'news',
@@ -45,6 +46,7 @@ const SECTIONS: DetailSection[] = [
   'collab',
   'scenes',
   'people',
+  'games',
 ];
 
 export const getStaticPaths: GetStaticPaths = () =>

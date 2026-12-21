@@ -240,6 +240,33 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 @media(min-width:701px){.codex{grid-template-columns:1fr 1fr}}
 .cx{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden;
   transition:border-color .15s}
+.gamefilters{flex-wrap:wrap}
+.gamefilters button[aria-pressed=true]{background:var(--acc);color:#000}
+.gamegrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.gamecard{min-width:0;background:var(--card);clip-path:var(--cut);border:1px solid var(--line);
+  border-top:2px solid var(--acc-dim);overflow-wrap:anywhere;padding:18px}
+.gamegrid .gamecard{display:flex;position:relative;align-items:flex-start;gap:16px}
+.gamegrid .gamecard.hide{display:none}
+.gamecard figure{margin:0;flex:0 0 29%;min-width:0}
+.gamecard img{display:block;max-width:100%;width:auto;margin:auto;object-fit:contain;max-height:320px}
+.gamecard figcaption{color:var(--mut);font-size:.75rem;text-align:center;margin-top:6px}
+.gamecard :is(h3,h1){font:900 1.3rem/1.4 var(--serif);margin:8px 0}
+.gamecard p{margin:8px 0 0;color:var(--mut)}
+.gamecard .gameplatform,.gamecard .gamedate{font:700 .84rem/1.5 var(--mono);color:var(--acc)}
+.gamecard .gamedate{color:var(--acc2)}
+.gamegrid .gamecard:hover{border-color:var(--acc)}
+.gamegrid .cardtitlelink::after{content:"";position:absolute;inset:0}
+.gamegrid .cardtitlelink::before{content:"› ";color:var(--acc)}
+.detailcard .gamecard{padding:clamp(16px,3vw,30px)}
+.detailcard .gamecard h1{font-size:clamp(1.5rem,3vw,2.1rem)}
+.detailcard .gamecard figure{padding:14px;margin-bottom:20px;background:#070707}
+.gamedata,.gamesources{margin:18px 0;padding-top:16px;border-top:1px dashed var(--line)}
+.gamesources{display:flex;gap:8px 16px;flex-wrap:wrap;font-family:var(--mono);font-size:.88rem}
+.gamesources a{color:var(--acc)}
+@media(max-width:480px){
+  .gamegrid .gamecard{gap:12px;padding:14px}
+  .gamegrid .gamecard h3{font-size:1.08rem}
+}
 .lexicon,.lexicon article{scroll-margin-top:140px}
 .lexicon>h3{margin:30px 0 16px;padding-left:12px;border-left:5px solid var(--acc);font-family:var(--serif)}
 .lexicon article:target{border-color:var(--acc);box-shadow:inset 4px 0 var(--acc)}

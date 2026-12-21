@@ -25,6 +25,7 @@ export const DETAIL_SECTIONS = [
   'codex',
   'people',
   'scenes',
+  'games',
 ] as const;
 
 /* Per section: id -> slug (the registry), slug -> id (already

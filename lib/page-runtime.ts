@@ -765,6 +765,9 @@ function handleJump(jump: JumpTarget): void {
         it.classList.remove('hide');
       });
     }
+    if (jump.view === 'games') {
+      document.querySelector<HTMLButtonElement>('[data-gamefilter="all"]')?.click();
+    }
     if (jump.view === 'codex') {
       document.querySelectorAll('#codexgrid .cx').forEach((c) => {
         c.classList.remove('hide');
@@ -986,6 +989,9 @@ export async function initPageRuntime(
   wireFilter('data-filter', '#tl article', (it, f) => f === 'all' || it.getAttribute('data-cat') === f);
   wireFilter('data-epfilter', '#eplist details.ep', (it, f) => f === 'all' || it.getAttribute('data-arc') === f);
   wireFilter('data-cxfilter', '#codexgrid .cx', (it, f) => f === 'all' || it.getAttribute('data-kind') === f);
+  wireFilter('data-gamefilter', '.gamegrid .gamecard', (it, filter) =>
+    filter === 'all' || (it.getAttribute('data-game-tags') ?? '').split(' ').includes(filter),
+  );
   wireFilter('data-mfilter', '#musiclist .track', (it, f) => f === 'all' || it.getAttribute('data-era') === f);
 
   /* Music discography: category x era x search, plus song filter */

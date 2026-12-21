@@ -22,6 +22,7 @@ const SECTIONS: DetailSection[] = [
   'collab',
   'scenes',
   'people',
+  'games',
 ];
 
 export const getStaticPaths: GetStaticPaths = () =>

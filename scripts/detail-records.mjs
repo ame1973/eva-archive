@@ -53,6 +53,7 @@ export function detailRecordIds() {
     ),
     impact: contentIds('impact', /data-i18n="im\.([a-z]+\d+)\.t"/g),
     collab: recordFileIds('collab'),
+    games: contentIds('games', /data-game-id="([^"]+)"/g),
     scenes: contentIds('scenes', /data-i18n="(sc\d+)\.src"/g),
     people: contentIds('people', /<div\b[^>]*class="subpanel"[^>]*\bid="p-([a-z]+)"/g),
   };

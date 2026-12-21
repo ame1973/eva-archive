@@ -71,6 +71,13 @@ export interface PageContent {
  *  (build-time, so crawlers and no-JS readers get them too). */
 function linkifyTitles(view: string, html: string): string {
   switch (view) {
+    case 'games':
+      return html.replace(/<article class="gamecard" data-game-id="([^"]+)"[\s\S]*?<\/article>/g,
+        (card, id) => card
+          .replace(/<div class="gamedata">[\s\S]*$/, '</div></article>')
+          .replace('<h3>', `<h3><a class="cardtitlelink" href="/games/${slugFor('games', id)}/">`)
+          .replace('</h3>', '</a></h3>'),
+      );
     case 'codex':
       return html.replace(
         /<div class="articlebody">[\s\S]*?<\/article>/g,
@@ -171,7 +178,7 @@ const PAGES: Record<string, (variant?: number) => PageContent> = {
   timeline: () => ({ html: timeline }),
   series: () => ({ html: series }),
   publications: () => ({ html: publications }),
-  games: () => ({ html: games }),
+  games: () => ({ html: linkifyTitles('games', games) }),
   questions: () => ({ html: questions }),
   analysis: () => ({ html: analysis }),
   symbols: () => ({ html: symbols }),

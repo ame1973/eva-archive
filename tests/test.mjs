@@ -39,7 +39,7 @@ const PREFIXED = LANGS.filter((l) => l !== 'en');
 const VIEWS = JSON.parse(
   fs.readFileSync('data/navigation.json', 'utf8'),
 ).views;
-const DETAIL_SECTIONS = ['news', 'codex', 'impact', 'collab', 'scenes', 'people'];
+const DETAIL_SECTIONS = ['news', 'codex', 'impact', 'collab', 'scenes', 'people', 'games'];
 const slugs = JSON.parse(fs.readFileSync('data/slugs.json', 'utf8'));
 const newsCount = fs
   .readdirSync('data/news')
@@ -57,6 +57,7 @@ const DETAIL_COUNTS = {
   impact: Object.keys(slugs.impact).length,
   scenes: Object.keys(slugs.scenes).length,
   people: Object.keys(slugs.people).length,
+  games: Object.keys(slugs.games).length,
 };
 const detailTotal = Object.values(DETAIL_COUNTS).reduce((a, b) => a + b, 0);
 const prefix = (lang) => (lang === 'en' ? '' : `${lang}/`);

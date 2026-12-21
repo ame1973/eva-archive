@@ -45,6 +45,7 @@ import impactHtml from '../content/pages/impact';
 import collab, { collabCardHtml } from './collab';
 import { impactDateMeta, impactDetailCardHtml } from './impact';
 import scenesHtml from '../content/pages/scenes';
+import gamesHtml from '../content/pages/games';
 import peopleHtml from '../content/pages/people';
 import { slugFor } from './slugs';
 import { publishedAtOf, type EventPeriod } from './dates';
@@ -58,6 +59,7 @@ export type DetailSection =
   | 'impact'
   | 'collab'
   | 'scenes'
+  | 'games'
   | 'people';
 
 export interface DetailItem {
@@ -337,7 +339,26 @@ function peopleItems(): DetailItem[] {
   });
 }
 
+function gameItems(): DetailItem[] {
+  return extractCards(gamesHtml, /<(article) class="gamecard"/).map((card) => {
+    const id = card.match(/data-game-id="([^"]+)"/)![1];
+    const slug = slugFor('games', id);
+    const body = dictText('games.' + id + '.body');
+    const extra = dictText('games.' + id + '.extra');
+    return {
+      section: 'games',
+      id, slug, path: `/games/${slug}/`,
+      titles: dictText('games.' + id + '.title'),
+      descs: body.map((text, i) => text + ' · ' + extra[i]),
+      group: card.match(/data-game-tags="([^ "]+)/)?.[1],
+      image: firstImage(card),
+      html: card,
+    };
+  });
+}
+
 const ALL: DetailItem[] = [
+  ...gameItems(),
   ...news.map(newsItem),
   ...codexItems(),
   ...impactItems(),
@@ -1081,7 +1102,7 @@ export function detailPageHtml(
   );
   const img = escAttr(shareImage(item, lang).url);
   const parent = isGlossaryItem(item) ? 'glossary' : item.section;
-  const backLabel = ['people', 'codex', 'glossary'].includes(parent)
+  const backLabel = ['people', 'codex', 'glossary', 'games'].includes(parent)
     ? `<span data-i18n="h.${parent}"></span>`
     : siteName(lang);
   return localizeHtml(

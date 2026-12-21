@@ -43,6 +43,7 @@ export const DETAIL_SECTIONS: DetailSection[] = [
   'collab',
   'scenes',
   'people',
+  'games',
 ];
 
 

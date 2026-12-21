@@ -51,7 +51,7 @@ def main():
         return v[3] if len(v) > 3 and v[3] else key
 
     items = {'news': {}, 'codex': {}, 'impact': {}, 'collab': {},
-             'scenes': {}, 'people': {}}
+             'scenes': {}, 'people': {}, 'games': {}}
     for path in sorted(glob.glob(f'{ROOT}/data/news/*.json')):
         r = json.load(open(path, encoding='utf-8'))
         items['news'][r['id']] = r['i18n']['t'][3]
@@ -65,6 +65,8 @@ def main():
         items['collab'][r['id']] = r['i18n']['t'][3]
     for i in content_ids('scenes', r'data-i18n=\\"(sc\d+)\.src\\"'):
         items['scenes'][i] = en(f'{i}.src')
+    for i in content_ids('games', r'data-game-id=\\"([^\\"]+)\\"'):
+        items['games'][i] = i
     for i in content_ids('people', r'id=\\"p-([a-z]+)\\"'):
         items['people'][i] = en(f'pp.{i}.name')
 
