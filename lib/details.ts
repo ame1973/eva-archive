@@ -8,6 +8,7 @@
  * verbatim from the existing content partials / news records — no
  * content changes. Server-only.
  */
+import { archiveLinks } from './archive-links';
 import type { EvaMetadata } from './metadata';
 import news, {
   newsCardHtml,
@@ -365,6 +366,8 @@ export function getDetail(
   return BY_KEY.get(`${section}:${id}`) ?? null;
 }
 
+const archive = archiveLinks(ALL);
+
 // Recurring events can reuse a translated headline years apart.
 const repeatedHeadlines = new Map<Lang, Set<string>>();
 for (const lang of LANGS) {
@@ -376,6 +379,32 @@ for (const lang of LANGS) {
     seen.add(title);
   }
   repeatedHeadlines.set(lang, repeated);
+}
+
+export function linkArchiveViews(html: string, view: string, lang: Lang): string {
+  const link = (path: string, label: string) =>
+    '<a href="' + localizedPath(path, lang) + '">' + escAttr(label) + '</a>';
+  if (view === 'episodes') {
+    return html.replace(/<details class="ep" id="ep(\d+)"[\s\S]*?<\/details>/g, (card, number) => {
+      const links = archive.forEpisode(Number(number)).map((item) =>
+        link(item.path, stripTags(pickLang(item.titles, lang))),
+      );
+      return links.length ? card.replace('</details>', () =>
+        '<p class="note">' + links.join(' · ') + '</p></details>') : card;
+    });
+  }
+  const destinations: Record<string, [keyof typeof pageMeta, string][]> = {
+    anno: [['story', '#story-tv'], ['rebuild', '#rb-jo']],
+    story: [['anno', '#anno-eva']],
+    rebuild: [['anno', '#anno-shin']],
+  };
+  const links = destinations[view]?.map(([target, hash]) =>
+    link('/' + target + '/' + hash, pickLang(pageMeta[target].name ?? [], lang)),
+  );
+  if (!links) return html;
+  const label = escAttr(pickLang(SIDE_LABELS.related, lang));
+  return html.replace(/<\/section>\s*$/, () =>
+    '<nav class="wrap relatedlinks" aria-label="' + label + '">' + links.join(' · ') + '</nav></section>');
 }
 
 const FALLBACK_IMAGE = '/assets/images/logo.png';
@@ -901,7 +930,8 @@ function relatedItems(item: DetailItem): DetailItem[] {
   if (cached) return cached;
   const picked: DetailItem[] = [];
   const seen = new Set<string>([key]);
-  for (const entry of item.related ?? []) {
+  const connected = archive.related(item).map((target) => target.section + ':' + target.id);
+  for (const entry of [...connected, ...(item.related ?? [])]) {
     const [section, id] = entry.includes(':')
       ? entry.split(/:(.+)/).filter(Boolean)
       : [item.section, entry];
@@ -957,8 +987,12 @@ function relatedLinksHtml(item: DetailItem, lang: Lang): string {
        localizeHtml, which adds the locale prefix (same as the
        sidebar items). Pre-localising here produced duplicated
        /zh-Hant/zh-Hant/ links. */
-    return `<li><a href="${target.path}">${escAttr(title)}</a></li>`;
+    const label = target.section === item.section ? title : sectionName(target.section, lang) + ' · ' + title;
+    return `<li><a href="${target.path}">${escAttr(label)}</a></li>`;
   });
+  for (const dest of archive.destinations(item, lang)) {
+    links.push(`<li><a href="${dest.path}">${escAttr(dest.label)}</a></li>`);
+  }
   if (!links.length) return '';
   return (
     `<nav class="relatedlinks" aria-label="${escAttr(pickLang(SIDE_LABELS.related, lang))}">` +

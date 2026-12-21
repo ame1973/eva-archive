@@ -1,0 +1,83 @@
+import type { DetailItem } from './details';
+import { pickLang, type Lang } from './locale';
+import pageMeta from '../data/page-meta.json';
+
+const pilots: Record<string, string[]> = {
+  shinji: ['unit01', 'unit13'], rei: ['unit00'], asuka: ['unit02'],
+  mari: ['unit08'], kaworu: ['unit13'], toji: ['unit03'],
+};
+const appearances: Record<string, number[]> = {
+  sachiel: [1, 2], shamshel: [3], ramiel: [5, 6], gaghiel: [8],
+  israfel: [9], sandalphon: [10], matarael: [11], sahaquiel: [12],
+  ireul: [13], leliel: [16], bardiel: [18], zeruel: [19],
+  arael: [22], armisael: [23], tabris: [24],
+};
+const viewLinks: Record<string, [keyof typeof pageMeta, string][]> = {
+  sc23: [['music', '#album-ost3']],
+  sc42: [['music', '#album-ost3']],
+  sc25: [['music', '#album-eoe']],
+  sc14: [['music', '#album-ost-ha']],
+  sc28: [['music', '#album-ost-q']],
+  sc50: [['music', '#album-ost-shin'], ['pilgrimage', '#pil-thrice']],
+  'place-tokyo3': [['pilgrimage', '#pil-hakone']],
+  'place-geofront': [['pilgrimage', '#pil-hakone']],
+  'place-village': [['pilgrimage', '#pil-thrice']],
+};
+
+// Use explicit IDs and the scene's credited cast, never substring matches on names.
+export function archiveLinks(items: DetailItem[]) {
+  const links = new Map<DetailItem, Set<DetailItem>>();
+  const episodes = new Map<DetailItem, Set<number>>();
+  const byId = new Map(items.map((item) => [item.section + ':' + item.id, item]));
+  const news = new Map(items.filter((item) => item.section === 'news').map((item) => [item.slug, item]));
+  function connect(a?: DetailItem, b?: DetailItem) {
+    if (!a || !b || a === b) return;
+    links.get(a)!.add(b);
+    links.get(b)!.add(a);
+  }
+  for (const item of items) links.set(item, new Set());
+  for (const [person, units] of Object.entries(pilots)) {
+    for (const unit of units) connect(byId.get('people:' + person), byId.get('codex:' + unit));
+  }
+  for (const item of items) {
+    if (item.section === 'collab') {
+      const peer = news.get(item.slug);
+      if (peer && peer.titles[3] === item.titles[3]) connect(item, peer);
+    }
+    if (item.section === 'codex' && appearances[item.id]) {
+      episodes.set(item, new Set(appearances[item.id]));
+    }
+    if (item.section !== 'scenes') continue;
+    const ep = Number(item.titles[3].match(/TV ep\. (\d+)/)?.[1]);
+    if (ep) episodes.set(item, new Set([ep]));
+    for (const id of item.org?.split(' ') ?? []) {
+      const person = byId.get('people:' + id);
+      if (!person) continue;
+      connect(item, person);
+      if (ep) {
+        if (!episodes.has(person)) episodes.set(person, new Set());
+        episodes.get(person)!.add(ep);
+      }
+    }
+  }
+  return {
+    forEpisode(ep: number) {
+      return [...episodes].filter(([item, numbers]) =>
+        item.section !== 'people' && numbers.has(ep),
+      ).map(([item]) => item);
+    },
+    related(item: DetailItem) {
+      return [...links.get(item) ?? []];
+    },
+    destinations(item: DetailItem, lang: Lang) {
+      const result: [keyof typeof pageMeta, string][] = [...viewLinks[item.id] ?? []];
+      for (const ep of [...episodes.get(item) ?? []].sort((a, b) => a - b)) {
+        result.push(['episodes', '#ep' + String(ep).padStart(2, '0')]);
+      }
+      return result.map(([view, hash]) => ({
+        path: '/' + view + '/' + hash,
+        label: pickLang(pageMeta[view].name ?? [], lang) + (view === 'episodes' ? ' · ' + hash.slice(3) : ''),
+      }));
+    },
+  };
+}

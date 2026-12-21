@@ -23,6 +23,7 @@ import {
   detailMetadata,
   detailPageHtml,
   getDetail,
+  linkArchiveViews,
   type DetailSection,
 } from '../../lib/details';
 import { absoluteUrl, metaDescription, pageJsonLd, siteName } from '../../lib/seo';
@@ -242,7 +243,7 @@ export function renderView(view: string, lang: Lang): RenderedPage | null {
     shellView: view,
     /* Editorial prose: first mention of a person/codex/scene
        entity links to its detail page (lib/entity-links.ts). */
-    html: ENTITY_LINK_VIEWS.has(view) ? linkEntities(body, lang) : body,
+    html: linkArchiveViews(ENTITY_LINK_VIEWS.has(view) ? linkEntities(body, lang) : body, view, lang),
     metadata: pageMetadata(view, undefined, lang),
     jsonLd: [pageJsonLdFor(view, lang)],
   };
