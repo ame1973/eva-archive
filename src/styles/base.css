@@ -274,7 +274,7 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 .lexicon,.lexicon article{scroll-margin-top:140px}
 .lexicon>h3{margin:30px 0 16px;padding-left:12px;border-left:5px solid var(--acc);font-family:var(--serif)}
 .lexicon article:target{border-color:var(--acc);box-shadow:inset 4px 0 var(--acc)}
-.lexicon .cx img{width:100%;max-height:240px;object-fit:contain;background:#080808}
+.lexicon .cx img{width:100%;max-height:240px;object-fit:contain;object-position:center;background:#080808}
 .lexicon .cx .chips a[href^="https"]{border-color:var(--line);color:var(--mut)}
 .cx:hover{border-color:var(--acc-dim)}
 .cx .in{padding:16px 18px 18px}
