@@ -195,7 +195,7 @@ function renderSearch(): void {
     }
     return CATKEY[entry.cat]
       ? t(CATKEY[entry.cat])
-      : entry.cat.startsWith('cat.')
+      : entry.cat.startsWith('cat.') || entry.cat.startsWith('sub.')
         ? t(entry.cat)
         : entry.cat;
   };
