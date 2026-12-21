@@ -763,14 +763,15 @@ const host = section === 'people' && card.closest('.detailcard')
    the share button into a .cardactions footer, and a direct-child
    check would add a second button on the next initShare pass
    (paginated lists re-run it for each loaded batch). */
-if (host.querySelector('.sharebtn')) return;
+const actions = card.closest('.detailcard')?.querySelector('.cardactions');
+if ((actions ?? host).querySelector('.sharebtn')) return;
 const btn = document.createElement('button');
 btn.type = 'button';
 btn.className = 'sharebtn';
 setShareLabel(btn, s(STR.share));
 btn.setAttribute('aria-label', s(STR.shareCard));
 btn.addEventListener('click', () => void openShare(extract(card, section)));
-host.appendChild(btn);
+(actions ?? host).appendChild(btn);
 });
 }
 if (view === 'about') {

@@ -311,9 +311,12 @@ export function initBookmarks(disposers: (() => void)[]): void {
         const host = item.kind === 'people'
           ? item.el.querySelector('.in') ?? item.el
           : item.el;
-        const row = document.createElement('div');
+        // The service worker can finish loading before bookmarks.
+        // Move its live controls together so their handlers survive.
+        const detail = item.el.closest('.detailcard');
+        const row = detail?.querySelector('.cardactions') ?? document.createElement('div');
         row.className = 'cardactions';
-        const share = host.querySelector(':scope > .sharebtn');
+        const share = row.querySelector('.sharebtn') ?? host.querySelector(':scope > .sharebtn');
         host.appendChild(row);
         /* Offline cache first, then bookmark, then share — detail
            pages only (Huan, 2026-12-21): list/home/sidebar cards
@@ -322,7 +325,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
            confirmation and storage); pages without service-worker
            support never show it. */
         if (
-          item.el.closest('.detailcard')
+          detail && !row.querySelector('[data-download]')
           && 'serviceWorker' in navigator && 'caches' in window && 'indexedDB' in window
         ) {
           const href = item.el.querySelector<HTMLAnchorElement>(
