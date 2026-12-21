@@ -4,7 +4,7 @@ import pageMeta from '../data/page-meta.json';
 
 const pilots: Record<string, string[]> = {
   shinji: ['unit01', 'unit13'], rei: ['unit00'], asuka: ['unit02'],
-  mari: ['unit08'], kaworu: ['unit13'], toji: ['unit03'],
+  mari: ['unit05', 'unit08', 'mod08'], kaworu: ['unit13'], toji: ['unit03'],
 };
 const appearances: Record<string, number[]> = {
   sachiel: [1, 2], shamshel: [3], ramiel: [5, 6], gaghiel: [8],
