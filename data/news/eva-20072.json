@@ -1,83 +1,159 @@
 {
- "id": "eva-20072",
- "publishedAt": "2023-07-20",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/20072",
-   "label": "EVA INFO JP",
-   "publishedAt": "2023-07-20"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "EVANGELION STORE 8 月 1 日起推出 NERV＆WILLE 新商品與活動 NERV & WILLE Goods and Fair at EVANGELION STORE from 1 August EVANGELION STOREにて8月1日(火)より「NERV＆WILLE」の新商品が続々登場！また、「NERV＆WILLE」フェアも開催決定！7月21日(金)にはTOKYO-01でインスタライブも開催！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/20072",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2023 年 7 月 20 日",
-   "2023 年 7 月 20 日",
-   "2023 年 7 月 20 日",
-   "20 Jul 2023",
-   "2023年7月20日",
-   "2023년 7월 20일",
-   "20 jul 2023",
-   "20 juil. 2023"
+  "id": "eva-20072",
+  "publishedAt": "2023-07-20",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2023-08-01",
+    "end": "2023-08-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/20072",
+      "label": "EVA INFO JP",
+      "publishedAt": "2023-07-20"
+    }
   ],
-  "t": [
-   "EVANGELION STORE 8 月 1 日起推出 NERV＆WILLE 新商品與活動",
-   "EVANGELION STORE 8 月 1 日起推出 NERV＆WILLE 新商品同活動",
-   "EVANGELION STORE 8 月 1 日起推出 NERV＆WILLE 新商品与活动",
-   "NERV & WILLE Goods and Fair at EVANGELION STORE from 1 August",
-   "EVANGELION STOREにて8月1日(火)より「NERV＆WILLE」の新商品が続々登場！また、「NERV＆WILLE」フェアも開催決定！7月21日(金)にはTOKYO-01でインスタライブも開催！",
-   "EVANGELION STORE, 8월 1일부터 NERV&WILLE 신상품과 페어",
-   "Productos y feria NERV & WILLE en EVANGELION STORE desde el 1 de agosto",
-   "Produits et foire NERV & WILLE à EVANGELION STORE dès le 1er août"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE 於 2023 年 8 月 1 日起陸續推出 NERV 與 WILLE 主題新商品，並舉行「NERV＆WILLE Fair」。",
-   "EVANGELION STORE 於 2023 年 8 月 1 日起陸續推出 NERV 同 WILLE 主題新商品，並舉行「NERV＆WILLE Fair」。",
-   "EVANGELION STORE 于 2023 年 8 月 1 日起陆续推出 NERV 与 WILLE 主题新商品，并举行「NERV＆WILLE Fair」。",
-   "From 1 August 2023, EVANGELION STORE released NERV- and WILLE-themed goods and held the NERV & WILLE Fair.",
-   "EVANGELION STOREで2023年8月1日より「NERV」「WILLE」マークにスポットをあてた新商品が続々登場し、「NERV＆WILLEフェア」も開催された。",
-   "EVANGELION STORE에서 2023년 8월 1일부터 NERV와 WILLE 마크 신상품이 잇달아 등장하고 'NERV&WILLE 페어'도 열렸다.",
-   "Desde el 1 de agosto de 2023, EVANGELION STORE lanzó productos de NERV y WILLE y celebró la feria NERV & WILLE.",
-   "Dès le 1er août 2023, EVANGELION STORE a sorti des produits NERV et WILLE et tenu la foire NERV & WILLE."
+  "search": "EVANGELION STORE NERV WILLE フェア 下敷き ボールペン メモ帳 ステッカー TOKYO-01 箱根湯本えゔぁ屋 @evangelion_store_tokyo01|cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ebc2d9ee1b09c7f485cd4a78c2aa35f0.webp",
+  "link": "https://www.eva-info.jp/20072",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2023 年 7 月 20 日",
+      "2023 年 7 月 20 日",
+      "2023 年 7 月 20 日",
+      "20 Jul 2023",
+      "2023年7月20日",
+      "2023년 7월 20일",
+      "20 jul 2023",
+      "20 juil. 2023"
+    ],
+    "t": [
+      "EVANGELION STORE 8 月 1 日起推出 NERV＆WILLE 新商品與活動",
+      "EVANGELION STORE 8 月 1 日起推出 NERV＆WILLE 新商品與活動",
+      "EVANGELION STORE 8 月 1 日起推出 NERV＆WILLE 新商品与活动",
+      "NERV & WILLE Goods and Fair at EVANGELION STORE from 1 August",
+      "EVANGELION STOREにて8月1日(火)より「NERV＆WILLE」の新商品が続々登場！また、「NERV＆WILLE」フェアも開催決定！7月21日(金)にはTOKYO-01でインスタライブも開催！",
+      "EVANGELION STORE, 8월 1일부터 NERV&WILLE 신상품과 페어",
+      "Productos y feria NERV & WILLE en EVANGELION STORE desde el 1 de agosto",
+      "Produits et foire NERV & WILLE à EVANGELION STORE dès le 1er août"
+    ],
+    "short": [
+      "EVANGELION STORE 於 2023 年 8 月 1 日（星期二）起陸續推出 NERV 與 WILLE 標誌新商品並舉行「NERV＆WILLE Fair」；7 月 21 日（星期五）21:30 另有 TOKYO-01 Instagram 直播。",
+      "EVANGELION STORE 於 2023 年 8 月 1 日（星期二）起陸續推出 NERV 與 WILLE 標誌新商品並舉行「NERV＆WILLE Fair」；7 月 21 日（星期五）21:30 另有 TOKYO-01 Instagram 直播。",
+      "EVANGELION STORE 于 2023 年 8 月 1 日（星期二）起陆续推出 NERV 与 WILLE 标志新商品并举行“NERV＆WILLE Fair”；7 月 21 日（星期五）21:30 另有 TOKYO-01 Instagram 直播。",
+      "From Tuesday 1 August 2023 EVANGELION STORE released NERV and WILLE mark goods in stages and held the NERV & WILLE Fair; a TOKYO-01 Instagram live followed on Friday 21 July at 21:30.",
+      "EVANGELION STOREで2023年8月1日（火）よりNERV・WILLEマークの新商品が順次登場し「NERV＆WILLEフェア」も開催。7月21日（金）21:30にはTOKYO-01でインスタライブも行われた。",
+      "EVANGELION STORE에서 2023년 8월 1일(화)부터 NERV·WILLE 마크 신상품이 순차 등장하고 'NERV&WILLE 페어'도 열렸다. 7월 21일(금) 21:30에는 TOKYO-01 인스타그램 라이브도 있었다.",
+      "Desde el martes 1 de agosto de 2023, EVANGELION STORE lanzó por etapas productos con los emblemas NERV y WILLE y celebró la feria NERV & WILLE; el viernes 21 de julio a las 21:30 hubo un directo de Instagram de TOKYO-01.",
+      "Dès le mardi 1er août 2023, EVANGELION STORE a sorti par étapes des produits aux emblèmes NERV et WILLE et tenu la foire NERV & WILLE ; un live Instagram TOKYO-01 a eu lieu le vendredi 21 juillet à 21 h 30."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE 以作中印象深刻的 NERV 標誌與 WILLE 標誌為主題，於 2023 年 8 月 1 日（星期二）起陸續推出新商品，並於網店與 TOKYO-01 舉行「NERV＆WILLE Fair」。新商品：墊板 5 款（NERV／SEELE／ようこそNERV江／人類補完計劃／ヤシマ作戦，B5 257×182mm，各 385 日圓連稅，網店以 5 款套裝販售）；原子筆 2 款（NERV／WILLE，全長 141.6mm，各 660 日圓連稅，網店以 2 款套裝販售）；筆記本 1 款（A6 105×148mm，715 日圓連稅，網店以 2 個套裝販售，封面為黑底紅色 NERV 標誌「STAFF ONLY」）。販售店：EVANGELION STORE 網店、TOKYO-01、箱根湯本えゔぁ屋。圖片為示意，規格可能未預告變更，庫存向各店查詢。</p><h4>詳情</h4><p>Fair 特典：TOKYO-01（池袋）2023 年 8 月 1 日起，店內每購物滿 3,000 日圓連稅隨機贈原創貼紙 1 張（全 6 款，圖示含 NERV、WILLE、SEELE、KREDIT 等設計），每宗交易最多 6 張，款式不可選，贈完即止。網店 2023 年 8 月 1 日至 8 月 31 日（星期四）23:59，EVANGELION STORE 會員購買含指定 NERV／WILLE 商品合計滿 3,000 日圓連稅（指定商品至少 1 件，8 月內完成訂購、便利店付款須已入金，含預購商品亦可），抽選 20 名贈原創貼紙 6 款套裝；當選以寄送獎品代替公布，預計 2023 年 9 月寄往訂購時填寫的日本國內地址。</p><h4>相關資訊</h4><p>2023 年 7 月 21 日（星期五）21:30 起，EVANGELION STORE TOKYO-01（池袋）官方 Instagram（@evangelion_store_tokyo01）舉行直播介紹新商品與 Fair，直播中接受留言提問；內容可能未預告變更。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE 以作中印象深刻的 NERV 標誌與 WILLE 標誌為主題，於 2023 年 8 月 1 日（星期二）起陸續推出新商品，並於網店與 TOKYO-01 舉行「NERV＆WILLE Fair」。新商品：墊板 5 款（NERV／SEELE／ようこそNERV江／人類補完計劃／ヤシマ作戦，B5 257×182mm，各 385 日圓連稅，網店以 5 款套裝販售）；原子筆 2 款（NERV／WILLE，全長 141.6mm，各 660 日圓連稅，網店以 2 款套裝販售）；筆記本 1 款（A6 105×148mm，715 日圓連稅，網店以 2 個套裝販售，封面為黑底紅色 NERV 標誌「STAFF ONLY」）。販售店：EVANGELION STORE 網店、TOKYO-01、箱根湯本えゔぁ屋。圖片為示意，規格可能未預告變更，庫存向各店查詢。</p><h4>詳情</h4><p>Fair 特典：TOKYO-01（池袋）2023 年 8 月 1 日起，店內每購物滿 3,000 日圓連稅隨機贈原創貼紙 1 張（全 6 款，圖示含 NERV、WILLE、SEELE、KREDIT 等設計），每宗交易最多 6 張，款式不可選，贈完即止。網店 2023 年 8 月 1 日至 8 月 31 日（星期四）23:59，EVANGELION STORE 會員購買含指定 NERV／WILLE 商品合計滿 3,000 日圓連稅（指定商品至少 1 件，8 月內完成訂購、便利店付款須已入金，含預購商品亦可），抽選 20 名贈原創貼紙 6 款套裝；當選以寄送獎品代替公布，預計 2023 年 9 月寄往訂購時填寫的日本國內地址。</p><h4>相關資訊</h4><p>2023 年 7 月 21 日（星期五）21:30 起，EVANGELION STORE TOKYO-01（池袋）官方 Instagram（@evangelion_store_tokyo01）舉行直播介紹新商品與 Fair，直播中接受留言提問；內容可能未預告變更。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE 以作中印象深刻的 NERV 标志与 WILLE 标志为主题，于 2023 年 8 月 1 日（星期二）起陆续推出新商品，并于网店与 TOKYO-01 举行“NERV＆WILLE Fair”。新商品：垫板 5 款（NERV／SEELE／ようこそNERV江／人类补完计划／ヤシマ作戦，B5 257×182mm，各 385 日圆连税，网店以 5 款套装贩售）；原子笔 2 款（NERV／WILLE，全长 141.6mm，各 660 日圆连税，网店以 2 款套装贩售）；笔记本 1 款（A6 105×148mm，715 日圆连税，网店以 2 个套装贩售，封面为黑底红色 NERV 标志“STAFF ONLY”）。贩售店：EVANGELION STORE 网店、TOKYO-01、箱根汤本えゔぁ屋。图片为示意，规格可能未预告变更，库存向各店查询。</p><h4>详情</h4><p>Fair 特典：TOKYO-01（池袋）2023 年 8 月 1 日起，店内每购物满 3,000 日圆连税随机赠原创贴纸 1 张（全 6 款，图示含 NERV、WILLE、SEELE、KREDIT 等设计），每宗交易最多 6 张，款式不可选，赠完即止。网店 2023 年 8 月 1 日至 8 月 31 日（星期四）23:59，EVANGELION STORE 会员购买含指定 NERV／WILLE 商品合计满 3,000 日圆连税（指定商品至少 1 件，8 月内完成订购、便利店付款须已入金，含预购商品亦可），抽选 20 名赠原创贴纸 6 款套装；当选以寄送奖品代替公布，预计 2023 年 9 月寄往订购时填写的日本国内地址。</p><h4>相关信息</h4><p>2023 年 7 月 21 日（星期五）21:30 起，EVANGELION STORE TOKYO-01（池袋）官方 Instagram（@evangelion_store_tokyo01）举行直播介绍新商品与 Fair，直播中接受留言提问；内容可能未预告变更。</p>",
+      "<h4>Overview</h4><p>EVANGELION STORE spotlighted the NERV and WILLE marks from Tuesday 1 August 2023 with staged new goods and the NERV & WILLE Fair online and at TOKYO-01. Goods: five desk pads (NERV / SEELE / Welcome to NERV / Human Instrumentality Project / Operation Yashima, B5 257x182mm, ¥385 tax included each, sold online as a set of five); two ballpoint pens (NERV / WILLE, 141.6mm long, ¥660 each, online as a set of two); one memo pad (A6 105x148mm, ¥715, online as a set of two, black cover with red NERV mark and STAFF ONLY). Sold at EVANGELION STORE online, TOKYO-01 and Hakone Yumoto Eva-ya. Images are illustrative, specifications could change without notice, and stock was to be checked with each store.</p><h4>Details</h4><p>Fair bonuses: at TOKYO-01 Ikebukuro from 1 August 2023, one random original sticker (six designs shown including NERV, WILLE, SEELE and KREDIT) per ¥3,000 tax included spent in store, up to six per transaction, design not selectable, while stocks lasted. Online from 1 to Thursday 31 August 2023 at 23:59, EVANGELION STORE members spending at least ¥3,000 tax included including a target NERV/WILLE item (at least one target item, order completed in August, convenience-store payments paid, pre-orders eligible) entered a draw for 20 winners of the six-sticker set; winners were notified by prize shipment, planned for September 2023 to the Japanese address given at ordering.</p><h4>Related</h4><p>From 21:30 on Friday 21 July 2023 the EVANGELION STORE TOKYO-01 Ikebukuro official Instagram (@evangelion_store_tokyo01) held a live introducing the goods and fair, taking questions in comments; content could change without notice.</p>",
+      "<h4>概要</h4><p>EVANGELION STOREでは作中で印象的なNERVマークとWILLEマークにスポットをあて、2023年8月1日（火）より新商品を順次発売し、オンラインとTOKYO-01で「NERV＆WILLEフェア」を開催した。新商品は下敷き5種（NERV／SEELE／ようこそNERV江／人類補完計画／ヤシマ作戦、B5 257×182mm、各385円税込、オンラインは5種セット）、ボールペン2種（NERV／WILLE、全長141.6mm、各660円税込、オンラインは2種セット）、メモ帳1種（A6 105×148mm、715円税込、オンラインは2個セット、黒地に赤いNERVマークとSTAFF ONLY）。販売店舗はEVANGELION STOREオンライン、TOKYO-01、箱根湯本えゔぁ屋。画像はイメージで仕様は予告なく変更される場合があり、在庫は各店舗へ問い合わせとされた。</p><h4>詳細</h4><p>フェア特典：TOKYO-01（池袋）では2023年8月1日より店内で3,000円（税込）お買い上げごとにオリジナルステッカー全6種（NERV、WILLE、SEELE、KREDIT等のデザイン）からランダムで1枚、1会計最大6枚、絵柄選択不可、無くなり次第終了。オンラインでは2023年8月1日〜8月31日（木）23:59、EVANGELION STORE会員が対象NERV・WILLE商品を含め合計3,000円（税込）以上購入（対象商品1点以上、8月中に注文完了・コンビニ払いは入金済、予約商品との購入も対象）すると抽選で20名にオリジナルステッカー6種セットをプレゼント。当選発表は賞品発送をもって代え、2023年9月中に注文時の日本国内住所へ発送予定とされた。</p><h4>関連情報</h4><p>2023年7月21日（金）21:30よりEVANGELION STORE TOKYO-01（池袋）公式Instagram（@evangelion_store_tokyo01）で新商品とフェアを紹介するインスタライブを開催し、コメントで質問を受け付けた。内容は予告なく変更される場合があるとされた。</p>",
+      "<h4>개요</h4><p>EVANGELION STORE는 작중 인상적인 NERV 마크와 WILLE 마크를 주제로 2023년 8월 1일(화)부터 신상품을 순차 발매하고 온라인과 TOKYO-01에서 'NERV&WILLE 페어'를 열었다. 신상품은 받침판 5종(NERV/SEELE/ようこそNERV江/인류보완계획/야시마 작전, B5 257×182mm, 각 385엔 세금 포함, 온라인은 5종 세트), 볼펜 2종(NERV/WILLE, 전장 141.6mm, 각 660엔, 온라인은 2종 세트), 메모장 1종(A6 105×148mm, 715엔, 온라인은 2개 세트, 검은 표지에 붉은 NERV 마크와 STAFF ONLY). 판매처는 EVANGELION STORE 온라인, TOKYO-01, 하코네 유모토 에바야. 이미지는 예시이며 사양은 예고 없이 바뀔 수 있고 재고는 각 점포 문의로 안내됐다.</p><h4>상세</h4><p>페어 특전: TOKYO-01(이케부쿠로)에서는 2023년 8월 1일부터 매장 내 3,000엔(세금 포함) 구매마다 오리지널 스티커 전 6종(NERV, WILLE, SEELE, KREDIT 등 디자인) 중 랜덤 1장, 1회 결제 최대 6장, 디자인 선택 불가, 소진 시 종료. 온라인에서는 2023년 8월 1일~8월 31일(목) 23:59, EVANGELION STORE 회원이 대상 NERV·WILLE 상품 포함 합계 3,000엔(세금 포함) 이상 구매(대상 상품 1점 이상, 8월 중 주문 완료·편의점 결제는 입금 완료, 예약 상품 포함 가능)하면 추첨 20명에게 오리지널 스티커 6종 세트 증정. 당첨 발표는 경품 발송으로 대신하고 2023년 9월 중 주문 시 일본 국내 주소로 발송 예정이었다.</p><h4>관련 정보</h4><p>2023년 7월 21일(금) 21:30부터 EVANGELION STORE TOKYO-01(이케부쿠로) 공식 인스타그램(@evangelion_store_tokyo01)에서 신상품과 페어를 소개하는 라이브를 열어 댓글 질문을 받았다. 내용은 예고 없이 바뀔 수 있다고 안내됐다.</p>",
+      "<h4>Resumen</h4><p>EVANGELION STORE destacó los emblemas NERV y WILLE desde el martes 1 de agosto de 2023 con productos por etapas y la feria NERV & WILLE en línea y en TOKYO-01. Productos: cinco bases de escritorio (NERV / SEELE / Bienvenido a NERV / Proyecto de Complementación Humana / Operación Yashima, B5 257x182 mm, 385 yenes con impuestos cada una, en línea en set de cinco); dos bolígrafos (NERV / WILLE, 141,6 mm, 660 yenes, en línea en set de dos); un bloc de notas (A6 105x148 mm, 715 yenes, en línea en set de dos, portada negra con emblema NERV rojo y STAFF ONLY). Venta en EVANGELION STORE en línea, TOKYO-01 y Hakone Yumoto Eva-ya. Imágenes ilustrativas, especificaciones sujetas a cambio sin aviso y stock a consultar en cada tienda.</p><h4>Detalles</h4><p>Bonificaciones: en TOKYO-01 Ikebukuro desde el 1 de agosto de 2023, una pegatina original aleatoria (seis diseños con NERV, WILLE, SEELE y KREDIT) por cada 3.000 yenes con impuestos en tienda, máximo seis por transacción, diseño no elegible, hasta agotar. En línea del 1 al jueves 31 de agosto de 2023 a las 23:59, los miembros de EVANGELION STORE que gastaran al menos 3.000 yenes con impuestos incluyendo un producto NERV/WILLE objetivo (al menos uno, pedido completado en agosto, pago en tienda de conveniencia abonado, preventas válidas) entraban en el sorteo de 20 sets de seis pegatinas; el aviso era el envío del premio, previsto en septiembre de 2023 a la dirección japonesa del pedido.</p><h4>Relacionado</h4><p>Desde las 21:30 del viernes 21 de julio de 2023, el Instagram oficial de EVANGELION STORE TOKYO-01 Ikebukuro (@evangelion_store_tokyo01) hizo un directo presentando productos y feria, con preguntas en comentarios; el contenido podía cambiar sin aviso.</p>",
+      "<h4>Aperçu</h4><p>EVANGELION STORE a mis en avant les emblèmes NERV et WILLE dès le mardi 1er août 2023 avec des produits par étapes et la foire NERV & WILLE en ligne et à TOKYO-01. Produits : cinq sous-mains (NERV / SEELE / Bienvenue à la NERV / Projet de Complémentarité Humaine / Opération Yashima, B5 257x182 mm, 385 yens taxes incluses pièce, en ligne en set de cinq) ; deux stylos-bille (NERV / WILLE, 141,6 mm, 660 yens, en ligne en set de deux) ; un bloc-notes (A6 105x148 mm, 715 yens, en ligne en set de deux, couverture noire avec emblème NERV rouge et STAFF ONLY). Vente sur EVANGELION STORE en ligne, TOKYO-01 et Hakone Yumoto Eva-ya. Images indicatives, spécifications modifiables sans préavis, stock à vérifier en magasin.</p><h4>Détails</h4><p>Bonus : à TOKYO-01 Ikebukuro dès le 1er août 2023, un autocollant original aléatoire (six designs dont NERV, WILLE, SEELE et KREDIT) par tranche de 3 000 yens taxes incluses en magasin, six maximum par transaction, design non choisissable, jusqu'à épuisement. En ligne du 1er au jeudi 31 août 2023 à 23 h 59, les membres EVANGELION STORE dépensant au moins 3 000 yens taxes incluses avec un produit NERV/WILLE cible (au moins un, commande terminée en août, paiement en supérette réglé, précommandes éligibles) participaient au tirage de 20 sets de six autocollants ; l'annonce se faisait par l'envoi du prix, prévu en septembre 2023 à l'adresse japonaise de commande.</p><h4>Liens</h4><p>Dès 21 h 30 le vendredi 21 juillet 2023, l'Instagram officiel d'EVANGELION STORE TOKYO-01 Ikebukuro (@evangelion_store_tokyo01) a tenu un live présentant produits et foire, avec questions en commentaires ; contenu modifiable sans préavis.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE 於 2023 年 8 月 1 日（星期二）起陸續推出 NERV 與 WILLE 標誌新商品並舉行「NERV＆WILLE Fair」；7 月 21 日（星期五）21:30 另有 TOKYO-01 Instagram 直播。",
+      "EVANGELION STORE 於 2023 年 8 月 1 日（星期二）起陸續推出 NERV 與 WILLE 標誌新商品並舉行「NERV＆WILLE Fair」；7 月 21 日（星期五）21:30 另有 TOKYO-01 Instagram 直播。",
+      "EVANGELION STORE 于 2023 年 8 月 1 日（星期二）起陆续推出 NERV 与 WILLE 标志新商品并举行“NERV＆WILLE Fair”；7 月 21 日（星期五）21:30 另有 TOKYO-01 Instagram 直播。",
+      "From Tuesday 1 August 2023 EVANGELION STORE released NERV and WILLE mark goods in stages and held the NERV & WILLE Fair; a TOKYO-01 Instagram live followed on Friday 21 July at 21:30.",
+      "EVANGELION STOREで2023年8月1日（火）よりNERV・WILLEマークの新商品が順次登場し「NERV＆WILLEフェア」も開催。7月21日（金）21:30にはTOKYO-01でインスタライブも行われた。",
+      "EVANGELION STORE에서 2023년 8월 1일(화)부터 NERV·WILLE 마크 신상품이 순차 등장하고 'NERV&WILLE 페어'도 열렸다. 7월 21일(금) 21:30에는 TOKYO-01 인스타그램 라이브도 있었다.",
+      "Desde el martes 1 de agosto de 2023, EVANGELION STORE lanzó por etapas productos con los emblemas NERV y WILLE y celebró la feria NERV & WILLE; el viernes 21 de julio a las 21:30 hubo un directo de Instagram de TOKYO-01.",
+      "Dès le mardi 1er août 2023, EVANGELION STORE a sorti par étapes des produits aux emblèmes NERV et WILLE et tenu la foire NERV & WILLE ; un live Instagram TOKYO-01 a eu lieu le vendredi 21 juillet à 21 h 30."
+    ],
+    "p1": [
+      "發售／Fair：2023-08-01（星期二）起，網店抽選至 2023-08-31 23:59",
+      "發售／Fair：2023-08-01（星期二）起，網店抽選至 2023-08-31 23:59",
+      "发售／Fair：2023-08-01（星期二）起，网店抽选至 2023-08-31 23:59",
+      "Sale/fair: from Tue 1 Aug 2023, online draw to 31 Aug 23:59",
+      "発売・フェア：2023-08-01（火）より、オンライン抽選は2023-08-31 23:59まで",
+      "발매·페어: 2023-08-01(화)부터, 온라인 추첨 2023-08-31 23:59까지",
+      "Venta/feria: desde mar 1 ago 2023, sorteo en línea hasta 31 ago 23:59",
+      "Vente/foire : dès mar. 1er août 2023, tirage en ligne jusqu'au 31 août 23 h 59"
+    ],
+    "p2": [
+      "直播：2023-07-21（星期五）21:30，@evangelion_store_tokyo01",
+      "直播：2023-07-21（星期五）21:30，@evangelion_store_tokyo01",
+      "直播：2023-07-21（星期五）21:30，@evangelion_store_tokyo01",
+      "Live: Fri 21 Jul 2023 21:30, @evangelion_store_tokyo01",
+      "配信：2023-07-21（金）21:30、@evangelion_store_tokyo01",
+      "라이브: 2023-07-21(금) 21:30, @evangelion_store_tokyo01",
+      "Directo: vie 21 jul 2023 21:30, @evangelion_store_tokyo01",
+      "Live : ven. 21 juil. 2023 21 h 30, @evangelion_store_tokyo01"
+    ],
+    "gal1": [
+      "原創貼紙全 6 款，NERV、WILLE、SEELE、KREDIT 等",
+      "原創貼紙全 6 款，NERV、WILLE、SEELE、KREDIT 等",
+      "原创贴纸全 6 款，NERV、WILLE、SEELE、KREDIT 等",
+      "All six original stickers including NERV, WILLE, SEELE and KREDIT",
+      "オリジナルステッカー全6種、NERV・WILLE・SEELE・KREDIT等",
+      "오리지널 스티커 전 6종, NERV·WILLE·SEELE·KREDIT 등",
+      "Las seis pegatinas originales con NERV, WILLE, SEELE y KREDIT",
+      "Les six autocollants originaux dont NERV, WILLE, SEELE et KREDIT"
+    ],
+    "gal2": [
+      "墊板 5 款設計",
+      "墊板 5 款設計",
+      "垫板 5 款设计",
+      "Five desk pad designs",
+      "下敷き5種のデザイン",
+      "받침판 5종 디자인",
+      "Cinco diseños de bases de escritorio",
+      "Cinq designs de sous-mains"
+    ],
+    "gal3": [
+      "NERV 與 WILLE 原子筆兩款",
+      "NERV 與 WILLE 原子筆兩款",
+      "NERV 与 WILLE 原子笔两款",
+      "NERV and WILLE ballpoint pens",
+      "NERVとWILLEのボールペン2種",
+      "NERV와 WILLE 볼펜 2종",
+      "Bolígrafos NERV y WILLE",
+      "Stylos-bille NERV et WILLE"
+    ],
+    "gal4": [
+      "筆記本封面，黑底紅色 NERV 標誌與 STAFF ONLY",
+      "筆記本封面，黑底紅色 NERV 標誌與 STAFF ONLY",
+      "笔记本封面，黑底红色 NERV 标志与 STAFF ONLY",
+      "Memo pad cover, red NERV mark and STAFF ONLY on black",
+      "メモ帳表紙、黒地に赤いNERVマークとSTAFF ONLY",
+      "메모장 표지, 검은 바탕 붉은 NERV 마크와 STAFF ONLY",
+      "Portada del bloc, emblema NERV rojo y STAFF ONLY sobre negro",
+      "Couverture du bloc-notes, emblème NERV rouge et STAFF ONLY sur noir"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c524ea00b33c255da6a24e659e4e1fb7.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6ff5f9d460d3ff484291cbe3cc1a7fcc.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-131fc0e5a66dbc561eac2561d1a3de77.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-71365a823bac45bb8f33311c3692cae2.webp",
+      "altKey": "gal4"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE 於 2023 年 8 月 1 日起陸續推出 NERV 與 WILLE 主題新商品，並舉行「NERV＆WILLE Fair」。</p><h4>詳情</h4><p>新商品包括 5 款 B5 墊板（各 385 日圓）、2 款原子筆（各 660 日圓）與 A6 筆記本（715 日圓），均連稅；TOKYO-01 每購物滿 3,000 日圓贈隨機貼紙一張，網店則抽選 20 名贈 6 款貼紙套裝。7 月 21 日 21:30 另有 Instagram 直播介紹。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 於 2023 年 8 月 1 日起陸續推出 NERV 同 WILLE 主題新商品，並舉行「NERV＆WILLE Fair」。</p><h4>詳情</h4><p>新商品包括 5 款 B5 墊板（各 385 日圓）、2 款原子筆（各 660 日圓）同 A6 筆記本（715 日圓），均連稅；TOKYO-01 每購物滿 3,000 日圓贈隨機貼紙一張，網店則抽選 20 名贈 6 款貼紙套裝。7 月 21 日 21:30 另有 Instagram 直播介紹。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 于 2023 年 8 月 1 日起陆续推出 NERV 与 WILLE 主题新商品，并举行「NERV＆WILLE Fair」。</p><h4>详情</h4><p>新商品包括 5 款 B5 垫板（各 385 日圆）、2 款原子笔（各 660 日圆）与 A6 笔记本（715 日圆），均连税；TOKYO-01 每购物满 3,000 日圆赠随机贴纸一张，网店则抽选 20 名赠 6 款贴纸套装。7 月 21 日 21:30 另有 Instagram 直播介绍。</p>",
-   "<h4>Overview</h4><p>From 1 August 2023, EVANGELION STORE released NERV- and WILLE-themed goods and held the NERV & WILLE Fair.</p><h4>Details</h4><p>Goods included five B5 desk pads (¥385 each), two ballpoint pens (¥660 each) and an A6 notebook (¥715), tax included; TOKYO-01 gave a random sticker per ¥3,000 spent, while online shoppers entered a draw for 20 sticker sets. An Instagram live introduced them on 21 July at 21:30.</p>",
-   "<h4>概要</h4><p>EVANGELION STOREで2023年8月1日より「NERV」「WILLE」マークにスポットをあてた新商品が続々登場し、「NERV＆WILLEフェア」も開催された。</p><h4>詳細</h4><p>下敷き5種（各385円）、ボールペン2種（各660円）、メモ帳（715円）など（税込）が登場。TOKYO-01では3,000円お買い上げごとにステッカーをランダムで1枚、オンラインでは抽選で20名に6種セットをプレゼント。7月21日21:30にはインスタライブも開催された。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE에서 2023년 8월 1일부터 NERV와 WILLE 마크 신상품이 잇달아 등장하고 'NERV&WILLE 페어'도 열렸다.</p><h4>상세</h4><p>받침 5종(각 385엔), 볼펜 2종(각 660엔), 메모장(715엔) 등(세금 포함)이 등장했다. TOKYO-01에서는 3,000엔 구매마다 스티커 무작위 1장, 온라인에서는 추첨 20명에게 6종 세트를 증정했다. 7월 21일 21:30 인스타 라이브도 열렸다.</p>",
-   "<h4>Resumen</h4><p>Desde el 1 de agosto de 2023, EVANGELION STORE lanzó productos de NERV y WILLE y celebró la feria NERV & WILLE.</p><h4>Detalles</h4><p>Hubo cinco salvamanteles B5 (385 yenes), dos bolígrafos (660) y una libreta A6 (715), con impuestos; TOKYO-01 regalaba una pegatina aleatoria por cada 3.000 yenes y en línea se sorteaban 20 sets. Un directo de Instagram los presentó el 21 de julio a las 21:30.</p>",
-   "<h4>Aperçu</h4><p>Dès le 1er août 2023, EVANGELION STORE a sorti des produits NERV et WILLE et tenu la foire NERV & WILLE.</p><h4>Détails</h4><p>Cinq sous-mains B5 (385 yens), deux stylos (660) et un carnet A6 (715), taxes incluses ; TOKYO-01 offrait un autocollant aléatoire par tranche de 3 000 yens, en ligne tirage de 20 sets. Un live Instagram les a présentés le 21 juillet à 21 h 30.</p>"
-  ],
-  "d": [
-   "EVANGELION STORE 於 2023 年 8 月 1 日起陸續推出 NERV 與 WILLE 主題新商品，並舉行「NERV＆WILLE Fair」。",
-   "EVANGELION STORE 於 2023 年 8 月 1 日起陸續推出 NERV 同 WILLE 主題新商品，並舉行「NERV＆WILLE Fair」。",
-   "EVANGELION STORE 于 2023 年 8 月 1 日起陆续推出 NERV 与 WILLE 主题新商品，并举行「NERV＆WILLE Fair」。",
-   "From 1 August 2023, EVANGELION STORE released NERV- and WILLE-themed goods and held the NERV & WILLE Fair.",
-   "EVANGELION STOREで2023年8月1日より「NERV」「WILLE」マークにスポットをあてた新商品が続々登場し、「NERV＆WILLEフェア」も開催された。",
-   "EVANGELION STORE에서 2023년 8월 1일부터 NERV와 WILLE 마크 신상품이 잇달아 등장하고 'NERV&WILLE 페어'도 열렸다.",
-   "Desde el 1 de agosto de 2023, EVANGELION STORE lanzó productos de NERV y WILLE y celebró la feria NERV & WILLE.",
-   "Dès le 1er août 2023, EVANGELION STORE a sorti des produits NERV et WILLE et tenu la foire NERV & WILLE."
-  ],
-  "p1": [
-   "日期／期間：2023-07-20",
-   "日期／期間：2023-07-20",
-   "日期／期间：2023-07-20",
-   "Date / Period: 2023-07-20",
-   "日付・期間：2023-07-20",
-   "날짜·기간：2023-07-20",
-   "Fecha / periodo: 2023-07-20",
-   "Date / période: 2023-07-20"
-  ]
- }
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-21"
 }

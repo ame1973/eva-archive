@@ -1,83 +1,191 @@
 {
- "id": "eva-19885",
- "publishedAt": "2023-06-20",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/19885",
-   "label": "EVA INFO JP",
-   "publishedAt": "2023-06-20"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA × 東急歌舞伎町塔酒店聯動客房最後一個月 Final month for Eva × Tokyu Kabukicho Tower hotel rooms エヴァ×東急歌舞伎町タワー ホテルコラボ客室 終了まであと1ヶ月|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/19885",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2023 年 6 月 20 日",
-   "2023 年 6 月 20 日",
-   "2023 年 6 月 20 日",
-   "20 Jun 2023",
-   "2023年6月20日",
-   "2023년 6월 20일",
-   "20 jun 2023",
-   "20 juin 2023"
+  "id": "eva-19885",
+  "publishedAt": "2023-06-20",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2023-04-28",
+    "end": "2023-07-20"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/19885",
+      "label": "EVA INFO JP",
+      "publishedAt": "2023-06-20"
+    }
   ],
-  "t": [
-   "EVA × 東急歌舞伎町塔酒店聯動客房最後一個月",
-   "EVA × 東急歌舞伎町塔酒店聯動客房最後一個月",
-   "EVA × 东急歌舞伎町塔酒店联动客房最后一个月",
-   "Final month for Eva × Tokyu Kabukicho Tower hotel rooms",
-   "エヴァ×東急歌舞伎町タワー ホテルコラボ客室 終了まであと1ヶ月",
-   "에바 × 도큐 가부키초 타워 호텔 콜라보 객실 종료까지 1개월",
-   "Último mes de habitaciones Eva × Tokyu Kabukicho Tower",
-   "Dernier mois des chambres Eva × Tokyu Kabukicho Tower"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」聯動客房實施至 2023 年 7 月 20 日，並開始平日限定額外贈品。",
-   "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」聯動客房實施至 2023 年 7 月 20 日，同埋開始平日限定額外贈品。",
-   "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」联动客房实施至 2023 年 7 月 20 日，并开始平日限定额外赠品。",
-   "Hotel Groove Shinjuku’s Lifestyle Hotel Eva rooms ran until 20 July 2023, with extra weekday-only gifts starting.",
-   "HOTEL GROOVE SHINJUKUの「LIFESTYLE HOTEL EVA」は2023年7月20日まで実施され、平日限定の追加特典もスタートした。",
-   "호텔 그루브 신주쿠의 LIFESTYLE HOTEL EVA는 2023년 7월 20일까지 실시됐고 평일 한정 추가 특전도 시작됐다.",
-   "Las habitaciones Lifestyle Hotel Eva de Hotel Groove Shinjuku duraron hasta el 20 de julio de 2023, con regalos extra entre semana.",
-   "Les chambres Lifestyle Hotel Eva de l’Hotel Groove Shinjuku ont duré jusqu’au 20 juillet 2023, avec cadeaux supplémentaires en semaine."
+  "search": "EVA LIFESTYLE HOTEL EVA HOTEL GROOVE SHINJUKU 東急歌舞伎町タワー TOKYU HOTELS EVANGELION KABUKICHO IMPACT 杯墊 コースター |cat.news",
+  "image": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9d96b9f1e75c2b31b16e5204d8f5e1f5.webp",
+  "link": "https://www.eva-info.jp/19885",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2023 年 6 月 20 日",
+      "2023 年 6 月 20 日",
+      "2023 年 6 月 20 日",
+      "20 Jun 2023",
+      "2023年6月20日",
+      "2023년 6월 20일",
+      "20 jun 2023",
+      "20 juin 2023"
+    ],
+    "t": [
+      "EVA × 東急歌舞伎町塔酒店聯動客房最後一個月",
+      "EVA × 東急歌舞伎町塔酒店聯動客房最後一個月",
+      "EVA × 东急歌舞伎町塔酒店联动客房最后一个月",
+      "Final month for Eva × Tokyu Kabukicho Tower hotel rooms",
+      "エヴァ×東急歌舞伎町タワー ホテルコラボ客室 終了まであと1ヶ月",
+      "에바 × 도큐 가부키초 타워 호텔 콜라보 객실 종료까지 1개월",
+      "Último mes de habitaciones Eva × Tokyu Kabukicho Tower",
+      "Dernier mois des chambres Eva × Tokyu Kabukicho Tower"
+    ],
+    "short": [
+      "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」聯動客房實施至 2023 年 7 月 20 日，並開始平日限定額外贈品。",
+      "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」聯動客房實施至 2023 年 7 月 20 日，並開始平日限定額外贈品。",
+      "HOTEL GROOVE SHINJUKU“LIFESTYLE HOTEL EVA”联动客房实施至 2023 年 7 月 20 日，并开始平日限定额外赠品。",
+      "Hotel Groove Shinjuku’s Lifestyle Hotel Eva rooms ran until 20 July 2023, with extra weekday-only gifts starting.",
+      "HOTEL GROOVE SHINJUKUの「LIFESTYLE HOTEL EVA」は2023年7月20日まで実施され、平日限定の追加特典もスタートした。",
+      "호텔 그루브 신주쿠의 LIFESTYLE HOTEL EVA는 2023년 7월 20일까지 실시됐고 평일 한정 추가 특전도 시작됐다.",
+      "Las habitaciones Lifestyle Hotel Eva de Hotel Groove Shinjuku duraron hasta el 20 de julio de 2023, con regalos extra entre semana.",
+      "Les chambres Lifestyle Hotel Eva de l’Hotel Groove Shinjuku ont duré jusqu’au 20 juillet 2023, avec cadeaux supplémentaires en semaine."
+    ],
+    "full": [
+      "<h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（東急歌舞伎町塔）將一整層客房打造成期間限定「LIFESTYLE HOTEL EVA」，實施期為 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。2023 年 6 月 20 日（星期二）公布結束前最後一個月，並開始平日限定額外贈品。五名駕駛員主題客房共 5 種，可選房型，住宿體驗包括原創商品、聯動雞尾酒與迎賓甜點。</p><h4>詳情</h4><p>客房按面積分三類，每室每晚價格含服務費與消費稅，另收東京都住宿稅每人每晚 100 或 200 日圓，各類房數有限：Entry（22–27㎡）38,200 日圓起；Advance（32㎡）43,200 日圓起；Additional（43–60㎡）55,400 日圓起。平日限定額外贈送「EVANGELION KABUKICHO IMPACT」原創杯墊全 6 款中隨機 1 款及原創襟章隨機 1 款，送完即止。方案只經 TOKYU HOTELS 官網販售。查詢電話 03-6265-9220，受理時間平日 9:00–18:00。圖片為示意，方案內容可能未預告變更。</p><h4>相關資訊</h4><p>官方頁：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p>",
+      "<h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（東急歌舞伎町塔）將一整層客房打造成期間限定「LIFESTYLE HOTEL EVA」，實施期為 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。2023 年 6 月 20 日（星期二）公布結束前最後一個月，並開始平日限定額外贈品。五名駕駛員主題客房共 5 種，可選房型，住宿體驗包括原創商品、聯動雞尾酒與迎賓甜點。</p><h4>詳情</h4><p>客房按面積分三類，每室每晚價格含服務費與消費稅，另收東京都住宿稅每人每晚 100 或 200 日圓，各類房數有限：Entry（22–27㎡）38,200 日圓起；Advance（32㎡）43,200 日圓起；Additional（43–60㎡）55,400 日圓起。平日限定額外贈送「EVANGELION KABUKICHO IMPACT」原創杯墊全 6 款中隨機 1 款及原創襟章隨機 1 款，送完即止。方案只經 TOKYU HOTELS 官網販售。查詢電話 03-6265-9220，受理時間平日 9:00–18:00。圖片為示意，方案內容可能未預告變更。</p><h4>相關資訊</h4><p>官方頁：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p>",
+      "<h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（东急歌舞伎町塔）将一整层客房打造成期间限定“LIFESTYLE HOTEL EVA”，实施期为 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。2023 年 6 月 20 日（星期二）公布结束前最后一个月，并开始平日限定额外赠品。五名驾驶员主题客房共 5 种，可选房型，住宿体验包括原创商品、联动鸡尾酒与迎宾甜点。</p><h4>详情</h4><p>客房按面积分三类，每室每晚价格含服务费与消费税，另收东京都住宿税每人每晚 100 或 200 日圆，各类房数有限：Entry（22–27㎡）38,200 日圆起；Advance（32㎡）43,200 日圆起；Additional（43–60㎡）55,400 日圆起。平日限定额外赠送“EVANGELION KABUKICHO IMPACT”原创杯垫全 6 款中随机 1 款及原创襟章随机 1 款，送完即止。方案只经 TOKYU HOTELS 官网贩售。查询电话 03-6265-9220，受理时间平日 9:00–18:00。图片为示意，方案内容可能未预告变更。</p><h4>相关信息</h4><p>官方页：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p>",
+      "<h4>Overview</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (Tokyu Kabukicho Tower) turned a whole guestroom floor into the limited-time LIFESTYLE HOTEL EVA, running Friday 28 April to Thursday 20 July 2023. On Tuesday 20 June 2023, with one month left, extra weekday-only gifts began. Five pilot-themed room designs were offered, with original goods, collaboration cocktails and welcome sweets as part of the stay.</p><h4>Details</h4><p>Rooms came in three size types, priced per room per night including service charge and consumption tax, plus Tokyo accommodation tax of 100 or 200 yen per person per night, with limited rooms of each type: Entry (22–27㎡) from 38,200 yen; Advance (32㎡) from 43,200 yen; Additional (43–60㎡) from 55,400 yen. On weekdays, guests additionally received one random Evangelion Kabukicho Impact original coaster (six designs) and one random original can badge, while stocks lasted. Plans were sold only via the TOKYU HOTELS website. Enquiries: 03-6265-9220, weekdays 9:00–18:00. Images were illustrative and plan contents could change without notice.</p><h4>Related</h4><p>Official article: <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p>",
+      "<h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（東急歌舞伎町タワー）では客室1フロアを期間限定「LIFESTYLE HOTEL EVA」とし、2023年4月28日（金）から7月20日（木）まで実施した。2023年6月20日（火）に終了まであと1ヶ月と平日限定追加特典の開始が発表された。5名のパイロットをイメージした5種類の客室から選べ、オリジナルグッズやコラボカクテル、ウェルカムスイーツを含む宿泊体験だった。</p><h4>詳細</h4><p>客室は広さ別3タイプで、料金は1室あたりサービス料・消費税込、別途東京都宿泊税が1泊1名100円または200円かかり、各タイプ室数限定だった。エントリー（22～27㎡）1泊38,200円～、アドバンス（32㎡）43,200円～、アディショナル（43～60㎡）55,400円～。平日限定で「EVANGELION KABUKICHO IMPACT」オリジナルコースター全6種からランダム1種とオリジナル缶バッチをランダムで1種追加プレゼントし、なくなり次第終了だった。販売はTOKYU HOTELS公式サイトのみ。問い合わせ電話03-6265-9220、受付は平日9時～18時。画像はイメージで、プラン内容は予告なく変更する場合があった。</p><h4>関連情報</h4><p>公式記事：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p>",
+      "<h4>개요</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel(도큐 가부키초 타워)는 객실 1개 층을 기간 한정 'LIFESTYLE HOTEL EVA'로 운영했고 실시 기간은 2023년 4월 28일 금요일부터 7월 20일 목요일까지였다. 2023년 6월 20일 화요일 종료까지 1개월과 평일 한정 추가 특전 시작이 발표됐다. 파일럿 5명을 이미지한 5종 객실 중 선택할 수 있었고 오리지널 상품, 콜라보 칵테일, 웰컴 스위츠를 포함한 숙박 체험이었다.</p><h4>상세</h4><p>객실은 넓이별 3타입으로 요금은 1실당 서비스료·소비세 포함, 별도로 도쿄도 숙박세가 1박 1인 100엔 또는 200엔 부과됐고 각 타입 객실 수가 한정됐다. 엔트리(22~27㎡) 1박 38,200엔부터, 어드밴스(32㎡) 43,200엔부터, 애디셔널(43~60㎡) 55,400엔부터였다. 평일 한정으로 'EVANGELION KABUKICHO IMPACT' 오리지널 코스터 전 6종 중 랜덤 1종과 오리지널 캔배지 랜덤 1종을 추가로 증정했고 소진 시 종료였다. 판매는 TOKYU HOTELS 공식 사이트에서만 이뤄졌다. 문의 전화 03-6265-9220, 접수는 평일 9~18시였다. 이미지는 예시이며 플랜 내용은 예고 없이 변경될 수 있었다.</p><h4>관련 정보</h4><p>공식 기사: <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p>",
+      "<h4>Resumen</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (Tokyu Kabukicho Tower) convirtió una planta entera en LIFESTYLE HOTEL EVA por tiempo limitado, del viernes 28 de abril al jueves 20 de julio de 2023. El martes 20 de junio de 2023, a un mes del final, empezaron regalos extra solo entre semana. Había cinco diseños de habitación de los pilotos, con productos originales, cócteles de colaboración y dulces de bienvenida.</p><h4>Detalles</h4><p>Las habitaciones eran de tres tamaños, precio por habitación y noche con servicio e impuesto al consumo incluidos, más impuesto de alojamiento de Tokio de 100 o 200 yenes por persona y noche, con número limitado: Entry (22–27㎡) desde 38.200 yenes; Advance (32㎡) desde 43.200; Additional (43–60㎡) desde 55.400. Entre semana se regalaban además un posavasos original Evangelion Kabukicho Impact al azar (seis diseños) y una chapa original al azar, hasta agotar existencias. Los planes solo se vendían en la web de TOKYU HOTELS. Consultas: 03-6265-9220, laborables 9:00–18:00. Las imágenes eran ilustrativas y el contenido podía cambiar sin aviso.</p><h4>Relacionado</h4><p>Artículo oficial: <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p>",
+      "<h4>Aperçu</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (Tokyu Kabukicho Tower) a transformé tout un étage en LIFESTYLE HOTEL EVA pour une durée limitée, du vendredi 28 avril au jeudi 20 juillet 2023. Le mardi 20 juin 2023, à un mois de la fin, des cadeaux supplémentaires réservés aux jours de semaine ont commencé. Cinq designs de chambres aux couleurs des pilotes étaient proposés, avec produits originaux, cocktails de collaboration et douceurs de bienvenue.</p><h4>Détails</h4><p>Les chambres existaient en trois tailles, prix par chambre et par nuit service et taxe de consommation inclus, plus taxe de séjour de Tokyo de 100 ou 200 yens par personne et par nuit, en nombre limité : Entry (22–27㎡) dès 38 200 yens ; Advance (32㎡) dès 43 200 ; Additional (43–60㎡) dès 55 400. En semaine, les clients recevaient en plus un dessous de verre original Evangelion Kabukicho Impact au hasard (six designs) et un badge original au hasard, jusqu'à épuisement. Les formules n'étaient vendues que sur le site TOKYU HOTELS. Renseignements : 03-6265-9220, en semaine 9h–18h. Images non contractuelles, contenu modifiable sans préavis.</p><h4>Liens</h4><p>Article officiel : <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p>"
+    ],
+    "d": [
+      "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」聯動客房實施至 2023 年 7 月 20 日，並開始平日限定額外贈品。",
+      "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」聯動客房實施至 2023 年 7 月 20 日，並開始平日限定額外贈品。",
+      "HOTEL GROOVE SHINJUKU“LIFESTYLE HOTEL EVA”联动客房实施至 2023 年 7 月 20 日，并开始平日限定额外赠品。",
+      "Hotel Groove Shinjuku’s Lifestyle Hotel Eva rooms ran until 20 July 2023, with extra weekday-only gifts starting.",
+      "HOTEL GROOVE SHINJUKUの「LIFESTYLE HOTEL EVA」は2023年7月20日まで実施され、平日限定の追加特典もスタートした。",
+      "호텔 그루브 신주쿠의 LIFESTYLE HOTEL EVA는 2023년 7월 20일까지 실시됐고 평일 한정 추가 특전도 시작됐다.",
+      "Las habitaciones Lifestyle Hotel Eva de Hotel Groove Shinjuku duraron hasta el 20 de julio de 2023, con regalos extra entre semana.",
+      "Les chambres Lifestyle Hotel Eva de l’Hotel Groove Shinjuku ont duré jusqu’au 20 juillet 2023, avec cadeaux supplémentaires en semaine."
+    ],
+    "p1": [
+      "實施：2023-04-28 至 07-20",
+      "實施：2023-04-28 至 07-20",
+      "实施：2023-04-28 至 07-20",
+      "Run: 28 Apr–20 Jul 2023",
+      "実施：2023年4月28日～7月20日",
+      "실시: 2023년 4월 28일~7월 20일",
+      "Periodo: 28 abr–20 jul 2023",
+      "Période : 28 avr.–20 juil. 2023"
+    ],
+    "p2": [
+      "地點：HOTEL GROOVE SHINJUKU（東急歌舞伎町塔）",
+      "地點：HOTEL GROOVE SHINJUKU（東急歌舞伎町塔）",
+      "地点：HOTEL GROOVE SHINJUKU（东急歌舞伎町塔）",
+      "Venue: Hotel Groove Shinjuku, Tokyu Kabukicho Tower",
+      "場所：HOTEL GROOVE SHINJUKU（東急歌舞伎町タワー）",
+      "장소: HOTEL GROOVE SHINJUKU(도큐 가부키초 타워)",
+      "Lugar: Hotel Groove Shinjuku, Tokyu Kabukicho Tower",
+      "Lieu : Hotel Groove Shinjuku, Tokyu Kabukicho Tower"
+    ],
+    "gal1": [
+      "住宿原創商品：T 恤、托特袋、杯墊與襟章",
+      "住宿原創商品：T 恤、托特袋、杯墊與襟章",
+      "住宿原创商品：T 恤、托特袋、杯垫与襟章",
+      "Stay goods: T-shirt, tote bag, coasters and badges",
+      "宿泊グッズ：Tシャツ、トートバッグ、コースター、缶バッチ",
+      "숙박 상품: 티셔츠, 토트백, 코스터, 캔배지",
+      "Productos de la estancia: camiseta, bolsa, posavasos y chapas",
+      "Produits du séjour : t-shirt, tote bag, dessous de verre et badges"
+    ],
+    "gal2": [
+      "平日限定杯墊全 6 款與襟章特寫",
+      "平日限定杯墊全 6 款與襟章特寫",
+      "平日限定杯垫全 6 款与襟章特写",
+      "Close-up of six weekday coasters and a badge",
+      "平日限定コースター全6種と缶バッチのアップ",
+      "평일 한정 코스터 전 6종과 캔배지 클로즈업",
+      "Primer plano de seis posavasos entre semana y una chapa",
+      "Gros plan sur six dessous de verre de semaine et un badge"
+    ],
+    "gal3": [
+      "走廊上的初號機配色服務機械人",
+      "走廊上的初號機配色服務機械人",
+      "走廊上的初号机配色服务机械人",
+      "Unit-01-coloured service robot in the corridor",
+      "廊下の初号機カラーのサービスロボット",
+      "복도의 초호기 컬러 서비스 로봇",
+      "Robot de servicio colores Unidad-01 en el pasillo",
+      "Robot de service aux couleurs de l'Unité-01 dans le couloir"
+    ],
+    "gal4": [
+      "聯動雞尾酒與角色杯墊",
+      "聯動雞尾酒與角色杯墊",
+      "联动鸡尾酒与角色杯垫",
+      "Collaboration cocktails and character coasters",
+      "コラボカクテルとキャラクターコースター",
+      "콜라보 칵테일과 캐릭터 코스터",
+      "Cócteles de colaboración y posavasos de personajes",
+      "Cocktails de collaboration et dessous de verre des personnages"
+    ],
+    "gal5": [
+      "駕駛員主題客房內部",
+      "駕駛員主題客房內部",
+      "驾驶员主题客房内部",
+      "Interior of a pilot-themed guestroom",
+      "パイロットテーマ客室の内部",
+      "파일럿 테마 객실 내부",
+      "Interior de habitación temática de piloto",
+      "Intérieur d'une chambre à thème pilote"
+    ],
+    "gal6": [
+      "浴室洗手台與溫泉企鵝剪影",
+      "浴室洗手台與溫泉企鵝剪影",
+      "浴室洗手台与温泉企鹅剪影",
+      "Bathroom vanity with Pen Pen silhouette",
+      "洗面台とペンペンのシルエット",
+      "욕실 세면대와 펜펜 실루엣",
+      "Lavabo con silueta de Pen Pen",
+      "Vasque de salle de bain avec silhouette de Pen Pen"
+    ]
+  },
+  "related": [
+    "collab:v12"
   ],
-  "full": [
-   "<h4>概要</h4><p>HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」聯動客房實施至 2023 年 7 月 20 日，並開始平日限定額外贈品。</p><h4>詳情</h4><p>五名駕駛員主題客房分三種面積，每晚 38,200 日圓起、43,200 日圓起及 55,400 日圓起；平日額外隨機贈杯墊（全 6 款）及襟章，僅經 TOKYU HOTELS 官網販售。</p>",
-   "<h4>概要</h4><p>HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」聯動客房實施至 2023 年 7 月 20 日，同埋開始平日限定額外贈品。</p><h4>詳情</h4><p>五名駕駛員主題客房分三種面積，每晚 38,200 日圓起、43,200 日圓起同 55,400 日圓起；平日額外隨機贈杯墊（全 6 款）同襟章，僅經 TOKYU HOTELS 官網販售。</p>",
-   "<h4>概要</h4><p>HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」联动客房实施至 2023 年 7 月 20 日，并开始平日限定额外赠品。</p><h4>详情</h4><p>五名驾驶员主题客房分三种面积，每晚 38,200 日圆起、43,200 日圆起及 55,400 日圆起；平日额外随机赠杯垫（全 6 款）及襟章，仅经 TOKYU HOTELS 官网贩售。</p>",
-   "<h4>Overview</h4><p>Hotel Groove Shinjuku’s Lifestyle Hotel Eva rooms ran until 20 July 2023, with extra weekday-only gifts starting.</p><h4>Details</h4><p>Five pilot-themed rooms in three sizes cost from 38,200, 43,200 and 55,400 yen per night; weekday guests got a random coaster from six and a badge, sold only via Tokyu Hotels.</p>",
-   "<h4>概要</h4><p>HOTEL GROOVE SHINJUKUの「LIFESTYLE HOTEL EVA」は2023年7月20日まで実施され、平日限定の追加特典もスタートした。</p><h4>詳細</h4><p>5名のパイロット客室は3タイプで1泊38,200円～、43,200円～、55,400円～。平日はコースター全6種と缶バッジをランダム追加配布し、TOKYU HOTELS HPのみ販売だった。</p>",
-   "<h4>개요</h4><p>호텔 그루브 신주쿠의 LIFESTYLE HOTEL EVA는 2023년 7월 20일까지 실시됐고 평일 한정 추가 특전도 시작됐다.</p><h4>상세</h4><p>5명 파일럿 객실은 3타입으로 1박 38,200엔~, 43,200엔~, 55,400엔~. 평일에는 코스터 전 6종과 캔배지를 무작위 추가 배포했고 TOKYU HOTELS 홈페이지에서만 판매했다.</p>",
-   "<h4>Resumen</h4><p>Las habitaciones Lifestyle Hotel Eva de Hotel Groove Shinjuku duraron hasta el 20 de julio de 2023, con regalos extra entre semana.</p><h4>Detalles</h4><p>Habitaciones de cinco pilotos en tres tamaños desde 38.200, 43.200 y 55.400 yenes por noche; entre semana, posavasos al azar de seis y chapa, solo en Tokyu Hotels.</p>",
-   "<h4>Aperçu</h4><p>Les chambres Lifestyle Hotel Eva de l’Hotel Groove Shinjuku ont duré jusqu’au 20 juillet 2023, avec cadeaux supplémentaires en semaine.</p><h4>Détails</h4><p>Chambres cinq pilotes en trois tailles dès 38 200, 43 200 et 55 400 yens par nuit ; en semaine, dessous de verre au hasard parmi six et badge, uniquement via Tokyu Hotels.</p>"
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-520756409d88045a58e5e46b244e10e1.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9c589b595877feefca2e51ad919d5815.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0afe3564a6504b71942dc3b51dc3f565.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-21203edce07585fb18409c6e28a7097a.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f470bae1a0ad26998610c0922d34d44.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-51362ad101e06b90877105d1e6f9deb0.webp",
+      "altKey": "gal6"
+    }
   ],
-  "d": [
-   "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」聯動客房實施至 2023 年 7 月 20 日，並開始平日限定額外贈品。",
-   "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」聯動客房實施至 2023 年 7 月 20 日，同埋開始平日限定額外贈品。",
-   "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」联动客房实施至 2023 年 7 月 20 日，并开始平日限定额外赠品。",
-   "Hotel Groove Shinjuku’s Lifestyle Hotel Eva rooms ran until 20 July 2023, with extra weekday-only gifts starting.",
-   "HOTEL GROOVE SHINJUKUの「LIFESTYLE HOTEL EVA」は2023年7月20日まで実施され、平日限定の追加特典もスタートした。",
-   "호텔 그루브 신주쿠의 LIFESTYLE HOTEL EVA는 2023년 7월 20일까지 실시됐고 평일 한정 추가 특전도 시작됐다.",
-   "Las habitaciones Lifestyle Hotel Eva de Hotel Groove Shinjuku duraron hasta el 20 de julio de 2023, con regalos extra entre semana.",
-   "Les chambres Lifestyle Hotel Eva de l’Hotel Groove Shinjuku ont duré jusqu’au 20 juillet 2023, avec cadeaux supplémentaires en semaine."
-  ],
-  "p1": [
-   "日期／期間：2023-06-20",
-   "日期／期間：2023-06-20",
-   "日期／期间：2023-06-20",
-   "Date / Period: 2023-06-20",
-   "日付・期間：2023-06-20",
-   "날짜·기간：2023-06-20",
-   "Fecha / periodo: 2023-06-20",
-   "Date / période: 2023-06-20"
-  ]
- }
+  "coverage": {
+    "sourceImages": 7,
+    "detailsChecked": true,
+    "imagesOmitted": "Embedded YouTube video is not a still; ranking/related thumbnails excluded."
+  },
+  "updatedAt": "2026-12-21"
 }
