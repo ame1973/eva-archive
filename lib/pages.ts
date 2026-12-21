@@ -51,6 +51,7 @@ import interval from '../content/pages/interval';
 import timeline from '../content/pages/timeline';
 import series from '../content/pages/series';
 import publications from '../content/pages/publications';
+import games from '../content/pages/games';
 import analysis from '../content/pages/analysis';
 import symbols from '../content/pages/symbols';
 import pilgrimage from '../content/pages/pilgrimage';
@@ -169,6 +170,7 @@ const PAGES: Record<string, (variant?: number) => PageContent> = {
   timeline: () => ({ html: timeline }),
   series: () => ({ html: series }),
   publications: () => ({ html: publications }),
+  games: () => ({ html: games }),
   analysis: () => ({ html: analysis }),
   symbols: () => ({ html: symbols }),
   pilgrimage: () => ({ html: pilgrimage }),
