@@ -29,7 +29,7 @@ function ensureShare(): Promise<typeof import('./share')> {
 }
 const SHARE_TARGET_SELECTOR =
   '.newscard, #codexgrid .cx, .detailcard .cx, .detailcard .gamecard, .impactcard, ' +
-  '#scenegrid .scene, .detailcard .scene, #view-people .subpanel';
+  '.detailcard [data-music-id], #scenegrid .scene, .detailcard .scene, #view-people .subpanel';
 import { fetchData, fetchDataJson } from './data-base';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from './spoil-keys';
 import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';

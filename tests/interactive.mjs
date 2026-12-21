@@ -958,6 +958,14 @@ ok(
 await page.keyboard.press('Escape');
 await page.waitForTimeout(300);
 
+await goto('/music/beautiful/');
+await page.locator('.detailcard [data-music-id="beautiful"] .sharebtn').click();
+await page.waitForSelector('.sharemodal .sharepreview img[src^="blob:"]', {
+  timeout: 15000,
+});
+ok(true, 'music detail loads share controls and renders a preview');
+await page.keyboard.press('Escape');
+
 /* ---- collab category + region + masonry ---- */
 await goto('/collab/');
 await page.waitForSelector('.collabcard', { timeout: 15000 });
