@@ -20,4 +20,7 @@ export const EDGES: [string, string, string, number, number][] = [
   ['penpen', 'shinji', 'gr.e41', 0.4, 1], ['penpen', 'asuka', 'gr.e42', 0.5, 1],
   ['rei', 'kaworu', 'gr.e43', 0.5, -1], ['kaji', 'shinji', 'gr.e44', 0.42, -1],
   ['sakura', 'misato', 'gr.e45', 0.35, -1], ['sumire', 'ritsuko', 'gr.e46', 0.5, 1],
+  ['hikari', 'toji', 'gr.classmates', 0.5, 1], ['hikari', 'shinji', 'gr.classmates', 0.5, -1],
+  ['maya', 'ritsuko', 'gr.operators', 0.5, 1], ['hyuga', 'aoba', 'gr.operators', 0.5, -1],
+  ['hyuga', 'maya', 'gr.operators', 0.5, 1],
 ];

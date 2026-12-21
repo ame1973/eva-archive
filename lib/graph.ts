@@ -1,5 +1,5 @@
 /**
- * Character relationship graph — all 21 profiled characters (main cast
+ * Character relationship graph — all 24 profiled characters (main cast
  * solid pills, supporting cast dashed, smaller). Node pills auto-size
  * to label length; relation labels show only for the selected
  * character, on a backing plate. Layout is concentric rings around
@@ -37,10 +37,13 @@ interface GraphNode {
 }
 
 const NODES: Record<string, GraphNode> = {
-  keel: { ring: 2, angle: -90, label: 'gr.keel.label', person: 'p-keel', desc: 'gr.keel.desc' },
+  hikari: { ring: 2, angle: -25.7, label: 'gr.hikari.label', person: 'p-hikari', desc: 'gr.hikari.desc' },
+  maya: { ring: 2, angle: -154.3, label: 'gr.maya.label', person: 'p-maya', desc: 'gr.maya.desc' },
+  hyuga: { ring: 2, angle: -128.6, label: 'gr.hyuga.label', person: 'p-hyuga', desc: 'gr.hyuga.desc' },
+  keel: { ring: 2, angle: -77.1, label: 'gr.keel.label', person: 'p-keel', desc: 'gr.keel.desc' },
   yui: { ring: 1, angle: -130, label: 'gr.yui.label', core: true, person: 'p-yui', desc: 'gr.yui.desc' },
   gendo: { ring: 1, angle: -90, label: 'gr.gendo.label', core: true, person: 'p-gendo', desc: 'gr.gendo.desc' },
-  fuyutsuki: { ring: 2, angle: -122.7, label: 'gr.fuyutsuki.label', person: 'p-fuyutsuki', desc: 'gr.fuyutsuki.desc' },
+  fuyutsuki: { ring: 2, angle: -102.9, label: 'gr.fuyutsuki.label', person: 'p-fuyutsuki', desc: 'gr.fuyutsuki.desc' },
   kaji: { ring: 1, angle: 150, label: 'gr.kaji.label', person: 'p-kaji', desc: 'gr.kaji.desc' },
   ritsuko: { ring: 1, angle: -170, label: 'gr.ritsuko.label', person: 'p-ritsuko', desc: 'gr.ritsuko.desc' },
   rei: { ring: 1, angle: -50, label: 'gr.rei.label', core: true, person: 'p-rei', desc: 'gr.rei.desc' },
@@ -49,15 +52,15 @@ const NODES: Record<string, GraphNode> = {
   shinji: { ring: 0, angle: 0, label: 'gr.shinji.label', main: true, core: true, person: 'p-shinji', desc: 'gr.shinji.desc' },
   mari: { ring: 1, angle: 30, label: 'gr.mari.label', core: true, person: 'p-mari', desc: 'gr.mari.desc' },
   asuka: { ring: 1, angle: -10, label: 'gr.asuka.label', core: true, person: 'p-asuka', desc: 'gr.asuka.desc' },
-  penpen: { ring: 2, angle: 171.8, label: 'gr.penpen.label', person: 'p-penpen', desc: 'gr.penpen.desc' },
-  toji: { ring: 2, angle: -57.3, label: 'gr.toji.label', person: 'p-toji', desc: 'gr.toji.desc' },
-  kensuke: { ring: 2, angle: -24.5, label: 'gr.kensuke.label', person: 'p-kensuke', desc: 'gr.kensuke.desc' },
-  aoba: { ring: 2, angle: -155.5, label: 'gr.aoba.label', person: 'p-aoba', desc: 'gr.aoba.desc' },
-  sakura: { ring: 2, angle: 8.2, label: 'gr.sakura.label', person: 'p-sakura', desc: 'gr.sakura.desc' },
-  midori: { ring: 2, angle: 40.9, label: 'gr.midori.label', person: 'p-midori', desc: 'gr.midori.desc' },
-  sumire: { ring: 2, angle: 73.6, label: 'gr.sumire.label', person: 'p-sumire', desc: 'gr.sumire.desc' },
-  tama: { ring: 2, angle: 106.4, label: 'gr.tama.label', person: 'p-tama', desc: 'gr.tama.desc' },
-  takao: { ring: 2, angle: 139.1, label: 'gr.takao.label', person: 'p-takao', desc: 'gr.takao.desc' },
+  penpen: { ring: 2, angle: 154.3, label: 'gr.penpen.label', person: 'p-penpen', desc: 'gr.penpen.desc' },
+  toji: { ring: 2, angle: -51.4, label: 'gr.toji.label', person: 'p-toji', desc: 'gr.toji.desc' },
+  kensuke: { ring: 2, angle: 0, label: 'gr.kensuke.label', person: 'p-kensuke', desc: 'gr.kensuke.desc' },
+  aoba: { ring: 2, angle: -180, label: 'gr.aoba.label', person: 'p-aoba', desc: 'gr.aoba.desc' },
+  sakura: { ring: 2, angle: 25.7, label: 'gr.sakura.label', person: 'p-sakura', desc: 'gr.sakura.desc' },
+  midori: { ring: 2, angle: 51.4, label: 'gr.midori.label', person: 'p-midori', desc: 'gr.midori.desc' },
+  sumire: { ring: 2, angle: 77.1, label: 'gr.sumire.label', person: 'p-sumire', desc: 'gr.sumire.desc' },
+  tama: { ring: 2, angle: 102.9, label: 'gr.tama.label', person: 'p-tama', desc: 'gr.tama.desc' },
+  takao: { ring: 2, angle: 128.6, label: 'gr.takao.label', person: 'p-takao', desc: 'gr.takao.desc' },
 };
 
 /* Ring geometry per mode: centre + [rx, ry] for rings 0/1/2. */
