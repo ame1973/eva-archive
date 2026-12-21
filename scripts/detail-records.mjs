@@ -48,7 +48,9 @@ function contentIds(view, re) {
 export function detailRecordIds() {
   return {
     news: recordFileIds('news'),
-    codex: contentIds('codex', /<article\b[^>]*class="cx"[^>]*\bid="cx-([^"]+)"/g),
+    codex: ['codex', 'glossary'].flatMap((view) =>
+      contentIds(view, /<article\b[^>]*class="cx"[^>]*\bid="cx-([^"]+)"/g),
+    ),
     impact: contentIds('impact', /data-i18n="im\.([a-z]+\d+)\.t"/g),
     collab: recordFileIds('collab'),
     scenes: contentIds('scenes', /data-i18n="(sc\d+)\.src"/g),

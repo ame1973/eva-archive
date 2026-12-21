@@ -26,7 +26,7 @@
  * src/lib/routes.ts for editorial views and people/codex/scenes
  * detail pages. News/collab/impact records are out of scope.
  */
-import { detailItems } from './details';
+import { detailItems, isGlossaryItem } from './details';
 import { langIndex, localizedPath, type Lang } from './locale';
 
 export interface LinkEntity {
@@ -250,7 +250,7 @@ export function entityRegistry(lang: Lang): LinkEntity[] {
       usable.sort((a, b) => b.length - a.length);
       entities.push({
         id,
-        href: localizedPath(item.path, lang),
+        href: localizedPath(isGlossaryItem(item) ? `/glossary/#cx-${item.id}` : item.path, lang),
         names: usable,
       });
     }

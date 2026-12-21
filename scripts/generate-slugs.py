@@ -55,8 +55,9 @@ def main():
     for path in sorted(glob.glob(f'{ROOT}/data/news/*.json')):
         r = json.load(open(path, encoding='utf-8'))
         items['news'][r['id']] = r['i18n']['t'][3]
-    for i in content_ids('codex', r'id=\\"cx-([^\\"]+)\\"'):
-        items['codex'][i] = en(f'cx.{i}.name')
+    for view in ('codex', 'glossary'):
+        for i in content_ids(view, r'id=\\"cx-([^\\"]+)\\"'):
+            items['codex'][i] = en(f'cx.{i}.name')
     for i in content_ids('impact', r'data-i18n=\\"im\.([a-z]+\d+)\.t\\"'):
         items['impact'][i] = en(f'im.{i}.t')
     for path in sorted(glob.glob(f'{ROOT}/data/collab/*.json')):

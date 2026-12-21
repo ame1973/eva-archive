@@ -40,6 +40,7 @@ import {
 } from './locale';
 import pageMeta from '../data/page-meta.json';
 import codexHtml from '../content/pages/codex';
+import glossaryHtml from '../content/pages/glossary';
 import impactHtml from '../content/pages/impact';
 import collab, { collabCardHtml } from './collab';
 import { impactDateMeta, impactDetailCardHtml } from './impact';
@@ -193,8 +194,13 @@ function newsItem(r: NewsRecord): DetailItem {
   };
 }
 
+export function isGlossaryItem(item: DetailItem): boolean {
+  return item.section === 'codex' && (item.group === 'tech' || item.group === 'term');
+}
+
 function codexItems(): DetailItem[] {
-  return extractCards(codexHtml, /<(article)\b[^>]*class="cx"[^>]*>/).flatMap(
+  // Retain previously shared codex URLs for entries moved to the glossary.
+  return extractCards(codexHtml + glossaryHtml, /<(article)\b[^>]*class="cx"[^>]*>/).flatMap(
     (card) => {
       const idm = card.match(/\bid="cx-([^"]+)"/);
       if (!idm) return [];
@@ -1074,14 +1080,15 @@ export function detailPageHtml(
     ),
   );
   const img = escAttr(shareImage(item, lang).url);
-  const backLabel = item.section === 'people' || item.section === 'codex'
-    ? `<span data-i18n="h.${item.section}"></span>`
+  const parent = isGlossaryItem(item) ? 'glossary' : item.section;
+  const backLabel = ['people', 'codex', 'glossary'].includes(parent)
+    ? `<span data-i18n="h.${parent}"></span>`
     : siteName(lang);
   return localizeHtml(
     `<section class="view detailview" id="view-${item.section}" ` +
       `data-detail-titles="${titles}" data-detail-descs="${descs}" data-detail-image="${img}">` +
       `<div class="wrap">` +
-      `<p class="detailback"><a class="offbtn" href="/${item.section}/">← ${backLabel}</a></p>` +
+      `<p class="detailback"><a class="offbtn" href="/${parent}/">← ${backLabel}</a></p>` +
       `<div class="detailgrid"><div class="detailcard">${uncroppedCardImages(promoteDetailTitle(item), item.section)}${relatedLinksHtml(item, lang)}</div>` +
       /* Slim (Astro) pages carry an empty placeholder the runtime
          fills from the /data/side pools; rendering the full picks

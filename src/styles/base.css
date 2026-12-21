@@ -240,6 +240,11 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 @media(min-width:701px){.codex{grid-template-columns:1fr 1fr}}
 .cx{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden;
   transition:border-color .15s}
+.lexicon,.lexicon article{scroll-margin-top:140px}
+.lexicon>h3{margin:30px 0 16px;padding-left:12px;border-left:5px solid var(--acc);font-family:var(--serif)}
+.lexicon article:target{border-color:var(--acc);box-shadow:inset 4px 0 var(--acc)}
+.lexicon .cx img{width:100%;max-height:240px;object-fit:contain;background:#080808}
+.lexicon .cx .chips a[href^="https"]{border-color:var(--line);color:var(--mut)}
 .cx:hover{border-color:var(--acc-dim)}
 .cx .in{padding:16px 18px 18px}
 .cx :is(h3,h1.detailh1,.cardheading){font-family:var(--serif);font-weight:900;font-size:21px;letter-spacing:.04em;margin:0}
