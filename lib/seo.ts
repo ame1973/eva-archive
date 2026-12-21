@@ -106,6 +106,7 @@ export interface PageJsonLdInput {
   description: string;
   image: string;
   lang?: Lang;
+  path?: string;
 }
 
 /** WebPage + BreadcrumbList for one route in one language. */
@@ -115,8 +116,9 @@ export function pageJsonLd({
   description,
   image,
   lang = DEFAULT_LANG,
+  path,
 }: PageJsonLdInput): object {
-  const url = absoluteUrl(routePath(view, lang));
+  const url = absoluteUrl(path ?? routePath(view, lang));
   const homeUrl = absoluteUrl(routePath('home', lang));
   const breadcrumb =
     view === 'home'
@@ -129,7 +131,7 @@ export function pageJsonLd({
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': view === 'news' ? 'CollectionPage' : 'WebPage',
+        '@type': view === 'news' || view === 'collab' ? 'CollectionPage' : 'WebPage',
         '@id': url + '#webpage',
         url,
         name,
@@ -137,13 +139,13 @@ export function pageJsonLd({
         inLanguage: lang,
         isPartOf: { '@id': SITE_ID },
         primaryImageOfPage: absoluteUrl(image),
-        breadcrumb: { '@id': url + '#breadcrumb' },
+        ...(view === 'home' ? {} : { breadcrumb: { '@id': url + '#breadcrumb' } }),
       },
-      {
+      ...(view === 'home' ? [] : [{
         '@type': 'BreadcrumbList',
         '@id': url + '#breadcrumb',
         itemListElement: breadcrumb,
-      },
+      }]),
     ],
   };
 }

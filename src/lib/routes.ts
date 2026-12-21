@@ -5,8 +5,10 @@
  * pageJsonLdFor / detailJsonLd. Server-only (build time).
  */
 import { getPage, pageJsonLdFor, pageMetadata } from '../../lib/pages';
-import { NEWS_PAGES } from '../../lib/news';
+import news, { NEWS_PAGES, NEWS_PER_PAGE } from '../../lib/news';
 import {
+  COLLAB_BATCH,
+  collabCategoryRecords,
   COLLAB_CATEGORY_PAGES,
   collabCategoryKey,
   collabCategoryPageHtml,
@@ -23,7 +25,7 @@ import {
   getDetail,
   type DetailSection,
 } from '../../lib/details';
-import { absoluteUrl } from '../../lib/seo';
+import { absoluteUrl, metaDescription, pageJsonLd, siteName } from '../../lib/seo';
 import { localizedPath, pickLang, type Lang } from '../../lib/locale';
 import type { EvaMetadata } from '../../lib/metadata';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from '../../lib/spoil-keys';
@@ -129,7 +131,8 @@ export interface RenderedPage {
 export function conciseJsonLd(data: object): object {
   const graph = (data as { '@graph'?: Record<string, unknown>[] })['@graph'];
   if (!Array.isArray(graph)) return data;
-  const page = graph.find((node) => node['@type'] === 'WebPage') ?? {};
+  const page = graph.find((node) => ['WebPage', 'CollectionPage'].includes(String(node['@type'])));
+  if (!page) return data;
   const crumbs = graph.find((node) => node['@type'] === 'BreadcrumbList');
   const article = graph.find((node) => node['@type'] === 'Article');
   const event = graph.find((node) => node['@type'] === 'Event');
@@ -157,7 +160,7 @@ export function conciseJsonLd(data: object): object {
       }
     : undefined;
   const webPage: Record<string, unknown> = {
-    '@type': 'WebPage',
+    '@type': page['@type'],
     name: page.name,
     inLanguage: page.inLanguage,
   };
@@ -167,6 +170,10 @@ export function conciseJsonLd(data: object): object {
       '@context': 'https://schema.org',
       ...webPage,
     };
+    if (page['@type'] === 'CollectionPage') {
+      out.url = page.url;
+      out.description = page.description;
+    }
     if (breadcrumb) out.breadcrumb = breadcrumb;
     return out;
   }
@@ -274,6 +281,23 @@ export function renderDetail(
   };
 }
 
+function listingMetadata(base: EvaMetadata, lang: Lang, name: string, description: string): EvaMetadata {
+  description = metaDescription(description, lang);
+  const title = name + (lang === 'en' ? ' | ' : '｜') + siteName(lang);
+  return {
+    ...base, title, description,
+    openGraph: { ...base.openGraph, title, description },
+    twitter: { ...base.twitter, title, description },
+  };
+}
+
+function listingGraph(view: string, lang: Lang, metadata: EvaMetadata) {
+  return conciseJsonLd(pageJsonLd({
+    view, lang, name: metadata.title, description: metadata.description,
+    path: metadata.alternates.canonical, image: metadata.openGraph.images[0].url,
+  }));
+}
+
 /** News listing page N (1 is also served at /news/). Each pagination
  *  page self-canonicalises with hreflang to the same page in every
  *  language. */
@@ -295,16 +319,18 @@ export function renderNewsPage(
     pageNumber <= 1
       ? pageMetadata('news', '/news/', lang)
       : pageMetadata('news', `/news/${pageNumber}/`, lang);
-  const metadata =
-    pageNumber <= 1
-      ? base
-      : { ...base, title: `${base.title} · ${pageNumber}` };
+  const offset = (pageNumber - 1) * NEWS_PER_PAGE;
+  const entries = news.slice(offset, offset + NEWS_PER_PAGE);
+  const dates = [entries.at(-1)?.publishedAt, entries[0]?.publishedAt].filter(Boolean).join(' – ');
+  const name = base.title.split(/ \| |｜/)[0] + ' · ' + pageNumber;
+  const metadata = pageNumber === 1 ? base : listingMetadata(base, lang,
+    name + ' · ' + dates, [dates, ...entries.slice(0, 2).map((entry) => pickLang(entry.i18n.t, lang))].join(' · '));
   return {
     runtimeView: 'news',
     shellView: 'news',
     html: slimHtml(promoteFirstImage(content.html)),
     metadata,
-    jsonLd: [conciseJsonLd(pageJsonLdFor('news', lang))],
+    jsonLd: [listingGraph('news', lang, metadata)],
     slim: true,
     newsPage: pageNumber,
     prevHref:
@@ -334,11 +360,12 @@ export function renderCollabCategoryPage(
     lang,
   );
   const base = pageMetadata('collab', collabCategoryPath(cat, pageNumber), lang);
-  const metadata = {
-    ...base,
-    title:
-      `${base.title} · ${label}` + (pageNumber > 1 ? ` · ${pageNumber}` : ''),
-  };
+  const category = label + (pageNumber > 1 ? ' · ' + pageNumber : '');
+  const name = category + ' · ' + base.title.split(/ \| |｜/)[0];
+  const records = collabCategoryRecords(cat);
+  const offset = (pageNumber - 1) * COLLAB_BATCH;
+  const examples = records.slice(offset, offset + 2).map((item) => pickLang(item.i18n.t, lang));
+  const metadata = listingMetadata(base, lang, name, [category, ...examples].join(' · '));
   const pagePath = (n: number) =>
     localizedPath(collabCategoryPath(cat, n), lang);
   return {
@@ -353,7 +380,7 @@ export function renderCollabCategoryPage(
       ),
     ),
     metadata,
-    jsonLd: [conciseJsonLd(pageJsonLdFor('collab', lang))],
+    jsonLd: [listingGraph('collab', lang, metadata)],
     slim: true,
     crumbTitle: label,
     prevHref:

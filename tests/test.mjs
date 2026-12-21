@@ -175,7 +175,7 @@ ok(
   ),
   'news page 2 next',
 );
-ok(/<title>[^<]*· 2<\/title>/.test(newsPage2), 'news page 2 title suffix');
+ok(/<title>[^<]*· 2 · [^<]+<\/title>/.test(newsPage2), 'news page 2 includes number and date range');
 const newsPage1 = requote(read('news/1/index.html'));
 ok(
   newsPage1.includes(
@@ -1602,8 +1602,8 @@ const collabCatPages = (() => {
 })();
 ok(
   (viewsShard.match(/<url>/g) ?? []).length ===
-    (VIEWS.length - 1) * LANGS.length + collabCatPages * LANGS.length,
-  'sitemap views shard url count (views + collab category pages)',
+    (VIEWS.length - 1 + NEWS_PAGES - 1 + collabCatPages) * LANGS.length,
+  'sitemap views shard url count including canonical news and collab pages',
 );
 ok(!viewsShard.includes('feed.xml'), 'sitemap excludes feeds');
 ok(!viewsShard.includes('hreflang'), 'sitemap loc+lastmod only, no hreflang');

@@ -5,7 +5,7 @@
  * search-engine size limits despite tens of thousands of URLs.
  */
 import type { APIRoute, GetStaticPaths } from 'astro';
-import news from '../../../lib/news';
+import news, { NEWS_PAGES } from '../../../lib/news';
 import { VIEWS } from '../../../lib/navigation';
 import { absoluteUrl, routePath } from '../../../lib/seo';
 import { detailItems } from '../../../lib/details';
@@ -24,8 +24,7 @@ import {
  * is listed once per language as loc + lastmod only: hreflang
  * alternates live in each page's HTML head (repeating nine of them
  * per URL was ~47MB of sitemap), and priority/changefreq are
- * ignored by search engines. News pagination and bookmarks are
- * excluded. lastmod is the later of the publish date
+ * ignored by search engines. Bookmarks and the /news/1/ alias are excluded. lastmod is the later of the publish date
  * (publishedAt) and the record's last substantive update
  * (updatedAt), when recorded.
  */
@@ -84,9 +83,12 @@ function entriesFor(id: string): SitemapEntry[] {
             : {}),
         })),
     );
-    /* Static collab category pages are landing pages (unlike
-       news pagination, which canonicalises into the list), so
-       they belong in the sitemap. */
+    // Every page from 2 onwards has its own canonical and date range.
+    const newsUrls = Array.from({ length: NEWS_PAGES - 1 }, (_, i) => i + 2).flatMap(
+      (page) => LANGS.map((lang) => ({
+        url: absoluteUrl(localizedPath('/news/' + page + '/', lang)),
+      })),
+    );
     const collabUrls = COLLAB_CATEGORIES.flatMap((cat) =>
       Array.from({ length: COLLAB_CATEGORY_PAGES[cat] }, (_, i) => i + 1).flatMap(
         (page) =>
@@ -97,7 +99,7 @@ function entriesFor(id: string): SitemapEntry[] {
     );
     /* Feeds are not sitemap entries: RSS autodiscovery already
        advertises them, and a feed is not a page to index. */
-    return [...viewUrls, ...collabUrls];
+    return [...viewUrls, ...newsUrls, ...collabUrls];
   }
   const items =
     id === 'content'

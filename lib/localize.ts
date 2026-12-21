@@ -88,6 +88,10 @@ for (const record of collab) {
   }
 }
 
+export function dictText(key: string): string[] {
+  return [...(DICT[key] ?? ['', '', '', key, '', '', '', ''])];
+}
+
 export function dictValue(key: string, lang: Lang): string | null {
   const entry = DICT[key];
   if (!entry) return null;

@@ -211,9 +211,8 @@ export const PAGE_META = pageMeta as unknown as Record<string, PageMetaEntry>;
 
 /** Share/SEO metadata for a view in one language: localised
  *  title/description, self-canonical for that language's URL and
- *  hreflang alternates for all eight. `canonicalPath` (unprefixed)
- *  overrides the self-canonical for duplicate-content routes (news
- *  pagination canonicalises to /news/ in each language). */
+ *  hreflang alternates for every locale. The unprefixed canonical
+ *  path also identifies a specific listing page. */
 export function pageMetadata(
   view: string,
   canonicalPath?: string,

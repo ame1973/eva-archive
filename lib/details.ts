@@ -25,7 +25,7 @@ import {
   SITE_ID,
   siteName,
 } from './seo';
-import { localizeHtml } from './localize';
+import { dictText, localizeHtml } from './localize';
 import {
   DATA_LANGS,
   DEFAULT_LANG,
@@ -42,11 +42,6 @@ import collab, { collabCardHtml } from './collab';
 import { impactDateMeta, impactDetailCardHtml } from './impact';
 import scenesHtml from '../content/pages/scenes';
 import peopleHtml from '../content/pages/people';
-import homeStory from '../data/i18n/home-story.json';
-import episodesCodex from '../data/i18n/episodes-codex.json';
-import peopleScenes from '../data/i18n/people-scenes.json';
-import scenesDetail from '../data/i18n/scenes-detail.json';
-import impactDict from '../data/i18n/impact.json';
 import { slugFor } from './slugs';
 import { publishedAtOf, type EventPeriod } from './dates';
 import { EDGES } from './relationships';
@@ -99,23 +94,6 @@ export interface DetailItem {
   org?: string;
   regions?: string[];
   html: string;
-}
-
-type Dict = Record<string, string[]>;
-/* home-story carries the older scenes' sc*.src/ctx strings;
-   people-scenes / scenes-detail override where they redefine a
-   key (same merge order as lib/localize.ts). */
-const DICT: Dict = Object.assign(
-  {},
-  homeStory,
-  episodesCodex,
-  peopleScenes,
-  scenesDetail,
-  impactDict,
-) as Dict;
-
-function dictText(key: string): string[] {
-  return DICT[key] ?? ['', '', '', key, '', '', '', ''];
 }
 
 function stripTags(html: string): string {
@@ -387,6 +365,19 @@ export function getDetail(
   return BY_KEY.get(`${section}:${id}`) ?? null;
 }
 
+// Recurring events can reuse a translated headline years apart.
+const repeatedHeadlines = new Map<Lang, Set<string>>();
+for (const lang of LANGS) {
+  const seen = new Set<string>();
+  const repeated = new Set<string>();
+  for (const item of detailItems('news')) {
+    const title = pickLang(item.titles, lang);
+    if (seen.has(title)) repeated.add(title);
+    seen.add(title);
+  }
+  repeatedHeadlines.set(lang, repeated);
+}
+
 const FALLBACK_IMAGE = '/assets/images/logo.png';
 
 /**
@@ -423,8 +414,16 @@ export function detailMetadata(
   lang: Lang = DEFAULT_LANG,
 ): EvaMetadata {
   const itemTitle = pickLang(item.titles, lang);
-  const title = metaTitle(itemTitle, lang);
-  const desc = metaDescription(pickLang(item.descs, lang) || itemTitle, lang);
+  const summary = pickLang(item.descs, lang) || itemTitle;
+  const label = sectionName(item.section, lang);
+  const period = item.eventPeriod;
+  const date = [period?.start, period?.end].filter(Boolean).join(' – ') || item.publishedAt;
+  const repeated = item.section === 'news' && repeatedHeadlines.get(lang)?.has(itemTitle);
+  const suffix = item.section === 'collab' ? label : repeated && item.publishedAt;
+  const title = metaTitle(suffix ? itemTitle + ' · ' + suffix : itemTitle, lang);
+  const desc = metaDescription(item.section === 'collab'
+    ? [label, date, summary].filter(Boolean).join(' · ')
+    : repeated ? [item.publishedAt, summary].filter(Boolean).join(' · ') : summary, lang);
   const img = item.image ?? FALLBACK_IMAGE;
   const canonical = localizedPath(item.path, lang);
   return {
