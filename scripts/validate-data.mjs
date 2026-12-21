@@ -316,6 +316,37 @@ for (const [section, map] of Object.entries(slugs)) {
     seen.set(slug, id);
   }
 }
+/* Slug completeness (2026-12-22): every detail record must have
+   a slug entry, enumerated from the real record sources, never
+   from slugs.json itself. 178 news/collab records once rendered
+   at raw-id URLs because nothing checked this; a missing entry
+   now fails validation — run python3 scripts/generate-slugs.py
+   (existing slugs are preserved) before pushing. A record that
+   was already live at its raw-id URL also needs an entry in
+   data/slug-redirects.json so the old URL keeps a stub. */
+{
+  const liveIds = detailRecordIds();
+  for (const [section, ids] of Object.entries(liveIds)) {
+    for (const id of ids) {
+      if (!slugs[section]?.[id])
+        errors.push(`slugs ${section}/${id}: missing slug (run python3 scripts/generate-slugs.py)`);
+    }
+  }
+  const redirects = read(path.join(root,'data','slug-redirects.json'));
+  for (const [section, map] of Object.entries(redirects)) {
+    const liveSlugs = new Set(Object.values(slugs[section] ?? {}));
+    for (const [oldId, slug] of Object.entries(map)) {
+      if (!liveIds[section]?.includes(oldId))
+        errors.push(`slug-redirects ${section}/${oldId}: record no longer exists`);
+      if (slugs[section]?.[oldId] !== slug)
+        errors.push(`slug-redirects ${section}/${oldId}: target ${slug} != current slug ${slugs[section]?.[oldId]}`);
+      if (oldId === slug)
+        errors.push(`slug-redirects ${section}/${oldId}: old id equals slug, no stub needed`);
+      if (liveSlugs.has(oldId) && slugs[section]?.[oldId] !== oldId)
+        errors.push(`slug-redirects ${section}/${oldId}: old id is another record's slug, stub would shadow its page`);
+    }
+  }
+}
 /* Short-link registry (share QR codes): every detail record must
    have exactly one permanent 6-char code, codes must be unique,
    and each code must match the deterministic hash of
@@ -345,7 +376,7 @@ for (const [section, map] of Object.entries(slugs)) {
   };
   /* Every real detail record needs a code — enumerating
      slugs.json here once hid ~178 records whose share QR had
-     no stub (they render at raw-id URLs without a slug). */
+     no stub (they then rendered at raw-id URLs, no slug). */
   for (const [section, ids] of Object.entries(detailRecordIds())) {
     for (const id of ids) {
       const key = `${section}:${id}`;

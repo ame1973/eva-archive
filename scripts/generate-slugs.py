@@ -6,6 +6,11 @@ Slugs are descriptive English keywords, lowercase, hyphenated,
 unique within their section. Internal ids stay unchanged (data,
 i18n keys, bookmarks); only URLs use slugs. Re-run after adding
 items; existing slugs are preserved so URLs never churn.
+Entries for records that no longer exist (merged/deleted) are
+kept too: their slug URLs were once live, and dropping the
+registry entry would silently lose that history. Run this
+before validate whenever records are added — validate fails
+on any detail record without a slug entry.
 """
 import glob
 import json
@@ -83,6 +88,12 @@ def main():
     out = {}
     for section, titles in items.items():
         used, slugs = set(), {}
+        # Reserve slugs of merged/deleted records first so a new
+        # record can never reuse a once-live slug URL.
+        for i, slug in existing.get(section, {}).items():
+            if i not in titles:
+                slugs[i] = slug
+                used.add(slug)
         for i, title in titles.items():
             slug = existing.get(section, {}).get(i) or slugify(title)
             base, n = slug, 2

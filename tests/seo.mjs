@@ -13,7 +13,9 @@ let duplicates = 0;
 
 export function inspectPage(file, route, lang) {
   const head = fs.readFileSync(file, 'utf8').split('</head>', 1)[0];
-  if (head.includes('content=noindex')) return;
+  /* Redirect stubs (short-link, slug-redirect) are noindex
+     and canonicalise elsewhere; they are not canonical pages. */
+  if (head.includes('noindex')) return;
   assert(head.includes('rel=canonical'), route);
   const canonical = head.match(/rel=canonical href=([^ >]+)/)?.[1];
   if (route.endsWith('/news/1/')) {
