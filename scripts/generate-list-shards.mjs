@@ -34,54 +34,12 @@ import { newsYearRanges } from './news-years.mjs';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const outRoot = path.join(root, 'public', 'data', 'list');
 
-/* Dictionary order everywhere: [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr]. */
-/* Rendered languages (yue removed 2026-12-20); content arrays keep
-   dictionary order, so li is the DATA_LANGS index. */
-const DATA_LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
-const LANGS = ['zh-Hant', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
-const EN = 3;
+import {
+  LANGS, DATA_LANGS, NEWS_PER_PAGE, COLLAB_BATCH, NEWS_CATEGORIES,
+  REGIONS, COLLAB_CATEGORIES, NEWS_LABELS as CATKEY, REGION_LABELS as REGKEY,
+} from '../lib/config.ts';
 
-const NEWS_PER_PAGE = 30;
-const COLLAB_BATCH = 30;
-
-const NEWS_CATEGORIES = [
-  'all',
-  'new',
-  'stream',
-  'event',
-  'food',
-  'live',
-  'goods',
-  'official',
-];
-const REGIONS = ['all', 'jp', 'cn', 'hk', 'tw', 'kr', 'sg', 'global'];
-const COLLAB_CATEGORIES = [
-  'brands',
-  'fashion',
-  'games',
-  'travel',
-  'products',
-  'events',
-];
-
-const CATKEY = {
-  new: 'nw.cNew',
-  stream: 'nw.cStream',
-  event: 'nw.cEvent',
-  food: 'nw.cFood',
-  live: 'nw.cLive',
-  goods: 'nw.cGoods',
-  official: 'nw.cOfficial',
-};
-const REGKEY = {
-  jp: 'nw.rJp',
-  cn: 'nw.rCn',
-  hk: 'nw.rHk',
-  tw: 'nw.rTw',
-  kr: 'nw.rKr',
-  sg: 'nw.rSg',
-  global: 'nw.rGlobal',
-};
+const EN = DATA_LANGS.indexOf('en');
 
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));

@@ -9,7 +9,7 @@
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const SITE_URL = 'https://eva.huanxiang.io';
+import { SITE_URL } from '../lib/config.ts';
 /* Output directory (dist/ by default). */
 const outDir = process.argv[2] ?? 'dist';
 const shardDir = join(process.cwd(), outDir, 'sitemap');

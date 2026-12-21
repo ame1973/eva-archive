@@ -149,8 +149,7 @@ for (const { record, file } of collab) {
 
 /* Rendered languages (yue removed 2026-12-20); content arrays keep
    dictionary order, so li is the DATA_LANGS index. */
-const DATA_LANGS = ['zh-Hant', 'yue', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
-const LANGS = ['zh-Hant', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
+import { DATA_LANGS, LANGS } from '../lib/config.ts';
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 /* Tuples, not objects: field names repeated per entry per

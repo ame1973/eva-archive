@@ -78,19 +78,12 @@ for (const [name, dict] of [
    downloads only its own language instead of all eight. */
 /* Dictionary order keeps the Cantonese slot (index 1) even though
    yue no longer renders; no yue chunk is generated. */
-const LANGS = [
-  ['zh-Hant', 0],
-  ['zh-Hans', 2],
-  ['en', 3],
-  ['ja', 4],
-  ['ko', 5],
-  ['es', 6],
-  ['fr', 7],
-];
+import { DATA_LANGS, LANGS } from '../lib/config.ts';
 const perLangDir = path.join(root, 'data', 'i18n-runtime');
 fs.mkdirSync(perLangDir, { recursive: true });
 fs.rmSync(path.join(perLangDir, 'yue.json'), { force: true });
-for (const [lang, i] of LANGS) {
+for (const lang of LANGS) {
+  const i = DATA_LANGS.indexOf(lang);
   const dict = {};
   for (const [key, value] of Object.entries(runtime)) {
     dict[key] = value[i] || value[3];

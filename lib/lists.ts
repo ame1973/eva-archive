@@ -1,3 +1,4 @@
+import { NEWS_CATEGORIES, REGIONS } from './config';
 import { esc, eva, flash, reducedMotion, t } from './eva';
 import { localizedPath } from './locale';
 import { extArrowHtml } from './icons';
@@ -673,12 +674,10 @@ export function initNewsList(disposers: (() => void)[], initialPage?: number): v
   /* Filtered state arrives as query parameters on the listing. */
   const validCat = (value: string | null) =>
     value != null &&
-    ['all', 'new', 'stream', 'event', 'food', 'live', 'goods', 'official'].includes(
-      value,
-    );
+    NEWS_CATEGORIES.includes(value);
   const validRegion = (value: string | null) =>
     value != null &&
-    ['all', 'jp', 'cn', 'hk', 'tw', 'kr', 'sg', 'global'].includes(value);
+    REGIONS.includes(value);
   const yearChips = () => [
     ...document.querySelectorAll<HTMLAnchorElement>(
       '[data-newsyears] a[data-year]',

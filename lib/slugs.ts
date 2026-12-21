@@ -18,16 +18,8 @@ import slugData from '../data/slugs.json';
 
 const SLUGS = slugData as Record<string, Record<string, string>>;
 
-export const DETAIL_SECTIONS = [
-  'news',
-  'collab',
-  'impact',
-  'codex',
-  'people',
-  'scenes',
-  'games',
-  'music',
-] as const;
+import { DETAIL_SECTIONS } from './config';
+export { DETAIL_SECTIONS };
 
 /* Per section: id -> slug (the registry), slug -> id (already
    current URLs), and unique suffix alias -> id. The alias covers

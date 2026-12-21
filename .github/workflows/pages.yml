@@ -94,7 +94,6 @@ jobs:
           elif [ "$code" -ne 0 ]; then
             exit "$code"
           fi
-      - run: npm run typecheck
       - run: npm run validate
       - run: npm run check:language
       - run: npm run check:encoding
@@ -110,6 +109,7 @@ jobs:
           start=$(date +%s)
           echo "BUILD_START=$start" >> "$GITHUB_ENV"
           npm run generate
+          npm run typecheck
           npx astro build --outDir .cache/data-probe-dist
       - name: Stage data CDN deployment
         id: stage

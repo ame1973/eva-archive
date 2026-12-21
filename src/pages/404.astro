@@ -115,9 +115,8 @@ const recommendations = Object.fromEntries(
         .nf-grid{grid-template-columns:1fr;gap:12px}
       }
     </style>
-    <script is:inline>
+    <script is:inline define:vars={{ LOCALES: LANGS }}>
       (function () {
-        var LOCALES = ['zh-Hant', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'fr'];
         /* Cantonese removed 2026-12-20: legacy /yue/ URLs land on
            the zh-Hant equivalent. */
         if (location.pathname === '/yue' || location.pathname.indexOf('/yue/') === 0) {

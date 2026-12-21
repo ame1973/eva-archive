@@ -14,12 +14,14 @@
  * Returns true when a redirect was started, so the shell asset
  * can skip injecting the shell into a page that is leaving.
  */
+import { PREFIXED_LANGS } from '../../lib/locale';
+
 export const PREFERENCES_INIT_FN =
   'function evaPrefs(){' +
   "try{var f=localStorage.getItem('eva-font-size');" +
   "if(f=='small'||f=='large')document.documentElement.dataset.font=f}catch(e){}" +
   "try{var s=location.pathname.split('/')[1]||''," +
-  "p=['zh-Hant','zh-Hans','ja','ko','es','fr'],l='en';" +
+  'p=' + JSON.stringify(PREFIXED_LANGS) + ",l='en';" +
   /* Cantonese was removed 2026-12-20: legacy /yue/ URLs land on
      the zh-Hant equivalent, a stored yue preference becomes
      zh-Hant. */

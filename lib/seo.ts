@@ -15,7 +15,8 @@ import {
   type Lang,
 } from './locale';
 
-export const SITE_URL = 'https://eva.huanxiang.io';
+import { SITE_URL } from './config';
+export { SITE_URL };
 export const SITE_NAME = 'EVA Archive';
 /* One WebSite entity for the whole subdomain: the full node (name,
    url, alternate names) is declared once on the root homepage in

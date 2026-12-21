@@ -15,16 +15,7 @@ import { LANGS, type Lang } from '../../../../../lib/locale';
  * only the newest few items (enough to fill the block after
  * excluding the current page), not every record.
  */
-const SECTIONS: DetailSection[] = [
-  'news',
-  'codex',
-  'impact',
-  'collab',
-  'scenes',
-  'people',
-  'games',
-  'music',
-];
+import { DETAIL_SECTIONS as SECTIONS } from '../../../../../lib/config';
 
 export const getStaticPaths: GetStaticPaths = () =>
   LANGS.flatMap((lang) =>

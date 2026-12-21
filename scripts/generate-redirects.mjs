@@ -25,7 +25,8 @@ const slugs = JSON.parse(
   fs.readFileSync(path.join(root, 'data', 'slugs.json'), 'utf8'),
 );
 const merges = JSON.parse(fs.readFileSync(path.join(root, 'data/news-merges.json'), 'utf8'));
-const prefixes = ['', 'zh-Hant/', 'zh-Hans/', 'ja/', 'ko/', 'es/', 'fr/'];
+import { LANGS, DEFAULT_LANG, SITE_URL } from '../lib/config.ts';
+const prefixes = LANGS.map((lang) => lang === DEFAULT_LANG ? '' : lang + '/');
 
 // GitHub Pages serves static files. Give old routes an immediate refresh
 // and a canonical target even when JavaScript is disabled.
@@ -41,7 +42,7 @@ function redirect(from, to) {
     ')</script>';
   fs.writeFileSync(file, '<!doctype html><html data-redirect><head><meta charset=utf-8>' +
     '<title>EVA Archive</title><meta name=robots content=noindex,follow>' +
-    '<link rel=canonical href="https://eva.huanxiang.io' + to + '">' +
+    '<link rel=canonical href="' + SITE_URL + to + '">' +
     script + '<meta http-equiv=refresh content="0;url=' + to + '">' +
     '</head><body><a href="' + to + '">EVA Archive</a></body></html>\n');
 }
@@ -99,7 +100,7 @@ for (const [code, key] of Object.entries(shortlinks.codes ?? {})) {
   fs.writeFileSync(file,
     '<!DOCTYPE html><html><head><title>EVA Archive</title>' +
     '<meta name=robots content="noindex,follow">' +
-    `<link rel=canonical href="https://eva.huanxiang.io${targetPath}">` +
+    `<link rel=canonical href="${SITE_URL}${targetPath}">` +
     '<script>(function(){var m={t:"zh-Hant",y:"zh-Hant",s:"zh-Hans",e:"",j:"ja",k:"ko",es:"es",fr:"fr"};' +
     'var l=new URLSearchParams(location.search).get("l");var p;' +
     /* An explicit ?l= wins and is remembered — otherwise the

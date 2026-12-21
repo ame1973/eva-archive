@@ -115,24 +115,8 @@ export interface NewsRecord {
   };
 }
 
-const CATKEY: Record<string, string> = {
-  new: 'nw.cNew',
-  stream: 'nw.cStream',
-  event: 'nw.cEvent',
-  food: 'nw.cFood',
-  live: 'nw.cLive',
-  goods: 'nw.cGoods',
-  official: 'nw.cOfficial',
-};
-const REGKEY: Record<string, string> = {
-  jp: 'nw.rJp',
-  cn: 'nw.rCn',
-  hk: 'nw.rHk',
-  tw: 'nw.rTw',
-  kr: 'nw.rKr',
-  sg: 'nw.rSg',
-  global: 'nw.rGlobal',
-};
+import { NEWS_LABELS as CATKEY, REGION_LABELS as REGKEY, NEWS_PER_PAGE } from './config';
+export { NEWS_PER_PAGE };
 
 function loadNews(): NewsRecord[] {
   const dir = path.join(process.cwd(), 'data', 'news');
@@ -157,14 +141,15 @@ function loadNews(): NewsRecord[] {
   // Newest published first: (publishedAt, id) descending.
   return records.sort(
     (a, b) =>
-      dateSortKey(b.publishedAt).localeCompare(dateSortKey(a.publishedAt)) ||      b.id.localeCompare(a.id),
+      dateSortKey(b.publishedAt).localeCompare(dateSortKey(a.publishedAt)) ||
+      b.id.localeCompare(a.id),
   );
 }
 
 const news: NewsRecord[] = loadNews();
 export default news;
 
-export const LATEST_NEWS_DATE: string | null = news[0]?.publishedAt ?? null;export const NEWS_PER_PAGE = 30;
+export const LATEST_NEWS_DATE: string | null = news[0]?.publishedAt ?? null;
 export const NEWS_PAGES = Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE));
 
 /** Home links straight to the article. Keep the record ID and heading

@@ -34,13 +34,11 @@ import {
  * im.<id>.* dictionary strings are derived at build time.
  * Server-only; never import client-side.
  */
-export type CollabCategory =
-  | 'brands'
-  | 'fashion'
-  | 'games'
-  | 'travel'
-  | 'products'
-  | 'events';
+import {
+  COLLAB_BATCH, COLLAB_CATEGORIES, COLLAB_LABELS as CATKEY,
+  REGION_LABELS as REGKEY, type CollabCategory,
+} from './config';
+export { COLLAB_BATCH, COLLAB_CATEGORIES, type CollabCategory };
 
 export interface CollabRecord {
   id: string;
@@ -96,25 +94,6 @@ export interface CollabRecord {
   };
 }
 
-export const COLLAB_CATEGORIES: CollabCategory[] = [
-  'brands',
-  'fashion',
-  'games',
-  'travel',
-  'products',
-  'events',
-];
-
-const REGKEY: Record<string, string> = {
-  jp: 'nw.rJp',
-  cn: 'nw.rCn',
-  hk: 'nw.rHk',
-  tw: 'nw.rTw',
-  kr: 'nw.rKr',
-  sg: 'nw.rSg',
-  global: 'nw.rGlobal',
-};
-
 function loadCollab(): CollabRecord[] {
   const dir = path.join(process.cwd(), 'data', 'collab');
   if (!fs.existsSync(dir)) return [];
@@ -143,9 +122,6 @@ export default collab;
 const listed = collab.filter((r) => !r.gameArchive);
 const gameDirectory = '<p class="chips"><a href="/games/"><span data-i18n="games.directory"></span> ›</a></p>';
 
-/** Cards per batch on the list page (first batch server-rendered
- *  for the default all-categories view; the rest load from list shards). */
-export const COLLAB_BATCH = 30;
 
 function esc(x: unknown): string {
   return String(x ?? '')
@@ -164,14 +140,6 @@ function esc(x: unknown): string {
  *  gallery, same order and classes as news. The list version
  *  omits the article-form full text: shipping it in every list
  *  card was most of the list page's weight. */
-const CATKEY: Record<CollabCategory, string> = {
-  brands: 'seg.coBrands',
-  fashion: 'seg.coFashion',
-  games: 'seg.coGames',
-  travel: 'seg.coTravel',
-  products: 'seg.coProducts',
-  events: 'seg.coEvents',
-};
 
 export function collabCardHtml(r: CollabRecord, full = false): string {
   if (full) return collabDetailHtml(r);

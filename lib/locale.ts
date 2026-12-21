@@ -16,29 +16,8 @@
  * and preferences init), and a stored yue preference becomes
  * zh-Hant.
  */
-export const DATA_LANGS = [
-  'zh-Hant',
-  'yue',
-  'zh-Hans',
-  'en',
-  'ja',
-  'ko',
-  'es',
-  'fr',
-] as const;
-
-export const LANGS = [
-  'zh-Hant',
-  'zh-Hans',
-  'en',
-  'ja',
-  'ko',
-  'es',
-  'fr',
-] as const;
-export type Lang = (typeof LANGS)[number];
-
-export const DEFAULT_LANG: Lang = 'en';
+import { DATA_LANGS, DEFAULT_LANG, LANGS, type Lang } from './config';
+export { DATA_LANGS, DEFAULT_LANG, LANGS, type Lang };
 
 /** Languages with a URL prefix (all except the English default). */
 export const PREFIXED_LANGS: Lang[] = LANGS.filter(

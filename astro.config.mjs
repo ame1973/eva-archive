@@ -2,6 +2,7 @@
 //
 // English uses the site root. Other published locales use a URL prefix.
 // lib/locale.ts defines the locales emitted by the static route generator.
+import { DEFAULT_LANG, LANGS, SITE_URL } from './lib/config.ts';
 import { defineConfig } from 'astro/config';
 import { createHash } from 'node:crypto';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
@@ -265,7 +266,7 @@ if (
 }
 
 export default defineConfig({
-  site: 'https://eva.huanxiang.io',
+  site: SITE_URL,
   trailingSlash: 'always',
   build: {
     inlineStylesheets: 'never',
@@ -321,8 +322,8 @@ export default defineConfig({
     },
   },
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en', 'zh-Hant', 'yue', 'zh-Hans', 'ja', 'ko', 'es', 'fr'],
+    defaultLocale: DEFAULT_LANG,
+    locales: [...LANGS],
     routing: {
       prefixDefaultLocale: false,
       redirectToDefaultLocale: false,

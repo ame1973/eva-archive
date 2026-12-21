@@ -24,7 +24,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const DIST = process.argv[2] ?? 'dist';
-const SITE_ORIGIN = 'https://eva.huanxiang.io';
+import { SITE_URL as SITE_ORIGIN } from '../lib/config.ts';
 
 if (!fs.existsSync(DIST)) {
   console.error(`check-internal-links: ${DIST} does not exist`);

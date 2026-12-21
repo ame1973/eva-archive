@@ -54,15 +54,8 @@ import { EDGES } from './relationships';
 import { uncroppedCardImages } from './card-images';
 import { thumbUrl } from './cdn-image';
 
-export type DetailSection =
-  | 'news'
-  | 'codex'
-  | 'impact'
-  | 'collab'
-  | 'scenes'
-  | 'games'
-  | 'music'
-  | 'people';
+import type { DetailSection } from './config';
+export type { DetailSection };
 
 export interface DetailItem {
   section: DetailSection;

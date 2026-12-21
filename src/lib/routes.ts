@@ -37,16 +37,7 @@ import {
   linkEntities,
 } from '../../lib/entity-links';
 
-export const DETAIL_SECTIONS: DetailSection[] = [
-  'news',
-  'codex',
-  'impact',
-  'collab',
-  'scenes',
-  'people',
-  'games',
-  'music',
-];
+export { DETAIL_SECTIONS } from '../../lib/config';
 
 
 /**

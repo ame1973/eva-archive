@@ -12,7 +12,8 @@
 import { readdir } from 'node:fs/promises';
 import path from 'node:path';
 
-const HOST = 'eva.huanxiang.io';
+import { SITE_URL } from '../lib/config.ts';
+const HOST = new URL(SITE_URL).hostname;
 const publicDir = path.join(process.cwd(), 'public');
 const keyFile = (await readdir(publicDir)).find((name) =>
   /^[a-f0-9]{32}\.txt$/.test(name),

@@ -10,8 +10,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 /* Rendered languages (yue removed 2026-12-20); li stays the
    dictionary-order data index. */
-const DATA_LANGS = ['zh-Hant','yue','zh-Hans','en','ja','ko','es','fr'];
-const LANGS = ['zh-Hant','zh-Hans','en','ja','ko','es','fr'];
+import { DATA_LANGS, LANGS } from '../lib/config.ts';
 const index = JSON.parse(fs.readFileSync(path.join(root,'.generated','search-index.json'),'utf8'));
 const outRoot = path.join(root,'public','data','search');
 fs.rmSync(outRoot,{recursive:true,force:true});
