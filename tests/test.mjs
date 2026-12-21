@@ -1713,9 +1713,10 @@ for (const sample of ['index.html', `zh-Hant/news/${newsSlug}/index.html`, 'zh-H
     ),
   ].slice(0, 60);
   for (const href of hrefs) {
-    const p = href.endsWith('/')
-      ? href.slice(1) + 'index.html'
-      : href.slice(1);
+    const pathOnly = href.split(/[?#]/)[0];
+    const p = pathOnly.endsWith('/')
+      ? pathOnly.slice(1) + 'index.html'
+      : pathOnly.slice(1);
     ok(exists(p), `${sample} link ${href}`);
   }
 }
