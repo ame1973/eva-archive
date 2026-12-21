@@ -882,12 +882,12 @@ export function initCollabList(disposers: (() => void)[]): void {
      panels/load-more bar on detail pages and appended collab
      cards on scroll (Huan, 2026-12-20). */
   if (!view || view.classList.contains('detailview')) return;
-  if (!view.querySelector('.seg button[data-group="collab"][data-target]'))
+  if (!view.querySelector('.seg a[data-group="collab"][data-target]'))
     return;
   const wrap = view.querySelector('.wrap') ?? view;
   const categoryBtns = Array.from(
     view.querySelectorAll<HTMLElement>(
-      '.seg button[data-group="collab"][data-target]',
+      '.seg a[data-group="collab"][data-target]',
     ),
   );
   const regionBtns = Array.from(
@@ -959,15 +959,6 @@ export function initCollabList(disposers: (() => void)[]): void {
   bar.appendChild(moreBtn);
   bar.appendChild(status);
   wrap.appendChild(bar);
-  /* The static category-page links (collabCategoryNavHtml) are
-     server-rendered after the category panels for crawlers and
-     no-JS readers. Dynamic category x region panels insert
-     before the load-more bar, which would leave that nav sitting
-     between the filter groups and the filtered cards — a second,
-     identical-looking category row (Huan, 2026-12-21). Keep it
-     as a footer nav below the load-more bar instead. */
-  const catNav = view.querySelector('.collabcatnav');
-  if (catNav) wrap.appendChild(catNav);
 
   const states = new Map<string, CollabListState>();
   const stateFor = (key: string): CollabListState => {
@@ -1142,13 +1133,17 @@ export function initCollabList(disposers: (() => void)[]): void {
   }
 
   categoryBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
+    btn.addEventListener('click', (event) => {
+      /* Category controls are real links to the static category
+         pages; intercept only a plain primary click for instant
+         filtering (keeping the region). Modified/middle clicks
+         open the static page as a normal link. */
+      const e = event as MouseEvent;
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)
+        return;
+      e.preventDefault();
       const cat = btn.getAttribute('data-target')!.replace(/^co-/, '');
-      /* The generic sub-panel wiring already ran (it is registered
-         first) and pushed a #collab/co-<cat> hash entry; replace
-         that entry with the combined-filter URL so one click is
-         one history entry and the region selection survives. */
-      activate(cat, activeRegion, { replace: true });
+      activate(cat, activeRegion, { push: true });
     });
   });
   regionBtns.forEach((btn) => {

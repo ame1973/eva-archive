@@ -105,11 +105,11 @@ figcaption::before{content:"▸ ";color:var(--acc);font-family:var(--mono)}
 
 /* Segmented switch */
 .seg{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
-.seg button{background:var(--chip);color:var(--ink);border:1px solid var(--line);
+.seg :is(button,a){display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--chip);color:var(--ink);border:1px solid var(--line);
   clip-path:var(--cut-sm);padding:10px 16px;font-size:15px;min-height:44px;font-weight:700;letter-spacing:.03em}
-.seg button:hover{border-color:var(--acc);color:var(--acc)}
-.seg button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#000}
-.seg button[aria-pressed="true"]:hover{color:#000}
+.seg :is(button,a):hover{border-color:var(--acc);color:var(--acc)}
+.seg :is(button,a)[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#000}
+.seg :is(button,a)[aria-pressed="true"]:hover{color:#000}
 
 /* ---------- Story chapters / episode guide (collapsible) ---------- */
 details.chapter,details.ep{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);margin-bottom:12px;overflow-anchor:none;scroll-margin-top:118px}
@@ -362,7 +362,7 @@ figcaption{font-size:calc(13.5px*var(--fscale))}
 .quizopts button{font-size:calc(16px*var(--fscale))}
 details.chapter summary .t{font-size:calc(18px*var(--fscale))}
 details.ep summary .t{font-size:calc(17px*var(--fscale))}
-.seg button{font-size:calc(15px*var(--fscale))}
+.seg :is(button,a){font-size:calc(15px*var(--fscale))}
 .seg.tight button{font-size:calc(14px*var(--fscale))}
 .chips :is(button,a),.copybtn{font-size:calc(13.5px*var(--fscale))}
 .gotobtn{font-size:calc(15px*var(--fscale))}
@@ -873,7 +873,7 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
   .card{padding:16px}
   :is(h2:where(:not(.minor)),h1.pageh1){margin:30px 0 8px}
   .seg{gap:7px}
-  .seg button{flex:1 1 auto;padding:10px 8px;text-align:center}
+  .seg :is(button,a){flex:1 1 auto;padding:10px 8px;text-align:center}
   .bmitem img{width:88px}
   details.chapter summary,details.ep summary{padding-left:14px;padding-right:14px}
   details.chapter .body,details.ep .body{padding-left:14px;padding-right:14px}
@@ -947,7 +947,7 @@ details.chapter summary .sub,details.ep summary .sub{display:inline-block;
   background:rgba(200,0,15,.18);padding:1px 8px;clip-path:var(--cut-sm)}
 .point{background:linear-gradient(90deg,rgba(123,63,212,.16),rgba(155,225,93,.05) 70%,transparent);
   padding:12px 14px;clip-path:var(--cut-sm)}
-.seg button[aria-pressed="true"]{background-image:repeating-linear-gradient(45deg,#000 0 8px,var(--acc) 8px 16px);
+.seg :is(button,a)[aria-pressed="true"]{background-image:repeating-linear-gradient(45deg,#000 0 8px,var(--acc) 8px 16px);
   background-size:100% 6px;background-repeat:no-repeat;background-position:bottom}
 table th{font-family:var(--mono);letter-spacing:.08em;color:var(--acc)}
 a:hover{color:var(--acc2)}
@@ -1041,7 +1041,7 @@ details.chapter figure .stillimg,details.ep figure .stillimg{margin:0}
   & :is(.gallery,.imgstrip,.quadgrid>div) {align-items:start;gap:10px}
   & :is(.gallery,.gallery-pair,.imgstrip,.quadgrid>div)>figure {min-width:0;flex:var(--ratio,1) 1 0;margin:0}
   & .gallery-pair {display:contents}
-  & :is(.seg button,.gotobtn) {min-height:44px;white-space:normal;line-height:1.45}
+  & :is(.seg :is(button,a),.gotobtn) {min-height:44px;white-space:normal;line-height:1.45}
   & .sidethumbimg {height:auto;object-fit:contain}
   & .grid.g2 {align-items:start}
   & :is(.card,.filmhead,.in,.body,figure,td) {min-width:0;overflow-wrap:anywhere}
@@ -1050,8 +1050,8 @@ details.chapter figure .stillimg,details.ep figure .stillimg{margin:0}
   }
   @media(max-width:640px) {
     & .seg {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-    & .seg button {padding:8px;letter-spacing:.025em}
-    & .seg button:first-child:nth-last-child(odd) {grid-column:1/-1}
+    & .seg :is(button,a) {padding:8px;letter-spacing:.025em}
+    & .seg :is(button,a):first-child:nth-last-child(odd) {grid-column:1/-1}
     & .gallery {grid-template-columns:minmax(0,1fr);row-gap:16px}
     & .gallery-pair {display:flex;gap:10px;align-items:start}
   }

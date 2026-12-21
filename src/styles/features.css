@@ -71,7 +71,7 @@ h1{font-size:calc((clamp(30px,6.5vw,52px))*var(--fscale,1))}
 .tag{font-size:calc((13px)*var(--fscale,1))}
 .big{font-size:calc((clamp(18px,3.4vw,24px))*var(--fscale,1))}
 figcaption{font-size:calc((13.5px)*var(--fscale,1))}
-.seg button{font-size:calc((15px)*var(--fscale,1))}
+.seg :is(button,a){font-size:calc((15px)*var(--fscale,1))}
 details.chapter summary .sub{font-size:calc((13px)*var(--fscale,1))}
 details.chapter summary .t,details.ep summary .t{font-size:calc((18px)*var(--fscale,1))}
 details.ep summary .t{font-size:calc((17px)*var(--fscale,1))}
@@ -220,7 +220,7 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .footnav :is(button,a),.footnav a.footrss{font-size:calc((14px)*var(--fscale,1))}
 .gedge .elabel text{font-size:calc((12.5px)*var(--fscale,1))}
 .regiontag{font-size:calc((12px)*var(--fscale,1))}
-.seg-region button{font-size:calc((14px)*var(--fscale,1))}
+.seg-region :is(button,a){font-size:calc((14px)*var(--fscale,1))}
 .newsempty{font-size:calc((15px)*var(--fscale,1))}
 .newspager button{font-size:calc((14.5px)*var(--fscale,1))}
 .newspageinfo{font-size:calc((13.5px)*var(--fscale,1))}

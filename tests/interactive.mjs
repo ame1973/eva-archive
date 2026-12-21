@@ -893,26 +893,20 @@ ok(
   await page.evaluate(() => location.search.includes('region=jp')),
   'collab combined filter state in URL',
 );
-/* Regression (Huan, 2026-12-21): the static category-page nav
-   must not sit between the filter groups and the filtered
-   cards as a duplicate category row; it belongs below the
-   load-more bar. */
+/* Regression (Huan, 2026-12-21): one category row only —
+   the filter controls are real links to the static category
+   pages, no duplicate SEO nav row. */
 ok(
   await page.evaluate(() => {
-    const nav = document.querySelector('#view-collab .collabcatnav');
-    const bar = document.querySelector('#view-collab .listloadmore');
-    const card = [...document.querySelectorAll('.collabcard')].find(
-      (c) => c.offsetParent !== null,
-    );
-    if (!nav || !bar || !card) return false;
-    const after = (a, b) =>
-      !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
-    return after(card, nav) && after(bar, nav);
+    const links = [...document.querySelectorAll('#view-collab .seg a[data-group="collab"]')];
+    return !document.querySelector('#view-collab .collabcatnav') &&
+      links.length === 7 &&
+      links.some((a) => a.getAttribute('href')?.endsWith('/collab/games/'));
   }),
-  'collab category nav below cards and load-more bar',
+  'collab single category row of real links',
 );
 const gamesBtn = page.locator(
-  '.seg button[data-group="collab"][data-target="co-games"]',
+  '.seg a[data-group="collab"][data-target="co-games"]',
 );
 if (await gamesBtn.count()) {
   await gamesBtn.first().click();

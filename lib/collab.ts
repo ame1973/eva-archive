@@ -302,12 +302,18 @@ export function collabPageHtml(skeleton: string): string {
         : '',
     );
   }
-  /* Static category pages are the crawlable entry to every
-     record (the interactive list only server-renders the
-     default category's first batch); link them from the list. */
+  /* One category row only (Huan, 2026-12-21): the filter
+     controls are real links to the static category pages —
+     crawlers and no-JS readers follow them, the list runtime
+     intercepts plain clicks for instant filtering. No second
+     SEO nav row. */
   return html.replace(
-    '</section>',
-    () => collabCategoryNavHtml() + '</section>',
+    /<button role="tab" data-group="collab" data-target="co-([a-z]+)" aria-selected="(true|false)">/g,
+    (_m, cat, sel) =>
+      `<a href="${cat === 'all' ? '/collab/?cat=all&region=all' : collabCategoryPath(cat as CollabCategory)}" data-group="collab" data-target="co-${cat}" aria-pressed="${sel}">`,
+  ).replace(
+    /(<a href="[^"]*" data-group="collab"[^>]*><span data-i18n="[^"]*">[^<]*<\/span>)<\/button>/g,
+    '$1</a>',
   );
 }
 
@@ -336,12 +342,28 @@ export function collabCategoryPath(cat: CollabCategory, page = 1): string {
 }
 
 function collabCategoryNavHtml(current?: CollabCategory): string {
-  const links = COLLAB_CATEGORIES.map(
+  const links =
+    `<a href="/collab/?cat=all&region=all"><span data-i18n="ui.all"></span></a>` +
+    COLLAB_CATEGORIES.map(
     (cat) =>
       `<a href="${collabCategoryPath(cat)}"${cat === current ? ' aria-current="page"' : ''}>` +
       `<span data-i18n="${CATKEY[cat]}"></span></a>`,
-  ).join('');
+    ).join('');
   return `<nav class="footnav collabcatnav" aria-label="Collaboration categories" data-i18n-aria="ui.filterCategory">${links}</nav>`;
+}
+
+function collabRegionNavHtml(cat: CollabCategory): string {
+  const regions: [string, string][] = [
+    ['all', 'nw.rAll'],
+    ...Object.entries(REGKEY),
+  ];
+  const links = regions
+    .map(
+      ([region, key]) =>
+        `<a href="/collab/?cat=${cat}&region=${region}"><span data-i18n="${key}"></span></a>`,
+    )
+    .join('');
+  return `<p class="filterlabel"><span data-i18n="ui.filterRegion"></span></p><nav class="footnav collabcatnav" aria-label="Filter by region" data-i18n-aria="nw.regionLabel">${links}</nav>`;
 }
 
 function collabPagerHtml(cat: CollabCategory, page: number, pages: number): string {
@@ -404,6 +426,7 @@ export function collabCategoryPageHtml(
        title + rule), so the two label spans need one wrapper. */
     `<h1 class="pageh1"><span><span data-i18n="sub.collab"></span> · <span data-i18n="${CATKEY[cat]}"></span></span></h1>` +
     collabCategoryNavHtml(cat) +
+    collabRegionNavHtml(cat) +
     pager +
     `<div class="grid g2">${cards}</div>` +
     pager +
