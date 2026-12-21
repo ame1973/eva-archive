@@ -19,12 +19,12 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 26
           cache: npm
-      - uses: actions/cache@v6
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: |
             node_modules
@@ -35,7 +35,7 @@ jobs:
       # Optimized dist images are keyed by content hash in the build
       # (astro.config.mjs); restore-keys lets a data batch reuse every
       # unchanged image's optimized copy.
-      - uses: actions/cache@v6
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: .cache/image-opt
           key: ${{ runner.os }}-image-opt-${{ hashFiles('public/assets/images/**') }}
@@ -43,7 +43,7 @@ jobs:
             ${{ runner.os }}-image-opt-
       - name: Install CJK fonts for share cards
         run: sudo apt-get install -y fonts-noto-cjk
-      - uses: actions/cache@v6
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: .cache/share-cards-v1
           key: ${{ runner.os }}-cards-v1-${{ hashFiles('data/news/**', 'data/collab/**', 'scripts/share-cards.mjs') }}
@@ -54,7 +54,7 @@ jobs:
       # batch introduced new characters, regenerate them in this
       # build so deployment is never blocked; commit the regenerated
       # files afterwards (the warning says how).
-      - uses: actions/cache@v6
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: .cache/fonts
           key: ${{ runner.os }}-shippori-bee99a242f32128e
