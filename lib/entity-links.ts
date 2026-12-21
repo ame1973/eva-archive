@@ -176,29 +176,28 @@ const ALIASES: AliasTable = {
     ko: ['양산형'],
     en: ['Mass Production EVA'],
   },
-  'codex:lcl': { '*': ['LCL'] },
-  'codex:terminal': {
-    'zh-Hant': ['中央教條區'],
-    'zh-Hans': ['中央教条区'],
-    ja: ['セントラルドグマ'],
-    ko: ['센트럴 도그마'],
-    ...latin(['Central Dogma']),
+  'codex:org-jsdf': {
+    'zh-Hant': ['戰略自衛隊'],
+    'zh-Hans': ['战略自卫队'],
+    ja: ['戦略自衛隊'],
+    ...latin(['JSSDF']),
   },
-  'codex:tokyo3': {
+  'codex:mod08': { en: ['modified Unit-08'] },
+  'codex:place-tokyo3': {
     'zh-Hant': ['第3新東京市'],
     'zh-Hans': ['第3新东京市'],
     ja: ['第三新東京市'],
   },
-  'codex:village': {
+  'codex:place-village': {
     'zh-Hant': ['第3村'],
     'zh-Hans': ['第3村'],
     ja: ['第3村'],
   },
-  'codex:geofront': { '*': ['GeoFront', 'Geofront'] },
-  'codex:nerv': { ja: ['NERV'], ko: ['NERV'] },
-  'codex:seele': { ja: ['SEELE'], ko: ['SEELE'] },
-  'codex:wille': { ja: ['WILLE'], ko: ['WILLE'] },
-  'codex:gehirn': { ja: ['Gehirn'], ko: ['Gehirn'] },
+  'codex:place-geofront': { '*': ['GeoFront', 'Geofront'] },
+  'codex:org-nerv': { ja: ['NERV'], ko: ['NERV'] },
+  'codex:org-seele': { ja: ['SEELE'], ko: ['SEELE'] },
+  'codex:org-wille': { ja: ['WILLE'], ko: ['WILLE'] },
+  'codex:org-gehirn': { ja: ['Gehirn'], ko: ['Gehirn'] },
   'codex:unit00': { '*': ['EVA-00'] },
   'codex:unit01': { '*': ['EVA-01'] },
   'codex:unit02': { '*': ['EVA-02'] },
@@ -216,23 +215,14 @@ const ALIASES: AliasTable = {
   },
 };
 
-/**
- * Names derived from a detail title: the title itself, the title
- * without a trailing parenthetical （自由天使（渚薰）→ 自由天使）,
- * and each half of a "／"-joined title （戰略自衛隊／聯合國軍）.
- * Scene titles are descriptive labels; they stay exact-match only
- * and in practice rarely fire in prose.
- */
+// Slash-separated titles often share a prefix (Mark.10 / 11 / 12).
+// Only explicitly curated aliases may stand for part of such a title.
 function titleNames(title: string): string[] {
   const clean = title.replace(/<[^>]+>/g, '').trim();
   if (!clean) return [];
   const names = new Set<string>([clean]);
   const base = clean.replace(/[（(][^（）()]*[）)]\s*$/, '').trim();
   if (base && base !== clean) names.add(base);
-  for (const part of base.split(/\s*[/／]\s*/)) {
-    const half = part.trim();
-    if (half.length >= 2 && half !== base) names.add(half);
-  }
   return [...names];
 }
 
@@ -255,7 +245,7 @@ export function entityRegistry(lang: Lang): LinkEntity[] {
         for (const name of alias[lang] ?? []) names.add(name);
       }
       /* A one-character name is never safe to substring-match. */
-      const usable = [...names].filter((name) => name.length >= 2);
+      const usable = [...names].filter((name) => name.length >= 2 && /\p{L}/u.test(name));
       if (!usable.length) continue;
       usable.sort((a, b) => b.length - a.length);
       entities.push({
@@ -290,18 +280,18 @@ function buildMatcher(entities: LinkEntity[]): {
     for (const name of entity.names) {
       if (byName.has(name)) continue;
       byName.set(name, entity);
-      const latinName = /[A-Za-z]/.test(name);
+      const boundary = '[\\p{Script=Latin}\\p{Number}_]';
+      const left = /^[\p{Script=Latin}\p{Number}]/u.test(name) ? '(?<!' + boundary + ')' : '';
+      const right = /[\p{Script=Latin}\p{Number}]$/u.test(name) ? '(?!' + boundary + '|[αβγ])' : '';
       alternatives.push({
         name,
-        pattern: latinName
-          ? `(?<![A-Za-z0-9])${escapeRegExp(name)}(?![A-Za-z0-9])`
-          : escapeRegExp(name),
+        pattern: left + escapeRegExp(name) + right,
       });
     }
   }
   alternatives.sort((a, b) => b.name.length - a.name.length);
   return {
-    pattern: new RegExp(alternatives.map((a) => a.pattern).join('|'), 'g'),
+    pattern: new RegExp(alternatives.map((a) => a.pattern).join('|'), 'gu'),
     byName,
   };
 }
@@ -331,6 +321,11 @@ const SKIP_TAGS = new Set([
   'h5',
   'h6',
   'figcaption',
+  'time',
+  'code',
+  'pre',
+  'q',
+  'blockquote',
   'summary',
   'script',
   'style',
@@ -359,7 +354,7 @@ const VOID_TAGS = new Set([
 function isSkippedElement(tag: string, attrs: string): boolean {
   if (SKIP_TAGS.has(tag)) return true;
   const cls = attrs.match(/\bclass="([^"]*)"/)?.[1] ?? '';
-  if (/(?:^|\s)(?:klabel|newstag|regiontag)(?:\s|$)/.test(cls)) return true;
+  if (/(?:^|\s)(?:klabel|newstag|regiontag|meta|yr|src|quote|jp|zh)(?:\s|$)/.test(cls)) return true;
   return false;
 }
 

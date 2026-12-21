@@ -1893,6 +1893,13 @@ for (const sample of [
       `${sample} entity hrefs are locale-correct`,
     );
   }
+  for (const prefix of ['', 'zh-Hant/', 'zh-Hans/', 'ja/', 'ko/', 'es/', 'fr/']) {
+    for (const view of ['watch', 'episodes', 'story']) {
+      const page = read(prefix + view + '/index.html');
+      ok(!/<a class="entitylink"[^>]*>[^\p{L}<]+<\/a>/u.test(page),
+        prefix + view + ' never links standalone dates or numbers');
+    }
+  }
   /* A detail page never entity-links to itself, but links others. */
   const shinji = read('ja/people/shinji-ikari/index.html');
   const shinjiHrefs = entityHrefs(shinji);
