@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 26
@@ -73,6 +75,9 @@ jobs:
           fi
       - run: npm audit --audit-level=high
       - run: npm run validate
+      - name: Check changed CDN image variants
+        if: github.event_name == 'pull_request'
+        run: npm run check:cdn-images -- --changed HEAD^
       - run: npm run check:language
       - run: npm run check:encoding
       - run: npm run build

@@ -158,5 +158,16 @@ export function uncroppedCardImages(html: string, view = ''): string {
     },
   );
 
-  return out;
+  // Preserve authored slot sizes and fill missing intrinsic dimensions on
+  // standalone covers, thumbnails and images embedded in article prose.
+  return out.replace(/<img\b[^>]*>/g, (tag) => {
+    if (tag.includes(' width=') && tag.includes(' height=')) return tag;
+    const src = srcOf(tag);
+    const size = src && imageSize(src);
+    if (!size) return tag;
+    const [width, height] = size;
+    const attrs = (tag.includes(' width=') ? '' : ' width="' + width + '"') +
+      (tag.includes(' height=') ? '' : ' height="' + height + '"');
+    return tag.replace('<img', '<img' + attrs);
+  });
 }

@@ -28,6 +28,17 @@ export function inspectPage(file, route, lang) {
   assert.equal(alternates.get(lang), canonical, route);
   assert.equal(alternates.get('x-default'), alternates.get('en'), route);
   pages.set(canonical, { lang, alternates, links: staticLinks(html, route) });
+  const main = html.match(/<main\b[^>]*>(.*?)<\/main>/s)?.[1] ?? '';
+  for (const [image] of main.matchAll(/<img\b[^>]+>/g)) {
+    assert(/\salt=/.test(image) && /\swidth=[1-9]\d*/.test(image) &&
+      /\sheight=[1-9]\d*/.test(image), route + ' image metadata: ' + image);
+    const candidates = image.match(/srcset="([^"]+)"/)?.[1];
+    if (candidates) {
+      for (const candidate of candidates.split(', ')) {
+        assert(/\s[1-9]\d*w$/.test(candidate), route + ' invalid source: ' + candidate);
+      }
+    }
+  }
   const title = head.match(/<title>(.+?)<\/title>/)?.[1];
   assert(title && !/\bsc\d+\.src\b/.test(title), route);
   const key = lang + '/' + title;

@@ -15,7 +15,7 @@ const args = process.argv.slice(2);
 let ids = [];
 if (args[0] === '--changed') {
   const ref = args[1] || 'HEAD';
-  const diff = execFileSync('git', ['diff', ref, '--', 'data/'], { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
+  const diff = execFileSync('git', ['diff', ref, '--', 'data/', 'content/'], { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
   const before = new Set();
   const added = new Set();
   for (const line of diff.split('\n')) {

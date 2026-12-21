@@ -3,13 +3,11 @@
  * per path. Server-only. Cards carry width/height attributes so
  * the browser reserves the natural ratio before the lazy image
  * loads, and the client row-sync (lib/page-runtime.ts) reads the
- * same attributes to equalise image-area heights per row. The
- * shard generator carries its own copy of this parser
- * (scripts/generate-list-shards.mjs).
+ * same attributes to equalise image-area heights per row. Both list shards and static pages use this lookup.
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import cdnImageSizes from '../data/cdn-image-sizes.json';
+import cdnImageSizes from '../data/cdn-image-sizes.json' with { type: 'json' };
 
 /* Images served from the CDN shards have no local file to read a
  * header from; their 1600px derivative dimensions are recorded in
@@ -33,6 +31,11 @@ export function imageSize(src: string): [number, number] | null {
     size = CDN_SIZES[cdn[1]] ?? null;
     imageSizeCache.set(src, size);
     return size;
+  }
+  // Original EVA INFO images kept on the source host.
+  if (src === 'https://www.eva-info.jp/cab/wp-content/uploads/2013/02/mainpict_20140219_a01.jpg' ||
+      src === 'https://www.eva-info.jp/cab/wp-content/uploads/2013/01/mainpict_20130118_a01.jpg') {
+    return [652, 357];
   }
   try {
     const fd = fs.openSync(path.join(process.cwd(), 'public', src), 'r');
