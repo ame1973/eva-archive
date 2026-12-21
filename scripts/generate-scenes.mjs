@@ -23,6 +23,8 @@ for (const [card] of cards) {
   const zh = strings(id + '.zh');
   scenes.push({
     id,
+    searchIdx: Number(card.match(/data-search-idx="(\d+)"/)[1]),
+    spoiler: card.includes('<p class="zh spoil">'),
     img: card.match(/<img src="([^"]+)"/)?.[1] ?? null,
     alt: strings(card.match(/data-i18n-alt="([^"]+)"/)[1]),
     src,

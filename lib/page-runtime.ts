@@ -57,6 +57,7 @@ export function isKnownBookmark(id: string): boolean {
 }
 
 interface SceneCard {
+  spoiler: boolean;
   img: string | null;
   alt: (string | null)[];
   src: string[];
@@ -496,6 +497,8 @@ function renderRandom(idx: number): void {
   const card = SCENES[idx];
   if (!randomBody || !randomSys || !card) return;
   const li = langIndex(eva.lang);
+  const context = card.ctx[li] ?? '';
+  const preview = context.match(/<p>.*?<\/p>/s)?.[0] ?? context;
   randomSys.textContent = t('ui.randomTitle') + ' ' + (idx + 1) + ' / ' + SCENES.length;
   randomBody.innerHTML =
     '<img loading="lazy" decoding="async" ' +
@@ -503,8 +506,8 @@ function renderRandom(idx: number): void {
     ' alt="' + esc(card.alt[li] ?? '') + '">' +
     '<div><p class="src">' + esc(card.src[li]) + '</p>' +
     (card.quote[li] ? '<blockquote lang="ja">' + esc(card.quote[li]) + '</blockquote>' : '') +
-    '<p class="zh">' + esc(card.zh[li]) + '</p>' +
-    (card.ctx[li] ? '<div class="ctx spoil articlebody">' + card.ctx[li] + '</div>' : '') +
+    '<p class="zh' + (card.spoiler ? ' spoil' : '') + '">' + esc(card.zh[li]) + '</p>' +
+    (preview ? '<div class="ctx spoil articlebody">' + preview + '</div>' : '') +
     '<div class="rbtns"><button class="copybtn" id="randomCopy">' +
     esc(t('ui.copyLine')) + '</button>' +
     '<button class="copybtn" id="randomGo">' + esc(t('ui.randomGo')) +

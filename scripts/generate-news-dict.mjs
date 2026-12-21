@@ -150,10 +150,14 @@ const base = JSON.parse(
 const index = [];
 for (const { pos, entry } of base) index[pos] = entry;
 const scenes = JSON.parse(fs.readFileSync(path.join(root, 'data/scenes.json'), 'utf8'));
-const sceneEntries = index.filter((entry) => entry?.view === 'scenes');
-if (sceneEntries.length !== scenes.length) throw new Error('Scene search index out of sync');
-for (const [i, scene] of scenes.entries()) {
-  const entry = sceneEntries[i];
+const scenePositions = new Set(scenes.map((scene) => scene.searchIdx));
+if (scenePositions.size !== scenes.length ||
+    index.filter((entry) => entry?.view === 'scenes').length !== scenes.length) {
+  throw new Error('Scene search index out of sync');
+}
+for (const scene of scenes) {
+  const entry = index[scene.searchIdx];
+  if (entry?.view !== 'scenes') throw new Error('Invalid search index for ' + scene.id);
   entry.title = scene.quote.map((line, j) => line || scene.zh[j]);
   entry.text = scene.src.map((source, j) =>
     [source, scene.quote[j], scene.zh[j], scene.ctx[j]].join(' ').replace(/<[^>]*>/g, ' '),

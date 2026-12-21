@@ -48,7 +48,9 @@ export function archiveLinks(items: DetailItem[]) {
       episodes.set(item, new Set(appearances[item.id]));
     }
     if (item.section !== 'scenes') continue;
-    const ep = Number(item.titles[3].match(/TV ep\. (\d+)/)?.[1]);
+    const ep = item.group?.startsWith('tv')
+      ? Number(item.titles[3].match(/TV ep\. (\d+)/)?.[1])
+      : 0;
     if (ep) episodes.set(item, new Set([ep]));
     for (const id of item.org?.split(' ') ?? []) {
       const person = byId.get('people:' + id);
