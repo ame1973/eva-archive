@@ -550,6 +550,95 @@ ok(
   'lightbox loads the 1600px derivative',
 );
 await page.keyboard.press('Escape');
+/* Detail gallery row-equal blurred letterbox (2026-12-21):
+   mixed-ratio row (two square + one wide) shares one cell
+   height, the wide image is centred over its backdrop, and
+   captions start on one line — mobile 2-col and desktop 3-col.
+   The manga gallery contain cells are vertically centred too
+   (no inherited cover-era object-position). */
+{
+  const t56 = JSON.parse(fs.readFileSync('data/slugs.json', 'utf8')).collab.t56;
+  const measureGallery = () =>
+    page.evaluate(() => {
+      const cells = [...document.querySelectorAll('.newsgallery figure')].map(
+        (fig) => {
+          const wrap = fig.querySelector('.newsgalimg');
+          const img = wrap?.querySelector('img');
+          const cap = fig.querySelector('figcaption');
+          const wr = wrap.getBoundingClientRect();
+          const ir = img.getBoundingClientRect();
+          const ratio =
+            Number(img.getAttribute('width')) / Number(img.getAttribute('height'));
+          const shownW = Math.min(ir.width, ir.height * ratio);
+          const shownH = Math.min(ir.height, ir.width / ratio);
+          return {
+            top: Math.round(fig.getBoundingClientRect().top + window.scrollY),
+            wrapH: wr.height,
+            wrapBottom: wr.bottom + window.scrollY,
+            capTop: cap.getBoundingClientRect().top + window.scrollY,
+            gapTop: (ir.height - shownH) / 2,
+            gapBottom: (ir.height - shownH) / 2,
+            gapLeft: (ir.width - shownW) / 2,
+            objectPosition: getComputedStyle(img).objectPosition,
+            bg: getComputedStyle(wrap, '::before').backgroundImage,
+            bgon: wrap.classList.contains('bgon'),
+          };
+        },
+      );
+      const rows = new Map();
+      for (const c of cells) {
+        if (!rows.has(c.top)) rows.set(c.top, []);
+        rows.get(c.top).push(c);
+      }
+      return [...rows.values()];
+    });
+  const checkRows = (rows, label) => {
+    ok(rows.length >= 3, `${label}: detail gallery rows measured`);
+    for (const row of rows) {
+      const hs = row.map((c) => c.wrapH);
+      ok(
+        Math.max(...hs) - Math.min(...hs) <= 1,
+        `${label}: gallery row cell heights equal (${hs.map((h) => Math.round(h)).join('/')})`,
+      );
+      const caps = row.map((c) => c.capTop);
+      ok(
+        Math.max(...caps) - Math.min(...caps) <= 1,
+        `${label}: gallery row captions aligned`,
+      );
+      ok(
+        row.every((c) => c.objectPosition === '50% 50%'),
+        `${label}: gallery images object-position centred`,
+      );
+    }
+  };
+  await goto(`/zh-Hant/collab/${t56}/`);
+  await page.waitForSelector('.newsgallery .newsgalimg img', { timeout: 15000 });
+  await page.locator('.newsgallery').scrollIntoViewIfNeeded();
+  await page.waitForTimeout(600);
+  checkRows(await measureGallery(), 'mobile');
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.waitForTimeout(400);
+  const desktopRows = await measureGallery();
+  checkRows(desktopRows, 'desktop');
+  const wideCell = desktopRows.flat().find((c) => c.gapTop > 20);
+  ok(!!wideCell, 'desktop: wide gallery image has letterbox gaps');
+  ok(
+    wideCell.bgon && wideCell.bg !== 'none',
+    'desktop: wide gallery cell blurred backdrop applied',
+  );
+  await goto('/zh-Hant/manga/');
+  await page.waitForSelector('.gallery .galimg img', { timeout: 15000 });
+  const mangaPositions = await page.evaluate(() =>
+    [...document.querySelectorAll('.gallery .galimg img')].map(
+      (img) => getComputedStyle(img).objectPosition,
+    ),
+  );
+  ok(
+    mangaPositions.length > 0 &&
+      mangaPositions.every((p) => p === '50% 50%'),
+    'manga gallery images vertically centred (object-position 50% 50%)',
+  );
+}
 await page.setViewportSize({ width: 1280, height: 900 });
 /* The zh-Hant pages above persisted the language; restore English
    so later assertions see the English shell again. */

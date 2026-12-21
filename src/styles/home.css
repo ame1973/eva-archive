@@ -237,7 +237,7 @@
   aspect-ratio: 16/10;
   background: #101013;
 }
-#view-home .home-thumbnail img { object-fit: contain; }
+#view-home .home-thumbnail img { object-fit: contain; object-position: center; }
 .home-news-meta {
   font: 600 calc(13px * var(--fscale, 1))/1.5 system-ui, sans-serif;
   color: var(--mut);

@@ -828,6 +828,12 @@ ok(collabDetail.includes('data-collab-id="b1"'), 'collab detail card');
     'collab detail order: cover/meta/full/gallery/sources',
   );
   ok(!collabDetail.includes('detailimgs'), 'collab detail has no old image grid');
+  /* Detail gallery cells carry the blurred-backdrop wrapper
+     (row-equalised like card covers, Huan 2026-12-21). */
+  ok(
+    /class="newsgalimg" style="--img:url\('[^']+'\)"/.test(collabDetail),
+    'collab detail gallery cells carry --img backdrop wrapper',
+  );
 }
 ok(
   collabDetail.includes(
@@ -1098,6 +1104,23 @@ ok(homeStyles.length > 0 && homeStyles.every(exists), 'all home CSS assets exist
       !allCss.includes('fonts.gstatic.com'),
     'built CSS references no Google Fonts hosts',
   );
+  /* Uncropped contain surfaces are centred: a contain rule
+     without object-position:center inherits cover-era focal
+     positioning (e.g. .gallery figure img center 25%) and the
+     letterbox goes lopsided (manga gallery, 2026-12-21). */
+  {
+    const containRules = allCss.match(/\{[^{}]*object-fit:\s*contain[^{}]*\}/g) ?? [];
+    ok(containRules.length > 0, 'built CSS has contain image rules');
+    ok(
+      containRules.every((r) => /object-position:\s*center/.test(r)),
+      'every contain rule centres with object-position:center',
+    );
+    ok(
+      allCss.includes('.newsgallery .newsgalimg') &&
+        allCss.includes('--newsgalcap'),
+      'detail gallery row-equal backdrop CSS present',
+    );
+  }
   for (const [key, family] of [
     ['shippori', 'Shippori Mincho B1'],
     ['notoserifsc', 'Noto Serif SC'],

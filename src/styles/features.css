@@ -298,7 +298,7 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 #music-albums,#music-singles,#music-songs,#music-featured,#music-playlist{scroll-margin-top:calc(var(--eva-musicnav-top,124px) + 72px)}
 @media(max-width:760px){.musicnav{top:var(--eva-musicnav-top,148px);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.musicnav::-webkit-scrollbar{display:none}.musicnav a{flex:0 0 auto}#music-albums,#music-singles,#music-songs,#music-featured,#music-playlist{scroll-margin-top:calc(var(--eva-musicnav-top,148px) + 72px)}}
 .albtop{display:flex;gap:14px;align-items:flex-start;margin-bottom:8px}
-.albcover{flex:0 0 104px;width:104px;height:104px;object-fit:contain;background:#000;border:1px solid var(--line)}
+.albcover{flex:0 0 104px;width:104px;height:104px;object-fit:contain;object-position:center;background:#000;border:1px solid var(--line)}
 .albhead{min-width:0}
 @media(max-width:720px){.albcover{flex-basis:84px;width:84px;height:84px}}
 .editions{margin:0 0 10px}

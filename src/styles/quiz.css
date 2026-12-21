@@ -457,6 +457,7 @@
   width: 100%;
   max-height: clamp(170px, 35vh, 340px);
   object-fit: contain;
+  object-position: center;
   background: #050505;
 }
 .q-fallback {

@@ -604,6 +604,15 @@ const CARD_IMAGE_GRIDS: {
     fallbackCap: 340,
   },
   {
+    /* News/collab detail gallery: same row-equal blurred
+       letterbox as cards (Huan, 2026-12-21). */
+    grid: '.newsgallery',
+    card: ':scope > figure',
+    fig: '.newsgalimg',
+    capVar: '--newsgalcap',
+    fallbackCap: 340,
+  },
+  {
     grid: '.staffgrid',
     card: ':scope > .staff',
     fig: 'figure.coverimg',
@@ -808,7 +817,7 @@ export interface PageRuntimeOptions {
  *  MutationObserver. */
 function initBackdropLazy(disposers: (() => void)[]): void {
   const selector =
-    'figure[style*="--img"]:not(.detailcover), .galimg[style*="--img"], .stillimg[style*="--img"]';
+    'figure[style*="--img"]:not(.detailcover), .galimg[style*="--img"], .stillimg[style*="--img"], .newsgalimg[style*="--img"]';
   if (!('IntersectionObserver' in window)) {
     document.querySelectorAll(selector).forEach((el) => el.classList.add('bgon'));
     return;

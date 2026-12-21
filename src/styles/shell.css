@@ -33,7 +33,7 @@ nav.mainnav .subrow :is(button,a)[aria-current="true"]::after{content:"";positio
   body.has-sub5 nav.mainnav .subrow{flex-wrap:nowrap}
   body.has-sub5 nav.mainnav .subrow :is(button,a){flex:1 1 0;font-size:13px;padding:6px 1px}
 }
-.annocard .imgstrip figure img{aspect-ratio:16/10;object-position:center 18%}
+.annocard .imgstrip figure img{aspect-ratio:16/10;object-position:center}
 .annocard .imgstrip figure:only-child{grid-column:1/-1}
 @media(min-width:861px){
   body{--navh:58px} body.has-sub{--navh:103px}
