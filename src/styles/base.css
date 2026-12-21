@@ -252,7 +252,7 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 .gamegrid .gamecard{display:flex;position:relative;align-items:flex-start;gap:16px}
 .gamegrid .gamecard.hide{display:none}
 .gamecard figure{margin:0;flex:0 0 29%;min-width:0}
-.gamecard img{display:block;max-width:100%;width:auto;margin:auto;object-fit:contain;max-height:320px}
+.gamecard img{display:block;max-width:100%;width:auto;margin:auto;object-fit:contain;object-position:center;max-height:320px}
 .gamecard figcaption{color:var(--mut);font-size:.75rem;text-align:center;margin-top:6px}
 .gamecard :is(h3,h1){font:900 1.3rem/1.4 var(--serif);margin:8px 0}
 .gamecard p{margin:8px 0 0;color:var(--mut)}
