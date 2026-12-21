@@ -15,7 +15,7 @@ export const SPOIL_KEYS: ReadonlySet<string> = new Set([
   'ep20.main', 'ep20.cap', 'ep21.main', 'ep21.cap', 'ep22.main', 'ep22.cap',
   'ep23.main', 'ep23.cap', 'ep24.main', 'ep24.cap', 'ep25.main', 'ep25.cap',
   'ep26.main', 'ep26.cap', 'ep.gal4',
-  'cx.lead', 'cx.bardiel.desc', 'cx.arael.desc', 'cx.armisael.desc',
+  'cx.bardiel.desc', 'cx.arael.desc', 'cx.armisael.desc',
   'cx.tabris.desc', 'cx.lilith.desc', 'cx.unit01.desc', 'cx.unit02.desc',
   'cx.unit03.desc', 'cx.mp.desc', 'cx.mark06.desc', 'cx.unit13.desc',
   'cx.seele.desc', 'cx.wille.desc', 'cx.terminal.desc', 'cx.lcl.desc',
