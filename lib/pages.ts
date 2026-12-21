@@ -45,6 +45,7 @@ import people from '../content/pages/people';
 import scenes from '../content/pages/scenes';
 import music from '../content/pages/music';
 import quiz from '../content/pages/quiz';
+import glossary from '../content/pages/glossary';
 import analysis from '../content/pages/analysis';
 import symbols from '../content/pages/symbols';
 import pilgrimage from '../content/pages/pilgrimage';
@@ -157,6 +158,7 @@ const PAGES: Record<string, (variant?: number) => PageContent> = {
   scenes: () => ({ html: linkifyTitles('scenes', scenes) }),
   music: () => ({ html: musicPageHtml(music) }),
   quiz: () => ({ html: quiz }),
+  glossary: () => ({ html: glossary }),
   analysis: () => ({ html: analysis }),
   symbols: () => ({ html: symbols }),
   pilgrimage: () => ({ html: pilgrimage }),
