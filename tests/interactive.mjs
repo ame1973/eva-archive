@@ -516,6 +516,9 @@ ok(
    srcset + detail + lightbox path from the news list. */
 await goto('/zh-Hant/news/');
 await page.waitForSelector('.newscard', { timeout: 15000 });
+await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+ok(await page.locator('[data-download]').count() === 0,
+  'offline cache button is detail-page only, absent from list cards');
 const cdnCardImg = page.locator('.newscard img[srcset]').first();
 ok((await cdnCardImg.count()) > 0, 'news list carries CDN srcset images');
 await cdnCardImg.scrollIntoViewIfNeeded();

@@ -319,11 +319,16 @@ export function initBookmarks(disposers: (() => void)[]): void {
         const share = item.el.querySelector(':scope > .sharebtn');
         if (share) item.el.insertBefore(row, share);
         else item.el.appendChild(row);
-        /* Offline download first, then bookmark, then share. The
-           button is inert until lib/offline.ts wires it (it owns
-           the downloaded state, confirmation and storage); pages
-           without service-worker support never show it. */
-        if ('serviceWorker' in navigator && 'caches' in window && 'indexedDB' in window) {
+        /* Offline cache first, then bookmark, then share — detail
+           pages only (Huan, 2026-12-21): list/home/sidebar cards
+           get no cache button. The button is inert until
+           lib/offline.ts wires it (it owns the cached state,
+           confirmation and storage); pages without service-worker
+           support never show it. */
+        if (
+          item.el.closest('.detailcard')
+          && 'serviceWorker' in navigator && 'caches' in window && 'indexedDB' in window
+        ) {
           const href = item.el.querySelector<HTMLAnchorElement>(
             'a.cardtitlelink',
           )?.pathname ?? location.pathname;
