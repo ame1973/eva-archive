@@ -170,10 +170,6 @@ function navigate(
 ): void {
   let dest = target;
   let destSub = targetSub ?? null;
-  if (dest === 'timeline') {
-    dest = 'behind';
-    destSub = destSub || 'behind-timeline';
-  }
   if (!VIEWS.includes(dest)) dest = 'home';
   const atListing = splitLocalePath(location.pathname).path === viewPath(dest);
   if (dest === shellView && atListing) {
@@ -679,10 +675,6 @@ await initPageRuntime(view, { newsPage });
     const parts = h.split('/');
     let dest = parts[0];
     let destSub = parts[1] || null;
-    if (dest === 'timeline') {
-      dest = 'behind';
-      destSub = destSub || 'behind-timeline';
-    }
     if (!VIEWS.includes(dest)) return;
     if (dest !== shellView) {
       navigate(dest, destSub, {});

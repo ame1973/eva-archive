@@ -53,7 +53,7 @@ function directoryGroup(group: string): string {
   }
   if (group === 'analysis') {
     links.push(
-      '<a href="/behind/#behind/behind-timeline" data-i18n="home.eTimelineT"></a>',
+      '<a href="/behind/#behind/behind-timeline" data-i18n="seg.behindTimeline"></a>',
       '<a href="/behind/#behind/behind-staff" data-i18n="home.eStaffT"></a>',
     );
   }

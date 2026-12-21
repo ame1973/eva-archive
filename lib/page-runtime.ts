@@ -716,7 +716,7 @@ function initCardImageRows(disposers: (() => void)[]): void {
 function markSpoilers(): void {
   document
     .querySelectorAll(
-      'details.chapter .body, #tl article p, #a-endings table, #a-themes .card p, .term > p, #view-manga table',
+      'details.chapter .body, #a-endings table, #a-themes .card p, .term > p, #view-manga table',
     )
     .forEach((el) => el.classList.add('spoil'));
   document.querySelectorAll('.person dt').forEach((dt) => {
@@ -968,7 +968,7 @@ export async function initPageRuntime(
     });
   });
 
-  /* Filters: timeline / episodes / codex / music */
+  /* Filters: episodes / codex / music */
   function wireFilter(
     attr: string,
     itemSel: string,
@@ -986,7 +986,6 @@ export async function initPageRuntime(
       });
     });
   }
-  wireFilter('data-filter', '#tl article', (it, f) => f === 'all' || it.getAttribute('data-cat') === f);
   wireFilter('data-epfilter', '#eplist details.ep', (it, f) => f === 'all' || it.getAttribute('data-arc') === f);
   wireFilter('data-cxfilter', '#codexgrid .cx', (it, f) => f === 'all' || it.getAttribute('data-kind') === f);
   wireFilter('data-gamefilter', '.gamegrid .gamecard', (it, filter) =>
