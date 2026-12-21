@@ -521,18 +521,38 @@ const EVENT_STATUS_URL: Record<EventStatus, string> = {
 
 const FULL_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
+/* Build date (YYYY-MM-DD) in Asia/Hong_Kong, the site's editorial
+   timezone. Event emission is gated on it (see eventJsonLd). */
+function todayInHongKong(now: Date = new Date()): string {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Hong_Kong',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(now);
+  const get = (type: string) => parts.find((p) => p.type === type)?.value;
+  return `${get('year')}-${get('month')}-${get('day')}`;
+}
+
 /** Event node for a news record, or null. Emitted only when the
  *  record carries a complete eventVenue (the editorial assertion
- *  that it is a single-venue, physical, public event) and a
- *  full-precision eventPeriod. Dates stay date-only: opening
- *  times are rarely confirmed and a midnight time would be
- *  invented. No offers — ticket prices and availability go
- *  stale, and an offers URL must be a purchasable page. */
+ *  that it is a single-venue, physical, public event), a
+ *  full-precision eventPeriod, and the event has not ended at
+ *  build time (end date, or start when no end, is today or later
+ *  in Asia/Hong_Kong). Ended events keep their eventVenue as
+ *  archive data but emit no Event node: the event rich result is
+ *  for discovering events to attend, and marking historical
+ *  events only earns missing-recommended-field warnings.
+ *  Dates stay date-only: opening times are rarely confirmed and
+ *  a midnight time would be invented. No offers — ticket prices
+ *  and availability go stale, and an offers URL must be a
+ *  purchasable page. */
 function eventJsonLd(
   item: DetailItem,
   url: string,
   title: string,
   description: string,
+  today: string = todayInHongKong(),
 ): object | null {
   const v = item.eventVenue;
   const period = item.eventPeriod;
@@ -542,6 +562,7 @@ function eventJsonLd(
   if (!FULL_DATE.test(period.start)) return null;
   if (period.end && (!FULL_DATE.test(period.end) || period.end < period.start))
     return null;
+  if ((period.end ?? period.start) < today) return null;
   return {
     '@type': 'Event',
     name: title,

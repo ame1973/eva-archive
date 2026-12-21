@@ -757,14 +757,37 @@ ok(
       `${section} detail has no Article node`,
     );
   }
-  /* Event structured data (2026-12-20): only news records with a
-     complete eventVenue carry an Event node, with the venue
-     address and date-only period from the record. */
+  /* Event structured data (2026-12-20, date gate 2026-12-21):
+     only news records with a complete eventVenue whose event has
+     not ended at build time carry an Event node, with the venue
+     address and date-only period from the record. Ended events
+     keep eventVenue as archive data but emit no node. The build
+     and this suite run in the same CI job, so deriving "today"
+     (Asia/Hong_Kong) here matches the build's gate. */
   const eventRecords = newsRecords.filter((r) => r.eventVenue);
   ok(eventRecords.length > 0, 'eventVenue records exist');
+  const todayHk = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Hong_Kong',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date());
+  let endedCount = 0;
+  let currentCount = 0;
   for (const record of eventRecords) {
     const node = detailLd('news', record.id);
     const event = node('Event');
+    const lastDay = record.eventPeriod.end ?? record.eventPeriod.start;
+    if (lastDay < todayHk) {
+      endedCount++;
+      ok(!event, `news ${record.id} ended event has no Event node`);
+      ok(
+        node('Article'),
+        `news ${record.id} ended event keeps Article node`,
+      );
+      continue;
+    }
+    currentCount++;
     ok(event, `news ${record.id} Event JSON-LD present`);
     ok(
       event.startDate === record.eventPeriod.start &&
@@ -777,10 +800,25 @@ ok(
           record.eventVenue.addressCountry &&
         event.eventAttendanceMode ===
           'https://schema.org/OfflineEventAttendanceMode' &&
-        !('offers' in event),
-      `news ${record.id} Event location/dates match record, no offers`,
+        !('offers' in event) &&
+        !('performer' in event),
+      `news ${record.id} Event location/dates match record, no offers/performer`,
+    );
+    ok(
+      record.organizer?.name
+        ? event.organizer?.['@type'] === 'Organization' &&
+            event.organizer?.name === record.organizer.name &&
+            (record.organizer.url
+              ? event.organizer?.url === record.organizer.url
+              : !('url' in event.organizer))
+        : !('organizer' in event),
+      `news ${record.id} Event organizer matches record`,
     );
   }
+  ok(
+    endedCount > 0 && currentCount > 0,
+    `Event date gate covers ended (${endedCount}) and current (${currentCount}) records`,
+  );
 }
 const homeLd = [...home.matchAll(/application\/ld\+json">([^<]+)/g)];
 ok(homeLd.length === 2, 'home keeps site + page JSON-LD');
