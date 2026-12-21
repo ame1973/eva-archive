@@ -160,7 +160,8 @@ ok(newsList.includes(`data-news-total="${newsCount}"`), 'news total attribute');
    show the brand OG card in the route's language instead of an
    empty cover area (presentation only, records stay image:null). */
 ok(
-  (newsList.match(/<figure class="cardimg"/g) ?? []).length === 30,
+  (newsList.match(/<figure class="cardimg(?: bgon)?"/g) ?? []).length === 30 &&
+    newsList.includes('<figure class="cardimg bgon"'),
   'every news card renders a cover figure',
 );
 const zhNewsLast = requote(read(`zh-Hant/news/${NEWS_PAGES}/index.html`));
@@ -437,7 +438,7 @@ ok(
 const home = read('index.html');
 /* The generic card optimizer caps large images at 900 px. Check the
    actual shipped cover files against their responsive descriptors. */
-const coverSet = home.match(/<header class="hero">\s*<img[^>]+srcset="([^"]+)"/)?.[1];
+const coverSet = home.match(/<header class="hero">\s*<picture>[\s\S]*?<img[^>]+srcset="([^"]+)"/)?.[1];
 ok(coverSet?.includes('w,'), 'home ships responsive cover images');
 for (const candidate of coverSet.split(',')) {
   const [src, width] = candidate.trim().split(/\s+/);
@@ -886,7 +887,7 @@ for (const lang of LANGS) {
   ok(html.includes(`class="brand" href="${p}/"`), `${lang} brand logo links home`);
   ok(!html.includes('<button data-goto') && !html.includes('<button data-group'), `${lang} no goto/group buttons left`);
   ok((html.match(/<h1[\s>]/g) ?? []).length === 1, `${lang} home exactly one h1`);
-  ok(/<header class="hero">\s*<img[^>]+\salt="[^"]+"/.test(html), `${lang} cover has alt text`);
+  ok(/<header class="hero">\s*<picture>[\s\S]*?<img[^>]+\salt="[^"]+"/.test(html), `${lang} cover has alt text`);
   const directory = html.match(/<nav id="archive-directory"[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? '';
   ok(
     VIEWS.every((view) => view === 'home' || directory.includes(`href="${p}/${view}/"`)),
@@ -1166,6 +1167,11 @@ ok(homeStyles.length > 0 && homeStyles.every(exists), 'all home CSS assets exist
     ...collabList.matchAll(/cardimgs two">([\s\S]*?)<\/div>/g),
   ].map((m) => m[1]);
   ok(twoBlocks.length > 0, `two-image collab cards present (${twoBlocks.length})`);
+  const firstPair = collabList.match(/<div class="cardimgs two">([\s\S]*?)<\/div>/);
+  if (firstPair && collabList.indexOf('class="cardimgs') === firstPair.index + 5) {
+    ok((firstPair[1].match(/fetchpriority="high"/g) ?? []).length === 2,
+      'both images of the leading pair load eagerly');
+  }
   let twoCdn = 0;
   for (const block of twoBlocks) {
     ok(!block.includes('srcset='), 'two-image collab card has no srcset');

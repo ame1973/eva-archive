@@ -1,4 +1,5 @@
 import { GROUP_LABEL, GROUP_ORDER, GROUPS } from '../../lib/navigation';
+import { thumbUrl } from '../../lib/cdn-image';
 import news, { newsHeadlineHtml } from '../../lib/news';
 
 const shortcuts = [
@@ -11,17 +12,17 @@ const shortcuts = [
 ];
 
 const guides = [
-  ['story', '3', '9ca8b77a6f'],
-  ['episodes', '26', '16ac99a1e6'],
-  ['codex', '36', '1f3325c2c2'],
-  ['scenes', '51', '609b46ad4d'],
+  ['story', '3', '/assets/images/img-9ca8b77a6f.webp'],
+  ['episodes', '26', '/assets/images/img-16ac99a1e6.webp'],
+  ['codex', '36', '/assets/images/img-1f3325c2c2.webp'],
+  ['scenes', '51', '/assets/images/img-609b46ad4d.webp'],
 ];
 
 const pilots = [
-  ['shinji', '0889331e5b'],
-  ['rei', '35b62cb4ea'],
-  ['asuka', '6711c21603'],
-  ['kaworu', '03514529e6'],
+  ['shinji', '/assets/images/img-0889331e5b.webp'],
+  ['rei', '/assets/images/img-35b62cb4ea.webp'],
+  ['asuka', '/assets/images/img-6711c21603.webp'],
+  ['kaworu', '/assets/images/img-03514529e6.webp'],
 ];
 
 const versions = [
@@ -70,12 +71,17 @@ const episodeLinks = Array.from({ length: 26 }, (_, index) => {
 export default `
 <section class="view" id="view-home">
   <header class="hero">
+    <picture>
+    <source media="(max-width: 480px)" srcset="/assets/images/eva-01-tokyo-3-1086.webp">
+    <source media="(max-width: 720px)" sizes="clamp(690px, 168vw, 930px)"
+      srcset="/assets/images/eva-01-tokyo-3-1086.webp 1086w, /assets/images/eva-01-tokyo-3-1536.webp 1536w">
     <img src="/assets/images/eva-01-tokyo-3-1536.webp"
       srcset="/assets/images/eva-01-tokyo-3-1086.webp 1086w,
               /assets/images/eva-01-tokyo-3-1536.webp 1536w,
               /assets/images/eva-01-tokyo-3-2172.webp 2172w"
-      sizes="(max-width: 720px) 840px, 100vw" width="2172" height="724"
+      sizes="100vw" width="2172" height="724"
       alt="" data-i18n-alt="home.heroAlt" fetchpriority="high" decoding="async">
+    </picture>
     <div class="wrap">
       <div class="home-caption">
         <div class="home-kicker">NEON GENESIS EVANGELION</div>
@@ -98,7 +104,7 @@ export default `
       <div class="stats">
         ${guides.map(([view, count, image], i) => `
           <a class="stat" href="/${view}/">
-            <img src="/assets/images/img-${image}.webp" alt="" decoding="async">
+            <img src="${thumbUrl(image)}" alt="" decoding="async" fetchpriority="low">
             <b>${count}</b><span data-i18n="home.stat${i + 1}"></span>${arrow}
           </a>`).join('')}
       </div>
@@ -118,7 +124,7 @@ export default `
         <div class="home-pilots">
           ${pilots.map(([name, image]) => `
             <a href="/people/${name}/">
-              <img loading="lazy" src="/assets/images/img-${image}.webp" alt="" decoding="async">
+              <img loading="lazy" src="${thumbUrl(image)}" alt="" decoding="async">
               <span data-i18n="name.${name}"></span>${arrow}
             </a>`).join('')}
         </div>

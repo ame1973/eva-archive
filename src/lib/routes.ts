@@ -229,9 +229,15 @@ export function conciseJsonLd(data: object): object {
 /** The first card image on a list page is the LCP candidate:
  *  promote it out of lazy loading (the rest stay lazy). */
 function promoteFirstImage(html: string): string {
-  return html.replace(
+  const first = html.replace(
     'loading="lazy"',
     'loading="eager" fetchpriority="high"',
+  );
+  // The first visible card's backdrop can itself be the LCP element.
+  return first.replace(/<div class="cardimgs(?: two)?">[\s\S]*?<\/div>|<figure class="cardimg" style="--img:[^>]+>/, (card) =>
+    card.replaceAll('loading="lazy"', 'loading="eager" fetchpriority="high"')
+      .replaceAll('<figure style=', '<figure class="bgon" style=')
+      .replace('class="cardimg"', 'class="cardimg bgon"'),
   );
 }
 

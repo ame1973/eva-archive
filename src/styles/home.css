@@ -19,7 +19,7 @@
   background: #100f19;
   border-bottom: 2px solid var(--acc);
 }
-.hero > img, .hero::before {
+.hero > picture > img, .hero::before {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -29,6 +29,7 @@
   filter: none;
   z-index: -2;
 }
+.hero picture { display: contents; }
 .hero::before {
   content: "";
   background: linear-gradient(90deg, #070711ba, #07071159 41%, transparent 64%),
@@ -307,7 +308,7 @@
   .stat svg, .home-pilots svg { right: 10px; bottom: 16px; }
 }
 @media (max-width: 720px) {
-  .hero > img { height: clamp(230px, 56vw, 310px); object-position: 80% center; }
+  .hero > picture > img { height: clamp(230px, 56vw, 310px); object-position: 80% center; }
   .hero::before {
     background: linear-gradient(0deg, #100f19, transparent 48%);
     height: clamp(230px, 56vw, 310px);

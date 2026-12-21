@@ -292,7 +292,7 @@ ok(
 );
 
 /* Home hero cover is background: not a zoom target, no lightbox. */
-const heroImg = page.locator('.hero > img');
+const heroImg = page.locator('.hero picture img');
 ok(
   !(await heroImg.getAttribute('tabindex')) &&
     (await heroImg.getAttribute('role')) !== 'button',
