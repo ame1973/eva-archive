@@ -213,7 +213,7 @@ function recordId(card: Element, section: string): string | null {
 
 function extract(card: Element, section: string): ShareData {
 const title =
-clean(card.querySelector('h3')) ||
+clean(card.querySelector('.detailh1, .cardheading, h3')) ||
 clean(card.querySelector('h2')) ||
 clean(card.querySelector('.src')) ||
 'EVA ARCHIVE';

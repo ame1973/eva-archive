@@ -129,7 +129,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
       found['news:' + id] = {
         kind: 'news',
         el: card,
-        titleEl: card.querySelector('.detailh1, h3'),
+        titleEl: card.querySelector('.detailh1, .cardheading, h3'),
       };
     });
     scope
@@ -140,7 +140,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
       found['collab:' + id] = {
         kind: 'collab',
         el: card,
-        titleEl: card.querySelector('.detailh1, h3'),
+        titleEl: card.querySelector('.detailh1, .cardheading, h3'),
       };
     });
     return Object.entries(found);

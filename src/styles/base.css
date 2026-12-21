@@ -67,14 +67,14 @@ a.gotobtn:not(.ghost){color:#000}
 /* ---------- Shared ---------- */
 h1{margin:0;font-family:var(--serif);font-weight:900;
   font-size:clamp(30px,6.5vw,52px);line-height:1.25;letter-spacing:.06em}
-:is(h2,h1.pageh1){font-family:var(--serif);font-weight:900;letter-spacing:.05em;
+:is(h2:where(:not(.minor)),h1.pageh1){font-family:var(--serif);font-weight:900;letter-spacing:.05em;
   font-size:clamp(23px,4.5vw,33px);margin:38px 0 8px;line-height:1.35;
   display:flex;align-items:center;gap:14px}
-:is(h2,h1.pageh1)::before{content:"";flex:0 0 auto;width:11px;height:11px;background:var(--acc);transform:rotate(45deg)}
-:is(h2,h1.pageh1)::after{content:"";flex:1;height:1px;
+:is(h2:where(:not(.minor)),h1.pageh1)::before{content:"";flex:0 0 auto;width:11px;height:11px;background:var(--acc);transform:rotate(45deg)}
+:is(h2:where(:not(.minor)),h1.pageh1)::after{content:"";flex:1;height:1px;
   background:linear-gradient(90deg,var(--acc-dim),transparent)}
-:is(h2,h1.pageh1):first-child{margin-top:24px}
-:is(h3,h1.detailh1){font-size:19px;margin:0 0 6px;line-height:1.45}
+:is(h2:where(:not(.minor)),h1.pageh1):first-child{margin-top:24px}
+:is(h3,h1.detailh1,.cardheading){font-size:19px;margin:0 0 6px;line-height:1.45}
 /* Detail title promoted to h1: keep the h3 rendering. */
 h1.detailh1{font-weight:700;letter-spacing:normal}
 .scene h1.src{line-height:inherit}
@@ -83,7 +83,7 @@ h1.detailh1{font-weight:700;letter-spacing:normal}
   font-weight:700;font-size:13px;padding:3px 12px;letter-spacing:.3em;clip-path:var(--cut-sm)}
 .card{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);padding:18px}
 .card p{margin:6px 0;color:var(--mut)} .card p b,.card li b{color:var(--ink)}
-.card :is(h3,h1.detailh1){font-family:var(--serif);font-weight:900;letter-spacing:.03em}
+.card :is(h3,h1.detailh1,.cardheading){font-family:var(--serif);font-weight:900;letter-spacing:.03em}
 .appbox>p:first-child{margin-bottom:18px}
 .appbox h3{margin:18px 0 4px}
 .appbox .appnote{margin-top:18px}
@@ -151,7 +151,7 @@ details.ep .no small{display:block;font-weight:700;font-size:11px;letter-spacing
 /* ---------- Characters ---------- */
 .person{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden}
 .person .in{padding:18px}
-.person :is(h3,h1.detailh1){font-family:var(--serif);font-weight:900;font-size:26px;letter-spacing:.06em;margin:0}
+.person :is(h3,h1.detailh1,.cardheading){font-family:var(--serif);font-weight:900;font-size:26px;letter-spacing:.06em;margin:0}
 .person .role{color:var(--acc);font-family:var(--mono);font-size:13.5px;letter-spacing:.12em;margin:4px 0 6px}
 .person dl{margin:0}
 .person dt{font-family:var(--mono);font-weight:700;color:var(--acc2);letter-spacing:.1em;margin-top:16px}
@@ -221,7 +221,7 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
   transition:border-color .15s}
 .cx:hover{border-color:var(--acc-dim)}
 .cx .in{padding:16px 18px 18px}
-.cx :is(h3,h1.detailh1){font-family:var(--serif);font-weight:900;font-size:21px;letter-spacing:.04em;margin:0}
+.cx :is(h3,h1.detailh1,.cardheading){font-family:var(--serif);font-weight:900;font-size:21px;letter-spacing:.04em;margin:0}
 .cx .meta{color:var(--acc2);font-family:var(--mono);font-size:13.5px;font-weight:700;letter-spacing:.08em;margin:4px 0 8px}
 .cx p{color:var(--mut);margin:7px 0}
 .cx p b{color:var(--ink)}
@@ -349,13 +349,13 @@ html[data-font="small"]{--fscale:.9}
 html[data-font="large"]{--fscale:1.18}
 body{font-size:calc(16px*var(--fscale))}
 h1{font-size:calc(clamp(30px,6.5vw,52px)*var(--fscale))}
-:is(h2,h1.pageh1){font-size:calc(clamp(23px,4.5vw,33px)*var(--fscale))}
-:is(h3,h1.detailh1){font-size:calc(19px*var(--fscale))}
+:is(h2:where(:not(.minor)),h1.pageh1){font-size:calc(clamp(23px,4.5vw,33px)*var(--fscale))}
+:is(h3,h1.detailh1,.cardheading){font-size:calc(19px*var(--fscale))}
 .big{font-size:calc(clamp(18px,3.4vw,24px)*var(--fscale))}
 figcaption{font-size:calc(13.5px*var(--fscale))}
 .scene blockquote{font-size:calc(21px*var(--fscale))}
-.cx :is(h3,h1.detailh1){font-size:calc(21px*var(--fscale))}
-.person :is(h3,h1.detailh1){font-size:calc(26px*var(--fscale))}
+.cx :is(h3,h1.detailh1,.cardheading){font-size:calc(21px*var(--fscale))}
+.person :is(h3,h1.detailh1,.cardheading){font-size:calc(26px*var(--fscale))}
 .staff h3{font-size:calc(22px*var(--fscale))}
 .track h3{font-size:calc(20px*var(--fscale))}
 .quizq{font-size:calc(clamp(20px,4vw,26px)*var(--fscale))}
@@ -871,7 +871,7 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 /* Mobile details */
 @media(max-width:640px){
   .card{padding:16px}
-  :is(h2,h1.pageh1){margin:30px 0 8px}
+  :is(h2:where(:not(.minor)),h1.pageh1){margin:30px 0 8px}
   .seg{gap:7px}
   .seg button{flex:1 1 auto;padding:10px 8px;text-align:center}
   .bmitem img{width:88px}
@@ -932,13 +932,13 @@ body{background-image:
   background-repeat:no-repeat,no-repeat,repeat}
 ::selection{background:var(--purple);color:#fff}
 /* Title card: Mincho type + red corner mark + hazard-stripe finish */
-.wrap>:is(h2,h1.pageh1){position:relative;padding:14px 16px 12px;margin-top:34px;
+.wrap>:is(h2:where(:not(.minor)),h1.pageh1){position:relative;padding:14px 16px 12px;margin-top:34px;
   background:linear-gradient(90deg,rgba(200,0,15,.16),rgba(255,123,0,.07) 45%,transparent 80%);
   border:1px solid var(--line);clip-path:var(--cut)}
-.wrap>:is(h2,h1.pageh1)::before{content:"";flex:0 0 auto;width:12px;height:1.15em;background:var(--redbg);
+.wrap>:is(h2:where(:not(.minor)),h1.pageh1)::before{content:"";flex:0 0 auto;width:12px;height:1.15em;background:var(--redbg);
   clip-path:polygon(0 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%)}
-.wrap>:is(h2,h1.pageh1)::after{content:"";flex:1 1 auto;height:7px;min-width:36px;background:var(--stripe)}
-.wrap>:is(h2,h1.pageh1):first-child{margin-top:18px}
+.wrap>:is(h2:where(:not(.minor)),h1.pageh1)::after{content:"";flex:1 1 auto;height:7px;min-width:36px;background:var(--stripe)}
+.wrap>:is(h2:where(:not(.minor)),h1.pageh1):first-child{margin-top:18px}
 /* A.T. Field hexagon mark + monospace system labels */
 .klabel::before{content:"⬡ ";color:var(--acc2)}
 figcaption{font-family:var(--mono);letter-spacing:.02em}
@@ -1153,7 +1153,7 @@ nav.mainnav .brandlogo{height:48px;width:48px;display:block;background:#000}
 @media(max-width:640px){.sitefooter{padding-left:14px;padding-right:14px}}
 
 .orgline{margin:2px 0 8px}.unconf{display:inline-block;border:1px solid var(--acc);color:var(--acc);border-radius:4px;padding:0 6px;font-size:.78em;margin-left:8px;vertical-align:middle}
-.impactcard :is(h3,h1.detailh1){margin-bottom:4px}
+.impactcard :is(h3,h1.detailh1,.cardheading){margin-bottom:4px}
 .impactcard .fulldesc{display:none}
 .detailview .impactcard .fulldesc{display:block}
 .detailview .impactcard .shortdesc{display:none}.mhcard img{width:100%;height:auto;display:block}

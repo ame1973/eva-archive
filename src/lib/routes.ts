@@ -91,7 +91,10 @@ export function slimHtml(html: string): string {
     .replace(/(<li>)<span>([^<]*)<\/span>/g, '$1$2')
     .replace(/(<a class="cardtitlelink"[^>]*>)<span>([^<]*)<\/span>/g, '$1$2')
     .replace(/(<p class="newsbody">)<span>([^<]*)<\/span>/g, '$1$2')
-    .replace(/(<h3>)<span>([^<]*)<\/span>/g, '$1$2');
+    .replace(/(<h3>)<span>([^<]*)<\/span>/g, '$1$2')
+    .replace(/<h3 class="newshead">([\s\S]*?)<\/h3>/, '<h2 class="newshead minor">$1</h2>')
+    .replace(/<h3>(<a class="cardtitlelink" href="[^"]*\/collab\/[^"]+"[^>]*>[\s\S]*?<\/a>)<\/h3>/g,
+      '<h2 class="minor cardheading">$1</h2>');
 }
 
 export interface RenderedPage {
@@ -257,7 +260,8 @@ export function renderDetail(
   const item = getDetail(section, id);
   if (!item) return null;
   const body = slimHtml(
-    detailPageHtml(item, lang, { sidebar: 'lazy' }),
+    detailPageHtml(item, lang, { sidebar: 'lazy' })
+      .replaceAll('<h4>', '<h2 class="minor">').replaceAll('</h4>', '</h2>'),
   ).replace(
       /* The detail card's first image is the page hero: lazy
          loading it only delays LCP. List cards keep lazy. */

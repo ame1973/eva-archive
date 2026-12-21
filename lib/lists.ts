@@ -863,11 +863,11 @@ function collabCardClientHtml(item: CollabShardItem): string {
     `<div class="card trivia impactcard collabcard" data-collab-id="${escAttr(item.id)}" data-region="${escAttr(item.regions.join(' '))}"${
       item.searchIdx != null ? ` data-search-idx="${item.searchIdx}"` : ''
     }>` +
-    `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/collab/${item.slug}/`, eva.lang))}"><span data-i18n="im.${escAttr(item.id)}.t">${extArrowHtml(item.title)}</span>${
+    `<h2 class="minor cardheading"><a class="cardtitlelink" href="${escAttr(localizedPath(`/collab/${item.slug}/`, eva.lang))}"><span data-i18n="im.${escAttr(item.id)}.t">${extArrowHtml(item.title)}</span>${
       item.unconfirmed
         ? ` <span class="klabel"><span>${esc(collabLabels?.unconf ?? '')}</span></span>`
         : ''
-    }</a></h3>` +
+    }</a></h2>` +
     imgHtml +
     `<p class="regionline">${regionTags}</p>` +
     dateLineClientHtml(item, collabLabels?.date) +
