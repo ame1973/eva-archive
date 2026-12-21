@@ -50,8 +50,6 @@ export { DETAIL_SECTIONS } from '../../lib/config';
  * spoiler marking (lib/spoil-keys), the news list heading
  * (nw.listHead, rewritten per category), episode numbers
  * (summary [data-i18n$=".no"]) and scene share URLs (sc<N>.src).
- * data-detail-* carried eight-language meta for the old shell's
- * in-page language switch; Astro renders meta per locale already.
  * data-search duplicated the search shards and has no reader.
  */
 const KEEP_I18N = (key: string): boolean =>
@@ -63,7 +61,6 @@ const KEEP_I18N = (key: string): boolean =>
 
 export function slimHtml(html: string): string {
   return html
-    .replace(/\sdata-detail-(?:titles|descs|image)="[^"]*"/g, '')
     .replace(/\sdata-search="[^"]*"/g, '')
     .replace(/\sdata-i18n-(?:aria|ph|alt|h)="[^"]*"/g, '')
     .replace(/\sdata-i18n="([^"]*)"/g, (whole, key: string) =>
@@ -264,8 +261,9 @@ export function renderDetail(
 ): RenderedPage | null {
   const item = getDetail(section, id);
   if (!item) return null;
+  const metadata = detailMetadata(item, lang);
   const body = slimHtml(
-    detailPageHtml(item, lang, { sidebar: 'lazy' })
+    detailPageHtml(item, lang)
       .replaceAll('<h4>', '<h2 class="minor">').replaceAll('</h4>', '</h2>'),
   ).replace(
       /* The detail card's first image is the page hero: lazy
@@ -281,8 +279,8 @@ export function renderDetail(
     html: ENTITY_LINK_SECTIONS.has(section)
       ? linkEntities(body, lang, { selfId: `${section}:${item.id}` })
       : body,
-    metadata: detailMetadata(item, lang),
-    jsonLd: [conciseJsonLd(detailJsonLd(item, lang))],
+    metadata,
+    jsonLd: [conciseJsonLd(detailJsonLd(item, lang, metadata.openGraph.images[0].url))],
     crumbTitle: pickLang(item.titles, lang)
       .replace(/<[^>]+>/g, '')
       .replace(/\s+/g, ' ')
