@@ -262,7 +262,7 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 .comic-edition img{width:26%;max-width:128px;height:auto}
 .gamegrid .gamedata{margin:12px 0 0;padding-top:10px;font-size:.88rem}
 .gamegrid .gamecopy{min-width:0}
-.gamegrid .gamecopy>p:not(.gamedate){color:var(--fg)}
+.gamegrid .gamecopy>p:not(.gamedate){color:var(--ink)}
 .gamefilters{flex-wrap:wrap}
 .gamefilters button[aria-pressed=true]{background:var(--acc);color:#000}
 .gamegrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}

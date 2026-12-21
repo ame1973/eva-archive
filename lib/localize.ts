@@ -193,7 +193,7 @@ function localizeAttributes(html: string, lang: Lang): string {
       const value = dictValue(keyMatch[1], lang);
       if (value == null) continue;
       const plain = value.replace(/<[^>]+>/g, '');
-      const attrRe = new RegExp(`\\b${targetAttr}="[^"]*"`);
+      const attrRe = new RegExp(`(?<=\\s)${targetAttr}="[^"]*"`);
       next = attrRe.test(next)
         ? next.replace(attrRe, `${targetAttr}="${escAttr(plain)}"`)
         : next.replace(/\/?>$/, ` ${targetAttr}="${escAttr(plain)}"$&`);
