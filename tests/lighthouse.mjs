@@ -6,6 +6,7 @@
  */
 import fs from 'node:fs';
 import http from 'node:http';
+import { createGzip } from 'node:zlib';
 import os from 'node:os';
 import path from 'node:path';
 import lighthouse from 'lighthouse';
@@ -38,10 +39,13 @@ const server = http.createServer((req, res) => {
     res.writeHead(404).end();
     return;
   }
+  const gzip = /\.(html|css|js|json|svg|xml)$/.test(file) && req.headers['accept-encoding']?.includes('gzip');
+  if (gzip) res.setHeader('Content-Encoding', 'gzip');
   res.writeHead(200, {
     'Content-Type': MIME[path.extname(file)] ?? 'application/octet-stream',
   });
-  fs.createReadStream(file).pipe(res);
+  const stream = fs.createReadStream(file);
+  (gzip ? stream.pipe(createGzip()) : stream).pipe(res);
 });
 await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
 const BASE = `http://127.0.0.1:${server.address().port}`;
@@ -74,6 +78,8 @@ const pages = [
   ['home', '/'],
   ['news-detail', `/news/${newsDetail}/`],
   ['collab', '/collab/'],
+  ['home-zh', '/zh-Hant/'],
+  ['collab-zh', '/zh-Hant/collab/'],
 ];
 
 const chrome = await chromeLauncher.launch({
@@ -106,7 +112,10 @@ try {
       path.join(outDir, `${name}.json`),
       JSON.stringify(result.lhr, null, 2),
     );
-    console.log(name, urlPath, JSON.stringify(scores));
+    const audits = result.lhr.audits;
+    const fonts = audits['resource-summary'].details.items.find((item) => item.resourceType === 'font');
+    console.log(name, urlPath, JSON.stringify(scores), 'LCP', audits['largest-contentful-paint'].displayValue,
+      'fonts', fonts?.transferSize, 'bytes');
   }
 } finally {
   await chrome.kill();
