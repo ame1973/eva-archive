@@ -15,7 +15,7 @@ const guides = [
   ['story', '3', '/assets/images/img-9ca8b77a6f.webp'],
   ['episodes', '26', '/assets/images/img-16ac99a1e6.webp'],
   ['codex', '36', '/assets/images/img-1f3325c2c2.webp'],
-  ['scenes', '51', '/assets/images/img-609b46ad4d.webp'],
+  ['scenes', '100', '/assets/images/img-609b46ad4d.webp'],
 ];
 
 const pilots = [

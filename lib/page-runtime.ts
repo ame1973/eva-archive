@@ -511,6 +511,7 @@ function renderRandom(idx: number): void {
     '</button></div></div>';
   wireZoomable(randomBody.querySelector('img'));
   const cb = document.getElementById('randomCopy')!;
+  cb.hidden = !card.quote[li];
   cb.addEventListener('click', () => {
     const text = card.copy[li] || card.quote[li];
     const done = () => {

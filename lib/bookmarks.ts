@@ -101,10 +101,8 @@ export function initBookmarks(disposers: (() => void)[]): void {
       };
     });
     document.querySelectorAll('#scenegrid .scene').forEach((card, idx) => {
-    const cb = card.querySelector('[data-copykey]');
-    const key = cb
-      ? cb.getAttribute('data-copykey')!.replace(/\.copy$/, '')
-      : 'sc' + (idx + 1);
+    const source = card.querySelector('[data-i18n$=".src"]');
+    const key = source?.getAttribute('data-i18n')?.replace(/\.src$/, '') ?? 'sc' + (idx + 1);
     found['scene:' + key] = {
       kind: 'scenes',
       el: card,

@@ -237,7 +237,7 @@ for (const p of ['/', '/zh-Hant/about/', '/zh-Hant/sources/']) {
 await goto('/');
 
 /* Home stat boxes are real links to their sections, with the
-   verified counts (51 scenes) and no green hover text. */
+   verified counts (100 scenes) and no green hover text. */
 await goto('/zh-Hant/');
 const statLinks = await page.evaluate(() =>
   [...document.querySelectorAll('.stats a.stat')].map((el) => ({
@@ -251,7 +251,7 @@ ok(
     statLinks[1].href === '/zh-Hant/episodes/' &&
     statLinks[2].href === '/zh-Hant/codex/' &&
     statLinks[3].href === '/zh-Hant/scenes/' &&
-    statLinks[3].text.startsWith('51'),
+    statLinks[3].text.startsWith('100'),
   `home stat boxes link to sections with verified counts (${JSON.stringify(statLinks)})`,
 );
 const statBox = page.locator('.stats a.stat').nth(2);
