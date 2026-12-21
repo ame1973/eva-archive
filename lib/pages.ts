@@ -47,6 +47,7 @@ import music from '../content/pages/music';
 import quiz from '../content/pages/quiz';
 import glossary from '../content/pages/glossary';
 import versions from '../content/pages/versions';
+import interval from '../content/pages/interval';
 import analysis from '../content/pages/analysis';
 import symbols from '../content/pages/symbols';
 import pilgrimage from '../content/pages/pilgrimage';
@@ -161,6 +162,7 @@ const PAGES: Record<string, (variant?: number) => PageContent> = {
   quiz: () => ({ html: quiz }),
   glossary: () => ({ html: glossary }),
   versions: () => ({ html: versions }),
+  interval: () => ({ html: interval }),
   analysis: () => ({ html: analysis }),
   symbols: () => ({ html: symbols }),
   pilgrimage: () => ({ html: pilgrimage }),
