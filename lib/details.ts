@@ -419,9 +419,15 @@ export function linkArchiveViews(html: string, view: string, lang: Lang): string
         .filter((item) => item.section === 'scenes')
         .map((item) => link(item.path, stripTags(pickLang(item.titles, lang))));
       const label = escAttr(pickLang(pageMeta.scenes.name, lang));
-      return card.replace('<div class="epscenes"></div>', () => scenes.length
+      const episode = card.replace('<div class="epscenes"></div>', () => scenes.length
         ? '<div class="eprefs"><strong>' + label + '</strong><div>' + scenes.join('') + '</div></div>'
         : '');
+      // A dedicated reference takes precedence over an inline mention.
+      const references = new Set(
+        Array.from(episode.matchAll(/<a href="([^"]+)"/g), (match) => match[1]),
+      );
+      return episode.replace(/<a class="entitylink" href="([^"]+)">([^<]+)<\/a>/g,
+        (anchor, href, text) => references.has(href) ? text : anchor);
     });
   }
   const destinations: Record<string, [keyof typeof pageMeta, string][]> = {

@@ -1901,6 +1901,10 @@ for (const sample of [
         prefix + view + ' never links standalone dates or numbers');
     }
   }
+  const episodes = read('zh-Hant/episodes/index.html').match(/<details class="ep"[^>]*>[\s\S]*?<\/details>/g) ?? [];
+  ok(episodes.length === 26 && episodes.every((episode) =>
+    entityHrefs(episode).every((href) => !episode.includes(`<a href="${href}"`))),
+  'episode prose avoids duplicate links to dedicated references');
   /* A detail page never entity-links to itself, but links others. */
   const shinji = read('ja/people/shinji-ikari/index.html');
   const shinjiHrefs = entityHrefs(shinji);
