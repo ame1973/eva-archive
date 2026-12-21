@@ -830,7 +830,7 @@ ok(
 
 /* ---- slim pages: shell from cached asset, noscript nav ---- */
 ok(
-  detail.includes('<script src="/shell/zh-Hant.js" data-view="news"></script>'),
+  /<script src="\/shell\/zh-Hant\.[a-f0-9]{12}\.js" data-view="news"><\/script>/.test(detail),
   'news detail loads shell asset',
 );
 ok(!detail.includes('class="mainnav"'), 'news detail shell not server-rendered');

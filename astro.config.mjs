@@ -158,6 +158,15 @@ const slimPages = {
          URL is not a native path on Windows (ENOENT). */
       const root = fileURLToPath(dir);
       const cards = new Map();
+      const shells = new Map();
+      for (const name of await readdir(join(root, 'shell'))) {
+        if (!/^[a-zA-Z-]+\.js$/.test(name)) continue;
+        const bytes = await readFile(join(root, 'shell', name));
+        const digest = createHash('sha256').update(bytes).digest('hex').slice(0, 12);
+        const hashed = name.replace('.js', '.' + digest + '.js');
+        shells.set(name, hashed);
+        await writeFile(join(root, 'shell', hashed), bytes);
+      }
       let pruned = 0;
       let unquoted = 0;
       const queue = [['', root]];
@@ -179,7 +188,8 @@ const slimPages = {
             } else if (entry.name === 'index.html') {
               const file = join(current, entry.name);
               const html = await readFile(file, 'utf8');
-              let next = html;
+              let next = html.replace(/src="\/shell\/([a-zA-Z-]+\.js)"/,
+                (_, name) => 'src="/shell/' + shells.get(name) + '"');
               const card = html.match(/property="og:image" content="[^"]*\/og\/([a-f0-9]{16})\.jpg"/);
               if (card) {
                 const graph = JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/s)[1]);
@@ -196,7 +206,7 @@ const slimPages = {
                   /<link rel="stylesheet" href="\/_astro\/pilgrimage-map\.[^"]+\.css">/g,
                   '',
                 );
-                if (next !== html) pruned++;
+                if (html.includes('pilgrimage-map.')) pruned++;
               }
               if (html.length > 2000) {
                 const slimmed = unquoteAttrs(next);

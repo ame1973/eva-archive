@@ -54,6 +54,9 @@ export const GET: APIRoute = ({ params }) => {
   const lang = params.lang as Lang;
   const tops: Record<string, string> = {};
   for (const view of SLIM_VIEWS) tops[view] = shellTopHtml(lang, view);
+  // Share the toolbar between navigation variants.
+  const toolbar = tops.home.slice(tops.home.indexOf('<div class="toolbar">'), tops.home.indexOf('<div class="pagehead"'));
+  for (const view of SLIM_VIEWS) tops[view] = tops[view].replace(toolbar, '<!--toolbar-->');
   const side = {
     related: pickLang(SIDE_LABELS.related, lang),
     latest: pickLang(SIDE_LABELS.latest, lang),
@@ -69,6 +72,7 @@ export const GET: APIRoute = ({ params }) => {
     PREFERENCES_INIT_FN +
     'if(evaPrefs())return;' +
     'var tops=' + JSON.stringify(tops) + ';' +
+    'var toolbar=' + JSON.stringify(toolbar) + ';' +
     'var foot=' + JSON.stringify(shellFootHtml(lang, BUILD_TIME)) + ';' +
     'var side=' + JSON.stringify(side) + ';' +
     /* Non-SEO head links slim pages omit (icons, manifest, theme
@@ -84,7 +88,7 @@ export const GET: APIRoute = ({ params }) => {
     'var theme=document.createElement("meta");theme.name="theme-color";' +
     'theme.content="#050505";document.head.appendChild(theme);' +
     'var view=(document.currentScript&&document.currentScript.dataset.view)||"home";' +
-    'document.body.insertAdjacentHTML("afterbegin",tops[view]||tops.home);' +
+    'document.body.insertAdjacentHTML("afterbegin",(tops[view]||tops.home).replace("<!--toolbar-->",function(){return toolbar}));' +
     'window.__evaShell={side:side,foot:function(){' +
     'if(!document.querySelector(".sitefooter"))' +
     'document.body.insertAdjacentHTML("beforeend",foot);}};' +
