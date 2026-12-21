@@ -49,6 +49,7 @@ import glossary from '../content/pages/glossary';
 import versions from '../content/pages/versions';
 import interval from '../content/pages/interval';
 import timeline from '../content/pages/timeline';
+import series from '../content/pages/series';
 import analysis from '../content/pages/analysis';
 import symbols from '../content/pages/symbols';
 import pilgrimage from '../content/pages/pilgrimage';
@@ -165,6 +166,7 @@ const PAGES: Record<string, (variant?: number) => PageContent> = {
   versions: () => ({ html: versions }),
   interval: () => ({ html: interval }),
   timeline: () => ({ html: timeline }),
+  series: () => ({ html: series }),
   analysis: () => ({ html: analysis }),
   symbols: () => ({ html: symbols }),
   pilgrimage: () => ({ html: pilgrimage }),
