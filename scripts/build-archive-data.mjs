@@ -19,7 +19,7 @@ export async function buildArchiveData(root, { stage = false, production = false
   const server = await createServer({
     configFile: false,
     appType: 'custom',
-    server: { middlewareMode: true, hmr: false, watch: null },
+    server: { middlewareMode: true, hmr: false, ws: false, watch: null },
     optimizeDeps: { noDiscovery: true },
   });
   try {
