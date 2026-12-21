@@ -26,6 +26,7 @@
 .quizresult .big-score{font-family:var(--mono);font-size:clamp(44px,10vw,68px);color:var(--acc);line-height:1.2}
 .quizresult p{color:var(--mut);max-width:620px;margin:10px auto}
 #quizbody {
+  color-scheme: dark;
   --q-fill: var(--chip);
   --q-dim: var(--mut);
   --q-text: var(--ink);
@@ -955,37 +956,5 @@
   .q-daily {
     background-image:
       linear-gradient(90deg, #090909ef, #09090980), url('/assets/images/img-46728767b9.webp');
-  }
-}
-@media (prefers-color-scheme: light) {
-  #quizbody {
-    --q-fill: #fffaf3;
-    --q-panel: #f6f0e5;
-    --q-text: #21180f;
-    --q-dim: #534538;
-    --q-line: #b3a491;
-    --q-accent: #9c4000;
-    --q-success: #326215;
-    --q-danger: #a22312;
-    background: #fffaf3;
-    padding: 0;
-    color-scheme: light;
-  }
-  #quizbody button.q-primary {
-    background: #ff841b;
-  }
-  #quizbody .quizfeed p,
-  #quizbody .quizresult p {
-    color: var(--q-text);
-  }
-  #quizbody .quizfeed .ok {
-    color: var(--q-success);
-  }
-  #quizbody .quizfeed .ng {
-    color: var(--q-danger);
-  }
-  #quizbody .quizbox .quizmeta,
-  #quizbody .quizresult .big-score {
-    color: var(--q-accent);
   }
 }
