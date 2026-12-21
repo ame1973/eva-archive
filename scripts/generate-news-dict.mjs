@@ -25,6 +25,7 @@ import {
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const dir = path.join(root, 'data', 'news');
+const newsSlugs = JSON.parse(fs.readFileSync(path.join(root, 'data', 'slugs.json'), 'utf8')).news;
 const byFile = fs
   .readdirSync(dir)
   .filter((f) => f.endsWith('.json'))
@@ -134,7 +135,8 @@ function newsSearchEntry(r) {
     id: r.id,
     newsCat: r.category,
     regions: r.regions,
-    date: r.publishedAt,    path: `/news/${r.id}/`,
+    date: r.publishedAt,
+    path: `/news/${newsSlugs[r.id] ?? r.id}/`,
     title: r.i18n.t,
     text,
   };

@@ -1345,9 +1345,23 @@ ok(homeStyles.length > 0 && homeStyles.every(exists), 'all home CSS assets exist
 }
 
 /* ---- search + list shards ---- */
+const newsSearchPaths = new Map(
+  Object.entries(JSON.parse(fs.readFileSync('data/news-search-idx.json', 'utf8')))
+    .map(([id, idx]) => [idx, `/news/${slugs.news[id] ?? id}/`]),
+);
 for (const lang of LANGS) {
   const manifest = JSON.parse(read(`data/search/${lang}/manifest.json`));
   ok(manifest.total > newsCount, `${lang} search shard total ${manifest.total}`);
+  const pendingPaths = new Map(newsSearchPaths);
+  for (const shard of manifest.shards) {
+    for (const hit of JSON.parse(read(`data/search/${lang}/${shard}`))) {
+      if (hit[1] !== 'news') continue;
+      const idx = hit[0];
+      assert.strictEqual(hit[8], pendingPaths.get(idx), `${lang} news search URL at ${idx}`);
+      pendingPaths.delete(idx);
+    }
+  }
+  ok(pendingPaths.size === 0, `${lang} news search covers all public URLs`);
   ok(exists(`data/list/news/${lang}/manifest.json`), `${lang} news list shards`);
   ok(exists(`data/list/collab/${lang}/manifest.json`), `${lang} collab list shards`);
 }
