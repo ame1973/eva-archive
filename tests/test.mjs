@@ -146,7 +146,7 @@ for (const lang of LANGS) {
         (section === 'news' ? ' (incl. pagination)' : ''),
     );
   }
-  ok((stubCount[lang] ?? 0) === Object.keys(merges).length, `${lang} only merged news redirects ${stubCount[lang] ?? 0}`);
+  ok((stubCount[lang] ?? 0) === Object.keys(merges).length + 1, `${lang} only registered redirects ${stubCount[lang] ?? 0}`);
 }
 const expectedPages =
   VIEWS.length * LANGS.length + detailTotal * LANGS.length + NEWS_PAGES * LANGS.length;
@@ -1817,7 +1817,14 @@ ok(
     robotsTxt.includes('Disallow: /*?*region='),
   'robots blocks faceted filter URLs',
 );
-ok(!exists('yue/index.html'), 'yue locale removed');
+for (const [from, target] of [
+  ['yue/', '/zh-Hant/'],
+  ['yue/news/2/', '/zh-Hant/news/2/'],
+  ['games/girlfriend-of-steel-2nd/', '/manga/#angelic-days'],
+]) {
+  const stub = read(from + 'index.html');
+  ok(stub.includes('0;url=' + target) && stub.includes('noindex'), 'legacy route ' + from);
+}
 ok(!home.includes('hreflang="yue"'), 'home has no yue hreflang');
 const manifest = JSON.parse(read('manifest.webmanifest'));
 ok(manifest.name === 'EVA Archive' && manifest.icons.length === 4, 'PWA manifest');

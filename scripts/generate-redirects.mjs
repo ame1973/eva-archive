@@ -27,6 +27,8 @@ const slugs = JSON.parse(
 const merges = JSON.parse(fs.readFileSync(path.join(root, 'data/news-merges.json'), 'utf8'));
 const prefixes = ['', 'zh-Hant/', 'zh-Hans/', 'ja/', 'ko/', 'es/', 'fr/'];
 
+// GitHub Pages serves static files. Give old routes an immediate refresh
+// and a canonical target even when JavaScript is disabled.
 function redirect(from, to) {
   const dir = path.join(outDir, from);
   fs.mkdirSync(dir, { recursive: true });
@@ -34,10 +36,13 @@ function redirect(from, to) {
   if (fs.existsSync(file) && !fs.readFileSync(file, 'utf8').includes('data-redirect')) {
     throw new Error('Redirect collides with a page: ' + from);
   }
+  const script = '<script>location.replace(' + JSON.stringify(to.split('#')[0]) +
+    '+location.search+' + (to.includes('#') ? JSON.stringify('#' + to.split('#')[1]) : 'location.hash') +
+    ')</script>';
   fs.writeFileSync(file, '<!doctype html><html data-redirect><head><meta charset=utf-8>' +
     '<title>EVA Archive</title><meta name=robots content=noindex,follow>' +
     '<link rel=canonical href="https://eva.huanxiang.io' + to + '">' +
-    '<meta http-equiv=refresh content="0;url=' + to + '">' +
+    script + '<meta http-equiv=refresh content="0;url=' + to + '">' +
     '</head><body><a href="' + to + '">EVA Archive</a></body></html>\n');
 }
 
@@ -46,6 +51,20 @@ for (const { slug, target } of Object.values(merges)) {
   for (const prefix of prefixes) {
     redirect(prefix + 'news/' + slug, '/' + prefix + 'news/' + destination + '/');
   }
+}
+for (const prefix of prefixes) {
+  redirect(prefix + 'games/girlfriend-of-steel-2nd', '/' + prefix + 'manga/#angelic-days');
+}
+
+const traditional = path.join(outDir, 'zh-Hant');
+for (const name of fs.readdirSync(traditional, { recursive: true })) {
+  if (path.basename(name) !== 'index.html') continue;
+  const relative = name.slice(0, -'index.html'.length).split(path.sep).join('/');
+  const old = Object.values(merges).find(({ slug }) => relative === 'news/' + slug + '/');
+  let target = '/zh-Hant/' + relative;
+  if (old) target = '/zh-Hant/news/' + (slugs.news[old.target] ?? old.target) + '/';
+  if (relative === 'games/girlfriend-of-steel-2nd/') target = '/zh-Hant/manga/#angelic-days';
+  redirect('yue/' + relative, target);
 }
 let skipped = 0;
 
