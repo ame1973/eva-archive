@@ -1,4 +1,4 @@
-import type { DetailItem } from './details';
+import type { DetailItem } from './details/registry';
 import { pickLang, type Lang } from './locale';
 import pageMeta from '../data/page-meta.json';
 
