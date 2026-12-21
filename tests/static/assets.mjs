@@ -19,6 +19,14 @@ export function checkAssets({ D, ok, read, exists, home }) {
     .join('\n');
   /* Entry may be a shim; content checks run over every chunk. */
   const jsAll = js + '\n' + allJs;
+  const offline = new Set(JSON.parse(read('offline-assets.json')));
+  for (const asset of offline) {
+    const source = read(asset.slice(1));
+    // Dynamic imports are optional. Static imports must resolve while offline.
+    for (const [, dependency] of source.matchAll(/\b(?:from|import)\s*['"]\.\/([\w.-]+\.js)['"]/g)) {
+      ok(offline.has('/_astro/' + dependency), asset + ' caches ' + dependency);
+    }
+  }
   for (const key of [
     'eva-lang',
     'eva-font-size',
