@@ -28,7 +28,7 @@ function ensureShare(): Promise<typeof import('./share')> {
   return sharePromise;
 }
 const SHARE_TARGET_SELECTOR =
-  '.newscard, #codexgrid .cx, .detailcard .cx, .impactcard, ' +
+  '.newscard, #codexgrid .cx, .detailcard .cx, .detailcard .gamecard, .impactcard, ' +
   '#scenegrid .scene, .detailcard .scene, #view-people .subpanel';
 import { fetchData, fetchDataJson } from './data-base';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from './spoil-keys';
