@@ -1538,6 +1538,35 @@ for (const route of ['/', '/zh-Hant' + firstDetail]) {
   await fresh.close();
 }
 
+/* During first load, offline controls can arrive before bookmarks.
+   Hold the bookmark chunk until the download button is live. */
+{
+  const profile = await browser.newContext({ viewport: { width: 320, height: 720 } });
+  const tab = await profile.newPage();
+  const gate = Promise.withResolvers();
+  await tab.route('**/*', async (route) => {
+    const url = new URL(route.request().url());
+    if (url.origin !== BASE) return route.abort();
+    if (url.pathname.startsWith('/_astro/bookmarks.')) await gate.promise;
+    await route.continue();
+  });
+  try {
+    await tab.goto(BASE + '/zh-Hant/people/maya-ibuki/', { waitUntil: 'domcontentloaded' });
+    await tab.locator('.detailcard [data-download]:enabled').waitFor();
+    gate.resolve();
+    await tab.locator('.person .in .cardactions .bmbtn').waitFor();
+    const rows = tab.locator('.detailcard .cardactions');
+    ok(await rows.count() === 1 && await rows.evaluate((row) =>
+      Array.from(row.children, (button) => button.className).join(',') === 'dlbtn,bmbtn,sharebtn'
+      && row.scrollWidth <= row.clientWidth
+      && row.getBoundingClientRect().right <= row.closest('.person').getBoundingClientRect().right),
+      'late bookmarks reuse a single in-card profile action row on mobile');
+  } finally {
+    gate.resolve();
+    await profile.close();
+  }
+}
+
 /* Exercise downloads through the real UI. A local WebP stands in for the
    CDN so the suite can also simulate a failed download without internet. */
 {
