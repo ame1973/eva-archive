@@ -104,8 +104,10 @@ export function resolveInternalPath(path: string): string {
   if (resolveId(section, segment) != null) {
     return detailPath(section, segment);
   }
+  // Pagination is a route, even when a record has a numeric suffix.
+  if (section === 'news' && /^\d+$/.test(segment)) return path;
   for (const other of DETAIL_SECTIONS) {
-    if (other !== section && resolveId(other, segment) != null) {
+    if (other !== section && Object.hasOwn(INDEX[other].byId, segment)) {
       return detailPath(other, segment);
     }
   }

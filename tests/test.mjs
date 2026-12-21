@@ -191,6 +191,14 @@ ok(
   newsList.includes(`data-news-pages="${NEWS_PAGES}"`),
   'news pages attribute',
 );
+for (const lang of LANGS) {
+  const root = prefix(lang) + 'news/';
+  const first = read(root + 'index.html');
+  for (const page of [2, 3]) {
+    ok(first.includes('<a href="/' + root + page + '/">' + page + '</a>'),
+      lang + ' links to news page ' + page);
+  }
+}
 const newsPage2 = requote(read('news/2/index.html'));
 ok(
   newsPage2.includes(
