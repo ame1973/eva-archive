@@ -2,7 +2,6 @@ import { type DetailSection } from '../config';
 import { localizedPath, pickLang, type Lang } from '../locale';
 import pageMeta from '../../data/page-meta.json';
 import { detailItems, type DetailItem } from './registry';
-import {  } from './sidebar';
 import { stripTags } from './text';
 
 export const SIDE_LABELS = {

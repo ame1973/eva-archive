@@ -1599,7 +1599,10 @@ for (const lang of LANGS) {
   /* Client data fetching goes through lib/data-base.ts only:
      no hard-coded /data/ fetch paths remain in the runtime. */
   {
-    const runtime = fs.readFileSync('lib/page-runtime.ts', 'utf8');
+    const runtime = ['lib/page-runtime.ts', ...fs.readdirSync('lib/runtime')
+      .filter((name) => name.endsWith('.ts'))
+      .map((name) => 'lib/runtime/' + name)]
+      .map((file) => fs.readFileSync(file, 'utf8')).join('\n');
     ok(
       !runtime.includes("'/data/") && !runtime.includes('`/data/'),
       'page runtime fetches data via DATA_BASE only',

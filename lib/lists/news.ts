@@ -1,9 +1,10 @@
 import { NEWS_CATEGORIES, NEWS_LABELS, REGIONS } from '../config';
-import { esc, eva, t } from '../eva';
+import { esc, escHtml, eva, t } from '../eva';
 import { localizedPath } from '../locale';
 import { extArrowHtml } from '../icons';
 import { IMG_SIZES, responsiveAttrs, thumbUrl } from '../cdn-image';
-import { escAttr, syncCardImageRows, wireDynamicCards } from '../page-runtime';
+import { wireDynamicCards } from '../runtime/cards';
+import { syncCardImageRows } from '../runtime/image-rows';
 import {
   type NewsManifest,
   type NewsShardItem,
@@ -252,7 +253,7 @@ function renderPager(): void {
  * data-i18n keys, so share/bookmark/search-jump keep working). */
 function newsCardClientHtml(item: NewsShardItem): string {
   const parts: string[] = [
-    `<article class="card newscard" data-news-id="${escAttr(item.id)}" data-newscat="${escAttr(item.cat)}" data-region="${escAttr(item.regions.join(' '))}"${
+    `<article class="card newscard" data-news-id="${escHtml(item.id)}" data-newscat="${escHtml(item.cat)}" data-region="${escHtml(item.regions.join(' '))}"${
       item.searchIdx != null ? ` data-search-idx="${item.searchIdx}"` : ''
     }>`,
   ];
@@ -263,14 +264,14 @@ function newsCardClientHtml(item: NewsShardItem): string {
       ? ` width="${item.imageSize[0]}" height="${item.imageSize[1]}"`
       : '';
     parts.push(
-      `<figure class="cardimg" style="--img:url('${escAttr(thumbUrl(item.image))}')"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img ${responsiveAttrs(item.image, IMG_SIZES.newsCard, item.imageSize?.[0])}${dimAttrs} alt="${escAttr(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escAttr(item.id)}.t" loading="lazy" decoding="async"></a></figure>`,
+      `<figure class="cardimg" style="--img:url('${escHtml(thumbUrl(item.image))}')"><a class="cardimglink" href="${escHtml(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img ${responsiveAttrs(item.image, IMG_SIZES.newsCard, item.imageSize?.[0])}${dimAttrs} alt="${escHtml(item.title.replace(/<[^>]+>/g, ''))}" data-i18n-alt="nw.r.${escHtml(item.id)}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   } else {
     /* No source image: brand OG card in the current language as
        the cover, mirroring the server card in lib/news.ts. */
     const og = `/assets/images/og-${eva.lang}.png`;
     parts.push(
-      `<figure class="cardimg" data-og-fallback="1" style="--img:url('${og}')"><a class="cardimglink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img src="${og}" width="1200" height="630" data-og-fallback="1" alt="" loading="lazy" decoding="async"></a></figure>`,
+      `<figure class="cardimg" data-og-fallback="1" style="--img:url('${og}')"><a class="cardimglink" href="${escHtml(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img src="${og}" width="1200" height="630" data-og-fallback="1" alt="" loading="lazy" decoding="async"></a></figure>`,
     );
   }
   const tags =
@@ -284,10 +285,10 @@ function newsCardClientHtml(item: NewsShardItem): string {
       .join('');
   parts.push(`<p class="newsmeta">${tags}</p>`);
   parts.push(dateLineClientHtml(item, newsLabels?.date));  parts.push(
-    `<h3><a class="cardtitlelink" href="${escAttr(localizedPath(`/news/${item.slug}/`, eva.lang))}"><span data-i18n="nw.r.${escAttr(item.id)}.t">${extArrowHtml(item.title)}</span></a></h3>`,
+    `<h3><a class="cardtitlelink" href="${escHtml(localizedPath(`/news/${item.slug}/`, eva.lang))}"><span data-i18n="nw.r.${escHtml(item.id)}.t">${extArrowHtml(item.title)}</span></a></h3>`,
   );
   parts.push(
-    `<p class="newsbody"><span data-i18n="nw.r.${escAttr(item.id)}.short">${extArrowHtml(item.short)}</span></p>`,
+    `<p class="newsbody"><span data-i18n="nw.r.${escHtml(item.id)}.short">${extArrowHtml(item.short)}</span></p>`,
   );
   if (item.points.length) {
     parts.push(
@@ -295,7 +296,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
         item.points
           .map(
             (point, i) =>
-              `<li><span data-i18n="nw.r.${escAttr(item.id)}.p${i + 1}">${extArrowHtml(point)}</span></li>`,
+              `<li><span data-i18n="nw.r.${escHtml(item.id)}.p${i + 1}">${extArrowHtml(point)}</span></li>`,
           )
           .join('') +
         '</ul>',

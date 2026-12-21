@@ -1,8 +1,8 @@
-import { esc, eva, t } from '../eva';
+import { esc, escHtml, eva, t } from '../eva';
 import { localizedPath } from '../locale';
 import { extArrowHtml } from '../icons';
 import { IMG_SIZES, responsiveAttrs, thumbAttrs, thumbUrl } from '../cdn-image';
-import { escAttr, wireDynamicCards } from '../page-runtime';
+import { wireDynamicCards } from '../runtime/cards';
 import {
   type CollabManifest,
   type CollabShardItem,
@@ -36,11 +36,11 @@ function collabCardClientHtml(item: CollabShardItem): string {
       shown
         .map(
           (im, i) =>
-            `<figure style="--img:url('${escAttr(thumbUrl(im.src))}')"><img ${
+            `<figure style="--img:url('${escHtml(thumbUrl(im.src))}')"><img ${
               shown.length > 1
                 ? thumbAttrs(im.src)
                 : responsiveAttrs(im.src, IMG_SIZES.cardSingle, im.size?.[0])
-            }${im.size ? ` width="${im.size[0]}" height="${im.size[1]}"` : ''} alt="${escAttr(im.alt)}" loading="lazy" decoding="async">${
+            }${im.size ? ` width="${im.size[0]}" height="${im.size[1]}"` : ''} alt="${escHtml(im.alt)}" loading="lazy" decoding="async">${
               i === 1 && more > 0
                 ? `<span class="imgmore" aria-hidden="true">+${more}</span>`
                 : ''
@@ -57,10 +57,10 @@ function collabCardClientHtml(item: CollabShardItem): string {
     )
     .join('');
   return (
-    `<div class="card trivia impactcard collabcard" data-collab-id="${escAttr(item.id)}" data-region="${escAttr(item.regions.join(' '))}"${
+    `<div class="card trivia impactcard collabcard" data-collab-id="${escHtml(item.id)}" data-region="${escHtml(item.regions.join(' '))}"${
       item.searchIdx != null ? ` data-search-idx="${item.searchIdx}"` : ''
     }>` +
-    `<h2 class="minor cardheading"><a class="cardtitlelink" href="${escAttr(localizedPath(`/collab/${item.slug}/`, eva.lang))}"><span data-i18n="im.${escAttr(item.id)}.t">${extArrowHtml(item.title)}</span>${
+    `<h2 class="minor cardheading"><a class="cardtitlelink" href="${escHtml(localizedPath(`/collab/${item.slug}/`, eva.lang))}"><span data-i18n="im.${escHtml(item.id)}.t">${extArrowHtml(item.title)}</span>${
       item.unconfirmed
         ? ` <span class="klabel"><span>${esc(collabLabels?.unconf ?? '')}</span></span>`
         : ''
@@ -68,7 +68,7 @@ function collabCardClientHtml(item: CollabShardItem): string {
     imgHtml +
     `<p class="regionline">${regionTags}</p>` +
     dateLineClientHtml(item, collabLabels?.date) +
-    `<p class="orgline"><span class="klabel"><span>${esc(collabLabels?.org ?? '')}</span></span> <span data-i18n="im.${escAttr(item.id)}.o">${item.org}</span></p>` +    `<p class="shortdesc"><span data-i18n="im.${escAttr(item.id)}.s">${extArrowHtml(item.short)}</span></p>` +    '</div>'
+    `<p class="orgline"><span class="klabel"><span>${esc(collabLabels?.org ?? '')}</span></span> <span data-i18n="im.${escHtml(item.id)}.o">${item.org}</span></p>` +    `<p class="shortdesc"><span data-i18n="im.${escHtml(item.id)}.s">${extArrowHtml(item.short)}</span></p>` +    '</div>'
   );
 }
 
