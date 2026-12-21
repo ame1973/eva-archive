@@ -959,6 +959,15 @@ export function initCollabList(disposers: (() => void)[]): void {
   bar.appendChild(moreBtn);
   bar.appendChild(status);
   wrap.appendChild(bar);
+  /* The static category-page links (collabCategoryNavHtml) are
+     server-rendered after the category panels for crawlers and
+     no-JS readers. Dynamic category x region panels insert
+     before the load-more bar, which would leave that nav sitting
+     between the filter groups and the filtered cards — a second,
+     identical-looking category row (Huan, 2026-12-21). Keep it
+     as a footer nav below the load-more bar instead. */
+  const catNav = view.querySelector('.collabcatnav');
+  if (catNav) wrap.appendChild(catNav);
 
   const states = new Map<string, CollabListState>();
   const stateFor = (key: string): CollabListState => {

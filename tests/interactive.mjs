@@ -887,6 +887,24 @@ ok(
   await page.evaluate(() => location.search.includes('region=jp')),
   'collab combined filter state in URL',
 );
+/* Regression (Huan, 2026-12-21): the static category-page nav
+   must not sit between the filter groups and the filtered
+   cards as a duplicate category row; it belongs below the
+   load-more bar. */
+ok(
+  await page.evaluate(() => {
+    const nav = document.querySelector('#view-collab .collabcatnav');
+    const bar = document.querySelector('#view-collab .listloadmore');
+    const card = [...document.querySelectorAll('.collabcard')].find(
+      (c) => c.offsetParent !== null,
+    );
+    if (!nav || !bar || !card) return false;
+    const after = (a, b) =>
+      !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
+    return after(card, nav) && after(bar, nav);
+  }),
+  'collab category nav below cards and load-more bar',
+);
 const gamesBtn = page.locator(
   '.seg button[data-group="collab"][data-target="co-games"]',
 );
