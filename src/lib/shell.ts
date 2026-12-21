@@ -6,7 +6,7 @@
 
 /* Search-result category labels, dictionary keys. */
 export const CATKEY: Record<string, string> = {
-  '劇情分章': 'cat.story', '逐集導讀': 'cat.episodes', '邊度睇': 'cat.watch',
+  '劇情導讀': 'cat.story', '逐集導讀': 'cat.episodes', '邊度睇': 'cat.watch',
   '使徒圖鑑': 'cat.angelCodex', '機體圖鑑': 'cat.evaCodex', '組織圖鑑': 'cat.orgCodex',
   '地點圖鑑': 'cat.placeCodex', '人物解析': 'cat.people', '配角速覽': 'cat.supporting',
   '名場面': 'cat.scenes', '音樂': 'cat.music', '冷知識': 'cat.trivia',
