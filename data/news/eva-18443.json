@@ -1,86 +1,320 @@
 {
- "id": "eva-18443",
- "publishedAt": "2022-12-26",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2022-12-27",
-  "end": "2023-01-16"
- },
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/18443",
-   "label": "EVA INFO JP",
-   "publishedAt": "2022-12-26"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士大博覽會阪神梅田本店12月27日開幕，合作企劃登場 Evangelion Crossing Expo Hanshin Umeda opens 27 Dec with collab plans EVANGELION CROSSING EXPO-エヴァンゲリオン大博覧会- 阪神梅田本店コラボ企画も登場！12月27日(火)よりいよいよスタート！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/18443",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2022 年 12 月 26 日",
-   "2022 年 12 月 26 日",
-   "2022 年 12 月 26 日",
-   "26 Dec 2022",
-   "2022年12月26日",
-   "2022년 12월 26일",
-   "26 dic 2022",
-   "26 déc. 2022"
+  "id": "eva-18443",
+  "publishedAt": "2022-12-26",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2022-12-27",
+    "end": "2023-01-16"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/18443",
+      "label": "EVA INFO JP",
+      "publishedAt": "2022-12-26"
+    }
   ],
-  "t": [
-   "福音戰士大博覽會阪神梅田本店12月27日開幕，合作企劃登場",
-   "福音戰士大博覽會阪神梅田本店12月27日開幕，合作企劃登場",
-   "福音战士大博览会阪神梅田本店12月27日开幕，合作企划登场",
-   "Evangelion Crossing Expo Hanshin Umeda opens 27 Dec with collab plans",
-   "EVANGELION CROSSING EXPO阪神梅田本店コラボ企画登場、12月27日スタート",
-   "EVANGELION CROSSING EXPO 한신 우메다 본점 콜라보 기획 등장, 12월 27일 스타트",
-   "Evangelion Crossing Expo Hanshin Umeda abre el 27 dic con colaboraciones",
-   "Evangelion Crossing Expo Hanshin Umeda ouvre le 27 déc. avec collaborations"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "繼東京澀谷Hikarie後，「EVANGELION CROSSING EXPO－福音戰士大博覽會－」於2022年12月27日至2023年1月16日在大阪阪神梅田本店8樓舉行。",
-   "繼東京澀谷Hikarie後，「EVANGELION CROSSING EXPO－福音戰士大博覽會－」喺2022年12月27日至2023年1月16日喺大阪阪神梅田本店8樓舉行。",
-   "继东京涩谷Hikarie后，「EVANGELION CROSSING EXPO－福音战士大博览会－」于2022年12月27日至2023年1月16日在大阪阪神梅田本店8楼举行。",
-   "After Shibuya Hikarie Tokyo, Evangelion Crossing Expo ran 27 Dec 2022–16 Jan 2023 on Hanshin Umeda 8F in Osaka.",
-   "東京渋谷ヒカリエに続き「EVANGELION CROSSING EXPO-エヴァンゲリオン大博覧会-」が2022年12月27日～2023年1月16日に大阪阪神梅田本店8階で開催された。",
-   "도쿄 시부야 히카리에에 이어 「EVANGELION CROSSING EXPO-에반게리온 대박람회-」가 2022년 12월 27일~2023년 1월 16일 오사카 한신 우메다 본점 8층에서 열렸다.",
-   "Tras Shibuya Hikarie Tokio, Evangelion Crossing Expo fue del 27 dic 2022 al 16 ene 2023 en Hanshin Umeda 8.ª planta, Osaka.",
-   "Après Shibuya Hikarie Tokyo, Evangelion Crossing Expo a eu lieu du 27 déc. 2022 au 16 janv. 2023 au 8e étage Hanshin Umeda à Osaka."
+  "search": "EVANGELION CROSSING EXPO エヴァンゲリオン大博覧会 阪神梅田本店 大阪 エヴァ博ウメダAR作戦 XR City NTTコノキュー MBSテレビ 朝日新聞社 |cat.news",
+  "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8d960b97cb3dd2d47814f6a54632b6e8.webp",
+  "link": "https://www.eva-info.jp/18443",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2022 年 12 月 26 日",
+      "2022 年 12 月 26 日",
+      "2022 年 12 月 26 日",
+      "26 Dec 2022",
+      "2022年12月26日",
+      "2022년 12월 26일",
+      "26 dic 2022",
+      "26 déc. 2022"
+    ],
+    "t": [
+      "福音戰士大博覽會阪神梅田本店 2022 年 12 月 27 日開幕，合作企劃登場",
+      "福音戰士大博覽會阪神梅田本店 2022 年 12 月 27 日開幕，合作企劃登場",
+      "福音战士大博览会阪神梅田本店 2022 年 12 月 27 日开幕，合作企划登场",
+      "Evangelion Crossing Expo Hanshin Umeda opens 27 December 2022 with collab plans",
+      "EVANGELION CROSSING EXPO阪神梅田本店コラボ企画登場、2022年12月27日スタート",
+      "EVANGELION CROSSING EXPO 한신 우메다 본점 콜라보 기획 등장, 2022년 12월 27일 스타트",
+      "Evangelion Crossing Expo Hanshin Umeda abre el 27 dic 2022 con colaboraciones",
+      "Evangelion Crossing Expo Hanshin Umeda ouvre le 27 déc. 2022 avec collaborations"
+    ],
+    "short": [
+      "繼東京澀谷 Hikarie 後，「EVANGELION CROSSING EXPO－福音戰士大博覽會－」於 2022 年 12 月 27 日至 2023 年 1 月 16 日在大阪阪神梅田本店 8 樓催事場及各樓層舉行，展品約 4,000 件、商品約 1,500 款，另有大阪限定商品、合作餐飲、美妝服務與 AR 體驗。",
+      "繼東京澀谷 Hikarie 後，「EVANGELION CROSSING EXPO－福音戰士大博覽會－」於 2022 年 12 月 27 日至 2023 年 1 月 16 日在大阪阪神梅田本店 8 樓催事場及各樓層舉行，展品約 4,000 件、商品約 1,500 款，另有大阪限定商品、合作餐飲、美妝服務與 AR 體驗。",
+      "继东京涩谷 Hikarie 后，“EVANGELION CROSSING EXPO－福音战士大博览会－”于 2022 年 12 月 27 日至 2023 年 1 月 16 日在大阪阪神梅田本店 8 楼催事场及各楼层举行，展品约 4,000 件、商品约 1,500 款，另有大阪限定商品、合作餐饮、美妆服务与 AR 体验。",
+      "After Shibuya Hikarie Tokyo, Evangelion Crossing Expo ran 27 December 2022 to 16 January 2023 at Hanshin Umeda 8F event hall and other floors in Osaka, with about 4,000 exhibits, about 1,500 goods, Osaka exclusives, collab food, beauty services and AR.",
+      "東京渋谷ヒカリエに続き「EVANGELION CROSSING EXPO-エヴァンゲリオン大博覧会-」が2022年12月27日から2023年1月16日まで大阪阪神梅田本店8階催事場および各階で開催され、展示約4,000点、グッズ約1,500アイテム、大阪限定品、コラボ飲食、美容サービス、AR体験が展開された。",
+      "도쿄 시부야 히카리에에 이어 「EVANGELION CROSSING EXPO-에반게리온 대박람회-」가 2022년 12월 27일부터 2023년 1월 16일까지 오사카 한신 우메다 본점 8층 행사장과 각 층에서 열려 전시 약 4,000점, 굿즈 약 1,500종, 오사카 한정품, 콜라보 음식, 뷰티 서비스, AR 체험이 전개됐다.",
+      "Tras Shibuya Hikarie Tokio, Evangelion Crossing Expo fue del 27 dic 2022 al 16 ene 2023 en Hanshin Umeda 8.ª planta y otras plantas en Osaka, con unas 4.000 piezas, unos 1.500 productos, exclusivos de Osaka, comida, belleza y AR.",
+      "Après Shibuya Hikarie Tokyo, Evangelion Crossing Expo a eu lieu du 27 déc. 2022 au 16 janv. 2023 au 8e étage Hanshin Umeda et autres étages à Osaka, avec environ 4 000 pièces, 1 500 produits, exclusivités Osaka, restauration, beauté et AR."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2022 年夏在東京澀谷 Hikarie 舉行並大受好評的「EVANGELION CROSSING EXPO－エヴァンゲリオン大博覧会－」於 2022 年 12 月 27 日（星期二）至 2023 年 1 月 16 日（星期一）在大阪阪神梅田本店 8 樓催事場及各樓層舉行，為期 20 天。主辦阪神梅田本店、MBS 電視、朝日新聞社，特別協力 khara、GroundWorks，企劃協力 movic、Neutral Corporation，官方 Twitter @eva_x_expo。12 月 31 日（星期六）下午 6 時閉店、2023 年 1 月 1 日（星期日）休業、1 月 2 日（星期一補假）上午 9:30 開店（博覽會場上午 10 時開場）；12 月 31 日下午 6 時、1 月 16 日下午 5 時閉場，每日最後入場為閉場前 1 小時。入場券詳情見博覽會官方網站。</p><h4>詳情</h4><p>8 樓展場以類別介紹 TV 系列開始至今 25 年以上的「物」與「事」，包括模型、傳統工藝品、遊戲、服飾、雜貨、與其他角色及品牌的合作、地域振興項目，展品約 4,000 件，圖示包括箱根補完地圖、初代賽車女郎服裝與賽車電單車、作畫參考模型、UCC 牛奶咖啡限定罐、Evangelion 柏青哥、初號機立體 3D T 恤。商品約 1,500 款，EVANGELION STORE 大規模出店，有新發售、復刻與大阪限定商品：大阪限定壓克力鑰匙扣「逃げたらあかん」600 日圓、貼紙「ロゴ／大阪 ver.」400 日圓、EVA STORE 限定大阪紀念復刻手巾「アスカ（あんたアホか？）」880 日圓、活動先行販售 NERV Zippo 復刻版 14,960 日圓。</p><h4>詳情</h4><p>合作餐飲：地庫 2 樓「オホーツク おこっぺ ミルクスタンド」抹茶紫薯蒙布朗芭菲 1,000 日圓，11:00–21:30（12 月 31 日至 17:30、1 月 2 日至 20:30），以北海道興部町 North Plain Farm 牛奶乳酪製成，抹茶慕斯與紫薯表現初號機顏色；地庫 2 樓泰菜「クラビバイチェディルアン」蝶豆花杏仁豆腐 858 日圓，11:00–21:30（同上縮短），泰國政府五星認證餐廳以蝶豆花染藍；4 樓 FRUiT 初號機蛋糕與使徒雪糕套裝附飲品 1,700 日圓，10:00–19:00（12 月 31 日至 17:00），莓果與開心果色表現初號機；5 樓 Café Morozoff 大人朱古力芭菲・2 號機風 1,650 日圓，12 月 27–30 日 10:00–19:30、12 月 31 日 10:00–17:30、2023 年 1 月 6–10 日 10:00–19:30，朱古力慕斯加橙子呈紅橙棕色，飲品可選咖啡、紅茶或蘋果汁；9 樓老虎菜「パルフェ・セカンドインパクト」3,080 日圓，14:00–21:00（12 月 31 日 14:00–17:00、1 月 2 日 14:00–20:00），以紅色士多啤梨與紅桑子表現第二次衝擊。</p><h4>詳情</h4><p>時尚與美妝：4 樓 Item Closet 原創 T 恤（白、黑、卡其，XS–XL）6,600 日圓，5 樓 Atelier For Me「エヴァンゲリオン」刺繡加工費 7,700 日圓，可選明日香、真嗣、麗、薰 4 款角色與刺繡顏色，約 10 日後交付，圖示刺繡附英文台詞。4 樓 Atrium Chouchou 明日香髮型服務 5,500 日圓，限 15 名，附紅色介面髮飾，須預約、約 30 分鐘，預約期 12 月 27 日 10:00 至 12 月 31 日 18:00，電話 06-6345-1193；同店 Evangelion 美甲服務 8,250 日圓起，零件選項 550 日圓限 20 份，9 款樣本可選，須預約、約 120 分鐘，12 月 27 日 10:00 起接受預約。</p><h4>相關資訊</h4><p>「エヴァ博ウメダAR作戦」由 NTT QONOQ、阪急阪神百貨店、阪急阪神不動產於 2022 年 12 月 27 日至 2023 年 1 月 16 日在大阪梅田地區舉行，下載 NTT QONOQ 應用程式「XR City」可免費體驗梅田大樓群中高 80 米的初號機 AR 及店內 3 處角色 AR 相片拉力。原文一處誤寫「2022年23月27日」，按活動期應為 12 月 27 日。</p>",
+      "<h4>概要</h4><p>2022 年夏在東京澀谷 Hikarie 舉行並大受好評的「EVANGELION CROSSING EXPO－エヴァンゲリオン大博覧会－」於 2022 年 12 月 27 日（星期二）至 2023 年 1 月 16 日（星期一）在大阪阪神梅田本店 8 樓催事場及各樓層舉行，為期 20 天。主辦阪神梅田本店、MBS 電視、朝日新聞社，特別協力 khara、GroundWorks，企劃協力 movic、Neutral Corporation，官方 Twitter @eva_x_expo。12 月 31 日（星期六）下午 6 時閉店、2023 年 1 月 1 日（星期日）休業、1 月 2 日（星期一補假）上午 9:30 開店（博覽會場上午 10 時開場）；12 月 31 日下午 6 時、1 月 16 日下午 5 時閉場，每日最後入場為閉場前 1 小時。入場券詳情見博覽會官方網站。</p><h4>詳情</h4><p>8 樓展場以類別介紹 TV 系列開始至今 25 年以上的「物」與「事」，包括模型、傳統工藝品、遊戲、服飾、雜貨、與其他角色及品牌的合作、地域振興項目，展品約 4,000 件，圖示包括箱根補完地圖、初代賽車女郎服裝與賽車電單車、作畫參考模型、UCC 牛奶咖啡限定罐、Evangelion 柏青哥、初號機立體 3D T 恤。商品約 1,500 款，EVANGELION STORE 大規模出店，有新發售、復刻與大阪限定商品：大阪限定壓克力鑰匙扣「逃げたらあかん」600 日圓、貼紙「ロゴ／大阪 ver.」400 日圓、EVA STORE 限定大阪紀念復刻手巾「アスカ（あんたアホか？）」880 日圓、活動先行販售 NERV Zippo 復刻版 14,960 日圓。</p><h4>詳情</h4><p>合作餐飲：地庫 2 樓「オホーツク おこっぺ ミルクスタンド」抹茶紫薯蒙布朗芭菲 1,000 日圓，11:00–21:30（12 月 31 日至 17:30、1 月 2 日至 20:30），以北海道興部町 North Plain Farm 牛奶乳酪製成，抹茶慕斯與紫薯表現初號機顏色；地庫 2 樓泰菜「クラビバイチェディルアン」蝶豆花杏仁豆腐 858 日圓，11:00–21:30（同上縮短），泰國政府五星認證餐廳以蝶豆花染藍；4 樓 FRUiT 初號機蛋糕與使徒雪糕套裝附飲品 1,700 日圓，10:00–19:00（12 月 31 日至 17:00），莓果與開心果色表現初號機；5 樓 Café Morozoff 大人朱古力芭菲・2 號機風 1,650 日圓，12 月 27–30 日 10:00–19:30、12 月 31 日 10:00–17:30、2023 年 1 月 6–10 日 10:00–19:30，朱古力慕斯加橙子呈紅橙棕色，飲品可選咖啡、紅茶或蘋果汁；9 樓老虎菜「パルフェ・セカンドインパクト」3,080 日圓，14:00–21:00（12 月 31 日 14:00–17:00、1 月 2 日 14:00–20:00），以紅色士多啤梨與紅桑子表現第二次衝擊。</p><h4>詳情</h4><p>時尚與美妝：4 樓 Item Closet 原創 T 恤（白、黑、卡其，XS–XL）6,600 日圓，5 樓 Atelier For Me「エヴァンゲリオン」刺繡加工費 7,700 日圓，可選明日香、真嗣、麗、薰 4 款角色與刺繡顏色，約 10 日後交付，圖示刺繡附英文台詞。4 樓 Atrium Chouchou 明日香髮型服務 5,500 日圓，限 15 名，附紅色介面髮飾，須預約、約 30 分鐘，預約期 12 月 27 日 10:00 至 12 月 31 日 18:00，電話 06-6345-1193；同店 Evangelion 美甲服務 8,250 日圓起，零件選項 550 日圓限 20 份，9 款樣本可選，須預約、約 120 分鐘，12 月 27 日 10:00 起接受預約。</p><h4>相關資訊</h4><p>「エヴァ博ウメダAR作戦」由 NTT QONOQ、阪急阪神百貨店、阪急阪神不動產於 2022 年 12 月 27 日至 2023 年 1 月 16 日在大阪梅田地區舉行，下載 NTT QONOQ 應用程式「XR City」可免費體驗梅田大樓群中高 80 米的初號機 AR 及店內 3 處角色 AR 相片拉力。原文一處誤寫「2022年23月27日」，按活動期應為 12 月 27 日。</p>",
+      "<h4>概要</h4><p>2022 年夏在东京涩谷 Hikarie 举行并大受好评的“EVANGELION CROSSING EXPO－エヴァンゲリオン大博覧会－”于 2022 年 12 月 27 日（星期二）至 2023 年 1 月 16 日（星期一）在大阪阪神梅田本店 8 楼催事场及各楼层举行，为期 20 天。主办阪神梅田本店、MBS 电视、朝日新闻社，特别协力 khara、GroundWorks，企划协力 movic、Neutral Corporation，官方 Twitter @eva_x_expo。12 月 31 日（星期六）下午 6 时闭店、2023 年 1 月 1 日（星期日）休业、1 月 2 日（星期一补假）上午 9:30 开店（博览会场上午 10 时开场）；12 月 31 日下午 6 时、1 月 16 日下午 5 时闭场，每日最后入场为闭场前 1 小时。入场券详情见博览会官方网站。</p><h4>详情</h4><p>8 楼展场以类别介绍 TV 系列开始至今 25 年以上的“物”与“事”，包括模型、传统工艺品、游戏、服饰、杂货、与其他角色及品牌的合作、地域振兴项目，展品约 4,000 件，图示包括箱根补完地图、初代赛车女郎服装与赛车电单车、作画参考模型、UCC 牛奶咖啡限定罐、Evangelion 柏青哥、初号机立体 3D T 恤。商品约 1,500 款，EVANGELION STORE 大规模出店，有新发售、复刻与大阪限定商品：大阪限定压克力钥匙扣“逃げたらあかん”600 日元、贴纸“ロゴ／大阪 ver.”400 日元、EVA STORE 限定大阪纪念复刻手巾“アスカ（あんたアホか？）”880 日元、活动先行贩售 NERV Zippo 复刻版 14,960 日元。</p><h4>详情</h4><p>合作餐饮：地库 2 楼“オホーツク おこっぺ ミルクスタンド”抹茶紫薯蒙布朗芭菲 1,000 日元，11:00–21:30（12 月 31 日至 17:30、1 月 2 日至 20:30），以北海道兴部町 North Plain Farm 牛奶乳酪制成，抹茶慕斯与紫薯表现初号机颜色；地库 2 楼泰菜“クラビバイチェディルアン”蝶豆花杏仁豆腐 858 日元，11:00–21:30（同上缩短），泰国政府五星认证餐厅以蝶豆花染蓝；4 楼 FRUiT 初号机蛋糕与使徒雪糕套装附饮品 1,700 日元，10:00–19:00（12 月 31 日至 17:00），莓果与开心果色表现初号机；5 楼 Café Morozoff 大人朱古力芭菲・2 号机风 1,650 日元，12 月 27–30 日 10:00–19:30、12 月 31 日 10:00–17:30、2023 年 1 月 6–10 日 10:00–19:30，朱古力慕斯加橙子呈红橙棕色，饮品可选咖啡、红茶或苹果汁；9 楼老虎菜“パルフェ・セカンドインパクト”3,080 日元，14:00–21:00（12 月 31 日 14:00–17:00、1 月 2 日 14:00–20:00），以红色士多啤梨与红桑子表现第二次冲击。</p><h4>详情</h4><p>时尚与美妆：4 楼 Item Closet 原创 T 恤（白、黑、卡其，XS–XL）6,600 日元，5 楼 Atelier For Me“エヴァンゲリオン”刺绣加工费 7,700 日元，可选明日香、真嗣、丽、薰 4 款角色与刺绣颜色，约 10 日后交付，图示刺绣附英文台词。4 楼 Atrium Chouchou 明日香发型服务 5,500 日元，限 15 名，附红色介面发饰，须预约、约 30 分钟，预约期 12 月 27 日 10:00 至 12 月 31 日 18:00，电话 06-6345-1193；同店 Evangelion 美甲服务 8,250 日元起，零件选项 550 日元限 20 份，9 款样本可选，须预约、约 120 分钟，12 月 27 日 10:00 起接受预约。</p><h4>相关信息</h4><p>“エヴァ博ウメダAR作戦”由 NTT QONOQ、阪急阪神百货店、阪急阪神不动产于 2022 年 12 月 27 日至 2023 年 1 月 16 日在大阪梅田地区举行，下载 NTT QONOQ 应用程式“XR City”可免费体验梅田大楼群中高 80 米的初号机 AR 及店内 3 处角色 AR 相片拉力。原文一处误写“2022年23月27日”，按活动期应为 12 月 27 日。</p>",
+      "<h4>Overview</h4><p>Evangelion Crossing Expo, held to acclaim at Shibuya Hikarie Tokyo in summer 2022, ran for 20 days from Tuesday 27 December 2022 to Monday 16 January 2023 at the Hanshin Umeda 8F event hall and other floors in Osaka. Organisers were Hanshin Umeda, MBS TV and Asahi Shimbun, with special cooperation from khara and GroundWorks, planning cooperation from movic and Neutral Corporation, official Twitter @eva_x_expo. It closed at 18:00 on Saturday 31 December, was closed Sunday 1 January 2023, and opened at 09:30 on Monday 2 January substitute holiday (expo venue 10:00); closing was 18:00 on 31 December and 17:00 on 16 January, last entry one hour before closing daily. Ticket details were on the expo official site.</p><h4>Details</h4><p>The 8F venue introduced by category the 'things' and 'events' built over more than 25 years since the TV series, including figures, traditional crafts, games, apparel, goods, collaborations with other characters and brands and regional revitalisation, about 4,000 exhibits pictured including the Hakone completion map, first race queen costume and racing bike, drawing reference model, UCC milk coffee limited can, Evangelion pachinko and Unit-01 3D T-shirt. About 1,500 goods were gathered with a large EVANGELION STORE, new, revived and Osaka-exclusive items: Osaka acrylic keychain 'Nigetara Akan' ¥600, sticker 'Logo / Osaka ver.' ¥400, EVA STORE Osaka commemorative revival tenugui 'Asuka (Anta Aho ka?)' ¥880 and event advance-sale NERV Zippo revival ¥14,960.</p><h4>Details</h4><p>Collab food: B2 Okhotsk Okoppe Milk Stand matcha and purple sweet potato Mont Blanc parfait ¥1,000, 11:00-21:30 (to 17:30 on 31 December, 20:30 on 2 January), made with milk and yogurt from North Plain Farm in Okoppe, Hokkaido, matcha mousse and purple potato for Unit-01 colours; B2 Thai restaurant Krabi by Chedi Luang butterfly pea almond tofu ¥858, 11:00-21:30 with the same shortenings, blue from butterfly pea at a Thai-government five-star restaurant; 4F FRUiT Unit-01 cake and Angel ice set with drink ¥1,700, 10:00-19:00 (to 17:00 on 31 December), berry and pistachio colours; 5F Café Morozoff adult chocolate parfait Unit-02 style ¥1,650, 27-30 December 10:00-19:30, 31 December 10:00-17:30 and 6-10 January 2023 10:00-19:30, chocolate mousse with orange in red, orange and brown, drink choice coffee, tea or apple juice; 9F Lao Hu Cai Parfait Second Impact ¥3,080, 14:00-21:00 (31 December 14:00-17:00, 2 January 14:00-20:00), red strawberry and raspberry for Second Impact.</p><h4>Details</h4><p>Fashion and beauty: 4F Item Closet original T-shirt (white, black, khaki, XS-XL) ¥6,600 and 5F Atelier For Me Evangelion embroidery fee ¥7,700, choosing Asuka, Shinji, Rei or Kaworu and embroidery colour, delivered in about 10 days, pictured embroidery with English lines. 4F Atrium Chouchou Asuka hair set ¥5,500, limited to 15, with red interface clips, reservation required, about 30 minutes, booking 10:00 on 27 December to 18:00 on 31 December, phone 06-6345-1193; its Evangelion nail service from ¥8,250, parts option ¥550 limited to 20, nine samples, reservation required, about 120 minutes, bookings from 10:00 on 27 December.</p><h4>Related</h4><p>Eva Expo Umeda AR Operation by NTT QONOQ, Hankyu Hanshin Department Stores and Hankyu Hanshin Real Estate ran in Osaka Umeda from 27 December 2022 to 16 January 2023; downloading NTT QONOQ's XR City app allowed free 80 m Unit-01 AR among Umeda buildings and a character AR photo rally at three in-store spots. One source line misprinted '27th month', read as 27 December from the event period.</p>",
+      "<h4>概要</h4><p>2022年夏に東京渋谷ヒカリエで大好評だった「EVANGELION CROSSING EXPO-エヴァンゲリオン大博覧会-」が、2022年12月27日（火）から2023年1月16日（月）まで大阪・阪神梅田本店8階催事場および各階で20日間開催された。主催は阪神梅田本店、MBSテレビ、朝日新聞社、特別協力カラー、グラウンドワークス、企画協力ムービック、ニュートラルコーポレーション、公式ツイッター@eva_x_expo。2022年12月31日（土）は午後6時閉店、2023年1月1日（日）は休業、1月2日（月・振休）は午前9時30分開店（会場は午前10時開場）で、12月31日午後6時、1月16日午後5時閉場、各日最終入場は閉場1時間前まで。入場券は公式ホームページ参照とされた。</p><h4>詳細</h4><p>8階会場ではTVシリーズ開始から25年以上の「モノ」と「コト」をカテゴリーごとに紹介し、フィギュア、伝統工芸品、ゲーム、アパレル、雑貨、他キャラクターやブランドとのコラボ、地域振興など展示総数約4,000点。画像には箱根補完マップ、初代レースクイーン衣装とレーシングバイク、作画参考用模型、UCCミルクコーヒー限定デザイン缶、エヴァンゲリオンぱちんこ、初号機立体3D Tシャツが含まれた。グッズ約1,500アイテムが集まりEVANGELION STOREが大展開、新発売や復刻、大阪限定品も登場。大阪限定アクリルキーホルダー「逃げたらあかん」600円、ステッカー「ロゴ／大阪ver.」400円、EVA STORE限定大阪開催記念復刻手ぬぐい「アスカ（あんたアホか？）」880円、イベント先行販売NERV Zippoリバイバル版14,960円。</p><h4>詳細</h4><p>コラボ飲食は、地下2階「オホーツク おこっぺ ミルクスタンド」抹茶と紫芋のモンブランパフェ1,000円、11時～21時30分（12月31日17時30分まで、1月2日20時30分まで）で、北海道興部町ノースプレインファームのミルクやヨーグルトを使い抹茶ムースと紫芋で初号機カラーを表現。地下2階「クラビバイチェディルアン」バタフライピーの杏仁豆腐858円、11時～21時30分（同短縮）で、タイ政府5つ星認定店が青い花で色付け。4階FRUiT初号機ケーキと使途アイスセット（ドリンク付き）1,700円、10時～19時（12月31日17時まで）でベリーとピスタチオのカラー。5階カフェモロゾフ大人のチョコレートパフェ・エヴァ2号機風1,650円、12月27～30日10時～19時30分、12月31日10時～17時30分、2023年1月6～10日10時～19時30分で、チョコレートムースにオレンジを載せ赤・オレンジ・ブラウンに仕上げ、ドリンクはコーヒー・紅茶・りんごジュースから選択。9階老虎菜パルフェ・セカンドインパクト3,080円、14時～21時（12月31日14～17時、1月2日14～20時）で、赤色いちごとフランボワーズでセカンドインパクトを表現。</p><h4>詳細</h4><p>ファッションと美容では4階アイテムクローゼットオリジナルTシャツ（白・黒・カーキXS～XL）6,600円、5階アトリエフォーミー「エヴァンゲリオン」刺しゅう加工料7,700円で、アスカ、シンジ、レイ、カヲル4種と刺しゅう色を選べ約10日後渡し、画像の刺しゅうには英文セリフ付き。4階アトリウムシュシュ「アスカ」ヘアセット5,500円限定15名、赤いインターフェース付き、要予約約30分、予約期間12月27日10時～12月31日18時、電話06-6345-1193。同店エヴァンゲリオンネイルサービス8,250円から、パーツオプション550円限定20、サンプル9種から選択、要予約約120分、12月27日10時受付開始。</p><h4>関連情報</h4><p>「エヴァ博ウメダAR作戦」はNTTコノキュー、阪急阪神百貨店、阪急阪神不動産が2022年12月27日から2023年1月16日まで大阪梅田エリアで実施し、NTTコノキューのアプリ「XR City」をダウンロードすると梅田ビル群に出現する高さ80m初号機ARや店内3カ所のキャラクターARフォトラリーを無料で楽しめた。原文の「2022年23月27日」は会期から12月27日の誤記として読む。</p>",
+      "<h4>개요</h4><p>2022년 여름 도쿄 시부야 히카리에에서 큰 호평을 받은 「EVANGELION CROSSING EXPO-에반게리온 대박람회-」가 2022년 12월 27일 화요일부터 2023년 1월 16일 월요일까지 오사카 한신 우메다 본점 8층 행사장과 각 층에서 20일간 열렸다. 주최 한신 우메다 본점, MBS TV, 아사히신문사, 특별협력 khara, 그라운드워크스, 기획협력 무빅, 뉴트럴 코퍼레이션, 공식 트위터 @eva_x_expo. 12월 31일 토요일 오후 6시 폐점, 2023년 1월 1일 일요일 휴업, 1월 2일 월요일 대체휴일 오전 9시 30분 개점(회장 오전 10시 개장)이며 12월 31일 오후 6시, 1월 16일 오후 5시 폐장, 매일 최종 입장은 폐장 1시간 전까지였다. 입장권은 공식 홈페이지 참조로 안내됐다.</p><h4>상세</h4><p>8층 회장에서는 TV 시리즈 시작부터 25년 이상의 '물건'과 '일'을 카테고리별로 소개해 피규어, 전통공예품, 게임, 의류, 잡화, 다른 캐릭터·브랜드 콜라보, 지역진흥 등 전시 약 4,000점. 이미지에는 하코네 보완 맵, 초대 레이스퀸 의상과 레이싱 바이크, 작화 참고 모형, UCC 밀크커피 한정 캔, 에반게리온 파친코, 초호기 입체 3D 티셔츠가 포함됐다. 굿즈 약 1,500종이 모이고 EVANGELION STORE가 대규모 전개돼 신발매와 복각, 오사카 한정품도 등장. 오사카 한정 아크릴 키홀더 '도망치면 안 된다' 600엔, 스티커 '로고/오사카 ver.' 400엔, EVA STORE 한정 오사카 기념 복각 수건 '아스카(너 바보야?)' 880엔, 이벤트 선행판매 NERV Zippo 리바이벌판 14,960엔.</p><h4>상세</h4><p>콜라보 음식은 지하 2층 오호츠크 오콧페 밀크 스탠드 말차·자색고구마 몽블랑 파르페 1,000엔 11:00~21:30(12월 31일 17:30까지, 1월 2일 20:30까지)으로 홋카이도 오콧페초 노스플레인팜 우유·요거트를 쓰고 말차 무스와 자색고구마로 초호기 색을 표현. 지하 2층 크라비 바이 체디루앙 버터플라이피 행인두부 858엔 11:00~21:30(같은 단축)으로 태국정부 5성 인정점이 파란 꽃으로 색을 냈다. 4층 FRUiT 초호기 케이크와 사도 아이스 세트(음료 포함) 1,700엔 10:00~19:00(12월 31일 17:00까지) 베리와 피스타치오 색. 5층 카페 모로조프 어른의 초콜릿 파르페·2호기풍 1,650엔 12월 27~30일 10:00~19:30, 12월 31일 10:00~17:30, 2023년 1월 6~10일 10:00~19:30으로 초콜릿 무스에 오렌지를 올려 적·오렌지·브라운으로 만들고 음료는 커피·홍차·사과주스 중 선택. 9층 라오후차이 파르페 세컨드 임팩트 3,080엔 14:00~21:00(12월 31일 14~17시, 1월 2일 14~20시)으로 붉은 딸기와 라즈베리로 세컨드 임팩트를 표현.</p><h4>상세</h4><p>패션·뷰티에서는 4층 아이템 클로젯 오리지널 티셔츠(흰·검정·카키 XS~XL) 6,600엔, 5층 아틀리에 포미 에반게리온 자수 가공료 7,700엔으로 아스카, 신지, 레이, 카오루 4종과 자수 색을 골라 약 10일 후 인도, 이미지 자수에는 영어 대사 포함. 4층 아트리움 슈슈 아스카 헤어 세트 5,500엔 한정 15명, 붉은 인터페이스 포함, 예약 필수 약 30분, 예약 기간 12월 27일 10시~12월 31일 18시, 전화 06-6345-1193. 같은 점포 에반게리온 네일 서비스 8,250엔부터, 파츠 옵션 550엔 한정 20, 샘플 9종 선택, 예약 필수 약 120분, 12월 27일 10시 접수 개시.</p><h4>관련 정보</h4><p>에바박 우메다 AR 작전은 NTT 코노큐, 한큐한신백화점, 한큐한신부동산이 2022년 12월 27일부터 2023년 1월 16일까지 오사카 우메다 지역에서 실시해 NTT 코노큐 앱 XR City를 다운로드하면 우메다 빌딩군에 나타나는 높이 80m 초호기 AR와 점내 3곳 캐릭터 AR 포토 랠리를 무료로 즐길 수 있었다. 원문의 '2022년 23월 27일'은 회기로 보아 12월 27일 오기로 읽는다.</p>",
+      "<h4>Resumen</h4><p>Evangelion Crossing Expo, celebrada con éxito en Shibuya Hikarie Tokio en verano de 2022, duró 20 días del martes 27 de diciembre de 2022 al lunes 16 de enero de 2023 en Hanshin Umeda 8.ª planta y otras plantas en Osaka. Organizadores Hanshin Umeda, MBS TV y Asahi Shimbun, cooperación especial khara y GroundWorks, planificación movic y Neutral Corporation, Twitter oficial @eva_x_expo. Cerró a las 18:00 el sábado 31 de diciembre, cerró el domingo 1 de enero de 2023 y abrió 09:30 el lunes 2 de enero festivo sustituto (recinto 10:00); cierre 18:00 el 31 de diciembre y 17:00 el 16 de enero, última entrada una hora antes cada día. Entradas en el sitio oficial.</p><h4>Detalles</h4><p>La planta 8 presentó por categorías los objetos y eventos de más de 25 años desde la serie de TV, figuras, artesanía tradicional, juegos, ropa, productos, colaboraciones con otros personajes y marcas y revitalización regional, unas 4.000 piezas en imagen mapa de Hakone, traje de primera race queen y moto, modelo de referencia, lata limitada UCC, pachinko Evangelion y camiseta 3D Unidad-01. Unos 1.500 productos con gran EVANGELION STORE, novedades, reediciones y exclusivos de Osaka: llavero acrílico Osaka 'Nigetara Akan' 600 yenes, pegatina 'Logo / Osaka ver.' 400, tenugui reedición conmemorativa EVA STORE 'Asuka (Anta Aho ka?)' 880 y Zippo NERV reedición venta anticipada 14.960.</p><h4>Detalles</h4><p>Comida: B2 Okhotsk Okoppe Milk Stand parfait Mont Blanc de matcha y batata morada 1.000 yenes, 11:00-21:30 (hasta 17:30 el 31 dic, 20:30 el 2 ene), leche y yogur de North Plain Farm en Okoppe, Hokkaido, mousse de matcha y batata para colores Unidad-01; B2 tailandés Krabi by Chedi Luang tofu de almendra con guisante mariposa 858 yenes, 11:00-21:30 con mismos recortes, azul de la flor en restaurante cinco estrellas del gobierno tailandés; 4.ª FRUiT tarta Unidad-01 y helado Ángel con bebida 1.700 yenes, 10:00-19:00 (hasta 17:00 el 31 dic), colores baya y pistacho; 5.ª Café Morozoff parfait adulto de chocolate estilo Unidad-02 1.650 yenes, 27-30 dic 10:00-19:30, 31 dic 10:00-17:30 y 6-10 ene 2023 10:00-19:30, mousse de chocolate con naranja rojo, naranja y marrón, bebida café, té o zumo de manzana; 9.ª Lao Hu Cai Parfait Second Impact 3.080 yenes, 14:00-21:00 (31 dic 14:00-17:00, 2 ene 14:00-20:00), fresa y frambuesa rojas para Second Impact.</p><h4>Detalles</h4><p>Moda y belleza: 4.ª Item Closet camiseta original (blanca, negra, caqui, XS-XL) 6.600 yenes y 5.ª Atelier For Me bordado Evangelion 7.700 yenes, elegir Asuka, Shinji, Rei o Kaworu y color, entrega en unos 10 días, bordado en imagen con frases en inglés. 4.ª Atrium Chouchou peinado Asuka 5.500 yenes, límite 15, clips rojos de interfaz, reserva necesaria, unos 30 minutos, reserva 10:00 27 dic a 18:00 31 dic, teléfono 06-6345-1193; uñas Evangelion desde 8.250 yenes, opción piezas 550 límite 20, nueve muestras, reserva necesaria, unos 120 minutos, reservas desde 10:00 el 27 dic.</p><h4>Relacionado</h4><p>Operación AR Umeda de NTT QONOQ, Hankyu Hanshin Department Stores y Hankyu Hanshin Real Estate en Umeda, Osaka, del 27 dic 2022 al 16 ene 2023; descargar XR City de NTT QONOQ permitía gratis Unidad-01 AR de 80 m entre edificios y rally fotográfico AR en tres puntos de la tienda. Una línea original decía mes 23, leído 27 de diciembre por el periodo.</p>",
+      "<h4>Aperçu</h4><p>Evangelion Crossing Expo, tenue avec succès à Shibuya Hikarie Tokyo à l'été 2022, a duré 20 jours du mardi 27 décembre 2022 au lundi 16 janvier 2023 au 8e étage Hanshin Umeda et autres étages à Osaka. Organisateurs Hanshin Umeda, MBS TV et Asahi Shimbun, coopération spéciale khara et GroundWorks, planification movic et Neutral Corporation, Twitter officiel @eva_x_expo. Fermeture 18h00 samedi 31 décembre, fermé dimanche 1er janvier 2023, ouverture 09h30 lundi 2 janvier jour férié de substitution (lieu 10h00) ; fermeture 18h00 le 31 décembre et 17h00 le 16 janvier, dernière entrée une heure avant chaque jour. Billets sur le site officiel.</p><h4>Détails</h4><p>Le 8e étage présentait par catégories objets et événements de plus de 25 ans depuis la série TV, figurines, artisanat traditionnel, jeux, vêtements, produits, collaborations avec autres personnages et marques et revitalisation régionale, environ 4 000 pièces en image carte de Hakone, costume de première race queen et moto, modèle de référence, canette limitée UCC, pachinko Evangelion et T-shirt 3D Unité-01. Environ 1 500 produits avec grand EVANGELION STORE, nouveautés, rééditions et exclusivités Osaka : porte-clés acrylique Osaka 'Nigetara Akan' 600 yens, autocollant 'Logo / Osaka ver.' 400, tenugui réédition commémorative EVA STORE 'Asuka (Anta Aho ka?)' 880 et Zippo NERV réédition vente anticipée 14 960.</p><h4>Détails</h4><p>Restauration : B2 Okhotsk Okoppe Milk Stand parfait Mont-Blanc matcha et patate douce violette 1 000 yens, 11h00-21h30 (jusqu'à 17h30 le 31 déc., 20h30 le 2 janv.), lait et yaourt North Plain Farm à Okoppe, Hokkaido, mousse matcha et patate pour couleurs Unité-01 ; B2 thaï Krabi by Chedi Luang tofu d'amande au pois papillon 858 yens, 11h00-21h30 mêmes réductions, bleu de la fleur dans restaurant cinq étoiles du gouvernement thaï ; 4e FRUiT gâteau Unité-01 et glace Ange avec boisson 1 700 yens, 10h00-19h00 (jusqu'à 17h00 le 31 déc.), couleurs baie et pistache ; 5e Café Morozoff parfait adulte chocolat style Unité-02 1 650 yens, 27-30 déc. 10h00-19h30, 31 déc. 10h00-17h30 et 6-10 janv. 2023 10h00-19h30, mousse chocolat à l'orange rouge, orange et brun, boisson café, thé ou jus de pomme ; 9e Lao Hu Cai Parfait Second Impact 3 080 yens, 14h00-21h00 (31 déc. 14h00-17h00, 2 janv. 14h00-20h00), fraise et framboise rouges pour Second Impact.</p><h4>Détails</h4><p>Mode et beauté : 4e Item Closet T-shirt original (blanc, noir, kaki, XS-XL) 6 600 yens et 5e Atelier For Me broderie Evangelion 7 700 yens, choisir Asuka, Shinji, Rei ou Kaworu et couleur, livraison environ 10 jours, broderie en image avec phrases anglaises. 4e Atrium Chouchou coiffure Asuka 5 500 yens, limite 15, clips rouges d'interface, réservation requise, environ 30 minutes, réservation 10h00 27 déc. à 18h00 31 déc., téléphone 06-6345-1193 ; ongles Evangelion dès 8 250 yens, option pièces 550 limite 20, neuf échantillons, réservation requise, environ 120 minutes, réservations dès 10h00 le 27 déc.</p><h4>Liens</h4><p>Opération AR Umeda de NTT QONOQ, Hankyu Hanshin Department Stores et Hankyu Hanshin Real Estate à Umeda, Osaka, du 27 déc. 2022 au 16 janv. 2023 ; télécharger XR City de NTT QONOQ permettait gratuitement Unité-01 AR de 80 m parmi les bâtiments et rallye photo AR en trois points du magasin. Une ligne originale indiquait 23e mois, lu 27 décembre d'après la période.</p>"
+    ],
+    "d": [
+      "繼東京澀谷 Hikarie 後，「EVANGELION CROSSING EXPO－福音戰士大博覽會－」於 2022 年 12 月 27 日至 2023 年 1 月 16 日在大阪阪神梅田本店 8 樓催事場及各樓層舉行，展品約 4,000 件、商品約 1,500 款，另有大阪限定商品、合作餐飲、美妝服務與 AR 體驗。",
+      "繼東京澀谷 Hikarie 後，「EVANGELION CROSSING EXPO－福音戰士大博覽會－」於 2022 年 12 月 27 日至 2023 年 1 月 16 日在大阪阪神梅田本店 8 樓催事場及各樓層舉行，展品約 4,000 件、商品約 1,500 款，另有大阪限定商品、合作餐飲、美妝服務與 AR 體驗。",
+      "继东京涩谷 Hikarie 后，“EVANGELION CROSSING EXPO－福音战士大博览会－”于 2022 年 12 月 27 日至 2023 年 1 月 16 日在大阪阪神梅田本店 8 楼催事场及各楼层举行，展品约 4,000 件、商品约 1,500 款，另有大阪限定商品、合作餐饮、美妆服务与 AR 体验。",
+      "After Shibuya Hikarie Tokyo, Evangelion Crossing Expo ran 27 December 2022 to 16 January 2023 at Hanshin Umeda 8F event hall and other floors in Osaka, with about 4,000 exhibits, about 1,500 goods, Osaka exclusives, collab food, beauty services and AR.",
+      "東京渋谷ヒカリエに続き「EVANGELION CROSSING EXPO-エヴァンゲリオン大博覧会-」が2022年12月27日から2023年1月16日まで大阪阪神梅田本店8階催事場および各階で開催され、展示約4,000点、グッズ約1,500アイテム、大阪限定品、コラボ飲食、美容サービス、AR体験が展開された。",
+      "도쿄 시부야 히카리에에 이어 「EVANGELION CROSSING EXPO-에반게리온 대박람회-」가 2022년 12월 27일부터 2023년 1월 16일까지 오사카 한신 우메다 본점 8층 행사장과 각 층에서 열려 전시 약 4,000점, 굿즈 약 1,500종, 오사카 한정품, 콜라보 음식, 뷰티 서비스, AR 체험이 전개됐다.",
+      "Tras Shibuya Hikarie Tokio, Evangelion Crossing Expo fue del 27 dic 2022 al 16 ene 2023 en Hanshin Umeda 8.ª planta y otras plantas en Osaka, con unas 4.000 piezas, unos 1.500 productos, exclusivos de Osaka, comida, belleza y AR.",
+      "Après Shibuya Hikarie Tokyo, Evangelion Crossing Expo a eu lieu du 27 déc. 2022 au 16 janv. 2023 au 8e étage Hanshin Umeda et autres étages à Osaka, avec environ 4 000 pièces, 1 500 produits, exclusivités Osaka, restauration, beauté et AR."
+    ],
+    "p1": [
+      "舉行：2022-12-27至2023-01-16，阪神梅田本店8樓",
+      "舉行：2022-12-27至2023-01-16，阪神梅田本店8樓",
+      "举行：2022-12-27至2023-01-16，阪神梅田本店8楼",
+      "Held: 27 Dec 2022-16 Jan 2023, Hanshin Umeda 8F",
+      "開催：2022-12-27～2023-01-16、阪神梅田本店8階",
+      "개최: 2022-12-27~2023-01-16, 한신 우메다 본점 8층",
+      "Celebración: 27 dic 2022-16 ene 2023, Hanshin Umeda 8.ª",
+      "Tenue : 27 déc. 2022-16 janv. 2023, Hanshin Umeda 8e"
+    ],
+    "gal1": [
+      "博覽會海報：初號機與 5 位角色",
+      "博覽會海報：初號機與 5 位角色",
+      "博览会海报：初号机与 5 位角色",
+      "Expo poster: Unit-01 and five characters",
+      "博覧会ポスター：初号機と5人",
+      "박람회 포스터: 초호기와 5인",
+      "Cartel expo: Unidad-01 y cinco personajes",
+      "Affiche expo : Unité-01 et cinq personnages"
+    ],
+    "gal2": [
+      "展品三聯圖：地圖、賽車女郎服裝、作畫模型",
+      "展品三聯圖：地圖、賽車女郎服裝、作畫模型",
+      "展品三联图：地图、赛车女郎服装、作画模型",
+      "Exhibits triptych: map, race queen costume, drawing model",
+      "展示三連：マップ、レースクイーン衣装、作画模型",
+      "전시 삼연: 맵, 레이스퀸 의상, 작화 모형",
+      "Tríptico: mapa, traje race queen, modelo de dibujo",
+      "Triptyque : carte, costume race queen, modèle de dessin"
+    ],
+    "gal3": [
+      "展品三聯圖：UCC 罐、柏青哥、3D T 恤",
+      "展品三聯圖：UCC 罐、柏青哥、3D T 恤",
+      "展品三联图：UCC 罐、柏青哥、3D T 恤",
+      "Exhibits triptych: UCC can, pachinko, 3D T-shirt",
+      "展示三連：UCC缶、ぱちんこ、3D Tシャツ",
+      "전시 삼연: UCC 캔, 파친코, 3D 티셔츠",
+      "Tríptico: lata UCC, pachinko, camiseta 3D",
+      "Triptyque : canette UCC, pachinko, T-shirt 3D"
+    ],
+    "gal4": [
+      "大阪限定商品：鑰匙扣、貼紙、手巾、Zippo",
+      "大阪限定商品：鑰匙扣、貼紙、手巾、Zippo",
+      "大阪限定商品：钥匙扣、贴纸、手巾、Zippo",
+      "Osaka exclusives: keychain, sticker, tenugui, Zippo",
+      "大阪限定品：キーホルダー、ステッカー、手ぬぐい、Zippo",
+      "오사카 한정품: 키홀더, 스티커, 수건, Zippo",
+      "Exclusivos Osaka: llavero, pegatina, tenugui, Zippo",
+      "Exclusivités Osaka : porte-clés, autocollant, tenugui, Zippo"
+    ],
+    "gal5": [
+      "地庫2樓抹茶紫薯蒙布朗芭菲",
+      "地庫2樓抹茶紫薯蒙布朗芭菲",
+      "地库2楼抹茶紫薯蒙布朗芭菲",
+      "B2 matcha purple sweet potato Mont Blanc parfait",
+      "地下2階抹茶と紫芋のモンブランパフェ",
+      "지하 2층 말차 자색고구마 몽블랑 파르페",
+      "B2 parfait Mont Blanc matcha y batata morada",
+      "B2 parfait Mont-Blanc matcha et patate violette"
+    ],
+    "gal6": [
+      "地庫2樓蝶豆花杏仁豆腐",
+      "地庫2樓蝶豆花杏仁豆腐",
+      "地库2楼蝶豆花杏仁豆腐",
+      "B2 butterfly pea almond tofu",
+      "地下2階バタフライピーの杏仁豆腐",
+      "지하 2층 버터플라이피 행인두부",
+      "B2 tofu de almendra con guisante mariposa",
+      "B2 tofu d'amande au pois papillon"
+    ],
+    "gal7": [
+      "4樓初號機蛋糕與使徒雪糕",
+      "4樓初號機蛋糕與使徒雪糕",
+      "4楼初号机蛋糕与使徒雪糕",
+      "4F Unit-01 cake and Angel ice",
+      "4階初号機ケーキと使途アイス",
+      "4층 초호기 케이크와 사도 아이스",
+      "4.ª tarta Unidad-01 y helado Ángel",
+      "4e gâteau Unité-01 et glace Ange"
+    ],
+    "gal8": [
+      "5樓大人朱古力芭菲・2號機風",
+      "5樓大人朱古力芭菲・2號機風",
+      "5楼大人朱古力芭菲・2号机风",
+      "5F adult chocolate parfait Unit-02 style",
+      "5階大人のチョコレートパフェ・エヴァ2号機風",
+      "5층 어른의 초콜릿 파르페·2호기풍",
+      "5.ª parfait adulto chocolate estilo Unidad-02",
+      "5e parfait adulte chocolat style Unité-02"
+    ],
+    "gal9": [
+      "9樓芭菲・第二次衝擊",
+      "9樓芭菲・第二次衝擊",
+      "9楼芭菲・第二次冲击",
+      "9F Parfait Second Impact",
+      "9階パルフェ・セカンドインパクト",
+      "9층 파르페 세컨드 임팩트",
+      "9.ª Parfait Second Impact",
+      "9e Parfait Second Impact"
+    ],
+    "gal10": [
+      "原創 T 恤白黑兩色",
+      "原創 T 恤白黑兩色",
+      "原创 T 恤白黑两色",
+      "Original T-shirts in white and black",
+      "オリジナルTシャツ白・黒",
+      "오리지널 티셔츠 흰색·검정",
+      "Camisetas originales blanca y negra",
+      "T-shirts originaux blanc et noir"
+    ],
+    "gal11": [
+      "刺繡設計：麗、明日香、薰與英文台詞",
+      "刺繡設計：麗、明日香、薰與英文台詞",
+      "刺绣设计：丽、明日香、薰与英文台词",
+      "Embroidery designs: Rei, Asuka, Kaworu with English lines",
+      "刺しゅうデザイン：レイ、アスカ、カヲルと英文セリフ",
+      "자수 디자인: 레이, 아스카, 카오루와 영어 대사",
+      "Bordados: Rei, Asuka, Kaworu con frases en inglés",
+      "Broderies : Rei, Asuka, Kaworu avec phrases anglaises"
+    ],
+    "gal12": [
+      "明日香髮型服務前後",
+      "明日香髮型服務前後",
+      "明日香发型服务前后",
+      "Asuka hair set front and side",
+      "アスカヘアセット正面・側面",
+      "아스카 헤어 세트 정면·측면",
+      "Peinado Asuka frente y lado",
+      "Coiffure Asuka face et côté"
+    ],
+    "gal13": [
+      "美甲服務：手部展示",
+      "美甲服務：手部展示",
+      "美甲服务：手部展示",
+      "Nail service: hands display",
+      "ネイルサービス：手の展示",
+      "네일 서비스: 손 전시",
+      "Uñas: exhibición en manos",
+      "Ongles : présentation sur mains"
+    ],
+    "gal14": [
+      "美甲樣本 9 款之一",
+      "美甲樣本 9 款之一",
+      "美甲样本 9 款之一",
+      "Nail samples, part of nine designs",
+      "ネイルサンプル9種の一部",
+      "네일 샘플 9종 일부",
+      "Muestras de uñas, parte de nueve diseños",
+      "Échantillons ongles, partie des neuf designs"
+    ],
+    "gal15": [
+      "美甲樣本其餘款式",
+      "美甲樣本其餘款式",
+      "美甲样本其余款式",
+      "Further nail sample designs",
+      "ネイルサンプル残りデザイン",
+      "네일 샘플 나머지 디자인",
+      "Más diseños de uñas",
+      "Autres designs d'ongles"
+    ],
+    "gal16": [
+      "AR 初號機在梅田大樓間",
+      "AR 初號機在梅田大樓間",
+      "AR 初号机在梅田大楼间",
+      "AR Unit-01 among Umeda buildings",
+      "梅田ビル群のAR初号機",
+      "우메다 빌딩군 AR 초호기",
+      "Unidad-01 AR entre edificios de Umeda",
+      "Unité-01 AR parmi les bâtiments d'Umeda"
+    ]
+  },
+  "related": [
+    "collab:e4"
   ],
-  "full": [
-   "<h4>概要</h4><p>繼東京澀谷Hikarie後，「EVANGELION CROSSING EXPO－福音戰士大博覽會－」於2022年12月27日至2023年1月16日在大阪阪神梅田本店8樓舉行。</p><h4>詳情</h4><p>展品約4,000件、商品約1,500款，另有大阪限定商品、各樓層合作餐飲，以及「EVA博梅田AR作戰」AR體驗。</p>",
-   "<h4>概要</h4><p>繼東京澀谷Hikarie後，「EVANGELION CROSSING EXPO－福音戰士大博覽會－」喺2022年12月27日至2023年1月16日喺大阪阪神梅田本店8樓舉行。</p><h4>詳情</h4><p>展品約4,000件、商品約1,500款，另有大阪限定商品、各樓層合作餐飲，以同「EVA博梅田AR作戰」AR體驗。</p>",
-   "<h4>概要</h4><p>继东京涩谷Hikarie后，「EVANGELION CROSSING EXPO－福音战士大博览会－」于2022年12月27日至2023年1月16日在大阪阪神梅田本店8楼举行。</p><h4>详情</h4><p>展品约4,000件、商品约1,500款，另有大阪限定商品、各楼层合作餐饮，以及「EVA博梅田AR作战」AR体验。</p>",
-   "<h4>Overview</h4><p>After Shibuya Hikarie Tokyo, Evangelion Crossing Expo ran 27 Dec 2022–16 Jan 2023 on Hanshin Umeda 8F in Osaka.</p><h4>Details</h4><p>About 4,000 exhibits and 1,500 goods, Osaka-limited items, collab food across floors, and the EVA Expo Umeda AR experience.</p>",
-   "<h4>概要</h4><p>東京渋谷ヒカリエに続き「EVANGELION CROSSING EXPO-エヴァンゲリオン大博覧会-」が2022年12月27日～2023年1月16日に大阪阪神梅田本店8階で開催された。</p><h4>詳細</h4><p>展示総数約4,000点、グッズ約1,500アイテムに加え、大阪限定品、各階コラボメニュー、「エヴァ博ウメダAR作戦」AR体験が用意された。</p>",
-   "<h4>개요</h4><p>도쿄 시부야 히카리에에 이어 「EVANGELION CROSSING EXPO-에반게리온 대박람회-」가 2022년 12월 27일~2023년 1월 16일 오사카 한신 우메다 본점 8층에서 열렸다.</p><h4>상세</h4><p>전시 총수 약 4,000점, 굿즈 약 1,500아이템에 더해 오사카 한정품, 각 층 콜라보 메뉴, 「에바박 우메다 AR 작전」 AR 체험이 마련됐다.</p>",
-   "<h4>Resumen</h4><p>Tras Shibuya Hikarie Tokio, Evangelion Crossing Expo fue del 27 dic 2022 al 16 ene 2023 en Hanshin Umeda 8.ª planta, Osaka.</p><h4>Detalles</h4><p>Unos 4.000 objetos expuestos y 1.500 productos, artículos limitados de Osaka, comida en varias plantas y experiencia AR.</p>",
-   "<h4>Aperçu</h4><p>Après Shibuya Hikarie Tokyo, Evangelion Crossing Expo a eu lieu du 27 déc. 2022 au 16 janv. 2023 au 8e étage Hanshin Umeda à Osaka.</p><h4>Détails</h4><p>Environ 4 000 pièces exposées et 1 500 produits, articles limités Osaka, restauration collab aux étages et expérience AR.</p>"
+  "images": [
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-905c85e1e48ef83c0c8034910916c20b.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c2b9e52b5491d1bc72d373fdada3feee.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a79feac10f64e57220eb06e5fed193ef.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c69adee66583157501c41631fe73841e.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3119d94762f54598a705ab1174997a50.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9fcb503e2773e2851c4298e8c9f3ec66.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f7595dc578040cdd8cb085a406f03444.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c90858f2eacdb546df56a967c8ba0f43.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3549946771339ffb1c817456d3fd7930.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-15ca70158da2a904b28af3f397aff872.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-90c52a52eecffbd6513d6adcbca6200d.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cc81e922cf2c829d9e4d0a359697254b.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-40b7154c7675d844e7b972fdc676e198.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-48779b976870b2f410ba5329ae254c34.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1ed20f3810c02dfffabaa35c98db425a.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e484e5059ad5e7857276da1d75ebb422.webp",
+      "altKey": "gal16"
+    }
   ],
-  "d": [
-   "繼東京澀谷Hikarie後，「EVANGELION CROSSING EXPO－福音戰士大博覽會－」於2022年12月27日至2023年1月16日在大阪阪神梅田本店8樓舉行。",
-   "繼東京澀谷Hikarie後，「EVANGELION CROSSING EXPO－福音戰士大博覽會－」喺2022年12月27日至2023年1月16日喺大阪阪神梅田本店8樓舉行。",
-   "继东京涩谷Hikarie后，「EVANGELION CROSSING EXPO－福音战士大博览会－」于2022年12月27日至2023年1月16日在大阪阪神梅田本店8楼举行。",
-   "After Shibuya Hikarie Tokyo, Evangelion Crossing Expo ran 27 Dec 2022–16 Jan 2023 on Hanshin Umeda 8F in Osaka.",
-   "東京渋谷ヒカリエに続き「EVANGELION CROSSING EXPO-エヴァンゲリオン大博覧会-」が2022年12月27日～2023年1月16日に大阪阪神梅田本店8階で開催された。",
-   "도쿄 시부야 히카리에에 이어 「EVANGELION CROSSING EXPO-에반게리온 대박람회-」가 2022년 12월 27일~2023년 1월 16일 오사카 한신 우메다 본점 8층에서 열렸다.",
-   "Tras Shibuya Hikarie Tokio, Evangelion Crossing Expo fue del 27 dic 2022 al 16 ene 2023 en Hanshin Umeda 8.ª planta, Osaka.",
-   "Après Shibuya Hikarie Tokyo, Evangelion Crossing Expo a eu lieu du 27 déc. 2022 au 16 janv. 2023 au 8e étage Hanshin Umeda à Osaka."
-  ],
-  "p1": [
-   "日期／期間：2022-12-26",
-   "日期／期間：2022-12-26",
-   "日期／期间：2022-12-26",
-   "Date / Period: 2022-12-26",
-   "日付・期間：2022-12-26",
-   "날짜·기간：2022-12-26",
-   "Fecha / periodo: 2022-12-26",
-   "Date / période: 2022-12-26"
-  ]
- }
+  "coverage": {
+    "sourceImages": 17,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-21"
 }
