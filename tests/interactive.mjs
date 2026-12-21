@@ -1380,6 +1380,40 @@ const swState = await page.evaluate(async () => {
 });
 ok(swState === 'active' || swState === 'registered', `service worker ${swState}`);
 
+/* Each first visit gets its own worker and empty HTTP and storage caches. */
+for (const route of ['/', '/zh-Hant' + firstDetail]) {
+  const fresh = await browser.newContext({
+    locale: 'zh-CN', deviceScaleFactor: 2, viewport: { width: 412, height: 844 },
+  });
+  await fresh.route('**/*', (request) => new URL(request.request().url()).origin === BASE
+    ? request.continue() : request.abort());
+  const tab = await fresh.newPage();
+  await tab.goto(BASE + route);
+  await tab.waitForFunction(() => !!navigator.serviceWorker.controller);
+  const title = await tab.title();
+  if (route === '/') {
+    ok(await tab.locator('.hero img').evaluate(img => img.currentSrc.endsWith('-1086.webp')),
+      'mobile cover uses the smaller candidate');
+  }
+  await fresh.setOffline(true);
+  await tab.reload();
+  await tab.waitForSelector('.pwa-status a', { timeout: 10000 });
+  ok(await tab.title() === title && await tab.locator('#main').count(), 'first visit offline ' + route);
+  await tab.goto(BASE + (route === '/' ? '/about/' : '/zh-Hant/about/'));
+  await tab.locator('#saved').waitFor();
+  ok(await tab.locator('#saved').getAttribute('href') ===
+    (route === '/' ? '/bookmarks/#downloads' : '/zh-Hant/bookmarks/#downloads'),
+    'uncached offline page links to the localised library');
+  if (route !== '/') {
+    await tab.locator('#recent a').first().waitFor();
+    ok(await tab.locator('#recent a').first().getAttribute('href') === BASE + route,
+      'recent reading links to the first visited article');
+  }
+  await fresh.setOffline(false);
+  await tab.waitForSelector('#main');
+  await fresh.close();
+}
+
 /* ---- screenshots ---- */
 const shotIdx = process.argv.indexOf('--screenshots');
 if (shotIdx >= 0) {

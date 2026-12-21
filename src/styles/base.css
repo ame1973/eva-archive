@@ -1256,3 +1256,10 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;
 }
 .skiplink{left:max(12px,var(--safe-l))}
 .skiplink:focus{top:calc(12px + var(--safe-t))}
+
+/* Connectivity, update prompts and downloaded bookmarks. */
+.pwa-status:not(:empty){position:fixed;z-index:100;inset:auto 12px calc(128px + var(--safe-b)) auto;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:calc(100% - 24px);
+  background:var(--card);color:var(--ink);border:1px solid var(--acc);padding:10px 14px}
+.pwa-status button{margin:4px;padding:8px 12px;background:var(--chip);
+  border:1px solid var(--acc-dim);color:var(--ink);min-height:40px}

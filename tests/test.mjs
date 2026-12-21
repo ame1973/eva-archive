@@ -1314,7 +1314,7 @@ for (const lang of LANGS) {
   ok(pilgrimage.includes('pilgrimage-map') && pilgrimage.includes('.css'), 'pilgrimage keeps MapLibre CSS');
   ok(!home.includes('pilgrimage-map'), 'home has no MapLibre CSS/JS');
   const sw = read('sw.js');
-  ok(sw.includes("VERSION = 'v7'"), 'service worker v7');
+  ok(/VERSION = '[a-f0-9]{12}'/.test(sw), 'service worker build identity');
   ok(!sw.includes('/_next/'), 'sw has no Next asset rule');
   ok(
     sw.includes('trimCache') &&
@@ -1323,7 +1323,7 @@ for (const lang of LANGS) {
     'sw cache size caps with trim',
   );
   ok(
-    sw.includes("k.startsWith('eva-')"),
+    sw.includes("name.startsWith('eva-shell-')"),
     'sw only deletes its own caches',
   );
   ok(sw.includes('safePut'), 'sw cache writes tolerate quota failures');
@@ -1390,8 +1390,8 @@ for (const lang of LANGS) {
       pagesYml.includes('rm -rf dist/data'),
     'pages deploys versioned data to the CDN and drops it from dist',
   );
-  ok(sw.includes('/shell/'), 'sw shell asset network-first');
-  ok(sw.includes('/_astro/') && sw.includes('/data/bookmarks/'), 'sw cache strategies');
+  ok(sw.includes('/shell/'), 'sw unversioned shell network-first');
+  ok(sw.includes('/_astro/') && sw.includes('/data/'), 'sw cache strategies');
   ok(
     sw.includes('data.cdn.huanxiang.io') &&
       sw.includes('/v1/current.json'),

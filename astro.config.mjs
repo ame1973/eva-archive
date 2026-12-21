@@ -222,6 +222,17 @@ const slimPages = {
       await Promise.all(Array.from({ length: 32 }, worker));
       const production = !!DATA_BASE || root.includes('data-probe-dist');
       await buildCards(root, cards, production);
+      const workerPath = join(root, 'sw.js');
+      const workerSource = await readFile(workerPath, 'utf8');
+      const version = createHash('sha256').update(workerSource)
+        .update((await readdir(join(root, '_astro'))).sort().join('/'))
+        .update(await readFile(join(root, 'offline.html'))).digest('hex').slice(0, 12);
+      const core = (await readdir(join(root, '_astro'))).filter((name) =>
+        /^(client|boot|page-runtime|preload-helper|pwa|bookmarks|offline|lists|share|data-base|i18n|locale|eva|icons|cdn-image|zh-Hans|zh-Hant|ja|ko|es|fr|en)\.[\w-]+\.js$/.test(name),
+      ).map((name) => '/_astro/' + name);
+      await writeFile(join(root, 'offline-assets.json'), JSON.stringify(core));
+      await writeFile(workerPath, workerSource.replace('__EVA_VERSION__', version)
+        .replace('/* build:core */ []', JSON.stringify(core)));
       const images = await optimizeImages(root, logger);
       logger.info(
         `slim-pages: removed MapLibre CSS link from ${pruned} pages, ` +

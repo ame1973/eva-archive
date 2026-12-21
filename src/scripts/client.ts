@@ -720,13 +720,7 @@ if (
 /* ---------------- service worker (production only) ---------------- */
 
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
-  const register = () => {
-    navigator.serviceWorker
-      .register('/sw.js', { scope: '/', updateViaCache: 'none' })
-      .catch(() => {
-        /* offline support is progressive enhancement */
-      });
-  };
+  const register = () => void import('./pwa').then((module) => module.registerPwa()).catch(() => {});
   if (document.readyState === 'complete') register();
   else window.addEventListener('load', register, { once: true });
 }

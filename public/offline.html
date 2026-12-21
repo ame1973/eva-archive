@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#050505">
 <title>EVA Archive — Offline</title>
@@ -18,6 +19,9 @@
   a{display:inline-block;background:#ff7b00;color:#000;font-weight:700;text-decoration:none;
     padding:10px 22px;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,9px 100%,0 calc(100% - 9px))}
   a:focus-visible{outline:2px solid #9be15d;outline-offset:3px}
+  #recent a{display:block;text-align:left;color:#ff9d57;background:none;padding:8px;overflow-wrap:anywhere}
+  #saved{margin:8px}
+  [hidden]{display:none}
 </style>
 </head>
 <body>
@@ -26,6 +30,8 @@
   <h1 id="t">You are offline</h1>
   <p id="d">This page has not been saved for offline reading yet. Pages you have already opened remain available; reconnect and try again for the rest.</p>
   <a href="/" id="b">Back to home</a>
+  <a hidden id="saved" href="/bookmarks/#downloads"></a>
+  <section id="recent" hidden><h2></h2></section>
 </main>
 <script>
 (function(){
@@ -39,22 +45,50 @@
     'es':['Estás sin conexión','Esta página aún no se ha guardado para leerla sin conexión. Las páginas ya abiertas siguen disponibles; vuelve a conectarte e inténtalo de nuevo.','Volver al inicio'],
     'fr':['Vous êtes hors ligne','Cette page n\u2019a pas encore été enregistrée pour la lecture hors ligne. Les pages déjà ouvertes restent disponibles ; reconnectez-vous puis réessayez.','Retour à l\u2019accueil']
   };
-  var lang='en';
-  try{
-    var saved=localStorage.getItem('eva-lang');
-    if(saved&&S[saved])lang=saved;
-    else{
-      var nav=(navigator.language||'en').toLowerCase();
-      if(nav.indexOf('yue')===0)lang='yue';
-      else if(nav.indexOf('zh-tw')===0||nav.indexOf('zh-hk')===0||nav.indexOf('zh-hant')===0)lang='zh-Hant';
-      else if(nav.indexOf('zh')===0)lang='zh-Hans';
-      else if(S[nav.slice(0,2)])lang=nav.slice(0,2);
-    }
-  }catch(e){}
+  // Match the site's routing. Only the root honours a saved preference.
+  const locale = location.pathname.split('/')[1];
+  let lang = Object.hasOwn(S, locale) ? locale : 'en';
+  if (!locale || locale === 'offline.html') {
+    try {
+      const saved = localStorage.getItem('eva-lang');
+      if (saved && Object.hasOwn(S, saved)) lang = saved;
+    } catch {}
+  }
+  if (lang === 'yue') lang = 'zh-Hant';
   document.documentElement.lang=lang;
   document.getElementById('t').textContent=S[lang][0];
   document.getElementById('d').textContent=S[lang][1];
   document.getElementById('b').textContent=S[lang][2];
+  const labels = {"zh-Hant":["離線收藏","最近閱讀"],"zh-Hans":["离线收藏","最近阅读"],"en":["Offline library","Recently read"],"ja":["オフライン一覧","最近読んだページ"],"ko":["오프라인 보관함","최근 읽은 글"],"es":["Biblioteca sin conexión","Lecturas recientes"],"fr":["Bibliothèque hors ligne","Lectures récentes"]};
+  const prefix = lang === 'en' ? '/' : '/' + lang + '/';
+  document.getElementById('b').href = prefix;
+  const savedLink = document.getElementById('saved');
+  savedLink.textContent = labels[lang][0];
+  savedLink.href = prefix + 'bookmarks/#downloads';
+  async function showPages() {
+    const recent = document.getElementById('recent');
+    recent.querySelector('h2').textContent = labels[lang][1];
+    const pages = await caches.open('eva-pages-v7');
+    const saved = await caches.open('eva-saved-v1');
+    savedLink.hidden = !await pages.match(prefix + 'bookmarks/') && !await saved.match(prefix + 'bookmarks/');
+    const keys = (await pages.keys()).reverse().filter(key => {
+      const path = new URL(key.url).pathname;
+      return path.endsWith('/') && path !== prefix && !path.endsWith('/bookmarks/');
+    });
+    for (const key of keys.slice(0, 8)) {
+      const response = await pages.match(key);
+      if (!response) continue;
+      const html = await response.text();
+      const title = html.match(/<title>(.*?)<\/title>/);
+      if (!title) continue;
+      const link = document.createElement('a');
+      link.href = key.url;
+      link.textContent = title[1].replace(/&amp;/g, '&');
+      recent.append(link);
+      recent.hidden = false;
+    }
+  }
+  showPages().catch(() => {});
   window.addEventListener('online',function(){location.reload();});
 })();
 </script>
