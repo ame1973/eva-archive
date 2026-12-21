@@ -15,7 +15,7 @@
     "test": "node tests/test.mjs",
     "test:interactive": "node tests/interactive.mjs",
     "lighthouse": "node tests/lighthouse.mjs",
-    "generate": "node scripts/generate-shortlinks.mjs && node scripts/generate-bookmarks.mjs && node scripts/generate-news-dict.mjs && node scripts/generate-runtime-dict.mjs && node scripts/generate-search-shards.mjs && node scripts/generate-list-shards.mjs",
+    "generate": "node scripts/generate-shortlinks.mjs && node scripts/generate-scenes.mjs && node scripts/generate-bookmarks.mjs && node scripts/generate-news-dict.mjs && node scripts/generate-runtime-dict.mjs && node scripts/generate-search-shards.mjs && node scripts/generate-list-shards.mjs",
     "check:images": "node scripts/check-image-drops.mjs",
     "check:language": "node scripts/check-language-smoke.mjs",
     "check:cdn-images": "node scripts/check-cdn-images.mjs",

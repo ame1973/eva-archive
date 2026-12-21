@@ -149,6 +149,16 @@ const base = JSON.parse(
 );
 const index = [];
 for (const { pos, entry } of base) index[pos] = entry;
+const scenes = JSON.parse(fs.readFileSync(path.join(root, 'data/scenes.json'), 'utf8'));
+const sceneEntries = index.filter((entry) => entry?.view === 'scenes');
+if (sceneEntries.length !== scenes.length) throw new Error('Scene search index out of sync');
+for (const [i, scene] of scenes.entries()) {
+  const entry = sceneEntries[i];
+  entry.title = scene.quote.map((line, j) => line || scene.zh[j]);
+  entry.text = scene.src.map((source, j) =>
+    [source, scene.quote[j], scene.zh[j], scene.ctx[j]].join(' ').replace(/<[^>]*>/g, ' '),
+  );
+}
 const positions = JSON.parse(fs.readFileSync(mapPath, 'utf8'));
 const recordIds = new Set(records.map((r) => r.id));
 let appended = 0;

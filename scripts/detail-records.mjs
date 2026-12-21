@@ -29,7 +29,7 @@ function recordFileIds(section) {
 }
 
 /* Content partials are a single JSON-escaped string literal. */
-function contentHtml(view) {
+export function contentHtml(view) {
   const text = fs.readFileSync(
     path.join(root, 'content', 'pages', `${view}.ts`),
     'utf8',

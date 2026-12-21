@@ -124,7 +124,7 @@ export function buildQuiz(lang: Lang): QuizData {
   }
   const sceneText = (i: number, field: 'src' | 'ctx' | 'zh' | 'alt') =>
     plain(pickLang(scenes[i][field], lang));
-  const sceneRef = (i: number) => 'scenes/' + scenes[i].ctx[0].match(/sc\d+/)![0];
+  const sceneRef = (i: number) => 'scenes/' + scenes[i].id;
 
   const stages = [
     1, 0, 1, 2, 2, 2, 0, 3, 2, 7, 2, 7, 2, 2, 2, 2, 2, 3, 2, 1, 2, 2, 3, 3, 1, 2, 2, 2, 2, 2, 4, 2,

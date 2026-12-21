@@ -81,6 +81,12 @@ function loadRecords(dirName) {
 
 const curatedPath = path.join(dataDir, 'bookmarks-curated.json');
 const existing = fs.existsSync(curatedPath) ? readJson(curatedPath) : {};
+for (const scene of readJson(path.join(dataDir, 'scenes.json'))) {
+  existing['scene:' + scene.id] = {
+    kind: 'scenes', img: scene.img, alt: scene.alt, sub: scene.src,
+    title: scene.quote.map((line, i) => line || scene.zh[i]),
+  };
+}
 const slugs = readJson(path.join(dataDir, 'slugs.json'));
 const slugFor = (section, id) => slugs[section]?.[id] ?? id;
 const bookmarks = {};
