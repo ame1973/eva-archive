@@ -642,6 +642,24 @@ ok(
     const graph = blocks.flatMap((b) => b['@graph'] ?? [b]);
     return (type) => graph.find((n) => n['@type'] === type);
   };
+  /* primaryImageOfPage (2026-12-21): slim detail pages keep the
+     WebPage primary image, identical to og:image, as the second
+     explicit main-image signal — a search thumbnail is not
+     guaranteed to follow og:image. Covers a record with a real
+     image, one with only the generated share card, and the
+     non-Article reference sections. */
+  const checkPrimaryImage = (section, id, lang = 'en') => {
+    const slug = slugs[section]?.[id] ?? id;
+    const html = read(`${prefix(lang)}${section}/${slug}/index.html`);
+    const ogImage = html.match(
+      /property="?og:image"? content="?([^"\s>]+)/,
+    )?.[1];
+    const webPage = detailLd(section, id, lang)('WebPage');
+    ok(
+      ogImage && webPage?.primaryImageOfPage === ogImage,
+      `${section} ${id} primaryImageOfPage = og:image`,
+    );
+  };
   const checkArticle = (section, record, lang = 'en') => {
     const node = detailLd(section, record.id, lang);
     const article = node('Article');
@@ -694,6 +712,8 @@ ok(
     newsBare,
   );
   ok(!('image' in bareArticle), 'news without image omits Article image');
+  checkPrimaryImage('news', newsFull.id);
+  checkPrimaryImage('news', newsBare.id);
   ok(!bareNode('Event'), 'news without eventVenue has no Event node');
   /* Collab + impact carry Article; codex/scenes/people do not. */
   const collabSample = collabRecords.find((r) => r.images.length);
@@ -750,12 +770,14 @@ ok(
       fallbackRecord,
     );
   }
+  checkPrimaryImage('collab', collabSample.id);
   for (const section of ['codex', 'scenes', 'people']) {
     const id = Object.keys(slugs[section])[0];
     ok(
       !detailLd(section, id)('Article'),
       `${section} detail has no Article node`,
     );
+    checkPrimaryImage(section, id);
   }
   /* Event structured data (2026-12-20, date gate 2026-12-21):
      only news records with a complete eventVenue whose event has

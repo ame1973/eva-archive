@@ -119,10 +119,13 @@ export interface RenderedPage {
 
 /**
  * Concise JSON-LD for slim pages: keep the WebPage identity
- * (name, language, publish date) and the breadcrumb trail, drop
- * the @id/url duplication, description, isPartOf and
- * primaryImageOfPage (canonical, meta description and og:image
- * already carry those).
+ * (name, language, publish date, primaryImageOfPage) and the
+ * breadcrumb trail, drop the @id/url duplication, description
+ * and isPartOf (canonical and meta description already carry
+ * those). primaryImageOfPage must stay: it is the same image
+ * as og:image, but a search result thumbnail is not guaranteed
+ * to follow og:image, so this is the second explicit signal
+ * naming the page's main image — never drop it to save bytes.
  * Article/Event nodes (news/collab/impact detail pages) survive
  * in compact form: a @graph of WebPage + Article (+ Event) +
  * BreadcrumbList, with the Organization inlined as
@@ -169,6 +172,8 @@ export function conciseJsonLd(data: object): object {
     inLanguage: page.inLanguage,
   };
   if (page.datePublished) webPage.datePublished = page.datePublished;
+  if (page.primaryImageOfPage)
+    webPage.primaryImageOfPage = page.primaryImageOfPage;
   if (!article) {
     const out: Record<string, unknown> = {
       '@context': 'https://schema.org',
