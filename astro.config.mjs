@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { prepareAssets } from './scripts/prepare-assets.mjs';
-import { buildCards } from './scripts/share-cards.mjs';
+import { buildArchiveData } from './scripts/build-archive-data.mjs';
 
 await prepareAssets();
 
@@ -158,7 +158,6 @@ const slimPages = {
       /* fileURLToPath, not dir.pathname: the pathname of a file
          URL is not a native path on Windows (ENOENT). */
       const root = fileURLToPath(dir);
-      const cards = new Map();
       const shells = new Map();
       for (const name of await readdir(join(root, 'shell'))) {
         if (!/^[a-zA-Z-]+\.js$/.test(name)) continue;
@@ -191,17 +190,6 @@ const slimPages = {
               const html = await readFile(file, 'utf8');
               let next = html.replace(/src="\/shell\/([a-zA-Z-]+\.js)"/,
                 (_, name) => 'src="/shell/' + shells.get(name) + '"');
-              const card = html.match(/property="og:image" content="[^"]*\/og\/([a-f0-9]{16})\.jpg"/);
-              if (card) {
-                const graph = JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/s)[1]);
-                const article = graph['@graph'].find((node) => node['@type'] === 'Article');
-                cards.set(card[1], {
-                  headline: article.headline,
-                  section: childRel.split('/').at(-3),
-                  date: article.datePublished,
-                  lang: article.inLanguage,
-                });
-              }
               if (!/(^|\/)pilgrimage\/index\.html$/.test(childRel)) {
                 next = next.replace(
                   /<link rel="stylesheet" href="\/_astro\/pilgrimage-map\.[^"]+\.css">/g,
@@ -221,8 +209,7 @@ const slimPages = {
         }
       };
       await Promise.all(Array.from({ length: 32 }, worker));
-      const production = !!DATA_BASE || root.includes('data-probe-dist');
-      await buildCards(root, cards, production);
+      await buildArchiveData(root, { production: !!DATA_BASE });
       const workerPath = join(root, 'sw.js');
       const workerSource = await readFile(workerPath, 'utf8');
       const version = createHash('sha256').update(workerSource)

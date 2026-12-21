@@ -32,7 +32,14 @@ for (const lang of LANGS) {
   repeatedHeadlines.set(lang, repeated);
 }
 
-function shareImage(item: DetailItem, lang: Lang) {
+interface ShareCard {
+  headline: string;
+  section: DetailSection;
+  date: string;
+  lang: Lang;
+}
+
+function shareImage(item: DetailItem, lang: Lang, cards?: Map<string, ShareCard>) {
   const alt = stripTags(pickLang(item.titles, lang)).replace(/\s+/g, ' ').trim();
   const source = item.image || archive.related(item).find((peer) =>
     (item.section === 'news' || item.section === 'collab') && peer.image,
@@ -47,7 +54,20 @@ function shareImage(item: DetailItem, lang: Lang) {
   }
   const card = { headline: alt, section: item.section, date: publishDateOf(item) || '', lang };
   const id = createHash('sha256').update(JSON.stringify(card)).digest('hex').slice(0, 16);
+  cards?.set(id, card);
   return { url: (process.env.DATA_BASE ?? '') + '/og/' + id + '.jpg', width: 1200, height: 630, alt };
+}
+
+/** Use the metadata image selection and hash for both local JPEGs and CDN packs. */
+export function shareCards(): Map<string, ShareCard> {
+  const cards = new Map<string, ShareCard>();
+  for (const section of ARTICLE_SECTIONS) {
+    for (const item of detailItems(section)) {
+      if (item.image) continue;
+      for (const lang of LANGS) shareImage(item, lang, cards);
+    }
+  }
+  return cards;
 }
 
 /**

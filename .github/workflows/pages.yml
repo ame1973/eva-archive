@@ -97,25 +97,16 @@ jobs:
       - run: npm run validate
       - run: npm run check:language
       - run: npm run check:encoding
-      # Two Astro builds: the sidebar pools are an Astro endpoint
-      # (src/pages/data/side/), so the complete data tree only
-      # exists after a build — but its content hash must be known
-      # before the final build embeds DATA_BASE. The first build
-      # therefore only produces the data tree to hash and stage;
-      # the second is the shipped site. The hash check between
-      # them proves the shipped build's data is the staged data.
-      - name: Generate data and probe build
+      - name: Generate and typecheck archive data
         run: |
           start=$(date +%s)
           echo "BUILD_START=$start" >> "$GITHUB_ENV"
           npm run generate
           npm run typecheck
-          npx astro build --outDir .cache/data-probe-dist
       - name: Stage data CDN deployment
         id: stage
         run: |
-          node scripts/stage-data-cdn.mjs .cache/data-probe-dist/data .cache/data-staging --cache .cache/data-cdn
-          rm -rf .cache/data-probe-dist
+          node scripts/stage-data-cdn.mjs --generate .cache/data-staging --cache .cache/data-cdn
       - name: Build (Astro, data CDN base embedded)
         env:
           DATA_BASE: ${{ steps.stage.outputs.data_base }}

@@ -17,6 +17,7 @@
  * stages only the current version and still succeeds.
  *
  * Usage:
+ *   node scripts/stage-data-cdn.mjs --generate <stagingDir> [--cache <dir>]
  *   node scripts/stage-data-cdn.mjs <dataDir> <stagingDir> [--cache <dir>]
  *   node scripts/stage-data-cdn.mjs --print-hash <dataDir>
  *
@@ -263,5 +264,18 @@ function main(argv) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  main(process.argv.slice(2));
+  const args = process.argv.slice(2);
+  if (args[0] === '--generate') {
+    const { buildArchiveData } = await import('./build-archive-data.mjs');
+    fs.mkdirSync('.cache', { recursive: true });
+    const root = fs.mkdtempSync('.cache/archive-data-');
+    try {
+      await buildArchiveData(root, { stage: true, production: true });
+      main([path.join(root, 'data'), ...args.slice(1)]);
+    } finally {
+      fs.rmSync(root, { recursive: true, force: true });
+    }
+  } else {
+    main(args);
+  }
 }

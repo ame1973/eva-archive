@@ -1527,7 +1527,8 @@ for (const lang of LANGS) {
     'pages dist size gate and deploy settings kept',
   );
   ok(
-    pagesYml.includes('stage-data-cdn.mjs') &&
+    pagesYml.includes('stage-data-cdn.mjs --generate') &&
+      pagesYml.match(/npx astro build/g)?.length === 1 &&
       pagesYml.includes('DATA_BASE') &&
       pagesYml.includes('wrangler@4.176.0 pages deploy') &&
       pagesYml.includes('huanxiang-eva-data') &&
