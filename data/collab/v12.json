@@ -1,757 +1,907 @@
 {
-  "id": "v12",
-  "category": "travel",
-  "order": 105,
-  "regions": [
-    "jp"
-  ],
-  "search": "EVA Hotel Groove Shinjuku LIFESTYLE HOTEL EVA 主題房 聯動客房 歌舞伎町 東急歌舞伎町タワー TOKYU HOTELS EVANGELION KABUKICHO IMPACT 杯墊 襟章 2023 JAM17 BAR POST CREDIT 野呂陽菜 白根ゆたんぽ 送餐機械人 馬克龍 早餐盒|cat.collab",
-  "searchIdx": 873,
-  "unconfirmed": false,
-  "titleFallback": "Hotel Groove Shinjuku「LIFESTYLE HOTEL EVA」主題房（2023）",
-  "images": [
-    {
-      "src": "/assets/images/img-875edea9fc.webp",
-      "alt": "Hotel Groove Shinjuku EVA 主題房住宿計劃（2023） — 相關圖片",
-      "altKey": "alt",
-      "strip": 0
-    },
-    {
-      "src": "/assets/images/img-36b0a765e5.webp",
-      "alt": "「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日起於東急歌舞伎町塔舉行",
-      "altKey": "gal1",
-      "strip": 1
-    },
-    {
-      "src": "/assets/images/img-849f0f22c9.webp",
-      "alt": "Sidi Larbi Cherkaoui 肖像",
-      "altKey": "gal2",
-      "strip": 1
-    },
-    {
-      "src": "/assets/images/img-bd36356a97.webp",
-      "alt": "LIFESTYLE HOTEL EVA 主視覺",
-      "altKey": "gal3",
-      "strip": 1
-    },
-    {
-      "src": "/assets/images/img-44004e1fdd.webp",
-      "alt": "五名駕駛員設定圖",
-      "altKey": "gal4",
-      "strip": 1
-    },
-    {
-      "src": "/assets/images/img-11131d72a7.webp",
-      "alt": "《新·福音戰士劇場版》海報",
-      "altKey": "gal5",
-      "strip": 1
-    },
-    {
-      "src": "/assets/images/img-80fbadbbe7.webp",
-      "alt": "高橋洋子肖像",
-      "altKey": "gal6",
-      "strip": 1
-    },
-    {
-      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9d96b9f1e75c2b31b16e5204d8f5e1f5.webp",
-      "alt": "LIFESTYLE HOTEL EVA 平日限定特典開始主視覺，客房與窗外新宿景色",
-      "altKey": "gal7",
-      "strip": 1
-    },
-    {
-      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-520756409d88045a58e5e46b244e10e1.webp",
-      "alt": "住宿原創商品：T 恤、托特袋、杯墊與襟章",
-      "altKey": "gal8",
-      "strip": 1
-    },
-    {
-      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9c589b595877feefca2e51ad919d5815.webp",
-      "alt": "平日限定杯墊全 6 款與襟章特寫",
-      "altKey": "gal9",
-      "strip": 1
-    },
-    {
-      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0afe3564a6504b71942dc3b51dc3f565.webp",
-      "alt": "走廊上的初號機配色服務機械人",
-      "altKey": "gal10",
-      "strip": 1
-    },
-    {
-      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-21203edce07585fb18409c6e28a7097a.webp",
-      "alt": "聯動雞尾酒與角色杯墊",
-      "altKey": "gal11",
-      "strip": 1
-    },
-    {
-      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f470bae1a0ad26998610c0922d34d44.webp",
-      "alt": "駕駛員主題客房內部",
-      "altKey": "gal12",
-      "strip": 1
-    },
-    {
-      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-51362ad101e06b90877105d1e6f9deb0.webp",
-      "alt": "浴室洗手台與溫泉企鵝剪影",
-      "altKey": "gal13",
-      "strip": 1
-    },
-    {
-      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5a60f0d5605abbe8d6bfda2c378255f6.webp",
-      "alt": "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 報告主圖",
-      "altKey": "gal14",
-      "strip": 1
-    },
-    {
-      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3ac0ca665f4019411d9733e0264f28fb.webp",
-      "alt": "東急歌舞伎町塔外觀",
-      "altKey": "gal15",
-      "strip": 1
-    },
-    {
-      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aaae99029d80deb9ab9598080a8ca02f.webp",
-      "alt": "2 樓聯動主視覺展示",
-      "altKey": "gal16",
-      "strip": 1
-    },
-    {
-      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1ec0f4f4be5f7c565f3363218e5b1f8b.webp",
-      "alt": "新宿街景聯動展示牆",
-      "altKey": "gal17",
-      "strip": 1
-    },
-    {
-      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-97e58bc650001f8c88ae07b871c3df36.webp",
-      "alt": "記者與新宿街景展示合照",
-      "altKey": "gal18",
-      "strip": 1
-    },
-    {
-      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ee2df3cd99bf4371b87e65598cafb11b.webp",
-      "alt": "18 樓酒店櫃台辦理入住",
-      "altKey": "gal19",
-      "strip": 1
-    },
-    {
-      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6a10b866314c60827a561920c0d9b665.webp",
-      "alt": "LIFE STYLE HOTEL EVA 霓虹燈牌與記者",
-      "altKey": "gal20",
-      "strip": 1
-    },
-    {
-      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5f8c8bbe5844718f183ba961393205de.webp",
-      "alt": "渚薰主題客房",
-      "altKey": "gal21",
-      "strip": 1
-    },
-    {
-      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c2338ca9d1fa311dedad8d02db748cd.webp",
-      "alt": "浴室 Pen Pen 剪影",
-      "altKey": "gal22",
-      "strip": 1
-    },
-    {
-      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-639e787dbf9d86fee20e51d842cf23b9.webp",
-      "alt": "洗手台與薰插圖花飾",
-      "altKey": "gal23",
-      "strip": 1
-    },
-    {
-      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b35e451b31dd9a7b1780433f8e3e7e1d.webp",
-      "alt": "明日香畫作與住宿特典 T 恤",
-      "altKey": "gal24",
-      "strip": 1
-    },
-    {
-      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa47dead7a5adf2ae278062ae9f6d06c.webp",
-      "alt": "住宿特典馬克杯、托特包與 T 恤",
-      "altKey": "gal25",
-      "strip": 1
-    },
-    {
-      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-43ff5a0bc161a55355d172a3ba62a65d.webp",
-      "alt": "迎賓馬卡龍與早餐盒",
-      "altKey": "gal26",
-      "strip": 1
-    },
-    {
-      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ea104c54ec83934b1919687c04f7286e.webp",
-      "alt": "初號機送餐機械人在走廊",
-      "altKey": "gal27",
-      "strip": 1
-    },
-    {
-      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a5af61a4897c6cdd3ad6cd5eb924ed87.webp",
-      "alt": "初號機機械人到達房門",
-      "altKey": "gal28",
-      "strip": 1
-    },
-    {
-      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fd23cb45c0105c092395769cf27d461a.webp",
-      "alt": "窗邊享用聯動餐點",
-      "altKey": "gal29",
-      "strip": 1
-    },
-    {
-      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-02e37f551cba9e2aeb59df5b6b1e42b8.webp",
-      "alt": "碇真嗣主題客房",
-      "altKey": "gal30",
-      "strip": 1
-    },
-    {
-      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a033ed27e272299eefdec9cefd29fc7.webp",
-      "alt": "綾波麗主題客房",
-      "altKey": "gal31",
-      "strip": 1
-    },
-    {
-      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b80b357d9c8c1d7b5dc350658f3de85a.webp",
-      "alt": "明日香主題客房",
-      "altKey": "gal32",
-      "strip": 1
-    },
-    {
-      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f55e1f6e5ff5268abfcf0baea1606806.webp",
-      "alt": "真希波・真理主題客房",
-      "altKey": "gal33",
-      "strip": 1
-    },
-    {
-      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-da3f74d7e307e5eb153602638ad95af2.webp",
-      "alt": "客房夜景氛圍",
-      "altKey": "gal34",
-      "strip": 1
-    },
-    {
-      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c3822c52a2321ab0a87238267ed07401.webp",
-      "alt": "JAM17 BAR 聯動飲品與限定杯墊",
-      "altKey": "gal35",
-      "strip": 1
-    },
-    {
-      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-479db01e20b3633efdb787f4a00ad9ca.webp",
-      "alt": "記者在 JAM17 BAR",
-      "altKey": "gal36",
-      "strip": 1
-    },
-    {
-      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d255502a24f988edd7df822bd6bb5b17.webp",
-      "alt": "東急歌舞伎町 Tower 9 樓 POST CREDIT 合作及酒店原創商品宣傳圖",
-      "altKey": "gal37",
-      "strip": 1
-    },
-    {
-      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c5a6eade3d2c477c3e90874b874dc242.webp",
-      "alt": "KABUKICHO IMPACT 商品：T 恤、明信片、磁石、迷你毛巾",
-      "altKey": "gal38",
-      "strip": 1
-    },
-    {
-      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a954c469afb54dd3c63e4cdd5c564d34.webp",
-      "alt": "LIFE STYLE HOTEL EVA 商品：T 恤、托特包、鑰匙圈、貼紙",
-      "altKey": "gal39",
-      "strip": 1
-    },
-    {
-      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4605ec419f8bf65f64708486dd97367e.webp",
-      "alt": "POST CREDIT 店內",
-      "altKey": "gal40",
-      "strip": 1
-    }
-  ],
-  "sources": [
-    {
-      "href": "https://prtimes.jp/main/html/rd/p/000000802.000010686.html",
-      "label": "PR TIMES",
-      "publishedAt": null
-    },
-    {
-      "href": "https://www.eva-info.jp/18071",
-      "label": "EVA INFO JP",
-      "publishedAt": "2022-11-02"
-    },
-    {
-      "href": "https://www.eva-info.jp/19885",
-      "label": "EVA INFO JP",
-      "publishedAt": "2023-06-20"
-    },
-    {
-      "href": "https://www.eva-info.jp/19555",
-      "label": "EVA INFO JP",
-      "publishedAt": "2023-05-12"
-    },
-    {
-      "href": "https://www.eva-info.jp/19440",
-      "label": "EVA INFO JP",
-      "publishedAt": "2023-04-27"
-    }
-  ],
-  "i18n": {
-    "t": [
-      "Hotel Groove Shinjuku「LIFESTYLE HOTEL EVA」主題房（2023）",
-      "Hotel Groove Shinjuku「LIFESTYLE HOTEL EVA」主題房（2023）",
-      "Hotel Groove Shinjuku「LIFESTYLE HOTEL EVA」主题房（2023）",
-      "Hotel Groove Shinjuku “LIFESTYLE HOTEL EVA” Rooms (2023)",
-      "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」コラボルーム（2023）",
-      "Hotel Groove Shinjuku 「LIFESTYLE HOTEL EVA」 테마룸 (2023)",
-      "Habitaciones «LIFESTYLE HOTEL EVA» del Hotel Groove Shinjuku (2023)",
-      "Chambres « LIFESTYLE HOTEL EVA » du Hotel Groove Shinjuku (2023)"
-    ],
-    "o": [
-      "東急／Hotel Groove Shinjuku",
-      "東急／Hotel Groove Shinjuku",
-      "东急／Hotel Groove Shinjuku",
-      "Tokyu / Hotel Groove Shinjuku",
-      "東急／HOTEL GROOVE SHINJUKU",
-      "도큐／Hotel Groove Shinjuku",
-      "Tokyu / Hotel Groove Shinjuku",
-      "Tokyu / Hotel Groove Shinjuku"
-    ],
-    "s": [
-      "Hotel Groove Shinjuku 於 2023 年 4 月 28 日至 7 月 20 日推出「LIFESTYLE HOTEL EVA」，將一層客房改成五名駕駛員主題房，住宿附限定商品、餐飲與房內特別影片。",
-      "Hotel Groove Shinjuku 於 2023 年 4 月 28 日至 7 月 20 日推出「LIFESTYLE HOTEL EVA」，將一層客房改成五名駕駛員主題房，住宿附限定商品、餐飲與房內特別影片。",
-      "Hotel Groove Shinjuku 于 2023 年 4 月 28 日至 7 月 20 日推出「LIFESTYLE HOTEL EVA」，将一层客房改成五名驾驶员主题房，住宿附限定商品、餐饮与房内特别影片。",
-      "From 28 April to 20 July 2023, Hotel Groove Shinjuku turned a floor of rooms into “LIFESTYLE HOTEL EVA”, with rooms themed on the five pilots and stays including exclusive goods, food and drink, and a special in-room video.",
-      "HOTEL GROOVE SHINJUKUは2023年4月28日から7月20日まで、客室フロアを「LIFESTYLE HOTEL EVA」とし、5人のパイロットをテーマにした客室を展開。宿泊には限定グッズ、飲食、客室内の特別映像が含まれた。",
-      "Hotel Groove Shinjuku는 2023년 4월 28일부터 7월 20일까지 객실 한 층을 「LIFESTYLE HOTEL EVA」로 꾸며 파일럿 5명을 테마로 한 객실을 운영했으며, 숙박에는 한정 상품과 식음료, 객실 내 특별 영상이 포함됐다.",
-      "Del 28 de abril al 20 de julio de 2023, el Hotel Groove Shinjuku convirtió una planta de habitaciones en «LIFESTYLE HOTEL EVA», con habitaciones temáticas de los cinco pilotos y estancias con productos exclusivos, comida y bebida y un vídeo especial en la habitación.",
-      "Du 28 avril au 20 juillet 2023, le Hotel Groove Shinjuku a transformé un étage de chambres en « LIFESTYLE HOTEL EVA », avec des chambres aux thèmes des cinq pilotes et des séjours incluant produits exclusifs, restauration et vidéo spéciale en chambre."
-    ],
-    "p": [
-      "<h4>聯動概要</h4><p>東急歌舞伎町塔內的Hotel Groove Shinjuku配合「EVANGELION KABUKICHO IMPACT」，於2023年4月28日至7月20日推出「LIFESTYLE HOTEL EVA」，把一層客房改成五名駕駛員主題房。</p><h4>內容與展開</h4><p>住宿計劃分Additional、Advance與Entry三種房型，雙人入住每晚51,000日圓起，附插畫家白根ゆたんぽ設計的限定商品、迎賓甜點、聯乘飲品、早餐盒，以及可在房內電視觀看的特別影片。</p><h4>記錄要點</h4><p>住客亦可另購同場THEATER MILANO-Za舞台劇《Evangelion Beyond》入住當日的S席門票。</p><h4>2023-06-20｜EVA × 東急歌舞伎町塔酒店聯動客房最後一個月</h4><h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（東急歌舞伎町塔）將一整層客房打造成期間限定「LIFESTYLE HOTEL EVA」，實施期為 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。2023 年 6 月 20 日（星期二）公布結束前最後一個月，並開始平日限定額外贈品。五名駕駛員主題客房共 5 種，可選房型，住宿體驗包括原創商品、聯動雞尾酒與迎賓甜點。</p><h4>詳情</h4><p>客房按面積分三類，每室每晚價格含服務費與消費稅，另收東京都住宿稅每人每晚 100 或 200 日圓，各類房數有限：Entry（22–27㎡）38,200 日圓起；Advance（32㎡）43,200 日圓起；Additional（43–60㎡）55,400 日圓起。平日限定額外贈送「EVANGELION KABUKICHO IMPACT」原創杯墊全 6 款中隨機 1 款及原創襟章隨機 1 款，送完即止。方案只經 TOKYU HOTELS 官網販售。查詢電話 03-6265-9220，受理時間平日 9:00–18:00。圖片為示意，方案內容可能未預告變更。</p><h4>相關資訊</h4><p>官方頁：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p><h4>2023-05-12｜EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT 徹底取材</h4><h4>概要</h4><p>EVA INFO 官方記者野呂陽菜於 2023 年 5 月 12 日（星期五）發表實地報告，採訪東急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT。塔樓地上 48 層、地下 5 層、高約 225 米；2 樓設聯動主視覺與新宿街景展示。原址為新宿 Milano-za，曾是《新世紀福音戰士劇場版：死與新生》主要上映館、《Air／真心為你》內部拍攝地及《新・福音戰士劇場版》0706 作戰會場。</p><h4>詳情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 的「LIFE STYLE HOTEL EVA」客房以碇真嗣、綾波麗、式波・明日香・蘭格雷、渚薰、真希波・真理・伊拉絲多莉亞斯為主題，18 樓辦理入住，樓層播放爵士風福音戰士音樂。白根ゆたんぽ新繪插圖用於房內畫作及住宿特典；每位住客獲一套馬克杯、盥洗包、托特包、T 恤，退房時可帶走房卡。迎賓甜點（各駕駛員主題馬卡龍）與福音戰士主題早餐盒由初號機造型機械人送到房門，到達時房內電話響起通知。薰房浴室有 Pen Pen 剪影，洗手台旁有薰插圖與主題花飾；真嗣房紫色、麗房藍色、明日香房紅色、真理房粉紅色，分別呼應初號機、零號機、2 號機、8 號機。</p><h4>相關資訊</h4><p>17 樓 JAM17 BAR 住客可免費獲一杯原創聯動雞尾酒或無酒精雞尾酒，每杯附隨機限定杯墊；非住客亦可使用酒吧。聯動客房住宿至 2023 年 7 月 20 日（星期四），客房有 3 種面積可選。</p><p><a href=\"/news/eva-19555/\">EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT 徹底取材</a></p><h4>2023-04-27｜東急歌舞伎町 Tower 9 樓紀念品店「POST CREDIT」4 月 28 日起售賣合作及酒店原創商品</h4><h4>概要</h4><p>「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日（星期五）起在東急歌舞伎町 Tower 展開；9 樓紀念品店「POST CREDIT」（109 Cinemas Premium 新宿 9 樓，營業時間 10:00–22:00）限量販售 KABUKICHO IMPACT 及 LIFE STYLE HOTEL EVA 原創商品，部分商品發售日不同。</p><h4>詳情</h4><p>KABUKICHO IMPACT 原創商品：T 恤（M／L／XL）、明信片套裝（6 種 1 套）、TAG LIVE! LABEL 罐裝飲品（飲品 2 種、設計 6 種）、相框磁石（6 種，2023 年 5 月 1 日發售預定）、迷你毛巾（5 種，5 月中旬發售）。LIFE STYLE HOTEL EVA 原創商品（白根ゆたんぽ新繪）：T 恤（M／L／XL）、托特包、壓克力鑰匙圈（5 種盲盒）、模切貼紙套裝（6 種 1 套）。</p><h4>相關資訊</h4><p>購買者特典：在東急歌舞伎町 Tower 內指定店舖合計消費 3,000 日圓（含稅）以上，憑收據等到 9 樓 POST CREDIT 可獲福音戰士合作罐裝襟章，送完即止，款式不可選。指定店舖：1 樓和牛特區、KABUKI BURGER & TACOS、ex..Flower shop & laboratory SHINJUKU、Starbucks Coffee、BON LUMIERE VIVA HOKKAIDO PROJECT；2 樓新宿 Kabuki Hall；3 樓 namco TOKYO；4 樓 THE TOKYO MATRIX；5 樓 EXSION（長谷川稔 Lab.、點心 HOLIC、PutON Cafe Italian Dining 薫 KABUKI）；9 樓 POST CREDIT。收據須為 2023 年 4 月 28 日（星期五）至 5 月 28 日（星期日）期間消費，特典兌換至 6 月 4 日（星期日）；無法確認金額的收據或購買畫面不合資格。</p><p><a href=\"/news/eva-19440/\">東急歌舞伎町 Tower 9 樓紀念品店「POST CREDIT」4 月 28 日起售賣合作及酒店原創商品</a></p>",
-      "<h4>聯動概要</h4><p>東急歌舞伎町塔內的Hotel Groove Shinjuku配合「EVANGELION KABUKICHO IMPACT」，於2023年4月28日至7月20日推出「LIFESTYLE HOTEL EVA」，把一層客房改成五名駕駛員主題房。</p><h4>內容與展開</h4><p>住宿計劃分Additional、Advance與Entry三種房型，雙人入住每晚51,000日圓起，附插畫家白根ゆたんぽ設計的限定商品、迎賓甜點、聯乘飲品、早餐盒，以及可在房內電視觀看的特別影片。</p><h4>記錄要點</h4><p>住客亦可另購同場THEATER MILANO-Za舞台劇《Evangelion Beyond》入住當日的S席門票。</p><h4>2023-06-20｜EVA × 東急歌舞伎町塔酒店聯動客房最後一個月</h4><h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（東急歌舞伎町塔）將一整層客房打造成期間限定「LIFESTYLE HOTEL EVA」，實施期為 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。2023 年 6 月 20 日（星期二）公布結束前最後一個月，並開始平日限定額外贈品。五名駕駛員主題客房共 5 種，可選房型，住宿體驗包括原創商品、聯動雞尾酒與迎賓甜點。</p><h4>詳情</h4><p>客房按面積分三類，每室每晚價格含服務費與消費稅，另收東京都住宿稅每人每晚 100 或 200 日圓，各類房數有限：Entry（22–27㎡）38,200 日圓起；Advance（32㎡）43,200 日圓起；Additional（43–60㎡）55,400 日圓起。平日限定額外贈送「EVANGELION KABUKICHO IMPACT」原創杯墊全 6 款中隨機 1 款及原創襟章隨機 1 款，送完即止。方案只經 TOKYU HOTELS 官網販售。查詢電話 03-6265-9220，受理時間平日 9:00–18:00。圖片為示意，方案內容可能未預告變更。</p><h4>相關資訊</h4><p>官方頁：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p><h4>2023-05-12｜EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT 徹底取材</h4><h4>概要</h4><p>EVA INFO 官方記者野呂陽菜於 2023 年 5 月 12 日（星期五）發表實地報告，採訪東急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT。塔樓地上 48 層、地下 5 層、高約 225 米；2 樓設聯動主視覺與新宿街景展示。原址為新宿 Milano-za，曾是《新世紀福音戰士劇場版：死與新生》主要上映館、《Air／真心為你》內部拍攝地及《新・福音戰士劇場版》0706 作戰會場。</p><h4>詳情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 的「LIFE STYLE HOTEL EVA」客房以碇真嗣、綾波麗、式波・明日香・蘭格雷、渚薰、真希波・真理・伊拉絲多莉亞斯為主題，18 樓辦理入住，樓層播放爵士風福音戰士音樂。白根ゆたんぽ新繪插圖用於房內畫作及住宿特典；每位住客獲一套馬克杯、盥洗包、托特包、T 恤，退房時可帶走房卡。迎賓甜點（各駕駛員主題馬卡龍）與福音戰士主題早餐盒由初號機造型機械人送到房門，到達時房內電話響起通知。薰房浴室有 Pen Pen 剪影，洗手台旁有薰插圖與主題花飾；真嗣房紫色、麗房藍色、明日香房紅色、真理房粉紅色，分別呼應初號機、零號機、2 號機、8 號機。</p><h4>相關資訊</h4><p>17 樓 JAM17 BAR 住客可免費獲一杯原創聯動雞尾酒或無酒精雞尾酒，每杯附隨機限定杯墊；非住客亦可使用酒吧。聯動客房住宿至 2023 年 7 月 20 日（星期四），客房有 3 種面積可選。</p><p><a href=\"/news/eva-19555/\">EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT 徹底取材</a></p><h4>2023-04-27｜東急歌舞伎町 Tower 9 樓紀念品店「POST CREDIT」4 月 28 日起售賣合作及酒店原創商品</h4><h4>概要</h4><p>「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日（星期五）起在東急歌舞伎町 Tower 展開；9 樓紀念品店「POST CREDIT」（109 Cinemas Premium 新宿 9 樓，營業時間 10:00–22:00）限量販售 KABUKICHO IMPACT 及 LIFE STYLE HOTEL EVA 原創商品，部分商品發售日不同。</p><h4>詳情</h4><p>KABUKICHO IMPACT 原創商品：T 恤（M／L／XL）、明信片套裝（6 種 1 套）、TAG LIVE! LABEL 罐裝飲品（飲品 2 種、設計 6 種）、相框磁石（6 種，2023 年 5 月 1 日發售預定）、迷你毛巾（5 種，5 月中旬發售）。LIFE STYLE HOTEL EVA 原創商品（白根ゆたんぽ新繪）：T 恤（M／L／XL）、托特包、壓克力鑰匙圈（5 種盲盒）、模切貼紙套裝（6 種 1 套）。</p><h4>相關資訊</h4><p>購買者特典：在東急歌舞伎町 Tower 內指定店舖合計消費 3,000 日圓（含稅）以上，憑收據等到 9 樓 POST CREDIT 可獲福音戰士合作罐裝襟章，送完即止，款式不可選。指定店舖：1 樓和牛特區、KABUKI BURGER & TACOS、ex..Flower shop & laboratory SHINJUKU、Starbucks Coffee、BON LUMIERE VIVA HOKKAIDO PROJECT；2 樓新宿 Kabuki Hall；3 樓 namco TOKYO；4 樓 THE TOKYO MATRIX；5 樓 EXSION（長谷川稔 Lab.、點心 HOLIC、PutON Cafe Italian Dining 薫 KABUKI）；9 樓 POST CREDIT。收據須為 2023 年 4 月 28 日（星期五）至 5 月 28 日（星期日）期間消費，特典兌換至 6 月 4 日（星期日）；無法確認金額的收據或購買畫面不合資格。</p><p><a href=\"/news/eva-19440/\">東急歌舞伎町 Tower 9 樓紀念品店「POST CREDIT」4 月 28 日起售賣合作及酒店原創商品</a></p>",
-      "<h4>联动概要</h4><p>东急歌舞伎町塔内的Hotel Groove Shinjuku配合「EVANGELION KABUKICHO IMPACT」，于2023年4月28日至7月20日推出「LIFESTYLE HOTEL EVA」，把一层客房改成五名驾驶员主题房。</p><h4>内容与展开</h4><p>住宿计划分Additional、Advance与Entry三种房型，双人入住每晚51,000日圆起，附插画家白根ゆたんぽ设计的限定商品、迎宾甜点、联乘饮品、早餐盒，以及可在房内电视观看的特别影片。</p><h4>记录要点</h4><p>住客亦可另购同场THEATER MILANO-Za舞台剧《Evangelion Beyond》入住当日的S席门票。</p><h4>2023-06-20｜EVA × 东急歌舞伎町塔酒店联动客房最后一个月</h4><h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（东急歌舞伎町塔）将一整层客房打造成期间限定“LIFESTYLE HOTEL EVA”，实施期为 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。2023 年 6 月 20 日（星期二）公布结束前最后一个月，并开始平日限定额外赠品。五名驾驶员主题客房共 5 种，可选房型，住宿体验包括原创商品、联动鸡尾酒与迎宾甜点。</p><h4>详情</h4><p>客房按面积分三类，每室每晚价格含服务费与消费税，另收东京都住宿税每人每晚 100 或 200 日圆，各类房数有限：Entry（22–27㎡）38,200 日圆起；Advance（32㎡）43,200 日圆起；Additional（43–60㎡）55,400 日圆起。平日限定额外赠送“EVANGELION KABUKICHO IMPACT”原创杯垫全 6 款中随机 1 款及原创襟章随机 1 款，送完即止。方案只经 TOKYU HOTELS 官网贩售。查询电话 03-6265-9220，受理时间平日 9:00–18:00。图片为示意，方案内容可能未预告变更。</p><h4>相关信息</h4><p>官方页：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p><h4>2023-05-12｜EVA INFO 官方活动报告：东急歌舞伎町塔 EVANGELION IMPACT 彻底取材</h4><h4>概要</h4><p>EVA INFO 官方记者野吕阳菜于 2023 年 5 月 12 日（星期五）发表实地报告，采访东急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT。塔楼地上 48 层、地下 5 层、高约 225 米；2 楼设联动主视觉与新宿街景展示。原址为新宿 Milano-za，曾是《新世纪福音战士剧场版：死与新生》主要上映馆、《Air／真心为你》内部拍摄地及《新・福音战士剧场版》0706 作战会场。</p><h4>详情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 的“LIFE STYLE HOTEL EVA”客房以碇真嗣、绫波丽、式波・明日香・兰格雷、渚薰、真希波・真理・伊拉丝多莉亚斯为主题，18 楼办理入住，楼层播放爵士风福音战士音乐。白根ゆたんぽ新绘插图用于房内画作及住宿特典；每位住客获一套马克杯、盥洗包、托特包、T 恤，退房时可带走房卡。迎宾甜点（各驾驶员主题马卡龙）与福音战士主题早餐盒由初号机造型机械人送到房门，到达时房内电话响起通知。薰房浴室有 Pen Pen 剪影，洗手台旁有薰插图与主题花饰；真嗣房紫色、丽房蓝色、明日香房红色、真理房粉红色，分别呼应初号机、零号机、2 号机、8 号机。</p><h4>相关信息</h4><p>17 楼 JAM17 BAR 住客可免费获一杯原创联动鸡尾酒或无酒精鸡尾酒，每杯附随机限定杯垫；非住客亦可使用酒吧。联动客房住宿至 2023 年 7 月 20 日（星期四），客房有 3 种面积可选。</p><p><a href=\"/news/eva-19555/\">EVA INFO 官方活动报告：东急歌舞伎町塔 EVANGELION IMPACT 彻底取材</a></p><h4>2023-04-27｜东急歌舞伎町 Tower 9 楼纪念品店「POST CREDIT」4 月 28 日起售卖合作及酒店原创商品</h4><h4>概要</h4><p>“EVANGELION KABUKICHO IMPACT”2023 年 4 月 28 日（星期五）起在东急歌舞伎町 Tower 展开；9 楼纪念品店“POST CREDIT”（109 Cinemas Premium 新宿 9 楼，营业时间 10:00–22:00）限量贩售 KABUKICHO IMPACT 及 LIFE STYLE HOTEL EVA 原创商品，部分商品发售日不同。</p><h4>详情</h4><p>KABUKICHO IMPACT 原创商品：T 恤（M／L／XL）、明信片套装（6 种 1 套）、TAG LIVE! LABEL 罐装饮品（饮品 2 种、设计 6 种）、相框磁石（6 种，2023 年 5 月 1 日发售预定）、迷你毛巾（5 种，5 月中旬发售）。LIFE STYLE HOTEL EVA 原创商品（白根ゆたんぽ新绘）：T 恤（M／L／XL）、托特包、压克力钥匙圈（5 种盲盒）、模切贴纸套装（6 种 1 套）。</p><h4>相关信息</h4><p>购买者特典：在东急歌舞伎町 Tower 内指定店舖合计消费 3,000 日元（含税）以上，凭收据等到 9 楼 POST CREDIT 可获福音战士合作罐装襟章，送完即止，款式不可选。指定店舖：1 楼和牛特区、KABUKI BURGER & TACOS、ex..Flower shop & laboratory SHINJUKU、Starbucks Coffee、BON LUMIERE VIVA HOKKAIDO PROJECT；2 楼新宿 Kabuki Hall；3 楼 namco TOKYO；4 楼 THE TOKYO MATRIX；5 楼 EXSION（长谷川稔 Lab.、点心 HOLIC、PutON Cafe Italian Dining 薫 KABUKI）；9 楼 POST CREDIT。收据须为 2023 年 4 月 28 日（星期五）至 5 月 28 日（星期日）期间消费，特典兑换至 6 月 4 日（星期日）；无法确认金额的收据或购买画面不合资格。</p><p><a href=\"/news/eva-19440/\">东急歌舞伎町 Tower 9 楼纪念品店「POST CREDIT」4 月 28 日起售卖合作及酒店原创商品</a></p>",
-      "<h4>Collaboration overview</h4><p>As part of EVANGELION KABUKICHO IMPACT, Hotel Groove Shinjuku in Tokyu Kabukicho Tower ran 'LIFESTYLE HOTEL EVA' from 28 April to 20 July 2023, converting a whole floor into rooms themed on the five pilots.</p><h4>What was released</h4><p>Plans came in Additional, Advance and Entry room types from ¥51,000 per night for two, including exclusive goods by illustrator Yutanpo Shirane, welcome sweets, collaboration drinks, a breakfast box and a special video on the room television.</p><h4>Record notes</h4><p>Guests could also add an S-seat ticket for the stage play Evangelion Beyond at THEATER MILANO-Za on their check-in day.</p><h4>2023-06-20｜Final month for Eva × Tokyu Kabukicho Tower hotel rooms</h4><h4>Overview</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (Tokyu Kabukicho Tower) turned a whole guestroom floor into the limited-time LIFESTYLE HOTEL EVA, running Friday 28 April to Thursday 20 July 2023. On Tuesday 20 June 2023, with one month left, extra weekday-only gifts began. Five pilot-themed room designs were offered, with original goods, collaboration cocktails and welcome sweets as part of the stay.</p><h4>Details</h4><p>Rooms came in three size types, priced per room per night including service charge and consumption tax, plus Tokyo accommodation tax of 100 or 200 yen per person per night, with limited rooms of each type: Entry (22–27㎡) from 38,200 yen; Advance (32㎡) from 43,200 yen; Additional (43–60㎡) from 55,400 yen. On weekdays, guests additionally received one random Evangelion Kabukicho Impact original coaster (six designs) and one random original can badge, while stocks lasted. Plans were sold only via the TOKYU HOTELS website. Enquiries: 03-6265-9220, weekdays 9:00–18:00. Images were illustrative and plan contents could change without notice.</p><h4>Related</h4><p>Official article: <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p><h4>2023-05-12｜EVA INFO official report: Evangelion Impact at Tokyu Kabukicho Tower, in full</h4><h4>Overview</h4><p>EVA INFO official reporter Hina Noro published an on-site report on Friday 12 May 2023 on Evangelion Kabukicho Impact at Tokyu Kabukicho Tower. The tower has 48 floors above ground and five below, about 225m tall; the second floor held the collaboration key visual and Shinjuku streetscape displays. The site was formerly Shinjuku Milano-za, a main cinema for Evangelion: Death and Rebirth, a filming location inside for Air / The End of Evangelion, and the venue of the Shin Evangelion 0706 operation.</p><h4>Details</h4><p>The LIFE STYLE HOTEL EVA rooms at Hotel Groove Shinjuku, A Parkroyal Hotel were themed on Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa and Mari Makinami Illustrious, with check-in on the 18th floor and jazz-style Evangelion music on the floor. New illustrations by Yutanpo Shirane appeared in the rooms and stay gifts; each guest received a mug, amenity pouch, tote bag and T-shirt set and could take the room card at checkout. Welcome sweets (pilot-themed macarons) and an Evangelion breakfast box were delivered to the door by a Unit-01 robot, which rang the room phone on arrival. Kaworu's bathroom had a Pen Pen silhouette and his illustration with themed flowers by the sink; Shinji's room was purple, Rei's blue, Asuka's red and Mari's pink, matching Unit-01, Unit-00, Unit-02 and Unit-08.</p><h4>Related</h4><p>At JAM17 BAR on the 17th floor, guests received one free original collaboration cocktail or mocktail, each with a random limited coaster; non-guests could also use the bar. Collaboration-room stays ran until Thursday 20 July 2023, with three room sizes to choose from.</p><p><a href=\"/news/eva-19555/\">EVA INFO official report: Evangelion Impact at Tokyu Kabukicho Tower, in full</a></p><h4>2023-04-27｜Tokyu Kabukicho Tower 9F Post Credit Sells Collaboration and Hotel Goods from 28 April</h4><h4>Overview</h4><p>Evangelion Kabukicho Impact began at Tokyu Kabukicho Tower on Friday 28 April 2023; the 9F souvenir shop POST CREDIT (109 Cinemas Premium Shinjuku 9F, open 10:00–22:00) sold Kabukicho Impact and Lifestyle Hotel Eva original goods on a limited basis, with some items on different release dates.</p><h4>Details</h4><p>Kabukicho Impact original goods: T-shirt (M/L/XL), postcard set (six designs in one set), TAG LIVE! LABEL canned drinks (two drinks, six designs), frame magnets (six designs, scheduled 1 May 2023) and mini towels (five designs, mid-May). Lifestyle Hotel Eva original goods, newly drawn by Yutanpo Shirane: T-shirt (M/L/XL), tote bag, acrylic keyholders (five blind designs) and die-cut sticker set (six designs in one set).</p><h4>Related</h4><p>Buyer bonus: receipts totalling ¥3,000 or more tax included at eligible Tokyu Kabukicho Tower shops could be brought to 9F POST CREDIT for an Evangelion collaboration can badge, while stocks lasted, with no choice of design. Eligible shops: 1F Wagyu Tokku, KABUKI BURGER & TACOS, ex..Flower shop & laboratory SHINJUKU, Starbucks Coffee and BON LUMIERE VIVA HOKKAIDO PROJECT; 2F Shinjuku Kabuki Hall; 3F namco TOKYO; 4F THE TOKYO MATRIX; 5F EXSION (Minoru Hasegawa Lab., Tenshin HOLIC, PutON Cafe Italian Dining Kaoru KABUKI); and 9F POST CREDIT. Receipts had to be for purchases from Friday 28 April to Sunday 28 May 2023, with exchange until Sunday 4 June; receipts or purchase screens where the amount could not be confirmed were ineligible.</p><p><a href=\"/news/eva-19440/\">Tokyu Kabukicho Tower 9F Post Credit Sells Collaboration and Hotel Goods from 28 April</a></p>",
-      "<h4>コラボ概要</h4><p>東急歌舞伎町タワー内のホテルグルーヴ新宿は「EVANGELION KABUKICHO IMPACT」に合わせ、2023年4月28日～7月20日に「LIFESTYLE HOTEL EVA」を実施し、客室1フロアをパイロット5人をイメージした部屋にした。プランはアディショナル、アドバンス、エントリーの3タイプで、1室2名51,000円から。</p><h4>内容と展開</h4><p>白根ゆたんぽによる限定グッズ、ウェルカムスイーツ、コラボドリンク、朝食BOX、客室テレビで見る特別ムービーが付いた。</p><h4>記録メモ</h4><p>チェックイン日にTHEATER MILANO-Zaの舞台『エヴァンゲリオン ビヨンド』のS席チケットを追加購入することもできた。</p><h4>2023-06-20｜エヴァ×東急歌舞伎町タワー ホテルコラボ客室 終了まであと1ヶ月</h4><h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（東急歌舞伎町タワー）では客室1フロアを期間限定「LIFESTYLE HOTEL EVA」とし、2023年4月28日（金）から7月20日（木）まで実施した。2023年6月20日（火）に終了まであと1ヶ月と平日限定追加特典の開始が発表された。5名のパイロットをイメージした5種類の客室から選べ、オリジナルグッズやコラボカクテル、ウェルカムスイーツを含む宿泊体験だった。</p><h4>詳細</h4><p>客室は広さ別3タイプで、料金は1室あたりサービス料・消費税込、別途東京都宿泊税が1泊1名100円または200円かかり、各タイプ室数限定だった。エントリー（22～27㎡）1泊38,200円～、アドバンス（32㎡）43,200円～、アディショナル（43～60㎡）55,400円～。平日限定で「EVANGELION KABUKICHO IMPACT」オリジナルコースター全6種からランダム1種とオリジナル缶バッチをランダムで1種追加プレゼントし、なくなり次第終了だった。販売はTOKYU HOTELS公式サイトのみ。問い合わせ電話03-6265-9220、受付は平日9時～18時。画像はイメージで、プラン内容は予告なく変更する場合があった。</p><h4>関連情報</h4><p>公式記事：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p><h4>2023-05-12｜エヴァインフォ公式イベントレポート 東急歌舞伎町タワー EVANGELION IMPACT徹底取材</h4><h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜が2023年5月12日（金）に東急歌舞伎町タワーのEVANGELION KABUKICHO IMPACTを取材したレポートを発表した。地上48階・地下5階、高さ約225m。2階にはコラボキービジュアルと新宿の街並み展示があった。跡地は新宿ミラノ座で、『シト新生』のメイン上映館、『Air／まごころを、君に』の内部撮影地、『シン・エヴァ』0706作戦の会場だった。</p><h4>詳細</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotelの「LIFE STYLE HOTEL EVA」は碇シンジ、綾波レイ、式波・アスカ・ラングレー、渚カヲル、真希波・マリ・イラストリアスをイメージした客室で、チェックインは18階、フロアではジャズ調のエヴァ音楽が流れた。白根ゆたんぽ描き下ろしイラストが室内と宿泊特典に使われ、宿泊者人数分マグカップ・アメニティポーチ・トートバッグ・Tシャツのセットが付き、ルームカードは持ち帰れた。ウェルカムスイーツ（各パイロットのマカロン）と朝食BOXは初号機ロボットが部屋まで運び、到着時に電話が鳴った。カヲルの部屋のバスルームにはペンペンのシルエット、洗面所にはイラストと花飾り。シンジは紫、レイは青、アスカは赤、マリはピンクで、初号機・零号機・2号機・8号機のカラーだった。</p><h4>関連情報</h4><p>17階JAM17 BARでは宿泊者にオリジナルコラボカクテルまたはノンアルコールカクテル1杯が無料で、ドリンクごとに限定コースターがランダムで付いた。宿泊者以外も利用できた。コラボルーム宿泊は2023年7月20日（木）までで、客室は3タイプの広さから選べた。</p><p><a href=\"/news/eva-19555/\">エヴァインフォ公式イベントレポート 東急歌舞伎町タワー EVANGELION IMPACT徹底取材</a></p><h4>2023-04-27｜東急歌舞伎町タワー9F「POST CREDIT」にて4月28日よりオリジナルグッズ販売</h4><h4>概要</h4><p>「EVANGELION KABUKICHO IMPACT」が2023年4月28日（金）から東急歌舞伎町タワーで展開され、9Fスーベニアショップ「POST CREDIT」（109シネマズプレミアム新宿9F、営業時間10:00～22:00）でKABUKICHO IMPACTおよびLIFE STYLE HOTEL EVAオリジナルグッズを限定販売した。一部商品は発売日が異なった。</p><h4>詳細</h4><p>KABUKICHO IMPACTオリジナルグッズ：Tシャツ（M/L/XL）、ポストカードセット（6種1セット）、TAG LIVE！LABEL缶（飲料2種・デザイン6種）、フレームマグネット（6種、2023年5月1日発売予定）、ミニタオル（5種、5月中旬発売）。LIFE STYLE HOTEL EVAオリジナルグッズ（白根ゆたんぽ描きおろし）：Tシャツ（M/L/XL）、トートバッグ、アクリルキーホルダー（5種ブラインド）、ダイカットシールセット（6種1セット）。</p><h4>関連情報</h4><p>購入者特典：東急歌舞伎町タワー内対象店舗で合計3,000円（税込）以上のレシート等を9F「POST CREDIT」へ持参するとエヴァンゲリオンコラボ缶バッジを進呈、なくなり次第終了、デザインは選べなかった。対象店舗は1F 和牛特区、KABUKI BURGER & TACOS、ex..Flower shop & laboratory SHINJUKU、スターバックス コーヒー、BON LUMIERE VIVA HOKKAIDO PROJECT、2F 新宿カブキhall、3F namco TOKYO、4F THE TOKYO MATRIX、5F EXSION（長谷川稔 Lab.、点心HOLIC、PutON Cafe Italian Dining 薫 KABUKI）、9F POST CREDIT。2023年4月28日（金）～5月28日（日）のレシートが対象で交換は6月4日（日）まで、金額が確認できないレシート・購入画面は対象外だった。</p><p><a href=\"/news/eva-19440/\">東急歌舞伎町タワー9F「POST CREDIT」にて4月28日よりオリジナルグッズ販売</a></p>",
-      "<h4>콜라보 개요</h4><p>도큐 가부키초 타워 내 호텔 그루브 신주쿠는 'EVANGELION KABUKICHO IMPACT'에 맞춰 2023년 4월 28일~7월 20일 'LIFESTYLE HOTEL EVA'를 운영하며 객실 한 층을 파일럿 5명을 이미지한 방으로 바꿨다.플랜은 어디셔널, 어드밴스, 엔트리 3종으로 2인 1실 51,000엔부터였다.</p><h4>내용과 전개</h4><p>시라네 유탄포의 한정 굿즈, 웰컴 스위츠, 콜라보 음료, 조식 박스, 객실 TV 특별 영상이 포함됐다.</p><h4>기록 요점</h4><p>체크인 당일 THEATER MILANO-Za 무대 《에반게리온 비욘드》 S석 티켓을 추가 구매할 수도 있었다.</p><h4>2023-06-20｜에바 × 도큐 가부키초 타워 호텔 콜라보 객실 종료까지 1개월</h4><h4>개요</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel(도큐 가부키초 타워)는 객실 1개 층을 기간 한정 'LIFESTYLE HOTEL EVA'로 운영했고 실시 기간은 2023년 4월 28일 금요일부터 7월 20일 목요일까지였다. 2023년 6월 20일 화요일 종료까지 1개월과 평일 한정 추가 특전 시작이 발표됐다. 파일럿 5명을 이미지한 5종 객실 중 선택할 수 있었고 오리지널 상품, 콜라보 칵테일, 웰컴 스위츠를 포함한 숙박 체험이었다.</p><h4>상세</h4><p>객실은 넓이별 3타입으로 요금은 1실당 서비스료·소비세 포함, 별도로 도쿄도 숙박세가 1박 1인 100엔 또는 200엔 부과됐고 각 타입 객실 수가 한정됐다. 엔트리(22~27㎡) 1박 38,200엔부터, 어드밴스(32㎡) 43,200엔부터, 애디셔널(43~60㎡) 55,400엔부터였다. 평일 한정으로 'EVANGELION KABUKICHO IMPACT' 오리지널 코스터 전 6종 중 랜덤 1종과 오리지널 캔배지 랜덤 1종을 추가로 증정했고 소진 시 종료였다. 판매는 TOKYU HOTELS 공식 사이트에서만 이뤄졌다. 문의 전화 03-6265-9220, 접수는 평일 9~18시였다. 이미지는 예시이며 플랜 내용은 예고 없이 변경될 수 있었다.</p><h4>관련 정보</h4><p>공식 기사: <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p><h4>2023-05-12｜에바 인포 공식 이벤트 리포트: 도큐 가부키초 타워 에반게리온 임팩트 철저 취재</h4><h4>개요</h4><p>에바 인포 공식 리포터 노로 히나가 2023년 5월 12일(금) 도큐 가부키초 타워의 에반게리온 가부키초 임팩트 취재 리포트를 발표했다. 지상 48층·지하 5층, 높이 약 225m이며 2층에는 콜라보 키 비주얼과 신주쿠 거리 전시가 있었다. 부지는 옛 신주쿠 밀라노좌로, 극장판 사도와 신생의 메인 상영관, Air/진심을 너에게 내부 촬영지, 신 에반게리온 0706 작전 회장이었다.</p><h4>상세</h4><p>호텔 그루브 신주쿠의 LIFE STYLE HOTEL EVA 객실은 이카리 신지, 아야나미 레이, 시키나미 아스카 랑그레이, 나기사 카오루, 마키나미 마리 일러스트리어스를 주제로 했고 체크인은 18층, 층에서는 재즈풍 에반게리온 음악이 흘렀다. 시라네 유탄포의 신규 일러스트가 객실과 숙박 특전에 쓰였으며 투숙객 수만큼 머그컵·어메니티 파우치·토트백·티셔츠 세트가 제공되고 룸카드는 가져갈 수 있었다. 웰컴 스위트(파일럿 마카롱)와 아침식사 박스는 초호기 로봇이 방까지 배달했고 도착 시 전화가 울렸다. 카오루 방 욕실에는 펜펜 실루엣, 세면대에는 일러스트와 꽃 장식이 있었다. 신지는 보라, 레이는 파랑, 아스카는 빨강, 마리는 분홍으로 초호기·영호기·2호기·8호기 색상이었다.</p><h4>관련 정보</h4><p>17층 JAM17 BAR에서는 투숙객에게 오리지널 콜라보 칵테일 또는 무알코올 칵테일 1잔이 무료였고 음료마다 한정 코스터가 무작위로 제공됐다. 비투숙객도 이용할 수 있었다. 콜라보 룸 숙박은 2023년 7월 20일(목)까지였고 객실 크기는 3종류였다.</p><p><a href=\"/news/eva-19555/\">에바 인포 공식 이벤트 리포트: 도큐 가부키초 타워 에반게리온 임팩트 철저 취재</a></p><h4>2023-04-27｜도큐 가부키초 타워 9층 'POST CREDIT'에서 4월 28일부터 오리지널 굿즈 판매</h4><h4>개요</h4><p>'에반게리온 가부키초 임팩트'가 2023년 4월 28일(금)부터 도큐 가부키초 타워에서 전개됐고 9층 기념품숍 'POST CREDIT'(109 시네마즈 프리미엄 신주쿠 9층, 영업시간 10:00~22:00)에서 가부키초 임팩트 및 라이프스타일 호텔 에바 오리지널 굿즈를 한정 판매했다. 일부 상품은 발매일이 달랐다.</p><h4>상세</h4><p>가부키초 임팩트 오리지널 굿즈: 티셔츠(M/L/XL), 포스트카드 세트(6종 1세트), TAG LIVE! LABEL 캔 음료(음료 2종·디자인 6종), 프레임 마그넷(6종, 2023년 5월 1일 발매 예정), 미니 타월(5종, 5월 중순 발매). 라이프스타일 호텔 에바 오리지널 굿즈(시라네 유탄포 신규 그림): 티셔츠(M/L/XL), 토트백, 아크릴 키홀더(5종 블라인드), 다이컷 씰 세트(6종 1세트).</p><h4>관련 정보</h4><p>구매자 특전: 도큐 가부키초 타워 내 대상 매장에서 합계 3,000엔(세금 포함) 이상 영수증 등을 9층 POST CREDIT에 가져가면 에반게리온 콜라보 캔 배지를 증정했고 소진 시 종료, 디자인은 선택할 수 없었다. 대상 매장은 1층 와규 특구, KABUKI BURGER & TACOS, ex..Flower shop & laboratory SHINJUKU, 스타벅스 커피, BON LUMIERE VIVA HOKKAIDO PROJECT, 2층 신주쿠 카부키 hall, 3층 namco TOKYO, 4층 THE TOKYO MATRIX, 5층 EXSION(하세가와 미노루 Lab., 덴신 HOLIC, PutON Cafe Italian Dining 카오루 KABUKI), 9층 POST CREDIT. 2023년 4월 28일(금)~5월 28일(일) 영수증이 대상이고 교환은 6월 4일(일)까지, 금액을 확인할 수 없는 영수증·구매 화면은 제외됐다.</p><p><a href=\"/news/eva-19440/\">도큐 가부키초 타워 9층 'POST CREDIT'에서 4월 28일부터 오리지널 굿즈 판매</a></p>",
-      "<h4>Resumen de la colaboración</h4><p>Hotel Groove Shinjuku, en Tokyu Kabukicho Tower, ofreció «LIFESTYLE HOTEL EVA» del 28 de abril al 20 de julio de 2023 dentro de EVANGELION KABUKICHO IMPACT, convirtiendo una planta en habitaciones de los cinco pilotos.</p><h4>Contenido y despliegue</h4><p>Había tipos Additional, Advance y Entry desde 51.000 yenes por noche para dos, con productos exclusivos de Yutanpo Shirane, dulces de bienvenida, bebidas, caja de desayuno y vídeo especial en la televisión.</p><h4>Notas del registro</h4><p>También se podía añadir una entrada S para la obra Evangelion Beyond en THEATER MILANO-Za el día de llegada.</p><h4>2023-06-20｜Último mes de habitaciones Eva × Tokyu Kabukicho Tower</h4><h4>Resumen</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (Tokyu Kabukicho Tower) convirtió una planta entera en LIFESTYLE HOTEL EVA por tiempo limitado, del viernes 28 de abril al jueves 20 de julio de 2023. El martes 20 de junio de 2023, a un mes del final, empezaron regalos extra solo entre semana. Había cinco diseños de habitación de los pilotos, con productos originales, cócteles de colaboración y dulces de bienvenida.</p><h4>Detalles</h4><p>Las habitaciones eran de tres tamaños, precio por habitación y noche con servicio e impuesto al consumo incluidos, más impuesto de alojamiento de Tokio de 100 o 200 yenes por persona y noche, con número limitado: Entry (22–27㎡) desde 38.200 yenes; Advance (32㎡) desde 43.200; Additional (43–60㎡) desde 55.400. Entre semana se regalaban además un posavasos original Evangelion Kabukicho Impact al azar (seis diseños) y una chapa original al azar, hasta agotar existencias. Los planes solo se vendían en la web de TOKYU HOTELS. Consultas: 03-6265-9220, laborables 9:00–18:00. Las imágenes eran ilustrativas y el contenido podía cambiar sin aviso.</p><h4>Relacionado</h4><p>Artículo oficial: <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p><h4>2023-05-12｜Informe oficial de EVA INFO: Evangelion Impact en Tokyu Kabukicho Tower, cobertura completa</h4><h4>Resumen</h4><p>Hina Noro, reportera oficial de EVA INFO, publicó el viernes 12 de mayo de 2023 una cobertura de Evangelion Kabukicho Impact en Tokyu Kabukicho Tower. La torre tiene 48 plantas sobre rasante y cinco subterráneas, unos 225 m; en la segunda planta estaban el visual principal y escenas de Shinjuku. El solar fue el Shinjuku Milano-za, cine principal de Death and Rebirth, lugar de rodaje interior de Air / The End of Evangelion y sede de la operación 0706 de Shin Evangelion.</p><h4>Detalles</h4><p>Las habitaciones LIFE STYLE HOTEL EVA de Hotel Groove Shinjuku, A Parkroyal Hotel, se basaban en Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa y Mari Makinami Illustrious, con registro en la planta 18 y música de Evangelion en clave de jazz. Las ilustraciones nuevas de Yutanpo Shirane decoraban las habitaciones y los regalos; cada huésped recibió taza, neceser, bolsa tote y camiseta, y podía llevarse la tarjeta al salir. Los dulces de bienvenida (macarons de cada piloto) y la caja de desayuno llegaban con un robot Unidad-01 que llamaba por teléfono al llegar. El baño de Kaworu tenía la silueta de Pen Pen y su ilustración con flores junto al lavabo; Shinji era morado, Rei azul, Asuka rojo y Mari rosa, como las Unidades 01, 00, 02 y 08.</p><h4>Relacionado</h4><p>En JAM17 BAR, planta 17, los huéspedes recibían gratis un cóctel o cóctel sin alcohol original, cada uno con posavasos limitado aleatorio; también podían entrar no huéspedes. Las estancias fueron hasta el jueves 20 de julio de 2023, con tres tamaños de habitación.</p><p><a href=\"/news/eva-19555/\">Informe oficial de EVA INFO: Evangelion Impact en Tokyu Kabukicho Tower, cobertura completa</a></p><h4>2023-04-27｜Post Credit, planta 9 de Tokyu Kabukicho Tower, vende productos desde el 28 de abril</h4><h4>Resumen</h4><p>Evangelion Kabukicho Impact comenzó en Tokyu Kabukicho Tower el viernes 28 de abril de 2023; la tienda de recuerdos POST CREDIT de la planta 9 (109 Cinemas Premium Shinjuku 9F, 10:00–22:00) vendió productos originales de Kabukicho Impact y Lifestyle Hotel Eva en edición limitada, algunos con fechas distintas.</p><h4>Detalles</h4><p>Productos originales Kabukicho Impact: camiseta (M/L/XL), set de postales (seis diseños en un set), bebidas en lata TAG LIVE! LABEL (dos bebidas, seis diseños), imanes con marco (seis diseños, previstos el 1 de mayo de 2023) y minitoallas (cinco diseños, mediados de mayo). Productos originales Lifestyle Hotel Eva, dibujo nuevo de Yutanpo Shirane: camiseta (M/L/XL), bolsa tote, llaveros acrílicos (cinco diseños ciegos) y set de pegatinas troqueladas (seis diseños en un set).</p><h4>Relacionado</h4><p>Bonus de compra: recibos por un total de 3.000 yenes o más, impuestos incluidos, en tiendas elegibles de Tokyu Kabukicho Tower podían llevarse a POST CREDIT (9F) por una chapa de colaboración Evangelion, hasta agotar existencias y sin elección de diseño. Tiendas elegibles: 1F Wagyu Tokku, KABUKI BURGER & TACOS, ex..Flower shop & laboratory SHINJUKU, Starbucks Coffee y BON LUMIERE VIVA HOKKAIDO PROJECT; 2F Shinjuku Kabuki Hall; 3F namco TOKYO; 4F THE TOKYO MATRIX; 5F EXSION (Minoru Hasegawa Lab., Tenshin HOLIC, PutON Cafe Italian Dining Kaoru KABUKI); y 9F POST CREDIT. Los recibos debían ser de compras del viernes 28 de abril al domingo 28 de mayo de 2023, con canje hasta el domingo 4 de junio; recibos o pantallas sin importe confirmable no valían.</p><p><a href=\"/news/eva-19440/\">Post Credit, planta 9 de Tokyu Kabukicho Tower, vende productos desde el 28 de abril</a></p>",
-      "<h4>Aperçu de la collaboration</h4><p>Hotel Groove Shinjuku, dans la Tokyu Kabukicho Tower, a proposé « LIFESTYLE HOTEL EVA » du 28 avril au 20 juillet 2023 dans le cadre d'EVANGELION KABUKICHO IMPACT, transformant un étage en chambres aux couleurs des cinq pilotes.</p><h4>Contenu et déploiement</h4><p>Trois types, Additional, Advance et Entry, dès 51 000 yens la nuit pour deux, avec produits exclusifs de Yutanpo Shirane, douceurs de bienvenue, boissons, coffret petit-déjeuner et vidéo spéciale sur la télévision.</p><h4>Notes du registre</h4><p>On pouvait ajouter un billet S pour la pièce Evangelion Beyond au THEATER MILANO-Za le jour d'arrivée.</p><h4>2023-06-20｜Dernier mois des chambres Eva × Tokyu Kabukicho Tower</h4><h4>Aperçu</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (Tokyu Kabukicho Tower) a transformé tout un étage en LIFESTYLE HOTEL EVA pour une durée limitée, du vendredi 28 avril au jeudi 20 juillet 2023. Le mardi 20 juin 2023, à un mois de la fin, des cadeaux supplémentaires réservés aux jours de semaine ont commencé. Cinq designs de chambres aux couleurs des pilotes étaient proposés, avec produits originaux, cocktails de collaboration et douceurs de bienvenue.</p><h4>Détails</h4><p>Les chambres existaient en trois tailles, prix par chambre et par nuit service et taxe de consommation inclus, plus taxe de séjour de Tokyo de 100 ou 200 yens par personne et par nuit, en nombre limité : Entry (22–27㎡) dès 38 200 yens ; Advance (32㎡) dès 43 200 ; Additional (43–60㎡) dès 55 400. En semaine, les clients recevaient en plus un dessous de verre original Evangelion Kabukicho Impact au hasard (six designs) et un badge original au hasard, jusqu'à épuisement. Les formules n'étaient vendues que sur le site TOKYU HOTELS. Renseignements : 03-6265-9220, en semaine 9h–18h. Images non contractuelles, contenu modifiable sans préavis.</p><h4>Liens</h4><p>Article officiel : <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p><h4>2023-05-12｜Reportage officiel EVA INFO : Evangelion Impact à la Tokyu Kabukicho Tower, couverture complète</h4><h4>Aperçu</h4><p>Hina Noro, reporter officielle d'EVA INFO, a publié le vendredi 12 mai 2023 un reportage sur Evangelion Kabukicho Impact à la Tokyu Kabukicho Tower. La tour compte 48 étages et cinq sous-sols, environ 225 m ; le deuxième étage présentait le visuel principal et des décors de Shinjuku. Le site était l'ancien Shinjuku Milano-za, cinéma principal de Death and Rebirth, lieu de tournage intérieur d'Air / The End of Evangelion et lieu de l'opération 0706 de Shin Evangelion.</p><h4>Détails</h4><p>Les chambres LIFE STYLE HOTEL EVA de l'Hotel Groove Shinjuku, A Parkroyal Hotel, étaient dédiées à Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa et Mari Makinami Illustrious, enregistrement au 18e étage et musique Evangelion jazzy. Les illustrations inédites de Yutanpo Shirane ornaient chambres et cadeaux ; chaque client recevait mug, trousse, tote bag et T-shirt et pouvait garder la carte. Les douceurs de bienvenue (macarons des pilotes) et le coffret petit-déjeuner étaient livrés par un robot Unité-01 qui téléphonait à l'arrivée. La salle de bain de Kaworu portait la silhouette de Pen Pen, avec son illustration et des fleurs près du lavabo ; Shinji violet, Rei bleu, Asuka rouge, Mari rose, comme les Unités 01, 00, 02 et 08.</p><h4>Liens</h4><p>Au JAM17 BAR du 17e étage, un cocktail ou mocktail original était offert aux clients, avec dessous de verre limité aléatoire ; les non-clients pouvaient aussi y entrer. Les séjours ont duré jusqu'au jeudi 20 juillet 2023, avec trois tailles de chambre.</p><p><a href=\"/news/eva-19555/\">Reportage officiel EVA INFO : Evangelion Impact à la Tokyu Kabukicho Tower, couverture complète</a></p><h4>2023-04-27｜Post Credit, 9e étage de Tokyu Kabukicho Tower, vend des produits dès le 28 avril</h4><h4>Aperçu</h4><p>Evangelion Kabukicho Impact a débuté à Tokyu Kabukicho Tower le vendredi 28 avril 2023 ; la boutique de souvenirs POST CREDIT du 9e étage (109 Cinemas Premium Shinjuku 9F, 10h00–22h00) a vendu en édition limitée des produits originaux Kabukicho Impact et Lifestyle Hotel Eva, certains à des dates différentes.</p><h4>Détails</h4><p>Produits originaux Kabukicho Impact : T-shirt (M/L/XL), set de cartes postales (six modèles en un set), boissons en canette TAG LIVE! LABEL (deux boissons, six modèles), magnets cadre (six modèles, prévus le 1er mai 2023) et mini-serviettes (cinq modèles, mi-mai). Produits originaux Lifestyle Hotel Eva, dessin inédit de Yutanpo Shirane : T-shirt (M/L/XL), tote bag, porte-clés acryliques (cinq modèles aveugles) et set d'autocollants découpés (six modèles en un set).</p><h4>Liens</h4><p>Bonus acheteur : les reçus totalisant 3 000 yens ou plus TTC dans les boutiques éligibles de Tokyu Kabukicho Tower pouvaient être apportés à POST CREDIT (9F) contre un badge canette de collaboration Evangelion, dans la limite des stocks et sans choix du modèle. Boutiques éligibles : 1F Wagyu Tokku, KABUKI BURGER & TACOS, ex..Flower shop & laboratory SHINJUKU, Starbucks Coffee et BON LUMIERE VIVA HOKKAIDO PROJECT ; 2F Shinjuku Kabuki Hall ; 3F namco TOKYO ; 4F THE TOKYO MATRIX ; 5F EXSION (Minoru Hasegawa Lab., Tenshin HOLIC, PutON Cafe Italian Dining Kaoru KABUKI) ; et 9F POST CREDIT. Reçus d'achats du vendredi 28 avril au dimanche 28 mai 2023, échange jusqu'au dimanche 4 juin ; reçus ou écrans sans montant confirmable inéligibles.</p><p><a href=\"/news/eva-19440/\">Post Credit, 9e étage de Tokyu Kabukicho Tower, vend des produits dès le 28 avril</a></p>"
-    ],
-    "alt": [
-      "Hotel Groove Shinjuku EVA 主題房住宿計劃（2023） — 相關圖片",
-      "Hotel Groove Shinjuku EVA 主題房住宿計劃（2023） — 相關圖片",
-      "Hotel Groove Shinjuku EVA 主题房住宿计划（2023） — 相关图片",
-      "Hotel Groove Shinjuku EVA collaboration rooms (2023) — related image",
-      "HOTEL GROOVE SHINJUKU エヴァコラボルーム宿泊プラン（2023） — 関連画像",
-      "Hotel Groove Shinjuku EVA 테마룸 숙박 플랜（2023） — 관련 이미지",
-      "Habitaciones EVA del Hotel Groove Shinjuku (2023) — imagen relacionada",
-      "Chambres EVA du Hotel Groove Shinjuku (2023) — image associée"
-    ],
-    "gal1": [
-      "「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日起於東急歌舞伎町塔舉行",
-      "「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日起於東急歌舞伎町塔舉行",
-      "「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日起于东急歌舞伎町塔举行",
-      "EVANGELION KABUKICHO IMPACT at Tokyu Kabukicho Tower from 28 April 2023",
-      "「EVANGELION KABUKICHO IMPACT」2023年4月28日から東急歌舞伎町タワーで開催",
-      "「EVANGELION KABUKICHO IMPACT」2023년 4월 28일부터 도큐 가부키초 타워에서 개최",
-      "EVANGELION KABUKICHO IMPACT en la Tokyu Kabukicho Tower desde el 28 de abril de 2023",
-      "EVANGELION KABUKICHO IMPACT à la Tokyu Kabukicho Tower dès le 28 avril 2023"
-    ],
-    "gal2": [
-      "Sidi Larbi Cherkaoui 肖像",
-      "Sidi Larbi Cherkaoui 肖像",
-      "Sidi Larbi Cherkaoui 肖像",
-      "Portrait of Sidi Larbi Cherkaoui",
-      "シディ・ラルビ・シェルカウイの肖像",
-      "시디 라르비 셰르카위의 초상",
-      "Retrato de Sidi Larbi Cherkaoui",
-      "Portrait de Sidi Larbi Cherkaoui"
-    ],
-    "gal3": [
-      "LIFESTYLE HOTEL EVA 主視覺",
-      "LIFESTYLE HOTEL EVA 主視覺",
-      "LIFESTYLE HOTEL EVA 主视觉",
-      "LIFESTYLE HOTEL EVA key visual",
-      "LIFESTYLE HOTEL EVA キービジュアル",
-      "LIFESTYLE HOTEL EVA 키 비주얼",
-      "Imagen principal de LIFESTYLE HOTEL EVA",
-      "Visuel principal de LIFESTYLE HOTEL EVA"
-    ],
-    "gal4": [
-      "五名駕駛員設定圖",
-      "五名駕駛員設定圖",
-      "五名驾驶员设定图",
-      "The five pilots",
-      "パイロット5名",
-      "파일럿 5명",
-      "Los cinco pilotos",
-      "Les cinq pilotes"
-    ],
-    "gal5": [
-      "《新·福音戰士劇場版》海報",
-      "《新·福音戰士劇場版》海報",
-      "《新·福音战士剧场版》海报",
-      "Shin Evangelion poster",
-      "シン・エヴァンゲリオン劇場版ポスター",
-      "신 에반게리온 극장판 포스터",
-      "Cartel de Shin Evangelion",
-      "Affiche de Shin Evangelion"
-    ],
-    "gal6": [
-      "高橋洋子肖像",
-      "高橋洋子肖像",
-      "高桥洋子肖像",
-      "Portrait of Yoko Takahashi",
-      "高橋洋子の肖像",
-      "다카하시 요코의 초상",
-      "Retrato de Yoko Takahashi",
-      "Portrait de Yoko Takahashi"
-    ],
-    "gal7": [
-      "LIFESTYLE HOTEL EVA 平日限定特典開始主視覺，客房與窗外新宿景色",
-      "LIFESTYLE HOTEL EVA 平日限定特典開始主視覺，客房與窗外新宿景色",
-      "LIFESTYLE HOTEL EVA 平日限定特典开始主视觉，客房与窗外新宿景色",
-      "LIFESTYLE HOTEL EVA weekday-only bonus key visual, room and Shinjuku view",
-      "LIFESTYLE HOTEL EVA 平日限定特典開始キービジュアル、客室と新宿の眺め",
-      "LIFESTYLE HOTEL EVA 평일 한정 특전 시작 키 비주얼, 객실과 신주쿠 전망",
-      "Imagen principal del extra entre semana de LIFESTYLE HOTEL EVA, habitación y vista de Shinjuku",
-      "Visuel principal du bonus en semaine LIFESTYLE HOTEL EVA, chambre et vue sur Shinjuku"
-    ],
-    "gal8": [
-      "住宿原創商品：T 恤、托特袋、杯墊與襟章",
-      "住宿原創商品：T 恤、托特袋、杯墊與襟章",
-      "住宿原创商品：T 恤、托特袋、杯垫与襟章",
-      "Stay goods: T-shirt, tote bag, coasters and badges",
-      "宿泊グッズ：Tシャツ、トートバッグ、コースター、缶バッチ",
-      "숙박 상품: 티셔츠, 토트백, 코스터, 캔배지",
-      "Productos de la estancia: camiseta, bolsa, posavasos y chapas",
-      "Produits du séjour : t-shirt, tote bag, dessous de verre et badges"
-    ],
-    "gal9": [
-      "平日限定杯墊全 6 款與襟章特寫",
-      "平日限定杯墊全 6 款與襟章特寫",
-      "平日限定杯垫全 6 款与襟章特写",
-      "Close-up of six weekday coasters and a badge",
-      "平日限定コースター全6種と缶バッチのアップ",
-      "평일 한정 코스터 전 6종과 캔배지 클로즈업",
-      "Primer plano de seis posavasos entre semana y una chapa",
-      "Gros plan sur six dessous de verre de semaine et un badge"
-    ],
-    "gal10": [
-      "走廊上的初號機配色服務機械人",
-      "走廊上的初號機配色服務機械人",
-      "走廊上的初号机配色服务机械人",
-      "Unit-01-coloured service robot in the corridor",
-      "廊下の初号機カラーのサービスロボット",
-      "복도의 초호기 컬러 서비스 로봇",
-      "Robot de servicio colores Unidad-01 en el pasillo",
-      "Robot de service aux couleurs de l'Unité-01 dans le couloir"
-    ],
-    "gal11": [
-      "聯動雞尾酒與角色杯墊",
-      "聯動雞尾酒與角色杯墊",
-      "联动鸡尾酒与角色杯垫",
-      "Collaboration cocktails and character coasters",
-      "コラボカクテルとキャラクターコースター",
-      "콜라보 칵테일과 캐릭터 코스터",
-      "Cócteles de colaboración y posavasos de personajes",
-      "Cocktails de collaboration et dessous de verre des personnages"
-    ],
-    "gal12": [
-      "駕駛員主題客房內部",
-      "駕駛員主題客房內部",
-      "驾驶员主题客房内部",
-      "Interior of a pilot-themed guestroom",
-      "パイロットテーマ客室の内部",
-      "파일럿 테마 객실 내부",
-      "Interior de habitación temática de piloto",
-      "Intérieur d'une chambre à thème pilote"
-    ],
-    "gal13": [
-      "浴室洗手台與溫泉企鵝剪影",
-      "浴室洗手台與溫泉企鵝剪影",
-      "浴室洗手台与温泉企鹅剪影",
-      "Bathroom vanity with Pen Pen silhouette",
-      "洗面台とペンペンのシルエット",
-      "욕실 세면대와 펜펜 실루엣",
-      "Lavabo con silueta de Pen Pen",
-      "Vasque de salle de bain avec silhouette de Pen Pen"
-    ],
-    "gal14": [
-      "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 報告主圖",
-      "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 報告主圖",
-      "EVA INFO 官方活动报告：东急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 报告主图",
-      "EVA INFO official report main image: Evangelion Kabukicho Impact at Tokyu Kabukicho Tower",
-      "EVA INFO公式レポート：東急歌舞伎町タワー EVANGELION KABUKICHO IMPACT メイン画像",
-      "EVA INFO 공식 리포트: 도큐 가부키초 타워 EVANGELION KABUKICHO IMPACT 대표 이미지",
-      "Imagen principal del informe oficial de EVA INFO: Evangelion Kabukicho Impact en Tokyu Kabukicho Tower",
-      "Image principale du rapport officiel EVA INFO : Evangelion Kabukicho Impact à la Tokyu Kabukicho Tower"
-    ],
-    "gal15": [
-      "東急歌舞伎町塔外觀",
-      "東急歌舞伎町塔外觀",
-      "东急歌舞伎町塔外观",
-      "Tokyu Kabukicho Tower exterior",
-      "東急歌舞伎町タワー外観",
-      "도큐 가부키초 타워 외관",
-      "Exterior de Tokyu Kabukicho Tower",
-      "Extérieur de la Tokyu Kabukicho Tower"
-    ],
-    "gal16": [
-      "2 樓聯動主視覺展示",
-      "2 樓聯動主視覺展示",
-      "2 楼联动主视觉展示",
-      "Second-floor collaboration key visual display",
-      "2階コラボキービジュアル展示",
-      "2층 콜라보 키 비주얼 전시",
-      "Visual de colaboración en la segunda planta",
-      "Visuel de collaboration au deuxième étage"
-    ],
-    "gal17": [
-      "新宿街景聯動展示牆",
-      "新宿街景聯動展示牆",
-      "新宿街景联动展示墙",
-      "Shinjuku streetscape collaboration display wall",
-      "新宿街並みコラボ展示壁",
-      "신주쿠 거리 콜라보 전시벽",
-      "Muro expositivo de Shinjuku",
-      "Mur d'exposition Shinjuku"
-    ],
-    "gal18": [
-      "記者與新宿街景展示合照",
-      "記者與新宿街景展示合照",
-      "记者与新宿街景展示合照",
-      "Reporter posing with the Shinjuku streetscape display",
-      "新宿街並み展示とレポーター",
-      "신주쿠 거리 전시와 리포터",
-      "Reportera junto a la escena de Shinjuku",
-      "Reporter devant le décor de Shinjuku"
-    ],
-    "gal19": [
-      "18 樓酒店櫃台辦理入住",
-      "18 樓酒店櫃台辦理入住",
-      "18 楼酒店柜台办理入住",
-      "Check-in at the 18th-floor hotel desk",
-      "18階ホテルフロントでチェックイン",
-      "18층 호텔 데스크 체크인",
-      "Registro en la planta 18",
-      "Enregistrement au 18e étage"
-    ],
-    "gal20": [
-      "LIFE STYLE HOTEL EVA 霓虹燈牌與記者",
-      "LIFE STYLE HOTEL EVA 霓虹燈牌與記者",
-      "LIFE STYLE HOTEL EVA 霓虹灯牌与记者",
-      "LIFE STYLE HOTEL EVA neon sign with reporter",
-      "LIFE STYLE HOTEL EVAネオンとレポーター",
-      "LIFE STYLE HOTEL EVA 네온과 리포터",
-      "Neón LIFE STYLE HOTEL EVA con la reportera",
-      "Néon LIFE STYLE HOTEL EVA avec la reporter"
-    ],
-    "gal21": [
-      "渚薰主題客房",
-      "渚薰主題客房",
-      "渚薰主题客房",
-      "Kaworu Nagisa themed room",
-      "渚カヲルルーム",
-      "나기사 카오루 룸",
-      "Habitación de Kaworu Nagisa",
-      "Chambre Kaworu Nagisa"
-    ],
-    "gal22": [
-      "浴室 Pen Pen 剪影",
-      "浴室 Pen Pen 剪影",
-      "浴室 Pen Pen 剪影",
-      "Pen Pen silhouette in the bathroom",
-      "バスルームのペンペンシルエット",
-      "욕실 펜펜 실루엣",
-      "Silueta de Pen Pen en el baño",
-      "Silhouette de Pen Pen dans la salle de bain"
-    ],
-    "gal23": [
-      "洗手台與薰插圖花飾",
-      "洗手台與薰插圖花飾",
-      "洗手台与薰插图花饰",
-      "Sink with Kaworu illustration and flowers",
-      "洗面所とカヲルイラスト・花飾り",
-      "세면대와 카오루 일러스트·꽃",
-      "Lavabo con ilustración de Kaworu y flores",
-      "Lavabo, illustration de Kaworu et fleurs"
-    ],
-    "gal24": [
-      "明日香畫作與住宿特典 T 恤",
-      "明日香畫作與住宿特典 T 恤",
-      "明日香画作与住宿特典 T 恤",
-      "Asuka artwork and stay-gift T-shirt",
-      "アスカ画と宿泊特典Tシャツ",
-      "아스카 그림과 숙박 특전 티셔츠",
-      "Obra de Asuka y camiseta de regalo",
-      "Œuvre Asuka et T-shirt cadeau"
-    ],
-    "gal25": [
-      "住宿特典馬克杯、托特包與 T 恤",
-      "住宿特典馬克杯、托特包與 T 恤",
-      "住宿特典马克杯、托特包与 T 恤",
-      "Stay gifts: mug, tote bag and T-shirts",
-      "宿泊特典マグカップ・トートバッグ・Tシャツ",
-      "숙박 특전 머그컵·토트백·티셔츠",
-      "Regalos: taza, tote y camisetas",
-      "Cadeaux : mug, tote bag et T-shirts"
-    ],
-    "gal26": [
-      "迎賓馬卡龍與早餐盒",
-      "迎賓馬卡龍與早餐盒",
-      "迎宾马卡龙与早餐盒",
-      "Welcome macarons and breakfast box",
-      "ウェルカムマカロンと朝食BOX",
-      "웰컴 마카롱과 아침식사 박스",
-      "Macarons de bienvenida y caja de desayuno",
-      "Macarons de bienvenue et coffret petit-déjeuner"
-    ],
-    "gal27": [
-      "初號機送餐機械人在走廊",
-      "初號機送餐機械人在走廊",
-      "初号机送餐机械人在走廊",
-      "Unit-01 delivery robot in the corridor",
-      "廊下の初号機配達ロボット",
-      "복도의 초호기 배달 로봇",
-      "Robot Unidad-01 en el pasillo",
-      "Robot Unité-01 dans le couloir"
-    ],
-    "gal28": [
-      "初號機機械人到達房門",
-      "初號機機械人到達房門",
-      "初号机机械人到达房门",
-      "Unit-01 robot arriving at the room door",
-      "部屋のドアに着く初号機ロボット",
-      "방 문에 도착한 초호기 로봇",
-      "Robot Unidad-01 en la puerta",
-      "Robot Unité-01 à la porte"
-    ],
-    "gal29": [
-      "窗邊享用聯動餐點",
-      "窗邊享用聯動餐點",
-      "窗边享用联动餐点",
-      "Enjoying the collaboration food by the window",
-      "窓辺でコラボメニュー",
-      "창가에서 콜라보 메뉴",
-      "Comida de colaboración junto a la ventana",
-      "Repas de collaboration près de la fenêtre"
-    ],
-    "gal30": [
-      "碇真嗣主題客房",
-      "碇真嗣主題客房",
-      "碇真嗣主题客房",
-      "Shinji Ikari themed room",
-      "碇シンジルーム",
-      "이카리 신지 룸",
-      "Habitación de Shinji Ikari",
-      "Chambre Shinji Ikari"
-    ],
-    "gal31": [
-      "綾波麗主題客房",
-      "綾波麗主題客房",
-      "绫波丽主题客房",
-      "Rei Ayanami themed room",
-      "綾波レイルーム",
-      "아야나미 레이 룸",
-      "Habitación de Rei Ayanami",
-      "Chambre Rei Ayanami"
-    ],
-    "gal32": [
-      "明日香主題客房",
-      "明日香主題客房",
-      "明日香主题客房",
-      "Asuka themed room",
-      "アスカルーム",
-      "아스카 룸",
-      "Habitación de Asuka",
-      "Chambre Asuka"
-    ],
-    "gal33": [
-      "真希波・真理主題客房",
-      "真希波・真理主題客房",
-      "真希波・真理主题客房",
-      "Mari Makinami themed room",
-      "真希波・マリルーム",
-      "마키나미 마리 룸",
-      "Habitación de Mari Makinami",
-      "Chambre Mari Makinami"
-    ],
-    "gal34": [
-      "客房夜景氛圍",
-      "客房夜景氛圍",
-      "客房夜景氛围",
-      "Collaboration room at night",
-      "客室の夜景",
-      "객실 야경 분위기",
-      "Habitación de noche",
-      "Chambre de nuit"
-    ],
-    "gal35": [
-      "JAM17 BAR 聯動飲品與限定杯墊",
-      "JAM17 BAR 聯動飲品與限定杯墊",
-      "JAM17 BAR 联动饮品与限定杯垫",
-      "JAM17 BAR collaboration drinks and limited coasters",
-      "JAM17 BARコラボドリンクと限定コースター",
-      "JAM17 BAR 콜라보 음료와 한정 코스터",
-      "Bebidas y posavasos de JAM17 BAR",
-      "Boissons et dessous de verre JAM17 BAR"
-    ],
-    "gal36": [
-      "記者在 JAM17 BAR",
-      "記者在 JAM17 BAR",
-      "记者在 JAM17 BAR",
-      "Reporter at JAM17 BAR",
-      "JAM17 BARのレポーター",
-      "JAM17 BAR의 리포터",
-      "Reportera en JAM17 BAR",
-      "Reporter au JAM17 BAR"
-    ],
-    "gal37": [
-      "東急歌舞伎町 Tower 9 樓 POST CREDIT 合作及酒店原創商品宣傳圖",
-      "東急歌舞伎町 Tower 9 樓 POST CREDIT 合作及酒店原創商品宣傳圖",
-      "东急歌舞伎町 Tower 9 楼 POST CREDIT 合作及酒店原创商品宣传图",
-      "Collaboration and hotel goods at Post Credit, Tokyu Kabukicho Tower 9F",
-      "東急歌舞伎町タワー9階 POST CREDIT コラボ・ホテルオリジナルグッズ",
-      "도큐 가부키초 타워 9층 POST CREDIT 협업 및 호텔 오리지널 상품",
-      "Productos de la colaboración y del hotel en Post Credit, Tokyu Kabukicho Tower 9F",
-      "Produits de la collaboration et de l’hôtel au Post Credit, Tokyu Kabukicho Tower 9F"
-    ],
-    "gal38": [
-      "KABUKICHO IMPACT 商品：T 恤、明信片、磁石、迷你毛巾",
-      "KABUKICHO IMPACT 商品：T 恤、明信片、磁石、迷你毛巾",
-      "KABUKICHO IMPACT 商品：T 恤、明信片、磁石、迷你毛巾",
-      "Kabukicho Impact goods: T-shirt, postcards, magnets, mini towels",
-      "KABUKICHO IMPACTグッズ：Tシャツ、ポストカード、マグネット、ミニタオル",
-      "가부키초 임팩트 굿즈: 티셔츠, 포스트카드, 마그넷, 미니 타월",
-      "Productos Kabukicho Impact: camiseta, postales, imanes, minitoallas",
-      "Produits Kabukicho Impact : T-shirt, cartes postales, magnets, mini-serviettes"
-    ],
-    "gal39": [
-      "LIFE STYLE HOTEL EVA 商品：T 恤、托特包、鑰匙圈、貼紙",
-      "LIFE STYLE HOTEL EVA 商品：T 恤、托特包、鑰匙圈、貼紙",
-      "LIFE STYLE HOTEL EVA 商品：T 恤、托特包、钥匙圈、贴纸",
-      "Lifestyle Hotel Eva goods: T-shirt, tote bag, keyholders, stickers",
-      "LIFE STYLE HOTEL EVAグッズ：Tシャツ、トートバッグ、キーホルダー、シール",
-      "라이프스타일 호텔 에바 굿즈: 티셔츠, 토트백, 키홀더, 씰",
-      "Productos Lifestyle Hotel Eva: camiseta, tote, llaveros, pegatinas",
-      "Produits Lifestyle Hotel Eva : T-shirt, tote bag, porte-clés, autocollants"
-    ],
-    "gal40": [
-      "POST CREDIT 店內",
-      "POST CREDIT 店內",
-      "POST CREDIT 店内",
-      "POST CREDIT shop interior",
-      "POST CREDIT店内",
-      "POST CREDIT 매장 내부",
-      "Interior de la tienda POST CREDIT",
-      "Intérieur de la boutique POST CREDIT"
-    ]
+ "id": "v12",
+ "category": "travel",
+ "order": 105,
+ "regions": [
+  "jp"
+ ],
+ "search": "EVA Hotel Groove Shinjuku LIFESTYLE HOTEL EVA 主題房 聯動客房 歌舞伎町 東急歌舞伎町タワー TOKYU HOTELS EVANGELION KABUKICHO IMPACT 杯墊 襟章 2023 JAM17 BAR POST CREDIT 野呂陽菜 白根ゆたんぽ 送餐機械人 馬克龍 早餐盒 白根ゆたんぽ 5名駕駛員 酒店劇場套裝 44200 LIFESTYLE HOTEL EVA |cat.collab",
+ "searchIdx": 873,
+ "unconfirmed": false,
+ "titleFallback": "Hotel Groove Shinjuku「LIFESTYLE HOTEL EVA」主題房（2023）",
+ "images": [
+  {
+   "src": "/assets/images/img-875edea9fc.webp",
+   "alt": "Hotel Groove Shinjuku EVA 主題房住宿計劃（2023） — 相關圖片",
+   "altKey": "alt",
+   "strip": 0
   },
-  "extraCloseDiv": false,
-  "publishedAt": "2022-11-02",
-  "publishedStatus": "provisional",
-  "eventPeriod": {
-    "start": "2023-04-28",
-    "end": "2023-07-20"
+  {
+   "src": "/assets/images/img-36b0a765e5.webp",
+   "alt": "「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日起於東急歌舞伎町塔舉行",
+   "altKey": "gal1",
+   "strip": 1
   },
-  "related": [
-    "news:eva-18071",
-    "news:eva-19885",
-    "news:eva-19555",
-    "news:eva-19440"
+  {
+   "src": "/assets/images/img-849f0f22c9.webp",
+   "alt": "Sidi Larbi Cherkaoui 肖像",
+   "altKey": "gal2",
+   "strip": 1
+  },
+  {
+   "src": "/assets/images/img-bd36356a97.webp",
+   "alt": "LIFESTYLE HOTEL EVA 主視覺",
+   "altKey": "gal3",
+   "strip": 1
+  },
+  {
+   "src": "/assets/images/img-44004e1fdd.webp",
+   "alt": "五名駕駛員設定圖",
+   "altKey": "gal4",
+   "strip": 1
+  },
+  {
+   "src": "/assets/images/img-11131d72a7.webp",
+   "alt": "《新·福音戰士劇場版》海報",
+   "altKey": "gal5",
+   "strip": 1
+  },
+  {
+   "src": "/assets/images/img-80fbadbbe7.webp",
+   "alt": "高橋洋子肖像",
+   "altKey": "gal6",
+   "strip": 1
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9d96b9f1e75c2b31b16e5204d8f5e1f5.webp",
+   "alt": "LIFESTYLE HOTEL EVA 平日限定特典開始主視覺，客房與窗外新宿景色",
+   "altKey": "gal7",
+   "strip": 1
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-520756409d88045a58e5e46b244e10e1.webp",
+   "alt": "住宿原創商品：T 恤、托特袋、杯墊與襟章",
+   "altKey": "gal8",
+   "strip": 1
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9c589b595877feefca2e51ad919d5815.webp",
+   "alt": "平日限定杯墊全 6 款與襟章特寫",
+   "altKey": "gal9",
+   "strip": 1
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0afe3564a6504b71942dc3b51dc3f565.webp",
+   "alt": "走廊上的初號機配色服務機械人",
+   "altKey": "gal10",
+   "strip": 1
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-21203edce07585fb18409c6e28a7097a.webp",
+   "alt": "聯動雞尾酒與角色杯墊",
+   "altKey": "gal11",
+   "strip": 1
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f470bae1a0ad26998610c0922d34d44.webp",
+   "alt": "駕駛員主題客房內部",
+   "altKey": "gal12",
+   "strip": 1
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-51362ad101e06b90877105d1e6f9deb0.webp",
+   "alt": "浴室洗手台與溫泉企鵝剪影",
+   "altKey": "gal13",
+   "strip": 1
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5a60f0d5605abbe8d6bfda2c378255f6.webp",
+   "alt": "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 報告主圖",
+   "altKey": "gal14",
+   "strip": 1
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3ac0ca665f4019411d9733e0264f28fb.webp",
+   "alt": "東急歌舞伎町塔外觀",
+   "altKey": "gal15",
+   "strip": 1
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aaae99029d80deb9ab9598080a8ca02f.webp",
+   "alt": "2 樓聯動主視覺展示",
+   "altKey": "gal16",
+   "strip": 1
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1ec0f4f4be5f7c565f3363218e5b1f8b.webp",
+   "alt": "新宿街景聯動展示牆",
+   "altKey": "gal17",
+   "strip": 1
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-97e58bc650001f8c88ae07b871c3df36.webp",
+   "alt": "記者與新宿街景展示合照",
+   "altKey": "gal18",
+   "strip": 1
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ee2df3cd99bf4371b87e65598cafb11b.webp",
+   "alt": "18 樓酒店櫃台辦理入住",
+   "altKey": "gal19",
+   "strip": 1
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6a10b866314c60827a561920c0d9b665.webp",
+   "alt": "LIFE STYLE HOTEL EVA 霓虹燈牌與記者",
+   "altKey": "gal20",
+   "strip": 1
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5f8c8bbe5844718f183ba961393205de.webp",
+   "alt": "渚薰主題客房",
+   "altKey": "gal21",
+   "strip": 1
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c2338ca9d1fa311dedad8d02db748cd.webp",
+   "alt": "浴室 Pen Pen 剪影",
+   "altKey": "gal22",
+   "strip": 1
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-639e787dbf9d86fee20e51d842cf23b9.webp",
+   "alt": "洗手台與薰插圖花飾",
+   "altKey": "gal23",
+   "strip": 1
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b35e451b31dd9a7b1780433f8e3e7e1d.webp",
+   "alt": "明日香畫作與住宿特典 T 恤",
+   "altKey": "gal24",
+   "strip": 1
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa47dead7a5adf2ae278062ae9f6d06c.webp",
+   "alt": "住宿特典馬克杯、托特包與 T 恤",
+   "altKey": "gal25",
+   "strip": 1
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-43ff5a0bc161a55355d172a3ba62a65d.webp",
+   "alt": "迎賓馬卡龍與早餐盒",
+   "altKey": "gal26",
+   "strip": 1
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ea104c54ec83934b1919687c04f7286e.webp",
+   "alt": "初號機送餐機械人在走廊",
+   "altKey": "gal27",
+   "strip": 1
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a5af61a4897c6cdd3ad6cd5eb924ed87.webp",
+   "alt": "初號機機械人到達房門",
+   "altKey": "gal28",
+   "strip": 1
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fd23cb45c0105c092395769cf27d461a.webp",
+   "alt": "窗邊享用聯動餐點",
+   "altKey": "gal29",
+   "strip": 1
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-02e37f551cba9e2aeb59df5b6b1e42b8.webp",
+   "alt": "碇真嗣主題客房",
+   "altKey": "gal30",
+   "strip": 1
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a033ed27e272299eefdec9cefd29fc7.webp",
+   "alt": "綾波麗主題客房",
+   "altKey": "gal31",
+   "strip": 1
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b80b357d9c8c1d7b5dc350658f3de85a.webp",
+   "alt": "明日香主題客房",
+   "altKey": "gal32",
+   "strip": 1
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f55e1f6e5ff5268abfcf0baea1606806.webp",
+   "alt": "真希波・真理主題客房",
+   "altKey": "gal33",
+   "strip": 1
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-da3f74d7e307e5eb153602638ad95af2.webp",
+   "alt": "客房夜景氛圍",
+   "altKey": "gal34",
+   "strip": 1
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c3822c52a2321ab0a87238267ed07401.webp",
+   "alt": "JAM17 BAR 聯動飲品與限定杯墊",
+   "altKey": "gal35",
+   "strip": 1
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-479db01e20b3633efdb787f4a00ad9ca.webp",
+   "alt": "記者在 JAM17 BAR",
+   "altKey": "gal36",
+   "strip": 1
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d255502a24f988edd7df822bd6bb5b17.webp",
+   "alt": "東急歌舞伎町 Tower 9 樓 POST CREDIT 合作及酒店原創商品宣傳圖",
+   "altKey": "gal37",
+   "strip": 1
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c5a6eade3d2c477c3e90874b874dc242.webp",
+   "alt": "KABUKICHO IMPACT 商品：T 恤、明信片、磁石、迷你毛巾",
+   "altKey": "gal38",
+   "strip": 1
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a954c469afb54dd3c63e4cdd5c564d34.webp",
+   "alt": "LIFE STYLE HOTEL EVA 商品：T 恤、托特包、鑰匙圈、貼紙",
+   "altKey": "gal39",
+   "strip": 1
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4605ec419f8bf65f64708486dd97367e.webp",
+   "alt": "POST CREDIT 店內",
+   "altKey": "gal40",
+   "strip": 1
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e07191613eb6110f5869337db85b3c63.webp",
+   "alt": "白根ゆたんぽ 5 名駕駛員插圖與 LIFESTYLE HOTEL EVA 標誌",
+   "altKey": "gal41",
+   "strip": 1
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d31cd91139d6cf2438003b079a311d0c.webp",
+   "alt": "LIFESTYLE HOTEL EVA 聯動客房",
+   "altKey": "gal42",
+   "strip": 1
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f9bf660312017d536b9dc1e72d725ab4.webp",
+   "alt": "窗邊聯動餐盒與飲品",
+   "altKey": "gal43",
+   "strip": 1
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09ef089cfee48914421baa6df7522931.webp",
+   "alt": "住客限定手提袋（明日香設計）",
+   "altKey": "gal44",
+   "strip": 1
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-048009dde9c0b7c30d90c918e833e6b7.webp",
+   "alt": "住客限定馬克杯（麗設計）",
+   "altKey": "gal45",
+   "strip": 1
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-92b66bff5dbde877d3ce9c03483dbcb9.webp",
+   "alt": "《舞台・エヴァンゲリオン ビヨンド》演員照片",
+   "altKey": "gal46",
+   "strip": 1
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e659c18aca8d78491f624cdf2f8f95a9.webp",
+   "alt": "限定水瓶（麗設計）",
+   "altKey": "gal47",
+   "strip": 1
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2de58dde25ba62b8b4fb16182ecff0f8.webp",
+   "alt": "東急歌舞伎町塔設施效果圖：吧台空間",
+   "altKey": "gal48",
+   "strip": 1
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ad95b6fe10151fb11f7404490010e1f6.webp",
+   "alt": "東急歌舞伎町塔設施效果圖：JAM17 露台",
+   "altKey": "gal49",
+   "strip": 1
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://prtimes.jp/main/html/rd/p/000000802.000010686.html",
+   "label": "PR TIMES",
+   "publishedAt": null
+  },
+  {
+   "href": "https://www.eva-info.jp/18071",
+   "label": "EVA INFO JP",
+   "publishedAt": "2022-11-02"
+  },
+  {
+   "href": "https://www.eva-info.jp/19885",
+   "label": "EVA INFO JP",
+   "publishedAt": "2023-06-20"
+  },
+  {
+   "href": "https://www.eva-info.jp/19555",
+   "label": "EVA INFO JP",
+   "publishedAt": "2023-05-12"
+  },
+  {
+   "href": "https://www.eva-info.jp/19440",
+   "label": "EVA INFO JP",
+   "publishedAt": "2023-04-27"
+  },
+  {
+   "href": "https://www.eva-info.jp/18898",
+   "label": "EVA INFO JP",
+   "publishedAt": "2023-03-03"
+  }
+ ],
+ "i18n": {
+  "t": [
+   "Hotel Groove Shinjuku「LIFESTYLE HOTEL EVA」主題房（2023）",
+   "Hotel Groove Shinjuku「LIFESTYLE HOTEL EVA」主題房（2023）",
+   "Hotel Groove Shinjuku「LIFESTYLE HOTEL EVA」主题房（2023）",
+   "Hotel Groove Shinjuku “LIFESTYLE HOTEL EVA” Rooms (2023)",
+   "HOTEL GROOVE SHINJUKU「LIFESTYLE HOTEL EVA」コラボルーム（2023）",
+   "Hotel Groove Shinjuku 「LIFESTYLE HOTEL EVA」 테마룸 (2023)",
+   "Habitaciones «LIFESTYLE HOTEL EVA» del Hotel Groove Shinjuku (2023)",
+   "Chambres « LIFESTYLE HOTEL EVA » du Hotel Groove Shinjuku (2023)"
   ],
-  "coverage": {
-    "sourceImages": 41,
-    "detailsChecked": true
-  },
-  "updatedAt": "2026-12-21"
+  "o": [
+   "東急／Hotel Groove Shinjuku",
+   "東急／Hotel Groove Shinjuku",
+   "东急／Hotel Groove Shinjuku",
+   "Tokyu / Hotel Groove Shinjuku",
+   "東急／HOTEL GROOVE SHINJUKU",
+   "도큐／Hotel Groove Shinjuku",
+   "Tokyu / Hotel Groove Shinjuku",
+   "Tokyu / Hotel Groove Shinjuku"
+  ],
+  "s": [
+   "Hotel Groove Shinjuku 於 2023 年 4 月 28 日至 7 月 20 日推出「LIFESTYLE HOTEL EVA」，將一層客房改成五名駕駛員主題房，住宿附限定商品、餐飲與房內特別影片。",
+   "Hotel Groove Shinjuku 於 2023 年 4 月 28 日至 7 月 20 日推出「LIFESTYLE HOTEL EVA」，將一層客房改成五名駕駛員主題房，住宿附限定商品、餐飲與房內特別影片。",
+   "Hotel Groove Shinjuku 于 2023 年 4 月 28 日至 7 月 20 日推出「LIFESTYLE HOTEL EVA」，将一层客房改成五名驾驶员主题房，住宿附限定商品、餐饮与房内特别影片。",
+   "From 28 April to 20 July 2023, Hotel Groove Shinjuku turned a floor of rooms into “LIFESTYLE HOTEL EVA”, with rooms themed on the five pilots and stays including exclusive goods, food and drink, and a special in-room video.",
+   "HOTEL GROOVE SHINJUKUは2023年4月28日から7月20日まで、客室フロアを「LIFESTYLE HOTEL EVA」とし、5人のパイロットをテーマにした客室を展開。宿泊には限定グッズ、飲食、客室内の特別映像が含まれた。",
+   "Hotel Groove Shinjuku는 2023년 4월 28일부터 7월 20일까지 객실 한 층을 「LIFESTYLE HOTEL EVA」로 꾸며 파일럿 5명을 테마로 한 객실을 운영했으며, 숙박에는 한정 상품과 식음료, 객실 내 특별 영상이 포함됐다.",
+   "Del 28 de abril al 20 de julio de 2023, el Hotel Groove Shinjuku convirtió una planta de habitaciones en «LIFESTYLE HOTEL EVA», con habitaciones temáticas de los cinco pilotos y estancias con productos exclusivos, comida y bebida y un vídeo especial en la habitación.",
+   "Du 28 avril au 20 juillet 2023, le Hotel Groove Shinjuku a transformé un étage de chambres en « LIFESTYLE HOTEL EVA », avec des chambres aux thèmes des cinq pilotes et des séjours incluant produits exclusifs, restauration et vidéo spéciale en chambre."
+  ],
+  "p": [
+   "<h4>聯動概要</h4><p>東急歌舞伎町塔內的Hotel Groove Shinjuku配合「EVANGELION KABUKICHO IMPACT」，於2023年4月28日至7月20日推出「LIFESTYLE HOTEL EVA」，把一層客房改成五名駕駛員主題房。</p><h4>內容與展開</h4><p>住宿計劃分Additional、Advance與Entry三種房型，雙人入住每晚51,000日圓起，附插畫家白根ゆたんぽ設計的限定商品、迎賓甜點、聯乘飲品、早餐盒，以及可在房內電視觀看的特別影片。</p><h4>記錄要點</h4><p>住客亦可另購同場THEATER MILANO-Za舞台劇《Evangelion Beyond》入住當日的S席門票。</p><h4>2023-06-20｜EVA × 東急歌舞伎町塔酒店聯動客房最後一個月</h4><h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（東急歌舞伎町塔）將一整層客房打造成期間限定「LIFESTYLE HOTEL EVA」，實施期為 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。2023 年 6 月 20 日（星期二）公布結束前最後一個月，並開始平日限定額外贈品。五名駕駛員主題客房共 5 種，可選房型，住宿體驗包括原創商品、聯動雞尾酒與迎賓甜點。</p><h4>詳情</h4><p>客房按面積分三類，每室每晚價格含服務費與消費稅，另收東京都住宿稅每人每晚 100 或 200 日圓，各類房數有限：Entry（22–27㎡）38,200 日圓起；Advance（32㎡）43,200 日圓起；Additional（43–60㎡）55,400 日圓起。平日限定額外贈送「EVANGELION KABUKICHO IMPACT」原創杯墊全 6 款中隨機 1 款及原創襟章隨機 1 款，送完即止。方案只經 TOKYU HOTELS 官網販售。查詢電話 03-6265-9220，受理時間平日 9:00–18:00。圖片為示意，方案內容可能未預告變更。</p><h4>相關資訊</h4><p>官方頁：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p><h4>2023-05-12｜EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT 徹底取材</h4><h4>概要</h4><p>EVA INFO 官方記者野呂陽菜於 2023 年 5 月 12 日（星期五）發表實地報告，採訪東急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT。塔樓地上 48 層、地下 5 層、高約 225 米；2 樓設聯動主視覺與新宿街景展示。原址為新宿 Milano-za，曾是《新世紀福音戰士劇場版：死與新生》主要上映館、《Air／真心為你》內部拍攝地及《新・福音戰士劇場版》0706 作戰會場。</p><h4>詳情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 的「LIFE STYLE HOTEL EVA」客房以碇真嗣、綾波麗、式波・明日香・蘭格雷、渚薰、真希波・真理・伊拉絲多莉亞斯為主題，18 樓辦理入住，樓層播放爵士風福音戰士音樂。白根ゆたんぽ新繪插圖用於房內畫作及住宿特典；每位住客獲一套馬克杯、盥洗包、托特包、T 恤，退房時可帶走房卡。迎賓甜點（各駕駛員主題馬卡龍）與福音戰士主題早餐盒由初號機造型機械人送到房門，到達時房內電話響起通知。薰房浴室有 Pen Pen 剪影，洗手台旁有薰插圖與主題花飾；真嗣房紫色、麗房藍色、明日香房紅色、真理房粉紅色，分別呼應初號機、零號機、2 號機、8 號機。</p><h4>相關資訊</h4><p>17 樓 JAM17 BAR 住客可免費獲一杯原創聯動雞尾酒或無酒精雞尾酒，每杯附隨機限定杯墊；非住客亦可使用酒吧。聯動客房住宿至 2023 年 7 月 20 日（星期四），客房有 3 種面積可選。</p><p><a href=\"/news/eva-19555/\">EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT 徹底取材</a></p><h4>2023-04-27｜東急歌舞伎町 Tower 9 樓紀念品店「POST CREDIT」4 月 28 日起售賣合作及酒店原創商品</h4><h4>概要</h4><p>「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日（星期五）起在東急歌舞伎町 Tower 展開；9 樓紀念品店「POST CREDIT」（109 Cinemas Premium 新宿 9 樓，營業時間 10:00–22:00）限量販售 KABUKICHO IMPACT 及 LIFE STYLE HOTEL EVA 原創商品，部分商品發售日不同。</p><h4>詳情</h4><p>KABUKICHO IMPACT 原創商品：T 恤（M／L／XL）、明信片套裝（6 種 1 套）、TAG LIVE! LABEL 罐裝飲品（飲品 2 種、設計 6 種）、相框磁石（6 種，2023 年 5 月 1 日發售預定）、迷你毛巾（5 種，5 月中旬發售）。LIFE STYLE HOTEL EVA 原創商品（白根ゆたんぽ新繪）：T 恤（M／L／XL）、托特包、壓克力鑰匙圈（5 種盲盒）、模切貼紙套裝（6 種 1 套）。</p><h4>相關資訊</h4><p>購買者特典：在東急歌舞伎町 Tower 內指定店舖合計消費 3,000 日圓（含稅）以上，憑收據等到 9 樓 POST CREDIT 可獲福音戰士合作罐裝襟章，送完即止，款式不可選。指定店舖：1 樓和牛特區、KABUKI BURGER & TACOS、ex..Flower shop & laboratory SHINJUKU、Starbucks Coffee、BON LUMIERE VIVA HOKKAIDO PROJECT；2 樓新宿 Kabuki Hall；3 樓 namco TOKYO；4 樓 THE TOKYO MATRIX；5 樓 EXSION（長谷川稔 Lab.、點心 HOLIC、PutON Cafe Italian Dining 薫 KABUKI）；9 樓 POST CREDIT。收據須為 2023 年 4 月 28 日（星期五）至 5 月 28 日（星期日）期間消費，特典兌換至 6 月 4 日（星期日）；無法確認金額的收據或購買畫面不合資格。</p><p><a href=\"/news/eva-19440/\">東急歌舞伎町 Tower 9 樓紀念品店「POST CREDIT」4 月 28 日起售賣合作及酒店原創商品</a></p><h4>2023-03-03｜《EVA × 東急歌舞伎町塔》酒店・劇場計劃 2023 年 3 月 8 日起發售，白根ゆたんぽ 5 名駕駛員插圖與住客限定商品公開</h4><h4>概要</h4><p>EVANGELION 與東急歌舞伎町塔聯動的「EVANGELION KABUKICHO IMPACT」自 2023 年 4 月 28 日（星期五）起舉行，塔內劇場、生活方式酒店、Live Hall、電影院等設施染上 EVANGELION 世界觀。酒店・劇場套裝計劃於 2023 年 3 月 8 日（星期三）起一般發售，只在 LIFESTYLE HOTEL EVA 官方網站販售。</p><h4>詳情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 一層客房期間限定改成「LIFESTYLE HOTEL EVA」，可選以 5 名駕駛員為題的 5 種客房，附原創商品、聯動餐單與特別影片。白根ゆたんぽ新繪的 5 名駕駛員插圖同日公開；住客限定禮物 T 恤、馬克杯、手提袋與透明小袋採用所選客房駕駛員的設計。另可加選入住當日在塔內 6 樓 THEATER MILANO-Za 觀賞《舞台・エヴァンゲリオン ビヨンド》的 S 席門票選項（附限定水瓶，數量限定，票價另計）。</p><h4>詳情</h4><p>住宿期間為 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。客房按面積分 3 類：Entry 22–27㎡ 每晚 44,200 日圓起、Advance 32㎡ 每晚 49,400 日圓起、Additional 43–60㎡ 每晚 55,400 日圓起；各類房數限定，價格為 1 房 2 人、含服務費與消費稅。客房與床型按駕駛員與面積指定、不可選；3 人以上按房間面積另收追加費；另收東京都住宿稅每人每晚 100 或 200 日圓。售完即止，圖片為示意，計劃內容可能未預告變更。查詢：HOTEL GROOVE SHINJUKU 電話 03-6265-9220，平日 9:00–18:00。</p><p><a href=\"/news/eva-18898/\">《EVA × 東急歌舞伎町塔》酒店・劇場計劃 2023 年 3 月 8 日起發售，白根ゆたんぽ 5 名駕駛員插圖與住客限定商品公開</a></p>",
+   "<h4>聯動概要</h4><p>東急歌舞伎町塔內的Hotel Groove Shinjuku配合「EVANGELION KABUKICHO IMPACT」，於2023年4月28日至7月20日推出「LIFESTYLE HOTEL EVA」，把一層客房改成五名駕駛員主題房。</p><h4>內容與展開</h4><p>住宿計劃分Additional、Advance與Entry三種房型，雙人入住每晚51,000日圓起，附插畫家白根ゆたんぽ設計的限定商品、迎賓甜點、聯乘飲品、早餐盒，以及可在房內電視觀看的特別影片。</p><h4>記錄要點</h4><p>住客亦可另購同場THEATER MILANO-Za舞台劇《Evangelion Beyond》入住當日的S席門票。</p><h4>2023-06-20｜EVA × 東急歌舞伎町塔酒店聯動客房最後一個月</h4><h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（東急歌舞伎町塔）將一整層客房打造成期間限定「LIFESTYLE HOTEL EVA」，實施期為 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。2023 年 6 月 20 日（星期二）公布結束前最後一個月，並開始平日限定額外贈品。五名駕駛員主題客房共 5 種，可選房型，住宿體驗包括原創商品、聯動雞尾酒與迎賓甜點。</p><h4>詳情</h4><p>客房按面積分三類，每室每晚價格含服務費與消費稅，另收東京都住宿稅每人每晚 100 或 200 日圓，各類房數有限：Entry（22–27㎡）38,200 日圓起；Advance（32㎡）43,200 日圓起；Additional（43–60㎡）55,400 日圓起。平日限定額外贈送「EVANGELION KABUKICHO IMPACT」原創杯墊全 6 款中隨機 1 款及原創襟章隨機 1 款，送完即止。方案只經 TOKYU HOTELS 官網販售。查詢電話 03-6265-9220，受理時間平日 9:00–18:00。圖片為示意，方案內容可能未預告變更。</p><h4>相關資訊</h4><p>官方頁：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p><h4>2023-05-12｜EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT 徹底取材</h4><h4>概要</h4><p>EVA INFO 官方記者野呂陽菜於 2023 年 5 月 12 日（星期五）發表實地報告，採訪東急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT。塔樓地上 48 層、地下 5 層、高約 225 米；2 樓設聯動主視覺與新宿街景展示。原址為新宿 Milano-za，曾是《新世紀福音戰士劇場版：死與新生》主要上映館、《Air／真心為你》內部拍攝地及《新・福音戰士劇場版》0706 作戰會場。</p><h4>詳情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 的「LIFE STYLE HOTEL EVA」客房以碇真嗣、綾波麗、式波・明日香・蘭格雷、渚薰、真希波・真理・伊拉絲多莉亞斯為主題，18 樓辦理入住，樓層播放爵士風福音戰士音樂。白根ゆたんぽ新繪插圖用於房內畫作及住宿特典；每位住客獲一套馬克杯、盥洗包、托特包、T 恤，退房時可帶走房卡。迎賓甜點（各駕駛員主題馬卡龍）與福音戰士主題早餐盒由初號機造型機械人送到房門，到達時房內電話響起通知。薰房浴室有 Pen Pen 剪影，洗手台旁有薰插圖與主題花飾；真嗣房紫色、麗房藍色、明日香房紅色、真理房粉紅色，分別呼應初號機、零號機、2 號機、8 號機。</p><h4>相關資訊</h4><p>17 樓 JAM17 BAR 住客可免費獲一杯原創聯動雞尾酒或無酒精雞尾酒，每杯附隨機限定杯墊；非住客亦可使用酒吧。聯動客房住宿至 2023 年 7 月 20 日（星期四），客房有 3 種面積可選。</p><p><a href=\"/news/eva-19555/\">EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT 徹底取材</a></p><h4>2023-04-27｜東急歌舞伎町 Tower 9 樓紀念品店「POST CREDIT」4 月 28 日起售賣合作及酒店原創商品</h4><h4>概要</h4><p>「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日（星期五）起在東急歌舞伎町 Tower 展開；9 樓紀念品店「POST CREDIT」（109 Cinemas Premium 新宿 9 樓，營業時間 10:00–22:00）限量販售 KABUKICHO IMPACT 及 LIFE STYLE HOTEL EVA 原創商品，部分商品發售日不同。</p><h4>詳情</h4><p>KABUKICHO IMPACT 原創商品：T 恤（M／L／XL）、明信片套裝（6 種 1 套）、TAG LIVE! LABEL 罐裝飲品（飲品 2 種、設計 6 種）、相框磁石（6 種，2023 年 5 月 1 日發售預定）、迷你毛巾（5 種，5 月中旬發售）。LIFE STYLE HOTEL EVA 原創商品（白根ゆたんぽ新繪）：T 恤（M／L／XL）、托特包、壓克力鑰匙圈（5 種盲盒）、模切貼紙套裝（6 種 1 套）。</p><h4>相關資訊</h4><p>購買者特典：在東急歌舞伎町 Tower 內指定店舖合計消費 3,000 日圓（含稅）以上，憑收據等到 9 樓 POST CREDIT 可獲福音戰士合作罐裝襟章，送完即止，款式不可選。指定店舖：1 樓和牛特區、KABUKI BURGER & TACOS、ex..Flower shop & laboratory SHINJUKU、Starbucks Coffee、BON LUMIERE VIVA HOKKAIDO PROJECT；2 樓新宿 Kabuki Hall；3 樓 namco TOKYO；4 樓 THE TOKYO MATRIX；5 樓 EXSION（長谷川稔 Lab.、點心 HOLIC、PutON Cafe Italian Dining 薫 KABUKI）；9 樓 POST CREDIT。收據須為 2023 年 4 月 28 日（星期五）至 5 月 28 日（星期日）期間消費，特典兌換至 6 月 4 日（星期日）；無法確認金額的收據或購買畫面不合資格。</p><p><a href=\"/news/eva-19440/\">東急歌舞伎町 Tower 9 樓紀念品店「POST CREDIT」4 月 28 日起售賣合作及酒店原創商品</a></p><h4>2023-03-03｜《EVA × 東急歌舞伎町塔》酒店・劇場計劃 2023 年 3 月 8 日起發售，白根ゆたんぽ 5 名駕駛員插圖與住客限定商品公開</h4><h4>概要</h4><p>EVANGELION 與東急歌舞伎町塔聯動的「EVANGELION KABUKICHO IMPACT」自 2023 年 4 月 28 日（星期五）起舉行，塔內劇場、生活方式酒店、Live Hall、電影院等設施染上 EVANGELION 世界觀。酒店・劇場套裝計劃於 2023 年 3 月 8 日（星期三）起一般發售，只在 LIFESTYLE HOTEL EVA 官方網站販售。</p><h4>詳情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 一層客房期間限定改成「LIFESTYLE HOTEL EVA」，可選以 5 名駕駛員為題的 5 種客房，附原創商品、聯動餐單與特別影片。白根ゆたんぽ新繪的 5 名駕駛員插圖同日公開；住客限定禮物 T 恤、馬克杯、手提袋與透明小袋採用所選客房駕駛員的設計。另可加選入住當日在塔內 6 樓 THEATER MILANO-Za 觀賞《舞台・エヴァンゲリオン ビヨンド》的 S 席門票選項（附限定水瓶，數量限定，票價另計）。</p><h4>詳情</h4><p>住宿期間為 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。客房按面積分 3 類：Entry 22–27㎡ 每晚 44,200 日圓起、Advance 32㎡ 每晚 49,400 日圓起、Additional 43–60㎡ 每晚 55,400 日圓起；各類房數限定，價格為 1 房 2 人、含服務費與消費稅。客房與床型按駕駛員與面積指定、不可選；3 人以上按房間面積另收追加費；另收東京都住宿稅每人每晚 100 或 200 日圓。售完即止，圖片為示意，計劃內容可能未預告變更。查詢：HOTEL GROOVE SHINJUKU 電話 03-6265-9220，平日 9:00–18:00。</p><p><a href=\"/news/eva-18898/\">《EVA × 東急歌舞伎町塔》酒店・劇場計劃 2023 年 3 月 8 日起發售，白根ゆたんぽ 5 名駕駛員插圖與住客限定商品公開</a></p>",
+   "<h4>联动概要</h4><p>东急歌舞伎町塔内的Hotel Groove Shinjuku配合「EVANGELION KABUKICHO IMPACT」，于2023年4月28日至7月20日推出「LIFESTYLE HOTEL EVA」，把一层客房改成五名驾驶员主题房。</p><h4>内容与展开</h4><p>住宿计划分Additional、Advance与Entry三种房型，双人入住每晚51,000日圆起，附插画家白根ゆたんぽ设计的限定商品、迎宾甜点、联乘饮品、早餐盒，以及可在房内电视观看的特别影片。</p><h4>记录要点</h4><p>住客亦可另购同场THEATER MILANO-Za舞台剧《Evangelion Beyond》入住当日的S席门票。</p><h4>2023-06-20｜EVA × 东急歌舞伎町塔酒店联动客房最后一个月</h4><h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（东急歌舞伎町塔）将一整层客房打造成期间限定“LIFESTYLE HOTEL EVA”，实施期为 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。2023 年 6 月 20 日（星期二）公布结束前最后一个月，并开始平日限定额外赠品。五名驾驶员主题客房共 5 种，可选房型，住宿体验包括原创商品、联动鸡尾酒与迎宾甜点。</p><h4>详情</h4><p>客房按面积分三类，每室每晚价格含服务费与消费税，另收东京都住宿税每人每晚 100 或 200 日圆，各类房数有限：Entry（22–27㎡）38,200 日圆起；Advance（32㎡）43,200 日圆起；Additional（43–60㎡）55,400 日圆起。平日限定额外赠送“EVANGELION KABUKICHO IMPACT”原创杯垫全 6 款中随机 1 款及原创襟章随机 1 款，送完即止。方案只经 TOKYU HOTELS 官网贩售。查询电话 03-6265-9220，受理时间平日 9:00–18:00。图片为示意，方案内容可能未预告变更。</p><h4>相关信息</h4><p>官方页：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p><h4>2023-05-12｜EVA INFO 官方活动报告：东急歌舞伎町塔 EVANGELION IMPACT 彻底取材</h4><h4>概要</h4><p>EVA INFO 官方记者野吕阳菜于 2023 年 5 月 12 日（星期五）发表实地报告，采访东急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT。塔楼地上 48 层、地下 5 层、高约 225 米；2 楼设联动主视觉与新宿街景展示。原址为新宿 Milano-za，曾是《新世纪福音战士剧场版：死与新生》主要上映馆、《Air／真心为你》内部拍摄地及《新・福音战士剧场版》0706 作战会场。</p><h4>详情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 的“LIFE STYLE HOTEL EVA”客房以碇真嗣、绫波丽、式波・明日香・兰格雷、渚薰、真希波・真理・伊拉丝多莉亚斯为主题，18 楼办理入住，楼层播放爵士风福音战士音乐。白根ゆたんぽ新绘插图用于房内画作及住宿特典；每位住客获一套马克杯、盥洗包、托特包、T 恤，退房时可带走房卡。迎宾甜点（各驾驶员主题马卡龙）与福音战士主题早餐盒由初号机造型机械人送到房门，到达时房内电话响起通知。薰房浴室有 Pen Pen 剪影，洗手台旁有薰插图与主题花饰；真嗣房紫色、丽房蓝色、明日香房红色、真理房粉红色，分别呼应初号机、零号机、2 号机、8 号机。</p><h4>相关信息</h4><p>17 楼 JAM17 BAR 住客可免费获一杯原创联动鸡尾酒或无酒精鸡尾酒，每杯附随机限定杯垫；非住客亦可使用酒吧。联动客房住宿至 2023 年 7 月 20 日（星期四），客房有 3 种面积可选。</p><p><a href=\"/news/eva-19555/\">EVA INFO 官方活动报告：东急歌舞伎町塔 EVANGELION IMPACT 彻底取材</a></p><h4>2023-04-27｜东急歌舞伎町 Tower 9 楼纪念品店「POST CREDIT」4 月 28 日起售卖合作及酒店原创商品</h4><h4>概要</h4><p>“EVANGELION KABUKICHO IMPACT”2023 年 4 月 28 日（星期五）起在东急歌舞伎町 Tower 展开；9 楼纪念品店“POST CREDIT”（109 Cinemas Premium 新宿 9 楼，营业时间 10:00–22:00）限量贩售 KABUKICHO IMPACT 及 LIFE STYLE HOTEL EVA 原创商品，部分商品发售日不同。</p><h4>详情</h4><p>KABUKICHO IMPACT 原创商品：T 恤（M／L／XL）、明信片套装（6 种 1 套）、TAG LIVE! LABEL 罐装饮品（饮品 2 种、设计 6 种）、相框磁石（6 种，2023 年 5 月 1 日发售预定）、迷你毛巾（5 种，5 月中旬发售）。LIFE STYLE HOTEL EVA 原创商品（白根ゆたんぽ新绘）：T 恤（M／L／XL）、托特包、压克力钥匙圈（5 种盲盒）、模切贴纸套装（6 种 1 套）。</p><h4>相关信息</h4><p>购买者特典：在东急歌舞伎町 Tower 内指定店舖合计消费 3,000 日元（含税）以上，凭收据等到 9 楼 POST CREDIT 可获福音战士合作罐装襟章，送完即止，款式不可选。指定店舖：1 楼和牛特区、KABUKI BURGER & TACOS、ex..Flower shop & laboratory SHINJUKU、Starbucks Coffee、BON LUMIERE VIVA HOKKAIDO PROJECT；2 楼新宿 Kabuki Hall；3 楼 namco TOKYO；4 楼 THE TOKYO MATRIX；5 楼 EXSION（长谷川稔 Lab.、点心 HOLIC、PutON Cafe Italian Dining 薫 KABUKI）；9 楼 POST CREDIT。收据须为 2023 年 4 月 28 日（星期五）至 5 月 28 日（星期日）期间消费，特典兑换至 6 月 4 日（星期日）；无法确认金额的收据或购买画面不合资格。</p><p><a href=\"/news/eva-19440/\">东急歌舞伎町 Tower 9 楼纪念品店「POST CREDIT」4 月 28 日起售卖合作及酒店原创商品</a></p><h4>2023-03-03｜《EVA × 东急歌舞伎町塔》酒店・剧场计划 2023 年 3 月 8 日起发售，白根ゆたんぽ 5 名驾驶员插图与住客限定商品公开</h4><h4>概要</h4><p>EVANGELION 与东急歌舞伎町塔联动的“EVANGELION KABUKICHO IMPACT”自 2023 年 4 月 28 日（星期五）起举行，塔内剧场、生活方式酒店、Live Hall、电影院等设施染上 EVANGELION 世界观。酒店・剧场套装计划于 2023 年 3 月 8 日（星期三）起一般发售，只在 LIFESTYLE HOTEL EVA 官方网站贩售。</p><h4>详情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 一层客房期间限定改成“LIFESTYLE HOTEL EVA”，可选以 5 名驾驶员为题的 5 种客房，附原创商品、联动餐单与特别影片。白根ゆたんぽ新绘的 5 名驾驶员插图同日公开；住客限定礼物 T 恤、马克杯、手提袋与透明小袋采用所选客房驾驶员的设计。另可加选入住当日在塔内 6 楼 THEATER MILANO-Za 观赏《舞台・エヴァンゲリオン ビヨンド》的 S 席门票选项（附限定水瓶，数量限定，票价另计）。</p><h4>详情</h4><p>住宿期间为 2023 年 4 月 28 日（星期五）至 7 月 20 日（星期四）。客房按面积分 3 类：Entry 22–27㎡ 每晚 44,200 日元起、Advance 32㎡ 每晚 49,400 日元起、Additional 43–60㎡ 每晚 55,400 日元起；各类房数限定，价格为 1 房 2 人、含服务费与消费税。客房与床型按驾驶员与面积指定、不可选；3 人以上按房间面积另收追加费；另收东京都住宿税每人每晚 100 或 200 日元。售完即止，图片为示意，计划内容可能未预告变更。查询：HOTEL GROOVE SHINJUKU 电话 03-6265-9220，平日 9:00–18:00。</p><p><a href=\"/news/eva-18898/\">《EVA × 东急歌舞伎町塔》酒店・剧场计划 2023 年 3 月 8 日起发售，白根ゆたんぽ 5 名驾驶员插图与住客限定商品公开</a></p>",
+   "<h4>Collaboration overview</h4><p>As part of EVANGELION KABUKICHO IMPACT, Hotel Groove Shinjuku in Tokyu Kabukicho Tower ran 'LIFESTYLE HOTEL EVA' from 28 April to 20 July 2023, converting a whole floor into rooms themed on the five pilots.</p><h4>What was released</h4><p>Plans came in Additional, Advance and Entry room types from ¥51,000 per night for two, including exclusive goods by illustrator Yutanpo Shirane, welcome sweets, collaboration drinks, a breakfast box and a special video on the room television.</p><h4>Record notes</h4><p>Guests could also add an S-seat ticket for the stage play Evangelion Beyond at THEATER MILANO-Za on their check-in day.</p><h4>2023-06-20｜Final month for Eva × Tokyu Kabukicho Tower hotel rooms</h4><h4>Overview</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (Tokyu Kabukicho Tower) turned a whole guestroom floor into the limited-time LIFESTYLE HOTEL EVA, running Friday 28 April to Thursday 20 July 2023. On Tuesday 20 June 2023, with one month left, extra weekday-only gifts began. Five pilot-themed room designs were offered, with original goods, collaboration cocktails and welcome sweets as part of the stay.</p><h4>Details</h4><p>Rooms came in three size types, priced per room per night including service charge and consumption tax, plus Tokyo accommodation tax of 100 or 200 yen per person per night, with limited rooms of each type: Entry (22–27㎡) from 38,200 yen; Advance (32㎡) from 43,200 yen; Additional (43–60㎡) from 55,400 yen. On weekdays, guests additionally received one random Evangelion Kabukicho Impact original coaster (six designs) and one random original can badge, while stocks lasted. Plans were sold only via the TOKYU HOTELS website. Enquiries: 03-6265-9220, weekdays 9:00–18:00. Images were illustrative and plan contents could change without notice.</p><h4>Related</h4><p>Official article: <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p><h4>2023-05-12｜EVA INFO official report: Evangelion Impact at Tokyu Kabukicho Tower, in full</h4><h4>Overview</h4><p>EVA INFO official reporter Hina Noro published an on-site report on Friday 12 May 2023 on Evangelion Kabukicho Impact at Tokyu Kabukicho Tower. The tower has 48 floors above ground and five below, about 225m tall; the second floor held the collaboration key visual and Shinjuku streetscape displays. The site was formerly Shinjuku Milano-za, a main cinema for Evangelion: Death and Rebirth, a filming location inside for Air / The End of Evangelion, and the venue of the Shin Evangelion 0706 operation.</p><h4>Details</h4><p>The LIFE STYLE HOTEL EVA rooms at Hotel Groove Shinjuku, A Parkroyal Hotel were themed on Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa and Mari Makinami Illustrious, with check-in on the 18th floor and jazz-style Evangelion music on the floor. New illustrations by Yutanpo Shirane appeared in the rooms and stay gifts; each guest received a mug, amenity pouch, tote bag and T-shirt set and could take the room card at checkout. Welcome sweets (pilot-themed macarons) and an Evangelion breakfast box were delivered to the door by a Unit-01 robot, which rang the room phone on arrival. Kaworu's bathroom had a Pen Pen silhouette and his illustration with themed flowers by the sink; Shinji's room was purple, Rei's blue, Asuka's red and Mari's pink, matching Unit-01, Unit-00, Unit-02 and Unit-08.</p><h4>Related</h4><p>At JAM17 BAR on the 17th floor, guests received one free original collaboration cocktail or mocktail, each with a random limited coaster; non-guests could also use the bar. Collaboration-room stays ran until Thursday 20 July 2023, with three room sizes to choose from.</p><p><a href=\"/news/eva-19555/\">EVA INFO official report: Evangelion Impact at Tokyu Kabukicho Tower, in full</a></p><h4>2023-04-27｜Tokyu Kabukicho Tower 9F Post Credit Sells Collaboration and Hotel Goods from 28 April</h4><h4>Overview</h4><p>Evangelion Kabukicho Impact began at Tokyu Kabukicho Tower on Friday 28 April 2023; the 9F souvenir shop POST CREDIT (109 Cinemas Premium Shinjuku 9F, open 10:00–22:00) sold Kabukicho Impact and Lifestyle Hotel Eva original goods on a limited basis, with some items on different release dates.</p><h4>Details</h4><p>Kabukicho Impact original goods: T-shirt (M/L/XL), postcard set (six designs in one set), TAG LIVE! LABEL canned drinks (two drinks, six designs), frame magnets (six designs, scheduled 1 May 2023) and mini towels (five designs, mid-May). Lifestyle Hotel Eva original goods, newly drawn by Yutanpo Shirane: T-shirt (M/L/XL), tote bag, acrylic keyholders (five blind designs) and die-cut sticker set (six designs in one set).</p><h4>Related</h4><p>Buyer bonus: receipts totalling ¥3,000 or more tax included at eligible Tokyu Kabukicho Tower shops could be brought to 9F POST CREDIT for an Evangelion collaboration can badge, while stocks lasted, with no choice of design. Eligible shops: 1F Wagyu Tokku, KABUKI BURGER & TACOS, ex..Flower shop & laboratory SHINJUKU, Starbucks Coffee and BON LUMIERE VIVA HOKKAIDO PROJECT; 2F Shinjuku Kabuki Hall; 3F namco TOKYO; 4F THE TOKYO MATRIX; 5F EXSION (Minoru Hasegawa Lab., Tenshin HOLIC, PutON Cafe Italian Dining Kaoru KABUKI); and 9F POST CREDIT. Receipts had to be for purchases from Friday 28 April to Sunday 28 May 2023, with exchange until Sunday 4 June; receipts or purchase screens where the amount could not be confirmed were ineligible.</p><p><a href=\"/news/eva-19440/\">Tokyu Kabukicho Tower 9F Post Credit Sells Collaboration and Hotel Goods from 28 April</a></p><h4>2023-03-03｜Evangelion × Tokyu Kabukicho Tower Hotel and Theatre Plans on Sale from 8 March 2023, with Five Pilot Illustrations by Yutanpo Shirane and Guest-Only Goods</h4><h4>Overview</h4><p>EVANGELION KABUKICHO IMPACT, the Evangelion collaboration with Tokyu Kabukicho Tower, ran from Friday 28 April 2023, with the tower's theatre, lifestyle hotel, live hall, cinema and other facilities themed to Evangelion. Hotel-theatre set plans went on general sale on Wednesday 8 March 2023, only on the LIFESTYLE HOTEL EVA website.</p><h4>Details</h4><p>One guest-room floor of HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel became the limited-time LIFESTYLE HOTEL EVA, with five room types themed to the five pilots, original goods, a collaboration menu and a special movie. Yutanpo Shirane's newly drawn five-pilot illustrations were revealed the same day; guest-only gifts — T-shirt, mug, tote bag and clear pouch — used the chosen room pilot's design. An option added an S-seat ticket to Evangelion Beyond at THEATER MILANO-Za on the tower's 6th floor on check-in day, with a limited bottle, in limited quantity and ticket price extra.</p><h4>Details</h4><p>Stays ran Friday 28 April to Thursday 20 July 2023. Rooms came in three size types: Entry 22–27 m² from ¥44,200 per night, Advance 32 m² from ¥49,400, Additional 43–60 m² from ¥55,400; each type was limited in number, priced for two per room including service charge and consumption tax. Room and bed types were fixed by pilot and size and could not be chosen; three or more guests incurred extra charges depending on room size; Tokyo accommodation tax of ¥100 or ¥200 per person per night applied separately. Sales ended when sold out, images were illustrative, and plan contents could change without notice. Enquiries: HOTEL GROOVE SHINJUKU, tel. 03-6265-9220, weekdays 9:00–18:00.</p><p><a href=\"/news/eva-18898/\">Evangelion × Tokyu Kabukicho Tower Hotel and Theatre Plans on Sale from 8 March 2023, with Five Pilot Illustrations by Yutanpo Shirane and Guest-Only Goods</a></p>",
+   "<h4>コラボ概要</h4><p>東急歌舞伎町タワー内のホテルグルーヴ新宿は「EVANGELION KABUKICHO IMPACT」に合わせ、2023年4月28日～7月20日に「LIFESTYLE HOTEL EVA」を実施し、客室1フロアをパイロット5人をイメージした部屋にした。プランはアディショナル、アドバンス、エントリーの3タイプで、1室2名51,000円から。</p><h4>内容と展開</h4><p>白根ゆたんぽによる限定グッズ、ウェルカムスイーツ、コラボドリンク、朝食BOX、客室テレビで見る特別ムービーが付いた。</p><h4>記録メモ</h4><p>チェックイン日にTHEATER MILANO-Zaの舞台『エヴァンゲリオン ビヨンド』のS席チケットを追加購入することもできた。</p><h4>2023-06-20｜エヴァ×東急歌舞伎町タワー ホテルコラボ客室 終了まであと1ヶ月</h4><h4>概要</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel（東急歌舞伎町タワー）では客室1フロアを期間限定「LIFESTYLE HOTEL EVA」とし、2023年4月28日（金）から7月20日（木）まで実施した。2023年6月20日（火）に終了まであと1ヶ月と平日限定追加特典の開始が発表された。5名のパイロットをイメージした5種類の客室から選べ、オリジナルグッズやコラボカクテル、ウェルカムスイーツを含む宿泊体験だった。</p><h4>詳細</h4><p>客室は広さ別3タイプで、料金は1室あたりサービス料・消費税込、別途東京都宿泊税が1泊1名100円または200円かかり、各タイプ室数限定だった。エントリー（22～27㎡）1泊38,200円～、アドバンス（32㎡）43,200円～、アディショナル（43～60㎡）55,400円～。平日限定で「EVANGELION KABUKICHO IMPACT」オリジナルコースター全6種からランダム1種とオリジナル缶バッチをランダムで1種追加プレゼントし、なくなり次第終了だった。販売はTOKYU HOTELS公式サイトのみ。問い合わせ電話03-6265-9220、受付は平日9時～18時。画像はイメージで、プラン内容は予告なく変更する場合があった。</p><h4>関連情報</h4><p>公式記事：<a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>。</p><h4>2023-05-12｜エヴァインフォ公式イベントレポート 東急歌舞伎町タワー EVANGELION IMPACT徹底取材</h4><h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜が2023年5月12日（金）に東急歌舞伎町タワーのEVANGELION KABUKICHO IMPACTを取材したレポートを発表した。地上48階・地下5階、高さ約225m。2階にはコラボキービジュアルと新宿の街並み展示があった。跡地は新宿ミラノ座で、『シト新生』のメイン上映館、『Air／まごころを、君に』の内部撮影地、『シン・エヴァ』0706作戦の会場だった。</p><h4>詳細</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotelの「LIFE STYLE HOTEL EVA」は碇シンジ、綾波レイ、式波・アスカ・ラングレー、渚カヲル、真希波・マリ・イラストリアスをイメージした客室で、チェックインは18階、フロアではジャズ調のエヴァ音楽が流れた。白根ゆたんぽ描き下ろしイラストが室内と宿泊特典に使われ、宿泊者人数分マグカップ・アメニティポーチ・トートバッグ・Tシャツのセットが付き、ルームカードは持ち帰れた。ウェルカムスイーツ（各パイロットのマカロン）と朝食BOXは初号機ロボットが部屋まで運び、到着時に電話が鳴った。カヲルの部屋のバスルームにはペンペンのシルエット、洗面所にはイラストと花飾り。シンジは紫、レイは青、アスカは赤、マリはピンクで、初号機・零号機・2号機・8号機のカラーだった。</p><h4>関連情報</h4><p>17階JAM17 BARでは宿泊者にオリジナルコラボカクテルまたはノンアルコールカクテル1杯が無料で、ドリンクごとに限定コースターがランダムで付いた。宿泊者以外も利用できた。コラボルーム宿泊は2023年7月20日（木）までで、客室は3タイプの広さから選べた。</p><p><a href=\"/news/eva-19555/\">エヴァインフォ公式イベントレポート 東急歌舞伎町タワー EVANGELION IMPACT徹底取材</a></p><h4>2023-04-27｜東急歌舞伎町タワー9F「POST CREDIT」にて4月28日よりオリジナルグッズ販売</h4><h4>概要</h4><p>「EVANGELION KABUKICHO IMPACT」が2023年4月28日（金）から東急歌舞伎町タワーで展開され、9Fスーベニアショップ「POST CREDIT」（109シネマズプレミアム新宿9F、営業時間10:00～22:00）でKABUKICHO IMPACTおよびLIFE STYLE HOTEL EVAオリジナルグッズを限定販売した。一部商品は発売日が異なった。</p><h4>詳細</h4><p>KABUKICHO IMPACTオリジナルグッズ：Tシャツ（M/L/XL）、ポストカードセット（6種1セット）、TAG LIVE！LABEL缶（飲料2種・デザイン6種）、フレームマグネット（6種、2023年5月1日発売予定）、ミニタオル（5種、5月中旬発売）。LIFE STYLE HOTEL EVAオリジナルグッズ（白根ゆたんぽ描きおろし）：Tシャツ（M/L/XL）、トートバッグ、アクリルキーホルダー（5種ブラインド）、ダイカットシールセット（6種1セット）。</p><h4>関連情報</h4><p>購入者特典：東急歌舞伎町タワー内対象店舗で合計3,000円（税込）以上のレシート等を9F「POST CREDIT」へ持参するとエヴァンゲリオンコラボ缶バッジを進呈、なくなり次第終了、デザインは選べなかった。対象店舗は1F 和牛特区、KABUKI BURGER & TACOS、ex..Flower shop & laboratory SHINJUKU、スターバックス コーヒー、BON LUMIERE VIVA HOKKAIDO PROJECT、2F 新宿カブキhall、3F namco TOKYO、4F THE TOKYO MATRIX、5F EXSION（長谷川稔 Lab.、点心HOLIC、PutON Cafe Italian Dining 薫 KABUKI）、9F POST CREDIT。2023年4月28日（金）～5月28日（日）のレシートが対象で交換は6月4日（日）まで、金額が確認できないレシート・購入画面は対象外だった。</p><p><a href=\"/news/eva-19440/\">東急歌舞伎町タワー9F「POST CREDIT」にて4月28日よりオリジナルグッズ販売</a></p><h4>2023-03-03｜『エヴァ×東急歌舞伎町タワー』ホテル・劇場プランが2023年3月8日より販売開始、白根ゆたんぽの5パイロットイラストと宿泊者限定グッズ公開</h4><h4>概要</h4><p>エヴァンゲリオンと東急歌舞伎町タワーが連携した「EVANGELION KABUKICHO IMPACT」が2023年4月28日（金）から開始し、タワー内の劇場、ライフスタイルホテル、ライブホール、映画館などがエヴァンゲリオンの世界観に染められた。ホテル・劇場セットプランは2023年3月8日（水）より一般販売開始し、「LIFESTYLE HOTEL EVA」HPのみでの販売だった。</p><h4>詳細</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotelの客室1フロアをジャックした「LIFESTYLE HOTEL EVA」が期間限定オープンし、5名のパイロットをイメージした5種類の客室、オリジナルグッズ、コラボレーションメニュー、スペシャルムービーが用意された。白根ゆたんぽ描き下ろしの全5パイロットイラストも公開され、宿泊者限定プレゼントのTシャツ、マグカップ、トートバッグ、クリアポーチは選んだ客室のパイロットデザインとなった。施設6階の劇場「THEATER MILANO-Za」での「舞台・エヴァンゲリオン ビヨンド」をチェックイン日に観覧できるS席チケット同時予約オプション（限定ボトル付き、数量限定、チケット代別途）もあった。</p><h4>詳細</h4><p>宿泊期間は2023年4月28日（金）～7月20日（木）。客室は広さ別に3タイプで、エントリー（22～27㎡）1泊44,200円～、アドバンス（32㎡）1泊49,400円～、アディショナル（43～60㎡）1泊55,400円～。各タイプ室数限定、1室2名利用でサービス料・消費税込。客室タイプ・ベッドタイプはパイロット毎に広さ別で指定され選べず、3名以上は客室の広さにより追加料金、別途東京都宿泊税（1泊1名100円または200円）がかかった。なくなり次第終了、画像はイメージ、プラン内容は予告なく変更される場合があった。問い合わせ：HOTEL GROOVE SHINJUKU 電話03-6265-9220、平日9:00～18:00。</p><p><a href=\"/news/eva-18898/\">『エヴァ×東急歌舞伎町タワー』ホテル・劇場プランが2023年3月8日より販売開始、白根ゆたんぽの5パイロットイラストと宿泊者限定グッズ公開</a></p>",
+   "<h4>콜라보 개요</h4><p>도큐 가부키초 타워 내 호텔 그루브 신주쿠는 'EVANGELION KABUKICHO IMPACT'에 맞춰 2023년 4월 28일~7월 20일 'LIFESTYLE HOTEL EVA'를 운영하며 객실 한 층을 파일럿 5명을 이미지한 방으로 바꿨다.플랜은 어디셔널, 어드밴스, 엔트리 3종으로 2인 1실 51,000엔부터였다.</p><h4>내용과 전개</h4><p>시라네 유탄포의 한정 굿즈, 웰컴 스위츠, 콜라보 음료, 조식 박스, 객실 TV 특별 영상이 포함됐다.</p><h4>기록 요점</h4><p>체크인 당일 THEATER MILANO-Za 무대 《에반게리온 비욘드》 S석 티켓을 추가 구매할 수도 있었다.</p><h4>2023-06-20｜에바 × 도큐 가부키초 타워 호텔 콜라보 객실 종료까지 1개월</h4><h4>개요</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel(도큐 가부키초 타워)는 객실 1개 층을 기간 한정 'LIFESTYLE HOTEL EVA'로 운영했고 실시 기간은 2023년 4월 28일 금요일부터 7월 20일 목요일까지였다. 2023년 6월 20일 화요일 종료까지 1개월과 평일 한정 추가 특전 시작이 발표됐다. 파일럿 5명을 이미지한 5종 객실 중 선택할 수 있었고 오리지널 상품, 콜라보 칵테일, 웰컴 스위츠를 포함한 숙박 체험이었다.</p><h4>상세</h4><p>객실은 넓이별 3타입으로 요금은 1실당 서비스료·소비세 포함, 별도로 도쿄도 숙박세가 1박 1인 100엔 또는 200엔 부과됐고 각 타입 객실 수가 한정됐다. 엔트리(22~27㎡) 1박 38,200엔부터, 어드밴스(32㎡) 43,200엔부터, 애디셔널(43~60㎡) 55,400엔부터였다. 평일 한정으로 'EVANGELION KABUKICHO IMPACT' 오리지널 코스터 전 6종 중 랜덤 1종과 오리지널 캔배지 랜덤 1종을 추가로 증정했고 소진 시 종료였다. 판매는 TOKYU HOTELS 공식 사이트에서만 이뤄졌다. 문의 전화 03-6265-9220, 접수는 평일 9~18시였다. 이미지는 예시이며 플랜 내용은 예고 없이 변경될 수 있었다.</p><h4>관련 정보</h4><p>공식 기사: <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p><h4>2023-05-12｜에바 인포 공식 이벤트 리포트: 도큐 가부키초 타워 에반게리온 임팩트 철저 취재</h4><h4>개요</h4><p>에바 인포 공식 리포터 노로 히나가 2023년 5월 12일(금) 도큐 가부키초 타워의 에반게리온 가부키초 임팩트 취재 리포트를 발표했다. 지상 48층·지하 5층, 높이 약 225m이며 2층에는 콜라보 키 비주얼과 신주쿠 거리 전시가 있었다. 부지는 옛 신주쿠 밀라노좌로, 극장판 사도와 신생의 메인 상영관, Air/진심을 너에게 내부 촬영지, 신 에반게리온 0706 작전 회장이었다.</p><h4>상세</h4><p>호텔 그루브 신주쿠의 LIFE STYLE HOTEL EVA 객실은 이카리 신지, 아야나미 레이, 시키나미 아스카 랑그레이, 나기사 카오루, 마키나미 마리 일러스트리어스를 주제로 했고 체크인은 18층, 층에서는 재즈풍 에반게리온 음악이 흘렀다. 시라네 유탄포의 신규 일러스트가 객실과 숙박 특전에 쓰였으며 투숙객 수만큼 머그컵·어메니티 파우치·토트백·티셔츠 세트가 제공되고 룸카드는 가져갈 수 있었다. 웰컴 스위트(파일럿 마카롱)와 아침식사 박스는 초호기 로봇이 방까지 배달했고 도착 시 전화가 울렸다. 카오루 방 욕실에는 펜펜 실루엣, 세면대에는 일러스트와 꽃 장식이 있었다. 신지는 보라, 레이는 파랑, 아스카는 빨강, 마리는 분홍으로 초호기·영호기·2호기·8호기 색상이었다.</p><h4>관련 정보</h4><p>17층 JAM17 BAR에서는 투숙객에게 오리지널 콜라보 칵테일 또는 무알코올 칵테일 1잔이 무료였고 음료마다 한정 코스터가 무작위로 제공됐다. 비투숙객도 이용할 수 있었다. 콜라보 룸 숙박은 2023년 7월 20일(목)까지였고 객실 크기는 3종류였다.</p><p><a href=\"/news/eva-19555/\">에바 인포 공식 이벤트 리포트: 도큐 가부키초 타워 에반게리온 임팩트 철저 취재</a></p><h4>2023-04-27｜도큐 가부키초 타워 9층 'POST CREDIT'에서 4월 28일부터 오리지널 굿즈 판매</h4><h4>개요</h4><p>'에반게리온 가부키초 임팩트'가 2023년 4월 28일(금)부터 도큐 가부키초 타워에서 전개됐고 9층 기념품숍 'POST CREDIT'(109 시네마즈 프리미엄 신주쿠 9층, 영업시간 10:00~22:00)에서 가부키초 임팩트 및 라이프스타일 호텔 에바 오리지널 굿즈를 한정 판매했다. 일부 상품은 발매일이 달랐다.</p><h4>상세</h4><p>가부키초 임팩트 오리지널 굿즈: 티셔츠(M/L/XL), 포스트카드 세트(6종 1세트), TAG LIVE! LABEL 캔 음료(음료 2종·디자인 6종), 프레임 마그넷(6종, 2023년 5월 1일 발매 예정), 미니 타월(5종, 5월 중순 발매). 라이프스타일 호텔 에바 오리지널 굿즈(시라네 유탄포 신규 그림): 티셔츠(M/L/XL), 토트백, 아크릴 키홀더(5종 블라인드), 다이컷 씰 세트(6종 1세트).</p><h4>관련 정보</h4><p>구매자 특전: 도큐 가부키초 타워 내 대상 매장에서 합계 3,000엔(세금 포함) 이상 영수증 등을 9층 POST CREDIT에 가져가면 에반게리온 콜라보 캔 배지를 증정했고 소진 시 종료, 디자인은 선택할 수 없었다. 대상 매장은 1층 와규 특구, KABUKI BURGER & TACOS, ex..Flower shop & laboratory SHINJUKU, 스타벅스 커피, BON LUMIERE VIVA HOKKAIDO PROJECT, 2층 신주쿠 카부키 hall, 3층 namco TOKYO, 4층 THE TOKYO MATRIX, 5층 EXSION(하세가와 미노루 Lab., 덴신 HOLIC, PutON Cafe Italian Dining 카오루 KABUKI), 9층 POST CREDIT. 2023년 4월 28일(금)~5월 28일(일) 영수증이 대상이고 교환은 6월 4일(일)까지, 금액을 확인할 수 없는 영수증·구매 화면은 제외됐다.</p><p><a href=\"/news/eva-19440/\">도큐 가부키초 타워 9층 'POST CREDIT'에서 4월 28일부터 오리지널 굿즈 판매</a></p><h4>2023-03-03｜『에바 × 도큐 가부키초 타워』 호텔·극장 플랜 2023년 3월 8일부터 판매, 시라네 유탄포 파일럿 5명 일러스트와 숙박객 한정 굿즈 공개</h4><h4>개요</h4><p>에반게리온과 도큐 가부키초 타워가 연계한 EVANGELION KABUKICHO IMPACT가 2023년 4월 28일(금)부터 시작돼 타워 내 극장, 라이프스타일 호텔, 라이브홀, 영화관 등이 에반게리온 세계관으로 꾸며졌다. 호텔·극장 세트 플랜은 2023년 3월 8일(수)부터 일반 판매됐고 LIFESTYLE HOTEL EVA 홈페이지에서만 판매됐다.</p><h4>상세</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 객실 1개 층을 기간 한정 LIFESTYLE HOTEL EVA로 꾸며 파일럿 5명을 테마로 한 5종 객실, 오리지널 굿즈, 콜라보 메뉴, 스페셜 무비가 마련됐다. 시라네 유탄포가 새로 그린 파일럿 5명 일러스트도 공개됐고 숙박객 한정 선물 티셔츠, 머그컵, 토트백, 클리어 파우치는 선택한 객실 파일럿 디자인이었다. 시설 6층 극장 THEATER MILANO-Za에서 체크인 당일 「무대 에반게리온 비욘드」를 관람하는 S석 티켓 동시 예약 옵션(한정 보틀 포함, 수량 한정, 티켓값 별도)도 있었다.</p><h4>상세</h4><p>숙박 기간은 2023년 4월 28일(금)–7월 20일(목). 객실은 크기별 3타입으로 엔트리 22–27㎡ 1박 44,200엔부터, 어드밴스 32㎡ 49,400엔부터, 애디셔널 43–60㎡ 55,400엔부터였다. 각 타입 객실 수 한정, 1실 2명 기준 서비스료·소비세 포함. 객실·침대 타입은 파일럿과 크기별로 지정돼 선택할 수 없었고 3명 이상은 객실 크기에 따라 추가 요금, 도쿄도 숙박세 1인 1박 100엔 또는 200엔이 별도였다. 소진 시 종료, 이미지는 예시, 플랜 내용은 예고 없이 변경될 수 있었다. 문의 HOTEL GROOVE SHINJUKU 전화 03-6265-9220, 평일 9:00–18:00.</p><p><a href=\"/news/eva-18898/\">『에바 × 도큐 가부키초 타워』 호텔·극장 플랜 2023년 3월 8일부터 판매, 시라네 유탄포 파일럿 5명 일러스트와 숙박객 한정 굿즈 공개</a></p>",
+   "<h4>Resumen de la colaboración</h4><p>Hotel Groove Shinjuku, en Tokyu Kabukicho Tower, ofreció «LIFESTYLE HOTEL EVA» del 28 de abril al 20 de julio de 2023 dentro de EVANGELION KABUKICHO IMPACT, convirtiendo una planta en habitaciones de los cinco pilotos.</p><h4>Contenido y despliegue</h4><p>Había tipos Additional, Advance y Entry desde 51.000 yenes por noche para dos, con productos exclusivos de Yutanpo Shirane, dulces de bienvenida, bebidas, caja de desayuno y vídeo especial en la televisión.</p><h4>Notas del registro</h4><p>También se podía añadir una entrada S para la obra Evangelion Beyond en THEATER MILANO-Za el día de llegada.</p><h4>2023-06-20｜Último mes de habitaciones Eva × Tokyu Kabukicho Tower</h4><h4>Resumen</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (Tokyu Kabukicho Tower) convirtió una planta entera en LIFESTYLE HOTEL EVA por tiempo limitado, del viernes 28 de abril al jueves 20 de julio de 2023. El martes 20 de junio de 2023, a un mes del final, empezaron regalos extra solo entre semana. Había cinco diseños de habitación de los pilotos, con productos originales, cócteles de colaboración y dulces de bienvenida.</p><h4>Detalles</h4><p>Las habitaciones eran de tres tamaños, precio por habitación y noche con servicio e impuesto al consumo incluidos, más impuesto de alojamiento de Tokio de 100 o 200 yenes por persona y noche, con número limitado: Entry (22–27㎡) desde 38.200 yenes; Advance (32㎡) desde 43.200; Additional (43–60㎡) desde 55.400. Entre semana se regalaban además un posavasos original Evangelion Kabukicho Impact al azar (seis diseños) y una chapa original al azar, hasta agotar existencias. Los planes solo se vendían en la web de TOKYU HOTELS. Consultas: 03-6265-9220, laborables 9:00–18:00. Las imágenes eran ilustrativas y el contenido podía cambiar sin aviso.</p><h4>Relacionado</h4><p>Artículo oficial: <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p><h4>2023-05-12｜Informe oficial de EVA INFO: Evangelion Impact en Tokyu Kabukicho Tower, cobertura completa</h4><h4>Resumen</h4><p>Hina Noro, reportera oficial de EVA INFO, publicó el viernes 12 de mayo de 2023 una cobertura de Evangelion Kabukicho Impact en Tokyu Kabukicho Tower. La torre tiene 48 plantas sobre rasante y cinco subterráneas, unos 225 m; en la segunda planta estaban el visual principal y escenas de Shinjuku. El solar fue el Shinjuku Milano-za, cine principal de Death and Rebirth, lugar de rodaje interior de Air / The End of Evangelion y sede de la operación 0706 de Shin Evangelion.</p><h4>Detalles</h4><p>Las habitaciones LIFE STYLE HOTEL EVA de Hotel Groove Shinjuku, A Parkroyal Hotel, se basaban en Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa y Mari Makinami Illustrious, con registro en la planta 18 y música de Evangelion en clave de jazz. Las ilustraciones nuevas de Yutanpo Shirane decoraban las habitaciones y los regalos; cada huésped recibió taza, neceser, bolsa tote y camiseta, y podía llevarse la tarjeta al salir. Los dulces de bienvenida (macarons de cada piloto) y la caja de desayuno llegaban con un robot Unidad-01 que llamaba por teléfono al llegar. El baño de Kaworu tenía la silueta de Pen Pen y su ilustración con flores junto al lavabo; Shinji era morado, Rei azul, Asuka rojo y Mari rosa, como las Unidades 01, 00, 02 y 08.</p><h4>Relacionado</h4><p>En JAM17 BAR, planta 17, los huéspedes recibían gratis un cóctel o cóctel sin alcohol original, cada uno con posavasos limitado aleatorio; también podían entrar no huéspedes. Las estancias fueron hasta el jueves 20 de julio de 2023, con tres tamaños de habitación.</p><p><a href=\"/news/eva-19555/\">Informe oficial de EVA INFO: Evangelion Impact en Tokyu Kabukicho Tower, cobertura completa</a></p><h4>2023-04-27｜Post Credit, planta 9 de Tokyu Kabukicho Tower, vende productos desde el 28 de abril</h4><h4>Resumen</h4><p>Evangelion Kabukicho Impact comenzó en Tokyu Kabukicho Tower el viernes 28 de abril de 2023; la tienda de recuerdos POST CREDIT de la planta 9 (109 Cinemas Premium Shinjuku 9F, 10:00–22:00) vendió productos originales de Kabukicho Impact y Lifestyle Hotel Eva en edición limitada, algunos con fechas distintas.</p><h4>Detalles</h4><p>Productos originales Kabukicho Impact: camiseta (M/L/XL), set de postales (seis diseños en un set), bebidas en lata TAG LIVE! LABEL (dos bebidas, seis diseños), imanes con marco (seis diseños, previstos el 1 de mayo de 2023) y minitoallas (cinco diseños, mediados de mayo). Productos originales Lifestyle Hotel Eva, dibujo nuevo de Yutanpo Shirane: camiseta (M/L/XL), bolsa tote, llaveros acrílicos (cinco diseños ciegos) y set de pegatinas troqueladas (seis diseños en un set).</p><h4>Relacionado</h4><p>Bonus de compra: recibos por un total de 3.000 yenes o más, impuestos incluidos, en tiendas elegibles de Tokyu Kabukicho Tower podían llevarse a POST CREDIT (9F) por una chapa de colaboración Evangelion, hasta agotar existencias y sin elección de diseño. Tiendas elegibles: 1F Wagyu Tokku, KABUKI BURGER & TACOS, ex..Flower shop & laboratory SHINJUKU, Starbucks Coffee y BON LUMIERE VIVA HOKKAIDO PROJECT; 2F Shinjuku Kabuki Hall; 3F namco TOKYO; 4F THE TOKYO MATRIX; 5F EXSION (Minoru Hasegawa Lab., Tenshin HOLIC, PutON Cafe Italian Dining Kaoru KABUKI); y 9F POST CREDIT. Los recibos debían ser de compras del viernes 28 de abril al domingo 28 de mayo de 2023, con canje hasta el domingo 4 de junio; recibos o pantallas sin importe confirmable no valían.</p><p><a href=\"/news/eva-19440/\">Post Credit, planta 9 de Tokyu Kabukicho Tower, vende productos desde el 28 de abril</a></p><h4>2023-03-03｜Planes de hotel y teatro Evangelion × Tokyu Kabukicho Tower a la venta desde el 8 de marzo de 2023, con ilustraciones de cinco pilotos de Yutanpo Shirane y productos solo para huéspedes</h4><h4>Resumen</h4><p>EVANGELION KABUKICHO IMPACT, la colaboración de Evangelion con Tokyu Kabukicho Tower, comenzó el viernes 28 de abril de 2023, con el teatro, hotel lifestyle, sala en vivo, cine y otras instalaciones de la torre tematizados. Los planes hotel-teatro salieron a la venta general el miércoles 8 de marzo de 2023, solo en la web de LIFESTYLE HOTEL EVA.</p><h4>Detalles</h4><p>Una planta de habitaciones de HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel se convirtió por tiempo limitado en LIFESTYLE HOTEL EVA, con cinco tipos de habitación de los cinco pilotos, productos originales, menú de colaboración y película especial. Se revelaron las ilustraciones nuevas de los cinco pilotos de Yutanpo Shirane; los regalos solo para huéspedes —camiseta, taza, bolso tote y neceser transparente— usaban el diseño del piloto elegido. Una opción añadía entrada S para Evangelion Beyond en THEATER MILANO-Za, planta 6, el día de llegada, con botella limitada, cantidad limitada y entrada aparte.</p><h4>Detalles</h4><p>Estancias del viernes 28 de abril al jueves 20 de julio de 2023. Tres tamaños: Entry 22–27 m² desde 44.200 yenes por noche, Advance 32 m² desde 49.400, Additional 43–60 m² desde 55.400; cada tipo limitado, precio para dos por habitación con servicio e impuesto al consumo. Tipo de habitación y cama fijados por piloto y tamaño, sin elección; tres o más huéspedes con suplemento según tamaño; impuesto de alojamiento de Tokio de 100 o 200 yenes por persona y noche aparte. Hasta agotar, imágenes ilustrativas, contenido sujeto a cambio sin aviso. Consultas: HOTEL GROOVE SHINJUKU, tel. 03-6265-9220, laborables 9:00–18:00.</p><p><a href=\"/news/eva-18898/\">Planes de hotel y teatro Evangelion × Tokyu Kabukicho Tower a la venta desde el 8 de marzo de 2023, con ilustraciones de cinco pilotos de Yutanpo Shirane y productos solo para huéspedes</a></p>",
+   "<h4>Aperçu de la collaboration</h4><p>Hotel Groove Shinjuku, dans la Tokyu Kabukicho Tower, a proposé « LIFESTYLE HOTEL EVA » du 28 avril au 20 juillet 2023 dans le cadre d'EVANGELION KABUKICHO IMPACT, transformant un étage en chambres aux couleurs des cinq pilotes.</p><h4>Contenu et déploiement</h4><p>Trois types, Additional, Advance et Entry, dès 51 000 yens la nuit pour deux, avec produits exclusifs de Yutanpo Shirane, douceurs de bienvenue, boissons, coffret petit-déjeuner et vidéo spéciale sur la télévision.</p><h4>Notes du registre</h4><p>On pouvait ajouter un billet S pour la pièce Evangelion Beyond au THEATER MILANO-Za le jour d'arrivée.</p><h4>2023-06-20｜Dernier mois des chambres Eva × Tokyu Kabukicho Tower</h4><h4>Aperçu</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (Tokyu Kabukicho Tower) a transformé tout un étage en LIFESTYLE HOTEL EVA pour une durée limitée, du vendredi 28 avril au jeudi 20 juillet 2023. Le mardi 20 juin 2023, à un mois de la fin, des cadeaux supplémentaires réservés aux jours de semaine ont commencé. Cinq designs de chambres aux couleurs des pilotes étaient proposés, avec produits originaux, cocktails de collaboration et douceurs de bienvenue.</p><h4>Détails</h4><p>Les chambres existaient en trois tailles, prix par chambre et par nuit service et taxe de consommation inclus, plus taxe de séjour de Tokyo de 100 ou 200 yens par personne et par nuit, en nombre limité : Entry (22–27㎡) dès 38 200 yens ; Advance (32㎡) dès 43 200 ; Additional (43–60㎡) dès 55 400. En semaine, les clients recevaient en plus un dessous de verre original Evangelion Kabukicho Impact au hasard (six designs) et un badge original au hasard, jusqu'à épuisement. Les formules n'étaient vendues que sur le site TOKYU HOTELS. Renseignements : 03-6265-9220, en semaine 9h–18h. Images non contractuelles, contenu modifiable sans préavis.</p><h4>Liens</h4><p>Article officiel : <a href=\"https://www.eva-info.jp/19885\">EVA INFO JP</a>.</p><h4>2023-05-12｜Reportage officiel EVA INFO : Evangelion Impact à la Tokyu Kabukicho Tower, couverture complète</h4><h4>Aperçu</h4><p>Hina Noro, reporter officielle d'EVA INFO, a publié le vendredi 12 mai 2023 un reportage sur Evangelion Kabukicho Impact à la Tokyu Kabukicho Tower. La tour compte 48 étages et cinq sous-sols, environ 225 m ; le deuxième étage présentait le visuel principal et des décors de Shinjuku. Le site était l'ancien Shinjuku Milano-za, cinéma principal de Death and Rebirth, lieu de tournage intérieur d'Air / The End of Evangelion et lieu de l'opération 0706 de Shin Evangelion.</p><h4>Détails</h4><p>Les chambres LIFE STYLE HOTEL EVA de l'Hotel Groove Shinjuku, A Parkroyal Hotel, étaient dédiées à Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa et Mari Makinami Illustrious, enregistrement au 18e étage et musique Evangelion jazzy. Les illustrations inédites de Yutanpo Shirane ornaient chambres et cadeaux ; chaque client recevait mug, trousse, tote bag et T-shirt et pouvait garder la carte. Les douceurs de bienvenue (macarons des pilotes) et le coffret petit-déjeuner étaient livrés par un robot Unité-01 qui téléphonait à l'arrivée. La salle de bain de Kaworu portait la silhouette de Pen Pen, avec son illustration et des fleurs près du lavabo ; Shinji violet, Rei bleu, Asuka rouge, Mari rose, comme les Unités 01, 00, 02 et 08.</p><h4>Liens</h4><p>Au JAM17 BAR du 17e étage, un cocktail ou mocktail original était offert aux clients, avec dessous de verre limité aléatoire ; les non-clients pouvaient aussi y entrer. Les séjours ont duré jusqu'au jeudi 20 juillet 2023, avec trois tailles de chambre.</p><p><a href=\"/news/eva-19555/\">Reportage officiel EVA INFO : Evangelion Impact à la Tokyu Kabukicho Tower, couverture complète</a></p><h4>2023-04-27｜Post Credit, 9e étage de Tokyu Kabukicho Tower, vend des produits dès le 28 avril</h4><h4>Aperçu</h4><p>Evangelion Kabukicho Impact a débuté à Tokyu Kabukicho Tower le vendredi 28 avril 2023 ; la boutique de souvenirs POST CREDIT du 9e étage (109 Cinemas Premium Shinjuku 9F, 10h00–22h00) a vendu en édition limitée des produits originaux Kabukicho Impact et Lifestyle Hotel Eva, certains à des dates différentes.</p><h4>Détails</h4><p>Produits originaux Kabukicho Impact : T-shirt (M/L/XL), set de cartes postales (six modèles en un set), boissons en canette TAG LIVE! LABEL (deux boissons, six modèles), magnets cadre (six modèles, prévus le 1er mai 2023) et mini-serviettes (cinq modèles, mi-mai). Produits originaux Lifestyle Hotel Eva, dessin inédit de Yutanpo Shirane : T-shirt (M/L/XL), tote bag, porte-clés acryliques (cinq modèles aveugles) et set d'autocollants découpés (six modèles en un set).</p><h4>Liens</h4><p>Bonus acheteur : les reçus totalisant 3 000 yens ou plus TTC dans les boutiques éligibles de Tokyu Kabukicho Tower pouvaient être apportés à POST CREDIT (9F) contre un badge canette de collaboration Evangelion, dans la limite des stocks et sans choix du modèle. Boutiques éligibles : 1F Wagyu Tokku, KABUKI BURGER & TACOS, ex..Flower shop & laboratory SHINJUKU, Starbucks Coffee et BON LUMIERE VIVA HOKKAIDO PROJECT ; 2F Shinjuku Kabuki Hall ; 3F namco TOKYO ; 4F THE TOKYO MATRIX ; 5F EXSION (Minoru Hasegawa Lab., Tenshin HOLIC, PutON Cafe Italian Dining Kaoru KABUKI) ; et 9F POST CREDIT. Reçus d'achats du vendredi 28 avril au dimanche 28 mai 2023, échange jusqu'au dimanche 4 juin ; reçus ou écrans sans montant confirmable inéligibles.</p><p><a href=\"/news/eva-19440/\">Post Credit, 9e étage de Tokyu Kabukicho Tower, vend des produits dès le 28 avril</a></p><h4>2023-03-03｜Forfaits hôtel et théâtre Evangelion × Tokyu Kabukicho Tower en vente dès le 8 mars 2023, avec les illustrations des cinq pilotes par Yutanpo Shirane et des produits réservés aux clients</h4><h4>Aperçu</h4><p>EVANGELION KABUKICHO IMPACT, la collaboration Evangelion avec Tokyu Kabukicho Tower, a débuté le vendredi 28 avril 2023, le théâtre, l'hôtel lifestyle, la salle live, le cinéma et d'autres installations de la tour étant thématisés. Les forfaits hôtel-théâtre sont passés en vente générale le mercredi 8 mars 2023, uniquement sur le site LIFESTYLE HOTEL EVA.</p><h4>Détails</h4><p>Un étage de chambres de HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel est devenu pour une durée limitée LIFESTYLE HOTEL EVA, avec cinq types de chambres des cinq pilotes, produits originaux, menu de collaboration et film spécial. Les illustrations nouvelles des cinq pilotes par Yutanpo Shirane ont été dévoilées ; les cadeaux réservés aux clients — T-shirt, mug, tote bag et pochette transparente — reprenaient le pilote de la chambre choisie. Une option ajoutait un billet S pour Evangelion Beyond au THEATER MILANO-Za, 6e étage, le jour d'arrivée, avec bouteille limitée, quantité limitée et billet en supplément.</p><h4>Détails</h4><p>Séjours du vendredi 28 avril au jeudi 20 juillet 2023. Trois tailles : Entry 22–27 m² dès 44 200 yens la nuit, Advance 32 m² dès 49 400, Additional 43–60 m² dès 55 400 ; chaque type en nombre limité, prix pour deux par chambre service et taxe de consommation inclus. Type de chambre et de lit fixés par pilote et taille, sans choix ; trois clients ou plus avec supplément selon la taille ; taxe d'hébergement de Tokyo de 100 ou 200 yens par personne et nuit en sus. Jusqu'à épuisement, images illustratives, contenu modifiable sans préavis. Renseignements : HOTEL GROOVE SHINJUKU, tél. 03-6265-9220, jours ouvrés 9h00–18h00.</p><p><a href=\"/news/eva-18898/\">Forfaits hôtel et théâtre Evangelion × Tokyu Kabukicho Tower en vente dès le 8 mars 2023, avec les illustrations des cinq pilotes par Yutanpo Shirane et des produits réservés aux clients</a></p>"
+  ],
+  "alt": [
+   "Hotel Groove Shinjuku EVA 主題房住宿計劃（2023） — 相關圖片",
+   "Hotel Groove Shinjuku EVA 主題房住宿計劃（2023） — 相關圖片",
+   "Hotel Groove Shinjuku EVA 主题房住宿计划（2023） — 相关图片",
+   "Hotel Groove Shinjuku EVA collaboration rooms (2023) — related image",
+   "HOTEL GROOVE SHINJUKU エヴァコラボルーム宿泊プラン（2023） — 関連画像",
+   "Hotel Groove Shinjuku EVA 테마룸 숙박 플랜（2023） — 관련 이미지",
+   "Habitaciones EVA del Hotel Groove Shinjuku (2023) — imagen relacionada",
+   "Chambres EVA du Hotel Groove Shinjuku (2023) — image associée"
+  ],
+  "gal1": [
+   "「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日起於東急歌舞伎町塔舉行",
+   "「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日起於東急歌舞伎町塔舉行",
+   "「EVANGELION KABUKICHO IMPACT」2023 年 4 月 28 日起于东急歌舞伎町塔举行",
+   "EVANGELION KABUKICHO IMPACT at Tokyu Kabukicho Tower from 28 April 2023",
+   "「EVANGELION KABUKICHO IMPACT」2023年4月28日から東急歌舞伎町タワーで開催",
+   "「EVANGELION KABUKICHO IMPACT」2023년 4월 28일부터 도큐 가부키초 타워에서 개최",
+   "EVANGELION KABUKICHO IMPACT en la Tokyu Kabukicho Tower desde el 28 de abril de 2023",
+   "EVANGELION KABUKICHO IMPACT à la Tokyu Kabukicho Tower dès le 28 avril 2023"
+  ],
+  "gal2": [
+   "Sidi Larbi Cherkaoui 肖像",
+   "Sidi Larbi Cherkaoui 肖像",
+   "Sidi Larbi Cherkaoui 肖像",
+   "Portrait of Sidi Larbi Cherkaoui",
+   "シディ・ラルビ・シェルカウイの肖像",
+   "시디 라르비 셰르카위의 초상",
+   "Retrato de Sidi Larbi Cherkaoui",
+   "Portrait de Sidi Larbi Cherkaoui"
+  ],
+  "gal3": [
+   "LIFESTYLE HOTEL EVA 主視覺",
+   "LIFESTYLE HOTEL EVA 主視覺",
+   "LIFESTYLE HOTEL EVA 主视觉",
+   "LIFESTYLE HOTEL EVA key visual",
+   "LIFESTYLE HOTEL EVA キービジュアル",
+   "LIFESTYLE HOTEL EVA 키 비주얼",
+   "Imagen principal de LIFESTYLE HOTEL EVA",
+   "Visuel principal de LIFESTYLE HOTEL EVA"
+  ],
+  "gal4": [
+   "五名駕駛員設定圖",
+   "五名駕駛員設定圖",
+   "五名驾驶员设定图",
+   "The five pilots",
+   "パイロット5名",
+   "파일럿 5명",
+   "Los cinco pilotos",
+   "Les cinq pilotes"
+  ],
+  "gal5": [
+   "《新·福音戰士劇場版》海報",
+   "《新·福音戰士劇場版》海報",
+   "《新·福音战士剧场版》海报",
+   "Shin Evangelion poster",
+   "シン・エヴァンゲリオン劇場版ポスター",
+   "신 에반게리온 극장판 포스터",
+   "Cartel de Shin Evangelion",
+   "Affiche de Shin Evangelion"
+  ],
+  "gal6": [
+   "高橋洋子肖像",
+   "高橋洋子肖像",
+   "高桥洋子肖像",
+   "Portrait of Yoko Takahashi",
+   "高橋洋子の肖像",
+   "다카하시 요코의 초상",
+   "Retrato de Yoko Takahashi",
+   "Portrait de Yoko Takahashi"
+  ],
+  "gal7": [
+   "LIFESTYLE HOTEL EVA 平日限定特典開始主視覺，客房與窗外新宿景色",
+   "LIFESTYLE HOTEL EVA 平日限定特典開始主視覺，客房與窗外新宿景色",
+   "LIFESTYLE HOTEL EVA 平日限定特典开始主视觉，客房与窗外新宿景色",
+   "LIFESTYLE HOTEL EVA weekday-only bonus key visual, room and Shinjuku view",
+   "LIFESTYLE HOTEL EVA 平日限定特典開始キービジュアル、客室と新宿の眺め",
+   "LIFESTYLE HOTEL EVA 평일 한정 특전 시작 키 비주얼, 객실과 신주쿠 전망",
+   "Imagen principal del extra entre semana de LIFESTYLE HOTEL EVA, habitación y vista de Shinjuku",
+   "Visuel principal du bonus en semaine LIFESTYLE HOTEL EVA, chambre et vue sur Shinjuku"
+  ],
+  "gal8": [
+   "住宿原創商品：T 恤、托特袋、杯墊與襟章",
+   "住宿原創商品：T 恤、托特袋、杯墊與襟章",
+   "住宿原创商品：T 恤、托特袋、杯垫与襟章",
+   "Stay goods: T-shirt, tote bag, coasters and badges",
+   "宿泊グッズ：Tシャツ、トートバッグ、コースター、缶バッチ",
+   "숙박 상품: 티셔츠, 토트백, 코스터, 캔배지",
+   "Productos de la estancia: camiseta, bolsa, posavasos y chapas",
+   "Produits du séjour : t-shirt, tote bag, dessous de verre et badges"
+  ],
+  "gal9": [
+   "平日限定杯墊全 6 款與襟章特寫",
+   "平日限定杯墊全 6 款與襟章特寫",
+   "平日限定杯垫全 6 款与襟章特写",
+   "Close-up of six weekday coasters and a badge",
+   "平日限定コースター全6種と缶バッチのアップ",
+   "평일 한정 코스터 전 6종과 캔배지 클로즈업",
+   "Primer plano de seis posavasos entre semana y una chapa",
+   "Gros plan sur six dessous de verre de semaine et un badge"
+  ],
+  "gal10": [
+   "走廊上的初號機配色服務機械人",
+   "走廊上的初號機配色服務機械人",
+   "走廊上的初号机配色服务机械人",
+   "Unit-01-coloured service robot in the corridor",
+   "廊下の初号機カラーのサービスロボット",
+   "복도의 초호기 컬러 서비스 로봇",
+   "Robot de servicio colores Unidad-01 en el pasillo",
+   "Robot de service aux couleurs de l'Unité-01 dans le couloir"
+  ],
+  "gal11": [
+   "聯動雞尾酒與角色杯墊",
+   "聯動雞尾酒與角色杯墊",
+   "联动鸡尾酒与角色杯垫",
+   "Collaboration cocktails and character coasters",
+   "コラボカクテルとキャラクターコースター",
+   "콜라보 칵테일과 캐릭터 코스터",
+   "Cócteles de colaboración y posavasos de personajes",
+   "Cocktails de collaboration et dessous de verre des personnages"
+  ],
+  "gal12": [
+   "駕駛員主題客房內部",
+   "駕駛員主題客房內部",
+   "驾驶员主题客房内部",
+   "Interior of a pilot-themed guestroom",
+   "パイロットテーマ客室の内部",
+   "파일럿 테마 객실 내부",
+   "Interior de habitación temática de piloto",
+   "Intérieur d'une chambre à thème pilote"
+  ],
+  "gal13": [
+   "浴室洗手台與溫泉企鵝剪影",
+   "浴室洗手台與溫泉企鵝剪影",
+   "浴室洗手台与温泉企鹅剪影",
+   "Bathroom vanity with Pen Pen silhouette",
+   "洗面台とペンペンのシルエット",
+   "욕실 세면대와 펜펜 실루엣",
+   "Lavabo con silueta de Pen Pen",
+   "Vasque de salle de bain avec silhouette de Pen Pen"
+  ],
+  "gal14": [
+   "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 報告主圖",
+   "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 報告主圖",
+   "EVA INFO 官方活动报告：东急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 报告主图",
+   "EVA INFO official report main image: Evangelion Kabukicho Impact at Tokyu Kabukicho Tower",
+   "EVA INFO公式レポート：東急歌舞伎町タワー EVANGELION KABUKICHO IMPACT メイン画像",
+   "EVA INFO 공식 리포트: 도큐 가부키초 타워 EVANGELION KABUKICHO IMPACT 대표 이미지",
+   "Imagen principal del informe oficial de EVA INFO: Evangelion Kabukicho Impact en Tokyu Kabukicho Tower",
+   "Image principale du rapport officiel EVA INFO : Evangelion Kabukicho Impact à la Tokyu Kabukicho Tower"
+  ],
+  "gal15": [
+   "東急歌舞伎町塔外觀",
+   "東急歌舞伎町塔外觀",
+   "东急歌舞伎町塔外观",
+   "Tokyu Kabukicho Tower exterior",
+   "東急歌舞伎町タワー外観",
+   "도큐 가부키초 타워 외관",
+   "Exterior de Tokyu Kabukicho Tower",
+   "Extérieur de la Tokyu Kabukicho Tower"
+  ],
+  "gal16": [
+   "2 樓聯動主視覺展示",
+   "2 樓聯動主視覺展示",
+   "2 楼联动主视觉展示",
+   "Second-floor collaboration key visual display",
+   "2階コラボキービジュアル展示",
+   "2층 콜라보 키 비주얼 전시",
+   "Visual de colaboración en la segunda planta",
+   "Visuel de collaboration au deuxième étage"
+  ],
+  "gal17": [
+   "新宿街景聯動展示牆",
+   "新宿街景聯動展示牆",
+   "新宿街景联动展示墙",
+   "Shinjuku streetscape collaboration display wall",
+   "新宿街並みコラボ展示壁",
+   "신주쿠 거리 콜라보 전시벽",
+   "Muro expositivo de Shinjuku",
+   "Mur d'exposition Shinjuku"
+  ],
+  "gal18": [
+   "記者與新宿街景展示合照",
+   "記者與新宿街景展示合照",
+   "记者与新宿街景展示合照",
+   "Reporter posing with the Shinjuku streetscape display",
+   "新宿街並み展示とレポーター",
+   "신주쿠 거리 전시와 리포터",
+   "Reportera junto a la escena de Shinjuku",
+   "Reporter devant le décor de Shinjuku"
+  ],
+  "gal19": [
+   "18 樓酒店櫃台辦理入住",
+   "18 樓酒店櫃台辦理入住",
+   "18 楼酒店柜台办理入住",
+   "Check-in at the 18th-floor hotel desk",
+   "18階ホテルフロントでチェックイン",
+   "18층 호텔 데스크 체크인",
+   "Registro en la planta 18",
+   "Enregistrement au 18e étage"
+  ],
+  "gal20": [
+   "LIFE STYLE HOTEL EVA 霓虹燈牌與記者",
+   "LIFE STYLE HOTEL EVA 霓虹燈牌與記者",
+   "LIFE STYLE HOTEL EVA 霓虹灯牌与记者",
+   "LIFE STYLE HOTEL EVA neon sign with reporter",
+   "LIFE STYLE HOTEL EVAネオンとレポーター",
+   "LIFE STYLE HOTEL EVA 네온과 리포터",
+   "Neón LIFE STYLE HOTEL EVA con la reportera",
+   "Néon LIFE STYLE HOTEL EVA avec la reporter"
+  ],
+  "gal21": [
+   "渚薰主題客房",
+   "渚薰主題客房",
+   "渚薰主题客房",
+   "Kaworu Nagisa themed room",
+   "渚カヲルルーム",
+   "나기사 카오루 룸",
+   "Habitación de Kaworu Nagisa",
+   "Chambre Kaworu Nagisa"
+  ],
+  "gal22": [
+   "浴室 Pen Pen 剪影",
+   "浴室 Pen Pen 剪影",
+   "浴室 Pen Pen 剪影",
+   "Pen Pen silhouette in the bathroom",
+   "バスルームのペンペンシルエット",
+   "욕실 펜펜 실루엣",
+   "Silueta de Pen Pen en el baño",
+   "Silhouette de Pen Pen dans la salle de bain"
+  ],
+  "gal23": [
+   "洗手台與薰插圖花飾",
+   "洗手台與薰插圖花飾",
+   "洗手台与薰插图花饰",
+   "Sink with Kaworu illustration and flowers",
+   "洗面所とカヲルイラスト・花飾り",
+   "세면대와 카오루 일러스트·꽃",
+   "Lavabo con ilustración de Kaworu y flores",
+   "Lavabo, illustration de Kaworu et fleurs"
+  ],
+  "gal24": [
+   "明日香畫作與住宿特典 T 恤",
+   "明日香畫作與住宿特典 T 恤",
+   "明日香画作与住宿特典 T 恤",
+   "Asuka artwork and stay-gift T-shirt",
+   "アスカ画と宿泊特典Tシャツ",
+   "아스카 그림과 숙박 특전 티셔츠",
+   "Obra de Asuka y camiseta de regalo",
+   "Œuvre Asuka et T-shirt cadeau"
+  ],
+  "gal25": [
+   "住宿特典馬克杯、托特包與 T 恤",
+   "住宿特典馬克杯、托特包與 T 恤",
+   "住宿特典马克杯、托特包与 T 恤",
+   "Stay gifts: mug, tote bag and T-shirts",
+   "宿泊特典マグカップ・トートバッグ・Tシャツ",
+   "숙박 특전 머그컵·토트백·티셔츠",
+   "Regalos: taza, tote y camisetas",
+   "Cadeaux : mug, tote bag et T-shirts"
+  ],
+  "gal26": [
+   "迎賓馬卡龍與早餐盒",
+   "迎賓馬卡龍與早餐盒",
+   "迎宾马卡龙与早餐盒",
+   "Welcome macarons and breakfast box",
+   "ウェルカムマカロンと朝食BOX",
+   "웰컴 마카롱과 아침식사 박스",
+   "Macarons de bienvenida y caja de desayuno",
+   "Macarons de bienvenue et coffret petit-déjeuner"
+  ],
+  "gal27": [
+   "初號機送餐機械人在走廊",
+   "初號機送餐機械人在走廊",
+   "初号机送餐机械人在走廊",
+   "Unit-01 delivery robot in the corridor",
+   "廊下の初号機配達ロボット",
+   "복도의 초호기 배달 로봇",
+   "Robot Unidad-01 en el pasillo",
+   "Robot Unité-01 dans le couloir"
+  ],
+  "gal28": [
+   "初號機機械人到達房門",
+   "初號機機械人到達房門",
+   "初号机机械人到达房门",
+   "Unit-01 robot arriving at the room door",
+   "部屋のドアに着く初号機ロボット",
+   "방 문에 도착한 초호기 로봇",
+   "Robot Unidad-01 en la puerta",
+   "Robot Unité-01 à la porte"
+  ],
+  "gal29": [
+   "窗邊享用聯動餐點",
+   "窗邊享用聯動餐點",
+   "窗边享用联动餐点",
+   "Enjoying the collaboration food by the window",
+   "窓辺でコラボメニュー",
+   "창가에서 콜라보 메뉴",
+   "Comida de colaboración junto a la ventana",
+   "Repas de collaboration près de la fenêtre"
+  ],
+  "gal30": [
+   "碇真嗣主題客房",
+   "碇真嗣主題客房",
+   "碇真嗣主题客房",
+   "Shinji Ikari themed room",
+   "碇シンジルーム",
+   "이카리 신지 룸",
+   "Habitación de Shinji Ikari",
+   "Chambre Shinji Ikari"
+  ],
+  "gal31": [
+   "綾波麗主題客房",
+   "綾波麗主題客房",
+   "绫波丽主题客房",
+   "Rei Ayanami themed room",
+   "綾波レイルーム",
+   "아야나미 레이 룸",
+   "Habitación de Rei Ayanami",
+   "Chambre Rei Ayanami"
+  ],
+  "gal32": [
+   "明日香主題客房",
+   "明日香主題客房",
+   "明日香主题客房",
+   "Asuka themed room",
+   "アスカルーム",
+   "아스카 룸",
+   "Habitación de Asuka",
+   "Chambre Asuka"
+  ],
+  "gal33": [
+   "真希波・真理主題客房",
+   "真希波・真理主題客房",
+   "真希波・真理主题客房",
+   "Mari Makinami themed room",
+   "真希波・マリルーム",
+   "마키나미 마리 룸",
+   "Habitación de Mari Makinami",
+   "Chambre Mari Makinami"
+  ],
+  "gal34": [
+   "客房夜景氛圍",
+   "客房夜景氛圍",
+   "客房夜景氛围",
+   "Collaboration room at night",
+   "客室の夜景",
+   "객실 야경 분위기",
+   "Habitación de noche",
+   "Chambre de nuit"
+  ],
+  "gal35": [
+   "JAM17 BAR 聯動飲品與限定杯墊",
+   "JAM17 BAR 聯動飲品與限定杯墊",
+   "JAM17 BAR 联动饮品与限定杯垫",
+   "JAM17 BAR collaboration drinks and limited coasters",
+   "JAM17 BARコラボドリンクと限定コースター",
+   "JAM17 BAR 콜라보 음료와 한정 코스터",
+   "Bebidas y posavasos de JAM17 BAR",
+   "Boissons et dessous de verre JAM17 BAR"
+  ],
+  "gal36": [
+   "記者在 JAM17 BAR",
+   "記者在 JAM17 BAR",
+   "记者在 JAM17 BAR",
+   "Reporter at JAM17 BAR",
+   "JAM17 BARのレポーター",
+   "JAM17 BAR의 리포터",
+   "Reportera en JAM17 BAR",
+   "Reporter au JAM17 BAR"
+  ],
+  "gal37": [
+   "東急歌舞伎町 Tower 9 樓 POST CREDIT 合作及酒店原創商品宣傳圖",
+   "東急歌舞伎町 Tower 9 樓 POST CREDIT 合作及酒店原創商品宣傳圖",
+   "东急歌舞伎町 Tower 9 楼 POST CREDIT 合作及酒店原创商品宣传图",
+   "Collaboration and hotel goods at Post Credit, Tokyu Kabukicho Tower 9F",
+   "東急歌舞伎町タワー9階 POST CREDIT コラボ・ホテルオリジナルグッズ",
+   "도큐 가부키초 타워 9층 POST CREDIT 협업 및 호텔 오리지널 상품",
+   "Productos de la colaboración y del hotel en Post Credit, Tokyu Kabukicho Tower 9F",
+   "Produits de la collaboration et de l’hôtel au Post Credit, Tokyu Kabukicho Tower 9F"
+  ],
+  "gal38": [
+   "KABUKICHO IMPACT 商品：T 恤、明信片、磁石、迷你毛巾",
+   "KABUKICHO IMPACT 商品：T 恤、明信片、磁石、迷你毛巾",
+   "KABUKICHO IMPACT 商品：T 恤、明信片、磁石、迷你毛巾",
+   "Kabukicho Impact goods: T-shirt, postcards, magnets, mini towels",
+   "KABUKICHO IMPACTグッズ：Tシャツ、ポストカード、マグネット、ミニタオル",
+   "가부키초 임팩트 굿즈: 티셔츠, 포스트카드, 마그넷, 미니 타월",
+   "Productos Kabukicho Impact: camiseta, postales, imanes, minitoallas",
+   "Produits Kabukicho Impact : T-shirt, cartes postales, magnets, mini-serviettes"
+  ],
+  "gal39": [
+   "LIFE STYLE HOTEL EVA 商品：T 恤、托特包、鑰匙圈、貼紙",
+   "LIFE STYLE HOTEL EVA 商品：T 恤、托特包、鑰匙圈、貼紙",
+   "LIFE STYLE HOTEL EVA 商品：T 恤、托特包、钥匙圈、贴纸",
+   "Lifestyle Hotel Eva goods: T-shirt, tote bag, keyholders, stickers",
+   "LIFE STYLE HOTEL EVAグッズ：Tシャツ、トートバッグ、キーホルダー、シール",
+   "라이프스타일 호텔 에바 굿즈: 티셔츠, 토트백, 키홀더, 씰",
+   "Productos Lifestyle Hotel Eva: camiseta, tote, llaveros, pegatinas",
+   "Produits Lifestyle Hotel Eva : T-shirt, tote bag, porte-clés, autocollants"
+  ],
+  "gal40": [
+   "POST CREDIT 店內",
+   "POST CREDIT 店內",
+   "POST CREDIT 店内",
+   "POST CREDIT shop interior",
+   "POST CREDIT店内",
+   "POST CREDIT 매장 내부",
+   "Interior de la tienda POST CREDIT",
+   "Intérieur de la boutique POST CREDIT"
+  ],
+  "gal41": [
+   "白根ゆたんぽ 5 名駕駛員插圖與 LIFESTYLE HOTEL EVA 標誌",
+   "白根ゆたんぽ 5 名駕駛員插圖與 LIFESTYLE HOTEL EVA 標誌",
+   "白根ゆたんぽ 5 名驾驶员插图与 LIFESTYLE HOTEL EVA 标志",
+   "Yutanpo Shirane five-pilot illustrations and LIFESTYLE HOTEL EVA logo",
+   "白根ゆたんぽの5パイロットイラストとLIFESTYLE HOTEL EVAロゴ",
+   "시라네 유탄포 파일럿 5명 일러스트와 LIFESTYLE HOTEL EVA 로고",
+   "Ilustraciones de cinco pilotos de Yutanpo Shirane y logotipo LIFESTYLE HOTEL EVA",
+   "Illustrations des cinq pilotes par Yutanpo Shirane et logo LIFESTYLE HOTEL EVA"
+  ],
+  "gal42": [
+   "LIFESTYLE HOTEL EVA 聯動客房",
+   "LIFESTYLE HOTEL EVA 聯動客房",
+   "LIFESTYLE HOTEL EVA 联动客房",
+   "LIFESTYLE HOTEL EVA collaboration room",
+   "LIFESTYLE HOTEL EVAコラボレーションルーム",
+   "LIFESTYLE HOTEL EVA 콜라보 객실",
+   "Habitación de colaboración LIFESTYLE HOTEL EVA",
+   "Chambre de collaboration LIFESTYLE HOTEL EVA"
+  ],
+  "gal43": [
+   "窗邊聯動餐盒與飲品",
+   "窗邊聯動餐盒與飲品",
+   "窗边联动餐盒与饮品",
+   "Collaboration meal box and drink by the window",
+   "窓辺のコラボレーションメニュー",
+   "창가 콜라보 메뉴 상자와 음료",
+   "Caja de menú de colaboración y bebida junto a la ventana",
+   "Boîte repas de collaboration et boisson près de la fenêtre"
+  ],
+  "gal44": [
+   "住客限定手提袋（明日香設計）",
+   "住客限定手提袋（明日香設計）",
+   "住客限定手提袋（明日香设计）",
+   "Guest-only tote bag (Asuka design)",
+   "宿泊者限定トートバッグ（アスカデザイン）",
+   "숙박객 한정 토트백(아스카 디자인)",
+   "Bolso tote solo para huéspedes (diseño Asuka)",
+   "Tote bag réservé aux clients (design Asuka)"
+  ],
+  "gal45": [
+   "住客限定馬克杯（麗設計）",
+   "住客限定馬克杯（麗設計）",
+   "住客限定马克杯（丽设计）",
+   "Guest-only mug (Rei design)",
+   "宿泊者限定マグカップ（レイデザイン）",
+   "숙박객 한정 머그컵(레이 디자인)",
+   "Taza solo para huéspedes (diseño Rei)",
+   "Mug réservé aux clients (design Rei)"
+  ],
+  "gal46": [
+   "《舞台・エヴァンゲリオン ビヨンド》演員照片",
+   "《舞台・エヴァンゲリオン ビヨンド》演員照片",
+   "《舞台・エヴァンゲリオン ビヨンド》演员照片",
+   "Evangelion Beyond stage cast photos",
+   "「舞台・エヴァンゲリオン ビヨンド」出演者写真",
+   "「무대 에반게리온 비욘드」 출연자 사진",
+   "Fotos del reparto de Evangelion Beyond",
+   "Photos de la distribution d'Evangelion Beyond"
+  ],
+  "gal47": [
+   "限定水瓶（麗設計）",
+   "限定水瓶（麗設計）",
+   "限定水瓶（丽设计）",
+   "Limited bottle (Rei design)",
+   "限定ボトル（レイデザイン）",
+   "한정 보틀(레이 디자인)",
+   "Botella limitada (diseño Rei)",
+   "Bouteille limitée (design Rei)"
+  ],
+  "gal48": [
+   "東急歌舞伎町塔設施效果圖：吧台空間",
+   "東急歌舞伎町塔設施效果圖：吧台空間",
+   "东急歌舞伎町塔设施效果图：吧台空间",
+   "Tokyu Kabukicho Tower facility rendering: bar space",
+   "東急歌舞伎町タワー施設イメージ：バー空間",
+   "도큐 가부키초 타워 시설 이미지: 바 공간",
+   "Render de instalación de Tokyu Kabukicho Tower: espacio bar",
+   "Rendu d'installation Tokyu Kabukicho Tower : espace bar"
+  ],
+  "gal49": [
+   "東急歌舞伎町塔設施效果圖：JAM17 露台",
+   "東急歌舞伎町塔設施效果圖：JAM17 露台",
+   "东急歌舞伎町塔设施效果图：JAM17 露台",
+   "Tokyu Kabukicho Tower facility rendering: JAM17 terrace",
+   "東急歌舞伎町タワー施設イメージ：JAM17テラス",
+   "도큐 가부키초 타워 시설 이미지: JAM17 테라스",
+   "Render de instalación de Tokyu Kabukicho Tower: terraza JAM17",
+   "Rendu d'installation Tokyu Kabukicho Tower : terrasse JAM17"
+  ]
+ },
+ "extraCloseDiv": false,
+ "publishedAt": "2022-11-02",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2023-04-28",
+  "end": "2023-07-20"
+ },
+ "related": [
+  "news:eva-18071",
+  "news:eva-19885",
+  "news:eva-19555",
+  "news:eva-19440",
+  "news:eva-18898"
+ ],
+ "coverage": {
+  "sourceImages": 50,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-21"
 }
