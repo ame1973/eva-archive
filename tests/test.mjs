@@ -92,6 +92,14 @@ const walk = (dir, rel) => {
 walk(D, '');
 await verifyPages(D, LANGS);
 for (const lang of LANGS) {
+  const manifest = JSON.parse(read(prefix(lang) + 'manifest.webmanifest'));
+  assert.equal(manifest.lang, lang);
+  assert.equal(manifest.start_url, '/' + prefix(lang));
+  assert(manifest.shortcuts.every(({ url }) => url.startsWith(manifest.start_url) && exists(url + 'index.html')));
+  for (const shot of manifest.screenshots) {
+    const metadata = await sharp(path.join(D, shot.src)).metadata();
+    assert.equal(metadata.width + 'x' + metadata.height, shot.sizes);
+  }
   const styles = read(prefix(lang) + 'index.html');
   assert.equal(styles.includes('/_astro/shippori.'), ['zh-Hant', 'zh-Hans', 'ja', 'ko'].includes(lang));
   assert.equal(styles.includes('/_astro/notoserifkr.'), lang === 'ko');

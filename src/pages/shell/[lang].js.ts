@@ -5,7 +5,7 @@
  * page ships only its own language.
  */
 import type { APIRoute, GetStaticPaths } from 'astro';
-import { LANGS, pickLang, type Lang } from '../../../lib/locale';
+import { LANGS, localizedPath, pickLang, type Lang } from '../../../lib/locale';
 import {
   SIDE_LABELS,
   sectionName,
@@ -81,8 +81,9 @@ export const GET: APIRoute = ({ params }) => {
        pages. Fonts are self-hosted subsets in the site CSS, so no
        font stylesheet is injected. */
     'var headLinks=[["icon","/favicon.ico"],' +
-    '["apple-touch-icon","/apple-touch-icon.png"],' +
-    '["manifest","/manifest.webmanifest"]];' +
+    '["apple-touch-icon","/apple-touch-icon.png"]];' +
+    'if(!document.querySelector("link[rel=manifest]"))headLinks.push(["manifest",' +
+    JSON.stringify(localizedPath('/manifest.webmanifest', lang)) + ']);' +
     'headLinks.forEach(function(pair){var link=document.createElement("link");' +
     'link.rel=pair[0];link.href=pair[1];document.head.appendChild(link);});' +
     'var theme=document.createElement("meta");theme.name="theme-color";' +

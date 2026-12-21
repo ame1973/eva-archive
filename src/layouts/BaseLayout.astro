@@ -18,7 +18,7 @@
  * beacon is injected by the client runtime on slim pages.
  */
 import SiteShell from '../components/SiteShell.astro';
-import type { Lang } from '../../lib/locale';
+import { localizedPath, type Lang } from '../../lib/locale';
 import { absoluteUrl } from '../../lib/seo';
 import { BUILD_TIME, type EvaMetadata } from '../../lib/metadata';
 import { PREFERENCES_INIT } from '../lib/prefs';
@@ -135,6 +135,7 @@ const jsonLdText = (data: object) =>
         </Fragment>
       )
     }
+    <link rel="manifest" href={localizedPath('/manifest.webmanifest', lang)} />
     <link rel="canonical" href={canonical} />
     {
       alternates.map(([hreflang, href]) => (
@@ -172,7 +173,6 @@ const jsonLdText = (data: object) =>
           <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
           <link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16" />
           <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-          <link rel="manifest" href="/manifest.webmanifest" />
         </Fragment>
       )
     }
