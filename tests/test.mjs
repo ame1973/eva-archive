@@ -44,15 +44,18 @@ const slugs = JSON.parse(fs.readFileSync('data/slugs.json', 'utf8'));
 const newsCount = fs
   .readdirSync('data/news')
   .filter((f) => f.endsWith('.json')).length;
-const collabCount = fs
+const collabRecords = fs
   .readdirSync('data/collab')
-  .filter((f) => f.endsWith('.json')).length;
+  .filter((f) => f.endsWith('.json'))
+  .map((f) => JSON.parse(fs.readFileSync(path.join('data/collab', f), 'utf8')));
+// Old game features retain detail URLs but no longer appear in lists.
+const listedCollabs = collabRecords.filter((r) => !r.gameArchive);
 const NEWS_PAGES = Math.ceil(newsCount / 30);
 /* Detail counts: news/collab from record files; the other sections
    are extracted from content partials and mirrored in slugs.json. */
 const DETAIL_COUNTS = {
   news: newsCount,
-  collab: collabCount,
+  collab: collabRecords.length,
   codex: Object.keys(slugs.codex).length,
   impact: Object.keys(slugs.impact).length,
   scenes: Object.keys(slugs.scenes).length,
@@ -588,14 +591,8 @@ ok(
   sidePool.length <= 6,
   'side pool collab is latest-only, not every record',
 );
-const latestCollabDates = fs
-  .readdirSync('data/collab')
-  .filter((f) => f.endsWith('.json'))
-  .map(
-    (f) =>
-      JSON.parse(fs.readFileSync(path.join('data/collab', f), 'utf8'))
-        .publishedAt,
-  )
+const latestCollabDates = listedCollabs
+  .map((r) => r.publishedAt)
   .filter(Boolean)
   .sort()
   .reverse()
@@ -634,7 +631,6 @@ ok(
       .filter((f) => f.endsWith('.json'))
       .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
   const newsRecords = readRecords('data/news');
-  const collabRecords = readRecords('data/collab');
   const impactMeta = JSON.parse(
     fs.readFileSync('data/impact-meta.json', 'utf8'),
   );
@@ -1049,10 +1045,8 @@ for (const lang of LANGS) {
 /* ---- collab category pagination + related links ---- */
 {
   const cats = ['brands', 'fashion', 'games', 'travel', 'products', 'events'];
-  const collabIds = fs.readdirSync('data/collab').filter((f) => f.endsWith('.json'));
   const byCat = {};
-  for (const f of collabIds) {
-    const r = JSON.parse(fs.readFileSync(`data/collab/${f}`, 'utf8'));
+  for (const r of listedCollabs) {
     (byCat[r.category] ??= []).push(r.id);
   }
   const reachable = new Set();
@@ -1071,10 +1065,7 @@ for (const lang of LANGS) {
     }
   }
   const expected = new Set(
-    collabIds.map((f) => {
-      const id = f.replace(/\.json$/, '');
-      return slugs.collab[id] ?? id;
-    }),
+    listedCollabs.map(({ id }) => slugs.collab[id] ?? id),
   );
   ok(
     reachable.size === expected.size &&
@@ -1404,9 +1395,9 @@ for (const lang of LANGS) {
     ...JSON.parse(read('data/list/collab/en/manifest.json')),
   };
   const collabItems = JSON.parse(read('data/list/collab/en/items.json'));
-  ok(collabItems.length === collabCount, 'collab items stored once');
+  ok(collabItems.length === listedCollabs.length, 'collab items stored once');
   ok(
-    collabManifest.filters['all-all'].length === collabCount &&
+    collabManifest.filters['all-all'].length === listedCollabs.length &&
       Object.keys(collabManifest.filters).length === 7 * 8,
     'collab combined category x region filter positions',
   );
@@ -1780,8 +1771,7 @@ ok(
 const viewsShard = read('sitemap/views.xml');
 const collabCatPages = (() => {
   const byCat = {};
-  for (const f of fs.readdirSync('data/collab').filter((x) => x.endsWith('.json'))) {
-    const r = JSON.parse(fs.readFileSync(`data/collab/${f}`, 'utf8'));
+  for (const r of listedCollabs) {
     byCat[r.category] = (byCat[r.category] ?? 0) + 1;
   }
   return Object.values(byCat).reduce((sum, n) => sum + Math.ceil(n / 30), 0);
