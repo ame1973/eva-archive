@@ -266,7 +266,7 @@ document.addEventListener('click', (e) => {
   if (url.origin !== location.origin) return;
   const { lang: urlLang, path } = splitLocalePath(url.pathname);
   if (urlLang && urlLang !== lang) return;
-  const DETAIL_SECTIONS = ['news', 'codex', 'impact', 'collab', 'scenes', 'people', 'games'];
+  const DETAIL_SECTIONS = ['news', 'codex', 'impact', 'collab', 'scenes', 'people', 'games', 'music'];
   const segs = path.split('/').filter(Boolean);
   const isRoute =
     segs.length === 0 ||

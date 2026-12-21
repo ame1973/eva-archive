@@ -53,7 +53,10 @@ def main():
         return v[3] if len(v) > 3 and v[3] else key
 
     items = {'news': {}, 'codex': {}, 'impact': {}, 'collab': {},
-             'scenes': {}, 'people': {}, 'games': {}}
+             'scenes': {}, 'people': {}, 'games': {}, 'music': {}}
+    music = load('data/music.json')
+    for item in music['albums'] + music['singles'] + music['songs']:
+        items['music'][item['id']] = item['id']
     for path in sorted(glob.glob(f'{ROOT}/data/news/*.json')):
         r = json.load(open(path, encoding='utf-8'))
         items['news'][r['id']] = r['i18n']['t'][3]

@@ -23,6 +23,7 @@ const SECTIONS: DetailSection[] = [
   'scenes',
   'people',
   'games',
+  'music',
 ];
 
 export const getStaticPaths: GetStaticPaths = () =>

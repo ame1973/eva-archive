@@ -44,6 +44,7 @@ export const DETAIL_SECTIONS: DetailSection[] = [
   'scenes',
   'people',
   'games',
+  'music',
 ];
 
 

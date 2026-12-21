@@ -10,6 +10,8 @@
  */
 import musicData from '../data/music.json';
 import musicDict from '../data/i18n/music.json';
+import musicHtml from '../content/pages/music';
+import { slugFor } from './slugs';
 import { thumbUrl } from './cdn-image';
 
 interface Platform {
@@ -44,6 +46,9 @@ interface Edition {
   unconfirmed?: boolean;
 }
 interface Song {
+  releaseId?: string;
+  source?: string;
+  epTrack?: number;
   id: string;
   title: string;
   artist: string;
@@ -135,7 +140,11 @@ function editionsHtml(r: Release): string {
   return `<div class="editions"><span class="edlabel"><span data-i18n="md.editions">Editions</span> (${r.editions.length})</span><ul>${items}</ul></div>`;
 }
 
-function releaseCard(r: Release): string {
+function musicLink(id: string, title: string): string {
+  return `<a class="musiclink" href="/music/${slugFor('music', id)}/">${title}</a>`;
+}
+
+function releaseCard(r: Release, detail = false): string {
   const trackCount = r.disks.reduce((n, d) => n + d.tracks.length, 0);
   const disks = r.disks
     .map((d) => {
@@ -155,19 +164,71 @@ function releaseCard(r: Release): string {
   const cover = r.cover
     ? `<img class="albcover" src="${esc(thumbUrl(r.cover))}" alt="${esc(r.title)}" loading="lazy" decoding="async" width="480" height="480">`
     : '';
-  return `<article class="albumcard" id="album-${esc(r.id)}" data-cat="${categoryOf(r)}" data-era="${era}" data-discsearch="${search}">
+  return `<article class="albumcard" data-music-id="${esc(r.id)}" id="album-${esc(r.id)}" data-cat="${categoryOf(r)}" data-era="${era}" data-discsearch="${search}">
   <div class="albtop">${cover}<div class="albhead">
-  <div class="head"><h3>${esc(r.title)}</h3>${unconf}</div>
+  <div class="head"><h3>${detail ? esc(r.title) : musicLink(r.id, esc(r.title))}</h3>${unconf}</div>
   <p class="albmeta"><span class="metachip">${esc(r.date)}</span><span class="metachip">${esc(r.label)}</span><span class="metachip">${esc(r.catalog)}</span></p>
   <p class="albartist">${esc(r.artist)}</p>
   </div></div>
   <h4 class="albh"><span data-i18n="md.h.about">About this release</span></h4>
   <p class="albnote"><span data-i18n="${esc(r.noteKey)}">${en(r.noteKey)}</span></p>
   ${editionsHtml(r)}
-  <details class="trackdetails"><summary><span data-i18n="md.tracklist">Tracklist</span> (${trackCount})</summary>${disks}</details>
+  <details class="trackdetails"${detail ? " open" : ""}><summary><span data-i18n="md.tracklist">Tracklist</span> (${trackCount})</summary>${disks}</details>
   ${platformButtons(r.platforms, true)}
+  ${detail && r.id === 'single-planitb' ? musicLink('single-onelastkiss', 'One Last Kiss · EP / 04') : ''}
   ${source}
 </article>`;
+}
+
+
+/** Reuse the catalogue's edition, track and platform data on permalinks. */
+export function musicDetails() {
+  const releases = [...data.albums, ...data.singles];
+  const notes = new Map<string, string>();
+  for (const match of musicHtml.matchAll(/<article class="track" data-song-id="([^"]+)"[^>]*>[\s\S]*?(<dl>[\s\S]*?<\/dl>)/g)) {
+    notes.set(match[1], match[2]);
+  }
+
+  const songs = data.songs.map((song) => {
+    const release = releases.find((record) => record.id === song.releaseId);
+    const cover = release?.cover
+      ? `<img class="albcover" src="${esc(release.cover)}" alt="${esc(release.title)}" loading="lazy" decoding="async">`
+      : '';
+    const source = song.source
+      ? `<a href="${esc(song.source)}"><span data-i18n="md.source"></span></a>`
+      : '';
+    const track = song.epTrack
+      ? musicLink('single-onelastkiss', `One Last Kiss · EP / 0${song.epTrack}`)
+      : '';
+    const record = release && release.id !== 'single-onelastkiss'
+      ? musicLink(release.id, esc(release.title))
+      : '';
+    return {
+      id: song.id,
+      title: song.title,
+      descriptionKey: song.whereKey,
+      image: release?.cover ?? null,
+      group: songCategory(song),
+      html: `<article class="albumcard songdetail" data-music-id="${esc(song.id)}">
+        <div class="albtop">${cover}<div class="albhead">
+          <h3>${esc(song.title)}</h3>
+          <p><span data-i18n="md.col.artist"></span> · ${esc(song.artist)}</p>
+          <p><span data-i18n="md.col.credits"></span> · ${esc(song.credits)}</p>
+        </div></div>
+        <p class="albnote"><span data-i18n="${esc(song.whereKey)}"></span></p>
+        ${notes.get(song.id) ?? ''}
+        ${platformButtons(song.platforms, true)}
+        ${source ? `<div class="chips">${record}${track}${source}</div>` : ''}
+      </article>`,
+    };
+  });
+  return [
+    ...releases.map((r) => ({
+      id: r.id, title: r.title, descriptionKey: r.noteKey,
+      image: r.cover ?? null, group: categoryOf(r), html: releaseCard(r, true),
+    })),
+    ...songs,
+  ];
 }
 
 function songRows(): string {
@@ -176,7 +237,7 @@ function songRows(): string {
   return data.songs
     .map(
       (s) => `<tr data-songcat="${songCategory(s)}">
-  <td class="songtitle">${esc(s.title)}${platformButtons(s.platforms)}</td>
+  <td class="songtitle">${musicLink(s.id, esc(s.title))}${platformButtons(s.platforms)}</td>
   ${cell('md.col.artist', 'Vocal / Performer', esc(s.artist))}
   ${cell('md.col.credits', 'Music · Lyrics', esc(s.credits))}
   ${cell('md.col.where', 'Used in', `<span data-i18n="${esc(s.whereKey)}">${en(s.whereKey)}</span>`)}
@@ -203,7 +264,10 @@ export function musicPageHtml(base: string): string {
     );
   }
   const head = base.slice(0, segAt);
-  const featured = base.slice(segAt, playlistAt);
+  const featured = base.slice(segAt, playlistAt).replace(
+    /(<article class="track" data-song-id="([^"]+)"[^>]*>[\s\S]*?<h3>)(.*?)<\/h3>/g,
+    (_, head, id, title) => head + musicLink(id, title) + '</h3>',
+  );
   const playlist = base
     .slice(playlistAt)
     .replace('<h2><span data-i18n="h.playlist">', '<h2 id="music-playlist"><span data-i18n="h.playlist">');
@@ -250,11 +314,11 @@ export function musicDiscographyHtml(): string {
     </div>
     <p class="discnone hide" id="discnone"><span data-i18n="md.noResults">No matching releases.</span></p>
     <h3 class="discera" data-erahead="tv"><span data-i18n="md.era.tv">TV &amp; Original Films (1995–2005)</span></h3>
-    <div class="albumgrid" data-eragrid="tv">${tv.map(releaseCard).join('\n')}</div>
+    <div class="albumgrid" data-eragrid="tv">${tv.map((release) => releaseCard(release)).join('\n')}</div>
     <h3 class="discera" data-erahead="rebuild"><span data-i18n="md.era.rebuild">Rebuild Films &amp; Later (2007– )</span></h3>
-    <div class="albumgrid" data-eragrid="rebuild">${rebuild.map(releaseCard).join('\n')}</div>
+    <div class="albumgrid" data-eragrid="rebuild">${rebuild.map((release) => releaseCard(release)).join('\n')}</div>
     ${sectionHead('music-singles', 'md.h.singles', 'Singles &amp; EPs', data.singles.length)}
-    <div class="albumgrid" data-eragrid="singles">${data.singles.map(releaseCard).join('\n')}</div>
+    <div class="albumgrid" data-eragrid="singles">${data.singles.map((release) => releaseCard(release)).join('\n')}</div>
     ${sectionHead('music-songs', 'md.h.songs', 'Key Songs at a Glance', data.songs.length)}
     <p class="lead"><span data-i18n="md.songsLead">${en('md.songsLead')}</span></p>
     <div class="seg tight" role="group" aria-label="Song category">

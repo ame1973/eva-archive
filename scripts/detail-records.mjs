@@ -46,6 +46,7 @@ function contentIds(view, re) {
 
 /** Map of section -> record ids, in detail-page order. */
 export function detailRecordIds() {
+  const music = JSON.parse(fs.readFileSync(path.join(root, 'data', 'music.json'), 'utf8'));
   return {
     news: recordFileIds('news'),
     codex: ['codex', 'glossary'].flatMap((view) =>
@@ -53,6 +54,7 @@ export function detailRecordIds() {
     ),
     impact: contentIds('impact', /data-i18n="im\.([a-z]+\d+)\.t"/g),
     collab: recordFileIds('collab'),
+    music: [...music.albums, ...music.singles, ...music.songs].map((item) => item.id),
     games: contentIds('games', /data-game-id="([^"]+)"/g),
     scenes: contentIds('scenes', /data-i18n="(sc\d+)\.src"/g),
     people: contentIds('people', /<div\b[^>]*class="subpanel"[^>]*\bid="p-([a-z]+)"/g),

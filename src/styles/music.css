@@ -54,3 +54,16 @@
 .musicnav a{display:inline-flex;align-items:center;min-height:38px;padding:6px 14px;border:1px solid var(--acc-dim);background:#000;color:var(--acc);font-family:var(--mono);font-size:calc(13px*var(--fscale,1));letter-spacing:.06em;text-decoration:none;clip-path:var(--cut-sm)}
 .musicnav a:hover,.musicnav a:focus-visible{background:var(--acc);color:#000}
 .discfilters{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}
+
+.musiclink{color:inherit;text-decoration:underline;text-decoration-color:var(--acc-dim);text-underline-offset:.22em}
+.musiclink:hover,.musiclink:focus-visible{color:var(--acc)}
+.detailcard .albumcard{min-width:0;padding:clamp(16px,3vw,32px);overflow-wrap:anywhere}
+.detailcard .albumcard .albtop{align-items:center;gap:20px}
+.detailcard .albumcard .albcover{flex:none;width:min(36%,240px);height:auto;object-fit:contain;object-position:center}
+.detailcard .albumcard .detailh1{font:900 clamp(1.45rem,3vw,2.2rem)/1.3 var(--serif);margin:0 0 14px}
+.songdetail dt{font-weight:700;color:var(--acc);border-top:1px dashed var(--line);padding-top:16px}
+.songdetail dd{margin:8px 0 20px;line-height:1.85}
+@media(max-width:580px){
+  .detailcard .albumcard .albtop{flex-direction:column;align-items:flex-start}
+  .detailcard .albumcard .albcover{width:min(100%,240px);align-self:center}
+}

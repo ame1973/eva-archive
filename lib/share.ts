@@ -177,7 +177,7 @@ function detailPath(card: Element, section: string): string {
   for (const sel of ['a.cardtitlelink[href]', 'a.cardimglink[href]']) {
     const href = card.querySelector<HTMLAnchorElement>(sel)?.getAttribute('href') ?? '';
     const unprefixed = href.replace(/^\/(?:zh-Hant|yue|zh-Hans|ja|ko|es|fr)(?=\/)/, '');
-    if (/^\/(?:news|codex|impact|collab|scenes|people|games)\/[^/]+\/$/.test(unprefixed))
+    if (/^\/(?:news|codex|impact|collab|scenes|people|games|music)\/[^/]+\/$/.test(unprefixed))
       return unprefixed;
   }
   /* Detail page: the card is the page itself and carries no
@@ -196,6 +196,7 @@ function detailPath(card: Element, section: string): string {
 function recordId(card: Element, section: string): string | null {
   const attr = (name: string) =>
     card.getAttribute(name) || card.querySelector(`[${name}]`)?.getAttribute(name) || null;
+  if (section === 'music') return attr('data-music-id');
   if (section === 'games') return attr('data-game-id');
   if (section === 'news') return attr('data-news-id');
   if (section === 'collab') return attr('data-collab-id');
@@ -725,6 +726,7 @@ await navigator.clipboard.writeText(text).catch(() => undefined);
 const TARGETS: [string, string][] = [
 ['.collabcard', 'collab'],
 ['.detailcard .gamecard', 'games'],
+['.detailcard [data-music-id]', 'music'],
 ['.newscard', 'news'],
 ['#codexgrid .cx, .detailcard .cx', 'codex'],
 ['.impactcard', 'impact'],
