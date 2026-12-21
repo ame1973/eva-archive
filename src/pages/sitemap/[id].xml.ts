@@ -24,9 +24,7 @@ import {
  * is listed once per language as loc + lastmod only: hreflang
  * alternates live in each page's HTML head (repeating nine of them
  * per URL was ~47MB of sitemap), and priority/changefreq are
- * ignored by search engines. Bookmarks and the /news/1/ alias are excluded. lastmod is the later of the publish date
- * (publishedAt) and the record's last substantive update
- * (updatedAt), when recorded.
+ * ignored by search engines. Bookmarks and the /news/1/ alias are excluded. lastmod includes source publication, site addition and substantive updates.
  */
 interface SitemapEntry {
   url: string;
@@ -50,30 +48,25 @@ function esc(x: string): string {
     .replace(/"/g, '&quot;');
 }
 
-/* Sitemap lastmod for one record: the later of publishedAt and
-   updatedAt, considering full YYYY-MM-DD dates only (partial
-   publish dates claim no lastmod). Undefined when neither is a
-   full date. YYYY-MM-DD strings compare chronologically. */
+/* Only full dates are comparable for sitemap and IndexNow. */
 function lastModifiedOf(d: {
   publishedAt?: string | null;
+  addedAt?: string | null;
   updatedAt?: string | null;
 }): string | undefined {
-  const dates = [d.publishedAt, d.updatedAt].filter(
+  const dates = [d.publishedAt, d.addedAt, d.updatedAt].filter(
     (x): x is string => !!x && /^\d{4}-\d{2}-\d{2}$/.test(x),
   );
   return dates.length ? dates.sort().at(-1) : undefined;
 }
 
 function entriesFor(id: string): SitemapEntry[] {
-  /* Home/news views change with the newest news
-     activity, publish or update alike. Without any updatedAt this
-     is news[0].publishedAt, as before. */
-  const latestNews = news
-    .map((r) => lastModifiedOf(r))
-    .filter((x): x is string => !!x)
-    .sort()
-    .at(-1);
   if (id === 'views') {
+    const latestNews = news
+      .map(lastModifiedOf)
+      .filter((date): date is string => !!date)
+      .sort()
+      .at(-1);
     const viewUrls = VIEWS.filter((view) => view !== 'bookmarks' && view !== 'downloads').flatMap(
       (view) =>
         LANGS.map((lang) => ({

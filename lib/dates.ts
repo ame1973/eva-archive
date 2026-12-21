@@ -43,8 +43,8 @@ export interface DateMeta {
   releaseAt?: string | null;
   /** Date of the last substantive content update to the record
    *  itself (full YYYY-MM-DD), when one is recorded; absent/null
-   *  otherwise. Feeds the sitemap lastmod (max of publishedAt and
-   *  updatedAt) so corrected pages can signal freshness without
+   *  otherwise. Feeds the sitemap lastmod alongside publishedAt and
+   *  addedAt so corrected pages can signal freshness without
    *  moving the displayed publish date. */
   updatedAt?: string | null;
   /** Date this record's page was first published on this site
