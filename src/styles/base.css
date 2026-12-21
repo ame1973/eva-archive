@@ -240,6 +240,10 @@ footer::before{content:"";display:block;height:6px;background:var(--stripe);marg
 @media(min-width:701px){.codex{grid-template-columns:1fr 1fr}}
 .cx{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);overflow:hidden;
   transition:border-color .15s}
+.artsource{display:inline-block;margin:6px 0;color:var(--mut);font:12px var(--mono)}
+.artsource:hover{color:var(--acc)}
+#codexgrid .cx:not(:has(img)){border-top:3px solid var(--acc-dim)}
+#codexgrid .cx .articlebody{padding-top:10px;border-top:1px dashed var(--line)}
 .gamefilters{flex-wrap:wrap}
 .gamefilters button[aria-pressed=true]{background:var(--acc);color:#000}
 .gamegrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}

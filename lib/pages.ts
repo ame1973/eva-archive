@@ -79,10 +79,11 @@ function linkifyTitles(view: string, html: string): string {
           .replace('</h3>', '</a></h3>'),
       );
     case 'codex':
-      return html.replace(
-        /<div class="articlebody">[\s\S]*?<\/article>/g,
-        '</div></article>',
-      ).replace(
+      // Text-only cards need their synopsis in place of an illustration.
+      return html.replace(/<article class="cx"[\s\S]*?<\/article>/g, (card) => {
+        if (!card.includes('<img ')) return card.replace(/<div class="chips">[\s\S]*$/, '</div></div></article>');
+        return card.replace(/<div class="articlebody">[\s\S]*$/, '</div></article>');
+      }).replace(
         /<h3>(<span data-i18n="cx\.([a-z0-9-]+)\.name">)/g,
         (_m, span, id) => `<h3><a class="cardtitlelink" href="/codex/${slugFor('codex', id)}/">${span}`,
       ).replace(
