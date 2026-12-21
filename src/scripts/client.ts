@@ -14,7 +14,6 @@
  */
 import { DETAIL_SECTIONS } from '../../lib/config';
 import {
-  escHtml,
   eva,
   readScrollPos,
   reducedMotion,
@@ -24,8 +23,10 @@ import {
   takePendingJump,
   type NavigateOptions,
 } from '../../lib/eva';
-import { CLOSE_SVG } from '../../lib/icons';
-import { isLang, type Lang } from '../../lib/i18n';
+import { initBreadcrumb, initSubnav } from './subnav';
+import { initOverlays } from './overlays';
+import { initPreferences } from './preferences';
+import type { Lang } from '../../lib/i18n';
 import {
   localizedPath,
   pathInLang,
@@ -33,8 +34,6 @@ import {
 } from '../../lib/locale';
 import {
   GROUPS,
-  GROUP_LABEL,
-  GROUP_OF,
   VIEWS,
   viewPath,
 } from '../../lib/navigation';
@@ -72,95 +71,7 @@ const lang = (document.documentElement.getAttribute('data-lang') ??
 eva.lang = lang;
 eva.view = view;
 
-/* ---------------- JS-only overlays (injected, not server-rendered) ----
-   The report modal and lightbox only exist with JS, so their markup
-   is built here instead of shipping in every generated page. The
-   report module itself loads on first use. */
-function injectOverlays(): void {
-  if (document.getElementById('rpModal')) return;
-  const wrap = document.createElement('div');
-  wrap.innerHTML =
-    '<div class="rpmodal" id="rpModal" hidden role="dialog" aria-modal="true" aria-labelledby="rpTitle">' +
-    '<div class="rppanel">' +
-    '<h2 id="rpTitle"><span>' + escHtml(t('rp.title')) + '</span></h2>' +
-    '<p class="lead"><span>' + escHtml(t('rp.lead')) + '</span></p>' +
-    '<div class="rpfield"><span class="rplabel" id="rpTypeLabel"><span>' +
-    escHtml(t('rp.type')) + '</span></span>' +
-    '<div class="seg tight" role="group" aria-labelledby="rpTypeLabel" style="margin: 0">' +
-    '<button data-rptype="content" aria-pressed="true"><span>' + escHtml(t('rp.tContent')) + '</span></button>' +
-    '<button data-rptype="trans" aria-pressed="false"><span>' + escHtml(t('rp.tTrans')) + '</span></button>' +
-    '<button data-rptype="link" aria-pressed="false"><span>' + escHtml(t('rp.tLink')) + '</span></button>' +
-    '<button data-rptype="other" aria-pressed="false"><span>' + escHtml(t('rp.tOther')) + '</span></button>' +
-    '</div></div>' +
-    '<div class="rpfield"><label for="rpPage"><span>' + escHtml(t('rp.page')) + '</span></label>' +
-    '<select id="rpPage"></select></div>' +
-    '<div class="rpfield"><label for="rpQuote"><span>' + escHtml(t('rp.quote')) + '</span></label>' +
-    '<textarea id="rpQuote" rows="3" placeholder="' + escHtml(t('rp.quotePh')) + '"></textarea></div>' +
-    '<div class="rpfield"><label for="rpDetail"><span>' + escHtml(t('rp.detail')) + '</span></label>' +
-    '<textarea id="rpDetail" rows="4" placeholder="' + escHtml(t('rp.detailPh')) + '"></textarea></div>' +
-    '<div class="rpactions">' +
-    '<button class="gotobtn" id="rpGithub" style="margin: 0"><span>' + escHtml(t('rp.github')) + '</span></button>' +
-    '<button class="shufflebtn" id="rpCopy"><span>' + escHtml(t('rp.copy')) + '</span></button>' +
-    '<button class="shufflebtn" id="rpSave"><span>' + escHtml(t('rp.save')) + '</span></button>' +
-    '<button class="shufflebtn" id="rpClose"><span>' + escHtml(t('rp.close')) + '</span></button>' +
-    '</div>' +
-    '<p class="rpstatus" id="rpStatus" aria-live="polite"></p>' +
-    '<p class="rpnote"><span>' + escHtml(t('rp.ghNote')) + '</span></p>' +
-    '<div class="rpfield"><span class="rplabel"><span>' + escHtml(t('rp.listTitle')) + '</span></span>' +
-    '<div class="rplist" id="rpList"></div></div>' +
-    '</div></div>' +
-    '<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="' +
-    escHtml(t('ui.lbLabel')) + '">' +
-    '<div class="lbtop"><span class="lbcount" id="lbCount"></span>' +
-    '<span class="lbhint"><span>' + escHtml(t('ui.lbHint')) + '</span></span>' +
-    '<button class="lbclose" id="lbClose" aria-label="' + escHtml(t('ui.lbClose')) + '">' + CLOSE_SVG + '</button></div>' +
-    '<div class="lbstage" id="lbStage">' +
-    '<button class="lbnav lbprev" id="lbPrev" aria-label="' + escHtml(t('ui.lbPrev')) +
-    '" style="display: none">‹</button>' +
-    '<img id="lbImg" alt="" draggable="false" />' +
-    '<button class="lbnav lbnext" id="lbNext" aria-label="' + escHtml(t('ui.lbNext')) +
-    '" style="display: none">›</button>' +
-    '</div><p class="lbcap" id="lbCap"></p></div>';
-  while (wrap.firstChild) document.body.appendChild(wrap.firstChild);
-}
-injectOverlays();
-
-/* The report module is lazy-loaded on first use, so every entry
-   point must be able to trigger that load: the toolbar button and
-   any in-page [data-report-open] button (about / sources). The
-   handlers inside lib/report.ts only exist after initReport(), so
-   the first click loads the module and re-clicks the same trigger
-   to open the modal. reportState is already 'ready' by then, so
-   these bootstrap handlers no-op on the re-click (and on every
-   later click, which report.ts handles itself) — no double init,
-   no double open. A failed load resets to 'idle' so the next
-   click retries. */
-let reportState: 'idle' | 'loading' | 'ready' = 'idle';
-function loadReport(trigger: HTMLElement): void {
-  if (reportState !== 'idle') return;
-  reportState = 'loading';
-  void import('../../lib/report')
-    .then((m) => {
-      m.initReport();
-      reportState = 'ready';
-      const target = trigger.isConnected
-        ? trigger
-        : document.getElementById('rpToolbar');
-      target?.click();
-    })
-    .catch(() => {
-      reportState = 'idle';
-    });
-}
-document.getElementById('rpToolbar')?.addEventListener('click', (e) => {
-  loadReport(e.currentTarget as HTMLElement);
-});
-document.addEventListener('click', (e) => {
-  const target = e.target;
-  if (!(target instanceof Element)) return;
-  const trigger = target.closest<HTMLElement>('[data-report-open]');
-  if (trigger) loadReport(trigger);
-});
+initOverlays();
 
 /* ---------------- navigation (full-page) ---------------- */
 
@@ -286,208 +197,11 @@ document.addEventListener('click', (e) => {
   }
 });
 
-/* ---------------- breadcrumb sub-panel label ---------------- */
-
-const group = GROUP_OF[shellView] ?? 'home';
-const curItem = GROUPS[group].find((it) => it[0] === shellView);
-
-function renderCrumb(sub: string | null): void {
-  const crumb = document.getElementById('crumb');
-  if (!crumb || shellView === 'home') return;
-  const btn = sub
-    ? document.querySelector('.seg button[data-target="' + sub + '"]')
-    : null;
-  const subLabel = btn
-    ? (btn.textContent ?? '').replace(/\s+/g, ' ').trim()
-    : '';
-  const mkBtn = (goto: string, label: string) => {
-    const b = document.createElement('a');
-    b.href = viewPath(goto, lang);
-    b.setAttribute('data-goto', goto);
-    b.textContent = label;
-    return b;
-  };
-  const sep = () => {
-    const s = document.createElement('span');
-    s.className = 'sep';
-    s.setAttribute('aria-hidden', 'true');
-    s.textContent = '›';
-    return s;
-  };
-  crumb.replaceChildren(
-    mkBtn('home', t('sub.home')),
-    sep(),
-    mkBtn(GROUPS[group][0][0], t(GROUP_LABEL[group])),
-    sep(),
-  );
-  /* Leaf below the view level: a sub-panel selection, a detail
-     page's own title, or a news pagination page number. With a
-     leaf present the view level is a button back to the listing
-     (on detail pages it used to be the current-page span, so the
-     section name was not clickable). */
-  const leaf =
-    sub && subLabel
-      ? subLabel
-      : main?.getAttribute('data-crumb-title') ||
-        (newsPage && newsPage > 1 ? String(newsPage) : '');
-  if (leaf) {
-    const cur = document.createElement('span');
-    cur.className = 'sub';
-    cur.setAttribute('aria-current', 'page');
-    cur.textContent = leaf;
-    crumb.append(mkBtn(shellView, curItem ? t(curItem[1]) : ''), sep(), cur);
-  } else {
-    const cur = document.createElement('span');
-    cur.className = 'cur';
-    cur.setAttribute('aria-current', 'page');
-    cur.textContent = curItem ? t(curItem[1]) : '';
-    crumb.append(cur);
-  }
-}
-window.addEventListener('eva:sub', (e) => {
-  renderCrumb((e as CustomEvent<string>).detail);
+const renderCrumb = initBreadcrumb(shellView, lang, main, newsPage);
+initSubnav();
+initPreferences(shellView, () => {
+  if (searchPromise) void searchPromise.then((module) => module.refreshSearch());
 });
-
-/* Centre the active subnav tab when it overflows, and show the
-   overflow affordance: tappable arrows
-   flanking the row in normal flow, so they never overlay the
-   tabs, and only while the tabs do not fit the available width
-   (the row's scrollbar is hidden, so otherwise nothing reads as
-   scrollable). The wrap/arrows are injected here rather than
-   server-rendered into every page. */
-{
-  const nav = document.getElementById('subnav');
-  if (nav) {
-    const wrap = document.createElement('div');
-    wrap.className = 'subnavwrap';
-    nav.parentNode?.insertBefore(wrap, nav);
-    const mkArrow = (dir: 1 | -1, labelKey: string, glyph: string) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className =
-        'subnavarrow ' + (dir < 0 ? 'subnavarrow-left' : 'subnavarrow-right');
-      b.setAttribute('aria-label', t(labelKey));
-      b.textContent = glyph;
-      b.addEventListener('click', () => {
-        nav.scrollBy({ left: dir * nav.clientWidth * 0.7, behavior: 'smooth' });
-      });
-      return b;
-    };
-    const leftArrow = mkArrow(-1, 'ui.subNavPrev', '‹');
-    const rightArrow = mkArrow(1, 'ui.subNavNext', '›');
-    wrap.append(leftArrow, nav, rightArrow);
-    const updateEdges = () => {
-      /* Fit is judged against the wrap's full width, not the row's
-         current width: showing the arrows shrinks the row, and
-         judging by the shrunken width would keep them up in the
-         band where the tabs alone would have fitted. */
-      const overflow = nav.scrollWidth > wrap.clientWidth + 4;
-      const max = nav.scrollWidth - nav.clientWidth;
-      wrap.toggleAttribute('data-overflow', overflow);
-      leftArrow.disabled = nav.scrollLeft <= 4;
-      rightArrow.disabled = nav.scrollLeft >= max - 4;
-    };
-    /* Show/hide the arrows first so centring uses the row's final
-       width, then refresh the arrows' enabled state. */
-    updateEdges();
-    const active = nav.querySelector<HTMLElement>('[aria-current="page"]');
-    if (active && nav.scrollWidth > nav.clientWidth) {
-      const offset = active.getBoundingClientRect().left - nav.getBoundingClientRect().left;
-      nav.scrollLeft += offset - (nav.clientWidth - active.offsetWidth) / 2;
-    }
-    updateEdges();
-    nav.addEventListener('scroll', updateEdges, { passive: true });
-    window.addEventListener('resize', updateEdges);
-    requestAnimationFrame(updateEdges);
-    setTimeout(updateEdges, 350);
-    if (typeof ResizeObserver !== 'undefined') {
-      new ResizeObserver(updateEdges).observe(nav);
-    }
-  }
-}
-
-/* ---------------- toolbar: tools / spoiler / font / language -------- */
-
-const toolsToggle = document.querySelector<HTMLButtonElement>('.toolstoggle');
-const toolPanel = document.getElementById('toolPanel');
-toolsToggle?.addEventListener('click', () => {
-  const open = toolPanel?.getAttribute('data-open') !== 'true';
-  toolPanel?.setAttribute('data-open', String(open));
-  toolsToggle.setAttribute('aria-expanded', String(open));
-});
-
-let showSpoilers = true;
-document.getElementById('spoilToggle')?.addEventListener('click', () => {
-  showSpoilers = !showSpoilers;
-  eva.showSpoilers = showSpoilers;
-  document.body.classList.toggle('hide-spoil', !showSpoilers);
-  const btn = document.getElementById('spoilToggle');
-  btn?.setAttribute('aria-pressed', String(showSpoilers));
-  const label = document.getElementById('spoilLabel');
-  if (label) label.textContent = showSpoilers ? t('ui.spoilerOn') : t('ui.spoilerOff');
-  const spoilTag = document.getElementById('spoilTag');
-  if (spoilTag) {
-    spoilTag.textContent = showSpoilers
-      ? t('ui.spoilerAll')
-      : t('ui.spoilerHidden');
-  }
-  if (showSpoilers) {
-    document
-      .querySelectorAll('.spoil.revealed')
-      .forEach((el) => el.classList.remove('revealed'));
-  }
-  if (searchPromise) void searchPromise.then((m) => m.refreshSearch());
-});
-
-function syncFontButtons(): void {
-  const saved = document.documentElement.getAttribute('data-font');
-  const size = saved === 'small' || saved === 'large' ? saved : 'medium';
-  document
-    .querySelectorAll<HTMLButtonElement>('.fontseg button[data-fontsize]')
-    .forEach((b) => {
-      b.setAttribute(
-        'aria-pressed',
-        String(b.getAttribute('data-fontsize') === size),
-      );
-    });
-}
-syncFontButtons();
-document
-  .querySelectorAll<HTMLButtonElement>('.fontseg button[data-fontsize]')
-  .forEach((b) => {
-    b.addEventListener('click', () => {
-      const size = b.getAttribute('data-fontsize') ?? 'medium';
-      if (size === 'small' || size === 'large') {
-        document.documentElement.setAttribute('data-font', size);
-      } else {
-        document.documentElement.removeAttribute('data-font');
-      }
-      try {
-        localStorage.setItem('eva-font-size', size);
-      } catch {
-        /* ignore */
-      }
-      syncFontButtons();
-    });
-  });
-
-document
-  .getElementById('langSel')
-  ?.addEventListener('change', (e) => {
-    const next = (e.target as HTMLSelectElement).value;
-    if (!isLang(next)) return;
-    try {
-      localStorage.setItem('eva-lang', next);
-    } catch {
-      /* ignore */
-    }
-    const target =
-      pathInLang(location.pathname, next) + location.search + location.hash;
-    if (target !== location.pathname + location.search + location.hash) {
-      saveScrollPos(shellView, window.scrollY);
-      location.assign(target);
-    }
-  });
 
 /* ---------------- bookmark badge ---------------- */
 
