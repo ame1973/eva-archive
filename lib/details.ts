@@ -388,11 +388,13 @@ export function linkArchiveViews(html: string, view: string, lang: Lang): string
     '<a href="' + localizedPath(path, lang) + '">' + escAttr(label) + '</a>';
   if (view === 'episodes') {
     return html.replace(/<details class="ep" id="ep(\d+)"[\s\S]*?<\/details>/g, (card, number) => {
-      const links = archive.forEpisode(Number(number)).map((item) =>
-        link(item.path, stripTags(pickLang(item.titles, lang))),
-      );
-      return links.length ? card.replace('</details>', () =>
-        '<p class="note">' + links.join(' · ') + '</p></details>') : card;
+      const scenes = archive.forEpisode(Number(number))
+        .filter((item) => item.section === 'scenes')
+        .map((item) => link(item.path, stripTags(pickLang(item.titles, lang))));
+      const label = escAttr(pickLang(pageMeta.scenes.name, lang));
+      return card.replace('<div class="epscenes"></div>', () => scenes.length
+        ? '<div class="eprefs"><strong>' + label + '</strong><div>' + scenes.join('') + '</div></div>'
+        : '');
     });
   }
   const destinations: Record<string, [keyof typeof pageMeta, string][]> = {
