@@ -182,6 +182,11 @@ function releaseCard(r: Release, detail = false): string {
 
 
 /** Reuse the catalogue's edition, track and platform data on permalinks. */
+const releaseLabels = {
+  album: ['專輯', '專輯', '专辑', 'Album', 'アルバム', '앨범', 'Álbum', 'Album'],
+  single: ['單曲／EP', '單曲／EP', '单曲／EP', 'Single / EP', 'シングル／EP', '싱글 / EP', 'Sencillo / EP', 'Single / EP'],
+};
+
 export function musicDetails() {
   const releases = [...data.albums, ...data.singles];
   const notes = new Map<string, string>();
@@ -206,6 +211,9 @@ export function musicDetails() {
     return {
       id: song.id,
       title: song.title,
+      qualifiers: DICT['md.col.song'].map((label) =>
+        song.artist && song.artist.length <= 36 ? label + ' · ' + song.artist : label,
+      ),
       descriptionKey: song.whereKey,
       image: release?.cover ?? null,
       group: songCategory(song),
@@ -225,6 +233,7 @@ export function musicDetails() {
   return [
     ...releases.map((r) => ({
       id: r.id, title: r.title, descriptionKey: r.noteKey,
+      qualifiers: data.singles.includes(r) ? releaseLabels.single : releaseLabels.album,
       image: r.cover ?? null, group: categoryOf(r), html: releaseCard(r, true),
     })),
     ...songs,

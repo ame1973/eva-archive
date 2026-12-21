@@ -72,6 +72,7 @@ export interface DetailItem {
   /** Eight-language title / description (dictionary order). */
   titles: string[];
   descs: string[];
+  qualifiers?: string[];
   image: string | null;
   /** Earliest source date; card/RSS/sitemap/published_time date.
    *  The event period is separate and never used here. */
@@ -288,6 +289,7 @@ function sceneItems(): DetailItem[] {
       const km = card.match(/data-i18n="(sc\d+)\.src"/);
       if (!km) return [];
       const id = km[1];
+      const still = dictText(card.match(/data-i18n-alt="([^"]+)"/)![1]);
       return [
         {
           section: 'scenes' as const,
@@ -295,7 +297,9 @@ function sceneItems(): DetailItem[] {
           slug: slugFor('scenes', id),
           path: `/scenes/${slugFor('scenes', id)}/`,
           titles: dictText(`${id}.src`),
-          descs: dictText(`${id}.ctx`).map(stripTags),
+          descs: dictText(id + '.ctx').map((context, index) =>
+            [still[index], stripTags(context)].filter(Boolean).join(' · '),
+          ),
           group: card.match(/\bdata-arc="([^"]+)"/)?.[1],
           org: card.match(/\bdata-person="([^"]+)"/)?.[1],
           image: firstImage(card),
@@ -363,12 +367,13 @@ function gameItems(): DetailItem[] {
 
 const ALL: DetailItem[] = [
   ...gameItems(),
-  ...musicDetails().map(({ id, title, descriptionKey, image, group, html }): DetailItem => {
+  ...musicDetails().map(({ id, title, descriptionKey, image, group, html, qualifiers }): DetailItem => {
     const slug = slugFor('music', id);
     return {
       section: 'music',
       id, slug, path: `/music/${slug}/`,
       titles: DATA_LANGS.map(() => title),
+      qualifiers,
       descs: dictText(descriptionKey).map(stripTags),
       image, group, html,
     };
@@ -525,7 +530,9 @@ export function detailMetadata(
   const period = item.eventPeriod;
   const date = [period?.start, period?.end].filter(Boolean).join(' – ') || item.publishedAt;
   const repeated = item.section === 'news' && repeatedHeadlines.get(lang)?.has(itemTitle);
-  const suffix = item.section === 'collab' ? label : repeated && item.publishedAt;
+  const suffix = item.qualifiers
+    ? pickLang(item.qualifiers, lang)
+    : item.section === 'collab' ? label : repeated && item.publishedAt;
   const title = metaTitle(suffix ? itemTitle + ' · ' + suffix : itemTitle, lang);
   const desc = metaDescription(item.section === 'collab'
     ? [label, date, summary].filter(Boolean).join(' · ')
