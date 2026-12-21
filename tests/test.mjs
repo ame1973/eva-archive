@@ -960,11 +960,11 @@ const downloadsPage = read('downloads/index.html');
 ok(
   downloadsPage.includes('name="robots" content="noindex,follow"')
     && downloadsPage.includes('id="dlRoot"'),
-  'offline downloads page noindex with management root',
+  'offline cache page noindex with management root',
 );
 ok(
-  read('zh-Hant/downloads/index.html').includes('離線下載'),
-  'localised offline downloads page',
+  read('zh-Hant/downloads/index.html').includes('離線緩存'),
+  'localised offline cache page',
 );
 
 /* ---- shell ids/classes on every locale home ---- */
@@ -1773,7 +1773,7 @@ ok(
   'sitemap views shard url count including canonical news and collab pages',
 );
 ok(!viewsShard.includes('feed.xml'), 'sitemap excludes feeds');
-ok(!viewsShard.includes('/downloads/'), 'sitemap excludes offline downloads page');
+ok(!viewsShard.includes('/downloads/'), 'sitemap excludes offline cache page');
 ok(!viewsShard.includes('/bookmarks/'), 'sitemap excludes bookmarks page');
 ok(!viewsShard.includes('hreflang'), 'sitemap loc+lastmod only, no hreflang');
 const contentShard = read('sitemap/content.xml');

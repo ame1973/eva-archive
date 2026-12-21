@@ -1564,7 +1564,7 @@ for (const route of ['/', '/zh-Hant' + firstDetail]) {
   ok(await tab.evaluate(() => [...document.querySelector('.detailcard .cardactions').children]
     .map((el) => el.className).join(',') === 'dlbtn,bmbtn,sharebtn'),
     'action row order is download, bookmark, share');
-  ok((await download.textContent()).includes('Download'), 'download button short label with icon');
+  ok((await download.textContent()).includes('Offline cache'), 'offline cache button label with icon');
   await tab.waitForFunction(() => !document.querySelector('[data-download]').disabled);
   await download.click();
   await tab.locator('.dlmodal .dlpanel').waitFor();
@@ -1594,10 +1594,10 @@ for (const route of ['/', '/zh-Hant' + firstDetail]) {
   await tab.locator('.dlentry').click();
   await tab.waitForURL(BASE + '/downloads/');
   await tab.locator('.dlempty, .bmempty').waitFor();
-  ok((await tab.locator('#dlRoot').textContent()).includes('No offline downloads yet'),
+  ok((await tab.locator('#dlRoot').textContent()).includes('Nothing cached yet'),
     'management page empty state');
   await tab.waitForFunction(() => [...document.querySelectorAll('#dlRoot .bmtool')]
-    .some((b) => b.textContent.includes('Download all bookmarks') && !b.disabled));
+    .some((b) => b.textContent.includes('Cache all bookmarks') && !b.disabled));
   await tab.locator('#dlRoot .bmtool').first().click();
   await tab.locator('.dlmodal .dlconfirm').click();
   await tab.waitForFunction(() => document.querySelectorAll('.dllist li').length === 2);
@@ -1629,7 +1629,7 @@ for (const route of ['/', '/zh-Hant' + firstDetail]) {
   ok(true, 'management page itself available offline');
   await reopened.locator('.dllist a[href="' + href + '"]').click();
   await reopened.waitForSelector('.detailcard');
-  await reopened.waitForFunction(() => document.querySelector('[data-download]')?.textContent.includes('Downloaded'));
+  await reopened.waitForFunction(() => document.querySelector('[data-download]')?.textContent.includes('Cached'));
   ok(true, 'article download control reads the offline index');
   await reopened.waitForFunction(() => document.querySelector('.detailcard img')?.naturalWidth > 0);
   ok(true, 'offline restart renders article and saved image after ordinary caches are evicted');
