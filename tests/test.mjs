@@ -901,6 +901,33 @@ ok(
   ),
   'collab detail canonical',
 );
+/* Collab detail body hierarchy + stage-inline images (Huan,
+   2026-12-21): long multi-stage cards (b15) render major /
+   stage / sub heading levels, a TOC, and images inside their
+   stage section; only unmapped images stay in the trailing
+   gallery, and the rendered image count still equals the
+   record's image count plus the hero cover. */
+{
+  const b15 = JSON.parse(fs.readFileSync('data/collab/b15.json', 'utf8'));
+  const page = read(`zh-Hant/collab/${slugs.collab['b15']}/index.html`);
+  ok(page.includes('class="cb-major"'), 'b15 major headings');
+  ok(page.includes('class="cb-stage" id="stage-1"'), 'b15 stage headings anchored');
+  ok(page.includes('class="cb-sub"'), 'b15 generic sub-headings demoted');
+  ok(page.includes('class="collabtoc"'), 'b15 long card has TOC');
+  ok(page.includes('class="newsgallery stagegal"'), 'b15 stage-inline galleries');
+  ok(page.includes('otherimgs'), 'b15 trailing gallery labelled');
+  const imgs = (page.match(/<img[\s>]/g) ?? []).length;
+  const sideImgs = (page.match(/sidethumbimg/g) ?? []).length;
+  ok(
+    imgs - sideImgs >= b15.images.length + 1,
+    'b15 rendered images cover record images plus cover',
+  );
+  const en = read(`collab/${slugs.collab['b15']}/index.html`);
+  ok(
+    en.includes('class="cb-stage"') && en.includes('More images'),
+    'b15 English hierarchy and trailing label',
+  );
+}
 
 /* ---- slim pages: shell from cached asset, noscript nav ---- */
 ok(

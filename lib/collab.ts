@@ -14,6 +14,11 @@ import { dateLineHtml, type EventPeriod, type PublishedStatus, type SourceRef } 
 import { IMG_SIZES, responsiveAttrs, thumbAttrs, thumbUrl } from './cdn-image';
 import { imageSize } from './image-size';
 import { slugFor } from './slugs';
+import {
+  collabBodyPlan,
+  collabTrailingImages,
+  OTHER_IMAGES_LABEL,
+} from './collab-body';
 /**
  * Collaboration records, one JSON file per item:
  * data/collab/<id>.json — the same data-source pattern as latest
@@ -48,7 +53,16 @@ export interface CollabRecord {
   unconfirmed: boolean;
   /** Server-rendered fallback title (localised at build time). */
   titleFallback: string;
-  images: { src: string; alt: string; altKey: string; strip: number }[];
+  images: {
+    src: string;
+    alt: string;
+    altKey: string;
+    strip: number;
+    /** Optional stage key (stage heading date prefix or exact
+     *  zh-Hant title) pinning the image to that stage section
+     *  on the detail page; see lib/collab-body.ts. */
+    stage?: string;
+  }[];
   sources: SourceRef[];
   /** Earliest source publication date; null = unconfirmed. */
   publishedAt: string | null;
@@ -256,8 +270,18 @@ function collabDetailHtml(r: CollabRecord): string {
   out.push(
     `        <div class="newsbody newsfull articlebody"><span data-i18n="im.${r.id}.p"></span></div>`,
   );
-  if (r.images.length) {
-    const figs = r.images
+  /* Long multi-stage cards render most images inside their
+     stage section (lib/collab-body.ts); only unmapped images
+     (cover included) stay in the trailing gallery, labelled
+     so readers know the rest are in the text above. */
+  const trailing = collabTrailingImages(r);
+  if (trailing.length) {
+    if (collabBodyPlan(r).inline) {
+      out.push(
+        `        <h4 class="cb-major otherimgs"><span data-i18n="im.${r.id}.otherimgs">${esc(OTHER_IMAGES_LABEL[0])}</span></h4>`,
+      );
+    }
+    const figs = trailing
       .map((im) => {
         const dim = imageSize(im.src);
         const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';

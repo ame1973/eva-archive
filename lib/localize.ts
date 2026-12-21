@@ -25,6 +25,7 @@ import {
   formatLocalizedDate,
 } from './dates';
 import collab from './collab';
+import { OTHER_IMAGES_LABEL, structureCollabBody } from './collab-body';
 import { DEFAULT_LANG, langIndex, localizedPath, type Lang } from './locale';
 import { resolveDetailSegment, resolveInternalPath } from './slugs';
 import { extArrowHtml } from './icons';
@@ -76,6 +77,13 @@ for (const record of collab) {
   for (const [suffix, values] of Object.entries(record.i18n)) {
     DICT[`im.${record.id}.${suffix}`] = values;
   }
+  /* Detail body: heading hierarchy, TOC on long cards and
+     stage-inline galleries (lib/collab-body.ts). The stored
+     record text stays flat; structure is render-time only. */
+  DICT[`im.${record.id}.p`] = record.i18n.p.map((_, langIdx) =>
+    structureCollabBody(record, langIdx),
+  );
+  DICT[`im.${record.id}.otherimgs`] = OTHER_IMAGES_LABEL;
   if (record.publishedAt) {
     DICT[`im.${record.id}.publishedAt`] = formatLocalizedDate(
       record.publishedAt,
