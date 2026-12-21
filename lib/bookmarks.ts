@@ -426,7 +426,6 @@ export function initBookmarks(disposers: (() => void)[]): void {
   function renderList(): void {
     const wrap = document.getElementById('bmList');
     if (!wrap) return;
-    const li = langIndex(eva.lang);
     const known = knownSaved();
     const cnt = document.getElementById('bmCount');
     if (cnt) {

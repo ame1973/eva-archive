@@ -1,4 +1,4 @@
-import { eva, t } from '../../lib/eva';
+import { t } from '../../lib/eva';
 import { type Lang } from '../../lib/i18n';
 import { GROUPS, GROUP_LABEL, GROUP_OF, viewPath } from '../../lib/navigation';
 

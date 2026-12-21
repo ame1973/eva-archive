@@ -1,4 +1,4 @@
-import { eva, t } from '../eva';
+import { t } from '../eva';
 
 /* Share and masonry are lazy chunks: pages without shareable
    cards / masonry grids never download them. */

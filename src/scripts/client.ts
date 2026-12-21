@@ -17,9 +17,7 @@ import {
   eva,
   readScrollPos,
   reducedMotion,
-  requestJump,
   saveScrollPos,
-  t,
   takePendingJump,
   type NavigateOptions,
 } from '../../lib/eva';
@@ -28,7 +26,6 @@ import { initOverlays } from './overlays';
 import { initPreferences } from './preferences';
 import type { Lang } from '../../lib/i18n';
 import {
-  localizedPath,
   pathInLang,
   splitLocalePath,
 } from '../../lib/locale';
