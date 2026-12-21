@@ -1,83 +1,412 @@
 {
- "id": "eva-19555",
- "publishedAt": "2023-05-12",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/19555",
-   "label": "EVA INFO JP",
-   "publishedAt": "2023-05-12"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT EVA INFO official report: Evangelion Impact at Tokyu Kabukicho Tower エヴァインフォ公式イベントレポート 東急歌舞伎町タワー EVANGELION IMPACT|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/19555",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2023 年 5 月 12 日",
-   "2023 年 5 月 12 日",
-   "2023 年 5 月 12 日",
-   "12 May 2023",
-   "2023年5月12日",
-   "2023년 5월 12일",
-   "12 may 2023",
-   "12 mai 2023"
+  "id": "eva-19555",
+  "publishedAt": "2023-05-12",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/19555",
+      "label": "EVA INFO JP",
+      "publishedAt": "2023-05-12"
+    }
   ],
-  "t": [
-   "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT",
-   "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT",
-   "EVA INFO 官方活动报告：东急歌舞伎町塔 EVANGELION IMPACT",
-   "EVA INFO official report: Evangelion Impact at Tokyu Kabukicho Tower",
-   "エヴァインフォ公式イベントレポート 東急歌舞伎町タワー EVANGELION IMPACT",
-   "에바 인포 공식 이벤트 리포트 도큐 가부키초 타워 에반게리온 임팩트",
-   "Informe oficial de EVA INFO: Evangelion Impact en Tokyu Kabukicho Tower",
-   "Reportage officiel EVA INFO : Evangelion Impact à la Tokyu Kabukicho Tower"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVA INFO 官方記者野呂陽菜實地採訪東急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT，包括 HOTEL GROOVE SHINJUKU 的聯動客房。",
-   "EVA INFO 官方記者野呂陽菜實地採訪東急歌舞伎町塔嘅 EVANGELION KABUKICHO IMPACT，包括 HOTEL GROOVE SHINJUKU 嘅聯動客房。",
-   "EVA INFO 官方记者野吕阳菜实地采访东急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT，包括 HOTEL GROOVE SHINJUKU 的联动客房。",
-   "Official EVA INFO reporter Hina Noro visited Evangelion Kabukicho Impact at Tokyu Kabukicho Tower, including the Hotel Groove Shinjuku collaboration rooms.",
-   "エヴァインフォ公式レポーターの野呂陽菜が、東急歌舞伎町タワーのEVANGELION KABUKICHO IMPACTとHOTEL GROOVE SHINJUKUのコラボルームを取材した。",
-   "에바 인포 공식 리포터 노로 히나가 도큐 가부키초 타워의 에반게리온 가부키초 임팩트와 호텔 그루브 신주쿠 콜라보 룸을 취재했다.",
-   "La reportera oficial de EVA INFO, Hina Noro, visitó Evangelion Kabukicho Impact en Tokyu Kabukicho Tower, incluidas las habitaciones de Hotel Groove Shinjuku.",
-   "La reporter officielle d’EVA INFO, Hina Noro, a visité Evangelion Kabukicho Impact à la Tokyu Kabukicho Tower, dont les chambres de l’Hotel Groove Shinjuku."
+  "search": "東急歌舞伎町タワー EVANGELION KABUKICHO IMPACT LIFE STYLE HOTEL EVA HOTEL GROOVE SHINJUKU 野呂陽菜 白根ゆたんぽ JAM17 BAR Tokyu Kabukicho Tower|cat.news",
+  "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5a60f0d5605abbe8d6bfda2c378255f6.webp",
+  "link": "https://www.eva-info.jp/19555",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2023 年 5 月 12 日",
+      "2023 年 5 月 12 日",
+      "2023 年 5 月 12 日",
+      "12 May 2023",
+      "2023年5月12日",
+      "2023년 5월 12일",
+      "12 may 2023",
+      "12 mai 2023"
+    ],
+    "t": [
+      "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT 徹底取材",
+      "EVA INFO 官方活動報告：東急歌舞伎町塔 EVANGELION IMPACT 徹底取材",
+      "EVA INFO 官方活动报告：东急歌舞伎町塔 EVANGELION IMPACT 彻底取材",
+      "EVA INFO official report: Evangelion Impact at Tokyu Kabukicho Tower, in full",
+      "エヴァインフォ公式イベントレポート 東急歌舞伎町タワー EVANGELION IMPACT徹底取材",
+      "에바 인포 공식 이벤트 리포트: 도큐 가부키초 타워 에반게리온 임팩트 철저 취재",
+      "Informe oficial de EVA INFO: Evangelion Impact en Tokyu Kabukicho Tower, cobertura completa",
+      "Reportage officiel EVA INFO : Evangelion Impact à la Tokyu Kabukicho Tower, couverture complète"
+    ],
+    "short": [
+      "EVA INFO 官方記者野呂陽菜 2023 年 5 月 12 日發表實地報告，採訪東急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 及 HOTEL GROOVE SHINJUKU 聯動客房，住宿至 2023 年 7 月 20 日。",
+      "EVA INFO 官方記者野呂陽菜 2023 年 5 月 12 日發表實地報告，採訪東急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 及 HOTEL GROOVE SHINJUKU 聯動客房，住宿至 2023 年 7 月 20 日。",
+      "EVA INFO 官方记者野吕阳菜 2023 年 5 月 12 日发表实地报告，采访东急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 及 HOTEL GROOVE SHINJUKU 联动客房，住宿至 2023 年 7 月 20 日。",
+      "EVA INFO reporter Hina Noro published an on-site report on 12 May 2023 covering Evangelion Kabukicho Impact at Tokyu Kabukicho Tower and the Hotel Groove Shinjuku collaboration rooms, available for stays until 20 July 2023.",
+      "エヴァインフォ公式レポーター野呂陽菜が2023年5月12日に東急歌舞伎町タワーのEVANGELION KABUKICHO IMPACTとHOTEL GROOVE SHINJUKUコラボルームを取材。宿泊は2023年7月20日まで。",
+      "에바 인포 공식 리포터 노로 히나가 2023년 5월 12일 도큐 가부키초 타워 에반게리온 가부키초 임팩트와 호텔 그루브 신주쿠 콜라보 룸을 취재했다. 숙박은 2023년 7월 20일까지였다.",
+      "La reportera oficial de EVA INFO, Hina Noro, publicó el 12 de mayo de 2023 una cobertura de Evangelion Kabukicho Impact en Tokyu Kabukicho Tower y las habitaciones de Hotel Groove Shinjuku, con estancias hasta el 20 de julio de 2023.",
+      "Hina Noro, reporter officielle d'EVA INFO, a publié le 12 mai 2023 un reportage sur Evangelion Kabukicho Impact à la Tokyu Kabukicho Tower et les chambres de l'Hotel Groove Shinjuku, séjours jusqu'au 20 juillet 2023."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜於 2023 年 5 月 12 日（星期五）發表實地報告，採訪東急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT。塔樓地上 48 層、地下 5 層、高約 225 米；2 樓設聯動主視覺與新宿街景展示。原址為新宿 Milano-za，曾是《新世紀福音戰士劇場版：死與新生》主要上映館、《Air／真心為你》內部拍攝地及《新・福音戰士劇場版》0706 作戰會場。</p><h4>詳情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 的「LIFE STYLE HOTEL EVA」客房以碇真嗣、綾波麗、式波・明日香・蘭格雷、渚薰、真希波・真理・伊拉絲多莉亞斯為主題，18 樓辦理入住，樓層播放爵士風福音戰士音樂。白根ゆたんぽ新繪插圖用於房內畫作及住宿特典；每位住客獲一套馬克杯、盥洗包、托特包、T 恤，退房時可帶走房卡。迎賓甜點（各駕駛員主題馬卡龍）與福音戰士主題早餐盒由初號機造型機械人送到房門，到達時房內電話響起通知。薰房浴室有 Pen Pen 剪影，洗手台旁有薰插圖與主題花飾；真嗣房紫色、麗房藍色、明日香房紅色、真理房粉紅色，分別呼應初號機、零號機、2 號機、8 號機。</p><h4>相關資訊</h4><p>17 樓 JAM17 BAR 住客可免費獲一杯原創聯動雞尾酒或無酒精雞尾酒，每杯附隨機限定杯墊；非住客亦可使用酒吧。聯動客房住宿至 2023 年 7 月 20 日（星期四），客房有 3 種面積可選。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜於 2023 年 5 月 12 日（星期五）發表實地報告，採訪東急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT。塔樓地上 48 層、地下 5 層、高約 225 米；2 樓設聯動主視覺與新宿街景展示。原址為新宿 Milano-za，曾是《新世紀福音戰士劇場版：死與新生》主要上映館、《Air／真心為你》內部拍攝地及《新・福音戰士劇場版》0706 作戰會場。</p><h4>詳情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 的「LIFE STYLE HOTEL EVA」客房以碇真嗣、綾波麗、式波・明日香・蘭格雷、渚薰、真希波・真理・伊拉絲多莉亞斯為主題，18 樓辦理入住，樓層播放爵士風福音戰士音樂。白根ゆたんぽ新繪插圖用於房內畫作及住宿特典；每位住客獲一套馬克杯、盥洗包、托特包、T 恤，退房時可帶走房卡。迎賓甜點（各駕駛員主題馬卡龍）與福音戰士主題早餐盒由初號機造型機械人送到房門，到達時房內電話響起通知。薰房浴室有 Pen Pen 剪影，洗手台旁有薰插圖與主題花飾；真嗣房紫色、麗房藍色、明日香房紅色、真理房粉紅色，分別呼應初號機、零號機、2 號機、8 號機。</p><h4>相關資訊</h4><p>17 樓 JAM17 BAR 住客可免費獲一杯原創聯動雞尾酒或無酒精雞尾酒，每杯附隨機限定杯墊；非住客亦可使用酒吧。聯動客房住宿至 2023 年 7 月 20 日（星期四），客房有 3 種面積可選。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜于 2023 年 5 月 12 日（星期五）发表实地报告，采访东急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT。塔楼地上 48 层、地下 5 层、高约 225 米；2 楼设联动主视觉与新宿街景展示。原址为新宿 Milano-za，曾是《新世纪福音战士剧场版：死与新生》主要上映馆、《Air／真心为你》内部拍摄地及《新・福音战士剧场版》0706 作战会场。</p><h4>详情</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel 的“LIFE STYLE HOTEL EVA”客房以碇真嗣、绫波丽、式波・明日香・兰格雷、渚薰、真希波・真理・伊拉丝多莉亚斯为主题，18 楼办理入住，楼层播放爵士风福音战士音乐。白根ゆたんぽ新绘插图用于房内画作及住宿特典；每位住客获一套马克杯、盥洗包、托特包、T 恤，退房时可带走房卡。迎宾甜点（各驾驶员主题马卡龙）与福音战士主题早餐盒由初号机造型机械人送到房门，到达时房内电话响起通知。薰房浴室有 Pen Pen 剪影，洗手台旁有薰插图与主题花饰；真嗣房紫色、丽房蓝色、明日香房红色、真理房粉红色，分别呼应初号机、零号机、2 号机、8 号机。</p><h4>相关信息</h4><p>17 楼 JAM17 BAR 住客可免费获一杯原创联动鸡尾酒或无酒精鸡尾酒，每杯附随机限定杯垫；非住客亦可使用酒吧。联动客房住宿至 2023 年 7 月 20 日（星期四），客房有 3 种面积可选。</p>",
+      "<h4>Overview</h4><p>EVA INFO official reporter Hina Noro published an on-site report on Friday 12 May 2023 on Evangelion Kabukicho Impact at Tokyu Kabukicho Tower. The tower has 48 floors above ground and five below, about 225m tall; the second floor held the collaboration key visual and Shinjuku streetscape displays. The site was formerly Shinjuku Milano-za, a main cinema for Evangelion: Death and Rebirth, a filming location inside for Air / The End of Evangelion, and the venue of the Shin Evangelion 0706 operation.</p><h4>Details</h4><p>The LIFE STYLE HOTEL EVA rooms at Hotel Groove Shinjuku, A Parkroyal Hotel were themed on Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa and Mari Makinami Illustrious, with check-in on the 18th floor and jazz-style Evangelion music on the floor. New illustrations by Yutanpo Shirane appeared in the rooms and stay gifts; each guest received a mug, amenity pouch, tote bag and T-shirt set and could take the room card at checkout. Welcome sweets (pilot-themed macarons) and an Evangelion breakfast box were delivered to the door by a Unit-01 robot, which rang the room phone on arrival. Kaworu's bathroom had a Pen Pen silhouette and his illustration with themed flowers by the sink; Shinji's room was purple, Rei's blue, Asuka's red and Mari's pink, matching Unit-01, Unit-00, Unit-02 and Unit-08.</p><h4>Related</h4><p>At JAM17 BAR on the 17th floor, guests received one free original collaboration cocktail or mocktail, each with a random limited coaster; non-guests could also use the bar. Collaboration-room stays ran until Thursday 20 July 2023, with three room sizes to choose from.</p>",
+      "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜が2023年5月12日（金）に東急歌舞伎町タワーのEVANGELION KABUKICHO IMPACTを取材したレポートを発表した。地上48階・地下5階、高さ約225m。2階にはコラボキービジュアルと新宿の街並み展示があった。跡地は新宿ミラノ座で、『シト新生』のメイン上映館、『Air／まごころを、君に』の内部撮影地、『シン・エヴァ』0706作戦の会場だった。</p><h4>詳細</h4><p>HOTEL GROOVE SHINJUKU, A PARKROYAL Hotelの「LIFE STYLE HOTEL EVA」は碇シンジ、綾波レイ、式波・アスカ・ラングレー、渚カヲル、真希波・マリ・イラストリアスをイメージした客室で、チェックインは18階、フロアではジャズ調のエヴァ音楽が流れた。白根ゆたんぽ描き下ろしイラストが室内と宿泊特典に使われ、宿泊者人数分マグカップ・アメニティポーチ・トートバッグ・Tシャツのセットが付き、ルームカードは持ち帰れた。ウェルカムスイーツ（各パイロットのマカロン）と朝食BOXは初号機ロボットが部屋まで運び、到着時に電話が鳴った。カヲルの部屋のバスルームにはペンペンのシルエット、洗面所にはイラストと花飾り。シンジは紫、レイは青、アスカは赤、マリはピンクで、初号機・零号機・2号機・8号機のカラーだった。</p><h4>関連情報</h4><p>17階JAM17 BARでは宿泊者にオリジナルコラボカクテルまたはノンアルコールカクテル1杯が無料で、ドリンクごとに限定コースターがランダムで付いた。宿泊者以外も利用できた。コラボルーム宿泊は2023年7月20日（木）までで、客室は3タイプの広さから選べた。</p>",
+      "<h4>개요</h4><p>에바 인포 공식 리포터 노로 히나가 2023년 5월 12일(금) 도큐 가부키초 타워의 에반게리온 가부키초 임팩트 취재 리포트를 발표했다. 지상 48층·지하 5층, 높이 약 225m이며 2층에는 콜라보 키 비주얼과 신주쿠 거리 전시가 있었다. 부지는 옛 신주쿠 밀라노좌로, 극장판 사도와 신생의 메인 상영관, Air/진심을 너에게 내부 촬영지, 신 에반게리온 0706 작전 회장이었다.</p><h4>상세</h4><p>호텔 그루브 신주쿠의 LIFE STYLE HOTEL EVA 객실은 이카리 신지, 아야나미 레이, 시키나미 아스카 랑그레이, 나기사 카오루, 마키나미 마리 일러스트리어스를 주제로 했고 체크인은 18층, 층에서는 재즈풍 에반게리온 음악이 흘렀다. 시라네 유탄포의 신규 일러스트가 객실과 숙박 특전에 쓰였으며 투숙객 수만큼 머그컵·어메니티 파우치·토트백·티셔츠 세트가 제공되고 룸카드는 가져갈 수 있었다. 웰컴 스위트(파일럿 마카롱)와 아침식사 박스는 초호기 로봇이 방까지 배달했고 도착 시 전화가 울렸다. 카오루 방 욕실에는 펜펜 실루엣, 세면대에는 일러스트와 꽃 장식이 있었다. 신지는 보라, 레이는 파랑, 아스카는 빨강, 마리는 분홍으로 초호기·영호기·2호기·8호기 색상이었다.</p><h4>관련 정보</h4><p>17층 JAM17 BAR에서는 투숙객에게 오리지널 콜라보 칵테일 또는 무알코올 칵테일 1잔이 무료였고 음료마다 한정 코스터가 무작위로 제공됐다. 비투숙객도 이용할 수 있었다. 콜라보 룸 숙박은 2023년 7월 20일(목)까지였고 객실 크기는 3종류였다.</p>",
+      "<h4>Resumen</h4><p>Hina Noro, reportera oficial de EVA INFO, publicó el viernes 12 de mayo de 2023 una cobertura de Evangelion Kabukicho Impact en Tokyu Kabukicho Tower. La torre tiene 48 plantas sobre rasante y cinco subterráneas, unos 225 m; en la segunda planta estaban el visual principal y escenas de Shinjuku. El solar fue el Shinjuku Milano-za, cine principal de Death and Rebirth, lugar de rodaje interior de Air / The End of Evangelion y sede de la operación 0706 de Shin Evangelion.</p><h4>Detalles</h4><p>Las habitaciones LIFE STYLE HOTEL EVA de Hotel Groove Shinjuku, A Parkroyal Hotel, se basaban en Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa y Mari Makinami Illustrious, con registro en la planta 18 y música de Evangelion en clave de jazz. Las ilustraciones nuevas de Yutanpo Shirane decoraban las habitaciones y los regalos; cada huésped recibió taza, neceser, bolsa tote y camiseta, y podía llevarse la tarjeta al salir. Los dulces de bienvenida (macarons de cada piloto) y la caja de desayuno llegaban con un robot Unidad-01 que llamaba por teléfono al llegar. El baño de Kaworu tenía la silueta de Pen Pen y su ilustración con flores junto al lavabo; Shinji era morado, Rei azul, Asuka rojo y Mari rosa, como las Unidades 01, 00, 02 y 08.</p><h4>Relacionado</h4><p>En JAM17 BAR, planta 17, los huéspedes recibían gratis un cóctel o cóctel sin alcohol original, cada uno con posavasos limitado aleatorio; también podían entrar no huéspedes. Las estancias fueron hasta el jueves 20 de julio de 2023, con tres tamaños de habitación.</p>",
+      "<h4>Aperçu</h4><p>Hina Noro, reporter officielle d'EVA INFO, a publié le vendredi 12 mai 2023 un reportage sur Evangelion Kabukicho Impact à la Tokyu Kabukicho Tower. La tour compte 48 étages et cinq sous-sols, environ 225 m ; le deuxième étage présentait le visuel principal et des décors de Shinjuku. Le site était l'ancien Shinjuku Milano-za, cinéma principal de Death and Rebirth, lieu de tournage intérieur d'Air / The End of Evangelion et lieu de l'opération 0706 de Shin Evangelion.</p><h4>Détails</h4><p>Les chambres LIFE STYLE HOTEL EVA de l'Hotel Groove Shinjuku, A Parkroyal Hotel, étaient dédiées à Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Kaworu Nagisa et Mari Makinami Illustrious, enregistrement au 18e étage et musique Evangelion jazzy. Les illustrations inédites de Yutanpo Shirane ornaient chambres et cadeaux ; chaque client recevait mug, trousse, tote bag et T-shirt et pouvait garder la carte. Les douceurs de bienvenue (macarons des pilotes) et le coffret petit-déjeuner étaient livrés par un robot Unité-01 qui téléphonait à l'arrivée. La salle de bain de Kaworu portait la silhouette de Pen Pen, avec son illustration et des fleurs près du lavabo ; Shinji violet, Rei bleu, Asuka rouge, Mari rose, comme les Unités 01, 00, 02 et 08.</p><h4>Liens</h4><p>Au JAM17 BAR du 17e étage, un cocktail ou mocktail original était offert aux clients, avec dessous de verre limité aléatoire ; les non-clients pouvaient aussi y entrer. Les séjours ont duré jusqu'au jeudi 20 juillet 2023, avec trois tailles de chambre.</p>"
+    ],
+    "d": [
+      "EVA INFO 官方記者野呂陽菜 2023 年 5 月 12 日發表實地報告，採訪東急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 及 HOTEL GROOVE SHINJUKU 聯動客房，住宿至 2023 年 7 月 20 日。",
+      "EVA INFO 官方記者野呂陽菜 2023 年 5 月 12 日發表實地報告，採訪東急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 及 HOTEL GROOVE SHINJUKU 聯動客房，住宿至 2023 年 7 月 20 日。",
+      "EVA INFO 官方记者野吕阳菜 2023 年 5 月 12 日发表实地报告，采访东急歌舞伎町塔 EVANGELION KABUKICHO IMPACT 及 HOTEL GROOVE SHINJUKU 联动客房，住宿至 2023 年 7 月 20 日。",
+      "EVA INFO reporter Hina Noro published an on-site report on 12 May 2023 covering Evangelion Kabukicho Impact at Tokyu Kabukicho Tower and the Hotel Groove Shinjuku collaboration rooms, available for stays until 20 July 2023.",
+      "エヴァインフォ公式レポーター野呂陽菜が2023年5月12日に東急歌舞伎町タワーのEVANGELION KABUKICHO IMPACTとHOTEL GROOVE SHINJUKUコラボルームを取材。宿泊は2023年7月20日まで。",
+      "에바 인포 공식 리포터 노로 히나가 2023년 5월 12일 도큐 가부키초 타워 에반게리온 가부키초 임팩트와 호텔 그루브 신주쿠 콜라보 룸을 취재했다. 숙박은 2023년 7월 20일까지였다.",
+      "La reportera oficial de EVA INFO, Hina Noro, publicó el 12 de mayo de 2023 una cobertura de Evangelion Kabukicho Impact en Tokyu Kabukicho Tower y las habitaciones de Hotel Groove Shinjuku, con estancias hasta el 20 de julio de 2023.",
+      "Hina Noro, reporter officielle d'EVA INFO, a publié le 12 mai 2023 un reportage sur Evangelion Kabukicho Impact à la Tokyu Kabukicho Tower et les chambres de l'Hotel Groove Shinjuku, séjours jusqu'au 20 juillet 2023."
+    ],
+    "p1": [
+      "聯動客房住宿至：2023-07-20（星期四）",
+      "聯動客房住宿至：2023-07-20（星期四）",
+      "联动客房住宿至：2023-07-20（星期四）",
+      "Collaboration-room stays until: Thu 20 Jul 2023",
+      "コラボルーム宿泊：2023年7月20日（木）まで",
+      "콜라보 룸 숙박: 2023년 7월 20일(목)까지",
+      "Estancias en habitaciones de colaboración hasta: jue. 20 jul. 2023",
+      "Séjours en chambre de collaboration jusqu'au jeu. 20 juil. 2023"
+    ],
+    "p2": [
+      "地點：東急歌舞伎町塔／HOTEL GROOVE SHINJUKU",
+      "地點：東急歌舞伎町塔／HOTEL GROOVE SHINJUKU",
+      "地点：东急歌舞伎町塔／HOTEL GROOVE SHINJUKU",
+      "Venue: Tokyu Kabukicho Tower / Hotel Groove Shinjuku",
+      "会場：東急歌舞伎町タワー／HOTEL GROOVE SHINJUKU",
+      "장소: 도큐 가부키초 타워 / 호텔 그루브 신주쿠",
+      "Lugar: Tokyu Kabukicho Tower / Hotel Groove Shinjuku",
+      "Lieu : Tokyu Kabukicho Tower / Hotel Groove Shinjuku"
+    ],
+    "gal1": [
+      "東急歌舞伎町塔外觀",
+      "東急歌舞伎町塔外觀",
+      "东急歌舞伎町塔外观",
+      "Tokyu Kabukicho Tower exterior",
+      "東急歌舞伎町タワー外観",
+      "도큐 가부키초 타워 외관",
+      "Exterior de Tokyu Kabukicho Tower",
+      "Extérieur de la Tokyu Kabukicho Tower"
+    ],
+    "gal2": [
+      "2 樓聯動主視覺展示",
+      "2 樓聯動主視覺展示",
+      "2 楼联动主视觉展示",
+      "Second-floor collaboration key visual display",
+      "2階コラボキービジュアル展示",
+      "2층 콜라보 키 비주얼 전시",
+      "Visual de colaboración en la segunda planta",
+      "Visuel de collaboration au deuxième étage"
+    ],
+    "gal3": [
+      "新宿街景聯動展示牆",
+      "新宿街景聯動展示牆",
+      "新宿街景联动展示墙",
+      "Shinjuku streetscape collaboration display wall",
+      "新宿街並みコラボ展示壁",
+      "신주쿠 거리 콜라보 전시벽",
+      "Muro expositivo de Shinjuku",
+      "Mur d'exposition Shinjuku"
+    ],
+    "gal4": [
+      "記者與新宿街景展示合照",
+      "記者與新宿街景展示合照",
+      "记者与新宿街景展示合照",
+      "Reporter posing with the Shinjuku streetscape display",
+      "新宿街並み展示とレポーター",
+      "신주쿠 거리 전시와 리포터",
+      "Reportera junto a la escena de Shinjuku",
+      "Reporter devant le décor de Shinjuku"
+    ],
+    "gal5": [
+      "18 樓酒店櫃台辦理入住",
+      "18 樓酒店櫃台辦理入住",
+      "18 楼酒店柜台办理入住",
+      "Check-in at the 18th-floor hotel desk",
+      "18階ホテルフロントでチェックイン",
+      "18층 호텔 데스크 체크인",
+      "Registro en la planta 18",
+      "Enregistrement au 18e étage"
+    ],
+    "gal6": [
+      "LIFE STYLE HOTEL EVA 霓虹燈牌與記者",
+      "LIFE STYLE HOTEL EVA 霓虹燈牌與記者",
+      "LIFE STYLE HOTEL EVA 霓虹灯牌与记者",
+      "LIFE STYLE HOTEL EVA neon sign with reporter",
+      "LIFE STYLE HOTEL EVAネオンとレポーター",
+      "LIFE STYLE HOTEL EVA 네온과 리포터",
+      "Neón LIFE STYLE HOTEL EVA con la reportera",
+      "Néon LIFE STYLE HOTEL EVA avec la reporter"
+    ],
+    "gal7": [
+      "渚薰主題客房",
+      "渚薰主題客房",
+      "渚薰主题客房",
+      "Kaworu Nagisa themed room",
+      "渚カヲルルーム",
+      "나기사 카오루 룸",
+      "Habitación de Kaworu Nagisa",
+      "Chambre Kaworu Nagisa"
+    ],
+    "gal8": [
+      "浴室 Pen Pen 剪影",
+      "浴室 Pen Pen 剪影",
+      "浴室 Pen Pen 剪影",
+      "Pen Pen silhouette in the bathroom",
+      "バスルームのペンペンシルエット",
+      "욕실 펜펜 실루엣",
+      "Silueta de Pen Pen en el baño",
+      "Silhouette de Pen Pen dans la salle de bain"
+    ],
+    "gal9": [
+      "洗手台與薰插圖花飾",
+      "洗手台與薰插圖花飾",
+      "洗手台与薰插图花饰",
+      "Sink with Kaworu illustration and flowers",
+      "洗面所とカヲルイラスト・花飾り",
+      "세면대와 카오루 일러스트·꽃",
+      "Lavabo con ilustración de Kaworu y flores",
+      "Lavabo, illustration de Kaworu et fleurs"
+    ],
+    "gal10": [
+      "明日香畫作與住宿特典 T 恤",
+      "明日香畫作與住宿特典 T 恤",
+      "明日香画作与住宿特典 T 恤",
+      "Asuka artwork and stay-gift T-shirt",
+      "アスカ画と宿泊特典Tシャツ",
+      "아스카 그림과 숙박 특전 티셔츠",
+      "Obra de Asuka y camiseta de regalo",
+      "Œuvre Asuka et T-shirt cadeau"
+    ],
+    "gal11": [
+      "住宿特典馬克杯、托特包與 T 恤",
+      "住宿特典馬克杯、托特包與 T 恤",
+      "住宿特典马克杯、托特包与 T 恤",
+      "Stay gifts: mug, tote bag and T-shirts",
+      "宿泊特典マグカップ・トートバッグ・Tシャツ",
+      "숙박 특전 머그컵·토트백·티셔츠",
+      "Regalos: taza, tote y camisetas",
+      "Cadeaux : mug, tote bag et T-shirts"
+    ],
+    "gal12": [
+      "迎賓馬卡龍與早餐盒",
+      "迎賓馬卡龍與早餐盒",
+      "迎宾马卡龙与早餐盒",
+      "Welcome macarons and breakfast box",
+      "ウェルカムマカロンと朝食BOX",
+      "웰컴 마카롱과 아침식사 박스",
+      "Macarons de bienvenida y caja de desayuno",
+      "Macarons de bienvenue et coffret petit-déjeuner"
+    ],
+    "gal13": [
+      "初號機送餐機械人在走廊",
+      "初號機送餐機械人在走廊",
+      "初号机送餐机械人在走廊",
+      "Unit-01 delivery robot in the corridor",
+      "廊下の初号機配達ロボット",
+      "복도의 초호기 배달 로봇",
+      "Robot Unidad-01 en el pasillo",
+      "Robot Unité-01 dans le couloir"
+    ],
+    "gal14": [
+      "初號機機械人到達房門",
+      "初號機機械人到達房門",
+      "初号机机械人到达房门",
+      "Unit-01 robot arriving at the room door",
+      "部屋のドアに着く初号機ロボット",
+      "방 문에 도착한 초호기 로봇",
+      "Robot Unidad-01 en la puerta",
+      "Robot Unité-01 à la porte"
+    ],
+    "gal15": [
+      "窗邊享用聯動餐點",
+      "窗邊享用聯動餐點",
+      "窗边享用联动餐点",
+      "Enjoying the collaboration food by the window",
+      "窓辺でコラボメニュー",
+      "창가에서 콜라보 메뉴",
+      "Comida de colaboración junto a la ventana",
+      "Repas de collaboration près de la fenêtre"
+    ],
+    "gal16": [
+      "碇真嗣主題客房",
+      "碇真嗣主題客房",
+      "碇真嗣主题客房",
+      "Shinji Ikari themed room",
+      "碇シンジルーム",
+      "이카리 신지 룸",
+      "Habitación de Shinji Ikari",
+      "Chambre Shinji Ikari"
+    ],
+    "gal17": [
+      "綾波麗主題客房",
+      "綾波麗主題客房",
+      "绫波丽主题客房",
+      "Rei Ayanami themed room",
+      "綾波レイルーム",
+      "아야나미 레이 룸",
+      "Habitación de Rei Ayanami",
+      "Chambre Rei Ayanami"
+    ],
+    "gal18": [
+      "明日香主題客房",
+      "明日香主題客房",
+      "明日香主题客房",
+      "Asuka themed room",
+      "アスカルーム",
+      "아스카 룸",
+      "Habitación de Asuka",
+      "Chambre Asuka"
+    ],
+    "gal19": [
+      "真希波・真理主題客房",
+      "真希波・真理主題客房",
+      "真希波・真理主题客房",
+      "Mari Makinami themed room",
+      "真希波・マリルーム",
+      "마키나미 마리 룸",
+      "Habitación de Mari Makinami",
+      "Chambre Mari Makinami"
+    ],
+    "gal20": [
+      "客房夜景氛圍",
+      "客房夜景氛圍",
+      "客房夜景氛围",
+      "Collaboration room at night",
+      "客室の夜景",
+      "객실 야경 분위기",
+      "Habitación de noche",
+      "Chambre de nuit"
+    ],
+    "gal21": [
+      "JAM17 BAR 聯動飲品與限定杯墊",
+      "JAM17 BAR 聯動飲品與限定杯墊",
+      "JAM17 BAR 联动饮品与限定杯垫",
+      "JAM17 BAR collaboration drinks and limited coasters",
+      "JAM17 BARコラボドリンクと限定コースター",
+      "JAM17 BAR 콜라보 음료와 한정 코스터",
+      "Bebidas y posavasos de JAM17 BAR",
+      "Boissons et dessous de verre JAM17 BAR"
+    ],
+    "gal22": [
+      "記者在 JAM17 BAR",
+      "記者在 JAM17 BAR",
+      "记者在 JAM17 BAR",
+      "Reporter at JAM17 BAR",
+      "JAM17 BARのレポーター",
+      "JAM17 BAR의 리포터",
+      "Reportera en JAM17 BAR",
+      "Reporter au JAM17 BAR"
+    ]
+  },
+  "related": [
+    "collab:v12",
+    "collab:e5"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜實地採訪東急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT，包括 HOTEL GROOVE SHINJUKU 的聯動客房。</p><h4>詳情</h4><p>報告介紹以真嗣、麗、明日香、薰及真希波為主題的客房、白根ゆたんぽ新繪插圖周邊、迎賓甜點與早餐盒，以及由初號機機械人送餐的安排。</p>",
-   "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜實地採訪東急歌舞伎町塔嘅 EVANGELION KABUKICHO IMPACT，包括 HOTEL GROOVE SHINJUKU 嘅聯動客房。</p><h4>詳情</h4><p>報告介紹以真嗣、麗、明日香、薰同真希波為主題嘅客房、白根ゆたんぽ新繪插圖周邊、迎賓甜點同早餐盒，以同由初號機機械人送餐嘅安排。</p>",
-   "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜实地采访东急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT，包括 HOTEL GROOVE SHINJUKU 的联动客房。</p><h4>详情</h4><p>报告介绍以真嗣、丽、明日香、薰及真希波为主题的客房、白根ゆたんぽ新绘插图周边、迎宾甜点与早餐盒，以及由初号机机械人送餐的安排。</p>",
-   "<h4>Overview</h4><p>Official EVA INFO reporter Hina Noro visited Evangelion Kabukicho Impact at Tokyu Kabukicho Tower, including the Hotel Groove Shinjuku collaboration rooms.</p><h4>Details</h4><p>The report covered rooms themed on Shinji, Rei, Asuka, Kaworu and Mari, goods with new art by Yutanpo Shirane, welcome sweets, a breakfast box and delivery by a Unit-01 robot.</p>",
-   "<h4>概要</h4><p>エヴァインフォ公式レポーターの野呂陽菜が、東急歌舞伎町タワーのEVANGELION KABUKICHO IMPACTとHOTEL GROOVE SHINJUKUのコラボルームを取材した。</p><h4>詳細</h4><p>シンジ・レイ・アスカ・カヲル・マリをイメージした客室、白根ゆたんぽ描き下ろしグッズ、ウェルカムスイーツと朝食BOX、初号機ロボットによる配膳などが紹介された。</p>",
-   "<h4>개요</h4><p>에바 인포 공식 리포터 노로 히나가 도큐 가부키초 타워의 에반게리온 가부키초 임팩트와 호텔 그루브 신주쿠 콜라보 룸을 취재했다.</p><h4>상세</h4><p>신지·레이·아스카·카오루·마리를 이미지한 객실, 시라네 유탄포의 신규 일러스트 상품, 웰컴 스위트와 아침 식사 박스, 초호기 로봇 배달 등이 소개됐다.</p>",
-   "<h4>Resumen</h4><p>La reportera oficial de EVA INFO, Hina Noro, visitó Evangelion Kabukicho Impact en Tokyu Kabukicho Tower, incluidas las habitaciones de Hotel Groove Shinjuku.</p><h4>Detalles</h4><p>El informe mostró habitaciones de Shinji, Rei, Asuka, Kaworu y Mari, productos con arte de Yutanpo Shirane, dulces de bienvenida, desayuno y entrega con un robot de la Unidad-01.</p>",
-   "<h4>Aperçu</h4><p>La reporter officielle d’EVA INFO, Hina Noro, a visité Evangelion Kabukicho Impact à la Tokyu Kabukicho Tower, dont les chambres de l’Hotel Groove Shinjuku.</p><h4>Détails</h4><p>Le reportage présentait les chambres Shinji, Rei, Asuka, Kaworu et Mari, les produits illustrés par Yutanpo Shirane, les douceurs, le petit-déjeuner et la livraison par un robot Unité-01.</p>"
+  "images": [
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3ac0ca665f4019411d9733e0264f28fb.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aaae99029d80deb9ab9598080a8ca02f.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1ec0f4f4be5f7c565f3363218e5b1f8b.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-97e58bc650001f8c88ae07b871c3df36.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ee2df3cd99bf4371b87e65598cafb11b.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6a10b866314c60827a561920c0d9b665.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5f8c8bbe5844718f183ba961393205de.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c2338ca9d1fa311dedad8d02db748cd.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-639e787dbf9d86fee20e51d842cf23b9.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b35e451b31dd9a7b1780433f8e3e7e1d.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa47dead7a5adf2ae278062ae9f6d06c.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-43ff5a0bc161a55355d172a3ba62a65d.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ea104c54ec83934b1919687c04f7286e.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a5af61a4897c6cdd3ad6cd5eb924ed87.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fd23cb45c0105c092395769cf27d461a.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-02e37f551cba9e2aeb59df5b6b1e42b8.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a033ed27e272299eefdec9cefd29fc7.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b80b357d9c8c1d7b5dc350658f3de85a.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f55e1f6e5ff5268abfcf0baea1606806.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-da3f74d7e307e5eb153602638ad95af2.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c3822c52a2321ab0a87238267ed07401.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-479db01e20b3633efdb787f4a00ad9ca.webp",
+      "altKey": "gal22"
+    }
   ],
-  "d": [
-   "EVA INFO 官方記者野呂陽菜實地採訪東急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT，包括 HOTEL GROOVE SHINJUKU 的聯動客房。",
-   "EVA INFO 官方記者野呂陽菜實地採訪東急歌舞伎町塔嘅 EVANGELION KABUKICHO IMPACT，包括 HOTEL GROOVE SHINJUKU 嘅聯動客房。",
-   "EVA INFO 官方记者野吕阳菜实地采访东急歌舞伎町塔的 EVANGELION KABUKICHO IMPACT，包括 HOTEL GROOVE SHINJUKU 的联动客房。",
-   "Official EVA INFO reporter Hina Noro visited Evangelion Kabukicho Impact at Tokyu Kabukicho Tower, including the Hotel Groove Shinjuku collaboration rooms.",
-   "エヴァインフォ公式レポーターの野呂陽菜が、東急歌舞伎町タワーのEVANGELION KABUKICHO IMPACTとHOTEL GROOVE SHINJUKUのコラボルームを取材した。",
-   "에바 인포 공식 리포터 노로 히나가 도큐 가부키초 타워의 에반게리온 가부키초 임팩트와 호텔 그루브 신주쿠 콜라보 룸을 취재했다.",
-   "La reportera oficial de EVA INFO, Hina Noro, visitó Evangelion Kabukicho Impact en Tokyu Kabukicho Tower, incluidas las habitaciones de Hotel Groove Shinjuku.",
-   "La reporter officielle d’EVA INFO, Hina Noro, a visité Evangelion Kabukicho Impact à la Tokyu Kabukicho Tower, dont les chambres de l’Hotel Groove Shinjuku."
-  ],
-  "p1": [
-   "日期／期間：2023-05-12",
-   "日期／期間：2023-05-12",
-   "日期／期间：2023-05-12",
-   "Date / Period: 2023-05-12",
-   "日付・期間：2023-05-12",
-   "날짜·기간：2023-05-12",
-   "Fecha / periodo: 2023-05-12",
-   "Date / période: 2023-05-12"
-  ]
- }
+  "coverage": {
+    "sourceImages": 23,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-21"
 }
