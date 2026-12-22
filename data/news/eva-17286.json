@@ -1,83 +1,382 @@
 {
- "id": "eva-17286",
- "publishedAt": "2022-07-26",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/17286",
-   "label": "EVA INFO JP",
-   "publishedAt": "2022-07-26"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "NERV與WILLE標誌新商品登場，池袋店8月1日起舉行主題展銷 NERV & WILLE Mark Goods Launch, Ikebukuro Fair from 1 August NERV＆WILLEマーク新商品登場、池袋で8月1日よりフェア開催|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/17286",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2022 年 7 月 26 日",
-   "2022 年 7 月 26 日",
-   "2022 年 7 月 26 日",
-   "26 Jul 2022",
-   "2022年7月26日",
-   "2022년 7월 26일",
-   "26 jul 2022",
-   "26 juil. 2022"
+  "id": "eva-17286",
+  "publishedAt": "2022-07-26",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/17286",
+      "label": "EVA INFO JP",
+      "publishedAt": "2022-07-26"
+    }
   ],
-  "t": [
-   "NERV與WILLE標誌新商品登場，池袋店8月1日起舉行主題展銷",
-   "NERV與WILLE標誌新商品登場，池袋店8月1日起舉行主題展銷",
-   "NERV与WILLE标志新商品登场，池袋店8月1日起举行主题展销",
-   "NERV & WILLE Mark Goods Launch, Ikebukuro Fair from 1 August",
-   "NERV＆WILLEマーク新商品登場、池袋で8月1日よりフェア開催",
-   "NERV·WILLE 마크 신상품 등장, 이케부쿠로 페어 8월 1일 시작",
-   "Productos NERV y WILLE, feria en Ikebukuro desde el 1 de agosto",
-   "Produits NERV et WILLE, foire à Ikebukuro dès le 1er août"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE推出聚焦NERV與WILLE標誌的新商品，池袋TOKYO-01店8月1日起舉行「NERV＆WILLE展銷」。",
-   "EVANGELION STORE推出聚焦NERV與WILLE標誌的新商品，池袋TOKYO-01店8月1日起舉行「NERV＆WILLE展銷」。",
-   "EVANGELION STORE推出聚焦NERV与WILLE标志的新商品，池袋TOKYO-01店8月1日起举行「NERV＆WILLE展销」。",
-   "EVANGELION STORE launched NERV and WILLE mark goods, with a NERV & WILLE Fair at Ikebukuro TOKYO-01 from 1 August.",
-   "EVANGELION STOREでNERV・WILLEマークの新商品が登場し、池袋TOKYO-01で8月1日より「NERV＆WILLEフェア」を開催。",
-   "EVANGELION STORE에서 NERV·WILLE 마크 신상품이 등장했고 이케부쿠로 TOKYO-01에서 8월 1일부터 「NERV＆WILLE 페어」가 열렸다.",
-   "EVANGELION STORE lanzó productos con los logos NERV y WILLE, con feria en Ikebukuro TOKYO-01 desde el 1 de agosto.",
-   "EVANGELION STORE a lancé des produits aux logos NERV et WILLE, foire à Ikebukuro TOKYO-01 dès le 1er août."
+  "search": "NERV WILLE KREDIT EVANGELION STORE TOKYO-01 池袋 デスクパッドポーチ クリアファイルホルダー 今治タオル アルミカードケース クリアジップポーチ シヤチハタ ネーム9 Shachihata 除菌シート 箱根湯本えゔぁ屋 |cat.news",
+  "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d002149953fab3c709129e90992725e7.webp",
+  "link": "https://www.eva-info.jp/17286",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2022 年 7 月 26 日",
+      "2022 年 7 月 26 日",
+      "2022 年 7 月 26 日",
+      "26 Jul 2022",
+      "2022年7月26日",
+      "2022년 7월 26일",
+      "26 jul 2022",
+      "26 juil. 2022"
+    ],
+    "t": [
+      "NERV與WILLE標誌新商品登場，池袋店8月1日起舉行主題展銷",
+      "NERV與WILLE標誌新商品登場，池袋店8月1日起舉行主題展銷",
+      "NERV与WILLE标志新商品登场，池袋店8月1日起举行主题展销",
+      "NERV & WILLE Mark Goods Launch, Ikebukuro Fair from 1 August",
+      "NERV＆WILLEマーク新商品登場、池袋で8月1日よりフェア開催",
+      "NERV·WILLE 마크 신상품 등장, 이케부쿠로 페어 8월 1일 시작",
+      "Productos NERV y WILLE, feria en Ikebukuro desde el 1 de agosto",
+      "Produits NERV et WILLE, foire à Ikebukuro dès le 1er août"
+    ],
+    "short": [
+      "EVANGELION STORE推出聚焦NERV與WILLE標誌的新商品，池袋TOKYO-01店8月1日起舉行「NERV＆WILLE展銷」。",
+      "EVANGELION STORE推出聚焦NERV與WILLE標誌的新商品，池袋TOKYO-01店8月1日起舉行「NERV＆WILLE展銷」。",
+      "EVANGELION STORE推出聚焦NERV与WILLE标志的新商品，池袋TOKYO-01店8月1日起举行「NERV＆WILLE展销」。",
+      "EVANGELION STORE launched NERV and WILLE mark goods, with a NERV & WILLE Fair at Ikebukuro TOKYO-01 from 1 August.",
+      "EVANGELION STOREでNERV・WILLEマークの新商品が登場し、池袋TOKYO-01で8月1日より「NERV＆WILLEフェア」を開催。",
+      "EVANGELION STORE에서 NERV·WILLE 마크 신상품이 등장했고 이케부쿠로 TOKYO-01에서 8월 1일부터 「NERV＆WILLE 페어」가 열렸다.",
+      "EVANGELION STORE lanzó productos con los logos NERV y WILLE, con feria en Ikebukuro TOKYO-01 desde el 1 de agosto.",
+      "EVANGELION STORE a lancé des produits aux logos NERV et WILLE, foire à Ikebukuro TOKYO-01 dès le 1er août."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE於2022年7月26日（星期二）公布聚焦「NERV標誌」與「WILLE標誌」的新商品陸續登場，池袋EVANGELION STORE TOKYO-01自2022年8月1日（星期一）起舉行「NERV＆WILLE展銷」。</p><h4>詳情</h4><p>8月1日（星期一）起店頭發售：桌面收納袋（NERV、WILLE、KREDIT）約318×234×厚5mm，各3,080日圓（含稅），可收納筆、文具、文件、信封與充電線，薄身可置於顯示器旁、抽屜或袋中；透明文件夾收納冊（WILLE）330×247mm、20袋、最多收40張A4文件夾，1,320日圓；明信片收納冊（WILLE）162×122mm、20袋、最多40張，990日圓；今治面巾（NERV、WILLE）約340×850mm，各2,200日圓，今治毛巾品牌認定編號第2022-1180號，圖案含標誌、初號機與Wunder等元素。</p><h4>詳情</h4><p>8月11日（星期四、公眾假期）起店頭發售：鋁製卡片盒（NERV、WILLE）約63×95mm，各1,320日圓，拉下左下槓桿卡片即階梯式彈出；透明拉鏈袋（NERV、WILLE、初號機、2號機、Mark.06）約130×90mm，各1,100日圓，透明配色附登山扣。</p><h4>詳情</h4><p>Shachihata Name 9印章（NERV、WILLE、初號機，全3種）2022年7月26日（星期二）起接受預約，預定2022年10月下旬發售，各2,970日圓（含稅），本體H68.3×φ18.8mm、印面φ9.5mm。每種本體顏色與可選印面不同，印面圖案NERV、WILLE、初號機各6種選1，可加入3字以內文字。收到商品後剪下包裝內專用明信片填寫寄回，Shachihata確認原稿後約8日（不含週末及公眾假期）寄出印面，印面製作費與運費已含；字體可選楷書、角哥德體、丸哥德體，墨色可選朱、紫、赤、藍、綠、黑（未選為朱色）；不寄送日本國外，長期休假前申請或配送情況可能延遲，實際印影視按壓方式略粗。</p><h4>相關資訊</h4><p>全部商品於EVANGELION STORE Yahoo!店（網店）、EVANGELION STORE TOKYO-01（池袋）及箱根湯本EVA屋販售。展銷期間於TOKYO-01店內單次消費滿5,000日圓（含稅），每筆交易隨機贈原創除菌濕巾1包（全2種）1個。圖片為示意，數量有限，規格可能未預告更改，庫存向各店查詢；感染擴大時營業內容可能變更，經網誌、Twitter與Facebook公布。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE於2022年7月26日（星期二）公布聚焦「NERV標誌」與「WILLE標誌」的新商品陸續登場，池袋EVANGELION STORE TOKYO-01自2022年8月1日（星期一）起舉行「NERV＆WILLE展銷」。</p><h4>詳情</h4><p>8月1日（星期一）起店頭發售：桌面收納袋（NERV、WILLE、KREDIT）約318×234×厚5mm，各3,080日圓（含稅），可收納筆、文具、文件、信封與充電線，薄身可置於顯示器旁、抽屜或袋中；透明文件夾收納冊（WILLE）330×247mm、20袋、最多收40張A4文件夾，1,320日圓；明信片收納冊（WILLE）162×122mm、20袋、最多40張，990日圓；今治面巾（NERV、WILLE）約340×850mm，各2,200日圓，今治毛巾品牌認定編號第2022-1180號，圖案含標誌、初號機與Wunder等元素。</p><h4>詳情</h4><p>8月11日（星期四、公眾假期）起店頭發售：鋁製卡片盒（NERV、WILLE）約63×95mm，各1,320日圓，拉下左下槓桿卡片即階梯式彈出；透明拉鏈袋（NERV、WILLE、初號機、2號機、Mark.06）約130×90mm，各1,100日圓，透明配色附登山扣。</p><h4>詳情</h4><p>Shachihata Name 9印章（NERV、WILLE、初號機，全3種）2022年7月26日（星期二）起接受預約，預定2022年10月下旬發售，各2,970日圓（含稅），本體H68.3×φ18.8mm、印面φ9.5mm。每種本體顏色與可選印面不同，印面圖案NERV、WILLE、初號機各6種選1，可加入3字以內文字。收到商品後剪下包裝內專用明信片填寫寄回，Shachihata確認原稿後約8日（不含週末及公眾假期）寄出印面，印面製作費與運費已含；字體可選楷書、角哥德體、丸哥德體，墨色可選朱、紫、赤、藍、綠、黑（未選為朱色）；不寄送日本國外，長期休假前申請或配送情況可能延遲，實際印影視按壓方式略粗。</p><h4>相關資訊</h4><p>全部商品於EVANGELION STORE Yahoo!店（網店）、EVANGELION STORE TOKYO-01（池袋）及箱根湯本EVA屋販售。展銷期間於TOKYO-01店內單次消費滿5,000日圓（含稅），每筆交易隨機贈原創除菌濕巾1包（全2種）1個。圖片為示意，數量有限，規格可能未預告更改，庫存向各店查詢；感染擴大時營業內容可能變更，經網誌、Twitter與Facebook公布。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE于2022年7月26日（星期二）公布聚焦“NERV标志”与“WILLE标志”的新商品陆续登场，池袋EVANGELION STORE TOKYO-01自2022年8月1日（星期一）起举行“NERV＆WILLE展销”。</p><h4>详情</h4><p>8月1日（星期一）起店头发售：桌面收纳袋（NERV、WILLE、KREDIT）约318×234×厚5mm，各3,080日圆（含税），可收纳笔、文具、文件、信封与充电线，薄身可置于显示器旁、抽屉或袋中；透明文件夹收纳册（WILLE）330×247mm、20袋、最多收40张A4文件夹，1,320日圆；明信片收纳册（WILLE）162×122mm、20袋、最多40张，990日圆；今治面巾（NERV、WILLE）约340×850mm，各2,200日圆，今治毛巾品牌认定编号第2022-1180号，图案含标志、初号机与Wunder等元素。</p><h4>详情</h4><p>8月11日（星期四、公众假期）起店头发售：铝制卡片盒（NERV、WILLE）约63×95mm，各1,320日圆，拉下左下杠杆卡片即阶梯式弹出；透明拉链袋（NERV、WILLE、初号机、2号机、Mark.06）约130×90mm，各1,100日圆，透明配色附登山扣。</p><h4>详情</h4><p>Shachihata Name 9印章（NERV、WILLE、初号机，全3种）2022年7月26日（星期二）起接受预约，预定2022年10月下旬发售，各2,970日圆（含税），本体H68.3×φ18.8mm、印面φ9.5mm。每种本体颜色与可选印面不同，印面图案NERV、WILLE、初号机各6种选1，可加入3字以内文字。收到商品后剪下包装内专用明信片填写寄回，Shachihata确认原稿后约8日（不含周末及公众假期）寄出印面，印面制作费与运费已含；字体可选楷书、角哥德体、丸哥德体，墨色可选朱、紫、赤、蓝、绿、黑（未选为朱色）；不寄送日本国外，长期休假前申请或配送情况可能延迟，实际印影视按压方式略粗。</p><h4>相关信息</h4><p>全部商品于EVANGELION STORE Yahoo!店（网店）、EVANGELION STORE TOKYO-01（池袋）及箱根汤本EVA屋贩售。展销期间于TOKYO-01店内单次消费满5,000日圆（含税），每笔交易随机赠原创除菌湿巾1包（全2种）1个。图片为示意，数量有限，规格可能未预告更改，库存向各店查询；感染扩大时营业内容可能变更，经网志、Twitter与Facebook公布。</p>",
+      "<h4>Overview</h4><p>EVANGELION STORE announced on Tuesday 26 July 2022 a series of new goods spotlighting the NERV and WILLE marks, with a NERV & WILLE Fair at EVANGELION STORE TOKYO-01, Ikebukuro, from Monday 1 August 2022.</p><h4>Details</h4><p>In-store from Monday 1 August: desk pad pouches (NERV, WILLE, KREDIT), about 318x234x5mm, ¥3,080 each tax included, for pens, stationery, documents, envelopes and charging cables, slim enough beside a monitor, in a drawer or in a bag; clear-file holder (WILLE), 330x247mm, 20 pockets holding up to 40 A4 clear files, ¥1,320; postcard holder (WILLE), 162x122mm, 20 pockets holding up to 40 postcards, ¥990; Imabari face towels (NERV, WILLE), about 340x850mm, ¥2,200 each, Imabari Towel brand certification No. 2022-1180, patterned with the marks, Unit-01 and Wunder motifs.</p><h4>Details</h4><p>In-store from Thursday 11 August 2022 (public holiday): aluminium card cases (NERV, WILLE), about 63x95mm, ¥1,320 each, cards stepping out when the lower-left lever is pulled; clear zip pouches (NERV, WILLE, Unit-01, Unit-02, Mark.06), about 130x90mm, ¥1,100 each, in clear colours with a carabiner.</p><h4>Details</h4><p>Shachihata Name 9 stamps (NERV, WILLE, Unit-01; three types) opened for reservation on Tuesday 26 July 2022, due late October 2022, ¥2,970 each tax included; body H68.3xφ18.8mm, stamp face φ9.5mm. Body colours and selectable faces differ by type, with six face designs each for NERV, WILLE and Unit-01 and up to three characters of text. After delivery, the enclosed postcard was cut out, completed and posted; the face was sent about eight days after Shachihata checked the artwork (excluding weekends and holidays), face production and postage included. Fonts: kaisho, square gothic or round gothic; ink vermilion, purple, red, indigo, green or black (vermilion if unselected). No shipping outside Japan; long holidays or delivery conditions could delay it, and impressions could print slightly bolder depending on pressure.</p><h4>Related</h4><p>All items were sold at EVANGELION STORE Yahoo! store (online), EVANGELION STORE TOKYO-01 (Ikebukuro) and Hakone-Yumoto Eva-ya. During the fair at TOKYO-01, each transaction of ¥5,000 or more tax included received one random original disinfectant wet-tissue pack (two types). Images were illustrative, quantities limited, specifications could change without notice, and stock was to be checked with each store; operations could change with infection spread, announced via blog, Twitter and Facebook.</p>",
+      "<h4>概要</h4><p>EVANGELION STOREでは2022年7月26日（火）に「NERVマーク」と「WILLEマーク」にスポットをあてた新商品が続々登場すると発表し、池袋のEVANGELION STORE TOKYO-01では2022年8月1日（月）より「NERV＆WILLEフェア」を開催した。</p><h4>詳細</h4><p>8月1日（月）店頭販売開始：デスクパッドポーチ（NERV、WILLE、KREDIT）約318×234×厚さ5mm、各3,080円（税込）、ペンや文房具、書類、封筒、充電コードを収納でき薄型でモニター脇や引き出し、カバンに入る。クリアファイルホルダー（WILLE）330×247mm、20ポケットでA4クリアファイル最大40枚、1,320円。ポストカードホルダー（WILLE）162×122mm、20ポケットで最大40枚、990円。今治フェイスタオル（NERV、WILLE）約340×850mm、各2,200円、今治タオルブランド認定番号第2022-1180号、マークや初号機、ヴンダーなどの総柄。</p><h4>詳細</h4><p>8月11日（木・祝）店頭販売開始：アルミカードケース（NERV、WILLE）約63×95mm、各1,320円、左下レバーを引くとカードが段差で出る。クリアジップポーチ（NERV、WILLE、初号機、2号機、Mark.06）約130×90mm、各1,100円、クリアカラーでカラビナ付き。</p><h4>詳細</h4><p>シヤチハタ ネーム9（NERV、WILLE、初号機、全3種類）は2022年7月26日（火）予約受付開始、2022年10月下旬発売予定、各2,970円（税込）、本体H68.3×φ18.8mm、印面φ9.5mm。ボディカラーと選べる印面は種類ごとに異なり、印面絵柄はNERV、WILLE、初号機各6種から1つ、文字は3文字以内。商品到着後、パッケージ同封の専用ハガキを切り取り記入して投函し、シヤチハタの原稿確認後約8日間（土日祝除く）で印面を届ける。印面製作費・送料込み。書体は楷書体、角ゴシック体、丸ゴシック体、インクは朱色、紫、赤、藍色、緑、黒（未選択は朱色）。日本国外発送不可、長期休業前や配達事情で遅れる場合があり、押し方で印影は若干太くなる。</p><h4>関連情報</h4><p>全種ともEVANGELION STORE Yahoo!店（オンライン）、EVANGELION STORE TOKYO-01（池袋）、箱根湯本えゔぁ屋で取扱い。フェア開催店舗TOKYO-01では店内5,000円（税込）以上購入で1会計につき「オリジナル除菌シート（全2種）」をランダムで1つプレゼントした。画像はイメージ、数量限定、仕様は予告なく変更する場合があり、在庫は各店舗へ確認。感染拡大により営業内容を変更する場合はブログ、Twitter、facebookで知らせる。</p>",
+      "<h4>개요</h4><p>EVANGELION STORE는 2022년 7월 26일 화요일, NERV 마크와 WILLE 마크에 주목한 신상품이 잇달아 등장한다고 발표했고 이케부쿠로 EVANGELION STORE TOKYO-01에서는 2022년 8월 1일 월요일부터 NERV＆WILLE 페어를 열었다.</p><h4>상세</h4><p>8월 1일 월요일 매장 판매 시작: 데스크 패드 파우치(NERV, WILLE, KREDIT) 약 318x234x두께 5mm, 각 3,080엔(세금 포함), 펜·문구·서류·봉투·충전 케이블 수납, 얇아 모니터 옆·서랍·가방에 들어간다. 클리어 파일 홀더(WILLE) 330x247mm, 20포켓으로 A4 클리어 파일 최대 40장, 1,320엔. 엽서 홀더(WILLE) 162x122mm, 20포켓 최대 40장, 990엔. 이마바리 페이스 타월(NERV, WILLE) 약 340x850mm, 각 2,200엔, 이마바리 타월 브랜드 인증 번호 제2022-1180호, 마크·초호기·분더 등 총무늬.</p><h4>상세</h4><p>8월 11일 목요일 공휴일 매장 판매 시작: 알루미늄 카드 케이스(NERV, WILLE) 약 63x95mm, 각 1,320엔, 왼쪽 아래 레버를 당기면 카드가 단차로 나온다. 클리어 지퍼 파우치(NERV, WILLE, 초호기, 2호기, Mark.06) 약 130x90mm, 각 1,100엔, 클리어 컬러에 카라비너 포함.</p><h4>상세</h4><p>샤치하타 네임9(NERV, WILLE, 초호기, 전 3종)는 2022년 7월 26일 화요일 예약 시작, 2022년 10월 하순 발매 예정, 각 2,970엔(세금 포함), 본체 H68.3xφ18.8mm, 인면 φ9.5mm. 보디 컬러와 선택 가능한 인면은 종류마다 다르고 인면 그림은 NERV·WILLE·초호기 각 6종 중 1개, 문자는 3자 이내. 상품 도착 후 패키지 동봉 전용 엽서를 잘라 기입해 우송하면 샤치하타 원고 확인 후 약 8일(주말·공휴일 제외)에 인면을 배송한다. 인면 제작비·송료 포함. 서체는 해서체·각고딕체·둥근고딕체, 잉크는 주색·보라·빨강·남색·초록·검정(미선택 시 주색). 일본 국외 배송 불가, 장기 휴업 전이나 배송 사정으로 늦어질 수 있고 누르는 방식에 따라 인영이 약간 굵어진다.</p><h4>관련 정보</h4><p>전 종류 모두 EVANGELION STORE Yahoo!점(온라인), EVANGELION STORE TOKYO-01(이케부쿠로), 하코네유모토 에바야에서 취급했다. 페어 개최 점포 TOKYO-01에서는 매장 5,000엔(세금 포함) 이상 구매 시 1회계당 오리지널 제균 시트(전 2종)를 무작위로 1개 증정했다. 이미지는 예시, 수량 한정, 사양은 예고 없이 변경될 수 있고 재고는 각 점포에 확인해야 했다. 감염 확대로 영업 내용이 바뀔 경우 블로그·Twitter·facebook으로 알렸다.</p>",
+      "<h4>Resumen</h4><p>EVANGELION STORE anunció el martes 26 de julio de 2022 una serie de productos centrados en los logos NERV y WILLE, con una feria NERV & WILLE en EVANGELION STORE TOKYO-01, Ikebukuro, desde el lunes 1 de agosto de 2022.</p><h4>Detalles</h4><p>En tienda desde el lunes 1 de agosto: estuches de escritorio (NERV, WILLE, KREDIT), unos 318x234x5 mm, 3.080 yenes cada uno impuestos incluidos, para bolígrafos, papelería, documentos, sobres y cables, finos para junto al monitor, un cajón o un bolso; carpeta para fundas transparentes (WILLE), 330x247 mm, 20 bolsillos para hasta 40 fundas A4, 1.320 yenes; carpeta de postales (WILLE), 162x122 mm, 20 bolsillos para hasta 40, 990 yenes; toallas faciales Imabari (NERV, WILLE), unos 340x850 mm, 2.200 yenes cada una, certificación Imabari Towel n.º 2022-1180, con motivos de los logos, Unidad-01 y Wunder.</p><h4>Detalles</h4><p>En tienda desde el jueves 11 de agosto de 2022, festivo: tarjeteros de aluminio (NERV, WILLE), unos 63x95 mm, 1.320 yenes cada uno, las tarjetas salen escalonadas al tirar de la palanca inferior izquierda; estuches transparentes con cremallera (NERV, WILLE, Unidad-01, Unidad-02, Mark.06), unos 130x90 mm, 1.100 yenes cada uno, colores transparentes con mosquetón.</p><h4>Detalles</h4><p>Los sellos Shachihata Name 9 (NERV, WILLE, Unidad-01; tres tipos) abrieron reserva el martes 26 de julio de 2022, previstos para finales de octubre de 2022, 2.970 yenes cada uno impuestos incluidos; cuerpo H68,3xφ18,8 mm, cara φ9,5 mm. Colores y caras elegibles diferían por tipo, con seis diseños cada uno para NERV, WILLE y Unidad-01 y hasta tres caracteres. Tras la entrega se recortaba, completaba y enviaba la postal incluida; la cara llegaba unos ocho días después de que Shachihata revisara el diseño, sin fines de semana ni festivos, producción y envío incluidos. Tipografías kaisho, gótica cuadrada o redonda; tinta bermellón, morada, roja, índigo, verde o negra, bermellón si no se elegía. Sin envíos fuera de Japón; vacaciones largas o el reparto podían retrasarlo y la impresión podía salir algo más gruesa según la presión.</p><h4>Relacionado</h4><p>Todo se vendió en EVANGELION STORE Yahoo! en línea, EVANGELION STORE TOKYO-01 en Ikebukuro y Eva-ya de Hakone-Yumoto. Durante la feria en TOKYO-01, cada compra de 5.000 yenes o más impuestos incluidos recibía un paquete aleatorio de toallitas desinfectantes originales, dos tipos. Imágenes ilustrativas, cantidades limitadas, especificaciones sujetas a cambio sin aviso y existencias a consultar en cada tienda; la actividad podía cambiar por la infección, anunciado en blog, Twitter y Facebook.</p>",
+      "<h4>Aperçu</h4><p>EVANGELION STORE a annoncé le mardi 26 juillet 2022 une série de produits axés sur les logos NERV et WILLE, avec une foire NERV & WILLE à EVANGELION STORE TOKYO-01, Ikebukuro, dès le lundi 1er août 2022.</p><h4>Détails</h4><p>En magasin dès le lundi 1er août : pochettes de bureau (NERV, WILLE, KREDIT), environ 318x234x5 mm, 3 080 yens pièce taxes comprises, pour stylos, papeterie, documents, enveloppes et câbles, fines pour près d'un écran, un tiroir ou un sac ; classeur pour pochettes transparentes (WILLE), 330x247 mm, 20 poches pour 40 pochettes A4 maximum, 1 320 yens ; classeur de cartes postales (WILLE), 162x122 mm, 20 poches pour 40 maximum, 990 yens ; serviettes visage Imabari (NERV, WILLE), environ 340x850 mm, 2 200 yens pièce, certification Imabari Towel n° 2022-1180, motifs logos, Unité-01 et Wunder.</p><h4>Détails</h4><p>En magasin dès le jeudi 11 août 2022, jour férié : étuis cartes en aluminium (NERV, WILLE), environ 63x95 mm, 1 320 yens pièce, cartes sortant en escalier en tirant le levier bas gauche ; pochettes transparentes zippées (NERV, WILLE, Unité-01, Unité-02, Mark.06), environ 130x90 mm, 1 100 yens pièce, couleurs transparentes avec mousqueton.</p><h4>Détails</h4><p>Les tampons Shachihata Name 9 (NERV, WILLE, Unité-01 ; trois types) ont ouvert les réservations le mardi 26 juillet 2022, prévus fin octobre 2022, 2 970 yens pièce taxes comprises ; corps H68,3xφ18,8 mm, face φ9,5 mm. Couleurs et faces au choix différaient par type, six motifs chacun pour NERV, WILLE et Unité-01 et trois caractères maximum. Après livraison, la carte incluse était découpée, remplie et postée ; la face arrivait environ huit jours après vérification par Shachihata, hors week-ends et fériés, production et port inclus. Polices kaisho, gothique carrée ou ronde ; encre vermillon, violette, rouge, indigo, verte ou noire, vermillon par défaut. Pas d'envoi hors du Japon ; longs congés ou livraison pouvaient retarder, et l'impression pouvait être un peu plus épaisse selon la pression.</p><h4>Liens</h4><p>Tout était vendu chez EVANGELION STORE Yahoo! en ligne, EVANGELION STORE TOKYO-01 à Ikebukuro et Eva-ya de Hakone-Yumoto. Pendant la foire à TOKYO-01, chaque achat de 5 000 yens ou plus taxes comprises recevait un paquet aléatoire de lingettes désinfectantes originales, deux types. Images illustratives, quantités limitées, caractéristiques modifiables sans préavis et stock à vérifier en magasin ; l'activité pouvait changer avec l'infection, annoncé par blog, Twitter et Facebook.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE推出聚焦NERV與WILLE標誌的新商品，池袋TOKYO-01店8月1日起舉行「NERV＆WILLE展銷」。",
+      "EVANGELION STORE推出聚焦NERV與WILLE標誌的新商品，池袋TOKYO-01店8月1日起舉行「NERV＆WILLE展銷」。",
+      "EVANGELION STORE推出聚焦NERV与WILLE标志的新商品，池袋TOKYO-01店8月1日起举行「NERV＆WILLE展销」。",
+      "EVANGELION STORE launched NERV and WILLE mark goods, with a NERV & WILLE Fair at Ikebukuro TOKYO-01 from 1 August.",
+      "EVANGELION STOREでNERV・WILLEマークの新商品が登場し、池袋TOKYO-01で8月1日より「NERV＆WILLEフェア」を開催。",
+      "EVANGELION STORE에서 NERV·WILLE 마크 신상품이 등장했고 이케부쿠로 TOKYO-01에서 8월 1일부터 「NERV＆WILLE 페어」가 열렸다.",
+      "EVANGELION STORE lanzó productos con los logos NERV y WILLE, con feria en Ikebukuro TOKYO-01 desde el 1 de agosto.",
+      "EVANGELION STORE a lancé des produits aux logos NERV et WILLE, foire à Ikebukuro TOKYO-01 dès le 1er août."
+    ],
+    "p1": [
+      "展銷：2022-08-01起／池袋TOKYO-01",
+      "展銷：2022-08-01起／池袋TOKYO-01",
+      "展销：2022-08-01起／池袋TOKYO-01",
+      "Fair: from 1 Aug 2022 / Ikebukuro TOKYO-01",
+      "フェア：2022-08-01～／池袋TOKYO-01",
+      "페어: 2022-08-01부터 / 이케부쿠로 TOKYO-01",
+      "Feria: desde 1 ago 2022 / Ikebukuro TOKYO-01",
+      "Foire : dès le 1er août 2022 / Ikebukuro TOKYO-01"
+    ],
+    "p2": [
+      "發售：8月1日及11日起／印章預約7月26日起",
+      "發售：8月1日及11日起／印章預約7月26日起",
+      "发售：8月1日及11日起／印章预约7月26日起",
+      "Sales: 1 & 11 Aug / stamp reservations 26 Jul",
+      "発売：8月1日・11日～／印鑑予約7月26日～",
+      "발매: 8월 1일·11일부터 / 도장 예약 7월 26일부터",
+      "Venta: 1 y 11 ago / sellos reserva 26 jul",
+      "Vente : 1er et 11 août / tampons réservation 26 juil."
+    ],
+    "gal1": [
+      "KREDIT桌面收納袋正反面及使用情境",
+      "KREDIT桌面收納袋正反面及使用情境",
+      "KREDIT桌面收纳袋正反面及使用情境",
+      "KREDIT desk pad pouch front, back and in use",
+      "KREDITデスクパッドポーチ表裏と使用例",
+      "KREDIT 데스크 패드 파우치 앞뒤와 사용 예",
+      "Estuche KREDIT frente, dorso y en uso",
+      "Pochette KREDIT recto, verso et en usage"
+    ],
+    "gal2": [
+      "NERV桌面收納袋正反面及使用情境",
+      "NERV桌面收納袋正反面及使用情境",
+      "NERV桌面收纳袋正反面及使用情境",
+      "NERV desk pad pouch front, back and in use",
+      "NERVデスクパッドポーチ表裏と使用例",
+      "NERV 데스크 패드 파우치 앞뒤와 사용 예",
+      "Estuche NERV frente, dorso y en uso",
+      "Pochette NERV recto, verso et en usage"
+    ],
+    "gal3": [
+      "WILLE桌面收納袋正反面及使用情境",
+      "WILLE桌面收納袋正反面及使用情境",
+      "WILLE桌面收纳袋正反面及使用情境",
+      "WILLE desk pad pouch front, back and in use",
+      "WILLEデスクパッドポーチ表裏と使用例",
+      "WILLE 데스크 패드 파우치 앞뒤와 사용 예",
+      "Estuche WILLE frente, dorso y en uso",
+      "Pochette WILLE recto, verso et en usage"
+    ],
+    "gal4": [
+      "WILLE透明文件夾收納冊正反面",
+      "WILLE透明文件夾收納冊正反面",
+      "WILLE透明文件夹收纳册正反面",
+      "WILLE clear-file holder front and back",
+      "WILLEクリアファイルホルダー表裏",
+      "WILLE 클리어 파일 홀더 앞뒤",
+      "Carpeta WILLE para fundas, frente y dorso",
+      "Classeur WILLE pour pochettes, recto et verso"
+    ],
+    "gal5": [
+      "WILLE明信片收納冊正反面",
+      "WILLE明信片收納冊正反面",
+      "WILLE明信片收纳册正反面",
+      "WILLE postcard holder front and back",
+      "WILLEポストカードホルダー表裏",
+      "WILLE 엽서 홀더 앞뒤",
+      "Carpeta WILLE de postales, frente y dorso",
+      "Classeur WILLE de cartes postales, recto et verso"
+    ],
+    "gal6": [
+      "NERV今治面巾全圖案及特寫",
+      "NERV今治面巾全圖案及特寫",
+      "NERV今治面巾全图案及特写",
+      "NERV Imabari face towel full pattern and close-up",
+      "NERV今治フェイスタオル全柄とクローズアップ",
+      "NERV 이마바리 페이스 타월 전체 무늬와 클로즈업",
+      "Toalla Imabari NERV, patrón completo y detalle",
+      "Serviette Imabari NERV, motif complet et détail"
+    ],
+    "gal7": [
+      "WILLE今治面巾全圖案及特寫",
+      "WILLE今治面巾全圖案及特寫",
+      "WILLE今治面巾全图案及特写",
+      "WILLE Imabari face towel full pattern and close-up",
+      "WILLE今治フェイスタオル全柄とクローズアップ",
+      "WILLE 이마바리 페이스 타월 전체 무늬와 클로즈업",
+      "Toalla Imabari WILLE, patrón completo y detalle",
+      "Serviette Imabari WILLE, motif complet et détail"
+    ],
+    "gal8": [
+      "WILLE鋁製卡片盒及手持彈出卡片",
+      "WILLE鋁製卡片盒及手持彈出卡片",
+      "WILLE铝制卡片盒及手持弹出卡片",
+      "WILLE aluminium card case and hand-held cards stepping out",
+      "WILLEアルミカードケース",
+      "WILLE 알루미늄 카드 케이스",
+      "Tarjetero de aluminio WILLE",
+      "Étui cartes aluminium WILLE"
+    ],
+    "gal9": [
+      "NERV鋁製卡片盒及手持彈出卡片",
+      "NERV鋁製卡片盒及手持彈出卡片",
+      "NERV铝制卡片盒及手持弹出卡片",
+      "NERV aluminium card case and hand-held cards stepping out",
+      "NERVアルミカードケース",
+      "NERV 알루미늄 카드 케이스",
+      "Tarjetero de aluminio NERV",
+      "Étui cartes aluminium NERV"
+    ],
+    "gal10": [
+      "NERV透明拉鏈袋及使用情境",
+      "NERV透明拉鏈袋及使用情境",
+      "NERV透明拉链袋及使用情境",
+      "NERV clear zip pouch and in use",
+      "NERVクリアジップポーチと使用例",
+      "NERV 클리어 지퍼 파우치와 사용 예",
+      "Estuche transparente NERV y en uso",
+      "Pochette transparente NERV et en usage"
+    ],
+    "gal11": [
+      "WILLE透明拉鏈袋及使用情境",
+      "WILLE透明拉鏈袋及使用情境",
+      "WILLE透明拉链袋及使用情境",
+      "WILLE clear zip pouch and in use",
+      "WILLEクリアジップポーチと使用例",
+      "WILLE 클리어 지퍼 파우치와 사용 예",
+      "Estuche transparente WILLE y en uso",
+      "Pochette transparente WILLE et en usage"
+    ],
+    "gal12": [
+      "初號機透明拉鏈袋及使用情境",
+      "初號機透明拉鏈袋及使用情境",
+      "初号机透明拉链袋及使用情境",
+      "Unit-01 clear zip pouch and in use",
+      "初号機クリアジップポーチと使用例",
+      "초호기 클리어 지퍼 파우치와 사용 예",
+      "Estuche transparente Unidad-01 y en uso",
+      "Pochette transparente Unité-01 et en usage"
+    ],
+    "gal13": [
+      "2號機透明拉鏈袋及使用情境",
+      "2號機透明拉鏈袋及使用情境",
+      "2号机透明拉链袋及使用情境",
+      "Unit-02 clear zip pouch and in use",
+      "2号機クリアジップポーチと使用例",
+      "2호기 클리어 지퍼 파우치와 사용 예",
+      "Estuche transparente Unidad-02 y en uso",
+      "Pochette transparente Unité-02 et en usage"
+    ],
+    "gal14": [
+      "Mark.06透明拉鏈袋及使用情境",
+      "Mark.06透明拉鏈袋及使用情境",
+      "Mark.06透明拉链袋及使用情境",
+      "Mark.06 clear zip pouch and in use",
+      "Mark.06クリアジップポーチと使用例",
+      "Mark.06 클리어 지퍼 파우치와 사용 예",
+      "Estuche transparente Mark.06 y en uso",
+      "Pochette transparente Mark.06 et en usage"
+    ],
+    "gal15": [
+      "NERV Shachihata Name 9印章本體",
+      "NERV Shachihata Name 9印章本體",
+      "NERV Shachihata Name 9印章本体",
+      "NERV Shachihata Name 9 stamp body",
+      "NERVシヤチハタ ネーム9本体",
+      "NERV 샤치하타 네임9 본체",
+      "Cuerpo del sello Shachihata Name 9 NERV",
+      "Corps du tampon Shachihata Name 9 NERV"
+    ],
+    "gal16": [
+      "NERV印章6種印面圖案",
+      "NERV印章6種印面圖案",
+      "NERV印章6种印面图案",
+      "Six NERV stamp face designs",
+      "NERV印面絵柄6種",
+      "NERV 인면 그림 6종",
+      "Seis diseños de cara NERV",
+      "Six motifs de face NERV"
+    ],
+    "gal17": [
+      "WILLE Shachihata Name 9印章及6種印面",
+      "WILLE Shachihata Name 9印章及6種印面",
+      "WILLE Shachihata Name 9印章及6种印面",
+      "WILLE Shachihata Name 9 stamp and six face designs",
+      "WILLEシヤチハタ ネーム9と印面6種",
+      "WILLE 샤치하타 네임9와 인면 6종",
+      "Sello Shachihata Name 9 WILLE y seis diseños",
+      "Tampon Shachihata Name 9 WILLE et six motifs"
+    ],
+    "gal18": [
+      "初號機 Shachihata Name 9印章及印面",
+      "初號機 Shachihata Name 9印章及印面",
+      "初号机 Shachihata Name 9印章及印面",
+      "Unit-01 Shachihata Name 9 stamp and face designs",
+      "初号機シヤチハタ ネーム9と印面",
+      "초호기 샤치하타 네임9와 인면",
+      "Sello Shachihata Name 9 Unidad-01 y diseños",
+      "Tampon Shachihata Name 9 Unité-01 et motifs"
+    ],
+    "gal19": [
+      "初號機印章6種印面圖案",
+      "初號機印章6種印面圖案",
+      "初号机印章6种印面图案",
+      "Six Unit-01 stamp face designs",
+      "初号機印面絵柄6種",
+      "초호기 인면 그림 6종",
+      "Seis diseños de cara Unidad-01",
+      "Six motifs de face Unité-01"
+    ],
+    "gal20": [
+      "原創除菌濕巾全2種，NERV與WILLE",
+      "原創除菌濕巾全2種，NERV與WILLE",
+      "原创除菌湿巾全2种，NERV与WILLE",
+      "Original disinfectant wet tissues, NERV and WILLE, two types",
+      "オリジナル除菌シート全2種、NERVとWILLE",
+      "오리지널 제균 시트 전 2종, NERV와 WILLE",
+      "Toallitas desinfectantes originales NERV y WILLE, dos tipos",
+      "Lingettes désinfectantes originales NERV et WILLE, deux types"
+    ]
+  },
+  "related": [],
+  "images": [
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7ad40f3371302bb9b448a3cabe33f07f.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-faf4c2419040793e9dfe9aeb18e5e3aa.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-43fc0fd42d6c9602152bf21634823b2f.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b0689c67e6115a2971f4af1ab27e11c4.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1096ca7f1af6176c699acaf9bf32a6f7.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-828250cdb1ba93c7371c68a2b5d395ba.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4925ee0b7c4481c342300a4083bdc8be.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e4303bffe97de6e9f8091a9e18fc0ee4.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0c8e4dc221d55ca05865bef6b7f76927.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c32d87d92737ca2885000e96b4445948.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dd26e5d20007a6787c2ffe6c82b2fd4c.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6a3955a6fdb7f91b421f3760c613f3f3.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b6b04d03ed1fd1013cd9bb6c660c8eff.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-704b3e8f394aea3fe83a37cd79885e40.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cb1355835a2ac2a023cfbdbd2f2c82be.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1920e7bdf7a7e4885050684c00fb5731.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d6f6d20c4772e2830ca93722bd231500.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3432ee2bd62dceaae7890901612c8ee.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1d5523509780dc1072bafe6b3de27a83.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d8ca1e4505212f264230cb6e69294897.webp",
+      "altKey": "gal20"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE推出聚焦NERV與WILLE標誌的新商品，池袋TOKYO-01店8月1日起舉行「NERV＆WILLE展銷」。</p><h4>詳情</h4><p>商品包括桌面收納袋（3,080日圓）、文件夾收納冊、今治毛巾（2,200日圓）、鋁製卡片盒、透明拉鏈袋及可自訂文字的Shachihata Name 9印章等，8月1日及11日起陸續發售。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE推出聚焦NERV與WILLE標誌的新商品，池袋TOKYO-01店8月1日起舉行「NERV＆WILLE展銷」。</p><h4>詳情</h4><p>商品包括桌面收納袋（3,080日圓）、文件夾收納冊、今治毛巾（2,200日圓）、鋁製卡片盒、透明拉鏈袋及可自訂文字的Shachihata Name 9印章等，8月1日及11日起陸續發售。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE推出聚焦NERV与WILLE标志的新商品，池袋TOKYO-01店8月1日起举行「NERV＆WILLE展销」。</p><h4>详情</h4><p>商品包括桌面收纳袋（3,080日圆）、文件夹收纳册、今治毛巾（2,200日圆）、铝制卡片盒、透明拉链袋及可自订文字的Shachihata Name 9印章等，8月1日及11日起陆续发售。</p>",
-   "<h4>Overview</h4><p>EVANGELION STORE launched NERV and WILLE mark goods, with a NERV & WILLE Fair at Ikebukuro TOKYO-01 from 1 August.</p><h4>Details</h4><p>Items included desk pouches (¥3,080), file holders, Imabari towels (¥2,200), aluminium card cases, clear zip pouches and customisable Shachihata Name 9 stamps, from 1 and 11 August.</p>",
-   "<h4>概要</h4><p>EVANGELION STOREでNERV・WILLEマークの新商品が登場し、池袋TOKYO-01で8月1日より「NERV＆WILLEフェア」を開催。</p><h4>詳細</h4><p>デスクパッドポーチ（3,080円）、ファイルホルダー、今治フェイスタオル（2,200円）、アルミカードケース、クリアジップポーチ、シヤチハタ ネーム9などが8月1日・11日より順次発売。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE에서 NERV·WILLE 마크 신상품이 등장했고 이케부쿠로 TOKYO-01에서 8월 1일부터 「NERV＆WILLE 페어」가 열렸다.</p><h4>상세</h4><p>데스크 파우치(3,080엔), 파일 홀더, 이마바리 타월(2,200엔), 알루미늄 카드 케이스, 클리어 지퍼 파우치, 샤치하타 네임9 등이 8월 1일·11일부터 순차 발매됐다.</p>",
-   "<h4>Resumen</h4><p>EVANGELION STORE lanzó productos con los logos NERV y WILLE, con feria en Ikebukuro TOKYO-01 desde el 1 de agosto.</p><h4>Detalles</h4><p>Incluía estuches de escritorio (3.080 yenes), archivadores, toallas Imabari (2.200), tarjeteros de aluminio, neceseres transparentes y sellos Shachihata Name 9 personalizables, desde el 1 y 11 de agosto.</p>",
-   "<h4>Aperçu</h4><p>EVANGELION STORE a lancé des produits aux logos NERV et WILLE, foire à Ikebukuro TOKYO-01 dès le 1er août.</p><h4>Détails</h4><p>Pochettes de bureau (3 080 yens), classeurs, serviettes Imabari (2 200), porte-cartes aluminium, pochettes transparentes et tampons Shachihata Name 9 personnalisables, dès les 1er et 11 août.</p>"
-  ],
-  "d": [
-   "EVANGELION STORE推出聚焦NERV與WILLE標誌的新商品，池袋TOKYO-01店8月1日起舉行「NERV＆WILLE展銷」。",
-   "EVANGELION STORE推出聚焦NERV與WILLE標誌的新商品，池袋TOKYO-01店8月1日起舉行「NERV＆WILLE展銷」。",
-   "EVANGELION STORE推出聚焦NERV与WILLE标志的新商品，池袋TOKYO-01店8月1日起举行「NERV＆WILLE展销」。",
-   "EVANGELION STORE launched NERV and WILLE mark goods, with a NERV & WILLE Fair at Ikebukuro TOKYO-01 from 1 August.",
-   "EVANGELION STOREでNERV・WILLEマークの新商品が登場し、池袋TOKYO-01で8月1日より「NERV＆WILLEフェア」を開催。",
-   "EVANGELION STORE에서 NERV·WILLE 마크 신상품이 등장했고 이케부쿠로 TOKYO-01에서 8월 1일부터 「NERV＆WILLE 페어」가 열렸다.",
-   "EVANGELION STORE lanzó productos con los logos NERV y WILLE, con feria en Ikebukuro TOKYO-01 desde el 1 de agosto.",
-   "EVANGELION STORE a lancé des produits aux logos NERV et WILLE, foire à Ikebukuro TOKYO-01 dès le 1er août."
-  ],
-  "p1": [
-   "日期／期間：2022-07-26",
-   "日期／期間：2022-07-26",
-   "日期／期间：2022-07-26",
-   "Date / Period: 2022-07-26",
-   "日付・期間：2022-07-26",
-   "날짜·기간：2022-07-26",
-   "Fecha / periodo: 2022-07-26",
-   "Date / période: 2022-07-26"
-  ]
- }
+  "coverage": {
+    "sourceImages": 21,
+    "detailsChecked": true,
+    "imagesOmitted": "Imabari towel brand logo image (source image 9) is a generic certification mark not depicting the goods, not counted. Two WILLE stamp crops duplicate the retained composite WILLE stamp image, counted once."
+  },
+  "updatedAt": "2026-12-22"
 }

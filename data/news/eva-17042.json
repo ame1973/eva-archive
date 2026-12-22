@@ -2,7 +2,10 @@
  "id": "eva-17042",
  "publishedAt": "2022-06-17",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2022-07-03",
+  "end": "2022-07-03"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/17042",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "福音戰士賽車「EVA 耐」卡丁車耐力賽舉行 Evangelion Racing Kart Endurance Cup at SUGO エヴァンゲリオンレーシングによる一般参加型のカート耐久レース「エヴァ耐」！2022年7月3日(日)宮城県スポーツランドSUGOにて開催！|cat.news",
- "image": "assets/images/img-646df9d517.webp",
+ "search": "エヴァ耐 EVA RACING ENDURANCE KART CUP エヴァンゲリオンレーシング スポーツランドSUGO カート耐久 KRP Masters 4 stroke |cat.news",
+ "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3459a69be23fc4465c1b8505324f6bcf.webp",
  "link": "https://www.eva-info.jp/17042",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,102 +33,130 @@
    "17 juin 2022"
   ],
   "t": [
-   "福音戰士賽車「EVA 耐」卡丁車耐力賽舉行",
-   "福音戰士賽車「EVA 耐」卡丁車耐力賽舉行",
-   "福音战士赛车「EVA 耐」卡丁车耐力赛举行",
-   "Evangelion Racing Kart Endurance Cup at SUGO",
-   "一般参加型カート耐久レース「エヴァ耐」開催",
-   "에반게리온 레이싱 카트 내구 레이스 「에바타이」 개최",
-   "Copa de resistencia de kart Evangelion en SUGO",
-   "Coupe d'endurance kart Evangelion à SUGO"
+   "福音戰士賽車「EVA 耐」卡丁車耐力賽 2022 年 7 月 3 日於 SUGO 舉行",
+   "福音戰士賽車「EVA 耐」卡丁車耐力賽 2022 年 7 月 3 日於 SUGO 舉行",
+   "福音战士赛车“EVA 耐”卡丁车耐力赛 2022 年 7 月 3 日于 SUGO 举行",
+   "Evangelion Racing Kart Endurance Cup 'EVA-tai' at SUGO, 3 July 2022",
+   "エヴァンゲリオンレーシング「エヴァ耐」カート耐久レース 2022年7月3日SUGO開催",
+   "에반게리온 레이싱 카트 내구 레이스 '에바타이' 2022년 7월 3일 SUGO 개최",
+   "Copa de resistencia de kart Evangelion 'EVA-tai' en SUGO, 3 jul 2022",
+   "Coupe d'endurance kart Evangelion « EVA-tai » à SUGO, 3 juil. 2022"
   ],
   "short": [
-   "首屆公眾卡丁車耐力賽「EVA 耐」2022 年 7 月 3 日於宮城 Sportsland SUGO 舉行。",
-   "首屆公眾卡丁車耐力賽「EVA 耐」2022 年 7 月 3 日喺宮城 Sportsland SUGO 舉行。",
-   "首届公众卡丁车耐力赛「EVA 耐」2022 年 7 月 3 日于宫城 Sportsland SUGO 举行。",
-   "First public kart endurance cup held 3 Jul 2022 at Sportsland SUGO, Miyagi.",
-   "初開催の一般参加型カート耐久レースが2022年7月3日にSUGOで開催。",
-   "첫 일반 참가형 카트 내구 레이스가 2022년 7월 3일 SUGO에서 개최.",
-   "Primera copa pública de kart, 3 jul 2022 en Sportsland SUGO.",
-   "Première coupe kart publique, 3 juil. 2022 à Sportsland SUGO."
+   "首屆公眾卡丁車耐力賽「EVA 耐」2022 年 7 月 3 日於宮城 Sportsland SUGO 舉行，4 小時賽事 12:00 開始，隊伍 66,000 日圓、個人 15,000 日圓。",
+   "首屆公眾卡丁車耐力賽「EVA 耐」2022 年 7 月 3 日於宮城 Sportsland SUGO 舉行，4 小時賽事 12:00 開始，隊伍 66,000 日圓、個人 15,000 日圓。",
+   "首届公众卡丁车耐力赛“EVA 耐”2022 年 7 月 3 日于宫城 Sportsland SUGO 举行，4 小时赛事 12:00 开始，队伍 66,000 日圆、个人 15,000 日圆。",
+   "The first public kart endurance cup 'EVA-tai' was held 3 July 2022 at Sportsland SUGO, Miyagi; the 4-hour race started 12:00, teams ¥66,000, individuals ¥15,000.",
+   "初開催の一般参加型カート耐久レース「エヴァ耐」が2022年7月3日に宮城県スポーツランドSUGOで開催、4時間レース12時開始、チーム66,000円・個人15,000円。",
+   "첫 일반 참가형 카트 내구 레이스 '에바타이'가 2022년 7월 3일 미야기 스포츠랜드 SUGO에서 개최, 4시간 레이스 12시 시작, 팀 66,000엔·개인 15,000엔.",
+   "Primera copa pública de kart 'EVA-tai', 3 jul 2022 en Sportsland SUGO, Miyagi; carrera de 4 horas a las 12:00, equipos 66.000 yenes, individuales 15.000.",
+   "Première coupe kart publique « EVA-tai », 3 juil. 2022 à Sportsland SUGO, Miyagi ; course de 4 heures à 12h00, équipes 66 000 yens, individuels 15 000."
   ],
   "full": [
-   "<h4>概要</h4><p>首屆公眾卡丁車耐力賽「EVA 耐」2022 年 7 月 3 日於宮城 Sportsland SUGO 舉行。</p><h4>詳情</h4><p>18 歲以上持普通駕照可參加，設新手講習，4 小時賽事 12:00 開始；隊伍 2–10 人 66,000 日圓，個人 15,000 日圓，賽車女郎與展示車到場，觀眾可購圍場通行證。</p><p>EVA耐2022年7月3日宮城Sportsland SUGO：EVA RACING賽車女郎五十嵐希（明日香）與霧島聖子（真理）到場，EVA RACING演示車展示合影，參加者贈EVA賽車用品，另有猜拳大會贏豪華獎品。對象18歲以上持普通汽車駕照。圖示主海報、女郎、保密演示車與用品。</p>",
-   "<h4>概要</h4><p>首屆公眾卡丁車耐力賽「EVA 耐」2022 年 7 月 3 日喺宮城 Sportsland SUGO 舉行。</p><h4>詳情</h4><p>18 歲以上持普通駕照可參加，設新手講習，4 小時賽事 12:00 開始；隊伍 2–10 人 66,000 日圓，個人 15,000 日圓，賽車女郎同展示車到場，觀眾可買圍場通行證。</p><p>EVA耐2022年7月3日宮城Sportsland SUGO：EVA RACING賽車女郎五十嵐希（明日香）與霧島聖子（真理）到場，EVA RACING演示車展示合影，參加者贈EVA賽車用品，另有猜拳大會贏豪華獎品。對象18歲以上持普通汽車駕照。圖示主海報、女郎、保密演示車與用品。</p>",
-   "<h4>概要</h4><p>首届公众卡丁车耐力赛「EVA 耐」2022 年 7 月 3 日于宫城 Sportsland SUGO 举行。</p><h4>详情</h4><p>18 岁以上持普通驾照可参加，设新手讲习，4 小时赛事 12:00 开始；队伍 2–10 人 66,000 日元，个人 15,000 日元，赛车女郎与展示车到场，观众可购围场通行证。</p><p>EVA耐7月3日SUGO：赛车女郎五十岚希、雾岛圣子，演示车合影，参加者赠用品，猜拳赢奖品。18岁以上驾照。图示海报女郎演示车用品。</p>",
-   "<h4>Overview</h4><p>First public kart endurance cup held 3 Jul 2022 at Sportsland SUGO, Miyagi.</p><h4>Details</h4><p>Licensed drivers 18+, beginner lesson, 4-hour race from 12:00; teams ¥66,000, individuals ¥15,000, paddock passes for spectators.</p><p>EVA endurance 3 Jul Sportsland SUGO Miyagi: race queens Nozomi Igarashi Asuka and Seiko Kirishima Mari, demo car display and photos, goods for all participants, rock-paper-scissors tournament for luxury prizes. Age 18 plus ordinary licence. Images poster, queens, secret demo car and goods.</p>",
-   "<h4>概要</h4><p>初開催の一般参加型カート耐久レースが2022年7月3日にSUGOで開催。</p><h4>詳細</h4><p>18歳以上・普通免許、初心者講習あり、4時間レース。チーム66,000円、個人15,000円。</p><p>エヴァ耐7月3日SUGO、RQ五十嵐希アスカ霧島聖子マリ、デモカー展示撮影、参加者グッズ、じゃんけん大会。18歳以上普通免許。図示ポスターRQデモカーグッズ。</p>",
-   "<h4>개요</h4><p>첫 일반 참가형 카트 내구 레이스가 2022년 7월 3일 SUGO에서 개최.</p><h4>상세</h4><p>18세 이상·보통면허, 초보 강습, 4시간 레이스. 팀 66,000엔, 개인 15,000엔.</p><p>에바 내구 7월3일 SUGO, 레이싱퀸 이가라시 노조미 아스카 기리시마 세이코 마리, 데모카 전시 촬영, 참가자 굿즈, 가위바위보 대회. 18세 이상 보통면허. 그림 포스터 퀸 데모카 굿즈.</p>",
-   "<h4>Resumen</h4><p>Primera copa pública de kart, 3 jul 2022 en Sportsland SUGO.</p><h4>Detalles</h4><p>Mayores de 18 con carné, clase inicial, carrera de 4 h; equipos 66.000 ¥.</p><p>EVA resistencia 3jul SUGO reinas Igarashi Asuka y Kirishima Mari, coche demo fotos, productos participantes, torneo piedra papel tijera. 18+ carnet. Imágenes póster, reinas, coche y productos.</p>",
-   "<h4>Aperçu</h4><p>Première coupe kart publique, 3 juil. 2022 à Sportsland SUGO.</p><h4>Détails</h4><p>18 ans et permis, cours débutant, course de 4 h ; équipes 66 000 ¥.</p><p>EVA endurance 3juil. SUGO reines Igarashi Asuka et Kirishima Mari, voiture démo photos, produits participants, tournoi pierre-papier-ciseaux. 18+ permis. Images affiche, reines, voiture et produits.</p>"
+   "<h4>概要</h4><p>福音戰士賽車（Evangelion Racing）於 2022 年 7 月 3 日（星期日）在宮城縣賽道 Sportsland SUGO 首次舉行公眾參加型卡丁車耐力賽「EVA RACING ENDURANCE KART CUP『EVA 耐』（エヴァ耐）」，雨天照常。賽事與營運參加型賽車運動「Masters 4 stroke」卡丁大會的 KRP 合辦，以租用卡丁車耐力賽「愉快安全完賽」為目的；賽前設新手講習與操作、規則說明會，持 AT 駕照者即使首次或久違駕駛卡丁車亦可參加。個人報名於 2022 年 6 月 17 日（星期五）開始，多名個人參加者由主辦方編成隊伍。</p><h4>詳情</h4><p>當日安排：9:00 開會式、10:00 新手講習、10:45 練習行駛、11:25 起步程序、12:00 賽事（4 小時）、16:15 頒獎式，時間表可能變更。參加資格：18 歲以上持普通汽車駕照。服裝裝備：長袖長褲必須（連身服推薦）、覆蓋腳踝的鞋、防滑手套、附護目鏡的全罩式頭盔（可租用）。參加費：每隊 66,000 日圓（含稅，每隊 2–10 人），個人 15,000 日圓（含稅）；報名截止 6 月 30 日（星期四）17:00，額滿即止。福音戰士賽車 RQ 2022 明日香役五十嵐希與真理役霧島聖子到場，與各隊合影及參加活動；為本賽製作的福音戰士賽車演示車展出並演示行駛，事前保密，可坐進駕駛席合影。參加者全員獲贈福音戰士賽車商品，另設猜拳大會贏豪華獎品，照片與實物可能不同。非參加者付 Sportsland SUGO 入場費可進一般觀覽區；圍場區（關係者區）通行證當日販售，持證可參加 RQ 特別攝影時間並進入決賽前起步區。場內設福音戰士賽車販售角。</p>",
+   "<h4>概要</h4><p>福音戰士賽車（Evangelion Racing）於 2022 年 7 月 3 日（星期日）在宮城縣賽道 Sportsland SUGO 首次舉行公眾參加型卡丁車耐力賽「EVA RACING ENDURANCE KART CUP『EVA 耐』（エヴァ耐）」，雨天照常。賽事與營運參加型賽車運動「Masters 4 stroke」卡丁大會的 KRP 合辦，以租用卡丁車耐力賽「愉快安全完賽」為目的；賽前設新手講習與操作、規則說明會，持 AT 駕照者即使首次或久違駕駛卡丁車亦可參加。個人報名於 2022 年 6 月 17 日（星期五）開始，多名個人參加者由主辦方編成隊伍。</p><h4>詳情</h4><p>當日安排：9:00 開會式、10:00 新手講習、10:45 練習行駛、11:25 起步程序、12:00 賽事（4 小時）、16:15 頒獎式，時間表可能變更。參加資格：18 歲以上持普通汽車駕照。服裝裝備：長袖長褲必須（連身服推薦）、覆蓋腳踝的鞋、防滑手套、附護目鏡的全罩式頭盔（可租用）。參加費：每隊 66,000 日圓（含稅，每隊 2–10 人），個人 15,000 日圓（含稅）；報名截止 6 月 30 日（星期四）17:00，額滿即止。福音戰士賽車 RQ 2022 明日香役五十嵐希與真理役霧島聖子到場，與各隊合影及參加活動；為本賽製作的福音戰士賽車演示車展出並演示行駛，事前保密，可坐進駕駛席合影。參加者全員獲贈福音戰士賽車商品，另設猜拳大會贏豪華獎品，照片與實物可能不同。非參加者付 Sportsland SUGO 入場費可進一般觀覽區；圍場區（關係者區）通行證當日販售，持證可參加 RQ 特別攝影時間並進入決賽前起步區。場內設福音戰士賽車販售角。</p>",
+   "<h4>概要</h4><p>福音战士赛车（Evangelion Racing）于 2022 年 7 月 3 日（星期日）在宫城县赛道 Sportsland SUGO 首次举行公众参加型卡丁车耐力赛“EVA RACING ENDURANCE KART CUP『EVA 耐』（エヴァ耐）”，雨天照常。赛事与营运参加型赛车运动“Masters 4 stroke”卡丁大会的 KRP 合办，以租用卡丁车耐力赛“愉快安全完赛”为目的；赛前设新手讲习与操作、规则说明会，持 AT 驾照者即使首次或久违驾驶卡丁车亦可参加。个人报名于 2022 年 6 月 17 日（星期五）开始，多名个人参加者由主办方编成队伍。</p><h4>详情</h4><p>当日安排：9:00 开会式、10:00 新手讲习、10:45 练习行驶、11:25 起步程序、12:00 赛事（4 小时）、16:15 颁奖式，时间表可能变更。参加资格：18 岁以上持普通汽车驾照。服装装备：长袖长裤必须（连身服推荐）、覆盖脚踝的鞋、防滑手套、附护目镜的全罩式头盔（可租用）。参加费：每队 66,000 日圆（含税，每队 2–10 人），个人 15,000 日圆（含税）；报名截止 6 月 30 日（星期四）17:00，额满即止。福音战士赛车 RQ 2022 明日香役五十岚希与真理役雾岛圣子到场，与各队合影及参加活动；为本赛制作的福音战士赛车演示车展出并演示行驶，事前保密，可坐进驾驶席合影。参加者全员获赠福音战士赛车商品，另设猜拳大会赢豪华奖品，照片与实物可能不同。非参加者付 Sportsland SUGO 入场费可进一般观览区；围场区（关系者区）通行证当日贩售，持证可参加 RQ 特别摄影时间并进入决赛前起步区。场内设福音战士赛车贩售角。</p>",
+   "<h4>Overview</h4><p>Evangelion Racing held the first public kart endurance race, EVA RACING ENDURANCE KART CUP 'EVA-tai', on Sunday 3 July 2022 at Sportsland SUGO circuit in Miyagi, rain or shine. It was co-hosted with KRP, which runs the participatory Masters 4 stroke kart series, aiming for participants to finish a rental-kart endurance race enjoyably and safely; a beginner lesson and briefing on operation and rules ran before the race, so AT licence holders could join even if new to or long away from karting. Individual entries opened Friday 17 June 2022, with several individual entrants grouped into teams by the organisers.</p><h4>Details</h4><p>Schedule: 09:00 opening ceremony, 10:00 beginner lesson, 10:45 practice, 11:25 start procedure, 12:00 race (4 hours), 16:15 awards; times could change. Eligibility: age 18+ with an ordinary car licence. Clothing and gear: long sleeves and trousers required (overalls recommended), shoes covering the ankles, non-slip gloves, full-face helmet with shield (rental available). Fees: ¥66,000 tax included per team of 2–10, ¥15,000 tax included per individual; entry deadline 17:00 on Thursday 30 June, closing when full. Evangelion Racing RQ 2022 Nozomi Igarashi (Asuka) and Seiko Kirishima (Mari) attended for team photos and attractions; an Evangelion Racing demo car built for the event was displayed and driven, kept secret beforehand, with cockpit photos planned. All participants received Evangelion Racing goods, and a rock-paper-scissors tournament offered luxury prizes; photos could differ from actual items. Non-participants could enter the general viewing area for the Sportsland SUGO admission fee; paddock passes were sold on the day, giving access to the RQ special photo time and the starting grid before the final. An Evangelion Racing sales corner also operated.</p>",
+   "<h4>概要</h4><p>エヴァンゲリオンレーシングは2022年7月3日（日）、宮城県のサーキット「スポーツランドSUGO」で一般参加型カート耐久レース「EVA RACING ENDURANCE KART CUP“エヴァ耐”」を初開催した（雨天決行）。参加型モータースポーツ「Masters 4 stroke」カート大会を手掛けるKRPとの共同開催で、レンタルカート耐久レースを「楽しく安全に完走する」ことが目的。走行前に初心者向けレッスンと操作方法・ルールの説明会があり、AT免許保持者なら初めてや久々のカートでも参加できた。個人エントリーは2022年6月17日（金）開始で、個人参加者複数名によるチームを主催者が編成した。</p><h4>詳細</h4><p>時間：9:00開会式、10:00初心者講習、10:45練習走行、11:25スタート進行、12:00レース（4時間）、16:15表彰式。タイムスケジュールは変更の可能性があった。参加資格：18歳以上で普通自動車運転免許証所持者。服装装備：長袖・長ズボン必須（つなぎタイプ推奨）、くるぶしまで覆う靴、滑り止めの手袋、シールド付きフルフェイス型ヘルメット（レンタルあり）。参加費：1チーム66,000円（税込、2～10名）、個人15,000円（税込）。6月30日（木）17時エントリー締切、定員に達し次第終了。エヴァンゲリオンレーシングRQ2022のアスカ役・五十嵐希とマリ役・霧島聖子が来場し、各チームとの記念撮影やアトラクションを予定。本大会のために製作されたエヴァレーシングデモカーを展示・デモ走行し、当日まで秘密で運転席での記念撮影も予定された。参加者全員にエヴァレーシンググッズを進呈し、豪華景品が当たるじゃんけん大会も開催予定で、写真と商品が異なる場合があった。非参加者もスポーツランドSUGO入場料のみで一般観覧エリアに入場でき、パドックエリア入場可能なパドックパスを当日販売。RQ特別撮影タイムや決勝直前のスターティンググリッドにも入場できた。エヴァレーシング物販コーナーもあった。</p>",
+   "<h4>개요</h4><p>에반게리온 레이싱은 2022년 7월 3일(일) 미야기현 서킷 스포츠랜드 SUGO에서 일반 참가형 카트 내구 레이스 'EVA RACING ENDURANCE KART CUP 에바타이'를 처음 개최했다(우천 결행). 참가형 모터스포츠 Masters 4 stroke 카트 대회를 운영하는 KRP와 공동 개최해 렌털 카트 내구 레이스를 즐겁고 안전하게 완주하는 것이 목적이었다. 주행 전 초보자 레슨과 조작·규칙 설명회가 있어 AT 면허 소지자라면 처음이거나 오랜만이어도 참가할 수 있었다. 개인 엔트리는 2022년 6월 17일(금) 시작됐고 개인 참가자 여러 명으로 주최 측이 팀을 편성했다.</p><h4>상세</h4><p>시간: 9:00 개회식, 10:00 초보자 강습, 10:45 연습 주행, 11:25 스타트 진행, 12:00 레이스(4시간), 16:15 시상식. 시간표는 바뀔 수 있었다. 참가 자격 18세 이상 보통 자동차 운전면허 소지자. 복장 장비: 긴소매·긴바지 필수(점프수트 권장), 발목을 덮는 신발, 미끄럼 방지 장갑, 실드 달린 풀페이스 헬멧(대여 가능). 참가비 팀당 세금 포함 66,000엔(2~10명), 개인 15,000엔. 6월 30일(목) 17시 엔트리 마감, 정원 도달 시 종료. 에반게리온 레이싱 RQ 2022 아스카 역 이가라시 노조미와 마리 역 기리시마 세이코가 방문해 각 팀 기념 촬영과 어트랙션이 예정됐다. 대회를 위해 제작된 데모카 전시·데모 주행은 당일까지 비밀이었고 운전석 기념 촬영도 예정됐다. 참가자 전원에게 에바 레이싱 굿즈를 증정하고 호화 경품 가위바위보 대회도 예정됐으며 사진과 상품이 다를 수 있었다. 비참가자도 SUGO 입장료만으로 일반 관람 구역에 들어갈 수 있었고 패독 패스를 당일 판매해 RQ 특별 촬영 타임과 결승 직전 스타팅 그리드에도 들어갈 수 있었다. 물판 코너도 있었다.</p>",
+   "<h4>Resumen</h4><p>Evangelion Racing celebró la primera carrera pública de resistencia de kart, EVA RACING ENDURANCE KART CUP 'EVA-tai', el domingo 3 de julio de 2022 en Sportsland SUGO, Miyagi, con lluvia o sol. Fue coorganizada con KRP, que gestiona la serie participativa Masters 4 stroke, para terminar una carrera de kart de alquiler de forma divertida y segura; hubo lección para principiantes y explicación de manejo y reglas, así que con carné AT se podía participar aunque fuera la primera vez o tras mucho tiempo. Las inscripciones individuales abrieron el viernes 17 de junio de 2022 y la organización agrupó a varios individuales en equipos.</p><h4>Detalles</h4><p>Horario: 09:00 apertura, 10:00 lección de principiantes, 10:45 entrenamientos, 11:25 procedimiento de salida, 12:00 carrera (4 horas), 16:15 premios; podía cambiar. Requisitos: 18 años o más con carné de coche ordinario. Ropa y equipo: manga larga y pantalón largo obligatorios (mono recomendado), calzado que cubra el tobillo, guantes antideslizantes, casco integral con visera (alquiler disponible). Precios: 66.000 yenes con impuestos por equipo de 2 a 10, 15.000 por individual; cierre 17:00 del jueves 30 de junio o al completar plazas. Asistieron Nozomi Igarashi (Asuka) y Seiko Kirishima (Mari), RQ 2022, para fotos con equipos y atracciones; se expuso y condujo un coche de demostración creado para el evento, secreto hasta el día, con fotos en el asiento. Todos los participantes recibieron productos Evangelion Racing y hubo torneo de piedra, papel o tijera con premios de lujo; las fotos podían diferir. Los no participantes entraban a la zona general pagando la entrada de SUGO; el pase de paddock se vendía el día y daba acceso a la sesión especial de fotos RQ y a la parrilla antes de la final. También hubo tienda Evangelion Racing.</p>",
+   "<h4>Aperçu</h4><p>Evangelion Racing a organisé la première course d'endurance kart publique, EVA RACING ENDURANCE KART CUP « EVA-tai », le dimanche 3 juillet 2022 à Sportsland SUGO, Miyagi, pluie ou soleil. Coorganisée avec KRP, qui gère la série participative Masters 4 stroke, elle visait à terminer une endurance en kart de location de façon agréable et sûre ; leçon débutants et briefing sur conduite et règles avant la course, permis AT suffisant même pour débuter ou reprendre après longtemps. Les inscriptions individuelles ont ouvert le vendredi 17 juin 2022, plusieurs individuels étant regroupés en équipes par les organisateurs.</p><h4>Détails</h4><p>Horaires : 9h00 ouverture, 10h00 leçon débutants, 10h45 essais, 11h25 procédure de départ, 12h00 course (4 heures), 16h15 remise des prix ; susceptibles de changer. Conditions : 18 ans et plus avec permis voiture ordinaire. Tenue et équipement : manches longues et pantalon long obligatoires (combinaison recommandée), chaussures couvrant les chevilles, gants antidérapants, casque intégral avec visière (location possible). Tarifs : 66 000 yens taxes comprises par équipe de 2 à 10, 15 000 par individuel ; clôture à 17h le jeudi 30 juin ou dès complet. Nozomi Igarashi (Asuka) et Seiko Kirishima (Mari), RQ 2022, étaient présentes pour photos d'équipes et attractions ; une voiture de démonstration créée pour l'événement était exposée et conduite, tenue secrète, avec photos au volant prévues. Tous les participants recevaient des produits Evangelion Racing et un tournoi pierre-papier-ciseaux offrait des prix de luxe ; photos pouvant différer. Les non-participants entraient en zone générale pour le prix d'entrée SUGO ; le pass paddock vendu le jour donnait accès au temps photo spécial RQ et à la grille avant la finale. Un stand de vente Evangelion Racing fonctionnait aussi.</p>"
   ],
   "d": [
-   "首屆公眾卡丁車耐力賽「EVA 耐」2022 年 7 月 3 日於宮城 Sportsland SUGO 舉行。",
-   "首屆公眾卡丁車耐力賽「EVA 耐」2022 年 7 月 3 日喺宮城 Sportsland SUGO 舉行。",
-   "首届公众卡丁车耐力赛「EVA 耐」2022 年 7 月 3 日于宫城 Sportsland SUGO 举行。",
-   "First public kart endurance cup held 3 Jul 2022 at Sportsland SUGO, Miyagi.",
-   "初開催の一般参加型カート耐久レースが2022年7月3日にSUGOで開催。",
-   "첫 일반 참가형 카트 내구 레이스가 2022년 7월 3일 SUGO에서 개최.",
-   "Primera copa pública de kart, 3 jul 2022 en Sportsland SUGO.",
-   "Première coupe kart publique, 3 juil. 2022 à Sportsland SUGO."
+   "首屆公眾卡丁車耐力賽「EVA 耐」2022 年 7 月 3 日於宮城 Sportsland SUGO 舉行，4 小時賽事 12:00 開始，隊伍 66,000 日圓、個人 15,000 日圓。",
+   "首屆公眾卡丁車耐力賽「EVA 耐」2022 年 7 月 3 日於宮城 Sportsland SUGO 舉行，4 小時賽事 12:00 開始，隊伍 66,000 日圓、個人 15,000 日圓。",
+   "首届公众卡丁车耐力赛“EVA 耐”2022 年 7 月 3 日于宫城 Sportsland SUGO 举行，4 小时赛事 12:00 开始，队伍 66,000 日圆、个人 15,000 日圆。",
+   "The first public kart endurance cup 'EVA-tai' was held 3 July 2022 at Sportsland SUGO, Miyagi; the 4-hour race started 12:00, teams ¥66,000, individuals ¥15,000.",
+   "初開催の一般参加型カート耐久レース「エヴァ耐」が2022年7月3日に宮城県スポーツランドSUGOで開催、4時間レース12時開始、チーム66,000円・個人15,000円。",
+   "첫 일반 참가형 카트 내구 레이스 '에바타이'가 2022년 7월 3일 미야기 스포츠랜드 SUGO에서 개최, 4시간 레이스 12시 시작, 팀 66,000엔·개인 15,000엔.",
+   "Primera copa pública de kart 'EVA-tai', 3 jul 2022 en Sportsland SUGO, Miyagi; carrera de 4 horas a las 12:00, equipos 66.000 yenes, individuales 15.000.",
+   "Première coupe kart publique « EVA-tai », 3 juil. 2022 à Sportsland SUGO, Miyagi ; course de 4 heures à 12h00, équipes 66 000 yens, individuels 15 000."
   ],
   "p1": [
-   "日期／期間：2022-06-17",
-   "日期／期間：2022-06-17",
-   "日期／期间：2022-06-17",
-   "Date / Period: 2022-06-17",
-   "日付・期間：2022-06-17",
-   "날짜·기간：2022-06-17",
-   "Fecha / periodo: 2022-06-17",
-   "Date / période: 2022-06-17"
+   "舉行日：2022-07-03（雨天照常）",
+   "舉行日：2022-07-03（雨天照常）",
+   "举行日：2022-07-03（雨天照常）",
+   "Date: 3 Jul 2022 (rain or shine)",
+   "開催日：2022年7月3日（雨天決行）",
+   "개최일: 2022년 7월 3일(우천 결행)",
+   "Fecha: 3 jul 2022 (con lluvia o sol)",
+   "Date : 3 juil. 2022 (pluie ou soleil)"
+  ],
+  "p2": [
+   "地點：宮城縣 Sportsland SUGO",
+   "地點：宮城縣 Sportsland SUGO",
+   "地点：宫城县 Sportsland SUGO",
+   "Venue: Sportsland SUGO, Miyagi",
+   "会場：宮城県スポーツランドSUGO",
+   "장소: 미야기현 스포츠랜드 SUGO",
+   "Lugar: Sportsland SUGO, Miyagi",
+   "Lieu : Sportsland SUGO, Miyagi"
   ],
   "gal1": [
-   "福音戰士賽車「EVA 耐」卡丁車耐力賽舉行 — 圖 1",
-   "福音戰士賽車「EVA 耐」卡丁車耐力賽舉行 — 圖 1",
-   "福音战士赛车「EVA 耐」卡丁车耐力赛举行 — 图 1",
-   "Evangelion Racing Kart Endurance Cup at SUGO — Image 1",
-   "一般参加型カート耐久レース「エヴァ耐」開催 — 画像 1",
-   "에반게리온 레이싱 카트 내구 레이스 「에바타이」 개최 — 이미지 1",
-   "Copa de resistencia de kart Evangelion en SUGO — Imagen 1",
-   "Coupe d'endurance kart Evangelion à SUGO — Image 1"
+   "Masters 4 stroke 卡丁車比賽實況",
+   "Masters 4 stroke 卡丁車比賽實況",
+   "Masters 4 stroke 卡丁车比赛实况",
+   "Masters 4 stroke kart race in action",
+   "Masters 4 strokeカートレース実況",
+   "Masters 4 stroke 카트 레이스 실황",
+   "Carrera de kart Masters 4 stroke en acción",
+   "Course kart Masters 4 stroke en action"
   ],
   "gal2": [
-   "福音戰士賽車「EVA 耐」卡丁車耐力賽舉行 — 圖 2",
-   "福音戰士賽車「EVA 耐」卡丁車耐力賽舉行 — 圖 2",
-   "福音战士赛车「EVA 耐」卡丁车耐力赛举行 — 图 2",
-   "Evangelion Racing Kart Endurance Cup at SUGO — Image 2",
-   "一般参加型カート耐久レース「エヴァ耐」開催 — 画像 2",
-   "에반게리온 레이싱 카트 내구 레이스 「에바타이」 개최 — 이미지 2",
-   "Copa de resistencia de kart Evangelion en SUGO — Imagen 2",
-   "Coupe d'endurance kart Evangelion à SUGO — Image 2"
+   "福音戰士賽車 RQ 五十嵐希與霧島聖子",
+   "福音戰士賽車 RQ 五十嵐希與霧島聖子",
+   "福音战士赛车 RQ 五十岚希与雾岛圣子",
+   "Evangelion Racing RQ Nozomi Igarashi and Seiko Kirishima",
+   "エヴァンゲリオンレーシングRQ五十嵐希と霧島聖子",
+   "에반게리온 레이싱 RQ 이가라시 노조미와 기리시마 세이코",
+   "RQ Evangelion Racing Nozomi Igarashi y Seiko Kirishima",
+   "RQ Evangelion Racing Nozomi Igarashi et Seiko Kirishima"
   ],
   "gal3": [
-   "福音戰士賽車「EVA 耐」卡丁車耐力賽舉行 — 圖 3",
-   "福音戰士賽車「EVA 耐」卡丁車耐力賽舉行 — 圖 3",
-   "福音战士赛车「EVA 耐」卡丁车耐力赛举行 — 图 3",
-   "Evangelion Racing Kart Endurance Cup at SUGO — Image 3",
-   "一般参加型カート耐久レース「エヴァ耐」開催 — 画像 3",
-   "에반게리온 레이싱 카트 내구 레이스 「에바타이」 개최 — 이미지 3",
-   "Copa de resistencia de kart Evangelion en SUGO — Imagen 3",
-   "Coupe d'endurance kart Evangelion à SUGO — Image 3"
+   "福音戰士賽車演示車保密剪影「SECRET!」",
+   "福音戰士賽車演示車保密剪影「SECRET!」",
+   "福音战士赛车演示车保密剪影“SECRET!”",
+   "Evangelion Racing demo car secret silhouette",
+   "エヴァレーシングデモカー秘密シルエット「SECRET!」",
+   "에바 레이싱 데모카 비밀 실루엣 'SECRET!'",
+   "Silueta secreta del coche demo Evangelion Racing",
+   "Silhouette secrète de la voiture démo Evangelion Racing"
+  ],
+  "gal4": [
+   "參加者贈品福音戰士賽車商品：帽、襯衫與外套",
+   "參加者贈品福音戰士賽車商品：帽、襯衫與外套",
+   "参加者赠品福音战士赛车商品：帽、衬衫与外套",
+   "Participant Evangelion Racing goods: cap, shirt and jacket",
+   "参加者プレゼントエヴァレーシンググッズ：帽子・シャツ・ジャケット",
+   "참가자 증정 에바 레이싱 굿즈: 모자·셔츠·재킷",
+   "Productos Evangelion Racing para participantes: gorra, camisa y chaqueta",
+   "Produits Evangelion Racing participants : casquette, chemise et veste"
   ]
  },
  "images": [
   {
-   "src": "assets/images/img-95aa8240e4.webp",
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e4a85cae139503758509577208dd27ed.webp",
    "altKey": "gal1"
   },
   {
-   "src": "assets/images/img-07406cb899.webp",
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e8f3839ee1d7aba5e15176f752422e25.webp",
    "altKey": "gal2"
   },
   {
-   "src": "assets/images/img-f6e50335f4.webp",
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aeb89754d4d0baf6c1b9ddac5893939a.webp",
    "altKey": "gal3"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c7e2a4b44897a6a7e85682ad655f393a.webp",
+   "altKey": "gal4"
   }
  ],
  "coverage": {
-  "sourceImages": 4,
+  "sourceImages": 5,
   "detailsChecked": true
- }
+ },
+ "related": [
+  "collab:e199"
+ ],
+ "updatedAt": "2026-12-22"
 }
