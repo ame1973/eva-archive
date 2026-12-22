@@ -2,7 +2,10 @@
  "id": "eva-17523",
  "publishedAt": "2022-08-15",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2022-07-15",
+  "end": "2022-08-26"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/17523",
@@ -14,20 +17,20 @@
  "regions": [
   "jp"
  ],
- "search": "福音戰士大博覽會至8月26日，新增平日晚間雙人票 Evangelion Expo to 26 August, Weekday Evening Pair Tickets Added エヴァンゲリオン大博覧会8月26日まで、平日夜限定ペアチケット販売開始|cat.news",
- "image": null,
+ "search": "EVANGELION CROSSING EXPO エヴァンゲリオン大博覧会 福音戰士大博覽會 渋谷ヒカリエ 澀谷Hikarie ペアチケット 雙人票|cat.news",
+ "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c5dc90dcd57c0b096e06724e039d2b37.webp",
  "link": "https://www.eva-info.jp/17523",
  "source": "EVA INFO JP",
  "i18n": {
   "date": [
-   "2022 年 8 月 15 日",
-   "2022 年 8 月 15 日",
-   "2022 年 8 月 15 日",
-   "15 Aug 2022",
-   "2022年8月15日",
-   "2022년 8월 15일",
-   "15 ago 2022",
-   "15 août 2022"
+   "2022年8月15日（星期一）公布",
+   "2022年8月15日（星期一）公布",
+   "2022年8月15日（星期一）公布",
+   "Announced Monday 15 Aug 2022",
+   "2022年8月15日（月）発表",
+   "2022년 8월 15일 월요일 발표",
+   "Anunciado lunes 15 ago 2022",
+   "Annoncé lundi 15 août 2022"
   ],
   "t": [
    "福音戰士大博覽會至8月26日，新增平日晚間雙人票",
@@ -35,49 +38,224 @@
    "福音战士大博览会至8月26日，新增平日晚间双人票",
    "Evangelion Expo to 26 August, Weekday Evening Pair Tickets Added",
    "エヴァンゲリオン大博覧会8月26日まで、平日夜限定ペアチケット販売開始",
-   "에반게리온 대박람회 8월 26일까지, 평일 밤 페어 티켓 판매 시작",
-   "Evangelion Expo hasta el 26 de agosto, entradas de pareja entre semana",
-   "Evangelion Expo jusqu'au 26 août, billets duo en soirée de semaine"
+   "에반게리온 대박람회 8월 26일까지, 평일 밤 페어 티켓 판매 개시",
+   "Evangelion Expo hasta 26 ago, entradas de pareja entre semana",
+   "Evangelion Expo jusqu'au 26 août, billets duo en semaine"
   ],
   "short": [
-   "澀谷Hikarie的福音戰士大博覽會舉行至2022年8月26日，新增8月2日至25日平日17時後雙人票，3,600日圓。",
-   "澀谷Hikarie的福音戰士大博覽會舉行至2022年8月26日，新增8月2日至25日平日17時後雙人票，3,600日圓。",
-   "涩谷Hikarie的福音战士大博览会举行至2022年8月26日，新增8月2日至25日平日17时后双人票，3,600日圆。",
-   "The Evangelion Expo at Shibuya Hikarie ran to 26 August 2022, adding weekday after-17:00 pair tickets for 2–25 August at ¥3,600.",
-   "渋谷ヒカリエのエヴァンゲリオン大博覧会は2022年8月26日までで、8月2日～25日の平日17時以降ペアチケット3,600円の販売を開始。",
-   "시부야 히카리에 에반게리온 대박람회는 2022년 8월 26일까지였고 8월 2일~25일 평일 17시 이후 페어 티켓 3,600엔 판매를 시작했다.",
-   "La Evangelion Expo en Shibuya Hikarie duró hasta el 26 de agosto de 2022 y añadió entradas de pareja entre semana desde las 17:00, 2–25 de agosto, por 3.600 yenes.",
-   "L'Evangelion Expo à Shibuya Hikarie durait jusqu'au 26 août 2022, avec billets duo en semaine après 17 h du 2 au 25 août à 3 600 yens."
+   "澀谷Hikarie福音戰士大博覽會2022年7月15日至8月26日舉行，新增8月2–25日平日17時後雙人票3,600日圓，一般票2,000日圓。",
+   "澀谷Hikarie福音戰士大博覽會2022年7月15日至8月26日舉行，新增8月2–25日平日17時後雙人票3,600日圓，一般票2,000日圓。",
+   "涩谷Hikarie福音战士大博览会2022年7月15日至8月26日举行，新增8月2–25日平日17时后双人票3,600日圆，一般票2,000日圆。",
+   "Evangelion Expo at Shibuya Hikarie ran 15 Jul–26 Aug 2022, adding weekday after-17:00 pair tickets 2–25 Aug at ¥3,600; general admission ¥2,000.",
+   "渋谷ヒカリエのエヴァンゲリオン大博覧会は2022年7月15日～8月26日開催、8月2日～25日の平日17時以降ペアチケット3,600円を追加、一般2,000円。",
+   "시부야 히카리에 에반게리온 대박람회는 2022년 7월 15일~8월 26일 개최, 8월 2일~25일 평일 17시 이후 페어 티켓 3,600엔 추가, 일반 2,000엔.",
+   "Evangelion Expo en Shibuya Hikarie, 15 jul–26 ago 2022, entradas de pareja entre semana desde 17:00 del 2–25 ago por 3.600 yenes; general 2.000 yenes.",
+   "Evangelion Expo à Shibuya Hikarie, 15 juil.–26 août 2022, billets duo en semaine après 17h du 2–25 août à 3 600 yens ; général 2 000 yens."
   ],
   "full": [
-   "<h4>概要</h4><p>澀谷Hikarie的福音戰士大博覽會舉行至2022年8月26日，新增8月2日至25日平日17時後雙人票，3,600日圓。</p><h4>詳情</h4><p>雙人票印有真嗣與渚薰圖案，一般票2,000日圓；展覽其後預定2022年冬巡迴大阪阪神梅田本店。</p>",
-   "<h4>概要</h4><p>澀谷Hikarie的福音戰士大博覽會舉行至2022年8月26日，新增8月2日至25日平日17時後雙人票，3,600日圓。</p><h4>詳情</h4><p>雙人票印有真嗣與渚薰圖案，一般票2,000日圓；展覽其後預定2022年冬巡迴大阪阪神梅田本店。</p>",
-   "<h4>概要</h4><p>涩谷Hikarie的福音战士大博览会举行至2022年8月26日，新增8月2日至25日平日17时后双人票，3,600日圆。</p><h4>详情</h4><p>双人票印有真嗣与渚薰图案，一般票2,000日圆；展览其后预定2022年冬巡回大阪阪神梅田本店。</p>",
-   "<h4>Overview</h4><p>The Evangelion Expo at Shibuya Hikarie ran to 26 August 2022, adding weekday after-17:00 pair tickets for 2–25 August at ¥3,600.</p><h4>Details</h4><p>Pair tickets bore Shinji and Kaworu art; general admission ¥2,000, with an Osaka Hanshin Umeda tour planned for winter 2022.</p>",
-   "<h4>概要</h4><p>渋谷ヒカリエのエヴァンゲリオン大博覧会は2022年8月26日までで、8月2日～25日の平日17時以降ペアチケット3,600円の販売を開始。</p><h4>詳細</h4><p>ペアチケットにはシンジ・カヲルのイラスト、通常券一般2,000円。2022年冬に大阪・阪神梅田本店への巡回も予定された。</p>",
-   "<h4>개요</h4><p>시부야 히카리에 에반게리온 대박람회는 2022년 8월 26일까지였고 8월 2일~25일 평일 17시 이후 페어 티켓 3,600엔 판매를 시작했다.</p><h4>상세</h4><p>페어 티켓에는 신지·카오루 일러스트, 일반권 2,000엔. 2022년 겨울 오사카 한신 우메다 본점 순회도 예정됐다.</p>",
-   "<h4>Resumen</h4><p>La Evangelion Expo en Shibuya Hikarie duró hasta el 26 de agosto de 2022 y añadió entradas de pareja entre semana desde las 17:00, 2–25 de agosto, por 3.600 yenes.</p><h4>Detalles</h4><p>Las entradas de pareja llevaban arte de Shinji y Kaworu; general 2.000 yenes y gira a Hanshin Umeda, Osaka, en invierno de 2022.</p>",
-   "<h4>Aperçu</h4><p>L'Evangelion Expo à Shibuya Hikarie durait jusqu'au 26 août 2022, avec billets duo en semaine après 17 h du 2 au 25 août à 3 600 yens.</p><h4>Détails</h4><p>Billets duo illustrés Shinji et Kaworu ; entrée 2 000 yens, tournée Hanshin Umeda à Osaka prévue hiver 2022.</p>"
+   "<h4>概要</h4><p>「EVANGELION CROSSING EXPO -福音戰士大博覽會-」2022年7月15日（星期五）至8月26日（星期五）在澀谷Hikarie 9F Hikarie Hall舉行，會期中無休，8月15日（星期一）公布平日晚間雙人票開售。開場11:00–20:00，8月26日只至17:00閉場，最後入場為閉場前1小時。展品總數逾4,000件，介紹電視系列開始至今25年以上EVA文化擴展，按代表類別展出模型、服飾、傳統工藝、遊戲、活動、賽車運動、雜貨、地區限定企劃及跨作品／品牌聯動等歷來產品，照片由山本倫子拍攝。其後預定2022年冬巡迴大阪阪神梅田本店，其後各地巡迴。</p><h4>詳情</h4><p>票價：一般・學生2,000日圓，中高生1,500日圓，小學生500日圓；官方小冊子《キミとエヴァのモノコトBOOK》套票3,400日圓（只限一般，小冊子在會場出口附近兌換處領取）。新增平日17時後限定雙人票（期間8月2–25日）3,600日圓／2人一組，只限一般，可撕開分別入場；通常票印麗、明日香、瑪麗插畫，雙人票印真嗣、薰插畫。門票經Lawson Ticket及あさチケ購買，詳情見官方網站；官方Twitter @eva_x_expo。</p><h4>相關資訊</h4><p>官方公布：<a href=\"https://www.eva-info.jp/17523\">EVA INFO JP</a>。</p>",
+   "<h4>概要</h4><p>「EVANGELION CROSSING EXPO -福音戰士大博覽會-」2022年7月15日（星期五）至8月26日（星期五）在澀谷Hikarie 9F Hikarie Hall舉行，會期中無休，8月15日（星期一）公布平日晚間雙人票開售。開場11:00–20:00，8月26日只至17:00閉場，最後入場為閉場前1小時。展品總數逾4,000件，介紹電視系列開始至今25年以上EVA文化擴展，按代表類別展出模型、服飾、傳統工藝、遊戲、活動、賽車運動、雜貨、地區限定企劃及跨作品／品牌聯動等歷來產品，照片由山本倫子拍攝。其後預定2022年冬巡迴大阪阪神梅田本店，其後各地巡迴。</p><h4>詳情</h4><p>票價：一般・學生2,000日圓，中高生1,500日圓，小學生500日圓；官方小冊子《キミとエヴァのモノコトBOOK》套票3,400日圓（只限一般，小冊子在會場出口附近兌換處領取）。新增平日17時後限定雙人票（期間8月2–25日）3,600日圓／2人一組，只限一般，可撕開分別入場；通常票印麗、明日香、瑪麗插畫，雙人票印真嗣、薰插畫。門票經Lawson Ticket及あさチケ購買，詳情見官方網站；官方Twitter @eva_x_expo。</p><h4>相關資訊</h4><p>官方公布：<a href=\"https://www.eva-info.jp/17523\">EVA INFO JP</a>。</p>",
+   "<h4>概要</h4><p>“EVANGELION CROSSING EXPO -福音战士大博览会-”2022年7月15日（星期五）至8月26日（星期五）在涩谷Hikarie 9F Hikarie Hall举行，会期中无休，8月15日（星期一）公布平日晚间双人票开售。开场11:00–20:00，8月26日只至17:00闭场，最后入场为闭场前1小时。展品总数逾4,000件，介绍电视系列开始至今25年以上EVA文化扩展，按代表类别展出模型、服饰、传统工艺、游戏、活动、赛车运动、杂货、地区限定企划及跨作品／品牌联动等历来产品，照片由山本伦子拍摄。其后预定2022年冬巡回大阪阪神梅田本店，其后各地巡回。</p><h4>详情</h4><p>票价：一般・学生2,000日圆，中高生1,500日圆，小学生500日圆；官方小册子《キミとエヴァのモノコトBOOK》套票3,400日圆（只限一般，小册子在会场出口附近兑换处领取）。新增平日17时后限定双人票（期间8月2–25日）3,600日圆／2人一组，只限一般，可撕开分别入场；通常票印丽、明日香、玛丽插画，双人票印真嗣、薰插画。门票经Lawson Ticket及あさチケ购买，详情见官方网站；官方Twitter @eva_x_expo。</p><h4>相关信息</h4><p>官方公布：<a href=\"https://www.eva-info.jp/17523\">EVA INFO JP</a>。</p>",
+   "<h4>Overview</h4><p>EVANGELION CROSSING EXPO ran Friday 15 July to Friday 26 August 2022 at Shibuya Hikarie 9F Hikarie Hall, open every day, with weekday evening pair tickets announced Monday 15 August. Hours 11:00–20:00, closing 17:00 on 26 August only, last entry 1 hour before close. Over 4,000 exhibits traced 25+ years of Evangelion culture since the TV series by category: figures, apparel, traditional crafts, games, events, motorsport, goods, regional projects and cross-work/brand collaborations; venue photos by Noriko Yamamoto. Touring was then planned for winter 2022 at Hanshin Umeda Main Store, Osaka, then other cities.</p><h4>Details</h4><p>Tickets: general/students ¥2,000, junior/senior high ¥1,500, elementary ¥500; official pamphlet Kimi to Eva no Monokoto BOOK set ¥3,400 (general only, pamphlet exchanged near the exit). New weekday after-17:00 pair ticket (2–25 August) ¥3,600 for two, general only, separable for individual entry; regular tickets printed Rei, Asuka and Mari, pair tickets Shinji and Kaworu. Sold via Lawson Ticket and Asa-tike, details on the official site; official Twitter @eva_x_expo.</p><h4>Related</h4><p>Official announcement: <a href=\"https://www.eva-info.jp/17523\">EVA INFO JP</a>.</p>",
+   "<h4>概要</h4><p>「EVANGELION CROSSING EXPO -エヴァンゲリオン大博覧会-」が2022年7月15日（金）～8月26日（金）に渋谷ヒカリエ9F・ヒカリエホールで会期中無休開催され、8月15日（月）に平日夜限定ペアチケット販売開始が発表された。開場11:00～20:00、8月26日のみ17:00閉場、最終入場は閉場1時間前まで。展示総数4,000点超で、TVシリーズ開始から25年以上のエヴァカルチャーの広がりをフィギュア、アパレル、伝統工芸、ゲーム、イベント、モータースポーツ、雑貨、地域限定企画、他作品・ブランドコラボ等のカテゴリ別に紹介。会場写真は山本倫子撮影。その後2022年冬に大阪・阪神梅田本店、以降各地巡回予定だった。</p><h4>詳細</h4><p>チケット：一般・学生2,000円、中高生1,500円、小学生500円。公式パンフレット「キミとエヴァのモノコトBOOK」セット3,400円（一般のみ、パンフレットは会場出口付近の交換場所で引換え）。平日17時以降限定ペアチケット（期間8月2日～25日）3,600円（2人1組、一般のみ、切り離して個別入場可）。通常券のイラストはレイ、アスカ、マリ、ペアチケットはシンジ、カヲル。ローソンチケット・あさチケで販売、詳細は公式サイト。公式Twitter @eva_x_expo。</p><h4>関連情報</h4><p>公式発表：<a href=\"https://www.eva-info.jp/17523\">EVA INFO JP</a>。</p>",
+   "<h4>개요</h4><p>EVANGELION CROSSING EXPO가 2022년 7월 15일 금요일부터 8월 26일 금요일까지 시부야 히카리에 9F 히카리에 홀에서 휴일 없이 열렸고 8월 15일 월요일 평일 밤 페어 티켓 판매 개시가 발표됐다. 개장 11:00~20:00, 8월 26일만 17:00 폐장, 최종 입장은 폐장 1시간 전까지. 전시 총 4,000점 이상으로 TV 시리즈 시작부터 25년 이상의 에반게리온 문화 확산을 피규어, 의류, 전통공예, 게임, 이벤트, 모터스포츠, 잡화, 지역 한정 기획, 타 작품·브랜드 콜라보 등 카테고리별로 소개. 회장 사진 야마모토 노리코 촬영. 이후 2022년 겨울 오사카 한신 우메다 본점, 이후 각지 순회 예정이었다.</p><h4>상세</h4><p>티켓: 일반·학생 2,000엔, 중고생 1,500엔, 초등학생 500엔. 공식 팸플릿 세트 3,400엔(일반만, 팸플릿은 출구 부근 교환처). 평일 17시 이후 한정 페어 티켓(8월 2일~25일) 3,600엔(2인 1조, 일반만, 분리 개별 입장 가능). 일반권 일러스트는 레이, 아스카, 마리, 페어 티켓은 신지, 카오루. 로손 티켓·아사치케 판매, 상세는 공식 사이트. 공식 트위터 @eva_x_expo.</p><h4>관련 정보</h4><p>공식 발표: <a href=\"https://www.eva-info.jp/17523\">EVA INFO JP</a>.</p>",
+   "<h4>Resumen</h4><p>EVANGELION CROSSING EXPO fue del viernes 15 de julio al viernes 26 de agosto de 2022 en Shibuya Hikarie 9F Hikarie Hall, sin descanso, con entradas de pareja entre semana anunciadas el lunes 15 de agosto. Horario 11:00–20:00, cierre 17:00 solo el 26 ago, última entrada 1 hora antes. Más de 4.000 piezas trazaban 25+ años de cultura Evangelion por categorías: figuras, ropa, artesanía tradicional, juegos, eventos, motor, artículos, proyectos regionales y colaboraciones; fotos de Noriko Yamamoto. Gira prevista invierno 2022 en Hanshin Umeda, Osaka, y luego otras ciudades.</p><h4>Detalles</h4><p>Entradas: general/estudiantes ¥2.000, secundaria ¥1.500, primaria ¥500; set con folleto oficial Kimi to Eva no Monokoto BOOK ¥3.400 (solo general, folleto junto a la salida). Nueva entrada de pareja entre semana desde 17:00 (2–25 ago) ¥3.600 para dos, solo general, separable; entradas normales con Rei, Asuka y Mari, de pareja con Shinji y Kaworu. Venta en Lawson Ticket y Asa-tike; Twitter oficial @eva_x_expo.</p><h4>Relacionado</h4><p>Anuncio oficial: <a href=\"https://www.eva-info.jp/17523\">EVA INFO JP</a>.</p>",
+   "<h4>Aperçu</h4><p>EVANGELION CROSSING EXPO s'est tenu du vendredi 15 juillet au vendredi 26 août 2022 à Shibuya Hikarie 9F Hikarie Hall, sans jour de fermeture, billets duo en semaine annoncés le lundi 15 août. Horaires 11h00–20h00, fermeture 17h00 le 26 août seulement, dernière entrée 1 h avant. Plus de 4 000 pièces retraçaient 25+ ans de culture Evangelion par catégories : figurines, vêtements, artisanat traditionnel, jeux, événements, sport auto, produits, projets régionaux et collaborations ; photos de Noriko Yamamoto. Tournée prévue hiver 2022 à Hanshin Umeda, Osaka, puis autres villes.</p><h4>Détails</h4><p>Billets : général/étudiants 2 000 yens, collège/lycée 1 500 yens, primaire 500 yens ; set brochure officielle Kimi to Eva no Monokoto BOOK 3 400 yens (général seulement, brochure près de la sortie). Nouveau billet duo en semaine après 17h (2–25 août) 3 600 yens pour deux, général seulement, séparable ; billets normaux Rei, Asuka et Mari, duo Shinji et Kaworu. Vente Lawson Ticket et Asa-tike ; Twitter officiel @eva_x_expo.</p><h4>Liens</h4><p>Annonce officielle : <a href=\"https://www.eva-info.jp/17523\">EVA INFO JP</a>.</p>"
   ],
   "d": [
-   "澀谷Hikarie的福音戰士大博覽會舉行至2022年8月26日，新增8月2日至25日平日17時後雙人票，3,600日圓。",
-   "澀谷Hikarie的福音戰士大博覽會舉行至2022年8月26日，新增8月2日至25日平日17時後雙人票，3,600日圓。",
-   "涩谷Hikarie的福音战士大博览会举行至2022年8月26日，新增8月2日至25日平日17时后双人票，3,600日圆。",
-   "The Evangelion Expo at Shibuya Hikarie ran to 26 August 2022, adding weekday after-17:00 pair tickets for 2–25 August at ¥3,600.",
-   "渋谷ヒカリエのエヴァンゲリオン大博覧会は2022年8月26日までで、8月2日～25日の平日17時以降ペアチケット3,600円の販売を開始。",
-   "시부야 히카리에 에반게리온 대박람회는 2022년 8월 26일까지였고 8월 2일~25일 평일 17시 이후 페어 티켓 3,600엔 판매를 시작했다.",
-   "La Evangelion Expo en Shibuya Hikarie duró hasta el 26 de agosto de 2022 y añadió entradas de pareja entre semana desde las 17:00, 2–25 de agosto, por 3.600 yenes.",
-   "L'Evangelion Expo à Shibuya Hikarie durait jusqu'au 26 août 2022, avec billets duo en semaine après 17 h du 2 au 25 août à 3 600 yens."
+   "澀谷Hikarie福音戰士大博覽會2022年7月15日至8月26日舉行，新增8月2–25日平日17時後雙人票3,600日圓，一般票2,000日圓。",
+   "澀谷Hikarie福音戰士大博覽會2022年7月15日至8月26日舉行，新增8月2–25日平日17時後雙人票3,600日圓，一般票2,000日圓。",
+   "涩谷Hikarie福音战士大博览会2022年7月15日至8月26日举行，新增8月2–25日平日17时后双人票3,600日圆，一般票2,000日圆。",
+   "Evangelion Expo at Shibuya Hikarie ran 15 Jul–26 Aug 2022, adding weekday after-17:00 pair tickets 2–25 Aug at ¥3,600; general admission ¥2,000.",
+   "渋谷ヒカリエのエヴァンゲリオン大博覧会は2022年7月15日～8月26日開催、8月2日～25日の平日17時以降ペアチケット3,600円を追加、一般2,000円。",
+   "시부야 히카리에 에반게리온 대박람회는 2022년 7월 15일~8월 26일 개최, 8월 2일~25일 평일 17시 이후 페어 티켓 3,600엔 추가, 일반 2,000엔.",
+   "Evangelion Expo en Shibuya Hikarie, 15 jul–26 ago 2022, entradas de pareja entre semana desde 17:00 del 2–25 ago por 3.600 yenes; general 2.000 yenes.",
+   "Evangelion Expo à Shibuya Hikarie, 15 juil.–26 août 2022, billets duo en semaine après 17h du 2–25 août à 3 600 yens ; général 2 000 yens."
   ],
   "p1": [
-   "日期／期間：2022-08-15",
-   "日期／期間：2022-08-15",
-   "日期／期间：2022-08-15",
-   "Date / Period: 2022-08-15",
-   "日付・期間：2022-08-15",
-   "날짜·기간：2022-08-15",
-   "Fecha / periodo: 2022-08-15",
-   "Date / période: 2022-08-15"
+   "會期：2022-07-15–2022-08-26",
+   "會期：2022-07-15–2022-08-26",
+   "会期：2022-07-15–2022-08-26",
+   "Run: 15 Jul–26 Aug 2022",
+   "会期：2022-07-15～2022-08-26",
+   "회기: 2022-07-15~2022-08-26",
+   "Periodo: 15 jul–26 ago 2022",
+   "Période : 15 juil.–26 août 2022"
+  ],
+  "p2": [
+   "地點：澀谷Hikarie 9F Hikarie Hall",
+   "地點：澀谷Hikarie 9F Hikarie Hall",
+   "地点：涩谷Hikarie 9F Hikarie Hall",
+   "Venue: Shibuya Hikarie 9F Hikarie Hall",
+   "会場：渋谷ヒカリエ9F ヒカリエホール",
+   "장소: 시부야 히카리에 9F 히카리에 홀",
+   "Lugar: Shibuya Hikarie 9F Hikarie Hall",
+   "Lieu : Shibuya Hikarie 9F Hikarie Hall"
+  ],
+  "gal1": [
+   "會場投影牆與角色圖案",
+   "會場投影牆與角色圖案",
+   "会场投影墙与角色图案",
+   "Venue projection wall with character motifs",
+   "会場の投影壁とキャラクターモチーフ",
+   "회장 투영 벽과 캐릭터 모티프",
+   "Pared de proyección con motivos de personajes",
+   "Mur de projection aux motifs de personnages"
+  ],
+  "gal2": [
+   "展示櫃：企鵝、模型與商品",
+   "展示櫃：企鵝、模型與商品",
+   "展示柜：企鹅、模型与商品",
+   "Display shelves: penguin, figures and goods",
+   "展示棚：ペンギン、フィギュア、グッズ",
+   "전시 선반: 펭귄, 피규어, 굿즈",
+   "Vitrinas: pingüino, figuras y artículos",
+   "Vitrines : pingouin, figurines et produits"
+  ],
+  "gal3": [
+   "會場展區與玻璃櫃長廊",
+   "會場展區與玻璃櫃長廊",
+   "会场展区与玻璃柜长廊",
+   "Exhibition floor and glass-case aisle",
+   "展示フロアとガラスケースの通路",
+   "전시 플로어와 유리 케이스 통로",
+   "Sala de exposición y pasillo de vitrinas",
+   "Salle d'exposition et allée de vitrines"
+  ],
+  "gal4": [
+   "大型初號機立像展區",
+   "大型初號機立像展區",
+   "大型初号机立像展区",
+   "Large Unit-01 statue display",
+   "大型初号機立像の展示",
+   "대형 초호기 입상 전시",
+   "Gran estatua de Unidad-01",
+   "Grande statue Unité-01"
+  ],
+  "gal5": [
+   "白色賽車／飛行器展品",
+   "白色賽車／飛行器展品",
+   "白色赛车／飞行器展品",
+   "White racing car / aircraft exhibit",
+   "白いレーシングカー／飛行機展示",
+   "흰색 레이싱카/항공기 전시",
+   "Coche de carreras / aeronave blanca",
+   "Voiture de course / aéronef blanc"
+  ],
+  "gal6": [
+   "彩色祭典風立像展品",
+   "彩色祭典風立像展品",
+   "彩色祭典风立像展品",
+   "Colourful festival-style statue exhibit",
+   "カラフルな祭り風立像展示",
+   "컬러풀한 축제풍 입상 전시",
+   "Estatua colorida estilo festival",
+   "Statue colorée style festival"
+  ],
+  "gal7": [
+   "T恤牆展區",
+   "T恤牆展區",
+   "T恤墙展区",
+   "T-shirt wall display",
+   "Tシャツ壁の展示",
+   "티셔츠 벽 전시",
+   "Muro de camisetas",
+   "Mur de t-shirts"
+  ],
+  "gal8": [
+   "彩繪跑車展品",
+   "彩繪跑車展品",
+   "彩绘跑车展品",
+   "Painted sports car exhibit",
+   "ペイントスポーツカー展示",
+   "페인팅 스포츠카 전시",
+   "Coche deportivo pintado",
+   "Voiture de sport peinte"
+  ],
+  "gal9": [
+   "初號機頭部柏青哥機展品",
+   "初號機頭部柏青哥機展品",
+   "初号机头部柏青哥机展品",
+   "Unit-01 head pachinko machine exhibit",
+   "初号機頭部パチンコ機展示",
+   "초호기 머리 파칭코 기계 전시",
+   "Máquina pachinko cabeza Unidad-01",
+   "Machine pachinko tête Unité-01"
+  ],
+  "gal10": [
+   "通常票：瑪麗、明日香、麗插畫",
+   "通常票：瑪麗、明日香、麗插畫",
+   "通常票：玛丽、明日香、丽插画",
+   "Regular tickets: Mari, Asuka, Rei illustration",
+   "通常券：マリ、アスカ、レイのイラスト",
+   "일반권: 마리, 아스카, 레이 일러스트",
+   "Entradas normales: Mari, Asuka, Rei",
+   "Billets normaux : Mari, Asuka, Rei"
+  ],
+  "gal11": [
+   "平日晚間雙人票：真嗣與薰插畫",
+   "平日晚間雙人票：真嗣與薰插畫",
+   "平日晚间双人票：真嗣与薰插画",
+   "Weekday evening pair tickets: Shinji and Kaworu illustration",
+   "平日夜ペアチケット：シンジとカヲルのイラスト",
+   "평일 밤 페어 티켓: 신지와 카오루 일러스트",
+   "Entradas de pareja: Shinji y Kaworu",
+   "Billets duo : Shinji et Kaworu"
   ]
- }
+ },
+ "images": [
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c0fab3a5d959201333cae9efedd6fa5d.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6ece9094654a76073ac991670d36a371.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2a2ddb497e432e1615b907ad3ef215ac.webp",
+   "altKey": "gal3"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dcadda4e79cfbfd2eb53223a441d7591.webp",
+   "altKey": "gal4"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f4f798a9b619dbb04fe33e5965b82ab9.webp",
+   "altKey": "gal5"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7589f6792abfe2d5963e00f9ed75c778.webp",
+   "altKey": "gal6"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-71c46ae64e02bece35373d5e92855cb8.webp",
+   "altKey": "gal7"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-21914d1253db028eacb2f7b4bf6f0d1c.webp",
+   "altKey": "gal8"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7cf8e27c7eb85a6ee0bd44732abdf08d.webp",
+   "altKey": "gal9"
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-96e4a4f27512c5920b1186a572eb2853.webp",
+   "altKey": "gal10"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-179e054f7ddd833956703ce9f1b62bf2.webp",
+   "altKey": "gal11"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 12,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-22",
+ "related": [
+  "collab:e4"
+ ],
+ "releaseAt": null
 }

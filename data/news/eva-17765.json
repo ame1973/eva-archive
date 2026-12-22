@@ -1,86 +1,160 @@
 {
- "id": "eva-17765",
- "publishedAt": "2022-09-15",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/17765",
-   "label": "EVA INFO JP",
-   "publishedAt": "2022-09-15"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "「一番賞 福音戰士～初號機，咆哮！～」2023 年 2 月中旬發售決定 Ichiban Kuji Evangelion: Unit-01 Roar Due Feb 2023 発売決定！「一番くじ エヴァンゲリオン ～エヴァ初号機、咆哮！～」2023年2月中旬発売予定！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/17765",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2022 年 9 月 15 日",
-   "2022 年 9 月 15 日",
-   "2022 年 9 月 15 日",
-   "15 Sep 2022",
-   "2022年9月15日",
-   "2022년 9월 15일",
-   "15 sep 2022",
-   "15 sept. 2022"
+  "id": "eva-17765",
+  "publishedAt": "2022-09-15",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/17765",
+      "label": "EVA INFO JP",
+      "publishedAt": "2022-09-15"
+    }
   ],
-  "t": [
-   "「一番賞 福音戰士～初號機，咆哮！～」2023 年 2 月中旬發售決定",
-   "「一番賞 福音戰士～初號機，咆哮！～」2023 年 2 月中旬發售決定",
-   "「一番赏 福音战士～初号机，咆哮！～」2023 年 2 月中旬发售决定",
-   "Ichiban Kuji Evangelion: Unit-01 Roar Due Feb 2023",
-   "「一番くじ エヴァンゲリオン ～エヴァ初号機、咆哮！～」2023年2月中旬発売予定",
-   "「이치방쿠지 에반게리온 ~에바 초호기, 포효!~」 2023년 2월 중순 발매 예정",
-   "Ichiban Kuji Evangelion: Rugido Unidad-01, feb 2023",
-   "Ichiban Kuji Evangelion : Rugissement Unité-01, févr. 2023"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "一番賞「初號機，咆哮！」預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅）。",
-   "一番賞「初號機，咆哮！」預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅）。",
-   "一番赏「初号机，咆哮！」预定 2023 年 2 月中旬发售，每抽 730 日圆（含税）。",
-   "The Ichiban Kuji was due mid-February 2023 at ¥730 per draw.",
-   "2023年2月中旬発売予定、1回730円（税込）。",
-   "2023년 2월 중순 발매 예정, 1회 730엔(세금 포함).",
-   "Salida a mediados de feb 2023, 730 yenes por sorteo.",
-   "Sortie mi-févr. 2023, 730 yens par tirage."
+  "search": "一番賞 一番くじ エヴァンゲリオン エヴァ初号機咆哮 MEGAVIGNETTE MEGAIMPACT 730円 明日香 麗 真理|cat.news",
+  "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1c0351c935f39acebc6118f4b24939d0.webp",
+  "link": "https://www.eva-info.jp/17765",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2022 年 9 月 15 日",
+      "2022 年 9 月 15 日",
+      "2022 年 9 月 15 日",
+      "15 Sep 2022",
+      "2022年9月15日",
+      "2022년 9월 15일",
+      "15 sep 2022",
+      "15 sept. 2022"
+    ],
+    "t": [
+      "「一番賞 福音戰士～初號機，咆哮！～」2023 年 2 月中旬發售決定，每抽 730 日圓",
+      "「一番賞 福音戰士～初號機，咆哮！～」2023 年 2 月中旬發售決定，每抽 730 日圓",
+      "“一番赏 福音战士～初号机，咆哮！～”2023 年 2 月中旬发售决定，每抽 730 日圆",
+      "Ichiban Kuji Evangelion Unit-01 Roar due mid-February 2023 at ¥730 per draw",
+      "「一番くじ エヴァンゲリオン～エヴァ初号機、咆哮！～」2023年2月中旬発売予定、1回730円",
+      "이치방쿠지 에반게리온 초호기 포효, 2023년 2월 중순 발매 예정, 1회 730엔",
+      "Ichiban Kuji Evangelion Rugido Unidad-01, mediados de febrero de 2023, 730 yenes por sorteo",
+      "Ichiban Kuji Evangelion Rugissement Unité-01, mi-février 2023, 730 yens par tirage"
+    ],
+    "short": [
+      "一番賞「初號機，咆哮！」2022 年 9 月 15 日公布預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅），A 至 D 賞圖先行公開，其後 2023 年 2 月 11 日起發售。",
+      "一番賞「初號機，咆哮！」2022 年 9 月 15 日公布預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅），A 至 D 賞圖先行公開，其後 2023 年 2 月 11 日起發售。",
+      "一番赏“初号机，咆哮！”2022 年 9 月 15 日公布预定 2023 年 2 月中旬发售，每抽 730 日圆（含税），A 至 D 赏图先行公开，其后 2023 年 2 月 11 日起发售。",
+      "Ichiban Kuji Unit-01 Roar was announced on 15 September 2022 for mid-February 2023 at ¥730 per draw tax included, with A-D prize images shown first; it later went on sale from 11 February 2023.",
+      "一番くじ「エヴァ初号機、咆哮！」が2022年9月15日に2023年2月中旬発売予定、1回730円（税込）と発表され、A賞〜D賞画像が先行公開、その後2023年2月11日から発売された。",
+      "이치방쿠지 초호기 포효가 2022년 9월 15일 2023년 2월 중순 발매 예정, 1회 730엔(세금 포함)으로 발표되고 A~D상 이미지가 선행 공개, 이후 2023년 2월 11일부터 발매됐다.",
+      "Ichiban Kuji Rugido Unidad-01 se anunció el 15 de septiembre de 2022 para mediados de febrero de 2023, 730 yenes por sorteo con impuestos, imágenes A-D primero; luego salió desde el 11 de febrero de 2023.",
+      "Ichiban Kuji Rugissement Unité-01 annoncé le 15 septembre 2022 pour mi-février 2023, 730 yens par tirage taxes incluses, images A-D d’abord ; sortie ensuite dès le 11 février 2023."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2022 年 9 月 15 日（星期四）公布，「一番賞 福音戰士～初號機，咆哮！～」發售決定，預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅）。當日先行公開 A 賞至 D 賞圖片，稱續報待公布。其後正式發售記錄顯示自 2023 年 2 月 11 日（星期六）起發售，見<a href=\"/zh-Hant/news/ichiban-kuji-evangelion-unit-01-roars-on-sale-from-11-february/\">2023 年 2 月 11 日發售記錄</a>。</p><h4>詳情</h4><p>人氣品牌 MEGAIMPACT 的衍生品牌 MEGAVIGNETTE 以初號機首登場（A 賞初號機模型，圖示約 27cm）；制服姿態的式波・明日香・蘭格雷（B 賞，約 20cm）、綾波麗（C 賞，約 20cm）、真希波・真理・伊拉絲多莉亞斯（D 賞，約 21cm）首次一番賞模型化，另有使用新繪圖的保溫杯、文件夾套裝與長毛巾等陣容。店舖可能因情況中止販售或發售時期不同，售完即止；圖片與實際商品可能有差異，屬樣本圖。</p><h4>相關資訊</h4><p>官方連結：<a href=\"https://bpnavi.jp/t/eva_f13\">一番賞官方頁 bpnavi</a>（2026 年 12 月 22 日查閱原文連結）。</p>",
+      "<h4>概要</h4><p>2022 年 9 月 15 日（星期四）公布，「一番賞 福音戰士～初號機，咆哮！～」發售決定，預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅）。當日先行公開 A 賞至 D 賞圖片，稱續報待公布。其後正式發售記錄顯示自 2023 年 2 月 11 日（星期六）起發售，見<a href=\"/zh-Hant/news/ichiban-kuji-evangelion-unit-01-roars-on-sale-from-11-february/\">2023 年 2 月 11 日發售記錄</a>。</p><h4>詳情</h4><p>人氣品牌 MEGAIMPACT 的衍生品牌 MEGAVIGNETTE 以初號機首登場（A 賞初號機模型，圖示約 27cm）；制服姿態的式波・明日香・蘭格雷（B 賞，約 20cm）、綾波麗（C 賞，約 20cm）、真希波・真理・伊拉絲多莉亞斯（D 賞，約 21cm）首次一番賞模型化，另有使用新繪圖的保溫杯、文件夾套裝與長毛巾等陣容。店舖可能因情況中止販售或發售時期不同，售完即止；圖片與實際商品可能有差異，屬樣本圖。</p><h4>相關資訊</h4><p>官方連結：<a href=\"https://bpnavi.jp/t/eva_f13\">一番賞官方頁 bpnavi</a>（2026 年 12 月 22 日查閱原文連結）。</p>",
+      "<h4>概要</h4><p>2022 年 9 月 15 日（星期四）公布，“一番赏 福音战士～初号机，咆哮！～”发售决定，预定 2023 年 2 月中旬发售，每抽 730 日圆（含税）。当日先行公开 A 赏至 D 赏图片，称续报待公布。其后正式发售记录显示自 2023 年 2 月 11 日（星期六）起发售，见<a href=\"/zh-Hant/news/ichiban-kuji-evangelion-unit-01-roars-on-sale-from-11-february/\">2023 年 2 月 11 日发售记录</a>。</p><h4>详情</h4><p>人气品牌 MEGAIMPACT 的衍生品牌 MEGAVIGNETTE 以初号机首登场（A 赏初号机模型，图示约 27cm）；制服姿态的式波・明日香・兰格雷（B 赏，约 20cm）、绫波丽（C 赏，约 20cm）、真希波・真理・伊拉丝多莉亚斯（D 赏，约 21cm）首次一番赏模型化，另有使用新绘图的保温杯、文件夹套装与长毛巾等阵容。店舖可能因情况中止贩售或发售时期不同，售完即止；图片与实际商品可能有差异，属样本图。</p><h4>相关信息</h4><p>官方连结：<a href=\"https://bpnavi.jp/t/eva_f13\">一番赏官方页 bpnavi</a>（2026 年 12 月 22 日查阅原文连结）。</p>",
+      "<h4>Overview</h4><p>Announced on Thursday 15 September 2022, Ichiban Kuji Evangelion: Unit-01 Roar was set for mid-February 2023 at ¥730 per draw tax included. Images of prizes A to D were shown first that day, with further news to follow. The later formal release record shows sales from Saturday 11 February 2023: <a href=\"/en/news/ichiban-kuji-evangelion-unit-01-roars-on-sale-from-11-february/\">11 February 2023 release record</a>.</p><h4>Details</h4><p>MEGAVIGNETTE, a spin-off of the popular MEGAIMPACT brand, debuted with Unit-01 (A Prize figure, pictured about 27cm); uniformed Asuka Shikinami Langley (B Prize, about 20cm), Rei Ayanami (C Prize, about 20cm) and Mari Makinami Illustrious (D Prize, about 21cm) received their first Ichiban Kuji figures, alongside a tumbler, clear-file set and long towel using new illustrations. Stores could cancel handling or differ in timing, while stocks lasted; images could differ from the actual product, sample images.</p><h4>Related</h4><p>Official link: <a href=\"https://bpnavi.jp/t/eva_f13\">Ichiban Kuji official page bpnavi</a> (source link checked 22 December 2026).</p>",
+      "<h4>概要</h4><p>2022年9月15日（木）発表。「一番くじ エヴァンゲリオン～エヴァ初号機、咆哮！～」の発売が決定し、2023年2月中旬発売予定、1回730円（税込）。当日A賞〜D賞の画像が先行公開され、続報を待つ形だった。その後の正式発売記録では2023年2月11日（土）から発売：<a href=\"/ja/news/ichiban-kuji-evangelion-unit-01-roars-on-sale-from-11-february/\">2023年2月11日発売記録</a>。</p><h4>詳細</h4><p>大人気ブランドMEGAIMPACTの派生ブランドMEGAVIGNETTEが初号機で初登場（A賞初号機フィギュア、図示約27cm）。制服姿の式波・アスカ・ラングレー（B賞、約20cm）、綾波レイ（C賞、約20cm）、真希波・マリ・イラストリアス（D賞、約21cm）は一番くじ初のフィギュア化で、新規描きおろしを使用したタンブラー、クリアファイルセット、ロングタオルなども並んだ。店舗事情で取扱中止や発売時期が異なる場合があり、なくなり次第終了。画像と実際の商品は異なる場合があるサンプル画像。</p><h4>関連情報</h4><p>公式リンク：<a href=\"https://bpnavi.jp/t/eva_f13\">一番くじ公式ページbpnavi</a>（2026年12月22日に原文リンクを確認）。</p>",
+      "<h4>개요</h4><p>2022년 9월 15일 목요일 발표. 이치방쿠지 에반게리온 초호기 포효의 발매가 결정되어 2023년 2월 중순 발매 예정, 1회 730엔(세금 포함). 당일 A~D상 이미지가 선행 공개됐고 속보를 기다리는 형태였다. 이후 정식 발매 기록에서는 2023년 2월 11일 토요일부터 발매: <a href=\"/ko/news/ichiban-kuji-evangelion-unit-01-roars-on-sale-from-11-february/\">2023년 2월 11일 발매 기록</a>.</p><h4>상세</h4><p>인기 브랜드 MEGAIMPACT의 파생 브랜드 MEGAVIGNETTE가 초호기로 첫 등장(A상 초호기 피규어, 그림 약 27cm). 교복 차림 시키나미 아스카 랑그레이(B상 약 20cm), 아야나미 레이(C상 약 20cm), 마키나미 마리 일러스트리어스(D상 약 21cm)는 이치방쿠지 첫 피규어화이며 신규 일러스트 텀블러, 클리어파일 세트, 롱타월 등도 포함됐다. 점포 사정으로 취급 중지나 발매 시기 차이가 있을 수 있고 소진 시 종료. 이미지와 실제 상품이 다를 수 있는 샘플 이미지.</p><h4>관련 정보</h4><p>공식 링크: <a href=\"https://bpnavi.jp/t/eva_f13\">이치방쿠지 공식 페이지 bpnavi</a> (2026년 12월 22일 원문 링크 확인).</p>",
+      "<h4>Resumen</h4><p>Anunciado el jueves 15 de septiembre de 2022, Ichiban Kuji Evangelion: Rugido Unidad-01 quedó para mediados de febrero de 2023, 730 yenes por sorteo con impuestos. Ese día se mostraron primero los premios A a D. El registro formal posterior muestra venta desde el sábado 11 de febrero de 2023: <a href=\"/es/news/ichiban-kuji-evangelion-unit-01-roars-on-sale-from-11-february/\">registro de salida del 11 de febrero de 2023</a>.</p><h4>Detalles</h4><p>MEGAVIGNETTE, marca derivada de MEGAIMPACT, debutó con la Unidad-01 (premio A, unos 27 cm en imagen); Asuka Shikinami Langley de uniforme (B, unos 20 cm), Rei Ayanami (C, unos 20 cm) y Mari Makinami Illustrious (D, unos 21 cm) tuvieron sus primeras figuras Ichiban Kuji, junto a vaso térmico, set de carpetas y toalla larga con ilustraciones nuevas. Las tiendas podían cancelar o variar fechas, hasta agotar; imágenes de muestra.</p><h4>Relacionado</h4><p>Enlace oficial: <a href=\"https://bpnavi.jp/t/eva_f13\">página oficial Ichiban Kuji bpnavi</a> (comprobado el 22 de diciembre de 2026).</p>",
+      "<h4>Aperçu</h4><p>Annoncé le jeudi 15 septembre 2022, Ichiban Kuji Evangelion : Rugissement Unité-01 était prévu mi-février 2023, 730 yens par tirage taxes incluses. Les prix A à D ont été montrés d’abord ce jour-là. Le registre formel ultérieur indique une vente dès le samedi 11 février 2023 : <a href=\"/fr/news/ichiban-kuji-evangelion-unit-01-roars-on-sale-from-11-february/\">registre de sortie du 11 février 2023</a>.</p><h4>Détails</h4><p>MEGAVIGNETTE, marque dérivée de MEGAIMPACT, a débuté avec l’Unité-01 (prix A, environ 27 cm en image) ; Asuka Shikinami Langley en uniforme (B, environ 20 cm), Rei Ayanami (C, environ 20 cm) et Mari Makinami Illustrious (D, environ 21 cm) ont eu leurs premières figurines Ichiban Kuji, avec gobelet, set de pochettes et longue serviette aux nouvelles illustrations. Les magasins pouvaient annuler ou décaler, jusqu’à épuisement ; images d’échantillon.</p><h4>Liens</h4><p>Lien officiel : <a href=\"https://bpnavi.jp/t/eva_f13\">page officielle Ichiban Kuji bpnavi</a> (vérifié le 22 décembre 2026).</p>"
+    ],
+    "d": [
+      "一番賞「初號機，咆哮！」2022 年 9 月 15 日公布預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅），A 至 D 賞圖先行公開，其後 2023 年 2 月 11 日起發售。",
+      "一番賞「初號機，咆哮！」2022 年 9 月 15 日公布預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅），A 至 D 賞圖先行公開，其後 2023 年 2 月 11 日起發售。",
+      "一番赏“初号机，咆哮！”2022 年 9 月 15 日公布预定 2023 年 2 月中旬发售，每抽 730 日圆（含税），A 至 D 赏图先行公开，其后 2023 年 2 月 11 日起发售。",
+      "Ichiban Kuji Unit-01 Roar was announced on 15 September 2022 for mid-February 2023 at ¥730 per draw tax included, with A-D prize images shown first; it later went on sale from 11 February 2023.",
+      "一番くじ「エヴァ初号機、咆哮！」が2022年9月15日に2023年2月中旬発売予定、1回730円（税込）と発表され、A賞〜D賞画像が先行公開、その後2023年2月11日から発売された。",
+      "이치방쿠지 초호기 포효가 2022년 9월 15일 2023년 2월 중순 발매 예정, 1회 730엔(세금 포함)으로 발표되고 A~D상 이미지가 선행 공개, 이후 2023년 2월 11일부터 발매됐다.",
+      "Ichiban Kuji Rugido Unidad-01 se anunció el 15 de septiembre de 2022 para mediados de febrero de 2023, 730 yenes por sorteo con impuestos, imágenes A-D primero; luego salió desde el 11 de febrero de 2023.",
+      "Ichiban Kuji Rugissement Unité-01 annoncé le 15 septembre 2022 pour mi-février 2023, 730 yens par tirage taxes incluses, images A-D d’abord ; sortie ensuite dès le 11 février 2023."
+    ],
+    "p1": [
+      "發售預定：2023 年 2 月中旬（其後 2 月 11 日起）",
+      "發售預定：2023 年 2 月中旬（其後 2 月 11 日起）",
+      "发售预定：2023 年 2 月中旬（其后 2 月 11 日起）",
+      "Due mid-February 2023 (later from 11 February)",
+      "発売予定：2023年2月中旬（その後2月11日から）",
+      "발매 예정: 2023년 2월 중순(이후 2월 11일부터)",
+      "Salida prevista mediados feb 2023 (luego desde el 11 feb)",
+      "Sortie prévue mi-févr. 2023 (ensuite dès le 11 févr.)"
+    ],
+    "p2": [
+      "價格：每抽 730 日圓（含稅）",
+      "價格：每抽 730 日圓（含稅）",
+      "价格：每抽 730 日圆（含税）",
+      "Price: ¥730 per draw tax included",
+      "価格：1回730円（税込）",
+      "가격: 1회 730엔(세금 포함)",
+      "Precio: 730 yenes por sorteo con impuestos",
+      "Prix : 730 yens par tirage taxes incluses"
+    ],
+    "gal1": [
+      "A 賞 MEGAVIGNETTE 初號機模型，約 27cm",
+      "A 賞 MEGAVIGNETTE 初號機模型，約 27cm",
+      "A 赏 MEGAVIGNETTE 初号机模型，约 27cm",
+      "A Prize MEGAVIGNETTE Unit-01 figure, about 27cm",
+      "A賞MEGAVIGNETTE初号機フィギュア、約27cm",
+      "A상 MEGAVIGNETTE 초호기 피규어, 약 27cm",
+      "Premio A figura MEGAVIGNETTE Unidad-01, unos 27 cm",
+      "Prix A figurine MEGAVIGNETTE Unité-01, environ 27 cm"
+    ],
+    "gal2": [
+      "B 賞制服式波・明日香・蘭格雷模型，約 20cm",
+      "B 賞制服式波・明日香・蘭格雷模型，約 20cm",
+      "B 赏制服式波・明日香・兰格雷模型，约 20cm",
+      "B Prize uniformed Asuka Shikinami Langley figure, about 20cm",
+      "B賞制服姿の式波・アスカ・ラングレーフィギュア、約20cm",
+      "B상 교복 시키나미 아스카 랑그레이 피규어, 약 20cm",
+      "Premio B figura Asuka Shikinami Langley de uniforme, unos 20 cm",
+      "Prix B figurine Asuka Shikinami Langley en uniforme, environ 20 cm"
+    ],
+    "gal3": [
+      "C 賞制服綾波麗模型，約 20cm",
+      "C 賞制服綾波麗模型，約 20cm",
+      "C 赏制服绫波丽模型，约 20cm",
+      "C Prize uniformed Rei Ayanami figure, about 20cm",
+      "C賞制服姿の綾波レイフィギュア、約20cm",
+      "C상 교복 아야나미 레이 피규어, 약 20cm",
+      "Premio C figura Rei Ayanami de uniforme, unos 20 cm",
+      "Prix C figurine Rei Ayanami en uniforme, environ 20 cm"
+    ],
+    "gal4": [
+      "D 賞制服真希波・真理・伊拉絲多莉亞斯模型，約 21cm",
+      "D 賞制服真希波・真理・伊拉絲多莉亞斯模型，約 21cm",
+      "D 赏制服真希波・真理・伊拉丝多莉亚斯模型，约 21cm",
+      "D Prize uniformed Mari Makinami Illustrious figure, about 21cm",
+      "D賞制服姿の真希波・マリ・イラストリアスフィギュア、約21cm",
+      "D상 교복 마키나미 마리 일러스트리어스 피규어, 약 21cm",
+      "Premio D figura Mari Makinami Illustrious de uniforme, unos 21 cm",
+      "Prix D figurine Mari Makinami Illustrious en uniforme, environ 21 cm"
+    ]
+  },
+  "related": [
+    "eva-18702",
+    "collab:b246"
   ],
-  "full": [
-   "<h4>概要</h4><p>一番賞「初號機，咆哮！」預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅）。</p><h4>詳情</h4><p>MEGAVIGNETTE 初號機首登場，制服明日香、麗、真理首次一番賞模型化，另有杯、文件夾與長毛巾。</p>",
-   "<h4>概要</h4><p>一番賞「初號機，咆哮！」預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅）。</p><h4>詳情</h4><p>MEGAVIGNETTE 初號機首登場，制服明日香、麗、真理首次一番賞模型化，另有杯、文件夾與長毛巾。</p>",
-   "<h4>概要</h4><p>一番赏「初号机，咆哮！」预定 2023 年 2 月中旬发售，每抽 730 日圆（含税）。</p><h4>详情</h4><p>MEGAVIGNETTE 初号机首登场，制服明日香、丽、真理首次一番赏模型化，另有杯、文件夹与长毛巾。</p>",
-   "<h4>Overview</h4><p>The Ichiban Kuji was due mid-February 2023 at ¥730 per draw.</p><h4>Details</h4><p>MEGAVIGNETTE Unit-01 debuted, with uniform Asuka, Rei and Mari figures plus tumblers and towels.</p>",
-   "<h4>概要</h4><p>2023年2月中旬発売予定、1回730円（税込）。</p><h4>詳細</h4><p>MEGAVIGNETTE初号機、制服アスカ・レイ・マリのフィギュア等が登場。</p>",
-   "<h4>개요</h4><p>2023년 2월 중순 발매 예정, 1회 730엔(세금 포함).</p><h4>상세</h4><p>MEGAVIGNETTE 초호기, 교복 아스카·레이·마리 피규어 등이 등장.</p>",
-   "<h4>Resumen</h4><p>Salida a mediados de feb 2023, 730 yenes por sorteo.</p><h4>Detalles</h4><p>Debutó MEGAVIGNETTE Unidad-01, con figuras de Asuka, Rei y Mari en uniforme.</p>",
-   "<h4>Aperçu</h4><p>Sortie mi-févr. 2023, 730 yens par tirage.</p><h4>Détails</h4><p>Début de MEGAVIGNETTE Unité-01, figurines Asuka, Rei et Mari en uniforme.</p>"
+  "images": [
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-db64d55acf69b3874b625669e78ca8de.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a7a7f0fac1073ee3b39bbae76fa44926.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9d63b343faf2c72afb803953fb401736.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b8f62d3530ca6d0baa88eb3f89a9b4fe.webp",
+      "altKey": "gal4"
+    }
   ],
-  "d": [
-   "一番賞「初號機，咆哮！」預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅）。",
-   "一番賞「初號機，咆哮！」預定 2023 年 2 月中旬發售，每抽 730 日圓（含稅）。",
-   "一番赏「初号机，咆哮！」预定 2023 年 2 月中旬发售，每抽 730 日圆（含税）。",
-   "The Ichiban Kuji was due mid-February 2023 at ¥730 per draw.",
-   "2023年2月中旬発売予定、1回730円（税込）。",
-   "2023년 2월 중순 발매 예정, 1회 730엔(세금 포함).",
-   "Salida a mediados de feb 2023, 730 yenes por sorteo.",
-   "Sortie mi-févr. 2023, 730 yens par tirage."
-  ],
-  "p1": [
-   "日期／期間：2022-09-15",
-   "日期／期間：2022-09-15",
-   "日期／期间：2022-09-15",
-   "Date / Period: 2022-09-15",
-   "日付・期間：2022-09-15",
-   "날짜·기간：2022-09-15",
-   "Fecha / periodo: 2022-09-15",
-   "Date / période: 2022-09-15"
-  ]
- },
- "related": [
-  "eva-18702"
- ]
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-22"
 }
