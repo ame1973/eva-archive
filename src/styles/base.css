@@ -865,7 +865,8 @@ html[lang="es"] nav.mainnav .row :is(button,a),html[lang="fr"] nav.mainnav .row 
 
 /* ===== UI/UX v2: navigation / layout / relationship graph (general audience) =====
    Main groups: fixed bottom bar on mobile, fixed top bar on desktop (with site name);
-   sub-groups + breadcrumb: one sticky line at the top of the content, never wraps;
+   sub-groups: one sticky line at the top of the content, never wraps;
+   breadcrumb: below the sticky line, at the content top (long titles wrap);
    toolbar (search, spoiler, language, font size, bookmarks, report): static header row. */
 body{padding-bottom:calc(66px + var(--safe-b))}
 body.has-sub,body.has-sub2{padding-bottom:calc(66px + var(--safe-b))}
@@ -919,8 +920,12 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 .pagehead .in{max-width:1120px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;gap:16px}
 @media(min-width:1440px){.pagehead .in{max-width:1240px}}
 @media(max-width:640px){.pagehead .in{padding:8px 14px;gap:10px}}
-.crumb{flex:0 0 auto;margin:0;font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--mut);
-  display:flex;align-items:center;gap:8px;white-space:nowrap}
+.crumbbar[hidden]{display:none}
+.crumbbar .in{max-width:1120px;margin:0 auto;padding:14px 20px 0}
+@media(min-width:1440px){.crumbbar .in{max-width:1240px}}
+@media(max-width:640px){.crumbbar .in{padding:10px 14px 0}}
+.crumb{margin:0;font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--mut);
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .crumb[hidden]{display:none}
 .crumb .sep{color:var(--acc)}
 .crumb .cur{color:var(--acc);font-weight:700}
@@ -1309,7 +1314,7 @@ body.hide-spoil .spoil:not(.revealed):focus-visible{outline:2px solid var(--acc2
 }
 @media(max-width:700px){
   /* Breadcrumb hidden on mobile: the sub nav already shows the current page */
-  .pagehead .crumb{display:none}
+  .crumbbar{display:none}
   .pagehead .subrow{flex:1 1 100%}
 }
 

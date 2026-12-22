@@ -122,7 +122,6 @@ export function shellTopHtml(lang: Lang, view: string): string {
     `<div class="results" id="results" hidden></div>` +
     `</div></div>` +
     `<div class="pagehead" id="pagehead"><div class="in">` +
-    `<p class="crumb" id="crumb" aria-live="polite"${view === 'home' ? ' hidden' : ''}>${crumb}</p>` +
     `<div class="subrow" id="subnav" role="group" aria-label="${t('ui.subNav')}">` +
     subItems
       .map(
@@ -130,7 +129,12 @@ export function shellTopHtml(lang: Lang, view: string): string {
           `<a href="${viewPath(target, lang)}" data-goto="${target}"${target === view ? ' aria-current="page"' : ''}>${t(labelKey)}</a>`,
       )
       .join('') +
-    `</div></div></div>`
+    `</div></div></div>` +
+    /* Breadcrumb sits below the sticky sub-nav, at the top of the
+       content, so a long title can never push the nav tabs. */
+    `<div class="crumbbar"${view === 'home' ? ' hidden' : ''}><div class="in">` +
+    `<p class="crumb" id="crumb" aria-live="polite"${view === 'home' ? ' hidden' : ''}>${crumb}</p>` +
+    `</div></div>`
   );
 }
 
