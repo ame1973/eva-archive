@@ -1,83 +1,286 @@
 {
- "id": "eva-15629",
- "publishedAt": "2021-11-19",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/15629",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-11-19"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "A.T.FIELD推出高耐久「鋁製硬盒」，展現日本金屬加工技術 A.T.FIELD Launches Durable Aluminium Hard Case Showcasing Japanese Metalwork A.T.FIELDから高耐久「アルミハードケース」登場、日本の金属加工技術を凝縮|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/15629",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 11 月 19 日",
-   "2021 年 11 月 19 日",
-   "2021 年 11 月 19 日",
-   "19 Nov 2021",
-   "2021年11月19日",
-   "2021년 11월 19일",
-   "19 nov 2021",
-   "19 nov. 2021"
+  "id": "eva-15629",
+  "publishedAt": "2021-11-19",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/15629",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-11-19"
+    }
   ],
-  "t": [
-   "A.T.FIELD推出高耐久「鋁製硬盒」，展現日本金屬加工技術",
-   "A.T.FIELD推出高耐久「鋁製硬盒」，展現日本金屬加工技術",
-   "A.T.FIELD推出高耐久「铝制硬盒」，展现日本金属加工技术",
-   "A.T.FIELD Launches Durable Aluminium Hard Case Showcasing Japanese Metalwork",
-   "A.T.FIELDから高耐久「アルミハードケース」登場、日本の金属加工技術を凝縮",
-   "A.T.FIELD에서 고내구 「알루미늄 하드 케이스」 등장, 일본 금속 가공 기술 집약",
-   "A.T.FIELD lanza una funda dura de aluminio de alta durabilidad",
-   "A.T.FIELD lance un étui rigide en aluminium très résistant"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "福音戰士工作品牌A.T.FIELD與宮本工業共同開發鋁製硬盒，有初號機、2號機、NERV共3種，11月19日起先行預約。",
-   "福音戰士工作品牌A.T.FIELD同宮本工業共同開發鋁製硬盒，有初號機、2號機、NERV共3種，11月19日起先行預約。",
-   "福音战士工作品牌A.T.FIELD与宫本工业共同开发铝制硬盒，有初号机、2号机、NERV共3种，11月19日起先行预约。",
-   "Evangelion work brand A.T.FIELD co-developed an aluminium hard case with Miyamoto Kogyo in Unit-01, Unit-02 and NERV designs, with advance pre-orders from 19 November.",
-   "エヴァンゲリオンワークブランドA.T.FIELDが宮本工業と共同開発したアルミハードケース初号機・2号機・NERVの3種が11月19日から先行予約開始。",
-   "에반게리온 워크 브랜드 A.T.FIELD가 미야모토 공업과 공동 개발한 알루미늄 하드 케이스 초호기·2호기·NERV 3종이 11월 19일부터 선행 예약을 시작했다.",
-   "La marca A.T.FIELD desarrolló con Miyamoto Kogyo una funda de aluminio en diseños Unidad-01, Unidad-02 y NERV, en reserva desde el 19 de noviembre.",
-   "La marque A.T.FIELD a co-développé avec Miyamoto Kogyo un étui aluminium Unité-01, Unité-02 et NERV, en précommande dès le 19 novembre."
+  "search": "A.T.FIELD アルミハードケース 宮本工業 JAMMY サポルト 初号機 2号機 NERV アルミニウムA5056 アルマイト レーザー刻印 |cat.news",
+  "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1fbcf11fad1e794dae81a9b5e2f17c86.webp",
+  "link": "https://www.eva-info.jp/15629",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 11 月 19 日",
+      "2021 年 11 月 19 日",
+      "2021 年 11 月 19 日",
+      "19 Nov 2021",
+      "2021年11月19日",
+      "2021년 11월 19일",
+      "19 nov 2021",
+      "19 nov. 2021"
+    ],
+    "t": [
+      "A.T.FIELD×宮本工業高耐久鋁製硬盒3種，2021年11月19日起先行預約",
+      "A.T.FIELD×宮本工業高耐久鋁製硬盒3種，2021年11月19日起先行預約",
+      "A.T.FIELD×宫本工业高耐久铝制硬盒3种，2021年11月19日起先行预约",
+      "A.T.FIELD x Miyamoto Kogyo Aluminium Hard Case, 3 Types, Pre-orders from 19 Nov 2021",
+      "A.T.FIELD×宮本工業 高耐久アルミハードケース3種、2021年11月19日先行予約",
+      "A.T.FIELD×미야모토 공업 고내구 알루미늄 하드 케이스 3종, 2021년 11월 19일 선행 예약",
+      "Estuche duro de aluminio A.T.FIELD x Miyamoto Kogyo, 3 tipos, reserva desde 19 nov 2021",
+      "Étui rigide aluminium A.T.FIELD x Miyamoto Kogyo, 3 types, précommande dès 19 nov. 2021"
+    ],
+    "short": [
+      "A.T.FIELD 與宮本工業共同開發鋁製硬盒初號機、2號機、NERV共3種，2021年11月19日起先行預約，外寸108×25毫米、重約46克，日本生產。",
+      "A.T.FIELD 與宮本工業共同開發鋁製硬盒初號機、2號機、NERV共3種，2021年11月19日起先行預約，外寸108×25毫米、重約46克，日本生產。",
+      "A.T.FIELD 与宫本工业共同开发铝制硬盒初号机、2号机、NERV共3种，2021年11月19日起先行预约，外寸108×25毫米、重约46克，日本生产。",
+      "A.T.FIELD co-developed an aluminium hard case with Miyamoto Kogyo in Unit-01, Unit-02 and NERV types, advance pre-orders from 19 November 2021, 108x25 mm, about 46 g, made in Japan.",
+      "A.T.FIELDが宮本工業と共同開発したアルミハードケース初号機・2号機・NERVの3種が2021年11月19日から先行予約開始。外寸108×25mm、約46g、日本生産だった。",
+      "A.T.FIELD가 미야모토 공업과 공동 개발한 알루미늄 하드 케이스 초호기·2호기·NERV 3종이 2021년 11월 19일부터 선행 예약을 시작했다. 외치수 108×25mm, 약 46g, 일본 생산.",
+      "La marca A.T.FIELD desarrolló con Miyamoto Kogyo un estuche duro de aluminio en tipos Unidad-01, Unidad-02 y NERV, reserva desde el 19 de noviembre de 2021, 108x25 mm, unos 46 g, hecho en Japón.",
+      "A.T.FIELD a co-développé avec Miyamoto Kogyo un étui rigide aluminium types Unité-01, Unité-02 et NERV, précommande dès le 19 novembre 2021, 108x25 mm, environ 46 g, fabriqué au Japon."
+    ],
+    "full": [
+      "<h4>概要</h4><p>福音戰士工作品牌 A.T.FIELD 與金屬加工商宮本工業共同開發高耐久「鋁製硬盒」，初號機、2號機、NERV共3種，2021年11月19日（星期五）起先行預約販售。宮本工業有製造支援賽車運動零件的實績。鋁材切削、陽極氧化（アルマイト）表面處理、精密雷射刻印以至包裝均在日本生產。販售：<a href=\"https://www.supporto.click/\">Supporto（サポルト，先行預約受理中）</a>、<a href=\"https://store.shopping.yahoo.co.jp/evastore/5e1aaa21adf.html\">EVANGELION STORE Yahoo!店（隨時開始販售）</a>、<a href=\"https://item.rakuten.co.jp/rodystore/et087-/\">JAMMY STORE 樂天市場（12月1日起預約）</a>。製造管理：有限會社宮本工業；販售商：株式會社 JAMMY。原文發貨欄寫「2021年2月上旬預定」，早於2021年11月公布日期，互相矛盾，未確認。</p><h4>詳情</h4><p>用途包括工作現場、戶外休閒及日常配飾；以登山扣可掛在褲子或袋上。可存放印章、USB、microSD、藥物、棉棒、膠布等；藥物應連包裝存放，不建議拆包裝直接放入。耐久性來自鋁錠以 NC 車床切削及球面承重形狀。素材為鋁 A5056 圓棒，官方稱耐蝕、易加工、不易受磁場影響、耐海水。工序：最新加工機精密切削並由職人手動確認；陽極氧化著色並形成保護膜防刮防蝕；雷射刻印機械尺寸公差±0.1毫米，可加工立體形狀，設計不易因摩擦消失。款式：初號機紫配綠、2號機紅配橙、NERV 黑配紅。包裝採用運送精密儀器亦用的高緩衝空氣緩衝材。規格：本體鋁 A5056、雙環鐵（鍍鎳／真金）、陽極氧化處理、外寸高108×直徑25毫米、內寸高86×直徑20毫米、重約46克、生產地日本。</p>",
+      "<h4>概要</h4><p>福音戰士工作品牌 A.T.FIELD 與金屬加工商宮本工業共同開發高耐久「鋁製硬盒」，初號機、2號機、NERV共3種，2021年11月19日（星期五）起先行預約販售。宮本工業有製造支援賽車運動零件的實績。鋁材切削、陽極氧化（アルマイト）表面處理、精密雷射刻印以至包裝均在日本生產。販售：<a href=\"https://www.supporto.click/\">Supporto（サポルト，先行預約受理中）</a>、<a href=\"https://store.shopping.yahoo.co.jp/evastore/5e1aaa21adf.html\">EVANGELION STORE Yahoo!店（隨時開始販售）</a>、<a href=\"https://item.rakuten.co.jp/rodystore/et087-/\">JAMMY STORE 樂天市場（12月1日起預約）</a>。製造管理：有限會社宮本工業；販售商：株式會社 JAMMY。原文發貨欄寫「2021年2月上旬預定」，早於2021年11月公布日期，互相矛盾，未確認。</p><h4>詳情</h4><p>用途包括工作現場、戶外休閒及日常配飾；以登山扣可掛在褲子或袋上。可存放印章、USB、microSD、藥物、棉棒、膠布等；藥物應連包裝存放，不建議拆包裝直接放入。耐久性來自鋁錠以 NC 車床切削及球面承重形狀。素材為鋁 A5056 圓棒，官方稱耐蝕、易加工、不易受磁場影響、耐海水。工序：最新加工機精密切削並由職人手動確認；陽極氧化著色並形成保護膜防刮防蝕；雷射刻印機械尺寸公差±0.1毫米，可加工立體形狀，設計不易因摩擦消失。款式：初號機紫配綠、2號機紅配橙、NERV 黑配紅。包裝採用運送精密儀器亦用的高緩衝空氣緩衝材。規格：本體鋁 A5056、雙環鐵（鍍鎳／真金）、陽極氧化處理、外寸高108×直徑25毫米、內寸高86×直徑20毫米、重約46克、生產地日本。</p>",
+      "<h4>概要</h4><p>福音战士工作品牌 A.T.FIELD 与金属加工商宫本工业共同开发高耐久“铝制硬盒”，初号机、2号机、NERV共3种，2021年11月19日（星期五）起先行预约贩售。宫本工业有制造支援赛车运动零件的实绩。铝材切削、阳极氧化（アルマイト）表面处理、精密雷射刻印以至包装均在日本生产。贩售：<a href=\"https://www.supporto.click/\">Supporto（サポルト，先行预约受理中）</a>、<a href=\"https://store.shopping.yahoo.co.jp/evastore/5e1aaa21adf.html\">EVANGELION STORE Yahoo!店（随时开始贩售）</a>、<a href=\"https://item.rakuten.co.jp/rodystore/et087-/\">JAMMY STORE 乐天市场（12月1日起预约）</a>。制造管理：有限会社宫本工业；贩售商：株式会社 JAMMY。原文发货栏写“2021年2月上旬预定”，早于2021年11月公布日期，互相矛盾，未确认。</p><h4>详情</h4><p>用途包括工作现场、户外休闲及日常配饰；以登山扣可挂在裤子或袋上。可存放印章、USB、microSD、药物、棉棒、胶布等；药物应连包装存放，不建议拆包装直接放入。耐久性来自铝锭以 NC 车床切削及球面承重形状。素材为铝 A5056 圆棒，官方称耐蚀、易加工、不易受磁场影响、耐海水。工序：最新加工机精密切削并由职人手动确认；阳极氧化著色并形成保护膜防刮防蚀；雷射刻印机械尺寸公差±0.1毫米，可加工立体形状，设计不易因摩擦消失。款式：初号机紫配绿、2号机红配橙、NERV 黑配红。包装采用运送精密仪器亦用的高缓冲空气缓冲材。规格：本体铝 A5056、双环铁（镀镍／真金）、阳极氧化处理、外寸高108×直径25毫米、内寸高86×直径20毫米、重约46克、生产地日本。</p>",
+      "<h4>Overview</h4><p>Evangelion work brand A.T.FIELD co-developed the durable Aluminium Hard Case with metalworking firm Miyamoto Kogyo, in Unit-01, Unit-02 and NERV types, with advance pre-order sales from Friday 19 November 2021. Miyamoto Kogyo makes parts supporting motorsport. Aluminium cutting, anodised (alumite) surface treatment, precision laser engraving and packaging were all done in Japan. Sales: <a href=\"https://www.supporto.click/\">Supporto (advance pre-orders)</a>, <a href=\"https://store.shopping.yahoo.co.jp/evastore/5e1aaa21adf.html\">EVANGELION STORE Yahoo! (handling to start in due course)</a> and <a href=\"https://item.rakuten.co.jp/rodystore/et087-/\">JAMMY STORE Rakuten Ichiba (pre-orders from 1 December)</a>. Manufacturing management: Miyamoto Kogyo Ltd.; seller: JAMMY Inc. The source shipping line stated early February 2021, before the November 2021 announcement, which is contradictory and unconfirmed.</p><h4>Details</h4><p>Uses included work sites, outdoors and leisure, and as a daily fashion accent; a carabiner could attach it to trousers or a bag. It could hold seals, USB drives, microSD cards, medicine, cotton swabs or plasters; medicine should stay in its packaging, not stored loose. Durability came from NC-lathe cutting from an aluminium ingot and a spherical load-bearing shape. Material was A5056 aluminium round bar, described as corrosion-resistant, machinable, little affected by magnetic fields and seawater-resistant. Processes: precision cutting on the latest machines with craftsman hand checks; anodising for colour and a protective film against scratches and corrosion; laser engraving with ±0.1 mm machine tolerance on three-dimensional shapes, resistant to rubbing off. Types: Unit-01 purple/green, Unit-02 red/orange, NERV black/red. Packaging used high-cushion air material also used for precision instruments. Specifications: body A5056 aluminium, double ring iron (nickel/genuine gold plating), anodised finish, outer h108 x diameter 25 mm, inner h86 x diameter 20 mm, about 46 g, made in Japan.</p>",
+      "<h4>概要</h4><p>エヴァンゲリオンワークブランドA.T.FIELDは、金属加工の宮本工業との共同開発で耐久性に優れた「アルミハードケース」初号機・2号機・NERVの3種をリリースし、2021年11月19日（金）から先行予約販売を開始。宮本工業はモータースポーツ部品製造の実績を持つ。アルミ材削り出し、アルマイト加工、精密レーザー刻印、パッケージまで国内生産。取扱いは <a href=\"https://www.supporto.click/\">サポルト（先行予約受付中）</a>、<a href=\"https://store.shopping.yahoo.co.jp/evastore/5e1aaa21adf.html\">EVANGELION STORE Yahoo!店（随時取扱い開始）</a>、<a href=\"https://item.rakuten.co.jp/rodystore/et087-/\">JAMMY STORE楽天市場（12月1日〜予約開始）</a>。製造管理は有限会社宮本工業、販売元は株式会社JAMMY。原文の発送欄は「2021年2月上旬予定」で、2021年11月の発表より前となり矛盾するため未確認。</p><h4>詳細</h4><p>作業現場、アウトドア、レジャー、日常のファッションアクセントに使え、カラビナでパンツやバッグに取り付け可能。印鑑、USBメモリ、マイクロSD、薬、綿棒、絆創膏などを収納でき、薬は包装された状態で入れることが推奨された。アルミインゴットからNC旋盤で削り出し、球面で荷重に耐える形状。素材はアルミニウムA5056丸棒で、耐食性、加工性、磁場の影響の少なさ、耐海水性に優れるとされた。工程は最新加工機の精密切削と職人の手込め確認、アルマイトによる着色と被膜、寸法交差±0.1mmのレーザー刻印で立体形状にも対応し摩擦で消えにくい。初号機はパープルとグリーン、2号機はレッドとオレンジ、NERVはブラックとレッド。パッケージは精密機器輸送にも使うエアー緩衝材。素材は本体アルミニウムA5056、二重リング鉄（メッキ：ニッケル／本金）、仕上げアルマイト、外寸h108×φ25mm、内寸h86×φ20mm、重量約46g、生産地日本。</p>",
+      "<h4>개요</h4><p>에반게리온 워크 브랜드 A.T.FIELD는 금속 가공 업체 미야모토 공업과 공동 개발한 고내구 「알루미늄 하드 케이스」 초호기·2호기·NERV 3종을 출시해 2021년 11월 19일 금요일부터 선행 예약 판매를 시작했다. 미야모토 공업은 모터스포츠 부품 제조 실적이 있다. 알루미늄 절삭, 양극산화 처리, 정밀 레이저 각인, 패키지까지 일본 생산. 취급은 <a href=\"https://www.supporto.click/\">사포르토(선행 예약 접수 중)</a>, <a href=\"https://store.shopping.yahoo.co.jp/evastore/5e1aaa21adf.html\">EVANGELION STORE Yahoo!점(수시 취급 시작)</a>, <a href=\"https://item.rakuten.co.jp/rodystore/et087-/\">JAMMY STORE 라쿠텐 시장(12월 1일부터 예약)</a>. 제조 관리는 유한회사 미야모토 공업, 판매원은 주식회사 JAMMY. 원문의 발송란은 「2021년 2월 상순 예정」으로 2021년 11월 발표보다 앞이라 모순되어 미확인이다.</p><h4>상세</h4><p>작업 현장, 아웃도어, 레저, 일상 패션 포인트로 쓸 수 있고 카라비너로 바지나 가방에 달 수 있다. 인감, USB 메모리, 마이크로SD, 약, 면봉, 반창고 등을 넣을 수 있으며 약은 포장 상태로 넣는 것이 권장됐다. 알루미늄 잉곳을 NC 선반으로 깎아내고 구면으로 하중을 견디는 형상. 소재는 알루미늄 A5056 환봉으로 내식성, 가공성, 자기장 영향 적음, 내해수성이 우수하다고 했다. 공정은 최신 가공기 정밀 절삭과 장인의 수작업 확인, 양극산화에 의한 착색과 피막, 치수 공차 ±0.1mm 레이저 각인으로 입체 형상 대응 및 마찰에 지워지기 어려움. 초호기는 퍼플·그린, 2호기는 레드·오렌지, NERV는 블랙·레드. 패키지는 정밀기기 수송에도 쓰는 에어 완충재. 소재는 본체 알루미늄 A5056, 이중 링 철(니켈/순금 도금), 마감 양극산화, 외치수 h108×φ25mm, 내치수 h86×φ20mm, 무게 약 46g, 생산지 일본.</p>",
+      "<h4>Resumen</h4><p>La marca de trabajo A.T.FIELD co-desarrolló con Miyamoto Kogyo el estuche duro de aluminio duradero en tipos Unidad-01, Unidad-02 y NERV, con reserva anticipada desde el viernes 19 de noviembre de 2021. Miyamoto Kogyo fabrica piezas para automovilismo. Corte de aluminio, anodizado, grabado láser de precisión y embalaje se hicieron en Japón. Venta: <a href=\"https://www.supporto.click/\">Supporto (reserva anticipada)</a>, <a href=\"https://store.shopping.yahoo.co.jp/evastore/5e1aaa21adf.html\">EVANGELION STORE Yahoo!</a> y <a href=\"https://item.rakuten.co.jp/rodystore/et087-/\">JAMMY STORE Rakuten (reserva desde 1 de diciembre)</a>. Gestión de fabricación: Miyamoto Kogyo Ltd.; vendedor: JAMMY Inc. La línea de envío decía principios de febrero de 2021, antes del anuncio de noviembre de 2021, contradictorio y sin confirmar.</p><h4>Detalles</h4><p>Usos en obra, exterior, ocio y como acento diario; con mosquetón se fijaba a pantalón o bolso. Podía guardar sellos, USB, microSD, medicinas, bastoncillos o tiritas; las medicinas debían ir en su envase. Durabilidad por torneado NC desde lingote y forma esférica portante. Material barra redonda de aluminio A5056, resistente a corrosión y agua de mar, mecanizable y poco afectado por campos magnéticos. Procesos: corte de precisión con control manual artesano; anodizado para color y película protectora; grabado láser ±0,1 mm en formas tridimensionales, resistente al roce. Tipos: Unidad-01 morado/verde, Unidad-02 rojo/naranja, NERV negro/rojo. Embalaje de aire de alta amortiguación usado para instrumentos de precisión. Especificaciones: cuerpo aluminio A5056, doble anilla de hierro (níquel/oro auténtico), anodizado, exterior h108 x diámetro 25 mm, interior h86 x 20 mm, unos 46 g, hecho en Japón.</p>",
+      "<h4>Aperçu</h4><p>La marque de travail A.T.FIELD a co-développé avec Miyamoto Kogyo l'étui rigide aluminium durable types Unité-01, Unité-02 et NERV, précommande dès le vendredi 19 novembre 2021. Miyamoto Kogyo fabrique des pièces de sport automobile. Découpe aluminium, anodisation, gravure laser de précision et emballage au Japon. Vente : <a href=\"https://www.supporto.click/\">Supporto (précommande)</a>, <a href=\"https://store.shopping.yahoo.co.jp/evastore/5e1aaa21adf.html\">EVANGELION STORE Yahoo!</a> et <a href=\"https://item.rakuten.co.jp/rodystore/et087-/\">JAMMY STORE Rakuten (précommande dès 1er décembre)</a>. Gestion de fabrication : Miyamoto Kogyo Ltd. ; vendeur : JAMMY Inc. La ligne d'expédition indiquait début février 2021, avant l'annonce de novembre 2021, contradiction non confirmée.</p><h4>Détails</h4><p>Usages chantier, plein air, loisirs et accent quotidien ; mousqueton pour pantalon ou sac. Rangeait sceaux, USB, microSD, médicaments, cotons-tiges ou pansements ; médicaments dans leur emballage. Durabilité par tournage NC depuis lingot et forme sphérique porteuse. Barre ronde aluminium A5056, résistante à la corrosion et à l'eau de mer, usinable, peu sensible aux champs magnétiques. Procédés : découpe de précision avec contrôle manuel d'artisan ; anodisation couleur et film protecteur ; gravure laser ±0,1 mm sur formes tridimensionnelles, résistante au frottement. Types : Unité-01 violet/vert, Unité-02 rouge/orange, NERV noir/rouge. Emballage air haute absorption utilisé pour instruments de précision. Spécifications : corps aluminium A5056, double anneau fer (nickel/or véritable), anodisé, extérieur h108 x diamètre 25 mm, intérieur h86 x 20 mm, environ 46 g, fabriqué au Japon.</p>"
+    ],
+    "d": [
+      "A.T.FIELD 與宮本工業共同開發鋁製硬盒初號機、2號機、NERV共3種，2021年11月19日起先行預約，外寸108×25毫米、重約46克，日本生產。",
+      "A.T.FIELD 與宮本工業共同開發鋁製硬盒初號機、2號機、NERV共3種，2021年11月19日起先行預約，外寸108×25毫米、重約46克，日本生產。",
+      "A.T.FIELD 与宫本工业共同开发铝制硬盒初号机、2号机、NERV共3种，2021年11月19日起先行预约，外寸108×25毫米、重约46克，日本生产。",
+      "A.T.FIELD co-developed an aluminium hard case with Miyamoto Kogyo in Unit-01, Unit-02 and NERV types, advance pre-orders from 19 November 2021, 108x25 mm, about 46 g, made in Japan.",
+      "A.T.FIELDが宮本工業と共同開発したアルミハードケース初号機・2号機・NERVの3種が2021年11月19日から先行予約開始。外寸108×25mm、約46g、日本生産だった。",
+      "A.T.FIELD가 미야모토 공업과 공동 개발한 알루미늄 하드 케이스 초호기·2호기·NERV 3종이 2021년 11월 19일부터 선행 예약을 시작했다. 외치수 108×25mm, 약 46g, 일본 생산.",
+      "La marca A.T.FIELD desarrolló con Miyamoto Kogyo un estuche duro de aluminio en tipos Unidad-01, Unidad-02 y NERV, reserva desde el 19 de noviembre de 2021, 108x25 mm, unos 46 g, hecho en Japón.",
+      "A.T.FIELD a co-développé avec Miyamoto Kogyo un étui rigide aluminium types Unité-01, Unité-02 et NERV, précommande dès le 19 novembre 2021, 108x25 mm, environ 46 g, fabriqué au Japon."
+    ],
+    "p1": [
+      "先行預約：2021-11-19起",
+      "先行預約：2021-11-19起",
+      "先行预约：2021-11-19起",
+      "Advance pre-orders: from 19 Nov 2021",
+      "先行予約：2021-11-19から",
+      "선행 예약: 2021-11-19부터",
+      "Reserva: desde 19 nov 2021",
+      "Précommande : dès 19 nov. 2021"
+    ],
+    "p2": [
+      "規格：外寸108×25毫米，約46克，日本生產",
+      "規格：外寸108×25毫米，約46克，日本生產",
+      "规格：外寸108×25毫米，约46克，日本生产",
+      "Specs: outer 108x25 mm, about 46 g, made in Japan",
+      "規格：外寸108×25mm、約46g、日本生産",
+      "규격: 외치수 108×25mm, 약 46g, 일본 생산",
+      "Especificaciones: 108x25 mm, unos 46 g, Japón",
+      "Spécifications : 108x25 mm, environ 46 g, Japon"
+    ],
+    "gal1": [
+      "初號機款掛在褲子登山扣上",
+      "初號機款掛在褲子登山扣上",
+      "初号机款挂在裤子登山扣上",
+      "Unit-01 type on trouser carabiner",
+      "初号機モデルをパンツのカラビナに装着",
+      "초호기 모델을 바지 카라비너에 장착",
+      "Tipo Unidad-01 en mosquetón de pantalón",
+      "Type Unité-01 sur mousqueton de pantalon"
+    ],
+    "gal2": [
+      "紫色硬盒與手套、工具",
+      "紫色硬盒與手套、工具",
+      "紫色硬盒与手套、工具",
+      "Purple hard case with gloves and tools",
+      "紫ハードケースと手袋・工具",
+      "보라색 하드 케이스와 장갑·도구",
+      "Estuche morado con guantes y herramientas",
+      "Étui violet avec gants et outils"
+    ],
+    "gal3": [
+      "紅色硬盒與鑰匙、藥物包裝",
+      "紅色硬盒與鑰匙、藥物包裝",
+      "红色硬盒与钥匙、药物包装",
+      "Red hard case with keys and medicine packs",
+      "赤ハードケースと鍵・薬の包装",
+      "붉은 하드 케이스와 열쇠·약 포장",
+      "Estuche rojo con llaves y envases de medicina",
+      "Étui rouge avec clés et emballages de médicaments"
+    ],
+    "gal4": [
+      "黑紅硬盒與手提電腦、工具",
+      "黑紅硬盒與手提電腦、工具",
+      "黑红硬盒与手提电脑、工具",
+      "Black-red hard cases with laptop and tools",
+      "黒赤ハードケースとノートパソコン・工具",
+      "검정·붉은 하드 케이스와 노트북·도구",
+      "Estuches negro-rojo con portátil y herramientas",
+      "Étuis noir-rouge avec ordinateur et outils"
+    ],
+    "gal5": [
+      "Minebea 設備測試硬盒耐壓",
+      "Minebea 設備測試硬盒耐壓",
+      "Minebea 设备测试硬盒耐压",
+      "Hard case load-tested on Minebea equipment",
+      "Minebea装置でハードケース耐荷重試験",
+      "Minebea 장치로 하드 케이스 하중 시험",
+      "Prueba de carga del estuche en equipo Minebea",
+      "Test de charge de l'étui sur équipement Minebea"
+    ],
+    "gal6": [
+      "鋁 A5056 圓棒原料",
+      "鋁 A5056 圓棒原料",
+      "铝 A5056 圆棒原料",
+      "A5056 aluminium round bar material",
+      "アルミニウムA5056丸棒素材",
+      "알루미늄 A5056 환봉 소재",
+      "Barra redonda de aluminio A5056",
+      "Barre ronde aluminium A5056"
+    ],
+    "gal7": [
+      "CAD 設計與切削加工工序",
+      "CAD 設計與切削加工工序",
+      "CAD 设计与切削加工工序",
+      "CAD design and cutting process",
+      "CAD設計と切削加工工程",
+      "CAD 설계와 절삭 가공 공정",
+      "Diseño CAD y proceso de corte",
+      "Conception CAO et découpe"
+    ],
+    "gal8": [
+      "紅色硬盒陽極氧化處理",
+      "紅色硬盒陽極氧化處理",
+      "红色硬盒阳极氧化处理",
+      "Red hard cases during anodising",
+      "赤ハードケースのアルマイト加工",
+      "붉은 하드 케이스 양극산화 처리",
+      "Estuches rojos durante anodizado",
+      "Étuis rouges pendant anodisation"
+    ],
+    "gal9": [
+      "黑紅硬盒雷射刻印工序",
+      "黑紅硬盒雷射刻印工序",
+      "黑红硬盒雷射刻印工序",
+      "Black-red hard case laser engraving",
+      "黒赤ハードケースのレーザー刻印",
+      "검정·붉은 하드 케이스 레이저 각인",
+      "Grabado láser de estuche negro-rojo",
+      "Gravure laser étui noir-rouge"
+    ],
+    "gal10": [
+      "初號機款紫配綠正背面",
+      "初號機款紫配綠正背面",
+      "初号机款紫配绿正背面",
+      "Unit-01 type purple/green, front and back",
+      "初号機モデル パープル・グリーン表裏",
+      "초호기 모델 퍼플·그린 앞뒤",
+      "Tipo Unidad-01 morado/verde, frente y dorso",
+      "Type Unité-01 violet/vert, devant et dos"
+    ],
+    "gal11": [
+      "2號機款紅配橙正背面",
+      "2號機款紅配橙正背面",
+      "2号机款红配橙正背面",
+      "Unit-02 type red/orange, front and back",
+      "2号機モデル レッド・オレンジ表裏",
+      "2호기 모델 레드·오렌지 앞뒤",
+      "Tipo Unidad-02 rojo/naranja, frente y dorso",
+      "Type Unité-02 rouge/orange, devant et dos"
+    ],
+    "gal12": [
+      "NERV款黑配紅正背面",
+      "NERV款黑配紅正背面",
+      "NERV款黑配红正背面",
+      "NERV type black/red, front and back",
+      "NERVモデル ブラック・レッド表裏",
+      "NERV 모델 블랙·레드 앞뒤",
+      "Tipo NERV negro/rojo, frente y dorso",
+      "Type NERV noir/rouge, devant et dos"
+    ],
+    "gal13": [
+      "空氣緩衝包裝內的初號機款",
+      "空氣緩衝包裝內的初號機款",
+      "空气缓冲包装内的初号机款",
+      "Unit-01 type in air-cushion packaging",
+      "エアー緩衝パッケージ内の初号機モデル",
+      "에어 완충 패키지 속 초호기 모델",
+      "Tipo Unidad-01 en embalaje de aire",
+      "Type Unité-01 en emballage air"
+    ]
+  },
+  "related": [
+    "collab:b5"
   ],
-  "full": [
-   "<h4>概要</h4><p>福音戰士工作品牌A.T.FIELD與宮本工業共同開發鋁製硬盒，有初號機、2號機、NERV共3種，11月19日起先行預約。</p><h4>詳情</h4><p>鋁材切削、陽極氧化及精密雷射刻印均在日本生產，外寸高108×直徑25毫米、重約46克，可存放印章、USB、藥物等並以登山扣掛在褲子或袋上；初號機為紫綠、2號機紅橙、NERV黑紅。</p>",
-   "<h4>概要</h4><p>福音戰士工作品牌A.T.FIELD同宮本工業共同開發鋁製硬盒，有初號機、2號機、NERV共3種，11月19日起先行預約。</p><h4>詳情</h4><p>鋁材切削、陽極氧化及精密雷射刻印均喺日本生產，外寸高108×直徑25毫米、重約46克，可存放印章、USB、藥物等並以登山扣掛喺褲子或袋上；初號機為紫綠、2號機紅橙、NERV黑紅。</p>",
-   "<h4>概要</h4><p>福音战士工作品牌A.T.FIELD与宫本工业共同开发铝制硬盒，有初号机、2号机、NERV共3种，11月19日起先行预约。</p><h4>详情</h4><p>铝材切削、阳极氧化及精密雷射刻印均在日本生产，外寸高108×直径25毫米、重约46克，可存放印章、USB、药物等并以登山扣挂在裤子或袋上；初号机为紫绿、2号机红橙、NERV黑红。</p>",
-   "<h4>Overview</h4><p>Evangelion work brand A.T.FIELD co-developed an aluminium hard case with Miyamoto Kogyo in Unit-01, Unit-02 and NERV designs, with advance pre-orders from 19 November.</p><h4>Details</h4><p>Milled, anodized and laser-engraved in Japan, 108 mm tall by 25 mm diameter, about 46 g, for seals, USB drives or medicine, attachable by carabiner; Unit-01 purple/green, Unit-02 red/orange, NERV black/red.</p>",
-   "<h4>概要</h4><p>エヴァンゲリオンワークブランドA.T.FIELDが宮本工業と共同開発したアルミハードケース初号機・2号機・NERVの3種が11月19日から先行予約開始。</p><h4>詳細</h4><p>アルミ削り出し・アルマイト加工・精密レーザー刻印まで国内生産で、外寸h108×φ25mm・約46g、印鑑やUSB・薬などを入れカラビナで取り付け可能。初号機は紫と緑、2号機は赤と橙、NERVは黒と赤。</p>",
-   "<h4>개요</h4><p>에반게리온 워크 브랜드 A.T.FIELD가 미야모토 공업과 공동 개발한 알루미늄 하드 케이스 초호기·2호기·NERV 3종이 11월 19일부터 선행 예약을 시작했다.</p><h4>상세</h4><p>알루미늄 절삭·아노다이징·정밀 레이저 각인까지 국내 생산으로 외치수 h108×φ25mm·약 46g, 도장이나 USB·약 등을 넣고 카라비너로 부착 가능하다. 초호기는 보라와 초록, 2호기는 빨강과 주황, NERV는 검정과 빨강이다.</p>",
-   "<h4>Resumen</h4><p>La marca A.T.FIELD desarrolló con Miyamoto Kogyo una funda de aluminio en diseños Unidad-01, Unidad-02 y NERV, en reserva desde el 19 de noviembre.</p><h4>Detalles</h4><p>Fresado, anodizado y grabado láser en Japón, 108×25 mm y unos 46 g, para sellos, USB o medicinas, con mosquetón; Unidad-01 morado/verde, Unidad-02 rojo/naranja, NERV negro/rojo.</p>",
-   "<h4>Aperçu</h4><p>La marque A.T.FIELD a co-développé avec Miyamoto Kogyo un étui aluminium Unité-01, Unité-02 et NERV, en précommande dès le 19 novembre.</p><h4>Détails</h4><p>Usiné, anodisé et gravé au laser au Japon, 108×25 mm, environ 46 g, pour sceaux, clés USB ou médicaments, avec mousqueton ; Unité-01 violet/vert, Unité-02 rouge/orange, NERV noir/rouge.</p>"
+  "images": [
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cd7eea5238815db79fbdf355d1d48305.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e8cc54e3788bce379f3b5873d30f366c.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-53cacce0eda4d68a522628b1e278ab5c.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-076a7283b8c557dd771975b5dcbb0b52.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7eed666a447af8363b4250cc1f7af04b.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bb07eb44c5cf7531796c1be47d384b64.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-58c894c9ce1c34871496b1651c8fbc18.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa27397c140099cf31e0c8a483f1c1a1.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cf9ac83e2308188036c306d88caf1c3f.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b5616ba7c65f0dc63509c09d493a6240.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c273332ba931d74956d8566892bc5b9.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0ef175fc931e328129b8ebdbb0122e33.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bb59ce368e5203def910be3a3692ce2f.webp",
+      "altKey": "gal13"
+    }
   ],
-  "d": [
-   "福音戰士工作品牌A.T.FIELD與宮本工業共同開發鋁製硬盒，有初號機、2號機、NERV共3種，11月19日起先行預約。",
-   "福音戰士工作品牌A.T.FIELD同宮本工業共同開發鋁製硬盒，有初號機、2號機、NERV共3種，11月19日起先行預約。",
-   "福音战士工作品牌A.T.FIELD与宫本工业共同开发铝制硬盒，有初号机、2号机、NERV共3种，11月19日起先行预约。",
-   "Evangelion work brand A.T.FIELD co-developed an aluminium hard case with Miyamoto Kogyo in Unit-01, Unit-02 and NERV designs, with advance pre-orders from 19 November.",
-   "エヴァンゲリオンワークブランドA.T.FIELDが宮本工業と共同開発したアルミハードケース初号機・2号機・NERVの3種が11月19日から先行予約開始。",
-   "에반게리온 워크 브랜드 A.T.FIELD가 미야모토 공업과 공동 개발한 알루미늄 하드 케이스 초호기·2호기·NERV 3종이 11월 19일부터 선행 예약을 시작했다.",
-   "La marca A.T.FIELD desarrolló con Miyamoto Kogyo una funda de aluminio en diseños Unidad-01, Unidad-02 y NERV, en reserva desde el 19 de noviembre.",
-   "La marque A.T.FIELD a co-développé avec Miyamoto Kogyo un étui aluminium Unité-01, Unité-02 et NERV, en précommande dès le 19 novembre."
-  ],
-  "p1": [
-   "日期／期間：2021-11-19",
-   "日期／期間：2021-11-19",
-   "日期／期间：2021-11-19",
-   "Date / Period: 2021-11-19",
-   "日付・期間：2021-11-19",
-   "날짜·기간：2021-11-19",
-   "Fecha / periodo: 2021-11-19",
-   "Date / période: 2021-11-19"
-  ]
- }
+  "coverage": {
+    "sourceImages": 14,
+    "detailsChecked": true,
+    "imagesOmitted": "atf_aluminum_14.jpg is the generic A.T.FIELD brand logo, not depicting the case; not counted."
+  },
+  "updatedAt": "2026-12-23"
 }

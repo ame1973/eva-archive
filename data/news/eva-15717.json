@@ -2,7 +2,10 @@
  "id": "eva-15717",
  "publishedAt": "2021-11-30",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2021-11-22",
+  "end": "2022-02-28"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/15717",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "7-Eleven限定：福音戰士×Suntory BOSS咖啡聯動，必得SNS動畫圖「原創動態視覺圖」 7-Eleven Exclusive: Evangelion x Suntory BOSS Coffee, Guaranteed Motion Visuals セブンイレブン限定、エヴァ×サントリーBOSSコラボでモーションビジュアルが必ずもらえる|cat.news",
- "image": null,
+ "search": "セブンイレブン 7-Eleven サントリー BOSS エヴァンゲリオン オリジナルモーションビジュアル 碇ゲンドウ |cat.news",
+ "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ee79a823087d45e3e3e06215ddd2b911.webp",
  "link": "https://www.eva-info.jp/15717",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +33,73 @@
    "30 nov. 2021"
   ],
   "t": [
-   "7-Eleven限定：福音戰士×Suntory BOSS咖啡聯動，必得SNS動畫圖「原創動態視覺圖」",
-   "7-Eleven限定：福音戰士×Suntory BOSS咖啡聯動，必得SNS動畫圖「原創動態視覺圖」",
-   "7-Eleven限定：福音战士×Suntory BOSS咖啡联动，必得SNS动画图「原创动态视觉图」",
+   "7-Eleven 限定：福音戰士×Suntory BOSS 咖啡聯動，必得 SNS 動畫圖「原創動態視覺圖」",
+   "7-Eleven 限定：福音戰士×Suntory BOSS 咖啡聯動，必得 SNS 動畫圖「原創動態視覺圖」",
+   "7-Eleven 限定：福音战士×Suntory BOSS 咖啡联动，必得 SNS 动画图“原创动态视觉图”",
    "7-Eleven Exclusive: Evangelion x Suntory BOSS Coffee, Guaranteed Motion Visuals",
    "セブンイレブン限定、エヴァ×サントリーBOSSコラボでモーションビジュアルが必ずもらえる",
-   "세븐일레븐 한정, 에바×산토리 BOSS 콜라보로 모션 비주얼 반드시 증정",
-   "Exclusivo 7-Eleven: Evangelion x café BOSS de Suntory con visuales animados",
-   "Exclusivité 7-Eleven : Evangelion x café BOSS de Suntory, visuels animés garantis"
+   "세븐일레븐 한정: 에반게리온×산토리 BOSS 커피 콜라보, 모션 비주얼 확정 증정",
+   "Exclusivo 7-Eleven: Evangelion x café Suntory BOSS, visuales animados garantizados",
+   "Exclusivité 7-Eleven : Evangelion x café Suntory BOSS, visuels animés garantis"
   ],
   "short": [
-   "全國7-Eleven購買附活動吊牌的Suntory BOSS咖啡指定商品，必得可用於LINE及SNS的動畫圖「原創動態視覺圖」全6種之一，活動至2022年2月28日17:00。",
-   "全國7-Eleven購買附活動吊牌嘅Suntory BOSS咖啡指定商品，必得可用於LINE及SNS嘅動畫圖「原創動態視覺圖」全6種之一，活動至2022年2月28日17:00。",
-   "全国7-Eleven购买附活动吊牌的Suntory BOSS咖啡指定商品，必得可用于LINE及SNS的动画图「原创动态视觉图」全6种之一，活动至2022年2月28日17:00。",
-   "Buying tagged Suntory BOSS coffee at 7-Eleven nationwide guaranteed one of six animated motion visuals for LINE/SNS, until 17:00 on 28 February 2022.",
-   "全国のセブンイレブンでキャンペーンハットオン付きサントリーBOSS対象商品を購入すると、LINEやSNSで使えるモーションビジュアル全6種のうち1種が必ずもらえ、2022年2月28日17時まで。",
-   "전국 세븐일레븐에서 캠페인 태그가 붙은 산토리 BOSS 대상 상품을 구매하면 LINE과 SNS에서 쓸 수 있는 모션 비주얼 전 6종 중 1종을 반드시 받을 수 있었고 2022년 2월 28일 17시까지였다.",
-   "Comprando café BOSS con etiqueta en 7-Eleven se garantizaba uno de seis visuales animados para LINE/SNS, hasta el 28 de febrero de 2022 a las 17:00.",
-   "Acheter un café BOSS étiqueté chez 7-Eleven garantissait l'un de six visuels animés pour LINE/SNS, jusqu'au 28 février 2022 à 17 h."
+   "全國 7-Eleven 購買附活動吊牌的 BOSS 指定咖啡，必得 LINE／SNS 動畫圖全 6 種之一，申請期至 2022 年 2 月 28 日 17:00。",
+   "全國 7-Eleven 購買附活動吊牌的 BOSS 指定咖啡，必得 LINE／SNS 動畫圖全 6 種之一，申請期至 2022 年 2 月 28 日 17:00。",
+   "全国 7-Eleven 购买附活动吊牌的 BOSS 指定咖啡，必得 LINE／SNS 动画图全 6 种之一，申请期至 2022 年 2 月 28 日 17:00。",
+   "Buying tagged BOSS coffee at 7-Eleven nationwide guaranteed one of six LINE/SNS motion visuals, with applications until 17:00 on 28 February 2022.",
+   "全国セブンイレブンで告知ハットオン付きBOSS対象商品を買うとLINE・SNS用モーションビジュアル全6種の1つが必ずもらえ、応募は2022年2月28日17時までだった。",
+   "전국 세븐일레븐에서 캠페인 태그가 붙은 BOSS 대상 상품을 사면 LINE/SNS용 모션 비주얼 전 6종 중 하나를 반드시 받았고, 응모는 2022년 2월 28일 17시까지였다.",
+   "Comprar café BOSS con etiqueta de campaña en 7-Eleven de todo Japón garantizaba uno de seis visuales animados para LINE/SNS, con solicitudes hasta las 17:00 del 28 de febrero de 2022.",
+   "Acheter un café BOSS avec étiquette de campagne chez 7-Eleven dans tout le Japon garantissait l'un de six visuels animés LINE/SNS, demandes jusqu'à 17h00 le 28 février 2022."
   ],
   "full": [
-   "<h4>概要</h4><p>全國7-Eleven購買附活動吊牌的Suntory BOSS咖啡指定商品，必得可用於LINE及SNS的動畫圖「原創動態視覺圖」全6種之一，活動至2022年2月28日17:00。</p><h4>詳情</h4><p>指定商品為BOSS彩虹山拼配、贅沢微糖、無糖黑咖啡及咖啡歐蕾各185克；掃描吊牌背面二維碼在活動網站下載，每碼一圖、次數不限，碇源堂×BOSS限定新繪圖亦受注目。</p>",
-   "<h4>概要</h4><p>全國7-Eleven購買附活動吊牌嘅Suntory BOSS咖啡指定商品，必得可用於LINE及SNS嘅動畫圖「原創動態視覺圖」全6種之一，活動至2022年2月28日17:00。</p><h4>詳情</h4><p>指定商品為BOSS彩虹山拼配、贅沢微糖、無糖黑咖啡及咖啡歐蕾各185克；掃描吊牌背面二維碼喺活動網站下載，每碼一圖、次數不限，碇源堂×BOSS限定新繪圖都受注目。</p>",
-   "<h4>概要</h4><p>全国7-Eleven购买附活动吊牌的Suntory BOSS咖啡指定商品，必得可用于LINE及SNS的动画图「原创动态视觉图」全6种之一，活动至2022年2月28日17:00。</p><h4>详情</h4><p>指定商品为BOSS彩虹山拼配、赘沢微糖、无糖黑咖啡及咖啡欧蕾各185克；扫描吊牌背面二维码在活动网站下载，每码一图、次数不限，碇源堂×BOSS限定新绘图亦受注目。</p>",
-   "<h4>Overview</h4><p>Buying tagged Suntory BOSS coffee at 7-Eleven nationwide guaranteed one of six animated motion visuals for LINE/SNS, until 17:00 on 28 February 2022.</p><h4>Details</h4><p>Eligible 185 g BOSS Rainbow Mountain Blend, Zeitaku Bito, unsweetened black and café au lait; scan the tag QR code to download one image per code, unlimited entries, featuring new Gendo x BOSS art.</p>",
-   "<h4>概要</h4><p>全国のセブンイレブンでキャンペーンハットオン付きサントリーBOSS対象商品を購入すると、LINEやSNSで使えるモーションビジュアル全6種のうち1種が必ずもらえ、2022年2月28日17時まで。</p><h4>詳細</h4><p>対象はボス レインボーマウンテンブレンド・贅沢微糖・無糖ブラック・カフェオレ各185gで、ハットオン裏の二次元コードから1コード1画像をダウンロード、何回でも応募可能。碇ゲンドウ×BOSS限定描き下ろしも注目。</p>",
-   "<h4>개요</h4><p>전국 세븐일레븐에서 캠페인 태그가 붙은 산토리 BOSS 대상 상품을 구매하면 LINE과 SNS에서 쓸 수 있는 모션 비주얼 전 6종 중 1종을 반드시 받을 수 있었고 2022년 2월 28일 17시까지였다.</p><h4>상세</h4><p>대상은 보스 레인보우 마운틴 블렌드·제이타쿠 비토·무당 블랙·카페오레 각 185g으로 태그 뒷면 QR 코드에서 1코드 1이미지를 다운로드하고 횟수 제한 없이 응모 가능했다. 이카리 겐도×BOSS 한정 일러스트도 주목받았다.</p>",
-   "<h4>Resumen</h4><p>Comprando café BOSS con etiqueta en 7-Eleven se garantizaba uno de seis visuales animados para LINE/SNS, hasta el 28 de febrero de 2022 a las 17:00.</p><h4>Detalles</h4><p>Productos BOSS de 185 g; escanea el QR para descargar una imagen por código, sin límite, con arte nuevo de Gendo x BOSS.</p>",
-   "<h4>Aperçu</h4><p>Acheter un café BOSS étiqueté chez 7-Eleven garantissait l'un de six visuels animés pour LINE/SNS, jusqu'au 28 février 2022 à 17 h.</p><h4>Détails</h4><p>Produits BOSS 185 g ; scan du QR pour télécharger une image par code, sans limite, avec art inédit Gendo x BOSS.</p>"
+   "<h4>概要</h4><p>日本全國 7-Eleven 限定活動：購買附活動告知吊牌的 Suntory 咖啡 BOSS 指定商品，必得可用於 LINE 及 SNS 的動畫圖「原創動態視覺圖」全 6 種之一，碇源堂×BOSS 限定新繪圖亦為焦點。指定商品為 BOSS 彩虹山拼配（レインボーマウンテンブレンド）185 克、BOSS 贅沢微糖 185 克、BOSS 無糖黑咖啡 185 克、BOSS 咖啡歐蕾 185 克；部分店舖可能無售某商品，只有附吊牌商品合資格，附吊牌商品售完即結束，購買時可能已無指定商品。</p><h4>詳情</h4><p>申請方法：掃描吊牌背面二維碼，在活動網站下載 1 種圖片；只可經智能手機申請，每人次數不限，每個二維碼只可下載 1 張圖。對象店舖為日本全國 7-Eleven，申請期 2021 年 11 月 22 日（星期一）10:00 至 2022 年 2 月 28 日（星期一）17:00。主圖列明下載可能期間至 2022 年 2 月 28 日 17:00 及全 6 種。</p>",
+   "<h4>概要</h4><p>日本全國 7-Eleven 限定活動：購買附活動告知吊牌的 Suntory 咖啡 BOSS 指定商品，必得可用於 LINE 及 SNS 的動畫圖「原創動態視覺圖」全 6 種之一，碇源堂×BOSS 限定新繪圖亦為焦點。指定商品為 BOSS 彩虹山拼配（レインボーマウンテンブレンド）185 克、BOSS 贅沢微糖 185 克、BOSS 無糖黑咖啡 185 克、BOSS 咖啡歐蕾 185 克；部分店舖可能無售某商品，只有附吊牌商品合資格，附吊牌商品售完即結束，購買時可能已無指定商品。</p><h4>詳情</h4><p>申請方法：掃描吊牌背面二維碼，在活動網站下載 1 種圖片；只可經智能手機申請，每人次數不限，每個二維碼只可下載 1 張圖。對象店舖為日本全國 7-Eleven，申請期 2021 年 11 月 22 日（星期一）10:00 至 2022 年 2 月 28 日（星期一）17:00。主圖列明下載可能期間至 2022 年 2 月 28 日 17:00 及全 6 種。</p>",
+   "<h4>概要</h4><p>日本全国 7-Eleven 限定活动：购买附活动告知吊牌的 Suntory 咖啡 BOSS 指定商品，必得可用于 LINE 及 SNS 的动画图“原创动态视觉图”全 6 种之一，碇源堂×BOSS 限定新绘图亦为焦点。指定商品为 BOSS 彩虹山拼配（レインボーマウンテンブレンド）185 克、BOSS 赘沢微糖 185 克、BOSS 无糖黑咖啡 185 克、BOSS 咖啡欧蕾 185 克；部分店舖可能无售某商品，只有附吊牌商品合资格，附吊牌商品售完即结束，购买时可能已无指定商品。</p><h4>详情</h4><p>申请方法：扫描吊牌背面二维码，在活动网站下载 1 种图片；只可经智能手机申请，每人次数不限，每个二维码只可下载 1 张图。对象店舖为日本全国 7-Eleven，申请期 2021 年 11 月 22 日（星期一）10:00 至 2022 年 2 月 28 日（星期一）17:00。主图列明下载可能期间至 2022 年 2 月 28 日 17:00 及全 6 种。</p>",
+   "<h4>Overview</h4><p>At 7-Eleven stores across Japan only, buying target Suntory Coffee BOSS products with a campaign hat-on tag guaranteed one of six original motion visuals, animated images for LINE and social media, with a newly drawn Gendo Ikari x BOSS visual highlighted. Target products were BOSS Rainbow Mountain Blend 185g, BOSS Zeitaku Bito 185g, BOSS Unsweetened Black 185g and BOSS Cafe au Lait 185g; some stores might not carry some items, only tagged products qualified, the campaign ended when tagged stock ran out, and target products might be unavailable at purchase.</p><h4>Details</h4><p>To apply, scan the two-dimensional code on the back of the tag and download one image type on the campaign site; smartphone only, unlimited entries per person, one image per code. Eligible stores were 7-Eleven nationwide in Japan, applications from 10:00 on Monday 22 November 2021 to 17:00 on Monday 28 February 2022. The main image states the download period to 17:00 on 28 February 2022 and six types in all.</p>",
+   "<h4>概要</h4><p>全国のセブンイレブン限定で、キャンペーン告知ハットオン付きサントリーコーヒーBOSS対象商品を購入すると、LINEやSNSで使えるアニメーション画像「オリジナルモーションビジュアル」全6種の1つが必ずもらえ、碇ゲンドウ×BOSS限定描き下ろしビジュアルも注目された。対象商品はボス レインボーマウンテンブレンド185g、ボス 贅沢微糖185g、ボス 無糖ブラック185g、ボス カフェオレ185g。一部店舗では取扱いのない商品もあり、告知ハットオン付き商品のみ対象で、なくなり次第終了し、購入時に対象商品がない場合もあった。</p><h4>詳細</h4><p>応募方法はハットオン裏側の二次元コードを読み取り、キャンペーンサイトで画像1種類をダウンロードするもので、スマートフォンのみ、何回でも応募でき、二次元コード1つにつき画像1個まで。対象店舗は全国のセブンイレブン限定、応募受付期間は2021年11月22日（月）10:00から2022年2月28日（月）17:00まで。メイン画像にもダウンロード可能期間2022年2月28日17:00までと全6種が示された。</p>",
+   "<h4>개요</h4><p>일본 전국 세븐일레븐 한정으로 캠페인 안내 태그가 붙은 산토리 커피 BOSS 대상 상품을 구매하면 LINE과 SNS에서 쓸 수 있는 애니메이션 이미지 '오리지널 모션 비주얼' 전 6종 중 하나를 반드시 받았고, 이카리 겐도×BOSS 한정 신규 일러스트도 주목받았다. 대상 상품은 BOSS 레인보우 마운틴 블렌드 185g, BOSS 제이타쿠 비토 185g, BOSS 무당 블랙 185g, BOSS 카페오레 185g이었다. 일부 점포에서는 취급하지 않는 상품도 있었고, 태그가 붙은 상품만 대상이었으며, 소진 시 종료됐고 구매 시 대상 상품이 없을 수도 있었다.</p><h4>상세</h4><p>응모 방법은 태그 뒷면의 2차원 코드를 읽어 캠페인 사이트에서 이미지 1종을 다운로드하는 것으로, 스마트폰만 가능했고 횟수 제한은 없었으며 코드 1개당 이미지 1개까지였다. 대상 점포는 일본 전국 세븐일레븐 한정, 응모 접수 기간은 2021년 11월 22일(월) 10:00부터 2022년 2월 28일(월) 17:00까지였다. 메인 이미지에도 다운로드 가능 기간 2022년 2월 28일 17:00까지와 전 6종이 표시됐다.</p>",
+   "<h4>Resumen</h4><p>Solo en tiendas 7-Eleven de todo Japón, comprar productos objetivo de café Suntory BOSS con etiqueta de campaña garantizaba uno de seis visuales animados originales para LINE y redes sociales, con un visual nuevo de Gendo Ikari x BOSS destacado. Los productos eran BOSS Rainbow Mountain Blend 185 g, BOSS Zeitaku Bito 185 g, BOSS negro sin azúcar 185 g y BOSS café con leche 185 g; algunas tiendas podían no tener algunos artículos, solo calificaban los etiquetados, la campaña terminaba al agotarse el stock etiquetado y los productos podían no estar disponibles al comprar.</p><h4>Detalles</h4><p>Para participar había que escanear el código bidimensional del reverso de la etiqueta y descargar un tipo de imagen en el sitio de la campaña; solo smartphone, participaciones ilimitadas por persona, una imagen por código. Tiendas elegibles: 7-Eleven en todo Japón, solicitudes desde las 10:00 del lunes 22 de noviembre de 2021 hasta las 17:00 del lunes 28 de febrero de 2022. La imagen principal indica el periodo de descarga hasta las 17:00 del 28 de febrero de 2022 y seis tipos en total.</p>",
+   "<h4>Aperçu</h4><p>Uniquement chez 7-Eleven dans tout le Japon, l'achat de produits café Suntory BOSS ciblés avec étiquette de campagne garantissait l'un de six visuels animés originaux pour LINE et les réseaux sociaux, avec un visuel inédit Gendo Ikari x BOSS mis en avant. Produits ciblés : BOSS Rainbow Mountain Blend 185 g, BOSS Zeitaku Bito 185 g, BOSS noir sans sucre 185 g et BOSS café au lait 185 g ; certains magasins pouvaient ne pas proposer certains articles, seuls les produits étiquetés comptaient, la campagne prenait fin à épuisement du stock étiqueté et les produits pouvaient être indisponibles à l'achat.</p><h4>Détails</h4><p>Pour participer, scanner le code bidimensionnel au dos de l'étiquette et télécharger un type d'image sur le site de campagne ; smartphone uniquement, participations illimitées par personne, une image par code. Magasins éligibles : 7-Eleven dans tout le Japon, demandes de 10h00 le lundi 22 novembre 2021 à 17h00 le lundi 28 février 2022. L'image principale indique la période de téléchargement jusqu'à 17h00 le 28 février 2022 et six types au total.</p>"
   ],
   "d": [
-   "全國7-Eleven購買附活動吊牌的Suntory BOSS咖啡指定商品，必得可用於LINE及SNS的動畫圖「原創動態視覺圖」全6種之一，活動至2022年2月28日17:00。",
-   "全國7-Eleven購買附活動吊牌嘅Suntory BOSS咖啡指定商品，必得可用於LINE及SNS嘅動畫圖「原創動態視覺圖」全6種之一，活動至2022年2月28日17:00。",
-   "全国7-Eleven购买附活动吊牌的Suntory BOSS咖啡指定商品，必得可用于LINE及SNS的动画图「原创动态视觉图」全6种之一，活动至2022年2月28日17:00。",
-   "Buying tagged Suntory BOSS coffee at 7-Eleven nationwide guaranteed one of six animated motion visuals for LINE/SNS, until 17:00 on 28 February 2022.",
-   "全国のセブンイレブンでキャンペーンハットオン付きサントリーBOSS対象商品を購入すると、LINEやSNSで使えるモーションビジュアル全6種のうち1種が必ずもらえ、2022年2月28日17時まで。",
-   "전국 세븐일레븐에서 캠페인 태그가 붙은 산토리 BOSS 대상 상품을 구매하면 LINE과 SNS에서 쓸 수 있는 모션 비주얼 전 6종 중 1종을 반드시 받을 수 있었고 2022년 2월 28일 17시까지였다.",
-   "Comprando café BOSS con etiqueta en 7-Eleven se garantizaba uno de seis visuales animados para LINE/SNS, hasta el 28 de febrero de 2022 a las 17:00.",
-   "Acheter un café BOSS étiqueté chez 7-Eleven garantissait l'un de six visuels animés pour LINE/SNS, jusqu'au 28 février 2022 à 17 h."
+   "全國 7-Eleven 購買附活動吊牌的 BOSS 指定咖啡，必得 LINE／SNS 動畫圖全 6 種之一，申請期至 2022 年 2 月 28 日 17:00。",
+   "全國 7-Eleven 購買附活動吊牌的 BOSS 指定咖啡，必得 LINE／SNS 動畫圖全 6 種之一，申請期至 2022 年 2 月 28 日 17:00。",
+   "全国 7-Eleven 购买附活动吊牌的 BOSS 指定咖啡，必得 LINE／SNS 动画图全 6 种之一，申请期至 2022 年 2 月 28 日 17:00。",
+   "Buying tagged BOSS coffee at 7-Eleven nationwide guaranteed one of six LINE/SNS motion visuals, with applications until 17:00 on 28 February 2022.",
+   "全国セブンイレブンで告知ハットオン付きBOSS対象商品を買うとLINE・SNS用モーションビジュアル全6種の1つが必ずもらえ、応募は2022年2月28日17時までだった。",
+   "전국 세븐일레븐에서 캠페인 태그가 붙은 BOSS 대상 상품을 사면 LINE/SNS용 모션 비주얼 전 6종 중 하나를 반드시 받았고, 응모는 2022년 2월 28일 17시까지였다.",
+   "Comprar café BOSS con etiqueta de campaña en 7-Eleven de todo Japón garantizaba uno de seis visuales animados para LINE/SNS, con solicitudes hasta las 17:00 del 28 de febrero de 2022.",
+   "Acheter un café BOSS avec étiquette de campagne chez 7-Eleven dans tout le Japon garantissait l'un de six visuels animés LINE/SNS, demandes jusqu'à 17h00 le 28 février 2022."
   ],
   "p1": [
-   "日期／期間：2021-11-30",
-   "日期／期間：2021-11-30",
-   "日期／期间：2021-11-30",
-   "Date / Period: 2021-11-30",
-   "日付・期間：2021-11-30",
-   "날짜·기간：2021-11-30",
-   "Fecha / periodo: 2021-11-30",
-   "Date / période: 2021-11-30"
+   "申請期：2021-11-22（星期一）10:00 至 2022-02-28（星期一）17:00",
+   "申請期：2021-11-22（星期一）10:00 至 2022-02-28（星期一）17:00",
+   "申请期：2021-11-22（星期一）10:00 至 2022-02-28（星期一）17:00",
+   "Applications: Mon 22 Nov 2021 10:00–Mon 28 Feb 2022 17:00",
+   "応募期間：2021-11-22（月）10:00〜2022-02-28（月）17:00",
+   "응모 기간: 2021-11-22(월) 10:00-2022-02-28(월) 17:00",
+   "Solicitudes: lun 22 nov 2021 10:00–lun 28 feb 2022 17:00",
+   "Demandes : lun. 22 nov. 2021 10h00–lun. 28 févr. 2022 17h00"
+  ],
+  "p2": [
+   "獎品：原創動態視覺圖全 6 種，必得 1 種",
+   "獎品：原創動態視覺圖全 6 種，必得 1 種",
+   "奖品：原创动态视觉图全 6 种，必得 1 种",
+   "Prize: one of six original motion visuals, guaranteed",
+   "景品：オリジナルモーションビジュアル全6種から1種必ず",
+   "경품: 오리지널 모션 비주얼 전 6종 중 1종 확정",
+   "Premio: uno de seis visuales animados originales, garantizado",
+   "Prix : l'un de six visuels animés originaux, garanti"
   ]
- }
+ },
+ "related": [
+  "collab:f204"
+ ],
+ "images": [],
+ "coverage": {
+  "sourceImages": 1,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-23"
 }
