@@ -2,7 +2,10 @@
  "id": "eva-15898",
  "publishedAt": "2021-12-20",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2021-12-20",
+  "end": "2022-02-03"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/15898",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "彈珠機及角子機連續導入紀念，福音戰士最終活動舉行，贏取豪華原創商品 Pachinko and Pachislot Launch Celebration: Evangelion Final Campaign with Luxury Goods パチンコパチスロ連続導入記念、エヴァンゲリオンファイナルキャンペーン開催|cat.news",
- "image": null,
+ "search": "パチンコ パチスロ 新世紀エヴァンゲリオン 未来への咆哮 魂の共鳴 ファイナルキャンペーン ネットパチンコドットコム @netpachi QUOカード エヴァだるま |cat.news",
+ "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3d4eaf97b9763590f49f4723766e6ded.webp",
  "link": "https://www.eva-info.jp/15898",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +33,144 @@
    "20 déc. 2021"
   ],
   "t": [
-   "彈珠機及角子機連續導入紀念，福音戰士最終活動舉行，贏取豪華原創商品",
-   "彈珠機及角子機連續導入紀念，福音戰士最終活動舉行，贏取豪華原創商品",
-   "弹珠机及角子机连续导入纪念，福音战士最终活动举行，赢取豪华原创商品",
-   "Pachinko and Pachislot Launch Celebration: Evangelion Final Campaign with Luxury Goods",
-   "パチンコパチスロ連続導入記念、エヴァンゲリオンファイナルキャンペーン開催",
-   "파칭코·파치슬롯 연속 도입 기념, 에반게리온 파이널 캠페인 개최",
-   "Campaña final Evangelion por lanzamientos pachinko y pachislot",
-   "Campagne finale Evangelion pour les lancements pachinko et pachislot"
+   "彈珠機及角子機連續導入紀念，福音戰士最終活動至 2022 年 2 月 3 日",
+   "彈珠機及角子機連續導入紀念，福音戰士最終活動至 2022 年 2 月 3 日",
+   "弹珠机及角子机连续导入纪念，福音战士最终活动至 2022 年 2 月 3 日",
+   "Pachinko and Pachislot Launch Celebration: Evangelion Final Campaign to 3 Feb 2022",
+   "パチンコパチスロ連続導入記念、エヴァンゲリオンファイナルキャンペーン2022年2月3日まで開催",
+   "파칭코·파치슬롯 연속 도입 기념, 에반게리온 파이널 캠페인 2022년 2월 3일까지 개최",
+   "Campaña final Evangelion por lanzamientos pachinko y pachislot hasta el 3 de febrero de 2022",
+   "Campagne finale Evangelion pour les lancements pachinko et pachislot jusqu'au 3 février 2022"
   ],
   "short": [
-   "紀念12月20日導入彈珠機《新世紀福音戰士～邁向未來的咆哮～》及2022年1月23日導入角子機《新世紀福音戰士～靈魂共鳴～》，舉行贈獎活動至2022年2月3日11:59。",
-   "紀念12月20日導入彈珠機《新世紀福音戰士～邁向未來嘅咆哮～》及2022年1月23日導入角子機《新世紀福音戰士～靈魂共鳴～》，舉行贈獎活動至2022年2月3日11:59。",
-   "纪念12月20日导入弹珠机《新世纪福音战士～迈向未来的咆哮～》及2022年1月23日导入角子机《新世纪福音战士～灵魂共鸣～》，举行赠奖活动至2022年2月3日11:59。",
-   "Celebrating pachinko Neon Genesis Evangelion Roar to the Future from 20 December and pachislot Soul Resonance from 23 January 2022, a prize campaign ran until 11:59 on 3 February 2022.",
-   "12月20日導入パチンコ『新世紀エヴァンゲリオン～未来への咆哮～』と2022年1月23日導入予定パチスロ『新世紀エヴァンゲリオン～魂の共鳴～』の連続導入記念プレゼントキャンペーンを2022年2月3日11時59分まで開催。",
-   "12월 20일 도입 파칭코 『신세기 에반게리온~미래로의 포효~』와 2022년 1월 23일 도입 예정 파치슬롯 『신세기 에반게리온~영혼의 공명~』 연속 도입 기념 선물 캠페인을 2022년 2월 3일 11시 59분까지 개최했다.",
-   "Por el pachinko del 20 de diciembre y el pachislot del 23 de enero de 2022, campaña de premios hasta el 3 de febrero a las 11:59.",
-   "Pour le pachinko du 20 décembre et le pachislot du 23 janvier 2022, campagne de prix jusqu'au 3 février à 11 h 59."
+   "紀念 2021 年 12 月 20 日導入彈珠機《新世紀福音戰士～邁向未來的咆哮～》及 2022 年 1 月 23 日導入角子機《新世紀福音戰士～靈魂共鳴～》，贈獎活動 2021 年 12 月 20 日 12:00 至 2022 年 2 月 3 日 11:59 舉行。",
+   "紀念 2021 年 12 月 20 日導入彈珠機《新世紀福音戰士～邁向未來的咆哮～》及 2022 年 1 月 23 日導入角子機《新世紀福音戰士～靈魂共鳴～》，贈獎活動 2021 年 12 月 20 日 12:00 至 2022 年 2 月 3 日 11:59 舉行。",
+   "纪念 2021 年 12 月 20 日导入弹珠机《新世纪福音战士～迈向未来的咆哮～》及 2022 年 1 月 23 日导入角子机《新世纪福音战士～灵魂共鸣～》，赠奖活动 2021 年 12 月 20 日 12:00 至 2022 年 2 月 3 日 11:59 举行。",
+   "Celebrating pachinko Neon Genesis Evangelion: Roar to the Future from 20 December 2021 and pachislot Soul Resonance from 23 January 2022, a prize campaign ran 12:00 on 20 December 2021 to 11:59 on 3 February 2022.",
+   "2021年12月20日導入パチンコ『新世紀エヴァンゲリオン～未来への咆哮～』と2022年1月23日導入予定パチスロ『新世紀エヴァンゲリオン～魂の共鳴～』の連続導入記念プレゼントキャンペーンを2021年12月20日12:00〜2022年2月3日11:59まで開催した。",
+   "2021년 12월 20일 도입 파칭코 『신세기 에반게리온~미래로의 포효~』와 2022년 1월 23일 도입 예정 파치슬롯 『신세기 에반게리온~영혼의 공명~』 연속 도입 기념 선물 캠페인을 2021년 12월 20일 12:00~2022년 2월 3일 11:59까지 개최했다.",
+   "Por el pachinko Neon Genesis Evangelion: Roar to the Future del 20 de diciembre de 2021 y el pachislot Soul Resonance del 23 de enero de 2022, campaña de premios del 20 de diciembre de 2021 a las 12:00 al 3 de febrero de 2022 a las 11:59.",
+   "Pour le pachinko Neon Genesis Evangelion : Roar to the Future du 20 décembre 2021 et le pachislot Soul Resonance du 23 janvier 2022, campagne de prix du 20 décembre 2021 à 12 h 00 au 3 février 2022 à 11 h 59."
   ],
   "full": [
-   "<h4>概要</h4><p>紀念12月20日導入彈珠機《新世紀福音戰士～邁向未來的咆哮～》及2022年1月23日導入角子機《新世紀福音戰士～靈魂共鳴～》，舉行贈獎活動至2022年2月3日11:59。</p><h4>詳情</h4><p>活動分四彈每日可參加，獎品包括原創QUO卡及新年EVA達摩等；參加全部四彈各至少一次追蹤轉推者可參加更豪華的最終機會。</p>",
-   "<h4>概要</h4><p>紀念12月20日導入彈珠機《新世紀福音戰士～邁向未來嘅咆哮～》及2022年1月23日導入角子機《新世紀福音戰士～靈魂共鳴～》，舉行贈獎活動至2022年2月3日11:59。</p><h4>詳情</h4><p>活動分四彈每日可參加，獎品包括原創QUO卡及新年EVA達摩等；參加全部四彈各至少一次追蹤轉推者可參加更豪華嘅最終機會。</p>",
-   "<h4>概要</h4><p>纪念12月20日导入弹珠机《新世纪福音战士～迈向未来的咆哮～》及2022年1月23日导入角子机《新世纪福音战士～灵魂共鸣～》，举行赠奖活动至2022年2月3日11:59。</p><h4>详情</h4><p>活动分四弹每日可参加，奖品包括原创QUO卡及新年EVA达摩等；参加全部四弹各至少一次追踪转推者可参加更豪华的最终机会。</p>",
-   "<h4>Overview</h4><p>Celebrating pachinko Neon Genesis Evangelion Roar to the Future from 20 December and pachislot Soul Resonance from 23 January 2022, a prize campaign ran until 11:59 on 3 February 2022.</p><h4>Details</h4><p>Four rounds with daily entry, prizes including original QUO cards and New Year EVA daruma; entering all four rounds at least once by follow/retweet qualified for a luxury final chance.</p>",
-   "<h4>概要</h4><p>12月20日導入パチンコ『新世紀エヴァンゲリオン～未来への咆哮～』と2022年1月23日導入予定パチスロ『新世紀エヴァンゲリオン～魂の共鳴～』の連続導入記念プレゼントキャンペーンを2022年2月3日11時59分まで開催。</p><h4>詳細</h4><p>第壱弾から第四弾まで毎日参加でき、オリジナルQUOカードやお正月エヴァだるまなどが当たる。4キャンペーン全てにフォロー＆RTで参加した人限定の豪華ファイナルチャンスも実施。</p>",
-   "<h4>개요</h4><p>12월 20일 도입 파칭코 『신세기 에반게리온~미래로의 포효~』와 2022년 1월 23일 도입 예정 파치슬롯 『신세기 에반게리온~영혼의 공명~』 연속 도입 기념 선물 캠페인을 2022년 2월 3일 11시 59분까지 개최했다.</p><h4>상세</h4><p>제1탄부터 제4탄까지 매일 참가할 수 있고 오리지널 QUO 카드와 새해 에바 다루마 등이 당첨됐다. 4개 캠페인 모두에 팔로우&RT로 참가한 사람 한정 호화 파이널 찬스도 실시했다.</p>",
-   "<h4>Resumen</h4><p>Por el pachinko del 20 de diciembre y el pachislot del 23 de enero de 2022, campaña de premios hasta el 3 de febrero a las 11:59.</p><h4>Detalles</h4><p>Cuatro rondas diarias con tarjetas QUO y daruma EVA; participar en las cuatro daba acceso a una oportunidad final de lujo.</p>",
-   "<h4>Aperçu</h4><p>Pour le pachinko du 20 décembre et le pachislot du 23 janvier 2022, campagne de prix jusqu'au 3 février à 11 h 59.</p><h4>Détails</h4><p>Quatre manches quotidiennes, cartes QUO et daruma EVA ; participer aux quatre donnait accès à une chance finale de luxe.</p>"
+   "<h4>概要</h4><p>EVA INFO 於 2021 年 12 月 20 日公布：紀念彈珠機《新世紀福音戰士～邁向未來的咆哮～》於 2021 年 12 月 20 日（星期一）導入全國彈珠機店，及角子機《新世紀福音戰士～靈魂共鳴～》預定 2022 年 1 月 23 日（星期日）導入，舉行原創 QUO 卡、新年 EVA 達摩等豪華贈獎活動，2021 年 12 月 20 日 12:00 至 2022 年 2 月 3 日（星期四）11:59，每日可參加。參加方法：在 Twitter 追蹤 Net Pachinko Dot Com（@netpachi）並於期限前轉推該活動帖文，當選者以 DM 通知。彈珠機／角子機限 18 歲以上。</p><h4>詳情</h4><p>四彈期間及圖示獎品：第 1 彈 2021 年 12 月 20 日 12:00 至 2022 年 1 月 17 日 11:59，每日 10 名即場贏 500 日圓 QUO 卡（每日更換、全 28 種）；第 2 彈 2022 年 1 月 1 日 12:00 至 1 月 6 日 11:59，每日 6 名贏掌心大小原創 EVA 達摩；第 3 彈 1 月 17 日 12:00 至 1 月 24 日 11:59，每日 20 名贏 500 日圓原創 QUO 卡；第 4 彈 1 月 24 日 12:00 至 2 月 3 日 11:59，每日 3 名贏原創 PenPen 土鍋。四彈各至少以追蹤加轉推參加一次者限定「最終機會」抽獎（全部活動結束後抽選，勿取消追蹤）：特賞等身大綾波麗模型（暫名）1 名、金賞 JTB 商品券 30 萬日圓 10 名、EVA 賞原創巨大 EVA 達摩（高約 60cm）1 名、PenPen 賞原創巨大 PenPen 抱枕（高約 70cm）7 名。圖片為示意。</p>",
+   "<h4>概要</h4><p>EVA INFO 於 2021 年 12 月 20 日公布：紀念彈珠機《新世紀福音戰士～邁向未來的咆哮～》於 2021 年 12 月 20 日（星期一）導入全國彈珠機店，及角子機《新世紀福音戰士～靈魂共鳴～》預定 2022 年 1 月 23 日（星期日）導入，舉行原創 QUO 卡、新年 EVA 達摩等豪華贈獎活動，2021 年 12 月 20 日 12:00 至 2022 年 2 月 3 日（星期四）11:59，每日可參加。參加方法：在 Twitter 追蹤 Net Pachinko Dot Com（@netpachi）並於期限前轉推該活動帖文，當選者以 DM 通知。彈珠機／角子機限 18 歲以上。</p><h4>詳情</h4><p>四彈期間及圖示獎品：第 1 彈 2021 年 12 月 20 日 12:00 至 2022 年 1 月 17 日 11:59，每日 10 名即場贏 500 日圓 QUO 卡（每日更換、全 28 種）；第 2 彈 2022 年 1 月 1 日 12:00 至 1 月 6 日 11:59，每日 6 名贏掌心大小原創 EVA 達摩；第 3 彈 1 月 17 日 12:00 至 1 月 24 日 11:59，每日 20 名贏 500 日圓原創 QUO 卡；第 4 彈 1 月 24 日 12:00 至 2 月 3 日 11:59，每日 3 名贏原創 PenPen 土鍋。四彈各至少以追蹤加轉推參加一次者限定「最終機會」抽獎（全部活動結束後抽選，勿取消追蹤）：特賞等身大綾波麗模型（暫名）1 名、金賞 JTB 商品券 30 萬日圓 10 名、EVA 賞原創巨大 EVA 達摩（高約 60cm）1 名、PenPen 賞原創巨大 PenPen 抱枕（高約 70cm）7 名。圖片為示意。</p>",
+   "<h4>概要</h4><p>EVA INFO 于 2021 年 12 月 20 日公布：纪念弹珠机《新世纪福音战士～迈向未来的咆哮～》于 2021 年 12 月 20 日（星期一）导入全国弹珠机店，及角子机《新世纪福音战士～灵魂共鸣～》预定 2022 年 1 月 23 日（星期日）导入，举行原创 QUO 卡、新年 EVA 达摩等豪华赠奖活动，2021 年 12 月 20 日 12:00 至 2022 年 2 月 3 日（星期四）11:59，每日可参加。参加方法：在 Twitter 追踪 Net Pachinko Dot Com（@netpachi）并于期限前转推该活动帖文，当选者以 DM 通知。弹珠机／角子机限 18 岁以上。</p><h4>详情</h4><p>四弹期间及图示奖品：第 1 弹 2021 年 12 月 20 日 12:00 至 2022 年 1 月 17 日 11:59，每日 10 名即场赢 500 日元 QUO 卡（每日更换、全 28 种）；第 2 弹 2022 年 1 月 1 日 12:00 至 1 月 6 日 11:59，每日 6 名赢掌心大小原创 EVA 达摩；第 3 弹 1 月 17 日 12:00 至 1 月 24 日 11:59，每日 20 名赢 500 日元原创 QUO 卡；第 4 弹 1 月 24 日 12:00 至 2 月 3 日 11:59，每日 3 名赢原创 PenPen 土锅。四弹各至少以追踪加转推参加一次者限定“最终机会”抽奖（全部活动结束后抽选，勿取消追踪）：特赏等身大绫波丽模型（暂名）1 名、金赏 JTB 商品券 30 万日元 10 名、EVA 赏原创巨大 EVA 达摩（高约 60cm）1 名、PenPen 赏原创巨大 PenPen 抱枕（高约 70cm）7 名。图片为示意。</p>",
+   "<h4>Overview</h4><p>EVA INFO announced on 20 December 2021 a prize campaign celebrating pachinko Neon Genesis Evangelion: Roar to the Future, introduced to halls nationwide on Monday 20 December 2021, and pachislot Soul Resonance scheduled Sunday 23 January 2022, with original QUO cards, New Year EVA daruma and other prizes, daily from 12:00 on 20 December 2021 to 11:59 on Thursday 3 February 2022. Entry: follow Net Pachinko Dot Com (@netpachi) on Twitter and retweet the campaign post by the deadline; winners notified by DM. Pachinko/pachislot ages 18+.</p><h4>Details</h4><p>Four rounds and prizes shown: round 1, 12:00 on 20 December 2021 to 11:59 on 17 January 2022, ten daily instant winners of ¥500 QUO cards (changing daily, 28 designs); round 2, 12:00 on 1 January to 11:59 on 6 January 2022, six daily palm-sized original EVA daruma; round 3, 12:00 on 17 January to 11:59 on 24 January, twenty daily ¥500 original QUO cards; round 4, 12:00 on 24 January to 11:59 on 3 February, three daily original PenPen earthen pots. Entrants who followed and retweeted at least once in each round qualified for the Final Chance draw after all rounds (do not unfollow): life-size Rei Ayanami figure (tentative) for one, JTB vouchers worth ¥300,000 for ten, original giant EVA daruma (about 60cm) for one, original giant PenPen cushion (about 70cm) for seven. Images were samples.</p>",
+   "<h4>概要</h4><p>2021年12月20日発表。2021年12月20日（月）に全国のパチンコホールへ導入されたパチンコ『新世紀エヴァンゲリオン～未来への咆哮～』と2022年1月23日（日）導入予定のパチスロ『新世紀エヴァンゲリオン～魂の共鳴～』の連続導入記念として、オリジナルQUOカードやお正月エヴァだるま等の豪華プレゼントキャンペーンを2021年12月20日12:00〜2022年2月3日（木）11:59まで毎日開催した。参加方法はTwitterでネットパチンコドットコム（@netpachi）をフォローし期限までに該当投稿をリツイート、当選者へDM連絡。パチンコ・パチスロは18歳以上。</p><h4>詳細</h4><p>4弾の期間と画像の賞品：第壱弾2021年12月20日12:00〜2022年1月17日11:59、毎日10名にその場で500円分QUOカード（毎日変わる全28種）。第弐弾2022年1月1日12:00〜1月6日11:59、毎日6名に手のひらサイズのオリジナルエヴァだるま。第参弾1月17日12:00〜1月24日11:59、毎日20名に500円分オリジナルQUOカード。第四弾1月24日12:00〜2月3日11:59、毎日3名にオリジナルペンペン土鍋。4弾すべてに各1回以上フォロー＆RTで参加した方限定ファイナルチャンス抽選（全キャンペーン終了後、フォローを外さないこと）：特賞等身大フィギュア アヤナミレイ（仮称）1名、金賞JTB商品券30万円分10名、エヴァ賞オリジナル巨大エヴァだるま（高さ約60cm）1名、ペンペン賞オリジナル巨大ペンペンクッション（高さ約70cm）7名。画像はイメージ。</p>",
+   "<h4>개요</h4><p>2021년 12월 20일 발표. 2021년 12월 20일(월) 전국 파칭코 홀에 도입된 파칭코 『신세기 에반게리온~미래로의 포효~』와 2022년 1월 23일(일) 도입 예정 파치슬롯 『신세기 에반게리온~영혼의 공명~』 연속 도입 기념으로 오리지널 QUO 카드와 신년 EVA 다루마 등 호화 선물 캠페인을 2021년 12월 20일 12:00~2022년 2월 3일(목) 11:59까지 매일 개최했다. 참가 방법은 Twitter에서 넷파칭코닷컴(@netpachi)을 팔로우하고 기한까지 해당 게시물을 리트윗, 당첨자에게 DM 연락. 파칭코·파치슬롯은 18세 이상.</p><h4>상세</h4><p>4탄 기간과 사진 상품: 제1탄 2021년 12월 20일 12:00~2022년 1월 17일 11:59, 매일 10명에게 그 자리에서 500엔 QUO 카드(매일 바뀌는 전 28종). 제2탄 2022년 1월 1일 12:00~1월 6일 11:59, 매일 6명에게 손바닥 크기 오리지널 EVA 다루마. 제3탄 1월 17일 12:00~1월 24일 11:59, 매일 20명에게 500엔 오리지널 QUO 카드. 제4탄 1월 24일 12:00~2월 3일 11:59, 매일 3명에게 오리지널 펜펜 토기 냄비. 4탄 모두에 각 1회 이상 팔로우＆RT로 참가한 사람 한정 파이널 찬스 추첨(모든 캠페인 종료 후, 팔로우 해제 금지): 특상 등신대 아야나미 레이 피규어(가칭) 1명, 금상 JTB 상품권 30만 엔 10명, EVA상 오리지널 거대 EVA 다루마(높이 약 60cm) 1명, 펜펜상 오리지널 거대 펜펜 쿠션(높이 약 70cm) 7명. 이미지는 샘플.</p>",
+   "<h4>Resumen</h4><p>Anunciado el 20 de diciembre de 2021: campaña de premios por el pachinko Neon Genesis Evangelion: Roar to the Future, introducido en salas de todo Japón el lunes 20 de diciembre de 2021, y el pachislot Soul Resonance previsto el domingo 23 de enero de 2022, con tarjetas QUO originales, daruma EVA de Año Nuevo y otros premios, a diario del 20 de diciembre de 2021 a las 12:00 al jueves 3 de febrero de 2022 a las 11:59. Participación: seguir a Net Pachinko Dot Com (@netpachi) en Twitter y retuitear la publicación antes del plazo; ganadores por DM. Pachinko/pachislot desde 18 años.</p><h4>Detalles</h4><p>Cuatro rondas y premios en imagen: ronda 1, 20 dic 2021 12:00-17 ene 2022 11:59, diez ganadores diarios al instante de tarjetas QUO de 500 yenes (cambian a diario, 28 diseños); ronda 2, 1 ene 12:00-6 ene 11:59, seis daruma EVA originales tamaño palma al día; ronda 3, 17 ene 12:00-24 ene 11:59, veinte tarjetas QUO originales de 500 yenes al día; ronda 4, 24 ene 12:00-3 feb 11:59, tres ollas de barro PenPen originales al día. Quienes siguieron y retuitearon al menos una vez en cada ronda accedían al sorteo Final Chance tras todas las rondas (no dejar de seguir): figura Rei Ayanami a tamaño real (provisional) para uno, vales JTB de 300.000 yenes para diez, daruma EVA gigante original (unos 60 cm) para uno, cojín PenPen gigante original (unos 70 cm) para siete. Imágenes de muestra.</p>",
+   "<h4>Aperçu</h4><p>Annoncé le 20 décembre 2021 : campagne de prix pour le pachinko Neon Genesis Evangelion : Roar to the Future, introduit dans les salles du Japon le lundi 20 décembre 2021, et le pachislot Soul Resonance prévu le dimanche 23 janvier 2022, avec cartes QUO originales, daruma EVA du Nouvel An et autres prix, chaque jour du 20 décembre 2021 à 12 h 00 au jeudi 3 février 2022 à 11 h 59. Participation : suivre Net Pachinko Dot Com (@netpachi) sur Twitter et retweeter la publication avant l'échéance ; gagnants par DM. Pachinko/pachislot dès 18 ans.</p><h4>Détails</h4><p>Quatre manches et prix en image : manche 1, 20 déc. 2021 12 h 00-17 janv. 2022 11 h 59, dix gagnants quotidiens immédiats de cartes QUO de 500 yens (changeant chaque jour, 28 modèles) ; manche 2, 1er janv. 12 h 00-6 janv. 11 h 59, six daruma EVA originaux taille paume par jour ; manche 3, 17 janv. 12 h 00-24 janv. 11 h 59, vingt cartes QUO originales de 500 yens par jour ; manche 4, 24 janv. 12 h 00-3 févr. 11 h 59, trois marmites PenPen originales par jour. Ceux ayant suivi et retweeté au moins une fois dans chaque manche accédaient au tirage Final Chance après toutes les manches (ne pas se désabonner) : figurine Rei Ayanami taille réelle (provisoire) pour un, bons JTB de 300 000 yens pour dix, daruma EVA géant original (environ 60 cm) pour un, coussin PenPen géant original (environ 70 cm) pour sept. Images d'échantillon.</p>"
   ],
   "d": [
-   "紀念12月20日導入彈珠機《新世紀福音戰士～邁向未來的咆哮～》及2022年1月23日導入角子機《新世紀福音戰士～靈魂共鳴～》，舉行贈獎活動至2022年2月3日11:59。",
-   "紀念12月20日導入彈珠機《新世紀福音戰士～邁向未來嘅咆哮～》及2022年1月23日導入角子機《新世紀福音戰士～靈魂共鳴～》，舉行贈獎活動至2022年2月3日11:59。",
-   "纪念12月20日导入弹珠机《新世纪福音战士～迈向未来的咆哮～》及2022年1月23日导入角子机《新世纪福音战士～灵魂共鸣～》，举行赠奖活动至2022年2月3日11:59。",
-   "Celebrating pachinko Neon Genesis Evangelion Roar to the Future from 20 December and pachislot Soul Resonance from 23 January 2022, a prize campaign ran until 11:59 on 3 February 2022.",
-   "12月20日導入パチンコ『新世紀エヴァンゲリオン～未来への咆哮～』と2022年1月23日導入予定パチスロ『新世紀エヴァンゲリオン～魂の共鳴～』の連続導入記念プレゼントキャンペーンを2022年2月3日11時59分まで開催。",
-   "12월 20일 도입 파칭코 『신세기 에반게리온~미래로의 포효~』와 2022년 1월 23일 도입 예정 파치슬롯 『신세기 에반게리온~영혼의 공명~』 연속 도입 기념 선물 캠페인을 2022년 2월 3일 11시 59분까지 개최했다.",
-   "Por el pachinko del 20 de diciembre y el pachislot del 23 de enero de 2022, campaña de premios hasta el 3 de febrero a las 11:59.",
-   "Pour le pachinko du 20 décembre et le pachislot du 23 janvier 2022, campagne de prix jusqu'au 3 février à 11 h 59."
+   "紀念 2021 年 12 月 20 日導入彈珠機《新世紀福音戰士～邁向未來的咆哮～》及 2022 年 1 月 23 日導入角子機《新世紀福音戰士～靈魂共鳴～》，贈獎活動 2021 年 12 月 20 日 12:00 至 2022 年 2 月 3 日 11:59 舉行。",
+   "紀念 2021 年 12 月 20 日導入彈珠機《新世紀福音戰士～邁向未來的咆哮～》及 2022 年 1 月 23 日導入角子機《新世紀福音戰士～靈魂共鳴～》，贈獎活動 2021 年 12 月 20 日 12:00 至 2022 年 2 月 3 日 11:59 舉行。",
+   "纪念 2021 年 12 月 20 日导入弹珠机《新世纪福音战士～迈向未来的咆哮～》及 2022 年 1 月 23 日导入角子机《新世纪福音战士～灵魂共鸣～》，赠奖活动 2021 年 12 月 20 日 12:00 至 2022 年 2 月 3 日 11:59 举行。",
+   "Celebrating pachinko Neon Genesis Evangelion: Roar to the Future from 20 December 2021 and pachislot Soul Resonance from 23 January 2022, a prize campaign ran 12:00 on 20 December 2021 to 11:59 on 3 February 2022.",
+   "2021年12月20日導入パチンコ『新世紀エヴァンゲリオン～未来への咆哮～』と2022年1月23日導入予定パチスロ『新世紀エヴァンゲリオン～魂の共鳴～』の連続導入記念プレゼントキャンペーンを2021年12月20日12:00〜2022年2月3日11:59まで開催した。",
+   "2021년 12월 20일 도입 파칭코 『신세기 에반게리온~미래로의 포효~』와 2022년 1월 23일 도입 예정 파치슬롯 『신세기 에반게리온~영혼의 공명~』 연속 도입 기념 선물 캠페인을 2021년 12월 20일 12:00~2022년 2월 3일 11:59까지 개최했다.",
+   "Por el pachinko Neon Genesis Evangelion: Roar to the Future del 20 de diciembre de 2021 y el pachislot Soul Resonance del 23 de enero de 2022, campaña de premios del 20 de diciembre de 2021 a las 12:00 al 3 de febrero de 2022 a las 11:59.",
+   "Pour le pachinko Neon Genesis Evangelion : Roar to the Future du 20 décembre 2021 et le pachislot Soul Resonance du 23 janvier 2022, campagne de prix du 20 décembre 2021 à 12 h 00 au 3 février 2022 à 11 h 59."
   ],
   "p1": [
-   "日期／期間：2021-12-20",
-   "日期／期間：2021-12-20",
-   "日期／期间：2021-12-20",
-   "Date / Period: 2021-12-20",
-   "日付・期間：2021-12-20",
-   "날짜·기간：2021-12-20",
-   "Fecha / periodo: 2021-12-20",
-   "Date / période: 2021-12-20"
+   "活動：2021-12-20 12:00–2022-02-03 11:59",
+   "活動：2021-12-20 12:00–2022-02-03 11:59",
+   "活动：2021-12-20 12:00–2022-02-03 11:59",
+   "Campaign: 20 Dec 2021 12:00-3 Feb 2022 11:59",
+   "キャンペーン：2021-12-20 12:00〜2022-02-03 11:59",
+   "캠페인: 2021-12-20 12:00~2022-02-03 11:59",
+   "Campaña: 20 dic 2021-3 feb 2022",
+   "Campagne : 20 déc. 2021-3 févr. 2022"
+  ],
+  "p2": [
+   "追蹤 @netpachi 並轉推參加",
+   "追蹤 @netpachi 並轉推參加",
+   "追踪 @netpachi 并转推参加",
+   "Follow @netpachi and retweet to enter",
+   "@netpachiフォロー＆RTで参加",
+   "@netpachi 팔로우＆RT로 참가",
+   "Seguir @netpachi y retuitear",
+   "Suivre @netpachi et retweeter"
+  ],
+  "gal1": [
+   "第 1 彈：每日 10 名贏 500 日圓 QUO 卡，全 28 種",
+   "第 1 彈：每日 10 名贏 500 日圓 QUO 卡，全 28 種",
+   "第 1 弹：每日 10 名赢 500 日元 QUO 卡，全 28 种",
+   "Round 1: ten daily ¥500 QUO card winners, 28 designs",
+   "第壱弾：毎日10名に500円分QUOカード、全28種",
+   "제1탄: 매일 10명 500엔 QUO 카드, 전 28종",
+   "Ronda 1: diez tarjetas QUO de 500 yenes al día, 28 diseños",
+   "Manche 1 : dix cartes QUO de 500 yens par jour, 28 modèles"
+  ],
+  "gal2": [
+   "第 2 彈：每日 6 名贏原創 EVA 達摩",
+   "第 2 彈：每日 6 名贏原創 EVA 達摩",
+   "第 2 弹：每日 6 名赢原创 EVA 达摩",
+   "Round 2: six daily original EVA daruma winners",
+   "第弐弾：毎日6名にオリジナルエヴァだるま",
+   "제2탄: 매일 6명 오리지널 EVA 다루마",
+   "Ronda 2: seis daruma EVA originales al día",
+   "Manche 2 : six daruma EVA originaux par jour"
+  ],
+  "gal3": [
+   "第 3 彈：每日 20 名贏 500 日圓原創 QUO 卡",
+   "第 3 彈：每日 20 名贏 500 日圓原創 QUO 卡",
+   "第 3 弹：每日 20 名赢 500 日元原创 QUO 卡",
+   "Round 3: twenty daily ¥500 original QUO card winners",
+   "第参弾：毎日20名に500円分オリジナルQUOカード",
+   "제3탄: 매일 20명 500엔 오리지널 QUO 카드",
+   "Ronda 3: veinte tarjetas QUO originales de 500 yenes al día",
+   "Manche 3 : vingt cartes QUO originales de 500 yens par jour"
+  ],
+  "gal4": [
+   "第 4 彈：每日 3 名贏原創 PenPen 土鍋",
+   "第 4 彈：每日 3 名贏原創 PenPen 土鍋",
+   "第 4 弹：每日 3 名赢原创 PenPen 土锅",
+   "Round 4: three daily original PenPen earthen pot winners",
+   "第四弾：毎日3名にオリジナルペンペン土鍋",
+   "제4탄: 매일 3명 오리지널 펜펜 토기 냄비",
+   "Ronda 4: tres ollas PenPen originales al día",
+   "Manche 4 : trois marmites PenPen originales par jour"
+  ],
+  "gal5": [
+   "最終機會獎品與參加條件圖",
+   "最終機會獎品與參加條件圖",
+   "最终机会奖品与参加条件图",
+   "Final Chance prizes and entry conditions chart",
+   "ファイナルチャンス賞品・参加条件図",
+   "파이널 찬스 상품·참가 조건 도표",
+   "Premios y condiciones Final Chance",
+   "Prix et conditions Final Chance"
   ]
- }
+ },
+ "images": [
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5e9d8bf21649c86329aae688d70a78c4.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c9478d763d69c86fd91e90d56f7c41cd.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fea1800830fd92df9eec68c88695fb0d.webp",
+   "altKey": "gal3"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-47b547396ea4441c8f743ac16f7d1488.webp",
+   "altKey": "gal4"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7b81bb4e20e146de50c0c3983b51b63c.webp",
+   "altKey": "gal5"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 6,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-22",
+ "related": [
+  "collab:gm178"
+ ]
 }

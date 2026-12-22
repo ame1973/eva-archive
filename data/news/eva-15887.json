@@ -1,83 +1,229 @@
 {
- "id": "eva-15887",
- "publishedAt": "2021-12-21",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/15887",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-12-21"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA STORE LIMITED@Malera岐阜大受歡迎，2022年1月14日起再次舉行 EVA STORE LIMITED Returns to Malera Gifu from 14 January 2022 EVA STORE LIMITED@モレラ岐阜、好評につき2022年1月14日より再開催決定|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/15887",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 12 月 21 日",
-   "2021 年 12 月 21 日",
-   "2021 年 12 月 21 日",
-   "21 Dec 2021",
-   "2021年12月21日",
-   "2021년 12월 21일",
-   "21 dic 2021",
-   "21 déc. 2021"
+  "id": "eva-15887",
+  "publishedAt": "2021-12-21",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2022-01-14",
+    "end": "2022-01-23"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/15887",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-12-21"
+    }
   ],
-  "t": [
-   "EVA STORE LIMITED@Malera岐阜大受歡迎，2022年1月14日起再次舉行",
-   "EVA STORE LIMITED@Malera岐阜大受歡迎，2022年1月14日起再次舉行",
-   "EVA STORE LIMITED@Malera岐阜大受欢迎，2022年1月14日起再次举行",
-   "EVA STORE LIMITED Returns to Malera Gifu from 14 January 2022",
-   "EVA STORE LIMITED@モレラ岐阜、好評につき2022年1月14日より再開催決定",
-   "EVA STORE LIMITED@모레라 기후, 호평으로 2022년 1월 14일부터 재개최 결정",
-   "EVA STORE LIMITED vuelve a Malera Gifu desde el 14 de enero de 2022",
-   "EVA STORE LIMITED de retour au Malera Gifu dès le 14 janvier 2022"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVA STORE LIMITED於2022年1月14至23日在岐阜縣Malera岐阜1樓Rose Plaza再次舉行，備有先行商品及與上次不同的購買者特典。",
-   "EVA STORE LIMITED於2022年1月14至23日喺岐阜縣Malera岐阜1樓Rose Plaza再次舉行，備有先行商品及同上次不同嘅購買者特典。",
-   "EVA STORE LIMITED于2022年1月14至23日在岐阜县Malera岐阜1楼Rose Plaza再次举行，备有先行商品及与上次不同的购买者特典。",
-   "EVA STORE LIMITED returned 14–23 January 2022 to Malera Gifu 1F Rose Plaza, with advance items and new buyer bonuses.",
-   "EVA STORE LIMITEDが2022年1月14日から23日まで岐阜県モレラ岐阜1階ローズプラザで再開催され、先行商品や前回と違う購入者特典を用意。",
-   "EVA STORE LIMITED가 2022년 1월 14일부터 23일까지 기후현 모레라 기후 1층 로즈 플라자에서 재개최되어 선행 상품과 이전과 다른 구매자 특전을 마련했다.",
-   "EVA STORE LIMITED volvió del 14 al 23 de enero de 2022 a Malera Gifu, con artículos anticipados y nuevos bonus.",
-   "EVA STORE LIMITED revenait du 14 au 23 janvier 2022 au Malera Gifu, avec articles en avant-première et nouveaux bonus."
+  "search": "EVA STORE LIMITED モレラ岐阜 Malera Gifu 岐阜 本巣市 白色駕駛服 白プラグスーツ 明日香 真理 Epos Card |cat.news",
+  "image": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-ba70b3f43995195a5c9245dcc80350bc.webp",
+  "link": "https://www.eva-info.jp/15887",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 12 月 21 日",
+      "2021 年 12 月 21 日",
+      "2021 年 12 月 21 日",
+      "21 Dec 2021",
+      "2021年12月21日",
+      "2021년 12월 21일",
+      "21 dic 2021",
+      "21 déc. 2021"
+    ],
+    "t": [
+      "EVA STORE LIMITED@Malera 岐阜 2022 年 1 月 14 至 23 日再次舉行",
+      "EVA STORE LIMITED@Malera 岐阜 2022 年 1 月 14 至 23 日再次舉行",
+      "EVA STORE LIMITED@Malera 岐阜 2022 年 1 月 14 至 23 日再次举行",
+      "EVA STORE LIMITED Returns to Malera Gifu 14-23 January 2022",
+      "EVA STORE LIMITED@モレラ岐阜、2022年1月14日より再開催",
+      "EVA STORE LIMITED@모레라 기후, 2022년 1월 14일부터 재개최",
+      "EVA STORE LIMITED vuelve a Malera Gifu del 14 al 23 de enero de 2022",
+      "EVA STORE LIMITED de retour au Malera Gifu du 14 au 23 janvier 2022"
+    ],
+    "short": [
+      "EVA STORE LIMITED 於 2022 年 1 月 14 日（星期五）至 23 日（星期日）在岐阜縣 Malera 岐阜 1 樓 Rose Plaza 再次舉行，10:00–18:00，備有先行商品及與上次不同的購買者特典。",
+      "EVA STORE LIMITED 於 2022 年 1 月 14 日（星期五）至 23 日（星期日）在岐阜縣 Malera 岐阜 1 樓 Rose Plaza 再次舉行，10:00–18:00，備有先行商品及與上次不同的購買者特典。",
+      "EVA STORE LIMITED 于 2022 年 1 月 14 日（星期五）至 23 日（星期日）在岐阜县 Malera 岐阜 1 楼 Rose Plaza 再次举行，10:00–18:00，备有先行商品及与上次不同的购买者特典。",
+      "EVA STORE LIMITED returned 14-23 January 2022 (Friday-Sunday) to Malera Gifu 1F Rose Plaza, Gifu, 10:00-18:00, with advance items and buyer bonuses different from the previous run.",
+      "EVA STORE LIMITEDが2022年1月14日（金）から23日（日）まで岐阜県モレラ岐阜1階ローズプラザで再開催され、10:00〜18:00、先行商品や前回と違う購入者特典を用意した。",
+      "EVA STORE LIMITED가 2022년 1월 14일(금)부터 23일(일)까지 기후현 모레라 기후 1층 로즈 플라자에서 재개최되어 10:00~18:00, 선행 상품과 이전과 다른 구매자 특전을 마련했다.",
+      "EVA STORE LIMITED volvió del viernes 14 al domingo 23 de enero de 2022 a Malera Gifu 1F Rose Plaza, Gifu, 10:00-18:00, con artículos anticipados y bonus distintos de la vez anterior.",
+      "EVA STORE LIMITED revenait du vendredi 14 au dimanche 23 janvier 2022 au Malera Gifu 1F Rose Plaza, Gifu, 10 h 00-18 h 00, avec articles en avant-première et bonus différents de la fois précédente."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 於 2021 年 12 月 21 日公布：EVA STORE LIMITED 因大受歡迎，於 2022 年 1 月 14 日（星期五）至 1 月 23 日（星期日）在岐阜縣 Malera 岐阜（モレラ岐阜）1 樓 Rose Plaza 再次舉行，地址〒501-0497 岐阜縣本巣市三橋 1100，電話 053-320-5811，營業時間 10:00–18:00。備有 LIMITED 先行商品及與上次不同的購買者限定特典。</p><h4>詳情</h4><p>先行商品使用明日香與真理穿白色駕駛服（腕組）插圖，該插圖亦用於 Epos Card 新卡面；商品於至 2022 年 1 月舉行的 Epos Card 新卡面紀念 EVA STORE LIMITED（限全國 Marui 會場）及 Marui 網店先行販售，2022 年 1 月以後亦於 EVANGELION STORE TOKYO-01 及網店販售。透明文件夾 440 日圓、明信片 220 日圓、亞克力立牌 1,650 日圓、掛畫 1,650 日圓、襟章 440 日圓，均含稅。會場限定特典：期間消費滿 1,000 日圓含稅，每次結帳隨機贈原創明信片（全 2 種，圖示特典 A 明日香＆零、特典 B 初號機）1 張。圖片為示意，數量有限。</p>",
+      "<h4>概要</h4><p>EVA INFO 於 2021 年 12 月 21 日公布：EVA STORE LIMITED 因大受歡迎，於 2022 年 1 月 14 日（星期五）至 1 月 23 日（星期日）在岐阜縣 Malera 岐阜（モレラ岐阜）1 樓 Rose Plaza 再次舉行，地址〒501-0497 岐阜縣本巣市三橋 1100，電話 053-320-5811，營業時間 10:00–18:00。備有 LIMITED 先行商品及與上次不同的購買者限定特典。</p><h4>詳情</h4><p>先行商品使用明日香與真理穿白色駕駛服（腕組）插圖，該插圖亦用於 Epos Card 新卡面；商品於至 2022 年 1 月舉行的 Epos Card 新卡面紀念 EVA STORE LIMITED（限全國 Marui 會場）及 Marui 網店先行販售，2022 年 1 月以後亦於 EVANGELION STORE TOKYO-01 及網店販售。透明文件夾 440 日圓、明信片 220 日圓、亞克力立牌 1,650 日圓、掛畫 1,650 日圓、襟章 440 日圓，均含稅。會場限定特典：期間消費滿 1,000 日圓含稅，每次結帳隨機贈原創明信片（全 2 種，圖示特典 A 明日香＆零、特典 B 初號機）1 張。圖片為示意，數量有限。</p>",
+      "<h4>概要</h4><p>EVA INFO 于 2021 年 12 月 21 日公布：EVA STORE LIMITED 因大受欢迎，于 2022 年 1 月 14 日（星期五）至 1 月 23 日（星期日）在岐阜县 Malera 岐阜（モレラ岐阜）1 楼 Rose Plaza 再次举行，地址〒501-0497 岐阜县本巣市三桥 1100，电话 053-320-5811，营业时间 10:00–18:00。备有 LIMITED 先行商品及与上次不同的购买者限定特典。</p><h4>详情</h4><p>先行商品使用明日香与真理穿白色驾驶服（腕组）插图，该插图亦用于 Epos Card 新卡面；商品于至 2022 年 1 月举行的 Epos Card 新卡面纪念 EVA STORE LIMITED（限全国 Marui 会场）及 Marui 网店先行贩售，2022 年 1 月以后亦于 EVANGELION STORE TOKYO-01 及网店贩售。透明文件夹 440 日元、明信片 220 日元、亚克力立牌 1,650 日元、挂画 1,650 日元、襟章 440 日元，均含税。会场限定特典：期间消费满 1,000 日元含税，每次结帐随机赠原创明信片（全 2 种，图示特典 A 明日香＆零、特典 B 初号机）1 张。图片为示意，数量有限。</p>",
+      "<h4>Overview</h4><p>EVA INFO announced on 21 December 2021 that EVA STORE LIMITED would return by popular demand from Friday 14 to Sunday 23 January 2022 at Malera Gifu 1F Rose Plaza, 1100 Mitsuhashi, Motosu, Gifu 501-0497, phone 053-320-5811, 10:00-18:00, with LIMITED advance items and buyer bonuses different from the previous run.</p><h4>Details</h4><p>Advance goods used Asuka and Mari in white plugsuits (arms crossed), also used on the new Epos Card design; sold in advance at Epos Card debut EVA STORE LIMITED venues (Marui venues nationwide) through January 2022 and Marui online, then at EVANGELION STORE TOKYO-01 and online from January 2022. Clear file ¥440, postcard ¥220, acrylic stand ¥1,650, tapestry ¥1,650, badge ¥440, tax included. Venue bonus: one random original postcard (two designs, A Asuka/Rei and B Unit-01 shown) per ¥1,000+ tax-included purchase per transaction. Images were samples, quantities limited.</p>",
+      "<h4>概要</h4><p>2021年12月21日発表。EVA STORE LIMITED@モレラ岐阜が大好評につき2022年1月14日（金）〜23日（日）に岐阜県モレラ岐阜1階ローズプラザ（〒501-0497 岐阜県本巣市三橋1100、電話053-320-5811、10:00〜18:00）で再開催され、LIMITED先行商品や前回と違う購入者限定特典を用意した。</p><h4>詳細</h4><p>先行商品は白いプラグスーツのアスカ＆マリ（腕組）イラスト使用で、エポスカード新券面にも使用。2022年1月まで開催のエポスカード新券面デビュー記念EVA STORE LIMITED（全国マルイ会場に限る）とマルイのネット通販で先行販売され、2022年1月以降はEVANGELION STORE TOKYO-01・オンラインでも販売。クリアファイル440円、ポストカード220円、アクリルスタンド1,650円、タペストリー1,650円、缶バッジ440円、いずれも税込。会場限定特典は税込1,000円以上購入で1会計につきオリジナルポストカード（全2種、特典Aアスカ＆レイ・特典B初号機）ランダム1枚。画像はイメージ、数量限定。</p>",
+      "<h4>개요</h4><p>2021년 12월 21일 발표. EVA STORE LIMITED@모레라 기후가 호평으로 2022년 1월 14일(금)~23일(일) 기후현 모레라 기후 1층 로즈 플라자(〒501-0497 기후현 모토스시 미쓰하시 1100, 전화 053-320-5811, 10:00~18:00)에서 재개최되어 LIMITED 선행 상품과 이전과 다른 구매자 한정 특전을 마련했다.</p><h4>상세</h4><p>선행 상품은 흰 플러그슈트의 아스카＆마리(팔짱) 일러스트 사용으로 에포스카드 새 디자인에도 사용됐다. 2022년 1월까지 개최된 에포스카드 새 디자인 데뷔 기념 EVA STORE LIMITED(전국 마루이 회장 한정)와 마루이 온라인에서 선행 판매됐고, 2022년 1월 이후 EVANGELION STORE TOKYO-01·온라인에서도 판매됐다. 클리어 파일 440엔, 엽서 220엔, 아크릴 스탠드 1,650엔, 태피스트리 1,650엔, 캔배지 440엔, 모두 세금 포함. 회장 한정 특전은 세금 포함 1,000엔 이상 구매 시 1회 결제당 오리지널 엽서(전 2종, 특전 A 아스카＆레이·특전 B 초호기) 랜덤 1장. 이미지는 샘플, 수량 한정.</p>",
+      "<h4>Resumen</h4><p>Anunciado el 21 de diciembre de 2021: EVA STORE LIMITED volvió por su popularidad del viernes 14 al domingo 23 de enero de 2022 a Malera Gifu 1F Rose Plaza, 1100 Mitsuhashi, Motosu, Gifu 501-0497, teléfono 053-320-5811, 10:00-18:00, con artículos anticipados LIMITED y bonus distintos de la vez anterior.</p><h4>Detalles</h4><p>Los artículos anticipados usaban a Asuka y Mari con plugsuits blancos (brazos cruzados), también en el nuevo diseño de Epos Card; venta anticipada en sedes EVA STORE LIMITED del debut Epos Card (sedes Marui de todo Japón) hasta enero de 2022 y Marui en línea, luego en EVANGELION STORE TOKYO-01 y en línea desde enero de 2022. Carpeta transparente 440 yenes, postal 220, soporte acrílico 1.650, tapiz 1.650, insignia 440, impuestos incluidos. Bonus: una postal original aleatoria (dos diseños, A Asuka/Rei y B Unidad-01) por compra de 1.000 yenes o más por transacción. Imágenes de muestra, cantidades limitadas.</p>",
+      "<h4>Aperçu</h4><p>Annoncé le 21 décembre 2021 : EVA STORE LIMITED revenait, fort de son succès, du vendredi 14 au dimanche 23 janvier 2022 au Malera Gifu 1F Rose Plaza, 1100 Mitsuhashi, Motosu, Gifu 501-0497, téléphone 053-320-5811, 10 h 00-18 h 00, avec articles en avant-première LIMITED et bonus différents de la fois précédente.</p><h4>Détails</h4><p>Les articles anticipés utilisaient Asuka et Mari en plugsuits blancs (bras croisés), aussi sur le nouveau design Epos Card ; vente anticipée dans les lieux EVA STORE LIMITED du lancement Epos Card (lieux Marui dans tout le Japon) jusqu'en janvier 2022 et Marui en ligne, puis chez EVANGELION STORE TOKYO-01 et en ligne dès janvier 2022. Chemise transparente 440 yens, carte postale 220, support acrylique 1 650, tapisserie 1 650, badge 440, taxes incluses. Bonus : une carte postale originale aléatoire (deux modèles, A Asuka/Rei et B Unité-01) par achat de 1 000 yens ou plus par transaction. Images d'échantillon, quantités limitées.</p>"
+    ],
+    "d": [
+      "EVA STORE LIMITED 於 2022 年 1 月 14 日（星期五）至 23 日（星期日）在岐阜縣 Malera 岐阜 1 樓 Rose Plaza 再次舉行，10:00–18:00，備有先行商品及與上次不同的購買者特典。",
+      "EVA STORE LIMITED 於 2022 年 1 月 14 日（星期五）至 23 日（星期日）在岐阜縣 Malera 岐阜 1 樓 Rose Plaza 再次舉行，10:00–18:00，備有先行商品及與上次不同的購買者特典。",
+      "EVA STORE LIMITED 于 2022 年 1 月 14 日（星期五）至 23 日（星期日）在岐阜县 Malera 岐阜 1 楼 Rose Plaza 再次举行，10:00–18:00，备有先行商品及与上次不同的购买者特典。",
+      "EVA STORE LIMITED returned 14-23 January 2022 (Friday-Sunday) to Malera Gifu 1F Rose Plaza, Gifu, 10:00-18:00, with advance items and buyer bonuses different from the previous run.",
+      "EVA STORE LIMITEDが2022年1月14日（金）から23日（日）まで岐阜県モレラ岐阜1階ローズプラザで再開催され、10:00〜18:00、先行商品や前回と違う購入者特典を用意した。",
+      "EVA STORE LIMITED가 2022년 1월 14일(금)부터 23일(일)까지 기후현 모레라 기후 1층 로즈 플라자에서 재개최되어 10:00~18:00, 선행 상품과 이전과 다른 구매자 특전을 마련했다.",
+      "EVA STORE LIMITED volvió del viernes 14 al domingo 23 de enero de 2022 a Malera Gifu 1F Rose Plaza, Gifu, 10:00-18:00, con artículos anticipados y bonus distintos de la vez anterior.",
+      "EVA STORE LIMITED revenait du vendredi 14 au dimanche 23 janvier 2022 au Malera Gifu 1F Rose Plaza, Gifu, 10 h 00-18 h 00, avec articles en avant-première et bonus différents de la fois précédente."
+    ],
+    "p1": [
+      "期間：2022-01-14–2022-01-23 10:00–18:00",
+      "期間：2022-01-14–2022-01-23 10:00–18:00",
+      "期间：2022-01-14–2022-01-23 10:00–18:00",
+      "Period: 14-23 Jan 2022, 10:00-18:00",
+      "期間：2022-01-14〜2022-01-23 10:00〜18:00",
+      "기간: 2022-01-14~2022-01-23 10:00~18:00",
+      "Periodo: 14-23 ene 2022, 10:00-18:00",
+      "Période : 14-23 janv. 2022, 10 h 00-18 h 00"
+    ],
+    "p2": [
+      "Malera 岐阜 1 樓 Rose Plaza",
+      "Malera 岐阜 1 樓 Rose Plaza",
+      "Malera 岐阜 1 楼 Rose Plaza",
+      "Malera Gifu 1F Rose Plaza",
+      "モレラ岐阜1階ローズプラザ",
+      "모레라 기후 1층 로즈 플라자",
+      "Malera Gifu 1F Rose Plaza",
+      "Malera Gifu 1F Rose Plaza"
+    ],
+    "gal1": [
+      "EVA STORE LIMITED@Malera 岐阜標誌",
+      "EVA STORE LIMITED@Malera 岐阜標誌",
+      "EVA STORE LIMITED@Malera 岐阜标志",
+      "EVA STORE LIMITED at Malera Gifu logo",
+      "EVA STORE LIMITED@モレラ岐阜ロゴ",
+      "EVA STORE LIMITED@모레라 기후 로고",
+      "Logo EVA STORE LIMITED Malera Gifu",
+      "Logo EVA STORE LIMITED Malera Gifu"
+    ],
+    "gal2": [
+      "白色駕駛服明日香＆真理透明文件夾正背面",
+      "白色駕駛服明日香＆真理透明文件夾正背面",
+      "白色驾驶服明日香＆真理透明文件夹正背面",
+      "White plugsuit Asuka and Mari clear file front and back",
+      "白プラグスーツアスカ＆マリ クリアファイル表裏",
+      "흰 플러그슈트 아스카＆마리 클리어 파일 앞뒷면",
+      "Carpeta transparente Asuka y Mari plugsuits blancos",
+      "Chemise transparente Asuka et Mari plugsuits blancs"
+    ],
+    "gal3": [
+      "白色駕駛服明日香＆真理明信片正背面",
+      "白色駕駛服明日香＆真理明信片正背面",
+      "白色驾驶服明日香＆真理明信片正背面",
+      "White plugsuit Asuka and Mari postcard front and back",
+      "白プラグスーツアスカ＆マリ ポストカード表裏",
+      "흰 플러그슈트 아스카＆마리 엽서 앞뒷면",
+      "Postal Asuka y Mari plugsuits blancos",
+      "Carte postale Asuka et Mari plugsuits blancs"
+    ],
+    "gal4": [
+      "白色駕駛服明日香＆真理亞克力立牌",
+      "白色駕駛服明日香＆真理亞克力立牌",
+      "白色驾驶服明日香＆真理亚克力立牌",
+      "White plugsuit Asuka and Mari acrylic stand",
+      "白プラグスーツアスカ＆マリ アクリルスタンド",
+      "흰 플러그슈트 아스카＆마리 아크릴 스탠드",
+      "Soporte acrílico Asuka y Mari plugsuits blancos",
+      "Support acrylique Asuka et Mari plugsuits blancs"
+    ],
+    "gal5": [
+      "白色駕駛服明日香＆真理掛畫",
+      "白色駕駛服明日香＆真理掛畫",
+      "白色驾驶服明日香＆真理挂画",
+      "White plugsuit Asuka and Mari tapestry",
+      "白プラグスーツアスカ＆マリ タペストリー",
+      "흰 플러그슈트 아스카＆마리 태피스트리",
+      "Tapiz Asuka y Mari plugsuits blancos",
+      "Tapisserie Asuka et Mari plugsuits blancs"
+    ],
+    "gal6": [
+      "白色駕駛服明日香＆真理襟章",
+      "白色駕駛服明日香＆真理襟章",
+      "白色驾驶服明日香＆真理襟章",
+      "White plugsuit Asuka and Mari badge",
+      "白プラグスーツアスカ＆マリ 缶バッジ",
+      "흰 플러그슈트 아스카＆마리 캔배지",
+      "Insignia Asuka y Mari plugsuits blancos",
+      "Badge Asuka et Mari plugsuits blancs"
+    ],
+    "gal7": [
+      "會場特典 A 明信片：明日香＆零正背面",
+      "會場特典 A 明信片：明日香＆零正背面",
+      "会场特典 A 明信片：明日香＆零正背面",
+      "Venue bonus A postcard: Asuka and Rei front and back",
+      "会場特典Aポストカード：アスカ＆レイ表裏",
+      "회장 특전 A 엽서: 아스카＆레이 앞뒷면",
+      "Postal bonus A: Asuka y Rei",
+      "Carte postale bonus A : Asuka et Rei"
+    ],
+    "gal8": [
+      "會場特典 B 明信片：初號機正背面",
+      "會場特典 B 明信片：初號機正背面",
+      "会场特典 B 明信片：初号机正背面",
+      "Venue bonus B postcard: Unit-01 front and back",
+      "会場特典Bポストカード：初号機表裏",
+      "회장 특전 B 엽서: 초호기 앞뒷면",
+      "Postal bonus B: Unidad-01",
+      "Carte postale bonus B : Unité-01"
+    ]
+  },
+  "related": [
+    "collab:t303"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA STORE LIMITED於2022年1月14至23日在岐阜縣Malera岐阜1樓Rose Plaza再次舉行，備有先行商品及與上次不同的購買者特典。</p><h4>詳情</h4><p>先行商品使用明日香與真理穿白色駕駛服的插圖，包括透明文件夾440日圓、明信片220日圓、亞克力立牌及掛畫各1,650日圓、襟章440日圓；消費滿1,000日圓隨機贈原創明信片1張（共2種）。</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED於2022年1月14至23日喺岐阜縣Malera岐阜1樓Rose Plaza再次舉行，備有先行商品及同上次不同嘅購買者特典。</p><h4>詳情</h4><p>先行商品使用明日香同真理穿白色駕駛服嘅插圖，包括透明文件夾440日圓、明信片220日圓、亞克力立牌及掛畫各1,650日圓、襟章440日圓；消費滿1,000日圓隨機贈原創明信片1張（共2種）。</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED于2022年1月14至23日在岐阜县Malera岐阜1楼Rose Plaza再次举行，备有先行商品及与上次不同的购买者特典。</p><h4>详情</h4><p>先行商品使用明日香与真理穿白色驾驶服的插图，包括透明文件夹440日圆、明信片220日圆、亚克力立牌及挂画各1,650日圆、襟章440日圆；消费满1,000日圆随机赠原创明信片1张（共2种）。</p>",
-   "<h4>Overview</h4><p>EVA STORE LIMITED returned 14–23 January 2022 to Malera Gifu 1F Rose Plaza, with advance items and new buyer bonuses.</p><h4>Details</h4><p>Advance goods used Asuka and Mari in white plugsuits: clear file ¥440, postcard ¥220, acrylic stand and tapestry ¥1,650 each, badge ¥440; one random original postcard per ¥1,000+ purchase.</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITEDが2022年1月14日から23日まで岐阜県モレラ岐阜1階ローズプラザで再開催され、先行商品や前回と違う購入者特典を用意。</p><h4>詳細</h4><p>先行商品は白いプラグスーツのアスカ＆マリイラストで、クリアファイル440円・ポストカード220円・アクリルスタンドとタペストリー各1,650円・缶バッジ440円。1,000円以上でオリジナルポストカード全2種からランダム1枚をプレゼント。</p>",
-   "<h4>개요</h4><p>EVA STORE LIMITED가 2022년 1월 14일부터 23일까지 기후현 모레라 기후 1층 로즈 플라자에서 재개최되어 선행 상품과 이전과 다른 구매자 특전을 마련했다.</p><h4>상세</h4><p>선행 상품은 흰 플러그슈트 아스카&마리 일러스트로 클리어 파일 440엔·엽서 220엔·아크릴 스탠드와 태피스트리 각 1,650엔·캔 배지 440엔. 1,000엔 이상 구매 시 오리지널 엽서 전 2종 중 무작위 1장을 증정했다.</p>",
-   "<h4>Resumen</h4><p>EVA STORE LIMITED volvió del 14 al 23 de enero de 2022 a Malera Gifu, con artículos anticipados y nuevos bonus.</p><h4>Detalles</h4><p>Artículos con Asuka y Mari en plugsuits blancos: carpeta 440 yenes, postal 220, acrílico y tapiz 1.650, chapa 440; postal aleatoria desde 1.000 yenes.</p>",
-   "<h4>Aperçu</h4><p>EVA STORE LIMITED revenait du 14 au 23 janvier 2022 au Malera Gifu, avec articles en avant-première et nouveaux bonus.</p><h4>Détails</h4><p>Articles avec Asuka et Mari en combinaisons blanches : pochette 440 yens, carte 220, acrylique et tapisserie 1 650, badge 440 ; carte aléatoire dès 1 000 yens.</p>"
+  "eventVenue": {
+    "name": "モレラ岐阜 1階 ローズプラザ (Malera Gifu 1F Rose Plaza)",
+    "streetAddress": "三橋1100",
+    "addressLocality": "本巣市, 岐阜県",
+    "postalCode": "501-0497",
+    "addressCountry": "JP",
+    "organizer": {
+      "name": "EVANGELION STORE",
+      "url": "https://www.evastore2.jp/"
+    }
+  },
+  "images": [
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1b53eedd9f505003049b2f80951b7288.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4a83f6b671acac0e7380e22bae862335.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8c052116efa93506e3a214fbcb5f9287.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bc39e5a9e248a118381fd39b03465415.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a23de699cfcf2356f59e0fc6736819a5.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b5f5ce39806013ef042462eaa70b2056.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-68521e027c1bb1e882bc5241a866e9ca.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f5f8128739101b2f09da877bcf6ffa93.webp",
+      "altKey": "gal8"
+    }
   ],
-  "d": [
-   "EVA STORE LIMITED於2022年1月14至23日在岐阜縣Malera岐阜1樓Rose Plaza再次舉行，備有先行商品及與上次不同的購買者特典。",
-   "EVA STORE LIMITED於2022年1月14至23日喺岐阜縣Malera岐阜1樓Rose Plaza再次舉行，備有先行商品及同上次不同嘅購買者特典。",
-   "EVA STORE LIMITED于2022年1月14至23日在岐阜县Malera岐阜1楼Rose Plaza再次举行，备有先行商品及与上次不同的购买者特典。",
-   "EVA STORE LIMITED returned 14–23 January 2022 to Malera Gifu 1F Rose Plaza, with advance items and new buyer bonuses.",
-   "EVA STORE LIMITEDが2022年1月14日から23日まで岐阜県モレラ岐阜1階ローズプラザで再開催され、先行商品や前回と違う購入者特典を用意。",
-   "EVA STORE LIMITED가 2022년 1월 14일부터 23일까지 기후현 모레라 기후 1층 로즈 플라자에서 재개최되어 선행 상품과 이전과 다른 구매자 특전을 마련했다.",
-   "EVA STORE LIMITED volvió del 14 al 23 de enero de 2022 a Malera Gifu, con artículos anticipados y nuevos bonus.",
-   "EVA STORE LIMITED revenait du 14 au 23 janvier 2022 au Malera Gifu, avec articles en avant-première et nouveaux bonus."
-  ],
-  "p1": [
-   "日期／期間：2021-12-21",
-   "日期／期間：2021-12-21",
-   "日期／期间：2021-12-21",
-   "Date / Period: 2021-12-21",
-   "日付・期間：2021-12-21",
-   "날짜·기간：2021-12-21",
-   "Fecha / periodo: 2021-12-21",
-   "Date / période: 2021-12-21"
-  ]
- }
+  "coverage": {
+    "sourceImages": 9,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-22"
 }

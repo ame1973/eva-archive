@@ -1,83 +1,153 @@
 {
- "id": "eva-16044",
- "publishedAt": "2022-01-21",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/16044",
-   "label": "EVA INFO JP",
-   "publishedAt": "2022-01-21"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA STORE LIMITED＠Amu Plaza Oita 舉行決定 EVA STORE LIMITED Announced for Amu Plaza Oita EVA STORE LIMITED＠アミュプラザおおいた開催決定|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/16044",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2022 年 1 月 21 日",
-   "2022 年 1 月 21 日",
-   "2022 年 1 月 21 日",
-   "21 Jan 2022",
-   "2022年1月21日",
-   "2022년 1월 21일",
-   "21 ene 2022",
-   "21 janv. 2022"
+  "id": "eva-16044",
+  "publishedAt": "2022-01-21",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2022-02-04",
+    "end": "2022-02-20"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/16044",
+      "label": "EVA INFO JP",
+      "publishedAt": "2022-01-21"
+    }
   ],
-  "t": [
-   "EVA STORE LIMITED＠Amu Plaza Oita 舉行決定",
-   "EVA STORE LIMITED＠Amu Plaza Oita 舉行決定",
-   "EVA STORE LIMITED＠Amu Plaza Oita 举行决定",
-   "EVA STORE LIMITED Announced for Amu Plaza Oita",
-   "EVA STORE LIMITED＠アミュプラザおおいた開催決定",
-   "EVA STORE LIMITED＠아뮤플라자 오이타 개최 결정",
-   "EVA STORE LIMITED en Amu Plaza Oita",
-   "EVA STORE LIMITED à Amu Plaza Oita"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVA STORE LIMITED 2 月 4 日至 20 日於大分 Amu Plaza 1 樓舉行，2 月 17 日休館。",
-   "EVA STORE LIMITED 2 月 4 日至 20 日於大分 Amu Plaza 1 樓舉行，2 月 17 日休館。",
-   "EVA STORE LIMITED 2 月 4 日至 20 日于大分 Amu Plaza 1 楼举行，2 月 17 日休馆。",
-   "EVA STORE LIMITED ran 4–20 Feb at Amu Plaza Oita (closed 17 Feb).",
-   "EVA STORE LIMITED＠アミュプラザおおいたを2月4日～20日に開催、2月17日は休館。",
-   "EVA STORE LIMITED가 2월 4일~20일 아뮤플라자 오이타에서 열렸고 17일은 휴관이었다.",
-   "EVA STORE LIMITED del 4 al 20 de febrero en Amu Plaza Oita (cerrado el 17).",
-   "EVA STORE LIMITED du 4 au 20 février à Amu Plaza Oita (fermé le 17)."
+  "search": "EVA STORE LIMITED アミュプラザおおいた Amu Plaza Oita 大分 タイムズスクエア ポストカード |cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e480e3f43a6657d86349f8562d463a8c.webp",
+  "link": "https://www.eva-info.jp/16044",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2022 年 1 月 21 日",
+      "2022 年 1 月 21 日",
+      "2022 年 1 月 21 日",
+      "21 Jan 2022",
+      "2022年1月21日",
+      "2022년 1월 21일",
+      "21 ene 2022",
+      "21 janv. 2022"
+    ],
+    "t": [
+      "EVA STORE LIMITED＠Amu Plaza Oita 舉行決定",
+      "EVA STORE LIMITED＠Amu Plaza Oita 舉行決定",
+      "EVA STORE LIMITED＠Amu Plaza Oita 举行决定",
+      "EVA STORE LIMITED Announced for Amu Plaza Oita",
+      "EVA STORE LIMITED＠アミュプラザおおいた開催決定",
+      "EVA STORE LIMITED＠아뮤플라자 오이타 개최 결정",
+      "EVA STORE LIMITED en Amu Plaza Oita",
+      "EVA STORE LIMITED à Amu Plaza Oita"
+    ],
+    "short": [
+      "EVA STORE LIMITED 2022 年 2 月 4 日至 20 日於大分 Amu Plaza 1 樓舉行（2 月 17 日休館），滿 1,000 日圓贈原創明信片。",
+      "EVA STORE LIMITED 2022 年 2 月 4 日至 20 日於大分 Amu Plaza 1 樓舉行（2 月 17 日休館），滿 1,000 日圓贈原創明信片。",
+      "EVA STORE LIMITED 2022 年 2 月 4 日至 20 日于大分 Amu Plaza 1 楼举行（2 月 17 日休馆），满 1,000 日圆赠原创明信片。",
+      "EVA STORE LIMITED ran 4–20 February 2022 at Amu Plaza Oita 1F (closed 17 February), with an original postcard for ¥1,000 purchases.",
+      "EVA STORE LIMITED＠アミュプラザおおいたを2022年2月4日～20日に開催（2月17日休館）。1,000円以上でオリジナルポストカード。",
+      "EVA STORE LIMITED가 2022년 2월 4일~20일 아뮤플라자 오이타 1층에서 열렸고(2월 17일 휴관) 1,000엔 이상 구매 시 오리지널 엽서를 증정했다.",
+      "EVA STORE LIMITED del 4 al 20 de febrero de 2022 en Amu Plaza Oita 1F (cerrado el 17), postal original desde 1.000 yenes.",
+      "EVA STORE LIMITED du 4 au 20 février 2022 à Amu Plaza Oita 1F (fermé le 17), carte postale originale dès 1 000 yens."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA STORE LIMITED＠Amu Plaza Oita（アミュプラザおおいた）於 2022 年 2 月 4 日（星期五）至 2 月 20 日（星期日）在大分縣 Amu Plaza Oita 1 樓 Times Square 舉行，2 月 17 日（星期四）為休館日。地址：〒870-0831 大分縣大分市要町 1-14；電話 097-513-2411。營業時間 10:00–20:00，最後一天至 18:00。</p><h4>詳情</h4><p>會場限定特典：期間內消費滿 1,000 日圓（含稅），每筆交易贈原創明信片全 2 款中隨機 1 張（A 款為麗與明日香、B 款為初號機，見圖）。圖片為示意，規格可能未經預告變更。</p>",
+      "<h4>概要</h4><p>EVA STORE LIMITED＠Amu Plaza Oita（アミュプラザおおいた）於 2022 年 2 月 4 日（星期五）至 2 月 20 日（星期日）在大分縣 Amu Plaza Oita 1 樓 Times Square 舉行，2 月 17 日（星期四）為休館日。地址：〒870-0831 大分縣大分市要町 1-14；電話 097-513-2411。營業時間 10:00–20:00，最後一天至 18:00。</p><h4>詳情</h4><p>會場限定特典：期間內消費滿 1,000 日圓（含稅），每筆交易贈原創明信片全 2 款中隨機 1 張（A 款為麗與明日香、B 款為初號機，見圖）。圖片為示意，規格可能未經預告變更。</p>",
+      "<h4>概要</h4><p>EVA STORE LIMITED＠Amu Plaza Oita（アミュプラザおおいた）于 2022 年 2 月 4 日（星期五）至 2 月 20 日（星期日）在大分县 Amu Plaza Oita 1 楼 Times Square 举行，2 月 17 日（星期四）为休馆日。地址：〒870-0831 大分县大分市要町 1-14；电话 097-513-2411。营业时间 10:00–20:00，最后一天至 18:00。</p><h4>详情</h4><p>会场限定特典：期间内消费满 1,000 日圆（含税），每笔交易赠原创明信片全 2 款中随机 1 张（A 款为丽与明日香、B 款为初号机，见图）。图片为示意，规格可能未经预告变更。</p>",
+      "<h4>Overview</h4><p>EVA STORE LIMITED at Amu Plaza Oita ran from Friday 4 to Sunday 20 February 2022 at Times Square, 1F Amu Plaza Oita, Oita, closed Thursday 17 February. Address: 1-14 Kaname-cho, Oita, Oita 870-0831; phone 097-513-2411. Hours 10:00–20:00, until 18:00 on the last day.</p><h4>Details</h4><p>Venue bonus: purchases of ¥1,000 or more including tax earned one original postcard at random from two designs per transaction (A: Rei and Asuka; B: Unit-01, as pictured). Images were illustrative and specifications could change without notice.</p>",
+      "<h4>概要</h4><p>EVA STORE LIMITED＠アミュプラザおおいたが2022年2月4日（金）～2月20日（日）にアミュプラザおおいた1階タイムズスクエアで開催された。2月17日（木）は休館日。住所〒870-0831大分県大分市要町1-14、電話097-513-2411、営業時間10:00～20:00、最終日は18:00まで。</p><h4>詳細</h4><p>会場限定特典として、期間中1,000円（税込）以上購入で1会計につきオリジナルポストカード全2種からランダム1枚をプレゼント（Aはレイとアスカ、Bは初号機）。画像はイメージで、仕様は予告なく変更の場合があった。</p>",
+      "<h4>개요</h4><p>EVA STORE LIMITED@아뮤플라자 오이타가 2022년 2월 4일 금요일부터 2월 20일 일요일까지 아뮤플라자 오이타 1층 타임스 스퀘어에서 열렸고 2월 17일 목요일은 휴관일이었다. 주소 〒870-0831 오이타현 오이타시 가나메초 1-14, 전화 097-513-2411, 영업시간 10:00~20:00, 마지막 날 18:00까지.</p><h4>상세</h4><p>회장 한정 특전으로 기간 중 1,000엔(세금 포함) 이상 구매 시 거래당 오리지널 엽서 전 2종 중 무작위 1장을 증정했다(A는 레이와 아스카, B는 초호기). 이미지는 예시이며 사양은 예고 없이 바뀔 수 있었다.</p>",
+      "<h4>Resumen</h4><p>EVA STORE LIMITED en Amu Plaza Oita se celebró del viernes 4 al domingo 20 de febrero de 2022 en Times Square, 1F Amu Plaza Oita, cerrado el jueves 17 de febrero. Dirección: 1-14 Kaname-cho, Oita, Oita 870-0831; teléfono 097-513-2411. Horario 10:00–20:00, hasta las 18:00 el último día.</p><h4>Detalles</h4><p>Regalo del recinto: compras de 1.000 yenes o más, impuestos incluidos, recibían una postal original al azar de dos diseños por transacción (A: Rei y Asuka; B: Unidad-01). Imágenes ilustrativas y especificaciones sujetas a cambio sin aviso.</p>",
+      "<h4>Aperçu</h4><p>EVA STORE LIMITED à Amu Plaza Oita s'est tenu du vendredi 4 au dimanche 20 février 2022 à Times Square, 1F Amu Plaza Oita, fermé le jeudi 17 février. Adresse : 1-14 Kaname-cho, Oita, Oita 870-0831 ; téléphone 097-513-2411. Horaires 10h00–20h00, jusqu'à 18h00 le dernier jour.</p><h4>Détails</h4><p>Bonus du lieu : dès 1 000 yens d'achat taxes comprises, une carte postale originale au hasard parmi deux modèles par transaction (A : Rei et Asuka ; B : Unité-01). Images illustratives, spécifications modifiables sans préavis.</p>"
+    ],
+    "d": [
+      "EVA STORE LIMITED 2 月 4 日至 20 日於大分 Amu Plaza 1 樓舉行，2 月 17 日休館。",
+      "EVA STORE LIMITED 2 月 4 日至 20 日於大分 Amu Plaza 1 樓舉行，2 月 17 日休館。",
+      "EVA STORE LIMITED 2 月 4 日至 20 日于大分 Amu Plaza 1 楼举行，2 月 17 日休馆。",
+      "EVA STORE LIMITED ran 4–20 Feb at Amu Plaza Oita (closed 17 Feb).",
+      "EVA STORE LIMITED＠アミュプラザおおいたを2月4日～20日に開催、2月17日は休館。",
+      "EVA STORE LIMITED가 2월 4일~20일 아뮤플라자 오이타에서 열렸고 17일은 휴관이었다.",
+      "EVA STORE LIMITED del 4 al 20 de febrero en Amu Plaza Oita (cerrado el 17).",
+      "EVA STORE LIMITED du 4 au 20 février à Amu Plaza Oita (fermé le 17)."
+    ],
+    "p1": [
+      "2022-02-04 至 02-20，2 月 17 日休館",
+      "2022-02-04 至 02-20，2 月 17 日休館",
+      "2022-02-04 至 02-20，2 月 17 日休馆",
+      "4–20 Feb 2022, closed 17 Feb",
+      "2022-02-04～20、2月17日休館",
+      "2022-02-04~20, 2월 17일 휴관",
+      "4–20 feb 2022, cerrado 17 feb",
+      "4–20 févr. 2022, fermé 17 févr."
+    ],
+    "p2": [
+      "Amu Plaza Oita 1 樓，10:00–20:00",
+      "Amu Plaza Oita 1 樓，10:00–20:00",
+      "Amu Plaza Oita 1 楼，10:00–20:00",
+      "Amu Plaza Oita 1F, 10:00–20:00",
+      "アミュプラザおおいた1階、10:00～20:00",
+      "아뮤플라자 오이타 1층, 10:00~20:00",
+      "Amu Plaza Oita 1F, 10:00–20:00",
+      "Amu Plaza Oita 1F, 10h00–20h00"
+    ],
+    "gal1": [
+      "EVA STORE LIMITED＠Amu Plaza Oita 標誌",
+      "EVA STORE LIMITED＠Amu Plaza Oita 標誌",
+      "EVA STORE LIMITED＠Amu Plaza Oita 标志",
+      "EVA STORE LIMITED Amu Plaza Oita logo",
+      "EVA STORE LIMITED＠アミュプラザおおいたロゴ",
+      "EVA STORE LIMITED@아뮤플라자 오이타 로고",
+      "Logotipo EVA STORE LIMITED Amu Plaza Oita",
+      "Logo EVA STORE LIMITED Amu Plaza Oita"
+    ],
+    "gal2": [
+      "特典明信片 A 款正反面（麗與明日香）",
+      "特典明信片 A 款正反面（麗與明日香）",
+      "特典明信片 A 款正反面（丽与明日香）",
+      "Bonus postcard A front/back (Rei and Asuka)",
+      "特典ポストカードA表裏（レイとアスカ）",
+      "특전 엽서 A 앞뒤(레이와 아스카)",
+      "Postal A anverso/reverso (Rei y Asuka)",
+      "Carte postale A recto/verso (Rei et Asuka)"
+    ],
+    "gal3": [
+      "特典明信片 B 款正反面（初號機）",
+      "特典明信片 B 款正反面（初號機）",
+      "特典明信片 B 款正反面（初号机）",
+      "Bonus postcard B front/back (Unit-01)",
+      "特典ポストカードB表裏（初号機）",
+      "특전 엽서 B 앞뒤(초호기)",
+      "Postal B anverso/reverso (Unidad-01)",
+      "Carte postale B recto/verso (Unité-01)"
+    ]
+  },
+  "eventVenue": {
+    "name": "Amu Plaza Oita 1F Times Square",
+    "streetAddress": "1-14 Kaname-cho",
+    "addressLocality": "Oita",
+    "postalCode": "870-0831",
+    "addressCountry": "JP"
+  },
+  "images": [
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aa6296e14ec96b87e76f4101ea9a8f01.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-209c8e95faa4908e8dd2f77fc16eb523.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-779346dbbf64ffdf9cce2df23b1b368b.webp",
+      "altKey": "gal3"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA STORE LIMITED 2 月 4 日至 20 日於大分 Amu Plaza 1 樓舉行，2 月 17 日休館。</p><h4>詳情</h4><p>營業時間 10:00–20:00，最後一天至 18:00；滿 1,000 日圓贈原創明信片 1 張（共 2 款隨機）。</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED 2 月 4 日至 20 日於大分 Amu Plaza 1 樓舉行，2 月 17 日休館。</p><h4>詳情</h4><p>營業時間 10:00–20:00，最後一天至 18:00；滿 1,000 日圓贈原創明信片 1 張（共 2 款隨機）。</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED 2 月 4 日至 20 日于大分 Amu Plaza 1 楼举行，2 月 17 日休馆。</p><h4>详情</h4><p>营业时间 10:00–20:00，最后一天至 18:00；满 1,000 日圆赠原创明信片 1 张（共 2 款随机）。</p>",
-   "<h4>Overview</h4><p>EVA STORE LIMITED ran 4–20 Feb at Amu Plaza Oita (closed 17 Feb).</p><h4>Details</h4><p>Open 10:00–20:00 (to 18:00 on the last day); ¥1,000 purchases earned one of two postcards at random.</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED＠アミュプラザおおいたを2月4日～20日に開催、2月17日は休館。</p><h4>詳細</h4><p>営業10時～20時、最終日18時まで。1,000円以上でオリジナルポストカード全2種から1枚進呈。</p>",
-   "<h4>개요</h4><p>EVA STORE LIMITED가 2월 4일~20일 아뮤플라자 오이타에서 열렸고 17일은 휴관이었다.</p><h4>상세</h4><p>영업 10시~20시, 마지막 날 18시까지. 1,000엔 이상 구매 시 엽서 2종 중 1장 증정.</p>",
-   "<h4>Resumen</h4><p>EVA STORE LIMITED del 4 al 20 de febrero en Amu Plaza Oita (cerrado el 17).</p><h4>Detalles</h4><p>De 10:00 a 20:00 (último día hasta las 18:00); postal con compras de 1.000 yenes.</p>",
-   "<h4>Aperçu</h4><p>EVA STORE LIMITED du 4 au 20 février à Amu Plaza Oita (fermé le 17).</p><h4>Détails</h4><p>10 h–20 h (18 h le dernier jour) ; carte postale offerte dès 1 000 yens.</p>"
-  ],
-  "d": [
-   "EVA STORE LIMITED 2 月 4 日至 20 日於大分 Amu Plaza 1 樓舉行，2 月 17 日休館。",
-   "EVA STORE LIMITED 2 月 4 日至 20 日於大分 Amu Plaza 1 樓舉行，2 月 17 日休館。",
-   "EVA STORE LIMITED 2 月 4 日至 20 日于大分 Amu Plaza 1 楼举行，2 月 17 日休馆。",
-   "EVA STORE LIMITED ran 4–20 Feb at Amu Plaza Oita (closed 17 Feb).",
-   "EVA STORE LIMITED＠アミュプラザおおいたを2月4日～20日に開催、2月17日は休館。",
-   "EVA STORE LIMITED가 2월 4일~20일 아뮤플라자 오이타에서 열렸고 17일은 휴관이었다.",
-   "EVA STORE LIMITED del 4 al 20 de febrero en Amu Plaza Oita (cerrado el 17).",
-   "EVA STORE LIMITED du 4 au 20 février à Amu Plaza Oita (fermé le 17)."
-  ],
-  "p1": [
-   "日期／期間：2022-01-21",
-   "日期／期間：2022-01-21",
-   "日期／期间：2022-01-21",
-   "Date / Period: 2022-01-21",
-   "日付・期間：2022-01-21",
-   "날짜·기간：2022-01-21",
-   "Fecha / periodo: 2022-01-21",
-   "Date / période: 2022-01-21"
-  ]
- }
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true,
+    "imagesOmitted": "Ranking/related thumbnails excluded; og:image is image 00."
+  },
+  "updatedAt": "2026-12-22"
 }

@@ -2,7 +2,10 @@
  "id": "eva-16160",
  "publishedAt": "2022-02-04",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2022-02-02",
+  "end": "2022-03-31"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/16160",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "U-Treasure 婚嫁珠寶祭舉行中，成交贈珠寶布 U-Treasure Bridal Jewellery Fair with Gift Cloth ユートレジャー ブライダルジュエリーフェア開催中|cat.news",
- "image": null,
+ "search": "U-TREASURE ユートレジャー ブライダルジュエリーフェア 婚嫁珠寶祭 ジュエリークロス 珠寶布 ガイウスの槍 蓋烏斯之槍 池袋コンセプトストア |cat.news",
+ "image": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9c55cc321a359f90b87d168f830b203d.webp",
  "link": "https://www.eva-info.jp/16160",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +33,73 @@
    "4 févr. 2022"
   ],
   "t": [
-   "U-Treasure 婚嫁珠寶祭舉行中，成交贈珠寶布",
-   "U-Treasure 婚嫁珠寶祭舉行中，成交贈珠寶布",
-   "U-Treasure 婚嫁珠宝祭举行中，成交赠珠宝布",
-   "U-Treasure Bridal Jewellery Fair with Gift Cloth",
-   "ユートレジャー ブライダルジュエリーフェア開催中",
-   "U-Treasure 브라이덜 주얼리 페어 개최 중",
-   "Feria de joyería nupcial U-Treasure con paño de regalo",
-   "Foire bijoux de mariage U-Treasure, chiffon offert"
+   "U-TREASURE婚嫁珠寶祭2022年2月2日至3月31日舉行，成交贈原創珠寶布",
+   "U-TREASURE婚嫁珠寶祭2022年2月2日至3月31日舉行，成交贈原創珠寶布",
+   "U-TREASURE婚嫁珠宝祭2022年2月2日至3月31日举行，成交赠原创珠宝布",
+   "U-TREASURE Bridal Jewellery Fair 2 February–31 March 2022, Original Jewellery Cloth with Purchase",
+   "ユートレジャー ブライダルジュエリーフェア2022年2月2日〜3月31日開催、成約特典オリジナルジュエリークロス",
+   "U-TREASURE 브라이덜 주얼리 페어 2022년 2월 2일~3월 31일, 계약 특전 오리지널 주얼리 크로스",
+   "Feria de joyería nupcial U-TREASURE del 2 de febrero al 31 de marzo de 2022, paño de joyería original con la compra",
+   "Foire de joaillerie nuptiale U-TREASURE du 2 février au 31 mars 2022, chiffon à bijoux original offert"
   ],
   "short": [
-   "U-Treasure 2 月 2 日至 3 月 31 日舉行婚嫁珠寶祭，每成交 1 件福音戰士婚嫁珠寶贈珠寶布。",
-   "U-Treasure 2 月 2 日至 3 月 31 日舉行婚嫁珠寶祭，每成交 1 件福音戰士婚嫁珠寶贈珠寶布。",
-   "U-Treasure 2 月 2 日至 3 月 31 日举行婚嫁珠宝祭，每成交 1 件福音战士婚嫁珠宝赠珠宝布。",
-   "U-Treasure's bridal fair ran 2 Feb–31 Mar, gifting a cloth per bridal piece bought.",
-   "ユートレジャーが2月2日～3月31日にブライダルフェア開催、成約ごとにジュエリークロス進呈。",
-   "U-Treasure가 2월 2일~3월 31일 브라이덜 페어 개최, 계약마다 주얼리 크로스 증정.",
-   "Feria nupcial U-Treasure del 2 de febrero al 31 de marzo, paño por pieza comprada.",
-   "Foire mariage U-Treasure du 2 février au 31 mars, chiffon offert par pièce."
+   "U-TREASURE於2022年2月2日至3月31日在池袋概念店及網店舉行福音戰士婚嫁珠寶祭，每成交1件婚嫁珠寶贈非賣品原創珠寶布1件，數量有限。",
+   "U-TREASURE於2022年2月2日至3月31日在池袋概念店及網店舉行福音戰士婚嫁珠寶祭，每成交1件婚嫁珠寶贈非賣品原創珠寶布1件，數量有限。",
+   "U-TREASURE于2022年2月2日至3月31日在池袋概念店及网店举行福音战士婚嫁珠宝祭，每成交1件婚嫁珠宝赠非卖品原创珠宝布1件，数量有限。",
+   "U-TREASURE held its Evangelion bridal jewellery fair from 2 February to 31 March 2022 at its Ikebukuro concept store and online shop, giving one not-for-sale original jewellery cloth per bridal jewellery piece purchased, while stocks lasted.",
+   "ユートレジャーが2022年2月2日〜3月31日に池袋コンセプトストアとオンラインショップでエヴァンゲリオンブライダルジュエリーフェアを開催し、ブライダルジュエリー1点成約ごとに非売品オリジナルジュエリークロス1点を数量限定で贈呈した。",
+   "U-TREASURE가 2022년 2월 2일~3월 31일 이케부쿠로 콘셉트 스토어와 온라인 숍에서 에반게리온 브라이덜 주얼리 페어를 열어 브라이덜 주얼리 1점 계약마다 비매품 오리지널 주얼리 크로스 1점을 수량 한정 증정했다.",
+   "U-TREASURE celebró su feria de joyería nupcial de Evangelion del 2 de febrero al 31 de marzo de 2022 en su tienda concepto de Ikebukuro y tienda en línea, regalando un paño de joyería original no a la venta por cada pieza nupcial comprada, hasta agotar existencias.",
+   "U-TREASURE a tenu sa foire de joaillerie nuptiale Evangelion du 2 février au 31 mars 2022 dans sa boutique concept d’Ikebukuro et sa boutique en ligne, offrant un chiffon à bijoux original non vendu par pièce nuptiale achetée, jusqu’à épuisement."
   ],
   "full": [
-   "<h4>概要</h4><p>U-Treasure 2 月 2 日至 3 月 31 日舉行婚嫁珠寶祭，每成交 1 件福音戰士婚嫁珠寶贈珠寶布。</p><h4>詳情</h4><p>於池袋概念店及網店舉行，贈品為非賣品原創珠寶布。</p>",
-   "<h4>概要</h4><p>U-Treasure 2 月 2 日至 3 月 31 日舉行婚嫁珠寶祭，每成交 1 件福音戰士婚嫁珠寶贈珠寶布。</p><h4>詳情</h4><p>於池袋概念店及網店舉行，贈品為非賣品原創珠寶布。</p>",
-   "<h4>概要</h4><p>U-Treasure 2 月 2 日至 3 月 31 日举行婚嫁珠宝祭，每成交 1 件福音战士婚嫁珠宝赠珠宝布。</p><h4>详情</h4><p>于池袋概念店及网店举行，赠品为非卖品原创珠宝布。</p>",
-   "<h4>Overview</h4><p>U-Treasure's bridal fair ran 2 Feb–31 Mar, gifting a cloth per bridal piece bought.</p><h4>Details</h4><p>Held at the Ikebukuro concept store and online; the cloth was a not-for-sale original.</p>",
-   "<h4>概要</h4><p>ユートレジャーが2月2日～3月31日にブライダルフェア開催、成約ごとにジュエリークロス進呈。</p><h4>詳細</h4><p>池袋コンセプトストアとオンラインショップで開催、クロスは非売品。</p>",
-   "<h4>개요</h4><p>U-Treasure가 2월 2일~3월 31일 브라이덜 페어 개최, 계약마다 주얼리 크로스 증정.</p><h4>상세</h4><p>이케부쿠로 콘셉트 스토어와 온라인숍에서 개최, 크로스는 비매품.</p>",
-   "<h4>Resumen</h4><p>Feria nupcial U-Treasure del 2 de febrero al 31 de marzo, paño por pieza comprada.</p><h4>Detalles</h4><p>En la tienda de Ikebukuro y en línea; paño original no a la venta.</p>",
-   "<h4>Aperçu</h4><p>Foire mariage U-Treasure du 2 février au 31 mars, chiffon offert par pièce.</p><h4>Détails</h4><p>À Ikebukuro et en ligne ; chiffon original hors vente.</p>"
+   "<h4>概要</h4><p>EVA INFO於2022年2月4日（星期五）公布，成人角色珠寶品牌U-TREASURE（ユートレジャー）於2022年2月2日（星期三）至3月31日（星期四）舉行「ブライダルジュエリーフェア」（婚嫁珠寶祭）。期間每成交1件福音戰士婚嫁珠寶，贈「U-TREASURE原創珠寶布（非賣品）」1件。</p><h4>詳情</h4><p>舉行地點為U-TREASURE概念店池袋及U-TREASURE網店。U-TREASURE官方特集頁補充：珠寶布數量有限，送完即止；銀材質戒指不屬贈品對象；2月2日（星期三）起「ガイウスの槍」（蓋烏斯之槍）主題戒指亦登場。特集頁：<a href=\"https://u-treasure.jp/special/55\">U-TREASURE</a>。</p>",
+   "<h4>概要</h4><p>EVA INFO於2022年2月4日（星期五）公布，成人角色珠寶品牌U-TREASURE（ユートレジャー）於2022年2月2日（星期三）至3月31日（星期四）舉行「ブライダルジュエリーフェア」（婚嫁珠寶祭）。期間每成交1件福音戰士婚嫁珠寶，贈「U-TREASURE原創珠寶布（非賣品）」1件。</p><h4>詳情</h4><p>舉行地點為U-TREASURE概念店池袋及U-TREASURE網店。U-TREASURE官方特集頁補充：珠寶布數量有限，送完即止；銀材質戒指不屬贈品對象；2月2日（星期三）起「ガイウスの槍」（蓋烏斯之槍）主題戒指亦登場。特集頁：<a href=\"https://u-treasure.jp/special/55\">U-TREASURE</a>。</p>",
+   "<h4>概要</h4><p>EVA INFO于2022年2月4日（星期五）公布，成人角色珠宝品牌U-TREASURE（ユートレジャー）于2022年2月2日（星期三）至3月31日（星期四）举行“ブライダルジュエリーフェア”（婚嫁珠宝祭）。期间每成交1件福音战士婚嫁珠宝，赠“U-TREASURE原创珠宝布（非卖品）”1件。</p><h4>详情</h4><p>举行地点为U-TREASURE概念店池袋及U-TREASURE网店。U-TREASURE官方特集页补充：珠宝布数量有限，送完即止；银材质戒指不属赠品对象；2月2日（星期三）起“ガイウスの枪”（盖乌斯之枪）主题戒指亦登场。特集页：<a href=\"https://u-treasure.jp/special/55\">U-TREASURE</a>。</p>",
+   "<h4>Overview</h4><p>EVA INFO announced on Friday 4 February 2022 that U-TREASURE, a character jewellery brand for adults, was holding its Bridal Jewellery Fair from Wednesday 2 February to Thursday 31 March 2022. For each Evangelion bridal jewellery piece purchased during the period, one “U-TREASURE Original Jewellery Cloth (not for sale)” was given.</p><h4>Details</h4><p>Venues were the U-TREASURE Concept Store Ikebukuro and the U-TREASURE online shop. U-TREASURE’s official feature page added: the cloth was limited in quantity and ended when gone; silver rings were excluded from the gift; and a “Spear of Gaius” motif ring also appeared from Wednesday 2 February. Feature page: <a href=\"https://u-treasure.jp/special/55\">U-TREASURE</a>.</p>",
+   "<h4>概要</h4><p>EVA INFOが2022年2月4日（金）に告知。大人のためのキャラクタージュエリーブランド「ユートレジャー」が2022年2月2日（水）〜3月31日（木）にブライダルジュエリーフェアを開催した。期間中、エヴァンゲリオンのブライダルジュエリーを1点ご成約ごとに「U-TREASUREオリジナル ジュエリークロス（非売品）」を1点プレゼントした。</p><h4>詳細</h4><p>開催店舗はユートレジャーコンセプトストア池袋とユートレジャーオンラインショップ。公式特集ページでは、ジュエリークロスは数量限定でなくなり次第終了、シルバー素材のリングは対象外、2月2日（水）から「ガイウスの槍」モチーフリングも登場と案内された。特集：<a href=\"https://u-treasure.jp/special/55\">ユートレジャー</a>。</p>",
+   "<h4>개요</h4><p>EVA INFO가 2022년 2월 4일(금) 공지했다. 성인용 캐릭터 주얼리 브랜드 U-TREASURE가 2022년 2월 2일(수)~3월 31일(목) 브라이덜 주얼리 페어를 열었다. 기간 중 에반게리온 브라이덜 주얼리 1점 계약마다 「U-TREASURE 오리지널 주얼리 크로스(비매품)」 1점을 증정했다.</p><h4>상세</h4><p>개최 점포는 U-TREASURE 콘셉트 스토어 이케부쿠로와 U-TREASURE 온라인 숍이었다. 공식 특집 페이지에서는 주얼리 크로스가 수량 한정으로 소진 시 종료되고 실버 소재 링은 대상에서 제외되며, 2월 2일(수)부터 「가이우스의 창」 모티프 링도 등장했다고 안내했다. 특집: <a href=\"https://u-treasure.jp/special/55\">U-TREASURE</a>.</p>",
+   "<h4>Resumen</h4><p>EVA INFO anunció el viernes 4 de febrero de 2022 que U-TREASURE, marca de joyería de personajes para adultos, celebraba su Feria de Joyería Nupcial del miércoles 2 de febrero al jueves 31 de marzo de 2022. Por cada pieza de joyería nupcial de Evangelion comprada en el periodo se regalaba un «paño de joyería original U-TREASURE (no a la venta)».</p><h4>Detalles</h4><p>Las sedes fueron la tienda concepto U-TREASURE de Ikebukuro y la tienda en línea U-TREASURE. La página oficial añadió: el paño era limitado y terminaba al agotarse; los anillos de plata quedaban excluidos del regalo; y un anillo con motivo de la «Lanza de Gaius» apareció desde el miércoles 2 de febrero. Página: <a href=\"https://u-treasure.jp/special/55\">U-TREASURE</a>.</p>",
+   "<h4>Aperçu</h4><p>EVA INFO a annoncé le vendredi 4 février 2022 qu’U-TREASURE, marque de joaillerie de personnages pour adultes, tenait sa Foire de joaillerie nuptiale du mercredi 2 février au jeudi 31 mars 2022. Pour chaque pièce de joaillerie nuptiale Evangelion achetée pendant la période, un « chiffon à bijoux original U-TREASURE (non vendu) » était offert.</p><h4>Détails</h4><p>Les lieux étaient la boutique concept U-TREASURE d’Ikebukuro et la boutique en ligne U-TREASURE. La page officielle précisait : chiffon en quantité limitée jusqu’à épuisement ; bagues en argent exclues du cadeau ; bague motif « Lance de Gaius » dès le mercredi 2 février. Page : <a href=\"https://u-treasure.jp/special/55\">U-TREASURE</a>.</p>"
   ],
   "d": [
-   "U-Treasure 2 月 2 日至 3 月 31 日舉行婚嫁珠寶祭，每成交 1 件福音戰士婚嫁珠寶贈珠寶布。",
-   "U-Treasure 2 月 2 日至 3 月 31 日舉行婚嫁珠寶祭，每成交 1 件福音戰士婚嫁珠寶贈珠寶布。",
-   "U-Treasure 2 月 2 日至 3 月 31 日举行婚嫁珠宝祭，每成交 1 件福音战士婚嫁珠宝赠珠宝布。",
-   "U-Treasure's bridal fair ran 2 Feb–31 Mar, gifting a cloth per bridal piece bought.",
-   "ユートレジャーが2月2日～3月31日にブライダルフェア開催、成約ごとにジュエリークロス進呈。",
-   "U-Treasure가 2월 2일~3월 31일 브라이덜 페어 개최, 계약마다 주얼리 크로스 증정.",
-   "Feria nupcial U-Treasure del 2 de febrero al 31 de marzo, paño por pieza comprada.",
-   "Foire mariage U-Treasure du 2 février au 31 mars, chiffon offert par pièce."
+   "U-TREASURE於2022年2月2日至3月31日在池袋概念店及網店舉行福音戰士婚嫁珠寶祭，每成交1件婚嫁珠寶贈非賣品原創珠寶布1件，數量有限。",
+   "U-TREASURE於2022年2月2日至3月31日在池袋概念店及網店舉行福音戰士婚嫁珠寶祭，每成交1件婚嫁珠寶贈非賣品原創珠寶布1件，數量有限。",
+   "U-TREASURE于2022年2月2日至3月31日在池袋概念店及网店举行福音战士婚嫁珠宝祭，每成交1件婚嫁珠宝赠非卖品原创珠宝布1件，数量有限。",
+   "U-TREASURE held its Evangelion bridal jewellery fair from 2 February to 31 March 2022 at its Ikebukuro concept store and online shop, giving one not-for-sale original jewellery cloth per bridal jewellery piece purchased, while stocks lasted.",
+   "ユートレジャーが2022年2月2日〜3月31日に池袋コンセプトストアとオンラインショップでエヴァンゲリオンブライダルジュエリーフェアを開催し、ブライダルジュエリー1点成約ごとに非売品オリジナルジュエリークロス1点を数量限定で贈呈した。",
+   "U-TREASURE가 2022년 2월 2일~3월 31일 이케부쿠로 콘셉트 스토어와 온라인 숍에서 에반게리온 브라이덜 주얼리 페어를 열어 브라이덜 주얼리 1점 계약마다 비매품 오리지널 주얼리 크로스 1점을 수량 한정 증정했다.",
+   "U-TREASURE celebró su feria de joyería nupcial de Evangelion del 2 de febrero al 31 de marzo de 2022 en su tienda concepto de Ikebukuro y tienda en línea, regalando un paño de joyería original no a la venta por cada pieza nupcial comprada, hasta agotar existencias.",
+   "U-TREASURE a tenu sa foire de joaillerie nuptiale Evangelion du 2 février au 31 mars 2022 dans sa boutique concept d’Ikebukuro et sa boutique en ligne, offrant un chiffon à bijoux original non vendu par pièce nuptiale achetée, jusqu’à épuisement."
   ],
   "p1": [
-   "日期／期間：2022-02-04",
-   "日期／期間：2022-02-04",
-   "日期／期间：2022-02-04",
-   "Date / Period: 2022-02-04",
-   "日付・期間：2022-02-04",
-   "날짜·기간：2022-02-04",
-   "Fecha / periodo: 2022-02-04",
-   "Date / période: 2022-02-04"
+   "期間：2022年2月2日至3月31日",
+   "期間：2022年2月2日至3月31日",
+   "期间：2022年2月2日至3月31日",
+   "Period: 2 Feb–31 Mar 2022",
+   "期間：2022年2月2日〜3月31日",
+   "기간: 2022년 2월 2일~3월 31일",
+   "Periodo: 2 feb–31 mar 2022",
+   "Période : 2 févr.–31 mars 2022"
+  ],
+  "p2": [
+   "地點：池袋概念店及網店",
+   "地點：池袋概念店及網店",
+   "地点：池袋概念店及网店",
+   "Venues: Ikebukuro concept store and online",
+   "店舗：池袋コンセプトストアとオンライン",
+   "점포: 이케부쿠로 콘셉트 스토어와 온라인",
+   "Sedes: tienda concepto de Ikebukuro y en línea",
+   "Lieux : boutique concept d’Ikebukuro et en ligne"
   ]
- }
+ },
+ "related": [
+  "collab:b210"
+ ],
+ "images": [],
+ "coverage": {
+  "sourceImages": 1,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-22"
 }
