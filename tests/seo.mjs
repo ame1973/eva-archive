@@ -15,7 +15,7 @@ let duplicates = 0;
 export function inspectPage(file, route, lang) {
   const html = fs.readFileSync(file, 'utf8');
   const head = html.split('</head>', 1)[0];
-  if (head.includes('content=noindex')) return;
+  if (/content=["']?noindex\b/.test(head)) return;
   assert(head.includes('rel=canonical'), route);
   const canonical = head.match(/rel=canonical href=([^ >]+)/)?.[1];
   if (route.endsWith('/news/1/')) {

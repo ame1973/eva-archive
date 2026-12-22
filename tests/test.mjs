@@ -70,6 +70,9 @@ const prefix = (lang) => (lang === 'en' ? '' : `${lang}/`);
 /* ---- walk dist once: classify every index.html ---- */
 const realDetail = {}; // `${lang}:${section}` -> count (full pages)
 const merges = JSON.parse(fs.readFileSync('data/news-merges.json', 'utf8'));
+const slugRedirects = JSON.parse(fs.readFileSync('data/slug-redirects.json', 'utf8'));
+const rawIdCount = Object.values(slugRedirects).reduce((n, map) => n + Object.keys(map).length, 0);
+const expectedStubs = rawIdCount + Object.keys(merges).length + 2; // moved game and collab
 const stubCount = {}; // lang -> redirect stubs
 let htmlFiles = 0;
 const walk = (dir, rel) => {
@@ -147,7 +150,7 @@ for (const lang of LANGS) {
         (section === 'news' ? ' (incl. pagination)' : ''),
     );
   }
-  ok((stubCount[lang] ?? 0) === Object.keys(merges).length + 1, `${lang} only registered redirects ${stubCount[lang] ?? 0}`);
+  ok(stubCount[lang] === expectedStubs, lang + ' registered redirects: ' + stubCount[lang]);
 }
 const expectedPages =
   VIEWS.length * LANGS.length + detailTotal * LANGS.length + NEWS_PAGES * LANGS.length;
@@ -274,6 +277,33 @@ for (const lang of LANGS) {
   ok(missing === 0, `every detail record has a short-link stub (${total} records)`);
 }
 
+/* ---- slug completeness + raw-id redirect stubs ----
+   Every detail record has a slug (validate-data gate), and
+   records backfilled after their raw-id URL was live keep a
+   stub per locale from the old URL to the slug URL. */
+{
+  let missingSlug = 0;
+  for (const [section, ids] of Object.entries(detailRecordIds())) {
+    for (const id of ids) if (!slugs[section]?.[id]) missingSlug++;
+  }
+  ok(missingSlug === 0, 'every detail record has a slug entry');
+  let badStub = 0;
+  let stubTotal = 0;
+  for (const [section, map] of Object.entries(slugRedirects)) {
+    for (const [oldId, slug] of Object.entries(map)) {
+      for (const locale of [...LANGS, 'yue']) {
+        stubTotal++;
+        const prefixPath = prefix(locale);
+        const targetPrefix = locale === 'yue' ? 'zh-Hant/' : prefixPath;
+        const stub = exists(`${prefixPath}${section}/${oldId}/index.html`)
+          ? read(`${prefixPath}${section}/${oldId}/index.html`) : '';
+        if (!stub.includes(`url=/${targetPrefix}${section}/${slug}/`)) badStub++;
+      }
+    }
+  }
+  ok(badStub === 0, `raw-id slug-redirect stubs cover every locale (${stubTotal} stubs)`);
+}
+
 /* ---- collab category pagination + related links ---- */
 {
   const cats = ['brands', 'fashion', 'games', 'travel', 'products', 'events'];
@@ -317,7 +347,7 @@ for (const lang of LANGS) {
   const locs = [...viewsSitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   ok(new Set(locs).size === locs.length, 'views sitemap has no duplicate URLs');
   for (const lang of ['en', 'zh-Hant', 'ja']) {
-    const detailPage = read(`${prefix(lang)}collab/f26/index.html`);
+    const detailPage = read(`${prefix(lang)}collab/${slugs.collab.f26}/index.html`);
     const related = detailPage.match(/class="relatedlinks"[\s\S]*?<\/nav>/)?.[0] ?? '';
     const hrefs = [...related.matchAll(/href="[^"]+"/g)];
     ok(hrefs.length >= 5, `${lang} collab detail server-renders >=5 related links (${hrefs.length})`);
@@ -405,6 +435,8 @@ ok(
   'robots blocks faceted filter URLs',
 );
 for (const [from, target] of [
+  ['collab/' + slugs.collab.t55 + '/', '/collab/' + slugs.collab.t315 + '/'],
+  ['s/70b8yw/', '/collab/' + slugs.collab.t315 + '/'],
   ['yue/', '/zh-Hant/'],
   ['yue/news/2/', '/zh-Hant/news/2/'],
   ['games/girlfriend-of-steel-2nd/', '/manga/#angelic-days'],
@@ -564,14 +596,14 @@ for (const sample of [
       !pickSrc.includes('/news/pick-n4/'),
     'legacy /news/pick-n4/ href resolves to slug URL',
   );
-  /* weibo-* legacy id from a collab body (raw-id collab page). */
-  const weiboSrc = read('collab/b283/index.html');
+  /* weibo-* legacy id from a collab body. */
+  const weiboSrc = read(`collab/${slugOf('collab', 'b283')}/index.html`);
   ok(
     !weiboSrc.includes('/news/weibo-fun4yeah-yesterdays-light-wave1-20260321/'),
     'legacy weibo-* href resolves away from the old id',
   );
   /* Relative ../<id>/ href on a collab page means the news record. */
-  const relSrc = read('collab/e149/index.html');
+  const relSrc = read(`collab/${slugOf('collab', 'e149')}/index.html`);
   ok(
     relSrc.includes(`href="/news/${slugOf('news', 'eva-28313')}/"`) &&
       !relSrc.includes('../eva-28313/'),
@@ -601,7 +633,7 @@ for (const sample of [
   for (const [sample, locale] of [
     [`news/${slugOf('news', 'eva-24093')}/index.html`, 'en_US'],
     [`zh-Hant/news/${slugOf('news', 'eva-24093')}/index.html`, 'zh_HK'],
-    ['collab/b283/index.html', 'en_US'],
+    [`collab/${slugOf('collab', 'b283')}/index.html`, 'en_US'],
   ]) {
     const html = read(sample);
     const canonical = html.match(/rel="canonical" href="([^"]+)"/)?.[1];

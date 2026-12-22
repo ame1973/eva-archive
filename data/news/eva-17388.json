@@ -2,7 +2,10 @@
  "id": "eva-17388",
  "publishedAt": "2022-08-11",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2022-07-15",
+  "end": "2022-08-26"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/17388",
@@ -10,12 +13,12 @@
    "publishedAt": "2022-08-11"
   }
  ],
- "category": "official",
+ "category": "event",
  "regions": [
   "jp"
  ],
- "search": "EVA INFO官方報道：福音戰士大博覽會 EVA INFO Official Report: Evangelion Expo 【エヴァインフォ公式レポート】エヴァンゲリオン大博覧会|cat.news",
- "image": null,
+ "search": "EVANGELION CROSSING EXPO エヴァンゲリオン大博覧会 福音戰士大博覽會 渋谷ヒカリエ 澀谷Hikarie Hikarie Hall 野呂陽菜 錦織敦史 エヴァ博 |cat.news",
+ "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7be7d0f976ffdce56bd911d88db5da37.webp",
  "link": "https://www.eva-info.jp/17388",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +33,1493 @@
    "11 août 2022"
   ],
   "t": [
-   "EVA INFO官方報道：福音戰士大博覽會",
-   "EVA INFO官方報道：福音戰士大博覽會",
-   "EVA INFO官方报道：福音战士大博览会",
-   "EVA INFO Official Report: Evangelion Expo",
-   "【エヴァインフォ公式レポート】エヴァンゲリオン大博覧会",
-   "【에바 인포 공식 리포트】 에반게리온 대박람회",
-   "Informe oficial EVA INFO: Evangelion Expo",
-   "Reportage officiel EVA INFO : Evangelion Expo"
+   "EVA INFO官方報道：福音戰士大博覽會（澀谷Hikarie，2022年7月15日至8月26日）",
+   "EVA INFO官方報道：福音戰士大博覽會（澀谷Hikarie，2022年7月15日至8月26日）",
+   "EVA INFO官方报道：福音战士大博览会（涩谷Hikarie，2022年7月15日至8月26日）",
+   "EVA INFO Official Report: Evangelion Expo (Shibuya Hikarie, 15 July–26 August 2022)",
+   "【エヴァインフォ公式レポート】エヴァンゲリオン大博覧会（渋谷ヒカリエ、2022年7月15日〜8月26日）",
+   "EVA INFO 공식 리포트: 에반게리온 대박람회(시부야 히카리에, 2022년 7월 15일~8월 26일)",
+   "Informe oficial EVA INFO: Evangelion Expo (Shibuya Hikarie, 15 julio–26 agosto 2022)",
+   "Reportage officiel EVA INFO : Evangelion Expo (Shibuya Hikarie, 15 juillet–26 août 2022)"
   ],
   "short": [
-   "EVA INFO官方記者野呂陽菜報道在澀谷Hikarie舉行的福音戰士大博覽會，展品逾4,000件，回顧約27年福音戰士產品與企劃。",
-   "EVA INFO官方記者野呂陽菜報道在澀谷Hikarie舉行的福音戰士大博覽會，展品逾4,000件，回顧約27年福音戰士產品與企劃。",
-   "EVA INFO官方记者野吕阳菜报道在涩谷Hikarie举行的福音战士大博览会，展品逾4,000件，回顾约27年福音战士产品与企划。",
-   "EVA INFO reporter Hina Noro covered the Evangelion Expo at Shibuya Hikarie, with over 4,000 items spanning some 27 years of products and projects.",
-   "エヴァインフォ公式レポーター野呂陽菜が渋谷ヒカリエのエヴァンゲリオン大博覧会を取材し、約27年のプロダクト・プロジェクト4000点超を紹介。",
-   "에바 인포 공식 리포터 노로 히나가 시부야 히카리에 에반게리온 대박람회를 취재해 약 27년의 제품·프로젝트 4,000점 이상을 소개했다.",
-   "La reportera Hina Noro de EVA INFO cubrió la Evangelion Expo en Shibuya Hikarie, con más de 4.000 piezas de unos 27 años.",
-   "La reporter Hina Noro d'EVA INFO a couvert l'Evangelion Expo à Shibuya Hikarie, plus de 4 000 pièces sur environ 27 ans."
+   "EVA INFO官方記者野呂陽菜報道2022年7月15日至8月26日在澀谷Hikarie 9樓Hikarie Hall舉行的福音戰士大博覽會，展品逾4,000件，回顧約27年產品與企劃。",
+   "EVA INFO官方記者野呂陽菜報道2022年7月15日至8月26日在澀谷Hikarie 9樓Hikarie Hall舉行的福音戰士大博覽會，展品逾4,000件，回顧約27年產品與企劃。",
+   "EVA INFO官方记者野吕阳菜报道2022年7月15日至8月26日在涩谷Hikarie 9楼Hikarie Hall举行的福音战士大博览会，展品逾4,000件，回顾约27年产品与企划。",
+   "EVA INFO reporter Hina Noro covered the Evangelion Expo held 15 July–26 August 2022 at Hikarie Hall, Shibuya Hikarie 9F, with over 4,000 items spanning some 27 years of products and projects.",
+   "エヴァインフォ公式レポーター野呂陽菜が、2022年7月15日〜8月26日に渋谷ヒカリエ9階ヒカリエホールで開催されたエヴァンゲリオン大博覧会を取材。約27年のプロダクト・プロジェクト4000点超を紹介した。",
+   "EVA INFO 공식 리포터 노로 히나가 2022년 7월 15일~8월 26일 시부야 히카리에 9층 히카리에 홀에서 열린 에반게리온 대박람회를 취재해 약 27년의 제품·프로젝트 4,000점 이상을 소개했다.",
+   "La reportera Hina Noro de EVA INFO cubrió la Evangelion Expo, del 15 de julio al 26 de agosto de 2022 en Hikarie Hall (Shibuya Hikarie, planta 9), con más de 4.000 piezas de unos 27 años.",
+   "La reporter Hina Noro d'EVA INFO a couvert l'Evangelion Expo, du 15 juillet au 26 août 2022 au Hikarie Hall (Shibuya Hikarie, 9e étage), plus de 4 000 pièces sur environ 27 ans."
   ],
   "full": [
-   "<h4>概要</h4><p>EVA INFO官方記者野呂陽菜報道在澀谷Hikarie舉行的福音戰士大博覽會，展品逾4,000件，回顧約27年福音戰士產品與企劃。</p><h4>詳情</h4><p>報道提及錦織敦史新繪主視覺、大量文件夾收藏、初號機展示，以及模型、紙製PenPen等珍貴展品。</p>",
-   "<h4>概要</h4><p>EVA INFO官方記者野呂陽菜報道在澀谷Hikarie舉行的福音戰士大博覽會，展品逾4,000件，回顧約27年福音戰士產品與企劃。</p><h4>詳情</h4><p>報道提及錦織敦史新繪主視覺、大量文件夾收藏、初號機展示，以及模型、紙製PenPen等珍貴展品。</p>",
-   "<h4>概要</h4><p>EVA INFO官方记者野吕阳菜报道在涩谷Hikarie举行的福音战士大博览会，展品逾4,000件，回顾约27年福音战士产品与企划。</p><h4>详情</h4><p>报道提及锦织敦史新绘主视觉、大量文件夹收藏、初号机展示，以及模型、纸制PenPen等珍贵展品。</p>",
-   "<h4>Overview</h4><p>EVA INFO reporter Hina Noro covered the Evangelion Expo at Shibuya Hikarie, with over 4,000 items spanning some 27 years of products and projects.</p><h4>Details</h4><p>The report noted Atsushi Nishigori's new key art, vast clear-file collections, a Unit-01 display and rarities such as a paper Pen Pen.</p>",
-   "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜が渋谷ヒカリエのエヴァンゲリオン大博覧会を取材し、約27年のプロダクト・プロジェクト4000点超を紹介。</p><h4>詳細</h4><p>錦織敦史描き下ろしイラスト、大量のクリアファイル、初号機展示、紙製ペンペンなどの珍しい展示品に触れた。</p>",
-   "<h4>개요</h4><p>에바 인포 공식 리포터 노로 히나가 시부야 히카리에 에반게리온 대박람회를 취재해 약 27년의 제품·프로젝트 4,000점 이상을 소개했다.</p><h4>상세</h4><p>니시고리 아쓰시의 신규 일러스트, 대량의 클리어파일, 초호기 전시, 종이 펜펜 등 진귀한 전시품을 언급했다.</p>",
-   "<h4>Resumen</h4><p>La reportera Hina Noro de EVA INFO cubrió la Evangelion Expo en Shibuya Hikarie, con más de 4.000 piezas de unos 27 años.</p><h4>Detalles</h4><p>Mencionaba el arte de Atsushi Nishigori, colecciones de carpetas, la Unidad-01 y rarezas como un Pen Pen de papel.</p>",
-   "<h4>Aperçu</h4><p>La reporter Hina Noro d'EVA INFO a couvert l'Evangelion Expo à Shibuya Hikarie, plus de 4 000 pièces sur environ 27 ans.</p><h4>Détails</h4><p>Art d'Atsushi Nishigori, collections de pochettes, Unité-01 et raretés comme un Pen Pen en papier.</p>"
+   "<h4>概要</h4><p>EVA INFO官方記者野呂陽菜於2022年8月11日（星期四）發表報道，介紹「EVANGELION CROSSING EXPO ―福音戰士大博覽會―」（通稱「エヴァ博」）。展覽2022年7月15日（星期五）至8月26日（星期五）在澀谷Hikarie 9樓Hikarie Hall舉行，澀谷站直達。展覽匯集1995年電視動畫開播、2007年《福音戰士新劇場版：序》至2021年《新・福音戰士劇場版》約27年間誕生的產品與企劃，展品逾4,000件；地下入口展示《新・福音戰士劇場版》總作畫監督錦織敦史新繪插圖，9樓大堂有真嗣等人迎賓展示，會場播放劇中背景音樂，參觀路線不限定。</p><h4>詳情</h4><p>展區包括大量文件夾收藏（連聯動特典與免費派發款）、大型初號機、早期模型與紙製PenPen限量模型、歷代塑膠模型、Wonder Festival車庫模型、海洋堂ART MASTER 3D初號機村松忍版、SEGA借出的真UFO夾公仔機與初號機毛公仔、福音戰士賽車隊「EVA RT初號機 Webike TRICK STAR」電單車及賽車女郎服裝（野呂陽菜2010至2016年曾任賽車女郎）、2004年起的彈珠機實機（包括2021年第15代，運作中播放音樂與影像，按鈕會令其停止）、1997年UCC牛奶咖啡首次聯動與抱枕、Yamazaki Lunch Pack、Sukiya聯動餐牌、2020年Bikkuriman、Hello Kitty聯動、NTT docomo聯動手機。地域聯動展品包括箱根、えゔぁ屋、三鷹市宣傳海報、大阪市、天龍二俣站、東映太秦映畫村。</p><h4>詳情</h4><p>其他珍貴展品：山下育人為LD BOX小冊子封面製作的立體原物（剪刀採機體配色）、2015至2018年新大阪至博多500系「500 TYPE EVA」乘務員制服、Seven-Eleven聯動限量1台光岡Orochi初號機跑車（向車主借展）、「阻止人類補完計劃！」訊息T恤（背面NERV標誌被噴漆塗銷）、《福音戰士與日本刀展》渚薰仕樣真日本刀、全長332cm、重22,200g的朗基努斯之槍。服飾區有2008年起的RADIO EVA、大量EVA T恤牆、初號機突出式T恤、ANNA SUI與SAMANTHAVEGA、2021年UNDERCOVER聯動絎縫外套。另設兩間不同風格的「你與EVA的房間」（野呂陽菜參與製作）、福音戰士年表與留言區、完全重現原宿竹下通時代EVANGELION STORE及加持西瓜田。</p><h4>相關資訊</h4><p>會場商品包括官方場刊、展覽標誌手提袋與餅乾、亞加力匙扣與貼紙、機體配色保溫杯與毛巾、標誌T恤、主視覺連帽衫（胸前標誌、背面主視覺）、B2掛畫、交易式膠卡、QUO卡套裝、初號機搪膠公仔（會場份售罄，EVA STORE另有販售）、復刻浮水麗保溫玻璃杯與NERV煙灰缸、復刻聯動商品與UCC聯動商品（部分售罄、部分補貨）、A.T.FIELD工作品牌、自由研究系列美國螯蝦模型、RADIO EVA第三新東京市及SDAT T恤復刻（SDAT炭灰色為新色）、2008年全18款使徒T恤復刻。每人每次購物滿5,000日圓（含稅）送原創購物袋（正面真嗣等人、背面標誌）。會場軟雪糕有朱古力士多啤梨使徒味與巨峰提子雲呢拿初號機味，每支隨機送原創杯墊1張。官方網站：<a href=\"https://eva-x-expo.exhibit.jp/\">eva-x-expo.exhibit.jp</a>。</p>",
+   "<h4>概要</h4><p>EVA INFO官方記者野呂陽菜於2022年8月11日（星期四）發表報道，介紹「EVANGELION CROSSING EXPO ―福音戰士大博覽會―」（通稱「エヴァ博」）。展覽2022年7月15日（星期五）至8月26日（星期五）在澀谷Hikarie 9樓Hikarie Hall舉行，澀谷站直達。展覽匯集1995年電視動畫開播、2007年《福音戰士新劇場版：序》至2021年《新・福音戰士劇場版》約27年間誕生的產品與企劃，展品逾4,000件；地下入口展示《新・福音戰士劇場版》總作畫監督錦織敦史新繪插圖，9樓大堂有真嗣等人迎賓展示，會場播放劇中背景音樂，參觀路線不限定。</p><h4>詳情</h4><p>展區包括大量文件夾收藏（連聯動特典與免費派發款）、大型初號機、早期模型與紙製PenPen限量模型、歷代塑膠模型、Wonder Festival車庫模型、海洋堂ART MASTER 3D初號機村松忍版、SEGA借出的真UFO夾公仔機與初號機毛公仔、福音戰士賽車隊「EVA RT初號機 Webike TRICK STAR」電單車及賽車女郎服裝（野呂陽菜2010至2016年曾任賽車女郎）、2004年起的彈珠機實機（包括2021年第15代，運作中播放音樂與影像，按鈕會令其停止）、1997年UCC牛奶咖啡首次聯動與抱枕、Yamazaki Lunch Pack、Sukiya聯動餐牌、2020年Bikkuriman、Hello Kitty聯動、NTT docomo聯動手機。地域聯動展品包括箱根、えゔぁ屋、三鷹市宣傳海報、大阪市、天龍二俣站、東映太秦映畫村。</p><h4>詳情</h4><p>其他珍貴展品：山下育人為LD BOX小冊子封面製作的立體原物（剪刀採機體配色）、2015至2018年新大阪至博多500系「500 TYPE EVA」乘務員制服、Seven-Eleven聯動限量1台光岡Orochi初號機跑車（向車主借展）、「阻止人類補完計劃！」訊息T恤（背面NERV標誌被噴漆塗銷）、《福音戰士與日本刀展》渚薰仕樣真日本刀、全長332cm、重22,200g的朗基努斯之槍。服飾區有2008年起的RADIO EVA、大量EVA T恤牆、初號機突出式T恤、ANNA SUI與SAMANTHAVEGA、2021年UNDERCOVER聯動絎縫外套。另設兩間不同風格的「你與EVA的房間」（野呂陽菜參與製作）、福音戰士年表與留言區、完全重現原宿竹下通時代EVANGELION STORE及加持西瓜田。</p><h4>相關資訊</h4><p>會場商品包括官方場刊、展覽標誌手提袋與餅乾、亞加力匙扣與貼紙、機體配色保溫杯與毛巾、標誌T恤、主視覺連帽衫（胸前標誌、背面主視覺）、B2掛畫、交易式膠卡、QUO卡套裝、初號機搪膠公仔（會場份售罄，EVA STORE另有販售）、復刻浮水麗保溫玻璃杯與NERV煙灰缸、復刻聯動商品與UCC聯動商品（部分售罄、部分補貨）、A.T.FIELD工作品牌、自由研究系列美國螯蝦模型、RADIO EVA第三新東京市及SDAT T恤復刻（SDAT炭灰色為新色）、2008年全18款使徒T恤復刻。每人每次購物滿5,000日圓（含稅）送原創購物袋（正面真嗣等人、背面標誌）。會場軟雪糕有朱古力士多啤梨使徒味與巨峰提子雲呢拿初號機味，每支隨機送原創杯墊1張。官方網站：<a href=\"https://eva-x-expo.exhibit.jp/\">eva-x-expo.exhibit.jp</a>。</p>",
+   "<h4>概要</h4><p>EVA INFO官方记者野吕阳菜于2022年8月11日（星期四）发表报道，介绍“EVANGELION CROSSING EXPO ―福音战士大博览会―”（通称“エヴァ博”）。展览2022年7月15日（星期五）至8月26日（星期五）在涩谷Hikarie 9楼Hikarie Hall举行，涩谷站直达。展览汇集1995年电视动画开播、2007年《福音战士新剧场版：序》至2021年《新・福音战士剧场版》约27年间诞生的产品与企划，展品逾4,000件；地下入口展示《新・福音战士剧场版》总作画监督锦织敦史新绘插图，9楼大堂有真嗣等人迎宾展示，会场播放剧中背景音乐，参观路线不限定。</p><h4>详情</h4><p>展区包括大量文件夹收藏（连联动特典与免费派发款）、大型初号机、早期模型与纸制PenPen限量模型、历代塑胶模型、Wonder Festival车库模型、海洋堂ART MASTER 3D初号机村松忍版、SEGA借出的真UFO夹公仔机与初号机毛公仔、福音战士赛车队“EVA RT初号机 Webike TRICK STAR”电单车及赛车女郎服装（野吕阳菜2010至2016年曾任赛车女郎）、2004年起的弹珠机实机（包括2021年第15代，运作中播放音乐与影像，按钮会令其停止）、1997年UCC牛奶咖啡首次联动与抱枕、Yamazaki Lunch Pack、Sukiya联动餐牌、2020年Bikkuriman、Hello Kitty联动、NTT docomo联动手机。地域联动展品包括箱根、えゔぁ屋、三鹰市宣传海报、大阪市、天龙二俣站、东映太秦映画村。</p><h4>详情</h4><p>其他珍贵展品：山下育人为LD BOX小册子封面制作的立体原物（剪刀采机体配色）、2015至2018年新大阪至博多500系“500 TYPE EVA”乘务员制服、Seven-Eleven联动限量1台光冈Orochi初号机跑车（向车主借展）、“阻止人类补完计划！”讯息T恤（背面NERV标志被喷漆涂销）、《福音战士与日本刀展》渚薰仕样真日本刀、全长332cm、重22,200g的朗基努斯之枪。服饰区有2008年起的RADIO EVA、大量EVA T恤墙、初号机突出式T恤、ANNA SUI与SAMANTHAVEGA、2021年UNDERCOVER联动绗缝外套。另设两间不同风格的“你与EVA的房间”（野吕阳菜参与制作）、福音战士年表与留言区、完全重现原宿竹下通时代EVANGELION STORE及加持西瓜田。</p><h4>相关信息</h4><p>会场商品包括官方场刊、展览标志手提袋与饼干、亚加力匙扣与贴纸、机体配色保温杯与毛巾、标志T恤、主视觉连帽衫（胸前标志、背面主视觉）、B2挂画、交易式胶卡、QUO卡套装、初号机搪胶公仔（会场份售罄，EVA STORE另有贩售）、复刻浮水丽保温玻璃杯与NERV烟灰缸、复刻联动商品与UCC联动商品（部分售罄、部分补货）、A.T.FIELD工作品牌、自由研究系列美国螯虾模型、RADIO EVA第三新东京市及SDAT T恤复刻（SDAT炭灰色为新色）、2008年全18款使徒T恤复刻。每人每次购物满5,000日圆（含税）送原创购物袋（正面真嗣等人、背面标志）。会场软雪糕有朱古力士多啤梨使徒味与巨峰提子云呢拿初号机味，每支随机送原创杯垫1张。官方网站：<a href=\"https://eva-x-expo.exhibit.jp/\">eva-x-expo.exhibit.jp</a>。</p>",
+   "<h4>Overview</h4><p>EVA INFO reporter Hina Noro published her report on Thursday 11 August 2022 on EVANGELION CROSSING EXPO — the Evangelion Expo. It ran Friday 15 July to Friday 26 August 2022 at Hikarie Hall, Shibuya Hikarie 9F, directly connected to Shibuya Station. Over 4,000 items gathered products and projects from some 27 years, from the 1995 TV series and the 2007 Evangelion: 1.0 to Shin Evangelion in 2021. A new illustration by Shin Evangelion chief animation director Atsushi Nishigori greeted visitors underground, Shinji and others welcomed them in the 9F lobby, in-work BGM played, and no fixed route was set.</p><h4>Details</h4><p>Displays included a vast clear-file collection (including collaboration bonuses and free distributions), a large Unit-01, early figures and a limited paper Pen Pen, successive plastic models, Wonder Festival garage kits, Kaiyodo's ART MASTER 3D Unit-01 Shinobu Muramatsu version, a real SEGA UFO catcher and Unit-01 plush, the Evangelion Racing EVA RT Unit-01 Webike TRICK STAR motorcycle and race-queen costumes (Noro served 2010–2016), pachinko machines from 2004 including the 2021 15th generation running with music and video (pressing buttons would stop them), the first 1997 UCC milk-coffee collaboration and dakimakura, Yamazaki Lunch Pack, Sukiya menus, 2020 Bikkuriman, Hello Kitty, and the NTT docomo phone. Regional items covered Hakone, Eva-ya, a Mitaka City poster, Osaka City, Tenryu-Futamata Station and Toei Kyoto Studio Park.</p><h4>Details</h4><p>Other highlights: Ikuto Yamashita's physical model for an LD BOX booklet cover (scissors in unit colours), crew uniforms from the 500 TYPE EVA Shinkansen that ran Shin-Osaka–Hakata in 2015–2018, the one-off Seven-Eleven Mitsuoka Orochi Unit-01 sports car lent by its owner, a 'Stop the Human Instrumentality Project!' T-shirt with the NERV mark sprayed out on the back, a real Kaworu-spec Japanese sword from the Evangelion and Japanese Swords exhibition, and a 332cm, 22,200g Spear of Longinus. Apparel covered RADIO EVA (from 2008), a wall of EVA T-shirts, a protruding Unit-01 T-shirt, ANNA SUI, SAMANTHAVEGA and the 2021 UNDERCOVER padded jacket. Two contrasting 'Your Eva Room' sets (Noro helped build one), a chronology and message corner, and a full recreation of the Harajuku Takeshita-dori EVANGELION STORE with Kaji's watermelon field completed the venue.</p><h4>Related</h4><p>Goods included the official pamphlet, expo-logo tote and cookies, acrylic keyholders and stickers, unit-colour tumblers and towels, logo T-shirts, a main-visual hoodie (logo front, visual back), B2 tapestries, trading lami cards, QUO card sets, a Unit-01 sofubi (venue stock sold out, also at EVA STORE), reissued floating-Rei tumbler glass and NERV ashtray, reissued collaboration and UCC goods (some sold out, some restocked), A.T.FIELD workwear, the Free Research American crayfish model, reissued RADIO EVA Tokyo-3 and SDAT T-shirts (SDAT charcoal grey was new), and all 18 Angel T-shirts from 2008. One original shopper (Shinji and others front, logo back) came with each purchase of ¥5,000 tax included per person per transaction. Venue soft-serve came in chocolate-strawberry Angel and Kyoho grape-vanilla Unit-01 flavours, each with one random original coaster. Official site: <a href=\"https://eva-x-expo.exhibit.jp/\">eva-x-expo.exhibit.jp</a>.</p>",
+   "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜が2022年8月11日（木）に「EVANGELION CROSSING EXPO ―エヴァンゲリオン大博覧会―」（通称エヴァ博）を取材した。2022年7月15日（金）〜8月26日（金）、渋谷駅直結の渋谷ヒカリエ9階ヒカリエホールで開催。1995年のTVアニメ、2007年の『ヱヴァンゲリヲン新劇場版：序』から2021年の『シン・エヴァンゲリオン劇場版』まで約27年のプロダクト・プロジェクト4000点超が集結。地下入口には『シン・エヴァ』総作画監督・錦織敦史の描き下ろし、9階ロビーにはシンジたちの展示、会場では劇中BGMが流れ、順路は決まっていなかった。</p><h4>詳細</h4><p>展示はクリアファイル大量コレクション（コラボ特典・無料配布含む）、大迫力の初号機、初期フィギュアと紙製ペンペンの限定モデル、歴代プラモデル、ワンダーフェスティバルのガレージキット、海洋堂ART MASTER 3D初号機村松しのぶVer.、SEGAから借りた本物のUFOキャッチャーと初号機ぬいぐるみ、エヴァンゲリオンレーシング「エヴァRT初号機 Webike TRICK STAR」とRQ衣装（野呂は2010〜2016年にRQを務めた）、2004年からのパチンコ実機（2021年の15代目含む、稼働して音楽・映像が流れ、ボタンを押すと止まる）、1997年のUCCミルクコーヒー初コラボと抱き枕、ヤマザキ ランチパック、すき家、2020年ビックリマン、ハローキティ、NTTドコモの携帯電話。地域コラボは箱根、えゔぁ屋、三鷹市ポスター、大阪市、天竜二俣駅、東映太秦映画村。</p><h4>詳細</h4><p>山下いくとがLD BOXブックレット表紙のために作った立体物（ハサミが機体カラー）、2015〜2018年に新大阪〜博多を走った500系「500 TYPE EVA」乗務員制服、セブン-イレブン限定1台の光岡オロチ初号機（オーナーから借用）、背面のNERVマークがスプレーで消された「人類補完計画を止めろ！」Tシャツ、『ヱヴァンゲリヲンと日本刀展』の渚カヲル仕様の本物の日本刀、全長332cm・22,200gのロンギヌスの槍も展示。アパレルは2008年開始のRADIO EVA、エヴァTシャツの壁、初号機が飛び出るTシャツ、ANNA SUI、SAMANTHAVEGA、2021年UNDERCOVERのパデッドジャケット。テイストの違う2つの「キミとエヴァの部屋」（野呂も製作協力）、年表とメッセージコーナー、原宿・竹下通り時代のEVANGELION STORE完全再現と加持のスイカ畑もあった。</p><h4>関連情報</h4><p>グッズは公式パンフレット、ロゴトートバッグとクッキー、アクリルキーホルダー＆ステッカー、機体カラーのタンブラー・タオル、ロゴTシャツ、メインビジュアルパーカー（胸ロゴ・背面ビジュアル）、B2タペストリー、トレーディングラミカード、QUOカードセット、初号機ソフビ（会場分完売、エヴァストアでも販売）、復刻ぷかぷかレイちゃんタンブラーグラスとNERV灰皿、復刻コラボ・UCCグッズ（完売・再入荷あり）、A.T.FIELD、自由研究シリーズのアメリカザリガニ、RADIO EVA第三新東京市・SDAT Tシャツ復刻（SDATチャコールグレーは新色）、2008年の全18種使徒Tシャツ復刻。1人1会計5,000円（税込）以上でオリジナルショッパー（表シンジたち・裏ロゴ）。会場ソフトはチョコ＆ストロベリーの使徒ソフトと巨峰＆バニラの初号機ソフト、各1つにランダムでオリジナルコースター1枚。公式サイト：<a href=\"https://eva-x-expo.exhibit.jp/\">eva-x-expo.exhibit.jp</a>。</p>",
+   "<h4>개요</h4><p>EVA INFO 공식 리포터 노로 히나가 2022년 8월 11일 목요일에 EVANGELION CROSSING EXPO, 즉 에반게리온 대박람회 리포트를 발표했다. 전시는 2022년 7월 15일 금요일부터 8월 26일 금요일까지 시부야역과 직결된 시부야 히카리에 9층 히카리에 홀에서 열렸으며, 1995년 TV 애니메이션과 2007년 서, 2021년 신 에반게리온까지 약 27년간의 제품과 프로젝트 4,000점 이상이 모였다. 지하 입구에는 신 에반게리온 총작화감독 니시고리 아츠시의 신규 일러스트, 9층 로비에는 신지 일행의 전시가 있었고, 회장에는 극중 BGM이 흘렀으며 관람 순로는 정해져 있지 않았다.</p><h4>상세</h4><p>전시에는 콜라보 특전과 무료 배포본을 포함한 대량의 클리어 파일, 대형 초호기, 초기 피규어와 한정 종이 펜펜, 역대 프라모델, 원더 페스티벌 개러지 키트, 가이요도 ART MASTER 3D 초호기 무라마츠 시노부 버전, SEGA에서 빌린 실제 UFO 캐처와 초호기 인형, 에반게리온 레이싱 EVA RT 초호기 Webike TRICK STAR 오토바이와 레이스 퀸 의상(노로는 2010~2016년 레이스 퀸), 2004년부터의 파친코 실기(2021년 15대 포함, 음악과 영상이 재생되며 버튼을 누르면 멈춤), 1997년 UCC 밀크커피 첫 콜라보와 다키마쿠라, 야마자키 런치팩, 스키야, 2020년 빅쿠리맨, 헬로키티, NTT 도코모 휴대전화가 있었다. 지역 콜라보는 하코네, 에바야, 미타카시 포스터, 오사카시, 덴류후타마타역, 도에이 우즈마사 영화촌이었다.</p><h4>상세</h4><p>야마시타 이쿠토가 LD BOX 북클릿 표지를 위해 만든 입체물(가위가 기체 색상), 2015~2018년 신오사카~하카타를 달린 500계 500 TYPE EVA 승무원 제복, 세븐일레븐 한정 1대 미쓰오카 오로치 초호기(소유자에게 대여), 뒷면 NERV 마크가 스프레이로 지워진 '인류보완계획을 멈춰라!' 티셔츠, 에반게리온과 일본도전의 나기사 카오루 사양 진짜 일본도, 전장 332cm·22,200g 롱기누스의 창도 전시됐다. 의류는 2008년 시작된 RADIO EVA, 에바 티셔츠 벽, 초호기가 튀어나오는 티셔츠, ANNA SUI, SAMANTHAVEGA, 2021년 UNDERCOVER 패딩 재킷이었다. 취향이 다른 두 개의 '너와 에바의 방'(노로도 제작 협력), 연표와 메시지 코너, 하라주쿠 다케시타도리 시절 EVANGELION STORE 완전 재현과 카지의 수박밭도 있었다.</p><h4>관련 정보</h4><p>굿즈는 공식 팸플릿, 로고 토트백과 쿠키, 아크릴 키홀더와 스티커, 기체 색상 텀블러·타월, 로고 티셔츠, 메인 비주얼 후디(가슴 로고·뒷면 비주얼), B2 태피스트리, 트레이딩 라미 카드, QUO 카드 세트, 초호기 소프비(회장분 완매, 에바 스토어에서도 판매), 복각 둥둥 레이 텀블러 글라스와 NERV 재떨이, 복각 콜라보·UCC 굿즈(완매·재입고 있음), A.T.FIELD, 자유연구 시리즈 미국가재, RADIO EVA 제3신도쿄시·SDAT 티셔츠 복각(SDAT 차콜 그레이는 신색), 2008년 전 18종 사도 티셔츠 복각이었다. 1인 1회계 5,000엔(세금 포함) 이상 구매 시 오리지널 쇼퍼(앞면 신지 일행·뒷면 로고)를 줬다. 회장 소프트아이스크림은 초콜릿·딸기 사도 맛과 거봉·바닐라 초호기 맛이었고 각각 랜덤 오리지널 코스터 1장이 붙었다. 공식 사이트: <a href=\"https://eva-x-expo.exhibit.jp/\">eva-x-expo.exhibit.jp</a>.</p>",
+   "<h4>Resumen</h4><p>La reportera Hina Noro de EVA INFO publicó el jueves 11 de agosto de 2022 su informe sobre EVANGELION CROSSING EXPO, la Evangelion Expo, celebrada del viernes 15 de julio al viernes 26 de agosto de 2022 en Hikarie Hall, Shibuya Hikarie planta 9, conectado con la estación de Shibuya. Más de 4.000 piezas reunieron productos y proyectos de unos 27 años, desde la serie de 1995 y Evangelion: 1.0 de 2007 hasta Shin Evangelion de 2021. Una ilustración nueva de Atsushi Nishigori, director jefe de animación de Shin Evangelion, recibía en el sótano; Shinji y los demás en el vestíbulo de la planta 9; sonaba música de la obra y no había recorrido fijo.</p><h4>Detalles</h4><p>Se expusieron una enorme colección de clear files (con bonos y repartos gratuitos), un Unidad-01 grande, figuras tempranas y un Pen Pen de papel limitado, maquetas sucesivas, garage kits de Wonder Festival, el ART MASTER 3D Unidad-01 versión Shinobu Muramatsu de Kaiyodo, una máquina UFO real prestada por SEGA y un peluche Unidad-01, la moto EVA RT Unidad-01 Webike TRICK STAR de Evangelion Racing y trajes de race queen (Noro lo fue en 2010–2016), pachinkos desde 2004 incluido el de 2021 de 15ª generación en funcionamiento con música y vídeo (pulsar botones los detenía), la primera colaboración UCC de 1997 y su dakimakura, Yamazaki Lunch Pack, Sukiya, Bikkuriman 2020, Hello Kitty y el móvil NTT docomo. Lo regional cubrió Hakone, Eva-ya, un póster de Mitaka, Osaka, la estación Tenryu-Futamata y Toei Kyoto Studio Park.</p><h4>Detalles</h4><p>También el modelo físico de Ikuto Yamashita para una portada LD BOX (tijeras en colores de unidad), uniformes del 500 TYPE EVA Shin-Osaka–Hakata de 2015–2018, el único Mitsuoka Orochi Unidad-01 de Seven-Eleven prestado por su dueño, una camiseta «¡Detened el Proyecto de Complementación Humana!» con la marca NERV borrada con spray detrás, una katana real Kaworu de la exposición de espadas japonesas y una Lanza de Longinus de 332 cm y 22.200 g. La ropa incluyó RADIO EVA desde 2008, un muro de camisetas, una con Unidad-01 sobresaliendo, ANNA SUI, SAMANTHAVEGA y la chaqueta acolchada UNDERCOVER de 2021. Dos habitaciones «Tu habitación Eva» distintas (Noro ayudó en una), cronología y mensajes, y la recreación completa de la EVANGELION STORE de Takeshita-dori con el campo de sandías de Kaji completaban el recinto.</p><h4>Relacionado</h4><p>Los productos incluyeron folleto oficial, tote y galletas con logo, llaveros acrílicos y pegatinas, vasos y toallas en colores de unidad, camisetas con logo, sudadera visual principal (logo delante, visual detrás), tapices B2, cartas lami coleccionables, sets QUO, sofubi Unidad-01 (agotado en sala, también en EVA STORE), vaso Rei flotante y cenicero NERV reeditados, colaboraciones y UCC reeditados (algunos agotados, otros repuestos), A.T.FIELD, cangrejo de río americano Free Research, camisetas RADIO EVA Tokyo-3 y SDAT reeditadas (gris carbón SDAT nuevo) y las 18 camisetas de Ángeles de 2008. Una bolsa original (Shinji delante, logo detrás) por compra de 5.000 yenes con impuestos por persona y transacción. El helado blando era Ángel chocolate-fresa y Unidad-01 uva Kyoho-vainilla, cada uno con un posavasos original aleatorio. Sitio oficial: <a href=\"https://eva-x-expo.exhibit.jp/\">eva-x-expo.exhibit.jp</a>.</p>",
+   "<h4>Aperçu</h4><p>La reporter Hina Noro d'EVA INFO a publié le jeudi 11 août 2022 son reportage sur EVANGELION CROSSING EXPO, l'Evangelion Expo, du vendredi 15 juillet au vendredi 26 août 2022 au Hikarie Hall, Shibuya Hikarie 9e étage, relié à la gare de Shibuya. Plus de 4 000 pièces réunissaient produits et projets d'environ 27 ans, de la série de 1995 et Evangelion: 1.0 de 2007 à Shin Evangelion de 2021. Une illustration nouvelle d'Atsushi Nishigori, directeur en chef de l'animation de Shin Evangelion, accueillait au sous-sol, Shinji et les autres au hall du 9e, la musique de l'œuvre jouait et aucun parcours n'était imposé.</p><h4>Détails</h4><p>Étaient exposés une vaste collection de clear files (bonus et distributions gratuites inclus), un grand Unité-01, figurines anciennes et Pen Pen en papier limité, maquettes successives, garage kits du Wonder Festival, l'ART MASTER 3D Unité-01 version Shinobu Muramatsu de Kaiyodo, une vraie machine UFO prêtée par SEGA et une peluche Unité-01, la moto EVA RT Unité-01 Webike TRICK STAR d'Evangelion Racing et costumes de race queen (Noro l'a été en 2010–2016), pachinkos depuis 2004 dont celui de 2021 15e génération en marche avec musique et vidéo (les boutons l'arrêtaient), la première collaboration UCC de 1997 et son dakimakura, Yamazaki Lunch Pack, Sukiya, Bikkuriman 2020, Hello Kitty et le téléphone NTT docomo. Le régional couvrait Hakone, Eva-ya, une affiche de Mitaka, Osaka, la gare Tenryu-Futamata et Toei Kyoto Studio Park.</p><h4>Détails</h4><p>Aussi le modèle physique d'Ikuto Yamashita pour une couverture LD BOX (ciseaux aux couleurs d'unité), uniformes du 500 TYPE EVA Shin-Osaka–Hakata 2015–2018, l'unique Mitsuoka Orochi Unité-01 Seven-Eleven prêté par son propriétaire, un T-shirt « Arrêtez le Projet d'Instrumentalité humaine ! » avec marque NERV effacée à la bombe au dos, un vrai sabre Kaworu de l'exposition des sabres japonais et une Lance de Longinus de 332 cm et 22 200 g. Les vêtements comprenaient RADIO EVA depuis 2008, un mur de T-shirts, un Unité-01 en relief, ANNA SUI, SAMANTHAVEGA et la veste matelassée UNDERCOVER de 2021. Deux « Ta chambre Eva » contrastées (Noro a aidé à une), chronologie et messages, et la recréation complète de l'EVANGELION STORE de Takeshita-dori avec le champ de pastèques de Kaji complétaient le lieu.</p><h4>Liens</h4><p>Les produits comprenaient brochure officielle, tote et biscuits logo, porte-clés acryliques et autocollants, gobelets et serviettes aux couleurs d'unité, T-shirts logo, hoodie visuel principal (logo devant, visuel derrière), tapisseries B2, cartes lami à collectionner, sets QUO, sofubi Unité-01 (épuisé sur place, aussi à EVA STORE), verre Rei flottante et cendrier NERV réédités, collaborations et UCC réédités (certains épuisés, d'autres réassortis), A.T.FIELD, écrevisse américaine Free Research, T-shirts RADIO EVA Tokyo-3 et SDAT réédités (gris charbon SDAT nouveau) et les 18 T-shirts d'Anges de 2008. Un sac original (Shinji devant, logo derrière) par achat de 5 000 yens taxes incluses par personne et transaction. La glace molle était Ange chocolat-fraise et Unité-01 raisin Kyoho-vanille, chacune avec un dessous de verre original aléatoire. Site officiel : <a href=\"https://eva-x-expo.exhibit.jp/\">eva-x-expo.exhibit.jp</a>.</p>"
   ],
   "d": [
-   "EVA INFO官方記者野呂陽菜報道在澀谷Hikarie舉行的福音戰士大博覽會，展品逾4,000件，回顧約27年福音戰士產品與企劃。",
-   "EVA INFO官方記者野呂陽菜報道在澀谷Hikarie舉行的福音戰士大博覽會，展品逾4,000件，回顧約27年福音戰士產品與企劃。",
-   "EVA INFO官方记者野吕阳菜报道在涩谷Hikarie举行的福音战士大博览会，展品逾4,000件，回顾约27年福音战士产品与企划。",
-   "EVA INFO reporter Hina Noro covered the Evangelion Expo at Shibuya Hikarie, with over 4,000 items spanning some 27 years of products and projects.",
-   "エヴァインフォ公式レポーター野呂陽菜が渋谷ヒカリエのエヴァンゲリオン大博覧会を取材し、約27年のプロダクト・プロジェクト4000点超を紹介。",
-   "에바 인포 공식 리포터 노로 히나가 시부야 히카리에 에반게리온 대박람회를 취재해 약 27년의 제품·프로젝트 4,000점 이상을 소개했다.",
-   "La reportera Hina Noro de EVA INFO cubrió la Evangelion Expo en Shibuya Hikarie, con más de 4.000 piezas de unos 27 años.",
-   "La reporter Hina Noro d'EVA INFO a couvert l'Evangelion Expo à Shibuya Hikarie, plus de 4 000 pièces sur environ 27 ans."
+   "EVA INFO官方記者野呂陽菜報道2022年7月15日至8月26日在澀谷Hikarie 9樓Hikarie Hall舉行的福音戰士大博覽會，展品逾4,000件，回顧約27年產品與企劃。",
+   "EVA INFO官方記者野呂陽菜報道2022年7月15日至8月26日在澀谷Hikarie 9樓Hikarie Hall舉行的福音戰士大博覽會，展品逾4,000件，回顧約27年產品與企劃。",
+   "EVA INFO官方记者野吕阳菜报道2022年7月15日至8月26日在涩谷Hikarie 9楼Hikarie Hall举行的福音战士大博览会，展品逾4,000件，回顾约27年产品与企划。",
+   "EVA INFO reporter Hina Noro covered the Evangelion Expo held 15 July–26 August 2022 at Hikarie Hall, Shibuya Hikarie 9F, with over 4,000 items spanning some 27 years of products and projects.",
+   "エヴァインフォ公式レポーター野呂陽菜が、2022年7月15日〜8月26日に渋谷ヒカリエ9階ヒカリエホールで開催されたエヴァンゲリオン大博覧会を取材。約27年のプロダクト・プロジェクト4000点超を紹介した。",
+   "EVA INFO 공식 리포터 노로 히나가 2022년 7월 15일~8월 26일 시부야 히카리에 9층 히카리에 홀에서 열린 에반게리온 대박람회를 취재해 약 27년의 제품·프로젝트 4,000점 이상을 소개했다.",
+   "La reportera Hina Noro de EVA INFO cubrió la Evangelion Expo, del 15 de julio al 26 de agosto de 2022 en Hikarie Hall (Shibuya Hikarie, planta 9), con más de 4.000 piezas de unos 27 años.",
+   "La reporter Hina Noro d'EVA INFO a couvert l'Evangelion Expo, du 15 juillet au 26 août 2022 au Hikarie Hall (Shibuya Hikarie, 9e étage), plus de 4 000 pièces sur environ 27 ans."
   ],
   "p1": [
-   "日期／期間：2022-08-11",
-   "日期／期間：2022-08-11",
-   "日期／期间：2022-08-11",
-   "Date / Period: 2022-08-11",
-   "日付・期間：2022-08-11",
-   "날짜·기간：2022-08-11",
-   "Fecha / periodo: 2022-08-11",
-   "Date / période: 2022-08-11"
+   "展期：2022-07-15至2022-08-26，澀谷Hikarie 9樓",
+   "展期：2022-07-15至2022-08-26，澀谷Hikarie 9樓",
+   "展期：2022-07-15至2022-08-26，涩谷Hikarie 9楼",
+   "Exhibition: 15 Jul–26 Aug 2022, Shibuya Hikarie 9F",
+   "会期：2022-07-15〜2022-08-26、渋谷ヒカリエ9階",
+   "전시 기간: 2022-07-15~2022-08-26, 시부야 히카리에 9층",
+   "Exposición: 15 jul–26 ago 2022, Shibuya Hikarie planta 9",
+   "Exposition : 15 juil.–26 août 2022, Shibuya Hikarie 9e étage"
+  ],
+  "gal1": [
+   "大博覽會入口與展場（1）",
+   "大博覽會入口與展場（1）",
+   "大博览会入口与展场（1）",
+   "Expo entrance and venue (1)",
+   "大博覧会の入口と会場（1）",
+   "대박람회 입구와 회장 (1)",
+   "Entrada y recinto de la Expo (1)",
+   "Entrée et lieu de l'Expo (1)"
+  ],
+  "gal2": [
+   "大博覽會入口與展場（2）",
+   "大博覽會入口與展場（2）",
+   "大博览会入口与展场（2）",
+   "Expo entrance and venue (2)",
+   "大博覧会の入口と会場（2）",
+   "대박람회 입구와 회장 (2)",
+   "Entrada y recinto de la Expo (2)",
+   "Entrée et lieu de l'Expo (2)"
+  ],
+  "gal3": [
+   "大博覽會入口與展場（3）",
+   "大博覽會入口與展場（3）",
+   "大博览会入口与展场（3）",
+   "Expo entrance and venue (3)",
+   "大博覧会の入口と会場（3）",
+   "대박람회 입구와 회장 (3)",
+   "Entrada y recinto de la Expo (3)",
+   "Entrée et lieu de l'Expo (3)"
+  ],
+  "gal4": [
+   "大博覽會入口與展場（4）",
+   "大博覽會入口與展場（4）",
+   "大博览会入口与展场（4）",
+   "Expo entrance and venue (4)",
+   "大博覧会の入口と会場（4）",
+   "대박람회 입구와 회장 (4)",
+   "Entrada y recinto de la Expo (4)",
+   "Entrée et lieu de l'Expo (4)"
+  ],
+  "gal5": [
+   "大博覽會入口與展場（5）",
+   "大博覽會入口與展場（5）",
+   "大博览会入口与展场（5）",
+   "Expo entrance and venue (5)",
+   "大博覧会の入口と会場（5）",
+   "대박람회 입구와 회장 (5)",
+   "Entrada y recinto de la Expo (5)",
+   "Entrée et lieu de l'Expo (5)"
+  ],
+  "gal6": [
+   "大博覽會入口與展場（6）",
+   "大博覽會入口與展場（6）",
+   "大博览会入口与展场（6）",
+   "Expo entrance and venue (6)",
+   "大博覧会の入口と会場（6）",
+   "대박람회 입구와 회장 (6)",
+   "Entrada y recinto de la Expo (6)",
+   "Entrée et lieu de l'Expo (6)"
+  ],
+  "gal7": [
+   "大博覽會入口與展場（7）",
+   "大博覽會入口與展場（7）",
+   "大博览会入口与展场（7）",
+   "Expo entrance and venue (7)",
+   "大博覧会の入口と会場（7）",
+   "대박람회 입구와 회장 (7)",
+   "Entrada y recinto de la Expo (7)",
+   "Entrée et lieu de l'Expo (7)"
+  ],
+  "gal8": [
+   "大博覽會入口與展場（8）",
+   "大博覽會入口與展場（8）",
+   "大博览会入口与展场（8）",
+   "Expo entrance and venue (8)",
+   "大博覧会の入口と会場（8）",
+   "대박람회 입구와 회장 (8)",
+   "Entrada y recinto de la Expo (8)",
+   "Entrée et lieu de l'Expo (8)"
+  ],
+  "gal9": [
+   "文件夾、初號機與模型展品（1）",
+   "文件夾、初號機與模型展品（1）",
+   "文件夹、初号机与模型展品（1）",
+   "Clear files, Unit-01 and figure displays (1)",
+   "クリアファイル・初号機・フィギュア展示（1）",
+   "클리어 파일·초호기·피규어 전시 (1)",
+   "Clear files, Unidad-01 y figuras (1)",
+   "Clear files, Unité-01 et figurines (1)"
+  ],
+  "gal10": [
+   "文件夾、初號機與模型展品（2）",
+   "文件夾、初號機與模型展品（2）",
+   "文件夹、初号机与模型展品（2）",
+   "Clear files, Unit-01 and figure displays (2)",
+   "クリアファイル・初号機・フィギュア展示（2）",
+   "클리어 파일·초호기·피규어 전시 (2)",
+   "Clear files, Unidad-01 y figuras (2)",
+   "Clear files, Unité-01 et figurines (2)"
+  ],
+  "gal11": [
+   "文件夾、初號機與模型展品（3）",
+   "文件夾、初號機與模型展品（3）",
+   "文件夹、初号机与模型展品（3）",
+   "Clear files, Unit-01 and figure displays (3)",
+   "クリアファイル・初号機・フィギュア展示（3）",
+   "클리어 파일·초호기·피규어 전시 (3)",
+   "Clear files, Unidad-01 y figuras (3)",
+   "Clear files, Unité-01 et figurines (3)"
+  ],
+  "gal12": [
+   "文件夾、初號機與模型展品（4）",
+   "文件夾、初號機與模型展品（4）",
+   "文件夹、初号机与模型展品（4）",
+   "Clear files, Unit-01 and figure displays (4)",
+   "クリアファイル・初号機・フィギュア展示（4）",
+   "클리어 파일·초호기·피규어 전시 (4)",
+   "Clear files, Unidad-01 y figuras (4)",
+   "Clear files, Unité-01 et figurines (4)"
+  ],
+  "gal13": [
+   "文件夾、初號機與模型展品（5）",
+   "文件夾、初號機與模型展品（5）",
+   "文件夹、初号机与模型展品（5）",
+   "Clear files, Unit-01 and figure displays (5)",
+   "クリアファイル・初号機・フィギュア展示（5）",
+   "클리어 파일·초호기·피규어 전시 (5)",
+   "Clear files, Unidad-01 y figuras (5)",
+   "Clear files, Unité-01 et figurines (5)"
+  ],
+  "gal14": [
+   "文件夾、初號機與模型展品（6）",
+   "文件夾、初號機與模型展品（6）",
+   "文件夹、初号机与模型展品（6）",
+   "Clear files, Unit-01 and figure displays (6)",
+   "クリアファイル・初号機・フィギュア展示（6）",
+   "클리어 파일·초호기·피규어 전시 (6)",
+   "Clear files, Unidad-01 y figuras (6)",
+   "Clear files, Unité-01 et figurines (6)"
+  ],
+  "gal15": [
+   "文件夾、初號機與模型展品（7）",
+   "文件夾、初號機與模型展品（7）",
+   "文件夹、初号机与模型展品（7）",
+   "Clear files, Unit-01 and figure displays (7)",
+   "クリアファイル・初号機・フィギュア展示（7）",
+   "클리어 파일·초호기·피규어 전시 (7)",
+   "Clear files, Unidad-01 y figuras (7)",
+   "Clear files, Unité-01 et figurines (7)"
+  ],
+  "gal16": [
+   "文件夾、初號機與模型展品（8）",
+   "文件夾、初號機與模型展品（8）",
+   "文件夹、初号机与模型展品（8）",
+   "Clear files, Unit-01 and figure displays (8)",
+   "クリアファイル・初号機・フィギュア展示（8）",
+   "클리어 파일·초호기·피규어 전시 (8)",
+   "Clear files, Unidad-01 y figuras (8)",
+   "Clear files, Unité-01 et figurines (8)"
+  ],
+  "gal17": [
+   "文件夾、初號機與模型展品（9）",
+   "文件夾、初號機與模型展品（9）",
+   "文件夹、初号机与模型展品（9）",
+   "Clear files, Unit-01 and figure displays (9)",
+   "クリアファイル・初号機・フィギュア展示（9）",
+   "클리어 파일·초호기·피규어 전시 (9)",
+   "Clear files, Unidad-01 y figuras (9)",
+   "Clear files, Unité-01 et figurines (9)"
+  ],
+  "gal18": [
+   "文件夾、初號機與模型展品（10）",
+   "文件夾、初號機與模型展品（10）",
+   "文件夹、初号机与模型展品（10）",
+   "Clear files, Unit-01 and figure displays (10)",
+   "クリアファイル・初号機・フィギュア展示（10）",
+   "클리어 파일·초호기·피규어 전시 (10)",
+   "Clear files, Unidad-01 y figuras (10)",
+   "Clear files, Unité-01 et figurines (10)"
+  ],
+  "gal19": [
+   "文件夾、初號機與模型展品（11）",
+   "文件夾、初號機與模型展品（11）",
+   "文件夹、初号机与模型展品（11）",
+   "Clear files, Unit-01 and figure displays (11)",
+   "クリアファイル・初号機・フィギュア展示（11）",
+   "클리어 파일·초호기·피규어 전시 (11)",
+   "Clear files, Unidad-01 y figuras (11)",
+   "Clear files, Unité-01 et figurines (11)"
+  ],
+  "gal20": [
+   "文件夾、初號機與模型展品（12）",
+   "文件夾、初號機與模型展品（12）",
+   "文件夹、初号机与模型展品（12）",
+   "Clear files, Unit-01 and figure displays (12)",
+   "クリアファイル・初号機・フィギュア展示（12）",
+   "클리어 파일·초호기·피규어 전시 (12)",
+   "Clear files, Unidad-01 y figuras (12)",
+   "Clear files, Unité-01 et figurines (12)"
+  ],
+  "gal21": [
+   "夾公仔機、賽車與彈珠機展品（1）",
+   "夾公仔機、賽車與彈珠機展品（1）",
+   "夹公仔机、赛车与弹珠机展品（1）",
+   "Crane game, racing and pachinko displays (1)",
+   "クレーンゲーム・レーシング・パチンコ展示（1）",
+   "크레인 게임·레이싱·파친코 전시 (1)",
+   "Máquina de garra, carreras y pachinko (1)",
+   "Machine à pince, course et pachinko (1)"
+  ],
+  "gal22": [
+   "夾公仔機、賽車與彈珠機展品（2）",
+   "夾公仔機、賽車與彈珠機展品（2）",
+   "夹公仔机、赛车与弹珠机展品（2）",
+   "Crane game, racing and pachinko displays (2)",
+   "クレーンゲーム・レーシング・パチンコ展示（2）",
+   "크레인 게임·레이싱·파친코 전시 (2)",
+   "Máquina de garra, carreras y pachinko (2)",
+   "Machine à pince, course et pachinko (2)"
+  ],
+  "gal23": [
+   "夾公仔機、賽車與彈珠機展品（3）",
+   "夾公仔機、賽車與彈珠機展品（3）",
+   "夹公仔机、赛车与弹珠机展品（3）",
+   "Crane game, racing and pachinko displays (3)",
+   "クレーンゲーム・レーシング・パチンコ展示（3）",
+   "크레인 게임·레이싱·파친코 전시 (3)",
+   "Máquina de garra, carreras y pachinko (3)",
+   "Machine à pince, course et pachinko (3)"
+  ],
+  "gal24": [
+   "夾公仔機、賽車與彈珠機展品（4）",
+   "夾公仔機、賽車與彈珠機展品（4）",
+   "夹公仔机、赛车与弹珠机展品（4）",
+   "Crane game, racing and pachinko displays (4)",
+   "クレーンゲーム・レーシング・パチンコ展示（4）",
+   "크레인 게임·레이싱·파친코 전시 (4)",
+   "Máquina de garra, carreras y pachinko (4)",
+   "Machine à pince, course et pachinko (4)"
+  ],
+  "gal25": [
+   "夾公仔機、賽車與彈珠機展品（5）",
+   "夾公仔機、賽車與彈珠機展品（5）",
+   "夹公仔机、赛车与弹珠机展品（5）",
+   "Crane game, racing and pachinko displays (5)",
+   "クレーンゲーム・レーシング・パチンコ展示（5）",
+   "크레인 게임·레이싱·파친코 전시 (5)",
+   "Máquina de garra, carreras y pachinko (5)",
+   "Machine à pince, course et pachinko (5)"
+  ],
+  "gal26": [
+   "夾公仔機、賽車與彈珠機展品（6）",
+   "夾公仔機、賽車與彈珠機展品（6）",
+   "夹公仔机、赛车与弹珠机展品（6）",
+   "Crane game, racing and pachinko displays (6)",
+   "クレーンゲーム・レーシング・パチンコ展示（6）",
+   "크레인 게임·레이싱·파친코 전시 (6)",
+   "Máquina de garra, carreras y pachinko (6)",
+   "Machine à pince, course et pachinko (6)"
+  ],
+  "gal27": [
+   "夾公仔機、賽車與彈珠機展品（7）",
+   "夾公仔機、賽車與彈珠機展品（7）",
+   "夹公仔机、赛车与弹珠机展品（7）",
+   "Crane game, racing and pachinko displays (7)",
+   "クレーンゲーム・レーシング・パチンコ展示（7）",
+   "크레인 게임·레이싱·파친코 전시 (7)",
+   "Máquina de garra, carreras y pachinko (7)",
+   "Machine à pince, course et pachinko (7)"
+  ],
+  "gal28": [
+   "夾公仔機、賽車與彈珠機展品（8）",
+   "夾公仔機、賽車與彈珠機展品（8）",
+   "夹公仔机、赛车与弹珠机展品（8）",
+   "Crane game, racing and pachinko displays (8)",
+   "クレーンゲーム・レーシング・パチンコ展示（8）",
+   "크레인 게임·레이싱·파친코 전시 (8)",
+   "Máquina de garra, carreras y pachinko (8)",
+   "Machine à pince, course et pachinko (8)"
+  ],
+  "gal29": [
+   "夾公仔機、賽車與彈珠機展品（9）",
+   "夾公仔機、賽車與彈珠機展品（9）",
+   "夹公仔机、赛车与弹珠机展品（9）",
+   "Crane game, racing and pachinko displays (9)",
+   "クレーンゲーム・レーシング・パチンコ展示（9）",
+   "크레인 게임·레이싱·파친코 전시 (9)",
+   "Máquina de garra, carreras y pachinko (9)",
+   "Machine à pince, course et pachinko (9)"
+  ],
+  "gal30": [
+   "企業與地域聯動展品（1）",
+   "企業與地域聯動展品（1）",
+   "企业与地域联动展品（1）",
+   "Corporate and regional collaboration displays (1)",
+   "企業・地域コラボ展示（1）",
+   "기업·지역 콜라보 전시 (1)",
+   "Colaboraciones corporativas y regionales (1)",
+   "Collaborations d'entreprises et régionales (1)"
+  ],
+  "gal31": [
+   "企業與地域聯動展品（2）",
+   "企業與地域聯動展品（2）",
+   "企业与地域联动展品（2）",
+   "Corporate and regional collaboration displays (2)",
+   "企業・地域コラボ展示（2）",
+   "기업·지역 콜라보 전시 (2)",
+   "Colaboraciones corporativas y regionales (2)",
+   "Collaborations d'entreprises et régionales (2)"
+  ],
+  "gal32": [
+   "企業與地域聯動展品（3）",
+   "企業與地域聯動展品（3）",
+   "企业与地域联动展品（3）",
+   "Corporate and regional collaboration displays (3)",
+   "企業・地域コラボ展示（3）",
+   "기업·지역 콜라보 전시 (3)",
+   "Colaboraciones corporativas y regionales (3)",
+   "Collaborations d'entreprises et régionales (3)"
+  ],
+  "gal33": [
+   "企業與地域聯動展品（4）",
+   "企業與地域聯動展品（4）",
+   "企业与地域联动展品（4）",
+   "Corporate and regional collaboration displays (4)",
+   "企業・地域コラボ展示（4）",
+   "기업·지역 콜라보 전시 (4)",
+   "Colaboraciones corporativas y regionales (4)",
+   "Collaborations d'entreprises et régionales (4)"
+  ],
+  "gal34": [
+   "企業與地域聯動展品（5）",
+   "企業與地域聯動展品（5）",
+   "企业与地域联动展品（5）",
+   "Corporate and regional collaboration displays (5)",
+   "企業・地域コラボ展示（5）",
+   "기업·지역 콜라보 전시 (5)",
+   "Colaboraciones corporativas y regionales (5)",
+   "Collaborations d'entreprises et régionales (5)"
+  ],
+  "gal35": [
+   "企業與地域聯動展品（6）",
+   "企業與地域聯動展品（6）",
+   "企业与地域联动展品（6）",
+   "Corporate and regional collaboration displays (6)",
+   "企業・地域コラボ展示（6）",
+   "기업·지역 콜라보 전시 (6)",
+   "Colaboraciones corporativas y regionales (6)",
+   "Collaborations d'entreprises et régionales (6)"
+  ],
+  "gal36": [
+   "企業與地域聯動展品（7）",
+   "企業與地域聯動展品（7）",
+   "企业与地域联动展品（7）",
+   "Corporate and regional collaboration displays (7)",
+   "企業・地域コラボ展示（7）",
+   "기업·지역 콜라보 전시 (7)",
+   "Colaboraciones corporativas y regionales (7)",
+   "Collaborations d'entreprises et régionales (7)"
+  ],
+  "gal37": [
+   "企業與地域聯動展品（8）",
+   "企業與地域聯動展品（8）",
+   "企业与地域联动展品（8）",
+   "Corporate and regional collaboration displays (8)",
+   "企業・地域コラボ展示（8）",
+   "기업·지역 콜라보 전시 (8)",
+   "Colaboraciones corporativas y regionales (8)",
+   "Collaborations d'entreprises et régionales (8)"
+  ],
+  "gal38": [
+   "企業與地域聯動展品（9）",
+   "企業與地域聯動展品（9）",
+   "企业与地域联动展品（9）",
+   "Corporate and regional collaboration displays (9)",
+   "企業・地域コラボ展示（9）",
+   "기업·지역 콜라보 전시 (9)",
+   "Colaboraciones corporativas y regionales (9)",
+   "Collaborations d'entreprises et régionales (9)"
+  ],
+  "gal39": [
+   "企業與地域聯動展品（10）",
+   "企業與地域聯動展品（10）",
+   "企业与地域联动展品（10）",
+   "Corporate and regional collaboration displays (10)",
+   "企業・地域コラボ展示（10）",
+   "기업·지역 콜라보 전시 (10)",
+   "Colaboraciones corporativas y regionales (10)",
+   "Collaborations d'entreprises et régionales (10)"
+  ],
+  "gal40": [
+   "企業與地域聯動展品（11）",
+   "企業與地域聯動展品（11）",
+   "企业与地域联动展品（11）",
+   "Corporate and regional collaboration displays (11)",
+   "企業・地域コラボ展示（11）",
+   "기업·지역 콜라보 전시 (11)",
+   "Colaboraciones corporativas y regionales (11)",
+   "Collaborations d'entreprises et régionales (11)"
+  ],
+  "gal41": [
+   "企業與地域聯動展品（12）",
+   "企業與地域聯動展品（12）",
+   "企业与地域联动展品（12）",
+   "Corporate and regional collaboration displays (12)",
+   "企業・地域コラボ展示（12）",
+   "기업·지역 콜라보 전시 (12)",
+   "Colaboraciones corporativas y regionales (12)",
+   "Collaborations d'entreprises et régionales (12)"
+  ],
+  "gal42": [
+   "珍貴展品與服飾區（1）",
+   "珍貴展品與服飾區（1）",
+   "珍贵展品与服饰区（1）",
+   "Rare exhibits and apparel area (1)",
+   "貴重な展示とアパレルエリア（1）",
+   "귀중한 전시품과 의류 구역 (1)",
+   "Piezas raras y zona de ropa (1)",
+   "Pièces rares et espace vêtements (1)"
+  ],
+  "gal43": [
+   "珍貴展品與服飾區（2）",
+   "珍貴展品與服飾區（2）",
+   "珍贵展品与服饰区（2）",
+   "Rare exhibits and apparel area (2)",
+   "貴重な展示とアパレルエリア（2）",
+   "귀중한 전시품과 의류 구역 (2)",
+   "Piezas raras y zona de ropa (2)",
+   "Pièces rares et espace vêtements (2)"
+  ],
+  "gal44": [
+   "珍貴展品與服飾區（3）",
+   "珍貴展品與服飾區（3）",
+   "珍贵展品与服饰区（3）",
+   "Rare exhibits and apparel area (3)",
+   "貴重な展示とアパレルエリア（3）",
+   "귀중한 전시품과 의류 구역 (3)",
+   "Piezas raras y zona de ropa (3)",
+   "Pièces rares et espace vêtements (3)"
+  ],
+  "gal45": [
+   "珍貴展品與服飾區（4）",
+   "珍貴展品與服飾區（4）",
+   "珍贵展品与服饰区（4）",
+   "Rare exhibits and apparel area (4)",
+   "貴重な展示とアパレルエリア（4）",
+   "귀중한 전시품과 의류 구역 (4)",
+   "Piezas raras y zona de ropa (4)",
+   "Pièces rares et espace vêtements (4)"
+  ],
+  "gal46": [
+   "珍貴展品與服飾區（5）",
+   "珍貴展品與服飾區（5）",
+   "珍贵展品与服饰区（5）",
+   "Rare exhibits and apparel area (5)",
+   "貴重な展示とアパレルエリア（5）",
+   "귀중한 전시품과 의류 구역 (5)",
+   "Piezas raras y zona de ropa (5)",
+   "Pièces rares et espace vêtements (5)"
+  ],
+  "gal47": [
+   "珍貴展品與服飾區（6）",
+   "珍貴展品與服飾區（6）",
+   "珍贵展品与服饰区（6）",
+   "Rare exhibits and apparel area (6)",
+   "貴重な展示とアパレルエリア（6）",
+   "귀중한 전시품과 의류 구역 (6)",
+   "Piezas raras y zona de ropa (6)",
+   "Pièces rares et espace vêtements (6)"
+  ],
+  "gal48": [
+   "珍貴展品與服飾區（7）",
+   "珍貴展品與服飾區（7）",
+   "珍贵展品与服饰区（7）",
+   "Rare exhibits and apparel area (7)",
+   "貴重な展示とアパレルエリア（7）",
+   "귀중한 전시품과 의류 구역 (7)",
+   "Piezas raras y zona de ropa (7)",
+   "Pièces rares et espace vêtements (7)"
+  ],
+  "gal49": [
+   "珍貴展品與服飾區（8）",
+   "珍貴展品與服飾區（8）",
+   "珍贵展品与服饰区（8）",
+   "Rare exhibits and apparel area (8)",
+   "貴重な展示とアパレルエリア（8）",
+   "귀중한 전시품과 의류 구역 (8)",
+   "Piezas raras y zona de ropa (8)",
+   "Pièces rares et espace vêtements (8)"
+  ],
+  "gal50": [
+   "珍貴展品與服飾區（9）",
+   "珍貴展品與服飾區（9）",
+   "珍贵展品与服饰区（9）",
+   "Rare exhibits and apparel area (9)",
+   "貴重な展示とアパレルエリア（9）",
+   "귀중한 전시품과 의류 구역 (9)",
+   "Piezas raras y zona de ropa (9)",
+   "Pièces rares et espace vêtements (9)"
+  ],
+  "gal51": [
+   "珍貴展品與服飾區（10）",
+   "珍貴展品與服飾區（10）",
+   "珍贵展品与服饰区（10）",
+   "Rare exhibits and apparel area (10)",
+   "貴重な展示とアパレルエリア（10）",
+   "귀중한 전시품과 의류 구역 (10)",
+   "Piezas raras y zona de ropa (10)",
+   "Pièces rares et espace vêtements (10)"
+  ],
+  "gal52": [
+   "珍貴展品與服飾區（11）",
+   "珍貴展品與服飾區（11）",
+   "珍贵展品与服饰区（11）",
+   "Rare exhibits and apparel area (11)",
+   "貴重な展示とアパレルエリア（11）",
+   "귀중한 전시품과 의류 구역 (11)",
+   "Piezas raras y zona de ropa (11)",
+   "Pièces rares et espace vêtements (11)"
+  ],
+  "gal53": [
+   "珍貴展品與服飾區（12）",
+   "珍貴展品與服飾區（12）",
+   "珍贵展品与服饰区（12）",
+   "Rare exhibits and apparel area (12)",
+   "貴重な展示とアパレルエリア（12）",
+   "귀중한 전시품과 의류 구역 (12)",
+   "Piezas raras y zona de ropa (12)",
+   "Pièces rares et espace vêtements (12)"
+  ],
+  "gal54": [
+   "珍貴展品與服飾區（13）",
+   "珍貴展品與服飾區（13）",
+   "珍贵展品与服饰区（13）",
+   "Rare exhibits and apparel area (13)",
+   "貴重な展示とアパレルエリア（13）",
+   "귀중한 전시품과 의류 구역 (13)",
+   "Piezas raras y zona de ropa (13)",
+   "Pièces rares et espace vêtements (13)"
+  ],
+  "gal55": [
+   "珍貴展品與服飾區（14）",
+   "珍貴展品與服飾區（14）",
+   "珍贵展品与服饰区（14）",
+   "Rare exhibits and apparel area (14)",
+   "貴重な展示とアパレルエリア（14）",
+   "귀중한 전시품과 의류 구역 (14)",
+   "Piezas raras y zona de ropa (14)",
+   "Pièces rares et espace vêtements (14)"
+  ],
+  "gal56": [
+   "珍貴展品與服飾區（15）",
+   "珍貴展品與服飾區（15）",
+   "珍贵展品与服饰区（15）",
+   "Rare exhibits and apparel area (15)",
+   "貴重な展示とアパレルエリア（15）",
+   "귀중한 전시품과 의류 구역 (15)",
+   "Piezas raras y zona de ropa (15)",
+   "Pièces rares et espace vêtements (15)"
+  ],
+  "gal57": [
+   "珍貴展品與服飾區（16）",
+   "珍貴展品與服飾區（16）",
+   "珍贵展品与服饰区（16）",
+   "Rare exhibits and apparel area (16)",
+   "貴重な展示とアパレルエリア（16）",
+   "귀중한 전시품과 의류 구역 (16)",
+   "Piezas raras y zona de ropa (16)",
+   "Pièces rares et espace vêtements (16)"
+  ],
+  "gal58": [
+   "珍貴展品與服飾區（17）",
+   "珍貴展品與服飾區（17）",
+   "珍贵展品与服饰区（17）",
+   "Rare exhibits and apparel area (17)",
+   "貴重な展示とアパレルエリア（17）",
+   "귀중한 전시품과 의류 구역 (17)",
+   "Piezas raras y zona de ropa (17)",
+   "Pièces rares et espace vêtements (17)"
+  ],
+  "gal59": [
+   "珍貴展品與服飾區（18）",
+   "珍貴展品與服飾區（18）",
+   "珍贵展品与服饰区（18）",
+   "Rare exhibits and apparel area (18)",
+   "貴重な展示とアパレルエリア（18）",
+   "귀중한 전시품과 의류 구역 (18)",
+   "Piezas raras y zona de ropa (18)",
+   "Pièces rares et espace vêtements (18)"
+  ],
+  "gal60": [
+   "你與EVA的房間與開幕日會場（1）",
+   "你與EVA的房間與開幕日會場（1）",
+   "你与EVA的房间与开幕日会场（1）",
+   "Your Eva Room and opening-day venue (1)",
+   "キミとエヴァの部屋と初日の会場（1）",
+   "너와 에바의 방과 개막일 회장 (1)",
+   "Tu habitación Eva y día de apertura (1)",
+   "Ta chambre Eva et jour d'ouverture (1)"
+  ],
+  "gal61": [
+   "你與EVA的房間與開幕日會場（2）",
+   "你與EVA的房間與開幕日會場（2）",
+   "你与EVA的房间与开幕日会场（2）",
+   "Your Eva Room and opening-day venue (2)",
+   "キミとエヴァの部屋と初日の会場（2）",
+   "너와 에바의 방과 개막일 회장 (2)",
+   "Tu habitación Eva y día de apertura (2)",
+   "Ta chambre Eva et jour d'ouverture (2)"
+  ],
+  "gal62": [
+   "你與EVA的房間與開幕日會場（3）",
+   "你與EVA的房間與開幕日會場（3）",
+   "你与EVA的房间与开幕日会场（3）",
+   "Your Eva Room and opening-day venue (3)",
+   "キミとエヴァの部屋と初日の会場（3）",
+   "너와 에바의 방과 개막일 회장 (3)",
+   "Tu habitación Eva y día de apertura (3)",
+   "Ta chambre Eva et jour d'ouverture (3)"
+  ],
+  "gal63": [
+   "你與EVA的房間與開幕日會場（4）",
+   "你與EVA的房間與開幕日會場（4）",
+   "你与EVA的房间与开幕日会场（4）",
+   "Your Eva Room and opening-day venue (4)",
+   "キミとエヴァの部屋と初日の会場（4）",
+   "너와 에바의 방과 개막일 회장 (4)",
+   "Tu habitación Eva y día de apertura (4)",
+   "Ta chambre Eva et jour d'ouverture (4)"
+  ],
+  "gal64": [
+   "你與EVA的房間與開幕日會場（5）",
+   "你與EVA的房間與開幕日會場（5）",
+   "你与EVA的房间与开幕日会场（5）",
+   "Your Eva Room and opening-day venue (5)",
+   "キミとエヴァの部屋と初日の会場（5）",
+   "너와 에바의 방과 개막일 회장 (5)",
+   "Tu habitación Eva y día de apertura (5)",
+   "Ta chambre Eva et jour d'ouverture (5)"
+  ],
+  "gal65": [
+   "你與EVA的房間與開幕日會場（6）",
+   "你與EVA的房間與開幕日會場（6）",
+   "你与EVA的房间与开幕日会场（6）",
+   "Your Eva Room and opening-day venue (6)",
+   "キミとエヴァの部屋と初日の会場（6）",
+   "너와 에바의 방과 개막일 회장 (6)",
+   "Tu habitación Eva y día de apertura (6)",
+   "Ta chambre Eva et jour d'ouverture (6)"
+  ],
+  "gal66": [
+   "你與EVA的房間與開幕日會場（7）",
+   "你與EVA的房間與開幕日會場（7）",
+   "你与EVA的房间与开幕日会场（7）",
+   "Your Eva Room and opening-day venue (7)",
+   "キミとエヴァの部屋と初日の会場（7）",
+   "너와 에바의 방과 개막일 회장 (7)",
+   "Tu habitación Eva y día de apertura (7)",
+   "Ta chambre Eva et jour d'ouverture (7)"
+  ],
+  "gal67": [
+   "你與EVA的房間與開幕日會場（8）",
+   "你與EVA的房間與開幕日會場（8）",
+   "你与EVA的房间与开幕日会场（8）",
+   "Your Eva Room and opening-day venue (8)",
+   "キミとエヴァの部屋と初日の会場（8）",
+   "너와 에바의 방과 개막일 회장 (8)",
+   "Tu habitación Eva y día de apertura (8)",
+   "Ta chambre Eva et jour d'ouverture (8)"
+  ],
+  "gal68": [
+   "你與EVA的房間與開幕日會場（9）",
+   "你與EVA的房間與開幕日會場（9）",
+   "你与EVA的房间与开幕日会场（9）",
+   "Your Eva Room and opening-day venue (9)",
+   "キミとエヴァの部屋と初日の会場（9）",
+   "너와 에바의 방과 개막일 회장 (9)",
+   "Tu habitación Eva y día de apertura (9)",
+   "Ta chambre Eva et jour d'ouverture (9)"
+  ],
+  "gal69": [
+   "你與EVA的房間與開幕日會場（10）",
+   "你與EVA的房間與開幕日會場（10）",
+   "你与EVA的房间与开幕日会场（10）",
+   "Your Eva Room and opening-day venue (10)",
+   "キミとエヴァの部屋と初日の会場（10）",
+   "너와 에바의 방과 개막일 회장 (10)",
+   "Tu habitación Eva y día de apertura (10)",
+   "Ta chambre Eva et jour d'ouverture (10)"
+  ],
+  "gal70": [
+   "你與EVA的房間與開幕日會場（11）",
+   "你與EVA的房間與開幕日會場（11）",
+   "你与EVA的房间与开幕日会场（11）",
+   "Your Eva Room and opening-day venue (11)",
+   "キミとエヴァの部屋と初日の会場（11）",
+   "너와 에바의 방과 개막일 회장 (11)",
+   "Tu habitación Eva y día de apertura (11)",
+   "Ta chambre Eva et jour d'ouverture (11)"
+  ],
+  "gal71": [
+   "你與EVA的房間與開幕日會場（12）",
+   "你與EVA的房間與開幕日會場（12）",
+   "你与EVA的房间与开幕日会场（12）",
+   "Your Eva Room and opening-day venue (12)",
+   "キミとエヴァの部屋と初日の会場（12）",
+   "너와 에바의 방과 개막일 회장 (12)",
+   "Tu habitación Eva y día de apertura (12)",
+   "Ta chambre Eva et jour d'ouverture (12)"
+  ],
+  "gal72": [
+   "年表、EVA STORE重現與會場商品（1）",
+   "年表、EVA STORE重現與會場商品（1）",
+   "年表、EVA STORE重现与会场商品（1）",
+   "Chronology, recreated EVA STORE and venue goods (1)",
+   "年表・EVA STORE再現・会場グッズ（1）",
+   "연표·EVA STORE 재현·회장 굿즈 (1)",
+   "Cronología, EVA STORE recreada y productos (1)",
+   "Chronologie, EVA STORE recréée et produits (1)"
+  ],
+  "gal73": [
+   "年表、EVA STORE重現與會場商品（2）",
+   "年表、EVA STORE重現與會場商品（2）",
+   "年表、EVA STORE重现与会场商品（2）",
+   "Chronology, recreated EVA STORE and venue goods (2)",
+   "年表・EVA STORE再現・会場グッズ（2）",
+   "연표·EVA STORE 재현·회장 굿즈 (2)",
+   "Cronología, EVA STORE recreada y productos (2)",
+   "Chronologie, EVA STORE recréée et produits (2)"
+  ],
+  "gal74": [
+   "年表、EVA STORE重現與會場商品（3）",
+   "年表、EVA STORE重現與會場商品（3）",
+   "年表、EVA STORE重现与会场商品（3）",
+   "Chronology, recreated EVA STORE and venue goods (3)",
+   "年表・EVA STORE再現・会場グッズ（3）",
+   "연표·EVA STORE 재현·회장 굿즈 (3)",
+   "Cronología, EVA STORE recreada y productos (3)",
+   "Chronologie, EVA STORE recréée et produits (3)"
+  ],
+  "gal75": [
+   "年表、EVA STORE重現與會場商品（4）",
+   "年表、EVA STORE重現與會場商品（4）",
+   "年表、EVA STORE重现与会场商品（4）",
+   "Chronology, recreated EVA STORE and venue goods (4)",
+   "年表・EVA STORE再現・会場グッズ（4）",
+   "연표·EVA STORE 재현·회장 굿즈 (4)",
+   "Cronología, EVA STORE recreada y productos (4)",
+   "Chronologie, EVA STORE recréée et produits (4)"
+  ],
+  "gal76": [
+   "年表、EVA STORE重現與會場商品（5）",
+   "年表、EVA STORE重現與會場商品（5）",
+   "年表、EVA STORE重现与会场商品（5）",
+   "Chronology, recreated EVA STORE and venue goods (5)",
+   "年表・EVA STORE再現・会場グッズ（5）",
+   "연표·EVA STORE 재현·회장 굿즈 (5)",
+   "Cronología, EVA STORE recreada y productos (5)",
+   "Chronologie, EVA STORE recréée et produits (5)"
+  ],
+  "gal77": [
+   "年表、EVA STORE重現與會場商品（6）",
+   "年表、EVA STORE重現與會場商品（6）",
+   "年表、EVA STORE重现与会场商品（6）",
+   "Chronology, recreated EVA STORE and venue goods (6)",
+   "年表・EVA STORE再現・会場グッズ（6）",
+   "연표·EVA STORE 재현·회장 굿즈 (6)",
+   "Cronología, EVA STORE recreada y productos (6)",
+   "Chronologie, EVA STORE recréée et produits (6)"
+  ],
+  "gal78": [
+   "年表、EVA STORE重現與會場商品（7）",
+   "年表、EVA STORE重現與會場商品（7）",
+   "年表、EVA STORE重现与会场商品（7）",
+   "Chronology, recreated EVA STORE and venue goods (7)",
+   "年表・EVA STORE再現・会場グッズ（7）",
+   "연표·EVA STORE 재현·회장 굿즈 (7)",
+   "Cronología, EVA STORE recreada y productos (7)",
+   "Chronologie, EVA STORE recréée et produits (7)"
+  ],
+  "gal79": [
+   "年表、EVA STORE重現與會場商品（8）",
+   "年表、EVA STORE重現與會場商品（8）",
+   "年表、EVA STORE重现与会场商品（8）",
+   "Chronology, recreated EVA STORE and venue goods (8)",
+   "年表・EVA STORE再現・会場グッズ（8）",
+   "연표·EVA STORE 재현·회장 굿즈 (8)",
+   "Cronología, EVA STORE recreada y productos (8)",
+   "Chronologie, EVA STORE recréée et produits (8)"
+  ],
+  "gal80": [
+   "年表、EVA STORE重現與會場商品（9）",
+   "年表、EVA STORE重現與會場商品（9）",
+   "年表、EVA STORE重现与会场商品（9）",
+   "Chronology, recreated EVA STORE and venue goods (9)",
+   "年表・EVA STORE再現・会場グッズ（9）",
+   "연표·EVA STORE 재현·회장 굿즈 (9)",
+   "Cronología, EVA STORE recreada y productos (9)",
+   "Chronologie, EVA STORE recréée et produits (9)"
+  ],
+  "gal81": [
+   "年表、EVA STORE重現與會場商品（10）",
+   "年表、EVA STORE重現與會場商品（10）",
+   "年表、EVA STORE重现与会场商品（10）",
+   "Chronology, recreated EVA STORE and venue goods (10)",
+   "年表・EVA STORE再現・会場グッズ（10）",
+   "연표·EVA STORE 재현·회장 굿즈 (10)",
+   "Cronología, EVA STORE recreada y productos (10)",
+   "Chronologie, EVA STORE recréée et produits (10)"
+  ],
+  "gal82": [
+   "年表、EVA STORE重現與會場商品（11）",
+   "年表、EVA STORE重現與會場商品（11）",
+   "年表、EVA STORE重现与会场商品（11）",
+   "Chronology, recreated EVA STORE and venue goods (11)",
+   "年表・EVA STORE再現・会場グッズ（11）",
+   "연표·EVA STORE 재현·회장 굿즈 (11)",
+   "Cronología, EVA STORE recreada y productos (11)",
+   "Chronologie, EVA STORE recréée et produits (11)"
+  ],
+  "gal83": [
+   "年表、EVA STORE重現與會場商品（12）",
+   "年表、EVA STORE重現與會場商品（12）",
+   "年表、EVA STORE重现与会场商品（12）",
+   "Chronology, recreated EVA STORE and venue goods (12)",
+   "年表・EVA STORE再現・会場グッズ（12）",
+   "연표·EVA STORE 재현·회장 굿즈 (12)",
+   "Cronología, EVA STORE recreada y productos (12)",
+   "Chronologie, EVA STORE recréée et produits (12)"
+  ],
+  "gal84": [
+   "年表、EVA STORE重現與會場商品（13）",
+   "年表、EVA STORE重現與會場商品（13）",
+   "年表、EVA STORE重现与会场商品（13）",
+   "Chronology, recreated EVA STORE and venue goods (13)",
+   "年表・EVA STORE再現・会場グッズ（13）",
+   "연표·EVA STORE 재현·회장 굿즈 (13)",
+   "Cronología, EVA STORE recreada y productos (13)",
+   "Chronologie, EVA STORE recréée et produits (13)"
+  ],
+  "gal85": [
+   "年表、EVA STORE重現與會場商品（14）",
+   "年表、EVA STORE重現與會場商品（14）",
+   "年表、EVA STORE重现与会场商品（14）",
+   "Chronology, recreated EVA STORE and venue goods (14)",
+   "年表・EVA STORE再現・会場グッズ（14）",
+   "연표·EVA STORE 재현·회장 굿즈 (14)",
+   "Cronología, EVA STORE recreada y productos (14)",
+   "Chronologie, EVA STORE recréée et produits (14)"
+  ],
+  "gal86": [
+   "年表、EVA STORE重現與會場商品（15）",
+   "年表、EVA STORE重現與會場商品（15）",
+   "年表、EVA STORE重现与会场商品（15）",
+   "Chronology, recreated EVA STORE and venue goods (15)",
+   "年表・EVA STORE再現・会場グッズ（15）",
+   "연표·EVA STORE 재현·회장 굿즈 (15)",
+   "Cronología, EVA STORE recreada y productos (15)",
+   "Chronologie, EVA STORE recréée et produits (15)"
+  ],
+  "gal87": [
+   "年表、EVA STORE重現與會場商品（16）",
+   "年表、EVA STORE重現與會場商品（16）",
+   "年表、EVA STORE重现与会场商品（16）",
+   "Chronology, recreated EVA STORE and venue goods (16)",
+   "年表・EVA STORE再現・会場グッズ（16）",
+   "연표·EVA STORE 재현·회장 굿즈 (16)",
+   "Cronología, EVA STORE recreada y productos (16)",
+   "Chronologie, EVA STORE recréée et produits (16)"
+  ],
+  "gal88": [
+   "年表、EVA STORE重現與會場商品（17）",
+   "年表、EVA STORE重現與會場商品（17）",
+   "年表、EVA STORE重现与会场商品（17）",
+   "Chronology, recreated EVA STORE and venue goods (17)",
+   "年表・EVA STORE再現・会場グッズ（17）",
+   "연표·EVA STORE 재현·회장 굿즈 (17)",
+   "Cronología, EVA STORE recreada y productos (17)",
+   "Chronologie, EVA STORE recréée et produits (17)"
+  ],
+  "gal89": [
+   "會場商品與軟雪糕（1）",
+   "會場商品與軟雪糕（1）",
+   "会场商品与软雪糕（1）",
+   "Venue goods and soft-serve (1)",
+   "会場グッズとソフトクリーム（1）",
+   "회장 굿즈와 소프트아이스크림 (1)",
+   "Productos del recinto y helado blando (1)",
+   "Produits du lieu et glace molle (1)"
+  ],
+  "gal90": [
+   "會場商品與軟雪糕（2）",
+   "會場商品與軟雪糕（2）",
+   "会场商品与软雪糕（2）",
+   "Venue goods and soft-serve (2)",
+   "会場グッズとソフトクリーム（2）",
+   "회장 굿즈와 소프트아이스크림 (2)",
+   "Productos del recinto y helado blando (2)",
+   "Produits du lieu et glace molle (2)"
+  ],
+  "gal91": [
+   "會場商品與軟雪糕（3）",
+   "會場商品與軟雪糕（3）",
+   "会场商品与软雪糕（3）",
+   "Venue goods and soft-serve (3)",
+   "会場グッズとソフトクリーム（3）",
+   "회장 굿즈와 소프트아이스크림 (3)",
+   "Productos del recinto y helado blando (3)",
+   "Produits du lieu et glace molle (3)"
+  ],
+  "gal92": [
+   "會場商品與軟雪糕（4）",
+   "會場商品與軟雪糕（4）",
+   "会场商品与软雪糕（4）",
+   "Venue goods and soft-serve (4)",
+   "会場グッズとソフトクリーム（4）",
+   "회장 굿즈와 소프트아이스크림 (4)",
+   "Productos del recinto y helado blando (4)",
+   "Produits du lieu et glace molle (4)"
+  ],
+  "gal93": [
+   "會場商品與軟雪糕（5）",
+   "會場商品與軟雪糕（5）",
+   "会场商品与软雪糕（5）",
+   "Venue goods and soft-serve (5)",
+   "会場グッズとソフトクリーム（5）",
+   "회장 굿즈와 소프트아이스크림 (5)",
+   "Productos del recinto y helado blando (5)",
+   "Produits du lieu et glace molle (5)"
+  ],
+  "gal94": [
+   "會場商品與軟雪糕（6）",
+   "會場商品與軟雪糕（6）",
+   "会场商品与软雪糕（6）",
+   "Venue goods and soft-serve (6)",
+   "会場グッズとソフトクリーム（6）",
+   "회장 굿즈와 소프트아이스크림 (6)",
+   "Productos del recinto y helado blando (6)",
+   "Produits du lieu et glace molle (6)"
+  ],
+  "gal95": [
+   "會場商品與軟雪糕（7）",
+   "會場商品與軟雪糕（7）",
+   "会场商品与软雪糕（7）",
+   "Venue goods and soft-serve (7)",
+   "会場グッズとソフトクリーム（7）",
+   "회장 굿즈와 소프트아이스크림 (7)",
+   "Productos del recinto y helado blando (7)",
+   "Produits du lieu et glace molle (7)"
+  ],
+  "gal96": [
+   "會場商品與軟雪糕（8）",
+   "會場商品與軟雪糕（8）",
+   "会场商品与软雪糕（8）",
+   "Venue goods and soft-serve (8)",
+   "会場グッズとソフトクリーム（8）",
+   "회장 굿즈와 소프트아이스크림 (8)",
+   "Productos del recinto y helado blando (8)",
+   "Produits du lieu et glace molle (8)"
+  ],
+  "gal97": [
+   "會場商品與軟雪糕（9）",
+   "會場商品與軟雪糕（9）",
+   "会场商品与软雪糕（9）",
+   "Venue goods and soft-serve (9)",
+   "会場グッズとソフトクリーム（9）",
+   "회장 굿즈와 소프트아이스크림 (9)",
+   "Productos del recinto y helado blando (9)",
+   "Produits du lieu et glace molle (9)"
+  ],
+  "gal98": [
+   "會場商品與軟雪糕（10）",
+   "會場商品與軟雪糕（10）",
+   "会场商品与软雪糕（10）",
+   "Venue goods and soft-serve (10)",
+   "会場グッズとソフトクリーム（10）",
+   "회장 굿즈와 소프트아이스크림 (10)",
+   "Productos del recinto y helado blando (10)",
+   "Produits du lieu et glace molle (10)"
+  ],
+  "gal99": [
+   "會場商品與軟雪糕（11）",
+   "會場商品與軟雪糕（11）",
+   "会场商品与软雪糕（11）",
+   "Venue goods and soft-serve (11)",
+   "会場グッズとソフトクリーム（11）",
+   "회장 굿즈와 소프트아이스크림 (11)",
+   "Productos del recinto y helado blando (11)",
+   "Produits du lieu et glace molle (11)"
+  ],
+  "gal100": [
+   "會場商品與軟雪糕（12）",
+   "會場商品與軟雪糕（12）",
+   "会场商品与软雪糕（12）",
+   "Venue goods and soft-serve (12)",
+   "会場グッズとソフトクリーム（12）",
+   "회장 굿즈와 소프트아이스크림 (12)",
+   "Productos del recinto y helado blando (12)",
+   "Produits du lieu et glace molle (12)"
+  ],
+  "gal101": [
+   "會場商品與軟雪糕（13）",
+   "會場商品與軟雪糕（13）",
+   "会场商品与软雪糕（13）",
+   "Venue goods and soft-serve (13)",
+   "会場グッズとソフトクリーム（13）",
+   "회장 굿즈와 소프트아이스크림 (13)",
+   "Productos del recinto y helado blando (13)",
+   "Produits du lieu et glace molle (13)"
+  ],
+  "gal102": [
+   "會場商品與軟雪糕（14）",
+   "會場商品與軟雪糕（14）",
+   "会场商品与软雪糕（14）",
+   "Venue goods and soft-serve (14)",
+   "会場グッズとソフトクリーム（14）",
+   "회장 굿즈와 소프트아이스크림 (14)",
+   "Productos del recinto y helado blando (14)",
+   "Produits du lieu et glace molle (14)"
   ]
- }
+ },
+ "related": [
+  "collab:e4"
+ ],
+ "images": [
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-18b55ca3c3f2fbd0d2488d87c0f899b1.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0da66594bcf35770e603eb3e695060d4.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-ffd20f48eac18aa01dec6ee0fa9404bb.webp",
+   "altKey": "gal3"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-85cacf2c2216f82c23a347d931687f37.webp",
+   "altKey": "gal4"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2ee35ea341c527eafa1e8ffb4e9ad47c.webp",
+   "altKey": "gal5"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3c44c47ccffbd9421c87c7ad70c503fe.webp",
+   "altKey": "gal6"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0973325ffc3aa632202b9ab7bc3f255e.webp",
+   "altKey": "gal7"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cfd7a134695fe6fa10e022175609cde6.webp",
+   "altKey": "gal8"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1792f4b7f2a517fc0299119f7607683d.webp",
+   "altKey": "gal9"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c8661bf159f71eb8b29bb24505f1ef7b.webp",
+   "altKey": "gal10"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ea56ef040f2cffb30b74e946049e5322.webp",
+   "altKey": "gal11"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-516c119add6bf913c9f0807b99e716a9.webp",
+   "altKey": "gal12"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5ea61acfe056aaa17dcb2a69b5d5d46e.webp",
+   "altKey": "gal13"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-03ee780d725c28a23f51a3ec537dba6c.webp",
+   "altKey": "gal14"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3fd1840fbc0fffe899777d391ac0e9e.webp",
+   "altKey": "gal15"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c47df2891f4cdccfd0bb0ca568a5ed6e.webp",
+   "altKey": "gal16"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e23833596f29dd93a7c11207f8bdd366.webp",
+   "altKey": "gal17"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0a7bc99f6910d2b01683b7f0250c7d09.webp",
+   "altKey": "gal18"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0e2f5477f3b9cb71131d9549c5b8fe63.webp",
+   "altKey": "gal19"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3d1dba530f9d1e4ce231c1779372b8d6.webp",
+   "altKey": "gal20"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bccc806b71584cc4ba6056c747803f2c.webp",
+   "altKey": "gal21"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-be56e56a28c279f1a5a5040f62ffbfee.webp",
+   "altKey": "gal22"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-56996246afa12bd1332442386d98a70a.webp",
+   "altKey": "gal23"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3ffa82daa9887d0d4cc06a4a5e16fc74.webp",
+   "altKey": "gal24"
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9a06cc587e0dde76fd2a1bc07d2b4738.webp",
+   "altKey": "gal25"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dfaca38cfec8c196939469c471503bbb.webp",
+   "altKey": "gal26"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2b1e678bc57da04e4d92b2ca33731e3e.webp",
+   "altKey": "gal27"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2a299a787dc1be4bbc7f938079b8fadf.webp",
+   "altKey": "gal28"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b157142bcc52d2f3e6d184751ece6837.webp",
+   "altKey": "gal29"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8bb36678923d8f6b2cd86c39346020a2.webp",
+   "altKey": "gal30"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-00253b74298466c91447edde4ea818dd.webp",
+   "altKey": "gal31"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-22565c2ceeab11f4bd7138c30b39b11d.webp",
+   "altKey": "gal32"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6cdee7869d8b44bc4a3d6a8414bb4f9f.webp",
+   "altKey": "gal33"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b99aa923e03eb6c0e89294548e9a2cd3.webp",
+   "altKey": "gal34"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-490b22805f08f5084074b9e19763139c.webp",
+   "altKey": "gal35"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-766c625b0cfa5e5d9a14c2e3189baa26.webp",
+   "altKey": "gal36"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0a8a7f8aca575f51d13c21b5c73d996b.webp",
+   "altKey": "gal37"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-275ad7bbce6be8952d4243e3e664871c.webp",
+   "altKey": "gal38"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d06a5fbfc2b798eea0b4b1cddb1b830b.webp",
+   "altKey": "gal39"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a1c4db2d70de6c50813bbf8eb8f91264.webp",
+   "altKey": "gal40"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aab2716b1a58f0c84bc8d7b2733b9263.webp",
+   "altKey": "gal41"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0856804817caebae78324a7ebb1a9fd1.webp",
+   "altKey": "gal42"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bc94f6b49d8b2994c38019f384ff2bb3.webp",
+   "altKey": "gal43"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-01d1ce5c16fc366245202eff0c1da0e0.webp",
+   "altKey": "gal44"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-77d09f2d823801ba02d7ab63c39debc8.webp",
+   "altKey": "gal45"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dd9e84613dcb30811abebbd4d917121b.webp",
+   "altKey": "gal46"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-331f718dbdaab0c8835fc50df6de63cb.webp",
+   "altKey": "gal47"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e372c30843f469ba0e37ad36cc6704c8.webp",
+   "altKey": "gal48"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d06fb7f8e24e7823fb98a2d7051b0185.webp",
+   "altKey": "gal49"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ef2690f8b52495ada8ba7616f57e3201.webp",
+   "altKey": "gal50"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cee1626ed1fdca52a5646e17a0ee5a3a.webp",
+   "altKey": "gal51"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-ff1254af91990ddff85ee864f7f6ccdb.webp",
+   "altKey": "gal52"
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-96eb8feea79ce76550f784449eaf617f.webp",
+   "altKey": "gal53"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f473d22ff58f6ecd26d1fb553e994ac8.webp",
+   "altKey": "gal54"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d10f61b064e185c1017131f0f9d8cfd6.webp",
+   "altKey": "gal55"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7e9ad533eb1fb245b586c6d319e7ca6c.webp",
+   "altKey": "gal56"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0b141cd4c8e7d570be57aa057da15179.webp",
+   "altKey": "gal57"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dc11827b96e24b6a73b306e173e1877c.webp",
+   "altKey": "gal58"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e26248604d4814a3f2663a3fdca123cd.webp",
+   "altKey": "gal59"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-478cb9939cbd023b1ff775e4e3954f42.webp",
+   "altKey": "gal60"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4e9ac199cfb88496e7d2ab97d2c28474.webp",
+   "altKey": "gal61"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e461e2588d8bcc570b2bebe744fd95fa.webp",
+   "altKey": "gal62"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dc2659b1991748f05c4c3dde0a6bc7f2.webp",
+   "altKey": "gal63"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cc817b89d572c8a1fb046c03889e6d1f.webp",
+   "altKey": "gal64"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cfe6e0a606a275750589d968522341c3.webp",
+   "altKey": "gal65"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3f5885346ef4386551c1e28ac331fd48.webp",
+   "altKey": "gal66"
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9d1270e45be1ea100142f447b54fba44.webp",
+   "altKey": "gal67"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-67e1a0fd757eda8ed7f424a7c1e9ce25.webp",
+   "altKey": "gal68"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-71dfad7511aa33b6e09c9a06cede73ec.webp",
+   "altKey": "gal69"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-84a2b64eedc4bb8a3e517e4f14a83920.webp",
+   "altKey": "gal70"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e17ffd0f7466c7accbc36abebd060d37.webp",
+   "altKey": "gal71"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-af99615895b460e03a27364102e38707.webp",
+   "altKey": "gal72"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-597f915e77915bc91f535150f3162812.webp",
+   "altKey": "gal73"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b50a6a4d65e82a6238f09ea2cca0303.webp",
+   "altKey": "gal74"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-06b25ce83c74feb6d9e9995d47b02ec7.webp",
+   "altKey": "gal75"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1bbd4c10a52a8dd5f9333f6baab41f06.webp",
+   "altKey": "gal76"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-89ab5b5fc4b397c182bd33018182e1a4.webp",
+   "altKey": "gal77"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c1099f27a02bbc12a8db900a0b04397f.webp",
+   "altKey": "gal78"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5449ff85904115a0ee4cd3cb330b63b5.webp",
+   "altKey": "gal79"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7826d27a9159b371743eda8fd7cd1ae3.webp",
+   "altKey": "gal80"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-32ae9c4c89caf03454634e54448844ee.webp",
+   "altKey": "gal81"
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9c48d10e50500036343f9d8c9a2d29bd.webp",
+   "altKey": "gal82"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f48b6d046bb946b704dfe4821956747d.webp",
+   "altKey": "gal83"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-39c17982d6745811fcea4c6186558b19.webp",
+   "altKey": "gal84"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d03cb845d3a294874588a33d7f994741.webp",
+   "altKey": "gal85"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c82fb902e2e8b30369bd1ebec9df2e76.webp",
+   "altKey": "gal86"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ab7381a2951c726cea1e9083f2f8fa18.webp",
+   "altKey": "gal87"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-373f0cc65ecb9f510e14873b5fa0fe6a.webp",
+   "altKey": "gal88"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-05f626130ab39fe09688567db0ea8c15.webp",
+   "altKey": "gal89"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4ebbae2e8c6bc2aaf3d8b20516beb655.webp",
+   "altKey": "gal90"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3303262137d9b6983d6f4d8837a0bdee.webp",
+   "altKey": "gal91"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ec4c2d1d12c0b244fb86feb39cd30d04.webp",
+   "altKey": "gal92"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f2670086897e2a61d37d73e04e85b016.webp",
+   "altKey": "gal93"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2f421d002e90bfa0b0dbae52154d19d0.webp",
+   "altKey": "gal94"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-24c638cee1b28b75b6f22b9de8d5dc4a.webp",
+   "altKey": "gal95"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7d83c4d5c5b1663c2fddd3be09c19066.webp",
+   "altKey": "gal96"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e36078a74249c2caf65bc22498a5878c.webp",
+   "altKey": "gal97"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c802b6f606a20c380321d51146e6141.webp",
+   "altKey": "gal98"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aa77a04d474d72d550538e314bcf4375.webp",
+   "altKey": "gal99"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-ccd7d802b6e6a08d7b91578e4e508e4d.webp",
+   "altKey": "gal100"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2b40d74c7c0a01ed277594c4f59b141.webp",
+   "altKey": "gal101"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a162d28b34d1094450110992ed9fbb17.webp",
+   "altKey": "gal102"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 103,
+  "detailsChecked": true,
+  "imagesOmitted": "Header og:image EVAEXPO_report.jpg counted once (640x350 thumbnail in page chrome is the same image, near-duplicate); ranking/related thumbnails excluded."
+ },
+ "updatedAt": "2026-12-22"
 }

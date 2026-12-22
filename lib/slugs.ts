@@ -5,8 +5,9 @@
  * URLs use slugs.
  *
  * Legacy id URLs no longer redirect (the stub pages were removed
- * on 2026-12-20 to cut dist size), so every internal link must be
- * resolved to the current slug URL at render time. Record bodies
+ * on 2026-12-20 to cut dist size; only the raw-id URLs frozen in
+ * data/slug-redirects.json keep stubs), so every internal link
+ * must be resolved to the current slug URL at render time. Record bodies
  * and content partials still carry old-id hrefs (/news/eva-25105/,
  * ../eva-28313/) and dictionary-key hrefs (/codex/seele/ for the
  * org-seele record); resolveInternalPath maps those through the

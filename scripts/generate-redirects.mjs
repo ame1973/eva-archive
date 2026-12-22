@@ -5,8 +5,7 @@
  * language chosen by script at runtime. GitHub Pages is static
  * hosting with no server redirects, so each short link needs a
  * physical stub file (~0.5KB, canonical + noindex + refresh).
- * Legacy code-id and moved-section URL stubs were removed on
- * 2026-12-20; those old URLs now 404.
+ * Also preserve published raw IDs, merged records and /yue/ paths.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -47,52 +46,64 @@ function redirect(from, to) {
     '</head><body><a href="' + to + '">EVA Archive</a></body></html>\n');
 }
 
-for (const { slug, target } of Object.values(merges)) {
-  const destination = slugs.news[target] ?? target;
-  for (const prefix of prefixes) {
-    redirect(prefix + 'news/' + slug, '/' + prefix + 'news/' + destination + '/');
+const liveKeys = new Set(
+  Object.entries(detailRecordIds()).flatMap(([section, ids]) =>
+    ids.map((id) => `${section}:${id}`),
+  ),
+);
+
+const movedRecords = new Map([
+  ['games:girlfriend-of-steel-2nd', 'manga/#angelic-days'],
+  ['collab:t55', 'collab/' + slugs.collab.t315 + '/'],
+]);
+for (const [id, { target }] of Object.entries(merges)) {
+  movedRecords.set('news:' + id, 'news/' + slugs.news[target] + '/');
+}
+
+// Keep the final destination for each locale so /yue/ never chains
+// through another redirect on its way to the Traditional Chinese page.
+const redirects = new Map();
+for (const [key, target] of movedRecords) {
+  const [section, id] = key.split(':');
+  const slug = section === 'news' ? merges[id].slug : slugs[section][id] ?? id;
+  redirects.set(section + '/' + slug + '/', target);
+}
+const slugRedirects = JSON.parse(fs.readFileSync(path.join(root, 'data/slug-redirects.json'), 'utf8'));
+for (const [section, map] of Object.entries(slugRedirects)) {
+  for (const [oldId, slug] of Object.entries(map)) {
+    const from = section + '/' + oldId + '/';
+    if (!liveKeys.has(section + ':' + oldId) || slugs[section]?.[oldId] !== slug || redirects.has(from)) {
+      throw new Error('Invalid slug redirect: ' + from);
+    }
+    redirects.set(from, section + '/' + slug + '/');
   }
 }
-for (const prefix of prefixes) {
-  redirect(prefix + 'games/girlfriend-of-steel-2nd', '/' + prefix + 'manga/#angelic-days');
+for (const [from, to] of redirects) {
+  for (const prefix of prefixes) redirect(prefix + from, '/' + prefix + to);
 }
+console.log('Localized redirect stubs:', redirects.size * prefixes.length);
 
 const traditional = path.join(outDir, 'zh-Hant');
 for (const name of fs.readdirSync(traditional, { recursive: true })) {
   if (path.basename(name) !== 'index.html') continue;
   const relative = name.slice(0, -'index.html'.length).split(path.sep).join('/');
-  const old = Object.values(merges).find(({ slug }) => relative === 'news/' + slug + '/');
-  let target = '/zh-Hant/' + relative;
-  if (old) target = '/zh-Hant/news/' + (slugs.news[old.target] ?? old.target) + '/';
-  if (relative === 'games/girlfriend-of-steel-2nd/') target = '/zh-Hant/manga/#angelic-days';
-  redirect('yue/' + relative, target);
+  redirect('yue/' + relative, '/zh-Hant/' + (redirects.get(relative) ?? relative));
 }
 let skipped = 0;
 
 const shortlinks = JSON.parse(
   fs.readFileSync(path.join(root, 'data', 'shortlinks.json'), 'utf8'),
 );
-/* Only records that still exist get a stub. A merged/deleted
+/* Only live records and known moves get a stub. A merged/deleted
    record's code stays in the registry forever (codes are never
    reused) but must not emit a stub pointing at a 404. */
-const liveKeys = new Set(
-  Object.entries(detailRecordIds()).flatMap(([section, ids]) =>
-    ids.map((id) => `${section}:${id}`),
-  ),
-);
 let shortWritten = 0;
 let stale = 0;
 for (const [code, key] of Object.entries(shortlinks.codes ?? {})) {
-  const movedComic = key === 'games:girlfriend-of-steel-2nd';
-  const merged = key.startsWith('news:') ? merges[key.slice(5)] : null;
-  if (!movedComic && !merged && !liveKeys.has(key)) { stale += 1; continue; }
-  const sep = key.indexOf(':');
-  const section = key.slice(0, sep);
-  const id = merged?.target ?? key.slice(sep + 1);
-  /* Records without a slug entry live at their raw-id URL
-     (lib/slugs.ts slugFor fallback); their stub targets it. */
-  const slug = slugs[section]?.[id] ?? id;
-  const targetPath = movedComic ? '/manga/#angelic-days' : `/${section}/${slug}/`;
+  const moved = movedRecords.get(key);
+  if (!moved && !liveKeys.has(key)) { stale += 1; continue; }
+  const [section, id] = key.split(':');
+  const targetPath = moved ? '/' + moved : `/${section}/${slugs[section][id]}/`;
   const dir = path.join(outDir, 's', code);
   const file = path.join(dir, 'index.html');
   if (fs.existsSync(file)) { skipped += 1; continue; }

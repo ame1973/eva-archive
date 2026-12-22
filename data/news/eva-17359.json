@@ -1,21 +1,26 @@
 {
  "id": "eva-17359",
  "publishedAt": "2022-08-04",
- "publishedStatus": "confirmed",
+ "publishedStatus": "provisional",
  "eventPeriod": null,
  "sources": [
   {
    "href": "https://www.eva-info.jp/17359",
    "label": "EVA INFO JP",
    "publishedAt": "2022-08-04"
+  },
+  {
+   "href": "https://bpnavi.jp/t/eva_f12",
+   "label": "一番くじ倶楽部",
+   "publishedAt": null
   }
  ],
  "category": "goods",
  "regions": [
   "jp"
  ],
- "search": "「一番賞 福音戰士～使徒來襲～」決定2022年12月上旬發售 Ichiban Kuji Evangelion: Angel Attack Due Early December 2022 「一番くじ エヴァンゲリオン ～使徒、襲来～」2022年12月上旬発売決定|cat.news",
- "image": null,
+ "search": "一番くじ エヴァンゲリオン 使徒襲来 一番賞 MEGAIMPACT 初号機 第4の使徒 渚カヲル 葛城ミサト ペンペン BANDAI SPIRITS |cat.news",
+ "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f9e501e5cbc0639749b9b6bfab18bae0.webp",
  "link": "https://www.eva-info.jp/17359",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +35,135 @@
    "4 août 2022"
   ],
   "t": [
-   "「一番賞 福音戰士～使徒來襲～」決定2022年12月上旬發售",
-   "「一番賞 福音戰士～使徒來襲～」決定2022年12月上旬發售",
-   "「一番赏 福音战士～使徒来袭～」决定2022年12月上旬发售",
-   "Ichiban Kuji Evangelion: Angel Attack Due Early December 2022",
-   "「一番くじ エヴァンゲリオン ～使徒、襲来～」2022年12月上旬発売決定",
-   "「이치반쿠지 에반게리온 ~사도 습래~」 2022년 12월 상순 발매 결정",
-   "Ichiban Kuji Evangelion: Ataque del Ángel, principios de diciembre de 2022",
-   "Ichiban Kuji Evangelion : Attaque de l'Ange, début décembre 2022"
+   "「一番賞 福音戰士～使徒來襲～」2022年12月3日起發售",
+   "「一番賞 福音戰士～使徒來襲～」2022年12月3日起發售",
+   "“一番赏 福音战士～使徒来袭～”2022年12月3日起发售",
+   "Ichiban Kuji Evangelion: Angel Attack on sale from 3 December 2022",
+   "「一番くじ エヴァンゲリオン ～使徒、襲来～」2022年12月3日より発売",
+   "이치반쿠지 에반게리온 ~사도 습래~ 2022년 12월 3일부터 발매",
+   "Ichiban Kuji Evangelion: Ataque del Ángel desde el 3 de diciembre de 2022",
+   "Ichiban Kuji Evangelion : Attaque de l'Ange dès le 3 décembre 2022"
   ],
   "short": [
-   "「一番賞 福音戰士～使徒來襲～」決定2022年12月上旬發售，每抽700日圓，先行公開A至E賞圖片。",
-   "「一番賞 福音戰士～使徒來襲～」決定2022年12月上旬發售，每抽700日圓，先行公開A至E賞圖片。",
-   "「一番赏 福音战士～使徒来袭～」决定2022年12月上旬发售，每抽700日圆，先行公开A至E赏图片。",
-   "Ichiban Kuji Evangelion: Angel Attack was set for early December 2022 at ¥700 per draw, with prizes A–E previewed.",
-   "「一番くじ エヴァンゲリオン ～使徒、襲来～」が2022年12月上旬発売決定、1回700円、A～E賞画像を先行公開。",
-   "「이치반쿠지 에반게리온 ~사도 습래~」가 2022년 12월 상순 발매 결정, 1회 700엔, A~E상 이미지를 선행 공개했다.",
-   "Ichiban Kuji Evangelion: Ataque del Ángel saldría a principios de diciembre de 2022 a 700 yenes, con premios A–E adelantados.",
-   "Ichiban Kuji Evangelion : Attaque de l'Ange était prévu début décembre 2022 à 700 yens, lots A–E dévoilés."
+   "「一番賞 福音戰士～使徒來襲～」2022年12月3日起順次發售，每抽700日圓（含稅），A至E賞為初號機、第4使徒、渚薰、葛城美里、PenPen模型。",
+   "「一番賞 福音戰士～使徒來襲～」2022年12月3日起順次發售，每抽700日圓（含稅），A至E賞為初號機、第4使徒、渚薰、葛城美里、PenPen模型。",
+   "“一番赏 福音战士～使徒来袭～”2022年12月3日起顺次发售，每抽700日圆（含税），A至E赏为初号机、第4使徒、渚薰、葛城美里、PenPen模型。",
+   "Ichiban Kuji Evangelion: Angel Attack went on sale sequentially from 3 December 2022 at ¥700 tax included per draw, with A–E prizes Unit-01, Fourth Angel, Kaworu, Misato and Pen Pen figures.",
+   "「一番くじ エヴァンゲリオン ～使徒、襲来～」が2022年12月3日より順次発売、1回700円（税込）。A〜E賞は初号機、第4の使徒、渚カヲル、葛城ミサト、ペンペンのフィギュアだった。",
+   "이치반쿠지 에반게리온 ~사도 습래~가 2022년 12월 3일부터 순차 발매됐고 1회 700엔(세금 포함), A~E상은 초호기, 제4사도, 나기사 카오루, 카츠라기 미사토, 펜펜 피규어였다.",
+   "Ichiban Kuji Evangelion: Ataque del Ángel salió secuencialmente desde el 3 de diciembre de 2022, 700 yenes con impuestos por sorteo, premios A–E figuras Unidad-01, Cuarto Ángel, Kaworu, Misato y Pen Pen.",
+   "Ichiban Kuji Evangelion : Attaque de l'Ange est sorti progressivement dès le 3 décembre 2022, 700 yens taxes incluses par tirage, lots A–E figurines Unité-01, Quatrième Ange, Kaworu, Misato et Pen Pen."
   ],
   "full": [
-   "<h4>概要</h4><p>「一番賞 福音戰士～使徒來襲～」決定2022年12月上旬發售，每抽700日圓，先行公開A至E賞圖片。</p><h4>詳情</h4><p>以MEGAIMPACT重現初號機對使徒首戰，司令服渚薰、夾克葛城美里與PenPen首次模型化。</p>",
-   "<h4>概要</h4><p>「一番賞 福音戰士～使徒來襲～」決定2022年12月上旬發售，每抽700日圓，先行公開A至E賞圖片。</p><h4>詳情</h4><p>以MEGAIMPACT重現初號機對使徒首戰，司令服渚薰、夾克葛城美里與PenPen首次模型化。</p>",
-   "<h4>概要</h4><p>「一番赏 福音战士～使徒来袭～」决定2022年12月上旬发售，每抽700日圆，先行公开A至E赏图片。</p><h4>详情</h4><p>以MEGAIMPACT重现初号机对使徒首战，司令服渚薰、夹克葛城美里与PenPen首次模型化。</p>",
-   "<h4>Overview</h4><p>Ichiban Kuji Evangelion: Angel Attack was set for early December 2022 at ¥700 per draw, with prizes A–E previewed.</p><h4>Details</h4><p>MEGAIMPACT recreates Unit-01's first Angel battle; commander-uniform Kaworu, jacket Misato and Pen Pen got first figures.</p>",
-   "<h4>概要</h4><p>「一番くじ エヴァンゲリオン ～使徒、襲来～」が2022年12月上旬発売決定、1回700円、A～E賞画像を先行公開。</p><h4>詳細</h4><p>初号機対使徒の初バトルをMEGAIMPACTで再現し、司令服の渚カヲル、ジャケット姿の葛城ミサト、ペンペンが初フィギュア化。</p>",
-   "<h4>개요</h4><p>「이치반쿠지 에반게리온 ~사도 습래~」가 2022년 12월 상순 발매 결정, 1회 700엔, A~E상 이미지를 선행 공개했다.</p><h4>상세</h4><p>초호기 대 사도 첫 배틀을 MEGAIMPACT로 재현했고 사령복 카오루, 재킷 미사토, 펜펜이 첫 피규어화됐다.</p>",
-   "<h4>Resumen</h4><p>Ichiban Kuji Evangelion: Ataque del Ángel saldría a principios de diciembre de 2022 a 700 yenes, con premios A–E adelantados.</p><h4>Detalles</h4><p>MEGAIMPACT recrea la primera batalla de la Unidad-01; Kaworu de comandante, Misato con chaqueta y Pen Pen, primeras figuras.</p>",
-   "<h4>Aperçu</h4><p>Ichiban Kuji Evangelion : Attaque de l'Ange était prévu début décembre 2022 à 700 yens, lots A–E dévoilés.</p><h4>Détails</h4><p>MEGAIMPACT recrée le premier combat de l'Unité-01 ; Kaworu en uniforme, Misato en veste et Pen Pen en premières figurines.</p>"
+   "<h4>概要</h4><p>「一番賞 福音戰士～使徒來襲～」（一番くじ エヴァンゲリオン ～使徒、襲来～）於2022年8月4日（星期四）公布，初定2022年12月上旬發售；BANDAI SPIRITS一番賞俱樂部頁其後確認店頭2022年12月3日（星期六）起順次發售。每抽700日圓（含10%稅），售完即止；店舖情況可能令販售中止或發售時期不同。販售店包括Lawson、其他便利店、EVANGELION STORE、一番賞ONLINE等。雙重機會活動期為發售日至2023年3月末。</p><h4>詳情</h4><p>主題以「MEGAIMPACT」重現初號機對使徒首戰；司令服渚薰、夾克葛城美里與PenPen均為一番賞首次模型化，A至E賞圖片先行公開。獎品：A賞初號機模型（夜間戰鬥配色，全1款，約29cm）；B賞第4使徒模型（全1款，約25cm）；C賞渚薰模型（司令服，全1款，約21cm）；D賞葛城美里模型（夾克披肩，全1款，約21cm）；E賞PenPen模型（全1款，約9cm）；F賞亞加力立牌（新繪插圖，全8款，約13cm）；G賞小碟（凹凸表現機體側臉、NERV及SEELE標誌，盛深色液體圖案更清晰，全8款，約9cm，不可選款）；H賞文件夾及貼紙套裝（魔術文件夾1個、貼紙1張含2個模切貼紙，新繪插圖，全10款，文件夾A4、貼紙約21cm）；最後賞第4使徒模型最後賞版（自我修復出現第二張面具，約25cm，抽中最後一個獲得，剩餘數向店舖確認）。圖片與實物可能不同，內容可能未預告變更。</p><h4>相關資訊</h4><p>詳情：<a href=\"https://bpnavi.jp/t/eva_f12\">一番賞俱樂部</a>。</p>",
+   "<h4>概要</h4><p>「一番賞 福音戰士～使徒來襲～」（一番くじ エヴァンゲリオン ～使徒、襲来～）於2022年8月4日（星期四）公布，初定2022年12月上旬發售；BANDAI SPIRITS一番賞俱樂部頁其後確認店頭2022年12月3日（星期六）起順次發售。每抽700日圓（含10%稅），售完即止；店舖情況可能令販售中止或發售時期不同。販售店包括Lawson、其他便利店、EVANGELION STORE、一番賞ONLINE等。雙重機會活動期為發售日至2023年3月末。</p><h4>詳情</h4><p>主題以「MEGAIMPACT」重現初號機對使徒首戰；司令服渚薰、夾克葛城美里與PenPen均為一番賞首次模型化，A至E賞圖片先行公開。獎品：A賞初號機模型（夜間戰鬥配色，全1款，約29cm）；B賞第4使徒模型（全1款，約25cm）；C賞渚薰模型（司令服，全1款，約21cm）；D賞葛城美里模型（夾克披肩，全1款，約21cm）；E賞PenPen模型（全1款，約9cm）；F賞亞加力立牌（新繪插圖，全8款，約13cm）；G賞小碟（凹凸表現機體側臉、NERV及SEELE標誌，盛深色液體圖案更清晰，全8款，約9cm，不可選款）；H賞文件夾及貼紙套裝（魔術文件夾1個、貼紙1張含2個模切貼紙，新繪插圖，全10款，文件夾A4、貼紙約21cm）；最後賞第4使徒模型最後賞版（自我修復出現第二張面具，約25cm，抽中最後一個獲得，剩餘數向店舖確認）。圖片與實物可能不同，內容可能未預告變更。</p><h4>相關資訊</h4><p>詳情：<a href=\"https://bpnavi.jp/t/eva_f12\">一番賞俱樂部</a>。</p>",
+   "<h4>概要</h4><p>“一番赏 福音战士～使徒来袭～”（一番くじ エヴァンゲリオン ～使徒、袭来～）于2022年8月4日（星期四）公布，初定2022年12月上旬发售；BANDAI SPIRITS一番赏俱乐部页其后确认店头2022年12月3日（星期六）起顺次发售。每抽700日圆（含10%税），售完即止；店舖情况可能令贩售中止或发售时期不同。贩售店包括Lawson、其他便利店、EVANGELION STORE、一番赏ONLINE等。双重机会活动期为发售日至2023年3月末。</p><h4>详情</h4><p>主题以“MEGAIMPACT”重现初号机对使徒首战；司令服渚薰、夹克葛城美里与PenPen均为一番赏首次模型化，A至E赏图片先行公开。奖品：A赏初号机模型（夜间战斗配色，全1款，约29cm）；B赏第4使徒模型（全1款，约25cm）；C赏渚薰模型（司令服，全1款，约21cm）；D赏葛城美里模型（夹克披肩，全1款，约21cm）；E赏PenPen模型（全1款，约9cm）；F赏亚加力立牌（新绘插图，全8款，约13cm）；G赏小碟（凹凸表现机体侧脸、NERV及SEELE标志，盛深色液体图案更清晰，全8款，约9cm，不可选款）；H赏文件夹及贴纸套装（魔术文件夹1个、贴纸1张含2个模切贴纸，新绘插图，全10款，文件夹A4、贴纸约21cm）；最后赏第4使徒模型最后赏版（自我修复出现第二张面具，约25cm，抽中最后一个获得，剩余数向店舖确认）。图片与实物可能不同，内容可能未预告变更。</p><h4>相关信息</h4><p>详情：<a href=\"https://bpnavi.jp/t/eva_f12\">一番赏俱乐部</a>。</p>",
+   "<h4>Overview</h4><p>Ichiban Kuji Evangelion: Angel Attack was announced Thursday 4 August 2022 for early December 2022; the BANDAI SPIRITS Ichiban Kuji Club page later confirmed sequential in-store release from Saturday 3 December 2022. Each draw cost ¥700 including 10% tax, while stocks lasted; store circumstances could cancel handling or change timing. Outlets included Lawson, other convenience stores, EVANGELION STORE and Ichiban Kuji ONLINE. The Double Chance campaign ran from release day to the end of March 2023.</p><h4>Details</h4><p>MEGAIMPACT recreated Unit-01's first battle against an Angel; commander-uniform Kaworu, jacket Misato and Pen Pen were first Ichiban Kuji figures, with A–E prize images previewed. Prizes: A Unit-01 figure (night-battle colours, 1 type, about 29cm); B Fourth Angel figure (1 type, about 25cm); C Kaworu figure (commander uniform, 1 type, about 21cm); D Misato figure (jacket over shoulder, 1 type, about 21cm); E Pen Pen figure (1 type, about 9cm); F acrylic stands (new illustrations, 8 types, about 13cm); G small plates (relief unit profile, NERV and SEELE marks clearer with dark liquid, 8 types, about 9cm, not selectable); H clear file and sticker sets (one magic clear file, one sticker sheet with two die-cut stickers, new illustrations, 10 types, A4 file, stickers about 21cm); Last One Fourth Angel Last One version (second mask from self-repair, about 25cm, for drawing the final ticket; check remaining count in store). Images could differ from products and contents could change without notice.</p><h4>Related</h4><p>Details: <a href=\"https://bpnavi.jp/t/eva_f12\">Ichiban Kuji Club</a>.</p>",
+   "<h4>概要</h4><p>「一番くじ エヴァンゲリオン ～使徒、襲来～」は2022年8月4日（木）に発表され、当初2022年12月上旬発売予定だった。BANDAI SPIRITS一番くじ倶楽部ページで店頭販売2022年12月3日（土）より順次発売と確認された。1回700円（税10%込）、なくなり次第終了。店舗事情により取扱中止や発売時期が異なる場合があった。取扱店はローソン、その他コンビニエンスストア、EVANGELION STORE、一番くじONLINEなど。ダブルチャンスキャンペーン期間は発売日〜2023年3月末日だった。</p><h4>詳細</h4><p>「MEGAIMPACT」で初号機対使徒の初バトルを再現し、司令服姿の渚カヲル、ジャケット姿の葛城ミサト、ペンペンは一番くじ初フィギュア化、A〜E賞画像が先行公開された。A賞初号機フィギュア（夜間戦闘カラー、全1種、約29cm）、B賞第4の使徒フィギュア（全1種、約25cm）、C賞渚カヲルフィギュア（司令服、全1種、約21cm）、D賞葛城ミサトフィギュア（ジャケット肩掛け、全1種、約21cm）、E賞ペンペンフィギュア（全1種、約9cm）、F賞アクリルスタンド（描き下ろし、全8種、約13cm）、G賞小皿（凹凸で横顔・NERV・SEELEマーク、濃い液体で模様が浮き出る、全8種、約9cm、選べない）、H賞クリアファイル・ステッカーセット（マジッククリアファイル1枚、ダイカットシール2つのステッカーシート1枚、描き下ろし、全10種、A4・約21cm）、ラストワン賞第4の使徒ラストワンver.（自己修復で2つ目の仮面、約25cm、最後の1個を引くと入手、残り数は店舗確認）。画像と実物は異なる場合があり、内容は予告なく変更される場合があった。</p><h4>関連情報</h4><p>詳細：<a href=\"https://bpnavi.jp/t/eva_f12\">一番くじ倶楽部</a>。</p>",
+   "<h4>개요</h4><p>이치반쿠지 에반게리온 ~사도 습래~는 2022년 8월 4일 목요일에 발표돼 처음에는 2022년 12월 상순 발매 예정이었다. BANDAI SPIRITS 이치반쿠지 클럽 페이지에서 매장 판매가 2022년 12월 3일 토요일부터 순차 발매로 확인됐다. 1회 700엔(세금 10% 포함), 소진 시 종료됐고 점포 사정에 따라 취급 중지나 발매 시기가 다를 수 있었다. 취급점은 로손, 기타 편의점, EVANGELION STORE, 이치반쿠지 ONLINE 등이었다. 더블 찬스 캠페인 기간은 발매일~2023년 3월 말일이었다.</p><h4>상세</h4><p>MEGAIMPACT로 초호기 대 사도의 첫 전투를 재현했고, 사령복 나기사 카오루, 재킷 카츠라기 미사토, 펜펜은 이치반쿠지 첫 피규어화됐으며 A~E상 이미지가 선행 공개됐다. A상 초호기 피규어(야간 전투 색상, 전 1종, 약 29cm), B상 제4사도 피규어(전 1종, 약 25cm), C상 나기사 카오루 피규어(사령복, 전 1종, 약 21cm), D상 카츠라기 미사토 피규어(재킷 어깨 걸침, 전 1종, 약 21cm), E상 펜펜 피규어(전 1종, 약 9cm), F상 아크릴 스탠드(신규 일러스트, 전 8종, 약 13cm), G상 작은 접시(요철로 옆얼굴·NERV·SEELE 마크, 진한 액체에서 무늬가 드러남, 전 8종, 약 9cm, 선택 불가), H상 클리어 파일·스티커 세트(매직 클리어 파일 1장, 다이컷 스티커 2개의 스티커 시트 1장, 신규 일러스트, 전 10종, A4·약 21cm), 라스트원상 제4사도 라스트원 버전(자기 수복으로 두 번째 가면, 약 25cm, 마지막 1개를 뽑으면 입수, 잔량은 점포 확인)이었다. 이미지와 실물은 다를 수 있었고 내용은 예고 없이 변경될 수 있었다.</p><h4>관련 정보</h4><p>상세: <a href=\"https://bpnavi.jp/t/eva_f12\">이치반쿠지 클럽</a>.</p>",
+   "<h4>Resumen</h4><p>Ichiban Kuji Evangelion: Ataque del Ángel se anunció el jueves 4 de agosto de 2022 para principios de diciembre; la página Ichiban Kuji Club de BANDAI SPIRITS confirmó después venta secuencial en tiendas desde el sábado 3 de diciembre de 2022. Cada sorteo costaba 700 yenes con 10% de impuestos, hasta agotar; las tiendas podían cancelar o cambiar fechas. Puntos: Lawson, otras tiendas de conveniencia, EVANGELION STORE e Ichiban Kuji ONLINE. La campaña Double Chance fue del lanzamiento a finales de marzo de 2023.</p><h4>Detalles</h4><p>MEGAIMPACT recreaba la primera batalla Unidad-01 contra un Ángel; Kaworu con uniforme de comandante, Misato con chaqueta y Pen Pen eran primeras figuras Ichiban Kuji, con imágenes A–E anticipadas. Premios: A figura Unidad-01 (colores batalla nocturna, 1 tipo, unos 29 cm); B figura Cuarto Ángel (1 tipo, unos 25 cm); C figura Kaworu (uniforme comandante, 1 tipo, unos 21 cm); D figura Misato (chaqueta al hombro, 1 tipo, unos 21 cm); E figura Pen Pen (1 tipo, unos 9 cm); F stands acrílicos (ilustraciones nuevas, 8 tipos, unos 13 cm); G platitos (relieve perfil, marcas NERV y SEELE más claras con líquido oscuro, 8 tipos, unos 9 cm, no elegibles); H sets clear file y pegatinas (un clear file mágico, hoja con dos pegatinas troqueladas, ilustraciones nuevas, 10 tipos, A4 y unos 21 cm); Last One Cuarto Ángel versión Last One (segunda máscara por autorreparación, unos 25 cm, al sacar el último, consultar restantes). Imágenes podían diferir y contenido cambiar sin aviso.</p><h4>Relacionado</h4><p>Detalles: <a href=\"https://bpnavi.jp/t/eva_f12\">Ichiban Kuji Club</a>.</p>",
+   "<h4>Aperçu</h4><p>Ichiban Kuji Evangelion : Attaque de l'Ange a été annoncé le jeudi 4 août 2022 pour début décembre ; la page Ichiban Kuji Club de BANDAI SPIRITS a ensuite confirmé une sortie progressive en magasin dès le samedi 3 décembre 2022. Chaque tirage coûtait 700 yens taxes de 10% incluses, jusqu'à épuisement ; les magasins pouvaient annuler ou changer les dates. Points : Lawson, autres konbini, EVANGELION STORE et Ichiban Kuji ONLINE. La campagne Double Chance allait du lancement à fin mars 2023.</p><h4>Détails</h4><p>MEGAIMPACT recréait le premier combat Unité-01 contre un Ange ; Kaworu en uniforme de commandant, Misato en veste et Pen Pen étaient de premières figurines Ichiban Kuji, images A–E en avant-première. Lots : A figurine Unité-01 (couleurs combat nocturne, 1 type, environ 29 cm) ; B figurine Quatrième Ange (1 type, environ 25 cm) ; C figurine Kaworu (uniforme commandant, 1 type, environ 21 cm) ; D figurine Misato (veste sur l'épaule, 1 type, environ 21 cm) ; E figurine Pen Pen (1 type, environ 9 cm) ; F stands acryliques (illustrations nouvelles, 8 types, environ 13 cm) ; G petites assiettes (relief profil, marques NERV et SEELE plus nettes avec liquide foncé, 8 types, environ 9 cm, non choisissables) ; H sets clear file et autocollants (un clear file magique, feuille à deux autocollants découpés, illustrations nouvelles, 10 types, A4 et environ 21 cm) ; Last One Quatrième Ange version Last One (second masque par autoréparation, environ 25 cm, pour le dernier tirage, vérifier le reste en magasin). Images pouvaient différer et contenu changer sans préavis.</p><h4>Liens</h4><p>Détails : <a href=\"https://bpnavi.jp/t/eva_f12\">Ichiban Kuji Club</a>.</p>"
   ],
   "d": [
-   "「一番賞 福音戰士～使徒來襲～」決定2022年12月上旬發售，每抽700日圓，先行公開A至E賞圖片。",
-   "「一番賞 福音戰士～使徒來襲～」決定2022年12月上旬發售，每抽700日圓，先行公開A至E賞圖片。",
-   "「一番赏 福音战士～使徒来袭～」决定2022年12月上旬发售，每抽700日圆，先行公开A至E赏图片。",
-   "Ichiban Kuji Evangelion: Angel Attack was set for early December 2022 at ¥700 per draw, with prizes A–E previewed.",
-   "「一番くじ エヴァンゲリオン ～使徒、襲来～」が2022年12月上旬発売決定、1回700円、A～E賞画像を先行公開。",
-   "「이치반쿠지 에반게리온 ~사도 습래~」가 2022년 12월 상순 발매 결정, 1회 700엔, A~E상 이미지를 선행 공개했다.",
-   "Ichiban Kuji Evangelion: Ataque del Ángel saldría a principios de diciembre de 2022 a 700 yenes, con premios A–E adelantados.",
-   "Ichiban Kuji Evangelion : Attaque de l'Ange était prévu début décembre 2022 à 700 yens, lots A–E dévoilés."
+   "「一番賞 福音戰士～使徒來襲～」2022年12月3日起順次發售，每抽700日圓（含稅），A至E賞為初號機、第4使徒、渚薰、葛城美里、PenPen模型。",
+   "「一番賞 福音戰士～使徒來襲～」2022年12月3日起順次發售，每抽700日圓（含稅），A至E賞為初號機、第4使徒、渚薰、葛城美里、PenPen模型。",
+   "“一番赏 福音战士～使徒来袭～”2022年12月3日起顺次发售，每抽700日圆（含税），A至E赏为初号机、第4使徒、渚薰、葛城美里、PenPen模型。",
+   "Ichiban Kuji Evangelion: Angel Attack went on sale sequentially from 3 December 2022 at ¥700 tax included per draw, with A–E prizes Unit-01, Fourth Angel, Kaworu, Misato and Pen Pen figures.",
+   "「一番くじ エヴァンゲリオン ～使徒、襲来～」が2022年12月3日より順次発売、1回700円（税込）。A〜E賞は初号機、第4の使徒、渚カヲル、葛城ミサト、ペンペンのフィギュアだった。",
+   "이치반쿠지 에반게리온 ~사도 습래~가 2022년 12월 3일부터 순차 발매됐고 1회 700엔(세금 포함), A~E상은 초호기, 제4사도, 나기사 카오루, 카츠라기 미사토, 펜펜 피규어였다.",
+   "Ichiban Kuji Evangelion: Ataque del Ángel salió secuencialmente desde el 3 de diciembre de 2022, 700 yenes con impuestos por sorteo, premios A–E figuras Unidad-01, Cuarto Ángel, Kaworu, Misato y Pen Pen.",
+   "Ichiban Kuji Evangelion : Attaque de l'Ange est sorti progressivement dès le 3 décembre 2022, 700 yens taxes incluses par tirage, lots A–E figurines Unité-01, Quatrième Ange, Kaworu, Misato et Pen Pen."
   ],
   "p1": [
-   "日期／期間：2022-08-04",
-   "日期／期間：2022-08-04",
-   "日期／期间：2022-08-04",
-   "Date / Period: 2022-08-04",
-   "日付・期間：2022-08-04",
-   "날짜·기간：2022-08-04",
-   "Fecha / periodo: 2022-08-04",
-   "Date / période: 2022-08-04"
+   "發售：2022-12-03起，每抽700日圓",
+   "發售：2022-12-03起，每抽700日圓",
+   "发售：2022-12-03起，每抽700日圆",
+   "On sale from 3 Dec 2022, ¥700 per draw",
+   "発売：2022-12-03より、1回700円",
+   "발매: 2022-12-03부터, 1회 700엔",
+   "Venta desde 3 dic 2022, 700 yenes por sorteo",
+   "Vente dès le 3 déc. 2022, 700 yens par tirage"
+  ],
+  "gal1": [
+   "A賞初號機模型",
+   "A賞初號機模型",
+   "A赏初号机模型",
+   "Prize A Unit-01 figure",
+   "A賞初号機フィギュア",
+   "A상 초호기 피규어",
+   "Premio A figura Unidad-01",
+   "Lot A figurine Unité-01"
+  ],
+  "gal2": [
+   "B賞第4使徒模型",
+   "B賞第4使徒模型",
+   "B赏第4使徒模型",
+   "Prize B Fourth Angel figure",
+   "B賞第4の使徒フィギュア",
+   "B상 제4사도 피규어",
+   "Premio B figura Cuarto Ángel",
+   "Lot B figurine Quatrième Ange"
+  ],
+  "gal3": [
+   "C賞渚薰模型",
+   "C賞渚薰模型",
+   "C赏渚薰模型",
+   "Prize C Kaworu Nagisa figure",
+   "C賞渚カヲルフィギュア",
+   "C상 나기사 카오루 피규어",
+   "Premio C figura Kaworu Nagisa",
+   "Lot C figurine Kaworu Nagisa"
+  ],
+  "gal4": [
+   "D賞葛城美里模型",
+   "D賞葛城美里模型",
+   "D赏葛城美里模型",
+   "Prize D Misato Katsuragi figure",
+   "D賞葛城ミサトフィギュア",
+   "D상 카츠라기 미사토 피규어",
+   "Premio D figura Misato Katsuragi",
+   "Lot D figurine Misato Katsuragi"
+  ],
+  "gal5": [
+   "E賞PenPen模型",
+   "E賞PenPen模型",
+   "E赏PenPen模型",
+   "Prize E Pen Pen figure",
+   "E賞ペンペンフィギュア",
+   "E상 펜펜 피규어",
+   "Premio E figura Pen Pen",
+   "Lot E figurine Pen Pen"
   ]
- }
+ },
+ "releaseAt": "2022-12-03",
+ "images": [
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-de412656b48295343d71202a4996e12a.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4ed67b312d3a1c40f272190ff43a77f1.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a4136cd785df3394cd14ac67719a12ed.webp",
+   "altKey": "gal3"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-83d4d9307e8b4af47a715810b4f7c7fa.webp",
+   "altKey": "gal4"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ebe55d26465caf90967d5616f0beb147.webp",
+   "altKey": "gal5"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 6,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-22",
+ "related": [
+  "collab:b426"
+ ]
 }
