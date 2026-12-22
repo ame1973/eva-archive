@@ -1,86 +1,183 @@
 {
- "id": "eva-16938",
- "publishedAt": "2022-06-01",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2022-06-11",
-  "end": "2022-07-10"
- },
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/16938",
-   "label": "EVA INFO JP",
-   "publishedAt": "2022-06-01"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "RADIO EVA 藝術展首度於富山舉行 RADIO EVA Art Exhibition Debuts in Toyama 「RADIO EVAアート展」が富山で初開催！紀伊國屋書店富山店で2022年6月11日(土)から！ #RADIOEVA|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/16938",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2022 年 6 月 1 日",
-   "2022 年 6 月 1 日",
-   "2022 年 6 月 1 日",
-   "1 Jun 2022",
-   "2022年6月1日",
-   "2022년 6월 1일",
-   "1 jun 2022",
-   "1 juin 2022"
+  "id": "eva-16938",
+  "publishedAt": "2022-06-01",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2022-06-11",
+    "end": "2022-07-10"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/16938",
+      "label": "EVA INFO JP",
+      "publishedAt": "2022-06-01"
+    }
   ],
-  "t": [
-   "RADIO EVA 藝術展首度於富山舉行",
-   "RADIO EVA 藝術展首度喺富山舉行",
-   "RADIO EVA 艺术展首度于富山举行",
-   "RADIO EVA Art Exhibition Debuts in Toyama",
-   "「RADIO EVAアート展」富山で初開催",
-   "「RADIO EVA 아트전」 도야마 첫 개최",
-   "Exposición RADIO EVA debuta en Toyama",
-   "Exposition RADIO EVA débute à Toyama"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "RADIO EVA 藝術展 2022 年 6 月 11 日至 7 月 10 日於紀伊國屋書店富山店舉行，10:00–20:00。",
-   "RADIO EVA 藝術展 2022 年 6 月 11 日至 7 月 10 日喺紀伊國屋書店富山店舉行，10:00–20:00。",
-   "RADIO EVA 艺术展 2022 年 6 月 11 日至 7 月 10 日于纪伊国屋书店富山店举行，10:00–20:00。",
-   "RADIO EVA art show 11 Jun–10 Jul 2022 at Kinokuniya Toyama, 10:00–20:00.",
-   "2022年6月11日～7月10日、紀伊國屋書店富山店で開催、10:00～20:00。",
-   "2022년 6월 11일~7월 10일 기노쿠니야 도야마점 개최, 10:00~20:00.",
-   "Del 11 jun al 10 jul 2022 en Kinokuniya Toyama, 10:00–20:00.",
-   "Du 11 juin au 10 juil. 2022 à Kinokuniya Toyama, 10 h–20 h."
+  "search": "RADIO EVAアート展 富山 紀伊國屋書店 平松禎史 コヤマシゲト 米山舞 キャンバスアート ランチバッグ ポストカード #RADIOEVA |cat.news",
+  "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-10a4d0e34398654c88860c55787c2123.webp",
+  "link": "https://www.eva-info.jp/16938",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2022 年 6 月 1 日",
+      "2022 年 6 月 1 日",
+      "2022 年 6 月 1 日",
+      "1 Jun 2022",
+      "2022年6月1日",
+      "2022년 6월 1일",
+      "1 jun 2022",
+      "1 juin 2022"
+    ],
+    "t": [
+      "RADIO EVA 藝術展首度於富山舉行，2022年6月11日至7月10日",
+      "RADIO EVA 藝術展首度於富山舉行，2022年6月11日至7月10日",
+      "RADIO EVA 艺术展首度于富山举行，2022年6月11日至7月10日",
+      "RADIO EVA Art Exhibition Debuts in Toyama, 11 June–10 July 2022",
+      "「RADIO EVAアート展」富山で初開催、2022年6月11日～7月10日",
+      "RADIO EVA 아트전 도야마 첫 개최, 2022년 6월 11일~7월 10일",
+      "Exposición RADIO EVA debuta en Toyama, 11 jun–10 jul 2022",
+      "Exposition RADIO EVA débute à Toyama, 11 juin–10 juil. 2022"
+    ],
+    "short": [
+      "RADIO EVA 藝術展2022年6月11日至7月10日於紀伊國屋書店富山店舉行，10:00–20:00，免費入場。",
+      "RADIO EVA 藝術展2022年6月11日至7月10日於紀伊國屋書店富山店舉行，10:00–20:00，免費入場。",
+      "RADIO EVA 艺术展2022年6月11日至7月10日于纪伊国屋书店富山店举行，10:00–20:00，免费入场。",
+      "RADIO EVA art show ran 11 June–10 July 2022 at Kinokuniya Toyama, 10:00–20:00, free entry.",
+      "2022年6月11日～7月10日、紀伊國屋書店富山店で開催、10:00～20:00、入場無料。",
+      "2022년 6월 11일~7월 10일 기노쿠니야 도야마점에서 개최, 10:00~20:00, 무료 입장.",
+      "Del 11 jun al 10 jul 2022 en Kinokuniya Toyama, 10:00–20:00, entrada gratuita.",
+      "Du 11 juin au 10 juil. 2022 à Kinokuniya Toyama, 10 h–20 h, entrée gratuite."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「RADIO EVA 藝術展」繼新宿、仙台、金澤、大阪、埼玉、岡山後巡迴至富山，2022年6月11日（星期六）至7月10日（星期日）在紀伊國屋書店富山店舉行，每日10:00–20:00，免費入場（主視覺圖示）。RADIO EVA 是以「融入日常的福音戰士」為主題、當時迎來15周年的官方企劃，展出歷來與動畫師合作的帆布畫並在會場接受訂購。</p><h4>詳情</h4><p>參展插畫家包括平松禎史、コヤマシゲト、米山舞等，作品描繪劇中未曾展現的駕駛員日常生活。店內另設 RADIO EVA 服飾、雜貨等商品特設區，亦售官方書籍；會場限定色午餐袋「RADIO EVA 411 NERV New Lunch Bag (KAWORU ver.)」售2,530日圓（含稅）。期間內在會場每消費滿5,000日圓（含稅），隨機贈「RADIO EVA 原創明信片（全5款）」1張，送完即止。因應新型冠狀病毒防疫，營業時間或休業可能變更，公布建議向店舖查詢最新情況。</p><h4>相關資訊</h4><p>帆布畫亦於2022年6月20日（星期一）至7月10日（星期日）在 EVANGELION STORE Yahoo!店期間限定接受訂購，並可於 RADIO EVA ONLINE SHOP、RADIO EVA STORE（澀谷 PARCO）及 PARCO ONLINE STORE 內的 RADIO EVA STORE 訂購。會場地址：〒930-0083 富山縣富山市総曲輪3-8-6 総曲輪フェリオ7F。</p>",
+      "<h4>概要</h4><p>「RADIO EVA 藝術展」繼新宿、仙台、金澤、大阪、埼玉、岡山後巡迴至富山，2022年6月11日（星期六）至7月10日（星期日）在紀伊國屋書店富山店舉行，每日10:00–20:00，免費入場（主視覺圖示）。RADIO EVA 是以「融入日常的福音戰士」為主題、當時迎來15周年的官方企劃，展出歷來與動畫師合作的帆布畫並在會場接受訂購。</p><h4>詳情</h4><p>參展插畫家包括平松禎史、コヤマシゲト、米山舞等，作品描繪劇中未曾展現的駕駛員日常生活。店內另設 RADIO EVA 服飾、雜貨等商品特設區，亦售官方書籍；會場限定色午餐袋「RADIO EVA 411 NERV New Lunch Bag (KAWORU ver.)」售2,530日圓（含稅）。期間內在會場每消費滿5,000日圓（含稅），隨機贈「RADIO EVA 原創明信片（全5款）」1張，送完即止。因應新型冠狀病毒防疫，營業時間或休業可能變更，公布建議向店舖查詢最新情況。</p><h4>相關資訊</h4><p>帆布畫亦於2022年6月20日（星期一）至7月10日（星期日）在 EVANGELION STORE Yahoo!店期間限定接受訂購，並可於 RADIO EVA ONLINE SHOP、RADIO EVA STORE（澀谷 PARCO）及 PARCO ONLINE STORE 內的 RADIO EVA STORE 訂購。會場地址：〒930-0083 富山縣富山市総曲輪3-8-6 総曲輪フェリオ7F。</p>",
+      "<h4>概要</h4><p>“RADIO EVA 艺术展”继新宿、仙台、金泽、大阪、埼玉、冈山后巡回至富山，2022年6月11日（星期六）至7月10日（星期日）在纪伊国屋书店富山店举行，每日10:00–20:00，免费入场（主视觉图示）。RADIO EVA 是以“融入日常的福音战士”为主题、当时迎来15周年的官方企划，展出历来与动画师合作的帆布画并在会场接受订购。</p><h4>详情</h4><p>参展插画家包括平松祯史、コヤマシゲト、米山舞等，作品描绘剧中未曾展现的驾驶员日常生活。店内另设 RADIO EVA 服饰、杂货等商品特设区，亦售官方书籍；会场限定色午餐袋“RADIO EVA 411 NERV New Lunch Bag (KAWORU ver.)”售2,530日圆（含税）。期间内在会场每消费满5,000日圆（含税），随机赠“RADIO EVA 原创明信片（全5款）”1张，送完即止。因应新型冠状病毒防疫，营业时间或休业可能变更，公布建议向店舖查询最新情况。</p><h4>相关信息</h4><p>帆布画亦于2022年6月20日（星期一）至7月10日（星期日）在 EVANGELION STORE Yahoo!店期间限定接受订购，并可于 RADIO EVA ONLINE SHOP、RADIO EVA STORE（涩谷 PARCO）及 PARCO ONLINE STORE 内的 RADIO EVA STORE 订购。会场地址：〒930-0083 富山县富山市総曲轮3-8-6 総曲轮フェリオ7F。</p>",
+      "<h4>Overview</h4><p>The RADIO EVA Art Exhibition toured to Toyama after Shinjuku, Sendai, Kanazawa, Osaka, Saitama and Okayama, running Saturday 11 June to Sunday 10 July 2022 at Kinokuniya Bookstore Toyama, 10:00–20:00 daily, with free entry (per key visual). RADIO EVA, then in its 15th year, is the official project themed on Evangelion blending into daily life; past canvas-art collaborations with animators were exhibited and orders taken at the venue.</p><h4>Details</h4><p>Illustrators included Tadashi Hiramatsu, Shigeto Koyama and Mai Yoneyama, depicting pilots' everyday lives not shown in the work. A special corner sold RADIO EVA apparel, goods and official books; the venue-limited-colour RADIO EVA 411 NERV New Lunch Bag (KAWORU ver.) cost ¥2,530 tax included. For every ¥5,000 tax included spent at the venue during the period, one random RADIO EVA original postcard (five designs) was given while stocks lasted. Hours or closure could change for COVID-19 measures; visitors were advised to check with the store.</p><h4>Related</h4><p>Canvas art could also be ordered for a limited period from Monday 20 June to Sunday 10 July 2022 at EVANGELION STORE Yahoo!, and at RADIO EVA ONLINE SHOP, RADIO EVA STORE (Shibuya PARCO) and the RADIO EVA STORE in PARCO ONLINE STORE. Venue: 7F Sogawa Ferio, 3-8-6 Sogawa, Toyama, Toyama 930-0083.</p>",
+      "<h4>概要</h4><p>「RADIO EVAアート展」が新宿・仙台・金沢・大阪・埼玉・岡山に続き富山へ巡回し、2022年6月11日（土）～7月10日（日）に紀伊國屋書店富山店で開催された。営業時間10:00～20:00、入場無料（キービジュアルより）。“日常に溶け込むエヴァンゲリオン”をテーマに立ち上げから15年を迎える公式プロジェクト「RADIO EVA」が、これまで発表したアニメーターとのコラボアートをキャンバスアートとして展示し、会場で受注販売した。</p><h4>詳細</h4><p>平松禎史、コヤマシゲト、米山舞らが描いた、劇中では見せないパイロットの日常生活のイラストが集結。店内にはRADIO EVAのアパレルや雑貨、公式書籍の特設コーナーも展開され、会場限定カラーの「RADIO EVA 411 NERV New Lunch Bag (KAWORU ver.)」は2,530円（税込）。期間中会場で5,000円（税込）以上購入ごとに「RADIO EVAオリジナルポストカード（全5種）」をランダムで1枚進呈、なくなり次第終了。新型コロナウイルス感染症対策で休業・営業時間変更の可能性があり、最新状況は店舗へ問い合わせるよう案内された。</p><h4>関連情報</h4><p>キャンバスアートは2022年6月20日（月）～7月10日（日）の期間限定でEVANGELION STORE Yahoo!店でも注文でき、RADIO EVA ONLINE SHOP、RADIO EVA STORE（渋谷パルコ）、PARCO ONLINE STORE内RADIO EVA STOREでも取り扱われた。会場は〒930-0083 富山県富山市総曲輪3-8-6 総曲輪フェリオ7F。</p>",
+      "<h4>개요</h4><p>RADIO EVA 아트전이 신주쿠·센다이·가나자와·오사카·사이타마·오카야마에 이어 도야마로 순회해 2022년 6월 11일 토요일부터 7월 10일 일요일까지 기노쿠니야 서점 도야마점에서 열렸고, 매일 10:00~20:00, 무료 입장이었다(키 비주얼). 일상 속에 녹아드는 에반게리온을 주제로 15주년을 맞은 공식 프로젝트 RADIO EVA가 그동안 발표한 애니메이터와의 콜라보 아트를 캔버스 아트로 전시하고 현장에서 주문을 받았다.</p><h4>상세</h4><p>히라마쓰 다다시, 고야마 시게토, 요네야마 마이 등이 그린, 작품 속에서 보이지 않는 파일럿의 일상 일러스트가 모였다. 매장에는 RADIO EVA 의류·잡화와 공식 서적 특설 코너도 마련됐고, 회장 한정 컬러 RADIO EVA 411 NERV New Lunch Bag(KAWORU ver.)는 2,530엔(세금 포함)이었다. 기간 중 현장에서 5,000엔(세금 포함) 이상 구매할 때마다 RADIO EVA 오리지널 엽서(전 5종) 1장을 무작위로 증정했으며 소진 시 종료됐다. 코로나19 대책으로 휴업·영업시간이 바뀔 수 있어 매장에 확인할 것을 안내했다.</p><h4>관련 정보</h4><p>캔버스 아트는 2022년 6월 20일 월요일부터 7월 10일 일요일까지 EVANGELION STORE Yahoo!점에서도 기간 한정으로 주문할 수 있었고, RADIO EVA ONLINE SHOP, RADIO EVA STORE(시부야 파르코), PARCO ONLINE STORE 내 RADIO EVA STORE에서도 취급했다. 회장은 〒930-0083 도야마현 도야마시 소가와 3-8-6 소가와 페리오 7층이다.</p>",
+      "<h4>Resumen</h4><p>La exposición de arte RADIO EVA llegó a Toyama tras Shinjuku, Sendai, Kanazawa, Osaka, Saitama y Okayama, del sábado 11 de junio al domingo 10 de julio de 2022 en la librería Kinokuniya de Toyama, de 10:00 a 20:00, con entrada gratuita (según el visual). RADIO EVA, entonces en su 15.º año, es el proyecto oficial sobre Evangelion integrado en la vida diaria; se exhibieron colaboraciones en lienzo con animadores y se aceptaron pedidos en el recinto.</p><h4>Detalles</h4><p>Participaron Tadashi Hiramatsu, Shigeto Koyama y Mai Yoneyama, con ilustraciones de la vida cotidiana de los pilotos no mostrada en la obra. Hubo una zona especial con ropa, artículos y libros oficiales de RADIO EVA; la bolsa de almuerzo de color exclusivo RADIO EVA 411 NERV New Lunch Bag (KAWORU ver.) costaba 2.530 yenes impuestos incluidos. Por cada 5.000 yenes gastados en el recinto se regalaba una postal original RADIO EVA al azar (cinco diseños) hasta agotar existencias. El horario podía cambiar por medidas contra la COVID-19 y se recomendaba consultar a la tienda.</p><h4>Relacionado</h4><p>El arte en lienzo también pudo pedirse del lunes 20 de junio al domingo 10 de julio de 2022 en EVANGELION STORE Yahoo!, y en RADIO EVA ONLINE SHOP, RADIO EVA STORE (Shibuya PARCO) y la tienda RADIO EVA de PARCO ONLINE STORE. Lugar: 7.ª planta de Sogawa Ferio, 3-8-6 Sogawa, Toyama 930-0083.</p>",
+      "<h4>Aperçu</h4><p>L'exposition d'art RADIO EVA est arrivée à Toyama après Shinjuku, Sendai, Kanazawa, Osaka, Saitama et Okayama, du samedi 11 juin au dimanche 10 juillet 2022 à la librairie Kinokuniya de Toyama, de 10 h à 20 h, entrée gratuite (selon le visuel). RADIO EVA, alors dans sa 15e année, est le projet officiel sur Evangelion intégré au quotidien ; les collaborations sur toile avec des animateurs y étaient exposées et commandables sur place.</p><h4>Détails</h4><p>Tadashi Hiramatsu, Shigeto Koyama et Mai Yoneyama figuraient parmi les illustrateurs, montrant le quotidien des pilotes absent de l'œuvre. Un espace spécial vendait vêtements, articles et livres officiels RADIO EVA ; le sac déjeuner couleur exclusive RADIO EVA 411 NERV New Lunch Bag (KAWORU ver.) coûtait 2 530 yens taxes comprises. Pour chaque tranche de 5 000 yens dépensée sur place, une carte postale originale RADIO EVA au hasard (cinq modèles) était offerte jusqu'à épuisement. Les horaires pouvaient changer en raison des mesures COVID-19 ; il était conseillé de vérifier auprès du magasin.</p><h4>Liens</h4><p>Les toiles pouvaient aussi être commandées du lundi 20 juin au dimanche 10 juillet 2022 sur EVANGELION STORE Yahoo!, ainsi que sur RADIO EVA ONLINE SHOP, au RADIO EVA STORE (Shibuya PARCO) et dans le RADIO EVA STORE de PARCO ONLINE STORE. Lieu : 7e étage de Sogawa Ferio, 3-8-6 Sogawa, Toyama 930-0083.</p>"
+    ],
+    "d": [
+      "RADIO EVA 藝術展 2022 年 6 月 11 日至 7 月 10 日於紀伊國屋書店富山店舉行，10:00–20:00。",
+      "RADIO EVA 藝術展 2022 年 6 月 11 日至 7 月 10 日喺紀伊國屋書店富山店舉行，10:00–20:00。",
+      "RADIO EVA 艺术展 2022 年 6 月 11 日至 7 月 10 日于纪伊国屋书店富山店举行，10:00–20:00。",
+      "RADIO EVA art show 11 Jun–10 Jul 2022 at Kinokuniya Toyama, 10:00–20:00.",
+      "2022年6月11日～7月10日、紀伊國屋書店富山店で開催、10:00～20:00。",
+      "2022년 6월 11일~7월 10일 기노쿠니야 도야마점 개최, 10:00~20:00.",
+      "Del 11 jun al 10 jul 2022 en Kinokuniya Toyama, 10:00–20:00.",
+      "Du 11 juin au 10 juil. 2022 à Kinokuniya Toyama, 10 h–20 h."
+    ],
+    "p1": [
+      "期間：2022-06-11–2022-07-10 10:00–20:00",
+      "期間：2022-06-11–2022-07-10 10:00–20:00",
+      "期间：2022-06-11–2022-07-10 10:00–20:00",
+      "Period: 11 Jun–10 Jul 2022, 10:00–20:00",
+      "期間：2022-06-11～2022-07-10 10:00～20:00",
+      "기간: 2022-06-11~2022-07-10 10:00~20:00",
+      "Periodo: 11 jun–10 jul 2022, 10:00–20:00",
+      "Période : 11 juin–10 juil. 2022, 10 h–20 h"
+    ],
+    "p2": [
+      "地點：紀伊國屋書店富山店（免費入場）",
+      "地點：紀伊國屋書店富山店（免費入場）",
+      "地点：纪伊国屋书店富山店（免费入场）",
+      "Venue: Kinokuniya Toyama (free entry)",
+      "会場：紀伊國屋書店富山店（入場無料）",
+      "장소: 기노쿠니야 도야마점(무료 입장)",
+      "Lugar: Kinokuniya Toyama (entrada gratuita)",
+      "Lieu : Kinokuniya Toyama (entrée gratuite)"
+    ],
+    "gal1": [
+      "會場限定色NERV午餐袋（薰款）",
+      "會場限定色NERV午餐袋（薰款）",
+      "会场限定色NERV午餐袋（薰款）",
+      "Venue-limited-colour NERV lunch bag, Kaworu version",
+      "会場限定カラーNERVランチバッグ（カヲル ver.）",
+      "회장 한정 컬러 NERV 런치백(카오루 버전)",
+      "Bolsa de almuerzo NERV de color exclusivo, versión Kaworu",
+      "Sac déjeuner NERV couleur exclusive, version Kaworu"
+    ],
+    "gal2": [
+      "滿5,000日圓贈原創明信片全5款",
+      "滿5,000日圓贈原創明信片全5款",
+      "满5,000日圆赠原创明信片全5款",
+      "Original postcards, five designs, gift over ¥5,000",
+      "5,000円以上購入特典オリジナルポストカード全5種",
+      "5,000엔 이상 구매 시 증정 오리지널 엽서 전 5종",
+      "Postales originales, cinco diseños, regalo desde 5.000 yenes",
+      "Cartes postales originales, cinq modèles, offertes dès 5 000 yens"
+    ],
+    "gal3": [
+      "RADIO EVA帆布畫範例，黑白與彩色兩幅",
+      "RADIO EVA帆布畫範例，黑白與彩色兩幅",
+      "RADIO EVA帆布画范例，黑白与彩色两幅",
+      "RADIO EVA canvas art examples, monochrome and colour",
+      "RADIO EVAキャンバスアート例、白黒とカラー",
+      "RADIO EVA 캔버스 아트 예시, 흑백과 컬러",
+      "Ejemplos de arte en lienzo RADIO EVA, monocromo y color",
+      "Exemples de toiles RADIO EVA, monochrome et couleur"
+    ],
+    "gal4": [
+      "RADIO EVA插畫拼貼，日落與五位駕駛員",
+      "RADIO EVA插畫拼貼，日落與五位駕駛員",
+      "RADIO EVA插画拼贴，日落与五位驾驶员",
+      "RADIO EVA illustration collage, sunset and five pilots",
+      "RADIO EVAイラストコラージュ、夕日と5人のパイロット",
+      "RADIO EVA 일러스트 콜라주, 노을과 파일럿 5인",
+      "Collage RADIO EVA, atardecer y cinco pilotos",
+      "Collage RADIO EVA, coucher de soleil et cinq pilotes"
+    ],
+    "gal5": [
+      "RADIO EVA插畫兩幅，初號機與海邊人物",
+      "RADIO EVA插畫兩幅，初號機與海邊人物",
+      "RADIO EVA插画两幅，初号机与海边人物",
+      "Two RADIO EVA illustrations, Unit-01 and figures by the sea",
+      "RADIO EVAイラスト2点、初号機と海辺の人物",
+      "RADIO EVA 일러스트 2점, 초호기와 바닷가 인물",
+      "Dos ilustraciones RADIO EVA, Unidad-01 y figuras junto al mar",
+      "Deux illustrations RADIO EVA, Unité-01 et personnages au bord de la mer"
+    ]
+  },
+  "related": [
+    "collab:e161"
   ],
-  "full": [
-   "<h4>概要</h4><p>RADIO EVA 藝術展 2022 年 6 月 11 日至 7 月 10 日於紀伊國屋書店富山店舉行，10:00–20:00。</p><h4>詳情</h4><p>展出並接受訂製平松禎史、Koyama Shigeto、米山舞等描繪駕駛員日常的帆布畫，設商品區及會場限定薰款午餐袋 2,530 日圓；滿 5,000 日圓贈明信片。</p>",
-   "<h4>概要</h4><p>RADIO EVA 藝術展 2022 年 6 月 11 日至 7 月 10 日喺紀伊國屋書店富山店舉行，10:00–20:00。</p><h4>詳情</h4><p>展出並接受訂製平松禎史、Koyama Shigeto、米山舞等描繪駕駛員日常嘅帆布畫，設商品區同會場限定薰款午餐袋 2,530 日圓；滿 5,000 日圓送明信片。</p>",
-   "<h4>概要</h4><p>RADIO EVA 艺术展 2022 年 6 月 11 日至 7 月 10 日于纪伊国屋书店富山店举行，10:00–20:00。</p><h4>详情</h4><p>展出并接受订制平松祯史、Koyama Shigeto、米山舞等描绘驾驶员日常的帆布画，设商品区及会场限定薰款午餐袋 2,530 日元；满 5,000 日元赠明信片。</p>",
-   "<h4>Overview</h4><p>RADIO EVA art show 11 Jun–10 Jul 2022 at Kinokuniya Toyama, 10:00–20:00.</p><h4>Details</h4><p>Canvas art of pilots' daily life by Hiramatsu, Koyama, Yoneyama and others, made to order; Kaworu lunch bag ¥2,530, postcard from ¥5,000.</p>",
-   "<h4>概要</h4><p>2022年6月11日～7月10日、紀伊國屋書店富山店で開催、10:00～20:00。</p><h4>詳細</h4><p>平松禎史、コヤマシゲト、米山舞等のキャンバスアート展示・受注。限定ランチバッグ2,530円。</p>",
-   "<h4>개요</h4><p>2022년 6월 11일~7월 10일 기노쿠니야 도야마점 개최, 10:00~20:00.</p><h4>상세</h4><p>히라마쓰, 코야마, 요네야마 등의 캔버스 아트 전시·주문. 한정 런치백 2,530엔.</p>",
-   "<h4>Resumen</h4><p>Del 11 jun al 10 jul 2022 en Kinokuniya Toyama, 10:00–20:00.</p><h4>Detalles</h4><p>Arte en lienzo de la vida diaria de los pilotos, por encargo; bolsa Kaworu 2.530 ¥.</p>",
-   "<h4>Aperçu</h4><p>Du 11 juin au 10 juil. 2022 à Kinokuniya Toyama, 10 h–20 h.</p><h4>Détails</h4><p>Toiles du quotidien des pilotes, sur commande ; sac Kaworu 2 530 ¥.</p>"
+  "eventVenue": {
+    "name": "紀伊國屋書店富山店",
+    "streetAddress": "総曲輪3-8-6 総曲輪フェリオ7F",
+    "addressLocality": "富山市, 富山県",
+    "postalCode": "930-0083",
+    "addressCountry": "JP"
+  },
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f4d29012b8a9002d8b71247aa6c92ec1.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b44bdb696acfd6df88212068a577cc96.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7df1ff3e202dc2ee1078a3b08a3179e1.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cc325ba8b11764a5e72c94435dddf5e3.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6e453cd3f8b52ebf18e25505a3d705eb.webp",
+      "altKey": "gal5"
+    }
   ],
-  "d": [
-   "RADIO EVA 藝術展 2022 年 6 月 11 日至 7 月 10 日於紀伊國屋書店富山店舉行，10:00–20:00。",
-   "RADIO EVA 藝術展 2022 年 6 月 11 日至 7 月 10 日喺紀伊國屋書店富山店舉行，10:00–20:00。",
-   "RADIO EVA 艺术展 2022 年 6 月 11 日至 7 月 10 日于纪伊国屋书店富山店举行，10:00–20:00。",
-   "RADIO EVA art show 11 Jun–10 Jul 2022 at Kinokuniya Toyama, 10:00–20:00.",
-   "2022年6月11日～7月10日、紀伊國屋書店富山店で開催、10:00～20:00。",
-   "2022년 6월 11일~7월 10일 기노쿠니야 도야마점 개최, 10:00~20:00.",
-   "Del 11 jun al 10 jul 2022 en Kinokuniya Toyama, 10:00–20:00.",
-   "Du 11 juin au 10 juil. 2022 à Kinokuniya Toyama, 10 h–20 h."
-  ],
-  "p1": [
-   "日期／期間：2022-06-01",
-   "日期／期間：2022-06-01",
-   "日期／期间：2022-06-01",
-   "Date / Period: 2022-06-01",
-   "日付・期間：2022-06-01",
-   "날짜·기간：2022-06-01",
-   "Fecha / periodo: 2022-06-01",
-   "Date / période: 2022-06-01"
-  ]
- }
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-22"
 }
