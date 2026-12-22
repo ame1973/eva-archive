@@ -2,7 +2,10 @@
   "id": "eva-16620",
   "publishedAt": "2022-04-22",
   "publishedStatus": "confirmed",
-  "eventPeriod": null,
+  "eventPeriod": {
+    "start": "2022-05-13",
+    "end": "2022-05-22"
+  },
   "sources": [
     {
       "href": "https://www.eva-info.jp/16620",
@@ -14,8 +17,8 @@
   "regions": [
     "jp"
   ],
-  "search": "EVA STORE LIMITED＠佐世保五番街（長崎）舉行決定 EVA Store Limited to Open at Sasebo Gobangai, Nagasaki EVA STORE LIMITED@させぼ五番街が開催決定！|cat.news",
-  "image": null,
+  "search": "EVA STORE LIMITED させぼ五番街 佐世保五番街 長崎 佐世保 ポストカード 明信片 綾波麗 明日香 初號機 |cat.news",
+  "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d843af84af91c4504d280666aa3d8880.webp",
   "link": "https://www.eva-info.jp/16620",
   "source": "EVA INFO JP",
   "i18n": {
@@ -30,57 +33,124 @@
       "22 avr. 2022"
     ],
     "t": [
-      "EVA STORE LIMITED＠佐世保五番街（長崎）舉行決定",
-      "EVA STORE LIMITED＠佐世保五番街（長崎）舉行決定",
-      "EVA STORE LIMITED＠佐世保五番街（长崎）举行决定",
-      "EVA Store Limited to Open at Sasebo Gobangai, Nagasaki",
-      "EVA STORE LIMITED@させぼ五番街が開催決定！",
-      "EVA STORE LIMITED＠사세보 고반가이 개최 결정",
-      "EVA Store Limited llegará a Sasebo Gobangai, Nagasaki",
-      "EVA Store Limited annoncé à Sasebo Gobangai, Nagasaki"
+      "EVA STORE LIMITED＠佐世保五番街（長崎）舉行決定（2022年5月13日至22日）",
+      "EVA STORE LIMITED＠佐世保五番街（長崎）舉行決定（2022年5月13日至22日）",
+      "EVA STORE LIMITED＠佐世保五番街（长崎）举行决定（2022年5月13日至22日）",
+      "Eva Store Limited to open at Sasebo Gobangai, Nagasaki (13-22 May 2022)",
+      "EVA STORE LIMITED@させぼ五番街が開催決定（2022年5月13日〜22日）",
+      "에바 스토어 리미티드 @ 사세보 고반가이 개최 결정 (2022년 5월 13일-22일)",
+      "Eva Store Limited abrirá en Sasebo Gobangai, Nagasaki (13-22 de mayo de 2022)",
+      "Eva Store Limited ouvrira à Sasebo Gobangai, Nagasaki (13-22 mai 2022)"
     ],
     "short": [
-      "EVA STORE LIMITED 將於5 月 13 日至 22 日在佐世保五番街（長崎）期間限定舉行，購物滿 1,000 日圓（含稅）可獲原創明信片一張（全 2 種，隨機派發）。",
-      "EVA STORE LIMITED 會喺5 月 13 日至 22 日在佐世保五番街（長崎）期間限定舉行，購物滿 1,000 日圓（含稅）可獲原創明信片一張（全 2 種，隨機派發）。",
-      "EVA STORE LIMITED 将于5 月 13 日至 22 日在佐世保五番街（长崎）期间限定举行，购物满 1,000 日圆（含税）可获原创明信片一张（全 2 种，随机派发）。",
-      "EVA Store Limited will run at Sasebo Gobangai, Nagasaki from 13 to 22 May; shoppers spending ¥1,000 or more including tax receive one of two original postcards at random per transaction.",
-      "EVA STORE LIMITEDがさせぼ五番街にて2022年5月13日から22日までに期間限定で開催される。税込1,000円以上の購入で、オリジナルポストカード（全2種）が1会計につき1枚ランダムで贈られる。",
-      "EVA STORE LIMITED가 사세보 고반가이에서 5월 13일부터 22일까지 기간 한정으로 열린다. 세금 포함 1,000엔 이상 구매 시 오리지널 엽서(전 2종) 1장이 무작위로 증정된다.",
-      "EVA Store Limited estará en Sasebo Gobangai, Nagasaki del 13 al 22 de mayo; por compras de 1.000 yenes o más, impuestos incluidos, se entrega al azar una de dos postales originales por transacción.",
-      "EVA Store Limited s'installera à Sasebo Gobangai, Nagasaki du 13 au 22 mai ; pour tout achat de 1 000 yens ou plus TTC, une des deux cartes postales originales est offerte au hasard par transaction."
+      "EVA STORE LIMITED 2022年5月13日至22日在佐世保五番街（長崎）期間限定舉行，購物滿1,000日圓（含稅）每交易隨機獲原創明信片1張（全2種）。",
+      "EVA STORE LIMITED 2022年5月13日至22日在佐世保五番街（長崎）期間限定舉行，購物滿1,000日圓（含稅）每交易隨機獲原創明信片1張（全2種）。",
+      "EVA STORE LIMITED 2022年5月13日至22日在佐世保五番街（长崎）期间限定举行，购物满1,000日圆（含税）每交易随机获原创明信片1张（全2种）。",
+      "Eva Store Limited ran at Sasebo Gobangai, Nagasaki from 13 to 22 May 2022; shoppers spending ¥1,000 or more including tax received one of two original postcards at random per transaction.",
+      "EVA STORE LIMITEDが2022年5月13日〜22日に長崎県させぼ五番街で期間限定開催。1,000円（税込）以上お買い上げで1会計につきオリジナルポストカード（全2種）をランダムで1枚プレゼント。",
+      "에바 스토어 리미티드가 2022년 5월 13일부터 22일까지 나가사키현 사세보 고반가이에서 기간 한정 개최됐다. 1,000엔(세금 포함) 이상 구매 시 1회 결제당 오리지널 엽서(전 2종) 1장을 랜덤 증정했다.",
+      "Eva Store Limited se celebró en Sasebo Gobangai, Nagasaki, del 13 al 22 de mayo de 2022; quienes gastaban 1.000 yenes o más impuestos incluidos recibían una de dos postales originales al azar por transacción.",
+      "Eva Store Limited s'est tenu à Sasebo Gobangai, Nagasaki, du 13 au 22 mai 2022 ; les acheteurs dépensant 1 000 yens ou plus taxes incluses recevaient une de deux cartes postales originales au hasard par transaction."
     ],
     "full": [
-      "<h4>概要</h4><p>EVA STORE LIMITED 將於5 月 13 日至 22 日在佐世保五番街（長崎）期間限定舉行，購物滿 1,000 日圓（含稅）可獲原創明信片一張（全 2 種，隨機派發）。</p><h4>詳情</h4><p>會場備有期間限定商品，數量有限，售完即止；營業內容或因應情況更改。</p>",
-      "<h4>概要</h4><p>EVA STORE LIMITED 會喺5 月 13 日至 22 日在佐世保五番街（長崎）期間限定舉行，購物滿 1,000 日圓（含稅）可獲原創明信片一張（全 2 種，隨機派發）。</p><h4>詳情</h4><p>會場備有期間限定商品，數量有限，賣晒就冇；營業入面容或因應情況更改。</p>",
-      "<h4>概要</h4><p>EVA STORE LIMITED 将于5 月 13 日至 22 日在佐世保五番街（长崎）期间限定举行，购物满 1,000 日圆（含税）可获原创明信片一张（全 2 种，随机派发）。</p><h4>详情</h4><p>会场备有期间限定商品，数量有限，售完即止；营业内容或因应情况更改。</p>",
-      "<h4>Overview</h4><p>EVA Store Limited will run at Sasebo Gobangai, Nagasaki from 13 to 22 May; shoppers spending ¥1,000 or more including tax receive one of two original postcards at random per transaction.</p><h4>Details</h4><p>The venue offers limited-period goods while stocks last, and operations may change depending on circumstances.</p>",
-      "<h4>概要</h4><p>EVA STORE LIMITEDがさせぼ五番街にて2022年5月13日から22日までに期間限定で開催される。税込1,000円以上の購入で、オリジナルポストカード（全2種）が1会計につき1枚ランダムで贈られる。</p><h4>詳細</h4><p>会場では期間限定商品が用意され、なくなり次第終了する。営業内容は状況により変更される場合がある。</p>",
-      "<h4>개요</h4><p>EVA STORE LIMITED가 사세보 고반가이에서 5월 13일부터 22일까지 기간 한정으로 열린다. 세금 포함 1,000엔 이상 구매 시 오리지널 엽서(전 2종) 1장이 무작위로 증정된다.</p><h4>상세</h4><p>회장에는 기간 한정 상품이 준비되며 소진 시 종료된다. 영업 내용은 상황에 따라 변경될 수 있다.</p>",
-      "<h4>Resumen</h4><p>EVA Store Limited estará en Sasebo Gobangai, Nagasaki del 13 al 22 de mayo; por compras de 1.000 yenes o más, impuestos incluidos, se entrega al azar una de dos postales originales por transacción.</p><h4>Detalles</h4><p>El recinto ofrece artículos por tiempo limitado hasta agotar existencias y su funcionamiento puede cambiar según las circunstancias.</p>",
-      "<h4>Aperçu</h4><p>EVA Store Limited s'installera à Sasebo Gobangai, Nagasaki du 13 au 22 mai ; pour tout achat de 1 000 yens ou plus TTC, une des deux cartes postales originales est offerte au hasard par transaction.</p><h4>Détails</h4><p>Le lieu propose des articles en édition limitée jusqu'à épuisement des stocks, et son fonctionnement peut évoluer selon les circonstances.</p>"
+      "<h4>概要</h4><p>EVA STORE LIMITED 於長崎縣佐世保五番街舉行，2022年4月22日（星期五）公布，備有購物者限定特典，期間限定舉行。</p><h4>詳情</h4><p>EVA STORE LIMITED＠佐世保五番街：期間2022年5月13日（星期五）至5月22日（星期日）；地點佐世保五番街 Promenade 東區1樓吹拔廣場；地址〒857-0855 長崎縣佐世保市新港町2番1号 佐世保五番街 Promenade 東區1樓；電話0956-37-3711；營業時間10:00–18:00（最後一天相同）。會場限定特典：展期內購物滿1,000日圓（含稅），每交易隨機贈「原創明信片（全2種）」1張，特典A為綾波麗與式波・明日香・蘭格雷、特典B為初號機（圖示）。</p><h4>相關資訊</h4><p>公布時其他舉行中會場：福音戰士展 VISUAL WORKS 京都會場內 EVA STORE LIMITED、EVA STORE LIMITED＠阿倍野 Harukas、EVA STORE LIMITED＠岡山 Icotto Nicotto。因感染擴大等可能更改店舖營業內容，通知經部落格、Twitter、Facebook（@EVANGELION STORE）公布；圖片為示意（樣本）；數量有限，售完即止；規格可能未預告更改。</p>",
+      "<h4>概要</h4><p>EVA STORE LIMITED 於長崎縣佐世保五番街舉行，2022年4月22日（星期五）公布，備有購物者限定特典，期間限定舉行。</p><h4>詳情</h4><p>EVA STORE LIMITED＠佐世保五番街：期間2022年5月13日（星期五）至5月22日（星期日）；地點佐世保五番街 Promenade 東區1樓吹拔廣場；地址〒857-0855 長崎縣佐世保市新港町2番1号 佐世保五番街 Promenade 東區1樓；電話0956-37-3711；營業時間10:00–18:00（最後一天相同）。會場限定特典：展期內購物滿1,000日圓（含稅），每交易隨機贈「原創明信片（全2種）」1張，特典A為綾波麗與式波・明日香・蘭格雷、特典B為初號機（圖示）。</p><h4>相關資訊</h4><p>公布時其他舉行中會場：福音戰士展 VISUAL WORKS 京都會場內 EVA STORE LIMITED、EVA STORE LIMITED＠阿倍野 Harukas、EVA STORE LIMITED＠岡山 Icotto Nicotto。因感染擴大等可能更改店舖營業內容，通知經部落格、Twitter、Facebook（@EVANGELION STORE）公布；圖片為示意（樣本）；數量有限，售完即止；規格可能未預告更改。</p>",
+      "<h4>概要</h4><p>EVA STORE LIMITED 于长崎县佐世保五番街举行，2022年4月22日（星期五）公布，备有购物者限定特典，期间限定举行。</p><h4>详情</h4><p>EVA STORE LIMITED＠佐世保五番街：期间2022年5月13日（星期五）至5月22日（星期日）；地点佐世保五番街 Promenade 东区1楼吹拔广场；地址〒857-0855 长崎县佐世保市新港町2番1号 佐世保五番街 Promenade 东区1楼；电话0956-37-3711；营业时间10:00–18:00（最后一天相同）。会场限定特典：展期内购物满1,000日圆（含税），每交易随机赠“原创明信片（全2种）”1张，特典A为绫波丽与式波・明日香・兰格雷、特典B为初号机（图示）。</p><h4>相关信息</h4><p>公布时其他举行中会场：福音战士展 VISUAL WORKS 京都会场内 EVA STORE LIMITED、EVA STORE LIMITED＠阿倍野 Harukas、EVA STORE LIMITED＠冈山 Icotto Nicotto。因感染扩大等可能更改店舖营业内容，通知经部落格、Twitter、Facebook（@EVANGELION STORE）公布；图片为示意（样本）；数量有限，售完即止；规格可能未预告更改。</p>",
+      "<h4>Overview</h4><p>Eva Store Limited was held at Sasebo Gobangai, Nagasaki, announced Friday 22 April 2022, with purchaser-only bonuses for a limited period.</p><h4>Details</h4><p>Eva Store Limited at Sasebo Gobangai: Friday 13 to Sunday 22 May 2022; Sasebo Gobangai Promenade East Zone 1F atrium plaza; address Sasebo Gobangai Promenade East Zone 1F, 2-1 Shinkomachi, Sasebo, Nagasaki, postal code 857-0855; telephone 0956-37-3711; hours 10:00-18:00 (same on the final day). Venue-limited bonus: during the period, shoppers spending ¥1,000 or more including tax received one random original postcard of two per transaction, bonus A showing Rei Ayanami and Asuka Shikinami Langley and bonus B Unit-01 (per images).</p><h4>Related</h4><p>Other venues then running: Eva Store Limited inside Evangelion Exhibition Visual Works Kyoto, Eva Store Limited at Abeno Harukas and Eva Store Limited at Okayama Icotto Nicotto. Store operations could change with infection spread, announced via blog, Twitter and Facebook (@Evangelion Store); images are samples; quantities limited; specifications could change without notice.</p>",
+      "<h4>概要</h4><p>EVA STORE LIMITEDが長崎県のさせぼ五番街で開催され、2022年4月22日（金）に発表された。購入者限定特典を用意した期間限定開催だった。</p><h4>詳細</h4><p>EVA STORE LIMITED@させぼ五番街：期間2022年5月13日（金）〜5月22日（日）、場所させぼ五番街プロムナード東ゾーン1F吹き抜けひろば、住所〒857-0855長崎県佐世保市新港町2番1号させぼ五番街プロムナード東ゾーン1F、電話0956-37-3711、営業時間10:00〜18:00（最終日同様）。会場限定特典：会期中1,000円（税込）以上お買い上げで1会計につき「オリジナルポストカード（全2種）」をランダムで1枚プレゼント、特典Aは綾波レイと式波・アスカ・ラングレー、特典Bは初号機（画像より）。</p><h4>関連情報</h4><p>発表時の他会場：エヴァンゲリオン展VISUAL WORKS京都会場内EVA STORE LIMITED、EVA STORE LIMITED@あべのハルカス、EVA STORE LIMITED@岡山イコットニコット。感染拡大等により営業内容変更の場合があり、ブログ・Twitter・facebook（@EVANGELION STORE）で通知。画像はイメージ、数量限定、仕様は予告なく変更の場合あり。</p>",
+      "<h4>개요</h4><p>에바 스토어 리미티드가 나가사키현 사세보 고반가이에서 열렸고 2022년 4월 22일(금) 발표됐다. 구매자 한정 특전을 마련한 기간 한정 개최였다.</p><h4>상세</h4><p>에바 스토어 리미티드 @ 사세보 고반가이: 기간 2022년 5월 13일(금)부터 5월 22일(일), 장소 사세보 고반가이 프롬나드 동쪽 존 1층 아트리움 광장, 주소 우편번호 857-0855 나가사키현 사세보시 신코마치 2-1 사세보 고반가이 프롬나드 동쪽 존 1층, 전화 0956-37-3711, 영업시간 10:00-18:00(마지막 날 동일). 회장 한정 특전: 회기 중 1,000엔(세금 포함) 이상 구매 시 1회 결제당 오리지널 엽서(전 2종) 1장 랜덤 증정, 특전 A는 아야나미 레이와 시키나미 아스카 랑그레이, 특전 B는 초호기(이미지 기준).</p><h4>관련 정보</h4><p>발표 시 타 회장: 에반게리온전 VISUAL WORKS 교토 회장 내 에바 스토어 리미티드, 에바 스토어 리미티드 @ 아베노 하루카스, 에바 스토어 리미티드 @ 오카야마 이콧토 니콧토. 감염 확산 등으로 영업 내용이 변경될 수 있어 블로그·트위터·페이스북(@EVANGELION STORE)으로 공지. 이미지는 샘플, 수량 한정, 사양은 예고 없이 변경될 수 있다.</p>",
+      "<h4>Resumen</h4><p>Eva Store Limited se celebró en Sasebo Gobangai, Nagasaki, anunciado el viernes 22 de abril de 2022, con bonus solo para compradores por tiempo limitado.</p><h4>Detalles</h4><p>Eva Store Limited en Sasebo Gobangai: del viernes 13 al domingo 22 de mayo de 2022; plaza del atrio de Sasebo Gobangai Promenade Zona Este 1F; dirección Sasebo Gobangai Promenade Zona Este 1F, 2-1 Shinkomachi, Sasebo, Nagasaki, código postal 857-0855; teléfono 0956-37-3711; horario 10:00-18:00 (igual el último día). Bonus limitado del recinto: durante el periodo, quienes gastaban 1.000 yenes o más impuestos incluidos recibían una postal original al azar de dos por transacción, bonus A con Rei Ayanami y Asuka Shikinami Langley y bonus B con la Unidad-01 (según imágenes).</p><h4>Relacionado</h4><p>Otros recintos entonces en curso: Eva Store Limited dentro de Evangelion Exhibition Visual Works Kioto, Eva Store Limited en Abeno Harukas y Eva Store Limited en Okayama Icotto Nicotto. La operación podía cambiar por la propagación de infecciones, anunciado por blog, Twitter y Facebook (@Evangelion Store); imágenes de muestra, cantidades limitadas, especificaciones sujetas a cambio sin aviso.</p>",
+      "<h4>Aperçu</h4><p>Eva Store Limited s'est tenu à Sasebo Gobangai, Nagasaki, annoncé le vendredi 22 avril 2022, avec bonus réservés aux acheteurs pour une période limitée.</p><h4>Détails</h4><p>Eva Store Limited à Sasebo Gobangai : du vendredi 13 au dimanche 22 mai 2022 ; place de l'atrium Sasebo Gobangai Promenade Zone Est 1F ; adresse Sasebo Gobangai Promenade Zone Est 1F, 2-1 Shinkomachi, Sasebo, Nagasaki, code postal 857-0855 ; téléphone 0956-37-3711 ; horaires 10h00-18h00 (idem le dernier jour). Bonus limité du lieu : pendant la période, les acheteurs dépensant 1 000 yens ou plus taxes incluses recevaient une carte postale originale au hasard parmi deux par transaction, bonus A montrant Rei Ayanami et Asuka Shikinami Langley et bonus B l'Unité-01 (selon images).</p><h4>Liens</h4><p>Autres lieux alors en cours : Eva Store Limited dans Evangelion Exhibition Visual Works Kyoto, Eva Store Limited à Abeno Harukas et Eva Store Limited à Okayama Icotto Nicotto. L'exploitation pouvait changer avec la propagation des infections, annoncé par blog, Twitter et Facebook (@Evangelion Store) ; images d'échantillon, quantités limitées, spécifications modifiables sans préavis.</p>"
     ],
     "d": [
-      "EVA STORE LIMITED 將於5 月 13 日至 22 日在佐世保五番街（長崎）期間限定舉行，購物滿 1,000 日圓（含稅）可獲原創明信片一張（全 2 種，隨機派發）。",
-      "EVA STORE LIMITED 會喺5 月 13 日至 22 日在佐世保五番街（長崎）期間限定舉行，購物滿 1,000 日圓（含稅）可獲原創明信片一張（全 2 種，隨機派發）。",
-      "EVA STORE LIMITED 将于5 月 13 日至 22 日在佐世保五番街（长崎）期间限定举行，购物满 1,000 日圆（含税）可获原创明信片一张（全 2 种，随机派发）。",
-      "EVA Store Limited will run at Sasebo Gobangai, Nagasaki from 13 to 22 May; shoppers spending ¥1,000 or more including tax receive one of two original postcards at random per transaction.",
-      "EVA STORE LIMITEDがさせぼ五番街にて2022年5月13日から22日までに期間限定で開催される。税込1,000円以上の購入で、オリジナルポストカード（全2種）が1会計につき1枚ランダムで贈られる。",
-      "EVA STORE LIMITED가 사세보 고반가이에서 5월 13일부터 22일까지 기간 한정으로 열린다. 세금 포함 1,000엔 이상 구매 시 오리지널 엽서(전 2종) 1장이 무작위로 증정된다.",
-      "EVA Store Limited estará en Sasebo Gobangai, Nagasaki del 13 al 22 de mayo; por compras de 1.000 yenes o más, impuestos incluidos, se entrega al azar una de dos postales originales por transacción.",
-      "EVA Store Limited s'installera à Sasebo Gobangai, Nagasaki du 13 au 22 mai ; pour tout achat de 1 000 yens ou plus TTC, une des deux cartes postales originales est offerte au hasard par transaction."
+      "EVA STORE LIMITED 2022年5月13日至22日在佐世保五番街（長崎）期間限定舉行，購物滿1,000日圓（含稅）每交易隨機獲原創明信片1張（全2種）。",
+      "EVA STORE LIMITED 2022年5月13日至22日在佐世保五番街（長崎）期間限定舉行，購物滿1,000日圓（含稅）每交易隨機獲原創明信片1張（全2種）。",
+      "EVA STORE LIMITED 2022年5月13日至22日在佐世保五番街（长崎）期间限定举行，购物满1,000日圆（含税）每交易随机获原创明信片1张（全2种）。",
+      "Eva Store Limited ran at Sasebo Gobangai, Nagasaki from 13 to 22 May 2022; shoppers spending ¥1,000 or more including tax received one of two original postcards at random per transaction.",
+      "EVA STORE LIMITEDが2022年5月13日〜22日に長崎県させぼ五番街で期間限定開催。1,000円（税込）以上お買い上げで1会計につきオリジナルポストカード（全2種）をランダムで1枚プレゼント。",
+      "에바 스토어 리미티드가 2022년 5월 13일부터 22일까지 나가사키현 사세보 고반가이에서 기간 한정 개최됐다. 1,000엔(세금 포함) 이상 구매 시 1회 결제당 오리지널 엽서(전 2종) 1장을 랜덤 증정했다.",
+      "Eva Store Limited se celebró en Sasebo Gobangai, Nagasaki, del 13 al 22 de mayo de 2022; quienes gastaban 1.000 yenes o más impuestos incluidos recibían una de dos postales originales al azar por transacción.",
+      "Eva Store Limited s'est tenu à Sasebo Gobangai, Nagasaki, du 13 au 22 mai 2022 ; les acheteurs dépensant 1 000 yens ou plus taxes incluses recevaient une de deux cartes postales originales au hasard par transaction."
     ],
     "p1": [
-      "日期／期間：2022-04-22",
-      "日期／期間：2022-04-22",
-      "日期／期间：2022-04-22",
-      "Date / Period: 2022-04-22",
-      "日付・期間：2022-04-22",
-      "날짜·기간：2022-04-22",
-      "Fecha / periodo: 2022-04-22",
-      "Date / période: 2022-04-22"
+      "期間：2022-05-13–2022-05-22／10:00–18:00",
+      "期間：2022-05-13–2022-05-22／10:00–18:00",
+      "期间：2022-05-13–2022-05-22／10:00–18:00",
+      "Period: 13-22 May 2022 / 10:00-18:00",
+      "期間：2022-05-13〜2022-05-22／10:00〜18:00",
+      "기간: 2022-05-13-2022-05-22 / 10:00-18:00",
+      "Periodo: 13-22 may 2022 / 10:00-18:00",
+      "Période : 13-22 mai 2022 / 10h00-18h00"
+    ],
+    "p2": [
+      "地點：佐世保五番街 Promenade 東區1樓",
+      "地點：佐世保五番街 Promenade 東區1樓",
+      "地点：佐世保五番街 Promenade 东区1楼",
+      "Venue: Sasebo Gobangai Promenade East Zone 1F",
+      "場所：させぼ五番街プロムナード東ゾーン1F",
+      "장소: 사세보 고반가이 프롬나드 동쪽 존 1층",
+      "Lugar: Sasebo Gobangai Promenade Zona Este 1F",
+      "Lieu : Sasebo Gobangai Promenade Zone Est 1F"
+    ],
+    "gal1": [
+      "EVA STORE LIMITED＠佐世保五番街標誌",
+      "EVA STORE LIMITED＠佐世保五番街標誌",
+      "EVA STORE LIMITED＠佐世保五番街标志",
+      "Eva Store Limited at Sasebo Gobangai logo",
+      "EVA STORE LIMITED@させぼ五番街ロゴ",
+      "에바 스토어 리미티드 @ 사세보 고반가이 로고",
+      "Logotipo Eva Store Limited en Sasebo Gobangai",
+      "Logo Eva Store Limited à Sasebo Gobangai"
+    ],
+    "gal2": [
+      "特典A明信片：綾波麗與明日香",
+      "特典A明信片：綾波麗與明日香",
+      "特典A明信片：绫波丽与明日香",
+      "Bonus A postcard: Rei and Asuka",
+      "特典Aポストカード：綾波レイとアスカ",
+      "특전 A 엽서: 레이와 아스카",
+      "Postal bonus A: Rei y Asuka",
+      "Carte bonus A : Rei et Asuka"
+    ],
+    "gal3": [
+      "特典B明信片：初號機",
+      "特典B明信片：初號機",
+      "特典B明信片：初号机",
+      "Bonus B postcard: Unit-01",
+      "特典Bポストカード：初号機",
+      "특전 B 엽서: 초호기",
+      "Postal bonus B: Unidad-01",
+      "Carte bonus B : Unité-01"
     ]
   },
   "related": [
-    "eva-19377"
-  ]
+    "eva-19377",
+    "collab:t303"
+  ],
+  "eventVenue": {
+    "name": "させぼ五番街プロムナード東ゾーン1F 吹き抜けひろば",
+    "streetAddress": "長崎県佐世保市新港町2番1号 させぼ五番街プロムナード東ゾーン1F",
+    "addressLocality": "佐世保市",
+    "postalCode": "857-0855",
+    "addressCountry": "JP"
+  },
+  "images": [
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-169aad7ae6501b3465ac43164a46d60c.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74cbc18d082de075987ad62f098890ee.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7a1d6573a8d5b765a7be54a76e4bebd3.webp",
+      "altKey": "gal3"
+    }
+  ],
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-22"
 }
