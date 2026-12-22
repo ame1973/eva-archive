@@ -291,10 +291,10 @@ for (const lang of LANGS) {
   let stubTotal = 0;
   for (const [section, map] of Object.entries(slugRedirects)) {
     for (const [oldId, slug] of Object.entries(map)) {
-      for (const locale of [...LANGS, 'yue']) {
+      for (const locale of LANGS) {
         stubTotal++;
         const prefixPath = prefix(locale);
-        const targetPrefix = locale === 'yue' ? 'zh-Hant/' : prefixPath;
+        const targetPrefix = prefixPath;
         const stub = exists(`${prefixPath}${section}/${oldId}/index.html`)
           ? read(`${prefixPath}${section}/${oldId}/index.html`) : '';
         if (!stub.includes(`url=/${targetPrefix}${section}/${slug}/`)) badStub++;
@@ -427,6 +427,14 @@ ok(
     (detailTotal - newsCount) * LANGS.length,
   'sitemap content shard url count',
 );
+/* Cantonese (yue) is retired: no stubs are generated (the
+   Cloudflare edge 301s /yue/* to /zh-Hant/*), and yue must
+   never re-enter the sitemap or hreflang/SEO output. */
+ok(!exists('yue'), 'no yue stub directory in dist');
+for (const f of fs.readdirSync(path.join(D, 'sitemap'))) {
+  ok(!read('sitemap/' + f).includes('/yue/'), 'sitemap/' + f + ' has no yue URLs');
+}
+ok(!sitemapIndex.includes('/yue/'), 'sitemap index has no yue URLs');
 const robotsTxt = read('robots.txt');
 ok(robotsTxt.includes('Sitemap: https://eva.huanxiang.io/sitemap.xml'), 'robots sitemap');
 ok(
@@ -437,8 +445,6 @@ ok(
 for (const [from, target] of [
   ['collab/' + slugs.collab.t55 + '/', '/collab/' + slugs.collab.t315 + '/'],
   ['s/70b8yw/', '/collab/' + slugs.collab.t315 + '/'],
-  ['yue/', '/zh-Hant/'],
-  ['yue/news/2/', '/zh-Hant/news/2/'],
   ['games/girlfriend-of-steel-2nd/', '/manga/#angelic-days'],
 ]) {
   const stub = read(from + 'index.html');

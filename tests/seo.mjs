@@ -26,6 +26,7 @@ export function inspectPage(file, route, lang) {
   const alternates = new Map([...head.matchAll(/hreflang=([^ >]+) href=([^ >]+)/g)]
     .map(([, locale, url]) => [locale, url]));
   assert.equal(alternates.get(lang), canonical, route);
+  assert(!alternates.has('yue'), route + ' must not declare a yue hreflang');
   assert.equal(alternates.get('x-default'), alternates.get('en'), route);
   pages.set(canonical, { lang, alternates, links: staticLinks(html, route) });
   const main = html.match(/<main\b[^>]*>(.*?)<\/main>/s)?.[1] ?? '';
@@ -84,9 +85,9 @@ function verifyMergedNews(root, langs) {
   }
   for (const [id, { slug, target }] of Object.entries(merges)) {
     const dest = '/news/' + (news[target] ?? target) + '/';
-    for (const lang of [...langs, 'yue']) {
+    for (const lang of langs) {
       const prefix = lang === 'en' ? '' : '/' + lang;
-      check(prefix + '/news/' + slug, (lang === 'yue' ? '/zh-Hant' : prefix) + dest);
+      check(prefix + '/news/' + slug, prefix + dest);
     }
     const code = byKey.get('news:' + id);
     assert(code, id);

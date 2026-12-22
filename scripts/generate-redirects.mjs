@@ -5,7 +5,8 @@
  * language chosen by script at runtime. GitHub Pages is static
  * hosting with no server redirects, so each short link needs a
  * physical stub file (~0.5KB, canonical + noindex + refresh).
- * Also preserve published raw IDs, merged records and /yue/ paths.
+ * Also preserve published raw IDs and merged records. Legacy /yue/
+ * paths are redirected at the Cloudflare edge, not by stubs.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -60,8 +61,7 @@ for (const [id, { target }] of Object.entries(merges)) {
   movedRecords.set('news:' + id, 'news/' + slugs.news[target] + '/');
 }
 
-// Keep the final destination for each locale so /yue/ never chains
-// through another redirect on its way to the Traditional Chinese page.
+// Final destination for each moved/merged record, per locale.
 const redirects = new Map();
 for (const [key, target] of movedRecords) {
   const [section, id] = key.split(':');
@@ -83,12 +83,6 @@ for (const [from, to] of redirects) {
 }
 console.log('Localized redirect stubs:', redirects.size * prefixes.length);
 
-const traditional = path.join(outDir, 'zh-Hant');
-for (const name of fs.readdirSync(traditional, { recursive: true })) {
-  if (path.basename(name) !== 'index.html') continue;
-  const relative = name.slice(0, -'index.html'.length).split(path.sep).join('/');
-  redirect('yue/' + relative, '/zh-Hant/' + (redirects.get(relative) ?? relative));
-}
 let skipped = 0;
 
 const shortlinks = JSON.parse(
