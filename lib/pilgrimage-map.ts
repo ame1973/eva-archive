@@ -15,7 +15,8 @@ import {
   Marker,
   NavigationControl,
 } from 'maplibre-gl';
-import 'maplibre-gl/dist/maplibre-gl.css';
+/* MapLibre CSS is linked from BaseLayout (pilgrimage view only);
+   importing it here orphaned the stylesheet under astro 7.5.3. */
 import placesData from '../data/pilgrimage-places.json';
 
 export interface PilgrimagePlace {

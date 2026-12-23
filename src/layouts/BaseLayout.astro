@@ -30,6 +30,10 @@ import articleStyles from '../styles/article.css?url';
 import musicStyles from '../styles/music.css?url';
 import quizStyles from '../styles/quiz.css?url';
 import mapStyles from '../styles/pilgrimage.css?url';
+/* MapLibre CSS is linked here, not imported by the lazy map chunk:
+   astro 7.5.3/vite 8.4.5 stopped emitting the CSS dep for the
+   dynamic import, orphaning the stylesheet. */
+import maplibreStyles from 'maplibre-gl/dist/maplibre-gl.css?url';
 import latin from '../../.generated/abril.css?url';
 import japanese from '../../.generated/shippori.css?url';
 import simplified from '../../.generated/notoserifsc.css?url';
@@ -66,6 +70,7 @@ const styles = [
   view === 'quiz' && quizStyles,
   view === 'music' && musicStyles,
   view === 'pilgrimage' && mapStyles,
+  view === 'pilgrimage' && maplibreStyles,
   view === 'people' && !slim && graphStyles,
   (view === 'news' || view === 'collab' || view === 'impact') && listingStyles,
   slim && articleStyles,

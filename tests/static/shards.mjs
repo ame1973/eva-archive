@@ -114,7 +114,15 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
     ok(jsAll.includes('subnavwrap'), 'client subnav overflow affordance');
     ok(jsAll.includes('rpModal') && jsAll.includes('lightbox'), 'client injects overlays');
     const pilgrimage = read('pilgrimage/index.html');
-    ok(pilgrimage.includes('pilgrimage-map') && pilgrimage.includes('.css'), 'pilgrimage keeps MapLibre CSS');
+    /* Invariant: a stylesheet linked from the pilgrimage page carries
+       MapLibre's own rules (chunk naming changed across astro/vite
+       versions, so do not assert a filename). */
+    const pilgrimageCss = [...pilgrimage.matchAll(/href="?(\/_astro\/[^"\s>]+\.css)/g)]
+      .map((m) => read(m[1].slice(1)));
+    ok(
+      pilgrimageCss.some((css) => css.includes('.maplibregl-canvas')),
+      'pilgrimage keeps MapLibre CSS',
+    );
     ok(!home.includes('pilgrimage-map'), 'home has no MapLibre CSS/JS');
     const sw = read('sw.js');
     ok(/VERSION = '[a-f0-9]{12}'/.test(sw), 'service worker build identity');
