@@ -1,0 +1,260 @@
+---
+/**
+ * Legal pages (privacy / terms): English body in every locale so
+ * switching language never dumps the reader into an English UI;
+ * non-English routes carry a notice in that language stating the
+ * English version prevails. Shell/nav/footer stay localised.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { legalJsonLd, legalMetadata } from '../lib/legal-metadata';
+import type { Lang } from '../../lib/locale';
+
+interface Props {
+  lang: Lang;
+  kind: 'privacy' | 'terms';
+}
+const { lang, kind } = Astro.props;
+const isPrivacy = kind === 'privacy';
+const title = isPrivacy ? 'Privacy Policy' : 'Terms of Service';
+const description = isPrivacy
+  ? 'Privacy policy for EVA Archive (eva.huanxiang.io): analytics, cookies, local storage, third-party content and the site-owner analytics tool.'
+  : 'Terms of service for EVA Archive (eva.huanxiang.io), an unofficial Evangelion archive: content, copyright, external links and contact.';
+const metadata = legalMetadata(kind, title, description, lang);
+const jsonLd = [legalJsonLd(kind, title, description, lang)];
+const NOTICES: Record<string, [string, string]> = {
+  'zh-Hant': [
+    '本頁私隱政策只提供英文版本；如有任何不一致，以英文版本為準。',
+    '本頁服務條款只提供英文版本；如有任何不一致，以英文版本為準。',
+  ],
+  'zh-Hans': [
+    '本页隐私政策只提供英文版本；如有任何不一致，以英文版本为准。',
+    '本页服务条款只提供英文版本；如有任何不一致，以英文版本为准。',
+  ],
+  ja: [
+    'このプライバシーポリシーは英語版のみで提供されます。内容に相違がある場合は、英語版が優先されます。',
+    'この利用規約は英語版のみで提供されます。内容に相違がある場合は、英語版が優先されます。',
+  ],
+  ko: [
+    '이 개인정보 처리방침은 영문판으로만 제공됩니다. 내용이 상충하는 경우 영문판이 우선합니다.',
+    '이 서비스 약관은 영문판으로만 제공됩니다. 내용이 상충하는 경우 영문판이 우선합니다.',
+  ],
+  es: [
+    'Esta política de privacidad se ofrece solo en inglés. En caso de discrepancia, prevalece la versión en inglés.',
+    'Estos términos de servicio se ofrecen solo en inglés. En caso de discrepancia, prevalece la versión en inglés.',
+  ],
+  fr: [
+    'Cette politique de confidentialité est fournie uniquement en anglais. En cas de divergence, la version anglaise prévaut.',
+    "Ces conditions d'utilisation sont fournies uniquement en anglais. En cas de divergence, la version anglaise prévaut.",
+  ],
+};
+const notice = NOTICES[lang]?.[isPrivacy ? 0 : 1];
+---
+
+<BaseLayout lang={lang} view={kind} metadata={metadata} jsonLd={jsonLd}>
+  {isPrivacy ? (
+<main id="main" tabindex="-1" data-view="privacy">
+    <section class="view" id="view-privacy">
+      <div class="wrap">
+        <h1 class="pageh1">Privacy Policy</h1>
+        <p class="lead">
+          Last updated: 23 December 2026. EVA Archive (eva.huanxiang.io) is an
+          unofficial archive maintained by HuanXiang. This site has no user
+          accounts, sells nothing, and does not collect names, email addresses
+          or payment details from visitors.
+        </p>
+        {notice && <p class="note" lang={lang}>{notice}</p>}
+
+        <h2>Analytics</h2>
+        <div class="card">
+          <p>
+            This site uses Google Analytics 4 and Cloudflare Web Analytics to
+            understand page views, traffic sources (including UTM parameters
+            on inbound links) and clicks on official links, solely to improve
+            the site. Google Analytics stores cookies in your browser to
+            recognise returning visitors; for visitors in the European
+            Economic Area, the United Kingdom and Switzerland, analytics
+            storage is denied by default, so no analytics cookies are stored.
+            Cloudflare Web Analytics is cookie-less. Advertising storage and
+            advertising personalisation are disabled. Analytics data is
+            processed by Google and Cloudflare under their own privacy
+            policies; it is not sold and not shared for advertising.
+          </p>
+        </div>
+
+        <h2>Local storage on your device</h2>
+        <div class="card">
+          <p>
+            Your language, text size and spoiler settings, your bookmarks and
+            your correction list are stored only in your own browser's local
+            storage and are never uploaded to this site. The offline cache
+            stores pages you have visited so they can be read without a
+            network connection. Clearing your browser data deletes all of it.
+          </p>
+        </div>
+
+        <h2>Third-party content</h2>
+        <div class="card">
+          <p>
+            Images are served through the Cloudflare content delivery network
+            and the pilgrimage map loads third-party map tiles; those requests
+            expose your IP address and basic connection data to the respective
+            providers. Links to official websites, shops and streaming
+            services leave this site and are governed by those sites' own
+            privacy policies.
+          </p>
+        </div>
+
+        <h2>Site-owner analytics tool and Google user data</h2>
+        <div class="card">
+          <p>
+            HuanXiang Site Analytics is a private, personal analytics tool
+            operated by HuanXiang, the owner of eva.huanxiang.io and
+            huanxiang.io. It is used only by the site owner to view traffic
+            and search performance of his own websites (EVA Archive, his blog,
+            personal portal, Nexa Home and SELBL). EVA Archive itself is an
+            unofficial archive site; the analytics tool is separate from the
+            site content.
+          </p>
+          <p>
+            The tool accesses data via Google OAuth with read-only scopes only
+            — Google Analytics data (analytics.readonly) and Google Search
+            Console data (webmasters.readonly) — for properties the owner
+            himself owns and manages. It does not access any other user's
+            data, and it cannot modify settings, content, or any Google
+            account data.
+          </p>
+          <p>
+            Data obtained through Google APIs is used solely to display
+            aggregate reports (page views, traffic sources, outbound-link
+            clicks, search impressions and clicks) to the owner for improving
+            his own sites. It is not sold, not shared with third parties, not
+            used for advertising, and not used to train AI models.
+          </p>
+          <p>
+            This application does not generate images or any media, and will
+            not use Google APIs to generate AI NCII (non-consensual intimate
+            imagery) or any synthetic imagery of real people. It only reads
+            aggregate analytics numbers.
+          </p>
+        </div>
+
+        <h2>Contact</h2>
+        <div class="card">
+          <p>
+            For privacy questions, corrections or content concerns, contact
+            <!--email_off--><a href="mailto:info@huanxiang.io">info@huanxiang.io</a><!--/email_off-->.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  ) : (
+<main id="main" tabindex="-1" data-view="terms">
+    <section class="view" id="view-terms">
+      <div class="wrap">
+        <h1 class="pageh1">Terms of Service</h1>
+        <p class="lead">
+          Last updated: 23 December 2026. By using EVA Archive
+          (eva.huanxiang.io) you agree to these terms.
+        </p>
+        {notice && <p class="note" lang={lang}>{notice}</p>}
+
+        <h2>Unofficial site</h2>
+        <div class="card">
+          <p>
+            EVA Archive is an unofficial archive maintained by HuanXiang. It is
+            not affiliated with, endorsed by or connected to khara, GAINAX,
+            EVANGELION STORE or any other official body. Names such as EVA and
+            NERV are used only to identify and comment on the original works.
+          </p>
+        </div>
+
+        <h2>Content</h2>
+        <div class="card">
+          <p>
+            Summaries, guides, translations and commentary on this site are
+            provided for reference only. For event dates, prices, stock,
+            tickets, availability and any other official matter, the official
+            announcement always prevails over anything published here.
+          </p>
+        </div>
+
+        <h2>Copyright</h2>
+        <div class="card">
+          <p>
+            Stills, posters, product photographs and other images remain the
+            copyright of khara, GAINAX, the respective brands and other rights
+            holders, and are shown here for reference and commentary. If you
+            are a rights holder and believe any content should be corrected or
+            removed, contact
+            <!--email_off--><a href="mailto:info@huanxiang.io">info@huanxiang.io</a><!--/email_off-->.
+          </p>
+        </div>
+
+        <h2>No pirated content</h2>
+        <div class="card">
+          <p>
+            This site does not provide or link to pirated downloads, streams or
+            circumvention resources. Please watch and buy through the official
+            channels linked from this site.
+          </p>
+        </div>
+
+        <h2>External links</h2>
+        <div class="card">
+          <p>
+            External links point to official websites, shops and services that
+            this site does not control. Their content, availability and terms
+            are their own; a link is not an endorsement of anything beyond the
+            official source it identifies.
+          </p>
+        </div>
+
+        <h2>Availability and liability</h2>
+        <div class="card">
+          <p>
+            This site is provided as-is, without warranty of accuracy,
+            completeness or uninterrupted availability. To the extent permitted
+            by law, the maintainer is not liable for loss arising from reliance
+            on content published here.
+          </p>
+        </div>
+
+        <h2>Analytics tool and Google API use</h2>
+        <div class="card">
+          <p>
+            HuanXiang Site Analytics is a private, personal analytics tool
+            operated by HuanXiang, the owner of eva.huanxiang.io and
+            huanxiang.io, used only by the site owner to view traffic and
+            search performance of his own websites. It accesses Google
+            Analytics and Google Search Console data through Google OAuth with
+            read-only scopes only (analytics.readonly and
+            webmasters.readonly), for properties the owner himself owns and
+            manages, and cannot modify settings, content, or any Google
+            account data. Its use of Google APIs complies with the Google API
+            Terms of Service: data is used solely for aggregate reports to
+            improve the owner's own sites, and is not sold, shared, used for
+            advertising, or used to train AI models.
+          </p>
+          <p>
+            This application does not generate images or any media, and will
+            not use Google APIs to generate AI NCII (non-consensual intimate
+            imagery) or any synthetic imagery of real people. It only reads
+            aggregate analytics numbers.
+          </p>
+        </div>
+
+        <h2>Changes to these terms</h2>
+        <div class="card">
+          <p>
+            These terms may be updated from time to time. The version published
+            on this page, with its last-updated date above, is the version in
+            effect. Questions about these terms:
+            <!--email_off--><a href="mailto:info@huanxiang.io">info@huanxiang.io</a><!--/email_off-->.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  )}
+</BaseLayout>

@@ -85,9 +85,13 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
       privacy.includes('Google Analytics 4') &&
       privacy.includes('read-only scopes') &&
       privacy.includes('does not access any other') &&
+      privacy.includes('HuanXiang Site Analytics') &&
+      privacy.includes('analytics.readonly') &&
+      privacy.includes('AI NCII (non-consensual intimate') &&
       privacy.includes('mailto:info@huanxiang.io') &&
-      !privacy.includes('hreflang="zh-Hant"'),
-    'english-only privacy policy page with Google user data section',
+      privacy.includes('hreflang="zh-Hant"') &&
+      read('zh-Hant/privacy/index.html').includes('以英文版本為準'),
+    'privacy policy page with Google user data section and locale notice',
   );
   ok(
     terms.includes('<title>Terms of Service | EVA Archive</title>') &&
@@ -95,14 +99,21 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
         '<link rel="canonical" href="https://eva.huanxiang.io/terms/">',
       ) &&
       terms.includes('unofficial archive') &&
+      terms.includes('Google API') &&
+      terms.includes('AI NCII (non-consensual intimate') &&
       terms.includes('mailto:info@huanxiang.io') &&
-      !terms.includes('hreflang="zh-Hant"'),
-    'english-only terms of service page',
+      terms.includes('hreflang="zh-Hant"') &&
+      read('ja/terms/index.html').includes('英語版が優先されます'),
+    'terms of service page with locale notice',
   );
   ok(
     home.includes('href="/privacy/"') &&
       home.includes('href="/terms/"') &&
-      read('about/index.html').includes('href="https://eva.huanxiang.io/privacy/"'),
+      read('about/index.html').includes('href="/privacy/"') &&
+      read('zh-Hant/about/index.html').includes('href="/zh-Hant/privacy/"') &&
+      read('zh-Hant/index.html').includes('href="/zh-Hant/terms/"') &&
+      read('zh-Hant/index.html').includes('私隱政策') &&
+      read('ja/index.html').includes('プライバシーポリシー'),
     'footer and about link to privacy/terms',
   );
 

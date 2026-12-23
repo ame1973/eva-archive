@@ -1,0 +1,12 @@
+---
+import type { GetStaticPaths } from 'astro';
+import LegalPage from '../../components/LegalPage.astro';
+import { PREFIXED_LANGS, type Lang } from '../../../lib/locale';
+
+export const getStaticPaths: GetStaticPaths = () =>
+  PREFIXED_LANGS.map((locale) => ({ params: { locale } }));
+
+const lang = Astro.params.locale as Lang;
+---
+
+<LegalPage lang={lang} kind="terms" />

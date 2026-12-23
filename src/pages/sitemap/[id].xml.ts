@@ -90,11 +90,13 @@ function entriesFor(id: string): SitemapEntry[] {
           })),
       ),
     );
-    /* English-only legal pages: one URL each, no locale variants. */
-    const legalUrls = ['/privacy/', '/terms/'].map((path) => ({
-      url: absoluteUrl(path),
-      lastModified: '2026-12-23',
-    }));
+    /* Legal pages: English body, one route per language. */
+    const legalUrls = ['/privacy/', '/terms/'].flatMap((path) =>
+      LANGS.map((lang) => ({
+        url: absoluteUrl(localizedPath(path, lang)),
+        lastModified: '2026-12-23',
+      })),
+    );
     /* Feeds are not sitemap entries: RSS autodiscovery already
        advertises them, and a feed is not a page to index. */
     return [...viewUrls, ...newsUrls, ...collabUrls, ...legalUrls];
