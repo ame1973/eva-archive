@@ -29,7 +29,7 @@
   "coverage": {
     "sourceImages": 1,
     "detailsChecked": true,
-    "imagesOmitted": "Existing portrait retained; NHK history page HTTP 403 and ORICON HTTP 429 again via source_fetch 2026-12-23, image count not re-verified, no image dropped."
+    "imagesOmitted": "Existing portrait retained; NHK history page read timeout (bare domain disconnect) and ORICON HTTP 429 again via source_fetch 2026-12-24, image count not re-verified, no image dropped."
   },
   "link": "https://www.nhk.or.jp/kouhaku/history/list.html",
   "source": "NHK紅白歌合戦ヒストリー",
@@ -105,5 +105,5 @@
       "Segment spécial du 72e Kohaku NHK"
     ]
   },
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-24"
 }
