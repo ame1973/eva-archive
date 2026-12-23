@@ -102,7 +102,7 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
   ok(
     home.includes('href="/privacy/"') &&
       home.includes('href="/terms/"') &&
-      read('about/index.html').includes('href="/privacy/"'),
+      read('about/index.html').includes('href="https://eva.huanxiang.io/privacy/"'),
     'footer and about link to privacy/terms',
   );
 
