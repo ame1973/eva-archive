@@ -83,10 +83,14 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
         '<link rel="canonical" href="https://eva.huanxiang.io/privacy/">',
       ) &&
       privacy.includes('Google Analytics 4') &&
-      privacy.includes('read-only scopes') &&
+      privacy.includes('read-only access') &&
       privacy.includes('does not access any other') &&
       privacy.includes('HuanXiang Site Analytics') &&
-      privacy.includes('analytics.readonly') &&
+      !privacy.includes('analytics.readonly') &&
+      !privacy.includes('webmasters.readonly') &&
+      !privacy.includes('Nexa') &&
+      !terms.includes('analytics.readonly') &&
+      !terms.includes('webmasters.readonly') &&
       privacy.includes('AI NCII (non-consensual intimate') &&
       privacy.includes('mailto:info@huanxiang.io') &&
       privacy.includes('hreflang="zh-Hant"') &&
