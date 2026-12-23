@@ -54,7 +54,7 @@ const notice = NOTICES[lang]?.[isPrivacy ? 0 : 1];
   {isPrivacy ? (
 <main id="main" tabindex="-1" data-view="privacy">
     <section class="view" id="view-privacy">
-      <div class="wrap">
+      <div class="wrap legal">
         <h1 class="pageh1">Privacy Policy</h1>
         <p class="lead">
           Last updated: 23 December 2026. EVA Archive (eva.huanxiang.io) is an
@@ -151,7 +151,7 @@ const notice = NOTICES[lang]?.[isPrivacy ? 0 : 1];
   ) : (
 <main id="main" tabindex="-1" data-view="terms">
     <section class="view" id="view-terms">
-      <div class="wrap">
+      <div class="wrap legal">
         <h1 class="pageh1">Terms of Service</h1>
         <p class="lead">
           Last updated: 23 December 2026. By using EVA Archive
@@ -258,3 +258,60 @@ const notice = NOTICES[lang]?.[isPrivacy ? 0 : 1];
   </main>
   )}
 </BaseLayout>
+
+<style>
+  /* Legal pages: restrained document typography. The global
+     .wrap > h2 / h1.pageh1 title-card treatment (23-33px serif 900,
+     red panel, hazard stripe) made every section heading a banner;
+     scope it down here without touching other pages. */
+  .wrap.legal { max-width: 800px; }
+  .wrap.legal > h1.pageh1 {
+    font-size: calc(24px * var(--fscale, 1));
+    letter-spacing: .02em;
+    line-height: 1.35;
+    margin: 22px 0 10px;
+    padding: 0;
+    background: none;
+    border: 0;
+    clip-path: none;
+  }
+  .wrap.legal > h2 {
+    font-family: system-ui, -apple-system, "Segoe UI", "PingFang HK",
+      "Microsoft JhengHei", sans-serif;
+    font-weight: 700;
+    font-size: calc(16.5px * var(--fscale, 1));
+    letter-spacing: .02em;
+    line-height: 1.4;
+    margin: 28px 0 8px;
+    padding: 0;
+    background: none;
+    border: 0;
+    clip-path: none;
+    display: block;
+  }
+  .wrap.legal > h1.pageh1::before,
+  .wrap.legal > h1.pageh1::after,
+  .wrap.legal > h2::before,
+  .wrap.legal > h2::after { content: none; }
+  /* Body text: normal-weight reading font. The site-wide --serif stack
+     starts with Abril Fatface, which renders English body copy as
+     poster-weight display type. */
+  .wrap.legal .lead,
+  .wrap.legal .note,
+  .wrap.legal .card p {
+    font-family: system-ui, -apple-system, "Segoe UI", "PingFang HK",
+      "Microsoft JhengHei", sans-serif;
+    font-weight: 400;
+  }
+  .wrap.legal .lead { margin: 0 0 14px; line-height: 1.75; }
+  .wrap.legal .note { margin: 0 0 6px; line-height: 1.7; }
+  .wrap.legal .card { padding: 14px 16px; }
+  .wrap.legal .card p { margin: 8px 0; line-height: 1.75; }
+  .wrap.legal .card p:first-child { margin-top: 0; }
+  .wrap.legal .card p:last-child { margin-bottom: 0; }
+  @media (max-width: 640px) {
+    .wrap.legal > h1.pageh1 { font-size: calc(21px * var(--fscale, 1)); margin-top: 16px; }
+    .wrap.legal > h2 { margin-top: 24px; }
+    .wrap.legal .card { padding: 12px 14px; }
+  }
+</style>
