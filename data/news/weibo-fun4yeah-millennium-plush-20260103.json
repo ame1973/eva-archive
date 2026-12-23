@@ -217,7 +217,7 @@
   "coverage": {
     "sourceImages": 12,
     "detailsChecked": true,
-    "imagesOmitted": "Second post pic_num=11 but local archive and live fetch_weibo.py --post-id Qlo1h9ciV (2026-12-23, --status healthy, fetch succeeded) both return only 8 stills plus a video; with the first post 1 still, 9 of 12 source images kept; remaining 3 stills pending recheck, not claimed absent."
+    "imagesOmitted": "Second post pic_num=11 but local archive and live fetch_weibo.py --post-id Qlo1h9ciV (2026-12-23 batch42 and batch43, --status healthy, fetch succeeded both times) return only 8 stills plus a video; with the first post 1 still, 9 of 12 source images kept; remaining 3 stills not returned by the available Weibo API/archive, not claimed absent."
   },
   "updatedAt": "2026-12-23"
 }

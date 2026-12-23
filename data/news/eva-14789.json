@@ -1,83 +1,184 @@
 {
- "id": "eva-14789",
- "publishedAt": "2021-07-29",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/14789",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-07-29"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA T PARTY 名古屋 8 月 4 日起舉行決定 EVA T PARTY Nagoya Announced from 4 August EVA T PARTY 名古屋が8月4日より開催決定|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/14789",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 7 月 29 日",
-   "2021 年 7 月 29 日",
-   "2021 年 7 月 29 日",
-   "29 Jul 2021",
-   "2021年7月29日",
-   "2021년 7월 29일",
-   "29 jul 2021",
-   "29 juil. 2021"
+  "id": "eva-14789",
+  "publishedAt": "2021-07-29",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-08-04",
+    "end": "2021-08-24"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/14789",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-07-29"
+    }
   ],
-  "t": [
-   "EVA T PARTY 名古屋 8 月 4 日起舉行決定",
-   "EVA T PARTY 名古屋 8 月 4 日起舉行決定",
-   "EVA T PARTY 名古屋 8 月 4 日起举行决定",
-   "EVA T PARTY Nagoya Announced from 4 August",
-   "EVA T PARTY 名古屋が8月4日より開催決定",
-   "EVA T PARTY 나고야 8월 4일부터 개최 결정",
-   "EVA T PARTY Nagoya desde el 4 de agosto",
-   "EVA T PARTY Nagoya dès le 4 août"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "夏季 T 恤祭 EVA T PARTY 2021 名古屋站於 8 月 4 日至 24 日在 JR 名古屋高島屋 7 樓舉行，販售《新·》主題 T 恤及限定商品。",
-   "夏季 T 恤祭 EVA T PARTY 2021 名古屋站於 8 月 4 日至 24 日喺 JR 名古屋高島屋 7 樓舉行，販售《新·》主題 T 恤同限定商品。",
-   "夏季 T 恤祭 EVA T PARTY 2021 名古屋站于 8 月 4 日至 24 日在 JR 名古屋高岛屋 7 楼举行，贩售《新·》主题 T 恤及限定商品。",
-   "EVA T PARTY 2021 Nagoya ran 4–24 August on JR Nagoya Takashimaya's 7th floor with Shin Evangelion tees and exclusives.",
-   "EVA T PARTY2021名古屋が8月4日～24日にジェイアール名古屋タカシマヤ7階で開催され、『シン・エヴァ』モチーフTや限定品が販売された。",
-   "EVA T PARTY 2021 나고야가 8월 4~24일 JR 나고야 타카시마야 7층에서 열려 『신 에반게리온』 모티브 티셔츠와 한정품을 판매했다.",
-   "EVA T PARTY 2021 Nagoya se celebró del 4 al 24 de agosto en JR Nagoya Takashimaya.",
-   "EVA T PARTY 2021 Nagoya s'est tenu du 4 au 24 août au JR Nagoya Takashimaya."
+  "search": "EVA T PARTY 2021 名古屋 ジェイアール名古屋タカシマヤ JR Nagoya Takashimaya RADIO EVA NERV LUNCH BAG 午餐袋 ロゴT|cat.news",
+  "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-385af21996fb45b09baf20179553c8e8.webp",
+  "link": "https://www.eva-info.jp/14789",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 7 月 29 日",
+      "2021 年 7 月 29 日",
+      "2021 年 7 月 29 日",
+      "29 Jul 2021",
+      "2021年7月29日",
+      "2021년 7월 29일",
+      "29 jul 2021",
+      "29 juil. 2021"
+    ],
+    "t": [
+      "EVA T PARTY 名古屋 8 月 4 日起舉行決定",
+      "EVA T PARTY 名古屋 8 月 4 日起舉行決定",
+      "EVA T PARTY 名古屋 8 月 4 日起举行决定",
+      "EVA T PARTY Nagoya Announced from 4 August",
+      "EVA T PARTY 名古屋が8月4日より開催決定",
+      "EVA T PARTY 나고야 8월 4일부터 개최 결정",
+      "EVA T PARTY Nagoya desde el 4 de agosto",
+      "EVA T PARTY Nagoya dès le 4 août"
+    ],
+    "short": [
+      "夏季 T 恤祭 EVA T PARTY 2021 名古屋站於 2021 年 8 月 4 日至 24 日在 JR 名古屋高島屋 7 樓舉行，販售《新·福音戰士劇場版》主題 T 恤及限定商品。",
+      "夏季 T 恤祭 EVA T PARTY 2021 名古屋站於 2021 年 8 月 4 日至 24 日在 JR 名古屋高島屋 7 樓舉行，販售《新·福音戰士劇場版》主題 T 恤及限定商品。",
+      "夏季 T 恤祭 EVA T PARTY 2021 名古屋站于 2021 年 8 月 4 日至 24 日在 JR 名古屋高岛屋 7 楼举行，贩售《新·福音战士剧场版》主题 T 恤及限定商品。",
+      "EVA T PARTY 2021 Nagoya ran 4–24 August 2021 on JR Nagoya Takashimaya's 7th floor with Shin Evangelion motif tees and exclusives.",
+      "EVA T PARTY2021名古屋が2021年8月4日～24日にジェイアール名古屋タカシマヤ7階で開催され、『シン・エヴァンゲリオン劇場版』モチーフTや限定品が販売された。",
+      "EVA T PARTY 2021 나고야가 2021년 8월 4~24일 JR 나고야 타카시마야 7층에서 열려 『신 에반게리온 극장판』 모티브 티셔츠와 한정품을 판매했다.",
+      "EVA T PARTY 2021 Nagoya se celebró del 4 al 24 de agosto de 2021 en JR Nagoya Takashimaya, con camisetas de Shin Evangelion y exclusivos.",
+      "EVA T PARTY 2021 Nagoya s'est tenu du 4 au 24 août 2021 au JR Nagoya Takashimaya, t-shirts Shin Evangelion et exclusivités."
+    ],
+    "full": [
+      "<h4>概要</h4><p>夏季慣例 T 恤祭「EVA T PARTY 2021」名古屋站決定於 2021 年 8 月 4 日（星期三）至 8 月 24 日（星期二）在 JR 名古屋高島屋（ジェイアール名古屋タカシマヤ）7 樓 Event Spot 1 舉行，大型特集多種 EVA T 恤，包括以最新作《新·福音戰士劇場版》為主題的 T 恤，並備活動紀念 T 恤與購物特典。</p><h4>詳情</h4><p>活動限定 T 恤「【EVATPARTY】標誌 T（漫畫藝術）」各 4,070 日圓（含稅），尺寸 M、L，顏色 WHITE／BLACK。另備名古屋限定色「RADIO EVA NERV LUNCH BAG」（NERV New Lunch Bag NATURAL × EVA-02 CAMOUFLAGE，數量限定）。特典：(1) 期間內單次消費滿 2,000 日圓（含稅），每筆交易隨機贈原創明信片（全 2 種）1 張；(2) 滿 10,000 日圓（含稅），每筆交易贈原創明信片 2 種套裝＋原創棉質袋 1 套。營業時間 10:00 至 20:00，僅 8 月 19 日（星期四）至 18:00。地址：〒450-6001 愛知縣名古屋市中村區名駅 1 丁目 1 番 4 號；電話 052-566-1101。官方註明規格內容可能未預告變更，特典送完即止；因感染擴大等情況店舖營業可能變更，經網誌、Twitter、Facebook 公布；圖片為示意，商品數量有限，販售商品與庫存請向各店查詢。</p>",
+      "<h4>概要</h4><p>夏季慣例 T 恤祭「EVA T PARTY 2021」名古屋站決定於 2021 年 8 月 4 日（星期三）至 8 月 24 日（星期二）在 JR 名古屋高島屋（ジェイアール名古屋タカシマヤ）7 樓 Event Spot 1 舉行，大型特集多種 EVA T 恤，包括以最新作《新·福音戰士劇場版》為主題的 T 恤，並備活動紀念 T 恤與購物特典。</p><h4>詳情</h4><p>活動限定 T 恤「【EVATPARTY】標誌 T（漫畫藝術）」各 4,070 日圓（含稅），尺寸 M、L，顏色 WHITE／BLACK。另備名古屋限定色「RADIO EVA NERV LUNCH BAG」（NERV New Lunch Bag NATURAL × EVA-02 CAMOUFLAGE，數量限定）。特典：(1) 期間內單次消費滿 2,000 日圓（含稅），每筆交易隨機贈原創明信片（全 2 種）1 張；(2) 滿 10,000 日圓（含稅），每筆交易贈原創明信片 2 種套裝＋原創棉質袋 1 套。營業時間 10:00 至 20:00，僅 8 月 19 日（星期四）至 18:00。地址：〒450-6001 愛知縣名古屋市中村區名駅 1 丁目 1 番 4 號；電話 052-566-1101。官方註明規格內容可能未預告變更，特典送完即止；因感染擴大等情況店舖營業可能變更，經網誌、Twitter、Facebook 公布；圖片為示意，商品數量有限，販售商品與庫存請向各店查詢。</p>",
+      "<h4>概要</h4><p>夏季惯例 T 恤祭“EVA T PARTY 2021”名古屋站决定于 2021 年 8 月 4 日（星期三）至 8 月 24 日（星期二）在 JR 名古屋高岛屋（ジェイアール名古屋タカシマヤ）7 楼 Event Spot 1 举行，大型特集多种 EVA T 恤，包括以最新作《新·福音战士剧场版》为主题的 T 恤，并备活动纪念 T 恤与购物特典。</p><h4>详情</h4><p>活动限定 T 恤“【EVATPARTY】标志 T（漫画艺术）”各 4,070 日圆（含税），尺寸 M、L，颜色 WHITE／BLACK。另备名古屋限定色“RADIO EVA NERV LUNCH BAG”（NERV New Lunch Bag NATURAL × EVA-02 CAMOUFLAGE，数量限定）。特典：(1) 期间内单次消费满 2,000 日圆（含税），每笔交易随机赠原创明信片（全 2 种）1 张；(2) 满 10,000 日圆（含税），每笔交易赠原创明信片 2 种套装＋原创棉质袋 1 套。营业时间 10:00 至 20:00，仅 8 月 19 日（星期四）至 18:00。地址：〒450-6001 爱知县名古屋市中村区名駅 1 丁目 1 番 4 号；电话 052-566-1101。官方注明规格内容可能未预告变更，特典送完即止；因感染扩大等情况店舖营业可能变更，经网志、Twitter、Facebook 公布；图片为示意，商品数量有限，贩售商品与库存请向各店查询。</p>",
+      "<h4>Overview</h4><p>The annual summer T-shirt festival EVA T PARTY 2021 Nagoya was announced for Wednesday 4 to Tuesday 24 August 2021 at JR Nagoya Takashimaya 7F Event Spot 1, featuring many EVA T-shirts including motifs from the then-latest film Shin Evangelion, plus event commemorative tees and purchase bonuses.</p><h4>Details</h4><p>Event-limited 【EVATPARTY】 Logo T (Comic Art) was 4,070 yen tax included each, sizes M and L, colours WHITE/BLACK. A Nagoya-limited colour RADIO EVA NERV LUNCH BAG (NERV New Lunch Bag NATURAL x EVA-02 CAMOUFLAGE, limited quantity) was also offered. Bonuses: (1) one original postcard (two designs, random) per transaction of 2,000 yen or more tax included; (2) a set of both postcards plus an original cotton bag per transaction of 10,000 yen or more. Hours 10:00–20:00, except Thursday 19 August until 18:00. Address: 1-1-4 Meieki, Nakamura-ku, Nagoya, Aichi 450-6001; tel. 052-566-1101. Specifications could change without notice, bonuses while stocks lasted, operations could change with infection spread via blog/Twitter/Facebook notices, images illustrative, stock limited, enquiries to each store.</p>",
+      "<h4>概要</h4><p>夏の恒例Tシャツ祭り「EVA T PARTY 2021」名古屋が、2021年8月4日（水）～8月24日（火）にジェイアール名古屋タカシマヤ7階イベントスポット1で開催決定した。最新作『シン・エヴァンゲリオン劇場版』モチーフTシャツを含む多種多様なEVA-Tを大特集し、記念Tシャツや購入特典が用意された。</p><h4>詳細</h4><p>イベント限定【EVATPARTY】ロゴT（コミックアート）は各4,070円（税込）、サイズM・L、color WHITE／BLACK。ナゴヤ限定カラーの【RADIO EVA NERV LUNCH BAG】（NERV New Lunch Bag NATURAL×EVA-02 CAMOUFLAGE、数量限定）も用意された。特典：(1)お会計2,000円（税込）以上で1会計につきオリジナルポストカード（全2種）ランダム1枚、(2)10,000円（税込）以上でポストカード2種セット＋オリジナルコットンバッグ1セット。営業時間10:00～20:00、8月19日（木）のみ18:00まで。住所：〒450-6001 愛知県名古屋市中村区名駅1丁目1番4号、電話052-566-1101。仕様・内容は予告なく変更の場合あり、特典はなくなり次第終了、感染拡大等で営業変更の場合はブログ・Twitter・facebookで告知、画像はイメージ、商品数に限りがあり、取扱商品・在庫は各店舗へ問い合わせ。</p>",
+      "<h4>개요</h4><p>여름 연례 티셔츠 축제 EVA T PARTY 2021 나고야가 2021년 8월 4일(수)부터 8월 24일(화)까지 JR 나고야 타카시마야 7층 이벤트 스폿 1에서 개최 결정됐다. 최신작 『신 에반게리온 극장판』 모티브 티셔츠를 포함한 다양한 EVA 티셔츠를 특집하고 기념 티셔츠와 구매 특전을 마련했다.</p><h4>상세</h4><p>이벤트 한정 【EVATPARTY】 로고 티셔츠(코믹 아트)는 각 4,070엔(세금 포함), 사이즈 M·L, 색상 WHITE/BLACK였다. 나고야 한정 색상 RADIO EVA NERV LUNCH BAG(NERV New Lunch Bag NATURAL×EVA-02 CAMOUFLAGE, 수량 한정)도 있었다. 특전: (1) 2,000엔(세금 포함) 이상 1회계당 오리지널 엽서(전 2종) 무작위 1장, (2) 10,000엔 이상이면 엽서 2종 세트+오리지널 코튼백 1세트. 영업시간 10:00~20:00, 8월 19일(목)만 18:00까지. 주소 450-6001 아이치현 나고야시 나카무라구 메이에키 1-1-4, 전화 052-566-1101. 사양은 예고 없이 변경될 수 있고 특전은 소진 시 종료, 감염 확산 시 영업 변경은 블로그·Twitter·Facebook 공지, 이미지는 예시, 상품 수량 한정, 취급·재고는 각 점포 문의.</p>",
+      "<h4>Resumen</h4><p>El festival veraniego anual de camisetas EVA T PARTY 2021 Nagoya se anunció del miércoles 4 al martes 24 de agosto de 2021 en JR Nagoya Takashimaya 7F Event Spot 1, con muchas camisetas EVA, incluidos motivos de Shin Evangelion, camisetas conmemorativas y regalos por compra.</p><h4>Detalles</h4><p>La camiseta limitada 【EVATPARTY】 Logo T (Comic Art) costaba 4.070 yenes con impuestos, tallas M y L, colores WHITE/BLACK. También hubo una RADIO EVA NERV LUNCH BAG de color limitado de Nagoya (NATURAL x EVA-02 CAMOUFLAGE, cantidad limitada). Regalos: (1) una postal original (dos diseños, al azar) por compra desde 2.000 yenes con impuestos; (2) ambas postales más bolsa de algodón original desde 10.000 yenes. Horario 10:00–20:00, salvo el jueves 19 de agosto hasta 18:00. Dirección: 1-1-4 Meieki, Nakamura-ku, Nagoya, Aichi 450-6001; tel. 052-566-1101. Especificaciones sujetas a cambio sin aviso, regalos hasta agotar, operación sujeta a cambios por infecciones vía blog/Twitter/Facebook, imágenes ilustrativas, stock limitado, consultas en cada tienda.</p>",
+      "<h4>Aperçu</h4><p>Le festival estival annuel de t-shirts EVA T PARTY 2021 Nagoya a été annoncé du mercredi 4 au mardi 24 août 2021 au JR Nagoya Takashimaya 7F Event Spot 1, avec de nombreux t-shirts EVA dont des motifs Shin Evangelion, t-shirts commémoratifs et cadeaux d'achat.</p><h4>Détails</h4><p>Le t-shirt limité 【EVATPARTY】 Logo T (Comic Art) coûtait 4 070 yens taxes incluses, tailles M et L, couleurs WHITE/BLACK. Un RADIO EVA NERV LUNCH BAG couleur limitée Nagoya (NATURAL x EVA-02 CAMOUFLAGE, quantité limitée) était aussi proposé. Cadeaux : (1) une carte postale originale (deux modèles, au hasard) par achat dès 2 000 yens taxes incluses ; (2) les deux cartes plus sac en coton original dès 10 000 yens. Horaires 10h00–20h00, sauf jeudi 19 août jusqu'à 18h00. Adresse : 1-1-4 Meieki, Nakamura-ku, Nagoya, Aichi 450-6001 ; tél. 052-566-1101. Spécifications modifiables sans préavis, cadeaux dans la limite des stocks, exploitation modifiable selon les infections via blog/Twitter/Facebook, images illustratives, stock limité, renseignements en magasin.</p>"
+    ],
+    "d": [
+      "夏季 T 恤祭 EVA T PARTY 2021 名古屋站於 2021 年 8 月 4 日至 24 日在 JR 名古屋高島屋 7 樓舉行，販售《新·福音戰士劇場版》主題 T 恤及限定商品。",
+      "夏季 T 恤祭 EVA T PARTY 2021 名古屋站於 2021 年 8 月 4 日至 24 日在 JR 名古屋高島屋 7 樓舉行，販售《新·福音戰士劇場版》主題 T 恤及限定商品。",
+      "夏季 T 恤祭 EVA T PARTY 2021 名古屋站于 2021 年 8 月 4 日至 24 日在 JR 名古屋高岛屋 7 楼举行，贩售《新·福音战士剧场版》主题 T 恤及限定商品。",
+      "EVA T PARTY 2021 Nagoya ran 4–24 August 2021 on JR Nagoya Takashimaya's 7th floor with Shin Evangelion motif tees and exclusives.",
+      "EVA T PARTY2021名古屋が2021年8月4日～24日にジェイアール名古屋タカシマヤ7階で開催され、『シン・エヴァンゲリオン劇場版』モチーフTや限定品が販売された。",
+      "EVA T PARTY 2021 나고야가 2021년 8월 4~24일 JR 나고야 타카시마야 7층에서 열려 『신 에반게리온 극장판』 모티브 티셔츠와 한정품을 판매했다.",
+      "EVA T PARTY 2021 Nagoya se celebró del 4 al 24 de agosto de 2021 en JR Nagoya Takashimaya, con camisetas de Shin Evangelion y exclusivos.",
+      "EVA T PARTY 2021 Nagoya s'est tenu du 4 au 24 août 2021 au JR Nagoya Takashimaya, t-shirts Shin Evangelion et exclusivités."
+    ],
+    "p1": [
+      "期間：2021-08-04 至 2021-08-24",
+      "期間：2021-08-04 至 2021-08-24",
+      "期间：2021-08-04 至 2021-08-24",
+      "Period: 4–24 Aug 2021",
+      "期間：2021-08-04～2021-08-24",
+      "기간: 2021-08-04~2021-08-24",
+      "Periodo: 4–24 ago 2021",
+      "Période : 4–24 août 2021"
+    ],
+    "p2": [
+      "地點：JR 名古屋高島屋 7 樓 Event Spot 1",
+      "地點：JR 名古屋高島屋 7 樓 Event Spot 1",
+      "地点：JR 名古屋高岛屋 7 楼 Event Spot 1",
+      "Venue: JR Nagoya Takashimaya 7F Event Spot 1",
+      "会場：ジェイアール名古屋タカシマヤ7階イベントスポット1",
+      "장소: JR 나고야 타카시마야 7층 이벤트 스폿 1",
+      "Lugar: JR Nagoya Takashimaya 7F Event Spot 1",
+      "Lieu : JR Nagoya Takashimaya 7F Event Spot 1"
+    ],
+    "gal1": [
+      "EVA T PARTY 標誌",
+      "EVA T PARTY 標誌",
+      "EVA T PARTY 标志",
+      "EVA T PARTY logo",
+      "EVA T PARTYロゴ",
+      "EVA T PARTY 로고",
+      "Logotipo EVA T PARTY",
+      "Logo EVA T PARTY"
+    ],
+    "gal2": [
+      "限定標誌 T 恤 WHITE 平放與穿著圖",
+      "限定標誌 T 恤 WHITE 平放與穿著圖",
+      "限定标志 T 恤 WHITE 平放与穿著图",
+      "Limited logo T-shirt WHITE flat and worn",
+      "限定ロゴT WHITE平置きと着用画像",
+      "한정 로고 티셔츠 WHITE 평면과 착용 이미지",
+      "Camiseta limitada WHITE extendida y puesta",
+      "T-shirt limité WHITE à plat et porté"
+    ],
+    "gal3": [
+      "限定標誌 T 恤 BLACK 平放與穿著圖",
+      "限定標誌 T 恤 BLACK 平放與穿著圖",
+      "限定标志 T 恤 BLACK 平放与穿著图",
+      "Limited logo T-shirt BLACK flat and worn",
+      "限定ロゴT BLACK平置きと着用画像",
+      "한정 로고 티셔츠 BLACK 평면과 착용 이미지",
+      "Camiseta limitada BLACK extendida y puesta",
+      "T-shirt limité BLACK à plat et porté"
+    ],
+    "gal4": [
+      "RADIO EVA NERV 午餐袋 NATURAL 色",
+      "RADIO EVA NERV 午餐袋 NATURAL 色",
+      "RADIO EVA NERV 午餐袋 NATURAL 色",
+      "RADIO EVA NERV lunch bag in NATURAL",
+      "RADIO EVA NERVランチバッグ NATURAL",
+      "RADIO EVA NERV 런치백 NATURAL",
+      "Bolsa de almuerzo RADIO EVA NERV NATURAL",
+      "Sac déjeuner RADIO EVA NERV NATURAL"
+    ],
+    "gal5": [
+      "特典圖：明信片 2 種與棉質袋條件",
+      "特典圖：明信片 2 種與棉質袋條件",
+      "特典图：明信片 2 种与棉质袋条件",
+      "Bonus chart: two postcards and cotton bag conditions",
+      "特典図：ポストカード2種とコットンバッグ条件",
+      "특전 도표: 엽서 2종과 코튼백 조건",
+      "Gráfico de regalos: dos postales y bolsa de algodón",
+      "Schéma cadeaux : deux cartes postales et sac en coton"
+    ]
+  },
+  "related": [
+    "collab:f211",
+    "news:eva-14693"
   ],
-  "full": [
-   "<h4>概要</h4><p>夏季 T 恤祭 EVA T PARTY 2021 名古屋站於 8 月 4 日至 24 日在 JR 名古屋高島屋 7 樓舉行，販售《新·》主題 T 恤及限定商品。</p><h4>詳情</h4><p>限定標誌 T 恤各 4,070 日圓，另備名古屋限定色 RADIO EVA NERV 午餐袋；消費滿 2,000 日圓贈明信片、滿 10,000 日圓贈明信片套裝與棉質袋。</p>",
-   "<h4>概要</h4><p>夏季 T 恤祭 EVA T PARTY 2021 名古屋站於 8 月 4 日至 24 日喺 JR 名古屋高島屋 7 樓舉行，販售《新·》主題 T 恤同限定商品。</p><h4>詳情</h4><p>限定標誌 T 恤各 4,070 日圓，另備名古屋限定色 RADIO EVA NERV 午餐袋；消費滿 2,000 日圓贈明信片、滿 10,000 日圓贈明信片套裝同棉質袋。</p>",
-   "<h4>概要</h4><p>夏季 T 恤祭 EVA T PARTY 2021 名古屋站于 8 月 4 日至 24 日在 JR 名古屋高岛屋 7 楼举行，贩售《新·》主题 T 恤及限定商品。</p><h4>详情</h4><p>限定标志 T 恤各 4,070 日圆，另备名古屋限定色 RADIO EVA NERV 午餐袋；消费满 2,000 日圆赠明信片、满 10,000 日圆赠明信片套装与棉质袋。</p>",
-   "<h4>Overview</h4><p>EVA T PARTY 2021 Nagoya ran 4–24 August on JR Nagoya Takashimaya's 7th floor with Shin Evangelion tees and exclusives.</p><h4>Details</h4><p>Limited logo tees were 4,070 yen with a Nagoya-exclusive RADIO EVA lunch bag; postcards came at 2,000 yen and a postcard set plus cotton bag at 10,000 yen.</p>",
-   "<h4>概要</h4><p>EVA T PARTY2021名古屋が8月4日～24日にジェイアール名古屋タカシマヤ7階で開催され、『シン・エヴァ』モチーフTや限定品が販売された。</p><h4>詳細</h4><p>限定ロゴT各4,070円と名古屋限定カラーRADIO EVAランチバッグが用意され、2,000円以上でポストカード、10,000円以上でセットとコットンバッグが贈られた。</p>",
-   "<h4>개요</h4><p>EVA T PARTY 2021 나고야가 8월 4~24일 JR 나고야 타카시마야 7층에서 열려 『신 에반게리온』 모티브 티셔츠와 한정품을 판매했다.</p><h4>상세</h4><p>한정 로고 티셔츠 각 4,070엔과 나고야 한정 컬러 RADIO EVA 런치백이 마련됐고 2,000엔 이상 엽서, 10,000엔 이상 세트와 코튼백을 증정했다.</p>",
-   "<h4>Resumen</h4><p>EVA T PARTY 2021 Nagoya se celebró del 4 al 24 de agosto en JR Nagoya Takashimaya.</p><h4>Detalles</h4><p>Camisetas logo a 4.070 yenes y bolsa RADIO EVA exclusiva; postales desde 2.000 yenes y set con bolsa desde 10.000.</p>",
-   "<h4>Aperçu</h4><p>EVA T PARTY 2021 Nagoya s'est tenu du 4 au 24 août au JR Nagoya Takashimaya.</p><h4>Détails</h4><p>T-shirts logo à 4 070 yens et sac RADIO EVA exclusif ; cartes dès 2 000 yens, set et sac dès 10 000.</p>"
+  "eventVenue": {
+    "name": "ジェイアール名古屋タカシマヤ 7階イベントスポット1",
+    "streetAddress": "名駅1丁目1番4号",
+    "addressLocality": "名古屋市中村区",
+    "postalCode": "450-6001",
+    "addressCountry": "JP"
+  },
+  "images": [
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-77c00394c630f9fca9663f23b716c64f.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0b71c9cdd47eb7c4a7d7733a96a6a61f.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2675742794cc30c0aec80d5d7fea715b.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dd3a3365222b05ce6c473ad97d80ed1d.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1421bd75fc749f01a860f48060fdef43.webp",
+      "altKey": "gal5"
+    }
   ],
-  "d": [
-   "夏季 T 恤祭 EVA T PARTY 2021 名古屋站於 8 月 4 日至 24 日在 JR 名古屋高島屋 7 樓舉行，販售《新·》主題 T 恤及限定商品。",
-   "夏季 T 恤祭 EVA T PARTY 2021 名古屋站於 8 月 4 日至 24 日喺 JR 名古屋高島屋 7 樓舉行，販售《新·》主題 T 恤同限定商品。",
-   "夏季 T 恤祭 EVA T PARTY 2021 名古屋站于 8 月 4 日至 24 日在 JR 名古屋高岛屋 7 楼举行，贩售《新·》主题 T 恤及限定商品。",
-   "EVA T PARTY 2021 Nagoya ran 4–24 August on JR Nagoya Takashimaya's 7th floor with Shin Evangelion tees and exclusives.",
-   "EVA T PARTY2021名古屋が8月4日～24日にジェイアール名古屋タカシマヤ7階で開催され、『シン・エヴァ』モチーフTや限定品が販売された。",
-   "EVA T PARTY 2021 나고야가 8월 4~24일 JR 나고야 타카시마야 7층에서 열려 『신 에반게리온』 모티브 티셔츠와 한정품을 판매했다.",
-   "EVA T PARTY 2021 Nagoya se celebró del 4 al 24 de agosto en JR Nagoya Takashimaya.",
-   "EVA T PARTY 2021 Nagoya s'est tenu du 4 au 24 août au JR Nagoya Takashimaya."
-  ],
-  "p1": [
-   "日期／期間：2021-07-29",
-   "日期／期間：2021-07-29",
-   "日期／期间：2021-07-29",
-   "Date / Period: 2021-07-29",
-   "日付・期間：2021-07-29",
-   "날짜·기간：2021-07-29",
-   "Fecha / periodo: 2021-07-29",
-   "Date / période: 2021-07-29"
-  ]
- }
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-23"
 }

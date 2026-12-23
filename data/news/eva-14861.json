@@ -2,7 +2,10 @@
   "id": "eva-14861",
   "publishedAt": "2021-08-10",
   "publishedStatus": "confirmed",
-  "eventPeriod": null,
+  "eventPeriod": {
+    "start": "2021-08-10",
+    "end": "2021-09-20"
+  },
   "sources": [
     {
       "href": "https://www.eva-info.jp/14861",
@@ -14,8 +17,8 @@
   "regions": [
     "jp"
   ],
-  "search": "第 4 彈！福音戰士與玉桂狗咖啡廳新宿店聯動 8 月 10 日起期間限定舉行 Vol. 4: Evangelion x Cinnamoroll Cafe Shinjuku Collab from 10 August 第4弾！エヴァとシナモロールカフェ新宿店コラボを8/10より期間限定開催|cat.news",
-  "image": null,
+  "search": "エヴァ シナモロールカフェ Cinnamoroll Cafe 玉桂狗咖啡廳 新宿 Shinjuku Sanrio ペンペンシナモン 常夏ひんやりドリンク |cat.news",
+  "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d1e3f3179fd560fbf2b98b8fd470867d.webp",
   "link": "https://www.eva-info.jp/14861",
   "source": "EVA INFO JP",
   "i18n": {
@@ -30,57 +33,89 @@
       "10 août 2021"
     ],
     "t": [
-      "第 4 彈！福音戰士與玉桂狗咖啡廳新宿店聯動 8 月 10 日起期間限定舉行",
-      "第 4 彈！福音戰士同玉桂狗咖啡廳新宿店聯動 8 月 10 日起期間限定舉行",
-      "第 4 弹！福音战士与玉桂狗咖啡厅新宿店联动 8 月 10 日起期间限定举行",
-      "Vol. 4: Evangelion x Cinnamoroll Cafe Shinjuku Collab from 10 August",
-      "第4弾！エヴァとシナモロールカフェ新宿店コラボを8/10より期間限定開催",
-      "제4탄! 에반게리온과 시나모롤 카페 신주쿠점 콜라보 8월 10일부터 기간 한정 개최",
-      "Vol. 4: colaboración Evangelion x Cinnamoroll Cafe Shinjuku desde el 10 de agosto",
-      "Vol. 4 : collaboration Evangelion x Cinnamoroll Cafe Shinjuku dès le 10 août"
+      "第4彈！福音戰士與玉桂狗咖啡廳新宿店聯動2021年8月10日至9月20日舉行",
+      "第4彈！福音戰士與玉桂狗咖啡廳新宿店聯動2021年8月10日至9月20日舉行",
+      "第4弹！福音战士与玉桂狗咖啡厅新宿店联动2021年8月10日至9月20日举行",
+      "Vol. 4: Evangelion x Cinnamoroll Cafe Shinjuku Collaboration, 10 August–20 September 2021",
+      "第4弾！エヴァとシナモロールカフェ新宿店コラボ、2021年8月10日～9月20日開催",
+      "제4탄! 에반게리온과 시나모롤 카페 신주쿠점 콜라보, 2021년 8월 10일–9월 20일 개최",
+      "Vol. 4: colaboración Evangelion x Cinnamoroll Cafe Shinjuku, 10 de agosto–20 de septiembre de 2021",
+      "Vol. 4 : collaboration Evangelion x Cinnamoroll Cafe Shinjuku, 10 août–20 septembre 2021"
     ],
     "short": [
-      "福音戰士與玉桂狗咖啡廳新宿店聯動第 4 彈於 8 月 10 日至 9 月 20 日期間限定舉行，推出新繪藝術的新菜單與商品，8 月 24 日起再追加。",
-      "福音戰士同玉桂狗咖啡廳新宿店聯動第 4 彈於 8 月 10 日至 9 月 20 日期間限定舉行，推出新繪藝術嘅新菜單同商品，8 月 24 日起再追加。",
-      "福音战士与玉桂狗咖啡厅新宿店联动第 4 弹于 8 月 10 日至 9 月 20 日期间限定举行，推出新绘艺术的新菜单与商品，8 月 24 日起再追加。",
-      "The fourth Evangelion x Cinnamoroll Cafe Shinjuku collaboration ran 10 August–20 September with new-art menus and goods, plus additions from 24 August.",
-      "エヴァとシナモロールカフェ新宿店コラボ第4弾が8月10日～9月20日に期間限定開催され、新規描き下ろしアートのメニューやグッズ、8月24日からの追加が登場した。",
-      "에반게리온과 시나모롤 카페 신주쿠점 콜라보 제4탄이 8월 10일부터 9월 20일까지 기간 한정으로 열려 신규 일러스트 메뉴와 굿즈, 8월 24일부터 추가가 나왔다.",
-      "La cuarta colaboración Evangelion x Cinnamoroll Cafe Shinjuku fue del 10 de agosto al 20 de septiembre, con añadidos el 24 de agosto.",
-      "La quatrième collaboration Evangelion x Cinnamoroll Cafe Shinjuku a eu lieu du 10 août au 20 septembre, ajouts le 24 août."
+      "福音戰士與玉桂狗咖啡廳新宿店聯動第4彈於2021年8月10日（星期二）至9月20日（星期一、公眾假期）舉行，新繪藝術菜單與商品登場，8月24日起追加菜單與商品。",
+      "福音戰士與玉桂狗咖啡廳新宿店聯動第4彈於2021年8月10日（星期二）至9月20日（星期一、公眾假期）舉行，新繪藝術菜單與商品登場，8月24日起追加菜單與商品。",
+      "福音战士与玉桂狗咖啡厅新宿店联动第4弹于2021年8月10日（星期二）至9月20日（星期一、公众假期）举行，新绘艺术菜单与商品登场，8月24日起追加菜单与商品。",
+      "The fourth Evangelion x Cinnamoroll Cafe Shinjuku collaboration ran Tuesday 10 August to Monday 20 September 2021 (public holiday), with new-art menus and goods and additions from 24 August.",
+      "エヴァとシナモロールカフェ新宿店コラボ第4弾が2021年8月10日（火）～9月20日（月・祝）に開催され、新規描き下ろしアートのメニューやグッズが登場、8月24日より追加された。",
+      "에반게리온과 시나모롤 카페 신주쿠점 콜라보 제4탄이 2021년 8월 10일(화요일)부터 9월 20일(월요일·공휴일)까지 열렸고, 신규 일러스트 메뉴와 상품이 등장해 8월 24일부터 추가됐다.",
+      "La cuarta colaboración Evangelion x Cinnamoroll Cafe Shinjuku se celebró del martes 10 de agosto al lunes 20 de septiembre de 2021 (festivo), con menús y productos de arte nuevo y añadidos desde el 24 de agosto.",
+      "La quatrième collaboration Evangelion x Cinnamoroll Cafe Shinjuku a eu lieu du mardi 10 août au lundi 20 septembre 2021 (jour férié), avec menus et produits en art nouveau et ajouts dès le 24 août."
     ],
     "full": [
-      "<h4>概要</h4><p>福音戰士與玉桂狗咖啡廳新宿店聯動第 4 彈於 8 月 10 日至 9 月 20 日期間限定舉行，推出新繪藝術的新菜單與商品，8 月 24 日起再追加。</p><h4>詳情</h4><p>菜單包括 Pen Pen 玉桂狗藍色燉牛肉（1,408 日圓）、初號機玉桂狗 A.T. 力場意粉（1,518 日圓）、真嗣與渚薰鋼琴窩夫（1,188 日圓）等；堂食贈餐墊，指定飲品贈杯墊。</p>",
-      "<h4>概要</h4><p>福音戰士同玉桂狗咖啡廳新宿店聯動第 4 彈於 8 月 10 日至 9 月 20 日期間限定舉行，推出新繪藝術嘅新菜單同商品，8 月 24 日起再追加。</p><h4>詳情</h4><p>菜單包括 Pen Pen 玉桂狗藍色燉牛肉（1,408 日圓）、初號機玉桂狗 A.T. 力場意粉（1,518 日圓）、真嗣同渚薰鋼琴窩夫（1,188 日圓）等；堂食贈餐墊，指定飲品贈杯墊。</p>",
-      "<h4>概要</h4><p>福音战士与玉桂狗咖啡厅新宿店联动第 4 弹于 8 月 10 日至 9 月 20 日期间限定举行，推出新绘艺术的新菜单与商品，8 月 24 日起再追加。</p><h4>详情</h4><p>菜单包括 Pen Pen 玉桂狗蓝色炖牛肉（1,408 日圆）、初号机玉桂狗 A.T. 力场意粉（1,518 日圆）、真嗣与渚薰钢琴窝夫（1,188 日圆）等；堂食赠餐垫，指定饮品赠杯垫。</p>",
-      "<h4>Overview</h4><p>The fourth Evangelion x Cinnamoroll Cafe Shinjuku collaboration ran 10 August–20 September with new-art menus and goods, plus additions from 24 August.</p><h4>Details</h4><p>Menus included Pen Pen Cinnamoroll blue stroganoff (1,408 yen), Unit-01 Cinnamoroll A.T. Field pasta (1,518) and Shinji-Kaworu piano waffle (1,188), with placemat and coaster gifts.</p>",
-      "<h4>概要</h4><p>エヴァとシナモロールカフェ新宿店コラボ第4弾が8月10日～9月20日に期間限定開催され、新規描き下ろしアートのメニューやグッズ、8月24日からの追加が登場した。</p><h4>詳細</h4><p>ペンペンシナモンのブルーストロガノフ1,408円、初号機シナモンのA.T.フィールドパスタ1,518円、シンジとカヲルのピアノワッフル1,188円などが並び、ランチョンマットやコースター特典もあった。</p>",
-      "<h4>개요</h4><p>에반게리온과 시나모롤 카페 신주쿠점 콜라보 제4탄이 8월 10일부터 9월 20일까지 기간 한정으로 열려 신규 일러스트 메뉴와 굿즈, 8월 24일부터 추가가 나왔다.</p><h4>상세</h4><p>펜펜 시나모롤 블루 스트로가노프 1,408엔, 초호기 시나모롤 A.T. 필드 파스타 1,518엔, 신지와 카오루 피아노 와플 1,188엔 등이 나왔고 런천매트와 코스터 특전도 있었다.</p>",
-      "<h4>Resumen</h4><p>La cuarta colaboración Evangelion x Cinnamoroll Cafe Shinjuku fue del 10 de agosto al 20 de septiembre, con añadidos el 24 de agosto.</p><h4>Detalles</h4><p>Había stroganoff azul Pen Pen (1.408 yenes), pasta A.T. Field (1.518) y gofre piano Shinji-Kaworu (1.188).</p>",
-      "<h4>Aperçu</h4><p>La quatrième collaboration Evangelion x Cinnamoroll Cafe Shinjuku a eu lieu du 10 août au 20 septembre, ajouts le 24 août.</p><h4>Détails</h4><p>Au menu : stroganoff bleu Pen Pen (1 408 yens), pâtes A.T. Field (1 518) et gaufre piano Shinji-Kaworu (1 188).</p>"
+      "<h4>概要</h4><p>福音戰士與玉桂狗咖啡廳新宿店聯動第4彈於2021年8月10日（星期二）至9月20日（星期一、公眾假期）在玉桂狗咖啡廳新宿店期間限定舉行。官方稱福音戰士角色圍著咖啡廳菜單享受放鬆時光，新繪藝術帶來夏日清爽菜單與重現福音戰士場面的菜式，並有新藝術限定贈品與商品；2021年8月24日（星期二）起追加菜單與商品，追加內容見<a href=\"/news/new-menu-and-goods-added-to-evangelion-x-cinnamoroll-cafe-vol-4-from-24-august/\">後續報道</a>。原文未列店舖地址、營業時間、預約方式與休息日。</p><h4>詳情</h4><p>菜單（含稅）：Pen Pen玉桂狗藍色燉牛肉1,408日圓、初號機玉桂狗A.T.力場意粉1,518日圓、真嗣與薰鋼琴窩夫1,188日圓、常夏冰涼飲品（明日香／薰）850日圓；8月24日起追加菜單。贈品：期間內堂食客人贈紙餐墊；點常夏冰涼飲品者隨機贈杯墊1個（全6種）。8月10日起店頭商品（含稅）：隨機襟章（全6種＋隱藏1種）495日圓、每人限6個；亞加力鑰匙扣A（全5種）660日圓、每人每款限2個；明信片套裝（全2種）550日圓、每人每款限3套；透明文件夾440日圓、每人限3個。8月24日起店頭商品：亞加力鑰匙扣B（全6種）726日圓、每人每款限2個；隨機亞加力立牌（全6種）1,188日圓、每人限6個；帆布束口袋660日圓、每人限2個；模切貼紙275日圓、每人每款限2個。歷次聯動商品亦於網店販售，新商品其後亦計劃登陸網店；商品一覽連結至Gourmandise網店。咖啡廳：<a href=\"https://www.cinnamorollcafe.com/shinjuku/\">玉桂狗咖啡廳新宿店</a>。</p>",
+      "<h4>概要</h4><p>福音戰士與玉桂狗咖啡廳新宿店聯動第4彈於2021年8月10日（星期二）至9月20日（星期一、公眾假期）在玉桂狗咖啡廳新宿店期間限定舉行。官方稱福音戰士角色圍著咖啡廳菜單享受放鬆時光，新繪藝術帶來夏日清爽菜單與重現福音戰士場面的菜式，並有新藝術限定贈品與商品；2021年8月24日（星期二）起追加菜單與商品，追加內容見<a href=\"/news/new-menu-and-goods-added-to-evangelion-x-cinnamoroll-cafe-vol-4-from-24-august/\">後續報道</a>。原文未列店舖地址、營業時間、預約方式與休息日。</p><h4>詳情</h4><p>菜單（含稅）：Pen Pen玉桂狗藍色燉牛肉1,408日圓、初號機玉桂狗A.T.力場意粉1,518日圓、真嗣與薰鋼琴窩夫1,188日圓、常夏冰涼飲品（明日香／薰）850日圓；8月24日起追加菜單。贈品：期間內堂食客人贈紙餐墊；點常夏冰涼飲品者隨機贈杯墊1個（全6種）。8月10日起店頭商品（含稅）：隨機襟章（全6種＋隱藏1種）495日圓、每人限6個；亞加力鑰匙扣A（全5種）660日圓、每人每款限2個；明信片套裝（全2種）550日圓、每人每款限3套；透明文件夾440日圓、每人限3個。8月24日起店頭商品：亞加力鑰匙扣B（全6種）726日圓、每人每款限2個；隨機亞加力立牌（全6種）1,188日圓、每人限6個；帆布束口袋660日圓、每人限2個；模切貼紙275日圓、每人每款限2個。歷次聯動商品亦於網店販售，新商品其後亦計劃登陸網店；商品一覽連結至Gourmandise網店。咖啡廳：<a href=\"https://www.cinnamorollcafe.com/shinjuku/\">玉桂狗咖啡廳新宿店</a>。</p>",
+      "<h4>概要</h4><p>福音战士与玉桂狗咖啡厅新宿店联动第4弹于2021年8月10日（星期二）至9月20日（星期一、公众假期）在玉桂狗咖啡厅新宿店期间限定举行。官方称福音战士角色围著咖啡厅菜单享受放松时光，新绘艺术带来夏日清爽菜单与重现福音战士场面的菜式，并有新艺术限定赠品与商品；2021年8月24日（星期二）起追加菜单与商品，追加内容见<a href=\"/news/new-menu-and-goods-added-to-evangelion-x-cinnamoroll-cafe-vol-4-from-24-august/\">后续报道</a>。原文未列店舖地址、营业时间、预约方式与休息日。</p><h4>详情</h4><p>菜单（含税）：Pen Pen玉桂狗蓝色炖牛肉1,408日圆、初号机玉桂狗A.T.力场意粉1,518日圆、真嗣与薰钢琴窝夫1,188日圆、常夏冰凉饮品（明日香／薰）850日圆；8月24日起追加菜单。赠品：期间内堂食客人赠纸餐垫；点常夏冰凉饮品者随机赠杯垫1个（全6种）。8月10日起店头商品（含税）：随机襟章（全6种＋隐藏1种）495日圆、每人限6个；亚加力钥匙扣A（全5种）660日圆、每人每款限2个；明信片套装（全2种）550日圆、每人每款限3套；透明文件夹440日圆、每人限3个。8月24日起店头商品：亚加力钥匙扣B（全6种）726日圆、每人每款限2个；随机亚加力立牌（全6种）1,188日圆、每人限6个；帆布束口袋660日圆、每人限2个；模切贴纸275日圆、每人每款限2个。历次联动商品亦于网店贩售，新商品其后亦计划登陆网店；商品一览连结至Gourmandise网店。咖啡厅：<a href=\"https://www.cinnamorollcafe.com/shinjuku/\">玉桂狗咖啡厅新宿店</a>。</p>",
+      "<h4>Overview</h4><p>The fourth Evangelion x Cinnamoroll Cafe Shinjuku collaboration ran for a limited period from Tuesday 10 August to Monday 20 September 2021 (public holiday) at Cinnamoroll Cafe Shinjuku. The announcement described the Evangelion characters relaxing around cafe menu items, with newly drawn art for summery refreshing menus and dishes recreating Evangelion scenes, plus new-art limited novelties and goods; menus and goods were added from Tuesday 24 August 2021, covered in the <a href=\"/news/new-menu-and-goods-added-to-evangelion-x-cinnamoroll-cafe-vol-4-from-24-august/\">follow-up report</a>. Shop address, hours, reservation method and closed days were not stated.</p><h4>Details</h4><p>Menu (tax included): Pen Pen Cinnamoroll blue stroganoff ¥1,408; Unit-01 Cinnamoroll A.T. Field pasta ¥1,518; Shinji and Kaworu piano waffle ¥1,188; Tokonatsu chilly drink (Asuka/Kaworu) ¥850; additions from 24 August. Novelties: paper placemat for dine-in customers during the period; one random coaster (six designs) with the Tokonatsu chilly drink. Shop goods from 10 August (tax included): random can badge (six plus one secret) ¥495, limit six per person; acrylic keyholder A (five designs) ¥660, limit two per design per person; postcard set (two designs) ¥550, limit three per design; clear file ¥440, limit three. From 24 August: acrylic keyholder B (six designs) ¥726, limit two per design; random acrylic stand (six designs) ¥1,188, limit six; canvas drawstring pouch ¥660, limit two; die-cut sticker ¥275, limit two per design. Previous collaboration goods were also sold online and new goods were planned for the online shop later; the goods list linked to the Gourmandise online shop. Cafe: <a href=\"https://www.cinnamorollcafe.com/shinjuku/\">Cinnamoroll Cafe Shinjuku</a>.</p>",
+      "<h4>概要</h4><p>エヴァとシナモロールカフェ新宿店コラボ第4弾が2021年8月10日（火）～9月20日（月・祝）にシナモロールカフェ新宿店で期間限定開催された。エヴァンゲリオンの仲間がカフェメニューを囲んでリラックスタイムを過ごす新規描き下ろしアートで、夏を感じる爽やかなメニューやエヴァのワンシーンを表現したメニュー、新アートの限定ノベルティやグッズが登場した。2021年8月24日（火）よりメニュー・グッズが追加され、追加内容は<a href=\"/news/new-menu-and-goods-added-to-evangelion-x-cinnamoroll-cafe-vol-4-from-24-august/\">続報</a>で扱う。店舗住所・営業時間・予約方法・定休日は未掲載。</p><h4>詳細</h4><p>メニュー（税込）：ペンペンシナモンのブルーストロガノフ1,408円、初号機シナモンのA.T.フィールドパスタ1,518円、シンジとカヲルのピアノワッフル1,188円、常夏☆ひんやりドリンク（アスカ／カヲル）850円。8月24日よりメニュー追加。ノベルティ：期間中店内飲食客にペーパーランチョンマット、常夏☆ひんやりドリンク注文者にランダムコースター（全6種）1枚。8月10日より店頭グッズ（税込）：ランダム缶バッジ（全6種＋シークレット1種）495円・1人6個まで、アクリルキーホルダーA（全5種）660円・1人各2個まで、ポストカードセット（全2種）550円・1人各3個まで、クリアファイル440円・1人3枚まで。8月24日より：アクリルキーホルダーB（全6種）726円・1人各2個まで、ランダムアクリルスタンド（全6種）1,188円・1人6個まで、キャンバス巾着660円・1人2個まで、ダイカットステッカー275円・1人各2個まで。これまでのコラボグッズはオンラインショップでも購入でき、新グッズも今後オンラインショップ登場予定で、グッズ一覧はグルマンディーズ公式オンラインショップへリンクされた。カフェ：<a href=\"https://www.cinnamorollcafe.com/shinjuku/\">シナモロールカフェ新宿店</a>。</p>",
+      "<h4>개요</h4><p>에반게리온과 시나모롤 카페 신주쿠점 콜라보 제4탄이 2021년 8월 10일(화요일)부터 9월 20일(월요일·공휴일)까지 시나모롤 카페 신주쿠점에서 기간 한정으로 열렸다. 에반게리온 캐릭터들이 카페 메뉴를 둘러싸고 쉬는 신규 일러스트로 여름 느낌의 상쾌한 메뉴와 에반게리온 장면을 표현한 메뉴, 새 아트 한정 노벨티와 상품이 등장했다. 2021년 8월 24일(화요일)부터 메뉴·상품이 추가됐고 추가 내용은 <a href=\"/news/new-menu-and-goods-added-to-evangelion-x-cinnamoroll-cafe-vol-4-from-24-august/\">후속 보도</a>에서 다룬다. 점포 주소·영업시간·예약 방법·휴무일은 실리지 않았다.</p><h4>상세</h4><p>메뉴(세금 포함): 펜펜 시나모롤 블루 스트로가노프 1,408엔, 초호기 시나모롤 A.T. 필드 파스타 1,518엔, 신지와 카오루 피아노 와플 1,188엔, 상하 히ん야리 드링크(아스카/카오루) 850엔. 8월 24일부터 메뉴 추가. 노벨티: 기간 중 매장 내 식음 고객에게 종이 런천 매트, 상하 히ん야리 드링크 주문자에게 랜덤 코스터(전 6종) 1개. 8월 10일부터 매장 상품(세금 포함): 랜덤 캔 배지(전 6종+시크릿 1종) 495엔·1인 6개까지, 아크릴 키홀더 A(전 5종) 660엔·1인 각 2개까지, 엽서 세트(전 2종) 550엔·1인 각 3개까지, 클리어 파일 440엔·1인 3개까지. 8월 24일부터: 아크릴 키홀더 B(전 6종) 726엔·1인 각 2개까지, 랜덤 아크릴 스탠드(전 6종) 1,188엔·1인 6개까지, 캔버스 주머니 660엔·1인 2개까지, 다이컷 스티커 275엔·1인 각 2개까지. 기존 콜라보 상품은 온라인 숍에서도 구매할 수 있었고 새 상품도 이후 온라인 숍 등장 예정이었으며 상품 목록은 구르망디즈 공식 온라인 숍으로 링크됐다. 카페: <a href=\"https://www.cinnamorollcafe.com/shinjuku/\">시나모롤 카페 신주쿠점</a>.</p>",
+      "<h4>Resumen</h4><p>La cuarta colaboración Evangelion x Cinnamoroll Cafe Shinjuku se celebró por tiempo limitado del martes 10 de agosto al lunes 20 de septiembre de 2021 (festivo) en Cinnamoroll Cafe Shinjuku. El anuncio describía a los personajes de Evangelion relajándose alrededor de platos del café, con arte nuevo para menús refrescantes de verano y platos que recrean escenas de Evangelion, además de novedades y productos limitados del nuevo arte; desde el martes 24 de agosto de 2021 se añadieron menús y productos, tratados en el <a href=\"/news/new-menu-and-goods-added-to-evangelion-x-cinnamoroll-cafe-vol-4-from-24-august/\">informe posterior</a>. No se indicaron dirección, horario, reservas ni días de cierre.</p><h4>Detalles</h4><p>Menú (impuestos incluidos): stroganoff azul Pen Pen Cinnamoroll 1.408 yenes; pasta A.T. Field Unidad-01 Cinnamoroll 1.518; gofre piano de Shinji y Kaworu 1.188; bebida fría Tokonatsu (Asuka/Kaworu) 850; añadidos desde el 24 de agosto. Regalos: mantel individual de papel para clientes en el local durante el periodo; un posavasos aleatorio (seis diseños) con la bebida Tokonatsu. Productos en tienda desde el 10 de agosto (impuestos incluidos): chapa aleatoria (seis más una secreta) 495 yenes, límite seis por persona; llavero acrílico A (cinco diseños) 660, límite dos por diseño; set de postales (dos diseños) 550, límite tres por diseño; portadocumentos transparente 440, límite tres. Desde el 24 de agosto: llavero acrílico B (seis diseños) 726, límite dos por diseño; soporte acrílico aleatorio (seis diseños) 1.188, límite seis; bolsa de lona con cordón 660, límite dos; pegatina troquelada 275, límite dos por diseño. Los productos de colaboraciones anteriores también se vendían en línea y los nuevos estaban previstos para la tienda en línea después; la lista enlazaba a la tienda Gourmandise. Café: <a href=\"https://www.cinnamorollcafe.com/shinjuku/\">Cinnamoroll Cafe Shinjuku</a>.</p>",
+      "<h4>Aperçu</h4><p>La quatrième collaboration Evangelion x Cinnamoroll Cafe Shinjuku a eu lieu pour une durée limitée du mardi 10 août au lundi 20 septembre 2021 (jour férié) au Cinnamoroll Cafe Shinjuku. L’annonce décrivait les personnages d’Evangelion se détendant autour de plats du café, avec un art nouveau pour des menus estivaux rafraîchissants et des plats recréant des scènes d’Evangelion, plus nouveautés et produits limités ; menus et produits ajoutés dès le mardi 24 août 2021, traités dans le <a href=\"/news/new-menu-and-goods-added-to-evangelion-x-cinnamoroll-cafe-vol-4-from-24-august/\">reportage suivant</a>. Adresse, horaires, réservation et jours de fermeture n’étaient pas indiqués.</p><h4>Détails</h4><p>Menu (TTC) : bœuf stroganoff bleu Pen Pen Cinnamoroll 1 408 yens ; pâtes A.T. Field Unité-01 Cinnamoroll 1 518 ; gaufre piano Shinji et Kaworu 1 188 ; boisson fraîche Tokonatsu (Asuka/Kaworu) 850 ; ajouts dès le 24 août. Cadeaux : set de table en papier pour les clients sur place pendant la période ; un dessous de verre aléatoire (six modèles) avec la boisson Tokonatsu. Produits en boutique dès le 10 août (TTC) : badge aléatoire (six plus un secret) 495 yens, limite six par personne ; porte-clés acrylique A (cinq modèles) 660, limite deux par modèle ; set de cartes postales (deux modèles) 550, limite trois par modèle ; porte-documents transparent 440, limite trois. Dès le 24 août : porte-clés acrylique B (six modèles) 726, limite deux par modèle ; support acrylique aléatoire (six modèles) 1 188, limite six ; pochette en toile à cordon 660, limite deux ; autocollant découpé 275, limite deux par modèle. Les produits des collaborations précédentes étaient aussi vendus en ligne et les nouveaux prévus ensuite en ligne ; la liste liait vers la boutique Gourmandise. Café : <a href=\"https://www.cinnamorollcafe.com/shinjuku/\">Cinnamoroll Cafe Shinjuku</a>.</p>"
     ],
     "d": [
-      "福音戰士與玉桂狗咖啡廳新宿店聯動第 4 彈於 8 月 10 日至 9 月 20 日期間限定舉行，推出新繪藝術的新菜單與商品，8 月 24 日起再追加。",
-      "福音戰士同玉桂狗咖啡廳新宿店聯動第 4 彈於 8 月 10 日至 9 月 20 日期間限定舉行，推出新繪藝術嘅新菜單同商品，8 月 24 日起再追加。",
-      "福音战士与玉桂狗咖啡厅新宿店联动第 4 弹于 8 月 10 日至 9 月 20 日期间限定举行，推出新绘艺术的新菜单与商品，8 月 24 日起再追加。",
-      "The fourth Evangelion x Cinnamoroll Cafe Shinjuku collaboration ran 10 August–20 September with new-art menus and goods, plus additions from 24 August.",
-      "エヴァとシナモロールカフェ新宿店コラボ第4弾が8月10日～9月20日に期間限定開催され、新規描き下ろしアートのメニューやグッズ、8月24日からの追加が登場した。",
-      "에반게리온과 시나모롤 카페 신주쿠점 콜라보 제4탄이 8월 10일부터 9월 20일까지 기간 한정으로 열려 신규 일러스트 메뉴와 굿즈, 8월 24일부터 추가가 나왔다.",
-      "La cuarta colaboración Evangelion x Cinnamoroll Cafe Shinjuku fue del 10 de agosto al 20 de septiembre, con añadidos el 24 de agosto.",
-      "La quatrième collaboration Evangelion x Cinnamoroll Cafe Shinjuku a eu lieu du 10 août au 20 septembre, ajouts le 24 août."
+      "福音戰士與玉桂狗咖啡廳新宿店聯動第4彈於2021年8月10日（星期二）至9月20日（星期一、公眾假期）舉行，新繪藝術菜單與商品登場，8月24日起追加菜單與商品。",
+      "福音戰士與玉桂狗咖啡廳新宿店聯動第4彈於2021年8月10日（星期二）至9月20日（星期一、公眾假期）舉行，新繪藝術菜單與商品登場，8月24日起追加菜單與商品。",
+      "福音战士与玉桂狗咖啡厅新宿店联动第4弹于2021年8月10日（星期二）至9月20日（星期一、公众假期）举行，新绘艺术菜单与商品登场，8月24日起追加菜单与商品。",
+      "The fourth Evangelion x Cinnamoroll Cafe Shinjuku collaboration ran Tuesday 10 August to Monday 20 September 2021 (public holiday), with new-art menus and goods and additions from 24 August.",
+      "エヴァとシナモロールカフェ新宿店コラボ第4弾が2021年8月10日（火）～9月20日（月・祝）に開催され、新規描き下ろしアートのメニューやグッズが登場、8月24日より追加された。",
+      "에반게리온과 시나모롤 카페 신주쿠점 콜라보 제4탄이 2021년 8월 10일(화요일)부터 9월 20일(월요일·공휴일)까지 열렸고, 신규 일러스트 메뉴와 상품이 등장해 8월 24일부터 추가됐다.",
+      "La cuarta colaboración Evangelion x Cinnamoroll Cafe Shinjuku se celebró del martes 10 de agosto al lunes 20 de septiembre de 2021 (festivo), con menús y productos de arte nuevo y añadidos desde el 24 de agosto.",
+      "La quatrième collaboration Evangelion x Cinnamoroll Cafe Shinjuku a eu lieu du mardi 10 août au lundi 20 septembre 2021 (jour férié), avec menus et produits en art nouveau et ajouts dès le 24 août."
     ],
     "p1": [
-      "日期／期間：2021-08-10",
-      "日期／期間：2021-08-10",
-      "日期／期间：2021-08-10",
-      "Date / Period: 2021-08-10",
-      "日付・期間：2021-08-10",
-      "날짜·기간：2021-08-10",
-      "Fecha / periodo: 2021-08-10",
-      "Date / période: 2021-08-10"
+      "期間：2021年8月10日至9月20日",
+      "期間：2021年8月10日至9月20日",
+      "期间：2021年8月10日至9月20日",
+      "Period: 10 August–20 September 2021",
+      "期間：2021年8月10日～9月20日",
+      "기간: 2021년 8월 10일–9월 20일",
+      "Periodo: 10 de agosto–20 de septiembre de 2021",
+      "Période : 10 août–20 septembre 2021"
+    ],
+    "p2": [
+      "地點：玉桂狗咖啡廳新宿店",
+      "地點：玉桂狗咖啡廳新宿店",
+      "地点：玉桂狗咖啡厅新宿店",
+      "Venue: Cinnamoroll Cafe Shinjuku",
+      "場所：シナモロールカフェ新宿店",
+      "장소: 시나모롤 카페 신주쿠점",
+      "Lugar: Cinnamoroll Cafe Shinjuku",
+      "Lieu : Cinnamoroll Cafe Shinjuku"
+    ],
+    "gal1": [
+      "聯動菜單圖，燉牛肉、意粉、飲品、杯墊與鋼琴窩夫",
+      "聯動菜單圖，燉牛肉、意粉、飲品、杯墊與鋼琴窩夫",
+      "联动菜单图，炖牛肉、意粉、饮品、杯垫与钢琴窝夫",
+      "Collaboration menu image with stroganoff, pasta, drinks, coasters and piano waffle",
+      "コラボメニュー画像、ストロガノフ・パスタ・ドリンク・コースター・ピアノワッフル",
+      "콜라보 메뉴 이미지, 스트로가노프·파스타·드링크·코스터·피아노 와플",
+      "Imagen del menú de colaboración con stroganoff, pasta, bebidas, posavasos y gofre piano",
+      "Image du menu de collaboration avec stroganoff, pâtes, boissons, dessous de verre et gaufre piano"
     ]
   },
   "related": [
+    "collab:b19",
     "eva-14924"
-  ]
+  ],
+  "images": [
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-ba4e69dc58f38b42614cb4c419f2cb1a.webp",
+      "altKey": "gal1"
+    }
+  ],
+  "coverage": {
+    "sourceImages": 2,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-23"
 }
