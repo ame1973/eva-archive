@@ -36,6 +36,19 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
   ok(home.includes('name="twitter:card" content="summary_large_image"'), 'home twitter card');
   ok(home.includes('application/rss+xml') && home.includes('href="/feed.xml"'), 'home RSS autodiscovery');
   ok(!home.includes('static.cloudflareinsights.com/beacon.min.js'), 'analytics beacon not hard-coded in HTML (client-injected, production hostname only)');
+  ok(
+    !home.includes('googletagmanager.com/gtag') && !home.includes('G-X03PFP93NC'),
+    'GA4 tag not hard-coded in HTML (client-injected, production hostname only)',
+  );
+  const clientSrc = fs.readFileSync('src/scripts/client.ts', 'utf8');
+  ok(
+    clientSrc.includes("gtag('config', 'G-X03PFP93NC')") &&
+      clientSrc.includes("analytics_storage: 'denied'") &&
+      clientSrc.includes("'GB', 'CH'") &&
+      clientSrc.includes('official_outbound_click') &&
+      clientSrc.includes('external_link_click'),
+    'GA4 client injection with consent-mode region defaults and outbound events',
+  );
   ok(home.includes("localStorage.getItem('eva-lang')"), 'preferences-init eva-lang');
   ok(home.includes("localStorage.getItem('eva-font-size')"), 'preferences-init eva-font-size');
 
@@ -53,6 +66,15 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
     'zh-Hant og image + RSS',
   );
   ok(zhHome.includes('非官方'), 'zh-Hant unofficial wording');
+  ok(
+    read('about/index.html').includes(
+      'This site uses Google Analytics to understand page views and clicks on official links.',
+    ) &&
+      read('zh-Hant/about/index.html').includes(
+        '本站使用 Google Analytics 了解瀏覽及官方連結點擊情況',
+      ),
+    'about page discloses Google Analytics use',
+  );
 
   const jaStory = read('ja/story/index.html');
   ok(

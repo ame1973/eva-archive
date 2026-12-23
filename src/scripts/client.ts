@@ -417,6 +417,77 @@ if (
   document.body.appendChild(beacon);
 }
 
+/* Google Analytics 4, injected client-side like the beacon above so
+   the tag is not repeated in tens of thousands of pages. Production
+   hostname only. No consent banner: consent-mode region defaults
+   deny analytics storage for EEA/UK/CH visitors (cookieless pings
+   only) and grant it elsewhere; advertising storage is denied
+   everywhere. Outbound clicks on official buttons and other
+   external links are sent as custom events; links stay direct. */
+if (
+  import.meta.env.PROD &&
+  location.hostname === 'eva.huanxiang.io' &&
+  !document.querySelector('script[src*="googletagmanager.com/gtag"]')
+) {
+  const w = window as unknown as {
+    dataLayer?: unknown[];
+    gtag?: (...args: unknown[]) => void;
+  };
+  w.dataLayer = w.dataLayer || [];
+  function gtag(..._args: unknown[]) {
+    w.dataLayer?.push(arguments);
+  }
+  w.gtag = gtag;
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+  });
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    region: [
+      'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR',
+      'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL',
+      'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO',
+      'GB', 'CH',
+    ],
+  });
+  gtag('js', new Date());
+  gtag('config', 'G-X03PFP93NC');
+  const ga = document.createElement('script');
+  ga.async = true;
+  ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-X03PFP93NC';
+  document.head.appendChild(ga);
+
+  document.addEventListener('click', (event) => {
+    const target = event.target as Element | null;
+    const anchor = target?.closest?.('a[href]') as HTMLAnchorElement | null;
+    if (!anchor) return;
+    let url: URL;
+    try {
+      url = new URL(anchor.href);
+    } catch {
+      return;
+    }
+    if (!/^https?:$/.test(url.protocol)) return;
+    if (url.hostname === location.hostname) return;
+    const official = anchor.classList.contains('offbtn');
+    const segments = location.pathname.split('/').filter(Boolean);
+    gtag('event', official ? 'official_outbound_click' : 'external_link_click', {
+      link_domain: url.hostname,
+      link_url: url.href,
+      link_type: official ? 'official_button' : 'body_external',
+      page_language: lang,
+      content_slug: segments[segments.length - 1] ?? '',
+      transport_type: 'beacon',
+    });
+  });
+}
+
 /* ---------------- service worker (production only) ---------------- */
 
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {

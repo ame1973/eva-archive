@@ -173,6 +173,10 @@ ok(
 ok(!detail.includes('class="mainnav"'), 'news detail shell not server-rendered');
 ok(!detail.includes('cloudflareinsights'), 'news detail beacon client-injected');
 ok(
+  !detail.includes('googletagmanager.com/gtag') && !detail.includes('G-X03PFP93NC'),
+  'news detail GA4 tag client-injected',
+);
+ok(
   detail.includes('<noscript><nav class="nsnav"') &&
     detail.includes('href="/zh-Hant/news/"'),
   'news detail noscript nav',
