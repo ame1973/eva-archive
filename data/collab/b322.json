@@ -226,7 +226,7 @@
   "coverage": {
     "sourceImages": 12,
     "detailsChecked": true,
-    "imagesOmitted": "Second post pic_num=11 but local archive returns only 8 stills plus a video; fetch_weibo --status showed a rate_limit warning on 2026-12-23 so no fetch was attempted. With the first post's 1 still, 9 of 12 source images are kept and the remaining stills/video cover are pending recheck — not claimed absent."
+    "imagesOmitted": "Second post pic_num=11; local archive and a successful fetch_weibo recheck on 2026-12-23 both return only 8 stills plus a video, so 3 stills remain unrecovered. With the first post's 1 still, 9 of 12 source images are kept; the missing stills are pending recheck — not claimed absent."
   },
   "related": [
     "news:weibo-fun4yeah-millennium-plush-20260103",
