@@ -22,28 +22,45 @@ SOFTWARE.
 
 ---
 
-Content and third-party material
---------------------------------
+Scope of this license
+---------------------
 
-The MIT License above covers the site code in this repository (HTML
-structure, CSS, JavaScript/TypeScript, build scripts and tooling) and the
-original editorial text written for this archive. It does not grant any
-rights in third-party material included for reference and commentary:
+The MIT License above covers only the site code in this repository:
+HTML structure, CSS, JavaScript/TypeScript, build scripts, tests and
+tooling (for example `src/`, `lib/`, `scripts/`, `tests/`,
+`astro.config.mjs` and `.github/`).
 
-- Evangelion names, artwork, stills, posters, logos and other related
-  material remain the property of their respective rights holders,
-  including khara and GAINAX. Product, event and collaboration images
-  remain the property of the brands and organisations concerned.
+It does not cover the archive's original editorial content and data,
+which are licensed separately under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0); see
+LICENSE-CONTENT.md. Where a file contains both code and original
+editorial text (for example editorial strings embedded in TypeScript),
+the code is MIT-licensed and the editorial text is CC BY-SA 4.0.
+
+Neither license grants any rights in third-party material included for
+reference and commentary:
+
+- Evangelion names, artwork, stills, posters, logos, quoted dialogue
+  and other related material remain the property of their respective
+  rights holders, including khara and GAINAX. Product, event and
+  collaboration images remain the property of the brands and
+  organisations concerned. Images under `public/assets/images/` are
+  not licensed under MIT or CC BY-SA 4.0.
 - Translated news items are original summaries that link back to their
   sources; the underlying articles remain the property of their
   publishers.
 - Fonts are distributed under their own licences (SIL Open Font
   License 1.1); the licence texts are kept next to the font files in
-  public/assets/fonts/ and scripts/fonts/.
+  `public/assets/fonts/` and `scripts/fonts/`.
 - Dependencies are distributed under their own licences as declared in
-  package-lock.json.
+  `package-lock.json`.
+
+The "EVA Archive" name and logo are not licensed under MIT or
+CC BY-SA 4.0. Nothing in either license grants trademark rights or
+permission to present a copy or derivative as EVA Archive or as
+endorsed by HuanXiang.
 
 This is an unofficial, non-commercial archive. No affiliation with or
 endorsement by khara or any other rights holder is implied. Rights
-holders may request removal of material at any time via the repository's
-issue tracker.
+holders may request removal of material at any time via the
+repository's issue tracker.

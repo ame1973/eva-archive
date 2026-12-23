@@ -76,10 +76,18 @@ the editorial process and pull request checks.
 
 ## License
 
-The [MIT License](LICENSE) covers the site code and original editorial text.
-Evangelion artwork, stills, trademarks, source articles and other third-party
-materials belong to their respective rights holders. Fonts and dependencies
-carry their own licenses.
+This repository uses separate licenses for code and content:
+
+| Material | License |
+| --- | --- |
+| Site code (`src/`, `lib/`, `scripts/`, `tests/`, build tooling) | [MIT](LICENSE) |
+| Original editorial content and data (`data/`, `content/`, translations, summaries, compilation) | [CC BY-SA 4.0](LICENSE-CONTENT.md) |
+| Evangelion artwork, stills, logos, quoted dialogue, product/event/collaboration images, source articles | Not licensed; rights remain with their respective holders |
+| Fonts and dependencies | Their own licenses (fonts: SIL Open Font License 1.1) |
+
+The "EVA Archive" name and logo are not licensed. See
+[LICENSE](LICENSE) and [LICENSE-CONTENT.md](LICENSE-CONTENT.md) for the
+exact scope.
 
 EVA Archive is independent of khara, GAINAX and other rights holders.
 Rights holders can request removal through the [issue tracker](https://github.com/ame1973/eva-archive/issues).

@@ -152,5 +152,14 @@ preview the Markdown and check links and command examples.
 - Explain the problem, the change and how you verified it. Link related
   issues and sources. Include screenshots for visible layout changes.
 
-The [project license](LICENSE) covers contributions to the code and
-original editorial text. Third-party material retains its own terms.
+## Licensing of contributions
+
+By submitting a contribution, you agree that it is licensed under the
+license that applies to its kind of material: code contributions under
+the [MIT License](LICENSE), and editorial text, translation and data
+contributions under [CC BY-SA 4.0](LICENSE-CONTENT.md). You confirm
+that you have the right to submit the contribution under that license.
+
+Do not submit third-party text or images unless you identify their
+source and rights status in the pull request. Third-party material
+retains its own terms and is not relicensed by being included here.
