@@ -152,7 +152,11 @@ export function shellFootHtml(lang: Lang, buildTime: string): string {
       : '') +
     (LATEST_NEWS_DATE
       ? ` · <span>${t('ui.latestNewsTo', { date: LATEST_NEWS_DATE })}</span>`
-      : '');
+      : '') +
+    /* Legal pages are English-only; small muted links in the
+       footer meta line, labels English site-wide. */
+    ` · <a href="/privacy/">Privacy Policy</a>` +
+    ` · <a href="/terms/">Terms of Service</a>`;
   return (
     `<footer class="sitefooter"><span>${t('ui.footer')}</span>` +
     `<p class="footmeta">${footMeta}</p>` +

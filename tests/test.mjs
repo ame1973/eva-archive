@@ -408,7 +408,8 @@ const collabCatPages = (() => {
 })();
 ok(
   (viewsShard.match(/<url>/g) ?? []).length ===
-    (VIEWS.length - 2 + NEWS_PAGES - 1 + collabCatPages) * LANGS.length,
+    (VIEWS.length - 2 + NEWS_PAGES - 1 + collabCatPages) * LANGS.length +
+      2 /* English-only /privacy/ and /terms/ */,
   'sitemap views shard url count including canonical news and collab pages',
 );
 ok(!viewsShard.includes('feed.xml'), 'sitemap excludes feeds');

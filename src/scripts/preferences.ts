@@ -76,8 +76,17 @@ export function initPreferences(shellView: string, refreshSearch: () => void): v
       } catch {
         /* ignore */
       }
+      /* Legal pages are English-only: switching language there
+         goes to that language's homepage, never a locale variant
+         of /privacy/ or /terms/ that does not exist. */
+      const englishOnly =
+        location.pathname === '/privacy/' || location.pathname === '/terms/';
       const target =
-        pathInLang(location.pathname, next) + location.search + location.hash;
+        (englishOnly && next !== 'en'
+          ? `/${next}/`
+          : pathInLang(location.pathname, next)) +
+        location.search +
+        location.hash;
       if (target !== location.pathname + location.search + location.hash) {
         saveScrollPos(shellView, window.scrollY);
         location.assign(target);

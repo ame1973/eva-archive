@@ -99,6 +99,12 @@ export async function verifyPages(root, langs) {
   verifyReachability(pages, langs, site);
   verifyMergedNews(root, langs);
   for (const [url, { lang, alternates }] of pages) {
+    /* English-only legal pages declare en + x-default only. */
+    if (url.endsWith('/privacy/') || url.endsWith('/terms/')) {
+      assert.equal(alternates.size, 2, url);
+      assert.equal(alternates.get('en'), url, url);
+      continue;
+    }
     for (const locale of langs) {
       const other = pages.get(alternates.get(locale));
       assert.equal(other?.lang, locale, url);

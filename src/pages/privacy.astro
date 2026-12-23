@@ -1,0 +1,92 @@
+---
+/**
+ * Privacy Policy — English only, no locale variants. Linked from
+ * the footer and the About page; also the public privacy policy
+ * URL for the maintainer's Google OAuth consent screen.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { legalJsonLd, legalMetadata } from '../lib/legal-metadata';
+
+const metadata = legalMetadata(
+  '/privacy/',
+  'Privacy Policy',
+  'Privacy policy for EVA Archive (eva.huanxiang.io): analytics, cookies, local storage, third-party content and the site-owner analytics tool.',
+);
+const jsonLd = [legalJsonLd('/privacy/', 'Privacy Policy', metadata.description)];
+---
+
+<BaseLayout lang="en" view="privacy" metadata={metadata} jsonLd={jsonLd}>
+  <main id="main" tabindex="-1" data-view="privacy">
+    <section class="view" id="view-privacy">
+      <div class="wrap">
+        <h1 class="pageh1">Privacy Policy</h1>
+        <p class="lead">
+          Last updated: 23 December 2026. EVA Archive (eva.huanxiang.io) is an
+          unofficial archive maintained by HuanXiang. This site has no user
+          accounts, sells nothing, and does not collect names, email addresses
+          or payment details from visitors.
+        </p>
+
+        <h2>Analytics</h2>
+        <div class="card">
+          <p>
+            This site uses Google Analytics 4 and Cloudflare Web Analytics to
+            understand page views, traffic sources (including UTM parameters
+            on inbound links) and clicks on official links, solely to improve
+            the site. Google Analytics stores cookies in your browser to
+            recognise returning visitors; for visitors in the European
+            Economic Area, the United Kingdom and Switzerland, analytics
+            storage is denied by default, so no analytics cookies are stored.
+            Cloudflare Web Analytics is cookie-less. Advertising storage and
+            advertising personalisation are disabled. Analytics data is
+            processed by Google and Cloudflare under their own privacy
+            policies; it is not sold and not shared for advertising.
+          </p>
+        </div>
+
+        <h2>Local storage on your device</h2>
+        <div class="card">
+          <p>
+            Your language, text size and spoiler settings, your bookmarks and
+            your correction list are stored only in your own browser's local
+            storage and are never uploaded to this site. The offline cache
+            stores pages you have visited so they can be read without a
+            network connection. Clearing your browser data deletes all of it.
+          </p>
+        </div>
+
+        <h2>Third-party content</h2>
+        <div class="card">
+          <p>
+            Images are served through the Cloudflare content delivery network
+            and the pilgrimage map loads third-party map tiles; those requests
+            expose your IP address and basic connection data to the respective
+            providers. Links to official websites, shops and streaming
+            services leave this site and are governed by those sites' own
+            privacy policies.
+          </p>
+        </div>
+
+        <h2>Site-owner analytics tool and Google user data</h2>
+        <div class="card">
+          <p>
+            The maintainer uses a private analytics tool that accesses, via
+            Google OAuth with read-only scopes, Google Analytics and Google
+            Search Console data for the maintainer's own websites only, solely
+            to review site performance. The tool does not access any other
+            user's data. Data obtained through Google APIs is not sold, not
+            shared with third parties, and not used for advertising.
+          </p>
+        </div>
+
+        <h2>Contact</h2>
+        <div class="card">
+          <p>
+            For privacy questions, corrections or content concerns, contact
+            <a href="mailto:info@huanxiang.io">info@huanxiang.io</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

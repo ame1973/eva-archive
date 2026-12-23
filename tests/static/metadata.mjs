@@ -75,6 +75,36 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
       ),
     'about page discloses Google Analytics use',
   );
+  const privacy = read('privacy/index.html');
+  const terms = read('terms/index.html');
+  ok(
+    privacy.includes('<title>Privacy Policy | EVA Archive</title>') &&
+      privacy.includes(
+        '<link rel="canonical" href="https://eva.huanxiang.io/privacy/">',
+      ) &&
+      privacy.includes('Google Analytics 4') &&
+      privacy.includes('read-only scopes') &&
+      privacy.includes('does not access any other') &&
+      privacy.includes('mailto:info@huanxiang.io') &&
+      !privacy.includes('hreflang="zh-Hant"'),
+    'english-only privacy policy page with Google user data section',
+  );
+  ok(
+    terms.includes('<title>Terms of Service | EVA Archive</title>') &&
+      terms.includes(
+        '<link rel="canonical" href="https://eva.huanxiang.io/terms/">',
+      ) &&
+      terms.includes('unofficial archive') &&
+      terms.includes('mailto:info@huanxiang.io') &&
+      !terms.includes('hreflang="zh-Hant"'),
+    'english-only terms of service page',
+  );
+  ok(
+    home.includes('href="/privacy/"') &&
+      home.includes('href="/terms/"') &&
+      read('about/index.html').includes('href="/privacy/"'),
+    'footer and about link to privacy/terms',
+  );
 
   const jaStory = read('ja/story/index.html');
   ok(
