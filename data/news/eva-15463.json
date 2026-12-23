@@ -1,83 +1,230 @@
 {
- "id": "eva-15463",
- "publishedAt": "2021-10-29",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/15463",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-10-29"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA STORE LIMITED＠萬代 City Billboard Place 舉行決定 Eva Store Limited at Bandai City Billboard Place Announced EVA STORE LIMITED@万代シテイビルボードプレイスが開催決定！！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/15463",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 10 月 29 日",
-   "2021 年 10 月 29 日",
-   "2021 年 10 月 29 日",
-   "29 Oct 2021",
-   "2021年10月29日",
-   "2021년 10월 29일",
-   "29 oct 2021",
-   "29 oct. 2021"
+  "id": "eva-15463",
+  "publishedAt": "2021-10-29",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-11-19",
+    "end": "2021-11-28"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/15463",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-10-29"
+    }
   ],
-  "t": [
-   "EVA STORE LIMITED＠萬代 City Billboard Place 舉行決定",
-   "EVA STORE LIMITED＠萬代 City Billboard Place 舉行決定",
-   "EVA STORE LIMITED＠万代 City Billboard Place 举行决定",
-   "Eva Store Limited at Bandai City Billboard Place Announced",
-   "EVA STORE LIMITED@万代シテイビルボードプレイスが開催決定！！",
-   "EVA STORE LIMITED@반다이 시티 빌보드 플레이스 개최 결정",
-   "Anunciada Eva Store Limited en Bandai City Billboard Place",
-   "Eva Store Limited au Bandai City Billboard Place annoncé"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVA STORE LIMITED 決定於新潟縣萬代 City Billboard Place 舉行，11 月 19 至 28 日，萬代 City BP2 1 樓特設會場，11:00–19:00（週末假期 10:00–19:00）。",
-   "EVA STORE LIMITED 決定喺新潟縣萬代 City Billboard Place 舉行，11 月 19 至 28 日，萬代 City BP2 1 樓特設會場，11:00–19:00（週末假期 10:00–19:00）。",
-   "EVA STORE LIMITED 决定于新潟县万代 City Billboard Place 举行，11 月 19 至 28 日，万代 City BP2 1 楼特设会场，11:00–19:00（周末假期 10:00–19:00）。",
-   "Eva Store Limited was announced for Bandai City Billboard Place, Niigata, 19–28 November at Bandai City BP2 first-floor special venue, 11:00–19:00 (10:00–19:00 weekends/holidays).",
-   "EVA STORE LIMITEDが新潟県万代シテイビルボードプレイス、万代シテイBP2 1F特設会場で11月19～28日、11:00～19:00（土日祝10:00～19:00）開催決定した。",
-   "EVA STORE LIMITED가 니가타현 반다이 시티 빌보드 플레이스, 반다이 시티 BP2 1층 특설 회장으로 11월 19~28일, 11:00~19:00(주말·공휴일 10:00~19:00) 개최 결정됐다.",
-   "Eva Store Limited se anunció en Bandai City Billboard Place, Niigata, del 19 al 28 de noviembre en BP2 planta 1, de 11:00 a 19:00 (10:00–19:00 fines de semana/festivos).",
-   "Eva Store Limited a été annoncé au Bandai City Billboard Place, Niigata, du 19 au 28 novembre au BP2 rez-de-chaussée, de 11 h à 19 h (10 h–19 h week-ends/fériés)."
+  "search": "EVA STORE LIMITED 万代シテイビルボードプレイス Bandai City Billboard Place 新潟 白プラグスーツ アスカ マリ エポスカード|cat.news",
+  "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2a0b5df04b6fdf6d6c81c861da2e4ffb.webp",
+  "link": "https://www.eva-info.jp/15463",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021年11月19至28日",
+      "2021年11月19至28日",
+      "2021年11月19至28日",
+      "19-28 November 2021",
+      "2021年11月19〜28日",
+      "2021년 11월 19~28일",
+      "19-28 de noviembre de 2021",
+      "19-28 novembre 2021"
+    ],
+    "t": [
+      "EVA STORE LIMITED＠萬代 City Billboard Place 舉行決定",
+      "EVA STORE LIMITED＠萬代 City Billboard Place 舉行決定",
+      "EVA STORE LIMITED＠万代 City Billboard Place 举行决定",
+      "Eva Store Limited at Bandai City Billboard Place Announced",
+      "EVA STORE LIMITED@万代シテイビルボードプレイスが開催決定！！",
+      "EVA STORE LIMITED@반다이 시티 빌보드 플레이스 개최 결정",
+      "Anunciada Eva Store Limited en Bandai City Billboard Place",
+      "Eva Store Limited au Bandai City Billboard Place annoncé"
+    ],
+    "short": [
+      "EVA STORE LIMITED於2021年11月19至28日在新潟萬代City Billboard Place舉行，萬代City BP2 1樓特設會場，11:00–19:00（週末假期10:00–19:00）。",
+      "EVA STORE LIMITED於2021年11月19至28日在新潟萬代City Billboard Place舉行，萬代City BP2 1樓特設會場，11:00–19:00（週末假期10:00–19:00）。",
+      "EVA STORE LIMITED于2021年11月19至28日在新潟万代City Billboard Place举行，万代City BP2 1楼特设会场，11:00–19:00（周末假期10:00–19:00）。",
+      "Eva Store Limited ran 19-28 November 2021 at Bandai City Billboard Place, Niigata, Bandai City BP2 first-floor special venue, 11:00-19:00 (10:00-19:00 weekends/holidays).",
+      "EVA STORE LIMITEDが2021年11月19〜28日に新潟県万代シテイビルボードプレイス、万代シテイBP2 1F特設会場で11:00〜19:00（土日祝10:00〜19:00）開催された。",
+      "EVA STORE LIMITED가 2021년 11월 19~28일 니가타현 반다이 시티 빌보드 플레이스, 반다이 시티 BP2 1층 특설 회장에서 11:00~19:00(주말·공휴일 10:00~19:00) 개최됐다.",
+      "Eva Store Limited se celebró del 19 al 28 de noviembre de 2021 en Bandai City Billboard Place, Niigata, BP2 planta 1, de 11:00 a 19:00 (10:00-19:00 fines de semana/festivos).",
+      "Eva Store Limited s'est tenu du 19 au 28 novembre 2021 au Bandai City Billboard Place, Niigata, BP2 rez-de-chaussée, de 11 h à 19 h (10 h-19 h week-ends/fériés)."
+    ],
+    "full": [
+      "<h4>概要</h4><p>各地巡迴中的EVA STORE LIMITED決定於新潟縣萬代City Billboard Place舉行，備有LIMITED先行商品與購買者限定特典。期間：2021年11月19日（星期五）至11月28日（星期日）；地點：萬代City BP2 1樓特設會場，地址〒950-0909 新潟市中央區八千代2-1-2，電話025-240-5711；營業時間11:00–19:00（週六、日及假期10:00–19:00）。</p><h4>詳情</h4><p>LIMITED先行販售商品使用白色駕駛服明日香與真理挽臂插圖（亦用於Epos卡新卡面）：配合至2022年1月舉行的Epos卡新卡面登場EVA STORE LIMITED（限全國丸井會場）與丸井網購先行販售，2022年1月以後亦於EVANGELION STORE TOKYO-01及EVANGELION STORE網店販售。商品：透明文件夾（明日香＆真理白駕駛服・挽臂）440日圓、明信片220日圓、亞克力立牌1,650日圓、掛畫1,650日圓、襟章440日圓，均含稅。</p><h4>詳情</h4><p>會場限定特典：期間內消費滿1,000日圓（含稅），每單隨機贈原創明信片（全2種）1張，特典A為明日香與綾波麗、特典B為初號機。當時其他舉行中會場：EVA STORE LIMITED@Bookstore（群馬町）、@Bookstore（安中）、@博多丸井、@FKD Interpark店。注意事項：可能因感染擴大更改營業內容，經部落格、Twitter、Facebook（@EVANGELION STORE）通知；圖片為示意，商品數量有限，售完即止，規格可能未預告變更，庫存請向各店查詢。</p><h4>相關資訊</h4><p>詳情：<a href=\"https://www.evastore2.jp/news-event/2021/10/24227/\">EVANGELION STORE</a>。</p>",
+      "<h4>概要</h4><p>各地巡迴中的EVA STORE LIMITED決定於新潟縣萬代City Billboard Place舉行，備有LIMITED先行商品與購買者限定特典。期間：2021年11月19日（星期五）至11月28日（星期日）；地點：萬代City BP2 1樓特設會場，地址〒950-0909 新潟市中央區八千代2-1-2，電話025-240-5711；營業時間11:00–19:00（週六、日及假期10:00–19:00）。</p><h4>詳情</h4><p>LIMITED先行販售商品使用白色駕駛服明日香與真理挽臂插圖（亦用於Epos卡新卡面）：配合至2022年1月舉行的Epos卡新卡面登場EVA STORE LIMITED（限全國丸井會場）與丸井網購先行販售，2022年1月以後亦於EVANGELION STORE TOKYO-01及EVANGELION STORE網店販售。商品：透明文件夾（明日香＆真理白駕駛服・挽臂）440日圓、明信片220日圓、亞克力立牌1,650日圓、掛畫1,650日圓、襟章440日圓，均含稅。</p><h4>詳情</h4><p>會場限定特典：期間內消費滿1,000日圓（含稅），每單隨機贈原創明信片（全2種）1張，特典A為明日香與綾波麗、特典B為初號機。當時其他舉行中會場：EVA STORE LIMITED@Bookstore（群馬町）、@Bookstore（安中）、@博多丸井、@FKD Interpark店。注意事項：可能因感染擴大更改營業內容，經部落格、Twitter、Facebook（@EVANGELION STORE）通知；圖片為示意，商品數量有限，售完即止，規格可能未預告變更，庫存請向各店查詢。</p><h4>相關資訊</h4><p>詳情：<a href=\"https://www.evastore2.jp/news-event/2021/10/24227/\">EVANGELION STORE</a>。</p>",
+      "<h4>概要</h4><p>各地巡回中的EVA STORE LIMITED决定于新潟县万代City Billboard Place举行，备有LIMITED先行商品与购买者限定特典。期间：2021年11月19日（星期五）至11月28日（星期日）；地点：万代City BP2 1楼特设会场，地址〒950-0909 新潟市中央区八千代2-1-2，电话025-240-5711；营业时间11:00–19:00（周六、日及假期10:00–19:00）。</p><h4>详情</h4><p>LIMITED先行贩售商品使用白色驾驶服明日香与真理挽臂插图（亦用于Epos卡新卡面）：配合至2022年1月举行的Epos卡新卡面登场EVA STORE LIMITED（限全国丸井会场）与丸井网购先行贩售，2022年1月以后亦于EVANGELION STORE TOKYO-01及EVANGELION STORE网店贩售。商品：透明文件夹（明日香＆真理白驾驶服・挽臂）440日元、明信片220日元、亚克力立牌1,650日元、挂画1,650日元、襟章440日元，均含税。</p><h4>详情</h4><p>会场限定特典：期间内消费满1,000日元（含税），每单随机赠原创明信片（全2种）1张，特典A为明日香与绫波丽、特典B为初号机。当时其他举行中会场：EVA STORE LIMITED@Bookstore（群马町）、@Bookstore（安中）、@博多丸井、@FKD Interpark店。注意事项：可能因感染扩大更改营业内容，经部落格、Twitter、Facebook（@EVANGELION STORE）通知；图片为示意，商品数量有限，售完即止，规格可能未预告变更，库存请向各店查询。</p><h4>相关资讯</h4><p>详情：<a href=\"https://www.evastore2.jp/news-event/2021/10/24227/\">EVANGELION STORE</a>。</p>",
+      "<h4>Overview</h4><p>The touring Eva Store Limited was announced for Bandai City Billboard Place in Niigata, with Limited advance products and buyer-only bonuses. Period: Friday 19 to Sunday 28 November 2021; venue: Bandai City BP2 first-floor special venue, 2-1-2 Yachiyo, Chuo-ku, Niigata 950-0909, tel. 025-240-5711; hours 11:00-19:00 (10:00-19:00 Saturdays, Sundays and holidays).</p><h4>Details</h4><p>Limited advance products used the illustration of Asuka and Mari arm-in-arm in white plugsuits (also used on the new Epos Card design): advance-sold at Eva Store Limited venues tied to the Epos Card new-design debut running to January 2022 (Marui venues nationwide only) and Marui online, then from January 2022 also at Evangelion Store Tokyo-01 and the Evangelion Store online shop. Items, tax included: clear file (Asuka & Mari white plugsuits, arm-in-arm) 440 yen, postcard 220 yen, acrylic stand 1,650 yen, tapestry 1,650 yen, can badge 440 yen.</p><h4>Details</h4><p>Venue bonus: purchases of 1,000 yen tax included or more during the period received one random original postcard (2 designs) per transaction - bonus A Asuka and Rei, bonus B Unit-01. Other venues then running: Eva Store Limited at Bookstore (Gunmamachi), Bookstore (Annaka), Hakata Marui and FKD Interpark. Notes: operations could change with infection spread, announced via blog, Twitter and Facebook (@EVANGELION STORE); images illustrative, quantities limited while stocks lasted, specifications could change without notice, stock enquiries to each store.</p><h4>Related</h4><p>Details: <a href=\"https://www.evastore2.jp/news-event/2021/10/24227/\">Evangelion Store</a>.</p>",
+      "<h4>概要</h4><p>各地で開催中のEVA STORE LIMITEDが新潟県の万代シテイビルボードプレイスで開催決定し、LIMITED先行商品や購入者限定特典が用意された。期間は2021年11月19日（金）〜11月28日（日）、場所は万代シテイBP2 1F特設会場（〒950-0909 新潟市中央区八千代2-1-2、電話025-240-5711）、営業時間11:00〜19:00（土日祝は10:00〜19:00）。</p><h4>詳細</h4><p>LIMITED先行販売商品は白いプラグスーツを着たアスカ＆マリの腕組みイラスト（エポスカードの新券面にも使用）を使い、2022年1月まで開催されるエポスカード新券面デビューに合わせたEVA STORE LIMITED（全国のマルイ開催会場に限る）とマルイのネット通販で先行販売、2022年1月以降はEVANGELION STORE TOKYO-01とEVANGELION STORE（オンライン）でも販売された。商品はクリアファイル（アスカ＆マリ白プラグスーツ・腕組）440円、ポストカード220円、アクリルスタンド1,650円、タペストリー1,650円、缶バッジ440円（いずれも税込）。</p><h4>詳細</h4><p>会場限定特典：会期中1,000円（税込）以上購入で1会計につき「オリジナルポストカード（全2種）」をランダムで1枚プレゼント（特典Aはアスカと綾波レイ、特典Bは初号機）。当時開催中の他会場はEVA STORE LIMITED@ブックストア（群馬町）、@ブックストア（安中）、@博多マルイ、@FKDインターパーク店。感染拡大等で営業内容を変更する場合はブログ・Twitter・facebook（@EVANGELION STORE）で知らせ、画像はイメージ、数量限定で品切れの際は容赦、仕様は予告なく変更の場合があり、取扱・在庫は各店舗へ問い合わせと案内された。</p><h4>関連情報</h4><p>詳細：<a href=\"https://www.evastore2.jp/news-event/2021/10/24227/\">EVANGELION STORE</a>。</p>",
+      "<h4>개요</h4><p>각지에서 개최 중인 EVA STORE LIMITED가 니가타현 반다이 시티 빌보드 플레이스에서 개최 결정됐고 LIMITED 선행 상품과 구매자 한정 특전이 준비됐다. 기간은 2021년 11월 19일(금)~11월 28일(일), 장소는 반다이 시티 BP2 1층 특설 회장(〒950-0909 니가타시 주오구 야치요 2-1-2, 전화 025-240-5711), 영업시간 11:00~19:00(토·일·공휴일 10:00~19:00).</p><h4>상세</h4><p>LIMITED 선행 판매 상품은 흰 플러그슈트를 입은 아스카·마리의 팔짱 일러스트(에포스 카드 새 카드면에도 사용)를 써서 2022년 1월까지 열리는 에포스 카드 새 카드면 데뷔에 맞춘 EVA STORE LIMITED(전국 마루이 회장 한정)와 마루이 온라인에서 선행 판매됐고, 2022년 1월 이후에는 EVANGELION STORE TOKYO-01과 온라인 스토어에서도 판매됐다. 상품은 클리어 파일(아스카·마리 흰 플러그슈트·팔짱) 440엔, 엽서 220엔, 아크릴 스탠드 1,650엔, 태피스트리 1,650엔, 캔 배지 440엔(모두 세금 포함).</p><h4>상세</h4><p>회장 한정 특전: 기간 중 1,000엔(세금 포함) 이상 구매 시 1회계당 오리지널 엽서(전 2종) 1장을 랜덤 증정(특전 A 아스카와 레이, 특전 B 초호기). 당시 다른 회장은 EVA STORE LIMITED@북스토어(군마마치), @북스토어(안나카), @하카타 마루이, @FKD 인터파크점. 감염 확대 등으로 영업 내용이 바뀔 경우 블로그·Twitter·facebook(@EVANGELION STORE)으로 알리고, 이미지는 예시이며 수량 한정, 사양은 예고 없이 바뀔 수 있고 재고는 각 점포에 문의하라고 안내됐다.</p><h4>관련 정보</h4><p>상세: <a href=\"https://www.evastore2.jp/news-event/2021/10/24227/\">EVANGELION STORE</a>.</p>",
+      "<h4>Resumen</h4><p>La itinerante Eva Store Limited se anunció en Bandai City Billboard Place, Niigata, con productos anticipados Limited y extras para compradores. Periodo: del viernes 19 al domingo 28 de noviembre de 2021; lugar: espacio especial BP2 planta 1, 2-1-2 Yachiyo, Chuo-ku, Niigata 950-0909, tel. 025-240-5711; horario 11:00-19:00 (10:00-19:00 sábados, domingos y festivos).</p><h4>Detalles</h4><p>Los productos anticipados usaban la ilustración de Asuka y Mari del brazo con plugsuits blancos (también en el nuevo diseño de la tarjeta Epos): venta anticipada en las sedes Eva Store Limited del debut del nuevo diseño Epos hasta enero de 2022 (solo sedes Marui) y en Marui en línea, y desde enero de 2022 también en Evangelion Store Tokyo-01 y la tienda en línea. Artículos con impuestos: carpeta transparente 440 yenes, postal 220, soporte acrílico 1.650, tapiz 1.650, insignia 440.</p><h4>Detalles</h4><p>Extra de sede: compras de 1.000 yenes o más con impuestos recibían una postal original aleatoria (2 diseños) por transacción: extra A Asuka y Rei, extra B Unidad-01. Otras sedes entonces: Bookstore (Gunmamachi), Bookstore (Annaka), Hakata Marui y FKD Interpark. Notas: posibles cambios por la infección anunciados por blog, Twitter y Facebook (@EVANGELION STORE); imágenes ilustrativas, cantidades limitadas, especificaciones sujetas a cambio sin aviso, stock en cada tienda.</p><h4>Relacionado</h4><p>Detalles: <a href=\"https://www.evastore2.jp/news-event/2021/10/24227/\">Evangelion Store</a>.</p>",
+      "<h4>Aperçu</h4><p>L'itinérante Eva Store Limited a été annoncée au Bandai City Billboard Place, Niigata, avec produits en avant-première Limited et bonus acheteurs. Période : du vendredi 19 au dimanche 28 novembre 2021 ; lieu : espace spécial BP2 rez-de-chaussée, 2-1-2 Yachiyo, Chuo-ku, Niigata 950-0909, tél. 025-240-5711 ; horaires 11 h-19 h (10 h-19 h samedis, dimanches et fériés).</p><h4>Détails</h4><p>Les produits en avant-première utilisaient l'illustration d'Asuka et Mari bras dessus bras dessous en plugsuits blancs (aussi sur le nouveau visuel de la carte Epos) : vente anticipée dans les Eva Store Limited du lancement du nouveau visuel Epos jusqu'en janvier 2022 (lieux Marui uniquement) et sur Marui en ligne, puis dès janvier 2022 aussi à Evangelion Store Tokyo-01 et en ligne. Articles taxes comprises : pochette transparente 440 yens, carte postale 220, support acrylique 1 650, tapisserie 1 650, badge 440.</p><h4>Détails</h4><p>Bonus du lieu : tout achat de 1 000 yens taxes comprises ou plus donnait une carte postale originale aléatoire (2 modèles) par transaction : bonus A Asuka et Rei, bonus B Unité-01. Autres lieux alors ouverts : Bookstore (Gunmamachi), Bookstore (Annaka), Hakata Marui et FKD Interpark. Notes : changements possibles selon l'infection annoncés par blog, Twitter et Facebook (@EVANGELION STORE) ; images d'illustration, quantités limitées, caractéristiques modifiables sans préavis, stock auprès de chaque magasin.</p><h4>Liens</h4><p>Détails : <a href=\"https://www.evastore2.jp/news-event/2021/10/24227/\">Evangelion Store</a>.</p>"
+    ],
+    "d": [
+      "EVA STORE LIMITED於2021年11月19至28日在新潟萬代City Billboard Place舉行，萬代City BP2 1樓特設會場，11:00–19:00（週末假期10:00–19:00）。",
+      "EVA STORE LIMITED於2021年11月19至28日在新潟萬代City Billboard Place舉行，萬代City BP2 1樓特設會場，11:00–19:00（週末假期10:00–19:00）。",
+      "EVA STORE LIMITED于2021年11月19至28日在新潟万代City Billboard Place举行，万代City BP2 1楼特设会场，11:00–19:00（周末假期10:00–19:00）。",
+      "Eva Store Limited ran 19-28 November 2021 at Bandai City Billboard Place, Niigata, Bandai City BP2 first-floor special venue, 11:00-19:00 (10:00-19:00 weekends/holidays).",
+      "EVA STORE LIMITEDが2021年11月19〜28日に新潟県万代シテイビルボードプレイス、万代シテイBP2 1F特設会場で11:00〜19:00（土日祝10:00〜19:00）開催された。",
+      "EVA STORE LIMITED가 2021년 11월 19~28일 니가타현 반다이 시티 빌보드 플레이스, 반다이 시티 BP2 1층 특설 회장에서 11:00~19:00(주말·공휴일 10:00~19:00) 개최됐다.",
+      "Eva Store Limited se celebró del 19 al 28 de noviembre de 2021 en Bandai City Billboard Place, Niigata, BP2 planta 1, de 11:00 a 19:00 (10:00-19:00 fines de semana/festivos).",
+      "Eva Store Limited s'est tenu du 19 au 28 novembre 2021 au Bandai City Billboard Place, Niigata, BP2 rez-de-chaussée, de 11 h à 19 h (10 h-19 h week-ends/fériés)."
+    ],
+    "p1": [
+      "期間：2021-11-19（星期五）至2021-11-28（星期日）",
+      "期間：2021-11-19（星期五）至2021-11-28（星期日）",
+      "期间：2021-11-19（星期五）至2021-11-28（星期日）",
+      "Period: Friday 19 to Sunday 28 November 2021",
+      "期間：2021年11月19日（金）〜11月28日（日）",
+      "기간: 2021년 11월 19일(금)~11월 28일(일)",
+      "Periodo: viernes 19 a domingo 28 de noviembre de 2021",
+      "Période : vendredi 19 au dimanche 28 novembre 2021"
+    ],
+    "p2": [
+      "地點：萬代City BP2 1樓特設會場（新潟）",
+      "地點：萬代City BP2 1樓特設會場（新潟）",
+      "地点：万代City BP2 1楼特设会场（新潟）",
+      "Venue: Bandai City BP2 1F special venue, Niigata",
+      "会場：万代シテイBP2 1F特設会場（新潟）",
+      "장소: 반다이 시티 BP2 1층 특설 회장(니가타)",
+      "Lugar: BP2 planta 1, Niigata",
+      "Lieu : BP2 rez-de-chaussée, Niigata"
+    ],
+    "gal1": [
+      "EVA STORE LIMITED＠萬代City Billboard Place標誌",
+      "EVA STORE LIMITED＠萬代City Billboard Place標誌",
+      "EVA STORE LIMITED＠万代City Billboard Place标志",
+      "Eva Store Limited at Bandai City Billboard Place logo",
+      "EVA STORE LIMITED@万代シテイビルボードプレイスのロゴ",
+      "EVA STORE LIMITED@반다이 시티 빌보드 플레이스 로고",
+      "Logotipo Eva Store Limited en Bandai City Billboard Place",
+      "Logo Eva Store Limited au Bandai City Billboard Place"
+    ],
+    "gal2": [
+      "透明文件夾：白色駕駛服明日香與真理正反面",
+      "透明文件夾：白色駕駛服明日香與真理正反面",
+      "透明文件夹：白色驾驶服明日香与真理正反面",
+      "Clear file: Asuka and Mari in white plugsuits, front and back",
+      "クリアファイル：白プラグスーツのアスカ＆マリ表裏",
+      "클리어 파일: 흰 플러그슈트 아스카·마리 앞뒤",
+      "Carpeta transparente: Asuka y Mari con plugsuits blancos, anverso y reverso",
+      "Pochette transparente : Asuka et Mari en plugsuits blancs, recto verso"
+    ],
+    "gal3": [
+      "明信片：白色駕駛服真理與明日香正反面",
+      "明信片：白色駕駛服真理與明日香正反面",
+      "明信片：白色驾驶服真理与明日香正反面",
+      "Postcard: Mari and Asuka in white plugsuits, front and back",
+      "ポストカード：白プラグスーツのマリとアスカ表裏",
+      "엽서: 흰 플러그슈트 마리와 아스카 앞뒤",
+      "Postal: Mari y Asuka con plugsuits blancos, anverso y reverso",
+      "Carte postale : Mari et Asuka en plugsuits blancs, recto verso"
+    ],
+    "gal4": [
+      "亞克力立牌：白色駕駛服真理與明日香",
+      "亞克力立牌：白色駕駛服真理與明日香",
+      "亚克力立牌：白色驾驶服真理与明日香",
+      "Acrylic stand: Mari and Asuka in white plugsuits",
+      "アクリルスタンド：白プラグスーツのマリとアスカ",
+      "아크릴 스탠드: 흰 플러그슈트 마리와 아스카",
+      "Soporte acrílico: Mari y Asuka con plugsuits blancos",
+      "Support acrylique : Mari et Asuka en plugsuits blancs"
+    ],
+    "gal5": [
+      "掛畫：白色駕駛服真理與明日香",
+      "掛畫：白色駕駛服真理與明日香",
+      "挂画：白色驾驶服真理与明日香",
+      "Tapestry: Mari and Asuka in white plugsuits",
+      "タペストリー：白プラグスーツのマリとアスカ",
+      "태피스트리: 흰 플러그슈트 마리와 아스카",
+      "Tapiz: Mari y Asuka con plugsuits blancos",
+      "Tapisserie : Mari et Asuka en plugsuits blancs"
+    ],
+    "gal6": [
+      "襟章：白色駕駛服真理與明日香",
+      "襟章：白色駕駛服真理與明日香",
+      "襟章：白色驾驶服真理与明日香",
+      "Can badge: Mari and Asuka in white plugsuits",
+      "缶バッジ：白プラグスーツのマリとアスカ",
+      "캔 배지: 흰 플러그슈트 마리와 아스카",
+      "Insignia: Mari y Asuka con plugsuits blancos",
+      "Badge : Mari et Asuka en plugsuits blancs"
+    ],
+    "gal7": [
+      "會場特典明信片A：明日香與綾波麗正反面",
+      "會場特典明信片A：明日香與綾波麗正反面",
+      "会场特典明信片A：明日香与绫波丽正反面",
+      "Venue bonus postcard A: Asuka and Rei, front and back",
+      "会場特典ポストカードA：アスカと綾波レイ表裏",
+      "회장 특전 엽서 A: 아스카와 레이 앞뒤",
+      "Postal extra A: Asuka y Rei, anverso y reverso",
+      "Carte postale bonus A : Asuka et Rei, recto verso"
+    ],
+    "gal8": [
+      "會場特典明信片B：初號機正反面",
+      "會場特典明信片B：初號機正反面",
+      "会场特典明信片B：初号机正反面",
+      "Venue bonus postcard B: Unit-01, front and back",
+      "会場特典ポストカードB：初号機表裏",
+      "회장 특전 엽서 B: 초호기 앞뒤",
+      "Postal extra B: Unidad-01, anverso y reverso",
+      "Carte postale bonus B : Unité-01, recto verso"
+    ]
+  },
+  "related": [
+    "collab:t303"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA STORE LIMITED 決定於新潟縣萬代 City Billboard Place 舉行，11 月 19 至 28 日，萬代 City BP2 1 樓特設會場，11:00–19:00（週末假期 10:00–19:00）。</p><h4>詳情</h4><p>先行販售 Epos 卡白色駕駛服明日香與真理商品（透明文件 440 日圓、明信片 220 日圓、亞克力立牌與掛畫各 1,650 日圓、襟章 440 日圓）；消費滿 1,000 日圓每單隨機送原創明信片一款。</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED 決定喺新潟縣萬代 City Billboard Place 舉行，11 月 19 至 28 日，萬代 City BP2 1 樓特設會場，11:00–19:00（週末假期 10:00–19:00）。</p><h4>詳情</h4><p>先行販售 Epos 卡白色駕駛服明日香同真理商品（透明文件 440 日圓、明信片 220 日圓、亞克力立牌同掛畫各 1,650 日圓、襟章 440 日圓）；消費滿 1,000 日圓每單隨機送原創明信片一款。</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED 决定于新潟县万代 City Billboard Place 举行，11 月 19 至 28 日，万代 City BP2 1 楼特设会场，11:00–19:00（周末假期 10:00–19:00）。</p><h4>详情</h4><p>先行贩售 Epos 卡白色驾驶服明日香与真理商品（透明文件 440 日元、明信片 220 日元、亚克力立牌与挂画各 1,650 日元、徽章 440 日元）；消费满 1,000 日元每单随机送原创明信片一款。</p>",
-   "<h4>Overview</h4><p>Eva Store Limited was announced for Bandai City Billboard Place, Niigata, 19–28 November at Bandai City BP2 first-floor special venue, 11:00–19:00 (10:00–19:00 weekends/holidays).</p><h4>Details</h4><p>Advance Epos white-plugsuit Asuka and Mari goods (clear file ¥440, postcard ¥220, acrylic stand and tapestry ¥1,650, badge ¥440); purchases of ¥1,000 or more earned a random original postcard per transaction.</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITEDが新潟県万代シテイビルボードプレイス、万代シテイBP2 1F特設会場で11月19～28日、11:00～19:00（土日祝10:00～19:00）開催決定した。</p><h4>詳細</h4><p>エポスカード白プラグスーツのアスカ＆マリ商品（クリアファイル440円、ポストカード220円、アクリルスタンド・タペストリー各1,650円、缶バッジ440円）が先行販売され、1,000円以上購入で1会計につきオリジナルポストカード1枚がランダム進呈された。</p>",
-   "<h4>개요</h4><p>EVA STORE LIMITED가 니가타현 반다이 시티 빌보드 플레이스, 반다이 시티 BP2 1층 특설 회장으로 11월 19~28일, 11:00~19:00(주말·공휴일 10:00~19:00) 개최 결정됐다.</p><h4>상세</h4><p>에포스카드 흰 플러그슈트 아스카·마리 상품(클리어파일 440엔, 엽서 220엔, 아크릴 스탠드·태피스트리 각 1,650엔, 캔배지 440엔)이 선행 판매됐고 1,000엔 이상 구매 시 결제당 오리지널 엽서 1장이 랜덤 증정됐다.</p>",
-   "<h4>Resumen</h4><p>Eva Store Limited se anunció en Bandai City Billboard Place, Niigata, del 19 al 28 de noviembre en BP2 planta 1, de 11:00 a 19:00 (10:00–19:00 fines de semana/festivos).</p><h4>Detalles</h4><p>Artículos anticipados Asuka y Mari plugsuit blanco Epos (carpeta 440 yenes, postal 220, soporte y tapiz 1.650, chapa 440); compras de 1.000 yenes daban una postal original aleatoria por transacción.</p>",
-   "<h4>Aperçu</h4><p>Eva Store Limited a été annoncé au Bandai City Billboard Place, Niigata, du 19 au 28 novembre au BP2 rez-de-chaussée, de 11 h à 19 h (10 h–19 h week-ends/fériés).</p><h4>Détails</h4><p>Produits en avant-première Asuka et Mari plugsuit blanc Epos (pochette 440 yens, carte 220, support et tapisserie 1 650, badge 440) ; dès 1 000 yens, une carte originale aléatoire par transaction.</p>"
+  "releaseAt": null,
+  "eventVenue": {
+    "name": "万代シテイビルボードプレイス 万代シテイBP2 1F特設会場 (Bandai City Billboard Place)",
+    "streetAddress": "八千代2-1-2",
+    "addressLocality": "中央区, 新潟市",
+    "postalCode": "950-0909",
+    "addressCountry": "JP",
+    "organizer": {
+      "name": "EVANGELION STORE",
+      "url": "https://www.evastore2.jp/"
+    }
+  },
+  "images": [
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d642de0764a1c4a45a15d17b69088d64.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4a83f6b671acac0e7380e22bae862335.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8c052116efa93506e3a214fbcb5f9287.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bc39e5a9e248a118381fd39b03465415.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a23de699cfcf2356f59e0fc6736819a5.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b5f5ce39806013ef042462eaa70b2056.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a95518eabef42daffe39d9e20d1eff74.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-20384ca5d69dd91eedda5bae1adc7d10.webp",
+      "altKey": "gal8"
+    }
   ],
-  "d": [
-   "EVA STORE LIMITED 決定於新潟縣萬代 City Billboard Place 舉行，11 月 19 至 28 日，萬代 City BP2 1 樓特設會場，11:00–19:00（週末假期 10:00–19:00）。",
-   "EVA STORE LIMITED 決定喺新潟縣萬代 City Billboard Place 舉行，11 月 19 至 28 日，萬代 City BP2 1 樓特設會場，11:00–19:00（週末假期 10:00–19:00）。",
-   "EVA STORE LIMITED 决定于新潟县万代 City Billboard Place 举行，11 月 19 至 28 日，万代 City BP2 1 楼特设会场，11:00–19:00（周末假期 10:00–19:00）。",
-   "Eva Store Limited was announced for Bandai City Billboard Place, Niigata, 19–28 November at Bandai City BP2 first-floor special venue, 11:00–19:00 (10:00–19:00 weekends/holidays).",
-   "EVA STORE LIMITEDが新潟県万代シテイビルボードプレイス、万代シテイBP2 1F特設会場で11月19～28日、11:00～19:00（土日祝10:00～19:00）開催決定した。",
-   "EVA STORE LIMITED가 니가타현 반다이 시티 빌보드 플레이스, 반다이 시티 BP2 1층 특설 회장으로 11월 19~28일, 11:00~19:00(주말·공휴일 10:00~19:00) 개최 결정됐다.",
-   "Eva Store Limited se anunció en Bandai City Billboard Place, Niigata, del 19 al 28 de noviembre en BP2 planta 1, de 11:00 a 19:00 (10:00–19:00 fines de semana/festivos).",
-   "Eva Store Limited a été annoncé au Bandai City Billboard Place, Niigata, du 19 au 28 novembre au BP2 rez-de-chaussée, de 11 h à 19 h (10 h–19 h week-ends/fériés)."
-  ],
-  "p1": [
-   "日期／期間：2021-10-29",
-   "日期／期間：2021-10-29",
-   "日期／期间：2021-10-29",
-   "Date / Period: 2021-10-29",
-   "日付・期間：2021-10-29",
-   "날짜·기간：2021-10-29",
-   "Fecha / periodo: 2021-10-29",
-   "Date / période: 2021-10-29"
-  ]
- }
+  "coverage": {
+    "sourceImages": 9,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-23"
 }

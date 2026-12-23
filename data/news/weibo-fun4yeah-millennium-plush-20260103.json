@@ -217,7 +217,7 @@
   "coverage": {
     "sourceImages": 12,
     "detailsChecked": true,
-    "imagesOmitted": "Second post pic_num=11 but local archive returns only 8 stills plus a video; fetch_weibo.py returned HTTP 418 on 2026-12-22 and --status showed a rate_limit warning on 2026-12-23, so no fetch was attempted. With the first post 1 still, 9 of 12 source images kept; remaining stills/video cover pending recheck, not claimed absent."
+    "imagesOmitted": "Second post pic_num=11 but local archive returns only 8 stills plus a video; fetch_weibo.py returned HTTP 418 on 2026-12-22 and --status still showed a rate_limit warning on 2026-12-23 (batch40), so no fetch was attempted. With the first post 1 still, 9 of 12 source images kept; remaining stills/video cover pending recheck, not claimed absent."
   },
   "updatedAt": "2026-12-23"
 }

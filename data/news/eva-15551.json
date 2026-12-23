@@ -2,7 +2,10 @@
  "id": "eva-15551",
  "publishedAt": "2021-11-17",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2021-12-02",
+  "end": "2021-12-12"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/15551",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "EVA STORE LIMITED@新宿丸井ANNEX決定舉行，期間限定重返新宿 EVA STORE LIMITED at Shinjuku Marui Annex Announced EVA STORE LIMITED＠新宿マルイアネックス開催決定、期間限定で新宿に帰還|cat.news",
- "image": null,
+ "search": "EVA STORE LIMITED 新宿マルイアネックス Shinjuku Marui Annex Calendarium カレンダリウム エポスカード Epos Card アスカ マリ 明日香 真理 白プラグスーツ クリアファイル アクリルスタンド タペストリー 缶バッジ|cat.news",
+ "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7ad1bdb0b3c26d01444174ccb0436df0.webp",
  "link": "https://www.eva-info.jp/15551",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +33,184 @@
    "17 nov. 2021"
   ],
   "t": [
-   "EVA STORE LIMITED@新宿丸井ANNEX決定舉行，期間限定重返新宿",
-   "EVA STORE LIMITED@新宿丸井ANNEX決定舉行，期間限定重返新宿",
-   "EVA STORE LIMITED@新宿丸井ANNEX决定举行，期间限定重返新宿",
-   "EVA STORE LIMITED at Shinjuku Marui Annex Announced",
-   "EVA STORE LIMITED＠新宿マルイアネックス開催決定、期間限定で新宿に帰還",
-   "EVA STORE LIMITED@신주쿠 마루이 아넥스 개최 결정, 기간 한정 신주쿠 복귀",
-   "EVA STORE LIMITED en Shinjuku Marui Annex anunciado",
-   "EVA STORE LIMITED au Shinjuku Marui Annex annoncé"
+   "EVA STORE LIMITED@新宿丸井ANNEX於2021年12月2至12日舉行，先行商品及購買特典",
+   "EVA STORE LIMITED@新宿丸井ANNEX於2021年12月2至12日舉行，先行商品及購買特典",
+   "EVA STORE LIMITED@新宿丸井ANNEX于2021年12月2至12日举行，先行商品及购买特典",
+   "EVA STORE LIMITED at Shinjuku Marui Annex, 2–12 December 2021, with advance items and purchase bonus",
+   "EVA STORE LIMITED＠新宿マルイアネックス、2021年12月2日～12日開催、先行商品と購入特典",
+   "EVA STORE LIMITED@신주쿠 마루이 ANNEX, 2021년 12월 2~12일 개최, 선행 상품과 구매 특전",
+   "EVA STORE LIMITED en Shinjuku Marui Annex, del 2 al 12 de diciembre de 2021, con artículos anticipados y obsequio por compra",
+   "EVA STORE LIMITED au Shinjuku Marui Annex, du 2 au 12 décembre 2021, articles en avant-première et bonus d'achat"
   ],
   "short": [
-   "EVA STORE LIMITED於2021年12月2至12日在新宿丸井ANNEX 1樓Calendarium舉行，備有先行商品及購買者限定特典。",
-   "EVA STORE LIMITED於2021年12月2至12日喺新宿丸井ANNEX 1樓Calendarium舉行，備有先行商品及購買者限定特典。",
-   "EVA STORE LIMITED于2021年12月2至12日在新宿丸井ANNEX 1楼Calendarium举行，备有先行商品及购买者限定特典。",
-   "EVA STORE LIMITED was held 2–12 December 2021 at Shinjuku Marui Annex 1F Calendarium, with advance items and buyer bonuses.",
-   "EVA STORE LIMITEDが2021年12月2日から12日まで新宿マルイアネックス1階カレンダリウムで開催され、先行商品や購入者限定特典を用意。",
-   "EVA STORE LIMITED가 2021년 12월 2일부터 12일까지 신주쿠 마루이 아넥스 1층 캘런다리움에서 개최되어 선행 상품과 구매자 한정 특전을 마련했다.",
-   "EVA STORE LIMITED se celebró del 2 al 12 de diciembre de 2021 en Shinjuku Marui Annex, con artículos anticipados y bonificaciones.",
-   "EVA STORE LIMITED se tenait du 2 au 12 décembre 2021 au Shinjuku Marui Annex, avec articles en avant-première et bonus."
+   "EVA STORE LIMITED於2021年12月2日（星期四）至12日（星期日）在新宿丸井ANNEX 1樓Calendarium舉行，11:00–20:30（最後一天至19:00），先行發售明日香與真理白色駕駛服插圖商品，消費滿1,000日圓贈原創明信片。",
+   "EVA STORE LIMITED於2021年12月2日（星期四）至12日（星期日）在新宿丸井ANNEX 1樓Calendarium舉行，11:00–20:30（最後一天至19:00），先行發售明日香與真理白色駕駛服插圖商品，消費滿1,000日圓贈原創明信片。",
+   "EVA STORE LIMITED于2021年12月2日（星期四）至12日（星期日）在新宿丸井ANNEX 1楼Calendarium举行，11:00–20:30（最后一天至19:00），先行发售明日香与真理白色驾驶服插图商品，消费满1,000日圆赠原创明信片。",
+   "EVA STORE LIMITED ran Thursday 2 to Sunday 12 December 2021 at Calendarium, 1F Shinjuku Marui Annex, 11:00–20:30 (19:00 on the last day), with advance Asuka and Mari white plugsuit items and an original postcard for purchases of ¥1,000 or more.",
+   "EVA STORE LIMITEDは2021年12月2日（木）～12日（日）、新宿マルイアネックス1階カレンダリウムで11:00～20:30（最終日19:00まで）開催。白プラグスーツのアスカ＆マリ商品を先行販売し、1,000円以上購入でオリジナルポストカードを進呈した。",
+   "EVA STORE LIMITED는 2021년 12월 2일(목)~12일(일) 신주쿠 마루이 ANNEX 1층 Calendarium에서 11:00~20:30(마지막 날 19:00까지) 개최됐고, 아스카와 마리의 흰색 플러그슈트 상품을 선행 판매했으며 1,000엔 이상 구매 시 오리지널 엽서를 증정했다.",
+   "EVA STORE LIMITED se celebró del jueves 2 al domingo 12 de diciembre de 2021 en Calendarium, planta 1 de Shinjuku Marui Annex, de 11:00 a 20:30 (19:00 el último día), con artículos anticipados de Asuka y Mari con traje blanco y una postal original por compras de 1.000 yenes o más.",
+   "EVA STORE LIMITED s'est tenu du jeudi 2 au dimanche 12 décembre 2021 au Calendarium, 1er étage du Shinjuku Marui Annex, de 11h00 à 20h30 (19h00 le dernier jour), avec des articles Asuka et Mari en combinaison blanche en avant-première et une carte postale originale dès 1 000 yens d'achat."
   ],
   "full": [
-   "<h4>概要</h4><p>EVA STORE LIMITED於2021年12月2至12日在新宿丸井ANNEX 1樓Calendarium舉行，備有先行商品及購買者限定特典。</p><h4>詳情</h4><p>先行商品使用明日香與真理穿白色駕駛服的插圖（亦用於Epos Card新卡面），包括透明文件夾440日圓、明信片220日圓、亞克力立牌及掛畫各1,650日圓、襟章440日圓；消費滿1,000日圓隨機贈原創明信片1張（共2種）。</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED於2021年12月2至12日喺新宿丸井ANNEX 1樓Calendarium舉行，備有先行商品及購買者限定特典。</p><h4>詳情</h4><p>先行商品使用明日香同真理穿白色駕駛服嘅插圖（都用於Epos Card新卡面），包括透明文件夾440日圓、明信片220日圓、亞克力立牌及掛畫各1,650日圓、襟章440日圓；消費滿1,000日圓隨機贈原創明信片1張（共2種）。</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED于2021年12月2至12日在新宿丸井ANNEX 1楼Calendarium举行，备有先行商品及购买者限定特典。</p><h4>详情</h4><p>先行商品使用明日香与真理穿白色驾驶服的插图（亦用于Epos Card新卡面），包括透明文件夹440日圆、明信片220日圆、亚克力立牌及挂画各1,650日圆、襟章440日圆；消费满1,000日圆随机赠原创明信片1张（共2种）。</p>",
-   "<h4>Overview</h4><p>EVA STORE LIMITED was held 2–12 December 2021 at Shinjuku Marui Annex 1F Calendarium, with advance items and buyer bonuses.</p><h4>Details</h4><p>Advance goods used Asuka and Mari in white plugsuits, also on the new Epos Card: clear file ¥440, postcard ¥220, acrylic stand and tapestry ¥1,650 each, badge ¥440; one random original postcard per ¥1,000+ purchase.</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITEDが2021年12月2日から12日まで新宿マルイアネックス1階カレンダリウムで開催され、先行商品や購入者限定特典を用意。</p><h4>詳細</h4><p>先行商品はエポスカード新券面にも使われた白いプラグスーツのアスカ＆マリイラストで、クリアファイル440円・ポストカード220円・アクリルスタンドとタペストリー各1,650円・缶バッジ440円。1,000円以上でオリジナルポストカード全2種からランダム1枚をプレゼント。</p>",
-   "<h4>개요</h4><p>EVA STORE LIMITED가 2021년 12월 2일부터 12일까지 신주쿠 마루이 아넥스 1층 캘런다리움에서 개최되어 선행 상품과 구매자 한정 특전을 마련했다.</p><h4>상세</h4><p>선행 상품은 에포스카드 새 카드면에도 쓰인 흰 플러그슈트 아스카&마리 일러스트로 클리어 파일 440엔·엽서 220엔·아크릴 스탠드와 태피스트리 각 1,650엔·캔 배지 440엔. 1,000엔 이상 구매 시 오리지널 엽서 전 2종 중 무작위 1장을 증정했다.</p>",
-   "<h4>Resumen</h4><p>EVA STORE LIMITED se celebró del 2 al 12 de diciembre de 2021 en Shinjuku Marui Annex, con artículos anticipados y bonificaciones.</p><h4>Detalles</h4><p>Artículos con Asuka y Mari en plugsuits blancos, también en la nueva Epos Card: carpeta 440 yenes, postal 220, acrílico y tapiz 1.650, chapa 440; postal aleatoria desde 1.000 yenes.</p>",
-   "<h4>Aperçu</h4><p>EVA STORE LIMITED se tenait du 2 au 12 décembre 2021 au Shinjuku Marui Annex, avec articles en avant-première et bonus.</p><h4>Détails</h4><p>Articles avec Asuka et Mari en combinaisons blanches, aussi sur la nouvelle Epos Card : pochette 440 yens, carte 220, acrylique et tapisserie 1 650, badge 440 ; carte aléatoire dès 1 000 yens.</p>"
+   "<h4>概要</h4><p>EVANGELION STORE期間限定店「EVA STORE LIMITED＠新宿マルイアネックス」於2021年12月2日（星期四）至12月12日（星期日）在新宿丸井ANNEX 1樓Calendarium（〒160-0022 東京都新宿區新宿3-1-26，電話03-3354-0101）舉行，營業時間11:00–20:30，最後一天至19:00。店內備有LIMITED先行商品及購買者限定特典。</p><h4>詳情</h4><p>先行商品使用明日香與真理穿白色駕駛服、挽臂的插圖（亦用於Epos Card新卡面），配合2022年1月前舉行的Epos Card新卡面登場活動，於全國丸井會場的EVA STORE LIMITED及丸井網店先行發售；2022年1月起亦於EVANGELION STORE TOKYO-01及EVANGELION STORE（網店）發售。商品包括透明文件夾440日圓、明信片220日圓、亞克力立牌1,650日圓、掛畫1,650日圓、襟章440日圓（均含稅）。會場特典：期間內單次消費滿1,000日圓（含稅）隨機贈原創明信片1張（全2種，特典A為明日香與麗、特典B為初號機），每筆交易限1張。圖片為示意，數量有限，規格可能未預告變更；營業內容可能因感染擴大調整。</p><h4>相關資訊</h4><p>詳情見EVANGELION STORE公布：<a href=\"https://www.evastore2.jp/news-event/2021/11/24253/\">evastore2.jp</a>。</p>",
+   "<h4>概要</h4><p>EVANGELION STORE期間限定店「EVA STORE LIMITED＠新宿マルイアネックス」於2021年12月2日（星期四）至12月12日（星期日）在新宿丸井ANNEX 1樓Calendarium（〒160-0022 東京都新宿區新宿3-1-26，電話03-3354-0101）舉行，營業時間11:00–20:30，最後一天至19:00。店內備有LIMITED先行商品及購買者限定特典。</p><h4>詳情</h4><p>先行商品使用明日香與真理穿白色駕駛服、挽臂的插圖（亦用於Epos Card新卡面），配合2022年1月前舉行的Epos Card新卡面登場活動，於全國丸井會場的EVA STORE LIMITED及丸井網店先行發售；2022年1月起亦於EVANGELION STORE TOKYO-01及EVANGELION STORE（網店）發售。商品包括透明文件夾440日圓、明信片220日圓、亞克力立牌1,650日圓、掛畫1,650日圓、襟章440日圓（均含稅）。會場特典：期間內單次消費滿1,000日圓（含稅）隨機贈原創明信片1張（全2種，特典A為明日香與麗、特典B為初號機），每筆交易限1張。圖片為示意，數量有限，規格可能未預告變更；營業內容可能因感染擴大調整。</p><h4>相關資訊</h4><p>詳情見EVANGELION STORE公布：<a href=\"https://www.evastore2.jp/news-event/2021/11/24253/\">evastore2.jp</a>。</p>",
+   "<h4>概要</h4><p>EVANGELION STORE期间限定店“EVA STORE LIMITED＠新宿マルイアネックス”于2021年12月2日（星期四）至12月12日（星期日）在新宿丸井ANNEX 1楼Calendarium（〒160-0022 东京都新宿区新宿3-1-26，电话03-3354-0101）举行，营业时间11:00–20:30，最后一天至19:00。店内备有LIMITED先行商品及购买者限定特典。</p><h4>详情</h4><p>先行商品使用明日香与真理穿白色驾驶服、挽臂的插图（亦用于Epos Card新卡面），配合2022年1月前举行的Epos Card新卡面登场活动，于全国丸井会场的EVA STORE LIMITED及丸井网店先行发售；2022年1月起亦于EVANGELION STORE TOKYO-01及EVANGELION STORE（网店）发售。商品包括透明文件夹440日圆、明信片220日圆、亚克力立牌1,650日圆、挂画1,650日圆、襟章440日圆（均含税）。会场特典：期间内单次消费满1,000日圆（含税）随机赠原创明信片1张（全2种，特典A为明日香与丽、特典B为初号机），每笔交易限1张。图片为示意，数量有限，规格可能未预告变更；营业内容可能因感染扩大调整。</p><h4>相关信息</h4><p>详情见EVANGELION STORE公布：<a href=\"https://www.evastore2.jp/news-event/2021/11/24253/\">evastore2.jp</a>。</p>",
+   "<h4>Overview</h4><p>EVANGELION STORE's limited shop EVA STORE LIMITED at Shinjuku Marui Annex ran Thursday 2 to Sunday 12 December 2021 at Calendarium, 1F Shinjuku Marui Annex (3-1-26 Shinjuku, Shinjuku-ku, Tokyo 160-0022; tel. 03-3354-0101), 11:00–20:30 and until 19:00 on the last day, with LIMITED advance items and a buyer-only bonus.</p><h4>Details</h4><p>Advance items used an illustration of Asuka and Mari in white plugsuits, arm in arm, also used on the new Epos Card design. Tied to the Epos Card launch campaign running until January 2022, they were sold in advance at EVA STORE LIMITED venues in Marui stores nationwide and Marui's online shop, then from January 2022 at EVANGELION STORE TOKYO-01 and EVANGELION STORE online. Items: clear file ¥440, postcard ¥220, acrylic stand ¥1,650, tapestry ¥1,650 and can badge ¥440, tax included. Venue bonus: one random original postcard (two designs, A Asuka and Rei, B Unit-01) per transaction of ¥1,000 or more tax included. Images were illustrative, quantities limited, specifications subject to change, and operations could change with infection spread.</p><h4>Related</h4><p>Details were in the EVANGELION STORE announcement: <a href=\"https://www.evastore2.jp/news-event/2021/11/24253/\">evastore2.jp</a>.</p>",
+   "<h4>概要</h4><p>EVANGELION STOREの期間限定店「EVA STORE LIMITED＠新宿マルイアネックス」は2021年12月2日（木）～12月12日（日）、新宿マルイアネックス1階カレンダリウム（〒160-0022 東京都新宿区新宿3-1-26、電話03-3354-0101）で11:00～20:30（最終日19:00まで）開催され、LIMITED先行商品と購入者限定特典が用意された。</p><h4>詳細</h4><p>先行商品は白いプラグスーツで腕を組むアスカ＆マリのイラスト（エポスカード新券面にも使用）を使用。2022年1月まで開催のエポスカード新券面デビューに合わせ、全国マルイ会場のEVA STORE LIMITEDとマルイのネット通販で先行販売され、2022年1月以降はEVANGELION STORE TOKYO-01とEVANGELION STORE（オンライン）でも販売された。クリアファイル440円、ポストカード220円、アクリルスタンド1,650円、タペストリー1,650円、缶バッジ440円（税込）。会場特典は会期中1,000円（税込）以上の購入で1会計につきオリジナルポストカード（全2種、特典Aはアスカとレイ、特典Bは初号機）をランダムで1枚進呈。画像はイメージ、数量限定、仕様変更や感染拡大による営業変更の可能性が案内された。</p><h4>関連情報</h4><p>詳細はEVANGELION STOREの告知：<a href=\"https://www.evastore2.jp/news-event/2021/11/24253/\">evastore2.jp</a>。</p>",
+   "<h4>개요</h4><p>EVANGELION STORE의 기간 한정 매장 'EVA STORE LIMITED@신주쿠 마루이 ANNEX'는 2021년 12월 2일(목)~12월 12일(일) 신주쿠 마루이 ANNEX 1층 Calendarium(우편번호 160-0022 도쿄도 신주쿠구 신주쿠 3-1-26, 전화 03-3354-0101)에서 11:00~20:30, 마지막 날은 19:00까지 운영됐으며 LIMITED 선행 상품과 구매자 한정 특전이 마련됐다.</p><h4>상세</h4><p>선행 상품은 흰색 플러그슈트를 입고 팔짱을 낀 아스카와 마리의 일러스트(에포스카드 새 카드 디자인에도 사용)를 사용했다. 2022년 1월까지 진행된 에포스카드 새 디자인 데뷔에 맞춰 전국 마루이 회장의 EVA STORE LIMITED와 마루이 온라인몰에서 선행 판매됐고, 2022년 1월부터는 EVANGELION STORE TOKYO-01과 EVANGELION STORE 온라인에서도 판매됐다. 클리어 파일 440엔, 엽서 220엔, 아크릴 스탠드 1,650엔, 태피스트리 1,650엔, 캔 배지 440엔(세금 포함). 회장 특전은 기간 중 1,000엔(세금 포함) 이상 구매 시 거래당 오리지널 엽서(전 2종, 특전 A 아스카와 레이, 특전 B 초호기) 1장을 무작위 증정했다. 이미지는 예시이며 수량 한정, 사양 변경과 감염 확산에 따른 영업 변경 가능성이 안내됐다.</p><h4>관련 정보</h4><p>자세한 내용은 EVANGELION STORE 공지: <a href=\"https://www.evastore2.jp/news-event/2021/11/24253/\">evastore2.jp</a>.</p>",
+   "<h4>Resumen</h4><p>La tienda temporal EVA STORE LIMITED de EVANGELION STORE en Shinjuku Marui Annex funcionó del jueves 2 al domingo 12 de diciembre de 2021 en Calendarium, planta 1 (3-1-26 Shinjuku, Shinjuku-ku, Tokio 160-0022; tel. 03-3354-0101), de 11:00 a 20:30 y hasta las 19:00 el último día, con artículos anticipados LIMITED y un obsequio para compradores.</p><h4>Detalles</h4><p>Los artículos anticipados usaban una ilustración de Asuka y Mari con trajes blancos, del brazo, también usada en el nuevo diseño de la Epos Card. Con motivo de la campaña de lanzamiento hasta enero de 2022, se vendieron antes en los EVA STORE LIMITED de tiendas Marui de todo Japón y en la tienda en línea de Marui, y desde enero de 2022 en EVANGELION STORE TOKYO-01 y EVANGELION STORE en línea. Carpeta transparente 440 yenes, postal 220, soporte acrílico 1.650, tapiz 1.650 y chapa 440, impuestos incluidos. Obsequio: una postal original aleatoria (dos diseños, A Asuka y Rei, B Unidad-01) por compra de 1.000 yenes o más. Imágenes ilustrativas, cantidades limitadas y posibles cambios de especificaciones u operación.</p><h4>Relacionado</h4><p>Detalles en el anuncio de EVANGELION STORE: <a href=\"https://www.evastore2.jp/news-event/2021/11/24253/\">evastore2.jp</a>.</p>",
+   "<h4>Aperçu</h4><p>La boutique éphémère EVA STORE LIMITED d'EVANGELION STORE au Shinjuku Marui Annex a fonctionné du jeudi 2 au dimanche 12 décembre 2021 au Calendarium, 1er étage (3-1-26 Shinjuku, Shinjuku-ku, Tokyo 160-0022 ; tél. 03-3354-0101), de 11h00 à 20h30 et jusqu'à 19h00 le dernier jour, avec des articles LIMITED en avant-première et un bonus réservé aux acheteurs.</p><h4>Détails</h4><p>Les articles en avant-première utilisaient une illustration d'Asuka et Mari en combinaisons blanches, bras dessus bras dessous, aussi utilisée pour le nouveau visuel de la carte Epos. En lien avec la campagne de lancement jusqu'en janvier 2022, ils ont été vendus en avant-première dans les EVA STORE LIMITED des magasins Marui du Japon et sur la boutique en ligne Marui, puis dès janvier 2022 à EVANGELION STORE TOKYO-01 et EVANGELION STORE en ligne. Pochette transparente 440 yens, carte postale 220, support acrylique 1 650, tapisserie 1 650 et badge 440, taxes incluses. Bonus : une carte postale originale aléatoire (deux modèles, A Asuka et Rei, B Unité-01) par achat de 1 000 yens ou plus. Images illustratives, quantités limitées, changements possibles.</p><h4>Liens</h4><p>Détails dans l'annonce EVANGELION STORE : <a href=\"https://www.evastore2.jp/news-event/2021/11/24253/\">evastore2.jp</a>.</p>"
   ],
   "d": [
-   "EVA STORE LIMITED於2021年12月2至12日在新宿丸井ANNEX 1樓Calendarium舉行，備有先行商品及購買者限定特典。",
-   "EVA STORE LIMITED於2021年12月2至12日喺新宿丸井ANNEX 1樓Calendarium舉行，備有先行商品及購買者限定特典。",
-   "EVA STORE LIMITED于2021年12月2至12日在新宿丸井ANNEX 1楼Calendarium举行，备有先行商品及购买者限定特典。",
-   "EVA STORE LIMITED was held 2–12 December 2021 at Shinjuku Marui Annex 1F Calendarium, with advance items and buyer bonuses.",
-   "EVA STORE LIMITEDが2021年12月2日から12日まで新宿マルイアネックス1階カレンダリウムで開催され、先行商品や購入者限定特典を用意。",
-   "EVA STORE LIMITED가 2021년 12월 2일부터 12일까지 신주쿠 마루이 아넥스 1층 캘런다리움에서 개최되어 선행 상품과 구매자 한정 특전을 마련했다.",
-   "EVA STORE LIMITED se celebró del 2 al 12 de diciembre de 2021 en Shinjuku Marui Annex, con artículos anticipados y bonificaciones.",
-   "EVA STORE LIMITED se tenait du 2 au 12 décembre 2021 au Shinjuku Marui Annex, avec articles en avant-première et bonus."
+   "EVA STORE LIMITED於2021年12月2日（星期四）至12日（星期日）在新宿丸井ANNEX 1樓Calendarium舉行，11:00–20:30（最後一天至19:00），先行發售明日香與真理白色駕駛服插圖商品，消費滿1,000日圓贈原創明信片。",
+   "EVA STORE LIMITED於2021年12月2日（星期四）至12日（星期日）在新宿丸井ANNEX 1樓Calendarium舉行，11:00–20:30（最後一天至19:00），先行發售明日香與真理白色駕駛服插圖商品，消費滿1,000日圓贈原創明信片。",
+   "EVA STORE LIMITED于2021年12月2日（星期四）至12日（星期日）在新宿丸井ANNEX 1楼Calendarium举行，11:00–20:30（最后一天至19:00），先行发售明日香与真理白色驾驶服插图商品，消费满1,000日圆赠原创明信片。",
+   "EVA STORE LIMITED ran Thursday 2 to Sunday 12 December 2021 at Calendarium, 1F Shinjuku Marui Annex, 11:00–20:30 (19:00 on the last day), with advance Asuka and Mari white plugsuit items and an original postcard for purchases of ¥1,000 or more.",
+   "EVA STORE LIMITEDは2021年12月2日（木）～12日（日）、新宿マルイアネックス1階カレンダリウムで11:00～20:30（最終日19:00まで）開催。白プラグスーツのアスカ＆マリ商品を先行販売し、1,000円以上購入でオリジナルポストカードを進呈した。",
+   "EVA STORE LIMITED는 2021년 12월 2일(목)~12일(일) 신주쿠 마루이 ANNEX 1층 Calendarium에서 11:00~20:30(마지막 날 19:00까지) 개최됐고, 아스카와 마리의 흰색 플러그슈트 상품을 선행 판매했으며 1,000엔 이상 구매 시 오리지널 엽서를 증정했다.",
+   "EVA STORE LIMITED se celebró del jueves 2 al domingo 12 de diciembre de 2021 en Calendarium, planta 1 de Shinjuku Marui Annex, de 11:00 a 20:30 (19:00 el último día), con artículos anticipados de Asuka y Mari con traje blanco y una postal original por compras de 1.000 yenes o más.",
+   "EVA STORE LIMITED s'est tenu du jeudi 2 au dimanche 12 décembre 2021 au Calendarium, 1er étage du Shinjuku Marui Annex, de 11h00 à 20h30 (19h00 le dernier jour), avec des articles Asuka et Mari en combinaison blanche en avant-première et une carte postale originale dès 1 000 yens d'achat."
   ],
   "p1": [
-   "日期／期間：2021-11-17",
-   "日期／期間：2021-11-17",
-   "日期／期间：2021-11-17",
-   "Date / Period: 2021-11-17",
-   "日付・期間：2021-11-17",
-   "날짜·기간：2021-11-17",
-   "Fecha / periodo: 2021-11-17",
-   "Date / période: 2021-11-17"
+   "舉行：2021-12-02至12-12，新宿丸井ANNEX 1樓",
+   "舉行：2021-12-02至12-12，新宿丸井ANNEX 1樓",
+   "举行：2021-12-02至12-12，新宿丸井ANNEX 1楼",
+   "Held: 2–12 Dec 2021, Shinjuku Marui Annex 1F",
+   "開催：2021-12-02～12-12、新宿マルイアネックス1階",
+   "개최: 2021-12-02~12-12, 신주쿠 마루이 ANNEX 1층",
+   "Celebración: 2–12 dic 2021, Shinjuku Marui Annex planta 1",
+   "Tenue : 2–12 déc. 2021, Shinjuku Marui Annex 1er étage"
+  ],
+  "p2": [
+   "營業：11:00–20:30（最後一天至19:00）",
+   "營業：11:00–20:30（最後一天至19:00）",
+   "营业：11:00–20:30（最后一天至19:00）",
+   "Hours: 11:00–20:30 (19:00 last day)",
+   "営業：11:00～20:30（最終日19:00まで）",
+   "영업: 11:00~20:30(마지막 날 19:00까지)",
+   "Horario: 11:00–20:30 (19:00 el último día)",
+   "Horaires : 11h00–20h30 (19h00 le dernier jour)"
+  ],
+  "gal1": [
+   "明日香與真理白色駕駛服透明文件夾正反面",
+   "明日香與真理白色駕駛服透明文件夾正反面",
+   "明日香与真理白色驾驶服透明文件夹正反面",
+   "Asuka and Mari white plugsuit clear file, front and back",
+   "アスカ＆マリ白プラグスーツのクリアファイル表裏",
+   "아스카와 마리 흰색 플러그슈트 클리어 파일 앞뒷면",
+   "Carpeta transparente de Asuka y Mari con traje blanco, anverso y reverso",
+   "Pochette transparente Asuka et Mari en combinaison blanche, recto et verso"
+  ],
+  "gal2": [
+   "明日香與真理白色駕駛服明信片正反面",
+   "明日香與真理白色駕駛服明信片正反面",
+   "明日香与真理白色驾驶服明信片正反面",
+   "Asuka and Mari white plugsuit postcard, front and back",
+   "アスカ＆マリ白プラグスーツのポストカード表裏",
+   "아스카와 마리 흰색 플러그슈트 엽서 앞뒷면",
+   "Postal de Asuka y Mari con traje blanco, anverso y reverso",
+   "Carte postale Asuka et Mari en combinaison blanche, recto et verso"
+  ],
+  "gal3": [
+   "明日香與真理白色駕駛服亞克力立牌",
+   "明日香與真理白色駕駛服亞克力立牌",
+   "明日香与真理白色驾驶服亚克力立牌",
+   "Asuka and Mari white plugsuit acrylic stand",
+   "アスカ＆マリ白プラグスーツのアクリルスタンド",
+   "아스카와 마리 흰색 플러그슈트 아크릴 스탠드",
+   "Soporte acrílico de Asuka y Mari con traje blanco",
+   "Support acrylique Asuka et Mari en combinaison blanche"
+  ],
+  "gal4": [
+   "明日香與真理白色駕駛服掛畫",
+   "明日香與真理白色駕駛服掛畫",
+   "明日香与真理白色驾驶服挂画",
+   "Asuka and Mari white plugsuit tapestry",
+   "アスカ＆マリ白プラグスーツのタペストリー",
+   "아스카와 마리 흰색 플러그슈트 태피스트리",
+   "Tapiz de Asuka y Mari con traje blanco",
+   "Tapisserie Asuka et Mari en combinaison blanche"
+  ],
+  "gal5": [
+   "明日香與真理白色駕駛服襟章",
+   "明日香與真理白色駕駛服襟章",
+   "明日香与真理白色驾驶服襟章",
+   "Asuka and Mari white plugsuit can badge",
+   "アスカ＆マリ白プラグスーツの缶バッジ",
+   "아스카와 마리 흰색 플러그슈트 캔 배지",
+   "Chapa de Asuka y Mari con traje blanco",
+   "Badge Asuka et Mari en combinaison blanche"
+  ],
+  "gal6": [
+   "會場特典A原創明信片，明日香與麗正反面",
+   "會場特典A原創明信片，明日香與麗正反面",
+   "会场特典A原创明信片，明日香与丽正反面",
+   "Venue bonus A original postcard, Asuka and Rei front and back",
+   "会場特典Aオリジナルポストカード、アスカとレイ表裏",
+   "회장 특전 A 오리지널 엽서, 아스카와 레이 앞뒷면",
+   "Postal original de obsequio A, Asuka y Rei anverso y reverso",
+   "Carte postale originale bonus A, Asuka et Rei recto et verso"
+  ],
+  "gal7": [
+   "會場特典B原創明信片，初號機正反面",
+   "會場特典B原創明信片，初號機正反面",
+   "会场特典B原创明信片，初号机正反面",
+   "Venue bonus B original postcard, Unit-01 front and back",
+   "会場特典Bオリジナルポストカード、初号機表裏",
+   "회장 특전 B 오리지널 엽서, 초호기 앞뒷면",
+   "Postal original de obsequio B, Unidad-01 anverso y reverso",
+   "Carte postale originale bonus B, Unité-01 recto et verso"
   ]
- }
+ },
+ "eventVenue": {
+  "name": "Shinjuku Marui Annex Calendarium 1F",
+  "streetAddress": "3-1-26 Shinjuku, Shinjuku-ku",
+  "addressLocality": "Tokyo",
+  "postalCode": "160-0022",
+  "addressCountry": "JP",
+  "organizer": {
+   "name": "EVANGELION STORE",
+   "url": "https://www.evastore2.jp/"
+  }
+ },
+ "related": [
+  "collab:t303"
+ ],
+ "images": [
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4a83f6b671acac0e7380e22bae862335.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8c052116efa93506e3a214fbcb5f9287.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bc39e5a9e248a118381fd39b03465415.webp",
+   "altKey": "gal3"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a23de699cfcf2356f59e0fc6736819a5.webp",
+   "altKey": "gal4"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b5f5ce39806013ef042462eaa70b2056.webp",
+   "altKey": "gal5"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b8bf7621a909871510a2397002b5824.webp",
+   "altKey": "gal6"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-72e3b497dee311ac8a991badba0b3293.webp",
+   "altKey": "gal7"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 8,
+  "detailsChecked": true,
+  "imagesOmitted": "sinjuku_OIOI_logo.jpg is the EVA STORE LIMITED venue logo only, not depicting items or venue; not counted (image-drop-evidence: raw article img list checked 2026-12-23, logo verified visually). og:image and header/eyecatch checked centrally 2026-12-23 in cached raw HTML (og:image 698fb3e0…, already counted)."
+ },
+ "updatedAt": "2026-12-23"
 }
