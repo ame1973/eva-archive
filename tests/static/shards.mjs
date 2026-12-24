@@ -186,11 +186,8 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
       'ci needs no Cloudflare secret (local data mode)',
     );
     const pagesYml = fs.readFileSync('.github/workflows/pages.yml', 'utf8');
-    /* TEMPORARY (2026-12-24): gate raised 950 -> 985 MB while the
-       remaining in-repo images move to the CDN shards; restore
-       '950000000' here together with pages.yml once slimming ends. */
     ok(
-      pagesYml.includes('985000000') &&
+      pagesYml.includes('950000000') &&
         pagesYml.includes('850000000') &&
         pagesYml.includes('cancel-in-progress: false') &&
         pagesYml.includes('timeout: 600000'),

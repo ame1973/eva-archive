@@ -195,11 +195,8 @@ jobs:
       # Measure the uncompressed Pages archive, including tar headers.
       # du -sb includes filesystem-dependent directory allocations for
       # tens of thousands of routes. Keep the 850/950 MB thresholds.
-      # TEMPORARY (2026-12-24): gate raised 950 -> 985 MB while the
-      # remaining in-repo images move to the CDN shards; the archive
-      # crossed 950 MB and deploys were blocked. Restore the 950 MB
-      # gate once the archive is well below it again. 985 MB is the
-      # transition ceiling (GitHub Pages hard limit 1 GB) — no higher.
+      # 2026-12-24: in-repo images moved to CDN shards (slimming
+      # batches 1-6); archive back well below the 950 MB gate.
       - name: Dist size report and gate
         env:
           DATA_BASE: ${{ steps.stage.outputs.data_base }}
@@ -239,8 +236,8 @@ jobs:
             echo "$breakdown"
           } >> "$GITHUB_STEP_SUMMARY"
           echo "$breakdown"
-          if [ "$bytes" -ge 985000000 ]; then
-            echo "::error::Pages archive is $bytes bytes, over the temporary 985 MB gate (GitHub Pages limit 1 GB; restore 950 MB after image slimming)"
+          if [ "$bytes" -ge 950000000 ]; then
+            echo "::error::Pages archive is $bytes bytes, over the 950 MB gate (GitHub Pages limit 1 GB)"
             exit 1
           elif [ "$bytes" -ge 850000000 ]; then
             echo "::warning::Pages archive is $bytes bytes, over the 850 MB warning line (GitHub Pages limit 1 GB)"
