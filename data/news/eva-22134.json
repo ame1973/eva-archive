@@ -158,16 +158,6 @@
    "소류 아스카 랑그레이 피규어 디테일(KADOKAWA 공식숍 이미지)",
    "Detalle de la figura de Asuka Soryu (imagen de la tienda oficial KADOKAWA)",
    "Détail de la figurine Asuka Soryu (image de la boutique officielle KADOKAWA)"
-  ],
-  "gal7": [
-   "惣流·明日香模型細節（KADOKAWA 官方商店圖）",
-   "惣流·明日香模型細節（KADOKAWA 官方商店圖片）",
-   "惣流·明日香模型细节（KADOKAWA 官方商店图片）",
-   "Asuka Soryu figure detail (KADOKAWA official store image)",
-   "惣流・アスカ・ラングレーフィギュアのディテール（KADOKAWA公式ショップ画像）",
-   "소류 아스카 랑그레이 피규어 디테일(KADOKAWA 공식숍 이미지)",
-   "Detalle de la figura de Asuka Soryu (imagen de la tienda oficial KADOKAWA)",
-   "Détail de la figurine Asuka Soryu (image de la boutique officielle KADOKAWA)"
   ]
  },
  "images": [
@@ -188,22 +178,18 @@
    "altKey": "gal4"
   },
   {
-   "src": "assets/images/img-c37ac0b45c.webp",
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bf2fb82c2a31f26fd11cd52fba008405.webp",
    "altKey": "gal5"
   },
   {
-   "src": "assets/images/img-bd32f38d7f.webp",
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8ebdf7313609db4dce7980b21a5d7055.webp",
    "altKey": "gal6"
-  },
-  {
-   "src": "assets/images/img-adf958976c.webp",
-   "altKey": "gal7"
   }
  ],
  "coverage": {
   "sourceImages": 1,
   "detailsChecked": true,
-  "imagesOmitted": "原文正文抽取 0 個 [Image] 標記、footnote 0 URL（2026-12-17 檢查），正文有「綾波レイ」「惣流・アスカ・ラングレー」兩處圖注位置待補 URL；站內已收主圖 1 張，另附 KADOKAWA 官方商店第一手補圖 7 張（不計入 sourceImages）"
+  "imagesOmitted": "原文正文抽取 0 個 [Image] 標記、footnote 0 URL（2026-12-17 檢查），正文有「綾波レイ」「惣流・アスカ・ラングレー」兩處圖注位置待補 URL；站內已收主圖 1 張，另附 KADOKAWA 官方商店第一手補圖 6 張（原 gal7 與 gal4 為同一圖檔重複，2026-12-24 瘦身切換時移除）（不計入 sourceImages）；image-drop-evidence: og:image + header + body 未重查，本次移除屬完全重複去重——gal7 舊檔與 gal4 位元組完全相同（sha256 09e5fdc6f92c41f42a31bfc3e1d6bb6c…，同一 CDN ID），validate 報 duplicate image，圖注與圖內容亦不符；2026-12-24 核實"
  },
  "updatedAt": "2026-12-19"
 }
