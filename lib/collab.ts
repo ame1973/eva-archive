@@ -216,7 +216,7 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
 /** Detail page: news detail design (see collabCardHtml). */
 function collabDetailHtml(r: CollabRecord): string {
   const out: string[] = [
-    `<article class="card newscard collabcard" data-collab-id="${esc(r.id)}" data-collabcat="${esc(r.category)}" data-region="${esc(r.regions.join(' '))}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}" data-i18n-share="im.${esc(r.id)}.s">`,
+    `<article class="card newscard collabcard" data-collab-id="${esc(r.id)}" data-collabcat="${esc(r.category)}" data-region="${esc(r.regions.join(' '))}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}">`,
   ];
   const cover = r.images[0];
   if (cover) {

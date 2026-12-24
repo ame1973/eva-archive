@@ -71,26 +71,49 @@ export function extract(card: Element, section: string): ShareData {
     clean(card.querySelector('h2')) ||
     clean(card.querySelector('.src')) ||
     'EVA ARCHIVE';
-  /* Excerpt is the record's summary field, stamped on the card
-     as data-share-excerpt in the page language at build time
-     (data-i18n-share, lib/localize.ts). Detail pages do not
-     render the summary, so scraping paragraphs here picked a
-     body detail paragraph instead (the longest one) — never
-     reintroduce that. Fallback, for cards with no summary
-     stamp, is the first substantive paragraph. */
-  const stamped = (
-    card.getAttribute('data-share-excerpt') ||
-    card.querySelector('[data-share-excerpt]')?.getAttribute('data-share-excerpt') ||
-    ''
-  )
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-  /* List cards render the summary visibly (news .newsbody,
-     collab .shortdesc) and carry no stamp, to keep list pages
-     lean; that paragraph is the summary. */
+  /* Excerpt is the record's summary field. Detail pages do not
+     render it in the body, so scraping paragraphs here picked
+     a body detail paragraph instead (the longest one) — never
+     reintroduce that. The summary already ships in the detail
+     page head at zero extra bytes: JSON-LD Article description
+     (news/collab/impact, exact summary) or the meta
+     description (other sections; collab prefixes label and
+     date, repeated-headline news prefixes the date — strip
+     those). Stamping it into every card instead pushed the
+     Pages archive over its 950 MB gate. List cards render the
+     summary visibly (news .newsbody, collab .shortdesc); that
+     paragraph is the summary there. Last fallback is the first
+     substantive paragraph, never the longest. */
+  const detailSummary = ((): string => {
+    if (!card.closest('.detailcard')) return '';
+    for (const script of document.querySelectorAll(
+      'script[type="application/ld+json"]',
+    )) {
+      try {
+        const graph = JSON.parse(script.textContent || '')['@graph'] ?? [];
+        const article = graph.find(
+          (node: { '@type'?: string }) => node['@type'] === 'Article',
+        );
+        if (article?.description) return String(article.description).trim();
+      } catch {
+        /* not JSON-LD we can use */
+      }
+    }
+    let meta =
+      document
+        .querySelector('meta[name="description"]')
+        ?.getAttribute('content')
+        ?.trim() || '';
+    if (section === 'collab') {
+      const parts = meta.split(' · ');
+      if (parts.length >= 3 && /\d{4}/.test(parts[1]))
+        meta = parts.slice(2).join(' · ');
+    }
+    return meta.replace(/^\d{4}-\d{2}-\d{2} · /, '');
+  })();
   const listSummary = clean(card.querySelector('p.newsbody, p.shortdesc'));
   const fallback =
+    detailSummary ||
     (listSummary && !listSummary.startsWith(title) ? listSummary : '') ||
     Array.from(card.querySelectorAll('p'))
       .filter(
@@ -105,10 +128,11 @@ export function extract(card: Element, section: string): ShareData {
       .map((p) => clean(p))
       .find((x) => x.length > 20 && !x.startsWith(title)) || '';
   const excerpt =
-    stamped ||
-    (fallback.length > 220
-      ? fallback.slice(0, 220).replace(/\s+\S*$/, '') + '…'
-      : fallback);
+    detailSummary || listSummary
+      ? fallback
+      : fallback.length > 220
+        ? fallback.slice(0, 220).replace(/\s+\S*$/, '') + '…'
+        : fallback;
   const img = card.querySelector('img');
   const quote =
     section === 'scenes'

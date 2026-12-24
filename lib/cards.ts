@@ -46,23 +46,9 @@ export function titleKey(view: CardView, card: ArchiveCard): string {
   return cardKey(view, card) + '.' + titleFields[view];
 }
 
-/* Summary field per view, mirroring the registry descs in
-   lib/details/registry.ts: the share card intro reads this
-   string (localised into data-share-excerpt at build time),
-   never a body paragraph. Impact synth cards have no .s;
-   their single .p paragraph is the summary. */
-const summaryFields = {
-  codex: 'desc', glossary: 'desc', games: 'body',
-  people: 'role', impact: 's', scenes: 'ctx',
-};
-
 function openingTag(view: CardView, card: ArchiveCard): string {
   const { id, group, person, variant, searchIdx } = card;
-  const field =
-    view === 'impact' && id.startsWith('syn') ? 'p' : summaryFields[view];
-  const share = ` data-i18n-share="${cardKey(view, card)}.${field}"`;
-  const attrs =
-    share + (searchIdx == null ? '>' : ` data-search-idx="${searchIdx}">`);
+  const attrs = searchIdx == null ? '>' : ` data-search-idx="${searchIdx}">`;
   switch (view) {
     case 'codex':
     case 'glossary':

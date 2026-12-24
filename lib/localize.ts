@@ -168,10 +168,6 @@ const ATTR_KEYS: [string, string][] = [
   ['data-i18n-alt', 'alt'],
   ['data-i18n-h', 'data-h'],
   ['data-copykey', 'data-copy'],
-  /* Share-card excerpt: the record's summary string, localised
-     into data-share-excerpt at build time so lib/share/data.ts
-     never scrapes body paragraphs for the card intro. */
-  ['data-i18n-share', 'data-share-excerpt'],
 ];
 
 /* Localise keyed attributes and point internal links at the same
@@ -201,11 +197,6 @@ function localizeAttributes(html: string, lang: Lang): string {
       next = attrRe.test(next)
         ? next.replace(attrRe, `${targetAttr}="${escAttr(plain)}"`)
         : next.replace(/\/?>$/, ` ${targetAttr}="${escAttr(plain)}"$&`);
-      /* The share key has done its job once localised; dropping
-         it keeps tens of thousands of detail pages leaner
-         (dist size gate). */
-      if (keyAttr === 'data-i18n-share')
-        next = next.replace(/\sdata-i18n-share="[^"]*"/, '');
     }
     /* Internal hrefs resolve to the current slug URL before the
        locale prefix is applied: record bodies still carry legacy
