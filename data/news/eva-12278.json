@@ -1,86 +1,212 @@
 {
- "id": "eva-12278",
- "publishedAt": "2021-01-18",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/12278",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-01-18"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士×貓咪大戰爭期間限定聯動活動舉行中，新增使徒扭蛋 Evangelion x The Battle Cats Limited Collaboration with New Angel Gacha エヴァンゲリオン×にゃんこ大戦争 期間限定コラボ、使徒ガチャ新登場|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/12278",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 1 月 18 日",
-   "2021 年 1 月 18 日",
-   "2021 年 1 月 18 日",
-   "18 Jan 2021",
-   "2021年1月18日",
-   "2021년 1월 18일",
-   "18 ene 2021",
-   "18 janv. 2021"
+  "id": "eva-12278",
+  "publishedAt": "2021-01-18",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-01-18",
+    "end": "2021-02-01"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/12278",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-01-18"
+    }
   ],
-  "t": [
-   "福音戰士×貓咪大戰爭期間限定聯動活動舉行中，新增使徒扭蛋",
-   "福音戰士×貓咪大戰爭期間限定聯動活動舉行中，新增使徒扭蛋",
-   "福音战士×猫咪大战争期间限定联动活动举行中，新增使徒扭蛋",
-   "Evangelion x The Battle Cats Limited Collaboration with New Angel Gacha",
-   "エヴァンゲリオン×にゃんこ大戦争 期間限定コラボ、使徒ガチャ新登場",
-   "에반게리온×냥코 대전쟁 기간 한정 컬래버레이션, 사도 가챠 신규 등장",
-   "Colaboración limitada Evangelion x The Battle Cats con nuevo gacha de Ángeles",
-   "Collaboration limitée Evangelion x The Battle Cats, nouveau gacha Anges"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "手機遊戲《貓咪大戰爭》福音戰士聯動活動於 1 月 18 日 11:00 至 2 月 1 日 10:59 舉行，新增可獲超激稀有使徒的聯動扭蛋第 2 彈。",
-   "手機遊戲《貓咪大戰爭》福音戰士聯動活動於 1 月 18 日 11:00 至 2 月 1 日 10:59 舉行，新增可獲超激稀有使徒嘅聯動扭蛋第 2 彈。",
-   "手机游戏《猫咪大战争》福音战士联动活动于 1 月 18 日 11:00 至 2 月 1 日 10:59 举行，新增可获超激稀有使徒的联动扭蛋第 2 弹。",
-   "The Battle Cats Evangelion collaboration ran from 11:00 on 18 January to 10:59 on 1 February, adding a second collaboration gacha with super-rare Angels.",
-   "スマホゲーム「にゃんこ大戦争」のエヴァンゲリオンコラボイベントが1月18日11時から2月1日10時59分まで開催され、超激レア・使徒が得られるコラボガチャ2ndが新登場した。",
-   "모바일 게임 「냥코 대전쟁」의 에반게리온 컬래버 이벤트가 1월 18일 11시부터 2월 1일 10시 59분까지 개최됐고 초격레어 사도를 얻을 수 있는 컬래버 가챠 2nd가 새로 등장했다.",
-   "La colaboración Evangelion de The Battle Cats duró del 18 de enero a las 11:00 al 1 de febrero a las 10:59, con un segundo gacha de colaboración con Ángeles superraros.",
-   "La collaboration Evangelion de The Battle Cats a duré du 18 janvier 11 h au 1er février 10 h 59, avec un deuxième gacha de collaboration aux Anges super rares."
+  "search": "エヴァンゲリオン にゃんこ大戦争 コラボガチャ2nd 使徒 ネコゲンドウ ちびカヲル ガマトト探検隊 PONOS Evangelion Battle Cats 貓咪大戰爭|cat.news",
+  "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-586dc8f82ab111f6d14eda8aeb0da6cd.webp",
+  "link": "https://www.eva-info.jp/12278",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 1 月 18 日",
+      "2021 年 1 月 18 日",
+      "2021 年 1 月 18 日",
+      "18 Jan 2021",
+      "2021年1月18日",
+      "2021년 1월 18일",
+      "18 ene 2021",
+      "18 janv. 2021"
+    ],
+    "t": [
+      "福音戰士×貓咪大戰爭期間限定聯動 2021 年 1 月 18 日至 2 月 1 日，新增使徒扭蛋",
+      "福音戰士×貓咪大戰爭期間限定聯動 2021 年 1 月 18 日至 2 月 1 日，新增使徒扭蛋",
+      "福音战士×猫咪大战争期间限定联动 2021 年 1 月 18 日至 2 月 1 日，新增使徒扭蛋",
+      "Evangelion x The Battle Cats Limited Collaboration 18 January–1 February 2021 with New Angel Gacha",
+      "「エヴァンゲリオン」×「にゃんこ大戦争」期間限定コラボ 2021年1月18日～2月1日、使徒ガチャ新登場",
+      "에반게리온×냥코 대전쟁 기간 한정 콜라보 2021년 1월 18일~2월 1일, 사도 가챠 등장",
+      "Colaboración limitada Evangelion x The Battle Cats, 18 de enero–1 de febrero de 2021, con nuevo gacha de Ángeles",
+      "Collaboration limitée Evangelion x The Battle Cats, 18 janvier–1er février 2021, nouveau gacha d'Anges"
+    ],
+    "short": [
+      "手機遊戲《貓咪大戰爭》福音戰士聯動於 2021 年 1 月 18 日 11:00 至 2 月 1 日 10:59 舉行，新增可獲超激稀有使徒等的「聯動扭蛋 2nd」，並有復刻關卡、登入印章與小薰派發。",
+      "手機遊戲《貓咪大戰爭》福音戰士聯動於 2021 年 1 月 18 日 11:00 至 2 月 1 日 10:59 舉行，新增可獲超激稀有使徒等的「聯動扭蛋 2nd」，並有復刻關卡、登入印章與小薰派發。",
+      "手机游戏《猫咪大战争》福音战士联动于 2021 年 1 月 18 日 11:00 至 2 月 1 日 10:59 举行，新增可获超激稀有使徒等的“联动扭蛋 2nd”，并有复刻关卡、登入印章与小薰派发。",
+      "The Battle Cats Evangelion collaboration ran 11:00 on 18 January to 10:59 on 1 February 2021, adding the Collaboration Gacha 2nd with super-rare Angels, returning stages, login stamps and a Chibi Kaworu giveaway.",
+      "スマホゲーム「にゃんこ大戦争」のエヴァンゲリオン コラボイベントが2021年1月18日11:00～2月1日10:59に開催され、超激レア・使徒などが当たる「コラボガチャ2nd」、復刻ステージ、ログインスタンプ、ちびカヲル配布が行われた。",
+      "모바일 게임 냥코 대전쟁 에반게리온 콜라보가 2021년 1월 18일 11:00~2월 1일 10:59에 열려 초격레어 사도 등을 얻을 수 있는 콜라보 가챠 2nd, 복각 스테이지, 로그인 스탬프, 꼬마 카오루 배포가 진행됐다.",
+      "La colaboración de Evangelion en The Battle Cats se celebró de las 11:00 del 18 de enero a las 10:59 del 1 de febrero de 2021, con el Gacha de Colaboración 2nd con Ángeles superraros, escenarios que regresan, sellos de acceso y regalo de Chibi Kaworu.",
+      "La collaboration Evangelion de The Battle Cats a eu lieu du 18 janvier 11h00 au 1er février 2021 10h59, avec le Gacha de collaboration 2nd aux Anges super-rares, stages de retour, tampons de connexion et don de Chibi Kaworu."
+    ],
+    "full": [
+      "<h4>概要</h4><p>迎來 8 周年的手機遊戲《貓咪大戰爭》（にゃんこ大戦争）福音戰士聯動活動，於 2021 年 1 月 18 日（星期一）11:00 至 2 月 1 日（星期一）10:59（預定）舉行。</p><h4>詳情</h4><p>聯動限定扭蛋除以往角色的「福音戰士聯動扭蛋」外，新增可獲使徒等限定角色的「福音戰士聯動扭蛋 2nd」。聯動限定關卡全部復刻並新增高難度新關卡，在遊戲中重現福音戰士故事。登入印章活動期間每日登入得 1 個印章，登入 5 日可獲聯動限定 EX 角色「貓碇源堂＆貓冬月」。「加瑪托托探險隊」出現可多獲道具的聯動限定區域。活動後半登入向全玩家派發限定 EX 角色「小薰」，派發經官方 Twitter 公布；以往活動已取得者不能再取得。1 月 18 日起電視廣告「新·貓咪福音戰士 副歌篇」播出，特設站公開網絡影片「新·貓咪福音戰士 啟動篇」。聯動期間全國 EVANGELION STORE 店舖、線上店及えゔぁ屋販售聯動商品；購買商品並下載官方應用「EVA-EXTRA」使用優惠券，每人贈 1 張聯動限定設計透明文件夾（圖片標示實施期間 2021 年 1 月 16 日至 31 日）。</p><h4>相關資訊</h4><p>《貓咪大戰爭》為塔防遊戲，支援 iOS／Android，2012 年 11 月 15 日（星期四）配信，基本免費、部分收費；PONOS 特設站另列類型為策略、支援日文／英文／韓文／繁體中文。</p>",
+      "<h4>概要</h4><p>迎來 8 周年的手機遊戲《貓咪大戰爭》（にゃんこ大戦争）福音戰士聯動活動，於 2021 年 1 月 18 日（星期一）11:00 至 2 月 1 日（星期一）10:59（預定）舉行。</p><h4>詳情</h4><p>聯動限定扭蛋除以往角色的「福音戰士聯動扭蛋」外，新增可獲使徒等限定角色的「福音戰士聯動扭蛋 2nd」。聯動限定關卡全部復刻並新增高難度新關卡，在遊戲中重現福音戰士故事。登入印章活動期間每日登入得 1 個印章，登入 5 日可獲聯動限定 EX 角色「貓碇源堂＆貓冬月」。「加瑪托托探險隊」出現可多獲道具的聯動限定區域。活動後半登入向全玩家派發限定 EX 角色「小薰」，派發經官方 Twitter 公布；以往活動已取得者不能再取得。1 月 18 日起電視廣告「新·貓咪福音戰士 副歌篇」播出，特設站公開網絡影片「新·貓咪福音戰士 啟動篇」。聯動期間全國 EVANGELION STORE 店舖、線上店及えゔぁ屋販售聯動商品；購買商品並下載官方應用「EVA-EXTRA」使用優惠券，每人贈 1 張聯動限定設計透明文件夾（圖片標示實施期間 2021 年 1 月 16 日至 31 日）。</p><h4>相關資訊</h4><p>《貓咪大戰爭》為塔防遊戲，支援 iOS／Android，2012 年 11 月 15 日（星期四）配信，基本免費、部分收費；PONOS 特設站另列類型為策略、支援日文／英文／韓文／繁體中文。</p>",
+      "<h4>概要</h4><p>迎来 8 周年的手机游戏《猫咪大战争》（にゃんこ大戦争）福音战士联动活动，于 2021 年 1 月 18 日（星期一）11:00 至 2 月 1 日（星期一）10:59（预定）举行。</p><h4>详情</h4><p>联动限定扭蛋除以往角色的“福音战士联动扭蛋”外，新增可获使徒等限定角色的“福音战士联动扭蛋 2nd”。联动限定关卡全部复刻并新增高难度新关卡，在游戏中重现福音战士故事。登入印章活动期间每日登入得 1 个印章，登入 5 日可获联动限定 EX 角色“猫碇源堂＆猫冬月”。“加玛托托探险队”出现可多获道具的联动限定区域。活动后半登入向全玩家派发限定 EX 角色“小薰”，派发经官方 Twitter 公布；以往活动已取得者不能再取得。1 月 18 日起电视广告“新·猫咪福音战士 副歌篇”播出，特设站公开网络影片“新·猫咪福音战士 启动篇”。联动期间全国 EVANGELION STORE 店舖、线上店及えゔぁ屋贩售联动商品；购买商品并下载官方应用“EVA-EXTRA”使用优惠券，每人赠 1 张联动限定设计透明文件夹（图片标示实施期间 2021 年 1 月 16 日至 31 日）。</p><h4>相关信息</h4><p>《猫咪大战争》为塔防游戏，支援 iOS／Android，2012 年 11 月 15 日（星期四）配信，基本免费、部分收费；PONOS 特设站另列类型为策略、支援日文／英文／韩文／繁体中文。</p>",
+      "<h4>Overview</h4><p>The Evangelion collaboration event in the smartphone game The Battle Cats, then marking its 8th anniversary, ran from 11:00 on Monday 18 January to 10:59 on Monday 1 February 2021 (planned).</p><h4>Details</h4><p>Alongside the returning Evangelion Collaboration Gacha, a new Evangelion Collaboration Gacha 2nd offered Angels and other limited characters. All previous collaboration stages returned with new high-difficulty stages recreating the Evangelion story in game. In the login stamp campaign, one stamp per daily login, five days of logins gave the collaboration-limited EX character Cat Gendo & Cat Fuyutsuki. A collaboration-limited area with more items appeared in the Gamatoto Expedition. Logging in during the second half gave all players the limited EX character Chibi Kaworu, announced via official Twitter; those who obtained it in earlier events could not obtain it again. From 18 January the TV commercial Shin Nyanko Evangelion Chorus version aired and the special site streamed the web video Shin Nyanko Evangelion Launch version. During the collaboration, goods were sold at EVANGELION STORE shops nationwide, the online store and Eva-ya; buying goods and using a coupon after downloading the official EVA-EXTRA app gave one collaboration clear file per person (image shows 16–31 January 2021).</p><h4>Related</h4><p>The Battle Cats is a tower-defence game for iOS/Android, released Thursday 15 November 2012, free with some paid items; the PONOS special site also lists the genre as strategy and languages Japanese, English, Korean and Traditional Chinese.</p>",
+      "<h4>概要</h4><p>8周年を迎えたスマートフォン向けゲームアプリ「にゃんこ大戦争」のエヴァンゲリオン コラボレーションイベントが、2021年1月18日（月）11:00～2月1日（月）10:59（予定）に開催された。</p><h4>詳細</h4><p>コラボ限定ガチャは前回までのキャラクターが排出する「エヴァンゲリオンコラボガチャ」に加え、使徒などの限定キャラが当たる「エヴァンゲリオンコラボガチャ2nd」が新たに登場。コラボ限定ステージは前回分がすべて復刻し、高難易度の新ステージも追加され、ゲーム内でエヴァンゲリオンの物語が再現された。ログインスタンプキャンペーンでは期間中毎日ログインで1日1個スタンプが貰え、5日間ログインでコラボ限定EXキャラクター「ネコゲンドウ＆ネコ冬月」を入手できた。「ガマトト探検隊」にはアイテムを多く獲得できるコラボ限定エリアが登場。イベント後半にログインすることで全プレイヤーに限定EXキャラ「ちびカヲル」が配布され、配布は公式Twitterで告知された。以前のイベントで入手済みの場合は再取得できなかった。1月18日（月）よりTVCM「シン・にゃんこゲリオン サビ篇」が放映され、特設サイトでWEB動画「シン・にゃんこゲリオン 始動篇」が公開された。コラボ期間中、全国のEVANGELION STORE店舗・オンラインストア・えゔぁ屋でコラボグッズが販売され、グッズ購入者が公式アプリ「EVA-EXTRA」をダウンロードしてクーポンを使用すると1人1枚コラボ限定デザインのクリアファイルが贈られた（画像表記は2021年1月16日～31日）。</p><h4>関連情報</h4><p>「にゃんこ大戦争」はタワーディフェンス、対応OSはiOS／Android、配信日は2012年11月15日（木）、基本無料（一部有料）。PONOS特設サイトではジャンルをストラテジー、対応言語を日本語・英語・韓国語・繁体字としている。</p>",
+      "<h4>개요</h4><p>8주년을 맞은 스마트폰 게임 냥코 대전쟁의 에반게리온 콜라보 이벤트가 2021년 1월 18일(월) 11:00~2월 1일(월) 10:59(예정)에 열렸다.</p><h4>상세</h4><p>콜라보 한정 가챠는 기존 캐릭터가 나오는 에반게리온 콜라보 가챠에 더해 사도 등 한정 캐릭터를 얻을 수 있는 에반게리온 콜라보 가챠 2nd가 새로 등장했다. 콜라보 한정 스테이지는 이전 분이 모두 복각하고 고난도 신규 스테이지도 추가돼 게임 안에서 에반게리온 이야기가 재현됐다. 로그인 스탬프 캠페인에서는 기간 중 매일 로그인하면 하루 1개 스탬프를 받고 5일 로그인으로 콜라보 한정 EX 캐릭터 고양이 겐도&고양이 후유츠키를 얻을 수 있었다. 가마토토 탐험대에는 아이템을 많이 얻을 수 있는 콜라보 한정 지역이 등장했다. 이벤트 후반 로그인으로 전 플레이어에게 한정 EX 캐릭터 꼬마 카오루가 배포됐고 배포는 공식 Twitter로 공지됐다. 이전 이벤트에서 이미 얻은 경우 다시 얻을 수 없었다. 1월 18일(월)부터 TV CM 신 냥코게리온 후렴편이 방영됐고 특설 사이트에서 웹 영상 신 냥코게리온 시동편이 공개됐다. 콜라보 기간 중 전국 EVANGELION STORE 점포·온라인 스토어·에바야에서 콜라보 상품이 판매됐고, 상품 구매자가 공식 앱 EVA-EXTRA를 다운로드해 쿠폰을 사용하면 1인 1장 콜라보 한정 디자인 클리어 파일이 증정됐다(이미지 표기는 2021년 1월 16일~31일).</p><h4>관련 정보</h4><p>냥코 대전쟁은 타워 디펜스, 대응 OS는 iOS/Android, 배포일은 2012년 11월 15일(목), 기본 무료(일부 유료). PONOS 특설 사이트에서는 장르를 전략, 대응 언어를 일본어·영어·한국어·번체자로 표기한다.</p>",
+      "<h4>Resumen</h4><p>El evento de colaboración de Evangelion en el juego para móviles The Battle Cats, que cumplía su 8.º aniversario, se celebró de las 11:00 del lunes 18 de enero a las 10:59 del lunes 1 de febrero de 2021 (previsto).</p><h4>Detalles</h4><p>Junto al Gacha de Colaboración Evangelion que regresaba, un nuevo Gacha de Colaboración Evangelion 2nd ofrecía Ángeles y otros personajes limitados. Todos los escenarios de colaboraciones anteriores regresaron con nuevos escenarios de alta dificultad que recrean la historia de Evangelion en el juego. En la campaña de sellos, un sello por acceso diario y cinco días daban el personaje EX limitado Cat Gendo & Cat Fuyutsuki. Apareció un área limitada de colaboración con más objetos en la Expedición Gamatoto. Acceder en la segunda mitad daba a todos los jugadores el personaje EX limitado Chibi Kaworu, anunciado por Twitter oficial; quienes ya lo tenían de eventos anteriores no podían obtenerlo de nuevo. Desde el 18 de enero se emitió el anuncio de TV Shin Nyanko Evangelion versión estribillo y el sitio especial publicó el vídeo web Shin Nyanko Evangelion versión lanzamiento. Durante la colaboración se vendieron productos en tiendas EVANGELION STORE de todo el país, la tienda en línea y Eva-ya; comprar y usar un cupón tras descargar la app oficial EVA-EXTRA daba una carpeta transparente de colaboración por persona (la imagen indica 16–31 de enero de 2021).</p><h4>Relacionado</h4><p>The Battle Cats es un juego de defensa de torres para iOS/Android, lanzado el jueves 15 de noviembre de 2012, gratis con algunos artículos de pago; el sitio especial de PONOS también indica género estrategia e idiomas japonés, inglés, coreano y chino tradicional.</p>",
+      "<h4>Aperçu</h4><p>L'événement de collaboration Evangelion dans le jeu mobile The Battle Cats, alors à son 8e anniversaire, a eu lieu du lundi 18 janvier 11h00 au lundi 1er février 2021 10h59 (prévu).</p><h4>Détails</h4><p>À côté du Gacha de collaboration Evangelion de retour, un nouveau Gacha de collaboration Evangelion 2nd proposait des Anges et d'autres personnages limités. Tous les stages des collaborations précédentes sont revenus avec de nouveaux stages à haute difficulté recréant l'histoire d'Evangelion en jeu. Dans la campagne de tampons, un tampon par connexion quotidienne et cinq jours donnaient le personnage EX limité Cat Gendo & Cat Fuyutsuki. Une zone limitée de collaboration avec plus d'objets est apparue dans l'Expédition Gamatoto. Se connecter durant la seconde moitié donnait à tous les joueurs le personnage EX limité Chibi Kaworu, annoncé sur Twitter officiel ; ceux l'ayant déjà obtenu ne pouvaient pas le reprendre. Dès le 18 janvier, le spot TV Shin Nyanko Evangelion version refrain a été diffusé et le site spécial a publié la vidéo web Shin Nyanko Evangelion version lancement. Pendant la collaboration, des produits étaient vendus dans les boutiques EVANGELION STORE du pays, la boutique en ligne et Eva-ya ; acheter et utiliser un coupon après avoir téléchargé l'app officielle EVA-EXTRA donnait un clear file de collaboration par personne (image : 16–31 janvier 2021).</p><h4>Liens</h4><p>The Battle Cats est un jeu de tower defense iOS/Android, sorti le jeudi 15 novembre 2012, gratuit avec achats intégrés ; le site spécial PONOS indique aussi genre stratégie et langues japonais, anglais, coréen et chinois traditionnel.</p>"
+    ],
+    "d": [
+      "手機遊戲《貓咪大戰爭》福音戰士聯動於 2021 年 1 月 18 日 11:00 至 2 月 1 日 10:59 舉行，新增可獲超激稀有使徒等的「聯動扭蛋 2nd」，並有復刻關卡、登入印章與小薰派發。",
+      "手機遊戲《貓咪大戰爭》福音戰士聯動於 2021 年 1 月 18 日 11:00 至 2 月 1 日 10:59 舉行，新增可獲超激稀有使徒等的「聯動扭蛋 2nd」，並有復刻關卡、登入印章與小薰派發。",
+      "手机游戏《猫咪大战争》福音战士联动于 2021 年 1 月 18 日 11:00 至 2 月 1 日 10:59 举行，新增可获超激稀有使徒等的“联动扭蛋 2nd”，并有复刻关卡、登入印章与小薰派发。",
+      "The Battle Cats Evangelion collaboration ran 11:00 on 18 January to 10:59 on 1 February 2021, adding the Collaboration Gacha 2nd with super-rare Angels, returning stages, login stamps and a Chibi Kaworu giveaway.",
+      "スマホゲーム「にゃんこ大戦争」のエヴァンゲリオン コラボイベントが2021年1月18日11:00～2月1日10:59に開催され、超激レア・使徒などが当たる「コラボガチャ2nd」、復刻ステージ、ログインスタンプ、ちびカヲル配布が行われた。",
+      "모바일 게임 냥코 대전쟁 에반게리온 콜라보가 2021년 1월 18일 11:00~2월 1일 10:59에 열려 초격레어 사도 등을 얻을 수 있는 콜라보 가챠 2nd, 복각 스테이지, 로그인 스탬프, 꼬마 카오루 배포가 진행됐다.",
+      "La colaboración de Evangelion en The Battle Cats se celebró de las 11:00 del 18 de enero a las 10:59 del 1 de febrero de 2021, con el Gacha de Colaboración 2nd con Ángeles superraros, escenarios que regresan, sellos de acceso y regalo de Chibi Kaworu.",
+      "La collaboration Evangelion de The Battle Cats a eu lieu du 18 janvier 11h00 au 1er février 2021 10h59, avec le Gacha de collaboration 2nd aux Anges super-rares, stages de retour, tampons de connexion et don de Chibi Kaworu."
+    ],
+    "p1": [
+      "期間：2021-01-18 11:00 至 2021-02-01 10:59",
+      "期間：2021-01-18 11:00 至 2021-02-01 10:59",
+      "期间：2021-01-18 11:00 至 2021-02-01 10:59",
+      "Period: 2021-01-18 11:00 to 2021-02-01 10:59",
+      "期間：2021-01-18 11:00～2021-02-01 10:59",
+      "기간: 2021-01-18 11:00~2021-02-01 10:59",
+      "Periodo: 2021-01-18 11:00 a 2021-02-01 10:59",
+      "Période : 2021-01-18 11h00 au 2021-02-01 10h59"
+    ],
+    "gal1": [
+      "兩種聯動扭蛋角色一覽，含使徒",
+      "兩種聯動扭蛋角色一覽，含使徒",
+      "两种联动扭蛋角色一览，含使徒",
+      "Both collaboration gacha character line-ups including Angels",
+      "コラボガチャ2種のキャラクター一覧、使徒含む",
+      "콜라보 가챠 2종 캐릭터 일람, 사도 포함",
+      "Listas de personajes de ambos gachas de colaboración, con Ángeles",
+      "Listes des personnages des deux gachas de collaboration, Anges inclus"
+    ],
+    "gal2": [
+      "聯動限定關卡一覽直式圖",
+      "聯動限定關卡一覽直式圖",
+      "联动限定关卡一览直式图",
+      "Collaboration limited stages vertical chart",
+      "コラボ限定ステージ一覧の縦長図",
+      "콜라보 한정 스테이지 일람 세로 이미지",
+      "Gráfico vertical de escenarios limitados de colaboración",
+      "Graphique vertical des stages limités de collaboration"
+    ],
+    "gal3": [
+      "登入印章活動與貓碇源堂＆貓冬月",
+      "登入印章活動與貓碇源堂＆貓冬月",
+      "登入印章活动与猫碇源堂＆猫冬月",
+      "Login stamp campaign with Cat Gendo and Cat Fuyutsuki",
+      "ログインスタンプキャンペーンとネコゲンドウ＆ネコ冬月",
+      "로그인 스탬프 캠페인과 고양이 겐도&고양이 후유츠키",
+      "Campaña de sellos con Cat Gendo y Cat Fuyutsuki",
+      "Campagne de tampons avec Cat Gendo et Cat Fuyutsuki"
+    ],
+    "gal4": [
+      "加瑪托托探險隊聯動限定區域宣傳圖",
+      "加瑪托托探險隊聯動限定區域宣傳圖",
+      "加玛托托探险队联动限定区域宣传图",
+      "Gamatoto Expedition collaboration area banner",
+      "ガマトト探検隊コラボ限定エリア告知図",
+      "가마토토 탐험대 콜라보 한정 지역 안내 이미지",
+      "Banner del área de colaboración de la Expedición Gamatoto",
+      "Bannière de la zone de collaboration de l'Expédition Gamatoto"
+    ],
+    "gal5": [
+      "全員派發限定 EX 角色小薰宣傳圖",
+      "全員派發限定 EX 角色小薰宣傳圖",
+      "全员派发限定 EX 角色小薰宣传图",
+      "Chibi Kaworu giveaway to all players visual",
+      "限定EXキャラちびカヲル全員配布告知図",
+      "한정 EX 캐릭터 꼬마 카오루 전원 배포 안내 이미지",
+      "Imagen del regalo de Chibi Kaworu para todos",
+      "Visuel du don de Chibi Kaworu à tous"
+    ],
+    "gal6": [
+      "廣告截圖：初號機與貓咪",
+      "廣告截圖：初號機與貓咪",
+      "广告截图：初号机与猫咪",
+      "Commercial still: Unit-01 and a cat",
+      "CMカット：初号機とにゃんこ",
+      "CM 컷: 초호기와 고양이",
+      "Fotograma del anuncio: Unidad-01 y un gato",
+      "Image du spot : Unité-01 et un chat"
+    ],
+    "gal7": [
+      "廣告截圖：戴初號機頭盔的貓咪",
+      "廣告截圖：戴初號機頭盔的貓咪",
+      "广告截图：戴初号机头盔的猫咪",
+      "Commercial still: cat wearing Unit-01 helmet",
+      "CMカット：初号機ヘルメットのにゃんこ",
+      "CM 컷: 초호기 헬멧을 쓴 고양이",
+      "Fotograma del anuncio: gato con casco de Unidad-01",
+      "Image du spot : chat au casque d'Unité-01"
+    ],
+    "gal8": [
+      "EVA-EXTRA 優惠券贈聯動透明文件夾，2021 年 1 月 16 日至 31 日",
+      "EVA-EXTRA 優惠券贈聯動透明文件夾，2021 年 1 月 16 日至 31 日",
+      "EVA-EXTRA 优惠券赠联动透明文件夹，2021 年 1 月 16 日至 31 日",
+      "EVA-EXTRA coupon clear file gift, 16–31 January 2021",
+      "EVA-EXTRAクーポンでクリアファイル贈呈、2021年1月16日～31日",
+      "EVA-EXTRA 쿠폰 클리어 파일 증정, 2021년 1월 16일~31일",
+      "Carpeta transparente con cupón EVA-EXTRA, 16–31 de enero de 2021",
+      "Clear file avec coupon EVA-EXTRA, 16–31 janvier 2021"
+    ]
+  },
+  "related": [
+    "collab:t293",
+    "news:battle-cats-evangelion-english-20210301",
+    "news:eva-12509"
   ],
-  "full": [
-   "<h4>概要</h4><p>手機遊戲《貓咪大戰爭》福音戰士聯動活動於 1 月 18 日 11:00 至 2 月 1 日 10:59 舉行，新增可獲超激稀有使徒的聯動扭蛋第 2 彈。</p><h4>詳情</h4><p>聯動關卡復刻並新增高難度關卡，登入 5 日可獲 EX 角色「貓碇源堂＆貓冬月」，後半派發「小薰」，另有電視廣告與聯動商品。</p>",
-   "<h4>概要</h4><p>手機遊戲《貓咪大戰爭》福音戰士聯動活動於 1 月 18 日 11:00 至 2 月 1 日 10:59 舉行，新增可獲超激稀有使徒嘅聯動扭蛋第 2 彈。</p><h4>詳情</h4><p>聯動關卡復刻並新增高難度關卡，登入 5 日可獲 EX 角色「貓碇源堂＆貓冬月」，後半派發「小薰」，另有電視廣告同聯動商品。</p>",
-   "<h4>概要</h4><p>手机游戏《猫咪大战争》福音战士联动活动于 1 月 18 日 11:00 至 2 月 1 日 10:59 举行，新增可获超激稀有使徒的联动扭蛋第 2 弹。</p><h4>详情</h4><p>联动关卡复刻并新增高难度关卡，登入 5 日可获 EX 角色“猫碇源堂＆猫冬月”，后半派发“小薰”，另有电视广告与联动商品。</p>",
-   "<h4>Overview</h4><p>The Battle Cats Evangelion collaboration ran from 11:00 on 18 January to 10:59 on 1 February, adding a second collaboration gacha with super-rare Angels.</p><h4>Details</h4><p>Collaboration stages returned with new high-difficulty stages, five login days gave EX character Cat Gendo & Cat Fuyutsuki, Chibi Kaworu was distributed later, with a TV commercial and goods.</p>",
-   "<h4>概要</h4><p>スマホゲーム「にゃんこ大戦争」のエヴァンゲリオンコラボイベントが1月18日11時から2月1日10時59分まで開催され、超激レア・使徒が得られるコラボガチャ2ndが新登場した。</p><h4>詳細</h4><p>コラボ限定ステージが復刻し高難易度の新ステージも登場、5日間ログインでEXキャラ「ネコゲンドウ&ネコ冬月」、後半に「ちびカヲル」配布、TVCMやコラボグッズもあった。</p>",
-   "<h4>개요</h4><p>모바일 게임 「냥코 대전쟁」의 에반게리온 컬래버 이벤트가 1월 18일 11시부터 2월 1일 10시 59분까지 개최됐고 초격레어 사도를 얻을 수 있는 컬래버 가챠 2nd가 새로 등장했다.</p><h4>상세</h4><p>컬래버 한정 스테이지가 복각되고 고난도 신규 스테이지도 등장, 5일 로그인으로 EX 캐릭터 「네코 겐도&네코 후유츠키」, 후반에 「치비 카오루」 배포, TV CM과 컬래버 굿즈도 있었다.</p>",
-   "<h4>Resumen</h4><p>La colaboración Evangelion de The Battle Cats duró del 18 de enero a las 11:00 al 1 de febrero a las 10:59, con un segundo gacha de colaboración con Ángeles superraros.</p><h4>Detalles</h4><p>Volvieron los niveles de colaboración con nuevos de alta dificultad, cinco días de acceso daban al EX Cat Gendo & Cat Fuyutsuki, luego se repartió Chibi Kaworu, con anuncio de TV y productos.</p>",
-   "<h4>Aperçu</h4><p>La collaboration Evangelion de The Battle Cats a duré du 18 janvier 11 h au 1er février 10 h 59, avec un deuxième gacha de collaboration aux Anges super rares.</p><h4>Détails</h4><p>Retour des niveaux de collaboration et nouveaux niveaux difficiles, cinq jours de connexion donnaient l'EX Cat Gendo & Cat Fuyutsuki, Chibi Kaworu distribué ensuite, avec spot TV et produits.</p>"
+  "images": [
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2e8d0ede01c64e90adff24fa0123b38.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2fc7fabd28d101921c4c47d0c46c9d19.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e1c70e60053225876c4c3aa5df2f6ced.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-de69c6c4e8eca81bbb04f7e479857269.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7b52fd3bbed3e9948399564f57899413.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f26804fd7f5a612fef20fdc260d70c4d.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-737b20c23799fa181af78d22c3f35988.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d4b56d1cbbeac368018301a7f749424b.webp",
+      "altKey": "gal8"
+    }
   ],
-  "d": [
-   "手機遊戲《貓咪大戰爭》福音戰士聯動活動於 1 月 18 日 11:00 至 2 月 1 日 10:59 舉行，新增可獲超激稀有使徒的聯動扭蛋第 2 彈。",
-   "手機遊戲《貓咪大戰爭》福音戰士聯動活動於 1 月 18 日 11:00 至 2 月 1 日 10:59 舉行，新增可獲超激稀有使徒嘅聯動扭蛋第 2 彈。",
-   "手机游戏《猫咪大战争》福音战士联动活动于 1 月 18 日 11:00 至 2 月 1 日 10:59 举行，新增可获超激稀有使徒的联动扭蛋第 2 弹。",
-   "The Battle Cats Evangelion collaboration ran from 11:00 on 18 January to 10:59 on 1 February, adding a second collaboration gacha with super-rare Angels.",
-   "スマホゲーム「にゃんこ大戦争」のエヴァンゲリオンコラボイベントが1月18日11時から2月1日10時59分まで開催され、超激レア・使徒が得られるコラボガチャ2ndが新登場した。",
-   "모바일 게임 「냥코 대전쟁」의 에반게리온 컬래버 이벤트가 1월 18일 11시부터 2월 1일 10시 59분까지 개최됐고 초격레어 사도를 얻을 수 있는 컬래버 가챠 2nd가 새로 등장했다.",
-   "La colaboración Evangelion de The Battle Cats duró del 18 de enero a las 11:00 al 1 de febrero a las 10:59, con un segundo gacha de colaboración con Ángeles superraros.",
-   "La collaboration Evangelion de The Battle Cats a duré du 18 janvier 11 h au 1er février 10 h 59, avec un deuxième gacha de collaboration aux Anges super rares."
-  ],
-  "p1": [
-   "日期／期間：2021-01-18",
-   "日期／期間：2021-01-18",
-   "日期／期间：2021-01-18",
-   "Date / Period: 2021-01-18",
-   "日付・期間：2021-01-18",
-   "날짜·기간：2021-01-18",
-   "Fecha / periodo: 2021-01-18",
-   "Date / période: 2021-01-18"
-  ]
- },
- "related": [
-  "news:battle-cats-evangelion-english-20210301"
- ]
+  "coverage": {
+    "sourceImages": 9,
+    "detailsChecked": true,
+    "imagesOmitted": "Raw HTML checked 2026-12-24: header/og plus 8 body images = 9 distinct; no background-image; filename numbers (03/05/07/08) have no other referenced files in raw HTML upload list; ranking/related excluded."
+  },
+  "updatedAt": "2026-12-24",
+  "releaseAt": null
 }

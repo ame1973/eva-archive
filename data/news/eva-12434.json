@@ -1,83 +1,331 @@
 {
- "id": "eva-12434",
- "publishedAt": "2021-01-21",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/12434",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-01-21"
-  }
- ],
- "category": "event",
- "regions": [
-  "global"
- ],
- "search": "《崩壞3rd》×福音戰士首次聯動 1 月 21 日起舉行 Honkai Impact 3rd x Evangelion First Collaboration from 21 January 崩壊3rd×エヴァンゲリオン 初コラボ開催|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/12434",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 1 月 21 日",
-   "2021 年 1 月 21 日",
-   "2021 年 1 月 21 日",
-   "21 Jan 2021",
-   "2021年1月21日",
-   "2021년 1월 21일",
-   "21 ene 2021",
-   "21 janv. 2021"
+  "id": "eva-12434",
+  "publishedAt": "2021-01-21",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-01-21",
+    "end": "2021-02-20"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/12434",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-01-21"
+    }
   ],
-  "t": [
-   "《崩壞3rd》×福音戰士首次聯動 1 月 21 日起舉行",
-   "《崩壞3rd》×福音戰士首次聯動 1 月 21 日起舉行",
-   "《崩坏3rd》×福音战士首次联动 1 月 21 日起举行",
-   "Honkai Impact 3rd x Evangelion First Collaboration from 21 January",
-   "崩壊3rd×エヴァンゲリオン 初コラボ開催",
-   "붕괴3rd×에반게리온 첫 컬래버레이션 개최",
-   "Primera colaboración Honkai Impact 3rd x Evangelion desde el 21 de enero",
-   "Première collaboration Honkai Impact 3rd x Evangelion dès le 21 janvier"
+  "category": "event",
+  "regions": [
+    "global"
   ],
-  "short": [
-   "全球下載突破 1 億的動作遊戲《崩壞3rd》與福音戰士的首次聯動，於 1 月 21 日至 2 月 20 日舉行。",
-   "全球下載突破 1 億嘅動作遊戲《崩壞3rd》同福音戰士嘅首次聯動，於 1 月 21 日至 2 月 20 日舉行。",
-   "全球下载突破 1 亿的动作游戏《崩坏3rd》与福音战士的首次联动，于 1 月 21 日至 2 月 20 日举行。",
-   "Action game Honkai Impact 3rd, with over 100 million downloads worldwide, held its first Evangelion collaboration from 21 January to 20 February.",
-   "全世界で1億ダウンロードを突破したアクションゲーム「崩壊3rd」とエヴァンゲリオンの初コラボが、1月21日から2月20日まで開催された。",
-   "전 세계 1억 다운로드를 돌파한 액션 게임 「붕괴3rd」와 에반게리온의 첫 컬래버레이션이 1월 21일부터 2월 20일까지 개최됐다.",
-   "El juego de acción Honkai Impact 3rd, con más de 100 millones de descargas, celebró su primera colaboración Evangelion del 21 de enero al 20 de febrero.",
-   "Le jeu d'action Honkai Impact 3rd, plus de 100 millions de téléchargements, a tenu sa première collaboration Evangelion du 21 janvier au 20 février."
+  "search": "崩壊3rd 崩壞3rd Honkai Impact 3rd miHoYo 明日香 アスカ Asuka 宮村優子 Yuko Miyamura 彼方より 聖痕 ロンギヌスの槍 朗基努斯之槍 @houkai3rd |cat.news",
+  "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5571338b0a2a840238004228e9487ec0.webp",
+  "link": "https://www.eva-info.jp/12434",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 1 月 21 日",
+      "2021 年 1 月 21 日",
+      "2021 年 1 月 21 日",
+      "21 Jan 2021",
+      "2021年1月21日",
+      "2021년 1월 21일",
+      "21 ene 2021",
+      "21 janv. 2021"
+    ],
+    "t": [
+      "《崩壞3rd》×福音戰士首次聯動 2021 年 1 月 21 日至 2 月 20 日舉行",
+      "《崩壞3rd》×福音戰士首次聯動 2021 年 1 月 21 日至 2 月 20 日舉行",
+      "《崩坏3rd》×福音战士首次联动 2021 年 1 月 21 日至 2 月 20 日举行",
+      "Honkai Impact 3rd x Evangelion First Collaboration, 21 January - 20 February 2021",
+      "崩壊3rd×エヴァンゲリオン初コラボ、2021年1月21日～2月20日開催",
+      "붕괴3rd×에반게리온 첫 컬래버레이션, 2021년 1월 21일~2월 20일 개최",
+      "Primera colaboración Honkai Impact 3rd x Evangelion, 21 enero - 20 febrero 2021",
+      "Première collaboration Honkai Impact 3rd x Evangelion, 21 janvier - 20 février 2021"
+    ],
+    "short": [
+      "miHoYo 動作遊戲《崩壞3rd》四周年首次聯動福音戰士，2021 年 1 月 21 日至 2 月 20 日舉行，明日香以限定可玩角色登場。",
+      "miHoYo 動作遊戲《崩壞3rd》四周年首次聯動福音戰士，2021 年 1 月 21 日至 2 月 20 日舉行，明日香以限定可玩角色登場。",
+      "miHoYo 动作游戏《崩坏3rd》四周年首次联动福音战士，2021 年 1 月 21 日至 2 月 20 日举行，明日香以限定可玩角色登场。",
+      "miHoYo action game Honkai Impact 3rd held its first collaboration, with Evangelion, for its fourth anniversary from 21 January to 20 February 2021, with Asuka as a limited playable character.",
+      "miHoYoのアクションゲーム「崩壊3rd」が4周年記念の初コラボとしてエヴァンゲリオンと2021年1月21日から2月20日までコラボし、アスカが限定プレイアブルキャラクターで登場した。",
+      "miHoYo 액션 게임 「붕괴3rd」가 4주년 기념 첫 컬래버레이션으로 에반게리온과 2021년 1월 21일부터 2월 20일까지 컬래버했고 아스카가 한정 플레이어블 캐릭터로 등장했다.",
+      "El juego de acción de miHoYo Honkai Impact 3rd celebró su primera colaboración, con Evangelion, por su cuarto aniversario del 21 de enero al 20 de febrero de 2021, con Asuka como personaje jugable limitado.",
+      "Le jeu d'action de miHoYo Honkai Impact 3rd a tenu sa première collaboration, avec Evangelion, pour son quatrième anniversaire du 21 janvier au 20 février 2021, Asuka en personnage jouable limité."
+    ],
+    "full": [
+      "<h4>概要</h4><p>《原神》開發商 miHoYo 的次世代動作遊戲《崩壞3rd》（全球下載突破 1 億）與福音戰士的首次聯動——亦為該作四周年紀念的首次聯動——於 2021 年 1 月 21 日（星期四）至 2 月 20 日（星期六）舉行，並公開聯動 PV。明日香以聯動限定可玩角色登場，有《崩壞3rd》原創服裝與明日香駕駛服兩種造型；聲優宮村優子新錄《崩壞3rd》原創台詞及《福音戰士新劇場版》名台詞。</p><h4>詳情</h4><p>聯動限定活動「彼方より」講述使徒襲來危機迫近長空市，異世界少女在此甦醒；第 4、第 6、第 8 使徒在《崩壞3rd》世界登場。聯動限定道具包括聖痕（裝備道具，圖示「適格者」套裝明日香、麗、真理款）、武器（圖示朗基努斯之槍）與服裝（圖示天穹遊俠專用、理之律者專用兩款及「紅蓮之獸」），活動獎勵圖示包括美里。</p><h4>相關資訊</h4><p>聯動紀念活動至 2021 年 2 月 15 日（星期一）止：追蹤《崩壞3rd》官方 Twitter 帳號（@houkai3rd）並轉發活動推文即可參加，即時得知結果，結果以回覆送達；獎品包括福音戰士商品與 5,000 日圓 Amazon 禮品券。《崩壞3rd》為智能手機與平板用 3D 動作遊戲，支援 iOS 與 Android，基本免費、部分應用內課金，經 App Store 與 Google Play 下載。</p>",
+      "<h4>概要</h4><p>《原神》開發商 miHoYo 的次世代動作遊戲《崩壞3rd》（全球下載突破 1 億）與福音戰士的首次聯動——亦為該作四周年紀念的首次聯動——於 2021 年 1 月 21 日（星期四）至 2 月 20 日（星期六）舉行，並公開聯動 PV。明日香以聯動限定可玩角色登場，有《崩壞3rd》原創服裝與明日香駕駛服兩種造型；聲優宮村優子新錄《崩壞3rd》原創台詞及《福音戰士新劇場版》名台詞。</p><h4>詳情</h4><p>聯動限定活動「彼方より」講述使徒襲來危機迫近長空市，異世界少女在此甦醒；第 4、第 6、第 8 使徒在《崩壞3rd》世界登場。聯動限定道具包括聖痕（裝備道具，圖示「適格者」套裝明日香、麗、真理款）、武器（圖示朗基努斯之槍）與服裝（圖示天穹遊俠專用、理之律者專用兩款及「紅蓮之獸」），活動獎勵圖示包括美里。</p><h4>相關資訊</h4><p>聯動紀念活動至 2021 年 2 月 15 日（星期一）止：追蹤《崩壞3rd》官方 Twitter 帳號（@houkai3rd）並轉發活動推文即可參加，即時得知結果，結果以回覆送達；獎品包括福音戰士商品與 5,000 日圓 Amazon 禮品券。《崩壞3rd》為智能手機與平板用 3D 動作遊戲，支援 iOS 與 Android，基本免費、部分應用內課金，經 App Store 與 Google Play 下載。</p>",
+      "<h4>概要</h4><p>《原神》开发商 miHoYo 的次世代动作游戏《崩坏3rd》（全球下载突破 1 亿）与福音战士的首次联动——亦为该作四周年纪念的首次联动——于 2021 年 1 月 21 日（星期四）至 2 月 20 日（星期六）举行，并公开联动 PV。明日香以联动限定可玩角色登场，有《崩坏3rd》原创服装与明日香驾驶服两种造型；声优宫村优子新录《崩坏3rd》原创台词及《福音战士新剧场版》名台词。</p><h4>详情</h4><p>联动限定活动“彼方より”讲述使徒袭来危机迫近长空市，异世界少女在此苏醒；第 4、第 6、第 8 使徒在《崩坏3rd》世界登场。联动限定道具包括圣痕（装备道具，图示“适格者”套装明日香、丽、真理款）、武器（图示朗基努斯之枪）与服装（图示天穹游侠专用、理之律者专用两款及“红莲之兽”），活动奖励图示包括美里。</p><h4>相关信息</h4><p>联动纪念活动至 2021 年 2 月 15 日（星期一）止：追踪《崩坏3rd》官方 Twitter 帐号（@houkai3rd）并转发活动推文即可参加，即时得知结果，结果以回复送达；奖品包括福音战士商品与 5,000 日元 Amazon 礼品券。《崩坏3rd》为智能手机与平板用 3D 动作游戏，支援 iOS 与 Android，基本免费、部分应用内课金，经 App Store 与 Google Play 下载。</p>",
+      "<h4>Overview</h4><p>Honkai Impact 3rd, the next-generation action game from Genshin Impact maker miHoYo with over 100 million downloads worldwide, held its first-ever collaboration - with Evangelion, for the game's fourth anniversary - from Thursday 21 January to Saturday 20 February 2021, with a collaboration PV released. Asuka appeared as a collaboration-limited playable character in two outfits, a Honkai Impact 3rd original costume and her plugsuit; voice actor Yuko Miyamura newly recorded Honkai Impact 3rd original lines and famous lines from the Evangelion: New Theatrical Edition films.</p><h4>Details</h4><p>In the collaboration-limited event 'From Beyond' (彼方より), a girl from another world awoke in Nagazora City as an Angel attack loomed; the 4th, 6th and 8th Angels appeared in the Honkai Impact 3rd world. Collaboration-limited items included stigmata (equipment items; images show the 'Qualified' sets for Asuka, Rei and Mari), a weapon (the Lance of Longinus in the image) and costumes (images show Void Drifter-exclusive, two Herrscher of Reason-exclusive and 'Crimson Beast' outfits), with Misato shown among event rewards.</p><h4>Related</h4><p>A collaboration commemorative campaign ran to Monday 15 February 2021: following the official Honkai Impact 3rd Twitter account (@houkai3rd) and retweeting the campaign tweet entered the draw, with instant results delivered by reply; prizes included Evangelion goods and a 5,000 yen Amazon gift card. Honkai Impact 3rd is a 3D action game for smartphones and tablets on iOS and Android, free to play with some in-app purchases, downloadable from the App Store and Google Play.</p>",
+      "<h4>概要</h4><p>『原神』を生み出したmiHoYoの次世代型アクションゲーム「崩壊3rd」（全世界1億ダウンロード突破）とエヴァンゲリオンのコラボが、4周年記念にして本作初の初コラボとして2021年1月21日（木）から2月20日（土）まで開催され、コラボPVも公開された。アスカがコラボ限定プレイアブルキャラクターで登場し、崩壊3rdオリジナルコスチュームとアスカのプラグスーツの2種類があった。CV宮村優子が崩壊3rdオリジナルのセリフと『ヱヴァンゲリヲン新劇場版』の名セリフを新規収録した。</p><h4>詳細</h4><p>コラボ限定イベント「彼方より」では、「使徒」襲来の危機が迫った長空市で異世界からやってきた少女が目覚め、第4の使徒、第6の使徒、第8の使徒が崩壊3rdの世界に登場した。コラボ限定アイテムは聖痕（装備アイテム、画像は「適格者」セットのアスカ・レイ・マリ）、武器（画像はロンギヌスの槍）、コスチューム（画像は天穹遊侠専用、理の律者専用2種、「紅蓮の獣」）で、イベント報酬の画像にはミサトもあった。</p><h4>関連情報</h4><p>コラボ記念キャンペーンは2021年2月15日（月）まで行われ、崩壊3rd公式Twitterアカウント（@houkai3rd）をフォローしてキャンペーンツイートをリツイートすると応募でき、その場で結果が分かりリプライで届いた。賞品はエヴァンゲリオングッズやAmazonギフト券5,000円分だった。「崩壊3rd」はスマートフォン・タブレット端末向け3Dアクションゲームで、対応OSはiOSとAndroid、基本無料（一部アプリ内課金あり）、App StoreとGoogle Playからダウンロードできた。</p>",
+      "<h4>개요</h4><p>『원신』을 만든 miHoYo의 차세대 액션 게임 「붕괴3rd」(전 세계 1억 다운로드 돌파)와 에반게리온의 컬래버레이션이 4주년 기념이자 본작 최초의 첫 컬래버레이션으로 2021년 1월 21일(목)부터 2월 20일(토)까지 열렸고 컬래버 PV도 공개됐다. 아스카가 컬래버 한정 플레이어블 캐릭터로 등장해 붕괴3rd 오리지널 코스튬과 아스카 플러그수트 2종이 있었다. 성우 미야무라 유코가 붕괴3rd 오리지널 대사와 『에반게리온 신극장판』 명대사를 새로 녹음했다.</p><h4>상세</h4><p>컬래버 한정 이벤트 「彼方より」에서는 사도 습격 위기가 닥친 나가조라시에 이세계에서 온 소녀가 깨어나고 제4사도, 제6사도, 제8사도가 붕괴3rd 세계에 등장했다. 컬래버 한정 아이템은 성흔(장비 아이템, 이미지는 「적격자」 세트 아스카·레이·마리), 무기(이미지는 롱기누스의 창), 코스튬(이미지는 천궁유협 전용, 이치의 율자 전용 2종, 「홍련의 짐승」)이며 이벤트 보상 이미지에는 미사토도 있었다.</p><h4>관련 정보</h4><p>컬래버 기념 캠페인은 2021년 2월 15일(월)까지 열렸고 붕괴3rd 공식 트위터 계정(@houkai3rd)을 팔로우하고 캠페인 트윗을 리트윗하면 응모할 수 있었으며 그 자리에서 결과를 알 수 있고 답글로 도착했다. 경품은 에반게리온 굿즈와 Amazon 기프트권 5,000엔분이었다. 「붕괴3rd」는 스마트폰·태블릿용 3D 액션 게임으로 대응 OS는 iOS와 Android, 기본 무료(일부 앱 내 과금), App Store와 Google Play에서 내려받을 수 있었다.</p>",
+      "<h4>Resumen</h4><p>Honkai Impact 3rd, el juego de acción de nueva generación de miHoYo, creadora de Genshin Impact, con más de 100 millones de descargas en todo el mundo, celebró su primera colaboración, con Evangelion, por su cuarto aniversario, del jueves 21 de enero al sábado 20 de febrero de 2021, con PV de colaboración. Asuka apareció como personaje jugable limitado con dos atuendos, traje original de Honkai Impact 3rd y su traje de piloto; la actriz de voz Yuko Miyamura grabó nuevas frases originales y frases célebres de las películas Evangelion: New Theatrical Edition.</p><h4>Detalles</h4><p>En el evento limitado «彼方より», una chica de otro mundo despertó en la ciudad de Nagazora ante la inminente llegada de los Ángeles; aparecieron los Ángeles 4.º, 6.º y 8.º en el mundo de Honkai Impact 3rd. Los objetos limitados incluyeron estigmas (equipamiento; imágenes de los conjuntos «Qualified» de Asuka, Rei y Mari), un arma (la Lanza de Longinus en la imagen) y trajes (exclusivo de Void Drifter, dos exclusivos de Herrscher of Reason y «Crimson Beast»), con Misato entre las recompensas del evento.</p><h4>Relacionado</h4><p>La campaña conmemorativa duró hasta el lunes 15 de febrero de 2021: seguir la cuenta oficial de Twitter de Honkai Impact 3rd (@houkai3rd) y retuitear el tuit de campaña participaba en el sorteo, con resultado instantáneo por respuesta; premios de productos Evangelion y tarjeta regalo Amazon de 5.000 yenes. Honkai Impact 3rd es un juego de acción 3D para móviles y tabletas en iOS y Android, gratuito con compras dentro de la app, descargable en App Store y Google Play.</p>",
+      "<h4>Aperçu</h4><p>Honkai Impact 3rd, jeu d'action nouvelle génération de miHoYo, créateur de Genshin Impact, plus de 100 millions de téléchargements dans le monde, a tenu sa toute première collaboration, avec Evangelion, pour son quatrième anniversaire, du jeudi 21 janvier au samedi 20 février 2021, avec PV de collaboration. Asuka est apparue en personnage jouable limité avec deux tenues, costume original Honkai Impact 3rd et sa combinaison ; la comédienne Yuko Miyamura a nouvellement enregistré des répliques originales et des répliques célèbres des films Evangelion: New Theatrical Edition.</p><h4>Détails</h4><p>Dans l'événement limité « 彼方より », une fille d'un autre monde s'est éveillée à Nagazora alors qu'une attaque d'Anges approchait ; les 4e, 6e et 8e Anges sont apparus dans le monde de Honkai Impact 3rd. Les objets limités comprenaient stigmates (équipement ; images des sets « Qualified » d'Asuka, Rei et Mari), une arme (la Lance de Longinus en image) et costumes (exclusif Void Drifter, deux exclusifs Herrscher of Reason et « Crimson Beast »), Misato figurant parmi les récompenses.</p><h4>Liens</h4><p>La campagne commémorative a duré jusqu'au lundi 15 février 2021 : suivre le compte Twitter officiel Honkai Impact 3rd (@houkai3rd) et retweeter le tweet de campagne participait au tirage, résultat instantané par réponse ; lots de produits Evangelion et carte cadeau Amazon de 5 000 yens. Honkai Impact 3rd est un jeu d'action 3D pour smartphones et tablettes sur iOS et Android, gratuit avec achats intégrés, téléchargeable sur App Store et Google Play.</p>"
+    ],
+    "d": [
+      "miHoYo 動作遊戲《崩壞3rd》四周年首次聯動福音戰士，2021 年 1 月 21 日至 2 月 20 日舉行，明日香以限定可玩角色登場。",
+      "miHoYo 動作遊戲《崩壞3rd》四周年首次聯動福音戰士，2021 年 1 月 21 日至 2 月 20 日舉行，明日香以限定可玩角色登場。",
+      "miHoYo 动作游戏《崩坏3rd》四周年首次联动福音战士，2021 年 1 月 21 日至 2 月 20 日举行，明日香以限定可玩角色登场。",
+      "miHoYo action game Honkai Impact 3rd held its first collaboration, with Evangelion, for its fourth anniversary from 21 January to 20 February 2021, with Asuka as a limited playable character.",
+      "miHoYoのアクションゲーム「崩壊3rd」が4周年記念の初コラボとしてエヴァンゲリオンと2021年1月21日から2月20日までコラボし、アスカが限定プレイアブルキャラクターで登場した。",
+      "miHoYo 액션 게임 「붕괴3rd」가 4주년 기념 첫 컬래버레이션으로 에반게리온과 2021년 1월 21일부터 2월 20일까지 컬래버했고 아스카가 한정 플레이어블 캐릭터로 등장했다.",
+      "El juego de acción de miHoYo Honkai Impact 3rd celebró su primera colaboración, con Evangelion, por su cuarto aniversario del 21 de enero al 20 de febrero de 2021, con Asuka como personaje jugable limitado.",
+      "Le jeu d'action de miHoYo Honkai Impact 3rd a tenu sa première collaboration, avec Evangelion, pour son quatrième anniversaire du 21 janvier au 20 février 2021, Asuka en personnage jouable limité."
+    ],
+    "p1": [
+      "期間：2021-01-21 至 2021-02-20",
+      "期間：2021-01-21 至 2021-02-20",
+      "期间：2021-01-21 至 2021-02-20",
+      "Period: 21 Jan - 20 Feb 2021",
+      "期間：2021-01-21～2021-02-20",
+      "기간: 2021-01-21~2021-02-20",
+      "Periodo: 21 ene - 20 feb 2021",
+      "Période : 21 janv. - 20 févr. 2021"
+    ],
+    "p2": [
+      "平台：iOS／Android，基本免費",
+      "平台：iOS／Android，基本免費",
+      "平台：iOS／Android，基本免费",
+      "Platforms: iOS / Android, free to play",
+      "対応：iOS／Android、基本無料",
+      "플랫폼: iOS/Android, 기본 무료",
+      "Plataformas: iOS / Android, gratuito",
+      "Plateformes : iOS / Android, gratuit"
+    ],
+    "gal1": [
+      "明日香聯動限定角色戰鬥畫面",
+      "明日香聯動限定角色戰鬥畫面",
+      "明日香联动限定角色战斗画面",
+      "Battle screen of collaboration-limited Asuka",
+      "アスカのコラボ限定キャラクター戦闘画面",
+      "아스카 컬래버 한정 캐릭터 전투 화면",
+      "Pantalla de batalla de Asuka limitada de la colaboración",
+      "Écran de combat d'Asuka limitée de la collaboration"
+    ],
+    "gal2": [
+      "明日香駕駛服造型持朗基努斯之槍",
+      "明日香駕駛服造型持朗基努斯之槍",
+      "明日香驾驶服造型持朗基努斯之枪",
+      "Asuka in plugsuit holding the Lance of Longinus",
+      "プラグスーツ姿のアスカがロンギヌスの槍を持つ",
+      "플러그수트 차림 아스카가 롱기누스의 창을 듦",
+      "Asuka con traje de piloto sosteniendo la Lanza de Longinus",
+      "Asuka en combinaison tenant la Lance de Longinus"
+    ],
+    "gal3": [
+      "明日香駕駛服造型特寫",
+      "明日香駕駛服造型特寫",
+      "明日香驾驶服造型特写",
+      "Close-up of Asuka in her plugsuit",
+      "プラグスーツ姿のアスカのアップ",
+      "플러그수트 차림 아스카 클로즈업",
+      "Primer plano de Asuka con traje de piloto",
+      "Gros plan sur Asuka en combinaison"
+    ],
+    "gal4": [
+      "聯動限定活動「彼方より」主視覺，明日香與初號機",
+      "聯動限定活動「彼方より」主視覺，明日香與初號機",
+      "联动限定活动“彼方より”主视觉，明日香与初号机",
+      "Key visual of limited event 'From Beyond' with Asuka and Unit-01",
+      "コラボ限定イベント「彼方より」キービジュアル、アスカと初号機",
+      "컬래버 한정 이벤트 「彼方より」 키 비주얼, 아스카와 초호기",
+      "Visual del evento limitado «彼方より» con Asuka y la Unidad-01",
+      "Visuel de l'événement limité « 彼方より » avec Asuka et l'Unité-01"
+    ],
+    "gal5": [
+      "第 4 使徒登場畫面",
+      "第 4 使徒登場畫面",
+      "第 4 使徒登场画面",
+      "The 4th Angel appearing",
+      "第4の使徒の登場画面",
+      "제4사도 등장 화면",
+      "Aparición del 4.º Ángel",
+      "Apparition du 4e Ange"
+    ],
+    "gal6": [
+      "第 6 使徒登場畫面",
+      "第 6 使徒登場畫面",
+      "第 6 使徒登场画面",
+      "The 6th Angel appearing",
+      "第6の使徒の登場画面",
+      "제6사도 등장 화면",
+      "Aparición del 6.º Ángel",
+      "Apparition du 6e Ange"
+    ],
+    "gal7": [
+      "第 8 使徒登場畫面",
+      "第 8 使徒登場畫面",
+      "第 8 使徒登场画面",
+      "The 8th Angel appearing",
+      "第8の使徒の登場画面",
+      "제8사도 등장 화면",
+      "Aparición del 8.º Ángel",
+      "Apparition du 8e Ange"
+    ],
+    "gal8": [
+      "聯動限定聖痕「適格者」套裝明日香款",
+      "聯動限定聖痕「適格者」套裝明日香款",
+      "联动限定圣痕“适格者”套装明日香款",
+      "Collaboration-limited stigmata 'Qualified' set, Asuka version",
+      "コラボ限定聖痕「適格者」セット アスカ",
+      "컬래버 한정 성흔 「적격자」 세트 아스카",
+      "Estigmas limitados «Qualified», versión Asuka",
+      "Stigmates limités « Qualified », version Asuka"
+    ],
+    "gal9": [
+      "聯動限定聖痕「適格者」套裝麗款",
+      "聯動限定聖痕「適格者」套裝麗款",
+      "联动限定圣痕“适格者”套装丽款",
+      "Collaboration-limited stigmata 'Qualified' set, Rei version",
+      "コラボ限定聖痕「適格者」セット レイ",
+      "컬래버 한정 성흔 「적격자」 세트 레이",
+      "Estigmas limitados «Qualified», versión Rei",
+      "Stigmates limités « Qualified », version Rei"
+    ],
+    "gal10": [
+      "聯動限定聖痕「適格者」套裝真理款",
+      "聯動限定聖痕「適格者」套裝真理款",
+      "联动限定圣痕“适格者”套装真理款",
+      "Collaboration-limited stigmata 'Qualified' set, Mari version",
+      "コラボ限定聖痕「適格者」セット マリ",
+      "컬래버 한정 성흔 「적격자」 세트 마리",
+      "Estigmas limitados «Qualified», versión Mari",
+      "Stigmates limités « Qualified », version Mari"
+    ],
+    "gal11": [
+      "活動「彼方より」獎勵美里畫面",
+      "活動「彼方より」獎勵美里畫面",
+      "活动“彼方より”奖励美里画面",
+      "Misato shown as a 'From Beyond' event reward",
+      "イベント「彼方より」報酬ミサトの画面",
+      "이벤트 「彼方より」 보상 미사토 화면",
+      "Misato como recompensa del evento «彼方より»",
+      "Misato en récompense de l'événement « 彼方より »"
+    ],
+    "gal12": [
+      "聯動限定武器朗基努斯之槍",
+      "聯動限定武器朗基努斯之槍",
+      "联动限定武器朗基努斯之枪",
+      "Collaboration-limited weapon, Lance of Longinus",
+      "コラボ限定武器ロンギヌスの槍",
+      "컬래버 한정 무기 롱기누스의 창",
+      "Arma limitada Lanza de Longinus",
+      "Arme limitée Lance de Longinus"
+    ],
+    "gal13": [
+      "聯動限定服裝天穹遊俠專用款",
+      "聯動限定服裝天穹遊俠專用款",
+      "联动限定服装天穹游侠专用款",
+      "Collaboration-limited costume, Void Drifter-exclusive",
+      "コラボ限定コスチューム天穹遊侠専用",
+      "컬래버 한정 코스튬 천궁유협 전용",
+      "Traje limitado exclusivo de Void Drifter",
+      "Costume limité exclusif Void Drifter"
+    ],
+    "gal14": [
+      "聯動限定服裝理之律者專用款（一）",
+      "聯動限定服裝理之律者專用款（一）",
+      "联动限定服装理之律者专用款（一）",
+      "Collaboration-limited costume, Herrscher of Reason-exclusive (1)",
+      "コラボ限定コスチューム理の律者専用（1）",
+      "컬래버 한정 코스튬 이치의 율자 전용(1)",
+      "Traje limitado exclusivo de Herrscher of Reason (1)",
+      "Costume limité exclusif Herrscher of Reason (1)"
+    ],
+    "gal15": [
+      "聯動限定服裝理之律者專用「紅蓮之獸」",
+      "聯動限定服裝理之律者專用「紅蓮之獸」",
+      "联动限定服装理之律者专用“红莲之兽”",
+      "Collaboration-limited Herrscher of Reason costume 'Crimson Beast'",
+      "コラボ限定コスチューム理の律者専用「紅蓮の獣」",
+      "컬래버 한정 이치의 율자 전용 코스튬 「홍련의 짐승」",
+      "Traje limitado de Herrscher of Reason «Crimson Beast»",
+      "Costume limité Herrscher of Reason « Crimson Beast »"
+    ],
+    "gal16": [
+      "聯動紀念活動圖：商品與 5,000 日圓 Amazon 禮品券",
+      "聯動紀念活動圖：商品與 5,000 日圓 Amazon 禮品券",
+      "联动纪念活动图：商品与 5,000 日元 Amazon 礼品券",
+      "Commemorative campaign image: goods and 5,000 yen Amazon gift card",
+      "コラボ記念キャンペーン画像：グッズとAmazonギフト券5,000円分",
+      "컬래버 기념 캠페인 이미지: 굿즈와 Amazon 기프트권 5,000엔분",
+      "Imagen de campaña: productos y tarjeta Amazon de 5.000 yenes",
+      "Image de campagne : produits et carte Amazon de 5 000 yens"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bfcbb71a05110ea252ee286e9554a3a9.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f95d6aa79884cc53964dc6e732a9a9c5.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3acf379ce18dee1bcd98305a76d9a67b.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ef7146b4ff82526b5dea438f307cebd8.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2f5980580e36f8f9d8b154b23412c655.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6755030fddd80ca0579cefbbae06b2f3.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5410ad2af52f913ebb3204fa62793ba3.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f2c42435d4f33d425daacdaca2144d3c.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6c1dfe57c79041a9ce1bed37c5d85752.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8e4caf632d6351150fd9abb3e004c3ca.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-639820e93ba69a354cea60e2ab6f1b0e.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7d4817ab188f336d69d37837425e6332.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-65338614924b0bf6c1b61555c5748a10.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e47802772fb70e5530415f27e1c18c6b.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cc0030c21138b4855d7ea18f48951932.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d8f0b10f914ecf6ee556e8f8d698a39d.webp",
+      "altKey": "gal16"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>全球下載突破 1 億的動作遊戲《崩壞3rd》與福音戰士的首次聯動，於 1 月 21 日至 2 月 20 日舉行。</p><h4>詳情</h4><p>明日香以聯動限定可玩角色登場，宮村優子新錄台詞；限定活動「彼方より」有第 4、6、8 使徒，並有聖痕、武器、服裝及抽獎活動。</p>",
-   "<h4>概要</h4><p>全球下載突破 1 億嘅動作遊戲《崩壞3rd》同福音戰士嘅首次聯動，於 1 月 21 日至 2 月 20 日舉行。</p><h4>詳情</h4><p>明日香以聯動限定可玩角色登場，宮村優子新錄台詞；限定活動「彼方より」有第 4、6、8 使徒，並有聖痕、武器、服裝及抽獎活動。</p>",
-   "<h4>概要</h4><p>全球下载突破 1 亿的动作游戏《崩坏3rd》与福音战士的首次联动，于 1 月 21 日至 2 月 20 日举行。</p><h4>详情</h4><p>明日香以联动限定可玩角色登场，宫村优子新录台词；限定活动“彼方より”有第 4、6、8 使徒，并有圣痕、武器、服装及抽奖活动。</p>",
-   "<h4>Overview</h4><p>Action game Honkai Impact 3rd, with over 100 million downloads worldwide, held its first Evangelion collaboration from 21 January to 20 February.</p><h4>Details</h4><p>Asuka appeared as a collaboration-limited playable character with newly recorded Yuko Miyamura lines; the event featured the Fourth, Sixth and Eighth Angels, stigmata, weapons, costumes and a prize campaign.</p>",
-   "<h4>概要</h4><p>全世界で1億ダウンロードを突破したアクションゲーム「崩壊3rd」とエヴァンゲリオンの初コラボが、1月21日から2月20日まで開催された。</p><h4>詳細</h4><p>アスカがコラボ限定プレイアブルキャラクターで登場し宮村優子が新規収録、限定イベント「彼方より」には第4・第6・第8の使徒が登場、聖痕や武器、コスチューム、プレゼントキャンペーンもあった。</p>",
-   "<h4>개요</h4><p>전 세계 1억 다운로드를 돌파한 액션 게임 「붕괴3rd」와 에반게리온의 첫 컬래버레이션이 1월 21일부터 2월 20일까지 개최됐다.</p><h4>상세</h4><p>아스카가 컬래버 한정 플레이어블 캐릭터로 등장해 미야무라 유코가 신규 녹음했고 한정 이벤트 「저편에서」에는 제4·제6·제8사도가 등장, 성흔과 무기, 코스튬, 선물 캠페인도 있었다.</p>",
-   "<h4>Resumen</h4><p>El juego de acción Honkai Impact 3rd, con más de 100 millones de descargas, celebró su primera colaboración Evangelion del 21 de enero al 20 de febrero.</p><h4>Detalles</h4><p>Asuka apareció como personaje jugable limitado con voces nuevas de Yuko Miyamura; el evento incluía Ángeles Cuarto, Sexto y Octavo, estigmas, armas, trajes y campaña de premios.</p>",
-   "<h4>Aperçu</h4><p>Le jeu d'action Honkai Impact 3rd, plus de 100 millions de téléchargements, a tenu sa première collaboration Evangelion du 21 janvier au 20 février.</p><h4>Détails</h4><p>Asuka en personnage jouable limité avec voix inédites de Yuko Miyamura ; événement avec 4e, 6e et 8e Anges, stigmates, armes, costumes et campagne de prix.</p>"
-  ],
-  "d": [
-   "全球下載突破 1 億的動作遊戲《崩壞3rd》與福音戰士的首次聯動，於 1 月 21 日至 2 月 20 日舉行。",
-   "全球下載突破 1 億嘅動作遊戲《崩壞3rd》同福音戰士嘅首次聯動，於 1 月 21 日至 2 月 20 日舉行。",
-   "全球下载突破 1 亿的动作游戏《崩坏3rd》与福音战士的首次联动，于 1 月 21 日至 2 月 20 日举行。",
-   "Action game Honkai Impact 3rd, with over 100 million downloads worldwide, held its first Evangelion collaboration from 21 January to 20 February.",
-   "全世界で1億ダウンロードを突破したアクションゲーム「崩壊3rd」とエヴァンゲリオンの初コラボが、1月21日から2月20日まで開催された。",
-   "전 세계 1억 다운로드를 돌파한 액션 게임 「붕괴3rd」와 에반게리온의 첫 컬래버레이션이 1월 21일부터 2월 20일까지 개최됐다.",
-   "El juego de acción Honkai Impact 3rd, con más de 100 millones de descargas, celebró su primera colaboración Evangelion del 21 de enero al 20 de febrero.",
-   "Le jeu d'action Honkai Impact 3rd, plus de 100 millions de téléchargements, a tenu sa première collaboration Evangelion du 21 janvier au 20 février."
-  ],
-  "p1": [
-   "日期／期間：2021-01-21",
-   "日期／期間：2021-01-21",
-   "日期／期间：2021-01-21",
-   "Date / Period: 2021-01-21",
-   "日付・期間：2021-01-21",
-   "날짜·기간：2021-01-21",
-   "Fecha / periodo: 2021-01-21",
-   "Date / période: 2021-01-21"
+  "coverage": {
+    "sourceImages": 17,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-24",
+  "releaseAt": null,
+  "related": [
+    "collab:gm4"
   ]
- }
 }

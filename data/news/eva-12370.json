@@ -1,83 +1,961 @@
 {
- "id": "eva-12370",
- "publishedAt": "2021-01-22",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/12370",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-01-22"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "官方活動報告「EVANGELION 東京晴空塔計劃」 Official Event Report: EVANGELION Tokyo Skytree Project 公式イベントレポート「EVANGELION トウキョウスカイツリー計画」|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/12370",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 1 月 22 日",
-   "2021 年 1 月 22 日",
-   "2021 年 1 月 22 日",
-   "22 Jan 2021",
-   "2021年1月22日",
-   "2021년 1월 22일",
-   "22 ene 2021",
-   "22 janv. 2021"
+  "id": "eva-12370",
+  "publishedAt": "2021-01-22",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-12-23",
+    "end": "2021-07-11"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/12370",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-01-22"
+    }
   ],
-  "t": [
-   "官方活動報告「EVANGELION 東京晴空塔計劃」",
-   "官方活動報告「EVANGELION 東京晴空塔計劃」",
-   "官方活动报告“EVANGELION 东京晴空塔计划”",
-   "Official Event Report: EVANGELION Tokyo Skytree Project",
-   "公式イベントレポート「EVANGELION トウキョウスカイツリー計画」",
-   "공식 이벤트 리포트 「EVANGELION 도쿄 스카이트리 계획」",
-   "Informe oficial: Proyecto EVANGELION Tokyo Skytree",
-   "Reportage officiel : Projet EVANGELION Tokyo Skytree"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "官方記者野呂陽菜報告東京晴空塔聯動「EVANGELION 東京晴空塔計劃」，在天望甲板與天望迴廊展開。",
-   "官方記者野呂陽菜報告東京晴空塔聯動「EVANGELION 東京晴空塔計劃」，喺天望甲板同天望迴廊展開。",
-   "官方记者野吕阳菜报告东京晴空塔联动“EVANGELION 东京晴空塔计划”，在天望甲板与天望回廊展开。",
-   "Official reporter Hina Noro reported on the EVANGELION Tokyo Skytree Project collaboration across the Tembo Deck and Tembo Galleria.",
-   "公式レポーター野呂陽菜が、東京スカイツリーの天望デッキと天望回廊で開催された「EVANGELION トウキョウスカイツリー計画」を取材した。",
-   "공식 리포터 노로 히나가 도쿄 스카이트리의 덴보 데크와 덴보 갤러리아에서 개최된 「EVANGELION 도쿄 스카이트리 계획」을 취재했다.",
-   "La reportera oficial Hina Noro cubrió la colaboración Proyecto EVANGELION Tokyo Skytree en Tembo Deck y Tembo Galleria.",
-   "La reporter officielle Hina Noro a couvert la collaboration Projet EVANGELION Tokyo Skytree au Tembo Deck et à la Tembo Galleria."
+  "search": "EVANGELION 東京晴空塔計劃 トウキョウスカイツリー計画 Tokyo Skytree Project 野呂陽菜 Hina Noro 天望甲板 天望デッキ Tembo Deck 天望迴廊 天望回廊 Tembo Galleria Sorakara-chan ソラカラちゃん 海洋堂 Kaiyodo 高橋洋子 Yoko Takahashi 殘酷天使的行動綱領 残酷な天使のテーゼ |cat.news",
+  "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f2359041c522e337718f7ffe75659558.webp",
+  "link": "https://www.eva-info.jp/12370",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 1 月 22 日",
+      "2021 年 1 月 22 日",
+      "2021 年 1 月 22 日",
+      "22 Jan 2021",
+      "2021年1月22日",
+      "2021년 1월 22일",
+      "22 ene 2021",
+      "22 janv. 2021"
+    ],
+    "t": [
+      "官方活動報告「EVANGELION 東京晴空塔計劃」（2020 年 12 月 23 日至 2021 年 7 月 11 日）",
+      "官方活動報告「EVANGELION 東京晴空塔計劃」（2020 年 12 月 23 日至 2021 年 7 月 11 日）",
+      "官方活动报告“EVANGELION 东京晴空塔计划”（2020 年 12 月 23 日至 2021 年 7 月 11 日）",
+      "Official Event Report: EVANGELION Tokyo Skytree Project (23 Dec 2020 - 11 Jul 2021)",
+      "公式イベントレポート「EVANGELION トウキョウスカイツリー計画」（2020年12月23日～2021年7月11日）",
+      "공식 이벤트 리포트 「EVANGELION 도쿄 스카이트리 계획」(2020년 12월 23일~2021년 7월 11일)",
+      "Informe oficial: Proyecto EVANGELION Tokyo Skytree (23 dic 2020 - 11 jul 2021)",
+      "Reportage officiel : Projet EVANGELION Tokyo Skytree (23 déc. 2020 - 11 juil. 2021)"
+    ],
+    "short": [
+      "官方記者野呂陽菜報告 2020 年 12 月 23 日至 2021 年 7 月 11 日在東京晴空塔天望甲板與天望迴廊舉行的聯動，涵蓋初號機頭部、拍照服務、商店、咖啡廳與夜間燈光。",
+      "官方記者野呂陽菜報告 2020 年 12 月 23 日至 2021 年 7 月 11 日在東京晴空塔天望甲板與天望迴廊舉行的聯動，涵蓋初號機頭部、拍照服務、商店、咖啡廳與夜間燈光。",
+      "官方记者野吕阳菜报告 2020 年 12 月 23 日至 2021 年 7 月 11 日在东京晴空塔天望甲板与天望回廊举行的联动，涵盖初号机头部、拍照服务、商店、咖啡厅与夜间灯光。",
+      "Official reporter Hina Noro reported on the collaboration held 23 December 2020 to 11 July 2021 at Tokyo Skytree's Tembo Deck and Tembo Galleria, covering the Unit-01 head, photo service, shop, cafe and night lighting.",
+      "公式レポーター野呂陽菜が、2020年12月23日から2021年7月11日まで東京スカイツリー天望デッキと天望回廊で開催されたコラボを取材し、初号機頭部、フォトサービス、ショップ、カフェ、夜間ライティングを紹介した。",
+      "공식 리포터 노로 히나가 2020년 12월 23일부터 2021년 7월 11일까지 도쿄 스카이트리 덴보 데크와 덴보 갤러리아에서 열린 컬래버를 취재해 초호기 머리, 포토 서비스, 숍, 카페, 야간 라이팅을 소개했다.",
+      "La reportera oficial Hina Noro cubrió la colaboración del 23 de diciembre de 2020 al 11 de julio de 2021 en Tembo Deck y Tembo Galleria de Tokyo Skytree, con la cabeza de la Unidad-01, servicio fotográfico, tienda, café e iluminación nocturna.",
+      "La reporter officielle Hina Noro a couvert la collaboration du 23 décembre 2020 au 11 juillet 2021 au Tembo Deck et à la Tembo Galleria de Tokyo Skytree : tête de l'Unité-01, service photo, boutique, café et éclairage nocturne."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜的活動報告於 2021 年 1 月 22 日（星期五）刊登，照片在 2020 年 12 月 23 日（星期三）開幕前拍攝。聯動「EVANGELION 東京晴空塔計劃」在高 634 米的東京晴空塔天望甲板（350 米）與天望迴廊（450 米）舉行，原定至 2021 年 3 月 31 日（星期三），其後延長至 2021 年 7 月 11 日（星期日）；聯動本身免費，須另付展望台入場費。最近車站為東武晴空塔線「東京晴空塔站」或「押上（晴空塔前）站」，4 樓售票櫃檯可買入場券，報告推薦同時參觀兩層的「東京晴空塔套票」，入場可領聯動小冊子。</p><h4>詳情</h4><p>350 米天望甲板的大窗滿布警報、警戒文字；往 450 米天望迴廊的兩部電梯分別以插入栓為主題，內部可見 GeoFront 與夕陽下的第 3 新東京市圖案。迴廊入口有破塔而出的初號機頭部，頭角刺入天花板；斜坡牆面貼滿名台詞與細小台詞，並設角色與機體介紹。東京晴空塔官方角色 Sorakara-chan 穿綾波麗駕駛服期間限定迎客，時間與地點不定。迴廊內有《Q》近第三次衝擊後紅色世界的拍照點與等身大黑駕駛服綾波麗（暫稱）立像，以及插著高振動粒子刀的核心拍照點，伴隨圖像與音效。迴廊末段展出海洋堂「福音戰士模型世界」精選場景模型。445 樓限定拍照服務 9:00–19:30 開放，可與真嗣與初號機、麗與零號機、明日香與 2 號機、薰與 Mark.06、真希波・真理與 8 號機五組中一組以 445 米東京市景為背景合成合影，連原創卡紙 1,800 日圓，卡紙上的二維碼可下載照片數據，只拍攝不購相可免費參加；角色與部分背景為合成圖像。</p><h4>相關資訊</h4><p>特設商店售賣晴空塔限定菓子、軟合成皮小袋與手提袋、角色配色導熱匙、晴空塔與福音戰士剪影小酒杯、立體特效壓克力立牌等原創商品，購物滿 3,000 日圓（含稅）送原創購物袋；紀念獎牌背面可刻日期與名字。340 樓 SKYTREE CAFE 設聯動咖啡廳，桌上有第 1 中學教室風格塗鴉，餐牌包括真嗣與薰鋼琴合奏主題的「鋼琴芝士蛋糕 Ver. 真嗣＆薰」及明日香主題血橙汁，每點一款聯動食物隨機送一款原創杯墊。夜間天望甲板每晚以窗面為幕上映《殘酷天使的行動綱領》晴空塔圓形劇場版（高橋洋子 from KING SUPER LIVE）現場映像與《新世紀福音戰士》片段；塔身特別燈光以初號機、零號機、2 號機、Mark.06、8 號機五種機體配色每 3 分鐘輪換，時間表見東京晴空塔官方網站。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜的活動報告於 2021 年 1 月 22 日（星期五）刊登，照片在 2020 年 12 月 23 日（星期三）開幕前拍攝。聯動「EVANGELION 東京晴空塔計劃」在高 634 米的東京晴空塔天望甲板（350 米）與天望迴廊（450 米）舉行，原定至 2021 年 3 月 31 日（星期三），其後延長至 2021 年 7 月 11 日（星期日）；聯動本身免費，須另付展望台入場費。最近車站為東武晴空塔線「東京晴空塔站」或「押上（晴空塔前）站」，4 樓售票櫃檯可買入場券，報告推薦同時參觀兩層的「東京晴空塔套票」，入場可領聯動小冊子。</p><h4>詳情</h4><p>350 米天望甲板的大窗滿布警報、警戒文字；往 450 米天望迴廊的兩部電梯分別以插入栓為主題，內部可見 GeoFront 與夕陽下的第 3 新東京市圖案。迴廊入口有破塔而出的初號機頭部，頭角刺入天花板；斜坡牆面貼滿名台詞與細小台詞，並設角色與機體介紹。東京晴空塔官方角色 Sorakara-chan 穿綾波麗駕駛服期間限定迎客，時間與地點不定。迴廊內有《Q》近第三次衝擊後紅色世界的拍照點與等身大黑駕駛服綾波麗（暫稱）立像，以及插著高振動粒子刀的核心拍照點，伴隨圖像與音效。迴廊末段展出海洋堂「福音戰士模型世界」精選場景模型。445 樓限定拍照服務 9:00–19:30 開放，可與真嗣與初號機、麗與零號機、明日香與 2 號機、薰與 Mark.06、真希波・真理與 8 號機五組中一組以 445 米東京市景為背景合成合影，連原創卡紙 1,800 日圓，卡紙上的二維碼可下載照片數據，只拍攝不購相可免費參加；角色與部分背景為合成圖像。</p><h4>相關資訊</h4><p>特設商店售賣晴空塔限定菓子、軟合成皮小袋與手提袋、角色配色導熱匙、晴空塔與福音戰士剪影小酒杯、立體特效壓克力立牌等原創商品，購物滿 3,000 日圓（含稅）送原創購物袋；紀念獎牌背面可刻日期與名字。340 樓 SKYTREE CAFE 設聯動咖啡廳，桌上有第 1 中學教室風格塗鴉，餐牌包括真嗣與薰鋼琴合奏主題的「鋼琴芝士蛋糕 Ver. 真嗣＆薰」及明日香主題血橙汁，每點一款聯動食物隨機送一款原創杯墊。夜間天望甲板每晚以窗面為幕上映《殘酷天使的行動綱領》晴空塔圓形劇場版（高橋洋子 from KING SUPER LIVE）現場映像與《新世紀福音戰士》片段；塔身特別燈光以初號機、零號機、2 號機、Mark.06、8 號機五種機體配色每 3 分鐘輪換，時間表見東京晴空塔官方網站。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜的活动报告于 2021 年 1 月 22 日（星期五）刊登，照片在 2020 年 12 月 23 日（星期三）开幕前拍摄。联动“EVANGELION 东京晴空塔计划”在高 634 米的东京晴空塔天望甲板（350 米）与天望回廊（450 米）举行，原定至 2021 年 3 月 31 日（星期三），其后延长至 2021 年 7 月 11 日（星期日）；联动本身免费，须另付展望台入场费。最近车站为东武晴空塔线“东京晴空塔站”或“押上（晴空塔前）站”，4 楼售票柜台可买入场券，报告推荐同时参观两层的“东京晴空塔套票”，入场可领联动小册子。</p><h4>详情</h4><p>350 米天望甲板的大窗满布警报、警戒文字；往 450 米天望回廊的两部电梯分别以插入栓为主题，内部可见 GeoFront 与夕阳下的第 3 新东京市图案。回廊入口有破塔而出的初号机头部，头角刺入天花板；斜坡墙面贴满名台词与细小台词，并设角色与机体介绍。东京晴空塔官方角色 Sorakara-chan 穿绫波丽驾驶服期间限定迎客，时间与地点不定。回廊内有《Q》近第三次冲击后红色世界的拍照点与等身大黑驾驶服绫波丽（暂称）立像，以及插著高振动粒子刀的核心拍照点，伴随图像与音效。回廊末段展出海洋堂“福音战士模型世界”精选场景模型。445 楼限定拍照服务 9:00–19:30 开放，可与真嗣与初号机、丽与零号机、明日香与 2 号机、薰与 Mark.06、真希波・真理与 8 号机五组中一组以 445 米东京市景为背景合成合影，连原创卡纸 1,800 日元，卡纸上的二维码可下载照片数据，只拍摄不购相可免费参加；角色与部分背景为合成图像。</p><h4>相关信息</h4><p>特设商店售卖晴空塔限定菓子、软合成皮小袋与手提袋、角色配色导热匙、晴空塔与福音战士剪影小酒杯、立体特效压克力立牌等原创商品，购物满 3,000 日元（含税）送原创购物袋；纪念奖牌背面可刻日期与名字。340 楼 SKYTREE CAFE 设联动咖啡厅，桌上有第 1 中学教室风格涂鸦，餐牌包括真嗣与薰钢琴合奏主题的“钢琴芝士蛋糕 Ver. 真嗣＆薰”及明日香主题血橙汁，每点一款联动食物随机送一款原创杯垫。夜间天望甲板每晚以窗面为幕上映《残酷天使的行动纲领》晴空塔圆形剧场版（高桥洋子 from KING SUPER LIVE）现场映像与《新世纪福音战士》片段；塔身特别灯光以初号机、零号机、2 号机、Mark.06、8 号机五种机体配色每 3 分钟轮换，时间表见东京晴空塔官方网站。</p>",
+      "<h4>Overview</h4><p>EVA INFO official reporter Hina Noro's report was published on Friday 22 January 2021, with photos taken before the Wednesday 23 December 2020 opening. The EVANGELION Tokyo Skytree Project ran at the 634m Tokyo Skytree's Tembo Deck (350m) and Tembo Galleria (450m), originally to Wednesday 31 March 2021 and later extended to Sunday 11 July 2021; the collaboration itself was free, with observatory admission charged separately. Nearest stations are Tokyo Skytree Station and Oshiage (Skytree-mae) Station on the Tobu Skytree Line; tickets were sold at the fourth-floor counter, the report recommends the combined Tokyo Skytree set ticket for both floors, and visitors received a collaboration pamphlet.</p><h4>Details</h4><p>The 350m Tembo Deck windows were covered in warning lettering; the two lifts to the 450m Tembo Galleria were entry-plug themed, with GeoFront and sunset Tokyo-3 designs inside. At the Galleria entrance the Unit-01 head burst through with its horn piercing the ceiling; the sloping walls carried famous and minor lines, plus character and unit introductions. Official mascot Sorakara-chan greeted visitors in a Rei plugsuit costume for a limited period, at unspecified times and places. The Galleria held a post-Near Third Impact red-world photo spot from 3.0 with a life-size black-plugsuit Rei (provisional name) figure, and a core photo spot pierced by a Progressive Knife with graphics and sound. Selected Kaiyodo Evangelion Figure World dioramas were shown at the end of the Galleria. The Floor 445 limited photo service ran 9:00-19:30: a composite photo with one of five pairs (Shinji and Unit-01, Rei and Unit-00, Asuka and Unit-02, Kaworu and Mark.06, Mari and Unit-08) against the Tokyo view at 445m cost 1,800 yen including an original mount whose QR code allowed downloading the photo data; taking part without buying the photo was free, and characters and some backgrounds were composite images.</p><h4>Related</h4><p>The special shop sold Skytree-limited sweets, soft synthetic-leather pouches and bags, character-colour heat-conducting spoons, Skytree and Evangelion silhouette shot glasses, 3D-effect acrylic stands and other original goods, with an original shopper bag for purchases of 3,000 yen or more including tax; commemorative medals could be engraved with a date and name on the back. SKYTREE CAFE on Floor 340 hosted the collaboration cafe, with Tokyo-3 First Municipal Junior High classroom-style table graffiti and a menu including the Piano Cheesecake Ver. Shinji & Kaworu, themed on their piano duet, and an Asuka-themed blood orange juice; each collaboration food item came with one random original coaster. Each night the Tembo Deck windows screened the 'A Cruel Angel's Thesis' Skytree Round Theater version (Yoko Takahashi from KING SUPER LIVE) live footage with Neon Genesis Evangelion clips, and the tower's special lighting cycled every three minutes through the colours of Unit-01, Unit-00, Unit-02, Mark.06 and Unit-08, on a schedule published on the Tokyo Skytree official site.</p>",
+      "<h4>概要</h4><p>EVA INFO公式レポーター野呂陽菜のレポートは2021年1月22日（金）に掲載され、撮影は2020年12月23日（水）のオープン前に実施された。「EVANGELION トウキョウスカイツリー計画」は高さ634mの東京スカイツリー天望デッキ（350m）と天望回廊（450m）で開催され、当初2021年3月31日（水）までだった期間が2021年7月11日（日）まで延長された。コラボ自体は無料で、展望台入場料が別途必要。最寄り駅は東武スカイツリーライン「とうきょうスカイツリー駅」または「押上（スカイツリー前）駅」で、4階チケットカウンターで入場券を購入でき、レポートは両フロアを楽しめる「東京スカイツリー セット券」を推奨し、コラボパンフレットも配布された。</p><h4>詳細</h4><p>350m天望デッキの大きな窓には警報・警戒文字が一面に貼られ、450m天望回廊へ向かう2基のエレベーターはエントリープラグ仕様で、内部にはジオフロントと夕陽の第3新東京市のデザインがあった。回廊入口では初号機の頭部が突き破り、角が天井に刺さっていた。スロープ壁面には名台詞や細かなセリフ、キャラクターとエヴァンゲリオンの紹介が並んだ。東京スカイツリー公式キャラクター「ソラカラちゃん」は綾波レイプラグスーツ姿で期間限定のお出迎えを行い、時間・場所は未定だった。回廊には『Q』のニアサードインパクト後の赤い世界のフォトスポットと等身大の黒プラグスーツのアヤナミレイ（仮称）フィギュア、グラフィックとサウンドを伴うプログレッシブナイフが刺さるコアのフォトスポットがあった。回廊最終地点では「海洋堂エヴァンゲリオンフィギュアワールド」の選りすぐりジオラマが展示された。フロア445の限定フォトサービスは9:00～19:30で、「シンジ＆初号機」「レイ＆零号機」「アスカ＆2号機」「カヲル＆Mark.06」「マリ＆8号機」の5組から1組を選び、高さ445mの東京の景色を背景に合成撮影でき、オリジナル台紙付き1,800円、台紙の二次元バーコードから写真データをダウンロードできた。撮影のみなら無料で参加でき、キャラクターと一部背景は合成画像だった。</p><h4>関連情報</h4><p>特設ショップではスカイツリー限定菓子、ソフト合皮ポーチやバッグ、キャラクターカラーの熱伝導スプーン、東京スカイツリーとエヴァンゲリオンのシルエットショットグラス、立体エフェクトアクリルスタンドなどのオリジナルグッズが販売され、3,000円（税込）以上の購入でオリジナルショッパーがもらえた。記念メダルの裏面には日付と名前を刻印できた。フロア340のSKYTREE CAFEではコラボカフェが開かれ、テーブルには第3新東京市立第壱中学校の教室をイメージした落書きがあり、シンジとカヲルのピアノ連弾をイメージした「ピアノチーズケーキVer.シンジ＆カヲル」やアスカイメージのブラッドオレンジジュースなどが提供され、コラボフード1品ごとにオリジナルコースターがランダムで1枚もらえた。夜は天望デッキの窓ガラスをスクリーンに『「残酷な天使のテーゼ」スカイツリーラウンドシアターVer. a.k.a 高橋洋子 from KING SUPER LIVE』が毎晩上映され、塔の特別ライティングは初号機・零号機・2号機・Mark.06・8号機の機体カラー5種が3分ごとに切り替わり、スケジュールは東京スカイツリー公式HPで案内された。</p>",
+      "<h4>개요</h4><p>EVA INFO 공식 리포터 노로 히나의 리포트는 2021년 1월 22일(금)에 게재됐고 촬영은 2020년 12월 23일(수) 오픈 전에 이뤄졌다. 「EVANGELION 도쿄 스카이트리 계획」은 높이 634m 도쿄 스카이트리의 덴보 데크(350m)와 덴보 갤러리아(450m)에서 열렸으며 당초 2021년 3월 31일(수)까지였던 기간이 2021년 7월 11일(일)까지 연장됐다. 컬래버 자체는 무료이고 전망대 입장료가 별도로 필요했다. 가장 가까운 역은 도부 스카이트리 라인 「도쿄 스카이트리역」 또는 「오시아게(스카이트리 앞)역」이며 4층 티켓 카운터에서 입장권을 살 수 있었고, 리포트는 두 층을 모두 즐길 수 있는 「도쿄 스카이트리 세트권」을 추천했으며 컬래버 팸플릿도 나눠줬다.</p><h4>상세</h4><p>350m 덴보 데크의 큰 창에는 경보·경계 문자가 가득했고, 450m 덴보 갤러리아로 가는 엘리베이터 2기는 엔트리 플러그 사양으로 내부에 지오프론트와 석양의 제3신도쿄시 디자인이 있었다. 갤러리아 입구에서는 초호기 머리가 뚫고 나와 뿔이 천장에 박혀 있었다. 경사 벽면에는 명대사와 자잘한 대사, 캐릭터와 에반게리온 소개가 늘어섰다. 도쿄 스카이트리 공식 캐릭터 소라카라짱은 아야나미 레이 플러그수트 차림으로 기간 한정 맞이 행사를 했고 시간·장소는 미정이었다. 갤러리아에는 『Q』의 니어 서드 임팩트 이후 붉은 세계 포토 스폿과 등신대 검은 플러그수트 아야나미 레이(가칭) 피규어, 그래픽과 사운드를 동반해 프로그레시브 나이프가 꽂힌 코어 포토 스폿이 있었다. 갤러리아 끝에서는 「카이요도 에반게리온 피규어 월드」의 엄선 디오라마가 전시됐다. 445층 한정 포토 서비스는 9:00~19:30에 「신지&초호기」 「레이&0호기」 「아스카&2호기」 「카오루&Mark.06」 「마리&8호기」 5조 중 하나를 골라 높이 445m의 도쿄 풍경을 배경으로 합성 촬영할 수 있었고 오리지널 대지 포함 1,800엔, 대지의 QR코드로 사진 데이터를 내려받을 수 있었다. 촬영만 하면 무료로 참가할 수 있었고 캐릭터와 일부 배경은 합성 이미지였다.</p><h4>관련 정보</h4><p>특설 숍에서는 스카이트리 한정 과자, 소프트 합성피혁 파우치와 가방, 캐릭터 컬러 열전도 스푼, 도쿄 스카이트리와 에반게리온 실루엣 샷 글라스, 입체 이펙트 아크릴 스탠드 등 오리지널 굿즈를 팔았고 3,000엔(세금 포함) 이상 구매하면 오리지널 쇼퍼백을 줬다. 기념 메달 뒷면에는 날짜와 이름을 새길 수 있었다. 340층 SKYTREE CAFE에서는 컬래버 카페가 열려 테이블에 제3신도쿄시립 제1중학교 교실을 이미지한 낙서가 있었고 신지와 카오루의 피아노 연탄을 이미지한 「피아노 치즈케이크 Ver. 신지&카오루」와 아스카 이미지 블러드 오렌지 주스 등을 제공했으며 컬래버 푸드 1품마다 오리지널 코스터를 랜덤으로 1장 줬다. 밤에는 덴보 데크 창유리를 스크린으로 『「잔혹한 천사의 테제」 스카이트리 라운드 시어터 Ver. a.k.a 다카하시 요코 from KING SUPER LIVE』가 매일 밤 상영됐고, 탑의 특별 라이팅은 초호기·0호기·2호기·Mark.06·8호기 기체 컬러 5종이 3분마다 바뀌었으며 일정은 도쿄 스카이트리 공식 홈페이지에서 안내했다.</p>",
+      "<h4>Resumen</h4><p>El informe de la reportera oficial de EVA INFO, Hina Noro, se publicó el viernes 22 de enero de 2021, con fotos tomadas antes de la apertura del miércoles 23 de diciembre de 2020. El Proyecto EVANGELION Tokyo Skytree se celebró en el Tembo Deck (350 m) y la Tembo Galleria (450 m) de Tokyo Skytree, de 634 m, inicialmente hasta el miércoles 31 de marzo de 2021 y luego prorrogado hasta el domingo 11 de julio de 2021; la colaboración era gratuita, con entrada al mirador aparte. Las estaciones más cercanas son Tokyo Skytree y Oshiage (Skytree-mae) de la línea Tobu Skytree; las entradas se vendían en el mostrador de la cuarta planta, el informe recomienda el billete combinado para ambas plantas y se entregaba un folleto de la colaboración.</p><h4>Detalles</h4><p>Las ventanas del Tembo Deck a 350 m estaban cubiertas de letras de alerta; los dos ascensores a la Tembo Galleria a 450 m eran temáticos de tapón de entrada, con diseños del GeoFront y Tokio-3 al atardecer dentro. En la entrada de la Galleria, la cabeza de la Unidad-01 irrumpía con el cuerno clavado en el techo; las paredes inclinadas llevaban frases célebres y menores, además de presentaciones de personajes y unidades. La mascota oficial Sorakara-chan recibía con traje de Rei por tiempo limitado, en horarios y lugares no especificados. La Galleria tenía un punto fotográfico del mundo rojo tras el Casi Tercer Impacto de 3.0 con figura a tamaño real de Rei con traje negro (nombre provisional), y un núcleo atravesado por un Cuchillo Progresivo con gráficos y sonido. Al final se exponían dioramas seleccionados de Kaiyodo Evangelion Figure World. El servicio fotográfico limitado de la planta 445 funcionaba de 9:00 a 19:30: foto compuesta con una de cinco parejas (Shinji y Unidad-01, Rei y Unidad-00, Asuka y Unidad-02, Kaworu y Mark.06, Mari y Unidad-08) ante la vista de Tokio a 445 m por 1.800 yenes con soporte original cuyo código QR permitía descargar la foto; participar sin comprar era gratis y los personajes y algunos fondos eran imágenes compuestas.</p><h4>Relacionado</h4><p>La tienda especial vendía dulces limitados de Skytree, neceseres y bolsas de cuero sintético suave, cucharas conductoras de calor en colores de personajes, vasos de chupito con siluetas de Skytree y Evangelion, soportes acrílicos con efecto 3D y otros productos originales, con bolsa original por compras de 3.000 yenes o más impuestos incluidos; las medallas conmemorativas podían grabarse con fecha y nombre al dorso. SKYTREE CAFE, en la planta 340, acogió el café de colaboración, con grafitis de mesa estilo aula de la escuela secundaria n.º 1 de Tokio-3 y menú con la Tarta de queso piano Ver. Shinji y Kaworu, inspirada en su dúo de piano, y zumo de naranja sanguina temático de Asuka; cada plato de colaboración incluía un posavasos original aleatorio. Cada noche, las ventanas del Tembo Deck proyectaban la versión Skytree Round Theater de «A Cruel Angel's Thesis» (Yoko Takahashi from KING SUPER LIVE) con clips de Neon Genesis Evangelion, y la iluminación especial de la torre alternaba cada tres minutos los colores de Unidad-01, Unidad-00, Unidad-02, Mark.06 y Unidad-08, según horario publicado en el sitio oficial de Tokyo Skytree.</p>",
+      "<h4>Aperçu</h4><p>Le reportage de la reporter officielle d'EVA INFO, Hina Noro, a été publié le vendredi 22 janvier 2021, avec des photos prises avant l'ouverture du mercredi 23 décembre 2020. Le Projet EVANGELION Tokyo Skytree s'est tenu au Tembo Deck (350 m) et à la Tembo Galleria (450 m) de Tokyo Skytree, haute de 634 m, d'abord jusqu'au mercredi 31 mars 2021 puis prolongé jusqu'au dimanche 11 juillet 2021 ; la collaboration était gratuite, l'entrée de l'observatoire étant payée séparément. Les gares les plus proches sont Tokyo Skytree et Oshiage (Skytree-mae) sur la ligne Tobu Skytree ; les billets se vendaient au comptoir du 4e étage, le reportage recommande le billet combiné pour les deux étages et une brochure de la collaboration était remise.</p><h4>Détails</h4><p>Les vitres du Tembo Deck à 350 m étaient couvertes de lettres d'alerte ; les deux ascenseurs vers la Tembo Galleria à 450 m étaient thématisés entry plug, avec GeoFront et Tokyo-3 au couchant à l'intérieur. À l'entrée de la Galleria, la tête de l'Unité-01 jaillissait, corne plantée dans le plafond ; les parois inclinées portaient répliques célèbres et mineures, ainsi que présentations des personnages et unités. La mascotte officielle Sorakara-chan accueillait en combinaison de Rei pour une durée limitée, à des horaires et lieux non précisés. La Galleria comptait un spot photo du monde rouge après le Quasi-Troisième Impact de 3.0 avec figurine grandeur nature de Rei en combinaison noire (nom provisoire), et un noyau transpercé par un Couteau Progressif avec graphismes et son. Des dioramas choisis de Kaiyodo Evangelion Figure World étaient exposés au bout de la Galleria. Le service photo limité de l'étage 445 fonctionnait de 9h00 à 19h30 : photo composée avec l'un de cinq duos (Shinji et Unité-01, Rei et Unité-00, Asuka et Unité-02, Kaworu et Mark.06, Mari et Unité-08) devant la vue de Tokyo à 445 m pour 1 800 yens, support original inclus dont le QR code permettait de télécharger la photo ; participer sans acheter était gratuit et personnages et certains fonds étaient des images composites.</p><h4>Liens</h4><p>La boutique spéciale vendait confiseries limitées Skytree, pochettes et sacs en cuir synthétique souple, cuillères conductrices aux couleurs des personnages, verres à shot aux silhouettes de Skytree et Evangelion, supports acryliques à effet 3D et autres produits originaux, avec sac original dès 3 000 yens d'achat taxes comprises ; les médailles commémoratives pouvaient être gravées au dos d'une date et d'un nom. Le SKYTREE CAFE de l'étage 340 accueillait le café de collaboration, graffitis de table style salle de classe du collège n°1 de Tokyo-3 et menu comprenant le Cheesecake piano Ver. Shinji et Kaworu, inspiré de leur duo, et un jus d'orange sanguine sur le thème d'Asuka ; chaque plat de collaboration donnait un sous-verre original aléatoire. Chaque nuit, les vitres du Tembo Deck projetaient la version Skytree Round Theater d'« A Cruel Angel's Thesis » (Yoko Takahashi from KING SUPER LIVE) avec des extraits de Neon Genesis Evangelion, et l'éclairage spécial de la tour alternait toutes les trois minutes les couleurs des Unités-01, 00, 02, Mark.06 et 08, selon un horaire publié sur le site officiel de Tokyo Skytree.</p>"
+    ],
+    "d": [
+      "官方記者野呂陽菜報告 2020 年 12 月 23 日至 2021 年 7 月 11 日在東京晴空塔天望甲板與天望迴廊舉行的聯動，涵蓋初號機頭部、拍照服務、商店、咖啡廳與夜間燈光。",
+      "官方記者野呂陽菜報告 2020 年 12 月 23 日至 2021 年 7 月 11 日在東京晴空塔天望甲板與天望迴廊舉行的聯動，涵蓋初號機頭部、拍照服務、商店、咖啡廳與夜間燈光。",
+      "官方记者野吕阳菜报告 2020 年 12 月 23 日至 2021 年 7 月 11 日在东京晴空塔天望甲板与天望回廊举行的联动，涵盖初号机头部、拍照服务、商店、咖啡厅与夜间灯光。",
+      "Official reporter Hina Noro reported on the collaboration held 23 December 2020 to 11 July 2021 at Tokyo Skytree's Tembo Deck and Tembo Galleria, covering the Unit-01 head, photo service, shop, cafe and night lighting.",
+      "公式レポーター野呂陽菜が、2020年12月23日から2021年7月11日まで東京スカイツリー天望デッキと天望回廊で開催されたコラボを取材し、初号機頭部、フォトサービス、ショップ、カフェ、夜間ライティングを紹介した。",
+      "공식 리포터 노로 히나가 2020년 12월 23일부터 2021년 7월 11일까지 도쿄 스카이트리 덴보 데크와 덴보 갤러리아에서 열린 컬래버를 취재해 초호기 머리, 포토 서비스, 숍, 카페, 야간 라이팅을 소개했다.",
+      "La reportera oficial Hina Noro cubrió la colaboración del 23 de diciembre de 2020 al 11 de julio de 2021 en Tembo Deck y Tembo Galleria de Tokyo Skytree, con la cabeza de la Unidad-01, servicio fotográfico, tienda, café e iluminación nocturna.",
+      "La reporter officielle Hina Noro a couvert la collaboration du 23 décembre 2020 au 11 juillet 2021 au Tembo Deck et à la Tembo Galleria de Tokyo Skytree : tête de l'Unité-01, service photo, boutique, café et éclairage nocturne."
+    ],
+    "p1": [
+      "期間：2020-12-23 至 2021-07-11（原定至 2021-03-31）",
+      "期間：2020-12-23 至 2021-07-11（原定至 2021-03-31）",
+      "期间：2020-12-23 至 2021-07-11（原定至 2021-03-31）",
+      "Period: 23 Dec 2020 - 11 Jul 2021 (originally to 31 Mar 2021)",
+      "期間：2020-12-23～2021-07-11（当初2021-03-31まで）",
+      "기간: 2020-12-23~2021-07-11(당초 2021-03-31까지)",
+      "Periodo: 23 dic 2020 - 11 jul 2021 (inicialmente hasta 31 mar 2021)",
+      "Période : 23 déc. 2020 - 11 juil. 2021 (d'abord jusqu'au 31 mars 2021)"
+    ],
+    "p2": [
+      "地點：東京晴空塔 天望甲板（350 米）／天望迴廊（450 米）",
+      "地點：東京晴空塔 天望甲板（350 米）／天望迴廊（450 米）",
+      "地点：东京晴空塔 天望甲板（350 米）／天望回廊（450 米）",
+      "Venue: Tokyo Skytree Tembo Deck (350m) / Tembo Galleria (450m)",
+      "会場：東京スカイツリー 天望デッキ（350m）／天望回廊（450m）",
+      "장소: 도쿄 스카이트리 덴보 데크(350m)/덴보 갤러리아(450m)",
+      "Lugar: Tokyo Skytree Tembo Deck (350 m) / Tembo Galleria (450 m)",
+      "Lieu : Tokyo Skytree Tembo Deck (350 m) / Tembo Galleria (450 m)"
+    ],
+    "gal1": [
+      "窗面上的「緊急」警報文字特寫",
+      "窗面上的「緊急」警報文字特寫",
+      "窗面上的“紧急”警报文字特写",
+      "Close-up of the emergency warning lettering on the windows",
+      "窓面の「緊急」警報文字のアップ",
+      "창면의 「긴급」 경보 문자 클로즈업",
+      "Primer plano de las letras de emergencia en las ventanas",
+      "Gros plan sur les lettres d'urgence sur les vitres"
+    ],
+    "gal2": [
+      "野呂陽菜站在初號機與東京晴空塔海報柱旁",
+      "野呂陽菜站在初號機與東京晴空塔海報柱旁",
+      "野吕阳菜站在初号机与东京晴空塔海报柱旁",
+      "Hina Noro beside a pillar poster of Unit-01 and Tokyo Skytree",
+      "初号機と東京スカイツリーのポスター柱の横に立つ野呂陽菜",
+      "초호기와 도쿄 스카이트리 포스터 기둥 옆의 노로 히나",
+      "Hina Noro junto a un pilar con póster de la Unidad-01 y Tokyo Skytree",
+      "Hina Noro près d'un pilier avec affiche de l'Unité-01 et de Tokyo Skytree"
+    ],
+    "gal3": [
+      "東京晴空塔城資訊牆與聯動看板",
+      "東京晴空塔城資訊牆與聯動看板",
+      "东京晴空塔城信息墙与联动看板",
+      "Tokyo Skytree Town information wall with collaboration boards",
+      "東京スカイツリータウンの案内壁とコラボ看板",
+      "도쿄 스카이트리 타운 안내 벽과 컬래버 간판",
+      "Muro de información de Tokyo Skytree Town con paneles de la colaboración",
+      "Mur d'information de Tokyo Skytree Town avec panneaux de la collaboration"
+    ],
+    "gal4": [
+      "4 樓售票櫃檯大廳，野呂陽菜指向櫃檯",
+      "4 樓售票櫃檯大廳，野呂陽菜指向櫃檯",
+      "4 楼售票柜台大厅，野吕阳菜指向柜台",
+      "Fourth-floor ticket counter hall, Hina Noro pointing to the counter",
+      "4階チケットカウンターホールでカウンターを指す野呂陽菜",
+      "4층 티켓 카운터 홀에서 카운터를 가리키는 노로 히나",
+      "Hall de taquillas de la cuarta planta, Hina Noro señalando el mostrador",
+      "Hall des billetteries du 4e étage, Hina Noro montrant le comptoir"
+    ],
+    "gal5": [
+      "野呂陽菜在售票櫃檯購買入場券",
+      "野呂陽菜在售票櫃檯購買入場券",
+      "野吕阳菜在售票柜台购买入场券",
+      "Hina Noro buying admission tickets at the counter",
+      "チケットカウンターで入場券を購入する野呂陽菜",
+      "티켓 카운터에서 입장권을 구매하는 노로 히나",
+      "Hina Noro comprando entradas en el mostrador",
+      "Hina Noro achetant des billets au comptoir"
+    ],
+    "gal6": [
+      "350 米天望甲板窗面滿布警報與警戒文字",
+      "350 米天望甲板窗面滿布警報與警戒文字",
+      "350 米天望甲板窗面满布警报与警戒文字",
+      "Warning lettering covering the 350m Tembo Deck windows",
+      "高さ350m天望デッキの窓一面の警報・警戒文字",
+      "높이 350m 덴보 데크 창면을 덮은 경보·경계 문자",
+      "Letras de alerta cubriendo las ventanas del Tembo Deck a 350 m",
+      "Lettres d'alerte couvrant les vitres du Tembo Deck à 350 m"
+    ],
+    "gal7": [
+      "插入栓風格電梯入口（一款設計）",
+      "插入栓風格電梯入口（一款設計）",
+      "插入栓风格电梯入口（一款设计）",
+      "Entry-plug-styled lift entrance, one of the two designs",
+      "エントリープラグ風エレベーター入口（2種のうち1種）",
+      "엔트리 플러그 풍 엘리베이터 입구(2종 중 1종)",
+      "Entrada del ascensor estilo tapón de entrada, uno de los dos diseños",
+      "Entrée d'ascenseur style entry plug, un des deux designs"
+    ],
+    "gal8": [
+      "EVA-01 標示的插入栓風格電梯門",
+      "EVA-01 標示的插入栓風格電梯門",
+      "EVA-01 标示的插入栓风格电梯门",
+      "Entry-plug-styled lift doors marked EVA-01",
+      "EVA-01表記のエントリープラグ風エレベーター扉",
+      "EVA-01 표기의 엔트리 플러그 풍 엘리베이터 문",
+      "Puertas del ascensor estilo tapón de entrada con marca EVA-01",
+      "Portes d'ascenseur style entry plug marquées EVA-01"
+    ],
+    "gal9": [
+      "電梯內可見 GeoFront 圖案的牆面",
+      "電梯內可見 GeoFront 圖案的牆面",
+      "电梯内可见 GeoFront 图案的墙面",
+      "Lift interior wall showing the GeoFront design",
+      "ジオフロントが見えるエレベーター内の壁面",
+      "지오프론트가 보이는 엘리베이터 내부 벽면",
+      "Pared interior del ascensor con diseño del GeoFront",
+      "Paroi intérieure de l'ascenseur avec le GeoFront"
+    ],
+    "gal10": [
+      "電梯內夕陽下的第 3 新東京市圖案",
+      "電梯內夕陽下的第 3 新東京市圖案",
+      "电梯内夕阳下的第 3 新东京市图案",
+      "Lift interior with Tokyo-3 at sunset design",
+      "夕陽の第3新東京市デザインのエレベーター内",
+      "석양의 제3신도쿄시 디자인의 엘리베이터 내부",
+      "Interior del ascensor con Tokio-3 al atardecer",
+      "Intérieur de l'ascenseur avec Tokyo-3 au couchant"
+    ],
+    "gal11": [
+      "天望迴廊入口「EVANGELION 東京晴空塔計劃」招牌與初號機頭部",
+      "天望迴廊入口「EVANGELION 東京晴空塔計劃」招牌與初號機頭部",
+      "天望回廊入口“EVANGELION 东京晴空塔计划”招牌与初号机头部",
+      "Tembo Galleria entrance sign with the Unit-01 head behind",
+      "天望回廊入口の「EVANGELION トウキョウスカイツリー計画」看板と初号機頭部",
+      "덴보 갤러리아 입구 간판과 뒤의 초호기 머리",
+      "Letrero de entrada de Tembo Galleria con la cabeza de la Unidad-01 detrás",
+      "Enseigne d'entrée de la Tembo Galleria avec la tête de l'Unité-01 derrière"
+    ],
+    "gal12": [
+      "破塔而出的初號機頭部全景，野呂陽菜背向鏡頭",
+      "破塔而出的初號機頭部全景，野呂陽菜背向鏡頭",
+      "破塔而出的初号机头部全景，野吕阳菜背向镜头",
+      "Wide view of the Unit-01 head bursting through, Hina Noro from behind",
+      "突き破る初号機頭部の全景と後ろ姿の野呂陽菜",
+      "뚫고 나온 초호기 머리의 전경과 뒷모습의 노로 히나",
+      "Vista amplia de la cabeza de la Unidad-01 irrumpiendo, Hina Noro de espaldas",
+      "Vue large de la tête de l'Unité-01 jaillissant, Hina Noro de dos"
+    ],
+    "gal13": [
+      "初號機頭部側面與天望迴廊窗景",
+      "初號機頭部側面與天望迴廊窗景",
+      "初号机头部侧面与天望回廊窗景",
+      "Side view of the Unit-01 head and Galleria windows",
+      "初号機頭部の側面と天望回廊の窓景色",
+      "초호기 머리 측면과 덴보 갤러리아 창 풍경",
+      "Vista lateral de la cabeza de la Unidad-01 y ventanas de la Galleria",
+      "Vue latérale de la tête de l'Unité-01 et fenêtres de la Galleria"
+    ],
+    "gal14": [
+      "初號機頭部近景與野呂陽菜合影",
+      "初號機頭部近景與野呂陽菜合影",
+      "初号机头部近景与野吕阳菜合影",
+      "Close view of the Unit-01 head with Hina Noro",
+      "初号機頭部の近景と野呂陽菜",
+      "초호기 머리 근경과 노로 히나",
+      "Vista cercana de la cabeza de la Unidad-01 con Hina Noro",
+      "Vue rapprochée de la tête de l'Unité-01 avec Hina Noro"
+    ],
+    "gal15": [
+      "初號機頭角刺入天花板的特寫",
+      "初號機頭角刺入天花板的特寫",
+      "初号机头角刺入天花板的特写",
+      "Close-up of the Unit-01 horn piercing the ceiling",
+      "天井に突き刺さる初号機の角のアップ",
+      "천장에 박힌 초호기 뿔 클로즈업",
+      "Primer plano del cuerno de la Unidad-01 clavado en el techo",
+      "Gros plan sur la corne de l'Unité-01 plantée dans le plafond"
+    ],
+    "gal16": [
+      "天望迴廊斜坡牆面的名台詞文字牆",
+      "天望迴廊斜坡牆面的名台詞文字牆",
+      "天望回廊斜坡墙面的名台词文字墙",
+      "Famous-lines text wall along the sloping Galleria",
+      "天望回廊スロープ壁面の名台詞文字壁",
+      "덴보 갤러리아 경사 벽면의 명대사 문자 벽",
+      "Muro de frases célebres en la rampa de la Galleria",
+      "Mur de répliques célèbres le long de la rampe de la Galleria"
+    ],
+    "gal17": [
+      "穿綾波麗駕駛服的 Sorakara-chan 在迴廊迎客",
+      "穿綾波麗駕駛服的 Sorakara-chan 在迴廊迎客",
+      "穿绫波丽驾驶服的 Sorakara-chan 在回廊迎客",
+      "Sorakara-chan in Rei plugsuit costume greeting in the Galleria",
+      "綾波レイプラグスーツ姿のソラカラちゃんが回廊でお出迎え",
+      "아야나미 레이 플러그수트 차림의 소라카라짱이 갤러리아에서 맞이함",
+      "Sorakara-chan con traje de Rei recibiendo en la Galleria",
+      "Sorakara-chan en combinaison de Rei accueillant dans la Galleria"
+    ],
+    "gal18": [
+      "Sorakara-chan 與野呂陽菜在迴廊合影",
+      "Sorakara-chan 與野呂陽菜在迴廊合影",
+      "Sorakara-chan 与野吕阳菜在回廊合影",
+      "Sorakara-chan posing with Hina Noro in the Galleria",
+      "回廊でソラカラちゃんと野呂陽菜のツーショット",
+      "갤러리아에서 소라카라짱과 노로 히나의 투샷",
+      "Sorakara-chan posando con Hina Noro en la Galleria",
+      "Sorakara-chan posant avec Hina Noro dans la Galleria"
+    ],
+    "gal19": [
+      "角色介紹展板（碇真嗣）與野呂陽菜",
+      "角色介紹展板（碇真嗣）與野呂陽菜",
+      "角色介绍展板（碇真嗣）与野吕阳菜",
+      "Character introduction panel for Shinji Ikari with Hina Noro",
+      "キャラクター紹介パネル（碇シンジ）と野呂陽菜",
+      "캐릭터 소개 패널(이카리 신지)과 노로 히나",
+      "Panel de presentación de Shinji Ikari con Hina Noro",
+      "Panneau de présentation de Shinji Ikari avec Hina Noro"
+    ],
+    "gal20": [
+      "等身大黑駕駛服綾波麗（暫稱）立像與紅色背景",
+      "等身大黑駕駛服綾波麗（暫稱）立像與紅色背景",
+      "等身大黑驾驶服绫波丽（暂称）立像与红色背景",
+      "Life-size black-plugsuit Rei (provisional name) figure against red backdrop",
+      "等身大の黒プラグスーツのアヤナミレイ（仮称）フィギュアと赤い背景",
+      "등신대 검은 플러그수트 아야나미 레이(가칭) 피규어와 붉은 배경",
+      "Figura a tamaño real de Rei con traje negro (nombre provisional) sobre fondo rojo",
+      "Figurine grandeur nature de Rei en combinaison noire (nom provisoire) sur fond rouge"
+    ],
+    "gal21": [
+      "核心與高振動粒子刀拍照點，野呂陽菜在旁",
+      "核心與高振動粒子刀拍照點，野呂陽菜在旁",
+      "核心与高振动粒子刀拍照点，野吕阳菜在旁",
+      "Core and Progressive Knife photo spot with Hina Noro beside it",
+      "コアとプログレッシブナイフのフォトスポットと横の野呂陽菜",
+      "코어와 프로그레시브 나이프 포토 스폿과 옆의 노로 히나",
+      "Punto fotográfico del núcleo y el Cuchillo Progresivo con Hina Noro",
+      "Spot photo du noyau et du Couteau Progressif avec Hina Noro"
+    ],
+    "gal22": [
+      "野呂陽菜背向鏡頭擺出刺向核心的姿勢",
+      "野呂陽菜背向鏡頭擺出刺向核心的姿勢",
+      "野吕阳菜背向镜头摆出刺向核心的姿势",
+      "Hina Noro from behind posing as if stabbing the core",
+      "コアに刺すポーズを取る後ろ姿の野呂陽菜",
+      "코어를 찌르는 포즈를 취한 뒷모습의 노로 히나",
+      "Hina Noro de espaldas posando como apuñalando el núcleo",
+      "Hina Noro de dos posant comme poignardant le noyau"
+    ],
+    "gal23": [
+      "插在紅色核心上的高振動粒子刀近景",
+      "插在紅色核心上的高振動粒子刀近景",
+      "插在红色核心上的高振动粒子刀近景",
+      "Close view of the Progressive Knife stuck in the red core",
+      "赤いコアに刺さるプログレッシブナイフの近景",
+      "붉은 코어에 꽂힌 프로그레시브 나이프 근경",
+      "Vista cercana del Cuchillo Progresivo clavado en el núcleo rojo",
+      "Vue rapprochée du Couteau Progressif planté dans le noyau rouge"
+    ],
+    "gal24": [
+      "野呂陽菜伸手指向核心拍照點",
+      "野呂陽菜伸手指向核心拍照點",
+      "野吕阳菜伸手指向核心拍照点",
+      "Hina Noro reaching toward the core photo spot",
+      "コアのフォトスポットに手を伸ばす野呂陽菜",
+      "코어 포토 스폿에 손을 뻗는 노로 히나",
+      "Hina Noro extendiendo la mano hacia el punto del núcleo",
+      "Hina Noro tendant la main vers le spot du noyau"
+    ],
+    "gal25": [
+      "天望迴廊末段走道與窗外東京景色",
+      "天望迴廊末段走道與窗外東京景色",
+      "天望回廊末段走道与窗外东京景色",
+      "End section of the Tembo Galleria walkway with Tokyo view",
+      "天望回廊最終地点の通路と窓外の東京景色",
+      "덴보 갤러리아 끝부분 통로와 창밖 도쿄 풍경",
+      "Tramo final de la pasarela de Tembo Galleria con vista de Tokio",
+      "Section finale de la passerelle Tembo Galleria avec vue sur Tokyo"
+    ],
+    "gal26": [
+      "海洋堂模型展展示櫃與野呂陽菜",
+      "海洋堂模型展展示櫃與野呂陽菜",
+      "海洋堂模型展展示柜与野吕阳菜",
+      "Kaiyodo figure exhibition case with Hina Noro",
+      "海洋堂フィギュア展示ケースと野呂陽菜",
+      "카이요도 피규어 전시 케이스와 노로 히나",
+      "Vitrina de figuras Kaiyodo con Hina Noro",
+      "Vitrine de figurines Kaiyodo avec Hina Noro"
+    ],
+    "gal27": [
+      "海洋堂 2 號機場景模型與野呂陽菜",
+      "海洋堂 2 號機場景模型與野呂陽菜",
+      "海洋堂 2 号机场景模型与野吕阳菜",
+      "Kaiyodo Unit-02 scene diorama with Hina Noro",
+      "海洋堂2号機シーンモデルと野呂陽菜",
+      "카이요도 2호기 장면 디오라마와 노로 히나",
+      "Diorama de escena de la Unidad-02 de Kaiyodo con Hina Noro",
+      "Diorama de scène de l'Unité-02 par Kaiyodo avec Hina Noro"
+    ],
+    "gal28": [
+      "聯動拍照服務說明板：445 樓、9:00–19:30、1,800 日圓",
+      "聯動拍照服務說明板：445 樓、9:00–19:30、1,800 日圓",
+      "联动拍照服务说明板：445 楼、9:00–19:30、1,800 日元",
+      "Collaboration photo service board: Floor 445, 9:00-19:30, 1,800 yen",
+      "コラボフォトサービス案内：フロア445、9:00～19:30、1,800円",
+      "컬래버 포토 서비스 안내: 445층, 9:00–19:30, 1,800엔",
+      "Panel del servicio fotográfico: planta 445, 9:00-19:30, 1.800 yenes",
+      "Panneau du service photo : étage 445, 9h00-19h30, 1 800 yens"
+    ],
+    "gal29": [
+      "野呂陽菜看著拍照服務角色選擇看板",
+      "野呂陽菜看著拍照服務角色選擇看板",
+      "野吕阳菜看著拍照服务角色选择看板",
+      "Hina Noro looking at the photo service character board",
+      "フォトサービスのキャラクター選択看板を見る野呂陽菜",
+      "포토 서비스 캐릭터 선택 간판을 보는 노로 히나",
+      "Hina Noro mirando el panel de personajes del servicio fotográfico",
+      "Hina Noro regardant le panneau des personnages du service photo"
+    ],
+    "gal30": [
+      "拍照服務綠幕攝影區",
+      "拍照服務綠幕攝影區",
+      "拍照服务绿幕摄影区",
+      "Green-screen area of the photo service",
+      "フォトサービスのグリーンバック撮影エリア",
+      "포토 서비스 그린스크린 촬영 구역",
+      "Zona de pantalla verde del servicio fotográfico",
+      "Zone fond vert du service photo"
+    ],
+    "gal31": [
+      "與明日香及 2 號機合成的紀念照片卡紙",
+      "與明日香及 2 號機合成的紀念照片卡紙",
+      "与明日香及 2 号机合成的纪念照片卡纸",
+      "Souvenir photo mount composited with Asuka and Unit-02",
+      "アスカと2号機と合成された記念写真の台紙",
+      "아스카와 2호기와 합성된 기념사진 대지",
+      "Foto recuerdo compuesta con Asuka y la Unidad-02",
+      "Photo souvenir composée avec Asuka et l'Unité-02"
+    ],
+    "gal32": [
+      "野呂陽菜手持聯動小冊子與商品",
+      "野呂陽菜手持聯動小冊子與商品",
+      "野吕阳菜手持联动小册子与商品",
+      "Hina Noro holding the collaboration pamphlet and goods",
+      "コラボパンフレットとグッズを持つ野呂陽菜",
+      "컬래버 팸플릿과 굿즈를 든 노로 히나",
+      "Hina Noro sosteniendo el folleto y productos de la colaboración",
+      "Hina Noro tenant la brochure et des produits de la collaboration"
+    ],
+    "gal33": [
+      "特設商店貨架與提籃選購的野呂陽菜",
+      "特設商店貨架與提籃選購的野呂陽菜",
+      "特设商店货架与提篮选购的野吕阳菜",
+      "Special shop shelves with Hina Noro shopping with a basket",
+      "特設ショップの棚と籠で選ぶ野呂陽菜",
+      "특설 숍 진열대와 바구니로 고르는 노로 히나",
+      "Estanterías de la tienda especial con Hina Noro comprando",
+      "Rayons de la boutique spéciale avec Hina Noro faisant ses achats"
+    ],
+    "gal34": [
+      "特設商店聯動商品陳列桌",
+      "特設商店聯動商品陳列桌",
+      "特设商店联动商品陈列桌",
+      "Display table of collaboration goods in the special shop",
+      "特設ショップのコラボグッズ陳列テーブル",
+      "특설 숍 컬래버 굿즈 진열 테이블",
+      "Mesa de exposición de productos de la colaboración",
+      "Table d'exposition des produits de la collaboration"
+    ],
+    "gal35": [
+      "聯動菓子與盒裝商品貨架",
+      "聯動菓子與盒裝商品貨架",
+      "联动菓子与盒装商品货架",
+      "Shelf of collaboration sweets and boxed goods",
+      "コラボ菓子と箱入りグッズの棚",
+      "컬래버 과자와 박스 굿즈 진열대",
+      "Estantería de dulces y productos en caja de la colaboración",
+      "Rayon de confiseries et produits en boîte de la collaboration"
+    ],
+    "gal36": [
+      "角色圖案聯動商品貨架",
+      "角色圖案聯動商品貨架",
+      "角色图案联动商品货架",
+      "Shelf of character-design collaboration goods",
+      "キャラクターデザインのコラボグッズ棚",
+      "캐릭터 디자인 컬래버 굿즈 진열대",
+      "Estantería de productos con diseños de personajes",
+      "Rayon de produits aux designs de personnages"
+    ],
+    "gal37": [
+      "野呂陽菜展示晴空塔限定小袋與手提袋",
+      "野呂陽菜展示晴空塔限定小袋與手提袋",
+      "野吕阳菜展示晴空塔限定小袋与手提袋",
+      "Hina Noro showing Skytree-limited pouch and tote bag",
+      "スカイツリー限定ポーチとバッグを見せる野呂陽菜",
+      "스카이트리 한정 파우치와 가방을 보여주는 노로 히나",
+      "Hina Noro mostrando neceser y bolsa limitados de Skytree",
+      "Hina Noro montrant pochette et sac limités Skytree"
+    ],
+    "gal38": [
+      "野呂陽菜展示角色配色導熱匙",
+      "野呂陽菜展示角色配色導熱匙",
+      "野吕阳菜展示角色配色导热匙",
+      "Hina Noro showing character-colour heat-conducting spoons",
+      "キャラクターカラーの熱伝導スプーンを見せる野呂陽菜",
+      "캐릭터 컬러 열전도 스푼을 보여주는 노로 히나",
+      "Hina Noro mostrando cucharas conductoras de calor en colores de personajes",
+      "Hina Noro montrant des cuillères conductrices aux couleurs des personnages"
+    ],
+    "gal39": [
+      "手持晴空塔與福音戰士剪影小酒杯，背景為東京市景",
+      "手持晴空塔與福音戰士剪影小酒杯，背景為東京市景",
+      "手持晴空塔与福音战士剪影小酒杯，背景为东京市景",
+      "Hand holding silhouette shot glass against the Tokyo view",
+      "東京の景色を背景に持つスカイツリーとエヴァのシルエットショットグラス",
+      "도쿄 풍경을 배경으로 든 스카이트리와 에바 실루엣 샷 글라스",
+      "Mano sosteniendo vaso de chupito con siluetas frente a la vista de Tokio",
+      "Main tenant un verre à shot aux silhouettes devant la vue de Tokyo"
+    ],
+    "gal40": [
+      "野呂陽菜展示零號機立體特效壓克力立牌",
+      "野呂陽菜展示零號機立體特效壓克力立牌",
+      "野吕阳菜展示零号机立体特效压克力立牌",
+      "Hina Noro showing the Unit-00 effect acrylic stand",
+      "零号機の立体エフェクトアクリルスタンドを見せる野呂陽菜",
+      "0호기 입체 이펙트 아크릴 스탠드를 보여주는 노로 히나",
+      "Hina Noro mostrando el soporte acrílico con efecto de la Unidad-00",
+      "Hina Noro montrant le support acrylique à effet de l'Unité-00"
+    ],
+    "gal41": [
+      "一排機體立體特效壓克力立牌",
+      "一排機體立體特效壓克力立牌",
+      "一排机体立体特效压克力立牌",
+      "Row of unit effect acrylic stands",
+      "並んだ機体の立体エフェクトアクリルスタンド",
+      "늘어선 기체 입체 이펙트 아크릴 스탠드",
+      "Fila de soportes acrílicos con efecto de las unidades",
+      "Rangée de supports acryliques à effet des unités"
+    ],
+    "gal42": [
+      "野呂陽菜在特設商店展示原創購物袋",
+      "野呂陽菜在特設商店展示原創購物袋",
+      "野吕阳菜在特设商店展示原创购物袋",
+      "Hina Noro showing the original shopper bag in the special shop",
+      "特設ショップでオリジナルショッパーを見せる野呂陽菜",
+      "특설 숍에서 오리지널 쇼퍼백을 보여주는 노로 히나",
+      "Hina Noro mostrando la bolsa original en la tienda especial",
+      "Hina Noro montrant le sac original dans la boutique spéciale"
+    ],
+    "gal43": [
+      "野呂陽菜操作紀念獎牌刻字機",
+      "野呂陽菜操作紀念獎牌刻字機",
+      "野吕阳菜操作纪念奖牌刻字机",
+      "Hina Noro using the commemorative medal engraving machine",
+      "記念メダル刻印機を操作する野呂陽菜",
+      "기념 메달 각인기를 조작하는 노로 히나",
+      "Hina Noro usando la máquina de grabado de medallas conmemorativas",
+      "Hina Noro utilisant la machine à graver les médailles commémoratives"
+    ],
+    "gal44": [
+      "340 樓 SKYTREE CAFE 聯動咖啡廳入口",
+      "340 樓 SKYTREE CAFE 聯動咖啡廳入口",
+      "340 楼 SKYTREE CAFE 联动咖啡厅入口",
+      "Entrance of the collaboration cafe at SKYTREE CAFE on Floor 340",
+      "フロア340 SKYTREE CAFEコラボカフェ入口",
+      "340층 SKYTREE CAFE 컬래버 카페 입구",
+      "Entrada del café de colaboración en SKYTREE CAFE, planta 340",
+      "Entrée du café de collaboration au SKYTREE CAFE, étage 340"
+    ],
+    "gal45": [
+      "聯動咖啡廳餐牌看板",
+      "聯動咖啡廳餐牌看板",
+      "联动咖啡厅餐牌看板",
+      "Collaboration cafe menu boards",
+      "コラボカフェのメニュー看板",
+      "컬래버 카페 메뉴 간판",
+      "Paneles de menú del café de colaboración",
+      "Panneaux de menu du café de collaboration"
+    ],
+    "gal46": [
+      "鋼琴芝士蛋糕與聯動飲品擺在窗邊桌上",
+      "鋼琴芝士蛋糕與聯動飲品擺在窗邊桌上",
+      "钢琴芝士蛋糕与联动饮品摆在窗边桌上",
+      "Piano cheesecake and collaboration drinks on a window table",
+      "窓際テーブルに並ぶピアノチーズケーキとコラボドリンク",
+      "창가 테이블에 놓인 피아노 치즈케이크와 컬래버 음료",
+      "Tarta de queso piano y bebidas de la colaboración en mesa junto a la ventana",
+      "Cheesecake piano et boissons de la collaboration sur une table près de la fenêtre"
+    ],
+    "gal47": [
+      "咖啡廳窗邊座位與綾波麗柱面圖案",
+      "咖啡廳窗邊座位與綾波麗柱面圖案",
+      "咖啡厅窗边座位与绫波丽柱面图案",
+      "Cafe window seats and Rei pillar graphic",
+      "カフェ窓際席と綾波レイの柱面グラフィック",
+      "카페 창가 좌석과 아야나미 레이 기둥 그래픽",
+      "Asientos junto a la ventana y gráfico de Rei en el pilar",
+      "Sièges près des fenêtres et graphique de Rei sur le pilier"
+    ],
+    "gal48": [
+      "第 1 中學教室風格桌面塗鴉與鋼琴芝士蛋糕",
+      "第 1 中學教室風格桌面塗鴉與鋼琴芝士蛋糕",
+      "第 1 中学教室风格桌面涂鸦与钢琴芝士蛋糕",
+      "Classroom-style table graffiti with the piano cheesecake",
+      "第壱中学校教室風テーブルの落書きとピアノチーズケーキ",
+      "제1중학교 교실 풍 테이블 낙서와 피아노 치즈케이크",
+      "Grafitis de mesa estilo aula con la tarta de queso piano",
+      "Graffitis de table style salle de classe avec le cheesecake piano"
+    ],
+    "gal49": [
+      "野呂陽菜在咖啡廳品嚐鋼琴芝士蛋糕",
+      "野呂陽菜在咖啡廳品嚐鋼琴芝士蛋糕",
+      "野吕阳菜在咖啡厅品尝钢琴芝士蛋糕",
+      "Hina Noro tasting the piano cheesecake in the cafe",
+      "カフェでピアノチーズケーキを味わう野呂陽菜",
+      "카페에서 피아노 치즈케이크를 맛보는 노로 히나",
+      "Hina Noro probando la tarta de queso piano en el café",
+      "Hina Noro goûtant le cheesecake piano au café"
+    ],
+    "gal50": [
+      "野呂陽菜舉起明日香主題血橙汁",
+      "野呂陽菜舉起明日香主題血橙汁",
+      "野吕阳菜举起明日香主题血橙汁",
+      "Hina Noro holding up the Asuka-themed blood orange juice",
+      "アスカイメージのブラッドオレンジジュースを掲げる野呂陽菜",
+      "아스카 이미지 블러드 오렌지 주스를 들어 보이는 노로 히나",
+      "Hina Noro levantando el zumo de naranja sanguina temático de Asuka",
+      "Hina Noro levant le jus d'orange sanguine sur le thème d'Asuka"
+    ],
+    "gal51": [
+      "五款聯動原創杯墊攤在桌上",
+      "五款聯動原創杯墊攤在桌上",
+      "五款联动原创杯垫摊在桌上",
+      "Five collaboration original coasters spread on the table",
+      "テーブルに並べたコラボオリジナルコースター5種",
+      "테이블에 펼친 컬래버 오리지널 코스터 5종",
+      "Cinco posavasos originales de la colaboración sobre la mesa",
+      "Cinq sous-verres originaux de la collaboration sur la table"
+    ],
+    "gal52": [
+      "黃昏時天望甲板警報文字窗面",
+      "黃昏時天望甲板警報文字窗面",
+      "黄昏时天望甲板警报文字窗面",
+      "Warning-lettering windows of the Tembo Deck at dusk",
+      "夕方の天望デッキ警報文字窓面",
+      "해 질 녘 덴보 데크 경보 문자 창면",
+      "Ventanas con letras de alerta del Tembo Deck al atardecer",
+      "Vitres aux lettres d'alerte du Tembo Deck au crépuscule"
+    ],
+    "gal53": [
+      "夜間天望甲板窗面投影上映畫面",
+      "夜間天望甲板窗面投影上映畫面",
+      "夜间天望甲板窗面投影上映画面",
+      "Night projection screening on the Tembo Deck windows",
+      "夜の天望デッキ窓面投影上映の様子",
+      "밤의 덴보 데크 창면 투영 상영 모습",
+      "Proyección nocturna en las ventanas del Tembo Deck",
+      "Projection nocturne sur les vitres du Tembo Deck"
+    ],
+    "gal54": [
+      "野呂陽菜觀看夜間窗面投影",
+      "野呂陽菜觀看夜間窗面投影",
+      "野吕阳菜观看夜间窗面投影",
+      "Hina Noro watching the night window projection",
+      "夜の窓面投影を見る野呂陽菜",
+      "밤의 창면 투영을 보는 노로 히나",
+      "Hina Noro viendo la proyección nocturna en las ventanas",
+      "Hina Noro regardant la projection nocturne sur les vitres"
+    ],
+    "gal55": [
+      "夜間藍光下的初號機頭部",
+      "夜間藍光下的初號機頭部",
+      "夜间蓝光下的初号机头部",
+      "Unit-01 head under blue light at night",
+      "夜の青い光の下の初号機頭部",
+      "밤의 푸른 빛 아래 초호기 머리",
+      "Cabeza de la Unidad-01 bajo luz azul de noche",
+      "Tête de l'Unité-01 sous lumière bleue la nuit"
+    ],
+    "gal56": [
+      "夜間紫光下的天望迴廊",
+      "夜間紫光下的天望迴廊",
+      "夜间紫光下的天望回廊",
+      "Tembo Galleria under purple light at night",
+      "夜の紫の光の下の天望回廊",
+      "밤의 보라 빛 아래 덴보 갤러리아",
+      "Tembo Galleria bajo luz púrpura de noche",
+      "Tembo Galleria sous lumière violette la nuit"
+    ],
+    "gal57": [
+      "五種機體配色特別燈光的東京晴空塔合成圖",
+      "五種機體配色特別燈光的東京晴空塔合成圖",
+      "五种机体配色特别灯光的东京晴空塔合成图",
+      "Composite of Tokyo Skytree in the five unit-colour special lightings",
+      "5種の機体カラー特別ライティングの東京スカイツリー合成図",
+      "5종 기체 컬러 특별 라이팅의 도쿄 스카이트리 합성도",
+      "Composición de Tokyo Skytree con las cinco iluminaciones especiales de colores de unidades",
+      "Composite de Tokyo Skytree aux cinq éclairages spéciaux aux couleurs des unités"
+    ],
+    "gal58": [
+      "野呂陽菜站在天望甲板窗前，背景為東京市景",
+      "野呂陽菜站在天望甲板窗前，背景為東京市景",
+      "野吕阳菜站在天望甲板窗前，背景为东京市景",
+      "Hina Noro at the Tembo Deck window with the Tokyo view behind",
+      "東京の景色を背景に天望デッキの窓前に立つ野呂陽菜",
+      "도쿄 풍경을 배경으로 덴보 데크 창 앞에 선 노로 히나",
+      "Hina Noro junto a la ventana del Tembo Deck con vista de Tokio",
+      "Hina Noro devant la fenêtre du Tembo Deck avec vue sur Tokyo"
+    ],
+    "gal59": [
+      "紅色作品介紹牆與天望迴廊走道",
+      "紅色作品介紹牆與天望迴廊走道",
+      "红色作品介绍墙与天望回廊走道",
+      "Red series introduction wall and Galleria walkway",
+      "赤い作品紹介壁と天望回廊の通路",
+      "붉은 작품 소개 벽과 덴보 갤러리아 통로",
+      "Muro rojo de presentación de la serie y pasarela de la Galleria",
+      "Mur rouge de présentation de la série et passerelle de la Galleria"
+    ],
+    "gal60": [
+      "野呂陽菜與穿綾波麗駕駛服的 Sorakara-chan 合影",
+      "野呂陽菜與穿綾波麗駕駛服的 Sorakara-chan 合影",
+      "野吕阳菜与穿绫波丽驾驶服的 Sorakara-chan 合影",
+      "Hina Noro posing with Sorakara-chan in Rei plugsuit costume",
+      "綾波レイプラグスーツ姿のソラカラちゃんと野呂陽菜",
+      "아야나미 레이 플러그수트 차림의 소라카라짱과 노로 히나",
+      "Hina Noro posando con Sorakara-chan con traje de Rei",
+      "Hina Noro posant avec Sorakara-chan en combinaison de Rei"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-421267c987f0084db7a23b1b444c84d6.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4af914a2f3a54a8323e8111cd5773d16.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1bec0a47cf77c369a3c8a956ee7e804f.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5e1a62eb10faf20804ca97ca6d659549.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c36e8f1c3d090a285fc38f918e44cace.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-45a770e52f9420438237cf92f43e52e9.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-106fca54b30fd656667657ae7856a755.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-83c3ade9514065e5783b5baa24356664.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a40d65cca6e32d2b6bc9d004f880dc07.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-59e8b7d5f0b143719375c598676b05f8.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-33720f2dfe59837fcca08093f2f2724a.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-08eb15a7213d44bf51ac7b32ac93be49.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-65bcda837b62dee5e7b80bb1e5c3a65d.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-47b863e83bbbd43c3b27383d8a91a948.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-28eb4474907cf50d1b02af33fcaa04dd.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6e149761bf70a772e364049cdfb1da07.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7479e07be8362a770a6d99e8276367df.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa112811b1f92235ca58cea40013518e.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-52b863e026400ded67fb740adb31a0a0.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ef79d6f4361f17b69bcfbaed556067c6.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e768feae412247990eff65dfae9bc427.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-76d0c49e8f3221b6f4e73689b347e92e.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2a0c3d9fe174d35dcd5de7f078503355.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fefa24421da69d175999d478bb4565d1.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-30ff35226bb0a9691f43a5b007108225.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ecdf0a888c1b69c7a81608f1dc57cf4c.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-21e69084f26bef5e51e9bc95f8209c26.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-05e56a7bae5a8c701e3cb8bf1399f70a.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6fd409c527dd3e6e6bb282434d9c5882.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ebabe4fa909dba6e6748cf99b5e4754a.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-043ce52636e6e869a1b02f3231123412.webp",
+      "altKey": "gal31"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7b8ac6df82a9de733c0fabded3ba2356.webp",
+      "altKey": "gal32"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-af54c4a88ffba8f5db7ad8ccb7282622.webp",
+      "altKey": "gal33"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f8cd1384a448c60859b198b94351f67b.webp",
+      "altKey": "gal34"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14c2d3c3d2cce983042cc91f44af9ad5.webp",
+      "altKey": "gal35"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9e5fb1f6788ff43c7cd58ab1d9a3c979.webp",
+      "altKey": "gal36"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d77a4ba5956449e2197cc6376eabf2c9.webp",
+      "altKey": "gal37"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d1b0609ef1279eb228aa0a3ec61fcbeb.webp",
+      "altKey": "gal38"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e3b2da3d186f5e17818443c60a070ee8.webp",
+      "altKey": "gal39"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2845160a6c8199e77f77067e36db1d48.webp",
+      "altKey": "gal40"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d3dcf952126b758cd516c263f114a414.webp",
+      "altKey": "gal41"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-784b26f477e580a575c1605f172589be.webp",
+      "altKey": "gal42"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aaf42e81c88bc9fe1014a8949b91d120.webp",
+      "altKey": "gal43"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7e9e7e6566b4641e1f23ee7533761bcf.webp",
+      "altKey": "gal44"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3bb920ba96f1536ce128e19dde7c2a24.webp",
+      "altKey": "gal45"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-35dfd0452700036f32181d8a4d935bf9.webp",
+      "altKey": "gal46"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2158e93fa6492416f2572a7225ef6811.webp",
+      "altKey": "gal47"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e6d94fc9299a0d0dad3ea407018c1c08.webp",
+      "altKey": "gal48"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1c5a8a79045a4e9d91a3a3eb1954987e.webp",
+      "altKey": "gal49"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b1608013da03090d69ae8a83b2fda75.webp",
+      "altKey": "gal50"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8014b0c42fa9bcd6eae01a9a3433365a.webp",
+      "altKey": "gal51"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3636e19f87482b59637c3d889877d504.webp",
+      "altKey": "gal52"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b7f221fe9a7ac3242b5118ba9c05867a.webp",
+      "altKey": "gal53"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e14db9d954491c84f393d68ffbde2f6b.webp",
+      "altKey": "gal54"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-609b29386d56df94349c8c3bdd84555a.webp",
+      "altKey": "gal55"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1ef6b2f4b7cdd6c2c18582a19c7cec8e.webp",
+      "altKey": "gal56"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9ba659805c81bf84fb53576077083f82.webp",
+      "altKey": "gal57"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6912f098646ebce1bcf8965e0bc5de7d.webp",
+      "altKey": "gal58"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-572acf5382a44419e0bf26ca7abd27a2.webp",
+      "altKey": "gal59"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-05b66c26b2d8e1666cbc7b34b0544158.webp",
+      "altKey": "gal60"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>官方記者野呂陽菜報告東京晴空塔聯動「EVANGELION 東京晴空塔計劃」，在天望甲板與天望迴廊展開。</p><h4>詳情</h4><p>350 米天望甲板窗面滿布警報文字，電梯化身插入栓，450 米迴廊有破塔而出的初號機頭部、名台詞牆、等身大黑駕駛服麗、核心拍照點及海洋堂模型展。</p>",
-   "<h4>概要</h4><p>官方記者野呂陽菜報告東京晴空塔聯動「EVANGELION 東京晴空塔計劃」，喺天望甲板同天望迴廊展開。</p><h4>詳情</h4><p>350 米天望甲板窗面滿布警報文字，電梯化身插入栓，450 米迴廊有破塔而出嘅初號機頭部、名台詞牆、等身大黑駕駛服麗、核心拍照點及海洋堂模型展。</p>",
-   "<h4>概要</h4><p>官方记者野吕阳菜报告东京晴空塔联动“EVANGELION 东京晴空塔计划”，在天望甲板与天望回廊展开。</p><h4>详情</h4><p>350 米天望甲板窗面满布警报文字，电梯化身插入栓，450 米回廊有破塔而出的初号机头部、名台词墙、等身大黑驾驶服丽、核心拍照点及海洋堂模型展。</p>",
-   "<h4>Overview</h4><p>Official reporter Hina Noro reported on the EVANGELION Tokyo Skytree Project collaboration across the Tembo Deck and Tembo Galleria.</p><h4>Details</h4><p>The 350m deck windows were covered in warning text, lifts became Entry Plugs, and the 450m galleria had Unit-01's head breaking through, a famous-lines wall, life-size black-plugsuit Rei, a core photo spot and Kaiyodo dioramas.</p>",
-   "<h4>概要</h4><p>公式レポーター野呂陽菜が、東京スカイツリーの天望デッキと天望回廊で開催された「EVANGELION トウキョウスカイツリー計画」を取材した。</p><h4>詳細</h4><p>高さ350mの天望デッキは警報文字の窓、エレベーターはエントリープラグ仕様、高さ450mの天望回廊には突き破る初号機頭部や名台詞の壁、等身大の黒いプラグスーツのレイ、コアのフォトスポット、海洋堂ジオラマ展示があった。</p>",
-   "<h4>개요</h4><p>공식 리포터 노로 히나가 도쿄 스카이트리의 덴보 데크와 덴보 갤러리아에서 개최된 「EVANGELION 도쿄 스카이트리 계획」을 취재했다.</p><h4>상세</h4><p>높이 350m 덴보 데크는 경보 문자의 창, 엘리베이터는 엔트리 플러그 사양, 높이 450m 덴보 갤러리아에는 뚫고 나온 초호기 두부와 명대사 벽, 등신대 검은 플러그슈트 레이, 코어 포토 스폿, 가이요도 디오라마 전시가 있었다.</p>",
-   "<h4>Resumen</h4><p>La reportera oficial Hina Noro cubrió la colaboración Proyecto EVANGELION Tokyo Skytree en Tembo Deck y Tembo Galleria.</p><h4>Detalles</h4><p>Ventanas de aviso a 350 m, ascensores Entry Plug y, a 450 m, cabeza de la Unidad-01 atravesando, muro de frases célebres, Rei tamaño real con plugsuit negro, foto con núcleo y dioramas Kaiyodo.</p>",
-   "<h4>Aperçu</h4><p>La reporter officielle Hina Noro a couvert la collaboration Projet EVANGELION Tokyo Skytree au Tembo Deck et à la Tembo Galleria.</p><h4>Détails</h4><p>Fenêtres d'alerte à 350 m, ascenseurs Entry Plug et, à 450 m, tête de l'Unité-01 perçant, mur de répliques cultes, Rei grandeur nature plugsuit noir, photo noyau et dioramas Kaiyodo.</p>"
-  ],
-  "d": [
-   "官方記者野呂陽菜報告東京晴空塔聯動「EVANGELION 東京晴空塔計劃」，在天望甲板與天望迴廊展開。",
-   "官方記者野呂陽菜報告東京晴空塔聯動「EVANGELION 東京晴空塔計劃」，喺天望甲板同天望迴廊展開。",
-   "官方记者野吕阳菜报告东京晴空塔联动“EVANGELION 东京晴空塔计划”，在天望甲板与天望回廊展开。",
-   "Official reporter Hina Noro reported on the EVANGELION Tokyo Skytree Project collaboration across the Tembo Deck and Tembo Galleria.",
-   "公式レポーター野呂陽菜が、東京スカイツリーの天望デッキと天望回廊で開催された「EVANGELION トウキョウスカイツリー計画」を取材した。",
-   "공식 리포터 노로 히나가 도쿄 스카이트리의 덴보 데크와 덴보 갤러리아에서 개최된 「EVANGELION 도쿄 스카이트리 계획」을 취재했다.",
-   "La reportera oficial Hina Noro cubrió la colaboración Proyecto EVANGELION Tokyo Skytree en Tembo Deck y Tembo Galleria.",
-   "La reporter officielle Hina Noro a couvert la collaboration Projet EVANGELION Tokyo Skytree au Tembo Deck et à la Tembo Galleria."
-  ],
-  "p1": [
-   "日期／期間：2021-01-22",
-   "日期／期間：2021-01-22",
-   "日期／期间：2021-01-22",
-   "Date / Period: 2021-01-22",
-   "日付・期間：2021-01-22",
-   "날짜·기간：2021-01-22",
-   "Fecha / periodo: 2021-01-22",
-   "Date / période: 2021-01-22"
+  "coverage": {
+    "sourceImages": 61,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-24",
+  "releaseAt": null,
+  "eventVenue": {
+    "name": "東京晴空塔 天望甲板／天望迴廊 (Tokyo Skytree Tembo Deck / Tembo Galleria)",
+    "streetAddress": "押上1丁目1-2",
+    "addressLocality": "東京都墨田区",
+    "postalCode": "131-0045",
+    "addressCountry": "JP",
+    "organizer": {
+      "name": "Tokyo Skytree",
+      "url": "https://www.tokyo-skytree.jp/"
+    }
+  },
+  "related": [
+    "collab:v6",
+    "news:eva-10782",
+    "news:eva-11445",
+    "news:eva-13129"
   ]
- }
 }

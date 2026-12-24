@@ -1,138 +1,438 @@
 {
- "id": "gm4",
- "category": "games",
- "order": 75,
- "regions": [
-  "global",
-  "cn"
- ],
- "search": "EVA 影響 崩壞3 Honkai Impact 2020 2021 miHoYo 明日香 |cat.impact",
- "searchIdx": 745,
- "unconfirmed": false,
- "titleFallback": "《崩壞3》× EVA：明日香成為限定女武神（2020–2021）",
- "images": [
-  {
-   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e1a1f9059390b8e17979cb988349fcf0.webp",
-   "alt": "《崩壞3》× EVA 主視覺：明日香手持朗基努斯之槍",
-   "altKey": "alt",
-   "strip": 0
+  "id": "gm4",
+  "category": "games",
+  "order": 75,
+  "regions": [
+    "global",
+    "cn",
+    "jp"
+  ],
+  "search": "EVA 影響 崩壞3 Honkai Impact 2020 2021 miHoYo 明日香  崩壊3rd 彼方より 適格者 聖痕 ロンギヌスの槍 2021-01-21|cat.collab",
+  "searchIdx": 745,
+  "unconfirmed": false,
+  "titleFallback": "《崩壞3》× EVA：明日香成為限定女武神（2020–2021）",
+  "images": [
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e1a1f9059390b8e17979cb988349fcf0.webp",
+      "alt": "《崩壞3》× EVA 主視覺：明日香手持朗基努斯之槍",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2a1ef546d93ddbba3a1fb5e6c6f52a7.webp",
+      "alt": "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 相關圖片",
+      "altKey": "alt2",
+      "strip": 0
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-56ad6921ecfe8d8a5de9e59bdd9016c8.webp",
+      "alt": "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 圖 1",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5571338b0a2a840238004228e9487ec0.webp",
+      "alt": "《崩壞3rd》×福音戰士首次聯動 2021 年 1 月 21 日至 2 月 20 日舉行",
+      "altKey": "gal2",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bfcbb71a05110ea252ee286e9554a3a9.webp",
+      "alt": "明日香聯動限定角色戰鬥畫面",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f95d6aa79884cc53964dc6e732a9a9c5.webp",
+      "alt": "明日香駕駛服造型持朗基努斯之槍",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3acf379ce18dee1bcd98305a76d9a67b.webp",
+      "alt": "明日香駕駛服造型特寫",
+      "altKey": "gal5",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ef7146b4ff82526b5dea438f307cebd8.webp",
+      "alt": "聯動限定活動「彼方より」主視覺，明日香與初號機",
+      "altKey": "gal6",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2f5980580e36f8f9d8b154b23412c655.webp",
+      "alt": "第 4 使徒登場畫面",
+      "altKey": "gal7",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6755030fddd80ca0579cefbbae06b2f3.webp",
+      "alt": "第 6 使徒登場畫面",
+      "altKey": "gal8",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5410ad2af52f913ebb3204fa62793ba3.webp",
+      "alt": "第 8 使徒登場畫面",
+      "altKey": "gal9",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f2c42435d4f33d425daacdaca2144d3c.webp",
+      "alt": "聯動限定聖痕「適格者」套裝明日香款",
+      "altKey": "gal10",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6c1dfe57c79041a9ce1bed37c5d85752.webp",
+      "alt": "聯動限定聖痕「適格者」套裝麗款",
+      "altKey": "gal11",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8e4caf632d6351150fd9abb3e004c3ca.webp",
+      "alt": "聯動限定聖痕「適格者」套裝真理款",
+      "altKey": "gal12",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-639820e93ba69a354cea60e2ab6f1b0e.webp",
+      "alt": "活動「彼方より」獎勵美里畫面",
+      "altKey": "gal13",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7d4817ab188f336d69d37837425e6332.webp",
+      "alt": "聯動限定武器朗基努斯之槍",
+      "altKey": "gal14",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-65338614924b0bf6c1b61555c5748a10.webp",
+      "alt": "聯動限定服裝天穹遊俠專用款",
+      "altKey": "gal15",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e47802772fb70e5530415f27e1c18c6b.webp",
+      "alt": "聯動限定服裝理之律者專用款（一）",
+      "altKey": "gal16",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cc0030c21138b4855d7ea18f48951932.webp",
+      "alt": "聯動限定服裝理之律者專用「紅蓮之獸」",
+      "altKey": "gal17",
+      "strip": 1,
+      "stage": "2021-01-21"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d8f0b10f914ecf6ee556e8f8d698a39d.webp",
+      "alt": "聯動紀念活動圖：商品與 5,000 日圓 Amazon 禮品券",
+      "altKey": "gal18",
+      "strip": 1,
+      "stage": "2021-01-21"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.animenewsnetwork.com/press-release/2021-01-07/honkai-impact-3rd-announces-collaboration-with-neon-genesis-evangelion-and-reveals-concept-trailer/.168190",
+      "label": "www.animenewsnetwork.com",
+      "publishedAt": "2021-01-07"
+    },
+    {
+      "href": "https://www.gamer.ne.jp/news/202101210060/",
+      "label": "www.gamer.ne.jp",
+      "publishedAt": "2021-01-21"
+    },
+    {
+      "href": "https://prtimes.jp/main/html/rd/p/000000048.000048345.html",
+      "label": "miHoYo 公式新聞稿",
+      "publishedAt": null
+    },
+    {
+      "href": "https://weibo.com/3173412402/JwSslFUkx",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2020-12-04"
+    },
+    {
+      "href": "https://www.eva-info.jp/12434",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-01-21"
+    }
+  ],
+  "i18n": {
+    "t": [
+      "《崩壞3》× EVA：明日香成為限定女武神（2020–2021）",
+      "《崩壞3》× EVA：明日香成為限定女武神（2020–2021）",
+      "《崩坏3》× EVA：明日香成为限定女武神（2020–2021）",
+      "Honkai Impact 3rd × EVA: Asuka as limited Valkyrie (2020–2021)",
+      "『崩壊3rd』×エヴァ：アスカが限定ヴァルキリーに（2020–2021）",
+      "《붕괴3rd》×EVA: 아스카가 한정 발키리로 (2020–2021)",
+      "Honkai Impact 3rd × EVA: Asuka como Valkiria limitada (2020–2021)",
+      "Honkai Impact 3rd × EVA : Asuka en Valkyrie limitée (2020–2021)"
+    ],
+    "o": [
+      "miHoYo／HoYoverse",
+      "miHoYo／HoYoverse",
+      "miHoYo／HoYoverse",
+      "miHoYo / HoYoverse",
+      "miHoYo／HoYoverse",
+      "miHoYo/HoYoverse",
+      "miHoYo / HoYoverse",
+      "miHoYo / HoYoverse"
+    ],
+    "s": [
+      "miHoYo《崩壞3rd》首次聯動福音戰士，2020 年 12 月中國服推出、2021 年 1 月 21 日至 2 月 20 日日本與全球版舉行，明日香以限定 SP 女武神登場，宮村優子重新錄音。",
+      "miHoYo《崩壞3rd》首次聯動福音戰士，2020 年 12 月中國服推出、2021 年 1 月 21 日至 2 月 20 日日本與全球版舉行，明日香以限定 SP 女武神登場，宮村優子重新錄音。",
+      "miHoYo《崩坏3rd》首次联动福音战士，2020 年 12 月中国服推出、2021 年 1 月 21 日至 2 月 20 日日本与全球版举行，明日香以限定 SP 女武神登场，宫村优子重新录音。",
+      "miHoYo’s Honkai Impact 3rd held its first collaboration, with Evangelion: launched on the China server in December 2020 and held in the Japanese and global versions from 21 January to 20 February 2021, with Asuka as a limited SP Valkyrie and new lines by Yuko Miyamura.",
+      "miHoYo「崩壊3rd」は初コラボとしてエヴァンゲリオンと組み、2020年12月に中国版、2021年1月21日から2月20日まで日本版・グローバル版で開催され、アスカが限定SP戦乙女として登場し宮村優子が新規録音した。",
+      "miHoYo 《붕괴3rd》는 첫 협업으로 에반게리온과 함께해 2020년 12월 중국 서버, 2021년 1월 21일부터 2월 20일까지 일본·글로벌 버전에서 열렸고 아스카가 한정 SP 발키리로 등장해 미야무라 유코가 새로 녹음했다.",
+      "Honkai Impact 3rd de miHoYo celebró su primera colaboración, con Evangelion: lanzada en el servidor de China en diciembre de 2020 y celebrada en las versiones japonesa y global del 21 de enero al 20 de febrero de 2021, con Asuka como Valkiria SP limitada y nuevas voces de Yuko Miyamura.",
+      "Honkai Impact 3rd de miHoYo a tenu sa première collaboration, avec Evangelion : lancée sur le serveur chinois en décembre 2020 et tenue dans les versions japonaise et globale du 21 janvier au 20 février 2021, Asuka en Valkyrie SP limitée et nouvelles voix de Yuko Miyamura."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>miHoYo《崩壞3rd》4.5 版本「明日福音」於 2020 年 12 月在中國服推出，日本與全球版聯動於 2021 年 1 月 21 日（星期四）至 2 月 20 日（星期六）舉行，是該作四周年紀念的首次跨作品聯動，並公開聯動 PV。明日香以限定 SP 女武神「明日之祈」參戰，有原創服裝與駕駛服兩種造型，宮村優子新錄原創台詞及《福音戰士新劇場版》名台詞。</p><h4>內容與展開</h4><p>限定活動「彼方より」講述使徒襲來危機迫近長空市、異世界少女在此甦醒，第 4、第 6、第 8 使徒在《崩壞3rd》世界登場。限定道具包括聖痕「適格者」套裝（明日香、麗、真理款）、武器朗基努斯之槍，以及天穹遊俠專用、理之律者專用與「紅蓮之獸」等服裝；玩家可取得明日香碎片、美里聖痕與初號機、貳號機造型服裝。真嗣與薰並未作為可玩角色登場，聯動以明日香為主角。</p><h4>記錄要點</h4><p>聯動紀念活動至 2021 年 2 月 15 日止：追蹤官方 Twitter 帳號（@houkai3rd）並轉發活動推文即可參加，獎品包括福音戰士商品與 5,000 日圓 Amazon 禮品券。《崩壞3rd》為 iOS 與 Android 用 3D 動作遊戲，基本免費、部分應用內課金。詳見<a href=\"/news/eva-12434/\">2021 年 1 月 21 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>miHoYo《崩壞3rd》4.5 版本「明日福音」於 2020 年 12 月在中國服推出，日本與全球版聯動於 2021 年 1 月 21 日（星期四）至 2 月 20 日（星期六）舉行，是該作四周年紀念的首次跨作品聯動，並公開聯動 PV。明日香以限定 SP 女武神「明日之祈」參戰，有原創服裝與駕駛服兩種造型，宮村優子新錄原創台詞及《福音戰士新劇場版》名台詞。</p><h4>內容與展開</h4><p>限定活動「彼方より」講述使徒襲來危機迫近長空市、異世界少女在此甦醒，第 4、第 6、第 8 使徒在《崩壞3rd》世界登場。限定道具包括聖痕「適格者」套裝（明日香、麗、真理款）、武器朗基努斯之槍，以及天穹遊俠專用、理之律者專用與「紅蓮之獸」等服裝；玩家可取得明日香碎片、美里聖痕與初號機、貳號機造型服裝。真嗣與薰並未作為可玩角色登場，聯動以明日香為主角。</p><h4>記錄要點</h4><p>聯動紀念活動至 2021 年 2 月 15 日止：追蹤官方 Twitter 帳號（@houkai3rd）並轉發活動推文即可參加，獎品包括福音戰士商品與 5,000 日圓 Amazon 禮品券。《崩壞3rd》為 iOS 與 Android 用 3D 動作遊戲，基本免費、部分應用內課金。詳見<a href=\"/news/eva-12434/\">2021 年 1 月 21 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>miHoYo《崩坏3rd》4.5 版本「明日福音」于 2020 年 12 月在中国服推出，日本与全球版联动于 2021 年 1 月 21 日（星期四）至 2 月 20 日（星期六）举行，是该作四周年纪念的首次跨作品联动，并公开联动 PV。明日香以限定 SP 女武神「明日之祈」参战，有原创服装与驾驶服两种造型，宫村优子新录原创台词及《福音战士新剧场版》名台词。</p><h4>内容与展开</h4><p>限定活动「彼方より」讲述使徒袭来危机迫近长空市、异世界少女在此苏醒，第 4、第 6、第 8 使徒在《崩坏3rd》世界登场。限定道具包括圣痕「适格者」套装（明日香、丽、真理款）、武器朗基努斯之枪，以及天穹游侠专用、理之律者专用与「红莲之兽」等服装；玩家可取得明日香碎片、美里圣痕与初号机、贰号机造型服装。真嗣与薰并未作为可玩角色登场，联动以明日香为主角。</p><h4>记录要点</h4><p>联动纪念活动至 2021 年 2 月 15 日止：追踪官方 Twitter 帐号（@houkai3rd）并转发活动推文即可参加，奖品包括福音战士商品与 5,000 日元 Amazon 礼品券。《崩坏3rd》为 iOS 与 Android 用 3D 动作游戏，基本免费、部分应用内课金。详见<a href=\"/news/eva-12434/\">2021 年 1 月 21 日记录</a>。</p>",
+      "<h4>Collaboration overview</h4><p>Honkai Impact 3rd version 4.5 “Asuka’s Gospel” launched on the China server in December 2020, and the Japanese and global collaboration ran from Thursday 21 January to Saturday 20 February 2021 — the game’s first-ever crossover, for its fourth anniversary, with a collaboration PV released. Asuka joined as the limited SP Valkyrie “Blazing Hope” in an original costume and her plugsuit, with Yuko Miyamura newly recording original lines and famous lines from the Evangelion: New Theatrical Edition films.</p><h4>What was released</h4><p>In the limited event “From Beyond”, a girl from another world awoke in Nagazora City as an Angel attack loomed, and the 4th, 6th and 8th Angels appeared in the Honkai Impact 3rd world. Limited items included the “Qualified” stigmata sets (Asuka, Rei and Mari versions), the Lance of Longinus weapon, and costumes including Void Drifter-exclusive, Herrscher of Reason-exclusive and “Crimson Beast” outfits; players could obtain Asuka fragments, a Misato stigmata and Unit-01 and Unit-02 themed costumes. Shinji and Kaworu did not appear as playable characters; Asuka was the clear lead.</p><h4>Record notes</h4><p>A commemorative campaign ran to 15 February 2021: following the official Twitter account (@houkai3rd) and retweeting the campaign tweet entered a draw for Evangelion goods and a ¥5,000 Amazon gift card. Honkai Impact 3rd is a 3D action game for iOS and Android, free to play with some in-app purchases. See the <a href=\"/news/eva-12434/\">21 January 2021 record</a>.</p>",
+      "<h4>コラボ概要</h4><p>miHoYo「崩壊3rd」4.5バージョン「明日福音」が2020年12月に中国版で実装され、日本版・グローバル版コラボが2021年1月21日（木）から2月20日（土）まで開催された。4周年記念にして本作初のクロスオーバーで、コラボPVも公開された。アスカが限定SP戦乙女「明日之祈」として参戦し、オリジナルコスチュームとプラグスーツの2種類があり、宮村優子がオリジナルセリフと『ヱヴァンゲリヲン新劇場版』の名セリフを新規収録した。</p><h4>内容と展開</h4><p>限定イベント「彼方より」では使徒襲来の危機が迫った長空市で異世界からやってきた少女が目覚め、第4、第6、第8の使徒が「崩壊3rd」の世界に登場した。限定アイテムは聖痕「適格者」セット（アスカ・レイ・マリ）、武器ロンギヌスの槍、天穹遊侠専用・理の律者専用・「紅蓮の獣」などのコスチュームで、アスカの欠片、ミサトの聖痕、初号機・2号機モチーフ衣装も入手できた。シンジとカヲルはプレイアブルキャラクターとして登場せず、アスカが主役だった。</p><h4>記録メモ</h4><p>コラボ記念キャンペーンは2021年2月15日まで行われ、公式Twitterアカウント（@houkai3rd）をフォローしてキャンペーンツイートをリツイートすると応募でき、賞品はエヴァンゲリオングッズやAmazonギフト券5,000円分だった。「崩壊3rd」はiOS・Android向け3Dアクションゲームで基本無料、一部アプリ内課金があった。詳しくは<a href=\"/news/eva-12434/\">2021年1月21日の記録</a>。</p>",
+      "<h4>콜라보 개요</h4><p>miHoYo 《붕괴3rd》 4.5 버전 「명일복음」이 2020년 12월 중국 서버에 나왔고 일본·글로벌 협업이 2021년 1월 21일(목)부터 2월 20일(토)까지 열렸다. 4주년 기념이자 본작 첫 크로스오버로 협업 PV도 공개됐다. 아스카가 한정 SP 발키리 「명일의 기도」로 참전해 오리지널 코스튬과 플러그슈트 두 가지가 있었고 미야무라 유코가 오리지널 대사와 《에반게리온 신극장판》 명대사를 새로 녹음했다.</p><h4>내용과 전개</h4><p>한정 이벤트 「彼方より」에서는 사도 습래 위기가 다가온 나가조라시에서 이세계 소녀가 깨어났고 제4, 제6, 제8 사도가 《붕괴3rd》 세계에 등장했다. 한정 아이템은 성흔 「적격자」 세트(아스카·레이·마리), 무기 롱기누스의 창, 천궁유협 전용·이치의 율자 전용·「홍련의 짐승」 등 코스튬이었고 아스카 조각, 미사토 성흔, 초호기·2호기 모티프 의상도 얻을 수 있었다. 신지와 카오루는 플레이어블 캐릭터로 등장하지 않았고 아스카가 주인공이었다.</p><h4>기록 요점</h4><p>협업 기념 캠페인은 2021년 2월 15일까지 열렸고 공식 Twitter 계정(@houkai3rd)을 팔로우해 캠페인 트윗을 리트윗하면 응모할 수 있었으며 경품은 에반게리온 상품과 5,000엔 Amazon 기프트카드였다. 《붕괴3rd》는 iOS·Android용 3D 액션 게임으로 기본 무료, 일부 인앱 결제가 있었다. 자세한 내용은 <a href=\"/news/eva-12434/\">2021년 1월 21일 기록</a> 참조.</p>",
+      "<h4>Resumen de la colaboración</h4><p>La versión 4.5 de Honkai Impact 3rd, «Evangelio de Asuka», salió en el servidor de China en diciembre de 2020, y la colaboración japonesa y global se celebró del jueves 21 de enero al sábado 20 de febrero de 2021: el primer crossover del juego, por su cuarto aniversario, con PV de la colaboración. Asuka se unió como Valkiria SP limitada «Esperanza ardiente» con traje original y plugsuit, y Yuko Miyamura grabó nuevas frases originales y frases célebres de las películas Evangelion: New Theatrical Edition.</p><h4>Contenido y despliegue</h4><p>En el evento limitado «From Beyond», una chica de otro mundo despertó en la ciudad de Nagazora ante un ataque de Ángeles, y los Ángeles 4.º, 6.º y 8.º aparecieron en el mundo de Honkai Impact 3rd. Los objetos limitados incluían los sets de estigmas «Qualified» (versiones Asuka, Rei y Mari), el arma Lanza de Longinus y trajes como el exclusivo de Void Drifter, el exclusivo de Herrscher of Reason y «Crimson Beast»; se podían obtener fragmentos de Asuka, un estigma de Misato y trajes temáticos de Unidad-01 y Unidad-02. Shinji y Kaworu no aparecieron como personajes jugables; Asuka fue la protagonista.</p><h4>Notas del registro</h4><p>Una campaña conmemorativa duró hasta el 15 de febrero de 2021: seguir la cuenta oficial de Twitter (@houkai3rd) y retuitear el tuit de la campaña daba acceso a un sorteo de productos Evangelion y una tarjeta regalo Amazon de 5.000 yenes. Honkai Impact 3rd es un juego de acción 3D para iOS y Android, gratuito con algunas compras dentro de la aplicación. Véase el <a href=\"/news/eva-12434/\">registro del 21 de enero de 2021</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>La version 4.5 de Honkai Impact 3rd, « Évangile d’Asuka », est sortie sur le serveur chinois en décembre 2020, et la collaboration japonaise et globale s’est tenue du jeudi 21 janvier au samedi 20 février 2021 — premier crossover du jeu, pour son quatrième anniversaire, avec PV de la collaboration. Asuka a rejoint en Valkyrie SP limitée « Espoir ardent », costume original et plugsuit, Yuko Miyamura enregistrant de nouvelles répliques originales et des répliques célèbres des films Evangelion: New Theatrical Edition.</p><h4>Contenu et déploiement</h4><p>Dans l’événement limité « From Beyond », une fille d’un autre monde s’est éveillée à Nagazora alors qu’une attaque d’Anges menaçait, et les 4e, 6e et 8e Anges sont apparus dans le monde de Honkai Impact 3rd. Les objets limités comprenaient les sets de stigmates « Qualified » (versions Asuka, Rei et Mari), l’arme Lance de Longinus et des costumes dont l’exclusif Void Drifter, l’exclusif Herrscher of Reason et « Crimson Beast » ; on pouvait obtenir des fragments d’Asuka, un stigmate Misato et des costumes thématiques Unité-01 et Unité-02. Shinji et Kaworu n’étaient pas jouables ; Asuka était la protagoniste.</p><h4>Notes du registre</h4><p>Une campagne commémorative a duré jusqu’au 15 février 2021 : suivre le compte Twitter officiel (@houkai3rd) et retweeter le tweet de campagne donnait accès à un tirage de produits Evangelion et d’une carte cadeau Amazon de 5 000 yens. Honkai Impact 3rd est un jeu d’action 3D pour iOS et Android, gratuit avec quelques achats intégrés. Voir le <a href=\"/news/eva-12434/\">compte rendu du 21 janvier 2021</a>.</p>"
+    ],
+    "alt": [
+      "《崩壞3》× EVA 主視覺：明日香手持朗基努斯之槍",
+      "《崩壞3》× EVA 主視覺：明日香手持朗基努斯之槍",
+      "《崩坏3》× EVA 主视觉：明日香手持朗基努斯之枪",
+      "Honkai Impact 3rd × EVA key visual: Asuka with the Spear of Longinus",
+      "『崩壊3rd』×エヴァ キービジュアル：ロンギヌスの槍を持つアスカ",
+      "《붕괴3rd》×EVA 키 비주얼: 롱기누스의 창을 든 아스카",
+      "Visual clave Honkai Impact 3rd × EVA: Asuka con la Lanza de Longinus",
+      "Visuel clé Honkai Impact 3rd × EVA : Asuka et la lance de Longinus"
+    ],
+    "alt2": [
+      "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 相關圖片",
+      "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 相關圖片",
+      "《崩坏3》× EVA：明日香成为限定女武神（2020–2021） — 相关图片",
+      "Honkai Impact 3rd × EVA: Asuka as limited Valkyrie (2020–2021) — related image",
+      "『崩壊3rd』×エヴァ：アスカが限定ヴァルキリーに（2020–2021） — 関連画像",
+      "《붕괴3rd》×EVA: 아스카가 한정 발키리로 (2020–2021) — 관련 이미지",
+      "Honkai Impact 3rd × EVA: Asuka como Valkiria limitada (2020–2021) — imagen relacionada",
+      "Honkai Impact 3rd × EVA : Asuka en Valkyrie limitée (2020–2021) — image associée"
+    ],
+    "gal1": [
+      "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 圖 1",
+      "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 圖 1",
+      "《崩坏3》× EVA：明日香成为限定女武神（2020–2021） — 图 1",
+      "Honkai Impact 3rd × Eva: Asuka as Limited Valkyrie (2020–2021) — Image 1",
+      "『崩壊3rd』×エヴァ：アスカ限定戦乙女（2020–2021） — 画像 1",
+      "『붕괴3rd』 × 에바: 아스카 한정 발키리 (2020–2021) — 이미지 1",
+      "Honkai Impact 3rd × Eva: Asuka valquiria limitada (2020–2021) — Imagen 1",
+      "Honkai Impact 3rd × Eva : Asuka valkyrie limitée (2020–2021) — Image 1"
+    ],
+    "gal2": [
+      "《崩壞3rd》×福音戰士首次聯動 2021 年 1 月 21 日至 2 月 20 日舉行",
+      "《崩壞3rd》×福音戰士首次聯動 2021 年 1 月 21 日至 2 月 20 日舉行",
+      "《崩坏3rd》×福音战士首次联动 2021 年 1 月 21 日至 2 月 20 日举行",
+      "Honkai Impact 3rd x Evangelion First Collaboration, 21 January - 20 February 2021",
+      "崩壊3rd×エヴァンゲリオン初コラボ、2021年1月21日～2月20日開催",
+      "붕괴3rd×에반게리온 첫 컬래버레이션, 2021년 1월 21일~2월 20일 개최",
+      "Primera colaboración Honkai Impact 3rd x Evangelion, 21 enero - 20 febrero 2021",
+      "Première collaboration Honkai Impact 3rd x Evangelion, 21 janvier - 20 février 2021"
+    ],
+    "gal3": [
+      "明日香聯動限定角色戰鬥畫面",
+      "明日香聯動限定角色戰鬥畫面",
+      "明日香联动限定角色战斗画面",
+      "Battle screen of collaboration-limited Asuka",
+      "アスカのコラボ限定キャラクター戦闘画面",
+      "아스카 컬래버 한정 캐릭터 전투 화면",
+      "Pantalla de batalla de Asuka limitada de la colaboración",
+      "Écran de combat d'Asuka limitée de la collaboration"
+    ],
+    "gal4": [
+      "明日香駕駛服造型持朗基努斯之槍",
+      "明日香駕駛服造型持朗基努斯之槍",
+      "明日香驾驶服造型持朗基努斯之枪",
+      "Asuka in plugsuit holding the Lance of Longinus",
+      "プラグスーツ姿のアスカがロンギヌスの槍を持つ",
+      "플러그수트 차림 아스카가 롱기누스의 창을 듦",
+      "Asuka con traje de piloto sosteniendo la Lanza de Longinus",
+      "Asuka en combinaison tenant la Lance de Longinus"
+    ],
+    "gal5": [
+      "明日香駕駛服造型特寫",
+      "明日香駕駛服造型特寫",
+      "明日香驾驶服造型特写",
+      "Close-up of Asuka in her plugsuit",
+      "プラグスーツ姿のアスカのアップ",
+      "플러그수트 차림 아스카 클로즈업",
+      "Primer plano de Asuka con traje de piloto",
+      "Gros plan sur Asuka en combinaison"
+    ],
+    "gal6": [
+      "聯動限定活動「彼方より」主視覺，明日香與初號機",
+      "聯動限定活動「彼方より」主視覺，明日香與初號機",
+      "联动限定活动「彼方より」主视觉，明日香与初号机",
+      "Key visual of limited event 'From Beyond' with Asuka and Unit-01",
+      "コラボ限定イベント「彼方より」キービジュアル、アスカと初号機",
+      "컬래버 한정 이벤트 「彼方より」 키 비주얼, 아스카와 초호기",
+      "Visual del evento limitado «彼方より» con Asuka y la Unidad-01",
+      "Visuel de l'événement limité « 彼方より » avec Asuka et l'Unité-01"
+    ],
+    "gal7": [
+      "第 4 使徒登場畫面",
+      "第 4 使徒登場畫面",
+      "第 4 使徒登场画面",
+      "The 4th Angel appearing",
+      "第4の使徒の登場画面",
+      "제4사도 등장 화면",
+      "Aparición del 4.º Ángel",
+      "Apparition du 4e Ange"
+    ],
+    "gal8": [
+      "第 6 使徒登場畫面",
+      "第 6 使徒登場畫面",
+      "第 6 使徒登场画面",
+      "The 6th Angel appearing",
+      "第6の使徒の登場画面",
+      "제6사도 등장 화면",
+      "Aparición del 6.º Ángel",
+      "Apparition du 6e Ange"
+    ],
+    "gal9": [
+      "第 8 使徒登場畫面",
+      "第 8 使徒登場畫面",
+      "第 8 使徒登场画面",
+      "The 8th Angel appearing",
+      "第8の使徒の登場画面",
+      "제8사도 등장 화면",
+      "Aparición del 8.º Ángel",
+      "Apparition du 8e Ange"
+    ],
+    "gal10": [
+      "聯動限定聖痕「適格者」套裝明日香款",
+      "聯動限定聖痕「適格者」套裝明日香款",
+      "联动限定圣痕「适格者」套装明日香款",
+      "Collaboration-limited stigmata 'Qualified' set, Asuka version",
+      "コラボ限定聖痕「適格者」セット アスカ",
+      "컬래버 한정 성흔 「적격자」 세트 아스카",
+      "Estigmas limitados «Qualified», versión Asuka",
+      "Stigmates limités « Qualified », version Asuka"
+    ],
+    "gal11": [
+      "聯動限定聖痕「適格者」套裝麗款",
+      "聯動限定聖痕「適格者」套裝麗款",
+      "联动限定圣痕「适格者」套装丽款",
+      "Collaboration-limited stigmata 'Qualified' set, Rei version",
+      "コラボ限定聖痕「適格者」セット レイ",
+      "컬래버 한정 성흔 「적격자」 세트 레이",
+      "Estigmas limitados «Qualified», versión Rei",
+      "Stigmates limités « Qualified », version Rei"
+    ],
+    "gal12": [
+      "聯動限定聖痕「適格者」套裝真理款",
+      "聯動限定聖痕「適格者」套裝真理款",
+      "联动限定圣痕「适格者」套装真理款",
+      "Collaboration-limited stigmata 'Qualified' set, Mari version",
+      "コラボ限定聖痕「適格者」セット マリ",
+      "컬래버 한정 성흔 「적격자」 세트 마리",
+      "Estigmas limitados «Qualified», versión Mari",
+      "Stigmates limités « Qualified », version Mari"
+    ],
+    "gal13": [
+      "活動「彼方より」獎勵美里畫面",
+      "活動「彼方より」獎勵美里畫面",
+      "活动「彼方より」奖励美里画面",
+      "Misato shown as a 'From Beyond' event reward",
+      "イベント「彼方より」報酬ミサトの画面",
+      "이벤트 「彼方より」 보상 미사토 화면",
+      "Misato como recompensa del evento «彼方より»",
+      "Misato en récompense de l'événement « 彼方より »"
+    ],
+    "gal14": [
+      "聯動限定武器朗基努斯之槍",
+      "聯動限定武器朗基努斯之槍",
+      "联动限定武器朗基努斯之枪",
+      "Collaboration-limited weapon, Lance of Longinus",
+      "コラボ限定武器ロンギヌスの槍",
+      "컬래버 한정 무기 롱기누스의 창",
+      "Arma limitada Lanza de Longinus",
+      "Arme limitée Lance de Longinus"
+    ],
+    "gal15": [
+      "聯動限定服裝天穹遊俠專用款",
+      "聯動限定服裝天穹遊俠專用款",
+      "联动限定服装天穹游侠专用款",
+      "Collaboration-limited costume, Void Drifter-exclusive",
+      "コラボ限定コスチューム天穹遊侠専用",
+      "컬래버 한정 코스튬 천궁유협 전용",
+      "Traje limitado exclusivo de Void Drifter",
+      "Costume limité exclusif Void Drifter"
+    ],
+    "gal16": [
+      "聯動限定服裝理之律者專用款（一）",
+      "聯動限定服裝理之律者專用款（一）",
+      "联动限定服装理之律者专用款（一）",
+      "Collaboration-limited costume, Herrscher of Reason-exclusive (1)",
+      "コラボ限定コスチューム理の律者専用（1）",
+      "컬래버 한정 코스튬 이치의 율자 전용(1)",
+      "Traje limitado exclusivo de Herrscher of Reason (1)",
+      "Costume limité exclusif Herrscher of Reason (1)"
+    ],
+    "gal17": [
+      "聯動限定服裝理之律者專用「紅蓮之獸」",
+      "聯動限定服裝理之律者專用「紅蓮之獸」",
+      "联动限定服装理之律者专用「红莲之兽」",
+      "Collaboration-limited Herrscher of Reason costume 'Crimson Beast'",
+      "コラボ限定コスチューム理の律者専用「紅蓮の獣」",
+      "컬래버 한정 이치의 율자 전용 코스튬 「홍련의 짐승」",
+      "Traje limitado de Herrscher of Reason «Crimson Beast»",
+      "Costume limité Herrscher of Reason « Crimson Beast »"
+    ],
+    "gal18": [
+      "聯動紀念活動圖：商品與 5,000 日圓 Amazon 禮品券",
+      "聯動紀念活動圖：商品與 5,000 日圓 Amazon 禮品券",
+      "联动纪念活动图：商品与 5,000 日元 Amazon 礼品券",
+      "Commemorative campaign image: goods and 5,000 yen Amazon gift card",
+      "コラボ記念キャンペーン画像：グッズとAmazonギフト券5,000円分",
+      "컬래버 기념 캠페인 이미지: 굿즈와 Amazon 기프트권 5,000엔분",
+      "Imagen de campaña: productos y tarjeta Amazon de 5.000 yenes",
+      "Image de campagne : produits et carte Amazon de 5 000 yens"
+    ]
   },
-  {
-   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2a1ef546d93ddbba3a1fb5e6c6f52a7.webp",
-   "alt": "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 相關圖片",
-   "altKey": "alt2",
-   "strip": 0
+  "extraCloseDiv": false,
+  "publishedAt": "2020-12-04",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2020-12",
+    "end": "2021-02-20"
   },
-  {
-   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-56ad6921ecfe8d8a5de9e59bdd9016c8.webp",
-   "alt": "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 圖 1",
-   "altKey": "gal1",
-   "strip": 1
-  }
- ],
- "sources": [
-  {
-   "href": "https://www.animenewsnetwork.com/press-release/2021-01-07/honkai-impact-3rd-announces-collaboration-with-neon-genesis-evangelion-and-reveals-concept-trailer/.168190",
-   "label": "www.animenewsnetwork.com",
-   "publishedAt": "2021-01-07"
+  "coverage": {
+    "sourceImages": 20,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch51: synced from eva-12434 (PV, outfits, From Beyond event/Angels, Qualified stigmata, Lance of Longinus, costumes, campaign to 2021-02-15, platform model); 17 images added stage 2021-01-21; encoding corruption in body fixed."
   },
-  {
-   "href": "https://www.gamer.ne.jp/news/202101210060/",
-   "label": "www.gamer.ne.jp",
-   "publishedAt": "2021-01-21"
-  },
-  {
-   "href": "https://prtimes.jp/main/html/rd/p/000000048.000048345.html",
-   "label": "miHoYo 公式新聞稿",
-   "publishedAt": null
-  },
-  {
-   "href": "https://weibo.com/3173412402/JwSslFUkx",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2020-12-04"
-  }
- ],
- "i18n": {
-  "t": [
-   "《崩壞3》× EVA：明日香成為限定女武神（2020–2021）",
-   "《崩壞3》× EVA：明日香成為限定女武神（2020–2021）",
-   "《崩坏3》× EVA：明日香成为限定女武神（2020–2021）",
-   "Honkai Impact 3rd × EVA: Asuka as limited Valkyrie (2020–2021)",
-   "『崩壊3rd』×エヴァ：アスカが限定ヴァルキリーに（2020–2021）",
-   "《붕괴3rd》×EVA: 아스카가 한정 발키리로 (2020–2021)",
-   "Honkai Impact 3rd × EVA: Asuka como Valkiria limitada (2020–2021)",
-   "Honkai Impact 3rd × EVA : Asuka en Valkyrie limitée (2020–2021)"
+  "related": [
+    "news:eva-12434"
   ],
-  "o": [
-   "miHoYo／HoYoverse",
-   "miHoYo／HoYoverse",
-   "miHoYo／HoYoverse",
-   "miHoYo / HoYoverse",
-   "miHoYo／HoYoverse",
-   "miHoYo/HoYoverse",
-   "miHoYo / HoYoverse",
-   "miHoYo / HoYoverse"
-  ],
-  "s": [
-   "《崩壞3》聯乘讓明日香成為限定 SP 女武神，宮村優子重新錄音。",
-   "《崩壞3》聯乘畀明日香成為限定 SP 女武神，宮村優子重新錄音。",
-   "《崩坏3》联乘让明日香成为限定 SP 女武神，宫村优子重新录音。",
-   "The Honkai Impact 3rd crossover made Asuka a limited SP Valkyrie with new lines by Yuko Miyamura.",
-   "『崩壊3rd』コラボでアスカが限定SP戦乙女となり、宮村優子が新規録音した。",
-   "《붕괴3rd》 콜라보로 아스카가 한정 SP 발키리가 됐고 미야무라 유코가 새로 녹음했다.",
-   "El crossover de Honkai Impact 3rd hizo a Asuka Valkiria SP limitada con nuevas voces de Yuko Miyamura.",
-   "Le crossover Honkai Impact 3rd a fait d'Asuka une Valkyrie SP limitée avec nouvelles voix de Yuko Miyamura."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>miHoYo《崩壞3》4.5 版本「明日福音」於 2020 年 12 月在中國服推出，2021 年 1 月登陸日本與全球版，是該作首次跨作品聯乘。明日香以限定 SP 女武神「明日之祈」參戰，由宮村優子為聯乘重新錄製台詞；活動「自新世紀」重現第4、第6、第8使徒來襲的場面，玩家可取得明日香碎片、朗基努斯之槍武器、美里聖痕與初號機、貳號機造型服裝。</p><h4>內容與展開</h4><p>聯乘至 2021 年 2 月 20 日結束。真嗣與薰並未作為可玩角色登場，聯乘以明日香為絕對主角。</p><h4>記錄要點</h4><p>活動劇情以《崩壞3》角色演繹 EVA 世界的方式展開。內容相當完整。</p>",
-   "<h4>聯動概要</h4><p>miHoYo《崩壞3》4.5 版本「明日福音」喺 2020 年 12 月喺中國服推出，2021 年 1 月登陸日本與全球版，係該作首次跨作品聯乘。明日香以限定 SP 女武神「明日之祈」參戰，由宮村優子為聯乘重新錄製台詞；活動「自新世紀」重現第4、第6、第8使徒來襲嘅場面，玩家可取得明日香碎片、朗基努斯之槍武器、美里聖痕與初號機、貳號機造型服裝。</p><h4>內容同展開</h4><p>聯乘至 2021 年 2 月 20 日結束。真嗣與薰並未作為可玩角色登場，聯乘以明日香為絕對主角。</p><h4>記錄要點</h4><p>活動劇情以《崩壞3》角色演繹 EVA 世界嘅方式展開。內容相當完整。</p>",
-   "<h4>联动概要</h4><p>miHoYo《崩坏3》4.5 版本「明日福音」于 2020 年 12 月在中国服推出，2021 年 1 月登陆日本与全球版，是该作首次跨作品联乘。明日香以限定 SP 女武神「明日之祈」参战，由宫村优子为联乘重新录制台词；活动「自新世纪」重现第4、第6、第8使徒来袭的场面，玩家可取得明日香碎片、朗基努斯之枪武器、美里圣痕与初号机、贰号机造型服装。</p><h4>内容与展开</h4><p>联乘至 2021 年 2 月 20 日结束。真嗣与薰并未作为可玩角色登场，联乘以明日香为绝对主角。</p><h4>记录要点</h4><p>活动剧情以《崩坏3》角色演绎 EVA 世界的方式展开。内容相当完整。</p>",
-   "<h4>Collaboration overview</h4><p>miHoYo's Honkai Impact 3rd version 4.5, 'Tomorrow's Gospel', launched on the Chinese server in December 2020 and in Japan and globally in January 2021, the game's first crossover.</p><h4>What was released</h4><p>Asuka joined as the limited SP Valkyrie Blazing Hope, with Yuko Miyamura recording new lines; the event recreated attacks by the 4th, 6th and 8th Angels, offering Asuka fragments, the Lance of Longinus weapon, a Misato stigma and Unit-01 and Unit-02 outfits.</p><h4>Record notes</h4><p>It ran to 20 February 2021, with Asuka the sole playable Evangelion character and Honkai's cast acting out the Evangelion world.</p>",
-   "<h4>コラボ概要</h4><p>miHoYo『崩壊3rd』Ver.4.5「明日への福音」は2020年12月に中国版、2021年1月に日本・グローバル版へ登場し、同作初のクロスオーバーだった。アスカは限定SP戦乙女「明日への祈り」として参戦し、宮村優子が新規台詞を録音した。</p><h4>内容と展開</h4><p>イベントでは第4・第6・第8使徒の襲来が再現され、アスカの欠片、ロンギヌスの槍、ミサトの聖痕、初号機・2号機モチーフ衣装が得られた。</p><h4>記録メモ</h4><p>2021年2月20日まで開催され、プレイアブルなエヴァキャラはアスカのみで、『崩壊3rd』のキャラがエヴァの世界を演じる形だった。</p>",
-   "<h4>콜라보 개요</h4><p>miHoYo 《붕괴3rd》 4.5 버전 '내일의 복음'은 2020년 12월 중국 서버, 2021년 1월 일본·글로벌판에 등장한 작품 첫 크로스오버였다.아스카는 한정 SP 발키리 '내일을 향한 기도'로 참전하고 미야무라 유코가 새 대사를 녹음했다.</p><h4>내용과 전개</h4><p>이벤트에서는 제4·제6·제8사도의 습격이 재현되어 아스카 조각, 롱기누스의 창, 미사토 성흔, 초호기·2호기 모티프 의상을 얻을 수 있었다.</p><h4>기록 요점</h4><p>2021년 2월 20일까지 열렸고 플레이 가능한 에바 캐릭터는 아스카뿐으로, 《붕괴3rd》 캐릭터가 에바 세계를 연기하는 형태였다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>La versión 4.5 de Honkai Impact 3rd de miHoYo, 'Evangelio del mañana', llegó al servidor chino en diciembre de 2020 y a Japón y global en enero de 2021, primer crossover del juego.</p><h4>Contenido y despliegue</h4><p>Asuka se unió como Valkiria SP limitada Blazing Hope, con Yuko Miyamura grabando líneas nuevas; el evento recreó ataques de los Ángeles 4º, 6º y 8º, con fragmentos de Asuka, la Lanza de Longinus, estigma de Misato y trajes Unidad-01 y 02.</p><h4>Notas del registro</h4><p>Hasta el 20 de febrero de 2021, Asuka fue el único personaje Evangelion jugable.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>La version 4.5 de Honkai Impact 3rd de miHoYo, « Évangile de demain », est arrivée sur le serveur chinois en décembre 2020 et au Japon et mondial en janvier 2021, premier crossover du jeu.</p><h4>Contenu et déploiement</h4><p>Asuka a rejoint comme Valkyrie SP limitée Blazing Hope, Yuko Miyamura enregistrant de nouvelles répliques ; l'événement recréait les attaques des Anges 4e, 6e et 8e, fragments d'Asuka, Lance de Longinus, stigmate Misato et tenues Unités 01 et 02.</p><h4>Notes du registre</h4><p>Jusqu'au 20 février 2021, Asuka était le seul personnage Evangelion jouable.</p>"
-  ],
-  "alt": [
-   "《崩壞3》× EVA 主視覺：明日香手持朗基努斯之槍",
-   "《崩壞3》× EVA 主視覺：明日香手持朗基努斯之槍",
-   "《崩坏3》× EVA 主视觉：明日香手持朗基努斯之枪",
-   "Honkai Impact 3rd × EVA key visual: Asuka with the Spear of Longinus",
-   "『崩壊3rd』×エヴァ キービジュアル：ロンギヌスの槍を持つアスカ",
-   "《붕괴3rd》×EVA 키 비주얼: 롱기누스의 창을 든 아스카",
-   "Visual clave Honkai Impact 3rd × EVA: Asuka con la Lanza de Longinus",
-   "Visuel clé Honkai Impact 3rd × EVA : Asuka et la lance de Longinus"
-  ],
-  "alt2": [
-   "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 相關圖片",
-   "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 相關圖片",
-   "《崩坏3》× EVA：明日香成为限定女武神（2020–2021） — 相关图片",
-   "Honkai Impact 3rd × EVA: Asuka as limited Valkyrie (2020–2021) — related image",
-   "『崩壊3rd』×エヴァ：アスカが限定ヴァルキリーに（2020–2021） — 関連画像",
-   "《붕괴3rd》×EVA: 아스카가 한정 발키리로 (2020–2021) — 관련 이미지",
-   "Honkai Impact 3rd × EVA: Asuka como Valkiria limitada (2020–2021) — imagen relacionada",
-   "Honkai Impact 3rd × EVA : Asuka en Valkyrie limitée (2020–2021) — image associée"
-  ],
-  "gal1": [
-   "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 圖 1",
-   "《崩壞3》× EVA：明日香成為限定女武神（2020–2021） — 圖 1",
-   "《崩坏3》× EVA：明日香成为限定女武神（2020–2021） — 图 1",
-   "Honkai Impact 3rd × Eva: Asuka as Limited Valkyrie (2020–2021) — Image 1",
-   "『崩壊3rd』×エヴァ：アスカ限定戦乙女（2020–2021） — 画像 1",
-   "『붕괴3rd』 × 에바: 아스카 한정 발키리 (2020–2021) — 이미지 1",
-   "Honkai Impact 3rd × Eva: Asuka valquiria limitada (2020–2021) — Imagen 1",
-   "Honkai Impact 3rd × Eva : Asuka valkyrie limitée (2020–2021) — Image 1"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": "2020-12-04",
- "publishedStatus": "provisional",
- "eventPeriod": {
-  "start": "2020",
-  "end": "2021"
- },
- "coverage": {
-  "sourceImages": 3,
-  "detailsChecked": true
- }
+  "updatedAt": "2026-12-24"
 }

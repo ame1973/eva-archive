@@ -5,28 +5,94 @@
   "regions": [
     "jp"
   ],
-  "search": "ローソン Lawson EVANGELION オリジナルエコバッグ eco bag ロンギヌスの槍 Spear of Longinus 初号機 Unit-01 NERV 巾着 drawstring|cat.collab",
+  "search": "ローソン Lawson EVANGELION オリジナルエコバッグ eco bag ロンギヌスの槍 Spear of Longinus 初号機 Unit-01 NERV 巾着 drawstring 集章 Ponta ATM 壓克力立牌 B2掛毯 壁紙 Loppi Lawson銀行 スタンプラリー ポンタカード アクリルスタンド タペストリー 透明文件夾|cat.collab",
   "searchIdx": 2274,
-  "unconfirmed": true,
-  "titleFallback": "Lawson EVANGELION 原創環保袋（2021）",
+  "unconfirmed": false,
+  "titleFallback": "Lawson × EVANGELION 活動（2021）",
   "images": [
     {
       "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-45be8a6172040e87d6db04a1f91190e2.webp",
       "alt": "Lawson EVANGELION 原創環保袋主視覺",
       "altKey": "alt",
-      "strip": 0
+      "strip": 0,
+      "stage": "2021-01-26"
     },
     {
       "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1e269c0a98e04b6ac52d2153e349c1d6.webp",
       "alt": "環保袋四款圖案",
       "altKey": "gal1",
-      "strip": 1
+      "strip": 1,
+      "stage": "2021-01-26"
     },
     {
       "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-03e15024128052f3155c3c899fb9a4cb.webp",
       "alt": "環保袋收納成束口袋狀態",
       "altKey": "gal2",
-      "strip": 1
+      "strip": 1,
+      "stage": "2021-01-26"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-07e547136f08a1922b89b7796e4afd8f.webp",
+      "alt": "手機數碼壁紙五款樣本",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2021-01-18"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5a46fdde2498e311f91cfbcb8bcf4571.webp",
+      "alt": "原創壓克力立牌，五位駕駛員",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2021-01-18"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cd9da4cc7b0b8ac3a63b4560d497b080.webp",
+      "alt": "原創 B2 掛毯，五位駕駛員",
+      "altKey": "gal5",
+      "strip": 1,
+      "stage": "2021-01-18"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-85d28ee344f959caafa49a7d9579cc60.webp",
+      "alt": "環保袋朗基努斯款正反面與收納袋",
+      "altKey": "gal6",
+      "strip": 1,
+      "stage": "2021-01-18"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-01e605f67087d1812c143875a9f0ab5a.webp",
+      "alt": "環保袋初號機款正反面與收納袋",
+      "altKey": "gal7",
+      "strip": 1,
+      "stage": "2021-01-18"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fdf18aae1f6195873173ae1a38520220.webp",
+      "alt": "環保袋福音戰士款正反面與收納袋",
+      "altKey": "gal8",
+      "strip": 1,
+      "stage": "2021-01-18"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-de79ea1ef9a0ce20d0377694db3187b8.webp",
+      "alt": "環保袋 NERV 款正反面與收納袋",
+      "altKey": "gal9",
+      "strip": 1,
+      "stage": "2021-01-18"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4409520ea6f3e2be7ef5e39894fd1d5a.webp",
+      "alt": "Ponta 卡正面，五位駕駛員",
+      "altKey": "gal10",
+      "strip": 1,
+      "stage": "2021-01-18"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a0af53c2d1828523e7fbf670f657eb65.webp",
+      "alt": "A4 透明文件夾三張設計",
+      "altKey": "gal11",
+      "strip": 1,
+      "stage": "2021-01-18"
     }
   ],
   "sources": [
@@ -34,32 +100,41 @@
       "href": "https://www.eva-info.jp/12538",
       "label": "EVA INFO JP",
       "publishedAt": "2021-01-26"
+    },
+    {
+      "href": "https://www.eva-info.jp/12266",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-01-18"
     }
   ],
   "extraCloseDiv": false,
-  "publishedAt": "2021-01-26",
+  "publishedAt": "2021-01-18",
   "publishedStatus": "confirmed",
   "releaseAt": "2021-01-21",
-  "eventPeriod": null,
+  "eventPeriod": {
+    "start": "2021-01-18",
+    "end": "2021-03-08"
+  },
   "coverage": {
-    "sourceImages": 3,
+    "sourceImages": 12,
     "detailsChecked": true
   },
   "related": [
-    "news:eva-12538"
+    "news:eva-12538",
+    "news:eva-12266"
   ],
   "addedAt": "2026-12-24",
   "updatedAt": "2026-12-24",
   "i18n": {
     "t": [
-      "Lawson EVANGELION 原創環保袋（2021）",
-      "Lawson EVANGELION 原創環保袋（2021）",
-      "Lawson EVANGELION 原创环保袋（2021）",
-      "Lawson EVANGELION Original Eco-Bags (2021)",
-      "ローソン EVANGELIONオリジナルエコバッグ（2021）",
-      "로손 EVANGELION 오리지널 에코백 (2021)",
-      "Bolsas ecológicas originales EVANGELION de Lawson (2021)",
-      "Sacs éco originaux EVANGELION de Lawson (2021)"
+      "Lawson × EVANGELION 活動（2021）",
+      "Lawson × EVANGELION 活動（2021）",
+      "Lawson × EVANGELION 活动（2021）",
+      "Lawson × Evangelion Campaign (2021)",
+      "ローソン×エヴァンゲリオン キャンペーン（2021）",
+      "로손 × 에반게리온 캠페인 (2021)",
+      "Campaña Lawson × Evangelion (2021)",
+      "Campagne Lawson × Evangelion (2021)"
     ],
     "o": [
       "Lawson（ローソン）",
@@ -72,24 +147,24 @@
       "Lawson"
     ],
     "s": [
-      "EVANGELION 原創環保袋 2021 年 1 月 21 日起在 Lawson 店內雜誌區發售，共 4 款圖案，收納袋為束口型。",
-      "EVANGELION 原創環保袋 2021 年 1 月 21 日起在 Lawson 店內雜誌區發售，共 4 款圖案，收納袋為束口型。",
-      "EVANGELION 原创环保袋 2021 年 1 月 21 日起在 Lawson 店内杂志区发售，共 4 款图案，收纳袋为束口型。",
-      "EVANGELION original eco-bags went on sale in Lawson magazine corners from 21 January 2021, in four designs with a drawstring storage pouch.",
-      "EVANGELIONオリジナルエコバッグが2021年1月21日からローソン店内雑誌コーナーで発売され、全4柄、収納ポケットは巾着型だった。",
-      "EVANGELION 오리지널 에코백이 2021년 1월 21일부터 로손 매장 잡지 코너에서 발매됐고 전 4가지 그림, 수납 포켓은 주머니형이었다.",
-      "Las bolsas ecológicas originales EVANGELION salieron en los rincones de revistas de Lawson desde el 21 de enero de 2021, en cuatro diseños con bolsillo de almacenamiento de cordón.",
-      "Les sacs éco originaux EVANGELION sont sortis dans les coins magazines des Lawson dès le 21 janvier 2021, en quatre designs avec poche de rangement à cordon."
+      "Lawson 於 2021 年 1 月 21 日起在全國店舖舉行福音戰士活動，包括應用程式到店集章抽獎、原創環保袋等商品發售與 Ponta 卡套裝，Lawson 銀行 ATM 同期換上福音戰士規格。",
+      "Lawson 於 2021 年 1 月 21 日起在全國店舖舉行福音戰士活動，包括應用程式到店集章抽獎、原創環保袋等商品發售與 Ponta 卡套裝，Lawson 銀行 ATM 同期換上福音戰士規格。",
+      "Lawson 于 2021 年 1 月 21 日起在全国店舖举行福音战士活动，包括应用程式到店集章抽奖、原创环保袋等商品发售与 Ponta 卡套装，Lawson 银行 ATM 同期换上福音战士规格。",
+      "Lawson ran an Evangelion campaign at stores nationwide from 21 January 2021, with an app check-in stamp lottery, original eco-bags and other goods, and a Ponta card set; Lawson Bank ATMs also switched to Evangelion specifications.",
+      "ローソンは2021年1月21日から全国店舗でエヴァンゲリオンキャンペーンを実施し、アプリ来店スタンプ抽選、オリジナルエコバッグなどのグッズ発売、Pontaカードセットを展開した。ローソン銀行ATMも同時期にエヴァンゲリオン仕様になった。",
+      "로손은 2021년 1월 21일부터 전국 매장에서 에반게리온 캠페인을 실시해 앱 방문 스탬프 추첨, 오리지널 에코백 등 상품 발매, Ponta 카드 세트를 전개했다. 로손 은행 ATM도 같은 시기 에반게리온 사양으로 바뀌었다.",
+      "Lawson celebró una campaña de Evangelion en tiendas de todo el país desde el 21 de enero de 2021, con sorteo de sellos por visita en la app, bolsas ecológicas originales y otros productos, y un set de tarjeta Ponta; los cajeros de Lawson Bank también pasaron a especificaciones Evangelion.",
+      "Lawson a mené une campagne Evangelion dans ses magasins du pays dès le 21 janvier 2021, avec tirage de tampons de visite via l’application, sacs éco originaux et autres produits, et un set de carte Ponta ; les distributeurs Lawson Bank sont aussi passés aux spécifications Evangelion."
     ],
     "p": [
-      "<h4>聯動概要</h4><p>「EVANGELION 原創環保袋」2021 年 1 月 21 日（星期四）起在 Lawson 店內雜誌區開始發售，1 月 26 日公布；共 4 款圖案。</p><h4>內容與展開</h4><p>4 款圖案分別以「朗基努斯之槍」「初號機」「NERV」「福音戰士」為主題。袋身為適合便利店使用的小巧尺寸，袋底寬闊，方便便利店購物；收納袋（收納口袋）為束口型，圖示約 18×9cm，不用時可收小攜帶。</p><h4>2021-01-26｜公布，1 月 21 日起發售</h4><p>2021 年 1 月 26 日公布，階段記錄見<a href=\"/news/eva-12538/\">2021 年 1 月 26 日記錄</a>。</p>",
-      "<h4>聯動概要</h4><p>「EVANGELION 原創環保袋」2021 年 1 月 21 日（星期四）起在 Lawson 店內雜誌區開始發售，1 月 26 日公布；共 4 款圖案。</p><h4>內容與展開</h4><p>4 款圖案分別以「朗基努斯之槍」「初號機」「NERV」「福音戰士」為主題。袋身為適合便利店使用的小巧尺寸，袋底寬闊，方便便利店購物；收納袋（收納口袋）為束口型，圖示約 18×9cm，不用時可收小攜帶。</p><h4>2021-01-26｜公布，1 月 21 日起發售</h4><p>2021 年 1 月 26 日公布，階段記錄見<a href=\"/news/eva-12538/\">2021 年 1 月 26 日記錄</a>。</p>",
-      "<h4>联动概要</h4><p>“EVANGELION 原创环保袋”2021 年 1 月 21 日（星期四）起在 Lawson 店内杂志区开始发售，1 月 26 日公布；共 4 款图案。</p><h4>内容与展开</h4><p>4 款图案分别以“朗基努斯之枪”“初号机”“NERV”“福音战士”为主题。袋身为适合便利店使用的小巧尺寸，袋底宽阔，方便便利店购物；收纳袋（收纳口袋）为束口型，图示约 18×9cm，不用时可收小携带。</p><h4>2021-01-26｜公布，1 月 21 日起发售</h4><p>2021 年 1 月 26 日公布，阶段记录见<a href=\"/news/eva-12538/\">2021 年 1 月 26 日记录</a>。</p>",
-      "<h4>Collaboration overview</h4><p>The EVANGELION original eco-bags went on sale in Lawson in-store magazine corners from Thursday 21 January 2021 and were announced on 26 January, in four designs.</p><h4>Contents and rollout</h4><p>The four designs were themed on the Spear of Longinus, Unit-01, NERV and Evangelion. The bag was a compact size suited to convenience-store use with a generous gusset for convenience-store shopping; its storage pocket was drawstring-type, pictured about 18×9 cm, for compact carrying when not in use.</p><h4>2021-01-26 | Announced, on sale from 21 January</h4><p>Announced on 26 January 2021; see the <a href=\"/news/eva-12538/\">26 January 2021 record</a>.</p>",
-      "<h4>コラボ概要</h4><p>「EVANGELIONオリジナルエコバッグ」は2021年1月21日（木）からローソン店内雑誌コーナーで販売開始され、1月26日に発表された。全4柄だった。</p><h4>内容と展開</h4><p>全4柄は「ロンギヌスの槍」「初号機」「NERV」「エヴァンゲリオン」をテーマにしたデザインだった。コンビニで使いやすい小ぶりサイズながらマチが広くコンビニでの買い物に便利で、収納ポケットは巾着型、画像では約18×9cm、使わない時は小さく収めて持ち運べた。</p><h4>2021-01-26｜発表、1月21日から発売</h4><p>2021年1月26日発表。段階記録は<a href=\"/news/eva-12538/\">2021年1月26日の記録</a>。</p>",
-      "<h4>컬래버 개요</h4><p>‘EVANGELION 오리지널 에코백’은 2021년 1월 21일(목)부터 로손 매장 잡지 코너에서 판매가 시작돼 1월 26일 발표됐다. 전 4가지 그림이었다.</p><h4>내용과 전개</h4><p>전 4가지 그림은 ‘롱기누스의 창’ ‘초호기’ ‘NERV’ ‘에반게리온’을 테마로 한 디자인이었다. 편의점에서 쓰기 좋은 작은 크기이면서 바닥이 넓어 편의점 쇼핑에 편리했고, 수납 포켓은 주머니형으로 사진에서는 약 18×9cm, 쓰지 않을 때 작게 접어 휴대할 수 있었다.</p><h4>2021-01-26 | 발표, 1월 21일부터 발매</h4><p>2021년 1월 26일 발표. 단계 기록은 <a href=\"/news/eva-12538/\">2021년 1월 26일 기록</a> 참조.</p>",
-      "<h4>Resumen de la colaboración</h4><p>Las bolsas ecológicas originales EVANGELION salieron en los rincones de revistas de Lawson desde el jueves 21 de enero de 2021 y se anunciaron el 26 de enero, en cuatro diseños.</p><h4>Contenido y desarrollo</h4><p>Los cuatro diseños tenían temas de la Lanza de Longinus, Unidad-01, NERV y Evangelion. La bolsa era compacta, apta para tiendas de conveniencia, con fuelle amplio para esas compras; su bolsillo de almacenamiento era de cordón, en la foto unos 18×9 cm, para llevarla compacta sin usar.</p><h4>2021-01-26 | Anuncio, a la venta desde el 21 de enero</h4><p>Anunciado el 26 de enero de 2021; véase el <a href=\"/news/eva-12538/\">registro del 26 de enero de 2021</a>.</p>",
-      "<h4>Aperçu de la collaboration</h4><p>Les sacs éco originaux EVANGELION sont sortis dans les coins magazines des Lawson dès le jeudi 21 janvier 2021 et annoncés le 26 janvier, en quatre designs.</p><h4>Contenu et déroulement</h4><p>Les quatre designs avaient pour thèmes la Lance de Longinus, l’Unité-01, NERV et Evangelion. Le sac était compact, adapté aux konbini, avec un soufflet généreux pour ces achats ; sa poche de rangement à cordon, environ 18×9 cm sur la photo, permettait de le porter compact hors usage.</p><h4>2021-01-26 | Annonce, en vente dès le 21 janvier</h4><p>Annoncé le 26 janvier 2021 ; voir l’<a href=\"/news/eva-12538/\">enregistrement du 26 janvier 2021</a>.</p>"
+      "<h4>聯動概要</h4><p>2021 年 1 月，Lawson 全國店舖舉行福音戰士活動（Natural Lawson、Lawson Store 100 及部分店舖除外）：1 月 21 日起原創商品發售並接受預約，應用程式到店集章抽獎其後展開，Lawson 銀行 ATM 於 1 月 18 日至 2 月 14 日換上福音戰士規格。</p><h4>內容與展開</h4><p>集章在店內啟動 Lawson 應用程式參加，每店每日 1 個印章；集章期 2021 年 2 月 2 日至 3 月 1 日，獎品申請至 3 月 8 日。第 1、3、5、7、9 個印章可獲手機數碼壁紙全 5 種，6 或 18 個印章可申請原創壓克力立牌（約 260×300mm，抽 100 名），12 或 24 個可申請原創 B2 掛毯（約 728×515mm，抽 50 名）。原創商品 1 月 21 日起於店頭漫畫架限量發售：《福音戰士新劇場版》環保袋全 4 種（朗基努斯、初號機、福音戰士、NERV）各 2,090 日圓含稅，本體約 240×250mm、束口收納袋約 100×90mm，亦可經 Loppi 與 HMV&amp;BOOKS online 預約（1 月 21 日至 2 月 11 日，3 月 11 日起領取）。Loppi 與 HMV&amp;BOOKS online 限定 Ponta 卡＋A4 透明文件夾 3 張套裝 1,980 日圓含稅（連發卡手續費），5 月 25 日起領取，其他 Ponta 卡積分不能轉入。Lawson 銀行 ATM 語音與畫面換成福音戰士規格，真嗣、明日香、美里每週輪替擔任語音，另有抽 10,000 日圓 Amazon 禮品卡活動。</p><h4>2021-01-26｜原創環保袋發售公布</h4><p>「EVANGELION 原創環保袋」1 月 21 日起在 Lawson 店內雜誌區發售，4 款圖案以朗基努斯之槍、初號機、NERV、福音戰士為主題；袋底寬闊適合便利店購物，收納袋為束口型（圖示約 18×9cm）。階段記錄見<a href=\"/news/eva-12538/\">2021 年 1 月 26 日記錄</a>。</p><h4>2021-01-18｜活動公布，1 月 21 日起舉行</h4><p>活動於 2021 年 1 月 18 日公布，集章、原創商品、Ponta 卡套裝與 ATM 聯動如上。階段記錄見<a href=\"/news/eva-12266/\">2021 年 1 月 18 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>2021 年 1 月，Lawson 全國店舖舉行福音戰士活動（Natural Lawson、Lawson Store 100 及部分店舖除外）：1 月 21 日起原創商品發售並接受預約，應用程式到店集章抽獎其後展開，Lawson 銀行 ATM 於 1 月 18 日至 2 月 14 日換上福音戰士規格。</p><h4>內容與展開</h4><p>集章在店內啟動 Lawson 應用程式參加，每店每日 1 個印章；集章期 2021 年 2 月 2 日至 3 月 1 日，獎品申請至 3 月 8 日。第 1、3、5、7、9 個印章可獲手機數碼壁紙全 5 種，6 或 18 個印章可申請原創壓克力立牌（約 260×300mm，抽 100 名），12 或 24 個可申請原創 B2 掛毯（約 728×515mm，抽 50 名）。原創商品 1 月 21 日起於店頭漫畫架限量發售：《福音戰士新劇場版》環保袋全 4 種（朗基努斯、初號機、福音戰士、NERV）各 2,090 日圓含稅，本體約 240×250mm、束口收納袋約 100×90mm，亦可經 Loppi 與 HMV&amp;BOOKS online 預約（1 月 21 日至 2 月 11 日，3 月 11 日起領取）。Loppi 與 HMV&amp;BOOKS online 限定 Ponta 卡＋A4 透明文件夾 3 張套裝 1,980 日圓含稅（連發卡手續費），5 月 25 日起領取，其他 Ponta 卡積分不能轉入。Lawson 銀行 ATM 語音與畫面換成福音戰士規格，真嗣、明日香、美里每週輪替擔任語音，另有抽 10,000 日圓 Amazon 禮品卡活動。</p><h4>2021-01-26｜原創環保袋發售公布</h4><p>「EVANGELION 原創環保袋」1 月 21 日起在 Lawson 店內雜誌區發售，4 款圖案以朗基努斯之槍、初號機、NERV、福音戰士為主題；袋底寬闊適合便利店購物，收納袋為束口型（圖示約 18×9cm）。階段記錄見<a href=\"/news/eva-12538/\">2021 年 1 月 26 日記錄</a>。</p><h4>2021-01-18｜活動公布，1 月 21 日起舉行</h4><p>活動於 2021 年 1 月 18 日公布，集章、原創商品、Ponta 卡套裝與 ATM 聯動如上。階段記錄見<a href=\"/news/eva-12266/\">2021 年 1 月 18 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>2021 年 1 月，Lawson 全国店舖举行福音战士活动（Natural Lawson、Lawson Store 100 及部分店舖除外）：1 月 21 日起原创商品发售并接受预约，应用程式到店集章抽奖其后展开，Lawson 银行 ATM 于 1 月 18 日至 2 月 14 日换上福音战士规格。</p><h4>内容与展开</h4><p>集章在店内启动 Lawson 应用程式参加，每店每日 1 个印章；集章期 2021 年 2 月 2 日至 3 月 1 日，奖品申请至 3 月 8 日。第 1、3、5、7、9 个印章可获手机数码壁纸全 5 种，6 或 18 个印章可申请原创亚克力立牌（约 260×300mm，抽 100 名），12 或 24 个可申请原创 B2 挂毯（约 728×515mm，抽 50 名）。原创商品 1 月 21 日起于店头漫画架限量发售：《福音战士新剧场版》环保袋全 4 种（朗基努斯、初号机、福音战士、NERV）各 2,090 日圆含税，本体约 240×250mm、束口收纳袋约 100×90mm，亦可经 Loppi 与 HMV&amp;BOOKS online 预约（1 月 21 日至 2 月 11 日，3 月 11 日起领取）。Loppi 与 HMV&amp;BOOKS online 限定 Ponta 卡＋A4 透明文件夹 3 张套装 1,980 日圆含税（连发卡手续费），5 月 25 日起领取，其他 Ponta 卡积分不能转入。Lawson 银行 ATM 语音与画面换成福音战士规格，真嗣、明日香、美里每周轮替担任语音，另有抽 10,000 日圆 Amazon 礼品卡活动。</p><h4>2021-01-26｜原创环保袋发售公布</h4><p>「EVANGELION 原创环保袋」1 月 21 日起在 Lawson 店内杂志区发售，4 款图案以朗基努斯之枪、初号机、NERV、福音战士为主题；袋底宽阔适合便利店购物，收纳袋为束口型（图示约 18×9cm）。阶段记录见<a href=\"/news/eva-12538/\">2021 年 1 月 26 日记录</a>。</p><h4>2021-01-18｜活动公布，1 月 21 日起举行</h4><p>活动于 2021 年 1 月 18 日公布，集章、原创商品、Ponta 卡套装与 ATM 联动如上。阶段记录见<a href=\"/news/eva-12266/\">2021 年 1 月 18 日记录</a>。</p>",
+      "<h4>Overview</h4><p>In January 2021 Lawson ran an Evangelion campaign at stores nationwide (excluding Natural Lawson, Lawson Store 100 and some stores): original goods went on sale and pre-order from 21 January, an app check-in stamp lottery followed, and Lawson Bank ATMs switched to Evangelion specifications from 18 January to 14 February.</p><h4>Content</h4><p>Stamps were collected by launching the Lawson app in store, one per store per day; the stamp period ran 2 February–1 March 2021 with prize applications to 8 March. Stamps 1, 3, 5, 7 and 9 gave five smartphone wallpapers, 6 or 18 stamps entered for an original acrylic stand (about 260×300mm, 100 winners), and 12 or 24 for an original B2 tapestry (about 728×515mm, 50 winners). Original goods sold in limited quantities at magazine racks from 21 January: four Evangelion: New Theatrical Edition eco-bags (Longinus, Unit-01, Evangelion, NERV) at ¥2,090 tax included each, about 240×250mm with a drawstring pouch about 100×90mm, also reservable via Loppi and HMV&amp;BOOKS online (21 January–11 February, pickup from 11 March). A Loppi/HMV&amp;BOOKS online-exclusive Ponta card plus three A4 clear files set cost ¥1,980 tax included with card issue fee, pickup from 25 May, with no point transfers from other Ponta cards. Lawson Bank ATM voices and screens became Evangelion-themed, with Shinji, Asuka and Misato rotating weekly as voices, alongside a ¥10,000 Amazon gift card draw.</p><h4>2021-01-26 | Original eco-bags announced on sale</h4><p>The EVANGELION original eco-bags went on sale in Lawson magazine corners from 21 January, in four designs themed on the Spear of Longinus, Unit-01, NERV and Evangelion; the wide-bottomed bags suited convenience-store shopping, with a drawstring storage pouch (about 18×9cm as pictured). Stage record: <a href=\"/news/eva-12538/\">26 January 2021 record</a>.</p><h4>2021-01-18 | Campaign announced, from 21 January</h4><p>The campaign was announced on 18 January 2021, covering the stamp rally, original goods, Ponta card set and ATM tie-in above. Stage record: <a href=\"/news/eva-12266/\">18 January 2021 record</a>.</p>",
+      "<h4>コラボ概要</h4><p>2021年1月、ローソン全国店舗でエヴァンゲリオンキャンペーンが実施された（ナチュラルローソン、ローソンストア100、一部店舗除く）。1月21日からオリジナルグッズ発売・予約が始まり、アプリ来店スタンプ抽選が続いて展開され、ローソン銀行ATMは1月18日から2月14日までエヴァンゲリオン仕様になった。</p><h4>内容と展開</h4><p>スタンプは店内でローソンアプリを起動して参加し、1店舗につき1日1個。スタンプ期間は2021年2月2日から3月1日、賞品応募は3月8日までだった。1・3・5・7・9個目でスマホ壁紙全5種、6個または18個でオリジナルアクリルスタンド（約260×300mm、100名抽選）、12個または24個でオリジナルB2タペストリー（約728×515mm、50名抽選）に応募できた。オリジナルグッズは1月21日から店頭コミック棚で数量限定発売され、『ヱヴァンゲリヲン新劇場版』エコバッグ全4種（ロンギヌス、初号機、エヴァンゲリオン、NERV）は各税込2,090円、本体約240×250mm、巾着収納袋約100×90mmで、LoppiとHMV&amp;BOOKS onlineでも予約できた（1月21日〜2月11日、3月11日から受取）。Loppi・HMV&amp;BOOKS online限定のPontaカード＋A4クリアファイル3枚セットは発行手数料込み税込1,980円で5月25日から受取、他Pontaカードからのポイント移行は不可だった。ローソン銀行ATMの音声と画面はエヴァンゲリオン仕様になり、シンジ・アスカ・ミサトが週替わりで音声を担当、10,000円Amazonギフトカード抽選もあった。</p><h4>2021-01-26｜オリジナルエコバッグ発売発表</h4><p>「EVANGELIONオリジナルエコバッグ」が1月21日からローソン店内雑誌コーナーで発売され、ロンギヌスの槍、初号機、NERV、エヴァンゲリオンをテーマにした全4柄だった。底が広くコンビニ買い物に適し、収納袋は巾着型（図示約18×9cm）。段階記録は<a href=\"/news/eva-12538/\">2021年1月26日記録</a>。</p><h4>2021-01-18｜キャンペーン発表、1月21日から実施</h4><p>キャンペーンは2021年1月18日に発表され、スタンプラリー、オリジナルグッズ、Pontaカードセット、ATM連動が上記のとおり展開された。段階記録は<a href=\"/news/eva-12266/\">2021年1月18日記録</a>。</p>",
+      "<h4>협업 개요</h4><p>2021년 1월 로손 전국 매장에서 에반게리온 캠페인이 실시됐다(Natural Lawson, Lawson Store 100 및 일부 매장 제외). 1월 21일부터 오리지널 상품 발매·예약이 시작됐고 앱 방문 스탬프 추첨이 이어졌으며, 로손 은행 ATM은 1월 18일부터 2월 14일까지 에반게리온 사양이 됐다.</p><h4>내용과 전개</h4><p>스탬프는 매장 안에서 로손 앱을 실행해 참여했고 매장당 하루 1개였다. 스탬프 기간은 2021년 2월 2일부터 3월 1일, 경품 신청은 3월 8일까지였다. 1·3·5·7·9번째 스탬프로 스마트폰 배경화면 전 5종, 6개 또는 18개로 오리지널 아크릴 스탠드(약 260×300mm, 100명 추첨), 12개 또는 24개로 오리지널 B2 태피스트리(약 728×515mm, 50명 추첨)에 신청할 수 있었다. 오리지널 상품은 1월 21일부터 매장 만화 선반에서 수량 한정 발매됐고, 《에반게리온 신극장판》 에코백 전 4종(롱기누스, 초호기, 에반게리온, NERV)은 각 세금 포함 2,090엔, 본체 약 240×250mm, 주머니형 수납 주머니 약 100×90mm로 Loppi와 HMV&amp;BOOKS online에서도 예약할 수 있었다(1월 21일~2월 11일, 3월 11일부터 수령). Loppi·HMV&amp;BOOKS online 한정 Ponta 카드+A4 클리어 파일 3장 세트는 발급 수수료 포함 세금 포함 1,980엔으로 5월 25일부터 수령, 다른 Ponta 카드 포인트 이전은 불가했다. 로손 은행 ATM 음성과 화면은 에반게리온 사양이 됐고 신지·아스카·미사토가 주마다 음성을 맡았으며 10,000엔 Amazon 기프트카드 추첨도 있었다.</p><h4>2021-01-26 | 오리지널 에코백 발매 발표</h4><p>「EVANGELION 오리지널 에코백」이 1월 21일부터 로손 매장 잡지 코너에서 발매됐고 롱기누스의 창, 초호기, NERV, 에반게리온을 테마로 한 전 4가지 그림이었다. 바닥이 넓어 편의점 쇼핑에 적합했고 수납 주머니은 주머니형(그림 약 18×9cm)이었다. 단계 기록은 <a href=\"/news/eva-12538/\">2021년 1월 26일 기록</a>.</p><h4>2021-01-18 | 캠페인 발표, 1월 21일부터 실시</h4><p>캠페인은 2021년 1월 18일 발표됐고 스탬프 랠리, 오리지널 상품, Ponta 카드 세트, ATM 연동이 위와 같이 전개됐다. 단계 기록은 <a href=\"/news/eva-12266/\">2021년 1월 18일 기록</a>.</p>",
+      "<h4>Resumen</h4><p>En enero de 2021 Lawson celebró una campaña de Evangelion en tiendas de todo el país (excepto Natural Lawson, Lawson Store 100 y algunas tiendas): los productos originales salieron a la venta y reserva desde el 21 de enero, siguió un sorteo de sellos por visita en la app y los cajeros de Lawson Bank pasaron a especificaciones Evangelion del 18 de enero al 14 de febrero.</p><h4>Contenido</h4><p>Los sellos se recogían abriendo la app de Lawson en tienda, uno por tienda y día; el periodo fue del 2 de febrero al 1 de marzo de 2021, con solicitudes de premios hasta el 8 de marzo. Los sellos 1, 3, 5, 7 y 9 daban cinco fondos de pantalla, con 6 o 18 se optaba a un soporte acrílico original (unos 260×300mm, 100 ganadores) y con 12 o 24 a un tapiz B2 original (unos 728×515mm, 50 ganadores). Los productos originales se vendieron en cantidades limitadas en los estantes de manga desde el 21 de enero: cuatro bolsas ecológicas de Evangelion: New Theatrical Edition (Longinus, Unidad-01, Evangelion, NERV) a 2.090 yenes impuestos incluidos cada una, unos 240×250mm con bolsita de cordón de unos 100×90mm, también reservables por Loppi y HMV&amp;BOOKS online (21 de enero–11 de febrero, recogida desde el 11 de marzo). Un set exclusivo de Loppi/HMV&amp;BOOKS online con tarjeta Ponta y tres carpetas A4 costó 1.980 yenes impuestos incluidos con tasa de emisión, recogida desde el 25 de mayo, sin transferencia de puntos de otras Ponta. Las voces y pantallas de los cajeros Lawson Bank se volvieron Evangelion, con Shinji, Asuka y Misato rotando semanalmente, junto a un sorteo de tarjeta regalo Amazon de 10.000 yenes.</p><h4>2021-01-26 | Bolsas ecológicas originales a la venta</h4><p>Las bolsas ecológicas originales EVANGELION salieron en los rincones de revistas de Lawson desde el 21 de enero, en cuatro diseños con la Lanza de Longinus, la Unidad-01, NERV y Evangelion; de fondo ancho para compras de conveniencia, con bolsita de cordón (unos 18×9cm en imagen). Registro de etapa: <a href=\"/news/eva-12538/\">registro del 26 de enero de 2021</a>.</p><h4>2021-01-18 | Campaña anunciada, desde el 21 de enero</h4><p>La campaña se anunció el 18 de enero de 2021, con el rally de sellos, productos originales, set Ponta y cajeros descritos. Registro de etapa: <a href=\"/news/eva-12266/\">registro del 18 de enero de 2021</a>.</p>",
+      "<h4>Aperçu</h4><p>En janvier 2021, Lawson a mené une campagne Evangelion dans ses magasins du pays (hors Natural Lawson, Lawson Store 100 et certains magasins) : produits originaux en vente et précommande dès le 21 janvier, tirage de tampons de visite via l’application, et distributeurs Lawson Bank aux spécifications Evangelion du 18 janvier au 14 février.</p><h4>Contenu</h4><p>Les tampons se collectaient en lançant l’application Lawson en magasin, un par magasin et par jour ; période du 2 février au 1er mars 2021, demandes de lots jusqu’au 8 mars. Les tampons 1, 3, 5, 7 et 9 donnaient cinq fonds d’écran, 6 ou 18 tampons permettaient de viser un présentoir acrylique original (environ 260×300mm, 100 gagnants), 12 ou 24 une tapisserie B2 originale (environ 728×515mm, 50 gagnants). Les produits originaux se vendaient en quantité limitée aux rayons manga dès le 21 janvier : quatre sacs éco Evangelion: New Theatrical Edition (Longinus, Unité-01, Evangelion, NERV) à 2 090 yens taxes incluses chacun, environ 240×250mm avec pochette à cordon d’environ 100×90mm, aussi réservables via Loppi et HMV&amp;BOOKS online (21 janvier–11 février, retrait dès le 11 mars). Un set exclusif Loppi/HMV&amp;BOOKS online carte Ponta et trois chemises A4 coûtait 1 980 yens taxes incluses avec frais d’émission, retrait dès le 25 mai, sans transfert de points d’autres Ponta. Voix et écrans des distributeurs Lawson Bank sont devenus Evangelion, Shinji, Asuka et Misato alternant chaque semaine, avec un tirage de carte cadeau Amazon de 10 000 yens.</p><h4>2021-01-26 | Sacs éco originaux en vente</h4><p>Les sacs éco originaux EVANGELION sont sortis dans les coins magazines des Lawson dès le 21 janvier, en quatre designs Lance de Longinus, Unité-01, NERV et Evangelion ; fond large pour les courses de proximité, pochette à cordon (environ 18×9cm en image). Étape : <a href=\"/news/eva-12538/\">enregistrement du 26 janvier 2021</a>.</p><h4>2021-01-18 | Campagne annoncée, dès le 21 janvier</h4><p>La campagne a été annoncée le 18 janvier 2021, avec rallye de tampons, produits originaux, set Ponta et distributeurs ci-dessus. Étape : <a href=\"/news/eva-12266/\">enregistrement du 18 janvier 2021</a>.</p>"
     ],
     "alt": [
       "Lawson EVANGELION 原創環保袋主視覺",
@@ -120,6 +195,96 @@
       "에코백을 주머니형 수납 포켓에 넣은 상태",
       "Bolsa ecológica guardada en bolsillo de cordón",
       "Sac éco rangé dans poche à cordon"
+    ],
+    "gal3": [
+      "手機數碼壁紙五款樣本",
+      "手機數碼壁紙五款樣本",
+      "手机数码壁纸五款样本",
+      "Five smartphone wallpaper samples",
+      "スマートフォン用デジタル壁紙全5種サンプル",
+      "스마트폰 디지털 배경화면 5종 샘플",
+      "Cinco muestras de fondos para móvil",
+      "Cinq exemples de fonds d'écran mobile"
+    ],
+    "gal4": [
+      "原創壓克力立牌，五位駕駛員",
+      "原創壓克力立牌，五位駕駛員",
+      "原创压克力立牌，五位驾驶员",
+      "Original acrylic stand with five pilots",
+      "オリジナルアクリルスタンド、5人のパイロット",
+      "오리지널 아크릴 스탠드, 다섯 파일럿",
+      "Soporte acrílico original con cinco pilotos",
+      "Support acrylique original aux cinq pilotes"
+    ],
+    "gal5": [
+      "原創 B2 掛毯，五位駕駛員",
+      "原創 B2 掛毯，五位駕駛員",
+      "原创 B2 挂毯，五位驾驶员",
+      "Original B2 tapestry with five pilots",
+      "オリジナルB2タペストリー、5人のパイロット",
+      "오리지널 B2 태피스트리, 다섯 파일럿",
+      "Tapiz B2 original con cinco pilotos",
+      "Tapisserie B2 originale aux cinq pilotes"
+    ],
+    "gal6": [
+      "環保袋朗基努斯款正反面與收納袋",
+      "環保袋朗基努斯款正反面與收納袋",
+      "环保袋朗基努斯款正反面与收纳袋",
+      "Eco-bag Longinus design front, back and pouch",
+      "エコバッグ ロンギヌス表裏と収納袋",
+      "에코백 롱기누스 디자인 앞뒤와 수납 주머니",
+      "Bolsa ecológica diseño Longinus, anverso, reverso y bolsita",
+      "Sac éco design Longinus, recto, verso et pochette"
+    ],
+    "gal7": [
+      "環保袋初號機款正反面與收納袋",
+      "環保袋初號機款正反面與收納袋",
+      "环保袋初号机款正反面与收纳袋",
+      "Eco-bag Unit-01 design front, back and pouch",
+      "エコバッグ 初号機表裏と収納袋",
+      "에코백 초호기 디자인 앞뒤와 수납 주머니",
+      "Bolsa ecológica diseño Unidad-01, anverso, reverso y bolsita",
+      "Sac éco design Unité-01, recto, verso et pochette"
+    ],
+    "gal8": [
+      "環保袋福音戰士款正反面與收納袋",
+      "環保袋福音戰士款正反面與收納袋",
+      "环保袋福音战士款正反面与收纳袋",
+      "Eco-bag Evangelion design front, back and pouch",
+      "エコバッグ エヴァ表裏と収納袋",
+      "에코백 에바 디자인 앞뒤와 수납 주머니",
+      "Bolsa ecológica diseño Evangelion, anverso, reverso y bolsita",
+      "Sac éco design Evangelion, recto, verso et pochette"
+    ],
+    "gal9": [
+      "環保袋 NERV 款正反面與收納袋",
+      "環保袋 NERV 款正反面與收納袋",
+      "环保袋 NERV 款正反面与收纳袋",
+      "Eco-bag NERV design front, back and pouch",
+      "エコバッグ ネルフ表裏と収納袋",
+      "에코백 NERV 디자인 앞뒤와 수납 주머니",
+      "Bolsa ecológica diseño NERV, anverso, reverso y bolsita",
+      "Sac éco design NERV, recto, verso et pochette"
+    ],
+    "gal10": [
+      "Ponta 卡正面，五位駕駛員",
+      "Ponta 卡正面，五位駕駛員",
+      "Ponta 卡正面，五位驾驶员",
+      "Ponta card front with five pilots",
+      "Pontaカード表面、5人のパイロット",
+      "Ponta 카드 앞면, 다섯 파일럿",
+      "Anverso de tarjeta Ponta con cinco pilotos",
+      "Recto de la carte Ponta aux cinq pilotes"
+    ],
+    "gal11": [
+      "A4 透明文件夾三張設計",
+      "A4 透明文件夾三張設計",
+      "A4 透明文件夹三张设计",
+      "Three A4 clear file designs",
+      "A4クリアファイル3枚のデザイン",
+      "A4 클리어 파일 3장 디자인",
+      "Tres diseños de carpetas transparentes A4",
+      "Trois designs de clear files A4"
     ]
   }
 }

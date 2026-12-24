@@ -1,87 +1,225 @@
 {
- "id": "eva-12305",
- "publishedAt": "2021-01-18",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/12305",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-01-18"
-  }
- ],
- "category": "food",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士×Cafe Address 聯動咖啡廳 1 月 18 日起舉行 Evangelion x Cafe Address Collaboration Cafe from 18 January エヴァンゲリオン×カフェアドレス コラボカフェ開催|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/12305",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 1 月 18 日",
-   "2021 年 1 月 18 日",
-   "2021 年 1 月 18 日",
-   "18 Jan 2021",
-   "2021年1月18日",
-   "2021년 1월 18일",
-   "18 ene 2021",
-   "18 janv. 2021"
+  "id": "eva-12305",
+  "publishedAt": "2021-01-18",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-01-18",
+    "end": "2021-02-16"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/12305",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-01-18"
+    }
   ],
-  "t": [
-   "福音戰士×Cafe Address 聯動咖啡廳 1 月 18 日起舉行",
-   "福音戰士×Cafe Address 聯動咖啡廳 1 月 18 日起舉行",
-   "福音战士×Cafe Address 联动咖啡厅 1 月 18 日起举行",
-   "Evangelion x Cafe Address Collaboration Cafe from 18 January",
-   "エヴァンゲリオン×カフェアドレス コラボカフェ開催",
-   "에반게리온×카페 어드레스 컬래버 카페 개최",
-   "Café de colaboración Evangelion x Cafe Address desde el 18 de enero",
-   "Café de collaboration Evangelion x Cafe Address dès le 18 janvier"
+  "category": "food",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "池袋 Parco 本館 6 樓 Cafe Address 於 1 月 18 日至 2 月 16 日舉行福音戰士聯動咖啡廳，供應角色形象限定餐單。",
-   "池袋 Parco 本館 6 樓 Cafe Address 於 1 月 18 日至 2 月 16 日舉行福音戰士聯動咖啡廳，供應角色形象限定餐單。",
-   "池袋 Parco 本馆 6 楼 Cafe Address 于 1 月 18 日至 2 月 16 日举行福音战士联动咖啡厅，供应角色形象限定餐单。",
-   "Cafe Address on Ikebukuro Parco's sixth floor held an Evangelion collaboration cafe from 18 January to 16 February with character-inspired limited menus.",
-   "池袋パルコ本館6F「カフェ・アドレス」で1月18日から2月16日まで『エヴァンゲリオン×カフェアドレス』コラボカフェが開催され、キャラクターをイメージした限定メニューが用意された。",
-   "이케부쿠로 파르코 본관 6층 카페 어드레스에서 1월 18일부터 2월 16일까지 에반게리온 컬래버 카페가 개최돼 캐릭터 이미지 한정 메뉴가 마련됐다.",
-   "Cafe Address, en la sexta planta de Ikebukuro Parco, celebró un café Evangelion del 18 de enero al 16 de febrero con menús limitados inspirados en personajes.",
-   "Cafe Address, au 6e étage d'Ikebukuro Parco, a tenu un café Evangelion du 18 janvier au 16 février avec menus limités inspirés des personnages."
+  "search": "エヴァンゲリオン カフェアドレス 池袋パルコ コラボカフェ ネルフ本部カレー 初号機パフェ Evangelion Cafe Address Ikebukuro Parco 福音戰士 聯動咖啡廳|cat.news",
+  "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-abee1ade71e940ef6562b52e2e966b52.webp",
+  "link": "https://www.eva-info.jp/12305",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 1 月 18 日",
+      "2021 年 1 月 18 日",
+      "2021 年 1 月 18 日",
+      "18 Jan 2021",
+      "2021年1月18日",
+      "2021년 1월 18일",
+      "18 ene 2021",
+      "18 janv. 2021"
+    ],
+    "t": [
+      "福音戰士×Cafe Address 聯動咖啡廳 2021 年 1 月 18 日至 2 月 16 日舉行",
+      "福音戰士×Cafe Address 聯動咖啡廳 2021 年 1 月 18 日至 2 月 16 日舉行",
+      "福音战士×Cafe Address 联动咖啡厅 2021 年 1 月 18 日至 2 月 16 日举行",
+      "Evangelion x Cafe Address Collaboration Cafe, 18 January to 16 February 2021",
+      "エヴァンゲリオン×カフェアドレス コラボカフェ 2021年1月18日～2月16日開催",
+      "에반게리온×카페 어드레스 콜라보 카페 2021년 1월 18일~2월 16일 개최",
+      "Café de colaboración Evangelion x Cafe Address, del 18 de enero al 16 de febrero de 2021",
+      "Café de collaboration Evangelion x Cafe Address, du 18 janvier au 16 février 2021"
+    ],
+    "short": [
+      "池袋 Parco 本館 6 樓 Cafe Address 於 2021 年 1 月 18 日（星期一）至 2 月 16 日（星期二）舉行福音戰士聯動咖啡廳，供應角色意象限定餐單，點餐隨機贈明信片或杯墊。",
+      "池袋 Parco 本館 6 樓 Cafe Address 於 2021 年 1 月 18 日（星期一）至 2 月 16 日（星期二）舉行福音戰士聯動咖啡廳，供應角色意象限定餐單，點餐隨機贈明信片或杯墊。",
+      "池袋 Parco 本馆 6 楼 Cafe Address 于 2021 年 1 月 18 日（星期一）至 2 月 16 日（星期二）举行福音战士联动咖啡厅，供应角色意象限定餐单，点餐随机赠明信片或杯垫。",
+      "Cafe Address on 6F of Ikebukuro Parco main building held an Evangelion collaboration cafe from Monday 18 January to Tuesday 16 February 2021, serving character-inspired limited menus with random postcard or coaster gifts.",
+      "池袋パルコ本館6F「カフェ・アドレス」で2021年1月18日（月）～2月16日（火）にエヴァンゲリオン×カフェアドレス コラボカフェが開催され、キャラクターをイメージした限定メニューとランダム配布のポストカード／コースターが用意された。",
+      "이케부쿠로 파르코 본관 6층 Cafe Address에서 2021년 1월 18일(월)~2월 16일(화) 에반게리온 콜라보 카페가 열려 캐릭터 이미지 한정 메뉴와 무작위 엽서/코스터 증정이 제공됐다.",
+      "Cafe Address, en la 6.ª planta del edificio principal de Ikebukuro Parco, celebró un café de colaboración de Evangelion del lunes 18 de enero al martes 16 de febrero de 2021, con menús limitados inspirados en personajes y regalos aleatorios de postal o posavasos.",
+      "Le Cafe Address, au 6e étage du bâtiment principal d'Ikebukuro Parco, a tenu un café de collaboration Evangelion du lundi 18 janvier au mardi 16 février 2021, avec menus limités inspirés des personnages et cartes postales ou dessous de verre offerts au hasard."
+    ],
+    "full": [
+      "<h4>概要</h4><p>池袋 Parco 本館 6 樓「Cafe Address」（カフェ・アドレス）於 2021 年 1 月 18 日（星期一）至 2 月 16 日（星期二）舉行「福音戰士×Cafe Address」聯動咖啡廳，供應多款以角色為意象的限定餐單。因緊急事態宣言，營業時間當時縮短。</p><h4>詳情</h4><p>主菜：「NERV 本部咖喱」1,600 日圓未稅，以 NERV 本部造型飯配芝士醬牛油風味雞肉咖喱；「煙肉菠菜羅勒忌廉意粉 初號機 ver」1,550 日圓未稅，菠菜羅勒忌廉意粉配紫椰菜與 Doritos，呈初號機配色。甜品：「莓果使徒窩夫」1,500 日圓未稅，黑可可窩夫以包雪糕的求肥表現第 4 使徒面孔，配莓果食用；「初號機芭菲」1,600 日圓未稅，以紫薯忌廉與抹茶蕨餅表現初號機配色，含藍莓戚風與朱古力脆脆等。飲品各 850 日圓未稅：「碇真嗣的蝶豆花檸檬特飲」藍色檸檬特飲加檸檬糖漿後變初號機意象紫色；「綾波麗的 Calpis 藍梳打」菠蘿味藍色啫喱配 Calpis 梳打、雪糕與車厘子；「式波·明日香·蘭格雷的莓果蔓越莓」紅色蔓越莓汁配莓果與橙；「渚薰的藍莓乳酪拉西」漸層拉西，拌勻藍莓醬飲用；「真希波·真理·伊拉絲多莉亞斯的士多啤梨牛奶」粉紅色士多啤梨牛奶。點聯動餐單贈限量特典：主菜與甜品贈明信片（圖片顯示初號機線稿款與五位駕駛員款），飲品贈杯墊（五款：真嗣、麗、明日香、薰、真理），隨機派發，送完即止；餐單設計可能因入貨情況而異。</p><h4>相關資訊</h4><p>相關聯動卡記錄其後第二彈等後續階段，見 related。</p>",
+      "<h4>概要</h4><p>池袋 Parco 本館 6 樓「Cafe Address」（カフェ・アドレス）於 2021 年 1 月 18 日（星期一）至 2 月 16 日（星期二）舉行「福音戰士×Cafe Address」聯動咖啡廳，供應多款以角色為意象的限定餐單。因緊急事態宣言，營業時間當時縮短。</p><h4>詳情</h4><p>主菜：「NERV 本部咖喱」1,600 日圓未稅，以 NERV 本部造型飯配芝士醬牛油風味雞肉咖喱；「煙肉菠菜羅勒忌廉意粉 初號機 ver」1,550 日圓未稅，菠菜羅勒忌廉意粉配紫椰菜與 Doritos，呈初號機配色。甜品：「莓果使徒窩夫」1,500 日圓未稅，黑可可窩夫以包雪糕的求肥表現第 4 使徒面孔，配莓果食用；「初號機芭菲」1,600 日圓未稅，以紫薯忌廉與抹茶蕨餅表現初號機配色，含藍莓戚風與朱古力脆脆等。飲品各 850 日圓未稅：「碇真嗣的蝶豆花檸檬特飲」藍色檸檬特飲加檸檬糖漿後變初號機意象紫色；「綾波麗的 Calpis 藍梳打」菠蘿味藍色啫喱配 Calpis 梳打、雪糕與車厘子；「式波·明日香·蘭格雷的莓果蔓越莓」紅色蔓越莓汁配莓果與橙；「渚薰的藍莓乳酪拉西」漸層拉西，拌勻藍莓醬飲用；「真希波·真理·伊拉絲多莉亞斯的士多啤梨牛奶」粉紅色士多啤梨牛奶。點聯動餐單贈限量特典：主菜與甜品贈明信片（圖片顯示初號機線稿款與五位駕駛員款），飲品贈杯墊（五款：真嗣、麗、明日香、薰、真理），隨機派發，送完即止；餐單設計可能因入貨情況而異。</p><h4>相關資訊</h4><p>相關聯動卡記錄其後第二彈等後續階段，見 related。</p>",
+      "<h4>概要</h4><p>池袋 Parco 本馆 6 楼“Cafe Address”（カフェ・アドレス）于 2021 年 1 月 18 日（星期一）至 2 月 16 日（星期二）举行“福音战士×Cafe Address”联动咖啡厅，供应多款以角色为意象的限定餐单。因紧急事态宣言，营业时间当时缩短。</p><h4>详情</h4><p>主菜：“NERV 本部咖喱”1,600 日圆未税，以 NERV 本部造型饭配芝士酱牛油风味鸡肉咖喱；“烟肉菠菜罗勒忌廉意粉 初号机 ver”1,550 日圆未税，菠菜罗勒忌廉意粉配紫椰菜与 Doritos，呈初号机配色。甜品：“莓果使徒窝夫”1,500 日圆未税，黑可可窝夫以包雪糕的求肥表现第 4 使徒面孔，配莓果食用；“初号机芭菲”1,600 日圆未税，以紫薯忌廉与抹茶蕨饼表现初号机配色，含蓝莓戚风与朱古力脆脆等。饮品各 850 日圆未税：“碇真嗣的蝶豆花柠檬特饮”蓝色柠檬特饮加柠檬糖浆后变初号机意象紫色；“绫波丽的 Calpis 蓝梳打”菠萝味蓝色啫喱配 Calpis 梳打、雪糕与车厘子；“式波·明日香·兰格雷的莓果蔓越莓”红色蔓越莓汁配莓果与橙；“渚薰的蓝莓乳酪拉西”渐层拉西，拌匀蓝莓酱饮用；“真希波·真理·伊拉丝多莉亚斯的士多啤梨牛奶”粉红色士多啤梨牛奶。点联动餐单赠限量特典：主菜与甜品赠明信片（图片显示初号机线稿款与五位驾驶员款），饮品赠杯垫（五款：真嗣、丽、明日香、薰、真理），随机派发，送完即止；餐单设计可能因入货情况而异。</p><h4>相关信息</h4><p>相关联动卡记录其后第二弹等后续阶段，见 related。</p>",
+      "<h4>Overview</h4><p>Cafe Address on the 6th floor of Ikebukuro Parco's main building held the Evangelion x Cafe Address collaboration cafe from Monday 18 January to Tuesday 16 February 2021, serving many character-inspired limited menu items. Opening hours were shortened at the time under the state of emergency declaration.</p><h4>Details</h4><p>Food: NERV Headquarters Curry, ¥1,600 before tax, headquarters-shaped rice with cheese-sauce butter-flavoured chicken curry; Bacon and Spinach Basil Cream Pasta Unit-01 ver, ¥1,550 before tax, spinach-basil cream pasta topped with purple cabbage and Doritos in Unit-01 colours. Desserts: Berry Angel Waffle, ¥1,500 before tax, black cocoa waffle with ice-cream-filled gyuhi forming the 4th Angel's face, eaten with berries; Unit-01 Parfait, ¥1,600 before tax, purple sweet potato cream and matcha warabi mochi in Unit-01 colours with blueberry chiffon and chocolate crunch. Drinks, ¥850 each before tax: Shinji Ikari Butterfly Pea Lemonade, blue lemonade turning Unit-01 violet when lemon syrup is added; Rei Ayanami Calpis Blue Soda, pineapple blue jelly with Calpis soda, ice cream and cherry; Shikinami Asuka Langley Berry Cranberry, red cranberry juice topped with berries and orange; Kaworu Nagisa Blueberry Yoghurt Lassi, a gradient lassi to mix with blueberry sauce; Makinami Mari Illustrious Strawberry Milk, pastel-pink strawberry milk. Ordering collaboration items gave limited novelties: postcards for food and desserts (images show a Unit-01 line-art design and a five-pilots design) and coasters for drinks (five designs: Shinji, Rei, Asuka, Kaworu, Mari), distributed randomly while stocks lasted; menu design could differ with supply conditions.</p><h4>Related</h4><p>The linked collaboration card records later stages including the second round; see related.</p>",
+      "<h4>概要</h4><p>池袋パルコ本館6F「カフェ・アドレス」にて、2021年1月18日（月）～2021年2月16日（火）に『エヴァンゲリオン×カフェアドレス』コラボカフェが開催され、キャラクターをイメージした限定メニューが多数用意された。緊急事態宣言により営業時間は短縮されていた。</p><h4>詳細</h4><p>フード：「ネルフ本部カレー」1,600円（税抜）はネルフ本部をイメージしたライスにチーズソースをかけたバター風味のチキンカレー。「ベーコンとほうれん草のバジルクリームソースパスタ 初号機ver」1,550円（税抜）はほうれん草とバジルのクリームソースパスタに紫キャベツとドリトスをトッピングした初号機カラーのパスタ。デザート：「ベリー使徒ワッフル」1,500円（税抜）はブラックココアワッフルにアイスをとじ込めた求肥で第4の使徒の顔を表現し、ベリーと合わせて食べるもの。「初号機パフェ」1,600円（税抜）は紫芋クリームや抹茶わらびもちで初号機カラーをイメージし、ブルーベリーシフォンやチョコクランチなどを含む。ドリンクは各850円（税抜）：「碇シンジのバタフライピーレモネード」はレモネードシロップを加えると初号機をイメージしたバイオレットに変化するブルーのレモネード、「綾波レイのカルピスブルーソーダ」はパイナップル風味のブルージェレにカルピスソーダ、アイス、チェリーをトッピング、「式波・アスカ・ラングレーのベリークランベリー」は真っ赤なクランベリージュースにベリーとオレンジをトッピング、「渚カヲルのブルーベリーヨーグルトラッシー」はグラデーションのラッシーでブルーベリーソースをよく混ぜて飲むもの、「真希波・マリ・イラストリアスのいちごミルク」はパステルピンクのいちごミルク。コラボメニュー注文で数量限定ノベルティーが贈られ、フードとデザートはポストカード（画像は初号機線画と5人のパイロット柄）、ドリンクはコースター（シンジ、レイ、アスカ、カヲル、マリの全5種）で、ランダム配布、予定数量に達し次第終了。仕入状況によりメニューデザインが異なる場合があった。</p><h4>関連情報</h4><p>関連コラボカードに第二弾など後続段階が記録されている。relatedを参照。</p>",
+      "<h4>개요</h4><p>이케부쿠로 파르코 본관 6층 Cafe Address에서 2021년 1월 18일(월)~2월 16일(화) 에반게리온×카페 어드레스 콜라보 카페가 열려 캐릭터를 이미지한 한정 메뉴가 다수 제공됐다. 긴급사태선언으로 영업시간은 단축됐다.</p><h4>상세</h4><p>푸드: NERV 본부 카레 1,600엔(세금 별도)은 NERV 본부를 이미지한 밥에 치즈 소스를 뿌린 버터 풍미 치킨 카레. 베이컨과 시금치 바질 크림소스 파스타 초호기 ver 1,550엔(세금 별도)은 시금치·바질 크림 파스타에 보라 양배추와 도리토스를 올린 초호기 컬러 파스타. 디저트: 베리 사도 와플 1,500엔(세금 별도)은 블랙 코코아 와플에 아이스크림을 감싼 규히로 제4사도의 얼굴을 표현해 베리와 함께 먹는 것. 초호기 파르페 1,600엔(세금 별도)은 자색 고구마 크림과 말차 와라비모치로 초호기 컬러를 이미지했고 블루베리 시폰과 초콜릿 크런치 등을 포함한다. 음료는 각 850엔(세금 별도): 이카리 신지의 버터플라이피 레모네이드는 레모네이드 시럽을 넣으면 초호기를 이미지한 바이올렛으로 변하는 파란 레모네이드, 아야나미 레이의 칼피스 블루 소다는 파인애플 맛 파란 젤리에 칼피스 소다·아이스크림·체리를 올린 것, 시키나미 아스카 랑그레이의 베리 크랜베리는 새빨간 크랜베리 주스에 베리와 오렌지를 올린 것, 나기사 카오루의 블루베리 요구르트 라시는 그라데이션 라시로 블루베리 소스를 잘 섞어 마시는 것, 마키나미 마리 일러스트리어스의 딸기 우유는 파스텔 핑크 딸기 우유다. 콜라보 메뉴 주문 시 수량 한정 특전이 주어졌고 푸드와 디저트는 엽서(이미지는 초호기 선화와 다섯 파일럿 디자인), 음료는 코스터(신지·레이·아스카·카오루·마리 전 5종)로 무작위 배포, 예정 수량 소진 시 종료. 입고 상황에 따라 메뉴 디자인이 달라질 수 있었다.</p><h4>관련 정보</h4><p>연결된 콜라보 카드에 2탄 등 후속 단계가 기록돼 있다. related 참조.</p>",
+      "<h4>Resumen</h4><p>Cafe Address, en la 6.ª planta del edificio principal de Ikebukuro Parco, celebró el café de colaboración Evangelion x Cafe Address del lunes 18 de enero al martes 16 de febrero de 2021, con muchos platos limitados inspirados en personajes. El horario estaba reducido entonces por la declaración de estado de emergencia.</p><h4>Detalles</h4><p>Comida: Curry del Cuartel General NERV, 1.600 yenes sin impuestos, arroz con forma del cuartel general con curry de pollo a la mantequilla y salsa de queso; Pasta con crema de albahaca, beicon y espinacas versión Unidad-01, 1.550 yenes sin impuestos, pasta con crema de espinacas y albahaca con col morada y Doritos en colores de la Unidad-01. Postres: Gofre Ángel de Bayas, 1.500 yenes sin impuestos, gofre de cacao negro con gyuhi relleno de helado formando la cara del 4.º Ángel, para comer con bayas; Parfait Unidad-01, 1.600 yenes sin impuestos, crema de boniato morado y warabi mochi de matcha en colores de la Unidad-01 con chiffon de arándanos y crujiente de chocolate. Bebidas, 850 yenes cada una sin impuestos: Limonada de guisante mariposa de Shinji Ikari, limonada azul que se vuelve violeta Unidad-01 al añadir sirope de limón; Soda azul Calpis de Rei Ayanami, gelatina azul de piña con soda Calpis, helado y cereza; Baya y arándano rojo de Shikinami Asuka Langley, zumo rojo de arándano con bayas y naranja; Lassi de yogur y arándanos de Kaworu Nagisa, lassi degradado para mezclar con salsa de arándanos; Leche de fresa de Makinami Mari Illustrious, leche de fresa rosa pastel. Pedir platos de colaboración daba novedades limitadas: postales con comida y postres (las imágenes muestran un diseño de línea de la Unidad-01 y uno de cinco pilotos) y posavasos con bebidas (cinco diseños: Shinji, Rei, Asuka, Kaworu, Mari), al azar hasta agotar existencias; el diseño del menú podía variar según el suministro.</p><h4>Relacionado</h4><p>La tarjeta de colaboración enlazada registra etapas posteriores, incluida la segunda ronda; véase related.</p>",
+      "<h4>Aperçu</h4><p>Le Cafe Address, au 6e étage du bâtiment principal d'Ikebukuro Parco, a tenu le café de collaboration Evangelion x Cafe Address du lundi 18 janvier au mardi 16 février 2021, avec de nombreux plats limités inspirés des personnages. Les horaires étaient alors réduits sous la déclaration d'état d'urgence.</p><h4>Détails</h4><p>Plats : Curry du quartier général NERV, 1 600 yens hors taxe, riz en forme de quartier général avec curry de poulet au beurre et sauce au fromage ; Pâtes crème basilic, bacon et épinards version Unité-01, 1 550 yens hors taxe, pâtes à la crème d'épinards et basilic garnies de chou violet et Doritos aux couleurs de l'Unité-01. Desserts : Gaufre Ange aux baies, 1 500 yens hors taxe, gaufre au cacao noir avec gyuhi fourré de glace formant le visage du 4e Ange, à manger avec des baies ; Parfait Unité-01, 1 600 yens hors taxe, crème de patate douce violette et warabi mochi au matcha aux couleurs de l'Unité-01 avec chiffon aux myrtilles et croustillant au chocolat. Boissons, 850 yens chacune hors taxe : Limonade pois papillon de Shinji Ikari, limonade bleue devenant violette Unité-01 avec le sirop de citron ; Soda bleu Calpis de Rei Ayanami, gelée bleue à l'ananas avec soda Calpis, glace et cerise ; Baies et canneberge de Shikinami Asuka Langley, jus rouge de canneberge garni de baies et d'orange ; Lassi yaourt-myrtille de Kaworu Nagisa, lassi dégradé à mélanger avec la sauce myrtille ; Lait à la fraise de Makinami Mari Illustrious, lait à la fraise rose pastel. Commander les plats de collaboration donnait des nouveautés limitées : cartes postales pour plats et desserts (images : dessin au trait de l'Unité-01 et cinq pilotes) et dessous de verre pour boissons (cinq designs : Shinji, Rei, Asuka, Kaworu, Mari), au hasard jusqu'à épuisement ; le design du menu pouvait varier selon l'approvisionnement.</p><h4>Liens</h4><p>La carte de collaboration liée enregistre les étapes suivantes, dont la deuxième édition ; voir related.</p>"
+    ],
+    "d": [
+      "池袋 Parco 本館 6 樓 Cafe Address 於 2021 年 1 月 18 日（星期一）至 2 月 16 日（星期二）舉行福音戰士聯動咖啡廳，供應角色意象限定餐單，點餐隨機贈明信片或杯墊。",
+      "池袋 Parco 本館 6 樓 Cafe Address 於 2021 年 1 月 18 日（星期一）至 2 月 16 日（星期二）舉行福音戰士聯動咖啡廳，供應角色意象限定餐單，點餐隨機贈明信片或杯墊。",
+      "池袋 Parco 本馆 6 楼 Cafe Address 于 2021 年 1 月 18 日（星期一）至 2 月 16 日（星期二）举行福音战士联动咖啡厅，供应角色意象限定餐单，点餐随机赠明信片或杯垫。",
+      "Cafe Address on 6F of Ikebukuro Parco main building held an Evangelion collaboration cafe from Monday 18 January to Tuesday 16 February 2021, serving character-inspired limited menus with random postcard or coaster gifts.",
+      "池袋パルコ本館6F「カフェ・アドレス」で2021年1月18日（月）～2月16日（火）にエヴァンゲリオン×カフェアドレス コラボカフェが開催され、キャラクターをイメージした限定メニューとランダム配布のポストカード／コースターが用意された。",
+      "이케부쿠로 파르코 본관 6층 Cafe Address에서 2021년 1월 18일(월)~2월 16일(화) 에반게리온 콜라보 카페가 열려 캐릭터 이미지 한정 메뉴와 무작위 엽서/코스터 증정이 제공됐다.",
+      "Cafe Address, en la 6.ª planta del edificio principal de Ikebukuro Parco, celebró un café de colaboración de Evangelion del lunes 18 de enero al martes 16 de febrero de 2021, con menús limitados inspirados en personajes y regalos aleatorios de postal o posavasos.",
+      "Le Cafe Address, au 6e étage du bâtiment principal d'Ikebukuro Parco, a tenu un café de collaboration Evangelion du lundi 18 janvier au mardi 16 février 2021, avec menus limités inspirés des personnages et cartes postales ou dessous de verre offerts au hasard."
+    ],
+    "p1": [
+      "期間：2021 年 1 月 18 日至 2 月 16 日；池袋 Parco 本館 6 樓",
+      "期間：2021 年 1 月 18 日至 2 月 16 日；池袋 Parco 本館 6 樓",
+      "期间：2021 年 1 月 18 日至 2 月 16 日；池袋 Parco 本馆 6 楼",
+      "Period: 18 Jan–16 Feb 2021; Ikebukuro Parco main building 6F",
+      "期間：2021年1月18日～2月16日；池袋パルコ本館6F",
+      "기간: 2021년 1월 18일~2월 16일; 이케부쿠로 파르코 본관 6층",
+      "Periodo: 18 ene–16 feb 2021; Ikebukuro Parco, edificio principal, 6.ª planta",
+      "Période : 18 janv.–16 févr. 2021 ; Ikebukuro Parco, bâtiment principal, 6e étage"
+    ],
+    "gal1": [
+      "限定餐單全桌：主菜、甜品與五款飲品",
+      "限定餐單全桌：主菜、甜品與五款飲品",
+      "限定餐单全桌：主菜、甜品与五款饮品",
+      "Full limited menu table: food, desserts and five drinks",
+      "限定メニュー全景：フード、デザート、ドリンク5種",
+      "한정 메뉴 전체: 푸드, 디저트, 음료 5종",
+      "Mesa completa del menú limitado: comida, postres y cinco bebidas",
+      "Table complète du menu limité : plats, desserts et cinq boissons"
+    ],
+    "gal2": [
+      "NERV 本部咖喱，鑄鐵鍋盛載並插 NERV 旗",
+      "NERV 本部咖喱，鑄鐵鍋盛載並插 NERV 旗",
+      "NERV 本部咖喱，铸铁锅盛载并插 NERV 旗",
+      "NERV Headquarters Curry in a skillet with NERV flag",
+      "ネルフ本部カレー、スキレット盛りでネルフ旗付き",
+      "NERV 본부 카레, 무쇠 팬에 담기고 NERV 깃발 꽂힘",
+      "Curry del Cuartel General NERV en sartén con bandera NERV",
+      "Curry du quartier général NERV en poêle avec drapeau NERV"
+    ],
+    "gal3": [
+      "煙肉菠菜羅勒忌廉意粉 初號機 ver",
+      "煙肉菠菜羅勒忌廉意粉 初號機 ver",
+      "烟肉菠菜罗勒忌廉意粉 初号机 ver",
+      "Bacon and spinach basil cream pasta, Unit-01 version",
+      "ベーコンとほうれん草のバジルクリームソースパスタ 初号機ver",
+      "베이컨·시금치 바질 크림 파스타 초호기 ver",
+      "Pasta con crema de albahaca, beicon y espinacas, versión Unidad-01",
+      "Pâtes crème basilic, bacon et épinards, version Unité-01"
+    ],
+    "gal4": [
+      "莓果使徒窩夫，第 4 使徒面孔造型",
+      "莓果使徒窩夫，第 4 使徒面孔造型",
+      "莓果使徒窝夫，第 4 使徒面孔造型",
+      "Berry Angel Waffle shaped as the 4th Angel's face",
+      "ベリー使徒ワッフル、第4の使徒の顔型",
+      "베리 사도 와플, 제4사도 얼굴 모양",
+      "Gofre Ángel de Bayas con forma de cara del 4.º Ángel",
+      "Gaufre Ange aux baies en forme de visage du 4e Ange"
+    ],
+    "gal5": [
+      "初號機芭菲，紫色忌廉高杯裝",
+      "初號機芭菲，紫色忌廉高杯裝",
+      "初号机芭菲，紫色忌廉高杯装",
+      "Unit-01 Parfait in a tall glass with purple cream",
+      "初号機パフェ、紫クリームの高杯盛り",
+      "초호기 파르페, 보라 크림 높은 잔",
+      "Parfait Unidad-01 en copa alta con crema morada",
+      "Parfait Unité-01 en verre haut à la crème violette"
+    ],
+    "gal6": [
+      "五款角色飲品並排",
+      "五款角色飲品並排",
+      "五款角色饮品并排",
+      "Five character drinks in a row",
+      "キャラクタードリンク5種並び",
+      "캐릭터 음료 5종 나란히",
+      "Cinco bebidas de personajes en fila",
+      "Cinq boissons de personnages alignées"
+    ],
+    "gal7": [
+      "特典明信片：初號機線稿設計",
+      "特典明信片：初號機線稿設計",
+      "特典明信片：初号机线稿设计",
+      "Novelty postcard: Unit-01 line-art design",
+      "ノベルティーポストカード：初号機線画デザイン",
+      "특전 엽서: 초호기 선화 디자인",
+      "Postal de regalo: diseño de línea de la Unidad-01",
+      "Carte postale offerte : dessin au trait de l'Unité-01"
+    ],
+    "gal8": [
+      "特典明信片：五位駕駛員設計",
+      "特典明信片：五位駕駛員設計",
+      "特典明信片：五位驾驶员设计",
+      "Novelty postcard: five pilots design",
+      "ノベルティーポストカード：5人のパイロットデザイン",
+      "특전 엽서: 다섯 파일럿 디자인",
+      "Postal de regalo: diseño de cinco pilotos",
+      "Carte postale offerte : design des cinq pilotes"
+    ],
+    "gal9": [
+      "飲品特典杯墊五款：真嗣、麗、明日香、薰、真理",
+      "飲品特典杯墊五款：真嗣、麗、明日香、薰、真理",
+      "饮品特典杯垫五款：真嗣、丽、明日香、薰、真理",
+      "Drink novelty coasters, five designs: Shinji, Rei, Asuka, Kaworu, Mari",
+      "ドリンクノベルティーコースター全5種：シンジ、レイ、アスカ、カヲル、マリ",
+      "음료 특전 코스터 5종: 신지, 레이, 아스카, 카오루, 마리",
+      "Posavasos de regalo con bebidas, cinco diseños: Shinji, Rei, Asuka, Kaworu, Mari",
+      "Dessous de verre offerts avec boissons, cinq designs : Shinji, Rei, Asuka, Kaworu, Mari"
+    ]
+  },
+  "related": [
+    "collab:v15",
+    "news:eva-13227"
   ],
-  "full": [
-   "<h4>概要</h4><p>池袋 Parco 本館 6 樓 Cafe Address 於 1 月 18 日至 2 月 16 日舉行福音戰士聯動咖啡廳，供應角色形象限定餐單。</p><h4>詳情</h4><p>餐單包括 NERV 本部咖喱、初號機意粉、莓果使徒窩夫、初號機芭菲及五位角色飲品，點餐隨機贈明信片或杯墊。</p>",
-   "<h4>概要</h4><p>池袋 Parco 本館 6 樓 Cafe Address 於 1 月 18 日至 2 月 16 日舉行福音戰士聯動咖啡廳，供應角色形象限定餐單。</p><h4>詳情</h4><p>餐單包括 NERV 本部咖喱、初號機意粉、莓果使徒窩夫、初號機芭菲及五位角色飲品，點餐隨機贈明信片或杯墊。</p>",
-   "<h4>概要</h4><p>池袋 Parco 本馆 6 楼 Cafe Address 于 1 月 18 日至 2 月 16 日举行福音战士联动咖啡厅，供应角色形象限定餐单。</p><h4>详情</h4><p>餐单包括 NERV 本部咖喱、初号机意粉、莓果使徒窝夫、初号机芭菲及五位角色饮品，点餐随机赠明信片或杯垫。</p>",
-   "<h4>Overview</h4><p>Cafe Address on Ikebukuro Parco's sixth floor held an Evangelion collaboration cafe from 18 January to 16 February with character-inspired limited menus.</p><h4>Details</h4><p>Menus included NERV Headquarters Curry, Unit-01 pasta, Berry Angel waffle, Unit-01 parfait and five character drinks, with random postcard or coaster gifts.</p>",
-   "<h4>概要</h4><p>池袋パルコ本館6F「カフェ・アドレス」で1月18日から2月16日まで『エヴァンゲリオン×カフェアドレス』コラボカフェが開催され、キャラクターをイメージした限定メニューが用意された。</p><h4>詳細</h4><p>ネルフ本部カレーや初号機パスタ、ベリー使徒ワッフル、初号機パフェ、キャラクタードリンク5種があり、注文でポストカードやコースターがランダム進呈された。</p>",
-   "<h4>개요</h4><p>이케부쿠로 파르코 본관 6층 카페 어드레스에서 1월 18일부터 2월 16일까지 에반게리온 컬래버 카페가 개최돼 캐릭터 이미지 한정 메뉴가 마련됐다.</p><h4>상세</h4><p>NERV 본부 카레와 초호기 파스타, 베리 사도 와플, 초호기 파르페, 캐릭터 음료 5종이 있었고 주문 시 엽서나 코스터가 무작위 증정됐다.</p>",
-   "<h4>Resumen</h4><p>Cafe Address, en la sexta planta de Ikebukuro Parco, celebró un café Evangelion del 18 de enero al 16 de febrero con menús limitados inspirados en personajes.</p><h4>Detalles</h4><p>Menús: curry Cuartel NERV, pasta Unidad-01, gofre Ángel de bayas, parfait Unidad-01 y cinco bebidas de personajes, con postal o posavasos aleatorio de regalo.</p>",
-   "<h4>Aperçu</h4><p>Cafe Address, au 6e étage d'Ikebukuro Parco, a tenu un café Evangelion du 18 janvier au 16 février avec menus limités inspirés des personnages.</p><h4>Détails</h4><p>Menus : curry QG NERV, pâtes Unité-01, gaufre Ange aux baies, parfait Unité-01 et cinq boissons personnages, carte postale ou sous-verre aléatoire offert.</p>"
+  "images": [
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-15e1101b40e8dc75d4556c68ece22f58.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a957206de2260e0a99446aff9f8723fc.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c56ee50a06beaeb3211e616ad8454bca.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-674b5109b36ab865a727ab1b7be0f205.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7873d6240ae79d4bfcea53ccb21e47ab.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-798b6ce84745c69e4292b596647345da.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-53bb5615e95e843f1b317d51df6c8012.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e28e930d0278a444f381daadc5b9ddf8.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-de208ae50332d7d2deddb2f3d2811a79.webp",
+      "altKey": "gal9"
+    }
   ],
-  "d": [
-   "池袋 Parco 本館 6 樓 Cafe Address 於 1 月 18 日至 2 月 16 日舉行福音戰士聯動咖啡廳，供應角色形象限定餐單。",
-   "池袋 Parco 本館 6 樓 Cafe Address 於 1 月 18 日至 2 月 16 日舉行福音戰士聯動咖啡廳，供應角色形象限定餐單。",
-   "池袋 Parco 本馆 6 楼 Cafe Address 于 1 月 18 日至 2 月 16 日举行福音战士联动咖啡厅，供应角色形象限定餐单。",
-   "Cafe Address on Ikebukuro Parco's sixth floor held an Evangelion collaboration cafe from 18 January to 16 February with character-inspired limited menus.",
-   "池袋パルコ本館6F「カフェ・アドレス」で1月18日から2月16日まで『エヴァンゲリオン×カフェアドレス』コラボカフェが開催され、キャラクターをイメージした限定メニューが用意された。",
-   "이케부쿠로 파르코 본관 6층 카페 어드레스에서 1월 18일부터 2월 16일까지 에반게리온 컬래버 카페가 개최돼 캐릭터 이미지 한정 메뉴가 마련됐다.",
-   "Cafe Address, en la sexta planta de Ikebukuro Parco, celebró un café Evangelion del 18 de enero al 16 de febrero con menús limitados inspirados en personajes.",
-   "Cafe Address, au 6e étage d'Ikebukuro Parco, a tenu un café Evangelion du 18 janvier au 16 février avec menus limités inspirés des personnages."
-  ],
-  "p1": [
-   "日期／期間：2021-01-18",
-   "日期／期間：2021-01-18",
-   "日期／期间：2021-01-18",
-   "Date / Period: 2021-01-18",
-   "日付・期間：2021-01-18",
-   "날짜·기간：2021-01-18",
-   "Fecha / periodo: 2021-01-18",
-   "Date / période: 2021-01-18"
-  ]
- },
- "related": [
-  "collab:v15",
-  "news:eva-13227"
- ]
+  "coverage": {
+    "sourceImages": 10,
+    "detailsChecked": true,
+    "imagesOmitted": "Raw HTML checked 2026-12-24: header/og plus 9 body images = 10 distinct (2-2.jpg appears once, pasta; no background-image; ranking/related excluded)."
+  },
+  "updatedAt": "2026-12-24",
+  "releaseAt": null
 }
