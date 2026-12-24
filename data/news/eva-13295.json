@@ -1,83 +1,340 @@
 {
- "id": "eva-13295",
- "publishedAt": "2021-03-12",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/13295",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-03-12"
-  }
- ],
- "category": "food",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士×Cure Maid Café聯動咖啡店3月19日起舉行決定 Evangelion x Cure Maid Café Collaboration from 19 March エヴァンゲリオン×キュアメイドカフェ コラボカフェが3月19日(金)より開催決定！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/13295",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 3 月 12 日",
-   "2021 年 3 月 12 日",
-   "2021 年 3 月 12 日",
-   "12 Mar 2021",
-   "2021年3月12日",
-   "2021년 3월 12일",
-   "12 mar 2021",
-   "12 mars 2021"
+  "id": "eva-13295",
+  "publishedAt": "2021-03-12",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-03-19",
+    "end": "2021-04-11"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/13295",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-03-12"
+    }
   ],
-  "t": [
-   "福音戰士×Cure Maid Café聯動咖啡店3月19日起舉行決定",
-   "福音戰士×Cure Maid Café聯動咖啡店3月19日起舉行決定",
-   "福音战士×Cure Maid Café联动咖啡店3月19日起举行决定",
-   "Evangelion x Cure Maid Café Collaboration from 19 March",
-   "エヴァンゲリオン×キュアメイドカフェ コラボカフェが3月19日(金)より開催決定！",
-   "에반게리온×큐어 메이드 카페 콜라보 카페 3월 19일부터 개최 결정",
-   "Café Evangelion x Cure Maid desde el 19 de marzo",
-   "Café Evangelion x Cure Maid dès le 19 mars"
+  "category": "food",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "秋葉原Cure Maid Café紀念電影上映舉行相隔10年聯動，推出真嗣、麗等角色飲品、食物、甜品，點聯動菜式隨機送SNS風透明卡1張（全5款）。",
-   "秋葉原Cure Maid Café紀念電影上映舉行相隔10年聯動，推出真嗣、麗等角色飲品、食物、甜品，點聯動菜式隨機送SNS風透明卡1張（全5款）。",
-   "秋叶原Cure Maid Café纪念电影上映举行相隔10年联动，推出真嗣、丽等角色饮品、食物、甜品，点联动菜式随机送SNS风透明卡1张（全5款）。",
-   "Akihabara Cure Maid Café held its first Evangelion collaboration in ten years for the film, with character food, drinks and sweets; each item earned one of five SNS-style clear cards.",
-   "『シン・エヴァンゲリオン劇場版』公開を記念して、「エヴァンゲリオン」のコラボカフェが秋葉原のキュアメイドカフェにて開催決定。シンジやレイなどキャラクターたちをイメージしたドリンク、フード、スイーツをご提供。",
-   "아키하바라 큐어 메이드 카페가 영화 개봉을 기념해 10년 만의 콜라보를 열어 신지·레이 등 캐릭터 음료·음식·디저트를 선보였고 콜라보 메뉴 주문 시 SNS풍 클리어카드 전 5종 중 1장을 무작위 증정했다.",
-   "Cure Maid Café de Akihabara celebró su primera colaboración Evangelion en diez años, con comida de personajes y una de cinco tarjetas transparentes por plato.",
-   "Le Cure Maid Café d'Akihabara a tenu sa première collaboration Evangelion en dix ans, plats de personnages et l'une de cinq cartes transparentes par article."
+  "search": "エヴァンゲリオン キュアメイドカフェ Cure Maid Café 秋葉原 オノデン コラボカフェ SNS風クリアカード イカリのシンジカレー カヲルの月面オムライス |cat.news",
+  "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4782e4c6e51078850b4c546f690efcee.webp",
+  "link": "https://www.eva-info.jp/13295",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 3 月 12 日",
+      "2021 年 3 月 12 日",
+      "2021 年 3 月 12 日",
+      "12 Mar 2021",
+      "2021年3月12日",
+      "2021년 3월 12일",
+      "12 mar 2021",
+      "12 mars 2021"
+    ],
+    "t": [
+      "福音戰士×Cure Maid Café聯動咖啡店3月19日起舉行決定",
+      "福音戰士×Cure Maid Café聯動咖啡店3月19日起舉行決定",
+      "福音战士×Cure Maid Café联动咖啡店3月19日起举行决定",
+      "Evangelion x Cure Maid Café Collaboration from 19 March",
+      "エヴァンゲリオン×キュアメイドカフェ コラボカフェが3月19日(金)より開催決定！",
+      "에반게리온×큐어 메이드 카페 콜라보 카페 3월 19일부터 개최 결정",
+      "Café Evangelion x Cure Maid desde el 19 de marzo",
+      "Café Evangelion x Cure Maid dès le 19 mars"
+    ],
+    "short": [
+      "秋葉原Cure Maid Café為紀念電影上映，2021年3月19日至4月11日舉行相隔10年聯動咖啡店，推出角色飲品、食物、甜品，點聯動菜式隨機送SNS風透明卡1張（全5款）。",
+      "秋葉原Cure Maid Café為紀念電影上映，2021年3月19日至4月11日舉行相隔10年聯動咖啡店，推出角色飲品、食物、甜品，點聯動菜式隨機送SNS風透明卡1張（全5款）。",
+      "秋叶原Cure Maid Café为纪念电影上映，2021年3月19日至4月11日举行相隔10年联动咖啡店，推出角色饮品、食物、甜品，点联动菜式随机送SNS风透明卡1张（全5款）。",
+      "Akihabara Cure Maid Café held its first Evangelion collaboration in ten years for the film, 19 March–11 April 2021, with character drinks, food and sweets; each collaboration item earned one random SNS-style clear card of five.",
+      "秋葉原キュアメイドカフェは映画公開を記念し、2021年3月19日から4月11日まで10年ぶりのコラボカフェを開催。キャラクタードリンク、フード、スイーツを提供し、コラボメニュー注文でSNS風クリアカード全5種からランダム1枚を贈呈した。",
+      "아키하바라 큐어 메이드 카페는 영화 개봉을 기념해 2021년 3월 19일부터 4월 11일까지 10년 만의 콜라보 카페를 열어 캐릭터 음료·음식·디저트를 선보였고 콜라보 메뉴 주문 시 SNS풍 클리어카드 전 5종 중 1장을 무작위 증정했다.",
+      "Cure Maid Café de Akihabara celebró por la película su primera colaboración Evangelion en diez años, del 19 de marzo al 11 de abril de 2021, con bebidas, comida y dulces de personajes; cada plato daba una de cinco tarjetas transparentes estilo SNS al azar.",
+      "Le Cure Maid Café d'Akihabara a tenu pour le film sa première collaboration Evangelion en dix ans, du 19 mars au 11 avril 2021, boissons, plats et desserts de personnages ; chaque article donnait au hasard l'une de cinq cartes transparentes style SNS."
+    ],
+    "full": [
+      "<h4>概要</h4><p>為紀念《新世紀福音戰士新劇場版：終》上映，秋葉原 Cure Maid Café（キュアメイドカフェ）2021年3月19日（星期五）至4月11日（星期日）舉行相隔10年的聯動咖啡店，營業時間11:00–20:00，地址東京都千代田區外神田1-2-7 Onoden（オノデン）本店4樓，電話03-3258-3161。店方稱該店為日本第一間女僕咖啡店。場內有角色立牌、劇照展示及先行商品販售，飲品可只外帶不入座，商品角落可只購物。</p><h4>詳情</h4><p>聯動特典：點聯動菜式1品送SNS風透明卡1張，全5款（真嗣、麗、明日香、薰、真理），隨機派發，尺寸89×63mm，外帶飲品亦有特典，送完即止。食物：碇真嗣咖喱（イカリのシンジカレー）1,430日圓，初號機踏NERV總部意象，黑芝麻飯扮總部、紅海般辛辣咖喱汁；渚薰月面蛋包飯1,430日圓，月面基地意象，蛋包飯加大量鮮奶油做得鬆軟；麗椰奶芭菲1,045日圓，杏仁豆腐、珍珠椰奶、膠原蛋白珠、忌廉、芒果醬、雲呢拿雪糕、雜莓，雜莓代表麗的紅眼；明日香甜品拼盤1,045日圓，朱古力冬甩、蘋果蛋糕、大理石雪葩、橙、紅桑子醬、雜莓，以橙片與薄荷葉在冬甩上表現2號機。以上含稅。</p><h4>詳情</h4><p>飲品各770日圓（含稅）：碇真嗣（藍橙酒糖漿×乳酪飲品＋蔓越莓）、綾波麗（波子汽水糖漿×Calpis＋蔓越莓）、式波・明日香・蘭格雷（石榴糖漿×橙汁＋蔓越莓）、渚薰（藍橙酒糖漿×蔓越莓石榴汁×梳打＋蔓越莓）、真希波・真理・伊拉絲多莉亞斯（士多啤梨糖漿×牛奶＋蔓越莓）。葛城美里晚酌套裝660日圓：YEBISU啤酒加零食、雜錦果仁。特別飲品初號機770日圓：青蘋果糖漿×提子汁＋提子雪葩＋黃色糖珠＋薄荷，只限持有《EVANGELION》劇場觀影券（預售或當日、使用前後均可）並向店員出示者點購。菜式圖片為示意，每日數量有限、售完即止。</p><h4>詳情</h4><p>先行販售商品（期間中商品角落）：制服渚薰T恤NAVY及WHITE各3,190日圓、NERV Acid Graphics T恤3,190日圓、式波・明日香・蘭格雷咕𠱸套2,200日圓、渚薰咕𠱸套2,200日圓，均含稅。</p><h4>相關資訊</h4><p>官方消息：<a href=\"https://www.eva-info.jp/13295\">EVA INFO</a>。原文未列預約方法、入場費或過敏原資料。</p>",
+      "<h4>概要</h4><p>為紀念《新世紀福音戰士新劇場版：終》上映，秋葉原 Cure Maid Café（キュアメイドカフェ）2021年3月19日（星期五）至4月11日（星期日）舉行相隔10年的聯動咖啡店，營業時間11:00–20:00，地址東京都千代田區外神田1-2-7 Onoden（オノデン）本店4樓，電話03-3258-3161。店方稱該店為日本第一間女僕咖啡店。場內有角色立牌、劇照展示及先行商品販售，飲品可只外帶不入座，商品角落可只購物。</p><h4>詳情</h4><p>聯動特典：點聯動菜式1品送SNS風透明卡1張，全5款（真嗣、麗、明日香、薰、真理），隨機派發，尺寸89×63mm，外帶飲品亦有特典，送完即止。食物：碇真嗣咖喱（イカリのシンジカレー）1,430日圓，初號機踏NERV總部意象，黑芝麻飯扮總部、紅海般辛辣咖喱汁；渚薰月面蛋包飯1,430日圓，月面基地意象，蛋包飯加大量鮮奶油做得鬆軟；麗椰奶芭菲1,045日圓，杏仁豆腐、珍珠椰奶、膠原蛋白珠、忌廉、芒果醬、雲呢拿雪糕、雜莓，雜莓代表麗的紅眼；明日香甜品拼盤1,045日圓，朱古力冬甩、蘋果蛋糕、大理石雪葩、橙、紅桑子醬、雜莓，以橙片與薄荷葉在冬甩上表現2號機。以上含稅。</p><h4>詳情</h4><p>飲品各770日圓（含稅）：碇真嗣（藍橙酒糖漿×乳酪飲品＋蔓越莓）、綾波麗（波子汽水糖漿×Calpis＋蔓越莓）、式波・明日香・蘭格雷（石榴糖漿×橙汁＋蔓越莓）、渚薰（藍橙酒糖漿×蔓越莓石榴汁×梳打＋蔓越莓）、真希波・真理・伊拉絲多莉亞斯（士多啤梨糖漿×牛奶＋蔓越莓）。葛城美里晚酌套裝660日圓：YEBISU啤酒加零食、雜錦果仁。特別飲品初號機770日圓：青蘋果糖漿×提子汁＋提子雪葩＋黃色糖珠＋薄荷，只限持有《EVANGELION》劇場觀影券（預售或當日、使用前後均可）並向店員出示者點購。菜式圖片為示意，每日數量有限、售完即止。</p><h4>詳情</h4><p>先行販售商品（期間中商品角落）：制服渚薰T恤NAVY及WHITE各3,190日圓、NERV Acid Graphics T恤3,190日圓、式波・明日香・蘭格雷咕𠱸套2,200日圓、渚薰咕𠱸套2,200日圓，均含稅。</p><h4>相關資訊</h4><p>官方消息：<a href=\"https://www.eva-info.jp/13295\">EVA INFO</a>。原文未列預約方法、入場費或過敏原資料。</p>",
+      "<h4>概要</h4><p>为纪念《新世纪福音战士新剧场版：终》上映，秋叶原 Cure Maid Café（キュアメイドカフェ）2021年3月19日（星期五）至4月11日（星期日）举行相隔10年的联动咖啡店，营业时间11:00–20:00，地址东京都千代田区外神田1-2-7 Onoden（オノデン）本店4楼，电话03-3258-3161。店方称该店为日本第一间女仆咖啡店。场内有角色立牌、剧照展示及先行商品贩售，饮品可只外带不入座，商品角落可只购物。</p><h4>详情</h4><p>联动特典：点联动菜式1品送SNS风透明卡1张，全5款（真嗣、丽、明日香、薰、真理），随机派发，尺寸89×63mm，外带饮品亦有特典，送完即止。食物：碇真嗣咖喱（イカリのシンジカレー）1,430日圆，初号机踏NERV总部意象，黑芝麻饭扮总部、红海般辛辣咖喱汁；渚薰月面蛋包饭1,430日圆，月面基地意象，蛋包饭加大量鲜奶油做得松软；丽椰奶芭菲1,045日圆，杏仁豆腐、珍珠椰奶、胶原蛋白珠、忌廉、芒果酱、云呢拿雪糕、杂莓，杂莓代表丽的红眼；明日香甜品拼盘1,045日圆，朱古力冬甩、苹果蛋糕、大理石雪葩、橙、红桑子酱、杂莓，以橙片与薄荷叶在冬甩上表现2号机。以上含税。</p><h4>详情</h4><p>饮品各770日圆（含税）：碇真嗣（蓝橙酒糖浆×乳酪饮品＋蔓越莓）、绫波丽（波子汽水糖浆×Calpis＋蔓越莓）、式波・明日香・兰格雷（石榴糖浆×橙汁＋蔓越莓）、渚薰（蓝橙酒糖浆×蔓越莓石榴汁×梳打＋蔓越莓）、真希波・真理・伊拉丝多莉亚斯（士多啤梨糖浆×牛奶＋蔓越莓）。葛城美里晚酌套装660日圆：YEBISU啤酒加零食、杂锦果仁。特别饮品初号机770日圆：青苹果糖浆×提子汁＋提子雪葩＋黄色糖珠＋薄荷，只限持有《EVANGELION》剧场观影券（预售或当日、使用前后均可）并向店员出示者点购。菜式图片为示意，每日数量有限、售完即止。</p><h4>详情</h4><p>先行贩售商品（期间中商品角落）：制服渚薰T恤NAVY及WHITE各3,190日圆、NERV Acid Graphics T恤3,190日圆、式波・明日香・兰格雷咕𠱸套2,200日圆、渚薰咕𠱸套2,200日圆，均含税。</p><h4>相关信息</h4><p>官方消息：<a href=\"https://www.eva-info.jp/13295\">EVA INFO</a>。原文未列预约方法、入场费或过敏原资料。</p>",
+      "<h4>Overview</h4><p>For Evangelion: 3.0+1.0, Akihabara Cure Maid Café held its first Evangelion collaboration cafe in ten years from Friday 19 March to Sunday 11 April 2021, 11:00–20:00, on the fourth floor of Onoden Main Store, 1-2-7 Sotokanda, Chiyoda, Tokyo, tel. 03-3258-3161. The cafe described itself as Japan's first maid cafe. There were character standees, still displays and advance goods; drinks could be takeout-only and the goods corner could be used without dining.</p><h4>Details</h4><p>Bonus: one SNS-style clear card per collaboration item, five designs (Shinji, Rei, Asuka, Kaworu, Mari) at random, 89x63mm, also with takeout drinks, while stocks lasted. Food, tax included: Shinji curry 1,430 yen, Unit-01 stepping on NERV HQ, black-sesame rice as HQ and spicy red-sea sauce; Kaworu moon-surface omurice 1,430 yen, fluffy omelette rice with plenty of fresh cream; Rei coconut-milk parfait 1,045 yen with almond tofu, tapioca coconut milk, collagen beads, whipped cream, mango sauce, vanilla ice cream and mixed berries for Rei's red eyes; Asuka sweets plate 1,045 yen with chocolate doughnut, apple cake, marble sherbet, orange, framboise sauce and mixed berries, orange slice and mint on the doughnut representing Unit-02.</p><h4>Details</h4><p>Drinks were 770 yen each including tax: Shinji (blue curaçao syrup, yogurt drink, cranberry), Rei (ramune syrup, Calpis, cranberry), Asuka (grenadine syrup, orange juice, cranberry), Kaworu (blue curaçao syrup, cranberry-pomegranate juice, soda, cranberry) and Mari (strawberry syrup, milk, cranberry). Misato's evening-drink set was 660 yen: Yebisu beer with snacks and mixed nuts. The special Unit-01 drink, 770 yen, green-apple syrup, grape juice, grape sherbet, yellow sugar pearls and mint, required showing an Evangelion theatre ticket, advance or same-day, used or unused. Menu images were illustrative; daily quantities were limited.</p><h4>Details</h4><p>Advance-sale goods in the goods corner during the cafe: uniform Kaworu T-shirts in navy and white, 3,190 yen each; NERV Acid Graphics T-shirt, 3,190 yen; Asuka cushion cover, 2,200 yen; Kaworu cushion cover, 2,200 yen, all including tax.</p><h4>Related</h4><p>Official announcement: <a href=\"https://www.eva-info.jp/13295\">EVA INFO</a>. No reservation method, entry fee or allergen information was stated.</p>",
+      "<h4>概要</h4><p>『シン・エヴァンゲリオン劇場版』公開を記念し、秋葉原キュアメイドカフェで2021年3月19日（金）から4月11日（日）まで10年ぶりのコラボカフェが開催された。営業時間11:00〜20:00、住所は東京都千代田区外神田1-2-7オノデン本店4F、電話03-3258-3161。同店は日本で一番最初に出来たメイドカフェと紹介された。キャラクタースタンディや場面カットの展示、先行グッズ販売があり、ドリンクのテイクアウトのみやグッズ購入のみの利用も可能だった。</p><h4>詳細</h4><p>コラボ限定特典はコラボメニュー1品注文につきSNS風クリアカード1枚、全5種（シンジ、レイ、アスカ、カヲル、マリ）ランダム配布、サイズ89mm×63mm、テイクアウトドリンクにも付き、無くなり次第終了した。フードは税込で、イカリのシンジカレー1,430円（初号機がネルフ本部を踏みつけるシーンをイメージし、黒ごま風味ライスで本部、赤い海のルーは刺激的な辛さ）、カヲルの月面オムライス1,430円（月面基地のカヲルをイメージし、生クリームをたっぷり使ったふわとろオムライス）、レイのココナッツミルクパフェ1,045円（杏仁豆腐、タピオカ入りココナッツミルク、コラーゲンビーズ、ホイップ、マンゴーソース、バニラアイス、ミックスベリーでレイの赤い瞳を表現）、アスカのスイーツプレート1,045円（チョコドーナツ、リンゴケーキ、マーブルシャーベット、オレンジ、フランボワーズソース、ミックスベリー、ドーナツに立てかけたオレンジスライスとミントで2号機を表現）だった。</p><h4>詳細</h4><p>ドリンクは各税込770円で、碇シンジ（ブルーキュラソーシロップ×ヨーグルトドリンク＋クランベリー）、綾波レイ（ラムネシロップ×カルピス＋クランベリー）、式波・アスカ・ラングレー（グレナデンシロップ×オレンジジュース＋クランベリー）、渚カヲル（ブルーキュラソーシロップ×クランベリー＆ザクロジュース×ソーダ＋クランベリー）、真希波・マリ・イラストリアス（ストロベリーシロップ×ミルク＋クランベリー）。葛城ミサトの晩酌セットは660円でヱビスビール＋スナック菓子＋ミックスナッツ。スペシャルドリンク初号機770円（グリーンアップルシロップ×グレープジュース＋グレープシャーベット＋黄色アラザン＋ミント）は『EVANGELION』劇場鑑賞券（前売り・当日、使用前後可）をスタッフに提示した人のみ注文できた。メニュー画像はイメージで、日ごとに数量限定、売り切れ次第終了した。</p><h4>詳細</h4><p>先行販売商品は期間中物販コーナーで、制服の渚カヲルTシャツNAVY・WHITE各3,190円、ネルフ アシッドグラフィックスTシャツ3,190円、式波アスカ・ラングレー クッションカバー2,200円、渚カヲル クッションカバー2,200円、いずれも税込だった。</p><h4>関連情報</h4><p>公式発表：<a href=\"https://www.eva-info.jp/13295\">EVA INFO</a>。予約方法、入場料、アレルゲン情報は掲載されなかった。</p>",
+      "<h4>개요</h4><p>신 에반게리온 극장판 개봉을 기념해 아키하바라 큐어 메이드 카페에서 2021년 3월 19일 금요일부터 4월 11일 일요일까지 10년 만의 콜라보 카페가 열렸다. 영업시간 11:00~20:00, 주소 도쿄도 지요다구 소토칸다 1-2-7 오노덴 본점 4층, 전화 03-3258-3161. 이 카페는 일본 최초의 메이드 카페로 소개됐다. 캐릭터 스탠디와 장면 컷 전시, 선행 굿즈 판매가 있었고 음료 테이크아웃만이나 굿즈 구매만도 가능했다.</p><h4>상세</h4><p>특전은 콜라보 메뉴 1품 주문당 SNS풍 클리어카드 1장, 전 5종(신지·레이·아스카·카오루·마리) 무작위, 89×63mm, 테이크아웃 음료에도 포함돼 소진 시 종료됐다. 음식은 세금 포함 이카리 신지 카레 1,430엔(초호기가 네르프 본부를 밟는 장면, 검은깨 밥으로 본부, 붉은 바다 같은 매운 루), 카오루 월면 오므라이스 1,430엔(월면 기지 카오루, 생크림을 듬뿍 쓴 폭신한 오므라이스), 레이 코코넛밀크 파르페 1,045엔(행인두부·타피오카 코코넛밀크·콜라겐 비즈·휘핑·망고소스·바닐라 아이스크림·믹스베리로 레이의 붉은 눈 표현), 아스카 디저트 플레이트 1,045엔(초코 도넛·사과 케이크·마블 셔벗·오렌지·프랑부아즈 소스·믹스베리, 도넛에 세운 오렌지 슬라이스와 민트로 2호기 표현)이었다.</p><h4>상세</h4><p>음료는 각 세금 포함 770엔으로 이카리 신지(블루 큐라소 시럽×요구르트 음료+크랜베리), 아야나미 레이(라무네 시럽×칼피스+크랜베리), 시키나미 아스카 랑그레이(그레나딘 시럽×오렌지주스+크랜베리), 나기사 카오루(블루 큐라소 시럽×크랜베리·석류주스×소다+크랜베리), 마키나미 마리 일러스트리어스(딸기 시럽×우유+크랜베리)였다. 카츠라기 미사토 반주 세트는 660엔으로 에비스 맥주+스낵+믹스넛이었다. 스페셜 음료 초호기 770엔(그린애플 시럽×포도주스+포도 셔벗+노란 설탕 구슬+민트)은 에반게리온 극장 관람권(예매·당일, 사용 전후 가능)을 직원에게 제시한 사람만 주문할 수 있었다. 메뉴 사진은 이미지였고 매일 수량 한정으로 매진 시 종료됐다.</p><h4>상세</h4><p>선행 판매 상품은 기간 중 굿즈 코너에서 교복 나기사 카오루 티셔츠 네이비·화이트 각 3,190엔, 네르프 애시드 그래픽스 티셔츠 3,190엔, 시키나미 아스카 랑그레이 쿠션 커버 2,200엔, 나기사 카오루 쿠션 커버 2,200엔으로 모두 세금 포함이었다.</p><h4>관련 정보</h4><p>공식 발표: <a href=\"https://www.eva-info.jp/13295\">EVA INFO</a>. 예약 방법·입장료·알레르기 정보는 적혀 있지 않았다.</p>",
+      "<h4>Resumen</h4><p>Por Evangelion: 3.0+1.0, Cure Maid Café de Akihabara celebró su primer café Evangelion en diez años del viernes 19 de marzo al domingo 11 de abril de 2021, 11:00–20:00, planta 4 de Onoden, 1-2-7 Sotokanda, Chiyoda, Tokio, tel. 03-3258-3161. Se describía como el primer maid café de Japón. Hubo stands de personajes, fotos y productos anticipados; bebidas para llevar y compra sin consumir eran posibles.</p><h4>Detalles</h4><p>Obsequio: una tarjeta transparente estilo SNS por plato, cinco diseños (Shinji, Rei, Asuka, Kaworu, Mari) al azar, 89x63 mm, también con bebidas para llevar, hasta agotar. Comida con impuestos: curry Shinji 1.430 yenes, Unidad-01 pisando la sede NERV, arroz de sésamo negro y salsa picante de mar rojo; omurice lunar de Kaworu 1.430 yenes, tortilla esponjosa con mucha nata; parfait de leche de coco de Rei 1.045 yenes con tofu de almendra, tapioca, perlas de colágeno, nata, mango, vainilla y frutos rojos por sus ojos; plato dulce de Asuka 1.045 yenes con dónut de chocolate, tarta de manzana, sorbete marmolado, naranja, frambuesa y frutos rojos, naranja y menta como Unidad-02.</p><h4>Detalles</h4><p>Bebidas a 770 yenes con impuestos: Shinji (curaçao azul, yogur, arándano), Rei (ramune, Calpis, arándano), Asuka (granadina, naranja, arándano), Kaworu (curaçao azul, arándano-granada, soda, arándano) y Mari (fresa, leche, arándano). Set nocturno de Misato, 660 yenes: cerveza Yebisu, snacks y frutos secos. Bebida especial Unidad-01, 770 yenes, manzana verde, uva, sorbete de uva, perlas amarillas y menta, solo mostrando entrada de cine Evangelion anticipada o del día, usada o no. Fotos ilustrativas; cantidades diarias limitadas.</p><h4>Detalles</h4><p>Productos anticipados en el rincón de ventas: camisetas Kaworu uniforme azul marino y blanca, 3.190 yenes cada una; camiseta NERV Acid Graphics, 3.190; funda de cojín Asuka, 2.200; funda Kaworu, 2.200, con impuestos.</p><h4>Relacionado</h4><p>Anuncio oficial: <a href=\"https://www.eva-info.jp/13295\">EVA INFO</a>. No se indicaron reservas, entrada ni alérgenos.</p>",
+      "<h4>Aperçu</h4><p>Pour Evangelion: 3.0+1.0, le Cure Maid Café d'Akihabara a tenu son premier café Evangelion en dix ans du vendredi 19 mars au dimanche 11 avril 2021, 11 h–20 h, 4e étage d'Onoden, 1-2-7 Sotokanda, Chiyoda, Tokyo, tél. 03-3258-3161. Il se décrivait comme le premier maid café du Japon. Stands de personnages, photos et produits en avant-première ; boissons à emporter et achats sans consommer possibles.</p><h4>Détails</h4><p>Bonus : une carte transparente style SNS par article, cinq modèles (Shinji, Rei, Asuka, Kaworu, Mari) au hasard, 89x63 mm, aussi à emporter, jusqu'à épuisement. Plats taxes comprises : curry Shinji 1 430 yens, Unité-01 écrasant le QG NERV, riz au sésame noir et sauce épicée mer rouge ; omurice lunaire de Kaworu 1 430 yens, omelette moelleuse à la crème ; parfait lait de coco de Rei 1 045 yens, tofu d'amande, tapioca, perles de collagène, chantilly, mangue, vanille et fruits rouges pour ses yeux ; assiette sucrée d'Asuka 1 045 yens, donut chocolat, gâteau aux pommes, sorbet marbré, orange, framboise et fruits rouges, orange et menthe en Unité-02.</p><h4>Détails</h4><p>Boissons à 770 yens taxes comprises : Shinji (curaçao bleu, yaourt, cranberry), Rei (ramune, Calpis, cranberry), Asuka (grenadine, orange, cranberry), Kaworu (curaçao bleu, cranberry-grenade, soda, cranberry) et Mari (fraise, lait, cranberry). Set du soir de Misato, 660 yens : bière Yebisu, snacks et fruits secs. Boisson spéciale Unité-01, 770 yens, pomme verte, raisin, sorbet raisin, perles jaunes et menthe, uniquement en montrant un billet de cinéma Evangelion, prévente ou jour même, utilisé ou non. Photos indicatives ; quantités quotidiennes limitées.</p><h4>Détails</h4><p>Produits en avant-première au coin boutique : T-shirts Kaworu uniforme marine et blanc, 3 190 yens pièce ; T-shirt NERV Acid Graphics, 3 190 ; housse de coussin Asuka, 2 200 ; housse Kaworu, 2 200, taxes comprises.</p><h4>Liens</h4><p>Annonce officielle : <a href=\"https://www.eva-info.jp/13295\">EVA INFO</a>. Réservation, entrée et allergènes non indiqués.</p>"
+    ],
+    "d": [
+      "秋葉原Cure Maid Café為紀念電影上映，2021年3月19日至4月11日舉行相隔10年聯動咖啡店，推出角色飲品、食物、甜品，點聯動菜式隨機送SNS風透明卡1張（全5款）。",
+      "秋葉原Cure Maid Café為紀念電影上映，2021年3月19日至4月11日舉行相隔10年聯動咖啡店，推出角色飲品、食物、甜品，點聯動菜式隨機送SNS風透明卡1張（全5款）。",
+      "秋叶原Cure Maid Café为纪念电影上映，2021年3月19日至4月11日举行相隔10年联动咖啡店，推出角色饮品、食物、甜品，点联动菜式随机送SNS风透明卡1张（全5款）。",
+      "Akihabara Cure Maid Café held its first Evangelion collaboration in ten years for the film, 19 March–11 April 2021, with character drinks, food and sweets; each collaboration item earned one random SNS-style clear card of five.",
+      "秋葉原キュアメイドカフェは映画公開を記念し、2021年3月19日から4月11日まで10年ぶりのコラボカフェを開催。キャラクタードリンク、フード、スイーツを提供し、コラボメニュー注文でSNS風クリアカード全5種からランダム1枚を贈呈した。",
+      "아키하바라 큐어 메이드 카페는 영화 개봉을 기념해 2021년 3월 19일부터 4월 11일까지 10년 만의 콜라보 카페를 열어 캐릭터 음료·음식·디저트를 선보였고 콜라보 메뉴 주문 시 SNS풍 클리어카드 전 5종 중 1장을 무작위 증정했다.",
+      "Cure Maid Café de Akihabara celebró por la película su primera colaboración Evangelion en diez años, del 19 de marzo al 11 de abril de 2021, con bebidas, comida y dulces de personajes; cada plato daba una de cinco tarjetas transparentes estilo SNS al azar.",
+      "Le Cure Maid Café d'Akihabara a tenu pour le film sa première collaboration Evangelion en dix ans, du 19 mars au 11 avril 2021, boissons, plats et desserts de personnages ; chaque article donnait au hasard l'une de cinq cartes transparentes style SNS."
+    ],
+    "p1": [
+      "舉行：2021年3月19日至4月11日",
+      "舉行：2021年3月19日至4月11日",
+      "举行：2021年3月19日至4月11日",
+      "Held: 19 March–11 April 2021",
+      "開催：2021年3月19日〜4月11日",
+      "개최: 2021년 3월 19일~4월 11일",
+      "Celebrado: 19 marzo–11 abril 2021",
+      "Tenu : 19 mars–11 avril 2021"
+    ],
+    "gal1": [
+      "SNS風透明卡全5款",
+      "SNS風透明卡全5款",
+      "SNS风透明卡全5款",
+      "SNS-style clear cards, all five designs",
+      "SNS風クリアカード全5種",
+      "SNS풍 클리어카드 전 5종",
+      "Tarjetas transparentes SNS, cinco diseños",
+      "Cartes transparentes SNS, cinq modèles"
+    ],
+    "gal2": [
+      "碇真嗣咖喱",
+      "碇真嗣咖喱",
+      "碇真嗣咖喱",
+      "Shinji curry",
+      "イカリのシンジカレー",
+      "이카리 신지 카레",
+      "Curry Shinji",
+      "Curry Shinji"
+    ],
+    "gal3": [
+      "渚薰月面蛋包飯",
+      "渚薰月面蛋包飯",
+      "渚薰月面蛋包饭",
+      "Kaworu moon-surface omurice",
+      "カヲルの月面オムライス",
+      "카오루 월면 오므라이스",
+      "Omurice lunar de Kaworu",
+      "Omurice lunaire de Kaworu"
+    ],
+    "gal4": [
+      "麗椰奶芭菲",
+      "麗椰奶芭菲",
+      "丽椰奶芭菲",
+      "Rei coconut-milk parfait",
+      "レイのココナッツミルクパフェ",
+      "레이 코코넛밀크 파르페",
+      "Parfait de leche de coco de Rei",
+      "Parfait lait de coco de Rei"
+    ],
+    "gal5": [
+      "明日香甜品拼盤",
+      "明日香甜品拼盤",
+      "明日香甜品拼盘",
+      "Asuka sweets plate",
+      "アスカのスイーツプレート",
+      "아스카 디저트 플레이트",
+      "Plato dulce de Asuka",
+      "Assiette sucrée d'Asuka"
+    ],
+    "gal6": [
+      "碇真嗣飲品",
+      "碇真嗣飲品",
+      "碇真嗣饮品",
+      "Shinji drink",
+      "碇シンジドリンク",
+      "이카리 신지 음료",
+      "Bebida Shinji",
+      "Boisson Shinji"
+    ],
+    "gal7": [
+      "綾波麗飲品",
+      "綾波麗飲品",
+      "绫波丽饮品",
+      "Rei drink",
+      "綾波レイドリンク",
+      "아야나미 레이 음료",
+      "Bebida Rei",
+      "Boisson Rei"
+    ],
+    "gal8": [
+      "明日香飲品",
+      "明日香飲品",
+      "明日香饮品",
+      "Asuka drink",
+      "アスカドリンク",
+      "아스카 음료",
+      "Bebida Asuka",
+      "Boisson Asuka"
+    ],
+    "gal9": [
+      "渚薰飲品",
+      "渚薰飲品",
+      "渚薰饮品",
+      "Kaworu drink",
+      "渚カヲルドリンク",
+      "나기사 카오루 음료",
+      "Bebida Kaworu",
+      "Boisson Kaworu"
+    ],
+    "gal10": [
+      "真理飲品",
+      "真理飲品",
+      "真理饮品",
+      "Mari drink",
+      "マリドリンク",
+      "마리 음료",
+      "Bebida Mari",
+      "Boisson Mari"
+    ],
+    "gal11": [
+      "葛城美里晚酌套裝：YEBISU啤酒與小食",
+      "葛城美里晚酌套裝：YEBISU啤酒與小食",
+      "葛城美里晚酌套装：YEBISU啤酒与小食",
+      "Misato evening set: Yebisu beer and snacks",
+      "葛城ミサトの晩酌セット：ヱビスビールとおつまみ",
+      "카츠라기 미사토 반주 세트: 에비스 맥주와 안주",
+      "Set Misato: cerveza Yebisu y snacks",
+      "Set Misato : bière Yebisu et snacks"
+    ],
+    "gal12": [
+      "特別飲品初號機",
+      "特別飲品初號機",
+      "特别饮品初号机",
+      "Special Unit-01 drink",
+      "スペシャルドリンク初号機",
+      "스페셜 음료 초호기",
+      "Bebida especial Unidad-01",
+      "Boisson spéciale Unité-01"
+    ],
+    "gal13": [
+      "制服渚薰T恤NAVY",
+      "制服渚薰T恤NAVY",
+      "制服渚薰T恤NAVY",
+      "Uniform Kaworu T-shirt, navy",
+      "制服の渚カヲルTシャツNAVY",
+      "교복 나기사 카오루 티셔츠 네이비",
+      "Camiseta Kaworu uniforme azul marino",
+      "T-shirt Kaworu uniforme marine"
+    ],
+    "gal14": [
+      "制服渚薰T恤WHITE",
+      "制服渚薰T恤WHITE",
+      "制服渚薰T恤WHITE",
+      "Uniform Kaworu T-shirt, white",
+      "制服の渚カヲルTシャツWHITE",
+      "교복 나기사 카오루 티셔츠 화이트",
+      "Camiseta Kaworu uniforme blanca",
+      "T-shirt Kaworu uniforme blanc"
+    ],
+    "gal15": [
+      "NERV Acid Graphics T恤",
+      "NERV Acid Graphics T恤",
+      "NERV Acid Graphics T恤",
+      "NERV Acid Graphics T-shirt",
+      "ネルフ アシッドグラフィックスTシャツ",
+      "네르프 애시드 그래픽스 티셔츠",
+      "Camiseta NERV Acid Graphics",
+      "T-shirt NERV Acid Graphics"
+    ],
+    "gal16": [
+      "明日香咕𠱸套",
+      "明日香咕𠱸套",
+      "明日香咕𠱸套",
+      "Asuka cushion cover",
+      "アスカクッションカバー",
+      "아스카 쿠션 커버",
+      "Funda de cojín Asuka",
+      "Housse de coussin Asuka"
+    ],
+    "gal17": [
+      "渚薰咕𠱸套",
+      "渚薰咕𠱸套",
+      "渚薰咕𠱸套",
+      "Kaworu cushion cover",
+      "渚カヲルクッションカバー",
+      "나기사 카오루 쿠션 커버",
+      "Funda de cojín Kaworu",
+      "Housse de coussin Kaworu"
+    ]
+  },
+  "related": [
+    "collab:v72"
   ],
-  "full": [
-   "<h4>概要</h4><p>秋葉原Cure Maid Café紀念電影上映舉行相隔10年聯動，推出真嗣、麗等角色飲品、食物、甜品，點聯動菜式隨機送SNS風透明卡1張（全5款）。</p><h4>詳情</h4><p>菜式包括初號機踏NERV總部意象的碇真嗣咖喱、渚薰月面蛋包飯及麗椰奶芭菲，各1,430或1,045日圓含稅，另有立牌、劇照展示及先行商品。</p>",
-   "<h4>概要</h4><p>秋葉原Cure Maid Café紀念電影上映舉行相隔10年聯動，推出真嗣、麗等角色飲品、食物、甜品，點聯動菜式隨機送SNS風透明卡1張（全5款）。</p><h4>詳情</h4><p>菜式包括初號機踏NERV總部意象嘅碇真嗣咖喱、渚薰月面蛋包飯同麗椰奶芭菲，各1,430或1,045日圓含稅，另有立牌、劇照展示同先行商品。</p>",
-   "<h4>概要</h4><p>秋叶原Cure Maid Café纪念电影上映举行相隔10年联动，推出真嗣、丽等角色饮品、食物、甜品，点联动菜式随机送SNS风透明卡1张（全5款）。</p><h4>详情</h4><p>菜式包括初号机踏NERV总部意象的碇真嗣咖喱、渚薰月面蛋包饭及丽椰奶芭菲，各1,430或1,045日圆含税，另有立牌、剧照展示及先行商品。</p>",
-   "<h4>Overview</h4><p>Akihabara Cure Maid Café held its first Evangelion collaboration in ten years for the film, with character food, drinks and sweets; each item earned one of five SNS-style clear cards.</p><h4>Details</h4><p>Dishes included Shinji curry imagining Unit-01 trampling NERV HQ, Kaworu moon omelette rice and Rei coconut parfait, plus standees, stills and pre-sale goods.</p>",
-   "<h4>概要</h4><p>『シン・エヴァンゲリオン劇場版』公開を記念して、「エヴァンゲリオン」のコラボカフェが秋葉原のキュアメイドカフェにて開催決定。シンジやレイなどキャラクターたちをイメージしたドリンク、フード、スイーツをご提供。</p><h4>詳細</h4><p>コラボメニューご注文で限定特典をプレゼント。さらにキャラクタースタンディや場面カットの展示、先行グッズ販売もございます。</p>",
-   "<h4>개요</h4><p>아키하바라 큐어 메이드 카페가 영화 개봉을 기념해 10년 만의 콜라보를 열어 신지·레이 등 캐릭터 음료·음식·디저트를 선보였고 콜라보 메뉴 주문 시 SNS풍 클리어카드 전 5종 중 1장을 무작위 증정했다.</p><h4>상세</h4><p>메뉴는 초호기가 NERV 본부를 밟는 장면의 이카리 신지 카레, 카오루 월면 오므라이스, 레이 코코넛밀크 파르페 등이었고 스탠디, 장면 컷 전시, 선행 굿즈도 있었다.</p>",
-   "<h4>Resumen</h4><p>Cure Maid Café de Akihabara celebró su primera colaboración Evangelion en diez años, con comida de personajes y una de cinco tarjetas transparentes por plato.</p><h4>Detalles</h4><p>Platos: curry Shinji con Unidad-01 sobre el cuartel NERV, omurice lunar Kaworu y parfait de coco Rei, con stands, fotogramas y preventa.</p>",
-   "<h4>Aperçu</h4><p>Le Cure Maid Café d'Akihabara a tenu sa première collaboration Evangelion en dix ans, plats de personnages et l'une de cinq cartes transparentes par article.</p><h4>Détails</h4><p>Plats : curry Shinji Unité-01 sur le QG NERV, omurice lunaire Kaworu, parfait coco Rei, stands, images et prévente.</p>"
+  "eventVenue": {
+    "name": "Cure Maid Café (Onoden Main Store 4F)",
+    "streetAddress": "1-2-7 Sotokanda",
+    "addressLocality": "Chiyoda-ku, Tokyo",
+    "addressCountry": "JP"
+  },
+  "images": [
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-449d54c32d9c3d1a1abe13814733c082.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-822ec6c4ffc274f41c72619bfab21ff2.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-be9b280a18a8fa65c6c3dec4e3a8aab4.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d377fe3e838bb2bb13e8fb454c3f197c.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-33ce454130c7d0e1b0d8985022bf8afe.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-ffb17b211dc37635a41f524918145d5d.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bec8a6bd66d36fa3274b6c60ffc4069e.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14621160a47ad56abdcf8bac3d65d46c.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-315e00fd593a5192c438ce1da84cdf14.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-446605c7bfba04d1a1797c3a1e6b729a.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d9b6aa667dec64efb411ce5dbeff5456.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d6e1c0b23a7d7a397b321ea42928edb4.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4cf4041c2536d753ee2311b784b3a794.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-468b7589e3bfb20a3cf1db40392b62ff.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-de95a10b3c14de644ef9449f2dd27d43.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8e28452313dceb2f9eb53e3189eb05f5.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c4fc17cc9fd40294f31ddbe7e593b5c7.webp",
+      "altKey": "gal17"
+    }
   ],
-  "d": [
-   "秋葉原Cure Maid Café紀念電影上映舉行相隔10年聯動，推出真嗣、麗等角色飲品、食物、甜品，點聯動菜式隨機送SNS風透明卡1張（全5款）。",
-   "秋葉原Cure Maid Café紀念電影上映舉行相隔10年聯動，推出真嗣、麗等角色飲品、食物、甜品，點聯動菜式隨機送SNS風透明卡1張（全5款）。",
-   "秋叶原Cure Maid Café纪念电影上映举行相隔10年联动，推出真嗣、丽等角色饮品、食物、甜品，点联动菜式随机送SNS风透明卡1张（全5款）。",
-   "Akihabara Cure Maid Café held its first Evangelion collaboration in ten years for the film, with character food, drinks and sweets; each item earned one of five SNS-style clear cards.",
-   "『シン・エヴァンゲリオン劇場版』公開を記念して、「エヴァンゲリオン」のコラボカフェが秋葉原のキュアメイドカフェにて開催決定。シンジやレイなどキャラクターたちをイメージしたドリンク、フード、スイーツをご提供。",
-   "아키하바라 큐어 메이드 카페가 영화 개봉을 기념해 10년 만의 콜라보를 열어 신지·레이 등 캐릭터 음료·음식·디저트를 선보였고 콜라보 메뉴 주문 시 SNS풍 클리어카드 전 5종 중 1장을 무작위 증정했다.",
-   "Cure Maid Café de Akihabara celebró su primera colaboración Evangelion en diez años, con comida de personajes y una de cinco tarjetas transparentes por plato.",
-   "Le Cure Maid Café d'Akihabara a tenu sa première collaboration Evangelion en dix ans, plats de personnages et l'une de cinq cartes transparentes par article."
-  ],
-  "p1": [
-   "日期／期間：2021-03-12",
-   "日期／期間：2021-03-12",
-   "日期／期间：2021-03-12",
-   "Date / Period: 2021-03-12",
-   "日付・期間：2021-03-12",
-   "날짜·기간：2021-03-12",
-   "Fecha / periodo: 2021-03-12",
-   "Date / période: 2021-03-12"
-  ]
- }
+  "coverage": {
+    "sourceImages": 18,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-24"
 }
