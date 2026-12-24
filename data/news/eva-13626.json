@@ -1,83 +1,170 @@
 {
- "id": "eva-13626",
- "publishedAt": "2021-04-08",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/13626",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-04-08"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "紀念電影上映，Monster Strike 4月10日起聯動限定「Good Job」及舊活動再登場 Monster Strike Evangelion Good Job and Past Event Return 10 April 『シン・エヴァンゲリオン劇場版』公開記念！モンストで4月10日（土）よりコラボ限定”グッジョブ”が登場！また以前実施したコラボイベントも期間限定で再登場！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/13626",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 4 月 8 日",
-   "2021 年 4 月 8 日",
-   "2021 年 4 月 8 日",
-   "8 Apr 2021",
-   "2021年4月8日",
-   "2021년 4월 8일",
-   "8 abr 2021",
-   "8 avr. 2021"
+  "id": "eva-13626",
+  "publishedAt": "2021-04-08",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-04-10",
+    "end": "2021-04-17"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/13626",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-04-08"
+    },
+    {
+      "href": "http://www.monster-strike.com/news/20210408_4.html",
+      "label": "Monster Strike official",
+      "publishedAt": "2021-04-08"
+    }
   ],
-  "t": [
-   "紀念電影上映，Monster Strike 4月10日起聯動限定「Good Job」及舊活動再登場",
-   "紀念電影上映，Monster Strike 4月10日起聯動限定「Good Job」同舊活動再登場",
-   "纪念电影上映，Monster Strike 4月10日起联动限定「Good Job」及旧活动再登场",
-   "Monster Strike Evangelion Good Job and Past Event Return 10 April",
-   "『シン・エヴァンゲリオン劇場版』公開記念！モンストで4月10日（土）よりコラボ限定”グッジョブ”が登場！また以前実施したコラボイベントも期間限定で再登場！",
-   "영화 개봉 기념 몬스트 4월 10일부터 콜라보 한정 ‘굿잡’과 이전 이벤트 재등장",
-   "Monster Strike: Good Job Evangelion y regreso 10 abril",
-   "Monster Strike : Good Job Evangelion et retour 10 avril"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "手機遊戲Monster Strike聯動2021年4月10至17日再登場，新繪限定「Good Job」於遊戲店限期兌換，舊角色及2020年5月第四彈部分任務回歸。",
-   "手機遊戲Monster Strike聯動2021年4月10至17日再登場，新繪限定「Good Job」喺遊戲店限期兌換，舊角色同2020年5月第四彈部分任務回歸。",
-   "手机游戏Monster Strike联动2021年4月10至17日再登场，新绘限定「Good Job」于游戏店限期兑换，旧角色及2020年5月第四弹部分任务回归。",
-   "Monster Strike collaboration returned 10–17 April 2021 with new-art limited Good Job stamps in the in-game shop, past characters and some May 2020 round-four quests.",
-   "『シン・エヴァンゲリオン劇場版』公開を記念し、スマホアプリ「モンスターストライク（通称モンスト）」とのコラボイベントが4月10日（土）から期間限定で再登場。新規描き下ろしイラストを使用したコラボ限定”グッジョブ”がアプリ内ショップにて期間限定で引き換え可能。",
-   "스마트폰 게임 몬스터 스트라이크 콜라보가 2021년 4월 10일부터 17일까지 재등장해 신규 일러스트 한정 ‘굿잡’을 게임 내 숍에서 교환할 수 있었고 이전 캐릭터와 2020년 5월 제4탄 일부 퀘스트가 돌아왔다.",
-   "Monster Strike volvió 10–17 abril 2021 con Good Job arte nuevo en tienda, personajes pasados y misiones ronda cuatro mayo 2020.",
-   "Monster Strike revenu 10–17 avril 2021, Good Job nouvel art en boutique, anciens personnages et quêtes ronde quatre mai 2020."
+  "search": "モンスターストライク モンスト Monster Strike 怪物彈珠 エヴァンゲリオン グッジョブ Good Job 追憶の書庫 ガチャ シン・エヴァンゲリオン劇場版 |cat.news",
+  "image": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bae9e414774f16bcef9c0e5160199901.webp",
+  "link": "https://www.eva-info.jp/13626",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 4 月 8 日",
+      "2021 年 4 月 8 日",
+      "2021 年 4 月 8 日",
+      "8 Apr 2021",
+      "2021年4月8日",
+      "2021년 4월 8일",
+      "8 abr 2021",
+      "8 avr. 2021"
+    ],
+    "t": [
+      "紀念《福音戰士：終》上映，Monster Strike 2021年4月10日起聯動限定「Good Job」及舊活動再登場",
+      "紀念《福音戰士：終》上映，Monster Strike 2021年4月10日起聯動限定「Good Job」及舊活動再登場",
+      "纪念《福音战士：终》上映，Monster Strike 2021年4月10日起联动限定“Good Job”及旧活动再登场",
+      "Shin Evangelion Monster Strike Collaboration Good Job and Past Event Return from 10 April 2021",
+      "『シン・エヴァンゲリオン劇場版』公開記念、モンストで2021年4月10日よりコラボ限定グッジョブ登場・旧コラボ再登場",
+      "『신 에반게리온』 개봉 기념 Monster Strike 2021년 4월 10일부터 콜라보 한정 '굿잡'·구 이벤트 재등장",
+      "Monster Strike x Shin Evangelion: Good Job colaboración y regreso evento desde 10 abril 2021",
+      "Monster Strike x Shin Evangelion : Good Job collaboration et retour d'événement dès le 10 avril 2021"
+    ],
+    "short": [
+      "手機遊戲Monster Strike聯動2021年4月10日（星期六）12:00至17日（星期六）11:59再登場，15名舊聯動角色扭蛋、新繪限定「Good Job」5款各以2個付費寶珠兌換、第四彈部分任務回歸。",
+      "手機遊戲Monster Strike聯動2021年4月10日（星期六）12:00至17日（星期六）11:59再登場，15名舊聯動角色扭蛋、新繪限定「Good Job」5款各以2個付費寶珠兌換、第四彈部分任務回歸。",
+      "手机游戏Monster Strike联动2021年4月10日（星期六）12:00至17日（星期六）11:59再登场，15名旧联动角色扭蛋、新绘限定“Good Job”5款各以2个付费宝珠兑换、第四弹部分任务回归。",
+      "Mobile game Monster Strike collaboration returned Saturday 10 April 2021 12:00 to Saturday 17 April 11:59, with 15 past collaboration characters in gacha, five new-art limited Good Job stamps at two paid orbs each, and some Vol.4 quests returning.",
+      "スマホアプリ「モンスターストライク」コラボが2021年4月10日（土）12:00～17日（土）11:59に再登場し、過去コラボキャラクター15体のガチャ、新規描き下ろし限定グッジョブ5種各有料オーブ2個交換、第4弾クエスト一部が復活した。",
+      "모바일 게임 Monster Strike 콜라보가 2021년 4월 10일(토) 12:00~17일(토) 11:59 재등장했고, 과거 콜라보 캐릭터 15종 가챠, 신규 일러스트 한정 '굿잡' 5종 각 유료 오브 2개 교환, 제4탄 퀘스트 일부가 복귀했다.",
+      "La colaboración del juego móvil Monster Strike regresó del sábado 10 de abril de 2021 12:00 al sábado 17 de abril 11:59, con 15 personajes pasados en gacha, cinco Good Job limitados de arte nuevo a dos orbes de pago cada uno y algunas misiones Vol.4.",
+      "La collaboration du jeu mobile Monster Strike est revenue du samedi 10 avril 2021 12 h au samedi 17 avril 11 h 59, avec 15 personnages passés en gacha, cinq Good Job limités nouveaux dessins à deux orbes payants chacun et certaines quêtes Vol.4."
+    ],
+    "full": [
+      "<h4>概要</h4><p>紀念《新・福音戰士劇場版》上映，手機遊戲《Monster Strike》聯動活動於2021年4月10日（星期六）12:00至4月17日（星期六）11:59期間限定再登場；新繪插圖聯動限定「Good Job」於遊戲內商店限期兌換，過去聯動角色及2020年5月聯動第四彈部分任務亦回歸。</p><h4>詳情</h4><p>扭蛋「福音戰士」同期舉行，聯動角色15名出現率提升，並有第一、二、四彈角色各自出現率進一步提升的3款扭蛋；每款首次單抽與首次十連的5星以上出現率為24%。第一彈：明日香＆2號機（5星火）、真嗣＆初號機（5星水）、真理＆暫設5號機（4星木）、麗＆零號機（5星光）、渚薰（4星闇）。第二彈：真嗣×阿多斯（4星火）、麗×天草四郎（5星水）、真理×阿波羅X（4星木）、明日香×烏列爾（5星光）、薰×路西法（5星闇）。第四彈：真嗣＆麗（6星獸神化前・火）、赤木律子＆伊吹摩耶（4星水）、明日香＆真理（6星獸神化前・木）、葛城美里＆加持良治（4星光）、碇源堂＆冬月耕造（6星獸神化前・闇）。EVA INFO圖示進化形態包括「二人的願望真嗣＆麗」「WILLE明日香＆真理」「NERV碇源堂＆冬月耕造」「嶄新世界碇真嗣」「希望之槍渚薰＆碇真嗣」「相連之心綾波麗」「心火式波・明日香・蘭格雷」「引導天之子麗×天草四郎」「淨化地獄神炎明日香×烏列爾」「帶來光芒者薰×路西法」。</p><h4>詳情</h4><p>第四彈任務於「追憶書庫」同期再登場，只限最高難度：究極「雨、逃出之後（5星第5使徒）」「奇蹟的價值是（5星第8使徒）」「使徒、襲來（5星第4使徒）」，極「明日香、來日（4星第7使徒）」「永久凍土的使徒（4星第3使徒）」；第一至三彈任務及第四彈超究極「開始、然後終結」不回歸。每次通關獲初通獎勵寶珠1個（以前通關亦可領）。「使徒、襲來」第4使徒只由擊敗首領掉落，多人遊玩金蛋2個以上掉落率提升，該關不適用書庫金蛋率2倍活動。</p><h4>詳情</h4><p>聯動限定「Good Job」5款——真嗣＆初號機、麗＆零號機、明日香＆2號機、薰＆Mark.06、真理＆8號機——於2021年4月10日（星期六）4:00至4月18日（星期日）3:59在商店「Good Job兌換」各以付費寶珠2個兌換；語音可聽至2023年4月29日。限期任務2021年4月10日4:00至4月17日3:59，於遊戲內查看電影官方網站完成任務獲「獸龍玉」，領取期限至4月24日（星期六）3:59。第一至四彈角色及Good Job語音可聽至2023年4月29日，但哥斯拉聯動相關角色與PenPen等8名除外（官方頁列明）。圖片均為開發中畫面。</p><h4>相關資訊</h4><p>詳情見Monster Strike官方網站2021年4月8日公告。</p>",
+      "<h4>概要</h4><p>紀念《新・福音戰士劇場版》上映，手機遊戲《Monster Strike》聯動活動於2021年4月10日（星期六）12:00至4月17日（星期六）11:59期間限定再登場；新繪插圖聯動限定「Good Job」於遊戲內商店限期兌換，過去聯動角色及2020年5月聯動第四彈部分任務亦回歸。</p><h4>詳情</h4><p>扭蛋「福音戰士」同期舉行，聯動角色15名出現率提升，並有第一、二、四彈角色各自出現率進一步提升的3款扭蛋；每款首次單抽與首次十連的5星以上出現率為24%。第一彈：明日香＆2號機（5星火）、真嗣＆初號機（5星水）、真理＆暫設5號機（4星木）、麗＆零號機（5星光）、渚薰（4星闇）。第二彈：真嗣×阿多斯（4星火）、麗×天草四郎（5星水）、真理×阿波羅X（4星木）、明日香×烏列爾（5星光）、薰×路西法（5星闇）。第四彈：真嗣＆麗（6星獸神化前・火）、赤木律子＆伊吹摩耶（4星水）、明日香＆真理（6星獸神化前・木）、葛城美里＆加持良治（4星光）、碇源堂＆冬月耕造（6星獸神化前・闇）。EVA INFO圖示進化形態包括「二人的願望真嗣＆麗」「WILLE明日香＆真理」「NERV碇源堂＆冬月耕造」「嶄新世界碇真嗣」「希望之槍渚薰＆碇真嗣」「相連之心綾波麗」「心火式波・明日香・蘭格雷」「引導天之子麗×天草四郎」「淨化地獄神炎明日香×烏列爾」「帶來光芒者薰×路西法」。</p><h4>詳情</h4><p>第四彈任務於「追憶書庫」同期再登場，只限最高難度：究極「雨、逃出之後（5星第5使徒）」「奇蹟的價值是（5星第8使徒）」「使徒、襲來（5星第4使徒）」，極「明日香、來日（4星第7使徒）」「永久凍土的使徒（4星第3使徒）」；第一至三彈任務及第四彈超究極「開始、然後終結」不回歸。每次通關獲初通獎勵寶珠1個（以前通關亦可領）。「使徒、襲來」第4使徒只由擊敗首領掉落，多人遊玩金蛋2個以上掉落率提升，該關不適用書庫金蛋率2倍活動。</p><h4>詳情</h4><p>聯動限定「Good Job」5款——真嗣＆初號機、麗＆零號機、明日香＆2號機、薰＆Mark.06、真理＆8號機——於2021年4月10日（星期六）4:00至4月18日（星期日）3:59在商店「Good Job兌換」各以付費寶珠2個兌換；語音可聽至2023年4月29日。限期任務2021年4月10日4:00至4月17日3:59，於遊戲內查看電影官方網站完成任務獲「獸龍玉」，領取期限至4月24日（星期六）3:59。第一至四彈角色及Good Job語音可聽至2023年4月29日，但哥斯拉聯動相關角色與PenPen等8名除外（官方頁列明）。圖片均為開發中畫面。</p><h4>相關資訊</h4><p>詳情見Monster Strike官方網站2021年4月8日公告。</p>",
+      "<h4>概要</h4><p>纪念《新・福音战士剧场版》上映，手机游戏《Monster Strike》联动活动于2021年4月10日（星期六）12:00至4月17日（星期六）11:59期间限定再登场；新绘插图联动限定“Good Job”于游戏内商店限期兑换，过去联动角色及2020年5月联动第四弹部分任务亦回归。</p><h4>详情</h4><p>扭蛋“福音战士”同期举行，联动角色15名出现率提升，并有第一、二、四弹角色各自出现率进一步提升的3款扭蛋；每款首次单抽与首次十连的5星以上出现率为24%。第一弹：明日香＆2号机（5星火）、真嗣＆初号机（5星水）、真理＆暂设5号机（4星木）、丽＆零号机（5星光）、渚薰（4星暗）。第二弹：真嗣×阿多斯（4星火）、丽×天草四郎（5星水）、真理×阿波罗X（4星木）、明日香×乌列尔（5星光）、薰×路西法（5星暗）。第四弹：真嗣＆丽（6星兽神化前・火）、赤木律子＆伊吹摩耶（4星水）、明日香＆真理（6星兽神化前・木）、葛城美里＆加持良治（4星光）、碇源堂＆冬月耕造（6星兽神化前・暗）。EVA INFO图示进化形态包括“二人的愿望真嗣＆丽”“WILLE明日香＆真理”“NERV碇源堂＆冬月耕造”“崭新世界碇真嗣”“希望之枪渚薰＆碇真嗣”“相连之心绫波丽”“心火式波・明日香・兰格雷”“引导天之子丽×天草四郎”“净化地狱神炎明日香×乌列尔”“带来光芒者薰×路西法”。</p><h4>详情</h4><p>第四弹任务于“追忆书库”同期再登场，只限最高难度：究极“雨、逃出之后（5星第5使徒）”“奇迹的价值是（5星第8使徒）”“使徒、袭来（5星第4使徒）”，极“明日香、来日（4星第7使徒）”“永久冻土的使徒（4星第3使徒）”；第一至三弹任务及第四弹超究极“开始、然后终结”不回归。每次通关获初通奖励宝珠1个（以前通关亦可领）。“使徒、袭来”第4使徒只由击败首领掉落，多人游玩金蛋2个以上掉落率提升，该关不适用书库金蛋率2倍活动。</p><h4>详情</h4><p>联动限定“Good Job”5款——真嗣＆初号机、丽＆零号机、明日香＆2号机、薰＆Mark.06、真理＆8号机——于2021年4月10日（星期六）4:00至4月18日（星期日）3:59在商店“Good Job兑换”各以付费宝珠2个兑换；语音可听至2023年4月29日。限期任务2021年4月10日4:00至4月17日3:59，于游戏内查看电影官方网站完成任务获“兽龙玉”，领取期限至4月24日（星期六）3:59。第一至四弹角色及Good Job语音可听至2023年4月29日，但哥斯拉联动相关角色与PenPen等8名除外（官方页列明）。图片均为开发中画面。</p><h4>相关信息</h4><p>详情见Monster Strike官方网站2021年4月8日公告。</p>",
+      "<h4>Overview</h4><p>To mark the Shin Evangelion release, the Monster Strike mobile game collaboration returned for a limited period from Saturday 10 April 2021 12:00 to Saturday 17 April 11:59; new-art collaboration-limited Good Job stamps were exchangeable in the in-game shop, and past collaboration characters and some May 2020 Vol.4 quests returned.</p><h4>Details</h4><p>The Evangelion gacha ran in the same period with raised rates for 15 collaboration characters and three gachas further raising Vol.1, Vol.2 and Vol.4 characters respectively; each first single and first 10-pull had a 24% rate for 5-star or above. Vol.1: Asuka & Unit-02 (5-star Fire), Shinji & Unit-01 (5-star Water), Mari & Provisional Unit-05 (4-star Wood), Rei & Unit-00 (5-star Light), Kaworu Nagisa (4-star Dark). Vol.2: Shinji x Athos (4-star Fire), Rei x Amakusa Shiro (5-star Water), Mari x Apollo X (4-star Wood), Asuka x Uriel (5-star Light), Kaworu x Lucifer (5-star Dark). Vol.4: Shinji & Rei (6-star pre-Beast God, Fire), Ritsuko Akagi & Maya Ibuki (4-star Water), Asuka & Mari (6-star pre-Beast God, Wood), Misato Katsuragi & Ryoji Kaji (4-star Light), Gendo Ikari & Kozo Fuyutsuki (6-star pre-Beast God, Dark). Evolved forms shown by EVA INFO included Two Wishes Shinji & Rei, WILLE Asuka & Mari, NERV Gendo & Fuyutsuki, New World Shinji, Spear of Hope Kaworu & Shinji, Connected Hearts Rei, Heart Fire Asuka, Heavenly Child Rei x Amakusa, Hell-Purifying Divine Flame Asuka x Uriel and Light-Bringer Kaworu x Lucifer.</p><h4>Details</h4><p>Vol.4 quests returned in the Archive of Memories in the same period, highest difficulty only: Ultimate 'After the Rain, Escaped (5-star 5th Angel)', 'The Value of a Miracle (5-star 8th Angel)', 'Angel, Attack (5-star 4th Angel)', Extreme 'Asuka, Arrival in Japan (4-star 7th Angel)' and 'Permafrost Angel (4-star 3rd Angel)'; Vol.1-3 quests and the Vol.4 super-ultimate 'Beginning, and End' did not return. Each clear gave a first-clear reward of one orb, even if cleared before. In 'Angel, Attack' the 4th Angel dropped only from defeating the boss, multiplayer raised the chance of two or more gold eggs, and the Archive double gold-egg campaign did not apply.</p><h4>Details</h4><p>Five collaboration-limited Good Job stamps — Shinji & Unit-01, Rei & Unit-00, Asuka & Unit-02, Kaworu & Mark.06, Mari & Unit-08 — were exchangeable from Saturday 10 April 2021 4:00 to Sunday 18 April 3:59 in Shop > Good Job Exchange for two paid orbs each; voices were audible until 29 April 2023. A limited mission from 10 April 4:00 to 17 April 3:59, checking the film official site in-game, awarded a Beast Dragon Gem, claimable until Saturday 24 April 3:59. Vol.1-4 character and Good Job voices were audible until 29 April 2023, except eight including Godzilla-collaboration characters and Pen Pen as listed officially. Images were in-development.</p><h4>Related</h4><p>Details in the Monster Strike official announcement of 8 April 2021.</p>",
+      "<h4>概要</h4><p>『シン・エヴァンゲリオン劇場版』公開を記念し、スマホアプリ「モンスターストライク（モンスト）」コラボイベントが2021年4月10日（土）12:00～4月17日（土）11:59に期間限定で再登場。新規描き下ろしイラストのコラボ限定グッジョブがアプリ内ショップで期間限定交換可能となり、過去コラボキャラクターや2020年5月コラボ第4弾クエストの一部も復活した。</p><h4>詳細</h4><p>ガチャ「エヴァンゲリオン」は同期間、コラボキャラクター15体の出現確率UPに加え、第1弾・第2弾・第4弾キャラクターそれぞれの確率がさらにUPする3ガチャが登場。各初回シングルと初回10連は★5以上確率24％。第1弾：アスカ＆2号機（★5火）、シンジ＆初号機（★5水）、マリ＆仮設5号機（★4木）、レイ＆零号機（★5光）、渚カヲル（★4闇）。第2弾：シンジ×アトス（★4火）、レイ×天草四郎（★5水）、マリ×アポロX（★4木）、アスカ×ウリエル（★5光）、カヲル×ルシファー（★5闇）。第4弾：シンジ＆レイ（★6獣神化前・火）、赤木リツコ＆伊吹マヤ（★4水）、アスカ＆マリ（★6獣神化前・木）、葛城ミサト＆加持リョウジ（★4光）、碇ゲンドウ＆冬月コウゾウ（★6獣神化前・闇）。EVA INFO画像の進化形態はふたりの願いシンジ＆レイ、WILLEアスカ＆マリ、NERV碇ゲンドウ＆冬月コウゾウ、新たなる世界碇シンジ、希望の槍渚カヲル＆碇シンジ、繋がる心綾波レイ、心火式波・アスカ・ラングレー、導きし天の子レイ×天草四郎、地獄を粛す神の炎アスカ×ウリエル、光をもたらす者カヲル×ルシファーなど。</p><h4>詳細</h4><p>第4弾クエストは「追憶の書庫」に同期間再登場、最高難易度のみ。究極「雨、逃げ出した後（★5第5使徒）」「奇跡の価値は（★5第8使徒）」「使徒、襲来（★5第4使徒）」、極「アスカ、来日（★4第7使徒）」「永久凍土の使徒（★4第3使徒）」。第1～3弾クエストと第4弾超究極「始まり、そして終わり」は再登場なし。各クリアで初クリア報酬オーブ1個（以前クリア済みでも可）。「使徒、襲来」の第4使徒はボス撃破ドロップのみ、マルチで金卵2個以上確率UP、書庫金卵2倍キャンペーン対象外。</p><h4>詳細</h4><p>コラボ限定グッジョブ5種——シンジ＆初号機、レイ＆零号機、アスカ＆2号機、カヲル＆Mark.06、マリ＆8号機——は2021年4月10日（土）4:00～4月18日（日）3:59、ショップ「グッジョブ引き換え」で各有料オーブ2個と交換。ボイスは2023年4月29日まで聴取可能。期間限定ミッションは4月10日4:00～4月17日3:59、ゲーム内で映画公式サイトをチェックして達成で「獣竜玉」、受取期限4月24日（土）3:59。第1～4弾キャラクターとグッジョブのボイスは2023年4月29日まで聴取可能だが、ゴジラコラボ関連とペンペン等8体は対象外（公式ページ記載）。画像は開発中のもの。</p><h4>関連情報</h4><p>詳細はモンスト公式サイト2021年4月8日告知。</p>",
+      "<h4>개요</h4><p>『신 에반게리온 극장판』 개봉을 기념해 모바일 게임 Monster Strike 콜라보 이벤트가 2021년 4월 10일(토) 12:00~4월 17일(토) 11:59 기간 한정으로 재등장했다. 신규 일러스트 콜라보 한정 '굿잡'을 게임 내 상점에서 기간 한정 교환할 수 있었고, 과거 콜라보 캐릭터와 2020년 5월 콜라보 제4탄 퀘스트 일부도 복귀했다.</p><h4>상세</h4><p>가챠 '에반게리온'은 같은 기간 콜라보 캐릭터 15종 출현 확률이 오르고, 제1탄·제2탄·제4탄 캐릭터 각각 확률이 더 오르는 3종 가챠가 등장했다. 각 첫 싱글과 첫 10연차는 5성 이상 확률 24%였다. 제1탄: 아스카&2호기(5성 화), 신지&초호기(5성 수), 마리&가설 5호기(4성 목), 레이&영호기(5성 광), 나기사 카오루(4성 암). 제2탄: 신지×아토스(4성 화), 레이×아마쿠사 시로(5성 수), 마리×아폴로 X(4성 목), 아스카×우리엘(5성 광), 카오루×루시퍼(5성 암). 제4탄: 신지&레이(6성 수신화 전·화), 아카기 리츠코&이부키 마야(4성 수), 아스카&마리(6성 수신화 전·목), 카츠라기 미사토&카지 료지(4성 광), 이카리 겐도&후유츠키 코조(6성 수신화 전·암). EVA INFO 이미지에 나온 진화 형태는 두 사람의 소원 신지&레이, WILLE 아스카&마리, NERV 이카리 겐도&후유츠키 코조, 새로운 세계 이카리 신지, 희망의 창 나기사 카오루&이카리 신지, 이어지는 마음 아야나미 레이, 심화 시키나미 아스카 랑그레이, 인도하는 하늘의 아이 레이×아마쿠사 시로, 지옥을 숙청하는 신의 불꽃 아스카×우리엘, 빛을 가져오는 자 카오루×루시퍼 등이다.</p><h4>상세</h4><p>제4탄 퀘스트는 '추억의 서고'에 같은 기간 재등장했고 최고 난이도만 있었다. 궁극 '비, 도망친 뒤(5성 제5사도)' '기적의 가치는(5성 제8사도)' '사도, 습래(5성 제4사도)', 극 '아스카, 내일(4성 제7사도)' '영구동토의 사도(4성 제3사도)'. 제1~3탄 퀘스트와 제4탄 초궁극 '시작, 그리고 끝'은 재등장하지 않았다. 각 클리어마다 첫 클리어 보상 오브 1개를 받았고 이전에 클리어했어도 받을 수 있었다. '사도, 습래'의 제4사도는 보스 격파 드롭으로만 얻었고, 멀티에서는 금알 2개 이상 확률이 오르며 서고 금알 2배 캠페인은 적용되지 않았다.</p><h4>상세</h4><p>콜라보 한정 '굿잡' 5종—신지&초호기, 레이&영호기, 아스카&2호기, 카오루&Mark.06, 마리&8호기—은 2021년 4월 10일(토) 4:00~4월 18일(일) 3:59 상점 '굿잡 교환'에서 각 유료 오브 2개로 교환할 수 있었고 보이스는 2023년 4월 29일까지 들을 수 있었다. 기간 한정 미션은 4월 10일 4:00~4월 17일 3:59, 게임 내에서 영화 공식 사이트를 확인해 달성하면 '수룡옥'을 받았고 수령 기한은 4월 24일(토) 3:59였다. 제1~4탄 캐릭터와 굿잡 보이스는 2023년 4월 29일까지 들을 수 있었지만 고질라 콜라보 관련과 펜펜 등 8종은 제외됐다(공식 페이지 기재). 이미지는 개발 중 화면이다.</p><h4>관련 정보</h4><p>상세는 Monster Strike 공식 사이트 2021년 4월 8일 공지 참조.</p>",
+      "<h4>Resumen</h4><p>Para celebrar el estreno de Shin Evangelion, la colaboración del juego móvil Monster Strike regresó por tiempo limitado del sábado 10 de abril de 2021 12:00 al sábado 17 de abril 11:59; los Good Job limitados de arte nuevo se canjeaban en la tienda del juego y regresaron personajes pasados y algunas misiones Vol.4 de mayo de 2020.</p><h4>Detalles</h4><p>El gacha Evangelion estuvo en el mismo periodo con tasas aumentadas para 15 personajes y tres gachas que aumentaban más Vol.1, Vol.2 y Vol.4 respectivamente; cada primer individual y primer x10 tenía 24 % de 5 estrellas o más. Vol.1: Asuka y Unidad-02 (5 estrellas Fuego), Shinji y Unidad-01 (5 Agua), Mari y Unidad Provisional-05 (4 Madera), Rei y Unidad-00 (5 Luz), Kaworu Nagisa (4 Oscuridad). Vol.2: Shinji x Athos (4 Fuego), Rei x Amakusa Shiro (5 Agua), Mari x Apollo X (4 Madera), Asuka x Uriel (5 Luz), Kaworu x Lucifer (5 Oscuridad). Vol.4: Shinji y Rei (6 pre-Dios Bestia, Fuego), Ritsuko Akagi y Maya Ibuki (4 Agua), Asuka y Mari (6 pre-Dios Bestia, Madera), Misato Katsuragi y Ryoji Kaji (4 Luz), Gendo Ikari y Kozo Fuyutsuki (6 pre-Dios Bestia, Oscuridad). Formas evolucionadas mostradas por EVA INFO incluían Dos Deseos Shinji y Rei, WILLE Asuka y Mari, NERV Gendo y Fuyutsuki, Nuevo Mundo Shinji, Lanza de Esperanza Kaworu y Shinji, Corazones Conectados Rei, Fuego del Corazón Asuka, Niña Celestial Rei x Amakusa, Llama Divina Asuka x Uriel y Portador de Luz Kaworu x Lucifer.</p><h4>Detalles</h4><p>Las misiones Vol.4 regresaron en el Archivo de Recuerdos en el mismo periodo, solo dificultad máxima: Ultimate «Tras la lluvia, escapó (5 estrellas 5.º Ángel)», «El valor de un milagro (5 estrellas 8.º Ángel)», «Ángel, ataque (5 estrellas 4.º Ángel)», Extreme «Asuka, llegada a Japón (4 estrellas 7.º Ángel)» y «Ángel del permafrost (4 estrellas 3.º Ángel)»; misiones Vol.1-3 y super-ultimate Vol.4 «Comienzo, y fin» no regresaron. Cada victoria daba recompensa primer clear de un orbe, incluso si ya se había ganado. En «Ángel, ataque» el 4.º Ángel solo caía al derrotar al jefe, multijugador aumentaba probabilidad de dos o más huevos dorados y la campaña doble huevo dorado del Archivo no aplicaba.</p><h4>Detalles</h4><p>Cinco Good Job limitados —Shinji y Unidad-01, Rei y Unidad-00, Asuka y Unidad-02, Kaworu y Mark.06, Mari y Unidad-08— se canjeaban del sábado 10 de abril de 2021 4:00 al domingo 18 de abril 3:59 en Tienda > Canje Good Job por dos orbes de pago cada uno; voces audibles hasta 29 de abril de 2023. Misión limitada 10 abril 4:00 a 17 abril 3:59, revisando sitio oficial de la película en el juego, daba Gema Dragón Bestia, reclamable hasta sábado 24 abril 3:59. Voces Vol.1-4 y Good Job audibles hasta 29 abril 2023, excepto ocho incluidos personajes Godzilla y Pen Pen según lista oficial. Imágenes en desarrollo.</p><h4>Relacionado</h4><p>Detalles en anuncio oficial Monster Strike del 8 de abril de 2021.</p>",
+      "<h4>Aperçu</h4><p>Pour la sortie de Shin Evangelion, la collaboration du jeu mobile Monster Strike est revenue pour une durée limitée du samedi 10 avril 2021 12 h au samedi 17 avril 11 h 59 ; les Good Job limités nouveaux dessins s'échangeaient dans la boutique du jeu, et personnages passés et certaines quêtes Vol.4 de mai 2020 sont revenus.</p><h4>Détails</h4><p>Le gacha Evangelion était sur la même période avec taux augmentés pour 15 personnages et trois gachas augmentant davantage Vol.1, Vol.2 et Vol.4 respectivement ; chaque premier single et premier x10 avait 24 % de 5 étoiles ou plus. Vol.1 : Asuka et Unité-02 (5 étoiles Feu), Shinji et Unité-01 (5 Eau), Mari et Unité Provisoire-05 (4 Bois), Rei et Unité-00 (5 Lumière), Kaworu Nagisa (4 Ténèbres). Vol.2 : Shinji x Athos (4 Feu), Rei x Amakusa Shiro (5 Eau), Mari x Apollo X (4 Bois), Asuka x Uriel (5 Lumière), Kaworu x Lucifer (5 Ténèbres). Vol.4 : Shinji et Rei (6 pré-Dieu Bête, Feu), Ritsuko Akagi et Maya Ibuki (4 Eau), Asuka et Mari (6 pré-Dieu Bête, Bois), Misato Katsuragi et Ryoji Kaji (4 Lumière), Gendo Ikari et Kozo Fuyutsuki (6 pré-Dieu Bête, Ténèbres). Formes évoluées montrées par EVA INFO : Deux Souhaits Shinji et Rei, WILLE Asuka et Mari, NERV Gendo et Fuyutsuki, Nouveau Monde Shinji, Lance d'Espoir Kaworu et Shinji, Cœurs Connectés Rei, Feu du Cœur Asuka, Enfant Céleste Rei x Amakusa, Flamme Divine Asuka x Uriel et Porteur de Lumière Kaworu x Lucifer.</p><h4>Détails</h4><p>Les quêtes Vol.4 sont revenues dans l'Archive des Souvenirs sur la même période, difficulté maximale seulement : Ultimate « Après la pluie, échappé (5 étoiles 5e Ange) », « La valeur d'un miracle (5 étoiles 8e Ange) », « Ange, attaque (5 étoiles 4e Ange) », Extreme « Asuka, arrivée au Japon (4 étoiles 7e Ange) » et « Ange du pergélisol (4 étoiles 3e Ange) » ; quêtes Vol.1-3 et super-ultimate Vol.4 « Commencement, et fin » non revenues. Chaque victoire donnait récompense premier clear d'un orbe, même déjà gagnée. Dans « Ange, attaque » le 4e Ange ne tombait qu'en battant le boss, le multijoueur augmentait la chance de deux œufs dorés ou plus et la campagne double œuf doré de l'Archive ne s'appliquait pas.</p><h4>Détails</h4><p>Cinq Good Job limités — Shinji et Unité-01, Rei et Unité-00, Asuka et Unité-02, Kaworu et Mark.06, Mari et Unité-08 — s'échangeaient du samedi 10 avril 2021 4 h au dimanche 18 avril 3 h 59 dans Boutique > Échange Good Job pour deux orbes payants chacun ; voix audibles jusqu'au 29 avril 2023. Mission limitée 10 avril 4 h au 17 avril 3 h 59, en consultant le site officiel du film en jeu, donnait Gemme Dragon Bête, réclamable jusqu'au samedi 24 avril 3 h 59. Voix Vol.1-4 et Good Job audibles jusqu'au 29 avril 2023, sauf huit dont personnages Godzilla et Pen Pen selon liste officielle. Images en développement.</p><h4>Liens</h4><p>Détails dans l'annonce officielle Monster Strike du 8 avril 2021.</p>"
+    ],
+    "d": [
+      "手機遊戲Monster Strike聯動2021年4月10日（星期六）12:00至17日（星期六）11:59再登場，15名舊聯動角色扭蛋、新繪限定「Good Job」5款各以2個付費寶珠兌換、第四彈部分任務回歸。",
+      "手機遊戲Monster Strike聯動2021年4月10日（星期六）12:00至17日（星期六）11:59再登場，15名舊聯動角色扭蛋、新繪限定「Good Job」5款各以2個付費寶珠兌換、第四彈部分任務回歸。",
+      "手机游戏Monster Strike联动2021年4月10日（星期六）12:00至17日（星期六）11:59再登场，15名旧联动角色扭蛋、新绘限定“Good Job”5款各以2个付费宝珠兑换、第四弹部分任务回归。",
+      "Mobile game Monster Strike collaboration returned Saturday 10 April 2021 12:00 to Saturday 17 April 11:59, with 15 past collaboration characters in gacha, five new-art limited Good Job stamps at two paid orbs each, and some Vol.4 quests returning.",
+      "スマホアプリ「モンスターストライク」コラボが2021年4月10日（土）12:00～17日（土）11:59に再登場し、過去コラボキャラクター15体のガチャ、新規描き下ろし限定グッジョブ5種各有料オーブ2個交換、第4弾クエスト一部が復活した。",
+      "모바일 게임 Monster Strike 콜라보가 2021년 4월 10일(토) 12:00~17일(토) 11:59 재등장했고, 과거 콜라보 캐릭터 15종 가챠, 신규 일러스트 한정 '굿잡' 5종 각 유료 오브 2개 교환, 제4탄 퀘스트 일부가 복귀했다.",
+      "La colaboración del juego móvil Monster Strike regresó del sábado 10 de abril de 2021 12:00 al sábado 17 de abril 11:59, con 15 personajes pasados en gacha, cinco Good Job limitados de arte nuevo a dos orbes de pago cada uno y algunas misiones Vol.4.",
+      "La collaboration du jeu mobile Monster Strike est revenue du samedi 10 avril 2021 12 h au samedi 17 avril 11 h 59, avec 15 personnages passés en gacha, cinq Good Job limités nouveaux dessins à deux orbes payants chacun et certaines quêtes Vol.4."
+    ],
+    "p1": [
+      "聯動期：2021-04-10至04-17",
+      "聯動期：2021-04-10至04-17",
+      "联动期：2021-04-10至04-17",
+      "Collaboration: 10-17 Apr 2021",
+      "コラボ期間：2021-04-10～04-17",
+      "콜라보 기간: 2021-04-10~04-17",
+      "Colaboración: 10-17 abr 2021",
+      "Collaboration : 10-17 avril 2021"
+    ],
+    "p2": [
+      "平台：Monster Strike手機遊戲",
+      "平台：Monster Strike手機遊戲",
+      "平台：Monster Strike手机游戏",
+      "Platform: Monster Strike mobile game",
+      "プラットフォーム：モンスターストライク",
+      "플랫폼: Monster Strike 모바일 게임",
+      "Plataforma: juego móvil Monster Strike",
+      "Plateforme : jeu mobile Monster Strike"
+    ],
+    "gal1": [
+      "限定Good Job五款Q版圖",
+      "限定Good Job五款Q版圖",
+      "限定Good Job五款Q版图",
+      "Five limited Good Job chibi designs",
+      "限定グッジョブ5種ちびデザイン",
+      "한정 굿잡 5종 치비 디자인",
+      "Cinco diseños chibi Good Job limitados",
+      "Cinq designs chibi Good Job limités"
+    ],
+    "gal2": [
+      "第四彈角色進化形態三組",
+      "第四彈角色進化形態三組",
+      "第四弹角色进化形态三组",
+      "Vol.4 character evolved forms, three groups",
+      "第4弾キャラクター進化形態3組",
+      "제4탄 캐릭터 진화 형태 3조",
+      "Formas evolucionadas Vol.4, tres grupos",
+      "Formes évoluées Vol.4, trois groupes"
+    ],
+    "gal3": [
+      "真嗣與麗等角色進化形態四組",
+      "真嗣與麗等角色進化形態四組",
+      "真嗣与丽等角色进化形态四组",
+      "Shinji/Rei and other evolved forms, four groups",
+      "シンジ＆レイ等進化形態4組",
+      "신지&레이 등 진화 형태 4조",
+      "Formas evolucionadas Shinji/Rei y otros, cuatro grupos",
+      "Formes évoluées Shinji/Rei et autres, quatre groupes"
+    ],
+    "gal4": [
+      "第二彈融合角色進化形態三組",
+      "第二彈融合角色進化形態三組",
+      "第二弹融合角色进化形态三组",
+      "Vol.2 fusion character evolved forms, three groups",
+      "第2弾融合キャラクター進化形態3組",
+      "제2탄 융합 캐릭터 진화 형태 3조",
+      "Formas evolucionadas fusión Vol.2, tres grupos",
+      "Formes évoluées fusion Vol.2, trois groupes"
+    ]
+  },
+  "related": [
+    "collab:gm21",
+    "eva-1339",
+    "eva-1185"
   ],
-  "full": [
-   "<h4>概要</h4><p>手機遊戲Monster Strike聯動2021年4月10至17日再登場，新繪限定「Good Job」於遊戲店限期兌換，舊角色及2020年5月第四彈部分任務回歸。</p><h4>詳情</h4><p>扭蛋角色包括真嗣與麗、明日香與真理、源堂與冬月、渚薰與真嗣等，Good Job兌換至4月18日3時59分。</p>",
-   "<h4>概要</h4><p>手機遊戲Monster Strike聯動2021年4月10至17日再登場，新繪限定「Good Job」喺遊戲店限期兌換，舊角色同2020年5月第四彈部分任務回歸。</p><h4>詳情</h4><p>扭蛋角色包括真嗣同麗、明日香同真理、源堂同冬月、渚薰同真嗣等，Good Job兌換至4月18日3時59分。</p>",
-   "<h4>概要</h4><p>手机游戏Monster Strike联动2021年4月10至17日再登场，新绘限定「Good Job」于游戏店限期兑换，旧角色及2020年5月第四弹部分任务回归。</p><h4>详情</h4><p>扭蛋角色包括真嗣与丽、明日香与真理、源堂与冬月、渚薰与真嗣等，Good Job兑换至4月18日3时59分。</p>",
-   "<h4>Overview</h4><p>Monster Strike collaboration returned 10–17 April 2021 with new-art limited Good Job stamps in the in-game shop, past characters and some May 2020 round-four quests.</p><h4>Details</h4><p>Gacha included Shinji & Rei, Asuka & Mari, Gendo & Fuyutsuki, Kaworu & Shinji; Good Job exchange to 18 April 03:59.</p>",
-   "<h4>概要</h4><p>『シン・エヴァンゲリオン劇場版』公開を記念し、スマホアプリ「モンスターストライク（通称モンスト）」とのコラボイベントが4月10日（土）から期間限定で再登場。新規描き下ろしイラストを使用したコラボ限定”グッジョブ”がアプリ内ショップにて期間限定で引き換え可能。</p><h4>詳細</h4><p>コラボ限定”グッジョブ”が登場 さらに過去のコラボイベントで登場した「エヴァンゲリオン」コラボキャラクターや、2020年5月に実施したコラボ第4弾クエストの一部が再びモンストに登場。</p>",
-   "<h4>개요</h4><p>스마트폰 게임 몬스터 스트라이크 콜라보가 2021년 4월 10일부터 17일까지 재등장해 신규 일러스트 한정 ‘굿잡’을 게임 내 숍에서 교환할 수 있었고 이전 캐릭터와 2020년 5월 제4탄 일부 퀘스트가 돌아왔다.</p><h4>상세</h4><p>가챠 캐릭터는 신지&레이, 아스카&마리, 겐도&후유쓰키, 카오루&신지 등이었고 굿잡 교환은 4월 18일 3시 59분까지였다.</p>",
-   "<h4>Resumen</h4><p>Monster Strike volvió 10–17 abril 2021 con Good Job arte nuevo en tienda, personajes pasados y misiones ronda cuatro mayo 2020.</p><h4>Detalles</h4><p>Gacha: Shinji & Rei, Asuka & Mari, Gendo & Fuyutsuki, Kaworu & Shinji; Good Job hasta 18 abril 03:59.</p>",
-   "<h4>Aperçu</h4><p>Monster Strike revenu 10–17 avril 2021, Good Job nouvel art en boutique, anciens personnages et quêtes ronde quatre mai 2020.</p><h4>Détails</h4><p>Gacha : Shinji & Rei, Asuka & Mari, Gendo & Fuyutsuki, Kaworu & Shinji ; Good Job jusqu'au 18 avril 03 h 59.</p>"
+  "images": [
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-030eb68ca2b9109faa6fffc7029968e1.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-da7a186d9a8753b2be90ef1597301e34.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-96bd02ddb8c0222ce7d2e0b80d5e72ec.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6342f2e8559949ee438488ab14c7df6f.webp",
+      "altKey": "gal4"
+    }
   ],
-  "d": [
-   "手機遊戲Monster Strike聯動2021年4月10至17日再登場，新繪限定「Good Job」於遊戲店限期兌換，舊角色及2020年5月第四彈部分任務回歸。",
-   "手機遊戲Monster Strike聯動2021年4月10至17日再登場，新繪限定「Good Job」喺遊戲店限期兌換，舊角色同2020年5月第四彈部分任務回歸。",
-   "手机游戏Monster Strike联动2021年4月10至17日再登场，新绘限定「Good Job」于游戏店限期兑换，旧角色及2020年5月第四弹部分任务回归。",
-   "Monster Strike collaboration returned 10–17 April 2021 with new-art limited Good Job stamps in the in-game shop, past characters and some May 2020 round-four quests.",
-   "『シン・エヴァンゲリオン劇場版』公開を記念し、スマホアプリ「モンスターストライク（通称モンスト）」とのコラボイベントが4月10日（土）から期間限定で再登場。新規描き下ろしイラストを使用したコラボ限定”グッジョブ”がアプリ内ショップにて期間限定で引き換え可能。",
-   "스마트폰 게임 몬스터 스트라이크 콜라보가 2021년 4월 10일부터 17일까지 재등장해 신규 일러스트 한정 ‘굿잡’을 게임 내 숍에서 교환할 수 있었고 이전 캐릭터와 2020년 5월 제4탄 일부 퀘스트가 돌아왔다.",
-   "Monster Strike volvió 10–17 abril 2021 con Good Job arte nuevo en tienda, personajes pasados y misiones ronda cuatro mayo 2020.",
-   "Monster Strike revenu 10–17 avril 2021, Good Job nouvel art en boutique, anciens personnages et quêtes ronde quatre mai 2020."
-  ],
-  "p1": [
-   "日期／期間：2021-04-08",
-   "日期／期間：2021-04-08",
-   "日期／期间：2021-04-08",
-   "Date / Period: 2021-04-08",
-   "日付・期間：2021-04-08",
-   "날짜·기간：2021-04-08",
-   "Fecha / periodo: 2021-04-08",
-   "Date / période: 2021-04-08"
-  ]
- }
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true,
+    "imagesOmitted": "Ranking/related thumbnails excluded as site chrome. Monster Strike official page images not kept (details folded; sourceImages counts EVA INFO body)."
+  },
+  "updatedAt": "2026-12-24"
 }
