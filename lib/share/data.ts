@@ -86,7 +86,12 @@ export function extract(card: Element, section: string): ShareData {
     .replace(/<[^>]+>/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+  /* List cards render the summary visibly (news .newsbody,
+     collab .shortdesc) and carry no stamp, to keep list pages
+     lean; that paragraph is the summary. */
+  const listSummary = clean(card.querySelector('p.newsbody, p.shortdesc'));
   const fallback =
+    (listSummary && !listSummary.startsWith(title) ? listSummary : '') ||
     Array.from(card.querySelectorAll('p'))
       .filter(
         (p) =>

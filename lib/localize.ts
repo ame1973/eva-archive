@@ -201,6 +201,11 @@ function localizeAttributes(html: string, lang: Lang): string {
       next = attrRe.test(next)
         ? next.replace(attrRe, `${targetAttr}="${escAttr(plain)}"`)
         : next.replace(/\/?>$/, ` ${targetAttr}="${escAttr(plain)}"$&`);
+      /* The share key has done its job once localised; dropping
+         it keeps tens of thousands of detail pages leaner
+         (dist size gate). */
+      if (keyAttr === 'data-i18n-share')
+        next = next.replace(/\sdata-i18n-share="[^"]*"/, '');
     }
     /* Internal hrefs resolve to the current slug URL before the
        locale prefix is applied: record bodies still carry legacy
