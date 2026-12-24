@@ -7,6 +7,7 @@ import {
   absoluteUrl,
   metaDescription,
   metaTitle,
+  titleDescriptor,
   ORGANIZATION,
   ORG_ID,
   SITE_ID,
@@ -108,7 +109,17 @@ export function detailMetadata(
   const suffix = item.qualifiers
     ? pickLang(item.qualifiers, lang)
     : item.section === 'collab' ? label : repeated && item.publishedAt;
-  const title = metaTitle(suffix ? itemTitle + ' · ' + suffix : itemTitle, lang);
+  /* Entity sections (people/codex/games, music without a qualifier)
+     get a title descriptor; a qualifier already describes the page,
+     so never stack both. */
+  const descriptor = suffix
+    ? undefined
+    : titleDescriptor(item.section, item.group, lang);
+  const title = metaTitle(
+    suffix ? itemTitle + ' · ' + suffix : itemTitle,
+    lang,
+    descriptor,
+  );
   const desc = metaDescription(item.section === 'collab'
     ? [label, date, summary].filter(Boolean).join(' · ')
     : repeated ? [item.publishedAt, summary].filter(Boolean).join(' · ') : summary, lang);
@@ -274,6 +285,24 @@ export function detailJsonLd(
       breadcrumb: { '@id': url + '#breadcrumb' },
     },
   ];
+  if (item.section === 'people') {
+    /* Person node with every language's name as alternateName
+       (2026-12-24), so translated name variants resolve to one
+       entity. Fictional character: no birthDate etc. invented. */
+    const names = [...new Set(
+      item.titles.map((t) => stripTags(t ?? '').trim()).filter(Boolean),
+    )];
+    graph.push({
+      '@type': 'Person',
+      '@id': url + '#person',
+      name: headline,
+      alternateName: names.filter((n) => n !== headline),
+      description,
+      url,
+      ...(item.image ? { image: absoluteUrl(item.image) } : {}),
+    });
+    (graph[0] as Record<string, unknown>).mainEntity = { '@id': url + '#person' };
+  }
   if (ARTICLE_SECTIONS.includes(item.section)) {
     /* Article datePublished is the record's source publishedAt
        (the visible date), falling back to addedAt, omitted when
