@@ -31,10 +31,10 @@ const viewLinks: Record<string, [keyof typeof pageMeta, string][]> = {
   sc25: [['music', '#album-eoe']],
   sc14: [['music', '#album-ost-ha']],
   sc28: [['music', '#album-ost-q']],
-  sc50: [['music', '#album-ost-shin'], ['pilgrimage', '#pil-thrice']],
-  'place-tokyo3': [['pilgrimage', '#pil-hakone']],
-  'place-geofront': [['pilgrimage', '#pil-hakone']],
-  'place-village': [['pilgrimage', '#pil-thrice']],
+  sc50: [['music', '#album-ost-shin'], ['pilgrimage', '#pil-scene']],
+  'place-tokyo3': [['pilgrimage', '#pil-scene']],
+  'place-geofront': [['pilgrimage', '#pil-scene']],
+  'place-village': [['pilgrimage', '#pil-scene']],
 };
 
 // Use explicit IDs and the scene's credited cast, never substring matches on names.

@@ -26,6 +26,7 @@ export interface PilgrimagePlace {
   country?: string;
   lat: number;
   lng: number;
+  cat?: 'scene' | 'spot';
 }
 
 const STYLE_URL =
@@ -160,7 +161,7 @@ export function mountPilgrimageMap(
         place.label;
       el.setAttribute('aria-label', `${index + 1}. ${rowName}`);
       const pin = document.createElement('span');
-      pin.className = 'pin';
+      pin.className = place.cat === 'spot' ? 'pin pin--spot' : 'pin';
       const num = document.createElement('span');
       num.textContent = String(index + 1);
       pin.appendChild(num);
