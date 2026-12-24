@@ -1,83 +1,246 @@
 {
- "id": "eva-13841",
- "publishedAt": "2021-04-22",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/13841",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-04-22"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "T恤販售活動「EVA T PARTY」今年再舉行，商店起全國巡迴 EVA T PARTY T-Shirt Event Returns and Tours Nationwide エヴァストアがプロデュースする、Tシャツの販売イベント「EVA T PARTY」が今年も開催決定！エヴァストアから全国巡回スタート！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/13841",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 4 月 22 日",
-   "2021 年 4 月 22 日",
-   "2021 年 4 月 22 日",
-   "22 Apr 2021",
-   "2021年4月22日",
-   "2021년 4월 22일",
-   "22 abr 2021",
-   "22 avr. 2021"
+  "id": "eva-13841",
+  "publishedAt": "2021-04-22",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-04-24",
+    "end": null
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/13841",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-04-22"
+    }
   ],
-  "t": [
-   "T恤販售活動「EVA T PARTY」今年再舉行，商店起全國巡迴",
-   "T恤販售活動「EVA T PARTY」今年再舉行，商店起全國巡迴",
-   "T恤贩售活动「EVA T PARTY」今年再举行，商店起全国巡回",
-   "EVA T PARTY T-Shirt Event Returns and Tours Nationwide",
-   "エヴァストアがプロデュースする、Tシャツの販売イベント「EVA T PARTY」が今年も開催決定！エヴァストアから全国巡回スタート！",
-   "티셔츠 판매 이벤트 ‘EVA T PARTY’ 올해도 개최, 스토어부터 전국 순회",
-   "EVA T PARTY vuelve y gira nacional",
-   "EVA T PARTY revient et tourne dans le pays"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "夏季慣例EVA T PARTY 2021於2021年4月24日起池袋、大阪、博多店先行，其後全國巡迴，售多款電影意象T恤及活動限定標誌T恤4,070日圓含稅。",
-   "夏季慣例EVA T PARTY 2021喺2021年4月24日起池袋、大阪、博多店先行，其後全國巡迴，售多款電影意象T恤同活動限定標誌T恤4,070日圓含稅。",
-   "夏季惯例EVA T PARTY 2021于2021年4月24日起池袋、大阪、博多店先行，其后全国巡回，售多款电影意象T恤及活动限定标志T恤4,070日圆含税。",
-   "Summer EVA T PARTY 2021 began 24 April at Ikebukuro, Osaka and Hakata before touring, with film-motif shirts and event logo tee 4,070 yen.",
-   "夏の恒例Tシャツ祭り、EVA T PARTY2021が始動。エヴァストア各店での開催を皮切りに、今年もEVATシャツ販売イベントが全国を巡回します。最新作『シン・エヴァンゲリオン劇場版』モチーフのTシャツもたくさん販売。",
-   "여름 연례 EVA T PARTY 2021이 2021년 4월 24일부터 이케부쿠로·오사카·하카타점에서 시작해 전국 순회했고 영화 모티프 티셔츠와 이벤트 한정 로고 티셔츠 세금 포함 4,070엔을 판매했다.",
-   "EVA T PARTY 2021 desde 24 abril Ikebukuro, Osaka, Hakata y gira, camisetas película y logo evento 4.070 yenes.",
-   "EVA T PARTY 2021 dès 24 avril Ikebukuro, Osaka, Hakata puis tournée, T-shirts film et logo événement 4 070 yens."
+  "search": "EVA T PARTY 2021 エヴァTパーティー EVANGELION STORE 池袋 大阪 博多 WILLE アスカ パペット |cat.news",
+  "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-193b3689b27dc100c065a6de9c6fdae5.webp",
+  "link": "https://www.eva-info.jp/13841",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021-04-22",
+      "2021-04-22",
+      "2021-04-22",
+      "2021-04-22",
+      "2021-04-22",
+      "2021-04-22",
+      "2021-04-22",
+      "2021-04-22"
+    ],
+    "t": [
+      "T恤販售活動「EVA T PARTY」今年再舉行，商店起全國巡迴",
+      "T恤販售活動「EVA T PARTY」今年再舉行，商店起全國巡迴",
+      "T恤贩售活动“EVA T PARTY”今年再举行，商店起全国巡回",
+      "EVA T PARTY T-Shirt Event Returns and Tours Nationwide",
+      "エヴァストアがプロデュースする、Tシャツの販売イベント「EVA T PARTY」が今年も開催決定！エヴァストアから全国巡回スタート！",
+      "티셔츠 판매 이벤트 ‘EVA T PARTY’ 올해도 개최, 스토어부터 전국 순회",
+      "EVA T PARTY vuelve y gira nacional",
+      "EVA T PARTY revient et tourne dans le pays"
+    ],
+    "short": [
+      "夏季慣例EVA T PARTY 2021於2021年4月24日（星期六）起池袋、大阪、博多店舉行並全國巡迴，活動限定標誌T恤4,070日圓含稅，另售五款電影T恤各3,850日圓。",
+      "夏季慣例EVA T PARTY 2021於2021年4月24日（星期六）起池袋、大阪、博多店舉行並全國巡迴，活動限定標誌T恤4,070日圓含稅，另售五款電影T恤各3,850日圓。",
+      "夏季惯例EVA T PARTY 2021于2021年4月24日（星期六）起池袋、大阪、博多店举行并全国巡回，活动限定标志T恤4,070日圆含税，另售五款电影T恤各3,850日圆。",
+      "Summer EVA T PARTY 2021 began Saturday 24 April 2021 at Ikebukuro, Osaka and Hakata before touring; event logo tee 4,070 yen, five film tees 3,850 yen each, tax included.",
+      "夏恒例EVA T PARTY 2021が2021年4月24日（土）から池袋・大阪・博多で開催し全国巡回、イベント限定ロゴT税込4,070円、映画Tシャツ5種各税込3,850円。",
+      "여름 연례 EVA T PARTY 2021이 2021년 4월 24일(토)부터 이케부쿠로·오사카·하카타에서 시작해 전국 순회했고 이벤트 한정 로고 티셔츠 세금 포함 4,070엔, 영화 티셔츠 5종 각 3,850엔이었다.",
+      "EVA T PARTY 2021 desde sábado 24 abril 2021 Ikebukuro, Osaka, Hakata y gira; camiseta logo 4.070 yenes, cinco camisetas película 3.850 cada una.",
+      "EVA T PARTY 2021 dès samedi 24 avril 2021 Ikebukuro, Osaka, Hakata puis tournée ; T-shirt logo 4 070 yens, cinq T-shirts film 3 850 chacun."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA STORE製作的夏季慣例T恤販售活動「EVA T PARTY 2021」於2021年4月24日（星期六）起先在 EVANGELION STORE TOKYO-01（池袋）、OSAKA（大阪）、HAKATA（博多）舉行，其後全國巡迴，售多款《新・福音戰士劇場版》意象T恤。活動限定【EVA T PARTY】標誌T恤（漫畫美術）4,070日圓（含稅），M、L碼，白／黑。</p><h4>詳情</h4><p>店內特典：期間內單次結帳滿2,000日圓（含稅）隨機送原創明信片1張（全2款）；滿10,000日圓（含稅）送明信片2款套裝加原創棉布袋1套；規格可能變更，特典送完即止。4月24日起發售三款各3,850日圓（含稅）、L／XL：初號機（卡西烏斯槍）白，持槍初號機加縱深「EVANGELION TEST TYPE-01」字樣；Bye-bye, all of EVANGELION白，正面大英文字、背面白印「さらば、全てのエヴァンゲリオン。」；WILLE船員灰，出擊前船員意象、灰底深藍，碰拳部分特殊浮凸印刷。5月中旬起兩款各3,850日圓、L／XL：明日香（布偶）白，胸前布偶刺繡、下擺大印明日香親手縫的「ASUKA」；WILLE（塗鴉）灰／白，表現WILLE接管NERV設備、以WILLE標誌覆蓋NERV標誌，液垂飛濺細節，袖上「WILLE」手寫字。</p><h4>相關資訊</h4><p>五款T恤販售：EVANGELION STORE網店、TOKYO-01、OSAKA、HAKATA、箱根湯本えゔぁ屋。當時池袋／大阪縮短營業，感染擴大可能變更營業；圖片為示意，數量有限，規格可能變更，庫存向各店查詢。巡迴各站日期原文未列。</p>",
+      "<h4>概要</h4><p>EVA STORE製作的夏季慣例T恤販售活動「EVA T PARTY 2021」於2021年4月24日（星期六）起先在 EVANGELION STORE TOKYO-01（池袋）、OSAKA（大阪）、HAKATA（博多）舉行，其後全國巡迴，售多款《新・福音戰士劇場版》意象T恤。活動限定【EVA T PARTY】標誌T恤（漫畫美術）4,070日圓（含稅），M、L碼，白／黑。</p><h4>詳情</h4><p>店內特典：期間內單次結帳滿2,000日圓（含稅）隨機送原創明信片1張（全2款）；滿10,000日圓（含稅）送明信片2款套裝加原創棉布袋1套；規格可能變更，特典送完即止。4月24日起發售三款各3,850日圓（含稅）、L／XL：初號機（卡西烏斯槍）白，持槍初號機加縱深「EVANGELION TEST TYPE-01」字樣；Bye-bye, all of EVANGELION白，正面大英文字、背面白印「さらば、全てのエヴァンゲリオン。」；WILLE船員灰，出擊前船員意象、灰底深藍，碰拳部分特殊浮凸印刷。5月中旬起兩款各3,850日圓、L／XL：明日香（布偶）白，胸前布偶刺繡、下擺大印明日香親手縫的「ASUKA」；WILLE（塗鴉）灰／白，表現WILLE接管NERV設備、以WILLE標誌覆蓋NERV標誌，液垂飛濺細節，袖上「WILLE」手寫字。</p><h4>相關資訊</h4><p>五款T恤販售：EVANGELION STORE網店、TOKYO-01、OSAKA、HAKATA、箱根湯本えゔぁ屋。當時池袋／大阪縮短營業，感染擴大可能變更營業；圖片為示意，數量有限，規格可能變更，庫存向各店查詢。巡迴各站日期原文未列。</p>",
+      "<h4>概要</h4><p>EVA STORE制作的夏季惯例T恤贩售活动“EVA T PARTY 2021”于2021年4月24日（星期六）起先在 EVANGELION STORE TOKYO-01（池袋）、OSAKA（大阪）、HAKATA（博多）举行，其后全国巡回，售多款《新・福音战士剧场版》意象T恤。活动限定【EVA T PARTY】标志T恤（漫画美术）4,070日圆（含税），M、L码，白／黑。</p><h4>详情</h4><p>店内特典：期间内单次结帐满2,000日圆（含税）随机送原创明信片1张（全2款）；满10,000日圆（含税）送明信片2款套装加原创棉布袋1套；规格可能变更，特典送完即止。4月24日起发售三款各3,850日圆（含税）、L／XL：初号机（卡西乌斯枪）白，持枪初号机加纵深“EVANGELION TEST TYPE-01”字样；Bye-bye, all of EVANGELION白，正面大英文字、背面白印“さらば、全てのエヴァンゲリオン。”；WILLE船员灰，出击前船员意象、灰底深蓝，碰拳部分特殊浮凸印刷。5月中旬起两款各3,850日圆、L／XL：明日香（布偶）白，胸前布偶刺绣、下摆大印明日香亲手缝的“ASUKA”；WILLE（涂鸦）灰／白，表现WILLE接管NERV设备、以WILLE标志覆盖NERV标志，液垂飞溅细节，袖上“WILLE”手写字。</p><h4>相关信息</h4><p>五款T恤贩售：EVANGELION STORE网店、TOKYO-01、OSAKA、HAKATA、箱根汤本えゔぁ屋。当时池袋／大阪缩短营业，感染扩大可能变更营业；图片为示意，数量有限，规格可能变更，库存向各店查询。巡回各站日期原文未列。</p>",
+      "<h4>Overview</h4><p>EVA STORE's summer T-shirt sales event EVA T PARTY 2021 began Saturday 24 April 2021 at EVANGELION STORE TOKYO-01 Ikebukuro, OSAKA and HAKATA, then toured nationwide with many Shin Evangelion motif shirts. Event-exclusive EVA T PARTY logo T-shirt (comic art): 4,070 yen tax included, M/L, white/black.</p><h4>Details</h4><p>Store bonuses: per transaction over 2,000 yen tax included, one random original postcard (two designs); over 10,000 yen, postcard two-design set plus original cotton bag; specifications could change, while stocks lasted. From 24 April, three shirts 3,850 yen each, L/XL: Unit-01 (Cassius Spear) white with spear-wielding Unit-01 and depth-effect EVANGELION TEST TYPE-01 text; Bye-bye, all of EVANGELION white, large English front and white-printed Japanese farewell on back; WILLE crew grey, pre-sortie crew on grey with deep blue and raised special print at the fist bump. From mid-May, two shirts 3,850 yen, L/XL: Asuka (puppet) white, chest puppet embroidery and large ASUKA she sewed on the puppet at the hem; WILLE (paint) grey/white, WILLE-seized NERV equipment with WILLE mark overwriting NERV, drips/splatter and handwritten WILLE on sleeve.</p><h4>Related</h4><p>Five shirts sold at EVANGELION STORE online, TOKYO-01, OSAKA, HAKATA and Hakone-Yumoto Eva-ya. Ikebukuro/Osaka then shortened hours, infection could change operations; images illustrative, limited quantities, specifications could change, stock per store. Tour stop dates were not listed.</p>",
+      "<h4>概要</h4><p>エヴァストアプロデュースの夏恒例Tシャツ販売イベント「EVA T PARTY 2021」が2021年4月24日（土）からEVANGELION STORE TOKYO-01池袋、OSAKA、HAKATAで開催され、その後全国を巡回し『シン・エヴァンゲリオン劇場版』モチーフTシャツを多数販売した。イベント限定【EVATPARTY】ロゴT（コミックアート）は4,070円（税込）、M・L、WHITE／BLACK。</p><h4>詳細</h4><p>特典は期間中1会計2,000円（税込）以上でランダムにオリジナルポストカード1枚（全2種）、10,000円以上でポストカード2種セット＋オリジナルコットンバッグ1セット。仕様変更・なくなり次第終了。4月24日発売3種各3,850円（税込）L・XL：初号機（カシウスの槍）WHITEは槍を構える初号機と奥行きあるEVANGELION TEST TYPE-01文字。Bye-bye,all of EVANGELION. WHITEは前面英訳、背面に白プリントで「さらば、全てのエヴァンゲリオン。」。WILLEクルーGRAYは出撃前クルー、グレーボディに濃いブルー、拳部分に浮き出る特殊印刷。5月中旬発売2種各3,850円L・XL：アスカ（パペット）WHITEは胸にパペット刺繍、裾にアスカが縫ったASUKA文字。WILLE（ペイント）GRAY／WHITEは接収されたNERV設備をWILLEマークで上書きし、液垂れ・飛び散り、袖の手書きWILLEが特徴。</p><h4>関連情報</h4><p>5種の販売店舗はEVANGELION STOREオンライン、TOKYO-01、OSAKA、HAKATA、箱根湯本えゔぁ屋。当時池袋・大阪は短縮営業、感染拡大で変更可能性、画像イメージ、数量限定、仕様変更、在庫確認が注記された。巡回各会場日程は未掲載。</p>",
+      "<h4>개요</h4><p>에바스토어 제작 여름 연례 티셔츠 판매 이벤트 ‘EVA T PARTY 2021’이 2021년 4월 24일(토)부터 EVANGELION STORE TOKYO-01 이케부쿠로, OSAKA, HAKATA에서 열려 이후 전국 순회하며 『신 에반게리온 극장판』 모티프 티셔츠를 다수 판매했다. 이벤트 한정 로고 티셔츠(코믹 아트)는 세금 포함 4,070엔, M·L, 화이트·블랙.</p><h4>상세</h4><p>특전은 기간 중 1회계 세금 포함 2,000엔 이상 랜덤 오리지널 엽서 1장(전 2종), 10,000엔 이상 엽서 2종 세트+오리지널 코튼백 1세트. 사양 변경·소진 종료. 4월 24일 발매 3종 각 세금 포함 3,850엔 L·XL: 초호기(카시우스 창) 화이트는 창을 든 초호기와 깊이감 있는 EVANGELION TEST TYPE-01 문자. Bye-bye, all of EVANGELION 화이트는 앞면 영어, 뒷면 흰 프린트 일본어 작별 문구. WILLE 크루 회색은 출격 전 크루, 회색 바탕 진한 파랑, 주먹 부분 특수 돌출 인쇄. 5월 중순 발매 2종 각 3,850엔 L·XL: 아스카(퍼펫) 화이트는 가슴 퍼펫 자수, 밑단 아스카가 꿰맨 ASUKA. WILLE(페인트) 회색·화이트는 접수된 NERV 장비를 WILLE 마크로 덮고 흘러내림·튐, 소매 손글씨 WILLE 특징.</p><h4>관련 정보</h4><p>5종 판매처는 EVANGELION STORE 온라인, TOKYO-01, OSAKA, HAKATA, 하코네유모토 에바야. 당시 이케부쿠로·오사카 단축 영업, 감염 확산 변경 가능, 이미지 예시, 수량 한정, 사양 변경, 재고 확인 안내. 순회 일정은 미기재.</p>",
+      "<h4>Resumen</h4><p>EVA T PARTY 2021, evento veraniego EVA STORE, comenzó sábado 24 abril 2021 en TOKYO-01 Ikebukuro, OSAKA y HAKATA, luego gira nacional con camisetas Shin Evangelion. Logo evento exclusiva: 4.070 yenes impuestos incluidos, M/L, blanca/negra.</p><h4>Detalles</h4><p>Bonos: compra desde 2.000 yenes, postal original aleatoria (2 diseños); desde 10.000, set 2 postales más bolsa algodón; cambios posibles, hasta agotar. Desde 24 abril tres camisetas 3.850 yenes L/XL: Unidad-01 (Lanza Cassius) blanca con texto EVANGELION TEST TYPE-01 profundidad; Bye-bye, all of EVANGELION blanca, inglés frente y despedida japonesa blanca dorso; tripulación WILLE gris, azul oscuro y puños impresión especial relieve. Desde mediados mayo dos 3.850 L/XL: Asuka (marioneta) blanca bordado pecho y ASUKA cosido por ella en bajo; WILLE (pintura) gris/blanca equipo NERV requisado marca WILLE sobre NERV, goteos/salpicaduras y WILLE manuscrito manga.</p><h4>Relacionado</h4><p>Cinco camisetas EVANGELION STORE online, TOKYO-01, OSAKA, HAKATA, Hakone-Yumoto Eva-ya. Horario reducido Ikebukuro/Osaka entonces, cambios por infección; imágenes ilustrativas, cantidades limitadas, stock por tienda. Fechas gira no constaban.</p>",
+      "<h4>Aperçu</h4><p>EVA T PARTY 2021, événement estival EVA STORE, dès samedi 24 avril 2021 TOKYO-01 Ikebukuro, OSAKA et HAKATA, puis tournée nationale T-shirts Shin Evangelion. Logo événement exclusif : 4 070 yens taxes comprises, M/L, blanc/noir.</p><h4>Détails</h4><p>Bonus : achat dès 2 000 yens, carte postale originale aléatoire (2 modèles) ; dès 10 000, set 2 cartes plus sac coton ; changements possibles, stocks limités. Dès 24 avril trois T-shirts 3 850 yens L/XL : Unité-01 (Lance Cassius) blanc texte EVANGELION TEST TYPE-01 profondeur ; Bye-bye, all of EVANGELION blanc, anglais face et adieu japonais blanc dos ; équipage WILLE gris, bleu foncé et poings impression spéciale relief. Mi-mai deux 3 850 L/XL : Asuka (marionnette) blanc broderie poitrine et ASUKA cousu par elle à l'ourlet ; WILLE (peinture) gris/blanc matériel NERV saisi marque WILLE sur NERV, coulures/éclaboussures et WILLE manuscrit manche.</p><h4>Liens</h4><p>Cinq T-shirts EVANGELION STORE en ligne, TOKYO-01, OSAKA, HAKATA, Hakone-Yumoto Eva-ya. Horaires réduits Ikebukuro/Osaka alors, changements infection ; images illustratives, quantités limitées, stock par boutique. Dates tournée non indiquées.</p>"
+    ],
+    "d": [
+      "夏季慣例EVA T PARTY 2021於2021年4月24日（星期六）起池袋、大阪、博多店舉行並全國巡迴，活動限定標誌T恤4,070日圓含稅，另售五款電影T恤各3,850日圓。",
+      "夏季慣例EVA T PARTY 2021於2021年4月24日（星期六）起池袋、大阪、博多店舉行並全國巡迴，活動限定標誌T恤4,070日圓含稅，另售五款電影T恤各3,850日圓。",
+      "夏季惯例EVA T PARTY 2021于2021年4月24日（星期六）起池袋、大阪、博多店举行并全国巡回，活动限定标志T恤4,070日圆含税，另售五款电影T恤各3,850日圆。",
+      "Summer EVA T PARTY 2021 began Saturday 24 April 2021 at Ikebukuro, Osaka and Hakata before touring; event logo tee 4,070 yen, five film tees 3,850 yen each, tax included.",
+      "夏恒例EVA T PARTY 2021が2021年4月24日（土）から池袋・大阪・博多で開催し全国巡回、イベント限定ロゴT税込4,070円、映画Tシャツ5種各税込3,850円。",
+      "여름 연례 EVA T PARTY 2021이 2021년 4월 24일(토)부터 이케부쿠로·오사카·하카타에서 시작해 전국 순회했고 이벤트 한정 로고 티셔츠 세금 포함 4,070엔, 영화 티셔츠 5종 각 3,850엔이었다.",
+      "EVA T PARTY 2021 desde sábado 24 abril 2021 Ikebukuro, Osaka, Hakata y gira; camiseta logo 4.070 yenes, cinco camisetas película 3.850 cada una.",
+      "EVA T PARTY 2021 dès samedi 24 avril 2021 Ikebukuro, Osaka, Hakata puis tournée ; T-shirt logo 4 070 yens, cinq T-shirts film 3 850 chacun."
+    ],
+    "p1": [
+      "開始：2021-04-24（星期六）池袋／大阪／博多",
+      "開始：2021-04-24（星期六）池袋／大阪／博多",
+      "开始：2021-04-24（星期六）池袋／大阪／博多",
+      "From Sat 24 Apr 2021 Ikebukuro/Osaka/Hakata",
+      "開始：2021-04-24（土）池袋・大阪・博多",
+      "시작: 2021-04-24(토) 이케부쿠로·오사카·하카타",
+      "Desde sáb 24 abr 2021 Ikebukuro/Osaka/Hakata",
+      "Dès sam. 24 avr. 2021 Ikebukuro/Osaka/Hakata"
+    ],
+    "p2": [
+      "限定T恤4,070日圓／電影T恤各3,850日圓含稅",
+      "限定T恤4,070日圓／電影T恤各3,850日圓含稅",
+      "限定T恤4,070日圆／电影T恤各3,850日圆含税",
+      "Logo tee 4,070 / film tees 3,850 yen incl. tax",
+      "限定T4,070円／映画T各3,850円（税込）",
+      "한정 티셔츠 4,070엔 / 영화 티셔츠 각 3,850엔",
+      "Logo 4.070 / película 3.850 yenes",
+      "Logo 4 070 / film 3 850 yens"
+    ],
+    "gal1": [
+      "EVA T PARTY 2021活動標誌",
+      "EVA T PARTY 2021活動標誌",
+      "EVA T PARTY 2021活动标志",
+      "EVA T PARTY 2021 event logo",
+      "EVA T PARTY 2021ロゴ",
+      "EVA T PARTY 2021 로고",
+      "Logo EVA T PARTY 2021",
+      "Logo EVA T PARTY 2021"
+    ],
+    "gal2": [
+      "活動限定標誌T恤黑色正背面與穿著",
+      "活動限定標誌T恤黑色正背面與穿著",
+      "活动限定标志T恤黑色正背面与穿著",
+      "Event logo T-shirt black front/back and worn",
+      "イベント限定ロゴT黒表裏と着用",
+      "이벤트 한정 로고 티셔츠 검정 앞뒤·착용",
+      "Camiseta logo evento negra frente/dorso y puesta",
+      "T-shirt logo événement noir face/dos et porté"
+    ],
+    "gal3": [
+      "活動限定標誌T恤白色正背面與穿著",
+      "活動限定標誌T恤白色正背面與穿著",
+      "活动限定标志T恤白色正背面与穿著",
+      "Event logo T-shirt white front/back and worn",
+      "イベント限定ロゴT白表裏と着用",
+      "이벤트 한정 로고 티셔츠 흰색 앞뒤·착용",
+      "Camiseta logo evento blanca frente/dorso y puesta",
+      "T-shirt logo événement blanc face/dos et porté"
+    ],
+    "gal4": [
+      "購物特典明信片與棉布袋宣傳圖",
+      "購物特典明信片與棉布袋宣傳圖",
+      "购物特典明信片与棉布袋宣传图",
+      "Purchase-bonus postcards and cotton bag visual",
+      "購入特典ポストカードとコットンバッグ告知",
+      "구매 특전 엽서와 코튼백 안내",
+      "Visual postales y bolsa algodón de bonificación",
+      "Visuel cartes postales et sac coton bonus"
+    ],
+    "gal5": [
+      "初號機（卡西烏斯槍）T恤白正背面",
+      "初號機（卡西烏斯槍）T恤白正背面",
+      "初号机（卡西乌斯枪）T恤白正背面",
+      "Unit-01 Cassius Spear T-shirt white front/back",
+      "初号機（カシウスの槍）Tシャツ白表裏",
+      "초호기(카시우스 창) 티셔츠 흰색 앞뒤",
+      "Camiseta Unidad-01 Lanza de Cassius blanca frente/dorso",
+      "T-shirt Unité-01 Lance de Cassius blanc face/dos"
+    ],
+    "gal6": [
+      "Bye-bye, all of EVANGELION T恤白正背面",
+      "Bye-bye, all of EVANGELION T恤白正背面",
+      "Bye-bye, all of EVANGELION T恤白正背面",
+      "Bye-bye, all of EVANGELION T-shirt white front/back",
+      "Bye-bye, all of EVANGELION Tシャツ白表裏",
+      "Bye-bye, all of EVANGELION 티셔츠 흰색 앞뒤",
+      "Camiseta Bye-bye, all of EVANGELION blanca frente/dorso",
+      "T-shirt Bye-bye, all of EVANGELION blanc face/dos"
+    ],
+    "gal7": [
+      "WILLE船員T恤灰正背面",
+      "WILLE船員T恤灰正背面",
+      "WILLE船员T恤灰正背面",
+      "WILLE crew T-shirt grey front/back",
+      "WILLEクルーTシャツグレー表裏",
+      "WILLE 크루 티셔츠 회색 앞뒤",
+      "Camiseta tripulación WILLE gris frente/dorso",
+      "T-shirt équipage WILLE gris face/dos"
+    ],
+    "gal8": [
+      "明日香（布偶）T恤白正背面",
+      "明日香（布偶）T恤白正背面",
+      "明日香（布偶）T恤白正背面",
+      "Asuka puppet T-shirt white front/back",
+      "アスカ（パペット）Tシャツ白表裏",
+      "아스카(퍼펫) 티셔츠 흰색 앞뒤",
+      "Camiseta Asuka marioneta blanca frente/dorso",
+      "T-shirt Asuka marionnette blanc face/dos"
+    ],
+    "gal9": [
+      "WILLE（塗鴉）T恤灰正背面",
+      "WILLE（塗鴉）T恤灰正背面",
+      "WILLE（涂鸦）T恤灰正背面",
+      "WILLE paint T-shirt grey front/back",
+      "WILLE（ペイント）Tシャツグレー表裏",
+      "WILLE(페인트) 티셔츠 회색 앞뒤",
+      "Camiseta WILLE pintura gris frente/dorso",
+      "T-shirt WILLE peinture gris face/dos"
+    ],
+    "gal10": [
+      "WILLE（塗鴉）T恤白正背面",
+      "WILLE（塗鴉）T恤白正背面",
+      "WILLE（涂鸦）T恤白正背面",
+      "WILLE paint T-shirt white front/back",
+      "WILLE（ペイント）Tシャツ白表裏",
+      "WILLE(페인트) 티셔츠 흰색 앞뒤",
+      "Camiseta WILLE pintura blanca frente/dorso",
+      "T-shirt WILLE peinture blanc face/dos"
+    ]
+  },
+  "related": [
+    "collab:f211"
   ],
-  "full": [
-   "<h4>概要</h4><p>夏季慣例EVA T PARTY 2021於2021年4月24日起池袋、大阪、博多店先行，其後全國巡迴，售多款電影意象T恤及活動限定標誌T恤4,070日圓含稅。</p><h4>詳情</h4><p>購物滿2,000日圓隨機送明信片1張（全2款），滿10,000日圓送明信片套裝加棉布袋。</p>",
-   "<h4>概要</h4><p>夏季慣例EVA T PARTY 2021喺2021年4月24日起池袋、大阪、博多店先行，其後全國巡迴，售多款電影意象T恤同活動限定標誌T恤4,070日圓含稅。</p><h4>詳情</h4><p>購物滿2,000日圓隨機送明信片1張（全2款），滿10,000日圓送明信片套裝加棉布袋。</p>",
-   "<h4>概要</h4><p>夏季惯例EVA T PARTY 2021于2021年4月24日起池袋、大阪、博多店先行，其后全国巡回，售多款电影意象T恤及活动限定标志T恤4,070日圆含税。</p><h4>详情</h4><p>购物满2,000日圆随机送明信片1张（全2款），满10,000日圆送明信片套装加棉布袋。</p>",
-   "<h4>Overview</h4><p>Summer EVA T PARTY 2021 began 24 April at Ikebukuro, Osaka and Hakata before touring, with film-motif shirts and event logo tee 4,070 yen.</p><h4>Details</h4><p>2,000-yen purchases earned one of two postcards; 10,000 yen earned postcard set plus cotton bag.</p>",
-   "<h4>概要</h4><p>夏の恒例Tシャツ祭り、EVA T PARTY2021が始動。エヴァストア各店での開催を皮切りに、今年もEVATシャツ販売イベントが全国を巡回します。最新作『シン・エヴァンゲリオン劇場版』モチーフのTシャツもたくさん販売。</p><h4>詳細</h4><p>イベント限定【EVATPARTY】 ロゴT（コミックアート） ・価格 ：各4,070円（税込） ・サイズ ：M,L ・color ：WHITE/BLACK EVA T PAR～TY2021 ＠ EVANGELION STORE ・開催期間 ：2021年4月24日（土）～ 【開催店舗】 ・EVANGELION STORE TOKYO-01 （池袋） ・EVANGELION STORE OSAKA （大阪）。</p>",
-   "<h4>개요</h4><p>여름 연례 EVA T PARTY 2021이 2021년 4월 24일부터 이케부쿠로·오사카·하카타점에서 시작해 전국 순회했고 영화 모티프 티셔츠와 이벤트 한정 로고 티셔츠 세금 포함 4,070엔을 판매했다.</p><h4>상세</h4><p>2,000엔 이상 구매 시 엽서 전 2종 중 1장, 10,000엔 이상은 엽서 세트와 코튼백을 증정했다.</p>",
-   "<h4>Resumen</h4><p>EVA T PARTY 2021 desde 24 abril Ikebukuro, Osaka, Hakata y gira, camisetas película y logo evento 4.070 yenes.</p><h4>Detalles</h4><p>Compras 2.000 yenes una de dos postales; 10.000 set postales y bolsa algodón.</p>",
-   "<h4>Aperçu</h4><p>EVA T PARTY 2021 dès 24 avril Ikebukuro, Osaka, Hakata puis tournée, T-shirts film et logo événement 4 070 yens.</p><h4>Détails</h4><p>Achats 2 000 yens l'une de deux cartes ; 10 000 set cartes et sac coton.</p>"
+  "images": [
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0b083e2e92e0d774cf974009de3b7a3e.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a255ff5c931bba87601727ddfdaa4288.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-592167154ade046b3c79657fa2ceb96d.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-86c77c5a870b6e4f33c7de733d4cd4ed.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-86ad64386792da89da1d3065ec87eff0.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e667b69a9c116920491396b50006361c.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d1eb73ab6d0e5735031c169a0b67fbdb.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5815526188725246a62c999cfacdd8c9.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cce20afeca3f1530c0b5cd80981e2ceb.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-baa5ccc76ccf58d94428ea8a14f9a5b5.webp",
+      "altKey": "gal10"
+    }
   ],
-  "d": [
-   "夏季慣例EVA T PARTY 2021於2021年4月24日起池袋、大阪、博多店先行，其後全國巡迴，售多款電影意象T恤及活動限定標誌T恤4,070日圓含稅。",
-   "夏季慣例EVA T PARTY 2021喺2021年4月24日起池袋、大阪、博多店先行，其後全國巡迴，售多款電影意象T恤同活動限定標誌T恤4,070日圓含稅。",
-   "夏季惯例EVA T PARTY 2021于2021年4月24日起池袋、大阪、博多店先行，其后全国巡回，售多款电影意象T恤及活动限定标志T恤4,070日圆含税。",
-   "Summer EVA T PARTY 2021 began 24 April at Ikebukuro, Osaka and Hakata before touring, with film-motif shirts and event logo tee 4,070 yen.",
-   "夏の恒例Tシャツ祭り、EVA T PARTY2021が始動。エヴァストア各店での開催を皮切りに、今年もEVATシャツ販売イベントが全国を巡回します。最新作『シン・エヴァンゲリオン劇場版』モチーフのTシャツもたくさん販売。",
-   "여름 연례 EVA T PARTY 2021이 2021년 4월 24일부터 이케부쿠로·오사카·하카타점에서 시작해 전국 순회했고 영화 모티프 티셔츠와 이벤트 한정 로고 티셔츠 세금 포함 4,070엔을 판매했다.",
-   "EVA T PARTY 2021 desde 24 abril Ikebukuro, Osaka, Hakata y gira, camisetas película y logo evento 4.070 yenes.",
-   "EVA T PARTY 2021 dès 24 avril Ikebukuro, Osaka, Hakata puis tournée, T-shirts film et logo événement 4 070 yens."
-  ],
-  "p1": [
-   "日期／期間：2021-04-22",
-   "日期／期間：2021-04-22",
-   "日期／期间：2021-04-22",
-   "Date / Period: 2021-04-22",
-   "日付・期間：2021-04-22",
-   "날짜·기간：2021-04-22",
-   "Fecha / periodo: 2021-04-22",
-   "Date / période: 2021-04-22"
-  ]
- }
+  "coverage": {
+    "sourceImages": 11,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-24"
 }

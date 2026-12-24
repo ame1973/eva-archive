@@ -2,7 +2,10 @@
  "id": "eva-13764",
  "publishedAt": "2021-04-13",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2021-03-26",
+  "end": "2021-05-09"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/13764",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "福音戰士與東京老店限定聯動商品發售，Visual Works in秋葉原 Evangelion Tokyo Heritage Maker Goods at Visual Works Akihabara エヴァと東京老舗メーカーの限定コラボ商品発売！ 「エヴァンゲリオン展VISUAL WORKS in 秋葉原」|cat.news",
- "image": null,
+ "search": "エヴァンゲリオン展 VISUAL WORKS 秋葉原 ラオックス 新宿中村屋 あんまかろん キャラバンコーヒー サクラクレパス クーピーペンシル フルタ わなげチョコレート |cat.news",
+ "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3636c2818797b4b0f92d651a94681730.webp",
  "link": "https://www.eva-info.jp/13764",
  "source": "EVA INFO JP",
  "i18n": {
@@ -31,7 +34,7 @@
   ],
   "t": [
    "福音戰士與東京老店限定聯動商品發售，Visual Works in秋葉原",
-   "福音戰士同東京老店限定聯動商品發售，Visual Works in秋葉原",
+   "福音戰士與東京老店限定聯動商品發售，Visual Works in秋葉原",
    "福音战士与东京老店限定联动商品发售，Visual Works in秋叶原",
    "Evangelion Tokyo Heritage Maker Goods at Visual Works Akihabara",
    "エヴァと東京老舗メーカーの限定コラボ商品発売！ 「エヴァンゲリオン展VISUAL WORKS in 秋葉原」",
@@ -40,44 +43,120 @@
    "Produits Evangelion artisans historiques à Visual Works Akihabara"
   ],
   "short": [
-   "展出300多件原畫及製作資料的Visual Works秋葉原會場，售東京老店聯動限定商品，包括新宿中村屋紅豆馬卡龍5個1,512日圓及Caravan Coffee掛耳咖啡777日圓含稅。",
-   "展出300多件原畫同製作資料嘅Visual Works秋葉原會場，售東京老店聯動限定商品，包括新宿中村屋紅豆馬卡龍5個1,512日圓同Caravan Coffee掛耳咖啡777日圓含稅。",
-   "展出300多件原画及制作资料的Visual Works秋叶原会场，售东京老店联动限定商品，包括新宿中村屋红豆马卡龙5个1,512日圆及Caravan Coffee挂耳咖啡777日圆含税。",
-   "Visual Works Akihabara, showing 300-plus key frames and materials, sold Tokyo heritage collaborations: Shinjuku Nakamuraya an-macaron five for 1,512 yen and Caravan Coffee drip packs 777 yen.",
-   "「エヴァンゲリオン展VISUAL WORKS in 秋葉原」にて、エヴァと東京老舗メーカーの限定コラボ商品発売。シリーズ最高興収を記録している、映画『シン・エヴァンゲリオン劇場版』を含む、シリーズの貴重な生原画や制作資料約300点を超える《ビジュアルワーク》を展示し、エヴァンゲリオンならではの美麗な映像の源流に迫る作品展。",
-   "300점 이상 원화와 제작 자료를 전시한 비주얼 워크스 아키하바라 회장에서 도쿄 노포 콜라보 한정품을 판매해 신주쿠 나카무라야 앙마카롱 5개 1,512엔, 캐러밴 커피 드립백 777엔 등이 있었다.",
-   "Visual Works Akihabara, más de 300 fotogramas, vendió colaboraciones históricas: an-macaron Nakamuraya cinco 1.512 yenes y café Caravan 777.",
-   "Visual Works Akihabara, plus de 300 dessins, collaborations historiques : an-macaron Nakamuraya cinq 1 512 yens, café Caravan 777."
+   "Visual Works in秋葉原（2021年3月26日至5月9日，Laox秋葉原本店3–4樓）售東京老店等限定聯動商品：中村屋紅豆馬卡龍、Caravan Coffee、Coupy鉛筆及附襟章朱古力。",
+   "Visual Works in秋葉原（2021年3月26日至5月9日，Laox秋葉原本店3–4樓）售東京老店等限定聯動商品：中村屋紅豆馬卡龍、Caravan Coffee、Coupy鉛筆及附襟章朱古力。",
+   "Visual Works in秋叶原（2021年3月26日至5月9日，Laox秋叶原本店3–4楼）售东京老店等限定联动商品：中村屋红豆马卡龙、Caravan Coffee、Coupy铅笔及附襟章朱古力。",
+   "Visual Works in Akihabara (26 March–9 May 2021, Laox Akihabara main store 3–4F) sold limited Tokyo heritage-maker collaborations: Nakamuraya an-macaron, Caravan Coffee, Coupy pencils and badge chocolate.",
+   "『エヴァンゲリオン展VISUAL WORKS in 秋葉原』（2021年3月26日〜5月9日、ラオックス秋葉原本店3・4F）で東京老舗メーカー等の限定コラボ商品を販売。中村屋あんまかろん、キャラバンコーヒー、クーピーペンシル、缶バッジ付きチョコレート。",
+   "비주얼 워크스 in 아키하바라(2021년 3월 26일~5월 9일, 라옥스 아키하바라 본점 3~4층)에서 도쿄 노포 메이커 등 한정 콜라보 상품 판매. 나카무라야 앙마카롱, 캐러밴 커피, 쿠피 펜슬, 캔배지 포함 초콜릿.",
+   "Visual Works in Akihabara (26 marzo–9 mayo 2021, Laox Akihabara planta 3–4) vendió colaboraciones limitadas de fabricantes históricos de Tokio: an-macaron Nakamuraya, Caravan Coffee, lápices Coupy y chocolate con chapa.",
+   "Visual Works in Akihabara (26 mars–9 mai 2021, Laox Akihabara 3e–4e étage) vendait des collaborations limitées de fabricants historiques de Tokyo : an-macaron Nakamuraya, Caravan Coffee, crayons Coupy et chocolat avec badge."
   ],
   "full": [
-   "<h4>概要</h4><p>展出300多件原畫及製作資料的Visual Works秋葉原會場，售東京老店聯動限定商品，包括新宿中村屋紅豆馬卡龍5個1,512日圓及Caravan Coffee掛耳咖啡777日圓含稅。</p><h4>詳情</h4><p>紅豆馬卡龍有木莓、檸檬、紫薯3味，外脆內潤的西式饅頭。</p>",
-   "<h4>概要</h4><p>展出300多件原畫同製作資料嘅Visual Works秋葉原會場，售東京老店聯動限定商品，包括新宿中村屋紅豆馬卡龍5個1,512日圓同Caravan Coffee掛耳咖啡777日圓含稅。</p><h4>詳情</h4><p>紅豆馬卡龍有木莓、檸檬、紫薯3味，外脆內潤嘅西式饅頭。</p>",
-   "<h4>概要</h4><p>展出300多件原画及制作资料的Visual Works秋叶原会场，售东京老店联动限定商品，包括新宿中村屋红豆马卡龙5个1,512日圆及Caravan Coffee挂耳咖啡777日圆含税。</p><h4>详情</h4><p>红豆马卡龙有木莓、柠檬、紫薯3味，外脆内润的西式馒头。</p>",
-   "<h4>Overview</h4><p>Visual Works Akihabara, showing 300-plus key frames and materials, sold Tokyo heritage collaborations: Shinjuku Nakamuraya an-macaron five for 1,512 yen and Caravan Coffee drip packs 777 yen.</p><h4>Details</h4><p>An-macaron came in raspberry, lemon and purple sweet potato, crisp outside and moist inside.</p>",
-   "<h4>概要</h4><p>「エヴァンゲリオン展VISUAL WORKS in 秋葉原」にて、エヴァと東京老舗メーカーの限定コラボ商品発売。シリーズ最高興収を記録している、映画『シン・エヴァンゲリオン劇場版』を含む、シリーズの貴重な生原画や制作資料約300点を超える《ビジュアルワーク》を展示し、エヴァンゲリオンならではの美麗な映像の源流に迫る作品展。</p><h4>詳細</h4><p>膨大な資料を元に手仕事で壮大な世界観を作り上げているクリエイターのこだわりを細部まで堪能いただけます。会場内では、展覧会開催を記念した「エヴァンゲリオン展 VISUAL WORKS」×「東京の老舗メーカー」のコラボ商品を多数ご用意。</p>",
-   "<h4>개요</h4><p>300점 이상 원화와 제작 자료를 전시한 비주얼 워크스 아키하바라 회장에서 도쿄 노포 콜라보 한정품을 판매해 신주쿠 나카무라야 앙마카롱 5개 1,512엔, 캐러밴 커피 드립백 777엔 등이 있었다.</p><h4>상세</h4><p>앙마카롱은 산딸기·레몬·자색고구마 3종으로 겉은 바삭, 속은 촉촉한 양풍 만주였다.</p>",
-   "<h4>Resumen</h4><p>Visual Works Akihabara, más de 300 fotogramas, vendió colaboraciones históricas: an-macaron Nakamuraya cinco 1.512 yenes y café Caravan 777.</p><h4>Detalles</h4><p>An-macaron frambuesa, limón y batata morada, crujiente fuera y húmedo dentro.</p>",
-   "<h4>Aperçu</h4><p>Visual Works Akihabara, plus de 300 dessins, collaborations historiques : an-macaron Nakamuraya cinq 1 512 yens, café Caravan 777.</p><h4>Détails</h4><p>An-macaron framboise, citron, patate violette, croustillant et moelleux.</p>"
+   "<h4>概要</h4><p>「福音戰士展 VISUAL WORKS in 秋葉原」展出包括《福音戰士：終》在內系列珍貴原畫與製作資料300多件，2021年3月26日（星期五）至5月9日（星期日）在 Laox 秋葉原本店3–4樓展覽廳舉行（圖示）；2021年4月13日公布會場售與東京老店廠商的限定聯動商品，生產數量限定，可能已售罄，發售資訊經 @asobitcity Twitter 發布。</p><h4>詳情</h4><p>新宿中村屋「紅豆馬卡龍 EVA 5個入」1,512日圓含稅：1901年創業的中村屋製外脆內潤西式饅頭，木莓、檸檬、紫薯3味。Caravan Coffee「掛耳咖啡包」777日圓含稅，包裝印角色。Sakura Craypas「福音戰士展 in 道頓堀 Coupy 鉛筆12」1,540日圓含稅，為大阪道頓堀展聯動商品再於秋葉原登場，12色以初號機、NERV 標誌等作品意象命名。Furuta 製菓「附襟章 Wanage 朱古力」展覽特別版693日圓含稅，襟章5種加秘密1種共6種隨機入1個，亦為道頓堀展限定聯動商品。</p>",
+   "<h4>概要</h4><p>「福音戰士展 VISUAL WORKS in 秋葉原」展出包括《福音戰士：終》在內系列珍貴原畫與製作資料300多件，2021年3月26日（星期五）至5月9日（星期日）在 Laox 秋葉原本店3–4樓展覽廳舉行（圖示）；2021年4月13日公布會場售與東京老店廠商的限定聯動商品，生產數量限定，可能已售罄，發售資訊經 @asobitcity Twitter 發布。</p><h4>詳情</h4><p>新宿中村屋「紅豆馬卡龍 EVA 5個入」1,512日圓含稅：1901年創業的中村屋製外脆內潤西式饅頭，木莓、檸檬、紫薯3味。Caravan Coffee「掛耳咖啡包」777日圓含稅，包裝印角色。Sakura Craypas「福音戰士展 in 道頓堀 Coupy 鉛筆12」1,540日圓含稅，為大阪道頓堀展聯動商品再於秋葉原登場，12色以初號機、NERV 標誌等作品意象命名。Furuta 製菓「附襟章 Wanage 朱古力」展覽特別版693日圓含稅，襟章5種加秘密1種共6種隨機入1個，亦為道頓堀展限定聯動商品。</p>",
+   "<h4>概要</h4><p>“福音战士展 VISUAL WORKS in 秋叶原”展出包括《福音战士：终》在内系列珍贵原画与制作资料300多件，2021年3月26日（星期五）至5月9日（星期日）在 Laox 秋叶原本店3–4楼展览厅举行（图示）；2021年4月13日公布会场售与东京老店厂商的限定联动商品，生产数量限定，可能已售罄，发售资讯经 @asobitcity Twitter 发布。</p><h4>详情</h4><p>新宿中村屋“红豆马卡龙 EVA 5个入”1,512日圆含税：1901年创业的中村屋制外脆内润西式馒头，木莓、柠檬、紫薯3味。Caravan Coffee“挂耳咖啡包”777日圆含税，包装印角色。Sakura Craypas“福音战士展 in 道顿堀 Coupy 铅笔12”1,540日圆含税，为大阪道顿堀展联动商品再于秋叶原登场，12色以初号机、NERV 标志等作品意象命名。Furuta 制菓“附襟章 Wanage 朱古力”展览特别版693日圆含税，襟章5种加秘密1种共6种随机入1个，亦为道顿堀展限定联动商品。</p>",
+   "<h4>Overview</h4><p>Evangelion Exhibition VISUAL WORKS in Akihabara showed over 300 precious original drawings and production materials from the series including Shin Evangelion, Friday 26 March to Sunday 9 May 2021 at Laox Akihabara main store 3–4F exhibition hall (as pictured); on 13 April 2021 it was announced that limited collaboration goods with Tokyo heritage makers were on sale at the venue, in limited production and possibly sold out, with sales information via the @asobitcity Twitter.</p><h4>Details</h4><p>Shinjuku Nakamuraya An-Macaron EVA, five pieces, ¥1,512 including tax: crisp-outside, moist-inside Western-style manju from Nakamuraya, founded 1901, in raspberry, lemon and purple sweet potato. Caravan Coffee drip-pack coffee ¥777 including tax, character-printed packs. Sakura Craypas Evangelion Exhibition in Dotonbori Coupy Pencil 12, ¥1,540 including tax, an Osaka Dotonbori exhibition collaboration appearing again in Akihabara, 12 colours named for motifs such as Unit-01 and the NERV mark. Furuta Wanage Chocolate with badge, exhibition special version, ¥693 including tax, one random badge of five plus one secret, six total, also a Dotonbori exhibition limited collaboration.</p>",
+   "<h4>概要</h4><p>「エヴァンゲリオン展VISUAL WORKS in 秋葉原」は『シン・エヴァンゲリオン劇場版』を含むシリーズの貴重な生原画や制作資料約300点超を展示し、2021年3月26日（金）〜5月9日（日）にラオックス秋葉原本店3・4F展示ホールで開催（画像表示）。2021年4月13日に東京老舗メーカーとの限定コラボ商品を会場販売中と発表。生産数限定で売り切れの場合があり、発売情報は@asobitcity Twitterから発信。</p><h4>詳細</h4><p>新宿中村屋「あんまかろんEVA5個入り」1,512円（税込）：1901年創業の中村屋による外さっくり中しっとりの洋風まんじゅう、木いちご・れもん・紫いもの3種。キャラバンコーヒー「ドリップパックコーヒー」777円（税込）、キャラクター描かれたパック。サクラクレパス「エヴァンゲリオン展 in 道頓堀 クーピーペンシル12」1,540円（税込）は大阪・道頓堀展コラボが秋葉原にも登場し、初号機やネルフマーク等のモチーフにちなんだ12色。フルタ製菓「缶バッジ付きわなげチョコレート」展覧会特別バージョン693円（税込）、缶バッジ5種類＋シークレット1種類の全6種類からランダム1つ、道頓堀展限定コラボ。</p>",
+   "<h4>개요</h4><p>「에반게리온전 VISUAL WORKS in 아키하바라」는 『신 에반게리온 극장판』을 포함한 시리즈의 귀중한 원화와 제작 자료 300점 이상을 전시해 2021년 3월 26일(금)~5월 9일(일) 라옥스 아키하바라 본점 3~4층 전시홀에서 개최됐다(이미지 표시). 2021년 4월 13일 도쿄 노포 메이커와의 한정 콜라보 상품을 회장 판매 중이라고 발표. 생산 수량 한정으로 품절될 수 있었고 발매 정보는 @asobitcity Twitter에서 발신.</p><h4>상세</h4><p>신주쿠 나카무라야 「앙마카롱 EVA 5개입」 1,512엔(세금 포함): 1901년 창업 나카무라야의 겉은 바삭하고 속은 촉촉한 서양식 만주, 산딸기·레몬·자색고구마 3종. 캐러밴 커피 「드립백 커피」 777엔(세금 포함), 캐릭터가 그려진 팩. 사쿠라 크레파스 「에반게리온전 in 도톤보리 쿠피 펜슬 12」 1,540엔(세금 포함)은 오사카 도톤보리전 콜라보가 아키하바라에도 등장한 것으로 초호기나 네르프 마크 등 모티프에서 따온 12색. 후루타 제과 「캔배지 포함 와나게 초콜릿」 전시 특별 버전 693엔(세금 포함), 캔배지 5종+시크릿 1종 전 6종 중 무작위 1개, 도톤보리전 한정 콜라보.</p>",
+   "<h4>Resumen</h4><p>Evangelion Exhibition VISUAL WORKS in Akihabara mostró más de 300 dibujos originales y materiales de producción de la serie, incluido Shin Evangelion, del viernes 26 de marzo al domingo 9 de mayo de 2021 en la sala de Laox Akihabara plantas 3–4 (según imagen); el 13 de abril de 2021 se anunció la venta en el recinto de colaboraciones limitadas con fabricantes históricos de Tokio, producción limitada y posible agotamiento, con información por el Twitter @asobitcity.</p><h4>Detalles</h4><p>An-Macaron EVA de Shinjuku Nakamuraya, cinco piezas, 1.512 yenes con impuestos: manju de estilo occidental crujiente por fuera y húmedo por dentro, de Nakamuraya fundada en 1901, en frambuesa, limón y boniato morado. Café en paquetes de goteo Caravan Coffee 777 yenes con impuestos, paquetes con personajes. Coupy Pencil 12 de Sakura Craypas de la exposición en Dotonbori, 1.540 yenes con impuestos, colaboración de Osaka que reapareció en Akihabara, 12 colores por motivos como Unidad-01 y la marca NERV. Chocolate Wanage con chapa de Furuta, versión especial de exposición, 693 yenes con impuestos, una chapa aleatoria de cinco más una secreta, seis en total, también colaboración limitada de Dotonbori.</p>",
+   "<h4>Aperçu</h4><p>Evangelion Exhibition VISUAL WORKS in Akihabara présentait plus de 300 dessins originaux et matériaux de production de la série, dont Shin Evangelion, du vendredi 26 mars au dimanche 9 mai 2021 dans la salle Laox Akihabara 3e–4e étage (selon image) ; le 13 avril 2021, vente sur place de collaborations limitées avec des fabricants historiques de Tokyo, production limitée et rupture possible, informations via le Twitter @asobitcity.</p><h4>Détails</h4><p>An-Macaron EVA Shinjuku Nakamuraya, cinq pièces, 1 512 yens taxes comprises : manju de style occidental croustillant dehors et moelleux dedans, de Nakamuraya fondée en 1901, framboise, citron et patate douce violette. Café en sachets filtre Caravan Coffee 777 yens taxes comprises, sachets aux personnages. Coupy Pencil 12 Sakura Craypas de l'exposition à Dotonbori, 1 540 yens taxes comprises, collaboration d'Osaka réapparue à Akihabara, 12 couleurs aux motifs tels qu'Unité-01 et le logo NERV. Chocolat Wanage avec badge Furuta, version spéciale exposition, 693 yens taxes comprises, un badge aléatoire parmi cinq plus un secret, six au total, aussi collaboration limitée de Dotonbori.</p>"
   ],
   "d": [
-   "展出300多件原畫及製作資料的Visual Works秋葉原會場，售東京老店聯動限定商品，包括新宿中村屋紅豆馬卡龍5個1,512日圓及Caravan Coffee掛耳咖啡777日圓含稅。",
-   "展出300多件原畫同製作資料嘅Visual Works秋葉原會場，售東京老店聯動限定商品，包括新宿中村屋紅豆馬卡龍5個1,512日圓同Caravan Coffee掛耳咖啡777日圓含稅。",
-   "展出300多件原画及制作资料的Visual Works秋叶原会场，售东京老店联动限定商品，包括新宿中村屋红豆马卡龙5个1,512日圆及Caravan Coffee挂耳咖啡777日圆含税。",
-   "Visual Works Akihabara, showing 300-plus key frames and materials, sold Tokyo heritage collaborations: Shinjuku Nakamuraya an-macaron five for 1,512 yen and Caravan Coffee drip packs 777 yen.",
-   "「エヴァンゲリオン展VISUAL WORKS in 秋葉原」にて、エヴァと東京老舗メーカーの限定コラボ商品発売。シリーズ最高興収を記録している、映画『シン・エヴァンゲリオン劇場版』を含む、シリーズの貴重な生原画や制作資料約300点を超える《ビジュアルワーク》を展示し、エヴァンゲリオンならではの美麗な映像の源流に迫る作品展。",
-   "300점 이상 원화와 제작 자료를 전시한 비주얼 워크스 아키하바라 회장에서 도쿄 노포 콜라보 한정품을 판매해 신주쿠 나카무라야 앙마카롱 5개 1,512엔, 캐러밴 커피 드립백 777엔 등이 있었다.",
-   "Visual Works Akihabara, más de 300 fotogramas, vendió colaboraciones históricas: an-macaron Nakamuraya cinco 1.512 yenes y café Caravan 777.",
-   "Visual Works Akihabara, plus de 300 dessins, collaborations historiques : an-macaron Nakamuraya cinq 1 512 yens, café Caravan 777."
+   "Visual Works in秋葉原（2021年3月26日至5月9日，Laox秋葉原本店3–4樓）售東京老店等限定聯動商品：中村屋紅豆馬卡龍、Caravan Coffee、Coupy鉛筆及附襟章朱古力。",
+   "Visual Works in秋葉原（2021年3月26日至5月9日，Laox秋葉原本店3–4樓）售東京老店等限定聯動商品：中村屋紅豆馬卡龍、Caravan Coffee、Coupy鉛筆及附襟章朱古力。",
+   "Visual Works in秋叶原（2021年3月26日至5月9日，Laox秋叶原本店3–4楼）售东京老店等限定联动商品：中村屋红豆马卡龙、Caravan Coffee、Coupy铅笔及附襟章朱古力。",
+   "Visual Works in Akihabara (26 March–9 May 2021, Laox Akihabara main store 3–4F) sold limited Tokyo heritage-maker collaborations: Nakamuraya an-macaron, Caravan Coffee, Coupy pencils and badge chocolate.",
+   "『エヴァンゲリオン展VISUAL WORKS in 秋葉原』（2021年3月26日〜5月9日、ラオックス秋葉原本店3・4F）で東京老舗メーカー等の限定コラボ商品を販売。中村屋あんまかろん、キャラバンコーヒー、クーピーペンシル、缶バッジ付きチョコレート。",
+   "비주얼 워크스 in 아키하바라(2021년 3월 26일~5월 9일, 라옥스 아키하바라 본점 3~4층)에서 도쿄 노포 메이커 등 한정 콜라보 상품 판매. 나카무라야 앙마카롱, 캐러밴 커피, 쿠피 펜슬, 캔배지 포함 초콜릿.",
+   "Visual Works in Akihabara (26 marzo–9 mayo 2021, Laox Akihabara planta 3–4) vendió colaboraciones limitadas de fabricantes históricos de Tokio: an-macaron Nakamuraya, Caravan Coffee, lápices Coupy y chocolate con chapa.",
+   "Visual Works in Akihabara (26 mars–9 mai 2021, Laox Akihabara 3e–4e étage) vendait des collaborations limitées de fabricants historiques de Tokyo : an-macaron Nakamuraya, Caravan Coffee, crayons Coupy et chocolat avec badge."
   ],
   "p1": [
-   "日期／期間：2021-04-13",
-   "日期／期間：2021-04-13",
-   "日期／期间：2021-04-13",
-   "Date / Period: 2021-04-13",
-   "日付・期間：2021-04-13",
-   "날짜·기간：2021-04-13",
-   "Fecha / periodo: 2021-04-13",
-   "Date / période: 2021-04-13"
+   "展期：2021年3月26日至5月9日",
+   "展期：2021年3月26日至5月9日",
+   "展期：2021年3月26日至5月9日",
+   "Exhibition: 26 March–9 May 2021",
+   "会期：2021年3月26日〜5月9日",
+   "전시 기간: 2021년 3월 26일~5월 9일",
+   "Exposición: 26 marzo–9 mayo 2021",
+   "Exposition : 26 mars–9 mai 2021"
+  ],
+  "p2": [
+   "地點：Laox秋葉原本店3–4樓展覽廳",
+   "地點：Laox秋葉原本店3–4樓展覽廳",
+   "地点：Laox秋叶原本店3–4楼展览厅",
+   "Venue: Laox Akihabara main store 3–4F exhibition hall",
+   "会場：ラオックス秋葉原本店3・4F展示ホール",
+   "장소: 라옥스 아키하바라 본점 3~4층 전시홀",
+   "Lugar: Laox Akihabara plantas 3–4",
+   "Lieu : Laox Akihabara 3e–4e étage"
+  ],
+  "gal1": [
+   "中村屋紅豆馬卡龍三個，渚薰、明日香、綾波麗圖案",
+   "中村屋紅豆馬卡龍三個，渚薰、明日香、綾波麗圖案",
+   "中村屋红豆马卡龙三个，渚薰、明日香、绫波丽图案",
+   "Nakamuraya an-macaron three pieces with Kaworu, Asuka and Rei designs",
+   "中村屋あんまかろん3個、カヲル・アスカ・レイ柄",
+   "나카무라야 앙마카롱 3개, 카오루·아스카·레이 디자인",
+   "Tres an-macaron Nakamuraya con Kaworu, Asuka y Rei",
+   "Trois an-macaron Nakamuraya aux motifs Kaworu, Asuka et Rei"
+  ],
+  "gal2": [
+   "Caravan Coffee掛耳咖啡包，角色包裝",
+   "Caravan Coffee掛耳咖啡包，角色包裝",
+   "Caravan Coffee挂耳咖啡包，角色包装",
+   "Caravan Coffee drip packs with character packaging",
+   "キャラバンコーヒー ドリップパック、キャラクターパッケージ",
+   "캐러밴 커피 드립백, 캐릭터 패키지",
+   "Paquetes de café de goteo Caravan Coffee con personajes",
+   "Sachets filtre Caravan Coffee aux personnages"
+  ],
+  "gal3": [
+   "Coupy鉛筆12色套裝",
+   "Coupy鉛筆12色套裝",
+   "Coupy铅笔12色套装",
+   "Coupy Pencil 12-colour set",
+   "クーピーペンシル12色セット",
+   "쿠피 펜슬 12색 세트",
+   "Set de 12 colores Coupy Pencil",
+   "Coffret 12 couleurs Coupy Pencil"
+  ],
+  "gal4": [
+   "附襟章Wanage朱古力與六款襟章",
+   "附襟章Wanage朱古力與六款襟章",
+   "附襟章Wanage朱古力与六款襟章",
+   "Wanage chocolate with badge and six badge designs",
+   "缶バッジ付きわなげチョコレートと缶バッジ6種",
+   "캔배지 포함 와나게 초콜릿과 캔배지 6종",
+   "Chocolate Wanage con chapa y seis diseños de chapa",
+   "Chocolat Wanage avec badge et six motifs de badge"
   ]
- }
+ },
+ "related": [
+  "collab:e3"
+ ],
+ "images": [
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b51f204eae1c7fe5f16a2af17f8978a1.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3b1b1083db1b85e275fcc20eefa110ad.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-26c85f22e96d6f55a529a532783c2152.webp",
+   "altKey": "gal3"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ece752389b8392806cb3275d76bd1736.webp",
+   "altKey": "gal4"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 5,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-24"
 }
