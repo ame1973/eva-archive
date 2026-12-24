@@ -77,6 +77,34 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
         ),
       'collab AND filter is the intersection of its sides',
     );
+    /* Collab listing order is newest-first by the card date
+       (publishedAt, else eventPeriod start, undated last) in
+       the shards every filtered view is a subsequence of, and
+       the server-rendered first batch on /collab/ is exactly
+       the head of that same order — never the legacy `order`
+       field, which drifted out of date order (2026-12-25).
+       Tuple: [id, slug, cat, regions, searchIdx, unconfirmed,
+       publishedAt, releaseAt, publishedStatus, eventPeriod]. */
+    const collabSortDates = collabItems.map(
+      (item) => item[6] ?? item[9]?.[0] ?? '',
+    );
+    ok(
+      collabSortDates.every(
+        (date, i) => i === 0 || collabSortDates[i - 1] >= date,
+      ),
+      'collab shard items are newest-first by card date',
+    );
+    const serverCollabIds = [
+      ...read('collab/index.html').matchAll(/data-collab-id="([^"]+)"/g),
+    ].map((m) => m[1]);
+    ok(
+      serverCollabIds.length > 0 &&
+        JSON.stringify(serverCollabIds) ===
+          JSON.stringify(
+            collabItems.slice(0, serverCollabIds.length).map((item) => item[0]),
+          ),
+      'collab server first batch matches shard newest-first order',
+    );
     const searchManifest = JSON.parse(read('data/search/en/manifest.json'));
     const firstShard = JSON.parse(
       read(`data/search/en/${searchManifest.shards[0]}`),

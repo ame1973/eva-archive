@@ -49,7 +49,8 @@ export interface CollabRecord {
   category: CollabCategory;
   /** Older release features remain accessible from their original URLs. */
   gameArchive?: boolean;
-  /** Position within the whole archive (category panels keep it). */
+  /** Legacy archive position; same-date tie-break only, never
+   *  the listing sort (see compareCollabNewestFirst). */
   order: number;
   regions: string[];
   search: string;
@@ -124,6 +125,35 @@ function loadCollab(): CollabRecord[] {
 const collab: CollabRecord[] = loadCollab();
 export default collab;
 const listed = collab.filter((r) => !r.gameArchive);
+
+/** Listing sort date: the published date shown on the card,
+ *  falling back to the event-period start when no source date
+ *  is confirmed; '' (undated) sorts last. Partial dates
+ *  (YYYY / YYYY-MM) sort at the end of their year/month. */
+export function collabSortDate(r: CollabRecord): string {
+  return r.publishedAt ?? r.eventPeriod?.start ?? '';
+}
+
+/** Every collab listing — the interactive /collab/ list (server
+ *  first batch and list shards), the static category pages and
+ *  the year archive — is newest-first by collabSortDate. The
+ *  legacy `order` field is only the same-date tie-break: it is
+ *  an archive position that drifted out of date order as cards
+ *  were added and dates corrected, so it must never be the
+ *  primary sort again (Huan spot-check, 2026-12-25). The shard
+ *  generator (scripts/generate-list-shards.mjs) mirrors this
+ *  comparator; keep the two in sync. */
+export function compareCollabNewestFirst(
+  a: CollabRecord,
+  b: CollabRecord,
+): number {
+  return (
+    collabSortDate(b).localeCompare(collabSortDate(a)) ||
+    a.order - b.order
+  );
+}
+
+const listedByDate = [...listed].sort(compareCollabNewestFirst);
 const gameDirectory = '<p class="chips"><a href="/games/"><span data-i18n="games.directory"></span> ›</a></p>';
 
 
@@ -306,9 +336,11 @@ function collabDetailHtml(r: CollabRecord): string {
 export function collabPageHtml(skeleton: string): string {
   /* Default view is all categories + all regions at the clean
      /collab/ URL (Huan, 2026-12-21): its first batch is
-     server-rendered; category panels load on demand. */
+     server-rendered newest-first, matching the list shards the
+     runtime loads later batches and filtered views from;
+     category panels load on demand. */
   let html = skeleton.replace('<!--COLLAB_CARDS:all-->', () =>
-    listed.slice(0, COLLAB_BATCH).map((r) => collabCardHtml(r)).join(''),
+    listedByDate.slice(0, COLLAB_BATCH).map((r) => collabCardHtml(r)).join(''),
   );
   for (const cat of COLLAB_CATEGORIES) {
     html = html.replace(`<!--COLLAB_CARDS:${cat}-->`, '');
@@ -341,14 +373,11 @@ export function collabCategoryKey(cat: CollabCategory): string {
 }
 
 export function collabCategoryRecords(cat: CollabCategory): CollabRecord[] {
-  /* Newest first (2026-12-24): category landing pages previously
-     opened on the oldest records, weakening the current-year
-     search signal. Undated records sort last. */
-  const dateOf = (r: CollabRecord) =>
-    r.publishedAt ?? r.eventPeriod?.start ?? '';
+  /* Newest first (2026-12-24), same comparator as every other
+     collab listing; undated records sort last. */
   return listed
     .filter((r) => r.category === cat)
-    .sort((a, b) => dateOf(b).localeCompare(dateOf(a)));
+    .sort(compareCollabNewestFirst);
 }
 
 /** Static pages per category at COLLAB_CATEGORY_PER_PAGE each.
@@ -484,7 +513,7 @@ export interface CollabYearGroup {
 }
 
 function collabYearOf(r: CollabRecord): number | null {
-  const raw = r.publishedAt ?? r.eventPeriod?.start ?? '';
+  const raw = collabSortDate(r);
   const year = Number(raw.slice(0, 4));
   return /^\d{4}/.test(raw) && year > 0 ? year : null;
 }
@@ -497,10 +526,6 @@ function collabYearGroupKey(year: number): string {
 export function collabYearKeyOf(r: CollabRecord): string | null {
   const year = collabYearOf(r);
   return year === null ? null : collabYearGroupKey(year);
-}
-
-function collabYearSortKey(r: CollabRecord): string {
-  return r.publishedAt ?? r.eventPeriod?.start ?? '';
 }
 
 export function collabYearGroups(): CollabYearGroup[] {
@@ -528,11 +553,7 @@ export function collabYearGroups(): CollabYearGroup[] {
   }
   const groups = [...byKey.values()];
   for (const group of groups) {
-    group.records.sort(
-      (a, b) =>
-        collabYearSortKey(b).localeCompare(collabYearSortKey(a)) ||
-        a.order - b.order,
-    );
+    group.records.sort(compareCollabNewestFirst);
     group.undated.sort((a, b) => a.order - b.order);
   }
   /* Newest year first, combined early page last. */
@@ -583,7 +604,7 @@ function collabYearDetailsHtml(): string {
 }
 
 function collabYearRowHtml(r: CollabRecord): string {
-  const date = r.publishedAt ?? r.eventPeriod?.start ?? '';
+  const date = collabSortDate(r);
   const time = date
     ? `<time datetime="${esc(date)}">${esc(date)}</time> `
     : '';

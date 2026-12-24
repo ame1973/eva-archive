@@ -140,9 +140,23 @@ function newsItem(r, li) {
 
 /* ---------------- collab ---------------- */
 
-const collab = loadRecords(path.join(root, 'data', 'collab')).filter((r) => !r.gameArchive).sort(
-  (a, b) => a.order - b.order,
-);
+/* Newest-first by the card's published date (event-period start
+   when no source date is confirmed, undated last), legacy
+   `order` only as the same-date tie-break — mirrors
+   compareCollabNewestFirst in lib/collab.ts, which sorts the
+   server-rendered first batch, category pages and year
+   archive. Keep the two comparators in sync: the runtime
+   appends shard batches after the server batch and filtered
+   views are position subsequences of this order, so any drift
+   shows up as dates jumping around on /collab/. */
+const collabSortDate = (r) => r.publishedAt ?? r.eventPeriod?.start ?? '';
+const collab = loadRecords(path.join(root, 'data', 'collab'))
+  .filter((r) => !r.gameArchive)
+  .sort(
+    (a, b) =>
+      collabSortDate(b).localeCompare(collabSortDate(a)) ||
+      a.order - b.order,
+  );
 
 function collabItem(r, li) {
   return [
