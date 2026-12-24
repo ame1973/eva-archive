@@ -3,11 +3,13 @@
  * /<locale>/feed.xml for the six prefixed languages.
  *
  * The main feed carries the latest 100 published items; the archive
- * feed (/feed-archive.xml) carries every detail page (news, codex, impact, collab,
- * scenes, people) in that language, newest news first; items without a
- * publishedAt follow without a pubDate rather than a fabricated
- * one. Generated at build time from the same detail data as the
- * sitemap, so new records appear automatically. Server-only.
+ * feed (/feed-archive.xml) carries the latest 500 published detail
+ * items (news, codex, impact, collab, scenes, people) in that
+ * language, newest first. It was previously uncapped (every detail
+ * page, ~5,900 items per language); the cap keeps the seven archive
+ * feeds from growing the Pages archive by ~10MB. Generated at build
+ * time from the same detail data as the sitemap, so new records
+ * appear automatically. Server-only.
  */
 import { detailItems } from './details';
 import { DEFAULT_LANG, localizedPath, pickLang, type Lang } from './locale';
@@ -54,10 +56,7 @@ export function buildFeed(lang: Lang, archive = false): string {
   const published = items
     .filter((d) => d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt))
     .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''));
-  const unpublished = items.filter(
-    (d) => !d.publishedAt || !/^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt),
-  );
-  const ordered = archive ? [...published, ...unpublished] : published.slice(0, 100);  const home = absoluteUrl(localizedPath('/', lang));
+  const ordered = published.slice(0, archive ? 500 : 100);  const home = absoluteUrl(localizedPath('/', lang));
   const self = absoluteUrl(localizedPath(archive ? '/feed-archive.xml' : '/feed.xml', lang));
   const lastBuild = published[0]?.publishedAt
     ? new Date(published[0].publishedAt + 'T00:00:00Z').toUTCString()
@@ -73,9 +72,9 @@ export function buildFeed(lang: Lang, archive = false): string {
         `      <title>${esc(title)}</title>`,
         `      <link>${esc(url)}</link>`,
       ];
-      /* The archive feed repeats every detail item in every
-         language; guid (a copy of link) and category there cost
-         several MB of dist. The main feed keeps both. */
+      /* The archive feed repeats 500 items in every language;
+         guid (a copy of link) and category there cost dist bytes.
+         The main feed keeps both. */
       if (!archive) {
         lines.push(
           `      <guid isPermaLink="true">${esc(url)}</guid>`,
@@ -86,9 +85,9 @@ export function buildFeed(lang: Lang, archive = false): string {
           `      <pubDate>${new Date(d.publishedAt + 'T00:00:00Z').toUTCString()}</pubDate>`,
         );
       }
-      /* Archive feed: title/link/date only. Repeating every
-         description and image URL in seven languages was most of
-         its ~18MB; the main feed keeps both for the latest 100. */
+      /* Archive feed: title/link/date only. Repeating descriptions
+         and image URLs in seven languages costs dist bytes; the
+         main feed keeps both for the latest 100. */
       if (!archive && desc) {
         lines.push(`      <description>${cdata(desc)}</description>`);
       }
@@ -104,8 +103,8 @@ export function buildFeed(lang: Lang, archive = false): string {
     .join('\n');
 
   /* No indentation: the archive feed repeats the item template
-     for every detail page in every language, so pretty-printing
-     whitespace alone was over a megabyte of dist. */
+     500 times in every language, so pretty-printing whitespace
+     alone would be a noticeable slice of dist. */
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>

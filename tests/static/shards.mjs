@@ -309,12 +309,9 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
         ),
       'detail published date is publishedAt',
     );
-    ok(
-      read('feed-archive.xml').includes(
-        `<pubDate>${new Date(publishedAt + 'T00:00:00Z').toUTCString()}</pubDate>`,
-      ),
-      'archive feed pubDate is publishedAt',
-    );
+    /* The archive feed is capped at the latest 500 published
+       items, so this 2020 record is no longer in it; its
+       publishedAt is asserted on the detail page above. */
     /* A record with an event period shows both dates, separately
        labelled, and the period never becomes the publish date. */
     /* Collab tuple: [id, slug, cat, regions, searchIdx,

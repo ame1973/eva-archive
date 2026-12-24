@@ -36,7 +36,7 @@ collections.
 [English](https://eva.huanxiang.io/) · [繁體中文](https://eva.huanxiang.io/zh-Hant/) · [简体中文](https://eva.huanxiang.io/zh-Hans/) · [日本語](https://eva.huanxiang.io/ja/) · [한국어](https://eva.huanxiang.io/ko/) · [Español](https://eva.huanxiang.io/es/) · [Français](https://eva.huanxiang.io/fr/)
 
 Each language has a [recent updates feed](https://eva.huanxiang.io/feed.xml)
-and a [full archive feed](https://eva.huanxiang.io/feed-archive.xml).
+and an [archive feed](https://eva.huanxiang.io/feed-archive.xml) with the latest 500 items.
 English uses the root URL. The other six languages use a locale prefix,
 as in [`/ja/feed.xml`](https://eva.huanxiang.io/ja/feed.xml).
 

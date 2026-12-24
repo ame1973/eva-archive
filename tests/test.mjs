@@ -480,10 +480,18 @@ for (const f of ['feed.xml', 'zh-Hant/feed.xml', 'ja/feed.xml']) {
     `${f} 100 items`,
   );
 }
-ok(
-  (read('feed-archive.xml').match(/<item>/g) ?? []).length === detailTotal,
-  `archive feed all ${detailTotal} detail items`,
-);
+for (const lang of LANGS) {
+  const archiveFeed = read(prefix(lang) + 'feed-archive.xml');
+  const pubDates = [...archiveFeed.matchAll(/<pubDate>([^<]+)<\/pubDate>/g)].map(
+    (m) => Date.parse(m[1]),
+  );
+  ok(
+    (archiveFeed.match(/<item>/g) ?? []).length === 500 &&
+      pubDates.length === 500 &&
+      pubDates.every((d, i) => i === 0 || pubDates[i - 1] >= d),
+    `${lang} archive feed latest 500 items, newest first`,
+  );
+}
 const sitemapIndex = read('sitemap.xml');
 ok(sitemapIndex.includes('<sitemapindex'), 'sitemap index');
 ok(
