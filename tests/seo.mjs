@@ -58,10 +58,15 @@ export function inspectPage(file, route, lang) {
     const shell = html.match(/<script src=\/shell\/[^>]+ data-view=([^ >]+)/)?.[1];
     assert.equal(shell, back.split('/').at(-2), route + ' navigation');
   }
-  if (/\/news\/\d+\/$/.test(route) || /\/collab\/[^/]+\/\d+\/$/.test(route)) {
+  if (/\/news\/\d+\/$/.test(route) || /\/collab\/(?!year\/)[^/]+\/\d+\/$/.test(route)) {
     assert.equal(page['@type'], 'CollectionPage', route);
     assert.equal(page.url, canonical, route);
     assert(page.description && page.name.includes(' · '), route);
+  }
+  if (/\/collab\/year\/[^/]+\/$/.test(route)) {
+    assert.equal(page['@type'], 'CollectionPage', route);
+    assert.equal(page.url, canonical, route);
+    assert(page.description && /Evangelion|エヴァンゲリオン|에반게리온/.test(page.name), route);
   }
   const image = head.match(/property=og:image content=([^ >]+)/)?.[1];
   assert(image && head.includes('property=og:image:alt '), route);

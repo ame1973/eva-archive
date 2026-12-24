@@ -7,12 +7,15 @@
 import { getPage, pageJsonLdFor, pageMetadata } from '../../lib/pages';
 import news, { NEWS_PAGES, NEWS_PER_PAGE } from '../../lib/news';
 import {
-  COLLAB_BATCH,
+  COLLAB_CATEGORY_PER_PAGE,
   collabCategoryRecords,
   COLLAB_CATEGORY_PAGES,
   collabCategoryKey,
   collabCategoryPageHtml,
   collabCategoryPath,
+  collabYearGroup,
+  collabYearPageHtml,
+  collabYearPath,
   type CollabCategory,
 } from '../../lib/collab';
 import { localizeHtml } from '../../lib/localize';
@@ -371,7 +374,7 @@ export function renderCollabCategoryPage(
   const category = label + (pageNumber > 1 ? ' · ' + pageNumber : '');
   const name = category + ' · ' + base.title.split(/ \| |｜/)[0];
   const records = collabCategoryRecords(cat);
-  const offset = (pageNumber - 1) * COLLAB_BATCH;
+  const offset = (pageNumber - 1) * COLLAB_CATEGORY_PER_PAGE;
   const examples = records.slice(offset, offset + 2).map((item) => pickLang(item.i18n.t, lang));
   const metadata = listingMetadata(base, lang, name, [category, ...examples].join(' · '));
   const pagePath = (n: number) =>
@@ -395,5 +398,51 @@ export function renderCollabCategoryPage(
       pageNumber > 1 ? absoluteUrl(pagePath(pageNumber - 1)) : null,
     nextHref:
       pageNumber < pages ? absoluteUrl(pagePath(pageNumber + 1)) : null,
+  };
+}
+
+/** Static collab year-archive page (/collab/year/<yyyy>/ and the
+ *  combined 2012-and-before page). Self-canonical with hreflang
+ *  to the same year in every language, like category pages.
+ *  Title/H1 carry the core terms per language (co.yearTitle). */
+export function renderCollabYearPage(
+  key: string,
+  lang: Lang,
+): RenderedPage | null {
+  const group = collabYearGroup(key);
+  if (!group) return null;
+  const dict = impactDict as Record<string, string[]>;
+  const name = (
+    group.year === null
+      ? pickLang(dict['co.yearEarlyTitle'], lang)
+      : pickLang(dict['co.yearTitle'], lang).replace(
+          '{year}',
+          String(group.year),
+        )
+  );
+  const count = group.records.length + group.undated.length;
+  const examples = group.records
+    .slice(0, 2)
+    .map((item) => pickLang(item.i18n.t, lang));
+  const description = [
+    pickLang(dict['co.yearDesc'], lang).replace('{count}', String(count)),
+    ...examples,
+  ].join(' · ');
+  const base = pageMetadata('collab', collabYearPath(key), lang);
+  const metadata = listingMetadata(base, lang, name, description);
+  const html = slimHtml(
+    localizeHtml(collabYearPageHtml(key), lang),
+  ).replaceAll('{year}', String(group.year ?? ''));
+  return {
+    runtimeView: 'collab',
+    shellView: 'collab',
+    html,
+    metadata,
+    jsonLd: [listingGraph('collab', lang, metadata)],
+    slim: true,
+    crumbTitle:
+      group.year === null
+        ? pickLang(dict['co.yearEarlyChip'], lang)
+        : String(group.year),
   };
 }

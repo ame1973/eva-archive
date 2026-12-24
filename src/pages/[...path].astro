@@ -16,11 +16,13 @@ import { NEWS_PAGES } from '../../lib/news';
 import {
   COLLAB_CATEGORIES,
   COLLAB_CATEGORY_PAGES,
+  collabYearGroups,
   type CollabCategory,
 } from '../../lib/collab';
 import {
   DETAIL_SECTIONS,
   renderCollabCategoryPage,
+  renderCollabYearPage,
   renderDetail,
   renderNewsPage,
   renderView,
@@ -31,7 +33,8 @@ type RouteProps =
   | { kind: 'view'; lang: Lang; view: string }
   | { kind: 'detail'; lang: Lang; section: DetailSection; id: string }
   | { kind: 'newsPage'; lang: Lang; page: number }
-  | { kind: 'collabPage'; lang: Lang; cat: CollabCategory; page: number };
+  | { kind: 'collabPage'; lang: Lang; cat: CollabCategory; page: number }
+  | { kind: 'collabYear'; lang: Lang; yearKey: string };
 
 export async function getStaticPaths() {
   /* Content Collections validate every news/collab record at build
@@ -107,6 +110,18 @@ export async function getStaticPaths() {
         });
       }
     }
+    /* Static collab year archive (/collab/year/<yyyy>/): the
+       'year' segment shares the /collab/ namespace with detail
+       slugs, so it must never collide either. */
+    if (detailItems('collab').some((item) => item.slug === 'year')) {
+      throw new Error('collab slug collides with year route: year');
+    }
+    for (const group of collabYearGroups()) {
+      paths.push({
+        params: { path: `${prefix}collab/year/${group.key}` },
+        props: { kind: 'collabYear', lang, yearKey: group.key },
+      });
+    }
   }
   return paths;
 }
@@ -117,6 +132,8 @@ if (props.kind === 'view') page = renderView(props.view, props.lang);
 else if (props.kind === 'detail')
   page = renderDetail(props.section, props.id, props.lang);
 else if (props.kind === 'newsPage') page = renderNewsPage(props.page, props.lang);
+else if (props.kind === 'collabYear')
+  page = renderCollabYearPage(props.yearKey, props.lang);
 else page = renderCollabCategoryPage(props.cat, props.page, props.lang);
 if (!page) throw new Error(`No page rendered for ${JSON.stringify(props)}`);
 ---

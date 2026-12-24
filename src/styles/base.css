@@ -1020,6 +1020,13 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 .newsyearlinks a[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:#000}
 .newsyearlinks a.yearempty{opacity:.38}
 .newsyearlinks a.yearempty:hover{border-color:var(--line);color:var(--ink)}
+.collabyearlinks{margin:0 0 12px}
+.yearlist{list-style:none;margin:8px 0 0;padding:0}
+.yearlist li{border-top:1px solid var(--line);padding:7px 2px;line-height:1.55}
+.yearlist time{font-family:var(--mono);font-size:13px;color:var(--mut);white-space:nowrap}
+.yearlist a{color:var(--ink);text-decoration:none}
+.yearlist a:hover{color:var(--acc)}
+.yearlist .regiontag{margin-left:6px;white-space:nowrap}
 .footnav :is(button,a){background:var(--chip);border:1px solid var(--line);color:var(--ink);
   clip-path:var(--cut-sm);min-height:40px;padding:8px 15px;font-size:14px;font-weight:700}
 .footnav :is(button,a):hover{border-color:var(--acc);color:var(--acc)}

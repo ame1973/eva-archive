@@ -39,7 +39,11 @@ export const DETAIL_SECTIONS = [
 export type DetailSection = (typeof DETAIL_SECTIONS)[number];
 
 export const NEWS_PER_PAGE = 30;
+/* Interactive collab list waterfall batch. Static category
+   pagination uses its own depth below; the two never merge —
+   raising the static depth must not slow the list first paint. */
 export const COLLAB_BATCH = 30;
+export const COLLAB_CATEGORY_PER_PAGE = 60;
 
 export const NEWS_LABELS: Record<string, string> = {
   new: 'nw.cNew',

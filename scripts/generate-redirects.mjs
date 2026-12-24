@@ -25,7 +25,13 @@ const slugs = JSON.parse(
   fs.readFileSync(path.join(root, 'data', 'slugs.json'), 'utf8'),
 );
 const merges = JSON.parse(fs.readFileSync(path.join(root, 'data/news-merges.json'), 'utf8'));
-import { LANGS, DEFAULT_LANG, SITE_URL } from '../lib/config.ts';
+import {
+  COLLAB_CATEGORIES,
+  COLLAB_CATEGORY_PER_PAGE,
+  LANGS,
+  DEFAULT_LANG,
+  SITE_URL,
+} from '../lib/config.ts';
 const prefixes = LANGS.map((lang) => lang === DEFAULT_LANG ? '' : lang + '/');
 
 // GitHub Pages serves static files. Give old routes an immediate refresh
@@ -82,6 +88,37 @@ for (const [from, to] of redirects) {
   for (const prefix of prefixes) redirect(prefix + from, '/' + prefix + to);
 }
 console.log('Localized redirect stubs:', redirects.size * prefixes.length);
+
+/* Collab category pagination deepened from 30 to
+   COLLAB_CATEGORY_PER_PAGE per page (2026-12-24): page URLs
+   beyond the new depth were live and sitemapped, so each keeps
+   a canonical stub to the category page 1 instead of 404ing.
+   The old depth is frozen here; as records grow, pages that
+   become real again simply stop being stubbed. */
+const OLD_COLLAB_CATEGORY_PER_PAGE = 30;
+const collabDir = path.join(root, 'data', 'collab');
+const collabByCat = new Map(COLLAB_CATEGORIES.map((cat) => [cat, 0]));
+for (const file of fs.readdirSync(collabDir).filter((f) => f.endsWith('.json'))) {
+  const record = JSON.parse(fs.readFileSync(path.join(collabDir, file), 'utf8'));
+  if (!record.gameArchive && collabByCat.has(record.category)) {
+    collabByCat.set(record.category, collabByCat.get(record.category) + 1);
+  }
+}
+let paginationStubs = 0;
+for (const [cat, count] of collabByCat) {
+  const oldPages = Math.ceil(count / OLD_COLLAB_CATEGORY_PER_PAGE);
+  const newPages = Math.max(1, Math.ceil(count / COLLAB_CATEGORY_PER_PAGE));
+  for (let page = newPages + 1; page <= oldPages; page++) {
+    for (const prefix of prefixes) {
+      redirect(
+        `${prefix}collab/${cat}/${page}/`,
+        `/${prefix}collab/${cat}/`,
+      );
+      paginationStubs++;
+    }
+  }
+}
+console.log('Vanished collab pagination stubs:', paginationStubs);
 
 let skipped = 0;
 

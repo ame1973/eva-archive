@@ -14,6 +14,8 @@ import {
   COLLAB_CATEGORIES,
   COLLAB_CATEGORY_PAGES,
   collabCategoryPath,
+  collabYearGroups,
+  collabYearPath,
 } from '../../../lib/collab';
 
 /**
@@ -90,6 +92,19 @@ function entriesFor(id: string): SitemapEntry[] {
           })),
       ),
     );
+    /* Year-archive pages, lastmod from the year's own records
+       (content dates, never build time). */
+    const collabYearUrls = collabYearGroups().flatMap((group) => {
+      const lastModified = [...group.records, ...group.undated]
+        .map(lastModifiedOf)
+        .filter((date): date is string => !!date)
+        .sort()
+        .at(-1);
+      return LANGS.map((lang) => ({
+        url: absoluteUrl(localizedPath(collabYearPath(group.key), lang)),
+        ...(lastModified ? { lastModified } : {}),
+      }));
+    });
     /* Legal pages: English body, one route per language. */
     const legalUrls = ['/privacy/', '/terms/'].flatMap((path) =>
       LANGS.map((lang) => ({
@@ -99,7 +114,7 @@ function entriesFor(id: string): SitemapEntry[] {
     );
     /* Feeds are not sitemap entries: RSS autodiscovery already
        advertises them, and a feed is not a page to index. */
-    return [...viewUrls, ...newsUrls, ...collabUrls, ...legalUrls];
+    return [...viewUrls, ...newsUrls, ...collabUrls, ...collabYearUrls, ...legalUrls];
   }
   const items =
     id === 'content'

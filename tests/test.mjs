@@ -318,17 +318,43 @@ for (const lang of LANGS) {
   const reachable = new Set();
   let categoryPages = 0;
   for (const cat of cats) {
-    const pages = Math.ceil(byCat[cat].length / 30);
+    const pages = Math.ceil(byCat[cat].length / 60);
     for (let n = 1; n <= pages; n++) {
       const rel = n <= 1 ? `collab/${cat}/index.html` : `collab/${cat}/${n}/index.html`;
       ok(exists(rel), `collab category page ${rel}`);
       categoryPages++;
       const html = read(rel);
       for (const m of html.matchAll(/href="\/collab\/([^"/]+)\/"/g)) {
-        if (!cats.includes(m[1])) reachable.add(m[1]);
+        if (!cats.includes(m[1]) && m[1] !== 'year') reachable.add(m[1]);
       }
       ok((html.match(/<h1[\s>]/g) ?? []).length === 1, `${rel} exactly one h1`);
+      ok(
+        (html.match(/data-collab-id=/g) ?? []).length <= 60,
+        `${rel} at most 60 cards`,
+      );
     }
+    /* Page URLs vanished by the 30 -> 60 deepening keep stubs. */
+    const oldPages = Math.ceil(byCat[cat].length / 30);
+    for (let n = pages + 1; n <= oldPages; n++) {
+      for (const lang of LANGS) {
+        const rel = `${prefix(lang)}collab/${cat}/${n}/index.html`;
+        const stub = exists(rel) ? read(rel) : '';
+        ok(
+          stub.includes(`url=/${prefix(lang)}collab/${cat}/`) &&
+            stub.includes('noindex'),
+          `vanished pagination stub ${rel}`,
+        );
+      }
+    }
+    const intro = read(`zh-Hant/collab/${cat}/index.html`);
+    ok(
+      /<p class="lead"><span>[^<]{10,}<\/span><\/p>/.test(intro),
+      `${cat} category page carries a scope intro`,
+    );
+    ok(
+      intro.includes('href="/zh-Hant/collab/year/'),
+      `${cat} category page links the year archive`,
+    );
   }
   const expected = new Set(
     listedCollabs.map(({ id }) => slugs.collab[id] ?? id),
@@ -356,6 +382,72 @@ for (const lang of LANGS) {
     const hrefs = [...related.matchAll(/href="[^"]+"/g)];
     ok(hrefs.length >= 5, `${lang} collab detail server-renders >=5 related links (${hrefs.length})`);
   }
+}
+
+/* ---- collab year archive ---- */
+{
+  const cats = ['brands', 'fashion', 'games', 'travel', 'products', 'events'];
+  const yearOf = (r) => {
+    const raw = r.publishedAt ?? r.eventPeriod?.start ?? '';
+    return /^\d{4}/.test(raw) ? Number(raw.slice(0, 4)) : null;
+  };
+  const keys = new Set(['2012-and-before']);
+  for (const r of listedCollabs) {
+    const y = yearOf(r);
+    if (y !== null && y > 2012) keys.add(String(y));
+  }
+  const seen = new Map();
+  for (const key of keys) {
+    for (const lang of LANGS) {
+      const rel = `${prefix(lang)}collab/year/${key}/index.html`;
+      ok(exists(rel), `collab year page ${rel}`);
+    }
+    const html = read(`collab/year/${key}/index.html`);
+    ok((html.match(/<h1[\s>]/g) ?? []).length === 1, `year ${key} exactly one h1`);
+    for (const m of html.matchAll(/href="\/collab\/([^"/]+)\/"/g)) {
+      if (cats.includes(m[1]) || m[1] === 'year') continue;
+      seen.set(m[1], (seen.get(m[1]) ?? 0) + 1);
+    }
+  }
+  const expected = new Set(
+    listedCollabs.map(({ id }) => slugs.collab[id] ?? id),
+  );
+  ok(
+    seen.size === expected.size &&
+      [...expected].every((slug) => seen.get(slug) === 1),
+    `every listed collab record on exactly one year page (${seen.size}/${expected.size}, ${keys.size} year pages x ${LANGS.length} languages)`,
+  );
+  const zhYear = read('zh-Hant/collab/year/2026/index.html');
+  ok(
+    zhYear.includes('2026 年 Evangelion 福音戰士聯動記錄'),
+    'zh-Hant year page title/H1 carries core terms',
+  );
+  ok(
+    zhYear.includes('rel="canonical"') &&
+      zhYear.includes('https://eva.huanxiang.io/zh-Hant/collab/year/2026/'),
+    'year page self-canonical',
+  );
+  const viewsSitemap = read('sitemap/views.xml');
+  ok(
+    viewsSitemap.includes('https://eva.huanxiang.io/zh-Hant/collab/year/2026/'),
+    'sitemap lists collab year page',
+  );
+  ok(
+    /collab\/year\/2026\/<\/loc><lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(viewsSitemap),
+    'sitemap year page carries content-date lastmod',
+  );
+  const collabHome = read('zh-Hant/collab/index.html');
+  ok(
+    collabHome.includes('href="/zh-Hant/collab/year/2026/"'),
+    'collab list links the year archive',
+  );
+  /* A dated detail page links its date year to the year page. */
+  const dated = listedCollabs.find((r) => (r.publishedAt ?? '').startsWith('2026'));
+  const detailPage = read(`zh-Hant/collab/${slugs.collab[dated.id] ?? dated.id}/index.html`);
+  ok(
+    detailPage.includes('href="/zh-Hant/collab/year/2026/"'),
+    'collab detail date year links the year archive',
+  );
 }
 
 /* ---- no fan-club branding on view pages ---- */
@@ -404,11 +496,20 @@ const collabCatPages = (() => {
   for (const r of listedCollabs) {
     byCat[r.category] = (byCat[r.category] ?? 0) + 1;
   }
-  return Object.values(byCat).reduce((sum, n) => sum + Math.ceil(n / 30), 0);
+  return Object.values(byCat).reduce((sum, n) => sum + Math.ceil(n / 60), 0);
+})();
+const collabYearPages = (() => {
+  const keys = new Set(['2012-and-before']);
+  for (const r of listedCollabs) {
+    const raw = r.publishedAt ?? r.eventPeriod?.start ?? '';
+    const y = /^\d{4}/.test(raw) ? Number(raw.slice(0, 4)) : null;
+    if (y !== null && y > 2012) keys.add(String(y));
+  }
+  return keys.size;
 })();
 ok(
   (viewsShard.match(/<url>/g) ?? []).length ===
-    (VIEWS.length - 2 + NEWS_PAGES - 1 + collabCatPages) * LANGS.length +
+    (VIEWS.length - 2 + NEWS_PAGES - 1 + collabCatPages + collabYearPages) * LANGS.length +
       2 * LANGS.length /* /privacy/ and /terms/ per language */,
   'sitemap views shard url count including canonical news and collab pages',
 );
