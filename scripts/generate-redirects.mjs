@@ -4,13 +4,17 @@
  * /s/<code>?l=<lang> -> detail URL, one stub per record with the
  * language chosen by script at runtime. GitHub Pages is static
  * hosting with no server redirects, so each short link needs a
- * physical stub file (~0.5KB, canonical + noindex + refresh).
+ * physical stub file (canonical + noindex + refresh). The
+ * language-choosing redirect logic is one shared, content-hashed
+ * JS file under /s/ referenced by every stub, instead of ~700
+ * bytes of identical inline script repeated thousands of times.
  * Also preserve published raw IDs and merged records. Legacy /yue/
  * paths are redirected at the Cloudflare edge, not by stubs.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import { detailRecordIds } from './detail-records.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
@@ -122,6 +126,34 @@ console.log('Vanished collab pagination stubs:', paginationStubs);
 
 let skipped = 0;
 
+/* Shared short-link redirect script. Classic (parser-blocking)
+   external script: it runs before the meta refresh below it is
+   parsed, so the language-aware replace wins; if the script
+   fails to load, the refresh still lands on the English target.
+   The target is read from the stub's canonical link, so one file
+   serves every code. Content-hashed name: a logic change gets a
+   new URL, never a stale cached copy. */
+const SHORTLINK_JS =
+  '(function(){' +
+  'var c=document.querySelector(\'link[rel="canonical"]\');if(!c)return;' +
+  'var u=new URL(c.href);var target=u.pathname+u.hash;' +
+  'var m={t:"zh-Hant",y:"zh-Hant",s:"zh-Hans",e:"",j:"ja",k:"ko",es:"es",fr:"fr"};' +
+  'var l=new URLSearchParams(location.search).get("l");var p;' +
+  /* An explicit ?l= wins and is remembered — otherwise the
+     landing page's preference init would bounce ?l=e (English,
+     unprefixed) back to the stored language. */
+  'if(l!==null&&Object.prototype.hasOwnProperty.call(m,l)){p=m[l];' +
+  'try{localStorage.setItem("eva-lang",p||"en")}catch(e){}}' +
+  'else{var v=null;try{v=localStorage.getItem("eva-lang")}catch(e){}' +
+  'p=v==="yue"?"zh-Hant":v&&v!=="en"&&Object.values(m).includes(v)?v:""}' +
+  'location.replace((p?"/"+p:"")+target)})();\n';
+const shortlinkJsName =
+  'redirect.' +
+  createHash('sha256').update(SHORTLINK_JS).digest('hex').slice(0, 12) +
+  '.js';
+fs.mkdirSync(path.join(outDir, 's'), { recursive: true });
+fs.writeFileSync(path.join(outDir, 's', shortlinkJsName), SHORTLINK_JS);
+
 const shortlinks = JSON.parse(
   fs.readFileSync(path.join(root, 'data', 'shortlinks.json'), 'utf8'),
 );
@@ -143,16 +175,7 @@ for (const [code, key] of Object.entries(shortlinks.codes ?? {})) {
     '<!DOCTYPE html><html><head><title>EVA Archive</title>' +
     '<meta name=robots content="noindex,follow">' +
     `<link rel=canonical href="${SITE_URL}${targetPath}">` +
-    '<script>(function(){var m={t:"zh-Hant",y:"zh-Hant",s:"zh-Hans",e:"",j:"ja",k:"ko",es:"es",fr:"fr"};' +
-    'var l=new URLSearchParams(location.search).get("l");var p;' +
-    /* An explicit ?l= wins and is remembered — otherwise the
-       landing page's preference init would bounce ?l=e (English,
-       unprefixed) back to the stored language. */
-    'if(l!==null&&Object.prototype.hasOwnProperty.call(m,l)){p=m[l];' +
-    'try{localStorage.setItem("eva-lang",p||"en")}catch(e){}}' +
-    'else{var v=null;try{v=localStorage.getItem("eva-lang")}catch(e){}' +
-    'p=v==="yue"?"zh-Hant":v&&v!=="en"&&Object.values(m).includes(v)?v:""}' +
-    `location.replace((p?"/"+p:"")+"${targetPath}")})()</script>` +
+    `<script src="/s/${shortlinkJsName}"></script>` +
     `<meta http-equiv=refresh content="0;url=${targetPath}">` +
     `</head><body><a href="${targetPath}">EVA Archive</a></body></html>\n`);
   shortWritten += 1;

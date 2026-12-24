@@ -14,6 +14,7 @@ import { checkAssets } from './static/assets.mjs';
 import { checkShards } from './static/shards.mjs';
 import path from 'node:path';
 import assert from 'node:assert';
+import vm from 'node:vm';
 import sharp from 'sharp';
 import { inspectPage, verifyPages } from './seo.mjs';
 import { detailRecordIds } from '../scripts/detail-records.mjs';
@@ -279,6 +280,77 @@ for (const lang of LANGS) {
     }
   }
   ok(missing === 0, `every detail record has a short-link stub (${total} records)`);
+
+  /* Stubs share one external redirect script instead of inlining
+     the language logic thousands of times. */
+  const sharedJs = fs
+    .readdirSync(path.join(D, 's'))
+    .filter((f) => /^redirect\.[a-f0-9]+\.js$/.test(f));
+  ok(sharedJs.length === 1, 'exactly one shared short-link redirect script');
+  const scriptTag = `<script src="/s/${sharedJs[0]}"></script>`;
+  let badStub = 0;
+  let stubCount = 0;
+  for (const entry of fs.readdirSync(path.join(D, 's'), { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    stubCount++;
+    const stub = fs.readFileSync(path.join(D, 's', entry.name, 'index.html'), 'utf8');
+    if (
+      !stub.includes(scriptTag) ||
+      stub.includes('URLSearchParams') ||
+      !stub.includes('noindex') ||
+      !stub.includes('rel=canonical') ||
+      !stub.includes('http-equiv=refresh')
+    ) badStub++;
+  }
+  ok(
+    badStub === 0 && stubCount >= total,
+    `all ${stubCount} short-link stubs use the shared script, none inline it`,
+  );
+
+  /* Run the shared script against mocked browser globals for
+     every ?l= value plus the stored-preference paths. */
+  const js = fs.readFileSync(path.join(D, 's', sharedJs[0]), 'utf8');
+  const runStub = (search, stored) => {
+    let replaced = null;
+    const store = new Map(stored ? [['eva-lang', stored]] : []);
+    vm.runInNewContext(js, {
+      document: {
+        querySelector: () => ({
+          href: 'https://eva.huanxiang.io/news/example-slug/',
+        }),
+      },
+      location: { search, replace: (url) => { replaced = url; } },
+      localStorage: {
+        getItem: (k) => store.get(k) ?? null,
+        setItem: (k, v) => store.set(k, v),
+      },
+      URL,
+      URLSearchParams,
+    });
+    return { replaced, stored: store.get('eva-lang') ?? null };
+  };
+  const cases = [
+    ['?l=t', null, '/zh-Hant/news/example-slug/', 'zh-Hant'],
+    ['?l=y', null, '/zh-Hant/news/example-slug/', 'zh-Hant'],
+    ['?l=s', null, '/zh-Hans/news/example-slug/', 'zh-Hans'],
+    ['?l=e', 'ja', '/news/example-slug/', 'en'],
+    ['?l=j', null, '/ja/news/example-slug/', 'ja'],
+    ['?l=k', null, '/ko/news/example-slug/', 'ko'],
+    ['?l=es', null, '/es/news/example-slug/', 'es'],
+    ['?l=fr', null, '/fr/news/example-slug/', 'fr'],
+    ['', 'ko', '/ko/news/example-slug/', 'ko'],
+    ['', 'yue', '/zh-Hant/news/example-slug/', 'yue'],
+    ['', 'en', '/news/example-slug/', 'en'],
+    ['', null, '/news/example-slug/', null],
+    ['?l=xx', 'fr', '/fr/news/example-slug/', 'fr'],
+  ];
+  for (const [search, stored, wantUrl, wantStored] of cases) {
+    const got = runStub(search, stored);
+    ok(
+      got.replaced === wantUrl && got.stored === wantStored,
+      `short-link redirect ${search || '(no param)'} stored=${stored} -> ${wantUrl}`,
+    );
+  }
 }
 
 /* ---- slug completeness + raw-id redirect stubs ----
