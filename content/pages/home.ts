@@ -15,13 +15,13 @@ const guides = [
   ['story', '3', '/assets/images/img-9ca8b77a6f.webp'],
   ['episodes', '26', 'https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-71a2f7438f3c22d4082f3e197ca69b13.webp'],
   ['codex', '80', 'https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8672addee24c06a7e9704cd6da97424a.webp'],
-  ['scenes', '100', '/assets/images/img-609b46ad4d.webp'],
+  ['scenes', '100', 'https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-97c84f8d4085047e1fd0455ef9cd6f58.webp'],
 ];
 
 const pilots = [
   ['shinji', 'https://adam.cdn.huanxiang.io/eva/v1/1600/img-0889331e5bd3e07637360109bca887b3.webp'],
   ['rei', 'https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-24216dc31a67404707fd6aeeb20f331b.webp'],
-  ['asuka', '/assets/images/img-6711c21603.webp'],
+  ['asuka', 'https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2608d0e62944bc66fe5dbbcd7a42c4e0.webp'],
   ['kaworu', 'https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3fec9a061ddc122b1ad0645e497733e1.webp'],
 ];
 
