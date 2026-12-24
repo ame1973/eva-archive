@@ -80,18 +80,103 @@ export async function checkQuizAndGuides({ page, goto, ok }) {
   ok(true, 'relationship graph renders nodes');
 
   /* ---- pilgrimage map ---- */
+  /* The interactive map must actually load: canvas + 9 markers +
+     static fallback hidden. Accepting the fallback here once hid
+     a missing MapLibre worker asset (404) behind a green test.
+     The tile style is stubbed locally so the run stays hermetic;
+     the worker, JS and CSS under test are the real dist assets. */
+  const badResponses = [];
+  const workerResponses = [];
+  const onResponse = (res) => {
+    if (res.status() >= 400) badResponses.push(res.status() + ' ' + res.url());
+    if (res.url().includes('maplibre-gl-worker')) {
+      workerResponses.push(res.status() + ' ' + res.url());
+    }
+  };
+  page.on('response', onResponse);
+  await page.route('https://basemaps.cartocdn.com/**', (route) =>
+    route.fulfill({
+      contentType: 'application/json',
+      body: JSON.stringify({
+        version: 8,
+        sources: {},
+        layers: [
+          {
+            id: 'bg',
+            type: 'background',
+            paint: { 'background-color': '#07131c' },
+          },
+        ],
+      }),
+    }),
+  );
   await goto('/pilgrimage/');
-  await page.waitForTimeout(2500);
-  const mapState = await page.evaluate(() => ({
-    canvas: !!document.querySelector('#pilMap canvas'),
-    fallback: !!document.querySelector('#pilMapStatic'),
-    css: [...document.querySelectorAll('link[rel="stylesheet"]')].some((l) =>
-      l.href.includes('pilgrimage-map'),
-    ),
-  }));
+  await page.waitForFunction(
+    () =>
+      !!document.querySelector('#pilMap canvas') &&
+      document.querySelectorAll('#pilMap .pilpin').length === 9 &&
+      document.getElementById('pilMapStatic')?.style.display === 'none',
+    null,
+    { timeout: 20000 },
+  );
+  const mapState = await page.evaluate(() => {
+    const top = (el) => el.getBoundingClientRect().top + window.scrollY;
+    const cards = [...document.querySelectorAll('.pilcard')];
+    return {
+      canvas: !!document.querySelector('#pilMap canvas'),
+      markers: document.querySelectorAll('#pilMap .pilpin').length,
+      staticHidden:
+        document.getElementById('pilMapStatic')?.style.display === 'none',
+      staticSrc: document.getElementById('pilMapStatic')?.getAttribute('src'),
+      css: [...document.querySelectorAll('link[rel="stylesheet"]')].some((l) =>
+        l.href.includes('maplibre-gl'),
+      ),
+      legendRows: document.querySelectorAll('#pilLegend .pilrow').length,
+      tabBar: !!document.querySelector('#view-pilgrimage .pilseg'),
+      spotsHidden: document.getElementById('pil-spots')?.hidden,
+      cards: cards.length,
+      cardsVisible: cards.filter((c) => c.checkVisibility()).length,
+      orderOk:
+        top(document.getElementById('pil-c9')) <
+          top(document.getElementById('pil-spots')) &&
+        top(document.getElementById('pil-spots')) <
+          top(document.getElementById('pil-c10')),
+      shanghaiHref: document.querySelector('#pil-c13 .pildir a')?.href,
+    };
+  });
+  await page.unroute('https://basemaps.cartocdn.com/**');
+  page.removeListener('response', onResponse);
   ok(mapState.css, 'pilgrimage loads MapLibre CSS');
+  ok(mapState.canvas, 'pilgrimage interactive map canvas renders');
+  ok(mapState.markers === 9, 'pilgrimage map shows 9 scene markers only');
+  ok(mapState.staticHidden, 'pilgrimage static fallback hidden after load');
   ok(
-    mapState.canvas || mapState.fallback,
-    `pilgrimage map canvas or static fallback (canvas=${mapState.canvas})`,
+    (mapState.staticSrc ?? '').includes('pilgrimage-map-9'),
+    'pilgrimage static fallback is the 9-point map',
+  );
+  ok(
+    workerResponses.length > 0 &&
+      workerResponses.every((r) => r.startsWith('200 ')),
+    'MapLibre worker asset loads (' + workerResponses.join(', ') + ')',
+  );
+  ok(
+    badResponses.length === 0,
+    'pilgrimage has no >=400 responses (' + badResponses.join(', ') + ')',
+  );
+  ok(mapState.legendRows === 9, 'pilgrimage legend lists 9 scene rows');
+  ok(!mapState.tabBar, 'pilgrimage has no section tab bar');
+  ok(mapState.spotsHidden === false, 'pilgrimage second section not hidden');
+  ok(
+    mapState.cards === 13 && mapState.cardsVisible === 13,
+    'pilgrimage all 13 cards visible',
+  );
+  ok(
+    mapState.orderOk,
+    'pilgrimage second section directly follows the first',
+  );
+  ok(
+    mapState.shanghaiHref ===
+      'https://www.google.com/maps/dir/?api=1&destination=31.290806,121.441735',
+    'Shanghai card directions link uses the exact coordinates',
   );
 }

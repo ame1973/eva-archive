@@ -586,11 +586,9 @@ export async function initPageRuntime(
     let disposeMap: (() => void) | null = null;
     let cancelled = false;
     const jumpToCard = (row: HTMLElement) => {
-      const seg = row.getAttribute('data-pil-seg');
       const card = document.getElementById(
         row.getAttribute('data-pil-card') || '',
       );
-      if (seg) activateSub(seg);
       if (card) {
         setTimeout(() => {
           card.scrollIntoView({ block: 'center' });

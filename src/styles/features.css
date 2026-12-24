@@ -178,9 +178,6 @@ html[lang="en"] nav.mainnav .row :is(button,a){font-size:calc((11.5px)*var(--fsc
 @media(max-width:640px){
 nav.mainnav .subrow :is(button,a){font-size:calc((12px)*var(--fscale,1))}
 }
-@media(max-width:560px){
-.pilseg button{font-size:calc((13.5px)*var(--fscale,1))}
-}
 .pilnum{font-size:calc((14px)*var(--fscale,1))}
 .pilattr{font-size:calc((12px)*var(--fscale,1))}
 .piljump{font-size:calc((13px)*var(--fscale,1))}

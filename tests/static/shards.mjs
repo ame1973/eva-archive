@@ -123,6 +123,48 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
       pilgrimageCss.some((css) => css.includes('.maplibregl-canvas')),
       'pilgrimage keeps MapLibre CSS',
     );
+    /* MapLibre 6 worker must be emitted as a real dist asset and
+       wired via setWorkerUrl; without it the worker request 404s
+       and the map silently falls back to the static image. */
+    const workerAsset = chunks.find((f) => /maplibre-gl-worker.*\.mjs$/.test(f));
+    ok(
+      !!workerAsset &&
+        fs.statSync(path.join(D, '_astro', workerAsset)).size > 100000,
+      'dist contains MapLibre worker asset ' + (workerAsset ?? '(missing)'),
+    );
+    ok(
+      jsAll.includes(workerAsset ?? '\0'),
+      'pilgrimage JS references the emitted worker asset',
+    );
+    /* Scene locations only on the map (9 legend rows), no tab bar,
+       both card sections rendered visible in order. */
+    ok(!pilgrimage.includes('pilseg'), 'pilgrimage has no section tab bar');
+    ok(
+      (pilgrimage.match(/class="?pilrow[\s">]/g) ?? []).length === 9,
+      'pilgrimage legend lists the 9 scene locations only',
+    );
+    ok(
+      pilgrimage.includes('pilgrimage-map-9.svg') &&
+        !pilgrimage.includes('pilgrimage-map-13.svg'),
+      'pilgrimage static fallback is the 9-point map',
+    );
+    ok(
+      !/id="?pil-spots"?[^>]*\bhidden\b/.test(pilgrimage),
+      'pilgrimage themed-attractions section is not hidden',
+    );
+    ok(
+      (pilgrimage.match(/pilcard/g) ?? []).length >= 13,
+      'pilgrimage renders all 13 cards',
+    );
+    ok(
+      pilgrimage.includes(
+        'https://www.google.com/maps/dir/?api=1&amp;destination=31.290806,121.441735',
+      ) ||
+        pilgrimage.includes(
+          'https://www.google.com/maps/dir/?api=1&destination=31.290806,121.441735',
+        ),
+      'Shanghai card directions link uses the exact coordinates',
+    );
     ok(!home.includes('pilgrimage-map'), 'home has no MapLibre CSS/JS');
     const sw = read('sw.js');
     ok(/VERSION = '[a-f0-9]{12}'/.test(sw), 'service worker build identity');

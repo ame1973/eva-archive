@@ -5,10 +5,9 @@
  * Uses playwright-core with a locally installed Chromium
  * (CHROME_PATH, or the Playwright browser cache). External
  * requests (fonts, beacon, map tiles) are aborted so the run is
- * hermetic; the pilgrimage map therefore exercises its static
- * fallback unless tiles happen to be reachable — the canvas check
- * accepts either the MapLibre canvas or the fallback image, but
- * requires the MapLibre CSS/JS to have loaded only there.
+ * hermetic; the pilgrimage check stubs the tile style locally and
+ * requires the real MapLibre canvas, markers and worker asset to
+ * load — the static fallback is never accepted as a pass.
  *
  * Screenshots: `node tests/interactive.mjs --screenshots <dir>`
  * captures desktop + mobile home/news/collab/quiz/pilgrimage.
@@ -30,6 +29,7 @@ const ROOT = path.resolve('dist');
 const MIME = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript',
+  '.mjs': 'text/javascript',
   '.css': 'text/css',
   '.json': 'application/json',
   '.xml': 'application/xml',

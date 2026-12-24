@@ -7,6 +7,16 @@
  * highlights + scrolls to the legend row, "view card" jump button,
  * and the static map image + legend list stay as the fallback when
  * WebGL / style / tiles fail to load.
+ *
+ * Only the scene locations (1-9, cat "scene") are marked on the
+ * map; the themed attractions / event venues (10-13) are listed
+ * as cards below the map, not pinned.
+ *
+ * MapLibre 6 loads its worker from a URL derived from the module
+ * URL unless setWorkerUrl() is called; the bundler does not emit
+ * that file on its own, so the worker must be imported with ?url
+ * and handed over explicitly, otherwise the worker request 404s
+ * and the map never loads.
  */
 import {
   FullscreenControl,
@@ -14,7 +24,9 @@ import {
   Map as MapLibreMap,
   Marker,
   NavigationControl,
+  setWorkerUrl,
 } from 'maplibre-gl';
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 /* MapLibre CSS is linked from BaseLayout (pilgrimage view only);
    importing it here orphaned the stylesheet under astro 7.5.3. */
 import placesData from '../data/pilgrimage-places.json';
@@ -35,7 +47,9 @@ const STYLE_URL =
 export function mountPilgrimageMap(
   jumpToCard: (row: HTMLElement) => void,
 ): () => void {
-  const places = placesData as PilgrimagePlace[];
+  const places = (placesData as PilgrimagePlace[]).filter(
+    (p) => p.cat === 'scene',
+  );
   const mapEl = document.getElementById('pilMap');
   const staticImg = document.getElementById('pilMapStatic');
   const rows = Array.from(
@@ -123,8 +137,14 @@ export function mountPilgrimageMap(
   }
 
   let loadTimer: ReturnType<typeof setTimeout> | undefined;
-  const fail = () => {
+  const fail = (reason?: unknown) => {
     if (disposed || mounted) return;
+    /* Never fail silently: a broken worker/style must be visible
+       in the console, not just as a static image. */
+    console.warn(
+      '[pilgrimage-map] interactive map unavailable, showing static fallback',
+      reason ?? '',
+    );
     if (loadTimer) clearTimeout(loadTimer);
     try {
       map?.remove();
@@ -136,6 +156,7 @@ export function mountPilgrimageMap(
   };
 
   try {
+    setWorkerUrl(workerUrl);
     const bounds = new LngLatBounds();
     places.forEach((p) => bounds.extend([p.lng, p.lat]));
     map = new MapLibreMap({
@@ -161,7 +182,7 @@ export function mountPilgrimageMap(
         place.label;
       el.setAttribute('aria-label', `${index + 1}. ${rowName}`);
       const pin = document.createElement('span');
-      pin.className = place.cat === 'spot' ? 'pin pin--spot' : 'pin';
+      pin.className = 'pin';
       const num = document.createElement('span');
       num.textContent = String(index + 1);
       pin.appendChild(num);
@@ -179,13 +200,16 @@ export function mountPilgrimageMap(
       if (staticImg) (staticImg as HTMLElement).style.display = 'none';
     });
     map.on('error', (e) => {
-      /* Only a style/source failure before first load is fatal;
-         individual tile errors keep the interactive map. */
-      if (!mounted && e.error) fail();
+      /* Fatal only before first load and only for style/worker
+         level failures. Source/tile errors carry a sourceId and
+         must not kill the map: one failed tile is not a failed
+         map, and the load event still fires without it. */
+      const sourceId = (e as { sourceId?: string }).sourceId;
+      if (!mounted && e.error && !sourceId) fail(e.error);
     });
-    loadTimer = setTimeout(fail, 15000);
-  } catch {
-    fail();
+    loadTimer = setTimeout(() => fail('load timeout'), 15000);
+  } catch (err) {
+    fail(err);
   }
 
   return () => {
