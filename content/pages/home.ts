@@ -20,7 +20,7 @@ const guides = [
 
 const pilots = [
   ['shinji', 'https://adam.cdn.huanxiang.io/eva/v1/1600/img-0889331e5bd3e07637360109bca887b3.webp'],
-  ['rei', '/assets/images/img-35b62cb4ea.webp'],
+  ['rei', 'https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-24216dc31a67404707fd6aeeb20f331b.webp'],
   ['asuka', '/assets/images/img-6711c21603.webp'],
   ['kaworu', 'https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3fec9a061ddc122b1ad0645e497733e1.webp'],
 ];

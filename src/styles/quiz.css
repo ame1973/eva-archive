@@ -148,7 +148,7 @@
   padding: 24px 30px;
   background:
     linear-gradient(90deg, #090909 10%, rgba(7, 7, 7, 0.92) 36%, rgba(7, 7, 7, 0.08) 80%),
-    url('/assets/images/img-46728767b9.webp') right 42% / 66% auto no-repeat,
+    url('https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-539e00a8923a82524c4614579fa8669e.webp') right 42% / 66% auto no-repeat,
     #080808;
   border: 1px solid var(--acc-dim);
   clip-path: var(--cut);
@@ -956,6 +956,6 @@
   }
   .q-daily {
     background-image:
-      linear-gradient(90deg, #090909ef, #09090980), url('/assets/images/img-46728767b9.webp');
+      linear-gradient(90deg, #090909ef, #09090980), url('https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-539e00a8923a82524c4614579fa8669e.webp');
   }
 }
