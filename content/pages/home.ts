@@ -13,21 +13,21 @@ const shortcuts = [
 
 const guides = [
   ['story', '3', '/assets/images/img-9ca8b77a6f.webp'],
-  ['episodes', '26', '/assets/images/img-16ac99a1e6.webp'],
-  ['codex', '80', '/assets/images/img-1f3325c2c2.webp'],
+  ['episodes', '26', 'https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-71a2f7438f3c22d4082f3e197ca69b13.webp'],
+  ['codex', '80', 'https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8672addee24c06a7e9704cd6da97424a.webp'],
   ['scenes', '100', '/assets/images/img-609b46ad4d.webp'],
 ];
 
 const pilots = [
-  ['shinji', '/assets/images/img-0889331e5b.webp'],
+  ['shinji', 'https://adam.cdn.huanxiang.io/eva/v1/1600/img-0889331e5bd3e07637360109bca887b3.webp'],
   ['rei', '/assets/images/img-35b62cb4ea.webp'],
   ['asuka', '/assets/images/img-6711c21603.webp'],
-  ['kaworu', '/assets/images/img-03514529e6.webp'],
+  ['kaworu', 'https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3fec9a061ddc122b1ad0645e497733e1.webp'],
 ];
 
 const versions = [
-  ['Tv', '/assets/images/img-19dfd27ecc.webp', 'home.vTvAlt'],
-  ['Re', '/assets/images/img-05ded458ff.webp', 'home.vReAlt'],
+  ['Tv', 'https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-47d8a7d9cc48d2caf2800a57f0b6a6a1.webp', 'home.vTvAlt'],
+  ['Re', 'https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-441e1f55b4689c424bad1134312d6db2.webp', 'home.vReAlt'],
   ['Loop', 'https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5bf91582569e3ec4d334a262e88abae1.webp', 'imgalt.p083'],
 ];
 
