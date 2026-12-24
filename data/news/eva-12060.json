@@ -1,83 +1,159 @@
 {
- "id": "eva-12060",
- "publishedAt": "2021-01-12",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/12060",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-01-12"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "HMV 福音戰士活動 1 月 15 日起舉行，購物贈優惠券及明信片 HMV Evangelion Campaign from 15 January with Coupons and Postcards HMVエヴァンゲリオンキャンペーン、1月15日より開催|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/12060",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 1 月 12 日",
-   "2021 年 1 月 12 日",
-   "2021 年 1 月 12 日",
-   "12 Jan 2021",
-   "2021年1月12日",
-   "2021년 1월 12일",
-   "12 ene 2021",
-   "12 janv. 2021"
+  "id": "eva-12060",
+  "publishedAt": "2021-01-12",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-01-15",
+    "end": "2021-02-14"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/12060",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-01-12"
+    }
   ],
-  "t": [
-   "HMV 福音戰士活動 1 月 15 日起舉行，購物贈優惠券及明信片",
-   "HMV 福音戰士活動 1 月 15 日起舉行，購物贈優惠券及明信片",
-   "HMV 福音战士活动 1 月 15 日起举行，购物赠优惠券及明信片",
-   "HMV Evangelion Campaign from 15 January with Coupons and Postcards",
-   "HMVエヴァンゲリオンキャンペーン、1月15日より開催",
-   "HMV 에반게리온 캠페인 1월 15일부터 개최",
-   "Campaña Evangelion de HMV desde el 15 de enero con cupones y postales",
-   "Campagne Evangelion HMV dès le 15 janvier, coupons et cartes postales"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "全國 HMV 門市 1 月 15 日起舉行福音戰士活動，店內購物可獲優惠券或明信片，出示電影票尾可獲貼紙。",
-   "全國 HMV 門市 1 月 15 日起舉行福音戰士活動，店內購物可獲優惠券或明信片，出示電影票尾可獲貼紙。",
-   "全国 HMV 门市 1 月 15 日起举行福音战士活动，店内购物可获优惠券或明信片，出示电影票尾可获贴纸。",
-   "HMV stores nationwide launched an Evangelion campaign on 15 January, offering coupons or postcards with in-store purchases and a sticker for showing a film ticket stub.",
-   "全国のHMV店舗で1月15日より「HMVエヴァンゲリオンキャンペーン」が開催され、店内商品購入でクーポンやポストカード、映画半券提示でステッカーが進呈された。",
-   "전국 HMV 매장에서 1월 15일부터 에반게리온 캠페인이 개최돼 매장 상품 구매 시 쿠폰이나 엽서, 영화 반권 제시 시 스티커를 증정했다.",
-   "Las tiendas HMV de todo Japón lanzaron el 15 de enero una campaña Evangelion con cupones o postales por compras en tienda y una pegatina al mostrar la entrada de cine.",
-   "Les magasins HMV de tout le Japon ont lancé le 15 janvier une campagne Evangelion : coupons ou cartes postales pour les achats en magasin et autocollant sur présentation du billet de cinéma."
+  "search": "HMV エヴァンゲリオンキャンペーン クーポン作戦 映画半券作戦 購入作戦 トレカ風クーポン ステッカー ポストカード EVA-EXTRA ムビチケ |cat.news",
+  "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1517b614a54f8faa56317b25c9683678.webp",
+  "link": "https://www.eva-info.jp/12060",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 1 月 12 日",
+      "2021 年 1 月 12 日",
+      "2021 年 1 月 12 日",
+      "12 Jan 2021",
+      "2021年1月12日",
+      "2021년 1월 12일",
+      "12 ene 2021",
+      "12 janv. 2021"
+    ],
+    "t": [
+      "HMV 福音戰士活動2021年1月15日至2月14日舉行，優惠券、貼紙與明信片三階段特典",
+      "HMV 福音戰士活動2021年1月15日至2月14日舉行，優惠券、貼紙與明信片三階段特典",
+      "HMV 福音战士活动2021年1月15日至2月14日举行，优惠券、贴纸与明信片三阶段特典",
+      "HMV Evangelion Campaign 15 January to 14 February 2021 with Coupon, Sticker and Postcard Bonuses",
+      "HMVエヴァンゲリオンキャンペーン2021年1月15日〜2月14日開催、クーポン・ステッカー・ポストカード特典",
+      "HMV 에반게리온 캠페인 2021년 1월 15일~2월 14일 개최, 쿠폰·스티커·엽서 특전",
+      "Campaña Evangelion de HMV del 15 de enero al 14 de febrero de 2021 con cupones, pegatinas y postales",
+      "Campagne Evangelion HMV du 15 janvier au 14 février 2021 avec coupons, stickers et cartes postales"
+    ],
+    "short": [
+      "全國 HMV 門市2021年1月15日至2月14日舉行福音戰士活動：第一階段購物贈優惠券，第二階段出示電影票尾贈貼紙，第三階段購物贈明信片；HMV&BOOKS online 及 HMV record shop 不適用。",
+      "全國 HMV 門市2021年1月15日至2月14日舉行福音戰士活動：第一階段購物贈優惠券，第二階段出示電影票尾贈貼紙，第三階段購物贈明信片；HMV&BOOKS online 及 HMV record shop 不適用。",
+      "全国 HMV 门市2021年1月15日至2月14日举行福音战士活动：第一阶段购物赠优惠券，第二阶段出示电影票尾赠贴纸，第三阶段购物赠明信片；HMV&BOOKS online 及 HMV record shop 不适用。",
+      "HMV stores nationwide held an Evangelion campaign from 15 January to 14 February 2021: coupons with purchases in phase one, a sticker for showing a film ticket stub in phase two, and postcards with purchases in phase three; HMV&BOOKS online and HMV record shop were excluded.",
+      "全国のHMV店舗で2021年1月15日から2月14日までエヴァンゲリオンキャンペーンが開催され、第1弾は購入でクーポン、第2弾は映画半券提示でステッカー、第3弾は購入でポストカードが贈られた。HMV&BOOKS onlineとHMV record shopは対象外だった。",
+      "전국 HMV 매장에서 2021년 1월 15일부터 2월 14일까지 에반게리온 캠페인이 개최돼 1탄은 구매 시 쿠폰, 2탄은 영화 반권 제시 시 스티커, 3탄은 구매 시 엽서가 증정됐다. HMV&BOOKS online과 HMV record shop은 대상에서 제외됐다.",
+      "Las tiendas HMV de todo el país celebraron una campaña Evangelion del 15 de enero al 14 de febrero de 2021: cupones con compras en la primera fase, una pegatina por mostrar el talón de cine en la segunda y postales con compras en la tercera; HMV&BOOKS online y HMV record shop quedaron excluidos.",
+      "Les magasins HMV du pays ont tenu une campagne Evangelion du 15 janvier au 14 février 2021 : coupons avec achats en première phase, sticker sur présentation du talon de cinéma en deuxième, cartes postales avec achats en troisième ; HMV&BOOKS online et HMV record shop étaient exclus."
+    ],
+    "full": [
+      "<h4>概要</h4><p>全國 HMV 門市於2021年1月15日（星期五）至2月14日（星期日）舉行「HMV 福音戰士活動」，配合當時定於1月23日上映的《新·福音戰士劇場版》；HMV&BOOKS online 及 HMV record shop 不適用。第一階段「優惠券作戰」於1月15日至1月22日（星期五）舉行：在 HMV 店內購物滿2,000日圓（含稅），隨機獲集換卡風格優惠券1張（全16種，樣本圖示），每次結帳1張、款式不可選、送完即止。優惠券使用期為1月23日至2月28日，購物滿2,000日圓（含稅）可減200日圓；雜誌、書籍、漫畫、活動商品、博物館商品、禮券類及包括轉售商品在內的部分商品不適用於優惠券折扣。</p><h4>詳情</h4><p>第二階段「電影票尾作戰」於1月23日（星期六）至2月14日舉行：同時出示 HMV 官方 LINE 好友畫面或福音戰士官方應用程式「EVA-EXTRA」主畫面，以及《新·福音戰士劇場版》電影票尾，可隨機獲原創貼紙1張（全6種，樣本圖示為真嗣、真希波、渚薰、綾波麗、明日香等角色），款式不可選、送完即止；只接受戲院發出的紙本票尾，電子票（ムビチケ）及其他形式出示不適用，每張票尾限換1張、只限1次。第三階段「購入作戰」同期舉行：在 HMV 店內購物滿2,000日圓（含稅），隨機獲原創明信片1張（全6種，樣本圖示），每次結帳1張、款式不可選、送完即止。</p>",
+      "<h4>概要</h4><p>全國 HMV 門市於2021年1月15日（星期五）至2月14日（星期日）舉行「HMV 福音戰士活動」，配合當時定於1月23日上映的《新·福音戰士劇場版》；HMV&BOOKS online 及 HMV record shop 不適用。第一階段「優惠券作戰」於1月15日至1月22日（星期五）舉行：在 HMV 店內購物滿2,000日圓（含稅），隨機獲集換卡風格優惠券1張（全16種，樣本圖示），每次結帳1張、款式不可選、送完即止。優惠券使用期為1月23日至2月28日，購物滿2,000日圓（含稅）可減200日圓；雜誌、書籍、漫畫、活動商品、博物館商品、禮券類及包括轉售商品在內的部分商品不適用於優惠券折扣。</p><h4>詳情</h4><p>第二階段「電影票尾作戰」於1月23日（星期六）至2月14日舉行：同時出示 HMV 官方 LINE 好友畫面或福音戰士官方應用程式「EVA-EXTRA」主畫面，以及《新·福音戰士劇場版》電影票尾，可隨機獲原創貼紙1張（全6種，樣本圖示為真嗣、真希波、渚薰、綾波麗、明日香等角色），款式不可選、送完即止；只接受戲院發出的紙本票尾，電子票（ムビチケ）及其他形式出示不適用，每張票尾限換1張、只限1次。第三階段「購入作戰」同期舉行：在 HMV 店內購物滿2,000日圓（含稅），隨機獲原創明信片1張（全6種，樣本圖示），每次結帳1張、款式不可選、送完即止。</p>",
+      "<h4>概要</h4><p>全国 HMV 门市于2021年1月15日（星期五）至2月14日（星期日）举行“HMV 福音战士活动”，配合当时定于1月23日上映的《新·福音战士剧场版》；HMV&BOOKS online 及 HMV record shop 不适用。第一阶段“优惠券作战”于1月15日至1月22日（星期五）举行：在 HMV 店内购物满2,000日圆（含税），随机获集换卡风格优惠券1张（全16种，样本图示），每次结帐1张、款式不可选、送完即止。优惠券使用期为1月23日至2月28日，购物满2,000日圆（含税）可减200日圆；杂志、书籍、漫画、活动商品、博物馆商品、礼券类及包括转售商品在内的部分商品不适用于优惠券折扣。</p><h4>详情</h4><p>第二阶段“电影票尾作战”于1月23日（星期六）至2月14日举行：同时出示 HMV 官方 LINE 好友画面或福音战士官方应用程式“EVA-EXTRA”主画面，以及《新·福音战士剧场版》电影票尾，可随机获原创贴纸1张（全6种，样本图示为真嗣、真希波、渚薰、绫波丽、明日香等角色），款式不可选、送完即止；只接受戏院发出的纸本票尾，电子票（ムビチケ）及其他形式出示不适用，每张票尾限换1张、只限1次。第三阶段“购入作战”同期举行：在 HMV 店内购物满2,000日圆（含税），随机获原创明信片1张（全6种，样本图示），每次结帐1张、款式不可选、送完即止。</p>",
+      "<h4>Overview</h4><p>HMV stores nationwide held the HMV Evangelion Campaign from Friday 15 January to Sunday 14 February 2021, tied to Evangelion: 3.0+1.0, then scheduled to open on 23 January; HMV&BOOKS online and HMV record shop were excluded. Phase one, the Coupon Operation, ran 15 to Friday 22 January: spending at least ¥2,000 (tax included) in an HMV store earned one random trading-card-style coupon (16 types, shown as samples), one per transaction, design not selectable, while stocks lasted. Coupons were valid 23 January to 28 February for ¥200 off purchases of at least ¥2,000 (tax included); magazines, books, comics, event goods, museum goods, gift certificates and some products including resale items were excluded from the coupon discount.</p><h4>Details</h4><p>Phase two, the Film Ticket Stub Operation, ran Saturday 23 January to 14 February: showing both the HMV official LINE friend screen or the Evangelion official app EVA-EXTRA home screen, and an Evangelion: 3.0+1.0 film ticket stub, earned one random original sticker (6 types; samples show Shinji, Mari, Kaworu, Rei, Asuka and others), design not selectable, while stocks lasted; only paper stubs issued at cinemas counted, Movie Ticket (Mubichike) and other forms were excluded, one sticker per stub, one exchange only. Phase three, the Purchase Operation, ran over the same period: spending at least ¥2,000 (tax included) in an HMV store earned one random original postcard (6 types, shown as samples), one per transaction, design not selectable, while stocks lasted.</p>",
+      "<h4>概要</h4><p>全国のHMV店舗にて2021年1月15日（金）から2月14日（日）まで「HMVエヴァンゲリオンキャンペーン」が開催され、当時1月23日公開予定だった『シン・エヴァンゲリオン劇場版』に合わせたものだった。HMV&BOOKS onlineとHMV record shopは対象外だった。第1弾「クーポン作戦」は1月15日から1月22日（金）まで、HMV店内商品を2,000円（税込）以上購入するとトレカ風クーポン（全16種、サンプル図示）1枚がランダムで贈られ、1会計につき1枚、絵柄は選べず、無くなり次第終了だった。クーポン利用期間は1月23日から2月28日までで、2,000円（税込）以上購入時に200円オフで使えた。雑誌・書籍・コミック・イベント商品・ミュージアムグッズ・金券類、再販商品を含む一部商品はクーポン値引き対象外だった。</p><h4>詳細</h4><p>第2弾「映画半券作戦」は1月23日（土）から2月14日まで、HMV公式LINEの友だち画面またはエヴァンゲリオン公式アプリ「EVA-EXTRA」のHOME画面と、『シン・エヴァンゲリオン劇場版』の映画半券を同時提示すると、オリジナルステッカー（全6種、サンプルはシンジ、マリ、カヲル、レイ、アスカなど）1枚がランダムで贈られ、絵柄は選べず、無くなり次第終了だった。劇場で発券した紙の半券のみ対象で、ムビチケなど紙以外の提示は対象外、1枚の半券で特典は1枚、1回限りの交換だった。第3弾「購入作戦」は同期間に、HMV店内商品を2,000円（税込）以上購入するとオリジナルポストカード（全6種、サンプル図示）1枚がランダムで贈られ、1会計につき1枚、絵柄は選べず、無くなり次第終了だった。</p>",
+      "<h4>개요</h4><p>전국 HMV 매장에서 2021년 1월 15일(금)부터 2월 14일(일)까지 「HMV 에반게리온 캠페인」이 개최됐으며, 당시 1월 23일 개봉 예정이던 『신 에반게리온 극장판』에 맞춘 것이었다. HMV&BOOKS online과 HMV record shop은 대상에서 제외됐다. 제1탄 「쿠폰 작전」은 1월 15일부터 1월 22일(금)까지 HMV 매장 상품을 2,000엔(세금 포함) 이상 구매하면 트레이딩 카드풍 쿠폰(전 16종, 샘플 도안) 1장이 무작위로 증정됐고, 1회 결제당 1장, 그림은 고를 수 없으며 소진 시 종료였다. 쿠폰 이용 기간은 1월 23일부터 2월 28일까지로 2,000엔(세금 포함) 이상 구매 시 200엔 할인에 쓸 수 있었다. 잡지·서적·만화·이벤트 상품·뮤지엄 굿즈·금권류, 재판매 상품을 포함한 일부 상품은 쿠폰 할인 대상에서 제외됐다.</p><h4>상세</h4><p>제2탄 「영화 반권 작전」은 1월 23일(토)부터 2월 14일까지 HMV 공식 LINE 친구 화면 또는 에반게리온 공식 앱 「EVA-EXTRA」 홈 화면과 『신 에반게리온 극장판』 영화 반권을 동시에 제시하면 오리지널 스티커(전 6종, 샘플은 신지, 마리, 카오루, 레이, 아스카 등) 1장이 무작위로 증정됐고, 그림은 고를 수 없으며 소진 시 종료였다. 극장에서 발권한 종이 반권만 대상이었고 무비티케 등 종이 이외의 제시는 제외됐으며, 반권 1장으로 특전은 1장, 1회 한정 교환이었다. 제3탄 「구매 작전」은 같은 기간에 HMV 매장 상품을 2,000엔(세금 포함) 이상 구매하면 오리지널 엽서(전 6종, 샘플 도안) 1장이 무작위로 증정됐고, 1회 결제당 1장, 그림은 고를 수 없으며 소진 시 종료였다.</p>",
+      "<h4>Resumen</h4><p>Las tiendas HMV de todo el país celebraron la Campaña Evangelion de HMV del viernes 15 de enero al domingo 14 de febrero de 2021, ligada a Evangelion: 3.0+1.0, entonces prevista para el 23 de enero; HMV&BOOKS online y HMV record shop quedaron excluidos. La primera fase, Operación Cupón, fue del 15 al viernes 22 de enero: gastar al menos 2.000 yenes (impuestos incluidos) en una tienda HMV daba un cupón estilo tarjeta coleccionable al azar (16 tipos, mostrados como muestras), uno por transacción, diseño no elegible, hasta agotar existencias. Los cupones valían del 23 de enero al 28 de febrero para 200 yenes de descuento en compras de al menos 2.000 yenes (impuestos incluidos); revistas, libros, cómics, productos de eventos, productos de museo, vales y algunos productos incluidos los de reventa quedaron excluidos del descuento.</p><h4>Detalles</h4><p>La segunda fase, Operación Talón de Cine, fue del sábado 23 de enero al 14 de febrero: mostrar la pantalla de amigo de LINE oficial de HMV o la pantalla principal de la app oficial EVA-EXTRA, junto con un talón de Evangelion: 3.0+1.0, daba una pegatina original al azar (6 tipos; las muestras muestran a Shinji, Mari, Kaworu, Rei, Asuka y otros), diseño no elegible, hasta agotar existencias; solo valían talones de papel emitidos en cines, Movie Ticket (Mubichike) y otras formas quedaron excluidos, una pegatina por talón, un solo canje. La tercera fase, Operación Compra, en el mismo periodo: gastar al menos 2.000 yenes (impuestos incluidos) en una tienda HMV daba una postal original al azar (6 tipos, muestras), una por transacción, diseño no elegible, hasta agotar existencias.</p>",
+      "<h4>Aperçu</h4><p>Les magasins HMV du pays ont tenu la Campagne Evangelion HMV du vendredi 15 janvier au dimanche 14 février 2021, liée à Evangelion: 3.0+1.0 alors prévu le 23 janvier ; HMV&BOOKS online et HMV record shop étaient exclus. La première phase, Opération Coupon, du 15 au vendredi 22 janvier : dépenser au moins 2 000 yens (taxes comprises) dans un magasin HMV donnait un coupon style carte à collectionner aléatoire (16 types, montrés en échantillons), un par transaction, motif non choisissable, dans la limite des stocks. Les coupons valaient du 23 janvier au 28 février pour 200 yens de remise dès 2 000 yens (taxes comprises) ; magazines, livres, comics, produits d'événement, produits de musée, bons cadeaux et certains produits dont la revente étaient exclus de la remise.</p><h4>Détails</h4><p>La deuxième phase, Opération Talon de cinéma, du samedi 23 janvier au 14 février : montrer l'écran d'ami LINE officiel HMV ou l'écran d'accueil de l'app officielle EVA-EXTRA, avec un talon d'Evangelion: 3.0+1.0, donnait un sticker original aléatoire (6 types ; échantillons Shinji, Mari, Kaworu, Rei, Asuka et autres), motif non choisissable, dans la limite des stocks ; seuls les talons papier émis en salle comptaient, Movie Ticket (Mubichike) et autres formes exclus, un sticker par talon, un seul échange. La troisième phase, Opération Achat, sur la même période : dépenser au moins 2 000 yens (taxes comprises) dans un magasin HMV donnait une carte postale originale aléatoire (6 types, échantillons), une par transaction, motif non choisissable, dans la limite des stocks.</p>"
+    ],
+    "d": [
+      "全國 HMV 門市2021年1月15日至2月14日舉行福音戰士活動：第一階段購物贈優惠券，第二階段出示電影票尾贈貼紙，第三階段購物贈明信片；HMV&BOOKS online 及 HMV record shop 不適用。",
+      "全國 HMV 門市2021年1月15日至2月14日舉行福音戰士活動：第一階段購物贈優惠券，第二階段出示電影票尾贈貼紙，第三階段購物贈明信片；HMV&BOOKS online 及 HMV record shop 不適用。",
+      "全国 HMV 门市2021年1月15日至2月14日举行福音战士活动：第一阶段购物赠优惠券，第二阶段出示电影票尾赠贴纸，第三阶段购物赠明信片；HMV&BOOKS online 及 HMV record shop 不适用。",
+      "HMV stores nationwide held an Evangelion campaign from 15 January to 14 February 2021: coupons with purchases in phase one, a sticker for showing a film ticket stub in phase two, and postcards with purchases in phase three; HMV&BOOKS online and HMV record shop were excluded.",
+      "全国のHMV店舗で2021年1月15日から2月14日までエヴァンゲリオンキャンペーンが開催され、第1弾は購入でクーポン、第2弾は映画半券提示でステッカー、第3弾は購入でポストカードが贈られた。HMV&BOOKS onlineとHMV record shopは対象外だった。",
+      "전국 HMV 매장에서 2021년 1월 15일부터 2월 14일까지 에반게리온 캠페인이 개최돼 1탄은 구매 시 쿠폰, 2탄은 영화 반권 제시 시 스티커, 3탄은 구매 시 엽서가 증정됐다. HMV&BOOKS online과 HMV record shop은 대상에서 제외됐다.",
+      "Las tiendas HMV de todo el país celebraron una campaña Evangelion del 15 de enero al 14 de febrero de 2021: cupones con compras en la primera fase, una pegatina por mostrar el talón de cine en la segunda y postales con compras en la tercera; HMV&BOOKS online y HMV record shop quedaron excluidos.",
+      "Les magasins HMV du pays ont tenu une campagne Evangelion du 15 janvier au 14 février 2021 : coupons avec achats en première phase, sticker sur présentation du talon de cinéma en deuxième, cartes postales avec achats en troisième ; HMV&BOOKS online et HMV record shop étaient exclus."
+    ],
+    "p1": [
+      "活動期間：2021年1月15日（五）至2月14日（日）",
+      "活動期間：2021年1月15日（五）至2月14日（日）",
+      "活动期间：2021年1月15日（五）至2月14日（日）",
+      "Campaign: Fri 15 January to Sun 14 February 2021",
+      "開催期間：2021年1月15日（金）〜2月14日（日）",
+      "개최 기간: 2021년 1월 15일(금)~2월 14일(일)",
+      "Campaña: vie. 15 de enero a dom. 14 de febrero de 2021",
+      "Campagne : ven. 15 janvier au dim. 14 février 2021"
+    ],
+    "p2": [
+      "三階段：優惠券／票尾貼紙／明信片",
+      "三階段：優惠券／票尾貼紙／明信片",
+      "三阶段：优惠券／票尾贴纸／明信片",
+      "Three phases: coupon / ticket-stub sticker / postcard",
+      "三弾：クーポン／半券ステッカー／ポストカード",
+      "3탄: 쿠폰/반권 스티커/엽서",
+      "Tres fases: cupón / pegatina por talón / postal",
+      "Trois phases : coupon / sticker sur talon / carte postale"
+    ],
+    "gal1": [
+      "第一階段優惠券作戰說明圖，滿2,000日圓隨機集換卡風格優惠券全16種樣本",
+      "第一階段優惠券作戰說明圖，滿2,000日圓隨機集換卡風格優惠券全16種樣本",
+      "第一阶段优惠券作战说明图，满2,000日圆随机集换卡风格优惠券全16种样本",
+      "Phase one Coupon Operation graphic: random trading-card-style coupon per ¥2,000, 16 sample types",
+      "第1弾クーポン作戦説明図、2,000円ごとにランダムトレカ風クーポン全16種サンプル",
+      "제1탄 쿠폰 작전 설명도, 2,000엔마다 무작위 트레이딩 카드풍 쿠폰 전 16종 샘플",
+      "Gráfico de la primera fase: cupón estilo tarjeta al azar por 2.000 yenes, 16 tipos de muestra",
+      "Visuel de la première phase : coupon style carte aléatoire par tranche de 2 000 yens, 16 types échantillons"
+    ],
+    "gal2": [
+      "第二階段電影票尾作戰說明圖，出示LINE或EVA-EXTRA畫面加票尾換隨機貼紙全6種樣本",
+      "第二階段電影票尾作戰說明圖，出示LINE或EVA-EXTRA畫面加票尾換隨機貼紙全6種樣本",
+      "第二阶段电影票尾作战说明图，出示LINE或EVA-EXTRA画面加票尾换随机贴纸全6种样本",
+      "Phase two Ticket Stub Operation graphic: LINE or EVA-EXTRA screen plus stub for a random sticker, 6 sample types",
+      "第2弾映画半券作戦説明図、LINEまたはEVA-EXTRA画面と半券でランダムステッカー全6種サンプル",
+      "제2탄 영화 반권 작전 설명도, LINE 또는 EVA-EXTRA 화면과 반권으로 무작위 스티커 전 6종 샘플",
+      "Gráfico de la segunda fase: pantalla LINE o EVA-EXTRA más talón por pegatina al azar, 6 tipos de muestra",
+      "Visuel de la deuxième phase : écran LINE ou EVA-EXTRA plus talon pour sticker aléatoire, 6 types échantillons"
+    ],
+    "gal3": [
+      "第三階段購入作戰說明圖，滿2,000日圓隨機原創明信片全6種樣本",
+      "第三階段購入作戰說明圖，滿2,000日圓隨機原創明信片全6種樣本",
+      "第三阶段购入作战说明图，满2,000日圆随机原创明信片全6种样本",
+      "Phase three Purchase Operation graphic: random original postcard per ¥2,000, 6 sample types",
+      "第3弾購入作戦説明図、2,000円ごとにランダムオリジナルポストカード全6種サンプル",
+      "제3탄 구매 작전 설명도, 2,000엔마다 무작위 오리지널 엽서 전 6종 샘플",
+      "Gráfico de la tercera fase: postal original al azar por 2.000 yenes, 6 tipos de muestra",
+      "Visuel de la troisième phase : carte postale originale aléatoire par tranche de 2 000 yens, 6 types échantillons"
+    ],
+    "alt": [
+      "HMV 福音戰士活動主視覺，初號機與2021年1月15日至2月14日期間",
+      "HMV 福音戰士活動主視覺，初號機與2021年1月15日至2月14日期間",
+      "HMV 福音战士活动主视觉，初号机与2021年1月15日至2月14日期间",
+      "HMV Evangelion Campaign key visual with Unit-01 and 15 January to 14 February 2021 dates",
+      "HMVエヴァンゲリオンキャンペーン主視覺、初号機と2021年1月15日〜2月14日表記",
+      "HMV 에반게리온 캠페인 키 비주얼, 초호기와 2021년 1월 15일~2월 14일 표기",
+      "Visual de la campaña Evangelion de HMV con la Unidad-01 y fechas 15 de enero a 14 de febrero de 2021",
+      "Visuel de la campagne Evangelion HMV avec l'Unité-01 et dates 15 janvier au 14 février 2021"
+    ]
+  },
+  "related": [
+    "collab:b498",
+    "news:eva-12926"
   ],
-  "full": [
-   "<h4>概要</h4><p>全國 HMV 門市 1 月 15 日起舉行福音戰士活動，店內購物可獲優惠券或明信片，出示電影票尾可獲貼紙。</p><h4>詳情</h4><p>活動不適用於 HMV&BOOKS online 及 HMV record shop，詳情見活動專頁。</p>",
-   "<h4>概要</h4><p>全國 HMV 門市 1 月 15 日起舉行福音戰士活動，店內購物可獲優惠券或明信片，出示電影票尾可獲貼紙。</p><h4>詳情</h4><p>活動不適用於 HMV&BOOKS online 及 HMV record shop，詳情見活動專頁。</p>",
-   "<h4>概要</h4><p>全国 HMV 门市 1 月 15 日起举行福音战士活动，店内购物可获优惠券或明信片，出示电影票尾可获贴纸。</p><h4>详情</h4><p>活动不适用于 HMV&BOOKS online 及 HMV record shop，详情见活动专页。</p>",
-   "<h4>Overview</h4><p>HMV stores nationwide launched an Evangelion campaign on 15 January, offering coupons or postcards with in-store purchases and a sticker for showing a film ticket stub.</p><h4>Details</h4><p>The campaign excluded HMV&BOOKS online and HMV record shop; details were on the campaign page.</p>",
-   "<h4>概要</h4><p>全国のHMV店舗で1月15日より「HMVエヴァンゲリオンキャンペーン」が開催され、店内商品購入でクーポンやポストカード、映画半券提示でステッカーが進呈された。</p><h4>詳細</h4><p>HMV&BOOKS onlineとHMV record shopは対象外で、詳細はキャンペーンページで案内された。</p>",
-   "<h4>개요</h4><p>전국 HMV 매장에서 1월 15일부터 에반게리온 캠페인이 개최돼 매장 상품 구매 시 쿠폰이나 엽서, 영화 반권 제시 시 스티커를 증정했다.</p><h4>상세</h4><p>HMV&BOOKS online과 HMV record shop은 대상에서 제외됐고 상세 내용은 캠페인 페이지에서 안내됐다.</p>",
-   "<h4>Resumen</h4><p>Las tiendas HMV de todo Japón lanzaron el 15 de enero una campaña Evangelion con cupones o postales por compras en tienda y una pegatina al mostrar la entrada de cine.</p><h4>Detalles</h4><p>La campaña excluía HMV&BOOKS online y HMV record shop; los detalles estaban en la página de la campaña.</p>",
-   "<h4>Aperçu</h4><p>Les magasins HMV de tout le Japon ont lancé le 15 janvier une campagne Evangelion : coupons ou cartes postales pour les achats en magasin et autocollant sur présentation du billet de cinéma.</p><h4>Détails</h4><p>La campagne excluait HMV&BOOKS online et HMV record shop ; détails sur la page dédiée.</p>"
+  "images": [
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-79f6d344baec5611f6648849ffa892ce.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7fd7c6138f2ba2dd00abe0affac0cad9.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a4e8d48094f06d5b6f22ee6362b3192f.webp",
+      "altKey": "gal3"
+    }
   ],
-  "d": [
-   "全國 HMV 門市 1 月 15 日起舉行福音戰士活動，店內購物可獲優惠券或明信片，出示電影票尾可獲貼紙。",
-   "全國 HMV 門市 1 月 15 日起舉行福音戰士活動，店內購物可獲優惠券或明信片，出示電影票尾可獲貼紙。",
-   "全国 HMV 门市 1 月 15 日起举行福音战士活动，店内购物可获优惠券或明信片，出示电影票尾可获贴纸。",
-   "HMV stores nationwide launched an Evangelion campaign on 15 January, offering coupons or postcards with in-store purchases and a sticker for showing a film ticket stub.",
-   "全国のHMV店舗で1月15日より「HMVエヴァンゲリオンキャンペーン」が開催され、店内商品購入でクーポンやポストカード、映画半券提示でステッカーが進呈された。",
-   "전국 HMV 매장에서 1월 15일부터 에반게리온 캠페인이 개최돼 매장 상품 구매 시 쿠폰이나 엽서, 영화 반권 제시 시 스티커를 증정했다.",
-   "Las tiendas HMV de todo Japón lanzaron el 15 de enero una campaña Evangelion con cupones o postales por compras en tienda y una pegatina al mostrar la entrada de cine.",
-   "Les magasins HMV de tout le Japon ont lancé le 15 janvier une campagne Evangelion : coupons ou cartes postales pour les achats en magasin et autocollant sur présentation du billet de cinéma."
-  ],
-  "p1": [
-   "日期／期間：2021-01-12",
-   "日期／期間：2021-01-12",
-   "日期／期间：2021-01-12",
-   "Date / Period: 2021-01-12",
-   "日付・期間：2021-01-12",
-   "날짜·기간：2021-01-12",
-   "Fecha / periodo: 2021-01-12",
-   "Date / période: 2021-01-12"
-  ]
- }
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-25"
 }

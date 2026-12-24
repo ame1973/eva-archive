@@ -1,83 +1,145 @@
 {
- "id": "eva-11832",
- "publishedAt": "2020-12-23",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/11832",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-12-23"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "系列首次 IMAX 上映決定，體驗進化的福音戰士 First Evangelion IMAX Screenings Announced さらに進化した『エヴァ』体験を！ 『エヴァンゲリオン』シリーズ初のIMAX®上映決定！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/11832",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 12 月 23 日",
-   "2020 年 12 月 23 日",
-   "2020 年 12 月 23 日",
-   "23 Dec 2020",
-   "2020年12月23日",
-   "2020년 12월 23일",
-   "23 dic 2020",
-   "23 déc. 2020"
+  "id": "eva-11832",
+  "publishedAt": "2020-12-23",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-01-09",
+    "end": "2021-01-22"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/11832",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-12-23"
+    },
+    {
+      "href": "https://www.evangelion.co.jp/news/q3333_caution/",
+      "label": "Evangelion official",
+      "publishedAt": "2021-01-08"
+    },
+    {
+      "href": "https://www.evangelion.co.jp/news/q3333_caution2/",
+      "label": "Evangelion official",
+      "publishedAt": "2021-01-08"
+    }
   ],
-  "t": [
-   "系列首次 IMAX 上映決定，體驗進化的福音戰士",
-   "系列首次 IMAX 上映決定，體驗進化嘅福音戰士",
-   "系列首次 IMAX 上映决定，体验进化的福音战士",
-   "First Evangelion IMAX Screenings Announced",
-   "『エヴァンゲリオン』シリーズ初のIMAX上映決定",
-   "『에반게리온』 시리즈 첫 IMAX 상영 결정",
-   "Primeras proyecciones IMAX de Evangelion",
-   "Premières projections IMAX d'Evangelion"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "《新·福音戰士劇場版》IMAX 版同步上映決定，紀念作《Q》升級版 EVANGELION:3.333 亦期間限定 IMAX 上映，為系列首次 IMAX。",
-   "《新·福音戰士劇場版》IMAX 版同步上映決定，紀念作《Q》升級版 EVANGELION:3.333 亦期間限定 IMAX 上映，為系列首次 IMAX。",
-   "《新·福音战士剧场版》IMAX 版同步上映决定，纪念作《Q》升级版 EVANGELION:3.333 亦期间限定 IMAX 上映，为系列首次 IMAX。",
-   "Shin Evangelion IMAX version was set for simultaneous release, with upgraded Q Evangelion:3.333 in limited IMAX screenings, the series' first IMAX.",
-   "『シン・エヴァンゲリオン劇場版』IMAX版同時公開が決定し、記念して『：Q EVANGELION:3.333』も期間限定IMAX上映されるシリーズ初のIMAXとなった。",
-   "『신 에반게리온 극장판』 IMAX판 동시 개봉이 결정됐고 기념으로 『：Q EVANGELION:3.333』도 기간 한정 IMAX 상영되는 시리즈 첫 IMAX가 됐다.",
-   "Se fijó la versión IMAX de Shin Evangelion simultánea, con Q Evangelion:3.333 mejorada en IMAX limitado, primer IMAX de la serie.",
-   "La version IMAX de Shin Evangelion simultanée a été fixée, avec Q Evangelion:3.333 amélioré en IMAX limité, premier IMAX de la série."
+  "search": "IMAX シン・エヴァンゲリオン劇場版 ヱヴァンゲリヲン新劇場版 Q EVANGELION:3.333 YOU CAN (NOT) REDO 庵野秀明 2K 全カット再撮影 さらに進化した『エヴァ』体験を！ 『エヴァンゲリオン』シリーズ初のIMAX®上映決定！|cat.news",
+  "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3b758d236bb2427b11e7633d32a30a2c.webp",
+  "link": "https://www.eva-info.jp/11832",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 12 月 23 日",
+      "2020 年 12 月 23 日",
+      "2020 年 12 月 23 日",
+      "23 Dec 2020",
+      "2020年12月23日",
+      "2020년 12월 23일",
+      "23 dic 2020",
+      "23 déc. 2020"
+    ],
+    "t": [
+      "系列首次 IMAX 上映決定：《新·福音戰士劇場版》IMAX 同步、《Q:3.333》期間限定",
+      "系列首次 IMAX 上映決定：《新·福音戰士劇場版》IMAX 同步、《Q:3.333》期間限定",
+      "系列首次 IMAX 上映决定：《新·福音战士剧场版》IMAX 同步、《Q:3.333》期间限定",
+      "First Evangelion IMAX Screenings: Shin Evangelion IMAX Simultaneous, Q:3.333 Limited Run",
+      "シリーズ初IMAX上映決定：『シン・エヴァ』IMAX同時公開、『Q:3.333』期間限定",
+      "시리즈 첫 IMAX 상영 결정: 『신 에바』 IMAX 동시 개봉, 『Q:3.333』 기간 한정",
+      "Primeras proyecciones IMAX de Evangelion: Shin Evangelion IMAX simultánea, Q:3.333 limitada",
+      "Premières projections IMAX d'Evangelion : Shin Evangelion IMAX simultanée, Q:3.333 limitée"
+    ],
+    "short": [
+      "《新·福音戰士劇場版》IMAX 版原定 2021 年 1 月 23 日（星期六）同步上映，升級版《Q EVANGELION:3.333》原定 1 月 8 至 22 日期間限定 IMAX 上映，為系列首次 IMAX；《Q:3.333》首日暫停後 1 月 9 日起順次開始。",
+      "《新·福音戰士劇場版》IMAX 版原定 2021 年 1 月 23 日（星期六）同步上映，升級版《Q EVANGELION:3.333》原定 1 月 8 至 22 日期間限定 IMAX 上映，為系列首次 IMAX；《Q:3.333》首日暫停後 1 月 9 日起順次開始。",
+      "《新·福音战士剧场版》IMAX 版原定 2021 年 1 月 23 日（星期六）同步上映，升级版《Q EVANGELION:3.333》原定 1 月 8 至 22 日期间限定 IMAX 上映，为系列首次 IMAX；《Q:3.333》首日暂停后 1 月 9 日起顺次开始。",
+      "Shin Evangelion IMAX was planned simultaneous on Saturday 23 January 2021 and upgraded Q Evangelion:3.333 for limited IMAX from 8 to 22 January, the series' first IMAX; Q:3.333 was suspended on day one and began sequentially from 9 January.",
+      "『シン・エヴァンゲリオン劇場版』IMAX版は2021年1月23日（土）同時公開予定、バージョンアップした『Q EVANGELION:3.333』は1月8日～22日期間限定IMAX上映予定でシリーズ初IMAXだった。『Q:3.333』は初日一時見合わせ後、1月9日から順次開始した。",
+      "『신 에반게리온 극장판』 IMAX판은 2021년 1월 23일(토) 동시 개봉 예정, 버전업한 『Q EVANGELION:3.333』는 1월 8일~22일 기간 한정 IMAX 상영 예정으로 시리즈 첫 IMAX였다. 『Q:3.333』는 첫날 일시 중단 후 1월 9일부터 순차 시작됐다.",
+      "Shin Evangelion IMAX estaba prevista simultánea el sábado 23 de enero de 2021 y Q Evangelion:3.333 mejorada en IMAX limitado del 8 al 22 de enero, primer IMAX de la serie; Q:3.333 se suspendió el primer día y comenzó gradualmente desde el 9 de enero.",
+      "Shin Evangelion IMAX était prévue simultanée le samedi 23 janvier 2021 et Q Evangelion:3.333 amélioré en IMAX limité du 8 au 22 janvier, premier IMAX de la série ; Q:3.333 suspendu le premier jour a débuté progressivement dès le 9 janvier."
+    ],
+    "full": [
+      "<h4>概要</h4><p>《新·福音戰士劇場版》IMAX 版原定 2021 年 1 月 23 日（星期六）同步上映；為紀念，前作升級版《ヱヴァンゲリヲン新劇場版：Q EVANGELION:3.333 YOU CAN (NOT) REDO.》原定 2021 年 1 月 8 日（星期五）至 22 日（星期五）期間限定 IMAX 上映，為系列首次 IMAX 上映。上映劇場當時連結至 TOHO 劇場名單頁。</p><h4>詳情</h4><p>版本沿革：2012 年劇場公開版為《EVANGELION:3.0》，2014 年 Blu-ray／DVD 收錄再調整版為《EVANGELION:3.33》；2018 年《EVANGELION:3.33》2K 化企劃正式啟動，為製作《新·福音戰士劇場版》提升 khara 攝影部環境，在庵野秀明總監督全面監修下以 2K 全尺寸重拍全部鏡頭，並配合重拍作部分 retake，成為《EVANGELION:3.333》。官方當時表示氷川竜介的解說文章將於官方網站近日公開。</p><h4>詳情</h4><p>後續變更：2021 年 1 月 8 日（星期五）官方公告，《Q:3.333》IMAX 素材在 IMAX 公司規格加工過程中出現部分音軌未反映的重大作業失誤，當日上映一時暫停，已購票者可向購票劇場辦理退款；同日 IMAX 公司完成修正數據再交付各 IMAX 劇場，1 月 9 日（星期六）起順次開始上映，詳細場次須向各劇場查詢。官方強調暫停源於 IMAX 技術問題，並非 khara 映像製作或交付進度所致。公告：<a href=\"https://www.evangelion.co.jp/news/q3333_caution/\">暫停公告</a>、<a href=\"https://www.evangelion.co.jp/news/q3333_caution2/\">順次開始公告</a>。</p>",
+      "<h4>概要</h4><p>《新·福音戰士劇場版》IMAX 版原定 2021 年 1 月 23 日（星期六）同步上映；為紀念，前作升級版《ヱヴァンゲリヲン新劇場版：Q EVANGELION:3.333 YOU CAN (NOT) REDO.》原定 2021 年 1 月 8 日（星期五）至 22 日（星期五）期間限定 IMAX 上映，為系列首次 IMAX 上映。上映劇場當時連結至 TOHO 劇場名單頁。</p><h4>詳情</h4><p>版本沿革：2012 年劇場公開版為《EVANGELION:3.0》，2014 年 Blu-ray／DVD 收錄再調整版為《EVANGELION:3.33》；2018 年《EVANGELION:3.33》2K 化企劃正式啟動，為製作《新·福音戰士劇場版》提升 khara 攝影部環境，在庵野秀明總監督全面監修下以 2K 全尺寸重拍全部鏡頭，並配合重拍作部分 retake，成為《EVANGELION:3.333》。官方當時表示氷川竜介的解說文章將於官方網站近日公開。</p><h4>詳情</h4><p>後續變更：2021 年 1 月 8 日（星期五）官方公告，《Q:3.333》IMAX 素材在 IMAX 公司規格加工過程中出現部分音軌未反映的重大作業失誤，當日上映一時暫停，已購票者可向購票劇場辦理退款；同日 IMAX 公司完成修正數據再交付各 IMAX 劇場，1 月 9 日（星期六）起順次開始上映，詳細場次須向各劇場查詢。官方強調暫停源於 IMAX 技術問題，並非 khara 映像製作或交付進度所致。公告：<a href=\"https://www.evangelion.co.jp/news/q3333_caution/\">暫停公告</a>、<a href=\"https://www.evangelion.co.jp/news/q3333_caution2/\">順次開始公告</a>。</p>",
+      "<h4>概要</h4><p>《新·福音战士剧场版》IMAX 版原定 2021 年 1 月 23 日（星期六）同步上映；为纪念，前作升级版《ヱヴァンゲリヲン新剧场版：Q EVANGELION:3.333 YOU CAN (NOT) REDO.》原定 2021 年 1 月 8 日（星期五）至 22 日（星期五）期间限定 IMAX 上映，为系列首次 IMAX 上映。上映剧场当时链接至 TOHO 剧场名单页。</p><h4>详情</h4><p>版本沿革：2012 年剧场公开版为《EVANGELION:3.0》，2014 年 Blu-ray／DVD 收录再调整版为《EVANGELION:3.33》；2018 年《EVANGELION:3.33》2K 化企划正式启动，为制作《新·福音战士剧场版》提升 khara 摄影部环境，在庵野秀明总监督全面监修下以 2K 全尺寸重拍全部镜头，并配合重拍作部分 retake，成为《EVANGELION:3.333》。官方当时表示氷川竜介的解说文章将于官方网站近日公开。</p><h4>详情</h4><p>后续变更：2021 年 1 月 8 日（星期五）官方公告，《Q:3.333》IMAX 素材在 IMAX 公司规格加工过程中出现部分音轨未反映的重大作业失误，当日上映一时暂停，已购票者可向购票剧场办理退款；同日 IMAX 公司完成修正数据再交付各 IMAX 剧场，1 月 9 日（星期六）起顺次开始上映，详细场次须向各剧场查询。官方强调暂停源于 IMAX 技术问题，并非 khara 映像制作或交付进度所致。公告：<a href=\"https://www.evangelion.co.jp/news/q3333_caution/\">暂停公告</a>、<a href=\"https://www.evangelion.co.jp/news/q3333_caution2/\">顺次开始公告</a>。</p>",
+      "<h4>Overview</h4><p>Shin Evangelion IMAX was planned for simultaneous release on Saturday 23 January 2021; to commemorate, the upgraded previous film Evangelion:3.333 You Can (Not) Redo was planned for limited IMAX screenings from Friday 8 to Friday 22 January 2021, the series' first IMAX screenings. Theatres were linked to the Toho theatre list page at the time.</p><h4>Details</h4><p>Version history: the 2012 theatrical version was Evangelion:3.0 and the 2014 Blu-ray/DVD readjusted version Evangelion:3.33; in 2018 the Evangelion:3.33 2K project fully started, improving khara's photography department environment for Shin Evangelion production, reshooting every cut at 2K full size under Hideaki Anno's full supervision with some retakes, becoming Evangelion:3.333. An explanatory article by Ryusuke Hikawa was then slated for the official site.</p><h4>Details</h4><p>Later change: on Friday 8 January 2021 the official site announced a serious error in IMAX Corporation's finishing process left some audio tracks unreflected in the Q:3.333 IMAX material, suspending that day's screenings, with refunds via the theatre of purchase; the same day IMAX redelivered corrected data to IMAX theatres and screenings began sequentially from Saturday 9 January, schedules via each theatre. The notice stressed the suspension was an IMAX technical issue, not khara production or delivery. Notices: <a href=\"https://www.evangelion.co.jp/news/q3333_caution/\">suspension</a>, <a href=\"https://www.evangelion.co.jp/news/q3333_caution2/\">sequential start</a>.</p>",
+      "<h4>概要</h4><p>『シン・エヴァンゲリオン劇場版』IMAX版は2021年1月23日（土）同時公開予定だった。記念して前作バージョンアップ版『ヱヴァンゲリヲン新劇場版：Q EVANGELION:3.333 YOU CAN (NOT) REDO.』が2021年1月8日（金）～22日（金）期間限定IMAX上映予定で、シリーズ初のIMAX上映となった。上映劇場は当時TOHO劇場リストへ案内された。</p><h4>詳細</h4><p>2012年劇場公開時は『EVANGELION:3.0』、2014年Blu-ray／DVD収録用再調整版が『EVANGELION:3.33』。2018年に『EVANGELION:3.33』2K化プロジェクトが本格始動し、『シン・エヴァ』制作にあたりスタジオカラー撮影部の環境を高め、庵野秀明総監督全面監修のもと2Kフルサイズで全カット再撮影、一部リテイクも実施して『EVANGELION:3.333』となった。氷川竜介氏による解説記事が公式サイトで近日公開予定とされた。</p><h4>詳細</h4><p>2021年1月8日（金）、『Q:3.333』IMAX素材でIMAX社の仕上げ作業過程に一部音声トラック未反映の重大な作業不備が判明し、当日上映は一時見合わせ、購入チケットは購入劇場で払い戻しとなった。同日IMAX社が修正データを各IMAXシアターへ再納品し、1月9日（土）から順次上映開始、スケジュール詳細は各劇場へ問い合わせ。見合わせはIMAXの技術的問題で、カラーの制作・納品スケジュール起因ではないと明記された。公告：<a href=\"https://www.evangelion.co.jp/news/q3333_caution/\">見合わせ</a>、<a href=\"https://www.evangelion.co.jp/news/q3333_caution2/\">順次開始</a>。</p>",
+      "<h4>개요</h4><p>『신 에반게리온 극장판』 IMAX판은 2021년 1월 23일(토) 동시 개봉 예정이었다. 기념으로 전작 버전업판 『에반게리온 신극장판: Q EVANGELION:3.333 YOU CAN (NOT) REDO.』가 2021년 1월 8일(금)~22일(금) 기간 한정 IMAX 상영 예정으로 시리즈 첫 IMAX 상영이 됐다. 상영 극장은 당시 TOHO 극장 목록으로 안내됐다.</p><h4>상세</h4><p>2012년 극장 개봉 시 『EVANGELION:3.0』, 2014년 Blu-ray/DVD 수록용 재조정판이 『EVANGELION:3.33』였다. 2018년 『EVANGELION:3.33』 2K화 프로젝트가 본격 가동돼 『신 에바』 제작을 위해 스튜디오 카라 촬영부 환경을 높이고 안노 히데아키 총감독 전면 감수 아래 2K 풀사이즈로 전 컷 재촬영, 일부 리테이크도 실시해 『EVANGELION:3.333』가 됐다. 히카와 류스케 해설 기사가 공식 사이트에 조만간 공개 예정으로 안내됐다.</p><h4>상세</h4><p>2021년 1월 8일(금), 『Q:3.333』 IMAX 소재에서 IMAX사 마무리 작업 과정에 일부 음성 트랙 미반영의 중대한 작업 미비가 밝혀져 당일 상영은 일시 중단됐고 구매 티켓은 구매 극장에서 환불됐다. 같은 날 IMAX사가 수정 데이터를 각 IMAX 시어터에 재납품해 1월 9일(토)부터 순차 상영이 시작됐고 스케줄 상세는 각 극장 문의였다. 중단은 IMAX 기술 문제로 카라 제작·납품 일정 때문이 아니라고 명기됐다. 공고: <a href=\"https://www.evangelion.co.jp/news/q3333_caution/\">중단</a>, <a href=\"https://www.evangelion.co.jp/news/q3333_caution2/\">순차 시작</a>.</p>",
+      "<h4>Resumen</h4><p>Shin Evangelion IMAX estaba prevista simultánea el sábado 23 de enero de 2021; para conmemorarlo, la película anterior mejorada Evangelion:3.333 You Can (Not) Redo estaba prevista en IMAX limitado del viernes 8 al viernes 22 de enero de 2021, primeras proyecciones IMAX de la serie. Los cines se enlazaban entonces a la lista de cines Toho.</p><h4>Detalles</h4><p>Historial: la versión teatral de 2012 fue Evangelion:3.0 y la reajustada para Blu-ray/DVD de 2014 Evangelion:3.33; en 2018 arrancó el proyecto 2K de Evangelion:3.33, mejorando el entorno del departamento de fotografía de khara para Shin Evangelion, regrabando cada plano a 2K tamaño completo bajo supervisión total de Hideaki Anno con algunos retakes, convirtiéndose en Evangelion:3.333. Un artículo explicativo de Ryusuke Hikawa estaba previsto en el sitio oficial.</p><h4>Detalles</h4><p>Cambio posterior: el viernes 8 de enero de 2021 el sitio oficial anunció un error grave en el acabado de IMAX Corporation que dejó pistas de audio sin reflejar en el material IMAX de Q:3.333, suspendiendo las sesiones de ese día, con reembolsos en el cine de compra; el mismo día IMAX reentregó datos corregidos y las sesiones comenzaron gradualmente desde el sábado 9 de enero, horarios en cada cine. El aviso subrayó que fue un problema técnico de IMAX, no de producción o entrega de khara. Avisos: <a href=\"https://www.evangelion.co.jp/news/q3333_caution/\">suspensión</a>, <a href=\"https://www.evangelion.co.jp/news/q3333_caution2/\">inicio gradual</a>.</p>",
+      "<h4>Aperçu</h4><p>Shin Evangelion IMAX était prévue simultanée le samedi 23 janvier 2021 ; pour commémorer, le film précédent amélioré Evangelion:3.333 You Can (Not) Redo était prévu en IMAX limité du vendredi 8 au vendredi 22 janvier 2021, premières projections IMAX de la série. Les salles renvoyaient alors à la liste Toho.</p><h4>Détails</h4><p>Historique : la version cinéma 2012 était Evangelion:3.0 et la version réajustée Blu-ray/DVD 2014 Evangelion:3.33 ; en 2018 le projet 2K d'Evangelion:3.33 a pleinement démarré, améliorant l'environnement du département photo de khara pour Shin Evangelion, retournant chaque plan en 2K pleine taille sous supervision totale de Hideaki Anno avec quelques retakes, devenant Evangelion:3.333. Un article explicatif de Ryusuke Hikawa était alors prévu sur le site officiel.</p><h4>Détails</h4><p>Changement ultérieur : le vendredi 8 janvier 2021, le site officiel a annoncé une erreur grave de finition d'IMAX Corporation laissant des pistes audio non reflétées dans le matériel IMAX de Q:3.333, suspendant les séances du jour, remboursements auprès de la salle d'achat ; le même jour IMAX a relivré les données corrigées et les séances ont débuté progressivement dès le samedi 9 janvier, horaires auprès de chaque salle. L'avis soulignait un problème technique IMAX, non de production ou livraison khara. Avis : <a href=\"https://www.evangelion.co.jp/news/q3333_caution/\">suspension</a>, <a href=\"https://www.evangelion.co.jp/news/q3333_caution2/\">début progressif</a>.</p>"
+    ],
+    "d": [
+      "《新·福音戰士劇場版》IMAX 版原定 2021 年 1 月 23 日（星期六）同步上映，升級版《Q EVANGELION:3.333》原定 1 月 8 至 22 日期間限定 IMAX 上映，為系列首次 IMAX；《Q:3.333》首日暫停後 1 月 9 日起順次開始。",
+      "《新·福音戰士劇場版》IMAX 版原定 2021 年 1 月 23 日（星期六）同步上映，升級版《Q EVANGELION:3.333》原定 1 月 8 至 22 日期間限定 IMAX 上映，為系列首次 IMAX；《Q:3.333》首日暫停後 1 月 9 日起順次開始。",
+      "《新·福音战士剧场版》IMAX 版原定 2021 年 1 月 23 日（星期六）同步上映，升级版《Q EVANGELION:3.333》原定 1 月 8 至 22 日期间限定 IMAX 上映，为系列首次 IMAX；《Q:3.333》首日暂停后 1 月 9 日起顺次开始。",
+      "Shin Evangelion IMAX was planned simultaneous on Saturday 23 January 2021 and upgraded Q Evangelion:3.333 for limited IMAX from 8 to 22 January, the series' first IMAX; Q:3.333 was suspended on day one and began sequentially from 9 January.",
+      "『シン・エヴァンゲリオン劇場版』IMAX版は2021年1月23日（土）同時公開予定、バージョンアップした『Q EVANGELION:3.333』は1月8日～22日期間限定IMAX上映予定でシリーズ初IMAXだった。『Q:3.333』は初日一時見合わせ後、1月9日から順次開始した。",
+      "『신 에반게리온 극장판』 IMAX판은 2021년 1월 23일(토) 동시 개봉 예정, 버전업한 『Q EVANGELION:3.333』는 1월 8일~22일 기간 한정 IMAX 상영 예정으로 시리즈 첫 IMAX였다. 『Q:3.333』는 첫날 일시 중단 후 1월 9일부터 순차 시작됐다.",
+      "Shin Evangelion IMAX estaba prevista simultánea el sábado 23 de enero de 2021 y Q Evangelion:3.333 mejorada en IMAX limitado del 8 al 22 de enero, primer IMAX de la serie; Q:3.333 se suspendió el primer día y comenzó gradualmente desde el 9 de enero.",
+      "Shin Evangelion IMAX était prévue simultanée le samedi 23 janvier 2021 et Q Evangelion:3.333 amélioré en IMAX limité du 8 au 22 janvier, premier IMAX de la série ; Q:3.333 suspendu le premier jour a débuté progressivement dès le 9 janvier."
+    ],
+    "p1": [
+      "《Q:3.333》IMAX：2021-01-09 起順次開始至 01-22",
+      "《Q:3.333》IMAX：2021-01-09 起順次開始至 01-22",
+      "《Q:3.333》IMAX：2021-01-09 起顺次开始至 01-22",
+      "Q:3.333 IMAX: sequential start 9 Jan to 22 Jan 2021",
+      "『Q:3.333』IMAX：2021-01-09から順次開始、01-22まで",
+      "『Q:3.333』 IMAX: 2021-01-09부터 순차 시작, 01-22까지",
+      "Q:3.333 IMAX: inicio gradual 9 ene a 22 ene 2021",
+      "Q:3.333 IMAX : début progressif 9 janv. au 22 janv. 2021"
+    ],
+    "p2": [
+      "《新·福音戰士劇場版》IMAX：原定 2021-01-23 同步",
+      "《新·福音戰士劇場版》IMAX：原定 2021-01-23 同步",
+      "《新·福音战士剧场版》IMAX：原定 2021-01-23 同步",
+      "Shin Evangelion IMAX: planned simultaneous 23 Jan 2021",
+      "『シン・エヴァ』IMAX：2021-01-23同時公開予定",
+      "『신 에바』 IMAX: 2021-01-23 동시 개봉 예정",
+      "Shin Evangelion IMAX: simultánea prevista 23 ene 2021",
+      "Shin Evangelion IMAX : simultanée prévue 23 janv. 2021"
+    ],
+    "gal1": [
+      "《Q:3.333》IMAX 海報，真嗣與薰",
+      "《Q:3.333》IMAX 海報，真嗣與薰",
+      "《Q:3.333》IMAX 海报，真嗣与薰",
+      "Q:3.333 IMAX poster with Shinji and Kaworu",
+      "『Q:3.333』IMAXポスター、シンジとカヲル",
+      "『Q:3.333』 IMAX 포스터, 신지와 카오루",
+      "Póster IMAX Q:3.333 con Shinji y Kaworu",
+      "Affiche IMAX Q:3.333 avec Shinji et Kaworu"
+    ],
+    "gal2": [
+      "《Q:3.333》IMAX 場景拼貼橫幅，1 月 8 日起期間限定",
+      "《Q:3.333》IMAX 場景拼貼橫幅，1 月 8 日起期間限定",
+      "《Q:3.333》IMAX 场景拼贴横幅，1 月 8 日起期间限定",
+      "Q:3.333 IMAX scene collage banner, limited from 8 January",
+      "『Q:3.333』IMAX場面コラージュバナー、1月8日から期間限定",
+      "『Q:3.333』 IMAX 장면 콜라주 배너, 1월 8일부터 기간 한정",
+      "Banner collage de escenas Q:3.333 IMAX, limitado desde 8 de enero",
+      "Bannière collage de scènes Q:3.333 IMAX, limité dès le 8 janvier"
+    ]
+  },
+  "related": [
+    "eva-11864"
   ],
-  "full": [
-   "<h4>概要</h4><p>《新·福音戰士劇場版》IMAX 版同步上映決定，紀念作《Q》升級版 EVANGELION:3.333 亦期間限定 IMAX 上映，為系列首次 IMAX。</p><h4>詳情</h4><p>《新·福音戰士劇場版》1 月 23 日 IMAX 同步上映，《Q:3.333》1 月 8 至 22 日期間限定；3.333 為庵野全面監修 2K 全尺寸全鏡頭重拍版。</p>",
-   "<h4>概要</h4><p>《新·福音戰士劇場版》IMAX 版同步上映決定，紀念作《Q》升級版 EVANGELION:3.333 亦期間限定 IMAX 上映，為系列首次 IMAX。</p><h4>詳情</h4><p>《新·福音戰士劇場版》1 月 23 日 IMAX 同步上映，《Q:3.333》1 月 8 至 22 日期間限定；3.333 係庵野全面監修 2K 全尺寸全鏡頭重拍版。</p>",
-   "<h4>概要</h4><p>《新·福音战士剧场版》IMAX 版同步上映决定，纪念作《Q》升级版 EVANGELION:3.333 亦期间限定 IMAX 上映，为系列首次 IMAX。</p><h4>详情</h4><p>《新·福音战士剧场版》1 月 23 日 IMAX 同步上映，《Q:3.333》1 月 8 至 22 日期间限定；3.333 为庵野全面监修 2K 全尺寸全镜头重拍版。</p>",
-   "<h4>Overview</h4><p>Shin Evangelion IMAX version was set for simultaneous release, with upgraded Q Evangelion:3.333 in limited IMAX screenings, the series' first IMAX.</p><h4>Details</h4><p>Shin Evangelion IMAX 23 January, Q:3.333 limited 8-22 January; 3.333 was fully supervised by Anno with all cuts re-shot in 2K full size.</p>",
-   "<h4>概要</h4><p>『シン・エヴァンゲリオン劇場版』IMAX版同時公開が決定し、記念して『：Q EVANGELION:3.333』も期間限定IMAX上映されるシリーズ初のIMAXとなった。</p><h4>詳細</h4><p>『シン・エヴァンゲリオン劇場版』は1月23日IMAX同時公開、『Q:3.333』は1月8日～22日期間限定で、3.333は庵野全面監修のもと2Kフルサイズで全カット再撮影された。</p>",
-   "<h4>개요</h4><p>『신 에반게리온 극장판』 IMAX판 동시 개봉이 결정됐고 기념으로 『：Q EVANGELION:3.333』도 기간 한정 IMAX 상영되는 시리즈 첫 IMAX가 됐다.</p><h4>상세</h4><p>『신 에반게리온 극장판』은 1월 23일 IMAX 동시 개봉, 『Q:3.333』은 1월 8~22일 기간 한정이며 3.333은 안노 전면 감수 아래 2K 풀사이즈로 전 컷 재촬영됐다.</p>",
-   "<h4>Resumen</h4><p>Se fijó la versión IMAX de Shin Evangelion simultánea, con Q Evangelion:3.333 mejorada en IMAX limitado, primer IMAX de la serie.</p><h4>Detalles</h4><p>Shin Evangelion IMAX 23 de enero, Q:3.333 limitado 8-22 de enero; 3.333 supervisada por Anno con todos los planos regrabados en 2K.</p>",
-   "<h4>Aperçu</h4><p>La version IMAX de Shin Evangelion simultanée a été fixée, avec Q Evangelion:3.333 amélioré en IMAX limité, premier IMAX de la série.</p><h4>Détails</h4><p>Shin Evangelion IMAX 23 janvier, Q:3.333 limité 8-22 janvier ; 3.333 supervisé par Anno avec tous plans refilmés en 2K.</p>"
+  "images": [
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b08a2b677d152c1fed3b7a09fc012fb.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b3e8c8607adf7448ae459090b30784c0.webp",
+      "altKey": "gal2"
+    }
   ],
-  "d": [
-   "《新·福音戰士劇場版》IMAX 版同步上映決定，紀念作《Q》升級版 EVANGELION:3.333 亦期間限定 IMAX 上映，為系列首次 IMAX。",
-   "《新·福音戰士劇場版》IMAX 版同步上映決定，紀念作《Q》升級版 EVANGELION:3.333 亦期間限定 IMAX 上映，為系列首次 IMAX。",
-   "《新·福音战士剧场版》IMAX 版同步上映决定，纪念作《Q》升级版 EVANGELION:3.333 亦期间限定 IMAX 上映，为系列首次 IMAX。",
-   "Shin Evangelion IMAX version was set for simultaneous release, with upgraded Q Evangelion:3.333 in limited IMAX screenings, the series' first IMAX.",
-   "『シン・エヴァンゲリオン劇場版』IMAX版同時公開が決定し、記念して『：Q EVANGELION:3.333』も期間限定IMAX上映されるシリーズ初のIMAXとなった。",
-   "『신 에반게리온 극장판』 IMAX판 동시 개봉이 결정됐고 기념으로 『：Q EVANGELION:3.333』도 기간 한정 IMAX 상영되는 시리즈 첫 IMAX가 됐다.",
-   "Se fijó la versión IMAX de Shin Evangelion simultánea, con Q Evangelion:3.333 mejorada en IMAX limitado, primer IMAX de la serie.",
-   "La version IMAX de Shin Evangelion simultanée a été fixée, avec Q Evangelion:3.333 amélioré en IMAX limité, premier IMAX de la série."
-  ],
-  "p1": [
-   "日期／期間：2020-12-23",
-   "日期／期間：2020-12-23",
-   "日期／期间：2020-12-23",
-   "Date / Period: 2020-12-23",
-   "日付・期間：2020-12-23",
-   "날짜·기간：2020-12-23",
-   "Fecha / periodo: 2020-12-23",
-   "Date / période: 2020-12-23"
-  ]
- }
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true,
+    "imagesOmitted": "OG image is a resized version of body image 00; counted once."
+  },
+  "updatedAt": "2026-12-25"
 }
