@@ -57,7 +57,7 @@ function collabCardClientHtml(item: CollabShardItem): string {
     )
     .join('');
   return (
-    `<div class="card trivia impactcard collabcard" data-collab-id="${escHtml(item.id)}" data-region="${escHtml(item.regions.join(' '))}"${
+    `<div class="card trivia impactcard collabcard" data-collab-id="${escHtml(item.id)}" data-region="${escHtml(item.regions.join(' '))}" data-share-excerpt="${escHtml(item.short.replace(/<[^>]+>/g, ''))}"${
       item.searchIdx != null ? ` data-search-idx="${item.searchIdx}"` : ''
     }>` +
     `<h2 class="minor cardheading"><a class="cardtitlelink" href="${escHtml(localizedPath(`/collab/${item.slug}/`, eva.lang))}"><span data-i18n="im.${escHtml(item.id)}.t">${extArrowHtml(item.title)}</span>${

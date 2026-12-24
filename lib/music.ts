@@ -164,7 +164,7 @@ function releaseCard(r: Release, detail = false): string {
   const cover = r.cover
     ? `<img class="albcover" src="${esc(thumbUrl(r.cover))}" alt="${esc(r.title)}" loading="lazy" decoding="async" width="480" height="480">`
     : '';
-  return `<article class="albumcard" data-music-id="${esc(r.id)}" id="album-${esc(r.id)}" data-cat="${categoryOf(r)}" data-era="${era}" data-discsearch="${search}">
+  return `<article class="albumcard" data-music-id="${esc(r.id)}" id="album-${esc(r.id)}" data-cat="${categoryOf(r)}" data-era="${era}" data-discsearch="${search}" data-i18n-share="${esc(r.noteKey)}">
   <div class="albtop">${cover}<div class="albhead">
   <div class="head"><h3>${detail ? esc(r.title) : musicLink(r.id, esc(r.title))}</h3>${unconf}</div>
   <p class="albmeta"><span class="metachip">${esc(r.date)}</span><span class="metachip">${esc(r.label)}</span><span class="metachip">${esc(r.catalog)}</span></p>
@@ -217,7 +217,7 @@ export function musicDetails() {
       descriptionKey: song.whereKey,
       image: release?.cover ?? null,
       group: songCategory(song),
-      html: `<article class="albumcard songdetail" data-music-id="${esc(song.id)}">
+      html: `<article class="albumcard songdetail" data-music-id="${esc(song.id)}" data-i18n-share="${esc(song.whereKey)}">
         <div class="albtop">${cover}<div class="albhead">
           <h3>${esc(song.title)}</h3>
           <p><span data-i18n="md.col.artist"></span> · ${esc(song.artist)}</p>

@@ -71,12 +71,39 @@ export function extract(card: Element, section: string): ShareData {
     clean(card.querySelector('h2')) ||
     clean(card.querySelector('.src')) ||
     'EVA ARCHIVE';
-  const paras = Array.from(card.querySelectorAll('p'))
-    .map((p) => clean(p))
-    .filter((x) => x.length > 20 && !x.startsWith(title));
-  const longest = paras.sort((a, b) => b.length - a.length)[0] || '';
+  /* Excerpt is the record's summary field, stamped on the card
+     as data-share-excerpt in the page language at build time
+     (data-i18n-share, lib/localize.ts). Detail pages do not
+     render the summary, so scraping paragraphs here picked a
+     body detail paragraph instead (the longest one) — never
+     reintroduce that. Fallback, for cards with no summary
+     stamp, is the first substantive paragraph. */
+  const stamped = (
+    card.getAttribute('data-share-excerpt') ||
+    card.querySelector('[data-share-excerpt]')?.getAttribute('data-share-excerpt') ||
+    ''
+  )
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const fallback =
+    Array.from(card.querySelectorAll('p'))
+      .filter(
+        (p) =>
+          !p.classList.contains('newsmeta') &&
+          !p.classList.contains('regionline') &&
+          !p.classList.contains('orgline') &&
+          !p.classList.contains('org') &&
+          !p.classList.contains('src') &&
+          !p.closest('.dateline'),
+      )
+      .map((p) => clean(p))
+      .find((x) => x.length > 20 && !x.startsWith(title)) || '';
   const excerpt =
-    longest.length > 220 ? longest.slice(0, 220).replace(/\s+\S*$/, '') + '…' : longest;
+    stamped ||
+    (fallback.length > 220
+      ? fallback.slice(0, 220).replace(/\s+\S*$/, '') + '…'
+      : fallback);
   const img = card.querySelector('img');
   const quote =
     section === 'scenes'

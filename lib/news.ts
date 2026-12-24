@@ -188,7 +188,7 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
   const en = (suf: string): string => (r.i18n[suf] ?? ['', '', '', ''])[3];
   const idx = (newsSearchIdx as Record<string, number>)[rid];
   const out: string[] = [
-    `      <article class="card newscard" data-news-id="${esc(rid)}" data-newscat="${esc(r.category)}" data-region="${esc(r.regions.join(' '))}" data-search="${esc(r.search)}"${idx != null ? ` data-search-idx="${idx}"` : ''}>`,
+    `      <article class="card newscard" data-news-id="${esc(rid)}" data-newscat="${esc(r.category)}" data-region="${esc(r.regions.join(' '))}" data-search="${esc(r.search)}" data-i18n-share="nw.r.${esc(rid)}.short"${idx != null ? ` data-search-idx="${idx}"` : ''}>`,
   ];
   if (r.image) {
     const src = r.image.startsWith('assets/') ? '/' + r.image : r.image;

@@ -168,6 +168,10 @@ const ATTR_KEYS: [string, string][] = [
   ['data-i18n-alt', 'alt'],
   ['data-i18n-h', 'data-h'],
   ['data-copykey', 'data-copy'],
+  /* Share-card excerpt: the record's summary string, localised
+     into data-share-excerpt at build time so lib/share/data.ts
+     never scrapes body paragraphs for the card intro. */
+  ['data-i18n-share', 'data-share-excerpt'],
 ];
 
 /* Localise keyed attributes and point internal links at the same

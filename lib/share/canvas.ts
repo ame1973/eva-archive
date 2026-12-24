@@ -150,6 +150,37 @@ function wrap(
   return lines;
 }
 
+/* Excerpt lines for the card face: when the summary does not
+   fit, cut at the last complete sentence that fits instead of
+   breaking mid-sentence with an ellipsis. The share text keeps
+   the full summary; only the printed card is shortened. A
+   summary whose first sentence alone overflows keeps wrap()'s
+   ellipsis cut. */
+function excerptLinesFor(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  maxWidth: number,
+  maxLines: number,
+): string[] {
+  const fits = (candidate: string): string[] | null => {
+    const lines = wrap(ctx, candidate, maxWidth, maxLines);
+    const joined = lines.join('').replace(/\s+/g, '');
+    return joined === candidate.replace(/\s+/g, '') ? lines : null;
+  };
+  const full = fits(text);
+  if (full) return full;
+  const ends = [
+    ...text.matchAll(/[。！？]+[」』"')\]]*|[.!?]+(?=[\s」』"')\]]|$)/g),
+  ].map((m) => (m.index ?? 0) + m[0].length);
+  for (let i = ends.length - 1; i >= 0; i--) {
+    const candidate = text.slice(0, ends[i]).trim();
+    if (candidate.length < 20) continue;
+    const lines = fits(candidate);
+    if (lines) return lines;
+  }
+  return wrap(ctx, text, maxWidth, maxLines);
+}
+
 export async function renderCard(d: ShareData): Promise<Blob | null> {
   const W = 1080;
   const PAD = 64;
@@ -195,7 +226,7 @@ export async function renderCard(d: ShareData): Promise<Blob | null> {
 
   meas.font = font(400, 38);
   const excerptLines = d.excerpt
-    ? wrap(meas, d.excerpt, W - PAD * 2, d.quote ? 3 : contentImg ? 4 : 7)
+    ? excerptLinesFor(meas, d.excerpt, W - PAD * 2, d.quote ? 3 : contentImg ? 4 : 7)
     : [];
 
   let contentH = 224; /* header */

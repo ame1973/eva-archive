@@ -197,7 +197,7 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
     )
     .join('');
   return (
-    `<div class="card trivia impactcard collabcard" data-collab-id="${esc(r.id)}" data-region="${r.regions.join(' ')}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}">` +
+    `<div class="card trivia impactcard collabcard" data-collab-id="${esc(r.id)}" data-region="${r.regions.join(' ')}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}" data-i18n-share="im.${esc(r.id)}.s">` +
     `<h3><a class="cardtitlelink" href="/collab/${slugFor('collab', r.id)}/"><span data-i18n="im.${r.id}.t">${esc(r.titleFallback)}</span>` +
     (r.unconfirmed
       ? ' <span class="klabel"><span data-i18n="im.unconf">未確認</span></span>'
@@ -216,7 +216,7 @@ export function collabCardHtml(r: CollabRecord, full = false): string {
 /** Detail page: news detail design (see collabCardHtml). */
 function collabDetailHtml(r: CollabRecord): string {
   const out: string[] = [
-    `<article class="card newscard collabcard" data-collab-id="${esc(r.id)}" data-collabcat="${esc(r.category)}" data-region="${esc(r.regions.join(' '))}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}">`,
+    `<article class="card newscard collabcard" data-collab-id="${esc(r.id)}" data-collabcat="${esc(r.category)}" data-region="${esc(r.regions.join(' '))}" data-search="${esc(r.search)}" data-search-idx="${r.searchIdx}" data-i18n-share="im.${esc(r.id)}.s">`,
   ];
   const cover = r.images[0];
   if (cover) {
