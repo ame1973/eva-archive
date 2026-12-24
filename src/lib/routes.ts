@@ -22,6 +22,7 @@ import { localizeHtml } from '../../lib/localize';
 import { uncroppedCardImages } from '../../lib/card-images';
 import impactDict from '../../data/i18n/impact.json';
 import {
+  detailItems,
   detailJsonLd,
   detailMetadata,
   detailParent,
@@ -31,11 +32,13 @@ import {
   type DetailSection,
 } from '../../lib/details';
 import { absoluteUrl, metaDescription, pageJsonLd, siteName } from '../../lib/seo';
+import { slugFor } from '../../lib/slugs';
 import { localizedPath, pickLang, type Lang } from '../../lib/locale';
 import type { EvaMetadata } from '../../lib/metadata';
 import { SPOIL_DT_KEYS, SPOIL_KEYS } from '../../lib/spoil-keys';
 import {
-  ENTITY_LINK_SECTIONS,
+  ENTITY_LINK_DETAIL_SECTIONS,
+  ENTITY_LINK_RECORD_CAP,
   ENTITY_LINK_VIEWS,
   linkEntities,
 } from '../../lib/entity-links';
@@ -138,6 +141,8 @@ export function conciseJsonLd(data: object): object {
   const article = graph.find((node) => node['@type'] === 'Article');
   const event = graph.find((node) => node['@type'] === 'Event');
   const org = graph.find((node) => node['@type'] === 'Organization');
+  const itemList = graph.find((node) => node['@type'] === 'ItemList');
+  const person = graph.find((node) => node['@type'] === 'Person');
   const breadcrumb = crumbs
     ? {
         '@type': 'BreadcrumbList',
@@ -169,6 +174,22 @@ export function conciseJsonLd(data: object): object {
   if (page.primaryImageOfPage)
     webPage.primaryImageOfPage = page.primaryImageOfPage;
   if (!article) {
+    if (itemList || person) {
+      if (page['@type'] === 'CollectionPage') {
+        webPage.url = page.url;
+        webPage.description = page.description;
+      }
+      if (page.mainEntity) webPage.mainEntity = page.mainEntity;
+      return {
+        '@context': 'https://schema.org',
+        '@graph': [
+          webPage,
+          ...(person ? [person] : []),
+          ...(itemList ? [itemList] : []),
+          ...(breadcrumb ? [breadcrumb] : []),
+        ],
+      };
+    }
     const out: Record<string, unknown> = {
       '@context': 'https://schema.org',
       ...webPage,
@@ -240,6 +261,40 @@ function promoteFirstImage(html: string): string {
   );
 }
 
+
+/** ItemList entries for card-list hub views (2026-12-24). */
+function viewItems(
+  view: string,
+  lang: Lang,
+): { name: string; url: string }[] | undefined {
+  const sections: Record<string, DetailSection> = {
+    people: 'people', codex: 'codex', scenes: 'scenes',
+    games: 'games', impact: 'impact', music: 'music',
+  };
+  const section = sections[view];
+  if (view === 'glossary') {
+    return detailItems('codex')
+      .filter((item) => item.group === 'tech' || item.group === 'term')
+      .map((item) => ({
+        name: pickLang(item.titles, lang),
+        url: localizedPath(item.path, lang),
+      }));
+  }
+  if (view === 'news' || view === 'collab') {
+    /* Hub page 1 lists the newest records (full archive is in
+       pagination/category pages, each with its own ItemList). */
+    return detailItems(view).slice(0, 30).map((item) => ({
+      name: pickLang(item.titles, lang),
+      url: localizedPath(item.path, lang),
+    }));
+  }
+  if (!section) return undefined;
+  return detailItems(section).map((item) => ({
+    name: pickLang(item.titles, lang),
+    url: localizedPath(item.path, lang),
+  }));
+}
+
 export function renderView(view: string, lang: Lang): RenderedPage | null {
   const page = getPage(view, lang);
   if (!page) return null;
@@ -253,7 +308,7 @@ export function renderView(view: string, lang: Lang): RenderedPage | null {
        entity links to its detail page (lib/entity-links.ts). */
     html: linkArchiveViews(ENTITY_LINK_VIEWS.has(view) ? linkEntities(body, lang) : body, view, lang),
     metadata: pageMetadata(view, undefined, lang),
-    jsonLd: [pageJsonLdFor(view, lang)],
+    jsonLd: [pageJsonLdFor(view, lang, viewItems(view, lang))],
   };
 }
 
@@ -277,10 +332,16 @@ export function renderDetail(
   return {
     runtimeView: section === 'people' ? 'codex' : section,
     shellView: detailParent(item),
-    /* People/codex/scenes detail prose links other entities'
-       first mentions; never the page's own entity. */
-    html: ENTITY_LINK_SECTIONS.has(section)
-      ? linkEntities(body, lang, { selfId: `${section}:${item.id}` })
+    /* Detail prose links other entities' first mentions; never
+       the page's own entity. News/collab/impact cap at 8. */
+    html: ENTITY_LINK_DETAIL_SECTIONS.has(section)
+      ? linkEntities(body, lang, {
+          selfId: `${section}:${item.id}`,
+          maxLinks:
+            section === 'news' || section === 'collab' || section === 'impact'
+              ? ENTITY_LINK_RECORD_CAP
+              : undefined,
+        })
       : body,
     metadata,
     jsonLd: [conciseJsonLd(detailJsonLd(item, lang, metadata.openGraph.images[0].url))],
@@ -302,10 +363,16 @@ function listingMetadata(base: EvaMetadata, lang: Lang, name: string, descriptio
   };
 }
 
-function listingGraph(view: string, lang: Lang, metadata: EvaMetadata) {
+function listingGraph(
+  view: string,
+  lang: Lang,
+  metadata: EvaMetadata,
+  items?: { name: string; url: string }[],
+) {
   return conciseJsonLd(pageJsonLd({
     view, lang, name: metadata.title, description: metadata.description,
     path: metadata.alternates.canonical, image: metadata.openGraph.images[0].url,
+    items,
   }));
 }
 
@@ -341,7 +408,10 @@ export function renderNewsPage(
     shellView: 'news',
     html: slimHtml(promoteFirstImage(content.html)),
     metadata,
-    jsonLd: [listingGraph('news', lang, metadata)],
+    jsonLd: [listingGraph('news', lang, metadata, entries.map((entry) => ({
+      name: pickLang(entry.i18n.t, lang),
+      url: localizedPath(`/news/${slugFor('news', entry.id)}/`, lang),
+    })))],
     slim: true,
     newsPage: pageNumber,
     prevHref:
@@ -375,8 +445,14 @@ export function renderCollabCategoryPage(
   const name = category + ' · ' + base.title.split(/ \| |｜/)[0];
   const records = collabCategoryRecords(cat);
   const offset = (pageNumber - 1) * COLLAB_CATEGORY_PER_PAGE;
-  const examples = records.slice(offset, offset + 2).map((item) => pickLang(item.i18n.t, lang));
-  const metadata = listingMetadata(base, lang, name, [category, ...examples].join(' · '));
+  const pageRecords = records.slice(offset, offset + COLLAB_CATEGORY_PER_PAGE);
+  /* Description is the category scope intro, not example card
+     titles (2026-12-24). */
+  const intro = pickLang(
+    (impactDict as Record<string, string[]>)[`co.intro.${cat}`] ?? [],
+    lang,
+  );
+  const metadata = listingMetadata(base, lang, name, intro || category);
   const pagePath = (n: number) =>
     localizedPath(collabCategoryPath(cat, n), lang);
   return {
@@ -391,7 +467,10 @@ export function renderCollabCategoryPage(
       ),
     ),
     metadata,
-    jsonLd: [listingGraph('collab', lang, metadata)],
+    jsonLd: [listingGraph('collab', lang, metadata, pageRecords.map((item) => ({
+      name: pickLang(item.i18n.t, lang),
+      url: localizedPath(`/collab/${slugFor('collab', item.id)}/`, lang),
+    })))],
     slim: true,
     crumbTitle: label,
     prevHref:
@@ -438,7 +517,11 @@ export function renderCollabYearPage(
     shellView: 'collab',
     html,
     metadata,
-    jsonLd: [listingGraph('collab', lang, metadata)],
+    jsonLd: [listingGraph('collab', lang, metadata,
+      [...group.records, ...group.undated].map((item) => ({
+        name: pickLang(item.i18n.t, lang),
+        url: localizedPath(`/collab/${slugFor('collab', item.id)}/`, lang),
+      })))],
     slim: true,
     crumbTitle:
       group.year === null

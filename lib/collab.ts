@@ -341,7 +341,14 @@ export function collabCategoryKey(cat: CollabCategory): string {
 }
 
 export function collabCategoryRecords(cat: CollabCategory): CollabRecord[] {
-  return listed.filter((r) => r.category === cat);
+  /* Newest first (2026-12-24): category landing pages previously
+     opened on the oldest records, weakening the current-year
+     search signal. Undated records sort last. */
+  const dateOf = (r: CollabRecord) =>
+    r.publishedAt ?? r.eventPeriod?.start ?? '';
+  return listed
+    .filter((r) => r.category === cat)
+    .sort((a, b) => dateOf(b).localeCompare(dateOf(a)));
 }
 
 /** Static pages per category at COLLAB_CATEGORY_PER_PAGE each.

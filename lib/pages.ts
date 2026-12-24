@@ -150,7 +150,19 @@ export function getPage(
   const cacheKey = `${lang}:${baseKey}`;
   let localised = localisedCache.get(cacheKey);
   if (!localised) {
-    localised = { html: localizeHtml(base.html, lang) };
+    let html = localizeHtml(base.html, lang);
+    /* Hub H1 carries the work's full name, matching the title
+       (2026-12-24); navigation labels keep the short name. */
+    const seoName = PAGE_META[view]?.seoName;
+    if (seoName && view !== 'home') {
+      const label = pickLang(seoName, lang)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;');
+      html = html.replace(
+        /<h1 class="pageh1">[\s\S]*?<\/h1>/,
+        `<h1 class="pageh1"><span>${label}</span></h1>`,
+      );
+    }
+    localised = { html };
     localisedCache.set(cacheKey, localised);
   }
   return localised;
@@ -159,6 +171,9 @@ export function getPage(
 export interface PageMetaEntry {
   img: string;
   name: string[] | null;
+  /** Hub title/H1 with the work's full name (2026-12-24); the
+   *  short `name` stays for navigation and labels. */
+  seoName?: string[];
   desc: string[];
 }
 export const PAGE_META = pageMeta as unknown as Record<string, PageMetaEntry>;
@@ -177,7 +192,7 @@ export function pageMetadata(
     (uiDict as Record<string, string[]>)['ui.title'],
     lang,
   );
-  const name = m.name ? pickLang(m.name, lang) : null;
+  const name = m.seoName ? pickLang(m.seoName, lang) : m.name ? pickLang(m.name, lang) : null;
   const title = name ? name + (lang === 'en' ? ' | ' : '｜') + site : site;
   const desc = pickLang(m.desc, lang);
   // Every section page shares with the designed brand OG card in
@@ -224,14 +239,16 @@ export function pageMetadata(
 export function pageJsonLdFor(
   view: string,
   lang: Lang = DEFAULT_LANG,
+  items?: { name: string; url: string }[],
 ): object {
   const m = PAGE_META[view] ?? PAGE_META.home;
   const img = `/assets/images/og-${lang}.png`;
   return pageJsonLd({
     view,
-    name: m.name ? pickLang(m.name, lang) : siteName(lang),
+    name: m.seoName ? pickLang(m.seoName, lang) : m.name ? pickLang(m.name, lang) : siteName(lang),
     description: pickLang(m.desc, lang),
     image: img,
     lang,
+    items,
   });
 }
