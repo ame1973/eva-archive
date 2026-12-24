@@ -1,83 +1,149 @@
 {
- "id": "eva-12733",
- "publishedAt": "2021-02-10",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/12733",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-02-10"
-  }
- ],
- "category": "food",
- "regions": [
-  "jp"
- ],
- "search": "JR 東日本車站購買福音戰士美食商品，抽獎贈原創環保袋 Buy Evangelion Gourmet Goods at JR East Stations for Eco-Bag Draw JR東日本各駅でエヴァグルメ商品購入、エコバッグ抽選プレゼント|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/12733",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 2 月 10 日",
-   "2021 年 2 月 10 日",
-   "2021 年 2 月 10 日",
-   "10 Feb 2021",
-   "2021年2月10日",
-   "2021년 2월 10일",
-   "10 feb 2021",
-   "10 févr. 2021"
+  "id": "eva-12733",
+  "publishedAt": "2021-02-10",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2021-02-15",
+    "end": "2021-03-28"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/12733",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-02-10"
+    }
   ],
-  "t": [
-   "JR 東日本車站購買福音戰士美食商品，抽獎贈原創環保袋",
-   "JR 東日本車站購買福音戰士美食商品，抽獎贈原創環保袋",
-   "JR 东日本车站购买福音战士美食商品，抽奖赠原创环保袋",
-   "Buy Evangelion Gourmet Goods at JR East Stations for Eco-Bag Draw",
-   "JR東日本各駅でエヴァグルメ商品購入、エコバッグ抽選プレゼント",
-   "JR 동일본 각 역에서 에바 미식 상품 구매, 에코백 추첨 증정",
-   "Compra productos gourmet Evangelion en estaciones JR East y sorteo de bolsa ecológica",
-   "Produits gourmets Evangelion en gares JR East, tirage sac éco"
+  "category": "food",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "因疫情取消福音戰士美食巡遊，原定獎品原創環保袋改在 JR 東日本車站指定店購買美食商品時抽獎贈送。",
-   "因疫情取消福音戰士美食巡遊，原定獎品原創環保袋改喺 JR 東日本車站指定店購買美食商品時抽獎贈送。",
-   "因疫情取消福音战士美食巡游，原定奖品原创环保袋改在 JR 东日本车站指定店购买美食商品时抽奖赠送。",
-   "With the Evangelion Gourmet Rally cancelled for COVID-19, its original eco-bag prize was instead drawn among gourmet goods purchases at JR East station shops.",
-   "新型コロナウイルスの状況で「エヴァンゲリオングルメラリー」が中止となり、賞品のオリジナルエコバッグはJR東日本各駅対象店舗でグルメ商品購入時の抽選プレゼントになった。",
-   "코로나19 상황으로 에반게리온 미식 랠리가 취소돼 상품인 오리지널 에코백은 JR 동일본 각 역 대상 점포에서 미식 상품 구매 시 추첨 증정이 됐다.",
-   "Cancelado el Rally Gourmet Evangelion por COVID-19, su bolsa ecológica original se sorteó entre compras gourmet en tiendas de estaciones JR East.",
-   "Rallye Gourmet Evangelion annulé pour COVID-19, son sac éco original tiré au sort parmi les achats gourmets en boutiques de gares JR East."
+  "search": "JR東日本 JR East エヴァンゲリオングルメラリー 美食巡遊 オリジナルエコバッグ 環保袋 スタンプラリー 集章 |cat.news",
+  "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4ae3997b4a0e2dd47c24ed3118360c1c.webp",
+  "link": "https://www.eva-info.jp/12733",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 2 月 10 日",
+      "2021 年 2 月 10 日",
+      "2021 年 2 月 10 日",
+      "10 Feb 2021",
+      "2021年2月10日",
+      "2021년 2월 10일",
+      "10 feb 2021",
+      "10 févr. 2021"
+    ],
+    "t": [
+      "JR 東日本車站購買福音戰士美食商品，抽獎贈原創環保袋",
+      "JR 東日本車站購買福音戰士美食商品，抽獎贈原創環保袋",
+      "JR 东日本车站购买福音战士美食商品，抽奖赠原创环保袋",
+      "Buy Evangelion Gourmet Goods at JR East Stations for Eco-Bag Draw",
+      "JR東日本各駅でエヴァグルメ商品購入、エコバッグ抽選プレゼント",
+      "JR 동일본 각 역에서 에바 미식 상품 구매, 에코백 추첨 증정",
+      "Compra productos gourmet Evangelion en estaciones JR East y sorteo de bolsa ecológica",
+      "Produits gourmets Evangelion en gares JR East, tirage sac éco"
+    ],
+    "short": [
+      "因疫情取消福音戰士美食巡遊，原定獎品原創環保袋改在 JR 東日本車站指定店購買美食商品時抽獎贈送。",
+      "因疫情取消福音戰士美食巡遊，原定獎品原創環保袋改在 JR 東日本車站指定店購買美食商品時抽獎贈送。",
+      "因疫情取消福音战士美食巡游，原定奖品原创环保袋改在 JR 东日本车站指定店购买美食商品时抽奖赠送。",
+      "With the Evangelion Gourmet Rally cancelled for COVID-19, its original eco-bag prize was instead drawn among gourmet goods purchases at JR East station shops.",
+      "新型コロナウイルスの状況で「エヴァンゲリオングルメラリー」が中止となり、賞品のオリジナルエコバッグはJR東日本各駅対象店舗でグルメ商品購入時の抽選プレゼントになった。",
+      "코로나19 상황으로 에반게리온 미식 랠리가 취소돼 상품인 오리지널 에코백은 JR 동일본 각 역 대상 점포에서 미식 상품 구매 시 추첨 증정이 됐다.",
+      "Cancelado el Rally Gourmet Evangelion por COVID-19, su bolsa ecológica original se sorteó entre compras gourmet en tiendas de estaciones JR East.",
+      "Rallye Gourmet Evangelion annulé pour COVID-19, son sac éco original tiré au sort parmi les achats gourmets en boutiques de gares JR East."
+    ],
+    "full": [
+      "<h4>概要</h4><p>JR 東日本原定與「JR 東日本福音戰士集章活動 全站達成計劃」同時舉行的「福音戰士美食巡遊」，因新型冠狀病毒感染情況取消。原定作為獎品的原創環保袋，改為在 JR 東日本各站指定店舖購買福音戰士美食商品的顧客之間抽獎贈送，2021 年 2 月 10 日（星期三）公布。</p><h4>詳情</h4><p>抽獎期為 2021 年 2 月 15 日（星期一）至 3 月 28 日（星期日）；在指定店舖每購買一件福音戰士美食商品可參加抽獎一次，抽中「當選籤」的顧客獲贈原創環保袋，送完即止。指定店舖為 JR 東日本各站售賣福音戰士美食商品的站內（エキナカ）與站外（エキソト）店舖，以活動 POP 為標記；公布圖片的表格列出各地區指定店舖、對象商品與售價（例如便當、甜品與飲品等，價格各異）。集章活動等其他延期企劃，公布指舉行時期決定後另行通知。</p><h4>相關資訊</h4><p>詳情連結為 JR 東日本 2021 年 2 月 10 日新聞稿 PDF（2026 年 12 月 24 日查閱時回 403，未能再核對全文；店舖與商品以公布圖片表格為準）。</p>",
+      "<h4>概要</h4><p>JR 東日本原定與「JR 東日本福音戰士集章活動 全站達成計劃」同時舉行的「福音戰士美食巡遊」，因新型冠狀病毒感染情況取消。原定作為獎品的原創環保袋，改為在 JR 東日本各站指定店舖購買福音戰士美食商品的顧客之間抽獎贈送，2021 年 2 月 10 日（星期三）公布。</p><h4>詳情</h4><p>抽獎期為 2021 年 2 月 15 日（星期一）至 3 月 28 日（星期日）；在指定店舖每購買一件福音戰士美食商品可參加抽獎一次，抽中「當選籤」的顧客獲贈原創環保袋，送完即止。指定店舖為 JR 東日本各站售賣福音戰士美食商品的站內（エキナカ）與站外（エキソト）店舖，以活動 POP 為標記；公布圖片的表格列出各地區指定店舖、對象商品與售價（例如便當、甜品與飲品等，價格各異）。集章活動等其他延期企劃，公布指舉行時期決定後另行通知。</p><h4>相關資訊</h4><p>詳情連結為 JR 東日本 2021 年 2 月 10 日新聞稿 PDF（2026 年 12 月 24 日查閱時回 403，未能再核對全文；店舖與商品以公布圖片表格為準）。</p>",
+      "<h4>概要</h4><p>JR 东日本原定与“JR 东日本福音战士集章活动 全站达成计划”同时举行的“福音战士美食巡游”，因新型冠状病毒感染情况取消。原定作为奖品的原创环保袋，改为在 JR 东日本各站指定店舖购买福音战士美食商品的顾客之间抽奖赠送，2021 年 2 月 10 日（星期三）公布。</p><h4>详情</h4><p>抽奖期为 2021 年 2 月 15 日（星期一）至 3 月 28 日（星期日）；在指定店舖每购买一件福音战士美食商品可参加抽奖一次，抽中“当选签”的顾客获赠原创环保袋，送完即止。指定店舖为 JR 东日本各站售卖福音战士美食商品的站内（エキナカ）与站外（エキソト）店舖，以活动 POP 为标记；公布图片的表格列出各地区指定店舖、对象商品与售价（例如便当、甜品与饮品等，价格各异）。集章活动等其他延期企划，公布指举行时期决定后另行通知。</p><h4>相关信息</h4><p>详情连结为 JR 东日本 2021 年 2 月 10 日新闻稿 PDF（2026 年 12 月 24 日查阅时回 403，未能再核对全文；店舖与商品以公布图片表格为准）。</p>",
+      "<h4>Overview</h4><p>The Evangelion Gourmet Rally, planned alongside the JR East Evangelion Stamp Rally All-Stations Plan, was cancelled in view of COVID-19 infections. The original eco-bag prepared as its prize was instead given by lottery to customers buying Evangelion gourmet goods at participating JR East station stores, as announced on Wednesday 10 February 2021.</p><h4>Details</h4><p>The lottery ran from Monday 15 February to Sunday 28 March 2021; each Evangelion gourmet item bought at a participating store earned one draw, and customers drawing a winning ticket received the original eco-bag, while stocks lasted. Participating stores were the in-station (ekinaka) and outside-station (ekisoto) shops at JR East stations selling Evangelion gourmet goods, marked by the campaign POP; the tables in the announcement images listed participating stores by area, target products and prices (such as bento, sweets and drinks at various prices). Other postponed projects including the stamp rally would be announced again once their timing was decided.</p><h4>Related</h4><p>The detail link was JR East's press-release PDF of 10 February 2021 (returned 403 when checked on 24 December 2026, so its full text could not be re-verified; stores and products follow the tables in the announcement images).</p>",
+      "<h4>概要</h4><p>「JR東日本 エヴァンゲリオンスタンプラリー 全駅達成計画」と同時開催を予定していた「エヴァンゲリオングルメラリー」は、新型コロナウイルス感染症の感染状況を鑑み中止となった。賞品として用意されていたオリジナルエコバッグは、JR東日本各駅の対象店舗でエヴァンゲリオングルメ商品を購入した客への抽選プレゼントに変更され、2021年2月10日（水）に発表された。</p><h4>詳細</h4><p>期間は2021年2月15日（月）から3月28日（日）までで、対象店舗でエヴァンゲリオングルメ商品を買い上げるごとに1回抽選に参加でき、「当選くじ」が出た客にオリジナルエコバッグがプレゼントされた。エコバッグがなくなり次第終了。対象店舗はJR東日本各駅のエヴァンゲリオングルメ商品を販売するエキナカ・エキソト店舗で、POPが目印とされた。発表画像の表には地域ごとの対象店舗、対象商品と価格（弁当、スイーツ、飲料など、価格は商品により異なる）が掲載された。スタンプラリー他、延期する企画については開催時期が決定次第改めて知らせるとされた。</p><h4>関連情報</h4><p>詳細リンクはJR東日本の2021年2月10日付プレスリリースPDF（2026年12月24日確認時に403で全文を再確認できなかった。店舗と商品は発表画像の表による）。</p>",
+      "<h4>개요</h4><p>「JR 동일본 에반게리온 스탬프 랠리 전역 달성 계획」과 동시 개최 예정이던 「에반게리온 미식 랠리」는 코로나19 감염 상황을 고려해 취소됐다. 상품으로 준비됐던 오리지널 에코백은 JR 동일본 각 역 대상 점포에서 에반게리온 미식 상품을 구매한 고객에게 추첨으로 증정하는 것으로 바뀌어 2021년 2월 10일 수요일에 발표됐다.</p><h4>상세</h4><p>기간은 2021년 2월 15일 월요일부터 3월 28일 일요일까지였고, 대상 점포에서 에반게리온 미식 상품을 구매할 때마다 추첨에 1회 참여할 수 있었으며 「당첨 제비」가 나온 고객에게 오리지널 에코백을 증정했다. 에코백이 없어지면 종료됐다. 대상 점포는 JR 동일본 각 역에서 에반게리온 미식 상품을 판매하는 역 구내(에키나카)와 역 밖(에키소토) 점포로, POP가 표지였다. 발표 이미지의 표에는 지역별 대상 점포, 대상 상품과 가격(도시락, 디저트, 음료 등, 가격은 상품마다 다름)이 실렸다. 스탬프 랠리 등 연기된 기획은 개최 시기가 정해지는 대로 다시 알리기로 했다.</p><h4>관련 정보</h4><p>상세 링크는 JR 동일본의 2021년 2월 10일자 보도자료 PDF였다(2026년 12월 24일 확인 시 403이라 전문을 재확인하지 못했다. 점포와 상품은 발표 이미지 표 기준).</p>",
+      "<h4>Resumen</h4><p>El Rally Gastronómico Evangelion, previsto junto al plan de sellos de JR East, se canceló por la situación de infecciones de COVID-19. La bolsa ecológica original preparada como premio se entregó en su lugar por sorteo a clientes que compraran productos gastronómicos Evangelion en tiendas participantes de estaciones de JR East, según se anunció el miércoles 10 de febrero de 2021.</p><h4>Detalles</h4><p>El sorteo fue del lunes 15 de febrero al domingo 28 de marzo de 2021; cada producto gastronómico Evangelion comprado en una tienda participante daba una participación, y quienes sacaran un boleto ganador recibían la bolsa ecológica original, hasta agotar existencias. Las tiendas participantes eran las de dentro (ekinaka) y fuera (ekisoto) de las estaciones de JR East que vendían esos productos, señaladas con el POP de la campaña; las tablas de las imágenes del anuncio enumeraban tiendas por zona, productos y precios (como bentō, dulces y bebidas a precios diversos). Los demás proyectos aplazados, incluido el rally de sellos, se anunciarían de nuevo cuando se decidiera su fecha.</p><h4>Relacionado</h4><p>El enlace de detalle era el PDF de prensa de JR East del 10 de febrero de 2021 (devolvió 403 al consultarlo el 24 de diciembre de 2026, sin poder reverificar el texto completo; tiendas y productos siguen las tablas de las imágenes).</p>",
+      "<h4>Aperçu</h4><p>Le Rallye gastronomique Evangelion, prévu en même temps que le rallye de tampons JR East, a été annulé en raison des infections de COVID-19. Le sac écologique original préparé comme prix a été offert à la place par tirage aux clients achetant des produits gastronomiques Evangelion dans les boutiques participantes des gares JR East, comme annoncé le mercredi 10 février 2021.</p><h4>Détails</h4><p>Le tirage a eu lieu du lundi 15 février au dimanche 28 mars 2021 ; chaque produit gastronomique Evangelion acheté dans une boutique participante donnait une participation, et les clients tirant un ticket gagnant recevaient le sac écologique original, jusqu'à épuisement. Les boutiques participantes étaient celles dans les gares (ekinaka) et hors gares (ekisoto) de JR East vendant ces produits, signalées par le POP de la campagne ; les tableaux des images de l'annonce listaient les boutiques par zone, les produits et les prix (bentō, douceurs et boissons à prix divers). Les autres projets reportés, dont le rallye de tampons, devaient être annoncés à nouveau une fois leur période décidée.</p><h4>Liens</h4><p>Le lien de détail était le PDF de presse JR East du 10 février 2021 (403 lors de la vérification du 24 décembre 2026, texte complet non revérifiable ; boutiques et produits selon les tableaux des images).</p>"
+    ],
+    "d": [
+      "因疫情取消福音戰士美食巡遊，原定獎品原創環保袋改在 JR 東日本車站指定店購買美食商品時抽獎贈送。",
+      "因疫情取消福音戰士美食巡遊，原定獎品原創環保袋改在 JR 東日本車站指定店購買美食商品時抽獎贈送。",
+      "因疫情取消福音战士美食巡游，原定奖品原创环保袋改在 JR 东日本车站指定店购买美食商品时抽奖赠送。",
+      "With the Evangelion Gourmet Rally cancelled for COVID-19, its original eco-bag prize was instead drawn among gourmet goods purchases at JR East station shops.",
+      "新型コロナウイルスの状況で「エヴァンゲリオングルメラリー」が中止となり、賞品のオリジナルエコバッグはJR東日本各駅対象店舗でグルメ商品購入時の抽選プレゼントになった。",
+      "코로나19 상황으로 에반게리온 미식 랠리가 취소돼 상품인 오리지널 에코백은 JR 동일본 각 역 대상 점포에서 미식 상품 구매 시 추첨 증정이 됐다.",
+      "Cancelado el Rally Gourmet Evangelion por COVID-19, su bolsa ecológica original se sorteó entre compras gourmet en tiendas de estaciones JR East.",
+      "Rallye Gourmet Evangelion annulé pour COVID-19, son sac éco original tiré au sort parmi les achats gourmets en boutiques de gares JR East."
+    ],
+    "p1": [
+      "抽獎期：2021-02-15 至 2021-03-28",
+      "抽獎期：2021-02-15 至 2021-03-28",
+      "抽奖期：2021-02-15 至 2021-03-28",
+      "Lottery: 15 Feb–28 Mar 2021",
+      "期間：2021-02-15〜2021-03-28",
+      "기간: 2021-02-15~2021-03-28",
+      "Sorteo: 15 feb–28 mar 2021",
+      "Tirage : 15 févr.–28 mars 2021"
+    ],
+    "p2": [
+      "指定店：JR 東日本站內／站外美食商品店",
+      "指定店：JR 東日本站內／站外美食商品店",
+      "指定店：JR 东日本站内／站外美食商品店",
+      "Stores: JR East ekinaka/ekisoto gourmet shops",
+      "対象店舗：JR東日本エキナカ・エキソト店舗",
+      "대상 점포: JR 동일본 역 구내/역 밖 점포",
+      "Tiendas: ekinaka/ekisoto de JR East",
+      "Boutiques : ekinaka/ekisoto JR East"
+    ],
+    "gal1": [
+      "抽獎海報：初號機、碇真嗣與環保袋",
+      "抽獎海報：初號機、碇真嗣與環保袋",
+      "抽奖海报：初号机、碇真嗣与环保袋",
+      "Lottery poster: Unit-01, Shinji Ikari and the eco-bag",
+      "抽選ポスター：初号機、碇シンジとエコバッグ",
+      "추첨 포스터: 초호기, 이카리 신지와 에코백",
+      "Cartel del sorteo: Unidad-01, Shinji Ikari y la bolsa",
+      "Affiche du tirage : Unité-01, Shinji Ikari et le sac"
+    ],
+    "gal2": [
+      "指定店舖、對象商品與售價表（上）",
+      "指定店舖、對象商品與售價表（上）",
+      "指定店舖、对象商品与售价表（上）",
+      "Participating stores, products and prices table (part 1)",
+      "対象店舗・対象商品・価格表（前半）",
+      "대상 점포·대상 상품·가격표(전반)",
+      "Tabla de tiendas, productos y precios (parte 1)",
+      "Tableau des boutiques, produits et prix (partie 1)"
+    ],
+    "gal3": [
+      "指定店舖、對象商品與售價表（下）",
+      "指定店舖、對象商品與售價表（下）",
+      "指定店舖、对象商品与售价表（下）",
+      "Participating stores, products and prices table (part 2)",
+      "対象店舗・対象商品・価格表（後半）",
+      "대상 점포·대상 상품·가격표(후반)",
+      "Tabla de tiendas, productos y precios (parte 2)",
+      "Tableau des boutiques, produits et prix (partie 2)"
+    ]
+  },
+  "related": [
+    "collab:e222"
   ],
-  "full": [
-   "<h4>概要</h4><p>因疫情取消福音戰士美食巡遊，原定獎品原創環保袋改在 JR 東日本車站指定店購買美食商品時抽獎贈送。</p><h4>詳情</h4><p>活動期 2 月 15 日至 3 月 28 日，每購買一件可抽一次，抽中即贈，送完即止。</p>",
-   "<h4>概要</h4><p>因疫情取消福音戰士美食巡遊，原定獎品原創環保袋改喺 JR 東日本車站指定店購買美食商品時抽獎贈送。</p><h4>詳情</h4><p>活動期 2 月 15 日至 3 月 28 日，每購買一件可抽一次，抽中即贈，送完即止。</p>",
-   "<h4>概要</h4><p>因疫情取消福音战士美食巡游，原定奖品原创环保袋改在 JR 东日本车站指定店购买美食商品时抽奖赠送。</p><h4>详情</h4><p>活动期 2 月 15 日至 3 月 28 日，每购买一件可抽一次，抽中即赠，送完即止。</p>",
-   "<h4>Overview</h4><p>With the Evangelion Gourmet Rally cancelled for COVID-19, its original eco-bag prize was instead drawn among gourmet goods purchases at JR East station shops.</p><h4>Details</h4><p>From 15 February to 28 March, each purchase entered one draw, winning tickets receiving the bag while stocks lasted.</p>",
-   "<h4>概要</h4><p>新型コロナウイルスの状況で「エヴァンゲリオングルメラリー」が中止となり、賞品のオリジナルエコバッグはJR東日本各駅対象店舗でグルメ商品購入時の抽選プレゼントになった。</p><h4>詳細</h4><p>2月15日から3月28日まで、対象商品お買い上げごとに1回抽選に参加でき、当選くじでエコバッグが進呈され、なくなり次第終了だった。</p>",
-   "<h4>개요</h4><p>코로나19 상황으로 에반게리온 미식 랠리가 취소돼 상품인 오리지널 에코백은 JR 동일본 각 역 대상 점포에서 미식 상품 구매 시 추첨 증정이 됐다.</p><h4>상세</h4><p>2월 15일부터 3월 28일까지 대상 상품 구매마다 1회 추첨에 참여할 수 있었고 당첨 시 에코백이 증정됐으며 소진 시 종료였다.</p>",
-   "<h4>Resumen</h4><p>Cancelado el Rally Gourmet Evangelion por COVID-19, su bolsa ecológica original se sorteó entre compras gourmet en tiendas de estaciones JR East.</p><h4>Detalles</h4><p>Del 15 de febrero al 28 de marzo, cada compra daba un sorteo, boleto ganador recibía la bolsa hasta agotar existencias.</p>",
-   "<h4>Aperçu</h4><p>Rallye Gourmet Evangelion annulé pour COVID-19, son sac éco original tiré au sort parmi les achats gourmets en boutiques de gares JR East.</p><h4>Détails</h4><p>Du 15 février au 28 mars, chaque achat donnait un tirage, ticket gagnant recevant le sac dans la limite des stocks.</p>"
+  "images": [
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1893b34de1f1a9cf433f4e0ef9617ab8.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e295e4819869abab2e2674331336b377.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-97d503fbc66cdfbaab18c66b0f7ccef6.webp",
+      "altKey": "gal3"
+    }
   ],
-  "d": [
-   "因疫情取消福音戰士美食巡遊，原定獎品原創環保袋改在 JR 東日本車站指定店購買美食商品時抽獎贈送。",
-   "因疫情取消福音戰士美食巡遊，原定獎品原創環保袋改喺 JR 東日本車站指定店購買美食商品時抽獎贈送。",
-   "因疫情取消福音战士美食巡游，原定奖品原创环保袋改在 JR 东日本车站指定店购买美食商品时抽奖赠送。",
-   "With the Evangelion Gourmet Rally cancelled for COVID-19, its original eco-bag prize was instead drawn among gourmet goods purchases at JR East station shops.",
-   "新型コロナウイルスの状況で「エヴァンゲリオングルメラリー」が中止となり、賞品のオリジナルエコバッグはJR東日本各駅対象店舗でグルメ商品購入時の抽選プレゼントになった。",
-   "코로나19 상황으로 에반게리온 미식 랠리가 취소돼 상품인 오리지널 에코백은 JR 동일본 각 역 대상 점포에서 미식 상품 구매 시 추첨 증정이 됐다.",
-   "Cancelado el Rally Gourmet Evangelion por COVID-19, su bolsa ecológica original se sorteó entre compras gourmet en tiendas de estaciones JR East.",
-   "Rallye Gourmet Evangelion annulé pour COVID-19, son sac éco original tiré au sort parmi les achats gourmets en boutiques de gares JR East."
-  ],
-  "p1": [
-   "日期／期間：2021-02-10",
-   "日期／期間：2021-02-10",
-   "日期／期间：2021-02-10",
-   "Date / Period: 2021-02-10",
-   "日付・期間：2021-02-10",
-   "날짜·기간：2021-02-10",
-   "Fecha / periodo: 2021-02-10",
-   "Date / période: 2021-02-10"
-  ]
- }
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true,
+    "imagesOmitted": "OG image ecobug.jpg is a near-duplicate crop of body image 00 (same banner); counted once, body version kept."
+  },
+  "updatedAt": "2026-12-24"
 }

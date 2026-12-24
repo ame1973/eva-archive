@@ -1,83 +1,243 @@
 {
- "id": "eva-12555",
- "publishedAt": "2021-01-28",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/12555",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-01-28"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVASTORE LIMITED 在札幌、神戶、靜岡陸續舉行 EVASTORE LIMITED Coming to Sapporo, Kobe and Shizuoka EVASTORE LIMITED、札幌・神戸・静岡で続々開催|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/12555",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2021 年 1 月 28 日",
-   "2021 年 1 月 28 日",
-   "2021 年 1 月 28 日",
-   "28 Jan 2021",
-   "2021年1月28日",
-   "2021년 1월 28일",
-   "28 ene 2021",
-   "28 janv. 2021"
+  "id": "eva-12555",
+  "publishedAt": "2021-01-28",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/12555",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-01-28"
+    }
   ],
-  "t": [
-   "EVASTORE LIMITED 在札幌、神戶、靜岡陸續舉行",
-   "EVASTORE LIMITED 在札幌、神戶、靜岡陸續舉行",
-   "EVASTORE LIMITED 在札幌、神户、静冈陆续举行",
-   "EVASTORE LIMITED Coming to Sapporo, Kobe and Shizuoka",
-   "EVASTORE LIMITED、札幌・神戸・静岡で続々開催",
-   "EVASTORE LIMITED, 삿포로·고베·시즈오카에서 속속 개최",
-   "EVASTORE LIMITED llega a Sapporo, Kobe y Shizuoka",
-   "EVASTORE LIMITED arrive à Sapporo, Kobe et Shizuoka"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVASTORE LIMITED 決定在札幌東急百貨店、神戶 Marui 及靜岡 Parco 期間限定舉行。",
-   "EVASTORE LIMITED 決定喺札幌東急百貨店、神戶 Marui 及靜岡 Parco 期間限定舉行。",
-   "EVASTORE LIMITED 决定在札幌东急百货店、神户 Marui 及静冈 Parco 期间限定举行。",
-   "EVASTORE LIMITED was set for limited runs at Sapporo Tokyu Department Store, Kobe Marui and Shizuoka Parco.",
-   "EVASTORE LIMITEDがさっぽろ東急百貨店、神戸マルイ、静岡パルコにて期間限定開催決定した。",
-   "EVASTORE LIMITED가 삿포로 도큐 백화점, 고베 마루이, 시즈오카 파르코에서 기간 한정 개최 결정됐다.",
-   "EVASTORE LIMITED se celebraría temporalmente en Sapporo Tokyu, Kobe Marui y Shizuoka Parco.",
-   "EVASTORE LIMITED devait se tenir temporairement à Sapporo Tokyu, Kobe Marui et Shizuoka Parco."
+  "search": "EVASTORE LIMITED さっぽろ東急百貨店 神戸マルイ 静岡パルコ 札幌 神戶 靜岡 Sapporo Kobe Shizuoka RADIO EVA NERV LUNCH BAG モレラ岐阜 |cat.news",
+  "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cc8871319c042025b0853efca1b3b75e.webp",
+  "link": "https://www.eva-info.jp/12555",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2021 年 1 月 28 日",
+      "2021 年 1 月 28 日",
+      "2021 年 1 月 28 日",
+      "28 Jan 2021",
+      "2021年1月28日",
+      "2021년 1월 28일",
+      "28 ene 2021",
+      "28 janv. 2021"
+    ],
+    "t": [
+      "EVASTORE LIMITED 在札幌、神戶、靜岡陸續舉行",
+      "EVASTORE LIMITED 在札幌、神戶、靜岡陸續舉行",
+      "EVASTORE LIMITED 在札幌、神户、静冈陆续举行",
+      "EVASTORE LIMITED Coming to Sapporo, Kobe and Shizuoka",
+      "EVASTORE LIMITED、札幌・神戸・静岡で続々開催",
+      "EVASTORE LIMITED, 삿포로·고베·시즈오카에서 속속 개최",
+      "EVASTORE LIMITED llega a Sapporo, Kobe y Shizuoka",
+      "EVASTORE LIMITED arrive à Sapporo, Kobe et Shizuoka"
+    ],
+    "short": [
+      "EVASTORE LIMITED 期間限定店於 2021 年 2–3 月在札幌東急百貨店、神戶 Marui 與靜岡 Parco 陸續舉行，購物滿 1,000 日圓贈原創明信片。",
+      "EVASTORE LIMITED 期間限定店於 2021 年 2–3 月在札幌東急百貨店、神戶 Marui 與靜岡 Parco 陸續舉行，購物滿 1,000 日圓贈原創明信片。",
+      "EVASTORE LIMITED 期间限定店于 2021 年 2–3 月在札幌东急百货店、神户 Marui 与静冈 Parco 陆续举行，购物满 1,000 日圆赠原创明信片。",
+      "EVASTORE LIMITED pop-ups ran in February–March 2021 at Sapporo Tokyu, Kobe Marui and Shizuoka Parco, with an original postcard for purchases of ¥1,000 or more.",
+      "EVASTORE LIMITEDが2021年2〜3月にさっぽろ東急百貨店、神戸マルイ、静岡パルコで続々開催され、1,000円以上購入でオリジナルポストカードが贈られた。",
+      "EVASTORE LIMITED 기간 한정점이 2021년 2~3월 삿포로 도큐 백화점, 고베 마루이, 시즈오카 파르코에서 속속 열렸고 1,000엔 이상 구매 시 오리지널 엽서를 증정했다.",
+      "Las tiendas temporales EVASTORE LIMITED se celebraron en febrero–marzo de 2021 en Sapporo Tokyu, Kobe Marui y Shizuoka Parco, con postal original por compras de 1.000 yenes o más.",
+      "Les boutiques éphémères EVASTORE LIMITED ont eu lieu en février–mars 2021 à Sapporo Tokyu, Kobe Marui et Shizuoka Parco, carte postale originale dès 1 000 yens d'achat."
+    ],
+    "full": [
+      "<h4>概要</h4><p>期間限定店「EVASTORE LIMITED」當時正在岡崎 SA、名古屋、濱松、橫濱、海老名、佐賀、岐阜舉行，並決定於 2021 年 2–3 月在札幌、神戶、靜岡陸續舉行。</p><h4>詳情</h4><p>札幌站：2021 年 2 月 18 日（星期四）至 3 月 3 日（星期三），札幌東急百貨店 7 樓男裝活動舞台，地址北海道札幌市中央區北 4 條西 2 丁目 1 番地（郵編 060-8619），電話 011-212-2211，營業時間 10:30–19:00。神戶站：2021 年 2 月 26 日（星期五）至 3 月 7 日（星期日），神戶 Marui 5F 活動空間，地址兵庫縣神戶市中央區三宮町 1 丁目 7-2（郵編 650-0021），電話 078-334-0101，營業時間 11:00–20:00，星期日及公眾假期 10:30–20:00；限定商品為 Marui 限定「RADIO EVA NERV LUNCH BAG」EVASTORE LIMITED 限定色版本。靜岡站：2021 年 2 月 27 日（星期六）至 3 月 7 日（星期日），靜岡 Parco 1F 特設會場，地址靜岡縣靜岡市葵區紺屋町 6-7（郵編 420-0852），電話 054-272-8111，營業時間 10:00–20:00。</p><h4>相關資訊</h4><p>會期中購物滿 1,000 日圓（含稅），每筆交易隨機贈「原創明信片（全 2 種）」1 張，札幌、神戶、靜岡各站圖案如圖示。另外，2021 年 2 月 19 日（星期五）起 Morera 岐阜亦再次舉行 EVA STORE LIMITED，並備有購買者限定特典；其他會場亦在計劃中。圖片為示意，數量有限，規格內容可能未預告變更。</p>",
+      "<h4>概要</h4><p>期間限定店「EVASTORE LIMITED」當時正在岡崎 SA、名古屋、濱松、橫濱、海老名、佐賀、岐阜舉行，並決定於 2021 年 2–3 月在札幌、神戶、靜岡陸續舉行。</p><h4>詳情</h4><p>札幌站：2021 年 2 月 18 日（星期四）至 3 月 3 日（星期三），札幌東急百貨店 7 樓男裝活動舞台，地址北海道札幌市中央區北 4 條西 2 丁目 1 番地（郵編 060-8619），電話 011-212-2211，營業時間 10:30–19:00。神戶站：2021 年 2 月 26 日（星期五）至 3 月 7 日（星期日），神戶 Marui 5F 活動空間，地址兵庫縣神戶市中央區三宮町 1 丁目 7-2（郵編 650-0021），電話 078-334-0101，營業時間 11:00–20:00，星期日及公眾假期 10:30–20:00；限定商品為 Marui 限定「RADIO EVA NERV LUNCH BAG」EVASTORE LIMITED 限定色版本。靜岡站：2021 年 2 月 27 日（星期六）至 3 月 7 日（星期日），靜岡 Parco 1F 特設會場，地址靜岡縣靜岡市葵區紺屋町 6-7（郵編 420-0852），電話 054-272-8111，營業時間 10:00–20:00。</p><h4>相關資訊</h4><p>會期中購物滿 1,000 日圓（含稅），每筆交易隨機贈「原創明信片（全 2 種）」1 張，札幌、神戶、靜岡各站圖案如圖示。另外，2021 年 2 月 19 日（星期五）起 Morera 岐阜亦再次舉行 EVA STORE LIMITED，並備有購買者限定特典；其他會場亦在計劃中。圖片為示意，數量有限，規格內容可能未預告變更。</p>",
+      "<h4>概要</h4><p>期间限定店“EVASTORE LIMITED”当时正在冈崎 SA、名古屋、滨松、横滨、海老名、佐贺、岐阜举行，并决定于 2021 年 2–3 月在札幌、神户、静冈陆续举行。</p><h4>详情</h4><p>札幌站：2021 年 2 月 18 日（星期四）至 3 月 3 日（星期三），札幌东急百货店 7 楼男装活动舞台，地址北海道札幌市中央区北 4 条西 2 丁目 1 番地（邮编 060-8619），电话 011-212-2211，营业时间 10:30–19:00。神户站：2021 年 2 月 26 日（星期五）至 3 月 7 日（星期日），神户 Marui 5F 活动空间，地址兵库县神户市中央区三宫町 1 丁目 7-2（邮编 650-0021），电话 078-334-0101，营业时间 11:00–20:00，星期日及公众假期 10:30–20:00；限定商品为 Marui 限定“RADIO EVA NERV LUNCH BAG”EVASTORE LIMITED 限定色版本。静冈站：2021 年 2 月 27 日（星期六）至 3 月 7 日（星期日），静冈 Parco 1F 特设会场，地址静冈县静冈市葵区绀屋町 6-7（邮编 420-0852），电话 054-272-8111，营业时间 10:00–20:00。</p><h4>相关资讯</h4><p>会期中购物满 1,000 日圆（含税），每笔交易随机赠“原创明信片（全 2 种）”1 张，札幌、神户、静冈各站图案如图示。另外，2021 年 2 月 19 日（星期五）起 Morera 岐阜亦再次举行 EVA STORE LIMITED，并备有购买者限定特典；其他会场亦在计划中。图片为示意，数量有限，规格内容可能未预告变更。</p>",
+      "<h4>Overview</h4><p>The EVASTORE LIMITED pop-up was then running at Okazaki SA, Nagoya, Hamamatsu, Yokohama, Ebina, Saga and Gifu, and was set to open in Sapporo, Kobe and Shizuoka in February–March 2021.</p><h4>Details</h4><p>Sapporo: Thursday 18 February to Wednesday 3 March 2021, Sapporo Tokyu Department Store 7F menswear event stage, 1 Kita-4-jo Nishi-2-chome, Chuo-ku, Sapporo, Hokkaido 060-8619, tel. 011-212-2211, hours 10:30–19:00. Kobe: Friday 26 February to Sunday 7 March 2021, Kobe Marui 5F event space, 1-7-2 Sannomiya-cho, Chuo-ku, Kobe, Hyogo 650-0021, tel. 078-334-0101, hours 11:00–20:00, Sundays and holidays 10:30–20:00; its limited item was the Marui-exclusive RADIO EVA NERV LUNCH BAG in an EVASTORE LIMITED colour. Shizuoka: Saturday 27 February to Sunday 7 March 2021, Shizuoka Parco 1F special venue, 6-7 Konya-machi, Aoi-ku, Shizuoka, Shizuoka 420-0852, tel. 054-272-8111, hours 10:00–20:00.</p><h4>Related</h4><p>During each run, purchases of ¥1,000 or more including tax earned one random original postcard (two designs) per transaction, with Sapporo, Kobe and Shizuoka designs as pictured. EVA STORE LIMITED also returned to Morera Gifu from Friday 19 February 2021 with a purchaser-only bonus, and further venues were planned. Images were illustrative, quantities limited, and specifications could change without notice.</p>",
+      "<h4>概要</h4><p>期間限定のEVASTORE LIMITEDは当時、岡崎SA・名古屋・浜松・横浜・海老名・佐賀・岐阜で開催中で、2021年2〜3月に札幌・神戸・静岡でも続々開催が決まった。</p><h4>詳細</h4><p>札幌は2021年2月18日（木）〜3月3日（水）、さっぽろ東急百貨店7階紳士服イベントステージ、住所〒060-8619北海道札幌市中央区北4条西2丁目1番地、電話011-212-2211、営業時間10:30〜19:00。神戸は2021年2月26日（金）〜3月7日（日）、神戸マルイ5Fイベントスペース、住所〒650-0021兵庫県神戸市中央区三宮町1丁目7-2、電話078-334-0101、営業時間11:00〜20:00（日・祝10:30〜20:00）で、限定商品としてマルイ限定【RADIO EVA NERV LUNCH BAG】EVASTORE LIMITED限定カラーverを用意。静岡は2021年2月27日（土）〜3月7日（日）、静岡パルコ1F特設会場、住所〒420-0852静岡県静岡市葵区紺屋町6-7、電話054-272-8111、営業時間10:00〜20:00。</p><h4>関連情報</h4><p>会期中1,000円（税込）以上購入で1会計につき「オリジナルポストカード（全2種）」をランダムで1枚プレゼントし、札幌・神戸・静岡の絵柄は画像の通り。2021年2月19日（金）からはモレラ岐阜でもEVA STORE LIMITEDを再度開催し購入者限定特典を用意、その他の会場も計画中だった。画像はイメージ、数量限定、仕様・内容は予告なく変更される場合があった。</p>",
+      "<h4>개요</h4><p>기간 한정 EVASTORE LIMITED는 당시 오카자키 SA·나고야·하마마쓰·요코하마·에비나·사가·기후에서 개최 중이었고 2021년 2~3월 삿포로·고베·시즈오카에서도 속속 개최가 결정됐다.</p><h4>상세</h4><p>삿포로는 2021년 2월 18일 목요일부터 3월 3일 수요일까지 삿포로 도큐 백화점 7층 남성복 이벤트 스테이지, 주소 060-8619 홋카이도 삿포로시 주오구 기타4조 니시2초메 1번지, 전화 011-212-2211, 영업시간 10:30~19:00였다. 고베는 2021년 2월 26일 금요일부터 3월 7일 일요일까지 고베 마루이 5F 이벤트 공간, 주소 650-0021 효고현 고베시 주오구 산노미야초 1초메 7-2, 전화 078-334-0101, 영업시간 11:00~20:00(일·공휴일 10:30~20:00)였고 한정 상품으로 마루이 한정 「RADIO EVA NERV LUNCH BAG」 EVASTORE LIMITED 한정 컬러 버전을 준비했다. 시즈오카는 2021년 2월 27일 토요일부터 3월 7일 일요일까지 시즈오카 파르코 1F 특설 회장, 주소 420-0852 시즈오카현 시즈오카시 아오이구 곤야초 6-7, 전화 054-272-8111, 영업시간 10:00~20:00였다.</p><h4>관련 정보</h4><p>회기 중 세금 포함 1,000엔 이상 구매 시 1회 계산당 「오리지널 엽서(전 2종)」를 무작위로 1장 증정했고 삿포로·고베·시즈오카 그림은 이미지와 같았다. 2021년 2월 19일 금요일부터는 모레라 기후에서도 EVA STORE LIMITED를 다시 개최해 구매자 한정 특전을 준비했고 다른 회장도 계획 중이었다. 이미지는 예시, 수량 한정, 사양·내용은 예고 없이 바뀔 수 있었다.</p>",
+      "<h4>Resumen</h4><p>La tienda temporal EVASTORE LIMITED estaba entonces en Okazaki SA, Nagoya, Hamamatsu, Yokohama, Ebina, Saga y Gifu, y se anunció para Sapporo, Kobe y Shizuoka en febrero–marzo de 2021.</p><h4>Detalles</h4><p>Sapporo: del jueves 18 de febrero al miércoles 3 de marzo de 2021, Sapporo Tokyu, planta 7, escenario de eventos de moda masculina, 1 Kita-4-jo Nishi-2-chome, Chuo-ku, Sapporo, Hokkaido 060-8619, tel. 011-212-2211, horario 10:30–19:00. Kobe: del viernes 26 de febrero al domingo 7 de marzo de 2021, Kobe Marui 5F, espacio de eventos, 1-7-2 Sannomiya-cho, Chuo-ku, Kobe, Hyogo 650-0021, tel. 078-334-0101, horario 11:00–20:00, domingos y festivos 10:30–20:00; su artículo limitado era la RADIO EVA NERV LUNCH BAG exclusiva de Marui en color EVASTORE LIMITED. Shizuoka: del sábado 27 de febrero al domingo 7 de marzo de 2021, Shizuoka Parco 1F, recinto especial, 6-7 Konya-machi, Aoi-ku, Shizuoka, Shizuoka 420-0852, tel. 054-272-8111, horario 10:00–20:00.</p><h4>Relacionado</h4><p>Durante cada edición, compras de 1.000 yenes o más con impuestos daban una postal original al azar (dos diseños) por transacción, con diseños de Sapporo, Kobe y Shizuoka como en las imágenes. EVA STORE LIMITED también volvió a Morera Gifu desde el viernes 19 de febrero de 2021 con bonificación solo para compradores, y se planeaban más sedes. Imágenes ilustrativas, cantidades limitadas y especificaciones modificables sin aviso.</p>",
+      "<h4>Aperçu</h4><p>La boutique éphémère EVASTORE LIMITED était alors à Okazaki SA, Nagoya, Hamamatsu, Yokohama, Ebina, Saga et Gifu, et annoncée à Sapporo, Kobe et Shizuoka en février–mars 2021.</p><h4>Détails</h4><p>Sapporo : du jeudi 18 février au mercredi 3 mars 2021, Sapporo Tokyu 7e étage, scène événement mode homme, 1 Kita-4-jo Nishi-2-chome, Chuo-ku, Sapporo, Hokkaido 060-8619, tél. 011-212-2211, horaires 10h30–19h00. Kobe : du vendredi 26 février au dimanche 7 mars 2021, Kobe Marui 5F, espace événement, 1-7-2 Sannomiya-cho, Chuo-ku, Kobe, Hyogo 650-0021, tél. 078-334-0101, horaires 11h00–20h00, dimanches et jours fériés 10h30–20h00 ; article limité : RADIO EVA NERV LUNCH BAG exclusive Marui en couleur EVASTORE LIMITED. Shizuoka : du samedi 27 février au dimanche 7 mars 2021, Shizuoka Parco 1F, lieu spécial, 6-7 Konya-machi, Aoi-ku, Shizuoka, Shizuoka 420-0852, tél. 054-272-8111, horaires 10h00–20h00.</p><h4>Liens</h4><p>Pendant chaque édition, 1 000 yens ou plus taxes comprises donnaient une carte postale originale au hasard (deux designs) par transaction, designs Sapporo, Kobe et Shizuoka comme sur les images. EVA STORE LIMITED revenait aussi à Morera Gifu dès le vendredi 19 février 2021 avec bonus réservé aux acheteurs, et d'autres lieux étaient prévus. Images illustratives, quantités limitées, spécifications modifiables sans préavis.</p>"
+    ],
+    "d": [
+      "EVASTORE LIMITED 期間限定店於 2021 年 2–3 月在札幌東急百貨店、神戶 Marui 與靜岡 Parco 陸續舉行，購物滿 1,000 日圓贈原創明信片。",
+      "EVASTORE LIMITED 期間限定店於 2021 年 2–3 月在札幌東急百貨店、神戶 Marui 與靜岡 Parco 陸續舉行，購物滿 1,000 日圓贈原創明信片。",
+      "EVASTORE LIMITED 期间限定店于 2021 年 2–3 月在札幌东急百货店、神户 Marui 与静冈 Parco 陆续举行，购物满 1,000 日圆赠原创明信片。",
+      "EVASTORE LIMITED pop-ups ran in February–March 2021 at Sapporo Tokyu, Kobe Marui and Shizuoka Parco, with an original postcard for purchases of ¥1,000 or more.",
+      "EVASTORE LIMITEDが2021年2〜3月にさっぽろ東急百貨店、神戸マルイ、静岡パルコで続々開催され、1,000円以上購入でオリジナルポストカードが贈られた。",
+      "EVASTORE LIMITED 기간 한정점이 2021년 2~3월 삿포로 도큐 백화점, 고베 마루이, 시즈오카 파르코에서 속속 열렸고 1,000엔 이상 구매 시 오리지널 엽서를 증정했다.",
+      "Las tiendas temporales EVASTORE LIMITED se celebraron en febrero–marzo de 2021 en Sapporo Tokyu, Kobe Marui y Shizuoka Parco, con postal original por compras de 1.000 yenes o más.",
+      "Les boutiques éphémères EVASTORE LIMITED ont eu lieu en février–mars 2021 à Sapporo Tokyu, Kobe Marui et Shizuoka Parco, carte postale originale dès 1 000 yens d'achat."
+    ],
+    "p1": [
+      "札幌 2021-02-18 至 03-03；神戶 02-26 至 03-07；靜岡 02-27 至 03-07",
+      "札幌 2021-02-18 至 03-03；神戶 02-26 至 03-07；靜岡 02-27 至 03-07",
+      "札幌 2021-02-18 至 03-03；神户 02-26 至 03-07；静冈 02-27 至 03-07",
+      "Sapporo 18 Feb–3 Mar; Kobe 26 Feb–7 Mar; Shizuoka 27 Feb–7 Mar 2021",
+      "札幌2021年2月18日〜3月3日、神戸2月26日〜3月7日、静岡2月27日〜3月7日",
+      "삿포로 2021년 2월 18일~3월 3일, 고베 2월 26일~3월 7일, 시즈오카 2월 27일~3월 7일",
+      "Sapporo 18 feb–3 mar; Kobe 26 feb–7 mar; Shizuoka 27 feb–7 mar 2021",
+      "Sapporo 18 févr.–3 mars ; Kobe 26 févr.–7 mars ; Shizuoka 27 févr.–7 mars 2021"
+    ],
+    "p2": [
+      "滿 1,000 日圓贈明信片（全 2 種）",
+      "滿 1,000 日圓贈明信片（全 2 種）",
+      "满 1,000 日圆赠明信片（全 2 种）",
+      "Postcard (2 designs) from ¥1,000",
+      "1,000円以上でポストカード（全2種）",
+      "1,000엔 이상 엽서(전 2종)",
+      "Postal (2 diseños) desde 1.000 yenes",
+      "Carte postale (2 designs) dès 1 000 yens"
+    ],
+    "gal1": [
+      "EVASTORE LIMITED 札幌站標誌",
+      "EVASTORE LIMITED 札幌站標誌",
+      "EVASTORE LIMITED 札幌站标志",
+      "EVASTORE LIMITED Sapporo logo",
+      "EVASTORE LIMITED札幌ロゴ",
+      "EVASTORE LIMITED 삿포로 로고",
+      "Logotipo EVASTORE LIMITED Sapporo",
+      "Logo EVASTORE LIMITED Sapporo"
+    ],
+    "gal2": [
+      "EVASTORE LIMITED 神戶站標誌",
+      "EVASTORE LIMITED 神戶站標誌",
+      "EVASTORE LIMITED 神户站标志",
+      "EVASTORE LIMITED Kobe logo",
+      "EVASTORE LIMITED神戸ロゴ",
+      "EVASTORE LIMITED 고베 로고",
+      "Logotipo EVASTORE LIMITED Kobe",
+      "Logo EVASTORE LIMITED Kobe"
+    ],
+    "gal3": [
+      "神戶 Marui 限定 RADIO EVA NERV LUNCH BAG",
+      "神戶 Marui 限定 RADIO EVA NERV LUNCH BAG",
+      "神户 Marui 限定 RADIO EVA NERV LUNCH BAG",
+      "Kobe Marui-exclusive RADIO EVA NERV LUNCH BAG",
+      "神戸マルイ限定 RADIO EVA NERV LUNCH BAG",
+      "고베 마루이 한정 RADIO EVA NERV LUNCH BAG",
+      "RADIO EVA NERV LUNCH BAG exclusiva de Kobe Marui",
+      "RADIO EVA NERV LUNCH BAG exclusive Kobe Marui"
+    ],
+    "gal4": [
+      "EVASTORE LIMITED 靜岡站標誌",
+      "EVASTORE LIMITED 靜岡站標誌",
+      "EVASTORE LIMITED 静冈站标志",
+      "EVASTORE LIMITED Shizuoka logo",
+      "EVASTORE LIMITED静岡ロゴ",
+      "EVASTORE LIMITED 시즈오카 로고",
+      "Logotipo EVASTORE LIMITED Shizuoka",
+      "Logo EVASTORE LIMITED Shizuoka"
+    ],
+    "gal5": [
+      "札幌站特典明信片 A",
+      "札幌站特典明信片 A",
+      "札幌站特典明信片 A",
+      "Sapporo bonus postcard A",
+      "札幌特典ポストカードA",
+      "삿포로 특전 엽서 A",
+      "Postal de bonificación Sapporo A",
+      "Carte postale bonus Sapporo A"
+    ],
+    "gal6": [
+      "札幌站特典明信片 B",
+      "札幌站特典明信片 B",
+      "札幌站特典明信片 B",
+      "Sapporo bonus postcard B",
+      "札幌特典ポストカードB",
+      "삿포로 특전 엽서 B",
+      "Postal de bonificación Sapporo B",
+      "Carte postale bonus Sapporo B"
+    ],
+    "gal7": [
+      "神戶站特典明信片 A",
+      "神戶站特典明信片 A",
+      "神户站特典明信片 A",
+      "Kobe bonus postcard A",
+      "神戸特典ポストカードA",
+      "고베 특전 엽서 A",
+      "Postal de bonificación Kobe A",
+      "Carte postale bonus Kobe A"
+    ],
+    "gal8": [
+      "神戶站特典明信片 B",
+      "神戶站特典明信片 B",
+      "神户站特典明信片 B",
+      "Kobe bonus postcard B",
+      "神戸特典ポストカードB",
+      "고베 특전 엽서 B",
+      "Postal de bonificación Kobe B",
+      "Carte postale bonus Kobe B"
+    ],
+    "gal9": [
+      "靜岡站特典明信片 A",
+      "靜岡站特典明信片 A",
+      "静冈站特典明信片 A",
+      "Shizuoka bonus postcard A",
+      "静岡特典ポストカードA",
+      "시즈오카 특전 엽서 A",
+      "Postal de bonificación Shizuoka A",
+      "Carte postale bonus Shizuoka A"
+    ],
+    "gal10": [
+      "靜岡站特典明信片 B",
+      "靜岡站特典明信片 B",
+      "静冈站特典明信片 B",
+      "Shizuoka bonus postcard B",
+      "静岡特典ポストカードB",
+      "시즈오카 특전 엽서 B",
+      "Postal de bonificación Shizuoka B",
+      "Carte postale bonus Shizuoka B"
+    ]
+  },
+  "related": [
+    "collab:t303"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVASTORE LIMITED 決定在札幌東急百貨店、神戶 Marui 及靜岡 Parco 期間限定舉行。</p><h4>詳情</h4><p>札幌 2 月 18 日至 3 月 3 日、神戶 2 月 26 日至 3 月 7 日、靜岡 2 月 27 日至 3 月 7 日；購物滿 1,000 日圓含稅隨機贈原創明信片一張（全 2 種）。</p>",
-   "<h4>概要</h4><p>EVASTORE LIMITED 決定喺札幌東急百貨店、神戶 Marui 及靜岡 Parco 期間限定舉行。</p><h4>詳情</h4><p>札幌 2 月 18 日至 3 月 3 日、神戶 2 月 26 日至 3 月 7 日、靜岡 2 月 27 日至 3 月 7 日；購物滿 1,000 日圓含稅隨機贈原創明信片一張（全 2 種）。</p>",
-   "<h4>概要</h4><p>EVASTORE LIMITED 决定在札幌东急百货店、神户 Marui 及静冈 Parco 期间限定举行。</p><h4>详情</h4><p>札幌 2 月 18 日至 3 月 3 日、神户 2 月 26 日至 3 月 7 日、静冈 2 月 27 日至 3 月 7 日；购物满 1,000 日圆含税随机赠原创明信片一张（全 2 种）。</p>",
-   "<h4>Overview</h4><p>EVASTORE LIMITED was set for limited runs at Sapporo Tokyu Department Store, Kobe Marui and Shizuoka Parco.</p><h4>Details</h4><p>Sapporo 18 February to 3 March, Kobe 26 February to 7 March, Shizuoka 27 February to 7 March; purchases over 1,000 yen received a random original postcard of two types.</p>",
-   "<h4>概要</h4><p>EVASTORE LIMITEDがさっぽろ東急百貨店、神戸マルイ、静岡パルコにて期間限定開催決定した。</p><h4>詳細</h4><p>札幌2月18日から3月3日、神戸2月26日から3月7日、静岡2月27日から3月7日までで、税込1,000円以上の購入でオリジナルポストカード全2種をランダム進呈した。</p>",
-   "<h4>개요</h4><p>EVASTORE LIMITED가 삿포로 도큐 백화점, 고베 마루이, 시즈오카 파르코에서 기간 한정 개최 결정됐다.</p><h4>상세</h4><p>삿포로 2월 18일부터 3월 3일, 고베 2월 26일부터 3월 7일, 시즈오카 2월 27일부터 3월 7일까지로 세금 포함 1,000엔 이상 구매 시 오리지널 엽서 2종을 무작위 증정했다.</p>",
-   "<h4>Resumen</h4><p>EVASTORE LIMITED se celebraría temporalmente en Sapporo Tokyu, Kobe Marui y Shizuoka Parco.</p><h4>Detalles</h4><p>Sapporo 18 de febrero-3 de marzo, Kobe 26 de febrero-7 de marzo, Shizuoka 27 de febrero-7 de marzo; compras superiores a 1.000 yenes recibían postal original aleatoria de dos tipos.</p>",
-   "<h4>Aperçu</h4><p>EVASTORE LIMITED devait se tenir temporairement à Sapporo Tokyu, Kobe Marui et Shizuoka Parco.</p><h4>Détails</h4><p>Sapporo 18 février-3 mars, Kobe 26 février-7 mars, Shizuoka 27 février-7 mars ; achats de plus de 1 000 yens : carte postale originale aléatoire parmi deux types.</p>"
+  "images": [
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e58a09e0e8123e73bdf9ea621aaac647.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-368b32b8591fc68df81c38f6813878c6.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-00c5d4a813bff8114a852c843bc4dbdb.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-34da132e5d597dcef03f8a1fc3915371.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9b04930a70d73be0bd05043f66bbf1b6.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14d73802b739a39508c7d4f1bdb044f6.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f60c86d5ef9d4e0c3b4e41dad20a2f2f.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-845be5ad585238f0cccce4488d49097e.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1960a96bebe1a90a5b72548bf968c824.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-12c12c5603843aafe7361c5b87dfb1f5.webp",
+      "altKey": "gal10"
+    }
   ],
-  "d": [
-   "EVASTORE LIMITED 決定在札幌東急百貨店、神戶 Marui 及靜岡 Parco 期間限定舉行。",
-   "EVASTORE LIMITED 決定喺札幌東急百貨店、神戶 Marui 及靜岡 Parco 期間限定舉行。",
-   "EVASTORE LIMITED 决定在札幌东急百货店、神户 Marui 及静冈 Parco 期间限定举行。",
-   "EVASTORE LIMITED was set for limited runs at Sapporo Tokyu Department Store, Kobe Marui and Shizuoka Parco.",
-   "EVASTORE LIMITEDがさっぽろ東急百貨店、神戸マルイ、静岡パルコにて期間限定開催決定した。",
-   "EVASTORE LIMITED가 삿포로 도큐 백화점, 고베 마루이, 시즈오카 파르코에서 기간 한정 개최 결정됐다.",
-   "EVASTORE LIMITED se celebraría temporalmente en Sapporo Tokyu, Kobe Marui y Shizuoka Parco.",
-   "EVASTORE LIMITED devait se tenir temporairement à Sapporo Tokyu, Kobe Marui et Shizuoka Parco."
-  ],
-  "p1": [
-   "日期／期間：2021-01-28",
-   "日期／期間：2021-01-28",
-   "日期／期间：2021-01-28",
-   "Date / Period: 2021-01-28",
-   "日付・期間：2021-01-28",
-   "날짜·기간：2021-01-28",
-   "Fecha / periodo: 2021-01-28",
-   "Date / période: 2021-01-28"
-  ]
- }
+  "coverage": {
+    "sourceImages": 11,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-24"
 }

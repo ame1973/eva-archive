@@ -1,155 +1,229 @@
 {
- "id": "e222",
- "category": "events",
- "order": 1098,
- "regions": [
-  "jp"
- ],
- "search": "JR東日本 JR East エヴァンゲリオンスタンプラリー Evangelion stamp rally 全駅達成計画 キャラクターパネル character panels 賞品引換 Suica 缶バッジ クリアファイル jre_eva_dsr |cat.collab",
- "searchIdx": 2241,
- "unconfirmed": false,
- "titleFallback": "JR東日本福音戰士集章活動（2021）",
- "images": [
-  {
-   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bff456e2bb0d81f46fd0de0edec5e29b.webp",
-   "alt": "JR東日本角色面板公開與獎品贈送主視覺，2021年3月15至28日",
-   "altKey": "alt",
-   "strip": 0,
-   "stage": "2021-03-16"
+  "id": "e222",
+  "category": "events",
+  "order": 1098,
+  "regions": [
+    "jp"
+  ],
+  "search": "JR東日本 JR East エヴァンゲリオンスタンプラリー Evangelion stamp rally 全駅達成計画 キャラクターパネル character panels 賞品引換 Suica 缶バッジ クリアファイル jre_eva_dsr  グルメラリー エコバッグ gourmet rally eco-bag 美食巡遊 環保袋 2021-02-10|cat.collab",
+  "searchIdx": 2241,
+  "unconfirmed": false,
+  "titleFallback": "JR東日本福音戰士集章活動（2021）",
+  "images": [
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bff456e2bb0d81f46fd0de0edec5e29b.webp",
+      "alt": "JR東日本角色面板公開與獎品贈送主視覺，2021年3月15至28日",
+      "altKey": "alt",
+      "strip": 0,
+      "stage": "2021-03-16"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-32d5fff02815d8d3f1c65b2dc5e97cf4.webp",
+      "alt": "全站達成計劃地圖",
+      "altKey": "gal1",
+      "strip": 1,
+      "stage": "2021-03-16"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6f41961d4dcf498b30dfd34793783bd5.webp",
+      "alt": "角色面板設置地點清單",
+      "altKey": "gal2",
+      "strip": 1,
+      "stage": "2021-03-16"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-af67b30d3b400cdb3fedf415307975a8.webp",
+      "alt": "獎品兌換店舖清單，滿500日圓贈襟章與文件夾",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2021-03-16"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4ae3997b4a0e2dd47c24ed3118360c1c.webp",
+      "alt": "原創環保袋抽獎主視覺，初號機與碇真嗣",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2021-02-10"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1893b34de1f1a9cf433f4e0ef9617ab8.webp",
+      "alt": "抽獎海報：初號機、碇真嗣與環保袋",
+      "altKey": "gal5",
+      "strip": 1,
+      "stage": "2021-02-10"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e295e4819869abab2e2674331336b377.webp",
+      "alt": "指定店舖、對象商品與售價表（上）",
+      "altKey": "gal6",
+      "strip": 1,
+      "stage": "2021-02-10"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-97d503fbc66cdfbaab18c66b0f7ccef6.webp",
+      "alt": "指定店舖、對象商品與售價表（下）",
+      "altKey": "gal7",
+      "strip": 1,
+      "stage": "2021-02-10"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/11725",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-01-14"
+    },
+    {
+      "href": "https://www.eva-info.jp/13331",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-03-16"
+    },
+    {
+      "href": "https://www.eva-info.jp/12733",
+      "label": "EVA INFO JP",
+      "publishedAt": "2021-02-10"
+    }
+  ],
+  "extraCloseDiv": false,
+  "publishedAt": "2021-01-14",
+  "publishedStatus": "confirmed",
+  "releaseAt": null,
+  "eventPeriod": {
+    "start": "2021-02-15",
+    "end": "2021-03-28"
   },
-  {
-   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-32d5fff02815d8d3f1c65b2dc5e97cf4.webp",
-   "alt": "全站達成計劃地圖",
-   "altKey": "gal1",
-   "strip": 1,
-   "stage": "2021-03-16"
+  "coverage": {
+    "sourceImages": 8,
+    "detailsChecked": true,
+    "imagesOmitted": "Images synced from eva-13331 only; cancellation record eva-11725 carries no images in the archive. Batch50: gourmet rally cancellation and eco-bag lottery stage/images synced from eva-12733; eventPeriod start moved to lottery start 2021-02-15."
   },
-  {
-   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6f41961d4dcf498b30dfd34793783bd5.webp",
-   "alt": "角色面板設置地點清單",
-   "altKey": "gal2",
-   "strip": 1,
-   "stage": "2021-03-16"
-  },
-  {
-   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-af67b30d3b400cdb3fedf415307975a8.webp",
-   "alt": "獎品兌換店舖清單，滿500日圓贈襟章與文件夾",
-   "altKey": "gal3",
-   "strip": 1,
-   "stage": "2021-03-16"
+  "related": [
+    "news:eva-13331",
+    "news:eva-12733",
+    "news:eva-11725"
+  ],
+  "addedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "i18n": {
+    "t": [
+      "JR東日本福音戰士集章活動（2021）",
+      "JR東日本福音戰士集章活動（2021）",
+      "JR东日本福音战士集章活动（2021）",
+      "JR East Evangelion Stamp Rally (2021)",
+      "JR東日本エヴァンゲリオンスタンプラリー（2021）",
+      "JR 동일본 에반게리온 스탬프 랠리 (2021)",
+      "Rally de sellos Evangelion de JR East (2021)",
+      "Rallye de tampons Evangelion JR East (2021)"
+    ],
+    "o": [
+      "JR東日本",
+      "JR東日本",
+      "JR东日本",
+      "JR East",
+      "JR東日本",
+      "JR 동일본",
+      "JR East",
+      "JR East"
+    ],
+    "s": [
+      "原定 2021 年 1 月 18 日至 3 月 7 日的 JR東日本福音戰士集章活動與美食巡遊因疫情取消；原定環保袋改於 2 月 15 日至 3 月 28 日抽獎贈送，角色面板 3 月 15 日至 28 日在指定站展示並兌換獎品。",
+      "原定 2021 年 1 月 18 日至 3 月 7 日的 JR東日本福音戰士集章活動與美食巡遊因疫情取消；原定環保袋改於 2 月 15 日至 3 月 28 日抽獎贈送，角色面板 3 月 15 日至 28 日在指定站展示並兌換獎品。",
+      "原定 2021 年 1 月 18 日至 3 月 7 日的 JR东日本福音战士集章活动与美食巡游因疫情取消；原定环保袋改于 2 月 15 日至 3 月 28 日抽奖赠送，角色面板 3 月 15 日至 28 日在指定站展示并兑换奖品。",
+      "The JR East Evangelion stamp rally and gourmet rally planned for 18 January–7 March 2021 were cancelled for COVID-19; the planned eco-bag was instead given by lottery from 15 February to 28 March, and the character panels were displayed at designated stations from 15 to 28 March with prize exchange.",
+      "2021年1月18日から3月7日まで予定されたJR東日本エヴァンゲリオンスタンプラリーとグルメラリーは新型コロナで中止となり、予定のエコバッグは2月15日から3月28日まで抽選で贈られ、キャラクターパネルは3月15日から28日まで指定駅に展示され賞品引換が行われた。",
+      "2021년 1월 18일부터 3월 7일까지 예정된 JR 동일본 에반게리온 스탬프 랠리와 미식 랠리는 코로나19로 취소됐고, 예정됐던 에코백은 2월 15일부터 3월 28일까지 추첨으로 증정됐으며 캐릭터 패널은 3월 15일부터 28일까지 지정역에 전시되고 상품 교환이 이뤄졌다.",
+      "El rally de sellos y el rally gastronómico Evangelion de JR East previstos del 18 de enero al 7 de marzo de 2021 se cancelaron por la COVID-19; la bolsa ecológica prevista se entregó por sorteo del 15 de febrero al 28 de marzo, y los paneles de personajes se exhibieron en estaciones designadas del 15 al 28 de marzo con canje de premios.",
+      "Le rallye de tampons et le rallye gastronomique Evangelion JR East prévus du 18 janvier au 7 mars 2021 ont été annulés pour la COVID-19 ; le sac écologique prévu a été offert par tirage du 15 février au 28 mars, et les panneaux de personnages ont été exposés dans des gares désignées du 15 au 28 mars avec échange de lots."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>「JR東日本福音戰士集章活動 全站達成計劃」原定 2021 年 1 月 18 日至 3 月 7 日舉行，走遍首都圈設角色立牌的 50 個車站集章抽獎，因新型冠狀病毒疫情取消，2021 年 1 月 14 日公布。原定集章用的角色面板改為展示，2021 年 3 月 15 日至 28 日於指定站設置。</p><h4>內容與展開</h4><p>面板展示 2021 年 3 月 15 日（星期一）至 3 月 28 日（星期日）於指定站設置，部分站亦展出站員宣傳作品，設置地點清單及全站達成計劃地圖見圖。原備獎品原創襟章與原創文件夾，於指定店出示官方 Twitter（@jre_eva_dsr）刊登的兌換證，並以 Suica 等交通電子貨幣購物滿 500 日圓含稅可得襟章（圖示 4 款、標示 SAMPLE 及 5 站達成）與文件夾（標示 SAMPLE）。贈送期至 3 月 28 日，獎品送完即止，兌換時間 10:00 至各店閉店，兌換店舖清單見圖。</p><h4>2021-03-16｜角色面板公開與獎品贈送</h4><p>面板 3 月 15 日至 28 日展示，電子貨幣購物滿 500 日圓贈襟章與文件夾。階段記錄見<a href=\"/news/eva-13331/\">2021 年 3 月 16 日記錄</a>。</p><h4>2021-02-10｜美食巡遊取消，環保袋改抽獎贈送</h4><p>原定與集章活動同時舉行的「福音戰士美食巡遊」因新型冠狀病毒感染情況取消，2021 年 2 月 10 日（星期三）公布。原定獎品原創環保袋改為抽獎贈送：2021 年 2 月 15 日（星期一）至 3 月 28 日（星期日），在 JR 東日本各站售賣福音戰士美食商品的站內與站外指定店舖（以活動 POP 為標記），每購買一件美食商品可抽獎一次，抽中當選籤獲贈環保袋，送完即止；公布圖片表格列出各地區指定店舖、對象商品與售價。詳見<a href=\"/news/eva-12733/\">2021 年 2 月 10 日記錄</a>。</p><h4>2021-01-14｜集章活動取消公布</h4><p>原定 1 月 18 日至 3 月 7 日活動因疫情取消，立牌展示改於 3 月 15 日至 28 日實施。階段記錄見<a href=\"/news/eva-11725/\">2021 年 1 月 14 日取消記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>「JR東日本福音戰士集章活動 全站達成計劃」原定 2021 年 1 月 18 日至 3 月 7 日舉行，走遍首都圈設角色立牌的 50 個車站集章抽獎，因新型冠狀病毒疫情取消，2021 年 1 月 14 日公布。原定集章用的角色面板改為展示，2021 年 3 月 15 日至 28 日於指定站設置。</p><h4>內容與展開</h4><p>面板展示 2021 年 3 月 15 日（星期一）至 3 月 28 日（星期日）於指定站設置，部分站亦展出站員宣傳作品，設置地點清單及全站達成計劃地圖見圖。原備獎品原創襟章與原創文件夾，於指定店出示官方 Twitter（@jre_eva_dsr）刊登的兌換證，並以 Suica 等交通電子貨幣購物滿 500 日圓含稅可得襟章（圖示 4 款、標示 SAMPLE 及 5 站達成）與文件夾（標示 SAMPLE）。贈送期至 3 月 28 日，獎品送完即止，兌換時間 10:00 至各店閉店，兌換店舖清單見圖。</p><h4>2021-03-16｜角色面板公開與獎品贈送</h4><p>面板 3 月 15 日至 28 日展示，電子貨幣購物滿 500 日圓贈襟章與文件夾。階段記錄見<a href=\"/news/eva-13331/\">2021 年 3 月 16 日記錄</a>。</p><h4>2021-02-10｜美食巡遊取消，環保袋改抽獎贈送</h4><p>原定與集章活動同時舉行的「福音戰士美食巡遊」因新型冠狀病毒感染情況取消，2021 年 2 月 10 日（星期三）公布。原定獎品原創環保袋改為抽獎贈送：2021 年 2 月 15 日（星期一）至 3 月 28 日（星期日），在 JR 東日本各站售賣福音戰士美食商品的站內與站外指定店舖（以活動 POP 為標記），每購買一件美食商品可抽獎一次，抽中當選籤獲贈環保袋，送完即止；公布圖片表格列出各地區指定店舖、對象商品與售價。詳見<a href=\"/news/eva-12733/\">2021 年 2 月 10 日記錄</a>。</p><h4>2021-01-14｜集章活動取消公布</h4><p>原定 1 月 18 日至 3 月 7 日活動因疫情取消，立牌展示改於 3 月 15 日至 28 日實施。階段記錄見<a href=\"/news/eva-11725/\">2021 年 1 月 14 日取消記錄</a>。</p>",
+      "<h4>联动概要</h4><p>“JR东日本福音战士集章活动 全站达成计划”原定 2021 年 1 月 18 日至 3 月 7 日举行，走遍首都圈设角色立牌的 50 个车站集章抽奖，因新型冠状病毒疫情取消，2021 年 1 月 14 日公布。原定集章用的角色面板改为展示，2021 年 3 月 15 日至 28 日于指定站设置。</p><h4>内容与展开</h4><p>面板展示 2021 年 3 月 15 日（星期一）至 3 月 28 日（星期日）于指定站设置，部分站亦展出站员宣传作品，设置地点清单及全站达成计划地图见图。原备奖品原创襟章与原创文件夹，于指定店出示官方 Twitter（@jre_eva_dsr）刊登的兑换证，并以 Suica 等交通电子货币购物满 500 日元含税可得襟章（图示 4 款、标示 SAMPLE 及 5 站达成）与文件夹（标示 SAMPLE）。赠送期至 3 月 28 日，奖品送完即止，兑换时间 10:00 至各店闭店，兑换店舖清单见图。</p><h4>2021-03-16｜角色面板公开与奖品赠送</h4><p>面板 3 月 15 日至 28 日展示，电子货币购物满 500 日元赠襟章与文件夹。阶段记录见<a href=\"/news/eva-13331/\">2021 年 3 月 16 日记录</a>。</p><h4>2021-02-10｜美食巡游取消，环保袋改抽奖赠送</h4><p>原定与集章活动同时举行的「福音战士美食巡游」因新型冠状病毒感染情况取消，2021 年 2 月 10 日（星期三）公布。原定奖品原创环保袋改为抽奖赠送：2021 年 2 月 15 日（星期一）至 3 月 28 日（星期日），在 JR 东日本各站售卖福音战士美食商品的站内与站外指定店舖（以活动 POP 为标记），每购买一件美食商品可抽奖一次，抽中当选签获赠环保袋，送完即止；公布图片表格列出各地区指定店舖、对象商品与售价。详见<a href=\"/news/eva-12733/\">2021 年 2 月 10 日记录</a>。</p><h4>2021-01-14｜集章活动取消公布</h4><p>原定 1 月 18 日至 3 月 7 日活动因疫情取消，立牌展示改于 3 月 15 日至 28 日实施。阶段记录见<a href=\"/news/eva-11725/\">2021 年 1 月 14 日取消记录</a>。</p>",
+      "<h4>Collaboration overview</h4><p>The JR East Evangelion Stamp Rally All-Stations Plan was to run from 18 January to 7 March 2021, collecting stamps at 50 stations in the Tokyo metropolitan area with character standees for a prize draw, but was cancelled because of COVID-19, announced on 14 January 2021. The character panels prepared for the rally were instead displayed at designated stations from 15 to 28 March 2021.</p><h4>Contents</h4><p>Panels were installed at designated stations from Monday 15 to Sunday 28 March 2021, some stations also showing staff promotional works, with the location list and all-stations map in the images. The prepared prizes, original badges and clear files, were given at designated shops to visitors showing the exchange certificate posted on the official Twitter (@jre_eva_dsr) and spending at least 500 yen tax included with Suica or other transport e-money: a badge (four designs shown, marked SAMPLE and five-station achievement) and a clear file (marked SAMPLE). The exchange ran to 28 March while prizes lasted, from 10:00 to each shop's closing, with the shop list in the images.</p><h4>2021-03-16｜Character panels and prize gifts</h4><p>Panels were displayed 15–28 March, with badges and clear files for e-money purchases of 500 yen or more. See the stage record: <a href=\"/news/eva-13331/\">16 March 2021 record</a>.</p><h4>2021-02-10｜Gourmet rally cancelled, eco-bag by lottery</h4><p>The Evangelion gourmet rally planned alongside the stamp rally was cancelled owing to COVID-19, announced on Wednesday 10 February 2021. Its planned prize, an original eco-bag, was instead given by lottery: from Monday 15 February to Sunday 28 March 2021, each Evangelion gourmet item bought at designated in-station and outside-station shops at JR East stations (marked by campaign POP) earned one draw, and a winning ticket received the eco-bag while stocks lasted; the announcement images tabulate the designated shops, eligible items and prices by area. See the <a href=\"/news/eva-12733/\">10 February 2021 record</a>.</p><h4>2021-01-14｜Stamp rally cancellation announced</h4><p>The rally planned for 18 January–7 March was cancelled for COVID-19, with standee display moved to 15–28 March. See the stage record: <a href=\"/news/eva-11725/\">14 January 2021 cancellation</a>.</p>",
+      "<h4>コラボ概要</h4><p>「JR東日本エヴァンゲリオンスタンプラリー 全駅達成計画」は2021年1月18日から3月7日まで、首都圏でキャラクター立像を設置する50駅を巡ってスタンプを集め抽選に参加する予定だったが、新型コロナウイルス感染症のため中止となり2021年1月14日に発表された。スタンプラリー用に用意されたキャラクターパネルは、2021年3月15日から28日まで指定駅に展示された。</p><h4>内容と展開</h4><p>パネルは2021年3月15日（月）から3月28日（日）まで指定駅に設置され、一部駅では駅員のPR作品も展示され、設置場所一覧と全駅達成計画マップは画像に示された。用意されていた賞品のオリジナル缶バッジとオリジナルクリアファイルは、指定店舗で公式Twitter（@jre_eva_dsr）掲載の引換証を提示し、Suicaなど交通系電子マネーで税込500円以上購入すると、缶バッジ（画像4種、SAMPLEと5駅達成の表示）とクリアファイル（SAMPLE表示）が進呈された。引換は3月28日まで賞品がなくなり次第終了、10:00から各店閉店まで、引換店舗一覧は画像に示された。</p><h4>2021-03-16｜キャラクターパネル公開と賞品進呈</h4><p>パネルは3月15日から28日まで展示され、電子マネー500円以上購入で缶バッジとクリアファイルが進呈された。段階記録は<a href=\"/news/eva-13331/\">2021年3月16日記録</a>。</p><h4>2021-02-10｜グルメラリー中止、エコバッグは抽選贈呈に</h4><p>スタンプラリーと同時開催予定だった「エヴァンゲリオングルメラリー」は新型コロナウイルス感染状況により中止となり、2021年2月10日（水）に発表された。賞品予定のオリジナルエコバッグは抽選贈呈に変更され、2021年2月15日（月）から3月28日（日）まで、JR東日本各駅でエヴァンゲリオングルメ商品を扱うエキナカ・エキソトの指定店舗（キャンペーンPOPが目印）で対象商品を1点買うごとに1回抽選でき、当たりくじでエコバッグが贈られた（なくなり次第終了）。発表画像の表に地区別の指定店舗・対象商品・価格が載る。詳しくは<a href=\"/news/eva-12733/\">2021年2月10日の記録</a>。</p><h4>2021-01-14｜スタンプラリー中止発表</h4><p>1月18日から3月7日まで予定のラリーは新型コロナで中止となり、立像展示は3月15日から28日に変更された。段階記録は<a href=\"/news/eva-11725/\">2021年1月14日中止記録</a>。</p>",
+      "<h4>콜라보 개요</h4><p>‘JR 동일본 에반게리온 스탬프 랠리 전역 달성 계획’은 2021년 1월 18일부터 3월 7일까지 수도권에서 캐릭터 입상을 설치한 50개 역을 돌며 스탬프를 모아 추첨에 참가할 예정이었으나 코로나19로 취소돼 2021년 1월 14일 발표됐다. 스탬프 랠리용으로 준비된 캐릭터 패널은 2021년 3월 15일부터 28일까지 지정역에 전시됐다.</p><h4>내용과 전개</h4><p>패널은 2021년 3월 15일(월)부터 3월 28일(일)까지 지정역에 설치됐고 일부 역에서는 역무원 홍보 작품도 전시됐으며 설치 장소 목록과 전역 달성 계획 지도는 이미지에 표시됐다. 준비된 상품 오리지널 캔배지와 오리지널 클리어 파일은 지정 점포에서 공식 트위터(@jre_eva_dsr)에 게시된 교환증을 제시하고 Suica 등 교통 전자화폐로 세금 포함 500엔 이상 구매하면 캔배지(이미지 4종, SAMPLE과 5역 달성 표시)와 클리어 파일(SAMPLE 표시)이 증정됐다. 교환은 3월 28일까지 상품 소진 시 종료, 10:00부터 각 점포 폐점까지, 교환 점포 목록은 이미지에 표시됐다.</p><h4>2021-03-16｜캐릭터 패널 공개와 상품 증정</h4><p>패널은 3월 15일부터 28일까지 전시됐고 전자화폐 500엔 이상 구매 시 캔배지와 클리어 파일이 증정됐다. 단계 기록은 <a href=\"/news/eva-13331/\">2021년 3월 16일 기록</a>.</p><h4>2021-02-10｜미식 랠리 취소, 에코백은 추첨 증정으로</h4><p>스탬프 랠리와 함께 열릴 예정이던 에반게리온 미식 랠리는 코로나19 상황으로 취소돼 2021년 2월 10일(수)에 발표됐다. 상품으로 예정됐던 오리지널 에코백은 추첨 증정으로 바뀌어, 2021년 2월 15일(월)부터 3월 28일(일)까지 JR 동일본 각 역에서 에반게리온 미식 상품을 파는 역내·역외 지정 점포(캠페인 POP 표시)에서 대상 상품을 1개 살 때마다 1회 추첨할 수 있었고 당첨권을 뽑으면 에코백을 받았다(소진 시 종료). 발표 이미지 표에는 지역별 지정 점포·대상 상품·가격이 실렸다. 자세한 내용은 <a href=\"/news/eva-12733/\">2021년 2월 10일 기록</a> 참조.</p><h4>2021-01-14｜스탬프 랠리 취소 발표</h4><p>1월 18일부터 3월 7일까지 예정된 랠리는 코로나19로 취소됐고 입상 전시는 3월 15일부터 28일로 변경됐다. 단계 기록은 <a href=\"/news/eva-11725/\">2021년 1월 14일 취소 기록</a>.</p>",
+      "<h4>Resumen de la colaboración</h4><p>El plan de todas las estaciones del rally de sellos Evangelion de JR East iba a celebrarse del 18 de enero al 7 de marzo de 2021, recogiendo sellos en 50 estaciones del área metropolitana de Tokio con figuras de personajes para un sorteo, pero se canceló por la COVID-19, anunciado el 14 de enero de 2021. Los paneles de personajes preparados se exhibieron en estaciones designadas del 15 al 28 de marzo de 2021.</p><h4>Contenido y desarrollo</h4><p>Los paneles se instalaron en estaciones designadas del lunes 15 al domingo 28 de marzo de 2021, algunas con obras promocionales del personal, con la lista de lugares y el mapa en las imágenes. Los premios preparados, chapas y carpetas originales, se entregaban en tiendas designadas mostrando el certificado de canje publicado en el Twitter oficial (@jre_eva_dsr) y gastando al menos 500 yenes con impuestos con Suica u otro dinero electrónico de transporte: una chapa (cuatro diseños en imagen, marcados SAMPLE y logro de cinco estaciones) y una carpeta (marcada SAMPLE). El canje duró hasta el 28 de marzo hasta agotar premios, de 10:00 al cierre de cada tienda, con la lista en las imágenes.</p><h4>2021-03-16｜Paneles de personajes y premios</h4><p>Paneles exhibidos del 15 al 28 de marzo, con chapas y carpetas por compras con dinero electrónico de 500 yenes o más. Registro de etapa: <a href=\"/news/eva-13331/\">16 de marzo de 2021</a>.</p><h4>2021-02-10｜Rally gastronómico cancelado, bolsa por sorteo</h4><p>El rally gastronómico de Evangelion previsto junto al de sellos se canceló por la COVID-19, anunciado el miércoles 10 de febrero de 2021. Su premio previsto, una bolsa ecológica original, se entregó por sorteo: del lunes 15 de febrero al domingo 28 de marzo de 2021, cada artículo gastronómico Evangelion comprado en tiendas designadas dentro y fuera de las estaciones de JR East (marcadas con POP de la campaña) daba un sorteo, y el boleto ganador recibía la bolsa hasta agotar existencias; las imágenes del anuncio tabulan tiendas, artículos y precios por zona. Véase el <a href=\"/news/eva-12733/\">registro del 10 de febrero de 2021</a>.</p><h4>2021-01-14｜Cancelación del rally anunciada</h4><p>El rally previsto del 18 de enero al 7 de marzo se canceló por la COVID-19 y la exhibición pasó al 15–28 de marzo. Registro de etapa: <a href=\"/news/eva-11725/\">cancelación del 14 de enero de 2021</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>Le plan toutes gares du rallye de tampons Evangelion JR East devait se tenir du 18 janvier au 7 mars 2021, en collectant des tampons dans 50 gares de la région de Tokyo avec des silhouettes de personnages pour un tirage, mais a été annulé en raison de la COVID-19, annoncé le 14 janvier 2021. Les panneaux de personnages préparés ont été exposés dans des gares désignées du 15 au 28 mars 2021.</p><h4>Contenu et déroulement</h4><p>Les panneaux ont été installés dans des gares désignées du lundi 15 au dimanche 28 mars 2021, certaines gares montrant aussi des œuvres promotionnelles du personnel, avec la liste des lieux et la carte dans les images. Les lots préparés, badges et pochettes originaux, étaient remis dans des boutiques désignées sur présentation du certificat d'échange publié sur le Twitter officiel (@jre_eva_dsr) et pour au moins 500 yens TTC payés en Suica ou autre monnaie électronique de transport : un badge (quatre motifs en image, marqués SAMPLE et réussite cinq gares) et une pochette (marquée SAMPLE). L'échange durait jusqu'au 28 mars dans la limite des lots, de 10 h à la fermeture de chaque boutique, liste dans les images.</p><h4>2021-03-16｜Panneaux de personnages et lots</h4><p>Panneaux exposés du 15 au 28 mars, badges et pochettes pour achats en monnaie électronique de 500 yens ou plus. Voir l'étape : <a href=\"/news/eva-13331/\">16 mars 2021</a>.</p><h4>2021-02-10｜Rallye gastronomique annulé, sac par tirage</h4><p>Le rallye gastronomique Evangelion prévu avec celui des tampons a été annulé en raison de la COVID-19, annonce du mercredi 10 février 2021. Son lot prévu, un sac écologique original, a été offert par tirage : du lundi 15 février au dimanche 28 mars 2021, chaque article gastronomique Evangelion acheté dans les boutiques désignées en gare et hors gare JR East (marquées du POP de campagne) donnait un tirage, et le ticket gagnant recevait le sac dans la limite des stocks ; les images de l’annonce listent boutiques, articles et prix par secteur. Voir le <a href=\"/news/eva-12733/\">compte rendu du 10 février 2021</a>.</p><h4>2021-01-14｜Annulation du rallye annoncée</h4><p>Le rallye prévu du 18 janvier au 7 mars a été annulé pour la COVID-19, exposition déplacée au 15–28 mars. Voir l'étape : <a href=\"/news/eva-11725/\">annulation du 14 janvier 2021</a>.</p>"
+    ],
+    "alt": [
+      "JR東日本角色面板公開與獎品贈送主視覺，2021年3月15至28日",
+      "JR東日本角色面板公開與獎品贈送主視覺，2021年3月15至28日",
+      "JR东日本角色面板公开与奖品赠送主视觉，2021年3月15至28日",
+      "JR East character panels and prize gift key visual, 15–28 March 2021",
+      "JR東日本キャラクターパネル公開と賞品プレゼントキービジュアル、2021年3月15〜28日",
+      "JR 동일본 캐릭터 패널 공개와 경품 증정 키 비주얼, 2021년 3월 15~28일",
+      "Visual paneles JR East y regalos, 15–28 marzo 2021",
+      "Visuel panneaux JR East et cadeaux, 15–28 mars 2021"
+    ],
+    "gal1": [
+      "全站達成計劃地圖",
+      "全站達成計劃地圖",
+      "全站达成计划地图",
+      "All-station achievement plan map",
+      "全駅達成計画MAP",
+      "전역 달성 계획 지도",
+      "Mapa del plan de todas las estaciones",
+      "Carte du plan toutes gares"
+    ],
+    "gal2": [
+      "角色面板設置地點清單",
+      "角色面板設置地點清單",
+      "角色面板设置地点清单",
+      "Character panel location list",
+      "キャラクターパネル設置場所一覧",
+      "캐릭터 패널 설치 장소 목록",
+      "Lista de ubicaciones de paneles",
+      "Liste des emplacements des panneaux"
+    ],
+    "gal3": [
+      "獎品兌換店舖清單，滿500日圓贈襟章與文件夾",
+      "獎品兌換店舖清單，滿500日圓贈襟章與文件夾",
+      "奖品兑换店舖清单，满500日元赠徽章与文件夹",
+      "Prize exchange shop list, badges and clear file from ¥500",
+      "賞品引換店舗一覧、500円以上で缶バッジとクリアファイル",
+      "경품 교환 점포 목록, 500엔 이상 캔배지와 클리어 파일",
+      "Lista de tiendas de canje, chapas y carpeta desde 500 yenes",
+      "Liste des boutiques d'échange, badges et pochette dès 500 yens"
+    ],
+    "gal4": [
+      "原創環保袋抽獎主視覺，初號機與碇真嗣",
+      "原創環保袋抽獎主視覺，初號機與碇真嗣",
+      "原创环保袋抽奖主视觉，初号机与碇真嗣",
+      "Eco-bag lottery key visual with Unit-01 and Shinji Ikari",
+      "オリジナルエコバッグ抽選のメインビジュアル、初号機と碇シンジ",
+      "오리지널 에코백 추첨 메인 비주얼, 초호기와 이카리 신지",
+      "Imagen principal del sorteo de la bolsa ecológica, Unidad-01 y Shinji Ikari",
+      "Visuel principal du tirage du sac écologique, Unité-01 et Shinji Ikari"
+    ],
+    "gal5": [
+      "抽獎海報：初號機、碇真嗣與環保袋",
+      "抽獎海報：初號機、碇真嗣與環保袋",
+      "抽奖海报：初号机、碇真嗣与环保袋",
+      "Lottery poster: Unit-01, Shinji Ikari and the eco-bag",
+      "抽選ポスター：初号機、碇シンジとエコバッグ",
+      "추첨 포스터: 초호기, 이카리 신지와 에코백",
+      "Cartel del sorteo: Unidad-01, Shinji Ikari y la bolsa",
+      "Affiche du tirage : Unité-01, Shinji Ikari et le sac"
+    ],
+    "gal6": [
+      "指定店舖、對象商品與售價表（上）",
+      "指定店舖、對象商品與售價表（上）",
+      "指定店舖、对象商品与售价表（上）",
+      "Participating stores, products and prices table (part 1)",
+      "対象店舗・対象商品・価格表（前半）",
+      "대상 점포·대상 상품·가격표(전반)",
+      "Tabla de tiendas, productos y precios (parte 1)",
+      "Tableau des boutiques, produits et prix (partie 1)"
+    ],
+    "gal7": [
+      "指定店舖、對象商品與售價表（下）",
+      "指定店舖、對象商品與售價表（下）",
+      "指定店舖、对象商品与售价表（下）",
+      "Participating stores, products and prices table (part 2)",
+      "対象店舗・対象商品・価格表（後半）",
+      "대상 점포·대상 상품·가격표(후반)",
+      "Tabla de tiendas, productos y precios (parte 2)",
+      "Tableau des boutiques, produits et prix (partie 2)"
+    ]
   }
- ],
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/11725",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-01-14"
-  },
-  {
-   "href": "https://www.eva-info.jp/13331",
-   "label": "EVA INFO JP",
-   "publishedAt": "2021-03-16"
-  }
- ],
- "extraCloseDiv": false,
- "publishedAt": "2021-01-14",
- "publishedStatus": "confirmed",
- "releaseAt": null,
- "eventPeriod": {
-  "start": "2021-03-15",
-  "end": "2021-03-28"
- },
- "coverage": {
-  "sourceImages": 4,
-  "detailsChecked": true,
-  "imagesOmitted": "Images synced from eva-13331 only; cancellation record eva-11725 carries no images in the archive."
- },
- "related": [
-  "news:eva-13331",
-  "news:eva-11725"
- ],
- "addedAt": "2026-12-24",
- "updatedAt": "2026-12-24",
- "i18n": {
-  "t": [
-   "JR東日本福音戰士集章活動（2021）",
-   "JR東日本福音戰士集章活動（2021）",
-   "JR东日本福音战士集章活动（2021）",
-   "JR East Evangelion Stamp Rally (2021)",
-   "JR東日本エヴァンゲリオンスタンプラリー（2021）",
-   "JR 동일본 에반게리온 스탬프 랠리 (2021)",
-   "Rally de sellos Evangelion de JR East (2021)",
-   "Rallye de tampons Evangelion JR East (2021)"
-  ],
-  "o": [
-   "JR東日本",
-   "JR東日本",
-   "JR东日本",
-   "JR East",
-   "JR東日本",
-   "JR 동일본",
-   "JR East",
-   "JR East"
-  ],
-  "s": [
-   "原定 2021 年 1 月 18 日至 3 月 7 日的 JR東日本福音戰士集章活動因疫情取消，角色面板改於 3 月 15 日至 28 日在指定站展示並兌換獎品。",
-   "原定 2021 年 1 月 18 日至 3 月 7 日的 JR東日本福音戰士集章活動因疫情取消，角色面板改於 3 月 15 日至 28 日在指定站展示並兌換獎品。",
-   "原定 2021 年 1 月 18 日至 3 月 7 日的 JR东日本福音战士集章活动因疫情取消，角色面板改于 3 月 15 日至 28 日在指定站展示并兑换奖品。",
-   "The JR East Evangelion stamp rally planned for 18 January–7 March 2021 was cancelled for COVID-19; its character panels were displayed at designated stations from 15 to 28 March with prize exchange.",
-   "2021年1月18日から3月7日まで予定されたJR東日本エヴァンゲリオンスタンプラリーは新型コロナで中止となり、キャラクターパネルは3月15日から28日まで指定駅に展示され賞品引換が行われた。",
-   "2021년 1월 18일부터 3월 7일까지 예정된 JR 동일본 에반게리온 스탬프 랠리는 코로나19로 취소됐고 캐릭터 패널은 3월 15일부터 28일까지 지정역에 전시되며 상품 교환이 이뤄졌다.",
-   "El rally de sellos Evangelion de JR East previsto del 18 de enero al 7 de marzo de 2021 se canceló por la COVID-19; sus paneles de personajes se exhibieron en estaciones designadas del 15 al 28 de marzo con canje de premios.",
-   "Le rallye de tampons Evangelion JR East prévu du 18 janvier au 7 mars 2021 a été annulé pour la COVID-19 ; ses panneaux de personnages ont été exposés dans des gares désignées du 15 au 28 mars avec échange de lots."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>「JR東日本福音戰士集章活動 全站達成計劃」原定 2021 年 1 月 18 日至 3 月 7 日舉行，走遍首都圈設角色立牌的 50 個車站集章抽獎，因新型冠狀病毒疫情取消，2021 年 1 月 14 日公布。原定集章用的角色面板改為展示，2021 年 3 月 15 日至 28 日於指定站設置。</p><h4>內容與展開</h4><p>面板展示 2021 年 3 月 15 日（星期一）至 3 月 28 日（星期日）於指定站設置，部分站亦展出站員宣傳作品，設置地點清單及全站達成計劃地圖見圖。原備獎品原創襟章與原創文件夾，於指定店出示官方 Twitter（@jre_eva_dsr）刊登的兌換證，並以 Suica 等交通電子貨幣購物滿 500 日圓含稅可得襟章（圖示 4 款、標示 SAMPLE 及 5 站達成）與文件夾（標示 SAMPLE）。贈送期至 3 月 28 日，獎品送完即止，兌換時間 10:00 至各店閉店，兌換店舖清單見圖。</p><h4>2021-03-16｜角色面板公開與獎品贈送</h4><p>面板 3 月 15 日至 28 日展示，電子貨幣購物滿 500 日圓贈襟章與文件夾。階段記錄見<a href=\"/news/eva-13331/\">2021 年 3 月 16 日記錄</a>。</p><h4>2021-01-14｜集章活動取消公布</h4><p>原定 1 月 18 日至 3 月 7 日活動因疫情取消，立牌展示改於 3 月 15 日至 28 日實施。階段記錄見<a href=\"/news/eva-11725/\">2021 年 1 月 14 日取消記錄</a>。</p>",
-   "<h4>聯動概要</h4><p>「JR東日本福音戰士集章活動 全站達成計劃」原定 2021 年 1 月 18 日至 3 月 7 日舉行，走遍首都圈設角色立牌的 50 個車站集章抽獎，因新型冠狀病毒疫情取消，2021 年 1 月 14 日公布。原定集章用的角色面板改為展示，2021 年 3 月 15 日至 28 日於指定站設置。</p><h4>內容與展開</h4><p>面板展示 2021 年 3 月 15 日（星期一）至 3 月 28 日（星期日）於指定站設置，部分站亦展出站員宣傳作品，設置地點清單及全站達成計劃地圖見圖。原備獎品原創襟章與原創文件夾，於指定店出示官方 Twitter（@jre_eva_dsr）刊登的兌換證，並以 Suica 等交通電子貨幣購物滿 500 日圓含稅可得襟章（圖示 4 款、標示 SAMPLE 及 5 站達成）與文件夾（標示 SAMPLE）。贈送期至 3 月 28 日，獎品送完即止，兌換時間 10:00 至各店閉店，兌換店舖清單見圖。</p><h4>2021-03-16｜角色面板公開與獎品贈送</h4><p>面板 3 月 15 日至 28 日展示，電子貨幣購物滿 500 日圓贈襟章與文件夾。階段記錄見<a href=\"/news/eva-13331/\">2021 年 3 月 16 日記錄</a>。</p><h4>2021-01-14｜集章活動取消公布</h4><p>原定 1 月 18 日至 3 月 7 日活動因疫情取消，立牌展示改於 3 月 15 日至 28 日實施。階段記錄見<a href=\"/news/eva-11725/\">2021 年 1 月 14 日取消記錄</a>。</p>",
-   "<h4>联动概要</h4><p>“JR东日本福音战士集章活动 全站达成计划”原定 2021 年 1 月 18 日至 3 月 7 日举行，走遍首都圈设角色立牌的 50 个车站集章抽奖，因新型冠状病毒疫情取消，2021 年 1 月 14 日公布。原定集章用的角色面板改为展示，2021 年 3 月 15 日至 28 日于指定站设置。</p><h4>内容与展开</h4><p>面板展示 2021 年 3 月 15 日（星期一）至 3 月 28 日（星期日）于指定站设置，部分站亦展出站员宣传作品，设置地点清单及全站达成计划地图见图。原备奖品原创襟章与原创文件夹，于指定店出示官方 Twitter（@jre_eva_dsr）刊登的兑换证，并以 Suica 等交通电子货币购物满 500 日元含税可得襟章（图示 4 款、标示 SAMPLE 及 5 站达成）与文件夹（标示 SAMPLE）。赠送期至 3 月 28 日，奖品送完即止，兑换时间 10:00 至各店闭店，兑换店舖清单见图。</p><h4>2021-03-16｜角色面板公开与奖品赠送</h4><p>面板 3 月 15 日至 28 日展示，电子货币购物满 500 日元赠襟章与文件夹。阶段记录见<a href=\"/news/eva-13331/\">2021 年 3 月 16 日记录</a>。</p><h4>2021-01-14｜集章活动取消公布</h4><p>原定 1 月 18 日至 3 月 7 日活动因疫情取消，立牌展示改于 3 月 15 日至 28 日实施。阶段记录见<a href=\"/news/eva-11725/\">2021 年 1 月 14 日取消记录</a>。</p>",
-   "<h4>Collaboration overview</h4><p>The JR East Evangelion Stamp Rally All-Stations Plan was to run from 18 January to 7 March 2021, collecting stamps at 50 stations in the Tokyo metropolitan area with character standees for a prize draw, but was cancelled because of COVID-19, announced on 14 January 2021. The character panels prepared for the rally were instead displayed at designated stations from 15 to 28 March 2021.</p><h4>Contents</h4><p>Panels were installed at designated stations from Monday 15 to Sunday 28 March 2021, some stations also showing staff promotional works, with the location list and all-stations map in the images. The prepared prizes, original badges and clear files, were given at designated shops to visitors showing the exchange certificate posted on the official Twitter (@jre_eva_dsr) and spending at least 500 yen tax included with Suica or other transport e-money: a badge (four designs shown, marked SAMPLE and five-station achievement) and a clear file (marked SAMPLE). The exchange ran to 28 March while prizes lasted, from 10:00 to each shop's closing, with the shop list in the images.</p><h4>2021-03-16｜Character panels and prize gifts</h4><p>Panels were displayed 15–28 March, with badges and clear files for e-money purchases of 500 yen or more. See the stage record: <a href=\"/news/eva-13331/\">16 March 2021 record</a>.</p><h4>2021-01-14｜Stamp rally cancellation announced</h4><p>The rally planned for 18 January–7 March was cancelled for COVID-19, with standee display moved to 15–28 March. See the stage record: <a href=\"/news/eva-11725/\">14 January 2021 cancellation</a>.</p>",
-   "<h4>コラボ概要</h4><p>「JR東日本エヴァンゲリオンスタンプラリー 全駅達成計画」は2021年1月18日から3月7日まで、首都圏でキャラクター立像を設置する50駅を巡ってスタンプを集め抽選に参加する予定だったが、新型コロナウイルス感染症のため中止となり2021年1月14日に発表された。スタンプラリー用に用意されたキャラクターパネルは、2021年3月15日から28日まで指定駅に展示された。</p><h4>内容と展開</h4><p>パネルは2021年3月15日（月）から3月28日（日）まで指定駅に設置され、一部駅では駅員のPR作品も展示され、設置場所一覧と全駅達成計画マップは画像に示された。用意されていた賞品のオリジナル缶バッジとオリジナルクリアファイルは、指定店舗で公式Twitter（@jre_eva_dsr）掲載の引換証を提示し、Suicaなど交通系電子マネーで税込500円以上購入すると、缶バッジ（画像4種、SAMPLEと5駅達成の表示）とクリアファイル（SAMPLE表示）が進呈された。引換は3月28日まで賞品がなくなり次第終了、10:00から各店閉店まで、引換店舗一覧は画像に示された。</p><h4>2021-03-16｜キャラクターパネル公開と賞品進呈</h4><p>パネルは3月15日から28日まで展示され、電子マネー500円以上購入で缶バッジとクリアファイルが進呈された。段階記録は<a href=\"/news/eva-13331/\">2021年3月16日記録</a>。</p><h4>2021-01-14｜スタンプラリー中止発表</h4><p>1月18日から3月7日まで予定のラリーは新型コロナで中止となり、立像展示は3月15日から28日に変更された。段階記録は<a href=\"/news/eva-11725/\">2021年1月14日中止記録</a>。</p>",
-   "<h4>콜라보 개요</h4><p>‘JR 동일본 에반게리온 스탬프 랠리 전역 달성 계획’은 2021년 1월 18일부터 3월 7일까지 수도권에서 캐릭터 입상을 설치한 50개 역을 돌며 스탬프를 모아 추첨에 참가할 예정이었으나 코로나19로 취소돼 2021년 1월 14일 발표됐다. 스탬프 랠리용으로 준비된 캐릭터 패널은 2021년 3월 15일부터 28일까지 지정역에 전시됐다.</p><h4>내용과 전개</h4><p>패널은 2021년 3월 15일(월)부터 3월 28일(일)까지 지정역에 설치됐고 일부 역에서는 역무원 홍보 작품도 전시됐으며 설치 장소 목록과 전역 달성 계획 지도는 이미지에 표시됐다. 준비된 상품 오리지널 캔배지와 오리지널 클리어 파일은 지정 점포에서 공식 트위터(@jre_eva_dsr)에 게시된 교환증을 제시하고 Suica 등 교통 전자화폐로 세금 포함 500엔 이상 구매하면 캔배지(이미지 4종, SAMPLE과 5역 달성 표시)와 클리어 파일(SAMPLE 표시)이 증정됐다. 교환은 3월 28일까지 상품 소진 시 종료, 10:00부터 각 점포 폐점까지, 교환 점포 목록은 이미지에 표시됐다.</p><h4>2021-03-16｜캐릭터 패널 공개와 상품 증정</h4><p>패널은 3월 15일부터 28일까지 전시됐고 전자화폐 500엔 이상 구매 시 캔배지와 클리어 파일이 증정됐다. 단계 기록은 <a href=\"/news/eva-13331/\">2021년 3월 16일 기록</a>.</p><h4>2021-01-14｜스탬프 랠리 취소 발표</h4><p>1월 18일부터 3월 7일까지 예정된 랠리는 코로나19로 취소됐고 입상 전시는 3월 15일부터 28일로 변경됐다. 단계 기록은 <a href=\"/news/eva-11725/\">2021년 1월 14일 취소 기록</a>.</p>",
-   "<h4>Resumen de la colaboración</h4><p>El plan de todas las estaciones del rally de sellos Evangelion de JR East iba a celebrarse del 18 de enero al 7 de marzo de 2021, recogiendo sellos en 50 estaciones del área metropolitana de Tokio con figuras de personajes para un sorteo, pero se canceló por la COVID-19, anunciado el 14 de enero de 2021. Los paneles de personajes preparados se exhibieron en estaciones designadas del 15 al 28 de marzo de 2021.</p><h4>Contenido y desarrollo</h4><p>Los paneles se instalaron en estaciones designadas del lunes 15 al domingo 28 de marzo de 2021, algunas con obras promocionales del personal, con la lista de lugares y el mapa en las imágenes. Los premios preparados, chapas y carpetas originales, se entregaban en tiendas designadas mostrando el certificado de canje publicado en el Twitter oficial (@jre_eva_dsr) y gastando al menos 500 yenes con impuestos con Suica u otro dinero electrónico de transporte: una chapa (cuatro diseños en imagen, marcados SAMPLE y logro de cinco estaciones) y una carpeta (marcada SAMPLE). El canje duró hasta el 28 de marzo hasta agotar premios, de 10:00 al cierre de cada tienda, con la lista en las imágenes.</p><h4>2021-03-16｜Paneles de personajes y premios</h4><p>Paneles exhibidos del 15 al 28 de marzo, con chapas y carpetas por compras con dinero electrónico de 500 yenes o más. Registro de etapa: <a href=\"/news/eva-13331/\">16 de marzo de 2021</a>.</p><h4>2021-01-14｜Cancelación del rally anunciada</h4><p>El rally previsto del 18 de enero al 7 de marzo se canceló por la COVID-19 y la exhibición pasó al 15–28 de marzo. Registro de etapa: <a href=\"/news/eva-11725/\">cancelación del 14 de enero de 2021</a>.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>Le plan toutes gares du rallye de tampons Evangelion JR East devait se tenir du 18 janvier au 7 mars 2021, en collectant des tampons dans 50 gares de la région de Tokyo avec des silhouettes de personnages pour un tirage, mais a été annulé en raison de la COVID-19, annoncé le 14 janvier 2021. Les panneaux de personnages préparés ont été exposés dans des gares désignées du 15 au 28 mars 2021.</p><h4>Contenu et déroulement</h4><p>Les panneaux ont été installés dans des gares désignées du lundi 15 au dimanche 28 mars 2021, certaines gares montrant aussi des œuvres promotionnelles du personnel, avec la liste des lieux et la carte dans les images. Les lots préparés, badges et pochettes originaux, étaient remis dans des boutiques désignées sur présentation du certificat d'échange publié sur le Twitter officiel (@jre_eva_dsr) et pour au moins 500 yens TTC payés en Suica ou autre monnaie électronique de transport : un badge (quatre motifs en image, marqués SAMPLE et réussite cinq gares) et une pochette (marquée SAMPLE). L'échange durait jusqu'au 28 mars dans la limite des lots, de 10 h à la fermeture de chaque boutique, liste dans les images.</p><h4>2021-03-16｜Panneaux de personnages et lots</h4><p>Panneaux exposés du 15 au 28 mars, badges et pochettes pour achats en monnaie électronique de 500 yens ou plus. Voir l'étape : <a href=\"/news/eva-13331/\">16 mars 2021</a>.</p><h4>2021-01-14｜Annulation du rallye annoncée</h4><p>Le rallye prévu du 18 janvier au 7 mars a été annulé pour la COVID-19, exposition déplacée au 15–28 mars. Voir l'étape : <a href=\"/news/eva-11725/\">annulation du 14 janvier 2021</a>.</p>"
-  ],
-  "alt": [
-   "JR東日本角色面板公開與獎品贈送主視覺，2021年3月15至28日",
-   "JR東日本角色面板公開與獎品贈送主視覺，2021年3月15至28日",
-   "JR东日本角色面板公开与奖品赠送主视觉，2021年3月15至28日",
-   "JR East character panels and prize gift key visual, 15–28 March 2021",
-   "JR東日本キャラクターパネル公開と賞品プレゼントキービジュアル、2021年3月15〜28日",
-   "JR 동일본 캐릭터 패널 공개와 경품 증정 키 비주얼, 2021년 3월 15~28일",
-   "Visual paneles JR East y regalos, 15–28 marzo 2021",
-   "Visuel panneaux JR East et cadeaux, 15–28 mars 2021"
-  ],
-  "gal1": [
-   "全站達成計劃地圖",
-   "全站達成計劃地圖",
-   "全站达成计划地图",
-   "All-station achievement plan map",
-   "全駅達成計画MAP",
-   "전역 달성 계획 지도",
-   "Mapa del plan de todas las estaciones",
-   "Carte du plan toutes gares"
-  ],
-  "gal2": [
-   "角色面板設置地點清單",
-   "角色面板設置地點清單",
-   "角色面板设置地点清单",
-   "Character panel location list",
-   "キャラクターパネル設置場所一覧",
-   "캐릭터 패널 설치 장소 목록",
-   "Lista de ubicaciones de paneles",
-   "Liste des emplacements des panneaux"
-  ],
-  "gal3": [
-   "獎品兌換店舖清單，滿500日圓贈襟章與文件夾",
-   "獎品兌換店舖清單，滿500日圓贈襟章與文件夾",
-   "奖品兑换店舖清单，满500日元赠徽章与文件夹",
-   "Prize exchange shop list, badges and clear file from ¥500",
-   "賞品引換店舗一覧、500円以上で缶バッジとクリアファイル",
-   "경품 교환 점포 목록, 500엔 이상 캔배지와 클리어 파일",
-   "Lista de tiendas de canje, chapas y carpeta desde 500 yenes",
-   "Liste des boutiques d'échange, badges et pochette dès 500 yens"
-  ]
- }
 }
