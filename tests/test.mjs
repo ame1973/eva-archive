@@ -769,6 +769,58 @@ for (const sample of [
         prefix + 'news detail entity links capped at 8');
     }
   }
+  /* Unit common prose forms link, not only the formal titles
+     （貳號機/弐号機/Unidad-02): 二號機, 三號機, 八號機, 2号机,
+     2号機, Unidad 02. 改八號機 stays on the modified unit and a
+     digit-led form never matches inside a longer number. */
+  const unitLink = (prefix, id, text) =>
+    `<a class="entitylink" href="/${prefix}codex/${slugs.codex[id]}/">${text}</a>`;
+  const rebuildZh = read('zh-Hant/rebuild/index.html');
+  for (const [id, text] of [
+    ['unit02', '二號機'],
+    ['unit03', '三號機'],
+    ['unit13', '十三號機'],
+    ['mod08', '改八號機'],
+  ]) {
+    ok(
+      rebuildZh.includes(unitLink('zh-Hant/', id, text)),
+      `zh-Hant rebuild links ${text} to ${id}`,
+    );
+  }
+  ok(
+    read('zh-Hant/news/unit-08-alpha-joins-moderoid/index.html').includes(
+      unitLink('zh-Hant/', 'unit08', '八號機'),
+    ),
+    'zh-Hant news links 八號機 to unit08',
+  );
+  ok(
+    read(
+      'zh-Hans/news/tenyo-evangelion-kin-badge-vol-1-ten-designs-released-16-december/index.html',
+    ).includes(unitLink('zh-Hans/', 'unit02', '2号机')),
+    'zh-Hans news links 2号机 to unit02',
+  );
+  const rebuildJa = read('ja/rebuild/index.html');
+  ok(
+    rebuildJa.includes(unitLink('ja/', 'unit02', '2号機')) &&
+      rebuildJa.includes(unitLink('ja/', 'unit03', '3号機')),
+    'ja rebuild links 2号機/3号機 to unit02/unit03',
+  );
+  ok(
+    read(`es/codex/${slugs.codex.secondchild}/index.html`).includes(
+      unitLink('es/', 'unit02', 'Unidad 02'),
+    ),
+    'es codex links Unidad 02 to unit02',
+  );
+  for (const page of [rebuildZh, read('zh-Hant/story/index.html')]) {
+    ok(
+      !page.includes(`改${unitLink('zh-Hant/', 'unit08', '八號機')}`),
+      '改八號機 is not captured by unit08 八號機',
+    );
+    ok(
+      !new RegExp(`[0-9]${unitLink('zh-Hant/', 'unit02', '2號機')}`).test(page),
+      '2號機 never matches inside a longer number (12號機)',
+    );
+  }
   /* No nested anchors anywhere on a linked page. */
   const story = read('story/index.html');
   ok(

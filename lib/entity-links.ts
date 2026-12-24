@@ -195,7 +195,11 @@ const ALIASES: AliasTable = {
     ja: ['戦略自衛隊'],
     ...latin(['JSSDF']),
   },
-  'codex:mod08': { en: ['modified Unit-08'] },
+  'codex:mod08': {
+    en: ['modified Unit-08'],
+    'zh-Hant': ['改8號機'],
+    'zh-Hans': ['改8号机'],
+  },
   'codex:place-tokyo3': {
     'zh-Hant': ['第3新東京市'],
     'zh-Hans': ['第3新东京市'],
@@ -211,20 +215,70 @@ const ALIASES: AliasTable = {
   'codex:org-seele': { ja: ['SEELE'], ko: ['SEELE'] },
   'codex:org-wille': { ja: ['WILLE'], ko: ['WILLE'] },
   'codex:org-gehirn': { ja: ['Gehirn'], ko: ['Gehirn'] },
-  'codex:unit00': { '*': ['EVA-00'] },
-  'codex:unit01': { '*': ['EVA-01'] },
-  'codex:unit02': { '*': ['EVA-02'] },
-  'codex:unit03': { '*': ['EVA-03'] },
-  'codex:unit04': { '*': ['EVA-04'] },
+  /* Unit titles use formal numerals / hyphenated forms （貳號機,
+     弐号機, "8 號機", Unidad-02) while prose also writes the
+     common forms （二號機, 2号機, 八號機, Unidad 02); both must
+     link. Digit-led forms are safe: the matcher gives them an
+     alphanumeric lookbehind, so 12號機 never matches 2號機.
+     Longest name wins, so 改八號機 (mod08) and 暫設五號機
+     (unit05) are never captured by 八號機 / 五號機. */
+  'codex:unit00': {
+    '*': ['EVA-00'],
+    'zh-Hant': ['0號機'],
+    'zh-Hans': ['0号机'],
+    ja: ['0号機'],
+    es: ['Unidad 00'],
+    fr: ['Unité 00'],
+  },
+  'codex:unit01': {
+    '*': ['EVA-01'],
+    es: ['Unidad 01'],
+    fr: ['Unité 01'],
+  },
+  'codex:unit02': {
+    '*': ['EVA-02'],
+    'zh-Hant': ['二號機', '2號機'],
+    'zh-Hans': ['2号机'],
+    ja: ['2号機'],
+    es: ['Unidad 02'],
+    fr: ['Unité 02'],
+  },
+  'codex:unit03': {
+    '*': ['EVA-03'],
+    'zh-Hant': ['三號機', '3號機'],
+    'zh-Hans': ['3号机'],
+    ja: ['3号機'],
+    es: ['Unidad 03'],
+    fr: ['Unité 03'],
+  },
+  'codex:unit04': {
+    '*': ['EVA-04'],
+    'zh-Hant': ['4號機'],
+    'zh-Hans': ['4号机'],
+    es: ['Unidad 04'],
+    fr: ['Unité 04'],
+  },
+  'codex:unit05': {
+    'zh-Hant': ['五號機', '5號機'],
+    'zh-Hans': ['五号机', '5号机'],
+    ja: ['5号機'],
+    en: ['Unit-05'],
+    es: ['Unidad 05', 'Unidad-05'],
+    fr: ['Unité-05'],
+  },
   'codex:unit08': {
     '*': ['EVA-08'],
-    'zh-Hant': ['8號機'],
-    'zh-Hans': ['8号机'],
+    'zh-Hant': ['8號機', '八號機'],
+    'zh-Hans': ['8号机', '八号机'],
+    es: ['Unidad 08'],
+    fr: ['Unité 08'],
   },
   'codex:unit13': {
     '*': ['EVA-13'],
-    'zh-Hant': ['13號機'],
-    'zh-Hans': ['13号机'],
+    'zh-Hant': ['13號機', '十三號機'],
+    'zh-Hans': ['13号机', '十三号机'],
+    es: ['Unidad 13'],
+    fr: ['Unité 13'],
   },
 };
 
