@@ -1020,7 +1020,37 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 .newsyearlinks a[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:#000}
 .newsyearlinks a.yearempty{opacity:.38}
 .newsyearlinks a.yearempty:hover{border-color:var(--line);color:var(--ink)}
-.collabyearlinks{margin:0 0 12px}
+/* Collab chronicle （聯動編年索引）: a separate index, not a filter
+   row — entry strip, decade index rows and older/newer trail all
+   use panel/mono styling distinct from the filter chips. */
+.chronicle-entry{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;
+  background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc);
+  padding:12px 16px;margin:4px 0 18px}
+.chronicle-main{display:flex;flex-direction:column;gap:2px;text-decoration:none}
+.chronicle-name{font-weight:800;font-size:16px;color:var(--ink)}
+.chronicle-main:hover .chronicle-name{color:var(--acc)}
+.chronicle-desc{font-size:13.5px;color:var(--mut)}
+.chronicle-years{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-left:auto}
+.chronicle-years a{font-family:var(--mono);font-size:14px;font-weight:700;color:var(--ink);
+  text-decoration:none;border:1px solid var(--line);padding:7px 11px;box-sizing:border-box}
+.chronicle-years a small{font-size:12px;font-weight:600;color:var(--mut);margin-left:4px}
+.chronicle-years a:hover{border-color:var(--acc);color:var(--acc)}
+.chronicle-years a.chronicle-all{color:var(--acc);border-color:transparent}
+.chronicle-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 14px}
+.chronicle-nav a{font-family:var(--mono);font-size:14px;font-weight:700;color:var(--ink);
+  text-decoration:none;border:1px solid var(--line);padding:8px 13px;box-sizing:border-box}
+.chronicle-nav a:hover{border-color:var(--acc);color:var(--acc)}
+.chronicle-nav a.chronicle-home{color:var(--acc);border-color:transparent;text-align:center}
+.chronicle-nav-gap{flex:0 0 44px}
+.chronicle-decade{font-family:var(--mono);letter-spacing:.06em;margin:22px 0 4px}
+.chronicle-rows{border-bottom:1px solid var(--line)}
+.chronicle-row{display:grid;grid-template-columns:minmax(96px,auto) 1fr 46px;align-items:center;
+  gap:14px;border-top:1px solid var(--line);padding:10px 2px;text-decoration:none;color:var(--ink)}
+.chronicle-year{font-family:var(--mono);font-size:16px;font-weight:800;white-space:nowrap}
+.chronicle-row:hover .chronicle-year{color:var(--acc)}
+.chronicle-bar{display:block;height:8px;background:var(--chip);border:1px solid var(--line);box-sizing:border-box}
+.chronicle-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--amber))}
+.chronicle-count{font-family:var(--mono);font-size:14px;color:var(--mut);text-align:right}
 .yearlist{list-style:none;margin:8px 0 0;padding:0}
 .yearlist li{border-top:1px solid var(--line);padding:7px 2px;line-height:1.55}
 .yearlist time{font-family:var(--mono);font-size:13px;color:var(--mut);white-space:nowrap}

@@ -22,6 +22,7 @@ import {
 import {
   DETAIL_SECTIONS,
   renderCollabCategoryPage,
+  renderCollabYearIndexPage,
   renderCollabYearPage,
   renderDetail,
   renderNewsPage,
@@ -34,6 +35,7 @@ type RouteProps =
   | { kind: 'detail'; lang: Lang; section: DetailSection; id: string }
   | { kind: 'newsPage'; lang: Lang; page: number }
   | { kind: 'collabPage'; lang: Lang; cat: CollabCategory; page: number }
+  | { kind: 'collabYearIndex'; lang: Lang }
   | { kind: 'collabYear'; lang: Lang; yearKey: string };
 
 export async function getStaticPaths() {
@@ -116,6 +118,10 @@ export async function getStaticPaths() {
     if (detailItems('collab').some((item) => item.slug === 'year')) {
       throw new Error('collab slug collides with year route: year');
     }
+    paths.push({
+      params: { path: `${prefix}collab/year` },
+      props: { kind: 'collabYearIndex', lang },
+    });
     for (const group of collabYearGroups()) {
       paths.push({
         params: { path: `${prefix}collab/year/${group.key}` },
@@ -132,6 +138,8 @@ if (props.kind === 'view') page = renderView(props.view, props.lang);
 else if (props.kind === 'detail')
   page = renderDetail(props.section, props.id, props.lang);
 else if (props.kind === 'newsPage') page = renderNewsPage(props.page, props.lang);
+else if (props.kind === 'collabYearIndex')
+  page = renderCollabYearIndexPage(props.lang);
 else if (props.kind === 'collabYear')
   page = renderCollabYearPage(props.yearKey, props.lang);
 else page = renderCollabCategoryPage(props.cat, props.page, props.lang);

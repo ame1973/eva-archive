@@ -13,7 +13,10 @@ import {
   collabCategoryKey,
   collabCategoryPageHtml,
   collabCategoryPath,
+  COLLAB_YEAR_INDEX_PATH,
   collabYearGroup,
+  collabYearGroups,
+  collabYearIndexHtml,
   collabYearPageHtml,
   collabYearPath,
   type CollabCategory,
@@ -512,6 +515,13 @@ export function renderCollabYearPage(
   const html = slimHtml(
     localizeHtml(collabYearPageHtml(key), lang),
   ).replaceAll('{year}', String(group.year ?? ''));
+  /* Chronicle movement: prev = older year, next = newer year,
+     matching the in-page trail. */
+  const groups = collabYearGroups();
+  const index = groups.findIndex((g) => g.key === key);
+  const newer = index > 0 ? groups[index - 1] : null;
+  const older =
+    index >= 0 && index < groups.length - 1 ? groups[index + 1] : null;
   return {
     runtimeView: 'collab',
     shellView: 'collab',
@@ -527,5 +537,52 @@ export function renderCollabYearPage(
       group.year === null
         ? pickLang(dict['co.yearEarlyChip'], lang)
         : String(group.year),
+    prevHref: older
+      ? absoluteUrl(localizedPath(collabYearPath(older.key), lang))
+      : null,
+    nextHref: newer
+      ? absoluteUrl(localizedPath(collabYearPath(newer.key), lang))
+      : null,
+  };
+}
+
+/** Chronicle index page (/collab/year/): decade-grouped entry
+ *  to every year page. Self-canonical with hreflang, ItemList
+ *  of the year pages. */
+export function renderCollabYearIndexPage(lang: Lang): RenderedPage {
+  const dict = impactDict as Record<string, string[]>;
+  const groups = collabYearGroups();
+  const total = groups.reduce(
+    (sum, g) => sum + g.records.length + g.undated.length,
+    0,
+  );
+  const name = pickLang(dict['co.chronicleTitle'], lang);
+  const description = [
+    pickLang(dict['co.chronicleDesc'], lang),
+    pickLang(dict['co.chronicleTotal'], lang).replace('{count}', String(total)),
+  ].join(' · ');
+  const base = pageMetadata('collab', COLLAB_YEAR_INDEX_PATH, lang);
+  const metadata = listingMetadata(base, lang, name, description);
+  const html = slimHtml(
+    localizeHtml(collabYearIndexHtml(), lang),
+  ).replaceAll('{count}', String(total));
+  return {
+    runtimeView: 'collab',
+    shellView: 'collab',
+    html,
+    metadata,
+    jsonLd: [listingGraph('collab', lang, metadata,
+      groups.map((group) => ({
+        name:
+          group.year === null
+            ? pickLang(dict['co.yearEarlyTitle'], lang)
+            : pickLang(dict['co.yearTitle'], lang).replace(
+                '{year}',
+                String(group.year),
+              ),
+        url: localizedPath(collabYearPath(group.key), lang),
+      })))],
+    slim: true,
+    crumbTitle: pickLang(dict['co.chronicle'], lang),
   };
 }

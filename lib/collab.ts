@@ -350,12 +350,13 @@ export function collabPageHtml(skeleton: string): string {
      crawlers and no-JS readers follow them, the list runtime
      intercepts plain clicks for instant filtering. No second
      SEO nav row. */
-  /* Year archive entry: collapsed details like the news year row
-     (mobile first-screen budget), real links to the static year
-     pages — never a JS filter dimension. */
+  /* Chronicle entry: the year archive is a separate index, not
+     a third filter dimension beside category/region (Huan,
+     2026-12-25) — a distinct entry strip under the filter rows,
+     never chips that look like filter controls. */
   html = html.replace(
     '<div class="subpanel active" id="co-all">',
-    () => collabYearDetailsHtml() + '<div class="subpanel active" id="co-all">',
+    () => collabChronicleEntryHtml() + '<div class="subpanel active" id="co-all">',
   );
   return html.replace(
     /<button role="tab" data-group="collab" data-target="co-([a-z]+)" aria-selected="(true|false)">/g,
@@ -481,7 +482,7 @@ export function collabCategoryPageHtml(
     `<p class="lead"><span data-i18n="co.intro.${cat}"></span></p>` +
     collabCategoryNavHtml(cat) +
     collabRegionNavHtml(cat) +
-    collabYearNavHtml() +
+    collabChronicleEntryHtml() +
     (cat === 'games' ? gameDirectory : '') +
     pager +
     `<div class="grid g2">${cards}</div>` +
@@ -490,14 +491,19 @@ export function collabCategoryPageHtml(
   );
 }
 
-/* ---- Year archive (/collab/year/<yyyy>/, 2026-12-24) ----
+/* ---- Chronicle / year archive (/collab/year/, 2026-12-24;
+ * presented as the 聯動編年索引 since 2026-12-25) ----
  * One static page per year from 2013, plus one combined page
- * for 2012 and earlier (thin years never get their own page).
- * Year key: publishedAt year, else eventPeriod.start year, else
- * the undated section on the combined early page — every listed
- * record appears on exactly one year page (test-asserted). Row
- * lists, no card images: the page is a link index, and every
- * detail page is two clicks from the collab list. */
+ * for 2012 and earlier (thin years never get their own page),
+ * under a decade-grouped index page. Year key: publishedAt
+ * year, else eventPeriod.start year, else the undated section
+ * on the combined early page — every listed record appears on
+ * exactly one year page (test-asserted). Row lists, no card
+ * images: the pages are a link index, and every detail page is
+ * two clicks from the collab list. The chronicle is not a
+ * filter dimension: entry points are the chronicle strip on
+ * the list/category pages, movement inside it is older/newer
+ * year plus the index. */
 
 export const COLLAB_YEAR_EARLY_KEY = '2012-and-before';
 const COLLAB_YEAR_EARLY_MAX = 2012;
@@ -569,37 +575,110 @@ export function collabYearPath(key: string): string {
   return `/collab/year/${key}/`;
 }
 
-function collabYearChipLabel(group: CollabYearGroup): string {
+function collabYearLabel(group: CollabYearGroup): string {
   return group.year === null
     ? '<span data-i18n="co.yearEarlyChip"></span>'
     : String(group.year);
 }
 
-function collabYearChipsHtml(currentKey?: string): string {
-  return collabYearGroups()
-    .map((group) => {
-      const count = group.records.length + group.undated.length;
-      const current =
-        group.key === currentKey ? ' aria-current="true"' : '';
-      return `<a href="${collabYearPath(group.key)}"${current}>${collabYearChipLabel(group)} · ${count}</a>`;
-    })
-    .join('');
+function collabYearCount(group: CollabYearGroup): number {
+  return group.records.length + group.undated.length;
 }
 
-/** Year nav for category and year pages: label + visible chips. */
-function collabYearNavHtml(currentKey?: string): string {
+/** Unprefixed path of the chronicle index page. */
+export const COLLAB_YEAR_INDEX_PATH = '/collab/year/';
+
+/** Chronicle entry strip for the interactive list and category
+ *  pages: visually and verbally distinct from the category /
+ *  region filter rows above it — the year archive is a separate
+ *  index (text catalogue, no filter combination), not a third
+ *  filter dimension (Huan, 2026-12-25). Recent years are quick
+ *  links; the full decade index lives at COLLAB_YEAR_INDEX_PATH. */
+function collabChronicleEntryHtml(): string {
+  const recent = collabYearGroups()
+    .filter((group) => group.year !== null)
+    .slice(0, 3)
+    .map(
+      (group) =>
+        `<a href="${collabYearPath(group.key)}">${group.year} <small>${collabYearCount(group)}</small></a>`,
+    )
+    .join('');
   return (
-    `<p class="filterlabel"><span data-i18n="co.yearLabel"></span></p>` +
-    `<nav class="newsyearlinks collabyearlinks" aria-label="Browse by year" data-i18n-aria="co.yearLabel">${collabYearChipsHtml(currentKey)}</nav>`
+    `<nav class="chronicle-entry" aria-label="Collaboration chronicle" data-i18n-aria="co.chronicle">` +
+    `<a class="chronicle-main" href="${COLLAB_YEAR_INDEX_PATH}">` +
+    `<span class="chronicle-name" data-i18n="co.chronicle"></span>` +
+    `<span class="chronicle-desc" data-i18n="co.chronicleDesc"></span></a>` +
+    `<span class="chronicle-years">${recent}` +
+    `<a class="chronicle-all" href="${COLLAB_YEAR_INDEX_PATH}"><span data-i18n="co.chronicleAll"></span> ›</a></span></nav>`
   );
 }
 
-/** Collapsed year entry on the interactive collab list, matching
- *  the news year row's mobile footprint. */
-function collabYearDetailsHtml(): string {
+/** Chronicle index page (/collab/year/): every year group by
+ *  decade, newest first, with a true-scale count bar so the
+ *  archive's density per year is visible at a glance. The
+ *  combined early page closes the list. */
+export function collabYearIndexHtml(): string {
+  const groups = collabYearGroups();
+  const max = Math.max(...groups.map(collabYearCount));
+  const row = (group: CollabYearGroup): string => {
+    const count = collabYearCount(group);
+    const width = ((count / max) * 100).toFixed(1);
+    return (
+      `<a class="chronicle-row" href="${collabYearPath(group.key)}">` +
+      `<span class="chronicle-year">${collabYearLabel(group)}</span>` +
+      `<span class="chronicle-bar" aria-hidden="true"><i style="width:${width}%"></i></span>` +
+      `<span class="chronicle-count">${count}</span></a>`
+    );
+  };
+  const decades = new Map<number, CollabYearGroup[]>();
+  for (const group of groups) {
+    if (group.year === null) continue;
+    const decade = Math.floor(group.year / 10) * 10;
+    decades.set(decade, [...(decades.get(decade) ?? []), group]);
+  }
+  const sections = [...decades.entries()]
+    .sort((a, b) => b[0] - a[0])
+    .map(
+      ([decade, decadeGroups]) =>
+        `<h2 class="minor chronicle-decade">${decade}–${decade + 9}</h2>` +
+        `<div class="chronicle-rows">${decadeGroups.map(row).join('')}</div>`,
+    )
+    .join('');
+  const early = groups.find((group) => group.year === null);
   return (
-    `<details class="newsyearnav"><summary><span data-i18n="co.yearLabel"></span></summary>` +
-    `<nav class="newsyearlinks" aria-label="Browse by year" data-i18n-aria="co.yearLabel">${collabYearChipsHtml()}</nav></details>`
+    `<section class="view" id="view-collab"><div class="wrap">` +
+    `<h1 class="pageh1"><span><span data-i18n="co.chronicleTitle"></span></span></h1>` +
+    /* {count} is substituted by the route after localisation,
+       like {year} on the year pages. */
+    `<p class="lead"><span data-i18n="co.chronicleDesc"></span> · <span data-i18n="co.chronicleTotal"></span></p>` +
+    sections +
+    (early
+      ? `<h2 class="minor chronicle-decade"><span data-i18n="co.yearEarlyChip"></span></h2>` +
+        `<div class="chronicle-rows">${row(early)}</div>`
+      : '') +
+    `</div></section>`
+  );
+}
+
+/** Chronicle trail on a year page: older year / index / newer
+ *  year. No category nav — inside the chronicle, movement is
+ *  along the timeline, not across filter dimensions. */
+function collabChronicleNavHtml(currentKey: string): string {
+  const groups = collabYearGroups();
+  const index = groups.findIndex((group) => group.key === currentKey);
+  const newer = index > 0 ? groups[index - 1] : null;
+  const older =
+    index >= 0 && index < groups.length - 1 ? groups[index + 1] : null;
+  return (
+    `<nav class="chronicle-nav" aria-label="Collaboration chronicle" data-i18n-aria="co.chronicle">` +
+    (older
+      ? `<a rel="prev" aria-label="Older year" data-i18n-aria="co.olderYear" href="${collabYearPath(older.key)}">‹ ${collabYearLabel(older)}</a>`
+      : '<span class="chronicle-nav-gap" aria-hidden="true"></span>') +
+    `<a class="chronicle-home" href="${COLLAB_YEAR_INDEX_PATH}"><span data-i18n="co.chronicle"></span></a>` +
+    (newer
+      ? `<a rel="next" aria-label="Newer year" data-i18n-aria="co.newerYear" href="${collabYearPath(newer.key)}">${collabYearLabel(newer)} ›</a>`
+      : '<span class="chronicle-nav-gap" aria-hidden="true"></span>') +
+    `</nav>`
   );
 }
 
@@ -617,8 +696,8 @@ function collabYearRowHtml(r: CollabRecord): string {
 
 /** Static year-archive page: H1 carries the core terms (filled
  *  from the co.yearTitle template at localisation time via the
- *  data-i18n key the route substitutes), chips on top, then the
- *  year's records as text rows. */
+ *  data-i18n key the route substitutes), chronicle trail on top
+ *  and bottom, then the year's records as text rows. */
 export function collabYearPageHtml(key: string): string {
   const group = collabYearGroup(key);
   if (!group) return '';
@@ -633,10 +712,10 @@ export function collabYearPageHtml(key: string): string {
     /* {year} in the localised title template is substituted by
        the route after localisation (src/lib/routes.ts). */
     `<h1 class="pageh1"><span><span data-i18n="${titleKey}"></span></span></h1>` +
-    collabCategoryNavHtml() +
-    collabYearNavHtml(key) +
+    collabChronicleNavHtml(key) +
     `<ul class="yearlist">${rows}</ul>` +
     undated +
+    collabChronicleNavHtml(key) +
     `</div></section>`
   );
 }

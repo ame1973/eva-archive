@@ -13,6 +13,7 @@ import { LANGS, localizedPath } from '../../../lib/locale';
 import {
   COLLAB_CATEGORIES,
   COLLAB_CATEGORY_PAGES,
+  COLLAB_YEAR_INDEX_PATH,
   collabCategoryPath,
   collabYearGroups,
   collabYearPath,
@@ -103,8 +104,20 @@ function entriesFor(id: string): SitemapEntry[] {
           })),
       ),
     );
-    /* Year-archive pages, lastmod from the year's own records
-       (content dates, never build time). */
+    /* Chronicle index + year-archive pages, lastmod from the
+       records themselves (content dates, never build time). */
+    const chronicleLastModified = collabYearGroups()
+      .flatMap((group) => [...group.records, ...group.undated])
+      .map(lastModifiedOf)
+      .filter((date): date is string => !!date)
+      .sort()
+      .at(-1);
+    const collabYearIndexUrls = LANGS.map((lang) => ({
+      url: absoluteUrl(localizedPath(COLLAB_YEAR_INDEX_PATH, lang)),
+      ...(chronicleLastModified
+        ? { lastModified: chronicleLastModified }
+        : {}),
+    }));
     const collabYearUrls = collabYearGroups().flatMap((group) => {
       const lastModified = [...group.records, ...group.undated]
         .map(lastModifiedOf)
@@ -125,7 +138,7 @@ function entriesFor(id: string): SitemapEntry[] {
     );
     /* Feeds are not sitemap entries: RSS autodiscovery already
        advertises them, and a feed is not a page to index. */
-    return [...viewUrls, ...newsUrls, ...collabUrls, ...collabYearUrls, ...legalUrls];
+    return [...viewUrls, ...newsUrls, ...collabUrls, ...collabYearIndexUrls, ...collabYearUrls, ...legalUrls];
   }
   const items =
     id === 'content'

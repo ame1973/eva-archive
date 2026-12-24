@@ -142,9 +142,10 @@ for (const lang of LANGS) {
     const expected =
       DETAIL_COUNTS[section] +
       (section === 'news' ? NEWS_PAGES : 0) +
-      /* Six collab category landing pages share the
-         /collab/<segment>/ shape with detail pages. */
-      (section === 'collab' ? 6 : 0);
+      /* Six collab category landing pages and the chronicle
+         index (/collab/year/) share the /collab/<segment>/
+         shape with detail pages. */
+      (section === 'collab' ? 7 : 0);
     ok(
       realDetail[`${lang}:${section}`] === expected,
       `${lang} ${section} detail pages ${realDetail[`${lang}:${section}`]} = ${expected}` +
@@ -513,6 +514,51 @@ for (const lang of LANGS) {
     collabHome.includes('href="/zh-Hant/collab/year/2026/"'),
     'collab list links the year archive',
   );
+  /* Chronicle （編年索引） is a separate index, not a filter row:
+     entry strip on list + category pages, decade index page,
+     older/newer trail on year pages, no category nav there. */
+  ok(
+    collabHome.includes('chronicle-entry') &&
+      collabHome.includes('聯動編年索引') &&
+      collabHome.includes('href="/zh-Hant/collab/year/"') &&
+      !collabHome.includes('按年份瀏覽'),
+    'collab list chronicle entry strip, no year filter label',
+  );
+  const brandsPage = read('zh-Hant/collab/brands/index.html');
+  ok(
+    brandsPage.includes('chronicle-entry') &&
+      brandsPage.includes('href="/zh-Hant/collab/year/"'),
+    'collab category page chronicle entry strip',
+  );
+  for (const lang of LANGS) {
+    ok(
+      exists(`${prefix(lang)}collab/year/index.html`),
+      `collab chronicle index ${lang}`,
+    );
+  }
+  const zhIndex = read('zh-Hant/collab/year/index.html');
+  const indexCounts = [...zhIndex.matchAll(/chronicle-count[^>]*>(\d+)</g)].map(
+    (m) => Number(m[1]),
+  );
+  ok(
+    zhIndex.includes('Evangelion 福音戰士聯動編年索引') &&
+      zhIndex.includes('2020–2029') &&
+      zhIndex.includes('2010–2019') &&
+      indexCounts.length === keys.size &&
+      indexCounts.reduce((sum, n) => sum + n, 0) === listedCollabs.length,
+    `chronicle index decade groups, counts sum to listed records (${indexCounts.length} years)`,
+  );
+  ok(
+    /collab\/year\/<\/loc><lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(viewsSitemap),
+    'sitemap lists collab chronicle index',
+  );
+  ok(
+    zhYear.includes('chronicle-nav') &&
+      zhYear.includes('href="/zh-Hant/collab/year/"') &&
+      zhYear.includes('href="/zh-Hant/collab/year/2025/"') &&
+      !zhYear.includes('collabcatnav'),
+    'year page chronicle trail, no category nav',
+  );
   /* A dated detail page links its date year to the year page. */
   const dated = listedCollabs.find((r) => (r.publishedAt ?? '').startsWith('2026'));
   const detailPage = read(`zh-Hant/collab/${slugs.collab[dated.id] ?? dated.id}/index.html`);
@@ -589,7 +635,7 @@ const collabYearPages = (() => {
 })();
 ok(
   (viewsShard.match(/<url>/g) ?? []).length ===
-    (VIEWS.length - 2 + NEWS_PAGES - 1 + collabCatPages + collabYearPages) * LANGS.length +
+    (VIEWS.length - 2 + NEWS_PAGES - 1 + collabCatPages + collabYearPages + 1) * LANGS.length +
       2 * LANGS.length /* /privacy/ and /terms/ per language */,
   'sitemap views shard url count including canonical news and collab pages',
 );
