@@ -104,7 +104,7 @@ export default `
       <div class="stats">
         ${guides.map(([view, count, image], i) => `
           <a class="stat" href="/${view}/">
-            <img src="${thumbUrl(image)}" alt="" decoding="async" fetchpriority="low">
+            <img src="${thumbUrl(image)}" alt="" aria-hidden="true" decoding="async" fetchpriority="low">
             <b>${count}</b><span data-i18n="home.stat${i + 1}"></span>${arrow}
           </a>`).join('')}
       </div>
@@ -124,7 +124,7 @@ export default `
         <div class="home-pilots">
           ${pilots.map(([name, image]) => `
             <a href="/people/${name}/">
-              <img loading="lazy" src="${thumbUrl(image)}" alt="" decoding="async">
+              <img loading="lazy" src="${thumbUrl(image)}" alt="" aria-hidden="true" decoding="async">
               <span data-i18n="name.${name}"></span>${arrow}
             </a>`).join('')}
         </div>

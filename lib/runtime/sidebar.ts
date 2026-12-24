@@ -43,7 +43,7 @@ function sideItemClientHtml(item: SidePoolItem): string {
     '<a class="sideitem" href="' + escHtml(item.href) + '">' +
     (item.img
       ? '<img class="sidethumbimg" src="' + escHtml(thumbUrl(item.img)) +
-        '" alt="" loading="lazy" decoding="async">'
+        '" alt="" aria-hidden="true" loading="lazy" decoding="async">'
       : '<span class="sidethumbimg sidethumbempty" aria-hidden="true">EVA</span>') +
     '<span class="sidetext"><span class="sidetitle">' +
     extArrowHtml(esc(item.title)) + '</span>' +

@@ -23,8 +23,9 @@
  * those entities link on their full name only.
  *
  * Server-only (build time): applied to the localised body HTML in
- * src/lib/routes.ts for editorial views and people/codex/scenes
- * detail pages. News/collab/impact records are out of scope.
+ * src/lib/routes.ts for editorial views and detail pages. Since
+ * 2026-12-24 news/collab/impact detail prose also links (capped
+ * at 8 links per page); link targets stay people/codex/scenes.
  */
 import { detailItems, isGlossaryItem } from './details';
 import { langIndex, localizedPath, type Lang } from './locale';
@@ -54,13 +55,25 @@ export const ENTITY_LINK_VIEWS: ReadonlySet<string> = new Set([
   'sources',
 ]);
 
-/** Detail sections whose pages get entity links (and whose items
- *  are link targets). */
 export const ENTITY_LINK_SECTIONS: ReadonlySet<string> = new Set([
   'people',
   'codex',
   'scenes',
 ]);
+
+/** Detail sections whose prose gets entity links (2026-12-24:
+ *  expanded from people/codex/scenes to news/collab/impact). */
+export const ENTITY_LINK_DETAIL_SECTIONS: ReadonlySet<string> = new Set([
+  'people',
+  'codex',
+  'scenes',
+  'news',
+  'collab',
+  'impact',
+]);
+
+/** Link cap for news/collab/impact detail pages. */
+export const ENTITY_LINK_RECORD_CAP = 8;
 
 type AliasTable = Record<string, Partial<Record<Lang | '*', string[]>>>;
 
@@ -361,6 +374,8 @@ function isSkippedElement(tag: string, attrs: string): boolean {
 export interface LinkOptions {
   /** "section:id" of the entity this page describes, if any. */
   selfId?: string;
+  /** Maximum entity links to add (default unlimited). */
+  maxLinks?: number;
 }
 
 /**
@@ -376,6 +391,8 @@ export function linkEntities(
   const { pattern, byName } = matcherFor(lang);
   const linked = new Set<string>();
   if (options.selfId) linked.add(options.selfId);
+  let added = 0;
+  const cap = options.maxLinks ?? Number.POSITIVE_INFINITY;
 
   const linkText = (text: string): string => {
     pattern.lastIndex = 0;
@@ -383,9 +400,11 @@ export function linkEntities(
     let cursor = 0;
     let match: RegExpExecArray | null;
     while ((match = pattern.exec(text)) !== null) {
+      if (added >= cap) break;
       const entity = byName.get(match[0]);
       if (!entity || linked.has(entity.id)) continue;
       linked.add(entity.id);
+      added++;
       out +=
         text.slice(cursor, match.index) +
         `<a class="entitylink" href="${entity.href}">${match[0]}</a>`;

@@ -224,7 +224,7 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
        route language's card (og-<lang>.png) at build time. */
     const og = '/assets/images/og-en.png';
     out.push(
-      `        <figure class="cardimg" data-og-fallback="1" style="--img:url('${og}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${og}" width="1200" height="630" data-og-fallback="1" alt="" loading="lazy" decoding="async"></a></figure>`,
+      `        <figure class="cardimg" data-og-fallback="1" style="--img:url('${og}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${og}" width="1200" height="630" data-og-fallback="1" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   }
   let tags = `<span class="newstag"><span data-i18n="${CATKEY[r.category] ?? 'nw.cOfficial'}"></span></span>`;

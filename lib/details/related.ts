@@ -66,6 +66,41 @@ export function linkArchiveViews(html: string, view: string, lang: Lang): string
 const RELATED_MIN = 5;
 const relatedCache = new Map<string, DetailItem[]>();
 
+/* Entity dimension (2026-12-24): people/codex names mentioned in a
+   record's title/summary (English + Traditional Chinese forms).
+   Peers sharing mentioned entities score higher, so e.g. Rei
+   goods records relate to other Rei records, not just same-date
+   neighbours. Precomputed once for all detail items. */
+let entityMentions: Map<string, Set<string>> | null = null;
+function mentionsOf(item: DetailItem): Set<string> {
+  if (!entityMentions) {
+    entityMentions = new Map();
+    const names: { id: string; forms: string[] }[] = [];
+    for (const section of ['people', 'codex'] as const) {
+      for (const entity of detailItems(section)) {
+        const forms = [entity.titles[0], entity.titles[3]]
+          .map((t) => stripTags(t ?? '').trim())
+          .filter((t) => t.length >= 3);
+        if (forms.length) names.push({ id: `${section}:${entity.id}`, forms });
+      }
+    }
+    for (const section of ['news', 'collab', 'impact', 'people', 'codex', 'scenes', 'games', 'music'] as const) {
+      for (const d of detailItems(section)) {
+        const text = [d.titles[0], d.titles[3], d.descs[0], d.descs[3]]
+          .map((t) => stripTags(t ?? ''))
+          .join(' ');
+        const found = new Set<string>();
+        for (const { id, forms } of names) {
+          if (id === `${d.section}:${d.id}`) continue;
+          if (forms.some((form) => text.includes(form))) found.add(id);
+        }
+        entityMentions.set(`${d.section}:${d.id}`, found);
+      }
+    }
+  }
+  return entityMentions.get(`${item.section}:${item.id}`) ?? new Set();
+}
+
 function relatedItems(item: DetailItem): DetailItem[] {
   const key = `${item.section}:${item.id}`;
   const cached = relatedCache.get(key);
@@ -99,6 +134,12 @@ function relatedItems(item: DetailItem): DetailItem[] {
           if (d.org.split(/\s+/).some((w) => mine.has(w))) score += 4;
         }
         if (item.group && d.group === item.group) score += 2;
+        const mine = mentionsOf(item);
+        if (mine.size) {
+          let shared = 0;
+          for (const id of mentionsOf(d)) if (mine.has(id)) shared++;
+          score += Math.min(shared * 3, 6);
+        }
         if (item.regions?.length && d.regions?.length) {
           if (d.regions.some((r) => item.regions!.includes(r))) score += 1;
         }

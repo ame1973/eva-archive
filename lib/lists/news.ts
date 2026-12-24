@@ -271,7 +271,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
        the cover, mirroring the server card in lib/news.ts. */
     const og = `/assets/images/og-${eva.lang}.png`;
     parts.push(
-      `<figure class="cardimg" data-og-fallback="1" style="--img:url('${og}')"><a class="cardimglink" href="${escHtml(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img src="${og}" width="1200" height="630" data-og-fallback="1" alt="" loading="lazy" decoding="async"></a></figure>`,
+      `<figure class="cardimg" data-og-fallback="1" style="--img:url('${og}')"><a class="cardimglink" href="${escHtml(localizedPath(`/news/${item.slug}/`, eva.lang))}"><img src="${og}" width="1200" height="630" data-og-fallback="1" alt="${escHtml(item.title.replace(/<[^>]+>/g, ''))}" loading="lazy" decoding="async"></a></figure>`,
     );
   }
   const tags =

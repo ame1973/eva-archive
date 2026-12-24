@@ -50,6 +50,15 @@ function esc(x: string): string {
     .replace(/"/g, '&quot;');
 }
 
+/* Legacy floor (2026-12-24): records backfilled from years before
+   the site existed carried lastmod dates from their source year,
+   so old shards looked untouched since e.g. 2020 although the
+   pages first appeared when the sitemap was submitted on
+   2026-12-15. Sitemap lastmod is floored at that date; visible
+   page dates are unchanged. Applied once as a floor, never
+   refreshed per deploy. */
+const LASTMOD_FLOOR = '2026-12-15';
+
 /* Only full dates are comparable for sitemap and IndexNow. */
 function lastModifiedOf(d: {
   publishedAt?: string | null;
@@ -59,7 +68,9 @@ function lastModifiedOf(d: {
   const dates = [d.publishedAt, d.addedAt, d.updatedAt].filter(
     (x): x is string => !!x && /^\d{4}-\d{2}-\d{2}$/.test(x),
   );
-  return dates.length ? dates.sort().at(-1) : undefined;
+  if (!dates.length) return undefined;
+  const latest = dates.sort().at(-1)!;
+  return latest < LASTMOD_FLOOR ? LASTMOD_FLOOR : latest;
 }
 
 function entriesFor(id: string): SitemapEntry[] {

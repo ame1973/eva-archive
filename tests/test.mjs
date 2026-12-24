@@ -545,8 +545,10 @@ const robotsTxt = read('robots.txt');
 ok(robotsTxt.includes('Sitemap: https://eva.huanxiang.io/sitemap.xml'), 'robots sitemap');
 ok(
   robotsTxt.includes('Disallow: /*?*cat=') &&
-    robotsTxt.includes('Disallow: /*?*region='),
-  'robots blocks faceted filter URLs',
+    robotsTxt.includes('Disallow: /*?*region=') &&
+    robotsTxt.includes('Disallow: /*?*year=') &&
+    robotsTxt.includes('Disallow: /s/'),
+  'robots blocks faceted filter URLs and short-link stubs',
 );
 for (const [from, target] of [
   ['collab/' + slugs.collab.t55 + '/', '/collab/' + slugs.collab.t315 + '/'],
@@ -675,6 +677,18 @@ for (const sample of [
     entityHrefs(read('quiz/index.html')).length === 0,
     'quiz has no entity links',
   );
+  /* News/collab/impact detail prose links entities, capped at 8
+     (2026-12-24 expansion). Sample a recent news page per language
+     via the listing's first detail link. */
+  for (const prefix of ['', 'zh-Hant/', 'ja/']) {
+    const listing = read(prefix + 'news/index.html');
+    const first = listing.match(new RegExp('href="(/' + prefix + 'news/[a-z0-9-]+/)"'))?.[1];
+    if (first) {
+      const page = read(first.slice(1) + 'index.html');
+      ok(entityHrefs(page).length <= 8,
+        prefix + 'news detail entity links capped at 8');
+    }
+  }
   /* No nested anchors anywhere on a linked page. */
   const story = read('story/index.html');
   ok(
@@ -785,6 +799,56 @@ for (const sample of [
       `${label} prefs keeps legacy /yue/ redirect`,
     );
   }
+}
+
+/* ---- SEO Phase 0/1/3/4 (2026-12-24) ---- */
+{
+  const titleOf = (html) => html.match(/<title>([^<]*)<\/title>/)?.[1] ?? '';
+  /* Hub seoName in title + H1, homepage unchanged. */
+  ok(titleOf(read('news/index.html')).includes('Evangelion: Latest News'),
+    'news hub title carries core term');
+  ok(read('zh-Hant/news/index.html').includes('新世紀福音戰士最新消息'),
+    'zh-Hant news hub H1/title carries core term');
+  ok(titleOf(read('index.html')) === 'EVA Archive',
+    'homepage title unchanged');
+  ok(titleOf(read('watch/index.html')).includes('Where to Watch Evangelion'),
+    'watch title carries core term');
+  ok(read('watch/index.html').includes('Last updated: 2026-12-24'),
+    'watch page shows last-updated date');
+  /* Title descriptors on entity detail pages. */
+  ok(titleOf(read('people/rei-ayanami/index.html'))
+      .includes('Evangelion character'),
+    'people detail title has descriptor');
+  ok(titleOf(read('zh-Hant/people/rei-ayanami/index.html'))
+      .includes('新世紀福音戰士人物'),
+    'zh-Hant people title has descriptor');
+  ok(titleOf(read('ja/codex/gaghiel/index.html'))
+      .includes('エヴァンゲリオン使徒'),
+    'ja codex angel title has descriptor');
+  /* ItemList on listings, Person on people detail. */
+  ok(read('news/index.html').includes('"ItemList"'),
+    'news listing emits ItemList');
+  ok(read('collab/brands/index.html').includes('"ItemList"'),
+    'collab category emits ItemList');
+  ok(read('people/index.html').includes('"ItemList"'),
+    'people hub emits ItemList');
+  const rei = read('people/rei-ayanami/index.html');
+  ok(rei.includes('"Person"') && rei.includes('alternateName'),
+    'people detail emits Person with alternateName');
+  /* Sitemap lastmod floor: no lastmod before 2026-12-15. */
+  for (const f of fs.readdirSync(path.join(D, 'sitemap'))) {
+    const xml = read('sitemap/' + f);
+    const dates = [...xml.matchAll(/<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/g)]
+      .map((m) => m[1]);
+    ok(dates.every((d) => d >= '2026-12-15'),
+      'sitemap/' + f + ' lastmod floored at 2026-12-15');
+  }
+  /* Collab category newest first: first card date >= last card date
+     on page 1 (dates render in card meta). */
+  const brands = read('collab/brands/index.html');
+  const cardDates = [...brands.matchAll(/20\d{2}-\d{2}-\d{2}/g)].map((m) => m[0]);
+  ok(cardDates.length > 1 && cardDates[0] >= cardDates.at(-1),
+    'collab category page is newest-first');
 }
 
 console.log(`\n${pass} assertions passed`);
