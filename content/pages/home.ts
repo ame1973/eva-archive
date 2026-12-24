@@ -12,7 +12,7 @@ const shortcuts = [
 ];
 
 const guides = [
-  ['story', '3', '/assets/images/img-9ca8b77a6f.webp'],
+  ['story', '3', 'https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-539833a06bb848a80cc1a054d911f86e.webp'],
   ['episodes', '26', 'https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-71a2f7438f3c22d4082f3e197ca69b13.webp'],
   ['codex', '80', 'https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8672addee24c06a7e9704cd6da97424a.webp'],
   ['scenes', '100', 'https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-97c84f8d4085047e1fd0455ef9cd6f58.webp'],
