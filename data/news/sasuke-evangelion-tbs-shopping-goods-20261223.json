@@ -3,13 +3,21 @@
   "publishedAt": "2026-12-23",
   "publishedStatus": "confirmed",
   "addedAt": "2026-12-24",
-  "eventPeriod": null,
+  "eventPeriod": {
+    "start": "2026-12-23",
+    "end": "2027-01-11"
+  },
   "releaseAt": null,
   "sources": [
     {
       "href": "https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion",
       "label": "TBSショッピング",
       "publishedAt": "2026-12-23"
+    },
+    {
+      "href": "https://www.eva-info.jp/28440",
+      "label": "EVA INFO JP",
+      "publishedAt": "2026-12-25"
     }
   ],
   "category": "goods",
@@ -17,7 +25,7 @@
     "jp"
   ],
   "search": "SASUKE エヴァンゲリオン 新世紀福音戰士 新世纪福音战士 EVANGELION コラボグッズ 聯乘商品 TBSショッピング TBS Shopping 予約販売 預約販售 ウインドブレーカー 防風外套 ナップサック 束口背包 ロゴTシャツ 完全制覇Tシャツ フェイスタオル ステッカー 2連アクリルキーホルダー |cat.news",
-  "image": null,
+  "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4366beff40bf08cc39abda99f6993e75.webp",
   "link": "https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion",
   "source": "TBSショッピング",
   "related": [
@@ -25,11 +33,32 @@
     "news:eva-28028",
     "news:evangelion-jo-tbs-terrestrial-broadcast-20261223"
   ],
-  "images": [],
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3c3bcb0269547da855f587521659247.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8366cd8501e4c56297c19927013b3656.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-edfb2eb4fa44f92b21be4597677038f5.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1c742c408443d626d6541460b254a40b.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-086261e158d86dc304062aab3f1b0d13.webp",
+      "altKey": "gal5"
+    }
+  ],
   "coverage": {
-    "sourceImages": 7,
+    "sourceImages": 6,
     "detailsChecked": true,
-    "imagesOmitted": "TBS Shopping HTTP 403 again via source_fetch --refresh 2026-12-25; 7 product images, sizes, materials and preorder deadline/delivery still could not be obtained first-party. Item names/prices verified earlier from crawled first-party listing are kept; no second-hand images substituted."
+    "imagesOmitted": "EVA INFO JP 28440 raw HTML checked 2026-12-25: 6 body images (key visual, lineup sheet, windbreaker front, black Complete-Conquest T, knapsack, windbreaker+knapsack outfit) all included; ranking/chrome thumbnails excluded. TBS Shopping product page still HTTP 403 via source_fetch; its 7 product thumbnails are the same 7 items shown on the EVA INFO lineup sheet, sizes/materials/delivery terms still not first-party confirmed and omitted. image-drop-evidence: checked og:image + header + body images of https://www.eva-info.jp/28440 on 2026-12-25; sourceImages 7->6 recount because the 7 TBS Shopping product thumbnails (unobtainable, HTTP 403) depict the same 7 items as the 6 EVA INFO body images now included (key visual + lineup sheet showing all 7 + 4 worn/held photos), no distinct item image dropped."
   },
   "i18n": {
     "date": [
@@ -53,24 +82,24 @@
       "Les produits de la collaboration SASUKE × Evangelion ouvrent en précommande chez TBS Shopping, sept articles limités"
     ],
     "short": [
-      "SASUKE×EVANGELION 聯乘商品 2026 年 12 月 23 日起於 TBS Shopping 接受預約販售，全 7 款期間限定，防風外套 11,000 日圓至貼紙、鑰匙圈各 990 日圓（含稅）。",
-      "SASUKE×EVANGELION 聯乘商品 2026 年 12 月 23 日起於 TBS Shopping 接受預約販售，全 7 款期間限定，防風外套 11,000 日圓至貼紙、鑰匙圈各 990 日圓（含稅）。",
-      "SASUKE×EVANGELION 联乘商品 2026 年 12 月 23 日起于 TBS Shopping 接受预约贩售，全 7 款期间限定，防风外套 11,000 日圆至贴纸、钥匙圈各 990 日圆（含税）。",
-      "Pre-orders for the SASUKE × Evangelion collaboration goods opened at TBS Shopping on 23 December 2026: seven limited-time items, from the ¥11,000 windbreaker to the ¥990 sticker set and keychain (tax included).",
-      "SASUKE×エヴァンゲリオン コラボグッズの予約販売が2026年12月23日よりTBSショッピングで開始。期間限定の全7種で、ウインドブレーカー11,000円からステッカー・キーホルダー各990円まで（税込）。",
-      "SASUKE×에반게리온 콜라보 상품 예약 판매가 2026년 12월 23일부터 TBS Shopping에서 시작됐다. 기간 한정 전 7종으로 윈드브레이커 11,000엔부터 스티커·키홀더 각 990엔까지(세금 포함).",
-      "Las reservas de los productos de la colaboración SASUKE × Evangelion abrieron en TBS Shopping el 23 de diciembre de 2026: siete artículos por tiempo limitado, desde el cortavientos de 11.000 yenes hasta el set de pegatinas y el llavero de 990 yenes (impuestos incluidos).",
-      "Les précommandes des produits de la collaboration SASUKE × Evangelion ont ouvert chez TBS Shopping le 23 décembre 2026 : sept articles en édition limitée, du coupe-vent à 11 000 yens au set d'autocollants et au porte-clés à 990 yens (taxes incluses)."
+      "SASUKE×EVANGELION 聯乘商品 2026 年 12 月 23 日 12:00 起於 TBS Shopping 接受預約販售，至 2027 年 1 月 11 日 23:59（日本時間）截止，全 7 款期間限定，防風外套 11,000 日圓至大型全息貼紙、鑰匙圈各 990 日圓（含稅）。",
+      "SASUKE×EVANGELION 聯乘商品 2026 年 12 月 23 日 12:00 起於 TBS Shopping 接受預約販售，至 2027 年 1 月 11 日 23:59（日本時間）截止，全 7 款期間限定，防風外套 11,000 日圓至大型全息貼紙、鑰匙圈各 990 日圓（含稅）。",
+      "SASUKE×EVANGELION 联乘商品 2026 年 12 月 23 日 12:00 起于 TBS Shopping 接受预约贩售，至 2027 年 1 月 11 日 23:59（日本时间）截止，全 7 款期间限定，防风外套 11,000 日圆至大型全息贴纸、钥匙圈各 990 日圆（含税）。",
+      "Pre-orders for the SASUKE × Evangelion collaboration goods opened at TBS Shopping at 12:00 on 23 December 2026 and run until 23:59 JST on 11 January 2027: seven limited-time items, from the ¥11,000 windbreaker to the ¥990 big hologram sticker set and keychain (tax included).",
+      "SASUKE×エヴァンゲリオン コラボグッズの予約販売が2026年12月23日12:00よりTBSショッピングで開始され、2027年1月11日23:59まで受け付ける。期間限定の全7種で、ウインドブレーカー11,000円からビッグホログラムステッカー・キーホルダー各990円まで（税込）。",
+      "SASUKE×에반게리온 콜라보 상품 예약 판매가 2026년 12월 23일 12:00부터 TBS Shopping에서 시작돼 2027년 1월 11일 23:59(JST)까지 진행된다. 기간 한정 전 7종으로 윈드브레이커 11,000엔부터 대형 홀로그램 스티커·키홀더 각 990엔까지(세금 포함).",
+      "Las reservas de los productos de la colaboración SASUKE × Evangelion abrieron en TBS Shopping a las 12:00 del 23 de diciembre de 2026 y cierran a las 23:59 JST del 11 de enero de 2027: siete artículos por tiempo limitado, desde el cortavientos de 11.000 yenes hasta el set de pegatinas holográficas grandes y el llavero de 990 yenes (impuestos incluidos).",
+      "Les précommandes des produits de la collaboration SASUKE × Evangelion ont ouvert chez TBS Shopping le 23 décembre 2026 à 12 h 00 et se terminent le 11 janvier 2027 à 23 h 59 JST : sept articles en édition limitée, du coupe-vent à 11 000 yens au set de grands autocollants holographiques et au porte-clés à 990 yens (taxes incluses)."
     ],
     "full": [
-      "<h4>概要</h4><p>SASUKE×EVANGELION 聯乘商品於 2026 年 12 月 23 日（星期三）起在 TBS Shopping（TBSショッピング）接受預約販售。商品頁將全系列列於「SASUKEコラボグッズ」之下，共 7 款，全部標示為期間限定。</p><h4>詳情</h4><p>全 7 款及售價（均含稅）：防風外套（ウインドブレーカー）11,000 日圓、束口背包（ナップサック）5,500 日圓、標誌 T 恤（ロゴTシャツ）4,950 日圓、「完全制覇」T 恤（完全制覇Tシャツ）4,950 日圓、面巾（フェイスタオル）2,750 日圓、貼紙 2 枚組（ステッカー2枚セット）990 日圓、雙連壓克力鑰匙圈（2連アクリルキーホルダー）990 日圓。各款商品名均以「SASUKE×エヴァンゲリオン／」為前綴。預約販售於《SASUKE2026》第一夜播出當日開始；同日節目內亦公布《福音戰士新劇場版：序》決定於 TBS 系列地面波播出。</p><h4>相關資訊</h4><p>聯乘決定見<a href=\"/zh-Hant/news/evangelion-sasuke-collaboration-announced/\">2026 年 11 月 10 日 EVANGELION × SASUKE 聯乘決定記錄</a>，地面波播出見<a href=\"/zh-Hant/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">2026 年 12 月 23 日《福音戰士新劇場版：序》TBS 系列地面波播出決定記錄</a>，整體聯乘見<a href=\"/zh-Hant/collab/evangelion-sasuke-collaboration-2026/\">EVANGELION × SASUKE 聯乘（2026）</a>。商品頁見 TBS Shopping https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion 。</p>",
-      "<h4>概要</h4><p>SASUKE×EVANGELION 聯乘商品於 2026 年 12 月 23 日（星期三）起在 TBS Shopping（TBSショッピング）接受預約販售。商品頁將全系列列於「SASUKEコラボグッズ」之下，共 7 款，全部標示為期間限定。</p><h4>詳情</h4><p>全 7 款及售價（均含稅）：防風外套（ウインドブレーカー）11,000 日圓、束口背包（ナップサック）5,500 日圓、標誌 T 恤（ロゴTシャツ）4,950 日圓、「完全制覇」T 恤（完全制覇Tシャツ）4,950 日圓、面巾（フェイスタオル）2,750 日圓、貼紙 2 枚組（ステッカー2枚セット）990 日圓、雙連壓克力鑰匙圈（2連アクリルキーホルダー）990 日圓。各款商品名均以「SASUKE×エヴァンゲリオン／」為前綴。預約販售於《SASUKE2026》第一夜播出當日開始；同日節目內亦公布《福音戰士新劇場版：序》決定於 TBS 系列地面波播出。</p><h4>相關資訊</h4><p>聯乘決定見<a href=\"/zh-Hant/news/evangelion-sasuke-collaboration-announced/\">2026 年 11 月 10 日 EVANGELION × SASUKE 聯乘決定記錄</a>，地面波播出見<a href=\"/zh-Hant/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">2026 年 12 月 23 日《福音戰士新劇場版：序》TBS 系列地面波播出決定記錄</a>，整體聯乘見<a href=\"/zh-Hant/collab/evangelion-sasuke-collaboration-2026/\">EVANGELION × SASUKE 聯乘（2026）</a>。商品頁見 TBS Shopping https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion 。</p>",
-      "<h4>概要</h4><p>SASUKE×EVANGELION 联乘商品于 2026 年 12 月 23 日（星期三）起在 TBS Shopping（TBSショッピング）接受预约贩售。商品页将全系列列于“SASUKEコラボグッズ”之下，共 7 款，全部标示为期间限定。</p><h4>详情</h4><p>全 7 款及售价（均含税）：防风外套（ウインドブレーカー）11,000 日圆、束口背包（ナップサック）5,500 日圆、标志 T 恤（ロゴTシャツ）4,950 日圆、“完全制覇”T 恤（完全制覇Tシャツ）4,950 日圆、面巾（フェイスタオル）2,750 日圆、贴纸 2 枚组（ステッカー2枚セット）990 日圆、双连压克力钥匙圈（2连アクリルキーホルダー）990 日圆。各款商品名均以“SASUKE×エヴァンゲリオン／”为前缀。预约贩售于《SASUKE2026》第一夜播出当日开始；同日节目内亦公布《福音战士新剧场版：序》决定于 TBS 系列地面波播出。</p><h4>相关资讯</h4><p>联乘决定见<a href=\"/zh-Hant/news/evangelion-sasuke-collaboration-announced/\">2026 年 11 月 10 日 EVANGELION × SASUKE 联乘决定记录</a>，地面波播出见<a href=\"/zh-Hant/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">2026 年 12 月 23 日《福音战士新剧场版：序》TBS 系列地面波播出决定记录</a>，整体联乘见<a href=\"/zh-Hant/collab/evangelion-sasuke-collaboration-2026/\">EVANGELION × SASUKE 联乘（2026）</a>。商品页见 TBS Shopping https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion 。</p>",
-      "<h4>Overview</h4><p>Pre-orders for the SASUKE × Evangelion collaboration goods opened at TBS Shopping (TBSショッピング) on Wednesday 23 December 2026. The shop page lists the line under “SASUKEコラボグッズ” (SASUKE collaboration goods): seven items, all marked as limited-time.</p><h4>Details</h4><p>The seven items and prices (tax included): windbreaker (ウインドブレーカー) ¥11,000; knapsack (ナップサック) ¥5,500; logo T-shirt (ロゴTシャツ) ¥4,950; “Complete Conquest” T-shirt (完全制覇Tシャツ) ¥4,950; face towel (フェイスタオル) ¥2,750; sticker set of two (ステッカー2枚セット) ¥990; and double acrylic keychain (2連アクリルキーホルダー) ¥990. Every item name carries the prefix “SASUKE×エヴァンゲリオン／”. Pre-orders opened on the day the first night of SASUKE2026 aired; the same programme announced that Evangelion: 1.0 will air on TBS terrestrial television.</p><h4>Related</h4><p>See the <a href=\"/en/news/evangelion-sasuke-collaboration-announced/\">10 November 2026 Evangelion × SASUKE collaboration announcement</a>, the <a href=\"/en/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">23 December 2026 Evangelion: 1.0 TBS terrestrial broadcast record</a> and the <a href=\"/en/collab/evangelion-sasuke-collaboration-2026/\">Evangelion × SASUKE Collaboration (2026)</a> card. The goods are listed at TBS Shopping: https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion .</p>",
-      "<h4>概要</h4><p>SASUKE×エヴァンゲリオン コラボグッズの予約販売が、2026年12月23日（水）よりTBSショッピングで開始された。商品ページでは「SASUKEコラボグッズ」として全7種が掲載され、いずれも期間限定と表示されている。</p><h4>詳細</h4><p>全7種と価格（いずれも税込）：ウインドブレーカー11,000円、ナップサック5,500円、ロゴTシャツ4,950円、完全制覇Tシャツ4,950円、フェイスタオル2,750円、ステッカー2枚セット990円、2連アクリルキーホルダー990円。各商品名には「SASUKE×エヴァンゲリオン／」の接頭辞が付く。予約販売は『SASUKE2026』第1夜放送当日に開始され、同番組内では『ヱヴァンゲリヲン新劇場版：序』のTBS系列地上波放送決定も発表された。</p><h4>関連情報</h4><p>コラボ決定は<a href=\"/ja/news/evangelion-sasuke-collaboration-announced/\">2026年11月10日のエヴァンゲリオン×SASUKEコラボ決定記録</a>、地上波放送は<a href=\"/ja/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">2026年12月23日の『ヱヴァンゲリヲン新劇場版：序』TBS系列地上波放送決定記録</a>、コラボ全体は<a href=\"/ja/collab/evangelion-sasuke-collaboration-2026/\">エヴァンゲリオン×SASUKE コラボレーション（2026）</a>を参照。商品ページはTBSショッピング https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion 。</p>",
-      "<h4>개요</h4><p>SASUKE×에반게리온 콜라보 상품 예약 판매가 2026년 12월 23일(수)부터 TBS Shopping(TBSショッピング)에서 시작됐다. 상품 페이지에는 「SASUKEコラボグッズ」로 전 7종이 게재됐으며 모두 기간 한정으로 표시돼 있다.</p><h4>상세</h4><p>전 7종과 가격(모두 세금 포함): 윈드브레이커(ウインドブレーカー) 11,000엔, 냅색(ナップサック) 5,500엔, 로고 티셔츠(ロゴTシャツ) 4,950엔, 「완전제패」 티셔츠(完全制覇Tシャツ) 4,950엔, 페이스 타월(フェイスタオル) 2,750엔, 스티커 2매 세트(ステッカー2枚セット) 990엔, 2연 아크릴 키홀더(2連アクリルキーホルダー) 990엔. 각 상품명에는 「SASUKE×エヴァンゲリオン／」 접두사가 붙는다. 예약 판매는 SASUKE2026 첫날 방송 당일에 시작됐고, 같은 방송에서 『에반게리온 신극장판: 서』의 TBS 계열 지상파 방송 결정도 발표됐다.</p><h4>관련 정보</h4><p>콜라보 결정은 <a href=\"/ko/news/evangelion-sasuke-collaboration-announced/\">2026년 11월 10일 에반게리온 × SASUKE 콜라보 결정 기록</a>, 지상파 방송은 <a href=\"/ko/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">2026년 12월 23일 『에반게리온 신극장판: 서』 TBS 계열 지상파 방송 결정 기록</a>, 전체 콜라보는 <a href=\"/ko/collab/evangelion-sasuke-collaboration-2026/\">에반게리온 × SASUKE 콜라보레이션 (2026)</a>을 참조. 상품 페이지는 TBS Shopping https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion 。</p>",
-      "<h4>Resumen</h4><p>Las reservas de los productos de la colaboración SASUKE × Evangelion abrieron en TBS Shopping (TBSショッピング) el miércoles 23 de diciembre de 2026. La página de la tienda lista la línea como «SASUKEコラボグッズ»: siete artículos, todos marcados como por tiempo limitado.</p><h4>Detalles</h4><p>Los siete artículos y precios (impuestos incluidos): cortavientos (ウインドブレーカー) 11.000 yenes; mochila de cordones (ナップサック) 5.500 yenes; camiseta con logo (ロゴTシャツ) 4.950 yenes; camiseta «Conquista completa» (完全制覇Tシャツ) 4.950 yenes; toalla facial (フェイスタオル) 2.750 yenes; set de dos pegatinas (ステッカー2枚セット) 990 yenes; y llavero acrílico doble (2連アクリルキーホルダー) 990 yenes. Todos los nombres llevan el prefijo «SASUKE×エヴァンゲリオン／». Las reservas abrieron el día de la primera noche de SASUKE2026; en el mismo programa se anunció que Evangelion: 1.0 se emitirá en la televisión terrestre de TBS.</p><h4>Información relacionada</h4><p>Véase el <a href=\"/es/news/evangelion-sasuke-collaboration-announced/\">anuncio de la colaboración Evangelion × SASUKE del 10 de noviembre de 2026</a>, el <a href=\"/es/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">registro de emisión terrestre de Evangelion: 1.0 en TBS del 23 de diciembre de 2026</a> y la ficha <a href=\"/es/collab/evangelion-sasuke-collaboration-2026/\">Colaboración Evangelion × SASUKE (2026)</a>. Los productos están en TBS Shopping: https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion .</p>",
-      "<h4>Aperçu</h4><p>Les précommandes des produits de la collaboration SASUKE × Evangelion ont ouvert chez TBS Shopping (TBSショッピング) le mercredi 23 décembre 2026. La page de la boutique liste la gamme sous « SASUKEコラボグッズ » : sept articles, tous indiqués en édition limitée.</p><h4>Détails</h4><p>Les sept articles et prix (taxes incluses) : coupe-vent (ウインドブレーカー) 11 000 yens ; sac à cordon (ナップサック) 5 500 yens ; T-shirt logo (ロゴTシャツ) 4 950 yens ; T-shirt « Conquête complète » (完全制覇Tシャツ) 4 950 yens ; serviette visage (フェイスタオル) 2 750 yens ; set de deux autocollants (ステッカー2枚セット) 990 yens ; et porte-clés acrylique double (2連アクリルキーホルダー) 990 yens. Chaque nom porte le préfixe « SASUKE×エヴァンゲリオン／ ». Les précommandes ont ouvert le jour de la première soirée de SASUKE2026 ; la même émission a annoncé la diffusion d'Evangelion: 1.0 sur la télévision terrestre de TBS.</p><h4>Informations liées</h4><p>Voir l'<a href=\"/fr/news/evangelion-sasuke-collaboration-announced/\">annonce de la collaboration Evangelion × SASUKE du 10 novembre 2026</a>, l'<a href=\"/fr/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">enregistrement de la diffusion terrestre d'Evangelion: 1.0 sur TBS du 23 décembre 2026</a> et la fiche <a href=\"/fr/collab/evangelion-sasuke-collaboration-2026/\">Collaboration Evangelion × SASUKE (2026)</a>. Les produits sont chez TBS Shopping : https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion .</p>"
+      "<h4>概要</h4><p>SASUKE×EVANGELION 聯乘商品於 2026 年 12 月 23 日（星期三）12:00 起在 TBS Shopping（TBSショッピング）接受預約販售，至 2027 年 1 月 11 日（星期一）23:59（日本時間）截止。商品頁將全系列列於「SASUKEコラボグッズ」之下，共 7 款，全部標示為期間限定。EVA INFO JP 於 12 月 25 日以「エヴァンゲリオン×SASUKE スペシャルコラボグッズ予約受付中！！」公布預約受付中。</p><h4>詳情</h4><p>全 7 款及售價（均含稅）：防風外套（ウインドブレーカー）11,000 日圓、束口背包（ナップサック）5,500 日圓、白色標誌 T 恤（ロゴTシャツ）4,950 日圓、黑色「SASUKE完全制覇」初號機 T 恤（完全制覇Tシャツ）4,950 日圓、面巾（フェイスタオル）2,750 日圓、大型全息貼紙 2 枚組（ステッカー2枚セット）990 日圓、雙連壓克力鑰匙圈（2連アクリルキーホルダー）990 日圓。各款商品名均以「SASUKE×エヴァンゲリオン／」為前綴。預約販售於《SASUKE2026》在 TBS 兩夜連續播出（12 月 23、24 日）的第一夜當日開始；同日節目內亦公布《福音戰士新劇場版：序》決定於 TBS 系列地面波播出。</p><h4>相關資訊</h4><p>聯乘決定見<a href=\"/zh-Hant/news/evangelion-sasuke-collaboration-announced/\">2026 年 11 月 10 日 EVANGELION × SASUKE 聯乘決定記錄</a>，地面波播出見<a href=\"/zh-Hant/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">2026 年 12 月 23 日《福音戰士新劇場版：序》TBS 系列地面波播出決定記錄</a>，整體聯乘見<a href=\"/zh-Hant/collab/evangelion-sasuke-collaboration-2026/\">EVANGELION × SASUKE 聯乘（2026）</a>。商品頁見 TBS Shopping https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion ，EVA INFO JP 公布見 https://www.eva-info.jp/28440 。</p>",
+      "<h4>概要</h4><p>SASUKE×EVANGELION 聯乘商品於 2026 年 12 月 23 日（星期三）12:00 起在 TBS Shopping（TBSショッピング）接受預約販售，至 2027 年 1 月 11 日（星期一）23:59（日本時間）截止。商品頁將全系列列於「SASUKEコラボグッズ」之下，共 7 款，全部標示為期間限定。EVA INFO JP 於 12 月 25 日以「エヴァンゲリオン×SASUKE スペシャルコラボグッズ予約受付中！！」公布預約受付中。</p><h4>詳情</h4><p>全 7 款及售價（均含稅）：防風外套（ウインドブレーカー）11,000 日圓、束口背包（ナップサック）5,500 日圓、白色標誌 T 恤（ロゴTシャツ）4,950 日圓、黑色「SASUKE完全制覇」初號機 T 恤（完全制覇Tシャツ）4,950 日圓、面巾（フェイスタオル）2,750 日圓、大型全息貼紙 2 枚組（ステッカー2枚セット）990 日圓、雙連壓克力鑰匙圈（2連アクリルキーホルダー）990 日圓。各款商品名均以「SASUKE×エヴァンゲリオン／」為前綴。預約販售於《SASUKE2026》在 TBS 兩夜連續播出（12 月 23、24 日）的第一夜當日開始；同日節目內亦公布《福音戰士新劇場版：序》決定於 TBS 系列地面波播出。</p><h4>相關資訊</h4><p>聯乘決定見<a href=\"/zh-Hant/news/evangelion-sasuke-collaboration-announced/\">2026 年 11 月 10 日 EVANGELION × SASUKE 聯乘決定記錄</a>，地面波播出見<a href=\"/zh-Hant/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">2026 年 12 月 23 日《福音戰士新劇場版：序》TBS 系列地面波播出決定記錄</a>，整體聯乘見<a href=\"/zh-Hant/collab/evangelion-sasuke-collaboration-2026/\">EVANGELION × SASUKE 聯乘（2026）</a>。商品頁見 TBS Shopping https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion ，EVA INFO JP 公布見 https://www.eva-info.jp/28440 。</p>",
+      "<h4>概要</h4><p>SASUKE×EVANGELION 联乘商品于 2026 年 12 月 23 日（星期三）12:00 起在 TBS Shopping（TBSショッピング）接受预约贩售，至 2027 年 1 月 11 日（星期一）23:59（日本时间）截止。商品页将全系列列于「SASUKEコラボグッズ」之下，共 7 款，全部标示为期间限定。EVA INFO JP 于 12 月 25 日以「エヴァンゲリオン×SASUKE スペシャルコラボグッズ予约受付中！！」公布预约受付中。</p><h4>详情</h4><p>全 7 款及售价（均含税）：防风外套（ウインドブレーカー）11,000 日圆、束口背包（ナップサック）5,500 日圆、白色标志 T 恤（ロゴTシャツ）4,950 日圆、黑色「SASUKE完全制覇」初号机 T 恤（完全制覇Tシャツ）4,950 日圆、面巾（フェイスタオル）2,750 日圆、大型全息贴纸 2 枚组（ステッカー2枚セット）990 日圆、双连压克力钥匙圈（2连アクリルキーホルダー）990 日圆。各款商品名均以「SASUKE×エヴァンゲリオン／」为前缀。预约贩售于《SASUKE2026》在 TBS 两夜连续播出（12 月 23、24 日）的第一夜当日开始；同日节目内亦公布《福音战士新剧场版：序》决定于 TBS 系列地面波播出。</p><h4>相关资讯</h4><p>联乘决定见<a href=\"/zh-Hant/news/evangelion-sasuke-collaboration-announced/\">2026 年 11 月 10 日 EVANGELION × SASUKE 联乘决定记录</a>，地面波播出见<a href=\"/zh-Hant/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">2026 年 12 月 23 日《福音战士新剧场版：序》TBS 系列地面波播出决定记录</a>，整体联乘见<a href=\"/zh-Hant/collab/evangelion-sasuke-collaboration-2026/\">EVANGELION × SASUKE 联乘（2026）</a>。商品页见 TBS Shopping https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion ，EVA INFO JP 公布见 https://www.eva-info.jp/28440 。</p>",
+      "<h4>Overview</h4><p>Pre-orders for the SASUKE × Evangelion collaboration goods opened at TBS Shopping (TBSショッピング) at 12:00 on Wednesday 23 December 2026 and run until 23:59 JST on Monday 11 January 2027. The shop page lists the line under “SASUKEコラボグッズ” (SASUKE collaboration goods): seven items, all marked as limited-time. EVA INFO JP announced the open pre-orders on 25 December under the headline “エヴァンゲリオン×SASUKE スペシャルコラボグッズ予約受付中！！”.</p><h4>Details</h4><p>The seven items and prices (tax included): windbreaker (ウインドブレーカー) ¥11,000; knapsack (ナップサック) ¥5,500; white logo T-shirt (ロゴTシャツ) ¥4,950; black “SASUKE Complete Conquest” Unit-01 T-shirt (完全制覇Tシャツ) ¥4,950; face towel (フェイスタオル) ¥2,750; big hologram sticker set of two (ステッカー2枚セット) ¥990; and double acrylic keychain (2連アクリルキーホルダー) ¥990. Every item name carries the prefix “SASUKE×エヴァンゲリオン／”. Pre-orders opened on the first of SASUKE2026's two nights on TBS (23–24 December); the same programme announced that Evangelion: 1.0 will air on TBS terrestrial television.</p><h4>Related</h4><p>See the <a href=\"/en/news/evangelion-sasuke-collaboration-announced/\">10 November 2026 Evangelion × SASUKE collaboration announcement</a>, the <a href=\"/en/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">23 December 2026 Evangelion: 1.0 TBS terrestrial broadcast record</a> and the <a href=\"/en/collab/evangelion-sasuke-collaboration-2026/\">Evangelion × SASUKE Collaboration (2026)</a> card. The goods are listed at TBS Shopping: https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion ; the EVA INFO JP announcement is at https://www.eva-info.jp/28440 .</p>",
+      "<h4>概要</h4><p>SASUKE×エヴァンゲリオン コラボグッズの予約販売が、2026年12月23日（水）12:00よりTBSショッピングで開始され、2027年1月11日（月）23:59まで受け付ける。商品ページでは「SASUKEコラボグッズ」として全7種が掲載され、いずれも期間限定と表示されている。EVA INFO JPは12月25日に「エヴァンゲリオン×SASUKE スペシャルコラボグッズ予約受付中！！」として予約受付中を発表した。</p><h4>詳細</h4><p>全7種と価格（いずれも税込）：ウインドブレーカー11,000円、ナップサック5,500円、白ロゴTシャツ4,950円、黒「SASUKE完全制覇」初号機Tシャツ（完全制覇Tシャツ）4,950円、フェイスタオル2,750円、ビッグホログラムステッカー2枚セット990円、2連アクリルキーホルダー990円。各商品名には「SASUKE×エヴァンゲリオン／」の接頭辞が付く。予約販売はTBSで2夜連続放送（12月23・24日）された『SASUKE2026』第1夜当日に開始され、同番組内では『ヱヴァンゲリヲン新劇場版：序』のTBS系列地上波放送決定も発表された。</p><h4>関連情報</h4><p>コラボ決定は<a href=\"/ja/news/evangelion-sasuke-collaboration-announced/\">2026年11月10日のエヴァンゲリオン×SASUKEコラボ決定記録</a>、地上波放送は<a href=\"/ja/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">2026年12月23日の『ヱヴァンゲリヲン新劇場版：序』TBS系列地上波放送決定記録</a>、コラボ全体は<a href=\"/ja/collab/evangelion-sasuke-collaboration-2026/\">エヴァンゲリオン×SASUKE コラボレーション（2026）</a>を参照。商品ページはTBSショッピング https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion 、EVA INFO JPの発表は https://www.eva-info.jp/28440 。</p>",
+      "<h4>개요</h4><p>SASUKE×에반게리온 콜라보 상품 예약 판매가 2026년 12월 23일(수) 12:00부터 TBS Shopping(TBSショッピング)에서 시작돼 2027년 1월 11일(월) 23:59(JST)까지 진행된다. 상품 페이지에는 「SASUKEコラボグッズ」로 전 7종이 게재됐으며 모두 기간 한정으로 표시돼 있다. EVA INFO JP는 12월 25일 「エヴァンゲリオン×SASUKE スペシャルコラボグッズ予約受付中！！」라는 제목으로 예약 접수 중임을 발표했다.</p><h4>상세</h4><p>전 7종과 가격(모두 세금 포함): 윈드브레이커(ウインドブレーカー) 11,000엔, 냅색(ナップサック) 5,500엔, 흰색 로고 티셔츠(ロゴTシャツ) 4,950엔, 검은색 「SASUKE 완전제패」 초호기 티셔츠(完全制覇Tシャツ) 4,950엔, 페이스 타월(フェイスタオル) 2,750엔, 대형 홀로그램 스티커 2매 세트(ステッカー2枚セット) 990엔, 2연 아크릴 키홀더(2連アクリルキーホルダー) 990엔. 각 상품명에는 「SASUKE×エヴァンゲリオン／」 접두사가 붙는다. 예약 판매는 TBS에서 이틀 연속 방송(12월 23·24일)된 SASUKE2026 첫날에 시작됐고, 같은 방송에서 『에반게리온 신극장판: 서』의 TBS 계열 지상파 방송 결정도 발표됐다.</p><h4>관련 정보</h4><p>콜라보 결정은 <a href=\"/ko/news/evangelion-sasuke-collaboration-announced/\">2026년 11월 10일 에반게리온 × SASUKE 콜라보 결정 기록</a>, 지상파 방송은 <a href=\"/ko/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">2026년 12월 23일 『에반게리온 신극장판: 서』 TBS 계열 지상파 방송 결정 기록</a>, 전체 콜라보는 <a href=\"/ko/collab/evangelion-sasuke-collaboration-2026/\">에반게리온 × SASUKE 콜라보레이션 (2026)</a>을 참조. 상품 페이지는 TBS Shopping https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion , EVA INFO JP 발표는 https://www.eva-info.jp/28440 。</p>",
+      "<h4>Resumen</h4><p>Las reservas de los productos de la colaboración SASUKE × Evangelion abrieron en TBS Shopping (TBSショッピング) a las 12:00 del miércoles 23 de diciembre de 2026 y cierran a las 23:59 JST del lunes 11 de enero de 2027. La página de la tienda lista la línea como «SASUKEコラボグッズ»: siete artículos, todos marcados como por tiempo limitado. EVA INFO JP anunció las reservas abiertas el 25 de diciembre con el titular «エヴァンゲリオン×SASUKE スペシャルコラボグッズ予約受付中！！».</p><h4>Detalles</h4><p>Los siete artículos y precios (impuestos incluidos): cortavientos (ウインドブレーカー) 11.000 yenes; mochila de cordones (ナップサック) 5.500 yenes; camiseta blanca con logo (ロゴTシャツ) 4.950 yenes; camiseta negra «SASUKE Conquista completa» de la Unidad-01 (完全制覇Tシャツ) 4.950 yenes; toalla facial (フェイスタオル) 2.750 yenes; set de dos pegatinas holográficas grandes (ステッカー2枚セット) 990 yenes; y llavero acrílico doble (2連アクリルキーホルダー) 990 yenes. Todos los nombres llevan el prefijo «SASUKE×エヴァンゲリオン／». Las reservas abrieron el primer día de las dos noches de SASUKE2026 en TBS (23 y 24 de diciembre); en el mismo programa se anunció que Evangelion: 1.0 se emitirá en la televisión terrestre de TBS.</p><h4>Información relacionada</h4><p>Véase el <a href=\"/es/news/evangelion-sasuke-collaboration-announced/\">anuncio de la colaboración Evangelion × SASUKE del 10 de noviembre de 2026</a>, el <a href=\"/es/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">registro de emisión terrestre de Evangelion: 1.0 en TBS del 23 de diciembre de 2026</a> y la ficha <a href=\"/es/collab/evangelion-sasuke-collaboration-2026/\">Colaboración Evangelion × SASUKE (2026)</a>. Los productos están en TBS Shopping: https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion ; el anuncio de EVA INFO JP está en https://www.eva-info.jp/28440 .</p>",
+      "<h4>Aperçu</h4><p>Les précommandes des produits de la collaboration SASUKE × Evangelion ont ouvert chez TBS Shopping (TBSショッピング) le mercredi 23 décembre 2026 à 12 h 00 et se terminent le lundi 11 janvier 2027 à 23 h 59 JST. La page de la boutique liste la gamme sous « SASUKEコラボグッズ » : sept articles, tous indiqués en édition limitée. EVA INFO JP a annoncé les précommandes ouvertes le 25 décembre sous le titre « エヴァンゲリオン×SASUKE スペシャルコラボグッズ予約受付中！！ ».</p><h4>Détails</h4><p>Les sept articles et prix (taxes incluses) : coupe-vent (ウインドブレーカー) 11 000 yens ; sac à cordon (ナップサック) 5 500 yens ; T-shirt logo blanc (ロゴTシャツ) 4 950 yens ; T-shirt noir « SASUKE Conquête complète » de l'Unité-01 (完全制覇Tシャツ) 4 950 yens ; serviette visage (フェイスタオル) 2 750 yens ; set de deux grands autocollants holographiques (ステッカー2枚セット) 990 yens ; et porte-clés acrylique double (2連アクリルキーホルダー) 990 yens. Chaque nom porte le préfixe « SASUKE×エヴァンゲリオン／ ». Les précommandes ont ouvert le premier soir des deux soirées de SASUKE2026 sur TBS (23 et 24 décembre) ; la même émission a annoncé la diffusion d'Evangelion: 1.0 sur la télévision terrestre de TBS.</p><h4>Informations liées</h4><p>Voir l'<a href=\"/fr/news/evangelion-sasuke-collaboration-announced/\">annonce de la collaboration Evangelion × SASUKE du 10 novembre 2026</a>, l'<a href=\"/fr/news/evangelion-1-0-to-air-on-tbs-terrestrial-network-announced-during-sasuke2026/\">enregistrement de la diffusion terrestre d'Evangelion: 1.0 sur TBS du 23 décembre 2026</a> et la fiche <a href=\"/fr/collab/evangelion-sasuke-collaboration-2026/\">Collaboration Evangelion × SASUKE (2026)</a>. Les produits sont chez TBS Shopping : https://shopping.tbs.co.jp/tbs/shop/sale_top/evangelion ; l'annonce d'EVA INFO JP est sur https://www.eva-info.jp/28440 .</p>"
     ],
     "p1": [
       "全 7 款期間限定：11,000 至 990 日圓（含稅）",
@@ -83,24 +112,84 @@
       "Sept articles limités : 11 000–990 yens (taxes incl.)"
     ],
     "p2": [
-      "預約販售：2026 年 12 月 23 日起 TBS Shopping",
-      "預約販售：2026 年 12 月 23 日起 TBS Shopping",
-      "预约贩售：2026 年 12 月 23 日起 TBS Shopping",
-      "Pre-orders: TBS Shopping from 23 Dec 2026",
-      "予約販売：2026年12月23日よりTBSショッピング",
-      "예약 판매: 2026년 12월 23일부터 TBS Shopping",
-      "Reservas: TBS Shopping desde el 23 dic 2026",
-      "Précommandes : TBS Shopping dès le 23 déc. 2026"
+      "預約：2026 年 12 月 23 日 12:00–2027 年 1 月 11 日 23:59 JST，TBS Shopping",
+      "預約：2026 年 12 月 23 日 12:00–2027 年 1 月 11 日 23:59 JST，TBS Shopping",
+      "预约：2026 年 12 月 23 日 12:00–2027 年 1 月 11 日 23:59 JST，TBS Shopping",
+      "Pre-orders: 23 Dec 2026 12:00 – 11 Jan 2027 23:59 JST, TBS Shopping",
+      "予約：2026年12月23日12:00～2027年1月11日23:59、TBSショッピング",
+      "예약: 2026년 12월 23일 12:00~2027년 1월 11일 23:59 JST, TBS Shopping",
+      "Reservas: 23 dic 2026 12:00 – 11 ene 2027 23:59 JST, TBS Shopping",
+      "Précommandes : 23 déc. 2026 12 h 00 – 11 janv. 2027 23 h 59 JST, TBS Shopping"
     ],
     "d": [
-      "SASUKE×EVANGELION 聯乘商品 2026 年 12 月 23 日起於 TBS Shopping 接受預約販售，全 7 款期間限定，防風外套 11,000 日圓至貼紙、鑰匙圈各 990 日圓（含稅）。",
-      "SASUKE×EVANGELION 聯乘商品 2026 年 12 月 23 日起於 TBS Shopping 接受預約販售，全 7 款期間限定，防風外套 11,000 日圓至貼紙、鑰匙圈各 990 日圓（含稅）。",
-      "SASUKE×EVANGELION 联乘商品 2026 年 12 月 23 日起于 TBS Shopping 接受预约贩售，全 7 款期间限定，防风外套 11,000 日圆至贴纸、钥匙圈各 990 日圆（含税）。",
-      "Pre-orders for the SASUKE × Evangelion collaboration goods opened at TBS Shopping on 23 December 2026: seven limited-time items, from the ¥11,000 windbreaker to the ¥990 sticker set and keychain (tax included).",
-      "SASUKE×エヴァンゲリオン コラボグッズの予約販売が2026年12月23日よりTBSショッピングで開始。期間限定の全7種で、ウインドブレーカー11,000円からステッカー・キーホルダー各990円まで（税込）。",
-      "SASUKE×에반게리온 콜라보 상품 예약 판매가 2026년 12월 23일부터 TBS Shopping에서 시작됐다. 기간 한정 전 7종으로 윈드브레이커 11,000엔부터 스티커·키홀더 각 990엔까지(세금 포함).",
-      "Las reservas de los productos de la colaboración SASUKE × Evangelion abrieron en TBS Shopping el 23 de diciembre de 2026: siete artículos por tiempo limitado, desde el cortavientos de 11.000 yenes hasta el set de pegatinas y el llavero de 990 yenes (impuestos incluidos).",
-      "Les précommandes des produits de la collaboration SASUKE × Evangelion ont ouvert chez TBS Shopping le 23 décembre 2026 : sept articles en édition limitée, du coupe-vent à 11 000 yens au set d'autocollants et au porte-clés à 990 yens (taxes incluses)."
+      "SASUKE×EVANGELION 聯乘商品 2026 年 12 月 23 日 12:00 起於 TBS Shopping 接受預約販售，至 2027 年 1 月 11 日 23:59（日本時間）截止，全 7 款期間限定，防風外套 11,000 日圓至大型全息貼紙、鑰匙圈各 990 日圓（含稅）。",
+      "SASUKE×EVANGELION 聯乘商品 2026 年 12 月 23 日 12:00 起於 TBS Shopping 接受預約販售，至 2027 年 1 月 11 日 23:59（日本時間）截止，全 7 款期間限定，防風外套 11,000 日圓至大型全息貼紙、鑰匙圈各 990 日圓（含稅）。",
+      "SASUKE×EVANGELION 联乘商品 2026 年 12 月 23 日 12:00 起于 TBS Shopping 接受预约贩售，至 2027 年 1 月 11 日 23:59（日本时间）截止，全 7 款期间限定，防风外套 11,000 日圆至大型全息贴纸、钥匙圈各 990 日圆（含税）。",
+      "Pre-orders for the SASUKE × Evangelion collaboration goods opened at TBS Shopping at 12:00 on 23 December 2026 and run until 23:59 JST on 11 January 2027: seven limited-time items, from the ¥11,000 windbreaker to the ¥990 big hologram sticker set and keychain (tax included).",
+      "SASUKE×エヴァンゲリオン コラボグッズの予約販売が2026年12月23日12:00よりTBSショッピングで開始され、2027年1月11日23:59まで受け付ける。期間限定の全7種で、ウインドブレーカー11,000円からビッグホログラムステッカー・キーホルダー各990円まで（税込）。",
+      "SASUKE×에반게리온 콜라보 상품 예약 판매가 2026년 12월 23일 12:00부터 TBS Shopping에서 시작돼 2027년 1월 11일 23:59(JST)까지 진행된다. 기간 한정 전 7종으로 윈드브레이커 11,000엔부터 대형 홀로그램 스티커·키홀더 각 990엔까지(세금 포함).",
+      "Las reservas de los productos de la colaboración SASUKE × Evangelion abrieron en TBS Shopping a las 12:00 del 23 de diciembre de 2026 y cierran a las 23:59 JST del 11 de enero de 2027: siete artículos por tiempo limitado, desde el cortavientos de 11.000 yenes hasta el set de pegatinas holográficas grandes y el llavero de 990 yenes (impuestos incluidos).",
+      "Les précommandes des produits de la collaboration SASUKE × Evangelion ont ouvert chez TBS Shopping le 23 décembre 2026 à 12 h 00 et se terminent le 11 janvier 2027 à 23 h 59 JST : sept articles en édition limitée, du coupe-vent à 11 000 yens au set de grands autocollants holographiques et au porte-clés à 990 yens (taxes incluses)."
+    ],
+    "alt": [
+      "SASUKE×EVANGELION 聯乘商品主視覺",
+      "SASUKE×EVANGELION 聯乘商品主視覺",
+      "SASUKE×EVANGELION 联乘商品主视觉",
+      "SASUKE × Evangelion collaboration goods key visual",
+      "SASUKE×エヴァンゲリオン コラボグッズ キービジュアル",
+      "SASUKE×에반게리온 콜라보 상품 키 비주얼",
+      "Visual principal de los productos SASUKE × Evangelion",
+      "Visuel principal des produits SASUKE × Evangelion"
+    ],
+    "gal1": [
+      "全 7 款聯乘商品一覽（含售價）",
+      "全 7 款聯乘商品一覽（含售價）",
+      "全 7 款联乘商品一览（含售价）",
+      "Lineup of all seven collaboration goods with prices",
+      "コラボグッズ全7種ラインナップ（価格付き）",
+      "콜라보 상품 전 7종 라인업(가격 포함)",
+      "Gama de los siete productos con precios",
+      "Gamme des sept produits avec prix"
+    ],
+    "gal2": [
+      "防風外套穿著正面",
+      "防風外套穿著正面",
+      "防风外套穿著正面",
+      "Windbreaker worn, front view",
+      "ウインドブレーカー着用・正面",
+      "윈드브레이커 착용 정면",
+      "Cortavientos puesto, vista frontal",
+      "Coupe-vent porté, vue de face"
+    ],
+    "gal3": [
+      "黑色「SASUKE完全制覇」初號機 T 恤穿著",
+      "黑色「SASUKE完全制覇」初號機 T 恤穿著",
+      "黑色「SASUKE完全制覇」初号机 T 恤穿著",
+      "Black “SASUKE Complete Conquest” Unit-01 T-shirt worn",
+      "黒「SASUKE完全制覇」初号機Tシャツ着用",
+      "검은색 「SASUKE 완전제패」 초호기 티셔츠 착용",
+      "Camiseta negra «SASUKE Conquista completa» de la Unidad-01 puesta",
+      "T-shirt noir « SASUKE Conquête complète » de l'Unité-01 porté"
+    ],
+    "gal4": [
+      "手持束口背包",
+      "手持束口背包",
+      "手持束口背包",
+      "Knapsack held in hand",
+      "ナップサックを手に持った様子",
+      "냅색을 손에 든 모습",
+      "Mochila de cordones en la mano",
+      "Sac à cordon tenu à la main"
+    ],
+    "gal5": [
+      "防風外套配束口背包全身穿搭",
+      "防風外套配束口背包全身穿搭",
+      "防风外套配束口背包全身穿搭",
+      "Full outfit: windbreaker with knapsack",
+      "ウインドブレーカーとナップサックの全身コーディネート",
+      "윈드브레이커와 냅색 전신 코디",
+      "Conjunto completo: cortavientos con mochila de cordones",
+      "Tenue complète : coupe-vent et sac à cordon"
     ]
   },
   "updatedAt": "2026-12-25"
