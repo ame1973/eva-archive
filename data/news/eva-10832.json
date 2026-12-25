@@ -1,83 +1,887 @@
 {
- "id": "eva-10832",
- "publishedAt": "2020-10-23",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/10832",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-10-23"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA INFO 官方活動報告「福音戰士京都基地」 Eva Info Official Report: Evangelion Kyoto Base エヴァインフォ公式イベントレポート「エヴァンゲリオン京都基地」|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/10832",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 10 月 23 日",
-   "2020 年 10 月 23 日",
-   "2020 年 10 月 23 日",
-   "23 Oct 2020",
-   "2020年10月23日",
-   "2020년 10월 23일",
-   "23 oct 2020",
-   "23 oct. 2020"
+  "id": "eva-10832",
+  "publishedAt": "2020-10-23",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/10832",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-10-23"
+    }
   ],
-  "t": [
-   "EVA INFO 官方活動報告「福音戰士京都基地」",
-   "EVA INFO 官方活動報告「福音戰士京都基地」",
-   "EVA INFO 官方活动报告「福音战士京都基地」",
-   "Eva Info Official Report: Evangelion Kyoto Base",
-   "エヴァインフォ公式イベントレポート「エヴァンゲリオン京都基地」",
-   "에바인포 공식 이벤트 리포트 '에반게리온 교토 기지'",
-   "Informe oficial Eva Info: Evangelion Kyoto Base",
-   "Rapport officiel Eva Info : Evangelion Kyoto Base"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "官方報告員野呂陽菜體驗全球首次可乘坐的初號機及京都基地盛大開幕活動，報告高約 15 米初號機手掌、表演、插入栓乘坐體驗等。",
-   "官方報告員野呂陽菜體驗全球首次可以乘坐嘅初號機同京都基地盛大開幕活動，報告高約 15 米初號機手掌、表演、插入栓乘坐體驗等。",
-   "官方报告员野吕阳菜体验全球首次可乘坐的初号机及京都基地盛大开幕活动，报告高约 15 米初号机手掌、表演、插入栓乘坐体验等。",
-   "Reporter Haruna Noro experienced the world's first rideable Unit-01 and Kyoto Base opening, reporting the 15m palm, show and entry-plug ride.",
-   "公式レポーター野呂陽菜が世界初乗れる初号機と京都基地グランドオープンを体験し、高さ約15メートル初号機の手のひらやショー、エントリープラグ搭乗をレポートした。",
-   "공식 리포터 노로 하루나가 세계 최초 탈 수 있는 초호기와 교토 기지 그랜드 오픈을 체험해 높이 약 15미터 초호기 손바닥과 쇼, 엔트리 플러그 탑승을 리포트했다.",
-   "Haruna Noro probó la primera Unidad-01 montable y apertura Kyoto Base, palma de 15 m, show y entry plug.",
-   "Haruna Noro a testé la première Unité-01 montable et l'ouverture Kyoto Base, paume 15 m, show et entry plug."
+  "search": "EVA INFO エヴァインフォ 野呂陽菜 Haruna Noro 福音戰士京都基地 エヴァンゲリオン京都基地 Evangelion Kyoto Base 東映太秦映畫村 東映太秦映画村 Toei Uzumasa Eigamura 初號機 初号機 插入栓 エントリープラグ 高橋洋子 殘酷天使的行動綱領 残酷な天使のテーゼ Yurushito ゆるしと かちん太リオン NERVカフェ 嵐電 らんでん 日本刀展 ヱヴァンゲリヲンと日本刀展 |cat.news",
+  "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-07f4fb5d1df3e3ce92af81063ebbcc50.webp",
+  "link": "https://www.eva-info.jp/10832",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 10 月 23 日",
+      "2020 年 10 月 23 日",
+      "2020 年 10 月 23 日",
+      "23 Oct 2020",
+      "2020年10月23日",
+      "2020년 10월 23일",
+      "23 oct 2020",
+      "23 oct. 2020"
+    ],
+    "t": [
+      "EVA INFO 官方活動報告「福音戰士京都基地」",
+      "EVA INFO 官方活動報告「福音戰士京都基地」",
+      "EVA INFO 官方活动报告“福音战士京都基地”",
+      "EVA Info Official Report: Evangelion Kyoto Base",
+      "エヴァインフォ公式イベントレポート「エヴァンゲリオン京都基地」",
+      "에바인포 공식 이벤트 리포트 '에반게리온 교토 기지'",
+      "Informe oficial Eva Info: Evangelion Kyoto Base",
+      "Rapport officiel Eva Info : Evangelion Kyoto Base"
+    ],
+    "short": [
+      "EVA INFO 官方報告員野呂陽菜於2020年10月23日（星期五）刊出東映太秦映畫村「福音戰士京都基地」盛大開幕報告，體驗全球首次可乘坐的約15米高初號機手掌、表演、插入栓乘坐與適性檢查（同步率36.8%），並介紹 NERV 咖啡、集章、初號機版嵐電與日本刀展23點展品。",
+      "EVA INFO 官方報告員野呂陽菜於2020年10月23日（星期五）刊出東映太秦映畫村「福音戰士京都基地」盛大開幕報告，體驗全球首次可乘坐的約15米高初號機手掌、表演、插入栓乘坐與適性檢查（同步率36.8%），並介紹 NERV 咖啡、集章、初號機版嵐電與日本刀展23點展品。",
+      "EVA INFO 官方报告员野吕阳菜于2020年10月23日（星期五）刊出东映太秦映画村“福音战士京都基地”盛大开幕报告，体验全球首次可乘坐的约15米高初号机手掌、表演、插入栓乘坐与适性检查（同步率36.8%），并介绍 NERV 咖啡、集章、初号机版岚电与日本刀展23点展品。",
+      "EVA Info official reporter Haruna Noro reported on Friday 23 October 2020 on the grand opening of Evangelion Kyoto Base at Toei Uzumasa Eigamura, experiencing the world's first rideable, about 15-metre Unit-01 palm, the show, entry-plug ride and aptitude tests (synchronisation rate 36.8%), plus the NERV Cafe, stamp rally, Unit-01 Randen tram and 23 swords in the Japanese sword exhibition.",
+      "エヴァインフォ公式レポーター野呂陽菜が2020年10月23日（金）に、東映太秦映画村「エヴァンゲリオン京都基地」のグランドオープンをレポートし、世界初乗れる高さ約15メートルの初号機の手のひら、ショー、エントリープラグ搭乗と適性検査（シンクロ率36.8%）、NERVカフェ、スタンプラリー、初号機バージョンの嵐電、日本刀展の全23点を紹介した。",
+      "EVA INFO 공식 리포터 노로 하루나가 2020년 10월 23일(금) 도에이 우즈마사 영화촌 '에반게리온 교토 기지' 그랜드 오픈을 리포트해 세계 최초 탈 수 있는 높이 약 15미터 초호기 손바닥, 쇼, 엔트리 플러그 탑승과 적성검사(싱크로율 36.8%), NERV 카페, 스탬프 랠리, 초호기 버전 란덴, 일본도전 전시 23점을 소개했다.",
+      "La reportera oficial de Eva Info, Haruna Noro, informó el viernes 23 de octubre de 2020 sobre la inauguración de Evangelion Kyoto Base en Toei Uzumasa Eigamura, probando la palma montable de la Unidad-01 de unos 15 metros, el espectáculo, el entry plug y las pruebas de aptitud (sincronización del 36,8 %), además del NERV Cafe, la ruta de sellos, el tranvía Randen Unidad-01 y las 23 espadas de la exposición de katana.",
+      "La reporter officielle d'Eva Info, Haruna Noro, a rendu compte le vendredi 23 octobre 2020 de l'ouverture d'Evangelion Kyoto Base à Toei Uzumasa Eigamura, en testant la paume montable de l'Unité-01 d'environ 15 mètres, le spectacle, l'entry plug et les tests d'aptitude (synchronisation de 36,8 %), ainsi que le NERV Cafe, le rallye de tampons, le tramway Randen Unité-01 et les 23 sabres de l'exposition de katana."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 官方報告員野呂陽菜的報告於2020年10月23日（星期五）刊出，記錄京都東映太秦映畫村「福音戰士京都基地」盛大開幕當日。開幕活動由東映代表取締役社長手塚治致辭，他提到疫情下許多人在網絡虛擬世界娛樂，而映畫村準備了特大而極上的「現實」；壓軸由高橋洋子站在初號機手掌上演唱「殘酷天使的行動綱領」，Yurushito（ゆるしと，官方吉祥物角色）與映畫村聯動角色「かちん太リオン」亦登場。</p><h4>詳情</h4><p>基地中央是全球首次可乘坐的初號機，高約15米，自紅色 L.C.L. 池中探出，訪客可站上手掌拍照。表演中初號機被使徒侵蝕而停止活動，並以水炮等特殊效果演出，原文提醒不要靠得太近。插入栓乘坐體驗前，新人駕駛員先接受適性檢查：持入口 ID 卡掃描通過身體掃描門，途中聽到碇真嗣與葛城美里聲音；以手機掃 QR 碼做適性心理檢查，再做有式波・明日香・蘭格雷聲音的學科試題，原文刻意模糊試題內容。登上初號機後可俯瞰映畫村，插入栓內的特別體驗只供乘坐者知曉。乘坐後公布同步率與等級：報告員同步率36.8%，等級為甲乙丙丁中的「丙」，屬見習駕駛員，並與碇真嗣首次乘坐的41.3%比較。另有可徒手扳開 A.T. 力場的拍照位。</p><h4>詳情</h4><p>「NERV ふぉと」可購買手掌、駕駛員乘坐體驗等拍照位的照片，插入栓照片有2款設計，其中一款印有同步率；相框包括寫「おいでやす」的透明文件夾型相套與寫「ウズマサ作戦概要」的書本型相套。「NERV カフェ」外有為京都聯動新繪的5名駕駛員和服立牌，店內售京都風聯動商品，包括 A.T. 力場全開初號機圖案京扇子。餐飲方面報告試了辛辣的「NERV カレー2号機Ver.」、加入附送檸檬後變成福音戰士配色的「変わればいいと思うよ EVA-tea」與「飲めるLCL」；每點1款餐單贈特製杯墊1張，全5款，送完即止。購物袋亦是京都基地原創設計，融合日本傳統和柄與福音戰士配色。</p><h4>詳情</h4><p>集章活動以東映太秦映畫村為中心共5個地點，集齊5個印章可獲原創襟章，送完即止。配合基地開幕，初號機版嵐電在京都行駛，車身活用原有紫色作包裝，嵐山站設特設商店。基地內同時舉行京都首次的「ヱヴァンゲリヲンと日本刀展」，展出以《福音戰士新劇場版》系列為題材、由刀匠製作的刀劍共23點，包括為映畫村製作、首次公開的式波・明日香・蘭格雷規格太刀。報告訪問了負責該太刀刀裝金具的金工師木下宗風，他談到動畫製作與造刀都需各工匠技術與默契配合。展覽出口有緣日遊戲角，獎品是 NERV 咖啡沒有售賣的非賣品聯動商品，報告員取得渚薰貼紙與綾波麗超細纖維布。報告亦記錄店員自製初號機面具、受工作人員歡迎的 NERV 工作人員 Polo 衫，以及稻草人使徒。</p><h4>相關資訊</h4><p>原文連結東映太秦映畫村、福音戰士京都基地與日本刀展頁面；2026年12月25日以受控抓取檢查該站連結時連線被中斷，現行營業與票價未能由此核實。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方報告員野呂陽菜的報告於2020年10月23日（星期五）刊出，記錄京都東映太秦映畫村「福音戰士京都基地」盛大開幕當日。開幕活動由東映代表取締役社長手塚治致辭，他提到疫情下許多人在網絡虛擬世界娛樂，而映畫村準備了特大而極上的「現實」；壓軸由高橋洋子站在初號機手掌上演唱「殘酷天使的行動綱領」，Yurushito（ゆるしと，官方吉祥物角色）與映畫村聯動角色「かちん太リオン」亦登場。</p><h4>詳情</h4><p>基地中央是全球首次可乘坐的初號機，高約15米，自紅色 L.C.L. 池中探出，訪客可站上手掌拍照。表演中初號機被使徒侵蝕而停止活動，並以水炮等特殊效果演出，原文提醒不要靠得太近。插入栓乘坐體驗前，新人駕駛員先接受適性檢查：持入口 ID 卡掃描通過身體掃描門，途中聽到碇真嗣與葛城美里聲音；以手機掃 QR 碼做適性心理檢查，再做有式波・明日香・蘭格雷聲音的學科試題，原文刻意模糊試題內容。登上初號機後可俯瞰映畫村，插入栓內的特別體驗只供乘坐者知曉。乘坐後公布同步率與等級：報告員同步率36.8%，等級為甲乙丙丁中的「丙」，屬見習駕駛員，並與碇真嗣首次乘坐的41.3%比較。另有可徒手扳開 A.T. 力場的拍照位。</p><h4>詳情</h4><p>「NERV ふぉと」可購買手掌、駕駛員乘坐體驗等拍照位的照片，插入栓照片有2款設計，其中一款印有同步率；相框包括寫「おいでやす」的透明文件夾型相套與寫「ウズマサ作戦概要」的書本型相套。「NERV カフェ」外有為京都聯動新繪的5名駕駛員和服立牌，店內售京都風聯動商品，包括 A.T. 力場全開初號機圖案京扇子。餐飲方面報告試了辛辣的「NERV カレー2号機Ver.」、加入附送檸檬後變成福音戰士配色的「変わればいいと思うよ EVA-tea」與「飲めるLCL」；每點1款餐單贈特製杯墊1張，全5款，送完即止。購物袋亦是京都基地原創設計，融合日本傳統和柄與福音戰士配色。</p><h4>詳情</h4><p>集章活動以東映太秦映畫村為中心共5個地點，集齊5個印章可獲原創襟章，送完即止。配合基地開幕，初號機版嵐電在京都行駛，車身活用原有紫色作包裝，嵐山站設特設商店。基地內同時舉行京都首次的「ヱヴァンゲリヲンと日本刀展」，展出以《福音戰士新劇場版》系列為題材、由刀匠製作的刀劍共23點，包括為映畫村製作、首次公開的式波・明日香・蘭格雷規格太刀。報告訪問了負責該太刀刀裝金具的金工師木下宗風，他談到動畫製作與造刀都需各工匠技術與默契配合。展覽出口有緣日遊戲角，獎品是 NERV 咖啡沒有售賣的非賣品聯動商品，報告員取得渚薰貼紙與綾波麗超細纖維布。報告亦記錄店員自製初號機面具、受工作人員歡迎的 NERV 工作人員 Polo 衫，以及稻草人使徒。</p><h4>相關資訊</h4><p>原文連結東映太秦映畫村、福音戰士京都基地與日本刀展頁面；2026年12月25日以受控抓取檢查該站連結時連線被中斷，現行營業與票價未能由此核實。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方报告员野吕阳菜的报告于2020年10月23日（星期五）刊出，记录京都东映太秦映画村“福音战士京都基地”盛大开幕当日。开幕活动由东映代表取缔役社长手冢治致辞，他提到疫情下许多人在网络虚拟世界娱乐，而映画村准备了特大而极上的“现实”；压轴由高桥洋子站在初号机手掌上演唱“残酷天使的行动纲领”，Yurushito（ゆるしと，官方吉祥物角色）与映画村联动角色“かちん太リオン”亦登场。</p><h4>详情</h4><p>基地中央是全球首次可乘坐的初号机，高约15米，自红色 L.C.L. 池中探出，访客可站上手掌拍照。表演中初号机被使徒侵蚀而停止活动，并以水炮等特殊效果演出，原文提醒不要靠得太近。插入栓乘坐体验前，新人驾驶员先接受适性检查：持入口 ID 卡扫描通过身体扫描门，途中听到碇真嗣与葛城美里声音；以手机扫 QR 码做适性心理检查，再做有式波・明日香・兰格雷声音的学科试题，原文刻意模糊试题内容。登上初号机后可俯瞰映画村，插入栓内的特别体验只供乘坐者知晓。乘坐后公布同步率与等级：报告员同步率36.8%，等级为甲乙丙丁中的“丙”，属见习驾驶员，并与碇真嗣首次乘坐的41.3%比较。另有可徒手扳开 A.T. 力场的拍照位。</p><h4>详情</h4><p>“NERV ふぉと”可购买手掌、驾驶员乘坐体验等拍照位的照片，插入栓照片有2款设计，其中一款印有同步率；相框包括写“おいでやす”的透明文件夹型相套与写“ウズマサ作戦概要”的书本型相套。“NERV カフェ”外有为京都联动新绘的5名驾驶员和服立牌，店内售京都风联动商品，包括 A.T. 力场全开初号机图案京扇子。餐饮方面报告试了辛辣的“NERV カレー2号机Ver.”、加入附送柠檬后变成福音战士配色的“変わればいいと思うよ EVA-tea”与“饮めるLCL”；每点1款餐单赠特制杯垫1张，全5款，送完即止。购物袋亦是京都基地原创设计，融合日本传统和柄与福音战士配色。</p><h4>详情</h4><p>集章活动以东映太秦映画村为中心共5个地点，集齐5个印章可获原创襟章，送完即止。配合基地开幕，初号机版岚电在京都行驶，车身活用原有紫色作包装，岚山站设特设商店。基地内同时举行京都首次的“ヱヴァンゲリヲンと日本刀展”，展出以《福音战士新剧场版》系列为题材、由刀匠制作的刀剑共23点，包括为映画村制作、首次公开的式波・明日香・兰格雷规格太刀。报告访问了负责该太刀刀装金具的金工师木下宗风，他谈到动画制作与造刀都需各工匠技术与默契配合。展览出口有缘日游戏角，奖品是 NERV 咖啡没有售卖的非卖品联动商品，报告员取得渚薰贴纸与绫波丽超细纤维布。报告亦记录店员自制初号机面具、受工作人员欢迎的 NERV 工作人员 Polo 衫，以及稻草人使徒。</p><h4>相关信息</h4><p>原文连结东映太秦映画村、福音战士京都基地与日本刀展页面；2026年12月25日以受控抓取检查该站连结时连线被中断，现行营业与票价未能由此核实。</p>",
+      "<h4>Overview</h4><p>EVA Info official reporter Haruna Noro's report was published on Friday 23 October 2020, covering the grand-opening day of Evangelion Kyoto Base at Toei Uzumasa Eigamura in Kyoto. Toei president Osamu Tezuka opened the event, noting that while many people were enjoying virtual worlds online during the pandemic, Eigamura had prepared an extra-large, finest-quality 'real' experience; the finale featured Yoko Takahashi singing A Cruel Angel's Thesis while standing on Unit-01's palm, with appearances by Yurushito (ゆるしと, the official mascot character) and Eigamura collaboration character Kachinta Lion.</p><h4>Details</h4><p>At the centre stood the world's first rideable Unit-01, about 15 metres tall, rising from a red L.C.L. pool; visitors could stand on its palm for photographs. In the show, Unit-01 was eroded by an Angel and stopped, with special effects including water cannon, and the report warned visitors not to approach too closely. Before the entry-plug ride, new pilots took aptitude tests: scanning an entry ID card through a body-scan gate while hearing Shinji Ikari and Misato Katsuragi, a psychological aptitude test by smartphone QR code, and a written test with Asuka Shikinami Langley's voice, its questions deliberately blurred in the report. From atop Unit-01 the whole Eigamura could be seen; the special experience inside the entry plug was left for riders to discover. Afterwards, synchronisation rate and grade were announced: the reporter scored 36.8%, grade Hei in the Ko-Otsu-Hei-Tei scale, a trainee pilot, compared with Shinji's 41.3% on his first ride. There was also a photo spot for prising open an A.T. Field by hand.</p><h4>Details</h4><p>At NERV Photo, photographs from the palm, pilot ride and other spots could be bought; entry-plug photos came in two designs, one printed with the synchronisation rate, with holders including a clear-file type reading 'Oideyasu' and a book type reading 'Uzumasa Operation Outline'. Outside the NERV Cafe stood newly drawn panels of the five pilots in Japanese dress for the Kyoto collaboration, and inside were Kyoto-style collaboration goods including a Kyoto folding fan with Unit-01 deploying its A.T. Field. The report tried the spicy NERV Curry Unit-02 Ver., the 'Kawareba Ii to Omou yo EVA-tea' that changed to Evangelion colours when the accompanying lemon was added, and 'Drinkable LCL'; one special coaster, five designs in all, was given per menu item ordered, while stocks lasted. The shopping bag was also an original Kyoto Base design combining traditional Japanese patterns with Evangelion colours.</p><h4>Details</h4><p>The stamp rally covered five spots centred on Toei Uzumasa Eigamura; collecting all five stamps earned an original badge, while stocks lasted. For the base opening, a Unit-01 version Randen tram ran in Kyoto, its wrap using the car's original purple, with a special shop at Arashiyama Station. The base also hosted the first Kyoto showing of Evangelion and Japanese Swords, exhibiting 23 swords made by swordsmiths on motifs from the Evangelion New Theatrical series, including a newly unveiled Asuka Shikinami Langley specification tachi made for Eigamura. The report interviewed metalworker Sofu Kinoshita, who made that tachi's fittings, on how both animation and sword-making require each craftsperson's skill and coordination. At the exhibition exit, festival games offered not-for-sale collaboration goods unavailable at the NERV Cafe; the reporter won a Kaworu Nagisa sticker and a Rei Ayanami microfibre cloth. The report also noted a staff-made Unit-01 mask, popular NERV staff polo shirts, and scarecrow Angels.</p><h4>Related</h4><p>The article linked to Toei Uzumasa Eigamura, Evangelion Kyoto Base and the Japanese sword exhibition pages; when those links were checked by controlled fetch on 25 December 2026 the connection was interrupted, so current opening and ticket details could not be verified from them.</p>",
+      "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜のレポートが2020年10月23日（金）に掲載され、京都・東映太秦映画村「エヴァンゲリオン京都基地」のグランドオープン当日の様子が伝えられた。オープニングイベントは東映株式会社代表取締役社長・手塚治の挨拶で幕を開け、コロナ禍で多くの人がネットを通じたバーチャルの世界で楽しむ中、映画村は特大で極上のリアルを用意したという話が紹介された。フィナーレでは高橋洋子が初号機の手のひらに乗り「残酷な天使のテーゼ」を歌い、「ゆるしと」と映画村コラボキャラクター「かちん太リオン」も登場した。</p><h4>詳細</h4><p>基地の中心は世界初乗れる初号機で、高さ約15メートル、真っ赤なL.C.L.プールから突き出し、手のひらの上に乗って写真が撮れた。ショータイムでは初号機が使徒に侵食され活動停止し、ウォーターキャノンなど特殊効果によるパフォーマンスが行われ、近づきすぎへの注意も記された。エントリープラグ搭乗体験では、新人パイロットとして適性検査を受けた。エントリーIDカードをスキャンしてボディスキャンゲートを通過し、途中では碇シンジと葛城ミサトの声が流れ、スマホでQRコードを読み取る適性心理検査、式波・アスカ・ラングレーの声による学科試験問題が用意された。問題文はレポートでぼかされた。初号機の上からは太秦映画村を一望でき、エントリープラグ搭乗中の特別な体験は乗った人だけのお楽しみとされた。搭乗後にはシンクロ率と等級が発表され、レポーターはシンクロ率36.8%、甲乙丙丁の丙で見習いパイロットとなり、碇シンジ初搭乗時の41.3%と比較された。A.T.フィールドをこじ開けるフォトスポットもあった。</p><h4>詳細</h4><p>「NERVふぉと」では手のひらの上やパイロット搭乗体験などの写真を購入でき、エントリープラグフォトは2種類のデザインで、シンクロ率が記載されたものもあった。「おいでやす」と書かれたオリジナルクリアファイル型ホルダーや「ウズマサ作戦概要」と書かれたブック型ホルダーも紹介された。「NERVカフェ」の前には京都コラボのために描き下ろされた和装のチルドレン5人のパネルが立ち、店内にはA.T.フィールド全開の初号機デザイン京扇子など京都らしいコラボグッズが並んだ。フードでは辛い「NERVカレー2号機Ver.」、レモンを入れるとエヴァカラーに変化する「変わればいいと思うよ EVA-tea」、「飲めるLCL」が紹介され、1メニュー注文につき全5種の特製コースターが1枚もらえた。特典は無くなり次第終了とされた。お買い上げ袋も日本の伝統的な和柄とエヴァカラーを組み合わせた京都基地オリジナルデザインだった。</p><h4>詳細</h4><p>スタンプラリーは東映太秦映画村を中心に5箇所を巡り、スタンプを5個すべて集めるとオリジナル缶バッジがもらえた。缶バッジは無くなり次第終了とされた。基地オープンに合わせて初号機バージョンの嵐電が京都を走り、車体本来の紫を活かしたラッピングで、嵐山駅には特設SHOPもオープンした。基地では京都初開催の「ヱヴァンゲリヲンと日本刀展」も行われ、『ヱヴァンゲリヲン新劇場版』シリーズをモチーフに刀匠が制作した刀剣全23点が展示された。映画村のために作られ初お披露目となった式波・アスカ・ラングレー仕様の太刀も含まれ、金工師の木下宗風への取材では、アニメーション制作と刀作りのどちらも各職人の技術と息の合った連携が必要だという話が紹介された。展示出口の縁日ゲームコーナーでは、NERVカフェで売っていない非売品コラボグッズが景品となり、レポーターは渚カヲルのステッカーと綾波レイのマイクロファイバークロスを入手した。店員の自作お面、スタッフ用ポロシャツ、かか使徒も記録された。</p><h4>関連情報</h4><p>記事は東映太秦映画村、エヴァンゲリオン京都基地、ヱヴァンゲリヲンと日本刀展へリンクしていた。2026年12月25日に管理された取得で確認した際、同サイトへの接続が中断され、現行の営業や料金はそこから確認できなかった。</p>",
+      "<h4>개요</h4><p>EVA INFO 공식 리포터 노로 하루나의 리포트가 2020년 10월 23일(금) 게재돼 교토 도에이 우즈마사 영화촌 '에반게리온 교토 기지' 그랜드 오픈 당일을 전했다. 오프닝 행사는 도에이 대표이사 사장 데즈카 오사무의 인사로 시작됐고, 코로나19로 많은 사람이 온라인 가상 세계를 즐기는 가운데 영화촌이 특대·최상의 '리얼'을 준비했다는 말이 소개됐다. 피날레에서는 다카하시 요코가 초호기 손바닥 위에 서서 '잔혹한 천사의 테제'를 불렀고, Yurushito(ゆるしと, 공식 마스코트 캐릭터)와 영화촌 콜라보 캐릭터 가친타 리온도 등장했다.</p><h4>상세</h4><p>기지 중앙에는 세계 최초 탈 수 있는 초호기가 높이 약 15미터로 붉은 L.C.L. 풀에서 솟아 있었고, 손바닥 위에 서서 사진을 찍을 수 있었다. 쇼에서는 초호기가 사도에게 침식돼 활동을 멈추고 워터 캐넌 등 특수효과 공연이 펼쳐졌으며, 너무 가까이 가지 말라는 주의도 적혔다. 엔트리 플러그 탑승 체험 전 신인 파일럿으로 적성검사를 받았다. 엔트리 ID 카드를 스캔해 보디 스캔 게이트를 통과하고, 도중 이카리 신지와 가쓰라기 미사토의 목소리가 나왔으며, 스마트폰 QR 코드로 적성 심리검사를 하고, 시키나미 아스카 랑그레이의 목소리가 나오는 학과 시험 문제가 준비됐다. 문제 내용은 리포트에서 흐리게 처리됐다. 초호기 위에서는 우즈마사 영화촌을 한눈에 볼 수 있었고, 엔트리 플러그 안의 특별 체험은 탑승자만 알 수 있게 남겨졌다. 탑승 후 싱크로율과 등급이 발표돼 리포터는 싱크로율 36.8%, 갑을병정 중 병으로 견습 파일럿이 됐고, 이카리 신지 첫 탑승 때의 41.3%와 비교됐다. A.T. 필드를 손으로 벌리는 포토 스폿도 있었다.</p><h4>상세</h4><p>NERV 포토에서는 손바닥 위와 파일럿 탑승 체험 등의 사진을 살 수 있었고, 엔트리 플러그 포토는 2종 디자인으로 싱크로율이 적힌 것도 있었다. '오이데야스'라고 적힌 오리지널 클리어파일형 홀더와 '우즈마사 작전 개요'라고 적힌 북형 홀더도 소개됐다. NERV 카페 앞에는 교토 콜라보를 위해 새로 그린 일본 옷 차림 칠드런 5명의 패널이 서 있었고, 안에는 A.T. 필드를 전개한 초호기 디자인 교토 부채 등 교토다운 콜라보 상품이 놓였다. 음식으로는 매운 'NERV 카레 2호기 Ver.', 레몬을 넣으면 에반게리온 컬러로 변하는 '가와레바 이이토 오모우요 EVA-tea', '마실 수 있는 LCL'이 소개됐고, 메뉴 1개 주문당 전 5종 특제 코스터 1장이 주어졌다. 특전은 소진 시 종료였다. 쇼핑백도 일본 전통 문양과 에반게리온 컬러를 결합한 교토 기지 오리지널 디자인이었다.</p><h4>상세</h4><p>스탬프 랠리는 도에이 우즈마사 영화촌을 중심으로 5곳을 돌며, 스탬프 5개를 모두 모으면 오리지널 캔 배지를 받을 수 있었다. 배지는 소진 시 종료였다. 기지 오픈에 맞춰 초호기 버전 란덴이 교토를 달렸고, 차량 본래의 보라색을 살린 래핑이었으며, 아라시야마역에는 특설 숍도 열렸다. 기지에서는 교토 최초 개최인 '에반게리온과 일본도전'도 열려 『에반게리온 신극장판』 시리즈를 모티브로 도공이 만든 도검 전 23점이 전시됐다. 영화촌을 위해 만들어 처음 공개된 시키나미 아스카 랑그레이 사양 태도도 포함됐고, 그 도장 금구를 맡은 금공 장인 기노시타 소후 인터뷰에서는 애니메이션 제작과 칼 제작 모두 각 장인의 기술과 호흡이 필요하다는 이야기가 소개됐다. 전시 출구의 축제 게임 코너에서는 NERV 카페에서 팔지 않는 비매품 콜라보 상품이 경품이었고, 리포터는 나기사 가오루 스티커와 아야나미 레이 마이크로파이버 천을 얻었다. 직원이 직접 만든 초호기 가면, 스태프 폴로셔츠, 허수아비 사도도 기록됐다.</p><h4>관련 정보</h4><p>기사는 도에이 우즈마사 영화촌, 에반게리온 교토 기지, 에반게리온과 일본도전 페이지로 링크됐다. 2026년 12월 25일 통제된 수집으로 확인했을 때 해당 사이트 연결이 중단돼 현재 영업과 요금은 거기서 확인할 수 없었다.</p>",
+      "<h4>Resumen</h4><p>El informe de Haruna Noro, reportera oficial de Eva Info, se publicó el viernes 23 de octubre de 2020 y cubrió la inauguración de Evangelion Kyoto Base en Toei Uzumasa Eigamura, Kioto. El presidente de Toei, Osamu Tezuka, abrió el acto señalando que, mientras mucha gente disfrutaba mundos virtuales en línea durante la pandemia, Eigamura había preparado una experiencia «real» enorme y de máxima calidad; el final contó con Yoko Takahashi cantando A Cruel Angel's Thesis sobre la palma de la Unidad-01, con Yurushito (ゆるしと, personaje mascota oficial) y Kachinta Lion, personaje de colaboración de Eigamura.</p><h4>Detalles</h4><p>En el centro estaba la primera Unidad-01 montable del mundo, de unos 15 metros, emergiendo de una piscina roja de L.C.L.; se podía subir a su palma para fotografiarse. En el espectáculo, la Unidad-01 era erosionada por un Ángel y se detenía, con efectos especiales como cañones de agua, y el informe advertía no acercarse demasiado. Antes de subir al entry plug, los nuevos pilotos hacían pruebas de aptitud: escanear una tarjeta de entrada por una puerta de escaneo corporal oyendo a Shinji Ikari y Misato Katsuragi, una prueba psicológica con código QR en el móvil y un examen escrito con la voz de Asuka Shikinami Langley, cuyas preguntas se difuminaron deliberadamente. Desde lo alto de la Unidad-01 se veía todo Eigamura; la experiencia especial dentro del entry plug quedaba para quienes subieran. Después se anunciaban sincronización y grado: la reportera obtuvo 36,8 %, grado Hei en la escala Ko-Otsu-Hei-Tei, piloto en prácticas, frente al 41,3 % de Shinji en su primera subida. También había un punto fotográfico para abrir a mano un campo A.T.</p><h4>Detalles</h4><p>En NERV Photo se podían comprar fotos de la palma, la experiencia de piloto y otros puntos; las fotos del entry plug tenían dos diseños, uno con la sincronización impresa, y fundas como una tipo carpeta transparente con «Oideyasu» y otra tipo libro con «Resumen de la Operación Uzumasa». Fuera del NERV Cafe había paneles recién dibujados de los cinco pilotos con ropa japonesa para la colaboración de Kioto, y dentro productos de estilo kiotense como un abanico de Kioto con la Unidad-01 desplegando su campo A.T. El informe probó el picante NERV Curry Unidad-02 Ver., el «Kawareba Ii to Omou yo EVA-tea», que cambiaba a colores Evangelion al añadir el limón incluido, y el «LCL bebible»; se daba un posavasos especial, de cinco diseños, por cada plato pedido, hasta agotar existencias. La bolsa de compras también era un diseño original de Kyoto Base que combinaba motivos tradicionales japoneses con colores Evangelion.</p><h4>Detalles</h4><p>La ruta de sellos cubría cinco lugares centrados en Toei Uzumasa Eigamura; reunir los cinco sellos daba una insignia original, hasta agotar existencias. Por la apertura circuló en Kioto un tranvía Randen versión Unidad-01, con vinilo que aprovechaba el púrpura original del coche, y una tienda especial en la estación de Arashiyama. La base también acogió la primera muestra en Kioto de Evangelion y las espadas japonesas, con 23 espadas de herreros basadas en motivos de la serie Evangelion New Theatrical, incluida una tachi especificación Asuka Shikinami Langley recién presentada y hecha para Eigamura. El informe entrevistó al metalista Sofu Kinoshita, autor de los herrajes de esa tachi, sobre cómo tanto la animación como la forja exigen técnica y coordinación de cada artesano. A la salida, juegos de festival ofrecían productos de colaboración no a la venta e inexistentes en el NERV Cafe; la reportera ganó una pegatina de Kaworu Nagisa y un paño de microfibra de Rei Ayanami. También se registraron una máscara de la Unidad-01 hecha por personal, polos populares del personal NERV y Ángeles espantapájaros.</p><h4>Relacionado</h4><p>El artículo enlazaba a Toei Uzumasa Eigamura, Evangelion Kyoto Base y la exposición de espadas japonesas; al comprobar esos enlaces con descarga controlada el 25 de diciembre de 2026 la conexión se interrumpió, por lo que no pudieron verificarse horarios ni precios actuales.</p>",
+      "<h4>Aperçu</h4><p>Le reportage d'Haruna Noro, reporter officielle d'Eva Info, a été publié le vendredi 23 octobre 2020 et couvrait l'ouverture d'Evangelion Kyoto Base à Toei Uzumasa Eigamura, à Kyoto. Le président de Toei, Osamu Tezuka, a ouvert l'événement en notant que, pendant que beaucoup profitaient de mondes virtuels en ligne durant la pandémie, Eigamura avait préparé une expérience « réelle » immense et de grande qualité ; le final a vu Yoko Takahashi chanter A Cruel Angel's Thesis sur la paume de l'Unité-01, avec Yurushito (ゆるしと, mascotte officielle) et Kachinta Lion, personnage de collaboration d'Eigamura.</p><h4>Détails</h4><p>Au centre se dressait la première Unité-01 montable au monde, environ 15 mètres, émergeant d'un bassin rouge de L.C.L. ; on pouvait monter sur sa paume pour des photos. Dans le spectacle, l'Unité-01 était érodée par un Ange et s'arrêtait, avec des effets spéciaux dont des canons à eau, et le reportage avertissait de ne pas trop s'approcher. Avant l'entry plug, les nouveaux pilotes passaient des tests d'aptitude : scanner une carte d'entrée dans un portique de scan corporel en entendant Shinji Ikari et Misato Katsuragi, un test psychologique par QR code sur smartphone et un examen écrit avec la voix d'Asuka Shikinami Langley, dont les questions étaient volontairement floutées. Du haut de l'Unité-01, on voyait tout Eigamura ; l'expérience spéciale dans l'entry plug restait à découvrir par les passagers. Ensuite, synchronisation et grade étaient annoncés : la reporter a obtenu 36,8 %, grade Hei dans l'échelle Ko-Otsu-Hei-Tei, pilote stagiaire, contre 41,3 % pour Shinji lors de sa première montée. Il y avait aussi un point photo pour ouvrir un champ A.T. à la main.</p><h4>Détails</h4><p>À NERV Photo, on pouvait acheter des photos de la paume, de l'expérience pilote et d'autres points ; les photos d'entry plug existaient en deux designs, l'un imprimé avec la synchronisation, avec des pochettes dont un type chemise transparente « Oideyasu » et un type livre « Aperçu de l'opération Uzumasa ». Devant le NERV Cafe se tenaient des panneaux nouvellement dessinés des cinq pilotes en tenue japonaise pour la collaboration de Kyoto, et à l'intérieur des produits de style kyotoïte dont un éventail de Kyoto avec l'Unité-01 déployant son champ A.T. Le reportage a goûté le piquant NERV Curry Unité-02 Ver., le « Kawareba Ii to Omou yo EVA-tea » qui prenait les couleurs Evangelion quand on ajoutait le citron fourni, et le « LCL buvable » ; un sous-verre spécial, cinq designs au total, était offert par plat commandé, jusqu'à épuisement. Le sac d'achat était aussi un design original de Kyoto Base combinant motifs traditionnels japonais et couleurs Evangelion.</p><h4>Détails</h4><p>Le rallye de tampons couvrait cinq lieux centrés sur Toei Uzumasa Eigamura ; réunir les cinq tampons donnait un badge original, jusqu'à épuisement. Pour l'ouverture, un tramway Randen version Unité-01 circulait à Kyoto, son habillage utilisant le violet d'origine de la rame, avec une boutique spéciale à la gare d'Arashiyama. La base accueillait aussi la première présentation à Kyoto d'Evangelion et les sabres japonais, exposant 23 sabres de forgerons sur des motifs de la série Evangelion New Theatrical, dont un tachi spécification Asuka Shikinami Langley nouvellement dévoilé et fait pour Eigamura. Le reportage a interviewé le métallier Sofu Kinoshita, auteur des garnitures de ce tachi, sur la façon dont animation et forge exigent technique et coordination de chaque artisan. À la sortie, des jeux de fête offraient des produits de collaboration non vendus au NERV Cafe ; la reporter a gagné un sticker Kaworu Nagisa et un chiffon microfibre Rei Ayanami. Le reportage a aussi noté un masque Unité-01 fait par le personnel, des polos populaires du personnel NERV et des Anges épouvantails.</p><h4>Liens</h4><p>L'article liait vers Toei Uzumasa Eigamura, Evangelion Kyoto Base et l'exposition de sabres japonais ; lors d'une vérification par récupération contrôlée le 25 décembre 2026, la connexion a été interrompue, donc horaires et tarifs actuels n'ont pas pu y être vérifiés.</p>"
+    ],
+    "d": [
+      "EVA INFO 官方報告員野呂陽菜於2020年10月23日（星期五）刊出東映太秦映畫村「福音戰士京都基地」盛大開幕報告，體驗全球首次可乘坐的約15米高初號機手掌、表演、插入栓乘坐與適性檢查（同步率36.8%），並介紹 NERV 咖啡、集章、初號機版嵐電與日本刀展23點展品。",
+      "EVA INFO 官方報告員野呂陽菜於2020年10月23日（星期五）刊出東映太秦映畫村「福音戰士京都基地」盛大開幕報告，體驗全球首次可乘坐的約15米高初號機手掌、表演、插入栓乘坐與適性檢查（同步率36.8%），並介紹 NERV 咖啡、集章、初號機版嵐電與日本刀展23點展品。",
+      "EVA INFO 官方报告员野吕阳菜于2020年10月23日（星期五）刊出东映太秦映画村“福音战士京都基地”盛大开幕报告，体验全球首次可乘坐的约15米高初号机手掌、表演、插入栓乘坐与适性检查（同步率36.8%），并介绍 NERV 咖啡、集章、初号机版岚电与日本刀展23点展品。",
+      "EVA Info official reporter Haruna Noro reported on Friday 23 October 2020 on the grand opening of Evangelion Kyoto Base at Toei Uzumasa Eigamura, experiencing the world's first rideable, about 15-metre Unit-01 palm, the show, entry-plug ride and aptitude tests (synchronisation rate 36.8%), plus the NERV Cafe, stamp rally, Unit-01 Randen tram and 23 swords in the Japanese sword exhibition.",
+      "エヴァインフォ公式レポーター野呂陽菜が2020年10月23日（金）に、東映太秦映画村「エヴァンゲリオン京都基地」のグランドオープンをレポートし、世界初乗れる高さ約15メートルの初号機の手のひら、ショー、エントリープラグ搭乗と適性検査（シンクロ率36.8%）、NERVカフェ、スタンプラリー、初号機バージョンの嵐電、日本刀展の全23点を紹介した。",
+      "EVA INFO 공식 리포터 노로 하루나가 2020년 10월 23일(금) 도에이 우즈마사 영화촌 '에반게리온 교토 기지' 그랜드 오픈을 리포트해 세계 최초 탈 수 있는 높이 약 15미터 초호기 손바닥, 쇼, 엔트리 플러그 탑승과 적성검사(싱크로율 36.8%), NERV 카페, 스탬프 랠리, 초호기 버전 란덴, 일본도전 전시 23점을 소개했다.",
+      "La reportera oficial de Eva Info, Haruna Noro, informó el viernes 23 de octubre de 2020 sobre la inauguración de Evangelion Kyoto Base en Toei Uzumasa Eigamura, probando la palma montable de la Unidad-01 de unos 15 metros, el espectáculo, el entry plug y las pruebas de aptitud (sincronización del 36,8 %), además del NERV Cafe, la ruta de sellos, el tranvía Randen Unidad-01 y las 23 espadas de la exposición de katana.",
+      "La reporter officielle d'Eva Info, Haruna Noro, a rendu compte le vendredi 23 octobre 2020 de l'ouverture d'Evangelion Kyoto Base à Toei Uzumasa Eigamura, en testant la paume montable de l'Unité-01 d'environ 15 mètres, le spectacle, l'entry plug et les tests d'aptitude (synchronisation de 36,8 %), ainsi que le NERV Cafe, le rallye de tampons, le tramway Randen Unité-01 et les 23 sabres de l'exposition de katana."
+    ],
+    "p1": [
+      "地點：京都・東映太秦映畫村「福音戰士京都基地」盛大開幕",
+      "地點：京都・東映太秦映畫村「福音戰士京都基地」盛大開幕",
+      "地点：京都・东映太秦映画村“福音战士京都基地”盛大开幕",
+      "Venue: Evangelion Kyoto Base grand opening, Toei Uzumasa Eigamura, Kyoto",
+      "会場：京都・東映太秦映画村「エヴァンゲリオン京都基地」グランドオープン",
+      "장소: 교토 도에이 우즈마사 영화촌 '에반게리온 교토 기지' 그랜드 오픈",
+      "Lugar: inauguración de Evangelion Kyoto Base, Toei Uzumasa Eigamura, Kioto",
+      "Lieu : ouverture d'Evangelion Kyoto Base, Toei Uzumasa Eigamura, Kyoto"
+    ],
+    "p2": [
+      "初號機高約15米，可站上手掌並乘坐插入栓",
+      "初號機高約15米，可站上手掌並乘坐插入栓",
+      "初号机高约15米，可站上手掌并乘坐插入栓",
+      "Unit-01 about 15m tall; visitors could stand on its palm and ride the entry plug",
+      "初号機は高さ約15メートル、手のひらに乗りエントリープラグに搭乗可能",
+      "초호기 높이 약 15미터, 손바닥에 서고 엔트리 플러그 탑승 가능",
+      "Unidad-01 de unos 15 m; se podía subir a la palma y al entry plug",
+      "Unité-01 d'environ 15 m ; paume et entry plug accessibles"
+    ],
+    "gal1": [
+      "野呂陽菜站在初號機手掌旁",
+      "野呂陽菜站在初號機手掌旁",
+      "野吕阳菜站在初号机手掌旁",
+      "Haruna Noro beside Unit-01's palm",
+      "初号機の手のひらの横に立つ野呂陽菜",
+      "초호기 손바닥 옆에 선 노로 하루나",
+      "Haruna Noro junto a la palma de la Unidad-01",
+      "Haruna Noro près de la paume de l'Unité-01"
+    ],
+    "gal2": [
+      "野呂陽菜在東映太秦映畫村入口跳起",
+      "野呂陽菜在東映太秦映畫村入口跳起",
+      "野吕阳菜在东映太秦映画村入口跳起",
+      "Haruna Noro jumping at the Toei Uzumasa Eigamura entrance",
+      "東映太秦映画村入口で跳ぶ野呂陽菜",
+      "도에이 우즈마사 영화촌 입구에서 뛰는 노로 하루나",
+      "Haruna Noro saltando en la entrada de Toei Uzumasa Eigamura",
+      "Haruna Noro sautant à l'entrée de Toei Uzumasa Eigamura"
+    ],
+    "gal3": [
+      "開幕活動的傳媒席與野呂陽菜",
+      "開幕活動的傳媒席與野呂陽菜",
+      "开幕活动的传媒席与野吕阳菜",
+      "Press seating and Haruna Noro at the opening event",
+      "オープニングイベントの報道席と野呂陽菜",
+      "개막 행사의 취재석과 노로 하루나",
+      "Prensa y Haruna Noro en la inauguración",
+      "Presse et Haruna Noro à l'ouverture"
+    ],
+    "gal4": [
+      "開幕嘉賓在初號機前合影",
+      "開幕嘉賓在初號機前合影",
+      "开幕嘉宾在初号机前合影",
+      "Opening guests posing before Unit-01",
+      "初号機の前で並ぶオープニングゲスト",
+      "초호기 앞에 선 개막 게스트들",
+      "Invitados de la inauguración ante la Unidad-01",
+      "Invités de l'ouverture devant l'Unité-01"
+    ],
+    "gal5": [
+      "高橋洋子在初號機手掌上表演",
+      "高橋洋子在初號機手掌上表演",
+      "高桥洋子在初号机手掌上表演",
+      "Yoko Takahashi performing on Unit-01's palm",
+      "初号機の手のひらで歌う高橋洋子",
+      "초호기 손바닥에서 공연하는 다카하시 요코",
+      "Yoko Takahashi actuando sobre la palma de la Unidad-01",
+      "Yoko Takahashi chantant sur la paume de l'Unité-01"
+    ],
+    "gal6": [
+      "かちん太リオン與 Yurushito 布偶裝",
+      "かちん太リオン與 Yurushito 布偶裝",
+      "かちん太リオン与 Yurushito 布偶装",
+      "Kachinta Lion and Yurushito costumed characters",
+      "かちん太リオンとゆるしとの着ぐるみ",
+      "가친타 리온과 Yurushito 인형 탈",
+      "Kachinta Lion y Yurushito disfrazados",
+      "Kachinta Lion et Yurushito en costume"
+    ],
+    "gal7": [
+      "吉祥物與嘉賓在初號機前",
+      "吉祥物與嘉賓在初號機前",
+      "吉祥物与嘉宾在初号机前",
+      "Mascots and guests before Unit-01",
+      "初号機の前のマスコットとゲスト",
+      "초호기 앞 마스코트와 게스트",
+      "Mascotas e invitados ante la Unidad-01",
+      "Mascottes et invités devant l'Unité-01"
+    ],
+    "gal8": [
+      "初號機正面與紅色 L.C.L. 池",
+      "初號機正面與紅色 L.C.L. 池",
+      "初号机正面与红色 L.C.L. 池",
+      "Unit-01 front view and red L.C.L. pool",
+      "初号機正面と赤いL.C.L.プール",
+      "초호기 정면과 붉은 L.C.L. 풀",
+      "Frente de la Unidad-01 y piscina roja de L.C.L.",
+      "Face de l'Unité-01 et bassin rouge de L.C.L."
+    ],
+    "gal9": [
+      "初號機側面近景",
+      "初號機側面近景",
+      "初号机侧面近景",
+      "Close side view of Unit-01",
+      "初号機の側面近景",
+      "초호기 측면 근경",
+      "Vista lateral cercana de la Unidad-01",
+      "Vue latérale rapprochée de l'Unité-01"
+    ],
+    "gal10": [
+      "從初號機手掌俯瞰映畫村",
+      "從初號機手掌俯瞰映畫村",
+      "从初号机手掌俯瞰映画村",
+      "View over Eigamura from Unit-01's palm",
+      "初号機の手のひらから見下ろす映画村",
+      "초호기 손바닥에서 내려다본 영화촌",
+      "Vista de Eigamura desde la palma de la Unidad-01",
+      "Vue d'Eigamura depuis la paume de l'Unité-01"
+    ],
+    "gal11": [
+      "野呂陽菜觸摸初號機腿部旁的紅色地面",
+      "野呂陽菜觸摸初號機腿部旁的紅色地面",
+      "野吕阳菜触摸初号机腿部旁的红色地面",
+      "Haruna Noro by Unit-01's leg and red ground",
+      "初号機の脚と赤い地面の横の野呂陽菜",
+      "초호기 다리와 붉은 바닥 옆 노로 하루나",
+      "Haruna Noro junto a la pierna de la Unidad-01 y el suelo rojo",
+      "Haruna Noro près de la jambe de l'Unité-01 et du sol rouge"
+    ],
+    "gal12": [
+      "霧氣表演中的初號機與野呂陽菜",
+      "霧氣表演中的初號機與野呂陽菜",
+      "雾气表演中的初号机与野吕阳菜",
+      "Unit-01 in mist effects with Haruna Noro",
+      "霧の演出中の初号機と野呂陽菜",
+      "안개 연출 속 초호기와 노로 하루나",
+      "Unidad-01 entre niebla con Haruna Noro",
+      "Unité-01 dans la brume avec Haruna Noro"
+    ],
+    "gal13": [
+      "野呂陽菜在 KYOTO-III 通道",
+      "野呂陽菜在 KYOTO-III 通道",
+      "野吕阳菜在 KYOTO-III 通道",
+      "Haruna Noro in the KYOTO-III passage",
+      "KYOTO-III通路の野呂陽菜",
+      "KYOTO-III 통로의 노로 하루나",
+      "Haruna Noro en el pasillo KYOTO-III",
+      "Haruna Noro dans le passage KYOTO-III"
+    ],
+    "gal14": [
+      "野呂陽菜展示入口 ID 卡",
+      "野呂陽菜展示入口 ID 卡",
+      "野吕阳菜展示入口 ID 卡",
+      "Haruna Noro showing her entry ID card",
+      "エントリーIDカードを見せる野呂陽菜",
+      "엔트리 ID 카드를 보여주는 노로 하루나",
+      "Haruna Noro mostrando su tarjeta de entrada",
+      "Haruna Noro montrant sa carte d'entrée"
+    ],
+    "gal15": [
+      "野呂陽菜在 NERV 適性檢查門旁敬禮",
+      "野呂陽菜在 NERV 適性檢查門旁敬禮",
+      "野吕阳菜在 NERV 适性检查门旁敬礼",
+      "Haruna Noro saluting by the NERV aptitude gate",
+      "NERV適性検査ゲートの横で敬礼する野呂陽菜",
+      "NERV 적성검사 게이트 옆에서 경례하는 노로 하루나",
+      "Haruna Noro saludando junto a la puerta de aptitud NERV",
+      "Haruna Noro saluant près du portique d'aptitude NERV"
+    ],
+    "gal16": [
+      "野呂陽菜以手機掃描檢查碼",
+      "野呂陽菜以手機掃描檢查碼",
+      "野吕阳菜以手机扫描检查码",
+      "Haruna Noro scanning a test code with her phone",
+      "スマホで検査コードを読み取る野呂陽菜",
+      "스마트폰으로 검사 코드를 스캔하는 노로 하루나",
+      "Haruna Noro escaneando un código con el móvil",
+      "Haruna Noro scannant un code avec son téléphone"
+    ],
+    "gal17": [
+      "明日香立牌旁的學科檢查牆",
+      "明日香立牌旁的學科檢查牆",
+      "明日香立牌旁的学科检查墙",
+      "Written-test wall beside an Asuka panel",
+      "アスカパネルの横の学科検査の壁",
+      "아스카 패널 옆 학과 검사 벽",
+      "Muro del examen escrito junto a un panel de Asuka",
+      "Mur de l'examen écrit près d'un panneau Asuka"
+    ],
+    "gal18": [
+      "野呂陽菜查看學科試題板",
+      "野呂陽菜查看學科試題板",
+      "野吕阳菜查看学科试题板",
+      "Haruna Noro viewing written-test boards",
+      "学科試験問題ボードを見る野呂陽菜",
+      "학과 시험 문제판을 보는 노로 하루나",
+      "Haruna Noro mirando paneles del examen escrito",
+      "Haruna Noro regardant les panneaux d'examen"
+    ],
+    "gal19": [
+      "野呂陽菜在通往插入栓的樓梯",
+      "野呂陽菜在通往插入栓的樓梯",
+      "野吕阳菜在通往插入栓的楼梯",
+      "Haruna Noro on stairs toward the entry plug",
+      "エントリープラグへ向かう階段の野呂陽菜",
+      "엔트리 플러그로 가는 계단의 노로 하루나",
+      "Haruna Noro en escaleras hacia el entry plug",
+      "Haruna Noro dans l'escalier vers l'entry plug"
+    ],
+    "gal20": [
+      "從初號機上俯瞰京都街道",
+      "從初號機上俯瞰京都街道",
+      "从初号机上俯瞰京都街道",
+      "Kyoto streetscape seen from atop Unit-01",
+      "初号機の上から見た京都の街並み",
+      "초호기 위에서 본 교토 거리",
+      "Calles de Kioto desde lo alto de la Unidad-01",
+      "Rues de Kyoto vues du haut de l'Unité-01"
+    ],
+    "gal21": [
+      "野呂陽菜坐在插入栓座椅",
+      "野呂陽菜坐在插入栓座椅",
+      "野吕阳菜坐在插入栓座椅",
+      "Haruna Noro seated in the entry plug",
+      "エントリープラグに座る野呂陽菜",
+      "엔트리 플러그에 앉은 노로 하루나",
+      "Haruna Noro sentada en el entry plug",
+      "Haruna Noro assise dans l'entry plug"
+    ],
+    "gal22": [
+      "同步率結果公布屏前",
+      "同步率結果公布屏前",
+      "同步率结果公布屏前",
+      "Before the synchronisation result screen",
+      "シンクロ率結果発表画面の前",
+      "싱크로율 결과 발표 화면 앞",
+      "Ante la pantalla de sincronización",
+      "Devant l'écran de synchronisation"
+    ],
+    "gal23": [
+      "同步率36.8%結果屏",
+      "同步率36.8%結果屏",
+      "同步率36.8%结果屏",
+      "Synchronisation rate 36.8% result screen",
+      "シンクロ率36.8%の結果画面",
+      "싱크로율 36.8% 결과 화면",
+      "Pantalla de sincronización del 36,8 %",
+      "Écran de synchronisation de 36,8 %"
+    ],
+    "gal24": [
+      "野呂陽菜在 A.T. 力場拍照位",
+      "野呂陽菜在 A.T. 力場拍照位",
+      "野吕阳菜在 A.T. 力场拍照位",
+      "Haruna Noro at the A.T. Field photo spot",
+      "A.T.フィールドフォトスポットの野呂陽菜",
+      "A.T. 필드 포토 스폿의 노로 하루나",
+      "Haruna Noro en el punto fotográfico del campo A.T.",
+      "Haruna Noro au point photo du champ A.T."
+    ],
+    "gal25": [
+      "野呂陽菜在 NERV 照片櫃台選相",
+      "野呂陽菜在 NERV 照片櫃台選相",
+      "野吕阳菜在 NERV 照片柜台选相",
+      "Haruna Noro choosing photos at NERV Photo",
+      "NERVふぉとで写真を選ぶ野呂陽菜",
+      "NERV 포토에서 사진을 고르는 노로 하루나",
+      "Haruna Noro eligiendo fotos en NERV Photo",
+      "Haruna Noro choisissant des photos à NERV Photo"
+    ],
+    "gal26": [
+      "印有同步率36.8%的插入栓照片",
+      "印有同步率36.8%的插入栓照片",
+      "印有同步率36.8%的插入栓照片",
+      "Entry-plug photo printed with 36.8% synchronisation",
+      "シンクロ率36.8%が記載されたエントリープラグフォト",
+      "싱크로율 36.8%가 적힌 엔트리 플러그 포토",
+      "Foto del entry plug con sincronización del 36,8 %",
+      "Photo d'entry plug avec synchronisation de 36,8 %"
+    ],
+    "gal27": [
+      "野呂陽菜在 NERV PHOTO 店前持相套",
+      "野呂陽菜在 NERV PHOTO 店前持相套",
+      "野吕阳菜在 NERV PHOTO 店前持相套",
+      "Haruna Noro holding photo holders before NERV PHOTO",
+      "NERV PHOTO前でフォトホルダーを持つ野呂陽菜",
+      "NERV PHOTO 앞에서 포토 홀더를 든 노로 하루나",
+      "Haruna Noro con fundas de fotos ante NERV PHOTO",
+      "Haruna Noro avec des pochettes photo devant NERV PHOTO"
+    ],
+    "gal28": [
+      "NERV 咖啡外5名駕駛員和服立牌",
+      "NERV 咖啡外5名駕駛員和服立牌",
+      "NERV 咖啡外5名驾驶员和服立牌",
+      "Five pilots in Japanese dress outside NERV Cafe",
+      "NERVカフェ前の和装チルドレン5人のパネル",
+      "NERV 카페 앞 일본 옷 차림 칠드런 5명 패널",
+      "Cinco pilotos con ropa japonesa fuera del NERV Cafe",
+      "Cinq pilotes en tenue japonaise devant le NERV Cafe"
+    ],
+    "gal29": [
+      "野呂陽菜展示京都聯動商品",
+      "野呂陽菜展示京都聯動商品",
+      "野吕阳菜展示京都联动商品",
+      "Haruna Noro showing Kyoto collaboration goods",
+      "京都コラボグッズを見せる野呂陽菜",
+      "교토 콜라보 상품을 보여주는 노로 하루나",
+      "Haruna Noro mostrando productos de Kioto",
+      "Haruna Noro montrant des produits de Kyoto"
+    ],
+    "gal30": [
+      "野呂陽菜拿著京扇子",
+      "野呂陽菜拿著京扇子",
+      "野吕阳菜拿著京扇子",
+      "Haruna Noro holding a Kyoto folding fan",
+      "京扇子を持つ野呂陽菜",
+      "교토 부채를 든 노로 하루나",
+      "Haruna Noro con un abanico de Kioto",
+      "Haruna Noro tenant un éventail de Kyoto"
+    ],
+    "gal31": [
+      "野呂陽菜在 NERV 咖啡桌前與咖喱",
+      "野呂陽菜在 NERV 咖啡桌前與咖喱",
+      "野吕阳菜在 NERV 咖啡桌前与咖喱",
+      "Haruna Noro with curry at a NERV Cafe table",
+      "NERVカフェのテーブルでカレーと野呂陽菜",
+      "NERV 카페 테이블에서 카레와 노로 하루나",
+      "Haruna Noro con curry en el NERV Cafe",
+      "Haruna Noro avec un curry au NERV Cafe"
+    ],
+    "gal32": [
+      "NERV 咖喱2號機版與藍色飲品",
+      "NERV 咖喱2號機版與藍色飲品",
+      "NERV 咖喱2号机版与蓝色饮品",
+      "NERV Curry Unit-02 Ver. and a blue drink",
+      "NERVカレー2号機Ver.と青いドリンク",
+      "NERV 카레 2호기 Ver.와 파란 음료",
+      "NERV Curry Unidad-02 Ver. y bebida azul",
+      "NERV Curry Unité-02 Ver. et boisson bleue"
+    ],
+    "gal33": [
+      "紫色 EVA-tea 與紅色可飲 LCL 及杯墊",
+      "紫色 EVA-tea 與紅色可飲 LCL 及杯墊",
+      "紫色 EVA-tea 与红色可饮 LCL 及杯垫",
+      "Purple EVA-tea, red Drinkable LCL and coasters",
+      "紫色のEVA-teaと赤い飲めるLCL、コースター",
+      "보라색 EVA-tea와 붉은 마실 수 있는 LCL, 코스터",
+      "EVA-tea púrpura, LCL bebible rojo y posavasos",
+      "EVA-tea violet, LCL buvable rouge et sous-verres"
+    ],
+    "gal34": [
+      "特製杯墊全5款",
+      "特製杯墊全5款",
+      "特制杯垫全5款",
+      "All five special coaster designs",
+      "特製コースター全5種",
+      "특제 코스터 전 5종",
+      "Los cinco diseños de posavasos especiales",
+      "Les cinq designs de sous-verres spéciaux"
+    ],
+    "gal35": [
+      "野呂陽菜持京都基地購物袋",
+      "野呂陽菜持京都基地購物袋",
+      "野吕阳菜持京都基地购物袋",
+      "Haruna Noro holding a Kyoto Base shopping bag",
+      "京都基地お買い上げ袋を持つ野呂陽菜",
+      "교토 기지 쇼핑백을 든 노로 하루나",
+      "Haruna Noro con bolsa de Kyoto Base",
+      "Haruna Noro tenant un sac Kyoto Base"
+    ],
+    "gal36": [
+      "野呂陽菜指著集章活動牌",
+      "野呂陽菜指著集章活動牌",
+      "野吕阳菜指著集章活动牌",
+      "Haruna Noro pointing at the stamp rally board",
+      "スタンプラリー案内を指す野呂陽菜",
+      "스탬프 랠리 안내판을 가리키는 노로 하루나",
+      "Haruna Noro señalando el panel de sellos",
+      "Haruna Noro montrant le panneau du rallye de tampons"
+    ],
+    "gal37": [
+      "紫色初號機版嵐電",
+      "紫色初號機版嵐電",
+      "紫色初号机版岚电",
+      "Purple Unit-01 version Randen tram",
+      "紫色の初号機バージョン嵐電",
+      "보라색 초호기 버전 란덴",
+      "Tranvía Randen púrpura versión Unidad-01",
+      "Tramway Randen violet version Unité-01"
+    ],
+    "gal38": [
+      "野呂陽菜在日本刀展主視覺前",
+      "野呂陽菜在日本刀展主視覺前",
+      "野吕阳菜在日本刀展主视觉前",
+      "Haruna Noro before the Japanese sword exhibition visual",
+      "日本刀展キービジュアル前の野呂陽菜",
+      "일본도전 키 비주얼 앞 노로 하루나",
+      "Haruna Noro ante la imagen de la exposición de espadas",
+      "Haruna Noro devant le visuel de l'exposition de sabres"
+    ],
+    "gal39": [
+      "日本刀展展廳與初號機圖像",
+      "日本刀展展廳與初號機圖像",
+      "日本刀展展厅与初号机图像",
+      "Sword exhibition hall with Unit-01 artwork",
+      "初号機アートのある日本刀展会場",
+      "초호기 아트가 있는 일본도전 회장",
+      "Sala de espadas con arte de la Unidad-01",
+      "Salle des sabres avec art de l'Unité-01"
+    ],
+    "gal40": [
+      "野呂陽菜觀看玻璃櫃中刀劍",
+      "野呂陽菜觀看玻璃櫃中刀劍",
+      "野吕阳菜观看玻璃柜中刀剑",
+      "Haruna Noro viewing swords in a glass case",
+      "ガラスケースの刀剣を見る野呂陽菜",
+      "유리 케이스 속 도검을 보는 노로 하루나",
+      "Haruna Noro mirando espadas en vitrina",
+      "Haruna Noro regardant des sabres en vitrine"
+    ],
+    "gal41": [
+      "野呂陽菜觀看明日香規格太刀展櫃",
+      "野呂陽菜觀看明日香規格太刀展櫃",
+      "野吕阳菜观看明日香规格太刀展柜",
+      "Haruna Noro viewing the Asuka specification tachi case",
+      "アスカ仕様太刀の展示ケースを見る野呂陽菜",
+      "아스카 사양 태도 전시 케이스를 보는 노로 하루나",
+      "Haruna Noro ante la vitrina de la tachi Asuka",
+      "Haruna Noro devant la vitrine du tachi Asuka"
+    ],
+    "gal42": [
+      "明日香規格太刀與橙色刀鞘近景",
+      "明日香規格太刀與橙色刀鞘近景",
+      "明日香规格太刀与橙色刀鞘近景",
+      "Close view of Asuka specification tachi and orange scabbard",
+      "アスカ仕様太刀と橙色の鞘の近景",
+      "아스카 사양 태도와 주황색 칼집 근경",
+      "Primer plano de la tachi Asuka y vaina naranja",
+      "Gros plan du tachi Asuka et fourreau orange"
+    ],
+    "gal43": [
+      "野呂陽菜近看太刀展櫃",
+      "野呂陽菜近看太刀展櫃",
+      "野吕阳菜近看太刀展柜",
+      "Haruna Noro closely viewing the tachi case",
+      "太刀展示ケースを近づいて見る野呂陽菜",
+      "태도 전시 케이스를 가까이 보는 노로 하루나",
+      "Haruna Noro mirando de cerca la vitrina de la tachi",
+      "Haruna Noro regardant de près la vitrine du tachi"
+    ],
+    "gal44": [
+      "金工師木下宗風向野呂陽菜講解",
+      "金工師木下宗風向野呂陽菜講解",
+      "金工师木下宗风向野吕阳菜讲解",
+      "Metalworker Sofu Kinoshita explaining to Haruna Noro",
+      "野呂陽菜に説明する金工師・木下宗風",
+      "노로 하루나에게 설명하는 금공 장인 기노시타 소후",
+      "El metalista Sofu Kinoshita explicando a Haruna Noro",
+      "Le métallier Sofu Kinoshita expliquant à Haruna Noro"
+    ],
+    "gal45": [
+      "日本刀展刀劍與角色模型展櫃",
+      "日本刀展刀劍與角色模型展櫃",
+      "日本刀展刀剑与角色模型展柜",
+      "Sword exhibition case with swords and character figures",
+      "刀剣とキャラクターフィギュアの展示ケース",
+      "도검과 캐릭터 피규어 전시 케이스",
+      "Vitrina con espadas y figuras de personajes",
+      "Vitrine avec sabres et figurines"
+    ],
+    "gal46": [
+      "野呂陽菜指向長刀展品",
+      "野呂陽菜指向長刀展品",
+      "野吕阳菜指向长刀展品",
+      "Haruna Noro pointing at a long sword exhibit",
+      "長い刀の展示を指す野呂陽菜",
+      "긴 칼 전시를 가리키는 노로 하루나",
+      "Haruna Noro señalando una espada larga",
+      "Haruna Noro montrant un long sabre"
+    ],
+    "gal47": [
+      "野呂陽菜在緣日遊戲角",
+      "野呂陽菜在緣日遊戲角",
+      "野吕阳菜在缘日游戏角",
+      "Haruna Noro at the festival games corner",
+      "縁日ゲームコーナーの野呂陽菜",
+      "축제 게임 코너의 노로 하루나",
+      "Haruna Noro en los juegos de festival",
+      "Haruna Noro aux jeux de fête"
+    ],
+    "gal48": [
+      "野呂陽菜玩 A.T. 力場抽獎機",
+      "野呂陽菜玩 A.T. 力場抽獎機",
+      "野吕阳菜玩 A.T. 力场抽奖机",
+      "Haruna Noro using the A.T. Field prize machine",
+      "A.T.フィールド抽選機を使う野呂陽菜",
+      "A.T. 필드 추첨기를 사용하는 노로 하루나",
+      "Haruna Noro usando la máquina de premios campo A.T.",
+      "Haruna Noro utilisant la machine à prix champ A.T."
+    ],
+    "gal49": [
+      "野呂陽菜展示遊戲獎品",
+      "野呂陽菜展示遊戲獎品",
+      "野吕阳菜展示游戏奖品",
+      "Haruna Noro showing festival game prizes",
+      "縁日ゲーム景品を見せる野呂陽菜",
+      "축제 게임 경품을 보여주는 노로 하루나",
+      "Haruna Noro mostrando premios de juegos",
+      "Haruna Noro montrant des prix de jeux"
+    ],
+    "gal50": [
+      "野呂陽菜靠在 KYOTO-III 牆前",
+      "野呂陽菜靠在 KYOTO-III 牆前",
+      "野吕阳菜靠在 KYOTO-III 墙前",
+      "Haruna Noro leaning by the KYOTO-III wall",
+      "KYOTO-III壁の横に立つ野呂陽菜",
+      "KYOTO-III 벽 옆에 선 노로 하루나",
+      "Haruna Noro junto al muro KYOTO-III",
+      "Haruna Noro près du mur KYOTO-III"
+    ],
+    "gal51": [
+      "店員自製初號機面具",
+      "店員自製初號機面具",
+      "店员自制初号机面具",
+      "Staff-made Unit-01 mask",
+      "店員自作の初号機お面",
+      "직원이 직접 만든 초호기 가면",
+      "Máscara de la Unidad-01 hecha por personal",
+      "Masque Unité-01 fait par le personnel"
+    ],
+    "gal52": [
+      "NERV 工作人員 Polo 衫背面",
+      "NERV 工作人員 Polo 衫背面",
+      "NERV 工作人员 Polo 衫背面",
+      "Back of a NERV staff polo shirt",
+      "NERVスタッフポロシャツの背面",
+      "NERV 스태프 폴로셔츠 뒷면",
+      "Espalda de un polo del personal NERV",
+      "Dos d'un polo du personnel NERV"
+    ],
+    "gal53": [
+      "稻草人使徒與野呂陽菜",
+      "稻草人使徒與野呂陽菜",
+      "稻草人使徒与野吕阳菜",
+      "Scarecrow Angels with Haruna Noro",
+      "かか使徒と野呂陽菜",
+      "허수아비 사도와 노로 하루나",
+      "Ángeles espantapájaros con Haruna Noro",
+      "Anges épouvantails avec Haruna Noro"
+    ],
+    "gal54": [
+      "野呂陽菜望向映畫村街道",
+      "野呂陽菜望向映畫村街道",
+      "野吕阳菜望向映画村街道",
+      "Haruna Noro looking over an Eigamura street",
+      "映画村の街並みを眺める野呂陽菜",
+      "영화촌 거리를 바라보는 노로 하루나",
+      "Haruna Noro mirando una calle de Eigamura",
+      "Haruna Noro regardant une rue d'Eigamura"
+    ],
+    "gal55": [
+      "初號機低角度全景與野呂陽菜",
+      "初號機低角度全景與野呂陽菜",
+      "初号机低角度全景与野吕阳菜",
+      "Low-angle Unit-01 view with Haruna Noro",
+      "初号機のローアングル全景と野呂陽菜",
+      "초호기 로우앵글 전경과 노로 하루나",
+      "Vista en contrapicado de la Unidad-01 con Haruna Noro",
+      "Vue en contre-plongée de l'Unité-01 avec Haruna Noro"
+    ],
+    "gal56": [
+      "大阪篇預告的道頓堀街道",
+      "大阪篇預告的道頓堀街道",
+      "大阪篇预告的道顿堀街道",
+      "Dotonbori street teasing the Osaka report",
+      "大阪編予告の道頓堀の街並み",
+      "오사카 편 예고의 도톤보리 거리",
+      "Calle Dotonbori del avance de Osaka",
+      "Rue Dotonbori de l'aperçu d'Osaka"
+    ]
+  },
+  "related": [
+    "collab:v2"
   ],
-  "full": [
-   "<h4>概要</h4><p>官方報告員野呂陽菜體驗全球首次可乘坐的初號機及京都基地盛大開幕活動，報告高約 15 米初號機手掌、表演、插入栓乘坐體驗等。</p><h4>詳情</h4><p>開幕活動有高橋洋子站在初號機手掌演唱《殘酷天使的行動綱領》；報告亦介紹適性檢查、同步率結果、NERV 照片、NERV 咖啡聯動食物、集章及初號機版嵐電。</p>",
-   "<h4>概要</h4><p>官方報告員野呂陽菜體驗全球首次可以乘坐嘅初號機同京都基地盛大開幕活動，報告高約 15 米初號機手掌、表演、插入栓乘坐體驗等。</p><h4>詳情</h4><p>開幕活動有高橋洋子企喺初號機手掌演唱《殘酷天使的行動綱領》；報告亦介紹適性檢查、同步率結果、NERV 照片、NERV 咖啡聯動食物、集章同初號機版嵐電。</p>",
-   "<h4>概要</h4><p>官方报告员野吕阳菜体验全球首次可乘坐的初号机及京都基地盛大开幕活动，报告高约 15 米初号机手掌、表演、插入栓乘坐体验等。</p><h4>详情</h4><p>开幕活动有高桥洋子站在初号机手掌演唱《残酷天使的行动纲领》；报告亦介绍适性检查、同步率结果、NERV 照片、NERV 咖啡联动食物、集章及初号机版岚电。</p>",
-   "<h4>Overview</h4><p>Reporter Haruna Noro experienced the world's first rideable Unit-01 and Kyoto Base opening, reporting the 15m palm, show and entry-plug ride.</p><h4>Details</h4><p>Opening featured Yoko Takahashi singing on Unit-01's palm; report covered aptitude tests, sync result, NERV Photo, café food, stamp rally and Unit-01 Randen train.</p>",
-   "<h4>概要</h4><p>公式レポーター野呂陽菜が世界初乗れる初号機と京都基地グランドオープンを体験し、高さ約15メートル初号機の手のひらやショー、エントリープラグ搭乗をレポートした。</p><h4>詳細</h4><p>オープニングでは高橋洋子が初号機の手のひらで「残酷な天使のテーゼ」を披露し、適性検査やシンクロ率、NERVフォト、NERVカフェ、スタンプラリー、初号機嵐電も紹介された。</p>",
-   "<h4>개요</h4><p>공식 리포터 노로 하루나가 세계 최초 탈 수 있는 초호기와 교토 기지 그랜드 오픈을 체험해 높이 약 15미터 초호기 손바닥과 쇼, 엔트리 플러그 탑승을 리포트했다.</p><h4>상세</h4><p>오프닝에서는 다카하시 요코가 초호기 손바닥에서 '잔혹한 천사의 테제'를 선보였고 적성 검사와 싱크로율, NERV 포토, NERV 카페, 스탬프 랠리, 초호기 란덴도 소개됐다.</p>",
-   "<h4>Resumen</h4><p>Haruna Noro probó la primera Unidad-01 montable y apertura Kyoto Base, palma de 15 m, show y entry plug.</p><h4>Detalles</h4><p>Apertura con Yoko Takahashi cantando en la palma; pruebas, sincronización, NERV Photo, café, rally y tren Randen.</p>",
-   "<h4>Aperçu</h4><p>Haruna Noro a testé la première Unité-01 montable et l'ouverture Kyoto Base, paume 15 m, show et entry plug.</p><h4>Détails</h4><p>Ouverture avec Yoko Takahashi chantant sur la paume ; tests, synchronisation, NERV Photo, café, rallye et train Randen.</p>"
+  "images": [
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8bda152184b80c403d1ef6af6f3ab9dd.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1aa92d557b4a2b773a7ec1b9d813c922.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-140d4d287ace290191baaa3a45538a1d.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-868bde45e331ffd1fe11f8b2e6a94432.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-313870540e53c692cc3ce28a5432a384.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3e87f473c7364bf8b6159c925ddfacd3.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3c556f0cf7bd06e7f536d4ca09cc2b3d.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d2e621aba10c5ad8e3916ff240f9a5c3.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-025f2f3aa067f388715661a98d596ba9.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0c10125b8f0038fc01773803cbb6c771.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1ccbeef851f44ec672497b010e134eac.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b8093e8ef784711d87cc7b0cc4dc3126.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3469607742a78df49fa3558e9df9781.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-413446374c4bac780748c3e1f7a7518c.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b5da4e6ce2c59afb3c46a10250371519.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c6a19391176432d2e0af9a2a217d2839.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f88357771652d81572e525056fa105b6.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-272274c7b5e18968ec8787eadec48b18.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b87ee22255d6f2f70a38a5d37a912b37.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f591111c825834bd65e7720123cc76d9.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3665b63429bff4ae19b46a6324645673.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-ca845de5a286b400d754b7ec8e120152.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5f21bd73f99416daf71a1c35a7b0f670.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-88757bc2de65d989773dcc367f9d4d52.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2ce8becaeb3b2566ac9bfbb0a3be13ec.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14e66df7e4288c6df1746296d00270ef.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a6d867a2664606516d45f07ce8801307.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa25ed7aa51f7ec5287d3fd9e1521405.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1ce633143e411b1cd54608b9c8511073.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c7e887bf6bfb06b1ddb69119a232fce.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2595877ee4ad89a57b2cdad6a654f720.webp",
+      "altKey": "gal31"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-af56d28468bbe714902398c505f43e4c.webp",
+      "altKey": "gal32"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d4d6aa5ad55ebf65a7732e25cb4f71a4.webp",
+      "altKey": "gal33"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e3f855a4e96d986bbf42224c9320c56c.webp",
+      "altKey": "gal34"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-96ed9ace197af2454d5174c3ef364584.webp",
+      "altKey": "gal35"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-40db764ae350e3224565f5232c378fbc.webp",
+      "altKey": "gal36"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-67b853b029dff93bf6ad61add205a3e4.webp",
+      "altKey": "gal37"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac5b19c1435f5589c00afefcc0851f41.webp",
+      "altKey": "gal38"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fc24b875eb2cb2dc26fa16e80ba292dc.webp",
+      "altKey": "gal39"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c1c5d6e54e7ab8992e59269e766e8b6e.webp",
+      "altKey": "gal40"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8926aaff1d9ebe9605169bf567aa88ee.webp",
+      "altKey": "gal41"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-33add4b02fa761ced35fee42b07679a2.webp",
+      "altKey": "gal42"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-00a3087314b40f029c6c8f2d78ca6361.webp",
+      "altKey": "gal43"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3fe5235ab21ccc8114c6df5368b061b6.webp",
+      "altKey": "gal44"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-40125777978a5debf92e10d0f3a09f89.webp",
+      "altKey": "gal45"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2672adb66d30dc6d5265f0114276dfdb.webp",
+      "altKey": "gal46"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d70e1f831327ce5d259bbc0ef88d3a4d.webp",
+      "altKey": "gal47"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a36810e7c556ba083eb6a2d4535f62f6.webp",
+      "altKey": "gal48"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2f0f4f3c69291446d3b6d4647349a14d.webp",
+      "altKey": "gal49"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f602744e20f65cae5214bba68850d0ca.webp",
+      "altKey": "gal50"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d15339f63137b5af3c0ab5aa019b7a37.webp",
+      "altKey": "gal51"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b8faf5e9514e179f3b605b97883ec953.webp",
+      "altKey": "gal52"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a9019800c2a9bed57db67dfd2655c2f.webp",
+      "altKey": "gal53"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bc271a063c20c6b940b1fd6f48047ce0.webp",
+      "altKey": "gal54"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b1f25a87ea58803b67d5538d88aaca18.webp",
+      "altKey": "gal55"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b11bf25ba5576d116298e79aacf28be4.webp",
+      "altKey": "gal56"
+    }
   ],
-  "d": [
-   "官方報告員野呂陽菜體驗全球首次可乘坐的初號機及京都基地盛大開幕活動，報告高約 15 米初號機手掌、表演、插入栓乘坐體驗等。",
-   "官方報告員野呂陽菜體驗全球首次可以乘坐嘅初號機同京都基地盛大開幕活動，報告高約 15 米初號機手掌、表演、插入栓乘坐體驗等。",
-   "官方报告员野吕阳菜体验全球首次可乘坐的初号机及京都基地盛大开幕活动，报告高约 15 米初号机手掌、表演、插入栓乘坐体验等。",
-   "Reporter Haruna Noro experienced the world's first rideable Unit-01 and Kyoto Base opening, reporting the 15m palm, show and entry-plug ride.",
-   "公式レポーター野呂陽菜が世界初乗れる初号機と京都基地グランドオープンを体験し、高さ約15メートル初号機の手のひらやショー、エントリープラグ搭乗をレポートした。",
-   "공식 리포터 노로 하루나가 세계 최초 탈 수 있는 초호기와 교토 기지 그랜드 오픈을 체험해 높이 약 15미터 초호기 손바닥과 쇼, 엔트리 플러그 탑승을 리포트했다.",
-   "Haruna Noro probó la primera Unidad-01 montable y apertura Kyoto Base, palma de 15 m, show y entry plug.",
-   "Haruna Noro a testé la première Unité-01 montable et l'ouverture Kyoto Base, paume 15 m, show et entry plug."
-  ],
-  "p1": [
-   "日期／期間：2020-10-23",
-   "日期／期間：2020-10-23",
-   "日期／期间：2020-10-23",
-   "Date / Period: 2020-10-23",
-   "日付・期間：2020-10-23",
-   "날짜·기간：2020-10-23",
-   "Fecha / periodo: 2020-10-23",
-   "Date / période: 2020-10-23"
-  ]
- }
+  "coverage": {
+    "sourceImages": 57,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-25"
 }

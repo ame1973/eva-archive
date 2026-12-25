@@ -29,7 +29,7 @@
   "coverage": {
     "sourceImages": 7,
     "detailsChecked": true,
-    "imagesOmitted": "TBS Shopping returned HTTP 403 to source_fetch --refresh on 2026-12-25 (batch54 due transient recheck); 7 product images, sizes, materials and preorder deadline/delivery still could not be obtained first-party. Item names/prices verified in batch49 from crawled first-party listing are kept; no second-hand images substituted."
+    "imagesOmitted": "TBS Shopping HTTP 403 again via source_fetch --refresh 2026-12-25; 7 product images, sizes, materials and preorder deadline/delivery still could not be obtained first-party. Item names/prices verified earlier from crawled first-party listing are kept; no second-hand images substituted."
   },
   "i18n": {
     "date": [

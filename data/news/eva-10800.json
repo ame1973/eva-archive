@@ -1,83 +1,205 @@
 {
- "id": "eva-10800",
- "publishedAt": "2020-10-21",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/10800",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-10-21"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士與 Steiff 聯動泰迪熊發售決定，10 月 26 日至 27 日預約抽選 Evangelion x Steiff Teddy Bear Announced, Reservation Lottery 26–27 October エヴァンゲリオンと「シュタイフ」がコラボレーションしたテディベアが発売決定！　10月26日（月）～27日（火）まで予約抽選を受付！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/10800",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 10 月 21 日",
-   "2020 年 10 月 21 日",
-   "2020 年 10 月 21 日",
-   "21 Oct 2020",
-   "2020年10月21日",
-   "2020년 10월 21일",
-   "21 oct 2020",
-   "21 oct. 2020"
+  "id": "eva-10800",
+  "publishedAt": "2020-10-21",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-10-26",
+    "end": "2020-10-27"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/10800",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-10-21"
+    }
   ],
-  "t": [
-   "福音戰士與 Steiff 聯動泰迪熊發售決定，10 月 26 日至 27 日預約抽選",
-   "福音戰士同 Steiff 聯動泰迪熊發售決定，10 月 26 日至 27 日預約抽選",
-   "福音战士与 Steiff 联动泰迪熊发售决定，10 月 26 日至 27 日预约抽选",
-   "Evangelion x Steiff Teddy Bear Announced, Reservation Lottery 26–27 October",
-   "エヴァンゲリオンとシュタイフコラボテディベア発売決定、10月26日～27日予約抽選",
-   "에반게리온과 슈타이프 콜라보 테디베어 발매 결정, 10월 26일~27일 예약 추첨",
-   "Oso Evangelion x Steiff anunciado, sorteo reserva 26–27 octubre",
-   "Ours Evangelion x Steiff annoncé, tirage réservation 26–27 octobre"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "創業 140 周年的 Steiff 與福音戰士聯動，以初號機配色大膽表現人氣型號 Classic Teddy Bear 1909，左腳 NERV 標誌、背部與右腳初號機刺繡。",
-   "創業 140 周年嘅 Steiff 同福音戰士聯動，以初號機配色大膽表現人氣型號 Classic Teddy Bear 1909，左腳 NERV 標誌、背部同右腳初號機刺繡。",
-   "创业 140 周年的 Steiff 与福音战士联动，以初号机配色大胆表现人气型号 Classic Teddy Bear 1909，左脚 NERV 标志、背部与右脚初号机刺绣。",
-   "Steiff at 140 years collaborated on Classic Teddy Bear 1909 in Unit-01 colours, NERV mark on left foot, Unit-01 embroidery on back/right foot.",
-   "創業140周年のシュタイフとコラボし人気モデル「クラシック テディベア 1909」を初号機カラーで表現、左足にネルフマーク、背中と右足に初号機刺繍が入った。",
-   "창업 140주년 슈타이프와 콜라보해 인기 모델 '클래식 테디베어 1909'를 초호기 컬러로 표현, 왼발에 NERV 마크, 등과 오른발에 초호기 자수가 들어갔다.",
-   "Steiff, 140 años, Classic Teddy Bear 1909 colores Unidad-01, marca NERV pie izquierdo, bordado espalda/pie derecho.",
-   "Steiff, 140 ans, Classic Teddy Bear 1909 couleurs Unité-01, marque NERV pied gauche, broderie dos/pied droit."
+  "search": "Steiff シュタイフ Evangelion x Steiff 2020 Classic Teddy Bear 1909 クラシック テディベア 初號機 初号機 NERV 馬海毛 モヘア 予約抽選 EVANGELION STORE TOKYO-01 OSAKA |cat.news",
+  "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-33ebcdca91b7932363dd1cf7e8a07b2f.webp",
+  "link": "https://www.eva-info.jp/10800",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 10 月 21 日",
+      "2020 年 10 月 21 日",
+      "2020 年 10 月 21 日",
+      "21 Oct 2020",
+      "2020年10月21日",
+      "2020년 10월 21일",
+      "21 oct 2020",
+      "21 oct. 2020"
+    ],
+    "t": [
+      "福音戰士與 Steiff 聯動泰迪熊發售決定，10月26日至27日預約抽選",
+      "福音戰士與 Steiff 聯動泰迪熊發售決定，10月26日至27日預約抽選",
+      "福音战士与 Steiff 联动泰迪熊发售决定，10月26日至27日预约抽选",
+      "Evangelion x Steiff Teddy Bear Announced, Reservation Lottery 26–27 October",
+      "エヴァンゲリオンとシュタイフコラボテディベア発売決定、10月26日〜27日予約抽選",
+      "에반게리온과 슈타이프 콜라보 테디베어 발매 결정, 10월 26일~27일 예약 추첨",
+      "Oso Evangelion x Steiff anunciado, sorteo de reserva 26–27 de octubre",
+      "Ours Evangelion x Steiff annoncé, tirage de réservation 26–27 octobre"
+    ],
+    "short": [
+      "創業140周年的 Steiff 與福音戰士聯動，將人氣型號 Classic Teddy Bear 1909 以初號機配色表現，全長25cm馬海毛、日本限定2,015隻、33,000日圓未稅，2020年10月26日（星期一）11:00至27日（星期二）23:59於 EVANGELION STORE 網店及 Steiff 官方網店預約抽選，預計2021年6月起陸續交付。",
+      "創業140周年的 Steiff 與福音戰士聯動，將人氣型號 Classic Teddy Bear 1909 以初號機配色表現，全長25cm馬海毛、日本限定2,015隻、33,000日圓未稅，2020年10月26日（星期一）11:00至27日（星期二）23:59於 EVANGELION STORE 網店及 Steiff 官方網店預約抽選，預計2021年6月起陸續交付。",
+      "创业140周年的 Steiff 与福音战士联动，将人气型号 Classic Teddy Bear 1909 以初号机配色表现，全长25cm马海毛、日本限定2,015只、33,000日圆未税，2020年10月26日（星期一）11:00至27日（星期二）23:59于 EVANGELION STORE 网店及 Steiff 官方网店预约抽选，预计2021年6月起陆续交付。",
+      "Steiff, in its 140th anniversary year, collaborated with Evangelion on its popular Classic Teddy Bear 1909 in Unit-01 colours: 25cm mohair, Japan-limited to 2,015 pieces, ¥33,000 before tax, with a reservation lottery from 11:00 on Monday 26 October to 23:59 on Tuesday 27 October 2020 at the Evangelion Store online shop and Steiff official online shop, delivery planned from June 2021.",
+      "創業140周年のシュタイフとエヴァンゲリオンがコラボレーションし、人気モデル「クラシック テディベア 1909」を初号機カラーで表現した。全長25cmモヘア、日本限定2015体、33,000円（税別）で、2020年10月26日（月）11:00から27日（火）23:59までEVANGELION STOREオンラインとシュタイフ公式オンラインショップで予約抽選が行われ、2021年6月より順次お渡し予定だった。",
+      "창업 140주년 슈타이프와 에반게리온이 콜라보해 인기 모델 '클래식 테디베어 1909'를 초호기 컬러로 표현했다. 전장 25cm 모헤어, 일본 한정 2,015개, 33,000엔(세금 별도)으로 2020년 10월 26일(월) 11:00부터 27일(화) 23:59까지 Evangelion Store 온라인과 슈타이프 공식 온라인 숍에서 예약 추첨이 진행됐고, 2021년 6월부터 순차 인도 예정이었다.",
+      "Steiff, en su 140.º aniversario, colaboró con Evangelion en su popular Classic Teddy Bear 1909 con colores de la Unidad-01: mohair de 25 cm, limitado en Japón a 2.015 piezas, 33.000 yenes sin impuestos, con sorteo de reserva de las 11:00 del lunes 26 a las 23:59 del martes 27 de octubre de 2020 en Evangelion Store en línea y la tienda oficial Steiff, entrega prevista desde junio de 2021.",
+      "Steiff, pour ses 140 ans, a collaboré avec Evangelion sur son populaire Classic Teddy Bear 1909 aux couleurs de l'Unité-01 : mohair de 25 cm, limité au Japon à 2 015 pièces, 33 000 yens hors taxes, tirage de réservation du lundi 26 octobre 2020 à 11h00 au mardi 27 à 23h59 sur Evangelion Store en ligne et la boutique officielle Steiff, livraison prévue dès juin 2021."
+    ],
+    "full": [
+      "<h4>概要</h4><p>創業140周年的 Steiff（シュタイフ）與福音戰士聯動於2020年10月21日（星期三）公布，將人氣型號「Classic Teddy Bear 1909」以初號機配色大膽表現。左腳有 NERV 標誌，背部與右腳有顯示初號機的刺繡，爪與胸牌配橙色。產品名為「EVANGELION x Steiff 2020」，全長25cm，馬海毛，日本限定2,015隻，本體價格33,000日圓未稅，預計2021年6月起陸續交付，原文註明時期可能因各種情況變動。</p><h4>詳情</h4><p>販售以預約抽選進行，店舖為 EVANGELION STORE 網店與 Steiff 官方網店，申請期2020年10月26日（星期一）11:00至10月27日（星期二）23:59；各實體店等是否販售當時未定。首批生產500隻的盒子隨機附特製套袖。EVANGELION STORE TOKYO-01（池袋）與 EVANGELION STORE OSAKA（大阪）展示實物樣本，大阪店預定2020年10月22日（星期四）起展示。</p>",
+      "<h4>概要</h4><p>創業140周年的 Steiff（シュタイフ）與福音戰士聯動於2020年10月21日（星期三）公布，將人氣型號「Classic Teddy Bear 1909」以初號機配色大膽表現。左腳有 NERV 標誌，背部與右腳有顯示初號機的刺繡，爪與胸牌配橙色。產品名為「EVANGELION x Steiff 2020」，全長25cm，馬海毛，日本限定2,015隻，本體價格33,000日圓未稅，預計2021年6月起陸續交付，原文註明時期可能因各種情況變動。</p><h4>詳情</h4><p>販售以預約抽選進行，店舖為 EVANGELION STORE 網店與 Steiff 官方網店，申請期2020年10月26日（星期一）11:00至10月27日（星期二）23:59；各實體店等是否販售當時未定。首批生產500隻的盒子隨機附特製套袖。EVANGELION STORE TOKYO-01（池袋）與 EVANGELION STORE OSAKA（大阪）展示實物樣本，大阪店預定2020年10月22日（星期四）起展示。</p>",
+      "<h4>概要</h4><p>创业140周年的 Steiff（シュタイフ）与福音战士联动于2020年10月21日（星期三）公布，将人气型号“Classic Teddy Bear 1909”以初号机配色大胆表现。左脚有 NERV 标志，背部与右脚有显示初号机的刺绣，爪与胸牌配橙色。产品名为“EVANGELION x Steiff 2020”，全长25cm，马海毛，日本限定2,015只，本体价格33,000日圆未税，预计2021年6月起陆续交付，原文注明时期可能因各种情况变动。</p><h4>详情</h4><p>贩售以预约抽选进行，店舖为 EVANGELION STORE 网店与 Steiff 官方网店，申请期2020年10月26日（星期一）11:00至10月27日（星期二）23:59；各实体店等是否贩售当时未定。首批生产500只的盒子随机附特制套袖。EVANGELION STORE TOKYO-01（池袋）与 EVANGELION STORE OSAKA（大阪）展示实物样本，大阪店预定2020年10月22日（星期四）起展示。</p>",
+      "<h4>Overview</h4><p>Steiff's collaboration with Evangelion, in Steiff's 140th anniversary year, was announced on Wednesday 21 October 2020, boldly rendering the popular Classic Teddy Bear 1909 in Unit-01 colours. The left foot bore the NERV mark, the back and right foot embroidery indicating Unit-01, with orange on the claws and chest tag. Named EVANGELION x Steiff 2020, it was 25cm long, mohair, Japan-limited to 2,015 pieces, priced at ¥33,000 before tax, with delivery planned in sequence from June 2021, subject to change due to circumstances.</p><h4>Details</h4><p>Sales were by reservation lottery at the Evangelion Store online shop and the Steiff official online shop, applications from 11:00 on Monday 26 October to 23:59 on Tuesday 27 October 2020; handling at physical stores was undecided at the time. Boxes for the first production run of 500 randomly included a special sleeve. Actual samples were displayed at Evangelion Store Tokyo-01 in Ikebukuro and Evangelion Store Osaka, the Osaka display planned from Thursday 22 October 2020.</p>",
+      "<h4>概要</h4><p>創業140周年を迎えるシュタイフとエヴァンゲリオンのコラボレーションが2020年10月21日（水）に発表され、人気モデル「クラシック テディベア 1909」が初号機カラーで大胆に表現された。左足にはネルフのマーク、背中と右足には初号機を示す刺繍が入り、爪やチェストタグにはオレンジ色が配された。EVANGELION x Steiff 2020は全長25cm、モヘア、日本限定2015体、本体価格33,000円（消費税別）で、2021年6月より順次お渡し予定とされ、諸般の事情により時期に変動がある場合があると注記された。</p><h4>詳細</h4><p>販売はEVANGELION STOREオンラインとシュタイフ公式オンラインショップで予約抽選が実施され、申し込み期間は2020年10月26日（月）午前11時00分から10月27日（火）午後11時59分までだった。各リアル店舗等での取り扱いは未定とされた。初回生産分500体のボックスには特製スリーブがランダムで付属した。EVANGELION STORE TOKYO-01（池袋）とEVANGELION STORE OSAKA（大阪）では実物サンプルが展示され、大阪ストアでは10月22日（木）からの展示予定だった。</p>",
+      "<h4>개요</h4><p>창업 140주년 슈타이프와 에반게리온의 콜라보가 2020년 10월 21일(수) 발표돼 인기 모델 '클래식 테디베어 1909'가 초호기 컬러로 대담하게 표현됐다. 왼발에는 NERV 마크, 등과 오른발에는 초호기를 나타내는 자수가 들어갔고, 발톱과 체스트 태그에는 주황색이 배치됐다. EVANGELION x Steiff 2020은 전장 25cm, 모헤어, 일본 한정 2,015개, 본체 가격 33,000엔(소비세 별도)으로 2021년 6월부터 순차 인도 예정이었고, 사정에 따라 시기가 변할 수 있다고 적혔다.</p><h4>상세</h4><p>판매는 Evangelion Store 온라인과 슈타이프 공식 온라인 숍에서 예약 추첨으로 진행됐고, 신청 기간은 2020년 10월 26일(월) 11:00부터 10월 27일(화) 23:59까지였다. 각 실매장 취급은 미정이었다. 초회 생산분 500개 박스에는 특제 슬리브가 랜덤으로 포함됐다. Evangelion Store Tokyo-01(이케부쿠로)과 Evangelion Store Osaka에서는 실물 샘플이 전시됐고, 오사카 매장은 10월 22일(목)부터 전시 예정이었다.</p>",
+      "<h4>Resumen</h4><p>La colaboración de Steiff, en su 140.º aniversario, con Evangelion se anunció el miércoles 21 de octubre de 2020, representando con audacia el popular Classic Teddy Bear 1909 en colores de la Unidad-01. El pie izquierdo llevaba la marca NERV, la espalda y el pie derecho bordado de la Unidad-01, con naranja en garras y etiqueta del pecho. EVANGELION x Steiff 2020 medía 25 cm, mohair, limitado en Japón a 2.015 piezas, 33.000 yenes sin impuestos, entrega prevista en secuencia desde junio de 2021, sujeta a cambios.</p><h4>Detalles</h4><p>La venta fue por sorteo de reserva en Evangelion Store en línea y la tienda oficial Steiff, solicitudes de las 11:00 del lunes 26 a las 23:59 del martes 27 de octubre de 2020; la venta en tiendas físicas estaba sin decidir. Las cajas de la primera producción de 500 incluían al azar una funda especial. Muestras reales se exhibieron en Evangelion Store Tokyo-01 en Ikebukuro y Evangelion Store Osaka, esta última desde el jueves 22 de octubre de 2020.</p>",
+      "<h4>Aperçu</h4><p>La collaboration de Steiff, pour ses 140 ans, avec Evangelion a été annoncée le mercredi 21 octobre 2020, rendant hardiment le populaire Classic Teddy Bear 1909 aux couleurs de l'Unité-01. Le pied gauche portait la marque NERV, le dos et le pied droit une broderie Unité-01, avec de l'orange sur griffes et étiquette de poitrine. EVANGELION x Steiff 2020 mesurait 25 cm, mohair, limité au Japon à 2 015 pièces, 33 000 yens hors taxes, livraison prévue en séquence dès juin 2021, susceptible de changer.</p><h4>Détails</h4><p>La vente se faisait par tirage de réservation sur Evangelion Store en ligne et la boutique officielle Steiff, demandes du lundi 26 octobre 2020 à 11h00 au mardi 27 à 23h59 ; la vente en boutiques physiques était indécise. Les boîtes de la première production de 500 incluaient aléatoirement un fourreau spécial. Des échantillons réels étaient exposés à Evangelion Store Tokyo-01 à Ikebukuro et Evangelion Store Osaka, ce dernier dès le jeudi 22 octobre 2020.</p>"
+    ],
+    "d": [
+      "創業140周年的 Steiff 與福音戰士聯動，將人氣型號 Classic Teddy Bear 1909 以初號機配色表現，全長25cm馬海毛、日本限定2,015隻、33,000日圓未稅，2020年10月26日（星期一）11:00至27日（星期二）23:59於 EVANGELION STORE 網店及 Steiff 官方網店預約抽選，預計2021年6月起陸續交付。",
+      "創業140周年的 Steiff 與福音戰士聯動，將人氣型號 Classic Teddy Bear 1909 以初號機配色表現，全長25cm馬海毛、日本限定2,015隻、33,000日圓未稅，2020年10月26日（星期一）11:00至27日（星期二）23:59於 EVANGELION STORE 網店及 Steiff 官方網店預約抽選，預計2021年6月起陸續交付。",
+      "创业140周年的 Steiff 与福音战士联动，将人气型号 Classic Teddy Bear 1909 以初号机配色表现，全长25cm马海毛、日本限定2,015只、33,000日圆未税，2020年10月26日（星期一）11:00至27日（星期二）23:59于 EVANGELION STORE 网店及 Steiff 官方网店预约抽选，预计2021年6月起陆续交付。",
+      "Steiff, in its 140th anniversary year, collaborated with Evangelion on its popular Classic Teddy Bear 1909 in Unit-01 colours: 25cm mohair, Japan-limited to 2,015 pieces, ¥33,000 before tax, with a reservation lottery from 11:00 on Monday 26 October to 23:59 on Tuesday 27 October 2020 at the Evangelion Store online shop and Steiff official online shop, delivery planned from June 2021.",
+      "創業140周年のシュタイフとエヴァンゲリオンがコラボレーションし、人気モデル「クラシック テディベア 1909」を初号機カラーで表現した。全長25cmモヘア、日本限定2015体、33,000円（税別）で、2020年10月26日（月）11:00から27日（火）23:59までEVANGELION STOREオンラインとシュタイフ公式オンラインショップで予約抽選が行われ、2021年6月より順次お渡し予定だった。",
+      "창업 140주년 슈타이프와 에반게리온이 콜라보해 인기 모델 '클래식 테디베어 1909'를 초호기 컬러로 표현했다. 전장 25cm 모헤어, 일본 한정 2,015개, 33,000엔(세금 별도)으로 2020년 10월 26일(월) 11:00부터 27일(화) 23:59까지 Evangelion Store 온라인과 슈타이프 공식 온라인 숍에서 예약 추첨이 진행됐고, 2021년 6월부터 순차 인도 예정이었다.",
+      "Steiff, en su 140.º aniversario, colaboró con Evangelion en su popular Classic Teddy Bear 1909 con colores de la Unidad-01: mohair de 25 cm, limitado en Japón a 2.015 piezas, 33.000 yenes sin impuestos, con sorteo de reserva de las 11:00 del lunes 26 a las 23:59 del martes 27 de octubre de 2020 en Evangelion Store en línea y la tienda oficial Steiff, entrega prevista desde junio de 2021.",
+      "Steiff, pour ses 140 ans, a collaboré avec Evangelion sur son populaire Classic Teddy Bear 1909 aux couleurs de l'Unité-01 : mohair de 25 cm, limité au Japon à 2 015 pièces, 33 000 yens hors taxes, tirage de réservation du lundi 26 octobre 2020 à 11h00 au mardi 27 à 23h59 sur Evangelion Store en ligne et la boutique officielle Steiff, livraison prévue dès juin 2021."
+    ],
+    "p1": [
+      "預約抽選：2020-10-26 11:00–10-27 23:59",
+      "預約抽選：2020-10-26 11:00–10-27 23:59",
+      "预约抽选：2020-10-26 11:00–10-27 23:59",
+      "Reservation lottery: 26 Oct 2020 11:00–27 Oct 23:59",
+      "予約抽選：2020-10-26 11:00〜10-27 23:59",
+      "예약 추첨: 2020-10-26 11:00–10-27 23:59",
+      "Sorteo: 26 oct 2020 11:00–27 oct 23:59",
+      "Tirage : 26 oct. 2020 11h00–27 oct. 23h59"
+    ],
+    "p2": [
+      "價格：33,000日圓未稅，日本限定2,015隻",
+      "價格：33,000日圓未稅，日本限定2,015隻",
+      "价格：33,000日圆未税，日本限定2,015只",
+      "Price: ¥33,000 before tax, Japan-limited 2,015",
+      "価格：33,000円（税別）、日本限定2015体",
+      "가격: 33,000엔(세금 별도), 일본 한정 2,015개",
+      "Precio: 33.000 yenes sin impuestos, 2.015 en Japón",
+      "Prix : 33 000 yens hors taxes, 2 015 au Japon"
+    ],
+    "gal1": [
+      "紫色初號機配色泰迪熊正面（樣本）",
+      "紫色初號機配色泰迪熊正面（樣本）",
+      "紫色初号机配色泰迪熊正面（样本）",
+      "Purple Unit-01 colour teddy bear front (sample)",
+      "紫色初号機カラーテディベア正面（サンプル）",
+      "보라색 초호기 컬러 테디베어 정면(샘플)",
+      "Oso púrpura colores Unidad-01 de frente (muestra)",
+      "Ours violet couleurs Unité-01 de face (échantillon)"
+    ],
+    "gal2": [
+      "泰迪熊斜前方全身（樣本）",
+      "泰迪熊斜前方全身（樣本）",
+      "泰迪熊斜前方全身（样本）",
+      "Teddy bear full body, front angle (sample)",
+      "テディベア斜め前全身（サンプル）",
+      "테디베어 비스듬한 앞 전신(샘플)",
+      "Oso cuerpo entero ángulo frontal (muestra)",
+      "Ours entier angle avant (échantillon)"
+    ],
+    "gal3": [
+      "泰迪熊較遠正面全身（樣本）",
+      "泰迪熊較遠正面全身（樣本）",
+      "泰迪熊较远正面全身（样本）",
+      "Teddy bear full body, farther front view (sample)",
+      "テディベアやや遠い正面全身（サンプル）",
+      "테디베어 조금 먼 정면 전신(샘플)",
+      "Oso cuerpo entero vista frontal lejana (muestra)",
+      "Ours entier vue frontale éloignée (échantillon)"
+    ],
+    "gal4": [
+      "右腳初號機紅色刺繡特寫（樣本）",
+      "右腳初號機紅色刺繡特寫（樣本）",
+      "右脚初号机红色刺绣特写（样本）",
+      "Right-foot Unit-01 red embroidery close-up (sample)",
+      "右足初号機赤刺繍クローズアップ（サンプル）",
+      "오른발 초호기 붉은 자수 클로즈업(샘플)",
+      "Primer plano bordado rojo Unidad-01 pie derecho (muestra)",
+      "Gros plan broderie rouge Unité-01 pied droit (échantillon)"
+    ],
+    "gal5": [
+      "左腳 NERV 標誌刺繡特寫（樣本）",
+      "左腳 NERV 標誌刺繡特寫（樣本）",
+      "左脚 NERV 标志刺绣特写（样本）",
+      "Left-foot NERV mark embroidery close-up (sample)",
+      "左足ネルフマーク刺繍クローズアップ（サンプル）",
+      "왼발 NERV 마크 자수 클로즈업(샘플)",
+      "Primer plano marca NERV pie izquierdo (muestra)",
+      "Gros plan marque NERV pied gauche (échantillon)"
+    ],
+    "gal6": [
+      "泰迪熊背面01刺繡（樣本）",
+      "泰迪熊背面01刺繡（樣本）",
+      "泰迪熊背面01刺绣（样本）",
+      "Teddy bear back with 01 embroidery (sample)",
+      "01刺繍のあるテディベア背面（サンプル）",
+      "01 자수가 있는 테디베어 뒷면(샘플)",
+      "Espalda del oso con bordado 01 (muestra)",
+      "Dos de l'ours avec broderie 01 (échantillon)"
+    ],
+    "gal7": [
+      "泰迪熊側面手臂與腳部刺繡（樣本）",
+      "泰迪熊側面手臂與腳部刺繡（樣本）",
+      "泰迪熊侧面手臂与脚部刺绣（样本）",
+      "Teddy bear side arm and foot embroidery (sample)",
+      "テディベア側面の腕と足の刺繍（サンプル）",
+      "테디베어 측면 팔과 발 자수(샘플)",
+      "Brazo lateral y bordado del pie del oso (muestra)",
+      "Bras latéral et broderie du pied de l'ours (échantillon)"
+    ]
+  },
+  "related": [
+    "collab:t383"
   ],
-  "full": [
-   "<h4>概要</h4><p>創業 140 周年的 Steiff 與福音戰士聯動，以初號機配色大膽表現人氣型號 Classic Teddy Bear 1909，左腳 NERV 標誌、背部與右腳初號機刺繡。</p><h4>詳情</h4><p>全長 25cm 馬海毛，日本限定 2015 隻，33,000 日圓未稅，預計 2021 年 6 月起陸續交付；EVANGELION STORE 網店及 Steiff 官方網店 2020 年 10 月 26 日 11:00 至 27 日 23:59 預約抽選。</p>",
-   "<h4>概要</h4><p>創業 140 周年嘅 Steiff 同福音戰士聯動，以初號機配色大膽表現人氣型號 Classic Teddy Bear 1909，左腳 NERV 標誌、背部同右腳初號機刺繡。</p><h4>詳情</h4><p>全長 25cm 馬海毛，日本限定 2015 隻，33,000 日圓未稅，預計 2021 年 6 月起陸續交付；EVANGELION STORE 網店同 Steiff 官方網店 2020 年 10 月 26 日 11:00 至 27 日 23:59 預約抽選。</p>",
-   "<h4>概要</h4><p>创业 140 周年的 Steiff 与福音战士联动，以初号机配色大胆表现人气型号 Classic Teddy Bear 1909，左脚 NERV 标志、背部与右脚初号机刺绣。</p><h4>详情</h4><p>全长 25cm 马海毛，日本限定 2015 只，33,000 日圆未税，预计 2021 年 6 月起陆续交付；EVANGELION STORE 网店及 Steiff 官方网店 2020 年 10 月 26 日 11:00 至 27 日 23:59 预约抽选。</p>",
-   "<h4>Overview</h4><p>Steiff at 140 years collaborated on Classic Teddy Bear 1909 in Unit-01 colours, NERV mark on left foot, Unit-01 embroidery on back/right foot.</p><h4>Details</h4><p>25cm mohair, Japan limited 2015 pieces, 33,000 yen before tax, delivery from June 2021; lottery 26 October 11:00–27 October 23:59 at Evangelion Store/Steiff online.</p>",
-   "<h4>概要</h4><p>創業140周年のシュタイフとコラボし人気モデル「クラシック テディベア 1909」を初号機カラーで表現、左足にネルフマーク、背中と右足に初号機刺繍が入った。</p><h4>詳細</h4><p>全長25cmモヘア、日本限定2015体、33,000円税別で2021年6月より順次お渡し予定、EVANGELION STOREオンラインとシュタイフ公式で2020年10月26日11:00～27日23:59予約抽選だった。</p>",
-   "<h4>개요</h4><p>창업 140주년 슈타이프와 콜라보해 인기 모델 '클래식 테디베어 1909'를 초호기 컬러로 표현, 왼발에 NERV 마크, 등과 오른발에 초호기 자수가 들어갔다.</p><h4>상세</h4><p>전장 25cm 모헤어, 일본 한정 2015체, 33,000엔 세금 별도로 2021년 6월부터 순차 전달 예정, EVANGELION STORE 온라인과 슈타이프 공식에서 2020년 10월 26일 11:00~27일 23:59 예약 추첨이었다.</p>",
-   "<h4>Resumen</h4><p>Steiff, 140 años, Classic Teddy Bear 1909 colores Unidad-01, marca NERV pie izquierdo, bordado espalda/pie derecho.</p><h4>Detalles</h4><p>25 cm mohair, limitado Japón 2015 piezas, 33.000 yenes sin impuestos, entrega desde junio 2021; sorteo 26 octubre 11:00–27 octubre 23:59 online.</p>",
-   "<h4>Aperçu</h4><p>Steiff, 140 ans, Classic Teddy Bear 1909 couleurs Unité-01, marque NERV pied gauche, broderie dos/pied droit.</p><h4>Détails</h4><p>25 cm mohair, limité Japon 2015 pièces, 33 000 yens HT, livraison dès juin 2021 ; tirage 26 octobre 11h00–27 octobre 23h59 en ligne.</p>"
+  "images": [
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3cce11501175c025ea91ef569cc7b033.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e45ad34fbf276e656429bf283e89a2f4.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d5afac89a209863761cc2fd180dff611.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-016bb28992b8892dd07845697e9c0a13.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d177b55db524ac374c0d66fcbd2ac9ce.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-47a99d81c3925955361281c6ea253322.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ad4a885ac4c38991376ffe16a6c01357.webp",
+      "altKey": "gal7"
+    }
   ],
-  "d": [
-   "創業 140 周年的 Steiff 與福音戰士聯動，以初號機配色大膽表現人氣型號 Classic Teddy Bear 1909，左腳 NERV 標誌、背部與右腳初號機刺繡。",
-   "創業 140 周年嘅 Steiff 同福音戰士聯動，以初號機配色大膽表現人氣型號 Classic Teddy Bear 1909，左腳 NERV 標誌、背部同右腳初號機刺繡。",
-   "创业 140 周年的 Steiff 与福音战士联动，以初号机配色大胆表现人气型号 Classic Teddy Bear 1909，左脚 NERV 标志、背部与右脚初号机刺绣。",
-   "Steiff at 140 years collaborated on Classic Teddy Bear 1909 in Unit-01 colours, NERV mark on left foot, Unit-01 embroidery on back/right foot.",
-   "創業140周年のシュタイフとコラボし人気モデル「クラシック テディベア 1909」を初号機カラーで表現、左足にネルフマーク、背中と右足に初号機刺繍が入った。",
-   "창업 140주년 슈타이프와 콜라보해 인기 모델 '클래식 테디베어 1909'를 초호기 컬러로 표현, 왼발에 NERV 마크, 등과 오른발에 초호기 자수가 들어갔다.",
-   "Steiff, 140 años, Classic Teddy Bear 1909 colores Unidad-01, marca NERV pie izquierdo, bordado espalda/pie derecho.",
-   "Steiff, 140 ans, Classic Teddy Bear 1909 couleurs Unité-01, marque NERV pied gauche, broderie dos/pied droit."
-  ],
-  "p1": [
-   "日期／期間：2020-10-21",
-   "日期／期間：2020-10-21",
-   "日期／期间：2020-10-21",
-   "Date / Period: 2020-10-21",
-   "日付・期間：2020-10-21",
-   "날짜·기간：2020-10-21",
-   "Fecha / periodo: 2020-10-21",
-   "Date / période: 2020-10-21"
-  ]
- }
+  "coverage": {
+    "sourceImages": 8,
+    "detailsChecked": true,
+    "imagesOmitted": "Body image 2020_0727_steiff-34-1.jpg is byte-identical to 2020_0727_steiff-34.jpg (same MD5); counted once, 9 body files = 8 distinct."
+  },
+  "updatedAt": "2026-12-25"
 }
