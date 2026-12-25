@@ -1,91 +1,933 @@
 {
- "id": "s10",
- "category": "products",
- "order": 114,
- "regions": [
-  "jp"
- ],
- "search": "EVA 影響 造幣局 25周年 硬幣 Japan Mint |cat.impact",
- "searchIdx": 769,
- "unconfirmed": false,
- "titleFallback": "日本造幣局 25 周年 EVA 硬幣套裝（2020）",
- "images": [
-  {
-   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6cf45ae8cfd323fd082a268c3cd2be6c.webp",
-   "alt": "日本造幣局 EVA 2020 精製硬幣套裝",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://www.walkerplus.com/article/1006245/",
-   "label": "www.walkerplus.com",
-   "publishedAt": null
+  "id": "s10",
+  "category": "products",
+  "order": 114,
+  "regions": [
+    "jp"
+  ],
+  "search": "EVA 影響 造幣局 25周年 硬幣 Japan Mint プルーフ貨幣セット さいたま支局 野呂陽菜 銀メダル 2020-09-11|cat.impact|cat.collab",
+  "searchIdx": 769,
+  "unconfirmed": true,
+  "titleFallback": "日本造幣局 25 周年 EVA 硬幣套裝（2020）",
+  "images": [
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6cf45ae8cfd323fd082a268c3cd2be6c.webp",
+      "alt": "日本造幣局 EVA 2020 精製硬幣套裝",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c7994e15d06c3234eb884769682a0063.webp",
+      "alt": "報告主視覺：野呂陽菜與精鑄貨幣套裝",
+      "altKey": "gal1",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5edb85b390490f9a40c661eb2e57d46c.webp",
+      "alt": "兩款貨幣套裝宣傳圖",
+      "altKey": "gal2",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63ae12f97134bfc8979e59645876608a.webp",
+      "alt": "工場內與野呂陽菜",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-690878c90dc7adeac57e70b93fdb1a8e.webp",
+      "alt": "精鑄套裝皮盒正面與背面",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0451545fd2835afb5025c5e43e88e809.webp",
+      "alt": "貨幣套裝屏風盒正面與背面",
+      "altKey": "gal5",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9c8ba1581e56baf711554359faf8da7b.webp",
+      "alt": "造幣埼玉博物館入口招牌與野呂陽菜",
+      "altKey": "gal6",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5fc59a126bff693e0e3c6ec41d97f99c.webp",
+      "alt": "造幣局埼玉支局建築與野呂陽菜",
+      "altKey": "gal7",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6d78af27f941dbb36c67af54c02f3d73.webp",
+      "alt": "工場見學歡迎牌與野呂陽菜",
+      "altKey": "gal8",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a6570847bfec636e96554cf4dda13f1a.webp",
+      "alt": "工場攝影禁止告示",
+      "altKey": "gal9",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-73214f3aa327f9f1a9cb27894b4466a7.webp",
+      "alt": "精鑄貨幣製造說明牆",
+      "altKey": "gal10",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c738debbe574dfd42af0104490a3426.webp",
+      "alt": "野呂陽菜觀看工場影片",
+      "altKey": "gal11",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3dd0c4f58638f8678ee1ade5e7f924cd.webp",
+      "alt": "野呂陽菜指著貨幣製造影片",
+      "altKey": "gal12",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-12a1deb40029f2d34e75c089748430eb.webp",
+      "alt": "托盤上的貨幣",
+      "altKey": "gal13",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d9757a73903bd3cbfd2c98020612dc42.webp",
+      "alt": "托盤上的精鑄貨幣",
+      "altKey": "gal14",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d5cdd223f3ec42ad6bdd4322ed444bde.webp",
+      "alt": "野呂陽菜在工場見學通路",
+      "altKey": "gal15",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fb4bf2ddae59ab7670f10103c1f8ce86.webp",
+      "alt": "綠色模具與透明圓盤",
+      "altKey": "gal16",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3e7579a0597915040e331de5010047cf.webp",
+      "alt": "未印刷銀章托盤",
+      "altKey": "gal17",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-91eb4bb0ad877863a6b3ec5b5690480c.webp",
+      "alt": "穿工作服職員與野呂陽菜",
+      "altKey": "gal18",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8f8aa06b05df0ad3a73e7136bfbd42c7.webp",
+      "alt": "野呂陽菜穿工作服在儲物櫃前",
+      "altKey": "gal19",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-11e2c56c57ab9344b2be2ae6ab99a50f.webp",
+      "alt": "野呂陽菜在除塵室",
+      "altKey": "gal20",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6116b55a5def2ee69f3c12af3a0baf68.webp",
+      "alt": "工場生產線",
+      "altKey": "gal21",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4e4e11b8e3b0aec25bacacc44e6306ae.webp",
+      "alt": "職員操作壓印機械",
+      "altKey": "gal22",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b9b26912d566c4e036746b9e04c184da.webp",
+      "alt": "初號機彩色印刷順序樣本",
+      "altKey": "gal23",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0217d42111874d07ca4f7ca9f962a60b.webp",
+      "alt": "NERV標誌彩色印刷階段樣本",
+      "altKey": "gal24",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-71b84dabace66383536107f54b9e3c69.webp",
+      "alt": "職員操作印刷機械",
+      "altKey": "gal25",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4bad810a2f82304c79185aeb9c5fe34c.webp",
+      "alt": "已印刷初號機銀章托盤",
+      "altKey": "gal26",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dd4ef855b49ddc33186cc86d3def2bd6.webp",
+      "alt": "野呂陽菜在高溫注意機械旁",
+      "altKey": "gal27",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-615bd21b945cfa55401c66232ef2a168.webp",
+      "alt": "NERV標誌設計稿",
+      "altKey": "gal28",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6ae998f4d6710eef8813dda5c83e838b.webp",
+      "alt": "已印刷NERV銀章托盤",
+      "altKey": "gal29",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0c86c606c08b214a4dac6336fd1ada92.webp",
+      "alt": "職員檢查貨幣套裝",
+      "altKey": "gal30",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-55493e6c9215ef544c73191ce963eef3.webp",
+      "alt": "工場機械全景",
+      "altKey": "gal31",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c36c3062f402f715a565b99fc33540ef.webp",
+      "alt": "職員將套裝裝盒",
+      "altKey": "gal32",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1edbb5900e2973ca5c20a342129f4ec9.webp",
+      "alt": "精鑄套裝展示盒特寫",
+      "altKey": "gal33",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-341c7397cff636630df5e3f53efa68ba.webp",
+      "alt": "野呂陽菜手持精鑄套裝",
+      "altKey": "gal34",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e7e7546f3bc61978ce24014bfc23d59f.webp",
+      "alt": "野呂陽菜手持兩款套裝",
+      "altKey": "gal35",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-adbf7c3e4710000b3b42a822398b5db5.webp",
+      "alt": "貨幣套裝打開狀態",
+      "altKey": "gal36",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ebd42dec34faaf7ed6bd4877ea8a8c51.webp",
+      "alt": "野呂陽菜展示屏風盒",
+      "altKey": "gal37",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a7d1fc92a4461f61b8b04d30dce433fb.webp",
+      "alt": "真嗣與麗丹銅章正背面",
+      "altKey": "gal38",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9383d7020ee178ef87e86c3f633c8dd7.webp",
+      "alt": "野呂陽菜閱讀套裝小冊子",
+      "altKey": "gal39",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2648d44efbbfa361e3b899a458a45533.webp",
+      "alt": "野呂陽菜手持兩本小冊子",
+      "altKey": "gal40",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-548d63aebc568e475be1a71c9a9c7518.webp",
+      "alt": "博物館展示室入口",
+      "altKey": "gal41",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-04ff86cddb57a0de22d89ecccab5cca9.webp",
+      "alt": "博物館日本貨幣歷史牆",
+      "altKey": "gal42",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-849e82beb8b353d0a71265cebdcf29bf.webp",
+      "alt": "博物館展櫃與野呂陽菜",
+      "altKey": "gal43",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b3ae4a871ecdd307d00e49d6e3d0fa2e.webp",
+      "alt": "博物館勳章展櫃",
+      "altKey": "gal44",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-49e1508fc823f9055e3f8051958459d1.webp",
+      "alt": "博物館貨幣套裝牆",
+      "altKey": "gal45",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0b46819634de4d15708ea56cee26a755.webp",
+      "alt": "大型硬幣浮雕牆與野呂陽菜",
+      "altKey": "gal46",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5889ae924bcd2e1502ac3f97688385b8.webp",
+      "alt": "野呂陽菜在博物館賣店",
+      "altKey": "gal47",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2bef60e1abcfe73dffb693d7c7894552.webp",
+      "alt": "造幣局埼玉支局紀念牌與野呂陽菜",
+      "altKey": "gal48",
+      "strip": 1,
+      "stage": "2020-09-11"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b76fc0df5b4f7f7975eca7d507db9e69.webp",
+      "alt": "工場內野呂陽菜與職員",
+      "altKey": "gal49",
+      "strip": 1,
+      "stage": "2020-09-11"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/10388",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-09-11"
+    },
+    {
+      "href": "https://www.mint.go.jp/coin/data/data_proof_set_index.html",
+      "label": "造幣局（日本）",
+      "publishedAt": null
+    }
+  ],
+  "i18n": {
+    "t": [
+      "日本造幣局 25 周年 EVA 硬幣套裝（2020）",
+      "日本造幣局 25 周年 EVA 硬幣套裝（2020）",
+      "日本造币局 25 周年 EVA 硬币套装（2020）",
+      "Japan Mint 25th-anniversary Evangelion coin sets (2020)",
+      "造幣局 エヴァンゲリオン25周年貨幣セット（2020）",
+      "일본 조폐국 25주년 에반게리온 화폐 세트 (2020)",
+      "Sets de monedas del 25.º aniversario de Evangelion de la Casa de la Moneda de Japón (2020)",
+      "Coffrets de pièces du 25e anniversaire d'Evangelion par la Monnaie du Japon (2020)"
+    ],
+    "o": [
+      "日本造幣局",
+      "日本造幣局",
+      "日本造币局",
+      "Japan Mint",
+      "造幣局",
+      "일본 조폐국",
+      "Casa de la Moneda de Japón",
+      "Monnaie du Japon"
+    ],
+    "s": [
+      "日本造幣局2020年為EVA 25周年推出精製套裝2萬套與通常套裝5萬套，各含六種流通面額硬幣及特別獎章。",
+      "日本造幣局2020年為EVA 25周年推出精製套裝2萬套與通常套裝5萬套，各含六種流通面額硬幣及特別獎章。",
+      "日本造币局2020年为EVA 25周年推出精制套装2万套与通常套装5万套，各含六种流通面额硬币及特别奖章。",
+      "Japan Mint marked EVA's 25th anniversary in 2020 with 20,000 proof sets and 50,000 regular sets, each with six circulating denominations and a medal.",
+      "造幣局は2020年、EVA25周年としてプルーフ2万セットと通常5万セットを出し、各6種の流通貨幣と特別メダルを収めた。",
+      "일본 조폐국은 2020년 EVA 25주년으로 프루프 2만 세트와 통상 5만 세트를 내고 각 유통화폐 6종과 특별 메달을 담았다.",
+      "Japan Mint celebró el 25.º aniversario de EVA en 2020 con 20.000 sets proof y 50.000 regulares, seis denominaciones y medalla.",
+      "Japan Mint a marqué les 25 ans d'EVA en 2020 avec 20 000 coffrets proof et 50 000 réguliers, six dénominations et une médaille."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>日本造幣局為紀念電視動畫《新世紀福音戰士》放送開始 25 年，2020 年數量限定推出「福音戰士 2020 精鑄貨幣套裝」與「福音戰士 2020 貨幣套裝」兩款，申込受付至 2020 年 9 月 17 日（星期四），經造幣局網店或郵便明信片申込（郵戳有效），其後交付。</p><h4>內容與展開</h4><p>精鑄套裝限 20,000 套，13,700 日圓（含稅及運費），收納令和 2 年銘 500 日圓至 1 日圓共 6 種精鑄貨幣，及正面初號機、背面 NERV 標誌的銀章；銀章彩色印刷逐色疊加目視確認，背面施彩虹發色加工，角度不同呈現不同發色、浮現彩虹蘋果圖案，貨幣與銀章置於角色設計台紙、收納於初號機配色特製皮盒，可展示並與背面緊急標誌設計互換。通常套裝限 50,000 套，2,500 日圓，收納令和 2 年銘未使用 500 日圓至 1 日圓共 6 種，及正面真嗣、背面麗的丹銅製章，附介紹主要角色與劇中場面的屏風型特製盒；超額申込時以抽籤分配。精鑄貨幣經桶狀機械研磨 1 至 2 小時、防鏽與鏡面仕上げ，壓印 2 次以上、每次目視檢查並擦拭金型逐枚製造；通常貨幣每分鐘製造 750 枚。</p><h4>2020-09-11｜EVA INFO 官方報告採訪造幣局埼玉支局</h4><p>官方報告員野呂陽菜 2020 年 9 月 11 日（星期五）採訪正在製造精鑄套裝的造幣局埼玉支局（全 3 頁報告，49 圖）。造幣局全國 3 處：大阪市本局、廣島市及埼玉市支局；埼玉支局製造硬幣、勳章、金属工藝品並打刻 Hallmark，亦製造精鑄貨幣，可由埼玉新都心站步行前往，設免費工場見學通路，工場內一般禁止攝影、本次獲特別許可。併設造幣埼玉博物館與工場見學均免費入場，展示日本貨幣歷史、製造過程、珍貴獎章及歷年貨幣套裝，設拍照點及僅該處售賣紀念品的賣店，人氣商品為造幣煎餅。階段記錄見<a href=\"/news/eva-info-official-report-evangelion-2020-proof-coin-set-and-2020-coin-set/\">2020 年 9 月 11 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>日本造幣局為紀念電視動畫《新世紀福音戰士》放送開始 25 年，2020 年數量限定推出「福音戰士 2020 精鑄貨幣套裝」與「福音戰士 2020 貨幣套裝」兩款，申込受付至 2020 年 9 月 17 日（星期四），經造幣局網店或郵便明信片申込（郵戳有效），其後交付。</p><h4>內容與展開</h4><p>精鑄套裝限 20,000 套，13,700 日圓（含稅及運費），收納令和 2 年銘 500 日圓至 1 日圓共 6 種精鑄貨幣，及正面初號機、背面 NERV 標誌的銀章；銀章彩色印刷逐色疊加目視確認，背面施彩虹發色加工，角度不同呈現不同發色、浮現彩虹蘋果圖案，貨幣與銀章置於角色設計台紙、收納於初號機配色特製皮盒，可展示並與背面緊急標誌設計互換。通常套裝限 50,000 套，2,500 日圓，收納令和 2 年銘未使用 500 日圓至 1 日圓共 6 種，及正面真嗣、背面麗的丹銅製章，附介紹主要角色與劇中場面的屏風型特製盒；超額申込時以抽籤分配。精鑄貨幣經桶狀機械研磨 1 至 2 小時、防鏽與鏡面仕上げ，壓印 2 次以上、每次目視檢查並擦拭金型逐枚製造；通常貨幣每分鐘製造 750 枚。</p><h4>2020-09-11｜EVA INFO 官方報告採訪造幣局埼玉支局</h4><p>官方報告員野呂陽菜 2020 年 9 月 11 日（星期五）採訪正在製造精鑄套裝的造幣局埼玉支局（全 3 頁報告，49 圖）。造幣局全國 3 處：大阪市本局、廣島市及埼玉市支局；埼玉支局製造硬幣、勳章、金属工藝品並打刻 Hallmark，亦製造精鑄貨幣，可由埼玉新都心站步行前往，設免費工場見學通路，工場內一般禁止攝影、本次獲特別許可。併設造幣埼玉博物館與工場見學均免費入場，展示日本貨幣歷史、製造過程、珍貴獎章及歷年貨幣套裝，設拍照點及僅該處售賣紀念品的賣店，人氣商品為造幣煎餅。階段記錄見<a href=\"/news/eva-info-official-report-evangelion-2020-proof-coin-set-and-2020-coin-set/\">2020 年 9 月 11 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>日本造币局为纪念电视动画《新世纪福音战士》放送开始 25 年，2020 年数量限定推出「福音战士 2020 精铸货币套装」与「福音战士 2020 货币套装」两款，申込受付至 2020 年 9 月 17 日（星期四），经造币局网店或邮便明信片申込（邮戳有效），其后交付。</p><h4>内容与展开</h4><p>精铸套装限 20,000 套，13,700 日元（含税及运费），收纳令和 2 年铭 500 日元至 1 日元共 6 种精铸货币，及正面初号机、背面 NERV 标志的银章；银章彩色印刷逐色叠加目视确认，背面施彩虹发色加工，角度不同呈现不同发色、浮现彩虹苹果图案，货币与银章置于角色设计台纸、收纳于初号机配色特制皮盒，可展示并与背面紧急标志设计互换。通常套装限 50,000 套，2,500 日元，收纳令和 2 年铭未使用 500 日元至 1 日元共 6 种，及正面真嗣、背面丽的丹铜制章，附介绍主要角色与剧中场面的屏风型特制盒；超额申込时以抽签分配。精铸货币经桶状机械研磨 1 至 2 小时、防锈与镜面仕上げ，压印 2 次以上、每次目视检查并擦拭金型逐枚制造；通常货币每分钟制造 750 枚。</p><h4>2020-09-11｜EVA INFO 官方报告采访造币局埼玉支局</h4><p>官方报告员野吕阳菜 2020 年 9 月 11 日（星期五）采访正在制造精铸套装的造币局埼玉支局（全 3 页报告，49 图）。造币局全国 3 处：大阪市本局、广岛市及埼玉市支局；埼玉支局制造硬币、勋章、金属工艺品并打刻 Hallmark，亦制造精铸货币，可由埼玉新都心站步行前往，设免费工场见学通路，工场内一般禁止摄影、本次获特别许可。并设造币埼玉博物馆与工场见学均免费入场，展示日本货币历史、制造过程、珍贵奖章及历年货币套装，设拍照点及仅该处售卖纪念品的卖店，人气商品为造币煎饼。阶段记录见<a href=\"/news/eva-info-official-report-evangelion-2020-proof-coin-set-and-2020-coin-set/\">2020 年 9 月 11 日记录</a>。</p>",
+      "<h4>Collaboration overview</h4><p>To mark 25 years since the Neon Genesis Evangelion TV anime began, the Japan Mint released two limited sets in 2020, the Evangelion 2020 Proof Coin Set and the Evangelion 2020 Coin Set, with applications accepted until Thursday 17 September 2020 via the Mint online shop or postal card (postmark valid), for later delivery.</p><h4>Contents</h4><p>The proof set was limited to 20,000 at 13,700 yen including tax and postage, holding six Reiwa 2 proof coins from 500 to 1 yen and a silver medal with Unit-01 on the front and the NERV mark on the back; the medal’s colour printing was layered colour by colour with visual checks, its back rainbow-coloured to change by angle and reveal a rainbow apple, and coins and medal sat on character-designed card in a Unit-01-colour leather case, displayable and reversible to the emergency mark. The regular set was limited to 50,000 at 2,500 yen, holding six unused Reiwa 2 coins from 500 to 1 yen and a tombac medal with Shinji on the front and Rei on the back, in a folding-screen case introducing main characters and scenes; oversubscription was decided by lottery. Proof coins were barrel-polished for one to two hours, rust-proofed and mirror-finished, struck two or more times with visual inspection and die-wiping piece by piece, while regular coins were made at 750 per minute.</p><h4>2020-09-11 | EVA INFO official report visits Japan Mint Saitama Branch</h4><p>Official reporter Haruna Noro visited the Japan Mint Saitama Branch then making the proof set on Friday 11 September 2020 (three-page report, 49 images). The Mint has three sites, Osaka head office and Hiroshima and Saitama branches; Saitama makes coins, decorations and metal crafts, stamps hallmarks and makes proof coins, is walkable from Saitama-Shintoshin Station, and has a free factory viewing corridor, photography inside normally prohibited and specially permitted here. The attached Mint Museum Saitama and factory viewing were free, showing Japanese coin history, production, valuable medals and past coin sets, with a photo spot and a shop selling exclusive souvenirs, its popular item Mint senbei. See the <a href=\"/news/eva-info-official-report-evangelion-2020-proof-coin-set-and-2020-coin-set/\">11 September 2020 record</a>.</p>",
+      "<h4>コラボ概要</h4><p>造幣局はテレビアニメ『新世紀エヴァンゲリオン』放送開始25年を記念し、2020年に数量限定で「エヴァンゲリオン2020プルーフ貨幣セット」と「エヴァンゲリオン2020貨幣セット」の2種を出し、申込は2020年9月17日（木）まで造幣局オンラインショップまたは郵便はがき（消印有効）で受け付け、その後交付された。</p><h4>内容と展開</h4><p>プルーフセットは20,000セット限定、税・送料込13,700円で、令和2年銘500円から1円までのプルーフ貨幣6種と、正面初号機・背面NERVマークの銀メダルを収めた。銀メダルのカラー印刷は色ごとに重ねて目視確認し、背面は角度で発色が変わり虹色のリンゴが浮かぶレインボー発色加工。貨幣とメダルはキャラクターデザイン台紙に置かれ、初号機カラーの特製皮ケースに収納、展示や背面の緊急マークとの入れ替えができた。通常セットは50,000セット限定2,500円で、令和2年銘未使用500円から1円までの6種と正面シンジ・背面レイの丹銅製章、主要キャラクターと場面を紹介する屏風型特製ケース付き。申込多数の場合は抽選。プルーフ貨幣は桶状機械で1〜2時間研磨、防錆・鏡面仕上げ、2回以上圧印し毎回目視確認と金型拭き取りをしながら1枚ずつ製造され、通常貨幣は毎分750枚製造された。</p><h4>2020-09-11｜EVA INFO公式レポート、造幣局さいたま支局取材</h4><p>公式レポーター野呂陽菜が2020年9月11日（金）、プルーフセット製造中の造幣局さいたま支局を取材した（全3ページ、49画像）。造幣局は大阪市本局、広島市・さいたま市支局の全国3か所。さいたま支局は硬貨、勲章、金属工芸品を製造しホールマークを打刻、プルーフ貨幣も製造。さいたま新都心駅から徒歩圏内で無料の工場見学通路があり、工場内は通常撮影禁止で今回は特別許可。併設の造幣さいたま博物館と工場見学は無料で、日本貨幣の歴史、製造過程、貴重な勲章、歴年貨幣セットを展示、フォトスポットと同所限定記念品の売店があり、人気商品は造幣せんべいだった。段階記録は<a href=\"/news/eva-info-official-report-evangelion-2020-proof-coin-set-and-2020-coin-set/\">2020年9月11日記録</a>。</p>",
+      "<h4>콜라보 개요</h4><p>일본 조폐국은 TV 애니메이션 《신세기 에반게리온》 방송 시작 25년을 기념해 2020년 수량 한정으로 「에반게리온 2020 프루프 화폐 세트」와 「에반게리온 2020 화폐 세트」 2종을 냈고, 신청은 2020년 9월 17일(목)까지 조폐국 온라인 숍 또는 우편 엽서(소인 유효)로 받아 이후 인도됐다.</p><h4>내용과 전개</h4><p>프루프 세트는 20,000세트 한정, 세금·배송료 포함 13,700엔으로 레이와 2년명 500엔부터 1엔까지 프루프 화폐 6종과 앞면 초호기·뒷면 NERV 마크 은메달을 담았다. 은메달 컬러 인쇄는 색마다 겹쳐 육안 확인했고, 뒷면은 각도에 따라 발색이 바뀌며 무지개 사과가 떠오르는 레인보우 발색 가공이었다. 화폐와 메달은 캐릭터 디자인 대지에 놓여 초호기 색상 특제 가죽 케이스에 수납, 전시와 뒷면 긴급 마크 교체가 가능했다. 통상 세트는 50,000세트 한정 2,500엔으로 레이와 2년명 미사용 500엔부터 1엔까지 6종과 앞면 신지·뒷면 레이 단동제 장, 주요 캐릭터와 장면을 소개하는 병풍형 특제 케이스 포함. 신청 초과 시 추첨. 프루프 화폐는 통형 기계로 1~2시간 연마, 방청·경면 마감, 2회 이상 압인하며 매회 육안 확인과 금형 닦기를 거쳐 한 장씩 제조됐고, 통상 화폐는 분당 750장 제조됐다.</p><h4>2020-09-11 | EVA INFO 공식 리포트, 조폐국 사이타마 지국 취재</h4><p>공식 리포터 노로 하루나가 2020년 9월 11일(금) 프루프 세트 제조 중인 조폐국 사이타마 지국을 취재했다(전 3페이지, 49장). 조폐국은 오사카시 본국, 히로시마시·사이타마시 지국 등 전국 3곳. 사이타마 지국은 동전, 훈장, 금속 공예품을 제조하고 홀마크를 찍으며 프루프 화폐도 제조한다. 사이타마신토신역에서 도보 가능하고 무료 공장 견학 통로가 있으며, 공장 내부는 평소 촬영 금지로 이번에 특별 허가받았다. 병설 조폐 사이타마 박물관과 공장 견학은 무료로 일본 화폐 역사, 제조 과정, 귀중한 훈장, 역대 화폐 세트를 전시했고 포토 스폿과 그곳에서만 파는 기념품 매점이 있었으며 인기 상품은 조폐 센베이였다. 단계 기록은 <a href=\"/news/eva-info-official-report-evangelion-2020-proof-coin-set-and-2020-coin-set/\">2020년 9월 11일 기록</a>.</p>",
+      "<h4>Resumen de la colaboración</h4><p>Para marcar 25 años desde el inicio del anime televisivo Neon Genesis Evangelion, la Casa de la Moneda de Japón lanzó en 2020 dos sets limitados, el set proof Evangelion 2020 y el set de monedas Evangelion 2020, con solicitudes hasta el jueves 17 de septiembre de 2020 en su tienda en línea o por tarjeta postal (matasellos válido), para entrega posterior.</p><h4>Contenido</h4><p>El set proof fue limitado a 20.000 por 13.700 yenes con impuestos y envío, con seis monedas proof Reiwa 2 de 500 a 1 yen y una medalla de plata con la Unidad-01 delante y la marca NERV detrás; la impresión en color se superpuso color a color con controles visuales, el reverso con coloración arcoíris que cambia según el ángulo y revela una manzana arcoíris, y monedas y medalla iban sobre cartón con personajes en estuche de cuero color Unidad-01, exposable y reversible a la marca de emergencia. El set regular fue limitado a 50.000 por 2.500 yenes, con seis monedas Reiwa 2 sin usar de 500 a 1 yen y medalla de tumbaga con Shinji delante y Rei detrás, en estuche biombo que presentaba personajes y escenas; el exceso de solicitudes se resolvió por sorteo. Las monedas proof se pulieron en tambor una a dos horas, con antióxido y acabado espejo, acuñadas dos o más veces con inspección visual y limpieza de cuños pieza a pieza, mientras las regulares se fabricaban a 750 por minuto.</p><h4>2020-09-11 | Informe oficial de EVA INFO visita la sucursal Saitama</h4><p>La reportera oficial Haruna Noro visitó el viernes 11 de septiembre de 2020 la sucursal Saitama de la Casa de la Moneda, que fabricaba el set proof (informe de tres páginas, 49 imágenes). La Casa tiene tres sedes: oficina central de Osaka y sucursales de Hiroshima y Saitama; Saitama fabrica monedas, condecoraciones y artesanía metálica, marca contrastes y hace monedas proof, está a pie desde la estación Saitama-Shintoshin y tiene un pasillo gratuito de visita a la fábrica, con fotografía normalmente prohibida y permitida especialmente aquí. El Museo de la Moneda de Saitama anexo y la visita eran gratuitos, con historia monetaria japonesa, producción, medallas valiosas y sets pasados, punto fotográfico y tienda de recuerdos exclusivos, cuyo producto popular era el senbei de la Casa. Véase el <a href=\"/news/eva-info-official-report-evangelion-2020-proof-coin-set-and-2020-coin-set/\">registro del 11 de septiembre de 2020</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>Pour marquer les 25 ans du début de l’anime télévisé Neon Genesis Evangelion, la Monnaie du Japon a sorti en 2020 deux coffrets limités, le coffret proof Evangelion 2020 et le coffret de pièces Evangelion 2020, demandes acceptées jusqu’au jeudi 17 septembre 2020 via sa boutique en ligne ou par carte postale (cachet faisant foi), pour livraison ultérieure.</p><h4>Contenu</h4><p>Le coffret proof était limité à 20 000 exemplaires à 13 700 yens taxes et port inclus, avec six pièces proof Reiwa 2 de 500 à 1 yen et une médaille d’argent, Unité-01 devant et marque NERV derrière ; l’impression couleur était superposée couleur par couleur avec contrôles visuels, le revers à coloration arc-en-ciel changeant selon l’angle et révélant une pomme arc-en-ciel, pièces et médaille sur carton à personnages dans un étui cuir couleur Unité-01, présentable et réversible vers la marque d’urgence. Le coffret régulier était limité à 50 000 à 2 500 yens, avec six pièces Reiwa 2 neuves de 500 à 1 yen et une médaille en tombac, Shinji devant et Rei derrière, dans un étui paravent présentant personnages et scènes ; les demandes excédentaires étaient départagées par tirage. Les pièces proof étaient polies au tonneau une à deux heures, antirouille et finition miroir, frappées deux fois ou plus avec inspection visuelle et essuyage des coins pièce par pièce, les pièces régulières étant fabriquées à 750 par minute.</p><h4>2020-09-11 | Reportage officiel EVA INFO à l’antenne de Saitama</h4><p>La reporter officielle Haruna Noro a visité le vendredi 11 septembre 2020 l’antenne de Saitama de la Monnaie du Japon, qui fabriquait alors le coffret proof (reportage de trois pages, 49 images). La Monnaie compte trois sites, siège d’Osaka et antennes de Hiroshima et Saitama ; Saitama fabrique pièces, décorations et artisanat métallique, appose des poinçons et fait des pièces proof, est accessible à pied depuis la gare de Saitama-Shintoshin et dispose d’un couloir gratuit de visite d’usine, la photographie y étant normalement interdite et spécialement autorisée ici. Le musée de la Monnaie de Saitama attenant et la visite étaient gratuits, montrant histoire monétaire japonaise, production, médailles précieuses et coffrets passés, avec point photo et boutique de souvenirs exclusifs, dont l’article populaire était le senbei de la Monnaie. Voir le <a href=\"/news/eva-info-official-report-evangelion-2020-proof-coin-set-and-2020-coin-set/\">registre du 11 septembre 2020</a>.</p>"
+    ],
+    "alt": [
+      "日本造幣局 EVA 2020 精製硬幣套裝",
+      "日本造幣局 EVA 2020 精製硬幣套裝",
+      "日本造币局 EVA 2020 精制硬币套装",
+      "Japan Mint Evangelion 2020 proof coin set",
+      "造幣局エヴァンゲリオン2020プルーフ貨幣セット",
+      "일본 조폐국 에반게리온 2020 프루프 화폐 세트",
+      "Set de monedas proof Evangelion 2020 de la Casa de la Moneda de Japón",
+      "Coffret proof Evangelion 2020 de la Monnaie du Japon"
+    ],
+    "gal1": [
+      "報告主視覺：野呂陽菜與精鑄貨幣套裝",
+      "報告主視覺：野呂陽菜與精鑄貨幣套裝",
+      "报告主视觉：野吕阳菜与精铸货币套装",
+      "Report key visual: Haruna Noro and proof coin set",
+      "レポートキービジュアル：野呂陽菜とプルーフ貨幣セット",
+      "리포트 키 비주얼: 노로 하루나와 프루프 화폐 세트",
+      "Visual del informe: Haruna Noro y set proof",
+      "Visuel du report : Haruna Noro et coffret proof"
+    ],
+    "gal2": [
+      "兩款貨幣套裝宣傳圖",
+      "兩款貨幣套裝宣傳圖",
+      "两款货币套装宣传图",
+      "Promotional image of both coin sets",
+      "貨幣セット2種の宣伝画像",
+      "화폐 세트 2종 홍보 이미지",
+      "Imagen promocional de ambos sets",
+      "Image promotionnelle des deux coffrets"
+    ],
+    "gal3": [
+      "工場內與野呂陽菜",
+      "工場內與野呂陽菜",
+      "工场内与野吕阳菜",
+      "Inside the factory with Haruna Noro",
+      "工場内と野呂陽菜",
+      "공장 내부와 노로 하루나",
+      "Interior de la fábrica con Haruna Noro",
+      "Intérieur de l'usine avec Haruna Noro"
+    ],
+    "gal4": [
+      "精鑄套裝皮盒正面與背面",
+      "精鑄套裝皮盒正面與背面",
+      "精铸套装皮盒正面与背面",
+      "Proof set leather case front and back",
+      "プルーフセット革ケース表と裏",
+      "프루프 세트 가죽 케이스 앞뒤",
+      "Estuche de cuero proof frente y dorso",
+      "Étui cuir proof face et dos"
+    ],
+    "gal5": [
+      "貨幣套裝屏風盒正面與背面",
+      "貨幣套裝屏風盒正面與背面",
+      "货币套装屏风盒正面与背面",
+      "Coin set folding case front and back",
+      "貨幣セット屏風ケース表と裏",
+      "화폐 세트 병풍 케이스 앞뒤",
+      "Estuche biombo frente y dorso",
+      "Étui paravent face et dos"
+    ],
+    "gal6": [
+      "造幣埼玉博物館入口招牌與野呂陽菜",
+      "造幣埼玉博物館入口招牌與野呂陽菜",
+      "造币埼玉博物馆入口招牌与野吕阳菜",
+      "Mint Museum Saitama entrance sign and Haruna Noro",
+      "造幣さいたま博物館入口看板と野呂陽菜",
+      "조폐 사이타마 박물관 입구 간판과 노로 하루나",
+      "Letrero del Museo Saitama y Haruna Noro",
+      "Panneau du musée Saitama et Haruna Noro"
+    ],
+    "gal7": [
+      "造幣局埼玉支局建築與野呂陽菜",
+      "造幣局埼玉支局建築與野呂陽菜",
+      "造币局埼玉支局建筑与野吕阳菜",
+      "Japan Mint Saitama Branch building and Haruna Noro",
+      "造幣局さいたま支局建物と野呂陽菜",
+      "조폐국 사이타마 지국 건물과 노로 하루나",
+      "Edificio de la sucursal Saitama y Haruna Noro",
+      "Bâtiment de l'antenne Saitama et Haruna Noro"
+    ],
+    "gal8": [
+      "工場見學歡迎牌與野呂陽菜",
+      "工場見學歡迎牌與野呂陽菜",
+      "工场见学欢迎牌与野吕阳菜",
+      "Factory tour welcome sign and Haruna Noro",
+      "工場見学歓迎看板と野呂陽菜",
+      "공장 견학 환영 간판과 노로 하루나",
+      "Letrero de bienvenida y Haruna Noro",
+      "Panneau de bienvenue et Haruna Noro"
+    ],
+    "gal9": [
+      "工場攝影禁止告示",
+      "工場攝影禁止告示",
+      "工场摄影禁止告示",
+      "No-photography notice in factory",
+      "工場内撮影禁止掲示",
+      "공장 내 촬영 금지 게시",
+      "Aviso de no fotografiar en fábrica",
+      "Avis d'interdiction de photographier"
+    ],
+    "gal10": [
+      "精鑄貨幣製造說明牆",
+      "精鑄貨幣製造說明牆",
+      "精铸货币制造说明墙",
+      "Proof coin production explanation wall",
+      "プルーフ貨幣製造説明壁",
+      "프루프 화폐 제조 설명 벽",
+      "Muro explicativo de monedas proof",
+      "Mur explicatif des pièces proof"
+    ],
+    "gal11": [
+      "野呂陽菜觀看工場影片",
+      "野呂陽菜觀看工場影片",
+      "野吕阳菜观看工场影片",
+      "Haruna Noro watching factory video",
+      "工場映像を見る野呂陽菜",
+      "공장 영상을 보는 노로 하루나",
+      "Haruna Noro viendo vídeo de fábrica",
+      "Haruna Noro regardant la vidéo d'usine"
+    ],
+    "gal12": [
+      "野呂陽菜指著貨幣製造影片",
+      "野呂陽菜指著貨幣製造影片",
+      "野吕阳菜指著货币制造影片",
+      "Haruna Noro pointing at coin production video",
+      "貨幣製造映像を指す野呂陽菜",
+      "화폐 제조 영상을 가리키는 노로 하루나",
+      "Haruna Noro señalando vídeo de producción",
+      "Haruna Noro montrant la vidéo de production"
+    ],
+    "gal13": [
+      "托盤上的貨幣",
+      "托盤上的貨幣",
+      "托盘上的货币",
+      "Coins on a tray",
+      "トレイ上の貨幣",
+      "트레이 위 동전",
+      "Monedas en bandeja",
+      "Pièces sur plateau"
+    ],
+    "gal14": [
+      "托盤上的精鑄貨幣",
+      "托盤上的精鑄貨幣",
+      "托盘上的精铸货币",
+      "Proof coins on a tray",
+      "トレイ上のプルーフ貨幣",
+      "트레이 위 프루프 동전",
+      "Monedas proof en bandeja",
+      "Pièces proof sur plateau"
+    ],
+    "gal15": [
+      "野呂陽菜在工場見學通路",
+      "野呂陽菜在工場見學通路",
+      "野吕阳菜在工场见学通路",
+      "Haruna Noro in factory viewing corridor",
+      "工場見学通路の野呂陽菜",
+      "공장 견학 통로의 노로 하루나",
+      "Haruna Noro en pasillo de visita",
+      "Haruna Noro dans le couloir de visite"
+    ],
+    "gal16": [
+      "綠色模具與透明圓盤",
+      "綠色模具與透明圓盤",
+      "绿色模具与透明圆盘",
+      "Green mould and clear disc",
+      "緑の型と透明円盤",
+      "녹색 틀과 투명 원반",
+      "Molde verde y disco transparente",
+      "Moule vert et disque transparent"
+    ],
+    "gal17": [
+      "未印刷銀章托盤",
+      "未印刷銀章托盤",
+      "未印刷银章托盘",
+      "Tray of unprinted silver medals",
+      "未印刷銀メダルのトレイ",
+      "미인쇄 은메달 트레이",
+      "Bandeja de medallas de plata sin imprimir",
+      "Plateau de médailles d'argent non imprimées"
+    ],
+    "gal18": [
+      "穿工作服職員與野呂陽菜",
+      "穿工作服職員與野呂陽菜",
+      "穿工作服职员与野吕阳菜",
+      "Staff in work clothes and Haruna Noro",
+      "作業服の職員と野呂陽菜",
+      "작업복 직원과 노로 하루나",
+      "Personal con ropa de trabajo y Haruna Noro",
+      "Personnel en tenue de travail et Haruna Noro"
+    ],
+    "gal19": [
+      "野呂陽菜穿工作服在儲物櫃前",
+      "野呂陽菜穿工作服在儲物櫃前",
+      "野吕阳菜穿工作服在储物柜前",
+      "Haruna Noro in work clothes by lockers",
+      "ロッカー前の作業服の野呂陽菜",
+      "로커 앞 작업복의 노로 하루나",
+      "Haruna Noro con ropa de trabajo ante taquillas",
+      "Haruna Noro en tenue devant casiers"
+    ],
+    "gal20": [
+      "野呂陽菜在除塵室",
+      "野呂陽菜在除塵室",
+      "野吕阳菜在除尘室",
+      "Haruna Noro in dust-removal room",
+      "除塵室の野呂陽菜",
+      "제진실의 노로 하루나",
+      "Haruna Noro en sala antipolvo",
+      "Haruna Noro en salle antipoussière"
+    ],
+    "gal21": [
+      "工場生產線",
+      "工場生產線",
+      "工场生产线",
+      "Factory production line",
+      "工場生産ライン",
+      "공장 생산 라인",
+      "Línea de producción",
+      "Ligne de production"
+    ],
+    "gal22": [
+      "職員操作壓印機械",
+      "職員操作壓印機械",
+      "职员操作压印机械",
+      "Staff operating striking machine",
+      "圧印機械を操作する職員",
+      "압인 기계를 조작하는 직원",
+      "Personal operando máquina de acuñar",
+      "Personnel opérant machine à frapper"
+    ],
+    "gal23": [
+      "初號機彩色印刷順序樣本",
+      "初號機彩色印刷順序樣本",
+      "初号机彩色印刷顺序样本",
+      "Unit-01 colour printing order samples",
+      "初号機カラー印刷順序見本",
+      "초호기 컬러 인쇄 순서 견본",
+      "Muestras de orden de impresión Unidad-01",
+      "Échantillons d'ordre d'impression Unité-01"
+    ],
+    "gal24": [
+      "NERV標誌彩色印刷階段樣本",
+      "NERV標誌彩色印刷階段樣本",
+      "NERV标志彩色印刷阶段样本",
+      "NERV mark colour printing stage samples",
+      "ネルフマークカラー印刷段階見本",
+      "NERV 마크 컬러 인쇄 단계 견본",
+      "Muestras de etapas de impresión NERV",
+      "Échantillons d'étapes d'impression NERV"
+    ],
+    "gal25": [
+      "職員操作印刷機械",
+      "職員操作印刷機械",
+      "职员操作印刷机械",
+      "Staff operating printing machine",
+      "印刷機械を操作する職員",
+      "인쇄 기계를 조작하는 직원",
+      "Personal operando máquina de impresión",
+      "Personnel opérant machine d'impression"
+    ],
+    "gal26": [
+      "已印刷初號機銀章托盤",
+      "已印刷初號機銀章托盤",
+      "已印刷初号机银章托盘",
+      "Tray of printed Unit-01 silver medals",
+      "印刷済み初号機銀メダルのトレイ",
+      "인쇄된 초호기 은메달 트레이",
+      "Bandeja de medallas Unidad-01 impresas",
+      "Plateau de médailles Unité-01 imprimées"
+    ],
+    "gal27": [
+      "野呂陽菜在高溫注意機械旁",
+      "野呂陽菜在高溫注意機械旁",
+      "野吕阳菜在高温注意机械旁",
+      "Haruna Noro by high-temperature machine",
+      "高温注意機械の横の野呂陽菜",
+      "고온 주의 기계 옆 노로 하루나",
+      "Haruna Noro junto a máquina caliente",
+      "Haruna Noro près machine chaude"
+    ],
+    "gal28": [
+      "NERV標誌設計稿",
+      "NERV標誌設計稿",
+      "NERV标志设计稿",
+      "NERV mark design sheets",
+      "ネルフマークデザイン稿",
+      "NERV 마크 디자인 원고",
+      "Hojas de diseño marca NERV",
+      "Feuilles de design logo NERV"
+    ],
+    "gal29": [
+      "已印刷NERV銀章托盤",
+      "已印刷NERV銀章托盤",
+      "已印刷NERV银章托盘",
+      "Tray of printed NERV silver medals",
+      "印刷済みネルフ銀メダルのトレイ",
+      "인쇄된 NERV 은메달 트레이",
+      "Bandeja de medallas NERV impresas",
+      "Plateau de médailles NERV imprimées"
+    ],
+    "gal30": [
+      "職員檢查貨幣套裝",
+      "職員檢查貨幣套裝",
+      "职员检查货币套装",
+      "Staff checking coin sets",
+      "貨幣セットをチェックする職員",
+      "화폐 세트를 체크하는 직원",
+      "Personal revisando sets",
+      "Personnel vérifiant les coffrets"
+    ],
+    "gal31": [
+      "工場機械全景",
+      "工場機械全景",
+      "工场机械全景",
+      "Factory machinery overview",
+      "工場機械全景",
+      "공장 기계 전경",
+      "Vista general de maquinaria",
+      "Vue générale des machines"
+    ],
+    "gal32": [
+      "職員將套裝裝盒",
+      "職員將套裝裝盒",
+      "职员将套装装盒",
+      "Staff packing sets into boxes",
+      "セットを箱詰めする職員",
+      "세트를 상자에 넣는 직원",
+      "Personal empaquetando sets",
+      "Personnel emballant les coffrets"
+    ],
+    "gal33": [
+      "精鑄套裝展示盒特寫",
+      "精鑄套裝展示盒特寫",
+      "精铸套装展示盒特写",
+      "Proof set display case close-up",
+      "プルーフセット展示ケース接写",
+      "프루프 세트 전시 케이스 클로즈업",
+      "Primer plano del estuche proof",
+      "Gros plan de l'étui proof"
+    ],
+    "gal34": [
+      "野呂陽菜手持精鑄套裝",
+      "野呂陽菜手持精鑄套裝",
+      "野吕阳菜手持精铸套装",
+      "Haruna Noro holding proof set",
+      "プルーフセットを持つ野呂陽菜",
+      "프루프 세트를 든 노로 하루나",
+      "Haruna Noro con set proof",
+      "Haruna Noro tenant le coffret proof"
+    ],
+    "gal35": [
+      "野呂陽菜手持兩款套裝",
+      "野呂陽菜手持兩款套裝",
+      "野吕阳菜手持两款套装",
+      "Haruna Noro holding both sets",
+      "両セットを持つ野呂陽菜",
+      "두 세트를 든 노로 하루나",
+      "Haruna Noro con ambos sets",
+      "Haruna Noro tenant les deux coffrets"
+    ],
+    "gal36": [
+      "貨幣套裝打開狀態",
+      "貨幣套裝打開狀態",
+      "货币套装打开状态",
+      "Coin set opened",
+      "開いた貨幣セット",
+      "열린 화폐 세트",
+      "Set de monedas abierto",
+      "Coffret de pièces ouvert"
+    ],
+    "gal37": [
+      "野呂陽菜展示屏風盒",
+      "野呂陽菜展示屏風盒",
+      "野吕阳菜展示屏风盒",
+      "Haruna Noro showing folding case",
+      "屏風ケースを見せる野呂陽菜",
+      "병풍 케이스를 보이는 노로 하루나",
+      "Haruna Noro mostrando estuche biombo",
+      "Haruna Noro montrant l'étui paravent"
+    ],
+    "gal38": [
+      "真嗣與麗丹銅章正背面",
+      "真嗣與麗丹銅章正背面",
+      "真嗣与丽丹铜章正背面",
+      "Shinji and Rei bronze medal front and back",
+      "シンジとレイ丹銅メダル表裏",
+      "신지와 레이 단동 메달 앞뒤",
+      "Medalla Shinji y Rei frente y dorso",
+      "Médaille Shinji et Rei face et dos"
+    ],
+    "gal39": [
+      "野呂陽菜閱讀套裝小冊子",
+      "野呂陽菜閱讀套裝小冊子",
+      "野吕阳菜阅读套装小册子",
+      "Haruna Noro reading set booklet",
+      "セット冊子を読む野呂陽菜",
+      "세트 책자를 읽는 노로 하루나",
+      "Haruna Noro leyendo folleto",
+      "Haruna Noro lisant le livret"
+    ],
+    "gal40": [
+      "野呂陽菜手持兩本小冊子",
+      "野呂陽菜手持兩本小冊子",
+      "野吕阳菜手持两本小册子",
+      "Haruna Noro holding two booklets",
+      "冊子2冊を持つ野呂陽菜",
+      "책자 2권을 든 노로 하루나",
+      "Haruna Noro con dos folletos",
+      "Haruna Noro tenant deux livrets"
+    ],
+    "gal41": [
+      "博物館展示室入口",
+      "博物館展示室入口",
+      "博物馆展示室入口",
+      "Museum exhibition room entrance",
+      "博物館展示室入口",
+      "박물관 전시실 입구",
+      "Entrada a sala del museo",
+      "Entrée de la salle du musée"
+    ],
+    "gal42": [
+      "博物館日本貨幣歷史牆",
+      "博物館日本貨幣歷史牆",
+      "博物馆日本货币历史墙",
+      "Museum Japanese coin history wall",
+      "博物館日本貨幣歴史壁",
+      "박물관 일본 화폐 역사 벽",
+      "Muro de historia monetaria japonesa",
+      "Mur d'histoire monétaire japonaise"
+    ],
+    "gal43": [
+      "博物館展櫃與野呂陽菜",
+      "博物館展櫃與野呂陽菜",
+      "博物馆展柜与野吕阳菜",
+      "Museum display cases and Haruna Noro",
+      "博物館展示ケースと野呂陽菜",
+      "박물관 전시 케이스와 노로 하루나",
+      "Vitrinas del museo y Haruna Noro",
+      "Vitrines du musée et Haruna Noro"
+    ],
+    "gal44": [
+      "博物館勳章展櫃",
+      "博物館勳章展櫃",
+      "博物馆勋章展柜",
+      "Museum decoration display cases",
+      "博物館勲章展示ケース",
+      "박물관 훈장 전시 케이스",
+      "Vitrinas de condecoraciones",
+      "Vitrines de décorations"
+    ],
+    "gal45": [
+      "博物館貨幣套裝牆",
+      "博物館貨幣套裝牆",
+      "博物馆货币套装墙",
+      "Museum coin set wall",
+      "博物館貨幣セット壁",
+      "박물관 화폐 세트 벽",
+      "Muro de sets de monedas",
+      "Mur de coffrets de pièces"
+    ],
+    "gal46": [
+      "大型硬幣浮雕牆與野呂陽菜",
+      "大型硬幣浮雕牆與野呂陽菜",
+      "大型硬币浮雕墙与野吕阳菜",
+      "Large coin relief wall and Haruna Noro",
+      "大型硬貨レリーフ壁と野呂陽菜",
+      "대형 동전 부조 벽과 노로 하루나",
+      "Muro relieve de moneda grande y Haruna Noro",
+      "Mur relief grande pièce et Haruna Noro"
+    ],
+    "gal47": [
+      "野呂陽菜在博物館賣店",
+      "野呂陽菜在博物館賣店",
+      "野吕阳菜在博物馆卖店",
+      "Haruna Noro in museum shop",
+      "博物館売店の野呂陽菜",
+      "박물관 매점의 노로 하루나",
+      "Haruna Noro en tienda del museo",
+      "Haruna Noro dans la boutique du musée"
+    ],
+    "gal48": [
+      "造幣局埼玉支局紀念牌與野呂陽菜",
+      "造幣局埼玉支局紀念牌與野呂陽菜",
+      "造币局埼玉支局纪念牌与野吕阳菜",
+      "Japan Mint Saitama Branch memorial plaque and Haruna Noro",
+      "造幣局さいたま支局記念牌と野呂陽菜",
+      "조폐국 사이타마 지국 기념패와 노로 하루나",
+      "Placa conmemorativa Saitama y Haruna Noro",
+      "Plaque commémorative Saitama et Haruna Noro"
+    ],
+    "gal49": [
+      "工場內野呂陽菜與職員",
+      "工場內野呂陽菜與職員",
+      "工场内野吕阳菜与职员",
+      "Haruna Noro and staff inside factory",
+      "工場内の野呂陽菜と職員",
+      "공장 내부 노로 하루나와 직원",
+      "Haruna Noro y personal en fábrica",
+      "Haruna Noro et personnel dans l'usine"
+    ]
   },
-  {
-   "href": "https://www.mint.go.jp/coin/data/data_proof_set_index.html",
-   "label": "造幣局（日本）",
-   "publishedAt": null
-  }
- ],
- "i18n": {
-  "t": [
-   "日本造幣局 25 周年 EVA 硬幣套裝（2020）",
-   "日本造幣局 25 周年 EVA 硬幣套裝（2020）",
-   "日本造币局 25 周年 EVA 硬币套装（2020）",
-   "Japan Mint 25th-anniversary Evangelion coin sets (2020)",
-   "造幣局 エヴァンゲリオン25周年貨幣セット（2020）",
-   "일본 조폐국 25주년 에반게리온 화폐 세트 (2020)",
-   "Sets de monedas del 25.º aniversario de Evangelion de la Casa de la Moneda de Japón (2020)",
-   "Coffrets de pièces du 25e anniversaire d'Evangelion par la Monnaie du Japon (2020)"
+  "extraCloseDiv": false,
+  "publishedAt": "2020-09-11",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2020-08-28",
+    "end": "2020-09-17"
+  },
+  "related": [
+    "news:eva-10388"
   ],
-  "o": [
-   "日本造幣局",
-   "日本造幣局",
-   "日本造币局",
-   "Japan Mint",
-   "造幣局",
-   "일본 조폐국",
-   "Casa de la Moneda de Japón",
-   "Monnaie du Japon"
-  ],
-  "s": [
-   "日本造幣局2020年為EVA 25周年推出精製套裝2萬套與通常套裝5萬套，各含六種流通面額硬幣及特別獎章。",
-   "日本造幣局2020年為EVA 25周年推出精製套裝2萬套與通常套裝5萬套，各含六種流通面額硬幣及特別獎章。",
-   "日本造币局2020年为EVA 25周年推出精制套装2万套与通常套装5万套，各含六种流通面额硬币及特别奖章。",
-   "Japan Mint marked EVA's 25th anniversary in 2020 with 20,000 proof sets and 50,000 regular sets, each with six circulating denominations and a medal.",
-   "造幣局は2020年、EVA25周年としてプルーフ2万セットと通常5万セットを出し、各6種の流通貨幣と特別メダルを収めた。",
-   "일본 조폐국은 2020년 EVA 25주년으로 프루프 2만 세트와 통상 5만 세트를 내고 각 유통화폐 6종과 특별 메달을 담았다.",
-   "Japan Mint celebró el 25.º aniversario de EVA en 2020 con 20.000 sets proof y 50.000 regulares, seis denominaciones y medalla.",
-   "Japan Mint a marqué les 25 ans d'EVA en 2020 avec 20 000 coffrets proof et 50 000 réguliers, six dénominations et une médaille."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>日本造幣局為紀念EVA播出25周年，於2020年8月28日至9月17日接受預約兩款貨幣套裝，10月下旬起交付。</p><h4>內容與展開</h4><p>「EVANGELION 2020精製貨幣套裝」限20,000套，售13,700日圓含稅及運費，含令和2年銘1至500日圓六種精製硬幣及一枚銀章，銀章正面彩印初號機、背面為NERV標誌並施虹色發色加工，收納於特製皮盒。</p><h4>記錄要點</h4><p>「EVANGELION 2020貨幣套裝」限50,000套，售2,500日圓，含六種未使用通常硬幣及真嗣與麗圖案的丹銅年銘獎章，以多名角色設計的屏風型特製盒包裝；超額申請時以抽籤分配。</p>",
-   "<h4>聯動概要</h4><p>日本造幣局為紀念EVA播出25周年，於2020年8月28日至9月17日接受預約兩款貨幣套裝，10月下旬起交付。</p><h4>內容同展開</h4><p>「EVANGELION 2020精製貨幣套裝」限20,000套，售13,700日圓含稅及運費，含令和2年銘1至500日圓六種精製硬幣及一枚銀章，銀章正面彩印初號機、背面為NERV標誌並施虹色發色加工，收納於特製皮盒。</p><h4>記錄要點</h4><p>「EVANGELION 2020貨幣套裝」限50,000套，售2,500日圓，含六種未使用通常硬幣及真嗣與麗圖案的丹銅年銘獎章，以多名角色設計的屏風型特製盒包裝；超額申請時以抽籤分配。</p>",
-   "<h4>联动概要</h4><p>日本造币局为纪念EVA播出25周年，于2020年8月28日至9月17日接受预约两款货币套装，10月下旬起交付。</p><h4>内容与展开</h4><p>「EVANGELION 2020精制货币套装」限20,000套，售13,700日圆含税及运费，含令和2年铭1至500日圆六种精制硬币及一枚银章，银章正面彩印初号机、背面为NERV标志并施虹色发色加工，收纳于特制皮盒。</p><h4>记录要点</h4><p>「EVANGELION 2020货币套装」限50,000套，售2,500日圆，含六种未使用通常硬币及真嗣与丽图案的丹铜年铭奖章，以多名角色设计的屏风型特制盒包装；超额申请时以抽签分配。</p>",
-   "<h4>Collaboration overview</h4><p>For EVA's 25th anniversary, the Japan Mint took orders from 28 August to 17 September 2020 for two coin sets, delivered from late October.</p><h4>What was released</h4><p>The EVANGELION 2020 Proof Coin Set, limited to 20,000 at ¥13,700 including tax and postage, held six 2020 proof coins from 1 to 500 yen and a silver medal colour-printed with Unit-01 on the front and the NERV logo with iridescent processing on the back, in a special leather case.</p><h4>Record notes</h4><p>The EVANGELION 2020 Coin Set, limited to 50,000 at ¥2,500, held six uncirculated coins and a tombac year medal with Shinji and Rei in a folding-screen case designed with many characters; oversubscription was decided by lottery.</p>",
-   "<h4>コラボ概要</h4><p>造幣局はEVA放送25周年を記念し、2020年8月28日～9月17日に2種の貨幣セットの申込を受け、10月下旬から交付した。「エヴァンゲリオン2020プルーフ貨幣セット」は20,000セット限定、税・送料込13,700円で、令和2年銘1円～500円のプルーフ貨幣6種と銀メダル1枚を特製革ケースに収めた。</p><h4>内容と展開</h4><p>銀メダル表面は初号機のカラー印刷、裏面は虹色発色加工を施したNERVロゴ。「エヴァンゲリオン2020貨幣セット」は50,000セット限定、2,500円で、未使用通常貨幣6種とシンジ・レイの丹銅年銘メダルを、多数のキャラクターをデザインした屏風型ケースに入れた。</p><h4>記録メモ</h4><p>申込超過時は抽選だった。</p>",
-   "<h4>콜라보 개요</h4><p>일본 조폐국은 EVA 방영 25주년을 기념해 2020년 8월 28일~9월 17일 두 종의 화폐 세트 신청을 받아 10월 하순부터 배송했다.'EVANGELION 2020 프루프 화폐 세트'는 20,000세트 한정, 세금·배송 포함 13,700엔으로 레이와 2년명 1~500엔 프루프 화폐 6종과 은메달 1개를 특제 가죽 케이스에 담았다.</p><h4>내용과 전개</h4><p>은메달 앞면은 초호기 컬러 인쇄, 뒷면은 무지개 발색 가공을 한 NERV 로고다.'EVANGELION 2020 화폐 세트'는 50,000세트 한정, 2,500엔으로 미사용 통상화폐 6종과 신지·레이 단동 연명 메달을 다수 캐릭터를 디자인한 병풍형 케이스에 넣었다.</p><h4>기록 요점</h4><p>신청 초과 시 추첨이었다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>Por el 25.º aniversario de EVA, Japan Mint aceptó pedidos del 28 de agosto al 17 de septiembre de 2020 de dos sets, entregados desde finales de octubre.</p><h4>Contenido y despliegue</h4><p>El set proof EVANGELION 2020, limitado a 20.000 por 13.700 yenes con impuestos y envío, contenía seis monedas proof de 2020 de 1 a 500 yenes y medalla de plata con Unidad-01 en color y logo NERV iridiscente al reverso, en estuche de cuero.</p><h4>Notas del registro</h4><p>El set regular, limitado a 50.000 por 2.500 yenes, contenía seis monedas sin circular y medalla de tumbaga con Shinji y Rei en estuche biombo con muchos personajes; el exceso se resolvía por sorteo.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>Pour les 25 ans d'EVA, Japan Mint a pris les commandes du 28 août au 17 septembre 2020 de deux coffrets, livrés fin octobre.</p><h4>Contenu et déploiement</h4><p>Le coffret proof EVANGELION 2020, limité à 20 000 exemplaires à 13 700 yens taxes et port inclus, contenait six pièces proof 2020 de 1 à 500 yens et une médaille d'argent imprimée en couleur de l'Unité-01, logo NERV iridescent au revers, en écrin cuir.</p><h4>Notes du registre</h4><p>Le coffret régulier, limité à 50 000 à 2 500 yens, contenait six pièces non circulées et une médaille en tombac Shinji-Rei dans un écrin paravent aux nombreux personnages ; le surabonnement se réglait par tirage au sort.</p>"
-  ],
-  "alt": [
-   "日本造幣局 EVA 2020 精製硬幣套裝",
-   "日本造幣局 EVA 2020 精製硬幣套裝",
-   "日本造币局 EVA 2020 精制硬币套装",
-   "Japan Mint Evangelion 2020 proof coin set",
-   "造幣局エヴァンゲリオン2020プルーフ貨幣セット",
-   "일본 조폐국 에반게리온 2020 프루프 화폐 세트",
-   "Set de monedas proof Evangelion 2020 de la Casa de la Moneda de Japón",
-   "Coffret proof Evangelion 2020 de la Monnaie du Japon"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": null,
- "publishedStatus": "unconfirmed",
- "eventPeriod": {
-  "start": "2020-08-28",
-  "end": "2020-09-17"
- }
+  "coverage": {
+    "sourceImages": 50,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch57: 49 report images synced from eva-10388 (stage 2020-09-11); price/limits from Mint source, not stated in report."
+  },
+  "updatedAt": "2026-12-25"
 }

@@ -24,12 +24,17 @@
     "jp"
   ],
   "search": "高橋洋子 Yoko Takahashi 第72回 NHK 紅白歌合戦 紅白歌會 殘酷天使的行動綱領 残酷な天使のテーゼ 東京國際論壇 LiSA 東京都交響樂團 |cat.news",
-  "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0f3ace5c5b0904cb98fb1ed5da6b6c37.webp",
-  "images": [],
+  "image": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9076e4c8f1aadef56fceb32a8df41f40.webp",
+  "images": [
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1d6c1fd8ca93eaddc2795190321f4bc6.webp",
+      "altKey": "gal1"
+    }
+  ],
   "coverage": {
     "sourceImages": 2,
     "detailsChecked": true,
-    "imagesOmitted": "Existing portrait kept. ORICON raw HTML read 2026-12-25 batch56: 1 body photo (host Yo Oizumi, og:image crop of same) depicting the segment; its download returned HTTP 429, so it is not kept this batch and no image was dropped from the record. NHK history page connection closed again, its image count not re-verified."
+    "imagesOmitted": "Existing portrait kept; ORICON body photo (host Yo Oizumi, og:image same) downloaded successfully 2026-12-25 batch57 and added as gal1 (2/2 kept). NHK history page HTTP 403 again, its image count not re-verified, none dropped."
   },
   "link": "https://www.nhk.or.jp/kouhaku/history/list.html",
   "source": "NHK紅白歌合戦ヒストリー",
@@ -113,6 +118,16 @@
       "타카하시 요코 초상",
       "Retrato de Yoko Takahashi",
       "Portrait de Yoko Takahashi"
+    ],
+    "gal1": [
+      "主持大泉洋肖像（ORICON NEWS 報道圖）",
+      "主持大泉洋肖像（ORICON NEWS 報道圖）",
+      "主持大泉洋肖像（ORICON NEWS 报道图）",
+      "Portrait of host Yo Oizumi (ORICON NEWS report photo)",
+      "司会の大泉洋のポートレート（ORICON NEWS報道写真）",
+      "진행자 오이즈미 요의 초상 (ORICON NEWS 보도 사진)",
+      "Retrato del presentador Yo Oizumi (foto de ORICON NEWS)",
+      "Portrait de l'animateur Yo Oizumi (photo ORICON NEWS)"
     ]
   },
   "updatedAt": "2026-12-25"
