@@ -34,7 +34,7 @@
   "coverage": {
     "sourceImages": 2,
     "detailsChecked": true,
-    "imagesOmitted": "Existing portrait kept; ORICON body photo (host Yo Oizumi, og:image same) downloaded successfully 2026-12-25 batch57 and added as gal1 (2/2 kept). NHK history page HTTP 403 again, its image count not re-verified, none dropped."
+    "imagesOmitted": "Existing portrait + ORICON host photo kept (2/2). NHK history page read timeout and ORICON HTTP 429 on 2026-12-26 batch58 source_fetch --refresh; image counts not re-verified, none dropped."
   },
   "link": "https://www.nhk.or.jp/kouhaku/history/list.html",
   "source": "NHK紅白歌合戦ヒストリー",
@@ -130,5 +130,5 @@
       "Portrait de l'animateur Yo Oizumi (photo ORICON NEWS)"
     ]
   },
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-26"
 }

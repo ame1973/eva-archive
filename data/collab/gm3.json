@@ -1,167 +1,355 @@
 {
- "id": "gm3",
- "category": "games",
- "order": 62,
- "regions": [
-  "jp",
-  "global"
- ],
- "search": "EVA 影響 Puzzle Dragons 2013 2020 GungHo 手遊聯乘 North America GungHo America |cat.impact",
- "searchIdx": 732,
- "unconfirmed": false,
- "titleFallback": "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020）",
- "images": [
-  {
-   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-60aebc215657c9ad8c1a8c220fce8321.webp",
-   "alt": "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  },
-  {
-   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4e7fce00fb19d202024ecac566d15aeb.webp",
-   "alt": "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 1",
-   "altKey": "gal1",
-   "strip": 1
-  },
-  {
-   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c536ede5176b77023e2cdae296a705a6.webp",
-   "alt": "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 2",
-   "altKey": "gal2",
-   "strip": 1
-  }
- ],
- "sources": [
-  {
-   "href": "https://prtimes.jp/main/html/rd/p/000000894.000025063.html",
-   "label": "prtimes.jp",
-   "publishedAt": null
-  },
-  {
-   "href": "https://pad.gungho.jp/member/collabo/evangelion/200626/memorial.html",
-   "label": "GungHo 公式",
-   "publishedAt": "2020-06-26"
-  },
-  {
-   "href": "http://www.inside-games.jp/article/2013/05/24/66800.html",
-   "label": "INSIDE",
-   "publishedAt": "2013-05-24"
-  },
-  {
-   "href": "https://www.puzzleanddragons.us/single-post/2020/08/06/Evangelion-Collab-Arrives",
-   "label": "GungHo Online Entertainment America",
-   "publishedAt": "2020-08-06"
-  },
-  {
-   "href": "https://www.animenewsnetwork.com/press-release/2017-03-06/evangelion-returns-to-puzzle-and-dragons-with-all-new-characters/.113065",
-   "label": "GungHo Online Entertainment America（新聞稿）",
-   "publishedAt": "2017-03-06"
-  },
-  {
-   "href": "https://www.gamespress.com/uk-UA/ENHANCED-NEON-GENESIS-EVANGELION-COLLABORATION-NOW-LIVE-IN-PUZZLE-DRAG",
-   "label": "GungHo Online Entertainment（新聞稿）",
-   "publishedAt": "2015-11-17"
-  },
-  {
-   "href": "https://www.gamespress.com/it/EVANGELION-COLLABORATION-COMING-TO-PUZZLE-DRAGONS",
-   "label": "GungHo Online Entertainment（新聞稿）",
-   "publishedAt": "2014-02-20"
-  },
-  {
-   "href": "https://www.gamespress.com/ru/EVANGELION-COLLABORATION-NOW-LIVE-IN-PUZZLE-DRAGONS",
-   "label": "GungHo Online Entertainment（新聞稿）",
-   "publishedAt": "2014-03-17"
-  }
- ],
- "i18n": {
-  "t": [
-   "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020）",
-   "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020）",
-   "《Puzzle & Dragons》EVA 联乘反复举办（2013–2020）",
-   "Puzzle & Dragons EVA collabs return repeatedly (2013–2020)",
-   "『パズル&ドラゴンズ』エヴァコラボの反復開催（2013–2020）",
-   "《퍼즐앤드래곤》 EVA 콜라보 반복 개최 (2013–2020)",
-   "Colaboraciones EVA repetidas en Puzzle & Dragons (2013–2020)",
-   "Collaborations EVA répétées dans Puzzle & Dragons (2013–2020)"
+  "id": "gm3",
+  "category": "games",
+  "order": 62,
+  "regions": [
+    "jp",
+    "global"
   ],
-  "o": [
-   "GungHo Online Entertainment",
-   "GungHo Online Entertainment",
-   "GungHo Online Entertainment",
-   "GungHo Online Entertainment",
-   "GungHo Online Entertainment",
-   "GungHo Online Entertainment",
-   "GungHo Online Entertainment",
-   "GungHo Online Entertainment"
+  "search": "Puzzle & Dragons パズドラ GungHo ガンホー Evangelion collab North America 北米版 Gendoh Egg Machine Magic Stones Monster Exchange 2020|cat.collab",
+  "searchIdx": 732,
+  "unconfirmed": false,
+  "titleFallback": "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020）",
+  "images": [
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-60aebc215657c9ad8c1a8c220fce8321.webp",
+      "alt": "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4e7fce00fb19d202024ecac566d15aeb.webp",
+      "alt": "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 1",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c536ede5176b77023e2cdae296a705a6.webp",
+      "alt": "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 2",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74c5ea96e1644a2ab244b9bc62bfd6a9.webp",
+      "alt": "EVANGELION × Puzzle & Dragons 合作登陸橫幅，真嗣與麗",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2020-08-06"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bf4ec5d38b355ee92b1abaccc91adee6.webp",
+      "alt": "NEW EVOLUTIONS & UPGRADES! Q 版麗與真嗣橫幅",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2020-08-06"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b3574dd240757f1437c8222ae623e07e.webp",
+      "alt": "EVA MEMORIAL EGG MACHINE 圖",
+      "altKey": "gal5",
+      "strip": 1,
+      "stage": "2020-08-06"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-df6da559b9b380d58f17749f5355b2c2.webp",
+      "alt": "1 MAGIC STONE + EVA EGG MACHINE 禮包圖",
+      "altKey": "gal6",
+      "strip": 1,
+      "stage": "2020-08-06"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-632befa182be312e186f6b951a25df4f.webp",
+      "alt": "10 MAGIC STONE + EVA GENDOH EGG MACHINE 禮包圖",
+      "altKey": "gal7",
+      "strip": 1,
+      "stage": "2020-08-06"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-118ab281fd1523f20902a7a4b3a419c4.webp",
+      "alt": "駕駛員圖案 Evangelion Orbs Skin 寶珠棋盤",
+      "altKey": "gal8",
+      "strip": 1,
+      "stage": "2020-08-06"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0a3532033a5352ed0d3c34a4837c12b5.webp",
+      "alt": "20 MAGIC STONE + ★6 & ★7 EVA EGG MACHINE 禮包圖",
+      "altKey": "gal9",
+      "strip": 1,
+      "stage": "2020-08-06"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d2f9ff304082b55cad823ff47812529a.webp",
+      "alt": "特別地下城 EVANGELION ANGELS INVADE 使徒圖",
+      "altKey": "gal10",
+      "strip": 1,
+      "stage": "2020-08-06"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-913594ab202d68af09220fbb875c23b8.webp",
+      "alt": "銅、銀、金 Evangelion Medal（初號機圖案），敵人擊敗掉落",
+      "altKey": "gal11",
+      "strip": 1,
+      "stage": "2020-08-06"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f825448bafaa00ae1eddadf618bec038.webp",
+      "alt": "EVANGELION CHALLENGE! 一次性地下城獎勵圖",
+      "altKey": "gal12",
+      "strip": 1,
+      "stage": "2020-08-06"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6a17c1d610ef4d6d08c7eada5d50e13c.webp",
+      "alt": "怪物交換所：貳號機、Pen Pen 與初號機玩偶",
+      "altKey": "gal13",
+      "strip": 1,
+      "stage": "2020-08-06"
+    }
   ],
-  "s": [
-   "《Puzzle & Dragons》2013 年首辦 EVA 聯乘，其後多次復刻至 2020 年。 北美版另於 2017 年 3 月 6 日至 12 日舉行合作，新增怪物服裝麗、薰等角色。 北美版另於 2015 年 11 月 16 日至 29 日舉行強化版合作，新增究極進化與 EVA TAMADRA。",
-   "《Puzzle & Dragons》2013 年首辦 EVA 聯乘，之後多次復刻至 2020 年。 北美版另喺 2017 年 3 月 6 日至 12 日舉行合作，新增怪物服裝麗、薰等角色。 北美版另喺 2015 年 11 月 16 日至 29 日舉行強化版合作，新增究極進化同 EVA TAMADRA。",
-   "《Puzzle & Dragons》2013 年首办 EVA 联乘，其后多次复刻至 2020 年。 北美版另于 2017 年 3 月 6 日至 12 日举行合作，新增怪物服装丽、薰等角色。 北美版另于 2015 年 11 月 16 日至 29 日举行强化版合作，新增究极进化与 EVA TAMADRA。",
-   "Puzzle & Dragons first crossed over with Evangelion in 2013 and reran it repeatedly to 2020. The North American version also ran the collaboration on 6–12 March 2017, adding Rei, Kaworu and others in monster regalia. The North American version also ran the enhanced collaboration on 16–29 November 2015, adding Ultimate Evolutions and Eva TAMADRAs.",
-   "『パズル＆ドラゴンズ』は2013年に初コラボし、2020年まで繰り返し復刻された。 北米版でも2017年3月6日～12日にコラボが開催され、モンスター衣装のレイ、カヲルらが新規登場した。 北米版では2015年11月16日～29日にも強化版コラボが開催され、究極進化とエヴァたまドラが追加された。",
-   "《퍼즐앤드래곤》은 2013년 첫 콜라보 후 2020년까지 반복 복각됐다. 북미판에서도 2017년 3월 6일~12일에 콜라보가 개최돼 몬스터 복장의 레이, 카오루 등이 새로 등장했다. 북미판에서도 2015년 11월 16일부터 29일까지 강화판 콜라보가 개최돼 궁극진화와 에바 타마도라가 추가됐다.",
-   "Puzzle & Dragons colaboró primero con Evangelion en 2013 y lo repitió hasta 2020. La versión norteamericana también celebró la colaboración del 6 al 12 de marzo de 2017, añadiendo a Rei, Kaworu y otros con atuendos de monstruos. La versión norteamericana también celebró la colaboración mejorada del 16 al 29 de noviembre de 2015, añadiendo Evoluciones Definitivas y TAMADRA Eva.",
-   "Puzzle & Dragons a d'abord collaboré avec Evangelion en 2013 et l'a répété jusqu'en 2020. La version nord-américaine a aussi tenu la collaboration du 6 au 12 mars 2017, ajoutant Rei, Kaworu et d'autres en costumes de monstres. La version nord-américaine a aussi tenu la collaboration renforcée du 16 au 29 novembre 2015, ajoutant des Évolutions Ultimes et des TAMADRA Eva."
+  "sources": [
+    {
+      "href": "https://prtimes.jp/main/html/rd/p/000000894.000025063.html",
+      "label": "prtimes.jp",
+      "publishedAt": null
+    },
+    {
+      "href": "https://pad.gungho.jp/member/collabo/evangelion/200626/memorial.html",
+      "label": "GungHo 公式",
+      "publishedAt": "2020-06-26"
+    },
+    {
+      "href": "http://www.inside-games.jp/article/2013/05/24/66800.html",
+      "label": "INSIDE",
+      "publishedAt": "2013-05-24"
+    },
+    {
+      "href": "https://www.puzzleanddragons.us/single-post/2020/08/06/Evangelion-Collab-Arrives",
+      "label": "GungHo Online Entertainment America",
+      "publishedAt": "2020-08-06"
+    },
+    {
+      "href": "https://www.animenewsnetwork.com/press-release/2017-03-06/evangelion-returns-to-puzzle-and-dragons-with-all-new-characters/.113065",
+      "label": "GungHo Online Entertainment America（新聞稿）",
+      "publishedAt": "2017-03-06"
+    },
+    {
+      "href": "https://www.gamespress.com/uk-UA/ENHANCED-NEON-GENESIS-EVANGELION-COLLABORATION-NOW-LIVE-IN-PUZZLE-DRAG",
+      "label": "GungHo Online Entertainment（新聞稿）",
+      "publishedAt": "2015-11-17"
+    },
+    {
+      "href": "https://www.gamespress.com/it/EVANGELION-COLLABORATION-COMING-TO-PUZZLE-DRAGONS",
+      "label": "GungHo Online Entertainment（新聞稿）",
+      "publishedAt": "2014-02-20"
+    },
+    {
+      "href": "https://www.gamespress.com/ru/EVANGELION-COLLABORATION-NOW-LIVE-IN-PUZZLE-DRAGONS",
+      "label": "GungHo Online Entertainment（新聞稿）",
+      "publishedAt": "2014-03-17"
+    }
   ],
-  "p": [
-   "<h4>聯動概要</h4><p>GungHo《Puzzle & Dragons》於 2013 年 5 月首次與新劇場版聯乘，推出使徒地下城與駕駛員蛋機，讓真嗣、麗、明日香等角色成為可收集的怪物；其後 2014 年兩度、2015 年與 2016 年再辦，內容逐步追加究極進化與新角色。2020 年 6 月相隔約四年再度舉辦，新增「真嗣＆麗」、碇源堂與初號機，首次加入以五名駕駛員為圖案的寶珠外觀，並設怪物交換所與合作地下城；同年 8 月亦於海外版舉行。</p><h4>內容與展開</h4><p>聯乘角色涵蓋駕駛員、機體與使徒，是該作早期大型跨界活動之一。</p><h4>記錄要點</h4><p>地下城以使徒為敵人，合作模式亦可三人協力挑戰。</p><p>2013 年首回階段：Puzzle & Dragons×EVA 新劇場版合作 2013 年 5 月 27 日開始，Fan 2013 感謝祭公開登場角色；EVA CUSTOM 合作商品可 DIY 選擇 6 種圖案（碇真嗣、綾波零、明日香、真希波、渚薰、組合圖案）、顏色與款式，製成 T 恤、手機殼、環保袋。</p><h4>北美版（2020）</h4><p>北美版於 2020 年 8 月 10 日 00:00 至 8 月 23 日 23:59（UTC-8）舉行合作，新增 ★7 真嗣＆麗、★6 初號機、★5 碇源堂（Gendoh），設 Eva Egg Machine（每抽 5 Magic Stones）、登入 Memorial 抽、合作地下城、怪物交換所及 US$0.99／US$9.99／US$19.99 禮包。</p><p>北美版另於 2017 年 3 月 6 日至 12 日舉行合作，新增怪物服裝麗、薰等角色。</p><p>北美版另於 2015 年 11 月 16 日至 29 日舉行強化版合作，新增究極進化與 EVA TAMADRA。</p><p>2014 年美國與歐洲版：合作於 3 月 17 日上線，設九大使徒地城與初號機造型稀有蛋機，含真嗣、麗、明日香、真希波、薰與美里，及覺醒技能與究極進化。</p>",
-   "<h4>聯動概要</h4><p>GungHo《Puzzle & Dragons》喺 2013 年 5 月首次與新劇場版聯乘，推出使徒地下城同駕駛員蛋機，畀真嗣、麗、明日香等角色成為可收集嘅怪物；之後 2014 年兩度、2015 年同 2016 年再辦，內容逐步追加究極進化同新角色。2020 年 6 月相隔約四年再度舉辦，新增「真嗣＆麗」、碇源堂同初號機，首次加入以五名駕駛員為圖案嘅寶珠外觀，並設怪物交換所同合作地下城；同年 8 月亦於海外版舉行。</p><h4>內容同展開</h4><p>聯乘角色涵蓋駕駛員、機體同使徒，係該作早期大型跨界活動之一。</p><h4>記錄要點</h4><p>地下城以使徒為敵人，合作模式亦可三人協力挑戰。</p><p>2013 年首回階段：Puzzle & Dragons×EVA 新劇場版合作 2013 年 5 月 27 日開始，Fan 2013 感謝祭公開登場角色；EVA CUSTOM 合作商品可 DIY 選擇 6 種圖案（碇真嗣、綾波零、明日香、真希波、渚薰、組合圖案）、顏色與款式，製成 T 恤、手機殼、環保袋。</p><h4>北美版（2020）</h4><p>北美版喺 2020 年 8 月 10 日 00:00 至 8 月 23 日 23:59（UTC-8）舉行合作，新增 ★7 真嗣＆麗、★6 初號機、★5 碇源堂（Gendoh），設 Eva Egg Machine（每抽 5 Magic Stones）、登入 Memorial 抽、合作地下城、怪物交換所同 US$0.99／US$9.99／US$19.99 禮包。</p><p>北美版另喺 2017 年 3 月 6 日至 12 日舉行合作，新增怪物服裝麗、薰等角色。</p><p>北美版另喺 2015 年 11 月 16 日至 29 日舉行強化版合作，新增究極進化同 EVA TAMADRA。</p><p>2014 年美國同歐洲版：合作喺 3 月 17 日上線，設九大使徒地城同初號機造型稀有蛋機，含真嗣、麗、明日香、真希波、薰同美里，及覺醒技能同究極進化。</p>",
-   "<h4>联动概要</h4><p>GungHo《Puzzle & Dragons》于 2013 年 5 月首次与新剧场版联乘，推出使徒地下城与驾驶员蛋机，让真嗣、丽、明日香等角色成为可收集的怪物；其后 2014 年两度、2015 年与 2016 年再办，内容逐步追加究极进化与新角色。2020 年 6 月相隔约四年再度举办，新增「真嗣＆丽」、碇源堂与初号机，首次加入以五名驾驶员为图案的宝珠外观，并设怪物交换所与合作地下城；同年 8 月亦于海外版举行。</p><h4>内容与展开</h4><p>联乘角色涵盖驾驶员、机体与使徒，是该作早期大型跨界活动之一。</p><h4>记录要点</h4><p>地下城以使徒为敌人，合作模式亦可三人协力挑战。</p><p>2013 年首回阶段：Puzzle & Dragons×EVA 新剧场版合作 2013 年 5 月 27 日开始，Fan 2013 感谢祭公开登场角色；EVA CUSTOM 合作商品可 DIY 选择 6 种图案（碇真嗣、绫波零、明日香、真希波、渚薰、组合图案）、颜色与款式，制成 T 恤、手机壳、环保袋。</p><h4>北美版（2020）</h4><p>北美版于 2020 年 8 月 10 日 00:00 至 8 月 23 日 23:59（UTC-8）举行合作，新增 ★7 真嗣＆丽、★6 初号机、★5 碇源堂（Gendoh），设 Eva Egg Machine（每抽 5 Magic Stones）、登录 Memorial 抽、合作地下城、怪物交换所及 US$0.99／US$9.99／US$19.99 礼包。</p><p>北美版另于 2017 年 3 月 6 日至 12 日举行合作，新增怪物服装丽、薰等角色。</p><p>北美版另于 2015 年 11 月 16 日至 29 日举行强化版合作，新增究极进化与 EVA TAMADRA。</p><p>2014 年美国与欧洲版：合作于 3 月 17 日上线，设九大使徒地城与初号机造型稀有蛋机，含真嗣、丽、明日香、真希波、薰与美里，及觉醒技能与究极进化。</p>",
-   "<h4>Collaboration overview</h4><p>GungHo's Puzzle & Dragons first collaborated with the Rebuild films in May 2013, adding Angel dungeons and a pilot egg machine so Shinji, Rei and Asuka became collectible monsters; it returned twice in 2014 and again in 2015 and 2016 with ultimate evolutions and new characters.</p><h4>What was released</h4><p>After about four years it returned in June 2020 with Shinji & Rei, Gendo and Unit-01, the first orb skin featuring five pilots, a monster exchange and co-op dungeons, reaching the overseas version that August.</p><h4>Record notes</h4><p>Pilots, units and Angels all appeared in one of the game's early major crossovers.</p><p>2013 first stage: Puzzle & Dragons × Evangelion collaboration began 27 May 2013, characters revealed at Fan 2013 thanksgiving festival; EVA CUSTOM goods let buyers DIY 6 designs (Shinji, Rei, Asuka, Mari, Kaworu, group), colours and items — T-shirts, phone cases, eco bags.</p><h4>North America (2020)</h4><p>The North American version ran the collab from 00:00 on 10 August to 23:59 on 23 August 2020 (UTC-8), adding ★7 Shinji&amp;Rei, ★6 Eva Unit-01 and ★5 Gendoh Ikari, with the Eva Egg Machine (5 Magic Stones per pull), a login Memorial pull, collab dungeons, Monster Exchange and US$0.99 / US$9.99 / US$19.99 bundles.</p><p>The North American version also ran the collaboration on 6–12 March 2017, adding Rei, Kaworu and others in monster regalia.</p><p>The North American version also ran the enhanced collaboration on 16–29 November 2015, adding Ultimate Evolutions and Eva TAMADRAs.</p><p>US and Europe 2014: the collaboration went live on 17 March with a nine-Angel dungeon and a Unit-01 Rare Egg Machine featuring Shinji, Rei, Asuka, Mari, Kaworu and Misato, plus Awoken Skills and Ultimate Evolutions.</p>",
-   "<h4>コラボ概要</h4><p>ガンホー『パズル＆ドラゴンズ』は2013年5月に新劇場版と初コラボし、使徒ダンジョンとパイロットのガチャでシンジ・レイ・アスカらが集められるモンスターになった。以後2014年に2回、2015年と2016年にも開催され、究極進化や新キャラが追加された。</p><h4>内容と展開</h4><p>約4年ぶりの2020年6月には「シンジ＆レイ」、碇ゲンドウ、初号機が新規参戦し、5人のパイロットを描いたきせかえドロップが初登場、モンスター交換所や協力ダンジョンも用意され、同年8月には海外版でも行われた。</p><h4>記録メモ</h4><p>パイロット・機体・使徒が揃う初期の大型コラボの一つである。</p><p>2013年初回段階：Puzzle & Dragons×EVA新劇場版コラボ2013年5月27日開始、Fan 2013感謝祭で登場キャラクター公開、EVA CUSTOM商品は6種図案（碇シンジ、綾波レイ、アスカ、マリ、渚カヲル、組合）、色と款式をDIY選択しTシャツ・スマホケース・エコバッグ。</p><h4>北米版（2020）</h4><p>北米版は2020年8月10日00:00–8月23日23:59（UTC-8）に開催し、★7シンジ＆レイ、★6初号機、★5碇ゲンドウ（Gendoh）を追加。Eva Egg Machine（1回5 Magic Stones）、ログインMemorial、コラボダンジョン、モンスター交換所、US$0.99／US$9.99／US$19.99セットを用意した。</p><p>北米版でも2017年3月6日～12日にコラボが開催され、モンスター衣装のレイ、カヲルらが新規登場した。</p><p>北米版では2015年11月16日～29日にも強化版コラボが開催され、究極進化とエヴァたまドラが追加された。</p><p>2014年アメリカ・ヨーロッパ版：コラボは3月17日に開始し、9体の使徒ダンジョンと、シンジ、レイ、アスカ、マリ、カヲル、ミサトが登場する初号機型レアガチャ、覚醒スキルと究極進化があった。</p>",
-   "<h4>콜라보 개요</h4><p>겅호 《퍼즐앤드래곤》은 2013년 5월 신극장판과 처음 콜라보해 사도 던전과 파일럿 가챠로 신지·레이·아스카 등이 모을 수 있는 몬스터가 됐다.이후 2014년 두 번, 2015년과 2016년에도 열려 궁극진화와 새 캐릭터가 추가됐다.</p><h4>내용과 전개</h4><p>약 4년 만인 2020년 6월에는 '신지&레이', 이카리 겐도, 초호기가 신규 참전하고 파일럿 5명을 그린 드롭 스킨이 처음 등장했으며 몬스터 교환소와 협력 던전도 마련되어 같은 해 8월 해외판에서도 열렸다.</p><h4>기록 요점</h4><p>파일럿·기체·사도가 모인 초기 대형 콜라보 중 하나다.</p><p>2013년 첫 단계: Puzzle & Dragons × EVA 신극장판 콜라보 2013년 5월 27일 시작, Fan 2013 감사제 등장 캐릭터 공개, EVA CUSTOM 상품은 6종 도안(신지, 레이, 아스카, 마리, 카오루, 조합), 색상과 종류 DIY 선택해 티셔츠·폰케이스·에코백.</p><h4>북미판(2020)</h4><p>북미판은 2020년 8월 10일 00:00–8월 23일 23:59(UTC-8) 개최해 ★7 신지&레이, ★6 초호기, ★5 이카리 겐도(Gendoh)를 추가. Eva Egg Machine(1회 5 Magic Stones), 로그인 Memorial, 콜라보 던전, 몬스터 교환소, US$0.99/US$9.99/US$19.99 패키지를 마련했다.</p><p>북미판에서도 2017년 3월 6일~12일에 콜라보가 개최돼 몬스터 복장의 레이, 카오루 등이 새로 등장했다.</p><p>북미판에서도 2015년 11월 16일부터 29일까지 강화판 콜라보가 개최돼 궁극진화와 에바 타마도라가 추가됐다.</p><p>2014년 미국·유럽판: 콜라보는 3월 17일 시작됐고, 사도 9명의 던전과 신지, 레이, 아스카, 마리, 카오루, 미사토가 등장하는 초호기형 레어 에그 머신, 각성 스킬과 궁극진화가 있었다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>Puzzle & Dragons de GungHo colaboró por primera vez con Rebuild en mayo de 2013, con mazmorras de Ángeles y una máquina de huevos de pilotos para que Shinji, Rei y Asuka fueran monstruos coleccionables; volvió dos veces en 2014 y de nuevo en 2015 y 2016 con evoluciones definitivas y nuevos personajes.</p><h4>Contenido y despliegue</h4><p>Tras unos cuatro años regresó en junio de 2020 con Shinji & Rei, Gendo y la Unidad-01, el primer aspecto de orbes con cinco pilotos, intercambio de monstruos y mazmorras cooperativas, llegando a la versión internacional en agosto.</p><h4>Notas del registro</h4><p>Pilotos, unidades y Ángeles aparecieron en uno de sus primeros grandes crossovers.</p><p>Primera etapa 2013: colaboración Puzzle & Dragons × Evangelion desde 27 may 2013, personajes en Fan 2013; productos EVA CUSTOM DIY 6 diseños (Shinji, Rei, Asuka, Mari, Kaworu, grupo), colores y artículos: camisetas, fundas, bolsas.</p><h4>Norteamérica (2020)</h4><p>La versión norteamericana celebró la colaboración del 10 de agosto a las 00:00 al 23 de agosto de 2020 a las 23:59 (UTC-8), con ★7 Shinji&amp;Rei, ★6 Unidad-01 y ★5 Gendoh Ikari, Eva Egg Machine (5 Magic Stones), tirada Memorial, mazmorras, intercambio y paquetes de US$0.99 / US$9.99 / US$19.99.</p><p>La versión norteamericana también celebró la colaboración del 6 al 12 de marzo de 2017, añadiendo a Rei, Kaworu y otros con atuendos de monstruos.</p><p>La versión norteamericana también celebró la colaboración mejorada del 16 al 29 de noviembre de 2015, añadiendo Evoluciones Definitivas y TAMADRA Eva.</p><p>EE. UU. y Europa 2014: la colaboración se activó el 17 de marzo con una mazmorra de nueve Ángeles y una Máquina de Huevos Raros Unidad-01 con Shinji, Rei, Asuka, Mari, Kaworu y Misato, además de Habilidades Despiertas y Evoluciones Definitivas.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>Puzzle & Dragons de GungHo a collaboré pour la première fois avec Rebuild en mai 2013, avec donjons d'Anges et machine à œufs de pilotes rendant Shinji, Rei et Asuka collectionnables ; retour deux fois en 2014 puis en 2015 et 2016 avec évolutions ultimes et nouveaux personnages.</p><h4>Contenu et déploiement</h4><p>Après environ quatre ans, retour en juin 2020 avec Shinji & Rei, Gendo et l'Unité-01, premier skin d'orbes aux cinq pilotes, échange de monstres et donjons coop, puis version internationale en août.</p><h4>Notes du registre</h4><p>Pilotes, unités et Anges figuraient dans l'un de ses premiers grands crossovers.</p><p>Première étape 2013 : collaboration Puzzle & Dragons × Evangelion dès le 27 mai 2013, personnages au Fan 2013 ; produits EVA CUSTOM DIY 6 motifs (Shinji, Rei, Asuka, Mari, Kaworu, groupe), couleurs et articles : t-shirts, coques, sacs.</p><h4>Amérique du Nord (2020)</h4><p>La version nord-américaine a tenu la collaboration du 10 août 00:00 au 23 août 2020 23:59 (UTC-8), avec ★7 Shinji&amp;Rei, ★6 Unité-01 et ★5 Gendoh Ikari, Eva Egg Machine (5 Magic Stones), tirage Memorial, donjons, échange et packs US$0.99 / US$9.99 / US$19.99.</p><p>La version nord-américaine a aussi tenu la collaboration du 6 au 12 mars 2017, ajoutant Rei, Kaworu et d'autres en costumes de monstres.</p><p>La version nord-américaine a aussi tenu la collaboration renforcée du 16 au 29 novembre 2015, ajoutant des Évolutions Ultimes et des TAMADRA Eva.</p><p>États-Unis et Europe 2014 : la collaboration a débuté le 17 mars avec un donjon aux neuf Anges et une Machine à Œufs Rares Unité-01 avec Shinji, Rei, Asuka, Mari, Kaworu et Misato, plus des compétences éveillées et des Évolutions Ultimes.</p>"
+  "i18n": {
+    "t": [
+      "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020）",
+      "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020）",
+      "《Puzzle & Dragons》EVA 联乘反复举办（2013–2020）",
+      "Puzzle & Dragons EVA collabs return repeatedly (2013–2020)",
+      "『パズル&ドラゴンズ』エヴァコラボの反復開催（2013–2020）",
+      "《퍼즐앤드래곤》 EVA 콜라보 반복 개최 (2013–2020)",
+      "Colaboraciones EVA repetidas en Puzzle & Dragons (2013–2020)",
+      "Collaborations EVA répétées dans Puzzle & Dragons (2013–2020)"
+    ],
+    "o": [
+      "GungHo Online Entertainment",
+      "GungHo Online Entertainment",
+      "GungHo Online Entertainment",
+      "GungHo Online Entertainment",
+      "GungHo Online Entertainment",
+      "GungHo Online Entertainment",
+      "GungHo Online Entertainment",
+      "GungHo Online Entertainment"
+    ],
+    "s": [
+      "《Puzzle & Dragons》2013 年首辦 EVA 聯乘，其後在日本及海外版多次復刻至 2020 年，包括 2020 年 8 月北美版合作。",
+      "《Puzzle & Dragons》2013 年首辦 EVA 聯乘，其後在日本及海外版多次復刻至 2020 年，包括 2020 年 8 月北美版合作。",
+      "《Puzzle & Dragons》2013 年首办 EVA 联动，其后在日本及海外版多次复刻至 2020 年，包括 2020 年 8 月北美版合作。",
+      "Puzzle & Dragons first crossed over with Evangelion in 2013 and reran it repeatedly in Japanese and overseas versions to 2020, including the North American collab in August 2020.",
+      "『パズル＆ドラゴンズ』は2013年に初コラボし、2020年8月の北米版を含め2020年まで日本版・海外版で繰り返し復刻された。",
+      "《퍼즐앤드래곤》은 2013년 첫 콜라보 후 2020년 8월 북미판을 포함해 2020년까지 일본판·해외판에서 반복 복각됐다.",
+      "Puzzle & Dragons colaboró primero con Evangelion en 2013 y lo repitió en versiones japonesa y extranjeras hasta 2020, incluida la colaboración norteamericana de agosto de 2020.",
+      "Puzzle & Dragons a d’abord collaboré avec Evangelion en 2013 et l’a répété dans les versions japonaise et étrangères jusqu’en 2020, dont la collaboration nord-américaine d’août 2020."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>GungHo《Puzzle & Dragons》於 2013 年 5 月首次與新劇場版聯乘，推出使徒地下城與駕駛員蛋機，讓真嗣、麗、明日香等角色成為可收集的怪物；其後 2014 年兩度、2015 年與 2016 年再辦，內容逐步追加究極進化與新角色。2020 年 6 月相隔約四年再度舉辦，新增「真嗣＆麗」、碇源堂與初號機，首次加入以五名駕駛員為圖案的寶珠外觀，並設怪物交換所與合作地下城；同年 8 月亦於海外版舉行。</p><h4>內容與展開</h4><p>聯乘角色涵蓋駕駛員、機體與使徒，是該作早期大型跨界活動之一。</p><h4>記錄要點</h4><p>地下城以使徒為敵人，合作模式亦可三人協力挑戰。</p><p>2013 年首回階段：Puzzle & Dragons×EVA 新劇場版合作 2013 年 5 月 27 日開始，Fan 2013 感謝祭公開登場角色；EVA CUSTOM 合作商品可 DIY 選擇 6 種圖案（碇真嗣、綾波零、明日香、真希波、渚薰、組合圖案）、顏色與款式，製成 T 恤、手機殼、環保袋。</p><h4>2020-08-06｜北美版合作（8 月 10–23 日）</h4><p>北美版於 2020 年 8 月 10 日 00:00 至 8 月 23 日 23:59（UTC-8）舉行合作，新增 ★7 真嗣＆麗、★6 初號機、★5 碇源堂（Gendoh），設 Eva Egg Machine（每抽 5 Magic Stones）、登入 Memorial 抽、合作地下城、怪物交換所及 US$0.99／US$9.99／US$19.99 禮包。</p><p>真嗣＆麗新增究極進化與輔助進化，覺醒真嗣＆薰＆13 號機、Yamato Takeru Regalia 明日香等新增輔助進化，多名回歸角色強化；Eva Egg Machine 角色以 Lv50、HP／ATK／RCV 其中一項 +50 登場。登入 Memorial 抽經遊戲內郵件派發，領取至 8 月 24 日 23:59（UTC-8）。三款禮包每 ID 各限購一次並經郵件派發，首次取得碇源堂解鎖駕駛員圖案寶珠外觀。地下城包括合作地下城、3 人合作與一次性 Challenge（通關送 Memorial 一抽及 2 枚虹色獎牌，體力上限不足時不顯示）；怪物交換所可換真嗣＆麗、TAMADRA 與玩偶等，隊伍中角色不可選作交換素材。官方註明圖片與數據開發中、活動可能未預告變更。詳見<a href=\"/news/puzzle-and-dragons-evangelion-collab-ran-in-north-america-1023-august-2020/\">2020 年 8 月 6 日記錄</a>。</p><p>北美版另於 2017 年 3 月 6 日至 12 日舉行合作，新增怪物服裝麗、薰等角色。</p><p>北美版另於 2015 年 11 月 16 日至 29 日舉行強化版合作，新增究極進化與 EVA TAMADRA。</p><p>2014 年美國與歐洲版：合作於 3 月 17 日上線，設九大使徒地城與初號機造型稀有蛋機，含真嗣、麗、明日香、真希波、薰與美里，及覺醒技能與究極進化。</p>",
+      "<h4>聯動概要</h4><p>GungHo《Puzzle & Dragons》於 2013 年 5 月首次與新劇場版聯乘，推出使徒地下城與駕駛員蛋機，讓真嗣、麗、明日香等角色成為可收集的怪物；其後 2014 年兩度、2015 年與 2016 年再辦，內容逐步追加究極進化與新角色。2020 年 6 月相隔約四年再度舉辦，新增「真嗣＆麗」、碇源堂與初號機，首次加入以五名駕駛員為圖案的寶珠外觀，並設怪物交換所與合作地下城；同年 8 月亦於海外版舉行。</p><h4>內容與展開</h4><p>聯乘角色涵蓋駕駛員、機體與使徒，是該作早期大型跨界活動之一。</p><h4>記錄要點</h4><p>地下城以使徒為敵人，合作模式亦可三人協力挑戰。</p><p>2013 年首回階段：Puzzle & Dragons×EVA 新劇場版合作 2013 年 5 月 27 日開始，Fan 2013 感謝祭公開登場角色；EVA CUSTOM 合作商品可 DIY 選擇 6 種圖案（碇真嗣、綾波零、明日香、真希波、渚薰、組合圖案）、顏色與款式，製成 T 恤、手機殼、環保袋。</p><h4>2020-08-06｜北美版合作（8 月 10–23 日）</h4><p>北美版於 2020 年 8 月 10 日 00:00 至 8 月 23 日 23:59（UTC-8）舉行合作，新增 ★7 真嗣＆麗、★6 初號機、★5 碇源堂（Gendoh），設 Eva Egg Machine（每抽 5 Magic Stones）、登入 Memorial 抽、合作地下城、怪物交換所及 US$0.99／US$9.99／US$19.99 禮包。</p><p>真嗣＆麗新增究極進化與輔助進化，覺醒真嗣＆薰＆13 號機、Yamato Takeru Regalia 明日香等新增輔助進化，多名回歸角色強化；Eva Egg Machine 角色以 Lv50、HP／ATK／RCV 其中一項 +50 登場。登入 Memorial 抽經遊戲內郵件派發，領取至 8 月 24 日 23:59（UTC-8）。三款禮包每 ID 各限購一次並經郵件派發，首次取得碇源堂解鎖駕駛員圖案寶珠外觀。地下城包括合作地下城、3 人合作與一次性 Challenge（通關送 Memorial 一抽及 2 枚虹色獎牌，體力上限不足時不顯示）；怪物交換所可換真嗣＆麗、TAMADRA 與玩偶等，隊伍中角色不可選作交換素材。官方註明圖片與數據開發中、活動可能未預告變更。詳見<a href=\"/news/puzzle-and-dragons-evangelion-collab-ran-in-north-america-1023-august-2020/\">2020 年 8 月 6 日記錄</a>。</p><p>北美版另於 2017 年 3 月 6 日至 12 日舉行合作，新增怪物服裝麗、薰等角色。</p><p>北美版另於 2015 年 11 月 16 日至 29 日舉行強化版合作，新增究極進化與 EVA TAMADRA。</p><p>2014 年美國與歐洲版：合作於 3 月 17 日上線，設九大使徒地城與初號機造型稀有蛋機，含真嗣、麗、明日香、真希波、薰與美里，及覺醒技能與究極進化。</p>",
+      "<h4>联动概要</h4><p>GungHo《Puzzle & Dragons》于 2013 年 5 月首次与新剧场版联乘，推出使徒地下城与驾驶员蛋机，让真嗣、丽、明日香等角色成为可收集的怪物；其后 2014 年两度、2015 年与 2016 年再办，内容逐步追加究极进化与新角色。2020 年 6 月相隔约四年再度举办，新增「真嗣＆丽」、碇源堂与初号机，首次加入以五名驾驶员为图案的宝珠外观，并设怪物交换所与合作地下城；同年 8 月亦于海外版举行。</p><h4>内容与展开</h4><p>联乘角色涵盖驾驶员、机体与使徒，是该作早期大型跨界活动之一。</p><h4>记录要点</h4><p>地下城以使徒为敌人，合作模式亦可三人协力挑战。</p><p>2013 年首回阶段：Puzzle & Dragons×EVA 新剧场版合作 2013 年 5 月 27 日开始，Fan 2013 感谢祭公开登场角色；EVA CUSTOM 合作商品可 DIY 选择 6 种图案（碇真嗣、绫波零、明日香、真希波、渚薰、组合图案）、颜色与款式，制成 T 恤、手机壳、环保袋。</p><h4>2020-08-06｜北美版合作（8 月 10–23 日）</h4><p>北美版于 2020 年 8 月 10 日 00:00 至 8 月 23 日 23:59（UTC-8）举行合作，新增 ★7 真嗣＆丽、★6 初号机、★5 碇源堂（Gendoh），设 Eva Egg Machine（每抽 5 Magic Stones）、登录 Memorial 抽、合作地下城、怪物交换所及 US$0.99／US$9.99／US$19.99 礼包。</p><p>真嗣＆丽新增究极进化与辅助进化，觉醒真嗣＆薰＆13 号机、Yamato Takeru Regalia 明日香等新增辅助进化，多名回归角色强化；Eva Egg Machine 角色以 Lv50、HP／ATK／RCV 其中一项 +50 登场。登入 Memorial 抽经游戏内邮件派发，领取至 8 月 24 日 23:59（UTC-8）。三款礼包每 ID 各限购一次并经邮件派发，首次取得碇源堂解锁驾驶员图案宝珠外观。地下城包括合作地下城、3 人合作与一次性 Challenge（通关送 Memorial 一抽及 2 枚虹色奖牌，体力上限不足时不显示）；怪物交换所可换真嗣＆丽、TAMADRA 与玩偶等，队伍中角色不可选作交换素材。官方注明图片与数据开发中、活动可能未预告变更。详见<a href=\"/news/puzzle-and-dragons-evangelion-collab-ran-in-north-america-1023-august-2020/\">2020 年 8 月 6 日记录</a>。</p><p>北美版另于 2017 年 3 月 6 日至 12 日举行合作，新增怪物服装丽、薰等角色。</p><p>北美版另于 2015 年 11 月 16 日至 29 日举行强化版合作，新增究极进化与 EVA TAMADRA。</p><p>2014 年美国与欧洲版：合作于 3 月 17 日上线，设九大使徒地城与初号机造型稀有蛋机，含真嗣、丽、明日香、真希波、薰与美里，及觉醒技能与究极进化。</p>",
+      "<h4>Collaboration overview</h4><p>GungHo's Puzzle & Dragons first collaborated with the Rebuild films in May 2013, adding Angel dungeons and a pilot egg machine so Shinji, Rei and Asuka became collectible monsters; it returned twice in 2014 and again in 2015 and 2016 with ultimate evolutions and new characters.</p><h4>What was released</h4><p>After about four years it returned in June 2020 with Shinji & Rei, Gendo and Unit-01, the first orb skin featuring five pilots, a monster exchange and co-op dungeons, reaching the overseas version that August.</p><h4>Record notes</h4><p>Pilots, units and Angels all appeared in one of the game's early major crossovers.</p><p>2013 first stage: Puzzle & Dragons × Evangelion collaboration began 27 May 2013, characters revealed at Fan 2013 thanksgiving festival; EVA CUSTOM goods let buyers DIY 6 designs (Shinji, Rei, Asuka, Mari, Kaworu, group), colours and items — T-shirts, phone cases, eco bags.</p><h4>2020-08-06 | North America collab, 10–23 August</h4><p>The North American version ran the collab from 00:00 on 10 August to 23:59 on 23 August 2020 (UTC-8), adding ★7 Shinji&amp;Rei, ★6 Eva Unit-01 and ★5 Gendoh Ikari, with the Eva Egg Machine (5 Magic Stones per pull), a login Memorial pull, collab dungeons, Monster Exchange and US$0.99 / US$9.99 / US$19.99 bundles.</p><p>Shinji&amp;Rei gained Ultimate and Assist Evolutions, Awoken Shinji&amp;Kaworu&amp;Unit-13 and Yamato Takeru Regalia Asuka among others gained Assist Evolutions, and many returning characters were upgraded; Eva Egg Machine characters arrived at Lv50 with +50 to one of HP/ATK/RCV. The login Memorial pull arrived by in-game mail, claimable until 23:59 on 24 August (UTC-8). The three bundles were once per ID by mail, first obtaining Gendoh unlocking the pilot-patterned orb skin. Dungeons included the collab dungeon, 3-player multiplayer and a one-shot Challenge rewarding a Memorial pull and two rainbow medals, hidden when max Stamina was insufficient; Monster Exchange offered Shinji&amp;Rei, TAMADRAs and plushies, with team members unselectable as exchange material. Images and data were in development and events subject to unannounced change. See the <a href=\"/news/puzzle-and-dragons-evangelion-collab-ran-in-north-america-1023-august-2020/\">6 August 2020 record</a>.</p><p>The North American version also ran the collaboration on 6–12 March 2017, adding Rei, Kaworu and others in monster regalia.</p><p>The North American version also ran the enhanced collaboration on 16–29 November 2015, adding Ultimate Evolutions and Eva TAMADRAs.</p><p>US and Europe 2014: the collaboration went live on 17 March with a nine-Angel dungeon and a Unit-01 Rare Egg Machine featuring Shinji, Rei, Asuka, Mari, Kaworu and Misato, plus Awoken Skills and Ultimate Evolutions.</p>",
+      "<h4>コラボ概要</h4><p>ガンホー『パズル＆ドラゴンズ』は2013年5月に新劇場版と初コラボし、使徒ダンジョンとパイロットのガチャでシンジ・レイ・アスカらが集められるモンスターになった。以後2014年に2回、2015年と2016年にも開催され、究極進化や新キャラが追加された。</p><h4>内容と展開</h4><p>約4年ぶりの2020年6月には「シンジ＆レイ」、碇ゲンドウ、初号機が新規参戦し、5人のパイロットを描いたきせかえドロップが初登場、モンスター交換所や協力ダンジョンも用意され、同年8月には海外版でも行われた。</p><h4>記録メモ</h4><p>パイロット・機体・使徒が揃う初期の大型コラボの一つである。</p><p>2013年初回段階：Puzzle & Dragons×EVA新劇場版コラボ2013年5月27日開始、Fan 2013感謝祭で登場キャラクター公開、EVA CUSTOM商品は6種図案（碇シンジ、綾波レイ、アスカ、マリ、渚カヲル、組合）、色と款式をDIY選択しTシャツ・スマホケース・エコバッグ。</p><h4>2020-08-06｜北米版コラボ（8月10–23日）</h4><p>北米版は2020年8月10日00:00–8月23日23:59（UTC-8）に開催し、★7シンジ＆レイ、★6初号機、★5碇ゲンドウ（Gendoh）を追加。Eva Egg Machine（1回5 Magic Stones）、ログインMemorial、コラボダンジョン、モンスター交換所、US$0.99／US$9.99／US$19.99セットを用意した。</p><p>シンジ＆レイに究極進化とアシスト進化、覚醒シンジ＆カヲル＆第13号機やヤマトタケル装備アスカらにアシスト進化が追加され、復帰キャラクターも強化された。Eva Egg MachineのキャラクターはLv50、HP／ATK／RCVのいずれか+50で登場した。ログインMemorialはゲーム内メールで配布され、8月24日23:59（UTC-8）まで受け取れた。3種セットは各ID1回限りでメール配布、碇ゲンドウ初入手でパイロット柄ドロップスキンが解放された。ダンジョンはコラボダンジョン、3人協力、1回限りのChallenge（クリアでMemorial1回と虹メダル2枚、スタミナ上限不足時は非表示）があり、モンスター交換所ではシンジ＆レイ、たまドラ、ぬいぐるみなどが交換でき、チーム内キャラクターは交換素材に選べなかった。画像とデータは開発中で、イベントは予告なく変更される場合があった。詳しくは<a href=\"/news/puzzle-and-dragons-evangelion-collab-ran-in-north-america-1023-august-2020/\">2020年8月6日の記録</a>を参照。</p><p>北米版でも2017年3月6日～12日にコラボが開催され、モンスター衣装のレイ、カヲルらが新規登場した。</p><p>北米版では2015年11月16日～29日にも強化版コラボが開催され、究極進化とエヴァたまドラが追加された。</p><p>2014年アメリカ・ヨーロッパ版：コラボは3月17日に開始し、9体の使徒ダンジョンと、シンジ、レイ、アスカ、マリ、カヲル、ミサトが登場する初号機型レアガチャ、覚醒スキルと究極進化があった。</p>",
+      "<h4>콜라보 개요</h4><p>겅호 《퍼즐앤드래곤》은 2013년 5월 신극장판과 처음 콜라보해 사도 던전과 파일럿 가챠로 신지·레이·아스카 등이 모을 수 있는 몬스터가 됐다.이후 2014년 두 번, 2015년과 2016년에도 열려 궁극진화와 새 캐릭터가 추가됐다.</p><h4>내용과 전개</h4><p>약 4년 만인 2020년 6월에는 '신지&레이', 이카리 겐도, 초호기가 신규 참전하고 파일럿 5명을 그린 드롭 스킨이 처음 등장했으며 몬스터 교환소와 협력 던전도 마련되어 같은 해 8월 해외판에서도 열렸다.</p><h4>기록 요점</h4><p>파일럿·기체·사도가 모인 초기 대형 콜라보 중 하나다.</p><p>2013년 첫 단계: Puzzle & Dragons × EVA 신극장판 콜라보 2013년 5월 27일 시작, Fan 2013 감사제 등장 캐릭터 공개, EVA CUSTOM 상품은 6종 도안(신지, 레이, 아스카, 마리, 카오루, 조합), 색상과 종류 DIY 선택해 티셔츠·폰케이스·에코백.</p><h4>2020-08-06｜북미판 콜라보(8월 10–23일)</h4><p>북미판은 2020년 8월 10일 00:00–8월 23일 23:59(UTC-8) 개최해 ★7 신지&레이, ★6 초호기, ★5 이카리 겐도(Gendoh)를 추가. Eva Egg Machine(1회 5 Magic Stones), 로그인 Memorial, 콜라보 던전, 몬스터 교환소, US$0.99/US$9.99/US$19.99 패키지를 마련했다.</p><p>신지&레이에 궁극진화와 어시스트 진화, 각성 신지&카오루&13호기와 야마토 타케루 장비 아스카 등에 어시스트 진화가 추가됐고 복귀 캐릭터도 강화됐다. Eva Egg Machine 캐릭터는 Lv50, HP/ATK/RCV 중 하나 +50으로 등장했다. 로그인 Memorial은 게임 내 메일로 배포돼 8월 24일 23:59(UTC-8)까지 받을 수 있었다. 세 패키지는 ID당 각 1회 한정으로 메일 배포됐고 겐도를 처음 얻으면 파일럿 무늬 오브 스킨이 해금됐다. 던전은 콜라보 던전, 3인 협력, 1회 한정 Challenge(클리어 시 Memorial 1회와 무지개 메달 2개, 스태미나 상한 부족 시 표시되지 않음)가 있었고 몬스터 교환소에서는 신지&레이, 타마도라, 인형 등을 교환할 수 있었으며 팀 내 캐릭터는 교환 소재로 선택할 수 없었다. 이미지와 데이터는 개발 중이었고 이벤트는 예고 없이 변경될 수 있었다. 자세한 내용은 <a href=\"/news/puzzle-and-dragons-evangelion-collab-ran-in-north-america-1023-august-2020/\">2020년 8월 6일 기록</a> 참조.</p><p>북미판에서도 2017년 3월 6일~12일에 콜라보가 개최돼 몬스터 복장의 레이, 카오루 등이 새로 등장했다.</p><p>북미판에서도 2015년 11월 16일부터 29일까지 강화판 콜라보가 개최돼 궁극진화와 에바 타마도라가 추가됐다.</p><p>2014년 미국·유럽판: 콜라보는 3월 17일 시작됐고, 사도 9명의 던전과 신지, 레이, 아스카, 마리, 카오루, 미사토가 등장하는 초호기형 레어 에그 머신, 각성 스킬과 궁극진화가 있었다.</p>",
+      "<h4>Resumen de la colaboración</h4><p>Puzzle & Dragons de GungHo colaboró por primera vez con Rebuild en mayo de 2013, con mazmorras de Ángeles y una máquina de huevos de pilotos para que Shinji, Rei y Asuka fueran monstruos coleccionables; volvió dos veces en 2014 y de nuevo en 2015 y 2016 con evoluciones definitivas y nuevos personajes.</p><h4>Contenido y despliegue</h4><p>Tras unos cuatro años regresó en junio de 2020 con Shinji & Rei, Gendo y la Unidad-01, el primer aspecto de orbes con cinco pilotos, intercambio de monstruos y mazmorras cooperativas, llegando a la versión internacional en agosto.</p><h4>Notas del registro</h4><p>Pilotos, unidades y Ángeles aparecieron en uno de sus primeros grandes crossovers.</p><p>Primera etapa 2013: colaboración Puzzle & Dragons × Evangelion desde 27 may 2013, personajes en Fan 2013; productos EVA CUSTOM DIY 6 diseños (Shinji, Rei, Asuka, Mari, Kaworu, grupo), colores y artículos: camisetas, fundas, bolsas.</p><h4>2020-08-06 | Colaboración norteamericana, 10–23 de agosto</h4><p>La versión norteamericana celebró la colaboración del 10 de agosto a las 00:00 al 23 de agosto de 2020 a las 23:59 (UTC-8), con ★7 Shinji&amp;Rei, ★6 Unidad-01 y ★5 Gendoh Ikari, Eva Egg Machine (5 Magic Stones), tirada Memorial, mazmorras, intercambio y paquetes de US$0.99 / US$9.99 / US$19.99.</p><p>Shinji&amp;Rei obtuvo Evoluciones Definitiva y de Asistencia, Shinji&amp;Kaworu&amp;Unidad-13 Despierto y Asuka Yamato Takeru Regalia entre otros obtuvieron Evoluciones de Asistencia, y muchos personajes que volvían fueron mejorados; los personajes de Eva Egg Machine llegaban a Lv50 con +50 en HP, ATK o RCV. La tirada Memorial de inicio de sesión llegó por correo del juego, reclamable hasta las 23:59 del 24 de agosto (UTC-8). Los tres paquetes eran una vez por ID por correo, y obtener a Gendoh por primera vez desbloqueaba el aspecto de orbes con pilotos. Las mazmorras incluían la de colaboración, multijugador de 3 y un Challenge único con una tirada Memorial y dos medallas arcoíris, oculto si la resistencia máxima era insuficiente; el intercambio ofrecía Shinji&amp;Rei, TAMADRA y peluches, sin poder usar miembros del equipo como material. Imágenes y datos estaban en desarrollo y los eventos podían cambiar sin aviso. Véase el <a href=\"/news/puzzle-and-dragons-evangelion-collab-ran-in-north-america-1023-august-2020/\">registro del 6 de agosto de 2020</a>.</p><p>La versión norteamericana también celebró la colaboración del 6 al 12 de marzo de 2017, añadiendo a Rei, Kaworu y otros con atuendos de monstruos.</p><p>La versión norteamericana también celebró la colaboración mejorada del 16 al 29 de noviembre de 2015, añadiendo Evoluciones Definitivas y TAMADRA Eva.</p><p>EE. UU. y Europa 2014: la colaboración se activó el 17 de marzo con una mazmorra de nueve Ángeles y una Máquina de Huevos Raros Unidad-01 con Shinji, Rei, Asuka, Mari, Kaworu y Misato, además de Habilidades Despiertas y Evoluciones Definitivas.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>Puzzle & Dragons de GungHo a collaboré pour la première fois avec Rebuild en mai 2013, avec donjons d'Anges et machine à œufs de pilotes rendant Shinji, Rei et Asuka collectionnables ; retour deux fois en 2014 puis en 2015 et 2016 avec évolutions ultimes et nouveaux personnages.</p><h4>Contenu et déploiement</h4><p>Après environ quatre ans, retour en juin 2020 avec Shinji & Rei, Gendo et l'Unité-01, premier skin d'orbes aux cinq pilotes, échange de monstres et donjons coop, puis version internationale en août.</p><h4>Notes du registre</h4><p>Pilotes, unités et Anges figuraient dans l'un de ses premiers grands crossovers.</p><p>Première étape 2013 : collaboration Puzzle & Dragons × Evangelion dès le 27 mai 2013, personnages au Fan 2013 ; produits EVA CUSTOM DIY 6 motifs (Shinji, Rei, Asuka, Mari, Kaworu, groupe), couleurs et articles : t-shirts, coques, sacs.</p><h4>2020-08-06 | Collaboration nord-américaine, 10–23 août</h4><p>La version nord-américaine a tenu la collaboration du 10 août 00:00 au 23 août 2020 23:59 (UTC-8), avec ★7 Shinji&amp;Rei, ★6 Unité-01 et ★5 Gendoh Ikari, Eva Egg Machine (5 Magic Stones), tirage Memorial, donjons, échange et packs US$0.99 / US$9.99 / US$19.99.</p><p>Shinji&amp;Rei a gagné des Évolutions Ultime et Assist, Shinji&amp;Kaworu&amp;Unité-13 Éveillé et Asuka Yamato Takeru Regalia entre autres des Évolutions Assist, et de nombreux personnages de retour ont été renforcés ; les personnages Eva Egg Machine arrivaient au Lv50 avec +50 en HP, ATK ou RCV. Le tirage Memorial de connexion arrivait par courrier en jeu, récupérable jusqu’au 24 août 23:59 (UTC-8). Les trois packs étaient limités à un par ID par courrier, l’obtention de Gendoh débloquant le skin d’orbes aux pilotes. Les donjons comprenaient le donjon de collaboration, le multijoueur à 3 et un Challenge unique récompensant un tirage Memorial et deux médailles arc-en-ciel, masqué si l’endurance maximale était insuffisante ; l’échange proposait Shinji&amp;Rei, TAMADRA et peluches, les membres d’équipe ne pouvant servir de matériau. Images et données étaient en développement et les événements pouvaient changer sans préavis. Voir le <a href=\"/news/puzzle-and-dragons-evangelion-collab-ran-in-north-america-1023-august-2020/\">compte rendu du 6 août 2020</a>.</p><p>La version nord-américaine a aussi tenu la collaboration du 6 au 12 mars 2017, ajoutant Rei, Kaworu et d'autres en costumes de monstres.</p><p>La version nord-américaine a aussi tenu la collaboration renforcée du 16 au 29 novembre 2015, ajoutant des Évolutions Ultimes et des TAMADRA Eva.</p><p>États-Unis et Europe 2014 : la collaboration a débuté le 17 mars avec un donjon aux neuf Anges et une Machine à Œufs Rares Unité-01 avec Shinji, Rei, Asuka, Mari, Kaworu et Misato, plus des compétences éveillées et des Évolutions Ultimes.</p>"
+    ],
+    "alt": [
+      "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 相關圖片",
+      "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 相關圖片",
+      "《Puzzle & Dragons》EVA 联乘反复举办（2013–2020） — 相关图片",
+      "Puzzle & Dragons EVA collabs return repeatedly (2013–2020) — related image",
+      "『パズル&ドラゴンズ』エヴァコラボの反復開催（2013–2020） — 関連画像",
+      "《퍼즐앤드래곤》 EVA 콜라보 반복 개최 (2013–2020) — 관련 이미지",
+      "Colaboraciones EVA repetidas en Puzzle & Dragons (2013–2020) — imagen relacionada",
+      "Collaborations EVA répétées dans Puzzle & Dragons (2013–2020) — image associée"
+    ],
+    "gal1": [
+      "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 1",
+      "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 1",
+      "《Puzzle & Dragons》EVA 联乘反复举办（2013–2020） — 图 1",
+      "Puzzle & Dragons × Evangelion Collaboration Held Repeatedly (2013–2020) — Image 1",
+      "『Puzzle & Dragons』EVAコラボ繰り返し開催（2013–2020） — 画像 1",
+      "『Puzzle & Dragons』 EVA 콜라보 반복 개최(2013–2020) — 이미지 1",
+      "Colaboración Puzzle & Dragons × Evangelion repetida (2013–2020) — Imagen 1",
+      "Collaboration Puzzle & Dragons × Evangelion répétée (2013–2020) — Image 1"
+    ],
+    "gal2": [
+      "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 2",
+      "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 2",
+      "《Puzzle & Dragons》EVA 联乘反复举办（2013–2020） — 图 2",
+      "Puzzle & Dragons × Evangelion Collaboration Held Repeatedly (2013–2020) — Image 2",
+      "『Puzzle & Dragons』EVAコラボ繰り返し開催（2013–2020） — 画像 2",
+      "『Puzzle & Dragons』 EVA 콜라보 반복 개최(2013–2020) — 이미지 2",
+      "Colaboración Puzzle & Dragons × Evangelion repetida (2013–2020) — Imagen 2",
+      "Collaboration Puzzle & Dragons × Evangelion répétée (2013–2020) — Image 2"
+    ],
+    "gal3": [
+      "EVANGELION × Puzzle & Dragons 合作登陸橫幅，真嗣與麗",
+      "EVANGELION × Puzzle & Dragons 合作登陸橫幅，真嗣與麗",
+      "EVANGELION × Puzzle & Dragons 合作登陆横幅，真嗣与丽",
+      "EVANGELION × Puzzle & Dragons collab arrives banner, Shinji and Rei",
+      "EVANGELION × Puzzle & Dragonsコラボ横断幕、シンジとレイ",
+      "EVANGELION × Puzzle & Dragons 콜라보 배너, 신지와 레이",
+      "Banner colaboración EVANGELION × Puzzle & Dragons, Shinji y Rei",
+      "Bannière collaboration EVANGELION × Puzzle & Dragons, Shinji et Rei"
+    ],
+    "gal4": [
+      "NEW EVOLUTIONS & UPGRADES! Q 版麗與真嗣橫幅",
+      "NEW EVOLUTIONS & UPGRADES! Q 版麗與真嗣橫幅",
+      "NEW EVOLUTIONS & UPGRADES! Q 版丽与真嗣横幅",
+      "NEW EVOLUTIONS & UPGRADES! chibi Rei and Shinji banner",
+      "NEW EVOLUTIONS & UPGRADES! ちびレイとシンジ",
+      "NEW EVOLUTIONS & UPGRADES! SD 레이와 신지",
+      "«NEW EVOLUTIONS & UPGRADES!» Rei y Shinji chibi",
+      "« NEW EVOLUTIONS & UPGRADES! » Rei et Shinji chibi"
+    ],
+    "gal5": [
+      "EVA MEMORIAL EGG MACHINE 圖",
+      "EVA MEMORIAL EGG MACHINE 圖",
+      "EVA MEMORIAL EGG MACHINE 图",
+      "EVA MEMORIAL EGG MACHINE artwork",
+      "EVA MEMORIAL EGG MACHINE画像",
+      "EVA MEMORIAL EGG MACHINE 이미지",
+      "«EVA MEMORIAL EGG MACHINE»",
+      "« EVA MEMORIAL EGG MACHINE »"
+    ],
+    "gal6": [
+      "1 MAGIC STONE + EVA EGG MACHINE 禮包圖",
+      "1 MAGIC STONE + EVA EGG MACHINE 禮包圖",
+      "1 MAGIC STONE + EVA EGG MACHINE 礼包图",
+      "1 MAGIC STONE + EVA EGG MACHINE bundle",
+      "1 MAGIC STONE + EVA EGG MACHINEセット",
+      "1 MAGIC STONE + EVA EGG MACHINE 패키지",
+      "Paquete «1 MAGIC STONE + EVA EGG MACHINE»",
+      "Pack « 1 MAGIC STONE + EVA EGG MACHINE »"
+    ],
+    "gal7": [
+      "10 MAGIC STONE + EVA GENDOH EGG MACHINE 禮包圖",
+      "10 MAGIC STONE + EVA GENDOH EGG MACHINE 禮包圖",
+      "10 MAGIC STONE + EVA GENDOH EGG MACHINE 礼包图",
+      "10 MAGIC STONE + EVA GENDOH EGG MACHINE bundle",
+      "10 MAGIC STONE + EVA GENDOH EGG MACHINEセット",
+      "10 MAGIC STONE + EVA GENDOH EGG MACHINE 패키지",
+      "Paquete «10 MAGIC STONE + EVA GENDOH EGG MACHINE»",
+      "Pack « 10 MAGIC STONE + EVA GENDOH EGG MACHINE »"
+    ],
+    "gal8": [
+      "駕駛員圖案 Evangelion Orbs Skin 寶珠棋盤",
+      "駕駛員圖案 Evangelion Orbs Skin 寶珠棋盤",
+      "驾驶员图案 Evangelion Orbs Skin 宝珠棋盘",
+      "Pilot-patterned Evangelion Orbs Skin board",
+      "パイロット柄Evangelion Orbs Skin盤面",
+      "파일럿 무늬 Evangelion Orbs Skin 보드",
+      "Tablero Evangelion Orbs Skin de pilotos",
+      "Plateau Evangelion Orbs Skin des pilotes"
+    ],
+    "gal9": [
+      "20 MAGIC STONE + ★6 & ★7 EVA EGG MACHINE 禮包圖",
+      "20 MAGIC STONE + ★6 & ★7 EVA EGG MACHINE 禮包圖",
+      "20 MAGIC STONE + ★6 & ★7 EVA EGG MACHINE 礼包图",
+      "20 MAGIC STONE + ★6 & ★7 EVA EGG MACHINE bundle",
+      "20 MAGIC STONE + ★6 & ★7 EVA EGG MACHINEセット",
+      "20 MAGIC STONE + ★6 & ★7 EVA EGG MACHINE 패키지",
+      "Paquete «20 MAGIC STONE + ★6 & ★7 EVA EGG MACHINE»",
+      "Pack « 20 MAGIC STONE + ★6 & ★7 EVA EGG MACHINE »"
+    ],
+    "gal10": [
+      "特別地下城 EVANGELION ANGELS INVADE 使徒圖",
+      "特別地下城 EVANGELION ANGELS INVADE 使徒圖",
+      "特别地下城 EVANGELION ANGELS INVADE 使徒图",
+      "Special Dungeon EVANGELION ANGELS INVADE Angels artwork",
+      "特別ダンジョンEVANGELION ANGELS INVADE使徒イラスト",
+      "특별 던전 EVANGELION ANGELS INVADE 사도 일러스트",
+      "Mazmorra especial EVANGELION ANGELS INVADE",
+      "Donjon spécial EVANGELION ANGELS INVADE"
+    ],
+    "gal11": [
+      "銅、銀、金 Evangelion Medal（初號機圖案），敵人擊敗掉落",
+      "銅、銀、金 Evangelion Medal（初號機圖案），敵人擊敗掉落",
+      "铜、银、金 Evangelion Medal（初号机图案），敌人击败掉落",
+      "Bronze, silver and gold Evangelion Medals with Unit-01, dropped by defeated enemies",
+      "銅・銀・金Evangelion Medal（初号機）、敵撃破ドロップ",
+      "동·은·금 Evangelion Medal(초호기), 적 처치 드롭",
+      "Medallas Evangelion bronce, plata y oro al derrotar enemigos",
+      "Médailles Evangelion bronze, argent et or sur ennemis vaincus"
+    ],
+    "gal12": [
+      "EVANGELION CHALLENGE! 一次性地下城獎勵圖",
+      "EVANGELION CHALLENGE! 一次性地下城獎勵圖",
+      "EVANGELION CHALLENGE! 一次性地下城奖励图",
+      "EVANGELION CHALLENGE! one-time dungeon rewards",
+      "EVANGELION CHALLENGE!一度きりダンジョン報酬",
+      "EVANGELION CHALLENGE! 1회 한정 던전 보상",
+      "Recompensas EVANGELION CHALLENGE!",
+      "Récompenses EVANGELION CHALLENGE!"
+    ],
+    "gal13": [
+      "怪物交換所：貳號機、Pen Pen 與初號機玩偶",
+      "怪物交換所：貳號機、Pen Pen 與初號機玩偶",
+      "怪物交换所：贰号机、Pen Pen 与初号机玩偶",
+      "Monster Exchange: Unit-02, Pen Pen and Unit-01 plushies",
+      "モンスター交換所：2号機、ペンペン、初号機ぬいぐるみ",
+      "몬스터 교환소: 2호기, 펜펜, 초호기 인형",
+      "Intercambio: Unidad-02, Pen Pen y Unidad-01 de peluche",
+      "Échange : Unité-02, Pen Pen et Unité-01 en peluche"
+    ]
+  },
+  "extraCloseDiv": false,
+  "publishedAt": "2013-05-24",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2013",
+    "end": "2020"
+  },
+  "coverage": {
+    "sourceImages": 14,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch58: North America 2020 stage 11 images synced (stage 2020-08-06); earlier stage 3 images already on card."
+  },
+  "related": [
+    "news:puzzle-dragons-evangelion-north-america-20200806",
+    "news:puzzle-dragons-evangelion-north-america-20170306",
+    "news:eva-2429",
+    "news:puzzle-dragons-evangelion-north-america-20151117",
+    "news:eva-1045",
+    "news:puzzle-dragons-evangelion-us-europe-20140317"
   ],
-  "alt": [
-   "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 相關圖片",
-   "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 相關圖片",
-   "《Puzzle & Dragons》EVA 联乘反复举办（2013–2020） — 相关图片",
-   "Puzzle & Dragons EVA collabs return repeatedly (2013–2020) — related image",
-   "『パズル&ドラゴンズ』エヴァコラボの反復開催（2013–2020） — 関連画像",
-   "《퍼즐앤드래곤》 EVA 콜라보 반복 개최 (2013–2020) — 관련 이미지",
-   "Colaboraciones EVA repetidas en Puzzle & Dragons (2013–2020) — imagen relacionada",
-   "Collaborations EVA répétées dans Puzzle & Dragons (2013–2020) — image associée"
-  ],
-  "gal1": [
-   "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 1",
-   "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 1",
-   "《Puzzle & Dragons》EVA 联乘反复举办（2013–2020） — 图 1",
-   "Puzzle & Dragons × Evangelion Collaboration Held Repeatedly (2013–2020) — Image 1",
-   "『Puzzle & Dragons』EVAコラボ繰り返し開催（2013–2020） — 画像 1",
-   "『Puzzle & Dragons』 EVA 콜라보 반복 개최(2013–2020) — 이미지 1",
-   "Colaboración Puzzle & Dragons × Evangelion repetida (2013–2020) — Imagen 1",
-   "Collaboration Puzzle & Dragons × Evangelion répétée (2013–2020) — Image 1"
-  ],
-  "gal2": [
-   "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 2",
-   "《Puzzle & Dragons》EVA 聯乘反覆舉辦（2013–2020） — 圖 2",
-   "《Puzzle & Dragons》EVA 联乘反复举办（2013–2020） — 图 2",
-   "Puzzle & Dragons × Evangelion Collaboration Held Repeatedly (2013–2020) — Image 2",
-   "『Puzzle & Dragons』EVAコラボ繰り返し開催（2013–2020） — 画像 2",
-   "『Puzzle & Dragons』 EVA 콜라보 반복 개최(2013–2020) — 이미지 2",
-   "Colaboración Puzzle & Dragons × Evangelion repetida (2013–2020) — Imagen 2",
-   "Collaboration Puzzle & Dragons × Evangelion répétée (2013–2020) — Image 2"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": "2013-05-24",
- "publishedStatus": "provisional",
- "eventPeriod": {
-  "start": "2013",
-  "end": "2020"
- },
- "coverage": {
-  "sourceImages": 3,
-  "detailsChecked": true,
-  "imagesOmitted": "Regional stage images are in the linked news record; this card keeps its existing image set."
- },
- "related": [
-  "news:puzzle-dragons-evangelion-north-america-20200806",
-  "news:puzzle-dragons-evangelion-north-america-20170306",
-  "news:eva-2429",
-  "news:puzzle-dragons-evangelion-north-america-20151117",
-  "news:eva-1045",
-  "news:puzzle-dragons-evangelion-us-europe-20140317"
- ]
+  "updatedAt": "2026-12-26"
 }

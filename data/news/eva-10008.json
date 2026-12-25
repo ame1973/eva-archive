@@ -1,83 +1,145 @@
 {
- "id": "eva-10008",
- "publishedAt": "2020-08-14",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/10008",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-08-14"
-  }
- ],
- "category": "official",
- "regions": [
-  "jp"
- ],
- "search": "EVA-EXTRA 限定派發 EVA STORE／えゔぁ屋／RADIO EVA STORE 店內電子優惠券，8 月 15 日起 EVA-EXTRA Digital Coupons for EVANGELION STORE, Evaya and RADIO EVA STORE from 15 August EVA-EXTRA限定でエヴァストア・えゔぁ屋・RADIO EVA STORE店頭デジタルクーポンを8月15日より配信|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/10008",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 8 月 14 日",
-   "2020 年 8 月 14 日",
-   "2020 年 8 月 14 日",
-   "14 Aug 2020",
-   "2020年8月14日",
-   "2020년 8월 14일",
-   "14 ago 2020",
-   "14 août 2020"
+  "id": "eva-10008",
+  "publishedAt": "2020-08-14",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-08-15",
+    "end": "2020-08-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/10008",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-08-14"
+    }
   ],
-  "t": [
-   "EVA-EXTRA 限定派發 EVA STORE／えゔぁ屋／RADIO EVA STORE 店內電子優惠券，8 月 15 日起",
-   "EVA-EXTRA 限定派發 EVA STORE／えゔぁ屋／RADIO EVA STORE 店內電子優惠券，8 月 15 日起",
-   "EVA-EXTRA 限定派发 EVA STORE／えゔぁ屋／RADIO EVA STORE 店内电子优惠券，8 月 15 日起",
-   "EVA-EXTRA Digital Coupons for EVANGELION STORE, Evaya and RADIO EVA STORE from 15 August",
-   "EVA-EXTRA限定でエヴァストア・えゔぁ屋・RADIO EVA STORE店頭デジタルクーポンを8月15日より配信",
-   "EVA-EXTRA 한정 에바스토어·에바야·RADIO EVA STORE 매장 디지털 쿠폰 8월 15일부터배포",
-   "Cupones digitales EVA-EXTRA para EVANGELION STORE, Evaya y RADIO EVA STORE desde el 15 de agosto",
-   "Coupons numériques EVA-EXTRA pour EVANGELION STORE, Evaya et RADIO EVA STORE dès le 15 août"
+  "category": "official",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "官方應用程式 EVA-EXTRA 電子優惠券 2020 年 8 月 15–31 日可於 EVANGELION STORE 各店、箱根湯本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次。",
-   "官方應用程式 EVA-EXTRA 電子優惠券 2020 年 8 月 15–31 日可於 EVANGELION STORE 各店、箱根湯本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次。",
-   "官方应用程序 EVA-EXTRA 电子优惠券 2020 年 8 月 15–31 日可于 EVANGELION STORE 各店、箱根汤本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次。",
-   "EVA-EXTRA digital coupons usable 15–31 August 2020 at EVANGELION STORE, Hakone Yumoto Evaya and RADIO EVA STORE, once per person per store.",
-   "EVA-EXTRAデジタルクーポンが2020年8月15～31日にEVANGELION STORE各店、箱根湯本えゔぁ屋、RADIO EVA STOREで各店舗1人1回利用できた。",
-   "EVA-EXTRA 디지털 쿠폰이 2020년 8월 15~31일 EVANGELION STORE 각점, 하코네유모토 에바야, RADIO EVA STORE에서 점포당 1인 1회 사용 가능했다.",
-   "Cupones EVA-EXTRA del 15 al 31 de agosto de 2020 en EVANGELION STORE, Hakone Yumoto Evaya y RADIO EVA STORE, una vez por tienda.",
-   "Coupons EVA-EXTRA du 15 au 31 août 2020 chez EVANGELION STORE, Hakone Yumoto Evaya et RADIO EVA STORE, une fois par boutique."
+  "search": "EVA-EXTRA 電子優惠券 digital coupon デジタルクーポン EVANGELION STORE えゔぁ屋 Evaya RADIO EVA STORE パイロットフェア 千社札 Yurushito ゆるしと|cat.news",
+  "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3cf263f6698a6e49b430e1ba677b081.webp",
+  "link": "https://www.eva-info.jp/10008",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 8 月 14 日",
+      "2020 年 8 月 14 日",
+      "2020 年 8 月 14 日",
+      "14 Aug 2020",
+      "2020年8月14日",
+      "2020년 8월 14일",
+      "14 ago 2020",
+      "14 août 2020"
+    ],
+    "t": [
+      "EVA-EXTRA 限定派發 EVA STORE／えゔぁ屋／RADIO EVA STORE 店內電子優惠券，2020 年 8 月 15 日起",
+      "EVA-EXTRA 限定派發 EVA STORE／えゔぁ屋／RADIO EVA STORE 店內電子優惠券，2020 年 8 月 15 日起",
+      "EVA-EXTRA 限定派发 EVA STORE／えゔぁ屋／RADIO EVA STORE 店内电子优惠券，2020 年 8 月 15 日起",
+      "EVA-EXTRA Digital Coupons for EVANGELION STORE, Evaya and RADIO EVA STORE from 15 August 2020",
+      "EVA-EXTRA限定でエヴァストア・えゔぁ屋・RADIO EVA STORE店頭デジタルクーポンを2020年8月15日より配信",
+      "EVA-EXTRA 한정 에바스토어·에바야·RADIO EVA STORE 매장 디지털 쿠폰 2020년 8월 15일부터 배포",
+      "Cupones digitales EVA-EXTRA para EVANGELION STORE, Evaya y RADIO EVA STORE desde el 15 de agosto de 2020",
+      "Coupons numériques EVA-EXTRA pour EVANGELION STORE, Evaya et RADIO EVA STORE dès le 15 août 2020"
+    ],
+    "short": [
+      "官方應用程式 EVA-EXTRA 電子優惠券 2020 年 8 月 15–31 日可於 EVANGELION STORE 各店、箱根湯本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次，用券可多獲 1 份店內特典。",
+      "官方應用程式 EVA-EXTRA 電子優惠券 2020 年 8 月 15–31 日可於 EVANGELION STORE 各店、箱根湯本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次，用券可多獲 1 份店內特典。",
+      "官方应用程式 EVA-EXTRA 电子优惠券 2020 年 8 月 15–31 日可于 EVANGELION STORE 各店、箱根汤本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次，用券可多获 1 份店内特典。",
+      "EVA-EXTRA digital coupons were usable 15–31 August 2020 at EVANGELION STORE branches, Hakone Yumoto Evaya and RADIO EVA STORE, once per person per store, for one extra in-store bonus.",
+      "公式アプリEVA-EXTRAのデジタルクーポンが2020年8月15～31日にEVANGELION STORE各店、箱根湯本えゔぁ屋、RADIO EVA STOREで各店舗1人1回利用でき、特典がもう1点もらえた。",
+      "공식 앱 EVA-EXTRA 디지털 쿠폰이 2020년 8월 15~31일 EVANGELION STORE 각점, 하코네유모토 에바야, RADIO EVA STORE에서 점포당 1인 1회 사용 가능해 특전을 1점 더 받을 수 있었다.",
+      "Cupones EVA-EXTRA del 15 al 31 de agosto de 2020 en EVANGELION STORE, Hakone Yumoto Evaya y RADIO EVA STORE, una vez por persona y tienda, por un obsequio extra.",
+      "Coupons EVA-EXTRA du 15 au 31 août 2020 chez EVANGELION STORE, Hakone Yumoto Evaya et RADIO EVA STORE, une fois par personne et boutique, pour un cadeau supplémentaire."
+    ],
+    "full": [
+      "<h4>概要</h4><p>官方應用程式「EVA-EXTRA」限定電子優惠券於 2020 年 8 月 15 日（星期六）至 8 月 31 日（星期一）顯示及使用，適用於 EVANGELION STORE 池袋（TOKYO-01）、新宿、大阪、博多各店、箱根湯本えゔぁ屋及澀谷 RADIO EVA STORE；實施店舖名單亦列 EVANGELION STORE 網店。期間內每店每人限用 1 次，須在結帳前 10 分鐘內按指示叫出優惠券畫面向收銀員出示；優惠券只限券上列明店舖使用，圖案不可選擇，通訊環境可能令優惠券或應用程式難以顯示。</p><h4>詳情</h4><p>各店特典：EVANGELION STORE 駕駛員活動每消費滿 3,000 日圓（含稅）隨機送原創貼紙 1 張（全 5 種：真嗣、明日香、麗、薰、真希波），用券再多 1 張（例：3,000 日圓得特典 1＋優惠券特典 1；6,000 日圓得 2＋1）。えゔぁ屋 8 週年活動每滿 1,000 日圓（含稅）隨機送原創千社札風貼紙 1 張（全 6 種，含 Yurushito），用券再多 1 張（1,000 日圓得 1＋1；2,000 日圓得 2＋1）。RADIO EVA STORE 用券送原創明信片（全 5 種，圖示真嗣、明日香、麗、薰、真希波），不設消費金額門檻，但只限店內購物顧客。當時池袋、新宿、大阪店及 RADIO EVA STORE 縮短營業，特典數量有限，送完即止，圖片只作示意。</p>",
+      "<h4>概要</h4><p>官方應用程式「EVA-EXTRA」限定電子優惠券於 2020 年 8 月 15 日（星期六）至 8 月 31 日（星期一）顯示及使用，適用於 EVANGELION STORE 池袋（TOKYO-01）、新宿、大阪、博多各店、箱根湯本えゔぁ屋及澀谷 RADIO EVA STORE；實施店舖名單亦列 EVANGELION STORE 網店。期間內每店每人限用 1 次，須在結帳前 10 分鐘內按指示叫出優惠券畫面向收銀員出示；優惠券只限券上列明店舖使用，圖案不可選擇，通訊環境可能令優惠券或應用程式難以顯示。</p><h4>詳情</h4><p>各店特典：EVANGELION STORE 駕駛員活動每消費滿 3,000 日圓（含稅）隨機送原創貼紙 1 張（全 5 種：真嗣、明日香、麗、薰、真希波），用券再多 1 張（例：3,000 日圓得特典 1＋優惠券特典 1；6,000 日圓得 2＋1）。えゔぁ屋 8 週年活動每滿 1,000 日圓（含稅）隨機送原創千社札風貼紙 1 張（全 6 種，含 Yurushito），用券再多 1 張（1,000 日圓得 1＋1；2,000 日圓得 2＋1）。RADIO EVA STORE 用券送原創明信片（全 5 種，圖示真嗣、明日香、麗、薰、真希波），不設消費金額門檻，但只限店內購物顧客。當時池袋、新宿、大阪店及 RADIO EVA STORE 縮短營業，特典數量有限，送完即止，圖片只作示意。</p>",
+      "<h4>概要</h4><p>官方应用程式“EVA-EXTRA”限定电子优惠券于 2020 年 8 月 15 日（星期六）至 8 月 31 日（星期一）显示及使用，适用于 EVANGELION STORE 池袋（TOKYO-01）、新宿、大阪、博多各店、箱根汤本えゔぁ屋及涩谷 RADIO EVA STORE；实施店舖名单亦列 EVANGELION STORE 网店。期间内每店每人限用 1 次，须在结帐前 10 分钟内按指示叫出优惠券画面向收银员出示；优惠券只限券上列明店舖使用，图案不可选择，通讯环境可能令优惠券或应用程式难以显示。</p><h4>详情</h4><p>各店特典：EVANGELION STORE 驾驶员活动每消费满 3,000 日元（含税）随机送原创贴纸 1 张（全 5 种：真嗣、明日香、丽、薰、真希波），用券再多 1 张（例：3,000 日元得特典 1＋优惠券特典 1；6,000 日元得 2＋1）。えゔぁ屋 8 周年活动每满 1,000 日元（含税）随机送原创千社札风贴纸 1 张（全 6 种，含 Yurushito），用券再多 1 张（1,000 日元得 1＋1；2,000 日元得 2＋1）。RADIO EVA STORE 用券送原创明信片（全 5 种，图示真嗣、明日香、丽、薰、真希波），不设消费金额门槛，但只限店内购物顾客。当时池袋、新宿、大阪店及 RADIO EVA STORE 缩短营业，特典数量有限，送完即止，图片只作示意。</p>",
+      "<h4>Overview</h4><p>Digital coupons exclusive to the official EVA-EXTRA app were displayed and usable from Saturday 15 to Monday 31 August 2020 at EVANGELION STORE Ikebukuro (TOKYO-01), Shinjuku, Osaka and Hakata, Hakone Yumoto Evaya and Shibuya RADIO EVA STORE; the participating-store list also named the EVANGELION STORE online shop. Each coupon could be used once per person per store during the period, shown to the cashier within 10 minutes before checkout by calling it up as instructed; coupons were valid only at the store printed on them, designs could not be chosen, and network conditions could make coupons or the app hard to display.</p><h4>Details</h4><p>Store bonuses: at EVANGELION STORE's pilot fair, one random original sticker (five designs: Shinji, Asuka, Rei, Kaworu, Mari) per ¥3,000 tax-included purchase, plus one more with the coupon (¥3,000: 1+1; ¥6,000: 2+1). At Evaya's 8th anniversary fair, one random original senjafuda-style sticker (six designs including Yurushito) per ¥1,000 tax included, plus one more with the coupon (¥1,000: 1+1; ¥2,000: 2+1). At RADIO EVA STORE the coupon gave an original postcard (five designs shown: Shinji, Asuka, Rei, Kaworu, Mari) with no minimum spend, for in-store purchasers only. Ikebukuro, Shinjuku and Osaka branches and RADIO EVA STORE then had shortened hours; bonuses were limited and images illustrative.</p>",
+      "<h4>概要</h4><p>公式アプリ「EVA-EXTRA」限定のデジタルクーポンが2020年8月15日（土）～8月31日（月）に表示・利用でき、対象はEVANGELION STORE池袋（TOKYO-01）・新宿・大阪・博多各店、箱根湯本えゔぁ屋、渋谷RADIO EVA STOREで、実施店舗にはEVANGELION STOREオンラインも挙げられた。期間中各店舗ごとに1人1回限り、会計前の10分間以内に指示に従い画面に呼び出してレジスタッフに見せる必要があり、クーポン記載店舗のみ有効、絵柄は選べず、通信環境により表示しにくい場合があった。</p><h4>詳細</h4><p>各店特典：EVANGELION STOREパイロットフェアは3,000円（税込）ごとにオリジナルステッカー（全5種：シンジ、アスカ、レイ、カヲル、マリ）ランダム1枚＋クーポンで追加1枚（3,000円で1+1、6,000円で2+1）。えゔぁ屋8周年フェアは1,000円（税込）ごとにオリジナル千社札風ステッカー（ゆるしと含む全6種）ランダム1枚＋追加1枚（1,000円で1+1、2,000円で2+1）。RADIO EVA STOREはクーポンでオリジナルポストカード（全5種）進呈、購入金額指定なし、店内購入者のみ。当時池袋・新宿・大阪店とRADIO EVA STOREは短縮営業、特典は数量限定、画像はイメージ。</p>",
+      "<h4>개요</h4><p>공식 앱 EVA-EXTRA 한정 디지털 쿠폰이 2020년 8월 15일(토)~8월 31일(월) 표시·사용 가능했고 대상은 EVANGELION STORE 이케부쿠로(TOKYO-01)·신주쿠·오사카·하카타 각점, 하코네유모토 에바야, 시부야 RADIO EVA STORE였으며 실시 점포 목록에는 EVANGELION STORE 온라인도 있었다. 기간 중 점포당 1인 1회만 가능하고 결제 전 10분 이내에 안내에 따라 화면을 불러 계산원에게 보여야 했으며, 쿠폰에 적힌 점포에서만 유효하고 디자인은 고를 수 없었고 통신 환경에 따라 표시가 어려울 수 있었다.</p><h4>상세</h4><p>점포별 특전: EVANGELION STORE 파일럿 페어는 세금 포함 3,000엔마다 오리지널 스티커(전 5종: 신지, 아스카, 레이, 카오루, 마리) 무작위 1장+쿠폰 추가 1장(3,000엔 1+1, 6,000엔 2+1). 에바야 8주년 페어는 세금 포함 1,000엔마다 오리지널 센샤후다풍 스티커(유루시토 포함 전 6종) 무작위 1장+추가 1장(1,000엔 1+1, 2,000엔 2+1). RADIO EVA STORE는 쿠폰으로 오리지널 엽서(전 5종) 증정, 구매 금액 조건 없음, 매장 구매자만 대상. 당시 이케부쿠로·신주쿠·오사카점과 RADIO EVA STORE는 단축 영업, 특전 수량 한정, 이미지는 예시.</p>",
+      "<h4>Resumen</h4><p>Cupones digitales exclusivos de la app oficial EVA-EXTRA, visibles y utilizables del sábado 15 al lunes 31 de agosto de 2020 en EVANGELION STORE Ikebukuro (TOKYO-01), Shinjuku, Osaka y Hakata, Hakone Yumoto Evaya y RADIO EVA STORE de Shibuya; la lista también incluía la tienda en línea de EVANGELION STORE. Una vez por persona y tienda, mostrándolo en caja dentro de los 10 minutos previos al pago; solo válido en la tienda indicada, sin elegir diseño, y la conexión podía dificultar su visualización.</p><h4>Detalles</h4><p>Obsequios: en la feria de pilotos de EVANGELION STORE, una pegatina original aleatoria (cinco diseños: Shinji, Asuka, Rei, Kaworu, Mari) por cada 3.000 yenes con impuestos, más otra con el cupón (3.000: 1+1; 6.000: 2+1). En el 8.º aniversario de Evaya, una pegatina estilo senjafuda aleatoria (seis diseños, incluido Yurushito) por cada 1.000 yenes, más otra con el cupón (1.000: 1+1; 2.000: 2+1). En RADIO EVA STORE, postal original (cinco diseños) sin compra mínima, solo para compradores en tienda. Ikebukuro, Shinjuku, Osaka y RADIO EVA STORE tenían horario reducido; existencias limitadas e imágenes ilustrativas.</p>",
+      "<h4>Aperçu</h4><p>Coupons numériques exclusifs à l'application officielle EVA-EXTRA, affichés et utilisables du samedi 15 au lundi 31 août 2020 chez EVANGELION STORE Ikebukuro (TOKYO-01), Shinjuku, Osaka et Hakata, Hakone Yumoto Evaya et RADIO EVA STORE à Shibuya ; la liste incluait aussi la boutique en ligne EVANGELION STORE. Une fois par personne et boutique, à montrer en caisse dans les 10 minutes avant le paiement ; valable uniquement dans la boutique indiquée, motif non choisi, affichage parfois difficile selon le réseau.</p><h4>Détails</h4><p>Cadeaux : à la foire des pilotes d'EVANGELION STORE, un autocollant original aléatoire (cinq motifs : Shinji, Asuka, Rei, Kaworu, Mari) par tranche de 3 000 yens taxes incluses, plus un avec le coupon (3 000 : 1+1 ; 6 000 : 2+1). Pour les 8 ans d'Evaya, un autocollant style senjafuda aléatoire (six motifs dont Yurushito) par tranche de 1 000 yens, plus un avec le coupon (1 000 : 1+1 ; 2 000 : 2+1). Chez RADIO EVA STORE, carte postale originale (cinq motifs) sans minimum d'achat, réservée aux acheteurs en boutique. Horaires réduits alors à Ikebukuro, Shinjuku, Osaka et RADIO EVA STORE ; stocks limités, images illustratives.</p>"
+    ],
+    "d": [
+      "官方應用程式 EVA-EXTRA 電子優惠券 2020 年 8 月 15–31 日可於 EVANGELION STORE 各店、箱根湯本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次，用券可多獲 1 份店內特典。",
+      "官方應用程式 EVA-EXTRA 電子優惠券 2020 年 8 月 15–31 日可於 EVANGELION STORE 各店、箱根湯本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次，用券可多獲 1 份店內特典。",
+      "官方应用程式 EVA-EXTRA 电子优惠券 2020 年 8 月 15–31 日可于 EVANGELION STORE 各店、箱根汤本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次，用券可多获 1 份店内特典。",
+      "EVA-EXTRA digital coupons were usable 15–31 August 2020 at EVANGELION STORE branches, Hakone Yumoto Evaya and RADIO EVA STORE, once per person per store, for one extra in-store bonus.",
+      "公式アプリEVA-EXTRAのデジタルクーポンが2020年8月15～31日にEVANGELION STORE各店、箱根湯本えゔぁ屋、RADIO EVA STOREで各店舗1人1回利用でき、特典がもう1点もらえた。",
+      "공식 앱 EVA-EXTRA 디지털 쿠폰이 2020년 8월 15~31일 EVANGELION STORE 각점, 하코네유모토 에바야, RADIO EVA STORE에서 점포당 1인 1회 사용 가능해 특전을 1점 더 받을 수 있었다.",
+      "Cupones EVA-EXTRA del 15 al 31 de agosto de 2020 en EVANGELION STORE, Hakone Yumoto Evaya y RADIO EVA STORE, una vez por persona y tienda, por un obsequio extra.",
+      "Coupons EVA-EXTRA du 15 au 31 août 2020 chez EVANGELION STORE, Hakone Yumoto Evaya et RADIO EVA STORE, une fois par personne et boutique, pour un cadeau supplémentaire."
+    ],
+    "p1": [
+      "優惠券期間：2020 年 8 月 15–31 日",
+      "優惠券期間：2020 年 8 月 15–31 日",
+      "优惠券期间：2020 年 8 月 15–31 日",
+      "Coupon period: 15–31 August 2020",
+      "クーポン期間：2020年8月15～31日",
+      "쿠폰 기간: 2020년 8월 15~31일",
+      "Periodo: 15–31 de agosto de 2020",
+      "Période : 15–31 août 2020"
+    ],
+    "p2": [
+      "每店每人限用 1 次",
+      "每店每人限用 1 次",
+      "每店每人限用 1 次",
+      "Once per person per store",
+      "各店舗1人1回限り",
+      "점포당 1인 1회",
+      "Una vez por persona y tienda",
+      "Une fois par personne et boutique"
+    ],
+    "gal1": [
+      "駕駛員活動原創貼紙全 5 種：真嗣、明日香、麗、薰、真希波",
+      "駕駛員活動原創貼紙全 5 種：真嗣、明日香、麗、薰、真希波",
+      "驾驶员活动原创贴纸全 5 种：真嗣、明日香、丽、薰、真希波",
+      "Pilot fair original stickers, five designs: Shinji, Asuka, Rei, Kaworu, Mari",
+      "パイロットフェアオリジナルステッカー全5種：シンジ、アスカ、レイ、カヲル、マリ",
+      "파일럿 페어 오리지널 스티커 전 5종: 신지, 아스카, 레이, 카오루, 마리",
+      "Pegatinas de la feria de pilotos, cinco diseños: Shinji, Asuka, Rei, Kaworu, Mari",
+      "Autocollants de la foire des pilotes, cinq motifs : Shinji, Asuka, Rei, Kaworu, Mari"
+    ],
+    "gal2": [
+      "えゔぁ屋千社札風貼紙全 6 種，含 Yurushito",
+      "えゔぁ屋千社札風貼紙全 6 種，含 Yurushito",
+      "えゔぁ屋千社札风贴纸全 6 种，含 Yurushito",
+      "Evaya senjafuda-style stickers, six designs including Yurushito",
+      "えゔぁ屋千社札風ステッカー全6種、ゆるしと含む",
+      "에바야 센샤후다풍 스티커 전 6종, 유루시토 포함",
+      "Pegatinas senjafuda de Evaya, seis diseños incluido Yurushito",
+      "Autocollants senjafuda d'Evaya, six motifs dont Yurushito"
+    ],
+    "gal3": [
+      "RADIO EVA STORE 原創明信片全 5 種：真嗣、明日香、麗、薰、真希波",
+      "RADIO EVA STORE 原創明信片全 5 種：真嗣、明日香、麗、薰、真希波",
+      "RADIO EVA STORE 原创明信片全 5 种：真嗣、明日香、丽、薰、真希波",
+      "RADIO EVA STORE original postcards, five designs: Shinji, Asuka, Rei, Kaworu, Mari",
+      "RADIO EVA STOREオリジナルポストカード全5種：シンジ、アスカ、レイ、カヲル、マリ",
+      "RADIO EVA STORE 오리지널 엽서 전 5종: 신지, 아스카, 레이, 카오루, 마리",
+      "Postales originales RADIO EVA STORE, cinco diseños: Shinji, Asuka, Rei, Kaworu, Mari",
+      "Cartes postales originales RADIO EVA STORE, cinq motifs : Shinji, Asuka, Rei, Kaworu, Mari"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cbb395471e1d9777087c37f24a251b40.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-85511b9a2c8d06f30a660d100093d9b7.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-016231245ba2da7a4ed3f10c87094943.webp",
+      "altKey": "gal3"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>官方應用程式 EVA-EXTRA 電子優惠券 2020 年 8 月 15–31 日可於 EVANGELION STORE 各店、箱根湯本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次。</p><h4>詳情</h4><p>EVA STORE 駕駛員活動每滿 3,000 日圓送貼紙全 5 種，用券再多 1 張；えゔぁ屋 8 週年活動每滿 1,000 日圓送千社札風貼紙全 6 種，用券再多 1 張；RADIO EVA STORE 購物送明信片。結帳前 10 分鐘內出示。</p>",
-   "<h4>概要</h4><p>官方應用程式 EVA-EXTRA 電子優惠券 2020 年 8 月 15–31 日可於 EVANGELION STORE 各店、箱根湯本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次。</p><h4>詳情</h4><p>EVA STORE 駕駛員活動每滿 3,000 日圓送貼紙全 5 種，用券再多 1 張；えゔぁ屋 8 週年活動每滿 1,000 日圓送千社札風貼紙全 6 種，用券再多 1 張；RADIO EVA STORE 購物送明信片。結帳前 10 分鐘內出示。</p>",
-   "<h4>概要</h4><p>官方应用程序 EVA-EXTRA 电子优惠券 2020 年 8 月 15–31 日可于 EVANGELION STORE 各店、箱根汤本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次。</p><h4>详情</h4><p>EVA STORE 驾驶员活动每满 3,000 日元送贴纸全 5 种，用券再多 1 张；えゔぁ屋 8 周年活动每满 1,000 日元送千社札风贴纸全 6 种，用券再多 1 张；RADIO EVA STORE 购物送明信片。结账前 10 分钟内出示。</p>",
-   "<h4>Overview</h4><p>EVA-EXTRA digital coupons usable 15–31 August 2020 at EVANGELION STORE, Hakone Yumoto Evaya and RADIO EVA STORE, once per person per store.</p><h4>Details</h4><p>EVA STORE pilot fair sticker per ¥3,000 plus one extra with coupon; Evaya 8th-anniversary sticker per ¥1,000 plus extra; RADIO EVA STORE postcard with purchase, shown within 10 minutes before payment.</p>",
-   "<h4>概要</h4><p>EVA-EXTRAデジタルクーポンが2020年8月15～31日にEVANGELION STORE各店、箱根湯本えゔぁ屋、RADIO EVA STOREで各店舗1人1回利用できた。</p><h4>詳細</h4><p>エヴァストアは3,000円ごとにステッカー全5種＋クーポンで追加1枚、えゔぁ屋は1,000円ごとに千社札風ステッカー全6種＋追加1枚、RADIO EVA STOREは購入でポストカード、会計前10分以内提示だった。</p>",
-   "<h4>개요</h4><p>EVA-EXTRA 디지털 쿠폰이 2020년 8월 15~31일 EVANGELION STORE 각점, 하코네유모토 에바야, RADIO EVA STORE에서 점포당 1인 1회 사용 가능했다.</p><h4>상세</h4><p>에바스토어는 3,000엔마다 스티커 전 5종+쿠폰 추가 1장, 에바야는 1,000엔마다 센샤후다풍 스티커 전 6종+추가 1장, RADIO EVA STORE는 구매 시 엽서, 결제 전 10분 이내 제시였다.</p>",
-   "<h4>Resumen</h4><p>Cupones EVA-EXTRA del 15 al 31 de agosto de 2020 en EVANGELION STORE, Hakone Yumoto Evaya y RADIO EVA STORE, una vez por tienda.</p><h4>Detalles</h4><p>EVA STORE pegatina por 3.000 yenes más extra con cupón; Evaya por 1.000 yenes más extra; RADIO EVA postal con compra.</p>",
-   "<h4>Aperçu</h4><p>Coupons EVA-EXTRA du 15 au 31 août 2020 chez EVANGELION STORE, Hakone Yumoto Evaya et RADIO EVA STORE, une fois par boutique.</p><h4>Détails</h4><p>EVA STORE autocollant par 3 000 yens plus extra avec coupon ; Evaya par 1 000 yens plus extra ; RADIO EVA carte postale avec achat.</p>"
-  ],
-  "d": [
-   "官方應用程式 EVA-EXTRA 電子優惠券 2020 年 8 月 15–31 日可於 EVANGELION STORE 各店、箱根湯本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次。",
-   "官方應用程式 EVA-EXTRA 電子優惠券 2020 年 8 月 15–31 日可於 EVANGELION STORE 各店、箱根湯本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次。",
-   "官方应用程序 EVA-EXTRA 电子优惠券 2020 年 8 月 15–31 日可于 EVANGELION STORE 各店、箱根汤本えゔぁ屋、RADIO EVA STORE 使用，每店每人限 1 次。",
-   "EVA-EXTRA digital coupons usable 15–31 August 2020 at EVANGELION STORE, Hakone Yumoto Evaya and RADIO EVA STORE, once per person per store.",
-   "EVA-EXTRAデジタルクーポンが2020年8月15～31日にEVANGELION STORE各店、箱根湯本えゔぁ屋、RADIO EVA STOREで各店舗1人1回利用できた。",
-   "EVA-EXTRA 디지털 쿠폰이 2020년 8월 15~31일 EVANGELION STORE 각점, 하코네유모토 에바야, RADIO EVA STORE에서 점포당 1인 1회 사용 가능했다.",
-   "Cupones EVA-EXTRA del 15 al 31 de agosto de 2020 en EVANGELION STORE, Hakone Yumoto Evaya y RADIO EVA STORE, una vez por tienda.",
-   "Coupons EVA-EXTRA du 15 au 31 août 2020 chez EVANGELION STORE, Hakone Yumoto Evaya et RADIO EVA STORE, une fois par boutique."
-  ],
-  "p1": [
-   "日期／期間：2020-08-14",
-   "日期／期間：2020-08-14",
-   "日期／期间：2020-08-14",
-   "Date / Period: 2020-08-14",
-   "日付・期間：2020-08-14",
-   "날짜·기간：2020-08-14",
-   "Fecha / periodo: 2020-08-14",
-   "Date / période: 2020-08-14"
-  ]
- }
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-26"
 }

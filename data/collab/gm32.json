@@ -1,98 +1,350 @@
 {
- "id": "gm32",
- "category": "games",
- "gameArchive": true,
- "order": 74,
- "regions": [
-  "jp",
-  "cn"
- ],
- "search": "EVA 影響 Battlefields 破曉 手遊 Mobcast Sina |cat.impact",
- "searchIdx": 744,
- "unconfirmed": true,
- "titleFallback": "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
- "images": [
-  {
-   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-95f5125da2e7fa733c34db91411d835f.webp",
-   "alt": "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020） — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://www.takaratomy-arts.co.jp/specials/evabf/",
-   "label": "www.takaratomy-arts.co.jp",
-   "publishedAt": null
+  "id": "gm32",
+  "category": "games",
+  "gameArchive": true,
+  "order": 74,
+  "regions": [
+    "jp",
+    "cn"
+  ],
+  "search": "EVANGELION BATTLEFIELDS エヴァンゲリオン バトルフィールズ エヴァBF 福音戰士 Battlefields Mobcast Takara Tomy Arts Lead Controller リードコントローラー Gaming Figure ゲーミングフィギュア 渚カヲル 渚薰 第13号機 第13號機 Mark.06 Mark.09 第10の使徒 第10使徒 新世紀福音戰士 破曉 破暁 Sina Games|cat.collab",
+  "searchIdx": 744,
+  "unconfirmed": true,
+  "titleFallback": "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
+  "images": [
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-95f5125da2e7fa733c34db91411d835f.webp",
+      "alt": "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020） — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7d346fb9fd15573d198551b0c8b19bfd.webp",
+      "alt": "Battlefields 主視覺與駕駛員群像",
+      "altKey": "gal1",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fc59653c4d56d6a8474968cb7e94f5df.webp",
+      "alt": "渚薰[插頭服:13]插圖",
+      "altKey": "gal2",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bbdcc76c61868e42b769c04505630995.webp",
+      "alt": "碇真嗣[插頭服:13]插圖",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e35b22c5a17ad35f7f96a4ddea300d54.webp",
+      "alt": "綾波麗（暫稱）特寫",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a05a1a9a6ea99e22ded44a775ee76075.webp",
+      "alt": "第13號機遊戲畫面",
+      "altKey": "gal5",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-da9fb821558ee15b377007c00a7df570.webp",
+      "alt": "Mark.09遊戲畫面",
+      "altKey": "gal6",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-ce114125d3963d4d9986a827007e8bd6.webp",
+      "alt": "Mark.06遊戲畫面",
+      "altKey": "gal7",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3d880671bd5bbd4a15c1178b18ca6df0.webp",
+      "alt": "新主場地圖 AAA Wunder 戰鬥畫面",
+      "altKey": "gal8",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1faa5353e7d3c137225673b3a69393b7.webp",
+      "alt": "武器合成系統說明圖",
+      "altKey": "gal9",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8b2c452547e80eb7d6b3d13db7b961d9.webp",
+      "alt": "新增支援角色群像",
+      "altKey": "gal10",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fb998ca527e2eb03547c967d1be8ff21.webp",
+      "alt": "第10使徒來襲主視覺",
+      "altKey": "gal11",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1becd4dd159d0e1bfd51562fbc5ae2cd.webp",
+      "alt": "Lead Controller 2號機與8號機版",
+      "altKey": "gal12",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d1b06fe3bb2ccb8cc2a57d92ef88523f.webp",
+      "alt": "Gaming Figure 支援模型系列圖",
+      "altKey": "gal13",
+      "strip": 1,
+      "stage": "2020-07-30"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-261310003627702c3056bf32a208307e.webp",
+      "alt": "玩具連動碎片由30增至80宣傳圖",
+      "altKey": "gal14",
+      "strip": 1,
+      "stage": "2020-07-30"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.takaratomy-arts.co.jp/specials/evabf/",
+      "label": "www.takaratomy-arts.co.jp",
+      "publishedAt": null
+    },
+    {
+      "href": "https://prtimes.jp/main/html/rd/p/000000023.000048241.html",
+      "label": "LIONA 公式新聞稿",
+      "publishedAt": null
+    },
+    {
+      "href": "https://www.animenewsnetwork.com/news/2020-03-31/evangelion-battlefields-smartphone-game-debuts-on-april-2/.158143",
+      "label": "Anime News Network",
+      "publishedAt": "2020-03-31"
+    },
+    {
+      "href": "https://www.eva-info.jp/9920",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-07-30"
+    }
+  ],
+  "i18n": {
+    "t": [
+      "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
+      "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
+      "自家手游《EVANGELION BATTLEFIELDS》与中国《破晓》（2020）",
+      "First-party mobile: Evangelion Battlefields and China's Breaking Dawn (2020)",
+      "自社スマホ『エヴァンゲリオン バトルフィールズ』と中国『破暁』（2020）",
+      "자체 모바일 《에반게리온 배틀필즈》와 중국 《파효》 (2020)",
+      "Móvil propio: Evangelion Battlefields y Breaking Dawn de China (2020)",
+      "Mobile maison : Evangelion Battlefields et Breaking Dawn en Chine (2020)"
+    ],
+    "o": [
+      "Mobcast／Takara Tomy Arts／Sina Games",
+      "Mobcast／Takara Tomy Arts／Sina Games",
+      "Mobcast／Takara Tomy Arts／Sina Games",
+      "Mobcast／Takara Tomy Arts／Sina Games",
+      "Mobcast／Takara Tomy Arts／Sina Games",
+      "Mobcast／Takara Tomy Arts／Sina Games",
+      "Mobcast／Takara Tomy Arts／Sina Games",
+      "Mobcast／Takara Tomy Arts／Sina Games"
+    ],
+    "s": [
+      "自家手遊《BATTLEFIELDS》2020 年 4 月推出並連動實體模型，同年 7 月進入第 3 季；中國《破曉》則於 2020 年停服。",
+      "自家手遊《BATTLEFIELDS》2020 年 4 月推出並連動實體模型，同年 7 月進入第 3 季；中國《破曉》則於 2020 年停服。",
+      "自家手游《BATTLEFIELDS》2020 年 4 月推出并连动实体模型，同年 7 月进入第 3 季；中国《破晓》则于 2020 年停服。",
+      "The in-house mobile Battlefields launched in April 2020 with linked physical figures and entered Season 3 that July; China's Breaking Dawn closed in 2020.",
+      "自社スマホ作『バトルフィールズ』は2020年4月に実物フィギュア連動で開始し、同年7月にシーズン3へ移行した。中国『破暁』は2020年に終了した。",
+      "자사 모바일작 《배틀필즈》는 2020년 4월 실물 피규어 연동으로 출시돼 그해 7월 시즌 3에 들어갔고, 중국 《파효》는 2020년 종료됐다.",
+      "El móvil propio Battlefields se lanzó en abril de 2020 enlazado con figuras físicas y entró en su temporada 3 en julio; el chino Breaking Dawn cerró en 2020.",
+      "Le mobile maison Battlefields est sorti en avril 2020 lié à des figurines physiques et est entré en saison 3 en juillet ; le chinois Breaking Dawn a fermé en 2020."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>2020 年 4 月 2 日，Mobcast 與 Takara Tomy Arts 推出智能手機遊戲《EVANGELION BATTLEFIELDS》（エヴァンゲリオン バトルフィールズ），以 3D 重現第3新東京市的 EVA 對戰，並連動藍牙「Lead Controller」胸像控制器與附晶片的實體模型；同年 7 月 30 日進入第 3 季，故事進入《福音戰士新劇場版：Q》世界。服務於 2023 年 7 月 27 日結束，控制器與模型連動功能隨之停用。中國授權手遊《新世紀福音戰士：破曉》則於 2020 年停服。</p><h4>內容與展開</h4><p>「Lead Controller」以福音戰士上半身為造型，經 Bluetooth 連接手機，手放入後頭部如操作滑鼠般單手操作；「Gaming Figure」內置駕駛員／支援 ID 晶片，裝到控制器兩肩即時反映數據，放入模型可啟動相應駕駛員。中國《新世紀福音戰士：破曉》由新浪遊戲發行、七政遊戲開發，2017 年 2 月公測，亞洲版於 2020 年 6 月停服。兩作先後停服，實體連動與授權手遊的營運模式均告一段落。</p><h4>2020-07-30｜第 3 季開始：渚薰、真嗣、綾波麗（暫稱）參戰</h4><p>第 3 季新增駕駛員渚薰[插頭服:13]（全能平衡型，必殺技「同步超載」，經角色抽取取得）、碇真嗣[插頭服:13]（首個攻擊特化型，經限期 SPECIAL 角色抽取取得）與綾波麗（暫稱）[插頭服:09]（近戰與速度高，經 Battle Pass Elite 先行取得），以及機體第13號機（Battle Pass 先行，只限購買者）、Mark.06 與 Mark.09；新增主場地圖「靜止時間的盡頭」、武器合成系統（Rank 5 升至 EX Rank）、支援角色 6 名與使徒殲滅作戰的第10使徒。回歸與更新登入獎勵期至 8 月 13 日 23:59；SPECIAL 抽取只出真嗣[插頭服:13]與卡西烏斯之槍。玩具連動贈送碎片由 30 增至 80 個（第 2 季以前連動者獲 50 個，須於 7 月 31 日前領取），EVANGELION STORE 與 Takara Tomy Arts 網店販售各版 Lead Controller 與支援模型 BOX。原文對 Mark.06／Mark.09 取得方式的標題與註記互相對調，SPECIAL 抽取結束日亦有 8 月 3 日與 8 月 5 日兩說，實際對應未確認。階段記錄見<a href=\"/news/eva-9920/\">2020 年 7 月 30 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>2020 年 4 月 2 日，Mobcast 與 Takara Tomy Arts 推出智能手機遊戲《EVANGELION BATTLEFIELDS》（エヴァンゲリオン バトルフィールズ），以 3D 重現第3新東京市的 EVA 對戰，並連動藍牙「Lead Controller」胸像控制器與附晶片的實體模型；同年 7 月 30 日進入第 3 季，故事進入《福音戰士新劇場版：Q》世界。服務於 2023 年 7 月 27 日結束，控制器與模型連動功能隨之停用。中國授權手遊《新世紀福音戰士：破曉》則於 2020 年停服。</p><h4>內容與展開</h4><p>「Lead Controller」以福音戰士上半身為造型，經 Bluetooth 連接手機，手放入後頭部如操作滑鼠般單手操作；「Gaming Figure」內置駕駛員／支援 ID 晶片，裝到控制器兩肩即時反映數據，放入模型可啟動相應駕駛員。中國《新世紀福音戰士：破曉》由新浪遊戲發行、七政遊戲開發，2017 年 2 月公測，亞洲版於 2020 年 6 月停服。兩作先後停服，實體連動與授權手遊的營運模式均告一段落。</p><h4>2020-07-30｜第 3 季開始：渚薰、真嗣、綾波麗（暫稱）參戰</h4><p>第 3 季新增駕駛員渚薰[插頭服:13]（全能平衡型，必殺技「同步超載」，經角色抽取取得）、碇真嗣[插頭服:13]（首個攻擊特化型，經限期 SPECIAL 角色抽取取得）與綾波麗（暫稱）[插頭服:09]（近戰與速度高，經 Battle Pass Elite 先行取得），以及機體第13號機（Battle Pass 先行，只限購買者）、Mark.06 與 Mark.09；新增主場地圖「靜止時間的盡頭」、武器合成系統（Rank 5 升至 EX Rank）、支援角色 6 名與使徒殲滅作戰的第10使徒。回歸與更新登入獎勵期至 8 月 13 日 23:59；SPECIAL 抽取只出真嗣[插頭服:13]與卡西烏斯之槍。玩具連動贈送碎片由 30 增至 80 個（第 2 季以前連動者獲 50 個，須於 7 月 31 日前領取），EVANGELION STORE 與 Takara Tomy Arts 網店販售各版 Lead Controller 與支援模型 BOX。原文對 Mark.06／Mark.09 取得方式的標題與註記互相對調，SPECIAL 抽取結束日亦有 8 月 3 日與 8 月 5 日兩說，實際對應未確認。階段記錄見<a href=\"/news/eva-9920/\">2020 年 7 月 30 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>2020 年 4 月 2 日，Mobcast 与 Takara Tomy Arts 推出智能手机游戏《EVANGELION BATTLEFIELDS》（エヴァンゲリオン バトルフィールズ），以 3D 重现第3新东京市的 EVA 对战，并连动蓝牙「Lead Controller」胸像控制器与附晶片的实体模型；同年 7 月 30 日进入第 3 季，故事进入《福音战士新剧场版：Q》世界。服务于 2023 年 7 月 27 日结束，控制器与模型连动功能随之停用。中国授权手游《新世纪福音战士：破晓》则于 2020 年停服。</p><h4>内容与展开</h4><p>「Lead Controller」以福音战士上半身为造型，经 Bluetooth 连接手机，手放入后头部如操作滑鼠般单手操作；「Gaming Figure」内置驾驶员／支援 ID 晶片，装到控制器两肩即时反映数据，放入模型可启动相应驾驶员。中国《新世纪福音战士：破晓》由新浪游戏发行、七政游戏开发，2017 年 2 月公测，亚洲版于 2020 年 6 月停服。两作先后停服，实体连动与授权手游的营运模式均告一段落。</p><h4>2020-07-30｜第 3 季开始：渚薰、真嗣、绫波丽（暂称）参战</h4><p>第 3 季新增驾驶员渚薰[插头服:13]（全能平衡型，必杀技「同步超载」，经角色抽取取得）、碇真嗣[插头服:13]（首个攻击特化型，经限期 SPECIAL 角色抽取取得）与绫波丽（暂称）[插头服:09]（近战与速度高，经 Battle Pass Elite 先行取得），以及机体第13号机（Battle Pass 先行，只限购买者）、Mark.06 与 Mark.09；新增主场地图「静止时间的尽头」、武器合成系统（Rank 5 升至 EX Rank）、支援角色 6 名与使徒歼灭作战的第10使徒。回归与更新登入奖励期至 8 月 13 日 23:59；SPECIAL 抽取只出真嗣[插头服:13]与卡西乌斯之枪。玩具连动赠送碎片由 30 增至 80 个（第 2 季以前连动者获 50 个，须于 7 月 31 日前领取），EVANGELION STORE 与 Takara Tomy Arts 网店贩售各版 Lead Controller 与支援模型 BOX。原文对 Mark.06／Mark.09 取得方式的标题与注记互相对调，SPECIAL 抽取结束日亦有 8 月 3 日与 8 月 5 日两说，实际对应未确认。阶段记录见<a href=\"/news/eva-9920/\">2020 年 7 月 30 日记录</a>。</p>",
+      "<h4>Collaboration overview</h4><p>On 2 April 2020 Mobcast and Takara Tomy Arts launched the smartphone game Evangelion Battlefields, recreating Eva battles in Tokyo-3 in 3D and linking a Bluetooth Lead Controller bust controller with chip-bearing physical figures; on 30 July that year it entered Season 3, moving the story into the world of Evangelion: 3.0 You Can (Not) Redo. Service ended on 27 July 2023, disabling the controller and figure link. The licensed Chinese mobile game Evangelion: Breaking Dawn also closed in 2020.</p><h4>Contents</h4><p>The Lead Controller is shaped as an Eva upper body and connects to a phone by Bluetooth; putting a hand inside its head allows one-handed, mouse-like control. Gaming Figures carry pilot/support ID chips and, mounted on the controller’s shoulders, reflect their data immediately and activate the corresponding pilot. China’s Evangelion: Breaking Dawn was published by Sina Games and developed by Qizheng Games, entered open beta in February 2017, and its Asian version closed in June 2020. Both games have since closed, ending the physical-link and licensed-mobile models alike.</p><h4>2020-07-30 | Season 3 begins: Kaworu, Shinji and Rei (Tentative Name) join</h4><p>Season 3 added pilots Kaworu Nagisa [Plugsuit:13] (an all-round balance type whose finisher was “Sync Overdrive”, obtained through the character gacha), Shinji Ikari [Plugsuit:13] (the first attack specialist, through a limited SPECIAL character gacha) and Rei Ayanami (Tentative Name) [Plugsuit:09] (high melee and speed, early via Battle Pass Elite), plus Unit-13 (Battle Pass early access, purchasers only), Mark.06 and Mark.09; it also added the home map “End of Frozen Time”, a weapon synthesis system (Rank 5 to EX Rank), six support characters and the 10th Angel in Angel Annihilation operations. Return and update login bonuses ran to 23:59 on 13 August; the SPECIAL gachas featured only Shinji [Plugsuit:13] and the Spear of Cassius. Toy-link bonus shards rose from 30 to 80 (those who had linked before Season 2 received 50, to claim by 31 July), and EVANGELION STORE and the Takara Tomy Arts shop sold the Lead Controller versions and support-figure boxes. The source swapped the headings and notes for how Mark.06 and Mark.09 were obtained and gave both 3 and 5 August as the SPECIAL gacha end date, so the actual correspondence is unconfirmed. See the <a href=\"/news/eva-9920/\">30 July 2020 record</a>.</p>",
+      "<h4>コラボ概要</h4><p>2020年4月2日、Mobcastとタカラトミーアーツはスマートフォンゲーム『エヴァンゲリオン バトルフィールズ』を開始し、第3新東京市でのEVAバトルを3Dで再現するとともに、Bluetooth接続の胸像型コントローラー「リードコントローラー」とチップ内蔵の実物フィギュアを連動させた。同年7月30日にはシーズン3へ移行し、物語は『ヱヴァンゲリヲン新劇場版：Q』の世界に入った。サービスは2023年7月27日に終了し、コントローラーとフィギュアの連動機能も停止した。中国のライセンススマホ作『新世紀福音戰士：破曉』も2020年に終了した。</p><h4>内容と展開</h4><p>「リードコントローラー」はエヴァンゲリオン上半身の造形でBluetoothによりスマホと接続し、頭部に手を入れてマウスのように片手で操作する。「ゲーミングフィギュア」にはパイロット／サポートIDチップが内蔵され、コントローラーの両肩に装着するとデータが即時反映され、対応パイロットが起動する。中国『新世紀福音戰士：破曉』は新浪ゲーム発行、七政ゲーム開発で2017年2月に公開テストを開始し、アジア版は2020年6月に終了した。両作とも終了し、実物連動とライセンススマホ作の運営形態はいずれも一段落した。</p><h4>2020-07-30｜シーズン3開始：渚カヲル、シンジ、アヤナミレイ（仮称）参戦</h4><p>シーズン3ではパイロット渚カヲル[プラグスーツ:13]（必殺技「シンクロ・オーバードライブ」の万能バランス型、キャラコンで入手）、碇シンジ[プラグスーツ:13]（初の攻撃特化型、期間限定SPECIALキャラコンで入手）、アヤナミレイ（仮称）[プラグスーツ:09]（近接と速度が高く、バトルパスエリートで先行入手）と、機体第13号機（バトルパス先行、購入者限定）、Mark.06、Mark.09が追加された。新HOMEマップ「静止した時の果て」、武器合成システム（Rank 5からEX Rank）、サポートキャラクター6名、使徒殲滅作戦の第10の使徒も加わった。復帰・アップデートログインボーナスは8月13日23:59までで、SPECIALガチャはシンジ[プラグスーツ:13]とカシウスの槍のみが排出された。トイ連携特典シャードは30個から80個に増量され（シーズン2以前の連携者は50個、7月31日までに受取）、EVANGELION STOREとタカラトミーアーツ公式店では各版リードコントローラーとサポートフィギュアBOXが販売された。原文ではMark.06／Mark.09入手方法の見出しと注記が入れ替わり、SPECIALガチャ終了日も8月3日と8月5日の両説があるため、実際の対応は未確認である。段階記録は<a href=\"/news/eva-9920/\">2020年7月30日の記録</a>。</p>",
+      "<h4>컬래버 개요</h4><p>2020년 4월 2일 Mobcast와 타카라토미아츠가 스마트폰 게임 《에반게리온 배틀필즈》를 출시해 제3신도쿄시에서의 EVA 배틀을 3D로 재현하고, 블루투스 흉상 컨트롤러 「리드 컨트롤러」와 칩 내장 실물 피규어를 연동했다. 그해 7월 30일 시즌 3에 들어가 이야기는 《에반게리온 신극장판: Q》 세계로 옮겨갔다. 서비스는 2023년 7월 27일 종료되어 컨트롤러와 피규어 연동 기능도 중단됐다. 중국 라이선스 모바일작 《신세기 에반게리온: 파효》도 2020년 종료됐다.</p><h4>내용과 전개</h4><p>「리드 컨트롤러」는 에반게리온 상반신 조형으로 블루투스로 스마트폰과 연결되며, 머리에 손을 넣어 마우스처럼 한 손으로 조작한다. 「게이밍 피규어」에는 파일럿/서포트 ID 칩이 내장되어 컨트롤러 양어깨에 장착하면 데이터가 즉시 반영되고 해당 파일럿이 기동한다. 중국 《신세기 에반게리온: 파효》는 시나 게임즈 발행, 치정 게임즈 개발로 2017년 2월 공개 테스트를 시작했고 아시아판은 2020년 6월 종료됐다. 두 작품 모두 종료되어 실물 연동과 라이선스 모바일작 운영 형태가 일단락됐다.</p><h4>2020-07-30 | 시즌 3 시작: 나기사 카오루, 신지, 아야나미 레이(가칭) 참전</h4><p>시즌 3에는 파일럿 나기사 카오루[플러그슈트:13](필살기 「싱크로 오버드라이브」의 만능 밸런스형, 캐릭터 뽑기로 획득), 이카리 신지[플러그슈트:13](첫 공격 특화형, 기간 한정 SPECIAL 캐릭터 뽑기로 획득), 아야나미 레이(가칭)[플러그슈트:09](근접과 속도가 높고 배틀 패스 엘리트로 선행 획득)와 기체 제13호기(배틀 패스 선행, 구매자 한정), Mark.06, Mark.09가 추가됐다. 새 홈 맵 「정지한 시간의 끝」, 무기 합성 시스템(Rank 5에서 EX Rank), 서포트 캐릭터 6명, 사도 섬멸 작전의 제10사도도 더해졌다. 복귀·업데이트 로그인 보너스는 8월 13일 23:59까지였고, SPECIAL 뽑기는 신지[플러그슈트:13]와 카시우스의 창만 배출됐다. 토이 연동 보너스 샤드는 30개에서 80개로 늘었고(시즌 2 이전 연동자는 50개, 7월 31일까지 수령), EVANGELION STORE와 타카라토미아츠 공식숍에서 각 버전 리드 컨트롤러와 서포트 피규어 BOX가 판매됐다. 원문에서는 Mark.06/Mark.09 획득 방법의 제목과 주석이 서로 바뀌었고 SPECIAL 뽑기 종료일도 8월 3일과 8월 5일 두 설이 있어 실제 대응은 미확인이다. 단계 기록은 <a href=\"/news/eva-9920/\">2020년 7월 30일 기록</a> 참조.</p>",
+      "<h4>Resumen de la colaboración</h4><p>El 2 de abril de 2020, Mobcast y Takara Tomy Arts lanzaron el juego para móvil Evangelion Battlefields, que recreaba batallas Eva en Tokio-3 en 3D y enlazaba un controlador busto Bluetooth Lead Controller con figuras físicas con chip; el 30 de julio de ese año entró en su temporada 3 y la historia pasó al mundo de Evangelion: 3.0 You Can (Not) Redo. El servicio terminó el 27 de julio de 2023 y la función de enlace del controlador y las figuras quedó desactivada. El juego móvil chino con licencia Evangelion: Breaking Dawn también cerró en 2020.</p><h4>Contenido</h4><p>El Lead Controller tiene forma de torso de un Eva y se conecta al teléfono por Bluetooth; al meter la mano en su cabeza se maneja con una mano, como un ratón. Las Gaming Figures llevan chips de ID de piloto/apoyo y, montadas en los hombros del controlador, reflejan sus datos al instante y activan al piloto correspondiente. El chino Evangelion: Breaking Dawn fue publicado por Sina Games y desarrollado por Qizheng Games, entró en beta abierta en febrero de 2017 y su versión asiática cerró en junio de 2020. Ambos juegos han cerrado, poniendo fin a los modelos de enlace físico y móvil con licencia.</p><h4>2020-07-30 | Comienza la temporada 3: se unen Kaworu, Shinji y Rei (nombre provisional)</h4><p>La temporada 3 añadió a los pilotos Kaworu Nagisa [Plugsuit:13] (tipo equilibrado y versátil, con el remate «Sync Overdrive», obtenido en el gacha de personajes), Shinji Ikari [Plugsuit:13] (primer especialista en ataque, en un gacha SPECIAL limitado) y Rei Ayanami (nombre provisional) [Plugsuit:09] (alto cuerpo a cuerpo y velocidad, anticipada con Battle Pass Elite), además de la Unidad-13 (acceso anticipado Battle Pass, solo compradores), Mark.06 y Mark.09; también añadió el mapa principal «Fin del tiempo detenido», un sistema de síntesis de armas (de Rank 5 a EX Rank), seis personajes de apoyo y el 10.º Ángel en las operaciones de aniquilación de Ángeles. Los bonos de regreso y actualización duraron hasta las 23:59 del 13 de agosto; los gachas SPECIAL solo ofrecían a Shinji [Plugsuit:13] y la Lanza de Cassius. Los fragmentos de bonificación por enlace de juguetes subieron de 30 a 80 (quienes se enlazaron antes de la temporada 2 recibieron 50, a reclamar antes del 31 de julio), y EVANGELION STORE y la tienda de Takara Tomy Arts vendían las versiones del Lead Controller y las cajas de figuras de apoyo. La fuente intercambió los encabezados y notas sobre cómo obtener Mark.06 y Mark.09 y dio tanto el 3 como el 5 de agosto como fin del gacha SPECIAL, por lo que la correspondencia real no está confirmada. Véase el <a href=\"/news/eva-9920/\">registro del 30 de julio de 2020</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>Le 2 avril 2020, Mobcast et Takara Tomy Arts ont lancé le jeu mobile Evangelion Battlefields, recréant en 3D les batailles d’Eva à Tokyo-3 et reliant un contrôleur buste Bluetooth Lead Controller à des figurines physiques à puce ; le 30 juillet de la même année, il est entré en saison 3 et l’histoire est passée dans le monde d’Evangelion: 3.0 You Can (Not) Redo. Le service s’est terminé le 27 juillet 2023, désactivant la liaison du contrôleur et des figurines. Le jeu mobile chinois sous licence Evangelion: Breaking Dawn a aussi fermé en 2020.</p><h4>Contenu</h4><p>Le Lead Controller a la forme d’un buste d’Eva et se connecte au téléphone en Bluetooth ; en glissant la main dans sa tête, on le manie d’une main, comme une souris. Les Gaming Figures portent des puces d’ID pilote/soutien et, montées sur les épaules du contrôleur, reflètent immédiatement leurs données et activent le pilote correspondant. Le chinois Evangelion: Breaking Dawn, publié par Sina Games et développé par Qizheng Games, est entré en bêta ouverte en février 2017 et sa version asiatique a fermé en juin 2020. Les deux jeux ont fermé, mettant fin aux modèles de liaison physique et de mobile sous licence.</p><h4>2020-07-30 | Début de la saison 3 : Kaworu, Shinji et Rei (nom provisoire) rejoignent</h4><p>La saison 3 a ajouté les pilotes Kaworu Nagisa [Plugsuit:13] (type équilibré et polyvalent, coup final « Sync Overdrive », obtenu au gacha de personnages), Shinji Ikari [Plugsuit:13] (premier spécialiste de l’attaque, via un gacha SPECIAL limité) et Rei Ayanami (nom provisoire) [Plugsuit:09] (mêlée et vitesse élevées, en avance via Battle Pass Elite), ainsi que l’Unité-13 (accès anticipé Battle Pass, acheteurs seulement), Mark.06 et Mark.09 ; elle a aussi ajouté la carte principale « Fin du temps figé », un système de synthèse d’armes (Rank 5 à EX Rank), six personnages de soutien et le 10e Ange dans les opérations d’anéantissement des Anges. Les bonus de retour et de mise à jour allaient jusqu’au 13 août à 23 h 59 ; les gachas SPECIAL ne proposaient que Shinji [Plugsuit:13] et la Lance de Cassius. Les éclats bonus de liaison de jouets sont passés de 30 à 80 (ceux liés avant la saison 2 en ont reçu 50, à réclamer avant le 31 juillet), et l’EVANGELION STORE et la boutique Takara Tomy Arts vendaient les versions du Lead Controller et les boîtes de figurines de soutien. La source a interverti titres et notes sur l’obtention de Mark.06 et Mark.09 et donné les 3 et 5 août comme fin du gacha SPECIAL, la correspondance réelle reste donc non confirmée. Voir le <a href=\"/news/eva-9920/\">compte rendu du 30 juillet 2020</a>.</p>"
+    ],
+    "alt": [
+      "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020） — 相關圖片",
+      "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020） — 相關圖片",
+      "自家手游《EVANGELION BATTLEFIELDS》与中国《破晓》（2020） — 相关图片",
+      "First-party mobile: Evangelion Battlefields and China's Breaking Dawn (2020) — related image",
+      "自社スマホ『エヴァンゲリオン バトルフィールズ』と中国『破暁』（2020） — 関連画像",
+      "자체 모바일 《에반게리온 배틀필즈》와 중국 《파효》 (2020) — 관련 이미지",
+      "Móvil propio: Evangelion Battlefields y Breaking Dawn de China (2020) — imagen relacionada",
+      "Mobile maison : Evangelion Battlefields et Breaking Dawn en Chine (2020) — image associée"
+    ],
+    "gal1": [
+      "Battlefields 主視覺與駕駛員群像",
+      "Battlefields 主視覺與駕駛員群像",
+      "Battlefields 主视觉与驾驶员群像",
+      "Battlefields key visual with pilots",
+      "バトルフィールズメインビジュアルとパイロットたち",
+      "배틀필즈 메인 비주얼과 파일럿들",
+      "Imagen principal de Battlefields con pilotos",
+      "Visuel Battlefields avec pilotes"
+    ],
+    "gal2": [
+      "渚薰[插頭服:13]插圖",
+      "渚薰[插頭服:13]插圖",
+      "渚薰[插头服:13]插图",
+      "Kaworu Nagisa [Plugsuit:13] art",
+      "渚カヲル[プラグスーツ:13]イラスト",
+      "나기사 카오루[플러그슈트:13] 일러스트",
+      "Ilustración de Kaworu Nagisa [Plugsuit:13]",
+      "Illustration Kaworu Nagisa [Plugsuit:13]"
+    ],
+    "gal3": [
+      "碇真嗣[插頭服:13]插圖",
+      "碇真嗣[插頭服:13]插圖",
+      "碇真嗣[插头服:13]插图",
+      "Shinji Ikari [Plugsuit:13] art",
+      "碇シンジ[プラグスーツ:13]イラスト",
+      "이카리 신지[플러그슈트:13] 일러스트",
+      "Ilustración de Shinji Ikari [Plugsuit:13]",
+      "Illustration Shinji Ikari [Plugsuit:13]"
+    ],
+    "gal4": [
+      "綾波麗（暫稱）特寫",
+      "綾波麗（暫稱）特寫",
+      "绫波丽（暂称）特写",
+      "Rei Ayanami (Tentative Name) close-up",
+      "アヤナミレイ（仮称）接写",
+      "아야나미 레이(가칭) 클로즈업",
+      "Primer plano de Rei Ayanami (nombre provisional)",
+      "Gros plan Rei Ayanami (nom provisoire)"
+    ],
+    "gal5": [
+      "第13號機遊戲畫面",
+      "第13號機遊戲畫面",
+      "第13号机游戏画面",
+      "Unit-13 in-game image",
+      "第13号機ゲーム画面",
+      "제13호기 게임 화면",
+      "Imagen de la Unidad-13 en el juego",
+      "Image de l'Unité-13 en jeu"
+    ],
+    "gal6": [
+      "Mark.09遊戲畫面",
+      "Mark.09遊戲畫面",
+      "Mark.09游戏画面",
+      "Mark.09 in-game image",
+      "Mark.09ゲーム画面",
+      "Mark.09 게임 화면",
+      "Imagen de Mark.09 en el juego",
+      "Image de Mark.09 en jeu"
+    ],
+    "gal7": [
+      "Mark.06遊戲畫面",
+      "Mark.06遊戲畫面",
+      "Mark.06游戏画面",
+      "Mark.06 in-game image",
+      "Mark.06ゲーム画面",
+      "Mark.06 게임 화면",
+      "Imagen de Mark.06 en el juego",
+      "Image de Mark.06 en jeu"
+    ],
+    "gal8": [
+      "新主場地圖 AAA Wunder 戰鬥畫面",
+      "新主場地圖 AAA Wunder 戰鬥畫面",
+      "新主场地图 AAA Wunder 战斗画面",
+      "New home map AAA Wunder battle screen",
+      "新HOMEマップAAAヴンダーのバトル画面",
+      "새 홈 맵 AAA 분더 배틀 화면",
+      "Pantalla de batalla AAA Wunder del nuevo mapa",
+      "Écran de bataille AAA Wunder de la nouvelle carte"
+    ],
+    "gal9": [
+      "武器合成系統說明圖",
+      "武器合成系統說明圖",
+      "武器合成系统说明图",
+      "Weapon synthesis system graphic",
+      "武器合成システム説明図",
+      "무기 합성 시스템 설명도",
+      "Gráfico del sistema de síntesis de armas",
+      "Graphique du système de synthèse d'armes"
+    ],
+    "gal10": [
+      "新增支援角色群像",
+      "新增支援角色群像",
+      "新增支援角色群像",
+      "New support characters group art",
+      "新サポートキャラクター集合イラスト",
+      "새 서포트 캐릭터 단체 일러스트",
+      "Ilustración de nuevos personajes de apoyo",
+      "Illustration des nouveaux personnages de soutien"
+    ],
+    "gal11": [
+      "第10使徒來襲主視覺",
+      "第10使徒來襲主視覺",
+      "第10使徒来袭主视觉",
+      "10th Angel attack key visual",
+      "第10の使徒襲来メインビジュアル",
+      "제10사도 습격 메인 비주얼",
+      "Imagen del ataque del 10.º Ángel",
+      "Visuel de l'attaque du 10e Ange"
+    ],
+    "gal12": [
+      "Lead Controller 2號機與8號機版",
+      "Lead Controller 2號機與8號機版",
+      "Lead Controller 2号机与8号机版",
+      "Lead Controller Unit-02 and Unit-08 versions",
+      "リードコントローラー2号機・8号機Ver",
+      "리드 컨트롤러 2호기·8호기 버전",
+      "Lead Controller versiones Unidad-02 y Unidad-08",
+      "Lead Controller versions Unité-02 et Unité-08"
+    ],
+    "gal13": [
+      "Gaming Figure 支援模型系列圖",
+      "Gaming Figure 支援模型系列圖",
+      "Gaming Figure 支援模型系列图",
+      "Gaming Figure support figure series chart",
+      "ゲーミングフィギュア サポートフィギュアシリーズ図",
+      "게이밍 피규어 서포트 피규어 시리즈도",
+      "Gráfico de figuras de apoyo Gaming Figure",
+      "Schéma des figurines de soutien Gaming Figure"
+    ],
+    "gal14": [
+      "玩具連動碎片由30增至80宣傳圖",
+      "玩具連動碎片由30增至80宣傳圖",
+      "玩具连动碎片由30增至80宣传图",
+      "Toy-link shards increased from 30 to 80 graphic",
+      "トイ連携シャード30個から80個増量の告知図",
+      "토이 연동 샤드 30개에서 80개 증량 안내도",
+      "Gráfico de fragmentos de enlace de 30 a 80",
+      "Graphique éclats de lien de 30 à 80"
+    ]
   },
-  {
-   "href": "https://prtimes.jp/main/html/rd/p/000000023.000048241.html",
-   "label": "LIONA 公式新聞稿",
-   "publishedAt": null
+  "extraCloseDiv": false,
+  "publishedAt": "2020-03-31",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2020-04-02",
+    "end": "2023-07-27"
   },
-  {
-   "href": "https://www.animenewsnetwork.com/news/2020-03-31/evangelion-battlefields-smartphone-game-debuts-on-april-2/.158143",
-   "label": "Anime News Network",
-   "publishedAt": "2020-03-31"
-  }
- ],
- "i18n": {
-  "t": [
-   "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
-   "自家手遊《EVANGELION BATTLEFIELDS》同中國《破曉》（2020）",
-   "自家手游《EVANGELION BATTLEFIELDS》与中国《破晓》（2020）",
-   "First-party mobile: Evangelion Battlefields and China's Breaking Dawn (2020)",
-   "自社スマホ『エヴァンゲリオン バトルフィールズ』と中国『破暁』（2020）",
-   "자체 모바일 《에반게리온 배틀필즈》와 중국 《파효》 (2020)",
-   "Móvil propio: Evangelion Battlefields y Breaking Dawn de China (2020)",
-   "Mobile maison : Evangelion Battlefields et Breaking Dawn en Chine (2020)"
+  "related": [
+    "news:eva-9920"
   ],
-  "o": [
-   "Mobcast／Takara Tomy Arts／Sina Games",
-   "Mobcast／Takara Tomy Arts／Sina Games",
-   "Mobcast／Takara Tomy Arts／Sina Games",
-   "Mobcast／Takara Tomy Arts／Sina Games",
-   "Mobcast／Takara Tomy Arts／Sina Games",
-   "Mobcast／Takara Tomy Arts／Sina Games",
-   "Mobcast／Takara Tomy Arts／Sina Games",
-   "Mobcast／Takara Tomy Arts／Sina Games"
-  ],
-  "s": [
-   "自家手遊《BATTLEFIELDS》連動實體模型，中國《破曉》則於 2020 年停服。",
-   "自家手遊《BATTLEFIELDS》連動實體模型，中國《破曉》則於 2020 年停服。",
-   "自家手游《BATTLEFIELDS》连动实体模型，中国《破晓》则于 2020 年停服。",
-   "The in-house mobile Battlefields linked physical figures, while China's Breaking Dawn closed in 2020.",
-   "自社スマホ作『バトルフィールズ』は実物フィギュアと連動し、中国『破曉』は2020年に終了した。",
-   "자사 모바일작 《배틀필즈》는 실물 피규어와 연동했고 중국 《파효》는 2020년 종료됐다.",
-   "El móvil propio Battlefields se enlazaba con figuras físicas; el chino Breaking Dawn cerró en 2020.",
-   "Le mobile maison Battlefields se liait à des figurines physiques ; le chinois Breaking Dawn a fermé en 2020."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>2020 年 4 月 2 日，Mobcast 與 Takara Tomy Arts 推出智能手機遊戲《EVANGELION BATTLEFIELDS》，以 3D 重現第3新東京市的 EVA 對戰，並連動藍牙「Lead Controller」胸像控制器與附晶片的實體模型，放入模型可啟動相應駕駛員；服務於 2023 年 7 月 27 日結束，控制器與模型連動功能隨之停用。</p><h4>內容與展開</h4><p>中國授權手遊《新世紀福音戰士：破曉》由新浪遊戲發行、七政遊戲開發，2017 年 2 月公測，亞洲版於 2020 年 6 月停服。</p><h4>記錄要點</h4><p>兩作先後停服，實體連動與授權手遊的營運模式均告一段落。</p>",
-   "<h4>聯動概要</h4><p>2020 年 4 月 2 日，Mobcast 與 Takara Tomy Arts 推出智能手機遊戲《EVANGELION BATTLEFIELDS》，以 3D 重現第3新東京市嘅 EVA 對戰，並連動藍牙「Lead Controller」胸像控制器與附晶片嘅實體模型，放入模型可啟動相應駕駛員；服務於 2023 年 7 月 27 日結束，控制器與模型連動功能隨之停用。</p><h4>內容同展開</h4><p>中國授權手遊《新世紀福音戰士：破曉》由新浪遊戲發行、七政遊戲開發，2017 年 2 月公測，亞洲版於 2020 年 6 月停服。</p><h4>記錄要點</h4><p>兩作先後停服，實體連動與授權手遊嘅營運模式均告一段落。</p>",
-   "<h4>联动概要</h4><p>2020 年 4 月 2 日，Mobcast 与 Takara Tomy Arts 推出智能手机游戏《EVANGELION BATTLEFIELDS》，以 3D 重现第3新东京市的 EVA 对战，并连动蓝牙「Lead Controller」胸像控制器与附晶片的实体模型，放入模型可启动相应驾驶员；服务于 2023 年 7 月 27 日结束，控制器与模型连动功能随之停用。</p><h4>内容与展开</h4><p>中国授权手游《新世纪福音战士：破晓》由新浪游戏发行、七政游戏开发，2017 年 2 月公测，亚洲版于 2020 年 6 月停服。</p><h4>记录要点</h4><p>两作先后停服，实体连动与授权手游的营运模式均告一段落。</p>",
-   "<h4>Collaboration overview</h4><p>On 2 April 2020 Mobcast and Takara Tomy Arts launched the smartphone game Evangelion Battlefields, recreating Evangelion battles in Tokyo-3 in 3D and linking a Bluetooth Lead Controller bust and chipped physical figures that activated their pilots in game; service ended 27 July 2023, disabling controller and figure links.</p><h4>What was released</h4><p>The licensed Chinese mobile game Neon Genesis Evangelion: Breaking Dawn, published by Sina Games and developed by Qizheng, entered open beta in February 2017 and its Asian version shut down in June 2020.</p>",
-   "<h4>コラボ概要</h4><p>2020年4月2日、モブキャストとタカラトミーアーツはスマートフォンゲーム『エヴァンゲリオン バトルフィールズ』を配信し、第3新東京市でのエヴァ対戦を3D再現、Bluetooth「リードコントローラー」胸像とチップ内蔵フィギュアを連動させ、フィギュアを載せると対応パイロットが起動した。</p><h4>内容と展開</h4><p>サービスは2023年7月27日に終了し、連動機能も停止した。</p><h4>記録メモ</h4><p>中国のライセンススマホ作『新世紀福音戦士：破曉』は新浪ゲーム発売・七政ゲーム開発で2017年2月に公測開始、アジア版は2020年6月に終了した。</p>",
-   "<h4>콜라보 개요</h4><p>2020년 4월 2일 몹캐스트와 다카라토미 아츠는 스마트폰 게임 《에반게리온 배틀필즈》를 출시해 제3신도쿄시의 에바 대전을 3D로 재현하고 블루투스 '리드 컨트롤러' 흉상과 칩 내장 실물 피규어를 연동해 피규어를 올리면 해당 파일럿이 기동했다.</p><h4>내용과 전개</h4><p>서비스는 2023년 7월 27일 종료되어 연동 기능도 멈췄다.</p><h4>기록 요점</h4><p>중국의 라이선스 모바일작 《신세기 에반게리온: 파효》는 시나게임 발매·치정게임 개발로 2017년 2월 공개 테스트를 시작했고 아시아판은 2020년 6월 종료됐다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>El 2 de abril de 2020 Mobcast y Takara Tomy Arts lanzaron Evangelion Battlefields para smartphone, recreando en 3D batallas en Tokio-3 y enlazando un busto controlador Bluetooth Lead Controller y figuras físicas con chip que activaban a sus pilotos; el servicio terminó el 27 de julio de 2023, desactivando los enlaces.</p><h4>Contenido y despliegue</h4><p>El juego móvil chino licenciado Neon Genesis Evangelion: Breaking Dawn, publicado por Sina Games y desarrollado por Qizheng, entró en beta abierta en febrero de 2017 y su versión asiática cerró en junio de 2020.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>Le 2 avril 2020, Mobcast et Takara Tomy Arts ont lancé Evangelion Battlefields sur smartphone, recréant en 3D les combats à Tokyo-3 et liant un buste contrôleur Bluetooth Lead Controller et des figurines à puce activant leurs pilotes ; service terminé le 27 juillet 2023, liens désactivés.</p><h4>Contenu et déploiement</h4><p>Le jeu mobile chinois sous licence Neon Genesis Evangelion: Breaking Dawn, publié par Sina Games et développé par Qizheng, est entré en bêta ouverte en février 2017 et sa version asiatique a fermé en juin 2020.</p>"
-  ],
-  "alt": [
-   "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020） — 相關圖片",
-   "自家手遊《EVANGELION BATTLEFIELDS》同中國《破曉》（2020） — 相關圖片",
-   "自家手游《EVANGELION BATTLEFIELDS》与中国《破晓》（2020） — 相关图片",
-   "First-party mobile: Evangelion Battlefields and China's Breaking Dawn (2020) — related image",
-   "自社スマホ『エヴァンゲリオン バトルフィールズ』と中国『破暁』（2020） — 関連画像",
-   "자체 모바일 《에반게리온 배틀필즈》와 중국 《파효》 (2020) — 관련 이미지",
-   "Móvil propio: Evangelion Battlefields y Breaking Dawn de China (2020) — imagen relacionada",
-   "Mobile maison : Evangelion Battlefields et Breaking Dawn en Chine (2020) — image associée"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": "2020-03-31",
- "publishedStatus": "provisional",
- "eventPeriod": {
-  "start": "2020",
-  "end": null
- }
+  "coverage": {
+    "sourceImages": 15,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch58: Season 3 stage and 14 images synced from eva-9920 (stage 2020-07-30) plus existing main image. Source contradictions (Mark.06/09 acquisition headings vs notes swapped; SPECIAL gacha end 3 vs 5 Aug) recorded in body; card remains unconfirmed."
+  },
+  "updatedAt": "2026-12-26"
 }
