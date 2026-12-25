@@ -5,7 +5,7 @@ export async function registerPwa() {
   const worker = navigator.serviceWorker;
   const firstVisit = !worker.controller;
   const registration = await worker.register('/sw.js', { scope: '/', updateViaCache: 'none' });
-  const status = document.createElement('aside');
+  const status = document.createElement('div');
   status.className = 'pwa-status';
   status.setAttribute('role', 'status');
   document.body.append(status);
