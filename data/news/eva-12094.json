@@ -147,7 +147,7 @@
   "coverage": {
     "sourceImages": 4,
     "detailsChecked": true,
-    "imagesOmitted": "image-drop-evidence: raw EVA INFO body, og:image and header checked 2026-12-25 contains 5 image files; the header/og image (4b78e971...jpg) is a cropped title-bar version of the full wallpaper illustration (173aca75...jpg) kept as image 0, so counted once as a near-duplicate crop; previous coverage sourceImages 1 corrected to 4 distinct images, no distinct image dropped."
+    "imagesOmitted": "image-drop-evidence: raw EVA INFO body, og:image and header rechecked 2026-12-25 contains 5 image files; the header/og image (4b78e971...jpg) is a cropped title-bar version of the full wallpaper illustration kept as image 0, counted once as near-duplicate crop; 4 distinct images kept, none dropped. Panasonic special page returned HTTP 403 via source_fetch on 2026-12-25."
   },
   "related": [
     "collab:t365"
