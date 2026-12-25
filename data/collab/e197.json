@@ -11,10 +11,11 @@
   "titleFallback": "Nexo Digital × Dynit《EVANGELION 3.0+1.01》意大利戲院放映（2022）",
   "images": [
     {
-      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8260bcf1d659a85638258d96d2dccea5.webp",
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-176738fe9d02ad0738a72ef524ea9fd5.webp",
       "alt": "意大利戲院放映海報，真嗣、麗、明日香、薰與真希波在海灘，標示僅9月12、13、14日在戲院",
       "altKey": "alt",
-      "strip": 0
+      "strip": 0,
+      "stage": "2022-07-07"
     }
   ],
   "sources": [
@@ -86,11 +87,12 @@
   },
   "coverage": {
     "sourceImages": 1,
-    "detailsChecked": true
+    "detailsChecked": true,
+    "imagesOmitted": "Batch56 recheck 2026-12-25: animeclick.it (Nexo Digital press release) connection closed again, image count not re-verified; poster synced to news CDN copy, none dropped."
   },
   "related": [
     "news:nexo-dynit-evangelion-30101-italy-cinemas-20220707"
   ],
   "addedAt": "2026-12-22",
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-25"
 }

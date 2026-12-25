@@ -12,10 +12,12 @@
   ],
   "category": "goods",
   "regions": [
-    "jp"
+    "jp",
+    "cn",
+    "th"
   ],
-  "search": "前所未見綾波零的 KATE 聯動「Red Nude Rouge (EV)」，11 月 4 日起網上預約 Unseen Rei Ayanami KATE Red Nude Rouge (EV), Web Reservations from 4 November かつて見たことのない綾波レイが描かれたKATEとのコラボ商品「ケイト　レッドヌードルージュ（EV）」。11月4日（水）よりWebにて予約受付開始！|cat.news",
-  "image": null,
+  "search": "KATE ケイト レッドヌードルージュ Red Nude Rouge EV 綾波レイ 綾波麗 Rei Ayanami カネボウ化粧品 Kanebo NO MORE RULES |cat.news",
+  "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7704c99bd1b6afcf58ebf5a1aabbfc15.webp",
   "link": "https://www.eva-info.jp/10668",
   "source": "EVA INFO JP",
   "i18n": {
@@ -30,9 +32,9 @@
       "8 oct. 2020"
     ],
     "t": [
-      "前所未見綾波零的 KATE 聯動「Red Nude Rouge (EV)」，11 月 4 日起網上預約",
-      "前所未見綾波零嘅 KATE 聯動「Red Nude Rouge (EV)」，11 月 4 日起網上預約",
-      "前所未见绫波零的 KATE 联动「Red Nude Rouge (EV)」，11 月 4 日起网上预约",
+      "前所未見綾波麗的 KATE 聯動「Red Nude Rouge (EV)」，11 月 4 日起網上預約",
+      "前所未見綾波麗的 KATE 聯動「Red Nude Rouge (EV)」，11 月 4 日起網上預約",
+      "前所未见绫波丽的 KATE 联动“Red Nude Rouge (EV)”，11 月 4 日起网上预约",
       "Unseen Rei Ayanami KATE Red Nude Rouge (EV), Web Reservations from 4 November",
       "見たことのない綾波レイのKATEコラボ「レッドヌードルージュ（EV）」11月4日よりWeb予約",
       "본 적 없는 아야나미 레이 KATE 콜라보 '레드 누드 루즈 (EV)' 11월 4일부터 웹 예약",
@@ -40,47 +42,138 @@
       "Rei Ayanami inédite KATE Red Nude Rouge (EV), réservations web dès le 4 novembre"
     ],
     "short": [
-      "福音戰士與 KATE 聯動商品 2021 年 2 月數量限定發售，2020 年 11 月 4 日起網上預約；商品為雙色奶油唇膏，繪有塗上唇膏前所未見的綾波零。",
-      "福音戰士同 KATE 聯動商品 2021 年 2 月數量限定發售，2020 年 11 月 4 日起網上預約；商品係雙色奶油唇膏，繪有塗上唇膏前所未見嘅綾波零。",
-      "福音战士与 KATE 联动商品 2021 年 2 月数量限定发售，2020 年 11 月 4 日起网上预约；商品为双色奶油唇膏，绘有涂上唇膏前所未见的绫波零。",
-      "Evangelion x KATE limited product February 2021, web reservations 4 November 2020; two-colour cream rouge with unseen Rei wearing it.",
-      "エヴァンゲリオンとKATEのコラボ商品が2021年2月に数量限定発売され2020年11月4日よりWeb予約開始、2色クリームルージュにルージュを塗った見たことのない綾波レイが描かれた。",
-      "에반게리온과 KATE 콜라보 상품이 2021년 2월 수량 한정 발매되고 2020년 11월 4일부터 웹 예약 시작, 2색 크림 루즈에 루즈를 바른 본 적 없는 아야나미 레이가 그려졌다.",
-      "Producto Evangelion x KATE limitado febrero 2021, reservas web 4 noviembre 2020; rouge crema bicolor con Rei inédita.",
-      "Produit Evangelion x KATE limité février 2021, réservations web 4 novembre 2020 ; rouge crème bicolore avec Rei inédite."
+      "福音戰士與 KATE 聯動「Red Nude Rouge (EV)」全 4 種各 1,800 日圓未稅，2020 年 11 月 4 日起網上預約，2021 年 2 月 2 日網上數量限定發售，繪有塗上唇膏前所未見的綾波麗。",
+      "福音戰士與 KATE 聯動「Red Nude Rouge (EV)」全 4 種各 1,800 日圓未稅，2020 年 11 月 4 日起網上預約，2021 年 2 月 2 日網上數量限定發售，繪有塗上唇膏前所未見的綾波麗。",
+      "福音战士与 KATE 联动“Red Nude Rouge (EV)”全 4 种各 1,800 日圆未税，2020 年 11 月 4 日起网上预约，2021 年 2 月 2 日网上数量限定发售，绘有涂上唇膏前所未见的绫波丽。",
+      "Evangelion x KATE Red Nude Rouge (EV), four shades at ¥1,800 before tax, web reservations from 4 November 2020 and limited web sale 2 February 2021, featuring unseen Rei wearing the rouge.",
+      "エヴァンゲリオンとKATEのコラボ「レッドヌードルージュ（EV）」全4種各1,800円（税抜）は2020年11月4日よりWeb予約、2021年2月2日にWeb数量限定発売され、ルージュを塗った見たことのない綾波レイが描かれた。",
+      "에반게리온과 KATE 콜라보 '레드 누드 루즈 (EV)' 전 4종 각 세전 1,800엔은 2020년 11월 4일부터 웹 예약, 2021년 2월 2일 웹 수량 한정 발매됐고 루즈를 바른 본 적 없는 아야나미 레이가 그려졌다.",
+      "Evangelion x KATE Red Nude Rouge (EV), cuatro tonos a 1.800 yenes sin impuestos, reservas web desde el 4 de noviembre de 2020 y venta web limitada el 2 de febrero de 2021, con Rei inédita usando el rouge.",
+      "Evangelion x KATE Red Nude Rouge (EV), quatre teintes à 1 800 yens hors taxe, réservations web dès le 4 novembre 2020 et vente web limitée le 2 février 2021, avec Rei inédite portant le rouge."
     ],
     "full": [
-      "<h4>概要</h4><p>福音戰士與 KATE 聯動商品 2021 年 2 月數量限定發售，2020 年 11 月 4 日起網上預約；商品為雙色奶油唇膏，繪有塗上唇膏前所未見的綾波零。</p><h4>詳情</h4><p>全 4 種各 1,800 日圓未稅，2021 年 2 月 2 日網上數量限定發售（Amazon、LOHACO、@cosme Shopping），並於亞洲 5 國展開。</p>",
-      "<h4>概要</h4><p>福音戰士同 KATE 聯動商品 2021 年 2 月數量限定發售，2020 年 11 月 4 日起網上預約；商品係雙色奶油唇膏，繪有塗上唇膏前所未見嘅綾波零。</p><h4>詳情</h4><p>全 4 種各 1,800 日圓未稅，2021 年 2 月 2 日網上數量限定發售（Amazon、LOHACO、@cosme Shopping），並喺亞洲 5 國展開。</p>",
-      "<h4>概要</h4><p>福音战士与 KATE 联动商品 2021 年 2 月数量限定发售，2020 年 11 月 4 日起网上预约；商品为双色奶油唇膏，绘有涂上唇膏前所未见的绫波零。</p><h4>详情</h4><p>全 4 种各 1,800 日圆未税，2021 年 2 月 2 日网上数量限定发售（Amazon、LOHACO、@cosme Shopping），并于亚洲 5 国展开。</p>",
-      "<h4>Overview</h4><p>Evangelion x KATE limited product February 2021, web reservations 4 November 2020; two-colour cream rouge with unseen Rei wearing it.</p><h4>Details</h4><p>Four types, 1,800 yen before tax, web limited 2 February 2021 (Amazon, LOHACO, @cosme Shopping), also in five Asian countries.</p>",
-      "<h4>概要</h4><p>エヴァンゲリオンとKATEのコラボ商品が2021年2月に数量限定発売され2020年11月4日よりWeb予約開始、2色クリームルージュにルージュを塗った見たことのない綾波レイが描かれた。</p><h4>詳細</h4><p>全4種各1,800円税抜、2021年2月2日Web数量限定発売（amazon、LOHACO、@cosmeショッピング）でアジア5ヵ国でも展開された。</p>",
-      "<h4>개요</h4><p>에반게리온과 KATE 콜라보 상품이 2021년 2월 수량 한정 발매되고 2020년 11월 4일부터 웹 예약 시작, 2색 크림 루즈에 루즈를 바른 본 적 없는 아야나미 레이가 그려졌다.</p><h4>상세</h4><p>전 4종 각 1,800엔 세금 별도, 2021년 2월 2일 웹 수량 한정 발매(amazon, LOHACO, @cosme 쇼핑)로 아시아 5개국에서도 전개됐다.</p>",
-      "<h4>Resumen</h4><p>Producto Evangelion x KATE limitado febrero 2021, reservas web 4 noviembre 2020; rouge crema bicolor con Rei inédita.</p><h4>Detalles</h4><p>Cuatro tipos, 1.800 yenes sin impuestos, web limitado 2 febrero 2021 (Amazon, LOHACO, @cosme), también en cinco países asiáticos.</p>",
-      "<h4>Aperçu</h4><p>Produit Evangelion x KATE limité février 2021, réservations web 4 novembre 2020 ; rouge crème bicolore avec Rei inédite.</p><h4>Détails</h4><p>Quatre types, 1 800 yens HT, web limité 2 février 2021 (Amazon, LOHACO, @cosme), aussi dans cinq pays asiatiques.</p>"
+      "<h4>概要</h4><p>《福音戰士》與 KATE 聯動商品「KATE Red Nude Rouge (EV)」（ケイト レッドヌードルージュ（EV））2020 年 10 月 8 日（星期四）公布，2020 年 11 月 4 日（星期三）起網上預約，2021 年 2 月 2 日（星期二）網上數量限定發售。商品為鮮紅底色疊加米色、可調出心目中紅色的雙色奶油唇膏，包裝繪有塗上 Red Nude Rouge、前所未見的綾波麗特別姿態。</p><h4>詳情</h4><p>全 4 種，各 1,800 日圓（未稅）；圖示色號為 01、03、04、07，並以紅色多寡至裸色多寡的漸變展示唇色效果。使用方法為先塗紅色底，再以米色暈染調節。KATE 稱配方源自護唇膏：以 Kanebo Cosmetics 既有護唇膏配方為基礎，加入更多色材與高透明膏體，兼顧鮮明發色、融化感、滋潤與透明感。</p><h4>詳情</h4><p>日本販售渠道為 Amazon、LOHACO、@cosme Shopping；日本以外亦於亞洲 5 國展開：中國、泰國、馬來西亞、緬甸、越南。聯動背景為 KATE 口號「NO MORE RULES.」與「自己的顏色自己決定」思想，與綾波麗形象呼應。商品查詢：Kanebo Cosmetics 免費電話 0120-518-520。後續見<a href=\"/news/evangelion-x-kate-collaboration-video-released-4-november-red-nude-rouge-ev-pre/\">聯動影片記錄</a>及<a href=\"/news/mai-yoneyama-bonus-cut-revealed-evangelion-x-kate-video-released-2-february/\">米山舞特典圖與發售日影片記錄</a>。</p>",
+      "<h4>概要</h4><p>《福音戰士》與 KATE 聯動商品「KATE Red Nude Rouge (EV)」（ケイト レッドヌードルージュ（EV））2020 年 10 月 8 日（星期四）公布，2020 年 11 月 4 日（星期三）起網上預約，2021 年 2 月 2 日（星期二）網上數量限定發售。商品為鮮紅底色疊加米色、可調出心目中紅色的雙色奶油唇膏，包裝繪有塗上 Red Nude Rouge、前所未見的綾波麗特別姿態。</p><h4>詳情</h4><p>全 4 種，各 1,800 日圓（未稅）；圖示色號為 01、03、04、07，並以紅色多寡至裸色多寡的漸變展示唇色效果。使用方法為先塗紅色底，再以米色暈染調節。KATE 稱配方源自護唇膏：以 Kanebo Cosmetics 既有護唇膏配方為基礎，加入更多色材與高透明膏體，兼顧鮮明發色、融化感、滋潤與透明感。</p><h4>詳情</h4><p>日本販售渠道為 Amazon、LOHACO、@cosme Shopping；日本以外亦於亞洲 5 國展開：中國、泰國、馬來西亞、緬甸、越南。聯動背景為 KATE 口號「NO MORE RULES.」與「自己的顏色自己決定」思想，與綾波麗形象呼應。商品查詢：Kanebo Cosmetics 免費電話 0120-518-520。後續見<a href=\"/news/evangelion-x-kate-collaboration-video-released-4-november-red-nude-rouge-ev-pre/\">聯動影片記錄</a>及<a href=\"/news/mai-yoneyama-bonus-cut-revealed-evangelion-x-kate-video-released-2-february/\">米山舞特典圖與發售日影片記錄</a>。</p>",
+      "<h4>概要</h4><p>《福音战士》与 KATE 联动商品“KATE Red Nude Rouge (EV)”（ケイト レッドヌードルージュ（EV））2020 年 10 月 8 日（星期四）公布，2020 年 11 月 4 日（星期三）起网上预约，2021 年 2 月 2 日（星期二）网上数量限定发售。商品为鲜红底色叠加米色、可调出心目中红色的双色奶油唇膏，包装绘有涂上 Red Nude Rouge、前所未见的绫波丽特别姿态。</p><h4>详情</h4><p>全 4 种，各 1,800 日圆（未税）；图示色号为 01、03、04、07，并以红色多寡至裸色多寡的渐变展示唇色效果。使用方法为先涂红色底，再以米色晕染调节。KATE 称配方源自护唇膏：以 Kanebo Cosmetics 既有护唇膏配方为基础，加入更多色材与高透明膏体，兼顾鲜明发色、融化感、滋润与透明感。</p><h4>详情</h4><p>日本贩售渠道为 Amazon、LOHACO、@cosme Shopping；日本以外亦于亚洲 5 国展开：中国、泰国、马来西亚、缅甸、越南。联动背景为 KATE 口号“NO MORE RULES.”与“自己的颜色自己决定”思想，与绫波丽形象呼应。商品查询：Kanebo Cosmetics 免费电话 0120-518-520。后续见<a href=\"/news/evangelion-x-kate-collaboration-video-released-4-november-red-nude-rouge-ev-pre/\">联动视频记录</a>及<a href=\"/news/mai-yoneyama-bonus-cut-revealed-evangelion-x-kate-video-released-2-february/\">米山舞特典图与发售日视频记录</a>。</p>",
+      "<h4>Overview</h4><p>The Evangelion x KATE collaboration product KATE Red Nude Rouge (EV) was announced on Thursday 8 October 2020, with web reservations from Wednesday 4 November 2020 and limited-quantity web sale on Tuesday 2 February 2021. It was a two-colour cream rouge layering beige over a vivid red base to create a chosen red, packaged with a special unseen Rei Ayanami wearing Red Nude Rouge.</p><h4>Details</h4><p>Four shades at ¥1,800 each before tax; images showed shades 01, 03, 04 and 07 with lip-colour gradations from more red to more nude. Apply the red base first, then blend with beige to adjust. KATE described a lip-balm-derived formula based on Kanebo Cosmetics' existing lip balm formula, with more colourants and a highly transparent paste for vivid colour with melting feel, moisture and transparency.</p><h4>Details</h4><p>Sold in Japan via Amazon, LOHACO and @cosme Shopping, and also rolled out in five Asian countries outside Japan: China, Thailand, Malaysia, Myanmar and Vietnam. The collaboration linked KATE's NO MORE RULES. slogan and decide-your-own-colour philosophy with Rei Ayanami. Product enquiries: Kanebo Cosmetics free dial 0120-518-520. Follow-ups: <a href=\"/news/evangelion-x-kate-collaboration-video-released-4-november-red-nude-rouge-ev-pre/\">collaboration video record</a> and <a href=\"/news/mai-yoneyama-bonus-cut-revealed-evangelion-x-kate-video-released-2-february/\">Mai Yoneyama bonus art and release-day video record</a>.</p>",
+      "<h4>概要</h4><p>エヴァンゲリオンとKATEのコラボレーション商品「ケイト レッドヌードルージュ（EV）」は2020年10月8日（木）に発表され、2020年11月4日（水）よりWeb予約受付、2021年2月2日（火）にWeb数量限定発売された。鮮やかな赤い下地にベージュを重ねて思いどおりの赤がつくれる2色クリームルージュで、レッドヌードルージュを塗ったこれまで見たことのない綾波レイの特別な姿がデザインされた。</p><h4>詳細</h4><p>全4種、各1,800円（税抜）。画像では01、03、04、07の色番と、赤多めからヌード多めへの唇色グラデーションが示された。使い方は赤い下地を塗ったあとベージュでなじませて調整する。KATEはバーム由来処方として、カネボウ化粧品従来のリップバーム処方を応用し、より多くの色材と透明性の高いペーストを配合して鮮やかな発色ととろける感触・うるおい・透明感を両立したと説明した。</p><h4>詳細</h4><p>日本ではamazon、LOHACO、@cosmeショッピングで取り扱われ、日本国内以外にもアジア圏5ヵ国（中国、タイ、マレーシア、ミャンマー、ベトナム）で展開された。コラボ背景はKATEの「NO MORE RULES.」と「自分の色は、自分で決める」という思想が綾波レイの姿にシンクロしたことだった。商品問い合わせはカネボウ化粧品フリーダイヤル0120-518-520。後続は<a href=\"/news/evangelion-x-kate-collaboration-video-released-4-november-red-nude-rouge-ev-pre/\">コラボ動画の記録</a>と<a href=\"/news/mai-yoneyama-bonus-cut-revealed-evangelion-x-kate-video-released-2-february/\">米山舞特典カット・発売日動画の記録</a>。</p>",
+      "<h4>개요</h4><p>에반게리온과 KATE 협업 상품 '케이트 레드 누드 루즈 (EV)'는 2020년 10월 8일 목요일 발표돼 2020년 11월 4일 수요일부터 웹 예약, 2021년 2월 2일 화요일 웹 수량 한정 발매됐다. 선명한 빨간 베이스에 베이지를 겹쳐 원하는 빨강을 만드는 2색 크림 루즈로, 레드 누드 루즈를 바른 지금까지 본 적 없는 아야나미 레이의 특별한 모습이 디자인됐다.</p><h4>상세</h4><p>전 4종, 각 세전 1,800엔. 이미지에는 01, 03, 04, 07 색상과 빨강이 많은 쪽에서 누드가 많은 쪽으로의 입술색 그라데이션이 보였다. 사용법은 빨간 베이스를 바른 뒤 베이지로 블렌딩해 조절하는 것이다. KATE는 밤 유래 처방으로 가네보 화장품 기존 립밤 처방을 응용해 더 많은 색재와 투명도 높은 페이스트를 배합, 선명한 발색과 녹는 감촉·보습·투명감을 양립했다고 설명했다.</p><h4>상세</h4><p>일본에서는 Amazon, LOHACO, @cosme Shopping에서 취급했고 일본 외 아시아 5개국(중국, 태국, 말레이시아, 미얀마, 베트남)에서도 전개됐다. 협업 배경은 KATE의 'NO MORE RULES.'와 '자신의 색은 자신이 정한다'는 사상이 아야나미 레이의 모습과 싱크로한 것이었다. 상품 문의는 가네보 화장품 무료 전화 0120-518-520. 후속은 <a href=\"/news/evangelion-x-kate-collaboration-video-released-4-november-red-nude-rouge-ev-pre/\">협업 영상 기록</a>과 <a href=\"/news/mai-yoneyama-bonus-cut-revealed-evangelion-x-kate-video-released-2-february/\">요네야마 마이 특전 컷·발매일 영상 기록</a> 참조.</p>",
+      "<h4>Resumen</h4><p>El producto Evangelion x KATE Red Nude Rouge (EV) se anunció el jueves 8 de octubre de 2020, con reservas web desde el miércoles 4 de noviembre de 2020 y venta web limitada el martes 2 de febrero de 2021. Era un rouge crema bicolor que superponía beige sobre base roja viva para crear el rojo deseado, con una Rei Ayanami inédita usando Red Nude Rouge en el envase.</p><h4>Detalles</h4><p>Cuatro tonos a 1.800 yenes cada uno sin impuestos; las imágenes mostraban 01, 03, 04 y 07 con gradaciones labiales de más rojo a más nude. Se aplicaba primero la base roja y luego se difuminaba con beige. KATE describió una fórmula derivada de bálsamo labial basada en la de Kanebo Cosmetics, con más colorantes y pasta muy transparente para color vivo con sensación fundente, hidratación y transparencia.</p><h4>Detalles</h4><p>Venta en Japón por Amazon, LOHACO y @cosme Shopping, y despliegue en cinco países asiáticos fuera de Japón: China, Tailandia, Malasia, Myanmar y Vietnam. La colaboración unía el eslogan NO MORE RULES. y la filosofía de decidir tu propio color con Rei Ayanami. Consultas: Kanebo Cosmetics 0120-518-520. Continuaciones: <a href=\"/news/evangelion-x-kate-collaboration-video-released-4-november-red-nude-rouge-ev-pre/\">vídeo de colaboración</a> y <a href=\"/news/mai-yoneyama-bonus-cut-revealed-evangelion-x-kate-video-released-2-february/\">arte extra de Mai Yoneyama y vídeo de lanzamiento</a>.</p>",
+      "<h4>Aperçu</h4><p>Le produit Evangelion x KATE Red Nude Rouge (EV) a été annoncé le jeudi 8 octobre 2020, réservations web dès le mercredi 4 novembre 2020 et vente web limitée le mardi 2 février 2021. Rouge crème bicolore superposant beige sur base rouge vif pour créer le rouge choisi, avec une Rei Ayanami inédite portant Red Nude Rouge sur l'emballage.</p><h4>Détails</h4><p>Quatre teintes à 1 800 yens hors taxe ; les images montraient 01, 03, 04 et 07 avec dégradés labiaux de plus rouge à plus nude. Appliquer d'abord la base rouge puis fondre au beige. KATE décrivait une formule dérivée de baume à lèvres basée sur celle de Kanebo Cosmetics, avec davantage de colorants et pâte très transparente pour couleur vive, sensation fondante, hydratation et transparence.</p><h4>Détails</h4><p>Vente au Japon via Amazon, LOHACO et @cosme Shopping, et déploiement dans cinq pays d'Asie hors Japon : Chine, Thaïlande, Malaisie, Myanmar et Vietnam. La collaboration reliait le slogan NO MORE RULES. et la philosophie décider sa propre couleur à Rei Ayanami. Renseignements : Kanebo Cosmetics 0120-518-520. Suites : <a href=\"/news/evangelion-x-kate-collaboration-video-released-4-november-red-nude-rouge-ev-pre/\">vidéo de collaboration</a> et <a href=\"/news/mai-yoneyama-bonus-cut-revealed-evangelion-x-kate-video-released-2-february/\">art bonus Mai Yoneyama et vidéo de sortie</a>.</p>"
     ],
     "d": [
-      "福音戰士與 KATE 聯動商品 2021 年 2 月數量限定發售，2020 年 11 月 4 日起網上預約；商品為雙色奶油唇膏，繪有塗上唇膏前所未見的綾波零。",
-      "福音戰士同 KATE 聯動商品 2021 年 2 月數量限定發售，2020 年 11 月 4 日起網上預約；商品係雙色奶油唇膏，繪有塗上唇膏前所未見嘅綾波零。",
-      "福音战士与 KATE 联动商品 2021 年 2 月数量限定发售，2020 年 11 月 4 日起网上预约；商品为双色奶油唇膏，绘有涂上唇膏前所未见的绫波零。",
-      "Evangelion x KATE limited product February 2021, web reservations 4 November 2020; two-colour cream rouge with unseen Rei wearing it.",
-      "エヴァンゲリオンとKATEのコラボ商品が2021年2月に数量限定発売され2020年11月4日よりWeb予約開始、2色クリームルージュにルージュを塗った見たことのない綾波レイが描かれた。",
-      "에반게리온과 KATE 콜라보 상품이 2021년 2월 수량 한정 발매되고 2020년 11월 4일부터 웹 예약 시작, 2색 크림 루즈에 루즈를 바른 본 적 없는 아야나미 레이가 그려졌다.",
-      "Producto Evangelion x KATE limitado febrero 2021, reservas web 4 noviembre 2020; rouge crema bicolor con Rei inédita.",
-      "Produit Evangelion x KATE limité février 2021, réservations web 4 novembre 2020 ; rouge crème bicolore avec Rei inédite."
+      "福音戰士與 KATE 聯動「Red Nude Rouge (EV)」全 4 種各 1,800 日圓未稅，2020 年 11 月 4 日起網上預約，2021 年 2 月 2 日網上數量限定發售，繪有塗上唇膏前所未見的綾波麗。",
+      "福音戰士與 KATE 聯動「Red Nude Rouge (EV)」全 4 種各 1,800 日圓未稅，2020 年 11 月 4 日起網上預約，2021 年 2 月 2 日網上數量限定發售，繪有塗上唇膏前所未見的綾波麗。",
+      "福音战士与 KATE 联动“Red Nude Rouge (EV)”全 4 种各 1,800 日圆未税，2020 年 11 月 4 日起网上预约，2021 年 2 月 2 日网上数量限定发售，绘有涂上唇膏前所未见的绫波丽。",
+      "Evangelion x KATE Red Nude Rouge (EV), four shades at ¥1,800 before tax, web reservations from 4 November 2020 and limited web sale 2 February 2021, featuring unseen Rei wearing the rouge.",
+      "エヴァンゲリオンとKATEのコラボ「レッドヌードルージュ（EV）」全4種各1,800円（税抜）は2020年11月4日よりWeb予約、2021年2月2日にWeb数量限定発売され、ルージュを塗った見たことのない綾波レイが描かれた。",
+      "에반게리온과 KATE 콜라보 '레드 누드 루즈 (EV)' 전 4종 각 세전 1,800엔은 2020년 11월 4일부터 웹 예약, 2021년 2월 2일 웹 수량 한정 발매됐고 루즈를 바른 본 적 없는 아야나미 레이가 그려졌다.",
+      "Evangelion x KATE Red Nude Rouge (EV), cuatro tonos a 1.800 yenes sin impuestos, reservas web desde el 4 de noviembre de 2020 y venta web limitada el 2 de febrero de 2021, con Rei inédita usando el rouge.",
+      "Evangelion x KATE Red Nude Rouge (EV), quatre teintes à 1 800 yens hors taxe, réservations web dès le 4 novembre 2020 et vente web limitée le 2 février 2021, avec Rei inédite portant le rouge."
     ],
     "p1": [
-      "日期／期間：2020-10-08",
-      "日期／期間：2020-10-08",
-      "日期／期间：2020-10-08",
-      "Date / Period: 2020-10-08",
-      "日付・期間：2020-10-08",
-      "날짜·기간：2020-10-08",
-      "Fecha / periodo: 2020-10-08",
-      "Date / période: 2020-10-08"
+      "預約：2020-11-04 起；發售：2021-02-02",
+      "預約：2020-11-04 起；發售：2021-02-02",
+      "预约：2020-11-04 起；发售：2021-02-02",
+      "Reservations: from 4 Nov 2020; sale: 2 Feb 2021",
+      "予約：2020-11-04より；発売：2021-02-02",
+      "예약: 2020-11-04부터; 발매: 2021-02-02",
+      "Reservas: desde 4 nov 2020; venta: 2 feb 2021",
+      "Réservations : dès 4 nov. 2020 ; vente : 2 févr. 2021"
+    ],
+    "p2": [
+      "規格：全 4 種（01／03／04／07），各 1,800 日圓未稅",
+      "規格：全 4 種（01／03／04／07），各 1,800 日圓未稅",
+      "规格：全 4 种（01／03／04／07），各 1,800 日圆未税",
+      "Shades: 4 (01/03/04/07), ¥1,800 before tax each",
+      "仕様：全4種（01／03／04／07）、各1,800円税抜",
+      "규격: 전 4종 (01/03/04/07), 각 세전 1,800엔",
+      "Tonos: 4 (01/03/04/07), 1.800 yenes sin impuestos",
+      "Teintes : 4 (01/03/04/07), 1 800 yens hors taxe"
+    ],
+    "gal1": [
+      "綾波麗插畫與 Red Nude Rouge 產品盒",
+      "綾波麗插畫與 Red Nude Rouge 產品盒",
+      "绫波丽插画与 Red Nude Rouge 产品盒",
+      "Rei Ayanami illustration with Red Nude Rouge product box",
+      "綾波レイイラストとレッドヌードルージュ製品箱",
+      "아야나미 레이 일러스트와 레드 누드 루즈 제품 상자",
+      "Ilustración de Rei Ayanami con caja Red Nude Rouge",
+      "Illustration de Rei Ayanami avec boîte Red Nude Rouge"
+    ],
+    "gal2": [
+      "Red Nude Rouge 雙色唇膏盒，紅與米色",
+      "Red Nude Rouge 雙色唇膏盒，紅與米色",
+      "Red Nude Rouge 双色唇膏盒，红与米色",
+      "Red Nude Rouge two-colour compact, red and beige",
+      "レッドヌードルージュ2色コンパクト、赤とベージュ",
+      "레드 누드 루즈 2색 콤팩트, 빨강과 베이지",
+      "Estuche bicolor Red Nude Rouge, rojo y beige",
+      "Boîtier bicolore Red Nude Rouge, rouge et beige"
+    ],
+    "gal3": [
+      "綾波麗插畫、唇膏盒與外盒組合圖",
+      "綾波麗插畫、唇膏盒與外盒組合圖",
+      "绫波丽插画、唇膏盒与外盒组合图",
+      "Rei Ayanami illustration, compact and outer box set image",
+      "綾波レイイラスト、コンパクトと外箱のセット画像",
+      "아야나미 레이 일러스트, 콤팩트와 외상자 세트 이미지",
+      "Ilustración de Rei, estuche y caja exterior",
+      "Illustration de Rei, boîtier et boîte extérieure"
+    ],
+    "gal4": [
+      "使用方法圖：先塗紅色底，再以米色暈染",
+      "使用方法圖：先塗紅色底，再以米色暈染",
+      "使用方法图：先涂红色底，再以米色晕染",
+      "How-to diagram: apply red base, then blend with beige",
+      "使い方図：赤い下地を塗り、ベージュでなじませる",
+      "사용법 도해: 빨간 베이스를 바르고 베이지로 블렌딩",
+      "Diagrama de uso: base roja y difuminado beige",
+      "Mode d'emploi : base rouge puis fondre au beige"
+    ],
+    "gal5": [
+      "色號 01、03、04、07 唇色漸變圖，紅多至裸色多",
+      "色號 01、03、04、07 唇色漸變圖，紅多至裸色多",
+      "色号 01、03、04、07 唇色渐变图，红多至裸色多",
+      "Shades 01, 03, 04, 07 lip gradation chart, more red to more nude",
+      "01、03、04、07色番の唇色グラデーション図、赤多めからヌード多め",
+      "01, 03, 04, 07 색상 입술색 그라데이션도, 빨강 많음에서 누드 많음",
+      "Tabla de tonos 01, 03, 04, 07, de más rojo a más nude",
+      "Nuancier 01, 03, 04, 07, de plus rouge à plus nude"
     ]
   },
   "related": [
-    "collab:f12"
-  ]
+    "collab:f12",
+    "news:eva-10994",
+    "news:eva-12543"
+  ],
+  "releaseAt": "2021-02-02",
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f6077a77d92bfd45940641c70fd5aecf.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-78e59873e9a04f6374a1d02c59cf6f6e.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c625b4d9c325179a3df47595cb63e1e1.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e013ca717a0a15ca27869e722f996225.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3d82fd057c29183a5e00b2ca568e74a9.webp",
+      "altKey": "gal5"
+    }
+  ],
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true,
+    "imagesOmitted": "Header/OG repeats counted once; ranking/related thumbnails excluded."
+  },
+  "updatedAt": "2026-12-25"
 }

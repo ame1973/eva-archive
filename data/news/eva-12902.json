@@ -161,7 +161,7 @@
   "coverage": {
     "sourceImages": 5,
     "detailsChecked": true,
-    "imagesOmitted": "Raw EVA INFO body/og rechecked 2026-12-25: exactly 5 distinct images (og is a size variant of image 0); no image dropped. JINS detail page https://www.jins.com/jp/collabo/evangelion/ returned HTTP 403 again via source_fetch on 2026-12-25, so model names, prices, sizes and order deadline still could not be obtained first-party and remain omitted from the article."
+    "imagesOmitted": "Raw EVA INFO body/og rechecked 2026-12-25: exactly 5 distinct images (og is a size variant of image 0); no image dropped. JINS detail page returned HTTP 403 again via source_fetch on 2026-12-25."
   },
   "related": [
     "collab:f7",

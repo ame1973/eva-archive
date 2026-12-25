@@ -58,7 +58,7 @@
   "coverage": {
     "sourceImages": 6,
     "detailsChecked": true,
-    "imagesOmitted": "EVA INFO JP 28440 raw HTML checked 2026-12-25: 6 body images (key visual, lineup sheet, windbreaker front, black Complete-Conquest T, knapsack, windbreaker+knapsack outfit) all included; ranking/chrome thumbnails excluded. TBS Shopping product page still HTTP 403 via source_fetch; its 7 product thumbnails are the same 7 items shown on the EVA INFO lineup sheet, sizes/materials/delivery terms still not first-party confirmed and omitted. image-drop-evidence: checked og:image + header + body images of https://www.eva-info.jp/28440 on 2026-12-25; sourceImages 7->6 recount because the 7 TBS Shopping product thumbnails (unobtainable, HTTP 403) depict the same 7 items as the 6 EVA INFO body images now included (key visual + lineup sheet showing all 7 + 4 worn/held photos), no distinct item image dropped."
+    "imagesOmitted": "EVA INFO 28440 raw HTML re-read 2026-12-25 batch56: 6 body images kept (key visual, lineup sheet with prices, windbreaker front, black Complete-Conquest T, knapsack, windbreaker+knapsack outfit); og crop of image 00; ranking/chrome excluded. TBS Shopping page HTTP 403 via source_fetch again; its product thumbnails depict the same 7 items on the lineup sheet, none dropped."
   },
   "i18n": {
     "date": [

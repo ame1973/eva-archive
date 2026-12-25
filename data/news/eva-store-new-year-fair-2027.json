@@ -76,7 +76,7 @@
   "coverage": {
     "sourceImages": 14,
     "detailsChecked": true,
-    "imagesOmitted": "Raw HTML checked 2026-12-25: 14 source images kept in article order (main fair key visual + 13 gallery images); sequence gaps 06/07_Acrylstand and 01_fileminiset probed 404, so no images are missing at those positions; ranking/chrome images excluded."
+    "imagesOmitted": "Raw HTML re-read 2026-12-25 batch56: 14 body images in article order kept (key visual, postcard set, badge, acrylic-stand group + 5 singles, clear-file 02-06); og:image is a crop of image 00; ranking/chrome excluded. Sequence gaps 06/07_Acrylstand and 01_fileminiset previously probed 404, no image missing."
   },
   "i18n": {
     "date": [
@@ -289,5 +289,6 @@
       "Carpeta transparente de Kaworu en uniforme y uchikake",
       "Pochette transparente de Kaworu en uniforme et uchikake"
     ]
-  }
+  },
+  "updatedAt": "2026-12-25"
 }

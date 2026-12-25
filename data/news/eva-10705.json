@@ -1,83 +1,141 @@
 {
- "id": "eva-10705",
- "publishedAt": "2020-10-09",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/10705",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-10-09"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "工作品牌 A.T.FIELD 賽車企劃個人贊助募集開始 A.T.FIELD Racing Project Personal Sponsor Recruitment Begins エヴァンゲリオンのワークブランド「A.T.FIELD」のレーシングプロジェクト 個人スポンサー募集開始|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/10705",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 10 月 9 日",
-   "2020 年 10 月 9 日",
-   "2020 年 10 月 9 日",
-   "9 Oct 2020",
-   "2020年10月9日",
-   "2020년 10월 9일",
-   "9 oct 2020",
-   "9 oct. 2020"
+  "id": "eva-10705",
+  "publishedAt": "2020-10-09",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-10-09",
+    "end": "2020-11-03"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/10705",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-10-09"
+    },
+    {
+      "href": "https://www.makuake.com/project/atfieldracing01",
+      "label": "Makuake",
+      "publishedAt": "2020-10-09"
+    }
   ],
-  "t": [
-   "工作品牌 A.T.FIELD 賽車企劃個人贊助募集開始",
-   "工作品牌 A.T.FIELD 賽車企劃個人贊助募集開始",
-   "工作品牌 A.T.FIELD 赛车企划个人赞助募集开始",
-   "A.T.FIELD Racing Project Personal Sponsor Recruitment Begins",
-   "A.T.FIELDレーシングプロジェクト個人スポンサー募集開始",
-   "A.T.FIELD 레이싱 프로젝트 개인 스폰서 모집 시작",
-   "Patrocinio personal del proyecto A.T.FIELD Racing comienza",
-   "Recrutement de sponsors personnels du projet A.T.FIELD Racing"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "購買 A.T.FIELD 商品支持出戰 Super Taikyu 的賽車企劃，個人贊助募集於眾籌網站 Makuake 10 月 9 日開始；企劃與 Audi Team AS Sport 聯動，2020 年起出戰 ST-Z 組別。",
-   "購買 A.T.FIELD 商品支持出戰 Super Taikyu 嘅賽車企劃，個人贊助募集喺眾籌網站 Makuake 10 月 9 日開始；企劃同 Audi Team AS Sport 聯動，2020 年起出戰 ST-Z 組別。",
-   "购买 A.T.FIELD 商品支持出战 Super Taikyu 的赛车企划，个人赞助募集于众筹网站 Makuake 10 月 9 日开始；企划与 Audi Team AS Sport 联动，2020 年起出战 ST-Z 组别。",
-   "Personal sponsor crowdfunding on Makuake began 9 October for the A.T.FIELD Racing Project in Super Taikyu ST-Z with Audi Team AS Sport from 2020.",
-   "スーパー耐久ST-ZクラスにAudi Team AS Sportとコラボして2020年より参戦するA.T.FIELDレーシングプロジェクトの個人スポンサー募集がMakuakeで10月9日より開始した。",
-   "슈퍼 다이큐 ST-Z 클래스에 Audi Team AS Sport와 콜라보해 2020년부터 출전하는 A.T.FIELD 레이싱 프로젝트 개인 스폰서 모집이 Makuake에서 10월 9일부터 시작됐다.",
-   "Crowdfunding en Makuake desde el 9 de octubre para A.T.FIELD Racing en Super Taikyu ST-Z con Audi Team AS Sport desde 2020.",
-   "Crowdfunding Makuake dès le 9 octobre pour A.T.FIELD Racing en Super Taikyu ST-Z avec Audi Team AS Sport depuis 2020."
+  "search": "A.T.FIELD EVANGELION WORK レーシングプロジェクト Racing Project Audi Team AS Sport Super Taikyu スーパー耐久 ST-Z Makuake クラウドファンディング 富士スピードウェイ R8 LMS GT4 |cat.news",
+  "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d333c4e5933b1270a291abc4a4c3e380.webp",
+  "link": "https://www.eva-info.jp/10705",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 10 月 9 日",
+      "2020 年 10 月 9 日",
+      "2020 年 10 月 9 日",
+      "9 Oct 2020",
+      "2020年10月9日",
+      "2020년 10월 9일",
+      "9 oct 2020",
+      "9 oct. 2020"
+    ],
+    "t": [
+      "工作品牌 A.T.FIELD 賽車企劃個人贊助募集開始",
+      "工作品牌 A.T.FIELD 賽車企劃個人贊助募集開始",
+      "工作品牌 A.T.FIELD 赛车企划个人赞助募集开始",
+      "A.T.FIELD Racing Project Personal Sponsor Recruitment Begins",
+      "A.T.FIELDレーシングプロジェクト個人スポンサー募集開始",
+      "A.T.FIELD 레이싱 프로젝트 개인 스폰서 모집 시작",
+      "Patrocinio personal del proyecto A.T.FIELD Racing comienza",
+      "Recrutement de sponsors personnels du projet A.T.FIELD Racing"
+    ],
+    "short": [
+      "A.T.FIELD 賽車企劃個人贊助募集 2020 年 10 月 9 日至 11 月 3 日於眾籌網站 Makuake 舉行，目標 100 萬日圓，回報方案 1.5 萬至 100 萬日圓，企劃與 Audi Team AS Sport 聯動出戰 Super Taikyu ST-Z 組別。",
+      "A.T.FIELD 賽車企劃個人贊助募集 2020 年 10 月 9 日至 11 月 3 日於眾籌網站 Makuake 舉行，目標 100 萬日圓，回報方案 1.5 萬至 100 萬日圓，企劃與 Audi Team AS Sport 聯動出戰 Super Taikyu ST-Z 組別。",
+      "A.T.FIELD 赛车企划个人赞助募集 2020 年 10 月 9 日至 11 月 3 日于众筹网站 Makuake 举行，目标 100 万日圆，回报方案 1.5 万至 100 万日圆，企划与 Audi Team AS Sport 联动出战 Super Taikyu ST-Z 组别。",
+      "Personal sponsor crowdfunding for the A.T.FIELD Racing Project ran on Makuake 9 October to 3 November 2020, goal ¥1,000,000, reward plans ¥15,000 to ¥1,000,000, racing in Super Taikyu ST-Z with Audi Team AS Sport.",
+      "A.T.FIELDレーシングプロジェクト個人スポンサー募集は2020年10月9日から11月3日までMakuakeで実施され、目標100万円、リターンは1.5万円から100万円、Audi Team AS Sportとコラボしスーパー耐久ST-Zクラスに参戦した。",
+      "A.T.FIELD 레이싱 프로젝트 개인 스폰서 모집은 2020년 10월 9일부터 11월 3일까지 Makuake에서 열렸고 목표 100만 엔, 리워드 1.5만~100만 엔, Audi Team AS Sport와 협업해 슈퍼 다이큐 ST-Z 클래스에 출전했다.",
+      "El crowdfunding de patrocinio personal de A.T.FIELD Racing estuvo en Makuake del 9 de octubre al 3 de noviembre de 2020, meta 1.000.000 de yenes, recompensas de 15.000 a 1.000.000, en Super Taikyu ST-Z con Audi Team AS Sport.",
+      "Le crowdfunding de sponsors personnels A.T.FIELD Racing a eu lieu sur Makuake du 9 octobre au 3 novembre 2020, objectif 1 000 000 yens, contreparties de 15 000 à 1 000 000 yens, en Super Taikyu ST-Z avec Audi Team AS Sport."
+    ],
+    "full": [
+      "<h4>概要</h4><p>工作品牌 A.T.FIELD（A.T.FIELD EVANGELION WORK）賽車企劃與賽車隊 Audi Team AS Sport 聯動，自 2020 年起出戰 Super Taikyu（超級耐久賽）ST-Z 組別。個人贊助募集於眾籌網站 Makuake 自 2020 年 10 月 9 日（星期五）開始，至 11 月 3 日（星期二）結束，屬 All or Nothing 型，目標金額 100 萬日圓，須於結束日前達標企劃方成立。品牌概念為堅韌、功能實用兼具時尚，產品包括工具與工作服；企劃旨在耐久賽現場驗證並推廣 A.T.FIELD 產品，支援金用作賽車活動資金。2020 年原定部分參戰，賽季後半出賽場次視支援情況決定。</p><h4>詳情</h4><p>回報方案含稅、預定 2021 年 3 月底前送達，各方案均含 2020 年度參戰報告書（刊載贊助者暱稱）、迷彩隊伍 T 恤、網帽、TARMAC WORKS 1/64 A.T.FIELD Audi R8 模型車、貼紙套裝與捲尺。A 方案 15,000 日圓為上述基本組合；B 方案 30,000 日圓另加速乾隊伍 T 恤、咖啡瓶、彈性雨衣外套；追加方案 70,000 日圓再加連身工作服、地板地毯、便攜電源；C 方案 100,000 日圓另加高扭力衝擊扳手與便攜電源（不含追加方案的便攜電源重複計算）；D 方案 150,000 日圓含基本組合、速乾 T 恤、咖啡瓶、雨衣外套、連身服、地毯及櫃；S 方案 1,000,000 日圓含基本組合、速乾 T 恤、咖啡瓶、雨衣外套、連身服、地毯及富士賽道賽車駕駛體驗，購買前須先聯絡 Lana Entertainment 確認詳情。各方案組合以一般售價計較優惠。</p><h4>詳情</h4><p>S 方案駕駛體驗於富士國際賽車場國際賽道舉行：持自動波限定駕照者先以 Audi A1 Cup 規格賽車練習，逐步通過後可駕駛 Super Taikyu 參戰實車 A.T.FIELD Audi R8 LMS GT4。活動由 Audi A1 CUP 主辦方 Hitotsuyama Racing 與 A.T.FIELD Audi R8 參賽方 AS Racing 維護管理，Audi Team AS Sport 職業車手指導，並有專屬攝影師拍攝照片與影片。</p><h4>相關資訊</h4><p>企劃頁：<a href=\"https://www.makuake.com/project/atfieldracing01\">Makuake</a>（2026 年 12 月 25 日查閱時顯示已結束）。</p>",
+      "<h4>概要</h4><p>工作品牌 A.T.FIELD（A.T.FIELD EVANGELION WORK）賽車企劃與賽車隊 Audi Team AS Sport 聯動，自 2020 年起出戰 Super Taikyu（超級耐久賽）ST-Z 組別。個人贊助募集於眾籌網站 Makuake 自 2020 年 10 月 9 日（星期五）開始，至 11 月 3 日（星期二）結束，屬 All or Nothing 型，目標金額 100 萬日圓，須於結束日前達標企劃方成立。品牌概念為堅韌、功能實用兼具時尚，產品包括工具與工作服；企劃旨在耐久賽現場驗證並推廣 A.T.FIELD 產品，支援金用作賽車活動資金。2020 年原定部分參戰，賽季後半出賽場次視支援情況決定。</p><h4>詳情</h4><p>回報方案含稅、預定 2021 年 3 月底前送達，各方案均含 2020 年度參戰報告書（刊載贊助者暱稱）、迷彩隊伍 T 恤、網帽、TARMAC WORKS 1/64 A.T.FIELD Audi R8 模型車、貼紙套裝與捲尺。A 方案 15,000 日圓為上述基本組合；B 方案 30,000 日圓另加速乾隊伍 T 恤、咖啡瓶、彈性雨衣外套；追加方案 70,000 日圓再加連身工作服、地板地毯、便攜電源；C 方案 100,000 日圓另加高扭力衝擊扳手與便攜電源（不含追加方案的便攜電源重複計算）；D 方案 150,000 日圓含基本組合、速乾 T 恤、咖啡瓶、雨衣外套、連身服、地毯及櫃；S 方案 1,000,000 日圓含基本組合、速乾 T 恤、咖啡瓶、雨衣外套、連身服、地毯及富士賽道賽車駕駛體驗，購買前須先聯絡 Lana Entertainment 確認詳情。各方案組合以一般售價計較優惠。</p><h4>詳情</h4><p>S 方案駕駛體驗於富士國際賽車場國際賽道舉行：持自動波限定駕照者先以 Audi A1 Cup 規格賽車練習，逐步通過後可駕駛 Super Taikyu 參戰實車 A.T.FIELD Audi R8 LMS GT4。活動由 Audi A1 CUP 主辦方 Hitotsuyama Racing 與 A.T.FIELD Audi R8 參賽方 AS Racing 維護管理，Audi Team AS Sport 職業車手指導，並有專屬攝影師拍攝照片與影片。</p><h4>相關資訊</h4><p>企劃頁：<a href=\"https://www.makuake.com/project/atfieldracing01\">Makuake</a>（2026 年 12 月 25 日查閱時顯示已結束）。</p>",
+      "<h4>概要</h4><p>工作品牌 A.T.FIELD（A.T.FIELD EVANGELION WORK）赛车企划与赛车队 Audi Team AS Sport 联动，自 2020 年起出战 Super Taikyu（超级耐久赛）ST-Z 组别。个人赞助募集于众筹网站 Makuake 自 2020 年 10 月 9 日（星期五）开始，至 11 月 3 日（星期二）结束，属 All or Nothing 型，目标金额 100 万日圆，须于结束日前达标企划方成立。品牌概念为坚韧、功能实用兼具时尚，产品包括工具与工作服；企划旨在耐久赛现场验证并推广 A.T.FIELD 产品，支援金用作赛车活动资金。2020 年原定部分参战，赛季后半出赛场次视支援情况决定。</p><h4>详情</h4><p>回报方案含税、预定 2021 年 3 月底前送达，各方案均含 2020 年度参战报告书（刊载赞助者暱称）、迷彩队伍 T 恤、网帽、TARMAC WORKS 1/64 A.T.FIELD Audi R8 模型车、贴纸套装与卷尺。A 方案 15,000 日圆为上述基本组合；B 方案 30,000 日圆另加速干队伍 T 恤、咖啡瓶、弹性雨衣外套；追加方案 70,000 日圆再加连身工作服、地板地毯、便携电源；C 方案 100,000 日圆另加高扭力冲击扳手与便携电源（不含追加方案的便携电源重复计算）；D 方案 150,000 日圆含基本组合、速干 T 恤、咖啡瓶、雨衣外套、连身服、地毯及柜；S 方案 1,000,000 日圆含基本组合、速干 T 恤、咖啡瓶、雨衣外套、连身服、地毯及富士赛道赛车驾驶体验，购买前须先联络 Lana Entertainment 确认详情。各方案组合以一般售价计较优惠。</p><h4>详情</h4><p>S 方案驾驶体验于富士国际赛车场国际赛道举行：持自动波限定驾照者先以 Audi A1 Cup 规格赛车练习，逐步通过后可驾驶 Super Taikyu 参战实车 A.T.FIELD Audi R8 LMS GT4。活动由 Audi A1 CUP 主办方 Hitotsuyama Racing 与 A.T.FIELD Audi R8 参赛方 AS Racing 维护管理，Audi Team AS Sport 职业车手指导，并有专属摄影师拍摄照片与视频。</p><h4>相关信息</h4><p>企划页：<a href=\"https://www.makuake.com/project/atfieldracing01\">Makuake</a>（2026 年 12 月 25 日查阅时显示已结束）。</p>",
+      "<h4>Overview</h4><p>Work brand A.T.FIELD (A.T.FIELD EVANGELION WORK) Racing Project collaborated with racing team Audi Team AS Sport and competed from 2020 in the Super Taikyu ST-Z class. Personal sponsor recruitment ran on crowdfunding site Makuake from Friday 9 October to Tuesday 3 November 2020 as an All or Nothing project with a ¥1,000,000 goal that had to be reached by the closing date. The brand concept was tough, functional and practical yet fashionable, covering tools and workwear; the project aimed to prove and promote A.T.FIELD products at endurance races, with support funds used for racing activities. Partial participation was planned for debut year 2020, with second-half races decided by support.</p><h4>Details</h4><p>Reward plans included tax, scheduled for delivery by end of March 2021, and every plan included the 2020 participation report (printing supporter handles), camouflage team T-shirt, mesh cap, TARMAC WORKS 1/64 A.T.FIELD Audi R8 model, sticker set and tape measure. Plan A ¥15,000 was that base set; Plan B ¥30,000 added quick-dry team T-shirt, coffee bottle and stretch rain jacket; the additional plan ¥70,000 further added coveralls, floor carpet and portable power supply; Plan C ¥100,000 added high-torque impact wrench and portable power supply; Plan D ¥150,000 included the base set, quick-dry T-shirt, coffee bottle, rain jacket, coveralls, carpet and cabinet; Plan S ¥1,000,000 included the base set, quick-dry T-shirt, coffee bottle, rain jacket, coveralls, carpet and the Fuji Speedway driving experience, requiring prior contact with Lana Entertainment for details. Plan sets were priced below general retail.</p><h4>Details</h4><p>The Plan S driving experience used Fuji Speedway's international course: holders of an automatic-only licence practised in an Audi A1 Cup-specification car and, after clearing steps, could drive the actual Super Taikyu car, the A.T.FIELD Audi R8 LMS GT4. It was managed by Audi A1 CUP organiser Hitotsuyama Racing and A.T.FIELD Audi R8 entrant AS Racing, with advice from Audi Team AS Sport professional drivers and a dedicated photographer for photos and video.</p><h4>Related</h4><p>Project page: <a href=\"https://www.makuake.com/project/atfieldracing01\">Makuake</a> (shown ended when checked 25 December 2026).</p>",
+      "<h4>概要</h4><p>ワークブランド「A.T.FIELD」（A.T.FIELD EVANGELION WORK）のレーシングプロジェクトはレーシングチーム「Audi Team AS Sport」とコラボレーションし、2020年度よりスーパー耐久シリーズST-Zクラスに参戦した。個人スポンサー募集はクラウドファンディングサイトMakuakeで2020年10月9日（金）から11月3日（火）まで実施され、All or Nothing型で目標金額100万円を終了日までに達成する必要があった。ブランドコンセプトはタフで機能的・実用性を伴いつつもファッショナブルで工具やワークウェア等を展開し、耐久レース現場で製品を確証・プロモートする目的で、支援金はレース参戦資金に活用された。デビューイヤー2020年度はスポット参戦予定で、後半戦の出場レースは支援状況により決定された。</p><h4>詳細</h4><p>リターンは税込で2021年3月末までのお届け予定、各プラン共通で2020年度参戦報告書（サポーターのハンドルネーム掲載）、チームTシャツ・迷彩、メッシュキャップ、TARMAC WORKS 1/64ミニカーA.T.FIELD Audi R8、ステッカーセット、コンベックスが含まれた。Aプラン15,000円は基本セット、Bプラン30,000円はチーム速乾Tシャツ、コーヒーボトル、ストレッチレインジャケットを追加、追加プラン70,000円はさらにつなぎ服、フロアカーペット、ポータブル電源、Cプラン100,000円はハイトルクインパクトレンチとポータブル電源を追加、Dプラン150,000円は基本セットと速乾Tシャツ、コーヒーボトル、レインジャケット、つなぎ服、カーペット、キャビネット、Sプラン1,000,000円は基本セットと速乾Tシャツ、コーヒーボトル、レインジャケット、つなぎ服、カーペット、富士スピードウェイ走行体験で、購入前にラナ エンタテインメントへの連絡が必要だった。各セットは一般販売価格よりお得に設定された。</p><h4>詳細</h4><p>Sプランの走行体験は富士スピードウェイ国際コースで、AT限定運転免許保持者がAudi A1 Cup仕様マシンで練習走行のステップをクリアすると、スーパー耐久参戦実車「A.T.FIELD Audi R8 LMS GT4」を運転できた。Audi A1 CUP主催のHitotsuyama RacingとA.T.FIELD Audi R8エントラントのAS Racingがメンテナンス管理し、Audi Team AS Sportのプロドライバーのアドバイスと専属カメラマンの写真・映像撮影があった。</p><h4>関連情報</h4><p>プロジェクトページ：<a href=\"https://www.makuake.com/project/atfieldracing01\">Makuake</a>（2026年12月25日確認時点で終了表示）。</p>",
+      "<h4>개요</h4><p>워크 브랜드 A.T.FIELD(A.T.FIELD EVANGELION WORK) 레이싱 프로젝트는 레이싱팀 Audi Team AS Sport와 협업해 2020년부터 슈퍼 다이큐 ST-Z 클래스에 출전했다. 개인 스폰서 모집은 크라우드펀딩 사이트 Makuake에서 2020년 10월 9일 금요일부터 11월 3일 화요일까지 All or Nothing형으로 진행됐고 목표 100만 엔을 종료일까지 달성해야 했다. 브랜드 콘셉트는 튼튼하고 기능적·실용적이면서 패션너블한 것으로 공구와 워크웨어를 전개했으며, 내구 레이스 현장에서 제품을 검증·홍보하는 목적이었고 지원금은 레이스 자금에 쓰였다. 데뷔 연도 2020년은 스폿 출전 예정이었고 후반 출전 레이스는 지원 상황에 따라 결정됐다.</p><h4>상세</h4><p>리워드는 세금 포함, 2021년 3월 말까지 배송 예정이며 모든 플랜에 2020년도 출전 보고서(서포터 닉네임 게재), 카무플라주 팀 티셔츠, 메시 캡, TARMAC WORKS 1/64 A.T.FIELD Audi R8 모형, 스티커 세트, 줄자가 포함됐다. A 플랜 15,000엔은 기본 세트, B 플랜 30,000엔은 속건 팀 티셔츠·커피 보틀·스트레치 레인 재킷 추가, 추가 플랜 70,000엔은 작업복·플로어 카펫·휴대용 전원 추가, C 플랜 100,000엔은 고토크 임팩트 렌치와 휴대용 전원 추가, D 플랜 150,000엔은 기본 세트와 속건 티셔츠·커피 보틀·레인 재킷·작업복·카펫·캐비닛, S 플랜 1,000,000엔은 기본 세트와 속건 티셔츠·커피 보틀·레인 재킷·작업복·카펫·후지 스피드웨이 주행 체험으로 구매 전 Lana Entertainment 연락이 필요했다. 각 세트는 일반 판매가보다 저렴하게 설정됐다.</p><h4>상세</h4><p>S 플랜 주행 체험은 후지 스피드웨이 국제 코스에서 자동 변속기 한정 면허 소지자가 Audi A1 Cup 사양 차량으로 연습 단계를 통과하면 슈퍼 다이큐 실차 A.T.FIELD Audi R8 LMS GT4를 운전할 수 있었다. Audi A1 CUP 주최 Hitotsuyama Racing과 A.T.FIELD Audi R8 출전 AS Racing이 정비 관리를 맡고 Audi Team AS Sport 프로 드라이버 조언과 전담 사진작가의 사진·영상 촬영이 있었다.</p><h4>관련 정보</h4><p>프로젝트 페이지: <a href=\"https://www.makuake.com/project/atfieldracing01\">Makuake</a> (2026년 12월 25일 확인 시 종료 표시).</p>",
+      "<h4>Resumen</h4><p>El proyecto de carreras de la marca de trabajo A.T.FIELD (A.T.FIELD EVANGELION WORK) colaboró con Audi Team AS Sport y compitió desde 2020 en la clase ST-Z de Super Taikyu. La captación de patrocinadores personales estuvo en Makuake del viernes 9 de octubre al martes 3 de noviembre de 2020, proyecto All or Nothing con meta de 1.000.000 de yenes que debía alcanzarse antes del cierre. El concepto de marca era resistente, funcional y práctico pero a la moda, con herramientas y ropa de trabajo; el proyecto buscaba probar y promover productos A.T.FIELD en carreras de resistencia, usando los fondos para competir. En 2020, año de debut, se planeaba participación parcial y las carreras de la segunda mitad dependían del apoyo.</p><h4>Detalles</h4><p>Las recompensas incluían impuestos, entrega prevista hasta finales de marzo de 2021, y todos los planes incluían informe de participación 2020 (con apodos de patrocinadores), camiseta de equipo camuflaje, gorra de malla, modelo TARMAC WORKS 1/64 A.T.FIELD Audi R8, set de pegatinas y cinta métrica. Plan A 15.000 yenes era ese set base; B 30.000 añadía camiseta de secado rápido, botella de café y chaqueta de lluvia elástica; el plan adicional 70.000 añadía mono, alfombra y fuente portátil; C 100.000 añadía llave de impacto de alto torque y fuente portátil; D 150.000 incluía base, camiseta rápida, botella, chaqueta, mono, alfombra y armario; S 1.000.000 incluía base, camiseta rápida, botella, chaqueta, mono, alfombra y experiencia de conducción en Fuji Speedway, con contacto previo con Lana Entertainment. Los sets costaban menos que el precio general.</p><h4>Detalles</h4><p>La experiencia del Plan S usaba el circuito internacional de Fuji Speedway: con carné automático se practicaba en un Audi A1 Cup y, superados los pasos, se conducía el coche real de Super Taikyu, A.T.FIELD Audi R8 LMS GT4. Lo gestionaban Hitotsuyama Racing, organizador de Audi A1 CUP, y AS Racing, participante del A.T.FIELD Audi R8, con consejos de pilotos profesionales de Audi Team AS Sport y fotógrafo dedicado para foto y vídeo.</p><h4>Relacionado</h4><p>Página del proyecto: <a href=\"https://www.makuake.com/project/atfieldracing01\">Makuake</a> (finalizado al comprobar el 25 de diciembre de 2026).</p>",
+      "<h4>Aperçu</h4><p>Le projet de course de la marque de travail A.T.FIELD (A.T.FIELD EVANGELION WORK) a collaboré avec Audi Team AS Sport et couru dès 2020 en classe ST-Z de Super Taikyu. Le recrutement de sponsors personnels a eu lieu sur Makuake du vendredi 9 octobre au mardi 3 novembre 2020, projet All or Nothing avec objectif de 1 000 000 yens à atteindre avant la clôture. Le concept de marque était robuste, fonctionnel et pratique tout en restant mode, outils et vêtements de travail ; le projet visait à prouver et promouvoir les produits A.T.FIELD en endurance, fonds utilisés pour la course. Participation partielle prévue en 2020, année de début, courses de seconde moitié selon le soutien.</p><h4>Détails</h4><p>Les contreparties incluaient les taxes, livraison prévue d'ici fin mars 2021, et chaque plan comprenait le rapport de participation 2020 (pseudos des sponsors), T-shirt d'équipe camouflage, casquette mesh, modèle TARMAC WORKS 1/64 A.T.FIELD Audi R8, set d'autocollants et mètre ruban. Plan A 15 000 yens : set de base ; B 30 000 ajoutait T-shirt séchage rapide, bouteille café et veste de pluie stretch ; plan supplémentaire 70 000 ajoutait combinaison, tapis et alimentation portable ; C 100 000 ajoutait clé à chocs haut couple et alimentation portable ; D 150 000 comprenait base, T-shirt rapide, bouteille, veste, combinaison, tapis et armoire ; S 1 000 000 comprenait base, T-shirt rapide, bouteille, veste, combinaison, tapis et expérience de conduite à Fuji Speedway, contact préalable avec Lana Entertainment requis. Les sets étaient moins chers qu'au détail.</p><h4>Détails</h4><p>L'expérience du Plan S utilisait le circuit international de Fuji Speedway : avec permis automatique, pratique sur Audi A1 Cup puis, étapes validées, conduite de la vraie voiture Super Taikyu, A.T.FIELD Audi R8 LMS GT4. Gestion par Hitotsuyama Racing, organisateur Audi A1 CUP, et AS Racing, engagé A.T.FIELD Audi R8, conseils de pilotes professionnels Audi Team AS Sport et photographe dédié photo et vidéo.</p><h4>Liens</h4><p>Page du projet : <a href=\"https://www.makuake.com/project/atfieldracing01\">Makuake</a> (terminé lors de la vérification du 25 décembre 2026).</p>"
+    ],
+    "d": [
+      "A.T.FIELD 賽車企劃個人贊助募集 2020 年 10 月 9 日至 11 月 3 日於眾籌網站 Makuake 舉行，目標 100 萬日圓，回報方案 1.5 萬至 100 萬日圓，企劃與 Audi Team AS Sport 聯動出戰 Super Taikyu ST-Z 組別。",
+      "A.T.FIELD 賽車企劃個人贊助募集 2020 年 10 月 9 日至 11 月 3 日於眾籌網站 Makuake 舉行，目標 100 萬日圓，回報方案 1.5 萬至 100 萬日圓，企劃與 Audi Team AS Sport 聯動出戰 Super Taikyu ST-Z 組別。",
+      "A.T.FIELD 赛车企划个人赞助募集 2020 年 10 月 9 日至 11 月 3 日于众筹网站 Makuake 举行，目标 100 万日圆，回报方案 1.5 万至 100 万日圆，企划与 Audi Team AS Sport 联动出战 Super Taikyu ST-Z 组别。",
+      "Personal sponsor crowdfunding for the A.T.FIELD Racing Project ran on Makuake 9 October to 3 November 2020, goal ¥1,000,000, reward plans ¥15,000 to ¥1,000,000, racing in Super Taikyu ST-Z with Audi Team AS Sport.",
+      "A.T.FIELDレーシングプロジェクト個人スポンサー募集は2020年10月9日から11月3日までMakuakeで実施され、目標100万円、リターンは1.5万円から100万円、Audi Team AS Sportとコラボしスーパー耐久ST-Zクラスに参戦した。",
+      "A.T.FIELD 레이싱 프로젝트 개인 스폰서 모집은 2020년 10월 9일부터 11월 3일까지 Makuake에서 열렸고 목표 100만 엔, 리워드 1.5만~100만 엔, Audi Team AS Sport와 협업해 슈퍼 다이큐 ST-Z 클래스에 출전했다.",
+      "El crowdfunding de patrocinio personal de A.T.FIELD Racing estuvo en Makuake del 9 de octubre al 3 de noviembre de 2020, meta 1.000.000 de yenes, recompensas de 15.000 a 1.000.000, en Super Taikyu ST-Z con Audi Team AS Sport.",
+      "Le crowdfunding de sponsors personnels A.T.FIELD Racing a eu lieu sur Makuake du 9 octobre au 3 novembre 2020, objectif 1 000 000 yens, contreparties de 15 000 à 1 000 000 yens, en Super Taikyu ST-Z avec Audi Team AS Sport."
+    ],
+    "p1": [
+      "募集：2020-10-09 至 2020-11-03（Makuake）",
+      "募集：2020-10-09 至 2020-11-03（Makuake）",
+      "募集：2020-10-09 至 2020-11-03（Makuake）",
+      "Recruitment: 9 Oct-3 Nov 2020 (Makuake)",
+      "募集：2020-10-09〜2020-11-03（Makuake）",
+      "모집: 2020-10-09~2020-11-03 (Makuake)",
+      "Captación: 9 oct-3 nov 2020 (Makuake)",
+      "Recrutement : 9 oct.-3 nov. 2020 (Makuake)"
+    ],
+    "p2": [
+      "方案：15,000 至 1,000,000 日圓，目標 100 萬日圓",
+      "方案：15,000 至 1,000,000 日圓，目標 100 萬日圓",
+      "方案：15,000 至 1,000,000 日圆，目标 100 万日圆",
+      "Plans: ¥15,000-¥1,000,000, goal ¥1,000,000",
+      "プラン：15,000〜1,000,000円、目標100万円",
+      "플랜: 15,000~1,000,000엔, 목표 100만 엔",
+      "Planes: 15.000-1.000.000 yenes, meta 1.000.000",
+      "Plans : 15 000-1 000 000 yens, objectif 1 000 000"
+    ],
+    "gal1": [
+      "駕駛體驗與回報商品拼圖，含工作服、工具、櫃與賽車",
+      "駕駛體驗與回報商品拼圖，含工作服、工具、櫃與賽車",
+      "驾驶体验与回报商品拼图，含工作服、工具、柜与赛车",
+      "Driving experience and reward goods collage with workwear, tools, cabinet and race car",
+      "走行体験とリターン商品のコラージュ、ワークウェア・工具・キャビネット・レースカー",
+      "주행 체험과 리워드 상품 콜라주, 워크웨어·공구·캐비닛·레이스카",
+      "Collage de experiencia de conducción y recompensas con ropa, herramientas, armario y coche",
+      "Collage expérience de conduite et contreparties avec vêtements, outils, armoire et voiture"
+    ],
+    "gal2": [
+      "富士賽道上的 A.T.FIELD Audi 賽車",
+      "富士賽道上的 A.T.FIELD Audi 賽車",
+      "富士赛道上的 A.T.FIELD Audi 赛车",
+      "A.T.FIELD Audi race cars at Fuji Speedway",
+      "富士スピードウェイのA.T.FIELD Audiレースカー",
+      "후지 스피드웨이의 A.T.FIELD Audi 레이스카",
+      "Coches A.T.FIELD Audi en Fuji Speedway",
+      "Voitures A.T.FIELD Audi à Fuji Speedway"
+    ]
+  },
+  "related": [
+    "collab:b5",
+    "collab:b6"
   ],
-  "full": [
-   "<h4>概要</h4><p>購買 A.T.FIELD 商品支持出戰 Super Taikyu 的賽車企劃，個人贊助募集於眾籌網站 Makuake 10 月 9 日開始；企劃與 Audi Team AS Sport 聯動，2020 年起出戰 ST-Z 組別。</p><h4>詳情</h4><p>回報方案 1.5 萬至 100 萬日圓，含工作服、電動工具、櫃等商品，亮點方案可在富士賽道體驗駕駛 A.T.FIELD Audi R8 LMS GT4 實車（需自動波駕照並通過練習步驟）。</p>",
-   "<h4>概要</h4><p>購買 A.T.FIELD 商品支持出戰 Super Taikyu 嘅賽車企劃，個人贊助募集喺眾籌網站 Makuake 10 月 9 日開始；企劃同 Audi Team AS Sport 聯動，2020 年起出戰 ST-Z 組別。</p><h4>詳情</h4><p>回報方案 1.5 萬至 100 萬日圓，含工作服、電動工具、櫃等商品，亮點方案可以喺富士賽道體驗駕駛 A.T.FIELD Audi R8 LMS GT4 實車（需自動波駕照並通過練習步驟）。</p>",
-   "<h4>概要</h4><p>购买 A.T.FIELD 商品支持出战 Super Taikyu 的赛车企划，个人赞助募集于众筹网站 Makuake 10 月 9 日开始；企划与 Audi Team AS Sport 联动，2020 年起出战 ST-Z 组别。</p><h4>详情</h4><p>回报方案 1.5 万至 100 万日圆，含工作服、电动工具、柜等商品，亮点方案可在富士赛道体验驾驶 A.T.FIELD Audi R8 LMS GT4 实车（需自动波驾照并通过练习步骤）。</p>",
-   "<h4>Overview</h4><p>Personal sponsor crowdfunding on Makuake began 9 October for the A.T.FIELD Racing Project in Super Taikyu ST-Z with Audi Team AS Sport from 2020.</p><h4>Details</h4><p>Rewards 15,000–1,000,000 yen with workwear, tools and cabinets; highlight plan drove the A.T.FIELD Audi R8 LMS GT4 at Fuji Speedway after practice steps, AT licence required.</p>",
-   "<h4>概要</h4><p>スーパー耐久ST-ZクラスにAudi Team AS Sportとコラボして2020年より参戦するA.T.FIELDレーシングプロジェクトの個人スポンサー募集がMakuakeで10月9日より開始した。</p><h4>詳細</h4><p>リターンは1.5万円から100万円でワークウェアや電動工具、キャビネット等、目玉は富士スピードウェイでA.T.FIELD Audi R8 LMS GT4実車走行体験（AT限定免許と練習ステップ必要）だった。</p>",
-   "<h4>개요</h4><p>슈퍼 다이큐 ST-Z 클래스에 Audi Team AS Sport와 콜라보해 2020년부터 출전하는 A.T.FIELD 레이싱 프로젝트 개인 스폰서 모집이 Makuake에서 10월 9일부터 시작됐다.</p><h4>상세</h4><p>리턴은 1.5만엔부터 100만엔으로 워크웨어와 전동공구, 캐비닛 등, 하이라이트는 후지 스피드웨이에서 A.T.FIELD Audi R8 LMS GT4 실차 주행 체험(AT 한정 면허와 연습 단계 필요)이었다.</p>",
-   "<h4>Resumen</h4><p>Crowdfunding en Makuake desde el 9 de octubre para A.T.FIELD Racing en Super Taikyu ST-Z con Audi Team AS Sport desde 2020.</p><h4>Detalles</h4><p>Recompensas 15.000–1.000.000 yenes con ropa, herramientas y armarios; plan estrella conducir Audi R8 LMS GT4 en Fuji tras práctica, carnet AT.</p>",
-   "<h4>Aperçu</h4><p>Crowdfunding Makuake dès le 9 octobre pour A.T.FIELD Racing en Super Taikyu ST-Z avec Audi Team AS Sport depuis 2020.</p><h4>Détails</h4><p>Récompenses 15 000–1 000 000 yens avec vêtements, outils et armoires ; plan phare conduire l'Audi R8 LMS GT4 à Fuji après pratique, permis AT.</p>"
+  "images": [
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-64becbb2e1cf5486caa77cb257bbdd15.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b4580abed1c4d4e95096208dc900c37c.webp",
+      "altKey": "gal2"
+    }
   ],
-  "d": [
-   "購買 A.T.FIELD 商品支持出戰 Super Taikyu 的賽車企劃，個人贊助募集於眾籌網站 Makuake 10 月 9 日開始；企劃與 Audi Team AS Sport 聯動，2020 年起出戰 ST-Z 組別。",
-   "購買 A.T.FIELD 商品支持出戰 Super Taikyu 嘅賽車企劃，個人贊助募集喺眾籌網站 Makuake 10 月 9 日開始；企劃同 Audi Team AS Sport 聯動，2020 年起出戰 ST-Z 組別。",
-   "购买 A.T.FIELD 商品支持出战 Super Taikyu 的赛车企划，个人赞助募集于众筹网站 Makuake 10 月 9 日开始；企划与 Audi Team AS Sport 联动，2020 年起出战 ST-Z 组别。",
-   "Personal sponsor crowdfunding on Makuake began 9 October for the A.T.FIELD Racing Project in Super Taikyu ST-Z with Audi Team AS Sport from 2020.",
-   "スーパー耐久ST-ZクラスにAudi Team AS Sportとコラボして2020年より参戦するA.T.FIELDレーシングプロジェクトの個人スポンサー募集がMakuakeで10月9日より開始した。",
-   "슈퍼 다이큐 ST-Z 클래스에 Audi Team AS Sport와 콜라보해 2020년부터 출전하는 A.T.FIELD 레이싱 프로젝트 개인 스폰서 모집이 Makuake에서 10월 9일부터 시작됐다.",
-   "Crowdfunding en Makuake desde el 9 de octubre para A.T.FIELD Racing en Super Taikyu ST-Z con Audi Team AS Sport desde 2020.",
-   "Crowdfunding Makuake dès le 9 octobre pour A.T.FIELD Racing en Super Taikyu ST-Z avec Audi Team AS Sport depuis 2020."
-  ],
-  "p1": [
-   "日期／期間：2020-10-09",
-   "日期／期間：2020-10-09",
-   "日期／期间：2020-10-09",
-   "Date / Period: 2020-10-09",
-   "日付・期間：2020-10-09",
-   "날짜·기간：2020-10-09",
-   "Fecha / periodo: 2020-10-09",
-   "Date / période: 2020-10-09"
-  ]
- }
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true,
+    "imagesOmitted": "Header/OG repeats counted once; ranking/related thumbnails excluded. Embedded promotion video is not a still."
+  },
+  "updatedAt": "2026-12-25"
 }
