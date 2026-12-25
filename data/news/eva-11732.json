@@ -1,86 +1,464 @@
 {
- "id": "eva-11732",
- "publishedAt": "2020-12-21",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2020-12-25",
-  "end": "2021-05-31"
- },
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/11732",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-12-21"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA STORE LIMITED 於岡崎 SA、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行 Eva Store Limited in Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga and Gifu EVASTORE LIMITEDが岡崎SA・名古屋・浜松・横浜・富山・海老名・佐賀・岐阜にて続々開催！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/11732",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 12 月 21 日",
-   "2020 年 12 月 21 日",
-   "2020 年 12 月 21 日",
-   "21 Dec 2020",
-   "2020年12月21日",
-   "2020년 12월 21일",
-   "21 dic 2020",
-   "21 déc. 2020"
+  "id": "eva-11732",
+  "publishedAt": "2020-12-21",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/11732",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-12-21"
+    }
   ],
-  "t": [
-   "EVA STORE LIMITED 於岡崎 SA、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行",
-   "EVA STORE LIMITED 喺岡崎 SA、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行",
-   "EVA STORE LIMITED 于冈崎 SA、名古屋、滨松、横滨、富山、海老名、佐贺、岐阜陆续举行",
-   "Eva Store Limited in Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga and Gifu",
-   "EVASTORE LIMITEDが岡崎SA・名古屋・浜松・横浜・富山・海老名・佐賀・岐阜にて続々開催",
-   "EVASTORE LIMITED 오카자키 SA·나고야·하마마츠·요코하마·도야마·에비나·사가·기후 순차 개최",
-   "Eva Store Limited en Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga y Gifu",
-   "Eva Store Limited à Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga et Gifu"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVA STORE LIMITED 繼五所川原後，於岡崎服務區、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行，部分會場有限定商品及特典。",
-   "EVA STORE LIMITED 繼五所川原後，喺岡崎服務區、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行，部分會場有限定商品同特典。",
-   "EVA STORE LIMITED 继五所川原后，于冈崎服务区、名古屋、滨松、横滨、富山、海老名、佐贺、岐阜陆续举行，部分会场有限定商品及特典。",
-   "After Goshogawara, Eva Store Limited continued at Okazaki Service Area, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga and Gifu, some venues with exclusive goods and bonuses.",
-   "五所川原に続きEVASTORE LIMITEDが岡崎SA・名古屋・浜松・横浜・富山・海老名・佐賀・岐阜で続々開催され、会場限定商品や特典も用意された。",
-   "고쇼가와라에 이어 EVASTORE LIMITED가 오카자키 SA·나고야·하마마츠·요코하마·도야마·에비나·사가·기후에서 순차 열렸고 회장 한정 상품과 특전도 마련됐다.",
-   "Tras Goshogawara, Eva Store Limited siguió en Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga y Gifu, algunos con productos y extras exclusivos.",
-   "Après Goshogawara, Eva Store Limited a continué à Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga et Gifu, certains lieux avec produits et bonus exclusifs."
+  "search": "EVASTORE LIMITED 岡崎SA ナゴヤ ハママツ ヨコハマ トヤマ エビナ モラージュ佐賀 モレラ岐阜 RADIO EVA NERV ランチバッグ ポストカード 五所川原 |cat.news",
+  "image": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-92b610058d9bc79572e92b0a9e624c02.webp",
+  "link": "https://www.eva-info.jp/11732",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 12 月 21 日",
+      "2020 年 12 月 21 日",
+      "2020 年 12 月 21 日",
+      "21 Dec 2020",
+      "2020年12月21日",
+      "2020년 12월 21일",
+      "21 dic 2020",
+      "21 déc. 2020"
+    ],
+    "t": [
+      "EVA STORE LIMITED 於岡崎 SA、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行（2020 年 12 月至 2021 年 5 月）",
+      "EVA STORE LIMITED 於岡崎 SA、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行（2020 年 12 月至 2021 年 5 月）",
+      "EVA STORE LIMITED 于冈崎 SA、名古屋、滨松、横滨、富山、海老名、佐贺、岐阜陆续举行（2020 年 12 月至 2021 年 5 月）",
+      "EVA Store Limited held in Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga and Gifu (Dec 2020 to May 2021)",
+      "EVASTORE LIMITEDが岡崎SA・名古屋・浜松・横浜・富山・海老名・佐賀・岐阜にて続々開催（2020年12月～2021年5月）",
+      "EVA STORE LIMITED 오카자키 SA·나고야·하마마츠·요코하마·도야마·에비나·사가·기후 순차 개최(2020년 12월~2021년 5월)",
+      "EVA Store Limited en Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga y Gifu (dic 2020 a may 2021)",
+      "EVA Store Limited à Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga et Gifu (déc. 2020 à mai 2021)"
+    ],
+    "short": [
+      "EVA STORE LIMITED 繼青森五所川原後，於岡崎服務區、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行，部分會場有限定午餐袋、消費滿 1,000 日圓送原創明信片等特典。",
+      "EVA STORE LIMITED 繼青森五所川原後，於岡崎服務區、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行，部分會場有限定午餐袋、消費滿 1,000 日圓送原創明信片等特典。",
+      "EVA STORE LIMITED 继青森五所川原后，于冈崎服务区、名古屋、滨松、横滨、富山、海老名、佐贺、岐阜陆续举行，部分会场有限定午餐袋、消费满 1,000 日圆送原创明信片等特典。",
+      "After Goshogawara in Aomori, EVA Store Limited opened successively at Okazaki Service Area, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga and Gifu, with limited lunch bags at some venues and original postcards for purchases of ¥1,000 or more.",
+      "EVASTORE LIMITEDは青森・五所川原に続き、岡崎SA・名古屋・浜松・横浜・富山・海老名・佐賀・岐阜で続々開催。一部会場では限定ランチバッグや1,000円以上購入でのオリジナルポストカード特典があった。",
+      "EVA STORE LIMITED는 아오모리 고쇼가와라에 이어 오카자키 서비스 에어리어·나고야·하마마츠·요코하마·도야마·에비나·사가·기후에서 순차 개최됐으며 일부 회장에서는 한정 런치백과 1,000엔 이상 구매 시 오리지널 엽서 특전이 있었다.",
+      "Tras Goshogawara en Aomori, EVA Store Limited abrió sucesivamente en el área de servicio de Okazaki, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga y Gifu, con bolsas de almuerzo limitadas en algunas sedes y postales originales por compras de 1.000 yenes o más.",
+      "Après Goshogawara à Aomori, EVA Store Limited a ouvert successivement à l'aire d'Okazaki, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga et Gifu, avec des sacs-repas limités dans certaines villes et des cartes postales dès 1 000 yens d'achat."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA STORE LIMITED 繼 2020 年 12 月 26 日（星期六）起在青森五所川原舉行後，宣布在岡崎 SA、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行。部分會場設購買者限定特典、會場限定商品及會場原創企劃，均為期間限定。</p><h4>詳情</h4><p>各會場如下。岡崎 SA：2020 年 12 月 25 日（星期五）至 2021 年 5 月 31 日（星期一），新東名高速道路岡崎服務區（上行・下行）「お土産処三州岡崎宿」（愛知縣岡崎市宮石町六ツ田 10-4），24 小時營業，販售岡崎 SA 限定商品。名古屋：2021 年 1 月 13 日（星期三）至 2 月 2 日（星期二），JR 名古屋高島屋（名古屋市中村區名駅一丁目 1 番 4 號），10:00–20:00。濱松：1 月 14 日（星期四）至 5 月 5 日（星期三、公眾假期），遠鐵百貨店本館 5 樓特設會場（靜岡縣濱松市中區砂山町 320-2），10:00–19:00（最後一天至 16:00），備有濱松限定色 RADIO EVA NERV 午餐袋（白色，數量限定）。橫濱：1 月 20 日（星期三）至 2 月 8 日（星期一），Marui City 橫濱 B2 樓 Zakka Select by Marui 內特設角（神奈川縣橫濱市西區高島 2-19-12），10:30–20:00，備有 Marui 會場限定色午餐袋（黑色）。富山：1 月 20 日至 1 月 26 日（星期二），富山大和 4 樓 The Topics（富山市總曲輪 3 丁目 8 番 6 號），10:00–19:00（最後一天至 18:00），備有大和限定色午餐袋（黃色）；並與 JMAX THEATER 富山合作，店內消費滿 1,000 日圓並出示電影票根，可再獲富山特典明信片 1 張。海老名：1 月 22 日（星期五）至 2 月 7 日（星期日），Marui Family 海老名 2 樓活動空間（神奈川縣海老名市中央 1-6-1），10:30–20:00，備有 Marui 限定午餐袋 EVA STORE LIMITED 限定色。佐賀：1 月 22 日至 1 月 31 日（星期日），Morlage 佐賀 1 樓 Morlage Plaza（佐賀縣佐賀市巨勢町大字牛島 730），10:00–18:00。岐阜：2 月 19 日（星期五）至 2 月 28 日（星期日），Morera 岐阜 1 樓 Rose Plaza（岐阜縣本巣市三橋 1100），10:00–21:00。</p><h4>詳情</h4><p>名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜 7 個會場在會期中，每筆交易消費滿 1,000 日圓（含稅），隨機贈「原創明信片（全 2 種）」1 張：A 款為綾波麗與明日香、B 款為初號機，各印有該會場標誌。當時亦計劃其他會場。圖片為示意，數量有限，規格可能未預告更改，販售商品與庫存須向各店查詢。</p>",
+      "<h4>概要</h4><p>EVA STORE LIMITED 繼 2020 年 12 月 26 日（星期六）起在青森五所川原舉行後，宣布在岡崎 SA、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行。部分會場設購買者限定特典、會場限定商品及會場原創企劃，均為期間限定。</p><h4>詳情</h4><p>各會場如下。岡崎 SA：2020 年 12 月 25 日（星期五）至 2021 年 5 月 31 日（星期一），新東名高速道路岡崎服務區（上行・下行）「お土産処三州岡崎宿」（愛知縣岡崎市宮石町六ツ田 10-4），24 小時營業，販售岡崎 SA 限定商品。名古屋：2021 年 1 月 13 日（星期三）至 2 月 2 日（星期二），JR 名古屋高島屋（名古屋市中村區名駅一丁目 1 番 4 號），10:00–20:00。濱松：1 月 14 日（星期四）至 5 月 5 日（星期三、公眾假期），遠鐵百貨店本館 5 樓特設會場（靜岡縣濱松市中區砂山町 320-2），10:00–19:00（最後一天至 16:00），備有濱松限定色 RADIO EVA NERV 午餐袋（白色，數量限定）。橫濱：1 月 20 日（星期三）至 2 月 8 日（星期一），Marui City 橫濱 B2 樓 Zakka Select by Marui 內特設角（神奈川縣橫濱市西區高島 2-19-12），10:30–20:00，備有 Marui 會場限定色午餐袋（黑色）。富山：1 月 20 日至 1 月 26 日（星期二），富山大和 4 樓 The Topics（富山市總曲輪 3 丁目 8 番 6 號），10:00–19:00（最後一天至 18:00），備有大和限定色午餐袋（黃色）；並與 JMAX THEATER 富山合作，店內消費滿 1,000 日圓並出示電影票根，可再獲富山特典明信片 1 張。海老名：1 月 22 日（星期五）至 2 月 7 日（星期日），Marui Family 海老名 2 樓活動空間（神奈川縣海老名市中央 1-6-1），10:30–20:00，備有 Marui 限定午餐袋 EVA STORE LIMITED 限定色。佐賀：1 月 22 日至 1 月 31 日（星期日），Morlage 佐賀 1 樓 Morlage Plaza（佐賀縣佐賀市巨勢町大字牛島 730），10:00–18:00。岐阜：2 月 19 日（星期五）至 2 月 28 日（星期日），Morera 岐阜 1 樓 Rose Plaza（岐阜縣本巣市三橋 1100），10:00–21:00。</p><h4>詳情</h4><p>名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜 7 個會場在會期中，每筆交易消費滿 1,000 日圓（含稅），隨機贈「原創明信片（全 2 種）」1 張：A 款為綾波麗與明日香、B 款為初號機，各印有該會場標誌。當時亦計劃其他會場。圖片為示意，數量有限，規格可能未預告更改，販售商品與庫存須向各店查詢。</p>",
+      "<h4>概要</h4><p>EVA STORE LIMITED 继 2020 年 12 月 26 日（星期六）起在青森五所川原举行后，宣布在冈崎 SA、名古屋、滨松、横滨、富山、海老名、佐贺、岐阜陆续举行。部分会场设购买者限定特典、会场限定商品及会场原创企划，均为期间限定。</p><h4>详情</h4><p>各会场如下。冈崎 SA：2020 年 12 月 25 日（星期五）至 2021 年 5 月 31 日（星期一），新东名高速道路冈崎服务区（上行・下行）“お土产処三州冈崎宿”（爱知县冈崎市宫石町六ツ田 10-4），24 小时营业，贩售冈崎 SA 限定商品。名古屋：2021 年 1 月 13 日（星期三）至 2 月 2 日（星期二），JR 名古屋高岛屋（名古屋市中村区名駅一丁目 1 番 4 号），10:00–20:00。滨松：1 月 14 日（星期四）至 5 月 5 日（星期三、公众假期），远铁百货店本馆 5 楼特设会场（静冈县滨松市中区砂山町 320-2），10:00–19:00（最后一天至 16:00），备有滨松限定色 RADIO EVA NERV 午餐袋（白色，数量限定）。横滨：1 月 20 日（星期三）至 2 月 8 日（星期一），Marui City 横滨 B2 楼 Zakka Select by Marui 内特设角（神奈川县横滨市西区高岛 2-19-12），10:30–20:00，备有 Marui 会场限定色午餐袋（黑色）。富山：1 月 20 日至 1 月 26 日（星期二），富山大和 4 楼 The Topics（富山市总曲轮 3 丁目 8 番 6 号），10:00–19:00（最后一天至 18:00），备有大和限定色午餐袋（黄色）；并与 JMAX THEATER 富山合作，店内消费满 1,000 日圆并出示电影票根，可再获富山特典明信片 1 张。海老名：1 月 22 日（星期五）至 2 月 7 日（星期日），Marui Family 海老名 2 楼活动空间（神奈川县海老名市中央 1-6-1），10:30–20:00，备有 Marui 限定午餐袋 EVA STORE LIMITED 限定色。佐贺：1 月 22 日至 1 月 31 日（星期日），Morlage 佐贺 1 楼 Morlage Plaza（佐贺县佐贺市巨势町大字牛岛 730），10:00–18:00。岐阜：2 月 19 日（星期五）至 2 月 28 日（星期日），Morera 岐阜 1 楼 Rose Plaza（岐阜县本巣市三桥 1100），10:00–21:00。</p><h4>详情</h4><p>名古屋、滨松、横滨、富山、海老名、佐贺、岐阜 7 个会场在会期中，每笔交易消费满 1,000 日圆（含税），随机赠“原创明信片（全 2 种）”1 张：A 款为绫波丽与明日香、B 款为初号机，各印有该会场标志。当时亦计划其他会场。图片为示意，数量有限，规格可能未预告更改，贩售商品与库存须向各店查询。</p>",
+      "<h4>Overview</h4><p>After opening at Goshogawara, Aomori from Saturday 26 December 2020, EVA Store Limited was announced for successive runs at Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga and Gifu. Some venues had buyer-only bonuses, venue-limited goods and original venue schemes, all for limited periods.</p><h4>Details</h4><p>Venues were as follows. Okazaki SA: Friday 25 December 2020 to Monday 31 May 2021, at the Shin-Tomei Expressway Okazaki Service Area (both directions) souvenir shop Sanshu Okazaki-juku (10-4 Mutsuda, Miyaishi-cho, Okazaki, Aichi), open 24 hours, selling Okazaki SA limited goods. Nagoya: Wednesday 13 January to Tuesday 2 February 2021, JR Nagoya Takashimaya (1-1-4 Meieki, Nakamura-ku, Nagoya), 10:00–20:00. Hamamatsu: Thursday 14 January to Wednesday 5 May 2021 (public holiday), Entetsu Department Store main building 5F special venue (320-2 Sunayama-cho, Naka-ku, Hamamatsu, Shizuoka), 10:00–19:00 (to 16:00 on the last day), with a Hamamatsu-limited colour RADIO EVA NERV lunch bag (white, limited quantity). Yokohama: Wednesday 20 January to Monday 8 February 2021, Marui City Yokohama B2 Zakka Select by Marui special corner (2-19-12 Takashima, Nishi-ku, Yokohama, Kanagawa), 10:30–20:00, with a Marui-venue limited colour lunch bag (black). Toyama: 20 to Tuesday 26 January 2021, Toyama Daiwa 4F The Topics (3-8-6 Sogawa, Toyama), 10:00–19:00 (to 18:00 on the last day), with a Daiwa-limited colour lunch bag (yellow); a tie-in with JMAX Theater Toyama gave one extra Toyama bonus postcard for purchases of ¥1,000 or more on showing a cinema ticket stub. Ebina: Friday 22 January to Sunday 7 February 2021, Marui Family Ebina 2F event space (1-6-1 Chuo, Ebina, Kanagawa), 10:30–20:00, with the Marui-limited lunch bag in an EVA Store Limited colour. Saga: 22 to Sunday 31 January 2021, Morlage Saga 1F Morlage Plaza (730 Ushijima, Kose-machi, Saga, Saga), 10:00–18:00. Gifu: Friday 19 to Sunday 28 February 2021, Morera Gifu 1F Rose Plaza (1100 Mitsuhashi, Motosu, Gifu), 10:00–21:00.</p><h4>Details</h4><p>At seven venues — Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga and Gifu — each transaction of ¥1,000 or more tax included during the run earned one original postcard at random from two designs: A with Rei Ayanami and Asuka, B with Unit-01, each printed with that venue's logo. Further venues were then being planned. Images were samples, quantities limited, specifications could change without notice, and stock was to be checked with each store.</p>",
+      "<h4>概要</h4><p>EVASTORE LIMITEDは2020年12月26日（土）から青森・五所川原で開催されるのに続き、岡崎SA・ナゴヤ・ハママツ・ヨコハマ・トヤマ・エビナ・モラージュ佐賀・モレラ岐阜で続々開催が決定した。会場によって購入者限定特典や会場限定商品、会場オリジナル施策が行われた。</p><h4>詳細</h4><p>各会場は次の通り。岡崎SA：2020年12月25日（金）～2021年5月31日（月）、新東名高速道路岡崎サービスエリア（上り・下り）「お土産処三州岡崎宿」（愛知県岡崎市宮石町六ツ田10-4）、24時間営業、岡崎SA限定グッズを取り扱った。名古屋：2021年1月13日（水）～2月2日（火）、ジェイアール名古屋タカシマヤ（名古屋市中村区名駅一丁目1番4号）、10:00～20:00。浜松：1月14日（木）～5月5日（水・祝）、遠鉄百貨店本館5階特設会場（静岡県浜松市中区砂山町320-2）、10:00～19:00（最終日16:00まで）、浜松限定カラーのRADIO EVA NERVランチバッグ（白、数量限定）を用意。横浜：1月20日（水）～2月8日（月）、マルイシティ横浜B2階ザッカセレクトbyマルイ内特設コーナー（神奈川県横浜市西区高島2-19-12）、10:30～20:00、マルイ開催店舗限定カラーのランチバッグ（黒）を用意。富山：1月20日～1月26日（火）、富山大和4階ザ・トピックス（富山市総曲輪3丁目8番6号）、10:00～19:00（最終日18:00まで）、大和限定カラーのランチバッグ（黄）を用意し、JMAX THEATERとやまとの映画チケット半券キャンペーンで1,000円以上購入時に半券提示でもう1枚特典ポストカードを進呈。海老名：1月22日（金）～2月7日（日）、マルイファミリー海老名2Fイベントスペース（神奈川県海老名市中央1-6-1）、10:30～20:00、マルイ限定ランチバッグのEVASTORE LIMITED限定カラーを用意。佐賀：1月22日～1月31日（日）、モラージュ佐賀1Fモラージュプラザ（佐賀県佐賀市巨勢町大字牛島730）、10:00～18:00。岐阜：2月19日（金）～2月28日（日）、モレラ岐阜1Fローズプラザ（岐阜県本巣市三橋1100）、10:00～21:00。</p><h4>詳細</h4><p>ナゴヤ・ハママツ・ヨコハマ・トヤマ・エビナ・モラージュ佐賀・モレラ岐阜の7会場では会期中、税込1,000円以上購入で1会計につき「オリジナルポストカード（全2種）」1枚がランダムでプレゼントされた。Aは綾波レイとアスカ、Bは初号機で、各会場ロゴ入り。その他の会場も計画中とされた。画像はイメージで数量限定、仕様は予告なく変更される場合があり、取扱商品・在庫は各店舗への問い合わせが必要だった。</p>",
+      "<h4>개요</h4><p>EVA STORE LIMITED는 2020년 12월 26일(토)부터 아오모리 고쇼가와라에서 열린 데 이어 오카자키 SA·나고야·하마마츠·요코하마·도야마·에비나·모라주 사가·모레라 기후에서 순차 개최가 결정됐다. 회장별로 구매자 한정 특전, 회장 한정 상품, 회장 오리지널 기획이 진행됐다.</p><h4>상세</h4><p>각 회장은 다음과 같다. 오카자키 SA: 2020년 12월 25일(금)~2021년 5월 31일(월), 신토메이 고속도로 오카자키 서비스 에어리어(상행·하행) 기념품점 산슈 오카자키주쿠(아이치현 오카자키시 미야이시초 무츠다 10-4), 24시간 영업, 오카자키 SA 한정 상품 판매. 나고야: 2021년 1월 13일(수)~2월 2일(화), JR 나고야 다카시마야(나고야시 나카무라구 메이에키 1-1-4), 10:00~20:00. 하마마츠: 1월 14일(목)~5월 5일(수·공휴일), 엔테츠 백화점 본관 5층 특설 회장(시즈오카현 하마마츠시 나카구 스나야마초 320-2), 10:00~19:00(마지막 날 16:00까지), 하마마츠 한정 색상 RADIO EVA NERV 런치백(흰색, 수량 한정). 요코하마: 1월 20일(수)~2월 8일(월), 마루이시티 요코하마 B2 잡화 셀렉트 특설 코너(가나가와현 요코하마시 니시구 다카시마 2-19-12), 10:30~20:00, 마루이 회장 한정 색상 런치백(검은색). 도야마: 1월 20일~1월 26일(화), 도야마 다이와 4층 더 토픽스(도야마시 소가와 3-8-6), 10:00~19:00(마지막 날 18:00까지), 다이와 한정 색상 런치백(노란색)과 JMAX THEATER 도야마 영화 티켓 반쪽 캠페인으로 1,000엔 이상 구매 시 엽서 1장 추가 증정. 에비나: 1월 22일(금)~2월 7일(일), 마루이 패밀리 에비나 2층 이벤트 공간(가나가와현 에비나시 주오 1-6-1), 10:30~20:00, 마루이 한정 런치백 EVA STORE LIMITED 한정 색상. 사가: 1월 22일~1월 31일(일), 모라주 사가 1층 모라주 플라자(사가현 사가시 고세마치 우시지마 730), 10:00~18:00. 기후: 2월 19일(금)~2월 28일(일), 모레라 기후 1층 로즈 플라자(기후현 모토스시 미츠하시 1100), 10:00~21:00.</p><h4>상세</h4><p>나고야·하마마츠·요코하마·도야마·에비나·모라주 사가·모레라 기후 7개 회장에서는 기간 중 세금 포함 1,000엔 이상 구매하면 거래당 ‘오리지널 엽서(전 2종)’ 1장을 랜덤으로 증정했다. A는 아야나미 레이와 아스카, B는 초호기이며 각 회장 로고가 들어갔다. 다른 회장도 계획 중이었다. 이미지는 예시이고 수량이 한정되며 사양이 예고 없이 바뀔 수 있어 취급 상품과 재고는 각 매장에 문의해야 했다.</p>",
+      "<h4>Resumen</h4><p>Tras abrir en Goshogawara, Aomori, desde el sábado 26 de diciembre de 2020, EVA Store Limited se anunció sucesivamente para Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga y Gifu. Algunas sedes tuvieron obsequios para compradores, productos limitados y acciones propias, todo por periodos limitados.</p><h4>Detalles</h4><p>Las sedes fueron las siguientes. Okazaki SA: del viernes 25 de diciembre de 2020 al lunes 31 de mayo de 2021, tienda de recuerdos Sanshu Okazaki-juku del área de servicio de Okazaki de la autopista Shin-Tomei, ambos sentidos (10-4 Mutsuda, Miyaishi-cho, Okazaki, Aichi), abierta 24 horas, con productos limitados de Okazaki SA. Nagoya: del miércoles 13 de enero al martes 2 de febrero de 2021, JR Nagoya Takashimaya (1-1-4 Meieki, Nakamura-ku, Nagoya), 10:00–20:00. Hamamatsu: del jueves 14 de enero al miércoles 5 de mayo de 2021 (festivo), Entetsu, edificio principal planta 5 (320-2 Sunayama-cho, Naka-ku, Hamamatsu, Shizuoka), 10:00–19:00 (hasta 16:00 el último día), con bolsa de almuerzo RADIO EVA NERV en color limitado de Hamamatsu (blanca, cantidad limitada). Yokohama: del miércoles 20 de enero al lunes 8 de febrero de 2021, Marui City Yokohama B2, rincón Zakka Select by Marui (2-19-12 Takashima, Nishi-ku, Yokohama, Kanagawa), 10:30–20:00, bolsa en color limitado Marui (negra). Toyama: del 20 al martes 26 de enero de 2021, Toyama Daiwa planta 4 The Topics (3-8-6 Sogawa, Toyama), 10:00–19:00 (hasta 18:00 el último día), bolsa en color limitado Daiwa (amarilla) y campaña con JMAX Theater Toyama: una postal extra por compras de 1.000 yenes o más mostrando el talón de cine. Ebina: del viernes 22 de enero al domingo 7 de febrero de 2021, Marui Family Ebina planta 2 (1-6-1 Chuo, Ebina, Kanagawa), 10:30–20:00, bolsa limitada Marui en color EVA Store Limited. Saga: del 22 al domingo 31 de enero de 2021, Morlage Saga planta 1 Morlage Plaza (730 Ushijima, Kose-machi, Saga), 10:00–18:00. Gifu: del viernes 19 al domingo 28 de febrero de 2021, Morera Gifu planta 1 Rose Plaza (1100 Mitsuhashi, Motosu, Gifu), 10:00–21:00.</p><h4>Detalles</h4><p>En siete sedes —Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga y Gifu— cada compra de 1.000 yenes o más, impuestos incluidos, recibía una postal original al azar de dos diseños: A con Rei Ayanami y Asuka, B con la Unidad-01, cada una con el logotipo de la sede. Se planeaban más sedes. Imágenes de muestra, cantidades limitadas, especificaciones sujetas a cambio sin aviso y existencias a consultar en cada tienda.</p>",
+      "<h4>Aperçu</h4><p>Après Goshogawara, Aomori, dès le samedi 26 décembre 2020, EVA Store Limited a été annoncé successivement à Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga et Gifu. Certains lieux proposaient des bonus réservés aux acheteurs, des produits limités et des actions propres, pour des périodes limitées.</p><h4>Détails</h4><p>Les lieux étaient les suivants. Okazaki SA : du vendredi 25 décembre 2020 au lundi 31 mai 2021, boutique de souvenirs Sanshu Okazaki-juku de l'aire d'Okazaki de l'autoroute Shin-Tomei, deux sens (10-4 Mutsuda, Miyaishi-cho, Okazaki, Aichi), ouverte 24h/24, produits limités Okazaki SA. Nagoya : du mercredi 13 janvier au mardi 2 février 2021, JR Nagoya Takashimaya (1-1-4 Meieki, Nakamura-ku, Nagoya), 10h00–20h00. Hamamatsu : du jeudi 14 janvier au mercredi 5 mai 2021 (jour férié), grand magasin Entetsu, bâtiment principal 5e étage (320-2 Sunayama-cho, Naka-ku, Hamamatsu, Shizuoka), 10h00–19h00 (16h00 le dernier jour), sac-repas RADIO EVA NERV couleur limitée Hamamatsu (blanc, quantité limitée). Yokohama : du mercredi 20 janvier au lundi 8 février 2021, Marui City Yokohama B2, corner Zakka Select by Marui (2-19-12 Takashima, Nishi-ku, Yokohama, Kanagawa), 10h30–20h00, sac couleur limitée Marui (noir). Toyama : du 20 au mardi 26 janvier 2021, Toyama Daiwa 4e étage The Topics (3-8-6 Sogawa, Toyama), 10h00–19h00 (18h00 le dernier jour), sac couleur limitée Daiwa (jaune) et campagne avec JMAX Theater Toyama : une carte postale supplémentaire dès 1 000 yens sur présentation d'un talon de cinéma. Ebina : du vendredi 22 janvier au dimanche 7 février 2021, Marui Family Ebina 2e étage (1-6-1 Chuo, Ebina, Kanagawa), 10h30–20h00, sac limité Marui couleur EVA Store Limited. Saga : du 22 au dimanche 31 janvier 2021, Morlage Saga 1er étage Morlage Plaza (730 Ushijima, Kose-machi, Saga), 10h00–18h00. Gifu : du vendredi 19 au dimanche 28 février 2021, Morera Gifu 1er étage Rose Plaza (1100 Mitsuhashi, Motosu, Gifu), 10h00–21h00.</p><h4>Détails</h4><p>Dans sept lieux — Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga et Gifu — chaque achat de 1 000 yens ou plus, taxes incluses, donnait une carte postale originale au hasard parmi deux modèles : A avec Rei Ayanami et Asuka, B avec l'Unité-01, chacune au logo du lieu. D'autres lieux étaient alors envisagés. Images d'illustration, quantités limitées, spécifications susceptibles de changer sans préavis, stock à vérifier auprès de chaque magasin.</p>"
+    ],
+    "d": [
+      "EVA STORE LIMITED 繼青森五所川原後，於岡崎服務區、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行，部分會場有限定午餐袋、消費滿 1,000 日圓送原創明信片等特典。",
+      "EVA STORE LIMITED 繼青森五所川原後，於岡崎服務區、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行，部分會場有限定午餐袋、消費滿 1,000 日圓送原創明信片等特典。",
+      "EVA STORE LIMITED 继青森五所川原后，于冈崎服务区、名古屋、滨松、横滨、富山、海老名、佐贺、岐阜陆续举行，部分会场有限定午餐袋、消费满 1,000 日圆送原创明信片等特典。",
+      "After Goshogawara in Aomori, EVA Store Limited opened successively at Okazaki Service Area, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga and Gifu, with limited lunch bags at some venues and original postcards for purchases of ¥1,000 or more.",
+      "EVASTORE LIMITEDは青森・五所川原に続き、岡崎SA・名古屋・浜松・横浜・富山・海老名・佐賀・岐阜で続々開催。一部会場では限定ランチバッグや1,000円以上購入でのオリジナルポストカード特典があった。",
+      "EVA STORE LIMITED는 아오모리 고쇼가와라에 이어 오카자키 서비스 에어리어·나고야·하마마츠·요코하마·도야마·에비나·사가·기후에서 순차 개최됐으며 일부 회장에서는 한정 런치백과 1,000엔 이상 구매 시 오리지널 엽서 특전이 있었다.",
+      "Tras Goshogawara en Aomori, EVA Store Limited abrió sucesivamente en el área de servicio de Okazaki, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga y Gifu, con bolsas de almuerzo limitadas en algunas sedes y postales originales por compras de 1.000 yenes o más.",
+      "Après Goshogawara à Aomori, EVA Store Limited a ouvert successivement à l'aire d'Okazaki, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga et Gifu, avec des sacs-repas limités dans certaines villes et des cartes postales dès 1 000 yens d'achat."
+    ],
+    "p1": [
+      "會場期間：2020 年 12 月 25 日至 2021 年 5 月 31 日（各會場不同）",
+      "會場期間：2020 年 12 月 25 日至 2021 年 5 月 31 日（各會場不同）",
+      "会场期间：2020 年 12 月 25 日至 2021 年 5 月 31 日（各会场不同）",
+      "Venue periods: 25 Dec 2020 to 31 May 2021, varying by venue",
+      "会場期間：2020年12月25日～2021年5月31日（会場ごとに異なる）",
+      "회장 기간: 2020년 12월 25일~2021년 5월 31일(회장별 상이)",
+      "Periodos: 25 dic 2020 a 31 may 2021, según la sede",
+      "Périodes : 25 déc. 2020 au 31 mai 2021 selon le lieu"
+    ],
+    "p2": [
+      "特典：7 個會場消費滿 1,000 日圓送明信片（全 2 種隨機）",
+      "特典：7 個會場消費滿 1,000 日圓送明信片（全 2 種隨機）",
+      "特典：7 个会场消费满 1,000 日圆送明信片（全 2 种随机）",
+      "Bonus: postcard (1 of 2 designs at random) for ¥1,000+ at seven venues",
+      "特典：7会場で1,000円以上購入でポストカード（全2種ランダム）",
+      "특전: 7개 회장에서 1,000엔 이상 구매 시 엽서(전 2종 랜덤)",
+      "Obsequio: postal (1 de 2 al azar) por 1.000 yenes o más en siete sedes",
+      "Bonus : carte postale (1 sur 2 au hasard) dès 1 000 yens dans sept lieux"
+    ],
+    "gal1": [
+      "EVA STORE LIMITED @岡崎 SA 會場標誌",
+      "EVA STORE LIMITED @岡崎 SA 會場標誌",
+      "EVA STORE LIMITED @冈崎 SA 会场标志",
+      "EVA Store Limited @Okazaki SA venue logo",
+      "EVASTORE LIMITED@岡崎SA 会場ロゴ",
+      "EVA STORE LIMITED @오카자키 SA 회장 로고",
+      "Logotipo de EVA Store Limited @Okazaki SA",
+      "Logo EVA Store Limited @Okazaki SA"
+    ],
+    "gal2": [
+      "EVA STORE LIMITED @名古屋 會場標誌",
+      "EVA STORE LIMITED @名古屋 會場標誌",
+      "EVA STORE LIMITED @名古屋 会场标志",
+      "EVA Store Limited @Nagoya venue logo",
+      "EVASTORE LIMITED@ナゴヤ 会場ロゴ",
+      "EVA STORE LIMITED @나고야 회장 로고",
+      "Logotipo de EVA Store Limited @Nagoya",
+      "Logo EVA Store Limited @Nagoya"
+    ],
+    "gal3": [
+      "EVA STORE LIMITED @濱松 會場標誌",
+      "EVA STORE LIMITED @濱松 會場標誌",
+      "EVA STORE LIMITED @滨松 会场标志",
+      "EVA Store Limited @Hamamatsu venue logo",
+      "EVASTORE LIMITED@ハママツ 会場ロゴ",
+      "EVA STORE LIMITED @하마마츠 회장 로고",
+      "Logotipo de EVA Store Limited @Hamamatsu",
+      "Logo EVA Store Limited @Hamamatsu"
+    ],
+    "gal4": [
+      "濱松限定色 RADIO EVA NERV 午餐袋（白色）",
+      "濱松限定色 RADIO EVA NERV 午餐袋（白色）",
+      "滨松限定色 RADIO EVA NERV 午餐袋（白色）",
+      "Hamamatsu-limited colour RADIO EVA NERV lunch bag (white)",
+      "浜松限定カラーRADIO EVA NERVランチバッグ（白）",
+      "하마마츠 한정 색상 RADIO EVA NERV 런치백(흰색)",
+      "Bolsa de almuerzo RADIO EVA NERV color limitado Hamamatsu (blanca)",
+      "Sac-repas RADIO EVA NERV couleur limitée Hamamatsu (blanc)"
+    ],
+    "gal5": [
+      "EVA STORE LIMITED @橫濱 會場標誌",
+      "EVA STORE LIMITED @橫濱 會場標誌",
+      "EVA STORE LIMITED @横滨 会场标志",
+      "EVA Store Limited @Yokohama venue logo",
+      "EVASTORE LIMITED@ヨコハマ 会場ロゴ",
+      "EVA STORE LIMITED @요코하마 회장 로고",
+      "Logotipo de EVA Store Limited @Yokohama",
+      "Logo EVA Store Limited @Yokohama"
+    ],
+    "gal6": [
+      "Marui 會場限定色 RADIO EVA NERV 午餐袋（黑色）",
+      "Marui 會場限定色 RADIO EVA NERV 午餐袋（黑色）",
+      "Marui 会场限定色 RADIO EVA NERV 午餐袋（黑色）",
+      "Marui-venue limited colour RADIO EVA NERV lunch bag (black)",
+      "マルイ開催店舗限定カラーRADIO EVA NERVランチバッグ（黒）",
+      "마루이 회장 한정 색상 RADIO EVA NERV 런치백(검은색)",
+      "Bolsa de almuerzo RADIO EVA NERV color limitado Marui (negra)",
+      "Sac-repas RADIO EVA NERV couleur limitée Marui (noir)"
+    ],
+    "gal7": [
+      "EVA STORE LIMITED @富山 會場標誌",
+      "EVA STORE LIMITED @富山 會場標誌",
+      "EVA STORE LIMITED @富山 会场标志",
+      "EVA Store Limited @Toyama venue logo",
+      "EVASTORE LIMITED@トヤマ 会場ロゴ",
+      "EVA STORE LIMITED @도야마 회장 로고",
+      "Logotipo de EVA Store Limited @Toyama",
+      "Logo EVA Store Limited @Toyama"
+    ],
+    "gal8": [
+      "富山大和限定色 RADIO EVA NERV 午餐袋（黃色）",
+      "富山大和限定色 RADIO EVA NERV 午餐袋（黃色）",
+      "富山大和限定色 RADIO EVA NERV 午餐袋（黄色）",
+      "Toyama Daiwa-limited colour RADIO EVA NERV lunch bag (yellow)",
+      "富山大和限定カラーRADIO EVA NERVランチバッグ（黄）",
+      "도야마 다이와 한정 색상 RADIO EVA NERV 런치백(노란색)",
+      "Bolsa de almuerzo RADIO EVA NERV color limitado Toyama Daiwa (amarilla)",
+      "Sac-repas RADIO EVA NERV couleur limitée Toyama Daiwa (jaune)"
+    ],
+    "gal9": [
+      "EVA STORE LIMITED @海老名 會場標誌",
+      "EVA STORE LIMITED @海老名 會場標誌",
+      "EVA STORE LIMITED @海老名 会场标志",
+      "EVA Store Limited @Ebina venue logo",
+      "EVASTORE LIMITED@エビナ 会場ロゴ",
+      "EVA STORE LIMITED @에비나 회장 로고",
+      "Logotipo de EVA Store Limited @Ebina",
+      "Logo EVA Store Limited @Ebina"
+    ],
+    "gal10": [
+      "EVA STORE LIMITED @佐賀 會場標誌",
+      "EVA STORE LIMITED @佐賀 會場標誌",
+      "EVA STORE LIMITED @佐贺 会场标志",
+      "EVA Store Limited @Morlage Saga venue logo",
+      "EVASTORE LIMITED@モラージュ佐賀 会場ロゴ",
+      "EVA STORE LIMITED @모라주 사가 회장 로고",
+      "Logotipo de EVA Store Limited @Morlage Saga",
+      "Logo EVA Store Limited @Morlage Saga"
+    ],
+    "gal11": [
+      "EVA STORE LIMITED @岐阜 會場標誌",
+      "EVA STORE LIMITED @岐阜 會場標誌",
+      "EVA STORE LIMITED @岐阜 会场标志",
+      "EVA Store Limited @Morera Gifu venue logo",
+      "EVASTORE LIMITED@モレラ岐阜 会場ロゴ",
+      "EVA STORE LIMITED @모레라 기후 회장 로고",
+      "Logotipo de EVA Store Limited @Morera Gifu",
+      "Logo EVA Store Limited @Morera Gifu"
+    ],
+    "gal12": [
+      "名古屋特典明信片A 款（麗與明日香）正反面",
+      "名古屋特典明信片A 款（麗與明日香）正反面",
+      "名古屋特典明信片A 款（丽与明日香）正反面",
+      "Nagoya bonus postcard A (Rei and Asuka), front and back",
+      "ナゴヤ特典ポストカードA（レイとアスカ）表裏",
+      "나고야 특전 엽서 A(레이와 아스카) 앞뒷면",
+      "Postal obsequio de Nagoya A (Rei y Asuka), anverso y reverso",
+      "Carte postale bonus Nagoya A (Rei et Asuka), recto verso"
+    ],
+    "gal13": [
+      "名古屋特典明信片B 款（初號機）正反面",
+      "名古屋特典明信片B 款（初號機）正反面",
+      "名古屋特典明信片B 款（初号机）正反面",
+      "Nagoya bonus postcard B (Unit-01), front and back",
+      "ナゴヤ特典ポストカードB（初号機）表裏",
+      "나고야 특전 엽서 B(초호기) 앞뒷면",
+      "Postal obsequio de Nagoya B (Unidad-01), anverso y reverso",
+      "Carte postale bonus Nagoya B (Unité-01), recto verso"
+    ],
+    "gal14": [
+      "濱松特典明信片A 款（麗與明日香）正反面",
+      "濱松特典明信片A 款（麗與明日香）正反面",
+      "滨松特典明信片A 款（丽与明日香）正反面",
+      "Hamamatsu bonus postcard A (Rei and Asuka), front and back",
+      "ハママツ特典ポストカードA（レイとアスカ）表裏",
+      "하마마츠 특전 엽서 A(레이와 아스카) 앞뒷면",
+      "Postal obsequio de Hamamatsu A (Rei y Asuka), anverso y reverso",
+      "Carte postale bonus Hamamatsu A (Rei et Asuka), recto verso"
+    ],
+    "gal15": [
+      "濱松特典明信片B 款（初號機）正反面",
+      "濱松特典明信片B 款（初號機）正反面",
+      "滨松特典明信片B 款（初号机）正反面",
+      "Hamamatsu bonus postcard B (Unit-01), front and back",
+      "ハママツ特典ポストカードB（初号機）表裏",
+      "하마마츠 특전 엽서 B(초호기) 앞뒷면",
+      "Postal obsequio de Hamamatsu B (Unidad-01), anverso y reverso",
+      "Carte postale bonus Hamamatsu B (Unité-01), recto verso"
+    ],
+    "gal16": [
+      "橫濱特典明信片A 款（麗與明日香）正反面",
+      "橫濱特典明信片A 款（麗與明日香）正反面",
+      "横滨特典明信片A 款（丽与明日香）正反面",
+      "Yokohama bonus postcard A (Rei and Asuka), front and back",
+      "ヨコハマ特典ポストカードA（レイとアスカ）表裏",
+      "요코하마 특전 엽서 A(레이와 아스카) 앞뒷면",
+      "Postal obsequio de Yokohama A (Rei y Asuka), anverso y reverso",
+      "Carte postale bonus Yokohama A (Rei et Asuka), recto verso"
+    ],
+    "gal17": [
+      "橫濱特典明信片B 款（初號機）正反面",
+      "橫濱特典明信片B 款（初號機）正反面",
+      "横滨特典明信片B 款（初号机）正反面",
+      "Yokohama bonus postcard B (Unit-01), front and back",
+      "ヨコハマ特典ポストカードB（初号機）表裏",
+      "요코하마 특전 엽서 B(초호기) 앞뒷면",
+      "Postal obsequio de Yokohama B (Unidad-01), anverso y reverso",
+      "Carte postale bonus Yokohama B (Unité-01), recto verso"
+    ],
+    "gal18": [
+      "富山特典明信片A 款（麗與明日香）正反面",
+      "富山特典明信片A 款（麗與明日香）正反面",
+      "富山特典明信片A 款（丽与明日香）正反面",
+      "Toyama bonus postcard A (Rei and Asuka), front and back",
+      "トヤマ特典ポストカードA（レイとアスカ）表裏",
+      "도야마 특전 엽서 A(레이와 아스카) 앞뒷면",
+      "Postal obsequio de Toyama A (Rei y Asuka), anverso y reverso",
+      "Carte postale bonus Toyama A (Rei et Asuka), recto verso"
+    ],
+    "gal19": [
+      "富山特典明信片B 款（初號機）正反面",
+      "富山特典明信片B 款（初號機）正反面",
+      "富山特典明信片B 款（初号机）正反面",
+      "Toyama bonus postcard B (Unit-01), front and back",
+      "トヤマ特典ポストカードB（初号機）表裏",
+      "도야마 특전 엽서 B(초호기) 앞뒷면",
+      "Postal obsequio de Toyama B (Unidad-01), anverso y reverso",
+      "Carte postale bonus Toyama B (Unité-01), recto verso"
+    ],
+    "gal20": [
+      "海老名特典明信片A 款（麗與明日香）正反面",
+      "海老名特典明信片A 款（麗與明日香）正反面",
+      "海老名特典明信片A 款（丽与明日香）正反面",
+      "Ebina bonus postcard A (Rei and Asuka), front and back",
+      "エビナ特典ポストカードA（レイとアスカ）表裏",
+      "에비나 특전 엽서 A(레이와 아스카) 앞뒷면",
+      "Postal obsequio de Ebina A (Rei y Asuka), anverso y reverso",
+      "Carte postale bonus Ebina A (Rei et Asuka), recto verso"
+    ],
+    "gal21": [
+      "海老名特典明信片B 款（初號機）正反面",
+      "海老名特典明信片B 款（初號機）正反面",
+      "海老名特典明信片B 款（初号机）正反面",
+      "Ebina bonus postcard B (Unit-01), front and back",
+      "エビナ特典ポストカードB（初号機）表裏",
+      "에비나 특전 엽서 B(초호기) 앞뒷면",
+      "Postal obsequio de Ebina B (Unidad-01), anverso y reverso",
+      "Carte postale bonus Ebina B (Unité-01), recto verso"
+    ],
+    "gal22": [
+      "佐賀特典明信片A 款（麗與明日香）正反面",
+      "佐賀特典明信片A 款（麗與明日香）正反面",
+      "佐贺特典明信片A 款（丽与明日香）正反面",
+      "Morlage Saga bonus postcard A (Rei and Asuka), front and back",
+      "モラージュ佐賀特典ポストカードA（レイとアスカ）表裏",
+      "모라주 사가 특전 엽서 A(레이와 아스카) 앞뒷면",
+      "Postal obsequio de Morlage Saga A (Rei y Asuka), anverso y reverso",
+      "Carte postale bonus Morlage Saga A (Rei et Asuka), recto verso"
+    ],
+    "gal23": [
+      "佐賀特典明信片B 款（初號機）正反面",
+      "佐賀特典明信片B 款（初號機）正反面",
+      "佐贺特典明信片B 款（初号机）正反面",
+      "Morlage Saga bonus postcard B (Unit-01), front and back",
+      "モラージュ佐賀特典ポストカードB（初号機）表裏",
+      "모라주 사가 특전 엽서 B(초호기) 앞뒷면",
+      "Postal obsequio de Morlage Saga B (Unidad-01), anverso y reverso",
+      "Carte postale bonus Morlage Saga B (Unité-01), recto verso"
+    ],
+    "gal24": [
+      "岐阜特典明信片A 款（麗與明日香）正反面",
+      "岐阜特典明信片A 款（麗與明日香）正反面",
+      "岐阜特典明信片A 款（丽与明日香）正反面",
+      "Morera Gifu bonus postcard A (Rei and Asuka), front and back",
+      "モレラ岐阜特典ポストカードA（レイとアスカ）表裏",
+      "모레라 기후 특전 엽서 A(레이와 아스카) 앞뒷면",
+      "Postal obsequio de Morera Gifu A (Rei y Asuka), anverso y reverso",
+      "Carte postale bonus Morera Gifu A (Rei et Asuka), recto verso"
+    ],
+    "gal25": [
+      "岐阜特典明信片B 款（初號機）正反面",
+      "岐阜特典明信片B 款（初號機）正反面",
+      "岐阜特典明信片B 款（初号机）正反面",
+      "Morera Gifu bonus postcard B (Unit-01), front and back",
+      "モレラ岐阜特典ポストカードB（初号機）表裏",
+      "모레라 기후 특전 엽서 B(초호기) 앞뒷면",
+      "Postal obsequio de Morera Gifu B (Unidad-01), anverso y reverso",
+      "Carte postale bonus Morera Gifu B (Unité-01), recto verso"
+    ],
+    "alt": [
+      "EVA STORE LIMITED 陸續舉行主視覺，麗與明日香及八個會場名",
+      "EVA STORE LIMITED 陸續舉行主視覺，麗與明日香及八個會場名",
+      "EVA STORE LIMITED 陆续举行主视觉，丽与明日香及八个会场名",
+      "EVA Store Limited successive-openings key visual with Rei, Asuka and eight venue names",
+      "EVASTORE LIMITED続々開催メインビジュアル、レイとアスカと8会場名",
+      "EVA STORE LIMITED 순차 개최 메인 비주얼, 레이와 아스카와 8개 회장명",
+      "Imagen principal de aperturas sucesivas con Rei, Asuka y ocho sedes",
+      "Visuel des ouvertures successives avec Rei, Asuka et huit lieux"
+    ]
+  },
+  "related": [
+    "collab:t303"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA STORE LIMITED 繼五所川原後，於岡崎服務區、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行，部分會場有限定商品及特典。</p><h4>詳情</h4><p>岡崎 SA 2020 年 12 月 25 日至 2021 年 5 月 31 日，其餘 2021 年 1 至 2 月間舉行；多個會場消費滿 1,000 日圓含稅送原創明信片。</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED 繼五所川原後，喺岡崎服務區、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行，部分會場有限定商品同特典。</p><h4>詳情</h4><p>岡崎 SA 2020 年 12 月 25 日至 2021 年 5 月 31 日，其餘 2021 年 1 至 2 月間舉行；多個會場消費滿 1,000 日圓含稅送原創明信片。</p>",
-   "<h4>概要</h4><p>EVA STORE LIMITED 继五所川原后，于冈崎服务区、名古屋、滨松、横滨、富山、海老名、佐贺、岐阜陆续举行，部分会场有限定商品及特典。</p><h4>详情</h4><p>冈崎 SA 2020 年 12 月 25 日至 2021 年 5 月 31 日，其余 2021 年 1 至 2 月间举行；多个会场消费满 1,000 日圆含税送原创明信片。</p>",
-   "<h4>Overview</h4><p>After Goshogawara, Eva Store Limited continued at Okazaki Service Area, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga and Gifu, some venues with exclusive goods and bonuses.</p><h4>Details</h4><p>Okazaki SA 25 December 2020-31 May 2021, others January-February 2021; several venues gave original postcards for purchases of 1,000 yen or more including tax.</p>",
-   "<h4>概要</h4><p>五所川原に続きEVASTORE LIMITEDが岡崎SA・名古屋・浜松・横浜・富山・海老名・佐賀・岐阜で続々開催され、会場限定商品や特典も用意された。</p><h4>詳細</h4><p>岡崎SAは2020年12月25日～2021年5月31日、その他は2021年1月～2月に開催され、複数会場で1,000円税込以上購入にオリジナルポストカードが贈られた。</p>",
-   "<h4>개요</h4><p>고쇼가와라에 이어 EVASTORE LIMITED가 오카자키 SA·나고야·하마마츠·요코하마·도야마·에비나·사가·기후에서 순차 열렸고 회장 한정 상품과 특전도 마련됐다.</p><h4>상세</h4><p>오카자키 SA는 2020년 12월 25일~2021년 5월 31일, 나머지는 2021년 1~2월에 열렸고 여러 회장에서 1,000엔 세금 포함 이상 구매 시 오리지널 엽서가 증정됐다.</p>",
-   "<h4>Resumen</h4><p>Tras Goshogawara, Eva Store Limited siguió en Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga y Gifu, algunos con productos y extras exclusivos.</p><h4>Detalles</h4><p>Okazaki SA 25 diciembre 2020-31 mayo 2021, otros enero-febrero 2021; varios recintos daban postales originales por compras de 1.000 yenes o más con impuestos.</p>",
-   "<h4>Aperçu</h4><p>Après Goshogawara, Eva Store Limited a continué à Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga et Gifu, certains lieux avec produits et bonus exclusifs.</p><h4>Détails</h4><p>Okazaki SA 25 décembre 2020-31 mai 2021, autres janvier-février 2021 ; plusieurs lieux offraient des cartes postales originales dès 1 000 yens taxes comprises.</p>"
+  "images": [
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-adaedbc5b34e2c113d7913a67c1bf532.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aca1fc37980377de0cffee4ead442658.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-26cb7974fcd493039590bb3b13ed1f7d.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-abdf9653bde6d57df6df87b25b551101.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-681d6911442b2171d6028f4b947b4a5b.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4eb2666a7a87b87c31535eca434d7ef9.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0ea0114dacf3b02248054825934a56ea.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4be794d1c148fe7ca680f854e65ea3d4.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f1e45c072559adf46e439c29dfac64e2.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-881cc83e692fb03880dffa69a0f4811c.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4df63ba45624935752c0fea498fefc68.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9123d21104ffe298287d4f0774e697d0.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8ef993dbc9932e3a5ae3a5f57388ce55.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2591a5b378ef157271d18afa68c2bc2b.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-becc9686c582c5843426f0094ebc5e41.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f729fbee0fc6dfd56a558b29198c97f4.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2eaa8ec5c8467ca5965ba015b3407b82.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f1f657a1cb10698324daa1fd73075fad.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5b10df4186501667fb79b04a687bc11e.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-51981f648df75f04f3111e05606db1bf.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bd64369b656c222b86cc895ec044b767.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-42bfcdefa44c2691f0b0005c4ca19e91.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-90c6af8a7d3cd429778bf068bbb2bdc7.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-615784c7241230f13b34a7faaad08798.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e3363309bfb289d8b9402f5874b023c7.webp",
+      "altKey": "gal25"
+    }
   ],
-  "d": [
-   "EVA STORE LIMITED 繼五所川原後，於岡崎服務區、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行，部分會場有限定商品及特典。",
-   "EVA STORE LIMITED 繼五所川原後，喺岡崎服務區、名古屋、濱松、橫濱、富山、海老名、佐賀、岐阜陸續舉行，部分會場有限定商品同特典。",
-   "EVA STORE LIMITED 继五所川原后，于冈崎服务区、名古屋、滨松、横滨、富山、海老名、佐贺、岐阜陆续举行，部分会场有限定商品及特典。",
-   "After Goshogawara, Eva Store Limited continued at Okazaki Service Area, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga and Gifu, some venues with exclusive goods and bonuses.",
-   "五所川原に続きEVASTORE LIMITEDが岡崎SA・名古屋・浜松・横浜・富山・海老名・佐賀・岐阜で続々開催され、会場限定商品や特典も用意された。",
-   "고쇼가와라에 이어 EVASTORE LIMITED가 오카자키 SA·나고야·하마마츠·요코하마·도야마·에비나·사가·기후에서 순차 열렸고 회장 한정 상품과 특전도 마련됐다.",
-   "Tras Goshogawara, Eva Store Limited siguió en Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga y Gifu, algunos con productos y extras exclusivos.",
-   "Après Goshogawara, Eva Store Limited a continué à Okazaki SA, Nagoya, Hamamatsu, Yokohama, Toyama, Ebina, Saga et Gifu, certains lieux avec produits et bonus exclusifs."
-  ],
-  "p1": [
-   "日期／期間：2020-12-21",
-   "日期／期間：2020-12-21",
-   "日期／期间：2020-12-21",
-   "Date / Period: 2020-12-21",
-   "日付・期間：2020-12-21",
-   "날짜·기간：2020-12-21",
-   "Fecha / periodo: 2020-12-21",
-   "Date / période: 2020-12-21"
-  ]
- }
+  "coverage": {
+    "sourceImages": 26,
+    "detailsChecked": true,
+    "imagesOmitted": "Raw HTML img list verified 2026-12-25: header + 8 venue logos + 3 lunch-bag colours (Marui bag image repeated for Ebina, counted once) + 14 venue postcard images (7 venues x A/B) = 26 distinct; og variant of header and ranking/related thumbnails excluded."
+  },
+  "updatedAt": "2026-12-25"
 }

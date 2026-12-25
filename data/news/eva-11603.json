@@ -1,83 +1,152 @@
 {
- "id": "eva-11603",
- "publishedAt": "2020-12-11",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/11603",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-12-11"
-  }
- ],
- "category": "food",
- "regions": [
-  "jp"
- ],
- "search": "12 月 19 日起福音戰士×Pasela 聯動舉行 Evangelion x Pasela Collaboration from 19 December 12月19日（土）より、エヴァンゲリオンｘパセラコラボ開催！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/11603",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 12 月 11 日",
-   "2020 年 12 月 11 日",
-   "2020 年 12 月 11 日",
-   "11 Dec 2020",
-   "2020年12月11日",
-   "2020년 12월 11일",
-   "11 dic 2020",
-   "11 déc. 2020"
+  "id": "eva-11603",
+  "publishedAt": "2020-12-11",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-12-19",
+    "end": "2021-01-22"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/11603",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-12-11"
+    }
   ],
-  "t": [
-   "12 月 19 日起福音戰士×Pasela 聯動舉行",
-   "12 月 19 日起福音戰士×Pasela 聯動舉行",
-   "12 月 19 日起福音战士×Pasela 联动举行",
-   "Evangelion x Pasela Collaboration from 19 December",
-   "12月19日よりエヴァンゲリオン×パセラコラボ開催",
-   "12월 19일부터 에반게리온×파세라 콜라보 개최",
-   "Colaboración Evangelion x Pasela desde el 19 de diciembre",
-   "Collaboration Evangelion x Pasela dès le 19 décembre"
+  "category": "food",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "配合《新·福音戰士劇場版》上映，Pasela Resorts 關東 5 店 12 月 19 日至 1 月 22 日舉行福音戰士聯動，於包廂享用聯動餐單。",
-   "配合《新·福音戰士劇場版》上映，Pasela Resorts 關東 5 店 12 月 19 日至 1 月 22 日舉行福音戰士聯動，喺包廂享用聯動餐單。",
-   "配合《新·福音战士剧场版》上映，Pasela Resorts 关东 5 店 12 月 19 日至 1 月 22 日举行福音战士联动，于包厢享用联动菜单。",
-   "For Shin Evangelion, five Pasela Resorts Kanto stores held an Evangelion collaboration 19 December to 22 January, serving collaboration menus in private rooms.",
-   "『シン・エヴァンゲリオン劇場版』公開記念でパセラリゾーツ関東5店舗が12月19日～1月22日にエヴァンゲリオン コラボを開催し、個室でコラボメニューを提供した。",
-   "『신 에반게리온 극장판』 개봉 기념으로 파세라 리조트 간토 5개 점포가 12월 19일~1월 22일 에반게리온 콜라보를 열어 개인실에서 콜라보 메뉴를 제공했다.",
-   "Por Shin Evangelion, cinco locales Pasela Resorts de Kanto celebraron una colaboración Evangelion del 19 de diciembre al 22 de enero, con menús en salas privadas.",
-   "Pour Shin Evangelion, cinq Pasela Resorts du Kanto ont organisé une collaboration Evangelion du 19 décembre au 22 janvier, menus en salons privés."
+  "search": "パセラリゾーツ Pasela Resorts エヴァプチハニトー ハニトン コースター アクリルキーホルダー L.C.L.スープ ペンペン・パンナコッタ 新宿本店 秋葉原電気街店 横浜関内店 池袋西口店 赤坂店 |cat.news",
+  "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c8ec68894a1f1cd6226d483371721ac9.webp",
+  "link": "https://www.eva-info.jp/11603",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 12 月 11 日",
+      "2020 年 12 月 11 日",
+      "2020 年 12 月 11 日",
+      "11 Dec 2020",
+      "2020年12月11日",
+      "2020년 12월 11일",
+      "11 dic 2020",
+      "11 déc. 2020"
+    ],
+    "t": [
+      "12 月 19 日起福音戰士×Pasela 聯動舉行",
+      "12 月 19 日起福音戰士×Pasela 聯動舉行",
+      "12 月 19 日起福音战士×Pasela 联动举行",
+      "Evangelion x Pasela Collaboration from 19 December",
+      "12月19日よりエヴァンゲリオン×パセラコラボ開催",
+      "12월 19일부터 에반게리온×파세라 콜라보 개최",
+      "Colaboración Evangelion x Pasela desde el 19 de diciembre",
+      "Collaboration Evangelion x Pasela dès le 19 décembre"
+    ],
+    "short": [
+      "配合《新·福音戰士劇場版》上映，Pasela Resorts 關東 5 店 12 月 19 日至 1 月 22 日舉行福音戰士聯動，於包廂享用聯動餐單。",
+      "配合《新·福音戰士劇場版》上映，Pasela Resorts 關東 5 店 12 月 19 日至 1 月 22 日舉行福音戰士聯動，於包廂享用聯動餐單。",
+      "配合《新·福音战士剧场版》上映，Pasela Resorts 关东 5 店 12 月 19 日至 1 月 22 日举行福音战士联动，于包厢享用联动餐单。",
+      "For Shin Evangelion, five Pasela Resorts Kanto stores held an Evangelion collaboration 19 December to 22 January, serving collaboration menus in private rooms.",
+      "『シン・エヴァンゲリオン劇場版』公開記念でパセラリゾーツ関東5店舗が12月19日～1月22日にエヴァンゲリオン コラボを開催し、個室でコラボメニューを提供した。",
+      "『신 에반게리온 극장판』 개봉 기념으로 파세라 리조트 간토 5개 점포가 12월 19일~1월 22일 에반게리온 콜라보를 열어 개인실에서 콜라보 메뉴를 제공했다.",
+      "Por Shin Evangelion, cinco locales Pasela Resorts de Kanto celebraron una colaboración Evangelion del 19 de diciembre al 22 de enero, con menús en salas privadas.",
+      "Pour Shin Evangelion, cinq Pasela Resorts du Kanto ont organisé une collaboration Evangelion du 19 décembre au 22 janvier, menus en salons privés."
+    ],
+    "full": [
+      "<h4>概要</h4><p>為紀念《新·福音戰士劇場版》上映，Pasela Resorts 關東5店於2020年12月19日（星期六）至2021年1月22日（星期五）舉行 EVANGELION×PASELA RESORTS 聯動，於包廂享用聯動餐單。5店為新宿本店、秋葉原電氣街店、橫濱關內店、池袋西口店、赤坂店。</p><h4>詳情</h4><p>餐飲（圖示價格未稅／含稅）：五店共通食品（迷你蜜糖吐司除外）—「満たせ！L.C.L.スープ」750／825日圓（薯蓉、清湯、最中餅）；「逃げちゃダ麺だ」柚子鹽拉麵1,100／1,210日圓（鹽拉麵、水菜、雞胸肉、蝦、海苔、柚子皮，另附海苔）；「A.T.フィールドを突破して、生ハムリゾットを殲滅せよ！」1,100／1,210日圓（生火腿、番茄忌廉意大利飯、羅勒番茄醬、米紙、最中餅）；「ペンペン・パンナコッタ」650／715日圓（奶凍、黑芝麻醬、雲呢拿雪糕、最中餅、忌廉）。各店限定迷你 EVA 蜂蜜吐司830／913日圓：新宿本店初號機、秋葉原電氣街店Mark.06、橫濱關內店8號機、池袋西口店零號機、赤坂店2號機；點迷你吐司附 EVA 蜂蜜吐司徽章1個（4種隨機）。飲品五店共通，每款700／770日圓軟飲：碇真嗣、綾波麗（暫稱）、式波・明日香・蘭格雷、真希波・真理・伊拉絲多莉亞斯、渚薰。聯動餐單每點1品，贈原創杯墊1張（通常11種加隱藏4種共15種隨機）。原創亞加力匙扣4種，每個600／660日圓。</p><h4>相關資訊</h4><p>店址：新宿本店〒160-0021東京都新宿區歌舞伎町1-3-16新宿エーワンビル1F；秋葉原電氣街店〒101-0021東京都千代田區外神田1-13-2うすやビル1F；橫濱關內店〒231-0046神奈川縣橫濱市中區末廣町3-95 1F；池袋西口店〒171-0014東京都豐島區池袋2-40-1；赤坂店〒107-0052東京都港區赤坂3-13-3赤坂セントラルビル1F。各店設預約連結；原文另附 Pasela 新冠防疫措施連結。</p>",
+      "<h4>概要</h4><p>為紀念《新·福音戰士劇場版》上映，Pasela Resorts 關東5店於2020年12月19日（星期六）至2021年1月22日（星期五）舉行 EVANGELION×PASELA RESORTS 聯動，於包廂享用聯動餐單。5店為新宿本店、秋葉原電氣街店、橫濱關內店、池袋西口店、赤坂店。</p><h4>詳情</h4><p>餐飲（圖示價格未稅／含稅）：五店共通食品（迷你蜜糖吐司除外）—「満たせ！L.C.L.スープ」750／825日圓（薯蓉、清湯、最中餅）；「逃げちゃダ麺だ」柚子鹽拉麵1,100／1,210日圓（鹽拉麵、水菜、雞胸肉、蝦、海苔、柚子皮，另附海苔）；「A.T.フィールドを突破して、生ハムリゾットを殲滅せよ！」1,100／1,210日圓（生火腿、番茄忌廉意大利飯、羅勒番茄醬、米紙、最中餅）；「ペンペン・パンナコッタ」650／715日圓（奶凍、黑芝麻醬、雲呢拿雪糕、最中餅、忌廉）。各店限定迷你 EVA 蜂蜜吐司830／913日圓：新宿本店初號機、秋葉原電氣街店Mark.06、橫濱關內店8號機、池袋西口店零號機、赤坂店2號機；點迷你吐司附 EVA 蜂蜜吐司徽章1個（4種隨機）。飲品五店共通，每款700／770日圓軟飲：碇真嗣、綾波麗（暫稱）、式波・明日香・蘭格雷、真希波・真理・伊拉絲多莉亞斯、渚薰。聯動餐單每點1品，贈原創杯墊1張（通常11種加隱藏4種共15種隨機）。原創亞加力匙扣4種，每個600／660日圓。</p><h4>相關資訊</h4><p>店址：新宿本店〒160-0021東京都新宿區歌舞伎町1-3-16新宿エーワンビル1F；秋葉原電氣街店〒101-0021東京都千代田區外神田1-13-2うすやビル1F；橫濱關內店〒231-0046神奈川縣橫濱市中區末廣町3-95 1F；池袋西口店〒171-0014東京都豐島區池袋2-40-1；赤坂店〒107-0052東京都港區赤坂3-13-3赤坂セントラルビル1F。各店設預約連結；原文另附 Pasela 新冠防疫措施連結。</p>",
+      "<h4>概要</h4><p>为纪念《新·福音战士剧场版》上映，Pasela Resorts 关东5店于2020年12月19日（星期六）至2021年1月22日（星期五）举行 EVANGELION×PASELA RESORTS 联动，于包厢享用联动餐单。5店为新宿本店、秋叶原电气街店、横滨关内店、池袋西口店、赤坂店。</p><h4>详情</h4><p>餐饮（图示价格未税／含税）：五店共通食品（迷你蜜糖吐司除外）—“満たせ！L.C.L.スープ”750／825日圆（薯蓉、清汤、最中饼）；“逃げちゃダ麺だ”柚子盐拉面1,100／1,210日圆（盐拉面、水菜、鸡胸肉、虾、海苔、柚子皮，另附海苔）；“A.T.フィールドを突破して、生ハムリゾットを歼灭せよ！”1,100／1,210日圆（生火腿、番茄忌廉意大利饭、罗勒番茄酱、米纸、最中饼）；“ペンペン・パンナコッタ”650／715日圆（奶冻、黑芝麻酱、云呢拿雪糕、最中饼、忌廉）。各店限定迷你 EVA 蜂蜜吐司830／913日圆：新宿本店初号机、秋叶原电气街店Mark.06、横滨关内店8号机、池袋西口店零号机、赤坂店2号机；点迷你吐司附 EVA 蜂蜜吐司徽章1个（4种随机）。饮品五店共通，每款700／770日圆软饮：碇真嗣、绫波丽（暂称）、式波・明日香・兰格雷、真希波・真理・伊拉丝多莉亚斯、渚薰。联动餐单每点1品，赠原创杯垫1张（通常11种加隐藏4种共15种随机）。原创亚加力匙扣4种，每个600／660日圆。</p><h4>相关信息</h4><p>店址：新宿本店〒160-0021东京都新宿区歌舞伎町1-3-16新宿エーワンビル1F；秋叶原电气街店〒101-0021东京都千代田区外神田1-13-2うすやビル1F；横滨关内店〒231-0046神奈川县横滨市中区末广町3-95 1F；池袋西口店〒171-0014东京都丰岛区池袋2-40-1；赤坂店〒107-0052东京都港区赤坂3-13-3赤坂セントラルビル1F。各店设预约连结；原文另附 Pasela 新冠防疫措施连结。</p>",
+      "<h4>Overview</h4><p>To mark the release of Shin Evangelion, five Pasela Resorts stores in Kanto held the Evangelion x Pasela Resorts collaboration from Saturday 19 December 2020 to Friday 22 January 2021, serving a collaboration menu in private rooms. The stores were Shinjuku main, Akihabara Electric Town, Yokohama Kannai, Ikebukuro West Exit and Akasaka.</p><h4>Details</h4><p>Food and drink (image prices before tax / tax included): common to all five stores except the petit honey toast — “Fill it! L.C.L. Soup” ¥750/825 (mashed potato, consommé, monaka); “Don't Run Away Noodles” yuzu salt ramen ¥1,100/1,210 (salt ramen, mizuna, chicken breast, shrimp, nori, yuzu peel, extra nori); “Break through the A.T. Field and annihilate the prosciutto risotto!” ¥1,100/1,210 (prosciutto, tomato cream risotto, basil tomato sauce, rice paper, monaka); “Pen Pen Panna Cotta” ¥650/715 (panna cotta, black sesame sauce, vanilla ice cream, monaka, whipped cream). Store-limited petit Eva honey toast ¥830/913: Shinjuku Unit-01, Akihabara Mark.06, Yokohama Kannai Unit-08, Ikebukuro Unit-00, Akasaka Unit-02; ordering it included one Eva Honeyton badge (random of four). Drinks common to all stores, soft drinks ¥700/770 each: Shinji Ikari, Rei Ayanami (tentative name), Asuka Shikinami Langley, Mari Makinami Illustrious and Kaworu Nagisa. Each collaboration menu item ordered earned one original coaster (random of 15: 11 normal plus 4 secret). Original acrylic keyholders, four designs, ¥600/660 each.</p><h4>Related</h4><p>Addresses: Shinjuku main, Shinjuku A-One Building 1F, 1-3-16 Kabukicho, Shinjuku, Tokyo 160-0021; Akihabara Electric Town, Usuya Building 1F, 1-13-2 Sotokanda, Chiyoda, Tokyo 101-0021; Yokohama Kannai, 1F, 3-95 Suehirocho, Naka, Yokohama, Kanagawa 231-0046; Ikebukuro West Exit, 2-40-1 Ikebukuro, Toshima, Tokyo 171-0014; Akasaka, Akasaka Central Building 1F, 3-13-3 Akasaka, Minato, Tokyo 107-0052. Each store had a reservation link; the source also linked Pasela's COVID-19 measures.</p>",
+      "<h4>概要</h4><p>『シン・エヴァンゲリオン劇場版』公開記念として、パセラリゾーツ関東5店舗で2020年12月19日（土）～2021年1月22日（金）にEVANGELION×PASELA RESORTSコラボを開催し、個室ルームでコラボメニューを提供した。店舗は新宿本店、秋葉原電気街店、横浜関内店、池袋西口店、赤坂店。</p><h4>詳細</h4><p>飲食（画像価格は税別／税込）：プチハニトーを除く5店舗共通フードは「満たせ！L.C.L.スープ」750／825円（マッシュポテト、コンソメスープ、モナカ）、「逃げちゃダ麺だ」柚子塩ラーメン1,100／1,210円（塩ラーメン、水菜、鶏むね肉、エビ、海苔、刻み柚子、追加海苔）、「A.T.フィールドを突破して、生ハムリゾットを殲滅せよ！」1,100／1,210円（生ハム、トマトクリームリゾット、バジルトマトソース、ライスペーパー、モナカ）、「ペンペン・パンナコッタ」650／715円（パンナコッタ、黒ごまソース、バニラアイス、モナカ、ホイップ）。店舗限定エヴァプチハニトー830／913円は新宿本店・初号機、秋葉原電気街店・Mark.06、横浜関内店・8号機、池袋西口店・零号機、赤坂店・2号機で、注文者にエヴァハニトン缶バッジ1個（4種ランダム）。ドリンクは5店舗共通ソフトドリンク各700／770円で碇シンジ、アヤナミレイ（仮称）、式波・アスカ・ラングレー、真希波・マリ・イラストリアス、渚カヲル。コラボメニュー1品ごとにオリジナルコースター1枚（ノーマル11種＋シークレット4種の15種ランダム）。オリジナルアクリルキーホルダー4種は各600／660円。</p><h4>関連情報</h4><p>住所：新宿本店〒160-0021東京都新宿区歌舞伎町1-3-16新宿エーワンビル1F、秋葉原電気街店〒101-0021東京都千代田区外神田1-13-2うすやビル1F、横浜関内店〒231-0046神奈川県横浜市中区末広町3-95 1F、池袋西口店〒171-0014東京都豊島区池袋2-40-1、赤坂店〒107-0052東京都港区赤坂3-13-3赤坂セントラルビル1F。各店舗に予約リンクがあり、原文にはパセラの新型コロナ対策リンクもあった。</p>",
+      "<h4>개요</h4><p>『신 에반게리온 극장판』 개봉 기념으로 파세라 리조트 간토 5개 점포가 2020년 12월 19일(토)~2021년 1월 22일(금) EVANGELION×PASELA RESORTS 콜라보를 열어 개인실에서 콜라보 메뉴를 제공했다. 점포는 신주쿠 본점, 아키하바라 전기거리점, 요코하마 간나이점, 이케부쿠로 서쪽 출구점, 아카사카점이다.</p><h4>상세</h4><p>음식·음료(이미지 가격 세전/세금 포함): 쁘띠 허니토스트를 제외한 5점포 공통 푸드는 ‘채워라! L.C.L. 수프’ 750/825엔(매시드포테이토, 콘소메 수프, 모나카), ‘도망치면 안 돼 면’ 유자 소금 라멘 1,100/1,210엔(소금 라멘, 미즈나, 닭가슴살, 새우, 김, 유자 껍질, 추가 김), ‘A.T. 필드를 돌파해 생햄 리소토를 섬멸하라!’ 1,100/1,210엔(생햄, 토마토 크림 리소토, 바질 토마토 소스, 라이스페이퍼, 모나카), ‘펜펜 판나코타’ 650/715엔(판나코타, 흑임자 소스, 바닐라 아이스크림, 모나카, 휘핑크림)이다. 점포 한정 에바 쁘띠 허니토스트 830/913엔은 신주쿠 초호기, 아키하바라 Mark.06, 요코하마 간나이 8호기, 이케부쿠로 영호기, 아카사카 2호기이며 주문 시 에바 허니톤 캔배지 1개(4종 무작위)를 줬다. 음료는 5점포 공통 소프트드링크 각 700/770엔으로 이카리 신지, 아야나미 레이(가칭), 시키나미 아스카 랑그레이, 마키나미 마리 일러스트리어스, 나기사 카오루다. 콜라보 메뉴 1품마다 오리지널 코스터 1장(일반 11종+시크릿 4종 15종 무작위)을 줬다. 오리지널 아크릴 키홀더 4종은 각 600/660엔이다.</p><h4>관련 정보</h4><p>주소: 신주쿠 본점 〒160-0021 도쿄도 신주쿠구 가부키초 1-3-16 신주쿠 A-One 빌딩 1F, 아키하바라 전기거리점 〒101-0021 도쿄도 지요다구 소토칸다 1-13-2 우스야 빌딩 1F, 요코하마 간나이점 〒231-0046 가나가와현 요코하마시 나카구 스에히로초 3-95 1F, 이케부쿠로 서쪽 출구점 〒171-0014 도쿄도 도시마구 이케부쿠로 2-40-1, 아카사카점 〒107-0052 도쿄도 미나토구 아카사카 3-13-3 아카사카 센트럴 빌딩 1F. 각 점포 예약 링크가 있었고 원문에는 파세라 코로나 대책 링크도 있었다.</p>",
+      "<h4>Resumen</h4><p>Para celebrar el estreno de Shin Evangelion, cinco tiendas Pasela Resorts de Kanto celebraron la colaboración Evangelion x Pasela Resorts del sábado 19 de diciembre de 2020 al viernes 22 de enero de 2021, con menú de colaboración en salas privadas. Tiendas: Shinjuku principal, Akihabara Electric Town, Yokohama Kannai, Ikebukuro salida oeste y Akasaka.</p><h4>Detalles</h4><p>Comida y bebida (precios de imagen sin/con impuestos): común a las cinco salvo la mini tostada de miel — «¡Llénala! Sopa L.C.L.» 750/825 yenes (puré de patata, consomé, monaka); «No huyas, fideos» ramen de sal y yuzu 1.100/1.210 yenes (ramen de sal, mizuna, pechuga de pollo, gambas, nori, piel de yuzu, nori extra); «¡Rompe el Campo A.T. y aniquila el risotto de jamón!» 1.100/1.210 yenes (jamón crudo, risotto de crema de tomate, salsa de tomate y albahaca, papel de arroz, monaka); «Panna cotta Pen Pen» 650/715 yenes (panna cotta, salsa de sésamo negro, helado de vainilla, monaka, nata). Mini tostada Eva de miel por tienda 830/913 yenes: Shinjuku Unidad-01, Akihabara Mark.06, Yokohama Kannai Unidad-08, Ikebukuro Unidad-00, Akasaka Unidad-02; al pedirla, una chapa Eva Honeyton (aleatoria de cuatro). Bebidas comunes, refrescos 700/770 yenes: Shinji Ikari, Rei Ayanami (nombre provisional), Asuka Shikinami Langley, Mari Makinami Illustrious y Kaworu Nagisa. Cada plato de colaboración daba un posavasos original (aleatorio de 15: 11 normales y 4 secretos). Llaveros acrílicos originales, cuatro diseños, 600/660 yenes.</p><h4>Relacionado</h4><p>Direcciones: Shinjuku principal, Shinjuku A-One Building 1F, 1-3-16 Kabukicho, Shinjuku, Tokio 160-0021; Akihabara Electric Town, Usuya Building 1F, 1-13-2 Sotokanda, Chiyoda, Tokio 101-0021; Yokohama Kannai, 1F, 3-95 Suehirocho, Naka, Yokohama, Kanagawa 231-0046; Ikebukuro salida oeste, 2-40-1 Ikebukuro, Toshima, Tokio 171-0014; Akasaka, Akasaka Central Building 1F, 3-13-3 Akasaka, Minato, Tokio 107-0052. Cada tienda tenía enlace de reserva; la fuente enlazaba también las medidas COVID-19 de Pasela.</p>",
+      "<h4>Aperçu</h4><p>Pour la sortie de Shin Evangelion, cinq magasins Pasela Resorts du Kanto ont tenu la collaboration Evangelion x Pasela Resorts du samedi 19 décembre 2020 au vendredi 22 janvier 2021, avec menu de collaboration en salles privées. Magasins : Shinjuku principal, Akihabara Electric Town, Yokohama Kannai, Ikebukuro sortie ouest et Akasaka.</p><h4>Détails</h4><p>Nourriture et boissons (prix image hors taxe / taxe incluse) : communs aux cinq sauf le petit honey toast — « Remplis-la ! Soupe L.C.L. » 750/825 yens (purée, consommé, monaka) ; « Ne fuis pas, nouilles » ramen au sel et yuzu 1 100/1 210 yens (ramen au sel, mizuna, blanc de poulet, crevettes, nori, zeste de yuzu, nori supplémentaire) ; « Perce le Champ A.T. et anéantis le risotto au jambon cru ! » 1 100/1 210 yens (jambon cru, risotto crème tomate, sauce tomate-basilic, papier de riz, monaka) ; « Panna cotta Pen Pen » 650/715 yens (panna cotta, sauce sésame noir, glace vanille, monaka, chantilly). Petit honey toast Eva par magasin 830/913 yens : Shinjuku Unité-01, Akihabara Mark.06, Yokohama Kannai Unité-08, Ikebukuro Unité-00, Akasaka Unité-02 ; commandé, il donnait un badge Eva Honeyton (aléatoire parmi quatre). Boissons communes, softs 700/770 yens : Shinji Ikari, Rei Ayanami (nom provisoire), Asuka Shikinami Langley, Mari Makinami Illustrious et Kaworu Nagisa. Chaque plat de collaboration donnait un dessous de verre original (aléatoire parmi 15 : 11 normaux et 4 secrets). Porte-clés acryliques originaux, quatre designs, 600/660 yens.</p><h4>Liens</h4><p>Adresses : Shinjuku principal, Shinjuku A-One Building 1F, 1-3-16 Kabukicho, Shinjuku, Tokyo 160-0021 ; Akihabara Electric Town, Usuya Building 1F, 1-13-2 Sotokanda, Chiyoda, Tokyo 101-0021 ; Yokohama Kannai, 1F, 3-95 Suehirocho, Naka, Yokohama, Kanagawa 231-0046 ; Ikebukuro sortie ouest, 2-40-1 Ikebukuro, Toshima, Tokyo 171-0014 ; Akasaka, Akasaka Central Building 1F, 3-13-3 Akasaka, Minato, Tokyo 107-0052. Chaque magasin avait un lien de réservation ; la source liait aussi les mesures COVID-19 de Pasela.</p>"
+    ],
+    "d": [
+      "配合《新·福音戰士劇場版》上映，Pasela Resorts 關東 5 店 12 月 19 日至 1 月 22 日舉行福音戰士聯動，於包廂享用聯動餐單。",
+      "配合《新·福音戰士劇場版》上映，Pasela Resorts 關東 5 店 12 月 19 日至 1 月 22 日舉行福音戰士聯動，於包廂享用聯動餐單。",
+      "配合《新·福音战士剧场版》上映，Pasela Resorts 关东 5 店 12 月 19 日至 1 月 22 日举行福音战士联动，于包厢享用联动餐单。",
+      "For Shin Evangelion, five Pasela Resorts Kanto stores held an Evangelion collaboration 19 December to 22 January, serving collaboration menus in private rooms.",
+      "『シン・エヴァンゲリオン劇場版』公開記念でパセラリゾーツ関東5店舗が12月19日～1月22日にエヴァンゲリオン コラボを開催し、個室でコラボメニューを提供した。",
+      "『신 에반게리온 극장판』 개봉 기념으로 파세라 리조트 간토 5개 점포가 12월 19일~1월 22일 에반게리온 콜라보를 열어 개인실에서 콜라보 메뉴를 제공했다.",
+      "Por Shin Evangelion, cinco locales Pasela Resorts de Kanto celebraron una colaboración Evangelion del 19 de diciembre al 22 de enero, con menús en salas privadas.",
+      "Pour Shin Evangelion, cinq Pasela Resorts du Kanto ont organisé une collaboration Evangelion du 19 décembre au 22 janvier, menus en salons privés."
+    ],
+    "p1": [
+      "期間：2020年12月19日至2021年1月22日，關東5店",
+      "期間：2020年12月19日至2021年1月22日，關東5店",
+      "期间：2020年12月19日至2021年1月22日，关东5店",
+      "Period: 19 Dec 2020–22 Jan 2021, five Kanto stores",
+      "期間：2020年12月19日～2021年1月22日、関東5店舗",
+      "기간: 2020년 12월 19일~2021년 1월 22일, 간토 5점포",
+      "Periodo: 19 dic 2020–22 ene 2021, cinco tiendas de Kanto",
+      "Période : 19 déc. 2020–22 janv. 2021, cinq magasins du Kanto"
+    ],
+    "gal1": [
+      "食品餐單圖，湯、拉麵、意大利飯、奶凍、迷你吐司與杯墊",
+      "食品餐單圖，湯、拉麵、意大利飯、奶凍、迷你吐司與杯墊",
+      "食品餐单图，汤、拉面、意大利饭、奶冻、迷你吐司与杯垫",
+      "Food menu image: soup, ramen, risotto, panna cotta, petit toast and coasters",
+      "フードメニュー画像、スープ・ラーメン・リゾット・パンナコッタ・プチハニトー・コースター",
+      "푸드 메뉴 이미지, 수프·라멘·리소토·판나코타·쁘띠 토스트·코스터",
+      "Menú de comida: sopa, ramen, risotto, panna cotta, mini tostada y posavasos",
+      "Menu nourriture : soupe, ramen, risotto, panna cotta, petit toast et dessous de verre"
+    ],
+    "gal2": [
+      "五店限定迷你蜂蜜吐司與徽章四款",
+      "五店限定迷你蜂蜜吐司與徽章四款",
+      "五店限定迷你蜂蜜吐司与徽章四款",
+      "Five store-limited petit honey toasts and four badges",
+      "5店舗限定プチハニトーと缶バッジ4種",
+      "5점포 한정 쁘띠 허니토스트와 캔배지 4종",
+      "Cinco mini tostadas de miel por tienda y cuatro chapas",
+      "Cinq petits honey toasts par magasin et quatre badges"
+    ],
+    "gal3": [
+      "飲品餐單圖，五位角色軟飲與匙扣",
+      "飲品餐單圖，五位角色軟飲與匙扣",
+      "饮品餐单图，五位角色软饮与匙扣",
+      "Drink menu image, five character soft drinks and keyholders",
+      "ドリンクメニュー画像、5キャラクターのソフトドリンクとキーホルダー",
+      "음료 메뉴 이미지, 캐릭터 5명 소프트드링크와 키홀더",
+      "Menú de bebidas, cinco refrescos de personajes y llaveros",
+      "Menu boissons, cinq softs de personnages et porte-clés"
+    ],
+    "gal4": [
+      "原創亞加力匙扣四款600日圓與聯動主視覺",
+      "原創亞加力匙扣四款600日圓與聯動主視覺",
+      "原创亚加力匙扣四款600日圆与联动主视觉",
+      "Four original acrylic keyholders at 600 yen and collaboration key visual",
+      "オリジナルアクリルキーホルダー4種600円とコラボ主視覚",
+      "오리지널 아크릴 키홀더 4종 600엔과 콜라보 메인 비주얼",
+      "Cuatro llaveros acrílicos originales a 600 yenes y visual",
+      "Quatre porte-clés acryliques originaux à 600 yens et visuel"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5ef249a6982716144ab6eda300128910.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bee2d531cc322c9900a30f95ad2551e1.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f6152fe9f920774f880d930c820c8093.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a09571f7e24a764b036b11991f045247.webp",
+      "altKey": "gal4"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>配合《新·福音戰士劇場版》上映，Pasela Resorts 關東 5 店 12 月 19 日至 1 月 22 日舉行福音戰士聯動，於包廂享用聯動餐單。</p><h4>詳情</h4><p>點餐特典杯墊 11 種加隱藏款 4 種；各店限定迷你 EVA 蜂蜜吐司分別為初號機、Mark.06、8 號機、零號機、2 號機，附徽章。</p>",
-   "<h4>概要</h4><p>配合《新·福音戰士劇場版》上映，Pasela Resorts 關東 5 店 12 月 19 日至 1 月 22 日舉行福音戰士聯動，喺包廂享用聯動餐單。</p><h4>詳情</h4><p>點餐特典杯墊 11 種加隱藏款 4 種；各店限定迷你 EVA 蜂蜜吐司分別係初號機、Mark.06、8 號機、零號機、2 號機，附徽章。</p>",
-   "<h4>概要</h4><p>配合《新·福音战士剧场版》上映，Pasela Resorts 关东 5 店 12 月 19 日至 1 月 22 日举行福音战士联动，于包厢享用联动菜单。</p><h4>详情</h4><p>点餐特典杯垫 11 种加隐藏款 4 种；各店限定迷你 EVA 蜂蜜吐司分别为初号机、Mark.06、8 号机、零号机、2 号机，附徽章。</p>",
-   "<h4>Overview</h4><p>For Shin Evangelion, five Pasela Resorts Kanto stores held an Evangelion collaboration 19 December to 22 January, serving collaboration menus in private rooms.</p><h4>Details</h4><p>Order bonuses were eleven coasters plus four secret designs; store-exclusive mini Eva honey toasts were Unit-01, Mark.06, Unit-08, Unit-00 and Unit-02, with badges.</p>",
-   "<h4>概要</h4><p>『シン・エヴァンゲリオン劇場版』公開記念でパセラリゾーツ関東5店舗が12月19日～1月22日にエヴァンゲリオン コラボを開催し、個室でコラボメニューを提供した。</p><h4>詳細</h4><p>オーダー特典はコースター11種＋シークレット4種で、店舗限定ミニエヴァハニトーは初号機・Mark.06・8号機・零号機・2号機、缶バッジ付きだった。</p>",
-   "<h4>개요</h4><p>『신 에반게리온 극장판』 개봉 기념으로 파세라 리조트 간토 5개 점포가 12월 19일~1월 22일 에반게리온 콜라보를 열어 개인실에서 콜라보 메뉴를 제공했다.</p><h4>상세</h4><p>주문 특전은 코스터 11종＋시크릿 4종이며 점포 한정 미니 에바 허니 토스트는 초호기·Mark.06·8호기·영호기·2호기로 캔 배지가 포함됐다.</p>",
-   "<h4>Resumen</h4><p>Por Shin Evangelion, cinco locales Pasela Resorts de Kanto celebraron una colaboración Evangelion del 19 de diciembre al 22 de enero, con menús en salas privadas.</p><h4>Detalles</h4><p>Los extras eran once posavasos más cuatro secretos; las mini tostadas de miel Eva exclusivas eran Unidad-01, Mark.06, Unidad-08, Unidad-00 y Unidad-02, con insignias.</p>",
-   "<h4>Aperçu</h4><p>Pour Shin Evangelion, cinq Pasela Resorts du Kanto ont organisé une collaboration Evangelion du 19 décembre au 22 janvier, menus en salons privés.</p><h4>Détails</h4><p>Les bonus étaient onze sous-verres plus quatre secrets ; les mini toasts au miel Eva exclusifs étaient Unité-01, Mark.06, Unité-08, Unité-00 et Unité-02, avec badges.</p>"
-  ],
-  "d": [
-   "配合《新·福音戰士劇場版》上映，Pasela Resorts 關東 5 店 12 月 19 日至 1 月 22 日舉行福音戰士聯動，於包廂享用聯動餐單。",
-   "配合《新·福音戰士劇場版》上映，Pasela Resorts 關東 5 店 12 月 19 日至 1 月 22 日舉行福音戰士聯動，喺包廂享用聯動餐單。",
-   "配合《新·福音战士剧场版》上映，Pasela Resorts 关东 5 店 12 月 19 日至 1 月 22 日举行福音战士联动，于包厢享用联动菜单。",
-   "For Shin Evangelion, five Pasela Resorts Kanto stores held an Evangelion collaboration 19 December to 22 January, serving collaboration menus in private rooms.",
-   "『シン・エヴァンゲリオン劇場版』公開記念でパセラリゾーツ関東5店舗が12月19日～1月22日にエヴァンゲリオン コラボを開催し、個室でコラボメニューを提供した。",
-   "『신 에반게리온 극장판』 개봉 기념으로 파세라 리조트 간토 5개 점포가 12월 19일~1월 22일 에반게리온 콜라보를 열어 개인실에서 콜라보 메뉴를 제공했다.",
-   "Por Shin Evangelion, cinco locales Pasela Resorts de Kanto celebraron una colaboración Evangelion del 19 de diciembre al 22 de enero, con menús en salas privadas.",
-   "Pour Shin Evangelion, cinq Pasela Resorts du Kanto ont organisé une collaboration Evangelion du 19 décembre au 22 janvier, menus en salons privés."
-  ],
-  "p1": [
-   "日期／期間：2020-12-11",
-   "日期／期間：2020-12-11",
-   "日期／期间：2020-12-11",
-   "Date / Period: 2020-12-11",
-   "日付・期間：2020-12-11",
-   "날짜·기간：2020-12-11",
-   "Fecha / periodo: 2020-12-11",
-   "Date / période: 2020-12-11"
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-25",
+  "related": [
+    "collab:b517"
   ]
- }
 }

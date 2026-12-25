@@ -1,83 +1,526 @@
 {
- "id": "eva-11411",
- "publishedAt": "2020-12-03",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/11411",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-12-03"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "12 月 6 日福音戰士 Wonder Festival 官方攤位資訊公開 Evangelion Wonder Festival Official Booth Details Revealed for 6 December 12月6日（日）開催のエヴァンゲリオンワンフェス！オフィシャルブース情報を解禁！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/11411",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 12 月 3 日",
-   "2020 年 12 月 3 日",
-   "2020 年 12 月 3 日",
-   "3 Dec 2020",
-   "2020年12月3日",
-   "2020년 12월 3일",
-   "3 dic 2020",
-   "3 déc. 2020"
+  "id": "eva-11411",
+  "publishedAt": "2020-12-03",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-12-06",
+    "end": "2020-12-06"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/11411",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-12-03"
+    }
   ],
-  "t": [
-   "12 月 6 日福音戰士 Wonder Festival 官方攤位資訊公開",
-   "12 月 6 日福音戰士 Wonder Festival 官方攤位資訊公開",
-   "12 月 6 日福音战士 Wonder Festival 官方摊位信息公开",
-   "Evangelion Wonder Festival Official Booth Details Revealed for 6 December",
-   "12月6日エヴァンゲリオンワンフェス、オフィシャルブース情報解禁",
-   "12월 6일 에반게리온 원페스 공식 부스 정보 공개",
-   "Detalles del stand oficial del Evangelion Wonder Festival del 6 de diciembre",
-   "Détails du stand officiel de l'Evangelion Wonder Festival du 6 décembre"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "12 月 6 日幕張展覽館福音戰士 Wonder Festival 官方攤位公開展示模型名單，包括 EVA GLOBAL 最新商品及多間廠商新作。",
-   "12 月 6 日幕張展覽館福音戰士 Wonder Festival 官方攤位公開展示模型名單，包括 EVA GLOBAL 最新商品同多間廠商新作。",
-   "12 月 6 日幕张展览馆福音战士 Wonder Festival 官方摊位公开展示模型名单，包括 EVA GLOBAL 最新商品及多间厂商新作。",
-   "The official booth at Evangelion Wonder Festival on 6 December at Makuhari Messe revealed its figure lineup, including the latest EVA GLOBAL items and new works from several makers.",
-   "12月6日幕張メッセのエヴァンゲリオンワンフェス公式ブース展示フィギュア一覧が解禁され、EVA GLOBAL最新アイテムや各メーカーの新作が並んだ。",
-   "12월 6일 마쿠하리 멧세 에반게리온 원페스 공식 부스 전시 피규어 목록이 공개돼 EVA GLOBAL 최신 아이템과 각 메이커 신작이 전시됐다.",
-   "El stand oficial del Evangelion Wonder Festival del 6 de diciembre en Makuhari Messe reveló su lista de figuras, incluidos los últimos artículos EVA GLOBAL y novedades de varios fabricantes.",
-   "Le stand officiel de l'Evangelion Wonder Festival du 6 décembre au Makuhari Messe a dévoilé sa liste de figurines, dont les derniers articles EVA GLOBAL et des nouveautés de plusieurs fabricants."
+  "search": "エヴァンゲリオンワンフェス Wonder Festival 2020 Evangelion 幕張メッセ Makuhari Messe EVA GLOBAL 海洋堂 Kaiyodo プライム1スタジオ Prime 1 Studio ボークス Volks ホビーマックス Hobby Max バンダイ Bandai にゃんこ大戦争 ゆるしと Yurushito 高橋洋子|cat.news",
+  "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-89039b415b52727ba0731afedd12a9c0.webp",
+  "link": "https://www.eva-info.jp/11411",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 12 月 3 日",
+      "2020 年 12 月 3 日",
+      "2020 年 12 月 3 日",
+      "3 Dec 2020",
+      "2020年12月3日",
+      "2020년 12월 3일",
+      "3 dic 2020",
+      "3 déc. 2020"
+    ],
+    "t": [
+      "12 月 6 日福音戰士 Wonder Festival 官方攤位資訊公開",
+      "12 月 6 日福音戰士 Wonder Festival 官方攤位資訊公開",
+      "12 月 6 日福音战士 Wonder Festival 官方摊位信息公开",
+      "Evangelion Wonder Festival Official Booth Details Revealed for 6 December",
+      "12月6日エヴァンゲリオンワンフェス、オフィシャルブース情報解禁",
+      "12월 6일 에반게리온 원페스 공식 부스 정보 공개",
+      "Detalles del stand oficial del Evangelion Wonder Festival del 6 de diciembre",
+      "Détails du stand officiel de l'Evangelion Wonder Festival du 6 décembre"
+    ],
+    "short": [
+      "2020年12月6日幕張展覽館國際展示場8號館福音戰士Wonder Festival官方攤位（2-11-01）公開展示模型名單，EVA STORE亦在攤位內售貨。",
+      "2020年12月6日幕張展覽館國際展示場8號館福音戰士Wonder Festival官方攤位（2-11-01）公開展示模型名單，EVA STORE亦在攤位內售貨。",
+      "2020年12月6日幕张展览馆国际展示场8号馆福音战士Wonder Festival官方摊位（2-11-01）公开展示模型名单，EVA STORE亦在摊位内售货。",
+      "The Evangelion Wonder Festival official booth (2-11-01) at Makuhari Messe Hall 8 on 6 December 2020 revealed its figure lineup, with Evangelion Store selling inside the booth.",
+      "2020年12月6日幕張メッセ国際展示場8ホールのエヴァンゲリオンワンフェス公式ブース（2-11-01）展示フィギュア一覧が解禁され、ブース内にエヴァストアも出店した。",
+      "2020년 12월 6일 마쿠하리 멧세 국제전시장 8홀 에반게리온 원페스 공식 부스(2-11-01) 전시 피규어 목록이 공개됐고, 부스 안에 에바 스토어도 입점했다.",
+      "El stand oficial del Evangelion Wonder Festival (2-11-01) en el Pabellón 8 de Makuhari Messe el 6 de diciembre de 2020 reveló su lista de figuras, con Evangelion Store vendiendo dentro del stand.",
+      "Le stand officiel de l'Evangelion Wonder Festival (2-11-01) au Hall 8 du Makuhari Messe le 6 décembre 2020 a dévoilé sa liste de figurines, avec Evangelion Store vendant dans le stand."
+    ],
+    "full": [
+      "<h4>概要</h4><p>只聚焦福音戰士的「Evangelion Wonder Festival Wonder Festival 2020 [Evangelion]」2020年12月6日（星期日）10:00–17:00於幕張展覽館國際展示場8號館舉行，主辦Wonder Festival實行委員會，協力Khara、GroundWorks。一般參加費1,500日圓含稅附官方指南書，小學生以下免費。官方攤位編號2-11-01，展示迎向《新·福音戰士劇場版》的最新模型，★為首次展示。</p><h4>詳情</h4><p>展示名單：EVA GLOBAL★《龍與初號機×夜櫻與綾波零》《櫻與改2號機γ×式波・明日香・蘭格雷》雙面橫須賀外套實物（圖示2021年4月發售）及★3式機龍初號機色Ver.（青島文化教材社，暫名，圖為2020年2月監修樣本）；7-Eleven／Seven Net限定Movie Ticket Card套裝海洋堂特報版新2號機模型；ART MASTER 3D初號機2M尺寸（Gomora Kick）；EVANGELION Movie Scene STATUE新劇場版：序初號機（原型谷明，海洋堂）；Prime 1 Studio Ultimate Diorama Masterline初號機、2號機、試作零號機（改）、初號機夜間戰鬥Ver.、初號機Concept by Josh Nizzi EX版、★第13號機；Volks絕對領域1/4惣流・明日香・蘭格雷、1/4綾波零、Charagumin綾波零（暫稱）／式波・明日香・蘭格雷／真希波・真理・伊拉絲多莉亞斯、Blockers NEXATE EVA Prime（初號機Ver.）；Hobby Max Japan Ver.RADIO EVA明日香、綾波零、真理各原創色與通常版、★渚薰原創色與通常版（圖為示意）、★碇真嗣；Bandai★《新·福音戰士劇場版》Assort、★GASHA PORTRAITS《新·福音戰士劇場版》02、★EVANGELION PRIMOSTYLE2、★EVA-FRAME新劇場版01、★EVA-FRAME屋島作戰套裝（Premium Bandai與EVANGELION STORE限定）。</p><h4>詳情</h4><p>攤位內EVA STORE以Eva WonFes特別規格售貨：購買福音戰士歌曲CD者先到先得獲高橋洋子簽名明信片；《貓咪大戰爭×福音戰士》限定商品特別販售，包括迷你模型扭蛋、T恤、筆記本與鎖匙扣等圖示商品；Volks絕對領域1/4惣流・明日香・蘭格雷、1/4綾波零等樹脂模型套件限定販售；另售舞台登場的Yurushito（ゆるしと）商品及瑕疵模型清倉。原文連結門票購買與新型冠狀病毒對策頁。</p>",
+      "<h4>概要</h4><p>只聚焦福音戰士的「Evangelion Wonder Festival Wonder Festival 2020 [Evangelion]」2020年12月6日（星期日）10:00–17:00於幕張展覽館國際展示場8號館舉行，主辦Wonder Festival實行委員會，協力Khara、GroundWorks。一般參加費1,500日圓含稅附官方指南書，小學生以下免費。官方攤位編號2-11-01，展示迎向《新·福音戰士劇場版》的最新模型，★為首次展示。</p><h4>詳情</h4><p>展示名單：EVA GLOBAL★《龍與初號機×夜櫻與綾波零》《櫻與改2號機γ×式波・明日香・蘭格雷》雙面橫須賀外套實物（圖示2021年4月發售）及★3式機龍初號機色Ver.（青島文化教材社，暫名，圖為2020年2月監修樣本）；7-Eleven／Seven Net限定Movie Ticket Card套裝海洋堂特報版新2號機模型；ART MASTER 3D初號機2M尺寸（Gomora Kick）；EVANGELION Movie Scene STATUE新劇場版：序初號機（原型谷明，海洋堂）；Prime 1 Studio Ultimate Diorama Masterline初號機、2號機、試作零號機（改）、初號機夜間戰鬥Ver.、初號機Concept by Josh Nizzi EX版、★第13號機；Volks絕對領域1/4惣流・明日香・蘭格雷、1/4綾波零、Charagumin綾波零（暫稱）／式波・明日香・蘭格雷／真希波・真理・伊拉絲多莉亞斯、Blockers NEXATE EVA Prime（初號機Ver.）；Hobby Max Japan Ver.RADIO EVA明日香、綾波零、真理各原創色與通常版、★渚薰原創色與通常版（圖為示意）、★碇真嗣；Bandai★《新·福音戰士劇場版》Assort、★GASHA PORTRAITS《新·福音戰士劇場版》02、★EVANGELION PRIMOSTYLE2、★EVA-FRAME新劇場版01、★EVA-FRAME屋島作戰套裝（Premium Bandai與EVANGELION STORE限定）。</p><h4>詳情</h4><p>攤位內EVA STORE以Eva WonFes特別規格售貨：購買福音戰士歌曲CD者先到先得獲高橋洋子簽名明信片；《貓咪大戰爭×福音戰士》限定商品特別販售，包括迷你模型扭蛋、T恤、筆記本與鎖匙扣等圖示商品；Volks絕對領域1/4惣流・明日香・蘭格雷、1/4綾波零等樹脂模型套件限定販售；另售舞台登場的Yurushito（ゆるしと）商品及瑕疵模型清倉。原文連結門票購買與新型冠狀病毒對策頁。</p>",
+      "<h4>概要</h4><p>只聚焦福音战士的“Evangelion Wonder Festival Wonder Festival 2020 [Evangelion]”2020年12月6日（星期日）10:00–17:00于幕张展览馆国际展示场8号馆举行，主办Wonder Festival实行委员会，协力Khara、GroundWorks。一般参加费1,500日元含税附官方指南书，小学生以下免费。官方摊位编号2-11-01，展示迎向《新·福音战士剧场版》的最新模型，★为首次展示。</p><h4>详情</h4><p>展示名单：EVA GLOBAL★《龙与初号机×夜樱与绫波零》《樱与改2号机γ×式波・明日香・兰格雷》双面横须贺外套实物（图示2021年4月发售）及★3式机龙初号机色Ver.（青岛文化教材社，暂名，图为2020年2月监修样本）；7-Eleven／Seven Net限定Movie Ticket Card套装海洋堂特报版新2号机模型；ART MASTER 3D初号机2M尺寸（Gomora Kick）；EVANGELION Movie Scene STATUE新剧场版：序初号机（原型谷明，海洋堂）；Prime 1 Studio Ultimate Diorama Masterline初号机、2号机、试作零号机（改）、初号机夜间战斗Ver.、初号机Concept by Josh Nizzi EX版、★第13号机；Volks绝对领域1/4惣流・明日香・兰格雷、1/4绫波零、Charagumin绫波零（暂称）／式波・明日香・兰格雷／真希波・真理・伊拉丝多莉亚斯、Blockers NEXATE EVA Prime（初号机Ver.）；Hobby Max Japan Ver.RADIO EVA明日香、绫波零、真理各原创色与通常版、★渚薰原创色与通常版（图为示意）、★碇真嗣；Bandai★《新·福音战士剧场版》Assort、★GASHA PORTRAITS《新·福音战士剧场版》02、★EVANGELION PRIMOSTYLE2、★EVA-FRAME新剧场版01、★EVA-FRAME屋岛作战套装（Premium Bandai与EVANGELION STORE限定）。</p><h4>详情</h4><p>摊位内EVA STORE以Eva WonFes特别规格售货：购买福音战士歌曲CD者先到先得获高桥洋子签名明信片；《猫咪大战争×福音战士》限定商品特别贩售，包括迷你模型扭蛋、T恤、笔记本与锁匙扣等图示商品；Volks绝对领域1/4惣流・明日香・兰格雷、1/4绫波零等树脂模型套件限定贩售；另售舞台登场的Yurushito（ゆるしと）商品及瑕疵模型清仓。原文链接门票购买与新型冠状病毒对策页。</p>",
+      "<h4>Overview</h4><p>Evangelion Wonder Festival Wonder Festival 2020 [Evangelion], focused solely on Evangelion, was held Sunday 6 December 2020, 10:00–17:00, at Makuhari Messe International Exhibition Hall 8, organised by the Wonder Festival Executive Committee with cooperation from Khara and GroundWorks. General admission was ¥1,500 tax included with official guidebook, free for elementary school children and under. The official booth was 2-11-01, showing the latest figures toward Shin Evangelion, with stars marking first displays.</p><h4>Details</h4><p>Lineup: EVA GLOBAL star Dragon and Unit-01 x Night Sakura and Rei Ayanami / Sakura and Unit-02 Kai Gamma x Asuka Shikinami Langley reversible sukajan jackets in person (image: April 2021 release) and star Type-3 Kiryu Unit-01 Colour Ver. (Aoshima, tentative name; image was the February 2020 supervision sample); Seven-Eleven/Seven Net exclusive Movie Ticket Card bundle Kaiyodo teaser-version New Unit-02 figure; ART MASTER 3D Unit-01 2M size (Gomora Kick); Evangelion Movie Scene Statue Rebuild: Jo Unit-01 (sculpted by Akira Tani, Kaiyodo); Prime 1 Studio Ultimate Diorama Masterline Unit-01, Unit-02, Prototype Unit-00 Kai, Unit-01 Night Battle Ver., Unit-01 Concept by Josh Nizzi EX version and star Unit-13; Volks Zettai Ryoiki 1/4 Soryu Asuka Langley, 1/4 Rei Ayanami, Charagumin Rei Ayanami (tentative) / Asuka Shikinami Langley / Mari Makinami Illustrious, Blockers NEXATE Eva Prime (Unit-01 Ver.); Hobby Max Japan Ver. RADIO EVA Asuka, Rei and Mari in original colours and standard versions, star Kaworu Nagisa original colour and standard (image illustrative), star Shinji Ikari; Bandai star Shin Evangelion Assort, star Gasha Portraits Shin Evangelion 02, star Evangelion Primostyle 2, star EVA-Frame New Theatrical Edition 01 and star EVA-Frame Operation Yashima set (Premium Bandai and Evangelion Store exclusive).</p><h4>Details</h4><p>Inside the booth, Evangelion Store sold in Eva WonFes special format: buyers of Evangelion music CDs received a Yoko Takahashi signed postcard first-come; The Battle Cats x Evangelion limited goods were specially sold, including mini figure gashapon, T-shirts, notebooks and keychains shown; Volks garage kits including Zettai Ryoiki 1/4 Soryu Asuka Langley and 1/4 Rei Ayanami were sold limited; Yurushito goods from the stage appearance and clearance flawed figures were also sold. The announcement linked ticket purchase and COVID-19 measures pages.</p>",
+      "<h4>概要</h4><p>エヴァンゲリオンのみにフォーカスした「エヴァンゲリオン ワンダーフェスティバル Wonder Festival 2020 [Evangelion]」は2020年12月6日（日）10:00〜17:00に幕張メッセ国際展示場8ホールで開催され、主催はワンダーフェスティバル実行委員会、協力はカラーとグラウンドワークス。一般参加料は1,500円（税込）公式ガイドブック付、小学生以下無料。公式ブース番号は2-11-01で、『シン・エヴァンゲリオン劇場版』に向けた最新フィギュアを展示し、★は初展示を示した。</p><h4>詳細</h4><p>展示一覧：EVA GLOBAL★『龍と初号機×夜桜と綾波レイ』『桜と改2号機γ×式波・アスカ・ラングレー』リバーシブルスカジャン実物（画像では2021年4月発売）と★3式機龍初号機カラーver.（青島文化教材社、仮称、画像は2020年2月の監修サンプル）；セブン-イレブン・セブンネット限定ムビチケカードバンドル海洋堂特報版新2号機フィギュア；ART MASTER 3D初号機2Mサイズ（ゴモラキック）；EVANGELION Movie Scene STATUE新劇場版：序初号機（原型・谷明、海洋堂）；プライム1スタジオUltimate Diorama Masterline初号機、2号機、試作零号機（改）、初号機夜間戦闘Ver.、初号機Concept Byジョシュ・ニジーEX版、★第13号機；ボークス絶対領域1/4惣流・アスカ・ラングレー、1/4綾波レイ、キャラグミン「アヤナミレイ（仮称）」／式波・アスカ・ラングレー／真希波・マリ・イラストリアス、ブロッカーズNEXATEエヴァプライム（初号機ver.）；ホビーマックスジャパンVer.RADIO EVAアスカ、レイ、マリ各オリジナルカラーと通常版、★渚カヲルオリジナルカラーと通常版（画像はイメージ）、★碇シンジ；バンダイ★シン・エヴァンゲリオン劇場版あそーと、★GASHA PORTRAITSシン・エヴァンゲリオン劇場版02、★EVANGELION PRIMOSTYLE2、★EVA-FRAMEヱヴァンゲリヲン新劇場版01、★EVA-FRAMEヤシマ作戦セット（プレミアムバンダイ＆エヴァンゲリオンストア限定）。</p><h4>詳細</h4><p>ブース内のエヴァストアはエヴァワンフェス特別仕様で販売し、エヴァンゲリオン楽曲CD購入者に先着で高橋洋子サイン入りポストカードをプレゼントした。『にゃんこ大戦争×エヴァ』限定グッズを特別販売し、ミニフィギュアのガシャポン、Tシャツ、ノート、キーホルダー等が画像に示された。ボークス絶対領域1/4惣流・アスカ・ラングレー、1/4綾波レイなどのガレージキットを限定販売し、ステージ登場のゆるしとグッズやワケありフィギュアのお蔵出し販売も実施した。チケット購入と新型コロナウイルス対策ページへのリンクがあった。</p>",
+      "<h4>개요</h4><p>에반게리온에만 집중한 「에반게리온 원더 페스티벌 Wonder Festival 2020 [Evangelion]」은 2020년 12월 6일(일) 10:00~17:00 마쿠하리 멧세 국제전시장 8홀에서 개최됐고, 주최는 원더 페스티벌 실행위원회, 협력은 카라와 그라운드웍스. 일반 참가료는 1,500엔(세금 포함) 공식 가이드북 포함, 초등학생 이하 무료. 공식 부스 번호는 2-11-01로 『신 에반게리온 극장판』을 향한 최신 피규어를 전시했고 ★는 첫 전시를 표시했다.</p><h4>상세</h4><p>전시 목록: EVA GLOBAL★『용과 초호기×밤벚꽃과 아야나미 레이』『벚꽃과 개2호기γ×시키나미 아스카 랑그레이』 리버서블 스카잔 실물(이미지: 2021년 4월 발매)과 ★3식 기룡 초호기 컬러 Ver.(아오시마, 가칭, 이미지는 2020년 2월 감수 샘플); 세븐일레븐/세븐넷 한정 무비티케 카드 번들 카이요도 특보판 신2호기 피규어; ART MASTER 3D 초호기 2M 사이즈(고모라 킥); EVANGELION Movie Scene STATUE 신극장판: 서 초호기(원형 다니 아키라, 카이요도); 프라임1 스튜디오 Ultimate Diorama Masterline 초호기, 2호기, 시작 영호기(개), 초호기 야간전투 Ver., 초호기 Concept by Josh Nizzi EX판, ★제13호기; 볼크스 절대영역 1/4 소류 아스카 랑그레이, 1/4 아야나미 레이, 캐러구민 아야나미 레이(가칭)/시키나미 아스카 랑그레이/마키나미 마리 일러스트리어스, 블로커즈 NEXATE 에바 프라임(초호기 Ver.); 하비맥스 재팬 Ver.RADIO EVA 아스카, 레이, 마리 각 오리지널 컬러와 통상판, ★나기사 카오루 오리지널 컬러와 통상판(이미지는 예시), ★이카리 신지; 반다이 ★신 에반게리온 극장판 아소트, ★GASHA PORTRAITS 신 에반게리온 극장판 02, ★EVANGELION PRIMOSTYLE2, ★EVA-FRAME 신극장판 01, ★EVA-FRAME 야시마 작전 세트(프리미엄 반다이 & 에반게리온 스토어 한정).</p><h4>상세</h4><p>부스 안 에바 스토어는 에바 원페스 특별 사양으로 판매했고, 에반게리온 악곡 CD 구매자에게 선착순으로 다카하시 요코 사인 엽서를 증정했다. 『냥코 대전쟁×에바』 한정 상품을 특별 판매해 미니 피규어 가샤폰, 티셔츠, 노트, 키홀더 등이 이미지에 나왔다. 볼크스 절대영역 1/4 소류 아스카 랑그레이, 1/4 아야나미 레이 등 개러지 키트를 한정 판매했고, 스테이지 등장 Yurushito 상품과 하자 피규어 창고 방출 판매도 실시했다. 티켓 구매와 코로나 대책 페이지 링크가 있었다.</p>",
+      "<h4>Resumen</h4><p>El Evangelion Wonder Festival Wonder Festival 2020 [Evangelion], centrado solo en Evangelion, se celebró el domingo 6 de diciembre de 2020, 10:00–17:00, en el Pabellón 8 de Makuhari Messe, organizado por el Comité Ejecutivo del Wonder Festival con cooperación de Khara y GroundWorks. La entrada general costaba 1.500 yenes con impuestos y guía oficial, gratis para niños de primaria o menores. El stand oficial era el 2-11-01, con las últimas figuras hacia Shin Evangelion, y las estrellas marcaban primeras exhibiciones.</p><h4>Detalles</h4><p>Lista: EVA GLOBAL estrella chaquetas sukajan reversibles Dragón y Unidad-01 x Sakura Nocturno y Rei Ayanami / Sakura y Unidad-02 Kai Gamma x Asuka Shikinami Langley en persona (imagen: lanzamiento abril de 2021) y estrella Kiryu Tipo 3 Color Unidad-01 (Aoshima, nombre provisional; imagen muestra de supervisión de febrero de 2020); figura Kaiyodo versión teaser Nueva Unidad-02 del paquete Movie Ticket Card exclusivo de Seven-Eleven/Seven Net; ART MASTER 3D Unidad-01 tamaño 2M (Gomora Kick); Evangelion Movie Scene Statue Rebuild: Jo Unidad-01 (escultura de Akira Tani, Kaiyodo); Prime 1 Studio Ultimate Diorama Masterline Unidad-01, Unidad-02, Prototipo Unidad-00 Kai, Unidad-01 Batalla Nocturna, Unidad-01 Concept by Josh Nizzi EX y estrella Unidad-13; Volks Zettai Ryoiki 1/4 Soryu Asuka Langley, 1/4 Rei Ayanami, Charagumin Rei Ayanami (provisional) / Asuka Shikinami Langley / Mari Makinami Illustrious, Blockers NEXATE Eva Prime (Ver. Unidad-01); Hobby Max Japan Ver. RADIO EVA Asuka, Rei y Mari en colores originales y versiones estándar, estrella Kaworu Nagisa color original y estándar (imagen ilustrativa), estrella Shinji Ikari; Bandai estrella Shin Evangelion Assort, estrella Gasha Portraits Shin Evangelion 02, estrella Evangelion Primostyle 2, estrella EVA-Frame New Theatrical Edition 01 y estrella set Operación Yashima EVA-Frame (exclusivo Premium Bandai y Evangelion Store).</p><h4>Detalles</h4><p>Dentro del stand, Evangelion Store vendió en formato especial Eva WonFes: los compradores de CD de música de Evangelion recibieron una postal firmada por Yoko Takahashi por orden de llegada; se vendieron especialmente productos limitados de The Battle Cats x Evangelion, incluidos gashapon de minifiguras, camisetas, cuadernos y llaveros mostrados; se vendieron limitados kits Volks incluidos Zettai Ryoiki 1/4 Soryu Asuka Langley y 1/4 Rei Ayanami; también productos Yurushito de la aparición en escenario y figuras con defectos en liquidación. El anuncio enlazaba la compra de entradas y las medidas COVID-19.</p>",
+      "<h4>Aperçu</h4><p>L'Evangelion Wonder Festival Wonder Festival 2020 [Evangelion], consacré uniquement à Evangelion, s'est tenu le dimanche 6 décembre 2020, 10h00–17h00, au Hall 8 du Makuhari Messe, organisé par le comité exécutif du Wonder Festival avec la coopération de Khara et GroundWorks. L'entrée générale coûtait 1 500 yens taxes incluses avec guide officiel, gratuite pour les enfants d'école primaire et moins. Le stand officiel était le 2-11-01, présentant les dernières figurines vers Shin Evangelion, les étoiles marquant les premières présentations.</p><h4>Détails</h4><p>Liste : EVA GLOBAL étoile vestes sukajan réversibles Dragon et Unité-01 x Sakura de nuit et Rei Ayanami / Sakura et Unité-02 Kai Gamma x Asuka Shikinami Langley en vrai (image : sortie avril 2021) et étoile Kiryu Type 3 Couleur Unité-01 (Aoshima, nom provisoire ; image échantillon de supervision de février 2020) ; figurine Kaiyodo version teaser Nouvelle Unité-02 du pack Movie Ticket Card exclusif Seven-Eleven/Seven Net ; ART MASTER 3D Unité-01 taille 2M (Gomora Kick) ; Evangelion Movie Scene Statue Rebuild: Jo Unité-01 (sculpture d'Akira Tani, Kaiyodo) ; Prime 1 Studio Ultimate Diorama Masterline Unité-01, Unité-02, Prototype Unité-00 Kai, Unité-01 Bataille de nuit, Unité-01 Concept by Josh Nizzi EX et étoile Unité-13 ; Volks Zettai Ryoiki 1/4 Soryu Asuka Langley, 1/4 Rei Ayanami, Charagumin Rei Ayanami (provisoire) / Asuka Shikinami Langley / Mari Makinami Illustrious, Blockers NEXATE Eva Prime (Ver. Unité-01) ; Hobby Max Japan Ver. RADIO EVA Asuka, Rei et Mari en couleurs originales et versions standard, étoile Kaworu Nagisa couleur originale et standard (image illustrative), étoile Shinji Ikari ; Bandai étoile Shin Evangelion Assort, étoile Gasha Portraits Shin Evangelion 02, étoile Evangelion Primostyle 2, étoile EVA-Frame New Theatrical Edition 01 et étoile set Opération Yashima EVA-Frame (exclusivité Premium Bandai et Evangelion Store).</p><h4>Détails</h4><p>Dans le stand, Evangelion Store vendait en format spécial Eva WonFes : les acheteurs de CD de musique Evangelion recevaient une carte postale signée par Yoko Takahashi dans la limite des stocks ; les produits limités The Battle Cats x Evangelion étaient vendus spécialement, dont gashapon de mini-figurines, t-shirts, carnets et porte-clés montrés ; les kits Volks dont Zettai Ryoiki 1/4 Soryu Asuka Langley et 1/4 Rei Ayanami étaient en vente limitée ; des produits Yurushito de l'apparition sur scène et des figurines défectueuses en déstockage étaient aussi vendus. L'annonce liait l'achat de billets et les mesures COVID-19.</p>"
+    ],
+    "d": [
+      "2020年12月6日幕張展覽館國際展示場8號館福音戰士Wonder Festival官方攤位（2-11-01）公開展示模型名單，EVA STORE亦在攤位內售貨。",
+      "2020年12月6日幕張展覽館國際展示場8號館福音戰士Wonder Festival官方攤位（2-11-01）公開展示模型名單，EVA STORE亦在攤位內售貨。",
+      "2020年12月6日幕张展览馆国际展示场8号馆福音战士Wonder Festival官方摊位（2-11-01）公开展示模型名单，EVA STORE亦在摊位内售货。",
+      "The Evangelion Wonder Festival official booth (2-11-01) at Makuhari Messe Hall 8 on 6 December 2020 revealed its figure lineup, with Evangelion Store selling inside the booth.",
+      "2020年12月6日幕張メッセ国際展示場8ホールのエヴァンゲリオンワンフェス公式ブース（2-11-01）展示フィギュア一覧が解禁され、ブース内にエヴァストアも出店した。",
+      "2020년 12월 6일 마쿠하리 멧세 국제전시장 8홀 에반게리온 원페스 공식 부스(2-11-01) 전시 피규어 목록이 공개됐고, 부스 안에 에바 스토어도 입점했다.",
+      "El stand oficial del Evangelion Wonder Festival (2-11-01) en el Pabellón 8 de Makuhari Messe el 6 de diciembre de 2020 reveló su lista de figuras, con Evangelion Store vendiendo dentro del stand.",
+      "Le stand officiel de l'Evangelion Wonder Festival (2-11-01) au Hall 8 du Makuhari Messe le 6 décembre 2020 a dévoilé sa liste de figurines, avec Evangelion Store vendant dans le stand."
+    ],
+    "p1": [
+      "舉行：2020-12-06 10:00–17:00",
+      "舉行：2020-12-06 10:00–17:00",
+      "举行：2020-12-06 10:00–17:00",
+      "Held: 6 Dec 2020, 10:00–17:00",
+      "開催：2020-12-06 10:00〜17:00",
+      "개최: 2020-12-06 10:00~17:00",
+      "Celebrado: 6 dic 2020, 10:00–17:00",
+      "Tenu : 6 déc. 2020, 10h00–17h00"
+    ],
+    "p2": [
+      "地點：幕張展覽館8號館，攤位2-11-01",
+      "地點：幕張展覽館8號館，攤位2-11-01",
+      "地点：幕张展览馆8号馆，摊位2-11-01",
+      "Venue: Makuhari Messe Hall 8, booth 2-11-01",
+      "会場：幕張メッセ8ホール、ブース2-11-01",
+      "장소: 마쿠하리 멧세 8홀, 부스 2-11-01",
+      "Lugar: Makuhari Messe Pabellón 8, stand 2-11-01",
+      "Lieu : Makuhari Messe Hall 8, stand 2-11-01"
+    ],
+    "gal1": [
+      "EVA GLOBAL雙面橫須賀外套2款",
+      "EVA GLOBAL雙面橫須賀外套2款",
+      "EVA GLOBAL双面横须贺外套2款",
+      "Two EVA GLOBAL reversible sukajan jackets",
+      "EVA GLOBALリバーシブルスカジャン2種",
+      "EVA GLOBAL 리버서블 스카잔 2종",
+      "Dos chaquetas sukajan reversibles EVA GLOBAL",
+      "Deux vestes sukajan réversibles EVA GLOBAL"
+    ],
+    "gal2": [
+      "3式機龍初號機色Ver.監修樣本展示",
+      "3式機龍初號機色Ver.監修樣本展示",
+      "3式机龙初号机色Ver.监修样本展示",
+      "Type-3 Kiryu Unit-01 Colour supervision sample",
+      "3式機龍初号機カラーver.監修サンプル展示",
+      "3식 기룡 초호기 컬러 Ver. 감수 샘플 전시",
+      "Muestra de supervisión Kiryu Tipo 3 Color Unidad-01",
+      "Échantillon de supervision Kiryu Type 3 Couleur Unité-01"
+    ],
+    "gal3": [
+      "海洋堂特報版新2號機模型",
+      "海洋堂特報版新2號機模型",
+      "海洋堂特报版新2号机模型",
+      "Kaiyodo teaser-version New Unit-02 figure",
+      "海洋堂特報版新2号機フィギュア",
+      "카이요도 특보판 신2호기 피규어",
+      "Figura Kaiyodo Nueva Unidad-02 versión teaser",
+      "Figurine Kaiyodo Nouvelle Unité-02 version teaser"
+    ],
+    "gal4": [
+      "ART MASTER 3D初號機2M尺寸與人物對照",
+      "ART MASTER 3D初號機2M尺寸與人物對照",
+      "ART MASTER 3D初号机2M尺寸与人物对照",
+      "ART MASTER 3D Unit-01 2M size beside a person",
+      "ART MASTER 3D初号機2Mサイズと人物対照",
+      "ART MASTER 3D 초호기 2M 사이즈와 인물 대조",
+      "ART MASTER 3D Unidad-01 tamaño 2M junto a una persona",
+      "ART MASTER 3D Unité-01 taille 2M à côté d'une personne"
+    ],
+    "gal5": [
+      "Movie Scene STATUE新劇場版：序初號機",
+      "Movie Scene STATUE新劇場版：序初號機",
+      "Movie Scene STATUE新剧场版：序初号机",
+      "Movie Scene Statue Rebuild: Jo Unit-01",
+      "Movie Scene STATUE新劇場版：序初号機",
+      "Movie Scene STATUE 신극장판: 서 초호기",
+      "Movie Scene Statue Rebuild: Jo Unidad-01",
+      "Movie Scene Statue Rebuild: Jo Unité-01"
+    ],
+    "gal6": [
+      "Prime 1 Studio初號機Ultimate Diorama Masterline",
+      "Prime 1 Studio初號機Ultimate Diorama Masterline",
+      "Prime 1 Studio初号机Ultimate Diorama Masterline",
+      "Prime 1 Studio Unit-01 Ultimate Diorama Masterline",
+      "プライム1スタジオ初号機Ultimate Diorama Masterline",
+      "프라임1 스튜디오 초호기 Ultimate Diorama Masterline",
+      "Prime 1 Studio Unidad-01 Ultimate Diorama Masterline",
+      "Prime 1 Studio Unité-01 Ultimate Diorama Masterline"
+    ],
+    "gal7": [
+      "Prime 1 Studio 2號機Ultimate Diorama Masterline",
+      "Prime 1 Studio 2號機Ultimate Diorama Masterline",
+      "Prime 1 Studio 2号机Ultimate Diorama Masterline",
+      "Prime 1 Studio Unit-02 Ultimate Diorama Masterline",
+      "プライム1スタジオ2号機Ultimate Diorama Masterline",
+      "프라임1 스튜디오 2호기 Ultimate Diorama Masterline",
+      "Prime 1 Studio Unidad-02 Ultimate Diorama Masterline",
+      "Prime 1 Studio Unité-02 Ultimate Diorama Masterline"
+    ],
+    "gal8": [
+      "Prime 1 Studio試作零號機（改）",
+      "Prime 1 Studio試作零號機（改）",
+      "Prime 1 Studio试作零号机（改）",
+      "Prime 1 Studio Prototype Unit-00 Kai",
+      "プライム1スタジオ試作零号機（改）",
+      "프라임1 스튜디오 시작 영호기(개)",
+      "Prime 1 Studio Prototipo Unidad-00 Kai",
+      "Prime 1 Studio Prototype Unité-00 Kai"
+    ],
+    "gal9": [
+      "Prime 1 Studio初號機夜間戰鬥Ver.",
+      "Prime 1 Studio初號機夜間戰鬥Ver.",
+      "Prime 1 Studio初号机夜间战斗Ver.",
+      "Prime 1 Studio Unit-01 Night Battle Ver.",
+      "プライム1スタジオ初号機夜間戦闘Ver.",
+      "프라임1 스튜디오 초호기 야간전투 Ver.",
+      "Prime 1 Studio Unidad-01 Batalla Nocturna",
+      "Prime 1 Studio Unité-01 Bataille de nuit"
+    ],
+    "gal10": [
+      "Prime 1 Studio初號機Concept by Josh Nizzi EX版",
+      "Prime 1 Studio初號機Concept by Josh Nizzi EX版",
+      "Prime 1 Studio初号机Concept by Josh Nizzi EX版",
+      "Prime 1 Studio Unit-01 Concept by Josh Nizzi EX",
+      "プライム1スタジオ初号機Concept Byジョシュ・ニジーEX版",
+      "프라임1 스튜디오 초호기 Concept by Josh Nizzi EX판",
+      "Prime 1 Studio Unidad-01 Concept by Josh Nizzi EX",
+      "Prime 1 Studio Unité-01 Concept by Josh Nizzi EX"
+    ],
+    "gal11": [
+      "Prime 1 Studio第13號機首次展示圖",
+      "Prime 1 Studio第13號機首次展示圖",
+      "Prime 1 Studio第13号机首次展示图",
+      "Prime 1 Studio Unit-13 first-display image",
+      "プライム1スタジオ第13号機初展示画像",
+      "프라임1 스튜디오 제13호기 첫 전시 이미지",
+      "Imagen de primera exhibición Prime 1 Studio Unidad-13",
+      "Image de première présentation Prime 1 Studio Unité-13"
+    ],
+    "gal12": [
+      "Volks絕對領域1/4惣流・明日香・蘭格雷",
+      "Volks絕對領域1/4惣流・明日香・蘭格雷",
+      "Volks绝对领域1/4惣流・明日香・兰格雷",
+      "Volks Zettai Ryoiki 1/4 Soryu Asuka Langley",
+      "ボークス絶対領域1/4惣流・アスカ・ラングレー",
+      "볼크스 절대영역 1/4 소류 아스카 랑그레이",
+      "Volks Zettai Ryoiki 1/4 Soryu Asuka Langley",
+      "Volks Zettai Ryoiki 1/4 Soryu Asuka Langley"
+    ],
+    "gal13": [
+      "Volks絕對領域1/4綾波零",
+      "Volks絕對領域1/4綾波零",
+      "Volks绝对领域1/4绫波零",
+      "Volks Zettai Ryoiki 1/4 Rei Ayanami",
+      "ボークス絶対領域1/4綾波レイ",
+      "볼크스 절대영역 1/4 아야나미 레이",
+      "Volks Zettai Ryoiki 1/4 Rei Ayanami",
+      "Volks Zettai Ryoiki 1/4 Rei Ayanami"
+    ],
+    "gal14": [
+      "Volks Charagumin綾波零（暫稱）",
+      "Volks Charagumin綾波零（暫稱）",
+      "Volks Charagumin绫波零（暂称）",
+      "Volks Charagumin Rei Ayanami (tentative)",
+      "ボークスキャラグミン「アヤナミレイ（仮称）」",
+      "볼크스 캐러구민 아야나미 레이(가칭)",
+      "Volks Charagumin Rei Ayanami (provisional)",
+      "Volks Charagumin Rei Ayanami (provisoire)"
+    ],
+    "gal15": [
+      "Volks Charagumin式波・明日香・蘭格雷",
+      "Volks Charagumin式波・明日香・蘭格雷",
+      "Volks Charagumin式波・明日香・兰格雷",
+      "Volks Charagumin Asuka Shikinami Langley",
+      "ボークスキャラグミン式波・アスカ・ラングレー",
+      "볼크스 캐러구민 시키나미 아스카 랑그레이",
+      "Volks Charagumin Asuka Shikinami Langley",
+      "Volks Charagumin Asuka Shikinami Langley"
+    ],
+    "gal16": [
+      "Volks Charagumin真希波・真理・伊拉絲多莉亞斯",
+      "Volks Charagumin真希波・真理・伊拉絲多莉亞斯",
+      "Volks Charagumin真希波・真理・伊拉丝多莉亚斯",
+      "Volks Charagumin Mari Makinami Illustrious",
+      "ボークスキャラグミン真希波・マリ・イラストリアス",
+      "볼크스 캐러구민 마키나미 마리 일러스트리어스",
+      "Volks Charagumin Mari Makinami Illustrious",
+      "Volks Charagumin Mari Makinami Illustrious"
+    ],
+    "gal17": [
+      "Blockers NEXATE EVA Prime初號機Ver.",
+      "Blockers NEXATE EVA Prime初號機Ver.",
+      "Blockers NEXATE EVA Prime初号机Ver.",
+      "Blockers NEXATE Eva Prime Unit-01 Ver.",
+      "ブロッカーズNEXATEエヴァプライム（初号機ver.）",
+      "블로커즈 NEXATE 에바 프라임(초호기 Ver.)",
+      "Blockers NEXATE Eva Prime Ver. Unidad-01",
+      "Blockers NEXATE Eva Prime Ver. Unité-01"
+    ],
+    "gal18": [
+      "Hobby Max式波・明日香・蘭格雷Ver.RADIO EVA",
+      "Hobby Max式波・明日香・蘭格雷Ver.RADIO EVA",
+      "Hobby Max式波・明日香・兰格雷Ver.RADIO EVA",
+      "Hobby Max Asuka Shikinami Langley Ver. RADIO EVA",
+      "ホビーマックス式波・アスカ・ラングレーVer.RADIO EVA",
+      "하비맥스 시키나미 아스카 랑그레이 Ver.RADIO EVA",
+      "Hobby Max Asuka Shikinami Langley Ver. RADIO EVA",
+      "Hobby Max Asuka Shikinami Langley Ver. RADIO EVA"
+    ],
+    "gal19": [
+      "Hobby Max綾波零Ver.RADIO EVA",
+      "Hobby Max綾波零Ver.RADIO EVA",
+      "Hobby Max绫波零Ver.RADIO EVA",
+      "Hobby Max Rei Ayanami Ver. RADIO EVA",
+      "ホビーマックス綾波レイVer.RADIO EVA",
+      "하비맥스 아야나미 레이 Ver.RADIO EVA",
+      "Hobby Max Rei Ayanami Ver. RADIO EVA",
+      "Hobby Max Rei Ayanami Ver. RADIO EVA"
+    ],
+    "gal20": [
+      "Hobby Max真希波・真理・伊拉絲多莉亞斯Ver.RADIO EVA",
+      "Hobby Max真希波・真理・伊拉絲多莉亞斯Ver.RADIO EVA",
+      "Hobby Max真希波・真理・伊拉丝多莉亚斯Ver.RADIO EVA",
+      "Hobby Max Mari Makinami Illustrious Ver. RADIO EVA",
+      "ホビーマックス真希波・マリ・イラストリアスVer.RADIO EVA",
+      "하비맥스 마키나미 마리 일러스트리어스 Ver.RADIO EVA",
+      "Hobby Max Mari Makinami Illustrious Ver. RADIO EVA",
+      "Hobby Max Mari Makinami Illustrious Ver. RADIO EVA"
+    ],
+    "gal21": [
+      "Hobby Max渚薰Ver.RADIO EVA灰模示意圖",
+      "Hobby Max渚薰Ver.RADIO EVA灰模示意圖",
+      "Hobby Max渚薰Ver.RADIO EVA灰模示意图",
+      "Hobby Max Kaworu Nagisa Ver. RADIO EVA grey prototype image",
+      "ホビーマックス渚カヲルVer.RADIO EVA原型イメージ画像",
+      "하비맥스 나기사 카오루 Ver.RADIO EVA 회색 원형 이미지",
+      "Imagen prototipo gris Hobby Max Kaworu Nagisa Ver. RADIO EVA",
+      "Image prototype gris Hobby Max Kaworu Nagisa Ver. RADIO EVA"
+    ],
+    "gal22": [
+      "Bandai《新·福音戰士劇場版》Assort全款圖",
+      "Bandai《新·福音戰士劇場版》Assort全款圖",
+      "Bandai《新·福音战士剧场版》Assort全款图",
+      "Bandai Shin Evangelion Assort lineup",
+      "バンダイシン・エヴァンゲリオン劇場版あそーと全種",
+      "반다이 신 에반게리온 극장판 아소트 전종",
+      "Gama Bandai Shin Evangelion Assort",
+      "Gamme Bandai Shin Evangelion Assort"
+    ],
+    "gal23": [
+      "Bandai EVANGELION PRIMOSTYLE2五位角色",
+      "Bandai EVANGELION PRIMOSTYLE2五位角色",
+      "Bandai EVANGELION PRIMOSTYLE2五位角色",
+      "Bandai Evangelion Primostyle 2 five characters",
+      "バンダイEVANGELION PRIMOSTYLE2五人",
+      "반다이 EVANGELION PRIMOSTYLE2 다섯 캐릭터",
+      "Cinco personajes Bandai Evangelion Primostyle 2",
+      "Cinq personnages Bandai Evangelion Primostyle 2"
+    ],
+    "gal24": [
+      "Bandai EVA-FRAME新劇場版01機體",
+      "Bandai EVA-FRAME新劇場版01機體",
+      "Bandai EVA-FRAME新剧场版01机体",
+      "Bandai EVA-Frame New Theatrical Edition 01 units",
+      "バンダイEVA-FRAMEヱヴァンゲリヲン新劇場版01機体",
+      "반다이 EVA-FRAME 신극장판 01 기체",
+      "Unidades Bandai EVA-Frame New Theatrical Edition 01",
+      "Unités Bandai EVA-Frame New Theatrical Edition 01"
+    ],
+    "gal25": [
+      "Bandai EVA-FRAME屋島作戰套裝",
+      "Bandai EVA-FRAME屋島作戰套裝",
+      "Bandai EVA-FRAME屋岛作战套装",
+      "Bandai EVA-Frame Operation Yashima set",
+      "バンダイEVA-FRAMEヤシマ作戦セット",
+      "반다이 EVA-FRAME 야시마 작전 세트",
+      "Set Bandai EVA-Frame Operación Yashima",
+      "Set Bandai EVA-Frame Opération Yashima"
+    ],
+    "gal26": [
+      "高橋洋子簽名明信片樣本",
+      "高橋洋子簽名明信片樣本",
+      "高桥洋子签名明信片样本",
+      "Yoko Takahashi signed postcard sample",
+      "高橋洋子サイン入りポストカードサンプル",
+      "다카하시 요코 사인 엽서 샘플",
+      "Muestra de postal firmada por Yoko Takahashi",
+      "Échantillon de carte postale signée par Yoko Takahashi"
+    ],
+    "gal27": [
+      "貓咪大戰爭×福音戰士迷你模型",
+      "貓咪大戰爭×福音戰士迷你模型",
+      "猫咪大战争×福音战士迷你模型",
+      "The Battle Cats x Evangelion mini figures",
+      "にゃんこ大戦争×エヴァミニフィギュア",
+      "냥코 대전쟁×에바 미니 피규어",
+      "Minifiguras The Battle Cats x Evangelion",
+      "Mini-figurines The Battle Cats x Evangelion"
+    ],
+    "gal28": [
+      "貓咪大戰爭×福音戰士鎖匙扣",
+      "貓咪大戰爭×福音戰士鎖匙扣",
+      "猫咪大战争×福音战士锁匙扣",
+      "The Battle Cats x Evangelion keychains",
+      "にゃんこ大戦争×エヴァキーホルダー",
+      "냥코 대전쟁×에바 키홀더",
+      "Llaveros The Battle Cats x Evangelion",
+      "Porte-clés The Battle Cats x Evangelion"
+    ],
+    "gal29": [
+      "貓咪大戰爭×福音戰士T恤",
+      "貓咪大戰爭×福音戰士T恤",
+      "猫咪大战争×福音战士T恤",
+      "The Battle Cats x Evangelion T-shirts",
+      "にゃんこ大戦争×エヴァTシャツ",
+      "냥코 대전쟁×에바 티셔츠",
+      "Camisetas The Battle Cats x Evangelion",
+      "T-shirts The Battle Cats x Evangelion"
+    ],
+    "gal30": [
+      "貓咪大戰爭×福音戰士筆記本3種",
+      "貓咪大戰爭×福音戰士筆記本3種",
+      "猫咪大战争×福音战士笔记本3种",
+      "Three The Battle Cats x Evangelion notebooks",
+      "にゃんこ大戦争×エヴァノート3種",
+      "냥코 대전쟁×에바 노트 3종",
+      "Tres cuadernos The Battle Cats x Evangelion",
+      "Trois carnets The Battle Cats x Evangelion"
+    ]
+  },
+  "related": [
+    "news:eva-11384"
   ],
-  "full": [
-   "<h4>概要</h4><p>12 月 6 日幕張展覽館福音戰士 Wonder Festival 官方攤位公開展示模型名單，包括 EVA GLOBAL 最新商品及多間廠商新作。</p><h4>詳情</h4><p>展示包括雙面外套實物、海洋堂、Prime 1 Studio、Volks、Hobby Max Japan 及 Bandai 模型；攤位內 EVA STORE 售聯動商品及限定模型套件。</p>",
-   "<h4>概要</h4><p>12 月 6 日幕張展覽館福音戰士 Wonder Festival 官方攤位公開展示模型名單，包括 EVA GLOBAL 最新商品同多間廠商新作。</p><h4>詳情</h4><p>展示包括雙面外套實物、海洋堂、Prime 1 Studio、Volks、Hobby Max Japan 同 Bandai 模型；攤位內 EVA STORE 售聯動商品同限定模型套件。</p>",
-   "<h4>概要</h4><p>12 月 6 日幕张展览馆福音战士 Wonder Festival 官方摊位公开展示模型名单，包括 EVA GLOBAL 最新商品及多间厂商新作。</p><h4>详情</h4><p>展示包括双面外套实物、海洋堂、Prime 1 Studio、Volks、Hobby Max Japan 及 Bandai 模型；摊位内 EVA STORE 售联动商品及限定模型套件。</p>",
-   "<h4>Overview</h4><p>The official booth at Evangelion Wonder Festival on 6 December at Makuhari Messe revealed its figure lineup, including the latest EVA GLOBAL items and new works from several makers.</p><h4>Details</h4><p>Exhibits included the reversible jackets and figures from Kaiyodo, Prime 1 Studio, Volks, Hobby Max Japan and Bandai; Eva Store inside the booth sold collaboration goods and limited garage kits.</p>",
-   "<h4>概要</h4><p>12月6日幕張メッセのエヴァンゲリオンワンフェス公式ブース展示フィギュア一覧が解禁され、EVA GLOBAL最新アイテムや各メーカーの新作が並んだ。</p><h4>詳細</h4><p>リバーシブルスカジャン実物や海洋堂、プライム1スタジオ、ボークス、ホビーマックスジャパン、バンダイのフィギュアが展示され、ブース内のエヴァストアではコラボグッズや限定ガレージキットが販売された。</p>",
-   "<h4>개요</h4><p>12월 6일 마쿠하리 멧세 에반게리온 원페스 공식 부스 전시 피규어 목록이 공개돼 EVA GLOBAL 최신 아이템과 각 메이커 신작이 전시됐다.</p><h4>상세</h4><p>리버서블 스카잔 실물과 카이요도, 프라임1 스튜디오, 볼크스, 하비맥스 재팬, 반다이 피규어가 전시됐고 부스 내 에바 스토어에서는 콜라보 굿즈와 한정 개러지 키트가 판매됐다.</p>",
-   "<h4>Resumen</h4><p>El stand oficial del Evangelion Wonder Festival del 6 de diciembre en Makuhari Messe reveló su lista de figuras, incluidos los últimos artículos EVA GLOBAL y novedades de varios fabricantes.</p><h4>Detalles</h4><p>Se expusieron las chaquetas reversibles y figuras de Kaiyodo, Prime 1 Studio, Volks, Hobby Max Japan y Bandai; Eva Store dentro del stand vendió productos de colaboración y kits limitados.</p>",
-   "<h4>Aperçu</h4><p>Le stand officiel de l'Evangelion Wonder Festival du 6 décembre au Makuhari Messe a dévoilé sa liste de figurines, dont les derniers articles EVA GLOBAL et des nouveautés de plusieurs fabricants.</p><h4>Détails</h4><p>On y voyait les blousons réversibles et des figurines Kaiyodo, Prime 1 Studio, Volks, Hobby Max Japan et Bandai; Eva Store dans le stand vendait des produits de collaboration et des kits limités.</p>"
+  "images": [
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8d71d32672af30165cc05c5b62b788c6.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a6ab646905371465660754dd2b97d0f3.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-ff26415a5b20e242261c047650e6f7dc.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9f177d255882c73233ccbcc77ae8eaf9.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1432722616f802e8019bfe7280e605cf.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d92d5e4ec644146dab7ff4914855460e.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a4964516b361ab073a859c0e8601f81.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-240fd4554ddc5674b3dbfc896286e6be.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14f6a8ca5ed7ddcb9894e1b5881c70b2.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ef32466964bc613000f1e0cb9497281f.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ef0a83a33b8bfad694ef5dc9423c7681.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fd30f9d1079dbad46c4969d3fb064308.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-537329ca70814d121fb52062166b5e35.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-73821c7f37a96daf963f6585e369cb7e.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d171e0b686ee2685dc23e75e051e34bf.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4a143735405aa6e5eed2e7ce6949e18e.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0687a697d199b7725a013693c8b6fff2.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7abf727d8eeb968bf34fd4809246b201.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dece5570af0a22758fee9b10aba379bc.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-718fae82907f7ac9dc0f377d21dbb450.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-689f6781c0ae6ab50ceda9f91e838c42.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b914801a77318ca25307e6ea6b5b50b4.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f4f6c4944ff8f1b7b2772864dfa27bc0.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-046726d6f1b4c9de036f3fcfe6706e8a.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7eb616d8377fdbf9427ec7042f1f399a.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-41c31ab206d7614887cc8621dbf90f05.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c7456aa1633d562a77b95a2af767686e.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-79d7572a7028fd7ff4f90afaaadd83f6.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dd600a524b0060c81f37b292a74011c3.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-122b021b25b98e2c5c64672774796509.webp",
+      "altKey": "gal30"
+    }
   ],
-  "d": [
-   "12 月 6 日幕張展覽館福音戰士 Wonder Festival 官方攤位公開展示模型名單，包括 EVA GLOBAL 最新商品及多間廠商新作。",
-   "12 月 6 日幕張展覽館福音戰士 Wonder Festival 官方攤位公開展示模型名單，包括 EVA GLOBAL 最新商品同多間廠商新作。",
-   "12 月 6 日幕张展览馆福音战士 Wonder Festival 官方摊位公开展示模型名单，包括 EVA GLOBAL 最新商品及多间厂商新作。",
-   "The official booth at Evangelion Wonder Festival on 6 December at Makuhari Messe revealed its figure lineup, including the latest EVA GLOBAL items and new works from several makers.",
-   "12月6日幕張メッセのエヴァンゲリオンワンフェス公式ブース展示フィギュア一覧が解禁され、EVA GLOBAL最新アイテムや各メーカーの新作が並んだ。",
-   "12월 6일 마쿠하리 멧세 에반게리온 원페스 공식 부스 전시 피규어 목록이 공개돼 EVA GLOBAL 최신 아이템과 각 메이커 신작이 전시됐다.",
-   "El stand oficial del Evangelion Wonder Festival del 6 de diciembre en Makuhari Messe reveló su lista de figuras, incluidos los últimos artículos EVA GLOBAL y novedades de varios fabricantes.",
-   "Le stand officiel de l'Evangelion Wonder Festival du 6 décembre au Makuhari Messe a dévoilé sa liste de figurines, dont les derniers articles EVA GLOBAL et des nouveautés de plusieurs fabricants."
-  ],
-  "p1": [
-   "日期／期間：2020-12-03",
-   "日期／期間：2020-12-03",
-   "日期／期间：2020-12-03",
-   "Date / Period: 2020-12-03",
-   "日付・期間：2020-12-03",
-   "날짜·기간：2020-12-03",
-   "Fecha / periodo: 2020-12-03",
-   "Date / période: 2020-12-03"
-  ]
- }
+  "coverage": {
+    "sourceImages": 31,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-25"
 }
