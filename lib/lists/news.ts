@@ -183,32 +183,25 @@ function renderPager(): void {
       aria: t('nw.pageForward20'),
     });
   });
-  /* Year row: third filter dimension, always visible. Filtered
-     views mark the selected year (or All years) and dim years
-     with no records under the current category x region;
-     unfiltered browsing marks the year section the page is in
-     (greatest start page not past the current page), matching
-     the server-rendered marker in lib/news.ts. */
+  /* Year row: third filter dimension, always visible. The marker
+     and summary name the actual year-filter scope: the selected
+     year in a filtered view, All years otherwise — unfiltered
+     browsing is all years on every page, so the year section a
+     page falls in is never marked as if selected (matching the
+     server-rendered marker in lib/news.ts). Filtered views also
+     dim years with no records under the current category x
+     region. */
   document.querySelectorAll<HTMLElement>('[data-newsyears]').forEach((nav) => {
     nav.hidden = false;
     const filtered = newsFiltered();
     const links = [...nav.querySelectorAll<HTMLAnchorElement>('[data-year]')];
-    const yearLinks = links.filter((a) => a.dataset.year !== 'all');
-    const sectionPage = Math.max(
-      0,
-      ...yearLinks
-        .map((a) => Number(a.dataset.yearPage))
-        .filter((n) => n <= page),
-    );
     const basePositions =
       filtered && newsManifest
         ? (newsManifest.filters[`${newsCat}-${newsRegion}`] ?? [])
         : null;
     links.forEach((a) => {
       const year = a.dataset.year!;
-      const current = filtered
-        ? year === newsYear
-        : year !== 'all' && Number(a.dataset.yearPage) === sectionPage;
+      const current = filtered ? year === newsYear : year === 'all';
       if (current) a.setAttribute('aria-current', 'true');
       else a.removeAttribute('aria-current');
       let empty = false;
@@ -225,14 +218,8 @@ function renderPager(): void {
     });
     const currentEl = nav.querySelector('[data-yearcurrent]');
     if (currentEl) {
-      currentEl.textContent = filtered
-        ? newsYear === 'all'
-          ? t('nw.yearAll')
-          : newsYear
-        : yearLinks
-            .filter((a) => Number(a.dataset.yearPage) === sectionPage)
-            .map((a) => a.dataset.year)
-            .join(' / ');
+      currentEl.textContent =
+        filtered && newsYear !== 'all' ? newsYear : t('nw.yearAll');
     }
   });
   document.querySelectorAll('[data-newspageinfo]').forEach((el) => {

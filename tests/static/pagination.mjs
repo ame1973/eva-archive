@@ -152,30 +152,37 @@ export function checkPagination({ ok, read, exists, requote, LANGS, NEWS_PAGES, 
           ),
         `${lang} news year jumps match data-derived start pages`,
       );
+      /* Unfiltered listing is all years on every page: no year
+         link is marked current (the All-years chip is, asserted
+         below) — the year section a page falls in must never
+         read as a selected year filter. */
       ok(
-        links[0].rest.includes('aria-current="true"') &&
-          links.slice(1).every((l) => !l.rest.includes('aria-current')),
-        `${lang} news page 1 marks newest year current`,
+        links.every((l) => !l.rest.includes('aria-current')),
+        `${lang} news page 1 marks no year current (unfiltered)`,
       );
     }
 
-    /* Deep page: current marker is the year section the page is in. */
+    /* Deep page: same — unfiltered, so no year section marker. */
     const deep = expectedYears[Math.floor(expectedYears.length / 2)];
     const deepHtml = requote(read(`zh-Hant/news/${deep.page}/index.html`));
-    const deepCurrent = yearLinks(deepHtml)
-      .filter((l) => l.rest.includes('aria-current="true"'))
-      .map((l) => l.year);
     ok(
-      deepCurrent.includes(deep.year),
-      `zh-Hant news page ${deep.page} marks ${deep.year} current`,
+      yearLinks(deepHtml).every((l) => !l.rest.includes('aria-current')) &&
+        deepHtml.includes(
+          '<a href="/zh-Hant/news/" data-year="all" data-year-page="1" aria-current="true">',
+        ),
+      `zh-Hant news page ${deep.page} marks All years current, no year`,
     );
 
     /* Collapsed year row (2026-12-20): native details, closed by
-       default, summary carries the localised label plus the current
-       year section; links stay in the static HTML. */
+       default, summary carries the localised label plus the actual
+       year-filter scope (All years when unfiltered, any page);
+       links stay in the static HTML. */
     const yearLabels = JSON.parse(
       fs.readFileSync('data/i18n/behind-news-quiz.json', 'utf8'),
     )['nw.yearLabel'];
+    const yearAllLabels = JSON.parse(
+      fs.readFileSync('data/i18n/behind-news-quiz.json', 'utf8'),
+    )['nw.yearAll'];
     const labelIndex = {
       'zh-Hant': 0,
       'zh-Hans': 2,
@@ -194,32 +201,30 @@ export function checkPagination({ ok, read, exists, requote, LANGS, NEWS_PAGES, 
       );
       ok(
         html.includes(
-          `<summary><span>${yearLabels[labelIndex[lang]]}</span> · <span data-yearcurrent>${expectedYears[0].year}</span></summary>`,
+          `<summary><span>${yearLabels[labelIndex[lang]]}</span> · <span data-yearcurrent>${yearAllLabels[labelIndex[lang]]}</span></summary>`,
         ),
-        `${lang} news year summary label + current year`,
+        `${lang} news year summary label + All years (unfiltered)`,
       );
     }
     ok(
       deepHtml.includes(
-        `<span data-yearcurrent>${deepCurrent.join(' / ')}</span>`,
+        `<span data-yearcurrent>${yearAllLabels[labelIndex['zh-Hant']]}</span>`,
       ),
-      `zh-Hant news page ${deep.page} summary shows current year section`,
+      `zh-Hant news page ${deep.page} summary shows All years (unfiltered)`,
     );
 
-    /* Year as third filter dimension: All-years chip first, static
-       hrefs kept; shared.json carries only year position ranges
-       (no third set of filter lists), and intersecting a category
-       x region list with a range matches the data-derived count. */
-    const yearAllLabels = JSON.parse(
-      fs.readFileSync('data/i18n/behind-news-quiz.json', 'utf8'),
-    )['nw.yearAll'];
+    /* Year as third filter dimension: All-years chip first (marked
+       current while unfiltered), static hrefs kept; shared.json
+       carries only year position ranges (no third set of filter
+       lists), and intersecting a category x region list with a
+       range matches the data-derived count. */
     for (const lang of LANGS) {
       const html = read(`${prefix(lang)}news/index.html`);
       ok(
         html.includes(
-          `<a href="/${prefix(lang)}news/" data-year="all" data-year-page="1"><span>${yearAllLabels[labelIndex[lang]]}</span></a>`,
+          `<a href="/${prefix(lang)}news/" data-year="all" data-year-page="1" aria-current="true"><span>${yearAllLabels[labelIndex[lang]]}</span></a>`,
         ),
-        `${lang} news year row All-years chip with localised label`,
+        `${lang} news year row All-years chip current with localised label`,
       );
     }
     const shared = JSON.parse(read('data/list/news/shared.json'));

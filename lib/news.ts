@@ -343,33 +343,26 @@ export const NEWS_YEAR_STARTS: NewsYearStart[] = newsYearStarts(
  *  Year is also the third filter dimension: with a category or
  *  region selected, the runtime intercepts these links and
  *  filters by year instead of navigating (data-year); the static
- *  hrefs stay for the unfiltered jump and for crawlers. The
- *  current section is the year with the greatest start page
- *  not past `page` (ties mark every year starting on that page).
- *  Hrefs are localised by lib/localize.ts; the client runtime
- *  re-marks the current year as it paginates (data-year-page). */
-export function newsYearNavHtml(page: number): string {
+ *  hrefs stay for the unfiltered jump and for crawlers.
+ *  Every static listing page is unfiltered (all years), whatever
+ *  page it is, so the summary and the aria-current marker always
+ *  name All years — never the year section the page happens to
+ *  fall in, which reads as if that year were selected. The
+ *  runtime re-marks only when a year filter is actually active.
+ *  Hrefs are localised by lib/localize.ts. */
+export function newsYearNavHtml(): string {
   const href = (n: number) => (n <= 1 ? '/news/' : `/news/${n}/`);
-  const sectionPage = Math.max(
-    0,
-    ...NEWS_YEAR_STARTS.filter((s) => s.page <= page).map((s) => s.page),
-  );
   const links =
-    `<a href="/news/" data-year="all" data-year-page="1"><span data-i18n="nw.yearAll">All years</span></a>` +
-    NEWS_YEAR_STARTS.map((s) => {
-      const current = s.page === sectionPage ? ' aria-current="true"' : '';
-      return `<a href="${href(s.page)}" data-year="${s.year}" data-year-page="${s.page}"${current}>${s.year}</a>`;
-    }).join('');
-  const currentYears = NEWS_YEAR_STARTS.filter(
-    (s) => s.page === sectionPage,
-  )
-    .map((s) => s.year)
-    .join(' / ');
+    `<a href="/news/" data-year="all" data-year-page="1" aria-current="true"><span data-i18n="nw.yearAll">All years</span></a>` +
+    NEWS_YEAR_STARTS.map(
+      (s) =>
+        `<a href="${href(s.page)}" data-year="${s.year}" data-year-page="${s.page}">${s.year}</a>`,
+    ).join('');
   /* Collapsed by default (native details: opens without JS, the
      year links stay in the static HTML for crawlers, click depth
-     unchanged). The summary names the current year section; the
-     runtime keeps it in sync as it paginates. */
-  return `<details class="newsyearnav" data-newsyears><summary><span data-i18n="nw.yearLabel">Browse news by year</span> · <span data-yearcurrent>${currentYears}</span></summary><nav class="newsyearlinks" aria-label="Browse news by year" data-i18n-aria="nw.yearLabel">${links}</nav></details>`;
+     unchanged). The summary names the actual year-filter scope;
+     unfiltered that is All years on every page. */
+  return `<details class="newsyearnav" data-newsyears><summary><span data-i18n="nw.yearLabel">Browse news by year</span> · <span data-yearcurrent data-i18n="nw.yearAll">All years</span></summary><nav class="newsyearlinks" aria-label="Browse news by year" data-i18n-aria="nw.yearLabel">${links}</nav></details>`;
 }
 
 /** Server-rendered pager links (real URLs, so pagination works
@@ -423,7 +416,7 @@ export function newsPageHtml(skeleton: string, page = 1): string {
   return skeleton
     .replace(
       '<nav class="newspager"',
-      () => `${newsYearNavHtml(safePage)}\n    <nav class="newspager"`,
+      () => `${newsYearNavHtml()}\n    <nav class="newspager"`,
     )
     .replace(
       '<!--NEWS_CARDS-->',

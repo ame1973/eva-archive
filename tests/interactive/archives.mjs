@@ -21,6 +21,12 @@ export async function checkArchives({ page, goto, ok }) {
   /* ---- news category + region filters ---- */
   await goto('/news/');
   await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+  /* Unfiltered listing is all years: the year summary says so,
+     never the newest year section the first page falls in. */
+  ok(
+    (await page.locator('[data-yearcurrent]').textContent()) === 'All years',
+    'news year summary shows All years when unfiltered',
+  );
   ok(true, 'news cards get bookmark buttons (share chunk loaded)');
   ok(
     (await page.locator('.newscard .sharebtn').count()) > 0,
@@ -116,6 +122,10 @@ export async function checkArchives({ page, goto, ok }) {
   );
   await page.waitForTimeout(600);
   ok(true, 'news clearing year keeps cat+region filter');
+  ok(
+    (await page.locator('[data-yearcurrent]').textContent()) === 'All years',
+    'news year summary back to All years after clearing year',
+  );
   /* Empty combination: clear empty state, zero count, dimmed year. */
   await goto('/news/?cat=all&region=hk&year=2008&page=1');
   await page.waitForFunction(
