@@ -1,83 +1,271 @@
 {
- "id": "eva-9012",
- "publishedAt": "2020-05-14",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/9012",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-05-14"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "EVA STORE 推出播州織聯動圍巾 EVANGELION STORE Releases Banshu-ori Collaboration Stoles エヴァストアより、伝統工芸 播州織とコラボのストールが登場！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/9012",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 5 月 14 日",
-   "2020 年 5 月 14 日",
-   "2020 年 5 月 14 日",
-   "14 May 2020",
-   "2020年5月14日",
-   "2020년 5월 14일",
-   "14 may 2020",
-   "14 mai 2020"
+  "id": "eva-9012",
+  "publishedAt": "2020-05-14",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/9012",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-05-14"
+    }
   ],
-  "t": [
-   "EVA STORE 推出播州織聯動圍巾",
-   "EVA STORE 推出播州織聯動圍巾",
-   "EVA STORE 推出播州织联动围巾",
-   "EVANGELION STORE Releases Banshu-ori Collaboration Stoles",
-   "エヴァストアより、伝統工芸 播州織とコラボのストールが登場！",
-   "에바 스토어, 전통공예 반슈오리 콜라보 스톨 등장",
-   "EVANGELION STORE lanza estolas en colaboración con Banshu-ori",
-   "EVANGELION STORE lance des étoles en collaboration Banshu-ori"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE 原創「播州織圍巾」登場，以日本傳統工藝播州織表現初號機、2 號機與 Mark.06 的機體色彩，各 10,800 日圓（未稅），約 85×180cm。",
-   "EVANGELION STORE 原創「播州織圍巾」登場，以日本傳統工藝播州織表現初號機、2 號機同 Mark.06 嘅機體色彩，各 10,800 日圓（未稅），約 85×180cm。",
-   "EVANGELION STORE 原创“播州织围巾”登场，以日本传统工艺播州织表现初号机、2 号机与 Mark.06 的机体色彩，各 10,800 日元（未税），约 85×180cm。",
-   "EVANGELION STORE original Banshu-ori stoles in Unit-01, Unit-02 and Mark.06 colours, ¥10,800 + tax each, approx. 85×180cm.",
-   "EVANGELION STOREオリジナル「播州織ストール」が初号機／2号機／Mark.06モデルで登場、各10,800円（＋税）、約85×180cm。",
-   "EVANGELION STORE 오리지널 '반슈오리 스톨'이 초호기/2호기/Mark.06 모델로 등장, 각 10,800엔(+세), 약 85×180cm.",
-   "Estolas originales Banshu-ori de EVANGELION STORE en colores Unidad-01, Unidad-02 y Mark.06, 10.800 ¥ + impuestos, aprox. 85×180 cm.",
-   "Étoles originales Banshu-ori d'EVANGELION STORE aux couleurs Unité-01, Unité-02 et Mark.06, 10 800 ¥ + taxe, env. 85×180 cm."
+  "search": "EVANGELION STORE 播州織 Banshu-ori 圍巾 ストール 伝統工芸 初號機 2號機 Mark.06 池袋 新宿 大阪 博多 箱根湯本えゔぁ屋 |cat.news",
+  "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5a3f41f5ebaa9b5135a596b85ebd09fe.webp",
+  "link": "https://www.eva-info.jp/9012",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 5 月 14 日",
+      "2020 年 5 月 14 日",
+      "2020 年 5 月 14 日",
+      "14 May 2020",
+      "2020年5月14日",
+      "2020년 5월 14일",
+      "14 may 2020",
+      "14 mai 2020"
+    ],
+    "t": [
+      "EVA STORE 推出播州織聯動圍巾",
+      "EVA STORE 推出播州織聯動圍巾",
+      "EVA STORE 推出播州织联动围巾",
+      "EVANGELION STORE Releases Banshu-ori Collaboration Stoles",
+      "エヴァストアより、伝統工芸 播州織とコラボのストールが登場！",
+      "에바 스토어, 전통공예 반슈오리 콜라보 스톨 등장",
+      "EVANGELION STORE lanza estolas en colaboración con Banshu-ori",
+      "EVANGELION STORE lance des étoles en collaboration Banshu-ori"
+    ],
+    "short": [
+      "EVANGELION STORE 原創「播州織圍巾」於2020年5月14日（星期四）公布發售中，以日本傳統工藝播州織表現初號機、2號機與 Mark.06 的機體色彩，各10,800日圓（未稅），約85×180cm。",
+      "EVANGELION STORE 原創「播州織圍巾」於2020年5月14日（星期四）公布發售中，以日本傳統工藝播州織表現初號機、2號機與 Mark.06 的機體色彩，各10,800日圓（未稅），約85×180cm。",
+      "EVANGELION STORE 原创“播州织围巾”于2020年5月14日（星期四）公布发售中，以日本传统工艺播州织表现初号机、2号机与 Mark.06 的机体色彩，各10,800日圆（未税），约85×180cm。",
+      "EVANGELION STORE original Banshu-ori stoles were announced on sale on Thursday 14 May 2020, using the Japanese traditional Banshu weaving craft in Unit-01, Unit-02 and Mark.06 colours, ¥10,800 before tax each, about 85x180cm.",
+      "EVANGELION STOREオリジナル「播州織ストール」が2020年5月14日（木）に発売中と発表され、日本の伝統工芸・播州織で初号機／2号機／Mark.06の機体カラーを表現、各10,800円（税抜）、約85×180cm。",
+      "EVANGELION STORE 오리지널 '반슈오리 스톨'이 2020년 5월 14일 목요일 판매 중으로 발표됐으며, 일본 전통공예 반슈오리로 초호기/2호기/Mark.06 기체 색상을 표현, 각 10,800엔(세별), 약 85×180cm이다.",
+      "Las estolas originales Banshu-ori de EVANGELION STORE se anunciaron a la venta el jueves 14 de mayo de 2020, con la artesanía tradicional japonesa Banshu en colores Unidad-01, Unidad-02 y Mark.06, 10.800 yenes sin impuestos cada una, unos 85×180 cm.",
+      "Les étoles originales Banshu-ori d'EVANGELION STORE ont été annoncées en vente le jeudi 14 mai 2020, avec l'artisanat traditionnel japonais Banshu aux couleurs Unité-01, Unité-02 et Mark.06, 10 800 yens hors taxe chacune, env. 85×180 cm."
+    ],
+    "full": [
+      "<h4>概要</h4><p>《福音戰士》與日本傳統工藝「播州織」聯動，EVANGELION STORE 原創「播州織圍巾」登場，2020年5月14日（星期四）公布時已在發售。共3款：初號機型、2號機型、Mark.06 型，各10,800日圓（未稅），尺寸約85×180cm。</p><h4>詳情</h4><p>播州織最大特徵是先染紗線、再以染好的紗線織出圖案的「先染織物」手法，各機體的標誌性機體色彩以美麗漸變表現。官方稱獨特製法令布料蓬鬆柔軟、具透明感，適合炎夏並為頸部帶來清涼印象。圖片為示意，實際商品可能看起來不同；數量有限，售完即止；規格與內容可能未預告更改；各店販售商品與庫存須向店舖查詢。</p><h4>相關資訊</h4><p>販售店舖：EVANGELION STORE（網上）、EVANGELION STORE TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）及箱根湯本えゔぁ屋（箱根）。公布時池袋／新宿／大阪／博多各店及箱根湯本えゔぁ屋因防止新型冠狀病毒感染擴大而臨時休店，恢復營業將於網站或 Twitter 公布。</p>",
+      "<h4>概要</h4><p>《福音戰士》與日本傳統工藝「播州織」聯動，EVANGELION STORE 原創「播州織圍巾」登場，2020年5月14日（星期四）公布時已在發售。共3款：初號機型、2號機型、Mark.06 型，各10,800日圓（未稅），尺寸約85×180cm。</p><h4>詳情</h4><p>播州織最大特徵是先染紗線、再以染好的紗線織出圖案的「先染織物」手法，各機體的標誌性機體色彩以美麗漸變表現。官方稱獨特製法令布料蓬鬆柔軟、具透明感，適合炎夏並為頸部帶來清涼印象。圖片為示意，實際商品可能看起來不同；數量有限，售完即止；規格與內容可能未預告更改；各店販售商品與庫存須向店舖查詢。</p><h4>相關資訊</h4><p>販售店舖：EVANGELION STORE（網上）、EVANGELION STORE TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）及箱根湯本えゔぁ屋（箱根）。公布時池袋／新宿／大阪／博多各店及箱根湯本えゔぁ屋因防止新型冠狀病毒感染擴大而臨時休店，恢復營業將於網站或 Twitter 公布。</p>",
+      "<h4>概要</h4><p>《福音战士》与日本传统工艺“播州织”联动，EVANGELION STORE 原创“播州织围巾”登场，2020年5月14日（星期四）公布时已在发售。共3款：初号机型、2号机型、Mark.06 型，各10,800日圆（未税），尺寸约85×180cm。</p><h4>详情</h4><p>播州织最大特征是先染纱线、再以染好的纱线织出图案的“先染织物”手法，各机体的标志性机体色彩以美丽渐变表现。官方称独特制法令布料蓬松柔软、具透明感，适合炎夏并为颈部带来清凉印象。图片为示意，实际商品可能看起来不同；数量有限，售完即止；规格与内容可能未预告更改；各店贩售商品与库存须向店舖查询。</p><h4>相关信息</h4><p>贩售店舖：EVANGELION STORE（网上）、EVANGELION STORE TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）及箱根汤本えゔぁ屋（箱根）。公布时池袋／新宿／大阪／博多各店及箱根汤本えゔぁ屋因防止新型冠状病毒感染扩大而临时休店，恢复营业将于网站或 Twitter 公布。</p>",
+      "<h4>Overview</h4><p>Evangelion collaborated with the Japanese traditional craft Banshu-ori, and the EVANGELION STORE original Banshu-ori stoles were already on sale when announced on Thursday 14 May 2020. Three models — Unit-01, Unit-02 and Mark.06 — cost ¥10,800 before tax each and measured about 85x180cm.</p><h4>Details</h4><p>Banshu-ori's defining technique dyes the yarn first, then weaves patterns from the dyed yarn; each unit's signature colours are expressed in beautiful gradations. The store said the unique method gives a fluffy, soft, translucent fabric suited to hot summer and a cool impression at the neck. Images are illustrative and the actual product may look different; quantities were limited while stocks lasted; specifications and contents could change without notice; items and stock were to be checked with each store.</p><h4>Related</h4><p>Stores: EVANGELION STORE online, EVANGELION STORE TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA, HAKATA and Hakone Yumoto Eva-ya (Hakone). At announcement the Ikebukuro, Shinjuku, Osaka and Hakata stores and Eva-ya were temporarily closed to prevent COVID-19 spread, with reopening to be announced on the website or Twitter.</p>",
+      "<h4>概要</h4><p>エヴァンゲリオンが日本の伝統工芸「播州織」とコラボレーションし、EVANGELION STOREオリジナル「播州織ストール」が登場、2020年5月14日（木）の発表時点で発売中だった。初号機／2号機／Mark.06の3種で、各10,800円（税抜）、約85×180cm。</p><h4>詳細</h4><p>播州織の一番の特徴である、糸を先に染め、染め上がった糸で柄を織る「先染め織物」という手法を用い、各機体の特徴的な機体カラーが美しいグラデーションで表現されている。独特の製法によりふんわりと柔らかい肌触りで透明感のある生地に仕上がり、暑い夏にも合い、首元に涼しげな印象を与えるとされた。画像はイメージで実際の商品と異なって見える場合があり、数量には限りがあり品切れの際は終了、仕様・内容は予告なく変更になる場合があり、取扱商品・在庫状況は各店舗へ問い合わせるよう案内された。</p><h4>関連情報</h4><p>販売店舗：EVANGELION STORE（オンライン）、EVANGELION STORE TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）、箱根湯本えゔぁ屋（箱根）。発表時点では池袋／新宿／大阪／博多および箱根湯本えゔぁ屋は新型コロナウイルス感染拡大予防のため臨時休店中で、営業再開はHPまたはTwitterで知らせるとされた。</p>",
+      "<h4>개요</h4><p>에반게리온이 일본 전통공예 '반슈오리'와 콜라보해 EVANGELION STORE 오리지널 '반슈오리 스톨'이 등장했고, 2020년 5월 14일 목요일 발표 시점에 이미 판매 중이었다. 초호기/2호기/Mark.06 3종, 각 10,800엔(세별), 약 85×180cm.</p><h4>상세</h4><p>반슈오리의 가장 큰 특징인, 실을 먼저 염색하고 염색된 실로 무늬를 짜는 '선염 직물' 기법을 사용해 각 기체의 특징적인 색상을 아름다운 그라데이션으로 표현했다. 독특한 제법으로 폭신하고 부드러운 촉감에 투명감 있는 원단이 되어 더운 여름에도 맞고 목가에 시원한 인상을 준다고 했다. 이미지는 예시로 실제 상품과 다르게 보일 수 있고, 수량이 한정돼 품절 시 종료되며, 사양·내용은 예고 없이 변경될 수 있고, 취급 상품·재고는 각 점포에 문의하도록 안내됐다.</p><h4>관련 정보</h4><p>판매 점포: EVANGELION STORE 온라인, EVANGELION STORE TOKYO-01(이케부쿠로), SHINJUKU(신주쿠), OSAKA(오사카), HAKATA(하카타), 하코네 유모토 에바야(하코네). 발표 시점에 이케부쿠로/신주쿠/오사카/하카타와 하코네 유모토 에바야는 코로나19 확산 방지를 위해 임시 휴점 중이었고, 영업 재개는 홈페이지나 Twitter로 알리기로 했다.</p>",
+      "<h4>Resumen</h4><p>Evangelion colaboró con la artesanía tradicional japonesa Banshu-ori y las estolas originales Banshu-ori de EVANGELION STORE ya estaban a la venta al anunciarse el jueves 14 de mayo de 2020. Tres modelos —Unidad-01, Unidad-02 y Mark.06— a 10.800 yenes sin impuestos cada uno, de unos 85×180 cm.</p><h4>Detalles</h4><p>La técnica definitoria de Banshu-ori tiñe primero el hilo y luego teje motivos con el hilo teñido; los colores característicos de cada unidad se expresan en bellos degradados. La tienda dijo que el método único da un tejido esponjoso, suave y translúcido, apto para el verano caluroso y con impresión fresca en el cuello. Las imágenes son ilustrativas y el producto real puede verse distinto; cantidades limitadas hasta agotar; especificaciones y contenido podían cambiar sin aviso; artículos y existencias debían consultarse en cada tienda.</p><h4>Relacionado</h4><p>Tiendas: EVANGELION STORE en línea, EVANGELION STORE TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA, HAKATA y Hakone Yumoto Eva-ya (Hakone). Al anunciarse, las tiendas de Ikebukuro, Shinjuku, Osaka y Hakata y Eva-ya estaban cerradas temporalmente para prevenir la COVID-19, con reapertura por anunciar en el sitio web o Twitter.</p>",
+      "<h4>Aperçu</h4><p>Evangelion a collaboré avec l'artisanat traditionnel japonais Banshu-ori et les étoles originales Banshu-ori d'EVANGELION STORE étaient déjà en vente lors de l'annonce le jeudi 14 mai 2020. Trois modèles — Unité-01, Unité-02 et Mark.06 — à 10 800 yens hors taxe chacun, environ 85×180 cm.</p><h4>Détails</h4><p>La technique caractéristique du Banshu-ori teint d'abord le fil, puis tisse des motifs avec le fil teint ; les couleurs signature de chaque unité s'expriment en beaux dégradés. La boutique indiquait que cette méthode unique donne un tissu moelleux, doux et translucide, adapté à l'été chaud et à l'impression fraîche au cou. Images indicatives, le produit réel peut paraître différent ; quantités limitées jusqu'à épuisement ; caractéristiques et contenu modifiables sans préavis ; articles et stocks à vérifier auprès de chaque magasin.</p><h4>Liens</h4><p>Magasins : EVANGELION STORE en ligne, EVANGELION STORE TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA, HAKATA et Hakone Yumoto Eva-ya (Hakone). À l'annonce, les magasins d'Ikebukuro, Shinjuku, Osaka et Hakata et Eva-ya étaient temporairement fermés pour prévenir la COVID-19, réouverture à annoncer sur le site ou Twitter.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE 原創「播州織圍巾」於2020年5月14日（星期四）公布發售中，以日本傳統工藝播州織表現初號機、2號機與 Mark.06 的機體色彩，各10,800日圓（未稅），約85×180cm。",
+      "EVANGELION STORE 原創「播州織圍巾」於2020年5月14日（星期四）公布發售中，以日本傳統工藝播州織表現初號機、2號機與 Mark.06 的機體色彩，各10,800日圓（未稅），約85×180cm。",
+      "EVANGELION STORE 原创“播州织围巾”于2020年5月14日（星期四）公布发售中，以日本传统工艺播州织表现初号机、2号机与 Mark.06 的机体色彩，各10,800日圆（未税），约85×180cm。",
+      "EVANGELION STORE original Banshu-ori stoles were announced on sale on Thursday 14 May 2020, using the Japanese traditional Banshu weaving craft in Unit-01, Unit-02 and Mark.06 colours, ¥10,800 before tax each, about 85x180cm.",
+      "EVANGELION STOREオリジナル「播州織ストール」が2020年5月14日（木）に発売中と発表され、日本の伝統工芸・播州織で初号機／2号機／Mark.06の機体カラーを表現、各10,800円（税抜）、約85×180cm。",
+      "EVANGELION STORE 오리지널 '반슈오리 스톨'이 2020년 5월 14일 목요일 판매 중으로 발표됐으며, 일본 전통공예 반슈오리로 초호기/2호기/Mark.06 기체 색상을 표현, 각 10,800엔(세별), 약 85×180cm이다.",
+      "Las estolas originales Banshu-ori de EVANGELION STORE se anunciaron a la venta el jueves 14 de mayo de 2020, con la artesanía tradicional japonesa Banshu en colores Unidad-01, Unidad-02 y Mark.06, 10.800 yenes sin impuestos cada una, unos 85×180 cm.",
+      "Les étoles originales Banshu-ori d'EVANGELION STORE ont été annoncées en vente le jeudi 14 mai 2020, avec l'artisanat traditionnel japonais Banshu aux couleurs Unité-01, Unité-02 et Mark.06, 10 800 yens hors taxe chacune, env. 85×180 cm."
+    ],
+    "p1": [
+      "價格：各¥10,800（未稅）／約85×180cm",
+      "價格：各¥10,800（未稅）／約85×180cm",
+      "价格：各¥10,800（未税）／约85×180cm",
+      "Price: ¥10,800 before tax each / about 85x180cm",
+      "価格：各10,800円（税抜）／約85×180cm",
+      "가격: 각 10,800엔(세별) / 약 85×180cm",
+      "Precio: 10.800 yenes sin impuestos / unos 85×180 cm",
+      "Prix : 10 800 yens hors taxe / env. 85×180 cm"
+    ],
+    "p2": [
+      "款式：初號機／2號機／Mark.06",
+      "款式：初號機／2號機／Mark.06",
+      "款式：初号机／2号机／Mark.06",
+      "Models: Unit-01 / Unit-02 / Mark.06",
+      "モデル：初号機／2号機／Mark.06",
+      "모델: 초호기/2호기/Mark.06",
+      "Modelos: Unidad-01 / Unidad-02 / Mark.06",
+      "Modèles : Unité-01 / Unité-02 / Mark.06"
+    ],
+    "gal1": [
+      "播州織圍巾初號機型摺疊展示",
+      "播州織圍巾初號機型摺疊展示",
+      "播州织围巾初号机型折叠展示",
+      "Banshu-ori stole Unit-01 model, folded display",
+      "播州織ストール初号機モデル、畳んだ展示",
+      "반슈오리 스톨 초호기 모델, 접은 전시",
+      "Estola Banshu-ori modelo Unidad-01, exhibición doblada",
+      "Étole Banshu-ori modèle Unité-01, présentation pliée"
+    ],
+    "gal2": [
+      "播州織圍巾2號機型摺疊展示",
+      "播州織圍巾2號機型摺疊展示",
+      "播州织围巾2号机型折叠展示",
+      "Banshu-ori stole Unit-02 model, folded display",
+      "播州織ストール2号機モデル、畳んだ展示",
+      "반슈오리 스톨 2호기 모델, 접은 전시",
+      "Estola Banshu-ori modelo Unidad-02, exhibición doblada",
+      "Étole Banshu-ori modèle Unité-02, présentation pliée"
+    ],
+    "gal3": [
+      "播州織圍巾Mark.06 型摺疊展示",
+      "播州織圍巾Mark.06 型摺疊展示",
+      "播州织围巾Mark.06 型折叠展示",
+      "Banshu-ori stole Mark.06 model, folded display",
+      "播州織ストールMark.06モデル、畳んだ展示",
+      "반슈오리 스톨 Mark.06 모델, 접은 전시",
+      "Estola Banshu-ori modelo Mark.06, exhibición doblada",
+      "Étole Banshu-ori modèle Mark.06, présentation pliée"
+    ],
+    "gal4": [
+      "播州織圍巾初號機型人體模型佩戴",
+      "播州織圍巾初號機型人體模型佩戴",
+      "播州织围巾初号机型人体模型佩戴",
+      "Banshu-ori stole Unit-01 model, on a mannequin",
+      "播州織ストール初号機モデル、マネキン着用",
+      "반슈오리 스톨 초호기 모델, 마네킹 착용",
+      "Estola Banshu-ori modelo Unidad-01, en maniquí",
+      "Étole Banshu-ori modèle Unité-01, sur mannequin"
+    ],
+    "gal5": [
+      "播州織圍巾2號機型人體模型佩戴",
+      "播州織圍巾2號機型人體模型佩戴",
+      "播州织围巾2号机型人体模型佩戴",
+      "Banshu-ori stole Unit-02 model, on a mannequin",
+      "播州織ストール2号機モデル、マネキン着用",
+      "반슈오리 스톨 2호기 모델, 마네킹 착용",
+      "Estola Banshu-ori modelo Unidad-02, en maniquí",
+      "Étole Banshu-ori modèle Unité-02, sur mannequin"
+    ],
+    "gal6": [
+      "播州織圍巾Mark.06 型人體模型佩戴",
+      "播州織圍巾Mark.06 型人體模型佩戴",
+      "播州织围巾Mark.06 型人体模型佩戴",
+      "Banshu-ori stole Mark.06 model, on a mannequin",
+      "播州織ストールMark.06モデル、マネキン着用",
+      "반슈오리 스톨 Mark.06 모델, 마네킹 착용",
+      "Estola Banshu-ori modelo Mark.06, en maniquí",
+      "Étole Banshu-ori modèle Mark.06, sur mannequin"
+    ],
+    "gal7": [
+      "播州織圍巾初號機型布料與流蘇特寫",
+      "播州織圍巾初號機型布料與流蘇特寫",
+      "播州织围巾初号机型布料与流苏特写",
+      "Banshu-ori stole Unit-01 model, fabric and fringe close-up",
+      "播州織ストール初号機モデル、生地とフリンジのアップ",
+      "반슈오리 스톨 초호기 모델, 원단과 술 클로즈업",
+      "Estola Banshu-ori modelo Unidad-01, primer plano de tejido y flecos",
+      "Étole Banshu-ori modèle Unité-01, gros plan tissu et franges"
+    ],
+    "gal8": [
+      "播州織圍巾2號機型布料與流蘇特寫",
+      "播州織圍巾2號機型布料與流蘇特寫",
+      "播州织围巾2号机型布料与流苏特写",
+      "Banshu-ori stole Unit-02 model, fabric and fringe close-up",
+      "播州織ストール2号機モデル、生地とフリンジのアップ",
+      "반슈오리 스톨 2호기 모델, 원단과 술 클로즈업",
+      "Estola Banshu-ori modelo Unidad-02, primer plano de tejido y flecos",
+      "Étole Banshu-ori modèle Unité-02, gros plan tissu et franges"
+    ],
+    "gal9": [
+      "播州織圍巾Mark.06 型布料與流蘇特寫",
+      "播州織圍巾Mark.06 型布料與流蘇特寫",
+      "播州织围巾Mark.06 型布料与流苏特写",
+      "Banshu-ori stole Mark.06 model, fabric and fringe close-up",
+      "播州織ストールMark.06モデル、生地とフリンジのアップ",
+      "반슈오리 스톨 Mark.06 모델, 원단과 술 클로즈업",
+      "Estola Banshu-ori modelo Mark.06, primer plano de tejido y flecos",
+      "Étole Banshu-ori modèle Mark.06, gros plan tissu et franges"
+    ],
+    "gal10": [
+      "播州織圍巾初號機型真人佩戴兩種圍法",
+      "播州織圍巾初號機型真人佩戴兩種圍法",
+      "播州织围巾初号机型真人佩戴两种围法",
+      "Banshu-ori stole Unit-01 model, worn two ways",
+      "播州織ストール初号機モデル、着用2パターン",
+      "반슈오리 스톨 초호기 모델, 착용 두 가지 방식",
+      "Estola Banshu-ori modelo Unidad-01, puesta de dos maneras",
+      "Étole Banshu-ori modèle Unité-01, portée de deux façons"
+    ],
+    "gal11": [
+      "播州織圍巾2號機型真人佩戴兩種圍法",
+      "播州織圍巾2號機型真人佩戴兩種圍法",
+      "播州织围巾2号机型真人佩戴两种围法",
+      "Banshu-ori stole Unit-02 model, worn two ways",
+      "播州織ストール2号機モデル、着用2パターン",
+      "반슈오리 스톨 2호기 모델, 착용 두 가지 방식",
+      "Estola Banshu-ori modelo Unidad-02, puesta de dos maneras",
+      "Étole Banshu-ori modèle Unité-02, portée de deux façons"
+    ],
+    "gal12": [
+      "播州織圍巾Mark.06 型真人佩戴兩種圍法",
+      "播州織圍巾Mark.06 型真人佩戴兩種圍法",
+      "播州织围巾Mark.06 型真人佩戴两种围法",
+      "Banshu-ori stole Mark.06 model, worn two ways",
+      "播州織ストールMark.06モデル、着用2パターン",
+      "반슈오리 스톨 Mark.06 모델, 착용 두 가지 방식",
+      "Estola Banshu-ori modelo Mark.06, puesta de dos maneras",
+      "Étole Banshu-ori modèle Mark.06, portée de deux façons"
+    ]
+  },
+  "related": [
+    "collab:b553"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE 原創「播州織圍巾」登場，以日本傳統工藝播州織表現初號機、2 號機與 Mark.06 的機體色彩，各 10,800 日圓（未稅），約 85×180cm。</p><h4>詳情</h4><p>播州織以先染紗線再織紋的「先染織物」手法織成漸變色彩，布料柔軟透薄，適合夏季；當時實體店因新冠疫情臨時休店，主要於網店發售。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 原創「播州織圍巾」登場，以日本傳統工藝播州織表現初號機、2 號機同 Mark.06 嘅機體色彩，各 10,800 日圓（未稅），約 85×180cm。</p><h4>詳情</h4><p>播州織以先染紗線再織紋嘅「先染織物」手法織成漸變色彩，布料柔軟透薄，適合夏季；當時實體店因新冠疫情臨時休店，主要喺網店發售。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 原创“播州织围巾”登场，以日本传统工艺播州织表现初号机、2 号机与 Mark.06 的机体色彩，各 10,800 日元（未税），约 85×180cm。</p><h4>详情</h4><p>播州织以先染纱线再织纹的“先染织物”手法织成渐变色彩，布料柔软透薄，适合夏季；当时实体店因新冠疫情临时休店，主要于网店发售。</p>",
-   "<h4>Overview</h4><p>EVANGELION STORE original Banshu-ori stoles in Unit-01, Unit-02 and Mark.06 colours, ¥10,800 + tax each, approx. 85×180cm.</p><h4>Details</h4><p>Yarn-dyed weaving creates soft, sheer gradient fabric suited to summer; physical stores were then temporarily closed for COVID prevention.</p>",
-   "<h4>概要</h4><p>EVANGELION STOREオリジナル「播州織ストール」が初号機／2号機／Mark.06モデルで登場、各10,800円（＋税）、約85×180cm。</p><h4>詳細</h4><p>糸を先に染めて織る先染め織物でグラデーションを表現し、柔らかく透明感のある生地で夏に最適。当時実店舗は新型コロナ対策で臨時休店中だった。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE 오리지널 '반슈오리 스톨'이 초호기/2호기/Mark.06 모델로 등장, 각 10,800엔(+세), 약 85×180cm.</p><h4>상세</h4><p>실을 먼저 염색해 짜는 선염 직물로 그라데이션을 표현, 부드럽고 투명한 원단으로 여름에 적합. 당시 실점포는 코로나 대책으로 임시 휴점 중이었다.</p>",
-   "<h4>Resumen</h4><p>Estolas originales Banshu-ori de EVANGELION STORE en colores Unidad-01, Unidad-02 y Mark.06, 10.800 ¥ + impuestos, aprox. 85×180 cm.</p><h4>Detalles</h4><p>El tejido con hilos teñidos crea degradados suaves y translúcidos para el verano; las tiendas físicas estaban cerradas temporalmente por la COVID.</p>",
-   "<h4>Aperçu</h4><p>Étoles originales Banshu-ori d'EVANGELION STORE aux couleurs Unité-01, Unité-02 et Mark.06, 10 800 ¥ + taxe, env. 85×180 cm.</p><h4>Détails</h4><p>Le tissage de fils teints crée des dégradés doux et transparents pour l'été ; les boutiques physiques étaient alors fermées temporairement pour la COVID.</p>"
+  "images": [
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-33c9440deb6c55ea6110d9d4684333ba.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bdfd88f6e9e6d94e0225203a3d912b23.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3293920d3740450f5e5a8506ea7a552e.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4d8489756f2bb33900583596b78a4280.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aba6d81178eb79ac7e8c2bfff01a3fec.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3eb9f5e5b94099aba326da9a0a1ba665.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bf16864ccd159f1005d0a5bd43480ca3.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8dfb1a9468f3f7c6ecc4a04dca19a6bd.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-35fe23e63e516e58db4b971c109c768d.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9246fed619484a11f236c72303a8f5f4.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-86a69e6efc9e49eaa2a206818c385f42.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ea35b60a3eeca399dec60ac085aa6cc6.webp",
+      "altKey": "gal12"
+    }
   ],
-  "d": [
-   "EVANGELION STORE 原創「播州織圍巾」登場，以日本傳統工藝播州織表現初號機、2 號機與 Mark.06 的機體色彩，各 10,800 日圓（未稅），約 85×180cm。",
-   "EVANGELION STORE 原創「播州織圍巾」登場，以日本傳統工藝播州織表現初號機、2 號機同 Mark.06 嘅機體色彩，各 10,800 日圓（未稅），約 85×180cm。",
-   "EVANGELION STORE 原创“播州织围巾”登场，以日本传统工艺播州织表现初号机、2 号机与 Mark.06 的机体色彩，各 10,800 日元（未税），约 85×180cm。",
-   "EVANGELION STORE original Banshu-ori stoles in Unit-01, Unit-02 and Mark.06 colours, ¥10,800 + tax each, approx. 85×180cm.",
-   "EVANGELION STOREオリジナル「播州織ストール」が初号機／2号機／Mark.06モデルで登場、各10,800円（＋税）、約85×180cm。",
-   "EVANGELION STORE 오리지널 '반슈오리 스톨'이 초호기/2호기/Mark.06 모델로 등장, 각 10,800엔(+세), 약 85×180cm.",
-   "Estolas originales Banshu-ori de EVANGELION STORE en colores Unidad-01, Unidad-02 y Mark.06, 10.800 ¥ + impuestos, aprox. 85×180 cm.",
-   "Étoles originales Banshu-ori d'EVANGELION STORE aux couleurs Unité-01, Unité-02 et Mark.06, 10 800 ¥ + taxe, env. 85×180 cm."
-  ],
-  "p1": [
-   "日期／期間：2020-05-14",
-   "日期／期間：2020-05-14",
-   "日期／期间：2020-05-14",
-   "Date / Period: 2020-05-14",
-   "日付・期間：2020-05-14",
-   "날짜·기간：2020-05-14",
-   "Fecha / periodo: 2020-05-14",
-   "Date / période: 2020-05-14"
-  ]
- }
+  "coverage": {
+    "sourceImages": 13,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-26"
 }

@@ -1,87 +1,193 @@
 {
- "id": "eva-8881",
- "publishedAt": "2020-05-02",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8881",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-05-02"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "《福音戰士》×怪物彈珠聯動第 4 彈 5 月 2 日開始 Evangelion x Monster Strike Collaboration Vol. 4 Begins 2 May コラボ第4弾が本日5月2日（土）よりスタート！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/8881",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 5 月 2 日",
-   "2020 年 5 月 2 日",
-   "2020 年 5 月 2 日",
-   "2 May 2020",
-   "2020年5月2日",
-   "2020년 5월 2일",
-   "2 may 2020",
-   "2 mai 2020"
+  "id": "eva-8881",
+  "publishedAt": "2020-05-02",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-05-02",
+    "end": "2020-05-17"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8881",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-05-02"
+    }
   ],
-  "t": [
-   "《福音戰士》×怪物彈珠聯動第 4 彈 5 月 2 日開始",
-   "《福音戰士》×怪物彈珠聯動第 4 彈 5 月 2 日開始",
-   "《福音战士》×怪物弹珠联动第 4 弹 5 月 2 日开始",
-   "Evangelion x Monster Strike Collaboration Vol. 4 Begins 2 May",
-   "コラボ第4弾が本日5月2日（土）よりスタート！",
-   "『에반게리온』×몬스터 스트라이크 콜라보 제4탄 5월 2일 시작",
-   "La colaboración Evangelion x Monster Strike vol. 4 comienza el 2 de mayo",
-   "La collaboration Evangelion x Monster Strike vol. 4 débute le 2 mai"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "手機遊戲《怪物彈珠》與《福音戰士》聯動第 4 彈於 2020 年 5 月 2 日正午至 5 月 17 日上午 11 時 59 分舉行，首次開放聯動角色獸神化・改。",
-   "手機遊戲《怪物彈珠》同《福音戰士》聯動第 4 彈喺 2020 年 5 月 2 日正午至 5 月 17 日上午 11 時 59 分舉行，首次開放聯動角色獸神化・改。",
-   "手机游戏《怪物弹珠》与《福音战士》联动第 4 弹于 2020 年 5 月 2 日正午至 5 月 17 日上午 11 时 59 分举行，首次开放联动角色兽神化・改。",
-   "The fourth Evangelion collaboration in Monster Strike ran 2 May 12:00 to 17 May 11:59, 2020, first allowing collaboration characters' Beast God Evolution Kai.",
-   "「モンスターストライク」とのコラボ第4弾が2020年5月2日12:00～5月17日11:59に開催され、モンスト初のコラボキャラクターの獣神化・改が解禁された。",
-   "'몬스터 스트라이크'와의 콜라보 제4탄이 2020년 5월 2일 12:00~5월 17일 11:59에 개최돼, 콜라보 캐릭터의 수신화·개가 처음 해금됐다.",
-   "La cuarta colaboración de Evangelion en Monster Strike fue del 2 de mayo 12:00 al 17 de mayo 11:59 de 2020, permitiendo por primera vez la evolución Kai de personajes de colaboración.",
-   "La quatrième collaboration Evangelion dans Monster Strike a eu lieu du 2 mai 12h00 au 17 mai 11h59 2020, permettant pour la première fois l'évolution Kai des personnages de collaboration."
+  "search": "怪物彈珠 モンスターストライク Monster Strike 聯動第4彈 コラボ第4弾 獣神化・改 WILLE NERV 指令 超究極 始まり、そして終わり |cat.news",
+  "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cd31d449e6a9a17fc701c9667cdf067c.webp",
+  "link": "https://www.eva-info.jp/8881",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 5 月 2 日",
+      "2020 年 5 月 2 日",
+      "2020 年 5 月 2 日",
+      "2 May 2020",
+      "2020年5月2日",
+      "2020년 5월 2일",
+      "2 may 2020",
+      "2 mai 2020"
+    ],
+    "t": [
+      "《福音戰士》×怪物彈珠聯動第 4 彈 5 月 2 日開始",
+      "《福音戰士》×怪物彈珠聯動第 4 彈 5 月 2 日開始",
+      "《福音战士》×怪物弹珠联动第 4 弹 5 月 2 日开始",
+      "Evangelion x Monster Strike Collaboration Vol. 4 Begins 2 May",
+      "コラボ第4弾が本日5月2日（土）よりスタート！",
+      "『에반게리온』×몬스터 스트라이크 콜라보 제4탄 5월 2일 시작",
+      "La colaboración Evangelion x Monster Strike vol. 4 comienza el 2 de mayo",
+      "La collaboration Evangelion x Monster Strike vol. 4 débute le 2 mai"
+    ],
+    "short": [
+      "手機遊戲《怪物彈珠》與《福音戰士》聯動第4彈於2020年5月2日（星期六）12時至5月17日（星期日）11:59舉行，首次開放聯動角色獸神化・改，新角色5體及舊角色10體登場。",
+      "手機遊戲《怪物彈珠》與《福音戰士》聯動第4彈於2020年5月2日（星期六）12時至5月17日（星期日）11:59舉行，首次開放聯動角色獸神化・改，新角色5體及舊角色10體登場。",
+      "手机游戏《怪物弹珠》与《福音战士》联动第4弹于2020年5月2日（星期六）12时至5月17日（星期日）11:59举行，首次开放联动角色兽神化・改，新角色5体及旧角色10体登场。",
+      "The fourth Evangelion collaboration in Monster Strike ran from 12:00 on Saturday 2 May to 11:59 on Sunday 17 May 2020, first allowing collaboration characters' Beast God Evolution Kai, with five new and ten returning characters.",
+      "「モンスターストライク」とのコラボ第4弾が2020年5月2日（土）12:00～5月17日（日）11:59に開催され、モンスト初のコラボキャラクターの獣神化・改が解禁、新キャラ5体と過去キャラ10体が登場した。",
+      "'몬스터 스트라이크'와의 콜라보 제4탄이 2020년 5월 2일 토요일 12:00~5월 17일 일요일 11:59에 개최돼 콜라보 캐릭터의 수신화·개가 처음 해금됐으며, 신규 캐릭터 5체와 과거 캐릭터 10체가 등장했다.",
+      "La cuarta colaboración de Evangelion en Monster Strike fue de las 12:00 del sábado 2 de mayo a las 11:59 del domingo 17 de mayo de 2020, permitiendo por primera vez la evolución Kai de personajes de colaboración, con cinco personajes nuevos y diez que regresaban.",
+      "La quatrième collaboration Evangelion dans Monster Strike a eu lieu du samedi 2 mai 12h00 au dimanche 17 mai 11h59 2020, permettant pour la première fois l'évolution Kai des personnages de collaboration, avec cinq nouveaux personnages et dix de retour."
+    ],
+    "full": [
+      "<h4>概要</h4><p>手機應用程式《怪物彈珠》（モンスターストライク）與《福音戰士》聯動第4彈於2020年5月2日（星期六）12:00開始，舉行至5月17日（星期日）11:59。首次開放聯動角色獸神化・改：第1彈的「真嗣＆初號機」「明日香＆2號機」「麗＆零號機」可獸神化・改，其中「真嗣＆初號機」有「新たなる世界 碇シンジ」與「希望の槍 渚カヲル＆碇シンジ」兩種形態；明日香形態為「心火 式波・アスカ・ラングレー」，麗形態為「繋がる心 綾波レイ」，均於5月2日12:00解禁。第2彈角色「麗×天草四郎」「明日香×烏列爾」「薰×路西法」亦可獸神化。第4彈電視廣告同日開始播放，使用《新劇場版：序》《破》《Q》的角色台詞與多個名場面，介紹聯動角色與遊戲活動。</p><h4>詳情</h4><p>抽蛋「エヴァンゲリオン」同期舉行至5月17日11:59：新角色5體為真嗣＆麗（★6火）、赤木律子＆伊吹摩耶（★4水）、明日香＆真理（★6木）、葛城美里＆加持良治（★4光）、碇源堂＆冬月耕造（★6闇）；第1彈5體（明日香＆2號機、真嗣＆初號機、真理＆假設5號機、麗＆零號機、渚薰）及第2彈5體（真嗣×阿托斯、麗×天草四郎、真理×阿波羅X、明日香×烏列爾、薰×路西法）再登場，全15體出現概率提升，並有分期新角色／第1彈／第2彈概率再提升及5月4日起每日輪換的指定角色提升時段。★6新角色3體可獸神化，明日香＆真理的獸神化形態「WILLE アスカ＆マリ」持有新能力「超レーザーストップ」，可承受敵方雷射攻擊並回復 HP。</p><h4>詳情</h4><p>聯動任務：第3、第4、第5、第7、第8使徒任務同期登場，初次全階段通關每任務可得寶珠5個，5任務合計最多25個；「超究極」任務「始まり、そして終わり」於5月5日（星期二）21時至5月17日11:59期間隨時出現，通關超究極可得「仕組まれた運命の少年カヲル」（★5，進化後「カヲル＆リリス」★6），只可無續關通關、無回復愛心、不可用部分道具。過去聯動任務亦再登場，包括第1／2彈任務進入「追憶の書庫」及第3彈「始まりの儀式」常時出現。通關次數獎勵及分數報酬5倍「SP ボーナス」亦同期實施。</p><h4>詳情</h4><p>「WILLE/NERVからの指令」於5月2日12:00至5月19日（星期二）23:59舉行：選擇 WILLE（低難度）或 NERV（高難度）組織，指令每日4:00逐一解鎖（5月2日至11日各10條），達成可得聯動限定角色「マリ＆8号機β臨時戦闘形態」（★6，每達成指令01至08之一得10體、最多80體）、限定「グッジョブ」、道具及組織勳章；選定組織後須全指令通關才可挑戰另一組織。登入獎勵可得限定角色、寶珠及「トク玉」（可抽1次新角色概率提升抽蛋）。部分舊聯動角色於4月30日（星期四）17時起上方修正。</p><h4>相關資訊</h4><p>詳情見《怪物彈珠》官方頁：<a href=\"https://www.monster-strike.com/news/20200427_3.html\">monster-strike.com</a>（2020年4月27日公布、其後追記至5月18日）。</p>",
+      "<h4>概要</h4><p>手機應用程式《怪物彈珠》（モンスターストライク）與《福音戰士》聯動第4彈於2020年5月2日（星期六）12:00開始，舉行至5月17日（星期日）11:59。首次開放聯動角色獸神化・改：第1彈的「真嗣＆初號機」「明日香＆2號機」「麗＆零號機」可獸神化・改，其中「真嗣＆初號機」有「新たなる世界 碇シンジ」與「希望の槍 渚カヲル＆碇シンジ」兩種形態；明日香形態為「心火 式波・アスカ・ラングレー」，麗形態為「繋がる心 綾波レイ」，均於5月2日12:00解禁。第2彈角色「麗×天草四郎」「明日香×烏列爾」「薰×路西法」亦可獸神化。第4彈電視廣告同日開始播放，使用《新劇場版：序》《破》《Q》的角色台詞與多個名場面，介紹聯動角色與遊戲活動。</p><h4>詳情</h4><p>抽蛋「エヴァンゲリオン」同期舉行至5月17日11:59：新角色5體為真嗣＆麗（★6火）、赤木律子＆伊吹摩耶（★4水）、明日香＆真理（★6木）、葛城美里＆加持良治（★4光）、碇源堂＆冬月耕造（★6闇）；第1彈5體（明日香＆2號機、真嗣＆初號機、真理＆假設5號機、麗＆零號機、渚薰）及第2彈5體（真嗣×阿托斯、麗×天草四郎、真理×阿波羅X、明日香×烏列爾、薰×路西法）再登場，全15體出現概率提升，並有分期新角色／第1彈／第2彈概率再提升及5月4日起每日輪換的指定角色提升時段。★6新角色3體可獸神化，明日香＆真理的獸神化形態「WILLE アスカ＆マリ」持有新能力「超レーザーストップ」，可承受敵方雷射攻擊並回復 HP。</p><h4>詳情</h4><p>聯動任務：第3、第4、第5、第7、第8使徒任務同期登場，初次全階段通關每任務可得寶珠5個，5任務合計最多25個；「超究極」任務「始まり、そして終わり」於5月5日（星期二）21時至5月17日11:59期間隨時出現，通關超究極可得「仕組まれた運命の少年カヲル」（★5，進化後「カヲル＆リリス」★6），只可無續關通關、無回復愛心、不可用部分道具。過去聯動任務亦再登場，包括第1／2彈任務進入「追憶の書庫」及第3彈「始まりの儀式」常時出現。通關次數獎勵及分數報酬5倍「SP ボーナス」亦同期實施。</p><h4>詳情</h4><p>「WILLE/NERVからの指令」於5月2日12:00至5月19日（星期二）23:59舉行：選擇 WILLE（低難度）或 NERV（高難度）組織，指令每日4:00逐一解鎖（5月2日至11日各10條），達成可得聯動限定角色「マリ＆8号機β臨時戦闘形態」（★6，每達成指令01至08之一得10體、最多80體）、限定「グッジョブ」、道具及組織勳章；選定組織後須全指令通關才可挑戰另一組織。登入獎勵可得限定角色、寶珠及「トク玉」（可抽1次新角色概率提升抽蛋）。部分舊聯動角色於4月30日（星期四）17時起上方修正。</p><h4>相關資訊</h4><p>詳情見《怪物彈珠》官方頁：<a href=\"https://www.monster-strike.com/news/20200427_3.html\">monster-strike.com</a>（2020年4月27日公布、其後追記至5月18日）。</p>",
+      "<h4>概要</h4><p>手机应用程式《怪物弹珠》（モンスターストライク）与《福音战士》联动第4弹于2020年5月2日（星期六）12:00开始，举行至5月17日（星期日）11:59。首次开放联动角色兽神化・改：第1弹的“真嗣＆初号机”“明日香＆2号机”“丽＆零号机”可兽神化・改，其中“真嗣＆初号机”有“新たなる世界 碇シンジ”与“希望の枪 渚カヲル＆碇シンジ”两种形态；明日香形态为“心火 式波・アスカ・ラングレー”，丽形态为“繋がる心 绫波レイ”，均于5月2日12:00解禁。第2弹角色“丽×天草四郎”“明日香×乌列尔”“薰×路西法”亦可兽神化。第4弹电视广告同日开始播放，使用《新剧场版：序》《破》《Q》的角色台词与多个名场面，介绍联动角色与游戏活动。</p><h4>详情</h4><p>抽蛋“エヴァンゲリオン”同期举行至5月17日11:59：新角色5体为真嗣＆丽（★6火）、赤木律子＆伊吹摩耶（★4水）、明日香＆真理（★6木）、葛城美里＆加持良治（★4光）、碇源堂＆冬月耕造（★6暗）；第1弹5体（明日香＆2号机、真嗣＆初号机、真理＆假设5号机、丽＆零号机、渚薰）及第2弹5体（真嗣×阿托斯、丽×天草四郎、真理×阿波罗X、明日香×乌列尔、薰×路西法）再登场，全15体出现概率提升，并有分期新角色／第1弹／第2弹概率再提升及5月4日起每日轮换的指定角色提升时段。★6新角色3体可兽神化，明日香＆真理的兽神化形态“WILLE アスカ＆マリ”持有新能力“超レーザーストップ”，可承受敌方雷射攻击并回复 HP。</p><h4>详情</h4><p>联动任务：第3、第4、第5、第7、第8使徒任务同期登场，初次全阶段通关每任务可得宝珠5个，5任务合计最多25个；“超究极”任务“始まり、そして终わり”于5月5日（星期二）21时至5月17日11:59期间随时出现，通关超究极可得“仕组まれた运命の少年カヲル”（★5，进化后“カヲル＆リリス”★6），只可无续关通关、无回复爱心、不可用部分道具。过去联动任务亦再登场，包括第1／2弹任务进入“追忆の书库”及第3弹“始まりの仪式”常时出现。通关次数奖励及分数报酬5倍“SP ボーナス”亦同期实施。</p><h4>详情</h4><p>“WILLE/NERVからの指令”于5月2日12:00至5月19日（星期二）23:59举行：选择 WILLE（低难度）或 NERV（高难度）组织，指令每日4:00逐一解锁（5月2日至11日各10条），达成可得联动限定角色“マリ＆8号机β临时戦闘形态”（★6，每达成指令01至08之一得10体、最多80体）、限定“グッジョブ”、道具及组织勋章；选定组织后须全指令通关才可挑战另一组织。登入奖励可得限定角色、宝珠及“トク玉”（可抽1次新角色概率提升抽蛋）。部分旧联动角色于4月30日（星期四）17时起上方修正。</p><h4>相关信息</h4><p>详情见《怪物弹珠》官方页：<a href=\"https://www.monster-strike.com/news/20200427_3.html\">monster-strike.com</a>（2020年4月27日公布、其后追记至5月18日）。</p>",
+      "<h4>Overview</h4><p>The fourth Evangelion collaboration in the smartphone app Monster Strike began at 12:00 on Saturday 2 May 2020 and ran to 11:59 on Sunday 17 May. For the first time collaboration characters could undergo Beast God Evolution Kai: Vol.1's Shinji & Unit-01, Asuka & Unit-02 and Rei & Unit-00, with Shinji & Unit-01 having two forms, 'New World Shinji Ikari' and 'Spear of Hope Kaworu Nagisa & Shinji Ikari'; Asuka's form was 'Heart Flame Asuka Shikinami Langley' and Rei's 'Connected Heart Rei Ayanami', all unlocked at 12:00 on 2 May. Vol.2 characters Rei x Amakusa Shiro, Asuka x Uriel and Kaworu x Lucifer could also Beast God Evolve. The TV commercial began airing the same day, using lines and famous scenes from Evangelion: 1.0, 2.0 and 3.0 to introduce the characters and game events.</p><h4>Details</h4><p>The Evangelion gacha ran to 11:59 on 17 May: five new characters — Shinji & Rei (6-star fire), Ritsuko Akagi & Maya Ibuki (4-star water), Asuka & Mari (6-star wood), Misato Katsuragi & Ryoji Kaji (4-star light), Gendo Ikari & Kozo Fuyutsuki (6-star dark) — plus five Vol.1 (Asuka & Unit-02, Shinji & Unit-01, Mari & Provisional Unit-05, Rei & Unit-00, Kaworu Nagisa) and five Vol.2 (Shinji x Athos, Rei x Amakusa Shiro, Mari x Apollo X, Asuka x Uriel, Kaworu x Lucifer) returning, all 15 at boosted rates, with further boosted periods for new, Vol.1 and Vol.2 groups and daily rotating featured characters from 4 May. The three new 6-stars could Beast God Evolve; Asuka & Mari's form 'WILLE Asuka & Mari' had the new ability Super Laser Stop, taking enemy laser attacks and recovering HP.</p><h4>Details</h4><p>Collaboration quests for the 3rd, 4th, 5th, 7th and 8th Angels ran in the period, with 5 orbs for first clearing all stages of each quest, up to 25 for five quests; the super-ultimate quest 'Beginning, and End' appeared at times from 21:00 on Tuesday 5 May to 11:59 on 17 May, clearing its super-ultimate stage giving 'Kaworu, Boy of Engineered Fate' (5-star, evolving to Kaworu & Lilith 6-star), no-continue only, no recovery hearts and some items unusable. Past collaboration quests also returned, Vol.1/2 quests in the Reminiscence Archive and Vol.3's 'Rite of Beginning' always available. Clear-count bonuses and 5x SP score bonuses also ran.</p><h4>Details</h4><p>'Orders from WILLE/NERV' ran from 12:00 on 2 May to 23:59 on Tuesday 19 May: choose WILLE (low difficulty) or NERV (high), orders unlocking one daily at 04:00 (ten each from 2 to 11 May), rewards including limited character Mari & Unit-08β Temporary Combat Form (6-star, 10 per order 01-08 cleared, up to 80), limited Good Job stamps, items and organisation medals; the other organisation could be challenged only after clearing all orders of the chosen one. Login rewards gave the limited character, orbs and a Toku-dama for one boosted new-character gacha pull. Some past collaboration characters were buffed from about 17:00 on Thursday 30 April.</p><h4>Related</h4><p>Details on the official Monster Strike page: <a href=\"https://www.monster-strike.com/news/20200427_3.html\">monster-strike.com</a> (published 27 April 2020, updated to 18 May).</p>",
+      "<h4>概要</h4><p>スマホアプリ「モンスターストライク」とエヴァンゲリオンのコラボ第4弾が2020年5月2日（土）12:00にスタートし、5月17日（日）11:59まで開催された。モンスト初の試みとしてコラボキャラクターの獣神化・改が解禁され、第1弾の「シンジ＆初号機」「アスカ＆2号機」「レイ＆零号機」が獣神化・改可能に。「シンジ＆初号機」は「新たなる世界 碇シンジ」と「希望の槍 渚カヲル＆碇シンジ」の2通り、アスカは「心火 式波・アスカ・ラングレー」、レイは「繋がる心 綾波レイ」で、いずれも5月2日12:00解禁。第2弾の「レイ×天草四郎」「アスカ×ウリエル」「カヲル×ルシファー」も獣神化可能になった。TVCMも同日から放映され、『ヱヴァンゲリヲン新劇場版：序・破・Q』のセリフや名場面でコラボキャラクターやゲームイベントを紹介した。</p><h4>詳細</h4><p>ガチャ「エヴァンゲリオン」も5月17日11:59まで開催。新キャラクター5体はシンジ＆レイ（★6火）、赤木リツコ＆伊吹マヤ（★4水）、アスカ＆マリ（★6木）、葛城ミサト＆加持リョウジ（★4光）、碇ゲンドウ＆冬月コウゾウ（★6闇）。第1弾5体（アスカ＆2号機、シンジ＆初号機、マリ＆仮設5号機、レイ＆零号機、渚カヲル）と第2弾5体（シンジ×アトス、レイ×天草四郎、マリ×アポロX、アスカ×ウリエル、カヲル×ルシファー）も再登場し、全15体の出現確率がUP、期間により新キャラ／第1弾／第2弾の確率さらにUPや5月4日から日替わりのピックアップも設定された。★6新キャラ3体は獣神化可能で、アスカ＆マリの「WILLE アスカ＆マリ」は敵レーザーを受け止めてHP回復する新アビリティ「超レーザーストップ」を持つ。</p><h4>詳細</h4><p>コラボクエストでは第3・第4・第5・第7・第8使徒が登場し、各クエスト全ステージ初クリアでオーブ5個、5つで最大25個。超究極クエスト「始まり、そして終わり」は5月5日（火）21:00〜5月17日11:59の期間中に随時出現し、超究極クリアで「仕組まれた運命の少年カヲル」（★5、進化後「カヲル＆リリス」★6）が入手可能。ノーコンテニューでのみクリア可能でハート出現なし、一部アイテム使用不可。過去クエストも再登場し、第1・2弾は「追憶の書庫」、第3弾「始まりの儀式」は常時出現。クリア回数ボーナスとスコア報酬5倍のSPボーナスも実施された。</p><h4>詳細</h4><p>「WILLE/NERVからの指令」は5月2日12:00〜5月19日（火）23:59開催。WILLE（難易度低）かNERV（難易度高）を選び、指令は毎日4:00に1つずつ解放（5月2日〜11日に各10個）。報酬には限定キャラ「マリ＆8号機β臨時戦闘形態」（★6、指令01〜08達成ごとに10体、最大80体）、限定グッジョブ、アイテム、組織勲章があり、選んだ組織の全指令クリア後に他方へ挑戦できた。ログインで限定キャラ、オーブ、新キャラ確率UPガチャを1回引けるトク玉も入手可能。一部過去コラボキャラは4月30日（木）17:00頃から上方修正された。</p><h4>関連情報</h4><p>詳細はモンスト公式サイト：<a href=\"https://www.monster-strike.com/news/20200427_3.html\">monster-strike.com</a>（2020年4月27日掲載、5月18日まで追記）。</p>",
+      "<h4>개요</h4><p>스마트폰 앱 '몬스터 스트라이크'와 에반게리온의 콜라보 제4탄이 2020년 5월 2일 토요일 12:00에 시작해 5월 17일 일요일 11:59까지 개최됐다. 몬스트 최초로 콜라보 캐릭터의 수신화·개가 해금돼 제1탄의 '신지&초호기' '아스카&2호기' '레이&영호기'가 수신화·개 가능해졌다. '신지&초호기'는 '새로운 세계 이카리 신지'와 '희망의 창 나기사 카오루&이카리 신지' 두 가지, 아스카는 '심화 시키나미 아스카 랑그레이', 레이는 '이어지는 마음 아야나미 레이'로 모두 5월 2일 12:00 해금됐다. 제2탄의 '레이×아마쿠사 시로' '아스카×우리엘' '카오루×루시퍼'도 수신화 가능해졌다. TV CM도 같은 날부터 방영돼 『에반게리온 신극장판 서·파·Q』의 대사와 명장면으로 콜라보 캐릭터와 게임 이벤트를 소개했다.</p><h4>상세</h4><p>가챠 '에반게리온'도 5월 17일 11:59까지 개최됐다. 신규 캐릭터 5체는 신지&레이(★6 화), 아카기 리츠코&이부키 마야(★4 수), 아스카&마리(★6 목), 카츠라기 미사토&카지 료지(★4 광), 이카리 겐도&후유츠키 코조(★6 암). 제1탄 5체(아스카&2호기, 신지&초호기, 마리&가설 5호기, 레이&영호기, 나기사 카오루)와 제2탄 5체(신지×아토스, 레이×아마쿠사 시로, 마리×아폴로 X, 아스카×우리엘, 카오루×루시퍼)도 재등장해 전 15체 출현 확률이 상승했고, 기간별로 신규/제1탄/제2탄 확률 추가 상승과 5월 4일부터 일별 픽업도 설정됐다. ★6 신규 캐릭터 3체는 수신화 가능하며 아스카&마리의 'WILLE 아스카&마리'는 적 레이저를 받아 HP를 회복하는 새 어빌리티 '초 레이저 스톱'을 가진다.</p><h4>상세</h4><p>콜라보 퀘스트에서는 제3·제4·제5·제7·제8사도가 등장했고 각 퀘스트 전 스테이지 첫 클리어 시 오브 5개, 5개로 최대 25개를 받았다. 초궁극 퀘스트 '시작, 그리고 끝'은 5월 5일 화요일 21:00~5월 17일 11:59 기간 중 수시로 등장했고 초궁극 클리어 시 '꾸며진 운명의 소년 카오루'(★5, 진화 후 '카오루&릴리스' ★6)를 얻을 수 있었다. 노컨티뉴로만 클리어 가능하고 하트 출현이 없으며 일부 아이템 사용 불가. 과거 퀘스트도 재등장해 제1·2탄은 '추억의 서고', 제3탄 '시작의 의식'은 상시 등장했다. 클리어 횟수 보너스와 스코어 보상 5배 SP 보너스도 실시됐다.</p><h4>상세</h4><p>'WILLE/NERV로부터의 지령'은 5월 2일 12:00~5월 19일 화요일 23:59 개최됐다. WILLE(난이도 낮음)나 NERV(난이도 높음)를 선택하고 지령은 매일 4:00에 하나씩 해금됐다(5월 2일~11일 각 10개). 보상에는 한정 캐릭터 '마리&8호기β 임시 전투 형태'(★6, 지령 01~08 달성마다 10체, 최대 80체), 한정 굿잡, 아이템, 조직 훈장이 있었고 선택한 조직의 전 지령 클리어 후 다른 쪽에 도전할 수 있었다. 로그인으로 한정 캐릭터, 오브, 신규 캐릭터 확률 상승 가챠를 1회 뽑을 수 있는 토쿠타마도 얻을 수 있었다. 일부 과거 콜라보 캐릭터는 4월 30일 목요일 17:00경부터 상향 조정됐다.</p><h4>관련 정보</h4><p>자세한 내용은 몬스트 공식 사이트: <a href=\"https://www.monster-strike.com/news/20200427_3.html\">monster-strike.com</a>(2020년 4월 27일 게재, 5월 18일까지 추기).</p>",
+      "<h4>Resumen</h4><p>La cuarta colaboración de Evangelion en la aplicación Monster Strike comenzó a las 12:00 del sábado 2 de mayo de 2020 y duró hasta las 11:59 del domingo 17 de mayo. Por primera vez los personajes de colaboración pudieron evolucionar Kai: Shinji y Unidad-01, Asuka y Unidad-02 y Rei y Unidad-00 del vol. 1, con Shinji y Unidad-01 en dos formas, «Nuevo Mundo Shinji Ikari» y «Lanza de la Esperanza Kaworu Nagisa y Shinji Ikari»; Asuka como «Llama del Corazón Asuka Shikinami Langley» y Rei como «Corazón Conectado Rei Ayanami», todo desbloqueado a las 12:00 del 2 de mayo. Rei x Amakusa Shiro, Asuka x Uriel y Kaworu x Lucifer del vol. 2 también pudieron evolucionar. El anuncio de TV comenzó el mismo día con diálogos y escenas de Evangelion: 1.0, 2.0 y 3.0.</p><h4>Detalles</h4><p>El gacha Evangelion duró hasta las 11:59 del 17 de mayo: cinco nuevos —Shinji y Rei (6 estrellas fuego), Ritsuko Akagi y Maya Ibuki (4 agua), Asuka y Mari (6 madera), Misato Katsuragi y Ryoji Kaji (4 luz), Gendo Ikari y Kozo Fuyutsuki (6 oscuridad)— más cinco del vol. 1 (Asuka y Unidad-02, Shinji y Unidad-01, Mari y Unidad Provisional-05, Rei y Unidad-00, Kaworu Nagisa) y cinco del vol. 2 (Shinji x Athos, Rei x Amakusa Shiro, Mari x Apollo X, Asuka x Uriel, Kaworu x Lucifer), los 15 con probabilidad aumentada, con periodos extra para grupos nuevos, vol. 1 y vol. 2 y destacados diarios desde el 4 de mayo. Los tres nuevos de 6 estrellas podían evolucionar; «WILLE Asuka y Mari» tenía la nueva habilidad Super Laser Stop, que recibe láseres enemigos y recupera HP.</p><h4>Detalles</h4><p>Misiones de colaboración de los Ángeles 3.º, 4.º, 5.º, 7.º y 8.º, con 5 orbes por completar por primera vez todas las fases de cada misión, hasta 25 por cinco; la misión superdefinitiva «Comienzo, y fin» apareció entre las 21:00 del martes 5 de mayo y las 11:59 del 17, y completarla daba «Kaworu, chico del destino diseñado» (5 estrellas, evoluciona a Kaworu y Lilith 6), solo sin continuar, sin corazones y con algunos objetos inutilizables. Volvieron misiones pasadas, vol. 1/2 en el Archivo de Recuerdos y «Rito del comienzo» del vol. 3 siempre disponible. También hubo bonos por número de completados y SP x5.</p><h4>Detalles</h4><p>«Órdenes de WILLE/NERV» del 2 de mayo 12:00 al martes 19 de mayo 23:59: elegir WILLE (fácil) o NERV (difícil), órdenes desbloqueadas una diaria a las 04:00 (diez cada una del 2 al 11 de mayo), recompensas con Mari y Unidad-08β Forma de Combate Temporal (6 estrellas, 10 por orden 01-08, hasta 80), sellos Good Job limitados, objetos y medallas; la otra organización solo tras completar todas las órdenes elegidas. El inicio de sesión daba el personaje limitado, orbes y una Toku-dama para un gacha aumentado. Algunos personajes pasados fueron mejorados desde las 17:00 del jueves 30 de abril.</p><h4>Relacionado</h4><p>Detalles en la página oficial de Monster Strike: <a href=\"https://www.monster-strike.com/news/20200427_3.html\">monster-strike.com</a> (27 de abril de 2020, actualizado hasta el 18 de mayo).</p>",
+      "<h4>Aperçu</h4><p>La quatrième collaboration Evangelion dans l'application Monster Strike a débuté à 12h00 le samedi 2 mai 2020 et duré jusqu'au dimanche 17 mai 11h59. Pour la première fois, les personnages de collaboration pouvaient évoluer Kai : Shinji et Unité-01, Asuka et Unité-02 et Rei et Unité-00 du vol. 1, Shinji et Unité-01 en deux formes, « Nouveau Monde Shinji Ikari » et « Lance de l'Espoir Kaworu Nagisa et Shinji Ikari » ; Asuka en « Flamme du Cœur Asuka Shikinami Langley » et Rei en « Cœur Connecté Rei Ayanami », tout débloqué à 12h00 le 2 mai. Rei x Amakusa Shiro, Asuka x Uriel et Kaworu x Lucifer du vol. 2 pouvaient aussi évoluer. Le spot TV a débuté le même jour avec dialogues et scènes d'Evangelion: 1.0, 2.0 et 3.0.</p><h4>Détails</h4><p>Le gacha Evangelion durait jusqu'au 17 mai 11h59 : cinq nouveaux — Shinji et Rei (6 étoiles feu), Ritsuko Akagi et Maya Ibuki (4 eau), Asuka et Mari (6 bois), Misato Katsuragi et Ryoji Kaji (4 lumière), Gendo Ikari et Kozo Fuyutsuki (6 ténèbres) — plus cinq du vol. 1 (Asuka et Unité-02, Shinji et Unité-01, Mari et Unité Provisoire-05, Rei et Unité-00, Kaworu Nagisa) et cinq du vol. 2 (Shinji x Athos, Rei x Amakusa Shiro, Mari x Apollo X, Asuka x Uriel, Kaworu x Lucifer), les 15 à taux augmenté, avec périodes extra pour groupes nouveau, vol. 1 et vol. 2 et vedettes quotidiennes dès le 4 mai. Les trois nouveaux 6 étoiles pouvaient évoluer ; « WILLE Asuka et Mari » avait la nouvelle capacité Super Laser Stop, recevant les lasers ennemis et récupérant des HP.</p><h4>Détails</h4><p>Quêtes de collaboration des 3e, 4e, 5e, 7e et 8e Anges, avec 5 orbes pour première complétion de toutes les étapes de chaque quête, jusqu'à 25 pour cinq ; la quête super-ultime « Commencement, et fin » apparaissait entre le mardi 5 mai 21h00 et le 17 mai 11h59, sa complétion donnant « Kaworu, garçon du destin fabriqué » (5 étoiles, évolue en Kaworu et Lilith 6), sans continuation seulement, sans cœurs et certains objets inutilisables. Anciennes quêtes de retour, vol. 1/2 dans les Archives du Souvenir et « Rite du commencement » du vol. 3 toujours disponible. Bonus de nombre de complétions et SP x5 aussi.</p><h4>Détails</h4><p>« Ordres de WILLE/NERV » du 2 mai 12h00 au mardi 19 mai 23h59 : choisir WILLE (facile) ou NERV (difficile), ordres débloqués un par jour à 04h00 (dix chacun du 2 au 11 mai), récompenses avec Mari et Unité-08β Forme de Combat Temporaire (6 étoiles, 10 par ordre 01-08, jusqu'à 80), tampons Good Job limités, objets et médailles ; l'autre organisation seulement après tous les ordres choisis. Connexion donnant personnage limité, orbes et Toku-dama pour un gacha augmenté. Certains anciens personnages renforcés dès environ 17h00 le jeudi 30 avril.</p><h4>Liens</h4><p>Détails sur la page officielle Monster Strike : <a href=\"https://www.monster-strike.com/news/20200427_3.html\">monster-strike.com</a> (27 avril 2020, mis à jour jusqu'au 18 mai).</p>"
+    ],
+    "d": [
+      "手機遊戲《怪物彈珠》與《福音戰士》聯動第4彈於2020年5月2日（星期六）12時至5月17日（星期日）11:59舉行，首次開放聯動角色獸神化・改，新角色5體及舊角色10體登場。",
+      "手機遊戲《怪物彈珠》與《福音戰士》聯動第4彈於2020年5月2日（星期六）12時至5月17日（星期日）11:59舉行，首次開放聯動角色獸神化・改，新角色5體及舊角色10體登場。",
+      "手机游戏《怪物弹珠》与《福音战士》联动第4弹于2020年5月2日（星期六）12时至5月17日（星期日）11:59举行，首次开放联动角色兽神化・改，新角色5体及旧角色10体登场。",
+      "The fourth Evangelion collaboration in Monster Strike ran from 12:00 on Saturday 2 May to 11:59 on Sunday 17 May 2020, first allowing collaboration characters' Beast God Evolution Kai, with five new and ten returning characters.",
+      "「モンスターストライク」とのコラボ第4弾が2020年5月2日（土）12:00～5月17日（日）11:59に開催され、モンスト初のコラボキャラクターの獣神化・改が解禁、新キャラ5体と過去キャラ10体が登場した。",
+      "'몬스터 스트라이크'와의 콜라보 제4탄이 2020년 5월 2일 토요일 12:00~5월 17일 일요일 11:59에 개최돼 콜라보 캐릭터의 수신화·개가 처음 해금됐으며, 신규 캐릭터 5체와 과거 캐릭터 10체가 등장했다.",
+      "La cuarta colaboración de Evangelion en Monster Strike fue de las 12:00 del sábado 2 de mayo a las 11:59 del domingo 17 de mayo de 2020, permitiendo por primera vez la evolución Kai de personajes de colaboración, con cinco personajes nuevos y diez que regresaban.",
+      "La quatrième collaboration Evangelion dans Monster Strike a eu lieu du samedi 2 mai 12h00 au dimanche 17 mai 11h59 2020, permettant pour la première fois l'évolution Kai des personnages de collaboration, avec cinq nouveaux personnages et dix de retour."
+    ],
+    "p1": [
+      "期間：2020-05-02 12:00–05-17 11:59",
+      "期間：2020-05-02 12:00–05-17 11:59",
+      "期间：2020-05-02 12:00–05-17 11:59",
+      "Period: 2 May 2020 12:00 - 17 May 11:59",
+      "期間：2020-05-02 12:00～05-17 11:59",
+      "기간: 2020-05-02 12:00-05-17 11:59",
+      "Periodo: 2 may 2020 12:00 - 17 may 11:59",
+      "Période : 2 mai 2020 12h00 - 17 mai 11h59"
+    ],
+    "p2": [
+      "平台：手機遊戲《怪物彈珠》",
+      "平台：手機遊戲《怪物彈珠》",
+      "平台：手机游戏《怪物弹珠》",
+      "Platform: Monster Strike smartphone game",
+      "プラットフォーム：スマホアプリ「モンスターストライク」",
+      "플랫폼: 스마트폰 게임 '몬스터 스트라이크'",
+      "Plataforma: juego móvil Monster Strike",
+      "Plateforme : jeu mobile Monster Strike"
+    ],
+    "gal1": [
+      "「新たなる世界 碇シンジ」獸神化・改插圖",
+      "「新たなる世界 碇シンジ」獸神化・改插圖",
+      "“新たなる世界 碇シンジ”兽神化・改插图",
+      "'New World Shinji Ikari' Beast God Evolution Kai art",
+      "「新たなる世界 碇シンジ」獣神化・改イラスト",
+      "'새로운 세계 이카리 신지' 수신화·개 일러스트",
+      "Arte Kai «Nuevo Mundo Shinji Ikari»",
+      "Art Kai « Nouveau Monde Shinji Ikari »"
+    ],
+    "gal2": [
+      "「希望の槍 渚カヲル＆碇シンジ」獸神化・改插圖",
+      "「希望の槍 渚カヲル＆碇シンジ」獸神化・改插圖",
+      "“希望の枪 渚カヲル＆碇シンジ”兽神化・改插图",
+      "'Spear of Hope Kaworu & Shinji' Kai art",
+      "「希望の槍 渚カヲル＆碇シンジ」獣神化・改イラスト",
+      "'희망의 창 나기사 카오루&이카리 신지' 수신화·개 일러스트",
+      "Arte Kai «Lanza de la Esperanza Kaworu y Shinji»",
+      "Art Kai « Lance de l'Espoir Kaworu et Shinji »"
+    ],
+    "gal3": [
+      "「繋がる心 綾波レイ」獸神化・改插圖",
+      "「繋がる心 綾波レイ」獸神化・改插圖",
+      "“繋がる心 绫波レイ”兽神化・改插图",
+      "'Connected Heart Rei Ayanami' Kai art",
+      "「繋がる心 綾波レイ」獣神化・改イラスト",
+      "'이어지는 마음 아야나미 레이' 수신화·개 일러스트",
+      "Arte Kai «Corazón Conectado Rei Ayanami»",
+      "Art Kai « Cœur Connecté Rei Ayanami »"
+    ],
+    "gal4": [
+      "「心火 式波・アスカ・ラングレー」獸神化・改插圖",
+      "「心火 式波・アスカ・ラングレー」獸神化・改插圖",
+      "“心火 式波・アスカ・ラングレー”兽神化・改插图",
+      "'Heart Flame Asuka Shikinami Langley' Kai art",
+      "「心火 式波・アスカ・ラングレー」獣神化・改イラスト",
+      "'심화 시키나미 아스카 랑그레이' 수신화·개 일러스트",
+      "Arte Kai «Llama del Corazón Asuka»",
+      "Art Kai « Flamme du Cœur Asuka »"
+    ],
+    "gal5": [
+      "「仕組まれた運命の少年カヲル」插圖（鋼琴旁）",
+      "「仕組まれた運命の少年カヲル」插圖（鋼琴旁）",
+      "“仕组まれた运命の少年カヲル”插图（钢琴旁）",
+      "'Kaworu, Boy of Engineered Fate' art by piano",
+      "「仕組まれた運命の少年カヲル」イラスト（ピアノ）",
+      "'꾸며진 운명의 소년 카오루' 일러스트(피아노)",
+      "Arte «Kaworu, chico del destino» junto al piano",
+      "Art « Kaworu, garçon du destin » au piano"
+    ],
+    "gal6": [
+      "「カヲル＆リリス」進化後插圖",
+      "「カヲル＆リリス」進化後插圖",
+      "“カヲル＆リリス”进化后插图",
+      "'Kaworu & Lilith' evolved art",
+      "「カヲル＆リリス」進化後イラスト",
+      "'카오루&릴리스' 진화 후 일러스트",
+      "Arte evolucionado «Kaworu y Lilith»",
+      "Art évolué « Kaworu et Lilith »"
+    ]
+  },
+  "related": [
+    "eva-8866",
+    "monster-strike-evangelion-vol4-taiwan-20200430",
+    "collab:gm21"
   ],
-  "full": [
-   "<h4>概要</h4><p>手機遊戲《怪物彈珠》與《福音戰士》聯動第 4 彈於 2020 年 5 月 2 日正午至 5 月 17 日上午 11 時 59 分舉行，首次開放聯動角色獸神化・改。</p><h4>詳情</h4><p>真嗣與初號機、明日香與 2 號機、麗與零號機可獸神化・改，真嗣與初號機有兩種形態；超究極任務可取得薰，電視廣告同日開始播放。</p>",
-   "<h4>概要</h4><p>手機遊戲《怪物彈珠》同《福音戰士》聯動第 4 彈喺 2020 年 5 月 2 日正午至 5 月 17 日上午 11 時 59 分舉行，首次開放聯動角色獸神化・改。</p><h4>詳情</h4><p>真嗣與初號機、明日香與 2 號機、麗與零號機可獸神化・改，真嗣與初號機有兩種形態；超究極任務可取得薰，電視廣告同日開始播放。</p>",
-   "<h4>概要</h4><p>手机游戏《怪物弹珠》与《福音战士》联动第 4 弹于 2020 年 5 月 2 日正午至 5 月 17 日上午 11 时 59 分举行，首次开放联动角色兽神化・改。</p><h4>详情</h4><p>真嗣与初号机、明日香与 2 号机、丽与零号机可兽神化・改，真嗣与初号机有两种形态；超究极任务可取得薰，电视广告同日开始播放。</p>",
-   "<h4>Overview</h4><p>The fourth Evangelion collaboration in Monster Strike ran 2 May 12:00 to 17 May 11:59, 2020, first allowing collaboration characters' Beast God Evolution Kai.</p><h4>Details</h4><p>Shinji & Unit-01 (two forms), Asuka & Unit-02 and Rei & Unit-00 could evolve; the super-ultimate quest awarded Kaworu, and a TV commercial began airing.</p>",
-   "<h4>概要</h4><p>「モンスターストライク」とのコラボ第4弾が2020年5月2日12:00～5月17日11:59に開催され、モンスト初のコラボキャラクターの獣神化・改が解禁された。</p><h4>詳細</h4><p>「シンジ＆初号機」（2通り）「アスカ＆2号機」「レイ＆零号機」の獣神化・改が可能となり、超究極クエストでカヲルが入手可能、TVCMも放映開始した。</p>",
-   "<h4>개요</h4><p>'몬스터 스트라이크'와의 콜라보 제4탄이 2020년 5월 2일 12:00~5월 17일 11:59에 개최돼, 콜라보 캐릭터의 수신화·개가 처음 해금됐다.</p><h4>상세</h4><p>'신지&초호기'(2가지), '아스카&2호기', '레이&영호기'의 수신화·개가 가능해졌고, 초궁극 퀘스트로 카오루를 얻을 수 있었으며 TV CM도 방영을 시작했다.</p>",
-   "<h4>Resumen</h4><p>La cuarta colaboración de Evangelion en Monster Strike fue del 2 de mayo 12:00 al 17 de mayo 11:59 de 2020, permitiendo por primera vez la evolución Kai de personajes de colaboración.</p><h4>Detalles</h4><p>Shinji y Unidad-01 (dos formas), Asuka y Unidad-02 y Rei y Unidad-00 podían evolucionar; la misión superultima daba a Kaworu y comenzó un anuncio de TV.</p>",
-   "<h4>Aperçu</h4><p>La quatrième collaboration Evangelion dans Monster Strike a eu lieu du 2 mai 12h00 au 17 mai 11h59 2020, permettant pour la première fois l'évolution Kai des personnages de collaboration.</p><h4>Détails</h4><p>Shinji et Unité-01 (deux formes), Asuka et Unité-02, Rei et Unité-00 pouvaient évoluer; la quête super-ultime donnait Kaworu et un spot TV a débuté.</p>"
+  "images": [
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-257341064cba9b053819a88d0b470341.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-712c3c976e4428a4a4a1b70220505993.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dd2290adef5d77158bef62f5b3b43f3c.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-430f801217a40fa23f18838695f365c1.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7fd9116eea14394c8d6259c81a8057f9.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-94249618cf6fb4559fb6b7a34d07a588.webp",
+      "altKey": "gal6"
+    }
   ],
-  "d": [
-   "手機遊戲《怪物彈珠》與《福音戰士》聯動第 4 彈於 2020 年 5 月 2 日正午至 5 月 17 日上午 11 時 59 分舉行，首次開放聯動角色獸神化・改。",
-   "手機遊戲《怪物彈珠》同《福音戰士》聯動第 4 彈喺 2020 年 5 月 2 日正午至 5 月 17 日上午 11 時 59 分舉行，首次開放聯動角色獸神化・改。",
-   "手机游戏《怪物弹珠》与《福音战士》联动第 4 弹于 2020 年 5 月 2 日正午至 5 月 17 日上午 11 时 59 分举行，首次开放联动角色兽神化・改。",
-   "The fourth Evangelion collaboration in Monster Strike ran 2 May 12:00 to 17 May 11:59, 2020, first allowing collaboration characters' Beast God Evolution Kai.",
-   "「モンスターストライク」とのコラボ第4弾が2020年5月2日12:00～5月17日11:59に開催され、モンスト初のコラボキャラクターの獣神化・改が解禁された。",
-   "'몬스터 스트라이크'와의 콜라보 제4탄이 2020년 5월 2일 12:00~5월 17일 11:59에 개최돼, 콜라보 캐릭터의 수신화·개가 처음 해금됐다.",
-   "La cuarta colaboración de Evangelion en Monster Strike fue del 2 de mayo 12:00 al 17 de mayo 11:59 de 2020, permitiendo por primera vez la evolución Kai de personajes de colaboración.",
-   "La quatrième collaboration Evangelion dans Monster Strike a eu lieu du 2 mai 12h00 au 17 mai 11h59 2020, permettant pour la première fois l'évolution Kai des personnages de collaboration."
-  ],
-  "p1": [
-   "日期／期間：2020-05-02",
-   "日期／期間：2020-05-02",
-   "日期／期间：2020-05-02",
-   "Date / Period: 2020-05-02",
-   "日付・期間：2020-05-02",
-   "날짜·기간：2020-05-02",
-   "Fecha / periodo: 2020-05-02",
-   "Date / période: 2020-05-02"
-  ]
- },
- "related": [
-  "monster-strike-evangelion-vol4-taiwan-20200430",
-  "collab:gm21"
- ]
+  "coverage": {
+    "sourceImages": 7,
+    "detailsChecked": true,
+    "imagesOmitted": "Monster Strike official detail page images not counted: sourceImages counts EVA INFO header+body (7); official page linked for gacha/quest/order details."
+  },
+  "updatedAt": "2026-12-26"
 }

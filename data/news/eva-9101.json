@@ -1,83 +1,175 @@
 {
- "id": "eva-9101",
- "publishedAt": "2020-05-22",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/9101",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-05-22"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA STORE 網店舉行「在家巡遊全國 EVA STORE」 EVANGELION STORE Online Holds At-Home Nationwide Store Tour エヴァストアオンラインで「お家で全国エヴァストアめぐり」開催！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/9101",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 5 月 22 日",
-   "2020 年 5 月 22 日",
-   "2020 年 5 月 22 日",
-   "22 May 2020",
-   "2020年5月22日",
-   "2020년 5월 22일",
-   "22 may 2020",
-   "22 mai 2020"
+  "id": "eva-9101",
+  "publishedAt": "2020-05-22",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-05-22",
+    "end": "2020-06-18"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/9101",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-05-22"
+    }
   ],
-  "t": [
-   "EVA STORE 網店舉行「在家巡遊全國 EVA STORE」",
-   "EVA STORE 網店舉行「在家巡遊全國 EVA STORE」",
-   "EVA STORE 网店举行“在家巡游全国 EVA STORE”",
-   "EVANGELION STORE Online Holds At-Home Nationwide Store Tour",
-   "エヴァストアオンラインで「お家で全国エヴァストアめぐり」開催！",
-   "에바 스토어 온라인 '집에서 전국 에바 스토어 순례' 개최",
-   "EVANGELION STORE Online celebra gira nacional desde casa",
-   "EVANGELION STORE Online tient une tournée nationale depuis la maison"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE ONLINE 舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」，在家購買全國各店限定商品套裝。",
-   "EVANGELION STORE ONLINE 舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」，喺屋企購買全國各店限定商品套裝。",
-   "EVANGELION STORE ONLINE 举行“在家巡游全国 EVA STORE～博多・大阪・箱根・东京～”，在家购买全国各店限定商品套装。",
-   "EVANGELION STORE ONLINE held an at-home tour selling sets of regional limited goods from Hakata, Osaka, Hakone and Tokyo stores.",
-   "EVANGELION STORE ONLINEにて「お家で全国エヴァストアめぐり〜博多・大阪・箱根・東京〜」が開催され、各店限定グッズのセットが販売された。",
-   "EVANGELION STORE ONLINE에서 '집에서 전국 에바 스토어 순례~하카타·오사카·하코네·도쿄~'가 개최돼 각 점포 한정 굿즈 세트가 판매됐다.",
-   "EVANGELION STORE ONLINE celebró una gira desde casa con sets de productos regionales de Hakata, Osaka, Hakone y Tokio.",
-   "EVANGELION STORE ONLINE a tenu une tournée à domicile vendant des coffrets régionaux de Hakata, Osaka, Hakone et Tokyo."
+  "search": "EVANGELION STORE ONLINE お家で全国エヴァストアめぐり 在家巡遊 博多 大阪 箱根 東京 池袋 新宿 えゔぁ屋 ゆるしと Yurushito |cat.news",
+  "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-715355971c4f9a375f9c4489be808a20.webp",
+  "link": "https://www.eva-info.jp/9101",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 5 月 22 日",
+      "2020 年 5 月 22 日",
+      "2020 年 5 月 22 日",
+      "22 May 2020",
+      "2020年5月22日",
+      "2020년 5월 22일",
+      "22 may 2020",
+      "22 mai 2020"
+    ],
+    "t": [
+      "EVA STORE 網店舉行「在家巡遊全國 EVA STORE」，兩彈限定套裝",
+      "EVA STORE 網店舉行「在家巡遊全國 EVA STORE」，兩彈限定套裝",
+      "EVA STORE 网店举行“在家巡游全国 EVA STORE”，两弹限定套装",
+      "EVANGELION STORE Online Holds At-Home Nationwide Store Tour, Two Waves of Limited Sets",
+      "エヴァストアオンラインで「お家で全国エヴァストアめぐり」開催！限定セット第1弾・第2弾",
+      "에바 스토어 온라인 '집에서 전국 에바 스토어 순례' 개최, 한정 세트 1·2탄",
+      "EVANGELION STORE Online celebra gira nacional desde casa, dos oleadas de sets limitados",
+      "EVANGELION STORE Online tient une tournée nationale depuis la maison, deux vagues de sets limités"
+    ],
+    "short": [
+      "EVANGELION STORE ONLINE 舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」，第一彈箱根與博多套裝 2020 年 5 月 22 日至 6 月 4 日、第二彈大阪與東京套裝 6 月 5 日至 18 日期間限定網上發售。",
+      "EVANGELION STORE ONLINE 舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」，第一彈箱根與博多套裝 2020 年 5 月 22 日至 6 月 4 日、第二彈大阪與東京套裝 6 月 5 日至 18 日期間限定網上發售。",
+      "EVANGELION STORE ONLINE 举行“在家巡游全国 EVA STORE～博多・大阪・箱根・东京～”，第一弹箱根与博多套装 2020 年 5 月 22 日至 6 月 4 日、第二弹大阪与东京套装 6 月 5 日至 18 日期间限定网上发售。",
+      "EVANGELION STORE ONLINE held the At-Home Nationwide EVA STORE Tour - Hakata, Osaka, Hakone, Tokyo: first-wave Hakone and Hakata sets from 22 May to 4 June 2020 and second-wave Osaka and Tokyo sets from 5 to 18 June, sold online for a limited period.",
+      "EVANGELION STORE ONLINEで「お家で全国エヴァストアめぐり〜博多・大阪・箱根・東京〜」を開催。第1弾の箱根・博多セットは2020年5月22日～6月4日、第2弾の大阪・東京セットは6月5日～18日に期間限定でオンライン販売された。",
+      "EVANGELION STORE ONLINE에서 '집에서 전국 에바 스토어 순례~하카타·오사카·하코네·도쿄~'를 개최해 1탄 하코네·하카타 세트를 2020년 5월 22일부터 6월 4일까지, 2탄 오사카·도쿄 세트를 6월 5일부터 18일까지 기간 한정 온라인 판매했다.",
+      "EVANGELION STORE ONLINE celebró la gira nacional EVA STORE desde casa - Hakata, Osaka, Hakone, Tokio: sets de Hakone y Hakata de la primera oleada del 22 de mayo al 4 de junio de 2020 y sets de Osaka y Tokio de la segunda del 5 al 18 de junio, en venta en línea por tiempo limitado.",
+      "EVANGELION STORE ONLINE a tenu la tournée nationale EVA STORE depuis la maison - Hakata, Osaka, Hakone, Tokyo : sets Hakone et Hakata de la première vague du 22 mai au 4 juin 2020 et sets Osaka et Tokyo de la deuxième du 5 au 18 juin, en vente en ligne pour une durée limitée."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE ONLINE 於 2020 年 5 月 22 日（星期五）公布舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」（お家で全国エヴァストアめぐり），在家購買全國各 EVA STORE 的地方限定商品套裝。各店當時臨時休店或縮短營業，應顧客要求期間限定網上發售平時只能在當地購買的各店限定商品組合套裝，並稱較在店內購買略為優惠。</p><h4>詳情</h4><p>第一彈為箱根與博多，訂購期 2020 年 5 月 22 日（星期五）至 6 月 4 日（星期四），預定 6 月中旬送達。箱根湯本 EVA 屋套裝：片假名 T 恤啡色（EVA 屋限定色）L 或 XL、Yurushito（ゆるしと，鬆弛風吉祥物）茶杯「一息」、初號機溫泉手巾、Nerf 和風圖案束口袋、EVA 屋 5 周年紀念文件夾、箱根明信片套裝 4 枚，均為箱根湯本 EVA 屋限定。博多 EVA STORE 套裝：文字藝術 T 恤（博多限定色）L 或 XL、《福音戰士》二〇加煎餅小袋（博多店限定）、Yurushito 明太子原子筆（博多店限定）、人類補完計劃筆記本、屋島作戰文件夾、麗＆明日香＆真理文件夾。</p><h4>詳情</h4><p>第二彈為大阪與東京，2020 年 6 月 5 日（星期五）至 6 月 18 日（星期四）發售，預定 6 月下旬送達，各套裝 5,000 日圓（未稅）。大阪套裝（T 恤 M 或 L）：學院風 T 恤（大阪店限定）、Yurushito 章魚燒文件夾（大阪店限定）、名言徽章「唔好逃避」（大阪店限定）、明日香「你係笨蛋呀」手巾（大阪店限定）、NERV 馬克杯初號機 Ver.2、真嗣＆薰文件夾、「歡迎來到 NERV 江」筆記本。池袋套裝（T 恤 L 或 XL）：片假名 T 恤紫色（池袋店限定色）、東京手巾（東京限定）、初號機夜景東京文件夾（東京限定）、Yurushito 夜景東京文件夾（東京限定）、EVANGELION STORE TOKYO-01 8 周年紀念插畫馬克杯、名台詞徽章「一切都如 SEELE 的劇本」。新宿套裝（T 恤 L 或 XL）：片假名 T 恤海軍藍（新宿店限定色）、東京手巾、Yurushito 夜景東京文件夾、初號機夜景東京文件夾、TOKYO-01 8 周年紀念插畫馬克杯、同一名台詞徽章。圖片為示意，數量有限，規格可能未預告變更。</p><h4>相關資訊</h4><p>特集頁 evastore.jp/special_evastoremeguri 於 2026 年 12 月 26 日查閱時回傳 404。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE ONLINE 於 2020 年 5 月 22 日（星期五）公布舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」（お家で全国エヴァストアめぐり），在家購買全國各 EVA STORE 的地方限定商品套裝。各店當時臨時休店或縮短營業，應顧客要求期間限定網上發售平時只能在當地購買的各店限定商品組合套裝，並稱較在店內購買略為優惠。</p><h4>詳情</h4><p>第一彈為箱根與博多，訂購期 2020 年 5 月 22 日（星期五）至 6 月 4 日（星期四），預定 6 月中旬送達。箱根湯本 EVA 屋套裝：片假名 T 恤啡色（EVA 屋限定色）L 或 XL、Yurushito（ゆるしと，鬆弛風吉祥物）茶杯「一息」、初號機溫泉手巾、Nerf 和風圖案束口袋、EVA 屋 5 周年紀念文件夾、箱根明信片套裝 4 枚，均為箱根湯本 EVA 屋限定。博多 EVA STORE 套裝：文字藝術 T 恤（博多限定色）L 或 XL、《福音戰士》二〇加煎餅小袋（博多店限定）、Yurushito 明太子原子筆（博多店限定）、人類補完計劃筆記本、屋島作戰文件夾、麗＆明日香＆真理文件夾。</p><h4>詳情</h4><p>第二彈為大阪與東京，2020 年 6 月 5 日（星期五）至 6 月 18 日（星期四）發售，預定 6 月下旬送達，各套裝 5,000 日圓（未稅）。大阪套裝（T 恤 M 或 L）：學院風 T 恤（大阪店限定）、Yurushito 章魚燒文件夾（大阪店限定）、名言徽章「唔好逃避」（大阪店限定）、明日香「你係笨蛋呀」手巾（大阪店限定）、NERV 馬克杯初號機 Ver.2、真嗣＆薰文件夾、「歡迎來到 NERV 江」筆記本。池袋套裝（T 恤 L 或 XL）：片假名 T 恤紫色（池袋店限定色）、東京手巾（東京限定）、初號機夜景東京文件夾（東京限定）、Yurushito 夜景東京文件夾（東京限定）、EVANGELION STORE TOKYO-01 8 周年紀念插畫馬克杯、名台詞徽章「一切都如 SEELE 的劇本」。新宿套裝（T 恤 L 或 XL）：片假名 T 恤海軍藍（新宿店限定色）、東京手巾、Yurushito 夜景東京文件夾、初號機夜景東京文件夾、TOKYO-01 8 周年紀念插畫馬克杯、同一名台詞徽章。圖片為示意，數量有限，規格可能未預告變更。</p><h4>相關資訊</h4><p>特集頁 evastore.jp/special_evastoremeguri 於 2026 年 12 月 26 日查閱時回傳 404。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE ONLINE 于 2020 年 5 月 22 日（星期五）公布举行“在家巡游全国 EVA STORE～博多・大阪・箱根・东京～”（お家で全国エヴァストアめぐり），在家购买全国各 EVA STORE 的地方限定商品套装。各店当时临时休店或缩短营业，应顾客要求期间限定网上发售平时只能在当地购买的各店限定商品组合套装，并称较在店内购买略为优惠。</p><h4>详情</h4><p>第一弹为箱根与博多，订购期 2020 年 5 月 22 日（星期五）至 6 月 4 日（星期四），预定 6 月中旬送达。箱根汤本 EVA 屋套装：片假名 T 恤啡色（EVA 屋限定色）L 或 XL、Yurushito（ゆるしと，松弛风吉祥物）茶杯“一息”、初号机温泉手巾、Nerf 和风图案束口袋、EVA 屋 5 周年纪念文件夹、箱根明信片套装 4 枚，均为箱根汤本 EVA 屋限定。博多 EVA STORE 套装：文字艺术 T 恤（博多限定色）L 或 XL、《福音战士》二〇加煎饼小袋（博多店限定）、Yurushito 明太子原子笔（博多店限定）、人类补完计划笔记本、屋岛作战文件夹、丽＆明日香＆真理文件夹。</p><h4>详情</h4><p>第二弹为大阪与东京，2020 年 6 月 5 日（星期五）至 6 月 18 日（星期四）发售，预定 6 月下旬送达，各套装 5,000 日圆（未税）。大阪套装（T 恤 M 或 L）：学院风 T 恤（大阪店限定）、Yurushito 章鱼烧文件夹（大阪店限定）、名言徽章“唔好逃避”（大阪店限定）、明日香“你系笨蛋呀”手巾（大阪店限定）、NERV 马克杯初号机 Ver.2、真嗣＆薰文件夹、“欢迎来到 NERV 江”笔记本。池袋套装（T 恤 L 或 XL）：片假名 T 恤紫色（池袋店限定色）、东京手巾（东京限定）、初号机夜景东京文件夹（东京限定）、Yurushito 夜景东京文件夹（东京限定）、EVANGELION STORE TOKYO-01 8 周年纪念插画马克杯、名台词徽章“一切都如 SEELE 的剧本”。新宿套装（T 恤 L 或 XL）：片假名 T 恤海军蓝（新宿店限定色）、东京手巾、Yurushito 夜景东京文件夹、初号机夜景东京文件夹、TOKYO-01 8 周年纪念插画马克杯、同一名台词徽章。图片为示意，数量有限，规格可能未预告变更。</p><h4>相关信息</h4><p>特集页 evastore.jp/special_evastoremeguri 于 2026 年 12 月 26 日查阅时回传 404。</p>",
+      "<h4>Overview</h4><p>EVANGELION STORE ONLINE announced on Friday 22 May 2020 the At-Home Nationwide EVA STORE Tour - Hakata, Osaka, Hakone, Tokyo, selling sets of each store's local limited goods to buy from home. With stores then temporarily closed or on shortened hours, sets of goods normally only available locally were sold online for a limited period at customers' request, said to be slightly better value than buying in store.</p><h4>Details</h4><p>The first wave was Hakone and Hakata, order period Friday 22 May to Thursday 4 June 2020, delivery planned for mid-June. Hakone Yumoto Eva-ya set: katakana T-shirt in brown (Eva-ya limited colour) L or XL, Yurushito (loose-style mascot) teacup 'Hitoiki' (a breather), Unit-01 hot-spring tenugui, Nerf Japanese-pattern drawstring pouch, Eva-ya 5th anniversary clear file, and Hakone postcard set of four, all Hakone Yumoto Eva-ya limited. Hakata EVA STORE set: word-art T-shirt (Hakata limited colour) L or XL, Evangelion Niwa-ka senbei pouch (Hakata store limited), Yurushito mentaiko ballpoint pen (Hakata store limited), Human Instrumentality Project notebook, Operation Yashima clear file, and Rei, Asuka and Mari clear file.</p><h4>Details</h4><p>The second wave was Osaka and Tokyo, on sale Friday 5 to Thursday 18 June 2020, delivery planned for late June, each set ¥5,000 before tax. Osaka set (T-shirt M or L): college-design T-shirt (Osaka store limited), Yurushito takoyaki clear file (Osaka limited), famous-line can badge 'Don't run away' in Osaka dialect (Osaka limited), Asuka 'Are you stupid?' tenugui (Osaka limited), NERV mug Unit-01 Ver.2, Shinji and Kaworu clear file, and 'Welcome to NERV' notebook. Ikebukuro set (T-shirt L or XL): katakana T-shirt in purple (Ikebukuro limited colour), Tokyo tenugui (Tokyo limited), Unit-01 night-view Tokyo clear file (Tokyo limited), Yurushito night-view Tokyo clear file (Tokyo limited), EVANGELION STORE TOKYO-01 8th anniversary illustration mug, and famous-line can badge 'All according to SEELE's scenario'. Shinjuku set (T-shirt L or XL): katakana T-shirt in navy (Shinjuku limited colour), Tokyo tenugui, Yurushito night-view Tokyo clear file, Unit-01 night-view Tokyo clear file, TOKYO-01 8th anniversary illustration mug, and the same famous-line badge. Images were samples, quantities limited, and specifications could change without notice.</p><h4>Related</h4><p>The feature page evastore.jp/special_evastoremeguri returned 404 when checked on 26 December 2026.</p>",
+      "<h4>概要</h4><p>EVANGELION STORE ONLINEが2020年5月22日（金）に「お家で全国エヴァストアめぐり〜博多・大阪・箱根・東京〜」を発表し、全国エヴァストアのご当地限定商品セットを自宅で買えるようにした。各店が臨時休店や短縮営業中だったため、普段はご当地でしか買えない限定グッズの詰め合わせを、顧客の要望を受けて期間限定でオンライン販売し、店で買うより少しお得だとされた。</p><h4>詳細</h4><p>第1弾は箱根と博多で、期間は2020年5月22日（金）～6月4日（木）、お届けは6月中旬予定。箱根湯本えゔぁ屋セットは、カタカナTシャツ ブラウン（えゔぁ屋限定カラー）LまたはXL、湯のみ／ゆるしと（一息）、手ぬぐい／初号機（温泉）、巾着／ねるふ和柄、クリアファイル／えゔぁ屋5周年記念、ポストカードセット／箱根（4枚組）で、いずれも箱根湯本えゔぁ屋限定。博多エヴァストアセットは、ワードアートTシャツ（博多限定カラー）LまたはXL、ポーチ／エヴァンゲリオン二〇加煎餅（博多店限定）、ボールペン／ゆるしと（めんたいこ）（博多店限定）、ノート／人類補完計画、クリアファイル／ヤシマ作戦、クリアファイル／レイ＆アスカ＆マリ。</p><h4>詳細</h4><p>第2弾は大阪と東京で、2020年6月5日（金）～6月18日（木）販売、お届けは6月下旬予定、各セット5,000円（＋税）。大阪セット（TシャツMまたはL）は、カレッジデザインTシャツ（大阪店限定）、クリアファイル／ゆるしと（たこやき）（大阪店限定）、名言缶バッジ／逃げたらあかん（大阪店限定）、手ぬぐい／アスカ あんたアホか（大阪店限定）、NERVマグカップ／初号機Ver.2、クリアファイル／シンジ＆カヲル、ノート／ようこそNERV江。池袋セット（TシャツLまたはXL）は、カタカナTシャツ パープル（池袋店限定カラー）、手ぬぐい／東京（東京限定）、クリアファイル／初号機（夜景、東京）（東京限定）、クリアファイル／ゆるしと（夜景、東京）（東京限定）、マグカップ／EVANGELION STORE TOKYO-01 8周年記念イラスト、名台詞缶バッジ／すべてはゼーレのシナリオどおりに。新宿セット（TシャツLまたはXL）は、カタカナTシャツ ネイビー（新宿店限定カラー）、手ぬぐい／東京、クリアファイル／ゆるしと（夜景、東京）、クリアファイル／初号機（夜景、東京）、TOKYO-01 8周年記念イラストマグカップ、同じ名台詞缶バッジ。画像はイメージで、数量に限りがあり、仕様は予告なく変更になる場合があった。</p><h4>関連情報</h4><p>特集ページevastore.jp/special_evastoremeguriは2026年12月26日確認時に404だった。</p>",
+      "<h4>개요</h4><p>EVANGELION STORE ONLINE이 2020년 5월 22일 금요일 '집에서 전국 에바 스토어 순례~하카타·오사카·하코네·도쿄~'를 발표해 전국 에바 스토어의 지역 한정 상품 세트를 집에서 살 수 있게 했다. 각 매장이 임시 휴점이나 단축 영업 중이어서 평소 현지에서만 살 수 있는 한정 상품 세트를 고객 요청에 따라 기간 한정 온라인 판매했고, 매장에서 사는 것보다 조금 유리하다고 했다.</p><h4>상세</h4><p>1탄은 하코네와 하카타로 기간은 2020년 5월 22일 금요일부터 6월 4일 목요일까지, 배송은 6월 중순 예정이었다. 하코네 유모토 에바야 세트는 가타카나 티셔츠 브라운(에바야 한정 색상) L 또는 XL, Yurushito(느슨한 스타일 마스코트) 찻잔 '한숨 돌리기', 초호기 온천 수건, 네르프 일본풍 무늬 주머니, 에바야 5주년 기념 클리어 파일, 하코네 엽서 세트 4매로 모두 하코네 유모토 에바야 한정이었다. 하카타 에바 스토어 세트는 워드 아트 티셔츠(하카타 한정 색상) L 또는 XL, 에반게리온 니와카 센베이 파우치(하카타점 한정), Yurushito 명란 볼펜(하카타점 한정), 인류보완계획 노트, 야시마 작전 클리어 파일, 레이·아스카·마리 클리어 파일이었다.</p><h4>상세</h4><p>2탄은 오사카와 도쿄로 2020년 6월 5일 금요일부터 6월 18일 목요일까지 판매, 배송은 6월 하순 예정, 각 세트 5,000엔(세금 별도)이었다. 오사카 세트(티셔츠 M 또는 L)는 칼리지 디자인 티셔츠(오사카점 한정), Yurushito 타코야키 클리어 파일(오사카 한정), 명언 캔배지 '도망치면 안 돼' 오사카 사투리(오사카 한정), 아스카 '너 바보야' 수건(오사카 한정), NERV 머그컵 초호기 Ver.2, 신지·카오루 클리어 파일, 'NERV에 오신 것을 환영합니다' 노트였다. 이케부쿠로 세트(티셔츠 L 또는 XL)는 가타카나 티셔츠 퍼플(이케부쿠로 한정 색상), 도쿄 수건(도쿄 한정), 초호기 야경 도쿄 클리어 파일(도쿄 한정), Yurushito 야경 도쿄 클리어 파일(도쿄 한정), EVANGELION STORE TOKYO-01 8주년 기념 일러스트 머그컵, 명대사 캔배지 '모든 것은 제레의 시나리오대로'였다. 신주쿠 세트(티셔츠 L 또는 XL)는 가타카나 티셔츠 네이비(신주쿠 한정 색상), 도쿄 수건, Yurushito 야경 도쿄 클리어 파일, 초호기 야경 도쿄 클리어 파일, TOKYO-01 8주년 기념 일러스트 머그컵, 같은 명대사 배지였다. 이미지는 샘플이며 수량이 한정됐고 사양은 예고 없이 바뀔 수 있었다.</p><h4>관련 정보</h4><p>특집 페이지 evastore.jp/special_evastoremeguri는 2026년 12월 26일 확인 시 404였다.</p>",
+      "<h4>Resumen</h4><p>EVANGELION STORE ONLINE anunció el viernes 22 de mayo de 2020 la gira nacional EVA STORE desde casa - Hakata, Osaka, Hakone, Tokio, vendiendo sets de productos locales limitados de cada tienda para comprar desde casa. Con las tiendas cerradas temporalmente o con horario reducido, los sets de productos normalmente solo locales se vendieron en línea por tiempo limitado a petición de los clientes, con algo mejor precio que en tienda según se indicó.</p><h4>Detalles</h4><p>La primera oleada fue Hakone y Hakata, periodo de pedido del viernes 22 de mayo al jueves 4 de junio de 2020, entrega prevista a mediados de junio. Set Hakone Yumoto Eva-ya: camiseta katakana marrón (color limitado Eva-ya) L o XL, taza Yurushito (mascota de estilo relajado) 'un respiro', tenugui de aguas termales Unidad-01, bolsa con cordón Nerf de patrón japonés, carpeta transparente del 5.º aniversario de Eva-ya y set de cuatro postales de Hakone, todo limitado de Hakone Yumoto Eva-ya. Set Hakata EVA STORE: camiseta de arte de palabras (color limitado Hakata) L o XL, bolsa senbei Niwa-ka de Evangelion (limitada tienda Hakata), bolígrafo Yurushito mentaiko (limitado Hakata), cuaderno del Proyecto de Instrumentalidad Humana, carpeta de la Operación Yashima y carpeta de Rei, Asuka y Mari.</p><h4>Detalles</h4><p>La segunda oleada fue Osaka y Tokio, en venta del viernes 5 al jueves 18 de junio de 2020, entrega prevista a finales de junio, cada set 5.000 yenes sin impuestos. Set Osaka (camiseta M o L): camiseta diseño universitario (limitada Osaka), carpeta Yurushito takoyaki (limitada Osaka), chapa de frase famosa 'No huyas' en dialecto de Osaka (limitada Osaka), tenugui Asuka '¿Eres tonto?' (limitado Osaka), taza NERV Unidad-01 Ver.2, carpeta Shinji y Kaworu y cuaderno 'Bienvenido a NERV'. Set Ikebukuro (camiseta L o XL): camiseta katakana morada (color limitado Ikebukuro), tenugui Tokio (limitado Tokio), carpeta Unidad-01 vista nocturna Tokio (limitada Tokio), carpeta Yurushito vista nocturna Tokio (limitada Tokio), taza de ilustración del 8.º aniversario de EVANGELION STORE TOKYO-01 y chapa de frase 'Todo según el escenario de SEELE'. Set Shinjuku (camiseta L o XL): camiseta katakana azul marino (color limitado Shinjuku), tenugui Tokio, carpeta Yurushito vista nocturna Tokio, carpeta Unidad-01 vista nocturna Tokio, taza del 8.º aniversario TOKYO-01 y la misma chapa de frase. Imágenes de muestra, cantidades limitadas y especificaciones sujetas a cambio sin aviso.</p><h4>Relacionado</h4><p>La página especial evastore.jp/special_evastoremeguri devolvió 404 al comprobarse el 26 de diciembre de 2026.</p>",
+      "<h4>Aperçu</h4><p>EVANGELION STORE ONLINE a annoncé le vendredi 22 mai 2020 la tournée nationale EVA STORE depuis la maison - Hakata, Osaka, Hakone, Tokyo, vendant des sets de produits locaux limités de chaque magasin à acheter depuis chez soi. Les magasins étant alors fermés temporairement ou en horaires réduits, des sets de produits normalement uniquement locaux ont été vendus en ligne pour une durée limitée à la demande des clients, présentés comme légèrement plus avantageux qu'en magasin.</p><h4>Détails</h4><p>La première vague était Hakone et Hakata, période de commande du vendredi 22 mai au jeudi 4 juin 2020, livraison prévue mi-juin. Set Hakone Yumoto Eva-ya : T-shirt katakana marron (couleur limitée Eva-ya) L ou XL, tasse Yurushito (mascotte au style détendu) « un répit », tenugui source chaude Unité-01, pochette à cordon Nerf à motif japonais, chemise transparente 5e anniversaire Eva-ya et set de quatre cartes postales Hakone, tous limités Hakone Yumoto Eva-ya. Set Hakata EVA STORE : T-shirt art de mots (couleur limitée Hakata) L ou XL, pochette senbei Niwa-ka Evangelion (limitée magasin Hakata), stylo Yurushito mentaiko (limité Hakata), carnet Projet d'Instrumentalité humaine, chemise Opération Yashima et chemise Rei, Asuka et Mari.</p><h4>Détails</h4><p>La deuxième vague était Osaka et Tokyo, en vente du vendredi 5 au jeudi 18 juin 2020, livraison prévue fin juin, chaque set 5 000 yens hors taxe. Set Osaka (T-shirt M ou L) : T-shirt design universitaire (limité Osaka), chemise Yurushito takoyaki (limitée Osaka), badge phrase célèbre « Ne fuis pas » en dialecte d'Osaka (limité Osaka), tenugui Asuka « Tu es stupide ? » (limité Osaka), mug NERV Unité-01 Ver.2, chemise Shinji et Kaworu et carnet « Bienvenue à NERV ». Set Ikebukuro (T-shirt L ou XL) : T-shirt katakana violet (couleur limitée Ikebukuro), tenugui Tokyo (limité Tokyo), chemise Unité-01 vue nocturne Tokyo (limitée Tokyo), chemise Yurushito vue nocturne Tokyo (limitée Tokyo), mug illustration 8e anniversaire EVANGELION STORE TOKYO-01 et badge phrase « Tout selon le scénario de SEELE ». Set Shinjuku (T-shirt L ou XL) : T-shirt katakana bleu marine (couleur limitée Shinjuku), tenugui Tokyo, chemise Yurushito vue nocturne Tokyo, chemise Unité-01 vue nocturne Tokyo, mug 8e anniversaire TOKYO-01 et même badge phrase. Images d'illustration, quantités limitées et spécifications susceptibles de changer sans préavis.</p><h4>Liens</h4><p>La page spéciale evastore.jp/special_evastoremeguri renvoyait 404 lors de la vérification du 26 décembre 2026.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE ONLINE 舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」，第一彈箱根與博多套裝 2020 年 5 月 22 日至 6 月 4 日、第二彈大阪與東京套裝 6 月 5 日至 18 日期間限定網上發售。",
+      "EVANGELION STORE ONLINE 舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」，第一彈箱根與博多套裝 2020 年 5 月 22 日至 6 月 4 日、第二彈大阪與東京套裝 6 月 5 日至 18 日期間限定網上發售。",
+      "EVANGELION STORE ONLINE 举行“在家巡游全国 EVA STORE～博多・大阪・箱根・东京～”，第一弹箱根与博多套装 2020 年 5 月 22 日至 6 月 4 日、第二弹大阪与东京套装 6 月 5 日至 18 日期间限定网上发售。",
+      "EVANGELION STORE ONLINE held the At-Home Nationwide EVA STORE Tour - Hakata, Osaka, Hakone, Tokyo: first-wave Hakone and Hakata sets from 22 May to 4 June 2020 and second-wave Osaka and Tokyo sets from 5 to 18 June, sold online for a limited period.",
+      "EVANGELION STORE ONLINEで「お家で全国エヴァストアめぐり〜博多・大阪・箱根・東京〜」を開催。第1弾の箱根・博多セットは2020年5月22日～6月4日、第2弾の大阪・東京セットは6月5日～18日に期間限定でオンライン販売された。",
+      "EVANGELION STORE ONLINE에서 '집에서 전국 에바 스토어 순례~하카타·오사카·하코네·도쿄~'를 개최해 1탄 하코네·하카타 세트를 2020년 5월 22일부터 6월 4일까지, 2탄 오사카·도쿄 세트를 6월 5일부터 18일까지 기간 한정 온라인 판매했다.",
+      "EVANGELION STORE ONLINE celebró la gira nacional EVA STORE desde casa - Hakata, Osaka, Hakone, Tokio: sets de Hakone y Hakata de la primera oleada del 22 de mayo al 4 de junio de 2020 y sets de Osaka y Tokio de la segunda del 5 al 18 de junio, en venta en línea por tiempo limitado.",
+      "EVANGELION STORE ONLINE a tenu la tournée nationale EVA STORE depuis la maison - Hakata, Osaka, Hakone, Tokyo : sets Hakone et Hakata de la première vague du 22 mai au 4 juin 2020 et sets Osaka et Tokyo de la deuxième du 5 au 18 juin, en vente en ligne pour une durée limitée."
+    ],
+    "p1": [
+      "期間：2020-05-22–2020-06-18（兩彈）",
+      "期間：2020-05-22–2020-06-18（兩彈）",
+      "期间：2020-05-22–2020-06-18（两弹）",
+      "Period: 22 May-18 June 2020, two waves",
+      "期間：2020-05-22～2020-06-18（第1弾・第2弾）",
+      "기간: 2020-05-22~2020-06-18(1·2탄)",
+      "Periodo: 22 may-18 jun 2020, dos oleadas",
+      "Période : 22 mai-18 juin 2020, deux vagues"
+    ],
+    "p2": [
+      "第二彈各套裝 ¥5,000（未稅）",
+      "第二彈各套裝 ¥5,000（未稅）",
+      "第二弹各套装 ¥5,000（未税）",
+      "Second-wave sets ¥5,000 each before tax",
+      "第2弾各セット5,000円（＋税）",
+      "2탄 각 세트 5,000엔(세금 별도)",
+      "Sets de la segunda oleada: 5.000 yenes sin impuestos",
+      "Sets de la deuxième vague : 5 000 yens hors taxe"
+    ],
+    "gal1": [
+      "箱根湯本 EVA 屋套裝內容",
+      "箱根湯本 EVA 屋套裝內容",
+      "箱根汤本 EVA 屋套装内容",
+      "Hakone Yumoto Eva-ya set contents",
+      "箱根湯本えゔぁ屋セット内容",
+      "하코네 유모토 에바야 세트 구성",
+      "Contenido del set Hakone Yumoto Eva-ya",
+      "Contenu du set Hakone Yumoto Eva-ya"
+    ],
+    "gal2": [
+      "博多 EVA STORE 套裝內容",
+      "博多 EVA STORE 套裝內容",
+      "博多 EVA STORE 套装内容",
+      "Hakata EVA STORE set contents",
+      "博多エヴァストアセット内容",
+      "하카타 에바 스토어 세트 구성",
+      "Contenido del set Hakata EVA STORE",
+      "Contenu du set Hakata EVA STORE"
+    ],
+    "gal3": [
+      "大阪 EVA STORE 套裝內容",
+      "大阪 EVA STORE 套裝內容",
+      "大阪 EVA STORE 套装内容",
+      "Osaka EVA STORE set contents",
+      "大阪エヴァストアセット内容",
+      "오사카 에바 스토어 세트 구성",
+      "Contenido del set Osaka EVA STORE",
+      "Contenu du set Osaka EVA STORE"
+    ],
+    "gal4": [
+      "池袋 EVA STORE 套裝內容",
+      "池袋 EVA STORE 套裝內容",
+      "池袋 EVA STORE 套装内容",
+      "Ikebukuro EVA STORE set contents",
+      "池袋エヴァストアセット内容",
+      "이케부쿠로 에바 스토어 세트 구성",
+      "Contenido del set Ikebukuro EVA STORE",
+      "Contenu du set Ikebukuro EVA STORE"
+    ],
+    "gal5": [
+      "新宿 EVA STORE 套裝內容",
+      "新宿 EVA STORE 套裝內容",
+      "新宿 EVA STORE 套装内容",
+      "Shinjuku EVA STORE set contents",
+      "新宿エヴァストアセット内容",
+      "신주쿠 에바 스토어 세트 구성",
+      "Contenido del set Shinjuku EVA STORE",
+      "Contenu du set Shinjuku EVA STORE"
+    ]
+  },
+  "related": [],
+  "images": [
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7fc9f58d5149741bec0255f3cdbf8a02.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9b67648de504fa352ec47cc77181429f.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-666851de00be87eece7c8290e25fc6ff.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-55bf5ba0d4e62b6b4f0967e3726f7f87.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d20b978a54173f9a932f0a00df50ce79.webp",
+      "altKey": "gal5"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE ONLINE 舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」，在家購買全國各店限定商品套裝。</p><h4>詳情</h4><p>各店當時臨時休店或縮短營業，應顧客要求期間限定網上發售地方限定商品；第一彈於 5 月 22 日至 6 月 4 日接受訂購，6 月中旬送達，價格略優於店內購買。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE ONLINE 舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」，喺屋企購買全國各店限定商品套裝。</p><h4>詳情</h4><p>各店當時臨時休店或縮短營業，應顧客要求期間限定網上發售地方限定商品；第一彈喺 5 月 22 日至 6 月 4 日接受訂購，6 月中旬送達，價格略優於店內購買。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE ONLINE 举行“在家巡游全国 EVA STORE～博多・大阪・箱根・东京～”，在家购买全国各店限定商品套装。</p><h4>详情</h4><p>各店当时临时休店或缩短营业，应顾客要求期间限定网上发售地方限定商品；第一弹于 5 月 22 日至 6 月 4 日接受订购，6 月中旬送达，价格略优于店内购买。</p>",
-   "<h4>Overview</h4><p>EVANGELION STORE ONLINE held an at-home tour selling sets of regional limited goods from Hakata, Osaka, Hakone and Tokyo stores.</p><h4>Details</h4><p>With stores closed or on shortened hours, regional goods sold online for a limited time; round one ordered 22 May–4 June for mid-June delivery.</p>",
-   "<h4>概要</h4><p>EVANGELION STORE ONLINEにて「お家で全国エヴァストアめぐり〜博多・大阪・箱根・東京〜」が開催され、各店限定グッズのセットが販売された。</p><h4>詳細</h4><p>各店臨時休店や短縮営業の中、ご当地限定商品を期間限定でオンライン販売し、第1弾は5月22日～6月4日受付、6月中旬お届け予定だった。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE ONLINE에서 '집에서 전국 에바 스토어 순례~하카타·오사카·하코네·도쿄~'가 개최돼 각 점포 한정 굿즈 세트가 판매됐다.</p><h4>상세</h4><p>각 점포 임시 휴점·단축 영업 중 지역 한정 상품을 기간 한정 온라인 판매했고, 제1탄은 5월 22일~6월 4일 접수, 6월 중순 배송 예정이었다.</p>",
-   "<h4>Resumen</h4><p>EVANGELION STORE ONLINE celebró una gira desde casa con sets de productos regionales de Hakata, Osaka, Hakone y Tokio.</p><h4>Detalles</h4><p>Con tiendas cerradas o con horario reducido, productos regionales en línea por tiempo limitado; primera ronda 22 mayo–4 junio, entrega a mediados de junio.</p>",
-   "<h4>Aperçu</h4><p>EVANGELION STORE ONLINE a tenu une tournée à domicile vendant des coffrets régionaux de Hakata, Osaka, Hakone et Tokyo.</p><h4>Détails</h4><p>Boutiques fermées ou horaires réduits, produits régionaux en ligne pour une durée limitée; première vague 22 mai–4 juin, livraison mi-juin.</p>"
-  ],
-  "d": [
-   "EVANGELION STORE ONLINE 舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」，在家購買全國各店限定商品套裝。",
-   "EVANGELION STORE ONLINE 舉行「在家巡遊全國 EVA STORE～博多・大阪・箱根・東京～」，喺屋企購買全國各店限定商品套裝。",
-   "EVANGELION STORE ONLINE 举行“在家巡游全国 EVA STORE～博多・大阪・箱根・东京～”，在家购买全国各店限定商品套装。",
-   "EVANGELION STORE ONLINE held an at-home tour selling sets of regional limited goods from Hakata, Osaka, Hakone and Tokyo stores.",
-   "EVANGELION STORE ONLINEにて「お家で全国エヴァストアめぐり〜博多・大阪・箱根・東京〜」が開催され、各店限定グッズのセットが販売された。",
-   "EVANGELION STORE ONLINE에서 '집에서 전국 에바 스토어 순례~하카타·오사카·하코네·도쿄~'가 개최돼 각 점포 한정 굿즈 세트가 판매됐다.",
-   "EVANGELION STORE ONLINE celebró una gira desde casa con sets de productos regionales de Hakata, Osaka, Hakone y Tokio.",
-   "EVANGELION STORE ONLINE a tenu une tournée à domicile vendant des coffrets régionaux de Hakata, Osaka, Hakone et Tokyo."
-  ],
-  "p1": [
-   "日期／期間：2020-05-22",
-   "日期／期間：2020-05-22",
-   "日期／期间：2020-05-22",
-   "Date / Period: 2020-05-22",
-   "日付・期間：2020-05-22",
-   "날짜·기간：2020-05-22",
-   "Fecha / periodo: 2020-05-22",
-   "Date / période: 2020-05-22"
-  ]
- }
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true,
+    "imagesOmitted": "Related-article thumbnail (2020/07 upload) excluded."
+  },
+  "updatedAt": "2026-12-26"
 }
