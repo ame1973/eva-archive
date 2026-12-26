@@ -1,21 +1,26 @@
 {
  "id": "eva-9231",
  "publishedAt": "2020-06-15",
- "publishedStatus": "confirmed",
+ "publishedStatus": "provisional",
  "eventPeriod": null,
  "sources": [
   {
    "href": "https://www.eva-info.jp/9231",
    "label": "EVA INFO JP",
    "publishedAt": "2020-06-15"
+  },
+  {
+   "href": "https://www.bandai.co.jp/candy/products/2020/4549660465799000.html",
+   "label": "Bandai Candy",
+   "publishedAt": null
   }
  ],
  "category": "food",
  "regions": [
   "jp"
  ],
- "search": "《福音戰士新劇場版威化 selection2》今日發售 Evangelion Rebuild Wafer Selection 2 on Sale 「ヱヴァンゲリヲン新劇場版ウエハースselection2」本日より発売！|cat.news",
- "image": null,
+ "search": "Bandai ヱヴァンゲリヲン新劇場版ウエハースselection2 福音戰士威化 金屬卡 37種 wafer metallic card|cat.news",
+ "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-deb3ac2c3ad407a0d90413e90b531662.webp",
  "link": "https://www.eva-info.jp/9231",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +35,103 @@
    "15 juin 2020"
   ],
   "t": [
-   "《福音戰士新劇場版威化 selection2》今日發售",
-   "《福音戰士新劇場版威化 selection2》今日發售",
-   "《福音战士新剧场版威化 selection2》今日发售",
-   "Evangelion Rebuild Wafer Selection 2 on Sale",
-   "「ヱヴァンゲリヲン新劇場版ウエハースselection2」本日より発売！",
-   "『에반게리온 신극장판 웨하스 selection2』 발매",
-   "Wafer Evangelion Rebuild Selection 2 a la venta",
-   "Wafer Evangelion Rebuild Selection 2 en vente"
+   "《福音戰士新劇場版威化 Selection2》2020 年 6 月 15 日發售，全 37 種金屬卡",
+   "《福音戰士新劇場版威化 Selection2》2020 年 6 月 15 日發售，全 37 種金屬卡",
+   "《福音战士新剧场版威化 Selection2》2020 年 6 月 15 日发售，全 37 种金属卡",
+   "Evangelion Rebuild Wafer Selection 2 Released 15 June 2020, 37 Metallic Cards",
+   "ヱヴァンゲリヲン新劇場版ウエハースselection2 2020年6月15日発売、メタリックプラカード全37種",
+   "에반게리온 신극장판 웨하스 selection2 2020년 6월 15일 발매, 메탈릭 카드 전 37종",
+   "Wafer Evangelion Rebuild Selection 2, 15 de junio de 2020, 37 tarjetas metálicas",
+   "Wafer Evangelion Rebuild Selection 2, 15 juin 2020, 37 cartes métalliques"
   ],
   "short": [
-   "《福音戰士新劇場版威化 Selection2》於 2020 年 6 月 15 日在全國量販店糖果賣場等發售，建議零售價 120 日圓（未稅），對象年齡 15 歲以上。",
-   "《福音戰士新劇場版威化 Selection2》喺 2020 年 6 月 15 日喺全國量販店糖果賣場等發售，建議零售價 120 日圓（未稅），對象年齡 15 歲以上。",
-   "《福音战士新剧场版威化 Selection2》于 2020 年 6 月 15 日在全国量贩店糖果卖场等发售，建议零售价 120 日元（未税），对象年龄 15 岁以上。",
-   "Evangelion Rebuild Wafer Selection 2 sold 15 June 2020 in mass-retailer candy sections, ¥120 + tax, ages 15+.",
-   "「ヱヴァンゲリヲン新劇場版ウエハースSelection2」が2020年6月15日に全国量販店菓子売場等で発売、120円税抜、対象年齢15才以上。",
-   "'에반게리온 신극장판 웨하스 Selection2'가 2020년 6월 15일 전국 양판점 과자 매장 등에서 발매, 120엔 세별, 대상 연령 15세 이상.",
-   "Wafer Evangelion Rebuild Selection 2 el 15 de junio de 2020, 120 ¥ + impuestos, desde 15 años.",
-   "Wafer Evangelion Rebuild Selection 2 le 15 juin 2020, 120 ¥ + taxe, dès 15 ans."
+   "《福音戰士新劇場版威化 Selection2》於 2020 年 6 月 15 日在全國量販店糖果賣場等發售，120 日圓（未稅，含稅 132 日圓），對象年齡 15 歲以上，每包金屬卡 1 張（全 37 種）與威化 1 塊。",
+   "《福音戰士新劇場版威化 Selection2》於 2020 年 6 月 15 日在全國量販店糖果賣場等發售，120 日圓（未稅，含稅 132 日圓），對象年齡 15 歲以上，每包金屬卡 1 張（全 37 種）與威化 1 塊。",
+   "《福音战士新剧场版威化 Selection2》于 2020 年 6 月 15 日在全国量贩店糖果卖场等发售，120 日元（未税，含税 132 日元），对象年龄 15 岁以上，每包金属卡 1 张（全 37 种）与威化 1 块。",
+   "Evangelion Rebuild Wafer Selection 2 was released 15 June 2020 in mass-retailer candy sections nationwide, ¥120 + tax (¥132 incl.), ages 15+, one metallic card (37 types) and one wafer per pack.",
+   "「ヱヴァンゲリヲン新劇場版ウエハースselection2」が2020年6月15日に全国量販店菓子売場等で発売、120円税抜（税込132円）、対象年齢15才以上、メタリックプラカード1枚（全37種）とウエハース1枚入り。",
+   "'에반게리온 신극장판 웨하스 selection2'가 2020년 6월 15일 전국 양판점 과자 매장 등에서 발매, 120엔 세별(세금 포함 132엔), 대상 연령 15세 이상, 메탈릭 카드 1장(전 37종)과 웨하스 1개 포함이었다.",
+   "Wafer Evangelion Rebuild Selection 2 salió el 15 de junio de 2020 en secciones de dulces de grandes tiendas, 120 ¥ + impuestos (132 ¥ con impuestos), desde 15 años, una tarjeta metálica (37 tipos) y un barquillo por paquete.",
+   "Wafer Evangelion Rebuild Selection 2 est sorti le 15 juin 2020 aux rayons confiserie des grandes surfaces, 120 ¥ + taxe (132 ¥ TTC), dès 15 ans, une carte métallique (37 types) et une gaufrette par paquet."
   ],
   "full": [
-   "<h4>概要</h4><p>《福音戰士新劇場版威化 Selection2》於 2020 年 6 月 15 日在全國量販店糖果賣場等發售，建議零售價 120 日圓（未稅），對象年齡 15 歲以上。</p><h4>詳情</h4><p>收錄大量人氣角色卡與新劇場版故事卡，設計更新更時尚，含限定新繪插畫，卡背為連接式設計。</p>",
-   "<h4>概要</h4><p>《福音戰士新劇場版威化 Selection2》喺 2020 年 6 月 15 日喺全國量販店糖果賣場等發售，建議零售價 120 日圓（未稅），對象年齡 15 歲以上。</p><h4>詳情</h4><p>收錄大量人氣角色卡同新劇場版故事卡，設計更新更時尚，含限定新繪插畫，卡背為連接式設計。</p>",
-   "<h4>概要</h4><p>《福音战士新剧场版威化 Selection2》于 2020 年 6 月 15 日在全国量贩店糖果卖场等发售，建议零售价 120 日元（未税），对象年龄 15 岁以上。</p><h4>详情</h4><p>收录大量人气角色卡与新剧场版故事卡，设计更新更时尚，含限定新绘插画，卡背为连接式设计。</p>",
-   "<h4>Overview</h4><p>Evangelion Rebuild Wafer Selection 2 sold 15 June 2020 in mass-retailer candy sections, ¥120 + tax, ages 15+.</p><h4>Details</h4><p>Many character and story cards, refreshed stylish design, limited new illustration, connecting card backs.</p>",
-   "<h4>概要</h4><p>「ヱヴァンゲリヲン新劇場版ウエハースSelection2」が2020年6月15日に全国量販店菓子売場等で発売、120円税抜、対象年齢15才以上。</p><h4>詳細</h4><p>人気キャラクターカードとストーリーカードを多数収録しデザインを刷新、限定描き下ろしイラスト収録、裏面は繋がるデザインだった。</p>",
-   "<h4>개요</h4><p>'에반게리온 신극장판 웨하스 Selection2'가 2020년 6월 15일 전국 양판점 과자 매장 등에서 발매, 120엔 세별, 대상 연령 15세 이상.</p><h4>상세</h4><p>인기 캐릭터 카드와 스토리 카드를 다수 수록해 디자인을 쇄신, 한정 신규 일러스트 수록, 뒷면은 이어지는 디자인이었다.</p>",
-   "<h4>Resumen</h4><p>Wafer Evangelion Rebuild Selection 2 el 15 de junio de 2020, 120 ¥ + impuestos, desde 15 años.</p><h4>Detalles</h4><p>Muchas cartas de personajes e historia, diseño renovado, ilustración limitada, reversos conectables.</p>",
-   "<h4>Aperçu</h4><p>Wafer Evangelion Rebuild Selection 2 le 15 juin 2020, 120 ¥ + taxe, dès 15 ans.</p><h4>Détails</h4><p>Nombreuses cartes personnages et histoire, design renouvelé, illustration limitée, versos connectables.</p>"
+   "<h4>概要</h4><p>Bandai 糖果《福音戰士新劇場版威化 Selection2（ヱヴァンゲリヲン新劇場版ウエハースselection2）》於 2020 年 6 月 15 日（星期一）發售，是福音戰士威化系列最新彈。收錄大量人氣角色卡與新劇場版故事卡，設計更新更時尚，並含限定新繪插畫；卡背為漸變連接式設計。</p><h4>詳情</h4><p>每包含金屬塑膠卡 1 張（全 37 種）與威化（烘焙點心）1 塊。建議零售價 120 日圓（未稅，含稅 132 日圓），於全國量販店糖果賣場等販售，對象年齡 15 歲以上；各店開始販售日可能不同，圖片與實物可能略有差異。卡面圖示真嗣、麗、明日香、真理、薰，卡背為對應漸變色。</p>",
+   "<h4>概要</h4><p>Bandai 糖果《福音戰士新劇場版威化 Selection2（ヱヴァンゲリヲン新劇場版ウエハースselection2）》於 2020 年 6 月 15 日（星期一）發售，是福音戰士威化系列最新彈。收錄大量人氣角色卡與新劇場版故事卡，設計更新更時尚，並含限定新繪插畫；卡背為漸變連接式設計。</p><h4>詳情</h4><p>每包含金屬塑膠卡 1 張（全 37 種）與威化（烘焙點心）1 塊。建議零售價 120 日圓（未稅，含稅 132 日圓），於全國量販店糖果賣場等販售，對象年齡 15 歲以上；各店開始販售日可能不同，圖片與實物可能略有差異。卡面圖示真嗣、麗、明日香、真理、薰，卡背為對應漸變色。</p>",
+   "<h4>概要</h4><p>Bandai 糖果《福音战士新剧场版威化 Selection2（ヱヴァンゲリヲン新剧场版ウエハースselection2）》于 2020 年 6 月 15 日（星期一）发售，是福音战士威化系列最新弹。收录大量人气角色卡与新剧场版故事卡，设计更新更时尚，并含限定新绘插画；卡背为渐变连接式设计。</p><h4>详情</h4><p>每包含金属塑胶卡 1 张（全 37 种）与威化（烘焙点心）1 块。建议零售价 120 日元（未税，含税 132 日元），于全国量贩店糖果卖场等贩售，对象年龄 15 岁以上；各店开始贩售日可能不同，图片与实物可能略有差异。卡面图示真嗣、丽、明日香、真理、薰，卡背为对应渐变色。</p>",
+   "<h4>Overview</h4><p>Bandai Candy's Evangelion Rebuild Wafer Selection 2 was released Monday 15 June 2020 as the latest Evangelion wafer series. It included many popular character cards and Rebuild story cards in a refreshed stylish design with limited newly drawn illustrations; card backs formed a connecting gradient design.</p><h4>Details</h4><p>Each pack contained one metallic plastic card (37 types) and one wafer baked snack. Suggested retail was ¥120 + tax (¥132 incl.), sold in mass-retailer candy sections nationwide, ages 15+; start dates could vary by store and images could differ slightly from the product. Card art showed Shinji, Rei, Asuka, Mari and Kaworu with matching gradient backs.</p>",
+   "<h4>概要</h4><p>バンダイキャンディ「ヱヴァンゲリヲン新劇場版ウエハースselection2」が2020年6月15日（月）に発売されたエヴァンゲリオンウエハース最新弾。人気キャラクターカードと新劇場版ストーリーカードを多数収録し、デザインを刷新、限定描き下ろしイラスト入り、裏面はグラデーションで繋がるデザイン。</p><h4>詳細</h4><p>1包にメタリックプラカード1枚（全37種）とウエハース（焼菓子）1枚入り。メーカー希望小売価格120円税抜（税込132円）、全国量販店菓子売場等で販売、対象年齢15才以上。店舗により取扱開始日が異なり、画像と実物は多少異なる場合があった。カード面はシンジ、レイ、アスカ、マリ、カヲルで裏面は対応するグラデーション。</p>",
+   "<h4>개요</h4><p>반다이 캔디 '에반게리온 신극장판 웨하스 selection2'가 2020년 6월 15일(월) 발매된 에반게리온 웨하스 최신탄이다. 인기 캐릭터 카드와 신극장판 스토리 카드를 다수 수록하고 디자인을 새롭게 했으며 한정 신규 일러스트 포함, 뒷면은 그라데이션으로 이어지는 디자인이었다.</p><h4>상세</h4><p>한 봉지에 메탈릭 플라스틱 카드 1장(전 37종)과 웨하스(구운 과자) 1개가 들었다. 희망 소매가격 120엔 세별(세금 포함 132엔), 전국 양판점 과자 매장 등에서 판매, 대상 연령 15세 이상. 점포마다 취급 시작일이 다를 수 있고 이미지와 실물이 다소 다를 수 있었다. 카드 앞면은 신지, 레이, 아스카, 마리, 카오루이며 뒷면은 대응 그라데이션이다.</p>",
+   "<h4>Resumen</h4><p>Wafer Evangelion Rebuild Selection 2 de Bandai Candy salió el lunes 15 de junio de 2020 como la serie más reciente. Incluía muchas tarjetas de personajes populares y de historia Rebuild con diseño renovado e ilustraciones nuevas limitadas; los reversos formaban un degradado continuo.</p><h4>Detalles</h4><p>Cada paquete contenía una tarjeta plástica metálica (37 tipos) y un barquillo horneado. Precio sugerido 120 ¥ + impuestos (132 ¥ con impuestos), en secciones de dulces de grandes tiendas, desde 15 años; el inicio podía variar por tienda y las imágenes diferir ligeramente. Las tarjetas mostraban a Shinji, Rei, Asuka, Mari y Kaworu con reversos degradados a juego.</p>",
+   "<h4>Aperçu</h4><p>Wafer Evangelion Rebuild Selection 2 de Bandai Candy est sorti le lundi 15 juin 2020, dernière série en date. Nombreuses cartes de personnages populaires et d'histoire Rebuild au design renouvelé, illustrations inédites limitées ; les versos formaient un dégradé continu.</p><h4>Détails</h4><p>Chaque paquet contenait une carte plastique métallique (37 types) et une gaufrette. Prix conseillé 120 ¥ + taxe (132 ¥ TTC), rayons confiserie des grandes surfaces, dès 15 ans ; début variable selon magasin et images pouvant différer légèrement. Cartes : Shinji, Rei, Asuka, Mari et Kaworu, versos dégradés assortis.</p>"
   ],
   "d": [
-   "《福音戰士新劇場版威化 Selection2》於 2020 年 6 月 15 日在全國量販店糖果賣場等發售，建議零售價 120 日圓（未稅），對象年齡 15 歲以上。",
-   "《福音戰士新劇場版威化 Selection2》喺 2020 年 6 月 15 日喺全國量販店糖果賣場等發售，建議零售價 120 日圓（未稅），對象年齡 15 歲以上。",
-   "《福音战士新剧场版威化 Selection2》于 2020 年 6 月 15 日在全国量贩店糖果卖场等发售，建议零售价 120 日元（未税），对象年龄 15 岁以上。",
-   "Evangelion Rebuild Wafer Selection 2 sold 15 June 2020 in mass-retailer candy sections, ¥120 + tax, ages 15+.",
-   "「ヱヴァンゲリヲン新劇場版ウエハースSelection2」が2020年6月15日に全国量販店菓子売場等で発売、120円税抜、対象年齢15才以上。",
-   "'에반게리온 신극장판 웨하스 Selection2'가 2020년 6월 15일 전국 양판점 과자 매장 등에서 발매, 120엔 세별, 대상 연령 15세 이상.",
-   "Wafer Evangelion Rebuild Selection 2 el 15 de junio de 2020, 120 ¥ + impuestos, desde 15 años.",
-   "Wafer Evangelion Rebuild Selection 2 le 15 juin 2020, 120 ¥ + taxe, dès 15 ans."
+   "《福音戰士新劇場版威化 Selection2》於 2020 年 6 月 15 日在全國量販店糖果賣場等發售，120 日圓（未稅，含稅 132 日圓），對象年齡 15 歲以上，每包金屬卡 1 張（全 37 種）與威化 1 塊。",
+   "《福音戰士新劇場版威化 Selection2》於 2020 年 6 月 15 日在全國量販店糖果賣場等發售，120 日圓（未稅，含稅 132 日圓），對象年齡 15 歲以上，每包金屬卡 1 張（全 37 種）與威化 1 塊。",
+   "《福音战士新剧场版威化 Selection2》于 2020 年 6 月 15 日在全国量贩店糖果卖场等发售，120 日元（未税，含税 132 日元），对象年龄 15 岁以上，每包金属卡 1 张（全 37 种）与威化 1 块。",
+   "Evangelion Rebuild Wafer Selection 2 was released 15 June 2020 in mass-retailer candy sections nationwide, ¥120 + tax (¥132 incl.), ages 15+, one metallic card (37 types) and one wafer per pack.",
+   "「ヱヴァンゲリヲン新劇場版ウエハースselection2」が2020年6月15日に全国量販店菓子売場等で発売、120円税抜（税込132円）、対象年齢15才以上、メタリックプラカード1枚（全37種）とウエハース1枚入り。",
+   "'에반게리온 신극장판 웨하스 selection2'가 2020년 6월 15일 전국 양판점 과자 매장 등에서 발매, 120엔 세별(세금 포함 132엔), 대상 연령 15세 이상, 메탈릭 카드 1장(전 37종)과 웨하스 1개 포함이었다.",
+   "Wafer Evangelion Rebuild Selection 2 salió el 15 de junio de 2020 en secciones de dulces de grandes tiendas, 120 ¥ + impuestos (132 ¥ con impuestos), desde 15 años, una tarjeta metálica (37 tipos) y un barquillo por paquete.",
+   "Wafer Evangelion Rebuild Selection 2 est sorti le 15 juin 2020 aux rayons confiserie des grandes surfaces, 120 ¥ + taxe (132 ¥ TTC), dès 15 ans, une carte métallique (37 types) et une gaufrette par paquet."
   ],
   "p1": [
-   "日期／期間：2020-06-15",
-   "日期／期間：2020-06-15",
-   "日期／期间：2020-06-15",
-   "Date / Period: 2020-06-15",
-   "日付・期間：2020-06-15",
-   "날짜·기간：2020-06-15",
-   "Fecha / periodo: 2020-06-15",
-   "Date / période: 2020-06-15"
+   "發售日：2020 年 6 月 15 日（星期一）；120 日圓未稅，全 37 種卡，15 歲以上",
+   "發售日：2020 年 6 月 15 日（星期一）；120 日圓未稅，全 37 種卡，15 歲以上",
+   "发售日：2020 年 6 月 15 日（星期一）；120 日元未税，全 37 种卡，15 岁以上",
+   "Release: Monday 15 June 2020; ¥120 + tax, 37 card types, ages 15+",
+   "発売日：2020年6月15日（月）；120円税抜、全37種、15才以上",
+   "발매일: 2020년 6월 15일(월); 120엔 세별, 전 37종, 15세 이상",
+   "Lanzamiento: lunes 15 de junio de 2020; 120 ¥ + impuestos, 37 tipos, desde 15 años",
+   "Sortie : lundi 15 juin 2020 ; 120 ¥ + taxe, 37 types, dès 15 ans"
+  ],
+  "gal0": [
+   "威化 Selection2 主視覺與限定新繪插畫",
+   "威化 Selection2 主視覺與限定新繪插畫",
+   "威化 Selection2 主视觉与限定新绘插画",
+   "Wafer Selection 2 key visual with limited new art",
+   "ウエハースselection2キービジュアルと限定描き下ろし",
+   "웨하스 selection2 키 비주얼과 한정 신규 일러스트",
+   "Imagen principal Wafer Selection 2 con arte nuevo limitado",
+   "Visuel Wafer Selection 2 avec illustration inédite limitée"
+  ],
+  "gal1": [
+   "兩款包裝與威化實物",
+   "兩款包裝與威化實物",
+   "两款包装与威化实物",
+   "Two package designs and the wafer",
+   "2種パッケージとウエハース実物",
+   "2종 패키지와 웨하스 실물",
+   "Dos paquetes y el barquillo",
+   "Deux paquets et la gaufrette"
+  ],
+  "gal2": [
+   "五名駕駛員卡面與漸變卡背",
+   "五名駕駛員卡面與漸變卡背",
+   "五名驾驶员卡面与渐变卡背",
+   "Five pilots card fronts and gradient backs",
+   "5人のパイロットカード面とグラデーション裏面",
+   "5명 파일럿 카드 앞면과 그라데이션 뒷면",
+   "Frentes de cinco pilotos y reversos degradados",
+   "Rectos des cinq pilotes et versos dégradés"
   ]
- }
+ },
+ "releaseAt": "2020-06-15",
+ "images": [
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-02da4a854bb7b3d1017105b8cf2ec0b8.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-115535a326067b0ba5863531f2ae967d.webp",
+   "altKey": "gal2"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 3,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-26",
+ "related": [
+  "collab:b547"
+ ]
 }

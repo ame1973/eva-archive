@@ -1,83 +1,288 @@
 {
- "id": "eva-9286",
- "publishedAt": "2020-06-11",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/9286",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-06-11"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "EVA STORE 發售透明袋與 pacapo. 袋 EVANGELION STORE Releases Clear Pouches and pacapo. Pouches エヴァストアより、クリアポーチとpacapo.ポーチが発売！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/9286",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 6 月 11 日",
-   "2020 年 6 月 11 日",
-   "2020 年 6 月 11 日",
-   "11 Jun 2020",
-   "2020年6月11日",
-   "2020년 6월 11일",
-   "11 jun 2020",
-   "11 juin 2020"
+  "id": "eva-9286",
+  "publishedAt": "2020-06-11",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/9286",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-06-11"
+    }
   ],
-  "t": [
-   "EVA STORE 發售透明袋與 pacapo. 袋",
-   "EVA STORE 發售透明袋與 pacapo. 袋",
-   "EVA STORE 发售透明袋与 pacapo. 袋",
-   "EVANGELION STORE Releases Clear Pouches and pacapo. Pouches",
-   "エヴァストアより、クリアポーチとpacapo.ポーチが発売！",
-   "에바 스토어, 클리어 파우치와 pacapo. 파우치 발매",
-   "EVANGELION STORE lanza neceseres transparentes y pacapo.",
-   "EVANGELION STORE lance pochettes transparentes et pacapo."
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE 推出兩種袋：透明袋初號機、2 號機、Mark.06 共 3 款，約 220×110×70mm，各 1,500 日圓（未稅），6 月 20 日發售。",
-   "EVANGELION STORE 推出兩種袋：透明袋初號機、2 號機、Mark.06 共 3 款，約 220×110×70mm，各 1,500 日圓（未稅），6 月 20 日發售。",
-   "EVANGELION STORE 推出两种袋：透明袋初号机、2 号机、Mark.06 共 3 款，约 220×110×70mm，各 1,500 日元（未税），6 月 20 日发售。",
-   "Two pouch types: clear pouches Unit-01/Unit-02/Mark.06, approx. 220×110×70mm, ¥1,500 + tax, released 20 June.",
-   "ポーチ2種類が登場し、クリアポーチは初号機／2号機／Mark.06、約220×110×70mm、各1,500円＋税、6月20日発売。",
-   "파우치 2종이 등장해 클리어 파우치는 초호기/2호기/Mark.06, 약 220×110×70mm, 각 1,500엔+세, 6월 20일 발매.",
-   "Dos tipos: neceseres transparentes Unidad-01/Unidad-02/Mark.06, aprox. 220×110×70 mm, 1.500 ¥ + impuestos, 20 de junio.",
-   "Deux types: pochettes transparentes Unité-01/Unité-02/Mark.06, env. 220×110×70 mm, 1 500 ¥ + taxe, 20 juin."
+  "search": "EVANGELION STORE クリアポーチ pacapo. パカポ マルチポーチ 初号機 2号機 Mark.06 NERV 透明袋 多用途袋 clear pouch|cat.news",
+  "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3ae35900fbb891ce7fd3e93a42eb7634.webp",
+  "link": "https://www.eva-info.jp/9286",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 6 月 11 日",
+      "2020 年 6 月 11 日",
+      "2020 年 6 月 11 日",
+      "11 Jun 2020",
+      "2020年6月11日",
+      "2020년 6월 11일",
+      "11 jun 2020",
+      "11 juin 2020"
+    ],
+    "t": [
+      "EVA STORE 發售透明袋與 pacapo. 袋，2020 年 6 月 20 日",
+      "EVA STORE 發售透明袋與 pacapo. 袋，2020 年 6 月 20 日",
+      "EVA STORE 发售透明袋与 pacapo. 袋，2020 年 6 月 20 日",
+      "EVANGELION STORE Clear Pouches and pacapo. Pouches, 20 June 2020",
+      "エヴァストアよりクリアポーチとpacapo.ポーチ発売、2020年6月20日",
+      "에바 스토어 클리어 파우치와 pacapo. 파우치 발매, 2020년 6월 20일",
+      "Neceseres transparentes y pacapo. de EVANGELION STORE, 20 de junio de 2020",
+      "Pochettes transparentes et pacapo. EVANGELION STORE, 20 juin 2020"
+    ],
+    "short": [
+      "EVANGELION STORE 透明袋 3 款各 1,500 日圓（未稅）、pacapo. 多用途袋 2 款各 2,000 日圓（未稅），2020 年 6 月 20 日發售。",
+      "EVANGELION STORE 透明袋 3 款各 1,500 日圓（未稅）、pacapo. 多用途袋 2 款各 2,000 日圓（未稅），2020 年 6 月 20 日發售。",
+      "EVANGELION STORE 透明袋 3 款各 1,500 日元（未税）、pacapo. 多用途袋 2 款各 2,000 日元（未税），2020 年 6 月 20 日发售。",
+      "EVANGELION STORE clear pouches, 3 designs at ¥1,500 before tax, and pacapo. multi-pouches, 2 designs at ¥2,000 before tax, released 20 June 2020.",
+      "EVANGELION STOREのクリアポーチ3種各1,500円（税別）とpacapo.マルチポーチ2種各2,000円（税別）が2020年6月20日発売。",
+      "EVANGELION STORE 클리어 파우치 3종 각 1,500엔(세별)과 pacapo. 멀티 파우치 2종 각 2,000엔(세별)이 2020년 6월 20일 발매됐다.",
+      "Neceseres transparentes EVANGELION STORE, 3 diseños a 1.500 yenes sin impuestos, y multi-neceseres pacapo., 2 diseños a 2.000 yenes sin impuestos, el 20 de junio de 2020.",
+      "Pochettes transparentes EVANGELION STORE, 3 modèles à 1 500 yens hors taxe, et multi-pochettes pacapo., 2 modèles à 2 000 yens hors taxe, le 20 juin 2020."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE 於 2020 年 6 月 20 日（星期六）發售兩種袋。透明袋以透明素材呈現機體色漸變，金色印有機體編號，可放文具、化妝品、手機、流動電源與充電線；約 220×110×70mm，初號機、2 號機、Mark.06 共 3 款，各 1,500 日圓（未稅）。</p><h4>詳情</h4><p>pacapo.（パカポ）多用途袋可 180 度打開變成托盤，網格部分收納小物，容量可放文具、充電線、化妝品以至模型工具；約 200×90×80mm，初號機與 NERV 共 2 款，各 2,000 日圓（未稅）。初號機款以機體色為底，內側滿佈高振動粒子刀、腳底等圖案並有機體編號織標；NERV 款以總部色調為底，內側有大型 NERV 字樣與螢幕圖案及 NERV 標誌織標。透明袋於 EVANGELION STORE 網店、TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）及箱根湯本えゔぁ屋發售；pacapo. 款於網店與池袋、新宿、大阪、博多店發售（原文清單未列箱根店）。博多店到貨後才發售。當時各店縮短營業並實施防疫措施，營業內容可能因疫情變更；圖片為示意，數量有限，規格可能未預告變更，庫存向各店查詢。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE 於 2020 年 6 月 20 日（星期六）發售兩種袋。透明袋以透明素材呈現機體色漸變，金色印有機體編號，可放文具、化妝品、手機、流動電源與充電線；約 220×110×70mm，初號機、2 號機、Mark.06 共 3 款，各 1,500 日圓（未稅）。</p><h4>詳情</h4><p>pacapo.（パカポ）多用途袋可 180 度打開變成托盤，網格部分收納小物，容量可放文具、充電線、化妝品以至模型工具；約 200×90×80mm，初號機與 NERV 共 2 款，各 2,000 日圓（未稅）。初號機款以機體色為底，內側滿佈高振動粒子刀、腳底等圖案並有機體編號織標；NERV 款以總部色調為底，內側有大型 NERV 字樣與螢幕圖案及 NERV 標誌織標。透明袋於 EVANGELION STORE 網店、TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）及箱根湯本えゔぁ屋發售；pacapo. 款於網店與池袋、新宿、大阪、博多店發售（原文清單未列箱根店）。博多店到貨後才發售。當時各店縮短營業並實施防疫措施，營業內容可能因疫情變更；圖片為示意，數量有限，規格可能未預告變更，庫存向各店查詢。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE 于 2020 年 6 月 20 日（星期六）发售两种袋。透明袋以透明素材呈现机体色渐变，金色印有机体编号，可放文具、化妆品、手机、流动电源与充电线；约 220×110×70mm，初号机、2 号机、Mark.06 共 3 款，各 1,500 日元（未税）。</p><h4>详情</h4><p>pacapo.（パカポ）多用途袋可 180 度打开变成托盘，网格部分收纳小物，容量可放文具、充电线、化妆品以至模型工具；约 200×90×80mm，初号机与 NERV 共 2 款，各 2,000 日元（未税）。初号机款以机体色为底，内侧满布高振动粒子刀、脚底等图案并有机体编号织标；NERV 款以总部色调为底，内侧有大型 NERV 字样与萤幕图案及 NERV 标志织标。透明袋于 EVANGELION STORE 网店、TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）及箱根汤本えゔぁ屋发售；pacapo. 款于网店与池袋、新宿、大阪、博多店发售（原文清单未列箱根店）。博多店到货后才发售。当时各店缩短营业并实施防疫措施，营业内容可能因疫情变更；图片为示意，数量有限，规格可能未预告变更，库存向各店查询。</p>",
+      "<h4>Overview</h4><p>EVANGELION STORE released two pouch types on Saturday 20 June 2020. The clear pouch uses transparent material with a unit-colour gradient and the unit number printed in gold, sized for stationery, cosmetics, a phone, mobile battery and charging cable; about 220x110x70mm, in Unit-01, Unit-02 and Mark.06 designs, ¥1,500 each before tax.</p><h4>Details</h4><p>The pacapo. multi-pouch opens 180 degrees into a tray, with mesh sections for small items and room for stationery, cables, cosmetics and model tools; about 200x90x80mm, in Unit-01 and NERV designs, ¥2,000 each before tax. The Unit-01 design uses unit colours with an all-over lining of Progressive Knife, foot sole and other motifs plus a woven unit-number label; the NERV design uses headquarters colours with large NERV lettering, monitor patterns and a woven NERV label inside. Clear pouches were sold at the EVANGELION STORE online shop, TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA, HAKATA and Hakone-Yumoto Eva-ya; pacapo. at the online shop and Ikebukuro, Shinjuku, Osaka and Hakata (Hakone not listed). Hakata sold after stock arrived. Stores then had shortened hours and infection-control measures, with possible changes; images were illustrative, quantities limited, specifications subject to change, and stock to be checked with each store.</p>",
+      "<h4>概要</h4><p>EVANGELION STOREから2020年6月20日（土）にポーチ2種類が発売された。クリアポーチは透明素材に機体カラーのグラデーションと金色の機体番号を配し、文房具、メイク用品、スマホ、モバイルバッテリー、充電コードが入る約220×110×70mm、初号機／2号機／Mark.06の3種、各1,500円（税別）。</p><h4>詳細</h4><p>pacapo.（パカポ）マルチポーチは180度開いてトレーになり、メッシュ部分に小物を収納でき、文房具や充電コード、メイク用品、プラモデル工具まで入る約200×90×80mm、初号機／NERVの2種、各2,000円（税別）。初号機モデルは機体カラーベースで内側にプログレッシブナイフや足裏などの総柄と機体番号の織りネーム、NERVモデルはネルフ本部カラーベースで内側に大きなNERV文字とモニター柄、NERVマークの織りネームを配した。クリアポーチはオンライン、TOKYO-01（池袋）、SHINJUKU、OSAKA、HAKATA、箱根湯本えゔぁ屋、pacapo.はオンラインと池袋・新宿・大阪・博多で販売（箱根は原文一覧にない）。博多は商品到着次第販売。当時は短縮営業と感染症対策を実施し、営業内容変更の可能性があった。画像はイメージ、数量限定、仕様変更の可能性があり、在庫は各店舗へ確認が必要だった。</p>",
+      "<h4>개요</h4><p>EVANGELION STORE는 2020년 6월 20일(토) 파우치 2종을 발매했다. 클리어 파우치는 투명 소재에 기체 컬러 그라데이션과 금색 기체 번호를 넣었고 문구·화장품·휴대전화·보조배터리·충전 케이블이 들어가는 약 220×110×70mm, 초호기/2호기/Mark.06 3종, 각 1,500엔(세별)이었다.</p><h4>상세</h4><p>pacapo.(パカポ) 멀티 파우치는 180도 열려 트레이가 되고 메시 부분에 작은 물건을 넣을 수 있으며 문구·케이블·화장품·모형 공구까지 들어가는 약 200×90×80mm, 초호기/NERV 2종, 각 2,000엔(세별)이었다. 초호기 모델은 기체 컬러 바탕에 프로그레시브 나이프·발바닥 등 총무늬 안감과 기체 번호 직조 라벨, NERV 모델은 본부 컬러 바탕에 큰 NERV 문자와 모니터 무늬, NERV 마크 직조 라벨을 넣었다. 클리어 파우치는 온라인, TOKYO-01(이케부쿠로), SHINJUKU, OSAKA, HAKATA, 하코네유모토 에바야에서, pacapo.는 온라인과 이케부쿠로·신주쿠·오사카·하카타에서 판매했다(하코네는 원문 목록에 없음). 하카타는 상품 도착 후 판매했다. 당시 단축 영업과 감염 대책을 실시했고 영업 내용 변경 가능성이 있었다. 이미지는 예시, 수량 한정, 사양 변경 가능, 재고는 각 매장 확인이 필요했다.</p>",
+      "<h4>Resumen</h4><p>EVANGELION STORE lanzó dos tipos de neceser el sábado 20 de junio de 2020. El transparente usa material claro con degradado del color de la unidad y número dorado, para papelería, cosméticos, teléfono, batería externa y cable; unos 220x110x70 mm, diseños Unidad-01, Unidad-02 y Mark.06, 1.500 yenes cada uno sin impuestos.</p><h4>Detalles</h4><p>El multi-neceser pacapo. se abre 180 grados como bandeja, con zonas de malla y espacio para papelería, cables, cosméticos y herramientas de modelismo; unos 200x90x80 mm, diseños Unidad-01 y NERV, 2.000 yenes cada uno sin impuestos. El de la Unidad-01 lleva colores de la unidad, forro con cuchillo progresivo, planta del pie y otros motivos y etiqueta tejida con el número; el de NERV, colores del cuartel, grandes letras NERV, motivos de monitor y etiqueta tejida NERV. Los transparentes se vendieron en la tienda en línea, TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA, HAKATA y Hakone-Yumoto Eva-ya; pacapo. en línea e Ikebukuro, Shinjuku, Osaka y Hakata (Hakone no figuraba). Hakata vendió tras recibir stock. Había horario reducido y medidas sanitarias, con posibles cambios; imágenes ilustrativas, cantidades limitadas, especificaciones variables y stock a consultar en cada tienda.</p>",
+      "<h4>Aperçu</h4><p>EVANGELION STORE a lancé deux types de pochettes le samedi 20 juin 2020. La transparente, en matière claire dégradée aux couleurs de l'unité avec numéro doré, accueille papeterie, cosmétiques, téléphone, batterie externe et câble ; environ 220x110x70 mm, modèles Unité-01, Unité-02 et Mark.06, 1 500 yens chacun hors taxe.</p><h4>Détails</h4><p>La multi-pochette pacapo. s'ouvre à 180 degrés en plateau, avec filets pour petits objets et place pour papeterie, câbles, cosmétiques et outils de maquette ; environ 200x90x80 mm, modèles Unité-01 et NERV, 2 000 yens chacun hors taxe. Le modèle Unité-01 reprend ses couleurs, doublure à motifs de couteau progressif et semelle, étiquette tissée numérotée ; le modèle NERV, couleurs du quartier général, grandes lettres NERV, motifs d'écran et étiquette tissée NERV. Les transparentes étaient vendues en ligne, à TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA, HAKATA et Hakone-Yumoto Eva-ya ; pacapo. en ligne et à Ikebukuro, Shinjuku, Osaka et Hakata (Hakone non listé). Hakata a vendu après réception. Horaires réduits et mesures sanitaires alors en vigueur, changements possibles ; images illustratives, quantités limitées, spécifications variables, stock à vérifier en magasin.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE 透明袋 3 款各 1,500 日圓（未稅）、pacapo. 多用途袋 2 款各 2,000 日圓（未稅），2020 年 6 月 20 日發售。",
+      "EVANGELION STORE 透明袋 3 款各 1,500 日圓（未稅）、pacapo. 多用途袋 2 款各 2,000 日圓（未稅），2020 年 6 月 20 日發售。",
+      "EVANGELION STORE 透明袋 3 款各 1,500 日元（未税）、pacapo. 多用途袋 2 款各 2,000 日元（未税），2020 年 6 月 20 日发售。",
+      "EVANGELION STORE clear pouches, 3 designs at ¥1,500 before tax, and pacapo. multi-pouches, 2 designs at ¥2,000 before tax, released 20 June 2020.",
+      "EVANGELION STOREのクリアポーチ3種各1,500円（税別）とpacapo.マルチポーチ2種各2,000円（税別）が2020年6月20日発売。",
+      "EVANGELION STORE 클리어 파우치 3종 각 1,500엔(세별)과 pacapo. 멀티 파우치 2종 각 2,000엔(세별)이 2020년 6월 20일 발매됐다.",
+      "Neceseres transparentes EVANGELION STORE, 3 diseños a 1.500 yenes sin impuestos, y multi-neceseres pacapo., 2 diseños a 2.000 yenes sin impuestos, el 20 de junio de 2020.",
+      "Pochettes transparentes EVANGELION STORE, 3 modèles à 1 500 yens hors taxe, et multi-pochettes pacapo., 2 modèles à 2 000 yens hors taxe, le 20 juin 2020."
+    ],
+    "p1": [
+      "發售日：2020 年 6 月 20 日（星期六）；博多店到貨後發售。",
+      "發售日：2020 年 6 月 20 日（星期六）；博多店到貨後發售。",
+      "发售日：2020 年 6 月 20 日（星期六）；博多店到货后发售。",
+      "Release: Saturday 20 June 2020; Hakata store sold after stock arrived.",
+      "発売日：2020年6月20日（土）。博多店は商品到着次第販売。",
+      "발매일: 2020년 6월 20일(토). 하카타점은 상품 도착 후 판매.",
+      "Lanzamiento: sábado 20 de junio de 2020; Hakata vendió tras recibir el stock.",
+      "Sortie : samedi 20 juin 2020 ; Hakata a vendu après réception du stock."
+    ],
+    "gal1": [
+      "初號機款透明袋正面，紫綠漸變",
+      "初號機款透明袋正面，紫綠漸變",
+      "初号机款透明袋正面，紫绿渐变",
+      "Unit-01 clear pouch front, purple-green gradient",
+      "初号機モデルクリアポーチ正面、紫と緑のグラデーション",
+      "초호기 모델 클리어 파우치 정면, 보라·녹색 그라데이션",
+      "Neceser transparente Unidad-01, degradado morado y verde",
+      "Pochette transparente Unité-01, dégradé violet et vert"
+    ],
+    "gal2": [
+      "2 號機款透明袋正面，紅橙漸變",
+      "2 號機款透明袋正面，紅橙漸變",
+      "2 号机款透明袋正面，红橙渐变",
+      "Unit-02 clear pouch front, red-orange gradient",
+      "2号機モデルクリアポーチ正面、赤と橙のグラデーション",
+      "2호기 모델 클리어 파우치 정면, 빨강·주황 그라데이션",
+      "Neceser transparente Unidad-02, degradado rojo y naranja",
+      "Pochette transparente Unité-02, dégradé rouge et orange"
+    ],
+    "gal3": [
+      "Mark.06 款透明袋正面，藍黃漸變",
+      "Mark.06 款透明袋正面，藍黃漸變",
+      "Mark.06 款透明袋正面，蓝黄渐变",
+      "Mark.06 clear pouch front, blue-yellow gradient",
+      "Mark.06モデルクリアポーチ正面、青と黄のグラデーション",
+      "Mark.06 모델 클리어 파우치 정면, 파랑·노랑 그라데이션",
+      "Neceser transparente Mark.06, degradado azul y amarillo",
+      "Pochette transparente Mark.06, dégradé bleu et jaune"
+    ],
+    "gal4": [
+      "三款透明袋金色機體編號特寫",
+      "三款透明袋金色機體編號特寫",
+      "三款透明袋金色机体编号特写",
+      "Gold unit-number details of the three clear pouches",
+      "クリアポーチ3種の金色機体番号ディテール",
+      "클리어 파우치 3종 금색 기체 번호 디테일",
+      "Detalle dorado del número en los tres neceseres transparentes",
+      "Détail doré du numéro des trois pochettes transparentes"
+    ],
+    "gal5": [
+      "2 號機款透明袋背面",
+      "2 號機款透明袋背面",
+      "2 号机款透明袋背面",
+      "Unit-02 clear pouch back",
+      "2号機モデルクリアポーチ背面",
+      "2호기 모델 클리어 파우치 뒷면",
+      "Parte trasera del neceser transparente Unidad-02",
+      "Dos de la pochette transparente Unité-02"
+    ],
+    "gal6": [
+      "Mark.06 款透明袋背面",
+      "Mark.06 款透明袋背面",
+      "Mark.06 款透明袋背面",
+      "Mark.06 clear pouch back",
+      "Mark.06モデルクリアポーチ背面",
+      "Mark.06 모델 클리어 파우치 뒷면",
+      "Parte trasera del neceser transparente Mark.06",
+      "Dos de la pochette transparente Mark.06"
+    ],
+    "gal7": [
+      "三款透明袋並排展示",
+      "三款透明袋並排展示",
+      "三款透明袋并排展示",
+      "Three clear pouches shown together",
+      "クリアポーチ3種を並べた画像",
+      "클리어 파우치 3종 나란히 전시",
+      "Tres neceseres transparentes juntos",
+      "Trois pochettes transparentes ensemble"
+    ],
+    "gal8": [
+      "初號機款 pacapo. 袋正面，紫色綠拉鏈",
+      "初號機款 pacapo. 袋正面，紫色綠拉鏈",
+      "初号机款 pacapo. 袋正面，紫色绿拉链",
+      "Unit-01 pacapo. pouch front, purple with green zip",
+      "初号機モデルpacapo.ポーチ正面、紫に緑ファスナー",
+      "초호기 모델 pacapo. 파우치 정면, 보라색·녹색 지퍼",
+      "Neceser pacapo. Unidad-01, morado con cremallera verde",
+      "Pochette pacapo. Unité-01, violette à fermeture verte"
+    ],
+    "gal9": [
+      "初號機款 pacapo. 袋背面",
+      "初號機款 pacapo. 袋背面",
+      "初号机款 pacapo. 袋背面",
+      "Unit-01 pacapo. pouch back",
+      "初号機モデルpacapo.ポーチ背面",
+      "초호기 모델 pacapo. 파우치 뒷면",
+      "Parte trasera del neceser pacapo. Unidad-01",
+      "Dos de la pochette pacapo. Unité-01"
+    ],
+    "gal10": [
+      "NERV 款 pacapo. 袋正面，灰色紅標誌",
+      "NERV 款 pacapo. 袋正面，灰色紅標誌",
+      "NERV 款 pacapo. 袋正面，灰色红标志",
+      "NERV pacapo. pouch front, grey with red logo",
+      "NERVモデルpacapo.ポーチ正面、灰色に赤ロゴ",
+      "NERV 모델 pacapo. 파우치 정면, 회색·빨간 로고",
+      "Neceser pacapo. NERV, gris con logo rojo",
+      "Pochette pacapo. NERV, grise à logo rouge"
+    ],
+    "gal11": [
+      "NERV 款 pacapo. 袋背面",
+      "NERV 款 pacapo. 袋背面",
+      "NERV 款 pacapo. 袋背面",
+      "NERV pacapo. pouch back",
+      "NERVモデルpacapo.ポーチ背面",
+      "NERV 모델 pacapo. 파우치 뒷면",
+      "Parte trasera del neceser pacapo. NERV",
+      "Dos de la pochette pacapo. NERV"
+    ],
+    "gal12": [
+      "兩款 pacapo. 袋 180 度打開成托盤",
+      "兩款 pacapo. 袋 180 度打開成托盤",
+      "两款 pacapo. 袋 180 度打开成托盘",
+      "Both pacapo. pouches opened 180 degrees as trays",
+      "pacapo.ポーチ2種を180度開いてトレーにした画像",
+      "pacapo. 파우치 2종을 180도 열어 트레이로 만든 모습",
+      "Ambos neceseres pacapo. abiertos 180 grados como bandejas",
+      "Deux pochettes pacapo. ouvertes à 180 degrés en plateaux"
+    ],
+    "gal13": [
+      "pacapo. 袋內側圖案與織標特寫",
+      "pacapo. 袋內側圖案與織標特寫",
+      "pacapo. 袋内侧图案与织标特写",
+      "pacapo. lining patterns and woven labels in detail",
+      "pacapo.内側総柄と織りネームのディテール",
+      "pacapo. 안감 무늬와 직조 라벨 디테일",
+      "Detalle de forros y etiquetas tejidas pacapo.",
+      "Détail des doublures et étiquettes tissées pacapo."
+    ],
+    "gal14": [
+      "pacapo. 袋裝入文具與工具示範",
+      "pacapo. 袋裝入文具與工具示範",
+      "pacapo. 袋装入文具与工具示范",
+      "pacapo. pouches shown holding stationery and tools",
+      "pacapo.に文房具や工具を入れた使用例",
+      "pacapo.에 문구와 공구를 넣은 사용 예",
+      "Neceseres pacapo. con papelería y herramientas",
+      "Pochettes pacapo. remplies de papeterie et d'outils"
+    ]
+  },
+  "releaseAt": "2020-06-20",
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5b74fc09ec4ae25986287da3f265eef5.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1d7f83d8d7c4a9922105e4f221611ac8.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d2b107752be9f2d11fbd9114529f23ad.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2cb124e92ad19d9be6079e1eb66088d5.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-57ca34d2a0456a21dc8511fb691a10d6.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-15f3433327ba8fdb2b8d3e818006a3e6.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d31ee56d2aabf3aed30eb6a9da8915a0.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-431a3dec1cddddbdb59022d09da093bf.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-87af5a2b3cfe665dfb996c35a191db06.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6b72fb4071a0f3777e943a90bd7c1716.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1eb83b6ab8cef42b270d07a8e4d5d72e.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-79eb2706cbb5cf6b9abd6a884550ac17.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7be8ddcd3bee7edc647ea20db8aa583a.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-213f4617d93e9959af7ef9d81147a2f4.webp",
+      "altKey": "gal14"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE 推出兩種袋：透明袋初號機、2 號機、Mark.06 共 3 款，約 220×110×70mm，各 1,500 日圓（未稅），6 月 20 日發售。</p><h4>詳情</h4><p>透明素材以機體色漸變並金色印機體色，可放文具、化妝品、手機與充電用品；pacapo. 多用途袋可 180 度打開，方便收納工具等。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 推出兩種袋：透明袋初號機、2 號機、Mark.06 共 3 款，約 220×110×70mm，各 1,500 日圓（未稅），6 月 20 日發售。</p><h4>詳情</h4><p>透明素材以機體色漸變並金色印機體色，可放文具、化妝品、手機同充電用品；pacapo. 多用途袋可 180 度打開，方便收納工具等。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 推出两种袋：透明袋初号机、2 号机、Mark.06 共 3 款，约 220×110×70mm，各 1,500 日元（未税），6 月 20 日发售。</p><h4>详情</h4><p>透明素材以机体色渐变并金色印机体色，可放文具、化妆品、手机与充电用品；pacapo. 多用途袋可 180 度打开，方便收纳工具等。</p>",
-   "<h4>Overview</h4><p>Two pouch types: clear pouches Unit-01/Unit-02/Mark.06, approx. 220×110×70mm, ¥1,500 + tax, released 20 June.</p><h4>Details</h4><p>Clear gradient unit colours with gold print for stationery, cosmetics, phone and chargers; pacapo. multi-pouch opens 180° for tools etc.</p>",
-   "<h4>概要</h4><p>ポーチ2種類が登場し、クリアポーチは初号機／2号機／Mark.06、約220×110×70mm、各1,500円＋税、6月20日発売。</p><h4>詳細</h4><p>クリア素材に機体カラーのグラデーションと金色プリントで文具・メイク・スマホ等に使え、pacapo.マルチポーチは180度開く仕様だった。</p>",
-   "<h4>개요</h4><p>파우치 2종이 등장해 클리어 파우치는 초호기/2호기/Mark.06, 약 220×110×70mm, 각 1,500엔+세, 6월 20일 발매.</p><h4>상세</h4><p>클리어 소재에 기체 컬러 그라데이션과 금색 프린트로 문구·메이크·스마트폰 등에 쓸 수 있고, pacapo. 멀티 파우치는 180도 열리는 사양이었다.</p>",
-   "<h4>Resumen</h4><p>Dos tipos: neceseres transparentes Unidad-01/Unidad-02/Mark.06, aprox. 220×110×70 mm, 1.500 ¥ + impuestos, 20 de junio.</p><h4>Detalles</h4><p>Transparente degradado con impresión dorada para papelería, cosméticos, móvil y cargadores; pacapo. se abre 180°.</p>",
-   "<h4>Aperçu</h4><p>Deux types: pochettes transparentes Unité-01/Unité-02/Mark.06, env. 220×110×70 mm, 1 500 ¥ + taxe, 20 juin.</p><h4>Détails</h4><p>Transparent dégradé impression dorée pour papeterie, cosmétiques, téléphone et chargeurs; pacapo. s'ouvre à 180°.</p>"
-  ],
-  "d": [
-   "EVANGELION STORE 推出兩種袋：透明袋初號機、2 號機、Mark.06 共 3 款，約 220×110×70mm，各 1,500 日圓（未稅），6 月 20 日發售。",
-   "EVANGELION STORE 推出兩種袋：透明袋初號機、2 號機、Mark.06 共 3 款，約 220×110×70mm，各 1,500 日圓（未稅），6 月 20 日發售。",
-   "EVANGELION STORE 推出两种袋：透明袋初号机、2 号机、Mark.06 共 3 款，约 220×110×70mm，各 1,500 日元（未税），6 月 20 日发售。",
-   "Two pouch types: clear pouches Unit-01/Unit-02/Mark.06, approx. 220×110×70mm, ¥1,500 + tax, released 20 June.",
-   "ポーチ2種類が登場し、クリアポーチは初号機／2号機／Mark.06、約220×110×70mm、各1,500円＋税、6月20日発売。",
-   "파우치 2종이 등장해 클리어 파우치는 초호기/2호기/Mark.06, 약 220×110×70mm, 각 1,500엔+세, 6월 20일 발매.",
-   "Dos tipos: neceseres transparentes Unidad-01/Unidad-02/Mark.06, aprox. 220×110×70 mm, 1.500 ¥ + impuestos, 20 de junio.",
-   "Deux types: pochettes transparentes Unité-01/Unité-02/Mark.06, env. 220×110×70 mm, 1 500 ¥ + taxe, 20 juin."
-  ],
-  "p1": [
-   "日期／期間：2020-06-11",
-   "日期／期間：2020-06-11",
-   "日期／期间：2020-06-11",
-   "Date / Period: 2020-06-11",
-   "日付・期間：2020-06-11",
-   "날짜·기간：2020-06-11",
-   "Fecha / periodo: 2020-06-11",
-   "Date / période: 2020-06-11"
-  ]
- }
+  "coverage": {
+    "sourceImages": 15,
+    "detailsChecked": true,
+    "imagesOmitted": "pacapo_logo.jpg is a standalone brand logo not depicting the product, excluded from sourceImages; clear_syogouki.jpg repeated in body counted once (no distinct Unit-01 clear-pouch back image)."
+  },
+  "updatedAt": "2026-12-26"
 }

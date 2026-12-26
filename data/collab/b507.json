@@ -5,22 +5,45 @@
   "regions": [
     "jp"
   ],
-  "search": "EVANGELION BASEBALL:2.0 プロ野球12球団 professional baseball コラボ第二弾 スペースエイジ Space Age ロングTシャツ パーカー チケットホルダー ヤクルトスワローズ 中日ドラゴンズ 2021|cat.collab",
+  "search": "EVANGELION BASEBALL:2.0 プロ野球12球団 professional baseball コラボ第二弾 スペースエイジ Space Age ロングTシャツ パーカー チケットホルダー ヤクルトスワローズ 中日ドラゴンズ 2021 第一弾 2020 人類補完 阪神タイガース|cat.collab",
   "searchIdx": 2289,
   "unconfirmed": false,
-  "titleFallback": "福音戰士×職業棒球 12 球團第 2 彈（2021）",
+  "titleFallback": "Evangelion x 12 Professional Baseball Teams Collaboration (2020–2021)",
   "images": [
     {
       "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1d4e6692fa4d6bf04f5e503c1a3dce6f.webp",
       "alt": "EVANGELION×BASEBALL:2.0 十二球團初號機設計主視覺",
       "altKey": "alt",
-      "strip": 0
+      "strip": 0,
+      "stage": "2021-01-15"
     },
     {
       "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-508c978bf33ff0ade770b78b67f1aa9d.webp",
       "alt": "第 2 彈商品概要圖：長袖 T 恤、連帽衫與票夾價格尺寸",
       "altKey": "gal1",
-      "strip": 1
+      "strip": 1,
+      "stage": "2021-01-15"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4e23bc31cde28d8ce6d42928cd3d2c74.webp",
+      "alt": "12球團吉祥物扮初號機主視覺，EVANGELION×BASEBALL",
+      "altKey": "gal2",
+      "strip": 1,
+      "stage": "2020-06-22"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2cca92e10fb20cb26c74f9677811d41.webp",
+      "alt": "商品概要表一：T恤、毛巾、環保袋、不鏽鋼杯、iPhone殼價格尺寸",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2020-06-22"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-01c952f6b4de48fa65868897953df8c1.webp",
+      "alt": "商品概要表二：抱枕、鑰匙扣、AirPods殼、文件夾、貼紙、襟章價格尺寸",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2020-06-22"
     }
   ],
   "sources": [
@@ -28,32 +51,42 @@
       "href": "https://www.eva-info.jp/12065",
       "label": "EVA INFO JP",
       "publishedAt": "2021-01-15"
+    },
+    {
+      "href": "https://www.eva-info.jp/9396",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-06-22"
     }
   ],
   "extraCloseDiv": false,
-  "publishedAt": "2021-01-15",
+  "publishedAt": "2020-06-22",
   "publishedStatus": "confirmed",
   "releaseAt": "2021-01-16",
-  "eventPeriod": null,
+  "eventPeriod": {
+    "start": "2020-07",
+    "end": "2021-03"
+  },
   "coverage": {
-    "sourceImages": 2,
-    "detailsChecked": true
+    "sourceImages": 5,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch61: expanded to 2020 wave 1 + 2021 wave 2; eva-9396 images synced (3, stage 2020-06-22)."
   },
   "related": [
-    "news:eva-12065"
+    "news:eva-12065",
+    "news:eva-9396"
   ],
   "addedAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-26",
   "i18n": {
     "t": [
-      "福音戰士×職業棒球 12 球團第 2 彈（2021）",
-      "福音戰士×職業棒球 12 球團第 2 彈（2021）",
-      "福音战士×职业棒球 12 球团第 2 弹（2021）",
-      "Evangelion x 12 Professional Baseball Teams Wave 2 (2021)",
-      "エヴァンゲリオン×プロ野球12球団コラボ第二弾（2021）",
-      "에반게리온×프로야구 12구단 콜라보 제2탄 (2021)",
-      "Evangelion x 12 equipos de béisbol profesional, oleada 2 (2021)",
-      "Evangelion x 12 équipes de baseball professionnel, vague 2 (2021)"
+      "福音戰士×職業棒球 12 球團聯動（2020–2021）",
+      "福音戰士×職業棒球 12 球團聯動（2020–2021）",
+      "福音战士×职业棒球 12 球团联动（2020–2021）",
+      "Evangelion x 12 Professional Baseball Teams Collaboration (2020–2021)",
+      "エヴァンゲリオン×プロ野球12球団コラボ（2020–2021）",
+      "에반게리온×프로야구 12구단 콜라보 (2020–2021)",
+      "Evangelion x 12 equipos de béisbol profesional (2020–2021)",
+      "Evangelion x 12 équipes de baseball professionnel (2020–2021)"
     ],
     "o": [
       "Space Age／職業棒球 12 球團",
@@ -66,24 +99,24 @@
       "Space Age / 12 équipes de baseball professionnel"
     ],
     "s": [
-      "紀念《新·福音戰士劇場版》上映的「EVANGELION×BASEBALL:2.0」為福音戰士與日本職業棒球 12 球團聯動第 2 彈，商品包括長袖 T 恤、連帽衫與票夾，各球團款式不同。",
-      "紀念《新·福音戰士劇場版》上映的「EVANGELION×BASEBALL:2.0」為福音戰士與日本職業棒球 12 球團聯動第 2 彈，商品包括長袖 T 恤、連帽衫與票夾，各球團款式不同。",
-      "纪念《新·福音战士剧场版》上映的「EVANGELION×BASEBALL:2.0」为福音战士与日本职业棒球 12 球团联动第 2 弹，商品包括长袖 T 恤、连帽衫与票夹，各球团款式不同。",
-      "EVANGELION x BASEBALL:2.0, marking Evangelion: 3.0+1.0, was the second Evangelion collaboration with Japan’s 12 professional baseball teams, with long-sleeve tees, hoodies and a ticket holder varying by team.",
-      "『シン・エヴァンゲリオン劇場版』公開記念の「EVANGELION×BASEBALL:2.0」はエヴァンゲリオンとプロ野球12球団のコラボ第二弾で、ロングTシャツ、パーカー、チケットホルダーが球団ごとに異なった。",
-      "《신 에반게리온 극장판》 개봉 기념 ‘EVANGELION×BASEBALL:2.0’은 에반게리온과 프로야구 12구단 콜라보 제2탄으로 롱티셔츠, 후디, 티켓 홀더가 구단마다 달랐다.",
-      "EVANGELION x BASEBALL:2.0, por Evangelion: 3.0+1.0, fue la segunda colaboración de Evangelion con los 12 equipos profesionales de béisbol de Japón, con camisetas de manga larga, sudaderas y portabilletes según el equipo.",
-      "EVANGELION x BASEBALL:2.0, pour Evangelion : 3.0+1.0, était la deuxième collaboration d’Evangelion avec les 12 équipes professionnelles de baseball du Japon, avec tees à manches longues, hoodies et porte-billet selon l’équipe."
+      "福音戰士與日本職業棒球 12 球團聯動第 1 彈 2020 年 7 月下旬起發售，第 2 彈「EVANGELION×BASEBALL:2.0」2021 年推出，商品各球團款式不同。",
+      "福音戰士與日本職業棒球 12 球團聯動第 1 彈 2020 年 7 月下旬起發售，第 2 彈「EVANGELION×BASEBALL:2.0」2021 年推出，商品各球團款式不同。",
+      "福音战士与日本职业棒球 12 球团联动第 1 弹 2020 年 7 月下旬起发售，第 2 弹「EVANGELION×BASEBALL:2.0」2021 年推出，商品各球团款式不同。",
+      "The first Evangelion collaboration with Japan’s 12 professional baseball teams went on sale from late July 2020, followed by wave 2 “EVANGELION x BASEBALL:2.0” in 2021, with goods varying by team.",
+      "エヴァンゲリオンとプロ野球12球団コラボ第一弾は2020年7月下旬から販売され、第二弾「EVANGELION×BASEBALL:2.0」が2021年に続き、商品は球団ごとに異なった。",
+      "에반게리온과 프로야구 12구단 콜라보 제1탄은 2020년 7월 하순부터 판매됐고 제2탄 ‘EVANGELION×BASEBALL:2.0’이 2021년에 이어졌으며 상품은 구단마다 달랐다.",
+      "La primera colaboración de Evangelion con los 12 equipos profesionales de béisbol de Japón salió a la venta a finales de julio de 2020, seguida en 2021 por la oleada 2 «EVANGELION x BASEBALL:2.0», con productos según el equipo.",
+      "La première collaboration d’Evangelion avec les 12 équipes professionnelles de baseball du Japon est sortie fin juillet 2020, suivie en 2021 par la vague 2 « EVANGELION x BASEBALL:2.0 », avec des produits selon l’équipe."
     ],
     "p": [
-      "<h4>聯動概要</h4><p>紀念《新·福音戰士劇場版》上映，福音戰士與日本職業棒球 12 球團聯動第 2 彈「EVANGELION×BASEBALL:2.0」於 2021 年 1 月 15 日公布，第 1 彈反應良好而推出第 2 彈。設計延續上年兩款：各球團吉祥物扮初號機的可愛設計，與初號機襲來各球團主場球場的寫實設計，商品刻有作品標誌性文字表現與台詞致敬；各球團販售商品不同。</p><h4>內容與展開</h4><p>商品概要圖所列：長袖 T 恤（寫實款）4,400 日圓（含稅）／4,000 日圓（未稅），S／M／L／XL，棉 100%；大版長袖 T 恤（寫實款）4,800 日圓（含稅）／4,364 日圓（未稅），S／M／L／XL，棉 100%；連帽衫（寫實款）5,900 日圓（含稅）／5,364 日圓（未稅），S／M／L／XL，棉 100%（杢灰為棉 80%・聚酯 20%）；連帽衫（吉祥物款）5,900 日圓（含稅）／5,364 日圓（未稅），唯養樂多燕子／中日龍款 6,600 日圓（含稅）／6,000 日圓（未稅），S／M／L／XL，棉 100%（杢灰為棉 80%・聚酯 20%）；票夾（寫實款）2,800 日圓（含稅）／2,545 日圓（未稅），本體高 190×寬 115mm，本體聚酯 100%，除門票外可放錢與卡。各球團網上預約 2021 年 1 月 16 日起、一般網上預約 1 月 23 日起、一般門市販售 3 月 5 日起，網上預約出貨日見各網站。販售渠道為各球團商店／網店、一般零售店、Space Age DESIGN SHOP（Space Age 官方購物網站）與樂天 BASEBALL GOODS SHOP；查詢為株式會社 Space Age 082-275-5607。</p><h4>2021-01-15｜第 2 彈公布，1 月 16 日起球團預約</h4><p>2021 年 1 月 15 日公布第 2 彈，球團網上預約 1 月 16 日起、一般網上預約 1 月 23 日起、門市販售 3 月 5 日起，階段記錄見<a href=\"/news/eva-12065/\">2021 年 1 月 15 日記錄</a>。</p>",
-      "<h4>聯動概要</h4><p>紀念《新·福音戰士劇場版》上映，福音戰士與日本職業棒球 12 球團聯動第 2 彈「EVANGELION×BASEBALL:2.0」於 2021 年 1 月 15 日公布，第 1 彈反應良好而推出第 2 彈。設計延續上年兩款：各球團吉祥物扮初號機的可愛設計，與初號機襲來各球團主場球場的寫實設計，商品刻有作品標誌性文字表現與台詞致敬；各球團販售商品不同。</p><h4>內容與展開</h4><p>商品概要圖所列：長袖 T 恤（寫實款）4,400 日圓（含稅）／4,000 日圓（未稅），S／M／L／XL，棉 100%；大版長袖 T 恤（寫實款）4,800 日圓（含稅）／4,364 日圓（未稅），S／M／L／XL，棉 100%；連帽衫（寫實款）5,900 日圓（含稅）／5,364 日圓（未稅），S／M／L／XL，棉 100%（杢灰為棉 80%・聚酯 20%）；連帽衫（吉祥物款）5,900 日圓（含稅）／5,364 日圓（未稅），唯養樂多燕子／中日龍款 6,600 日圓（含稅）／6,000 日圓（未稅），S／M／L／XL，棉 100%（杢灰為棉 80%・聚酯 20%）；票夾（寫實款）2,800 日圓（含稅）／2,545 日圓（未稅），本體高 190×寬 115mm，本體聚酯 100%，除門票外可放錢與卡。各球團網上預約 2021 年 1 月 16 日起、一般網上預約 1 月 23 日起、一般門市販售 3 月 5 日起，網上預約出貨日見各網站。販售渠道為各球團商店／網店、一般零售店、Space Age DESIGN SHOP（Space Age 官方購物網站）與樂天 BASEBALL GOODS SHOP；查詢為株式會社 Space Age 082-275-5607。</p><h4>2021-01-15｜第 2 彈公布，1 月 16 日起球團預約</h4><p>2021 年 1 月 15 日公布第 2 彈，球團網上預約 1 月 16 日起、一般網上預約 1 月 23 日起、門市販售 3 月 5 日起，階段記錄見<a href=\"/news/eva-12065/\">2021 年 1 月 15 日記錄</a>。</p>",
-      "<h4>联动概要</h4><p>纪念《新·福音战士剧场版》上映，福音战士与日本职业棒球 12 球团联动第 2 弹「EVANGELION×BASEBALL:2.0」于 2021 年 1 月 15 日公布，第 1 弹反应良好而推出第 2 弹。设计延续上年两款：各球团吉祥物扮初号机的可爱设计，与初号机袭来各球团主场球场的写实设计，商品刻有作品标志性文字表现与台词致敬；各球团贩售商品不同。</p><h4>内容与展开</h4><p>商品概要图所列：长袖 T 恤（写实款）4,400 日元（含税）／4,000 日元（未税），S／M／L／XL，棉 100%；大版长袖 T 恤（写实款）4,800 日元（含税）／4,364 日元（未税），S／M／L／XL，棉 100%；连帽衫（写实款）5,900 日元（含税）／5,364 日元（未税），S／M／L／XL，棉 100%（杢灰为棉 80%・聚酯 20%）；连帽衫（吉祥物款）5,900 日元（含税）／5,364 日元（未税），唯养乐多燕子／中日龙款 6,600 日元（含税）／6,000 日元（未税），S／M／L／XL，棉 100%（杢灰为棉 80%・聚酯 20%）；票夹（写实款）2,800 日元（含税）／2,545 日元（未税），本体高 190×宽 115mm，本体聚酯 100%，除门票外可放钱与卡。各球团网上预约 2021 年 1 月 16 日起、一般网上预约 1 月 23 日起、一般门市贩售 3 月 5 日起，网上预约出货日见各网站。贩售渠道为各球团商店／网店、一般零售店、Space Age DESIGN SHOP（Space Age 官方购物网站）与乐天 BASEBALL GOODS SHOP；查询为株式会社 Space Age 082-275-5607。</p><h4>2021-01-15｜第 2 弹公布，1 月 16 日起球团预约</h4><p>2021 年 1 月 15 日公布第 2 弹，球团网上预约 1 月 16 日起、一般网上预约 1 月 23 日起、门市贩售 3 月 5 日起，阶段记录见<a href=\"/news/eva-12065/\">2021 年 1 月 15 日记录</a>。</p>",
-      "<h4>Collaboration overview</h4><p>Marking Evangelion: 3.0+1.0, the second Evangelion collaboration with Japan’s 12 professional baseball teams, EVANGELION x BASEBALL:2.0, was announced on 15 January 2021 after the first wave’s reception. Two design lines continued from the previous year: each team’s mascot dressed as Unit-01 in a cute design, and a realistic Unit-01 arriving at each home stadium, with homages to the work’s signature typography and lines; items varied by team.</p><h4>Contents</h4><p>From the product overview image: long-sleeve tee (realistic) ¥4,400 tax included / ¥4,000 before tax, S/M/L/XL, 100% cotton; big long-sleeve tee (realistic) ¥4,800 / ¥4,364, S/M/L/XL, 100% cotton; hoodie (realistic) ¥5,900 / ¥5,364, S/M/L/XL, 100% cotton (heather grey 80% cotton, 20% polyester); hoodie (mascot) ¥5,900 / ¥5,364, except the Yakult Swallows and Chunichi Dragons versions at ¥6,600 / ¥6,000, S/M/L/XL, 100% cotton (heather grey 80/20); ticket holder (realistic) ¥2,800 / ¥2,545, body H190 x W115mm, 100% polyester body, also for money and cards. Team online reservations ran from 16 January 2021, general online reservations from 23 January and general store sales from 5 March, with online shipping dates on each site. Sold via team shops and online stores, general retailers, Space Age DESIGN SHOP (Space Age’s official shopping site) and Rakuten BASEBALL GOODS SHOP; enquiries to Space Age Inc. on 082-275-5607.</p><h4>2021-01-15｜Wave 2 announced, team reservations from 16 January</h4><p>Wave 2 was announced on 15 January 2021, with team online reservations from 16 January, general online reservations from 23 January and store sales from 5 March; see the <a href=\"/news/eva-12065/\">15 January 2021 record</a>.</p>",
-      "<h4>コラボ概要</h4><p>『シン・エヴァンゲリオン劇場版』公開を記念し、エヴァンゲリオンとプロ野球12球団のコラボ第二弾「EVANGELION×BASEBALL:2.0」が2021年1月15日に発表され、第一弾の反響を受けて第二弾となった。デザインは前年の2種を継ぎ、各球団マスコットが初号機に扮する可愛いデザインと、初号機が各球団本拠地球場に襲来する写実デザインで、作品の象徴的な文字表現と台詞へのオマージュが刻まれ、販売商品は球団ごとに異なった。</p><h4>内容と展開</h4><p>商品概要画像によれば、ロングTシャツ（写実）は4,400円（税込）／4,000円（税別）、S／M／L／XL、綿100%。ビッグロングTシャツ（写実）は4,800円（税込）／4,364円（税別）、S／M／L／XL、綿100%。パーカー（写実）は5,900円（税込）／5,364円（税別）、S／M／L／XL、綿100%（杢グレーは綿80%・ポリエステル20%）。パーカー（マスコット）は5,900円（税込）／5,364円（税別）、ただしヤクルトスワローズ／中日ドラゴンズ版は6,600円（税込）／6,000円（税別）、S／M／L／XL、綿100%（杢グレーは綿80%・ポリエステル20%）。チケットホルダー（写実）は2,800円（税込）／2,545円（税別）、本体高さ190×幅115mm、本体ポリエステル100%、チケット以外に金銭やカードも入った。各球団オンライン予約は2021年1月16日から、一般オンライン予約は1月23日から、一般店舗販売は3月5日からで、オンライン予約の出荷日は各サイトに示された。販売は各球団ショップ／オンライン、一般小売店、Space Age DESIGN SHOP（スペースエイジ公式ショッピングサイト）、楽天BASEBALL GOODS SHOP。問い合わせは株式会社スペースエイジ082-275-5607。</p><h4>2021-01-15｜第二弾発表、1月16日から球団予約</h4><p>2021年1月15日に第二弾が発表され、球団オンライン予約は1月16日から、一般オンライン予約は1月23日から、店舗販売は3月5日からだった。段階記録は<a href=\"/news/eva-12065/\">2021年1月15日の記録</a>。</p>",
-      "<h4>콜라보 개요</h4><p>《신 에반게리온 극장판》 개봉을 기념해 에반게리온과 프로야구 12구단 콜라보 제2탄 ‘EVANGELION×BASEBALL:2.0’이 2021년 1월 15일 발표됐고 제1탄의 반응을 받아 제2탄이 됐다. 디자인은 전년 2종을 이어 각 구단 마스코트가 초호기로 분장한 귀여운 디자인과 초호기가 각 구단 홈구장에 습래하는 사실적 디자인이었고 작품의 상징적 문자 표현과 대사에 대한 오마주가 새겨졌으며 판매 상품은 구단마다 달랐다.</p><h4>내용과 전개</h4><p>상품 개요 이미지에 따르면 롱티셔츠(사실적)는 4,400엔(세금 포함)/4,000엔(세금 별도), S/M/L/XL, 면 100%. 빅 롱티셔츠(사실적)는 4,800엔(세금 포함)/4,364엔(세금 별도), S/M/L/XL, 면 100%. 후디(사실적)는 5,900엔(세금 포함)/5,364엔(세금 별도), S/M/L/XL, 면 100%(멜란지 그레이는 면 80%·폴리에스터 20%). 후디(마스코트)는 5,900엔(세금 포함)/5,364엔(세금 별도), 단 야쿠르트 스왈로스/주니치 드래건스판은 6,600엔(세금 포함)/6,000엔(세금 별도), S/M/L/XL, 면 100%(멜란지 그레이는 면 80%·폴리에스터 20%). 티켓 홀더(사실적)는 2,800엔(세금 포함)/2,545엔(세금 별도), 본체 높이 190×너비 115mm, 본체 폴리에스터 100%, 티켓 외 돈과 카드도 들어갔다. 각 구단 온라인 예약은 2021년 1월 16일부터, 일반 온라인 예약은 1월 23일부터, 일반 매장 판매는 3월 5일부터였고 온라인 예약 출하일은 각 사이트에 표시됐다. 판매는 각 구단 숍/온라인, 일반 소매점, Space Age DESIGN SHOP(스페이스 에이지 공식 쇼핑 사이트), 라쿠텐 BASEBALL GOODS SHOP. 문의는 주식회사 스페이스 에이지 082-275-5607.</p><h4>2021-01-15｜제2탄 발표, 1월 16일부터 구단 예약</h4><p>2021년 1월 15일 제2탄이 발표됐고 구단 온라인 예약은 1월 16일부터, 일반 온라인 예약은 1월 23일부터, 매장 판매는 3월 5일부터였다. 단계 기록은 <a href=\"/news/eva-12065/\">2021년 1월 15일 기록</a>.</p>",
-      "<h4>Resumen de la colaboración</h4><p>Por Evangelion: 3.0+1.0, la segunda colaboración de Evangelion con los 12 equipos profesionales de béisbol de Japón, EVANGELION x BASEBALL:2.0, se anunció el 15 de enero de 2021 tras la recepción de la primera oleada. Continuaron dos líneas del año anterior: la mascota de cada equipo vestida de Unidad-01 en diseño tierno y una Unidad-01 realista llegando a cada estadio local, con homenajes a la tipografía y frases emblemáticas de la obra; los artículos variaban por equipo.</p><h4>Contenido y desarrollo</h4><p>Según la imagen resumen: camiseta de manga larga (realista) 4.400 yenes con impuestos / 4.000 sin, S/M/L/XL, 100 % algodón; camiseta larga grande (realista) 4.800 / 4.364, S/M/L/XL, 100 % algodón; sudadera con capucha (realista) 5.900 / 5.364, S/M/L/XL, 100 % algodón (gris jaspeado 80 % algodón, 20 % poliéster); sudadera (mascota) 5.900 / 5.364, excepto Yakult Swallows y Chunichi Dragons a 6.600 / 6.000, S/M/L/XL, 100 % algodón (gris jaspeado 80/20); portabilletes (realista) 2.800 / 2.545, cuerpo 190 x 115 mm, 100 % poliéster, también para dinero y tarjetas. Reservas en línea por equipo desde el 16 de enero de 2021, reservas generales en línea desde el 23 de enero y venta general en tiendas desde el 5 de marzo, envíos en línea según cada sitio. Venta en tiendas y webs de equipos, minoristas generales, Space Age DESIGN SHOP (sitio oficial de Space Age) y Rakuten BASEBALL GOODS SHOP; consultas a Space Age Inc. en el 082-275-5607.</p><h4>2021-01-15｜Oleada 2 anunciada, reservas por equipo desde el 16 de enero</h4><p>La oleada 2 se anunció el 15 de enero de 2021, con reservas en línea por equipo desde el 16 de enero, reservas generales en línea desde el 23 de enero y venta en tiendas desde el 5 de marzo; véase el <a href=\"/news/eva-12065/\">registro del 15 de enero de 2021</a>.</p>",
-      "<h4>Aperçu de la collaboration</h4><p>Pour Evangelion : 3.0+1.0, la deuxième collaboration d’Evangelion avec les 12 équipes professionnelles de baseball du Japon, EVANGELION x BASEBALL:2.0, a été annoncée le 15 janvier 2021 après l’accueil de la première vague. Deux lignes de l’année précédente continuaient : la mascotte de chaque équipe déguisée en Unité-01 en design mignon et une Unité-01 réaliste arrivant dans chaque stade à domicile, avec hommages à la typographie et aux répliques emblématiques de l’œuvre ; les articles variaient selon l’équipe.</p><h4>Contenu et déroulement</h4><p>Selon l’image récapitulative : tee à manches longues (réaliste) 4 400 yens taxes incluses / 4 000 hors taxes, S/M/L/XL, 100 % coton ; grand tee à manches longues (réaliste) 4 800 / 4 364, S/M/L/XL, 100 % coton ; hoodie (réaliste) 5 900 / 5 364, S/M/L/XL, 100 % coton (gris chiné 80 % coton, 20 % polyester) ; hoodie (mascotte) 5 900 / 5 364, sauf versions Yakult Swallows et Chunichi Dragons à 6 600 / 6 000, S/M/L/XL, 100 % coton (gris chiné 80/20) ; porte-billet (réaliste) 2 800 / 2 545, corps H190 x L115 mm, 100 % polyester, aussi pour argent et cartes. Réservations en ligne par équipe dès le 16 janvier 2021, réservations générales en ligne dès le 23 janvier et vente générale en magasin dès le 5 mars, expéditions en ligne selon chaque site. Vente via boutiques et sites des équipes, détaillants généraux, Space Age DESIGN SHOP (site officiel Space Age) et Rakuten BASEBALL GOODS SHOP ; renseignements auprès de Space Age Inc. au 082-275-5607.</p><h4>2021-01-15｜Vague 2 annoncée, réservations par équipe dès le 16 janvier</h4><p>La vague 2 a été annoncée le 15 janvier 2021, réservations en ligne par équipe dès le 16 janvier, réservations générales en ligne dès le 23 janvier et vente en magasin dès le 5 mars ; voir le <a href=\"/news/eva-12065/\">record du 15 janvier 2021</a>.</p>"
+      "<h4>聯動概要</h4><p>福音戰士與日本職業棒球 12 球團聯動共兩彈：第 1 彈紀念電視動畫首播 25 週年，2020 年 6 月 22 日公布、同年 7 月下旬起陸續發售；第 2 彈「EVANGELION×BASEBALL:2.0」紀念《新·福音戰士劇場版》上映，2021 年 1 月 15 日公布。兩彈設計相同方向：各球團吉祥物扮初號機的可愛設計，與初號機襲來各球團主場球場的寫實設計；各球團販售商品不同。</p><h4>內容與展開</h4><p>商品概要圖所列：長袖 T 恤（寫實款）4,400 日圓（含稅）／4,000 日圓（未稅），S／M／L／XL，棉 100%；大版長袖 T 恤（寫實款）4,800 日圓（含稅）／4,364 日圓（未稅），S／M／L／XL，棉 100%；連帽衫（寫實款）5,900 日圓（含稅）／5,364 日圓（未稅），S／M／L／XL，棉 100%（杢灰為棉 80%・聚酯 20%）；連帽衫（吉祥物款）5,900 日圓（含稅）／5,364 日圓（未稅），唯養樂多燕子／中日龍款 6,600 日圓（含稅）／6,000 日圓（未稅），S／M／L／XL，棉 100%（杢灰為棉 80%・聚酯 20%）；票夾（寫實款）2,800 日圓（含稅）／2,545 日圓（未稅），本體高 190×寬 115mm，本體聚酯 100%，除門票外可放錢與卡。各球團網上預約 2021 年 1 月 16 日起、一般網上預約 1 月 23 日起、一般門市販售 3 月 5 日起，網上預約出貨日見各網站。販售渠道為各球團商店／網店、一般零售店、Space Age DESIGN SHOP（Space Age 官方購物網站）與樂天 BASEBALL GOODS SHOP；查詢為株式會社 Space Age 082-275-5607。</p><h4>2021-01-15｜第 2 彈公布，1 月 16 日起球團預約</h4><p>2021 年 1 月 15 日公布第 2 彈，球團網上預約 1 月 16 日起、一般網上預約 1 月 23 日起、門市販售 3 月 5 日起，階段記錄見<a href=\"/news/eva-12065/\">2021 年 1 月 15 日記錄</a>。</p><h4>2020-06-22｜第 1 彈公布，7 月下旬起發售</h4><p>第 1 彈商品（圖表所載，含稅／未稅）：T 恤 2 種 2,800／2,545 日圓（阪神虎隊款未稅 2,546 日圓）S/M/L/XL 棉 100%；混合面巾 2,200／2,000 日圓 330×800mm；混合手巾 1,000／909 日圓（中日龍隊 1,100／1,000 日圓、虎隊 999 日圓）200×200mm；肩背環保袋 3,300／3,000 日圓；保溫不鏽鋼杯 3,300／3,000 日圓約 380ml；iPhone 殼 2,500／2,273 日圓（7/8/X/XS）；異形抱枕 2,800／2,545 日圓 295×320mm；橡膠鑰匙扣 800／727 日圓；AirPods 殼 2,500／2,273 日圓；透明文件夾 2 張裝 900／818 日圓 A4；貼紙 5 張裝 900／818 日圓；秘密襟章全 6 種（橫濱 DeNA 海灣之星隊全 5 種）400／364 日圓。販售於各球團商店／網店、一般零售店、Space Age DESIGN SHOP 與樂天 BASEBALL GOODS SHOP；查詢 Space Age 082-275-5607。當時職業棒球開幕因新冠疫情延期，公布時已迎開幕。詳見<a href=\"/news/eva-9396/\">2020 年 6 月 22 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>福音戰士與日本職業棒球 12 球團聯動共兩彈：第 1 彈紀念電視動畫首播 25 週年，2020 年 6 月 22 日公布、同年 7 月下旬起陸續發售；第 2 彈「EVANGELION×BASEBALL:2.0」紀念《新·福音戰士劇場版》上映，2021 年 1 月 15 日公布。兩彈設計相同方向：各球團吉祥物扮初號機的可愛設計，與初號機襲來各球團主場球場的寫實設計；各球團販售商品不同。</p><h4>內容與展開</h4><p>商品概要圖所列：長袖 T 恤（寫實款）4,400 日圓（含稅）／4,000 日圓（未稅），S／M／L／XL，棉 100%；大版長袖 T 恤（寫實款）4,800 日圓（含稅）／4,364 日圓（未稅），S／M／L／XL，棉 100%；連帽衫（寫實款）5,900 日圓（含稅）／5,364 日圓（未稅），S／M／L／XL，棉 100%（杢灰為棉 80%・聚酯 20%）；連帽衫（吉祥物款）5,900 日圓（含稅）／5,364 日圓（未稅），唯養樂多燕子／中日龍款 6,600 日圓（含稅）／6,000 日圓（未稅），S／M／L／XL，棉 100%（杢灰為棉 80%・聚酯 20%）；票夾（寫實款）2,800 日圓（含稅）／2,545 日圓（未稅），本體高 190×寬 115mm，本體聚酯 100%，除門票外可放錢與卡。各球團網上預約 2021 年 1 月 16 日起、一般網上預約 1 月 23 日起、一般門市販售 3 月 5 日起，網上預約出貨日見各網站。販售渠道為各球團商店／網店、一般零售店、Space Age DESIGN SHOP（Space Age 官方購物網站）與樂天 BASEBALL GOODS SHOP；查詢為株式會社 Space Age 082-275-5607。</p><h4>2021-01-15｜第 2 彈公布，1 月 16 日起球團預約</h4><p>2021 年 1 月 15 日公布第 2 彈，球團網上預約 1 月 16 日起、一般網上預約 1 月 23 日起、門市販售 3 月 5 日起，階段記錄見<a href=\"/news/eva-12065/\">2021 年 1 月 15 日記錄</a>。</p><h4>2020-06-22｜第 1 彈公布，7 月下旬起發售</h4><p>第 1 彈商品（圖表所載，含稅／未稅）：T 恤 2 種 2,800／2,545 日圓（阪神虎隊款未稅 2,546 日圓）S/M/L/XL 棉 100%；混合面巾 2,200／2,000 日圓 330×800mm；混合手巾 1,000／909 日圓（中日龍隊 1,100／1,000 日圓、虎隊 999 日圓）200×200mm；肩背環保袋 3,300／3,000 日圓；保溫不鏽鋼杯 3,300／3,000 日圓約 380ml；iPhone 殼 2,500／2,273 日圓（7/8/X/XS）；異形抱枕 2,800／2,545 日圓 295×320mm；橡膠鑰匙扣 800／727 日圓；AirPods 殼 2,500／2,273 日圓；透明文件夾 2 張裝 900／818 日圓 A4；貼紙 5 張裝 900／818 日圓；秘密襟章全 6 種（橫濱 DeNA 海灣之星隊全 5 種）400／364 日圓。販售於各球團商店／網店、一般零售店、Space Age DESIGN SHOP 與樂天 BASEBALL GOODS SHOP；查詢 Space Age 082-275-5607。當時職業棒球開幕因新冠疫情延期，公布時已迎開幕。詳見<a href=\"/news/eva-9396/\">2020 年 6 月 22 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>福音战士与日本职业棒球 12 球团联动共两弹：第 1 弹纪念电视动画首播 25 周年，2020 年 6 月 22 日公布、同年 7 月下旬起陆续发售；第 2 弹「EVANGELION×BASEBALL:2.0」纪念《新·福音战士剧场版》上映，2021 年 1 月 15 日公布。两弹设计相同方向：各球团吉祥物扮初号机的可爱设计，与初号机袭来各球团主场球场的写实设计；各球团贩售商品不同。</p><h4>内容与展开</h4><p>商品概要图所列：长袖 T 恤（写实款）4,400 日元（含税）／4,000 日元（未税），S／M／L／XL，棉 100%；大版长袖 T 恤（写实款）4,800 日元（含税）／4,364 日元（未税），S／M／L／XL，棉 100%；连帽衫（写实款）5,900 日元（含税）／5,364 日元（未税），S／M／L／XL，棉 100%（杢灰为棉 80%・聚酯 20%）；连帽衫（吉祥物款）5,900 日元（含税）／5,364 日元（未税），唯养乐多燕子／中日龙款 6,600 日元（含税）／6,000 日元（未税），S／M／L／XL，棉 100%（杢灰为棉 80%・聚酯 20%）；票夹（写实款）2,800 日元（含税）／2,545 日元（未税），本体高 190×宽 115mm，本体聚酯 100%，除门票外可放钱与卡。各球团网上预约 2021 年 1 月 16 日起、一般网上预约 1 月 23 日起、一般门市贩售 3 月 5 日起，网上预约出货日见各网站。贩售渠道为各球团商店／网店、一般零售店、Space Age DESIGN SHOP（Space Age 官方购物网站）与乐天 BASEBALL GOODS SHOP；查询为株式会社 Space Age 082-275-5607。</p><h4>2021-01-15｜第 2 弹公布，1 月 16 日起球团预约</h4><p>2021 年 1 月 15 日公布第 2 弹，球团网上预约 1 月 16 日起、一般网上预约 1 月 23 日起、门市贩售 3 月 5 日起，阶段记录见<a href=\"/news/eva-12065/\">2021 年 1 月 15 日记录</a>。</p><h4>2020-06-22｜第 1 弹公布，7 月下旬起发售</h4><p>第 1 弹商品（图表所载，含税／未税）：T 恤 2 种 2,800／2,545 日圆（阪神虎队款未税 2,546 日圆）S/M/L/XL 棉 100%；混合面巾 2,200／2,000 日圆 330×800mm；混合手巾 1,000／909 日圆（中日龙队 1,100／1,000 日圆、虎队 999 日圆）200×200mm；肩背环保袋 3,300／3,000 日圆；保温不锈钢杯 3,300／3,000 日圆约 380ml；iPhone 壳 2,500／2,273 日圆（7/8/X/XS）；异形抱枕 2,800／2,545 日圆 295×320mm；橡胶钥匙扣 800／727 日圆；AirPods 壳 2,500／2,273 日圆；透明文件夹 2 张装 900／818 日圆 A4；贴纸 5 张装 900／818 日圆；秘密襟章全 6 种（横滨 DeNA 海湾之星队全 5 种）400／364 日圆。贩售于各球团商店／网店、一般零售店、Space Age DESIGN SHOP 与乐天 BASEBALL GOODS SHOP；查询 Space Age 082-275-5607。当时职业棒球开幕因新冠疫情延期，公布时已迎开幕。详见<a href=\"/news/eva-9396/\">2020 年 6 月 22 日记录</a>。</p>",
+      "<h4>Overview</h4><p>The Evangelion collaboration with Japan’s 12 professional baseball teams ran in two waves: wave 1, marking the TV series’ 25th anniversary, was announced 22 June 2020 and sold from late July 2020; wave 2 “EVANGELION x BASEBALL:2.0”, marking Evangelion: 3.0+1.0, was announced 15 January 2021. Both used mascot-as-Unit-01 cute designs and realistic Unit-01-at-each-home-stadium designs; goods varied by team.</p><h4>Contents</h4><p>From the product overview image: long-sleeve tee (realistic) ¥4,400 tax included / ¥4,000 before tax, S/M/L/XL, 100% cotton; big long-sleeve tee (realistic) ¥4,800 / ¥4,364, S/M/L/XL, 100% cotton; hoodie (realistic) ¥5,900 / ¥5,364, S/M/L/XL, 100% cotton (heather grey 80% cotton, 20% polyester); hoodie (mascot) ¥5,900 / ¥5,364, except the Yakult Swallows and Chunichi Dragons versions at ¥6,600 / ¥6,000, S/M/L/XL, 100% cotton (heather grey 80/20); ticket holder (realistic) ¥2,800 / ¥2,545, body H190 x W115mm, 100% polyester body, also for money and cards. Team online reservations ran from 16 January 2021, general online reservations from 23 January and general store sales from 5 March, with online shipping dates on each site. Sold via team shops and online stores, general retailers, Space Age DESIGN SHOP (Space Age’s official shopping site) and Rakuten BASEBALL GOODS SHOP; enquiries to Space Age Inc. on 082-275-5607.</p><h4>2021-01-15｜Wave 2 announced, team reservations from 16 January</h4><p>Wave 2 was announced on 15 January 2021, with team online reservations from 16 January, general online reservations from 23 January and store sales from 5 March; see the <a href=\"/news/eva-12065/\">15 January 2021 record</a>.</p><h4>2020-06-22 | Wave 1 announced, on sale from late July</h4><p>Wave 1 goods (chart prices, tax incl./excl.): two T-shirts 2,800/2,545 yen (Hanshin Tigers 2,546 excl.) S/M/L/XL cotton; mixed face towel 2,200/2,000 yen 330×800mm; mixed hand towel 1,000/909 yen (Chunichi Dragons 1,100/1,000, Tigers 999) 200×200mm; shoulder eco bag 3,300/3,000 yen; insulated stainless mug 3,300/3,000 yen about 380ml; iPhone case 2,500/2,273 yen (7/8/X/XS); die-cut cushion 2,800/2,545 yen 295×320mm; rubber keyholder 800/727 yen; AirPods case 2,500/2,273 yen; clear-file 2-set 900/818 yen A4; sticker 5-set 900/818 yen; secret badges 6 types (Yokohama DeNA BayStars 5) 400/364 yen. Sold at team shops/online, general retailers, Space Age DESIGN SHOP and Rakuten BASEBALL GOODS SHOP; enquiries Space Age 082-275-5607. The baseball season opening had been delayed by COVID-19 and had begun by the announcement. See <a href=\"/news/eva-9396/\">22 June 2020 record</a>.</p>",
+      "<h4>概要</h4><p>エヴァンゲリオンとプロ野球12球団コラボは二弾：第一弾はテレビアニメ放送25周年記念で2020年6月22日発表、同年7月下旬から順次販売；第二弾「EVANGELION×BASEBALL:2.0」は『シン・エヴァンゲリオン劇場版』公開記念で2021年1月15日発表。両弾とも各球団マスコットが初号機になる可愛いデザインと、初号機が各球団本拠地球場に襲来するリアルデザインで、販売商品は球団ごとに異なった。</p><h4>内容と展開</h4><p>商品概要画像によれば、ロングTシャツ（写実）は4,400円（税込）／4,000円（税別）、S／M／L／XL、綿100%。ビッグロングTシャツ（写実）は4,800円（税込）／4,364円（税別）、S／M／L／XL、綿100%。パーカー（写実）は5,900円（税込）／5,364円（税別）、S／M／L／XL、綿100%（杢グレーは綿80%・ポリエステル20%）。パーカー（マスコット）は5,900円（税込）／5,364円（税別）、ただしヤクルトスワローズ／中日ドラゴンズ版は6,600円（税込）／6,000円（税別）、S／M／L／XL、綿100%（杢グレーは綿80%・ポリエステル20%）。チケットホルダー（写実）は2,800円（税込）／2,545円（税別）、本体高さ190×幅115mm、本体ポリエステル100%、チケット以外に金銭やカードも入った。各球団オンライン予約は2021年1月16日から、一般オンライン予約は1月23日から、一般店舗販売は3月5日からで、オンライン予約の出荷日は各サイトに示された。販売は各球団ショップ／オンライン、一般小売店、Space Age DESIGN SHOP（スペースエイジ公式ショッピングサイト）、楽天BASEBALL GOODS SHOP。問い合わせは株式会社スペースエイジ082-275-5607。</p><h4>2021-01-15｜第二弾発表、1月16日から球団予約</h4><p>2021年1月15日に第二弾が発表され、球団オンライン予約は1月16日から、一般オンライン予約は1月23日から、店舗販売は3月5日からだった。段階記録は<a href=\"/news/eva-12065/\">2021年1月15日の記録</a>。</p><h4>2020-06-22｜第一弾発表、7月下旬から販売</h4><p>第一弾商品（図表価格、税込／税別）：Tシャツ2種2,800／2,545円（阪神タイガース税別2,546円）S/M/L/XL綿100%；ミックスフェイスタオル2,200／2,000円330×800mm；ミックスハンドタオル1,000／909円（中日ドラゴンズ1,100／1,000円、タイガース999円）200×200mm；ショルダーエコバッグ3,300／3,000円；保温ステンレスマグ3,300／3,000円約380ml；iPhoneケース2,500／2,273円（7/8/X/XS）；ダイカットクッション2,800／2,545円295×320mm；ラバーキーホルダー800／727円；AirPodsケース2,500／2,273円；クリアファイル2枚セット900／818円A4；ステッカー5枚セット900／818円；シークレット缶バッジ全6種（横浜DeNAベイスターズ全5種）400／364円。各球団ショップ／ネット、一般小売店、Space Age DESIGN SHOP、楽天BASEBALL GOODS SHOPで販売；問い合わせSpace Age 082-275-5607。当時プロ野球開幕は新型コロナで延期され、発表時には開幕していた。詳しくは<a href=\"/news/eva-9396/\">2020年6月22日記録</a>。</p>",
+      "<h4>개요</h4><p>에반게리온과 프로야구 12구단 콜라보는 두 차례: 제1탄은 TV 애니메이션 방송 25주년 기념으로 2020년 6월 22일 발표, 같은 해 7월 하순부터 순차 판매; 제2탄 ‘EVANGELION×BASEBALL:2.0’은 《신 에반게리온 극장판》 개봉 기념으로 2021년 1월 15일 발표. 두 차례 모두 각 구단 마스코트가 초호기가 되는 귀여운 디자인과 초호기가 각 구단 홈구장에 습래하는 사실적 디자인으로, 판매 상품은 구단마다 달랐다.</p><h4>내용과 전개</h4><p>상품 개요 이미지에 따르면 롱티셔츠(사실적)는 4,400엔(세금 포함)/4,000엔(세금 별도), S/M/L/XL, 면 100%. 빅 롱티셔츠(사실적)는 4,800엔(세금 포함)/4,364엔(세금 별도), S/M/L/XL, 면 100%. 후디(사실적)는 5,900엔(세금 포함)/5,364엔(세금 별도), S/M/L/XL, 면 100%(멜란지 그레이는 면 80%·폴리에스터 20%). 후디(마스코트)는 5,900엔(세금 포함)/5,364엔(세금 별도), 단 야쿠르트 스왈로스/주니치 드래건스판은 6,600엔(세금 포함)/6,000엔(세금 별도), S/M/L/XL, 면 100%(멜란지 그레이는 면 80%·폴리에스터 20%). 티켓 홀더(사실적)는 2,800엔(세금 포함)/2,545엔(세금 별도), 본체 높이 190×너비 115mm, 본체 폴리에스터 100%, 티켓 외 돈과 카드도 들어갔다. 각 구단 온라인 예약은 2021년 1월 16일부터, 일반 온라인 예약은 1월 23일부터, 일반 매장 판매는 3월 5일부터였고 온라인 예약 출하일은 각 사이트에 표시됐다. 판매는 각 구단 숍/온라인, 일반 소매점, Space Age DESIGN SHOP(스페이스 에이지 공식 쇼핑 사이트), 라쿠텐 BASEBALL GOODS SHOP. 문의는 주식회사 스페이스 에이지 082-275-5607.</p><h4>2021-01-15｜제2탄 발표, 1월 16일부터 구단 예약</h4><p>2021년 1월 15일 제2탄이 발표됐고 구단 온라인 예약은 1월 16일부터, 일반 온라인 예약은 1월 23일부터, 매장 판매는 3월 5일부터였다. 단계 기록은 <a href=\"/news/eva-12065/\">2021년 1월 15일 기록</a>.</p><h4>2020-06-22｜제1탄 발표, 7월 하순부터 판매</h4><p>제1탄 상품(도표 가격, 세금 포함/별도): 티셔츠 2종 2,800/2,545엔(한신 타이거스 세금 별도 2,546엔) S/M/L/XL 면 100%; 믹스 페이스 타월 2,200/2,000엔 330×800mm; 믹스 핸드 타월 1,000/909엔(주니치 드래건스 1,100/1,000엔, 타이거스 999엔) 200×200mm; 숄더 에코백 3,300/3,000엔; 보온 스테인리스 머그 3,300/3,000엔 약 380ml; iPhone 케이스 2,500/2,273엔(7/8/X/XS); 다이컷 쿠션 2,800/2,545엔 295×320mm; 러버 키홀더 800/727엔; AirPods 케이스 2,500/2,273엔; 클리어 파일 2장 세트 900/818엔 A4; 스티커 5장 세트 900/818엔; 시크릿 배지 전 6종(요코하마 DeNA 베이스타스 전 5종) 400/364엔. 각 구단 숍/온라인, 일반 소매점, Space Age DESIGN SHOP, 라쿠텐 BASEBALL GOODS SHOP에서 판매; 문의 Space Age 082-275-5607. 당시 프로야구 개막은 코로나19로 연기됐고 발표 시점에는 개막해 있었다. 자세한 내용은 <a href=\"/news/eva-9396/\">2020년 6월 22일 기록</a>.</p>",
+      "<h4>Resumen</h4><p>La colaboración de Evangelion con los 12 equipos profesionales de béisbol de Japón tuvo dos oleadas: la primera, por el 25.º aniversario de la serie de TV, se anunció el 22 de junio de 2020 y se vendió desde finales de julio de 2020; la segunda «EVANGELION x BASEBALL:2.0», por Evangelion: 3.0+1.0, se anunció el 15 de enero de 2021. Ambas usaban diseños de mascota como Unidad-01 y diseños realistas de la Unidad-01 en cada estadio; los productos variaban por equipo.</p><h4>Contenido y desarrollo</h4><p>Según la imagen resumen: camiseta de manga larga (realista) 4.400 yenes con impuestos / 4.000 sin, S/M/L/XL, 100 % algodón; camiseta larga grande (realista) 4.800 / 4.364, S/M/L/XL, 100 % algodón; sudadera con capucha (realista) 5.900 / 5.364, S/M/L/XL, 100 % algodón (gris jaspeado 80 % algodón, 20 % poliéster); sudadera (mascota) 5.900 / 5.364, excepto Yakult Swallows y Chunichi Dragons a 6.600 / 6.000, S/M/L/XL, 100 % algodón (gris jaspeado 80/20); portabilletes (realista) 2.800 / 2.545, cuerpo 190 x 115 mm, 100 % poliéster, también para dinero y tarjetas. Reservas en línea por equipo desde el 16 de enero de 2021, reservas generales en línea desde el 23 de enero y venta general en tiendas desde el 5 de marzo, envíos en línea según cada sitio. Venta en tiendas y webs de equipos, minoristas generales, Space Age DESIGN SHOP (sitio oficial de Space Age) y Rakuten BASEBALL GOODS SHOP; consultas a Space Age Inc. en el 082-275-5607.</p><h4>2021-01-15｜Oleada 2 anunciada, reservas por equipo desde el 16 de enero</h4><p>La oleada 2 se anunció el 15 de enero de 2021, con reservas en línea por equipo desde el 16 de enero, reservas generales en línea desde el 23 de enero y venta en tiendas desde el 5 de marzo; véase el <a href=\"/news/eva-12065/\">registro del 15 de enero de 2021</a>.</p><h4>2020-06-22 | Oleada 1 anunciada, a la venta desde finales de julio</h4><p>Productos de la oleada 1 (precios de tabla, con/sin impuestos): dos camisetas 2.800/2.545 yenes (Hanshin Tigers 2.546 sin imp.) S/M/L/XL algodón; toalla facial mixta 2.200/2.000 yenes 330×800mm; toalla de mano mixta 1.000/909 yenes (Chunichi Dragons 1.100/1.000, Tigers 999) 200×200mm; bolsa ecológica de hombro 3.300/3.000 yenes; taza inoxidable térmica 3.300/3.000 yenes unos 380ml; funda iPhone 2.500/2.273 yenes (7/8/X/XS); cojín troquelado 2.800/2.545 yenes 295×320mm; llavero de goma 800/727 yenes; funda AirPods 2.500/2.273 yenes; set de 2 carpetas 900/818 yenes A4; set de 5 pegatinas 900/818 yenes; chapas secretas 6 tipos (Yokohama DeNA BayStars 5) 400/364 yenes. Venta en tiendas/webs de equipos, minoristas generales, Space Age DESIGN SHOP y Rakuten BASEBALL GOODS SHOP; consultas Space Age 082-275-5607. El inicio de la temporada se había aplazado por la COVID-19 y ya había comenzado al anunciarse. Véase <a href=\"/news/eva-9396/\">22 de junio de 2020</a>.</p>",
+      "<h4>Aperçu</h4><p>La collaboration d’Evangelion avec les 12 équipes professionnelles de baseball du Japon a compté deux vagues : la première, pour les 25 ans de la série TV, annoncée le 22 juin 2020 et vendue dès fin juillet 2020 ; la deuxième « EVANGELION x BASEBALL:2.0 », pour Evangelion : 3.0+1.0, annoncée le 15 janvier 2021. Toutes deux utilisaient des mascottes en Unité-01 et des visuels réalistes de l’Unité-01 dans chaque stade ; les produits variaient selon l’équipe.</p><h4>Contenu et déroulement</h4><p>Selon l’image récapitulative : tee à manches longues (réaliste) 4 400 yens taxes incluses / 4 000 hors taxes, S/M/L/XL, 100 % coton ; grand tee à manches longues (réaliste) 4 800 / 4 364, S/M/L/XL, 100 % coton ; hoodie (réaliste) 5 900 / 5 364, S/M/L/XL, 100 % coton (gris chiné 80 % coton, 20 % polyester) ; hoodie (mascotte) 5 900 / 5 364, sauf versions Yakult Swallows et Chunichi Dragons à 6 600 / 6 000, S/M/L/XL, 100 % coton (gris chiné 80/20) ; porte-billet (réaliste) 2 800 / 2 545, corps H190 x L115 mm, 100 % polyester, aussi pour argent et cartes. Réservations en ligne par équipe dès le 16 janvier 2021, réservations générales en ligne dès le 23 janvier et vente générale en magasin dès le 5 mars, expéditions en ligne selon chaque site. Vente via boutiques et sites des équipes, détaillants généraux, Space Age DESIGN SHOP (site officiel Space Age) et Rakuten BASEBALL GOODS SHOP ; renseignements auprès de Space Age Inc. au 082-275-5607.</p><h4>2021-01-15｜Vague 2 annoncée, réservations par équipe dès le 16 janvier</h4><p>La vague 2 a été annoncée le 15 janvier 2021, réservations en ligne par équipe dès le 16 janvier, réservations générales en ligne dès le 23 janvier et vente en magasin dès le 5 mars ; voir le <a href=\"/news/eva-12065/\">record du 15 janvier 2021</a>.</p><h4>2020-06-22 | Vague 1 annoncée, en vente dès fin juillet</h4><p>Produits de la vague 1 (prix du tableau, taxes incl./excl.) : deux T-shirts 2 800/2 545 yens (Hanshin Tigers 2 546 excl.) S/M/L/XL coton ; serviette visage mixte 2 200/2 000 yens 330×800mm ; serviette main mixte 1 000/909 yens (Chunichi Dragons 1 100/1 000, Tigers 999) 200×200mm ; sac éco bandoulière 3 300/3 000 yens ; mug inox isotherme 3 300/3 000 yens environ 380ml ; coque iPhone 2 500/2 273 yens (7/8/X/XS) ; coussin découpé 2 800/2 545 yens 295×320mm ; porte-clés caoutchouc 800/727 yens ; étui AirPods 2 500/2 273 yens ; set de 2 pochettes 900/818 yens A4 ; set de 5 autocollants 900/818 yens ; badges secrets 6 types (Yokohama DeNA BayStars 5) 400/364 yens. Vente dans les boutiques/sites des équipes, détaillants généraux, Space Age DESIGN SHOP et Rakuten BASEBALL GOODS SHOP ; renseignements Space Age 082-275-5607. L’ouverture de la saison avait été retardée par la COVID-19 et avait eu lieu lors de l’annonce. Voir <a href=\"/news/eva-9396/\">le compte rendu du 22 juin 2020</a>.</p>"
     ],
     "alt": [
       "EVANGELION×BASEBALL:2.0 十二球團初號機設計主視覺",
@@ -104,6 +137,36 @@
       "제2탄 상품 개요: 롱티·후디·티켓 홀더 가격과 크기",
       "Resumen oleada 2: precios y tallas de camisetas, sudaderas y portabilletes",
       "Récapitulatif vague 2 : prix et tailles tees, hoodies et porte-billet"
+    ],
+    "gal2": [
+      "12球團吉祥物扮初號機主視覺，EVANGELION×BASEBALL",
+      "12球團吉祥物扮初號機主視覺，EVANGELION×BASEBALL",
+      "12球团吉祥物扮初号机主视觉，EVANGELION×BASEBALL",
+      "12 team mascots as Unit-01 key visual, EVANGELION x BASEBALL",
+      "12球団マスコット初号機ビジュアル、EVANGELION×BASEBALL",
+      "12구단 마스코트 초호기 비주얼, EVANGELION×BASEBALL",
+      "Visual mascotas de 12 equipos como Unidad-01, EVANGELION x BASEBALL",
+      "Visuel mascottes des 12 équipes en Unité-01, EVANGELION x BASEBALL"
+    ],
+    "gal3": [
+      "商品概要表一：T恤、毛巾、環保袋、不鏽鋼杯、iPhone殼價格尺寸",
+      "商品概要表一：T恤、毛巾、環保袋、不鏽鋼杯、iPhone殼價格尺寸",
+      "商品概要表一：T恤、毛巾、环保袋、不锈钢杯、iPhone壳价格尺寸",
+      "Product chart 1: T-shirts, towels, bag, stainless mug, iPhone case prices and sizes",
+      "商品概要表1：Tシャツ、タオル、バッグ、ステンレスマグ、iPhoneケース価格サイズ",
+      "상품 개요표 1: 티셔츠, 타월, 백, 스테인리스 머그, iPhone 케이스 가격 크기",
+      "Tabla de productos 1: camisetas, toallas, bolsa, taza inoxidable, funda iPhone precios tamaños",
+      "Tableau produits 1 : T-shirts, serviettes, sac, mug inox, coque iPhone prix tailles"
+    ],
+    "gal4": [
+      "商品概要表二：抱枕、鑰匙扣、AirPods殼、文件夾、貼紙、襟章價格尺寸",
+      "商品概要表二：抱枕、鑰匙扣、AirPods殼、文件夾、貼紙、襟章價格尺寸",
+      "商品概要表二：抱枕、钥匙扣、AirPods壳、文件夹、贴纸、襟章价格尺寸",
+      "Product chart 2: cushion, keyholder, AirPods case, files, stickers, badges prices and sizes",
+      "商品概要表2：クッション、キーホルダー、AirPodsケース、クリアファイル、ステッカー、缶バッジ価格サイズ",
+      "상품 개요표 2: 쿠션, 키홀더, AirPods 케이스, 파일, 스티커, 배지 가격 크기",
+      "Tabla de productos 2: cojín, llavero, funda AirPods, carpetas, pegatinas, chapas precios tamaños",
+      "Tableau produits 2 : coussin, porte-clés, étui AirPods, pochettes, autocollants, badges prix tailles"
     ]
   }
 }
