@@ -1,83 +1,194 @@
 {
- "id": "eva-9512",
- "publishedAt": "2020-06-26",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/9512",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-06-26"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "「福音戰士×箱根 2020」7 月 1 日再啟動，延長至 9 月 30 日 Evangelion x Hakone 2020 Restarts 1 July, Extended to 30 September 「エヴァンゲリオン×箱根 2020」7月1日より再始動！9月30日まで延長決定！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/9512",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 6 月 26 日",
-   "2020 年 6 月 26 日",
-   "2020 年 6 月 26 日",
-   "26 Jun 2020",
-   "2020年6月26日",
-   "2020년 6월 26일",
-   "26 jun 2020",
-   "26 juin 2020"
+  "id": "eva-9512",
+  "publishedAt": "2020-06-26",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-07-01",
+    "end": "2020-09-30"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/9512",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-06-26"
+    }
   ],
-  "t": [
-   "「福音戰士×箱根 2020」7 月 1 日再啟動，延長至 9 月 30 日",
-   "「福音戰士×箱根 2020」7 月 1 日再啟動，延長至 9 月 30 日",
-   "“福音战士×箱根 2020”7 月 1 日再启动，延长至 9 月 30 日",
-   "Evangelion x Hakone 2020 Restarts 1 July, Extended to 30 September",
-   "「エヴァンゲリオン×箱根 2020」7月1日より再始動！9月30日まで延長決定！",
-   "'에반게리온×하코네 2020' 7월 1일 재시동, 9월 30일까지 연장",
-   "Evangelion x Hakone 2020 reinicia 1 julio, extendido al 30 septiembre",
-   "Evangelion x Hakone 2020 redémarre 1er juillet, prolongé au 30 septembre"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，於 2020 年 7 月 1 日再啟動並延長 3 個月至 9 月 30 日。",
-   "「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，喺 2020 年 7 月 1 日再啟動並延長 3 個月至 9 月 30 日。",
-   "“福音战士×箱根 2020 MEET EVANGELION IN HAKONE”部分措施因新冠疫情暂停后，于 2020 年 7 月 1 日再启动并延长 3 个月至 9 月 30 日。",
-   "Evangelion x Hakone 2020 restarted 1 July 2020 after COVID suspensions, extended three months to 30 September.",
-   "コロナで一部休止していた「エヴァンゲリオン×箱根 2020」が7月1日より再始動し9月30日まで3か月延長された。",
-   "코로나로 일부 중단됐던 '에반게리온×하코네 2020'이 7월 1일부터 재시동해 9월 30일까지 3개월 연장됐다.",
-   "Evangelion x Hakone 2020 reinició 1 julio 2020 tras suspensiones COVID, extendido al 30 septiembre.",
-   "Evangelion x Hakone 2020 redémarré 1er juillet 2020 après suspensions COVID, prolongé au 30 septembre."
+  "search": "エヴァンゲリオン×箱根 2020 MEET EVANGELION IN HAKONE 箱根ロープウェイ 大涌谷 強羅公園 ユネッサン スタンプラリー 等身大フィギュア |cat.news",
+  "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-85fd8669f7ecf03a9cf5d2735e0317fe.webp",
+  "link": "https://www.eva-info.jp/9512",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 6 月 26 日",
+      "2020 年 6 月 26 日",
+      "2020 年 6 月 26 日",
+      "26 Jun 2020",
+      "2020年6月26日",
+      "2020년 6월 26일",
+      "26 jun 2020",
+      "26 juin 2020"
+    ],
+    "t": [
+      "「福音戰士×箱根 2020」7 月 1 日再啟動，延長至 9 月 30 日",
+      "「福音戰士×箱根 2020」7 月 1 日再啟動，延長至 9 月 30 日",
+      "“福音战士×箱根 2020”7 月 1 日再启动，延长至 9 月 30 日",
+      "Evangelion x Hakone 2020 Restarts 1 July, Extended to 30 September",
+      "「エヴァンゲリオン×箱根 2020」7月1日より再始動！9月30日まで延長決定！",
+      "'에반게리온×하코네 2020' 7월 1일 재시동, 9월 30일까지 연장",
+      "Evangelion x Hakone 2020 reinicia 1 julio, extendido al 30 septiembre",
+      "Evangelion x Hakone 2020 redémarre 1er juillet, prolongé au 30 septembre"
+    ],
+    "short": [
+      "「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，於 2020 年 7 月 1 日再啟動並延長 3 個月至 9 月 30 日。",
+      "「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，於 2020 年 7 月 1 日再啟動並延長 3 個月至 9 月 30 日。",
+      "“福音战士×箱根 2020 MEET EVANGELION IN HAKONE”部分措施因新冠疫情暂停后，于 2020 年 7 月 1 日再启动并延长 3 个月至 9 月 30 日。",
+      "Evangelion x Hakone 2020 restarted 1 July 2020 after COVID suspensions, extended three months to 30 September.",
+      "コロナで一部休止していた「エヴァンゲリオン×箱根 2020」が7月1日より再始動し9月30日まで3か月延長された。",
+      "코로나로 일부 중단됐던 '에반게리온×하코네 2020'이 7월 1일부터 재시동해 9월 30일까지 3개월 연장됐다.",
+      "Evangelion x Hakone 2020 reinició 1 julio 2020 tras suspensiones COVID, extendido al 30 septiembre.",
+      "Evangelion x Hakone 2020 redémarré 1er juillet 2020 après suspensions COVID, prolongé au 30 septembre."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，2020年7月1日（星期三）再啟動，舉行期延長3個月至9月30日（星期三）。「第3新東京市印章拉力」第2期重開，並新增大涌谷站拍照點、箱根纜車聯動車票、強羅公園等地的等身大模型特別展示；箱根小涌園 Yunessun 的話題浴池復活延長，推出新聯動餐飲與體驗型新活動（當時待公布）。</p><h4>詳情</h4><p>箱根纜車：7月1日起活動期間內各站窗口售票改為福音戰士設計，票面為活動限定主視覺6種、背面為機體1種，款式不可選，售完即止。大涌谷站2樓「大涌谷站食堂」前懸掛垂幕，可與大涌谷和富士山景色及角色合影。等身大模型展示於印章點旁：綾波麗（零號機駕駛員）在箱根強羅公園一色堂茶廊店內、式波・明日香・蘭格雷（2號機駕駛員）在大涌谷站入口旁商店內、渚薰（Mark.06駕駛員）在元箱根港下船口旁。</p><h4>詳情</h4><p>Yunessun 館內4間餐廳2020年7月1日至9月30日販售聯動食品與飲品，圖片顯示意粉、拉麵、定食與多款飲品；館內總合前台、電梯、桑拿、水滑梯等設置社交距離裝飾，圖片顯示電梯地面與戶外地面標記。其他延長活動詳情見特設網站 <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>。</p><h4>相關資訊</h4><p>車票與展示圖片標示「見本」（樣本）。</p>",
+      "<h4>概要</h4><p>「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，2020年7月1日（星期三）再啟動，舉行期延長3個月至9月30日（星期三）。「第3新東京市印章拉力」第2期重開，並新增大涌谷站拍照點、箱根纜車聯動車票、強羅公園等地的等身大模型特別展示；箱根小涌園 Yunessun 的話題浴池復活延長，推出新聯動餐飲與體驗型新活動（當時待公布）。</p><h4>詳情</h4><p>箱根纜車：7月1日起活動期間內各站窗口售票改為福音戰士設計，票面為活動限定主視覺6種、背面為機體1種，款式不可選，售完即止。大涌谷站2樓「大涌谷站食堂」前懸掛垂幕，可與大涌谷和富士山景色及角色合影。等身大模型展示於印章點旁：綾波麗（零號機駕駛員）在箱根強羅公園一色堂茶廊店內、式波・明日香・蘭格雷（2號機駕駛員）在大涌谷站入口旁商店內、渚薰（Mark.06駕駛員）在元箱根港下船口旁。</p><h4>詳情</h4><p>Yunessun 館內4間餐廳2020年7月1日至9月30日販售聯動食品與飲品，圖片顯示意粉、拉麵、定食與多款飲品；館內總合前台、電梯、桑拿、水滑梯等設置社交距離裝飾，圖片顯示電梯地面與戶外地面標記。其他延長活動詳情見特設網站 <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>。</p><h4>相關資訊</h4><p>車票與展示圖片標示「見本」（樣本）。</p>",
+      "<h4>概要</h4><p>“福音战士×箱根 2020 MEET EVANGELION IN HAKONE”部分措施因新冠疫情暂停后，2020年7月1日（星期三）再启动，举行期延长3个月至9月30日（星期三）。“第3新东京市印章拉力”第2期重开，并新增大涌谷站拍照点、箱根缆车联动车票、强罗公园等地的等身大模型特别展示；箱根小涌园 Yunessun 的话题浴池复活延长，推出新联动餐饮与体验型新活动（当时待公布）。</p><h4>详情</h4><p>箱根缆车：7月1日起活动期间内各站窗口售票改为福音战士设计，票面为活动限定主视觉6种、背面为机体1种，款式不可选，售完即止。大涌谷站2楼“大涌谷站食堂”前悬挂垂幕，可与大涌谷和富士山景色及角色合影。等身大模型展示于印章点旁：绫波丽（零号机驾驶员）在箱根强罗公园一色堂茶廊店内、式波・明日香・兰格雷（2号机驾驶员）在大涌谷站入口旁商店内、渚薰（Mark.06驾驶员）在元箱根港下船口旁。</p><h4>详情</h4><p>Yunessun 馆内4间餐厅2020年7月1日至9月30日贩售联动食品与饮品，图片显示意粉、拉面、定食与多款饮品；馆内总合前台、电梯、桑拿、水滑梯等设置社交距离装饰，图片显示电梯地面与户外地面标记。其他延长活动详情见特设网站 <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>。</p><h4>相关信息</h4><p>车票与展示图片标示“见本”（样本）。</p>",
+      "<h4>Overview</h4><p>Evangelion x Hakone 2020 MEET EVANGELION IN HAKONE, partly suspended due to COVID-19, restarted on Wednesday 1 July 2020 and was extended by three months to Wednesday 30 September. The Third New Tokyo City Stamp Rally second phase resumed, with a new photo spot at Owakudani Station, Hakone Ropeway collaboration tickets, and special life-size figure displays at Gora Park and elsewhere; the much-talked-about bath at Hakone Kowakien Yunessun returned for an extended run, with new collaboration food, drinks and a hands-on event then to be announced.</p><h4>Details</h4><p>Hakone Ropeway: from 1 July, tickets sold at station windows during the event used Evangelion designs, six event key visuals on the front and one unit on the back; designs could not be chosen and sales ended when stocks ran out. A banner in front of the Owakudani Station Shokudo on the station's 2nd floor framed photos with Owakudani, Mt Fuji and the characters. Life-size figures stood beside stamp points: Rei Ayanami (Unit-00 pilot) inside Isshikido Saro at Hakone Gora Park, Asuka Shikinami Langley (Unit-02 pilot) in the shop beside Owakudani Station entrance, and Kaworu Nagisa (Mark.06 pilot) beside the Moto-Hakone Port disembarkation point.</p><h4>Details</h4><p>Four Yunessun restaurants sold collaboration food and drinks from 1 July to 30 September 2020; the image showed pasta, ramen, set meals and several drinks. Social-distancing decorations were placed at the general front desk, elevators, sauna and water slides, with floor markings shown in an elevator and outdoors. Details of other extended measures were on the special site <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>.</p><h4>Related</h4><p>Ticket and display images were marked as samples.</p>",
+      "<h4>概要</h4><p>新型コロナウイルス感染拡大の影響で一部施策を休止していた「エヴァンゲリオン×箱根 2020 MEET EVANGELION IN HAKONE」は、2020年7月1日（水）より再始動し、9月30日（水）まで3か月間延長された。「第3新東京市スタンプラリー」第2期の再開、大涌谷駅への新たな写真スポット設置、箱根ロープウェイ「コラボレーションチケット」発売、箱根強羅公園他での等身大フィギュア特別展示が追加され、箱根小涌園ユネッサンでは話題のお風呂が復活・延長し、コラボフード・ドリンク新メニューと体験型新イベント（近日発表）が用意された。</p><h4>詳細</h4><p>箱根ロープウェイでは7月1日以降イベント期間中、各駅窓口で発売するチケットがエヴァンゲリオン仕様となり、表面はイベント限定キービジュアル6種類、裏面は各機体1種類で、デザインは選べず、なくなり次第終了した。大涌谷駅2階「大涌谷 駅食堂」前には、大涌谷と富士山の景色とキャラクターがコラボレーションした垂れ幕が掲出された。等身大フィギュアはスタンプ設置箇所に隣接し、綾波レイ（零号機パイロット）は箱根強羅公園一色堂茶廊店内、式波・アスカ・ラングレー（2号機パイロット）は大涌谷駅入り口横売店内、渚カヲル（Mark.06パイロット）は元箱根港下船口横に展示された。</p><h4>詳細</h4><p>ユネッサン館内4店舗のレストランでは2020年7月1日〜9月30日にコラボフード・ドリンクが販売され、画像にはパスタ、ラーメン、定食、複数のドリンクが写っていた。総合フロント、館内エレベーター、サウナ、ウォータースライダー等にはソーシャル・ディスタンス表示の装飾が設置され、エレベーター内と屋外の床表示が画像で示された。その他延長イベントの詳細は特設サイト<a href=\"https://eva-hakone.com/\">eva-hakone.com</a>で案内された。</p><h4>関連情報</h4><p>チケットと展示の画像には「見本」と表示されていた。</p>",
+      "<h4>개요</h4><p>코로나19로 일부 조치가 중단됐던 '에반게리온×하코네 2020 MEET EVANGELION IN HAKONE'은 2020년 7월 1일(수) 재시동해 9월 30일(수)까지 3개월 연장됐다. '제3신도쿄시 스탬프 랠리' 제2기가 재개됐고 오와쿠다니역 새 사진 명소, 하코네 로프웨이 콜라보 티켓, 고라공원 등의 등신대 피규어 특별 전시가 추가됐다. 하코네 코와키엔 유넷산의 화제 목욕탕이 부활·연장됐고 새 콜라보 음식·음료와 체험형 새 이벤트(당시 발표 예정)가 준비됐다.</p><h4>상세</h4><p>하코네 로프웨이에서는 7월 1일 이후 이벤트 기간 중 각 역 창구에서 파는 티켓이 에반게리온 디자인이 됐으며, 앞면은 이벤트 한정 키 비주얼 6종, 뒷면은 기체 1종이었고 디자인은 고를 수 없었으며 소진 시 종료됐다. 오와쿠다니역 2층 '오와쿠다니 역 식당' 앞에는 오와쿠다니와 후지산 경치, 캐릭터가 어우러진 현수막이 걸렸다. 등신대 피규어는 스탬프 설치 장소 옆에 놓였고, 아야나미 레이(0호기 파일럿)는 하코네 고라공원 잇시키도 차료 매장 안, 시키나미 아스카 랑그레이(2호기 파일럿)는 오와쿠다니역 입구 옆 매점 안, 나기사 카오루(Mark.06 파일럿)는 모토하코네 항구 하선구 옆에 전시됐다.</p><h4>상세</h4><p>유넷산 관내 레스토랑 4곳에서는 2020년 7월 1일부터 9월 30일까지 콜라보 음식과 음료를 팔았고, 이미지에는 파스타, 라멘, 정식과 여러 음료가 나왔다. 종합 프런트, 관내 엘리베이터, 사우나, 워터슬라이드 등에는 사회적 거리 표시 장식이 설치됐고 엘리베이터 안과 야외 바닥 표시가 이미지에 나왔다. 그 밖의 연장 이벤트 상세는 특설 사이트 <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>에서 안내됐다.</p><h4>관련 정보</h4><p>티켓과 전시 이미지에는 '견본' 표시가 있었다.</p>",
+      "<h4>Resumen</h4><p>Evangelion x Hakone 2020 MEET EVANGELION IN HAKONE, parcialmente suspendido por la COVID-19, reinició el miércoles 1 de julio de 2020 y se extendió tres meses hasta el miércoles 30 de septiembre. Se reanudó la segunda fase del rally de sellos de la Tercera Nueva Tokio, con un nuevo punto fotográfico en la estación Owakudani, billetes de colaboración del teleférico de Hakone y exposición especial de figuras a tamaño real en Gora Park y otros lugares; el comentado baño de Hakone Kowakien Yunessun volvió con prórroga, nueva comida y bebidas de colaboración y un evento participativo entonces por anunciar.</p><h4>Detalles</h4><p>Teleférico de Hakone: desde el 1 de julio, los billetes vendidos en taquillas durante el evento llevaban diseños Evangelion, seis imágenes clave del evento en el anverso y una unidad en el reverso; no se podía elegir diseño y la venta terminaba al agotarse. Una pancarta frente al Owakudani Station Shokudo, en la 2.ª planta, enmarcaba fotos con Owakudani, el monte Fuji y los personajes. Las figuras a tamaño real estaban junto a los puntos de sellos: Rei Ayanami (piloto de la Unidad-00) dentro de Isshikido Saro en Hakone Gora Park, Asuka Shikinami Langley (Unidad-02) en la tienda junto a la entrada de Owakudani y Kaworu Nagisa (Mark.06) junto al desembarque de Moto-Hakone.</p><h4>Detalles</h4><p>Cuatro restaurantes de Yunessun vendieron comida y bebidas de colaboración del 1 de julio al 30 de septiembre de 2020; la imagen mostraba pasta, ramen, menús y varias bebidas. Se colocaron decoraciones de distanciamiento social en recepción general, ascensores, sauna y toboganes acuáticos, con marcas en el suelo de un ascensor y al aire libre. Los detalles de otras medidas extendidas estaban en el sitio especial <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>.</p><h4>Relacionado</h4><p>Las imágenes de billetes y exposición estaban marcadas como muestras.</p>",
+      "<h4>Aperçu</h4><p>Evangelion x Hakone 2020 MEET EVANGELION IN HAKONE, partiellement suspendu à cause de la COVID-19, a redémarré le mercredi 1er juillet 2020 et a été prolongé de trois mois jusqu'au mercredi 30 septembre. La deuxième phase du rallye de tampons de la Troisième Nouvelle Tokyo a repris, avec un nouveau point photo à la gare d'Owakudani, des billets de collaboration du téléphérique de Hakone et une exposition spéciale de statues grandeur nature à Gora Park et ailleurs ; le bain très commenté de Hakone Kowakien Yunessun est revenu en prolongation, avec nouveaux plats, boissons et un événement participatif alors à annoncer.</p><h4>Détails</h4><p>Téléphérique de Hakone : dès le 1er juillet, les billets vendus aux guichets pendant l'événement portaient des designs Evangelion, six visuels clés au recto et une unité au verso ; choix impossible, fin à épuisement. Une banderole devant l'Owakudani Station Shokudo, au 2e étage, cadrait les photos avec Owakudani, le mont Fuji et les personnages. Les statues grandeur nature se tenaient près des points de tampons : Rei Ayanami (pilote de l'Unité-00) dans l'Isshikido Saro du parc Hakone Gora, Asuka Shikinami Langley (Unité-02) dans la boutique près de l'entrée d'Owakudani, Kaworu Nagisa (Mark.06) près du débarquement de Moto-Hakone.</p><h4>Détails</h4><p>Quatre restaurants de Yunessun ont vendu plats et boissons de collaboration du 1er juillet au 30 septembre 2020 ; l'image montrait pâtes, ramen, menus et plusieurs boissons. Décorations de distanciation sociale à l'accueil général, ascenseurs, sauna et toboggans aquatiques, avec marquages au sol dans un ascenseur et en extérieur. Détails des autres mesures prolongées sur le site spécial <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>.</p><h4>Liens</h4><p>Les images de billets et d'exposition portaient la mention échantillon.</p>"
+    ],
+    "d": [
+      "「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，於 2020 年 7 月 1 日再啟動並延長 3 個月至 9 月 30 日。",
+      "「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，於 2020 年 7 月 1 日再啟動並延長 3 個月至 9 月 30 日。",
+      "“福音战士×箱根 2020 MEET EVANGELION IN HAKONE”部分措施因新冠疫情暂停后，于 2020 年 7 月 1 日再启动并延长 3 个月至 9 月 30 日。",
+      "Evangelion x Hakone 2020 restarted 1 July 2020 after COVID suspensions, extended three months to 30 September.",
+      "コロナで一部休止していた「エヴァンゲリオン×箱根 2020」が7月1日より再始動し9月30日まで3か月延長された。",
+      "코로나로 일부 중단됐던 '에반게리온×하코네 2020'이 7월 1일부터 재시동해 9월 30일까지 3개월 연장됐다.",
+      "Evangelion x Hakone 2020 reinició 1 julio 2020 tras suspensiones COVID, extendido al 30 septiembre.",
+      "Evangelion x Hakone 2020 redémarré 1er juillet 2020 après suspensions COVID, prolongé au 30 septembre."
+    ],
+    "p1": [
+      "再啟動期間：2020-07-01 至 2020-09-30，箱根各地",
+      "再啟動期間：2020-07-01 至 2020-09-30，箱根各地",
+      "再启动期间：2020-07-01 至 2020-09-30，箱根各地",
+      "Restart period: 1 July-30 September 2020, across Hakone",
+      "再始動期間：2020年7月1日〜9月30日、箱根各地",
+      "재시동 기간: 2020년 7월 1일~9월 30일, 하코네 각지",
+      "Periodo de reinicio: 1 julio-30 septiembre 2020, en Hakone",
+      "Période de reprise : 1er juillet-30 septembre 2020, à Hakone"
+    ],
+    "gal1": [
+      "箱根纜車聯動車票正面樣本：明日香、綾波麗、碇真嗣款",
+      "箱根纜車聯動車票正面樣本：明日香、綾波麗、碇真嗣款",
+      "箱根缆车联动车票正面样本：明日香、绫波丽、碇真嗣款",
+      "Hakone Ropeway collaboration ticket fronts (sample): Asuka, Rei and Shinji designs",
+      "箱根ロープウェイコラボチケット表面見本：アスカ、レイ、シンジ柄",
+      "하코네 로프웨이 콜라보 티켓 앞면 견본: 아스카, 레이, 신지 디자인",
+      "Anversos de billetes del teleférico de Hakone (muestra): diseños de Asuka, Rei y Shinji",
+      "Rectos des billets du téléphérique de Hakone (échantillon) : Asuka, Rei et Shinji"
+    ],
+    "gal2": [
+      "聯動車票背面樣本：灰階機體群像",
+      "聯動車票背面樣本：灰階機體群像",
+      "联动车票背面样本：灰阶机体群像",
+      "Collaboration ticket back (sample): greyscale group of units",
+      "コラボチケット裏面見本：グレースケールの機体群像",
+      "콜라보 티켓 뒷면 견본: 회색조 기체 군상",
+      "Reverso del billete de colaboración (muestra): grupo de unidades en grises",
+      "Verso du billet de collaboration (échantillon) : groupe d'unités en gris"
+    ],
+    "gal3": [
+      "大涌谷站食堂前拍照垂幕，角色與纜車、富士山景色",
+      "大涌谷站食堂前拍照垂幕，角色與纜車、富士山景色",
+      "大涌谷站食堂前拍照垂幕，角色与缆车、富士山景色",
+      "Photo banner before Owakudani Station Shokudo: characters, ropeway and Mt Fuji",
+      "大涌谷駅食堂前の写真垂れ幕、キャラクターとロープウェイ、富士山",
+      "오와쿠다니역 식당 앞 사진 현수막, 캐릭터와 로프웨이, 후지산",
+      "Pancarta fotográfica ante Owakudani Station Shokudo: personajes, teleférico y monte Fuji",
+      "Banderole photo devant l'Owakudani Station Shokudo : personnages, téléphérique et mont Fuji"
+    ],
+    "gal4": [
+      "等身大模型：綾波麗、明日香、渚薰與印章圖案",
+      "等身大模型：綾波麗、明日香、渚薰與印章圖案",
+      "等身大模型：绫波丽、明日香、渚薰与印章图案",
+      "Life-size figures: Rei, Asuka and Kaworu with stamp designs",
+      "等身大フィギュア：レイ、アスカ、カヲルとスタンプデザイン",
+      "등신대 피규어: 레이, 아스카, 카오루와 스탬프 디자인",
+      "Figuras a tamaño real: Rei, Asuka y Kaworu con diseños de sellos",
+      "Statues grandeur nature : Rei, Asuka et Kaworu avec designs de tampons"
+    ],
+    "gal5": [
+      "Yunessun 聯動餐飲：意粉、拉麵、定食與飲品拼圖",
+      "Yunessun 聯動餐飲：意粉、拉麵、定食與飲品拼圖",
+      "Yunessun 联动餐饮：意粉、拉面、定食与饮品拼图",
+      "Yunessun collaboration food and drinks: pasta, ramen, set meals and drinks collage",
+      "ユネッサンコラボフード・ドリンク：パスタ、ラーメン、定食、ドリンク",
+      "유넷산 콜라보 음식·음료: 파스타, 라멘, 정식, 음료 모음",
+      "Comida y bebidas Yunessun: pasta, ramen, menús y bebidas",
+      "Plats et boissons Yunessun : pâtes, ramen, menus et boissons"
+    ],
+    "gal6": [
+      "Yunessun 電梯地面社交距離標記",
+      "Yunessun 電梯地面社交距離標記",
+      "Yunessun 电梯地面社交距离标记",
+      "Social-distancing floor markings in a Yunessun elevator",
+      "ユネッサンのエレベーター床ソーシャル・ディスタンス表示",
+      "유넷산 엘리베이터 바닥 사회적 거리 표시",
+      "Marcas de distanciamiento en el suelo de un ascensor de Yunessun",
+      "Marquages de distanciation au sol d'un ascenseur Yunessun"
+    ],
+    "gal7": [
+      "戶外地面社交距離標記，紅黑圖案長條",
+      "戶外地面社交距離標記，紅黑圖案長條",
+      "户外地面社交距离标记，红黑图案长条",
+      "Outdoor social-distancing floor marking, red-and-black strip",
+      "屋外の床ソーシャル・ディスタンス表示、赤黒の帯",
+      "야외 바닥 사회적 거리 표시, 빨강·검정 띠",
+      "Marca exterior de distanciamiento en el suelo, franja roja y negra",
+      "Marquage extérieur de distanciation au sol, bande rouge et noire"
+    ]
+  },
+  "related": [
+    "collab:v14"
   ],
-  "full": [
-   "<h4>概要</h4><p>「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，於 2020 年 7 月 1 日再啟動並延長 3 個月至 9 月 30 日。</p><h4>詳情</h4><p>第 3 新東京市印章拉力第 2 期重開，大涌谷站新拍照點、箱根纜車聯動車票、強羅公園等等身大模型特別展示；Yunessun 話題浴池復活延長並推新聯動餐飲。</p>",
-   "<h4>概要</h4><p>「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，喺 2020 年 7 月 1 日再啟動並延長 3 個月至 9 月 30 日。</p><h4>詳情</h4><p>第 3 新東京市印章拉力第 2 期重開，大涌谷站新拍照點、箱根纜車聯動車票、強羅公園等等身大模型特別展示；Yunessun 話題浴池復活延長並推新聯動餐飲。</p>",
-   "<h4>概要</h4><p>“福音战士×箱根 2020 MEET EVANGELION IN HAKONE”部分措施因新冠疫情暂停后，于 2020 年 7 月 1 日再启动并延长 3 个月至 9 月 30 日。</p><h4>详情</h4><p>第 3 新东京市印章拉力第 2 期重开，大涌谷站新拍照点、箱根缆车联动车票、强罗公园等等身大模型特别展示；Yunessun 话题浴池复活延长并推新联动餐饮。</p>",
-   "<h4>Overview</h4><p>Evangelion x Hakone 2020 restarted 1 July 2020 after COVID suspensions, extended three months to 30 September.</p><h4>Details</h4><p>Stamp rally phase 2, Owakudani photo spot, ropeway collaboration tickets, life-size figures at Gora Park; Yunessun bath revived with new food/drink.</p>",
-   "<h4>概要</h4><p>コロナで一部休止していた「エヴァンゲリオン×箱根 2020」が7月1日より再始動し9月30日まで3か月延長された。</p><h4>詳細</h4><p>スタンプラリー第2期再開、大涌谷駅写真スポット、ロープウェイコラボチケット、強羅公園等身大フィギュア展示、ユネッサンの風呂復活・新メニューも追加された。</p>",
-   "<h4>개요</h4><p>코로나로 일부 중단됐던 '에반게리온×하코네 2020'이 7월 1일부터 재시동해 9월 30일까지 3개월 연장됐다.</p><h4>상세</h4><p>스탬프 랠리 제2기 재개, 오와쿠다니역 포토 스폿, 로프웨이 콜라보 티켓, 고라 공원 등신대 피규어 전시, 유넷산 목욕 부활·신메뉴도 추가됐다.</p>",
-   "<h4>Resumen</h4><p>Evangelion x Hakone 2020 reinició 1 julio 2020 tras suspensiones COVID, extendido al 30 septiembre.</p><h4>Detalles</h4><p>Rally sellos fase 2, foto Owakudani, billetes teleférico, figuras tamaño real Gora; baño Yunessun revivido con comida nueva.</p>",
-   "<h4>Aperçu</h4><p>Evangelion x Hakone 2020 redémarré 1er juillet 2020 après suspensions COVID, prolongé au 30 septembre.</p><h4>Détails</h4><p>Rally tampons phase 2, photo Owakudani, billets téléphérique, figurines grandeur nature Gora; bain Yunessun revécu, nouvelle restauration.</p>"
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f7b84232e2302b96952842dcad6f65a2.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-347b4b814fb2a8dbf7b211cac1cf5641.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-170776b59b1afbfd9e742da484e31896.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b77fd40c07e3a674adda48b5595db8cc.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f230aa5c3d24f0024d7b669e66edd723.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2d4a50be128873ee7a0ecfe17dc7547c.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a270eec043e4b7a44e575eca3429cd57.webp",
+      "altKey": "gal7"
+    }
   ],
-  "d": [
-   "「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，於 2020 年 7 月 1 日再啟動並延長 3 個月至 9 月 30 日。",
-   "「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」部分措施因新冠疫情暫停後，喺 2020 年 7 月 1 日再啟動並延長 3 個月至 9 月 30 日。",
-   "“福音战士×箱根 2020 MEET EVANGELION IN HAKONE”部分措施因新冠疫情暂停后，于 2020 年 7 月 1 日再启动并延长 3 个月至 9 月 30 日。",
-   "Evangelion x Hakone 2020 restarted 1 July 2020 after COVID suspensions, extended three months to 30 September.",
-   "コロナで一部休止していた「エヴァンゲリオン×箱根 2020」が7月1日より再始動し9月30日まで3か月延長された。",
-   "코로나로 일부 중단됐던 '에반게리온×하코네 2020'이 7월 1일부터 재시동해 9월 30일까지 3개월 연장됐다.",
-   "Evangelion x Hakone 2020 reinició 1 julio 2020 tras suspensiones COVID, extendido al 30 septiembre.",
-   "Evangelion x Hakone 2020 redémarré 1er juillet 2020 après suspensions COVID, prolongé au 30 septembre."
-  ],
-  "p1": [
-   "日期／期間：2020-06-26",
-   "日期／期間：2020-06-26",
-   "日期／期间：2020-06-26",
-   "Date / Period: 2020-06-26",
-   "日付・期間：2020-06-26",
-   "날짜·기간：2020-06-26",
-   "Fecha / periodo: 2020-06-26",
-   "Date / période: 2020-06-26"
-  ]
- }
+  "coverage": {
+    "sourceImages": 8,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-26"
 }

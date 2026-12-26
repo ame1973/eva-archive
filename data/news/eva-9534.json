@@ -1,83 +1,232 @@
 {
- "id": "eva-9534",
- "publishedAt": "2020-06-29",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/9534",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-06-29"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "全球首個可乘坐 EVA「福音戰士京都基地」於東映太秦映畫村開幕 World-First Rideable EVA Kyoto Base Opens at Toei Kyoto Studio Park 世界初、乗れるエヴァ「エヴァンゲリオン京都基地」東映太秦映画村にオープン！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/9534",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 6 月 29 日",
-   "2020 年 6 月 29 日",
-   "2020 年 6 月 29 日",
-   "29 Jun 2020",
-   "2020年6月29日",
-   "2020년 6월 29일",
-   "29 jun 2020",
-   "29 juin 2020"
+  "id": "eva-9534",
+  "publishedAt": "2020-06-29",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/9534",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-06-29"
+    }
   ],
-  "t": [
-   "全球首個可乘坐 EVA「福音戰士京都基地」於東映太秦映畫村開幕",
-   "全球首個可乘坐 EVA「福音戰士京都基地」於東映太秦映畫村開幕",
-   "全球首个可乘坐 EVA“福音战士京都基地”于东映太秦映画村开幕",
-   "World-First Rideable EVA Kyoto Base Opens at Toei Kyoto Studio Park",
-   "世界初、乗れるエヴァ「エヴァンゲリオン京都基地」東映太秦映画村にオープン！",
-   "세계 최초 탈 수 있는 에바 '에반게리온 교토 기지' 토에이 우즈마사 영화촌 오픈",
-   "Primera EVA montable del mundo, Base Kioto en Toei Kyoto Studio Park",
-   "Première EVA montable au monde, Base Kyoto à Toei Kyoto Studio Park"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "東映太秦映畫村出現從 LCL 池露出上半身、高 15 米的初號機，新設施可乘坐插入栓與手掌，為全球首個可乘坐 EVA 的設施。",
-   "東映太秦映畫村出現從 LCL 池露出上半身、高 15 米嘅初號機，新設施可乘坐插入栓同手掌，為全球首個可乘坐 EVA 嘅設施。",
-   "东映太秦映画村出现从 LCL 池露出上半身、高 15 米的初号机，新设施可乘坐插入栓与手掌，为全球首个可乘坐 EVA 的设施。",
-   "15m Unit-01 upper body from LCL pool at Toei Kyoto Studio Park; ride entry plug and palm, world-first rideable EVA attraction.",
-   "東映太秦映画村にLCLプールから上半身をのぞかせた高さ15m初号機が登場し、エントリープラグと手の平に乗れる世界初の乗れるエヴァ施設だった。",
-   "토에이 우즈마사 영화촌에 LCL 풀에서 상반신을 내민 높이 15m 초호기가 등장해 엔트리 플러그와 손바닥에 탈 수 있는 세계 최초 탈 수 있는 에바 시설이었다.",
-   "Unidad-01 de 15 m desde piscina LCL en Toei Kyoto; montar cápsula y palma, primera EVA montable del mundo.",
-   "Unité-01 de 15 m depuis piscine LCL à Toei Kyoto ; monter capsule et paume, première EVA montable au monde."
+  "search": "エヴァンゲリオン京都基地 Evangelion Kyoto Base 東映太秦映画村 Toei Kyoto Studio Park LCL 初號機 エントリープラグ EVA_Kyotobase |cat.news",
+  "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4527b76bc94b3075cfb77bea4553896b.webp",
+  "link": "https://www.eva-info.jp/9534",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 6 月 29 日",
+      "2020 年 6 月 29 日",
+      "2020 年 6 月 29 日",
+      "29 Jun 2020",
+      "2020年6月29日",
+      "2020년 6월 29일",
+      "29 jun 2020",
+      "29 juin 2020"
+    ],
+    "t": [
+      "全球首個可乘坐 EVA「福音戰士京都基地」於東映太秦映畫村開幕",
+      "全球首個可乘坐 EVA「福音戰士京都基地」於東映太秦映畫村開幕",
+      "全球首个可乘坐 EVA“福音战士京都基地”于东映太秦映画村开幕",
+      "World-First Rideable EVA: Evangelion Kyoto Base at Toei Kyoto Studio Park",
+      "世界初、乗れるエヴァ「エヴァンゲリオン京都基地」東映太秦映画村にオープン！",
+      "세계 최초 탈 수 있는 에바 '에반게리온 교토 기지' 토에이 우즈마사 영화촌 오픈",
+      "Primera EVA montable del mundo: Base Kioto de Evangelion en Toei Kyoto Studio Park",
+      "Première EVA montable au monde : Base Kyoto d'Evangelion à Toei Kyoto Studio Park"
+    ],
+    "short": [
+      "東映太秦映畫村出現從 LCL 池露出上半身、高 15 米的初號機，可乘坐插入栓與手掌；2020 年 8 月 1 日起先行體驗，10 月 3 日正式開幕。",
+      "東映太秦映畫村出現從 LCL 池露出上半身、高 15 米的初號機，可乘坐插入栓與手掌；2020 年 8 月 1 日起先行體驗，10 月 3 日正式開幕。",
+      "东映太秦映画村出现从 LCL 池露出上半身、高 15 米的初号机，可乘坐插入栓与手掌；2020 年 8 月 1 日起先行体验，10 月 3 日正式开幕。",
+      "A 15m Unit-01 upper body rose from an LCL pool at Toei Kyoto Studio Park, with rideable entry plug and palm; premium preview from 1 August 2020, grand opening 3 October.",
+      "東映太秦映画村にLCLプールから上半身をのぞかせた高さ15mの初号機が登場し、エントリープラグと手の平に乗れた。2020年8月1日より先行体験、10月3日グランドオープン。",
+      "토에이 우즈마사 영화촌에 LCL 풀에서 상반신을 내민 높이 15m 초호기가 등장해 엔트리 플러그와 손바닥에 탈 수 있었다. 2020년 8월 1일부터 선행 체험, 10월 3일 그랜드 오픈.",
+      "Unidad-01 de 15 m desde una piscina LCL en Toei Kyoto Studio Park, con cápsula y palma montables; vista previa desde el 1 de agosto de 2020 y apertura el 3 de octubre.",
+      "Unité-01 de 15 m depuis une piscine LCL à Toei Kyoto Studio Park, capsule et paume montables ; avant-première dès le 1er août 2020, ouverture le 3 octobre."
+    ],
+    "full": [
+      "<h4>概要</h4><p>東映太秦映畫村出現從 LCL 池露出上半身、高 15 米的福音戰士初號機。新設施「福音戰士京都基地」可乘坐初號機的插入栓與手掌，是全球首個可乘坐福音戰士的體驗型、適合拍照的設施。故事設定為京都出現使徒反應，特務機關 NERV 設立第 3 新京都市支部，在太秦建設京都基地並公開招募新駕駛員；參加者經多項適性檢查測量同步率，再接受初號機插入栓搭乘測試。</p><h4>詳情</h4><p>設施重點：插入栓搭乘可俯瞰京都街道；可登上從紅色 LCL 池伸出的初號機手掌拍照；插入栓搭乘者在入場後接受多角度適性檢查，握住控制桿測量同步率；基地內另有多個拍照點，NERV Photo 提供官方劇照販售服務。限定表演「Show Time」約 3 分鐘，描寫初號機被使徒侵蝕停止活動後的意外事態，使用水炮等特殊效果，公演時間當日公布，冬季休演。新繪插畫描寫真嗣等人在京都的修學旅行氣氛，用於商品與特典。聯動商品包括隨機交易 Fortune 襟章 440 日圓（含稅）、亞加力立牌各 1,320 日圓（含稅）。其他預定活動包括《福音戰士與日本刀展》、京都聯動、福音戰士 Quest、聯動食品與飲品。</p><h4>詳情</h4><p>正式開幕前舉行「Premium 先行體驗」：2020 年 10 月 3 日（星期六）正式開幕，8 月 1 日（星期六）起先行體驗，每日限 120 人。舉行日為 8 月 1 日至 16 日每日，以及 8 月 22 日至 9 月 27 日的星期六、日與公眾假期；每日 4 場各 30 人（11:00–11:45、13:00–13:45、14:00–14:45、15:00–15:45，集合時間分別為 10:45、12:45、13:45、14:45）。票價每人 1,000 日圓（含稅），參加者全員獲贈非賣品 Fortune 襟章閃亮特大版（75mm，隨機 1 款）與附本人照片的搭乘紀念相卡。售票經 Lawson Ticket（L code 59405，只接受信用卡）：前期（8 月 1–16 日）預先抽選 7 月 4 日 12:00 至 7 月 20 日 23:59、結果與出票 7 月 22 日 15:00 起、一般發售 7 月 25 日 10:00 起；中期（8 月 22、23、29、30 日及 9 月 5、6、12、13 日）抽選 7 月 26 日 12:00 至 8 月 4 日 23:59、結果 8 月 6 日 15:00 起、一般發售 8 月 8 日 10:00 起；後期（9 月 19–22、26、27 日）抽選 8 月 9 日 12:00 至 8 月 18 日 23:59、結果與換票 8 月 20 日 15:00 起、一般發售 8 月 22 日 10:00 起。先行體驗期間，聯動食品、商品與福音戰士 Quest 開放予所有入村者購買或參加。</p><h4>詳情</h4><p>東映太秦映畫村於 1975 年誕生，是日本首個可參觀時代劇拍攝並體驗時代劇世界的樂園，累計訪客逾 6,000 萬。地址：〒616-8586 京都市右京區太秦東蜂岡町 10 番地；查詢電話 0570-064349；營業時間 10:00–17:00（7 月 2、9、16、30 日休園，8 月 1 日後見官網）；入村料含稅成人 2,400 日圓、初高中生 1,400 日圓、兒童（3 歲以上）1,200 日圓。交通：JR 嵯峨野線太秦站步行 5 分鐘、嵐電太秦廣隆寺站步行 5 分鐘、京都市營地下鐵太秦天神川站步行 12 分鐘；駕車由名神高速京都南交流道約 11km、京都東交流道約 17km。</p><h4>相關資訊</h4><p>官方網站：<a href=\"https://www.toei-eigamura.com/eva/\">toei-eigamura.com/eva</a>；官方 Twitter：@EVA_Kyotobase。</p>",
+      "<h4>概要</h4><p>東映太秦映畫村出現從 LCL 池露出上半身、高 15 米的福音戰士初號機。新設施「福音戰士京都基地」可乘坐初號機的插入栓與手掌，是全球首個可乘坐福音戰士的體驗型、適合拍照的設施。故事設定為京都出現使徒反應，特務機關 NERV 設立第 3 新京都市支部，在太秦建設京都基地並公開招募新駕駛員；參加者經多項適性檢查測量同步率，再接受初號機插入栓搭乘測試。</p><h4>詳情</h4><p>設施重點：插入栓搭乘可俯瞰京都街道；可登上從紅色 LCL 池伸出的初號機手掌拍照；插入栓搭乘者在入場後接受多角度適性檢查，握住控制桿測量同步率；基地內另有多個拍照點，NERV Photo 提供官方劇照販售服務。限定表演「Show Time」約 3 分鐘，描寫初號機被使徒侵蝕停止活動後的意外事態，使用水炮等特殊效果，公演時間當日公布，冬季休演。新繪插畫描寫真嗣等人在京都的修學旅行氣氛，用於商品與特典。聯動商品包括隨機交易 Fortune 襟章 440 日圓（含稅）、亞加力立牌各 1,320 日圓（含稅）。其他預定活動包括《福音戰士與日本刀展》、京都聯動、福音戰士 Quest、聯動食品與飲品。</p><h4>詳情</h4><p>正式開幕前舉行「Premium 先行體驗」：2020 年 10 月 3 日（星期六）正式開幕，8 月 1 日（星期六）起先行體驗，每日限 120 人。舉行日為 8 月 1 日至 16 日每日，以及 8 月 22 日至 9 月 27 日的星期六、日與公眾假期；每日 4 場各 30 人（11:00–11:45、13:00–13:45、14:00–14:45、15:00–15:45，集合時間分別為 10:45、12:45、13:45、14:45）。票價每人 1,000 日圓（含稅），參加者全員獲贈非賣品 Fortune 襟章閃亮特大版（75mm，隨機 1 款）與附本人照片的搭乘紀念相卡。售票經 Lawson Ticket（L code 59405，只接受信用卡）：前期（8 月 1–16 日）預先抽選 7 月 4 日 12:00 至 7 月 20 日 23:59、結果與出票 7 月 22 日 15:00 起、一般發售 7 月 25 日 10:00 起；中期（8 月 22、23、29、30 日及 9 月 5、6、12、13 日）抽選 7 月 26 日 12:00 至 8 月 4 日 23:59、結果 8 月 6 日 15:00 起、一般發售 8 月 8 日 10:00 起；後期（9 月 19–22、26、27 日）抽選 8 月 9 日 12:00 至 8 月 18 日 23:59、結果與換票 8 月 20 日 15:00 起、一般發售 8 月 22 日 10:00 起。先行體驗期間，聯動食品、商品與福音戰士 Quest 開放予所有入村者購買或參加。</p><h4>詳情</h4><p>東映太秦映畫村於 1975 年誕生，是日本首個可參觀時代劇拍攝並體驗時代劇世界的樂園，累計訪客逾 6,000 萬。地址：〒616-8586 京都市右京區太秦東蜂岡町 10 番地；查詢電話 0570-064349；營業時間 10:00–17:00（7 月 2、9、16、30 日休園，8 月 1 日後見官網）；入村料含稅成人 2,400 日圓、初高中生 1,400 日圓、兒童（3 歲以上）1,200 日圓。交通：JR 嵯峨野線太秦站步行 5 分鐘、嵐電太秦廣隆寺站步行 5 分鐘、京都市營地下鐵太秦天神川站步行 12 分鐘；駕車由名神高速京都南交流道約 11km、京都東交流道約 17km。</p><h4>相關資訊</h4><p>官方網站：<a href=\"https://www.toei-eigamura.com/eva/\">toei-eigamura.com/eva</a>；官方 Twitter：@EVA_Kyotobase。</p>",
+      "<h4>概要</h4><p>东映太秦映画村出现从 LCL 池露出上半身、高 15 米的福音战士初号机。新设施“福音战士京都基地”可乘坐初号机的插入栓与手掌，是全球首个可乘坐福音战士的体验型、适合拍照的设施。故事设定为京都出现使徒反应，特务机关 NERV 设立第 3 新京都市支部，在太秦建设京都基地并公开招募新驾驶员；参加者经多项适性检查测量同步率，再接受初号机插入栓搭乘测试。</p><h4>详情</h4><p>设施重点：插入栓搭乘可俯瞰京都街道；可登上从红色 LCL 池伸出的初号机手掌拍照；插入栓搭乘者在入场后接受多角度适性检查，握住控制杆测量同步率；基地内另有多个拍照点，NERV Photo 提供官方剧照贩售服务。限定表演“Show Time”约 3 分钟，描写初号机被使徒侵蚀停止活动后的意外事态，使用水炮等特殊效果，公演时间当日公布，冬季休演。新绘插画描写真嗣等人在京都的修学旅行气氛，用于商品与特典。联动商品包括随机交易 Fortune 襟章 440 日圆（含税）、亚加力立牌各 1,320 日圆（含税）。其他预定活动包括《福音战士与日本刀展》、京都联动、福音战士 Quest、联动食品与饮品。</p><h4>详情</h4><p>正式开幕前举行“Premium 先行体验”：2020 年 10 月 3 日（星期六）正式开幕，8 月 1 日（星期六）起先行体验，每日限 120 人。举行日为 8 月 1 日至 16 日每日，以及 8 月 22 日至 9 月 27 日的星期六、日与公众假期；每日 4 场各 30 人（11:00–11:45、13:00–13:45、14:00–14:45、15:00–15:45，集合时间分别为 10:45、12:45、13:45、14:45）。票价每人 1,000 日圆（含税），参加者全员获赠非卖品 Fortune 襟章闪亮特大版（75mm，随机 1 款）与附本人照片的搭乘纪念相卡。售票经 Lawson Ticket（L code 59405，只接受信用卡）：前期（8 月 1–16 日）预先抽选 7 月 4 日 12:00 至 7 月 20 日 23:59、结果与出票 7 月 22 日 15:00 起、一般发售 7 月 25 日 10:00 起；中期（8 月 22、23、29、30 日及 9 月 5、6、12、13 日）抽选 7 月 26 日 12:00 至 8 月 4 日 23:59、结果 8 月 6 日 15:00 起、一般发售 8 月 8 日 10:00 起；后期（9 月 19–22、26、27 日）抽选 8 月 9 日 12:00 至 8 月 18 日 23:59、结果与换票 8 月 20 日 15:00 起、一般发售 8 月 22 日 10:00 起。先行体验期间，联动食品、商品与福音战士 Quest 开放予所有入村者购买或参加。</p><h4>详情</h4><p>东映太秦映画村于 1975 年诞生，是日本首个可参观时代剧拍摄并体验时代剧世界的乐园，累计访客逾 6,000 万。地址：〒616-8586 京都市右京区太秦东蜂冈町 10 番地；查询电话 0570-064349；营业时间 10:00–17:00（7 月 2、9、16、30 日休园，8 月 1 日后见官网）；入村料含税成人 2,400 日圆、初高中生 1,400 日圆、儿童（3 岁以上）1,200 日圆。交通：JR 嵯峨野线太秦站步行 5 分钟、岚电太秦广隆寺站步行 5 分钟、京都市营地下铁太秦天神川站步行 12 分钟；驾车由名神高速京都南交流道约 11km、京都东交流道约 17km。</p><h4>相关信息</h4><p>官方网站：<a href=\"https://www.toei-eigamura.com/eva/\">toei-eigamura.com/eva</a>；官方 Twitter：@EVA_Kyotobase。</p>",
+      "<h4>Overview</h4><p>At Toei Kyoto Studio Park, the upper body of a 15-metre Evangelion Unit-01 rose from an LCL pool. The new Evangelion Kyoto Base let visitors ride Unit-01's entry plug and palm, the world's first rideable Evangelion attraction, designed as an experiential photo spot. In its story, an Angel reaction appeared in Kyoto, NERV founded its 3rd New Kyoto City branch and built the Kyoto Base at Uzumasa, publicly recruiting new pilots; participants took aptitude tests measuring synchronisation rate, then an entry-plug boarding test.</p><h4>Details</h4><p>Highlights: the entry plug overlooked Kyoto; visitors could stand on Unit-01's palm rising from the red LCL pool for photos; plug riders were tested from several angles and gripped control levers to measure synchronisation; many photo spots stood around the base and NERV Photo sold official stills. The limited Show Time performance lasted about three minutes, depicting an unexpected event after an Angel eroded Unit-01 into shutdown, with water cannons and special effects; times were announced on the day and it rested in winter. New illustrations showed Shinji and others in a Kyoto school-trip mood for goods and bonuses. Collaboration goods included random trading Fortune can badges ¥440 tax included and acrylic figure stands ¥1,320 each tax included. Other planned events were the Evangelion and Japanese Swords exhibition, a Kyoto collaboration, Evangelion Quest, and collaboration food and drink.</p><h4>Details</h4><p>A Premium Preview preceded the grand opening on Saturday 3 October 2020, from Saturday 1 August, limited to 120 people a day. Dates were daily 1–16 August and Saturdays, Sundays and holidays from 22 August to 27 September; four sessions of 30 daily (11:00–11:45, 13:00–13:45, 14:00–14:45, 15:00–15:45, meeting 10:45, 12:45, 13:45, 14:45). Tickets were ¥1,000 tax included per person, with a not-for-sale Fortune badge glitter extra-large version (75mm, one random design) and a boarding commemorative photo card with the participant's photo for everyone. Sales were via Lawson Ticket (L code 59405, credit card only): early period (1–16 August) pre-request lottery 12:00 on 4 July to 23:59 on 20 July, results/ticketing from 15:00 on 22 July, general sale from 10:00 on 25 July; middle period (22, 23, 29, 30 August and 5, 6, 12, 13 September) lottery 12:00 on 26 July to 23:59 on 4 August, results from 15:00 on 6 August, general sale from 10:00 on 8 August; late period (19–22, 26, 27 September) lottery 12:00 on 9 August to 23:59 on 18 August, results/exchange from 15:00 on 20 August, general sale from 10:00 on 22 August. During the preview, collaboration food, goods and Evangelion Quest were open to all park visitors.</p><h4>Details</h4><p>Toei Kyoto Studio Park opened in 1975 as Japan's first theme park where visitors could watch period-drama filming and experience that world through open sets, events and attractions, with over 60 million visitors. Address: 10 Uzumasa Higashihachiokacho, Ukyo-ku, Kyoto 616-8586; enquiries 0570-064349; hours 10:00–17:00 (closed 2, 9, 16 and 30 July, see website from 1 August); admission tax included adults ¥2,400, junior/senior high students ¥1,400, children aged 3+ ¥1,200. Access: five minutes' walk from JR Sagano Line Uzumasa Station and Randen Uzumasa-Koryuji Station, twelve minutes from Kyoto Subway Uzumasa Tenjingawa Station; by car about 11km from Meishin Expressway Kyoto-Minami Interchange and 17km from Kyoto-Higashi Interchange.</p><h4>Related</h4><p>Official site: <a href=\"https://www.toei-eigamura.com/eva/\">toei-eigamura.com/eva</a>; official Twitter @EVA_Kyotobase.</p>",
+      "<h4>概要</h4><p>東映太秦映画村に、LCLプールから上半身をのぞかせた高さ15mのエヴァンゲリオン初号機が登場した。新アトラクション「エヴァンゲリオン京都基地」は初号機のエントリープラグと手の平に乗れる、世界初の乗れるエヴァンゲリオンの体感型・フォトジェニックな施設だった。京都に使徒反応が現れ、NERVが第3新京都市支部を設立して太秦に京都基地を建設し、新規パイロットを公募、適性検査でシンクロ率を測定してエントリープラグ搭乗テストを受けるストーリーだった。</p><h4>詳細</h4><p>エントリープラグからは京の街を見下ろせ、赤いLCLプールから突き出された手の平に乗って撮影でき、搭乗者は入場後に様々な角度から適性検査を受け、コントロールレバーを握ってシンクロ率を測定した。基地内には多数のフォトスポットがあり、NERVフォトではオフィシャルスチール販売も行われた。限定イベント「ショータイム」は約3分で、初号機が使徒に侵食され活動停止した後の意外な事態をウォーターキャノン等の特殊効果で描き、公演時間は当日発表、冬季は休演。描き下ろしイラストはシンジたちの京都修学旅行気分を描き、グッズやノベルティに使われた。コラボグッズはトレーディングふぉーちゅん☆缶バッジ（ランダム）440円（税込）、アクリルフィギュアスタンド各1,320円（税込）。その他、ヱヴァンゲリヲンと日本刀展、京都コラボ、エヴァンゲリオンクエスト、コラボフード＆ドリンクが予定された。</p><h4>詳細</h4><p>2020年10月3日（土）のグランドオープンに先立ち、8月1日（土）から1日限定120名のプレミアム先行体験を実施した。日程は8月1日～16日の毎日と8月22日～9月27日の土日祝、毎日4回各30名（11:00～11:45、13:00～13:45、14:00～14:45、15:00～15:45、集合10:45／12:45／13:45／14:45）。料金は1人1,000円（税込）で、全員に非売品ふぉーちゅん☆缶バッジキラキラドでかver.（75mm、ランダム1点）と搭乗記念フォトカード（本人の写真入り）がプレゼントされた。受付はローソンチケット（Lコード59405、クレジットカードのみ）：前期（8月1～16日）プレリクエスト7月4日12:00～7月20日23:59、当選発表・発券7月22日15:00～、一般発売7月25日10:00～；中期（8月22・23・29・30日、9月5・6・12・13日）7月26日12:00～8月4日23:59、発表8月6日15:00～、一般発売8月8日10:00～；後期（9月19～22・26・27日）8月9日12:00～8月18日23:59、発表・引換8月20日15:00～、一般発売8月22日10:00～。先行体験期間中、コラボフード・グッズとエヴァンゲリオンクエストは入村者全員が購入・参加できた。</p><h4>詳細</h4><p>東映太秦映画村は1975年に誕生した、時代劇撮影を見学しオープンセットやイベント、アトラクションで時代劇の世界を体験できる日本初のテーマパークで、来場者は6,000万人を超えた。所在地は〒616-8586 京都市右京区太秦東蜂岡町10番地、問い合わせ0570-064349、営業時間10:00～17:00（7月2・9・16・30日定休、8月1日以降はHP確認）、入村料（税込）は大人2,400円、中高生1,400円、子供（3歳以上）1,200円。アクセスはJR嵯峨野線太秦駅徒歩5分、嵐電太秦広隆寺駅徒歩5分、京都市営地下鉄太秦天神川駅徒歩12分、車では名神高速京都南ICから約11km、京都東ICから約17kmだった。</p><h4>関連情報</h4><p>公式サイト：<a href=\"https://www.toei-eigamura.com/eva/\">toei-eigamura.com/eva</a>、公式Twitter @EVA_Kyotobase。</p>",
+      "<h4>개요</h4><p>토에이 우즈마사 영화촌에 LCL 풀에서 상반신을 내민 높이 15m 에반게리온 초호기가 등장했다. 새 시설 '에반게리온 교토 기지'는 초호기의 엔트리 플러그와 손바닥에 탈 수 있는 세계 최초의 탈 수 있는 에반게리온 체험형·포토제닉 시설이었다. 교토에 사도 반응이 나타나 NERV가 제3신교토시 지부를 설립해 우즈마사에 교토 기지를 건설하고 신규 파일럿을 공모하며, 적성 검사로 싱크로율을 측정하고 엔트리 플러그 탑승 테스트를 받는 이야기였다.</p><h4>상세</h4><p>엔트리 플러그에서는 교토 거리를 내려다볼 수 있었고, 붉은 LCL 풀에서 솟은 손바닥에 올라 촬영할 수 있었으며, 탑승자는 입장 후 여러 각도에서 적성 검사를 받고 컨트롤 레버를 잡아 싱크로율을 측정했다. 기지 안에는 포토 스폿이 많았고 NERV 포토에서는 오피셜 스틸 판매도 했다. 한정 공연 '쇼타임'은 약 3분으로, 초호기가 사도에게 침식돼 활동 정지한 뒤의예기치 못한 사태를 워터 캐넌 등 특수 효과로 그렸고, 공연 시간은 당일 발표, 겨울에는 쉬었다. 신규 일러스트는 신지 일행의 교토 수학여행 분위기를 그려 상품과 특전에 쓰였다. 콜라보 상품은 랜덤 트레이딩 포춘 캔배지 440엔(세금 포함), 아크릴 피규어 스탠드 각 1,320엔(세금 포함). 그 밖에 에반게리온과 일본도전, 교토 콜라보, 에반게리온 퀘스트, 콜라보 푸드·드링크가 예정됐다.</p><h4>상세</h4><p>2020년 10월 3일(토) 그랜드 오픈에 앞서 8월 1일(토)부터 하루 120명 한정 프리미엄 선행 체험을 실시했다. 일정은 8월 1~16일 매일과 8월 22일~9월 27일 토·일·공휴일, 매일 4회 각 30명(11:00~11:45, 13:00~13:45, 14:00~14:45, 15:00~15:45, 집합 10:45/12:45/13:45/14:45). 요금은 1인 1,000엔(세금 포함)으로 전원에게 비매품 포춘 캔배지 반짝 특대 버전(75mm, 랜덤 1종)과 본인 사진이 들어간 탑승 기념 포토 카드가 증정됐다. 접수는 로손 티켓(L코드 59405, 신용카드만): 전기(8월 1~16일) 사전 신청 7월 4일 12:00~7월 20일 23:59, 발표·발권 7월 22일 15:00부터, 일반 판매 7월 25일 10:00부터; 중기(8월 22·23·29·30일, 9월 5·6·12·13일) 7월 26일 12:00~8월 4일 23:59, 발표 8월 6일 15:00부터, 일반 판매 8월 8일 10:00부터; 후기(9월 19~22·26·27일) 8월 9일 12:00~8월 18일 23:59, 발표·교환 8월 20일 15:00부터, 일반 판매 8월 22일 10:00부터. 선행 체험 기간 중 콜라보 푸드·상품과 에반게리온 퀘스트는 모든 입장객이 구매·참가할 수 있었다.</p><h4>상세</h4><p>토에이 우즈마사 영화촌은 1975년 탄생한, 시대극 촬영을 견학하고 오픈 세트·이벤트·어트랙션으로 시대극 세계를 체험할 수 있는 일본 최초 테마파크로 방문객이 6,000만 명을 넘었다. 주소는 〒616-8586 교토시 우쿄구 우즈마사 히가시하치오카초 10, 문의 0570-064349, 영업 시간 10:00~17:00(7월 2·9·16·30일 휴원, 8월 1일 이후 홈페이지 확인), 입촌료(세금 포함)는 성인 2,400엔, 중고생 1,400엔, 어린이(3세 이상) 1,200엔. 교통은 JR 사가노선 우즈마사역 도보 5분, 란덴 우즈마사코류지역 도보 5분, 교토시영 지하철 우즈마사텐진가와역 도보 12분, 자동차로는 메이신 고속도로 교토미나미 IC에서 약 11km, 교토히가시 IC에서 약 17km였다.</p><h4>관련 정보</h4><p>공식 사이트: <a href=\"https://www.toei-eigamura.com/eva/\">toei-eigamura.com/eva</a>, 공식 Twitter @EVA_Kyotobase.</p>",
+      "<h4>Resumen</h4><p>En Toei Kyoto Studio Park, el torso de una Unidad-01 de 15 metros surgía de una piscina LCL. La nueva Base Kioto de Evangelion permitía montar la cápsula de entrada y la palma de la Unidad-01, primera atracción Evangelion montable del mundo, pensada como experiencia fotogénica. En su historia, una reacción de Ángel aparecía en Kioto, NERV fundaba su sucursal de la Tercera Nueva Ciudad de Kioto y construía la Base Kioto en Uzumasa, reclutando pilotos; los participantes hacían pruebas de aptitud de sincronización y luego de embarque en la cápsula.</p><h4>Detalles</h4><p>La cápsula dominaba Kioto; se podía subir a la palma que surgía de la piscina LCL roja para fotos; los ocupantes eran evaluados desde varios ángulos y agarraban palancas para medir la sincronización; había muchos puntos fotográficos y NERV Photo vendía fotos oficiales. El espectáculo limitado Show Time duraba unos tres minutos, sobre un suceso inesperado tras erosionar un Ángel a la Unidad-01 hasta detenerla, con cañones de agua y efectos; horarios anunciados el mismo día y pausa invernal. Ilustraciones nuevas mostraban a Shinji y otros en ambiente de viaje escolar por Kioto para productos y bonus. Productos: chapas Fortune aleatorias 440 yenes con impuestos y soportes acrílicos 1.320 yenes cada uno con impuestos. Otros eventos previstos: exposición Evangelion y espadas japonesas, colaboración de Kioto, Evangelion Quest y comida y bebida de colaboración.</p><h4>Detalles</h4><p>Una vista previa premium precedió la apertura del sábado 3 de octubre de 2020, desde el sábado 1 de agosto, limitada a 120 personas al día. Fechas: diario del 1 al 16 de agosto y sábados, domingos y festivos del 22 de agosto al 27 de septiembre; cuatro sesiones de 30 al día (11:00–11:45, 13:00–13:45, 14:00–14:45, 15:00–15:45, encuentro 10:45, 12:45, 13:45, 14:45). Entradas a 1.000 yenes con impuestos por persona, con chapa Fortune brillante extragrande no a la venta (75 mm, diseño al azar) y tarjeta fotográfica conmemorativa con foto del participante para todos. Venta por Lawson Ticket (código L 59405, solo tarjeta): periodo inicial (1–16 agosto) sorteo de 12:00 del 4 de julio a 23:59 del 20 de julio, resultados desde 15:00 del 22 de julio, venta general desde 10:00 del 25 de julio; periodo medio (22, 23, 29, 30 agosto y 5, 6, 12, 13 septiembre) sorteo de 12:00 del 26 de julio a 23:59 del 4 de agosto, resultados desde 15:00 del 6 de agosto, venta general desde 10:00 del 8 de agosto; periodo final (19–22, 26, 27 septiembre) sorteo de 12:00 del 9 de agosto a 23:59 del 18 de agosto, resultados/canje desde 15:00 del 20 de agosto, venta general desde 10:00 del 22 de agosto. Durante la previa, comida, productos y Evangelion Quest estaban abiertos a todos los visitantes.</p><h4>Detalles</h4><p>Toei Kyoto Studio Park abrió en 1975 como primer parque temático de Japón donde ver rodajes de época y experimentar ese mundo con decorados, eventos y atracciones, con más de 60 millones de visitantes. Dirección: 10 Uzumasa Higashihachiokacho, Ukyo-ku, Kioto 616-8586; consultas 0570-064349; horario 10:00–17:00 (cerrado 2, 9, 16 y 30 de julio, ver web desde el 1 de agosto); entrada con impuestos adultos 2.400 yenes, estudiantes de secundaria 1.400, niños desde 3 años 1.200. Acceso: cinco minutos a pie desde JR Uzumasa y Randen Uzumasa-Koryuji, doce desde el metro Uzumasa Tenjingawa; en coche unos 11 km desde Kyoto-Minami y 17 km desde Kyoto-Higashi de la autopista Meishin.</p><h4>Relacionado</h4><p>Sitio oficial: <a href=\"https://www.toei-eigamura.com/eva/\">toei-eigamura.com/eva</a>; Twitter oficial @EVA_Kyotobase.</p>",
+      "<h4>Aperçu</h4><p>À Toei Kyoto Studio Park, le buste d'une Unité-01 de 15 mètres émergeait d'une piscine LCL. La nouvelle Base Kyoto d'Evangelion permettait de monter dans la capsule d'entrée et sur la paume de l'Unité-01, première attraction Evangelion montable au monde, conçue comme expérience photogénique. Dans son histoire, une réaction d'Ange apparaissait à Kyoto, la NERV fondait sa branche de la 3e Nouvelle Ville de Kyoto et construisait la Base Kyoto à Uzumasa, recrutant des pilotes ; les participants passaient des tests d'aptitude de synchronisation puis d'embarquement dans la capsule.</p><h4>Détails</h4><p>La capsule dominait Kyoto ; on pouvait monter sur la paume surgissant de la piscine LCL rouge pour des photos ; les occupants étaient testés sous plusieurs angles et saisissaient les leviers pour mesurer la synchronisation ; de nombreux points photo entouraient la base et NERV Photo vendait des photos officielles. Le spectacle limité Show Time durait environ trois minutes, sur un événement inattendu après l'érosion de l'Unité-01 par un Ange jusqu'à l'arrêt, avec canons à eau et effets spéciaux ; horaires annoncés le jour même et pause hivernale. Des illustrations inédites montraient Shinji et les autres en ambiance de voyage scolaire à Kyoto pour produits et bonus. Produits : badges Fortune aléatoires 440 yens taxes incluses et supports acryliques 1 320 yens pièce taxes incluses. Autres événements prévus : exposition Evangelion et sabres japonais, collaboration de Kyoto, Evangelion Quest, nourriture et boissons de collaboration.</p><h4>Détails</h4><p>Un avant-première premium a précédé l'ouverture du samedi 3 octobre 2020, dès le samedi 1er août, limitée à 120 personnes par jour. Dates : tous les jours du 1er au 16 août et samedis, dimanches et jours fériés du 22 août au 27 septembre ; quatre sessions de 30 par jour (11h00–11h45, 13h00–13h45, 14h00–14h45, 15h00–15h45, rendez-vous 10h45, 12h45, 13h45, 14h45). Billets à 1 000 yens taxes incluses par personne, avec badge Fortune brillant très grand format hors commerce (75 mm, modèle aléatoire) et carte photo souvenir avec photo du participant pour tous. Vente via Lawson Ticket (code L 59405, carte bancaire uniquement) : période initiale (1er–16 août) tirage de 12h00 le 4 juillet à 23h59 le 20 juillet, résultats dès 15h00 le 22 juillet, vente générale dès 10h00 le 25 juillet ; période médiane (22, 23, 29, 30 août et 5, 6, 12, 13 septembre) tirage de 12h00 le 26 juillet à 23h59 le 4 août, résultats dès 15h00 le 6 août, vente générale dès 10h00 le 8 août ; période finale (19–22, 26, 27 septembre) tirage de 12h00 le 9 août à 23h59 le 18 août, résultats/échange dès 15h00 le 20 août, vente générale dès 10h00 le 22 août. Pendant l'avant-première, nourriture, produits et Evangelion Quest étaient ouverts à tous les visiteurs.</p><h4>Détails</h4><p>Toei Kyoto Studio Park a ouvert en 1975 comme premier parc à thème du Japon où assister à des tournages d'époque et vivre ce monde par décors, événements et attractions, avec plus de 60 millions de visiteurs. Adresse : 10 Uzumasa Higashihachiokacho, Ukyo-ku, Kyoto 616-8586 ; renseignements 0570-064349 ; horaires 10h00–17h00 (fermé les 2, 9, 16 et 30 juillet, voir site dès le 1er août) ; entrée taxes incluses adultes 2 400 yens, collégiens/lycéens 1 400, enfants dès 3 ans 1 200. Accès : cinq minutes à pied des gares JR Uzumasa et Randen Uzumasa-Koryuji, douze minutes du métro Uzumasa Tenjingawa ; en voiture environ 11 km de l'échangeur Kyoto-Minami et 17 km de Kyoto-Higashi sur l'autoroute Meishin.</p><h4>Liens</h4><p>Site officiel : <a href=\"https://www.toei-eigamura.com/eva/\">toei-eigamura.com/eva</a> ; Twitter officiel @EVA_Kyotobase.</p>"
+    ],
+    "d": [
+      "東映太秦映畫村出現從 LCL 池露出上半身、高 15 米的初號機，可乘坐插入栓與手掌；2020 年 8 月 1 日起先行體驗，10 月 3 日正式開幕。",
+      "東映太秦映畫村出現從 LCL 池露出上半身、高 15 米的初號機，可乘坐插入栓與手掌；2020 年 8 月 1 日起先行體驗，10 月 3 日正式開幕。",
+      "东映太秦映画村出现从 LCL 池露出上半身、高 15 米的初号机，可乘坐插入栓与手掌；2020 年 8 月 1 日起先行体验，10 月 3 日正式开幕。",
+      "A 15m Unit-01 upper body rose from an LCL pool at Toei Kyoto Studio Park, with rideable entry plug and palm; premium preview from 1 August 2020, grand opening 3 October.",
+      "東映太秦映画村にLCLプールから上半身をのぞかせた高さ15mの初号機が登場し、エントリープラグと手の平に乗れた。2020年8月1日より先行体験、10月3日グランドオープン。",
+      "토에이 우즈마사 영화촌에 LCL 풀에서 상반신을 내민 높이 15m 초호기가 등장해 엔트리 플러그와 손바닥에 탈 수 있었다. 2020년 8월 1일부터 선행 체험, 10월 3일 그랜드 오픈.",
+      "Unidad-01 de 15 m desde una piscina LCL en Toei Kyoto Studio Park, con cápsula y palma montables; vista previa desde el 1 de agosto de 2020 y apertura el 3 de octubre.",
+      "Unité-01 de 15 m depuis une piscine LCL à Toei Kyoto Studio Park, capsule et paume montables ; avant-première dès le 1er août 2020, ouverture le 3 octobre."
+    ],
+    "p1": [
+      "先行體驗：2020-08-01 起；正式開幕：2020-10-03",
+      "先行體驗：2020-08-01 起；正式開幕：2020-10-03",
+      "先行体验：2020-08-01 起；正式开幕：2020-10-03",
+      "Preview from 1 Aug 2020; grand opening 3 Oct 2020",
+      "先行体験：2020-08-01より、グランドオープン：2020-10-03",
+      "선행 체험: 2020-08-01부터, 그랜드 오픈: 2020-10-03",
+      "Previa desde 1 ago 2020; apertura 3 oct 2020",
+      "Avant-première dès le 1er août 2020 ; ouverture 3 oct. 2020"
+    ],
+    "p2": [
+      "入村料：成人 2,400 日圓（含稅）",
+      "入村料：成人 2,400 日圓（含稅）",
+      "入村料：成人 2,400 日圆（含税）",
+      "Park admission: adults ¥2,400 tax included",
+      "入村料：大人2,400円（税込）",
+      "입촌료: 성인 2,400엔(세금 포함)",
+      "Entrada al parque: adultos 2.400 yenes con impuestos",
+      "Entrée du parc : adultes 2 400 yens taxes incluses"
+    ],
+    "gal1": [
+      "福音戰士京都基地標誌，2020 年 10 月 3 日正式開幕",
+      "福音戰士京都基地標誌，2020 年 10 月 3 日正式開幕",
+      "福音战士京都基地标志，2020 年 10 月 3 日正式开幕",
+      "Evangelion Kyoto Base logo, grand opening 3 October 2020",
+      "エヴァンゲリオン京都基地ロゴ、2020年10月3日グランドオープン",
+      "에반게리온 교토 기지 로고, 2020년 10월 3일 그랜드 오픈",
+      "Logotipo de la Base Kioto, apertura 3 de octubre de 2020",
+      "Logo de la Base Kyoto, ouverture 3 octobre 2020"
+    ],
+    "gal2": [
+      "NERV 第 3 新京都市支部標誌",
+      "NERV 第 3 新京都市支部標誌",
+      "NERV 第 3 新京都市支部标志",
+      "NERV 3rd New Kyoto City branch logo",
+      "NERV第3新京都市支部ロゴ",
+      "NERV 제3신교토시 지부 로고",
+      "Logotipo de la sucursal NERV de la Tercera Nueva Ciudad de Kioto",
+      "Logo de la branche NERV de la 3e Nouvelle Ville de Kyoto"
+    ],
+    "gal3": [
+      "初號機上半身從 LCL 池露出正面",
+      "初號機上半身從 LCL 池露出正面",
+      "初号机上半身从 LCL 池露出正面",
+      "Unit-01 upper body rising from the LCL pool, front view",
+      "LCLプールから上半身をのぞかせる初号機正面",
+      "LCL 풀에서 상반신을 내민 초호기 정면",
+      "Torso de la Unidad-01 desde la piscina LCL, vista frontal",
+      "Buste de l'Unité-01 depuis la piscine LCL, vue de face"
+    ],
+    "gal4": [
+      "初號機與插入栓、LCL 池全景",
+      "初號機與插入栓、LCL 池全景",
+      "初号机与插入栓、LCL 池全景",
+      "Unit-01 with entry plug and LCL pool, wide view",
+      "初号機とエントリープラグ、LCLプール全景",
+      "초호기와 엔트리 플러그, LCL 풀 전경",
+      "Unidad-01 con cápsula y piscina LCL, vista amplia",
+      "Unité-01 avec capsule et piscine LCL, vue large"
+    ],
+    "gal5": [
+      "初號機頭部與手掌特寫",
+      "初號機頭部與手掌特寫",
+      "初号机头部与手掌特写",
+      "Unit-01 head and palm close-up",
+      "初号機頭部と手の平のアップ",
+      "초호기 머리와 손바닥 클로즈업",
+      "Primer plano de cabeza y palma de la Unidad-01",
+      "Gros plan de la tête et de la paume de l'Unité-01"
+    ],
+    "gal6": [
+      "新繪插畫：五位駕駛員京都服裝（樣本圖）",
+      "新繪插畫：五位駕駛員京都服裝（樣本圖）",
+      "新绘插画：五位驾驶员京都服装（样本图）",
+      "New illustration of five pilots in Kyoto outfits (sample image)",
+      "描き下ろしイラスト：パイロット5人の京都衣装（サンプル画像）",
+      "신규 일러스트: 파일럿 5명의 교토 의상(샘플 이미지)",
+      "Ilustración nueva de cinco pilotos con trajes de Kioto (muestra)",
+      "Illustration inédite des cinq pilotes en tenues de Kyoto (échantillon)"
+    ],
+    "gal7": [
+      "交易 Fortune 襟章設計（樣本圖）",
+      "交易 Fortune 襟章設計（樣本圖）",
+      "交易 Fortune 襟章设计（样本图）",
+      "Trading Fortune can badge designs (sample image)",
+      "トレーディングふぉーちゅん☆缶バッジのデザイン（サンプル画像）",
+      "트레이딩 포춘 캔배지 디자인(샘플 이미지)",
+      "Diseños de chapas Fortune (muestra)",
+      "Modèles de badges Fortune (échantillon)"
+    ],
+    "gal8": [
+      "亞加力立牌設計（樣本圖）",
+      "亞加力立牌設計（樣本圖）",
+      "亚加力立牌设计（样本图）",
+      "Acrylic figure stand designs (sample image)",
+      "アクリルフィギュアスタンドのデザイン（サンプル画像）",
+      "아크릴 피규어 스탠드 디자인(샘플 이미지)",
+      "Diseños de soportes acrílicos (muestra)",
+      "Modèles de supports acryliques (échantillon)"
+    ],
+    "gal9": [
+      "先行體驗特典閃亮特大襟章 3 款",
+      "先行體驗特典閃亮特大襟章 3 款",
+      "先行体验特典闪亮特大襟章 3 款",
+      "Preview bonus glitter extra-large badges, three designs",
+      "先行体験特典キラキラドでか缶バッジ3種",
+      "선행 체험 특전 반짝 특대 캔배지 3종",
+      "Chapas brillantes extragrandes del bonus, tres diseños",
+      "Badges brillants très grand format du bonus, trois modèles"
+    ]
+  },
+  "related": [
+    "collab:v2",
+    "news:eva-9936",
+    "news:eva-10495"
   ],
-  "full": [
-   "<h4>概要</h4><p>東映太秦映畫村出現從 LCL 池露出上半身、高 15 米的初號機，新設施可乘坐插入栓與手掌，為全球首個可乘坐 EVA 的設施。</p><h4>詳情</h4><p>故事設定京都出現使徒反應，NERV 設立第 3 新京都市支部與京都基地，公開招募新駕駛員，經適性檢查測同步率並接受初號機插入栓搭乘測試。</p>",
-   "<h4>概要</h4><p>東映太秦映畫村出現從 LCL 池露出上半身、高 15 米嘅初號機，新設施可乘坐插入栓同手掌，為全球首個可乘坐 EVA 嘅設施。</p><h4>詳情</h4><p>故事設定京都出現使徒反應，NERV 設立第 3 新京都市支部同京都基地，公開招募新駕駛員，經適性檢查測同步率並接受初號機插入栓搭乘測試。</p>",
-   "<h4>概要</h4><p>东映太秦映画村出现从 LCL 池露出上半身、高 15 米的初号机，新设施可乘坐插入栓与手掌，为全球首个可乘坐 EVA 的设施。</p><h4>详情</h4><p>故事设定京都出现使徒反应，NERV 设立第 3 新京都市支部与京都基地，公开招募新驾驶员，经适性检查测同步率并接受初号机插入栓搭乘测试。</p>",
-   "<h4>Overview</h4><p>15m Unit-01 upper body from LCL pool at Toei Kyoto Studio Park; ride entry plug and palm, world-first rideable EVA attraction.</p><h4>Details</h4><p>Story: Angel reaction in Kyoto, NERV Tokyo-3 Kyoto branch/base recruits pilots, aptitude/sync tests and entry plug boarding test.</p>",
-   "<h4>概要</h4><p>東映太秦映画村にLCLプールから上半身をのぞかせた高さ15m初号機が登場し、エントリープラグと手の平に乗れる世界初の乗れるエヴァ施設だった。</p><h4>詳細</h4><p>京都に使徒反応、NERV第3新京都市支部と京都基地を建設し新規パイロット公募、適性検査でシンクロ率測定と搭乗テストを受ける設定だった。</p>",
-   "<h4>개요</h4><p>토에이 우즈마사 영화촌에 LCL 풀에서 상반신을 내민 높이 15m 초호기가 등장해 엔트리 플러그와 손바닥에 탈 수 있는 세계 최초 탈 수 있는 에바 시설이었다.</p><h4>상세</h4><p>교토에 사도 반응, NERV 제3신교토시 지부와 교토 기지를 건설해 신규 파일럿 공모, 적성 검사로 싱크로율 측정과 탑승 테스트를 받는 설정이었다.</p>",
-   "<h4>Resumen</h4><p>Unidad-01 de 15 m desde piscina LCL en Toei Kyoto; montar cápsula y palma, primera EVA montable del mundo.</p><h4>Detalles</h4><p>Historia: reacción Ángel en Kioto, sucursal/base NERV recluta pilotos, pruebas aptitud/sincronización y cápsula.</p>",
-   "<h4>Aperçu</h4><p>Unité-01 de 15 m depuis piscine LCL à Toei Kyoto ; monter capsule et paume, première EVA montable au monde.</p><h4>Détails</h4><p>Histoire : réaction Ange à Kyoto, branche/base NERV recrute pilotes, tests aptitude/synchro et capsule.</p>"
+  "images": [
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6d999d9d0203b6744dfcd7aacd643a5b.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aa14e38d5d353b88a5372d6859965362.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-91ae296c051b5cf5b0e10abaccf0d95f.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3174bfc4d159c7e8cb90aa2c0b8004d0.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-040a858e7e223ec2b5f8a8abca85a3b6.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dd6cec4a0f747b50dd5b9aee4c4f4d40.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f4531fbb6f7521623b6f42d452a12f8a.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3c78b5d76af06714e2d2cbf004e1ccb2.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-690474a82b3ba197870835cf2a46d1e0.webp",
+      "altKey": "gal9"
+    }
   ],
-  "d": [
-   "東映太秦映畫村出現從 LCL 池露出上半身、高 15 米的初號機，新設施可乘坐插入栓與手掌，為全球首個可乘坐 EVA 的設施。",
-   "東映太秦映畫村出現從 LCL 池露出上半身、高 15 米嘅初號機，新設施可乘坐插入栓同手掌，為全球首個可乘坐 EVA 嘅設施。",
-   "东映太秦映画村出现从 LCL 池露出上半身、高 15 米的初号机，新设施可乘坐插入栓与手掌，为全球首个可乘坐 EVA 的设施。",
-   "15m Unit-01 upper body from LCL pool at Toei Kyoto Studio Park; ride entry plug and palm, world-first rideable EVA attraction.",
-   "東映太秦映画村にLCLプールから上半身をのぞかせた高さ15m初号機が登場し、エントリープラグと手の平に乗れる世界初の乗れるエヴァ施設だった。",
-   "토에이 우즈마사 영화촌에 LCL 풀에서 상반신을 내민 높이 15m 초호기가 등장해 엔트리 플러그와 손바닥에 탈 수 있는 세계 최초 탈 수 있는 에바 시설이었다.",
-   "Unidad-01 de 15 m desde piscina LCL en Toei Kyoto; montar cápsula y palma, primera EVA montable del mundo.",
-   "Unité-01 de 15 m depuis piscine LCL à Toei Kyoto ; monter capsule et paume, première EVA montable au monde."
-  ],
-  "p1": [
-   "日期／期間：2020-06-29",
-   "日期／期間：2020-06-29",
-   "日期／期间：2020-06-29",
-   "Date / Period: 2020-06-29",
-   "日付・期間：2020-06-29",
-   "날짜·기간：2020-06-29",
-   "Fecha / periodo: 2020-06-29",
-   "Date / période: 2020-06-29"
-  ]
- }
+  "coverage": {
+    "sourceImages": 10,
+    "detailsChecked": true,
+    "imagesOmitted": "OG image 9534_title_omo is a cropped variant of body image 9534_title; counted once."
+  },
+  "updatedAt": "2026-12-26"
 }

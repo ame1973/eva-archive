@@ -1,334 +1,470 @@
 {
- "id": "v14",
- "category": "travel",
- "order": 101,
- "regions": [
-  "jp"
- ],
- "search": "EVA EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020） |cat.collab",
- "searchIdx": 1160,
- "unconfirmed": false,
- "titleFallback": "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020）",
- "images": [
-  {
-   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e0f53e0285473f9f3572fa68f337afbf.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 1",
-   "altKey": "gal1",
-   "strip": 1
+  "id": "v14",
+  "category": "travel",
+  "order": 101,
+  "regions": [
+    "jp"
+  ],
+  "search": "EVANGELION 箱根 2020 MEET EVANGELION IN HAKONE 小田急 Odakyu 箱根ロープウェイ 箱根纜車 大涌谷 Owakudani ユネッサン Yunessun 桃源台 Togendai スタンプラリー 印章拉力|cat.collab",
+  "searchIdx": 1160,
+  "unconfirmed": true,
+  "titleFallback": "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020）",
+  "images": [
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-85fd8669f7ecf03a9cf5d2735e0317fe.webp",
+      "alt": "箱根 2020 主視覺，延長至2020年9月30日，《福音戰士劇場版：終》公開紀念",
+      "altKey": "alt",
+      "strip": 0,
+      "stage": "2020-06-26"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f7b84232e2302b96952842dcad6f65a2.webp",
+      "alt": "箱根纜車聯動車票正面樣本：明日香、綾波麗、碇真嗣款",
+      "altKey": "gal1",
+      "strip": 1,
+      "stage": "2020-06-26"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-347b4b814fb2a8dbf7b211cac1cf5641.webp",
+      "alt": "聯動車票背面樣本：灰階機體群像",
+      "altKey": "gal2",
+      "strip": 1,
+      "stage": "2020-06-26"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-170776b59b1afbfd9e742da484e31896.webp",
+      "alt": "大涌谷站食堂前拍照垂幕，角色與纜車、富士山景色",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2020-06-26"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b77fd40c07e3a674adda48b5595db8cc.webp",
+      "alt": "等身大模型：綾波麗、明日香、渚薰與印章圖案",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2020-06-26"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f230aa5c3d24f0024d7b669e66edd723.webp",
+      "alt": "Yunessun 聯動餐飲：意粉、拉麵、定食與飲品拼圖",
+      "altKey": "gal5",
+      "strip": 1,
+      "stage": "2020-06-26"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2d4a50be128873ee7a0ecfe17dc7547c.webp",
+      "alt": "Yunessun 電梯地面社交距離標記",
+      "altKey": "gal6",
+      "strip": 1,
+      "stage": "2020-06-26"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a270eec043e4b7a44e575eca3429cd57.webp",
+      "alt": "戶外地面社交距離標記，紅黑圖案長條",
+      "altKey": "gal7",
+      "strip": 1,
+      "stage": "2020-06-26"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e0f53e0285473f9f3572fa68f337afbf.webp",
+      "alt": "箱根湯本えう゛ぁ屋 10 周年宣傳圖，角色穿浴衣站在鳥居前",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-042a306d7124f8e33f85e5d75ca4c5c0.webp",
+      "alt": "えう゛ぁ屋 10 周年兩期贈品與商品一覽圖",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4635c5b120d68b5e18177a00471ebea2.webp",
+      "alt": "角色穿浴衣站在鳥居前的直式插圖",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4bc081caf1d02d34d00b36a5f2e91d57.webp",
+      "alt": "鳥居前浴衣角色插圖的亞加力立牌",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-23ab58bd78dce528319acb539265a938.webp",
+      "alt": "綾波麗吃軟雪糕與 NERV 布簾店面",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09ba79db80fb6f9d7b63d3f4f4dd63b2.webp",
+      "alt": "明日香站在湖畔的插圖",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-62373a5b86dc8e7ed34cf0c854bed6d7.webp",
+      "alt": "山景與小型黑色角色標誌",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09eee98b3cdb95631aae91204483ee0e.webp",
+      "alt": "米色圖案環保袋正反面、收納袋與佩戴圖",
+      "altKey": "gal15",
+      "strip": 1
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-27596ac3583f4a523668a6aa81eb63cc.webp",
+      "alt": "紫色線描布品，麗、真嗣、明日香與薰",
+      "altKey": "gal16",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9208ec819238923ec8b99a48964dfa2c.webp",
+      "alt": "角色穿浴衣站在鳥居前的插圖",
+      "altKey": "gal17",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-98d55cc7b5cfc5b3bfb38124c44e4149.webp",
+      "alt": "棕色幾何圖案盒／文件夾正反面",
+      "altKey": "gal18",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fc611f12c0f81036ba2ccda9d502eb6b.webp",
+      "alt": "藍色紙袋，鳥居角色圖與 10 周年標誌",
+      "altKey": "gal19",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6b1c54b633622879b1377d6c3ffb08cc.webp",
+      "alt": "米色 T 恤正反面，黑色角色圖案",
+      "altKey": "gal20",
+      "strip": 1
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b4ae850d51d2ceb998dc6d0298f8ddbc.webp",
+      "alt": "金棕色圓形 NERV 徽章圖案",
+      "altKey": "gal21",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f403f9067411e77d6b6c383d8300710a.webp",
+      "alt": "箱根指南冊與角色圖案文件夾",
+      "altKey": "gal22",
+      "strip": 1
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/9512",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-06-26"
+    },
+    {
+      "href": "https://www.odakyu.jp/news/o5oaa1000001ny07-att/o5oaa1000001ny0e.pdf",
+      "label": "www.odakyu.jp",
+      "publishedAt": null
+    },
+    {
+      "href": "https://game.watch.impress.co.jp/docs/news/1228478.html",
+      "label": "game.watch.impress.co.jp",
+      "publishedAt": null
+    },
+    {
+      "href": "https://www.odakyu.jp/news/o5oaa1000001mrxl-att/o5oaa1000001mrxs.pdf",
+      "label": "小田急電鐵",
+      "publishedAt": null
+    }
+  ],
+  "i18n": {
+    "t": [
+      "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020）",
+      "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020）",
+      "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020）",
+      "Evangelion × Hakone 2020: Meet Evangelion in Hakone (2020)",
+      "エヴァンゲリオン×箱根2020「MEET EVANGELION IN HAKONE」（2020）",
+      "에반게리온 × 하코네 2020 「MEET EVANGELION IN HAKONE」 (2020)",
+      "Evangelion × Hakone 2020: Meet Evangelion in Hakone (2020)",
+      "Evangelion × Hakone 2020 : Meet Evangelion in Hakone (2020)"
+    ],
+    "o": [
+      "小田急集團／箱根",
+      "小田急集團／箱根",
+      "小田急集团／箱根",
+      "Odakyu Group / Hakone",
+      "小田急グループ／箱根",
+      "오다큐 그룹／하코네",
+      "Odakyu Group / Hakone",
+      "Odakyu Group / Hakone"
+    ],
+    "s": [
+      "小田急集團「MEET EVANGELION IN HAKONE」2020 年 1 月 10 日在箱根展開，部分措施因疫情暫停後 7 月 1 日再啟動並延長至 9 月 30 日。",
+      "小田急集團「MEET EVANGELION IN HAKONE」2020 年 1 月 10 日在箱根展開，部分措施因疫情暫停後 7 月 1 日再啟動並延長至 9 月 30 日。",
+      "小田急集团「MEET EVANGELION IN HAKONE」2020 年 1 月 10 日在箱根展开，部分措施因疫情暂停后 7 月 1 日再启动并延长至 9 月 30 日。",
+      "The Odakyu Group’s Meet Evangelion in Hakone began on 10 January 2020; after a pandemic suspension of some measures it restarted on 1 July and was extended to 30 September.",
+      "小田急グループ「MEET EVANGELION IN HAKONE」は2020年1月10日に箱根で始まり、一部施策のコロナ禍による休止を経て7月1日に再始動し9月30日まで延長された。",
+      "오다큐 그룹 「MEET EVANGELION IN HAKONE」은 2020년 1월 10일 하코네에서 시작돼 일부 조치의 코로나 중단 후 7월 1일 재시작해 9월 30일까지 연장됐다.",
+      "Meet Evangelion in Hakone del grupo Odakyu comenzó el 10 de enero de 2020; tras suspender algunas medidas por la pandemia, reinició el 1 de julio y se extendió al 30 de septiembre.",
+      "Meet Evangelion in Hakone du groupe Odakyu a débuté le 10 janvier 2020 ; après la suspension de certaines mesures pendant la pandémie, il a repris le 1er juillet et été prolongé au 30 septembre."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>小田急集團 2020 年 1 月 10 日至 6 月 30 日在箱根舉行「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」，迎接當時定於同年 6 月上映的新劇場版；部分措施因新冠疫情暫停後，7 月 1 日再啟動，舉行期延長 3 個月至 9 月 30 日。</p><h4>內容與展開</h4><p>箱根登山巴士推出以零號機、初號機、2 號機、Mark.06 與 8 號機配色為靈感的塗裝巴士，小田急箱根高速巴士換上聯動塗裝；桃源台站布置成 NERV 本部並加第二站名「第3新東京市駅」，設約 2 米高初號機模型、集章活動、旅行套票與限定商品，並與箱根小涌園 Yunessun 合作聯動浴池。再啟動時「第3新東京市印章拉力」第 2 期重開，新增纜車聯動車票、大涌谷站拍照點與等身大模型展示，Yunessun 話題浴池延長並推出聯動餐飲。</p><h4>2020-06-26｜7 月 1 日再啟動，延長至 9 月 30 日</h4><p>箱根纜車各站窗口 7 月 1 日起售福音戰士設計車票，票面為活動限定主視覺 6 種、背面機體 1 種，款式不可選、售完即止（圖片為樣本）。大涌谷站 2 樓食堂前懸掛垂幕，可與大涌谷、富士山景色及角色合影。等身大模型設於印章點旁：綾波麗在箱根強羅公園一色堂茶廊店內、式波・明日香・蘭格雷在大涌谷站入口旁商店內、渚薰在元箱根港下船口旁。Yunessun 館內 4 間餐廳 7 月 1 日至 9 月 30 日售聯動食品與飲品，館內多處設社交距離裝飾；體驗型新活動當時待公布。詳見<a href=\"/news/evangelion-x-hakone-2020-restarts-1-july-extended-to-30-september/\">2020 年 6 月 26 日記錄</a>。</p><h4>2020-01-10｜箱根聯動展開</h4><p>聯動最初定於 2020 年 1 月 10 日至 6 月 30 日，巴士、車站、溫泉與集章活動同時展開，把箱根交通與觀光設施包裝為第 3 新東京市的實地體驗。</p>",
+      "<h4>聯動概要</h4><p>小田急集團 2020 年 1 月 10 日至 6 月 30 日在箱根舉行「福音戰士×箱根 2020 MEET EVANGELION IN HAKONE」，迎接當時定於同年 6 月上映的新劇場版；部分措施因新冠疫情暫停後，7 月 1 日再啟動，舉行期延長 3 個月至 9 月 30 日。</p><h4>內容與展開</h4><p>箱根登山巴士推出以零號機、初號機、2 號機、Mark.06 與 8 號機配色為靈感的塗裝巴士，小田急箱根高速巴士換上聯動塗裝；桃源台站布置成 NERV 本部並加第二站名「第3新東京市駅」，設約 2 米高初號機模型、集章活動、旅行套票與限定商品，並與箱根小涌園 Yunessun 合作聯動浴池。再啟動時「第3新東京市印章拉力」第 2 期重開，新增纜車聯動車票、大涌谷站拍照點與等身大模型展示，Yunessun 話題浴池延長並推出聯動餐飲。</p><h4>2020-06-26｜7 月 1 日再啟動，延長至 9 月 30 日</h4><p>箱根纜車各站窗口 7 月 1 日起售福音戰士設計車票，票面為活動限定主視覺 6 種、背面機體 1 種，款式不可選、售完即止（圖片為樣本）。大涌谷站 2 樓食堂前懸掛垂幕，可與大涌谷、富士山景色及角色合影。等身大模型設於印章點旁：綾波麗在箱根強羅公園一色堂茶廊店內、式波・明日香・蘭格雷在大涌谷站入口旁商店內、渚薰在元箱根港下船口旁。Yunessun 館內 4 間餐廳 7 月 1 日至 9 月 30 日售聯動食品與飲品，館內多處設社交距離裝飾；體驗型新活動當時待公布。詳見<a href=\"/news/evangelion-x-hakone-2020-restarts-1-july-extended-to-30-september/\">2020 年 6 月 26 日記錄</a>。</p><h4>2020-01-10｜箱根聯動展開</h4><p>聯動最初定於 2020 年 1 月 10 日至 6 月 30 日，巴士、車站、溫泉與集章活動同時展開，把箱根交通與觀光設施包裝為第 3 新東京市的實地體驗。</p>",
+      "<h4>联动概要</h4><p>小田急集团 2020 年 1 月 10 日至 6 月 30 日在箱根举行「福音战士×箱根 2020 MEET EVANGELION IN HAKONE」，迎接当时定于同年 6 月上映的新剧场版；部分措施因新冠疫情暂停后，7 月 1 日再启动，举行期延长 3 个月至 9 月 30 日。</p><h4>内容与展开</h4><p>箱根登山巴士推出以零号机、初号机、2 号机、Mark.06 与 8 号机配色为灵感的涂装巴士，小田急箱根高速巴士换上联动涂装；桃源台站布置成 NERV 本部并加第二站名「第3新东京市駅」，设约 2 米高初号机模型、集章活动、旅行套票与限定商品，并与箱根小涌园 Yunessun 合作联动浴池。再启动时「第3新东京市印章拉力」第 2 期重开，新增缆车联动车票、大涌谷站拍照点与等身大模型展示，Yunessun 话题浴池延长并推出联动餐饮。</p><h4>2020-06-26｜7 月 1 日再启动，延长至 9 月 30 日</h4><p>箱根缆车各站窗口 7 月 1 日起售福音战士设计车票，票面为活动限定主视觉 6 种、背面机体 1 种，款式不可选、售完即止（图片为样本）。大涌谷站 2 楼食堂前悬挂垂幕，可与大涌谷、富士山景色及角色合影。等身大模型设于印章点旁：绫波丽在箱根强罗公园一色堂茶廊店内、式波・明日香・兰格雷在大涌谷站入口旁商店内、渚薰在元箱根港下船口旁。Yunessun 馆内 4 间餐厅 7 月 1 日至 9 月 30 日售联动食品与饮品，馆内多处设社交距离装饰；体验型新活动当时待公布。详见<a href=\"/news/evangelion-x-hakone-2020-restarts-1-july-extended-to-30-september/\">2020 年 6 月 26 日记录</a>。</p><h4>2020-01-10｜箱根联动展开</h4><p>联动最初定于 2020 年 1 月 10 日至 6 月 30 日，巴士、车站、温泉与集章活动同时展开，把箱根交通与观光设施包装为第 3 新东京市的实地体验。</p>",
+      "<h4>Overview</h4><p>The Odakyu Group held “Evangelion × Hakone 2020: Meet Evangelion in Hakone” from 10 January to 30 June 2020 ahead of the film then planned for June; after some measures were suspended for COVID-19, it restarted on 1 July and was extended by three months to 30 September.</p><h4>Content</h4><p>Hakone Tozan Bus ran liveries inspired by Units 00, 01, 02, Mark.06 and 08, and Odakyu Hakone highway buses carried collaboration designs. Togendai Station was styled as NERV HQ with the secondary name “Tokyo-3 Station”, with a roughly 2-metre Unit-01 model, stamp rally, travel passes and limited goods, plus collaboration baths at Hakone Kowakien Yunessun. On restart, the Tokyo-3 Stamp Rally second period reopened, with ropeway collaboration tickets, an Owakudani photo spot and life-size figures; the Yunessun baths were extended with collaboration food and drinks.</p><h4>2020-06-26 | Restart on 1 July, extended to 30 September</h4><p>From 1 July, Hakone Ropeway station windows sold Evangelion-design tickets: six event key-visual fronts and one unit design on the back, design not selectable, while supplies lasted (images were samples). A banner before the second-floor Owakudani Station Shokudo allowed photos with Owakudani, Mt Fuji and the characters. Life-size figures stood by stamp points: Rei inside Isshiki-do Charo at Hakone Gora Park, Asuka Shikinami Langley inside the shop by Owakudani Station entrance, and Kaworu beside the Motohakone Port disembarkation area. Four Yunessun restaurants sold collaboration food and drinks from 1 July to 30 September, with social-distancing decoration around the facility; a new hands-on event was then still to be announced. See the <a href=\"/news/evangelion-x-hakone-2020-restarts-1-july-extended-to-30-september/\">26 June 2020 record</a>.</p><h4>2020-01-10 | Hakone collaboration began</h4><p>The collaboration was first scheduled from 10 January to 30 June 2020, with buses, stations, baths and stamp rally together packaging Hakone transport and tourism as an on-site Tokyo-3 experience.</p>",
+      "<h4>コラボ概要</h4><p>小田急グループは2020年1月10日〜6月30日に、当時同年6月公開予定だった新劇場版に向け箱根で「エヴァンゲリオン×箱根2020 MEET EVANGELION IN HAKONE」を開催した。一部施策が新型コロナで休止した後、7月1日に再始動し、開催期間は3か月延長され9月30日までとなった。</p><h4>内容と展開</h4><p>箱根登山バスは零号機、初号機、2号機、Mark.06、8号機の配色をイメージしたラッピングバスを運行し、小田急箱根高速バスもコラボ塗装となった。桃源台駅はネルフ本部風に装飾され第2駅名「第3新東京市駅」が付き、約2mの初号機模型、スタンプラリー、旅行商品、限定グッズ、箱根小涌園ユネッサンのコラボ風呂が展開された。再始動時は「第3新東京市スタンプラリー」第2期が再開し、ロープウェイコラボチケット、大涌谷駅フォトスポット、等身大フィギュア展示が加わり、ユネッサンの風呂延長とコラボフード・ドリンクも実施された。</p><h4>2020-06-26｜7月1日再始動、9月30日まで延長</h4><p>箱根ロープウェイ各駅窓口では7月1日からエヴァンゲリオンデザインチケットが販売され、表面はイベント限定キービジュアル6種、裏面は機体1種、柄は選べず、なくなり次第終了した（画像は見本）。大涌谷駅2階食堂前には垂れ幕が掛かり、大涌谷と富士山の景色やキャラクターと撮影できた。等身大フィギュアはスタンプポイント脇に設置され、綾波レイは箱根強羅公園一色堂茶廊店内、式波・アスカ・ラングレーは大涌谷駅入口脇の売店内、渚カヲルは元箱根港下船口脇だった。ユネッサン館内4レストランでは7月1日〜9月30日にコラボフード・ドリンクが販売され、館内各所にソーシャル・ディスタンス装飾があった。体験型新イベントは当時未発表だった。詳しくは<a href=\"/news/evangelion-x-hakone-2020-restarts-1-july-extended-to-30-september/\">2020年6月26日の記録</a>。</p><h4>2020-01-10｜箱根コラボ開始</h4><p>コラボは当初2020年1月10日〜6月30日の予定で、バス・駅・温泉・スタンプラリーの同時展開により箱根の交通と観光全体が第3新東京市の実地体験となった。</p>",
+      "<h4>콜라보 개요</h4><p>오다큐 그룹은 2020년 1월 10일~6월 30일 당시 같은 해 6월 개봉 예정이던 신극장판을 앞두고 하코네에서 「에반게리온×하코네 2020 MEET EVANGELION IN HAKONE」을 열었다. 일부 조치가 코로나로 중단된 뒤 7월 1일 재시작해 기간이 3개월 연장돼 9월 30일까지 이어졌다.</p><h4>내용과 전개</h4><p>하코네 등산버스는 영호기, 초호기, 2호기, Mark.06, 8호기 색상을 이미지한 래핑 버스를 운행했고 오다큐 하코네 고속버스도 콜라보 도장이 됐다. 도겐다이역은 NERV 본부풍으로 꾸며져 제2역명 「제3신도쿄시역」이 붙었고 약 2m 초호기 모형, 스탬프 랠리, 여행 상품, 한정 굿즈, 하코네 고와키엔 유넷상 콜라보 목욕이 전개됐다. 재시작 때는 「제3신도쿄시 스탬프 랠리」 제2기가 다시 열리고 로프웨이 콜라보 티켓, 오와쿠다니역 포토스폿, 등신대 피규어 전시가 더해졌으며 유넷상 목욕 연장과 콜라보 음식·음료도 실시됐다.</p><h4>2020-06-26｜7월 1일 재시작, 9월 30일까지 연장</h4><p>하코네 로프웨이 각 역 창구에서는 7월 1일부터 에반게리온 디자인 티켓이 판매됐고 앞면은 이벤트 한정 키 비주얼 6종, 뒷면은 기체 1종으로 디자인 선택 불가, 소진 시 종료였다(이미지는 견본). 오와쿠다니역 2층 식당 앞 현수막에서는 오와쿠다니와 후지산 경치, 캐릭터와 촬영할 수 있었다. 등신대 피규어는 스탬프 지점 옆에 설치돼 아야나미 레이는 하코네 고라공원 잇시키도 차로 매장 안, 시키나미 아스카 랑그레이는 오와쿠다니역 입구 옆 매장 안, 나기사 카오루는 모토하코네항 하선구 옆이었다. 유넷상 내 4개 레스토랑에서는 7월 1일~9월 30일 콜라보 음식·음료를 판매했고 시설 곳곳에 사회적 거리 장식이 있었다. 체험형 새 이벤트는 당시 미발표였다. 자세한 내용은 <a href=\"/news/evangelion-x-hakone-2020-restarts-1-july-extended-to-30-september/\">2020년 6월 26일 기록</a>.</p><h4>2020-01-10｜하코네 콜라보 시작</h4><p>콜라보는 처음 2020년 1월 10일~6월 30일 예정이었고 버스·역·온천·스탬프 랠리 동시 전개로 하코네 교통과 관광 전체가 제3신도쿄시 실지 체험이 됐다.</p>",
+      "<h4>Resumen</h4><p>El grupo Odakyu celebró «Evangelion × Hakone 2020: Meet Evangelion in Hakone» del 10 de enero al 30 de junio de 2020 ante la película entonces prevista en junio; tras suspender algunas medidas por la COVID-19, reinició el 1 de julio y se extendió tres meses, hasta el 30 de septiembre.</p><h4>Contenido</h4><p>Hakone Tozan Bus puso libreas inspiradas en las unidades 00, 01, 02, Mark.06 y 08, y los autobuses de autopista de Odakyu Hakone llevaron diseños de la colaboración. La estación Togendai se ambientó como cuartel NERV con nombre secundario «Estación Tokio-3», con modelo de la Unidad-01 de unos 2 m, rally de sellos, pases y productos limitados, además de baños en Hakone Kowakien Yunessun. Al reiniciar reabrió el segundo periodo del rally de sellos Tokio-3, con billetes del teleférico, punto fotográfico en Owakudani y figuras a tamaño real; los baños Yunessun se extendieron con comida y bebidas.</p><h4>2020-06-26 | Reinicio el 1 de julio, extensión al 30 de septiembre</h4><p>Desde el 1 de julio, las ventanillas del teleférico de Hakone vendían billetes con diseño Evangelion: seis anversos con la imagen del evento y un reverso de unidades, sin elegir diseño, hasta agotar existencias (imágenes de muestra). Una pancarta ante el restaurante de la segunda planta de Owakudani permitía fotos con Owakudani, el monte Fuji y los personajes. Las figuras a tamaño real estaban junto a puntos de sellos: Rei dentro de Isshiki-do Charo en el parque Gora, Asuka junto a la entrada de Owakudani y Kaworu junto al desembarque de Motohakone. Cuatro restaurantes de Yunessun vendieron comida y bebidas del 1 de julio al 30 de septiembre, con decoración de distanciamiento; un nuevo evento participativo estaba aún por anunciar. Véase el <a href=\"/news/evangelion-x-hakone-2020-restarts-1-july-extended-to-30-september/\">registro del 26 de junio de 2020</a>.</p><h4>2020-01-10 | Comienza la colaboración en Hakone</h4><p>La colaboración estaba prevista inicialmente del 10 de enero al 30 de junio de 2020, con autobuses, estaciones, baños y rally de sellos convirtiendo Hakone en una experiencia Tokio-3 in situ.</p>",
+      "<h4>Aperçu</h4><p>Le groupe Odakyu a tenu « Evangelion × Hakone 2020 : Meet Evangelion in Hakone » du 10 janvier au 30 juin 2020 avant le film alors prévu en juin ; après la suspension de certaines mesures liée à la COVID-19, reprise le 1er juillet et prolongation de trois mois, jusqu’au 30 septembre.</p><h4>Contenu</h4><p>Hakone Tozan Bus a fait rouler des livrées inspirées des unités 00, 01, 02, Mark.06 et 08, et les bus autoroutiers Odakyu Hakone portaient des designs de la collaboration. La gare de Togendai, décorée en QG NERV avec nom secondaire « Gare Tokyo-3 », accueillait un modèle d’Unité-01 d’environ 2 m, un rallye de tampons, des passes et des produits limités, plus des bains à Hakone Kowakien Yunessun. À la reprise, la deuxième période du rallye Tokyo-3 a rouvert, avec billets de téléphérique, point photo à Owakudani et statues grandeur nature ; les bains Yunessun ont été prolongés avec plats et boissons.</p><h4>2020-06-26 | Reprise le 1er juillet, prolongation au 30 septembre</h4><p>Dès le 1er juillet, les guichets du téléphérique de Hakone vendaient des billets Evangelion : six rectos au visuel de l’événement et un verso d’unités, modèle non choisissable, jusqu’à épuisement (images d’échantillon). Une banderole devant le restaurant du deuxième étage d’Owakudani permettait des photos avec Owakudani, le mont Fuji et les personnages. Les statues grandeur nature se tenaient près des points de tampons : Rei dans l’Isshiki-do Charo du parc Gora, Asuka dans la boutique près de l’entrée d’Owakudani et Kaworu près du débarcadère de Motohakone. Quatre restaurants Yunessun ont vendu plats et boissons du 1er juillet au 30 septembre, avec décorations de distanciation ; un nouvel événement participatif restait alors à annoncer. Voir le <a href=\"/news/evangelion-x-hakone-2020-restarts-1-july-extended-to-30-september/\">compte rendu du 26 juin 2020</a>.</p>"
+    ],
+    "alt": [
+      "箱根 2020 主視覺，延長至2020年9月30日，《福音戰士劇場版：終》公開紀念",
+      "箱根 2020 主視覺，延長至2020年9月30日，《福音戰士劇場版：終》公開紀念",
+      "箱根 2020 主视觉，延长至2020年9月30日，《福音战士剧场版：终》公开纪念",
+      "Hakone 2020 key visual, extended to 30 September 2020, Shin Evangelion release commemoration",
+      "箱根2020キービジュアル、2020年9月30日まで延長、シン・エヴァンゲリオン劇場版公開記念",
+      "하코네 2020 키 비주얼, 2020년 9월 30일까지 연장, 신 에반게리온 극장판 공개 기념",
+      "Imagen principal Hakone 2020, extendido al 30 septiembre 2020, conmemoración de Shin Evangelion",
+      "Visuel Hakone 2020, prolongé au 30 septembre 2020, commémoration de Shin Evangelion"
+    ],
+    "gal1": [
+      "箱根纜車聯動車票正面樣本：明日香、綾波麗、碇真嗣款",
+      "箱根纜車聯動車票正面樣本：明日香、綾波麗、碇真嗣款",
+      "箱根缆车联动车票正面样本：明日香、绫波丽、碇真嗣款",
+      "Hakone Ropeway collaboration ticket fronts (sample): Asuka, Rei and Shinji designs",
+      "箱根ロープウェイコラボチケット表面見本：アスカ、レイ、シンジ柄",
+      "하코네 로프웨이 콜라보 티켓 앞면 견본: 아스카, 레이, 신지 디자인",
+      "Anversos de billetes del teleférico de Hakone (muestra): diseños de Asuka, Rei y Shinji",
+      "Rectos des billets du téléphérique de Hakone (échantillon) : Asuka, Rei et Shinji"
+    ],
+    "gal2": [
+      "聯動車票背面樣本：灰階機體群像",
+      "聯動車票背面樣本：灰階機體群像",
+      "联动车票背面样本：灰阶机体群像",
+      "Collaboration ticket back (sample): greyscale group of units",
+      "コラボチケット裏面見本：グレースケールの機体群像",
+      "콜라보 티켓 뒷면 견본: 회색조 기체 군상",
+      "Reverso del billete de colaboración (muestra): grupo de unidades en grises",
+      "Verso du billet de collaboration (échantillon) : groupe d'unités en gris"
+    ],
+    "gal3": [
+      "大涌谷站食堂前拍照垂幕，角色與纜車、富士山景色",
+      "大涌谷站食堂前拍照垂幕，角色與纜車、富士山景色",
+      "大涌谷站食堂前拍照垂幕，角色与缆车、富士山景色",
+      "Photo banner before Owakudani Station Shokudo: characters, ropeway and Mt Fuji",
+      "大涌谷駅食堂前の写真垂れ幕、キャラクターとロープウェイ、富士山",
+      "오와쿠다니역 식당 앞 사진 현수막, 캐릭터와 로프웨이, 후지산",
+      "Pancarta fotográfica ante Owakudani Station Shokudo: personajes, teleférico y monte Fuji",
+      "Banderole photo devant l'Owakudani Station Shokudo : personnages, téléphérique et mont Fuji"
+    ],
+    "gal4": [
+      "等身大模型：綾波麗、明日香、渚薰與印章圖案",
+      "等身大模型：綾波麗、明日香、渚薰與印章圖案",
+      "等身大模型：绫波丽、明日香、渚薰与印章图案",
+      "Life-size figures: Rei, Asuka and Kaworu with stamp designs",
+      "等身大フィギュア：レイ、アスカ、カヲルとスタンプデザイン",
+      "등신대 피규어: 레이, 아스카, 카오루와 스탬프 디자인",
+      "Figuras a tamaño real: Rei, Asuka y Kaworu con diseños de sellos",
+      "Statues grandeur nature : Rei, Asuka et Kaworu avec designs de tampons"
+    ],
+    "gal5": [
+      "Yunessun 聯動餐飲：意粉、拉麵、定食與飲品拼圖",
+      "Yunessun 聯動餐飲：意粉、拉麵、定食與飲品拼圖",
+      "Yunessun 联动餐饮：意粉、拉面、定食与饮品拼图",
+      "Yunessun collaboration food and drinks: pasta, ramen, set meals and drinks collage",
+      "ユネッサンコラボフード・ドリンク：パスタ、ラーメン、定食、ドリンク",
+      "유넷산 콜라보 음식·음료: 파스타, 라멘, 정식, 음료 모음",
+      "Comida y bebidas Yunessun: pasta, ramen, menús y bebidas",
+      "Plats et boissons Yunessun : pâtes, ramen, menus et boissons"
+    ],
+    "gal6": [
+      "Yunessun 電梯地面社交距離標記",
+      "Yunessun 電梯地面社交距離標記",
+      "Yunessun 电梯地面社交距离标记",
+      "Social-distancing floor markings in a Yunessun elevator",
+      "ユネッサンのエレベーター床ソーシャル・ディスタンス表示",
+      "유넷산 엘리베이터 바닥 사회적 거리 표시",
+      "Marcas de distanciamiento en el suelo de un ascensor de Yunessun",
+      "Marquages de distanciation au sol d'un ascenseur Yunessun"
+    ],
+    "gal7": [
+      "戶外地面社交距離標記，紅黑圖案長條",
+      "戶外地面社交距離標記，紅黑圖案長條",
+      "户外地面社交距离标记，红黑图案长条",
+      "Outdoor social-distancing floor marking, red-and-black strip",
+      "屋外の床ソーシャル・ディスタンス表示、赤黒の帯",
+      "야외 바닥 사회적 거리 표시, 빨강·검정 띠",
+      "Marca exterior de distanciamiento en el suelo, franja roja y negra",
+      "Marquage extérieur de distanciation au sol, bande rouge et noire"
+    ],
+    "gal8": [
+      "箱根湯本えう゛ぁ屋 10 周年宣傳圖，角色穿浴衣站在鳥居前",
+      "箱根湯本えう゛ぁ屋 10 周年宣傳圖，角色穿浴衣站在鳥居前",
+      "箱根汤本えう゛ぁ屋 10 周年宣传图，角色穿浴衣站在鸟居前",
+      "Hakone Yumoto Eva-ya 10th-anniversary art, characters in yukata before a torii",
+      "箱根湯本えう゛ぁ屋10周年ビジュアル、浴衣姿のキャラクターと鳥居",
+      "하코네 유모토 에바야 10주년 비주얼, 유카타 차림 캐릭터와 도리이",
+      "Arte del 10.º aniversario de Eva-ya en Hakone Yumoto, personajes con yukata ante un torii",
+      "Visuel des 10 ans d’Eva-ya à Hakone Yumoto, personnages en yukata devant un torii"
+    ],
+    "gal9": [
+      "えう゛ぁ屋 10 周年兩期贈品與商品一覽圖",
+      "えう゛ぁ屋 10 周年兩期贈品與商品一覽圖",
+      "えう゛ぁ屋 10 周年两期赠品与商品一览图",
+      "Eva-ya 10th-anniversary chart of two-period novelties and goods",
+      "えう゛ぁ屋10周年、2期間の特典・グッズ一覧図",
+      "에바야 10주년 두 기간 특전·굿즈 일람도",
+      "Gráfico de obsequios y productos en dos periodos del 10.º aniversario de Eva-ya",
+      "Schéma des cadeaux et produits en deux périodes des 10 ans d’Eva-ya"
+    ],
+    "gal10": [
+      "角色穿浴衣站在鳥居前的直式插圖",
+      "角色穿浴衣站在鳥居前的直式插圖",
+      "角色穿浴衣站在鸟居前的直式插图",
+      "Vertical illustration of characters in yukata before a torii",
+      "浴衣姿のキャラクターと鳥居の縦イラスト",
+      "유카타 차림 캐릭터와 도리이 세로 일러스트",
+      "Ilustración vertical de personajes con yukata ante un torii",
+      "Illustration verticale de personnages en yukata devant un torii"
+    ],
+    "gal11": [
+      "鳥居前浴衣角色插圖的亞加力立牌",
+      "鳥居前浴衣角色插圖的亞加力立牌",
+      "鸟居前浴衣角色插图的亚加力立牌",
+      "Acrylic stand of the yukata characters before a torii",
+      "鳥居前の浴衣キャラクターイラストのアクリルスタンド",
+      "도리이 앞 유카타 캐릭터 일러스트 아크릴 스탠드",
+      "Soporte acrílico con los personajes en yukata ante un torii",
+      "Présentoir acrylique des personnages en yukata devant un torii"
+    ],
+    "gal12": [
+      "綾波麗吃軟雪糕與 NERV 布簾店面",
+      "綾波麗吃軟雪糕與 NERV 布簾店面",
+      "绫波丽吃软雪糕与 NERV 布帘店面",
+      "Rei eating soft-serve beside a NERV curtain storefront",
+      "ソフトクリームを食べる綾波レイとNERV暖簾の店先",
+      "소프트아이스크림을 먹는 아야나미 레이와 NERV 커튼 가게 앞",
+      "Rei comiendo helado suave junto a una cortina NERV",
+      "Rei mangeant une glace molle près d’un rideau NERV"
+    ],
+    "gal13": [
+      "明日香站在湖畔的插圖",
+      "明日香站在湖畔的插圖",
+      "明日香站在湖畔的插图",
+      "Illustration of Asuka standing by a lake",
+      "湖畔に立つアスカのイラスト",
+      "호숫가에 선 아스카 일러스트",
+      "Ilustración de Asuka junto a un lago",
+      "Illustration d’Asuka au bord d’un lac"
+    ],
+    "gal14": [
+      "山景與小型黑色角色標誌",
+      "山景與小型黑色角色標誌",
+      "山景与小型黑色角色标志",
+      "Mountain landscape with a small black character sign",
+      "山の景色と小さな黒いキャラクター標識",
+      "산 풍경과 작은 검은 캐릭터 표지",
+      "Paisaje de montaña con un pequeño letrero negro de personaje",
+      "Paysage de montagne avec un petit panneau noir de personnage"
+    ],
+    "gal15": [
+      "米色圖案環保袋正反面、收納袋與佩戴圖",
+      "米色圖案環保袋正反面、收納袋與佩戴圖",
+      "米色图案环保袋正反面、收纳袋与佩戴图",
+      "Beige patterned eco bag front, back, pouch and worn view",
+      "ベージュ柄エコバッグの表・裏・ポーチ・着用図",
+      "베이지 무늬 에코백 앞·뒤·파우치·착용 모습",
+      "Bolsa ecológica beige estampada: anverso, reverso, funda y puesta",
+      "Sac écologique beige à motifs : recto, verso, pochette et porté"
+    ],
+    "gal16": [
+      "紫色線描布品，麗、真嗣、明日香與薰",
+      "紫色線描布品，麗、真嗣、明日香與薰",
+      "紫色线描布品，丽、真嗣、明日香与薰",
+      "Purple line-art cloth with Rei, Shinji, Asuka and Kaworu",
+      "紫の線画布、レイ・シンジ・アスカ・カヲル",
+      "보라색 선화 천, 레이·신지·아스카·카오루",
+      "Tela morada con dibujo lineal de Rei, Shinji, Asuka y Kaworu",
+      "Tissu violet au dessin linéaire de Rei, Shinji, Asuka et Kaworu"
+    ],
+    "gal17": [
+      "角色穿浴衣站在鳥居前的插圖",
+      "角色穿浴衣站在鳥居前的插圖",
+      "角色穿浴衣站在鸟居前的插图",
+      "Illustration of characters in yukata before a torii",
+      "浴衣姿のキャラクターと鳥居のイラスト",
+      "유카타 차림 캐릭터와 도리이 일러스트",
+      "Ilustración de personajes con yukata ante un torii",
+      "Illustration de personnages en yukata devant un torii"
+    ],
+    "gal18": [
+      "棕色幾何圖案盒／文件夾正反面",
+      "棕色幾何圖案盒／文件夾正反面",
+      "棕色几何图案盒／文件夹正反面",
+      "Brown geometric-pattern case or file, front and back",
+      "茶色幾何学模様ケース／ファイルの表裏",
+      "갈색 기하학 무늬 케이스/파일 앞뒤",
+      "Estuche o carpeta marrón geométrica, anverso y reverso",
+      "Étui ou pochette marron géométrique, recto et verso"
+    ],
+    "gal19": [
+      "藍色紙袋，鳥居角色圖與 10 周年標誌",
+      "藍色紙袋，鳥居角色圖與 10 周年標誌",
+      "蓝色纸袋，鸟居角色图与 10 周年标志",
+      "Blue paper bag with torii character art and 10th-anniversary logo",
+      "青い紙袋、鳥居キャラクター画と10周年ロゴ",
+      "파란 종이봉투, 도리이 캐릭터 그림과 10주년 로고",
+      "Bolsa de papel azul con arte del torii y logo del 10.º aniversario",
+      "Sac en papier bleu avec visuel du torii et logo des 10 ans"
+    ],
+    "gal20": [
+      "米色 T 恤正反面，黑色角色圖案",
+      "米色 T 恤正反面，黑色角色圖案",
+      "米色 T 恤正反面，黑色角色图案",
+      "Cream T-shirt front and back with black character motif",
+      "クリーム色Tシャツ表裏、黒いキャラクター図案",
+      "크림색 티셔츠 앞뒤, 검은 캐릭터 도안",
+      "Camiseta crema anverso y reverso con motivo negro",
+      "T-shirt crème recto verso à motif noir"
+    ],
+    "gal21": [
+      "金棕色圓形 NERV 徽章圖案",
+      "金棕色圓形 NERV 徽章圖案",
+      "金棕色圆形 NERV 徽章图案",
+      "Gold-and-brown round NERV emblem design",
+      "金茶色の丸いNERVエンブレム図案",
+      "금갈색 원형 NERV 엠블럼 도안",
+      "Diseño redondo dorado y marrón del emblema NERV",
+      "Motif rond doré et brun de l’emblème NERV"
+    ],
+    "gal22": [
+      "箱根指南冊與角色圖案文件夾",
+      "箱根指南冊與角色圖案文件夾",
+      "箱根指南册与角色图案文件夹",
+      "Hakone guide booklet and character-pattern file",
+      "箱根ガイド冊子とキャラクター柄ファイル",
+      "하코네 가이드 책자와 캐릭터 무늬 파일",
+      "Guía de Hakone y carpeta con personajes",
+      "Guide de Hakone et pochette à personnages"
+    ]
   },
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-042a306d7124f8e33f85e5d75ca4c5c0.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 2",
-   "altKey": "gal2",
-   "strip": 1
+  "extraCloseDiv": false,
+  "publishedAt": "2020-06-26",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2020-01-10",
+    "end": "2020-09-30"
   },
-  {
-   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4635c5b120d68b5e18177a00471ebea2.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 3",
-   "altKey": "gal3",
-   "strip": 1
+  "coverage": {
+    "sourceImages": 23,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch60: restart/extension 8 images synced from eva-9512 (stage 2020-06-26). Pre-existing 15 images visually depict Hakone Yumoto Eva-ya 10th-anniversary goods, not the 2020 restart stage; kept and captioned as seen, needs central decision on separate card/split."
   },
-  {
-   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4bc081caf1d02d34d00b36a5f2e91d57.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 4",
-   "altKey": "gal4",
-   "strip": 1
-  },
-  {
-   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-23ab58bd78dce528319acb539265a938.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 5",
-   "altKey": "gal5",
-   "strip": 1
-  },
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09ba79db80fb6f9d7b63d3f4f4dd63b2.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 6",
-   "altKey": "gal6",
-   "strip": 1
-  },
-  {
-   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-62373a5b86dc8e7ed34cf0c854bed6d7.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 7",
-   "altKey": "gal7",
-   "strip": 1
-  },
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09eee98b3cdb95631aae91204483ee0e.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 8",
-   "altKey": "gal8",
-   "strip": 1
-  },
-  {
-   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-27596ac3583f4a523668a6aa81eb63cc.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 9",
-   "altKey": "gal9",
-   "strip": 1
-  },
-  {
-   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9208ec819238923ec8b99a48964dfa2c.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 10",
-   "altKey": "gal10",
-   "strip": 1
-  },
-  {
-   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-98d55cc7b5cfc5b3bfb38124c44e4149.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 11",
-   "altKey": "gal11",
-   "strip": 1
-  },
-  {
-   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fc611f12c0f81036ba2ccda9d502eb6b.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 12",
-   "altKey": "gal12",
-   "strip": 1
-  },
-  {
-   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6b1c54b633622879b1377d6c3ffb08cc.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 13",
-   "altKey": "gal13",
-   "strip": 1
-  },
-  {
-   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b4ae850d51d2ceb998dc6d0298f8ddbc.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 14",
-   "altKey": "gal14",
-   "strip": 1
-  },
-  {
-   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f403f9067411e77d6b6c383d8300710a.webp",
-   "alt": "箱根湯本 EVA 屋 10 周年 — 圖 15",
-   "altKey": "gal15",
-   "strip": 1
-  }
- ],
- "sources": [
-  {
-   "href": "https://www.odakyu.jp/news/o5oaa1000001ny07-att/o5oaa1000001ny0e.pdf",
-   "label": "www.odakyu.jp",
-   "publishedAt": null
-  },
-  {
-   "href": "https://game.watch.impress.co.jp/docs/news/1228478.html",
-   "label": "game.watch.impress.co.jp",
-   "publishedAt": null
-  },
-  {
-   "href": "https://www.odakyu.jp/news/o5oaa1000001mrxl-att/o5oaa1000001mrxs.pdf",
-   "label": "小田急電鐵",
-   "publishedAt": null
-  }
- ],
- "i18n": {
-  "t": [
-   "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020）",
-   "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020）",
-   "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020）",
-   "Evangelion × Hakone 2020: Meet Evangelion in Hakone (2020)",
-   "エヴァンゲリオン×箱根2020「MEET EVANGELION IN HAKONE」（2020）",
-   "에반게리온 × 하코네 2020 「MEET EVANGELION IN HAKONE」 (2020)",
-   "Evangelion × Hakone 2020: Meet Evangelion in Hakone (2020)",
-   "Evangelion × Hakone 2020 : Meet Evangelion in Hakone (2020)"
+  "related": [
+    "news:eva-9512"
   ],
-  "o": [
-   "小田急集團／箱根",
-   "小田急集團／箱根",
-   "小田急集团／箱根",
-   "Odakyu Group / Hakone",
-   "小田急グループ／箱根",
-   "오다큐 그룹／하코네",
-   "Odakyu Group / Hakone",
-   "Odakyu Group / Hakone"
-  ],
-  "s": [
-   "小田急集團2020年在箱根舉辦EVA大型聯乘，巴士、車站與溫泉設施全面EVA化。",
-   "小田急集團2020年在箱根舉辦EVA大型聯乘，巴士、車站同溫泉設施全面EVA化。",
-   "小田急集团2020年在箱根举办EVA大型联乘，巴士、车站与温泉设施全面EVA化。",
-   "The Odakyu Group held a large EVA collaboration in Hakone in 2020, theming buses, stations and hot-spring facilities.",
-   "小田急グループは2020年に箱根で大型EVAコラボを開催し、バス・駅・温泉施設をEVA化した。",
-   "오다큐 그룹은 2020년 하코네에서 대형 EVA 콜라보를 열어 버스·역·온천 시설을 EVA화했다.",
-   "El grupo Odakyu celebró en Hakone en 2020 una gran colaboración EVA en autobuses, estaciones y baños.",
-   "Le groupe Odakyu a tenu à Hakone en 2020 une grande collaboration EVA : bus, gares et bains thématisés."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>2020年1月10日至6月30日，小田急集團在箱根舉辦「MEET EVANGELION IN HAKONE」，為迎接當時定於同年6月上映的新劇場版。</p><h4>內容與展開</h4><p>箱根登山巴士推出以零號機、初號機、貳號機、Mark.06與八號機配色為靈感的塗裝巴士，小田急箱根高速巴士換上聯乘塗裝，桃源台站布置成NERV本部並加第二站名「第3新東京市駅」，設約2米高初號機模型、集章活動、旅行套票與限定商品，並與箱根小涌園Yunessun合作推出聯乘浴池。</p><h4>記錄要點</h4><p>巴士、車站、溫泉與集章活動同時展開，把箱根的交通與觀光設施整體包裝為第3新東京市的實地體驗。</p>",
-   "<h4>聯動概要</h4><p>2020年1月10日至6月30日，小田急集團在箱根舉辦「MEET EVANGELION IN HAKONE」，為迎接當時定於同年6月上映的新劇場版。</p><h4>內容同展開</h4><p>箱根登山巴士推出以零號機、初號機、貳號機、Mark.06同八號機配色為靈感的塗裝巴士，小田急箱根高速巴士換上聯乘塗裝，桃源台站布置成NERV本部並加第二站名「第3新東京市駅」，設約2米高初號機模型、集章活動、旅行套票同限定商品，並同箱根小涌園Yunessun合作推出聯乘浴池。</p><h4>記錄要點</h4><p>巴士、車站、溫泉同集章活動同時展開，把箱根的交通同觀光設施整體包裝為第3新東京市的實地體驗。</p>",
-   "<h4>联动概要</h4><p>2020年1月10日至6月30日，小田急集团在箱根举办「MEET EVANGELION IN HAKONE」，为迎接当时定于同年6月上映的新剧场版。</p><h4>内容与展开</h4><p>箱根登山巴士推出以零号机、初号机、贰号机、Mark.06与八号机配色为灵感的涂装巴士，小田急箱根高速巴士换上联乘涂装，桃源台站布置成NERV本部并加第二站名「第3新东京市駅」，设约2米高初号机模型、集章活动、旅行套票与限定商品，并与箱根小涌园Yunessun合作推出联乘浴池。</p><h4>记录要点</h4><p>巴士、车站、温泉与集章活动同时展开，把箱根的交通与观光设施整体包装为第3新东京市的实地体验。</p>",
-   "<h4>Collaboration overview</h4><p>From 10 January to 30 June 2020, the Odakyu Group held 'MEET EVANGELION IN HAKONE' ahead of the then-planned June film release.Hakone Tozan Bus ran liveries inspired by Units 00, 01, 02, Mark.06 and 08;</p><h4>What was released</h4><p>Odakyu Hakone highway buses carried collaboration designs;</p><h4>Record notes</h4><p>Togendai Station was styled as NERV HQ with the secondary name 'Tokyo-3 Station', with a roughly 2-metre Unit-01 model, stamp rally, travel passes and limited goods, plus collaboration baths with Hakone Kowakien Yunessun.Buses, stations, baths and stamp rally together packaged Hakone transport and tourism as an on-site Tokyo-3 experience.</p>",
-   "<h4>コラボ概要</h4><p>2020年1月10日～6月30日、小田急グループは当時同年6月公開予定だった新劇場版に向け、箱根で「MEET EVANGELION IN HAKONE」を開催した。箱根登山バスは零号機、初号機、2号機、Mark.06、8号機の配色をイメージしたラッピングバスを運行し、小田急箱根高速バスもコラボ塗装となった。</p><h4>内容と展開</h4><p>桃源台駅はネルフ本部風に装飾され第2駅名「第3新東京市駅」が付き、約2mの初号機模型、スタンプラリー、旅行商品、限定グッズ、箱根小涌園ユネッサンとのコラボ風呂も展開された。</p><h4>記録メモ</h4><p>バス・駅・温泉・スタンプラリーの同時展開で、箱根の交通と観光全体が第3新東京市の実地体験となった。</p>",
-   "<h4>콜라보 개요</h4><p>2020년 1월 10일~6월 30일 오다큐 그룹은 당시 같은 해 6월 개봉 예정이던 신극장판을 앞두고 하코네에서 'MEET EVANGELION IN HAKONE'을 열었다.</p><h4>내용과 전개</h4><p>하코네 등산버스는 영호기, 초호기, 2호기, Mark.06, 8호기 색상을 이미지한 래핑 버스를 운행했고 오다큐 하코네 고속버스도 콜라보 도장이 됐다.</p><h4>기록 요점</h4><p>도겐다이역은 NERV 본부풍으로 꾸며져 제2역명 '제3신도쿄시역'이 붙었고 약 2m 초호기 모형, 스탬프 랠리, 여행 상품, 한정 굿즈, 하코네 고와키엔 유넷상 콜라보 목욕도 전개됐다.버스·역·온천·스탬프 랠리 동시 전개로 하코네 교통과 관광 전체가 제3신도쿄시 실지 체험이 됐다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>Del 10 de enero al 30 de junio de 2020, el grupo Odakyu celebró «MEET EVANGELION IN HAKONE» ante el estreno entonces previsto en junio.</p><h4>Contenido y despliegue</h4><p>Hakone Tozan Bus puso libreas inspiradas en las unidades 00, 01, 02, Mark.06 y 08; los autobuses de autopista llevaron diseños EVA; la estación Togendai se ambientó como cuartel NERV con nombre secundario «Estación Tokio-3», modelo del Eva-01 de unos 2 m, rally de sellos, pases y productos, además de baños con Yunessun.Autobuses, estaciones, baños y rally convirtieron Hakone en experiencia Tokio-3 in situ.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>Du 10 janvier au 30 juin 2020, le groupe Odakyu a tenu « MEET EVANGELION IN HAKONE » avant la sortie alors prévue en juin.</p><h4>Contenu et déploiement</h4><p>Hakone Tozan Bus a fait rouler des livrées inspirées des unités 00, 01, 02, Mark.06 et 08 ; les bus autoroutiers portaient des designs EVA ; la gare de Togendai, décorée en QG NERV avec nom secondaire « Gare Tokyo-3 », accueillait un modèle Eva-01 d'environ 2 m, rallye de tampons, passes et produits, plus des bains avec Yunessun.Bus, gares, bains et rallye ont fait de Hakone une expérience Tokyo-3 sur place.</p>"
-  ],
-  "alt": [
-   "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020） — 相關圖片",
-   "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020） — 相關圖片",
-   "EVANGELION × 箱根 2020「MEET EVANGELION IN HAKONE」（2020） — 相关图片",
-   "Evangelion × Hakone 2020: Meet Evangelion in Hakone (2020) — related image",
-   "エヴァンゲリオン×箱根2020「MEET EVANGELION IN HAKONE」（2020） — 関連画像",
-   "에반게리온 × 하코네 2020 「MEET EVANGELION IN HAKONE」 (2020) — 관련 이미지",
-   "Evangelion × Hakone 2020: Meet Evangelion in Hakone (2020) — imagen relacionada",
-   "Evangelion × Hakone 2020 : Meet Evangelion in Hakone (2020) — image associée"
-  ],
-  "gal1": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 1",
-   "箱根湯本 EVA 屋 10 周年 — 圖 1",
-   "箱根汤本 EVA 屋 10 周年 — 图 1",
-   "Hakone Yumoto Eva-ya 10th — Image 1",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 1",
-   "하코네 유모토 에바야10주년 — 이미지 1",
-   "Hakone Eva-ya 10º — Imagen 1",
-   "Hakone Eva-ya 10e — Image 1"
-  ],
-  "gal2": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 2",
-   "箱根湯本 EVA 屋 10 周年 — 圖 2",
-   "箱根汤本 EVA 屋 10 周年 — 图 2",
-   "Hakone Yumoto Eva-ya 10th — Image 2",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 2",
-   "하코네 유모토 에바야10주년 — 이미지 2",
-   "Hakone Eva-ya 10º — Imagen 2",
-   "Hakone Eva-ya 10e — Image 2"
-  ],
-  "gal3": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 3",
-   "箱根湯本 EVA 屋 10 周年 — 圖 3",
-   "箱根汤本 EVA 屋 10 周年 — 图 3",
-   "Hakone Yumoto Eva-ya 10th — Image 3",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 3",
-   "하코네 유모토 에바야10주년 — 이미지 3",
-   "Hakone Eva-ya 10º — Imagen 3",
-   "Hakone Eva-ya 10e — Image 3"
-  ],
-  "gal4": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 4",
-   "箱根湯本 EVA 屋 10 周年 — 圖 4",
-   "箱根汤本 EVA 屋 10 周年 — 图 4",
-   "Hakone Yumoto Eva-ya 10th — Image 4",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 4",
-   "하코네 유모토 에바야10주년 — 이미지 4",
-   "Hakone Eva-ya 10º — Imagen 4",
-   "Hakone Eva-ya 10e — Image 4"
-  ],
-  "gal5": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 5",
-   "箱根湯本 EVA 屋 10 周年 — 圖 5",
-   "箱根汤本 EVA 屋 10 周年 — 图 5",
-   "Hakone Yumoto Eva-ya 10th — Image 5",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 5",
-   "하코네 유모토 에바야10주년 — 이미지 5",
-   "Hakone Eva-ya 10º — Imagen 5",
-   "Hakone Eva-ya 10e — Image 5"
-  ],
-  "gal6": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 6",
-   "箱根湯本 EVA 屋 10 周年 — 圖 6",
-   "箱根汤本 EVA 屋 10 周年 — 图 6",
-   "Hakone Yumoto Eva-ya 10th — Image 6",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 6",
-   "하코네 유모토 에바야10주년 — 이미지 6",
-   "Hakone Eva-ya 10º — Imagen 6",
-   "Hakone Eva-ya 10e — Image 6"
-  ],
-  "gal7": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 7",
-   "箱根湯本 EVA 屋 10 周年 — 圖 7",
-   "箱根汤本 EVA 屋 10 周年 — 图 7",
-   "Hakone Yumoto Eva-ya 10th — Image 7",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 7",
-   "하코네 유모토 에바야10주년 — 이미지 7",
-   "Hakone Eva-ya 10º — Imagen 7",
-   "Hakone Eva-ya 10e — Image 7"
-  ],
-  "gal8": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 8",
-   "箱根湯本 EVA 屋 10 周年 — 圖 8",
-   "箱根汤本 EVA 屋 10 周年 — 图 8",
-   "Hakone Yumoto Eva-ya 10th — Image 8",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 8",
-   "하코네 유모토 에바야10주년 — 이미지 8",
-   "Hakone Eva-ya 10º — Imagen 8",
-   "Hakone Eva-ya 10e — Image 8"
-  ],
-  "gal9": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 9",
-   "箱根湯本 EVA 屋 10 周年 — 圖 9",
-   "箱根汤本 EVA 屋 10 周年 — 图 9",
-   "Hakone Yumoto Eva-ya 10th — Image 9",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 9",
-   "하코네 유모토 에바야10주년 — 이미지 9",
-   "Hakone Eva-ya 10º — Imagen 9",
-   "Hakone Eva-ya 10e — Image 9"
-  ],
-  "gal10": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 10",
-   "箱根湯本 EVA 屋 10 周年 — 圖 10",
-   "箱根汤本 EVA 屋 10 周年 — 图 10",
-   "Hakone Yumoto Eva-ya 10th — Image 10",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 10",
-   "하코네 유모토 에바야10주년 — 이미지 10",
-   "Hakone Eva-ya 10º — Imagen 10",
-   "Hakone Eva-ya 10e — Image 10"
-  ],
-  "gal11": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 11",
-   "箱根湯本 EVA 屋 10 周年 — 圖 11",
-   "箱根汤本 EVA 屋 10 周年 — 图 11",
-   "Hakone Yumoto Eva-ya 10th — Image 11",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 11",
-   "하코네 유모토 에바야10주년 — 이미지 11",
-   "Hakone Eva-ya 10º — Imagen 11",
-   "Hakone Eva-ya 10e — Image 11"
-  ],
-  "gal12": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 12",
-   "箱根湯本 EVA 屋 10 周年 — 圖 12",
-   "箱根汤本 EVA 屋 10 周年 — 图 12",
-   "Hakone Yumoto Eva-ya 10th — Image 12",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 12",
-   "하코네 유모토 에바야10주년 — 이미지 12",
-   "Hakone Eva-ya 10º — Imagen 12",
-   "Hakone Eva-ya 10e — Image 12"
-  ],
-  "gal13": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 13",
-   "箱根湯本 EVA 屋 10 周年 — 圖 13",
-   "箱根汤本 EVA 屋 10 周年 — 图 13",
-   "Hakone Yumoto Eva-ya 10th — Image 13",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 13",
-   "하코네 유모토 에바야10주년 — 이미지 13",
-   "Hakone Eva-ya 10º — Imagen 13",
-   "Hakone Eva-ya 10e — Image 13"
-  ],
-  "gal14": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 14",
-   "箱根湯本 EVA 屋 10 周年 — 圖 14",
-   "箱根汤本 EVA 屋 10 周年 — 图 14",
-   "Hakone Yumoto Eva-ya 10th — Image 14",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 14",
-   "하코네 유모토 에바야10주년 — 이미지 14",
-   "Hakone Eva-ya 10º — Imagen 14",
-   "Hakone Eva-ya 10e — Image 14"
-  ],
-  "gal15": [
-   "箱根湯本 EVA 屋 10 周年 — 圖 15",
-   "箱根湯本 EVA 屋 10 周年 — 圖 15",
-   "箱根汤本 EVA 屋 10 周年 — 图 15",
-   "Hakone Yumoto Eva-ya 10th — Image 15",
-   "箱根湯本えう゛ぁ屋10周年 — 画像 15",
-   "하코네 유모토 에바야10주년 — 이미지 15",
-   "Hakone Eva-ya 10º — Imagen 15",
-   "Hakone Eva-ya 10e — Image 15"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": null,
- "publishedStatus": "unconfirmed",
- "eventPeriod": {
-  "start": "2020-01-10",
-  "end": "2020-06-30"
- },
- "coverage": {
-  "sourceImages": 15,
-  "detailsChecked": true
- }
+  "updatedAt": "2026-12-26"
 }

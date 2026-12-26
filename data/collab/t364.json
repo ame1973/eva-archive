@@ -5,28 +5,45 @@
   "regions": [
     "jp"
   ],
-  "search": "Bandai Candy バンダイキャンディ EVANGELION PRIMOSTYLE2 プリモスタイル 食玩 candy toy デフォルメフィギュア アヤナミレイ 式波アスカ 真希波マリ 渚カヲル 碇シンジ 2021|cat.collab",
+  "search": "Bandai Candy バンダイキャンディ EVANGELION PRIMOSTYLE2 プリモスタイル 食玩 candy toy デフォルメフィギュア アヤナミレイ 式波アスカ 真希波マリ 渚カヲル 碇シンジ 2021 第1弾 2020-06-26 制服 school uniform|cat.collab",
   "searchIdx": 2288,
   "unconfirmed": false,
-  "titleFallback": "Bandai Candy EVANGELION PRIMOSTYLE2 食玩模型（2021）",
+  "titleFallback": "Bandai Candy EVANGELION PRIMOSTYLE 食玩模型系列（2020–2021）",
   "images": [
     {
       "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a186c2e320423e21770e83fdbfc1ce6c.webp",
       "alt": "PRIMOSTYLE2 五位駕駛員模型主視覺",
       "altKey": "alt",
-      "strip": 0
+      "strip": 0,
+      "stage": "2021-01-15"
     },
     {
       "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6919a863be81a263ca3bd0a73819c6b5.webp",
       "alt": "綾波麗（暫稱）模型與包裝盒",
       "altKey": "gal1",
-      "strip": 1
+      "strip": 1,
+      "stage": "2021-01-15"
     },
     {
       "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-16ef59a79597343594fd5bbdcc1b824f.webp",
       "alt": "五款模型全陣容",
       "altKey": "gal2",
-      "strip": 1
+      "strip": 1,
+      "stage": "2021-01-15"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a2266b940b21211ef52ae5fa8fc01f3.webp",
+      "alt": "PRIMOSTYLE 全5種：渚薰、碇真嗣、綾波麗、明日香、真希波",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2020-06-26"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c05d68f4a3e97ee0ffc1b7fef0317be6.webp",
+      "alt": "綾波麗模型與 PRIMOSTYLE 包裝盒",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2020-06-26"
     }
   ],
   "sources": [
@@ -39,32 +56,47 @@
       "href": "https://www.bandai.co.jp/candy/products/2021/4549660503415000.html",
       "label": "Bandai Candy",
       "publishedAt": null
+    },
+    {
+      "href": "https://www.eva-info.jp/9499",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-06-26"
+    },
+    {
+      "href": "https://www.bandai.co.jp/candy/products/2020/4549660464877000.html",
+      "label": "Bandai Candy",
+      "publishedAt": null
     }
   ],
   "extraCloseDiv": false,
-  "publishedAt": "2021-01-15",
+  "publishedAt": "2020-06-26",
   "publishedStatus": "provisional",
-  "releaseAt": "2021-01-18",
-  "eventPeriod": null,
+  "releaseAt": null,
+  "eventPeriod": {
+    "start": "2020-06-29",
+    "end": "2021-01-18"
+  },
   "coverage": {
-    "sourceImages": 3,
-    "detailsChecked": true
+    "sourceImages": 5,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch60: Vol.1 body image 02.jpg near-duplicate of header lineup, counted once per news eva-9499."
   },
   "related": [
-    "news:eva-12129"
+    "news:eva-12129",
+    "news:eva-9499"
   ],
   "addedAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-26",
   "i18n": {
     "t": [
-      "Bandai Candy EVANGELION PRIMOSTYLE2 食玩模型（2021）",
-      "Bandai Candy EVANGELION PRIMOSTYLE2 食玩模型（2021）",
-      "Bandai Candy EVANGELION PRIMOSTYLE2 食玩模型（2021）",
-      "Bandai Candy Evangelion Primostyle2 Candy Toy Figures (2021)",
-      "バンダイキャンディ EVANGELION PRIMOSTYLE2 食玩フィギュア（2021）",
-      "반다이 캔디 EVANGELION PRIMOSTYLE2 식완 피규어 (2021)",
-      "Figuras candy toy Evangelion Primostyle2 de Bandai Candy (2021)",
-      "Figurines candy toy Evangelion Primostyle2 de Bandai Candy (2021)"
+      "Bandai Candy EVANGELION PRIMOSTYLE 食玩模型系列（2020–2021）",
+      "Bandai Candy EVANGELION PRIMOSTYLE 食玩模型系列（2020–2021）",
+      "Bandai Candy EVANGELION PRIMOSTYLE 食玩模型系列（2020–2021）",
+      "Bandai Candy Evangelion Primostyle Candy Toy Figure Series (2020–2021)",
+      "バンダイキャンディ EVANGELION PRIMOSTYLE 食玩フィギュアシリーズ（2020–2021）",
+      "반다이 캔디 EVANGELION PRIMOSTYLE 식완 피규어 시리즈 (2020–2021)",
+      "Serie de figuras candy toy Evangelion Primostyle de Bandai Candy (2020–2021)",
+      "Série de figurines candy toy Evangelion Primostyle de Bandai Candy (2020–2021)"
     ],
     "o": [
       "Bandai Candy（バンダイキャンディ）",
@@ -77,24 +109,24 @@
       "Bandai Candy"
     ],
     "s": [
-      "Q 版食玩模型「EVANGELION PRIMOSTYLE2」全 5 種駕駛服造型，2021 年 1 月 18 日起在日本全國糖果賣場發售，每款 550 日圓（含稅）。",
-      "Q 版食玩模型「EVANGELION PRIMOSTYLE2」全 5 種駕駛服造型，2021 年 1 月 18 日起在日本全國糖果賣場發售，每款 550 日圓（含稅）。",
-      "Q 版食玩模型「EVANGELION PRIMOSTYLE2」全 5 种驾驶服造型，2021 年 1 月 18 日起在日本全国糖果卖场发售，每款 550 日元（含税）。",
-      "Deformed candy-toy figures Evangelion Primostyle2, five plugsuited types, went on sale in candy aisles across Japan from 18 January 2021 at ¥550 each tax included.",
-      "デフォルメ食玩フィギュア「EVANGELION PRIMOSTYLE2」プラグスーツ姿全5種が、2021年1月18日から全国菓子売場で発売され、各550円（税込）だった。",
-      "디포르메 식완 피규어 ‘EVANGELION PRIMOSTYLE2’ 플러그슈트 모습 전 5종이 2021년 1월 18일부터 전국 과자 매장에서 발매됐고 각 550엔(세금 포함)이었다.",
-      "Las figuras candy toy deformadas Evangelion Primostyle2, cinco tipos con plugsuit, salieron en pasillos de dulces de todo Japón desde el 18 de enero de 2021 a 550 yenes cada una con impuestos.",
-      "Les figurines candy toy déformées Evangelion Primostyle2, cinq types en plugsuit, sont sorties dans les rayons confiserie de tout le Japon dès le 18 janvier 2021 à 550 yens pièce taxes incluses."
+      "Bandai Candy Q 版食玩模型「EVANGELION PRIMOSTYLE」第 1 彈 2020 年 6 月 29 日、第 2 彈 PRIMOSTYLE2 2021 年 1 月 18 日先後在日本全國糖果賣場發售，每彈全 5 種。",
+      "Bandai Candy Q 版食玩模型「EVANGELION PRIMOSTYLE」第 1 彈 2020 年 6 月 29 日、第 2 彈 PRIMOSTYLE2 2021 年 1 月 18 日先後在日本全國糖果賣場發售，每彈全 5 種。",
+      "Bandai Candy Q 版食玩模型「EVANGELION PRIMOSTYLE」第 1 弹 2020 年 6 月 29 日、第 2 弹 PRIMOSTYLE2 2021 年 1 月 18 日先后在日本全国糖果卖场发售，每弹全 5 种。",
+      "Bandai Candy's deformed candy-toy line Evangelion Primostyle launched with Vol. 1 on 29 June 2020 and Primostyle2 on 18 January 2021 in candy aisles across Japan, five types per wave.",
+      "バンダイキャンディのデフォルメ食玩フィギュア「EVANGELION PRIMOSTYLE」第1弾が2020年6月29日、第2弾PRIMOSTYLE2が2021年1月18日に全国菓子売場で発売され、各弾全5種だった。",
+      "반다이 캔디의 디포르메 식완 피규어 ‘EVANGELION PRIMOSTYLE’ 제1탄이 2020년 6월 29일, 제2탄 PRIMOSTYLE2가 2021년 1월 18일 전국 과자 매장에서 발매됐고 각 탄 전 5종이었다.",
+      "La línea de figuras candy toy deformadas Evangelion Primostyle de Bandai Candy debutó con el vol. 1 el 29 de junio de 2020 y Primostyle2 el 18 de enero de 2021 en pasillos de dulces de todo Japón, cinco tipos por oleada.",
+      "La gamme de figurines candy toy déformées Evangelion Primostyle de Bandai Candy a débuté avec le vol. 1 le 29 juin 2020 puis Primostyle2 le 18 janvier 2021 dans les rayons confiserie de tout le Japon, cinq modèles par vague."
     ],
     "p": [
-      "<h4>聯動概要</h4><p>Q 版食玩模型「EVANGELION PRIMOSTYLE2」2021 年 1 月 18 日起在日本全國糖果賣場等發售，官方 1 月 15 日公布；全長約 65mm，精密造形與塗裝，全 5 種可自選款式，本彈全員穿著駕駛服。</p><h4>內容與展開</h4><p>陣容為 1. 綾波麗（暫稱）、2. 式波・明日香・蘭格雷、3. 真希波・真理・伊拉絲多莉亞斯、4. 渚薰、5. 碇真嗣。內容為上色模型 1 組（全 5 種）加香口膠 1 粒，售價 500 日圓（未稅）／550 日圓（含稅，Bandai 建議零售價），對象年齡 15 歲以上。販售地點為全國量販店糖果賣場等，各店開始販售日期可能不同，圖片與實物可能略有差異。</p><h4>2021-01-15｜公布，1 月 18 日發售</h4><p>2021 年 1 月 15 日公布全 5 種陣容，1 月 18 日起在全國糖果賣場發售，階段記錄見<a href=\"/news/eva-12129/\">2021 年 1 月 15 日記錄</a>。</p>",
-      "<h4>聯動概要</h4><p>Q 版食玩模型「EVANGELION PRIMOSTYLE2」2021 年 1 月 18 日起在日本全國糖果賣場等發售，官方 1 月 15 日公布；全長約 65mm，精密造形與塗裝，全 5 種可自選款式，本彈全員穿著駕駛服。</p><h4>內容與展開</h4><p>陣容為 1. 綾波麗（暫稱）、2. 式波・明日香・蘭格雷、3. 真希波・真理・伊拉絲多莉亞斯、4. 渚薰、5. 碇真嗣。內容為上色模型 1 組（全 5 種）加香口膠 1 粒，售價 500 日圓（未稅）／550 日圓（含稅，Bandai 建議零售價），對象年齡 15 歲以上。販售地點為全國量販店糖果賣場等，各店開始販售日期可能不同，圖片與實物可能略有差異。</p><h4>2021-01-15｜公布，1 月 18 日發售</h4><p>2021 年 1 月 15 日公布全 5 種陣容，1 月 18 日起在全國糖果賣場發售，階段記錄見<a href=\"/news/eva-12129/\">2021 年 1 月 15 日記錄</a>。</p>",
-      "<h4>联动概要</h4><p>Q 版食玩模型「EVANGELION PRIMOSTYLE2」2021 年 1 月 18 日起在日本全国糖果卖场等发售，官方 1 月 15 日公布；全长约 65mm，精密造形与涂装，全 5 种可自选款式，本弹全员穿著驾驶服。</p><h4>内容与展开</h4><p>阵容为 1. 绫波丽（暂称）、2. 式波・明日香・兰格雷、3. 真希波・真理・伊拉丝多莉亚斯、4. 渚薰、5. 碇真嗣。内容为上色模型 1 组（全 5 种）加香口胶 1 粒，售价 500 日元（未税）／550 日元（含税，Bandai 建议零售价），对象年龄 15 岁以上。贩售地点为全国量贩店糖果卖场等，各店开始贩售日期可能不同，图片与实物可能略有差异。</p><h4>2021-01-15｜公布，1 月 18 日发售</h4><p>2021 年 1 月 15 日公布全 5 种阵容，1 月 18 日起在全国糖果卖场发售，阶段记录见<a href=\"/news/eva-12129/\">2021 年 1 月 15 日记录</a>。</p>",
-      "<h4>Collaboration overview</h4><p>Deformed candy-toy figures Evangelion Primostyle2 went on sale in candy aisles across Japan from 18 January 2021, announced on 15 January; about 65mm tall with detailed sculpting and paint, five types to choose from, all in plugsuits in this wave.</p><h4>Contents</h4><p>The lineup was 1. Rei Ayanami (tentative name), 2. Asuka Shikinami Langley, 3. Mari Makinami Illustrious, 4. Kaworu Nagisa and 5. Shinji Ikari. Contents were one painted figure set (five types) plus one piece of chewing gum, priced ¥500 before tax / ¥550 tax included (Bandai suggested retail price), for ages 15 and over. Sold in candy aisles of mass retailers nationwide and elsewhere; start dates could vary by store and images could differ slightly from the product.</p><h4>2021-01-15｜Announced, on sale 18 January</h4><p>The five-type lineup was announced on 15 January 2021 and sold in candy aisles nationwide from 18 January; see the <a href=\"/news/eva-12129/\">15 January 2021 record</a>.</p>",
-      "<h4>コラボ概要</h4><p>デフォルメ食玩フィギュア「EVANGELION PRIMOSTYLE2」が2021年1月18日から全国菓子売場などで発売され、1月15日に発表された。全長約65mm、精密な造形と塗装、全5種から選べ、本弾は全員プラグスーツ姿だった。</p><h4>内容と展開</h4><p>ラインナップは1. アヤナミレイ（仮称）、2. 式波・アスカ・ラングレー、3. 真希波・マリ・イラストリアス、4. 渚カヲル、5. 碇シンジ。内容は彩色フィギュア1セット（全5種）とガム1粒、価格500円（税別）／550円（税込、バンダイ希望小売価格）、対象年齢15歳以上。販売は全国量販店菓子売場などで、各店の開始日は異なる場合があり、画像と実物は多少異なる場合があった。</p><h4>2021-01-15｜発表、1月18日発売</h4><p>2021年1月15日に全5種ラインナップが発表され、1月18日から全国菓子売場で発売された。段階記録は<a href=\"/news/eva-12129/\">2021年1月15日の記録</a>。</p>",
-      "<h4>콜라보 개요</h4><p>디포르메 식완 피규어 ‘EVANGELION PRIMOSTYLE2’가 2021년 1월 18일부터 전국 과자 매장 등에서 발매됐고 1월 15일 발표됐다. 전장 약 65mm, 정밀한 조형과 도장, 전 5종 중 선택할 수 있었고 이번 탄은 전원 플러그슈트 모습이었다.</p><h4>내용과 전개</h4><p>라인업은 1. 아야나미 레이(가칭), 2. 시키나미 아스카 랑그레이, 3. 마키나미 마리 일러스트리어스, 4. 나기사 카오루, 5. 이카리 신지. 내용은 채색 피규어 1세트(전 5종)와 껌 1개, 가격 500엔(세금 별도)/550엔(세금 포함, 반다이 권장 소매가), 대상 연령 15세 이상. 판매는 전국 양판점 과자 매장 등으로 각 점포 시작일은 다를 수 있었고 이미지와 실물은 다소 다를 수 있었다.</p><h4>2021-01-15｜발표, 1월 18일 발매</h4><p>2021년 1월 15일 전 5종 라인업이 발표됐고 1월 18일부터 전국 과자 매장에서 발매됐다. 단계 기록은 <a href=\"/news/eva-12129/\">2021년 1월 15일 기록</a>.</p>",
-      "<h4>Resumen de la colaboración</h4><p>Las figuras candy toy deformadas Evangelion Primostyle2 salieron en pasillos de dulces de todo Japón desde el 18 de enero de 2021, anunciadas el 15 de enero; unos 65 mm, escultura y pintura detalladas, cinco tipos a elegir, todos con plugsuit en esta oleada.</p><h4>Contenido y desarrollo</h4><p>La serie era 1. Rei Ayanami (nombre provisional), 2. Asuka Shikinami Langley, 3. Mari Makinami Illustrious, 4. Kaworu Nagisa y 5. Shinji Ikari. Contenido: un set de figura pintada (cinco tipos) y un chicle, 500 yenes sin impuestos / 550 con impuestos (precio sugerido Bandai), para mayores de 15 años. Venta en pasillos de dulces de grandes minoristas de todo el país y otros puntos; las fechas podían variar por tienda y las imágenes diferir ligeramente del producto.</p><h4>2021-01-15｜Anunciado, a la venta el 18 de enero</h4><p>La serie de cinco tipos se anunció el 15 de enero de 2021 y se vendió en pasillos de dulces de todo el país desde el 18 de enero; véase el <a href=\"/news/eva-12129/\">registro del 15 de enero de 2021</a>.</p>",
-      "<h4>Aperçu de la collaboration</h4><p>Les figurines candy toy déformées Evangelion Primostyle2 sont sorties dans les rayons confiserie de tout le Japon dès le 18 janvier 2021, annoncées le 15 janvier ; environ 65 mm, sculpture et peinture détaillées, cinq types au choix, tous en plugsuit dans cette vague.</p><h4>Contenu et déroulement</h4><p>La série comprenait 1. Rei Ayanami (nom provisoire), 2. Asuka Shikinami Langley, 3. Mari Makinami Illustrious, 4. Kaworu Nagisa et 5. Shinji Ikari. Contenu : un set de figurine peinte (cinq types) et un chewing-gum, 500 yens hors taxes / 550 taxes incluses (prix conseillé Bandai), dès 15 ans. Vente dans les rayons confiserie des grandes surfaces de tout le pays et ailleurs ; dates variables selon les magasins et images pouvant différer légèrement du produit.</p><h4>2021-01-15｜Annoncé, en vente le 18 janvier</h4><p>La série de cinq types a été annoncée le 15 janvier 2021 et vendue dans les rayons confiserie de tout le pays dès le 18 janvier ; voir le <a href=\"/news/eva-12129/\">record du 15 janvier 2021</a>.</p>"
+      "<h4>聯動概要</h4><p>「EVANGELION PRIMOSTYLE」是 Bandai Candy 的 Q 版食玩模型系列，全長約 65mm，造型與塗裝精密，每彈全 5 種可自選款式，內容為上色模型 1 組加香口膠 1 粒。第 1 彈 2020 年 6 月 29 日發售，渚薰、碇真嗣、綾波麗穿校服，明日香、真希波穿駕駛服；第 2 彈「PRIMOSTYLE2」2021 年 1 月 18 日發售，全員改穿駕駛服。兩彈均在日本全國糖果賣場等發售。</p><h4>內容與展開</h4><p>陣容為 1. 綾波麗（暫稱）、2. 式波・明日香・蘭格雷、3. 真希波・真理・伊拉絲多莉亞斯、4. 渚薰、5. 碇真嗣。內容為上色模型 1 組（全 5 種）加香口膠 1 粒，售價 500 日圓（未稅）／550 日圓（含稅，Bandai 建議零售價），對象年齡 15 歲以上。販售地點為全國量販店糖果賣場等，各店開始販售日期可能不同，圖片與實物可能略有差異。</p><h4>2021-01-15｜公布，1 月 18 日發售</h4><p>2021 年 1 月 15 日公布全 5 種陣容，1 月 18 日起在全國糖果賣場發售，階段記錄見<a href=\"/news/eva-12129/\">2021 年 1 月 15 日記錄</a>。</p><h4>2020-06-26｜第 1 彈公布，6 月 29 日發售</h4><p>新系列第 1 彈 2020 年 6 月 26 日公布，同月 29 日（星期一）在全國糖果賣場等發售，全 5 種一套 500 日圓（未稅）附香口膠 1 粒；主圖由左至右為渚薰、碇真嗣、綾波麗、明日香與真希波。階段記錄見<a href=\"/news/eva-9499/\">2020 年 6 月 26 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>「EVANGELION PRIMOSTYLE」是 Bandai Candy 的 Q 版食玩模型系列，全長約 65mm，造型與塗裝精密，每彈全 5 種可自選款式，內容為上色模型 1 組加香口膠 1 粒。第 1 彈 2020 年 6 月 29 日發售，渚薰、碇真嗣、綾波麗穿校服，明日香、真希波穿駕駛服；第 2 彈「PRIMOSTYLE2」2021 年 1 月 18 日發售，全員改穿駕駛服。兩彈均在日本全國糖果賣場等發售。</p><h4>內容與展開</h4><p>陣容為 1. 綾波麗（暫稱）、2. 式波・明日香・蘭格雷、3. 真希波・真理・伊拉絲多莉亞斯、4. 渚薰、5. 碇真嗣。內容為上色模型 1 組（全 5 種）加香口膠 1 粒，售價 500 日圓（未稅）／550 日圓（含稅，Bandai 建議零售價），對象年齡 15 歲以上。販售地點為全國量販店糖果賣場等，各店開始販售日期可能不同，圖片與實物可能略有差異。</p><h4>2021-01-15｜公布，1 月 18 日發售</h4><p>2021 年 1 月 15 日公布全 5 種陣容，1 月 18 日起在全國糖果賣場發售，階段記錄見<a href=\"/news/eva-12129/\">2021 年 1 月 15 日記錄</a>。</p><h4>2020-06-26｜第 1 彈公布，6 月 29 日發售</h4><p>新系列第 1 彈 2020 年 6 月 26 日公布，同月 29 日（星期一）在全國糖果賣場等發售，全 5 種一套 500 日圓（未稅）附香口膠 1 粒；主圖由左至右為渚薰、碇真嗣、綾波麗、明日香與真希波。階段記錄見<a href=\"/news/eva-9499/\">2020 年 6 月 26 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>「EVANGELION PRIMOSTYLE」是 Bandai Candy 的 Q 版食玩模型系列，全长约 65mm，造型与涂装精密，每弹全 5 种可自选款式，内容为上色模型 1 组加口香糖 1 粒。第 1 弹 2020 年 6 月 29 日发售，渚薰、碇真嗣、绫波丽穿校服，明日香、真希波穿驾驶服；第 2 弹「PRIMOSTYLE2」2021 年 1 月 18 日发售，全员改穿驾驶服。两弹均在日本全国糖果卖场等发售。</p><h4>内容与展开</h4><p>阵容为 1. 绫波丽（暂称）、2. 式波・明日香・兰格雷、3. 真希波・真理・伊拉丝多莉亚斯、4. 渚薰、5. 碇真嗣。内容为上色模型 1 组（全 5 种）加香口胶 1 粒，售价 500 日元（未税）／550 日元（含税，Bandai 建议零售价），对象年龄 15 岁以上。贩售地点为全国量贩店糖果卖场等，各店开始贩售日期可能不同，图片与实物可能略有差异。</p><h4>2021-01-15｜公布，1 月 18 日发售</h4><p>2021 年 1 月 15 日公布全 5 种阵容，1 月 18 日起在全国糖果卖场发售，阶段记录见<a href=\"/news/eva-12129/\">2021 年 1 月 15 日记录</a>。</p><h4>2020-06-26｜第 1 弹公布，6 月 29 日发售</h4><p>新系列第 1 弹 2020 年 6 月 26 日公布，同月 29 日（星期一）在全国糖果卖场等发售，全 5 种一套 500 日元（未税）附口香糖 1 粒；主图由左至右为渚薰、碇真嗣、绫波丽、明日香与真希波。阶段记录见<a href=\"/news/eva-9499/\">2020 年 6 月 26 日记录</a>。</p>",
+      "<h4>Collaboration overview</h4><p>Evangelion Primostyle was Bandai Candy's deformed candy-toy figure line, about 65 mm tall with detailed sculpting and paint; each wave had five selectable types, containing one painted figure set and one piece of gum. Vol. 1 went on sale on 29 June 2020, with Kaworu, Shinji and Rei in school uniforms and Asuka and Mari in plugsuits; Primostyle2 followed on 18 January 2021 with all five in plugsuits. Both waves were sold in candy aisles across Japan.</p><h4>Contents</h4><p>The lineup was 1. Rei Ayanami (tentative name), 2. Asuka Shikinami Langley, 3. Mari Makinami Illustrious, 4. Kaworu Nagisa and 5. Shinji Ikari. Contents were one painted figure set (five types) plus one piece of chewing gum, priced ¥500 before tax / ¥550 tax included (Bandai suggested retail price), for ages 15 and over. Sold in candy aisles of mass retailers nationwide and elsewhere; start dates could vary by store and images could differ slightly from the product.</p><h4>2021-01-15｜Announced, on sale 18 January</h4><p>The five-type lineup was announced on 15 January 2021 and sold in candy aisles nationwide from 18 January; see the <a href=\"/news/eva-12129/\">15 January 2021 record</a>.</p><h4>2020-06-26｜Vol. 1 announced, on sale 29 June</h4><p>The new line's Vol. 1 was announced on 26 June 2020 and went on sale on Monday 29 June in candy aisles nationwide, all five types as a set for ¥500 before tax with one piece of gum; the key image showed Kaworu, Shinji, Rei, Asuka and Mari from left to right. See the <a href=\"/news/eva-9499/\">26 June 2020 record</a>.</p>",
+      "<h4>コラボ概要</h4><p>「EVANGELION PRIMOSTYLE」はバンダイキャンディのデフォルメ食玩フィギュアシリーズで、全長約65mm、造形と彩色にこだわり、各弾全5種から選べ、彩色フィギュア1セットとガム1粒入りだった。第1弾は2020年6月29日発売で渚カヲル・碇シンジ・綾波レイが制服、アスカ・マリがプラグスーツ姿、第2弾「PRIMOSTYLE2」は2021年1月18日発売で全員プラグスーツ姿となった。両弾とも全国菓子売場などで発売された。</p><h4>内容と展開</h4><p>ラインナップは1. アヤナミレイ（仮称）、2. 式波・アスカ・ラングレー、3. 真希波・マリ・イラストリアス、4. 渚カヲル、5. 碇シンジ。内容は彩色フィギュア1セット（全5種）とガム1粒、価格500円（税別）／550円（税込、バンダイ希望小売価格）、対象年齢15歳以上。販売は全国量販店菓子売場などで、各店の開始日は異なる場合があり、画像と実物は多少異なる場合があった。</p><h4>2021-01-15｜発表、1月18日発売</h4><p>2021年1月15日に全5種ラインナップが発表され、1月18日から全国菓子売場で発売された。段階記録は<a href=\"/news/eva-12129/\">2021年1月15日の記録</a>。</p><h4>2020-06-26｜第1弾発表、6月29日発売</h4><p>新シリーズ第1弾は2020年6月26日に発表され、同月29日（月）に全国菓子売場などで発売された。全5種セット500円（税別）でガム1粒入り、メイン画像は左から渚カヲル、碇シンジ、綾波レイ、アスカ、真希波・マリだった。段階記録は<a href=\"/news/eva-9499/\">2020年6月26日の記録</a>を参照。</p>",
+      "<h4>콜라보 개요</h4><p>‘EVANGELION PRIMOSTYLE’은 반다이 캔디의 디포르메 식완 피규어 시리즈로 전장 약 65mm, 정밀한 조형과 도색, 각 탄 전 5종 선택 가능, 채색 피규어 1세트와 껌 1개가 들어 있었다. 제1탄은 2020년 6월 29일 발매돼 카오루·신지·레이가 교복, 아스카·마리가 플러그슈트 차림이었고, 제2탄 ‘PRIMOSTYLE2’는 2021년 1월 18일 발매돼 전원 플러그슈트 차림이었다. 두 탄 모두 전국 과자 매장 등에서 발매됐다.</p><h4>내용과 전개</h4><p>라인업은 1. 아야나미 레이(가칭), 2. 시키나미 아스카 랑그레이, 3. 마키나미 마리 일러스트리어스, 4. 나기사 카오루, 5. 이카리 신지. 내용은 채색 피규어 1세트(전 5종)와 껌 1개, 가격 500엔(세금 별도)/550엔(세금 포함, 반다이 권장 소매가), 대상 연령 15세 이상. 판매는 전국 양판점 과자 매장 등으로 각 점포 시작일은 다를 수 있었고 이미지와 실물은 다소 다를 수 있었다.</p><h4>2021-01-15｜발표, 1월 18일 발매</h4><p>2021년 1월 15일 전 5종 라인업이 발표됐고 1월 18일부터 전국 과자 매장에서 발매됐다. 단계 기록은 <a href=\"/news/eva-12129/\">2021년 1월 15일 기록</a>.</p><h4>2020-06-26｜제1탄 발표, 6월 29일 발매</h4><p>새 시리즈 제1탄은 2020년 6월 26일 발표돼 같은 달 29일(월) 전국 과자 매장 등에서 발매됐고, 전 5종 세트 500엔(세금 별도)에 껌 1개가 들어 있었다. 메인 이미지는 왼쪽부터 카오루, 신지, 레이, 아스카, 마리였다. 단계 기록은 <a href=\"/news/eva-9499/\">2020년 6월 26일 기록</a> 참조.</p>",
+      "<h4>Resumen de la colaboración</h4><p>Evangelion Primostyle fue la línea de figuras candy toy deformadas de Bandai Candy, de unos 65 mm, con escultura y pintura detalladas; cada oleada tenía cinco tipos a elegir, con un set de figura pintada y un chicle. El vol. 1 salió el 29 de junio de 2020, con Kaworu, Shinji y Rei en uniforme escolar y Asuka y Mari con plugsuit; Primostyle2 llegó el 18 de enero de 2021 con los cinco en plugsuit. Ambas oleadas se vendieron en pasillos de dulces de todo Japón.</p><h4>Contenido y desarrollo</h4><p>La serie era 1. Rei Ayanami (nombre provisional), 2. Asuka Shikinami Langley, 3. Mari Makinami Illustrious, 4. Kaworu Nagisa y 5. Shinji Ikari. Contenido: un set de figura pintada (cinco tipos) y un chicle, 500 yenes sin impuestos / 550 con impuestos (precio sugerido Bandai), para mayores de 15 años. Venta en pasillos de dulces de grandes minoristas de todo el país y otros puntos; las fechas podían variar por tienda y las imágenes diferir ligeramente del producto.</p><h4>2021-01-15｜Anunciado, a la venta el 18 de enero</h4><p>La serie de cinco tipos se anunció el 15 de enero de 2021 y se vendió en pasillos de dulces de todo el país desde el 18 de enero; véase el <a href=\"/news/eva-12129/\">registro del 15 de enero de 2021</a>.</p><h4>2020-06-26｜Vol. 1 anunciado, a la venta el 29 de junio</h4><p>El vol. 1 de la nueva línea se anunció el 26 de junio de 2020 y salió el lunes 29 de junio en pasillos de dulces de todo el país, los cinco tipos en set por 500 yenes sin impuestos con un chicle; la imagen principal mostraba a Kaworu, Shinji, Rei, Asuka y Mari de izquierda a derecha. Véase el <a href=\"/news/eva-9499/\">registro del 26 de junio de 2020</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>Evangelion Primostyle était la gamme de figurines candy toy déformées de Bandai Candy, d'environ 65 mm, à la sculpture et peinture soignées ; chaque vague comptait cinq modèles au choix, avec un set de figurine peinte et un chewing-gum. Le vol. 1 est sorti le 29 juin 2020, Kaworu, Shinji et Rei en uniforme scolaire, Asuka et Mari en plugsuit ; Primostyle2 a suivi le 18 janvier 2021 avec les cinq en plugsuit. Les deux vagues ont été vendues dans les rayons confiserie de tout le Japon.</p><h4>Contenu et déroulement</h4><p>La série comprenait 1. Rei Ayanami (nom provisoire), 2. Asuka Shikinami Langley, 3. Mari Makinami Illustrious, 4. Kaworu Nagisa et 5. Shinji Ikari. Contenu : un set de figurine peinte (cinq types) et un chewing-gum, 500 yens hors taxes / 550 taxes incluses (prix conseillé Bandai), dès 15 ans. Vente dans les rayons confiserie des grandes surfaces de tout le pays et ailleurs ; dates variables selon les magasins et images pouvant différer légèrement du produit.</p><h4>2021-01-15｜Annoncé, en vente le 18 janvier</h4><p>La série de cinq types a été annoncée le 15 janvier 2021 et vendue dans les rayons confiserie de tout le pays dès le 18 janvier ; voir le <a href=\"/news/eva-12129/\">record du 15 janvier 2021</a>.</p><h4>2020-06-26｜Vol. 1 annoncé, en vente le 29 juin</h4><p>Le vol. 1 de la nouvelle gamme a été annoncé le 26 juin 2020 et mis en vente le lundi 29 juin dans les rayons confiserie du pays, les cinq modèles en set à 500 yens hors taxes avec un chewing-gum ; l'image principale montrait Kaworu, Shinji, Rei, Asuka et Mari de gauche à droite. Voir le <a href=\"/news/eva-9499/\">compte rendu du 26 juin 2020</a>.</p>"
     ],
     "alt": [
       "PRIMOSTYLE2 五位駕駛員模型主視覺",
@@ -125,6 +157,26 @@
       "피규어 5종 전체 라인업",
       "Serie completa de cinco figuras",
       "Série complète des cinq figurines"
+    ],
+    "gal3": [
+      "PRIMOSTYLE 全5種：渚薰、碇真嗣、綾波麗、明日香、真希波",
+      "PRIMOSTYLE 全5種：渚薰、碇真嗣、綾波麗、明日香、真希波",
+      "PRIMOSTYLE 全5种：渚薰、碇真嗣、绫波丽、明日香、真希波",
+      "PRIMOSTYLE all 5 types: Kaworu, Shinji, Rei, Asuka and Mari",
+      "PRIMOSTYLE全5種：渚カヲル、碇シンジ、綾波レイ、アスカ、マリ",
+      "PRIMOSTYLE 전 5종: 카오루, 신지, 레이, 아스카, 마리",
+      "PRIMOSTYLE los 5 tipos: Kaworu, Shinji, Rei, Asuka y Mari",
+      "PRIMOSTYLE les 5 modèles : Kaworu, Shinji, Rei, Asuka et Mari"
+    ],
+    "gal4": [
+      "綾波麗模型與 PRIMOSTYLE 包裝盒",
+      "綾波麗模型與 PRIMOSTYLE 包裝盒",
+      "绫波丽模型与 PRIMOSTYLE 包装盒",
+      "Rei figure and PRIMOSTYLE box",
+      "綾波レイのフィギュアとPRIMOSTYLEパッケージ",
+      "레이 피규어와 PRIMOSTYLE 패키지",
+      "Figura de Rei y caja PRIMOSTYLE",
+      "Figurine de Rei et boîte PRIMOSTYLE"
     ]
   }
 }
