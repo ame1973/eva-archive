@@ -1,87 +1,206 @@
 {
- "id": "eva-9804",
- "publishedAt": "2020-07-17",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/9804",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-07-17"
-  }
- ],
- "category": "food",
- "regions": [
-  "jp"
- ],
- "search": "25 週年福音戰士與 Beck's Coffee Shop 的「站內補完計劃」 25th-Anniversary Evangelion × Beck's Coffee Shop Station Instrumentality Project 25周年エヴァンゲリオンとベックスコーヒーショップの駅ナカ補完計画|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/9804",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 7 月 17 日",
-   "2020 年 7 月 17 日",
-   "2020 年 7 月 17 日",
-   "17 Jul 2020",
-   "2020年7月17日",
-   "2020년 7월 17일",
-   "17 jul 2020",
-   "17 juil. 2020"
+  "id": "eva-9804",
+  "publishedAt": "2020-07-17",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-08-03",
+    "end": null
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/9804",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-07-17"
+    }
   ],
-  "t": [
-   "25 週年福音戰士與 Beck's Coffee Shop 的「站內補完計劃」",
-   "25 週年福音戰士同 Beck's Coffee Shop 的「站內補完計劃」",
-   "25 周年福音战士与 Beck's Coffee Shop 的“站内补完计划”",
-   "25th-Anniversary Evangelion × Beck's Coffee Shop Station Instrumentality Project",
-   "25周年エヴァンゲリオンとベックスコーヒーショップの駅ナカ補完計画",
-   "25주년 에반게리온과 벡스 커피숍의 역내 보완계획",
-   "Proyecto de Complementación en Estaciones: Evangelion × Beck's Coffee Shop 25.º aniversario",
-   "Projet de complémentarité en gare: Evangelion × Beck's Coffee Shop 25e anniversaire"
+  "category": "food",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "Beck's Coffee Shop 25 週年聯動以新繪綾波麗為主視覺，推出檸檬特飲、掛耳咖啡、水樽、飲品券及聯名杯共 5 項企劃。",
-   "Beck's Coffee Shop 25 週年聯動以新繪綾波麗為主視覺，推出檸檬特飲、掛耳咖啡、水樽、飲品券同聯名杯共 5 項企劃。",
-   "Beck's Coffee Shop 25 周年联动以新绘绫波丽为主视觉，推出柠檬特饮、挂耳咖啡、水樽、饮品券及联名杯共 5 项企划。",
-   "Beck's Coffee Shop 25th-anniversary collaboration, key visual Rei Ayanami, offered lemonade, drip coffee, bottle, drink tickets and collaboration cups.",
-   "ベックスコーヒーショップ25周年コラボが描き下ろし綾波レイをメインビジュアルに、レモネード、ドリップバッグ、ボトル、回数券、コラボカップの5企画を展開した。",
-   "벡스 커피숍 25주년 콜라보가 신규 아야나미 레이를 메인 비주얼로 레모네이드, 드립백, 보틀, 회수권, 콜라보 컵 5개 기획을 전개했다.",
-   "Colaboración 25.º aniversario de Beck's con Rei Ayanami: limonada, café drip, botella, vales de bebida y vasos.",
-   "Collaboration 25e anniversaire de Beck's avec Rei Ayanami: limonade, café drip, bouteille, tickets boisson et gobelets."
+  "search": "Beck's Coffee Shop ベックスコーヒーショップ 站內補完計劃 駅ナカ補完計画 綾波麗 綾波レイ 檸檬特飲 オリジナルレモネード 掛耳咖啡 ドリップバッグ 水樽 ボトル 飲品券 ドリンク回数券 聯名杯 コラボカップ THERMOS #evainfo |cat.news",
+  "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-81c874ac369ac372c9124011d0452264.webp",
+  "link": "https://www.eva-info.jp/9804",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 7 月 17 日",
+      "2020 年 7 月 17 日",
+      "2020 年 7 月 17 日",
+      "17 Jul 2020",
+      "2020年7月17日",
+      "2020년 7월 17일",
+      "17 jul 2020",
+      "17 juil. 2020"
+    ],
+    "t": [
+      "25 週年福音戰士與 Beck's Coffee Shop 的「站內補完計劃」",
+      "25 週年福音戰士與 Beck's Coffee Shop 的「站內補完計劃」",
+      "25 周年福音战士与 Beck's Coffee Shop 的“站内补完计划”",
+      "25th-Anniversary Evangelion × Beck's Coffee Shop Station Instrumentality Project",
+      "25周年エヴァンゲリオンとベックスコーヒーショップの駅ナカ補完計画",
+      "25주년 에반게리온과 벡스 커피숍의 역내 보완계획",
+      "Proyecto de Complementación en Estaciones: Evangelion × Beck's Coffee Shop 25.º aniversario",
+      "Projet de complémentarité en gare: Evangelion × Beck's Coffee Shop 25e anniversaire"
+    ],
+    "short": [
+      "Beck's Coffee Shop 25 週年聯動以新繪綾波麗為主視覺，推出檸檬特飲、掛耳咖啡、水樽、飲品券及聯名杯共 5 項企劃。",
+      "Beck's Coffee Shop 25 週年聯動以新繪綾波麗為主視覺，推出檸檬特飲、掛耳咖啡、水樽、飲品券及聯名杯共 5 項企劃。",
+      "Beck's Coffee Shop 25 周年联动以新绘绫波丽为主视觉，推出柠檬特饮、挂耳咖啡、水樽、饮品券及联名杯共 5 项企划。",
+      "Beck's Coffee Shop 25th-anniversary collaboration, key visual Rei Ayanami, offered lemonade, drip coffee, bottle, drink tickets and collaboration cups.",
+      "ベックスコーヒーショップ25周年コラボが描き下ろし綾波レイをメインビジュアルに、レモネード、ドリップバッグ、ボトル、回数券、コラボカップの5企画を展開した。",
+      "벡스 커피숍 25주년 콜라보가 신규 아야나미 레이를 메인 비주얼로 레모네이드, 드립백, 보틀, 회수권, 콜라보 컵 5개 기획을 전개했다.",
+      "Colaboración 25.º aniversario de Beck's con Rei Ayanami: limonada, café drip, botella, vales de bebida y vasos.",
+      "Collaboration 25e anniversaire de Beck's avec Rei Ayanami: limonade, café drip, bouteille, tickets boisson et gobelets."
+    ],
+    "full": [
+      "<h4>概要</h4><p>同於2020年迎來25週年的福音戰士與Beck's Coffee Shop（ベックスコーヒーショップ），以專為此企劃新繪的「綾波麗×Beck's Coffee Shop」為主視覺，推出「站內補完計劃」共5項企劃。主圖標示2020年8月3日（星期一）起。Beck's Coffee Shop為JR東日本以車站內為中心展開的咖啡店，於7月20日迎來25週年。以下價格均含稅。</p><h4>詳情</h4><p>（1）各店不同的原創檸檬特飲全3種（初號機、綾波麗、明日香圖案），各490日圓，附數量限定杯墊，杯墊共5款（真嗣、薰、真理、麗、明日香）隨機一款、不可選，以限定外帶杯提供。（2）掛耳咖啡同圖3包套裝780日圓，各店圖案不同，附新繪杯墊；網店另有全3種完整套裝9包（3種×3包）2,340日圓，附網店限定杯墊。（3）25週年紀念水樽3,980日圓，黑（初號機）與白（NERV）2色設計不同，圖中為THERMOS，各色限定480個，於網店發售，店舖發售當時未定。（4）飲品回數券6張裝1,250日圓，各店不同全5種（麗、明日香、真嗣、薰、真理）期間限定設計。（5）店舖購買原創檸檬特飲或中杯冰飲時，以25週年原創聯名外帶杯提供。</p><h4>相關資訊</h4><p>販售店舖與詳情見Beck's Coffee Shop網站。當時官方註明以顧客與員工安全為優先，企劃或各店可能未預告中止或延期。</p>",
+      "<h4>概要</h4><p>同於2020年迎來25週年的福音戰士與Beck's Coffee Shop（ベックスコーヒーショップ），以專為此企劃新繪的「綾波麗×Beck's Coffee Shop」為主視覺，推出「站內補完計劃」共5項企劃。主圖標示2020年8月3日（星期一）起。Beck's Coffee Shop為JR東日本以車站內為中心展開的咖啡店，於7月20日迎來25週年。以下價格均含稅。</p><h4>詳情</h4><p>（1）各店不同的原創檸檬特飲全3種（初號機、綾波麗、明日香圖案），各490日圓，附數量限定杯墊，杯墊共5款（真嗣、薰、真理、麗、明日香）隨機一款、不可選，以限定外帶杯提供。（2）掛耳咖啡同圖3包套裝780日圓，各店圖案不同，附新繪杯墊；網店另有全3種完整套裝9包（3種×3包）2,340日圓，附網店限定杯墊。（3）25週年紀念水樽3,980日圓，黑（初號機）與白（NERV）2色設計不同，圖中為THERMOS，各色限定480個，於網店發售，店舖發售當時未定。（4）飲品回數券6張裝1,250日圓，各店不同全5種（麗、明日香、真嗣、薰、真理）期間限定設計。（5）店舖購買原創檸檬特飲或中杯冰飲時，以25週年原創聯名外帶杯提供。</p><h4>相關資訊</h4><p>販售店舖與詳情見Beck's Coffee Shop網站。當時官方註明以顧客與員工安全為優先，企劃或各店可能未預告中止或延期。</p>",
+      "<h4>概要</h4><p>同于2020年迎来25周年的福音战士与Beck's Coffee Shop（ベックスコーヒーショップ），以专为此企划新绘的“绫波丽×Beck's Coffee Shop”为主视觉，推出“站内补完计划”共5项企划。主图标示2020年8月3日（星期一）起。Beck's Coffee Shop为JR东日本以车站内为中心展开的咖啡店，于7月20日迎来25周年。以下价格均含税。</p><h4>详情</h4><p>（1）各店不同的原创柠檬特饮全3种（初号机、绫波丽、明日香图案），各490日圆，附数量限定杯垫，杯垫共5款（真嗣、薰、真理、丽、明日香）随机一款、不可选，以限定外带杯提供。（2）挂耳咖啡同图3包套装780日圆，各店图案不同，附新绘杯垫；网店另有全3种完整套装9包（3种×3包）2,340日圆，附网店限定杯垫。（3）25周年纪念水樽3,980日圆，黑（初号机）与白（NERV）2色设计不同，图中为THERMOS，各色限定480个，于网店发售，店舖发售当时未定。（4）饮品回数券6张装1,250日圆，各店不同全5种（丽、明日香、真嗣、薰、真理）期间限定设计。（5）店舖购买原创柠檬特饮或中杯冰饮时，以25周年原创联名外带杯提供。</p><h4>相关信息</h4><p>贩售店舖与详情见Beck's Coffee Shop网站。当时官方注明以顾客与员工安全为优先，企划或各店可能未预告中止或延期。</p>",
+      "<h4>Overview</h4><p>Evangelion and Beck's Coffee Shop, both marking 25 years in 2020, presented the Station Instrumentality Project in five parts, key visual a newly drawn Rei Ayanami × Beck's Coffee Shop. The banner gave a start of Monday 3 August 2020. Beck's Coffee Shop is JR East's station-centred café chain and reached 25 years on 20 July. Prices below include tax.</p><h4>Details</h4><p>(1) Original lemonade in three store-varying designs (Unit-01, Rei, Asuka), ¥490 each with a limited coaster, one of five (Shinji, Kaworu, Mari, Rei, Asuka) unchoosable, served in a limited takeout cup. (2) Drip-bag coffee same-design three-pack ¥780, design varying by store, with newly drawn coaster; online complete set of nine (three designs × three) ¥2,340 with web-only coaster. (3) 25th-anniversary bottle ¥3,980 in black (Unit-01) and white (NERV) differing designs, THERMOS in the image, 480 of each colour, sold online with store sales then undecided. (4) Drink ticket book of six ¥1,250 in five store-varying limited designs (Rei, Asuka, Shinji, Kaworu, Mari). (5) Original lemonade or medium iced drinks served in the 25th-anniversary collaboration takeout cup.</p><h4>Related</h4><p>Stores and details were on the Beck's Coffee Shop website. Safety of customers and staff was prioritised and projects or stores could be cancelled or postponed without notice.</p>",
+      "<h4>概要</h4><p>2020年に25周年を迎えるエヴァンゲリオンとベックスコーヒーショップが、描き下ろし「綾波レイ×ベックスコーヒーショップ」をメインビジュアルに「駅ナカ補完計画」5企画を展開した。バナーには2020年8月3日（月）よりとある。ベックスコーヒーショップは7月20日に25周年を迎えたJR東日本の駅ナカ中心のカフェ。価格は全て税込。</p><h4>詳細</h4><p>（1）店舗で異なるオリジナルレモネード全3種（初号機・レイ・アスカ）各490円、数量限定コースター付で全5種（シンジ・カヲル・マリ・レイ・アスカ）からいずれかひとつ、選べず、限定テイクアウトカップで提供。（2）ドリップバッグコーヒー同絵柄3個セット780円、店舗で絵柄が異なり描き下ろしコースター付。ECでは全3種コンプリートセット9個入り（3種×3個）2,340円、WEB限定コースター付。（3）25周年記念ボトル3,980円、BLACK（初号機）とWHITE（ネルフ）でデザインが異なり画像はTHERMOS、各色480本限定、EC販売で店舗販売は当時未定。（4）ドリンク回数券6枚綴り1,250円、店舗で異なる全5種（レイ・アスカ・シンジ・カヲル・マリ）の期間限定デザイン。（5）オリジナルレモネードやアイスドリンク（M）購入時に25周年オリジナルコラボカップで提供。</p><h4>関連情報</h4><p>販売店舗や詳細はベックスコーヒーショップのホームページで案内された。客と従業員の安全を最優先し、企画・店舗ごとに予告なく中止・延期する場合があった。</p>",
+      "<h4>개요</h4><p>2020년 25주년을 맞은 에반게리온과 벡스 커피숍이 신규 일러스트 '아야나미 레이×벡스 커피숍'을 메인 비주얼로 '역내 보완계획' 5개 기획을 전개했다. 배너에는 2020년 8월 3일(월)부터라고 적혀 있다. 벡스 커피숍은 7월 20일 25주년을 맞은 JR 동일본의 역내 중심 카페다. 가격은 모두 세금 포함.</p><h4>상세</h4><p>(1) 점포별 오리지널 레모네이드 전 3종(초호기·레이·아스카) 각 490엔, 수량 한정 코스터 포함, 전 5종(신지·카오루·마리·레이·아스카) 중 하나 선택 불가, 한정 테이크아웃 컵 제공. (2) 드립백 커피 동일 그림 3개 세트 780엔, 점포별 그림과 신규 코스터. 온라인 전 3종 컴플리트 9개 세트 2,340엔, 웹 한정 코스터. (3) 25주년 보틀 3,980엔, 블랙(초호기)과 화이트(NERV) 디자인 상이, 이미지 THERMOS, 각 색 480개 한정, 온라인 판매·점포 판매 당시 미정. (4) 음료 회수권 6매 1,250엔, 점포별 전 5종(레이·아스카·신지·카오루·마리) 기간 한정 디자인. (5) 오리지널 레모네이드나 아이스 음료(M) 구매 시 25주년 콜라보 테이크아웃 컵 제공.</p><h4>관련 정보</h4><p>판매 점포와 상세는 벡스 커피숍 홈페이지에서 안내됐다. 고객과 직원 안전을 최우선으로 기획·점포별 예고 없이 중단·연기될 수 있었다.</p>",
+      "<h4>Resumen</h4><p>Evangelion y Beck's Coffee Shop, ambos 25 años en 2020, presentaron el Proyecto de Complementación en Estaciones en cinco partes, con Rei Ayanami × Beck's Coffee Shop recién dibujada. El banner indicaba inicio el lunes 3 de agosto de 2020. Beck's es la cadena de cafés en estaciones de JR East y cumplió 25 años el 20 de julio. Precios con impuestos.</p><h4>Detalles</h4><p>(1) Limonada original en tres diseños según tienda (Unidad-01, Rei, Asuka), 490 yenes con posavasos limitado, uno de cinco (Shinji, Kaworu, Mari, Rei, Asuka) sin elegir, en vaso para llevar limitado. (2) Café drip mismo diseño, paquete de tres 780 yenes según tienda con posavasos nuevo; set completo en línea de nueve 2.340 yenes con posavasos web. (3) Botella 25.º aniversario 3.980 yenes negra (Unidad-01) y blanca (NERV), THERMOS en imagen, 480 por color, venta en línea y tiendas sin decidir entonces. (4) Talonario de seis bebidas 1.250 yenes en cinco diseños según tienda (Rei, Asuka, Shinji, Kaworu, Mari). (5) Limonada o bebida fría mediana en vaso colaborativo del 25.º aniversario.</p><h4>Relacionado</h4><p>Tiendas y detalles en la web de Beck's Coffee Shop. Seguridad prioritaria; proyectos o tiendas podían cancelarse o aplazarse sin aviso.</p>",
+      "<h4>Aperçu</h4><p>Evangelion et Beck's Coffee Shop, tous deux 25 ans en 2020, ont présenté le Projet de complémentarité en gare en cinq parties, visuel Rei Ayanami × Beck's Coffee Shop nouvellement dessinée. La bannière indiquait un début le lundi 3 août 2020. Beck's est la chaîne de cafés en gare de JR East, 25 ans le 20 juillet. Prix taxes incluses.</p><h4>Détails</h4><p>(1) Limonade originale en trois designs selon boutique (Unité-01, Rei, Asuka), 490 yens avec dessous de verre limité, un parmi cinq (Shinji, Kaworu, Mari, Rei, Asuka) sans choix, en gobelet à emporter limité. (2) Café drip même design, paquet de trois 780 yens selon boutique avec dessous nouveau ; set complet en ligne de neuf 2 340 yens avec dessous web. (3) Bouteille 25e anniversaire 3 980 yens noire (Unité-01) et blanche (NERV), THERMOS en image, 480 par couleur, vente en ligne, boutiques alors indécises. (4) Carnet de six boissons 1 250 yens en cinq designs selon boutique (Rei, Asuka, Shinji, Kaworu, Mari). (5) Limonade ou boisson glacée moyenne en gobelet collaboratif du 25e anniversaire.</p><h4>Liens</h4><p>Boutiques et détails sur le site Beck's Coffee Shop. Sécurité prioritaire ; projets ou boutiques pouvaient être annulés ou reportés sans préavis.</p>"
+    ],
+    "d": [
+      "Beck's Coffee Shop 25 週年聯動以新繪綾波麗為主視覺，推出檸檬特飲、掛耳咖啡、水樽、飲品券及聯名杯共 5 項企劃。",
+      "Beck's Coffee Shop 25 週年聯動以新繪綾波麗為主視覺，推出檸檬特飲、掛耳咖啡、水樽、飲品券及聯名杯共 5 項企劃。",
+      "Beck's Coffee Shop 25 周年联动以新绘绫波丽为主视觉，推出柠檬特饮、挂耳咖啡、水樽、饮品券及联名杯共 5 项企划。",
+      "Beck's Coffee Shop 25th-anniversary collaboration, key visual Rei Ayanami, offered lemonade, drip coffee, bottle, drink tickets and collaboration cups.",
+      "ベックスコーヒーショップ25周年コラボが描き下ろし綾波レイをメインビジュアルに、レモネード、ドリップバッグ、ボトル、回数券、コラボカップの5企画を展開した。",
+      "벡스 커피숍 25주년 콜라보가 신규 아야나미 레이를 메인 비주얼로 레모네이드, 드립백, 보틀, 회수권, 콜라보 컵 5개 기획을 전개했다.",
+      "Colaboración 25.º aniversario de Beck's con Rei Ayanami: limonada, café drip, botella, vales de bebida y vasos.",
+      "Collaboration 25e anniversaire de Beck's avec Rei Ayanami: limonade, café drip, bouteille, tickets boisson et gobelets."
+    ],
+    "p1": [
+      "開始：2020-08-03（星期一）起",
+      "開始：2020-08-03（星期一）起",
+      "开始：2020-08-03（星期一）起",
+      "From: Mon 3 Aug 2020",
+      "開始：2020-08-03（月）～",
+      "시작: 2020-08-03(월)부터",
+      "Desde: lun. 3 ago 2020",
+      "Dès le lun. 3 août 2020"
+    ],
+    "p2": [
+      "5項企劃／價格均含稅",
+      "5項企劃／價格均含稅",
+      "5项企划／价格均含税",
+      "Five projects / prices tax included",
+      "5企画／価格は税込",
+      "5개 기획 / 가격 세금 포함",
+      "Cinco proyectos / precios con impuestos",
+      "Cinq projets / prix taxes incluses"
+    ],
+    "gal1": [
+      "原創檸檬特飲3種各490日圓",
+      "原創檸檬特飲3種各490日圓",
+      "原创柠檬特饮3种各490日圆",
+      "Original lemonade three types, ¥490 each",
+      "オリジナルレモネード3種各490円",
+      "오리지널 레모네이드 3종 각 490엔",
+      "Limonada original tres tipos, 490 yenes",
+      "Limonade originale trois types, 490 yens"
+    ],
+    "gal2": [
+      "數量限定杯墊5款隨機一款",
+      "數量限定杯墊5款隨機一款",
+      "数量限定杯垫5款随机一款",
+      "Limited coasters, one of five at random",
+      "数量限定コースター全5種いずれかひとつ",
+      "수량 한정 코스터 전 5종 중 하나",
+      "Posavasos limitados, uno de cinco al azar",
+      "Dessous limités, un parmi cinq au hasard"
+    ],
+    "gal3": [
+      "掛耳咖啡3包套裝780日圓",
+      "掛耳咖啡3包套裝780日圓",
+      "挂耳咖啡3包套装780日圆",
+      "Drip-bag coffee three-pack ¥780",
+      "ドリップバッグコーヒー3個セット780円",
+      "드립백 커피 3개 세트 780엔",
+      "Café drip paquete de tres 780 yenes",
+      "Café drip paquet de trois 780 yens"
+    ],
+    "gal4": [
+      "網店限定掛耳咖啡完整套裝2,340日圓",
+      "網店限定掛耳咖啡完整套裝2,340日圓",
+      "网店限定挂耳咖啡完整套装2,340日圆",
+      "Web-only drip coffee complete set ¥2,340",
+      "WEB限定ドリップバッグコーヒーコンプリートセット2,340円",
+      "웹 한정 드립백 커피 컴플리트 세트 2,340엔",
+      "Set completo café drip web 2.340 yenes",
+      "Set complet café drip web 2 340 yens"
+    ],
+    "gal5": [
+      "水樽初號機黑與NERV白各480個限定",
+      "水樽初號機黑與NERV白各480個限定",
+      "水樽初号机黑与NERV白各480个限定",
+      "Bottles Unit-01 black and NERV white, 480 each",
+      "ボトル初号機BLACK・ネルフWHITE各480本限定",
+      "보틀 초호기 블랙·NERV 화이트 각 480개 한정",
+      "Botellas Unidad-01 negra y NERV blanca, 480 cada una",
+      "Bouteilles Unité-01 noire et NERV blanche, 480 chacune"
+    ],
+    "gal6": [
+      "飲品回數券5種設計各1,250日圓",
+      "飲品回數券5種設計各1,250日圓",
+      "饮品回数券5种设计各1,250日圆",
+      "Drink ticket books five designs ¥1,250 each",
+      "ドリンク回数券デザイン5種各1,250円",
+      "음료 회수권 디자인 5종 각 1,250엔",
+      "Talonarios de bebida cinco diseños 1.250 yenes",
+      "Carnets boisson cinq designs 1 250 yens"
+    ],
+    "gal7": [
+      "限定外帶聯名杯",
+      "限定外帶聯名杯",
+      "限定外带联名杯",
+      "Limited collaboration takeout cups",
+      "限定テイクアウトコラボカップ",
+      "한정 테이크아웃 콜라보 컵",
+      "Vasos colaborativos para llevar limitados",
+      "Gobelets collaboratifs à emporter limités"
+    ]
+  },
+  "related": [
+    "collab:b529",
+    "news:eva-10619"
   ],
-  "full": [
-   "<h4>概要</h4><p>Beck's Coffee Shop 25 週年聯動以新繪綾波麗為主視覺，推出檸檬特飲、掛耳咖啡、水樽、飲品券及聯名杯共 5 項企劃。</p><h4>詳情</h4><p>各店不同原創檸檬特飲全 3 種各 490 日圓附限量杯墊；掛耳咖啡同圖 3 包 780 日圓，網店全套 9 包 2,340 日圓；黑白水樽各 3,980 日圓網店發售；6 張飲品券 1,250 日圓全 5 種；檸檬特飲或中杯冰飲附聯名杯（均含稅）。</p>",
-   "<h4>概要</h4><p>Beck's Coffee Shop 25 週年聯動以新繪綾波麗為主視覺，推出檸檬特飲、掛耳咖啡、水樽、飲品券同聯名杯共 5 項企劃。</p><h4>詳情</h4><p>各店不同原創檸檬特飲全 3 種各 490 日圓附限量杯墊；掛耳咖啡同圖 3 包 780 日圓，網店全套 9 包 2,340 日圓；黑白水樽各 3,980 日圓網店發售；6 張飲品券 1,250 日圓全 5 種；檸檬特飲或中杯冰飲附聯名杯（均含稅）。</p>",
-   "<h4>概要</h4><p>Beck's Coffee Shop 25 周年联动以新绘绫波丽为主视觉，推出柠檬特饮、挂耳咖啡、水樽、饮品券及联名杯共 5 项企划。</p><h4>详情</h4><p>各店不同原创柠檬特饮全 3 种各 490 日元附限量杯垫；挂耳咖啡同图 3 包 780 日元，网店全套 9 包 2,340 日元；黑白水樽各 3,980 日元网店发售；6 张饮品券 1,250 日元全 5 种；柠檬特饮或中杯冰饮附联名杯（均含税）。</p>",
-   "<h4>Overview</h4><p>Beck's Coffee Shop 25th-anniversary collaboration, key visual Rei Ayanami, offered lemonade, drip coffee, bottle, drink tickets and collaboration cups.</p><h4>Details</h4><p>Three store-varying lemonades ¥490 with limited coaster; drip bags 3 for ¥780, online complete set 9 for ¥2,340; black/white bottles ¥3,980 online; six drink tickets ¥1,250 in five designs; collaboration cups with lemonade or medium iced drinks, tax included.</p>",
-   "<h4>概要</h4><p>ベックスコーヒーショップ25周年コラボが描き下ろし綾波レイをメインビジュアルに、レモネード、ドリップバッグ、ボトル、回数券、コラボカップの5企画を展開した。</p><h4>詳細</h4><p>店舗で異なるレモネード全3種各490円コースター付き、ドリップバッグ3個780円・EC全3種9個2,340円、黒白ボトル各3,980円EC販売、回数券6枚1,250円全5種、レモネードやアイスドリンクMにコラボカップ（税込）。</p>",
-   "<h4>개요</h4><p>벡스 커피숍 25주년 콜라보가 신규 아야나미 레이를 메인 비주얼로 레모네이드, 드립백, 보틀, 회수권, 콜라보 컵 5개 기획을 전개했다.</p><h4>상세</h4><p>매장별 레모네이드 전 3종 각 490엔 코스터 포함, 드립백 3개 780엔·EC 전 3종 9개 2,340엔, 흑백 보틀 각 3,980엔 EC 판매, 회수권 6매 1,250엔 전 5종, 레모네이드·아이스 M에 콜라보 컵(세금 포함).</p>",
-   "<h4>Resumen</h4><p>Colaboración 25.º aniversario de Beck's con Rei Ayanami: limonada, café drip, botella, vales de bebida y vasos.</p><h4>Detalles</h4><p>Tres limonadas por tienda a 490 yenes con posavasos; drip 3 por 780 yenes, set en línea 9 por 2.340; botellas negra/blanca 3.980 yenes; vales 6 por 1.250 yenes; vasos con limonada o bebida fría M.</p>",
-   "<h4>Aperçu</h4><p>Collaboration 25e anniversaire de Beck's avec Rei Ayanami: limonade, café drip, bouteille, tickets boisson et gobelets.</p><h4>Détails</h4><p>Trois limonades selon boutique à 490 yens avec sous-verre; drip 3 pour 780 yens, set en ligne 9 pour 2 340; bouteilles noire/blanche 3 980 yens; tickets 6 pour 1 250 yens; gobelets avec limonade ou boisson glacée M.</p>"
+  "releaseAt": "2020-08-03",
+  "images": [
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-df932cccacca92fcfcbd95780fcdc256.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-495916a7335eabc1de7d9d58c85d3be7.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f234c979eb90c69b51dbabf44161a863.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8d4f6905338bb452e97b079f8133a204.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e46fda706b8abbb51d4490f4a131e27a.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-05438dc1f9f7612c5bbc74191317c1ed.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f7ea7243dc8ea9d82a00bbe5e983cdc4.webp",
+      "altKey": "gal7"
+    }
   ],
-  "d": [
-   "Beck's Coffee Shop 25 週年聯動以新繪綾波麗為主視覺，推出檸檬特飲、掛耳咖啡、水樽、飲品券及聯名杯共 5 項企劃。",
-   "Beck's Coffee Shop 25 週年聯動以新繪綾波麗為主視覺，推出檸檬特飲、掛耳咖啡、水樽、飲品券同聯名杯共 5 項企劃。",
-   "Beck's Coffee Shop 25 周年联动以新绘绫波丽为主视觉，推出柠檬特饮、挂耳咖啡、水樽、饮品券及联名杯共 5 项企划。",
-   "Beck's Coffee Shop 25th-anniversary collaboration, key visual Rei Ayanami, offered lemonade, drip coffee, bottle, drink tickets and collaboration cups.",
-   "ベックスコーヒーショップ25周年コラボが描き下ろし綾波レイをメインビジュアルに、レモネード、ドリップバッグ、ボトル、回数券、コラボカップの5企画を展開した。",
-   "벡스 커피숍 25주년 콜라보가 신규 아야나미 레이를 메인 비주얼로 레모네이드, 드립백, 보틀, 회수권, 콜라보 컵 5개 기획을 전개했다.",
-   "Colaboración 25.º aniversario de Beck's con Rei Ayanami: limonada, café drip, botella, vales de bebida y vasos.",
-   "Collaboration 25e anniversaire de Beck's avec Rei Ayanami: limonade, café drip, bouteille, tickets boisson et gobelets."
-  ],
-  "p1": [
-   "日期／期間：2020-07-17",
-   "日期／期間：2020-07-17",
-   "日期／期间：2020-07-17",
-   "Date / Period: 2020-07-17",
-   "日付・期間：2020-07-17",
-   "날짜·기간：2020-07-17",
-   "Fecha / periodo: 2020-07-17",
-   "Date / période: 2020-07-17"
-  ]
- },
- "related": [
-  "collab:b529",
-  "news:eva-10619"
- ]
+  "coverage": {
+    "sourceImages": 8,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-26"
 }
