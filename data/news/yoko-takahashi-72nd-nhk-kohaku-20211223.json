@@ -24,7 +24,7 @@
     "jp"
   ],
   "search": "高橋洋子 Yoko Takahashi 第72回 NHK 紅白歌合戦 紅白歌會 殘酷天使的行動綱領 残酷な天使のテーゼ 東京國際論壇 LiSA 東京都交響樂團 |cat.news",
-  "image": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9076e4c8f1aadef56fceb32a8df41f40.webp",
+  "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-828e57db31d65555a40132b15cda4d22.webp",
   "images": [
     {
       "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1d6c1fd8ca93eaddc2795190321f4bc6.webp",
@@ -34,7 +34,7 @@
   "coverage": {
     "sourceImages": 2,
     "detailsChecked": true,
-    "imagesOmitted": "Existing portrait + ORICON host photo kept (2/2). ORICON HTTP 200 re-verified batch62. NHK history page read timeout again 2026-12-26 batch63; Wayback CDX has only the NHK kouhaku shell page and topics.json captures that return 404/503 on replay, so NHK announcement detail/image count not re-verified first-party, none dropped."
+    "imagesOmitted": "Existing portrait + ORICON host photo kept (2/2), none dropped. NHK history page HTTP 403 via source_fetch 2026-12-27 batch64; Wayback replay unavailable/blocked this run (prior CDX only shell/topics.json 404/503). ORICON article re-read from cache confirming performance detail. NHK announcement detail/image count not re-verified first-party."
   },
   "link": "https://www.nhk.or.jp/kouhaku/history/list.html",
   "source": "NHK紅白歌合戦ヒストリー",
@@ -130,5 +130,5 @@
       "Portrait de l'animateur Yo Oizumi (photo ORICON NEWS)"
     ]
   },
-  "updatedAt": "2026-12-26"
+  "updatedAt": "2026-12-27"
 }

@@ -1,651 +1,725 @@
 {
-  "id": "gm32",
-  "category": "games",
-  "gameArchive": true,
-  "order": 74,
-  "regions": [
-    "jp",
-    "cn"
-  ],
-  "search": "EVANGELION BATTLEFIELDS エヴァンゲリオン バトルフィールズ エヴァBF 福音戰士 Battlefields Mobcast Takara Tomy Arts Lead Controller リードコントローラー Gaming Figure ゲーミングフィギュア 渚カヲル 渚薰 第13号機 第13號機 Mark.06 Mark.09 第10の使徒 第10使徒 新世紀福音戰士 破曉 破暁 Sina Games 涼波琴音 涼波コトネ Kotone-Suzunami Ground-Zero グラウンドゼロ 第5使徒 第5の使徒 シーズン2 Season-2 2020-05-28 2020-04-02 配信開始 シンクロ・オーバードライブ 事前登録 810|cat.collab",
-  "searchIdx": 744,
-  "unconfirmed": true,
-  "titleFallback": "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
-  "images": [
-    {
-      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-95f5125da2e7fa733c34db91411d835f.webp",
-      "alt": "遊戲編成畫面：綾波麗、真希波・真理與初號機、8 號機 α",
-      "altKey": "alt",
-      "strip": 0
-    },
-    {
-      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7d346fb9fd15573d198551b0c8b19bfd.webp",
-      "alt": "Battlefields 主視覺與駕駛員群像",
-      "altKey": "gal1",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fc59653c4d56d6a8474968cb7e94f5df.webp",
-      "alt": "渚薰[插頭服:13]插圖",
-      "altKey": "gal2",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bbdcc76c61868e42b769c04505630995.webp",
-      "alt": "碇真嗣[插頭服:13]插圖",
-      "altKey": "gal3",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e35b22c5a17ad35f7f96a4ddea300d54.webp",
-      "alt": "綾波麗（暫稱）特寫",
-      "altKey": "gal4",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a05a1a9a6ea99e22ded44a775ee76075.webp",
-      "alt": "第13號機遊戲畫面",
-      "altKey": "gal5",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-da9fb821558ee15b377007c00a7df570.webp",
-      "alt": "Mark.09遊戲畫面",
-      "altKey": "gal6",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-ce114125d3963d4d9986a827007e8bd6.webp",
-      "alt": "Mark.06遊戲畫面",
-      "altKey": "gal7",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3d880671bd5bbd4a15c1178b18ca6df0.webp",
-      "alt": "新主場地圖 AAA Wunder 戰鬥畫面",
-      "altKey": "gal8",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1faa5353e7d3c137225673b3a69393b7.webp",
-      "alt": "武器合成系統說明圖",
-      "altKey": "gal9",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8b2c452547e80eb7d6b3d13db7b961d9.webp",
-      "alt": "新增支援角色群像",
-      "altKey": "gal10",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fb998ca527e2eb03547c967d1be8ff21.webp",
-      "alt": "第10使徒來襲主視覺",
-      "altKey": "gal11",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1becd4dd159d0e1bfd51562fbc5ae2cd.webp",
-      "alt": "Lead Controller 2號機與8號機版",
-      "altKey": "gal12",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d1b06fe3bb2ccb8cc2a57d92ef88523f.webp",
-      "alt": "Gaming Figure 支援模型系列圖",
-      "altKey": "gal13",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-261310003627702c3056bf32a208307e.webp",
-      "alt": "玩具連動碎片由30增至80宣傳圖",
-      "altKey": "gal14",
-      "strip": 1,
-      "stage": "2020-07-30"
-    },
-    {
-      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6f29e78f1887217f190fad1f6548dbf6.webp",
-      "alt": "第2賽季主視覺，真嗣麗明日香等與初號機",
-      "altKey": "gal15",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4ac35c053f492ae62b620c13741fbbd4.webp",
-      "alt": "式波・明日香・蘭格雷駕駛服02插畫",
-      "altKey": "gal16",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c883e065b0d820403084e89e33a09494.webp",
-      "alt": "涼波琴音試驗型駕駛服插畫",
-      "altKey": "gal17",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-ba656243f2c0ccf12403aff61ba8285c.webp",
-      "alt": "2號機躍起攻擊畫面",
-      "altKey": "gal18",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e0e4f9d3ba0e5773b4d7f9006653438b.webp",
-      "alt": "改2號機γ城市上空畫面",
-      "altKey": "gal19",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09d654941d1b9999b230e8f5a0d73322.webp",
-      "alt": "Ground Zero 模式三機體與新活動字樣",
-      "altKey": "gal20",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac07573f47cea32703ff0987d0e903db.webp",
-      "alt": "第2賽季新支援角色六人",
-      "altKey": "gal21",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e244a53fcab846f2ba338fd2761e6d5d.webp",
-      "alt": "第5使徒來襲主圖",
-      "altKey": "gal22",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-67a6e4174a980c3351dee0cc9a8f7b6d.webp",
-      "alt": "Lead Controller 2號機與8號機說明圖",
-      "altKey": "gal23",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-13adde53992c78bcdf7c1667cc991467.webp",
-      "alt": "Gaming Figure 第2賽季八款說明圖",
-      "altKey": "gal24",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-db49a09c9acc66412288094cf8c2b997.webp",
-      "alt": "玩具連動碎片增至80個宣傳圖",
-      "altKey": "gal25",
-      "strip": 1,
-      "stage": "2020-05-28"
-    },
-    {
-      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c0dd6d05d6bafcd000fc683f0a10cf3.webp",
-      "alt": "《福音戰士 Battlefields》主視覺",
-      "altKey": "gal26",
-      "strip": 1,
-      "stage": "2020-04-02"
-    },
-    {
-      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7dccee340ab2da0d6c56149a36eab6b0.webp",
-      "alt": "初號機與零號機對戰畫面",
-      "altKey": "gal27",
-      "strip": 1,
-      "stage": "2020-04-02"
-    },
-    {
-      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8fe5fa08d24bdea52898a024f92fd804.webp",
-      "alt": "初號機攻擊使徒畫面",
-      "altKey": "gal28",
-      "strip": 1,
-      "stage": "2020-04-02"
-    },
-    {
-      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e95c43bd831541094c27c29c63115283.webp",
-      "alt": "綾波麗劇情場面特寫",
-      "altKey": "gal29",
-      "strip": 1,
-      "stage": "2020-04-02"
-    },
-    {
-      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-566a66feca4e70a6676635b6c5de621f.webp",
-      "alt": "Lead Controller 初號機版與零號機（改）版",
-      "altKey": "gal30",
-      "strip": 1,
-      "stage": "2020-04-02"
-    },
-    {
-      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-02879ec2a18fd19b5b65d355fb9fb41c.webp",
-      "alt": "Gaming Figure Season 1 全 12 款",
-      "altKey": "gal31",
-      "strip": 1,
-      "stage": "2020-04-02"
-    }
-  ],
-  "sources": [
-    {
-      "href": "https://www.takaratomy-arts.co.jp/specials/evabf/",
-      "label": "www.takaratomy-arts.co.jp",
-      "publishedAt": null
-    },
-    {
-      "href": "https://prtimes.jp/main/html/rd/p/000000023.000048241.html",
-      "label": "LIONA 公式新聞稿",
-      "publishedAt": null
-    },
-    {
-      "href": "https://www.animenewsnetwork.com/news/2020-03-31/evangelion-battlefields-smartphone-game-debuts-on-april-2/.158143",
-      "label": "Anime News Network",
-      "publishedAt": "2020-03-31"
-    },
-    {
-      "href": "https://www.eva-info.jp/9920",
-      "label": "EVA INFO JP",
-      "publishedAt": "2020-07-30"
-    },
-    {
-      "href": "https://www.eva-info.jp/9170",
-      "label": "EVA INFO JP",
-      "publishedAt": "2020-05-28"
-    },
-    {
-      "href": "https://www.eva-info.jp/8690",
-      "label": "EVA INFO JP",
-      "publishedAt": "2020-04-02"
-    }
-  ],
-  "i18n": {
-    "t": [
-      "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
-      "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
-      "自家手游《EVANGELION BATTLEFIELDS》与中国《破晓》（2020）",
-      "First-party mobile: Evangelion Battlefields and China's Breaking Dawn (2020)",
-      "自社スマホ『エヴァンゲリオン バトルフィールズ』と中国『破暁』（2020）",
-      "자체 모바일 《에반게리온 배틀필즈》와 중국 《파효》 (2020)",
-      "Móvil propio: Evangelion Battlefields y Breaking Dawn de China (2020)",
-      "Mobile maison : Evangelion Battlefields et Breaking Dawn en Chine (2020)"
-    ],
-    "o": [
-      "Mobcast／Takara Tomy Arts／Sina Games",
-      "Mobcast／Takara Tomy Arts／Sina Games",
-      "Mobcast／Takara Tomy Arts／Sina Games",
-      "Mobcast／Takara Tomy Arts／Sina Games",
-      "Mobcast／Takara Tomy Arts／Sina Games",
-      "Mobcast／Takara Tomy Arts／Sina Games",
-      "Mobcast／Takara Tomy Arts／Sina Games",
-      "Mobcast／Takara Tomy Arts／Sina Games"
-    ],
-    "s": [
-      "自家手遊《BATTLEFIELDS》2020 年 4 月推出並連動實體模型，同年 7 月進入第 3 季；中國《破曉》則於 2020 年停服。",
-      "自家手遊《BATTLEFIELDS》2020 年 4 月推出並連動實體模型，同年 7 月進入第 3 季；中國《破曉》則於 2020 年停服。",
-      "自家手游《BATTLEFIELDS》2020 年 4 月推出并连动实体模型，同年 7 月进入第 3 季；中国《破晓》则于 2020 年停服。",
-      "The in-house mobile Battlefields launched in April 2020 with linked physical figures and entered Season 3 that July; China's Breaking Dawn closed in 2020.",
-      "自社スマホ作『バトルフィールズ』は2020年4月に実物フィギュア連動で開始し、同年7月にシーズン3へ移行した。中国『破暁』は2020年に終了した。",
-      "자사 모바일작 《배틀필즈》는 2020년 4월 실물 피규어 연동으로 출시돼 그해 7월 시즌 3에 들어갔고, 중국 《파효》는 2020년 종료됐다.",
-      "El móvil propio Battlefields se lanzó en abril de 2020 enlazado con figuras físicas y entró en su temporada 3 en julio; el chino Breaking Dawn cerró en 2020.",
-      "Le mobile maison Battlefields est sorti en avril 2020 lié à des figurines physiques et est entré en saison 3 en juillet ; le chinois Breaking Dawn a fermé en 2020."
-    ],
-    "p": [
-      "<h4>聯動概要</h4><p>2020 年 4 月 2 日，Mobcast 與 Takara Tomy Arts 推出智能手機遊戲《EVANGELION BATTLEFIELDS》（エヴァンゲリオン バトルフィールズ），以 3D 重現第3新東京市的 EVA 對戰，並連動藍牙「Lead Controller」胸像控制器與附晶片的實體模型；同年 7 月 30 日進入第 3 季，故事進入《福音戰士新劇場版：Q》世界。服務於 2023 年 7 月 27 日結束，控制器與模型連動功能隨之停用。中國授權手遊《新世紀福音戰士：破曉》則於 2020 年停服。</p><h4>內容與展開</h4><p>「Lead Controller」以福音戰士上半身為造型，經 Bluetooth 連接手機，手放入後頭部如操作滑鼠般單手操作；「Gaming Figure」內置駕駛員／支援 ID 晶片，裝到控制器兩肩即時反映數據，放入模型可啟動相應駕駛員。中國《新世紀福音戰士：破曉》由新浪遊戲發行、七政遊戲開發，2017 年 2 月公測，亞洲版於 2020 年 6 月停服。兩作先後停服，實體連動與授權手遊的營運模式均告一段落。</p><h4>2020-07-30｜第 3 季開始：渚薰、真嗣、綾波麗（暫稱）參戰</h4><p>第 3 季新增駕駛員渚薰[插頭服:13]（全能平衡型，必殺技「同步超載」，經角色抽取取得）、碇真嗣[插頭服:13]（首個攻擊特化型，經限期 SPECIAL 角色抽取取得）與綾波麗（暫稱）[插頭服:09]（近戰與速度高，經 Battle Pass Elite 先行取得），以及機體第13號機（Battle Pass 先行，只限購買者）、Mark.06 與 Mark.09；新增主場地圖「靜止時間的盡頭」、武器合成系統（Rank 5 升至 EX Rank）、支援角色 6 名與使徒殲滅作戰的第10使徒。回歸與更新登入獎勵期至 8 月 13 日 23:59；SPECIAL 抽取只出真嗣[插頭服:13]與卡西烏斯之槍。玩具連動贈送碎片由 30 增至 80 個（第 2 季以前連動者獲 50 個，須於 7 月 31 日前領取），EVANGELION STORE 與 Takara Tomy Arts 網店販售各版 Lead Controller 與支援模型 BOX。原文對 Mark.06／Mark.09 取得方式的標題與註記互相對調，SPECIAL 抽取結束日亦有 8 月 3 日與 8 月 5 日兩說，實際對應未確認。階段記錄見<a href=\"/news/eva-9920/\">2020 年 7 月 30 日記錄</a>。</p><h4>2020-05-28｜第 2 賽季開始：明日香、涼波琴音、2 號機與改 2 號機γ</h4><p>電影式 3D 對戰遊戲《EVANGELION BATTLEFIELDS》2020 年 5 月 28 日進入第 2 賽季。式波・明日香・蘭格雷［駕駛服:02］為近距離戰鬥特化型，公開遊戲內插畫與必殺技「Synchro Overdrive」影片，經 Battle Pass 先行登場，購買 Battle Pass 或經第 2 賽季 Gaming Figure 連動取得；原創駕駛員涼波琴音［試驗型駕駛服］是突然出現在 NERV 的新人見習生，與真嗣等訓練卻被賦予其他駕駛員不知道的「某個使命」，同樣公開 Synchro Overdrive。新機體 2 號機與改 2 號機γ同時參戰，後者為 Battle Pass 先行、只限購買者。</p><p>新單人模式「Ground Zero」啟動原創敵機，連續戰勝突然出現的謎之機體可獲星期獎勵：星期一及六經驗、星期二紅屬性碎片、星期三青屬性碎片、星期四綠屬性碎片、星期五金幣、星期日 EVA 碎片。新支援角色為碇源堂［決斷與犧牲］、赤木律子［技術部見解］、天城光［輔導員心意］、真希波・真理［天台秘密］、涼波琴音［期待的努力家］與葛城美里［至福時間］，源堂可在 Battlefields 獲勳章、於交換所用 10 個碎片入手；使徒殲滅作戰新增第 5 使徒。更新登入獎勵由 5 月 28 日維護後至 6 月 4 日 23:59，每日 50 寶石、最多 7 日；限定期間武器 SPECIAL Bukicon 同期登場，新增限定武器 42 式大型機關炮（僅 SPECIAL Bukicon 排出）與 K 型 105mm 輕量化小銃。遊戲提供 iOS 與 Android 版。Takara Tomy Arts「Gaming Toy」第 2 彈 Lead Controller 為 2 號機 Ver 與 8 號機 Ver，經 Bluetooth 連接手機、手伸入後頭部以滑鼠般動作單手操作；「Gaming Figure 第 2 賽季」為搭載 ID 晶片的駕駛員／支援模型，放在控制器兩肩即時反映數據。玩具連動贈送碎片增至 80 個（第 2 賽季前連動者獲 50 個，須於 7 月 31 日前領取），販售於 EVANGELION STORE 與 Takara Tomy Arts 網店。階段記錄見<a href=\"/news/eva-9170/\">2020 年 5 月 28 日記錄</a>。</p><h4>2020-04-02｜正式配信開始</h4><p>遊戲於 2019 年東京遊戲展公布，2020 年 4 月 2 日（星期四）在 App Store 及 Google Play 開始配信，以 3DCG 呈現 EVA 對 EVA 對戰，加入新劇場版系列未有的 3DCG 劇情場面及原聲優新錄語音。對戰模式以武裝及支援角色作戰，連續選擇相同攻擊觸發連擊，同步率達 100% 發動必殺技「同步超載」（シンクロ・オーバードライブ）；「使徒殲滅作戰」與好友（CPU）合作在限制時間內擊破使徒；集齊指定駕駛員與支援可解鎖原聲優新錄語音的 3DCG 交叉劇情影片。前置事前登錄見<a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">2020 年 3 月 5 日主視覺與事前登錄記錄</a>。</p><p>推出紀念活動包括：紀念特賣角色抽卡單抽及 11 連各 1 次限 50% 折扣，至 4 月 9 日 23:59；紀念登入獎勵 7 日追加報酬，至 4 月 8 日 23:59；事前登錄報酬寶石 810 個（最多可抽角色卡池 22 連），至 4 月 5 日 23:59；推出紀念報酬寶石 50 個，至 4 月 5 日 23:59。Takara Tomy Arts 連動玩具「Lead Controller」為 EVA 上半身造型專用控制器，經 Bluetooth 連接智能手機，手放入後頭部以滑鼠式動作單手操作，第 1 彈有初號機版及零號機（改）版；「Gaming Figure Season 1」內置 ID 晶片，裝到控制器雙肩即可讀取駕駛員／支援功能，全 12 款盒裝。玩具於 EVANGELION STORE 及 Takara Tomy Arts e 組網店發售。階段記錄見<a href=\"/news/eva-8690/\">2020 年 4 月 2 日記錄</a>。</p>",
-      "<h4>聯動概要</h4><p>2020 年 4 月 2 日，Mobcast 與 Takara Tomy Arts 推出智能手機遊戲《EVANGELION BATTLEFIELDS》（エヴァンゲリオン バトルフィールズ），以 3D 重現第3新東京市的 EVA 對戰，並連動藍牙「Lead Controller」胸像控制器與附晶片的實體模型；同年 7 月 30 日進入第 3 季，故事進入《福音戰士新劇場版：Q》世界。服務於 2023 年 7 月 27 日結束，控制器與模型連動功能隨之停用。中國授權手遊《新世紀福音戰士：破曉》則於 2020 年停服。</p><h4>內容與展開</h4><p>「Lead Controller」以福音戰士上半身為造型，經 Bluetooth 連接手機，手放入後頭部如操作滑鼠般單手操作；「Gaming Figure」內置駕駛員／支援 ID 晶片，裝到控制器兩肩即時反映數據，放入模型可啟動相應駕駛員。中國《新世紀福音戰士：破曉》由新浪遊戲發行、七政遊戲開發，2017 年 2 月公測，亞洲版於 2020 年 6 月停服。兩作先後停服，實體連動與授權手遊的營運模式均告一段落。</p><h4>2020-07-30｜第 3 季開始：渚薰、真嗣、綾波麗（暫稱）參戰</h4><p>第 3 季新增駕駛員渚薰[插頭服:13]（全能平衡型，必殺技「同步超載」，經角色抽取取得）、碇真嗣[插頭服:13]（首個攻擊特化型，經限期 SPECIAL 角色抽取取得）與綾波麗（暫稱）[插頭服:09]（近戰與速度高，經 Battle Pass Elite 先行取得），以及機體第13號機（Battle Pass 先行，只限購買者）、Mark.06 與 Mark.09；新增主場地圖「靜止時間的盡頭」、武器合成系統（Rank 5 升至 EX Rank）、支援角色 6 名與使徒殲滅作戰的第10使徒。回歸與更新登入獎勵期至 8 月 13 日 23:59；SPECIAL 抽取只出真嗣[插頭服:13]與卡西烏斯之槍。玩具連動贈送碎片由 30 增至 80 個（第 2 季以前連動者獲 50 個，須於 7 月 31 日前領取），EVANGELION STORE 與 Takara Tomy Arts 網店販售各版 Lead Controller 與支援模型 BOX。原文對 Mark.06／Mark.09 取得方式的標題與註記互相對調，SPECIAL 抽取結束日亦有 8 月 3 日與 8 月 5 日兩說，實際對應未確認。階段記錄見<a href=\"/news/eva-9920/\">2020 年 7 月 30 日記錄</a>。</p><h4>2020-05-28｜第 2 賽季開始：明日香、涼波琴音、2 號機與改 2 號機γ</h4><p>電影式 3D 對戰遊戲《EVANGELION BATTLEFIELDS》2020 年 5 月 28 日進入第 2 賽季。式波・明日香・蘭格雷［駕駛服:02］為近距離戰鬥特化型，公開遊戲內插畫與必殺技「Synchro Overdrive」影片，經 Battle Pass 先行登場，購買 Battle Pass 或經第 2 賽季 Gaming Figure 連動取得；原創駕駛員涼波琴音［試驗型駕駛服］是突然出現在 NERV 的新人見習生，與真嗣等訓練卻被賦予其他駕駛員不知道的「某個使命」，同樣公開 Synchro Overdrive。新機體 2 號機與改 2 號機γ同時參戰，後者為 Battle Pass 先行、只限購買者。</p><p>新單人模式「Ground Zero」啟動原創敵機，連續戰勝突然出現的謎之機體可獲星期獎勵：星期一及六經驗、星期二紅屬性碎片、星期三青屬性碎片、星期四綠屬性碎片、星期五金幣、星期日 EVA 碎片。新支援角色為碇源堂［決斷與犧牲］、赤木律子［技術部見解］、天城光［輔導員心意］、真希波・真理［天台秘密］、涼波琴音［期待的努力家］與葛城美里［至福時間］，源堂可在 Battlefields 獲勳章、於交換所用 10 個碎片入手；使徒殲滅作戰新增第 5 使徒。更新登入獎勵由 5 月 28 日維護後至 6 月 4 日 23:59，每日 50 寶石、最多 7 日；限定期間武器 SPECIAL Bukicon 同期登場，新增限定武器 42 式大型機關炮（僅 SPECIAL Bukicon 排出）與 K 型 105mm 輕量化小銃。遊戲提供 iOS 與 Android 版。Takara Tomy Arts「Gaming Toy」第 2 彈 Lead Controller 為 2 號機 Ver 與 8 號機 Ver，經 Bluetooth 連接手機、手伸入後頭部以滑鼠般動作單手操作；「Gaming Figure 第 2 賽季」為搭載 ID 晶片的駕駛員／支援模型，放在控制器兩肩即時反映數據。玩具連動贈送碎片增至 80 個（第 2 賽季前連動者獲 50 個，須於 7 月 31 日前領取），販售於 EVANGELION STORE 與 Takara Tomy Arts 網店。階段記錄見<a href=\"/news/eva-9170/\">2020 年 5 月 28 日記錄</a>。</p><h4>2020-04-02｜正式配信開始</h4><p>遊戲於 2019 年東京遊戲展公布，2020 年 4 月 2 日（星期四）在 App Store 及 Google Play 開始配信，以 3DCG 呈現 EVA 對 EVA 對戰，加入新劇場版系列未有的 3DCG 劇情場面及原聲優新錄語音。對戰模式以武裝及支援角色作戰，連續選擇相同攻擊觸發連擊，同步率達 100% 發動必殺技「同步超載」（シンクロ・オーバードライブ）；「使徒殲滅作戰」與好友（CPU）合作在限制時間內擊破使徒；集齊指定駕駛員與支援可解鎖原聲優新錄語音的 3DCG 交叉劇情影片。前置事前登錄見<a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">2020 年 3 月 5 日主視覺與事前登錄記錄</a>。</p><p>推出紀念活動包括：紀念特賣角色抽卡單抽及 11 連各 1 次限 50% 折扣，至 4 月 9 日 23:59；紀念登入獎勵 7 日追加報酬，至 4 月 8 日 23:59；事前登錄報酬寶石 810 個（最多可抽角色卡池 22 連），至 4 月 5 日 23:59；推出紀念報酬寶石 50 個，至 4 月 5 日 23:59。Takara Tomy Arts 連動玩具「Lead Controller」為 EVA 上半身造型專用控制器，經 Bluetooth 連接智能手機，手放入後頭部以滑鼠式動作單手操作，第 1 彈有初號機版及零號機（改）版；「Gaming Figure Season 1」內置 ID 晶片，裝到控制器雙肩即可讀取駕駛員／支援功能，全 12 款盒裝。玩具於 EVANGELION STORE 及 Takara Tomy Arts e 組網店發售。階段記錄見<a href=\"/news/eva-8690/\">2020 年 4 月 2 日記錄</a>。</p>",
-      "<h4>联动概要</h4><p>2020 年 4 月 2 日，Mobcast 与 Takara Tomy Arts 推出智能手机游戏《EVANGELION BATTLEFIELDS》（エヴァンゲリオン バトルフィールズ），以 3D 重现第3新东京市的 EVA 对战，并连动蓝牙「Lead Controller」胸像控制器与附晶片的实体模型；同年 7 月 30 日进入第 3 季，故事进入《福音战士新剧场版：Q》世界。服务于 2023 年 7 月 27 日结束，控制器与模型连动功能随之停用。中国授权手游《新世纪福音战士：破晓》则于 2020 年停服。</p><h4>内容与展开</h4><p>「Lead Controller」以福音战士上半身为造型，经 Bluetooth 连接手机，手放入后头部如操作滑鼠般单手操作；「Gaming Figure」内置驾驶员／支援 ID 晶片，装到控制器两肩即时反映数据，放入模型可启动相应驾驶员。中国《新世纪福音战士：破晓》由新浪游戏发行、七政游戏开发，2017 年 2 月公测，亚洲版于 2020 年 6 月停服。两作先后停服，实体连动与授权手游的营运模式均告一段落。</p><h4>2020-07-30｜第 3 季开始：渚薰、真嗣、绫波丽（暂称）参战</h4><p>第 3 季新增驾驶员渚薰[插头服:13]（全能平衡型，必杀技「同步超载」，经角色抽取取得）、碇真嗣[插头服:13]（首个攻击特化型，经限期 SPECIAL 角色抽取取得）与绫波丽（暂称）[插头服:09]（近战与速度高，经 Battle Pass Elite 先行取得），以及机体第13号机（Battle Pass 先行，只限购买者）、Mark.06 与 Mark.09；新增主场地图「静止时间的尽头」、武器合成系统（Rank 5 升至 EX Rank）、支援角色 6 名与使徒歼灭作战的第10使徒。回归与更新登入奖励期至 8 月 13 日 23:59；SPECIAL 抽取只出真嗣[插头服:13]与卡西乌斯之枪。玩具连动赠送碎片由 30 增至 80 个（第 2 季以前连动者获 50 个，须于 7 月 31 日前领取），EVANGELION STORE 与 Takara Tomy Arts 网店贩售各版 Lead Controller 与支援模型 BOX。原文对 Mark.06／Mark.09 取得方式的标题与注记互相对调，SPECIAL 抽取结束日亦有 8 月 3 日与 8 月 5 日两说，实际对应未确认。阶段记录见<a href=\"/news/eva-9920/\">2020 年 7 月 30 日记录</a>。</p><h4>2020-05-28｜第 2 赛季开始：明日香、凉波琴音、2 号机与改 2 号机γ</h4><p>电影式 3D 对战游戏《EVANGELION BATTLEFIELDS》2020 年 5 月 28 日进入第 2 赛季。式波・明日香・兰格雷［驾驶服:02］为近距离战斗特化型，公开游戏内插画与必杀技「Synchro Overdrive」影片，经 Battle Pass 先行登场，购买 Battle Pass 或经第 2 赛季 Gaming Figure 连动取得；原创驾驶员凉波琴音［试验型驾驶服］是突然出现在 NERV 的新人见习生，与真嗣等训练却被赋予其他驾驶员不知道的「某个使命」，同样公开 Synchro Overdrive。新机体 2 号机与改 2 号机γ同时参战，后者为 Battle Pass 先行、只限购买者。</p><p>新单人模式「Ground Zero」启动原创敌机，连续战胜突然出现的谜之机体可获星期奖励：星期一及六经验、星期二红属性碎片、星期三青属性碎片、星期四绿属性碎片、星期五金币、星期日 EVA 碎片。新支援角色为碇源堂［决断与牺牲］、赤木律子［技术部见解］、天城光［辅导员心意］、真希波・真理［天台秘密］、凉波琴音［期待的努力家］与葛城美里［至福时间］，源堂可在 Battlefields 获勋章、于交换所用 10 个碎片入手；使徒歼灭作战新增第 5 使徒。更新登入奖励由 5 月 28 日维护后至 6 月 4 日 23:59，每日 50 宝石、最多 7 日；限定期间武器 SPECIAL Bukicon 同期登场，新增限定武器 42 式大型机关炮（仅 SPECIAL Bukicon 排出）与 K 型 105mm 轻量化小铳。游戏提供 iOS 与 Android 版。Takara Tomy Arts「Gaming Toy」第 2 弹 Lead Controller 为 2 号机 Ver 与 8 号机 Ver，经 Bluetooth 连接手机、手伸入后头部以滑鼠般动作单手操作；「Gaming Figure 第 2 赛季」为搭载 ID 晶片的驾驶员／支援模型，放在控制器两肩即时反映数据。玩具连动赠送碎片增至 80 个（第 2 赛季前连动者获 50 个，须于 7 月 31 日前领取），贩售于 EVANGELION STORE 与 Takara Tomy Arts 网店。阶段记录见<a href=\"/news/eva-9170/\">2020 年 5 月 28 日记录</a>。</p><h4>2020-04-02｜正式配信开始</h4><p>游戏于 2019 年东京游戏展公布，2020 年 4 月 2 日（星期四）在 App Store 及 Google Play 开始配信，以 3DCG 呈现 EVA 对 EVA 对战，加入新剧场版系列未有的 3DCG 剧情场面及原声优新录语音。对战模式以武装及支援角色作战，连续选择相同攻击触发连击，同步率达 100% 发动必杀技“同步超载”（シンクロ・オーバードライブ）；“使徒歼灭作战”与好友（CPU）合作在限制时间内击破使徒；集齐指定驾驶员与支援可解锁原声优新录语音的 3DCG 交叉剧情视频。前置事前登录见<a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">2020 年 3 月 5 日主视觉与事前登录记录</a>。</p><p>推出纪念活动包括：纪念特卖角色抽卡单抽及 11 连各 1 次限 50% 折扣，至 4 月 9 日 23:59；纪念登录奖励 7 日追加报酬，至 4 月 8 日 23:59；事前登录报酬宝石 810 个（最多可抽角色卡池 22 连），至 4 月 5 日 23:59；推出纪念报酬宝石 50 个，至 4 月 5 日 23:59。Takara Tomy Arts 连动玩具“Lead Controller”为 EVA 上半身造型专用控制器，经 Bluetooth 连接智能手机，手放入后头部以滑鼠式动作单手操作，第 1 弹有初号机版及零号机（改）版；“Gaming Figure Season 1”内置 ID 晶片，装到控制器双肩即可读取驾驶员／支援功能，全 12 款盒装。玩具于 EVANGELION STORE 及 Takara Tomy Arts e 组网店发售。阶段记录见<a href=\"/news/eva-8690/\">2020 年 4 月 2 日记录</a>。</p>",
-      "<h4>Collaboration overview</h4><p>On 2 April 2020 Mobcast and Takara Tomy Arts launched the smartphone game Evangelion Battlefields, recreating Eva battles in Tokyo-3 in 3D and linking a Bluetooth Lead Controller bust controller with chip-bearing physical figures; on 30 July that year it entered Season 3, moving the story into the world of Evangelion: 3.0 You Can (Not) Redo. Service ended on 27 July 2023, disabling the controller and figure link. The licensed Chinese mobile game Evangelion: Breaking Dawn also closed in 2020.</p><h4>Contents</h4><p>The Lead Controller is shaped as an Eva upper body and connects to a phone by Bluetooth; putting a hand inside its head allows one-handed, mouse-like control. Gaming Figures carry pilot/support ID chips and, mounted on the controller’s shoulders, reflect their data immediately and activate the corresponding pilot. China’s Evangelion: Breaking Dawn was published by Sina Games and developed by Qizheng Games, entered open beta in February 2017, and its Asian version closed in June 2020. Both games have since closed, ending the physical-link and licensed-mobile models alike.</p><h4>2020-07-30 | Season 3 begins: Kaworu, Shinji and Rei (Tentative Name) join</h4><p>Season 3 added pilots Kaworu Nagisa [Plugsuit:13] (an all-round balance type whose finisher was “Sync Overdrive”, obtained through the character gacha), Shinji Ikari [Plugsuit:13] (the first attack specialist, through a limited SPECIAL character gacha) and Rei Ayanami (Tentative Name) [Plugsuit:09] (high melee and speed, early via Battle Pass Elite), plus Unit-13 (Battle Pass early access, purchasers only), Mark.06 and Mark.09; it also added the home map “End of Frozen Time”, a weapon synthesis system (Rank 5 to EX Rank), six support characters and the 10th Angel in Angel Annihilation operations. Return and update login bonuses ran to 23:59 on 13 August; the SPECIAL gachas featured only Shinji [Plugsuit:13] and the Spear of Cassius. Toy-link bonus shards rose from 30 to 80 (those who had linked before Season 2 received 50, to claim by 31 July), and EVANGELION STORE and the Takara Tomy Arts shop sold the Lead Controller versions and support-figure boxes. The source swapped the headings and notes for how Mark.06 and Mark.09 were obtained and gave both 3 and 5 August as the SPECIAL gacha end date, so the actual correspondence is unconfirmed. See the <a href=\"/news/eva-9920/\">30 July 2020 record</a>.</p><h4>2020-05-28 | Season 2 begins: Asuka, Kotone Suzunami, Unit-02 and Unit-02 Gamma</h4><p>The cinematic 3D battle game Evangelion Battlefields entered Season 2 on 28 May 2020. Asuka Shikinami Langley [Plugsuit:02], specialised for close combat, received in-game art and a Synchro Overdrive movie and arrived early through the Battle Pass, obtainable by buying the pass or through the Season 2 Gaming Figure link; original pilot Kotone Suzunami [test plugsuit], a trainee who suddenly appeared at NERV and trained with Shinji and the others while carrying a secret mission, also received a Synchro Overdrive movie. Unit-02 and Unit-02 Gamma joined together, the latter early and only for Battle Pass buyers.</p><p>The new single-player Ground Zero mode introduced original enemy units, with weekday rewards for consecutive wins against mysterious units: experience on Monday and Saturday, red fragments on Tuesday, blue on Wednesday, green on Thursday, coins on Friday and Eva fragments on Sunday. New support characters were Gendo Ikari, Ritsuko Akagi, Hikaru Amagi, Mari Makinami, Kotone Suzunami and Misato Katsuragi, Gendo obtainable with 10 fragments at the exchange after earning medals in Battlefields; the 5th Angel joined the Angel annihilation co-op. Update login rewards ran from after maintenance on 28 May to 23:59 on 4 June, 50 gems a day for up to seven days, and the limited SPECIAL Bukicon added the Type 42 large machine cannon (SPECIAL Bukicon only) and K-type 105mm lightweight rifle. The game was on iOS and Android. Takara Tomy Arts' Gaming Toy wave 2 Lead Controllers were Unit-02 and Unit-08 versions, Bluetooth-linked and operated one-handed by inserting a hand into the back of the head like a mouse; Season 2 Gaming Figures were ID-chip pilot/support figures placed on the controller's shoulders to reflect data instantly. Toy-link bonus shards rose to 80 (50 for those linked before Season 2, to claim by 31 July), sold at EVANGELION STORE and the Takara Tomy Arts online shop. Stage record: <a href=\"/news/eva-9170/\">28 May 2020 record</a>.</p><h4>2020-04-02 | Service launch</h4><p>Announced at Tokyo Game Show 2019, the game launched on Thursday 2 April 2020 on the App Store and Google Play with 3DCG EVA-versus-EVA battles, 3DCG drama scenes not in the Rebuild films and newly recorded lines by the original voice actors. Battle mode used weapons and support characters, repeated same attacks triggered combos, and 100% synchronisation unleashed the Synchro Overdrive special; Angel Annihilation Operation cooperated with friends (CPU) to defeat Angels within a time limit; collecting set pilots and supports unlocked 3DCG crossover drama videos with newly recorded voices. For the earlier pre-registration, see the <a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">5 March 2020 key visual and pre-registration record</a>.</p><p>Launch campaigns were a commemorative sale with one single and one 11-pull character draw at 50% off until 23:59 on 9 April; seven days of commemorative login rewards until 23:59 on 8 April; 810 pre-registration gems, enough for up to 22 character-pool pulls, until 23:59 on 5 April; and 50 launch gems until 23:59 on 5 April. Takara Tomy Arts linked toys included the Lead Controller, an EVA upper-body controller connected by Bluetooth with a hand inserted behind the head for mouse-like one-handed control, in Unit-01 and Unit-00 Kai versions; and Gaming Figure Season 1, twelve boxed designs with ID chips read by mounting them on the controller shoulders for pilot and support functions. Toys were sold at EVANGELION STORE and the Takara Tomy Arts e-gumi online store. See the <a href=\"/news/eva-8690/\">2 April 2020 record</a>.</p>",
-      "<h4>コラボ概要</h4><p>2020年4月2日、Mobcastとタカラトミーアーツはスマートフォンゲーム『エヴァンゲリオン バトルフィールズ』を開始し、第3新東京市でのEVAバトルを3Dで再現するとともに、Bluetooth接続の胸像型コントローラー「リードコントローラー」とチップ内蔵の実物フィギュアを連動させた。同年7月30日にはシーズン3へ移行し、物語は『ヱヴァンゲリヲン新劇場版：Q』の世界に入った。サービスは2023年7月27日に終了し、コントローラーとフィギュアの連動機能も停止した。中国のライセンススマホ作『新世紀福音戰士：破曉』も2020年に終了した。</p><h4>内容と展開</h4><p>「リードコントローラー」はエヴァンゲリオン上半身の造形でBluetoothによりスマホと接続し、頭部に手を入れてマウスのように片手で操作する。「ゲーミングフィギュア」にはパイロット／サポートIDチップが内蔵され、コントローラーの両肩に装着するとデータが即時反映され、対応パイロットが起動する。中国『新世紀福音戰士：破曉』は新浪ゲーム発行、七政ゲーム開発で2017年2月に公開テストを開始し、アジア版は2020年6月に終了した。両作とも終了し、実物連動とライセンススマホ作の運営形態はいずれも一段落した。</p><h4>2020-07-30｜シーズン3開始：渚カヲル、シンジ、アヤナミレイ（仮称）参戦</h4><p>シーズン3ではパイロット渚カヲル[プラグスーツ:13]（必殺技「シンクロ・オーバードライブ」の万能バランス型、キャラコンで入手）、碇シンジ[プラグスーツ:13]（初の攻撃特化型、期間限定SPECIALキャラコンで入手）、アヤナミレイ（仮称）[プラグスーツ:09]（近接と速度が高く、バトルパスエリートで先行入手）と、機体第13号機（バトルパス先行、購入者限定）、Mark.06、Mark.09が追加された。新HOMEマップ「静止した時の果て」、武器合成システム（Rank 5からEX Rank）、サポートキャラクター6名、使徒殲滅作戦の第10の使徒も加わった。復帰・アップデートログインボーナスは8月13日23:59までで、SPECIALガチャはシンジ[プラグスーツ:13]とカシウスの槍のみが排出された。トイ連携特典シャードは30個から80個に増量され（シーズン2以前の連携者は50個、7月31日までに受取）、EVANGELION STOREとタカラトミーアーツ公式店では各版リードコントローラーとサポートフィギュアBOXが販売された。原文ではMark.06／Mark.09入手方法の見出しと注記が入れ替わり、SPECIALガチャ終了日も8月3日と8月5日の両説があるため、実際の対応は未確認である。段階記録は<a href=\"/news/eva-9920/\">2020年7月30日の記録</a>。</p><h4>2020-05-28｜シーズン2開始：アスカ、涼波コトネ、2号機と改2号機γ</h4><p>シネマティック3Dバトルゲーム『エヴァンゲリオン バトルフィールズ』が2020年5月28日にシーズン2へ突入した。近距離戦闘特化型の式波・アスカ・ラングレー［プラグスーツ:02］はゲーム内イラストと必殺技「シンクロ・オーバードライブ」ムービーが公開され、バトルパス先行登場としてバトルパス購入またはシーズン2ゲーミングフィギュア連携で入手できた。オリジナルパイロット涼波コトネ［試作型プラグスーツ］はNERVに突然現れた新人見習いで、シンジたちと訓練しながら他のパイロットが知らない「ある使命」を背負い、同じくシンクロ・オーバードライブが公開された。新機体2号機と改2号機γが同時参戦し、後者はバトルパス先行・購入者限定だった。</p><p>新シングルモード「グラウンド・ゼロ」ではオリジナル敵機体が登場し、突然現れる謎の機体に連勝すると曜日報酬（月・土曜は経験値、火曜は赤属性シャード、水曜は青、木曜は緑、金曜はコイン、日曜はEVAシャード）が得られた。新サポートは碇ゲンドウ、赤木リツコ、天城ヒカル、真希波・マリ、涼波コトネ、葛城ミサトで、ゲンドウはバトルフィールズで勲章を獲得し交換所でシャード10個と入手できた。使徒殲滅作戦には第5の使徒が追加された。アップデートログイン報酬は5月28日メンテナンス後から6月4日23:59まで毎日50ジェム・最大7日、期間限定武器SPECIALブキコンでは限定武器42式大型機関砲（SPECIALブキコン限定）とK型105mm軽量化小銃が追加された。対応はiOS／Android。タカラトミーアーツ「ゲーミングトイ」第2弾リードコントローラーは2号機Verと8号機Verで、Bluetooth接続し後頭部に手を入れてマウスのように片手操作できた。「ゲーミングフィギュア シーズン2」はIDチップ搭載のパイロット／サポートフィギュアで、コントローラー両肩に置くとデータが即時反映された。トイ連携ボーナスシャードは80個に増量され（シーズン2前に連携した人は50個、7月31日までに受取）、EVANGELION STOREとタカラトミーアーツ公式通販で販売された。段階記録は<a href=\"/news/eva-9170/\">2020年5月28日の記録</a>。</p><h4>2020-04-02｜配信開始</h4><p>2019年の東京ゲームショウで発表され、2020年4月2日（木）にApp StoreとGoogle Playで配信開始した。3DCGによるEVA対EVAバトルに、新劇場版シリーズにはない3DCGドラマシーンとオリジナル声優の新録ボイスが加わった。バトルモードは武装とサポートキャラクターで戦い、同じ攻撃を連続選択するとコンボが発生し、シンクロ率100%で必殺技「シンクロ・オーバードライブ」が発動した。「使徒殲滅作戦」はフレンド（CPU）と協力して制限時間内に使徒を撃破し、指定パイロットとサポートを集めると新録ボイスの3DCGクロスオーバードラマ映像が解放された。先行する事前登録は<a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">2020年3月5日のキービジュアルと事前登録記録</a>を参照。</p><p>配信記念企画は、キャラクターガチャ単発と11連が各1回50%割引の記念セール（4月9日23:59まで）、7日間の記念ログイン報酬（4月8日23:59まで）、事前登録報酬ジェム810個（キャラクタープール最大22連分、4月5日23:59まで）、配信記念報酬ジェム50個（4月5日23:59まで）だった。タカラトミーアーツの連動玩具「リードコントローラー」はEVA上半身型専用コントローラーで、Bluetoothでスマートフォンと接続し、手を後頭部に入れてマウスのような動作で片手操作でき、第1弾は初号機版と零号機（改）版だった。「ゲーミングフィギュア シーズン1」はIDチップ内蔵で、コントローラーの両肩に付けるとパイロット／サポート機能を読み取れ、全12種ボックス入りだった。玩具はEVANGELION STOREとタカラトミーアーツe組ネットストアで販売された。<a href=\"/news/eva-8690/\">2020年4月2日の記録</a>を参照。</p>",
-      "<h4>컬래버 개요</h4><p>2020년 4월 2일 Mobcast와 타카라토미아츠가 스마트폰 게임 《에반게리온 배틀필즈》를 출시해 제3신도쿄시에서의 EVA 배틀을 3D로 재현하고, 블루투스 흉상 컨트롤러 「리드 컨트롤러」와 칩 내장 실물 피규어를 연동했다. 그해 7월 30일 시즌 3에 들어가 이야기는 《에반게리온 신극장판: Q》 세계로 옮겨갔다. 서비스는 2023년 7월 27일 종료되어 컨트롤러와 피규어 연동 기능도 중단됐다. 중국 라이선스 모바일작 《신세기 에반게리온: 파효》도 2020년 종료됐다.</p><h4>내용과 전개</h4><p>「리드 컨트롤러」는 에반게리온 상반신 조형으로 블루투스로 스마트폰과 연결되며, 머리에 손을 넣어 마우스처럼 한 손으로 조작한다. 「게이밍 피규어」에는 파일럿/서포트 ID 칩이 내장되어 컨트롤러 양어깨에 장착하면 데이터가 즉시 반영되고 해당 파일럿이 기동한다. 중국 《신세기 에반게리온: 파효》는 시나 게임즈 발행, 치정 게임즈 개발로 2017년 2월 공개 테스트를 시작했고 아시아판은 2020년 6월 종료됐다. 두 작품 모두 종료되어 실물 연동과 라이선스 모바일작 운영 형태가 일단락됐다.</p><h4>2020-07-30 | 시즌 3 시작: 나기사 카오루, 신지, 아야나미 레이(가칭) 참전</h4><p>시즌 3에는 파일럿 나기사 카오루[플러그슈트:13](필살기 「싱크로 오버드라이브」의 만능 밸런스형, 캐릭터 뽑기로 획득), 이카리 신지[플러그슈트:13](첫 공격 특화형, 기간 한정 SPECIAL 캐릭터 뽑기로 획득), 아야나미 레이(가칭)[플러그슈트:09](근접과 속도가 높고 배틀 패스 엘리트로 선행 획득)와 기체 제13호기(배틀 패스 선행, 구매자 한정), Mark.06, Mark.09가 추가됐다. 새 홈 맵 「정지한 시간의 끝」, 무기 합성 시스템(Rank 5에서 EX Rank), 서포트 캐릭터 6명, 사도 섬멸 작전의 제10사도도 더해졌다. 복귀·업데이트 로그인 보너스는 8월 13일 23:59까지였고, SPECIAL 뽑기는 신지[플러그슈트:13]와 카시우스의 창만 배출됐다. 토이 연동 보너스 샤드는 30개에서 80개로 늘었고(시즌 2 이전 연동자는 50개, 7월 31일까지 수령), EVANGELION STORE와 타카라토미아츠 공식숍에서 각 버전 리드 컨트롤러와 서포트 피규어 BOX가 판매됐다. 원문에서는 Mark.06/Mark.09 획득 방법의 제목과 주석이 서로 바뀌었고 SPECIAL 뽑기 종료일도 8월 3일과 8월 5일 두 설이 있어 실제 대응은 미확인이다. 단계 기록은 <a href=\"/news/eva-9920/\">2020년 7월 30일 기록</a> 참조.</p><h4>2020-05-28 | 시즌 2 시작: 아스카, 스즈나미 코토네, 2호기와 개 2호기 γ</h4><p>시네마틱 3D 배틀 게임 『에반게리온 배틀필즈』가 2020년 5월 28일 시즌 2에 돌입했다. 근거리 전투 특화형 시키나미 아스카 랑그레이[플러그수트:02]는 게임 내 일러스트와 필살기 '싱크로 오버드라이브' 영상이 공개됐고 배틀 패스 선행 등장으로 패스 구매 또는 시즌 2 게이밍 피규어 연동으로 얻을 수 있었다. 오리지널 파일럿 스즈나미 코토네[시험형 플러그수트]는 NERV에 갑자기 나타난 신입 견습생으로 신지 등과 훈련하면서 다른 파일럿이 모르는 '어떤 사명'을 맡았고 역시 싱크로 오버드라이브가 공개됐다. 새 기체 2호기와 개 2호기 γ가 함께 참전했으며 후자는 배틀 패스 선행·구매자 한정이었다.</p><p>새 싱글 모드 '그라운드 제로'에서는 오리지널 적 기체가 등장했고 갑자기 나타나는 수수께끼 기체에 연승하면 요일 보상(월·토 경험치, 화 적색 조각, 수 청색, 목 녹색, 금 코인, 일 EVA 조각)을 얻었다. 새 서포트는 이카리 겐도, 아카기 리츠코, 아마기 히카루, 마키나미 마리, 스즈나미 코토네, 카츠라기 미사토였고 겐도는 배틀필즈에서 훈장을 얻어 교환소에서 조각 10개로 얻을 수 있었다. 사도 섬멸 작전에는 제5사도가 추가됐다. 업데이트 로그인 보상은 5월 28일 점검 후부터 6월 4일 23:59까지 매일 보석 50개·최대 7일, 기간 한정 무기 SPECIAL 부키콘에서는 한정 무기 42식 대형 기관포(SPECIAL 부키콘 한정)와 K형 105mm 경량화 소총이 추가됐다. 플랫폼은 iOS/Android. 타카라토미 아츠 '게이밍 토이' 제2탄 리드 컨트롤러는 2호기 Ver와 8호기 Ver로 Bluetooth 연결 후 머리 뒤에 손을 넣어 마우스처럼 한 손으로 조작할 수 있었다. '게이밍 피규어 시즌 2'는 ID 칩 탑재 파일럿/서포트 피규어로 컨트롤러 양어깨에 올리면 데이터가 즉시 반영됐다. 토이 연동 보너스 조각은 80개로 늘었고(시즌 2 전 연동자는 50개, 7월 31일까지 수령) EVANGELION STORE와 타카라토미 아츠 온라인 상점에서 판매됐다. 단계 기록은 <a href=\"/news/eva-9170/\">2020년 5월 28일 기록</a>.</p><h4>2020-04-02｜서비스 시작</h4><p>2019년 도쿄 게임쇼에서 발표돼 2020년 4월 2일(목) App Store와 Google Play에서 배포를 시작했다. 3DCG EVA 대 EVA 배틀에 신극장판 시리즈에 없던 3DCG 드라마 장면과 오리지널 성우의 신규 녹음 음성이 더해졌다. 배틀 모드는 무장과 서포트 캐릭터로 싸우고 같은 공격을 연속 선택하면 콤보가 발생하며 싱크로율 100%에서 필살기 「싱크로 오버드라이브」가 발동했다. 「사도 섬멸 작전」은 친구(CPU)와 협력해 제한 시간 안에 사도를 격파했고, 지정 파일럿과 서포트를 모으면 신규 녹음 음성의 3DCG 크로스오버 드라마 영상이 해금됐다. 앞선 사전 등록은 <a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">2020년 3월 5일 키 비주얼과 사전 등록 기록</a> 참조.</p><p>출시 기념 기획은 캐릭터 가챠 단챠와 11연차를 각 1회 50% 할인하는 기념 세일(4월 9일 23:59까지), 7일 기념 로그인 보상(4월 8일 23:59까지), 사전 등록 보상 젬 810개(캐릭터 풀 최대 22연차분, 4월 5일 23:59까지), 출시 기념 보상 젬 50개(4월 5일 23:59까지)였다. Takara Tomy Arts 연동 완구 「리드 컨트롤러」는 EVA 상반신형 전용 컨트롤러로 Bluetooth로 스마트폰과 연결하고 손을 후두부에 넣어 마우스 같은 동작으로 한 손 조작할 수 있었으며 제1탄은 초호기판과 영호기(개)판이었다. 「게이밍 피규어 시즌 1」은 ID 칩 내장으로 컨트롤러 양어깨에 붙이면 파일럿/서포트 기능을 읽을 수 있었고 전 12종 박스 구성이었다. 완구는 EVANGELION STORE와 Takara Tomy Arts e구미 온라인 스토어에서 판매됐다. <a href=\"/news/eva-8690/\">2020년 4월 2일 기록</a> 참조.</p>",
-      "<h4>Resumen de la colaboración</h4><p>El 2 de abril de 2020, Mobcast y Takara Tomy Arts lanzaron el juego para móvil Evangelion Battlefields, que recreaba batallas Eva en Tokio-3 en 3D y enlazaba un controlador busto Bluetooth Lead Controller con figuras físicas con chip; el 30 de julio de ese año entró en su temporada 3 y la historia pasó al mundo de Evangelion: 3.0 You Can (Not) Redo. El servicio terminó el 27 de julio de 2023 y la función de enlace del controlador y las figuras quedó desactivada. El juego móvil chino con licencia Evangelion: Breaking Dawn también cerró en 2020.</p><h4>Contenido</h4><p>El Lead Controller tiene forma de torso de un Eva y se conecta al teléfono por Bluetooth; al meter la mano en su cabeza se maneja con una mano, como un ratón. Las Gaming Figures llevan chips de ID de piloto/apoyo y, montadas en los hombros del controlador, reflejan sus datos al instante y activan al piloto correspondiente. El chino Evangelion: Breaking Dawn fue publicado por Sina Games y desarrollado por Qizheng Games, entró en beta abierta en febrero de 2017 y su versión asiática cerró en junio de 2020. Ambos juegos han cerrado, poniendo fin a los modelos de enlace físico y móvil con licencia.</p><h4>2020-07-30 | Comienza la temporada 3: se unen Kaworu, Shinji y Rei (nombre provisional)</h4><p>La temporada 3 añadió a los pilotos Kaworu Nagisa [Plugsuit:13] (tipo equilibrado y versátil, con el remate «Sync Overdrive», obtenido en el gacha de personajes), Shinji Ikari [Plugsuit:13] (primer especialista en ataque, en un gacha SPECIAL limitado) y Rei Ayanami (nombre provisional) [Plugsuit:09] (alto cuerpo a cuerpo y velocidad, anticipada con Battle Pass Elite), además de la Unidad-13 (acceso anticipado Battle Pass, solo compradores), Mark.06 y Mark.09; también añadió el mapa principal «Fin del tiempo detenido», un sistema de síntesis de armas (de Rank 5 a EX Rank), seis personajes de apoyo y el 10.º Ángel en las operaciones de aniquilación de Ángeles. Los bonos de regreso y actualización duraron hasta las 23:59 del 13 de agosto; los gachas SPECIAL solo ofrecían a Shinji [Plugsuit:13] y la Lanza de Cassius. Los fragmentos de bonificación por enlace de juguetes subieron de 30 a 80 (quienes se enlazaron antes de la temporada 2 recibieron 50, a reclamar antes del 31 de julio), y EVANGELION STORE y la tienda de Takara Tomy Arts vendían las versiones del Lead Controller y las cajas de figuras de apoyo. La fuente intercambió los encabezados y notas sobre cómo obtener Mark.06 y Mark.09 y dio tanto el 3 como el 5 de agosto como fin del gacha SPECIAL, por lo que la correspondencia real no está confirmada. Véase el <a href=\"/news/eva-9920/\">registro del 30 de julio de 2020</a>.</p><h4>2020-05-28 | Comienza la temporada 2: Asuka, Kotone Suzunami, Unidad-02 y Unidad-02 Gamma</h4><p>El juego de batalla 3D cinematográfico Evangelion Battlefields entró en la temporada 2 el 28 de mayo de 2020. Asuka Shikinami Langley [Plugsuit:02], especializada en combate cercano, recibió ilustración en el juego y vídeo Synchro Overdrive y llegó antes mediante el Battle Pass, obtenible comprando el pase o por el enlace con las Gaming Figure de la temporada 2; la piloto original Kotone Suzunami [plugsuit de prueba], aprendiz aparecida de pronto en NERV que entrenaba con Shinji y los demás con una misión secreta, también tuvo vídeo Synchro Overdrive. La Unidad-02 y la Unidad-02 Gamma se unieron a la vez, esta última anticipada y solo para compradores del pase.</p><p>El nuevo modo individual Ground Zero introdujo unidades enemigas originales, con recompensas por día al vencer seguidas a unidades misteriosas: experiencia lunes y sábado, fragmentos rojos martes, azules miércoles, verdes jueves, monedas viernes y fragmentos Eva domingo. Los nuevos apoyos fueron Gendo Ikari, Ritsuko Akagi, Hikaru Amagi, Mari Makinami, Kotone Suzunami y Misato Katsuragi, con Gendo obtenible por 10 fragmentos en el intercambio tras ganar medallas en Battlefields; el 5.º Ángel se sumó a la operación cooperativa. Las recompensas de acceso fueron tras el mantenimiento del 28 de mayo hasta las 23:59 del 4 de junio, 50 gemas diarias hasta siete días, y el SPECIAL Bukicon limitado añadió el cañón ametrallador grande Tipo 42 (solo SPECIAL Bukicon) y el fusil ligero K de 105 mm. El juego estaba en iOS y Android. Los Lead Controller de la oleada 2 de Gaming Toy de Takara Tomy Arts fueron versiones Unidad-02 y Unidad-08, por Bluetooth y manejados con una mano metiéndola en la parte trasera de la cabeza como un ratón; las Gaming Figure de la temporada 2 eran figuras de piloto/apoyo con chip ID que, sobre los hombros del mando, reflejaban los datos al instante. Los fragmentos extra por enlace subieron a 80 (50 para enlazados antes de la temporada 2, a reclamar antes del 31 de julio), vendidos en EVANGELION STORE y la tienda en línea de Takara Tomy Arts. Registro de la etapa: <a href=\"/news/eva-9170/\">registro del 28 de mayo de 2020</a>.</p><h4>2020-04-02 | Lanzamiento del servicio</h4><p>Anunciado en el Tokyo Game Show 2019, el juego se lanzó el jueves 2 de abril de 2020 en App Store y Google Play con batallas 3DCG de EVA contra EVA, escenas dramáticas 3DCG ausentes de las películas Rebuild y voces nuevas de los actores originales. El modo batalla usaba armas y personajes de apoyo, repetir el mismo ataque activaba combos y el 100% de sincronización desataba el especial Synchro Overdrive; la Operación Aniquilación de Ángeles cooperaba con amigos (CPU) para derrotar Ángeles con límite de tiempo; reunir pilotos y apoyos indicados desbloqueaba vídeos dramáticos cruzados 3DCG con voces nuevas. Para el prerregistro anterior, véase el <a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">registro de visual principal y prerregistro del 5 de marzo de 2020</a>.</p><p>Las campañas de lanzamiento fueron una venta conmemorativa con una tirada individual y una de 11 del gacha de personajes al 50% hasta las 23:59 del 9 de abril; siete días de recompensas de acceso hasta las 23:59 del 8 de abril; 810 gemas de prerregistro, hasta 22 tiradas del grupo de personajes, hasta las 23:59 del 5 de abril; y 50 gemas de lanzamiento hasta las 23:59 del 5 de abril. Los juguetes enlazados de Takara Tomy Arts incluían el Lead Controller, mando con forma de torso EVA conectado por Bluetooth metiendo la mano tras la cabeza para control con una mano tipo ratón, en versiones Unidad-01 y Unidad-00 Kai; y Gaming Figure Season 1, doce diseños en caja con chips ID leídos al montarlos en los hombros del mando para funciones de piloto y apoyo. Se vendieron en EVANGELION STORE y la tienda en línea e-gumi de Takara Tomy Arts. Véase el <a href=\"/news/eva-8690/\">registro del 2 de abril de 2020</a>.</p>",
-      "<h4>Aperçu de la collaboration</h4><p>Le 2 avril 2020, Mobcast et Takara Tomy Arts ont lancé le jeu mobile Evangelion Battlefields, recréant en 3D les batailles d’Eva à Tokyo-3 et reliant un contrôleur buste Bluetooth Lead Controller à des figurines physiques à puce ; le 30 juillet de la même année, il est entré en saison 3 et l’histoire est passée dans le monde d’Evangelion: 3.0 You Can (Not) Redo. Le service s’est terminé le 27 juillet 2023, désactivant la liaison du contrôleur et des figurines. Le jeu mobile chinois sous licence Evangelion: Breaking Dawn a aussi fermé en 2020.</p><h4>Contenu</h4><p>Le Lead Controller a la forme d’un buste d’Eva et se connecte au téléphone en Bluetooth ; en glissant la main dans sa tête, on le manie d’une main, comme une souris. Les Gaming Figures portent des puces d’ID pilote/soutien et, montées sur les épaules du contrôleur, reflètent immédiatement leurs données et activent le pilote correspondant. Le chinois Evangelion: Breaking Dawn, publié par Sina Games et développé par Qizheng Games, est entré en bêta ouverte en février 2017 et sa version asiatique a fermé en juin 2020. Les deux jeux ont fermé, mettant fin aux modèles de liaison physique et de mobile sous licence.</p><h4>2020-07-30 | Début de la saison 3 : Kaworu, Shinji et Rei (nom provisoire) rejoignent</h4><p>La saison 3 a ajouté les pilotes Kaworu Nagisa [Plugsuit:13] (type équilibré et polyvalent, coup final « Sync Overdrive », obtenu au gacha de personnages), Shinji Ikari [Plugsuit:13] (premier spécialiste de l’attaque, via un gacha SPECIAL limité) et Rei Ayanami (nom provisoire) [Plugsuit:09] (mêlée et vitesse élevées, en avance via Battle Pass Elite), ainsi que l’Unité-13 (accès anticipé Battle Pass, acheteurs seulement), Mark.06 et Mark.09 ; elle a aussi ajouté la carte principale « Fin du temps figé », un système de synthèse d’armes (Rank 5 à EX Rank), six personnages de soutien et le 10e Ange dans les opérations d’anéantissement des Anges. Les bonus de retour et de mise à jour allaient jusqu’au 13 août à 23 h 59 ; les gachas SPECIAL ne proposaient que Shinji [Plugsuit:13] et la Lance de Cassius. Les éclats bonus de liaison de jouets sont passés de 30 à 80 (ceux liés avant la saison 2 en ont reçu 50, à réclamer avant le 31 juillet), et l’EVANGELION STORE et la boutique Takara Tomy Arts vendaient les versions du Lead Controller et les boîtes de figurines de soutien. La source a interverti titres et notes sur l’obtention de Mark.06 et Mark.09 et donné les 3 et 5 août comme fin du gacha SPECIAL, la correspondance réelle reste donc non confirmée. Voir le <a href=\"/news/eva-9920/\">compte rendu du 30 juillet 2020</a>.</p><h4>2020-05-28 | Début de la saison 2 : Asuka, Kotone Suzunami, Unité-02 et Unité-02 Gamma</h4><p>Le jeu de bataille 3D cinématique Evangelion Battlefields est entré en saison 2 le 28 mai 2020. Asuka Shikinami Langley [Plugsuit:02], spécialisée au corps à corps, a reçu une illustration en jeu et un film Synchro Overdrive et est arrivée en avance via le Battle Pass, obtenable en achetant le pass ou par la liaison Gaming Figure saison 2 ; la pilote originale Kotone Suzunami [plugsuit d'essai], stagiaire apparue soudain à la NERV et s'entraînant avec Shinji et les autres tout en portant une mission secrète, a aussi eu un film Synchro Overdrive. L'Unité-02 et l'Unité-02 Gamma ont rejoint ensemble, cette dernière en avance et réservée aux acheteurs du pass.</p><p>Le nouveau mode solo Ground Zero a introduit des unités ennemies originales, avec récompenses par jour pour des victoires consécutives contre des unités mystérieuses : expérience lundi et samedi, éclats rouges mardi, bleus mercredi, verts jeudi, pièces vendredi et éclats Eva dimanche. Les nouveaux soutiens étaient Gendo Ikari, Ritsuko Akagi, Hikaru Amagi, Mari Makinami, Kotone Suzunami et Misato Katsuragi, Gendo obtenable pour 10 éclats à l'échange après des médailles en Battlefields ; le 5e Ange a rejoint l'opération coopérative. Les récompenses de connexion allaient de la fin de maintenance du 28 mai au 4 juin 23 h 59, 50 gemmes par jour jusqu'à sept jours, et le SPECIAL Bukicon limité a ajouté le grand canon mitrailleur Type 42 (SPECIAL Bukicon uniquement) et le fusil léger K 105 mm. Le jeu était sur iOS et Android. Les Lead Controller vague 2 Gaming Toy de Takara Tomy Arts étaient les versions Unité-02 et Unité-08, en Bluetooth et maniés d'une main glissée à l'arrière de la tête comme une souris ; les Gaming Figure saison 2 étaient des figurines pilote/soutien à puce ID posées sur les épaules du contrôleur pour refléter les données aussitôt. Les éclats bonus de liaison sont passés à 80 (50 pour les liaisons avant la saison 2, à réclamer avant le 31 juillet), vendus chez EVANGELION STORE et la boutique en ligne Takara Tomy Arts. Enregistrement de l'étape : <a href=\"/news/eva-9170/\">enregistrement du 28 mai 2020</a>.</p><h4>2020-04-02 | Lancement du service</h4><p>Annoncé au Tokyo Game Show 2019, le jeu est sorti le jeudi 2 avril 2020 sur l’App Store et Google Play avec des combats 3DCG EVA contre EVA, des scènes dramatiques 3DCG absentes des films Rebuild et des voix nouvellement enregistrées par les comédiens originaux. Le mode bataille utilisait armes et personnages de soutien, répéter la même attaque déclenchait des combos et 100 % de synchronisation libérait le spécial Synchro Overdrive ; l’Opération Annihilation des Anges coopérait avec des amis (CPU) pour vaincre les Anges en temps limité ; réunir pilotes et soutiens indiqués débloquait des vidéos dramatiques croisées 3DCG aux voix nouvelles. Pour la préinscription antérieure, voir le <a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">relevé du visuel principal et de la préinscription du 5 mars 2020</a>.</p><p>Les campagnes de lancement étaient une vente commémorative avec un tirage simple et un tirage de 11 du gacha de personnages à -50 % jusqu’à 23 h 59 le 9 avril ; sept jours de récompenses de connexion jusqu’à 23 h 59 le 8 avril ; 810 gemmes de préinscription, jusqu’à 22 tirages du groupe de personnages, jusqu’à 23 h 59 le 5 avril ; et 50 gemmes de lancement jusqu’à 23 h 59 le 5 avril. Les jouets liés Takara Tomy Arts comprenaient le Lead Controller, manette en forme de torse EVA connectée en Bluetooth avec la main derrière la tête pour un contrôle à une main type souris, en versions Unité-01 et Unité-00 Kai ; et Gaming Figure Season 1, douze modèles en boîte à puces ID lues en les montant sur les épaules de la manette pour les fonctions pilote et soutien. Ils étaient vendus chez EVANGELION STORE et sur la boutique en ligne e-gumi de Takara Tomy Arts. Voir le <a href=\"/news/eva-8690/\">relevé du 2 avril 2020</a>.</p>"
-    ],
-    "alt": [
-      "遊戲編成畫面：綾波麗、真希波・真理與初號機、8 號機 α",
-      "遊戲編成畫面：綾波麗、真希波・真理與初號機、8 號機 α",
-      "游戏编成画面：绫波丽、真希波・真理与初号机、8 号机 α",
-      "Game formation screen with Rei Ayanami, Mari Makinami, Unit-01 and Unit-08 Alpha",
-      "ゲーム編成画面：綾波レイ、真希波・マリと初号機、8号機α",
-      "게임 편성 화면: 아야나미 레이, 마키나미 마리와 초호기, 8호기 α",
-      "Pantalla de formación con Rei Ayanami, Mari Makinami, Unidad-01 y Unidad-08 Alfa",
-      "Écran de formation avec Rei Ayanami, Mari Makinami, Unité-01 et Unité-08 Alpha"
-    ],
-    "gal1": [
-      "Battlefields 主視覺與駕駛員群像",
-      "Battlefields 主視覺與駕駛員群像",
-      "Battlefields 主视觉与驾驶员群像",
-      "Battlefields key visual with pilots",
-      "バトルフィールズメインビジュアルとパイロットたち",
-      "배틀필즈 메인 비주얼과 파일럿들",
-      "Imagen principal de Battlefields con pilotos",
-      "Visuel Battlefields avec pilotes"
-    ],
-    "gal2": [
-      "渚薰[插頭服:13]插圖",
-      "渚薰[插頭服:13]插圖",
-      "渚薰[插头服:13]插图",
-      "Kaworu Nagisa [Plugsuit:13] art",
-      "渚カヲル[プラグスーツ:13]イラスト",
-      "나기사 카오루[플러그슈트:13] 일러스트",
-      "Ilustración de Kaworu Nagisa [Plugsuit:13]",
-      "Illustration Kaworu Nagisa [Plugsuit:13]"
-    ],
-    "gal3": [
-      "碇真嗣[插頭服:13]插圖",
-      "碇真嗣[插頭服:13]插圖",
-      "碇真嗣[插头服:13]插图",
-      "Shinji Ikari [Plugsuit:13] art",
-      "碇シンジ[プラグスーツ:13]イラスト",
-      "이카리 신지[플러그슈트:13] 일러스트",
-      "Ilustración de Shinji Ikari [Plugsuit:13]",
-      "Illustration Shinji Ikari [Plugsuit:13]"
-    ],
-    "gal4": [
-      "綾波麗（暫稱）特寫",
-      "綾波麗（暫稱）特寫",
-      "绫波丽（暂称）特写",
-      "Rei Ayanami (Tentative Name) close-up",
-      "アヤナミレイ（仮称）接写",
-      "아야나미 레이(가칭) 클로즈업",
-      "Primer plano de Rei Ayanami (nombre provisional)",
-      "Gros plan Rei Ayanami (nom provisoire)"
-    ],
-    "gal5": [
-      "第13號機遊戲畫面",
-      "第13號機遊戲畫面",
-      "第13号机游戏画面",
-      "Unit-13 in-game image",
-      "第13号機ゲーム画面",
-      "제13호기 게임 화면",
-      "Imagen de la Unidad-13 en el juego",
-      "Image de l'Unité-13 en jeu"
-    ],
-    "gal6": [
-      "Mark.09遊戲畫面",
-      "Mark.09遊戲畫面",
-      "Mark.09游戏画面",
-      "Mark.09 in-game image",
-      "Mark.09ゲーム画面",
-      "Mark.09 게임 화면",
-      "Imagen de Mark.09 en el juego",
-      "Image de Mark.09 en jeu"
-    ],
-    "gal7": [
-      "Mark.06遊戲畫面",
-      "Mark.06遊戲畫面",
-      "Mark.06游戏画面",
-      "Mark.06 in-game image",
-      "Mark.06ゲーム画面",
-      "Mark.06 게임 화면",
-      "Imagen de Mark.06 en el juego",
-      "Image de Mark.06 en jeu"
-    ],
-    "gal8": [
-      "新主場地圖 AAA Wunder 戰鬥畫面",
-      "新主場地圖 AAA Wunder 戰鬥畫面",
-      "新主场地图 AAA Wunder 战斗画面",
-      "New home map AAA Wunder battle screen",
-      "新HOMEマップAAAヴンダーのバトル画面",
-      "새 홈 맵 AAA 분더 배틀 화면",
-      "Pantalla de batalla AAA Wunder del nuevo mapa",
-      "Écran de bataille AAA Wunder de la nouvelle carte"
-    ],
-    "gal9": [
-      "武器合成系統說明圖",
-      "武器合成系統說明圖",
-      "武器合成系统说明图",
-      "Weapon synthesis system graphic",
-      "武器合成システム説明図",
-      "무기 합성 시스템 설명도",
-      "Gráfico del sistema de síntesis de armas",
-      "Graphique du système de synthèse d'armes"
-    ],
-    "gal10": [
-      "新增支援角色群像",
-      "新增支援角色群像",
-      "新增支援角色群像",
-      "New support characters group art",
-      "新サポートキャラクター集合イラスト",
-      "새 서포트 캐릭터 단체 일러스트",
-      "Ilustración de nuevos personajes de apoyo",
-      "Illustration des nouveaux personnages de soutien"
-    ],
-    "gal11": [
-      "第10使徒來襲主視覺",
-      "第10使徒來襲主視覺",
-      "第10使徒来袭主视觉",
-      "10th Angel attack key visual",
-      "第10の使徒襲来メインビジュアル",
-      "제10사도 습격 메인 비주얼",
-      "Imagen del ataque del 10.º Ángel",
-      "Visuel de l'attaque du 10e Ange"
-    ],
-    "gal12": [
-      "Lead Controller 2號機與8號機版",
-      "Lead Controller 2號機與8號機版",
-      "Lead Controller 2号机与8号机版",
-      "Lead Controller Unit-02 and Unit-08 versions",
-      "リードコントローラー2号機・8号機Ver",
-      "리드 컨트롤러 2호기·8호기 버전",
-      "Lead Controller versiones Unidad-02 y Unidad-08",
-      "Lead Controller versions Unité-02 et Unité-08"
-    ],
-    "gal13": [
-      "Gaming Figure 支援模型系列圖",
-      "Gaming Figure 支援模型系列圖",
-      "Gaming Figure 支援模型系列图",
-      "Gaming Figure support figure series chart",
-      "ゲーミングフィギュア サポートフィギュアシリーズ図",
-      "게이밍 피규어 서포트 피규어 시리즈도",
-      "Gráfico de figuras de apoyo Gaming Figure",
-      "Schéma des figurines de soutien Gaming Figure"
-    ],
-    "gal14": [
-      "玩具連動碎片由30增至80宣傳圖",
-      "玩具連動碎片由30增至80宣傳圖",
-      "玩具连动碎片由30增至80宣传图",
-      "Toy-link shards increased from 30 to 80 graphic",
-      "トイ連携シャード30個から80個増量の告知図",
-      "토이 연동 샤드 30개에서 80개 증량 안내도",
-      "Gráfico de fragmentos de enlace de 30 a 80",
-      "Graphique éclats de lien de 30 à 80"
-    ],
-    "gal15": [
-      "第2賽季主視覺，真嗣麗明日香等與初號機",
-      "第2賽季主視覺，真嗣麗明日香等與初號機",
-      "第2赛季主视觉，真嗣丽明日香等与初号机",
-      "Season 2 key visual with Shinji, Rei, Asuka and Unit-01",
-      "シーズン2メインビジュアル、シンジ・レイ・アスカと初号機",
-      "시즌 2 메인 비주얼, 신지·레이·아스카와 초호기",
-      "Visual temporada 2 con Shinji, Rei, Asuka y Unidad-01",
-      "Visuel saison 2 avec Shinji, Rei, Asuka et Unité-01"
-    ],
-    "gal16": [
-      "式波・明日香・蘭格雷駕駛服02插畫",
-      "式波・明日香・蘭格雷駕駛服02插畫",
-      "式波・明日香・兰格雷驾驶服02插画",
-      "Asuka Shikinami Langley Plugsuit 02 illustration",
-      "式波・アスカ・ラングレー プラグスーツ02イラスト",
-      "시키나미 아스카 랑그레이 플러그수트02 일러스트",
-      "Ilustración Asuka Shikinami Langley Plugsuit 02",
-      "Illustration Asuka Shikinami Langley Plugsuit 02"
-    ],
-    "gal17": [
-      "涼波琴音試驗型駕駛服插畫",
-      "涼波琴音試驗型駕駛服插畫",
-      "凉波琴音试验型驾驶服插画",
-      "Kotone Suzunami test plugsuit illustration",
-      "涼波コトネ試験型プラグスーツイラスト",
-      "스즈나미 코토네 시험형 플러그수트 일러스트",
-      "Ilustración Kotone Suzunami plugsuit de prueba",
-      "Illustration Kotone Suzunami plugsuit d'essai"
-    ],
-    "gal18": [
-      "2號機躍起攻擊畫面",
-      "2號機躍起攻擊畫面",
-      "2号机跃起攻击画面",
-      "Unit-02 leaping attack scene",
-      "2号機が跳躍攻撃する場面",
-      "2호기 도약 공격 장면",
-      "Unidad-02 saltando al ataque",
-      "Unité-02 sautant à l'attaque"
-    ],
-    "gal19": [
-      "改2號機γ城市上空畫面",
-      "改2號機γ城市上空畫面",
-      "改2号机γ城市上空画面",
-      "Unit-02 Gamma above city scene",
-      "改2号機γが都市上空にいる場面",
-      "개2호기γ 도시 상공 장면",
-      "Unidad-02 Gamma sobre la ciudad",
-      "Unité-02 Gamma au-dessus de la ville"
-    ],
-    "gal20": [
-      "Ground Zero 模式三機體與新活動字樣",
-      "Ground Zero 模式三機體與新活動字樣",
-      "Ground Zero 模式三机体与新活动字样",
-      "Ground Zero mode three units and new event text",
-      "グラウンド ゼロモード3機体と新イベント文字",
-      "그라운드 제로 모드 3기체와 새 이벤트 글자",
-      "Modo Ground Zero tres unidades y texto nuevo evento",
-      "Mode Ground Zero trois unités et texte nouvel événement"
-    ],
-    "gal21": [
-      "第2賽季新支援角色六人",
-      "第2賽季新支援角色六人",
-      "第2赛季新支援角色六人",
-      "Season 2 new support characters, six people",
-      "シーズン2新サポートキャラクター6人",
-      "시즌 2 새 서포트 캐릭터 6명",
-      "Nuevos apoyos temporada 2, seis personas",
-      "Nouveaux soutiens saison 2, six personnes"
-    ],
-    "gal22": [
-      "第5使徒來襲主圖",
-      "第5使徒來襲主圖",
-      "第5使徒来袭主图",
-      "5th Angel attack key art",
-      "第5の使徒襲来メインアート",
-      "제5사도 습래 메인 아트",
-      "Arte principal ataque 5.º Ángel",
-      "Art principal attaque 5e Ange"
-    ],
-    "gal23": [
-      "Lead Controller 2號機與8號機說明圖",
-      "Lead Controller 2號機與8號機說明圖",
-      "Lead Controller 2号机与8号机说明图",
-      "Lead Controller Unit-02 and Unit-08 explanation image",
-      "リードコントローラー2号機・8号機説明図",
-      "리드 컨트롤러 2호기·8호기 설명도",
-      "Imagen explicativa Lead Controller Unidad-02 y Unidad-08",
-      "Image explicative Lead Controller Unité-02 et Unité-08"
-    ],
-    "gal24": [
-      "Gaming Figure 第2賽季八款說明圖",
-      "Gaming Figure 第2賽季八款說明圖",
-      "Gaming Figure 第2赛季八款说明图",
-      "Gaming Figure Season 2 eight designs explanation image",
-      "ゲーミングフィギュア シーズン2全8種説明図",
-      "게이밍 피규어 시즌 2 8종 설명도",
-      "Imagen Gaming Figure temporada 2 ocho diseños",
-      "Image Gaming Figure saison 2 huit modèles"
-    ],
-    "gal25": [
-      "玩具連動碎片增至80個宣傳圖",
-      "玩具連動碎片增至80個宣傳圖",
-      "玩具连动碎片增至80个宣传图",
-      "Toy linkage shards increased to 80 promotional image",
-      "トイ連係シャード80個増量宣伝画像",
-      "토이 연동 샤드 80개 증량 홍보 이미지",
-      "Imagen promocional fragmentos vinculación a 80",
-      "Image promotionnelle éclats liaison à 80"
-    ],
-    "gal26": [
-      "《福音戰士 Battlefields》主視覺",
-      "《福音戰士 Battlefields》主視覺",
-      "《福音战士 Battlefields》主视觉",
-      "Evangelion Battlefields key visual",
-      "エヴァンゲリオン バトルフィールズ メインビジュアル",
-      "에반게리온 배틀필즈 메인 비주얼",
-      "Visual principal de Evangelion Battlefields",
-      "Visuel principal Evangelion Battlefields"
-    ],
-    "gal27": [
-      "初號機與零號機對戰畫面",
-      "初號機與零號機對戰畫面",
-      "初号机与零号机对战画面",
-      "Unit-01 versus Unit-00 battle scene",
-      "初号機と零号機のバトル画面",
-      "초호기와 영호기 배틀 장면",
-      "Batalla Unidad-01 contra Unidad-00",
-      "Combat Unité-01 contre Unité-00"
-    ],
-    "gal28": [
-      "初號機攻擊使徒畫面",
-      "初號機攻擊使徒畫面",
-      "初号机攻击使徒画面",
-      "Unit-01 attacking an Angel",
-      "初号機が使徒を攻撃する画面",
-      "초호기가 사도를 공격하는 장면",
-      "Unidad-01 atacando a un Ángel",
-      "Unité-01 attaquant un Ange"
-    ],
-    "gal29": [
-      "綾波麗劇情場面特寫",
-      "綾波麗劇情場面特寫",
-      "绫波丽剧情场面特写",
-      "Rei Ayanami drama scene close-up",
-      "綾波レイのドラマシーン",
-      "아야나미 레이 드라마 장면",
-      "Primer plano de Rei Ayanami",
-      "Gros plan de Rei Ayanami"
-    ],
-    "gal30": [
-      "Lead Controller 初號機版與零號機（改）版",
-      "Lead Controller 初號機版與零號機（改）版",
-      "Lead Controller 初号机版与零号机（改）版",
-      "Lead Controller Unit-01 and Unit-00 Kai versions",
-      "リードコントローラー 初号機Ver・零号機（改）Ver",
-      "리드 컨트롤러 초호기 Ver·영호기(개) Ver",
-      "Lead Controller versiones Unidad-01 y Unidad-00 Kai",
-      "Lead Controller versions Unité-01 et Unité-00 Kai"
-    ],
-    "gal31": [
-      "Gaming Figure Season 1 全 12 款",
-      "Gaming Figure Season 1 全 12 款",
-      "Gaming Figure Season 1 全 12 款",
-      "Gaming Figure Season 1, all 12 designs",
-      "ゲーミングフィギュア シーズン1 全12種",
-      "게이밍 피규어 시즌1 전 12종",
-      "Gaming Figure Season 1, los 12 diseños",
-      "Gaming Figure Season 1, les 12 modèles"
-    ]
+ "id": "gm32",
+ "category": "games",
+ "gameArchive": true,
+ "order": 74,
+ "regions": [
+  "jp",
+  "cn"
+ ],
+ "search": "EVANGELION BATTLEFIELDS エヴァンゲリオン バトルフィールズ エヴァBF 福音戰士 Battlefields Mobcast Takara Tomy Arts Lead Controller リードコントローラー Gaming Figure ゲーミングフィギュア 渚カヲル 渚薰 第13号機 第13號機 Mark.06 Mark.09 第10の使徒 第10使徒 新世紀福音戰士 破曉 破暁 Sina Games 涼波琴音 涼波コトネ Kotone-Suzunami Ground-Zero グラウンドゼロ 第5使徒 第5の使徒 シーズン2 Season-2 2020-05-28 2020-04-02 配信開始 シンクロ・オーバードライブ 事前登録 810 事前登錄 緊急エラーコード 緊急錯誤碼 evabf_official 2020-03-05|cat.collab",
+ "searchIdx": 744,
+ "unconfirmed": true,
+ "titleFallback": "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
+ "images": [
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-95f5125da2e7fa733c34db91411d835f.webp",
+   "alt": "遊戲編成畫面：綾波麗、真希波・真理與初號機、8 號機 α",
+   "altKey": "alt",
+   "strip": 0
   },
-  "extraCloseDiv": false,
-  "publishedAt": "2020-03-31",
-  "publishedStatus": "provisional",
-  "eventPeriod": {
-    "start": "2020-04-02",
-    "end": "2023-07-27"
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7d346fb9fd15573d198551b0c8b19bfd.webp",
+   "alt": "Battlefields 主視覺與駕駛員群像",
+   "altKey": "gal1",
+   "strip": 1,
+   "stage": "2020-07-30"
   },
-  "related": [
-    "news:eva-9920",
-    "news:eva-9170",
-    "news:eva-8690"
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fc59653c4d56d6a8474968cb7e94f5df.webp",
+   "alt": "渚薰[插頭服:13]插圖",
+   "altKey": "gal2",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bbdcc76c61868e42b769c04505630995.webp",
+   "alt": "碇真嗣[插頭服:13]插圖",
+   "altKey": "gal3",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e35b22c5a17ad35f7f96a4ddea300d54.webp",
+   "alt": "綾波麗（暫稱）特寫",
+   "altKey": "gal4",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a05a1a9a6ea99e22ded44a775ee76075.webp",
+   "alt": "第13號機遊戲畫面",
+   "altKey": "gal5",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-da9fb821558ee15b377007c00a7df570.webp",
+   "alt": "Mark.09遊戲畫面",
+   "altKey": "gal6",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-ce114125d3963d4d9986a827007e8bd6.webp",
+   "alt": "Mark.06遊戲畫面",
+   "altKey": "gal7",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3d880671bd5bbd4a15c1178b18ca6df0.webp",
+   "alt": "新主場地圖 AAA Wunder 戰鬥畫面",
+   "altKey": "gal8",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1faa5353e7d3c137225673b3a69393b7.webp",
+   "alt": "武器合成系統說明圖",
+   "altKey": "gal9",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8b2c452547e80eb7d6b3d13db7b961d9.webp",
+   "alt": "新增支援角色群像",
+   "altKey": "gal10",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fb998ca527e2eb03547c967d1be8ff21.webp",
+   "alt": "第10使徒來襲主視覺",
+   "altKey": "gal11",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1becd4dd159d0e1bfd51562fbc5ae2cd.webp",
+   "alt": "Lead Controller 2號機與8號機版",
+   "altKey": "gal12",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d1b06fe3bb2ccb8cc2a57d92ef88523f.webp",
+   "alt": "Gaming Figure 支援模型系列圖",
+   "altKey": "gal13",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-261310003627702c3056bf32a208307e.webp",
+   "alt": "玩具連動碎片由30增至80宣傳圖",
+   "altKey": "gal14",
+   "strip": 1,
+   "stage": "2020-07-30"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6f29e78f1887217f190fad1f6548dbf6.webp",
+   "alt": "第2賽季主視覺，真嗣麗明日香等與初號機",
+   "altKey": "gal15",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4ac35c053f492ae62b620c13741fbbd4.webp",
+   "alt": "式波・明日香・蘭格雷駕駛服02插畫",
+   "altKey": "gal16",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c883e065b0d820403084e89e33a09494.webp",
+   "alt": "涼波琴音試驗型駕駛服插畫",
+   "altKey": "gal17",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-ba656243f2c0ccf12403aff61ba8285c.webp",
+   "alt": "2號機躍起攻擊畫面",
+   "altKey": "gal18",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e0e4f9d3ba0e5773b4d7f9006653438b.webp",
+   "alt": "改2號機γ城市上空畫面",
+   "altKey": "gal19",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09d654941d1b9999b230e8f5a0d73322.webp",
+   "alt": "Ground Zero 模式三機體與新活動字樣",
+   "altKey": "gal20",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac07573f47cea32703ff0987d0e903db.webp",
+   "alt": "第2賽季新支援角色六人",
+   "altKey": "gal21",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e244a53fcab846f2ba338fd2761e6d5d.webp",
+   "alt": "第5使徒來襲主圖",
+   "altKey": "gal22",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-67a6e4174a980c3351dee0cc9a8f7b6d.webp",
+   "alt": "Lead Controller 2號機與8號機說明圖",
+   "altKey": "gal23",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-13adde53992c78bcdf7c1667cc991467.webp",
+   "alt": "Gaming Figure 第2賽季八款說明圖",
+   "altKey": "gal24",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-db49a09c9acc66412288094cf8c2b997.webp",
+   "alt": "玩具連動碎片增至80個宣傳圖",
+   "altKey": "gal25",
+   "strip": 1,
+   "stage": "2020-05-28"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c0dd6d05d6bafcd000fc683f0a10cf3.webp",
+   "alt": "《福音戰士 Battlefields》主視覺",
+   "altKey": "gal26",
+   "strip": 1,
+   "stage": "2020-04-02"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7dccee340ab2da0d6c56149a36eab6b0.webp",
+   "alt": "初號機與零號機對戰畫面",
+   "altKey": "gal27",
+   "strip": 1,
+   "stage": "2020-04-02"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8fe5fa08d24bdea52898a024f92fd804.webp",
+   "alt": "初號機攻擊使徒畫面",
+   "altKey": "gal28",
+   "strip": 1,
+   "stage": "2020-04-02"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e95c43bd831541094c27c29c63115283.webp",
+   "alt": "綾波麗劇情場面特寫",
+   "altKey": "gal29",
+   "strip": 1,
+   "stage": "2020-04-02"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-566a66feca4e70a6676635b6c5de621f.webp",
+   "alt": "Lead Controller 初號機版與零號機（改）版",
+   "altKey": "gal30",
+   "strip": 1,
+   "stage": "2020-04-02"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-02879ec2a18fd19b5b65d355fb9fb41c.webp",
+   "alt": "Gaming Figure Season 1 全 12 款",
+   "altKey": "gal31",
+   "strip": 1,
+   "stage": "2020-04-02"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5365056fb6b753f40863c09c1a4cdb06.webp",
+   "alt": "《福音戰士 Battlefields》主視覺",
+   "altKey": "gal32",
+   "strip": 1,
+   "stage": "2020-03-05"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-70fd3001a36b81116208704d40c69fd4.webp",
+   "alt": "「緊急錯誤碼」活動圖",
+   "altKey": "gal33",
+   "strip": 1,
+   "stage": "2020-03-05"
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9fc793f6fa9baba4efb2ce49f459e1d9.webp",
+   "alt": "Lead Controller 初號機版與零號機（改）版",
+   "altKey": "gal34",
+   "strip": 1,
+   "stage": "2020-03-05"
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-992289cc27afbb234b008d31ddf64b2c.webp",
+   "alt": "Gaming Figure Season 1 ID 晶片模型",
+   "altKey": "gal35",
+   "strip": 1,
+   "stage": "2020-03-05"
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://www.takaratomy-arts.co.jp/specials/evabf/",
+   "label": "www.takaratomy-arts.co.jp",
+   "publishedAt": null
+  },
+  {
+   "href": "https://prtimes.jp/main/html/rd/p/000000023.000048241.html",
+   "label": "LIONA 公式新聞稿",
+   "publishedAt": null
+  },
+  {
+   "href": "https://www.animenewsnetwork.com/news/2020-03-31/evangelion-battlefields-smartphone-game-debuts-on-april-2/.158143",
+   "label": "Anime News Network",
+   "publishedAt": "2020-03-31"
+  },
+  {
+   "href": "https://www.eva-info.jp/9920",
+   "label": "EVA INFO JP",
+   "publishedAt": "2020-07-30"
+  },
+  {
+   "href": "https://www.eva-info.jp/9170",
+   "label": "EVA INFO JP",
+   "publishedAt": "2020-05-28"
+  },
+  {
+   "href": "https://www.eva-info.jp/8690",
+   "label": "EVA INFO JP",
+   "publishedAt": "2020-04-02"
+  },
+  {
+   "href": "https://www.eva-info.jp/8449",
+   "label": "EVA INFO JP",
+   "publishedAt": "2020-03-05"
+  }
+ ],
+ "i18n": {
+  "t": [
+   "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
+   "自家手遊《EVANGELION BATTLEFIELDS》與中國《破曉》（2020）",
+   "自家手游《EVANGELION BATTLEFIELDS》与中国《破晓》（2020）",
+   "First-party mobile: Evangelion Battlefields and China's Breaking Dawn (2020)",
+   "自社スマホ『エヴァンゲリオン バトルフィールズ』と中国『破暁』（2020）",
+   "자체 모바일 《에반게리온 배틀필즈》와 중국 《파효》 (2020)",
+   "Móvil propio: Evangelion Battlefields y Breaking Dawn de China (2020)",
+   "Mobile maison : Evangelion Battlefields et Breaking Dawn en Chine (2020)"
   ],
-  "coverage": {
-    "sourceImages": 32,
-    "detailsChecked": true,
-    "imagesOmitted": "Batch58: Season 3 stage and 14 images synced from eva-9920 (stage 2020-07-30) plus existing main image. Source contradictions (Mark.06/09 acquisition headings vs notes swapped; SPECIAL gacha end 3 vs 5 Aug) recorded in body; card remains unconfirmed. Batch62: Season 2 stage and 11 images synced from eva-9170 (stage 2020-05-28). Batch63: launch 2020-04-02 stage (campaign deadlines/gems, linked toys) and 6 images synced from eva-8690."
-  },
-  "updatedAt": "2026-12-26"
+  "o": [
+   "Mobcast／Takara Tomy Arts／Sina Games",
+   "Mobcast／Takara Tomy Arts／Sina Games",
+   "Mobcast／Takara Tomy Arts／Sina Games",
+   "Mobcast／Takara Tomy Arts／Sina Games",
+   "Mobcast／Takara Tomy Arts／Sina Games",
+   "Mobcast／Takara Tomy Arts／Sina Games",
+   "Mobcast／Takara Tomy Arts／Sina Games",
+   "Mobcast／Takara Tomy Arts／Sina Games"
+  ],
+  "s": [
+   "自家手遊《BATTLEFIELDS》2020 年 4 月推出並連動實體模型，同年 7 月進入第 3 季；中國《破曉》則於 2020 年停服。",
+   "自家手遊《BATTLEFIELDS》2020 年 4 月推出並連動實體模型，同年 7 月進入第 3 季；中國《破曉》則於 2020 年停服。",
+   "自家手游《BATTLEFIELDS》2020 年 4 月推出并连动实体模型，同年 7 月进入第 3 季；中国《破晓》则于 2020 年停服。",
+   "The in-house mobile Battlefields launched in April 2020 with linked physical figures and entered Season 3 that July; China's Breaking Dawn closed in 2020.",
+   "自社スマホ作『バトルフィールズ』は2020年4月に実物フィギュア連動で開始し、同年7月にシーズン3へ移行した。中国『破暁』は2020年に終了した。",
+   "자사 모바일작 《배틀필즈》는 2020년 4월 실물 피규어 연동으로 출시돼 그해 7월 시즌 3에 들어갔고, 중국 《파효》는 2020년 종료됐다.",
+   "El móvil propio Battlefields se lanzó en abril de 2020 enlazado con figuras físicas y entró en su temporada 3 en julio; el chino Breaking Dawn cerró en 2020.",
+   "Le mobile maison Battlefields est sorti en avril 2020 lié à des figurines physiques et est entré en saison 3 en juillet ; le chinois Breaking Dawn a fermé en 2020."
+  ],
+  "p": [
+   "<h4>聯動概要</h4><p>2020 年 4 月 2 日，Mobcast 與 Takara Tomy Arts 推出智能手機遊戲《EVANGELION BATTLEFIELDS》（エヴァンゲリオン バトルフィールズ），以 3D 重現第3新東京市的 EVA 對戰，並連動藍牙「Lead Controller」胸像控制器與附晶片的實體模型；同年 7 月 30 日進入第 3 季，故事進入《福音戰士新劇場版：Q》世界。服務於 2023 年 7 月 27 日結束，控制器與模型連動功能隨之停用。中國授權手遊《新世紀福音戰士：破曉》則於 2020 年停服。正式配信前，2020 年 3 月 5 日已公開主視覺、開始事前登錄並預約連動玩具。</p><h4>內容與展開</h4><p>「Lead Controller」以福音戰士上半身為造型，經 Bluetooth 連接手機，手放入後頭部如操作滑鼠般單手操作；「Gaming Figure」內置駕駛員／支援 ID 晶片，裝到控制器兩肩即時反映數據，放入模型可啟動相應駕駛員。中國《新世紀福音戰士：破曉》由新浪遊戲發行、七政遊戲開發，2017 年 2 月公測，亞洲版於 2020 年 6 月停服。兩作先後停服，實體連動與授權手遊的營運模式均告一段落。</p><h4>2020-07-30｜第 3 季開始：渚薰、真嗣、綾波麗（暫稱）參戰</h4><p>第 3 季新增駕駛員渚薰[插頭服:13]（全能平衡型，必殺技「同步超載」，經角色抽取取得）、碇真嗣[插頭服:13]（首個攻擊特化型，經限期 SPECIAL 角色抽取取得）與綾波麗（暫稱）[插頭服:09]（近戰與速度高，經 Battle Pass Elite 先行取得），以及機體第13號機（Battle Pass 先行，只限購買者）、Mark.06 與 Mark.09；新增主場地圖「靜止時間的盡頭」、武器合成系統（Rank 5 升至 EX Rank）、支援角色 6 名與使徒殲滅作戰的第10使徒。回歸與更新登入獎勵期至 8 月 13 日 23:59；SPECIAL 抽取只出真嗣[插頭服:13]與卡西烏斯之槍。玩具連動贈送碎片由 30 增至 80 個（第 2 季以前連動者獲 50 個，須於 7 月 31 日前領取），EVANGELION STORE 與 Takara Tomy Arts 網店販售各版 Lead Controller 與支援模型 BOX。原文對 Mark.06／Mark.09 取得方式的標題與註記互相對調，SPECIAL 抽取結束日亦有 8 月 3 日與 8 月 5 日兩說，實際對應未確認。階段記錄見<a href=\"/news/eva-9920/\">2020 年 7 月 30 日記錄</a>。</p><h4>2020-05-28｜第 2 賽季開始：明日香、涼波琴音、2 號機與改 2 號機γ</h4><p>電影式 3D 對戰遊戲《EVANGELION BATTLEFIELDS》2020 年 5 月 28 日進入第 2 賽季。式波・明日香・蘭格雷［駕駛服:02］為近距離戰鬥特化型，公開遊戲內插畫與必殺技「Synchro Overdrive」影片，經 Battle Pass 先行登場，購買 Battle Pass 或經第 2 賽季 Gaming Figure 連動取得；原創駕駛員涼波琴音［試驗型駕駛服］是突然出現在 NERV 的新人見習生，與真嗣等訓練卻被賦予其他駕駛員不知道的「某個使命」，同樣公開 Synchro Overdrive。新機體 2 號機與改 2 號機γ同時參戰，後者為 Battle Pass 先行、只限購買者。</p><p>新單人模式「Ground Zero」啟動原創敵機，連續戰勝突然出現的謎之機體可獲星期獎勵：星期一及六經驗、星期二紅屬性碎片、星期三青屬性碎片、星期四綠屬性碎片、星期五金幣、星期日 EVA 碎片。新支援角色為碇源堂［決斷與犧牲］、赤木律子［技術部見解］、天城光［輔導員心意］、真希波・真理［天台秘密］、涼波琴音［期待的努力家］與葛城美里［至福時間］，源堂可在 Battlefields 獲勳章、於交換所用 10 個碎片入手；使徒殲滅作戰新增第 5 使徒。更新登入獎勵由 5 月 28 日維護後至 6 月 4 日 23:59，每日 50 寶石、最多 7 日；限定期間武器 SPECIAL Bukicon 同期登場，新增限定武器 42 式大型機關炮（僅 SPECIAL Bukicon 排出）與 K 型 105mm 輕量化小銃。遊戲提供 iOS 與 Android 版。Takara Tomy Arts「Gaming Toy」第 2 彈 Lead Controller 為 2 號機 Ver 與 8 號機 Ver，經 Bluetooth 連接手機、手伸入後頭部以滑鼠般動作單手操作；「Gaming Figure 第 2 賽季」為搭載 ID 晶片的駕駛員／支援模型，放在控制器兩肩即時反映數據。玩具連動贈送碎片增至 80 個（第 2 賽季前連動者獲 50 個，須於 7 月 31 日前領取），販售於 EVANGELION STORE 與 Takara Tomy Arts 網店。階段記錄見<a href=\"/news/eva-9170/\">2020 年 5 月 28 日記錄</a>。</p><h4>2020-04-02｜正式配信開始</h4><p>遊戲於 2019 年東京遊戲展公布，2020 年 4 月 2 日（星期四）在 App Store 及 Google Play 開始配信，以 3DCG 呈現 EVA 對 EVA 對戰，加入新劇場版系列未有的 3DCG 劇情場面及原聲優新錄語音。對戰模式以武裝及支援角色作戰，連續選擇相同攻擊觸發連擊，同步率達 100% 發動必殺技「同步超載」（シンクロ・オーバードライブ）；「使徒殲滅作戰」與好友（CPU）合作在限制時間內擊破使徒；集齊指定駕駛員與支援可解鎖原聲優新錄語音的 3DCG 交叉劇情影片。前置事前登錄見<a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">2020 年 3 月 5 日主視覺與事前登錄記錄</a>。</p><p>推出紀念活動包括：紀念特賣角色抽卡單抽及 11 連各 1 次限 50% 折扣，至 4 月 9 日 23:59；紀念登入獎勵 7 日追加報酬，至 4 月 8 日 23:59；事前登錄報酬寶石 810 個（最多可抽角色卡池 22 連），至 4 月 5 日 23:59；推出紀念報酬寶石 50 個，至 4 月 5 日 23:59。Takara Tomy Arts 連動玩具「Lead Controller」為 EVA 上半身造型專用控制器，經 Bluetooth 連接智能手機，手放入後頭部以滑鼠式動作單手操作，第 1 彈有初號機版及零號機（改）版；「Gaming Figure Season 1」內置 ID 晶片，裝到控制器雙肩即可讀取駕駛員／支援功能，全 12 款盒裝。玩具於 EVANGELION STORE 及 Takara Tomy Arts e 組網店發售。階段記錄見<a href=\"/news/eva-8690/\">2020 年 4 月 2 日記錄</a>。</p><h4>2020-03-05｜主視覺公開、事前登錄與連動玩具預約</h4><p>2019 年東京電玩展公布的遊戲原定 2020 年 3 月 26 日（星期四）推出（其後 4 月 2 日開始配信）；3 月 5 日（星期四）更新前導網站、首次公開主視覺，並經官方 Twitter @evabf_official 或電郵登記開始事前登錄。同日「緊急錯誤碼」活動以網站遭入侵為設定，參加者解任務代碼逐步解除、恢復官網並取得獎勵。Takara Tomy Arts 連動玩具同步預約：Lead Controller 第 1 彈初號機版與零號機（改）版、Gaming Figure Season 1 全 12 款盒裝，經 EVANGELION STORE 與 Takara Tomy Arts 網店預約。詳見<a href=\"/news/eva-8449/\">2020 年 3 月 5 日記錄</a>。</p>",
+   "<h4>聯動概要</h4><p>2020 年 4 月 2 日，Mobcast 與 Takara Tomy Arts 推出智能手機遊戲《EVANGELION BATTLEFIELDS》（エヴァンゲリオン バトルフィールズ），以 3D 重現第3新東京市的 EVA 對戰，並連動藍牙「Lead Controller」胸像控制器與附晶片的實體模型；同年 7 月 30 日進入第 3 季，故事進入《福音戰士新劇場版：Q》世界。服務於 2023 年 7 月 27 日結束，控制器與模型連動功能隨之停用。中國授權手遊《新世紀福音戰士：破曉》則於 2020 年停服。正式配信前，2020 年 3 月 5 日已公開主視覺、開始事前登錄並預約連動玩具。</p><h4>內容與展開</h4><p>「Lead Controller」以福音戰士上半身為造型，經 Bluetooth 連接手機，手放入後頭部如操作滑鼠般單手操作；「Gaming Figure」內置駕駛員／支援 ID 晶片，裝到控制器兩肩即時反映數據，放入模型可啟動相應駕駛員。中國《新世紀福音戰士：破曉》由新浪遊戲發行、七政遊戲開發，2017 年 2 月公測，亞洲版於 2020 年 6 月停服。兩作先後停服，實體連動與授權手遊的營運模式均告一段落。</p><h4>2020-07-30｜第 3 季開始：渚薰、真嗣、綾波麗（暫稱）參戰</h4><p>第 3 季新增駕駛員渚薰[插頭服:13]（全能平衡型，必殺技「同步超載」，經角色抽取取得）、碇真嗣[插頭服:13]（首個攻擊特化型，經限期 SPECIAL 角色抽取取得）與綾波麗（暫稱）[插頭服:09]（近戰與速度高，經 Battle Pass Elite 先行取得），以及機體第13號機（Battle Pass 先行，只限購買者）、Mark.06 與 Mark.09；新增主場地圖「靜止時間的盡頭」、武器合成系統（Rank 5 升至 EX Rank）、支援角色 6 名與使徒殲滅作戰的第10使徒。回歸與更新登入獎勵期至 8 月 13 日 23:59；SPECIAL 抽取只出真嗣[插頭服:13]與卡西烏斯之槍。玩具連動贈送碎片由 30 增至 80 個（第 2 季以前連動者獲 50 個，須於 7 月 31 日前領取），EVANGELION STORE 與 Takara Tomy Arts 網店販售各版 Lead Controller 與支援模型 BOX。原文對 Mark.06／Mark.09 取得方式的標題與註記互相對調，SPECIAL 抽取結束日亦有 8 月 3 日與 8 月 5 日兩說，實際對應未確認。階段記錄見<a href=\"/news/eva-9920/\">2020 年 7 月 30 日記錄</a>。</p><h4>2020-05-28｜第 2 賽季開始：明日香、涼波琴音、2 號機與改 2 號機γ</h4><p>電影式 3D 對戰遊戲《EVANGELION BATTLEFIELDS》2020 年 5 月 28 日進入第 2 賽季。式波・明日香・蘭格雷［駕駛服:02］為近距離戰鬥特化型，公開遊戲內插畫與必殺技「Synchro Overdrive」影片，經 Battle Pass 先行登場，購買 Battle Pass 或經第 2 賽季 Gaming Figure 連動取得；原創駕駛員涼波琴音［試驗型駕駛服］是突然出現在 NERV 的新人見習生，與真嗣等訓練卻被賦予其他駕駛員不知道的「某個使命」，同樣公開 Synchro Overdrive。新機體 2 號機與改 2 號機γ同時參戰，後者為 Battle Pass 先行、只限購買者。</p><p>新單人模式「Ground Zero」啟動原創敵機，連續戰勝突然出現的謎之機體可獲星期獎勵：星期一及六經驗、星期二紅屬性碎片、星期三青屬性碎片、星期四綠屬性碎片、星期五金幣、星期日 EVA 碎片。新支援角色為碇源堂［決斷與犧牲］、赤木律子［技術部見解］、天城光［輔導員心意］、真希波・真理［天台秘密］、涼波琴音［期待的努力家］與葛城美里［至福時間］，源堂可在 Battlefields 獲勳章、於交換所用 10 個碎片入手；使徒殲滅作戰新增第 5 使徒。更新登入獎勵由 5 月 28 日維護後至 6 月 4 日 23:59，每日 50 寶石、最多 7 日；限定期間武器 SPECIAL Bukicon 同期登場，新增限定武器 42 式大型機關炮（僅 SPECIAL Bukicon 排出）與 K 型 105mm 輕量化小銃。遊戲提供 iOS 與 Android 版。Takara Tomy Arts「Gaming Toy」第 2 彈 Lead Controller 為 2 號機 Ver 與 8 號機 Ver，經 Bluetooth 連接手機、手伸入後頭部以滑鼠般動作單手操作；「Gaming Figure 第 2 賽季」為搭載 ID 晶片的駕駛員／支援模型，放在控制器兩肩即時反映數據。玩具連動贈送碎片增至 80 個（第 2 賽季前連動者獲 50 個，須於 7 月 31 日前領取），販售於 EVANGELION STORE 與 Takara Tomy Arts 網店。階段記錄見<a href=\"/news/eva-9170/\">2020 年 5 月 28 日記錄</a>。</p><h4>2020-04-02｜正式配信開始</h4><p>遊戲於 2019 年東京遊戲展公布，2020 年 4 月 2 日（星期四）在 App Store 及 Google Play 開始配信，以 3DCG 呈現 EVA 對 EVA 對戰，加入新劇場版系列未有的 3DCG 劇情場面及原聲優新錄語音。對戰模式以武裝及支援角色作戰，連續選擇相同攻擊觸發連擊，同步率達 100% 發動必殺技「同步超載」（シンクロ・オーバードライブ）；「使徒殲滅作戰」與好友（CPU）合作在限制時間內擊破使徒；集齊指定駕駛員與支援可解鎖原聲優新錄語音的 3DCG 交叉劇情影片。前置事前登錄見<a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">2020 年 3 月 5 日主視覺與事前登錄記錄</a>。</p><p>推出紀念活動包括：紀念特賣角色抽卡單抽及 11 連各 1 次限 50% 折扣，至 4 月 9 日 23:59；紀念登入獎勵 7 日追加報酬，至 4 月 8 日 23:59；事前登錄報酬寶石 810 個（最多可抽角色卡池 22 連），至 4 月 5 日 23:59；推出紀念報酬寶石 50 個，至 4 月 5 日 23:59。Takara Tomy Arts 連動玩具「Lead Controller」為 EVA 上半身造型專用控制器，經 Bluetooth 連接智能手機，手放入後頭部以滑鼠式動作單手操作，第 1 彈有初號機版及零號機（改）版；「Gaming Figure Season 1」內置 ID 晶片，裝到控制器雙肩即可讀取駕駛員／支援功能，全 12 款盒裝。玩具於 EVANGELION STORE 及 Takara Tomy Arts e 組網店發售。階段記錄見<a href=\"/news/eva-8690/\">2020 年 4 月 2 日記錄</a>。</p><h4>2020-03-05｜主視覺公開、事前登錄與連動玩具預約</h4><p>2019 年東京電玩展公布的遊戲原定 2020 年 3 月 26 日（星期四）推出（其後 4 月 2 日開始配信）；3 月 5 日（星期四）更新前導網站、首次公開主視覺，並經官方 Twitter @evabf_official 或電郵登記開始事前登錄。同日「緊急錯誤碼」活動以網站遭入侵為設定，參加者解任務代碼逐步解除、恢復官網並取得獎勵。Takara Tomy Arts 連動玩具同步預約：Lead Controller 第 1 彈初號機版與零號機（改）版、Gaming Figure Season 1 全 12 款盒裝，經 EVANGELION STORE 與 Takara Tomy Arts 網店預約。詳見<a href=\"/news/eva-8449/\">2020 年 3 月 5 日記錄</a>。</p>",
+   "<h4>联动概要</h4><p>2020 年 4 月 2 日，Mobcast 与 Takara Tomy Arts 推出智能手机游戏《EVANGELION BATTLEFIELDS》（エヴァンゲリオン バトルフィールズ），以 3D 重现第3新东京市的 EVA 对战，并连动蓝牙「Lead Controller」胸像控制器与附晶片的实体模型；同年 7 月 30 日进入第 3 季，故事进入《福音战士新剧场版：Q》世界。服务于 2023 年 7 月 27 日结束，控制器与模型连动功能随之停用。中国授权手游《新世纪福音战士：破晓》则于 2020 年停服。正式配信前，2020 年 3 月 5 日已公开主视觉、开始事前登录并预约连动玩具。</p><h4>内容与展开</h4><p>「Lead Controller」以福音战士上半身为造型，经 Bluetooth 连接手机，手放入后头部如操作滑鼠般单手操作；「Gaming Figure」内置驾驶员／支援 ID 晶片，装到控制器两肩即时反映数据，放入模型可启动相应驾驶员。中国《新世纪福音战士：破晓》由新浪游戏发行、七政游戏开发，2017 年 2 月公测，亚洲版于 2020 年 6 月停服。两作先后停服，实体连动与授权手游的营运模式均告一段落。</p><h4>2020-07-30｜第 3 季开始：渚薰、真嗣、绫波丽（暂称）参战</h4><p>第 3 季新增驾驶员渚薰[插头服:13]（全能平衡型，必杀技「同步超载」，经角色抽取取得）、碇真嗣[插头服:13]（首个攻击特化型，经限期 SPECIAL 角色抽取取得）与绫波丽（暂称）[插头服:09]（近战与速度高，经 Battle Pass Elite 先行取得），以及机体第13号机（Battle Pass 先行，只限购买者）、Mark.06 与 Mark.09；新增主场地图「静止时间的尽头」、武器合成系统（Rank 5 升至 EX Rank）、支援角色 6 名与使徒歼灭作战的第10使徒。回归与更新登入奖励期至 8 月 13 日 23:59；SPECIAL 抽取只出真嗣[插头服:13]与卡西乌斯之枪。玩具连动赠送碎片由 30 增至 80 个（第 2 季以前连动者获 50 个，须于 7 月 31 日前领取），EVANGELION STORE 与 Takara Tomy Arts 网店贩售各版 Lead Controller 与支援模型 BOX。原文对 Mark.06／Mark.09 取得方式的标题与注记互相对调，SPECIAL 抽取结束日亦有 8 月 3 日与 8 月 5 日两说，实际对应未确认。阶段记录见<a href=\"/news/eva-9920/\">2020 年 7 月 30 日记录</a>。</p><h4>2020-05-28｜第 2 赛季开始：明日香、凉波琴音、2 号机与改 2 号机γ</h4><p>电影式 3D 对战游戏《EVANGELION BATTLEFIELDS》2020 年 5 月 28 日进入第 2 赛季。式波・明日香・兰格雷［驾驶服:02］为近距离战斗特化型，公开游戏内插画与必杀技「Synchro Overdrive」影片，经 Battle Pass 先行登场，购买 Battle Pass 或经第 2 赛季 Gaming Figure 连动取得；原创驾驶员凉波琴音［试验型驾驶服］是突然出现在 NERV 的新人见习生，与真嗣等训练却被赋予其他驾驶员不知道的「某个使命」，同样公开 Synchro Overdrive。新机体 2 号机与改 2 号机γ同时参战，后者为 Battle Pass 先行、只限购买者。</p><p>新单人模式「Ground Zero」启动原创敌机，连续战胜突然出现的谜之机体可获星期奖励：星期一及六经验、星期二红属性碎片、星期三青属性碎片、星期四绿属性碎片、星期五金币、星期日 EVA 碎片。新支援角色为碇源堂［决断与牺牲］、赤木律子［技术部见解］、天城光［辅导员心意］、真希波・真理［天台秘密］、凉波琴音［期待的努力家］与葛城美里［至福时间］，源堂可在 Battlefields 获勋章、于交换所用 10 个碎片入手；使徒歼灭作战新增第 5 使徒。更新登入奖励由 5 月 28 日维护后至 6 月 4 日 23:59，每日 50 宝石、最多 7 日；限定期间武器 SPECIAL Bukicon 同期登场，新增限定武器 42 式大型机关炮（仅 SPECIAL Bukicon 排出）与 K 型 105mm 轻量化小铳。游戏提供 iOS 与 Android 版。Takara Tomy Arts「Gaming Toy」第 2 弹 Lead Controller 为 2 号机 Ver 与 8 号机 Ver，经 Bluetooth 连接手机、手伸入后头部以滑鼠般动作单手操作；「Gaming Figure 第 2 赛季」为搭载 ID 晶片的驾驶员／支援模型，放在控制器两肩即时反映数据。玩具连动赠送碎片增至 80 个（第 2 赛季前连动者获 50 个，须于 7 月 31 日前领取），贩售于 EVANGELION STORE 与 Takara Tomy Arts 网店。阶段记录见<a href=\"/news/eva-9170/\">2020 年 5 月 28 日记录</a>。</p><h4>2020-04-02｜正式配信开始</h4><p>游戏于 2019 年东京游戏展公布，2020 年 4 月 2 日（星期四）在 App Store 及 Google Play 开始配信，以 3DCG 呈现 EVA 对 EVA 对战，加入新剧场版系列未有的 3DCG 剧情场面及原声优新录语音。对战模式以武装及支援角色作战，连续选择相同攻击触发连击，同步率达 100% 发动必杀技“同步超载”（シンクロ・オーバードライブ）；“使徒歼灭作战”与好友（CPU）合作在限制时间内击破使徒；集齐指定驾驶员与支援可解锁原声优新录语音的 3DCG 交叉剧情视频。前置事前登录见<a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">2020 年 3 月 5 日主视觉与事前登录记录</a>。</p><p>推出纪念活动包括：纪念特卖角色抽卡单抽及 11 连各 1 次限 50% 折扣，至 4 月 9 日 23:59；纪念登录奖励 7 日追加报酬，至 4 月 8 日 23:59；事前登录报酬宝石 810 个（最多可抽角色卡池 22 连），至 4 月 5 日 23:59；推出纪念报酬宝石 50 个，至 4 月 5 日 23:59。Takara Tomy Arts 连动玩具“Lead Controller”为 EVA 上半身造型专用控制器，经 Bluetooth 连接智能手机，手放入后头部以滑鼠式动作单手操作，第 1 弹有初号机版及零号机（改）版；“Gaming Figure Season 1”内置 ID 晶片，装到控制器双肩即可读取驾驶员／支援功能，全 12 款盒装。玩具于 EVANGELION STORE 及 Takara Tomy Arts e 组网店发售。阶段记录见<a href=\"/news/eva-8690/\">2020 年 4 月 2 日记录</a>。</p><h4>2020-03-05｜主视觉公开、事前登录与连动玩具预约</h4><p>2019 年东京电玩展公布的游戏原定 2020 年 3 月 26 日（星期四）推出（其后 4 月 2 日开始配信）；3 月 5 日（星期四）更新前导网站、首次公开主视觉，并经官方 Twitter @evabf_official 或电邮登记开始事前登录。同日「紧急错误码」活动以网站遭入侵为设定，参加者解任务代码逐步解除、恢复官网并取得奖励。Takara Tomy Arts 连动玩具同步预约：Lead Controller 第 1 弹初号机版与零号机（改）版、Gaming Figure Season 1 全 12 款盒装，经 EVANGELION STORE 与 Takara Tomy Arts 网店预约。详见<a href=\"/news/eva-8449/\">2020 年 3 月 5 日记录</a>。</p>",
+   "<h4>Collaboration overview</h4><p>On 2 April 2020 Mobcast and Takara Tomy Arts launched the smartphone game Evangelion Battlefields, recreating Eva battles in Tokyo-3 in 3D and linking a Bluetooth Lead Controller bust controller with chip-bearing physical figures; on 30 July that year it entered Season 3, moving the story into the world of Evangelion: 3.0 You Can (Not) Redo. Service ended on 27 July 2023, disabling the controller and figure link. The licensed Chinese mobile game Evangelion: Breaking Dawn also closed in 2020. Before launch, the key visual was revealed on 5 March 2020 with pre-registration and linked-toy pre-orders.</p><h4>Contents</h4><p>The Lead Controller is shaped as an Eva upper body and connects to a phone by Bluetooth; putting a hand inside its head allows one-handed, mouse-like control. Gaming Figures carry pilot/support ID chips and, mounted on the controller’s shoulders, reflect their data immediately and activate the corresponding pilot. China’s Evangelion: Breaking Dawn was published by Sina Games and developed by Qizheng Games, entered open beta in February 2017, and its Asian version closed in June 2020. Both games have since closed, ending the physical-link and licensed-mobile models alike.</p><h4>2020-07-30 | Season 3 begins: Kaworu, Shinji and Rei (Tentative Name) join</h4><p>Season 3 added pilots Kaworu Nagisa [Plugsuit:13] (an all-round balance type whose finisher was “Sync Overdrive”, obtained through the character gacha), Shinji Ikari [Plugsuit:13] (the first attack specialist, through a limited SPECIAL character gacha) and Rei Ayanami (Tentative Name) [Plugsuit:09] (high melee and speed, early via Battle Pass Elite), plus Unit-13 (Battle Pass early access, purchasers only), Mark.06 and Mark.09; it also added the home map “End of Frozen Time”, a weapon synthesis system (Rank 5 to EX Rank), six support characters and the 10th Angel in Angel Annihilation operations. Return and update login bonuses ran to 23:59 on 13 August; the SPECIAL gachas featured only Shinji [Plugsuit:13] and the Spear of Cassius. Toy-link bonus shards rose from 30 to 80 (those who had linked before Season 2 received 50, to claim by 31 July), and EVANGELION STORE and the Takara Tomy Arts shop sold the Lead Controller versions and support-figure boxes. The source swapped the headings and notes for how Mark.06 and Mark.09 were obtained and gave both 3 and 5 August as the SPECIAL gacha end date, so the actual correspondence is unconfirmed. See the <a href=\"/news/eva-9920/\">30 July 2020 record</a>.</p><h4>2020-05-28 | Season 2 begins: Asuka, Kotone Suzunami, Unit-02 and Unit-02 Gamma</h4><p>The cinematic 3D battle game Evangelion Battlefields entered Season 2 on 28 May 2020. Asuka Shikinami Langley [Plugsuit:02], specialised for close combat, received in-game art and a Synchro Overdrive movie and arrived early through the Battle Pass, obtainable by buying the pass or through the Season 2 Gaming Figure link; original pilot Kotone Suzunami [test plugsuit], a trainee who suddenly appeared at NERV and trained with Shinji and the others while carrying a secret mission, also received a Synchro Overdrive movie. Unit-02 and Unit-02 Gamma joined together, the latter early and only for Battle Pass buyers.</p><p>The new single-player Ground Zero mode introduced original enemy units, with weekday rewards for consecutive wins against mysterious units: experience on Monday and Saturday, red fragments on Tuesday, blue on Wednesday, green on Thursday, coins on Friday and Eva fragments on Sunday. New support characters were Gendo Ikari, Ritsuko Akagi, Hikaru Amagi, Mari Makinami, Kotone Suzunami and Misato Katsuragi, Gendo obtainable with 10 fragments at the exchange after earning medals in Battlefields; the 5th Angel joined the Angel annihilation co-op. Update login rewards ran from after maintenance on 28 May to 23:59 on 4 June, 50 gems a day for up to seven days, and the limited SPECIAL Bukicon added the Type 42 large machine cannon (SPECIAL Bukicon only) and K-type 105mm lightweight rifle. The game was on iOS and Android. Takara Tomy Arts' Gaming Toy wave 2 Lead Controllers were Unit-02 and Unit-08 versions, Bluetooth-linked and operated one-handed by inserting a hand into the back of the head like a mouse; Season 2 Gaming Figures were ID-chip pilot/support figures placed on the controller's shoulders to reflect data instantly. Toy-link bonus shards rose to 80 (50 for those linked before Season 2, to claim by 31 July), sold at EVANGELION STORE and the Takara Tomy Arts online shop. Stage record: <a href=\"/news/eva-9170/\">28 May 2020 record</a>.</p><h4>2020-04-02 | Service launch</h4><p>Announced at Tokyo Game Show 2019, the game launched on Thursday 2 April 2020 on the App Store and Google Play with 3DCG EVA-versus-EVA battles, 3DCG drama scenes not in the Rebuild films and newly recorded lines by the original voice actors. Battle mode used weapons and support characters, repeated same attacks triggered combos, and 100% synchronisation unleashed the Synchro Overdrive special; Angel Annihilation Operation cooperated with friends (CPU) to defeat Angels within a time limit; collecting set pilots and supports unlocked 3DCG crossover drama videos with newly recorded voices. For the earlier pre-registration, see the <a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">5 March 2020 key visual and pre-registration record</a>.</p><p>Launch campaigns were a commemorative sale with one single and one 11-pull character draw at 50% off until 23:59 on 9 April; seven days of commemorative login rewards until 23:59 on 8 April; 810 pre-registration gems, enough for up to 22 character-pool pulls, until 23:59 on 5 April; and 50 launch gems until 23:59 on 5 April. Takara Tomy Arts linked toys included the Lead Controller, an EVA upper-body controller connected by Bluetooth with a hand inserted behind the head for mouse-like one-handed control, in Unit-01 and Unit-00 Kai versions; and Gaming Figure Season 1, twelve boxed designs with ID chips read by mounting them on the controller shoulders for pilot and support functions. Toys were sold at EVANGELION STORE and the Takara Tomy Arts e-gumi online store. See the <a href=\"/news/eva-8690/\">2 April 2020 record</a>.</p><h4>2020-03-05｜Key visual, pre-registration and linked-toy pre-orders</h4><p>Announced at Tokyo Game Show 2019 and first slated for Thursday 26 March 2020 (it launched 2 April), the game updated its teaser site and revealed its key visual on Thursday 5 March, opening pre-registration via the official Twitter @evabf_official or email. The Emergency Error Code campaign framed the site as hacked, with task codes gradually restoring it for rewards. Takara Tomy Arts linked toys opened for pre-order the same day: Lead Controller Unit-01 and Unit-00 Kai versions and the 12-figure Gaming Figure Season 1 box, via EVANGELION STORE and the Takara Tomy Arts shop. See <a href=\"/news/eva-8449/\">the 5 March 2020 record</a>。</p>",
+   "<h4>コラボ概要</h4><p>2020年4月2日、Mobcastとタカラトミーアーツはスマートフォンゲーム『エヴァンゲリオン バトルフィールズ』を開始し、第3新東京市でのEVAバトルを3Dで再現するとともに、Bluetooth接続の胸像型コントローラー「リードコントローラー」とチップ内蔵の実物フィギュアを連動させた。同年7月30日にはシーズン3へ移行し、物語は『ヱヴァンゲリヲン新劇場版：Q』の世界に入った。サービスは2023年7月27日に終了し、コントローラーとフィギュアの連動機能も停止した。中国のライセンススマホ作『新世紀福音戰士：破曉』も2020年に終了した。配信前、2020年3月5日にキービジュアル公開、事前登録開始、連動トイ予約が行われた。</p><h4>内容と展開</h4><p>「リードコントローラー」はエヴァンゲリオン上半身の造形でBluetoothによりスマホと接続し、頭部に手を入れてマウスのように片手で操作する。「ゲーミングフィギュア」にはパイロット／サポートIDチップが内蔵され、コントローラーの両肩に装着するとデータが即時反映され、対応パイロットが起動する。中国『新世紀福音戰士：破曉』は新浪ゲーム発行、七政ゲーム開発で2017年2月に公開テストを開始し、アジア版は2020年6月に終了した。両作とも終了し、実物連動とライセンススマホ作の運営形態はいずれも一段落した。</p><h4>2020-07-30｜シーズン3開始：渚カヲル、シンジ、アヤナミレイ（仮称）参戦</h4><p>シーズン3ではパイロット渚カヲル[プラグスーツ:13]（必殺技「シンクロ・オーバードライブ」の万能バランス型、キャラコンで入手）、碇シンジ[プラグスーツ:13]（初の攻撃特化型、期間限定SPECIALキャラコンで入手）、アヤナミレイ（仮称）[プラグスーツ:09]（近接と速度が高く、バトルパスエリートで先行入手）と、機体第13号機（バトルパス先行、購入者限定）、Mark.06、Mark.09が追加された。新HOMEマップ「静止した時の果て」、武器合成システム（Rank 5からEX Rank）、サポートキャラクター6名、使徒殲滅作戦の第10の使徒も加わった。復帰・アップデートログインボーナスは8月13日23:59までで、SPECIALガチャはシンジ[プラグスーツ:13]とカシウスの槍のみが排出された。トイ連携特典シャードは30個から80個に増量され（シーズン2以前の連携者は50個、7月31日までに受取）、EVANGELION STOREとタカラトミーアーツ公式店では各版リードコントローラーとサポートフィギュアBOXが販売された。原文ではMark.06／Mark.09入手方法の見出しと注記が入れ替わり、SPECIALガチャ終了日も8月3日と8月5日の両説があるため、実際の対応は未確認である。段階記録は<a href=\"/news/eva-9920/\">2020年7月30日の記録</a>。</p><h4>2020-05-28｜シーズン2開始：アスカ、涼波コトネ、2号機と改2号機γ</h4><p>シネマティック3Dバトルゲーム『エヴァンゲリオン バトルフィールズ』が2020年5月28日にシーズン2へ突入した。近距離戦闘特化型の式波・アスカ・ラングレー［プラグスーツ:02］はゲーム内イラストと必殺技「シンクロ・オーバードライブ」ムービーが公開され、バトルパス先行登場としてバトルパス購入またはシーズン2ゲーミングフィギュア連携で入手できた。オリジナルパイロット涼波コトネ［試作型プラグスーツ］はNERVに突然現れた新人見習いで、シンジたちと訓練しながら他のパイロットが知らない「ある使命」を背負い、同じくシンクロ・オーバードライブが公開された。新機体2号機と改2号機γが同時参戦し、後者はバトルパス先行・購入者限定だった。</p><p>新シングルモード「グラウンド・ゼロ」ではオリジナル敵機体が登場し、突然現れる謎の機体に連勝すると曜日報酬（月・土曜は経験値、火曜は赤属性シャード、水曜は青、木曜は緑、金曜はコイン、日曜はEVAシャード）が得られた。新サポートは碇ゲンドウ、赤木リツコ、天城ヒカル、真希波・マリ、涼波コトネ、葛城ミサトで、ゲンドウはバトルフィールズで勲章を獲得し交換所でシャード10個と入手できた。使徒殲滅作戦には第5の使徒が追加された。アップデートログイン報酬は5月28日メンテナンス後から6月4日23:59まで毎日50ジェム・最大7日、期間限定武器SPECIALブキコンでは限定武器42式大型機関砲（SPECIALブキコン限定）とK型105mm軽量化小銃が追加された。対応はiOS／Android。タカラトミーアーツ「ゲーミングトイ」第2弾リードコントローラーは2号機Verと8号機Verで、Bluetooth接続し後頭部に手を入れてマウスのように片手操作できた。「ゲーミングフィギュア シーズン2」はIDチップ搭載のパイロット／サポートフィギュアで、コントローラー両肩に置くとデータが即時反映された。トイ連携ボーナスシャードは80個に増量され（シーズン2前に連携した人は50個、7月31日までに受取）、EVANGELION STOREとタカラトミーアーツ公式通販で販売された。段階記録は<a href=\"/news/eva-9170/\">2020年5月28日の記録</a>。</p><h4>2020-04-02｜配信開始</h4><p>2019年の東京ゲームショウで発表され、2020年4月2日（木）にApp StoreとGoogle Playで配信開始した。3DCGによるEVA対EVAバトルに、新劇場版シリーズにはない3DCGドラマシーンとオリジナル声優の新録ボイスが加わった。バトルモードは武装とサポートキャラクターで戦い、同じ攻撃を連続選択するとコンボが発生し、シンクロ率100%で必殺技「シンクロ・オーバードライブ」が発動した。「使徒殲滅作戦」はフレンド（CPU）と協力して制限時間内に使徒を撃破し、指定パイロットとサポートを集めると新録ボイスの3DCGクロスオーバードラマ映像が解放された。先行する事前登録は<a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">2020年3月5日のキービジュアルと事前登録記録</a>を参照。</p><p>配信記念企画は、キャラクターガチャ単発と11連が各1回50%割引の記念セール（4月9日23:59まで）、7日間の記念ログイン報酬（4月8日23:59まで）、事前登録報酬ジェム810個（キャラクタープール最大22連分、4月5日23:59まで）、配信記念報酬ジェム50個（4月5日23:59まで）だった。タカラトミーアーツの連動玩具「リードコントローラー」はEVA上半身型専用コントローラーで、Bluetoothでスマートフォンと接続し、手を後頭部に入れてマウスのような動作で片手操作でき、第1弾は初号機版と零号機（改）版だった。「ゲーミングフィギュア シーズン1」はIDチップ内蔵で、コントローラーの両肩に付けるとパイロット／サポート機能を読み取れ、全12種ボックス入りだった。玩具はEVANGELION STOREとタカラトミーアーツe組ネットストアで販売された。<a href=\"/news/eva-8690/\">2020年4月2日の記録</a>を参照。</p><h4>2020-03-05｜キービジュアル公開・事前登録・連動トイ予約</h4><p>東京ゲームショウ2019で発表され当初2020年3月26日（木）配信予定だった本作（実際は4月2日開始）は、3月5日（木）にティザーサイトを更新してキービジュアルを初公開し、公式Twitter @evabf_official またはメールで事前登録を開始した。同日の「緊急エラーコードキャンペーン」はサイト乗っ取りという設定で、任務コードを解いて復旧させ報酬を得るものだった。タカラトミーアーツの連動トイも同日予約開始し、リードコントローラー第1弾初号機Ver・零号機（改）Verとゲーミングフィギュア シーズン1全12種BOXがEVANGELION STOREとタカラトミーアーツ公式店で予約できた。詳しくは<a href=\"/news/eva-8449/\">2020年3月5日の記録</a>。</p>",
+   "<h4>컬래버 개요</h4><p>2020년 4월 2일 Mobcast와 타카라토미아츠가 스마트폰 게임 《에반게리온 배틀필즈》를 출시해 제3신도쿄시에서의 EVA 배틀을 3D로 재현하고, 블루투스 흉상 컨트롤러 「리드 컨트롤러」와 칩 내장 실물 피규어를 연동했다. 그해 7월 30일 시즌 3에 들어가 이야기는 《에반게리온 신극장판: Q》 세계로 옮겨갔다. 서비스는 2023년 7월 27일 종료되어 컨트롤러와 피규어 연동 기능도 중단됐다. 중국 라이선스 모바일작 《신세기 에반게리온: 파효》도 2020년 종료됐다. 출시 전 2020년 3월 5일 키 비주얼 공개와 사전 등록, 연동 토이 예약이 시작됐다.</p><h4>내용과 전개</h4><p>「리드 컨트롤러」는 에반게리온 상반신 조형으로 블루투스로 스마트폰과 연결되며, 머리에 손을 넣어 마우스처럼 한 손으로 조작한다. 「게이밍 피규어」에는 파일럿/서포트 ID 칩이 내장되어 컨트롤러 양어깨에 장착하면 데이터가 즉시 반영되고 해당 파일럿이 기동한다. 중국 《신세기 에반게리온: 파효》는 시나 게임즈 발행, 치정 게임즈 개발로 2017년 2월 공개 테스트를 시작했고 아시아판은 2020년 6월 종료됐다. 두 작품 모두 종료되어 실물 연동과 라이선스 모바일작 운영 형태가 일단락됐다.</p><h4>2020-07-30 | 시즌 3 시작: 나기사 카오루, 신지, 아야나미 레이(가칭) 참전</h4><p>시즌 3에는 파일럿 나기사 카오루[플러그슈트:13](필살기 「싱크로 오버드라이브」의 만능 밸런스형, 캐릭터 뽑기로 획득), 이카리 신지[플러그슈트:13](첫 공격 특화형, 기간 한정 SPECIAL 캐릭터 뽑기로 획득), 아야나미 레이(가칭)[플러그슈트:09](근접과 속도가 높고 배틀 패스 엘리트로 선행 획득)와 기체 제13호기(배틀 패스 선행, 구매자 한정), Mark.06, Mark.09가 추가됐다. 새 홈 맵 「정지한 시간의 끝」, 무기 합성 시스템(Rank 5에서 EX Rank), 서포트 캐릭터 6명, 사도 섬멸 작전의 제10사도도 더해졌다. 복귀·업데이트 로그인 보너스는 8월 13일 23:59까지였고, SPECIAL 뽑기는 신지[플러그슈트:13]와 카시우스의 창만 배출됐다. 토이 연동 보너스 샤드는 30개에서 80개로 늘었고(시즌 2 이전 연동자는 50개, 7월 31일까지 수령), EVANGELION STORE와 타카라토미아츠 공식숍에서 각 버전 리드 컨트롤러와 서포트 피규어 BOX가 판매됐다. 원문에서는 Mark.06/Mark.09 획득 방법의 제목과 주석이 서로 바뀌었고 SPECIAL 뽑기 종료일도 8월 3일과 8월 5일 두 설이 있어 실제 대응은 미확인이다. 단계 기록은 <a href=\"/news/eva-9920/\">2020년 7월 30일 기록</a> 참조.</p><h4>2020-05-28 | 시즌 2 시작: 아스카, 스즈나미 코토네, 2호기와 개 2호기 γ</h4><p>시네마틱 3D 배틀 게임 『에반게리온 배틀필즈』가 2020년 5월 28일 시즌 2에 돌입했다. 근거리 전투 특화형 시키나미 아스카 랑그레이[플러그수트:02]는 게임 내 일러스트와 필살기 '싱크로 오버드라이브' 영상이 공개됐고 배틀 패스 선행 등장으로 패스 구매 또는 시즌 2 게이밍 피규어 연동으로 얻을 수 있었다. 오리지널 파일럿 스즈나미 코토네[시험형 플러그수트]는 NERV에 갑자기 나타난 신입 견습생으로 신지 등과 훈련하면서 다른 파일럿이 모르는 '어떤 사명'을 맡았고 역시 싱크로 오버드라이브가 공개됐다. 새 기체 2호기와 개 2호기 γ가 함께 참전했으며 후자는 배틀 패스 선행·구매자 한정이었다.</p><p>새 싱글 모드 '그라운드 제로'에서는 오리지널 적 기체가 등장했고 갑자기 나타나는 수수께끼 기체에 연승하면 요일 보상(월·토 경험치, 화 적색 조각, 수 청색, 목 녹색, 금 코인, 일 EVA 조각)을 얻었다. 새 서포트는 이카리 겐도, 아카기 리츠코, 아마기 히카루, 마키나미 마리, 스즈나미 코토네, 카츠라기 미사토였고 겐도는 배틀필즈에서 훈장을 얻어 교환소에서 조각 10개로 얻을 수 있었다. 사도 섬멸 작전에는 제5사도가 추가됐다. 업데이트 로그인 보상은 5월 28일 점검 후부터 6월 4일 23:59까지 매일 보석 50개·최대 7일, 기간 한정 무기 SPECIAL 부키콘에서는 한정 무기 42식 대형 기관포(SPECIAL 부키콘 한정)와 K형 105mm 경량화 소총이 추가됐다. 플랫폼은 iOS/Android. 타카라토미 아츠 '게이밍 토이' 제2탄 리드 컨트롤러는 2호기 Ver와 8호기 Ver로 Bluetooth 연결 후 머리 뒤에 손을 넣어 마우스처럼 한 손으로 조작할 수 있었다. '게이밍 피규어 시즌 2'는 ID 칩 탑재 파일럿/서포트 피규어로 컨트롤러 양어깨에 올리면 데이터가 즉시 반영됐다. 토이 연동 보너스 조각은 80개로 늘었고(시즌 2 전 연동자는 50개, 7월 31일까지 수령) EVANGELION STORE와 타카라토미 아츠 온라인 상점에서 판매됐다. 단계 기록은 <a href=\"/news/eva-9170/\">2020년 5월 28일 기록</a>.</p><h4>2020-04-02｜서비스 시작</h4><p>2019년 도쿄 게임쇼에서 발표돼 2020년 4월 2일(목) App Store와 Google Play에서 배포를 시작했다. 3DCG EVA 대 EVA 배틀에 신극장판 시리즈에 없던 3DCG 드라마 장면과 오리지널 성우의 신규 녹음 음성이 더해졌다. 배틀 모드는 무장과 서포트 캐릭터로 싸우고 같은 공격을 연속 선택하면 콤보가 발생하며 싱크로율 100%에서 필살기 「싱크로 오버드라이브」가 발동했다. 「사도 섬멸 작전」은 친구(CPU)와 협력해 제한 시간 안에 사도를 격파했고, 지정 파일럿과 서포트를 모으면 신규 녹음 음성의 3DCG 크로스오버 드라마 영상이 해금됐다. 앞선 사전 등록은 <a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">2020년 3월 5일 키 비주얼과 사전 등록 기록</a> 참조.</p><p>출시 기념 기획은 캐릭터 가챠 단챠와 11연차를 각 1회 50% 할인하는 기념 세일(4월 9일 23:59까지), 7일 기념 로그인 보상(4월 8일 23:59까지), 사전 등록 보상 젬 810개(캐릭터 풀 최대 22연차분, 4월 5일 23:59까지), 출시 기념 보상 젬 50개(4월 5일 23:59까지)였다. Takara Tomy Arts 연동 완구 「리드 컨트롤러」는 EVA 상반신형 전용 컨트롤러로 Bluetooth로 스마트폰과 연결하고 손을 후두부에 넣어 마우스 같은 동작으로 한 손 조작할 수 있었으며 제1탄은 초호기판과 영호기(개)판이었다. 「게이밍 피규어 시즌 1」은 ID 칩 내장으로 컨트롤러 양어깨에 붙이면 파일럿/서포트 기능을 읽을 수 있었고 전 12종 박스 구성이었다. 완구는 EVANGELION STORE와 Takara Tomy Arts e구미 온라인 스토어에서 판매됐다. <a href=\"/news/eva-8690/\">2020년 4월 2일 기록</a> 참조.</p><h4>2020-03-05｜키 비주얼 공개·사전 등록·연동 토이 예약</h4><p>도쿄 게임쇼 2019에서 발표돼 당초 2020년 3월 26일 목요일 출시 예정이던 게임(실제 4월 2일 시작)은 3월 5일 목요일 티저 사이트를 갱신하고 키 비주얼을 처음 공개했으며, 공식 트위터 @evabf_official 또는 이메일로 사전 등록을 시작했다. 같은 날 긴급 에러 코드 캠페인은 사이트 해킹 설정으로 과제 코드를 풀어 복구하고 보상을 얻는 방식이었다. 다카라토미아츠 연동 토이도 같은 날 예약이 시작돼 리드 컨트롤러 제1탄 초호기·영호기(개) 버전과 게이밍 피규어 시즌1 전 12종 박스를 EVANGELION STORE와 다카라토미아츠 공식숍에서 예약할 수 있었다. 자세한 내용은 <a href=\"/news/eva-8449/\">2020년 3월 5일 기록</a>。</p>",
+   "<h4>Resumen de la colaboración</h4><p>El 2 de abril de 2020, Mobcast y Takara Tomy Arts lanzaron el juego para móvil Evangelion Battlefields, que recreaba batallas Eva en Tokio-3 en 3D y enlazaba un controlador busto Bluetooth Lead Controller con figuras físicas con chip; el 30 de julio de ese año entró en su temporada 3 y la historia pasó al mundo de Evangelion: 3.0 You Can (Not) Redo. El servicio terminó el 27 de julio de 2023 y la función de enlace del controlador y las figuras quedó desactivada. El juego móvil chino con licencia Evangelion: Breaking Dawn también cerró en 2020. Antes del lanzamiento, el 5 de marzo de 2020 se reveló la imagen principal y abrieron el prerregistro y las reservas de juguetes vinculados.</p><h4>Contenido</h4><p>El Lead Controller tiene forma de torso de un Eva y se conecta al teléfono por Bluetooth; al meter la mano en su cabeza se maneja con una mano, como un ratón. Las Gaming Figures llevan chips de ID de piloto/apoyo y, montadas en los hombros del controlador, reflejan sus datos al instante y activan al piloto correspondiente. El chino Evangelion: Breaking Dawn fue publicado por Sina Games y desarrollado por Qizheng Games, entró en beta abierta en febrero de 2017 y su versión asiática cerró en junio de 2020. Ambos juegos han cerrado, poniendo fin a los modelos de enlace físico y móvil con licencia.</p><h4>2020-07-30 | Comienza la temporada 3: se unen Kaworu, Shinji y Rei (nombre provisional)</h4><p>La temporada 3 añadió a los pilotos Kaworu Nagisa [Plugsuit:13] (tipo equilibrado y versátil, con el remate «Sync Overdrive», obtenido en el gacha de personajes), Shinji Ikari [Plugsuit:13] (primer especialista en ataque, en un gacha SPECIAL limitado) y Rei Ayanami (nombre provisional) [Plugsuit:09] (alto cuerpo a cuerpo y velocidad, anticipada con Battle Pass Elite), además de la Unidad-13 (acceso anticipado Battle Pass, solo compradores), Mark.06 y Mark.09; también añadió el mapa principal «Fin del tiempo detenido», un sistema de síntesis de armas (de Rank 5 a EX Rank), seis personajes de apoyo y el 10.º Ángel en las operaciones de aniquilación de Ángeles. Los bonos de regreso y actualización duraron hasta las 23:59 del 13 de agosto; los gachas SPECIAL solo ofrecían a Shinji [Plugsuit:13] y la Lanza de Cassius. Los fragmentos de bonificación por enlace de juguetes subieron de 30 a 80 (quienes se enlazaron antes de la temporada 2 recibieron 50, a reclamar antes del 31 de julio), y EVANGELION STORE y la tienda de Takara Tomy Arts vendían las versiones del Lead Controller y las cajas de figuras de apoyo. La fuente intercambió los encabezados y notas sobre cómo obtener Mark.06 y Mark.09 y dio tanto el 3 como el 5 de agosto como fin del gacha SPECIAL, por lo que la correspondencia real no está confirmada. Véase el <a href=\"/news/eva-9920/\">registro del 30 de julio de 2020</a>.</p><h4>2020-05-28 | Comienza la temporada 2: Asuka, Kotone Suzunami, Unidad-02 y Unidad-02 Gamma</h4><p>El juego de batalla 3D cinematográfico Evangelion Battlefields entró en la temporada 2 el 28 de mayo de 2020. Asuka Shikinami Langley [Plugsuit:02], especializada en combate cercano, recibió ilustración en el juego y vídeo Synchro Overdrive y llegó antes mediante el Battle Pass, obtenible comprando el pase o por el enlace con las Gaming Figure de la temporada 2; la piloto original Kotone Suzunami [plugsuit de prueba], aprendiz aparecida de pronto en NERV que entrenaba con Shinji y los demás con una misión secreta, también tuvo vídeo Synchro Overdrive. La Unidad-02 y la Unidad-02 Gamma se unieron a la vez, esta última anticipada y solo para compradores del pase.</p><p>El nuevo modo individual Ground Zero introdujo unidades enemigas originales, con recompensas por día al vencer seguidas a unidades misteriosas: experiencia lunes y sábado, fragmentos rojos martes, azules miércoles, verdes jueves, monedas viernes y fragmentos Eva domingo. Los nuevos apoyos fueron Gendo Ikari, Ritsuko Akagi, Hikaru Amagi, Mari Makinami, Kotone Suzunami y Misato Katsuragi, con Gendo obtenible por 10 fragmentos en el intercambio tras ganar medallas en Battlefields; el 5.º Ángel se sumó a la operación cooperativa. Las recompensas de acceso fueron tras el mantenimiento del 28 de mayo hasta las 23:59 del 4 de junio, 50 gemas diarias hasta siete días, y el SPECIAL Bukicon limitado añadió el cañón ametrallador grande Tipo 42 (solo SPECIAL Bukicon) y el fusil ligero K de 105 mm. El juego estaba en iOS y Android. Los Lead Controller de la oleada 2 de Gaming Toy de Takara Tomy Arts fueron versiones Unidad-02 y Unidad-08, por Bluetooth y manejados con una mano metiéndola en la parte trasera de la cabeza como un ratón; las Gaming Figure de la temporada 2 eran figuras de piloto/apoyo con chip ID que, sobre los hombros del mando, reflejaban los datos al instante. Los fragmentos extra por enlace subieron a 80 (50 para enlazados antes de la temporada 2, a reclamar antes del 31 de julio), vendidos en EVANGELION STORE y la tienda en línea de Takara Tomy Arts. Registro de la etapa: <a href=\"/news/eva-9170/\">registro del 28 de mayo de 2020</a>.</p><h4>2020-04-02 | Lanzamiento del servicio</h4><p>Anunciado en el Tokyo Game Show 2019, el juego se lanzó el jueves 2 de abril de 2020 en App Store y Google Play con batallas 3DCG de EVA contra EVA, escenas dramáticas 3DCG ausentes de las películas Rebuild y voces nuevas de los actores originales. El modo batalla usaba armas y personajes de apoyo, repetir el mismo ataque activaba combos y el 100% de sincronización desataba el especial Synchro Overdrive; la Operación Aniquilación de Ángeles cooperaba con amigos (CPU) para derrotar Ángeles con límite de tiempo; reunir pilotos y apoyos indicados desbloqueaba vídeos dramáticos cruzados 3DCG con voces nuevas. Para el prerregistro anterior, véase el <a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">registro de visual principal y prerregistro del 5 de marzo de 2020</a>.</p><p>Las campañas de lanzamiento fueron una venta conmemorativa con una tirada individual y una de 11 del gacha de personajes al 50% hasta las 23:59 del 9 de abril; siete días de recompensas de acceso hasta las 23:59 del 8 de abril; 810 gemas de prerregistro, hasta 22 tiradas del grupo de personajes, hasta las 23:59 del 5 de abril; y 50 gemas de lanzamiento hasta las 23:59 del 5 de abril. Los juguetes enlazados de Takara Tomy Arts incluían el Lead Controller, mando con forma de torso EVA conectado por Bluetooth metiendo la mano tras la cabeza para control con una mano tipo ratón, en versiones Unidad-01 y Unidad-00 Kai; y Gaming Figure Season 1, doce diseños en caja con chips ID leídos al montarlos en los hombros del mando para funciones de piloto y apoyo. Se vendieron en EVANGELION STORE y la tienda en línea e-gumi de Takara Tomy Arts. Véase el <a href=\"/news/eva-8690/\">registro del 2 de abril de 2020</a>.</p><h4>2020-03-05｜Imagen principal, prerregistro y reservas de juguetes</h4><p>Anunciado en el Tokyo Game Show 2019 y previsto primero para el jueves 26 de marzo de 2020 (salió el 2 de abril), el juego actualizó su sitio teaser y reveló su imagen principal el jueves 5 de marzo, abriendo el prerregistro por el Twitter oficial @evabf_official o correo. La campaña Emergency Error Code presentaba el sitio como hackeado, con códigos de tareas que lo restauraban a cambio de recompensas. Los juguetes vinculados de Takara Tomy Arts abrieron reservas el mismo día: Lead Controller versiones Unidad-01 y Unidad-00 Kai y la caja Gaming Figure Season 1 de 12 figuras, en EVANGELION STORE y la tienda de Takara Tomy Arts. Véase <a href=\"/news/eva-8449/\">el registro del 5 de marzo de 2020</a>。</p>",
+   "<h4>Aperçu de la collaboration</h4><p>Le 2 avril 2020, Mobcast et Takara Tomy Arts ont lancé le jeu mobile Evangelion Battlefields, recréant en 3D les batailles d’Eva à Tokyo-3 et reliant un contrôleur buste Bluetooth Lead Controller à des figurines physiques à puce ; le 30 juillet de la même année, il est entré en saison 3 et l’histoire est passée dans le monde d’Evangelion: 3.0 You Can (Not) Redo. Le service s’est terminé le 27 juillet 2023, désactivant la liaison du contrôleur et des figurines. Le jeu mobile chinois sous licence Evangelion: Breaking Dawn a aussi fermé en 2020. Avant le lancement, le visuel principal fut révélé le 5 mars 2020 avec préinscription et précommandes des jouets liés.</p><h4>Contenu</h4><p>Le Lead Controller a la forme d’un buste d’Eva et se connecte au téléphone en Bluetooth ; en glissant la main dans sa tête, on le manie d’une main, comme une souris. Les Gaming Figures portent des puces d’ID pilote/soutien et, montées sur les épaules du contrôleur, reflètent immédiatement leurs données et activent le pilote correspondant. Le chinois Evangelion: Breaking Dawn, publié par Sina Games et développé par Qizheng Games, est entré en bêta ouverte en février 2017 et sa version asiatique a fermé en juin 2020. Les deux jeux ont fermé, mettant fin aux modèles de liaison physique et de mobile sous licence.</p><h4>2020-07-30 | Début de la saison 3 : Kaworu, Shinji et Rei (nom provisoire) rejoignent</h4><p>La saison 3 a ajouté les pilotes Kaworu Nagisa [Plugsuit:13] (type équilibré et polyvalent, coup final « Sync Overdrive », obtenu au gacha de personnages), Shinji Ikari [Plugsuit:13] (premier spécialiste de l’attaque, via un gacha SPECIAL limité) et Rei Ayanami (nom provisoire) [Plugsuit:09] (mêlée et vitesse élevées, en avance via Battle Pass Elite), ainsi que l’Unité-13 (accès anticipé Battle Pass, acheteurs seulement), Mark.06 et Mark.09 ; elle a aussi ajouté la carte principale « Fin du temps figé », un système de synthèse d’armes (Rank 5 à EX Rank), six personnages de soutien et le 10e Ange dans les opérations d’anéantissement des Anges. Les bonus de retour et de mise à jour allaient jusqu’au 13 août à 23 h 59 ; les gachas SPECIAL ne proposaient que Shinji [Plugsuit:13] et la Lance de Cassius. Les éclats bonus de liaison de jouets sont passés de 30 à 80 (ceux liés avant la saison 2 en ont reçu 50, à réclamer avant le 31 juillet), et l’EVANGELION STORE et la boutique Takara Tomy Arts vendaient les versions du Lead Controller et les boîtes de figurines de soutien. La source a interverti titres et notes sur l’obtention de Mark.06 et Mark.09 et donné les 3 et 5 août comme fin du gacha SPECIAL, la correspondance réelle reste donc non confirmée. Voir le <a href=\"/news/eva-9920/\">compte rendu du 30 juillet 2020</a>.</p><h4>2020-05-28 | Début de la saison 2 : Asuka, Kotone Suzunami, Unité-02 et Unité-02 Gamma</h4><p>Le jeu de bataille 3D cinématique Evangelion Battlefields est entré en saison 2 le 28 mai 2020. Asuka Shikinami Langley [Plugsuit:02], spécialisée au corps à corps, a reçu une illustration en jeu et un film Synchro Overdrive et est arrivée en avance via le Battle Pass, obtenable en achetant le pass ou par la liaison Gaming Figure saison 2 ; la pilote originale Kotone Suzunami [plugsuit d'essai], stagiaire apparue soudain à la NERV et s'entraînant avec Shinji et les autres tout en portant une mission secrète, a aussi eu un film Synchro Overdrive. L'Unité-02 et l'Unité-02 Gamma ont rejoint ensemble, cette dernière en avance et réservée aux acheteurs du pass.</p><p>Le nouveau mode solo Ground Zero a introduit des unités ennemies originales, avec récompenses par jour pour des victoires consécutives contre des unités mystérieuses : expérience lundi et samedi, éclats rouges mardi, bleus mercredi, verts jeudi, pièces vendredi et éclats Eva dimanche. Les nouveaux soutiens étaient Gendo Ikari, Ritsuko Akagi, Hikaru Amagi, Mari Makinami, Kotone Suzunami et Misato Katsuragi, Gendo obtenable pour 10 éclats à l'échange après des médailles en Battlefields ; le 5e Ange a rejoint l'opération coopérative. Les récompenses de connexion allaient de la fin de maintenance du 28 mai au 4 juin 23 h 59, 50 gemmes par jour jusqu'à sept jours, et le SPECIAL Bukicon limité a ajouté le grand canon mitrailleur Type 42 (SPECIAL Bukicon uniquement) et le fusil léger K 105 mm. Le jeu était sur iOS et Android. Les Lead Controller vague 2 Gaming Toy de Takara Tomy Arts étaient les versions Unité-02 et Unité-08, en Bluetooth et maniés d'une main glissée à l'arrière de la tête comme une souris ; les Gaming Figure saison 2 étaient des figurines pilote/soutien à puce ID posées sur les épaules du contrôleur pour refléter les données aussitôt. Les éclats bonus de liaison sont passés à 80 (50 pour les liaisons avant la saison 2, à réclamer avant le 31 juillet), vendus chez EVANGELION STORE et la boutique en ligne Takara Tomy Arts. Enregistrement de l'étape : <a href=\"/news/eva-9170/\">enregistrement du 28 mai 2020</a>.</p><h4>2020-04-02 | Lancement du service</h4><p>Annoncé au Tokyo Game Show 2019, le jeu est sorti le jeudi 2 avril 2020 sur l’App Store et Google Play avec des combats 3DCG EVA contre EVA, des scènes dramatiques 3DCG absentes des films Rebuild et des voix nouvellement enregistrées par les comédiens originaux. Le mode bataille utilisait armes et personnages de soutien, répéter la même attaque déclenchait des combos et 100 % de synchronisation libérait le spécial Synchro Overdrive ; l’Opération Annihilation des Anges coopérait avec des amis (CPU) pour vaincre les Anges en temps limité ; réunir pilotes et soutiens indiqués débloquait des vidéos dramatiques croisées 3DCG aux voix nouvelles. Pour la préinscription antérieure, voir le <a href=\"/news/cinematic-3d-battle-game-evangelion-battlefields-reveals-key-visual-pre/\">relevé du visuel principal et de la préinscription du 5 mars 2020</a>.</p><p>Les campagnes de lancement étaient une vente commémorative avec un tirage simple et un tirage de 11 du gacha de personnages à -50 % jusqu’à 23 h 59 le 9 avril ; sept jours de récompenses de connexion jusqu’à 23 h 59 le 8 avril ; 810 gemmes de préinscription, jusqu’à 22 tirages du groupe de personnages, jusqu’à 23 h 59 le 5 avril ; et 50 gemmes de lancement jusqu’à 23 h 59 le 5 avril. Les jouets liés Takara Tomy Arts comprenaient le Lead Controller, manette en forme de torse EVA connectée en Bluetooth avec la main derrière la tête pour un contrôle à une main type souris, en versions Unité-01 et Unité-00 Kai ; et Gaming Figure Season 1, douze modèles en boîte à puces ID lues en les montant sur les épaules de la manette pour les fonctions pilote et soutien. Ils étaient vendus chez EVANGELION STORE et sur la boutique en ligne e-gumi de Takara Tomy Arts. Voir le <a href=\"/news/eva-8690/\">relevé du 2 avril 2020</a>.</p><h4>2020-03-05｜Visuel principal, préinscription et précommandes de jouets</h4><p>Annoncé au Tokyo Game Show 2019 et d'abord prévu le jeudi 26 mars 2020 (lancé le 2 avril), le jeu mit à jour son site teaser et révéla son visuel principal le jeudi 5 mars, ouvrant la préinscription via le Twitter officiel @evabf_official ou par courriel. La campagne Emergency Error Code présentait le site comme piraté, des codes de missions le restaurant contre des récompenses. Les jouets liés Takara Tomy Arts ouvrirent en précommande le même jour : Lead Controller versions Unité-01 et Unité-00 Kai et la boîte Gaming Figure Season 1 de 12 figurines, via EVANGELION STORE et la boutique Takara Tomy Arts. Voir <a href=\"/news/eva-8449/\">le compte rendu du 5 mars 2020</a>。</p>"
+  ],
+  "alt": [
+   "遊戲編成畫面：綾波麗、真希波・真理與初號機、8 號機 α",
+   "遊戲編成畫面：綾波麗、真希波・真理與初號機、8 號機 α",
+   "游戏编成画面：绫波丽、真希波・真理与初号机、8 号机 α",
+   "Game formation screen with Rei Ayanami, Mari Makinami, Unit-01 and Unit-08 Alpha",
+   "ゲーム編成画面：綾波レイ、真希波・マリと初号機、8号機α",
+   "게임 편성 화면: 아야나미 레이, 마키나미 마리와 초호기, 8호기 α",
+   "Pantalla de formación con Rei Ayanami, Mari Makinami, Unidad-01 y Unidad-08 Alfa",
+   "Écran de formation avec Rei Ayanami, Mari Makinami, Unité-01 et Unité-08 Alpha"
+  ],
+  "gal1": [
+   "Battlefields 主視覺與駕駛員群像",
+   "Battlefields 主視覺與駕駛員群像",
+   "Battlefields 主视觉与驾驶员群像",
+   "Battlefields key visual with pilots",
+   "バトルフィールズメインビジュアルとパイロットたち",
+   "배틀필즈 메인 비주얼과 파일럿들",
+   "Imagen principal de Battlefields con pilotos",
+   "Visuel Battlefields avec pilotes"
+  ],
+  "gal2": [
+   "渚薰[插頭服:13]插圖",
+   "渚薰[插頭服:13]插圖",
+   "渚薰[插头服:13]插图",
+   "Kaworu Nagisa [Plugsuit:13] art",
+   "渚カヲル[プラグスーツ:13]イラスト",
+   "나기사 카오루[플러그슈트:13] 일러스트",
+   "Ilustración de Kaworu Nagisa [Plugsuit:13]",
+   "Illustration Kaworu Nagisa [Plugsuit:13]"
+  ],
+  "gal3": [
+   "碇真嗣[插頭服:13]插圖",
+   "碇真嗣[插頭服:13]插圖",
+   "碇真嗣[插头服:13]插图",
+   "Shinji Ikari [Plugsuit:13] art",
+   "碇シンジ[プラグスーツ:13]イラスト",
+   "이카리 신지[플러그슈트:13] 일러스트",
+   "Ilustración de Shinji Ikari [Plugsuit:13]",
+   "Illustration Shinji Ikari [Plugsuit:13]"
+  ],
+  "gal4": [
+   "綾波麗（暫稱）特寫",
+   "綾波麗（暫稱）特寫",
+   "绫波丽（暂称）特写",
+   "Rei Ayanami (Tentative Name) close-up",
+   "アヤナミレイ（仮称）接写",
+   "아야나미 레이(가칭) 클로즈업",
+   "Primer plano de Rei Ayanami (nombre provisional)",
+   "Gros plan Rei Ayanami (nom provisoire)"
+  ],
+  "gal5": [
+   "第13號機遊戲畫面",
+   "第13號機遊戲畫面",
+   "第13号机游戏画面",
+   "Unit-13 in-game image",
+   "第13号機ゲーム画面",
+   "제13호기 게임 화면",
+   "Imagen de la Unidad-13 en el juego",
+   "Image de l'Unité-13 en jeu"
+  ],
+  "gal6": [
+   "Mark.09遊戲畫面",
+   "Mark.09遊戲畫面",
+   "Mark.09游戏画面",
+   "Mark.09 in-game image",
+   "Mark.09ゲーム画面",
+   "Mark.09 게임 화면",
+   "Imagen de Mark.09 en el juego",
+   "Image de Mark.09 en jeu"
+  ],
+  "gal7": [
+   "Mark.06遊戲畫面",
+   "Mark.06遊戲畫面",
+   "Mark.06游戏画面",
+   "Mark.06 in-game image",
+   "Mark.06ゲーム画面",
+   "Mark.06 게임 화면",
+   "Imagen de Mark.06 en el juego",
+   "Image de Mark.06 en jeu"
+  ],
+  "gal8": [
+   "新主場地圖 AAA Wunder 戰鬥畫面",
+   "新主場地圖 AAA Wunder 戰鬥畫面",
+   "新主场地图 AAA Wunder 战斗画面",
+   "New home map AAA Wunder battle screen",
+   "新HOMEマップAAAヴンダーのバトル画面",
+   "새 홈 맵 AAA 분더 배틀 화면",
+   "Pantalla de batalla AAA Wunder del nuevo mapa",
+   "Écran de bataille AAA Wunder de la nouvelle carte"
+  ],
+  "gal9": [
+   "武器合成系統說明圖",
+   "武器合成系統說明圖",
+   "武器合成系统说明图",
+   "Weapon synthesis system graphic",
+   "武器合成システム説明図",
+   "무기 합성 시스템 설명도",
+   "Gráfico del sistema de síntesis de armas",
+   "Graphique du système de synthèse d'armes"
+  ],
+  "gal10": [
+   "新增支援角色群像",
+   "新增支援角色群像",
+   "新增支援角色群像",
+   "New support characters group art",
+   "新サポートキャラクター集合イラスト",
+   "새 서포트 캐릭터 단체 일러스트",
+   "Ilustración de nuevos personajes de apoyo",
+   "Illustration des nouveaux personnages de soutien"
+  ],
+  "gal11": [
+   "第10使徒來襲主視覺",
+   "第10使徒來襲主視覺",
+   "第10使徒来袭主视觉",
+   "10th Angel attack key visual",
+   "第10の使徒襲来メインビジュアル",
+   "제10사도 습격 메인 비주얼",
+   "Imagen del ataque del 10.º Ángel",
+   "Visuel de l'attaque du 10e Ange"
+  ],
+  "gal12": [
+   "Lead Controller 2號機與8號機版",
+   "Lead Controller 2號機與8號機版",
+   "Lead Controller 2号机与8号机版",
+   "Lead Controller Unit-02 and Unit-08 versions",
+   "リードコントローラー2号機・8号機Ver",
+   "리드 컨트롤러 2호기·8호기 버전",
+   "Lead Controller versiones Unidad-02 y Unidad-08",
+   "Lead Controller versions Unité-02 et Unité-08"
+  ],
+  "gal13": [
+   "Gaming Figure 支援模型系列圖",
+   "Gaming Figure 支援模型系列圖",
+   "Gaming Figure 支援模型系列图",
+   "Gaming Figure support figure series chart",
+   "ゲーミングフィギュア サポートフィギュアシリーズ図",
+   "게이밍 피규어 서포트 피규어 시리즈도",
+   "Gráfico de figuras de apoyo Gaming Figure",
+   "Schéma des figurines de soutien Gaming Figure"
+  ],
+  "gal14": [
+   "玩具連動碎片由30增至80宣傳圖",
+   "玩具連動碎片由30增至80宣傳圖",
+   "玩具连动碎片由30增至80宣传图",
+   "Toy-link shards increased from 30 to 80 graphic",
+   "トイ連携シャード30個から80個増量の告知図",
+   "토이 연동 샤드 30개에서 80개 증량 안내도",
+   "Gráfico de fragmentos de enlace de 30 a 80",
+   "Graphique éclats de lien de 30 à 80"
+  ],
+  "gal15": [
+   "第2賽季主視覺，真嗣麗明日香等與初號機",
+   "第2賽季主視覺，真嗣麗明日香等與初號機",
+   "第2赛季主视觉，真嗣丽明日香等与初号机",
+   "Season 2 key visual with Shinji, Rei, Asuka and Unit-01",
+   "シーズン2メインビジュアル、シンジ・レイ・アスカと初号機",
+   "시즌 2 메인 비주얼, 신지·레이·아스카와 초호기",
+   "Visual temporada 2 con Shinji, Rei, Asuka y Unidad-01",
+   "Visuel saison 2 avec Shinji, Rei, Asuka et Unité-01"
+  ],
+  "gal16": [
+   "式波・明日香・蘭格雷駕駛服02插畫",
+   "式波・明日香・蘭格雷駕駛服02插畫",
+   "式波・明日香・兰格雷驾驶服02插画",
+   "Asuka Shikinami Langley Plugsuit 02 illustration",
+   "式波・アスカ・ラングレー プラグスーツ02イラスト",
+   "시키나미 아스카 랑그레이 플러그수트02 일러스트",
+   "Ilustración Asuka Shikinami Langley Plugsuit 02",
+   "Illustration Asuka Shikinami Langley Plugsuit 02"
+  ],
+  "gal17": [
+   "涼波琴音試驗型駕駛服插畫",
+   "涼波琴音試驗型駕駛服插畫",
+   "凉波琴音试验型驾驶服插画",
+   "Kotone Suzunami test plugsuit illustration",
+   "涼波コトネ試験型プラグスーツイラスト",
+   "스즈나미 코토네 시험형 플러그수트 일러스트",
+   "Ilustración Kotone Suzunami plugsuit de prueba",
+   "Illustration Kotone Suzunami plugsuit d'essai"
+  ],
+  "gal18": [
+   "2號機躍起攻擊畫面",
+   "2號機躍起攻擊畫面",
+   "2号机跃起攻击画面",
+   "Unit-02 leaping attack scene",
+   "2号機が跳躍攻撃する場面",
+   "2호기 도약 공격 장면",
+   "Unidad-02 saltando al ataque",
+   "Unité-02 sautant à l'attaque"
+  ],
+  "gal19": [
+   "改2號機γ城市上空畫面",
+   "改2號機γ城市上空畫面",
+   "改2号机γ城市上空画面",
+   "Unit-02 Gamma above city scene",
+   "改2号機γが都市上空にいる場面",
+   "개2호기γ 도시 상공 장면",
+   "Unidad-02 Gamma sobre la ciudad",
+   "Unité-02 Gamma au-dessus de la ville"
+  ],
+  "gal20": [
+   "Ground Zero 模式三機體與新活動字樣",
+   "Ground Zero 模式三機體與新活動字樣",
+   "Ground Zero 模式三机体与新活动字样",
+   "Ground Zero mode three units and new event text",
+   "グラウンド ゼロモード3機体と新イベント文字",
+   "그라운드 제로 모드 3기체와 새 이벤트 글자",
+   "Modo Ground Zero tres unidades y texto nuevo evento",
+   "Mode Ground Zero trois unités et texte nouvel événement"
+  ],
+  "gal21": [
+   "第2賽季新支援角色六人",
+   "第2賽季新支援角色六人",
+   "第2赛季新支援角色六人",
+   "Season 2 new support characters, six people",
+   "シーズン2新サポートキャラクター6人",
+   "시즌 2 새 서포트 캐릭터 6명",
+   "Nuevos apoyos temporada 2, seis personas",
+   "Nouveaux soutiens saison 2, six personnes"
+  ],
+  "gal22": [
+   "第5使徒來襲主圖",
+   "第5使徒來襲主圖",
+   "第5使徒来袭主图",
+   "5th Angel attack key art",
+   "第5の使徒襲来メインアート",
+   "제5사도 습래 메인 아트",
+   "Arte principal ataque 5.º Ángel",
+   "Art principal attaque 5e Ange"
+  ],
+  "gal23": [
+   "Lead Controller 2號機與8號機說明圖",
+   "Lead Controller 2號機與8號機說明圖",
+   "Lead Controller 2号机与8号机说明图",
+   "Lead Controller Unit-02 and Unit-08 explanation image",
+   "リードコントローラー2号機・8号機説明図",
+   "리드 컨트롤러 2호기·8호기 설명도",
+   "Imagen explicativa Lead Controller Unidad-02 y Unidad-08",
+   "Image explicative Lead Controller Unité-02 et Unité-08"
+  ],
+  "gal24": [
+   "Gaming Figure 第2賽季八款說明圖",
+   "Gaming Figure 第2賽季八款說明圖",
+   "Gaming Figure 第2赛季八款说明图",
+   "Gaming Figure Season 2 eight designs explanation image",
+   "ゲーミングフィギュア シーズン2全8種説明図",
+   "게이밍 피규어 시즌 2 8종 설명도",
+   "Imagen Gaming Figure temporada 2 ocho diseños",
+   "Image Gaming Figure saison 2 huit modèles"
+  ],
+  "gal25": [
+   "玩具連動碎片增至80個宣傳圖",
+   "玩具連動碎片增至80個宣傳圖",
+   "玩具连动碎片增至80个宣传图",
+   "Toy linkage shards increased to 80 promotional image",
+   "トイ連係シャード80個増量宣伝画像",
+   "토이 연동 샤드 80개 증량 홍보 이미지",
+   "Imagen promocional fragmentos vinculación a 80",
+   "Image promotionnelle éclats liaison à 80"
+  ],
+  "gal26": [
+   "《福音戰士 Battlefields》主視覺",
+   "《福音戰士 Battlefields》主視覺",
+   "《福音战士 Battlefields》主视觉",
+   "Evangelion Battlefields key visual",
+   "エヴァンゲリオン バトルフィールズ メインビジュアル",
+   "에반게리온 배틀필즈 메인 비주얼",
+   "Visual principal de Evangelion Battlefields",
+   "Visuel principal Evangelion Battlefields"
+  ],
+  "gal27": [
+   "初號機與零號機對戰畫面",
+   "初號機與零號機對戰畫面",
+   "初号机与零号机对战画面",
+   "Unit-01 versus Unit-00 battle scene",
+   "初号機と零号機のバトル画面",
+   "초호기와 영호기 배틀 장면",
+   "Batalla Unidad-01 contra Unidad-00",
+   "Combat Unité-01 contre Unité-00"
+  ],
+  "gal28": [
+   "初號機攻擊使徒畫面",
+   "初號機攻擊使徒畫面",
+   "初号机攻击使徒画面",
+   "Unit-01 attacking an Angel",
+   "初号機が使徒を攻撃する画面",
+   "초호기가 사도를 공격하는 장면",
+   "Unidad-01 atacando a un Ángel",
+   "Unité-01 attaquant un Ange"
+  ],
+  "gal29": [
+   "綾波麗劇情場面特寫",
+   "綾波麗劇情場面特寫",
+   "绫波丽剧情场面特写",
+   "Rei Ayanami drama scene close-up",
+   "綾波レイのドラマシーン",
+   "아야나미 레이 드라마 장면",
+   "Primer plano de Rei Ayanami",
+   "Gros plan de Rei Ayanami"
+  ],
+  "gal30": [
+   "Lead Controller 初號機版與零號機（改）版",
+   "Lead Controller 初號機版與零號機（改）版",
+   "Lead Controller 初号机版与零号机（改）版",
+   "Lead Controller Unit-01 and Unit-00 Kai versions",
+   "リードコントローラー 初号機Ver・零号機（改）Ver",
+   "리드 컨트롤러 초호기 Ver·영호기(개) Ver",
+   "Lead Controller versiones Unidad-01 y Unidad-00 Kai",
+   "Lead Controller versions Unité-01 et Unité-00 Kai"
+  ],
+  "gal31": [
+   "Gaming Figure Season 1 全 12 款",
+   "Gaming Figure Season 1 全 12 款",
+   "Gaming Figure Season 1 全 12 款",
+   "Gaming Figure Season 1, all 12 designs",
+   "ゲーミングフィギュア シーズン1 全12種",
+   "게이밍 피규어 시즌1 전 12종",
+   "Gaming Figure Season 1, los 12 diseños",
+   "Gaming Figure Season 1, les 12 modèles"
+  ],
+  "gal32": [
+   "《福音戰士 Battlefields》主視覺",
+   "《福音戰士 Battlefields》主視覺",
+   "《福音战士 Battlefields》主视觉",
+   "Evangelion Battlefields key visual",
+   "「エヴァンゲリオン バトルフィールズ」メインビジュアル",
+   "'에반게리온 배틀필즈' 메인 비주얼",
+   "Imagen principal de Evangelion Battlefields",
+   "Visuel principal d'Evangelion Battlefields"
+  ],
+  "gal33": [
+   "「緊急錯誤碼」活動圖",
+   "「緊急錯誤碼」活動圖",
+   "“紧急错误码”活动图",
+   "Emergency Error Code campaign artwork",
+   "「緊急エラーコードキャンペーン」画像",
+   "'긴급 에러 코드' 캠페인 이미지",
+   "Imagen de la campaña Emergency Error Code",
+   "Visuel de la campagne Emergency Error Code"
+  ],
+  "gal34": [
+   "Lead Controller 初號機版與零號機（改）版",
+   "Lead Controller 初號機版與零號機（改）版",
+   "Lead Controller 初号机版与零号机（改）版",
+   "Lead Controller Unit-01 and Unit-00 Kai versions",
+   "リードコントローラー初号機Verと零号機（改）Ver",
+   "리드 컨트롤러 초호기 버전과 영호기(개) 버전",
+   "Lead Controller versiones Unidad-01 y Unidad-00 Kai",
+   "Lead Controller versions Unité-01 et Unité-00 Kai"
+  ],
+  "gal35": [
+   "Gaming Figure Season 1 ID 晶片模型",
+   "Gaming Figure Season 1 ID 晶片模型",
+   "Gaming Figure Season 1 ID 晶片模型",
+   "Gaming Figure Season 1 ID-chip figures",
+   "ゲーミングフィギュア シーズン1 IDチップ搭載フィギュア",
+   "게이밍 피규어 시즌 1 ID 칩 피규어",
+   "Figuras Gaming Figure Season 1 con chip ID",
+   "Figurines Gaming Figure Season 1 à puce ID"
+  ]
+ },
+ "extraCloseDiv": false,
+ "publishedAt": "2020-03-05",
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2020-04-02",
+  "end": "2023-07-27"
+ },
+ "related": [
+  "news:eva-9920",
+  "news:eva-9170",
+  "news:eva-8690",
+  "news:eva-8449"
+ ],
+ "coverage": {
+  "sourceImages": 36,
+  "detailsChecked": true,
+  "imagesOmitted": "Batch58: Season 3 stage and 14 images synced from eva-9920 (stage 2020-07-30) plus existing main image. Source contradictions (Mark.06/09 acquisition headings vs notes swapped; SPECIAL gacha end 3 vs 5 Aug) recorded in body; card remains unconfirmed. Batch62: Season 2 stage and 11 images synced from eva-9170 (stage 2020-05-28). Batch63: launch 2020-04-02 stage (campaign deadlines/gems, linked toys) and 6 images synced from eva-8690. Batch64: pre-registration/key-visual/linked-toy stage (2020-03-05) and 4 images synced from eva-8449."
+ },
+ "updatedAt": "2026-12-27"
 }

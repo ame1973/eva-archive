@@ -1,83 +1,227 @@
 {
- "id": "eva-8436",
- "publishedAt": "2020-03-05",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8436",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-03-05"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "EVA STORE 推出片假名 T 恤與不織布手提袋，另有店舖限定色 EVA STORE Katakana T-Shirts and Non-Woven Totes with Store-Limited Colours エヴァストアからカタカナTシャツ＆不織布トート、店舗限定カラーも登場|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/8436",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 3 月 5 日",
-   "2020 年 3 月 5 日",
-   "2020 年 3 月 5 日",
-   "5 Mar 2020",
-   "2020年3月5日",
-   "2020년 3월 5일",
-   "5 mar 2020",
-   "5 mars 2020"
+  "id": "eva-8436",
+  "publishedAt": "2020-03-05",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8436",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-03-05"
+    }
   ],
-  "t": [
-   "EVA STORE 推出片假名 T 恤與不織布手提袋，另有店舖限定色",
-   "EVA STORE 推出片假名 T 恤與不織布手提袋，另有店舖限定色",
-   "EVA STORE 推出片假名 T 恤与不织布手提袋，另有店铺限定色",
-   "EVA STORE Katakana T-Shirts and Non-Woven Totes with Store-Limited Colours",
-   "エヴァストアからカタカナTシャツ＆不織布トート、店舗限定カラーも登場",
-   "EVA STORE 가타카나 티셔츠와 부직포 토트, 점포 한정 컬러도 등장",
-   "Camisetas katakana y bolsas de EVA STORE con colores exclusivos por tienda",
-   "T-shirts katakana et totes EVA STORE aux couleurs exclusives par magasin"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE 推出印有片假名「エヴァンゲリオン」的 T 恤，以及各店限定設計的不織布手提袋。",
-   "EVANGELION STORE 推出印有片假名「エヴァンゲリオン」嘅 T 恤，同埋各店限定設計嘅不織布手提袋。",
-   "EVANGELION STORE 推出印有片假名「エヴァンゲリオン」的 T 恤，以及各店限定设计的不织布手提袋。",
-   "EVANGELION STORE released T-shirts printed with 'Evangelion' in katakana and non-woven tote bags in store-limited designs.",
-   "EVANGELION STOREからカタカナの「エヴァンゲリオン」Tシャツと、各店舗限定仕様の不織布トートバッグが登場した。",
-   "EVANGELION STORE에서 가타카나 '에반게리온' 티셔츠와 각 점포 한정 사양의 부직포 토트백이 등장했다.",
-   "EVANGELION STORE lanzó camisetas con «Evangelion» en katakana y bolsas de tela no tejida con diseños exclusivos por tienda.",
-   "EVANGELION STORE a lancé des t-shirts « Evangelion » en katakana et des totes en non-tissé aux designs exclusifs par magasin."
+  "search": "EVANGELION STORE エヴァストア カタカナTシャツ 片假名 T恤 不織布トート TOKYO-01 池袋 新宿 大阪 博多 えゔぁ屋 Evaya |cat.news",
+  "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-431b6b3b41ea7fe43358d481c2f2832d.webp",
+  "link": "https://www.eva-info.jp/8436",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 3 月 5 日",
+      "2020 年 3 月 5 日",
+      "2020 年 3 月 5 日",
+      "5 Mar 2020",
+      "2020年3月5日",
+      "2020년 3월 5일",
+      "5 mar 2020",
+      "5 mars 2020"
+    ],
+    "t": [
+      "EVA STORE 推出片假名 T 恤與不織布手提袋，另有店舖限定色",
+      "EVA STORE 推出片假名 T 恤與不織布手提袋，另有店舖限定色",
+      "EVA STORE 推出片假名 T 恤与不织布手提袋，另有店舖限定色",
+      "EVA STORE Katakana T-shirts and Non-woven Totes with Store-limited Colours",
+      "エヴァストアからカタカナTシャツ＆不織布トート発売、店舗限定カラーも登場",
+      "에바 스토어 가타카나 티셔츠와 부직포 토트백, 점포 한정 컬러도 등장",
+      "EVA STORE lanza camisetas katakana y bolsas de tela no tejida con colores exclusivos por tienda",
+      "EVA STORE lance des T-shirts katakana et des tote bags en non-tissé avec coloris exclusifs par boutique"
+    ],
+    "short": [
+      "EVANGELION STORE 片假名 T 恤 2,000 日圓（未稅）、L／XL，2020 年 3 月 13 日（星期五）發售，另有各店限定色；不織布手提袋約 510×400×100mm、450 日圓（未稅），3 月 7 日（星期六）起實體店發售，大阪店 3 月 20 日開幕起發售。",
+      "EVANGELION STORE 片假名 T 恤 2,000 日圓（未稅）、L／XL，2020 年 3 月 13 日（星期五）發售，另有各店限定色；不織布手提袋約 510×400×100mm、450 日圓（未稅），3 月 7 日（星期六）起實體店發售，大阪店 3 月 20 日開幕起發售。",
+      "EVANGELION STORE 片假名 T 恤 2,000 日圆（未税）、L／XL，2020 年 3 月 13 日（星期五）发售，另有各店限定色；不织布手提袋约 510×400×100mm、450 日圆（未税），3 月 7 日（星期六）起实体店发售，大阪店 3 月 20 日开幕起发售。",
+      "EVANGELION STORE katakana T-shirts cost ¥2,000 before tax in L/XL from Friday 13 March 2020, with store-limited colours; non-woven totes, about 510x400x100mm at ¥450 before tax, sold at physical stores from Saturday 7 March, and at Osaka from its 20 March opening.",
+      "EVANGELION STOREのカタカナTシャツは2,000円（税抜）、L・XL、2020年3月13日（金）発売で店舗限定カラーあり。不織布トートは約510×400×100mm、450円（税抜）、3月7日（土）から実店舗、大阪店は3月20日オープンから発売された。",
+      "EVANGELION STORE 가타카나 티셔츠는 2,000엔(세금 별도), L·XL, 2020년 3월 13일(금) 발매에 점포 한정 컬러가 있었다. 부직포 토트백은 약 510×400×100mm, 450엔(세금 별도)으로 3월 7일(토)부터 실점포, 오사카점은 3월 20일 개점부터 판매했다.",
+      "Las camisetas katakana de EVANGELION STORE costaban 2.000 yenes sin impuestos, L/XL, desde el viernes 13 de marzo de 2020, con colores exclusivos por tienda; las bolsas de tela no tejida, de unos 510x400x100 mm y 450 yenes sin impuestos, se vendieron en tiendas físicas desde el sábado 7 de marzo, y en Osaka desde su apertura el 20 de marzo.",
+      "Les T-shirts katakana EVANGELION STORE coûtaient 2 000 yens hors taxes, L/XL, dès le vendredi 13 mars 2020, avec coloris exclusifs par boutique ; les tote bags en non-tissé, environ 510x400x100 mm à 450 yens hors taxes, étaient vendus en boutiques physiques dès le samedi 7 mars, et à Osaka dès son ouverture le 20 mars."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE 推出印有大片假名「エヴァンゲリオン」的 T 恤，以及曾售罄、各店限定設計與配色的不織布手提袋再登場。</p><h4>詳情</h4><p>片假名 T 恤：顏色黑、白、紫、深藍、黃、紅、啡；尺寸 L、XL；售價 2,000 日圓（未稅）。網店只售黑、白；實體店除黑、白外售各店限定色——紫為 TOKYO-01（池袋）限定、深藍為新宿限定、黃為大阪限定、紅為博多限定、啡為箱根湯本えゔぁ屋限定。銷售店為 EVANGELION STORE 網店、TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）及箱根湯本えゔぁ屋。發售日 2020 年 3 月 13 日（星期五）；博多店到貨後發售，大阪店於開幕日 3 月 20 日（星期五、公眾假期）起發售。</p><h4>詳情</h4><p>不織布手提袋：尺寸約 510×400×100mm，售價 450 日圓（未稅），各店限定設計及配色，銷售店為 TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多），各店配色不同。發售日 2020 年 3 月 7 日（星期六）；大阪店於開幕日 3 月 20 日（星期五、公眾假期）起發售。圖片為示意，實際商品可能不同；數量有限，售完即止，規格內容可能未預告變更，庫存向各店查詢。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE 推出印有大片假名「エヴァンゲリオン」的 T 恤，以及曾售罄、各店限定設計與配色的不織布手提袋再登場。</p><h4>詳情</h4><p>片假名 T 恤：顏色黑、白、紫、深藍、黃、紅、啡；尺寸 L、XL；售價 2,000 日圓（未稅）。網店只售黑、白；實體店除黑、白外售各店限定色——紫為 TOKYO-01（池袋）限定、深藍為新宿限定、黃為大阪限定、紅為博多限定、啡為箱根湯本えゔぁ屋限定。銷售店為 EVANGELION STORE 網店、TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）及箱根湯本えゔぁ屋。發售日 2020 年 3 月 13 日（星期五）；博多店到貨後發售，大阪店於開幕日 3 月 20 日（星期五、公眾假期）起發售。</p><h4>詳情</h4><p>不織布手提袋：尺寸約 510×400×100mm，售價 450 日圓（未稅），各店限定設計及配色，銷售店為 TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多），各店配色不同。發售日 2020 年 3 月 7 日（星期六）；大阪店於開幕日 3 月 20 日（星期五、公眾假期）起發售。圖片為示意，實際商品可能不同；數量有限，售完即止，規格內容可能未預告變更，庫存向各店查詢。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE 推出印有大片假名“エヴァンゲリオン”的 T 恤，以及曾售罄、各店限定设计与配色的不织布手提袋再登场。</p><h4>详情</h4><p>片假名 T 恤：颜色黑、白、紫、深蓝、黄、红、啡；尺寸 L、XL；售价 2,000 日圆（未税）。网店只售黑、白；实体店除黑、白外售各店限定色——紫为 TOKYO-01（池袋）限定、深蓝为新宿限定、黄为大阪限定、红为博多限定、啡为箱根汤本えゔぁ屋限定。销售店为 EVANGELION STORE 网店、TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）及箱根汤本えゔぁ屋。发售日 2020 年 3 月 13 日（星期五）；博多店到货后发售，大阪店于开幕日 3 月 20 日（星期五、公众假期）起发售。</p><h4>详情</h4><p>不织布手提袋：尺寸约 510×400×100mm，售价 450 日圆（未税），各店限定设计及配色，销售店为 TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多），各店配色不同。发售日 2020 年 3 月 7 日（星期六）；大阪店于开幕日 3 月 20 日（星期五、公众假期）起发售。图片为示意，实际商品可能不同；数量有限，售完即止，规格内容可能未预告变更，库存向各店查询。</p>",
+      "<h4>Overview</h4><p>EVANGELION STORE released T-shirts printed with large katakana reading Evangelion, and brought back its sold-out non-woven tote bags in store-limited designs and colours.</p><h4>Details</h4><p>Katakana T-shirt: black, white, purple, navy, yellow, red and brown; sizes L and XL; ¥2,000 before tax. The online store sold only black and white; physical stores also sold their limited colour — purple at TOKYO-01 (Ikebukuro), navy at Shinjuku, yellow at Osaka, red at Hakata and brown at Hakone-Yumoto Evaya. Sold at the EVANGELION STORE online shop, TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA, HAKATA and Hakone-Yumoto Evaya. Released Friday 13 March 2020; Hakata sold it once stock arrived, and Osaka from its opening day, Friday 20 March 2020 (public holiday).</p><h4>Details</h4><p>Non-woven tote: about 510x400x100mm, ¥450 before tax, in store-limited designs and colours at TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA and HAKATA, with colours differing by store. Released Saturday 7 March 2020; Osaka sold it from its opening day, Friday 20 March 2020 (public holiday). Images were illustrative and the actual product could differ; quantities were limited while stocks lasted, specifications could change without notice, and stock was to be checked with each store.</p>",
+      "<h4>概要</h4><p>EVANGELION STOREから、カタカナの「エヴァンゲリオン」を大きく入れたTシャツと、売り切れ続出だった不織布トートバッグの各店舗限定仕様が再登場した。</p><h4>詳細</h4><p>カタカナTシャツ：カラーはブラック、ホワイト、パープル、ネイビー、イエロー、レッド、ブラウン。サイズL、XL、価格2,000円（税抜）。オンラインではブラックとホワイトのみ、実店舗では各店限定カラーも扱った。パープルはTOKYO-01（池袋）限定、ネイビーは新宿限定、イエローは大阪限定、レッドは博多限定、ブラウンは箱根湯本えゔぁ屋限定。販売店舗はEVANGELION STORE通販、TOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）、箱根湯本えゔぁ屋。発売日は2020年3月13日（金）。博多は入荷次第、大阪はオープン日の3月20日（金・祝）から発売した。</p><h4>詳細</h4><p>不織布トートバッグ：サイズ約510×400×100mm、価格450円（税抜）、各店舗限定デザインとカラーバリエーション。販売店舗はTOKYO-01（池袋）、SHINJUKU（新宿）、OSAKA（大阪）、HAKATA（博多）で、取り扱いカラーは店舗ごとに異なった。発売日は2020年3月7日（土）、大阪はオープン日の3月20日（金・祝）から発売した。画像はイメージで実際の商品と異なる場合があり、数量限定で品切れ次第終了、仕様・内容は予告なく変更される場合があり、在庫は各店舗へ問い合わせることとされた。</p>",
+      "<h4>개요</h4><p>EVANGELION STORE에서 큰 가타카나 '에반게리온'을 넣은 티셔츠와, 품절이 이어졌던 부직포 토트백의 각 점포 한정 사양이 다시 등장했다.</p><h4>상세</h4><p>가타카나 티셔츠: 색상은 블랙, 화이트, 퍼플, 네이비, 옐로, 레드, 브라운. 사이즈 L·XL, 가격 2,000엔(세금 별도). 온라인은 블랙과 화이트만, 실점포는 각 점포 한정 컬러도 취급했다. 퍼플은 TOKYO-01(이케부쿠로) 한정, 네이비는 신주쿠 한정, 옐로는 오사카 한정, 레드는 하카타 한정, 브라운은 하코네유모토 에바야 한정이었다. 판매점은 EVANGELION STORE 통신판매, TOKYO-01(이케부쿠로), SHINJUKU(신주쿠), OSAKA(오사카), HAKATA(하카타), 하코네유모토 에바야였다. 발매일은 2020년 3월 13일(금). 하카타는 입고 후, 오사카는 개점일인 3월 20일(금·공휴일)부터 판매했다.</p><h4>상세</h4><p>부직포 토트백: 크기 약 510×400×100mm, 가격 450엔(세금 별도), 각 점포 한정 디자인과 컬러였다. 판매점은 TOKYO-01(이케부쿠로), SHINJUKU(신주쿠), OSAKA(오사카), HAKATA(하카타)로 취급 컬러가 점포마다 달랐다. 발매일은 2020년 3월 7일(토), 오사카는 개점일인 3월 20일(금·공휴일)부터 판매했다. 이미지는 예시로 실제 상품과 다를 수 있고 수량 한정으로 품절 시 종료, 사양·내용은 예고 없이 변경될 수 있으며 재고는 각 점포에 문의하도록 했다.</p>",
+      "<h4>Resumen</h4><p>EVANGELION STORE lanzó camisetas con «Evangelion» en katakana grande y recuperó sus bolsas de tela no tejida agotadas, en diseños y colores exclusivos por tienda.</p><h4>Detalles</h4><p>Camiseta katakana: negro, blanco, morado, azul marino, amarillo, rojo y marrón; tallas L y XL; 2.000 yenes sin impuestos. La tienda en línea vendía solo negro y blanco; las tiendas físicas también su color exclusivo: morado en TOKYO-01 (Ikebukuro), azul marino en Shinjuku, amarillo en Osaka, rojo en Hakata y marrón en Hakone-Yumoto Evaya. Se vendía en la tienda en línea EVANGELION STORE, TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA, HAKATA y Hakone-Yumoto Evaya. Salió el viernes 13 de marzo de 2020; Hakata la vendió al llegar el stock y Osaka desde su apertura, el viernes 20 de marzo de 2020 (festivo).</p><h4>Detalles</h4><p>Bolsa de tela no tejida: unos 510x400x100 mm, 450 yenes sin impuestos, en diseños y colores exclusivos en TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA y HAKATA, con colores distintos por tienda. Salió el sábado 7 de marzo de 2020; Osaka la vendió desde su apertura, el viernes 20 de marzo de 2020 (festivo). Las imágenes eran ilustrativas y el producto real podía diferir; cantidades limitadas hasta agotar existencias, especificaciones sujetas a cambio sin aviso y stock a consultar en cada tienda.</p>",
+      "<h4>Aperçu</h4><p>EVANGELION STORE a lancé des T-shirts portant « Evangelion » en grands katakana et ramené ses tote bags en non-tissé épuisés, en designs et coloris exclusifs par boutique.</p><h4>Détails</h4><p>T-shirt katakana : noir, blanc, violet, bleu marine, jaune, rouge et brun ; tailles L et XL ; 2 000 yens hors taxes. La boutique en ligne ne vendait que noir et blanc ; les boutiques physiques vendaient aussi leur coloris exclusif : violet à TOKYO-01 (Ikebukuro), bleu marine à Shinjuku, jaune à Osaka, rouge à Hakata et brun à Hakone-Yumoto Evaya. Vente à la boutique en ligne EVANGELION STORE, TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA, HAKATA et Hakone-Yumoto Evaya. Sortie le vendredi 13 mars 2020 ; Hakata l'a vendu à l'arrivée du stock et Osaka dès son ouverture, le vendredi 20 mars 2020 (jour férié).</p><h4>Détails</h4><p>Tote bag en non-tissé : environ 510x400x100 mm, 450 yens hors taxes, en designs et coloris exclusifs à TOKYO-01 (Ikebukuro), SHINJUKU, OSAKA et HAKATA, les coloris différant selon la boutique. Sortie le samedi 7 mars 2020 ; Osaka l'a vendu dès son ouverture, le vendredi 20 mars 2020 (jour férié). Images illustratives, produit réel pouvant différer ; quantités limitées jusqu'à épuisement, spécifications modifiables sans préavis et stock à vérifier auprès de chaque boutique.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE 片假名 T 恤 2,000 日圓（未稅）、L／XL，2020 年 3 月 13 日（星期五）發售，另有各店限定色；不織布手提袋約 510×400×100mm、450 日圓（未稅），3 月 7 日（星期六）起實體店發售，大阪店 3 月 20 日開幕起發售。",
+      "EVANGELION STORE 片假名 T 恤 2,000 日圓（未稅）、L／XL，2020 年 3 月 13 日（星期五）發售，另有各店限定色；不織布手提袋約 510×400×100mm、450 日圓（未稅），3 月 7 日（星期六）起實體店發售，大阪店 3 月 20 日開幕起發售。",
+      "EVANGELION STORE 片假名 T 恤 2,000 日圆（未税）、L／XL，2020 年 3 月 13 日（星期五）发售，另有各店限定色；不织布手提袋约 510×400×100mm、450 日圆（未税），3 月 7 日（星期六）起实体店发售，大阪店 3 月 20 日开幕起发售。",
+      "EVANGELION STORE katakana T-shirts cost ¥2,000 before tax in L/XL from Friday 13 March 2020, with store-limited colours; non-woven totes, about 510x400x100mm at ¥450 before tax, sold at physical stores from Saturday 7 March, and at Osaka from its 20 March opening.",
+      "EVANGELION STOREのカタカナTシャツは2,000円（税抜）、L・XL、2020年3月13日（金）発売で店舗限定カラーあり。不織布トートは約510×400×100mm、450円（税抜）、3月7日（土）から実店舗、大阪店は3月20日オープンから発売された。",
+      "EVANGELION STORE 가타카나 티셔츠는 2,000엔(세금 별도), L·XL, 2020년 3월 13일(금) 발매에 점포 한정 컬러가 있었다. 부직포 토트백은 약 510×400×100mm, 450엔(세금 별도)으로 3월 7일(토)부터 실점포, 오사카점은 3월 20일 개점부터 판매했다.",
+      "Las camisetas katakana de EVANGELION STORE costaban 2.000 yenes sin impuestos, L/XL, desde el viernes 13 de marzo de 2020, con colores exclusivos por tienda; las bolsas de tela no tejida, de unos 510x400x100 mm y 450 yenes sin impuestos, se vendieron en tiendas físicas desde el sábado 7 de marzo, y en Osaka desde su apertura el 20 de marzo.",
+      "Les T-shirts katakana EVANGELION STORE coûtaient 2 000 yens hors taxes, L/XL, dès le vendredi 13 mars 2020, avec coloris exclusifs par boutique ; les tote bags en non-tissé, environ 510x400x100 mm à 450 yens hors taxes, étaient vendus en boutiques physiques dès le samedi 7 mars, et à Osaka dès son ouverture le 20 mars."
+    ],
+    "p1": [
+      "T 恤發售：2020-03-13（星期五）",
+      "T 恤發售：2020-03-13（星期五）",
+      "T 恤发售：2020-03-13（星期五）",
+      "T-shirts: Fri 13 Mar 2020",
+      "Tシャツ発売：2020-03-13（金）",
+      "티셔츠 발매: 2020-03-13(금)",
+      "Camisetas: vie. 13 mar 2020",
+      "T-shirts : ven. 13 mars 2020"
+    ],
+    "p2": [
+      "手提袋發售：2020-03-07（星期六）起",
+      "手提袋發售：2020-03-07（星期六）起",
+      "手提袋发售：2020-03-07（星期六）起",
+      "Totes: from Sat 7 Mar 2020",
+      "トート発売：2020-03-07（土）から",
+      "토트백 발매: 2020-03-07(토)부터",
+      "Bolsas: desde sáb. 7 mar 2020",
+      "Tote bags : dès sam. 7 mars 2020"
+    ],
+    "gal1": [
+      "片假名 T 恤黑色",
+      "片假名 T 恤黑色",
+      "片假名 T 恤黑色",
+      "Katakana T-shirt in black",
+      "カタカナTシャツ ブラック",
+      "가타카나 티셔츠 블랙",
+      "Camiseta katakana negra",
+      "T-shirt katakana noir"
+    ],
+    "gal2": [
+      "片假名 T 恤白色",
+      "片假名 T 恤白色",
+      "片假名 T 恤白色",
+      "Katakana T-shirt in white",
+      "カタカナTシャツ ホワイト",
+      "가타카나 티셔츠 화이트",
+      "Camiseta katakana blanca",
+      "T-shirt katakana blanc"
+    ],
+    "gal3": [
+      "片假名 T 恤池袋限定紫色",
+      "片假名 T 恤池袋限定紫色",
+      "片假名 T 恤池袋限定紫色",
+      "Katakana T-shirt in Ikebukuro-limited purple",
+      "カタカナTシャツ 池袋限定パープル",
+      "가타카나 티셔츠 이케부쿠로 한정 퍼플",
+      "Camiseta katakana morada exclusiva de Ikebukuro",
+      "T-shirt katakana violet exclusif à Ikebukuro"
+    ],
+    "gal4": [
+      "片假名 T 恤新宿限定深藍色",
+      "片假名 T 恤新宿限定深藍色",
+      "片假名 T 恤新宿限定深蓝色",
+      "Katakana T-shirt in Shinjuku-limited navy",
+      "カタカナTシャツ 新宿限定ネイビー",
+      "가타카나 티셔츠 신주쿠 한정 네이비",
+      "Camiseta katakana azul marino exclusiva de Shinjuku",
+      "T-shirt katakana bleu marine exclusif à Shinjuku"
+    ],
+    "gal5": [
+      "片假名 T 恤大阪限定黃色",
+      "片假名 T 恤大阪限定黃色",
+      "片假名 T 恤大阪限定黄色",
+      "Katakana T-shirt in Osaka-limited yellow",
+      "カタカナTシャツ 大阪限定イエロー",
+      "가타카나 티셔츠 오사카 한정 옐로",
+      "Camiseta katakana amarilla exclusiva de Osaka",
+      "T-shirt katakana jaune exclusif à Osaka"
+    ],
+    "gal6": [
+      "片假名 T 恤博多限定紅色",
+      "片假名 T 恤博多限定紅色",
+      "片假名 T 恤博多限定红色",
+      "Katakana T-shirt in Hakata-limited red",
+      "カタカナTシャツ 博多限定レッド",
+      "가타카나 티셔츠 하카타 한정 레드",
+      "Camiseta katakana roja exclusiva de Hakata",
+      "T-shirt katakana rouge exclusif à Hakata"
+    ],
+    "gal7": [
+      "片假名 T 恤えゔぁ屋限定啡色",
+      "片假名 T 恤えゔぁ屋限定啡色",
+      "片假名 T 恤えゔぁ屋限定啡色",
+      "Katakana T-shirt in Evaya-limited brown",
+      "カタカナTシャツ えゔぁ屋限定ブラウン",
+      "가타카나 티셔츠 에바야 한정 브라운",
+      "Camiseta katakana marrón exclusiva de Evaya",
+      "T-shirt katakana brun exclusif à Evaya"
+    ],
+    "gal8": [
+      "大阪與博多限定不織布手提袋",
+      "大阪與博多限定不織布手提袋",
+      "大阪与博多限定不织布手提袋",
+      "Osaka and Hakata limited non-woven totes",
+      "大阪・博多限定の不織布トート",
+      "오사카·하카타 한정 부직포 토트백",
+      "Bolsas de tela no tejida exclusivas de Osaka y Hakata",
+      "Tote bags en non-tissé exclusifs à Osaka et Hakata"
+    ],
+    "gal9": [
+      "池袋與新宿限定不織布手提袋",
+      "池袋與新宿限定不織布手提袋",
+      "池袋与新宿限定不织布手提袋",
+      "Ikebukuro and Shinjuku limited non-woven totes",
+      "池袋・新宿限定の不織布トート",
+      "이케부쿠로·신주쿠 한정 부직포 토트백",
+      "Bolsas de tela no tejida exclusivas de Ikebukuro y Shinjuku",
+      "Tote bags en non-tissé exclusifs à Ikebukuro et Shinjuku"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d2926ac391b0a2b00c14041f48a13991.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bd1688cbe2c7070067546fbb492e95f3.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c6cd26e03d2b9f6ae157bd9f74e997f.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-147bbbd614f3095e7fe64ff42365962f.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fef58292fa9e93c1f6f1323c83cff166.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5c707126302a3e029e988eccfc3295a8.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-65e96b637a868f5c4fa70cd4624fa8b9.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d207f247b893c46dacabc3f2663133cb.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a9cb838a115e818a903e55c855ba3f07.webp",
+      "altKey": "gal9"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE 推出印有片假名「エヴァンゲリオン」的 T 恤，以及各店限定設計的不織布手提袋。</p><h4>詳情</h4><p>T 恤售價 2,000 日圓（未稅），黑白以外另有池袋紫、新宿深藍、大阪黃、博多紅、箱根啡等限定色，3 月 13 日發售；手提袋 450 日圓（未稅），3 月 7 日起於各實體店發售，大阪店則於 3 月 20 日開幕起發售。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 推出印有片假名「エヴァンゲリオン」嘅 T 恤，同埋各店限定設計嘅不織布手提袋。</p><h4>詳情</h4><p>T 恤售價 2,000 日圓（未稅），黑白以外另有池袋紫、新宿深藍、大阪黃、博多紅、箱根啡等限定色，3 月 13 日發售；手提袋 450 日圓（未稅），3 月 7 日起於各實體店發售，大阪店則於 3 月 20 日開幕起發售。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 推出印有片假名「エヴァンゲリオン」的 T 恤，以及各店限定设计的不织布手提袋。</p><h4>详情</h4><p>T 恤售价 2,000 日元（未税），黑白以外另有池袋紫、新宿深蓝、大阪黄、博多红、箱根啡等限定色，3 月 13 日发售；手提袋 450 日元（未税），3 月 7 日起于各实体店发售，大阪店则于 3 月 20 日开幕起发售。</p>",
-   "<h4>Overview</h4><p>EVANGELION STORE released T-shirts printed with 'Evangelion' in katakana and non-woven tote bags in store-limited designs.</p><h4>Details</h4><p>The ¥2,000 (ex-tax) tees came in black and white plus Ikebukuro purple, Shinjuku navy, Osaka yellow, Hakata red and Hakone brown from 13 March; the ¥450 totes launched 7 March in physical stores, and 20 March in Osaka.</p>",
-   "<h4>概要</h4><p>EVANGELION STOREからカタカナの「エヴァンゲリオン」Tシャツと、各店舗限定仕様の不織布トートバッグが登場した。</p><h4>詳細</h4><p>Tシャツは2,000円（税抜）で黒白のほか池袋紫・新宿ネイビー・大阪黄・博多赤・箱根茶の限定色が3月13日発売。トートは450円（税抜）で3月7日から実店舗、大阪は3月20日オープンから販売された。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE에서 가타카나 '에반게리온' 티셔츠와 각 점포 한정 사양의 부직포 토트백이 등장했다.</p><h4>상세</h4><p>티셔츠는 2,000엔(세금 별도)으로 흑백 외 이케부쿠로 보라·신주쿠 네이비·오사카 노랑·하카타 빨강·하코네 갈색 한정 컬러가 3월 13일 발매됐다. 토트는 450엔으로 3월 7일부터 실점포, 오사카는 3월 20일 오픈부터 판매됐다.</p>",
-   "<h4>Resumen</h4><p>EVANGELION STORE lanzó camisetas con «Evangelion» en katakana y bolsas de tela no tejida con diseños exclusivos por tienda.</p><h4>Detalles</h4><p>Las camisetas de 2.000 yenes salieron el 13 de marzo en blanco y negro y colores exclusivos de Ikebukuro, Shinjuku, Osaka, Hakata y Hakone; las bolsas de 450 yenes, el 7 de marzo y el 20 en Osaka.</p>",
-   "<h4>Aperçu</h4><p>EVANGELION STORE a lancé des t-shirts « Evangelion » en katakana et des totes en non-tissé aux designs exclusifs par magasin.</p><h4>Détails</h4><p>Les t-shirts à 2 000 yens sont sortis le 13 mars en noir et blanc et couleurs exclusives d'Ikebukuro, Shinjuku, Osaka, Hakata et Hakone; les totes à 450 yens le 7 mars, le 20 à Osaka.</p>"
-  ],
-  "d": [
-   "EVANGELION STORE 推出印有片假名「エヴァンゲリオン」的 T 恤，以及各店限定設計的不織布手提袋。",
-   "EVANGELION STORE 推出印有片假名「エヴァンゲリオン」嘅 T 恤，同埋各店限定設計嘅不織布手提袋。",
-   "EVANGELION STORE 推出印有片假名「エヴァンゲリオン」的 T 恤，以及各店限定设计的不织布手提袋。",
-   "EVANGELION STORE released T-shirts printed with 'Evangelion' in katakana and non-woven tote bags in store-limited designs.",
-   "EVANGELION STOREからカタカナの「エヴァンゲリオン」Tシャツと、各店舗限定仕様の不織布トートバッグが登場した。",
-   "EVANGELION STORE에서 가타카나 '에반게리온' 티셔츠와 각 점포 한정 사양의 부직포 토트백이 등장했다.",
-   "EVANGELION STORE lanzó camisetas con «Evangelion» en katakana y bolsas de tela no tejida con diseños exclusivos por tienda.",
-   "EVANGELION STORE a lancé des t-shirts « Evangelion » en katakana et des totes en non-tissé aux designs exclusifs par magasin."
-  ],
-  "p1": [
-   "日期／期間：2020-03-05",
-   "日期／期間：2020-03-05",
-   "日期／期间：2020-03-05",
-   "Date / Period: 2020-03-05",
-   "日付・期間：2020-03-05",
-   "날짜·기간：2020-03-05",
-   "Fecha / periodo: 2020-03-05",
-   "Date / période: 2020-03-05"
-  ]
- }
+  "coverage": {
+    "sourceImages": 10,
+    "detailsChecked": true,
+    "imagesOmitted": "OG image is a resized crop of the banner, counted once."
+  },
+  "updatedAt": "2026-12-27"
 }

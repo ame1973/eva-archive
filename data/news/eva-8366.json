@@ -1,86 +1,727 @@
 {
- "id": "eva-8366",
- "publishedAt": "2020-03-03",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8366",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-03-03"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA INFO 官方活動報告「福音戰士中京圈計劃」 EVA INFO Official Event Report: Evangelion Chukyo Project エヴァインフォ公式イベントレポート「エヴァンゲリオン中京圏プロジェクト」|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/8366",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 3 月 3 日",
-   "2020 年 3 月 3 日",
-   "2020 年 3 月 3 日",
-   "3 Mar 2020",
-   "2020年3月3日",
-   "2020년 3월 3일",
-   "3 mar 2020",
-   "3 mars 2020"
+  "id": "eva-8366",
+  "publishedAt": "2020-03-03",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-01-10",
+    "end": "2020-03-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8366",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-03-03"
+    }
   ],
-  "t": [
-   "EVA INFO 官方活動報告「福音戰士中京圈計劃」",
-   "EVA INFO 官方活動報告「福音戰士中京圈計劃」",
-   "EVA INFO 官方活动报告「福音战士中京圈计划」",
-   "EVA INFO Official Event Report: Evangelion Chukyo Project",
-   "エヴァインフォ公式イベントレポート「エヴァンゲリオン中京圏プロジェクト」",
-   "EVA INFO 공식 이벤트 리포트 '에반게리온 주쿄권 프로젝트'",
-   "Informe oficial de EVA INFO: Proyecto Chukyo de Evangelion",
-   "Reportage officiel EVA INFO: le projet Chukyo d'Evangelion"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "官方記者野呂陽菜報告 2020 年 2 月採訪的名古屋「福音戰士中京圈計劃」，走訪改稱「綾波線」的青波線、笹島 Live 站及周邊聯動設施。",
-   "官方記者野呂陽菜報告 2020 年 2 月採訪嘅名古屋「福音戰士中京圈計劃」，走訪改稱「綾波線」嘅青波線、笹島 Live 站同周邊聯動設施。",
-   "官方记者野吕阳菜报告 2020 年 2 月采访的名古屋「福音战士中京圈计划」，走访改称「绫波线」的青波线、笹岛 Live 站及周边联动设施。",
-   "Official reporter Haruna Noro reported on Nagoya's Evangelion Chukyo Project, covered in February 2020, visiting the Aonami Line rebranded as the 'Ayanami Line', Sasashima-Live Station and nearby tie-ups.",
-   "公式レポーター野呂陽菜が2020年2月に取材した名古屋の「エヴァンゲリオン中京圏プロジェクト」を報告し、「あやなみ線」と化したあおなみ線やささしまライブ駅周辺の連携施設を巡った。",
-   "공식 리포터 노로 하루나가 2020년 2월 취재한 나고야의 '에반게리온 주쿄권 프로젝트'를 전하며 '아야나미선'이 된 아오나미선과 사사시마라이브역 주변 연계 시설을 돌았다.",
-   "La reportera oficial Haruna Noro informó sobre el Proyecto Chukyo de Evangelion en Nagoya, cubierto en febrero de 2020, visitando la línea Aonami rebautizada «Ayanami» y la estación Sasashima-Live.",
-   "La reporter officielle Haruna Noro a rendu compte du projet Chukyo d'Evangelion à Nagoya, couvert en février 2020, de la ligne Aonami rebaptisée « Ayanami » à la gare de Sasashima-Live."
+  "search": "エヴァンゲリオン中京圏プロジェクト Evangelion Chukyo Project 野呂陽菜 あやなみ線 綾波線 ささしまライブ グローバルゲート Global Gate 中京テレビ EVA CAFE ストリングスホテル Strings Hotel ささしまウェルカムバス 名鉄 ミュースカイ Mu-Sky 中部国際空港 セントレア Centrair 金の初号機 厳選原画展 ゆるしと Yurushito |cat.news",
+  "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-23477f604df2747c4716d10466cbd565.webp",
+  "link": "https://www.eva-info.jp/8366",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 3 月 3 日",
+      "2020 年 3 月 3 日",
+      "2020 年 3 月 3 日",
+      "3 Mar 2020",
+      "2020年3月3日",
+      "2020년 3월 3일",
+      "3 mar 2020",
+      "3 mars 2020"
+    ],
+    "t": [
+      "EVA INFO 官方活動報告「福音戰士中京圈計劃」",
+      "EVA INFO 官方活動報告「福音戰士中京圈計劃」",
+      "EVA INFO 官方活动报告“福音战士中京圈计划”",
+      "EVA INFO Official Event Report: Evangelion Chukyo Project",
+      "エヴァインフォ公式イベントレポート「エヴァンゲリオン中京圏プロジェクト」",
+      "EVA INFO 공식 이벤트 리포트 '에반게리온 주쿄권 프로젝트'",
+      "Informe oficial de EVA INFO: Proyecto Chukyo de Evangelion",
+      "Reportage officiel EVA INFO : Projet Chukyo Evangelion"
+    ],
+    "short": [
+      "官方記者野呂陽菜於 2020 年 2 月採訪名古屋「福音戰士中京圈計劃」（2020 年 1 月 10 日至 3 月 31 日），走訪綾波線、笹島 Live、Global Gate、中京電視台 EVA CAFE、Strings Hotel、聯動巴士、名鐵集章、Mu-Sky 及中部國際機場金色初號機與原畫展。",
+      "官方記者野呂陽菜於 2020 年 2 月採訪名古屋「福音戰士中京圈計劃」（2020 年 1 月 10 日至 3 月 31 日），走訪綾波線、笹島 Live、Global Gate、中京電視台 EVA CAFE、Strings Hotel、聯動巴士、名鐵集章、Mu-Sky 及中部國際機場金色初號機與原畫展。",
+      "官方记者野吕阳菜于 2020 年 2 月采访名古屋“福音战士中京圈计划”（2020 年 1 月 10 日至 3 月 31 日），走访绫波线、笹岛 Live、Global Gate、中京电视台 EVA CAFE、Strings Hotel、联动巴士、名铁集章、Mu-Sky 及中部国际机场金色初号机与原画展。",
+      "Official reporter Haruna Noro visited Nagoya's Evangelion Chukyo Project (10 January–31 March 2020) in February 2020, covering the Ayanami Line, Sasashima Live, Global Gate, Chukyo TV EVA CAFE, Strings Hotel, collaboration bus, Meitetsu stamp rally, Mu-Sky, and Centrair's golden Unit-01 and original art exhibition.",
+      "公式レポーター野呂陽菜が2020年2月に名古屋の「エヴァンゲリオン中京圏プロジェクト」（2020年1月10日〜3月31日）を取材し、あやなみ線、ささしまライブ、グローバルゲート、中京テレビEVA CAFE、ストリングスホテル、コラボバス、名鉄スタンプラリー、ミュースカイ、中部国際空港の金の初号機と原画展をレポートした。",
+      "공식 리포터 노로 하루나가 2020년 2월 나고야 '에반게리온 주쿄권 프로젝트'(2020년 1월 10일~3월 31일)를 취재해 아야나미선, 사사시마 라이브, 글로벌 게이트, 주쿄 TV EVA CAFE, 스트링스 호텔, 협업 버스, 메이테쓰 스탬프 랠리, 뮤스카이, 주부국제공항의 금색 초호기와 원화전을 보도했다.",
+      "La reportera oficial Haruna Noro visitó en febrero de 2020 el Proyecto Chukyo de Evangelion en Nagoya (10 de enero–31 de marzo de 2020): línea Ayanami, Sasashima Live, Global Gate, EVA CAFE de Chukyo TV, Strings Hotel, autobús de colaboración, rally de sellos de Meitetsu, Mu-Sky y la Unidad-01 dorada y exposición de arte original en Centrair.",
+      "La reporter officielle Haruna Noro a visité en février 2020 le Projet Chukyo Evangelion à Nagoya (10 janvier–31 mars 2020) : ligne Ayanami, Sasashima Live, Global Gate, EVA CAFE de Chukyo TV, Strings Hotel, bus de collaboration, rallye de tampons Meitetsu, Mu-Sky, et l'Unité-01 dorée et l'exposition d'art original à Centrair."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 官方記者、名古屋出身的野呂陽菜於 2020 年 2 月採訪「福音戰士中京圈計劃」，報告於 2020 年 3 月 3 日（星期二）公開；企劃期為 2020 年 1 月 10 日至 3 月 31 日（星期二），各聯動結束日期不同，當時須查企劃官方頁。報告由名古屋站乘改稱「綾波線」的青波線（あおなみ線）往笹島 Live 站，站內有等身大綾波麗模型迎接，站牌亦有「あやなみ線」與麗的插圖。</p><h4>詳情</h4><p>笹島 Live 站步行 3 分鐘的複合設施 Global Gate 特別展出高約 6 米初號機立像，左側電梯有碇源堂圖案；設施中庭挑高，可從 2 樓俯瞰初號機。館內 7 間餐廳供應聯動餐單，包括肉量十足的「Second Impact 丼」。對面的中京電視台設 EVA CAFE，以 NERV 中京圈計劃本部為概念，葛城美里、赤木律子、加持良治等成人組迎客；報告點了抹茶雪糕配紅豆栗子的「芭菲初號機」及無酒精 Sangria「明日香」，點餐贈企劃原創主視覺杯墊，飲品每月更換（2 月明日香、3 月真理），店內有等身大明日香模型及企劃原創商品一覽，商品可在中京電視台內購買。步行可達的 Strings Hotel 名古屋供應「福音戰士自助餐～『時候到了呢』」，至 2020 年 3 月 22 日（星期日），渚薰模型迎客。</p><h4>詳情</h4><p>回程乘笹島 Welcome Bus 往名古屋站：巴士聯動包裝設計共 3 種，包括駕駛員制服版，車內廣播由伊吹摩耶擔當。名鐵沿線舉行「福音戰士立體模型集章活動」，按集齊印章數先到先得贈原創商品，或申請只在此取得的原創商品。名鐵機場特急 Mu-Sky 為福音戰士特別規格，內裝亦為福音戰士規格，班次時間因日而異，當時須查名鐵網站。中部國際機場 Centrair 內有聯動主視覺及仿名古屋城天守金鯱的金色初號機，館內亦設集章台。第 1 航廈 3 樓 Centrair Hall 舉行「福音戰士嚴選原畫展」至 2020 年 3 月 12 日（星期四），展出《新劇場版：序》至《：Q》原畫、《新・福音戰士劇場版》原畫及「綾波麗（暫稱）」等身大模型；《新》以外原畫可攝影，攝影區以會場指示為準。展場外有出張 EVANGELION STORE，售原畫展限定商品、Blu-ray、高橋洋子演唱會法被、名古屋限定 Yurushito（ゆるしと）商品及名古屋限定 Yurushito 徽章扭蛋；Centrair 內亦有聯動餐飲。名鐵百貨店 Men's 館期間限定 EVA STORE LIMITED@名古屋當時亦已舉行並大受歡迎。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方記者、名古屋出身的野呂陽菜於 2020 年 2 月採訪「福音戰士中京圈計劃」，報告於 2020 年 3 月 3 日（星期二）公開；企劃期為 2020 年 1 月 10 日至 3 月 31 日（星期二），各聯動結束日期不同，當時須查企劃官方頁。報告由名古屋站乘改稱「綾波線」的青波線（あおなみ線）往笹島 Live 站，站內有等身大綾波麗模型迎接，站牌亦有「あやなみ線」與麗的插圖。</p><h4>詳情</h4><p>笹島 Live 站步行 3 分鐘的複合設施 Global Gate 特別展出高約 6 米初號機立像，左側電梯有碇源堂圖案；設施中庭挑高，可從 2 樓俯瞰初號機。館內 7 間餐廳供應聯動餐單，包括肉量十足的「Second Impact 丼」。對面的中京電視台設 EVA CAFE，以 NERV 中京圈計劃本部為概念，葛城美里、赤木律子、加持良治等成人組迎客；報告點了抹茶雪糕配紅豆栗子的「芭菲初號機」及無酒精 Sangria「明日香」，點餐贈企劃原創主視覺杯墊，飲品每月更換（2 月明日香、3 月真理），店內有等身大明日香模型及企劃原創商品一覽，商品可在中京電視台內購買。步行可達的 Strings Hotel 名古屋供應「福音戰士自助餐～『時候到了呢』」，至 2020 年 3 月 22 日（星期日），渚薰模型迎客。</p><h4>詳情</h4><p>回程乘笹島 Welcome Bus 往名古屋站：巴士聯動包裝設計共 3 種，包括駕駛員制服版，車內廣播由伊吹摩耶擔當。名鐵沿線舉行「福音戰士立體模型集章活動」，按集齊印章數先到先得贈原創商品，或申請只在此取得的原創商品。名鐵機場特急 Mu-Sky 為福音戰士特別規格，內裝亦為福音戰士規格，班次時間因日而異，當時須查名鐵網站。中部國際機場 Centrair 內有聯動主視覺及仿名古屋城天守金鯱的金色初號機，館內亦設集章台。第 1 航廈 3 樓 Centrair Hall 舉行「福音戰士嚴選原畫展」至 2020 年 3 月 12 日（星期四），展出《新劇場版：序》至《：Q》原畫、《新・福音戰士劇場版》原畫及「綾波麗（暫稱）」等身大模型；《新》以外原畫可攝影，攝影區以會場指示為準。展場外有出張 EVANGELION STORE，售原畫展限定商品、Blu-ray、高橋洋子演唱會法被、名古屋限定 Yurushito（ゆるしと）商品及名古屋限定 Yurushito 徽章扭蛋；Centrair 內亦有聯動餐飲。名鐵百貨店 Men's 館期間限定 EVA STORE LIMITED@名古屋當時亦已舉行並大受歡迎。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方记者、名古屋出身的野吕阳菜于 2020 年 2 月采访“福音战士中京圈计划”，报告于 2020 年 3 月 3 日（星期二）公开；企划期为 2020 年 1 月 10 日至 3 月 31 日（星期二），各联动结束日期不同，当时须查企划官方页。报告由名古屋站乘改称“绫波线”的青波线（あおなみ线）往笹岛 Live 站，站内有等身大绫波丽模型迎接，站牌亦有“あやなみ线”与丽的插图。</p><h4>详情</h4><p>笹岛 Live 站步行 3 分钟的复合设施 Global Gate 特别展出高约 6 米初号机立像，左侧电梯有碇源堂图案；设施中庭挑高，可从 2 楼俯瞰初号机。馆内 7 间餐厅供应联动餐单，包括肉量十足的“Second Impact 丼”。对面的中京电视台设 EVA CAFE，以 NERV 中京圈计划本部为概念，葛城美里、赤木律子、加持良治等成人组迎客；报告点了抹茶雪糕配红豆栗子的“芭菲初号机”及无酒精 Sangria“明日香”，点餐赠企划原创主视觉杯垫，饮品每月更换（2 月明日香、3 月真理），店内有等身大明日香模型及企划原创商品一览，商品可在中京电视台内购买。步行可达的 Strings Hotel 名古屋供应“福音战士自助餐～『时候到了呢』”，至 2020 年 3 月 22 日（星期日），渚薰模型迎客。</p><h4>详情</h4><p>回程乘笹岛 Welcome Bus 往名古屋站：巴士联动包装设计共 3 种，包括驾驶员制服版，车内广播由伊吹摩耶担当。名铁沿线举行“福音战士立体模型集章活动”，按集齐印章数先到先得赠原创商品，或申请只在此取得的原创商品。名铁机场特急 Mu-Sky 为福音战士特别规格，内装亦为福音战士规格，班次时间因日而异，当时须查名铁网站。中部国际机场 Centrair 内有联动主视觉及仿名古屋城天守金𩾇的金色初号机，馆内亦设集章台。第 1 航厦 3 楼 Centrair Hall 举行“福音战士严选原画展”至 2020 年 3 月 12 日（星期四），展出《新剧场版：序》至《：Q》原画、《新・福音战士剧场版》原画及“绫波丽（暂称）”等身大模型；《新》以外原画可摄影，摄影区以会场指示为准。展场外有出张 EVANGELION STORE，售原画展限定商品、Blu-ray、高桥洋子演唱会法被、名古屋限定 Yurushito（ゆるしと）商品及名古屋限定 Yurushito 徽章扭蛋；Centrair 内亦有联动餐饮。名铁百货店 Men's 馆期间限定 EVA STORE LIMITED@名古屋当时亦已举行并大受欢迎。</p>",
+      "<h4>Overview</h4><p>EVA INFO official reporter Haruna Noro, from Nagoya, visited the Evangelion Chukyo Project in February 2020; the report was published on Tuesday 3 March 2020. The project ran 10 January to Tuesday 31 March 2020, with individual collaborations ending on different dates, to be checked on the project site at the time. From Nagoya Station she rode the Aonami Line, renamed the Ayanami Line, to Sasashima Live Station, where a life-size Rei Ayanami figure greeted visitors and station signs carried the Ayanami Line name and Rei illustration.</p><h4>Details</h4><p>Global Gate, three minutes from Sasashima Live Station, specially displayed an about 6m Unit-01 statue, with Gendo Ikari on the lift to its left; the atrium allowed looking down on Unit-01 from the second floor. Seven restaurants in the complex served collaboration menus, including the meat-packed Second Impact bowl. Across the road, Chukyo TV housed EVA CAFE, styled as the NERV Chukyo Project headquarters with Misato Katsuragi, Ritsuko Akagi, Ryoji Kaji and the adult team; the report ordered the Parfait Unit-01 of matcha soft serve with azuki and chestnut and the non-alcoholic sangria Asuka, with an original project visual coaster per order, monthly drinks (Asuka in February, Mari in March), a life-size Asuka figure and a display of original project goods purchasable inside Chukyo TV. Strings Hotel Nagoya, a short walk away, served the Evangelion Buffet 'The Time Has Come' to Sunday 22 March 2020, greeted by a Kaworu Nagisa figure.</p><h4>Details</h4><p>The Sasashima Welcome Bus back to Nagoya Station had three collaboration wrapping designs, including a Children uniform version, with in-bus announcements by Maya Ibuki. Along Meitetsu lines, the Evangelion Diorama Stamp Rally gave original goods first-come by number of stamps collected, or entry for original goods available only there. The Meitetsu airport limited express Mu-Sky ran in special Evangelion specification inside and out, with services varying by day, to be checked on the Meitetsu site at the time. Chubu Centrair International Airport had collaboration visuals and a golden Unit-01 modelled on Nagoya Castle's golden shachihoko, plus a stamp stand. Centrair Hall on Terminal 1's third floor hosted the Evangelion Selected Original Art Exhibition to Thursday 12 March 2020, showing art from Evangelion: 1.0 to 3.0, art from Shin Evangelion, and a life-size Rei Ayanami (tentative name) figure; art other than Shin Evangelion could be photographed, in areas as directed at the venue. Outside was a travelling EVANGELION STORE selling exhibition-limited goods, Blu-rays, the happi coat familiar from Yoko Takahashi lives, Nagoya-limited Yurushito goods and Nagoya-limited Yurushito badge gacha; Centrair also had collaboration food. EVA STORE LIMITED@Nagoya, held for a limited time at Meitetsu Department Store Men's Building, was also reported very popular.</p>",
+      "<h4>概要</h4><p>名古屋市出身のエヴァインフォ公式レポーター野呂陽菜が2020年2月に「エヴァンゲリオン中京圏プロジェクト」を取材し、レポートは2020年3月3日（火）に公開された。プロジェクト期間は2020年1月10日から3月31日（火）までで、各コラボの終了期間は異なり、当時は公式ページで確認することとされた。名古屋駅から「あやなみ線」と改称されたあおなみ線でささしまライブ駅へ向かうと、等身大の綾波レイフィギュアが出迎え、駅看板にも「あやなみ線」とレイのイラストがあった。</p><h4>詳細</h4><p>ささしまライブ駅から3分の複合施設グローバルゲートには高さ約6mの初号機立像が特別展示され、左側のエレベーターには碇ゲンドウが描かれていた。吹き抜けのため2階から初号機を見下ろすこともできた。館内レストラン7店舗がコラボメニューを出し、肉いっぱいの「セカンドインパクト丼」もあった。向かいの中京テレビにはNERV中京圏プロジェクト本部という設定のEVA CAFEがあり、葛城ミサト、赤木リツコ、加持リョウジらNERV大人チームがいた。抹茶ソフトとあずき、栗の「パフェ初号機」とノンアルサングリア「アスカ」を注文すると中京圏プロジェクトのオリジナルビジュアルコースターがもらえ、ドリンクは月替りで2月はアスカ、3月はマリだった。等身大アスカフィギュアやオリジナルグッズ一覧の展示もあり、グッズは中京テレビ内で購入できた。少し歩いたストリングスホテル名古屋では『エヴァンゲリオンブッフェ〜「時が来たね」』が2020年3月22日（日）まで楽しめ、渚カヲルが出迎えた。</p><h4>詳細</h4><p>ささしまウェルカムバスで名古屋駅へ戻るバスもコラボし、ラッピングデザインはチルドレン制服バージョンなど3種類、車内アナウンスは伊吹マヤだった。名鉄沿線では「エヴァンゲリオンジオラマスタンプラリー」が開催され、集めたスタンプ数に応じてオリジナルグッズが先着でもらえたり、ここだけのオリジナルグッズへ応募できたりした。名鉄空港特急ミュースカイはエヴァンゲリオン特別仕様で内装もエヴァ仕様、運行本数や時間は日によって変わるため当時は名鉄HPの確認が必要だった。中部国際空港セントレアにはコラボビジュアルと名古屋城天守の金の鯱鉾にならった金の初号機があり、スタンプラリー台もあった。第1ターミナル3階セントレアホールでは「エヴァンゲリオン厳選原画展」が2020年3月12日（木）まで開催され、新劇場版:序〜Qの原画、シン・エヴァの原画、「アヤナミレイ(仮称)」等身大フィギュアが展示された。シン・エヴァ以外の原画は撮影OKで、撮影OKエリアは会場確認とされた。原画展を出ると出張エヴァストアがあり、原画展限定グッズ、Blu-ray、高橋洋子のLIVEでおなじみの法被、名古屋限定ゆるしとグッズ、名古屋限定ゆるしと缶バッジガチャを扱い、セントレア内にはエヴァコラボフードもあった。名鉄百貨店メンズ館で期間限定開催されたEVA STORE LIMITED@ナゴヤも大盛況だったとされた。</p>",
+      "<h4>개요</h4><p>나고야 출신 EVA INFO 공식 리포터 노로 하루나가 2020년 2월 '에반게리온 주쿄권 프로젝트'를 취재했고 리포트는 2020년 3월 3일(화)에 공개됐다. 프로젝트 기간은 2020년 1월 10일부터 3월 31일(화)까지로 각 협업 종료 기간이 달라 당시 공식 페이지 확인이 필요했다. 나고야역에서 '아야나미선'으로 바뀐 아오나미선으로 사사시마 라이브역에 가면 등신대 아야나미 레이 피규어가 맞이했고 역 간판에도 '아야나미선'과 레이 일러스트가 있었다.</p><h4>상세</h4><p>사사시마 라이브역에서 3분 거리 복합시설 글로벌 게이트에는 높이 약 6m 초호기 입상이 특별 전시됐고 왼쪽 엘리베이터에는 이카리 겐도가 그려져 있었다. 개방형 구조라 2층에서 초호기를 내려다볼 수도 있었다. 관내 레스토랑 7곳이 협업 메뉴를 냈고 고기가 가득한 '세컨드 임팩트 덮밥'도 있었다. 맞은편 주쿄 TV에는 NERV 주쿄권 프로젝트 본부 설정의 EVA CAFE가 있어 가쓰라기 미사토, 아카기 리쓰코, 가지 료지 등 NERV 어른 팀이 있었다. 말차 소프트와 팥, 밤의 '파르페 초호기'와 무알코올 샹그리아 '아스카'를 주문하면 프로젝트 오리지널 비주얼 코스터를 받았고 음료는 월별로 바뀌어 2월은 아스카, 3월은 마리였다. 등신대 아스카 피규어와 오리지널 굿즈 목록 전시도 있었고 굿즈는 주쿄 TV 안에서 살 수 있었다. 조금 걸은 스트링스 호텔 나고야에서는 '에반게리온 뷔페~「때가 왔네」'를 2020년 3월 22일(일)까지 즐길 수 있었고 나기사 카오루가 맞이했다.</p><h4>상세</h4><p>사사시마 웰컴 버스로 나고야역에 돌아가는 버스도 협업해 래핑 디자인은 칠드런 제복 버전 등 3종, 차내 방송은 이부키 마야였다. 메이테쓰 연선에서는 '에반게리온 디오라마 스탬프 랠리'가 열려 모은 스탬프 수에 따라 오리지널 굿즈를 선착순으로 받거나 이곳만의 오리지널 굿즈에 응모할 수 있었다. 메이테쓰 공항특급 뮤스카이는 에반게리온 특별 사양으로 내장도 에바 사양이었고 운행 횟수와 시간은 날마다 달라 당시 메이테쓰 홈페이지 확인이 필요했다. 주부국제공항 센트레아에는 협업 비주얼과 나고야성 천수의 금 샤치호코를 본뜬 금색 초호기가 있었고 스탬프 랠리 대도 있었다. 제1터미널 3층 센트레아 홀에서는 '에반게리온 엄선 원화전'이 2020년 3월 12일(목)까지 열려 신극장판: 서~Q 원화, 신 에반게리온 원화, '아야나미 레이(가칭)' 등신대 피규어가 전시됐다. 신 에반게리온 외 원화는 촬영 가능했고 촬영 가능 구역은 회장 확인이 필요했다. 원화전을 나오면 출장 에바 스토어가 있어 원화전 한정 굿즈, Blu-ray, 다카하시 요코 라이브로 익숙한 핫피, 나고야 한정 유루시토 굿즈, 나고야 한정 유루시토 캔배지 가차를 취급했고 센트레아 안에는 에바 협업 음식도 있었다. 메이테쓰 백화점 멘즈관에서 기간 한정으로 열린 EVA STORE LIMITED@나고야도 대성황이었다고 했다.</p>",
+      "<h4>Resumen</h4><p>La reportera oficial de EVA INFO Haruna Noro, de Nagoya, visitó el Proyecto Chukyo de Evangelion en febrero de 2020; el informe se publicó el martes 3 de marzo de 2020. El proyecto duró del 10 de enero al martes 31 de marzo de 2020, con colaboraciones que terminaban en fechas distintas, a consultar entonces en la página oficial. Desde la estación de Nagoya tomó la línea Aonami, renombrada línea Ayanami, hasta Sasashima Live, donde recibía una figura a tamaño real de Rei Ayanami y los carteles llevaban el nombre Ayanami y su ilustración.</p><h4>Detalles</h4><p>Global Gate, a tres minutos de Sasashima Live, exhibía especialmente una estatua de la Unidad-01 de unos 6 m, con Gendo Ikari en el ascensor de su izquierda; el atrio permitía mirarla desde el segundo piso. Siete restaurantes del complejo servían menús de colaboración, incluido el bol Second Impact cargado de carne. Enfrente, Chukyo TV albergaba EVA CAFE, como cuartel del Proyecto Chukyo de NERV con Misato Katsuragi, Ritsuko Akagi, Ryoji Kaji y el equipo adulto; el informe pidió el Parfait Unidad-01 de helado suave de matcha con azuki y castaña y la sangría sin alcohol Asuka, con posavasos visual original por pedido, bebidas mensuales (Asuka en febrero, Mari en marzo), figura a tamaño real de Asuka y exposición de productos originales comprables dentro de Chukyo TV. El Strings Hotel Nagoya, a poca distancia, servía el bufé Evangelion «Ha llegado el momento» hasta el domingo 22 de marzo de 2020, recibido por una figura de Kaworu Nagisa.</p><h4>Detalles</h4><p>El autobús Sasashima Welcome de vuelta a Nagoya tenía tres diseños de colaboración, incluido el de uniforme de los Children, con anuncios de Maya Ibuki. En las líneas Meitetsu, el rally de sellos diorama de Evangelion daba productos originales por orden de llegada según sellos reunidos, o participación por productos solo disponibles allí. El expreso aeroportuario Mu-Sky de Meitetsu circulaba en especificación especial Evangelion por dentro y fuera, con servicios variables por día, a consultar entonces en la web de Meitetsu. El Aeropuerto Internacional Chubu Centrair tenía visuales de colaboración y una Unidad-01 dorada inspirada en el shachihoko dorado del castillo de Nagoya, además de puesto de sellos. Centrair Hall, en la tercera planta de la Terminal 1, acogió la Exposición de arte original seleccionado de Evangelion hasta el jueves 12 de marzo de 2020, con arte de Evangelion: 1.0 a 3.0, arte de Shin Evangelion y figura a tamaño real de Rei Ayanami (nombre provisional); el arte que no era de Shin Evangelion podía fotografiarse en las zonas indicadas. Fuera había una EVANGELION STORE itinerante con productos limitados de la exposición, Blu-rays, el happi familiar de los conciertos de Yoko Takahashi, productos Yurushito exclusivos de Nagoya y gacha de chapas Yurushito de Nagoya; Centrair también tenía comida de colaboración. EVA STORE LIMITED@Nagoya, por tiempo limitado en el edificio de caballeros de los grandes almacenes Meitetsu, también fue muy popular.</p>",
+      "<h4>Aperçu</h4><p>La reporter officielle d'EVA INFO Haruna Noro, originaire de Nagoya, a visité le Projet Chukyo Evangelion en février 2020 ; le reportage a été publié le mardi 3 mars 2020. Le projet a duré du 10 janvier au mardi 31 mars 2020, les collaborations se terminant à des dates différentes, à vérifier alors sur la page officielle. Depuis la gare de Nagoya, elle a pris la ligne Aonami, renommée ligne Ayanami, jusqu'à Sasashima Live, où une figurine grandeur nature de Rei Ayanami accueillait les visiteurs et les panneaux portaient le nom Ayanami et son illustration.</p><h4>Détails</h4><p>Global Gate, à trois minutes de Sasashima Live, exposait spécialement une statue de l'Unité-01 d'environ 6 m, avec Gendo Ikari sur l'ascenseur à sa gauche ; l'atrium permettait de la regarder depuis le deuxième étage. Sept restaurants du complexe servaient des menus de collaboration, dont le bol Second Impact chargé de viande. En face, Chukyo TV abritait EVA CAFE, en quartier général du Projet Chukyo de la NERV avec Misato Katsuragi, Ritsuko Akagi, Ryoji Kaji et l'équipe adulte ; le reportage a commandé le Parfait Unité-01 glace matcha, azuki et châtaigne et la sangria sans alcool Asuka, avec dessous de verre visuel original par commande, boissons mensuelles (Asuka en février, Mari en mars), figurine grandeur nature d'Asuka et exposition de produits originaux achetables dans Chukyo TV. Le Strings Hotel Nagoya, à courte distance, servait le buffet Evangelion « Le moment est venu » jusqu'au dimanche 22 mars 2020, accueilli par une figurine de Kaworu Nagisa.</p><h4>Détails</h4><p>Le bus Sasashima Welcome vers Nagoya avait trois designs de collaboration, dont la version uniforme des Children, avec annonces de Maya Ibuki. Sur les lignes Meitetsu, le rallye de tampons diorama Evangelion donnait des produits originaux au premier arrivé selon les tampons réunis, ou une participation pour des produits uniquement disponibles là. L'express aéroport Mu-Sky de Meitetsu circulait en spécification spéciale Evangelion dedans et dehors, services variables selon le jour, à vérifier alors sur le site Meitetsu. L'aéroport international Chubu Centrair avait des visuels de collaboration et une Unité-01 dorée inspirée du shachihoko doré du château de Nagoya, plus un stand de tampons. Centrair Hall, au troisième étage du Terminal 1, a accueilli l'Exposition d'art original sélectionné Evangelion jusqu'au jeudi 12 mars 2020, avec de l'art d'Evangelion: 1.0 à 3.0, de l'art de Shin Evangelion et une figurine grandeur nature de Rei Ayanami (nom provisoire) ; l'art autre que Shin Evangelion pouvait être photographié dans les zones indiquées. Dehors, une EVANGELION STORE itinérante vendait produits limités de l'exposition, Blu-rays, le happi familier des concerts de Yoko Takahashi, produits Yurushito exclusifs à Nagoya et gacha de badges Yurushito de Nagoya ; Centrair avait aussi de la nourriture de collaboration. EVA STORE LIMITED@Nagoya, pour une durée limitée au bâtiment hommes des grands magasins Meitetsu, a aussi été très populaire.</p>"
+    ],
+    "d": [
+      "官方記者野呂陽菜於 2020 年 2 月採訪名古屋「福音戰士中京圈計劃」（2020 年 1 月 10 日至 3 月 31 日），走訪綾波線、笹島 Live、Global Gate、中京電視台 EVA CAFE、Strings Hotel、聯動巴士、名鐵集章、Mu-Sky 及中部國際機場金色初號機與原畫展。",
+      "官方記者野呂陽菜於 2020 年 2 月採訪名古屋「福音戰士中京圈計劃」（2020 年 1 月 10 日至 3 月 31 日），走訪綾波線、笹島 Live、Global Gate、中京電視台 EVA CAFE、Strings Hotel、聯動巴士、名鐵集章、Mu-Sky 及中部國際機場金色初號機與原畫展。",
+      "官方记者野吕阳菜于 2020 年 2 月采访名古屋“福音战士中京圈计划”（2020 年 1 月 10 日至 3 月 31 日），走访绫波线、笹岛 Live、Global Gate、中京电视台 EVA CAFE、Strings Hotel、联动巴士、名铁集章、Mu-Sky 及中部国际机场金色初号机与原画展。",
+      "Official reporter Haruna Noro visited Nagoya's Evangelion Chukyo Project (10 January–31 March 2020) in February 2020, covering the Ayanami Line, Sasashima Live, Global Gate, Chukyo TV EVA CAFE, Strings Hotel, collaboration bus, Meitetsu stamp rally, Mu-Sky, and Centrair's golden Unit-01 and original art exhibition.",
+      "公式レポーター野呂陽菜が2020年2月に名古屋の「エヴァンゲリオン中京圏プロジェクト」（2020年1月10日〜3月31日）を取材し、あやなみ線、ささしまライブ、グローバルゲート、中京テレビEVA CAFE、ストリングスホテル、コラボバス、名鉄スタンプラリー、ミュースカイ、中部国際空港の金の初号機と原画展をレポートした。",
+      "공식 리포터 노로 하루나가 2020년 2월 나고야 '에반게리온 주쿄권 프로젝트'(2020년 1월 10일~3월 31일)를 취재해 아야나미선, 사사시마 라이브, 글로벌 게이트, 주쿄 TV EVA CAFE, 스트링스 호텔, 협업 버스, 메이테쓰 스탬프 랠리, 뮤스카이, 주부국제공항의 금색 초호기와 원화전을 보도했다.",
+      "La reportera oficial Haruna Noro visitó en febrero de 2020 el Proyecto Chukyo de Evangelion en Nagoya (10 de enero–31 de marzo de 2020): línea Ayanami, Sasashima Live, Global Gate, EVA CAFE de Chukyo TV, Strings Hotel, autobús de colaboración, rally de sellos de Meitetsu, Mu-Sky y la Unidad-01 dorada y exposición de arte original en Centrair.",
+      "La reporter officielle Haruna Noro a visité en février 2020 le Projet Chukyo Evangelion à Nagoya (10 janvier–31 mars 2020) : ligne Ayanami, Sasashima Live, Global Gate, EVA CAFE de Chukyo TV, Strings Hotel, bus de collaboration, rallye de tampons Meitetsu, Mu-Sky, et l'Unité-01 dorée et l'exposition d'art original à Centrair."
+    ],
+    "p1": [
+      "企劃期：2020-01-10 至 2020-03-31",
+      "企劃期：2020-01-10 至 2020-03-31",
+      "企划期：2020-01-10 至 2020-03-31",
+      "Project: 10 Jan–31 Mar 2020",
+      "期間：2020-01-10〜2020-03-31",
+      "기획 기간: 2020-01-10~2020-03-31",
+      "Proyecto: 10 ene–31 mar 2020",
+      "Projet : 10 janv.–31 mars 2020"
+    ],
+    "p2": [
+      "採訪：2020 年 2 月，野呂陽菜",
+      "採訪：2020 年 2 月，野呂陽菜",
+      "采访：2020 年 2 月，野吕阳菜",
+      "Reported Feb 2020 by Haruna Noro",
+      "取材：2020年2月、野呂陽菜",
+      "취재: 2020년 2월, 노로 하루나",
+      "Reportaje: feb 2020, Haruna Noro",
+      "Reportage : févr. 2020, Haruna Noro"
+    ],
+    "gal1": [
+      "野呂陽菜與中部國際機場金色初號機",
+      "野呂陽菜與中部國際機場金色初號機",
+      "野吕阳菜与中部国际机场金色初号机",
+      "Haruna Noro with the golden Unit-01 at Centrair",
+      "野呂陽菜とセントレアの金の初号機",
+      "노로 하루나와 센트레아의 금색 초호기",
+      "Haruna Noro con la Unidad-01 dorada en Centrair",
+      "Haruna Noro avec l'Unité-01 dorée à Centrair"
+    ],
+    "gal2": [
+      "中京圈計劃主視覺（2020年1月10日至3月31日）",
+      "中京圈計劃主視覺（2020年1月10日至3月31日）",
+      "中京圈计划主视觉（2020年1月10日至3月31日）",
+      "Chukyo Project key visual, 10 January–31 March 2020",
+      "中京圏プロジェクトキービジュアル（2020年1月10日〜3月31日）",
+      "주쿄권 프로젝트 키 비주얼(2020년 1월 10일~3월 31일)",
+      "Visual principal del Proyecto Chukyo, 10 de enero–31 de marzo de 2020",
+      "Visuel principal du Projet Chukyo, 10 janvier–31 mars 2020"
+    ],
+    "gal3": [
+      "綾波線列車",
+      "綾波線列車",
+      "绫波线列车",
+      "Ayanami Line train",
+      "あやなみ線の列車",
+      "아야나미선 열차",
+      "Tren de la línea Ayanami",
+      "Train de la ligne Ayanami"
+    ],
+    "gal4": [
+      "笹島 Live 站等身大綾波麗模型",
+      "笹島 Live 站等身大綾波麗模型",
+      "笹岛 Live 站等身大绫波丽模型",
+      "Life-size Rei Ayanami figure at Sasashima Live Station",
+      "ささしまライブ駅の等身大綾波レイフィギュア",
+      "사사시마 라이브역 등신대 아야나미 레이 피규어",
+      "Figura a tamaño real de Rei Ayanami en Sasashima Live",
+      "Figurine grandeur nature de Rei Ayanami à Sasashima Live"
+    ],
+    "gal5": [
+      "笹島 Live 站綾波線站牌",
+      "笹島 Live 站綾波線站牌",
+      "笹岛 Live 站绫波线站牌",
+      "Ayanami Line sign at Sasashima Live Station",
+      "ささしまライブ駅のあやなみ線看板",
+      "사사시마 라이브역 아야나미선 간판",
+      "Cartel de la línea Ayanami en Sasashima Live",
+      "Panneau ligne Ayanami à Sasashima Live"
+    ],
+    "gal6": [
+      "Global Gate 約6米初號機立像",
+      "Global Gate 約6米初號機立像",
+      "Global Gate 约6米初号机立像",
+      "About 6m Unit-01 statue at Global Gate",
+      "グローバルゲートの約6m初号機立像",
+      "글로벌 게이트 약 6m 초호기 입상",
+      "Estatua de la Unidad-01 de unos 6 m en Global Gate",
+      "Statue Unité-01 d'environ 6 m à Global Gate"
+    ],
+    "gal7": [
+      "初號機立像近景",
+      "初號機立像近景",
+      "初号机立像近景",
+      "Unit-01 statue close view",
+      "初号機立像の近景",
+      "초호기 입상 근경",
+      "Vista cercana de la estatua de la Unidad-01",
+      "Vue rapprochée de la statue Unité-01"
+    ],
+    "gal8": [
+      "從2樓俯瞰初號機立像",
+      "從2樓俯瞰初號機立像",
+      "从2楼俯瞰初号机立像",
+      "Unit-01 statue seen from the second floor",
+      "2階から見下ろす初号機立像",
+      "2층에서 내려다본 초호기 입상",
+      "Estatua de la Unidad-01 desde el segundo piso",
+      "Statue Unité-01 vue du deuxième étage"
+    ],
+    "gal9": [
+      "Global Gate 初號機立像與電梯",
+      "Global Gate 初號機立像與電梯",
+      "Global Gate 初号机立像与电梯",
+      "Unit-01 statue and lift at Global Gate",
+      "グローバルゲートの初号機立像とエレベーター",
+      "글로벌 게이트 초호기 입상과 엘리베이터",
+      "Estatua de la Unidad-01 y ascensor en Global Gate",
+      "Statue Unité-01 et ascenseur à Global Gate"
+    ],
+    "gal10": [
+      "聯動餐單 Second Impact 丼",
+      "聯動餐單 Second Impact 丼",
+      "联动餐单 Second Impact 丼",
+      "Collaboration menu Second Impact bowl",
+      "コラボメニュー セカンドインパクト丼",
+      "협업 메뉴 세컨드 임팩트 덮밥",
+      "Bol Second Impact del menú de colaboración",
+      "Bol Second Impact du menu de collaboration"
+    ],
+    "gal11": [
+      "Global Gate 聯動餐飲",
+      "Global Gate 聯動餐飲",
+      "Global Gate 联动餐饮",
+      "Collaboration food at Global Gate",
+      "グローバルゲートのコラボフード",
+      "글로벌 게이트 협업 음식",
+      "Comida de colaboración en Global Gate",
+      "Nourriture de collaboration à Global Gate"
+    ],
+    "gal12": [
+      "中京電視台 EVA CAFE",
+      "中京電視台 EVA CAFE",
+      "中京电视台 EVA CAFE",
+      "EVA CAFE at Chukyo TV",
+      "中京テレビ EVA CAFE",
+      "주쿄 TV EVA CAFE",
+      "EVA CAFE en Chukyo TV",
+      "EVA CAFE à Chukyo TV"
+    ],
+    "gal13": [
+      "芭菲初號機與無酒精 Sangria 明日香",
+      "芭菲初號機與無酒精 Sangria 明日香",
+      "芭菲初号机与无酒精 Sangria 明日香",
+      "Parfait Unit-01 and non-alcoholic sangria Asuka",
+      "パフェ初号機とノンアルサングリア アスカ",
+      "파르페 초호기와 무알코올 샹그리아 아스카",
+      "Parfait Unidad-01 y sangría sin alcohol Asuka",
+      "Parfait Unité-01 et sangria sans alcool Asuka"
+    ],
+    "gal14": [
+      "EVA CAFE 企劃原創主視覺杯墊",
+      "EVA CAFE 企劃原創主視覺杯墊",
+      "EVA CAFE 企划原创主视觉杯垫",
+      "EVA CAFE original project visual coasters",
+      "EVA CAFEオリジナルビジュアルコースター",
+      "EVA CAFE 오리지널 비주얼 코스터",
+      "Posavasos visuales originales de EVA CAFE",
+      "Dessous de verre visuels originaux EVA CAFE"
+    ],
+    "gal15": [
+      "EVA CAFE 等身大明日香模型",
+      "EVA CAFE 等身大明日香模型",
+      "EVA CAFE 等身大明日香模型",
+      "Life-size Asuka figure at EVA CAFE",
+      "EVA CAFE等身大アスカフィギュア",
+      "EVA CAFE 등신대 아스카 피규어",
+      "Figura a tamaño real de Asuka en EVA CAFE",
+      "Figurine grandeur nature d'Asuka à EVA CAFE"
+    ],
+    "gal16": [
+      "企劃原創商品一覽展示",
+      "企劃原創商品一覽展示",
+      "企划原创商品一览展示",
+      "Original project goods display",
+      "オリジナルグッズ一覧展示",
+      "오리지널 굿즈 목록 전시",
+      "Exposición de productos originales del proyecto",
+      "Exposition de produits originaux du projet"
+    ],
+    "gal17": [
+      "福音戰士立體模型展示",
+      "福音戰士立體模型展示",
+      "福音战士立体模型展示",
+      "Evangelion diorama display",
+      "エヴァンゲリオンジオラマ展示",
+      "에반게리온 디오라마 전시",
+      "Exposición de diorama Evangelion",
+      "Exposition diorama Evangelion"
+    ],
+    "gal18": [
+      "Strings Hotel 名古屋",
+      "Strings Hotel 名古屋",
+      "Strings Hotel 名古屋",
+      "Strings Hotel Nagoya",
+      "ストリングスホテル名古屋",
+      "스트링스 호텔 나고야",
+      "Strings Hotel Nagoya",
+      "Strings Hotel Nagoya"
+    ],
+    "gal19": [
+      "Strings Hotel 渚薰模型",
+      "Strings Hotel 渚薰模型",
+      "Strings Hotel 渚薰模型",
+      "Kaworu Nagisa figure at Strings Hotel",
+      "ストリングスホテルの渚カヲル",
+      "스트링스 호텔 나기사 카오루 피규어",
+      "Figura de Kaworu Nagisa en Strings Hotel",
+      "Figurine Kaworu Nagisa au Strings Hotel"
+    ],
+    "gal20": [
+      "福音戰士自助餐",
+      "福音戰士自助餐",
+      "福音战士自助餐",
+      "Evangelion buffet",
+      "エヴァンゲリオンブッフェ",
+      "에반게리온 뷔페",
+      "Bufé Evangelion",
+      "Buffet Evangelion"
+    ],
+    "gal21": [
+      "笹島 Welcome Bus 聯動包裝",
+      "笹島 Welcome Bus 聯動包裝",
+      "笹岛 Welcome Bus 联动包装",
+      "Sasashima Welcome Bus collaboration wrapping",
+      "ささしまウェルカムバスのコラボラッピング",
+      "사사시마 웰컴 버스 협업 래핑",
+      "Decoración de colaboración del autobús Sasashima Welcome",
+      "Habillage de collaboration du bus Sasashima Welcome"
+    ],
+    "gal22": [
+      "笹島 Welcome Bus 宣傳圖",
+      "笹島 Welcome Bus 宣傳圖",
+      "笹岛 Welcome Bus 宣传图",
+      "Sasashima Welcome Bus poster",
+      "ささしまウェルカムバスのポスター",
+      "사사시마 웰컴 버스 포스터",
+      "Cartel del autobús Sasashima Welcome",
+      "Affiche du bus Sasashima Welcome"
+    ],
+    "gal23": [
+      "名鐵立體模型集章活動",
+      "名鐵立體模型集章活動",
+      "名铁立体模型集章活动",
+      "Meitetsu diorama stamp rally",
+      "名鉄ジオラマスタンプラリー",
+      "메이테쓰 디오라마 스탬프 랠리",
+      "Rally de sellos diorama de Meitetsu",
+      "Rallye de tampons diorama Meitetsu"
+    ],
+    "gal24": [
+      "名鐵 Mu-Sky 福音戰士特別規格列車",
+      "名鐵 Mu-Sky 福音戰士特別規格列車",
+      "名铁 Mu-Sky 福音战士特别规格列车",
+      "Meitetsu Mu-Sky Evangelion special train",
+      "名鉄ミュースカイ エヴァンゲリオン特別仕様",
+      "메이테쓰 뮤스카이 에반게리온 특별 사양 열차",
+      "Tren especial Evangelion Mu-Sky de Meitetsu",
+      "Train spécial Evangelion Mu-Sky de Meitetsu"
+    ],
+    "gal25": [
+      "Mu-Sky 福音戰士規格內裝",
+      "Mu-Sky 福音戰士規格內裝",
+      "Mu-Sky 福音战士规格内装",
+      "Mu-Sky Evangelion specification interior",
+      "ミュースカイのエヴァ仕様内装",
+      "뮤스카이 에바 사양 내장",
+      "Interior especificación Evangelion del Mu-Sky",
+      "Intérieur spécification Evangelion du Mu-Sky"
+    ],
+    "gal26": [
+      "中部國際機場聯動主視覺",
+      "中部國際機場聯動主視覺",
+      "中部国际机场联动主视觉",
+      "Collaboration visual at Centrair",
+      "セントレアのコラボビジュアル",
+      "센트레아 협업 비주얼",
+      "Visual de colaboración en Centrair",
+      "Visuel de collaboration à Centrair"
+    ],
+    "gal27": [
+      "中部國際機場金色初號機",
+      "中部國際機場金色初號機",
+      "中部国际机场金色初号机",
+      "Golden Unit-01 at Centrair",
+      "セントレアの金の初号機",
+      "센트레아 금색 초호기",
+      "Unidad-01 dorada en Centrair",
+      "Unité-01 dorée à Centrair"
+    ],
+    "gal28": [
+      "金色初號機近景",
+      "金色初號機近景",
+      "金色初号机近景",
+      "Golden Unit-01 close view",
+      "金の初号機の近景",
+      "금색 초호기 근경",
+      "Vista cercana de la Unidad-01 dorada",
+      "Vue rapprochée de l'Unité-01 dorée"
+    ],
+    "gal29": [
+      "金色初號機全景",
+      "金色初號機全景",
+      "金色初号机全景",
+      "Golden Unit-01 full view",
+      "金の初号機の全景",
+      "금색 초호기 전경",
+      "Vista completa de la Unidad-01 dorada",
+      "Vue complète de l'Unité-01 dorée"
+    ],
+    "gal30": [
+      "Centrair 集章台",
+      "Centrair 集章台",
+      "Centrair 集章台",
+      "Stamp stand at Centrair",
+      "セントレアのスタンプラリー台",
+      "센트레아 스탬프 랠리 대",
+      "Puesto de sellos en Centrair",
+      "Stand de tampons à Centrair"
+    ],
+    "gal31": [
+      "Centrair Hall 入口",
+      "Centrair Hall 入口",
+      "Centrair Hall 入口",
+      "Centrair Hall entrance",
+      "セントレアホール入口",
+      "센트레아 홀 입구",
+      "Entrada de Centrair Hall",
+      "Entrée de Centrair Hall"
+    ],
+    "gal32": [
+      "福音戰士嚴選原畫展招牌",
+      "福音戰士嚴選原畫展招牌",
+      "福音战士严选原画展招牌",
+      "Evangelion Selected Original Art Exhibition sign",
+      "エヴァンゲリオン厳選原画展の看板",
+      "에반게리온 엄선 원화전 간판",
+      "Cartel de la Exposición de arte original seleccionado de Evangelion",
+      "Panneau de l'Exposition d'art original sélectionné Evangelion"
+    ],
+    "gal33": [
+      "綾波麗（暫稱）等身大模型",
+      "綾波麗（暫稱）等身大模型",
+      "绫波丽（暂称）等身大模型",
+      "Life-size Rei Ayanami (tentative name) figure",
+      "アヤナミレイ(仮称)等身大フィギュア",
+      "아야나미 레이(가칭) 등신대 피규어",
+      "Figura a tamaño real de Rei Ayanami (nombre provisional)",
+      "Figurine grandeur nature Rei Ayanami (nom provisoire)"
+    ],
+    "gal34": [
+      "嚴選原畫展原畫",
+      "嚴選原畫展原畫",
+      "严选原画展原画",
+      "Original art at the Selected Original Art Exhibition",
+      "厳選原画展の原画",
+      "엄선 원화전 원화",
+      "Arte original en la exposición",
+      "Art original à l'exposition"
+    ],
+    "gal35": [
+      "原畫展限定商品",
+      "原畫展限定商品",
+      "原画展限定商品",
+      "Exhibition-limited goods",
+      "原画展限定グッズ",
+      "원화전 한정 굿즈",
+      "Productos limitados de la exposición",
+      "Produits limités de l'exposition"
+    ],
+    "gal36": [
+      "出張 EVANGELION STORE 的 Blu-ray 與書籍",
+      "出張 EVANGELION STORE 的 Blu-ray 與書籍",
+      "出张 EVANGELION STORE 的 Blu-ray 与书籍",
+      "Blu-rays and books at the travelling EVANGELION STORE",
+      "出張エヴァストアのBlu-rayと書籍",
+      "출장 에바 스토어 Blu-ray와 서적",
+      "Blu-rays y libros en la EVANGELION STORE itinerante",
+      "Blu-rays et livres à l'EVANGELION STORE itinérante"
+    ],
+    "gal37": [
+      "高橋洋子演唱會法被",
+      "高橋洋子演唱會法被",
+      "高桥洋子演唱会法被",
+      "Yoko Takahashi live happi coat",
+      "高橋洋子LIVEの法被",
+      "다카하시 요코 라이브 핫피",
+      "Happi de conciertos de Yoko Takahashi",
+      "Happi des concerts de Yoko Takahashi"
+    ],
+    "gal38": [
+      "名古屋限定 Yurushito 商品",
+      "名古屋限定 Yurushito 商品",
+      "名古屋限定 Yurushito 商品",
+      "Nagoya-limited Yurushito goods",
+      "名古屋限定ゆるしとグッズ",
+      "나고야 한정 유루시토 굿즈",
+      "Productos Yurushito exclusivos de Nagoya",
+      "Produits Yurushito exclusifs à Nagoya"
+    ],
+    "gal39": [
+      "徽章扭蛋機",
+      "徽章扭蛋機",
+      "徽章扭蛋机",
+      "Badge gacha machine",
+      "缶バッジガチャ",
+      "캔배지 가차 기기",
+      "Máquina gacha de chapas",
+      "Machine gacha de badges"
+    ],
+    "gal40": [
+      "名古屋限定 Yurushito 徽章",
+      "名古屋限定 Yurushito 徽章",
+      "名古屋限定 Yurushito 徽章",
+      "Nagoya-limited Yurushito badges",
+      "名古屋限定ゆるしと缶バッジ",
+      "나고야 한정 유루시토 캔배지",
+      "Chapas Yurushito exclusivas de Nagoya",
+      "Badges Yurushito exclusifs à Nagoya"
+    ],
+    "gal41": [
+      "Centrair 聯動餐飲店",
+      "Centrair 聯動餐飲店",
+      "Centrair 联动餐饮店",
+      "Collaboration food shop at Centrair",
+      "セントレアのエヴァコラボフード店",
+      "센트레아 협업 음식점",
+      "Tienda de comida de colaboración en Centrair",
+      "Boutique de nourriture de collaboration à Centrair"
+    ],
+    "gal42": [
+      "Centrair 聯動餐單海報",
+      "Centrair 聯動餐單海報",
+      "Centrair 联动餐单海报",
+      "Centrair collaboration menu poster",
+      "セントレアのコラボメニューポスター",
+      "센트레아 협업 메뉴 포스터",
+      "Cartel de menú de colaboración en Centrair",
+      "Affiche menu de collaboration à Centrair"
+    ],
+    "gal43": [
+      "中京圈計劃地圖",
+      "中京圈計劃地圖",
+      "中京圈计划地图",
+      "Chukyo Project map",
+      "中京圏プロジェクトの地図",
+      "주쿄권 프로젝트 지도",
+      "Mapa del Proyecto Chukyo",
+      "Carte du Projet Chukyo"
+    ],
+    "gal44": [
+      "Mu-Sky 車門",
+      "Mu-Sky 車門",
+      "Mu-Sky 车门",
+      "Mu-Sky train door",
+      "ミュースカイの扉",
+      "뮤스카이 열차 문",
+      "Puerta del tren Mu-Sky",
+      "Porte du train Mu-Sky"
+    ]
+  },
+  "related": [
+    "collab:v73",
+    "collab:b9",
+    "collab:e252",
+    "news:eva-8307",
+    "news:eva-8281"
   ],
-  "full": [
-   "<h4>概要</h4><p>官方記者野呂陽菜報告 2020 年 2 月採訪的名古屋「福音戰士中京圈計劃」，走訪改稱「綾波線」的青波線、笹島 Live 站及周邊聯動設施。</p><h4>詳情</h4><p>報告介紹 Global Gate 約 6 米高初號機立像與 7 間餐廳的聯動餐單、中京電視台 EVA CAFE、Strings Hotel 名古屋的福音戰士自助餐、聯動巴士及名鐵集章活動等。</p>",
-   "<h4>概要</h4><p>官方記者野呂陽菜報告 2020 年 2 月採訪嘅名古屋「福音戰士中京圈計劃」，走訪改稱「綾波線」嘅青波線、笹島 Live 站同周邊聯動設施。</p><h4>詳情</h4><p>報告介紹 Global Gate 約 6 米高初號機立像同 7 間餐廳嘅聯動餐單、中京電視台 EVA CAFE、Strings Hotel 名古屋嘅福音戰士自助餐、聯動巴士同名鐵集章活動等。</p>",
-   "<h4>概要</h4><p>官方记者野吕阳菜报告 2020 年 2 月采访的名古屋「福音战士中京圈计划」，走访改称「绫波线」的青波线、笹岛 Live 站及周边联动设施。</p><h4>详情</h4><p>报告介绍 Global Gate 约 6 米高初号机立像与 7 间餐厅的联动菜单、中京电视台 EVA CAFE、Strings Hotel 名古屋的福音战士自助餐、联动巴士及名铁集章活动等。</p>",
-   "<h4>Overview</h4><p>Official reporter Haruna Noro reported on Nagoya's Evangelion Chukyo Project, covered in February 2020, visiting the Aonami Line rebranded as the 'Ayanami Line', Sasashima-Live Station and nearby tie-ups.</p><h4>Details</h4><p>The report covered the roughly 6-metre Unit-01 statue and tie-up menus at seven restaurants in Global Gate, the EVA CAFE at Chukyo TV, an Evangelion buffet at Strings Hotel Nagoya, tie-up buses and a Meitetsu stamp rally.</p>",
-   "<h4>概要</h4><p>公式レポーター野呂陽菜が2020年2月に取材した名古屋の「エヴァンゲリオン中京圏プロジェクト」を報告し、「あやなみ線」と化したあおなみ線やささしまライブ駅周辺の連携施設を巡った。</p><h4>詳細</h4><p>グローバルゲートの約6mの初号機立像とレストラン7店舗のコラボメニュー、中京テレビのEVA CAFE、ストリングスホテル名古屋のブッフェ、コラボバスや名鉄スタンプラリーなどが紹介された。</p>",
-   "<h4>개요</h4><p>공식 리포터 노로 하루나가 2020년 2월 취재한 나고야의 '에반게리온 주쿄권 프로젝트'를 전하며 '아야나미선'이 된 아오나미선과 사사시마라이브역 주변 연계 시설을 돌았다.</p><h4>상세</h4><p>글로벌게이트의 약 6m 초호기 입상과 레스토랑 7곳의 콜라보 메뉴, 주쿄TV의 EVA CAFE, 스트링스호텔 나고야의 뷔페, 콜라보 버스와 메이테쓰 스탬프 랠리 등이 소개됐다.</p>",
-   "<h4>Resumen</h4><p>La reportera oficial Haruna Noro informó sobre el Proyecto Chukyo de Evangelion en Nagoya, cubierto en febrero de 2020, visitando la línea Aonami rebautizada «Ayanami» y la estación Sasashima-Live.</p><h4>Detalles</h4><p>El informe cubrió la estatua de la Unidad-01 de unos 6 metros y menús en siete restaurantes de Global Gate, el EVA CAFE de Chukyo TV, un bufé en el Strings Hotel Nagoya, autobuses y un rally de sellos de Meitetsu.</p>",
-   "<h4>Aperçu</h4><p>La reporter officielle Haruna Noro a rendu compte du projet Chukyo d'Evangelion à Nagoya, couvert en février 2020, de la ligne Aonami rebaptisée « Ayanami » à la gare de Sasashima-Live.</p><h4>Détails</h4><p>Le reportage présentait la statue de l'Unité-01 d'environ 6 mètres et les menus de sept restaurants de Global Gate, l'EVA CAFE de Chukyo TV, un buffet au Strings Hotel Nagoya, les bus et un rallye Meitetsu.</p>"
+  "images": [
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d37c40e4de49f24dc8bdd8d93164f0b7.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0628756dbf480df294bc5bb75aa6f48d.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4c370bb5f341ef8d2b49d2f24edfbfef.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7b1ba0c431b7ba6edcac9f21a659f9ff.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-19c0507e6fbc2bd5643539ddee92c6ae.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-64a0a67588c291a54f405abe4762c5b2.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-46c5912ad524172f787e47fcf59f7870.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8c9149f070d4e3efd09b228e8c4bd61f.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d9bf3f6499f667b1f5fbb59c97901142.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c2ebc637e0c2004221e944ebb63ee540.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-83baa16745caff3e1236e16c2c031366.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b508ee448b260927ce3851bd5c9416a.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cbdd132e94834e3b105f488520767e75.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bc0a675a2561d9125e340c6c5c89f03e.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f0648b20989438e3db6f4b515ca4a907.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f6336d80ddefbd862179538664f468b6.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a7b97b3683bd30b08c9ff6024f137d16.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-16e1895b2103dbf355a4bf940d8dab58.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ab4dda2e873898338d71ce3098800250.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c76ee67d50fd20c5fadeb8ea238e168b.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-56c78cf83b070af1ee495a1708170559.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e8ac01a6c5af42d9609c2efc189edb21.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3b94304ad00697fc103be10a57140198.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb54b8aea908b47058a0e5cc4a86b215.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5365a8853e26c9d3832869004123f6cf.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-579c94df601b1144ff25544aac30b7b6.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-704f04a970ea71894b1ed2bb561531da.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b0b2156dd0bd84c0a9b2c7637e996c3f.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8eb8df852f013f0c84c81f7eba83f999.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f768caa94057989b0065d367dfc6eace.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-76ef9ed298dd16dee35178cafe9d2131.webp",
+      "altKey": "gal31"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b23882d32db0c148a01afff4ad076af6.webp",
+      "altKey": "gal32"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-71f51f5b368c013291476f31d8d43fd1.webp",
+      "altKey": "gal33"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6dfdac93778db2d33043687bf09948e5.webp",
+      "altKey": "gal34"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0cbada1393d6a096ac996ce248a4f020.webp",
+      "altKey": "gal35"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3f2f4a3ed9e5e14d6a5f3f5037c2ee7a.webp",
+      "altKey": "gal36"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b2f4ee2e792a62f16088539c3062512d.webp",
+      "altKey": "gal37"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4030466721a75135464139b98bc51736.webp",
+      "altKey": "gal38"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-97e62d4aacdeee86ea2f877d73e240da.webp",
+      "altKey": "gal39"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bf575551224e25fae4f67e4aa2dc80a2.webp",
+      "altKey": "gal40"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-be5370f0aea259c363dee0a248c6e1b6.webp",
+      "altKey": "gal41"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-811ea9a5bf23896ca9c3327e2daa592e.webp",
+      "altKey": "gal42"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-544728a7b9d4b33de33fc1ccc5a56df0.webp",
+      "altKey": "gal43"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-40a411f27507516a81e619e09218a68e.webp",
+      "altKey": "gal44"
+    }
   ],
-  "d": [
-   "官方記者野呂陽菜報告 2020 年 2 月採訪的名古屋「福音戰士中京圈計劃」，走訪改稱「綾波線」的青波線、笹島 Live 站及周邊聯動設施。",
-   "官方記者野呂陽菜報告 2020 年 2 月採訪嘅名古屋「福音戰士中京圈計劃」，走訪改稱「綾波線」嘅青波線、笹島 Live 站同周邊聯動設施。",
-   "官方记者野吕阳菜报告 2020 年 2 月采访的名古屋「福音战士中京圈计划」，走访改称「绫波线」的青波线、笹岛 Live 站及周边联动设施。",
-   "Official reporter Haruna Noro reported on Nagoya's Evangelion Chukyo Project, covered in February 2020, visiting the Aonami Line rebranded as the 'Ayanami Line', Sasashima-Live Station and nearby tie-ups.",
-   "公式レポーター野呂陽菜が2020年2月に取材した名古屋の「エヴァンゲリオン中京圏プロジェクト」を報告し、「あやなみ線」と化したあおなみ線やささしまライブ駅周辺の連携施設を巡った。",
-   "공식 리포터 노로 하루나가 2020년 2월 취재한 나고야의 '에반게리온 주쿄권 프로젝트'를 전하며 '아야나미선'이 된 아오나미선과 사사시마라이브역 주변 연계 시설을 돌았다.",
-   "La reportera oficial Haruna Noro informó sobre el Proyecto Chukyo de Evangelion en Nagoya, cubierto en febrero de 2020, visitando la línea Aonami rebautizada «Ayanami» y la estación Sasashima-Live.",
-   "La reporter officielle Haruna Noro a rendu compte du projet Chukyo d'Evangelion à Nagoya, couvert en février 2020, de la ligne Aonami rebaptisée « Ayanami » à la gare de Sasashima-Live."
-  ],
-  "p1": [
-   "日期／期間：2020-03-03",
-   "日期／期間：2020-03-03",
-   "日期／期间：2020-03-03",
-   "Date / Period: 2020-03-03",
-   "日付・期間：2020-03-03",
-   "날짜·기간：2020-03-03",
-   "Fecha / periodo: 2020-03-03",
-   "Date / période: 2020-03-03"
-  ]
- },
- "related": [
-  "collab:v73"
- ]
+  "coverage": {
+    "sourceImages": 45,
+    "detailsChecked": true,
+    "imagesOmitted": "OG image is a resized crop of the report key image, counted once. All 3 article pages counted."
+  },
+  "updatedAt": "2026-12-27"
 }

@@ -1,83 +1,420 @@
 {
- "id": "eva-8247",
- "publishedAt": "2020-02-14",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8247",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-02-14"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "官方活動報告「故鄉祭東京 第3新東京市攤位」 Official Report: Furusato Matsuri Tokyo Tokyo-3 Booth 公式イベントレポート「ふるさと祭り東京 第3新東京市ブース」|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/8247",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 2 月 14 日",
-   "2020 年 2 月 14 日",
-   "2020 年 2 月 14 日",
-   "14 Feb 2020",
-   "2020年2月14日",
-   "2020년 2월 14일",
-   "14 feb 2020",
-   "14 févr. 2020"
+  "id": "eva-8247",
+  "publishedAt": "2020-02-14",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-01-10",
+    "end": "2020-01-19"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8247",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-02-14"
+    }
   ],
-  "t": [
-   "官方活動報告「故鄉祭東京 第3新東京市攤位」",
-   "官方活動報告「故鄉祭東京 第3新東京市攤位」",
-   "官方活动报告「故乡祭东京 第3新东京市摊位」",
-   "Official Report: Furusato Matsuri Tokyo Tokyo-3 Booth",
-   "公式イベントレポート「ふるさと祭り東京 第3新東京市ブース」",
-   "공식 이벤트 리포트 「후루사토 마쓰리 도쿄 제3신도쿄시 부스」",
-   "Informe oficial: puesto Tokyo-3 en Furusato Matsuri Tokyo",
-   "Reportage officiel : stand Tokyo-3 au Furusato Matsuri Tokyo"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "野呂陽菜報告東京巨蛋第12屆故鄉祭，虛構城市首次參展，Garrett 爆谷及箱根甜品熱賣。",
-   "野呂陽菜報告東京巨蛋第12屆故鄉祭，虛構城市首次參展，Garrett 爆谷同箱根甜品熱賣。",
-   "野吕阳菜报告东京巨蛋第12届故乡祭，虚构城市首次参展，Garrett 爆米花及箱根甜品热卖。",
-   "Hina Noro reports 12th Furusato Matsuri: first fictional city booth, Garrett popcorn.",
-   "野呂陽菜レポート、第12回ふるさと祭り、架空都市初出店、ギャレット人気。",
-   "노로 히나 리포트, 제12회 후루사토 마쓰리, 가상 도시 첫 출점, 개릿 인기.",
-   "Hina Noro informa: 12.º Furusato Matsuri, primera ciudad ficticia, palomitas Garrett.",
-   "Hina Noro : 12e Furusato Matsuri, première ville fictive, pop-corn Garrett."
+  "search": "ふるさと祭り東京 故鄉祭東京 第3新東京市 東京ドーム 東京巨蛋 野呂陽菜 ギャレットポップコーン Garrett 箱根えゔぁ屋 初号機ソフト パレタス ゆるしと Yurushito くまモン Kumamon 高橋洋子 残酷な天使のテーゼ MATSURI SPIRIT TAIKO-LAB ACDC RAG|cat.news",
+  "image": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63bbac8f0a9d6c9150f7003580551bf4.webp",
+  "link": "https://www.eva-info.jp/8247",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 2 月 14 日",
+      "2020 年 2 月 14 日",
+      "2020 年 2 月 14 日",
+      "14 Feb 2020",
+      "2020年2月14日",
+      "2020년 2월 14일",
+      "14 feb 2020",
+      "14 févr. 2020"
+    ],
+    "t": [
+      "官方活動報告「故鄉祭東京 第3新東京市攤位」，2020年1月10至19日東京巨蛋",
+      "官方活動報告「故鄉祭東京 第3新東京市攤位」，2020年1月10至19日東京巨蛋",
+      "官方活动报告“故乡祭东京 第3新东京市摊位”，2020年1月10至19日东京巨蛋",
+      "Official Report: Furusato Matsuri Tokyo Tokyo-3 Booth, 10–19 Jan 2020 Tokyo Dome",
+      "公式イベントレポート「ふるさと祭り東京 第3新東京市ブース」、2020年1月10～19日東京ドーム",
+      "공식 이벤트 리포트 「후루사토 마쓰리 도쿄 제3신도쿄시 부스」, 2020년 1월 10~19일 도쿄돔",
+      "Informe oficial: puesto Tokyo-3 en Furusato Matsuri Tokyo, 10–19 ene 2020 Tokyo Dome",
+      "Reportage officiel : stand Tokyo-3 au Furusato Matsuri Tokyo, 10–19 janv. 2020 Tokyo Dome"
+    ],
+    "short": [
+      "野呂陽菜報告第12屆故鄉祭，虛構城市首次參展，Garrett 爆谷600日圓、初號機雪糕350日圓、Yurushito 舞台與高橋洋子演出。",
+      "野呂陽菜報告第12屆故鄉祭，虛構城市首次參展，Garrett 爆谷600日圓、初號機雪糕350日圓、Yurushito 舞台與高橋洋子演出。",
+      "野吕阳菜报告第12届故乡祭，虚构城市首次参展，Garrett 爆谷600日圆、初号机雪糕350日圆、Yurushito 舞台与高桥洋子演出。",
+      "Hina Noro reports the 12th Furusato Matsuri: first fictional-city booth, Garrett popcorn ¥600, Unit-01 soft serve ¥350, Yurushito stage and Yoko Takahashi live.",
+      "野呂陽菜レポート第12回ふるさと祭り、架空都市初出店、ギャレット600円、初号機ソフト350円、ゆるしとステージと高橋洋子ライブ。",
+      "노로 히나 리포트 제12회 후루사토 마쓰리, 가상 도시 첫 출점, 개릿 600엔, 초호기 소프트 350엔, 유루시토 무대와 타카하시 요코 라이브.",
+      "Hina Noro informa del 12.º Furusato Matsuri: primera ciudad ficticia, palomitas Garrett 600 yenes, helado Unidad-01 350, escenario Yurushito y Yoko Takahashi.",
+      "Hina Noro : 12e Furusato Matsuri, première ville fictive, pop-corn Garrett 600 yens, glace Unité-01 350, scène Yurushito et Yoko Takahashi."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜於2020年2月14日（星期五）發表活動報告，回顧2020年1月10日至19日在東京巨蛋舉行的「故鄉祭東京」第3新東京市攤位，紀念當時預定2020年上映的《新·福音戰士劇場版》。第12屆故鄉祭為期10日，匯聚全國祭典與地方美食，每年累計約40萬人參加，虛構城市參展為史上首次。攤位事前公布與 EVA 祭安排見<a href=\"/news/furusato-matsuri-garrett-eva-colour-popcorn-yurushito-stage-and-hina-noro-as/\">續報記錄</a>及<a href=\"/news/eva-festival-at-furusato-matsuri-tokyo-2020-tokyo-3-first-fictional-city-to/\">EVA 祭記錄</a>。</p><h4>詳情</h4><p>攤位與原宿熱門 Garrett Popcorn 特別聯動，販售各機體配色口味爆谷及特別包裝，甜鹹口味令不少顧客難以抉擇；圖示口味包括芝士與凱爾特玉米、草莓與芝士，各600日圓。平日僅箱根えゔぁ屋供應的初號機雪糕與 Paletas 冰品亦特別在攤位販售：抹茶與紫薯的初號機雪糕350日圓含稅，Paletas 有初號機藍莓×抹茶、2號機覆盆子×橙等口味並附杯墊。報告者穿著原宿竹下通人氣品牌 ACDC RAG 與福音戰士聯動服飾，並在活動期間其中一日擔任攤位一日店長；箱根限定商品與 Yurushito（ゆるしと，官方吉祥物）商品亦特別販售。</p><h4>詳情</h4><p>野呂陽菜亦擔任 Yurushito 舞台主持，熊本市吉祥物 Kumamon（くまモン）以初號機特別服裝作驚喜嘉賓登場，該服裝曾在熊本縣福音戰士展應援時穿著；使徒造型的 Yurushito 與初號機 Kumamon 很快打成一片完成舞台，Yurushito 迎賓時亦被眾多訪客包圍。同日「EVA 祭」有高橋洋子故鄉祭版本特別演出，演唱和太鼓編曲版《殘酷天使的行動綱領 MATSURI SPIRIT》，和太鼓團隊 TAIKO-LAB 與祭典舞者同台，並驚喜演唱《魂之輪迴》配特別映像。報告結尾提到訪客年齡層廣泛，包括電視動畫播映世代、新劇場版世代與因《新幹線變形機器人 Shinkalion》中 Shinkalion 500 TYPE EVA 認識初號機的兒童。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜於2020年2月14日（星期五）發表活動報告，回顧2020年1月10日至19日在東京巨蛋舉行的「故鄉祭東京」第3新東京市攤位，紀念當時預定2020年上映的《新·福音戰士劇場版》。第12屆故鄉祭為期10日，匯聚全國祭典與地方美食，每年累計約40萬人參加，虛構城市參展為史上首次。攤位事前公布與 EVA 祭安排見<a href=\"/news/furusato-matsuri-garrett-eva-colour-popcorn-yurushito-stage-and-hina-noro-as/\">續報記錄</a>及<a href=\"/news/eva-festival-at-furusato-matsuri-tokyo-2020-tokyo-3-first-fictional-city-to/\">EVA 祭記錄</a>。</p><h4>詳情</h4><p>攤位與原宿熱門 Garrett Popcorn 特別聯動，販售各機體配色口味爆谷及特別包裝，甜鹹口味令不少顧客難以抉擇；圖示口味包括芝士與凱爾特玉米、草莓與芝士，各600日圓。平日僅箱根えゔぁ屋供應的初號機雪糕與 Paletas 冰品亦特別在攤位販售：抹茶與紫薯的初號機雪糕350日圓含稅，Paletas 有初號機藍莓×抹茶、2號機覆盆子×橙等口味並附杯墊。報告者穿著原宿竹下通人氣品牌 ACDC RAG 與福音戰士聯動服飾，並在活動期間其中一日擔任攤位一日店長；箱根限定商品與 Yurushito（ゆるしと，官方吉祥物）商品亦特別販售。</p><h4>詳情</h4><p>野呂陽菜亦擔任 Yurushito 舞台主持，熊本市吉祥物 Kumamon（くまモン）以初號機特別服裝作驚喜嘉賓登場，該服裝曾在熊本縣福音戰士展應援時穿著；使徒造型的 Yurushito 與初號機 Kumamon 很快打成一片完成舞台，Yurushito 迎賓時亦被眾多訪客包圍。同日「EVA 祭」有高橋洋子故鄉祭版本特別演出，演唱和太鼓編曲版《殘酷天使的行動綱領 MATSURI SPIRIT》，和太鼓團隊 TAIKO-LAB 與祭典舞者同台，並驚喜演唱《魂之輪迴》配特別映像。報告結尾提到訪客年齡層廣泛，包括電視動畫播映世代、新劇場版世代與因《新幹線變形機器人 Shinkalion》中 Shinkalion 500 TYPE EVA 認識初號機的兒童。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜于2020年2月14日（星期五）发表活动报告，回顾2020年1月10日至19日在东京巨蛋举行的“故乡祭东京”第3新东京市摊位，纪念当时预定2020年上映的《新·福音战士剧场版》。第12届故乡祭为期10日，汇聚全国祭典与地方美食，每年累计约40万人参加，虚构城市参展为史上首次。摊位事前公布与 EVA 祭安排见<a href=\"/news/furusato-matsuri-garrett-eva-colour-popcorn-yurushito-stage-and-hina-noro-as/\">续报记录</a>及<a href=\"/news/eva-festival-at-furusato-matsuri-tokyo-2020-tokyo-3-first-fictional-city-to/\">EVA 祭记录</a>。</p><h4>详情</h4><p>摊位与原宿热门 Garrett Popcorn 特别联动，贩售各机体配色口味爆谷及特别包装，甜咸口味令不少顾客难以抉择；图示口味包括芝士与凯尔特玉米、草莓与芝士，各600日圆。平日仅箱根えゔぁ屋供应的初号机雪糕与 Paletas 冰品亦特别在摊位贩售：抹茶与紫薯的初号机雪糕350日圆含税，Paletas 有初号机蓝莓×抹茶、2号机覆盆子×橙等口味并附杯垫。报告者穿著原宿竹下通人气品牌 ACDC RAG 与福音战士联动服饰，并在活动期间其中一日担任摊位一日店长；箱根限定商品与 Yurushito（ゆるしと，官方吉祥物）商品亦特别贩售。</p><h4>详情</h4><p>野吕阳菜亦担任 Yurushito 舞台主持，熊本市吉祥物 Kumamon（くまモン）以初号机特别服装作惊喜嘉宾登场，该服装曾在熊本县福音战士展应援时穿著；使徒造型的 Yurushito 与初号机 Kumamon 很快打成一片完成舞台，Yurushito 迎宾时亦被众多访客包围。同日“EVA 祭”有高桥洋子故乡祭版本特别演出，演唱和太鼓编曲版《残酷天使的行动纲领 MATSURI SPIRIT》，和太鼓团队 TAIKO-LAB 与祭典舞者同台，并惊喜演唱《魂之轮回》配特别映像。报告结尾提到访客年龄层广泛，包括电视动画播映世代、新剧场版世代与因《新干线变形机器人 Shinkalion》中 Shinkalion 500 TYPE EVA 认识初号机的儿童。</p>",
+      "<h4>Overview</h4><p>EVA INFO official reporter Hina Noro published her event report on Friday 14 February 2020, looking back at the Tokyo-3 booth at Furusato Matsuri Tokyo, held at Tokyo Dome from 10 to 19 January 2020 to mark Shin Evangelion, then due in 2020. The 12th Furusato Matsuri ran ten days gathering festivals and local food from across Japan, drawing about 400,000 visits a year, and a fictional city exhibiting was a first in its history. See the <a href=\"/news/furusato-matsuri-garrett-eva-colour-popcorn-yurushito-stage-and-hina-noro-as/\">follow-up announcement</a> and <a href=\"/news/eva-festival-at-furusato-matsuri-tokyo-2020-tokyo-3-first-fictional-city-to/\">EVA Festival record</a> for the booth and festival arrangements.</p><h4>Details</h4><p>The booth specially collaborated with Harajuku favourite Garrett Popcorn, selling Evangelion unit-colour flavours in special packaging, sweet and salty choices leaving many customers undecided; pictured flavours included cheese and Celtic corn and strawberry and cheese, ¥600 each. The Unit-01 soft serve and Paletas ice bars normally only at Hakone Eva-ya were also sold at the booth: matcha and purple sweet potato Unit-01 soft serve ¥350 tax included, and Paletas in flavours such as Unit-01 blueberry × matcha and Unit-02 raspberry × orange with a coaster. The reporter wore the ACDC RAG × Evangelion collection from Harajuku Takeshita Street and served one day as booth manager; Hakone-limited goods and Yurushito (the official mascot) goods were also specially sold.</p><h4>Details</h4><p>Noro also hosted the Yurushito stage, where Kumamoto City mascot Kumamon appeared as a surprise guest in a special Unit-01 costume previously worn supporting the Evangelion Exhibition in Kumamoto Prefecture; Angel-styled Yurushito and Unit-01 Kumamon quickly became friendly and finished the stage together, and Yurushito greetings drew crowds. The same day's EVA Festival featured Yoko Takahashi's Furusato Matsuri special live, singing the Japanese-drum arrangement A Cruel Angel's Thesis MATSURI SPIRIT with drum team TAIKO-LAB and festival dancers, plus a surprise Soul's Refrain with special footage. The report closed noting visitors across generations, from the TV broadcast generation and New Theatrical generation to children who knew Unit-01 from Shinkalion 500 TYPE EVA in Shinkansen Henkei Robo Shinkalion.</p>",
+      "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜が2020年2月14日（金）にイベントレポートを発表し、2020年1月10～19日に東京ドームで開催された『ふるさと祭り東京』の第3新東京市ブースを振り返った。当時2020年公開予定だった『シン・エヴァンゲリオン劇場版』を記念した出店で、第12回ふるさと祭りは全国の祭りとご当地グルメが集まる10日間、毎年のべ約40万人が参加し、架空都市の出店は史上初だった。ブースとエヴァ祭りの事前案内は<a href=\"/news/furusato-matsuri-garrett-eva-colour-popcorn-yurushito-stage-and-hina-noro-as/\">続報記録</a>と<a href=\"/news/eva-festival-at-furusato-matsuri-tokyo-2020-tokyo-3-first-fictional-city-to/\">エヴァ祭り記録</a>を参照。</p><h4>詳細</h4><p>ブースでは原宿で人気のギャレットポップコーンと特別コラボし、エヴァ各機カラーのフレーバーと特別パッケージを販売、甘い味からしょっぱい味まであり購入に迷う客も多かった。画像の味にはチーズ＆ケルティックコーン、ストロベリー＆チーズがあり各600円だった。普段は箱根えゔぁ屋でしか食べられない初号機ソフトとパレタスアイスも特別販売され、抹茶と紫芋の初号機ソフトは350円（税込）、パレタスには初号機ブルーベリー×抹茶、2号機ラズベリー×オレンジなどコースター付きがあった。レポーターは原宿竹下通りのACDC RAGとエヴァンゲリオンのコラボコレクションを着用し、期間中1日だけブースの1日店長を務めた。箱根限定グッズとゆるしと（公式マスコット）グッズも特別販売された。</p><h4>詳細</h4><p>野呂陽菜はゆるしとonステージのMCも務め、熊本市のくまモンが初号機特別コスチュームでサプライズゲストとして登場した。その衣装は熊本県のエヴァンゲリオン展で応援した際のもので、使徒のゆるしとと初号機くまモンはすぐ打ち解けてステージを終え、ゆるしとのグリーティングには大勢が集まった。同日のエヴァ祭りでは高橋洋子のふるさと祭りバージョン特別LIVEがあり、和太鼓アレンジ「残酷な天使のテーゼ MATSURI SPIRIT」を和太鼓チームTAIKO-LABと祭りの踊り手と披露、特別映像を背に「魂のルフラン」もサプライズ披露された。締めではTV放送世代、新劇場版世代、『新幹線変形ロボ シンカリオン』のシンカリオン 500 TYPE EVAで初号機を知る子どもまで幅広い来場者が記された。</p>",
+      "<h4>개요</h4><p>EVA INFO 공식 리포터 노로 히나가 2020년 2월 14일(금) 이벤트 리포트를 발표해 2020년 1월 10~19일 도쿄돔에서 열린 『후루사토 마쓰리 도쿄』 제3신도쿄시 부스를 돌아봤다. 당시 2020년 공개 예정이던 『신 에반게리온 극장판』을 기념한 출점으로, 제12회 후루사토 마쓰리는 전국 축제와 지역 음식이 모이는 10일간 매년 연인원 약 40만 명이 참가했고 가상 도시 출점은 사상 처음이었다. 부스와 EVA 마쓰리 사전 안내는 <a href=\"/news/furusato-matsuri-garrett-eva-colour-popcorn-yurushito-stage-and-hina-noro-as/\">속보 기록</a>과 <a href=\"/news/eva-festival-at-furusato-matsuri-tokyo-2020-tokyo-3-first-fictional-city-to/\">EVA 마쓰리 기록</a> 참조.</p><h4>상세</h4><p>부스에서는 하라주쿠에서 인기 있는 개릿 팝콘과 특별 콜라보해 에바 각 기체 색상 맛과 특별 패키지를 팔았고 단맛부터 짠맛까지 있어 구매를 망설이는 손님도 많았다. 이미지 맛에는 치즈&켈틱 콘, 스트로베리&치즈가 있었고 각 600엔이었다. 평소 하코네 에바야에서만 먹을 수 있는 초호기 소프트와 팔레타스 아이스도 특별 판매됐고, 말차와 자색고구마 초호기 소프트는 350엔(세금 포함), 팔레타스에는 초호기 블루베리×말차, 2호기 라즈베리×오렌지 등 코스터 포함이 있었다. 리포터는 하라주쿠 다케시타도리 ACDC RAG와 에반게리온 콜라보 컬렉션을 입고 기간 중 하루 부스 일일 점장을 맡았다. 하코네 한정 상품과 유루시토(공식 마스코트) 상품도 특별 판매됐다.</p><h4>상세</h4><p>노로 히나는 유루시토 온 스테이지 MC도 맡았고, 구마모토시 마스코트 쿠마몬이 초호기 특별 코스튬으로 깜짝 게스트 등장했다. 그 의상은 구마모토현 에반게리온전에서 응원할 때 입은 것으로, 사도 유루시토와 초호기 쿠마몬은 금방 친해져 무대를 마쳤고 유루시토 그리팅에는 많은 사람이 모였다. 같은 날 EVA 마쓰리에서는 타카하시 요코의 후루사토 마쓰리 버전 특별 라이브가 있어 일본 북 편곡 「잔혹한 천사의 테제 MATSURI SPIRIT」를 북 팀 TAIKO-LAB와 축제 무용수들과 선보였고, 특별 영상을 배경으로 「혼의 르프랑」도 깜짝 선보였다. 마무리에서는 TV 방영 세대, 신극장판 세대, 『신칸센 변형 로봇 신카리온』의 신카리온 500 TYPE EVA로 초호기를 아는 어린이까지 폭넓은 방문객이 적혔다.</p>",
+      "<h4>Resumen</h4><p>La reportera oficial de EVA INFO Hina Noro publicó el viernes 14 de febrero de 2020 su informe del puesto Tokyo-3 en Furusato Matsuri Tokyo, celebrado en el Tokyo Dome del 10 al 19 de enero de 2020 para marcar Shin Evangelion, entonces prevista en 2020. El 12.º Furusato Matsuri duró diez días reuniendo festivales y comida local de todo Japón, con unas 400.000 visitas al año, y una ciudad ficticia exponiendo fue la primera en su historia. Véanse el <a href=\"/news/furusato-matsuri-garrett-eva-colour-popcorn-yurushito-stage-and-hina-noro-as/\">anuncio de seguimiento</a> y el <a href=\"/news/eva-festival-at-furusato-matsuri-tokyo-2020-tokyo-3-first-fictional-city-to/\">registro del Festival EVA</a>.</p><h4>Detalles</h4><p>El puesto colaboró especialmente con Garrett Popcorn, favorito de Harajuku, vendiendo sabores de colores de las unidades Evangelion en envase especial, dulces y salados que dejaban a muchos indecisos; los sabores fotografiados incluían queso y maíz céltico y fresa y queso, 600 yenes cada uno. El helado suave Unidad-01 y las barras Paletas, normalmente solo en Hakone Eva-ya, también se vendieron: helado de matcha y boniato morado 350 yenes con impuestos, y Paletas como Unidad-01 arándano × matcha y Unidad-02 frambuesa × naranja con posavasos. La reportera vistió la colección ACDC RAG × Evangelion de Takeshita Street, Harajuku, y fue gerente del puesto un día; también se vendieron productos limitados de Hakone y de Yurushito (mascota oficial).</p><h4>Detalles</h4><p>Noro también presentó el escenario Yurushito, donde Kumamon, mascota de la ciudad de Kumamoto, apareció como invitada sorpresa con traje especial de Unidad-01 usado antes apoyando la Exposición Evangelion en la prefectura de Kumamoto; Yurushito estilo Ángel y Kumamon Unidad-01 pronto se hicieron amigos y terminaron juntos, y los saludos de Yurushito reunieron multitudes. El Festival EVA del mismo día incluyó el directo especial de Yoko Takahashi, cantando el arreglo con tambores japoneses A Cruel Angel's Thesis MATSURI SPIRIT con el equipo TAIKO-LAB y bailarines de festival, además de Soul's Refrain sorpresa con imágenes especiales. El informe cerró destacando visitantes de generaciones, de la emisión televisiva y la nueva teatral a niños que conocían la Unidad-01 por Shinkalion 500 TYPE EVA en Shinkansen Henkei Robo Shinkalion.</p>",
+      "<h4>Aperçu</h4><p>La reporter officielle d'EVA INFO Hina Noro a publié le vendredi 14 février 2020 son reportage sur le stand Tokyo-3 au Furusato Matsuri Tokyo, tenu au Tokyo Dome du 10 au 19 janvier 2020 pour marquer Shin Evangelion, alors prévu en 2020. Le 12e Furusato Matsuri a duré dix jours, réunissant festivals et cuisine locale de tout le Japon, environ 400 000 visites par an, et une ville fictive exposante était une première. Voir l'<a href=\"/news/furusato-matsuri-garrett-eva-colour-popcorn-yurushito-stage-and-hina-noro-as/\">annonce de suivi</a> et le <a href=\"/news/eva-festival-at-furusato-matsuri-tokyo-2020-tokyo-3-first-fictional-city-to/\">dossier du festival EVA</a>.</p><h4>Détails</h4><p>Le stand a spécialement collaboré avec Garrett Popcorn, favori d'Harajuku, vendant des saveurs aux couleurs des unités Evangelion en emballage spécial, sucrées et salées laissant beaucoup de clients indécis ; les saveurs photographiées comprenaient fromage et maïs celtique et fraise et fromage, 600 yens pièce. La glace molle Unité-01 et les barres Paletas, normalement seulement chez Hakone Eva-ya, étaient aussi vendues : glace matcha et patate douce violette 350 yens taxes incluses, Paletas comme Unité-01 myrtille × matcha et Unité-02 framboise × orange avec sous-verre. La reporter portait la collection ACDC RAG × Evangelion de Takeshita Street à Harajuku et a été gérante du stand un jour ; produits limités de Hakone et Yurushito (mascotte officielle) étaient aussi vendus spécialement.</p><h4>Détails</h4><p>Noro a aussi animé la scène Yurushito, où Kumamon, mascotte de la ville de Kumamoto, est apparu en invité surprise en costume spécial Unité-01 porté auparavant pour soutenir l'Exposition Evangelion dans la préfecture de Kumamoto ; Yurushito style Ange et Kumamon Unité-01 sont vite devenus amis et ont fini la scène ensemble, et les salutations de Yurushito ont attiré les foules. Le festival EVA du même jour comprenait le live spécial de Yoko Takahashi, chantant l'arrangement tambours japonais A Cruel Angel's Thesis MATSURI SPIRIT avec l'équipe TAIKO-LAB et des danseurs de festival, plus Soul's Refrain en surprise avec images spéciales. Le reportage concluait sur des visiteurs de générations, de la diffusion TV et des nouveaux films aux enfants connaissant l'Unité-01 par Shinkalion 500 TYPE EVA dans Shinkansen Henkei Robo Shinkalion.</p>"
+    ],
+    "d": [
+      "野呂陽菜報告第12屆故鄉祭，虛構城市首次參展，Garrett 爆谷600日圓、初號機雪糕350日圓、Yurushito 舞台與高橋洋子演出。",
+      "野呂陽菜報告第12屆故鄉祭，虛構城市首次參展，Garrett 爆谷600日圓、初號機雪糕350日圓、Yurushito 舞台與高橋洋子演出。",
+      "野吕阳菜报告第12届故乡祭，虚构城市首次参展，Garrett 爆谷600日圆、初号机雪糕350日圆、Yurushito 舞台与高桥洋子演出。",
+      "Hina Noro reports the 12th Furusato Matsuri: first fictional-city booth, Garrett popcorn ¥600, Unit-01 soft serve ¥350, Yurushito stage and Yoko Takahashi live.",
+      "野呂陽菜レポート第12回ふるさと祭り、架空都市初出店、ギャレット600円、初号機ソフト350円、ゆるしとステージと高橋洋子ライブ。",
+      "노로 히나 리포트 제12회 후루사토 마쓰리, 가상 도시 첫 출점, 개릿 600엔, 초호기 소프트 350엔, 유루시토 무대와 타카하시 요코 라이브.",
+      "Hina Noro informa del 12.º Furusato Matsuri: primera ciudad ficticia, palomitas Garrett 600 yenes, helado Unidad-01 350, escenario Yurushito y Yoko Takahashi.",
+      "Hina Noro : 12e Furusato Matsuri, première ville fictive, pop-corn Garrett 600 yens, glace Unité-01 350, scène Yurushito et Yoko Takahashi."
+    ],
+    "p1": [
+      "活動：2020-01-10 至 01-19，東京巨蛋；EVA 祭1月13日",
+      "活動：2020-01-10 至 01-19，東京巨蛋；EVA 祭1月13日",
+      "活动：2020-01-10 至 01-19，东京巨蛋；EVA 祭1月13日",
+      "Event: 10–19 Jan 2020, Tokyo Dome; EVA Festival 13 Jan",
+      "開催：2020年1月10～19日、東京ドーム。エヴァ祭り1月13日",
+      "행사: 2020-01-10~01-19, 도쿄돔. EVA 마쓰리 1월 13일",
+      "Evento: 10–19 ene 2020, Tokyo Dome; Festival EVA 13 ene",
+      "Événement : 10–19 janv. 2020, Tokyo Dome ; festival EVA 13 janv."
+    ],
+    "gal1": [
+      "第3新東京市攤位入口與 Yurushito 招牌",
+      "第3新東京市攤位入口與 Yurushito 招牌",
+      "第3新东京市摊位入口与 Yurushito 招牌",
+      "Tokyo-3 booth entrance and Yurushito sign",
+      "第3新東京市ブース入口とゆるしと看板",
+      "제3신도쿄시 부스 입구와 유루시토 간판",
+      "Entrada del puesto Tokyo-3 y letrero Yurushito",
+      "Entrée du stand Tokyo-3 et enseigne Yurushito"
+    ],
+    "gal2": [
+      "Yurushito 人偶在攤位前迎賓",
+      "Yurushito 人偶在攤位前迎賓",
+      "Yurushito 人偶在摊位前迎宾",
+      "Yurushito costume greeting at the booth",
+      "ゆるしと着ぐるみのブース前グリーティング",
+      "유루시토 인형의 부스 앞 그리팅",
+      "Yurushito saludando ante el puesto",
+      "Yurushito accueillant devant le stand"
+    ],
+    "gal3": [
+      "攤位內真嗣、麗、明日香、真理與薰立牌",
+      "攤位內真嗣、麗、明日香、真理與薰立牌",
+      "摊位内真嗣、丽、明日香、真理与薰立牌",
+      "Booth standees of Shinji, Rei, Asuka, Mari and Kaworu",
+      "ブース内のシンジ・レイ・アスカ・マリ・カヲルスタンド",
+      "부스 안 신지·레이·아스카·마리·카오루 스탠드",
+      "Figuras de Shinji, Rei, Asuka, Mari y Kaworu en el puesto",
+      "Silhouettes de Shinji, Rei, Asuka, Mari et Kaworu au stand"
+    ],
+    "gal4": [
+      "Garrett 福音戰士配色爆谷包裝陳列",
+      "Garrett 福音戰士配色爆谷包裝陳列",
+      "Garrett 福音战士配色爆谷包装陈列",
+      "Garrett Evangelion-colour popcorn packages on display",
+      "ギャレットエヴァカラーポップコーン包装陳列",
+      "개릿 에바 색상 팝콘 패키지 진열",
+      "Envases de palomitas Garrett colores Evangelion expuestos",
+      "Paquets de pop-corn Garrett couleurs Evangelion exposés"
+    ],
+    "gal5": [
+      "Garrett 爆谷芝士凱爾特玉米與草莓芝士口味牌，各600日圓",
+      "Garrett 爆谷芝士凱爾特玉米與草莓芝士口味牌，各600日圓",
+      "Garrett 爆谷芝士凯尔特玉米与草莓芝士口味牌，各600日圆",
+      "Garrett popcorn cheese Celtic corn and strawberry cheese signs, ¥600 each",
+      "ギャレットポップコーン、チーズ＆ケルティックコーンとストロベリー＆チーズ各600円",
+      "개릿 팝콘 치즈 켈틱 콘과 스트로베리 치즈 표지, 각 600엔",
+      "Letreros Garrett queso maíz céltico y fresa queso, 600 yenes",
+      "Enseignes Garrett fromage maïs celtique et fraise fromage, 600 yens"
+    ],
+    "gal6": [
+      "Garrett 爆谷特別包裝五款陳列",
+      "Garrett 爆谷特別包裝五款陳列",
+      "Garrett 爆谷特别包装五款陈列",
+      "Garrett popcorn special packages, five designs displayed",
+      "ギャレットポップコーン特別パッケージ5種陳列",
+      "개릿 팝콘 특별 패키지 다섯 종 진열",
+      "Envases especiales Garrett, cinco diseños expuestos",
+      "Paquets spéciaux Garrett, cinq designs exposés"
+    ],
+    "gal7": [
+      "初號機雪糕與 Paletas 冰品菜單，雪糕350日圓",
+      "初號機雪糕與 Paletas 冰品菜單，雪糕350日圓",
+      "初号机雪糕与 Paletas 冰品菜单，雪糕350日圆",
+      "Unit-01 soft serve and Paletas menu, soft serve ¥350",
+      "初号機ソフトとパレタスメニュー、ソフト350円",
+      "초호기 소프트와 팔레타스 메뉴, 소프트 350엔",
+      "Menú helado Unidad-01 y Paletas, helado 350 yenes",
+      "Menu glace Unité-01 et Paletas, glace 350 yens"
+    ],
+    "gal8": [
+      "野呂陽菜手持初號機雪糕",
+      "野呂陽菜手持初號機雪糕",
+      "野吕阳菜手持初号机雪糕",
+      "Hina Noro holding Unit-01 soft serve",
+      "野呂陽菜と初号機ソフト",
+      "노로 히나와 초호기 소프트",
+      "Hina Noro con helado Unidad-01",
+      "Hina Noro avec glace Unité-01"
+    ],
+    "gal9": [
+      "攤位商品架，Yurushito 商品與手信",
+      "攤位商品架，Yurushito 商品與手信",
+      "摊位商品架，Yurushito 商品与手信",
+      "Booth shelves with Yurushito goods and souvenirs",
+      "ブース商品棚、ゆるしとグッズとお土産",
+      "부스 상품 선반, 유루시토 상품과 기념품",
+      "Estantes del puesto con productos Yurushito y recuerdos",
+      "Étagères du stand, produits Yurushito et souvenirs"
+    ],
+    "gal10": [
+      "野呂陽菜穿 ACDC RAG 聯動服在攤位",
+      "野呂陽菜穿 ACDC RAG 聯動服在攤位",
+      "野吕阳菜穿 ACDC RAG 联动服在摊位",
+      "Hina Noro in ACDC RAG collaboration outfit at the booth",
+      "野呂陽菜、ACDC RAGコラボ服でブースにて",
+      "노로 히나, ACDC RAG 콜라보 옷으로 부스에서",
+      "Hina Noro con ropa ACDC RAG en el puesto",
+      "Hina Noro en tenue ACDC RAG au stand"
+    ],
+    "gal11": [
+      "野呂陽菜一日店長在攤位櫃檯",
+      "野呂陽菜一日店長在攤位櫃檯",
+      "野吕阳菜一日店长在摊位柜台",
+      "Hina Noro as one-day booth manager at the counter",
+      "野呂陽菜、1日店長としてブースカウンターにて",
+      "노로 히나, 일일 점장으로 부스 카운터에서",
+      "Hina Noro como gerente por un día en el mostrador",
+      "Hina Noro gérante d'un jour au comptoir"
+    ],
+    "gal12": [
+      "Yurushito 舞台，野呂陽菜主持",
+      "Yurushito 舞台，野呂陽菜主持",
+      "Yurushito 舞台，野吕阳菜主持",
+      "Yurushito stage hosted by Hina Noro",
+      "ゆるしとステージ、野呂陽菜MC",
+      "유루시토 무대, 노로 히나 MC",
+      "Escenario Yurushito presentado por Hina Noro",
+      "Scène Yurushito animée par Hina Noro"
+    ],
+    "gal13": [
+      "初號機服裝 Kumamon 登上 Yurushito 舞台",
+      "初號機服裝 Kumamon 登上 Yurushito 舞台",
+      "初号机服装 Kumamon 登上 Yurushito 舞台",
+      "Kumamon in Unit-01 costume on the Yurushito stage",
+      "初号機コスチュームくまモン、ゆるしとステージに登場",
+      "초호기 코스튬 쿠마몬, 유루시토 무대 등장",
+      "Kumamon con traje Unidad-01 en el escenario Yurushito",
+      "Kumamon en costume Unité-01 sur la scène Yurushito"
+    ],
+    "gal14": [
+      "Yurushito 與初號機 Kumamon 同台",
+      "Yurushito 與初號機 Kumamon 同台",
+      "Yurushito 与初号机 Kumamon 同台",
+      "Yurushito and Unit-01 Kumamon together on stage",
+      "ゆるしとと初号機くまモン同台",
+      "유루시토와 초호기 쿠마몬 같은 무대",
+      "Yurushito y Kumamon Unidad-01 juntos en escena",
+      "Yurushito et Kumamon Unité-01 ensemble sur scène"
+    ],
+    "gal15": [
+      "Yurushito、Kumamon 與野呂陽菜舞台合影",
+      "Yurushito、Kumamon 與野呂陽菜舞台合影",
+      "Yurushito、Kumamon 与野吕阳菜舞台合影",
+      "Yurushito, Kumamon and Hina Noro on stage",
+      "ゆるしと、くまモン、野呂陽菜のステージ写真",
+      "유루시토, 쿠마몬, 노로 히나 무대 사진",
+      "Yurushito, Kumamon y Hina Noro en escena",
+      "Yurushito, Kumamon et Hina Noro sur scène"
+    ],
+    "gal16": [
+      "Yurushito 在會場迎賓被訪客包圍",
+      "Yurushito 在會場迎賓被訪客包圍",
+      "Yurushito 在会场迎宾被访客包围",
+      "Yurushito greeting surrounded by visitors",
+      "ゆるしとグリーティング、来場者に囲まれて",
+      "유루시토 그리팅, 방문객에 둘러싸여",
+      "Yurushito saludando rodeado de visitantes",
+      "Yurushito entouré de visiteurs"
+    ],
+    "gal17": [
+      "Yurushito 與兒童訪客合影",
+      "Yurushito 與兒童訪客合影",
+      "Yurushito 与儿童访客合影",
+      "Yurushito photographed with child visitors",
+      "ゆるしとと子どもの来場者",
+      "유루시토와 어린이 방문객",
+      "Yurushito fotografiado con niños visitantes",
+      "Yurushito photographié avec des enfants"
+    ],
+    "gal18": [
+      "Yurushito 在故鄉祭會場通道",
+      "Yurushito 在故鄉祭會場通道",
+      "Yurushito 在故乡祭会场通道",
+      "Yurushito in a Furusato Matsuri venue aisle",
+      "ゆるしと、ふるさと祭り会場通路にて",
+      "유루시토, 후루사토 마쓰리 회장 통로에서",
+      "Yurushito en un pasillo del recinto",
+      "Yurushito dans une allée du lieu"
+    ],
+    "gal19": [
+      "野呂陽菜手持 Garrett 爆谷入座觀看 EVA 祭",
+      "野呂陽菜手持 Garrett 爆谷入座觀看 EVA 祭",
+      "野吕阳菜手持 Garrett 爆谷入座观看 EVA 祭",
+      "Hina Noro seated with Garrett popcorn for the EVA Festival",
+      "野呂陽菜、ギャレットポップコーンを持ってエヴァ祭り観覧",
+      "노로 히나, 개릿 팝콘 들고 EVA 마쓰리 관람",
+      "Hina Noro sentada con palomitas Garrett para el Festival EVA",
+      "Hina Noro assise avec pop-corn Garrett pour le festival EVA"
+    ],
+    "gal20": [
+      "高橋洋子 EVA 祭舞台演唱",
+      "高橋洋子 EVA 祭舞台演唱",
+      "高桥洋子 EVA 祭舞台演唱",
+      "Yoko Takahashi singing on the EVA Festival stage",
+      "高橋洋子、エヴァ祭りステージで歌唱",
+      "타카하시 요코, EVA 마쓰리 무대 가창",
+      "Yoko Takahashi cantando en el Festival EVA",
+      "Yoko Takahashi chantant au festival EVA"
+    ],
+    "gal21": [
+      "高橋洋子與 TAIKO-LAB 和太鼓同台",
+      "高橋洋子與 TAIKO-LAB 和太鼓同台",
+      "高桥洋子与 TAIKO-LAB 和太鼓同台",
+      "Yoko Takahashi with TAIKO-LAB Japanese drums",
+      "高橋洋子とTAIKO-LAB和太鼓同台",
+      "타카하시 요코와 TAIKO-LAB 일본 북 같은 무대",
+      "Yoko Takahashi con tambores TAIKO-LAB",
+      "Yoko Takahashi avec tambours TAIKO-LAB"
+    ],
+    "gal22": [
+      "祭典舞者與和太鼓在 EVA 祭舞台",
+      "祭典舞者與和太鼓在 EVA 祭舞台",
+      "祭典舞者与和太鼓在 EVA 祭舞台",
+      "Festival dancers and Japanese drums on the EVA Festival stage",
+      "祭りの踊り手と和太鼓、エヴァ祭りステージ",
+      "축제 무용수와 일본 북, EVA 마쓰리 무대",
+      "Bailarines de festival y tambores en el Festival EVA",
+      "Danseurs de festival et tambours au festival EVA"
+    ],
+    "gal23": [
+      "高橋洋子演唱《魂之輪迴》特別映像舞台",
+      "高橋洋子演唱《魂之輪迴》特別映像舞台",
+      "高桥洋子演唱《魂之轮回》特别映像舞台",
+      "Yoko Takahashi singing Soul's Refrain with special footage",
+      "高橋洋子「魂のルフラン」特別映像ステージ",
+      "타카하시 요코 「혼의 르프랑」 특별 영상 무대",
+      "Yoko Takahashi cantando Soul's Refrain con imágenes especiales",
+      "Yoko Takahashi chantant Soul's Refrain avec images spéciales"
+    ]
+  },
+  "related": [
+    "news:eva-7404",
+    "news:eva-7887",
+    "collab:e253"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜報告東京巨蛋「故鄉祭東京」第3新東京市攤位，紀念2020年《新·福音戰士劇場版》上映。第12屆故鄉祭為期10日，匯聚全國祭典與地方美食，每年約40萬人參加，虛構城市參展為史上首次。</p><h4>詳情</h4><p>攤位與原宿熱門 Garrett 爆谷特別聯動，販售福音戰士機體配色口味爆谷及特別包裝，甜鹹口味令不少顧客難以抉擇。平日僅箱根えゔぁ屋供應的初號機雪糕與 Paletas 冰品亦特別在攤位販售。報告感謝到訪攤位的訪客。</p>",
-   "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜報告東京巨蛋「故鄉祭東京」第3新東京市攤位，紀念2020年《新·福音戰士劇場版》上映。第12屆故鄉祭為期10日，匯聚全國祭典同地方美食，每年約40萬人參加，虛構城市參展係史上首次。</p><h4>詳情</h4><p>攤位同原宿熱門 Garrett 爆谷特別聯動，賣福音戰士機體配色口味爆谷同特別包裝，甜鹹口味令唔少顧客難以抉擇。平日僅箱根えゔぁ屋供應嘅初號機雪糕同 Paletas 冰品亦特別喺攤位販售。報告感謝到訪攤位嘅訪客。</p>",
-   "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜报告东京巨蛋「故乡祭东京」第3新东京市摊位，纪念2020年《新·福音战士剧场版》上映。第12届故乡祭为期10日，汇聚全国祭典与地方美食，每年约40万人参加，虚构城市参展为史上首次。</p><h4>详情</h4><p>摊位与原宿热门 Garrett 爆米花特别联动，贩售福音战士机体配色口味爆米花及特别包装，甜咸口味令不少顾客难以抉择。平日仅箱根えゔぁ屋供应的初号机雪糕与 Paletas 冰品亦特别在摊位贩售。报告感谢到访摊位的访客。</p>",
-   "<h4>Overview</h4><p>Eva Info official reporter Hina Noro reported on the Tokyo-3 booth at Furusato Matsuri Tokyo in Tokyo Dome, marking Shin Evangelion's 2020 release. The 12th festival ran ten days gathering festivals and regional food nationwide, drawing about 400,000 visitors yearly, and a fictional city exhibiting was a first.</p><h4>Details</h4><p>The booth specially collaborated with Harajuku's popular Garrett Popcorn, selling Eva unit-colour flavours in special packaging, sweet and savoury choices leaving many customers undecided. Unit-01 soft serve and Paletas ice bars, normally only at Hakone Evaya, were also specially offered. The report thanked booth visitors.</p>",
-   "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜さんが、2020年『シン・エヴァンゲリオン劇場版』公開記念に東京ドーム『ふるさと祭り東京』へ出店した第3新東京市ブースをレポート。第12回ふるさと祭りは全国の祭と味が集まる10日間で毎年約40万人が参加し、架空都市の出店は史上初だった。</p><h4>詳細</h4><p>ブースでは原宿で人気のギャレットポップコーンと特別コラボし、エヴァ各機カラーのフレーバーと特別パッケージを販売、甘いものからしょっぱいものまで迷う客も多かった。普段箱根えゔぁ屋でしか食べられない初号機ソフトとパレタスアイスも特別に用意され、来場者への感謝が述べられた。</p>",
-   "<h4>개요</h4><p>에바인포 공식 리포터 노로 히나가 2020년 『신 에반게리온 극장판』 개봉 기념으로 도쿄돔 후루사토 마쓰리 도쿄에 출점한 제3신도쿄시 부스를 리포트. 제12회 후루사토 마쓰리는 전국 축제와 맛이 모이는 10일간으로 매년 약 40만 명이 참가하고 가상 도시 출점은 사상 처음이었다.</p><h4>상세</h4><p>부스에서는 하라주쿠 인기 개릿 팝콘과 특별 콜라보해 에바 각 기체 컬러 맛과 특별 패키지를 판매, 달콤한 것부터 짭짤한 것까지 고민하는 손님도 많았다. 평소 하코네 에바야에서만 먹을 수 있는 초호기 소프트와 팔레타스 아이스도 특별히 준비됐고 방문객에게 감사가 전해졌다.</p>",
-   "<h4>Resumen</h4><p>La reportera Hina Noro informó del puesto Tokyo-3 en Furusato Matsuri Tokyo en Tokyo Dome, por Shin Evangelion 2020. La 12.ª edición duró diez días con festivales y comida regional, unos 400.000 visitantes anuales, primera ciudad ficticia expositora.</p><h4>Detalles</h4><p>Colaboración especial con Garrett Popcorn de Harajuku, sabores colores Eva en paquete especial, dulces y salados que hacían dudar. Helado Unidad-01 y Paletas, normalmente solo en Hakone Evaya, también se ofrecieron. Agradecimiento a visitantes.</p>",
-   "<h4>Aperçu</h4><p>La reporter Hina Noro a rendu compte du stand Tokyo-3 au Furusato Matsuri Tokyo au Tokyo Dome, pour Shin Evangelion 2020. 12e édition, dix jours de festivals et cuisine régionale, environ 400 000 visiteurs annuels, première ville fictive exposante.</p><h4>Détails</h4><p>Collaboration spéciale Garrett Popcorn d'Harajuku, parfums couleurs Eva en emballage spécial, sucrés et salés faisant hésiter. Glace Unité-01 et Paletas, normalement uniquement à Hakone Evaya, aussi proposées. Remerciements aux visiteurs.</p>"
+  "images": [
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8b8cd9994a37b16ec0b9a5ff82d6749e.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b2ec22f8025d54b89b0ae2b164733cc5.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5daf6c2d90130192580aa25c09640d75.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d9d956edbf41acdb6140c01b1c539d35.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0e37ebd5498192745bf59c273ded404f.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b484bb430bd3c94c1668550567d260c3.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1c1b0a418696e717a6c7dfd7cc78f075.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9427b33f95f37222a22c63c73e740973.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-580417be6c2e09732cacfbd09d561537.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0ddeff4988b845cb00f434c189ed4d6c.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0bf20f43f33303376ea293aee0e1a227.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-88282ede68c750729f1dc7595061c021.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b607881a73e4081d46e855381516830.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-27a7bf3166d63f456824094dbe4bcb49.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-42c8942431efb4447e09e7fb554c5b96.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a956d241fa8efca8a30cdddc2db7d88a.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7fb3a458e081970794133bf9d7a35c48.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-15a9f47d166983d7b3a7b93dbb400c99.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0d0d089859b2ce25785a47af0c083a38.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8b27e78a51b742c6a37a4ce0cec17f08.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bcd1d0277450528ce7866f4d89176a5a.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c26f0f3c6f7ab96b6993dfc0d894f00d.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-ce7e6efc3d091ea2ad77ed713abc8216.webp",
+      "altKey": "gal23"
+    }
   ],
-  "d": [
-   "野呂陽菜報告東京巨蛋第12屆故鄉祭，虛構城市首次參展，Garrett 爆谷及箱根甜品熱賣。",
-   "野呂陽菜報告東京巨蛋第12屆故鄉祭，虛構城市首次參展，Garrett 爆谷同箱根甜品熱賣。",
-   "野吕阳菜报告东京巨蛋第12届故乡祭，虚构城市首次参展，Garrett 爆米花及箱根甜品热卖。",
-   "Hina Noro reports 12th Furusato Matsuri: first fictional city booth, Garrett popcorn.",
-   "野呂陽菜レポート、第12回ふるさと祭り、架空都市初出店、ギャレット人気。",
-   "노로 히나 리포트, 제12회 후루사토 마쓰리, 가상 도시 첫 출점, 개릿 인기.",
-   "Hina Noro informa: 12.º Furusato Matsuri, primera ciudad ficticia, palomitas Garrett.",
-   "Hina Noro : 12e Furusato Matsuri, première ville fictive, pop-corn Garrett."
-  ],
-  "p1": [
-   "日期／期間：2020-02-14",
-   "日期／期間：2020-02-14",
-   "日期／期间：2020-02-14",
-   "Date / Period: 2020-02-14",
-   "日付・期間：2020-02-14",
-   "날짜·기간：2020-02-14",
-   "Fecha / periodo: 2020-02-14",
-   "Date / période: 2020-02-14"
-  ]
- }
+  "coverage": {
+    "sourceImages": 24,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }
