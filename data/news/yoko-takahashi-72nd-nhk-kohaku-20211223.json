@@ -34,7 +34,7 @@
   "coverage": {
     "sourceImages": 2,
     "detailsChecked": true,
-    "imagesOmitted": "Existing portrait + ORICON host photo kept (2/2). ORICON HTTP 200 on 2026-12-26 batch62: raw HTML body/og image is the kept host photo (2219799...e.jpg), no new distinct image. NHK history page read timeout again; NHK image count not re-verified, none dropped."
+    "imagesOmitted": "Existing portrait + ORICON host photo kept (2/2). ORICON HTTP 200 re-verified batch62. NHK history page read timeout again 2026-12-26 batch63; Wayback CDX has only the NHK kouhaku shell page and topics.json captures that return 404/503 on replay, so NHK announcement detail/image count not re-verified first-party, none dropped."
   },
   "link": "https://www.nhk.or.jp/kouhaku/history/list.html",
   "source": "NHK紅白歌合戦ヒストリー",

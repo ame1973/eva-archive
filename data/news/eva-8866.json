@@ -1,88 +1,245 @@
 {
- "id": "eva-8866",
- "publishedAt": "2020-04-27",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8866",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-04-27"
-  }
- ],
- "category": "official",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士×怪物彈珠聯動第 4 彈 5 月 2 日正午起限期舉行 Evangelion × Monster Strike Collaboration Vol. 4 from Noon 2 May 【エヴァンゲリオン×モンスト】コラボ第4弾5月2日正午より開催決定|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/8866",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 4 月 27 日",
-   "2020 年 4 月 27 日",
-   "2020 年 4 月 27 日",
-   "27 Apr 2020",
-   "2020年4月27日",
-   "2020년 4월 27일",
-   "27 abr 2020",
-   "27 avr. 2020"
+  "id": "eva-8866",
+  "publishedAt": "2020-04-27",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-05-02",
+    "end": "2020-05-17"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8866",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-04-27"
+    }
   ],
-  "t": [
-   "福音戰士×怪物彈珠聯動第 4 彈 5 月 2 日正午起限期舉行",
-   "福音戰士×怪物彈珠聯動第 4 彈 5 月 2 日正午起限期舉行",
-   "福音战士×怪物弹珠联动第 4 弹 5 月 2 日正午起限期举行",
-   "Evangelion × Monster Strike Collaboration Vol. 4 from Noon 2 May",
-   "【エヴァンゲリオン×モンスト】コラボ第4弾5月2日正午より開催決定",
-   "【에반게리온×몬스토】 콜라보 제4탄 5월 2일 정오부터 개최 결정",
-   "Evangelion × Monster Strike vol. 4 desde el mediodía del 2 de mayo",
-   "Evangelion × Monster Strike vol. 4 dès midi le 2 mai"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "手機遊戲《怪物彈珠》福音戰士聯動第 4 彈於 2020 年 5 月 2 日正午至 5 月 17 日上午 11:59 限期舉行，歷代聯動任務亦復活。",
-   "手機遊戲《怪物彈珠》福音戰士聯動第 4 彈於 2020 年 5 月 2 日正午至 5 月 17 日上午 11:59 限期舉行，歷代聯動任務亦復活。",
-   "手机游戏《怪物弹珠》福音战士联动第 4 弹于 2020 年 5 月 2 日正午至 5 月 17 日上午 11:59 限期举行，历代联动任务亦复活。",
-   "Monster Strike's fourth Evangelion collaboration ran noon 2 May to 11:59 on 17 May 2020, reviving past collaboration quests.",
-   "スマホアプリ「モンスターストライク」コラボ第4弾が2020年5月2日12時～5月17日11時59分に開催され、過去クエストも復活した。",
-   "스마트폰 앱 '몬스터 스트라이크' 콜라보 제4탄이 2020년 5월 2일 12시~5월 17일 11시 59분 개최돼 과거 퀘스트도 부활했다.",
-   "La cuarta colaboración Evangelion de Monster Strike fue del 2 de mayo al mediodía al 17 de mayo de 2020, con misiones anteriores.",
-   "La quatrième collaboration Evangelion de Monster Strike a eu lieu du 2 mai midi au 17 mai 2020, quêtes passées de retour."
+  "search": "エヴァンゲリオン モンスト モンスターストライク Monster Strike コラボ第4弾 RADIO EVA EVA-EXTRA 使徒総選挙 まちがい探し 怪物彈珠 |cat.news",
+  "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-73fd0c35e1066cfa6b2e9a8854691e0e.webp",
+  "link": "https://www.eva-info.jp/8866",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 4 月 27 日",
+      "2020 年 4 月 27 日",
+      "2020 年 4 月 27 日",
+      "27 Apr 2020",
+      "2020年4月27日",
+      "2020년 4월 27일",
+      "27 abr 2020",
+      "27 avr. 2020"
+    ],
+    "t": [
+      "《福音戰士》×《怪物彈珠》聯動第4彈2020年5月2日正午起限期舉行",
+      "《福音戰士》×《怪物彈珠》聯動第4彈2020年5月2日正午起限期舉行",
+      "《福音战士》×《怪物弹珠》联动第4弹2020年5月2日正午起限期举行",
+      "Evangelion x Monster Strike Collaboration Vol. 4 from noon 2 May 2020",
+      "【エヴァンゲリオン×モンスト】コラボ第4弾5月2日正午より開催",
+      "에반게리온×몬스터 스트라이크 협업 제4탄 2020년 5월 2일 정오부터",
+      "Colaboración Evangelion x Monster Strike vol. 4 desde el mediodía del 2 de mayo de 2020",
+      "Collaboration Evangelion x Monster Strike vol. 4 dès midi le 2 mai 2020"
+    ],
+    "short": [
+      "手機遊戲《怪物彈珠》聯動第4彈於2020年5月2日（星期六）12:00至5月17日（星期日）11:59限期舉行，歷代聯動任務復活；事前活動抽 RADIO EVA 聯動商品共1,200名及10,000日圓禮品碼100名。",
+      "手機遊戲《怪物彈珠》聯動第4彈於2020年5月2日（星期六）12:00至5月17日（星期日）11:59限期舉行，歷代聯動任務復活；事前活動抽 RADIO EVA 聯動商品共1,200名及10,000日圓禮品碼100名。",
+      "手机游戏《怪物弹珠》联动第4弹于2020年5月2日（星期六）12:00至5月17日（星期日）11:59限期举行，历代联动任务复活；事前活动抽 RADIO EVA 联动商品共1,200名及10,000日圆礼品码100名。",
+      "Mobile game Monster Strike collaboration Vol. 4 ran from 12:00 on Saturday 2 May to 11:59 on Sunday 17 May 2020, with past collaboration quests returning; pre-campaigns gave RADIO EVA goods to 1,200 winners and ¥10,000 gift codes to 100.",
+      "スマホゲーム『モンスターストライク』コラボ第4弾は2020年5月2日（土）12:00〜5月17日（日）11:59に開催され、過去のコラボクエストも復活。事前キャンペーンでRADIO EVAグッズ合計1,200名、1万円分ギフトコード100名が当たった。",
+      "모바일 게임 몬스터 스트라이크 협업 제4탄은 2020년 5월 2일 토요일 12:00부터 5월 17일 일요일 11:59까지 열렸고 과거 협업 퀘스트가 부활했다. 사전 캠페인으로 RADIO EVA 굿즈 총 1,200명, 10,000엔 기프트 코드 100명이 당첨됐다.",
+      "La colaboración vol. 4 del juego móvil Monster Strike se celebró del sábado 2 de mayo a las 12:00 al domingo 17 de mayo de 2020 a las 11:59, con misiones anteriores de vuelta; las precampañas sortearon productos RADIO EVA para 1.200 ganadores y códigos de 10.000 yenes para 100.",
+      "La collaboration vol. 4 du jeu mobile Monster Strike a eu lieu du samedi 2 mai 12h00 au dimanche 17 mai 2020 11h59, avec le retour des anciennes quêtes ; les pré-campagnes ont offert des produits RADIO EVA à 1 200 gagnants et des codes de 10 000 yens à 100."
+    ],
+    "full": [
+      "<h4>概要</h4><p>手機遊戲《怪物彈珠》（モンスターストライク）《福音戰士》聯動第4彈於2020年5月2日（星期六）12:00（正午）至5月17日（星期日）11:59限期舉行，2020年4月27日（星期一）公布。第1至第3彈聯動活動任務同期限期復活。</p><h4>詳情</h4><p>新聯動限定角色：「兩人的願望 真嗣＆麗」、「WILLE 明日香＆真理」、「NERV 碇源堂＆冬月耕造」。第2彈登場的「麗×天草四郎」、「明日香×烏列爾（ウリエル）」、「薰×路西法」開放獸神化。</p><h4>詳情</h4><p>事前活動期間2020年4月27日（星期一）12:00至5月2日（星期六）11:59。活動一「找不到的話，你是笨蛋嗎!? 超難找不同」：以本聯動70體以上角色插圖玩找不同，結果分享至 Twitter，抽選共1,200名送 RADIO EVA 本聯動限定商品——聯動 T 恤1,000名、手提袋100名、連帽衫100名。經官方應用程式《EVA-EXTRA》內聯動橫幅進入可使用提示功能（EVA-EXTRA 基本免費、設應用內購買，4月27日12:00起可經其進入特設網站）。活動二「必須決定！怪物彈珠 No.1 使徒總選舉」：由本聯動12體使徒中選1體投票，參加者抽選100名送10,000日圓禮品碼；第1至3位使徒另於特設網站送特製壁紙。</p>",
+      "<h4>概要</h4><p>手機遊戲《怪物彈珠》（モンスターストライク）《福音戰士》聯動第4彈於2020年5月2日（星期六）12:00（正午）至5月17日（星期日）11:59限期舉行，2020年4月27日（星期一）公布。第1至第3彈聯動活動任務同期限期復活。</p><h4>詳情</h4><p>新聯動限定角色：「兩人的願望 真嗣＆麗」、「WILLE 明日香＆真理」、「NERV 碇源堂＆冬月耕造」。第2彈登場的「麗×天草四郎」、「明日香×烏列爾（ウリエル）」、「薰×路西法」開放獸神化。</p><h4>詳情</h4><p>事前活動期間2020年4月27日（星期一）12:00至5月2日（星期六）11:59。活動一「找不到的話，你是笨蛋嗎!? 超難找不同」：以本聯動70體以上角色插圖玩找不同，結果分享至 Twitter，抽選共1,200名送 RADIO EVA 本聯動限定商品——聯動 T 恤1,000名、手提袋100名、連帽衫100名。經官方應用程式《EVA-EXTRA》內聯動橫幅進入可使用提示功能（EVA-EXTRA 基本免費、設應用內購買，4月27日12:00起可經其進入特設網站）。活動二「必須決定！怪物彈珠 No.1 使徒總選舉」：由本聯動12體使徒中選1體投票，參加者抽選100名送10,000日圓禮品碼；第1至3位使徒另於特設網站送特製壁紙。</p>",
+      "<h4>概要</h4><p>手机游戏《怪物弹珠》（モンスターストライク）《福音战士》联动第4弹于2020年5月2日（星期六）12:00（正午）至5月17日（星期日）11:59限期举行，2020年4月27日（星期一）公布。第1至第3弹联动活动任务同期限期复活。</p><h4>详情</h4><p>新联动限定角色：“两人的愿望 真嗣＆丽”、“WILLE 明日香＆真理”、“NERV 碇源堂＆冬月耕造”。第2弹登场的“丽×天草四郎”、“明日香×乌列尔（ウリエル）”、“薰×路西法”开放兽神化。</p><h4>详情</h4><p>事前活动期间2020年4月27日（星期一）12:00至5月2日（星期六）11:59。活动一“找不到的话，你是笨蛋吗!? 超难找不同”：以本联动70体以上角色插图玩找不同，结果分享至 Twitter，抽选共1,200名送 RADIO EVA 本联动限定商品——联动 T 恤1,000名、手提袋100名、连帽衫100名。经官方应用程式《EVA-EXTRA》内联动横幅进入可使用提示功能（EVA-EXTRA 基本免费、设应用内购买，4月27日12:00起可经其进入特设网站）。活动二“必须决定！怪物弹珠 No.1 使徒总选举”：由本联动12体使徒中选1体投票，参加者抽选100名送10,000日圆礼品码；第1至3位使徒另于特设网站送特制壁纸。</p>",
+      "<h4>Overview</h4><p>Collaboration Vol. 4 between Evangelion and the mobile game Monster Strike ran for a limited time from 12:00 (noon) on Saturday 2 May to 11:59 on Sunday 17 May 2020, announced on Monday 27 April 2020. Collaboration event quests from Vols. 1 to 3 also returned for the period.</p><h4>Details</h4><p>New collaboration-exclusive characters: “Two Wishes Shinji & Rei”, “WILLE Asuka & Mari” and “NERV Gendo Ikari & Kozo Fuyutsuki”. Beast God evolution was unlocked for the Vol. 2 characters “Rei x Amakusa Shiro”, “Asuka x Uriel” and “Kaworu x Lucifer”.</p><h4>Details</h4><p>Pre-campaigns ran 12:00 on Monday 27 April to 11:59 on Saturday 2 May 2020. Campaign 1, an ultra-hard spot-the-difference game using artwork of over 70 characters in this collaboration: sharing the result on Twitter entered a draw for RADIO EVA collaboration-exclusive goods for 1,200 winners in total — T-shirts for 1,000, tote bags for 100 and hoodies for 100. Entering via the collaboration banner in the official EVA-EXTRA app (free to play with in-app purchases; special site accessible from it from 12:00 on 27 April) enabled a hint function. Campaign 2, the Monster Strike No.1 Angel election: voting for one of the 12 Angels in this collaboration entered a draw for ¥10,000 gift codes for 100 winners, with special wallpapers of the top three Angels on the special site.</p>",
+      "<h4>概要</h4><p>スマホアプリ『モンスターストライク』とのコラボ第4弾が2020年5月2日（土）12:00（正午）〜5月17日（日）11:59の期間限定で開催され、2020年4月27日（月）に発表された。第1弾〜第3弾のコラボイベントクエストも期間限定で再登場した。</p><h4>詳細</h4><p>新コラボ限定キャラクターは「ふたりの願い シンジ＆レイ」「WILLE アスカ＆マリ」「NERV 碇ゲンドウ＆冬月コウゾウ」。第2弾に登場した「レイ×天草四郎」「アスカ×ウリエル」「カヲル×ルシファー」の獣神化が解禁された。</p><h4>詳細</h4><p>事前キャンペーン期間は2020年4月27日（月）12:00〜5月2日（土）11:59。キャンペーン1「見つからないなんて、あんたバカぁ!? 超難関まちがい探し」は本コラボ登場70体以上のキャラクターイラストを使ったまちがい探しで、結果をTwitterでシェアすると抽選で合計1,200名にRADIO EVA本コラボ限定グッズ（Tシャツ1,000名、トートバッグ100名、パーカー100名）が当たった。公式アプリ『EVA-EXTRA』（基本無料・アプリ内課金あり、4月27日12:00以降特設サイトへ遷移可能）内のバナーから挑戦するとヒント機能が使えた。キャンペーン2「決めなきゃダメだ！モンストNo1.使徒総選挙」は本コラボの12体の使徒から1体を選んで投票し、抽選で100名に1万円分ギフトコード、1〜3位の使徒は特設サイトで特製壁紙が配布された。</p>",
+      "<h4>개요</h4><p>모바일 게임 몬스터 스트라이크와의 에반게리온 협업 제4탄이 2020년 5월 2일 토요일 12:00(정오)부터 5월 17일 일요일 11:59까지 기간 한정으로 열렸고, 2020년 4월 27일 월요일에 발표됐다. 제1탄부터 제3탄까지의 협업 이벤트 퀘스트도 기간 한정으로 재등장했다.</p><h4>상세</h4><p>신규 협업 한정 캐릭터는 「두 사람의 소원 신지&레이」, 「WILLE 아스카&마리」, 「NERV 이카리 겐도&후유츠키 코조」였다. 제2탄에 등장한 「레이×아마쿠사 시로」, 「아스카×우리엘」, 「카오루×루시퍼」의 수신화가 해금됐다.</p><h4>상세</h4><p>사전 캠페인 기간은 2020년 4월 27일 월요일 12:00부터 5월 2일 토요일 11:59까지였다. 캠페인 1은 본 협업 등장 캐릭터 70체 이상의 일러스트를 쓴 초난관 틀린그림찾기로, 결과를 Twitter에 공유하면 추첨으로 총 1,200명에게 RADIO EVA 본 협업 한정 굿즈(티셔츠 1,000명, 토트백 100명, 후디 100명)를 줬다. 공식 앱 EVA-EXTRA(기본 무료·인앱 구매 있음, 4월 27일 12:00 이후 특설 사이트 이동 가능)의 배너로 도전하면 힌트 기능을 쓸 수 있었다. 캠페인 2 「몬스트 No.1 사도 총선거」는 본 협업 사도 12체 중 1체를 골라 투표하면 추첨으로 100명에게 10,000엔 기프트 코드를 주고, 1~3위 사도는 특설 사이트에서 특제 배경화면을 배포했다.</p>",
+      "<h4>Resumen</h4><p>La colaboración vol. 4 entre Evangelion y el juego móvil Monster Strike se celebró por tiempo limitado del sábado 2 de mayo a las 12:00 (mediodía) al domingo 17 de mayo de 2020 a las 11:59, anunciada el lunes 27 de abril de 2020. Las misiones de colaboración de los vols. 1 a 3 también volvieron durante el periodo.</p><h4>Detalles</h4><p>Nuevos personajes exclusivos: «Dos deseos Shinji y Rei», «WILLE Asuka y Mari» y «NERV Gendo Ikari y Kozo Fuyutsuki». Se desbloqueó la evolución Dios Bestia de los personajes del vol. 2 «Rei x Amakusa Shiro», «Asuka x Uriel» y «Kaworu x Lucifer».</p><h4>Detalles</h4><p>Las precampañas fueron del lunes 27 de abril a las 12:00 al sábado 2 de mayo de 2020 a las 11:59. La campaña 1, un juego de encontrar diferencias muy difícil con ilustraciones de más de 70 personajes de esta colaboración: compartir el resultado en Twitter participaba en el sorteo de productos exclusivos RADIO EVA para 1.200 ganadores en total: camisetas para 1.000, bolsos tote para 100 y sudaderas con capucha para 100. Entrar desde el banner en la app oficial EVA-EXTRA (gratis con compras dentro de la app; sitio especial accesible desde las 12:00 del 27 de abril) activaba una función de pistas. La campaña 2, la elección del Ángel n.º 1: votar por uno de los 12 Ángeles participaba en el sorteo de códigos de 10.000 yenes para 100 ganadores, con fondos especiales de los tres primeros en el sitio especial.</p>",
+      "<h4>Aperçu</h4><p>La collaboration vol. 4 entre Evangelion et le jeu mobile Monster Strike a eu lieu pour une durée limitée du samedi 2 mai 12h00 (midi) au dimanche 17 mai 2020 11h59, annoncée le lundi 27 avril 2020. Les quêtes de collaboration des vols. 1 à 3 sont aussi revenues pendant la période.</p><h4>Détails</h4><p>Nouveaux personnages exclusifs : « Deux souhaits Shinji et Rei », « WILLE Asuka et Mari » et « NERV Gendo Ikari et Kozo Fuyutsuki ». L’évolution Dieu Bête a été débloquée pour les personnages du vol. 2 « Rei x Amakusa Shiro », « Asuka x Uriel » et « Kaworu x Lucifer ».</p><h4>Détails</h4><p>Les pré-campagnes ont eu lieu du lundi 27 avril 12h00 au samedi 2 mai 2020 11h59. Campagne 1, un jeu des différences très difficile avec les illustrations de plus de 70 personnages de cette collaboration : partager le résultat sur Twitter participait au tirage de produits exclusifs RADIO EVA pour 1 200 gagnants au total — T-shirts pour 1 000, tote bags pour 100 et sweats à capuche pour 100. Passer par la bannière dans l’application officielle EVA-EXTRA (gratuite avec achats intégrés ; site spécial accessible dès le 27 avril 12h00) activait une fonction d’indice. Campagne 2, l’élection de l’Ange n°1 : voter pour un des 12 Anges participait au tirage de codes de 10 000 yens pour 100 gagnants, avec fonds d’écran spéciaux des trois premiers sur le site spécial.</p>"
+    ],
+    "d": [
+      "手機遊戲《怪物彈珠》聯動第4彈於2020年5月2日（星期六）12:00至5月17日（星期日）11:59限期舉行，歷代聯動任務復活；事前活動抽 RADIO EVA 聯動商品共1,200名及10,000日圓禮品碼100名。",
+      "手機遊戲《怪物彈珠》聯動第4彈於2020年5月2日（星期六）12:00至5月17日（星期日）11:59限期舉行，歷代聯動任務復活；事前活動抽 RADIO EVA 聯動商品共1,200名及10,000日圓禮品碼100名。",
+      "手机游戏《怪物弹珠》联动第4弹于2020年5月2日（星期六）12:00至5月17日（星期日）11:59限期举行，历代联动任务复活；事前活动抽 RADIO EVA 联动商品共1,200名及10,000日圆礼品码100名。",
+      "Mobile game Monster Strike collaboration Vol. 4 ran from 12:00 on Saturday 2 May to 11:59 on Sunday 17 May 2020, with past collaboration quests returning; pre-campaigns gave RADIO EVA goods to 1,200 winners and ¥10,000 gift codes to 100.",
+      "スマホゲーム『モンスターストライク』コラボ第4弾は2020年5月2日（土）12:00〜5月17日（日）11:59に開催され、過去のコラボクエストも復活。事前キャンペーンでRADIO EVAグッズ合計1,200名、1万円分ギフトコード100名が当たった。",
+      "모바일 게임 몬스터 스트라이크 협업 제4탄은 2020년 5월 2일 토요일 12:00부터 5월 17일 일요일 11:59까지 열렸고 과거 협업 퀘스트가 부활했다. 사전 캠페인으로 RADIO EVA 굿즈 총 1,200명, 10,000엔 기프트 코드 100명이 당첨됐다.",
+      "La colaboración vol. 4 del juego móvil Monster Strike se celebró del sábado 2 de mayo a las 12:00 al domingo 17 de mayo de 2020 a las 11:59, con misiones anteriores de vuelta; las precampañas sortearon productos RADIO EVA para 1.200 ganadores y códigos de 10.000 yenes para 100.",
+      "La collaboration vol. 4 du jeu mobile Monster Strike a eu lieu du samedi 2 mai 12h00 au dimanche 17 mai 2020 11h59, avec le retour des anciennes quêtes ; les pré-campagnes ont offert des produits RADIO EVA à 1 200 gagnants et des codes de 10 000 yens à 100."
+    ],
+    "p1": [
+      "聯動期間：2020-05-02 12:00–05-17 11:59",
+      "聯動期間：2020-05-02 12:00–05-17 11:59",
+      "联动期间：2020-05-02 12:00–05-17 11:59",
+      "Period: 2 May 2020 12:00–17 May 11:59",
+      "期間：2020-05-02 12:00〜05-17 11:59",
+      "기간: 2020-05-02 12:00–05-17 11:59",
+      "Periodo: 2 may 2020 12:00–17 may 11:59",
+      "Période : 2 mai 2020 12h00–17 mai 11h59"
+    ],
+    "p2": [
+      "事前活動：2020-04-27 12:00–05-02 11:59",
+      "事前活動：2020-04-27 12:00–05-02 11:59",
+      "事前活动：2020-04-27 12:00–05-02 11:59",
+      "Pre-campaigns: 27 Apr 2020 12:00–2 May 11:59",
+      "事前キャンペーン：2020-04-27 12:00〜05-02 11:59",
+      "사전 캠페인: 2020-04-27 12:00–05-02 11:59",
+      "Precampañas: 27 abr 2020 12:00–2 may 11:59",
+      "Pré-campagnes : 27 avr. 2020 12h00–2 mai 11h59"
+    ],
+    "alt": [
+      "聯動第4彈主視覺",
+      "聯動第4彈主視覺",
+      "联动第4弹主视觉",
+      "Collaboration Vol. 4 key visual",
+      "コラボ第4弾キービジュアル",
+      "협업 제4탄 키 비주얼",
+      "Visual principal de la colaboración vol. 4",
+      "Visuel principal de la collaboration vol. 4"
+    ],
+    "gal1": [
+      "兩人的願望 真嗣＆麗",
+      "兩人的願望 真嗣＆麗",
+      "两人的愿望 真嗣＆丽",
+      "Two Wishes Shinji & Rei",
+      "ふたりの願い シンジ＆レイ",
+      "두 사람의 소원 신지&레이",
+      "Dos deseos Shinji y Rei",
+      "Deux souhaits Shinji et Rei"
+    ],
+    "gal2": [
+      "WILLE 明日香＆真理",
+      "WILLE 明日香＆真理",
+      "WILLE 明日香＆真理",
+      "WILLE Asuka & Mari",
+      "WILLE アスカ＆マリ",
+      "WILLE 아스카&마리",
+      "WILLE Asuka y Mari",
+      "WILLE Asuka et Mari"
+    ],
+    "gal3": [
+      "NERV 碇源堂＆冬月耕造",
+      "NERV 碇源堂＆冬月耕造",
+      "NERV 碇源堂＆冬月耕造",
+      "NERV Gendo Ikari & Kozo Fuyutsuki",
+      "NERV 碇ゲンドウ＆冬月コウゾウ",
+      "NERV 이카리 겐도&후유츠키 코조",
+      "NERV Gendo Ikari y Kozo Fuyutsuki",
+      "NERV Gendo Ikari et Kozo Fuyutsuki"
+    ],
+    "gal4": [
+      "麗×天草四郎 獸神化",
+      "麗×天草四郎 獸神化",
+      "丽×天草四郎 兽神化",
+      "Rei x Amakusa Shiro Beast God evolution",
+      "レイ×天草四郎 獣神化",
+      "레이×아마쿠사 시로 수신화",
+      "Rei x Amakusa Shiro evolución Dios Bestia",
+      "Rei x Amakusa Shiro évolution Dieu Bête"
+    ],
+    "gal5": [
+      "明日香×烏列爾 獸神化",
+      "明日香×烏列爾 獸神化",
+      "明日香×乌列尔 兽神化",
+      "Asuka x Uriel Beast God evolution",
+      "アスカ×ウリエル 獣神化",
+      "아스카×우리엘 수신화",
+      "Asuka x Uriel evolución Dios Bestia",
+      "Asuka x Uriel évolution Dieu Bête"
+    ],
+    "gal6": [
+      "薰×路西法 獸神化",
+      "薰×路西法 獸神化",
+      "薰×路西法 兽神化",
+      "Kaworu x Lucifer Beast God evolution",
+      "カヲル×ルシファー 獣神化",
+      "카오루×루시퍼 수신화",
+      "Kaworu x Lucifer evolución Dios Bestia",
+      "Kaworu x Lucifer évolution Dieu Bête"
+    ],
+    "gal7": [
+      "RADIO EVA 聯動 T 恤",
+      "RADIO EVA 聯動 T 恤",
+      "RADIO EVA 联动 T 恤",
+      "RADIO EVA collaboration T-shirt",
+      "RADIO EVAコラボTシャツ",
+      "RADIO EVA 협업 티셔츠",
+      "Camiseta de colaboración RADIO EVA",
+      "T-shirt de collaboration RADIO EVA"
+    ],
+    "gal8": [
+      "RADIO EVA 聯動手提袋",
+      "RADIO EVA 聯動手提袋",
+      "RADIO EVA 联动手提袋",
+      "RADIO EVA collaboration tote bag",
+      "RADIO EVAコラボトートバッグ",
+      "RADIO EVA 협업 토트백",
+      "Bolso tote de colaboración RADIO EVA",
+      "Tote bag de collaboration RADIO EVA"
+    ],
+    "gal9": [
+      "RADIO EVA 聯動連帽衫",
+      "RADIO EVA 聯動連帽衫",
+      "RADIO EVA 联动连帽衫",
+      "RADIO EVA collaboration hoodie",
+      "RADIO EVAコラボパーカー",
+      "RADIO EVA 협업 후디",
+      "Sudadera con capucha de colaboración RADIO EVA",
+      "Sweat à capuche de collaboration RADIO EVA"
+    ]
+  },
+  "related": [
+    "eva-8881",
+    "monster-strike-evangelion-vol4-taiwan-20200430",
+    "collab:gm21"
   ],
-  "full": [
-   "<h4>概要</h4><p>手機遊戲《怪物彈珠》福音戰士聯動第 4 彈於 2020 年 5 月 2 日正午至 5 月 17 日上午 11:59 限期舉行，歷代聯動任務亦復活。</p><h4>詳情</h4><p>新角色包括「兩人的願望 真嗣＆麗」「WILLE 明日香＆真理」「NERV 碇源堂＆冬月耕造」，第二彈三名角色開放獸神化；事前活動抽 RADIO EVA 聯動 T 恤、手提袋、連帽衫等共 1,200 名。</p>",
-   "<h4>概要</h4><p>手機遊戲《怪物彈珠》福音戰士聯動第 4 彈於 2020 年 5 月 2 日正午至 5 月 17 日上午 11:59 限期舉行，歷代聯動任務亦復活。</p><h4>詳情</h4><p>新角色包括「兩人嘅願望 真嗣＆麗」「WILLE 明日香＆真理」「NERV 碇源堂＆冬月耕造」，第二彈三名角色開放獸神化；事前活動抽 RADIO EVA 聯動 T 恤、手提袋、連帽衫等共 1,200 名。</p>",
-   "<h4>概要</h4><p>手机游戏《怪物弹珠》福音战士联动第 4 弹于 2020 年 5 月 2 日正午至 5 月 17 日上午 11:59 限期举行，历代联动任务亦复活。</p><h4>详情</h4><p>新角色包括「两人的愿望 真嗣＆丽」「WILLE 明日香＆真理」「NERV 碇源堂＆冬月耕造」，第二弹三名角色开放兽神化；事前活动抽 RADIO EVA 联动 T 恤、手提袋、连帽衫等共 1,200 名。</p>",
-   "<h4>Overview</h4><p>Monster Strike's fourth Evangelion collaboration ran noon 2 May to 11:59 on 17 May 2020, reviving past collaboration quests.</p><h4>Details</h4><p>New units included Shinji & Rei, WILLE Asuka & Mari and NERV Gendo & Fuyutsuki, with beast-god evolutions for vol. 2 units; pre-campaigns gave RADIO EVA goods to 1,200 winners.</p>",
-   "<h4>概要</h4><p>スマホアプリ「モンスターストライク」コラボ第4弾が2020年5月2日12時～5月17日11時59分に開催され、過去クエストも復活した。</p><h4>詳細</h4><p>「ふたりの願い シンジ＆レイ」「WILLE アスカ＆マリ」「NERV 碇ゲンドウ＆冬月コウゾウ」が登場し第2弾キャラの獣神化も解禁、事前キャンペーンでRADIO EVAグッズが合計1,200名に当たった。</p>",
-   "<h4>개요</h4><p>스마트폰 앱 '몬스터 스트라이크' 콜라보 제4탄이 2020년 5월 2일 12시~5월 17일 11시 59분 개최돼 과거 퀘스트도 부활했다.</p><h4>상세</h4><p>'두 사람의 소원 신지&레이', 'WILLE 아스카&마리', 'NERV 이카리 겐도&후유츠키 코조'가 등장하고 제2탄 캐릭터 수신화도 해금, 사전 캠페인으로 RADIO EVA 굿즈가 합계 1,200명에게 당첨됐다.</p>",
-   "<h4>Resumen</h4><p>La cuarta colaboración Evangelion de Monster Strike fue del 2 de mayo al mediodía al 17 de mayo de 2020, con misiones anteriores.</p><h4>Detalles</h4><p>Nuevas unidades Shinji & Rei, Asuka & Mari WILLE y Gendo & Fuyutsuki, evoluciones del vol. 2 y premios RADIO EVA para 1.200 ganadores.</p>",
-   "<h4>Aperçu</h4><p>La quatrième collaboration Evangelion de Monster Strike a eu lieu du 2 mai midi au 17 mai 2020, quêtes passées de retour.</p><h4>Détails</h4><p>Nouvelles unités Shinji & Rei, Asuka & Mari WILLE et Gendo & Fuyutsuki, évolutions du vol. 2 et lots RADIO EVA pour 1 200 gagnants.</p>"
+  "images": [
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3d210852e77633b41dabd66a61372913.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d241e8c358c89cf404199842c4b2399f.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9cf26ab4c378dd3ee4d0c11f0772d157.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1997b768d1db9704d4415cc52bbe14ba.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6e8e97d88454dda41df71c0931091d61.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1df7c1b012796ca32092c3d3b35fc037.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9a4faf935abc4c4241ddf0d44adfef54.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d2a1cc0e32480ea2ea9a6375622af135.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-196300dc3c629622b9f213cc5a5e6c42.webp",
+      "altKey": "gal9"
+    }
   ],
-  "d": [
-   "手機遊戲《怪物彈珠》福音戰士聯動第 4 彈於 2020 年 5 月 2 日正午至 5 月 17 日上午 11:59 限期舉行，歷代聯動任務亦復活。",
-   "手機遊戲《怪物彈珠》福音戰士聯動第 4 彈於 2020 年 5 月 2 日正午至 5 月 17 日上午 11:59 限期舉行，歷代聯動任務亦復活。",
-   "手机游戏《怪物弹珠》福音战士联动第 4 弹于 2020 年 5 月 2 日正午至 5 月 17 日上午 11:59 限期举行，历代联动任务亦复活。",
-   "Monster Strike's fourth Evangelion collaboration ran noon 2 May to 11:59 on 17 May 2020, reviving past collaboration quests.",
-   "スマホアプリ「モンスターストライク」コラボ第4弾が2020年5月2日12時～5月17日11時59分に開催され、過去クエストも復活した。",
-   "스마트폰 앱 '몬스터 스트라이크' 콜라보 제4탄이 2020년 5월 2일 12시~5월 17일 11시 59분 개최돼 과거 퀘스트도 부활했다.",
-   "La cuarta colaboración Evangelion de Monster Strike fue del 2 de mayo al mediodía al 17 de mayo de 2020, con misiones anteriores.",
-   "La quatrième collaboration Evangelion de Monster Strike a eu lieu du 2 mai midi au 17 mai 2020, quêtes passées de retour."
-  ],
-  "p1": [
-   "日期／期間：2020-04-27",
-   "日期／期間：2020-04-27",
-   "日期／期间：2020-04-27",
-   "Date / Period: 2020-04-27",
-   "日付・期間：2020-04-27",
-   "날짜·기간：2020-04-27",
-   "Fecha / periodo: 2020-04-27",
-   "Date / période: 2020-04-27"
-  ]
- },
- "related": [
-  "eva-8881",
-  "monster-strike-evangelion-vol4-taiwan-20200430",
-  "collab:gm21"
- ]
+  "coverage": {
+    "sourceImages": 10,
+    "detailsChecked": true,
+    "imagesOmitted": "og:image 0427title_monst_top.jpg is a near-duplicate crop of the main visual; counted once. Related/ranking thumbnails excluded."
+  },
+  "updatedAt": "2026-12-26"
 }
