@@ -152,37 +152,36 @@ export function checkPagination({ ok, read, exists, requote, LANGS, NEWS_PAGES, 
           ),
         `${lang} news year jumps match data-derived start pages`,
       );
-      /* Unfiltered listing is all years on every page: no year
-         link is marked current (the All-years chip is, asserted
-         below) — the year section a page falls in must never
-         read as a selected year filter. */
+      /* Unfiltered the year row is jump navigation only: no chip
+         is marked current — neither a year (the section a page
+         falls in must never read as a selected filter) nor the
+         Latest chip (asserted below). */
       ok(
         links.every((l) => !l.rest.includes('aria-current')),
-        `${lang} news page 1 marks no year current (unfiltered)`,
+        `${lang} news page 1 marks no year current (jump mode)`,
       );
     }
 
-    /* Deep page: same — unfiltered, so no year section marker. */
+    /* Deep page: same jump mode — no chip marked current. */
     const deep = expectedYears[Math.floor(expectedYears.length / 2)];
     const deepHtml = requote(read(`zh-Hant/news/${deep.page}/index.html`));
     ok(
       yearLinks(deepHtml).every((l) => !l.rest.includes('aria-current')) &&
         deepHtml.includes(
-          '<a href="/zh-Hant/news/" data-year="all" data-year-page="1" aria-current="true">',
+          '<a href="/zh-Hant/news/" data-year="all" data-year-page="1"><span data-yearalllabel>',
         ),
-      `zh-Hant news page ${deep.page} marks All years current, no year`,
+      `zh-Hant news page ${deep.page} marks no chip current (jump mode)`,
     );
 
     /* Collapsed year row (2026-12-20): native details, closed by
-       default, summary carries the localised label plus the actual
-       year-filter scope (All years when unfiltered, any page);
-       links stay in the static HTML. */
-    const yearLabels = JSON.parse(
+       default. Static pages are unfiltered jump mode, so the
+       summary is the jump label alone — no value suffix, no year
+       section, no All years; links stay in the static HTML. */
+    const i18n = JSON.parse(
       fs.readFileSync('data/i18n/behind-news-quiz.json', 'utf8'),
-    )['nw.yearLabel'];
-    const yearAllLabels = JSON.parse(
-      fs.readFileSync('data/i18n/behind-news-quiz.json', 'utf8'),
-    )['nw.yearAll'];
+    );
+    const yearJumpLabels = i18n['nw.yearJump'];
+    const yearLatestLabels = i18n['nw.yearLatest'];
     const labelIndex = {
       'zh-Hant': 0,
       'zh-Hans': 2,
@@ -201,20 +200,21 @@ export function checkPagination({ ok, read, exists, requote, LANGS, NEWS_PAGES, 
       );
       ok(
         html.includes(
-          `<summary><span>${yearLabels[labelIndex[lang]]}</span> · <span data-yearcurrent>${yearAllLabels[labelIndex[lang]]}</span></summary>`,
-        ),
-        `${lang} news year summary label + All years (unfiltered)`,
+          `<summary><span data-yearlabel>${yearJumpLabels[labelIndex[lang]]}</span></summary>`,
+        ) && !html.includes('data-yearcurrent'),
+        `${lang} news year summary is jump label only (unfiltered)`,
       );
     }
     ok(
       deepHtml.includes(
-        `<span data-yearcurrent>${yearAllLabels[labelIndex['zh-Hant']]}</span>`,
-      ),
-      `zh-Hant news page ${deep.page} summary shows All years (unfiltered)`,
+        `<summary><span data-yearlabel>${yearJumpLabels[labelIndex['zh-Hant']]}</span></summary>`,
+      ) && !deepHtml.includes('data-yearcurrent'),
+      `zh-Hant news page ${deep.page} summary is jump label only`,
     );
 
-    /* Year as third filter dimension: All-years chip first (marked
-       current while unfiltered), static hrefs kept; shared.json
+    /* Year as third filter dimension once filtered: Latest chip
+       first while unfiltered (jump back to page 1, unmarked),
+       static hrefs kept; shared.json
        carries only year position ranges (no third set of filter
        lists), and intersecting a category x region list with a
        range matches the data-derived count. */
@@ -222,9 +222,9 @@ export function checkPagination({ ok, read, exists, requote, LANGS, NEWS_PAGES, 
       const html = read(`${prefix(lang)}news/index.html`);
       ok(
         html.includes(
-          `<a href="/${prefix(lang)}news/" data-year="all" data-year-page="1" aria-current="true"><span>${yearAllLabels[labelIndex[lang]]}</span></a>`,
+          `<a href="/${prefix(lang)}news/" data-year="all" data-year-page="1"><span data-yearalllabel>${yearLatestLabels[labelIndex[lang]]}</span></a>`,
         ),
-        `${lang} news year row All-years chip current with localised label`,
+        `${lang} news year row Latest chip unmarked with localised label`,
       );
     }
     const shared = JSON.parse(read('data/list/news/shared.json'));

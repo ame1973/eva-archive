@@ -340,29 +340,35 @@ export const NEWS_YEAR_STARTS: NewsYearStart[] = newsYearStarts(
 /** Year row for the news listing: one static link per year to
  *  the page where that year starts, so historical records are a
  *  few clicks from the homepage instead of dozens of pager steps.
- *  Year is also the third filter dimension: with a category or
- *  region selected, the runtime intercepts these links and
- *  filters by year instead of navigating (data-year); the static
- *  hrefs stay for the unfiltered jump and for crawlers.
- *  Every static listing page is unfiltered (all years), whatever
- *  page it is, so the summary and the aria-current marker always
- *  name All years — never the year section the page happens to
- *  fall in, which reads as if that year were selected. The
- *  runtime re-marks only when a year filter is actually active.
- *  Hrefs are localised by lib/localize.ts. */
+ *  The row has two modes with different wording. Unfiltered it
+ *  is jump navigation only: the summary reads just "Jump to
+ *  year" with no suffix and no chip is marked current — the
+ *  year section a page falls in is never shown, since naming
+ *  it reads as if that year were filtered, and naming All
+ *  years reads as a filter state that never changes on jump.
+ *  With a category or region selected, year becomes the third
+ *  filter dimension: the runtime intercepts these links and
+ *  filters by year instead of navigating (data-year), and only
+ *  then does the summary name the filter and its selected
+ *  year. The first chip likewise reads Latest (jump back to
+ *  page 1) unfiltered and All years (clear the year filter)
+ *  filtered; the runtime syncs both labels per mode on every
+ *  render. Static hrefs stay for the unfiltered jump and for
+ *  crawlers. Hrefs are localised by lib/localize.ts. */
 export function newsYearNavHtml(): string {
   const href = (n: number) => (n <= 1 ? '/news/' : `/news/${n}/`);
   const links =
-    `<a href="/news/" data-year="all" data-year-page="1" aria-current="true"><span data-i18n="nw.yearAll">All years</span></a>` +
+    `<a href="/news/" data-year="all" data-year-page="1"><span data-yearalllabel data-i18n="nw.yearLatest">Latest</span></a>` +
     NEWS_YEAR_STARTS.map(
       (s) =>
         `<a href="${href(s.page)}" data-year="${s.year}" data-year-page="${s.page}">${s.year}</a>`,
     ).join('');
   /* Collapsed by default (native details: opens without JS, the
      year links stay in the static HTML for crawlers, click depth
-     unchanged). The summary names the actual year-filter scope;
-     unfiltered that is All years on every page. */
-  return `<details class="newsyearnav" data-newsyears><summary><span data-i18n="nw.yearLabel">Browse news by year</span> · <span data-yearcurrent data-i18n="nw.yearAll">All years</span></summary><nav class="newsyearlinks" aria-label="Browse news by year" data-i18n-aria="nw.yearLabel">${links}</nav></details>`;
+     unchanged). Every static listing page is unfiltered, so the
+     summary is the jump label alone, with no value suffix; the
+     runtime adds the filter value span only in filtered mode. */
+  return `<details class="newsyearnav" data-newsyears><summary><span data-yearlabel data-i18n="nw.yearJump">Jump to year</span></summary><nav class="newsyearlinks" aria-label="Jump to year" data-i18n-aria="nw.yearJump">${links}</nav></details>`;
 }
 
 /** Server-rendered pager links (real URLs, so pagination works

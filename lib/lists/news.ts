@@ -183,14 +183,17 @@ function renderPager(): void {
       aria: t('nw.pageForward20'),
     });
   });
-  /* Year row: third filter dimension, always visible. The marker
-     and summary name the actual year-filter scope: the selected
-     year in a filtered view, All years otherwise — unfiltered
-     browsing is all years on every page, so the year section a
-     page falls in is never marked as if selected (matching the
-     server-rendered marker in lib/news.ts). Filtered views also
-     dim years with no records under the current category x
-     region. */
+  /* Year row: always visible, two modes with different wording
+     (matching the server render in lib/news.ts). Unfiltered it
+     is jump navigation: summary is the jump label alone, no
+     chip is marked current, and the first chip reads Latest.
+     Filtered (category or region selected) year is the third
+     filter dimension: summary names the filter plus the
+     selected year (or All years), the selected chip is marked
+     current, the first chip reads All years, and years with no
+     records under the current category x region are dimmed.
+     Synced from the mode on every render, so switching modes
+     in either direction relabels the row. */
   document.querySelectorAll<HTMLElement>('[data-newsyears]').forEach((nav) => {
     nav.hidden = false;
     const filtered = newsFiltered();
@@ -201,7 +204,7 @@ function renderPager(): void {
         : null;
     links.forEach((a) => {
       const year = a.dataset.year!;
-      const current = filtered ? year === newsYear : year === 'all';
+      const current = filtered && year === newsYear;
       if (current) a.setAttribute('aria-current', 'true');
       else a.removeAttribute('aria-current');
       let empty = false;
@@ -216,10 +219,31 @@ function renderPager(): void {
       if (empty) a.setAttribute('aria-disabled', 'true');
       else a.removeAttribute('aria-disabled');
     });
-    const currentEl = nav.querySelector('[data-yearcurrent]');
-    if (currentEl) {
-      currentEl.textContent =
-        filtered && newsYear !== 'all' ? newsYear : t('nw.yearAll');
+    const modeLabel = t(filtered ? 'nw.yearFilter' : 'nw.yearJump');
+    const labelEl = nav.querySelector('[data-yearlabel]');
+    if (labelEl) labelEl.textContent = modeLabel;
+    nav
+      .querySelector('.newsyearlinks')
+      ?.setAttribute('aria-label', modeLabel);
+    const allLabelEl = nav.querySelector('[data-yearalllabel]');
+    if (allLabelEl) {
+      allLabelEl.textContent = t(filtered ? 'nw.yearAll' : 'nw.yearLatest');
+    }
+    /* The selected-year suffix exists only in filter mode; in
+       jump mode the summary carries no value at all. */
+    const summary = nav.querySelector('summary');
+    let currentEl = nav.querySelector('[data-yearcurrent]');
+    if (filtered && summary) {
+      if (!currentEl) {
+        currentEl = document.createElement('span');
+        currentEl.setAttribute('data-yearcurrent', '');
+        summary.append(currentEl);
+      }
+      currentEl.textContent = ` · ${
+        newsYear === 'all' ? t('nw.yearAll') : newsYear
+      }`;
+    } else if (currentEl) {
+      currentEl.remove();
     }
   });
   document.querySelectorAll('[data-newspageinfo]').forEach((el) => {

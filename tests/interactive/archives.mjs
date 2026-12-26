@@ -21,11 +21,17 @@ export async function checkArchives({ page, goto, ok }) {
   /* ---- news category + region filters ---- */
   await goto('/news/');
   await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
-  /* Unfiltered listing is all years: the year summary says so,
-     never the newest year section the first page falls in. */
+  /* Unfiltered the year row is jump navigation: summary is the
+     jump label alone (no year section, no All years), the first
+     chip reads Latest, and no chip is marked current. */
   ok(
-    (await page.locator('[data-yearcurrent]').textContent()) === 'All years',
-    'news year summary shows All years when unfiltered',
+    (await page.locator('[data-newsyears] summary').textContent()).trim() ===
+      'Jump to year' &&
+      (await page
+        .locator('[data-newsyears] a[data-year="all"]')
+        .textContent()).trim() === 'Latest' &&
+      (await page.locator('[data-newsyears] [aria-current]').count()) === 0,
+    'news year row jump mode when unfiltered',
   );
   ok(true, 'news cards get bookmark buttons (share chunk loaded)');
   ok(
@@ -54,6 +60,22 @@ export async function checkArchives({ page, goto, ok }) {
   );
   await page.waitForSelector('.newscard', { timeout: 15000 });
   ok(true, 'news category filter loads shard cards');
+  /* Entering filter mode relabels the year row: filter summary
+     with All years selected, first chip reads All years. */
+  await page.waitForFunction(
+    () =>
+      document
+        .querySelector('[data-newsyears] summary')
+        .textContent.trim() === 'Year filter · All years',
+    null,
+    { timeout: 15000 },
+  );
+  ok(
+    (await page
+      .locator('[data-newsyears] a[data-year="all"]')
+      .textContent()).trim() === 'All years',
+    'news year row filter mode after category filter',
+  );
   await page.click('button[data-regionfilter="cn"]');
   await page.waitForFunction(
     () => location.search.includes('region=cn'),
@@ -95,8 +117,9 @@ export async function checkArchives({ page, goto, ok }) {
     'news cat+region+year filter shows only that year',
   );
   ok(
-    (await page.locator('[data-yearcurrent]').textContent()) === '2025',
-    'news year summary shows selected year',
+    (await page.locator('[data-newsyears] summary').textContent()).trim() ===
+      'Year filter · 2025',
+    'news year summary shows selected year filter',
   );
   /* Changing region keeps the year. */
   await page.click('button[data-regionfilter="hk"]');
@@ -123,7 +146,8 @@ export async function checkArchives({ page, goto, ok }) {
   await page.waitForTimeout(600);
   ok(true, 'news clearing year keeps cat+region filter');
   ok(
-    (await page.locator('[data-yearcurrent]').textContent()) === 'All years',
+    (await page.locator('[data-newsyears] summary').textContent()).trim() ===
+      'Year filter · All years',
     'news year summary back to All years after clearing year',
   );
   /* Empty combination: clear empty state, zero count, dimmed year. */
@@ -187,6 +211,22 @@ export async function checkArchives({ page, goto, ok }) {
     { timeout: 15000 },
   );
   ok(true, 'news clearing cat+region with year lands on static year page');
+  /* Landing back in jump mode relabels the row again. */
+  await page.waitForFunction(
+    () =>
+      document
+        .querySelector('[data-newsyears] summary')
+        .textContent.trim() === 'Jump to year',
+    null,
+    { timeout: 15000 },
+  );
+  ok(
+    (await page
+      .locator('[data-newsyears] a[data-year="all"]')
+      .textContent()).trim() === 'Latest' &&
+      (await page.locator('[data-newsyears] [aria-current]').count()) === 0,
+    'news year row back to jump mode after clearing filters',
+  );
   await page.goBack();
   await page.waitForFunction(
     () =>
