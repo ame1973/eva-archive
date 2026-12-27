@@ -1,0 +1,10 @@
+/* Keep listing and article rules ahead of the theme overrides. Bundle
+   these common styles once so detail pages can load them in one request. */
+@import '../../.generated/abril.css';
+@import './listing.css';
+@import './article.css';
+@import './base.css';
+@import './components.css';
+@import './content.css';
+@import './layout.css';
+@import './features.css';
