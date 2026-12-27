@@ -37,7 +37,7 @@ import {
  * Server-only; never import client-side.
  */
 import {
-  COLLAB_BATCH, COLLAB_CATEGORIES, COLLAB_CATEGORY_PER_PAGE,
+  COLLAB_BATCH, COLLAB_CATEGORIES, COLLAB_CATEGORY_PER_PAGE, PARTNER_PATH,
   COLLAB_LABELS as CATKEY,
   REGION_LABELS as REGKEY, type CollabCategory,
 } from './config';
@@ -579,12 +579,15 @@ function collabChronicleEntryHtml(): string {
     )
     .join('');
   return (
-    `<nav class="chronicle-entry" aria-label="Collaboration chronicle" data-i18n-aria="co.chronicle">` +
+    `<div class="collab-indexes"><nav class="chronicle-entry" aria-label="Collaboration chronicle" data-i18n-aria="co.chronicle">` +
     `<a class="chronicle-main" href="${COLLAB_YEAR_INDEX_PATH}">` +
     `<span class="chronicle-name" data-i18n="co.chronicle"></span>` +
     `<span class="chronicle-desc" data-i18n="co.chronicleDesc"></span></a>` +
     `<span class="chronicle-years">${recent}` +
-    `<a class="chronicle-all" href="${COLLAB_YEAR_INDEX_PATH}"><span data-i18n="co.chronicleAll"></span> ›</a></span></nav>`
+    `<a class="chronicle-all" href="${COLLAB_YEAR_INDEX_PATH}"><span data-i18n="co.chronicleAll"></span> ›</a></span></nav>` +
+    `<a class="chronicle-entry partner-entry" href="${PARTNER_PATH}"><span class="chronicle-main">` +
+    `<span class="chronicle-name" data-i18n="co.partners"></span>` +
+    `<span class="chronicle-desc" data-i18n="co.partnerDesc"></span></span>›</a></div>`
   );
 }
 

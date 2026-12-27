@@ -331,6 +331,10 @@ function handleSearchLink(): void {
 window.addEventListener('hashchange', handleSearchLink);
 handleSearchLink();
 /* ---------------- per-page runtime + entry semantics ---------------- */
+const partnerIndex = document.getElementById('partners');
+if (partnerIndex) {
+  void import('../../lib/lists/partners').then(({ initPartnerIndex }) => initPartnerIndex(partnerIndex));
+}
 
 await initPageRuntime(view, { newsPage });
 

@@ -162,6 +162,11 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
   background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc);
   padding:12px 16px;margin:4px 0 18px}
 .chronicle-main{display:flex;flex-direction:column;gap:2px;text-decoration:none}
+.collab-indexes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,405px),1fr));gap:12px;margin:4px 0 18px}
+.collab-indexes .chronicle-entry{margin:0}
+.partner-entry{justify-content:space-between;text-decoration:none;color:var(--acc);font-size:24px}
+.partner-entry .chronicle-main{flex:1}
+.partner-entry:hover .chronicle-name{color:var(--acc)}
 .chronicle-name{font-weight:800;font-size:16px;color:var(--ink)}
 .chronicle-main:hover .chronicle-name{color:var(--acc)}
 .chronicle-desc{font-size:13.5px;color:var(--mut)}

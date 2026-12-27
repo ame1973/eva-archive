@@ -1,0 +1,57 @@
+#partners [hidden] { display: none; }
+.partner-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block: 18px;
+}
+.partner-tools input, .partner-tools select {
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--card);
+  font: inherit;
+  padding: 10px 12px;
+  border-radius: 4px;
+}
+.partner-tools input { flex: 1 1 320px; min-width: 0; }
+.partner-tools select { margin-inline-start: 8px; }
+#partners nav { display: flex; flex-wrap: wrap; gap: 4px; }
+#partners nav a {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  min-height: 38px;
+  background: var(--chip);
+  font: 700 15px var(--mono);
+  color: var(--ink);
+  text-decoration: none;
+}
+.partner-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
+  column-gap: 24px;
+}
+.partner-grid h2, .partner-grid .yearlist { grid-column: 1 / -1; }
+.partner-grid h2 {
+  font: 700 22px var(--mono);
+  margin: 26px 0 6px;
+  color: var(--acc);
+}
+.partner-grid :is(h2, a) { scroll-margin-top: 96px; }
+.partner-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 4px;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.partner-link small { margin-left: auto; font: 14px var(--mono); color: var(--mut); }
+.partner-link::after { content: '›'; color: var(--acc); }
+#partners a:is(:hover, :focus-visible, :target) { color: var(--acc); background: var(--chip); }
+.partner-link:not(:target) + .yearlist { display: none; }
+#partners .yearlist { overflow-wrap: anywhere; }

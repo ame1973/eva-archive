@@ -8,7 +8,9 @@ import { escAttr } from '../../lib/details/text';
 import { guideLinks } from '../../lib/guides';
 import { getPage, pageJsonLdFor, pageMetadata } from '../../lib/pages';
 import news, { NEWS_PAGES, NEWS_PER_PAGE } from '../../lib/news';
-import {
+import { PARTNER_PATH } from '../../lib/config';
+import { partnerGroups, partnerIndexHtml } from '../../lib/collab-partners';
+import collab, {
   firstCollabBatch,
   collabSortDate,
   collabCategoryBatch,
@@ -556,6 +558,25 @@ export function renderCollabYearPage(
     nextHref: newer
       ? absoluteUrl(localizedPath(collabYearPath(newer.key), lang))
       : null,
+  };
+}
+
+export function renderPartnerIndex(lang: Lang): RenderedPage {
+  const index = partnerGroups(collab);
+  const name = pickLang(impactDict['co.partners'], lang);
+  const total = pickLang(impactDict['co.partnerTotal'], lang)
+    .replace('{partners}', index.total.toLocaleString(lang))
+    .replace('{records}', index.count.toLocaleString(lang));
+  const description = pickLang(impactDict['co.partnerDesc'], lang) + ' · ' + total;
+  const metadata = listingMetadata(pageMetadata('collab', PARTNER_PATH, lang), lang, name, description);
+  return {
+    runtimeView: 'collab',
+    shellView: 'collab',
+    html: slimHtml(partnerIndexHtml(index, lang, total)),
+    metadata,
+    jsonLd: [listingGraph('collab', lang, metadata)],
+    slim: true,
+    crumbTitle: name,
   };
 }
 

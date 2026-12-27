@@ -5,6 +5,7 @@
  * search-engine size limits despite tens of thousands of URLs.
  */
 import type { APIRoute, GetStaticPaths } from 'astro';
+import { PARTNER_PATH } from '../../../lib/config';
 import { guides } from '../../../lib/guides';
 import news, { NEWS_PAGES } from '../../../lib/news';
 import { VIEWS } from '../../../lib/navigation';
@@ -113,12 +114,12 @@ function entriesFor(id: string): SitemapEntry[] {
       .filter((date): date is string => !!date)
       .sort()
       .at(-1);
-    const collabYearIndexUrls = LANGS.map((lang) => ({
-      url: absoluteUrl(localizedPath(COLLAB_YEAR_INDEX_PATH, lang)),
-      ...(chronicleLastModified
-        ? { lastModified: chronicleLastModified }
-        : {}),
-    }));
+    const collabIndexUrls = [COLLAB_YEAR_INDEX_PATH, PARTNER_PATH].flatMap((path) =>
+      LANGS.map((lang) => ({
+        url: absoluteUrl(localizedPath(path, lang)),
+        ...(chronicleLastModified ? { lastModified: chronicleLastModified } : {}),
+      })),
+    );
     const collabYearUrls = collabYearGroups().flatMap((group) => {
       const lastModified = [...group.records, ...group.undated]
         .map(lastModifiedOf)
@@ -144,7 +145,7 @@ function entriesFor(id: string): SitemapEntry[] {
         url: absoluteUrl(localizedPath(`/${view}/${slug}/`, lang)),
       }))),
     );
-    return [...guideUrls, ...viewUrls, ...newsUrls, ...collabUrls, ...collabYearIndexUrls, ...collabYearUrls, ...legalUrls];
+    return [...guideUrls, ...viewUrls, ...newsUrls, ...collabUrls, ...collabIndexUrls, ...collabYearUrls, ...legalUrls];
   }
   const items =
     id === 'content'

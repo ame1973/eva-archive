@@ -143,10 +143,8 @@ for (const lang of LANGS) {
     const expected =
       DETAIL_COUNTS[section] +
       (section === 'news' ? NEWS_PAGES : 0) +
-      /* Six collab category landing pages and the chronicle
-         index (/collab/year/) share the /collab/<segment>/
-         shape with detail pages. */
-      (section === 'collab' ? 7 : 0);
+      /* Six categories and the year and partner directories. */
+      (section === 'collab' ? 8 : 0);
     ok(
       realDetail[`${lang}:${section}`] === expected,
       `${lang} ${section} detail pages ${realDetail[`${lang}:${section}`]} = ${expected}` +
