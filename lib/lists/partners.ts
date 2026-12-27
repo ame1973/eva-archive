@@ -68,6 +68,10 @@ export function initPartnerIndex(root: HTMLElement) {
       return;
     }
     title.textContent = selected.link.querySelector('span')!.textContent;
+    if (location.hash === '#' + selected.link.id) {
+      history.replaceState(history.state, '', location.pathname + location.search);
+      window.scrollTo(0, 0);
+    }
     document.title = title.textContent + ' · ' + indexTitle;
     results.querySelector('strong')!.textContent = String(selected.count);
     results.querySelector('span')!.textContent = selected.link.dataset.regions!;

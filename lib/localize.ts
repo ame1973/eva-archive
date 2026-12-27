@@ -25,6 +25,8 @@ import {
   formatLocalizedDate,
 } from './dates';
 import collab from './collab';
+import { DATA_LANGS } from './config';
+import { partners, partnerName } from './partner-names';
 import { coverageSummary } from './collab-coverage';
 import { OTHER_IMAGES_LABEL, structureCollabBody } from './collab-body';
 import { DEFAULT_LANG, langIndex, localizedPath, type Lang } from './locale';
@@ -69,6 +71,12 @@ for (const record of news) {
       record.eventPeriod,
     );
   }
+}
+
+for (const partner of partners) {
+  DICT[`partner.${partner.id}`] = DATA_LANGS.map((lang) =>
+    escAttr(partnerName(partner, lang === 'yue' ? 'zh-Hant' : lang)),
+  );
 }
 
 /* Collaboration-record strings (im.<id>.*), derived from

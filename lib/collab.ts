@@ -16,6 +16,7 @@ import { dateLineHtml, type EventPeriod, type PublishedStatus, type SourceRef } 
 import { IMG_SIZES, responsiveAttrs, thumbAttrs, thumbUrl } from './cdn-image';
 import { imageSize } from './image-size';
 import { slugFor } from './slugs';
+import { partnerQuery } from './partner-names';
 import {
   collabBodyPlan,
   collabTrailingImages,
@@ -261,8 +262,13 @@ function collabDetailHtml(r: CollabRecord): string {
         : ''
     }</h3>`,
   );
+  const credits = !r.gameArchive && r.partners?.length
+    ? r.partners.map(id =>
+        `<a href="${PARTNER_PATH}${partnerQuery(id)}" data-i18n="partner.${id}"></a>`,
+      ).join(' ／ ')
+    : `<span data-i18n="im.${r.id}.o"></span>`;
   out.push(
-    `        <p class="orgline"><span class="klabel"><span data-i18n="im.org">關聯品牌／機構</span></span> <span data-i18n="im.${r.id}.o"></span></p>`,
+    `        <p class="orgline"><span class="klabel"><span data-i18n="im.org">關聯品牌／機構</span></span> ${credits}</p>`,
   );
   out.push(
     `        <div class="newsbody newsfull articlebody"><span data-i18n="im.${r.id}.p"></span></div>`,

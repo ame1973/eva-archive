@@ -1,4 +1,4 @@
-import directory from '../data/collab-partners.json';
+import { partners, partnerName, partnerQuery, type Partner } from './partner-names';
 import type { CollabRecord } from './collab';
 import { collabSortDate, listedCollabs } from './collab-list';
 import { COLLAB_LABELS, PARTNER_PATH, REGION_LABELS, type Lang } from './config';
@@ -6,21 +6,6 @@ import { escAttr as escape } from './details/text';
 import { pickLang, localizedPath } from './locale';
 import { slugFor } from './slugs';
 import { dictValue } from './localize';
-
-interface Partner {
-  id: string;
-  name: string;
-  labels?: Partial<Record<Lang, string>>;
-  aliases?: string[];
-}
-
-export function partnerName(partner: Partner, lang: Lang): string {
-  const label = partner.labels?.[lang];
-  if (!label) return partner.name;
-  return label.toLowerCase().includes(partner.name.toLowerCase())
-    ? label
-    : `${label} · ${partner.name}`;
-}
 
 export function partnerGroups(records: CollabRecord[]) {
   const byId = new Map<string, CollabRecord[]>();
@@ -33,7 +18,7 @@ export function partnerGroups(records: CollabRecord[]) {
     }
   }
   const groups = new Map<string, { partner: Partner; records: CollabRecord[] }[]>();
-  const sorted: Partner[] = [...directory].sort((a, b) =>
+  const sorted = [...partners].sort((a, b) =>
     a.name.localeCompare(b.name, 'en', { numeric: true, sensitivity: 'base' }),
   );
   for (const partner of sorted) {
@@ -72,7 +57,7 @@ export function partnerIndexHtml(index: ReturnType<typeof partnerGroups>, lang: 
       const regionNames = [...regions].map(region => t(REGION_LABELS[region])).join(' · ');
       // Fragment targets reveal the sibling list even without JavaScript.
       sections.push(
-        `<a class="partner-link" id="p-${id}" href="?brand=${id}#p-${id}"` +
+        `<a class="partner-link" id="p-${id}" href="${partnerQuery(id)}"` +
         ` data-terms="${keywords}" data-regions="${regionNames}" data-latest="${collabSortDate(records[0])}">` +
         `<span>${escape(partnerName(partner, lang))}</span><small>${records.length}</small></a>` +
         `<ul class="yearlist">${records.map(row).join('')}</ul>`,
