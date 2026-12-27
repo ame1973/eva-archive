@@ -518,6 +518,14 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
       order.every((v, i) => v >= 0 && (i === 0 || v > order[i - 1])),
       'collab detail order: cover/meta/full/gallery/sources',
     );
+    ok(
+      /<figure class="cardimg detailcover" data-bg><img src="[^"]+"[^>]*fetchpriority="high"/.test(collabDetail),
+      'detail cover keeps a high-priority foreground and reuses its src',
+    );
+    ok(
+      /<figcaption>[^<]+<\/figcaption>/.test(collabDetail),
+      'gallery captions keep their text directly in the figcaption',
+    );
     ok(!collabDetail.includes('detailimgs'), 'collab detail has no old image grid');
     /* Detail gallery cells carry the blurred-backdrop wrapper
        (row-equalised like card covers, Huan 2026-12-21). */

@@ -115,6 +115,11 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   await goto('/collab/fila-radio-eva-sneaker-line-20202025/');
   const cover = page.locator('.detailcover img');
   const imagePath = await cover.getAttribute('src');
+  ok(
+    await cover.evaluate((img) =>
+      getComputedStyle(img.closest('.detailcover'), '::before').backgroundImage.includes(img.src)),
+    'detail cover backdrop uses the thumbnail even on high-DPR screens',
+  );
   await cover.click();
   await page.waitForSelector('#lightbox:not([hidden])');
   ok(

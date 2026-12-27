@@ -72,10 +72,10 @@ const KEEP_I18N = (key: string): boolean =>
 
 export function slimHtml(html: string): string {
   return html
-    /* Lazy gallery and list backdrops reuse the image's src. Leave
+    /* Gallery, cover and list backdrops reuse the image's src. Leave
        promoted .bgon cards inline so they paint before the client runs. */
     .replace(
-      /(<(?:span class="newsgalimg"|figure(?: class="cardimg")?)) style="--img:url\('([^']+)'\)"(?=>(?:<a class="cardimglink" [^>]*>)?<img src="\2")/g,
+      /(<(?:span class="newsgalimg"|figure(?: class="cardimg(?: detailcover)?")?)) style="--img:url\('([^']+)'\)"(?=>(?:<a class="cardimglink" [^>]*>)?<img src="\2")/g,
       '$1 data-bg',
     )
     .replace(/\sdata-search="[^"]*"/g, '')
@@ -96,6 +96,7 @@ export function slimHtml(html: string): string {
       /(<span class="(?:newstag|regiontag|klabel)">)<span>([^<]*)<\/span>/g,
       '$1$2',
     )
+    .replace(/<figcaption><span>([^<]*)<\/span><\/figcaption>/g, '<figcaption>$1</figcaption>')
     .replace(/(<li>)<span>([^<]*)<\/span>/g, '$1$2')
     .replace(/(<a class="cardtitlelink"[^>]*>)<span>([^<]*)<\/span>/g, '$1$2')
     .replace(/(<p class="newsbody">)<span>([^<]*)<\/span>/g, '$1$2')
