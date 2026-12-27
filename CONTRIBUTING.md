@@ -81,6 +81,14 @@ allows them. If a required date is unknown, leave the record pending.
 Use `i18n.short` and `i18n.full` for news summaries and articles, or
 `i18n.s` and `i18n.p` for collaborations.
 
+Set `partners` on each listed collaboration to the IDs of the credited
+brands, institutions or works in [the directory](data/collab-partners.json).
+Use one ID across regional spellings and list each co-partner once. Keep
+the original credit in `i18n.o`. New directory entries have a stable
+URL-safe `id`, a common `name` for sorting, optional locale-specific
+`labels` and searchable `aliases`. Run `node scripts/audit-collab-partners.mjs`
+with a name or record ID to compare credits and assignments.
+
 For new detail pages, generate the slug on a POSIX system with Python 3,
 then refresh the tracked registries before validation.
 

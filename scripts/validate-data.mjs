@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { contentCards, detailRecordIds } from './detail-records.mjs';
+import { LANGS } from '../lib/config.ts';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const errors = [];
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -235,7 +236,33 @@ for (const {file,id,r} of records('news')) {
       errors.push(`${file}: image-drop-evidence must state og:image and header were checked`);
   }
 }
+const partnerIds = new Set();
+const usedPartners = new Set();
+const validName = (value) => typeof value === 'string' && value.trim().length > 0;
+for (const { id, name, labels = {}, aliases = [] } of read(path.join(root, 'data/collab-partners.json'))) {
+  if (!validName(id) || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id) || partnerIds.has(id))
+    errors.push(`Invalid or duplicate collaboration partner ID: ${id}`);
+  if (!validName(name) || !Array.isArray(aliases) || !aliases.every(validName))
+    errors.push(`Invalid partner name or aliases: ${id}`);
+  if (!labels || typeof labels !== 'object' || Array.isArray(labels) ||
+      Object.entries(labels).some(([lang, label]) => !LANGS.includes(lang) || !validName(label)))
+    errors.push(`Invalid partner translation: ${id}`);
+  partnerIds.add(id);
+}
+// The NERV bags and Japanese doll have no confirmed maker in the archive.
+const unidentifiedPartners = new Set(['b444', 't151']);
 for (const {file,id,r} of records('collab')) {
+  if (!r.gameArchive || r.partners !== undefined) {
+    if (!Array.isArray(r.partners) || (!r.partners.length && !unidentifiedPartners.has(id))) {
+      errors.push(`${file}: missing partners`);
+    } else {
+      if (new Set(r.partners).size !== r.partners.length) errors.push(`${file}: duplicate partner`);
+      for (const partner of r.partners) {
+        if (!partnerIds.has(partner)) errors.push(`${file}: unknown partner ${partner}`);
+        if (!r.gameArchive) usedPartners.add(partner);
+      }
+    }
+  }
   if (r.id !== id) errors.push(`${file}: id mismatch`);
   checkNoInternalFields(file, r);
   checkEventFields(file, r, { allow: false });
@@ -246,6 +273,9 @@ for (const {file,id,r} of records('collab')) {
     if (!im.src || !assetExists(im.src)) errors.push(`${file}: collab image not found ${im.src}`);
     if (im.altKey) checkI18n(file, r, [im.altKey]);
   }
+}
+for (const id of partnerIds) {
+  if (!usedPartners.has(id)) errors.push(`Partner without listed collaborations: ${id}`);
 }
 const impactMeta = read(path.join(root,'data','impact-meta.json'));
 for (const [id, r] of Object.entries(impactMeta)) { checkDates(`data/impact-meta.json#${id}`, r, { requirePublished: false }); checkNoInternalFields(`data/impact-meta.json#${id}`, r); checkEventFields(`data/impact-meta.json#${id}`, r, { allow: false }); }

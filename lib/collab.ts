@@ -48,6 +48,8 @@ export {
 
 export interface CollabRecord {
   id: string;
+  /** Stable partner IDs. An empty list marks an unidentified supplier. */
+  partners?: string[];
   category: CollabCategory;
   /** Older release features remain accessible from their original URLs. */
   gameArchive?: boolean;

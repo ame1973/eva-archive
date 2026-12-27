@@ -127,6 +127,7 @@ const collab = defineCollection({
   schema: z.object({
     id: z.string().min(1),
     gameArchive: z.boolean().optional(),
+    partners: z.array(z.string().min(1)).optional(),
     /* Collab publish date may be partial or unconfirmed (null). */
     publishedAt: partialDate.nullable(),
     releaseAt: isoDate.nullable().optional(),
