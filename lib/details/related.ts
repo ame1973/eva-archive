@@ -1,3 +1,4 @@
+import { addReferences } from './references';
 import { type DetailSection } from '../config';
 import { localizedPath, pickLang, type Lang } from '../locale';
 import pageMeta from '../../data/page-meta.json';
@@ -11,9 +12,8 @@ export function linkArchiveViews(html: string, view: string, lang: Lang): string
   if (view === 'episodes') {
     return html.replace(/<details class="ep" id="ep(\d+)"[\s\S]*?<\/details>/g, (card, number) => {
       const scenes = archive.forEpisode(Number(number))
-        .filter((item) => item.section === 'scenes')
         .map((item) => link(item.path, stripTags(pickLang(item.titles, lang))));
-      const label = escAttr(pickLang(pageMeta.scenes.name, lang));
+      const label = escAttr(pickLang(SIDE_LABELS.related, lang));
       const episode = card.replace('<div class="epscenes"></div>', () => scenes.length
         ? '<div class="eprefs"><strong>' + label + '</strong><div>' + scenes.join('') + '</div></div>'
         : '');
@@ -24,6 +24,10 @@ export function linkArchiveViews(html: string, view: string, lang: Lang): string
       return episode.replace(/<a class="entitylink" href="([^"]+)">([^<]+)<\/a>/g,
         (anchor, href, text) => references.has(href) ? text : anchor);
     });
+  }
+  if (view === 'people' || view === 'codex' || view === 'music' ||
+      view === 'versions' || view === 'timeline' || view === 'questions') {
+    return addReferences(html, view, lang);
   }
   if (view === 'games') {
     const features = detailItems('collab').filter((item) => item.archived);

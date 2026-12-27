@@ -481,6 +481,24 @@ export async function initPageRuntime(
     lazyDisposed = true;
   });
 
+  const comparison = document.querySelector<HTMLElement>('[data-compare]');
+  if (comparison) {
+    const [left, right] = comparison.querySelectorAll('select');
+    right.selectedIndex = 1;
+    const profiles = comparison.querySelectorAll<HTMLElement>('[data-profile]');
+    const refresh = () => {
+      for (const profile of profiles) {
+        const id = profile.dataset.profile;
+        profile.hidden = id !== left.value && id !== right.value;
+        profile.style.order = id === left.value ? '1' : '2';
+      }
+      for (const option of left.options) option.disabled = option.value === right.value;
+      for (const option of right.options) option.disabled = option.value === left.value;
+    };
+    comparison.onchange = refresh;
+    refresh();
+  }
+
   /* Spoiler marking + click-to-reveal while hidden */
   markSpoilers();
   if (document.querySelector('#eplist, #bmList, .detailcard, main[data-crumb-title] .filmhead')) {

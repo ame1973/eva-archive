@@ -19,7 +19,7 @@ const gameFeatures: Record<string, string[]> = {
   gm26: ['throne-of-souls'],
   gm32: ['battlefields'],
 };
-const appearances: Record<string, number[]> = {
+export const appearances: Record<string, number[]> = {
   sachiel: [1, 2], shamshel: [3], ramiel: [5, 6], gaghiel: [8],
   israfel: [9], sandalphon: [10], matarael: [11], sahaquiel: [12],
   ireul: [13], leliel: [16], bardiel: [18], zeruel: [19],
@@ -55,6 +55,13 @@ export function archiveLinks(items: DetailItem[]) {
   for (const [person, units] of Object.entries(pilots)) {
     for (const unit of units) connect(byId.get('people:' + person), byId.get('codex:' + unit));
   }
+  for (const [unit, related] of Object.entries({
+    unit01: ['positron', 'dummy', 's2'], unit02: ['beast', 'new02'],
+    unit08: ['eightalpha', 'mod08'], ramiel: ['yashima', 'positron'],
+    israfel: ['unison'], bardiel: ['dummy', 'unit03'],
+  })) {
+    for (const target of related) connect(byId.get('codex:' + unit), byId.get('codex:' + target));
+  }
   for (const item of items) {
     if (item.section === 'collab') {
       const peer = news.get(item.slug);
@@ -64,6 +71,9 @@ export function archiveLinks(items: DetailItem[]) {
       episodes.set(item, new Set(appearances[item.id]));
     }
     if (item.section !== 'scenes') continue;
+    for (const [view, hash] of viewLinks[item.id] ?? []) {
+      if (view === 'music') connect(item, byId.get('music:' + hash.slice('#album-'.length)));
+    }
     const ep = item.group?.startsWith('tv')
       ? Number(item.titles[3].match(/TV ep\. (\d+)/)?.[1])
       : 0;
@@ -93,7 +103,7 @@ export function archiveLinks(items: DetailItem[]) {
         result.push(['episodes', '#ep' + String(ep).padStart(2, '0')]);
       }
       return result.map(([view, hash]) => ({
-        path: '/' + view + '/' + hash,
+        path: view === 'episodes' ? '/episodes/' + hash.slice(3) + '/' : '/' + view + '/' + hash,
         label: pickLang(pageMeta[view].name ?? [], lang) + (view === 'episodes' ? ' · ' + hash.slice(3) : ''),
       }));
     },

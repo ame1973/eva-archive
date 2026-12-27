@@ -1,6 +1,13 @@
 import fs from 'node:fs';
 
 export async function checkQuizAndGuides({ page, goto, ok }) {
+  for (const [path, choice] of [['/people/', 'asuka'], ['/codex/', 'unit02']]) {
+    await goto(path);
+    await page.click('[data-compare] summary');
+    await page.locator('[data-compare] select').first().selectOption(choice);
+    ok(await page.locator('[data-profile]:visible').count() === 2 &&
+      await page.locator(`[data-profile="${choice}"]`).isVisible(), path + ' compares two selected entries');
+  }
   await goto('/episodes/');
   await page.selectOption('.reading-tools select', '5');
   await page.check('.reading-tools input');
