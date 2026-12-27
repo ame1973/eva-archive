@@ -1,1 +1,46 @@
-/* components styles are included in base.css. */
+/* ---------- Shared ---------- */
+h1{margin:0;font-family:var(--serif);font-weight:900;
+  font-size:clamp(30px,6.5vw,52px);line-height:1.25;letter-spacing:.06em}
+:is(h2:where(:not(.minor)),h1.pageh1){font-family:var(--serif);font-weight:900;letter-spacing:.05em;
+  font-size:clamp(23px,4.5vw,33px);margin:38px 0 8px;line-height:1.35;
+  display:flex;align-items:center;gap:14px}
+:is(h2:where(:not(.minor)),h1.pageh1)::before{content:"";flex:0 0 auto;width:11px;height:11px;background:var(--acc);transform:rotate(45deg)}
+:is(h2:where(:not(.minor)),h1.pageh1)::after{content:"";flex:1;height:1px;
+  background:linear-gradient(90deg,var(--acc-dim),transparent)}
+:is(h2:where(:not(.minor)),h1.pageh1):first-child{margin-top:24px}
+:is(h3,h1.detailh1,.cardheading){font-size:19px;margin:0 0 6px;line-height:1.45}
+/* Detail title promoted to h1: keep the h3 rendering. */
+h1.detailh1{font-weight:700;letter-spacing:normal}
+.scene h1.src{line-height:inherit}
+.lead{color:var(--mut);margin:0 0 16px;max-width:820px}
+.tag{display:inline-block;background:var(--redbg);color:#fff;font-family:var(--mono);
+  font-weight:700;font-size:13px;padding:3px 12px;letter-spacing:.3em;clip-path:var(--cut-sm)}
+.card{background:var(--card);border:1px solid var(--line);clip-path:var(--cut);padding:18px}
+.card p{margin:6px 0;color:var(--mut)} .card p b,.card li b{color:var(--ink)}
+.card :is(h3,h1.detailh1,.cardheading){font-family:var(--serif);font-weight:900;letter-spacing:.03em}
+.appbox>p:first-child{margin-bottom:18px}
+.appbox h3{margin:18px 0 4px}
+.appbox .appnote{margin-top:18px}
+.grid{display:grid;gap:14px;align-items:start}
+.g3{grid-template-columns:repeat(3,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:820px){.g3,.g2{grid-template-columns:1fr}}
+ul.tight{margin:8px 0;padding-left:20px;color:var(--mut)}
+ul.tight li{margin-bottom:7px} ul.tight b{color:var(--ink)}
+ul.tight li::marker{color:var(--acc)}
+.big{font-family:var(--serif);font-weight:700;font-size:clamp(18px,3.4vw,24px);line-height:1.85}
+.big em{color:var(--acc);font-style:normal}
+figure{margin:0}
+figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-bottom:3px solid var(--acc)}
+figcaption{font-size:13.5px;color:var(--mut);margin-top:7px;line-height:1.55}
+figcaption::before{content:"▸ ";color:var(--acc);font-family:var(--mono)}
+.note{background:#140f07;border:1px solid var(--acc-dim);clip-path:var(--cut);
+  padding:16px 18px;color:var(--mut);margin-top:16px}
+.note b{color:var(--amber)}
+
+/* Segmented switch */
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.seg :is(button,a){display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--chip);color:var(--ink);border:1px solid var(--line);
+  clip-path:var(--cut-sm);padding:10px 16px;font-size:15px;min-height:44px;font-weight:700;letter-spacing:.03em}
+.seg :is(button,a):hover{border-color:var(--acc);color:var(--acc)}
+.seg :is(button,a)[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#000}
+.seg :is(button,a)[aria-pressed="true"]:hover{color:#000}
