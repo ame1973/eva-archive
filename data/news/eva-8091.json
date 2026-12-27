@@ -1,87 +1,163 @@
 {
- "id": "eva-8091",
- "publishedAt": "2020-01-31",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8091",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-01-31"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "《福音戰士》與高奇幻 RPG《Valkyrie Connect》聯動1月31日開始 Evangelion × Valkyrie Connect Collaboration Starts 31 January 『エヴァンゲリオン』×『ヴァルキリーコネクト』コラボ1月31日スタート|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/8091",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 1 月 31 日",
-   "2020 年 1 月 31 日",
-   "2020 年 1 月 31 日",
-   "31 Jan 2020",
-   "2020年1月31日",
-   "2020년 1월 31일",
-   "31 ene 2020",
-   "31 janv. 2020"
+  "id": "eva-8091",
+  "publishedAt": "2020-01-31",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-01-31",
+    "end": "2020-02-21"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8091",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-01-31"
+    }
   ],
-  "t": [
-   "《福音戰士》與高奇幻 RPG《Valkyrie Connect》聯動1月31日開始",
-   "《福音戰士》同高奇幻 RPG《Valkyrie Connect》聯動1月31日開始",
-   "《福音战士》与高奇幻 RPG《Valkyrie Connect》联动1月31日开始",
-   "Evangelion × Valkyrie Connect Collaboration Starts 31 January",
-   "『エヴァンゲリオン』×『ヴァルキリーコネクト』コラボ1月31日スタート",
-   "『에반게리온』×『발키리 커넥트』 콜라보 1월 31일 시작",
-   "Colaboración Evangelion × Valkyrie Connect desde el 31 de enero",
-   "Collaboration Evangelion × Valkyrie Connect dès le 31 janvier"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "聯動至2月21日13:59，全10章原創劇情，對抗融合第十使徒的貝爾索爾，可獲限定裝備。",
-   "聯動至2月21日13:59，全10章原創劇情，對抗融合第十使徒嘅貝爾索爾，可獲限定裝備。",
-   "联动至2月21日13:59，全10章原创剧情，对抗融合第十使徒的贝尔索尔，可获限定装备。",
-   "Until 21 Feb 13:59; ten-chapter story vs Bersor fused with the Tenth Angel.",
-   "2月21日13:59まで、全10章オリジナルストーリー、第10使徒融合ベルソルと対決。",
-   "2월 21일 13:59까지, 전 10장 오리지널 스토리, 제10사도 융합 베르소르와 대결.",
-   "Hasta el 21 feb 13:59; historia de diez capítulos contra Bersor.",
-   "Jusqu'au 21 févr. 13h59 ; histoire en dix chapitres contre Bersor."
+  "search": "ヴァルキリーコネクト Valkyrie Connect ヴァルコネ エイチーム Ateam ベルソル 第10の使徒 暴威の虚王と福音のアウラ カヲル ヘイズルーン エヴァコイン |cat.news",
+  "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-43d5af045b3de30f0a0d2346ea690a7c.webp",
+  "link": "https://www.eva-info.jp/8091",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 1 月 31 日",
+      "2020 年 1 月 31 日",
+      "2020 年 1 月 31 日",
+      "31 Jan 2020",
+      "2020年1月31日",
+      "2020년 1월 31일",
+      "31 ene 2020",
+      "31 janv. 2020"
+    ],
+    "t": [
+      "《福音戰士》與高奇幻 RPG《Valkyrie Connect》聯動1月31日開始",
+      "《福音戰士》與高奇幻 RPG《Valkyrie Connect》聯動1月31日開始",
+      "《福音战士》与高奇幻 RPG《Valkyrie Connect》联动1月31日开始",
+      "Evangelion × Valkyrie Connect Collaboration Starts 31 January",
+      "『エヴァンゲリオン』×『ヴァルキリーコネクト』コラボ1月31日スタート",
+      "『에반게리온』×『발키리 커넥트』 콜라보 1월 31일 시작",
+      "Colaboración Evangelion × Valkyrie Connect desde el 31 de enero",
+      "Collaboration Evangelion × Valkyrie Connect dès le 31 janvier"
+    ],
+    "short": [
+      "聯動至2月21日13:59，全10章原創劇情，對抗融合第十使徒的貝爾索爾，可獲限定裝備。",
+      "聯動至2月21日13:59，全10章原創劇情，對抗融合第十使徒的貝爾索爾，可獲限定裝備。",
+      "联动至2月21日13:59，全10章原创剧情，对抗融合第十使徒的贝尔索尔，可获限定装备。",
+      "Until 21 Feb 13:59; ten-chapter story vs Bersor fused with the Tenth Angel.",
+      "2月21日13:59まで、全10章オリジナルストーリー、第10使徒融合ベルソルと対決。",
+      "2월 21일 13:59까지, 전 10장 오리지널 스토리, 제10사도 융합 베르소르와 대결.",
+      "Hasta el 21 feb 13:59; historia de diez capítulos contra Bersor.",
+      "Jusqu'au 21 févr. 13h59 ; histoire en dix chapitres contre Bersor."
+    ],
+    "full": [
+      "<h4>概要</h4><p>《福音戰士》與 Ateam 營運的高奇幻 RPG《Valkyrie Connect》（ヴァルキリーコネクト，簡稱ヴァルコネ）聯動，2020年1月31日（星期五）至2月21日（星期五）13:59舉行。</p><h4>詳情</h4><p>聯動 Connect Battle 中，與「第十使徒」完全融合的巨人族貝爾索爾以「虛王的使途貝爾索爾」姿態來襲，玩家與神、神獸同步的真嗣等人一同對抗。劇情活動「暴威の虚王と福音のアウラ」（暴威的虛王與福音的 Aura）為全10章完全原創故事，完成章節任務可獲聯動限定裝備；活動圖示另顯示難度 Normal 完成可得「魔統ペンシルロック」。完成聯動限定任務取得 EVA 硬幣，可抽 EVA 卡，有機會免費取得「薰＆赫伊茲露恩」（カヲル＆ヘイズルーン，圖示 CV 石田彰）。</p><h4>相關資訊</h4><p>應用程式於 App Store 與 Google Play 下載；聯動詳情見活動網站（原文連結）。</p>",
+      "<h4>概要</h4><p>《福音戰士》與 Ateam 營運的高奇幻 RPG《Valkyrie Connect》（ヴァルキリーコネクト，簡稱ヴァルコネ）聯動，2020年1月31日（星期五）至2月21日（星期五）13:59舉行。</p><h4>詳情</h4><p>聯動 Connect Battle 中，與「第十使徒」完全融合的巨人族貝爾索爾以「虛王的使途貝爾索爾」姿態來襲，玩家與神、神獸同步的真嗣等人一同對抗。劇情活動「暴威の虚王と福音のアウラ」（暴威的虛王與福音的 Aura）為全10章完全原創故事，完成章節任務可獲聯動限定裝備；活動圖示另顯示難度 Normal 完成可得「魔統ペンシルロック」。完成聯動限定任務取得 EVA 硬幣，可抽 EVA 卡，有機會免費取得「薰＆赫伊茲露恩」（カヲル＆ヘイズルーン，圖示 CV 石田彰）。</p><h4>相關資訊</h4><p>應用程式於 App Store 與 Google Play 下載；聯動詳情見活動網站（原文連結）。</p>",
+      "<h4>概要</h4><p>《福音战士》与 Ateam 营运的高奇幻 RPG《Valkyrie Connect》（ヴァルキリーコネクト，简称ヴァルコネ）联动，2020年1月31日（星期五）至2月21日（星期五）13:59举行。</p><h4>详情</h4><p>联动 Connect Battle 中，与“第十使徒”完全融合的巨人族贝尔索尔以“虚王的使途贝尔索尔”姿态来袭，玩家与神、神兽同步的真嗣等人一同对抗。剧情活动“暴威の虚王と福音のアウラ”（暴威的虚王与福音的 Aura）为全10章完全原创故事，完成章节任务可获联动限定装备；活动图示另显示难度 Normal 完成可得“魔统ペンシルロック”。完成联动限定任务取得 EVA 硬币，可抽 EVA 卡，有机会免费取得“薰＆赫伊兹露恩”（カヲル＆ヘイズルーン，图示 CV 石田彰）。</p><h4>相关信息</h4><p>应用程式于 App Store 与 Google Play 下载；联动详情见活动网站（原文连结）。</p>",
+      "<h4>Overview</h4><p>The Evangelion collaboration with Ateam's high-fantasy RPG Valkyrie Connect ran from Friday 31 January to 13:59 on Friday 21 February 2020.</p><h4>Details</h4><p>In the collaboration Connect Battle, the giant Bersor, fully fused with the Tenth Angel, attacked as Bersor, Apostle of the Hollow King; players fought alongside Shinji and the others synchronised with gods and divine beasts. The scenario event \"The Hollow King's Tyranny and the Gospel Aura\" was a fully original ten-chapter story; clearing chapter missions earned collaboration-limited equipment, and artwork showed a Magic Pencil Lock for clearing Normal difficulty. EVA Coins from collaboration quests could draw EVA Cards, with a chance to obtain Kaworu & Heizrun free (artwork credits CV Akira Ishida).</p><h4>Related</h4><p>App on the App Store and Google Play; details on the campaign site linked in the source.</p>",
+      "<h4>概要</h4><p>『エヴァンゲリオン』とエイチーム運営のハイファンタジーRPG『ヴァルキリーコネクト（ヴァルコネ）』のコラボが2020年1月31日（金）〜2月21日（金）13:59に実施された。</p><h4>詳細</h4><p>コネクトバトルでは「第10の使徒」と完全融合した巨人族ベルソル「虚王の使途ベルソル」が襲来し、ヴァルコネの神々と神獣とシンクロしたシンジ達と共に戦う。シナリオイベント「暴威の虚王と福音のアウラ」は全10章の完全オリジナルストーリーで、ミッションクリアでコラボ限定装備を獲得、画像では難易度ノーマルクリアで魔統ペンシルロックも示された。コラボ限定クエストで得るエヴァコインでエヴァカードが引け、「カヲル＆ヘイズルーン」（画像CV：石田彰）を無料で獲得できるチャンスもあった。</p><h4>関連情報</h4><p>アプリはApp StoreとGoogle Playで配信、詳細はキャンペーンサイト。</p>",
+      "<h4>개요</h4><p>『에반게리온』과 에이팀이 운영하는 하이판타지 RPG 『발키리 커넥트』의 콜라보가 2020년 1월 31일(금)~2월 21일(금) 13:59에 실시됐다.</p><h4>상세</h4><p>커넥트 배틀에서는 '제10사도'와 완전히 융합한 거인족 베르소르 '허왕의 사도 베르소르'가 습격해, 신·신수와 싱크로한 신지 일행과 함께 싸웠다. 시나리오 이벤트 '폭위의 허왕과 복음의 아우라'는 전 10장 완전 오리지널 스토리로 미션 클리어 시 콜라보 한정 장비를 얻었고, 이미지에는 노멀 난이도 클리어 시 마통 펜슬 록도 표시됐다. 콜라보 한정 퀘스트로 얻는 에바 코인으로 에바 카드를 뽑을 수 있었고 '카오루&헤이즈룬'(이미지 CV 이시다 아키라)을 무료로 얻을 기회도 있었다.</p><h4>관련 정보</h4><p>앱은 App Store와 Google Play에서 다운로드, 상세는 캠페인 사이트.</p>",
+      "<h4>Resumen</h4><p>La colaboración de Evangelion con el RPG de alta fantasía Valkyrie Connect de Ateam se realizó del viernes 31 de enero a las 13:59 del viernes 21 de febrero de 2020.</p><h4>Detalles</h4><p>En la Connect Battle de colaboración, el gigante Bersor, fusionado por completo con el Décimo Ángel, atacó como Bersor, Apóstol del Rey Hueco; se luchaba junto a Shinji y los demás sincronizados con dioses y bestias divinas. El evento de escenario «La tiranía del Rey Hueco y el Aura del Evangelio» fue una historia original de diez capítulos; completar misiones daba equipo limitado de colaboración y la ilustración mostraba un Magic Pencil Lock por superar la dificultad Normal. Las EVA Coins de misiones permitían tirar EVA Cards, con opción de obtener gratis a Kaworu & Heizrun (CV Akira Ishida en la ilustración).</p><h4>Relacionado</h4><p>App en App Store y Google Play; detalles en el sitio de la campaña enlazado.</p>",
+      "<h4>Aperçu</h4><p>La collaboration Evangelion avec le RPG high fantasy Valkyrie Connect d'Ateam a eu lieu du vendredi 31 janvier au vendredi 21 février 2020 à 13h59.</p><h4>Détails</h4><p>Dans la Connect Battle de collaboration, le géant Bersor, entièrement fusionné avec le Dixième Ange, attaquait comme Bersor, Apôtre du Roi Creux ; on combattait aux côtés de Shinji et des autres synchronisés avec dieux et bêtes divines. L'événement scénario « La tyrannie du Roi Creux et l'Aura de l'Évangile » était une histoire originale en dix chapitres ; terminer les missions donnait de l'équipement limité, et l'illustration montrait un Magic Pencil Lock pour la difficulté Normal. Les EVA Coins des quêtes permettaient de tirer des EVA Cards, avec une chance d'obtenir Kaworu & Heizrun gratuitement (CV Akira Ishida sur l'illustration).</p><h4>Liens</h4><p>App sur App Store et Google Play ; détails sur le site de campagne lié.</p>"
+    ],
+    "d": [
+      "聯動至2月21日13:59，全10章原創劇情，對抗融合第十使徒的貝爾索爾，可獲限定裝備。",
+      "聯動至2月21日13:59，全10章原創劇情，對抗融合第十使徒的貝爾索爾，可獲限定裝備。",
+      "联动至2月21日13:59，全10章原创剧情，对抗融合第十使徒的贝尔索尔，可获限定装备。",
+      "Until 21 Feb 13:59; ten-chapter story vs Bersor fused with the Tenth Angel.",
+      "2月21日13:59まで、全10章オリジナルストーリー、第10使徒融合ベルソルと対決。",
+      "2월 21일 13:59까지, 전 10장 오리지널 스토리, 제10사도 융합 베르소르와 대결.",
+      "Hasta el 21 feb 13:59; historia de diez capítulos contra Bersor.",
+      "Jusqu'au 21 févr. 13h59 ; histoire en dix chapitres contre Bersor."
+    ],
+    "p1": [
+      "聯動期間：2020-01-31至2020-02-21 13:59",
+      "聯動期間：2020-01-31至2020-02-21 13:59",
+      "联动期间：2020-01-31至2020-02-21 13:59",
+      "Collaboration: 31 Jan to 21 Feb 2020, 13:59",
+      "コラボ期間：2020-01-31〜2020-02-21 13:59",
+      "콜라보 기간: 2020-01-31~2020-02-21 13:59",
+      "Colaboración: 31 ene–21 feb 2020, 13:59",
+      "Collaboration : 31 janv.–21 févr. 2020, 13h59"
+    ],
+    "p2": [
+      "平台：手機遊戲《Valkyrie Connect》（App Store／Google Play）",
+      "平台：手機遊戲《Valkyrie Connect》（App Store／Google Play）",
+      "平台：手机游戏《Valkyrie Connect》（App Store／Google Play）",
+      "Platform: mobile game Valkyrie Connect (App Store / Google Play)",
+      "プラットフォーム：スマホゲーム『ヴァルキリーコネクト』（App Store／Google Play）",
+      "플랫폼: 모바일 게임 『발키리 커넥트』(App Store/Google Play)",
+      "Plataforma: juego móvil Valkyrie Connect (App Store / Google Play)",
+      "Plateforme : jeu mobile Valkyrie Connect (App Store / Google Play)"
+    ],
+    "gal1": [
+      "虛王的使途貝爾索爾 Connect Battle 圖",
+      "虛王的使途貝爾索爾 Connect Battle 圖",
+      "虚王的使途贝尔索尔 Connect Battle 图",
+      "Bersor, Apostle of the Hollow King, Connect Battle artwork",
+      "虚王の使途ベルソル コネクトバトル画像",
+      "허왕의 사도 베르소르 커넥트 배틀 이미지",
+      "Bersor, Apóstol del Rey Hueco, Connect Battle",
+      "Bersor, Apôtre du Roi Creux, Connect Battle"
+    ],
+    "gal2": [
+      "聯動角色卡圖五款",
+      "聯動角色卡圖五款",
+      "联动角色卡图五款",
+      "Five collaboration character card artworks",
+      "コラボキャラクターカード画像5点",
+      "콜라보 캐릭터 카드 이미지 5점",
+      "Cinco ilustraciones de cartas de colaboración",
+      "Cinq illustrations de cartes de collaboration"
+    ],
+    "gal3": [
+      "劇情活動「暴威的虛王與福音的 Aura」圖",
+      "劇情活動「暴威的虛王與福音的 Aura」圖",
+      "剧情活动“暴威的虚王与福音的 Aura”图",
+      "Scenario event The Hollow King's Tyranny and the Gospel Aura artwork",
+      "シナリオイベント「暴威の虚王と福音のアウラ」画像",
+      "시나리오 이벤트 '폭위의 허왕과 복음의 아우라' 이미지",
+      "Evento «La tiranía del Rey Hueco y el Aura del Evangelio»",
+      "Événement « La tyrannie du Roi Creux et l'Aura de l'Évangile »"
+    ],
+    "gal4": [
+      "EVA 卡與薰＆赫伊茲露恩圖",
+      "EVA 卡與薰＆赫伊茲露恩圖",
+      "EVA 卡与薰＆赫伊兹露恩图",
+      "EVA Card and Kaworu & Heizrun artwork",
+      "エヴァカードとカヲル＆ヘイズルーン画像",
+      "에바 카드와 카오루&헤이즈룬 이미지",
+      "EVA Card y Kaworu & Heizrun",
+      "EVA Card et Kaworu & Heizrun"
+    ]
+  },
+  "related": [
+    "valkyrie-connect-evangelion-global-20200427",
+    "collab:gm161"
   ],
-  "full": [
-   "<h4>概要</h4><p>《福音戰士》與 Ateam 營運的高奇幻 RPG《Valkyrie Connect》聯動於2020年1月31日開始，至2月21日13:59。</p><h4>詳情</h4><p>聯動戰鬥中，巨人族貝爾索爾與第十使徒完全融合，成為「虛王的使途貝爾索爾」來襲，玩家與神、神獸同步的真嗣等人一同對抗。劇情活動「暴威的虛王與福音的 Aura」為全10章完全原創故事，完成任務可獲聯動限定裝備。完成聯動限定任務取得 EVA 硬幣可抽卡，亦有機會免費取得「薰與赫伊茲露恩」。</p>",
-   "<h4>概要</h4><p>《福音戰士》同 Ateam 營運嘅高奇幻 RPG《Valkyrie Connect》聯動喺2020年1月31日開始，至2月21日13:59。</p><h4>詳情</h4><p>聯動戰鬥入面，巨人族貝爾索爾同第十使徒完全融合，成為「虛王的使途貝爾索爾」來襲，玩家同神、神獸同步嘅真嗣等人一同對抗。劇情活動「暴威的虛王與福音的 Aura」係全10章完全原創故事，完成任務可獲聯動限定裝備。完成聯動限定任務攞到 EVA 硬幣可以抽卡，亦有機會免費攞到「薰與赫伊茲露恩」。</p>",
-   "<h4>概要</h4><p>《福音战士》与 Ateam 营运的高奇幻 RPG《Valkyrie Connect》联动于2020年1月31日开始，至2月21日13:59。</p><h4>详情</h4><p>联动战斗中，巨人族贝尔索尔与第十使徒完全融合，成为「虚王的使途贝尔索尔」来袭，玩家与神、神兽同步的真嗣等人一同对抗。剧情活动「暴威的虚王与福音的 Aura」为全10章完全原创故事，完成任务可获联动限定装备。完成联动限定任务取得 EVA 硬币可抽卡，亦有机会免费取得「薰与赫伊兹露恩」。</p>",
-   "<h4>Overview</h4><p>The Evangelion collaboration with Ateam's high-fantasy RPG Valkyrie Connect began on 31 January 2020, running to 21 February at 13:59.</p><h4>Details</h4><p>In Connect Battles, the giant Bersor, fully fused with the Tenth Angel as 'Bersor, Envoy of the Void King', attacked, and players fought alongside Shinji and others synchronised with gods and divine beasts. The scenario event 'The Tyrannical Void King and the Gospel Aura' was a fully original ten-chapter story; clearing missions earned collab-limited equipment. Eva Coins from collab quests could draw cards, with a chance to obtain Kaworu and Heithrun free.</p>",
-   "<h4>概要</h4><p>『エヴァンゲリオン』とエイチーム運営のハイファンタジーRPG『ヴァルキリーコネクト』のコラボが2020年1月31日から2月21日13:59までスタートした。</p><h4>詳細</h4><p>コネクトバトルでは巨人族ベルソルが第10の使徒と完全融合した「虚王の使途ベルソル」が襲来し、神々や神獣とシンクロしたシンジ達と共に立ち向かう。シナリオイベント「暴威の虚王と福音のアウラ」は全10章の完全オリジナルストーリーで、ミッションクリアでコラボ限定装備を獲得。コラボ限定クエストのエヴァコインでカードが引け、「カヲル＆ヘイズルーン」を無料獲得できるチャンスもあった。</p>",
-   "<h4>개요</h4><p>『에반게리온』과 에이팀 운영 하이판타지 RPG 『발키리 커넥트』 콜라보가 2020년 1월 31일부터 2월 21일 13:59까지 시작됐다.</p><h4>상세</h4><p>커넥트 배틀에서는 거인족 베르소르가 제10사도와 완전 융합한 「허왕의 사도 베르소르」가 습격해 신들과 신수와 싱크로한 신지 등과 함께 맞선다. 시나리오 이벤트 「폭위의 허왕과 복음의 아우라」는 전 10장 완전 오리지널 스토리로 미션 클리어 시 콜라보 한정 장비 획득. 콜라보 한정 퀘스트의 에바 코인으로 카드를 뽑을 수 있고 「카오루·헤이즈룬」을 무료로 얻을 기회도 있었다.</p>",
-   "<h4>Resumen</h4><p>La colaboración de Evangelion con el RPG de alta fantasía Valkyrie Connect de Ateam empezó el 31 de enero de 2020 hasta el 21 de febrero a las 13:59.</p><h4>Detalles</h4><p>En las batallas Connect atacaba Bersor, gigante fusionado con el Décimo Ángel como «Bersor, enviado del Rey del Vacío», y se luchaba junto a Shinji y otros sincronizados con dioses y bestias divinas. El evento «El Rey del Vacío tiránico y el aura del Evangelio» era historia original de diez capítulos; completar misiones daba equipo limitado. Las monedas Eva de misiones permitían tirar cartas, con opción de obtener gratis a Kaworu y Heithrun.</p>",
-   "<h4>Aperçu</h4><p>La collaboration Evangelion avec le RPG high-fantasy Valkyrie Connect d'Ateam a commencé le 31 janvier 2020 jusqu'au 21 février à 13h59.</p><h4>Détails</h4><p>Dans les Connect Battles, le géant Bersor, fusionné avec le Dixième Ange en « Bersor, envoyé du Roi du Vide », attaquait, et l'on combattait aux côtés de Shinji et d'autres synchronisés avec dieux et bêtes divines. L'événement « Le Roi du Vide tyrannique et l'aura de l'Évangile » était une histoire originale en dix chapitres ; les missions donnaient de l'équipement limité. Les pièces Eva des quêtes permettaient de tirer des cartes, avec Kaworu et Heithrun gratuits possibles.</p>"
+  "images": [
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1ecd62544de532344f261253ff0d0e46.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a0bb2fdfe463e7775e5c3d23c860a5b6.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8cf4bc10d70991ef46279b423f5cec3f.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d1e113b48bba3e4ca49a69f28dc66f3f.webp",
+      "altKey": "gal4"
+    }
   ],
-  "d": [
-   "聯動至2月21日13:59，全10章原創劇情，對抗融合第十使徒的貝爾索爾，可獲限定裝備。",
-   "聯動至2月21日13:59，全10章原創劇情，對抗融合第十使徒嘅貝爾索爾，可獲限定裝備。",
-   "联动至2月21日13:59，全10章原创剧情，对抗融合第十使徒的贝尔索尔，可获限定装备。",
-   "Until 21 Feb 13:59; ten-chapter story vs Bersor fused with the Tenth Angel.",
-   "2月21日13:59まで、全10章オリジナルストーリー、第10使徒融合ベルソルと対決。",
-   "2월 21일 13:59까지, 전 10장 오리지널 스토리, 제10사도 융합 베르소르와 대결.",
-   "Hasta el 21 feb 13:59; historia de diez capítulos contra Bersor.",
-   "Jusqu'au 21 févr. 13h59 ; histoire en dix chapitres contre Bersor."
-  ],
-  "p1": [
-   "日期／期間：2020-01-31",
-   "日期／期間：2020-01-31",
-   "日期／期间：2020-01-31",
-   "Date / Period: 2020-01-31",
-   "日付・期間：2020-01-31",
-   "날짜·기간：2020-01-31",
-   "Fecha / periodo: 2020-01-31",
-   "Date / période: 2020-01-31"
-  ]
- },
- "related": [
-  "valkyrie-connect-evangelion-global-20200427",
-  "collab:gm161"
- ]
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

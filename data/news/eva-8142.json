@@ -1,83 +1,596 @@
 {
- "id": "eva-8142",
- "publishedAt": "2020-02-03",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8142",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-02-03"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "2020年2月9日 Wonder Festival 2020[冬]福音戰士相關商品展示販售資訊公開 Wonder Festival 2020 Winter Evangelion Exhibit and Sales Info, 9 February 2020年2月9日ワンダーフェスティバル2020[冬]エヴァ関連商品展示・販売情報公開|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/8142",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 2 月 3 日",
-   "2020 年 2 月 3 日",
-   "2020 年 2 月 3 日",
-   "3 Feb 2020",
-   "2020年2月3日",
-   "2020년 2월 3일",
-   "3 feb 2020",
-   "3 févr. 2020"
+  "id": "eva-8142",
+  "publishedAt": "2020-02-03",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-02-09",
+    "end": "2020-02-09"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8142",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-02-03"
+    }
   ],
-  "t": [
-   "2020年2月9日 Wonder Festival 2020[冬]福音戰士相關商品展示販售資訊公開",
-   "2020年2月9日 Wonder Festival 2020[冬]福音戰士相關商品展示販售資訊公開",
-   "2020年2月9日 Wonder Festival 2020[冬]福音战士相关商品展示贩售资讯公开",
-   "Wonder Festival 2020 Winter Evangelion Exhibit and Sales Info, 9 February",
-   "2020年2月9日ワンダーフェスティバル2020[冬]エヴァ関連商品展示・販売情報公開",
-   "2020년 2월 9일 원더 페스티벌 2020 겨울 에바 관련 상품 전시·판매 정보 공개",
-   "Wonder Festival 2020 invierno: productos Evangelion, 9 de febrero",
-   "Wonder Festival 2020 hiver : produits Evangelion, 9 février"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "幕張展覽館各廠商攤位展示新作模型，包括 Medicom Toy MAFEX、BE@RBRICK 與 threezero Robo道。",
-   "幕張展覽館各廠商攤位展示新作模型，包括 Medicom Toy MAFEX、BE@RBRICK 同 threezero Robo道。",
-   "幕张展览馆各厂商摊位展示新作模型，包括 Medicom Toy MAFEX、BE@RBRICK 与 threezero Robo道。",
-   "Makuhari Messe booths: Medicom Toy Mafex and Be@rbrick, threezero Robo-Dou.",
-   "幕張メッセ各社ブース、メディコムMAFEX・BE@RBRICK、threezeroロボ道など展示。",
-   "마쿠하리 멧세 각사 부스, 메디콤 MAFEX·BE@RBRICK, threezero 로보도 등 전시.",
-   "Makuhari Messe: Mafex y Be@rbrick de Medicom, Robo-Dou de threezero.",
-   "Makuhari Messe : Mafex et Be@rbrick Medicom, Robo-Dou threezero."
+  "search": "ワンダーフェスティバル2020冬 Wonder Festival 2020 Winter 幕張メッセ メディコム・トイ Medicom Toy MAFEX BE@RBRICK threezero ロボ道 Robo道 グッドスマイルカンパニー パルフォム コトブキヤ Kotobukiya セガ SEGA ねんどろいど Nendoroid |cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e97db8fef6becb8c3b34af2fb9b1df59.webp",
+  "link": "https://www.eva-info.jp/8142",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 2 月 3 日",
+      "2020 年 2 月 3 日",
+      "2020 年 2 月 3 日",
+      "3 Feb 2020",
+      "2020年2月3日",
+      "2020년 2월 3일",
+      "3 feb 2020",
+      "3 févr. 2020"
+    ],
+    "t": [
+      "Wonder Festival 2020［冬］2020年2月9日福音戰士相關商品展示販售資訊",
+      "Wonder Festival 2020［冬］2020年2月9日福音戰士相關商品展示販售資訊",
+      "Wonder Festival 2020［冬］2020年2月9日福音战士相关商品展示贩售资讯",
+      "Wonder Festival 2020 Winter Evangelion exhibit and sales information, 9 February 2020",
+      "ワンダーフェスティバル2020［冬］2020年2月9日エヴァンゲリオン関連商品展示・販売情報",
+      "원더 페스티벌 2020 겨울 2020년 2월 9일 에반게리온 관련 상품 전시·판매 정보",
+      "Información de exhibición y venta Evangelion en Wonder Festival 2020 Invierno, 9 de febrero de 2020",
+      "Informations exposition et vente Evangelion au Wonder Festival 2020 Hiver, 9 février 2020"
+    ],
+    "short": [
+      "幕張 Messe 各廠商攤位展示販售：Medicom Toy、threezero、海洋堂、BANDAI 等新作模型與限定商品。",
+      "幕張 Messe 各廠商攤位展示販售：Medicom Toy、threezero、海洋堂、BANDAI 等新作模型與限定商品。",
+      "幕张 Messe 各厂商摊位展示贩售：Medicom Toy、threezero、海洋堂、BANDAI 等新作模型与限定商品。",
+      "Maker booths at Makuhari Messe: Medicom Toy, threezero, Kaiyodo, Bandai and more new figures and limited goods.",
+      "幕張メッセ各メーカーブース：メディコム・トイ、threezero、海洋堂、BANDAIなど新作・限定品。",
+      "마쿠하리 멧세 각 메이커 부스: 메디콤토이, threezero, 카이요도, 반다이 등 신작·한정품.",
+      "Stands en Makuhari Messe: Medicom Toy, threezero, Kaiyodo, Bandai y más figuras y productos limitados.",
+      "Stands à Makuhari Messe : Medicom Toy, threezero, Kaiyodo, Bandai et autres nouveautés limitées."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2020年2月3日（星期一）公布，2020年2月9日（星期日）10:00至17:00在幕張 Messe 國際展示場1至8號館（千葉縣千葉市美濱區中瀨2-1，郵編261-8550）舉行的「Wonder Festival 2020［冬］」各參展廠商攤位福音戰士相關商品展示與販售資訊，含新作及首次公開模型。入場費2,500日圓（入場票兼官方指南冊，小學生以下免費）。</p><h4>詳情</h4><p>Medicom Toy（2號館2-06，展示7點，內容可能變更）：MAFEX 初號機（2019年5月發售）、初號機覺醒版（2019年10月）、2號機（2019年11月）、零號機（改）（2019年12月）、第13號機（2020年7月預定）；BE@RBRICK 碇真嗣100%與初號機400%（2019年11月）、初號機1000%（2020年2月預定）。threezero（1號館 WONDERFUL HOBBY LIFE FOR YOU!! 31 內 threezero 區）：Robo道初號機塗裝樣本首次展示、Robo道2號機無彩色樣本，均非比例、全高約25cm（2號機含肩部件），ABS／PVC／POM／鋅合金可動模型，建議售價128美元，日本一般流通日圓價格未定；初號機官方網站預約販售原定2020年2月7日開始（日本一般流通近日公布），2號機預約開始未定。Fat Company（WONDERFUL HOBBY LIFE FOR YOU!! 31，攤位 a）：Parfom 變形可動模型原型首次展示 Parfom R! 渚薰（系列首個男性素體）與 Parfom 2號機。</p><h4>詳情</h4><p>日本卓上開發（3-31）：橫1200×深1800mm展示台重現第3新東京市，兵裝大樓林立，場景模型可拍照、可與自備模型合照。販售 Geocraper TOKYO-3 Scenery 專用擴充單元 A.T. Field 與道路部件套裝，會場價1,500日圓含稅；Geocraper TOKYO-3 Scenery 全9種，單品800日圓含稅（抽選式商品）、完整盒8,000日圓含稅10個入（9種＋1個），彩色完成品。Wave（3-16-02）：Dream Tech 1/7 綾波麗（持朗基努斯之槍）與式波・明日香・蘭格雷（持卡西烏斯之槍）PVC完成品，發售時期與價格未定，麗以 POP 面板與剪影圖展示、明日香以 POP 面板剪影圖或原型展示預定。Hobby Max Japan（3-23-01）：綾波麗 Ver.RADIO EVA 1/7（東京 Figure 攤位 Hobby Max 區）與限定原創配色版（福音戰士攤位），價格未定、原定今冬發售，Deco Master 首次公開；源自 RADIO EVA 10周年米山舞五位駕駛員插畫，明日香原創配色版同場首次展示。</p><h4>詳情</h4><p>BANDAI SPIRITS（3-22）：配合原定2020年6月27日上映《新·福音戰士劇場版》，2020年6月發售一番賞「新·福音戰士劇場版～初號機、出擊！～」，一番賞史上首次立體化初號機，獎品 A 初號機、B 明日香、C 綾波麗（暫稱）、D 真希波・真理・伊拉絲多莉亞斯、Last One 明日香模型。Kotobukiya（2-07-01）：式波・明日香・蘭格雷1/6 PVC塗裝完成品，彩色原型會場首次展示預定，發售月與價格未定；綾波麗（暫稱）Plug Suit Ver. 1/6 PVC塗裝完成品，原定2020年5月、12,800日圓未稅，預約中。Gaia Notes（7-25-06）：綾波麗1/6樹脂模型套件，原型田邊信，零件少、要點透明部件，22,000日圓含稅。海洋堂 Figure Museum 黑壁龍遊館（3-01-02）：重現新劇場版名場面的盒裝場景模型，以照明與戲劇演出展示。</p><h4>詳情</h4><p>Bell Fine（3-21）：《新·福音戰士劇場版》1/7式波・明日香・蘭格雷 Plug Suit Ver. 與綾波麗（暫稱）Plug Suit Ver. 塗裝樣本。Union Creative（3-12）：海洋堂 EVANGELION EVOLUTION 換新包裝初號機、2號機、零號機（改）、Mark.06、第13號機；全新造型初號機刀野薙版（《福音戰士與日本刀展》特別版）；Yamaguchi 式可動全新造型 Shinkalion 500 TYPE EVA；新2號機。SEGA Interactive（2-2-02）：三月八日插畫變形模型新系列駕駛員與 Pen Pen；持卡西烏斯之槍明日香、綾波麗（暫稱）、碇源堂、葛城艦長、第13號機、第1 Adams 器（移行中間形態）SEELE 版等再登場；Plug Suit 真理與明日香新作。清單：Mini Display Figure《序》Vol.1、Vol.2、《破》Vol.1至Vol.4；Premium 制服模型碇真嗣、渚薰；Premium 模型綾波麗（暫稱）Ver.1.5、碇源堂；Premium EVA Series 第13號機、第1 Adams 器 SEELE 版；Premium 葛城艦長；Limited Premium 真理、明日香、明日香×卡西烏斯之槍。</p><h4>相關資訊</h4><p>Good Smile Company（WONDERFUL HOBBY LIFE FOR YOU!! 30，攤位 a）：Nendoroid《新劇場版》綾波麗與式波・明日香・蘭格雷樣本、碇真嗣與渚薰彩色樣本。海洋堂 Hobby 館四萬十攤位（f）：「AR 跳出！福音戰士模型紀念攝影專區」，手機對準即出現角色。福音戰士攤位本身見<a href=\"/news/evangelion-booth-at-wonder-festival-2020-winter-9-february/\">Wonder Festival 2020［冬］福音戰士攤位參展</a>。Kotobukiya 產品頁於2026年12月27日回403，未能核實後續規格。</p>",
+      "<h4>概要</h4><p>2020年2月3日（星期一）公布，2020年2月9日（星期日）10:00至17:00在幕張 Messe 國際展示場1至8號館（千葉縣千葉市美濱區中瀨2-1，郵編261-8550）舉行的「Wonder Festival 2020［冬］」各參展廠商攤位福音戰士相關商品展示與販售資訊，含新作及首次公開模型。入場費2,500日圓（入場票兼官方指南冊，小學生以下免費）。</p><h4>詳情</h4><p>Medicom Toy（2號館2-06，展示7點，內容可能變更）：MAFEX 初號機（2019年5月發售）、初號機覺醒版（2019年10月）、2號機（2019年11月）、零號機（改）（2019年12月）、第13號機（2020年7月預定）；BE@RBRICK 碇真嗣100%與初號機400%（2019年11月）、初號機1000%（2020年2月預定）。threezero（1號館 WONDERFUL HOBBY LIFE FOR YOU!! 31 內 threezero 區）：Robo道初號機塗裝樣本首次展示、Robo道2號機無彩色樣本，均非比例、全高約25cm（2號機含肩部件），ABS／PVC／POM／鋅合金可動模型，建議售價128美元，日本一般流通日圓價格未定；初號機官方網站預約販售原定2020年2月7日開始（日本一般流通近日公布），2號機預約開始未定。Fat Company（WONDERFUL HOBBY LIFE FOR YOU!! 31，攤位 a）：Parfom 變形可動模型原型首次展示 Parfom R! 渚薰（系列首個男性素體）與 Parfom 2號機。</p><h4>詳情</h4><p>日本卓上開發（3-31）：橫1200×深1800mm展示台重現第3新東京市，兵裝大樓林立，場景模型可拍照、可與自備模型合照。販售 Geocraper TOKYO-3 Scenery 專用擴充單元 A.T. Field 與道路部件套裝，會場價1,500日圓含稅；Geocraper TOKYO-3 Scenery 全9種，單品800日圓含稅（抽選式商品）、完整盒8,000日圓含稅10個入（9種＋1個），彩色完成品。Wave（3-16-02）：Dream Tech 1/7 綾波麗（持朗基努斯之槍）與式波・明日香・蘭格雷（持卡西烏斯之槍）PVC完成品，發售時期與價格未定，麗以 POP 面板與剪影圖展示、明日香以 POP 面板剪影圖或原型展示預定。Hobby Max Japan（3-23-01）：綾波麗 Ver.RADIO EVA 1/7（東京 Figure 攤位 Hobby Max 區）與限定原創配色版（福音戰士攤位），價格未定、原定今冬發售，Deco Master 首次公開；源自 RADIO EVA 10周年米山舞五位駕駛員插畫，明日香原創配色版同場首次展示。</p><h4>詳情</h4><p>BANDAI SPIRITS（3-22）：配合原定2020年6月27日上映《新·福音戰士劇場版》，2020年6月發售一番賞「新·福音戰士劇場版～初號機、出擊！～」，一番賞史上首次立體化初號機，獎品 A 初號機、B 明日香、C 綾波麗（暫稱）、D 真希波・真理・伊拉絲多莉亞斯、Last One 明日香模型。Kotobukiya（2-07-01）：式波・明日香・蘭格雷1/6 PVC塗裝完成品，彩色原型會場首次展示預定，發售月與價格未定；綾波麗（暫稱）Plug Suit Ver. 1/6 PVC塗裝完成品，原定2020年5月、12,800日圓未稅，預約中。Gaia Notes（7-25-06）：綾波麗1/6樹脂模型套件，原型田邊信，零件少、要點透明部件，22,000日圓含稅。海洋堂 Figure Museum 黑壁龍遊館（3-01-02）：重現新劇場版名場面的盒裝場景模型，以照明與戲劇演出展示。</p><h4>詳情</h4><p>Bell Fine（3-21）：《新·福音戰士劇場版》1/7式波・明日香・蘭格雷 Plug Suit Ver. 與綾波麗（暫稱）Plug Suit Ver. 塗裝樣本。Union Creative（3-12）：海洋堂 EVANGELION EVOLUTION 換新包裝初號機、2號機、零號機（改）、Mark.06、第13號機；全新造型初號機刀野薙版（《福音戰士與日本刀展》特別版）；Yamaguchi 式可動全新造型 Shinkalion 500 TYPE EVA；新2號機。SEGA Interactive（2-2-02）：三月八日插畫變形模型新系列駕駛員與 Pen Pen；持卡西烏斯之槍明日香、綾波麗（暫稱）、碇源堂、葛城艦長、第13號機、第1 Adams 器（移行中間形態）SEELE 版等再登場；Plug Suit 真理與明日香新作。清單：Mini Display Figure《序》Vol.1、Vol.2、《破》Vol.1至Vol.4；Premium 制服模型碇真嗣、渚薰；Premium 模型綾波麗（暫稱）Ver.1.5、碇源堂；Premium EVA Series 第13號機、第1 Adams 器 SEELE 版；Premium 葛城艦長；Limited Premium 真理、明日香、明日香×卡西烏斯之槍。</p><h4>相關資訊</h4><p>Good Smile Company（WONDERFUL HOBBY LIFE FOR YOU!! 30，攤位 a）：Nendoroid《新劇場版》綾波麗與式波・明日香・蘭格雷樣本、碇真嗣與渚薰彩色樣本。海洋堂 Hobby 館四萬十攤位（f）：「AR 跳出！福音戰士模型紀念攝影專區」，手機對準即出現角色。福音戰士攤位本身見<a href=\"/news/evangelion-booth-at-wonder-festival-2020-winter-9-february/\">Wonder Festival 2020［冬］福音戰士攤位參展</a>。Kotobukiya 產品頁於2026年12月27日回403，未能核實後續規格。</p>",
+      "<h4>概要</h4><p>2020年2月3日（星期一）公布，2020年2月9日（星期日）10:00至17:00在幕张 Messe 国际展示场1至8号馆（千叶县千叶市美滨区中濑2-1，邮编261-8550）举行的“Wonder Festival 2020［冬］”各参展厂商摊位福音战士相关商品展示与贩售资讯，含新作及首次公开模型。入场费2,500日圆（入场票兼官方指南册，小学生以下免费）。</p><h4>详情</h4><p>Medicom Toy（2号馆2-06，展示7点，内容可能变更）：MAFEX 初号机（2019年5月发售）、初号机觉醒版（2019年10月）、2号机（2019年11月）、零号机（改）（2019年12月）、第13号机（2020年7月预定）；BE@RBRICK 碇真嗣100%与初号机400%（2019年11月）、初号机1000%（2020年2月预定）。threezero（1号馆 WONDERFUL HOBBY LIFE FOR YOU!! 31 内 threezero 区）：Robo道初号机涂装样本首次展示、Robo道2号机无彩色样本，均非比例、全高约25cm（2号机含肩部件），ABS／PVC／POM／锌合金可动模型，建议售价128美元，日本一般流通日圆价格未定；初号机官方网站预约贩售原定2020年2月7日开始（日本一般流通近日公布），2号机预约开始未定。Fat Company（WONDERFUL HOBBY LIFE FOR YOU!! 31，摊位 a）：Parfom 变形可动模型原型首次展示 Parfom R! 渚薰（系列首个男性素体）与 Parfom 2号机。</p><h4>详情</h4><p>日本卓上开发（3-31）：横1200×深1800mm展示台重现第3新东京市，兵装大楼林立，场景模型可拍照、可与自备模型合照。贩售 Geocraper TOKYO-3 Scenery 专用扩充单元 A.T. Field 与道路部件套装，会场价1,500日圆含税；Geocraper TOKYO-3 Scenery 全9种，单品800日圆含税（抽选式商品）、完整盒8,000日圆含税10个入（9种＋1个），彩色完成品。Wave（3-16-02）：Dream Tech 1/7 绫波丽（持朗基努斯之枪）与式波・明日香・兰格雷（持卡西乌斯之枪）PVC完成品，发售时期与价格未定，丽以 POP 面板与剪影图展示、明日香以 POP 面板剪影图或原型展示预定。Hobby Max Japan（3-23-01）：绫波丽 Ver.RADIO EVA 1/7（东京 Figure 摊位 Hobby Max 区）与限定原创配色版（福音战士摊位），价格未定、原定今冬发售，Deco Master 首次公开；源自 RADIO EVA 10周年米山舞五位驾驶员插画，明日香原创配色版同场首次展示。</p><h4>详情</h4><p>BANDAI SPIRITS（3-22）：配合原定2020年6月27日上映《新·福音战士剧场版》，2020年6月发售一番赏“新·福音战士剧场版～初号机、出击！～”，一番赏史上首次立体化初号机，奖品 A 初号机、B 明日香、C 绫波丽（暂称）、D 真希波・真理・伊拉丝多莉亚斯、Last One 明日香模型。Kotobukiya（2-07-01）：式波・明日香・兰格雷1/6 PVC涂装完成品，彩色原型会场首次展示预定，发售月与价格未定；绫波丽（暂称）Plug Suit Ver. 1/6 PVC涂装完成品，原定2020年5月、12,800日圆未税，预约中。Gaia Notes（7-25-06）：绫波丽1/6树脂模型套件，原型田边信，零件少、要点透明部件，22,000日圆含税。海洋堂 Figure Museum 黑壁龙游馆（3-01-02）：重现新剧场版名场面的盒装场景模型，以照明与戏剧演出展示。</p><h4>详情</h4><p>Bell Fine（3-21）：《新·福音战士剧场版》1/7式波・明日香・兰格雷 Plug Suit Ver. 与绫波丽（暂称）Plug Suit Ver. 涂装样本。Union Creative（3-12）：海洋堂 EVANGELION EVOLUTION 换新包装初号机、2号机、零号机（改）、Mark.06、第13号机；全新造型初号机刀野薙版（《福音战士与日本刀展》特别版）；Yamaguchi 式可动全新造型 Shinkalion 500 TYPE EVA；新2号机。SEGA Interactive（2-2-02）：三月八日插画变形模型新系列驾驶员与 Pen Pen；持卡西乌斯之枪明日香、绫波丽（暂称）、碇源堂、葛城舰长、第13号机、第1 Adams 器（移行中间形态）SEELE 版等再登场；Plug Suit 真理与明日香新作。清单：Mini Display Figure《序》Vol.1、Vol.2、《破》Vol.1至Vol.4；Premium 制服模型碇真嗣、渚薰；Premium 模型绫波丽（暂称）Ver.1.5、碇源堂；Premium EVA Series 第13号机、第1 Adams 器 SEELE 版；Premium 葛城舰长；Limited Premium 真理、明日香、明日香×卡西乌斯之枪。</p><h4>相关信息</h4><p>Good Smile Company（WONDERFUL HOBBY LIFE FOR YOU!! 30，摊位 a）：Nendoroid《新剧场版》绫波丽与式波・明日香・兰格雷样本、碇真嗣与渚薰彩色样本。海洋堂 Hobby 馆四万十摊位（f）：“AR 跳出！福音战士模型纪念摄影专区”，手机对准即出现角色。福音战士摊位本身见<a href=\"/news/evangelion-booth-at-wonder-festival-2020-winter-9-february/\">Wonder Festival 2020［冬］福音战士摊位参展</a>。Kotobukiya 产品页于2026年12月27日回403，未能核实后续规格。</p>",
+      "<h4>Overview</h4><p>Announced Monday 3 February 2020: Evangelion exhibit and sales information for maker booths at Wonder Festival 2020 Winter, Sunday 9 February 2020, 10:00–17:00, Makuhari Messe Halls 1–8 (2-1 Nakase, Mihama-ku, Chiba, 261-8550), including new and first-shown figures. Admission ¥2,500 including official guidebook ticket, elementary school and under free.</p><h4>Details</h4><p>Medicom Toy (Hall 2, 2-06, seven exhibits, subject to change): MAFEX Unit-01 (May 2019), Unit-01 Awakening (October 2019), Unit-02 (November 2019), Unit-00 Kai (December 2019), Unit-13 (planned July 2020); BE@RBRICK Shinji Ikari 100% and Unit-01 400% (November 2019), Unit-01 1000% (planned February 2020). threezero (Hall 1, Wonderful Hobby Life For You!! 31): Robo-Dou Unit-01 painted sample first shown and Robo-Dou Unit-02 uncoloured sample, both non-scale, about 25cm tall (Unit-02 including shoulder parts), ABS/PVC/POM/zinc-alloy articulated figures, US$128, Japanese retail yen price undecided; Unit-01 official-site preorders planned 7 February 2020, Unit-02 preorder start undecided. Phat Company (Wonderful Hobby Life For You!! 31, booth a): Parfom deformed action figure prototypes first shown, Parfom R! Kaworu Nagisa, first male body in the series, and Parfom Unit-02.</p><h4>Details</h4><p>Nihon Takujo Kaihatsu (3-31): a 1200×1800mm display recreating Tokyo-3 with armament buildings, photographable with visitors' own figures. Sales: Geocraper TOKYO-3 Scenery expansion A.T. Field and Road Parts Set, venue price ¥1,500 tax included; Geocraper TOKYO-3 Scenery, nine types, single ¥800 tax included (trading item), complete box ¥8,000 tax included for ten (nine types plus one), pre-painted. Wave (3-16-02): Dream Tech 1/7 Rei Ayanami with Spear of Longinus and Asuka Shikinami Langley with Spear of Cassius, PVC finished figures, release and price undecided; Rei by POP panel and silhouette, Asuka by POP panel/silhouette or prototype. Hobby Max Japan (3-23-01): Rei Ayanami Ver.RADIO EVA 1/7 at Tokyo Figure booth and limited original-colour version at the Evangelion booth, price undecided, planned that winter, deco master first shown; from Mai Yoneyama's RADIO EVA 10th-anniversary five-pilot illustration, Asuka original-colour version also first shown.</p><h4>Details</h4><p>Bandai Spirits (3-22): for Shin Evangelion then due 27 June 2020, June 2020 Ichiban Kuji Shin Evangelion: Unit-01, Launch!, first Ichiban Kuji Unit-01 figure, prizes A Unit-01, B Asuka, C Rei Ayanami (tentative), D Mari Makinami Illustrious, Last One Asuka. Kotobukiya (2-07-01): Asuka Shikinami Langley 1/6 PVC painted figure, coloured prototype first shown at venue, month and price undecided; Rei Ayanami (tentative) Plug Suit Ver. 1/6 PVC, planned May 2020, ¥12,800 before tax, preorders open. Gaia Notes (7-25-06): Rei Ayanami 1/6 resin kit, sculpt Shin Tanabe, few parts with clear parts at key points, ¥22,000 tax included. Kaiyodo Figure Museum Kurokabe Ryuyukan (3-01-02): box dioramas recreating New Theatrical scenes with lighting effects.</p><h4>Details</h4><p>Bell Fine (3-21): Shin Evangelion 1/7 Asuka Shikinami Langley Plug Suit Ver. and Rei Ayanami (tentative) Plug Suit Ver. painted samples. Union Creative (3-12): Kaiyodo Evangelion Evolution renewed packaging Unit-01, Unit-02, Unit-00 Kai, Mark.06, Unit-13; all-new Unit-01 Katanonagi version from the Evangelion and Japanese Swords exhibition; Yamaguchi articulated all-new Shinkalion 500 TYPE EVA; New Unit-02. Sega Interactive (2-2-02): new deformed series from Sangatsu Hachinichi illustrations with pilots and Pen Pen; returning Asuka with Spear of Cassius, Rei Ayanami (tentative), Gendo Ikari, Captain Katsuragi, Unit-13 and First Adams Vessel transitional SEELE version; new Plug Suit Mari and Asuka. Listed: Mini Display Figure Evangelion: 1.0 Vol.1–2 and 2.0 Vol.1–4; Premium uniform Shinji Ikari and Kaworu Nagisa; Premium Rei Ayanami (tentative) Ver.1.5 and Gendo Ikari; Premium EVA Series Unit-13 and First Adams Vessel SEELE version; Premium Captain Katsuragi; Limited Premium Mari, Asuka and Asuka × Spear of Cassius.</p><h4>Related</h4><p>Good Smile Company (Wonderful Hobby Life For You!! 30, booth a): Nendoroid New Theatrical Rei Ayanami and Asuka Shikinami Langley samples, Shinji Ikari and Kaworu Nagisa coloured samples. Kaiyodo Hobby Hall Shimanto booth (f): AR photo corner where pointing a phone made Evangelion characters appear. For the Evangelion booth itself see <a href=\"/news/evangelion-booth-at-wonder-festival-2020-winter-9-february/\">Evangelion booth at Wonder Festival 2020 Winter</a>. Kotobukiya's product page returned 403 on 27 December 2026, later specifications unverified.</p>",
+      "<h4>概要</h4><p>2020年2月3日（月）発表。2020年2月9日（日）10:00〜17:00、幕張メッセ国際展示場1〜8ホール（千葉県千葉市美浜区中瀬2-1、〒261-8550）開催「ワンダーフェスティバル2020［冬］」各メーカーブースのエヴァンゲリオン関連商品展示・販売情報で、新作・初公開フィギュアを含む。入場料2,500円（入場チケット兼公式ガイドブック、小学生以下無料）。</p><h4>詳細</h4><p>メディコム・トイ（2ホール2-06、展示7点、変更の場合あり）：MAFEX初号機（2019年5月）、初号機覚醒版（2019年10月）、2号機（2019年11月）、零号機（改）（2019年12月）、第13号機（2020年7月予定）、BE@RBRICK碇シンジ100%＆初号機400%（2019年11月）、初号機1000%（2020年2月予定）。threezero（1ホールWONDERFUL HOBBY LIFE FOR YOU!! 31内）：ロボ道初号機塗装サンプル初展示とロボ道2号機無彩色サンプル、各ノンスケール全高約25cm（2号機肩パーツ含む）、ABS／PVC／POM／亜鉛合金可動、希望小売価格128US$、国内円価格未定、初号機公式サイト予約は2020年2月7日予定、2号機予約開始未定。ファット・カンパニー（同31、ブースa）：パルフォム原型初展示、パルフォムR!渚カヲル（シリーズ初男性素体）とパルフォム2号機。</p><h4>詳細</h4><p>日本卓上開発（3-31）：横1200×奥行1800mm展示台に第3新東京市を再現、兵装ビルが並び、撮影可能で自前フィギュアと記念撮影もできた。販売はジオクレイパーTOKYO-3シーナリー専用拡張ユニットA.T.FIELD＆道路パーツセット会場価格1,500円税込、ジオクレイパーTOKYO-3シーナリー全9種、単品800円税込（トレーディング商品）、コンプリートBOX8,000円税込10個入り（9種＋1個）、彩色済完成品。ウェーブ（3-16-02）：ドリームテック1/7綾波レイ（ロンギヌスの槍）と式波・アスカ・ラングレー（カシウスの槍）PVC完成品、発売時期・価格未定、レイはPOPパネル・シルエット画像、アスカはPOPパネル・シルエット画像もしくは原型展示予定。ホビーマックスジャパン（3-23-01）：綾波レイVer.RADIO EVA 1/7（東京フィギュアブース）と限定オリジナルカラー版（エヴァンゲリオンブース）、価格未定・今冬発売予定、デコマス初公開。RADIO EVA10周年米山舞5人イラスト由来でアスカオリジナルカラー版も初展示。</p><h4>詳細</h4><p>BANDAI SPIRITS（3-22）：2020年6月27日公開予定だった『シン・エヴァンゲリオン劇場版』に合わせ2020年6月発売一番くじ「シン・エヴァンゲリオン劇場版～初号機、出撃せよ！～」、一番くじ史上初初号機立体化、A賞初号機、B賞アスカ、C賞アヤナミレイ（仮称）、D賞真希波・マリ・イラストリアス、ラストワン賞アスカ。コトブキヤ（2-07-01）：式波・アスカ・ラングレー1/6 PVC塗装済完成品、彩色原型会場初展示予定、発売月・価格未定。アヤナミレイ（仮称）プラグスーツver.1/6 PVC、2020年5月予定12,800円税抜、予約受付中。ガイアノーツ（7-25-06）：綾波レイ1/6レジンキット、原型タナベシン、少パーツ・要所クリアーパーツ、22,000円税込。海洋堂フィギュアミュージアム黒壁龍遊館（3-01-02）：新劇場版名シーンのボックスジオラマを照明効果で展示。</p><h4>詳細</h4><p>ベルファイン（3-21）：『シン・エヴァンゲリオン劇場版』1/7式波・アスカ・ラングレー プラグスーツVer.とアヤナミレイ（仮称）プラグスーツVer.塗装見本。ユニオンクリエイティブ（3-12）：海洋堂EVANGELION EVOLUTIONリニューアルPKG初号機・2号機・零号機（改）・Mark.06・第13号機、完全新規造形初号機刀野薙Ver.（『ヱヴァンゲリヲンと日本刀展』特別版）、山口式可動完全新規シンカリオン500 TYPE EVA、新2号機。セガ・インタラクティブ（2-2-02）：三月八日イラストのデフォルメ新シリーズでパイロットやペンペン、カシウスの槍アスカ・アヤナミレイ（仮称）・碇ゲンドウ・葛城艦長・第13号機・第1のアダムスの器（移行中間形態）ゼーレ仕様など再登場、プラグスーツ姿マリ・アスカ新作。一覧：ミニディスプレイフィギュア『序』Vol.1・2、『破』Vol.1〜4、プレミアム制服碇シンジ・渚カヲル、プレミアムアヤナミレイ（仮称）ver1.5・碇ゲンドウ、プレミアムEVAシリーズ第13号機・第1のアダムスの器ゼーレ仕様、プレミアム葛城艦長、リミテッドプレミアムマリ・アスカ・アスカ×カシウスの槍。</p><h4>関連情報</h4><p>グッドスマイルカンパニー（WONDERFUL HOBBY LIFE FOR YOU!! 30、ブースa）：ねんどろいど『新劇場版』綾波レイ・式波・アスカ・ラングレーサンプル、碇シンジ・渚カヲル彩色見本。海洋堂ホビー館四万十ブース（f）：「ARで飛び出す！エヴァンゲリオンフィギュアと記念撮影コーナー」でスマホをかざすとキャラが出現。エヴァンゲリオンブース自体は<a href=\"/news/evangelion-booth-at-wonder-festival-2020-winter-9-february/\">ワンダーフェスティバル2020［冬］エヴァブース出展</a>参照。コトブキヤ製品ページは2026年12月27日に403で後続仕様未検証。</p>",
+      "<h4>개요</h4><p>2020년 2월 3일(월) 발표. 2020년 2월 9일(일) 10:00~17:00, 마쿠하리 멧세 국제전시장 1~8홀(지바현 지바시 미하마구 나카세 2-1, 261-8550) 원더 페스티벌 2020 겨울 각 메이커 부스의 에반게리온 관련 상품 전시·판매 정보로 신작·첫 공개 피규어를 포함했다. 입장료 2,500엔(입장권 겸 공식 가이드북, 초등학생 이하 무료).</p><h4>상세</h4><p>메디콤토이(2홀 2-06, 전시 7점, 변경 가능): MAFEX 초호기(2019년 5월), 초호기 각성판(2019년 10월), 2호기(2019년 11월), 영호기 개(2019년 12월), 13호기(2020년 7월 예정), BE@RBRICK 이카리 신지 100%와 초호기 400%(2019년 11월), 초호기 1000%(2020년 2월 예정). threezero(1홀 WONDERFUL HOBBY LIFE FOR YOU!! 31 내): 로보도 초호기 도장 샘플 첫 전시와 로보도 2호기 무채색 샘플, 각 논스케일 전고 약 25cm(2호기 어깨 부품 포함), ABS/PVC/POM/아연합금 가동, 희망소매가 128달러, 일본 엔 가격 미정, 초호기 공식 사이트 예약 2020년 2월 7일 예정, 2호기 예약 시작 미정. 팻 컴퍼니(동 31, 부스 a): 파르폼 원형 첫 전시, 파르폼 R! 나기사 카오루(시리즈 첫 남성 소체)와 파르폼 2호기.</p><h4>상세</h4><p>일본 탁상개발(3-31): 가로 1200×깊이 1800mm 전시대에 제3신도쿄시를 재현, 병장 빌딩이 늘어서고 촬영 가능하며 자기 피규어와 기념촬영도 가능했다. 판매는 지오크레이퍼 TOKYO-3 시너리 전용 확장 유닛 A.T. 필드와 도로 부품 세트 회장가 1,500엔 세금 포함, 지오크레이퍼 TOKYO-3 시너리 전9종, 단품 800엔 세금 포함(트레이딩 상품), 컴플리트 박스 8,000엔 세금 포함 10개입(9종+1개), 채색 완성품. 웨이브(3-16-02): 드림텍 1/7 아야나미 레이(롱기누스의 창)와 시키나미 아스카 랑그레이(카시우스의 창) PVC 완성품, 발매 시기·가격 미정, 레이는 POP 패널·실루엣 이미지, 아스카는 POP 패널·실루엣 이미지 또는 원형 전시 예정. 하비맥스재팬(3-23-01): 아야나미 레이 Ver.RADIO EVA 1/7(도쿄 피규어 부스)과 한정 오리지널 컬러판(에반게리온 부스), 가격 미정·올겨울 발매 예정, 데코 마스터 첫 공개. RADIO EVA 10주년 요네야마 마이 5인 일러스트 유래로 아스카 오리지널 컬러판도 첫 전시.</p><h4>상세</h4><p>반다이 스피리츠(3-22): 2020년 6월 27일 개봉 예정이던 신 에반게리온에 맞춰 2020년 6월 발매 이치반쿠지 '신 에반게리온 극장판~초호기, 출격하라!~', 이치반쿠지 사상 첫 초호기 입체화, A상 초호기, B상 아스카, C상 아야나미 레이(가칭), D상 마키나미 마리 일러스트리어스, 라스트원상 아스카. 코토부키야(2-07-01): 시키나미 아스카 랑그레이 1/6 PVC 도장 완성품, 채색 원형 회장 첫 전시 예정, 발매월·가격 미정. 아야나미 레이(가칭) 플러그슈트 ver. 1/6 PVC, 2020년 5월 예정 12,800엔 세별, 예약 중. 가이아노츠(7-25-06): 아야나미 레이 1/6 레진 키트, 원형 타나베 신, 적은 부품·요소 클리어 부품, 22,000엔 세금 포함. 카이요도 피규어 뮤지엄 쿠로카베 류유칸(3-01-02): 신극장판 명장면 박스 디오라마를 조명 효과로 전시.</p><h4>상세</h4><p>벨파인(3-21): 신 에반게리온 1/7 시키나미 아스카 랑그레이 플러그슈트 Ver.와 아야나미 레이(가칭) 플러그슈트 Ver. 도장 견본. 유니온 크리에이티브(3-12): 카이요도 EVANGELION EVOLUTION 리뉴얼 패키지 초호기·2호기·영호기 개·Mark.06·13호기, 완전 신규 조형 초호기 카타노나기 Ver.(에반게리온과 일본도전 특별판), 야마구치식 가동 완전 신규 신카리온 500 TYPE EVA, 신2호기. 세가 인터랙티브(2-2-02): 산가츠 하치니치 일러스트 데포르메 신시리즈 파일럿과 펜펜, 카시우스의 창 아스카·아야나미 레이(가칭)·이카리 겐도·카츠라기 함장·13호기·제1 아담스의 그릇(이행 중간 형태) 제레 사양 등 재등장, 플러그슈트 마리·아스카 신작. 목록: 미니 디스플레이 피규어 서 Vol.1·2, 파 Vol.1~4, 프리미엄 교복 이카리 신지·나기사 카오루, 프리미엄 아야나미 레이(가칭) ver1.5·이카리 겐도, 프리미엄 EVA 시리즈 13호기·제1 아담스의 그릇 제레 사양, 프리미엄 카츠라기 함장, 리미티드 프리미엄 마리·아스카·아스카×카시우스의 창.</p><h4>관련 정보</h4><p>굿스마일컴퍼니(WONDERFUL HOBBY LIFE FOR YOU!! 30, 부스 a): 넨도로이드 신극장판 아야나미 레이·시키나미 아스카 랑그레이 샘플, 이카리 신지·나기사 카오루 채색 견본. 카이요도 하비관 시만토 부스(f): 'AR로 튀어나오는 에반게리온 피규어 기념촬영 코너'에서 스마트폰을 비추면 캐릭터가 나타났다. 에반게리온 부스 자체는 <a href=\"/news/evangelion-booth-at-wonder-festival-2020-winter-9-february/\">원더 페스티벌 2020 겨울 에바 부스 출전</a> 참조. 코토부키야 제품 페이지는 2026년 12월 27일 403으로 후속 사양 미검증.</p>",
+      "<h4>Resumen</h4><p>Anunciado el lunes 3 de febrero de 2020: exhibición y venta Evangelion en stands de fabricantes en Wonder Festival 2020 Invierno, domingo 9 de febrero de 2020, 10:00–17:00, Makuhari Messe pabellones 1–8 (2-1 Nakase, Mihama-ku, Chiba, 261-8550), con figuras nuevas y primeras muestras. Entrada 2.500 yenes con guía oficial, primaria y menores gratis.</p><h4>Detalles</h4><p>Medicom Toy (pabellón 2, 2-06, siete piezas, cambios posibles): MAFEX Unidad-01 (mayo 2019), Unidad-01 Despertar (octubre 2019), Unidad-02 (noviembre 2019), Unidad-00 Kai (diciembre 2019), Unidad-13 (prevista julio 2020); BE@RBRICK Shinji Ikari 100% y Unidad-01 400% (noviembre 2019), Unidad-01 1000% (febrero 2020). threezero (pabellón 1, Wonderful Hobby Life For You!! 31): Robo-Dou Unidad-01 muestra pintada primera vez y Robo-Dou Unidad-02 sin pintar, sin escala, unos 25 cm (Unidad-02 con hombros), ABS/PVC/POM/aleación de zinc, 128 dólares, precio en yenes sin decidir; reserva Unidad-01 prevista 7 febrero 2020, Unidad-02 sin fecha. Phat Company (mismo 31, stand a): prototipos Parfom, Parfom R! Kaworu Nagisa, primer cuerpo masculino, y Parfom Unidad-02.</p><h4>Detalles</h4><p>Nihon Takujo Kaihatsu (3-31): expositor de 1200×1800 mm recreando Tokyo-3 con edificios armamento, fotografiable con figuras propias. Venta: expansión Geocraper TOKYO-3 Scenery A.T. Field y piezas de carretera, 1.500 yenes impuestos incluidos; Geocraper TOKYO-3 Scenery nueve tipos, individual 800 yenes (producto trading), caja completa 8.000 yenes diez unidades (nueve tipos más uno), prepintado. Wave (3-16-02): Dream Tech 1/7 Rei Ayanami con Lanza de Longinus y Asuka Shikinami Langley con Lanza de Cassius, PVC, lanzamiento y precio sin decidir; Rei por panel POP y silueta, Asuka por panel/silueta o prototipo. Hobby Max Japan (3-23-01): Rei Ayanami Ver.RADIO EVA 1/7 en Tokyo Figure y versión color original limitada en stand Evangelion, precio sin decidir, previsto ese invierno, deco master primera muestra; de la ilustración de cinco pilotos de Mai Yoneyama por el 10º aniversario RADIO EVA, Asuka color original también primera muestra.</p><h4>Detalles</h4><p>Bandai Spirits (3-22): para Shin Evangelion prevista el 27 de junio de 2020, Ichiban Kuji de junio de 2020 Shin Evangelion: ¡Unidad-01, despega!, primera figura Unidad-01 de Ichiban Kuji, premios A Unidad-01, B Asuka, C Rei Ayanami (provisional), D Mari Makinami Illustrious, Last One Asuka. Kotobukiya (2-07-01): Asuka Shikinami Langley 1/6 PVC pintada, prototipo coloreado primera muestra, mes y precio sin decidir; Rei Ayanami (provisional) Plug Suit Ver. 1/6 PVC, prevista mayo 2020, 12.800 yenes sin impuestos, reservas abiertas. Gaia Notes (7-25-06): kit resina Rei Ayanami 1/6, escultura Shin Tanabe, pocas piezas con partes transparentes, 22.000 yenes impuestos incluidos. Kaiyodo Figure Museum Kurokabe Ryuyukan (3-01-02): dioramas en caja de escenas de las películas con iluminación.</p><h4>Detalles</h4><p>Bell Fine (3-21): muestras pintadas Shin Evangelion 1/7 Asuka Shikinami Langley Plug Suit Ver. y Rei Ayanami (provisional) Plug Suit Ver. Union Creative (3-12): Kaiyodo Evangelion Evolution nuevo embalaje Unidad-01, Unidad-02, Unidad-00 Kai, Mark.06, Unidad-13; Unidad-01 Katanonagi totalmente nueva de la exposición Evangelion y espadas japonesas; Shinkalion 500 TYPE EVA articulado Yamaguchi totalmente nuevo; Nueva Unidad-02. Sega Interactive (2-2-02): nueva serie deformada de ilustraciones Sangatsu Hachinichi con pilotos y Pen Pen; regresos Asuka con Lanza de Cassius, Rei Ayanami (provisional), Gendo Ikari, Capitana Katsuragi, Unidad-13 y Primer Recipiente de Adams transición SEELE; nuevas Mari y Asuka Plug Suit. Lista: Mini Display Figure Evangelion: 1.0 Vol.1–2 y 2.0 Vol.1–4; Premium uniforme Shinji Ikari y Kaworu Nagisa; Premium Rei Ayanami (provisional) Ver.1.5 y Gendo Ikari; Premium EVA Series Unidad-13 y Primer Recipiente de Adams SEELE; Premium Capitana Katsuragi; Limited Premium Mari, Asuka y Asuka × Lanza de Cassius.</p><h4>Relacionado</h4><p>Good Smile Company (Wonderful Hobby Life For You!! 30, stand a): muestras Nendoroid Rei Ayanami y Asuka Shikinami Langley de las películas, muestras coloreadas Shinji Ikari y Kaworu Nagisa. Kaiyodo Hobby Hall Shimanto (f): rincón fotográfico AR donde al apuntar el móvil aparecían personajes. El stand Evangelion en <a href=\"/news/evangelion-booth-at-wonder-festival-2020-winter-9-february/\">stand Evangelion en Wonder Festival 2020 Invierno</a>. La página Kotobukiya devolvió 403 el 27 de diciembre de 2026, especificaciones posteriores sin verificar.</p>",
+      "<h4>Aperçu</h4><p>Annoncé lundi 3 février 2020 : exposition et vente Evangelion aux stands fabricants du Wonder Festival 2020 Hiver, dimanche 9 février 2020, 10h00–17h00, Makuhari Messe halls 1–8 (2-1 Nakase, Mihama-ku, Chiba, 261-8550), nouveautés et premières présentations. Entrée 2 500 yens guide officiel inclus, école primaire et moins gratuit.</p><h4>Détails</h4><p>Medicom Toy (hall 2, 2-06, sept pièces, changements possibles) : MAFEX Unité-01 (mai 2019), Unité-01 Éveil (octobre 2019), Unité-02 (novembre 2019), Unité-00 Kai (décembre 2019), Unité-13 (prévue juillet 2020) ; BE@RBRICK Shinji Ikari 100% et Unité-01 400% (novembre 2019), Unité-01 1000% (février 2020). threezero (hall 1, Wonderful Hobby Life For You!! 31) : Robo-Dou Unité-01 échantillon peint en première, Robo-Dou Unité-02 non peint, sans échelle, environ 25 cm (Unité-02 épaules incluses), ABS/PVC/POM/alliage de zinc, 128 dollars, prix yen indécis ; précommande Unité-01 prévue 7 février 2020, Unité-02 sans date. Phat Company (même 31, stand a) : prototypes Parfom, Parfom R! Kaworu Nagisa, premier corps masculin, et Parfom Unité-02.</p><h4>Détails</h4><p>Nihon Takujo Kaihatsu (3-31) : présentoir 1200×1800 mm recréant Tokyo-3 avec bâtiments-armements, photographiable avec ses propres figurines. Vente : extension Geocraper TOKYO-3 Scenery A.T. Field et pièces de route, 1 500 yens taxes incluses ; Geocraper TOKYO-3 Scenery neuf types, unitaire 800 yens (produit trading), boîte complète 8 000 yens dix pièces (neuf types plus un), prépeint. Wave (3-16-02) : Dream Tech 1/7 Rei Ayanami lance de Longinus et Asuka Shikinami Langley lance de Cassius, PVC, sortie et prix indécis ; Rei par panneau POP et silhouette, Asuka par panneau/silhouette ou prototype. Hobby Max Japan (3-23-01) : Rei Ayanami Ver.RADIO EVA 1/7 chez Tokyo Figure et version couleur originale limitée au stand Evangelion, prix indécis, prévue cet hiver-là, deco master en première ; illustration cinq pilotes Mai Yoneyama 10e anniversaire RADIO EVA, Asuka couleur originale aussi en première.</p><h4>Détails</h4><p>Bandai Spirits (3-22) : pour Shin Evangelion alors prévu 27 juin 2020, Ichiban Kuji juin 2020 Shin Evangelion : Unité-01, décolle !, première figurine Unité-01 Ichiban Kuji, lots A Unité-01, B Asuka, C Rei Ayanami (provisoire), D Mari Makinami Illustrious, Last One Asuka. Kotobukiya (2-07-01) : Asuka Shikinami Langley 1/6 PVC peinte, prototype coloré en première, mois et prix indécis ; Rei Ayanami (provisoire) Plug Suit Ver. 1/6 PVC, prévue mai 2020, 12 800 yens hors taxes, précommandes ouvertes. Gaia Notes (7-25-06) : kit résine Rei Ayanami 1/6, sculpture Shin Tanabe, peu de pièces avec parties transparentes, 22 000 yens taxes incluses. Kaiyodo Figure Museum Kurokabe Ryuyukan (3-01-02) : dioramas en boîte de scènes des films avec éclairage.</p><h4>Détails</h4><p>Bell Fine (3-21) : échantillons peints Shin Evangelion 1/7 Asuka Shikinami Langley Plug Suit Ver. et Rei Ayanami (provisoire) Plug Suit Ver. Union Creative (3-12) : Kaiyodo Evangelion Evolution nouvel emballage Unité-01, Unité-02, Unité-00 Kai, Mark.06, Unité-13 ; Unité-01 Katanonagi entièrement nouvelle de l'exposition Evangelion et sabres japonais ; Shinkalion 500 TYPE EVA articulé Yamaguchi entièrement nouveau ; Nouvelle Unité-02. Sega Interactive (2-2-02) : nouvelle série déformée d'illustrations Sangatsu Hachinichi avec pilotes et Pen Pen ; retours Asuka lance de Cassius, Rei Ayanami (provisoire), Gendo Ikari, Capitaine Katsuragi, Unité-13 et Premier Vaisseau d'Adams transition SEELE ; nouvelles Mari et Asuka Plug Suit. Liste : Mini Display Figure Evangelion: 1.0 Vol.1–2 et 2.0 Vol.1–4 ; Premium uniforme Shinji Ikari et Kaworu Nagisa ; Premium Rei Ayanami (provisoire) Ver.1.5 et Gendo Ikari ; Premium EVA Series Unité-13 et Premier Vaisseau d'Adams SEELE ; Premium Capitaine Katsuragi ; Limited Premium Mari, Asuka et Asuka × lance de Cassius.</p><h4>Liens</h4><p>Good Smile Company (Wonderful Hobby Life For You!! 30, stand a) : échantillons Nendoroid Rei Ayanami et Asuka Shikinami Langley des films, échantillons colorés Shinji Ikari et Kaworu Nagisa. Kaiyodo Hobby Hall Shimanto (f) : coin photo AR où pointer un téléphone faisait apparaître les personnages. Le stand Evangelion dans <a href=\"/news/evangelion-booth-at-wonder-festival-2020-winter-9-february/\">stand Evangelion au Wonder Festival 2020 Hiver</a>. La page Kotobukiya a renvoyé 403 le 27 décembre 2026, spécifications ultérieures non vérifiées.</p>"
+    ],
+    "d": [
+      "幕張 Messe 各廠商攤位展示販售：Medicom Toy、threezero、海洋堂、BANDAI 等新作模型與限定商品。",
+      "幕張 Messe 各廠商攤位展示販售：Medicom Toy、threezero、海洋堂、BANDAI 等新作模型與限定商品。",
+      "幕张 Messe 各厂商摊位展示贩售：Medicom Toy、threezero、海洋堂、BANDAI 等新作模型与限定商品。",
+      "Maker booths at Makuhari Messe: Medicom Toy, threezero, Kaiyodo, Bandai and more new figures and limited goods.",
+      "幕張メッセ各メーカーブース：メディコム・トイ、threezero、海洋堂、BANDAIなど新作・限定品。",
+      "마쿠하리 멧세 각 메이커 부스: 메디콤토이, threezero, 카이요도, 반다이 등 신작·한정품.",
+      "Stands en Makuhari Messe: Medicom Toy, threezero, Kaiyodo, Bandai y más figuras y productos limitados.",
+      "Stands à Makuhari Messe : Medicom Toy, threezero, Kaiyodo, Bandai et autres nouveautés limitées."
+    ],
+    "p1": [
+      "舉行：2020-02-09 10:00–17:00",
+      "舉行：2020-02-09 10:00–17:00",
+      "举行：2020-02-09 10:00–17:00",
+      "Held: 9 Feb 2020, 10:00–17:00",
+      "開催：2020-02-09 10:00〜17:00",
+      "개최: 2020-02-09 10:00~17:00",
+      "Celebrado: 9 feb 2020, 10:00–17:00",
+      "Tenu : 9 févr. 2020, 10h00–17h00"
+    ],
+    "p2": [
+      "幕張 Messe 各廠商攤位展示販售：Medicom Toy、threezero、海洋堂、BANDAI 等新作模型與限定商品。",
+      "幕張 Messe 各廠商攤位展示販售：Medicom Toy、threezero、海洋堂、BANDAI 等新作模型與限定商品。",
+      "幕张 Messe 各厂商摊位展示贩售：Medicom Toy、threezero、海洋堂、BANDAI 等新作模型与限定商品。",
+      "Maker booths at Makuhari Messe: Medicom Toy, threezero, Kaiyodo, Bandai and more new figures and limited goods.",
+      "幕張メッセ各メーカーブース：メディコム・トイ、threezero、海洋堂、BANDAIなど新作・限定品。",
+      "마쿠하리 멧세 각 메이커 부스: 메디콤토이, threezero, 카이요도, 반다이 등 신작·한정품.",
+      "Stands en Makuhari Messe: Medicom Toy, threezero, Kaiyodo, Bandai y más figuras y productos limitados.",
+      "Stands à Makuhari Messe : Medicom Toy, threezero, Kaiyodo, Bandai et autres nouveautés limitées."
+    ],
+    "gal1": [
+      "MAFEX 初號機模型",
+      "MAFEX 初號機模型",
+      "MAFEX 初号机模型",
+      "MAFEX Unit-01 figure",
+      "MAFEX初号機フィギュア",
+      "MAFEX 초호기 피규어",
+      "Figura MAFEX Unidad-01",
+      "Figurine MAFEX Unité-01"
+    ],
+    "gal2": [
+      "MAFEX 初號機覺醒版模型",
+      "MAFEX 初號機覺醒版模型",
+      "MAFEX 初号机觉醒版模型",
+      "MAFEX Unit-01 Awakening figure",
+      "MAFEX初号機覚醒版フィギュア",
+      "MAFEX 초호기 각성판 피규어",
+      "Figura MAFEX Unidad-01 Despertar",
+      "Figurine MAFEX Unité-01 Éveil"
+    ],
+    "gal3": [
+      "MAFEX 2號機模型",
+      "MAFEX 2號機模型",
+      "MAFEX 2号机模型",
+      "MAFEX Unit-02 figure",
+      "MAFEX2号機フィギュア",
+      "MAFEX 2호기 피규어",
+      "Figura MAFEX Unidad-02",
+      "Figurine MAFEX Unité-02"
+    ],
+    "gal4": [
+      "MAFEX 零號機（改）模型",
+      "MAFEX 零號機（改）模型",
+      "MAFEX 零号机（改）模型",
+      "MAFEX Unit-00 Kai figure",
+      "MAFEX零号機（改）フィギュア",
+      "MAFEX 영호기 개 피규어",
+      "Figura MAFEX Unidad-00 Kai",
+      "Figurine MAFEX Unité-00 Kai"
+    ],
+    "gal5": [
+      "MAFEX 第13號機持雙槍模型",
+      "MAFEX 第13號機持雙槍模型",
+      "MAFEX 第13号机持双枪模型",
+      "MAFEX Unit-13 figure with two spears",
+      "MAFEX第13号機双槍フィギュア",
+      "MAFEX 13호기 쌍창 피규어",
+      "Figura MAFEX Unidad-13 con dos lanzas",
+      "Figurine MAFEX Unité-13 deux lances"
+    ],
+    "gal6": [
+      "BE@RBRICK 真嗣100%與初號機400%大小比較",
+      "BE@RBRICK 真嗣100%與初號機400%大小比較",
+      "BE@RBRICK 真嗣100%与初号机400%大小比较",
+      "BE@RBRICK Shinji 100% and Unit-01 400% size comparison",
+      "BE@RBRICKシンジ100%と初号機400%比較",
+      "BE@RBRICK 신지 100%와 초호기 400% 비교",
+      "Comparación BE@RBRICK Shinji 100% y Unidad-01 400%",
+      "Comparaison BE@RBRICK Shinji 100% et Unité-01 400%"
+    ],
+    "gal7": [
+      "BE@RBRICK 初號機1000%",
+      "BE@RBRICK 初號機1000%",
+      "BE@RBRICK 初号机1000%",
+      "BE@RBRICK Unit-01 1000%",
+      "BE@RBRICK初号機1000%",
+      "BE@RBRICK 초호기 1000%",
+      "BE@RBRICK Unidad-01 1000%",
+      "BE@RBRICK Unité-01 1000%"
+    ],
+    "gal8": [
+      "threezero Robo道初號機塗裝樣本海報",
+      "threezero Robo道初號機塗裝樣本海報",
+      "threezero Robo道初号机涂装样本海报",
+      "threezero Robo-Dou Unit-01 painted sample poster",
+      "threezeroロボ道初号機塗装サンプルポスター",
+      "threezero 로보도 초호기 도장 샘플 포스터",
+      "Cartel muestra pintada threezero Robo-Dou Unidad-01",
+      "Affiche échantillon peint threezero Robo-Dou Unité-01"
+    ],
+    "gal9": [
+      "Robo道2號機無彩色樣本，監修中",
+      "Robo道2號機無彩色樣本，監修中",
+      "Robo道2号机无彩色样本，监修中",
+      "Robo-Dou Unit-02 uncoloured sample under supervision",
+      "ロボ道2号機無彩色サンプル、監修中",
+      "로보도 2호기 무채색 샘플, 감수 중",
+      "Muestra sin pintar Robo-Dou Unidad-02 en supervisión",
+      "Échantillon non peint Robo-Dou Unité-02 en supervision"
+    ],
+    "gal10": [
+      "Parfom R! 渚薰原型",
+      "Parfom R! 渚薰原型",
+      "Parfom R! 渚薰原型",
+      "Parfom R! Kaworu Nagisa prototype",
+      "パルフォムR!渚カヲル原型",
+      "파르폼 R! 나기사 카오루 원형",
+      "Prototipo Parfom R! Kaworu Nagisa",
+      "Prototype Parfom R! Kaworu Nagisa"
+    ],
+    "gal11": [
+      "Parfom 2號機原型",
+      "Parfom 2號機原型",
+      "Parfom 2号机原型",
+      "Parfom Unit-02 prototype",
+      "パルフォム2号機原型",
+      "파르폼 2호기 원형",
+      "Prototipo Parfom Unidad-02",
+      "Prototype Parfom Unité-02"
+    ],
+    "gal12": [
+      "Geocraper 道路部件套裝",
+      "Geocraper 道路部件套裝",
+      "Geocraper 道路部件套装",
+      "Geocraper road parts set",
+      "ジオクレイパー道路パーツセット",
+      "지오크레이퍼 도로 부품 세트",
+      "Set piezas carretera Geocraper",
+      "Set pièces de route Geocraper"
+    ],
+    "gal13": [
+      "Geocraper 第3新東京市場景與初號機",
+      "Geocraper 第3新東京市場景與初號機",
+      "Geocraper 第3新东京市场景与初号机",
+      "Geocraper Tokyo-3 scenery with Unit-01",
+      "ジオクレイパー第3新東京市と初号機",
+      "지오크레이퍼 제3신도쿄시와 초호기",
+      "Escenario Geocraper Tokyo-3 con Unidad-01",
+      "Décor Geocraper Tokyo-3 avec Unité-01"
+    ],
+    "gal14": [
+      "Geocraper A.T. Field 部件",
+      "Geocraper A.T. Field 部件",
+      "Geocraper A.T. Field 部件",
+      "Geocraper A.T. Field part",
+      "ジオクレイパーA.T.FIELDパーツ",
+      "지오크레이퍼 A.T. 필드 부품",
+      "Pieza A.T. Field Geocraper",
+      "Pièce A.T. Field Geocraper"
+    ],
+    "gal15": [
+      "Geocraper TOKYO-3 Scenery 城市模型",
+      "Geocraper TOKYO-3 Scenery 城市模型",
+      "Geocraper TOKYO-3 Scenery 城市模型",
+      "Geocraper TOKYO-3 Scenery city model",
+      "ジオクレイパーTOKYO-3シーナリー都市模型",
+      "지오크레이퍼 TOKYO-3 시너리 도시 모형",
+      "Modelo ciudad Geocraper TOKYO-3 Scenery",
+      "Maquette ville Geocraper TOKYO-3 Scenery"
+    ],
+    "gal16": [
+      "Wave 綾波麗1/7剪影 POP 面板",
+      "Wave 綾波麗1/7剪影 POP 面板",
+      "Wave 绫波丽1/7剪影 POP 面板",
+      "Wave Rei Ayanami 1/7 silhouette POP panel",
+      "ウェーブ綾波レイ1/7シルエットPOPパネル",
+      "웨이브 아야나미 레이 1/7 실루엣 POP 패널",
+      "Panel POP silueta Wave Rei Ayanami 1/7",
+      "Panneau POP silhouette Wave Rei Ayanami 1/7"
+    ],
+    "gal17": [
+      "一番賞初號機模型",
+      "一番賞初號機模型",
+      "一番赏初号机模型",
+      "Ichiban Kuji Unit-01 figure",
+      "一番くじ初号機フィギュア",
+      "이치반쿠지 초호기 피규어",
+      "Figura Ichiban Kuji Unidad-01",
+      "Figurine Ichiban Kuji Unité-01"
+    ],
+    "gal18": [
+      "Kotobukiya 明日香1/6原型，監修中",
+      "Kotobukiya 明日香1/6原型，監修中",
+      "Kotobukiya 明日香1/6原型，监修中",
+      "Kotobukiya Asuka 1/6 prototype under supervision",
+      "コトブキヤアスカ1/6原型、監修中",
+      "코토부키야 아스카 1/6 원형, 감수 중",
+      "Prototipo Kotobukiya Asuka 1/6 en supervisión",
+      "Prototype Kotobukiya Asuka 1/6 en supervision"
+    ],
+    "gal19": [
+      "Kotobukiya 綾波麗（暫稱）Plug Suit Ver. 1/6",
+      "Kotobukiya 綾波麗（暫稱）Plug Suit Ver. 1/6",
+      "Kotobukiya 绫波丽（暂称）Plug Suit Ver. 1/6",
+      "Kotobukiya Rei Ayanami (tentative) Plug Suit Ver. 1/6",
+      "コトブキヤアヤナミレイ（仮称）プラグスーツver.1/6",
+      "코토부키야 아야나미 레이(가칭) 플러그슈트 ver. 1/6",
+      "Kotobukiya Rei Ayanami (provisional) Plug Suit Ver. 1/6",
+      "Kotobukiya Rei Ayanami (provisoire) Plug Suit Ver. 1/6"
+    ],
+    "gal20": [
+      "Gaia Notes 綾波麗1/6樹脂模型完成例",
+      "Gaia Notes 綾波麗1/6樹脂模型完成例",
+      "Gaia Notes 绫波丽1/6树脂模型完成例",
+      "Gaia Notes Rei Ayanami 1/6 resin kit built example",
+      "ガイアノーツ綾波レイ1/6レジンキット完成例",
+      "가이아노츠 아야나미 레이 1/6 레진 키트 완성 예",
+      "Ejemplo montado kit resina Gaia Notes Rei 1/6",
+      "Exemple monté kit résine Gaia Notes Rei 1/6"
+    ],
+    "gal21": [
+      "海洋堂盒裝場景模型，初號機對使徒",
+      "海洋堂盒裝場景模型，初號機對使徒",
+      "海洋堂盒装场景模型，初号机对使徒",
+      "Kaiyodo box diorama, Unit-01 against Angel",
+      "海洋堂ボックスジオラマ、初号機対使徒",
+      "카이요도 박스 디오라마, 초호기 대 사도",
+      "Diorama en caja Kaiyodo, Unidad-01 contra Ángel",
+      "Diorama en boîte Kaiyodo, Unité-01 contre Ange"
+    ],
+    "gal22": [
+      "海洋堂盒裝場景模型，2號機空中場面",
+      "海洋堂盒裝場景模型，2號機空中場面",
+      "海洋堂盒装场景模型，2号机空中场面",
+      "Kaiyodo box diorama, Unit-02 aerial scene",
+      "海洋堂ボックスジオラマ、2号機空中場面",
+      "카이요도 박스 디오라마, 2호기 공중 장면",
+      "Diorama en caja Kaiyodo, Unidad-02 en el aire",
+      "Diorama en boîte Kaiyodo, Unité-02 en l'air"
+    ],
+    "gal23": [
+      "SEGA Mini Display《序》Vol.1 真嗣與薰",
+      "SEGA Mini Display《序》Vol.1 真嗣與薰",
+      "SEGA Mini Display《序》Vol.1 真嗣与薰",
+      "Sega Mini Display Evangelion: 1.0 Vol.1 Shinji and Kaworu",
+      "セガミニディスプレイ『序』Vol.1シンジとカヲル",
+      "세가 미니 디스플레이 서 Vol.1 신지와 카오루",
+      "Sega Mini Display Evangelion: 1.0 Vol.1 Shinji y Kaworu",
+      "Sega Mini Display Evangelion: 1.0 Vol.1 Shinji et Kaworu"
+    ],
+    "gal24": [
+      "SEGA Mini Display《序》Vol.2 麗與 Pen Pen",
+      "SEGA Mini Display《序》Vol.2 麗與 Pen Pen",
+      "SEGA Mini Display《序》Vol.2 丽与 Pen Pen",
+      "Sega Mini Display Evangelion: 1.0 Vol.2 Rei and Pen Pen",
+      "セガミニディスプレイ『序』Vol.2レイとペンペン",
+      "세가 미니 디스플레이 서 Vol.2 레이와 펜펜",
+      "Sega Mini Display Evangelion: 1.0 Vol.2 Rei y Pen Pen",
+      "Sega Mini Display Evangelion: 1.0 Vol.2 Rei et Pen Pen"
+    ],
+    "gal25": [
+      "SEGA Mini Display《破》Vol.1 明日香與真理",
+      "SEGA Mini Display《破》Vol.1 明日香與真理",
+      "SEGA Mini Display《破》Vol.1 明日香与真理",
+      "Sega Mini Display Evangelion: 2.0 Vol.1 Asuka and Mari",
+      "セガミニディスプレイ『破』Vol.1アスカとマリ",
+      "세가 미니 디스플레이 파 Vol.1 아스카와 마리",
+      "Sega Mini Display Evangelion: 2.0 Vol.1 Asuka y Mari",
+      "Sega Mini Display Evangelion: 2.0 Vol.1 Asuka et Mari"
+    ],
+    "gal26": [
+      "SEGA Mini Display《破》Vol.2 明日香與 Pen Pen",
+      "SEGA Mini Display《破》Vol.2 明日香與 Pen Pen",
+      "SEGA Mini Display《破》Vol.2 明日香与 Pen Pen",
+      "Sega Mini Display Evangelion: 2.0 Vol.2 Asuka and Pen Pen",
+      "セガミニディスプレイ『破』Vol.2アスカとペンペン",
+      "세가 미니 디스플레이 파 Vol.2 아스카와 펜펜",
+      "Sega Mini Display Evangelion: 2.0 Vol.2 Asuka y Pen Pen",
+      "Sega Mini Display Evangelion: 2.0 Vol.2 Asuka et Pen Pen"
+    ],
+    "gal27": [
+      "SEGA Mini Display《破》Vol.3 麗與真理",
+      "SEGA Mini Display《破》Vol.3 麗與真理",
+      "SEGA Mini Display《破》Vol.3 丽与真理",
+      "Sega Mini Display Evangelion: 2.0 Vol.3 Rei and Mari",
+      "セガミニディスプレイ『破』Vol.3レイとマリ",
+      "세가 미니 디스플레이 파 Vol.3 레이와 마리",
+      "Sega Mini Display Evangelion: 2.0 Vol.3 Rei y Mari",
+      "Sega Mini Display Evangelion: 2.0 Vol.3 Rei et Mari"
+    ],
+    "gal28": [
+      "SEGA Mini Display《破》Vol.4 真嗣與薰 Plug Suit",
+      "SEGA Mini Display《破》Vol.4 真嗣與薰 Plug Suit",
+      "SEGA Mini Display《破》Vol.4 真嗣与薰 Plug Suit",
+      "Sega Mini Display Evangelion: 2.0 Vol.4 Shinji and Kaworu plugsuits",
+      "セガミニディスプレイ『破』Vol.4シンジとカヲルプラグスーツ",
+      "세가 미니 디스플레이 파 Vol.4 신지와 카오루 플러그슈트",
+      "Sega Mini Display Evangelion: 2.0 Vol.4 Shinji y Kaworu trajes",
+      "Sega Mini Display Evangelion: 2.0 Vol.4 Shinji et Kaworu combinaisons"
+    ],
+    "gal29": [
+      "SEGA Premium 制服模型真嗣與薰",
+      "SEGA Premium 制服模型真嗣與薰",
+      "SEGA Premium 制服模型真嗣与薰",
+      "Sega Premium uniform figures Shinji and Kaworu",
+      "セガプレミアム制服シンジとカヲル",
+      "세가 프리미엄 교복 신지와 카오루",
+      "Figuras Premium uniforme Sega Shinji y Kaworu",
+      "Figurines Premium uniforme Sega Shinji et Kaworu"
+    ],
+    "gal30": [
+      "SEGA Premium 綾波麗（暫稱）Ver.1.5",
+      "SEGA Premium 綾波麗（暫稱）Ver.1.5",
+      "SEGA Premium 绫波丽（暂称）Ver.1.5",
+      "Sega Premium Rei Ayanami (tentative) Ver.1.5",
+      "セガプレミアムアヤナミレイ（仮称）ver1.5",
+      "세가 프리미엄 아야나미 레이(가칭) ver1.5",
+      "Sega Premium Rei Ayanami (provisional) Ver.1.5",
+      "Sega Premium Rei Ayanami (provisoire) Ver.1.5"
+    ],
+    "gal31": [
+      "SEGA Premium 碇源堂模型",
+      "SEGA Premium 碇源堂模型",
+      "SEGA Premium 碇源堂模型",
+      "Sega Premium Gendo Ikari figure",
+      "セガプレミアム碇ゲンドウ",
+      "세가 프리미엄 이카리 겐도",
+      "Figura Sega Premium Gendo Ikari",
+      "Figurine Sega Premium Gendo Ikari"
+    ],
+    "gal32": [
+      "SEGA Premium EVA Series 第13號機",
+      "SEGA Premium EVA Series 第13號機",
+      "SEGA Premium EVA Series 第13号机",
+      "Sega Premium EVA Series Unit-13",
+      "セガプレミアムEVAシリーズ第13号機",
+      "세가 프리미엄 EVA 시리즈 13호기",
+      "Sega Premium EVA Series Unidad-13",
+      "Sega Premium EVA Series Unité-13"
+    ],
+    "gal33": [
+      "SEGA Premium EVA Series 第1 Adams 器 SEELE 版",
+      "SEGA Premium EVA Series 第1 Adams 器 SEELE 版",
+      "SEGA Premium EVA Series 第1 Adams 器 SEELE 版",
+      "Sega Premium EVA Series First Adams Vessel SEELE version",
+      "セガプレミアムEVAシリーズ第1のアダムスの器ゼーレ仕様",
+      "세가 프리미엄 EVA 시리즈 제1 아담스의 그릇 제레 사양",
+      "Sega Premium EVA Series Primer Recipiente de Adams SEELE",
+      "Sega Premium EVA Series Premier Vaisseau d'Adams SEELE"
+    ],
+    "gal34": [
+      "SEGA Premium 葛城艦長模型",
+      "SEGA Premium 葛城艦長模型",
+      "SEGA Premium 葛城舰长模型",
+      "Sega Premium Captain Katsuragi figure",
+      "セガプレミアム葛城艦長",
+      "세가 프리미엄 카츠라기 함장",
+      "Figura Sega Premium Capitana Katsuragi",
+      "Figurine Sega Premium Capitaine Katsuragi"
+    ],
+    "gal35": [
+      "海洋堂四萬十 AR 攝影專區初號機與零號機圖",
+      "海洋堂四萬十 AR 攝影專區初號機與零號機圖",
+      "海洋堂四万十 AR 摄影专区初号机与零号机图",
+      "Kaiyodo Shimanto AR photo corner Unit-01 and Unit-00 art",
+      "海洋堂四万十AR撮影コーナー初号機と零号機図",
+      "카이요도 시만토 AR 촬영 코너 초호기와 영호기 그림",
+      "Arte rincón AR Kaiyodo Shimanto Unidad-01 y Unidad-00",
+      "Visuel coin AR Kaiyodo Shimanto Unité-01 et Unité-00"
+    ]
+  },
+  "related": [
+    "news:eva-8185"
   ],
-  "full": [
-   "<h4>概要</h4><p>2020年2月9日在幕張展覽館舉行的全球最大造型盛會 Wonder Festival 2020[冬]，公開各參展廠商攤位的福音戰士相關商品展示與販售資訊，包括新作與首次公開模型。</p><h4>詳情</h4><p>Medicom Toy 攤位（2號館2-06）展示7件：MAFEX 初號機、初號機覺醒版、二號機、零號機（改）、預定2020年7月發售的第13號機，BE@RBRICK 真嗣100%與初號機400%套裝及初號機1000%。threezero 於1號館 WONDERFUL HOBBY LIFE FOR YOU!! 31 內首次展示鋅合金壓鑄骨架可動模型「Robo道」第2彈初號機上色樣品（非比例、全高約25厘米，ABS、PVC、POM與鋅合金製）及二號機無彩色樣品。</p>",
-   "<h4>概要</h4><p>2020年2月9日喺幕張展覽館舉行嘅全球最大造型盛會 Wonder Festival 2020[冬]，公開各參展廠商攤位嘅福音戰士相關商品展示同販售資訊，包括新作同首次公開模型。</p><h4>詳情</h4><p>Medicom Toy 攤位（2號館2-06）展示7件：MAFEX 初號機、初號機覺醒版、二號機、零號機（改）、預定2020年7月發售嘅第13號機，BE@RBRICK 真嗣100%同初號機400%套裝及初號機1000%。threezero 喺1號館 WONDERFUL HOBBY LIFE FOR YOU!! 31 入面首次展示鋅合金壓鑄骨架可動模型「Robo道」第2彈初號機上色樣品（非比例、全高約25厘米，ABS、PVC、POM同鋅合金製）同二號機無彩色樣品。</p>",
-   "<h4>概要</h4><p>2020年2月9日在幕张展览馆举行的全球最大造型盛会 Wonder Festival 2020[冬]，公开各参展厂商摊位的福音战士相关商品展示与贩售资讯，包括新作与首次公开模型。</p><h4>详情</h4><p>Medicom Toy 摊位（2号馆2-06）展示7件：MAFEX 初号机、初号机觉醒版、二号机、零号机（改）、预定2020年7月发售的第13号机，BE@RBRICK 真嗣100%与初号机400%套装及初号机1000%。threezero 于1号馆 WONDERFUL HOBBY LIFE FOR YOU!! 31 内首次展示锌合金压铸骨架可动模型「Robo道」第2弹初号机上色样品（非比例、全高约25厘米，ABS、PVC、POM与锌合金制）及二号机无彩色样品。</p>",
-   "<h4>Overview</h4><p>Exhibit and sales information for Evangelion goods at maker booths was published for Wonder Festival 2020 Winter, the world's largest modelling festival, held 9 February 2020 at Makuhari Messe, including new and first-shown figures.</p><h4>Details</h4><p>Medicom Toy (Hall 2, booth 2-06) showed seven items: Mafex Unit-01, Unit-01 Awakening, Unit-02, Unit-00 Kai, Unit-13 due July 2020, Be@rbrick Shinji 100% and Unit-01 400% set, and Be@rbrick Unit-01 1000%. Threezero, inside Wonderful Hobby Life for You!! 31 in Hall 1, first showed the painted sample of Robo-Dou Unit-01, second in its zinc-alloy die-cast frame action figure line (non-scale, about 25 cm, ABS, PVC, POM and zinc alloy), plus an unpainted Robo-Dou Unit-02 sample.</p>",
-   "<h4>概要</h4><p>2020年2月9日に幕張メッセで開催される世界最大の造形の祭典『ワンダーフェスティバル2020冬』で、各メーカーのブースにおけるエヴァンゲリオン関連商品の展示・販売情報が公開され、新作や初公開フィギュアも含まれた。</p><h4>詳細</h4><p>メディコム・トイ（2ホール2-06）は7点を展示予定で、MAFEX初号機、初号機覚醒版、2号機、零号機（改）、2020年7月発売予定の第13号機、BE@RBRICKシンジ100%＆初号機400%、BE@RBRICK初号機1000%。threezeroは1ホール「ワンホビ31」内で、亜鉛合金ダイキャストフレーム可動フィギュア「ロボ道」第2弾初号機の塗装サンプル（ノンスケール全高約25cm、ABS&PVC&POM&亜鉛合金製）を初展示し、無彩色のロボ道2号機サンプルも展示した。</p>",
-   "<h4>개요</h4><p>2020년 2월 9일 마쿠하리 멧세에서 개최되는 세계 최대 조형 축제 원더 페스티벌 2020 겨울에서 각 메이커 부스의 에반게리온 관련 상품 전시·판매 정보가 공개됐고 신작과 첫 공개 피규어도 포함됐다.</p><h4>상세</h4><p>메디콤 토이(2홀 2-06)는 7점 전시 예정으로 MAFEX 초호기, 초호기 각성판, 2호기, 영호기(개), 2020년 7월 발매 예정 제13호기, BE@RBRICK 신지 100%·초호기 400%, BE@RBRICK 초호기 1000%. threezero는 1홀 원호비31 안에서 아연합금 다이캐스트 프레임 가동 피규어 로보도 제2탄 초호기 도색 샘플(논스케일 전고 약 25cm, ABS·PVC·POM·아연합금제)을 첫 전시하고 무채색 로보도 2호기 샘플도 전시했다.</p>",
-   "<h4>Resumen</h4><p>Se publicó información de exposición y venta de productos Evangelion en stands para Wonder Festival 2020 invierno, mayor festival mundial de modelismo, el 9 de febrero de 2020 en Makuhari Messe, con figuras nuevas y primicias.</p><h4>Detalles</h4><p>Medicom Toy (pabellón 2, stand 2-06) mostró siete piezas: Mafex Unidad-01, Unidad-01 Despertar, Unidad-02, Unidad-00 Kai, Unidad-13 prevista julio 2020, set Be@rbrick Shinji 100% y Unidad-01 400%, y Be@rbrick Unidad-01 1000%. Threezero, en Wonderful Hobby Life for You!! 31 del pabellón 1, mostró por primera vez la muestra pintada de Robo-Dou Unidad-01, segunda de su línea con armazón de zinc (sin escala, unos 25 cm, ABS, PVC, POM y zinc), y muestra sin pintar de Unidad-02.</p>",
-   "<h4>Aperçu</h4><p>Informations d'exposition et vente Evangelion aux stands publiées pour Wonder Festival 2020 hiver, plus grand festival mondial de modélisme, le 9 février 2020 à Makuhari Messe, avec nouveautés et premières.</p><h4>Détails</h4><p>Medicom Toy (hall 2, stand 2-06) montrait sept pièces : Mafex Unité-01, Unité-01 Éveil, Unité-02, Unité-00 Kai, Unité-13 prévue juillet 2020, set Be@rbrick Shinji 100% et Unité-01 400%, Be@rbrick Unité-01 1000%. Threezero, dans Wonderful Hobby Life for You!! 31 hall 1, montrait pour la première fois l'échantillon peint Robo-Dou Unité-01, deuxième de sa gamme à armature zinc (sans échelle, environ 25 cm, ABS, PVC, POM et zinc), et un échantillon non peint Unité-02.</p>"
+  "images": [
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-34b6f14389c8bb91fd33907de2de6f08.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-af7388f045a600098c8fd14624c473d3.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c018ef3170cf1f77af5105c3d8eacf3.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f8954b55e9ee93318e83242afccb16ee.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7a10e959c27ce1ff589a8f733ba57db4.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-ff2180bdc39053bd6b29e28d1dfc1c8e.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4a456808b621c923d33f1abd4bd4d049.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac55aab8aeb1d190559f5836f5bf2c58.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e049a6516c7d403aa7547c72430f6e72.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0fd820addaa8d7ea0ab4a80dff713bc2.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7420de29cce445dc6c0e39ab548db6bf.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0aff690c3bbdb316d0ca5a53b6ae6a5d.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-40aa2824a15d343123a5bf8d039935d6.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ee0c1c0eba3fbc8843129ce60fb8970d.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ec7286b16dfcf92c99bc548b88904370.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c0e1e93128a88b3fc65d953e891f8c6.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cd1779d2495d6e76e304fe7784715be2.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f71e4b7689b7fddf5735b69c774f33ed.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cdcace2f381c38b077f5578e8570e0f5.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bac8b319b77bd07556406e53c905d553.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e330dbebce02707cd55997c1753decb3.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e8d7a0e2325fb9c383b705bfe4715a51.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5999560360a2b382a08fa14c3ddfbe41.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a7993248eee0c8fcff7f0b6efe5be8eb.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1e4519629f75e112ec89a0cb7c141000.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7a196a6a58a8b225f0e32292a0839ff9.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b53c5ccbe524682f3c7f9fce7ea6a065.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4ea35fce717f282dc157ff60a528ec86.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0fe1db5d14e165abdd08d1af1d2e81d4.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2e54cda39919b66ae1522355d7f28eef.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aa6db1d9a8e736cfe7b0d3bfd3a9ae55.webp",
+      "altKey": "gal31"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-60195ddd708f54d38b2da1cdab2dc5b3.webp",
+      "altKey": "gal32"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-daea003c702960a94ee7a5e3e4829d3a.webp",
+      "altKey": "gal33"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b98d4aa466b3f5ed366795ac290473a9.webp",
+      "altKey": "gal34"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e95d56115f69faf6c926a8c8727fa9c1.webp",
+      "altKey": "gal35"
+    }
   ],
-  "d": [
-   "幕張展覽館各廠商攤位展示新作模型，包括 Medicom Toy MAFEX、BE@RBRICK 與 threezero Robo道。",
-   "幕張展覽館各廠商攤位展示新作模型，包括 Medicom Toy MAFEX、BE@RBRICK 同 threezero Robo道。",
-   "幕张展览馆各厂商摊位展示新作模型，包括 Medicom Toy MAFEX、BE@RBRICK 与 threezero Robo道。",
-   "Makuhari Messe booths: Medicom Toy Mafex and Be@rbrick, threezero Robo-Dou.",
-   "幕張メッセ各社ブース、メディコムMAFEX・BE@RBRICK、threezeroロボ道など展示。",
-   "마쿠하리 멧세 각사 부스, 메디콤 MAFEX·BE@RBRICK, threezero 로보도 등 전시.",
-   "Makuhari Messe: Mafex y Be@rbrick de Medicom, Robo-Dou de threezero.",
-   "Makuhari Messe : Mafex et Be@rbrick Medicom, Robo-Dou threezero."
-  ],
-  "p1": [
-   "日期／期間：2020-02-03",
-   "日期／期間：2020-02-03",
-   "日期／期间：2020-02-03",
-   "Date / Period: 2020-02-03",
-   "日付・期間：2020-02-03",
-   "날짜·기간：2020-02-03",
-   "Fecha / periodo: 2020-02-03",
-   "Date / période: 2020-02-03"
-  ]
- }
+  "coverage": {
+    "sourceImages": 36,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

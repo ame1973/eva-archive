@@ -1,83 +1,286 @@
 {
- "id": "eva-8127",
- "publishedAt": "2020-02-03",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8127",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-02-03"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "RADIO EVA 最新商品！米山舞全新插畫 Mai Yoneyama Collection 終於登場 Radio Eva Mai Yoneyama Collection Finally Arrives RADIO EVA最新アイテム、米山舞描き下ろしMai Yoneyama Collection登場|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/8127",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 2 月 3 日",
-   "2020 年 2 月 3 日",
-   "2020 年 2 月 3 日",
-   "3 Feb 2020",
-   "2020年2月3日",
-   "2020년 2월 3일",
-   "3 feb 2020",
-   "3 févr. 2020"
+  "id": "eva-8127",
+  "publishedAt": "2020-02-03",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8127",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-02-03"
+    }
   ],
-  "t": [
-   "RADIO EVA 最新商品！米山舞全新插畫 Mai Yoneyama Collection 終於登場",
-   "RADIO EVA 最新商品！米山舞全新插畫 Mai Yoneyama Collection 終於登場",
-   "RADIO EVA 最新商品！米山舞全新插画 Mai Yoneyama Collection 终于登场",
-   "Radio Eva Mai Yoneyama Collection Finally Arrives",
-   "RADIO EVA最新アイテム、米山舞描き下ろしMai Yoneyama Collection登場",
-   "RADIO EVA 최신 아이템, 요네야마 마이 Mai Yoneyama Collection 등장",
-   "Colección Mai Yoneyama de Radio Eva por fin disponible",
-   "Collection Mai Yoneyama de Radio Eva enfin disponible"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "紀念澀谷 PARCO 開業，黑白衣身呈現五名駕駛員：T恤6,000、連帽衫9,000、剪裁上衣8,000日圓。",
-   "紀念澀谷 PARCO 開業，黑白衣身呈現五名駕駛員：T恤6,000、連帽衫9,000、剪裁上衣8,000日圓。",
-   "纪念涩谷 PARCO 开业，黑白衣身呈现五名驾驶员：T恤6,000、连帽衫9,000、剪裁上衣8,000日元。",
-   "Shibuya Parco art on black/white: tee ¥6,000, parka ¥9,000, cutsew ¥8,000.",
-   "渋谷パルコ記念、白黒ボディに5人、Tシャツ6,000円・パーカ9,000円・カットソー8,000円。",
-   "시부야 파르코 기념, 흑백 바디에 5인, 티셔츠 6,000엔·후디 9,000엔·컷소 8,000엔.",
-   "Arte Shibuya Parco en blanco/negro: camiseta 6.000, sudadera 9.000 yenes.",
-   "Art Shibuya Parco noir/blanc : t-shirt 6 000, sweat 9 000 yens."
+  "search": "RADIO EVA Mai Yoneyama Collection 米山舞 渋谷パルコ Shibuya PARCO Illustration T-Shirt Parka Cutsew FILA |cat.news",
+  "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-121abdff43f236199a1a190178d70a61.webp",
+  "link": "https://www.eva-info.jp/8127",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 2 月 3 日",
+      "2020 年 2 月 3 日",
+      "2020 年 2 月 3 日",
+      "3 Feb 2020",
+      "2020年2月3日",
+      "2020년 2월 3일",
+      "3 feb 2020",
+      "3 févr. 2020"
+    ],
+    "t": [
+      "RADIO EVA 米山舞插畫 Mai Yoneyama Collection 2020年2月3日登場，紀念澀谷 PARCO 開業",
+      "RADIO EVA 米山舞插畫 Mai Yoneyama Collection 2020年2月3日登場，紀念澀谷 PARCO 開業",
+      "RADIO EVA 米山舞插画 Mai Yoneyama Collection 2020年2月3日登场，纪念涩谷 PARCO 开业",
+      "RADIO EVA Mai Yoneyama Collection launched 3 February 2020 for Shibuya PARCO opening",
+      "RADIO EVA 米山舞イラスト Mai Yoneyama Collection、渋谷パルコOPEN記念で2020年2月3日登場",
+      "RADIO EVA 요네야마 마이 일러스트 Mai Yoneyama Collection, 시부야 파르코 오픈 기념 2020년 2월 3일 등장",
+      "Colección Mai Yoneyama de RADIO EVA lanzada el 3 de febrero de 2020 por la apertura de Shibuya PARCO",
+      "Collection Mai Yoneyama RADIO EVA lancée le 3 février 2020 pour l'ouverture de Shibuya PARCO"
+    ],
+    "short": [
+      "黑白衣身五名駕駛員插畫：T恤6,000、連帽衫9,000、剪裁上衣及限定版各8,000日圓未稅。",
+      "黑白衣身五名駕駛員插畫：T恤6,000、連帽衫9,000、剪裁上衣及限定版各8,000日圓未稅。",
+      "黑白衣身五名驾驶员插画：T恤6,000、连帽衫9,000、剪裁上衣及限定版各8,000日圆未税。",
+      "Black/white five-pilot illustration: T-shirt ¥6,000, parka ¥9,000, cutsew and limited model ¥8,000 each before tax.",
+      "白黒ボディにパイロット5人：Tシャツ6,000円、パーカー9,000円、カットソー・限定モデル各8,000円（税抜）。",
+      "흑백 바디에 파일럿 5인: 티셔츠 6,000엔, 파카 9,000엔, 컷소와 한정 모델 각 8,000엔(세별).",
+      "Ilustración cinco pilotos en blanco/negro: camiseta 6.000, parka 9.000, cutsew y modelo limitado 8.000 yenes sin impuestos.",
+      "Illustration cinq pilotes noir/blanc : T-shirt 6 000, parka 9 000, cutsew et modèle limité 8 000 yens hors taxes."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2020年2月3日（星期一）公布，RADIO EVA 推出紀念澀谷 PARCO 開業、採用米山舞新繪插畫的「Mai Yoneyama Collection」。為突出插畫，衣身只用白色與黑色；五名駕駛員穿著包括 FILA 聯動款在內的 RADIO EVA 服飾全身造型。RADIO EVA STORE 展示中的單色版插畫剪裁上衣為該店限定色。</p><h4>詳情</h4><p>商品與價格（未稅）：RADIO EVA Illustration T-Shirt (Mai Yoneyama) 6,000日圓；Illustration Parka 9,000日圓；Illustration Cutsew 8,000日圓；Illustration Cutsew Limited Model 8,000日圓。圖示每款均有黑、白兩色，T恤與連帽衫胸前小幅五人插畫、剪裁上衣方形插畫、限定版彩色五人插畫，連帽衫帽內有小標籤。本公告未列尺寸、材質或發售渠道細節；先行預訂見<a href=\"/news/radio-eva-2020-and-mai-yoneyama-collection-advance-orders-begin/\">2020年1月先行預訂記錄</a>。</p><h4>相關資訊</h4><p>RADIO EVA 官方網店 Mai Yoneyama 分類頁於2026年12月27日仍在，現售款式與價格已不同，不作本批2020年規格依據。</p>",
+      "<h4>概要</h4><p>2020年2月3日（星期一）公布，RADIO EVA 推出紀念澀谷 PARCO 開業、採用米山舞新繪插畫的「Mai Yoneyama Collection」。為突出插畫，衣身只用白色與黑色；五名駕駛員穿著包括 FILA 聯動款在內的 RADIO EVA 服飾全身造型。RADIO EVA STORE 展示中的單色版插畫剪裁上衣為該店限定色。</p><h4>詳情</h4><p>商品與價格（未稅）：RADIO EVA Illustration T-Shirt (Mai Yoneyama) 6,000日圓；Illustration Parka 9,000日圓；Illustration Cutsew 8,000日圓；Illustration Cutsew Limited Model 8,000日圓。圖示每款均有黑、白兩色，T恤與連帽衫胸前小幅五人插畫、剪裁上衣方形插畫、限定版彩色五人插畫，連帽衫帽內有小標籤。本公告未列尺寸、材質或發售渠道細節；先行預訂見<a href=\"/news/radio-eva-2020-and-mai-yoneyama-collection-advance-orders-begin/\">2020年1月先行預訂記錄</a>。</p><h4>相關資訊</h4><p>RADIO EVA 官方網店 Mai Yoneyama 分類頁於2026年12月27日仍在，現售款式與價格已不同，不作本批2020年規格依據。</p>",
+      "<h4>概要</h4><p>2020年2月3日（星期一）公布，RADIO EVA 推出纪念涩谷 PARCO 开业、采用米山舞新绘插画的“Mai Yoneyama Collection”。为突出插画，衣身只用白色与黑色；五名驾驶员穿著包括 FILA 联动款在内的 RADIO EVA 服饰全身造型。RADIO EVA STORE 展示中的单色版插画剪裁上衣为该店限定色。</p><h4>详情</h4><p>商品与价格（未税）：RADIO EVA Illustration T-Shirt (Mai Yoneyama) 6,000日圆；Illustration Parka 9,000日圆；Illustration Cutsew 8,000日圆；Illustration Cutsew Limited Model 8,000日圆。图示每款均有黑、白两色，T恤与连帽衫胸前小幅五人插画、剪裁上衣方形插画、限定版彩色五人插画，连帽衫帽内有小标签。本公告未列尺寸、材质或发售渠道细节；先行预订见<a href=\"/news/radio-eva-2020-and-mai-yoneyama-collection-advance-orders-begin/\">2020年1月先行预订记录</a>。</p><h4>相关信息</h4><p>RADIO EVA 官方网店 Mai Yoneyama 分类页于2026年12月27日仍在，现售款式与价格已不同，不作本批2020年规格依据。</p>",
+      "<h4>Overview</h4><p>Announced Monday 3 February 2020, RADIO EVA launched the Mai Yoneyama Collection using Mai Yoneyama's new illustration for the Shibuya PARCO opening. Bodies were only white and black to maximise the illustration; five pilots wore full RADIO EVA outfits including FILA collaboration items. The cutsew using the monochrome illustration displayed at RADIO EVA STORE was a store-limited colour.</p><h4>Details</h4><p>Items and prices before tax: Illustration T-Shirt (Mai Yoneyama) ¥6,000; Illustration Parka ¥9,000; Illustration Cutsew ¥8,000; Illustration Cutsew Limited Model ¥8,000. Images show each in black and white, small five-pilot chest print on T-shirt and parka, square print on cutsew, colour five-pilot print on limited model, small label inside parka hood. No sizes, materials or channel details were listed; advance orders were in the <a href=\"/news/radio-eva-2020-and-mai-yoneyama-collection-advance-orders-begin/\">January 2020 advance-order record</a>.</p><h4>Related</h4><p>The RADIO EVA official online store Mai Yoneyama category page remained on 27 December 2026, but current items and prices differ and are not used for these 2020 specifications.</p>",
+      "<h4>概要</h4><p>2020年2月3日（月）発表。RADIO EVAから渋谷パルコOPEN記念、米山舞描き下ろしイラストの「Mai Yoneyama Collection」が登場した。イラストを活かすためボディーはホワイトとブラックのみで、FILAコラボを含むRADIO EVAアイテムで全身コーディネートしたパイロット5名が描かれている。RADIO EVA STORE展示中のモノクロ版イラストのカットソーは同店限定カラーだった。</p><h4>詳細</h4><p>商品と価格（税抜）：Illustration T-Shirt (Mai Yoneyama) 6,000円、Illustration Parka 9,000円、Illustration Cutsew 8,000円、Illustration Cutsew Limited Model 8,000円。画像では各黒・白2色、Tシャツとパーカーは胸に小さな5人イラスト、カットソーは四角いイラスト、限定モデルはカラー5人イラスト、パーカーフード内に小ラベル。サイズ・素材・販売経路詳細は未掲載。先行予約は<a href=\"/news/radio-eva-2020-and-mai-yoneyama-collection-advance-orders-begin/\">2020年1月先行予約記録</a>参照。</p><h4>関連情報</h4><p>RADIO EVA公式オンラインストアのMai Yoneyamaカテゴリは2026年12月27日も存在するが、現行商品・価格は異なるため2020年仕様の根拠にしない。</p>",
+      "<h4>개요</h4><p>2020년 2월 3일(월) 발표. RADIO EVA에서 시부야 파르코 오픈 기념, 요네야마 마이 신규 일러스트의 'Mai Yoneyama Collection'이 등장했다. 일러스트를 살리기 위해 바디는 화이트와 블랙뿐이며 FILA 콜라보를 포함한 RADIO EVA 아이템으로 전신 코디한 파일럿 5인이 그려졌다. RADIO EVA STORE 전시 중 모노크롬판 일러스트 컷소는 해당 매장 한정 컬러였다.</p><h4>상세</h4><p>상품과 가격(세별): Illustration T-Shirt (Mai Yoneyama) 6,000엔, Illustration Parka 9,000엔, Illustration Cutsew 8,000엔, Illustration Cutsew Limited Model 8,000엔. 이미지에서는 각 흑·백 2색, 티셔츠와 파카는 가슴에 작은 5인 일러스트, 컷소는 사각 일러스트, 한정 모델은 컬러 5인 일러스트, 파카 후드 안에 작은 라벨. 사이즈·소재·판매 경로 상세는 미기재. 선행 예약은 <a href=\"/news/radio-eva-2020-and-mai-yoneyama-collection-advance-orders-begin/\">2020년 1월 선행 예약 기록</a> 참조.</p><h4>관련 정보</h4><p>RADIO EVA 공식 온라인 스토어 Mai Yoneyama 카테고리는 2026년 12월 27일에도 있었으나 현재 상품·가격이 달라 2020년 사양 근거로 쓰지 않는다.</p>",
+      "<h4>Resumen</h4><p>Anunciada el lunes 3 de febrero de 2020, RADIO EVA lanzó la Mai Yoneyama Collection con ilustración nueva de Mai Yoneyama por la apertura de Shibuya PARCO. Cuerpos solo blancos y negros para realzar la ilustración; cinco pilotos con conjuntos RADIO EVA incluidos artículos FILA. El cutsew con ilustración monocroma expuesto en RADIO EVA STORE era color limitado de la tienda.</p><h4>Detalles</h4><p>Artículos y precios sin impuestos: Illustration T-Shirt (Mai Yoneyama) 6.000 yenes; Illustration Parka 9.000; Illustration Cutsew 8.000; Illustration Cutsew Limited Model 8.000. Imágenes en negro y blanco, pequeña ilustración de cinco pilotos en pecho de camiseta y parka, estampado cuadrado en cutsew, ilustración en color en modelo limitado, pequeña etiqueta en capucha. Sin tallas, materiales ni canales; reserva anticipada en el <a href=\"/news/radio-eva-2020-and-mai-yoneyama-collection-advance-orders-begin/\">registro de reserva de enero de 2020</a>.</p><h4>Relacionado</h4><p>La categoría Mai Yoneyama de la tienda oficial RADIO EVA seguía el 27 de diciembre de 2026, pero artículos y precios actuales difieren y no se usan para estas especificaciones de 2020.</p>",
+      "<h4>Aperçu</h4><p>Annoncée lundi 3 février 2020, RADIO EVA a lancé la Mai Yoneyama Collection avec illustration inédite de Mai Yoneyama pour l'ouverture de Shibuya PARCO. Corps uniquement blancs et noirs pour valoriser l'illustration ; cinq pilotes en tenues RADIO EVA dont articles FILA. Le cutsew à illustration monochrome exposé au RADIO EVA STORE était une couleur limitée du magasin.</p><h4>Détails</h4><p>Articles et prix hors taxes : Illustration T-Shirt (Mai Yoneyama) 6 000 yens ; Illustration Parka 9 000 ; Illustration Cutsew 8 000 ; Illustration Cutsew Limited Model 8 000. Images en noir et blanc, petite illustration cinq pilotes sur poitrine T-shirt et parka, imprimé carré cutsew, illustration couleur modèle limité, petite étiquette dans capuche. Ni tailles, ni matières, ni canaux ; précommande dans <a href=\"/news/radio-eva-2020-and-mai-yoneyama-collection-advance-orders-begin/\">l'article de précommande de janvier 2020</a>.</p><h4>Liens</h4><p>La catégorie Mai Yoneyama de la boutique officielle RADIO EVA existait encore le 27 décembre 2026, mais articles et prix actuels diffèrent et ne servent pas pour ces spécifications 2020.</p>"
+    ],
+    "d": [
+      "黑白衣身五名駕駛員插畫：T恤6,000、連帽衫9,000、剪裁上衣及限定版各8,000日圓未稅。",
+      "黑白衣身五名駕駛員插畫：T恤6,000、連帽衫9,000、剪裁上衣及限定版各8,000日圓未稅。",
+      "黑白衣身五名驾驶员插画：T恤6,000、连帽衫9,000、剪裁上衣及限定版各8,000日圆未税。",
+      "Black/white five-pilot illustration: T-shirt ¥6,000, parka ¥9,000, cutsew and limited model ¥8,000 each before tax.",
+      "白黒ボディにパイロット5人：Tシャツ6,000円、パーカー9,000円、カットソー・限定モデル各8,000円（税抜）。",
+      "흑백 바디에 파일럿 5인: 티셔츠 6,000엔, 파카 9,000엔, 컷소와 한정 모델 각 8,000엔(세별).",
+      "Ilustración cinco pilotos en blanco/negro: camiseta 6.000, parka 9.000, cutsew y modelo limitado 8.000 yenes sin impuestos.",
+      "Illustration cinq pilotes noir/blanc : T-shirt 6 000, parka 9 000, cutsew et modèle limité 8 000 yens hors taxes."
+    ],
+    "p1": [
+      "公布：2020-02-03",
+      "公布：2020-02-03",
+      "公布：2020-02-03",
+      "Announced: 3 Feb 2020",
+      "発表：2020-02-03",
+      "발표: 2020-02-03",
+      "Anunciado: 3 feb 2020",
+      "Annoncé : 3 févr. 2020"
+    ],
+    "p2": [
+      "黑白衣身五名駕駛員插畫：T恤6,000、連帽衫9,000、剪裁上衣及限定版各8,000日圓未稅。",
+      "黑白衣身五名駕駛員插畫：T恤6,000、連帽衫9,000、剪裁上衣及限定版各8,000日圓未稅。",
+      "黑白衣身五名驾驶员插画：T恤6,000、连帽衫9,000、剪裁上衣及限定版各8,000日圆未税。",
+      "Black/white five-pilot illustration: T-shirt ¥6,000, parka ¥9,000, cutsew and limited model ¥8,000 each before tax.",
+      "白黒ボディにパイロット5人：Tシャツ6,000円、パーカー9,000円、カットソー・限定モデル各8,000円（税抜）。",
+      "흑백 바디에 파일럿 5인: 티셔츠 6,000엔, 파카 9,000엔, 컷소와 한정 모델 각 8,000엔(세별).",
+      "Ilustración cinco pilotos en blanco/negro: camiseta 6.000, parka 9.000, cutsew y modelo limitado 8.000 yenes sin impuestos.",
+      "Illustration cinq pilotes noir/blanc : T-shirt 6 000, parka 9 000, cutsew et modèle limité 8 000 yens hors taxes."
+    ],
+    "gal1": [
+      "模特穿黑色 Illustration Parka，粉紅背景",
+      "模特穿黑色 Illustration Parka，粉紅背景",
+      "模特穿黑色 Illustration Parka，粉红背景",
+      "Model wearing black Illustration Parka, pink background",
+      "黒Illustration Parka着用モデル、ピンク背景",
+      "검정 Illustration Parka 착용 모델, 분홍 배경",
+      "Modelo con Parka negra, fondo rosa",
+      "Modèle en Parka noire, fond rose"
+    ],
+    "gal2": [
+      "Illustration T-Shirt 黑白兩色正面",
+      "Illustration T-Shirt 黑白兩色正面",
+      "Illustration T-Shirt 黑白两色正面",
+      "Illustration T-Shirt black and white fronts",
+      "Illustration T-Shirt黒白正面",
+      "Illustration T-Shirt 흑백 정면",
+      "Camiseta Illustration negra y blanca frontal",
+      "T-shirt Illustration noir et blanc de face"
+    ],
+    "gal3": [
+      "Illustration T-Shirt 胸前插畫近照",
+      "Illustration T-Shirt 胸前插畫近照",
+      "Illustration T-Shirt 胸前插画近照",
+      "Illustration T-Shirt chest illustration close-up",
+      "Illustration T-Shirt胸イラスト近接",
+      "Illustration T-Shirt 가슴 일러스트 근접",
+      "Primer plano ilustración pecho camiseta",
+      "Gros plan illustration poitrine T-shirt"
+    ],
+    "gal4": [
+      "Illustration T-Shirt 五人插畫放大",
+      "Illustration T-Shirt 五人插畫放大",
+      "Illustration T-Shirt 五人插画放大",
+      "Illustration T-Shirt five-pilot illustration enlarged",
+      "Illustration T-Shirt5人イラスト拡大",
+      "Illustration T-Shirt 5인 일러스트 확대",
+      "Ilustración cinco pilotos camiseta ampliada",
+      "Illustration cinq pilotes T-shirt agrandie"
+    ],
+    "gal5": [
+      "Illustration Parka 黑白兩色正面",
+      "Illustration Parka 黑白兩色正面",
+      "Illustration Parka 黑白两色正面",
+      "Illustration Parka black and white fronts",
+      "Illustration Parka黒白正面",
+      "Illustration Parka 흑백 정면",
+      "Parka Illustration negra y blanca frontal",
+      "Parka Illustration noire et blanche de face"
+    ],
+    "gal6": [
+      "Illustration Parka 胸前插畫放大",
+      "Illustration Parka 胸前插畫放大",
+      "Illustration Parka 胸前插画放大",
+      "Illustration Parka chest illustration enlarged",
+      "Illustration Parka胸イラスト拡大",
+      "Illustration Parka 가슴 일러스트 확대",
+      "Ilustración pecho parka ampliada",
+      "Illustration poitrine parka agrandie"
+    ],
+    "gal7": [
+      "Illustration Parka 帽內標籤近照",
+      "Illustration Parka 帽內標籤近照",
+      "Illustration Parka 帽内标签近照",
+      "Illustration Parka hood label close-up",
+      "Illustration Parkaフード内ラベル近接",
+      "Illustration Parka 후드 안 라벨 근접",
+      "Etiqueta capucha parka en primer plano",
+      "Étiquette capuche parka en gros plan"
+    ],
+    "gal8": [
+      "Illustration Cutsew 黑白兩色正面，單色方形插畫",
+      "Illustration Cutsew 黑白兩色正面，單色方形插畫",
+      "Illustration Cutsew 黑白两色正面，单色方形插画",
+      "Illustration Cutsew black and white, monochrome square print",
+      "Illustration Cutsew黒白、モノクロ四角イラスト",
+      "Illustration Cutsew 흑백, 모노크롬 사각 일러스트",
+      "Cutsew negro y blanco, estampado cuadrado monocromo",
+      "Cutsew noir et blanc, imprimé carré monochrome"
+    ],
+    "gal9": [
+      "Illustration Cutsew 單色插畫放大",
+      "Illustration Cutsew 單色插畫放大",
+      "Illustration Cutsew 单色插画放大",
+      "Illustration Cutsew monochrome illustration enlarged",
+      "Illustration Cutsewモノクロイラスト拡大",
+      "Illustration Cutsew 모노크롬 일러스트 확대",
+      "Ilustración monocroma cutsew ampliada",
+      "Illustration monochrome cutsew agrandie"
+    ],
+    "gal10": [
+      "Illustration Cutsew 領口與插畫近照",
+      "Illustration Cutsew 領口與插畫近照",
+      "Illustration Cutsew 领口与插画近照",
+      "Illustration Cutsew collar and print close-up",
+      "Illustration Cutsew襟とイラスト近接",
+      "Illustration Cutsew 칼라와 일러스트 근접",
+      "Cuello y estampado cutsew en primer plano",
+      "Col et imprimé cutsew en gros plan"
+    ],
+    "gal11": [
+      "Illustration Cutsew Limited Model 黑白兩色正面",
+      "Illustration Cutsew Limited Model 黑白兩色正面",
+      "Illustration Cutsew Limited Model 黑白两色正面",
+      "Illustration Cutsew Limited Model black and white fronts",
+      "Illustration Cutsew Limited Model黒白正面",
+      "Illustration Cutsew Limited Model 흑백 정면",
+      "Cutsew Limited Model negro y blanco frontal",
+      "Cutsew Limited Model noir et blanc de face"
+    ],
+    "gal12": [
+      "Limited Model 領口與插畫近照",
+      "Limited Model 領口與插畫近照",
+      "Limited Model 领口与插画近照",
+      "Limited Model collar and print close-up",
+      "Limited Model襟とイラスト近接",
+      "Limited Model 칼라와 일러스트 근접",
+      "Cuello y estampado Limited Model",
+      "Col et imprimé Limited Model"
+    ],
+    "gal13": [
+      "Limited Model 彩色五人插畫放大",
+      "Limited Model 彩色五人插畫放大",
+      "Limited Model 彩色五人插画放大",
+      "Limited Model colour five-pilot illustration enlarged",
+      "Limited Modelカラー5人イラスト拡大",
+      "Limited Model 컬러 5인 일러스트 확대",
+      "Ilustración color cinco pilotos Limited Model ampliada",
+      "Illustration couleur cinq pilotes Limited Model agrandie"
+    ]
+  },
+  "related": [
+    "collab:f1",
+    "news:eva-7959"
   ],
-  "full": [
-   "<h4>概要</h4><p>RADIO EVA 推出紀念澀谷 PARCO 開業、採用米山舞全新插畫的 Mai Yoneyama Collection。為充分呈現插畫魅力，衣身僅黑白兩色，五名駕駛員以包括 FILA 聯動在內的 RADIO EVA 商品全身造型，時尚地呈現在商品上。</p><h4>詳情</h4><p>商品包括 Illustration T-Shirt 6,000日圓、Illustration Parka 9,000日圓、Illustration Cutsew 8,000日圓及採用店內展示黑白版插畫的 RADIO EVA STORE 限定色 Cutsew Limited Model 8,000日圓，均未含稅。</p>",
-   "<h4>概要</h4><p>RADIO EVA 推出紀念澀谷 PARCO 開業、採用米山舞全新插畫嘅 Mai Yoneyama Collection。為充分呈現插畫魅力，衣身僅黑白兩色，五名駕駛員以包括 FILA 聯動在內嘅 RADIO EVA 商品全身造型，時尚地呈現喺商品上。</p><h4>詳情</h4><p>商品包括 Illustration T-Shirt 6,000日圓、Illustration Parka 9,000日圓、Illustration Cutsew 8,000日圓同採用店內展示黑白版插畫嘅 RADIO EVA STORE 限定色 Cutsew Limited Model 8,000日圓，全部未連稅。</p>",
-   "<h4>概要</h4><p>RADIO EVA 推出纪念涩谷 PARCO 开业、采用米山舞全新插画的 Mai Yoneyama Collection。为充分呈现插画魅力，衣身仅黑白两色，五名驾驶员以包括 FILA 联动在内的 RADIO EVA 商品全身造型，时尚地呈现在商品上。</p><h4>详情</h4><p>商品包括 Illustration T-Shirt 6,000日元、Illustration Parka 9,000日元、Illustration Cutsew 8,000日元及采用店内展示黑白版插画的 RADIO EVA STORE 限定色 Cutsew Limited Model 8,000日元，均未含税。</p>",
-   "<h4>Overview</h4><p>Radio Eva launched the Mai Yoneyama Collection using Mai Yoneyama's new illustration marking Shibuya Parco's opening. Bodies came only in white and black to maximise the art, showing the five pilots stylishly coordinated head-to-toe in Radio Eva items including the FILA collaboration.</p><h4>Details</h4><p>Items were the Illustration T-Shirt at ¥6,000, Illustration Parka at ¥9,000, Illustration Cutsew at ¥8,000 and the Cutsew Limited Model at ¥8,000 in a Radio Eva Store-only colour using the monochrome illustration displayed in store, all before tax.</p>",
-   "<h4>概要</h4><p>RADIO EVAから渋谷パルコOPEN記念の米山舞さん描き下ろしイラストを用いたMai Yoneyama Collectionが新登場し、イラストを活かすためボディーはホワイトとブラックのみ、FILAコラボを含むRADIO EVAアイテムで全身コーディネートしたパイロット5名が表現された。</p><h4>詳細</h4><p>アイテムはIllustration T-Shirt 6,000円、Illustration Parka 9,000円、Illustration Cutsew 8,000円、店内展示モノクロイラストを用いたSTORE限定カラーのCutsew Limited Model 8,000円でいずれも税抜。</p>",
-   "<h4>개요</h4><p>RADIO EVA에서 시부야 파르코 오픈 기념 요네야마 마이의 새 일러스트를 쓴 Mai Yoneyama Collection이 신등장해, 일러스트를 살리기 위해 바디는 화이트와 블랙만, FILA 콜라보를 포함한 RADIO EVA 아이템으로 전신 코디한 파일럿 5인이 표현됐다.</p><h4>상세</h4><p>아이템은 Illustration T-Shirt 6,000엔, Illustration Parka 9,000엔, Illustration Cutsew 8,000엔, 점내 전시 모노크롬 일러스트를 쓴 STORE 한정 컬러 Cutsew Limited Model 8,000엔으로 모두 세금 별도.</p>",
-   "<h4>Resumen</h4><p>Radio Eva lanzó Mai Yoneyama Collection con ilustración nueva de Mai Yoneyama por la apertura de Shibuya Parco. Cuerpos solo blancos y negros para resaltar el arte, con los cinco pilotos vestidos de pies a cabeza con Radio Eva incluida la colaboración FILA.</p><h4>Detalles</h4><p>Artículos: camiseta Illustration 6.000 yenes, sudadera Parka 9.000, Cutsew 8.000 y Cutsew Limited Model 8.000 en color exclusivo de la tienda con la ilustración monocroma expuesta, sin impuestos.</p>",
-   "<h4>Aperçu</h4><p>Radio Eva a lancé Mai Yoneyama Collection, illustration inédite de Mai Yoneyama pour l'ouverture de Shibuya Parco. Corps uniquement blancs et noirs pour valoriser l'art, cinq pilotes habillés de la tête aux pieds en Radio Eva dont la collaboration FILA.</p><h4>Détails</h4><p>Articles : t-shirt Illustration 6 000 yens, sweat Parka 9 000, Cutsew 8 000 et Cutsew Limited Model 8 000 en couleur exclusive boutique avec l'illustration monochrome exposée, hors taxes.</p>"
+  "images": [
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-47769fc9068fb49e747ce780d9d76bdc.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e7fe6c017479d609fe9518ebea5df527.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8150d2a74bcbaa3a2250812f72ea4a68.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dc31d67c2b678d7c94b1cbbd1105630e.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c7291ac6234d759615af09a916232f4.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d6c3946f6f69051a96873e07a157c6b8.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-92ec777ce4e2d1cb1478fb1b4ddcbc05.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9456644bf99c5173812f1f81f6b7f396.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3e20ab337d912997503121ab899eee92.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b6c49d9c0c21b9112db59543e125c19d.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-beb79409380e94678787d298e6f893e9.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-405ac92146720f7e3f9ccc00b687bd05.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9d3abd8b8f0eb6d08b6777f5edef216d.webp",
+      "altKey": "gal13"
+    }
   ],
-  "d": [
-   "紀念澀谷 PARCO 開業，黑白衣身呈現五名駕駛員：T恤6,000、連帽衫9,000、剪裁上衣8,000日圓。",
-   "紀念澀谷 PARCO 開業，黑白衣身呈現五名駕駛員：T恤6,000、連帽衫9,000、剪裁上衣8,000日圓。",
-   "纪念涩谷 PARCO 开业，黑白衣身呈现五名驾驶员：T恤6,000、连帽衫9,000、剪裁上衣8,000日元。",
-   "Shibuya Parco art on black/white: tee ¥6,000, parka ¥9,000, cutsew ¥8,000.",
-   "渋谷パルコ記念、白黒ボディに5人、Tシャツ6,000円・パーカ9,000円・カットソー8,000円。",
-   "시부야 파르코 기념, 흑백 바디에 5인, 티셔츠 6,000엔·후디 9,000엔·컷소 8,000엔.",
-   "Arte Shibuya Parco en blanco/negro: camiseta 6.000, sudadera 9.000 yenes.",
-   "Art Shibuya Parco noir/blanc : t-shirt 6 000, sweat 9 000 yens."
-  ],
-  "p1": [
-   "日期／期間：2020-02-03",
-   "日期／期間：2020-02-03",
-   "日期／期间：2020-02-03",
-   "Date / Period: 2020-02-03",
-   "日付・期間：2020-02-03",
-   "날짜·기간：2020-02-03",
-   "Fecha / periodo: 2020-02-03",
-   "Date / période: 2020-02-03"
-  ]
- }
+  "coverage": {
+    "sourceImages": 14,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

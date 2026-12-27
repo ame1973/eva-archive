@@ -1,83 +1,218 @@
 {
- "id": "eva-8185",
- "publishedAt": "2020-02-03",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8185",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-02-03"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "2月9日 Wonder Festival 2020[冬]福音戰士攤位參展，展示最新模型迎接《新·福音戰士劇場版》 Evangelion Booth at Wonder Festival 2020 Winter, 9 February 2月9日ワンダーフェスティバル2020[冬]にエヴァブース出展、最新フィギュア展示|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/8185",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 2 月 3 日",
-   "2020 年 2 月 3 日",
-   "2020 年 2 月 3 日",
-   "3 Feb 2020",
-   "2020年2月3日",
-   "2020년 2월 3일",
-   "3 feb 2020",
-   "3 févr. 2020"
+  "id": "eva-8185",
+  "publishedAt": "2020-02-03",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-02-09",
+    "end": "2020-02-09"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8185",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-02-03"
+    }
   ],
-  "t": [
-   "2月9日 Wonder Festival 2020[冬]福音戰士攤位參展，展示最新模型迎接《新·福音戰士劇場版》",
-   "2月9日 Wonder Festival 2020[冬]福音戰士攤位參展，展示最新模型迎接《新·福音戰士劇場版》",
-   "2月9日 Wonder Festival 2020[冬]福音战士摊位参展，展示最新模型迎接《新·福音战士剧场版》",
-   "Evangelion Booth at Wonder Festival 2020 Winter, 9 February",
-   "2月9日ワンダーフェスティバル2020[冬]にエヴァブース出展、最新フィギュア展示",
-   "2월 9일 원더 페스티벌 2020 겨울 에바 부스 출전, 최신 피규어 전시",
-   "Puesto Evangelion en Wonder Festival 2020 invierno, 9 de febrero",
-   "Stand Evangelion au Wonder Festival 2020 hiver, 9 février"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "展示海洋堂新2號機、BANDAI RG 初號機等首次公開模型，及四部劇場版設定畫專區。",
-   "展示海洋堂新2號機、BANDAI RG 初號機等首次公開模型，及四部劇場版設定畫專區。",
-   "展示海洋堂新2号机、BANDAI RG 初号机等首次公开模型，及四部剧场版设定画专区。",
-   "Kaiyodo New Unit-02, Bandai RG Unit-01 debuts, plus setting-art corner for four films.",
-   "海洋堂新2号機、BANDAI RG初号機など初展示、四部作設定画コーナーも。",
-   "카이요도 신2호기, BANDAI RG 초호기 등 첫 전시, 네 작품 설정화 코너도.",
-   "Estrenos Kaiyodo Nueva Unidad-02 y RG Unidad-01, arte de las cuatro películas.",
-   "Premières Kaiyodo Nouvelle Unité-02 et RG Unité-01, dessins des quatre films."
+  "search": "ワンダーフェスティバル2020冬 Wonder Festival 2020 Winter エヴァンゲリオンブース 福音戰士攤位 幕張メッセ 海洋堂 Kaiyodo BANDAI SPIRITS RG 初号機 新2号機 BE@RBRICK |cat.news",
+  "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-377758a8b1f23d4e0416b0cdc3edf39e.webp",
+  "link": "https://www.eva-info.jp/8185",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 2 月 3 日",
+      "2020 年 2 月 3 日",
+      "2020 年 2 月 3 日",
+      "3 Feb 2020",
+      "2020年2月3日",
+      "2020년 2월 3일",
+      "3 feb 2020",
+      "3 févr. 2020"
+    ],
+    "t": [
+      "Wonder Festival 2020［冬］福音戰士攤位2020年2月9日參展，展示迎接《新·福音戰士劇場版》最新模型",
+      "Wonder Festival 2020［冬］福音戰士攤位2020年2月9日參展，展示迎接《新·福音戰士劇場版》最新模型",
+      "Wonder Festival 2020［冬］福音战士摊位2020年2月9日参展，展示迎接《新·福音战士剧场版》最新模型",
+      "Evangelion booth at Wonder Festival 2020 Winter, 9 February 2020, latest figures ahead of Shin Evangelion",
+      "ワンダーフェスティバル2020［冬］エヴァンゲリオンブース、2020年2月9日出展・『シン・エヴァンゲリオン劇場版』最新フィギュア展示",
+      "원더 페스티벌 2020 겨울 에반게리온 부스, 2020년 2월 9일 출전·신 에반게리온 최신 피규어 전시",
+      "Stand Evangelion en Wonder Festival 2020 Invierno, 9 de febrero de 2020, figuras previas a Shin Evangelion",
+      "Stand Evangelion au Wonder Festival 2020 Hiver, 9 février 2020, figurines avant Shin Evangelion"
+    ],
+    "short": [
+      "幕張 Messe 3號館03-12，海洋堂新2號機、BANDAI RG 初號機等首次展示，另設四部劇場版設定畫專區。",
+      "幕張 Messe 3號館03-12，海洋堂新2號機、BANDAI RG 初號機等首次展示，另設四部劇場版設定畫專區。",
+      "幕张 Messe 3号馆03-12，海洋堂新2号机、BANDAI RG 初号机等首次展示，另设四部剧场版设定画专区。",
+      "Makuhari Messe Hall 3, booth 03-12: Kaiyodo New Unit-02, Bandai RG Unit-01 first showings and setting-art corner for four films.",
+      "幕張メッセ3ホール03-12、海洋堂新2号機・BANDAI RG初号機など初展示、四作品設定画コーナー。",
+      "마쿠하리 멧세 3홀 03-12, 카이요도 신2호기·반다이 RG 초호기 등 첫 전시, 네 작품 설정화 코너.",
+      "Makuhari Messe pabellón 3, stand 03-12: Nueva Unidad-02 Kaiyodo, RG Unidad-01 Bandai y rincón de diseños de cuatro películas.",
+      "Makuhari Messe hall 3, stand 03-12 : Nouvelle Unité-02 Kaiyodo, RG Unité-01 Bandai et coin designs des quatre films."
+    ],
+    "full": [
+      "<h4>概要</h4><p>造型祭典「Wonder Festival 2020［冬］」於2020年2月9日（星期日）10:00至17:00在幕張 Messe 國際展示場1至8號館（千葉縣千葉市美濱區中瀨2-1，郵編261-8550）舉行，福音戰士攤位位於3號館03-12，2020年2月3日（星期一）公布。入場費2,500日圓（入場票兼官方指南冊，小學生以下免費）。攤位迎接原定2020年6月27日（星期六）上映的《新·福音戰士劇場版》，介紹最新影像與模型，並為原定2020年6月舉行的「福音戰士 Wonder Festival」設置《序》《破》《Q》及《新·福音戰士劇場版》設定畫展示專區。</p><h4>詳情</h4><p>模型展示（★為首次展示）：★Seven-Eleven／Seven Net 限定 Movie Ticket 卡套裝海洋堂特報版新2號機；★BANDAI SPIRITS RG 初號機及 RG 初號機 DX 輸送台套裝；BANDAI SPIRITS 收藏事業部 ROBOT魂、METAL BUILD 最新試作及「魂 Nation 2019」場景模型；EVA GLOBAL 限定復刻千值練 RIOBOT CREATION 初號機；★Gomorakick Mega Sofubi Advance 初號機《破》版（原型谷明／海洋堂）；★Gomorakick ART MASTER 3D 初號機（原型松村忍／海洋堂）；Medicom Toy RAH NEO 初號機〈新塗裝版〉；★Hobby Max Japan 綾波麗 Ver.RADIO EVA 原創配色（EVANGELION STORE 限定版）；★海洋堂 Revoltech EVANGELION EVOLUTION 新2號機、福音戰士 Euro II Ultobeast（ANIMA）、Shinkalion 500 TYPE EVA；★海洋堂 Capsule Q 明日香／麗／真理（暫名）；Tomytec 巴士收藏小田急箱根高速巴士福音戰士塗裝2台套裝及箱根登山巴士5台套裝（均1/150）；Tomytec TOMIX First Car Museum JR 500-7000系山陽新幹線500 TYPE EVA（1/150）；★Gomorakick ART MASTER 3D 初號機2米版（暫名）；★Medicom Toy BE@RBRICK 初號機1000%。</p><h4>相關資訊</h4><p>各廠商攤位展示販售另見<a href=\"/news/wonder-festival-2020-winter-evangelion-exhibit-and-sales-info-9-february/\">Wonder Festival 2020［冬］相關商品展示販售資訊</a>。圖像含攤位橫額、新2號機、RG 初號機輸送台、魂 Nation 2019 場景、EVA GLOBAL 初號機、ART MASTER 3D 初號機、500 TYPE EVA、巴士套裝與 BE@RBRICK 1000%。</p>",
+      "<h4>概要</h4><p>造型祭典「Wonder Festival 2020［冬］」於2020年2月9日（星期日）10:00至17:00在幕張 Messe 國際展示場1至8號館（千葉縣千葉市美濱區中瀨2-1，郵編261-8550）舉行，福音戰士攤位位於3號館03-12，2020年2月3日（星期一）公布。入場費2,500日圓（入場票兼官方指南冊，小學生以下免費）。攤位迎接原定2020年6月27日（星期六）上映的《新·福音戰士劇場版》，介紹最新影像與模型，並為原定2020年6月舉行的「福音戰士 Wonder Festival」設置《序》《破》《Q》及《新·福音戰士劇場版》設定畫展示專區。</p><h4>詳情</h4><p>模型展示（★為首次展示）：★Seven-Eleven／Seven Net 限定 Movie Ticket 卡套裝海洋堂特報版新2號機；★BANDAI SPIRITS RG 初號機及 RG 初號機 DX 輸送台套裝；BANDAI SPIRITS 收藏事業部 ROBOT魂、METAL BUILD 最新試作及「魂 Nation 2019」場景模型；EVA GLOBAL 限定復刻千值練 RIOBOT CREATION 初號機；★Gomorakick Mega Sofubi Advance 初號機《破》版（原型谷明／海洋堂）；★Gomorakick ART MASTER 3D 初號機（原型松村忍／海洋堂）；Medicom Toy RAH NEO 初號機〈新塗裝版〉；★Hobby Max Japan 綾波麗 Ver.RADIO EVA 原創配色（EVANGELION STORE 限定版）；★海洋堂 Revoltech EVANGELION EVOLUTION 新2號機、福音戰士 Euro II Ultobeast（ANIMA）、Shinkalion 500 TYPE EVA；★海洋堂 Capsule Q 明日香／麗／真理（暫名）；Tomytec 巴士收藏小田急箱根高速巴士福音戰士塗裝2台套裝及箱根登山巴士5台套裝（均1/150）；Tomytec TOMIX First Car Museum JR 500-7000系山陽新幹線500 TYPE EVA（1/150）；★Gomorakick ART MASTER 3D 初號機2米版（暫名）；★Medicom Toy BE@RBRICK 初號機1000%。</p><h4>相關資訊</h4><p>各廠商攤位展示販售另見<a href=\"/news/wonder-festival-2020-winter-evangelion-exhibit-and-sales-info-9-february/\">Wonder Festival 2020［冬］相關商品展示販售資訊</a>。圖像含攤位橫額、新2號機、RG 初號機輸送台、魂 Nation 2019 場景、EVA GLOBAL 初號機、ART MASTER 3D 初號機、500 TYPE EVA、巴士套裝與 BE@RBRICK 1000%。</p>",
+      "<h4>概要</h4><p>造型祭典“Wonder Festival 2020［冬］”于2020年2月9日（星期日）10:00至17:00在幕张 Messe 国际展示场1至8号馆（千叶县千叶市美滨区中濑2-1，邮编261-8550）举行，福音战士摊位位于3号馆03-12，2020年2月3日（星期一）公布。入场费2,500日圆（入场票兼官方指南册，小学生以下免费）。摊位迎接原定2020年6月27日（星期六）上映的《新·福音战士剧场版》，介绍最新影像与模型，并为原定2020年6月举行的“福音战士 Wonder Festival”设置《序》《破》《Q》及《新·福音战士剧场版》设定画展示专区。</p><h4>详情</h4><p>模型展示（★为首次展示）：★Seven-Eleven／Seven Net 限定 Movie Ticket 卡套装海洋堂特报版新2号机；★BANDAI SPIRITS RG 初号机及 RG 初号机 DX 输送台套装；BANDAI SPIRITS 收藏事业部 ROBOT魂、METAL BUILD 最新试作及“魂 Nation 2019”场景模型；EVA GLOBAL 限定复刻千值练 RIOBOT CREATION 初号机；★Gomorakick Mega Sofubi Advance 初号机《破》版（原型谷明／海洋堂）；★Gomorakick ART MASTER 3D 初号机（原型松村忍／海洋堂）；Medicom Toy RAH NEO 初号机〈新涂装版〉；★Hobby Max Japan 绫波丽 Ver.RADIO EVA 原创配色（EVANGELION STORE 限定版）；★海洋堂 Revoltech EVANGELION EVOLUTION 新2号机、福音战士 Euro II Ultobeast（ANIMA）、Shinkalion 500 TYPE EVA；★海洋堂 Capsule Q 明日香／丽／真理（暂名）；Tomytec 巴士收藏小田急箱根高速巴士福音战士涂装2台套装及箱根登山巴士5台套装（均1/150）；Tomytec TOMIX First Car Museum JR 500-7000系山阳新干线500 TYPE EVA（1/150）；★Gomorakick ART MASTER 3D 初号机2米版（暂名）；★Medicom Toy BE@RBRICK 初号机1000%。</p><h4>相关信息</h4><p>各厂商摊位展示贩售另见<a href=\"/news/wonder-festival-2020-winter-evangelion-exhibit-and-sales-info-9-february/\">Wonder Festival 2020［冬］相关商品展示贩售资讯</a>。图像含摊位横额、新2号机、RG 初号机输送台、魂 Nation 2019 场景、EVA GLOBAL 初号机、ART MASTER 3D 初号机、500 TYPE EVA、巴士套装与 BE@RBRICK 1000%。</p>",
+      "<h4>Overview</h4><p>The modelling festival Wonder Festival 2020 Winter was held Sunday 9 February 2020, 10:00–17:00, at Makuhari Messe International Exhibition Halls 1–8 (2-1 Nakase, Mihama-ku, Chiba, 261-8550), Evangelion booth Hall 3, 03-12, announced Monday 3 February 2020. Admission ¥2,500 including the official guidebook ticket, elementary school and under free. Ahead of Shin Evangelion then due Saturday 27 June 2020, the booth showed latest footage and figures, plus a setting-art corner from Evangelion: 1.0, 2.0, 3.0 and Shin Evangelion for the Evangelion Wonder Festival planned that June.</p><h4>Details</h4><p>Figure exhibits (star = first showing): Seven-Eleven/Seven Net Movie Ticket card bundle Kaiyodo preview New Unit-02; Bandai Spirits RG Unit-01 and RG Unit-01 DX Transport Platform Set; Bandai Spirits Collectors ROBOT Spirits and METAL BUILD latest prototypes and the Tamashii Nation 2019 diorama; EVA GLOBAL limited reissue Sentinel RIOBOT CREATION Unit-01; Gomorakick Mega Sofubi Advance Unit-01 Evangelion: 2.0 version (sculpt Akira Tani/Kaiyodo); Gomorakick ART MASTER 3D Unit-01 (Shinobu Matsumura/Kaiyodo); Medicom Toy RAH NEO Unit-01 new paint version; Hobby Max Japan Rei Ayanami Ver.RADIO EVA original colour, EVANGELION STORE limited; Kaiyodo Revoltech Evangelion Evolution New Unit-02, Euro II Ultobeast (ANIMA) and Shinkalion 500 TYPE EVA; Kaiyodo Capsule Q Asuka/Rei/Mari (tentative); Tomytec Bus Collection Odakyu Hakone Highway Bus Evangelion wrapping 2-bus set and Hakone Tozan Bus 5-bus set, both 1/150; Tomytec TOMIX First Car Museum JR 500-7000 Sanyo Shinkansen 500 TYPE EVA, 1/150; Gomorakick ART MASTER 3D Unit-01 2-metre version (tentative); Medicom Toy BE@RBRICK Unit-01 1000%.</p><h4>Related</h4><p>Maker booth exhibits and sales are in <a href=\"/news/wonder-festival-2020-winter-evangelion-exhibit-and-sales-info-9-february/\">Wonder Festival 2020 Winter exhibit and sales information</a>. Images include booth banner, New Unit-02, RG Unit-01 transport platform, Tamashii Nation 2019 diorama, EVA GLOBAL Unit-01, ART MASTER 3D Unit-01, 500 TYPE EVA, bus sets and BE@RBRICK 1000%.</p>",
+      "<h4>概要</h4><p>造型の祭典「ワンダーフェスティバル2020［冬］」は2020年2月9日（日）10:00〜17:00、幕張メッセ国際展示場1〜8ホール（千葉県千葉市美浜区中瀬2-1、〒261-8550）で開催され、エヴァンゲリオンブースは3ホール03-12だった。2020年2月3日（月）発表。入場料2,500円（入場チケット兼公式ガイドブック、小学生以下無料）。2020年6月27日（土）公開予定だった『シン・エヴァンゲリオン劇場版』に向け最新映像・フィギュアを紹介し、2020年6月開催予定の「エヴァンゲリオン・ワンフェス」に向け『序』『破』『Q』『シン・エヴァンゲリオン劇場版』設定画コーナーも設置された。</p><h4>詳細</h4><p>フィギュア展示（★初展示）：★セブン-イレブン／セブンネット限定ムビチケカードバンドル海洋堂特報版新2号機、★BANDAI SPIRITS RG初号機とRG初号機DX輸送台セット、BANDAI SPIRITSコレクターズ事業部ROBOT魂・METAL BUILD最新試作と「魂ネイション2019」ジオラマ、EVA GLOBAL限定復刻千値練RIOBOT CREATION初号機、★ゴモラキックメガソフビアドバンス初号機『破』ver（原型谷明／海洋堂）、★ゴモラキックART MASTER 3D初号機（原型松村しのぶ／海洋堂）、メディコム・トイRAH NEO初号機〈新塗装版〉、★ホビーマックスジャパン綾波レイVer.RADIO EVAオリジナルカラー（EVANGELION STORE限定版）、★海洋堂リボルテックEVANGELION EVOLUTION新2号機・ユーロIIウルトビーズ（ANIMA）・シンカリオン500 TYPE EVA、★海洋堂カプセルQアスカ／レイ／マリ（仮）、トミーテックバスコレクション小田急箱根高速バスエヴァンゲリオンラッピング2台セットと箱根登山バス5台セット（各1/150）、トミーテックTOMIXファーストカーミュージアムJR500-7000系山陽新幹線500 TYPE EVA（1/150）、★ゴモラキックART MASTER 3D初号機2メートル版（仮）、★メディコムトイBE@RBRICK初号機1000%。</p><h4>関連情報</h4><p>各メーカーブース展示・販売は<a href=\"/news/wonder-festival-2020-winter-evangelion-exhibit-and-sales-info-9-february/\">ワンダーフェスティバル2020［冬］関連商品展示・販売情報</a>参照。画像はブースバナー、新2号機、RG初号機輸送台、魂ネイション2019ジオラマ、EVA GLOBAL初号機、ART MASTER 3D初号機、500 TYPE EVA、バスセット、BE@RBRICK 1000%。</p>",
+      "<h4>개요</h4><p>조형 축제 '원더 페스티벌 2020 겨울'은 2020년 2월 9일(일) 10:00~17:00, 마쿠하리 멧세 국제전시장 1~8홀(지바현 지바시 미하마구 나카세 2-1, 261-8550)에서 열렸고 에반게리온 부스는 3홀 03-12였다. 2020년 2월 3일(월) 발표. 입장료 2,500엔(입장권 겸 공식 가이드북, 초등학생 이하 무료). 2020년 6월 27일(토) 개봉 예정이던 신 에반게리온을 향해 최신 영상·피규어를 소개하고, 2020년 6월 예정 에반게리온 원페스를 향해 서·파·Q·신 에반게리온 설정화 코너도 설치됐다.</p><h4>상세</h4><p>피규어 전시(★첫 전시): ★세븐일레븐/세븐넷 한정 무비티켓 카드 번들 카이요도 특보판 신2호기, ★반다이 스피리츠 RG 초호기와 RG 초호기 DX 수송대 세트, 반다이 스피리츠 컬렉터스 ROBOT혼·METAL BUILD 최신 시제품과 '타마시이 네이션 2019' 디오라마, EVA GLOBAL 한정 복각 센티넬 RIOBOT CREATION 초호기, ★고모라킥 메가 소프비 어드밴스 초호기 파 버전(원형 타니 아키라/카이요도), ★고모라킥 ART MASTER 3D 초호기(원형 마츠무라 시노부/카이요도), 메디콤토이 RAH NEO 초호기 신도장판, ★하비맥스재팬 아야나미 레이 Ver.RADIO EVA 오리지널 컬러(EVANGELION STORE 한정판), ★카이요도 리볼텍 EVANGELION EVOLUTION 신2호기·유로 II 울토비스트(ANIMA)·신카리온 500 TYPE EVA, ★카이요도 캡슐 Q 아스카/레이/마리(가칭), 토미텍 버스 컬렉션 오다큐 하코네 고속버스 에반게리온 래핑 2대 세트와 하코네 등산버스 5대 세트(각 1/150), 토미텍 TOMIX 퍼스트 카 뮤지엄 JR 500-7000계 산요 신칸센 500 TYPE EVA(1/150), ★고모라킥 ART MASTER 3D 초호기 2미터판(가칭), ★메디콤토이 BE@RBRICK 초호기 1000%.</p><h4>관련 정보</h4><p>각 메이커 부스 전시·판매는 <a href=\"/news/wonder-festival-2020-winter-evangelion-exhibit-and-sales-info-9-february/\">원더 페스티벌 2020 겨울 관련 상품 전시·판매 정보</a> 참조. 이미지에는 부스 배너, 신2호기, RG 초호기 수송대, 타마시이 네이션 2019 디오라마, EVA GLOBAL 초호기, ART MASTER 3D 초호기, 500 TYPE EVA, 버스 세트, BE@RBRICK 1000%가 있다.</p>",
+      "<h4>Resumen</h4><p>Wonder Festival 2020 Invierno se celebró el domingo 9 de febrero de 2020, 10:00–17:00, en Makuhari Messe pabellones 1–8 (2-1 Nakase, Mihama-ku, Chiba, 261-8550), stand Evangelion pabellón 3, 03-12, anunciado el lunes 3 de febrero de 2020. Entrada 2.500 yenes con guía oficial, primaria y menores gratis. Antes de Shin Evangelion, prevista el sábado 27 de junio de 2020, mostró imágenes y figuras recientes y un rincón de diseños de Evangelion: 1.0, 2.0, 3.0 y Shin Evangelion para el Evangelion Wonder Festival previsto en junio.</p><h4>Detalles</h4><p>Figuras (estrella = primera muestra): Kaiyodo Nueva Unidad-02 edición avance con tarjeta Movie Ticket Seven-Eleven/Seven Net; Bandai Spirits RG Unidad-01 y RG Unidad-01 DX con plataforma de transporte; prototipos ROBOT Spirits y METAL BUILD de Bandai Spirits Collectors y diorama Tamashii Nation 2019; reedición limitada EVA GLOBAL Sentinel RIOBOT CREATION Unidad-01; Gomorakick Mega Sofubi Advance Unidad-01 Evangelion: 2.0 (Akira Tani/Kaiyodo); Gomorakick ART MASTER 3D Unidad-01 (Shinobu Matsumura/Kaiyodo); Medicom Toy RAH NEO Unidad-01 nueva pintura; Hobby Max Japan Rei Ayanami Ver.RADIO EVA color original, limitada EVANGELION STORE; Kaiyodo Revoltech Evangelion Evolution Nueva Unidad-02, Euro II Ultobeast (ANIMA) y Shinkalion 500 TYPE EVA; Kaiyodo Capsule Q Asuka/Rei/Mari (provisional); Tomytec Bus Collection autobús Odakyu Hakone con vinilo Evangelion, set de 2, y Hakone Tozan set de 5, ambos 1/150; Tomytec TOMIX First Car Museum JR 500-7000 Sanyo Shinkansen 500 TYPE EVA 1/150; Gomorakick ART MASTER 3D Unidad-01 de 2 metros (provisional); Medicom Toy BE@RBRICK Unidad-01 1000%.</p><h4>Relacionado</h4><p>Exhibición y venta por fabricantes en <a href=\"/news/wonder-festival-2020-winter-evangelion-exhibit-and-sales-info-9-february/\">información de exhibición y venta Wonder Festival 2020 Invierno</a>. Imágenes: banner del stand, Nueva Unidad-02, plataforma RG Unidad-01, diorama Tamashii Nation 2019, Unidad-01 EVA GLOBAL, ART MASTER 3D, 500 TYPE EVA, autobuses y BE@RBRICK 1000%.</p>",
+      "<h4>Aperçu</h4><p>Le Wonder Festival 2020 Hiver a eu lieu dimanche 9 février 2020, 10h00–17h00, Makuhari Messe halls 1–8 (2-1 Nakase, Mihama-ku, Chiba, 261-8550), stand Evangelion hall 3, 03-12, annoncé lundi 3 février 2020. Entrée 2 500 yens guide officiel inclus, école primaire et moins gratuit. Avant Shin Evangelion alors prévu samedi 27 juin 2020, dernières images et figurines, plus coin designs Evangelion: 1.0, 2.0, 3.0 et Shin Evangelion pour l'Evangelion Wonder Festival prévu en juin.</p><h4>Détails</h4><p>Figurines (étoile = première présentation) : Kaiyodo Nouvelle Unité-02 édition preview avec carte Movie Ticket Seven-Eleven/Seven Net ; Bandai Spirits RG Unité-01 et RG Unité-01 DX plateforme de transport ; prototypes ROBOT Spirits et METAL BUILD Bandai Spirits Collectors et diorama Tamashii Nation 2019 ; réédition limitée EVA GLOBAL Sentinel RIOBOT CREATION Unité-01 ; Gomorakick Mega Sofubi Advance Unité-01 Evangelion: 2.0 (Akira Tani/Kaiyodo) ; Gomorakick ART MASTER 3D Unité-01 (Shinobu Matsumura/Kaiyodo) ; Medicom Toy RAH NEO Unité-01 nouvelle peinture ; Hobby Max Japan Rei Ayanami Ver.RADIO EVA couleur originale, limitée EVANGELION STORE ; Kaiyodo Revoltech Evangelion Evolution Nouvelle Unité-02, Euro II Ultobeast (ANIMA) et Shinkalion 500 TYPE EVA ; Kaiyodo Capsule Q Asuka/Rei/Mari (provisoire) ; Tomytec Bus Collection bus Odakyu Hakone habillage Evangelion set de 2 et Hakone Tozan set de 5, 1/150 ; Tomytec TOMIX First Car Museum JR 500-7000 Sanyo Shinkansen 500 TYPE EVA 1/150 ; Gomorakick ART MASTER 3D Unité-01 2 mètres (provisoire) ; Medicom Toy BE@RBRICK Unité-01 1000%.</p><h4>Liens</h4><p>Exposition et vente par fabricants dans <a href=\"/news/wonder-festival-2020-winter-evangelion-exhibit-and-sales-info-9-february/\">informations exposition et vente Wonder Festival 2020 Hiver</a>. Images : bannière du stand, Nouvelle Unité-02, plateforme RG Unité-01, diorama Tamashii Nation 2019, Unité-01 EVA GLOBAL, ART MASTER 3D, 500 TYPE EVA, bus et BE@RBRICK 1000%.</p>"
+    ],
+    "d": [
+      "幕張 Messe 3號館03-12，海洋堂新2號機、BANDAI RG 初號機等首次展示，另設四部劇場版設定畫專區。",
+      "幕張 Messe 3號館03-12，海洋堂新2號機、BANDAI RG 初號機等首次展示，另設四部劇場版設定畫專區。",
+      "幕张 Messe 3号馆03-12，海洋堂新2号机、BANDAI RG 初号机等首次展示，另设四部剧场版设定画专区。",
+      "Makuhari Messe Hall 3, booth 03-12: Kaiyodo New Unit-02, Bandai RG Unit-01 first showings and setting-art corner for four films.",
+      "幕張メッセ3ホール03-12、海洋堂新2号機・BANDAI RG初号機など初展示、四作品設定画コーナー。",
+      "마쿠하리 멧세 3홀 03-12, 카이요도 신2호기·반다이 RG 초호기 등 첫 전시, 네 작품 설정화 코너.",
+      "Makuhari Messe pabellón 3, stand 03-12: Nueva Unidad-02 Kaiyodo, RG Unidad-01 Bandai y rincón de diseños de cuatro películas.",
+      "Makuhari Messe hall 3, stand 03-12 : Nouvelle Unité-02 Kaiyodo, RG Unité-01 Bandai et coin designs des quatre films."
+    ],
+    "p1": [
+      "舉行：2020-02-09 10:00–17:00",
+      "舉行：2020-02-09 10:00–17:00",
+      "举行：2020-02-09 10:00–17:00",
+      "Held: 9 Feb 2020, 10:00–17:00",
+      "開催：2020-02-09 10:00〜17:00",
+      "개최: 2020-02-09 10:00~17:00",
+      "Celebrado: 9 feb 2020, 10:00–17:00",
+      "Tenu : 9 févr. 2020, 10h00–17h00"
+    ],
+    "p2": [
+      "幕張 Messe 3號館03-12，海洋堂新2號機、BANDAI RG 初號機等首次展示，另設四部劇場版設定畫專區。",
+      "幕張 Messe 3號館03-12，海洋堂新2號機、BANDAI RG 初號機等首次展示，另設四部劇場版設定畫專區。",
+      "幕张 Messe 3号馆03-12，海洋堂新2号机、BANDAI RG 初号机等首次展示，另设四部剧场版设定画专区。",
+      "Makuhari Messe Hall 3, booth 03-12: Kaiyodo New Unit-02, Bandai RG Unit-01 first showings and setting-art corner for four films.",
+      "幕張メッセ3ホール03-12、海洋堂新2号機・BANDAI RG初号機など初展示、四作品設定画コーナー。",
+      "마쿠하리 멧세 3홀 03-12, 카이요도 신2호기·반다이 RG 초호기 등 첫 전시, 네 작품 설정화 코너.",
+      "Makuhari Messe pabellón 3, stand 03-12: Nueva Unidad-02 Kaiyodo, RG Unidad-01 Bandai y rincón de diseños de cuatro películas.",
+      "Makuhari Messe hall 3, stand 03-12 : Nouvelle Unité-02 Kaiyodo, RG Unité-01 Bandai et coin designs des quatre films."
+    ],
+    "gal1": [
+      "海洋堂特報版新2號機模型",
+      "海洋堂特報版新2號機模型",
+      "海洋堂特报版新2号机模型",
+      "Kaiyodo preview New Unit-02 figure",
+      "海洋堂特報版新2号機フィギュア",
+      "카이요도 특보판 신2호기 피규어",
+      "Figura Kaiyodo Nueva Unidad-02 avance",
+      "Figurine Kaiyodo Nouvelle Unité-02 preview"
+    ],
+    "gal2": [
+      "BANDAI RG 初號機 DX 輸送台套裝",
+      "BANDAI RG 初號機 DX 輸送台套裝",
+      "BANDAI RG 初号机 DX 输送台套装",
+      "Bandai RG Unit-01 DX Transport Platform Set",
+      "BANDAI RG初号機DX輸送台セット",
+      "반다이 RG 초호기 DX 수송대 세트",
+      "Bandai RG Unidad-01 DX con plataforma",
+      "Bandai RG Unité-01 DX plateforme de transport"
+    ],
+    "gal3": [
+      "魂 Nation 2019 會場場景模型照片",
+      "魂 Nation 2019 會場場景模型照片",
+      "魂 Nation 2019 会场场景模型照片",
+      "Tamashii Nation 2019 venue diorama photo",
+      "魂ネイション2019会場ジオラマ写真",
+      "타마시이 네이션 2019 회장 디오라마 사진",
+      "Foto diorama Tamashii Nation 2019",
+      "Photo diorama Tamashii Nation 2019"
+    ],
+    "gal4": [
+      "EVA GLOBAL 限定復刻 RIOBOT 初號機",
+      "EVA GLOBAL 限定復刻 RIOBOT 初號機",
+      "EVA GLOBAL 限定复刻 RIOBOT 初号机",
+      "EVA GLOBAL limited reissue RIOBOT Unit-01",
+      "EVA GLOBAL限定復刻RIOBOT初号機",
+      "EVA GLOBAL 한정 복각 RIOBOT 초호기",
+      "RIOBOT Unidad-01 reedición EVA GLOBAL",
+      "RIOBOT Unité-01 réédition EVA GLOBAL"
+    ],
+    "gal5": [
+      "ART MASTER 3D 初號機模型",
+      "ART MASTER 3D 初號機模型",
+      "ART MASTER 3D 初号机模型",
+      "ART MASTER 3D Unit-01 figure",
+      "ART MASTER 3D初号機フィギュア",
+      "ART MASTER 3D 초호기 피규어",
+      "Figura ART MASTER 3D Unidad-01",
+      "Figurine ART MASTER 3D Unité-01"
+    ],
+    "gal6": [
+      "海洋堂 Revoltech Shinkalion 500 TYPE EVA 包裝圖",
+      "海洋堂 Revoltech Shinkalion 500 TYPE EVA 包裝圖",
+      "海洋堂 Revoltech Shinkalion 500 TYPE EVA 包装图",
+      "Kaiyodo Revoltech Shinkalion 500 TYPE EVA package art",
+      "海洋堂リボルテックシンカリオン500 TYPE EVAパッケージ",
+      "카이요도 리볼텍 신카리온 500 TYPE EVA 패키지",
+      "Arte caja Kaiyodo Revoltech Shinkalion 500 TYPE EVA",
+      "Visuel boîte Kaiyodo Revoltech Shinkalion 500 TYPE EVA"
+    ],
+    "gal7": [
+      "Tomytec 福音戰士塗裝巴士模型套裝",
+      "Tomytec 福音戰士塗裝巴士模型套裝",
+      "Tomytec 福音战士涂装巴士模型套装",
+      "Tomytec Evangelion wrapping bus model sets",
+      "トミーテックエヴァンゲリオンラッピングバス模型セット",
+      "토미텍 에반게리온 래핑 버스 모형 세트",
+      "Sets autobús Tomytec vinilo Evangelion",
+      "Sets bus Tomytec habillage Evangelion"
+    ],
+    "gal8": [
+      "BE@RBRICK 初號機1000%",
+      "BE@RBRICK 初號機1000%",
+      "BE@RBRICK 初号机1000%",
+      "BE@RBRICK Unit-01 1000%",
+      "BE@RBRICK初号機1000%",
+      "BE@RBRICK 초호기 1000%",
+      "BE@RBRICK Unidad-01 1000%",
+      "BE@RBRICK Unité-01 1000%"
+    ]
+  },
+  "related": [
+    "news:eva-8142"
   ],
-  "full": [
-   "<h4>概要</h4><p>2月9日造型盛會 Wonder Festival 2020[冬]再次設福音戰士攤位，迎接6月27日上映的《新·福音戰士劇場版》，介紹最新影像與模型；並為6月預定舉行的「福音戰士 Wonder Festival」設置《序》《破》《Q》及《新·福音戰士劇場版》設定畫展示專區。</p><h4>詳情</h4><p>首次展示模型包括 7-Eleven／Seven Net 限定 Movie Ticket 卡套裝海洋堂特報版新2號機、BANDAI SPIRITS RG 初號機及 RG 初號機 DX 輸送台套裝、Gomora Kick Mega Sofubi Advance 初號機《破》版（原型谷明／海洋堂）、Art Master 3D 初號機（原型松村忍／海洋堂）、Hobby Max Japan 綾波麗 RADIO EVA 原創配色（EVANGELION STORE 限定版）、海洋堂 Revoltech Evangelion Evolution 新2號機等；另展示 BANDAI 收藏事業部 Robot魂與 Metal Build 最新試作及魂 Nation 2019 立體場景、EVA GLOBAL 限定復刻千值練 RIOBOT Creation 初號機、Medicom Toy RAH NEO 初號機新塗裝版等。</p>",
-   "<h4>概要</h4><p>2月9日造型盛會 Wonder Festival 2020[冬]再次設福音戰士攤位，迎接6月27日上映嘅《新·福音戰士劇場版》，介紹最新影像同模型；並為6月預定舉行嘅「福音戰士 Wonder Festival」設置《序》《破》《Q》同《新·福音戰士劇場版》設定畫展示專區。</p><h4>詳情</h4><p>首次展示模型包括 7-Eleven／Seven Net 限定 Movie Ticket 卡套裝海洋堂特報版新2號機、BANDAI SPIRITS RG 初號機同 RG 初號機 DX 輸送台套裝、Gomora Kick Mega Sofubi Advance 初號機《破》版（原型谷明／海洋堂）、Art Master 3D 初號機（原型松村忍／海洋堂）、Hobby Max Japan 綾波麗 RADIO EVA 原創配色（EVANGELION STORE 限定版）、海洋堂 Revoltech Evangelion Evolution 新2號機等；另展示 BANDAI 收藏事業部 Robot魂同 Metal Build 最新試作及魂 Nation 2019 立體場景、EVA GLOBAL 限定復刻千值練 RIOBOT Creation 初號機、Medicom Toy RAH NEO 初號機新塗裝版等。</p>",
-   "<h4>概要</h4><p>2月9日造型盛会 Wonder Festival 2020[冬]再次设福音战士摊位，迎接6月27日上映的《新·福音战士剧场版》，介绍最新影像与模型；并为6月预定举行的「福音战士 Wonder Festival」设置《序》《破》《Q》及《新·福音战士剧场版》设定画展示专区。</p><h4>详情</h4><p>首次展示模型包括 7-Eleven／Seven Net 限定 Movie Ticket 卡套装海洋堂特报版新2号机、BANDAI SPIRITS RG 初号机及 RG 初号机 DX 输送台套装、Gomora Kick Mega Sofubi Advance 初号机《破》版（原型谷明／海洋堂）、Art Master 3D 初号机（原型松村忍／海洋堂）、Hobby Max Japan 绫波丽 RADIO EVA 原创配色（EVANGELION STORE 限定版）、海洋堂 Revoltech Evangelion Evolution 新2号机等；另展示 BANDAI 收藏事业部 Robot魂与 Metal Build 最新试作及魂 Nation 2019 立体场景、EVA GLOBAL 限定复刻千值练 RIOBOT Creation 初号机、Medicom Toy RAH NEO 初号机新涂装版等。</p>",
-   "<h4>Overview</h4><p>The Evangelion booth returned to Wonder Festival 2020 Winter on 9 February, introducing the latest footage and figures ahead of Shin Evangelion's 27 June release, with a setting-art corner from 1.0, 2.0, 3.0 and Shin Evangelion toward the Evangelion Wonder Festival planned for June.</p><h4>Details</h4><p>First-shown figures included Kaiyodo's teaser-version New Unit-02 bundled with the Seven-Eleven/Seven Net Movie Ticket card, Bandai Spirits RG Unit-01 and RG Unit-01 DX Transport Platform set, Gomora Kick Mega Sofubi Advance Unit-01 2.0 version (sculptor Akira Tani/Kaiyodo), Art Master 3D Unit-01 (Shinobu Matsumura/Kaiyodo), Hobby Max Japan Rei Ayanami Radio Eva original colour (Evangelion Store edition) and Kaiyodo Revoltech Evangelion Evolution New Unit-02. Also shown were Bandai Collectors' latest Robot Damashii and Metal Build prototypes and the Tamashii Nation 2019 diorama, the Eva Global limited reissue Sentinel Riobot Creation Unit-01, and Medicom Toy RAH Neo Unit-01 new paint version.</p>",
-   "<h4>概要</h4><p>2月9日造型の祭典「ワンダーフェスティバル2020[冬]」にエヴァンゲリオンブースが出展し、6月27日公開『シン・エヴァンゲリオン劇場版』に向け最新映像やフィギュアを紹介、6月開催予定「エヴァンゲリオン・ワンフェス」に向けて『:序』『:破』『:Q』『シン・エヴァ』設定画展示コーナーも設置された。</p><h4>詳細</h4><p>初展示はセブン-イレブン・セブンネット限定ムビチケカードバンドル海洋堂特報版新2号機、BANDAI SPIRITS RG初号機とRG初号機DX輸送台セット、ゴモラキック メガソフビアドバンス初号機『:破』ver（原型谷明／海洋堂）、ART MASTER 3D初号機（原型松村しのぶ／海洋堂）、ホビーマックスジャパン綾波レイver.RADIO EVAオリジナルカラー（STORE限定版）、海洋堂リボルテックEVOLUTION新2号機など。BANDAIコレクターズのROBOT魂・METAL BUILD最新試作と魂ネイション2019ジオラマ、EVA GLOBAL限定復刻千値練RIOBOT CREATION初号機、メディコムRAH NEO初号機新塗装版も展示された。</p>",
-   "<h4>개요</h4><p>2월 9일 조형 축제 원더 페스티벌 2020 겨울에 에반게리온 부스가 출전해 6월 27일 개봉 『신 에반게리온 극장판』을 향해 최신 영상과 피규어를 소개하고, 6월 개최 예정 에반게리온 원페스를 향해 『:서』『:파』『:Q』『신 에바』 설정화 전시 코너도 설치됐다.</p><h4>상세</h4><p>첫 전시는 세븐일레븐·세븐넷 한정 무비티켓 카드 번들 카이요도 특보판 신2호기, BANDAI SPIRITS RG 초호기와 RG 초호기 DX 수송대 세트, 고모라킥 메가소프비 어드밴스 초호기 『:파』 버전(원형 다니 아키라/카이요도), ART MASTER 3D 초호기(원형 마츠무라 시노부/카이요도), 하비맥스 재팬 아야나미 레이 RADIO EVA 오리지널 컬러(STORE 한정판), 카이요도 리볼텍 EVOLUTION 신2호기 등. BANDAI 컬렉터즈 ROBOT혼·METAL BUILD 최신 시제품과 타마시네이션 2019 디오라마, EVA GLOBAL 한정 복각 센티넬 RIOBOT CREATION 초호기, 메디콤 RAH NEO 초호기 신도색판도 전시됐다.</p>",
-   "<h4>Resumen</h4><p>El puesto Evangelion volvió a Wonder Festival 2020 invierno el 9 de febrero, con imágenes y figuras antes del estreno de Shin Evangelion el 27 de junio, y rincón de arte de 1.0, 2.0, 3.0 y Shin Evangelion hacia el Evangelion Wonder Festival de junio.</p><h4>Detalles</h4><p>Estrenos: Nueva Unidad-02 versión teaser de Kaiyodo con tarjeta Movie Ticket Seven-Eleven/Seven Net, RG Unidad-01 y set DX plataforma de Bandai Spirits, Mega Sofubi Advance Unidad-01 2.0 de Gomora Kick (Akira Tani/Kaiyodo), Art Master 3D Unidad-01 (Shinobu Matsumura/Kaiyodo), Rei Ayanami Radio Eva de Hobby Max Japan y Revoltech Evolution Nueva Unidad-02 de Kaiyodo. También prototipos Robot Damashii y Metal Build y diorama Tamashii Nation 2019, reedición Riobot Creation Unidad-01 de Sentinel y RAH Neo Unidad-01 de Medicom.</p>",
-   "<h4>Aperçu</h4><p>Le stand Evangelion est revenu au Wonder Festival 2020 hiver le 9 février, images et figurines avant Shin Evangelion le 27 juin, avec coin dessins de 1.0, 2.0, 3.0 et Shin Evangelion vers l'Evangelion Wonder Festival de juin.</p><h4>Détails</h4><p>Premières : Nouvelle Unité-02 version teaser Kaiyodo avec carte Movie Ticket Seven-Eleven/Seven Net, RG Unité-01 et set DX plateforme Bandai Spirits, Mega Sofubi Advance Unité-01 2.0 Gomora Kick (Akira Tani/Kaiyodo), Art Master 3D Unité-01 (Shinobu Matsumura/Kaiyodo), Rei Ayanami Radio Eva Hobby Max Japan et Revoltech Evolution Nouvelle Unité-02 Kaiyodo. Aussi prototypes Robot Damashii et Metal Build et diorama Tamashii Nation 2019, réédition Riobot Creation Unité-01 Sentinel et RAH Neo Unité-01 Medicom.</p>"
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-ff26415a5b20e242261c047650e6f7dc.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a909b1209e4245bfe80b517cf7356e03.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-35a8f7f2d675a0972c322cd07ff31d83.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-64616fd25427b8d6ae4cb2b3b6ba1b9d.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d021b00a38f329196c6d00d0c39ebdd8.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c4d9324c78950ad00c00d1fa9323ff9e.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9761e4deaaa6a7dbf70bf63859583ca9.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a7ec24fa44db4e2aeb022f2118374a0f.webp",
+      "altKey": "gal8"
+    }
   ],
-  "d": [
-   "展示海洋堂新2號機、BANDAI RG 初號機等首次公開模型，及四部劇場版設定畫專區。",
-   "展示海洋堂新2號機、BANDAI RG 初號機等首次公開模型，及四部劇場版設定畫專區。",
-   "展示海洋堂新2号机、BANDAI RG 初号机等首次公开模型，及四部剧场版设定画专区。",
-   "Kaiyodo New Unit-02, Bandai RG Unit-01 debuts, plus setting-art corner for four films.",
-   "海洋堂新2号機、BANDAI RG初号機など初展示、四部作設定画コーナーも。",
-   "카이요도 신2호기, BANDAI RG 초호기 등 첫 전시, 네 작품 설정화 코너도.",
-   "Estrenos Kaiyodo Nueva Unidad-02 y RG Unidad-01, arte de las cuatro películas.",
-   "Premières Kaiyodo Nouvelle Unité-02 et RG Unité-01, dessins des quatre films."
-  ],
-  "p1": [
-   "日期／期間：2020-02-03",
-   "日期／期間：2020-02-03",
-   "日期／期间：2020-02-03",
-   "Date / Period: 2020-02-03",
-   "日付・期間：2020-02-03",
-   "날짜·기간：2020-02-03",
-   "Fecha / periodo: 2020-02-03",
-   "Date / période: 2020-02-03"
-  ]
- }
+  "coverage": {
+    "sourceImages": 9,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

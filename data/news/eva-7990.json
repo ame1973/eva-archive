@@ -1,87 +1,388 @@
 {
- "id": "eva-7990",
- "publishedAt": "2020-01-24",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/7990",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-01-24"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士中京圈項目：「あおなみ線」變「あやなみ線」，各地聯動菜單決定實施 Chukyo Project: Aonami Line Becomes Ayanami Line, Collab Menus Announced 中京圏プロジェクト「あおなみ線」が「あやなみ線」に、各所コラボメニュー実施決定|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/7990",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 1 月 24 日",
-   "2020 年 1 月 24 日",
-   "2020 年 1 月 24 日",
-   "24 Jan 2020",
-   "2020年1月24日",
-   "2020년 1월 24일",
-   "24 ene 2020",
-   "24 janv. 2020"
+  "id": "eva-7990",
+  "publishedAt": "2020-01-24",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-01-17",
+    "end": "2020-03-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/7990",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-01-24"
+    }
   ],
-  "t": [
-   "福音戰士中京圈項目：「あおなみ線」變「あやなみ線」，各地聯動菜單決定實施",
-   "福音戰士中京圈項目：「あおなみ線」變「あやなみ線」，各地聯動菜單決定實施",
-   "福音战士中京圈项目：「あおなみ线」变「あやなみ线」，各地联动菜单决定实施",
-   "Chukyo Project: Aonami Line Becomes Ayanami Line, Collab Menus Announced",
-   "中京圏プロジェクト「あおなみ線」が「あやなみ線」に、各所コラボメニュー実施決定",
-   "중쿄권 프로젝트 「아오나미선」이 「아야나미선」으로, 각지 콜라보 메뉴 실시 결정",
-   "Proyecto Chukyo: la línea Aonami se vuelve Ayanami, menús especiales",
-   "Projet Chukyo : la ligne Aonami devient Ayanami, menus spéciaux"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "綾波麗裝飾車站、彩繪列車與六站拍照集章至3月31日，Sasashima 與中部機場推聯動菜單。",
-   "綾波麗裝飾車站、彩繪列車同六站拍照集章至3月31日，Sasashima 同中部機場推聯動菜單。",
-   "绫波丽装饰车站、彩绘列车与六站拍照集章至3月31日，Sasashima 与中部机场推联动菜单。",
-   "Rei station decor, wrapped train and six-station rally to 31 Mar, plus collab menus.",
-   "レイ装飾・ラッピング車両・6駅フォトスポットラリー3月31日まで、コラボメニューも。",
-   "레이 장식·래핑 차량·6역 포토스폿 랠리 3월 31일까지, 콜라보 메뉴도.",
-   "Decoración Rei, tren vinilado y ruta de seis estaciones hasta el 31 mar, con menús.",
-   "Déco Rei, train habillé et rallye six gares jusqu'au 31 mars, avec menus."
+  "search": "エヴァンゲリオン中京圏プロジェクト あおなみ線 あやなみ線 綾波レイ ささしまライブ グローバルゲート セントレア コラボメニュー EVA Cafe |cat.news",
+  "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5ecc2111609e866a4bf4e69e19410eee.webp",
+  "link": "https://www.eva-info.jp/7990",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 1 月 24 日",
+      "2020 年 1 月 24 日",
+      "2020 年 1 月 24 日",
+      "24 Jan 2020",
+      "2020年1月24日",
+      "2020년 1월 24일",
+      "24 ene 2020",
+      "24 janv. 2020"
+    ],
+    "t": [
+      "福音戰士中京圈項目：「あおなみ線」變「あやなみ線」，各地聯動菜單決定實施",
+      "福音戰士中京圈項目：「あおなみ線」變「あやなみ線」，各地聯動菜單決定實施",
+      "福音战士中京圈项目：“あおなみ线”变“あやなみ线”，各地联动菜单决定实施",
+      "Chukyo Project: Aonami Line Becomes Ayanami Line, Collab Menus Announced",
+      "中京圏プロジェクト「あおなみ線」が「あやなみ線」に、各所コラボメニュー実施決定",
+      "중쿄권 프로젝트 「아오나미선」이 「아야나미선」으로, 각지 콜라보 메뉴 실시 결정",
+      "Proyecto Chukyo: la línea Aonami se vuelve Ayanami, menús especiales",
+      "Projet Chukyo : la ligne Aonami devient Ayanami, menus spéciaux"
+    ],
+    "short": [
+      "綾波麗裝飾車站、彩繪列車與六站拍照集章至3月31日，Sasashima 與中部機場推聯動菜單。",
+      "綾波麗裝飾車站、彩繪列車與六站拍照集章至3月31日，Sasashima 與中部機場推聯動菜單。",
+      "绫波丽装饰车站、彩绘列车与六站拍照集章至3月31日，Sasashima 与中部机场推联动菜单。",
+      "Rei station decor, wrapped train and six-station rally to 31 Mar, plus collab menus.",
+      "レイ装飾・ラッピング車両・6駅フォトスポットラリー3月31日まで、コラボメニューも。",
+      "레이 장식·래핑 차량·6역 포토스폿 랠리 3월 31일까지, 콜라보 메뉴도.",
+      "Decoración Rei, tren vinilado y ruta de seis estaciones hasta el 31 mar, con menús.",
+      "Déco Rei, train habillé et rallye six gares jusqu'au 31 mars, avec menus."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「福音戰士中京圈項目～由名古屋 Sasashima Live 向世界發信～」續報：名古屋臨海高速鐵道「あおなみ線」（Aonami 線）與綾波麗同步變成「あやなみ線」（Ayanami 線），Sasashima Live 站成為「あやなみ線 NERV 福音戰士中京圈項目本部前」，並運行綾波麗主題彩繪列車。</p><h4>詳情</h4><p>Sasashima Live 站閘口上方看板以綾波麗與「あやなみ線」裝飾、站內設拍照點，2020年1月17日（星期五）至3月31日（星期二）。綾波麗主題彩繪列車2020年1月25日（星期六）至3月31日（星期二）運行，先頭車廂彩繪並附紀念車頭標誌，部分日子不運行。同期「綾波麗」拍照點集章活動於あおなみ線六站舉行，站名首字拼成「あやなみれい」：荒子川公園（あ）、名古屋（や）、中島（な）、南荒子（み）、稻永（れ，いなえいしれい）、名古屋競馬場前（い）；集齊申請抽獎，500名獲限定商品，申請方法見あおなみ線網站。聯動菜單2020年1月29日（星期三）至3月31日（星期二）：Global Gate 七店（Sasashima Live 站外）— AOI BREWING TAP & GRILL「第二次衝擊丼」；Amelie Cafe 珍珠忌廉梳打3種（綠：真嗣、紅：明日香、黃：麗）及「烤雞紫薯濃湯～初號機仕立～」；魚料理與壽司 下の一色「紅之2號機 A.T.FIELD 全開丼」附雲呢拿雪糕；The BAKER HOUSE Table「ごちそうあんぱん（初號機配色版）」；宮きしめん「EVA 2號機芝士台灣拌きしめん附追加飯」；TRUNK COFFEE STAND「駕駛員非常用滴濾咖啡包套裝」；Yummy Hawaiian BBQ「初號機 Halo-Halo」及「式波式體力丼」。中部國際機場 Centrair 4樓海上樓「第一次／第二次／第三次衝擊丼」；MsDINING「天使之芝士 Eva Burger」及「2號機芭菲」；PIKE「2號機雞尾酒」及「初號機配色紫椰菜意粉」。中京電視1樓「EVA Cafe @ NERV 中京圈項目本部」全期間「芭菲初號機」，月替飲品1月麗乳酪飲品、2月明日香無酒精 Sangria、3月真理士多啤梨牛奶。</p><h4>相關資訊</h4><p>中京圈項目官方頁見原文連結。</p>",
+      "<h4>概要</h4><p>「福音戰士中京圈項目～由名古屋 Sasashima Live 向世界發信～」續報：名古屋臨海高速鐵道「あおなみ線」（Aonami 線）與綾波麗同步變成「あやなみ線」（Ayanami 線），Sasashima Live 站成為「あやなみ線 NERV 福音戰士中京圈項目本部前」，並運行綾波麗主題彩繪列車。</p><h4>詳情</h4><p>Sasashima Live 站閘口上方看板以綾波麗與「あやなみ線」裝飾、站內設拍照點，2020年1月17日（星期五）至3月31日（星期二）。綾波麗主題彩繪列車2020年1月25日（星期六）至3月31日（星期二）運行，先頭車廂彩繪並附紀念車頭標誌，部分日子不運行。同期「綾波麗」拍照點集章活動於あおなみ線六站舉行，站名首字拼成「あやなみれい」：荒子川公園（あ）、名古屋（や）、中島（な）、南荒子（み）、稻永（れ，いなえいしれい）、名古屋競馬場前（い）；集齊申請抽獎，500名獲限定商品，申請方法見あおなみ線網站。聯動菜單2020年1月29日（星期三）至3月31日（星期二）：Global Gate 七店（Sasashima Live 站外）— AOI BREWING TAP & GRILL「第二次衝擊丼」；Amelie Cafe 珍珠忌廉梳打3種（綠：真嗣、紅：明日香、黃：麗）及「烤雞紫薯濃湯～初號機仕立～」；魚料理與壽司 下の一色「紅之2號機 A.T.FIELD 全開丼」附雲呢拿雪糕；The BAKER HOUSE Table「ごちそうあんぱん（初號機配色版）」；宮きしめん「EVA 2號機芝士台灣拌きしめん附追加飯」；TRUNK COFFEE STAND「駕駛員非常用滴濾咖啡包套裝」；Yummy Hawaiian BBQ「初號機 Halo-Halo」及「式波式體力丼」。中部國際機場 Centrair 4樓海上樓「第一次／第二次／第三次衝擊丼」；MsDINING「天使之芝士 Eva Burger」及「2號機芭菲」；PIKE「2號機雞尾酒」及「初號機配色紫椰菜意粉」。中京電視1樓「EVA Cafe @ NERV 中京圈項目本部」全期間「芭菲初號機」，月替飲品1月麗乳酪飲品、2月明日香無酒精 Sangria、3月真理士多啤梨牛奶。</p><h4>相關資訊</h4><p>中京圈項目官方頁見原文連結。</p>",
+      "<h4>概要</h4><p>“福音战士中京圈项目～由名古屋 Sasashima Live 向世界发信～”续报：名古屋临海高速铁道“あおなみ线”（Aonami 线）与绫波丽同步变成“あやなみ线”（Ayanami 线），Sasashima Live 站成为“あやなみ线 NERV 福音战士中京圈项目本部前”，并运行绫波丽主题彩绘列车。</p><h4>详情</h4><p>Sasashima Live 站闸口上方看板以绫波丽与“あやなみ线”装饰、站内设拍照点，2020年1月17日（星期五）至3月31日（星期二）。绫波丽主题彩绘列车2020年1月25日（星期六）至3月31日（星期二）运行，先头车厢彩绘并附纪念车头标志，部分日子不运行。同期“绫波丽”拍照点集章活动于あおなみ线六站举行，站名首字拼成“あやなみれい”：荒子川公园（あ）、名古屋（や）、中岛（な）、南荒子（み）、稻永（れ，いなえいしれい）、名古屋竞马场前（い）；集齐申请抽奖，500名获限定商品，申请方法见あおなみ线网站。联动菜单2020年1月29日（星期三）至3月31日（星期二）：Global Gate 七店（Sasashima Live 站外）— AOI BREWING TAP & GRILL“第二次冲击丼”；Amelie Cafe 珍珠忌廉梳打3种（绿：真嗣、红：明日香、黄：丽）及“烤鸡紫薯浓汤～初号机仕立～”；鱼料理与寿司 下の一色“红之2号机 A.T.FIELD 全开丼”附云呢拿雪糕；The BAKER HOUSE Table“ごちそうあんぱん（初号机配色版）”；宫きしめん“EVA 2号机芝士台湾拌きしめん附追加饭”；TRUNK COFFEE STAND“驾驶员非常用滴滤咖啡包套装”；Yummy Hawaiian BBQ“初号机 Halo-Halo”及“式波式体力丼”。中部国际机场 Centrair 4楼海上楼“第一次／第二次／第三次冲击丼”；MsDINING“天使之芝士 Eva Burger”及“2号机芭菲”；PIKE“2号机鸡尾酒”及“初号机配色紫椰菜意粉”。中京电视1楼“EVA Cafe @ NERV 中京圈项目本部”全期间“芭菲初号机”，月替饮品1月丽乳酪饮品、2月明日香无酒精 Sangria、3月真理士多啤梨牛奶。</p><h4>相关信息</h4><p>中京圈项目官方页见原文连结。</p>",
+      "<h4>Overview</h4><p>Evangelion Chukyo Project update: Nagoya Rinkai Rapid Railway's Aonami Line synchronised with Rei Ayanami to become the Ayanami Line, Sasashima Live Station became Ayanami Line NERV Evangelion Chukyo Project HQ-mae, with a Rei-themed wrapped train.</p><h4>Details</h4><p>Sasashima Live Station gate sign was decorated with Rei and \"Ayanami Line\" with a photo spot inside, Friday 17 January to Tuesday 31 March 2020. The Rei wrapped train ran Saturday 25 January to Tuesday 31 March 2020, lead cars wrapped with a commemorative headmark, not running some days. The Rei photo-spot rally ran at six Aonami Line stations whose initials spell A-Ya-Na-Mi-Re-I: Arakogawa-koen, Nagoya, Nakajima, Minami-Arako, Inaei (Inaei Shirei) and Nagoya Keibajo-mae; completing it entered a draw, 500 winners of limited goods, application via the Aonami Line website. Collaboration menus Wednesday 29 January to Tuesday 31 March 2020: seven Global Gate shops (outside Sasashima Live Station) - AOI Brewing Tap & Grill Second Impact Don; Amelie Cafe three boba cream sodas (green Shinji, red Asuka, yellow Rei) and roast chicken purple sweet-potato potage Unit-01 style; fish and sushi Shita no Isshiki Red Unit-02 A.T. Field Full-Open Don with vanilla ice cream; The Baker House Table feast anpan Unit-01 colours; Miya Kishimen EVA Unit-02 cheese Taiwan mazekishimen with extra rice; Trunk Coffee Stand pilot emergency drip-bag set; Yummy Hawaiian BBQ Unit-01 halo-halo and Shikinami stamina don. Chubu Centrair Airport 4F Kaishoro First/Second/Third Impact Don; MsDining Angel cheese Eva burger and Unit-02 parfait; Pike Unit-02 cocktail and Unit-01-colour purple cabbage pasta. EVA Cafe @ NERV Chukyo Project HQ, Chukyo TV 1F: Parfait Unit-01 throughout, monthly drinks Rei yogurt drink in January, Asuka non-alcoholic sangria in February, Mari strawberry milk in March.</p><h4>Related</h4><p>Official Chukyo Project page linked in the source.</p>",
+      "<h4>概要</h4><p>『エヴァンゲリオン中京圏プロジェクト～名古屋・ささしまライブから世界へ発信～』続報。名古屋臨海高速鉄道「あおなみ線」が綾波レイとシンクロして「あやなみ線」になり、ささしまライブ駅は「あやなみ線NERVエヴァンゲリオン中京圏プロジェクト本部前」に、綾波レイをモチーフにしたラッピング車両も運行した。</p><h4>詳細</h4><p>ささしまライブ駅改札付近上部の看板に綾波レイと「あやなみ線」の装飾、駅構内にフォトスポットを2020年1月17日（金）〜3月31日（火）設置。ラッピング車両は2020年1月25日（土）〜3月31日（火）、各先頭車両ラッピングと記念ヘッドマーク付き、運行しない日もあった。「綾波レイ」フォトスポットラリーはあおなみ線6駅、あらこがわこうえん・なごや・なかじま・みなみあらこ・いなえいしれい（稲永）・なごやけいばじょうまえで開催し、全て周って応募すると抽選500名に限定グッズ、応募方法はあおなみ線ホームページ。コラボメニューは2020年1月29日（水）〜3月31日（火）。グローバルゲート7店舗（ささしまライブ駅すぐ）: AOI BREWING TAP & GRILL「セカンドインパクト丼」、Amelie Cafe「ボバクリームソーダ3種（緑シンジ・赤アスカ・黄色レイ）」と「ローストチキン紫芋ポタージュ～初号機仕立て～」、魚料理とすし下の一色「赤の2号機 A.T.フィールド全開丼」バニラアイス付き、The BAKER HOUSE Table「ごちそうあんぱん（初号機カラーver）」、宮きしめん「EVA2号機チーズ台湾まぜきしめん追いめし付き」、TRUNK COFFEE STAND「パイロット非常用ドリップバッグセット」、Yummy Hawaiian BBQ「初号機ハロハロ」と「式波式スタミナ丼」。中部国際空港セントレア4階海上楼「ファースト／セカンド／サードインパク丼」、MsDINING「天使のケーゼエヴァーガー」と「2号機パルフェ」、PIKE「2号機カクテル」と「初号機カラーの紫キャベツのパスタ」。中京テレビ1階「EVA Cafe @ NERV中京圏プロジェクト本部」は全期間「パフェ初号機」、月替わりドリンク1月レイ ヨーグルトドリンク、2月アスカ ノンアルサングリア、3月マリ ストロベリーミルク。</p><h4>関連情報</h4><p>中京圏プロジェクト公式ページは原文リンク。</p>",
+      "<h4>개요</h4><p>에반게리온 중쿄권 프로젝트 속보: 나고야 임해고속철도 아오나미선이 아야나미 레이와 싱크로해 아야나미선이 됐고 사사시마 라이브역은 아야나미선 NERV 에반게리온 중쿄권 프로젝트 본부 앞이 됐으며 레이 테마 래핑 열차가 운행했다.</p><h4>상세</h4><p>사사시마 라이브역 개찰구 위 간판에 레이와 아야나미선 장식, 역내 포토스폿을 2020년 1월 17일(금)~3월 31일(화) 설치했다. 래핑 열차는 2020년 1월 25일(토)~3월 31일(화), 선두 차량 래핑과 기념 헤드마크, 운행하지 않는 날도 있었다. 레이 포토스폿 랠리는 아오나미선 6역 아라코가와코엔·나고야·나카지마·미나미아라코·이나에이(이나에이시레이)·나고야 경마장 앞에서 열려 모두 돌고 응모하면 추첨 500명에게 한정 상품, 응모 방법은 아오나미선 홈페이지. 콜라보 메뉴는 2020년 1월 29일(수)~3월 31일(화). 글로벌 게이트 7점포(사사시마 라이브역 바로 앞): AOI BREWING의 세컨드 임팩트 덮밥, Amelie Cafe 보바 크림소다 3종(녹색 신지·빨강 아스카·노랑 레이)과 로스트치킨 자색고구마 포타주 초호기 사양, 시타노잇시키 붉은 2호기 A.T.필드 전개 덮밥 바닐라 아이스크림 포함, 베이커 하우스 고치소 앙팡 초호기 컬러, 미야 키시멘 EVA 2호기 치즈 대만 마제키시멘 추가 밥 포함, 트렁크 커피 파일럿 비상용 드립백 세트, 야미 하와이안 BBQ 초호기 할로할로와 시키나미식 스태미나 덮밥. 주부 국제공항 센트레아 4층 가이쇼로 퍼스트/세컨드/서드 임팩트 덮밥, MsDINING 천사의 치즈 에바 버거와 2호기 파르페, PIKE 2호기 칵테일과 초호기 컬러 보라 양배추 파스타. 주쿄 TV 1층 EVA Cafe @ NERV 중쿄권 프로젝트 본부는 전 기간 파르페 초호기, 월별 음료 1월 레이 요구르트, 2월 아스카 무알코올 샹그리아, 3월 마리 딸기 우유.</p><h4>관련 정보</h4><p>중쿄권 프로젝트 공식 페이지는 원문 링크.</p>",
+      "<h4>Resumen</h4><p>Actualización del Proyecto Chukyo Evangelion: la línea Aonami de Nagoya Rinkai se sincronizó con Rei Ayanami para convertirse en línea Ayanami, Sasashima Live pasó a ser Ayanami Line NERV Evangelion Chukyo Project HQ-mae, con tren vinilado de Rei.</p><h4>Detalles</h4><p>El cartel sobre tornos de Sasashima Live se decoró con Rei y «Ayanami Line» con punto fotográfico interior, del viernes 17 de enero al martes 31 de marzo de 2020. El tren vinilado Rei circuló del sábado 25 de enero al martes 31 de marzo de 2020, coches de cabeza vinilados con placa conmemorativa, sin circular algunos días. El rally fotográfico Rei fue en seis estaciones Aonami cuyas iniciales forman A-Ya-Na-Mi-Re-I: Arakogawa-koen, Nagoya, Nakajima, Minami-Arako, Inaei y Nagoya Keibajo-mae; completarlo entraba en sorteo de 500 productos limitados, solicitud en la web Aonami. Menús de colaboración del miércoles 29 de enero al martes 31 de marzo de 2020: siete tiendas Global Gate (junto a Sasashima Live): AOI Brewing Second Impact Don; Amelie Cafe tres sodas crema boba (verde Shinji, roja Asuka, amarilla Rei) y potaje de pollo asado y batata morada estilo Unidad-01; Shita no Isshiki don rojo Unidad-02 A.T. Field con helado de vainilla; Baker House anpan festín colores Unidad-01; Miya Kishimen mazekishimen Taiwán con queso Unidad-02 y arroz extra; Trunk Coffee set drip de emergencia piloto; Yummy Hawaiian BBQ halo-halo Unidad-01 y don stamina Shikinami. Aeropuerto Chubu Centrair 4.ª planta Kaishoro don Primer/Segundo/Tercer Impacto; MsDining hamburguesa Eva de queso Ángel y parfait Unidad-02; Pike cóctel Unidad-02 y pasta de col morada colores Unidad-01. EVA Cafe @ NERV Chukyo HQ, Chukyo TV 1.ª planta: Parfait Unidad-01 todo el periodo, bebidas mensuales Rei yogur en enero, Asuka sangría sin alcohol en febrero, Mari leche de fresa en marzo.</p><h4>Relacionado</h4><p>Página oficial del Proyecto Chukyo enlazada.</p>",
+      "<h4>Aperçu</h4><p>Suite du projet Chukyo Evangelion : la ligne Aonami de Nagoya Rinkai s'est synchronisée avec Rei Ayanami pour devenir ligne Ayanami, Sasashima Live devenant Ayanami Line NERV Evangelion Chukyo Project HQ-mae, avec train habillé Rei.</p><h4>Détails</h4><p>Le panneau au-dessus des portillons de Sasashima Live était décoré de Rei et « Ayanami Line » avec point photo intérieur, du vendredi 17 janvier au mardi 31 mars 2020. Le train habillé Rei a circulé du samedi 25 janvier au mardi 31 mars 2020, voitures de tête habillées avec plaque commémorative, sans circuler certains jours. Le rallye photo Rei concernait six gares Aonami dont les initiales forment A-Ya-Na-Mi-Re-I : Arakogawa-koen, Nagoya, Nakajima, Minami-Arako, Inaei et Nagoya Keibajo-mae ; le compléter donnait accès au tirage de 500 produits limités, candidature sur le site Aonami. Menus de collaboration du mercredi 29 janvier au mardi 31 mars 2020 : sept boutiques Global Gate (près de Sasashima Live) : AOI Brewing Second Impact Don ; Amelie Cafe trois sodas crème boba (vert Shinji, rouge Asuka, jaune Rei) et potage poulet rôti patate douce violette style Unité-01 ; Shita no Isshiki don rouge Unité-02 A.T. Field avec glace vanille ; Baker House anpan festin couleurs Unité-01 ; Miya Kishimen mazekishimen Taïwan au fromage Unité-02 avec riz en plus ; Trunk Coffee set drip d'urgence pilote ; Yummy Hawaiian BBQ halo-halo Unité-01 et don stamina Shikinami. Aéroport Chubu Centrair 4e Kaishoro don Premier/Deuxième/Troisième Impact ; MsDining burger Eva au fromage Ange et parfait Unité-02 ; Pike cocktail Unité-02 et pâtes chou violet couleurs Unité-01. EVA Cafe @ NERV Chukyo HQ, Chukyo TV 1er : Parfait Unité-01 toute la période, boissons mensuelles Rei yaourt en janvier, Asuka sangria sans alcool en février, Mari lait fraise en mars.</p><h4>Liens</h4><p>Page officielle du projet Chukyo liée.</p>"
+    ],
+    "d": [
+      "綾波麗裝飾車站、彩繪列車與六站拍照集章至3月31日，Sasashima 與中部機場推聯動菜單。",
+      "綾波麗裝飾車站、彩繪列車與六站拍照集章至3月31日，Sasashima 與中部機場推聯動菜單。",
+      "绫波丽装饰车站、彩绘列车与六站拍照集章至3月31日，Sasashima 与中部机场推联动菜单。",
+      "Rei station decor, wrapped train and six-station rally to 31 Mar, plus collab menus.",
+      "レイ装飾・ラッピング車両・6駅フォトスポットラリー3月31日まで、コラボメニューも。",
+      "레이 장식·래핑 차량·6역 포토스폿 랠리 3월 31일까지, 콜라보 메뉴도.",
+      "Decoración Rei, tren vinilado y ruta de seis estaciones hasta el 31 mar, con menús.",
+      "Déco Rei, train habillé et rallye six gares jusqu'au 31 mars, avec menus."
+    ],
+    "p1": [
+      "期間：2020-01-17至2020-03-31（各項目日期不同）",
+      "期間：2020-01-17至2020-03-31（各項目日期不同）",
+      "期间：2020-01-17至2020-03-31（各项目日期不同）",
+      "Period: 17 Jan to 31 Mar 2020 (dates vary by item)",
+      "期間：2020-01-17〜2020-03-31（項目により異なる）",
+      "기간: 2020-01-17~2020-03-31(항목별 상이)",
+      "Periodo: 17 ene–31 mar 2020 (fechas por elemento)",
+      "Période : 17 janv.–31 mars 2020 (dates selon élément)"
+    ],
+    "p2": [
+      "地點：あおなみ線、Sasashima Live、Global Gate、中部國際機場",
+      "地點：あおなみ線、Sasashima Live、Global Gate、中部國際機場",
+      "地点：あおなみ线、Sasashima Live、Global Gate、中部国际机场",
+      "Places: Aonami Line, Sasashima Live, Global Gate, Chubu Centrair Airport",
+      "場所：あおなみ線・ささしまライブ・グローバルゲート・中部国際空港セントレア",
+      "장소: 아오나미선·사사시마 라이브·글로벌 게이트·주부 국제공항 센트레아",
+      "Lugares: línea Aonami, Sasashima Live, Global Gate, aeropuerto Chubu Centrair",
+      "Lieux : ligne Aonami, Sasashima Live, Global Gate, aéroport Chubu Centrair"
+    ],
+    "gal1": [
+      "Sasashima Live 站あやなみ線看板設計",
+      "Sasashima Live 站あやなみ線看板設計",
+      "Sasashima Live 站あやなみ线看板设计",
+      "Sasashima Live Ayanami Line sign design",
+      "ささしまライブ駅あやなみ線看板デザイン",
+      "사사시마 라이브역 아야나미선 간판 디자인",
+      "Diseño de cartel línea Ayanami en Sasashima Live",
+      "Design panneau ligne Ayanami à Sasashima Live"
+    ],
+    "gal2": [
+      "綾波麗彩繪列車設計圖",
+      "綾波麗彩繪列車設計圖",
+      "绫波丽彩绘列车设计图",
+      "Rei wrapped train design",
+      "綾波レイラッピング車両デザイン",
+      "아야나미 레이 래핑 열차 디자인",
+      "Diseño del tren vinilado Rei",
+      "Design du train habillé Rei"
+    ],
+    "gal3": [
+      "AOI BREWING 第二次衝擊丼",
+      "AOI BREWING 第二次衝擊丼",
+      "AOI BREWING 第二次冲击丼",
+      "AOI Brewing Second Impact Don",
+      "AOI BREWING セカンドインパクト丼",
+      "AOI BREWING 세컨드 임팩트 덮밥",
+      "AOI Brewing Second Impact Don",
+      "AOI Brewing Second Impact Don"
+    ],
+    "gal4": [
+      "Amelie Cafe 珍珠忌廉梳打3種",
+      "Amelie Cafe 珍珠忌廉梳打3種",
+      "Amelie Cafe 珍珠忌廉梳打3种",
+      "Amelie Cafe three boba cream sodas",
+      "Amelie Cafe ボバクリームソーダ3種",
+      "Amelie Cafe 보바 크림소다 3종",
+      "Amelie Cafe tres sodas crema boba",
+      "Amelie Cafe trois sodas crème boba"
+    ],
+    "gal5": [
+      "Amelie Cafe 烤雞紫薯濃湯初號機仕立",
+      "Amelie Cafe 烤雞紫薯濃湯初號機仕立",
+      "Amelie Cafe 烤鸡紫薯浓汤初号机仕立",
+      "Amelie Cafe roast chicken purple potage Unit-01 style",
+      "Amelie Cafe ローストチキン紫芋ポタージュ初号機仕立て",
+      "Amelie Cafe 로스트치킨 자색고구마 포타주 초호기 사양",
+      "Amelie Cafe potaje pollo y batata morada Unidad-01",
+      "Amelie Cafe potage poulet patate violette Unité-01"
+    ],
+    "gal6": [
+      "下の一色 紅之2號機丼",
+      "下の一色 紅之2號機丼",
+      "下の一色 红之2号机丼",
+      "Shita no Isshiki Red Unit-02 don",
+      "下の一色 赤の2号機丼",
+      "시타노잇시키 붉은 2호기 덮밥",
+      "Shita no Isshiki don rojo Unidad-02",
+      "Shita no Isshiki don rouge Unité-02"
+    ],
+    "gal7": [
+      "BAKER HOUSE 初號機配色あんぱん",
+      "BAKER HOUSE 初號機配色あんぱん",
+      "BAKER HOUSE 初号机配色あんぱん",
+      "Baker House Unit-01 colour anpan",
+      "BAKER HOUSE 初号機カラーあんぱん",
+      "베이커 하우스 초호기 컬러 앙팡",
+      "Baker House anpan colores Unidad-01",
+      "Baker House anpan couleurs Unité-01"
+    ],
+    "gal8": [
+      "宮きしめん 2號機芝士台灣拌きしめん",
+      "宮きしめん 2號機芝士台灣拌きしめん",
+      "宫きしめん 2号机芝士台湾拌きしめん",
+      "Miya Kishimen Unit-02 cheese Taiwan mazekishimen",
+      "宮きしめん 2号機チーズ台湾まぜきしめん",
+      "미야 키시멘 2호기 치즈 대만 마제키시멘",
+      "Miya Kishimen mazekishimen queso Unidad-02",
+      "Miya Kishimen mazekishimen fromage Unité-02"
+    ],
+    "gal9": [
+      "TRUNK COFFEE 駕駛員非常用滴濾咖啡包",
+      "TRUNK COFFEE 駕駛員非常用滴濾咖啡包",
+      "TRUNK COFFEE 驾驶员非常用滴滤咖啡包",
+      "Trunk Coffee pilot emergency drip bags",
+      "TRUNK COFFEE パイロット非常用ドリップバッグ",
+      "트렁크 커피 파일럿 비상용 드립백",
+      "Trunk Coffee drip de emergencia piloto",
+      "Trunk Coffee drip d'urgence pilote"
+    ],
+    "gal10": [
+      "Yummy Hawaiian BBQ 初號機 Halo-Halo",
+      "Yummy Hawaiian BBQ 初號機 Halo-Halo",
+      "Yummy Hawaiian BBQ 初号机 Halo-Halo",
+      "Yummy Hawaiian BBQ Unit-01 halo-halo",
+      "Yummy Hawaiian BBQ 初号機ハロハロ",
+      "야미 하와이안 BBQ 초호기 할로할로",
+      "Yummy Hawaiian BBQ halo-halo Unidad-01",
+      "Yummy Hawaiian BBQ halo-halo Unité-01"
+    ],
+    "gal11": [
+      "Yummy Hawaiian BBQ 式波式體力丼",
+      "Yummy Hawaiian BBQ 式波式體力丼",
+      "Yummy Hawaiian BBQ 式波式体力丼",
+      "Yummy Hawaiian BBQ Shikinami stamina don",
+      "Yummy Hawaiian BBQ 式波式スタミナ丼",
+      "야미 하와이안 BBQ 시키나미식 스태미나 덮밥",
+      "Yummy Hawaiian BBQ don stamina Shikinami",
+      "Yummy Hawaiian BBQ don stamina Shikinami"
+    ],
+    "gal12": [
+      "海上樓 第一次第二次第三次衝擊丼",
+      "海上樓 第一次第二次第三次衝擊丼",
+      "海上楼 第一次第二次第三次冲击丼",
+      "Kaishoro First Second Third Impact Don",
+      "海上楼 ファーストセカンドサードインパク丼",
+      "가이쇼로 퍼스트 세컨드 서드 임팩트 덮밥",
+      "Kaishoro don Primer Segundo Tercer Impacto",
+      "Kaishoro don Premier Deuxième Troisième Impact"
+    ],
+    "gal13": [
+      "MsDINING 天使之芝士 Eva Burger",
+      "MsDINING 天使之芝士 Eva Burger",
+      "MsDINING 天使之芝士 Eva Burger",
+      "MsDining Angel cheese Eva burger",
+      "MsDINING 天使のケーゼエヴァーガー",
+      "MsDINING 천사의 치즈 에바 버거",
+      "MsDining hamburguesa Eva queso Ángel",
+      "MsDining burger Eva fromage Ange"
+    ],
+    "gal14": [
+      "MsDINING 2號機芭菲",
+      "MsDINING 2號機芭菲",
+      "MsDINING 2号机芭菲",
+      "MsDining Unit-02 parfait",
+      "MsDINING 2号機パルフェ",
+      "MsDINING 2호기 파르페",
+      "MsDining parfait Unidad-02",
+      "MsDining parfait Unité-02"
+    ],
+    "gal15": [
+      "PIKE 2號機雞尾酒",
+      "PIKE 2號機雞尾酒",
+      "PIKE 2号机鸡尾酒",
+      "Pike Unit-02 cocktail",
+      "PIKE 2号機カクテル",
+      "PIKE 2호기 칵테일",
+      "Pike cóctel Unidad-02",
+      "Pike cocktail Unité-02"
+    ],
+    "gal16": [
+      "PIKE 初號機配色紫椰菜意粉",
+      "PIKE 初號機配色紫椰菜意粉",
+      "PIKE 初号机配色紫椰菜意粉",
+      "Pike Unit-01 colour purple cabbage pasta",
+      "PIKE 初号機カラー紫キャベツパスタ",
+      "PIKE 초호기 컬러 보라 양배추 파스타",
+      "Pike pasta col morada colores Unidad-01",
+      "Pike pâtes chou violet couleurs Unité-01"
+    ],
+    "gal17": [
+      "EVA Cafe 芭菲初號機",
+      "EVA Cafe 芭菲初號機",
+      "EVA Cafe 芭菲初号机",
+      "EVA Cafe Parfait Unit-01",
+      "EVA Cafe パフェ初号機",
+      "EVA Cafe 파르페 초호기",
+      "EVA Cafe Parfait Unidad-01",
+      "EVA Cafe Parfait Unité-01"
+    ],
+    "gal18": [
+      "EVA Cafe 1月麗乳酪飲品",
+      "EVA Cafe 1月麗乳酪飲品",
+      "EVA Cafe 1月丽乳酪饮品",
+      "EVA Cafe January Rei yogurt drink",
+      "EVA Cafe 1月レイ ヨーグルトドリンク",
+      "EVA Cafe 1월 레이 요구르트 음료",
+      "EVA Cafe enero bebida yogur Rei",
+      "EVA Cafe janvier boisson yaourt Rei"
+    ],
+    "gal19": [
+      "EVA Cafe 2月明日香無酒精 Sangria",
+      "EVA Cafe 2月明日香無酒精 Sangria",
+      "EVA Cafe 2月明日香无酒精 Sangria",
+      "EVA Cafe February Asuka non-alcoholic sangria",
+      "EVA Cafe 2月アスカ ノンアルサングリア",
+      "EVA Cafe 2월 아스카 무알코올 샹그리아",
+      "EVA Cafe febrero sangría sin alcohol Asuka",
+      "EVA Cafe février sangria sans alcool Asuka"
+    ],
+    "gal20": [
+      "EVA Cafe 3月真理士多啤梨牛奶",
+      "EVA Cafe 3月真理士多啤梨牛奶",
+      "EVA Cafe 3月真理士多啤梨牛奶",
+      "EVA Cafe March Mari strawberry milk",
+      "EVA Cafe 3月マリ ストロベリーミルク",
+      "EVA Cafe 3월 마리 딸기 우유",
+      "EVA Cafe marzo leche fresa Mari",
+      "EVA Cafe mars lait fraise Mari"
+    ]
+  },
+  "related": [
+    "collab:v73",
+    "collab:e252",
+    "news:eva-13171"
   ],
-  "full": [
-   "<h4>概要</h4><p>「福音戰士中京圈項目～由名古屋 Sasashima Live 向世界發信～」公布續報：名古屋臨海高速鐵道「あおなみ線」與綾波麗同步，變成「あやなみ線」，Sasashima Live 站成為「あやなみ線 NERV 福音戰士中京圈項目本部前」，並運行綾波麗主題彩繪列車。</p><h4>詳情</h4><p>1月17日至3月31日，Sasashima Live 站閘口上方看板以綾波麗與「あやなみ線」裝飾，站內設拍照點。1月25日至3月31日運行先頭車廂彩繪、附紀念車頭標誌的列車（部分日子不運行）。同期六站設與綾波麗名字相關的拍照點集章活動，集齊申請可抽限定商品，500名得獎；六站為荒子川公園、名古屋、中島、港荒子、稻永、名古屋競馬場前。1月29日至3月31日，Sasashima 地區與中部國際機場實施聯動菜單，包括 Global Gate 七店，如 AOI BREWING 的「第二次衝擊丼」、Amelie Cafe 三款珍珠忌廉梳打等。</p>",
-   "<h4>概要</h4><p>「福音戰士中京圈項目～由名古屋 Sasashima Live 向世界發信～」公布續報：名古屋臨海高速鐵道「あおなみ線」同綾波麗同步，變成「あやなみ線」，Sasashima Live 站成為「あやなみ線 NERV 福音戰士中京圈項目本部前」，並運行綾波麗主題彩繪列車。</p><h4>詳情</h4><p>1月17日至3月31日，Sasashima Live 站閘口上方看板以綾波麗同「あやなみ線」裝飾，站內設拍照點。1月25日至3月31日運行先頭車廂彩繪、附紀念車頭標誌嘅列車（部分日子唔運行）。同期六站設同綾波麗名字相關嘅拍照點集章活動，集齊申請可抽限定商品，500名得獎；六站係荒子川公園、名古屋、中島、港荒子、稻永、名古屋競馬場前。1月29日至3月31日，Sasashima 地區同中部國際機場實施聯動菜單，包括 Global Gate 七店，如 AOI BREWING 嘅「第二次衝擊丼」、Amelie Cafe 三款珍珠忌廉梳打等。</p>",
-   "<h4>概要</h4><p>「福音战士中京圈项目～由名古屋 Sasashima Live 向世界发信～」公布续报：名古屋临海高速铁道「あおなみ线」与绫波丽同步，变成「あやなみ线」，Sasashima Live 站成为「あやなみ线 NERV 福音战士中京圈项目本部前」，并运行绫波丽主题彩绘列车。</p><h4>详情</h4><p>1月17日至3月31日，Sasashima Live 站闸口上方看板以绫波丽与「あやなみ线」装饰，站内设拍照点。1月25日至3月31日运行先头车厢彩绘、附纪念车头标志的列车（部分日子不运行）。同期六站设与绫波丽名字相关的拍照点集章活动，集齐申请可抽限定商品，500名得奖；六站为荒子川公园、名古屋、中岛、港荒子、稻永、名古屋赛马场前。1月29日至3月31日，Sasashima 地区与中部国际机场实施联动菜单，包括 Global Gate 七店，如 AOI BREWING 的「第二次冲击丼」、Amelie Cafe 三款珍珠忌廉苏打等。</p>",
-   "<h4>Overview</h4><p>The Evangelion Chukyo Project announced that Nagoya's Aonami Line would synchronise with Rei Ayanami to become the Ayanami Line, Sasashima Live Station becoming 'Ayanami Line NERV Evangelion Chukyo Project HQ', with a Rei-themed wrapped train.</p><h4>Details</h4><p>From 17 January to 31 March, signage above Sasashima Live's gates carried Rei and 'Ayanami Line' designs, with a photo spot inside. From 25 January to 31 March, trains with wrapped leading cars and a commemorative headmark ran (not every day). A photo-spot rally across six stations linked to Rei's name ran in the same period, with 500 limited-goods prizes by draw for completing it: Arakogawa-koen, Nagoya, Nakajima, Minami-Arako, Inaei and Nagoya-keibajo-mae. From 29 January to 31 March, collab menus ran in the Sasashima area and at Chubu Centrair, including seven Global Gate shops such as AOI Brewing's Second Impact bowl and Amelie Cafe's three boba cream sodas.</p>",
-   "<h4>概要</h4><p>「エヴァンゲリオン中京圏プロジェクト～名古屋・ささしまライブから世界へ発信～」続報で、名古屋臨海高速鉄道「あおなみ線」が綾波レイとシンクロして「あやなみ線」になり、ささしまライブ駅が「あやなみ線NERVエヴァンゲリオン中京圏プロジェクト本部前」となり、レイをモチーフにしたラッピング車両も運行すると発表された。</p><h4>詳細</h4><p>1月17日～3月31日にささしまライブ駅改札上看板へレイと「あやなみ線」の装飾、駅内にフォトスポットを設置。1月25日～3月31日に先頭車両ラッピングと記念ヘッドマークの列車を運行（運行しない日もあり）。同期間、レイの名前に関連したフォトスポットを6駅に設置するラリーも行われ、全て巡って応募すると抽選500名に限定グッズ。6駅は荒子川公園、名古屋、中島、南荒子、稲永、名古屋競馬場前。1月29日～3月31日にはささしまライブエリアとセントレアでコラボメニューが実施され、グローバルゲート7店舗のAOI BREWING「セカンドインパクト丼」、Amelie Cafeのボバクリームソーダ3種などが含まれた。</p>",
-   "<h4>개요</h4><p>「에반게리온 중쿄권 프로젝트~나고야 사사시마 라이브에서 세계로 발신~」 속보로 나고야 임해고속철도 아오나미선이 아야나미 레이와 싱크로해 아야나미선이 되고, 사사시마 라이브역이 「아야나미선 NERV 에반게리온 중쿄권 프로젝트 본부 앞」이 되며 레이 모티프 래핑 차량도 운행한다고 발표됐다.</p><h4>상세</h4><p>1월 17일~3월 31일 사사시마 라이브역 개찰구 위 간판에 레이와 「아야나미선」 장식, 역내 포토스폿 설치. 1월 25일~3월 31일 선두 차량 래핑과 기념 헤드마크 열차 운행(운행하지 않는 날도 있음). 같은 기간 레이 이름과 관련된 포토스폿을 6개 역에 설치하는 랠리도 열려 모두 돌아 응모하면 추첨 500명에게 한정 굿즈. 6개 역은 아라코가와코엔, 나고야, 나카지마, 미나미아라코, 이나에이, 나고야케이바조마에. 1월 29일~3월 31일에는 사사시마 라이브 지역과 센트레아에서 콜라보 메뉴가 실시돼 글로벌게이트 7개 점포의 AOI BREWING 「세컨드 임팩트 덮밥」, Amelie Cafe 보바 크림소다 3종 등이 포함됐다.</p>",
-   "<h4>Resumen</h4><p>El Proyecto Chukyo anunció que la línea Aonami de Nagoya se sincronizaría con Rei Ayanami para ser la línea Ayanami, y Sasashima Live pasaría a ser «sede NERV del Proyecto Chukyo», con tren vinilado de Rei.</p><h4>Detalles</h4><p>Del 17 de enero al 31 de marzo, la señalización sobre los tornos de Sasashima Live llevó diseños de Rei y «línea Ayanami», con punto fotográfico dentro. Del 25 de enero al 31 de marzo circularon trenes con coches delanteros vinilados y placa conmemorativa (no a diario). Una ruta fotográfica por seis estaciones ligadas al nombre de Rei sorteó 500 premios de productos limitados: Arakogawa-koen, Nagoya, Nakajima, Minami-Arako, Inaei y Nagoya-keibajo-mae. Del 29 de enero al 31 de marzo hubo menús especiales en Sasashima y Chubu Centrair, incluidas siete tiendas de Global Gate como el bol Second Impact de AOI Brewing y tres sodas con boba de Amelie Cafe.</p>",
-   "<h4>Aperçu</h4><p>Le Projet Chukyo a annoncé que la ligne Aonami de Nagoya se synchroniserait avec Rei Ayanami pour devenir la ligne Ayanami, Sasashima Live devenant « QG NERV du Projet Chukyo », avec un train habillé Rei.</p><h4>Détails</h4><p>Du 17 janvier au 31 mars, la signalétique au-dessus des portillons de Sasashima Live portait Rei et « ligne Ayanami », avec un point photo à l'intérieur. Du 25 janvier au 31 mars, des trains aux voitures de tête habillées avec plaque commémorative ont circulé (pas tous les jours). Un rallye photo sur six gares liées au nom de Rei a tiré au sort 500 lots limités : Arakogawa-koen, Nagoya, Nakajima, Minami-Arako, Inaei et Nagoya-keibajo-mae. Du 29 janvier au 31 mars, menus spéciaux à Sasashima et Chubu Centrair, dont sept boutiques Global Gate comme le bol Second Impact d'AOI Brewing et trois sodas boba d'Amelie Cafe.</p>"
+  "images": [
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-267f4f9236282762477a975fb3c4c9c2.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c0f3def6e8602342d5f99bfea8a7040c.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b320491fb3fbbcadcaf14ef4dd68f7df.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7b01acd0dc4d00af4b27fd39b5663c3b.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fc8a9cbf9b5602a358e80b55c51dead9.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e399c3fe68c359b1abd63395abeb97e1.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-39ec988a75ace2b34e947728b2efa12c.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5c58f19f4d76b5815f04f30ca5cc069e.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-66f5f9309f77f81eeba44235b9ddfda3.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-773ddcbee90bd12cf180860838c3d02e.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-731a3de4814cc82844a40ea071c811eb.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b8f41856c7afbe840e268a1ea3da7381.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3ee311b7021bf163909f86eb4d32f06c.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2c276186a2933c05dcecc5d5159c8d9.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-859fc8dd3fbe97a0306a828b6a559c0a.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-ba942039a4e1a7d2f1eaad8b8432bf66.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4399c7c441af431e4416c04f07080102.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a55d571f9e66b74fb229699087083506.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8511f9d64c2fc0eade3bc0f9385cb9d7.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fb02b6246bed119510b1abd5c4f9f699.webp",
+      "altKey": "gal20"
+    }
   ],
-  "d": [
-   "綾波麗裝飾車站、彩繪列車與六站拍照集章至3月31日，Sasashima 與中部機場推聯動菜單。",
-   "綾波麗裝飾車站、彩繪列車同六站拍照集章至3月31日，Sasashima 同中部機場推聯動菜單。",
-   "绫波丽装饰车站、彩绘列车与六站拍照集章至3月31日，Sasashima 与中部机场推联动菜单。",
-   "Rei station decor, wrapped train and six-station rally to 31 Mar, plus collab menus.",
-   "レイ装飾・ラッピング車両・6駅フォトスポットラリー3月31日まで、コラボメニューも。",
-   "레이 장식·래핑 차량·6역 포토스폿 랠리 3월 31일까지, 콜라보 메뉴도.",
-   "Decoración Rei, tren vinilado y ruta de seis estaciones hasta el 31 mar, con menús.",
-   "Déco Rei, train habillé et rallye six gares jusqu'au 31 mars, avec menus."
-  ],
-  "p1": [
-   "日期／期間：2020-01-24",
-   "日期／期間：2020-01-24",
-   "日期／期间：2020-01-24",
-   "Date / Period: 2020-01-24",
-   "日付・期間：2020-01-24",
-   "날짜·기간：2020-01-24",
-   "Fecha / periodo: 2020-01-24",
-   "Date / période: 2020-01-24"
-  ]
- },
- "related": [
-  "collab:v73",
-  "news:eva-13171"
- ]
+  "coverage": {
+    "sourceImages": 21,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

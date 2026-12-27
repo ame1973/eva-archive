@@ -1,83 +1,666 @@
 {
- "id": "eva-8013",
- "publishedAt": "2020-01-27",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8013",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-01-27"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "官方活動報告「福音戰士×箱根2020 MEET EVANGELION IN HAKONE」 Official Report: Evangelion × Hakone 2020 Meet Evangelion in Hakone 公式イベントレポート「エヴァンゲリオン×箱根2020 MEET EVANGELION IN HAKONE」|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/8013",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2020 年 1 月 27 日",
-   "2020 年 1 月 27 日",
-   "2020 年 1 月 27 日",
-   "27 Jan 2020",
-   "2020年1月27日",
-   "2020년 1월 27일",
-   "27 ene 2020",
-   "27 janv. 2020"
+  "id": "eva-8013",
+  "publishedAt": "2020-01-27",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-01-10",
+    "end": "2020-06-30"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8013",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-01-27"
+    }
   ],
-  "t": [
-   "官方活動報告「福音戰士×箱根2020 MEET EVANGELION IN HAKONE」",
-   "官方活動報告「福音戰士×箱根2020 MEET EVANGELION IN HAKONE」",
-   "官方活动报告「福音战士×箱根2020 MEET EVANGELION IN HAKONE」",
-   "Official Report: Evangelion × Hakone 2020 Meet Evangelion in Hakone",
-   "公式イベントレポート「エヴァンゲリオン×箱根2020 MEET EVANGELION IN HAKONE」",
-   "공식 이벤트 리포트 「에반게리온×하코네 2020 MEET EVANGELION IN HAKONE」",
-   "Informe oficial: Evangelion × Hakone 2020",
-   "Reportage officiel : Evangelion × Hakone 2020"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "官方記者野呂陽菜走訪1月10日啟動的箱根福音戰士化計劃：湯本站、桃源台 NERV 本部等。",
-   "官方記者野呂陽菜走訪1月10日啟動嘅箱根福音戰士化計劃：湯本站、桃源台 NERV 本部等。",
-   "官方记者野吕阳菜走访1月10日启动的箱根福音战士化计划：汤本站、桃源台 NERV 本部等。",
-   "Reporter Hina Noro visits Hakone's Eva takeover from 10 Jan: Yumoto, Togendai NERV HQ.",
-   "野呂陽菜が1月10日始動の箱根エヴァ化を取材、湯本駅・桃源台NERV本部など。",
-   "노로 히나가 1월 10일 시작 하코네 에바화를 취재, 유모토역·도겐다이 NERV 본부 등.",
-   "Hina Noro visita la transformación Eva de Hakone desde el 10 ene.",
-   "Hina Noro visite la transformation Eva de Hakone dès le 10 janv."
+  "search": "エヴァンゲリオン×箱根2020 MEET EVANGELION IN HAKONE 野呂陽菜 箱根湯本 桃源台 NERV本部 箱根補完マップ ロンギヌスの槍 ユネッサン セカンドインパクトの湯 |cat.news",
+  "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-21f4cbc77c7c524e64736df5a52eef45.webp",
+  "link": "https://www.eva-info.jp/8013",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2020 年 1 月 27 日",
+      "2020 年 1 月 27 日",
+      "2020 年 1 月 27 日",
+      "27 Jan 2020",
+      "2020年1月27日",
+      "2020년 1월 27일",
+      "27 ene 2020",
+      "27 janv. 2020"
+    ],
+    "t": [
+      "官方活動報告「福音戰士×箱根2020 MEET EVANGELION IN HAKONE」",
+      "官方活動報告「福音戰士×箱根2020 MEET EVANGELION IN HAKONE」",
+      "官方活动报告“福音战士×箱根2020 MEET EVANGELION IN HAKONE”",
+      "Official Report: Evangelion × Hakone 2020 Meet Evangelion in Hakone",
+      "公式イベントレポート「エヴァンゲリオン×箱根2020 MEET EVANGELION IN HAKONE」",
+      "공식 이벤트 리포트 「에반게리온×하코네 2020 MEET EVANGELION IN HAKONE」",
+      "Informe oficial: Evangelion × Hakone 2020",
+      "Reportage officiel : Evangelion × Hakone 2020"
+    ],
+    "short": [
+      "官方記者野呂陽菜走訪1月10日啟動的箱根福音戰士化計劃：湯本站、桃源台 NERV 本部等。",
+      "官方記者野呂陽菜走訪1月10日啟動的箱根福音戰士化計劃：湯本站、桃源台 NERV 本部等。",
+      "官方记者野吕阳菜走访1月10日启动的箱根福音战士化计划：汤本站、桃源台 NERV 本部等。",
+      "Reporter Hina Noro visits Hakone's Eva takeover from 10 Jan: Yumoto, Togendai NERV HQ.",
+      "野呂陽菜が1月10日始動の箱根エヴァ化を取材、湯本駅・桃源台NERV本部など。",
+      "노로 히나가 1월 10일 시작 하코네 에바화를 취재, 유모토역·도겐다이 NERV 본부 등.",
+      "Hina Noro visita la transformación Eva de Hakone desde el 10 ene.",
+      "Hina Noro visite la transformation Eva de Hakone dès le 10 janv."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜報告親身走訪2020年1月10日（星期五）啟動、至2020年6月30日（星期二）的「福音戰士×箱根2020 MEET EVANGELION IN HAKONE」。計劃紀念《新·福音戰士劇場版》上映，將作品舞台箱根福音戰士化，規模為箱根史上最大。</p><h4>詳情</h4><p>箱根湯本站以駕駛員大型彩繪樓梯迎接訪客。桃源台設第3新東京市看板，站內化身 NERV 本部，中央展示金屬色初號機，升降機飾 NERV 標誌，天花亦有設計，手信店與洗手間／哺乳室標誌同樣福音戰士化。「箱根補完地圖」與第3新東京市集章活動復活，地圖標示劇中相關名勝，集章範圍遍及箱根、小田原、三島、御殿場，集齊可換限定新繪插圖商品；購買箱根周遊券、海賊船・纜車1日券、箱根鎌倉周遊券或富士箱根周遊券可獲地圖。箱根登山巴士5台分別以初號機、2號機、零號機、Mark.06、8號機彩繪，H路線（小田原站～箱根町港）巴士有葛城美里車內廣播，可經箱根登山巴士位置系統查彩繪巴士實時位置；小田急箱根高速巴士限定1台以箱根寄木細工與各機體設計，另一側為活動主視覺。箱根強羅公園（登錄紀念物，箱根周遊券入園免費）展示高3.6米朗基努斯之槍，至2020年3月31日（星期二）。箱根小涌園ユネッサン（Yunessun）入口設 A.T.FIELD 主題門，泳裝戶外區有紅色「第二次衝擊之湯」，洞窟內有覺醒初號機，2020年4月1日（星期三）起改為「L.C.L之湯」；館內餐廳供應抹茶與士多啤梨朱古力噴泉、第二次衝擊啫喱、無叉燒蒜味拉麵、酒精飲品、使徒朱古力曲奇等聯動食物。採訪另製成約10分鐘影片「野呂陽菜行く！箱根エヴァ化計画見学ツアー」。</p><h4>相關資訊</h4><p>官方網站：<a href=\"https://eva-hakone.com/\">eva-hakone.com</a>。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜報告親身走訪2020年1月10日（星期五）啟動、至2020年6月30日（星期二）的「福音戰士×箱根2020 MEET EVANGELION IN HAKONE」。計劃紀念《新·福音戰士劇場版》上映，將作品舞台箱根福音戰士化，規模為箱根史上最大。</p><h4>詳情</h4><p>箱根湯本站以駕駛員大型彩繪樓梯迎接訪客。桃源台設第3新東京市看板，站內化身 NERV 本部，中央展示金屬色初號機，升降機飾 NERV 標誌，天花亦有設計，手信店與洗手間／哺乳室標誌同樣福音戰士化。「箱根補完地圖」與第3新東京市集章活動復活，地圖標示劇中相關名勝，集章範圍遍及箱根、小田原、三島、御殿場，集齊可換限定新繪插圖商品；購買箱根周遊券、海賊船・纜車1日券、箱根鎌倉周遊券或富士箱根周遊券可獲地圖。箱根登山巴士5台分別以初號機、2號機、零號機、Mark.06、8號機彩繪，H路線（小田原站～箱根町港）巴士有葛城美里車內廣播，可經箱根登山巴士位置系統查彩繪巴士實時位置；小田急箱根高速巴士限定1台以箱根寄木細工與各機體設計，另一側為活動主視覺。箱根強羅公園（登錄紀念物，箱根周遊券入園免費）展示高3.6米朗基努斯之槍，至2020年3月31日（星期二）。箱根小涌園ユネッサン（Yunessun）入口設 A.T.FIELD 主題門，泳裝戶外區有紅色「第二次衝擊之湯」，洞窟內有覺醒初號機，2020年4月1日（星期三）起改為「L.C.L之湯」；館內餐廳供應抹茶與士多啤梨朱古力噴泉、第二次衝擊啫喱、無叉燒蒜味拉麵、酒精飲品、使徒朱古力曲奇等聯動食物。採訪另製成約10分鐘影片「野呂陽菜行く！箱根エヴァ化計画見学ツアー」。</p><h4>相關資訊</h4><p>官方網站：<a href=\"https://eva-hakone.com/\">eva-hakone.com</a>。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜报告亲身走访2020年1月10日（星期五）启动、至2020年6月30日（星期二）的“福音战士×箱根2020 MEET EVANGELION IN HAKONE”。计划纪念《新·福音战士剧场版》上映，将作品舞台箱根福音战士化，规模为箱根史上最大。</p><h4>详情</h4><p>箱根汤本站以驾驶员大型彩绘楼梯迎接访客。桃源台设第3新东京市看板，站内化身 NERV 本部，中央展示金属色初号机，升降机饰 NERV 标志，天花亦有设计，手信店与洗手间／哺乳室标志同样福音战士化。“箱根补完地图”与第3新东京市集章活动复活，地图标示剧中相关名胜，集章范围遍及箱根、小田原、三岛、御殿场，集齐可换限定新绘插图商品；购买箱根周游券、海贼船・缆车1日券、箱根镰仓周游券或富士箱根周游券可获地图。箱根登山巴士5台分别以初号机、2号机、零号机、Mark.06、8号机彩绘，H路线（小田原站～箱根町港）巴士有葛城美里车内广播，可经箱根登山巴士位置系统查彩绘巴士实时位置；小田急箱根高速巴士限定1台以箱根寄木细工与各机体设计，另一侧为活动主视觉。箱根强罗公园（登录纪念物，箱根周游券入园免费）展示高3.6米朗基努斯之枪，至2020年3月31日（星期二）。箱根小涌园ユネッサン（Yunessun）入口设 A.T.FIELD 主题门，泳装户外区有红色“第二次冲击之汤”，洞窟内有觉醒初号机，2020年4月1日（星期三）起改为“L.C.L之汤”；馆内餐厅供应抹茶与士多啤梨朱古力喷泉、第二次冲击啫喱、无叉烧蒜味拉面、酒精饮品、使徒朱古力曲奇等联动食物。采访另制成约10分钟影片“野吕阳菜行く！箱根エヴァ化计画见学ツアー”。</p><h4>相关信息</h4><p>官方网站：<a href=\"https://eva-hakone.com/\">eva-hakone.com</a>。</p>",
+      "<h4>Overview</h4><p>Eva Info official reporter Hina Noro visited Evangelion × Hakone 2020: Meet Evangelion in Hakone, running from Friday 10 January to Tuesday 30 June 2020. Marking Shin Evangelion, it turned the series' setting Hakone into an Evangelion town on Hakone's largest scale ever.</p><h4>Details</h4><p>Hakone-Yumoto Station greeted visitors with a large pilot-wrapped staircase. Togendai had a Tokyo-3 sign and its interior became NERV HQ, with a metallic Unit-01 at the centre, NERV-marked lift, designed ceiling, and Evangelion souvenir shop and toilet/nursing-room signs. The Hakone Instrumentality Map and Tokyo-3 stamp rally returned, mapping series-related sights with stamps across Hakone, Odawara, Mishima and Gotemba for limited newly drawn illustration goods; the map came with Hakone Freepass, pirate ship/ropeway 1-day ticket, Hakone Kamakura Pass or Fuji Hakone Pass. Five Hakone Tozan buses were wrapped as Unit-01, Unit-02, Unit-00, Mark.06 and Unit-08, route H (Odawara Station-Hakonemachi Port) buses carried Misato Katsuragi announcements, and wrapped-bus locations could be checked in the Hakone Tozan Bus location system; one Odakyu Hakone Highway Bus combined Hakone yosegi marquetry with the units, key visual on the other side. Hakone Gora Park (registered monument, free with Hakone Freepass) displayed a 3.6 m Spear of Longinus until Tuesday 31 March 2020. Hakone Kowakien Yunessun had an A.T. Field entrance, red Second Impact bath in the swimsuit outdoor area and awakened Unit-01 in a cave, becoming L.C.L. bath from Wednesday 1 April 2020; restaurants served matcha/strawberry chocolate fountains, Second Impact jelly, garlic ramen without chashu, alcohol and Angel chocolate cookies. A roughly 10-minute tour video was also made.</p><h4>Related</h4><p>Official site: <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>.</p>",
+      "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜が、2020年1月10日（金）始動・2020年6月30日（火）までの「エヴァンゲリオン×箱根2020 MEET EVANGELION IN HAKONE」を取材した。『シン・エヴァンゲリオン劇場版』公開記念で舞台の箱根をエヴァ化する、箱根史上最大規模の計画だった。</p><h4>詳細</h4><p>箱根湯本駅はチルドレンの大きなラッピング階段で出迎えた。桃源台には第3新東京市の看板、駅内はNERV本部化し中央にメタリックな初号機、エレベーターにネルフマーク、天井デザイン、土産屋とトイレ・授乳室看板もエヴァ化。「箱根補完マップ」と第3新東京市スタンプラリーが復活し、劇中ゆかりの名所と箱根・小田原・三島・御殿場のスタンプを集めると限定描き下ろしイラスト入りグッズがもらえた。マップは箱根フリーパス、海賊船・ロープウェイ1日きっぷ、箱根鎌倉パス、富士箱根パス購入で入手できた。箱根登山バス5台は初号機・2号機・零号機・Mark.06・8号機ラッピング、H路線（小田原駅〜箱根町港）では葛城ミサトの車内放送があり、バスロケーションシステムで位置確認できた。小田急箱根高速バス限定1台は箱根寄木細工と各機デザイン、反対側はキービジュアル。箱根強羅公園（登録記念物、箱根フリーパスで入園無料）には高さ3.6mのロンギヌスの槍が2020年3月31日（火）まで展示された。箱根小涌園ユネッサンは入口がA.T.フィールド仕様、水着屋外エリアに赤いセカンドインパクトの湯、洞窟に覚醒初号機があり、2020年4月1日（水）からL.C.Lの湯になった。館内では抹茶・イチゴのチョコフォンデュ、セカンドインパクトゼリー、にんにくラーメンチャーシュー抜き、アルコール、使徒チョコクッキー等を提供。約10分の見学ツアー動画も制作された。</p><h4>関連情報</h4><p>公式サイト：<a href=\"https://eva-hakone.com/\">eva-hakone.com</a>。</p>",
+      "<h4>개요</h4><p>에바인포 공식 리포터 노로 히나가 2020년 1월 10일(금) 시작해 2020년 6월 30일(화)까지 열린 '에반게리온×하코네 2020 MEET EVANGELION IN HAKONE'을 취재했다. 신 에반게리온 극장판 공개 기념으로 무대인 하코네를 에바화하는 하코네 사상 최대 규모 기획이었다.</p><h4>상세</h4><p>하코네유모토역은 파일럿 대형 래핑 계단으로 맞이했다. 도겐다이에는 제3신도쿄시 간판, 역 내부는 NERV 본부화해 중앙에 메탈릭 초호기, 엘리베이터에 네르프 마크, 천장 디자인, 기념품점과 화장실·수유실 간판도 에바화됐다. '하코네 보완 맵'과 제3신도쿄시 스탬프 랠리가 부활해 작품 관련 명소와 하코네·오다와라·미시마·고텐바 스탬프를 모으면 한정 신규 일러스트 상품을 받았다. 맵은 하코네 프리패스, 해적선·로프웨이 1일권, 하코네 가마쿠라 패스, 후지 하코네 패스 구매 시 받았다. 하코네 등산버스 5대는 초호기·2호기·영호기·Mark.06·8호기 래핑, H노선(오다와라역~하코네마치항)에서는 가쓰라기 미사토 차내 방송이 있었고 버스 위치 시스템으로 확인 가능했다. 오다큐 하코네 고속버스 한정 1대는 하코네 요세기 세공과 각 기체 디자인, 반대쪽은 키 비주얼이었다. 하코네 고라공원(등록 기념물, 하코네 프리패스 무료 입장)에는 높이 3.6m 롱기누스의 창이 2020년 3월 31일(화)까지 전시됐다. 하코네 고와키엔 유넷상은 입구가 A.T.필드 사양, 수영복 야외 구역에 붉은 세컨드 임팩트 탕, 동굴에 각성 초호기가 있었고 2020년 4월 1일(수)부터 L.C.L 탕이 됐다. 관내에서는 말차·딸기 초콜릿 퐁듀, 세컨드 임팩트 젤리, 차슈 없는 마늘 라멘, 알코올, 사도 초콜릿 쿠키 등을 제공했다. 약 10분 견학 영상도 제작됐다.</p><h4>관련 정보</h4><p>공식 사이트: <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>.</p>",
+      "<h4>Resumen</h4><p>La reportera oficial de Eva Info, Hina Noro, visitó Evangelion × Hakone 2020: Meet Evangelion in Hakone, del viernes 10 de enero al martes 30 de junio de 2020. Por Shin Evangelion, convirtió Hakone, escenario de la serie, en ciudad Evangelion a la mayor escala de Hakone.</p><h4>Detalles</h4><p>La estación Hakone-Yumoto recibía con una gran escalera vinilada con los pilotos. Togendai tenía cartel de Tokyo-3 y su interior era el cuartel NERV, con Unidad-01 metálica central, ascensor con marca NERV, techo diseñado y tienda y señales de aseos/lactancia Evangelion. Volvieron el Mapa de Complementación de Hakone y el rally de sellos Tokyo-3, con lugares de la serie y sellos en Hakone, Odawara, Mishima y Gotemba por productos con ilustración nueva limitada; el mapa se entregaba con Hakone Freepass, billete 1 día barco pirata/teleférico, Hakone Kamakura Pass o Fuji Hakone Pass. Cinco autobuses Hakone Tozan llevaban Unidad-01, 02, 00, Mark.06 y 08, la ruta H (Odawara-Hakonemachi) anuncios de Misato Katsuragi y localización en el sistema de Hakone Tozan Bus; un Odakyu Hakone Highway Bus combinaba marquetería yosegi con las unidades y visual clave al otro lado. El parque Gora (monumento registrado, gratis con Hakone Freepass) exhibió una Lanza de Longinus de 3,6 m hasta el martes 31 de marzo de 2020. Hakone Kowakien Yunessun tenía entrada A.T. Field, baño rojo Second Impact en zona exterior de bañador y Unidad-01 despierta en cueva, baño L.C.L. desde el miércoles 1 de abril de 2020; restaurantes con fuentes de chocolate matcha/fresa, gelatina Second Impact, ramen de ajo sin chashu, alcohol y galletas de chocolate Ángel. También se hizo un vídeo de unos 10 minutos.</p><h4>Relacionado</h4><p>Sitio oficial: <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>.</p>",
+      "<h4>Aperçu</h4><p>La reporter officielle d'Eva Info, Hina Noro, a visité Evangelion × Hakone 2020 : Meet Evangelion in Hakone, du vendredi 10 janvier au mardi 30 juin 2020. Pour Shin Evangelion, Hakone, cadre de la série, devenait ville Evangelion à la plus grande échelle de Hakone.</p><h4>Détails</h4><p>La gare de Hakone-Yumoto accueillait par un grand escalier habillé aux pilotes. Togendai avait un panneau Tokyo-3 et son intérieur devenait le QG NERV, Unité-01 métallique au centre, ascenseur marqué NERV, plafond dessiné, boutique et panneaux toilettes/allaitement Evangelion. La carte d'Instrumentalité de Hakone et le rallye de tampons Tokyo-3 revenaient, lieux de la série et tampons à Hakone, Odawara, Mishima et Gotemba pour produits à illustration inédite limitée ; carte avec Hakone Freepass, billet 1 jour bateau pirate/téléphérique, Hakone Kamakura Pass ou Fuji Hakone Pass. Cinq bus Hakone Tozan portaient Unité-01, 02, 00, Mark.06 et 08, la ligne H (Odawara-Hakonemachi) des annonces de Misato Katsuragi et localisation via le système Hakone Tozan Bus ; un Odakyu Hakone Highway Bus combinait marqueterie yosegi et unités, visuel clé de l'autre côté. Le parc Gora (monument enregistré, gratuit avec Hakone Freepass) exposait une lance de Longinus de 3,6 m jusqu'au mardi 31 mars 2020. Hakone Kowakien Yunessun avait entrée A.T. Field, bain rouge Second Impact en zone extérieure maillot et Unité-01 éveillée en grotte, bain L.C.L. dès le mercredi 1er avril 2020 ; restaurants avec fontaines chocolat matcha/fraise, gelée Second Impact, ramen à l'ail sans chashu, alcool et cookies chocolat Ange. Vidéo d'environ 10 minutes également réalisée.</p><h4>Liens</h4><p>Site officiel : <a href=\"https://eva-hakone.com/\">eva-hakone.com</a>.</p>"
+    ],
+    "d": [
+      "官方記者野呂陽菜走訪1月10日啟動的箱根福音戰士化計劃：湯本站、桃源台 NERV 本部等。",
+      "官方記者野呂陽菜走訪1月10日啟動的箱根福音戰士化計劃：湯本站、桃源台 NERV 本部等。",
+      "官方记者野吕阳菜走访1月10日启动的箱根福音战士化计划：汤本站、桃源台 NERV 本部等。",
+      "Reporter Hina Noro visits Hakone's Eva takeover from 10 Jan: Yumoto, Togendai NERV HQ.",
+      "野呂陽菜が1月10日始動の箱根エヴァ化を取材、湯本駅・桃源台NERV本部など。",
+      "노로 히나가 1월 10일 시작 하코네 에바화를 취재, 유모토역·도겐다이 NERV 본부 등.",
+      "Hina Noro visita la transformación Eva de Hakone desde el 10 ene.",
+      "Hina Noro visite la transformation Eva de Hakone dès le 10 janv."
+    ],
+    "p1": [
+      "活動期間：2020-01-10至2020-06-30",
+      "活動期間：2020-01-10至2020-06-30",
+      "活动期间：2020-01-10至2020-06-30",
+      "Event period: 10 Jan to 30 Jun 2020",
+      "開催期間：2020-01-10〜2020-06-30",
+      "행사 기간: 2020-01-10~2020-06-30",
+      "Periodo: 10 ene–30 jun 2020",
+      "Période : 10 janv.–30 juin 2020"
+    ],
+    "p2": [
+      "地點：箱根（湯本、桃源台、強羅公園、ユネッサン等）",
+      "地點：箱根（湯本、桃源台、強羅公園、ユネッサン等）",
+      "地点：箱根（汤本、桃源台、强罗公园、ユネッサン等）",
+      "Places: Hakone (Yumoto, Togendai, Gora Park, Yunessun, etc.)",
+      "場所：箱根（湯本・桃源台・強羅公園・ユネッサン等）",
+      "장소: 하코네(유모토·도겐다이·고라공원·유넷상 등)",
+      "Lugares: Hakone (Yumoto, Togendai, parque Gora, Yunessun)",
+      "Lieux : Hakone (Yumoto, Togendai, parc Gora, Yunessun)"
+    ],
+    "gal1": [
+      "野呂陽菜與初號機牆面",
+      "野呂陽菜與初號機牆面",
+      "野吕阳菜与初号机墙面",
+      "Hina Noro by Unit-01 wall",
+      "野呂陽菜と初号機ウォール",
+      "노로 히나와 초호기 벽면",
+      "Hina Noro junto al muro Unidad-01",
+      "Hina Noro près du mur Unité-01"
+    ],
+    "gal2": [
+      "箱根史上最大規模福音戰士化海報",
+      "箱根史上最大規模福音戰士化海報",
+      "箱根史上最大规模福音战士化海报",
+      "Largest-ever Hakone Evangelion poster",
+      "箱根史上最大規模エヴァ化ポスター",
+      "하코네 사상 최대 규모 에바화 포스터",
+      "Cartel de la mayor transformación Eva de Hakone",
+      "Affiche de la plus grande transformation Eva de Hakone"
+    ],
+    "gal3": [
+      "箱根湯本站駕駛員彩繪樓梯",
+      "箱根湯本站駕駛員彩繪樓梯",
+      "箱根汤本站驾驶员彩绘楼梯",
+      "Hakone-Yumoto pilot-wrapped staircase",
+      "箱根湯本駅チルドレン階段",
+      "하코네유모토역 파일럿 계단",
+      "Escalera de pilotos en Hakone-Yumoto",
+      "Escalier pilotes à Hakone-Yumoto"
+    ],
+    "gal4": [
+      "桃源台站外觀與纜車",
+      "桃源台站外觀與纜車",
+      "桃源台站外观与缆车",
+      "Togendai station exterior and ropeway",
+      "桃源台駅外観とロープウェイ",
+      "도겐다이역 외관과 로프웨이",
+      "Exterior de Togendai y teleférico",
+      "Extérieur de Togendai et téléphérique"
+    ],
+    "gal5": [
+      "桃源台 NERV 本部與初號機展示",
+      "桃源台 NERV 本部與初號機展示",
+      "桃源台 NERV 本部与初号机展示",
+      "Togendai NERV HQ and Unit-01 display",
+      "桃源台NERV本部と初号機展示",
+      "도겐다이 NERV 본부와 초호기 전시",
+      "Cuartel NERV de Togendai y Unidad-01",
+      "QG NERV de Togendai et Unité-01"
+    ],
+    "gal6": [
+      "野呂陽菜於 NERV 本部內",
+      "野呂陽菜於 NERV 本部內",
+      "野吕阳菜于 NERV 本部内",
+      "Hina Noro inside NERV HQ",
+      "NERV本部内の野呂陽菜",
+      "NERV 본부 안의 노로 히나",
+      "Hina Noro dentro del cuartel NERV",
+      "Hina Noro dans le QG NERV"
+    ],
+    "gal7": [
+      "桃源台手信店駕駛員玻璃裝飾",
+      "桃源台手信店駕駛員玻璃裝飾",
+      "桃源台手信店驾驶员玻璃装饰",
+      "Togendai souvenir shop pilot glass decor",
+      "桃源台土産屋チルドレンガラス装飾",
+      "도겐다이 기념품점 파일럿 유리 장식",
+      "Tienda de Togendai con pilotos en cristal",
+      "Boutique de Togendai, pilotes sur vitre"
+    ],
+    "gal8": [
+      "洗手間與哺乳室福音戰士化標誌",
+      "洗手間與哺乳室福音戰士化標誌",
+      "洗手间与哺乳室福音战士化标志",
+      "Evangelion toilet and nursing-room signs",
+      "トイレ・授乳室エヴァ化看板",
+      "화장실·수유실 에바화 간판",
+      "Señales Eva de aseos y lactancia",
+      "Panneaux Eva toilettes et allaitement"
+    ],
+    "gal9": [
+      "野呂陽菜於桃源台站牌前",
+      "野呂陽菜於桃源台站牌前",
+      "野吕阳菜于桃源台站牌前",
+      "Hina Noro before Togendai station sign",
+      "桃源台駅名看板前の野呂陽菜",
+      "도겐다이 역명 간판 앞 노로 히나",
+      "Hina Noro ante el cartel de Togendai",
+      "Hina Noro devant le panneau Togendai"
+    ],
+    "gal10": [
+      "集章活動機台",
+      "集章活動機台",
+      "集章活动机台",
+      "Stamp rally machine",
+      "スタンプラリー機台",
+      "스탬프 랠리 기기",
+      "Máquina del rally de sellos",
+      "Machine du rallye de tampons"
+    ],
+    "gal11": [
+      "彩繪巴士並排停泊",
+      "彩繪巴士並排停泊",
+      "彩绘巴士并排停泊",
+      "Wrapped buses lined up",
+      "ラッピングバス並び",
+      "래핑 버스 나란히 주차",
+      "Autobuses vinilados en fila",
+      "Bus habillés alignés"
+    ],
+    "gal12": [
+      "初號機彩繪巴士",
+      "初號機彩繪巴士",
+      "初号机彩绘巴士",
+      "Unit-01 wrapped bus",
+      "初号機ラッピングバス",
+      "초호기 래핑 버스",
+      "Autobús Unidad-01",
+      "Bus Unité-01"
+    ],
+    "gal13": [
+      "2號機彩繪巴士",
+      "2號機彩繪巴士",
+      "2号机彩绘巴士",
+      "Unit-02 wrapped bus",
+      "2号機ラッピングバス",
+      "2호기 래핑 버스",
+      "Autobús Unidad-02",
+      "Bus Unité-02"
+    ],
+    "gal14": [
+      "零號機彩繪巴士",
+      "零號機彩繪巴士",
+      "零号机彩绘巴士",
+      "Unit-00 wrapped bus",
+      "零号機ラッピングバス",
+      "영호기 래핑 버스",
+      "Autobús Unidad-00",
+      "Bus Unité-00"
+    ],
+    "gal15": [
+      "Mark.06 彩繪巴士",
+      "Mark.06 彩繪巴士",
+      "Mark.06 彩绘巴士",
+      "Mark.06 wrapped bus",
+      "Mark.06ラッピングバス",
+      "Mark.06 래핑 버스",
+      "Autobús Mark.06",
+      "Bus Mark.06"
+    ],
+    "gal16": [
+      "8號機彩繪巴士",
+      "8號機彩繪巴士",
+      "8号机彩绘巴士",
+      "Unit-08 wrapped bus",
+      "8号機ラッピングバス",
+      "8호기 래핑 버스",
+      "Autobús Unidad-08",
+      "Bus Unité-08"
+    ],
+    "gal17": [
+      "小田急箱根高速巴士寄木細工設計",
+      "小田急箱根高速巴士寄木細工設計",
+      "小田急箱根高速巴士寄木细工设计",
+      "Odakyu Hakone Highway Bus yosegi design",
+      "小田急箱根高速バス寄木細工デザイン",
+      "오다큐 하코네 고속버스 요세기 디자인",
+      "Autobús Odakyu diseño yosegi",
+      "Bus Odakyu motif yosegi"
+    ],
+    "gal18": [
+      "高速巴士 Welcome to Hakone 主視覺側",
+      "高速巴士 Welcome to Hakone 主視覺側",
+      "高速巴士 Welcome to Hakone 主视觉侧",
+      "Highway bus Welcome to Hakone key-visual side",
+      "高速バスWelcome to Hakone主視覺側",
+      "고속버스 Welcome to Hakone 키 비주얼 측",
+      "Autobús lado Welcome to Hakone",
+      "Bus côté Welcome to Hakone"
+    ],
+    "gal19": [
+      "高速巴士角色圖案側",
+      "高速巴士角色圖案側",
+      "高速巴士角色图案侧",
+      "Highway bus character artwork side",
+      "高速バスキャラクター側",
+      "고속버스 캐릭터 측",
+      "Autobús lado personajes",
+      "Bus côté personnages"
+    ],
+    "gal20": [
+      "強羅公園石牆招牌",
+      "強羅公園石牆招牌",
+      "强罗公园石墙招牌",
+      "Gora Park stone-wall sign",
+      "強羅公園石壁看板",
+      "고라공원 돌벽 간판",
+      "Cartel de piedra del parque Gora",
+      "Panneau en pierre du parc Gora"
+    ],
+    "gal21": [
+      "強羅公園噴泉池與山景",
+      "強羅公園噴泉池與山景",
+      "强罗公园喷泉池与山景",
+      "Gora Park fountain pond and mountains",
+      "強羅公園噴水池と山景",
+      "고라공원 분수 연못과 산 풍경",
+      "Estanque con fuente y montañas del parque Gora",
+      "Bassin à fontaine et montagnes du parc Gora"
+    ],
+    "gal22": [
+      "強羅公園噴泉樓梯",
+      "強羅公園噴泉樓梯",
+      "强罗公园喷泉楼梯",
+      "Gora Park fountain staircase",
+      "強羅公園噴水階段",
+      "고라공원 분수 계단",
+      "Escalera de la fuente del parque Gora",
+      "Escalier de la fontaine du parc Gora"
+    ],
+    "gal23": [
+      "朗基努斯之槍展示",
+      "朗基努斯之槍展示",
+      "朗基努斯之枪展示",
+      "Spear of Longinus display",
+      "ロンギヌスの槍展示",
+      "롱기누스의 창 전시",
+      "Exhibición de la Lanza de Longinus",
+      "Exposition de la lance de Longinus"
+    ],
+    "gal24": [
+      "野呂陽菜與朗基努斯之槍",
+      "野呂陽菜與朗基努斯之槍",
+      "野吕阳菜与朗基努斯之枪",
+      "Hina Noro with Spear of Longinus",
+      "野呂陽菜とロンギヌスの槍",
+      "노로 히나와 롱기누스의 창",
+      "Hina Noro con la Lanza de Longinus",
+      "Hina Noro avec la lance de Longinus"
+    ],
+    "gal25": [
+      "ユネッサン入口與2號機牆面",
+      "ユネッサン入口與2號機牆面",
+      "ユネッサン入口与2号机墙面",
+      "Yunessun entrance and Unit-02 wall",
+      "ユネッサン入口と2号機ウォール",
+      "유넷상 입구와 2호기 벽면",
+      "Entrada Yunessun y muro Unidad-02",
+      "Entrée Yunessun et mur Unité-02"
+    ],
+    "gal26": [
+      "ユネッサン A.T.FIELD 主題門",
+      "ユネッサン A.T.FIELD 主題門",
+      "ユネッサン A.T.FIELD 主题门",
+      "Yunessun A.T. Field themed doors",
+      "ユネッサンA.T.フィールド扉",
+      "유넷상 A.T.필드 문",
+      "Puertas temáticas A.T. Field de Yunessun",
+      "Portes thématiques A.T. Field de Yunessun"
+    ],
+    "gal27": [
+      "ユネッサン入口全景",
+      "ユネッサン入口全景",
+      "ユネッサン入口全景",
+      "Yunessun entrance wide shot",
+      "ユネッサン入口全景",
+      "유넷상 입구 전경",
+      "Vista general de entrada Yunessun",
+      "Vue d'ensemble de l'entrée Yunessun"
+    ],
+    "gal28": [
+      "ユネッサン入場口 Tokyo-3 標誌",
+      "ユネッサン入場口 Tokyo-3 標誌",
+      "ユネッサン入场口 Tokyo-3 标志",
+      "Yunessun entrance Tokyo-3 sign",
+      "ユネッサン入場口TOKYO-3看板",
+      "유넷상 입장구 TOKYO-3 간판",
+      "Entrada Yunessun cartel Tokyo-3",
+      "Entrée Yunessun panneau Tokyo-3"
+    ],
+    "gal29": [
+      "第二次衝擊之湯戶外紅色溫泉",
+      "第二次衝擊之湯戶外紅色溫泉",
+      "第二次冲击之汤户外红色温泉",
+      "Second Impact outdoor red bath",
+      "セカンドインパクトの湯屋外赤い温泉",
+      "세컨드 임팩트 탕 야외 붉은 온천",
+      "Baño rojo exterior Second Impact",
+      "Bain rouge extérieur Second Impact"
+    ],
+    "gal30": [
+      "洞窟入口與第二次衝擊標誌",
+      "洞窟入口與第二次衝擊標誌",
+      "洞窟入口与第二次冲击标志",
+      "Cave entrance with Second Impact sign",
+      "洞窟入口とセカンドインパクト看板",
+      "동굴 입구와 세컨드 임팩트 간판",
+      "Entrada de cueva con cartel Second Impact",
+      "Entrée de grotte panneau Second Impact"
+    ],
+    "gal31": [
+      "洞窟內紅色溫泉與野呂陽菜",
+      "洞窟內紅色溫泉與野呂陽菜",
+      "洞窟内红色温泉与野吕阳菜",
+      "Red cave bath with Hina Noro",
+      "洞窟内赤い湯と野呂陽菜",
+      "동굴 안 붉은 탕과 노로 히나",
+      "Baño rojo en cueva con Hina Noro",
+      "Bain rouge en grotte avec Hina Noro"
+    ],
+    "gal32": [
+      "聯動食物櫃檯與朱古力噴泉",
+      "聯動食物櫃檯與朱古力噴泉",
+      "联动食物柜台与朱古力喷泉",
+      "Collaboration food counter and chocolate fountain",
+      "コラボフードカウンターとチョコフォンデュ",
+      "콜라보 푸드 카운터와 초콜릿 퐁듀",
+      "Mostrador de comida y fuente de chocolate",
+      "Comptoir nourriture et fontaine de chocolat"
+    ],
+    "gal33": [
+      "粉紅色朱古力噴泉",
+      "粉紅色朱古力噴泉",
+      "粉红色朱古力喷泉",
+      "Pink chocolate fountain",
+      "ピンクチョコフォンデュ",
+      "핑크 초콜릿 퐁듀",
+      "Fuente de chocolate rosa",
+      "Fontaine de chocolat rose"
+    ],
+    "gal34": [
+      "第二次衝擊啫喱杯",
+      "第二次衝擊啫喱杯",
+      "第二次冲击啫喱杯",
+      "Second Impact jelly cups",
+      "セカンドインパクトゼリー",
+      "세컨드 임팩트 젤리 컵",
+      "Copas de gelatina Second Impact",
+      "Coupes de gelée Second Impact"
+    ],
+    "gal35": [
+      "野呂陽菜與無叉燒蒜味拉麵",
+      "野呂陽菜與無叉燒蒜味拉麵",
+      "野吕阳菜与无叉烧蒜味拉面",
+      "Hina Noro with garlic ramen without chashu",
+      "野呂陽菜とにんにくラーメンチャーシュー抜き",
+      "노로 히나와 차슈 없는 마늘 라멘",
+      "Hina Noro con ramen de ajo sin chashu",
+      "Hina Noro avec ramen à l'ail sans chashu"
+    ],
+    "gal36": [
+      "聯動飲品陳列櫃",
+      "聯動飲品陳列櫃",
+      "联动饮品陈列柜",
+      "Collaboration drinks display case",
+      "コラボドリンク陳列",
+      "콜라보 음료 진열장",
+      "Vitrina de bebidas de colaboración",
+      "Vitrine de boissons de collaboration"
+    ],
+    "gal37": [
+      "野呂陽菜手持使徒朱古力曲奇",
+      "野呂陽菜手持使徒朱古力曲奇",
+      "野吕阳菜手持使徒朱古力曲奇",
+      "Hina Noro holding Angel chocolate cookies",
+      "野呂陽菜と使徒チョコクッキー",
+      "노로 히나와 사도 초콜릿 쿠키",
+      "Hina Noro con galletas de chocolate Ángel",
+      "Hina Noro avec cookies chocolat Ange"
+    ],
+    "gal38": [
+      "初號機彩繪樓梯與扶手電梯",
+      "初號機彩繪樓梯與扶手電梯",
+      "初号机彩绘楼梯与扶手电梯",
+      "Unit-01 wrapped staircase and escalator",
+      "初号機ラッピング階段とエスカレーター",
+      "초호기 래핑 계단과 에스컬레이터",
+      "Escalera Unidad-01 y escalera mecánica",
+      "Escalier Unité-01 et escalator"
+    ],
+    "gal39": [
+      "NERV 本部內拍攝場面",
+      "NERV 本部內拍攝場面",
+      "NERV 本部内拍摄场面",
+      "Filming inside NERV HQ",
+      "NERV本部内撮影風景",
+      "NERV 본부 내 촬영 장면",
+      "Rodaje dentro del cuartel NERV",
+      "Tournage dans le QG NERV"
+    ],
+    "gal40": [
+      "第3新東京市攤位與ゆるしと吉祥物",
+      "第3新東京市攤位與ゆるしと吉祥物",
+      "第3新东京市摊位与ゆるしと吉祥物",
+      "Tokyo-3 booth with Yurushito mascot",
+      "第3新東京市ブースとゆるしと",
+      "제3신도쿄시 부스와 유루시토 마스코트",
+      "Puesto Tokyo-3 con mascota Yurushito",
+      "Stand Tokyo-3 avec mascotte Yurushito"
+    ]
+  },
+  "related": [
+    "collab:v14"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜報告親身走訪1月10日啟動的「福音戰士×箱根2020 MEET EVANGELION IN HAKONE」。此計劃紀念《新·福音戰士劇場版》上映，將作品舞台箱根福音戰士化，規模為箱根史上最大。</p><h4>詳情</h4><p>箱根湯本站以駕駛員們的大型彩繪樓梯迎接訪客；桃源台設第3新東京市看板，站內化身 NERV 本部，中央展示金屬色初號機，升降機飾有 NERV 標誌，天花亦有設計，站內手信店與洗手間標誌同樣福音戰士化。「箱根補完地圖」與第3新東京市集章活動亦復活，地圖標示與劇中相關的名勝，範圍遍及箱根、小田原、三島與御殿場地區。</p>",
-   "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜報告親身走訪1月10日啟動嘅「福音戰士×箱根2020 MEET EVANGELION IN HAKONE」。呢個計劃紀念《新·福音戰士劇場版》上映，將作品舞台箱根福音戰士化，規模係箱根史上最大。</p><h4>詳情</h4><p>箱根湯本站以駕駛員們嘅大型彩繪樓梯迎接訪客；桃源台設第3新東京市看板，站內化身 NERV 本部，中央展示金屬色初號機，升降機飾有 NERV 標誌，天花亦有設計，站內手信店同洗手間標誌同樣福音戰士化。「箱根補完地圖」同第3新東京市集章活動亦復活，地圖標示同劇中相關嘅名勝，範圍遍及箱根、小田原、三島同御殿場地區。</p>",
-   "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜报告亲身走访1月10日启动的「福音战士×箱根2020 MEET EVANGELION IN HAKONE」。此计划纪念《新·福音战士剧场版》上映，将作品舞台箱根福音战士化，规模为箱根史上最大。</p><h4>详情</h4><p>箱根汤本站以驾驶员们的大型彩绘楼梯迎接访客；桃源台设第3新东京市看板，站内化身 NERV 本部，中央展示金属色初号机，升降机饰有 NERV 标志，天花亦有设计，站内手信店与洗手间标志同样福音战士化。「箱根补完地图」与第3新东京市集章活动亦复活，地图标示与剧中相关的名胜，范围遍及箱根、小田原、三岛与御殿场地区。</p>",
-   "<h4>Overview</h4><p>Eva Info official reporter Hina Noro reported visiting Evangelion × Hakone 2020 Meet Evangelion in Hakone, launched 10 January. Marking Shin Evangelion's release, the project turned Hakone, the work's setting, into Evangelion, on Hakone's largest scale ever.</p><h4>Details</h4><p>Hakone-Yumoto Station welcomed visitors with a large wrapped staircase of the pilots; Togendai had a Tokyo-3 sign and its station became NERV HQ, with a metallic Unit-01 in the centre, NERV-marked lifts, designed ceilings, and even souvenir shops and toilet signs Evangelion-ised. The Hakone Instrumentality Map also returned with a Tokyo-3 stamp rally, mapping sights linked to the work across Hakone, Odawara, Mishima and Gotemba.</p>",
-   "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜さんが、1月10日より始動した「エヴァンゲリオン×箱根2020 MEET EVANGELION IN HAKONE」を訪れたレポートを発表した。『シン・エヴァンゲリオン劇場版』公開記念に舞台・箱根をエヴァ化する計画で、規模は箱根史上最大とされた。</p><h4>詳細</h4><p>箱根湯本駅ではチルドレンの大きなラッピング階段が出迎え、桃源台には第3新東京市の看板、駅内はNERV本部となり中央にメタリックカラーの初号機、エレベーターにネルフマーク、天井までデザインされ、お土産屋やお手洗いの看板もエヴァ化。「箱根補完マップ」が第3新東京市スタンプラリーと共に復活し、劇中ゆかりの名所が箱根・小田原・三島・御殿場エリアにマッピングされた。</p>",
-   "<h4>개요</h4><p>에바인포 공식 리포터 노로 히나가 1월 10일부터 시작된 「에반게리온×하코네 2020 MEET EVANGELION IN HAKONE」을 방문한 리포트를 발표했다. 『신 에반게리온 극장판』 개봉 기념으로 무대 하코네를 에바화하는 계획으로 규모는 하코네 사상 최대였다.</p><h4>상세</h4><p>하코네유모토역에서는 칠드런의 큰 래핑 계단이 맞이하고, 도겐다이에는 제3신도쿄시 간판, 역내는 NERV 본부가 돼 중앙에 메탈릭 컬러 초호기, 엘리베이터에 네르프 마크, 천장까지 디자인됐으며 기념품 가게와 화장실 간판도 에바화. 「하코네 보완 맵」이 제3신도쿄시 스탬프 랠리와 함께 부활해 극중 인연 명소가 하코네·오다와라·미시마·고텐바 지역에 매핑됐다.</p>",
-   "<h4>Resumen</h4><p>La reportera oficial Hina Noro visitó Evangelion × Hakone 2020, iniciado el 10 de enero. Por el estreno de Shin Evangelion, el proyecto convirtió Hakone, escenario de la obra, en Evangelion, a la mayor escala de su historia.</p><h4>Detalles</h4><p>Hakone-Yumoto recibía con una gran escalera vinilada de los pilotos; Togendai tenía cartel de Tokyo-3 y su estación era el cuartel NERV, con Unidad-01 metálica en el centro, ascensores con marca NERV, techos diseñados y hasta tiendas y baños tematizados. Volvió el Mapa de Instrumentalidad de Hakone con ruta de sellos de Tokyo-3, con lugares ligados a la obra en Hakone, Odawara, Mishima y Gotemba.</p>",
-   "<h4>Aperçu</h4><p>La reporter officielle Hina Noro a visité Evangelion × Hakone 2020, lancé le 10 janvier. Pour la sortie de Shin Evangelion, le projet transformait Hakone, cadre de l'œuvre, en Evangelion, à la plus grande échelle de son histoire.</p><h4>Détails</h4><p>Hakone-Yumoto accueillait avec un grand escalier habillé des pilotes ; Togendai avait un panneau Tokyo-3 et sa gare devenait le QG NERV, Unité-01 métallique au centre, ascenseurs marqués NERV, plafonds dessinés, boutiques et toilettes thématisées. La Carte d'Instrumentalité de Hakone revenait avec un rallye de tampons Tokyo-3, lieux liés à l'œuvre à Hakone, Odawara, Mishima et Gotemba.</p>"
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-54f0f4aa3c2a7c318bc40c212eb61943.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-738e6a6cdcefa915cae39dba7ff69ac2.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb7e2ca885d627f904c46da263b4a292.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-05c2ae61c016e3c01650676257ff5c84.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9dc380ad2072a9497fb15c721e52d376.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-45ff858a3b5e774de8f79e55c76977d7.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b898d6ddff037c0554232f212a698eec.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14efd28f43f912621060fbee28fb2990.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-857dd41000fe3a209c319020c9398732.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-637bfad4b5903641d108af8b4aeb41d8.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a4a55780c0a5ed7e9d32a21fc2213577.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fe7170de9d2d41fca0c424d720e8de58.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-ca4c9546901b62dfdef8774e57f45e2d.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7814ca1066da477374990d0aa123ce1d.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-511cc27b42ef7afe66c2de5b8bd0b7ac.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0304d3e17cf0a6a6678f48ad47894d9b.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f08b60f12a50feba8477c12fa39cb33d.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c5b4cbd60fe388de382fbe7e0c69d4f8.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-612d0600721d9db6c8b29aacb8dd025a.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-23bcc56e7e2ab2fdaa7d4c7ff0bb2c41.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a320475d9f1e9dda606b9ea8af8fa4dc.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0c208dba6773ac0e1ea190e06e397b0f.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-427f70688a58697ff1ba79118208081b.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cbb3bd8d92113498426aee1cd10e85fe.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f4e715e84201c4d1fb9cc701c52da7cf.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e8d42967f36503560aa1bef61e13574c.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7041b9e055553f92f3ec69263c7162be.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9a3134e4706c5619f5e87707c47467cc.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-75eca4b10b95ffcf700615a23240c25d.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-39a1823bd38c00958b0b9f220fc754a4.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5bdcb965ede7a8747c8ae89b938b14cd.webp",
+      "altKey": "gal31"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2f7ff89e80d0c41276c9695dba2e58d.webp",
+      "altKey": "gal32"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c80de7cba5fdf14c9a6f4fadd061af7d.webp",
+      "altKey": "gal33"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-415cca30d3a984459e84a39c2ef9e048.webp",
+      "altKey": "gal34"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d283e038307d4097776483d2e80b2cf4.webp",
+      "altKey": "gal35"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c5149b7a2080d7b29afc2da9ce453753.webp",
+      "altKey": "gal36"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-72dc1d31cbc773a5f211083c50470040.webp",
+      "altKey": "gal37"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2238003b46133f3d9d304a8275da1439.webp",
+      "altKey": "gal38"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e1f58646e3b44f717efdf7a969d9ba7c.webp",
+      "altKey": "gal39"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0880c11dc97dcf69d627d39cbded9ca3.webp",
+      "altKey": "gal40"
+    }
   ],
-  "d": [
-   "官方記者野呂陽菜走訪1月10日啟動的箱根福音戰士化計劃：湯本站、桃源台 NERV 本部等。",
-   "官方記者野呂陽菜走訪1月10日啟動嘅箱根福音戰士化計劃：湯本站、桃源台 NERV 本部等。",
-   "官方记者野吕阳菜走访1月10日启动的箱根福音战士化计划：汤本站、桃源台 NERV 本部等。",
-   "Reporter Hina Noro visits Hakone's Eva takeover from 10 Jan: Yumoto, Togendai NERV HQ.",
-   "野呂陽菜が1月10日始動の箱根エヴァ化を取材、湯本駅・桃源台NERV本部など。",
-   "노로 히나가 1월 10일 시작 하코네 에바화를 취재, 유모토역·도겐다이 NERV 본부 등.",
-   "Hina Noro visita la transformación Eva de Hakone desde el 10 ene.",
-   "Hina Noro visite la transformation Eva de Hakone dès le 10 janv."
-  ],
-  "p1": [
-   "日期／期間：2020-01-27",
-   "日期／期間：2020-01-27",
-   "日期／期间：2020-01-27",
-   "Date / Period: 2020-01-27",
-   "日付・期間：2020-01-27",
-   "날짜·기간：2020-01-27",
-   "Fecha / periodo: 2020-01-27",
-   "Date / période: 2020-01-27"
-  ]
- }
+  "coverage": {
+    "sourceImages": 41,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

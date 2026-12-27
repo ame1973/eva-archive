@@ -1,83 +1,649 @@
 {
- "id": "eva-7746",
- "publishedAt": "2019-12-28",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/7746",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-12-28"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA INFO 官方活動報告「福音戰士商店新宿」 EVA INFO Official Report: Evangelion Store Shinjuku エヴァインフォ公式レポート「エヴァンゲリオンストア新宿」|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/7746",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 12 月 28 日",
-   "2019 年 12 月 28 日",
-   "2019 年 12 月 28 日",
-   "28 Dec 2019",
-   "2019年12月28日",
-   "2019년 12월 28일",
-   "28 dic 2019",
-   "28 déc. 2019"
+  "id": "eva-7746",
+  "publishedAt": "2019-12-28",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/7746",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-12-28"
+    }
   ],
-  "t": [
-   "EVA INFO 官方活動報告「福音戰士商店新宿」",
-   "EVA INFO 官方活動報告「福音戰士商店新宿」",
-   "EVA INFO 官方活动报告“福音战士商店新宿”",
-   "EVA INFO Official Report: Evangelion Store Shinjuku",
-   "エヴァインフォ公式レポート「エヴァンゲリオンストア新宿」",
-   "EVA INFO 공식 리포트 '에반게리온 스토어 신주쿠'",
-   "Informe oficial EVA INFO: Evangelion Store Shinjuku",
-   "Rapport officiel EVA INFO : Evangelion Store Shinjuku"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "官方記者野呂陽菜走訪新宿 Marui Annex 1樓第5間實體店，介紹 5108 聯動項鍊、津輕玻璃、Kogin刺繡與8周年商品。",
-   "官方記者野呂陽菜走訪新宿 Marui Annex 1樓第5間實體店，介紹 5108 聯動項鍊、津輕玻璃、Kogin刺繡同8周年商品。",
-   "官方记者野吕阳菜走访新宿 Marui Annex 1楼第5间实体店，介绍 5108 联动项链、津轻玻璃、Kogin刺绣与8周年商品。",
-   "Reporter Hina Noro visited the fifth physical store at Shinjuku Marui Annex 1F, covering 5108 collaboration necklaces, Tsugaru glass, Kogin embroidery and eighth-anniversary goods.",
-   "公式レポーター野呂陽菜が新宿マルイアネックス1Fの5つ目のリアルストアを訪れ、5108コラボネックレス、津軽びいどろ、こぎん刺し、8周年グッズを紹介した。",
-   "공식 리포터 노로 히나가 신주쿠 마루이 아넥스 1층 다섯 번째 실매장을 방문해 5108 콜라보 목걸이, 쓰가루 유리, 고긴 자수, 8주년 굿즈를 소개했다.",
-   "Hina Noro visitó la quinta tienda física en Shinjuku Marui Annex 1F, con collares 5108, cristal Tsugaru, bordado Kogin y productos del octavo aniversario.",
-   "Hina Noro a visité la cinquième boutique au Shinjuku Marui Annex 1F : colliers 5108, verre Tsugaru, broderie Kogin et produits du huitième anniversaire."
+  "search": "EVANGELION STORE SHINJUKU 新宿マルイアネックス 野呂陽菜 5108 津軽びいどろ こぎん刺し オジャガデザイン 2019|cat.news",
+  "image": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-99cd649b3931c5443af00fdd926a0097.webp",
+  "link": "https://www.eva-info.jp/7746",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 12 月 28 日",
+      "2019 年 12 月 28 日",
+      "2019 年 12 月 28 日",
+      "28 Dec 2019",
+      "2019年12月28日",
+      "2019년 12월 28일",
+      "28 dic 2019",
+      "28 déc. 2019"
+    ],
+    "t": [
+      "EVA INFO 官方活動報告「福音戰士商店新宿」",
+      "EVA INFO 官方活動報告「福音戰士商店新宿」",
+      "EVA INFO 官方活动报告“福音战士商店新宿”",
+      "EVA INFO Official Report: Evangelion Store Shinjuku",
+      "エヴァインフォ公式レポート「エヴァンゲリオンストア新宿」",
+      "EVA INFO 공식 리포트 '에반게리온 스토어 신주쿠'",
+      "Informe oficial EVA INFO: Evangelion Store Shinjuku",
+      "Rapport officiel EVA INFO : Evangelion Store Shinjuku"
+    ],
+    "short": [
+      "官方記者野呂陽菜走訪新宿 Marui Annex 1樓第5間實體店，介紹 5108 聯動項鍊、津輕玻璃、Kogin刺繡與8周年商品。",
+      "官方記者野呂陽菜走訪新宿 Marui Annex 1樓第5間實體店，介紹 5108 聯動項鍊、津輕玻璃、Kogin刺繡與8周年商品。",
+      "官方记者野吕阳菜走访新宿 Marui Annex 1楼第5间实体店，介绍 5108 联动项链、津轻玻璃、Kogin刺绣与8周年商品。",
+      "Reporter Hina Noro visited the fifth physical store at Shinjuku Marui Annex 1F, covering 5108 collaboration necklaces, Tsugaru glass, Kogin embroidery and eighth-anniversary goods.",
+      "公式レポーター野呂陽菜が新宿マルイアネックス1Fの5つ目のリアルストアを訪れ、5108コラボネックレス、津軽びいどろ、こぎん刺し、8周年グッズを紹介した。",
+      "공식 리포터 노로 히나가 신주쿠 마루이 아넥스 1층 다섯 번째 실매장을 방문해 5108 콜라보 목걸이, 쓰가루 유리, 고긴 자수, 8주년 굿즈를 소개했다.",
+      "Hina Noro visitó la quinta tienda física en Shinjuku Marui Annex 1F, con collares 5108, cristal de Tsugaru, bordado Kogin y productos del octavo aniversario.",
+      "Hina Noro a visité la cinquième boutique physique à Shinjuku Marui Annex 1F, colliers 5108, verre de Tsugaru, broderie Kogin et produits du huitième anniversaire."
+    ],
+    "full": [
+      "<h4>概要</h4><p>官方記者野呂陽菜走訪剛開業的 EVANGELION STORE SHINJUKU——繼池袋 TOKYO-01、箱根えゔぁ屋、博多、澀谷 RADIO EVA STORE 後第5間實體店，位於新宿三丁目站旁新宿 Marui Annex 1樓，該處亦有新宿 Wald 9 電影院，曾舉行《破》電視版同時上映活動及《Q》世界最速上映。</p><h4>詳情</h4><p>報告介紹 EVANGELION × 5108（Kotoba）聯動項鍊：明日香布偶（金色）、麗書信、真嗣初號機（銀色、刻 EVA01）、薰鋼琴及真理艾菲爾鐵塔吊墜，均附台詞卡，鏈長可調。另有《福音戰士展》青森會場紀念商品：津輕玻璃（Tsugaru Biidoro）一輪插與玻璃杯、津輕地區 Kogin 刺繡卡套。8周年紀念商品包括五名駕駛員 L.C.L. 主視覺圓形抱枕與亞加力手機座；Yurushito 8周年蜜蜂主題商品亦登場。店內六角形層架陳列主打模型。</p><h4>詳情</h4><p>櫥窗商品包括 Ojaga Design 聯動皮革鑰匙扣（東京都立川市工房染色、裁剪、手縫一貫製作）、多款領帶（海軍藍朗基努斯之槍、紫綠福音戰士配色、NERV 標誌及源堂、冬月、加持台詞款）、2020年日曆（31日名場面）與1月始手帳（NERV 官給品風格）。2019年12月冬季禮物展銷於池袋、博多、新宿舉行至12月31日，每3,000日圓含稅贈原創迷你透明文件夾1張（全4種）。報告亦確認店內有庵野秀明導演簽名色紙。</p><h4>相關資訊</h4><p>EVANGELION STORE SHINJUKU：東京都新宿區新宿3-1-26 新宿 Marui Annex 1F；營業時間11:00至21:00（星期日及公眾假期至20:30），不定休；官方 Twitter @eva_shinjuku。</p>",
+      "<h4>概要</h4><p>官方記者野呂陽菜走訪剛開業的 EVANGELION STORE SHINJUKU——繼池袋 TOKYO-01、箱根えゔぁ屋、博多、澀谷 RADIO EVA STORE 後第5間實體店，位於新宿三丁目站旁新宿 Marui Annex 1樓，該處亦有新宿 Wald 9 電影院，曾舉行《破》電視版同時上映活動及《Q》世界最速上映。</p><h4>詳情</h4><p>報告介紹 EVANGELION × 5108（Kotoba）聯動項鍊：明日香布偶（金色）、麗書信、真嗣初號機（銀色、刻 EVA01）、薰鋼琴及真理艾菲爾鐵塔吊墜，均附台詞卡，鏈長可調。另有《福音戰士展》青森會場紀念商品：津輕玻璃（Tsugaru Biidoro）一輪插與玻璃杯、津輕地區 Kogin 刺繡卡套。8周年紀念商品包括五名駕駛員 L.C.L. 主視覺圓形抱枕與亞加力手機座；Yurushito 8周年蜜蜂主題商品亦登場。店內六角形層架陳列主打模型。</p><h4>詳情</h4><p>櫥窗商品包括 Ojaga Design 聯動皮革鑰匙扣（東京都立川市工房染色、裁剪、手縫一貫製作）、多款領帶（海軍藍朗基努斯之槍、紫綠福音戰士配色、NERV 標誌及源堂、冬月、加持台詞款）、2020年日曆（31日名場面）與1月始手帳（NERV 官給品風格）。2019年12月冬季禮物展銷於池袋、博多、新宿舉行至12月31日，每3,000日圓含稅贈原創迷你透明文件夾1張（全4種）。報告亦確認店內有庵野秀明導演簽名色紙。</p><h4>相關資訊</h4><p>EVANGELION STORE SHINJUKU：東京都新宿區新宿3-1-26 新宿 Marui Annex 1F；營業時間11:00至21:00（星期日及公眾假期至20:30），不定休；官方 Twitter @eva_shinjuku。</p>",
+      "<h4>概要</h4><p>官方记者野吕阳菜走访刚开业的 EVANGELION STORE SHINJUKU——继池袋 TOKYO-01、箱根えゔぁ屋、博多、涩谷 RADIO EVA STORE 后第5间实体店，位于新宿三丁目站旁新宿 Marui Annex 1楼，该处亦有新宿 Wald 9 电影院，曾举行《破》电视版同时上映活动及《Q》世界最速上映。</p><h4>详情</h4><p>报告介绍 EVANGELION × 5108（Kotoba）联动项链：明日香布偶（金色）、丽书信、真嗣初号机（银色、刻 EVA01）、薰钢琴及真理艾菲尔铁塔吊坠，均附台词卡，链长可调。另有《福音战士展》青森会场纪念商品：津轻玻璃（Tsugaru Biidoro）一轮插与玻璃杯、津轻地区 Kogin 刺绣卡套。8周年纪念商品包括五名驾驶员 L.C.L. 主视觉圆形抱枕与亚加力手机座；Yurushito 8周年蜜蜂主题商品亦登场。店内六角形层架陈列主打模型。</p><h4>详情</h4><p>橱窗商品包括 Ojaga Design 联动皮革钥匙扣（东京都立川市工房染色、裁剪、手缝一贯制作）、多款领带（海军蓝朗基努斯之枪、紫绿福音战士配色、NERV 标志及源堂、冬月、加持台词款）、2020年日历（31日名场面）与1月始手帐（NERV 官给品风格）。2019年12月冬季礼物展销于池袋、博多、新宿举行至12月31日，每3,000日圆含税赠原创迷你透明文件夹1张（全4种）。报告亦确认店内有庵野秀明导演签名色纸。</p><h4>相关信息</h4><p>EVANGELION STORE SHINJUKU：东京都新宿区新宿3-1-26 新宿 Marui Annex 1F；营业时间11:00至21:00（星期日及公众假期至20:30），不定休；官方 Twitter @eva_shinjuku。</p>",
+      "<h4>Overview</h4><p>Official reporter Hina Noro visited the newly opened Evangelion Store Shinjuku, the fifth physical store after Ikebukuro Tokyo-01, Hakone Eva-ya, Hakata and Shibuya Radio Eva Store, on the first floor of Shinjuku Marui Annex by Shinjuku-sanchome Station, also home to Shinjuku Wald 9 cinema, which had hosted the Evangelion: 2.0 TV-version simultaneous screening and the world's fastest Evangelion: 3.0 screening.</p><h4>Details</h4><p>The report covered the Evangelion × 5108 (Kotoba) collaboration necklaces: Asuka's puppet (gold), Rei's letter, Shinji's Unit-01 (silver, engraved EVA01), Kaworu's piano and Mari's Eiffel Tower pendants, each with a dialogue card and adjustable chain. Also Evangelion Exhibition Aomori commemorative goods: Tsugaru Biidoro glass bud vases and tumblers, and Tsugaru-region Kogin embroidery card cases. Eighth-anniversary goods included a round cushion and acrylic smartphone stand with the five pilots in L.C.L. key visual; bee-motif Yurushito eighth-anniversary goods also appeared. Hexagonal shelves displayed featured figures.</p><h4>Details</h4><p>Showcase items included Ojaga Design collaboration leather key holders (dyed, cut and hand-sewn at a Tachikawa, Tokyo workshop), various neckties (navy Lance of Longinus, purple-green Evangelion colours, NERV logo and Gendo, Fuyutsuki and Kaji dialogue designs), a 2020 calendar of 31 famous scenes and a January-start planner in NERV-issue style. The December 2019 winter gift fair at Ikebukuro, Hakata and Shinjuku ran to 31 December, giving one original mini clear file (four designs) per ¥3,000 tax included. The report also confirmed director Hideaki Anno's signed shikishi in store.</p><h4>Related</h4><p>Evangelion Store Shinjuku: Shinjuku Marui Annex 1F, 3-1-26 Shinjuku, Shinjuku, Tokyo; hours 11:00–21:00 (Sundays and holidays to 20:30), irregular holidays; official Twitter @eva_shinjuku.</p>",
+      "<h4>概要</h4><p>公式レポーター野呂陽菜が、池袋TOKYO-01、箱根えゔぁ屋、博多、渋谷RADIO EVA STOREに続く5つ目のリアルストアとして新宿三丁目駅すぐの新宿マルイアネックス1階にオープンしたEVANGELION STORE SHINJUKUを訪れた。同所には新宿バルト9もあり、『ヱヴァ：破』TV版同時上映イベントや『ヱヴァンゲリヲン新劇場版:Q』世界最速上映が行われた映画館だった。</p><h4>詳細</h4><p>EVANGELION x 5108（コトバ）コラボネックレスを紹介：アスカのパペット（ゴールド）、レイのお手紙、シンジの初号機（シルバー、「EVA01」入り）、カヲルのピアノ、マリのエッフェル塔チャームで、セリフカード付き、チェーン長さ調節可能。エヴァンゲリオン展・青森開催記念グッズとして津軽びいどろの一輪挿しとタンブラー、津軽地方のこぎん刺しカードケースもあった。8周年記念グッズはL.C.L.に漂う5人のビジュアルの丸形クッションとアクリルスマホスタンド、蜂モチーフのゆるしと8周年グッズも登場。六角形シェルフに一押しフィギュアが並んだ。</p><h4>詳細</h4><p>ショーケースにはオジャガデザインコラボレザーキーホルダー（東京都立川市の工房で染色・裁断・手縫いを一貫製作）、各種ネクタイ（ネイビーにロンギヌスの槍、紫とグリーンのエヴァカラー、ネルフマーク、ゲンドウ・冬月・加持のセリフ入り）、2020年カレンダー（31日分の名シーン）と1月はじまり手帳（NERV官給品イメージ）もあった。2019年12月のウィンターギフトフェアは池袋・博多・新宿で12月31日まで、税込3,000円ごとにオリジナルミニクリアファイル（全4種）1枚をプレゼント。庵野秀明監督のサイン色紙も店内で確認された。</p><h4>関連情報</h4><p>EVANGELION STORE SHINJUKU：東京都新宿区新宿3-1-26 新宿マルイ アネックス 1F、営業時間11:00～21:00（日・祝は20:30まで）、不定休、Official Twitter @eva_shinjuku。</p>",
+      "<h4>개요</h4><p>공식 리포터 노로 히나가 이케부쿠로 TOKYO-01, 하코네 에바야, 하카타, 시부야 RADIO EVA STORE에 이은 다섯 번째 실매장으로 신주쿠산초메역 바로 옆 신주쿠 마루이 아넥스 1층에 오픈한 EVANGELION STORE SHINJUKU를 방문했다. 같은 곳에는 신주쿠 발트9도 있어 『에반게리온: 파』 TV판 동시 상영 이벤트와 『에반게리온 신극장판: Q』 세계 최속 상영이 열린 영화관이었다.</p><h4>상세</h4><p>EVANGELION x 5108(코토바) 콜라보 목걸이를 소개: 아스카 인형(골드), 레이 편지, 신지 초호기(실버, 'EVA01' 각인), 카오루 피아노, 마리 에펠탑 참으로 대사 카드 포함, 체인 길이 조절 가능. 에반게리온전 아오모리 개최 기념 굿즈로 쓰가루 비도로 꽃병과 텀블러, 쓰가루 지방 고긴 자수 카드 케이스도 있었다. 8주년 기념 굿즈는 L.C.L.에 떠 있는 5인 비주얼의 원형 쿠션과 아크릴 스마트폰 스탠드, 벌 모티프 Yurushito 8주년 굿즈도 등장. 육각형 선반에 추천 피규어가 진열됐다.</p><h4>상세</h4><p>쇼케이스에는 오자가 디자인 콜라보 가죽 키홀더(도쿄도 다치카와시 공방에서 염색·재단·손바느질 일관 제작), 각종 넥타이(네이비 롱기누스의 창, 보라·녹색 에바 컬러, NERV 마크, 겐도·후유츠키·카지 대사), 2020년 캘린더(31일분 명장면)와 1월 시작 수첩(NERV 관급품 이미지)도 있었다. 2019년 12월 윈터 기프트 페어는 이케부쿠로·하카타·신주쿠에서 12월 31일까지, 세금 포함 3,000엔마다 오리지널 미니 클리어파일(전 4종) 1장을 증정. 안노 히데아키 감독 사인 색지도 매장에서 확인됐다.</p><h4>관련 정보</h4><p>EVANGELION STORE SHINJUKU: 도쿄도 신주쿠구 신주쿠 3-1-26 신주쿠 마루이 아넥스 1F, 영업시간 11:00~21:00(일·공휴일 20:30까지), 부정기 휴무, 공식 Twitter @eva_shinjuku.</p>",
+      "<h4>Resumen</h4><p>La reportera oficial Hina Noro visitó la recién inaugurada Evangelion Store Shinjuku, quinta tienda física tras Ikebukuro Tokyo-01, Hakone Eva-ya, Hakata y Shibuya Radio Eva Store, en la primera planta de Shinjuku Marui Annex junto a la estación Shinjuku-sanchome, también sede del cine Shinjuku Wald 9, que acogió la proyección simultánea de la versión televisiva de Evangelion: 2.0 y el estreno mundial más rápido de Evangelion: 3.0.</p><h4>Detalles</h4><p>El informe cubrió los collares Evangelion × 5108 (Kotoba): marioneta de Asuka (dorado), carta de Rei, Unidad-01 de Shinji (plateado, grabado EVA01), piano de Kaworu y torre Eiffel de Mari, cada uno con tarjeta de diálogo y cadena ajustable. También productos conmemorativos de la exposición de Evangelion en Aomori: floreros y vasos de cristal Tsugaru Biidoro y tarjeteros con bordado Kogin de la región de Tsugaru. Los productos del octavo aniversario incluyeron un cojín redondo y un soporte acrílico para móvil con los cinco pilotos en L.C.L.; también productos Yurushito de abeja por el octavo aniversario. Estanterías hexagonales exhibían figuras destacadas.</p><h4>Detalles</h4><p>En vitrina: llaveros de cuero Ojaga Design (teñidos, cortados y cosidos a mano en un taller de Tachikawa, Tokio), corbatas variadas (lanza de Longinus azul marino, colores Evangelion morado-verde, logo NERV y diálogos de Gendo, Fuyutsuki y Kaji), calendario 2020 de 31 escenas famosas y agenda desde enero estilo material oficial NERV. La feria de regalos de invierno de diciembre de 2019 en Ikebukuro, Hakata y Shinjuku duró hasta el 31 de diciembre, con una minicarpeta transparente original (cuatro diseños) por cada 3.000 yenes con impuestos. También se confirmó en tienda un shikishi firmado por Hideaki Anno.</p><h4>Relacionado</h4><p>Evangelion Store Shinjuku: Shinjuku Marui Annex 1F, 3-1-26 Shinjuku, Tokio; horario 11:00–21:00 (domingos y festivos hasta 20:30), cierres irregulares; Twitter oficial @eva_shinjuku.</p>",
+      "<h4>Aperçu</h4><p>La reportrice officielle Hina Noro a visité l'Evangelion Store Shinjuku nouvellement ouverte, cinquième boutique physique après Ikebukuro Tokyo-01, Hakone Eva-ya, Hakata et Shibuya Radio Eva Store, au premier étage de Shinjuku Marui Annex près de la station Shinjuku-sanchome, aussi siège du cinéma Shinjuku Wald 9, qui avait accueilli la projection simultanée de la version TV d'Evangelion: 2.0 et la première mondiale la plus rapide d'Evangelion: 3.0.</p><h4>Détails</h4><p>Le rapport couvrait les colliers Evangelion × 5108 (Kotoba) : marionnette d'Asuka (doré), lettre de Rei, Unité-01 de Shinji (argenté, gravé EVA01), piano de Kaworu et tour Eiffel de Mari, chacun avec carte de dialogue et chaîne réglable. Aussi des produits commémoratifs de l'exposition Evangelion à Aomori : vases et verres en verre Tsugaru Biidoro et porte-cartes en broderie Kogin de la région de Tsugaru. Les produits du huitième anniversaire comprenaient un coussin rond et un support acrylique pour smartphone avec les cinq pilotes dans le L.C.L. ; des produits Yurushito abeille du huitième anniversaire aussi. Des étagères hexagonales exposaient des figurines mises en avant.</p><h4>Détails</h4><p>En vitrine : porte-clés en cuir Ojaga Design (teints, coupés et cousus main dans un atelier de Tachikawa, Tokyo), cravates variées (lance de Longinus bleu marine, couleurs Evangelion violet-vert, logo NERV et dialogues de Gendo, Fuyutsuki et Kaji), calendrier 2020 de 31 scènes célèbres et agenda début janvier style fourniture NERV. La foire aux cadeaux d'hiver de décembre 2019 à Ikebukuro, Hakata et Shinjuku a duré jusqu'au 31 décembre, une mini-chemise transparente originale (quatre motifs) par 3 000 yens taxes incluses. Un shikishi signé par Hideaki Anno a aussi été confirmé en boutique.</p><h4>Liens</h4><p>Evangelion Store Shinjuku : Shinjuku Marui Annex 1F, 3-1-26 Shinjuku, Tokyo ; horaires 11h00–21h00 (dimanches et jours fériés jusqu'à 20h30), fermetures irrégulières ; Twitter officiel @eva_shinjuku.</p>"
+    ],
+    "d": [
+      "官方記者野呂陽菜走訪新宿 Marui Annex 1樓第5間實體店，介紹 5108 聯動項鍊、津輕玻璃、Kogin刺繡與8周年商品。",
+      "官方記者野呂陽菜走訪新宿 Marui Annex 1樓第5間實體店，介紹 5108 聯動項鍊、津輕玻璃、Kogin刺繡與8周年商品。",
+      "官方记者野吕阳菜走访新宿 Marui Annex 1楼第5间实体店，介绍 5108 联动项链、津轻玻璃、Kogin刺绣与8周年商品。",
+      "Reporter Hina Noro visited the fifth physical store at Shinjuku Marui Annex 1F, covering 5108 collaboration necklaces, Tsugaru glass, Kogin embroidery and eighth-anniversary goods.",
+      "公式レポーター野呂陽菜が新宿マルイアネックス1Fの5つ目のリアルストアを訪れ、5108コラボネックレス、津軽びいどろ、こぎん刺し、8周年グッズを紹介した。",
+      "공식 리포터 노로 히나가 신주쿠 마루이 아넥스 1층 다섯 번째 실매장을 방문해 5108 콜라보 목걸이, 쓰가루 유리, 고긴 자수, 8주년 굿즈를 소개했다.",
+      "Hina Noro visitó la quinta tienda física en Shinjuku Marui Annex 1F, con collares 5108, cristal de Tsugaru, bordado Kogin y productos del octavo aniversario.",
+      "Hina Noro a visité la cinquième boutique physique à Shinjuku Marui Annex 1F, colliers 5108, verre de Tsugaru, broderie Kogin et produits du huitième anniversaire."
+    ],
+    "p1": [
+      "店舖：EVANGELION STORE SHINJUKU",
+      "店舖：EVANGELION STORE SHINJUKU",
+      "店舖：EVANGELION STORE SHINJUKU",
+      "Store: Evangelion Store Shinjuku",
+      "店舗：EVANGELION STORE SHINJUKU",
+      "점포: EVANGELION STORE SHINJUKU",
+      "Tienda: Evangelion Store Shinjuku",
+      "Boutique : Evangelion Store Shinjuku"
+    ],
+    "p2": [
+      "地址：東京都新宿區新宿3-1-26 新宿 Marui Annex 1F",
+      "地址：東京都新宿區新宿3-1-26 新宿 Marui Annex 1F",
+      "地址：东京都新宿区新宿3-1-26 新宿 Marui Annex 1F",
+      "Address: Shinjuku Marui Annex 1F, 3-1-26 Shinjuku, Shinjuku, Tokyo",
+      "住所：東京都新宿区新宿3-1-26 新宿マルイ アネックス 1F",
+      "주소: 도쿄도 신주쿠구 신주쿠 3-1-26 신주쿠 마루이 아넥스 1F",
+      "Dirección: Shinjuku Marui Annex 1F, 3-1-26 Shinjuku, Tokio",
+      "Adresse : Shinjuku Marui Annex 1F, 3-1-26 Shinjuku, Tokyo"
+    ],
+    "gal1": [
+      "野呂陽菜在新宿 Marui Annex 入口",
+      "野呂陽菜在新宿 Marui Annex 入口",
+      "野吕阳菜在新宿 Marui Annex 入口",
+      "Hina Noro at Shinjuku Marui Annex entrance",
+      "新宿マルイアネックス入口の野呂陽菜",
+      "신주쿠 마루이 아넥스 입구의 노로 히나",
+      "Hina Noro en la entrada de Shinjuku Marui Annex",
+      "Hina Noro à l'entrée de Shinjuku Marui Annex"
+    ],
+    "gal2": [
+      "新宿 Wald 9 大堂與野呂陽菜",
+      "新宿 Wald 9 大堂與野呂陽菜",
+      "新宿 Wald 9 大堂与野吕阳菜",
+      "Shinjuku Wald 9 lobby with Hina Noro",
+      "新宿バルト9ロビーと野呂陽菜",
+      "신주쿠 발트9 로비와 노로 히나",
+      "Vestíbulo de Shinjuku Wald 9 con Hina Noro",
+      "Hall de Shinjuku Wald 9 avec Hina Noro"
+    ],
+    "gal3": [
+      "店內與野呂陽菜",
+      "店內與野呂陽菜",
+      "店内与野吕阳菜",
+      "Store interior with Hina Noro",
+      "店内と野呂陽菜",
+      "매장 내부와 노로 히나",
+      "Interior de la tienda con Hina Noro",
+      "Intérieur de la boutique avec Hina Noro"
+    ],
+    "gal4": [
+      "店內花籃與野呂陽菜",
+      "店內花籃與野呂陽菜",
+      "店内花篮与野吕阳菜",
+      "Store flowers with Hina Noro",
+      "店内のお花と野呂陽菜",
+      "매장 꽃과 노로 히나",
+      "Flores en la tienda con Hina Noro",
+      "Fleurs en boutique avec Hina Noro"
+    ],
+    "gal5": [
+      "5108聯動項鍊五款吊墜",
+      "5108聯動項鍊五款吊墜",
+      "5108联动项链五款吊坠",
+      "5108 collaboration necklace pendants, five designs",
+      "5108コラボネックレスのチャーム5種",
+      "5108 콜라보 목걸이 참 5종",
+      "Colgantes de collares 5108, cinco diseños",
+      "Pendentifs des colliers 5108, cinq motifs"
+    ],
+    "gal6": [
+      "野呂陽菜展示5108項鍊包裝",
+      "野呂陽菜展示5108項鍊包裝",
+      "野吕阳菜展示5108项链包装",
+      "Hina Noro showing 5108 necklace packaging",
+      "5108ネックレスのパッケージを見せる野呂陽菜",
+      "5108 목걸이 패키지를 보여주는 노로 히나",
+      "Hina Noro mostrando el embalaje del collar 5108",
+      "Hina Noro montrant l'emballage du collier 5108"
+    ],
+    "gal7": [
+      "佩戴5108項鍊特寫一",
+      "佩戴5108項鍊特寫一",
+      "佩戴5108项链特写一",
+      "Wearing a 5108 necklace, close-up 1",
+      "5108ネックレス着用アップ1",
+      "5108 목걸이 착용 클로즈업 1",
+      "Llevando un collar 5108, primer plano 1",
+      "Port d'un collier 5108, gros plan 1"
+    ],
+    "gal8": [
+      "佩戴5108項鍊特寫二",
+      "佩戴5108項鍊特寫二",
+      "佩戴5108项链特写二",
+      "Wearing a 5108 necklace, close-up 2",
+      "5108ネックレス着用アップ2",
+      "5108 목걸이 착용 클로즈업 2",
+      "Llevando un collar 5108, primer plano 2",
+      "Port d'un collier 5108, gros plan 2"
+    ],
+    "gal9": [
+      "野呂陽菜佩戴項鍊自拍",
+      "野呂陽菜佩戴項鍊自拍",
+      "野吕阳菜佩戴项链自拍",
+      "Hina Noro selfie wearing necklace",
+      "ネックレス着用の野呂陽菜自撮り",
+      "목걸이를 착용한 노로 히나 셀카",
+      "Selfie de Hina Noro con collar",
+      "Selfie de Hina Noro portant un collier"
+    ],
+    "gal10": [
+      "野呂陽菜展示項鍊盒",
+      "野呂陽菜展示項鍊盒",
+      "野吕阳菜展示项链盒",
+      "Hina Noro showing necklace box",
+      "ネックレスの箱を見せる野呂陽菜",
+      "목걸이 상자를 보여주는 노로 히나",
+      "Hina Noro mostrando la caja del collar",
+      "Hina Noro montrant la boîte du collier"
+    ],
+    "gal11": [
+      "野呂陽菜在花籃旁佩戴項鍊",
+      "野呂陽菜在花籃旁佩戴項鍊",
+      "野吕阳菜在花篮旁佩戴项链",
+      "Hina Noro wearing necklace by flowers",
+      "お花のそばでネックレスを着けた野呂陽菜",
+      "꽃 옆에서 목걸이를 착용한 노로 히나",
+      "Hina Noro con collar junto a flores",
+      "Hina Noro portant un collier près des fleurs"
+    ],
+    "gal12": [
+      "津輕玻璃與 Kogin 刺繡商品陳列",
+      "津輕玻璃與 Kogin 刺繡商品陳列",
+      "津轻玻璃与 Kogin 刺绣商品陈列",
+      "Tsugaru glass and Kogin embroidery goods display",
+      "津軽びいどろとこぎん刺しグッズの陳列",
+      "쓰가루 유리와 고긴 자수 굿즈 진열",
+      "Exposición de cristal de Tsugaru y bordado Kogin",
+      "Présentation verre de Tsugaru et broderie Kogin"
+    ],
+    "gal13": [
+      "津輕玻璃一輪插插玫瑰",
+      "津輕玻璃一輪插插玫瑰",
+      "津轻玻璃一轮插插玫瑰",
+      "Tsugaru glass bud vase with rose",
+      "津軽びいどろ一輪挿しにバラ",
+      "쓰가루 유리 꽃병에 장미",
+      "Florero de cristal de Tsugaru con rosa",
+      "Vase en verre de Tsugaru avec rose"
+    ],
+    "gal14": [
+      "津輕玻璃杯陳列",
+      "津輕玻璃杯陳列",
+      "津轻玻璃杯陈列",
+      "Tsugaru glass tumblers display",
+      "津軽びいどろタンブラーの陳列",
+      "쓰가루 유리 텀블러 진열",
+      "Vasos de cristal de Tsugaru",
+      "Verres en verre de Tsugaru"
+    ],
+    "gal15": [
+      "野呂陽菜手持津輕玻璃杯",
+      "野呂陽菜手持津輕玻璃杯",
+      "野吕阳菜手持津轻玻璃杯",
+      "Hina Noro holding Tsugaru glass tumblers",
+      "津軽びいどろタンブラーを持つ野呂陽菜",
+      "쓰가루 유리 텀블러를 든 노로 히나",
+      "Hina Noro con vasos de cristal de Tsugaru",
+      "Hina Noro tenant des verres de Tsugaru"
+    ],
+    "gal16": [
+      "Kogin刺繡與玻璃商品陳列",
+      "Kogin刺繡與玻璃商品陳列",
+      "Kogin刺绣与玻璃商品陈列",
+      "Kogin embroidery and glass goods display",
+      "こぎん刺しとガラスグッズの陳列",
+      "고긴 자수와 유리 굿즈 진열",
+      "Bordado Kogin y productos de cristal",
+      "Broderie Kogin et produits en verre"
+    ],
+    "gal17": [
+      "手持紅色 Kogin 刺繡卡套",
+      "手持紅色 Kogin 刺繡卡套",
+      "手持红色 Kogin 刺绣卡套",
+      "Holding red Kogin embroidery card case",
+      "赤いこぎん刺しカードケースを持つ手",
+      "빨간 고긴 자수 카드 케이스를 든 손",
+      "Sosteniendo tarjetero Kogin rojo",
+      "Tenant un porte-cartes Kogin rouge"
+    ],
+    "gal18": [
+      "手持 Kogin 刺繡卡套內側",
+      "手持 Kogin 刺繡卡套內側",
+      "手持 Kogin 刺绣卡套内侧",
+      "Holding Kogin embroidery card case interior",
+      "こぎん刺しカードケース内側を持つ手",
+      "고긴 자수 카드 케이스 내부를 든 손",
+      "Interior del tarjetero Kogin",
+      "Intérieur du porte-cartes Kogin"
+    ],
+    "gal19": [
+      "8周年亞加力手機座陳列",
+      "8周年亞加力手機座陳列",
+      "8周年亚加力手机座陈列",
+      "Eighth-anniversary acrylic smartphone stands display",
+      "8周年アクリルスマホスタンドの陳列",
+      "8주년 아크릴 스마트폰 스탠드 진열",
+      "Soportes acrílicos de móvil del octavo aniversario",
+      "Supports acryliques smartphone du huitième anniversaire"
+    ],
+    "gal20": [
+      "野呂陽菜手持8周年圓形抱枕",
+      "野呂陽菜手持8周年圓形抱枕",
+      "野吕阳菜手持8周年圆形抱枕",
+      "Hina Noro holding eighth-anniversary round cushion",
+      "8周年丸形クッションを持つ野呂陽菜",
+      "8주년 원형 쿠션을 든 노로 히나",
+      "Hina Noro con cojín redondo del octavo aniversario",
+      "Hina Noro tenant le coussin rond du huitième anniversaire"
+    ],
+    "gal21": [
+      "野呂陽菜展示抱枕背面",
+      "野呂陽菜展示抱枕背面",
+      "野吕阳菜展示抱枕背面",
+      "Hina Noro showing cushion back",
+      "クッション裏面を見せる野呂陽菜",
+      "쿠션 뒷면을 보여주는 노로 히나",
+      "Hina Noro mostrando el reverso del cojín",
+      "Hina Noro montrant le dos du coussin"
+    ],
+    "gal22": [
+      "野呂陽菜手持8周年手機座",
+      "野呂陽菜手持8周年手機座",
+      "野吕阳菜手持8周年手机座",
+      "Hina Noro holding eighth-anniversary smartphone stands",
+      "8周年スマホスタンドを持つ野呂陽菜",
+      "8주년 스마트폰 스탠드를 든 노로 히나",
+      "Hina Noro con soportes de móvil del octavo aniversario",
+      "Hina Noro tenant des supports smartphone du huitième anniversaire"
+    ],
+    "gal23": [
+      "Yurushito 蜜蜂主題商品",
+      "Yurushito 蜜蜂主題商品",
+      "Yurushito 蜜蜂主题商品",
+      "Yurushito bee-motif goods",
+      "ゆるしと蜂モチーフグッズ",
+      "Yurushito 벌 모티프 굿즈",
+      "Productos Yurushito de abeja",
+      "Produits Yurushito abeille"
+    ],
+    "gal24": [
+      "店內商品層架",
+      "店內商品層架",
+      "店内商品层架",
+      "Store goods shelves",
+      "店内グッズ棚",
+      "매장 굿즈 선반",
+      "Estanterías de productos",
+      "Étagères de produits"
+    ],
+    "gal25": [
+      "六角形層架與野呂陽菜",
+      "六角形層架與野呂陽菜",
+      "六角形层架与野吕阳菜",
+      "Hexagonal shelves with Hina Noro",
+      "六角形シェルフと野呂陽菜",
+      "육각형 선반과 노로 히나",
+      "Estanterías hexagonales con Hina Noro",
+      "Étagères hexagonales avec Hina Noro"
+    ],
+    "gal26": [
+      "手持 Ojaga Design 皮革鑰匙扣",
+      "手持 Ojaga Design 皮革鑰匙扣",
+      "手持 Ojaga Design 皮革钥匙扣",
+      "Holding Ojaga Design leather key holders",
+      "オジャガデザインレザーキーホルダーを持つ手",
+      "오자가 디자인 가죽 키홀더를 든 손",
+      "Sosteniendo llaveros de cuero Ojaga Design",
+      "Tenant des porte-clés en cuir Ojaga Design"
+    ],
+    "gal27": [
+      "野呂陽菜看櫥窗領帶",
+      "野呂陽菜看櫥窗領帶",
+      "野吕阳菜看橱窗领带",
+      "Hina Noro looking at showcase neckties",
+      "ショーケースのネクタイを見る野呂陽菜",
+      "쇼케이스 넥타이를 보는 노로 히나",
+      "Hina Noro mirando corbatas en vitrina",
+      "Hina Noro regardant les cravates en vitrine"
+    ],
+    "gal28": [
+      "櫥窗領帶陳列",
+      "櫥窗領帶陳列",
+      "橱窗领带陈列",
+      "Showcase neckties display",
+      "ショーケースのネクタイ陳列",
+      "쇼케이스 넥타이 진열",
+      "Corbatas en vitrina",
+      "Cravates en vitrine"
+    ],
+    "gal29": [
+      "手持領帶特寫",
+      "手持領帶特寫",
+      "手持领带特写",
+      "Holding neckties close-up",
+      "ネクタイを持つ手のアップ",
+      "넥타이를 든 손 클로즈업",
+      "Sosteniendo corbatas, primer plano",
+      "Tenant des cravates, gros plan"
+    ],
+    "gal30": [
+      "2020年日曆商品",
+      "2020年日曆商品",
+      "2020年日历商品",
+      "2020 calendar goods",
+      "2020年カレンダーグッズ",
+      "2020년 캘린더 굿즈",
+      "Calendarios 2020",
+      "Calendriers 2020"
+    ],
+    "gal31": [
+      "2020年手帳內頁",
+      "2020年手帳內頁",
+      "2020年手帐内页",
+      "2020 planner pages",
+      "2020年手帳の中身",
+      "2020년 수첩 내부",
+      "Páginas de la agenda 2020",
+      "Pages de l'agenda 2020"
+    ],
+    "gal32": [
+      "冬季禮物迷你透明文件夾",
+      "冬季禮物迷你透明文件夾",
+      "冬季礼物迷你透明文件夹",
+      "Winter gift mini clear files",
+      "ウィンターギフトのミニクリアファイル",
+      "윈터 기프트 미니 클리어파일",
+      "Minicarpetas transparentes de regalo de invierno",
+      "Mini-chemises transparentes cadeau d'hiver"
+    ],
+    "gal33": [
+      "收銀台與野呂陽菜",
+      "收銀台與野呂陽菜",
+      "收银台与野吕阳菜",
+      "Cashier counter with Hina Noro",
+      "レジカウンターと野呂陽菜",
+      "계산대와 노로 히나",
+      "Mostrador de caja con Hina Noro",
+      "Comptoir de caisse avec Hina Noro"
+    ],
+    "gal34": [
+      "野呂陽菜與庵野秀明簽名色紙",
+      "野呂陽菜與庵野秀明簽名色紙",
+      "野吕阳菜与庵野秀明签名色纸",
+      "Hina Noro with Hideaki Anno signed shikishi",
+      "庵野秀明サイン色紙と野呂陽菜",
+      "안노 히데아키 사인 색지와 노로 히나",
+      "Hina Noro con shikishi firmado por Hideaki Anno",
+      "Hina Noro avec le shikishi signé par Hideaki Anno"
+    ],
+    "gal35": [
+      "店內入口與花籃",
+      "店內入口與花籃",
+      "店内入口与花篮",
+      "Store entrance and flowers",
+      "店内入口とお花",
+      "매장 입구와 꽃",
+      "Entrada de la tienda y flores",
+      "Entrée de la boutique et fleurs"
+    ],
+    "gal36": [
+      "新宿 Marui Annex 外觀與野呂陽菜",
+      "新宿 Marui Annex 外觀與野呂陽菜",
+      "新宿 Marui Annex 外观与野吕阳菜",
+      "Shinjuku Marui Annex exterior with Hina Noro",
+      "新宿マルイアネックス外観と野呂陽菜",
+      "신주쿠 마루이 아넥스 외관과 노로 히나",
+      "Exterior de Shinjuku Marui Annex con Hina Noro",
+      "Extérieur de Shinjuku Marui Annex avec Hina Noro"
+    ],
+    "gal37": [
+      "店長與野呂陽菜在店舖標誌前",
+      "店長與野呂陽菜在店舖標誌前",
+      "店长与野吕阳菜在店舖标志前",
+      "Store manager and Hina Noro by store sign",
+      "店舗ロゴ前の店長と野呂陽菜",
+      "매장 로고 앞 점장과 노로 히나",
+      "Gerente y Hina Noro junto al letrero",
+      "Gérant et Hina Noro devant l'enseigne"
+    ],
+    "gal38": [
+      "野呂陽菜戴第4使徒帽",
+      "野呂陽菜戴第4使徒帽",
+      "野吕阳菜戴第4使徒帽",
+      "Hina Noro wearing Fourth Angel hat",
+      "第4の使徒着ぐるみ帽子を被った野呂陽菜",
+      "제4사도 모자를 쓴 노로 히나",
+      "Hina Noro con gorro del Cuarto Ángel",
+      "Hina Noro portant le chapeau du Quatrième Ange"
+    ],
+    "gal39": [
+      "野呂陽菜展示白色 T 恤",
+      "野呂陽菜展示白色 T 恤",
+      "野吕阳菜展示白色 T 恤",
+      "Hina Noro showing white T-shirt",
+      "白Tシャツを見せる野呂陽菜",
+      "흰 티셔츠를 보여주는 노로 히나",
+      "Hina Noro mostrando camiseta blanca",
+      "Hina Noro montrant un T-shirt blanc"
+    ]
+  },
+  "related": [
+    "collab:b12"
   ],
-  "full": [
-   "<h4>概要</h4><p>官方記者野呂陽菜走訪新宿 Marui Annex 1樓第5間實體店，介紹 5108 聯動項鍊、津輕玻璃、Kogin刺繡與8周年商品。</p><h4>詳情</h4><p>店內另有 Ojaga Design 皮革鑰匙扣、多款領帶、2020日曆手帳與庵野導演簽名色紙；冬季禮物展銷至12月31日，每3,000日圓含稅贈迷你文件夾。</p>",
-   "<h4>概要</h4><p>官方記者野呂陽菜走訪新宿 Marui Annex 1樓第5間實體店，介紹 5108 聯動項鍊、津輕玻璃、Kogin刺繡同8周年商品。</p><h4>詳情</h4><p>店內另有 Ojaga Design 皮革鑰匙扣、多款領帶、2020日曆手帳同庵野導演簽名色紙；冬季禮物展銷至12月31日，每3,000日圓含稅贈迷你文件夾。</p>",
-   "<h4>概要</h4><p>官方记者野吕阳菜走访新宿 Marui Annex 1楼第5间实体店，介绍 5108 联动项链、津轻玻璃、Kogin刺绣与8周年商品。</p><h4>详情</h4><p>店内另有 Ojaga Design 皮革钥匙扣、多款领带、2020日历手帐与庵野导演签名色纸；冬季礼物展销至12月31日，每3,000日元含税赠迷你文件夹。</p>",
-   "<h4>Overview</h4><p>Reporter Hina Noro visited the fifth physical store at Shinjuku Marui Annex 1F, covering 5108 collaboration necklaces, Tsugaru glass, Kogin embroidery and eighth-anniversary goods.</p><h4>Details</h4><p>Also Ojaga Design leather keychains, many ties, 2020 calendars and planners and Anno's signed shikishi; winter gift fair to 31 December gave a mini clear file per ¥3,000 including tax.</p>",
-   "<h4>概要</h4><p>公式レポーター野呂陽菜が新宿マルイアネックス1Fの5つ目のリアルストアを訪れ、5108コラボネックレス、津軽びいどろ、こぎん刺し、8周年グッズを紹介した。</p><h4>詳細</h4><p>オジャガデザイン革キーホルダー、豊富なネクタイ、2020カレンダー・手帳、庵野監督サイン色紙もあり、ウインターギフトフェアは12月31日まで税込3,000円ごとにミニクリアファイル。</p>",
-   "<h4>개요</h4><p>공식 리포터 노로 히나가 신주쿠 마루이 아넥스 1층 다섯 번째 실매장을 방문해 5108 콜라보 목걸이, 쓰가루 유리, 고긴 자수, 8주년 굿즈를 소개했다.</p><h4>상세</h4><p>오자가 디자인 가죽 키홀더, 다양한 넥타이, 2020 달력·수첩, 안노 감독 사인 색지도 있으며 윈터 기프트 페어는 12월 31일까지 세금 포함 3,000엔마다 미니 클리어 파일.</p>",
-   "<h4>Resumen</h4><p>Hina Noro visitó la quinta tienda física en Shinjuku Marui Annex 1F, con collares 5108, cristal Tsugaru, bordado Kogin y productos del octavo aniversario.</p><h4>Detalles</h4><p>También llaveros de cuero Ojaga Design, muchas corbatas, calendarios y agendas 2020 y shikishi firmado por Anno; feria hasta el 31 de diciembre con mini carpeta por 3.000 yenes con impuestos.</p>",
-   "<h4>Aperçu</h4><p>Hina Noro a visité la cinquième boutique au Shinjuku Marui Annex 1F : colliers 5108, verre Tsugaru, broderie Kogin et produits du huitième anniversaire.</p><h4>Détails</h4><p>Aussi porte-clés cuir Ojaga Design, nombreuses cravates, calendriers et agendas 2020 et shikishi signé Anno ; foire jusqu'au 31 décembre, mini pochette par 3 000 yens taxes comprises.</p>"
+  "images": [
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d7973a54074d5bae9eaef5809ca15b4b.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d50273700ffeb43d143b6b9b57e46d91.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a517f8ac68bc34995169f802d46ceb24.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-044ef7be73c7d09bacea4040c3e2fa5f.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0b1316a7d6476742e129c73ce5f436df.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a207ceef2db4bfa6ba7b80918f33d182.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74cad77f221366e035d8c76c61ca1de9.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-899d4a28faa1499c4b4dc3dd2e8b2130.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2b90056ff622c23bb056cf9b5497fee.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-45845f6fce7369d751ee7e22dbde7c32.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d70c2511ad3697ae4a66b8d1e977c3ac.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ae05f7ead19c06db1a2d3fbc9d5e44ea.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a283891fbd9bea1a6a49e05e1b515551.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b547e95efdbe24ffe2502b5c63a4dfae.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0916a939189899fb6a307ef467d582ba.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8f66ff70c816c61412f87bc52b8eece2.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-752aff4c97d2b6b2ca8c440d3e8ea315.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0bd1a19406f93830075e383f31993efd.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac0931f634cd36a74374fe9f831ee22c.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-11ba5c4157ec1da823c702dde15b40b6.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-653d1393c2442c65e3905a7a064f809d.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-10d5fb5c8e4dce33377998092c00287a.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5ad330eff10708662ba740abd8cc37e3.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-37a6f579fb169f5f6c531bdc9b0521d6.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2b680b59efd317fa92eb8e20d8ea5223.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6a4c8e18b5cc6aff37f9fc4662faddce.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-70b95e4f60f43570f8eb70bab8d60599.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b064f497c1c2ede8c46c1742c010f385.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5055c59af60d5e8b725467cfcd1a42a0.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4986b110737061b762bd0c36d5181ced.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-453fa28ec243b50694a10a22a9f311fc.webp",
+      "altKey": "gal31"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6cadd6b02bb324a94cf8c6a0fa192037.webp",
+      "altKey": "gal32"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-92395162624e7b8ffbf9350f591820aa.webp",
+      "altKey": "gal33"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-812b6787674c7a5d82216e0a5b8c4661.webp",
+      "altKey": "gal34"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eac3ad8f5dbd7b24331d8bb07ac65241.webp",
+      "altKey": "gal35"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-052234721018d2a41669fe54ef3e8052.webp",
+      "altKey": "gal36"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-72d4360f55ec6550c701695b14a204e6.webp",
+      "altKey": "gal37"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5c3ffad3a39cef9025f23dc52817ef7e.webp",
+      "altKey": "gal38"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-55ebfc313261400bd0b0f43941832150.webp",
+      "altKey": "gal39"
+    }
   ],
-  "d": [
-   "官方記者野呂陽菜走訪新宿 Marui Annex 1樓第5間實體店，介紹 5108 聯動項鍊、津輕玻璃、Kogin刺繡與8周年商品。",
-   "官方記者野呂陽菜走訪新宿 Marui Annex 1樓第5間實體店，介紹 5108 聯動項鍊、津輕玻璃、Kogin刺繡同8周年商品。",
-   "官方记者野吕阳菜走访新宿 Marui Annex 1楼第5间实体店，介绍 5108 联动项链、津轻玻璃、Kogin刺绣与8周年商品。",
-   "Reporter Hina Noro visited the fifth physical store at Shinjuku Marui Annex 1F, covering 5108 collaboration necklaces, Tsugaru glass, Kogin embroidery and eighth-anniversary goods.",
-   "公式レポーター野呂陽菜が新宿マルイアネックス1Fの5つ目のリアルストアを訪れ、5108コラボネックレス、津軽びいどろ、こぎん刺し、8周年グッズを紹介した。",
-   "공식 리포터 노로 히나가 신주쿠 마루이 아넥스 1층 다섯 번째 실매장을 방문해 5108 콜라보 목걸이, 쓰가루 유리, 고긴 자수, 8주년 굿즈를 소개했다.",
-   "Hina Noro visitó la quinta tienda física en Shinjuku Marui Annex 1F, con collares 5108, cristal Tsugaru, bordado Kogin y productos del octavo aniversario.",
-   "Hina Noro a visité la cinquième boutique au Shinjuku Marui Annex 1F : colliers 5108, verre Tsugaru, broderie Kogin et produits du huitième anniversaire."
-  ],
-  "p1": [
-   "日期／期間：2019-12-28",
-   "日期／期間：2019-12-28",
-   "日期／期间：2019-12-28",
-   "Date / Period: 2019-12-28",
-   "日付・期間：2019-12-28",
-   "날짜·기간：2019-12-28",
-   "Fecha / periodo: 2019-12-28",
-   "Date / période: 2019-12-28"
-  ]
- }
+  "coverage": {
+    "sourceImages": 40,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

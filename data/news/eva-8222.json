@@ -3,7 +3,7 @@
   "publishedAt": "2020-02-07",
   "publishedStatus": "confirmed",
   "eventPeriod": null,
-  "releaseAt": "2020-06-26",
+  "releaseAt": null,
   "sources": [
     {
       "href": "https://www.eva-info.jp/8222",
@@ -15,8 +15,8 @@
   "regions": [
     "jp"
   ],
-  "search": "愛藏版《新世紀福音戰士》發售決定，事前預約接受中 Collector's Edition Neon Genesis Evangelion Manga Announced 愛蔵版「新世紀エヴァンゲリオン」発売決定、事前予約受付中|cat.news",
-  "image": null,
+  "search": "愛蔵版 愛藏版 新世紀エヴァンゲリオン Neon Genesis Evangelion 貞本義行 Yoshiyuki Sadamoto KADOKAWA 漫画 漫畫 manga A5 ポストカードブック サイン色紙 アクリルスタンド |cat.news",
+  "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8cd705c170d70ea468381e2944bcea5b.webp",
   "link": "https://www.eva-info.jp/8222",
   "source": "EVA INFO JP",
   "i18n": {
@@ -31,57 +31,74 @@
       "7 févr. 2020"
     ],
     "t": [
-      "愛藏版《新世紀福音戰士》發售決定，事前預約接受中",
-      "愛藏版《新世紀福音戰士》發售決定，事前預約接受中",
-      "爱藏版《新世纪福音战士》发售决定，事前预约接受中",
-      "Collector's Edition Neon Genesis Evangelion Manga Announced",
-      "愛蔵版「新世紀エヴァンゲリオン」発売決定、事前予約受付中",
-      "애장판 「신세기 에반게리온」 발매 결정, 사전 예약 접수 중",
-      "Edición coleccionista del manga Neon Genesis Evangelion",
-      "Édition collector du manga Neon Genesis Evangelion"
+      "愛藏版《新世紀福音戰士》全7卷2020年2月7日公布，原定6月26日起刊行、事前預約開始",
+      "愛藏版《新世紀福音戰士》全7卷2020年2月7日公布，原定6月26日起刊行、事前預約開始",
+      "爱藏版《新世纪福音战士》全7卷2020年2月7日公布，原定6月26日起刊行、事前预约开始",
+      "Collector's Edition Neon Genesis Evangelion manga announced 7 Feb 2020, planned from 26 June, preorders open",
+      "愛蔵版『新世紀エヴァンゲリオン』全7巻、2020年2月7日発表・6月26日刊行予定、事前予約開始",
+      "애장판 신세기 에반게리온 전7권, 2020년 2월 7일 발표·6월 26일 간행 예정, 사전예약 시작",
+      "Edición coleccionista de Neon Genesis Evangelion anunciada el 7 feb 2020, prevista desde el 26 jun, reservas abiertas",
+      "Édition collector Neon Genesis Evangelion annoncée le 7 févr. 2020, prévue dès le 26 juin, précommandes ouvertes"
     ],
     "short": [
-      "KADOKAWA 全7卷A5判，6月26日起連續3個月刊行，全新封面每卷附特典，預約中。",
-      "KADOKAWA 全7卷A5判，6月26日起連續3個月刊行，全新封面每卷附特典，預約中。",
-      "KADOKAWA 全7卷A5判，6月26日起连续3个月刊行，全新封面每卷附特典，预约中。",
-      "Kadokawa, seven A5 volumes from 26 June over three months, new covers, bonuses.",
-      "KADOKAWA全7巻A5判、6月26日から3ヶ月連続、描きおろし表紙・各巻特典、予約中。",
-      "KADOKAWA 전 7권 A5판, 6월 26일부터 3개월 연속, 새 표지·각권 특전, 예약 중.",
-      "Kadokawa, siete volúmenes A5 desde el 26 jun, portadas nuevas y extras.",
-      "Kadokawa, sept volumes A5 dès le 26 juin, couvertures inédites et bonus."
+      "KADOKAWA 全7卷A5判，每卷收錄原2卷、新繪封面附特典，原定2020年6月26日起連續3個月刊行；其後延期。",
+      "KADOKAWA 全7卷A5判，每卷收錄原2卷、新繪封面附特典，原定2020年6月26日起連續3個月刊行；其後延期。",
+      "KADOKAWA 全7卷A5判，每卷收录原2卷、新绘封面附特典，原定2020年6月26日起连续3个月刊行；其后延期。",
+      "KADOKAWA, 7 A5 volumes each collecting two original volumes, new covers with bonuses, planned monthly from 26 June 2020; later postponed.",
+      "KADOKAWA、全7巻A5判、各巻2巻分収録・描きおろしカバー・特典付き、2020年6月26日から3ヶ月連続予定。後に延期。",
+      "KADOKAWA, 전7권 A5판, 각 권 2권분 수록·신규 표지·특전, 2020년 6월 26일부터 3개월 연속 예정. 이후 연기.",
+      "KADOKAWA, 7 volúmenes A5 con dos tomos cada uno, portadas nuevas con extras, previstos desde el 26 jun 2020; luego aplazados.",
+      "KADOKAWA, 7 volumes A5 reprenant chacun deux tomes, nouvelles couvertures avec bonus, prévus dès le 26 juin 2020 ; reportés ensuite."
     ],
     "full": [
-      "<h4>概要</h4><p>KADOKAWA 宣布貞本義行漫畫《新世紀福音戰士》愛藏版（原作 Khara）發售，事前預約接受中。原作漫畫全14卷完結，累計2,500萬冊；愛藏版每卷收錄2卷內容，全7卷A5判，封面全為全新繪製，每卷附特典，連續3個月刊行。</p><h4>詳情</h4><p>2020年6月26日發售第1至3卷：特典分別為明信片書、綾波麗簽名色紙、惣流·明日香·蘭格雷簽名色紙（色紙約15×13.5厘米，印刷貞本手繪插畫、留言與簽名）。7月27日第4、5卷：畫集 Part I（A5約50頁）、真嗣與薰簽名色紙。8月26日第6、7卷：畫集 Part II、真嗣麗明日香薰亞加力立牌（使用愛藏版封面）。</p>",
-      "<h4>概要</h4><p>KADOKAWA 宣布貞本義行漫畫《新世紀福音戰士》愛藏版（原作 Khara）發售，事前預約接受中。原作漫畫全14卷完結，累計2,500萬冊；愛藏版每卷收錄2卷內容，全7卷A5判，封面全係全新繪製，每卷附特典，連續3個月刊行。</p><h4>詳情</h4><p>2020年6月26日發售第1至3卷：特典分別係明信片書、綾波麗簽名色紙、惣流·明日香·蘭格雷簽名色紙（色紙約15×13.5厘米，印刷貞本手繪插畫、留言同簽名）。7月27日第4、5卷：畫集 Part I（A5約50頁）、真嗣同薰簽名色紙。8月26日第6、7卷：畫集 Part II、真嗣麗明日香薰亞加力立牌（使用愛藏版封面）。</p>",
-      "<h4>概要</h4><p>KADOKAWA 宣布贞本义行漫画《新世纪福音战士》爱藏版（原作 Khara）发售，事前预约接受中。原作漫画全14卷完结，累计2,500万册；爱藏版每卷收录2卷内容，全7卷A5判，封面全为全新绘制，每卷附特典，连续3个月刊行。</p><h4>详情</h4><p>2020年6月26日发售第1至3卷：特典分别为明信片书、绫波丽签名色纸、惣流·明日香·兰格雷签名色纸（色纸约15×13.5厘米，印刷贞本手绘插画、留言与签名）。7月27日第4、5卷：画集 Part I（A5约50页）、真嗣与薰签名色纸。8月26日第6、7卷：画集 Part II、真嗣丽明日香薰亚克力立牌（使用爱藏版封面）。</p>",
-      "<h4>Overview</h4><p>Kadokawa announced a collector's edition of Yoshiyuki Sadamoto's Neon Genesis Evangelion manga (original work Khara), with advance reservations open. The manga ended at 14 volumes with 25 million copies; the collector's edition collects two volumes each in seven A5 volumes with all-new covers and a bonus per volume, over three consecutive months.</p><h4>Details</h4><p>Volumes 1–3 on 26 June 2020 included a postcard book, a Rei Ayanami signed shikishi and an Asuka Soryu Langley signed shikishi (about 15×13.5 cm, printed Sadamoto art, message and signature). Volumes 4–5 on 27 July included art book Part I (A5, about 50 pages) and a Shinji and Kaworu shikishi. Volumes 6–7 on 26 August included art book Part II and an acrylic stand of Shinji, Rei, Asuka and Kaworu using the collector's covers.</p>",
-      "<h4>概要</h4><p>KADOKAWAより貞本義行漫画・カラー原作「【愛蔵版】新世紀エヴァンゲリオン」の発売が決定し事前予約受付中となった。完結14巻累計2500万部のコミックを2巻ずつ収録した全7巻A5判で、表紙は全て描きおろし、各巻グッズ付きプレミアム仕様、3ヶ月連続刊行予定。</p><h4>詳細</h4><p>2020年6月26日に1～3巻で特典はポストカードブック、綾波レイサイン色紙、惣流・アスカ・ラングレーサイン色紙（約15×13.5cm、貞本直筆イラスト・メッセージ・サイン印刷）。7月27日に4・5巻でイラスト集Part.I（A5約50ページ）、シンジ＆カヲル色紙。8月26日に6・7巻でイラスト集Part.II、愛蔵版カバー使用のシンジ・レイ・アスカ・カヲルアクリルスタンドが付属した。</p>",
-      "<h4>개요</h4><p>KADOKAWA에서 사다모토 요시유키 만화·카라 원작 「애장판 신세기 에반게리온」 발매가 결정돼 사전 예약 접수 중이 됐다. 완결 14권 누적 2,500만 부 코믹을 2권씩 수록한 전 7권 A5판으로 표지는 모두 새로 그렸고 각권 굿즈 포함 프리미엄 사양, 3개월 연속 간행 예정.</p><h4>상세</h4><p>2020년 6월 26일 1~3권 특전은 엽서북, 아야나미 레이 사인 색지, 소류 아스카 랑그레이 사인 색지(약 15×13.5cm, 사다모토 직필 일러스트·메시지·사인 인쇄). 7월 27일 4·5권은 일러스트집 Part.I(A5 약 50페이지), 신지·카오루 색지. 8월 26일 6·7권은 일러스트집 Part.II, 애장판 표지 사용 신지·레이·아스카·카오루 아크릴 스탠드가 부속됐다.</p>",
-      "<h4>Resumen</h4><p>Kadokawa anunció edición coleccionista del manga Neon Genesis Evangelion de Yoshiyuki Sadamoto (obra original Khara), reservas abiertas. Manga cerrado en 14 volúmenes y 25 millones de copias; edición en siete volúmenes A5 con dos tomos cada uno, portadas nuevas y extra por volumen, tres meses seguidos.</p><h4>Detalles</h4><p>Volúmenes 1–3 el 26 de junio de 2020: libro de postales, shikishi firmado Rei Ayanami y Asuka Soryu Langley (unos 15×13,5 cm, arte, mensaje y firma impresos). Volúmenes 4–5 el 27 de julio: libro de arte Parte I (A5, unas 50 páginas) y shikishi Shinji-Kaworu. Volúmenes 6–7 el 26 de agosto: arte Parte II y stand acrílico de Shinji, Rei, Asuka y Kaworu con portadas coleccionista.</p>",
-      "<h4>Aperçu</h4><p>Kadokawa a annoncé l'édition collector du manga Neon Genesis Evangelion de Yoshiyuki Sadamoto (œuvre originale Khara), réservations ouvertes. Manga terminé en 14 volumes, 25 millions d'exemplaires ; édition en sept volumes A5 de deux tomes chacun, couvertures inédites et bonus par volume, trois mois consécutifs.</p><h4>Détails</h4><p>Volumes 1–3 le 26 juin 2020 : livre de cartes postales, shikishi signé Rei Ayanami et Asuka Soryu Langley (environ 15×13,5 cm, art, message et signature imprimés). Volumes 4–5 le 27 juillet : artbook Partie I (A5, environ 50 pages) et shikishi Shinji-Kaworu. Volumes 6–7 le 26 août : artbook Partie II et stand acrylique Shinji, Rei, Asuka et Kaworu aux couvertures collector.</p>"
+      "<h4>概要</h4><p>KADOKAWA 於2020年2月7日（星期五）公布，貞本義行漫畫、原作 Khara 的《【愛藏版】新世紀福音戰士》原定2020年6月26日（星期五）發售並接受事前預約。原漫畫全14卷完結、累計2,500萬冊；愛藏版每卷收錄原2卷內容，全7卷、A5判、封面全為新繪，原定連續3個月刊行，每卷附特典商品。</p><h4>詳情</h4><p>原定2020年6月26日（星期五）：第1卷附明信片冊（貞本義行插畫，可作插畫集或明信片）；第2卷附綾波麗簽名色紙；第3卷附惣流・明日香・蘭格雷簽名色紙，色紙均約15×13.5cm，印有貞本義行親筆插畫、留言與簽名。原定7月27日（星期一）：第4卷附插畫集 Part.I（A5判約50頁）；第5卷附碇真嗣與渚薰簽名色紙（約15×13.5cm）。原定8月26日（星期三）：第6卷附插畫集 Part.II（A5判約50頁）；第7卷附真嗣、麗、明日香、薰亞加力立牌（使用愛藏版封面）。本公告未列各卷售價。</p><h4>相關資訊</h4><p>後續：刊行其後延期，2020年9月16日公布新發售日並公開1至3卷封面，見<a href=\"/news/collectors-edition-neon-genesis-evangelion-release-dates-set-covers-13-revealed/\">愛藏版發售日決定</a>；故本記錄 releaseAt 不再填原定6月26日。特設頁 promo.kadokawa.co.jp/eva 現為後續更新頁（2026年12月27日查閱）。</p>",
+      "<h4>概要</h4><p>KADOKAWA 於2020年2月7日（星期五）公布，貞本義行漫畫、原作 Khara 的《【愛藏版】新世紀福音戰士》原定2020年6月26日（星期五）發售並接受事前預約。原漫畫全14卷完結、累計2,500萬冊；愛藏版每卷收錄原2卷內容，全7卷、A5判、封面全為新繪，原定連續3個月刊行，每卷附特典商品。</p><h4>詳情</h4><p>原定2020年6月26日（星期五）：第1卷附明信片冊（貞本義行插畫，可作插畫集或明信片）；第2卷附綾波麗簽名色紙；第3卷附惣流・明日香・蘭格雷簽名色紙，色紙均約15×13.5cm，印有貞本義行親筆插畫、留言與簽名。原定7月27日（星期一）：第4卷附插畫集 Part.I（A5判約50頁）；第5卷附碇真嗣與渚薰簽名色紙（約15×13.5cm）。原定8月26日（星期三）：第6卷附插畫集 Part.II（A5判約50頁）；第7卷附真嗣、麗、明日香、薰亞加力立牌（使用愛藏版封面）。本公告未列各卷售價。</p><h4>相關資訊</h4><p>後續：刊行其後延期，2020年9月16日公布新發售日並公開1至3卷封面，見<a href=\"/news/collectors-edition-neon-genesis-evangelion-release-dates-set-covers-13-revealed/\">愛藏版發售日決定</a>；故本記錄 releaseAt 不再填原定6月26日。特設頁 promo.kadokawa.co.jp/eva 現為後續更新頁（2026年12月27日查閱）。</p>",
+      "<h4>概要</h4><p>KADOKAWA 于2020年2月7日（星期五）公布，贞本义行漫画、原作 Khara 的《【爱藏版】新世纪福音战士》原定2020年6月26日（星期五）发售并接受事前预约。原漫画全14卷完结、累计2,500万册；爱藏版每卷收录原2卷内容，全7卷、A5判、封面全为新绘，原定连续3个月刊行，每卷附特典商品。</p><h4>详情</h4><p>原定2020年6月26日（星期五）：第1卷附明信片册（贞本义行插画，可作插画集或明信片）；第2卷附绫波丽签名色纸；第3卷附惣流・明日香・兰格雷签名色纸，色纸均约15×13.5cm，印有贞本义行亲笔插画、留言与签名。原定7月27日（星期一）：第4卷附插画集 Part.I（A5判约50页）；第5卷附碇真嗣与渚薰签名色纸（约15×13.5cm）。原定8月26日（星期三）：第6卷附插画集 Part.II（A5判约50页）；第7卷附真嗣、丽、明日香、薰亚加力立牌（使用爱藏版封面）。本公告未列各卷售价。</p><h4>相关信息</h4><p>后续：刊行其后延期，2020年9月16日公布新发售日并公开1至3卷封面，见<a href=\"/news/collectors-edition-neon-genesis-evangelion-release-dates-set-covers-13-revealed/\">爱藏版发售日决定</a>；故本记录 releaseAt 不再填原定6月26日。特设页 promo.kadokawa.co.jp/eva 现为后续更新页（2026年12月27日查阅）。</p>",
+      "<h4>Overview</h4><p>KADOKAWA announced on Friday 7 February 2020 that the Collector's Edition of Yoshiyuki Sadamoto's Neon Genesis Evangelion manga (original work: Khara) was planned for Friday 26 June 2020 with preorders open. The manga had ended at 14 volumes with 25 million copies; the edition collects two original volumes per book, seven A5 volumes with all-new covers over three consecutive months, each with a bonus item.</p><h4>Details</h4><p>Planned Friday 26 June 2020: volume 1 with a postcard book of Sadamoto illustrations; volume 2 with a Rei Ayanami signed shikishi; volume 3 with a Soryu Asuka Langley signed shikishi, each about 15×13.5cm printed with Sadamoto's hand-drawn art, message and signature. Planned Monday 27 July: volume 4 with Illustration Collection Part I (A5, about 50 pages); volume 5 with Shinji Ikari and Kaworu Nagisa signed shikishi (about 15×13.5cm). Planned Wednesday 26 August: volume 6 with Illustration Collection Part II (A5, about 50 pages); volume 7 with acrylic stands of Shinji, Rei, Asuka and Kaworu using the edition covers. No prices were listed in this announcement.</p><h4>Related</h4><p>Later publication was postponed; new dates and covers for volumes 1–3 were announced on 16 September 2020, see <a href=\"/news/collectors-edition-neon-genesis-evangelion-release-dates-set-covers-13-revealed/\">Collector's Edition release dates set</a>, so releaseAt no longer carries the planned 26 June. The special page promo.kadokawa.co.jp/eva now shows later updates (checked 27 December 2026).</p>",
+      "<h4>概要</h4><p>KADOKAWAが2020年2月7日（金）に発表。貞本義行漫画・原作カラーの『【愛蔵版】新世紀エヴァンゲリオン』は2020年6月26日（金）発売予定で事前予約受付中だった。完結14巻・累計2500万部、愛蔵版は2巻分を1冊に収録した全7巻A5判、カバーは全て描きおろし、3ヶ月連続刊行予定、各巻グッズ付き。</p><h4>詳細</h4><p>2020年6月26日（金）予定：第1巻ポストカードブック（貞本義行イラスト）、第2巻サイン色紙＜綾波レイ＞、第3巻サイン色紙＜惣流・アスカ・ラングレー＞、色紙は約15×13.5cmで直筆イラスト・メッセージ・サイン印刷。7月27日（月）予定：第4巻イラスト集Part.I（A5判約50ページ）、第5巻サイン色紙＜碇シンジ＆渚カヲル＞（約15×13.5cm）。8月26日（水）予定：第6巻イラスト集Part.II（A5判約50ページ）、第7巻アクリルスタンド＜シンジ、レイ、アスカ、カヲル＞（愛蔵版カバー使用）。本発表に価格未掲載。</p><h4>関連情報</h4><p>その後刊行延期となり、2020年9月16日に新発売日と1〜3巻カバーが発表された。<a href=\"/news/collectors-edition-neon-genesis-evangelion-release-dates-set-covers-13-revealed/\">愛蔵版発売日決定</a>参照。そのためreleaseAtに当初の6月26日は入れない。特設ページ promo.kadokawa.co.jp/eva は現在後続更新ページ（2026年12月27日確認）。</p>",
+      "<h4>개요</h4><p>KADOKAWA가 2020년 2월 7일(금) 발표했다. 사다모토 요시유키 만화·원작 카라의 애장판 신세기 에반게리온은 2020년 6월 26일(금) 발매 예정으로 사전예약 중이었다. 완결 14권·누계 2,500만 부, 애장판은 2권분을 1책에 수록한 전7권 A5판, 표지 전부 신규, 3개월 연속 간행 예정, 각 권 굿즈 포함.</p><h4>상세</h4><p>2020년 6월 26일(금) 예정: 1권 엽서북(사다모토 일러스트), 2권 아야나미 레이 사인 색지, 3권 소류 아스카 랑그레이 사인 색지, 색지는 약 15×13.5cm에 직필 일러스트·메시지·사인 인쇄. 7월 27일(월) 예정: 4권 일러스트집 Part.I(A5 약 50쪽), 5권 이카리 신지&나기사 카오루 사인 색지(약 15×13.5cm). 8월 26일(수) 예정: 6권 일러스트집 Part.II(A5 약 50쪽), 7권 신지·레이·아스카·카오루 아크릴 스탠드(애장판 표지 사용). 발표에 가격 없음.</p><h4>관련 정보</h4><p>이후 간행이 연기돼 2020년 9월 16일 새 발매일과 1~3권 표지가 발표됐다. <a href=\"/news/collectors-edition-neon-genesis-evangelion-release-dates-set-covers-13-revealed/\">애장판 발매일 결정</a> 참조. 그래서 releaseAt에 당초 6월 26일을 넣지 않는다. 특설 페이지 promo.kadokawa.co.jp/eva는 현재 후속 업데이트 페이지다(2026년 12월 27일 확인).</p>",
+      "<h4>Resumen</h4><p>KADOKAWA anunció el viernes 7 de febrero de 2020 la edición coleccionista del manga Neon Genesis Evangelion de Yoshiyuki Sadamoto (obra original: Khara), prevista para el viernes 26 de junio de 2020 con reservas abiertas. El manga cerró con 14 volúmenes y 25 millones de copias; la edición reúne dos tomos por libro, siete volúmenes A5 con portadas nuevas en tres meses seguidos, cada uno con extra.</p><h4>Detalles</h4><p>Previsto el viernes 26 de junio de 2020: volumen 1 con libro de postales de Sadamoto; volumen 2 con shikishi firmado de Rei Ayanami; volumen 3 con shikishi firmado de Soryu Asuka Langley, de unos 15×13,5 cm con dibujo, mensaje y firma impresos. Lunes 27 de julio: volumen 4 con Colección de ilustraciones Parte I (A5, unas 50 páginas); volumen 5 con shikishi firmado de Shinji Ikari y Kaworu Nagisa (15×13,5 cm). Miércoles 26 de agosto: volumen 6 con Parte II (A5, unas 50 páginas); volumen 7 con soportes acrílicos de Shinji, Rei, Asuka y Kaworu con las portadas. Sin precios en este anuncio.</p><h4>Relacionado</h4><p>La publicación se aplazó; el 16 de septiembre de 2020 se anunciaron nuevas fechas y portadas de los volúmenes 1–3, véase <a href=\"/news/collectors-edition-neon-genesis-evangelion-release-dates-set-covers-13-revealed/\">fechas de la edición coleccionista</a>, por lo que releaseAt ya no lleva el 26 de junio previsto. La página especial promo.kadokawa.co.jp/eva muestra ahora novedades posteriores (27 dic 2026).</p>",
+      "<h4>Aperçu</h4><p>KADOKAWA a annoncé le vendredi 7 février 2020 l'édition collector du manga Neon Genesis Evangelion de Yoshiyuki Sadamoto (œuvre originale : Khara), prévue le vendredi 26 juin 2020, précommandes ouvertes. Manga terminé en 14 volumes, 25 millions d'exemplaires ; édition en sept volumes A5 reprenant deux tomes chacun, couvertures inédites, trois mois de suite, bonus à chaque volume.</p><h4>Détails</h4><p>Prévu le vendredi 26 juin 2020 : volume 1 avec livre de cartes postales de Sadamoto ; volume 2 avec shikishi signé Rei Ayanami ; volume 3 avec shikishi signé Soryu Asuka Langley, environ 15×13,5 cm, dessin, message et signature imprimés. Lundi 27 juillet : volume 4 avec Recueil d'illustrations Partie I (A5, environ 50 pages) ; volume 5 avec shikishi signé Shinji Ikari et Kaworu Nagisa (15×13,5 cm). Mercredi 26 août : volume 6 avec Partie II (A5, environ 50 pages) ; volume 7 avec stands acryliques Shinji, Rei, Asuka, Kaworu reprenant les couvertures. Aucun prix dans cette annonce.</p><h4>Liens</h4><p>Publication reportée ensuite ; nouvelles dates et couvertures des volumes 1–3 annoncées le 16 septembre 2020, voir <a href=\"/news/collectors-edition-neon-genesis-evangelion-release-dates-set-covers-13-revealed/\">dates de l'édition collector</a>, releaseAt ne porte donc plus le 26 juin prévu. La page spéciale promo.kadokawa.co.jp/eva affiche désormais les mises à jour ultérieures (27 déc. 2026).</p>"
     ],
     "d": [
-      "KADOKAWA 全7卷A5判，6月26日起連續3個月刊行，全新封面每卷附特典，預約中。",
-      "KADOKAWA 全7卷A5判，6月26日起連續3個月刊行，全新封面每卷附特典，預約中。",
-      "KADOKAWA 全7卷A5判，6月26日起连续3个月刊行，全新封面每卷附特典，预约中。",
-      "Kadokawa, seven A5 volumes from 26 June over three months, new covers, bonuses.",
-      "KADOKAWA全7巻A5判、6月26日から3ヶ月連続、描きおろし表紙・各巻特典、予約中。",
-      "KADOKAWA 전 7권 A5판, 6월 26일부터 3개월 연속, 새 표지·각권 특전, 예약 중.",
-      "Kadokawa, siete volúmenes A5 desde el 26 jun, portadas nuevas y extras.",
-      "Kadokawa, sept volumes A5 dès le 26 juin, couvertures inédites et bonus."
+      "KADOKAWA 全7卷A5判，每卷收錄原2卷、新繪封面附特典，原定2020年6月26日起連續3個月刊行；其後延期。",
+      "KADOKAWA 全7卷A5判，每卷收錄原2卷、新繪封面附特典，原定2020年6月26日起連續3個月刊行；其後延期。",
+      "KADOKAWA 全7卷A5判，每卷收录原2卷、新绘封面附特典，原定2020年6月26日起连续3个月刊行；其后延期。",
+      "KADOKAWA, 7 A5 volumes each collecting two original volumes, new covers with bonuses, planned monthly from 26 June 2020; later postponed.",
+      "KADOKAWA、全7巻A5判、各巻2巻分収録・描きおろしカバー・特典付き、2020年6月26日から3ヶ月連続予定。後に延期。",
+      "KADOKAWA, 전7권 A5판, 각 권 2권분 수록·신규 표지·특전, 2020년 6월 26일부터 3개월 연속 예정. 이후 연기.",
+      "KADOKAWA, 7 volúmenes A5 con dos tomos cada uno, portadas nuevas con extras, previstos desde el 26 jun 2020; luego aplazados.",
+      "KADOKAWA, 7 volumes A5 reprenant chacun deux tomes, nouvelles couvertures avec bonus, prévus dès le 26 juin 2020 ; reportés ensuite."
     ],
     "p1": [
-      "日期／期間：2020-02-07",
-      "日期／期間：2020-02-07",
-      "日期／期间：2020-02-07",
-      "Date / Period: 2020-02-07",
-      "日付・期間：2020-02-07",
-      "날짜·기간：2020-02-07",
-      "Fecha / periodo: 2020-02-07",
-      "Date / période: 2020-02-07"
+      "原定刊行：2020-06-26 起",
+      "原定刊行：2020-06-26 起",
+      "原定刊行：2020-06-26 起",
+      "Planned from: 26 June 2020",
+      "刊行予定：2020-06-26から",
+      "간행 예정: 2020-06-26부터",
+      "Previsto desde: 26 jun 2020",
+      "Prévu dès : 26 juin 2020"
+    ],
+    "p2": [
+      "KADOKAWA 全7卷A5判，每卷收錄原2卷、新繪封面附特典，原定2020年6月26日起連續3個月刊行；其後延期。",
+      "KADOKAWA 全7卷A5判，每卷收錄原2卷、新繪封面附特典，原定2020年6月26日起連續3個月刊行；其後延期。",
+      "KADOKAWA 全7卷A5判，每卷收录原2卷、新绘封面附特典，原定2020年6月26日起连续3个月刊行；其后延期。",
+      "KADOKAWA, 7 A5 volumes each collecting two original volumes, new covers with bonuses, planned monthly from 26 June 2020; later postponed.",
+      "KADOKAWA、全7巻A5判、各巻2巻分収録・描きおろしカバー・特典付き、2020年6月26日から3ヶ月連続予定。後に延期。",
+      "KADOKAWA, 전7권 A5판, 각 권 2권분 수록·신규 표지·특전, 2020년 6월 26일부터 3개월 연속 예정. 이후 연기.",
+      "KADOKAWA, 7 volúmenes A5 con dos tomos cada uno, portadas nuevas con extras, previstos desde el 26 jun 2020; luego aplazados.",
+      "KADOKAWA, 7 volumes A5 reprenant chacun deux tomes, nouvelles couvertures avec bonus, prévus dès le 26 juin 2020 ; reportés ensuite."
     ]
   },
   "related": [
-    "news:eva-10508"
-  ]
+    "news:eva-10508",
+    "news:eva-10697"
+  ],
+  "images": [],
+  "coverage": {
+    "sourceImages": 1,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }
