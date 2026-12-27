@@ -19,7 +19,12 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
   page.off('request', countSearchShard);
   await page.fill('#search', 'Rei');
   await page.waitForSelector('.searchhit', { timeout: 15000 });
-  ok(true, 'search results appear');
+  await page.waitForSelector('[data-search-more]');
+  await page.click('[data-search-more]');
+  ok(await page.locator('.searchhit').count() > 20, 'show more than twenty matches');
+  await page.selectOption('[data-sort]', 'oldest');
+  ok(await page.locator('.searchhit').count() === 20, 'sorting resets the visible batch');
+  await page.selectOption('[data-sort]', 'relevance');
   ok(
     (await page.locator('.searchfilters .searchfilterlabel').count()) >= 1,
     'search filter group heading',

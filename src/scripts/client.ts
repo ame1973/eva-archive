@@ -323,6 +323,13 @@ searchInputEl?.addEventListener('input', () => {
       searchPromise = null;
     });
 });
+function handleSearchLink(): void {
+  if (location.hash.startsWith('#search?')) {
+    void loadSearch().then((search) => search.openSearchLink());
+  }
+}
+window.addEventListener('hashchange', handleSearchLink);
+handleSearchLink();
 /* ---------------- per-page runtime + entry semantics ---------------- */
 
 await initPageRuntime(view, { newsPage });

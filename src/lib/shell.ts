@@ -29,6 +29,13 @@ export const NEWS_CATKEY: Record<string, string> = {
 /* Search filter / hot-keyword labels, dictionary order:
    [zh-Hant, yue, zh-Hans, en, ja, ko, es, fr]. */
 export const SEARCH_STR = {
+  more: ['顯示更多', '顯示更多', '显示更多', 'Show more', 'もっと見る', '더 보기', 'Ver más', 'Voir plus'],
+  newest: ['最新', '最新', '最新', 'Newest', '新しい順', '최신순', 'Más recientes', 'Plus récents'],
+  oldest: ['最早', '最早', '最早', 'Oldest', '古い順', '오래된순', 'Más antiguos', 'Plus anciens'],
+  relevance: ['相關程度', '相關程度', '相关程度', 'Relevance', '関連度', '관련성', 'Relevancia', 'Pertinence'],
+  years: ['全部年份', '全部年份', '全部年份', 'All years', '全年', '모든 연도', 'Todos los años', 'Toutes les années'],
+  link: ['搜尋連結', '搜尋連結', '搜索链接', 'Search link', '検索リンク', '검색 링크', 'Enlace de búsqueda', 'Lien de recherche'],
+  loading: ['載入中', '載入中', '加载中', 'Loading', '読み込み中', '불러오는 중', 'Cargando', 'Chargement'],
   hot: ['熱門關鍵字', '熱門關鍵字', '热门关键词', 'Hot keywords', '人気キーワード', '인기 키워드', 'Palabras clave', 'Mots-clés populaires'],
   content: ['內容', '內容', '内容', 'Content', 'コンテンツ', '콘텐츠', 'Contenido', 'Contenu'],
   allCategories: ['全部分類', '全部分類', '全部分类', 'All categories', '全カテゴリ', '모든 카테고리', 'Todas las categorías', 'Toutes les catégories'],

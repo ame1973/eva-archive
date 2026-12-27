@@ -26,6 +26,53 @@ let query = '';
 let resultsOpen = false;
 let searchType: 'all' | 'news' | 'content' = 'all';
 let searchCat = 'all';
+let searchYear = '';
+let sortBy = 'relevance';
+const PAGE_SIZE = 20;
+let visibleHits = PAGE_SIZE;
+
+function resetFilters(): void {
+  visibleHits = PAGE_SIZE;
+  searchCat = 'all';
+  searchYear = '';
+  const results = document.getElementById('results');
+  if (results) results.scrollTop = 0;
+}
+
+function searchLink(): string {
+  const params = new URLSearchParams({ q: query.trim() });
+  if (searchType !== 'all') params.set('type', searchType);
+  if (searchCat !== 'all') params.set('category', searchCat);
+  if (searchYear) params.set('year', searchYear);
+  if (sortBy !== 'relevance') params.set('sort', sortBy);
+  return localizedPath('/', eva.lang) + '#search?' + params;
+}
+
+export function openSearchLink(): void {
+  const params = new URLSearchParams(location.hash.slice('#search?'.length));
+  const input = document.querySelector<HTMLInputElement>('#search');
+  if (!input || !params.get('q')?.trim()) return;
+  resetFilters();
+  query = input.value = params.get('q')!.slice(0, 300);
+  const type = params.get('type');
+  searchType = type === 'news' || type === 'content' ? type : 'all';
+  searchCat = params.get('category') || 'all';
+  const year = params.get('year') ?? '';
+  searchYear = /^\d{4}$/.test(year) ? year : '';
+  const sort = params.get('sort');
+  sortBy = sort === 'oldest' || sort === 'newest' ? sort : 'relevance';
+  resultsOpen = true;
+  ensureSearchIndex();
+  renderSearch();
+}
+
+function highlight(text: string, term: string): string {
+  const start = text.toLowerCase().indexOf(term);
+  if (start < 0) return extArrowHtml(escHtml(text));
+  return extArrowHtml(escHtml(text.slice(0, start)) + '<mark>' +
+    escHtml(text.slice(start, start + term.length)) + '</mark>' +
+    escHtml(text.slice(start + term.length)));
+}
 /* Index loading state for the current language. Shards land in
    manifest-order slots so result indices stay stable; a failed
    shard is retried on the next query instead of discarding the
@@ -140,6 +187,7 @@ function ensureSearchIndex(): void {
       }
     } finally {
       searchLoading = false;
+      renderSearch();
       if (searchRetryQueued) {
         searchRetryQueued = false;
         if (query.trim()) ensureSearchIndex();
@@ -210,6 +258,12 @@ function renderSearch(): void {
           .sort((a, b) => {
             const rank = (entry: SearchEntry) =>
               matchesQuery(entry.title.toLowerCase()) ? 0 : 2;
+            if (sortBy !== 'relevance') {
+              const left = a.entry.date ?? '';
+              const right = b.entry.date ?? '';
+              if (!left || !right) return Number(!!right) - Number(!!left);
+              return sortBy === 'newest' ? right.localeCompare(left) : left.localeCompare(right);
+            }
             return (
               rank(a.entry) - rank(b.entry) ||
               (b.entry.date ?? '').localeCompare(a.entry.date ?? '') ||
@@ -217,9 +271,14 @@ function renderSearch(): void {
             );
           })
       : [];
-  const typeMatched = matched.filter(
+  const byType = matched.filter(
     ({ entry }) => searchType === 'all' || entryType(entry) === searchType,
   );
+  const years = [...new Set(byType.map(({ entry }) => entry.date?.slice(0, 4))
+    .filter((year): year is string => !!year && /^\d{4}$/.test(year)))].sort().reverse();
+  const typeMatched = searchYear
+    ? byType.filter(({ entry }) => entry.date?.startsWith(searchYear))
+    : byType;
   const counts = new Map<string, { label: string; count: number }>();
   for (const { entry } of typeMatched) {
     const key = entryCatKey(entry);
@@ -230,7 +289,7 @@ function renderSearch(): void {
   const searchCategories = [...counts.entries()]
     .map(([key, value]) => ({ key, ...value }))
     .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label))
-    .slice(0, 12);
+    .filter(({ key }, index) => index < 12 || key === searchCat);
   const effectiveSearchCat = searchCategories.some(
     (category) => category.key === searchCat,
   )
@@ -241,7 +300,7 @@ function renderSearch(): void {
       effectiveSearchCat === 'all' ||
       entryCatKey(entry) === effectiveSearchCat,
   );
-  const hits = filteredHits.slice(0, 20);
+  const hits = filteredHits.slice(0, visibleHits);
 
   const typeChips = (
     [
@@ -302,8 +361,19 @@ function renderSearch(): void {
         .join('') +
       '</div>';
   }
-  html += '</div>';
-  if (searchIndex && hits.length === 0) {
+  const options = (['relevance', 'newest', 'oldest'] as const).map((key) =>
+    `<option value="${key}"${key === sortBy ? ' selected' : ''}>${SEARCH_STR[key][li]}</option>`,
+  ).join('');
+  html += `<div class="searchchips">
+    <select data-sort aria-label="${SEARCH_STR.relevance[li]}">${options}</select>
+    <select data-year aria-label="${SEARCH_STR.years[li]}">
+      <option value="">${SEARCH_STR.years[li]}</option>
+      ${years.map(year => `<option${year === searchYear ? ' selected' : ''}>${year}</option>`).join('')}
+    </select>
+    <a href="${escHtml(searchLink())}">${SEARCH_STR.link[li]}</a>
+    ${searchLoading ? `<span role="status">${SEARCH_STR.loading[li]} ${searchSlots.filter(Boolean).length}/${searchSlots.length}</span>` : ''}
+  </div></div>`;
+  if (searchIndex && hits.length === 0 && !searchLoading) {
     html += '<div class="none">' + escHtml(t('ui.searchNone', { q })) + '</div>';
   } else {
     html += hits
@@ -320,18 +390,21 @@ function renderSearch(): void {
           '"><span class="cat">' +
           escHtml(catLabelOf(entry)) +
           '</span> ' +
-          extArrowHtml(escHtml(entry.title)) +
+          highlight(entry.title, qLower) +
           (entry.date
             ? '<span class="searchdate"> ' + escHtml(entry.date) + '</span>'
             : '') +
           '<span class="snip' +
           (!eva.showSpoilers ? ' spoil' : '') +
           '">…' +
-          extArrowHtml(escHtml(snip)) +
+          highlight(snip, qLower) +
           '…</span></button>'
         );
       })
       .join('');
+  }
+  if (filteredHits.length > visibleHits) {
+    html += `<button type="button" data-search-more>${SEARCH_STR.more[li]} · ${hits.length} / ${filteredHits.length}</button>`;
   }
   results.innerHTML = html;
 }
@@ -349,11 +422,15 @@ export function initSearch(view: string): void {
     resultsOpen = true;
     renderSearch();
   });
-  searchInput?.addEventListener('input', () => {
-    query = searchInput.value;
-    searchCat = 'all';
-    resultsOpen = true;
-    if (query.trim()) ensureSearchIndex();
+  document.getElementById('results')?.addEventListener('change', (event) => {
+    const select = event.target;
+    if (!(select instanceof HTMLSelectElement)) return;
+    if (select.hasAttribute('data-sort')) sortBy = select.value;
+    if (select.hasAttribute('data-year')) {
+      searchYear = select.value;
+      searchCat = 'all';
+    }
+    visibleHits = PAGE_SIZE;
     renderSearch();
   });
   searchInput?.addEventListener('keydown', (e) => {
@@ -372,12 +449,19 @@ export function initSearch(view: string): void {
       }
       return;
     }
+    if (target.closest('[data-search-more]')) {
+      const firstNew = visibleHits;
+      visibleHits += PAGE_SIZE;
+      renderSearch();
+      document.querySelectorAll<HTMLElement>('.searchhit')[firstNew]?.focus();
+      return;
+    }
     const hot = target.closest?.('button[data-hot-query]');
     if (hot) {
       query = hot.getAttribute('data-hot-query') ?? '';
       if (searchInput) searchInput.value = query;
       searchType = 'all';
-      searchCat = 'all';
+      resetFilters();
       resultsOpen = true;
       ensureSearchIndex();
       renderSearch();
@@ -387,12 +471,13 @@ export function initSearch(view: string): void {
     const typeBtn = target.closest?.('button[data-search-type]');
     if (typeBtn) {
       searchType = typeBtn.getAttribute('data-search-type') as typeof searchType;
-      searchCat = 'all';
+      resetFilters();
       renderSearch();
       return;
     }
     const catBtn = target.closest?.('button[data-search-cat]');
     if (catBtn) {
+      visibleHits = PAGE_SIZE;
       searchCat = catBtn.getAttribute('data-search-cat') ?? 'all';
       renderSearch();
       return;
@@ -403,10 +488,7 @@ export function initSearch(view: string): void {
       if (!entry) return;
       resultsOpen = false;
       renderSearch();
-      if (
-        (entry.type === 'news' || entry.view === 'news') &&
-        entry.path
-      ) {
+      if (entry.path) {
         saveScrollPos(shellView, window.scrollY);
         location.assign(localizedPath(entry.path, eva.lang));
       } else {
@@ -434,7 +516,7 @@ export function syncSearchInput(): void {
   const input = document.getElementById('search') as HTMLInputElement | null;
   if (!input) return;
   query = input.value;
-  searchCat = 'all';
+  resetFilters();
   resultsOpen = true;
   if (query.trim()) ensureSearchIndex();
   renderSearch();

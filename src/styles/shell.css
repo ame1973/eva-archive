@@ -100,3 +100,7 @@ body.hide-spoil .spoilhint{display:block}
   .spoilbtn .sw{width:34px}
   .results{left:10px;right:10px}
 }
+
+.results .searchchips select{color:var(--ink);background:var(--chip);border:1px solid var(--line);font:inherit;padding:5px}
+.results .searchchips a,.results [data-search-more]{color:var(--acc);font-size:14px}
+.results mark{color:var(--acc);background:transparent;font-weight:700;text-decoration:underline}
