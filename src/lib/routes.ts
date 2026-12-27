@@ -72,6 +72,12 @@ const KEEP_I18N = (key: string): boolean =>
 
 export function slimHtml(html: string): string {
   return html
+    /* Lazy gallery and list backdrops reuse the image's src. Leave
+       promoted .bgon cards inline so they paint before the client runs. */
+    .replace(
+      /(<(?:span class="newsgalimg"|figure(?: class="cardimg")?)) style="--img:url\('([^']+)'\)"(?=>(?:<a class="cardimglink" [^>]*>)?<img src="\2")/g,
+      '$1 data-bg',
+    )
     .replace(/\sdata-search="[^"]*"/g, '')
     .replace(/\sdata-i18n-(?:aria|ph|alt|h)="[^"]*"/g, '')
     .replace(/\sdata-i18n="([^"]*)"/g, (whole, key: string) =>

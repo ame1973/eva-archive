@@ -207,9 +207,9 @@ export function checkAssets({ D, ok, read, exists, home }) {
     for (const block of twoBlocks) {
       ok(!block.includes('srcset='), 'two-image collab card has no srcset');
       for (const fig of block.matchAll(
-        /--img:url\('([^']+)'\)"><img src="([^"]+)"/g,
+        /<figure (?:class="bgon" style="--img:url\('([^']+)'\)"|data-bg)><img src="([^"]+)"/g,
       )) {
-        ok(fig[1] === fig[2], 'two-image backdrop and foreground share one URL');
+        ok(!fig[1] || fig[1] === fig[2], 'two-image backdrop and foreground share one URL');
         if (fig[2].includes('.cdn.huanxiang.io')) {
           ok(
             fig[2].includes('/480/'),
@@ -219,6 +219,8 @@ export function checkAssets({ D, ok, read, exists, home }) {
         }
       }
     }
+    ok(twoBlocks.some((block) => block.includes('<figure data-bg><img src=')),
+      'lazy two-image cards derive the backdrop from the thumbnail');
     ok(twoCdn > 0, `two-image CDN cards checked (${twoCdn})`);
     ok(
       !collabList.includes('data-full='),

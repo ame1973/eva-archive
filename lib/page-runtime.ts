@@ -160,42 +160,46 @@ export interface PageRuntimeOptions {
   newsPage?: number;
 }
 
-/** Blur-backdrop lazy loading: card/gallery figures carry --img
- *  for the letterbox fill, but the CSS background only applies
- *  with .bgon. Add it when a figure nears the viewport so
- *  offscreen card images are not downloaded on initial load
- *  (backgrounds ignore img loading=lazy). Detail covers are
- *  exempt in CSS. Shard-loaded cards are picked up through a
- *  MutationObserver. */
+/** Use the thumbnail src even when srcset selects a larger foreground.
+ *  Older cards and artwork can provide their own background instead. */
+function showBackdrop(el: Element): void {
+  if (el instanceof HTMLElement && el.hasAttribute('data-bg')) {
+    const image = el.querySelector('img');
+    if (image) el.style.setProperty('--img', 'url("' + image.src + '")');
+  }
+  el.classList.add('bgon');
+}
+
+/** CSS backgrounds bypass loading=lazy. Activate them near the viewport,
+ *  including cards inserted later by the archive filters. */
 function initBackdropLazy(disposers: (() => void)[]): void {
   const selector =
-    'figure[style*="--img"]:not(.detailcover), .galimg[style*="--img"], .stillimg[style*="--img"], .newsgalimg[style*="--img"]';
-  if (!('IntersectionObserver' in window)) {
-    document.querySelectorAll(selector).forEach((el) => el.classList.add('bgon'));
-    return;
-  }
-  const io = new IntersectionObserver(
-    (entries) => {
+    '[data-bg], figure[style*="--img"]:not(.detailcover), .galimg[style*="--img"], .stillimg[style*="--img"], .newsgalimg[style*="--img"]';
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(
+    (entries, observer) => {
       for (const entry of entries) {
         if (entry.isIntersecting) {
-          entry.target.classList.add('bgon');
-          io.unobserve(entry.target);
+          showBackdrop(entry.target);
+          observer.unobserve(entry.target);
         }
       }
     },
     { rootMargin: '400px 0px' },
-  );
+  ) : null;
+  const watch = (el: Element) => {
+    if (el.classList.contains('bgon')) return;
+    if (io) io.observe(el);
+    else showBackdrop(el);
+  };
   const observe = (root: ParentNode) => {
-    root.querySelectorAll?.(selector).forEach((el) => {
-      if (!el.classList.contains('bgon')) io.observe(el);
-    });
+    root.querySelectorAll(selector).forEach(watch);
   };
   observe(document);
   const mo = new MutationObserver((mutations) => {
     for (const m of mutations) {
       m.addedNodes.forEach((node) => {
         if (node instanceof Element) {
-          if (node.matches(selector)) io.observe(node);
+          if (node.matches(selector)) watch(node);
           observe(node);
         }
       });
@@ -203,7 +207,7 @@ function initBackdropLazy(disposers: (() => void)[]): void {
   });
   mo.observe(document.body, { childList: true, subtree: true });
   disposers.push(() => {
-    io.disconnect();
+    io?.disconnect();
     mo.disconnect();
   });
 }

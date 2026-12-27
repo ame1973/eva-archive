@@ -196,6 +196,7 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
               objectPosition: getComputedStyle(img).objectPosition,
               bg: getComputedStyle(wrap, '::before').backgroundImage,
               bgon: wrap.classList.contains('bgon'),
+              thumbnail: img.src,
             };
           },
         );
@@ -237,7 +238,7 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
     const wideCell = desktopRows.flat().find((c) => c.gapTop > 20);
     ok(!!wideCell, 'desktop: wide gallery image has letterbox gaps');
     ok(
-      wideCell.bgon && wideCell.bg !== 'none',
+      wideCell.bgon && wideCell.bg.includes(wideCell.thumbnail),
       'desktop: wide gallery cell blurred backdrop applied',
     );
     await goto('/zh-Hant/manga/');

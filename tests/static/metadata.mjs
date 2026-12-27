@@ -522,8 +522,8 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
     /* Detail gallery cells carry the blurred-backdrop wrapper
        (row-equalised like card covers, Huan 2026-12-21). */
     ok(
-      /class="newsgalimg" style="--img:url\('[^']+'\)"/.test(collabDetail),
-      'collab detail gallery cells carry --img backdrop wrapper',
+      collabDetail.includes('class="newsgalimg" data-bg><img src='),
+      'collab detail galleries reuse the image URL for the backdrop',
     );
   }
   ok(
