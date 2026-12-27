@@ -1,83 +1,163 @@
 {
- "id": "eva-6752",
- "publishedAt": "2019-08-28",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/6752",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-08-28"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "決定參戰《水曜どうでしょう祭2019》，聯動商品製作進行中 Joining Suiyo Dodesho Festival 2019 Announced, Collaboration Goods in Production ＜水曜どうでしょう祭2019＞への参戦決定、コラボ商品も制作進行中|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/6752",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 8 月 28 日",
-   "2019 年 8 月 28 日",
-   "2019 年 8 月 28 日",
-   "28 Aug 2019",
-   "2019年8月28日",
-   "2019년 8월 28일",
-   "28 ago 2019",
-   "28 août 2019"
+  "id": "eva-6752",
+  "publishedAt": "2019-08-28",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-10-04",
+    "end": "2019-10-06"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/6752",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-08-28"
+    }
   ],
-  "t": [
-   "決定參戰《水曜どうでしょう祭2019》，聯動商品製作進行中",
-   "決定參戰《水曜どうでしょう祭2019》，聯動商品製作進行中",
-   "决定参战《水曜どうでしょう祭2019》，联动商品制作进行中",
-   "Joining Suiyo Dodesho Festival 2019 Announced, Collaboration Goods in Production",
-   "＜水曜どうでしょう祭2019＞への参戦決定、コラボ商品も制作進行中",
-   "<수요 도데쇼 축제 2019> 참전 결정, 콜라보 상품 제작 진행 중",
-   "Anunciada participación en Suiyo Dodesho Festival 2019, artículos en producción",
-   "Participation annoncée au Suiyo Dodesho Festival 2019, articles en production"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "福音戰士決定參戰相隔6年的《水曜どうでしょう祭2019》，聯動商品製作進行中。",
-   "福音戰士決定參戰相隔6年嘅《水曜どうでしょう祭2019》，聯動商品製作進行中。",
-   "福音战士决定参战相隔6年的《水曜どうでしょう祭2019》，联动商品制作进行中。",
-   "Evangelion will join Suiyo Dodesho Festival 2019, the show's first event in six years, with collaboration goods in production.",
-   "エヴァンゲリオンが6年ぶりのイベント「水曜どうでしょう祭2019」へ参戦決定し、コラボ商品も制作進行中。",
-   "에반게리온이 6년 만의 이벤트 「수요 도데쇼 축제 2019」 참전 결정, 콜라보 상품 제작 진행 중.",
-   "Evangelion participará en Suiyo Dodesho Festival 2019, primer evento en seis años, con artículos en producción.",
-   "Evangelion participera au Suiyo Dodesho Festival 2019, premier événement en six ans, articles en production."
+  "search": "水曜どうでしょう祭2019 水曜どうでしょう Suiyo Dodesho HTB onちゃん 藤村忠寿 嬉野雅道 さっぽろばんけいスキー場 進撃の巨人 ゆるキャン△ コラボ商品 |cat.news",
+  "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ab8aaa0f6b0f89771d8f81a78c6bda69.webp",
+  "link": "https://www.eva-info.jp/6752",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 8 月 28 日",
+      "2019 年 8 月 28 日",
+      "2019 年 8 月 28 日",
+      "28 Aug 2019",
+      "2019年8月28日",
+      "2019년 8월 28일",
+      "28 ago 2019",
+      "28 août 2019"
+    ],
+    "t": [
+      "決定參戰《水曜どうでしょう祭2019》，聯動商品製作進行中",
+      "決定參戰《水曜どうでしょう祭2019》，聯動商品製作進行中",
+      "决定参战《水曜どうでしょう祭2019》，联动商品制作进行中",
+      "Joining Suiyo Dodesho Festival 2019 Announced, Collaboration Goods in Production",
+      "＜水曜どうでしょう祭2019＞への参戦決定、コラボ商品も制作進行中",
+      "<수요 도데쇼 축제 2019> 참전 결정, 콜라보 상품 제작 진행 중",
+      "Anunciada participación en Suiyo Dodesho Festival 2019, artículos en producción",
+      "Participation annoncée au Suiyo Dodesho Festival 2019, articles en production"
+    ],
+    "short": [
+      "《福音戰士》決定參戰相隔6年的《水曜どうでしょう祭2019》（2019年10月4日至6日，札幌 bankei 滑雪場），聯動商品製作進行中。",
+      "《福音戰士》決定參戰相隔6年的《水曜どうでしょう祭2019》（2019年10月4日至6日，札幌 bankei 滑雪場），聯動商品製作進行中。",
+      "《福音战士》决定参战相隔6年的《水曜どうでしょう祭2019》（2019年10月4日至6日，札幌 bankei 滑雪场），联动商品制作进行中。",
+      "Evangelion joined Suiyo Dodesho Festival 2019, the show's first festival in six years (4–6 October 2019, Sapporo Bankei ski area), with collaboration goods in production.",
+      "『エヴァンゲリオン』が6年ぶりのイベント「水曜どうでしょう祭2019」（2019年10月4日〜6日、さっぽろばんけいスキー場）へ参戦決定し、コラボ商品も制作進行中だった。",
+      "『에반게리온』이 6년 만의 이벤트 「수요 도데쇼 축제 2019」(2019년 10월 4일–6일, 삿포로 반케이 스키장)에 참전 결정했고 콜라보 상품도 제작 진행 중이었다.",
+      "Evangelion se unió al Suiyo Dodesho Festival 2019, primer festival del programa en seis años (4–6 de octubre de 2019, estación de esquí Sapporo Bankei), con artículos de colaboración en producción.",
+      "Evangelion a rejoint le Suiyo Dodesho Festival 2019, premier festival de l'émission depuis six ans (4–6 octobre 2019, station de ski Sapporo Bankei), avec des articles de collaboration en production."
+    ],
+    "full": [
+      "<h4>概要</h4><p>《福音戰士》決定參戰人氣節目《水曜どうでしょう》相隔6年的活動《水曜どうでしょう祭2019》。緣起是喜愛該節目的《福音戰士》相關人士2019年夏天有緣與藤村忠寿導演及嬉野雅道攝影導演見面，原以為只是愉快聊天，卻因一句「那就出場吧」（じゃじゃじゃじゃあ出なさいよ）而迅速促成企劃。</p><h4>詳情</h4><p>公布內容包括製作聯動標誌、與 HTB 吉祥物 on ちゃん（on-chan）聯動的圖案，以及另一款標誌；亦表示在《水曜どうでしょう祭2019》販售的聯動商品正積極製作中，商品詳情其後公布。不只《福音戰士》，《水曜どうでしょう》團隊亦上載聯動視覺與留言，《進擊的巨人》與《搖曳露營△》工作人員中亦有相當多該節目愛好者。</p><h4>相關資訊</h4><p>活動概要：《水曜どうでしょう祭 FESTIVAL in SAPPORO 2019》，2019年10月4日（星期五）、5日（星期六）、6日（星期日），會場 ban.k 札幌 bankei 滑雪場（さっぽろばんけいスキー場）；門票與直播觀影（live viewing）等詳情見官方網站 matsuri-dodesyo.com，節目官方網站為 htb.co.jp/suidou/。版權標示 HTB、諫山創・講談社／《進擊的巨人》製作委員會、あfろ・芳文社／野外活動委員會、khara。</p>",
+      "<h4>概要</h4><p>《福音戰士》決定參戰人氣節目《水曜どうでしょう》相隔6年的活動《水曜どうでしょう祭2019》。緣起是喜愛該節目的《福音戰士》相關人士2019年夏天有緣與藤村忠寿導演及嬉野雅道攝影導演見面，原以為只是愉快聊天，卻因一句「那就出場吧」（じゃじゃじゃじゃあ出なさいよ）而迅速促成企劃。</p><h4>詳情</h4><p>公布內容包括製作聯動標誌、與 HTB 吉祥物 on ちゃん（on-chan）聯動的圖案，以及另一款標誌；亦表示在《水曜どうでしょう祭2019》販售的聯動商品正積極製作中，商品詳情其後公布。不只《福音戰士》，《水曜どうでしょう》團隊亦上載聯動視覺與留言，《進擊的巨人》與《搖曳露營△》工作人員中亦有相當多該節目愛好者。</p><h4>相關資訊</h4><p>活動概要：《水曜どうでしょう祭 FESTIVAL in SAPPORO 2019》，2019年10月4日（星期五）、5日（星期六）、6日（星期日），會場 ban.k 札幌 bankei 滑雪場（さっぽろばんけいスキー場）；門票與直播觀影（live viewing）等詳情見官方網站 matsuri-dodesyo.com，節目官方網站為 htb.co.jp/suidou/。版權標示 HTB、諫山創・講談社／《進擊的巨人》製作委員會、あfろ・芳文社／野外活動委員會、khara。</p>",
+      "<h4>概要</h4><p>《福音战士》决定参战人气节目《水曜どうでしょう》相隔6年的活动《水曜どうでしょう祭2019》。缘起是喜爱该节目的《福音战士》相关人士2019年夏天有缘与藤村忠寿导演及嬉野雅道摄影导演见面，原以为只是愉快聊天，却因一句“那就出场吧”（じゃじゃじゃじゃあ出なさいよ）而迅速促成企划。</p><h4>详情</h4><p>公布内容包括制作联动标志、与 HTB 吉祥物 on ちゃん（on-chan）联动的图案，以及另一款标志；亦表示在《水曜どうでしょう祭2019》贩售的联动商品正积极制作中，商品详情其后公布。不只《福音战士》，《水曜どうでしょう》团队亦上载联动视觉与留言，《进击的巨人》与《摇曳露营△》工作人员中亦有相当多该节目爱好者。</p><h4>相关资讯</h4><p>活动概要：《水曜どうでしょう祭 FESTIVAL in SAPPORO 2019》，2019年10月4日（星期五）、5日（星期六）、6日（星期日），会场 ban.k 札幌 bankei 滑雪场（さっぽろばんけいスキー场）；门票与直播观影（live viewing）等详情见官方网站 matsuri-dodesyo.com，节目官方网站为 htb.co.jp/suidou/。版权标示 HTB、谏山创・讲谈社／《进击的巨人》制作委员会、あfろ・芳文社／野外活动委员会、khara。</p>",
+      "<h4>Overview</h4><p>Evangelion joined Suiyo Dodesho Festival 2019, the popular show Suiyo Dodesho's first festival event in six years. It began when an Evangelion staff member who liked the show had the chance to meet director Tadahisa Fujimura and camera director Masamichi Ureshino in summer 2019; expecting just an enjoyable chat, a single line — “well then, appear in it” — set the project in motion at once.</p><h4>Details</h4><p>The announcement showed a collaboration logo, a design collaborating with HTB mascot on-chan, and another logo; collaboration goods to be sold at Suiyo Dodesho Festival 2019 were also in active production, with product details to follow. It was not only Evangelion: the Suiyo Dodesho team also uploaded collaboration visuals and comments, and the staffs of Attack on Titan and Laid-Back Camp likewise included considerable fans of the show.</p><h4>Related</h4><p>Event outline: Suiyo Dodesho Festival in Sapporo 2019, Friday 4, Saturday 5 and Sunday 6 October 2019, at ban.k Sapporo Bankei ski area; ticket and live-viewing details were on the official site matsuri-dodesyo.com, and the show's official site is htb.co.jp/suidou/. Copyright notices: HTB; Hajime Isayama/Kodansha/Attack on Titan Production Committee; Afro/Houbunsha/Outdoor Activities Committee; khara.</p>",
+      "<h4>概要</h4><p>『エヴァンゲリオン』が「水曜どうでしょう」の6年ぶりのイベント「水曜どうでしょう祭2019」へ参戦することが決定した。「水曜どうでしょう」好きのエヴァンゲリオン関係者が2019年夏に藤村忠寿ディレクターと嬉野雅道カメラディレクターと会う機会を得て、楽しく話すだけかと思いきや「じゃじゃじゃじゃあ出なさいよ」の一声であれよあれよという間に始まった企画だった。</p><h4>詳細</h4><p>コラボロゴやHTBマスコットキャラクターonちゃんとのコラボデザイン、もう一つのロゴも公開された。「水曜どうでしょう祭2019」で販売するコラボ商品も鋭意制作中で、商品情報などの詳細は追って知らされる予定だった。『エヴァンゲリオン』だけでなく「水曜どうでしょう」チームからもコラボビジュアルとコメントが公開され、『進撃の巨人』『ゆるキャン△』のスタッフにも相当などうでしょう好きがいることが紹介された。</p><h4>関連情報</h4><p>イベント概要：「水曜どうでしょう祭 FESTIVAL in SAPPORO 2019」、2019年10月4日（金）・5日（土）・6日（日）、会場ban.kさっぽろばんけいスキー場。チケット情報・ライブビューイングなどの詳細は公式HP matsuri-dodesyo.com、番組公式HPはhtb.co.jp/suidou/。著作権表記はHTB、諌山創・講談社／「進撃の巨人」製作委員会、あfろ・芳文社／野外活動委員会、カラー。</p>",
+      "<h4>개요</h4><p>『에반게리온』이 「수요 도데쇼」의 6년 만의 이벤트 「수요 도데쇼 축제 2019」에 참전하기로 결정했다. 「수요 도데쇼」를 좋아하는 에반게리온 관계자가 2019년 여름 후지무라 다다히사 디렉터와 우레시노 마사미치 카메라 디렉터를 만날 기회를 얻었고, 즐겁게 이야기만 할 줄 알았으나 「그럼 출연하세요」 한마디로 순식간에 시작된 기획이었다.</p><h4>상세</h4><p>콜라보 로고와 HTB 마스코트 on-chan과의 콜라보 디자인, 또 다른 로고도 공개됐다. 「수요 도데쇼 축제 2019」에서 판매할 콜라보 상품도 열심히 제작 중이며 상품 정보 등 상세는 추후 알릴 예정이었다. 『에반게리온』만이 아니라 「수요 도데쇼」 팀도 콜라보 비주얼과 코멘트를 공개했고, 『진격의 거인』『유루캠△』 스태프 중에도 상당한 도데쇼 팬이 있음이 소개됐다.</p><h4>관련 정보</h4><p>이벤트 개요: 「수요 도데쇼 축제 FESTIVAL in SAPPORO 2019」, 2019년 10월 4일(금)·5일(토)·6일(일), 회장 ban.k 삿포로 반케이 스키장. 티켓 정보·라이브 뷰잉 등 상세는 공식 HP matsuri-dodesyo.com, 프로그램 공식 HP는 htb.co.jp/suidou/. 저작권 표기는 HTB, 이사야마 하지메·고단샤/「진격의 거인」 제작위원회, 아프로·호분샤/야외활동위원회, khara.</p>",
+      "<h4>Resumen</h4><p>Evangelion se unió al Suiyo Dodesho Festival 2019, primer festival en seis años del popular programa Suiyo Dodesho. Surgió cuando un miembro del equipo de Evangelion aficionado al programa tuvo ocasión de reunirse en verano de 2019 con el director Tadahisa Fujimura y el director de cámara Masamichi Ureshino; esperando solo una charla agradable, una frase —«pues salid en él»— puso el proyecto en marcha al instante.</p><h4>Detalles</h4><p>El anuncio mostró un logotipo de colaboración, un diseño con la mascota de HTB on-chan y otro logotipo; los artículos de colaboración para vender en el Suiyo Dodesho Festival 2019 también estaban en producción activa, con detalles por anunciar. No fue solo Evangelion: el equipo de Suiyo Dodesho también subió visuales y comentarios de colaboración, y los equipos de Attack on Titan y Laid-Back Camp incluían igualmente muchos aficionados al programa.</p><h4>Relacionado</h4><p>Resumen del evento: Suiyo Dodesho Festival in Sapporo 2019, viernes 4, sábado 5 y domingo 6 de octubre de 2019, en la estación de esquí ban.k Sapporo Bankei; los detalles de entradas y proyección en directo estaban en el sitio oficial matsuri-dodesyo.com, y el sitio oficial del programa es htb.co.jp/suidou/. Avisos de derechos: HTB; Hajime Isayama/Kodansha/Comité de producción de Attack on Titan; Afro/Houbunsha/Comité de actividades al aire libre; khara.</p>",
+      "<h4>Aperçu</h4><p>Evangelion a rejoint le Suiyo Dodesho Festival 2019, premier festival depuis six ans de l'émission populaire Suiyo Dodesho. Tout a commencé lorsqu'un membre de l'équipe Evangelion amateur de l'émission a eu l'occasion de rencontrer à l'été 2019 le réalisateur Tadahisa Fujimura et le directeur de la photographie Masamichi Ureshino ; s'attendant à une simple conversation agréable, une phrase — « alors, apparaissez-y » — a lancé le projet aussitôt.</p><h4>Détails</h4><p>L'annonce montrait un logo de collaboration, un design avec la mascotte HTB on-chan et un autre logo ; les articles de collaboration à vendre au Suiyo Dodesho Festival 2019 étaient aussi en production active, détails à suivre. Il n'y avait pas qu'Evangelion : l'équipe de Suiyo Dodesho a aussi publié des visuels et commentaires de collaboration, et les équipes d'Attack on Titan et de Laid-Back Camp comptaient également de nombreux amateurs de l'émission.</p><h4>Liens</h4><p>Résumé de l'événement : Suiyo Dodesho Festival in Sapporo 2019, vendredi 4, samedi 5 et dimanche 6 octobre 2019, à la station de ski ban.k Sapporo Bankei ; les détails des billets et de la retransmission en direct figuraient sur le site officiel matsuri-dodesyo.com, et le site officiel de l'émission est htb.co.jp/suidou/. Mentions de droits : HTB ; Hajime Isayama/Kodansha/comité de production d'Attack on Titan ; Afro/Houbunsha/comité des activités de plein air ; khara.</p>"
+    ],
+    "d": [
+      "《福音戰士》決定參戰相隔6年的《水曜どうでしょう祭2019》（2019年10月4日至6日，札幌 bankei 滑雪場），聯動商品製作進行中。",
+      "《福音戰士》決定參戰相隔6年的《水曜どうでしょう祭2019》（2019年10月4日至6日，札幌 bankei 滑雪場），聯動商品製作進行中。",
+      "《福音战士》决定参战相隔6年的《水曜どうでしょう祭2019》（2019年10月4日至6日，札幌 bankei 滑雪场），联动商品制作进行中。",
+      "Evangelion joined Suiyo Dodesho Festival 2019, the show's first festival in six years (4–6 October 2019, Sapporo Bankei ski area), with collaboration goods in production.",
+      "『エヴァンゲリオン』が6年ぶりのイベント「水曜どうでしょう祭2019」（2019年10月4日〜6日、さっぽろばんけいスキー場）へ参戦決定し、コラボ商品も制作進行中だった。",
+      "『에반게리온』이 6년 만의 이벤트 「수요 도데쇼 축제 2019」(2019년 10월 4일–6일, 삿포로 반케이 스키장)에 참전 결정했고 콜라보 상품도 제작 진행 중이었다.",
+      "Evangelion se unió al Suiyo Dodesho Festival 2019, primer festival del programa en seis años (4–6 de octubre de 2019, estación de esquí Sapporo Bankei), con artículos de colaboración en producción.",
+      "Evangelion a rejoint le Suiyo Dodesho Festival 2019, premier festival de l'émission depuis six ans (4–6 octobre 2019, station de ski Sapporo Bankei), avec des articles de collaboration en production."
+    ],
+    "p1": [
+      "活動：2019-10-04 至 2019-10-06",
+      "活動：2019-10-04 至 2019-10-06",
+      "活动：2019-10-04 至 2019-10-06",
+      "Festival: 4–6 Oct 2019",
+      "開催：2019-10-04〜2019-10-06",
+      "축제: 2019-10-04–2019-10-06",
+      "Festival: 4–6 oct 2019",
+      "Festival : 4–6 oct. 2019"
+    ],
+    "p2": [
+      "地點：ban.k 札幌 bankei 滑雪場",
+      "地點：ban.k 札幌 bankei 滑雪場",
+      "地点：ban.k 札幌 bankei 滑雪场",
+      "Venue: ban.k Sapporo Bankei ski area",
+      "会場：ban.kさっぽろばんけいスキー場",
+      "장소: ban.k 삿포로 반케이 스키장",
+      "Lugar: estación de esquí ban.k Sapporo Bankei",
+      "Lieu : station de ski ban.k Sapporo Bankei"
+    ],
+    "gal1": [
+      "聯動標誌，初號機剪影與水曜どうでしょう字樣",
+      "聯動標誌，初號機剪影與水曜どうでしょう字樣",
+      "联动标志，初号机剪影与水曜どうでしょう字样",
+      "Collaboration logo with Unit-01 silhouette and Suiyo Dodesho lettering",
+      "コラボロゴ、初号機シルエットと水曜どうでしょうの文字",
+      "콜라보 로고, 초호기 실루엣과 수요 도데쇼 글자",
+      "Logotipo de colaboración con silueta de la Unidad-01 y letras Suiyo Dodesho",
+      "Logo de collaboration avec silhouette de l'Unité-01 et lettres Suiyo Dodesho"
+    ],
+    "gal2": [
+      "HTB 吉祥物 on-chan 手持朗基努斯之槍的聯動圖案",
+      "HTB 吉祥物 on-chan 手持朗基努斯之槍的聯動圖案",
+      "HTB 吉祥物 on-chan 手持朗基努斯之枪的联动图案",
+      "HTB mascot on-chan holding the Spear of Longinus collaboration design",
+      "HTBマスコットonちゃんがロンギヌスの槍を持つコラボデザイン",
+      "HTB 마스코트 on-chan이 롱기누스의 창을 든 콜라보 디자인",
+      "Diseño de colaboración: mascota HTB on-chan con la Lanza de Longinus",
+      "Design de collaboration : mascotte HTB on-chan tenant la Lance de Longinus"
+    ],
+    "gal3": [
+      "另一款聯動標誌，紫底「エヴァどうでしょう」字樣",
+      "另一款聯動標誌，紫底「エヴァどうでしょう」字樣",
+      "另一款联动标志，紫底“エヴァどうでしょう”字样",
+      "Another collaboration logo, Eva Dodesho lettering on purple",
+      "もう一つのコラボロゴ、紫地に「エヴァどうでしょう」の文字",
+      "또 다른 콜라보 로고, 보라 배경 「에바 도데쇼」 글자",
+      "Otro logotipo de colaboración, letras Eva Dodesho sobre morado",
+      "Autre logo de collaboration, lettres Eva Dodesho sur violet"
+    ],
+    "gal4": [
+      "《進擊的巨人》與《搖曳露營△》聯動視覺及留言版面",
+      "《進擊的巨人》與《搖曳露營△》聯動視覺及留言版面",
+      "《进击的巨人》与《摇曳露营△》联动视觉及留言版面",
+      "Attack on Titan and Laid-Back Camp collaboration visuals and comment layout",
+      "『進撃の巨人』と『ゆるキャン△』のコラボビジュアルとコメント画面",
+      "『진격의 거인』과 『유루캠△』 콜라보 비주얼과 코멘트 화면",
+      "Visuales de colaboración de Attack on Titan y Laid-Back Camp con comentarios",
+      "Visuels de collaboration Attack on Titan et Laid-Back Camp avec commentaires"
+    ]
+  },
+  "related": [
+    "collab:e256",
+    "news:eva-7024"
   ],
-  "full": [
-   "<h4>概要</h4><p>福音戰士決定參戰相隔6年的《水曜どうでしょう祭2019》，聯動商品製作進行中。</p><h4>詳情</h4><p>緣起是喜愛該節目的福音戰士相關人士今夏與藤村忠寿導演及嬉野雅道攝影導演見面，一句「那就出場吧」促成。</p>",
-   "<h4>概要</h4><p>福音戰士決定參戰相隔6年嘅《水曜どうでしょう祭2019》，聯動商品製作進行中。</p><h4>詳情</h4><p>緣起係喜愛該節目嘅福音戰士相關人士今夏同藤村忠寿導演及嬉野雅道攝影導演見面，一句「嗰就出場吧」促成。</p>",
-   "<h4>概要</h4><p>福音战士决定参战相隔6年的《水曜どうでしょう祭2019》，联动商品制作进行中。</p><h4>详情</h4><p>缘起是喜爱该节目的福音战士相关人士今夏与藤村忠寿导演及嬉野雅道摄影导演见面，一句「那就出场吧」促成。</p>",
-   "<h4>Overview</h4><p>Evangelion will join Suiyo Dodesho Festival 2019, the show's first event in six years, with collaboration goods in production.</p><h4>Details</h4><p>It began when Evangelion staff who love the show met director Tadahisa Fujimura and camera director Masamichi Ureshino this summer, prompting a casual invitation to appear.</p>",
-   "<h4>概要</h4><p>エヴァンゲリオンが6年ぶりのイベント「水曜どうでしょう祭2019」へ参戦決定し、コラボ商品も制作進行中。</p><h4>詳細</h4><p>「水曜どうでしょう」好きのエヴァ関係者が今夏藤村忠寿ディレクターと嬉野雅道カメラディレクターに会い、「じゃあ出なさいよ」の一言で始まった。</p>",
-   "<h4>개요</h4><p>에반게리온이 6년 만의 이벤트 「수요 도데쇼 축제 2019」 참전 결정, 콜라보 상품 제작 진행 중.</p><h4>상세</h4><p>「수요 도데쇼」를 좋아하는 에바 관계자가 올여름 후지무라 타다히사 디렉터와 우레시노 마사미치 카메라 디렉터를 만나 「그럼 출연해」 한마디로 시작됐다.</p>",
-   "<h4>Resumen</h4><p>Evangelion participará en Suiyo Dodesho Festival 2019, primer evento en seis años, con artículos en producción.</p><h4>Detalles</h4><p>Comenzó cuando personal Evangelion fan del programa conoció al director Tadahisa Fujimura y Masamichi Ureshino este verano.</p>",
-   "<h4>Aperçu</h4><p>Evangelion participera au Suiyo Dodesho Festival 2019, premier événement en six ans, articles en production.</p><h4>Détails</h4><p>Cela a commencé quand le personnel Evangelion fan de l'émission a rencontré Tadahisa Fujimura et Masamichi Ureshino cet été.</p>"
+  "images": [
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c2644f5e9c86b37817c0edb8910834f8.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1ef2181f19727893995703e7f0cb2c42.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-89647a1c07b42f3480c8167fdb02274e.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a275ff826ef8e220936f8ea65ce0a607.webp",
+      "altKey": "gal4"
+    }
   ],
-  "d": [
-   "福音戰士決定參戰相隔6年的《水曜どうでしょう祭2019》，聯動商品製作進行中。",
-   "福音戰士決定參戰相隔6年嘅《水曜どうでしょう祭2019》，聯動商品製作進行中。",
-   "福音战士决定参战相隔6年的《水曜どうでしょう祭2019》，联动商品制作进行中。",
-   "Evangelion will join Suiyo Dodesho Festival 2019, the show's first event in six years, with collaboration goods in production.",
-   "エヴァンゲリオンが6年ぶりのイベント「水曜どうでしょう祭2019」へ参戦決定し、コラボ商品も制作進行中。",
-   "에반게리온이 6년 만의 이벤트 「수요 도데쇼 축제 2019」 참전 결정, 콜라보 상품 제작 진행 중.",
-   "Evangelion participará en Suiyo Dodesho Festival 2019, primer evento en seis años, con artículos en producción.",
-   "Evangelion participera au Suiyo Dodesho Festival 2019, premier événement en six ans, articles en production."
-  ],
-  "p1": [
-   "日期／期間：2019-08-28",
-   "日期／期間：2019-08-28",
-   "日期／期间：2019-08-28",
-   "Date / Period: 2019-08-28",
-   "日付・期間：2019-08-28",
-   "날짜·기간：2019-08-28",
-   "Fecha / periodo: 2019-08-28",
-   "Date / période: 2019-08-28"
-  ]
- }
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

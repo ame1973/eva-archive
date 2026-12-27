@@ -2,7 +2,10 @@
  "id": "eva-6631",
  "publishedAt": "2019-08-21",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2019-11-22",
+  "end": "2019-11-22"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/6631",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "澀谷 PARCO 首間 RADIO EVA 實體店「RADIO EVA STORE」開幕日定於11月22日 First RADIO EVA Physical Store at Shibuya Parco Opens 22 November 渋谷PARCOにオープンするRADIO EVA初のリアルストア「RADIO EVA STORE」オープン日が11月22日に決定|cat.news",
- "image": null,
+ "search": "RADIO EVA STORE 渋谷PARCO 澀谷 PARCO Shibuya Parco CUBE 宇田川町15-1 リアルストア 實體店 |cat.news",
+ "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a9dbac812ba0e58b9b4e18eb71f4c70b.webp",
  "link": "https://www.eva-info.jp/6631",
  "source": "EVA INFO JP",
  "i18n": {
@@ -32,52 +35,114 @@
   "t": [
    "澀谷 PARCO 首間 RADIO EVA 實體店「RADIO EVA STORE」開幕日定於11月22日",
    "澀谷 PARCO 首間 RADIO EVA 實體店「RADIO EVA STORE」開幕日定於11月22日",
-   "涩谷 PARCO 首间 RADIO EVA 实体店「RADIO EVA STORE」开幕日定于11月22日",
+   "涩谷 PARCO 首间 RADIO EVA 实体店“RADIO EVA STORE”开幕日定于11月22日",
    "First RADIO EVA Physical Store at Shibuya Parco Opens 22 November",
    "渋谷PARCOにオープンするRADIO EVA初のリアルストア「RADIO EVA STORE」オープン日が11月22日に決定",
-   "시부야 파르코 RADIO EVA 첫 리얼 스토어 「RADIO EVA STORE」 오픈일 11월 22일 결정",
-   "Primera tienda física RADIO EVA en Shibuya Parco abre el 22 de noviembre",
-   "Première boutique physique RADIO EVA à Shibuya Parco ouvre le 22 novembre"
+   "시부야 PARCO 첫 RADIO EVA 실물 매장 'RADIO EVA STORE' 개점일 11월 22일 결정",
+   "La primera tienda física RADIO EVA en Shibuya Parco abre el 22 de noviembre",
+   "Premier magasin physique RADIO EVA à Shibuya Parco, ouverture le 22 novembre"
   ],
   "short": [
-   "RADIO EVA 首間實體店11月22日在新生澀谷 PARCO 五樓開幕，計劃多款限定商品及與人氣品牌聯動。",
-   "RADIO EVA 首間實體店11月22日喺新生澀谷 PARCO 五樓開幕，計劃多款限定商品及同受歡迎品牌聯動。",
-   "RADIO EVA 首间实体店11月22日在新生涩谷 PARCO 五楼开幕，计划多款限定商品及与人气品牌联动。",
-   "RADIO EVA's first physical store opens 22 November on Shibuya Parco's fifth floor, planning many exclusive items and popular-brand collaborations.",
-   "RADIO EVA初のリアルストアが11月22日に新生渋谷パルコ5階でオープンし、限定アイテム多数や人気ブランドコラボを企画中。",
-   "RADIO EVA 첫 리얼 스토어가 11월 22일 신생 시부야 파르코 5층 오픈, 한정 아이템 다수와 인기 브랜드 콜라보 기획 중.",
-   "Primera tienda física RADIO EVA abre el 22 de noviembre en la quinta planta de Shibuya Parco, con exclusivos y colaboraciones.",
-   "Première boutique physique RADIO EVA ouvre le 22 novembre au 5e étage de Shibuya Parco, avec exclusivités et collaborations."
+   "RADIO EVA 首間實體店於2019年11月22日（星期五）在新生澀谷 PARCO 五樓 CUBE（暫稱）開幕，地址東京都澀谷區宇田川町15-1，營業10:00至21:00，計劃多款限定商品及與人氣品牌聯動。",
+   "RADIO EVA 首間實體店於2019年11月22日（星期五）在新生澀谷 PARCO 五樓 CUBE（暫稱）開幕，地址東京都澀谷區宇田川町15-1，營業10:00至21:00，計劃多款限定商品及與人氣品牌聯動。",
+   "RADIO EVA 首间实体店于2019年11月22日（星期五）在新生涩谷 PARCO 五楼 CUBE（暂称）开幕，地址东京都涩谷区宇田川町15-1，营业10:00至21:00，计划多款限定商品及与人气品牌联动。",
+   "RADIO EVA's first physical store opened on Friday 22 November 2019 in CUBE (tentative name) on the fifth floor of the renewed Shibuya Parco, 15-1 Udagawacho, Shibuya, Tokyo, 10:00-21:00, planning many exclusive items and popular-brand collaborations.",
+   "RADIO EVA初のリアルストアが2019年11月22日（金）に新生渋谷PARCO5階「CUBE（仮称）」でオープン。東京都渋谷区宇田川町15-1、営業10:00～21:00、限定アイテム多数と人気ブランドとのコラボを予定。",
+   "RADIO EVA 첫 실물 매장이 2019년 11월 22일(금) 새 시부야 PARCO 5층 CUBE(가칭)에서 개점했다. 도쿄도 시부야구 우다가와초 15-1, 영업 10:00~21:00, 한정 아이템 다수와 인기 브랜드 콜라보 예정이었다.",
+   "La primera tienda física RADIO EVA abrió el viernes 22 de noviembre de 2019 en CUBE (nombre provisional), quinta planta del renovado Shibuya Parco, Udagawacho 15-1, Shibuya, Tokio, de 10:00 a 21:00, con muchos artículos exclusivos y colaboraciones con marcas populares.",
+   "Le premier magasin physique RADIO EVA a ouvert le vendredi 22 novembre 2019 dans CUBE (nom provisoire) au cinquième étage du Shibuya Parco rénové, 15-1 Udagawacho, Shibuya, Tokyo, de 10h00 à 21h00, avec de nombreux articles exclusifs et collaborations avec des marques populaires."
   ],
   "full": [
-   "<h4>概要</h4><p>RADIO EVA 首間實體店11月22日在新生澀谷 PARCO 五樓開幕，計劃多款限定商品及與人氣品牌聯動。</p><h4>詳情</h4><p>澀谷 PARCO 五樓一角將設前所未有的新購物區，詳情待續報。</p>",
-   "<h4>概要</h4><p>RADIO EVA 首間實體店11月22日喺新生澀谷 PARCO 五樓開幕，計劃多款限定商品及同受歡迎品牌聯動。</p><h4>詳情</h4><p>澀谷 PARCO 五樓一角將設前所未有嘅新購物區，詳情待續報。</p>",
-   "<h4>概要</h4><p>RADIO EVA 首间实体店11月22日在新生涩谷 PARCO 五楼开幕，计划多款限定商品及与人气品牌联动。</p><h4>详情</h4><p>涩谷 PARCO 五楼一角将设前所未有的新购物区，详情待续报。</p>",
-   "<h4>Overview</h4><p>RADIO EVA's first physical store opens 22 November on Shibuya Parco's fifth floor, planning many exclusive items and popular-brand collaborations.</p><h4>Details</h4><p>A corner of Shibuya Parco's fifth floor will host an unprecedented new shopping area, details to follow.</p>",
-   "<h4>概要</h4><p>RADIO EVA初のリアルストアが11月22日に新生渋谷パルコ5階でオープンし、限定アイテム多数や人気ブランドコラボを企画中。</p><h4>詳細</h4><p>渋谷パルコ5階の一角はこれまでにない新たなショッピングエリアとなり、詳細は続報を待つ。</p>",
-   "<h4>개요</h4><p>RADIO EVA 첫 리얼 스토어가 11월 22일 신생 시부야 파르코 5층 오픈, 한정 아이템 다수와 인기 브랜드 콜라보 기획 중.</p><h4>상세</h4><p>시부야 파르코 5층 한쪽은 전례 없는 새 쇼핑 구역이 되며 상세는 속보를 기다린다.</p>",
-   "<h4>Resumen</h4><p>Primera tienda física RADIO EVA abre el 22 de noviembre en la quinta planta de Shibuya Parco, con exclusivos y colaboraciones.</p><h4>Detalles</h4><p>Un rincón de la quinta planta acogerá una zona comercial sin precedentes, detalles próximamente.</p>",
-   "<h4>Aperçu</h4><p>Première boutique physique RADIO EVA ouvre le 22 novembre au 5e étage de Shibuya Parco, avec exclusivités et collaborations.</p><h4>Détails</h4><p>Un coin du 5e étage accueillera une zone commerciale inédite, détails à suivre.</p>"
+   "<h4>概要</h4><p>RADIO EVA 首間實體店「RADIO EVA STORE」於2019年8月21日（星期三）公布開幕日，2019年11月22日（星期五）作為新生澀谷 PARCO 開幕店舖之一，在五樓開業。11月開幕時計劃推出多款 RADIO EVA STORE 限定商品，亦正策劃與人氣品牌聯動商品，詳情待續報。店舖地址為東京都澀谷區宇田川町15-1 澀谷PARCO 5F，營業時間10:00至21:00，定休日當時未定。</p><h4>詳情</h4><p>澀谷 PARCO 五樓一角引入全新型購物系統，店面銷售結合網店的全渠道賣場「CUBE（暫稱）」：以較小空間與店面庫存，運用數碼技術讓顧客找到所需商品，強化陳列室功能的 NEXT 店舖以策略商品與限定商品為主，其他商品以數碼庫存管理並在 PARCO ONLINE STORE 網店販售。共用區大型顯示屏與店內顯示屏可把資料直接傳送到顧客手機，隨時購買不在店面的網上商品。公告稱 RADIO EVA 探索福音戰士新表現，不限於時裝，透過多樣商品輸出，邀請顧客在運用最新技術的 CUBE 體驗其新世界觀；店內效果圖標示為 CUBE 示意圖。</p>",
+   "<h4>概要</h4><p>RADIO EVA 首間實體店「RADIO EVA STORE」於2019年8月21日（星期三）公布開幕日，2019年11月22日（星期五）作為新生澀谷 PARCO 開幕店舖之一，在五樓開業。11月開幕時計劃推出多款 RADIO EVA STORE 限定商品，亦正策劃與人氣品牌聯動商品，詳情待續報。店舖地址為東京都澀谷區宇田川町15-1 澀谷PARCO 5F，營業時間10:00至21:00，定休日當時未定。</p><h4>詳情</h4><p>澀谷 PARCO 五樓一角引入全新型購物系統，店面銷售結合網店的全渠道賣場「CUBE（暫稱）」：以較小空間與店面庫存，運用數碼技術讓顧客找到所需商品，強化陳列室功能的 NEXT 店舖以策略商品與限定商品為主，其他商品以數碼庫存管理並在 PARCO ONLINE STORE 網店販售。共用區大型顯示屏與店內顯示屏可把資料直接傳送到顧客手機，隨時購買不在店面的網上商品。公告稱 RADIO EVA 探索福音戰士新表現，不限於時裝，透過多樣商品輸出，邀請顧客在運用最新技術的 CUBE 體驗其新世界觀；店內效果圖標示為 CUBE 示意圖。</p>",
+   "<h4>概要</h4><p>RADIO EVA 首间实体店“RADIO EVA STORE”于2019年8月21日（星期三）公布开幕日，2019年11月22日（星期五）作为新生涩谷 PARCO 开幕店舖之一，在五楼开业。11月开幕时计划推出多款 RADIO EVA STORE 限定商品，亦正策划与人气品牌联动商品，详情待续报。店舖地址为东京都涩谷区宇田川町15-1 涩谷PARCO 5F，营业时间10:00至21:00，定休日当时未定。</p><h4>详情</h4><p>涩谷 PARCO 五楼一角引入全新型购物系统，店面销售结合网店的全渠道卖场“CUBE（暂称）”：以较小空间与店面库存，运用数码技术让顾客找到所需商品，强化陈列室功能的 NEXT 店舖以策略商品与限定商品为主，其他商品以数码库存管理并在 PARCO ONLINE STORE 网店贩售。共用区大型显示屏与店内显示屏可把资料直接传送到顾客手机，随时购买不在店面的网上商品。公告称 RADIO EVA 探索福音战士新表现，不限于时装，透过多样商品输出，邀请顾客在运用最新技术的 CUBE 体验其新世界观；店内效果图标示为 CUBE 示意图。</p>",
+   "<h4>Overview</h4><p>RADIO EVA's first physical store, Radio Eva Store, had its opening date announced on Wednesday 21 August 2019 and opened on Friday 22 November 2019 as an opening store of the renewed Shibuya Parco, on the fifth floor. Many Radio Eva Store exclusive items were planned for the November opening, with collaboration items with popular brands also in planning and details to follow. The address was Shibuya Parco 5F, 15-1 Udagawacho, Shibuya, Tokyo, hours 10:00-21:00, regular closing day undecided at the time.</p><h4>Details</h4><p>Part of Shibuya Parco's fifth floor introduced a new shopping system, the omni-channel sales floor CUBE (tentative name) combining in-store sales with e-commerce: with smaller space and in-store stock, digital technology would help customers find desired products in a NEXT store with stronger showroom functions centred on strategic and exclusive items, while other products were digitally inventory-managed and sold on Parco Online Store. Large signage in common areas and in-store signage could send data directly to customers' smartphones to buy online products not in store at any time. The notice said Radio Eva explored new Evangelion expression beyond fashion through diverse items and invited customers to experience its new world in CUBE using the latest technology; the interior rendering was labelled a CUBE image.</p>",
+   "<h4>概要</h4><p>RADIO EVA初のリアルストア『RADIO EVA STORE』のオープン日が2019年8月21日（水）に発表され、2019年11月22日（金）に新生渋谷PARCOのオープニング店舗として5階で展開した。11月のオープン時には限定アイテムを多数展開予定で、人気ブランドとのコラボアイテムも企画中、詳細は続報とされた。所在地は東京都渋谷区宇田川町15-1渋谷PARCO5F、営業時間10:00～21:00、定休日は当時未定。</p><h4>詳細</h4><p>渋谷PARCO5階の一角は新たなショッピングシステムを導入し、店頭販売にECを併設したオムニチャネル型売場「CUBE（仮称）」として展開した。従来より小さなスペース・店頭在庫数でデジタル技術を活用し、ショールーム機能を高めたNEXT店舗として戦略アイテムや限定商品を中心にそろえ、その他はデジタルで在庫管理しPARCO ONLINE STOREで販売した。共用部の大型サイネージや店内サイネージから手持ちのスマートフォンへ直接データを転送し、店頭にないオンライン商品をいつでも買える仕組みも整えた。RADIO EVAはファッションにとどまらず多様なアイテムでエヴァンゲリオンの新しい表現を模索し、最新技術のCUBEで新たな世界観を体感できるとした。店内図はCUBEイメージ。</p>",
+   "<h4>개요</h4><p>RADIO EVA 첫 실물 매장 'RADIO EVA STORE'의 개점일이 2019년 8월 21일(수) 발표됐고, 2019년 11월 22일(금) 새 시부야 PARCO 개점 매장으로 5층에서 전개했다. 11월 개점 시 한정 아이템을 다수 전개할 예정이었고 인기 브랜드와의 콜라보 아이템도 기획 중이며 상세는 후속 보도였다. 주소는 도쿄도 시부야구 우다가와초 15-1 시부야 PARCO 5F, 영업 10:00~21:00, 정기휴일은 당시 미정이었다.</p><h4>상세</h4><p>시부야 PARCO 5층 한쪽은 새 쇼핑 시스템을 도입해 매장 판매에 EC를 병설한 옴니채널 매장 'CUBE(가칭)'로 전개했다. 기존보다 작은 공간·매장 재고로 디지털 기술을 활용해 쇼룸 기능을 높인 NEXT 매장으로 전략 아이템과 한정 상품을 중심으로 갖추고, 그 외는 디지털 재고 관리해 PARCO ONLINE STORE에서 판매했다. 공용부 대형 사이니지와 매장 내 사이니지에서 스마트폰으로 직접 데이터를 전송해 매장에 없는 온라인 상품을 언제든 살 수 있는 구조도 마련했다. RADIO EVA는 패션에 그치지 않고 다양한 아이템으로 에반게리온의 새 표현을 모색하며 최신 기술 CUBE에서 새 세계관을 체험할 수 있다고 했다. 매장 그림은 CUBE 이미지였다.</p>",
+   "<h4>Resumen</h4><p>La fecha de apertura de la primera tienda física RADIO EVA, Radio Eva Store, se anunció el miércoles 21 de agosto de 2019 y abrió el viernes 22 de noviembre de 2019 como tienda inaugural del renovado Shibuya Parco, en la quinta planta. Se planeaban muchos artículos exclusivos para la apertura de noviembre y colaboraciones con marcas populares, con detalles por anunciar. La dirección era Shibuya Parco 5F, Udagawacho 15-1, Shibuya, Tokio, horario de 10:00 a 21:00 y día de cierre regular indeciso entonces.</p><h4>Detalles</h4><p>Parte de la quinta planta introdujo un nuevo sistema de compra, el espacio omnicanal CUBE (nombre provisional) que combinaba venta en tienda y comercio electrónico: con menos espacio e inventario, la tecnología digital ayudaría a encontrar productos en una tienda NEXT con mayor función de sala de exposición, centrada en artículos estratégicos y exclusivos, mientras otros se gestionaban digitalmente y se vendían en Parco Online Store. La señalización grande en zonas comunes y en tienda podía enviar datos directamente al teléfono para comprar productos online no presentes. El aviso decía que Radio Eva exploraba una nueva expresión de Evangelion más allá de la moda mediante artículos diversos e invitaba a experimentar su nuevo mundo en CUBE con la última tecnología; la imagen interior era una ilustración de CUBE.</p>",
+   "<h4>Aperçu</h4><p>La date d'ouverture du premier magasin physique RADIO EVA, Radio Eva Store, a été annoncée le mercredi 21 août 2019 et il a ouvert le vendredi 22 novembre 2019 comme magasin d'ouverture du Shibuya Parco rénové, au cinquième étage. De nombreux articles exclusifs étaient prévus pour l'ouverture de novembre, ainsi que des collaborations avec des marques populaires, détails à suivre. L'adresse était Shibuya Parco 5F, 15-1 Udagawacho, Shibuya, Tokyo, horaires 10h00-21h00, jour de fermeture régulière indécis alors.</p><h4>Détails</h4><p>Une partie du cinquième étage introduisait un nouveau système d'achat, l'espace omnicanal CUBE (nom provisoire) combinant vente en magasin et e-commerce : avec moins d'espace et de stock, la technologie numérique aiderait à trouver les produits dans un magasin NEXT à fonction showroom renforcée, centré sur articles stratégiques et exclusifs, les autres étant gérés numériquement et vendus sur Parco Online Store. La grande signalétique des espaces communs et du magasin pouvait envoyer des données directement au smartphone pour acheter à tout moment des produits en ligne absents. L'avis disait que Radio Eva explorait une nouvelle expression d'Evangelion au-delà de la mode via des articles divers et invitait à découvrir son nouveau monde dans CUBE avec les dernières technologies ; l'image intérieure était une illustration de CUBE.</p>"
   ],
   "d": [
-   "RADIO EVA 首間實體店11月22日在新生澀谷 PARCO 五樓開幕，計劃多款限定商品及與人氣品牌聯動。",
-   "RADIO EVA 首間實體店11月22日喺新生澀谷 PARCO 五樓開幕，計劃多款限定商品及同受歡迎品牌聯動。",
-   "RADIO EVA 首间实体店11月22日在新生涩谷 PARCO 五楼开幕，计划多款限定商品及与人气品牌联动。",
-   "RADIO EVA's first physical store opens 22 November on Shibuya Parco's fifth floor, planning many exclusive items and popular-brand collaborations.",
-   "RADIO EVA初のリアルストアが11月22日に新生渋谷パルコ5階でオープンし、限定アイテム多数や人気ブランドコラボを企画中。",
-   "RADIO EVA 첫 리얼 스토어가 11월 22일 신생 시부야 파르코 5층 오픈, 한정 아이템 다수와 인기 브랜드 콜라보 기획 중.",
-   "Primera tienda física RADIO EVA abre el 22 de noviembre en la quinta planta de Shibuya Parco, con exclusivos y colaboraciones.",
-   "Première boutique physique RADIO EVA ouvre le 22 novembre au 5e étage de Shibuya Parco, avec exclusivités et collaborations."
+   "RADIO EVA 首間實體店於2019年11月22日（星期五）在新生澀谷 PARCO 五樓 CUBE（暫稱）開幕，地址東京都澀谷區宇田川町15-1，營業10:00至21:00，計劃多款限定商品及與人氣品牌聯動。",
+   "RADIO EVA 首間實體店於2019年11月22日（星期五）在新生澀谷 PARCO 五樓 CUBE（暫稱）開幕，地址東京都澀谷區宇田川町15-1，營業10:00至21:00，計劃多款限定商品及與人氣品牌聯動。",
+   "RADIO EVA 首间实体店于2019年11月22日（星期五）在新生涩谷 PARCO 五楼 CUBE（暂称）开幕，地址东京都涩谷区宇田川町15-1，营业10:00至21:00，计划多款限定商品及与人气品牌联动。",
+   "RADIO EVA's first physical store opened on Friday 22 November 2019 in CUBE (tentative name) on the fifth floor of the renewed Shibuya Parco, 15-1 Udagawacho, Shibuya, Tokyo, 10:00-21:00, planning many exclusive items and popular-brand collaborations.",
+   "RADIO EVA初のリアルストアが2019年11月22日（金）に新生渋谷PARCO5階「CUBE（仮称）」でオープン。東京都渋谷区宇田川町15-1、営業10:00～21:00、限定アイテム多数と人気ブランドとのコラボを予定。",
+   "RADIO EVA 첫 실물 매장이 2019년 11월 22일(금) 새 시부야 PARCO 5층 CUBE(가칭)에서 개점했다. 도쿄도 시부야구 우다가와초 15-1, 영업 10:00~21:00, 한정 아이템 다수와 인기 브랜드 콜라보 예정이었다.",
+   "La primera tienda física RADIO EVA abrió el viernes 22 de noviembre de 2019 en CUBE (nombre provisional), quinta planta del renovado Shibuya Parco, Udagawacho 15-1, Shibuya, Tokio, de 10:00 a 21:00, con muchos artículos exclusivos y colaboraciones con marcas populares.",
+   "Le premier magasin physique RADIO EVA a ouvert le vendredi 22 novembre 2019 dans CUBE (nom provisoire) au cinquième étage du Shibuya Parco rénové, 15-1 Udagawacho, Shibuya, Tokyo, de 10h00 à 21h00, avec de nombreux articles exclusifs et collaborations avec des marques populaires."
   ],
   "p1": [
-   "日期／期間：2019-08-21",
-   "日期／期間：2019-08-21",
-   "日期／期间：2019-08-21",
-   "Date / Period: 2019-08-21",
-   "日付・期間：2019-08-21",
-   "날짜·기간：2019-08-21",
-   "Fecha / periodo: 2019-08-21",
-   "Date / période: 2019-08-21"
+   "開幕：2019-11-22，澀谷 PARCO 5F",
+   "開幕：2019-11-22，澀谷 PARCO 5F",
+   "开幕：2019-11-22，涩谷 PARCO 5F",
+   "Opening: 22 Nov 2019, Shibuya Parco 5F",
+   "オープン：2019-11-22、渋谷PARCO5F",
+   "개점: 2019-11-22, 시부야 PARCO 5F",
+   "Apertura: 22 nov 2019, Shibuya Parco 5F",
+   "Ouverture : 22 nov. 2019, Shibuya Parco 5F"
+  ],
+  "p2": [
+   "地址：東京都澀谷區宇田川町15-1；營業10:00–21:00",
+   "地址：東京都澀谷區宇田川町15-1；營業10:00–21:00",
+   "地址：东京都涩谷区宇田川町15-1；营业10:00–21:00",
+   "Address: 15-1 Udagawacho, Shibuya, Tokyo; 10:00-21:00",
+   "所在地：東京都渋谷区宇田川町15-1、10:00～21:00",
+   "주소: 도쿄도 시부야구 우다가와초 15-1, 10:00~21:00",
+   "Dirección: Udagawacho 15-1, Shibuya, Tokio; 10:00-21:00",
+   "Adresse : 15-1 Udagawacho, Shibuya, Tokyo ; 10h00-21h00"
+  ],
+  "gal1": [
+   "RADIO EVA 時裝造型五位角色插圖",
+   "RADIO EVA 時裝造型五位角色插圖",
+   "RADIO EVA 时装造型五位角色插图",
+   "Illustration of five characters in Radio Eva fashion outfits",
+   "RADIO EVAファッション姿の5キャラクターイラスト",
+   "RADIO EVA 패션 차림 다섯 캐릭터 일러스트",
+   "Ilustración de cinco personajes con moda Radio Eva",
+   "Illustration de cinq personnages en tenues Radio Eva"
+  ],
+  "gal2": [
+   "RADIO EVA 綠黑圖案與橙色夕陽圖案設計圖",
+   "RADIO EVA 綠黑圖案與橙色夕陽圖案設計圖",
+   "RADIO EVA 绿黑图案与橙色夕阳图案设计图",
+   "Radio Eva green-black pattern and orange sunset pattern designs",
+   "RADIO EVAの緑黒柄とオレンジ夕日柄のデザイン図",
+   "RADIO EVA 녹색·검은 무늬와 주황 노을 무늬 디자인도",
+   "Diseños de patrones verde-negro y atardecer naranja de Radio Eva",
+   "Motifs vert-noir et coucher de soleil orange de Radio Eva"
+  ],
+  "gal3": [
+   "澀谷 PARCO CUBE 賣場效果圖（示意圖）",
+   "澀谷 PARCO CUBE 賣場效果圖（示意圖）",
+   "涩谷 PARCO CUBE 卖场效果图（示意图）",
+   "Shibuya Parco CUBE sales floor rendering (illustrative image)",
+   "渋谷PARCO CUBE売場イメージ図",
+   "시부야 PARCO CUBE 매장 이미지 그림",
+   "Imagen ilustrativa del espacio CUBE de Shibuya Parco",
+   "Image illustrative de l'espace CUBE de Shibuya Parco"
   ]
- }
+ },
+ "images": [
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-57f97431e5e4d395fdab3f081eab375a.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63d97753af052a14a5d7909646dcc722.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6f094c1af738803887c4598b6009b432.webp",
+   "altKey": "gal3"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 4,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-27",
+ "related": [
+  "collab:f262"
+ ]
 }
