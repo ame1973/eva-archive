@@ -26,6 +26,7 @@
  * prebuild/predev hooks in package.json, after the news dictionary
  * generator so data/news-search-idx.json is current.
  */
+import { newsPointKeys } from '../lib/news-points.ts';
 import { listedCollabs } from '../lib/collab-list.ts';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -110,11 +111,8 @@ const periodTuple = (period) =>
   period ? [period.start, period.end ?? null] : null;
 
 function newsItem(r, li) {
-  const points = Object.keys(r.i18n)
-    .filter((k) => /^p\d+$/.test(k))
-    .sort()
-    .map((k) => pick(r.i18n[k], li))
-    .filter(Boolean);
+  const points = newsPointKeys(r.i18n, (values) => pick(values, li))
+    .map((key) => pick(r.i18n[key], li));
   return [
     r.id,
     slugFor('news', r.id),

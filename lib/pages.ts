@@ -85,10 +85,10 @@ function promotePageHeading(view: string, html: string): string {
   return html.replace(/<h2>([\s\S]*?)<\/h2>/, '<h1 class="pageh1">$1</h1>');
 }
 
-const PAGES: Record<string, (variant?: number) => PageContent> = {
+const PAGES: Record<string, (variant: number | undefined, lang: Lang) => PageContent> = {
   home: () => ({ html: home }),
   about: () => ({ html: about }),
-  news: (page) => ({ html: newsPageHtml(newsSkeleton, page ?? 1) }),
+  news: (page, lang) => ({ html: newsPageHtml(newsSkeleton, page, lang) }),
   bookmarks: () => ({ html: bookmarks }),
   downloads: () => ({ html: downloads }),
   official: () => ({ html: official }),
@@ -136,35 +136,35 @@ export function getPage(
 ): PageContent | null {
   const make = PAGES[view];
   if (!make) return null;
-  const baseKey = variant == null ? view : `${view}:${variant}`;
-  let base = baseCache.get(baseKey);
+  const viewKey = variant == null ? view : `${view}:${variant}`;
+  const cacheKey = `${lang}:${viewKey}`;
+  const cached = localisedCache.get(cacheKey);
+  if (cached) return cached;
+  /* News bullet selection already depends on the target language. */
+  let base = baseCache.get(viewKey);
   if (!base) {
     base = {
       html: uncroppedCardImages(
-        promotePageHeading(view, linkifyGoto(make(variant).html)),
+        promotePageHeading(view, linkifyGoto(make(variant, lang).html)),
         view,
       ),
     };
-    baseCache.set(baseKey, base);
+    if (view !== 'news') baseCache.set(viewKey, base);
   }
-  const cacheKey = `${lang}:${baseKey}`;
-  let localised = localisedCache.get(cacheKey);
-  if (!localised) {
-    let html = localizeHtml(base.html, lang);
-    /* Hub H1 carries the work's full name, matching the title
-       (2026-12-24); navigation labels keep the short name. */
-    const seoName = PAGE_META[view]?.seoName;
-    if (seoName && view !== 'home') {
-      const label = pickLang(seoName, lang)
-        .replace(/&/g, '&amp;').replace(/</g, '&lt;');
-      html = html.replace(
-        /<h1 class="pageh1">[\s\S]*?<\/h1>/,
-        `<h1 class="pageh1"><span>${label}</span></h1>`,
-      );
-    }
-    localised = { html };
-    localisedCache.set(cacheKey, localised);
+  let html = localizeHtml(base.html, lang);
+  /* Hub H1 carries the work's full name, matching the title
+     (2026-12-24); navigation labels keep the short name. */
+  const seoName = PAGE_META[view]?.seoName;
+  if (seoName && view !== 'home') {
+    const label = pickLang(seoName, lang)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    html = html.replace(
+      /<h1 class="pageh1">[\s\S]*?<\/h1>/,
+      `<h1 class="pageh1"><span>${label}</span></h1>`,
+    );
   }
+  const localised = { html };
+  localisedCache.set(cacheKey, localised);
   return localised;
 }
 

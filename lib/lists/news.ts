@@ -305,10 +305,7 @@ function newsCardClientHtml(item: NewsShardItem): string {
     parts.push(
       '<ul class="newspts">' +
         item.points
-          .map(
-            (point, i) =>
-              `<li><span data-i18n="nw.r.${escHtml(item.id)}.p${i + 1}">${extArrowHtml(point)}</span></li>`,
-          )
+          .map((point) => `<li>${extArrowHtml(point)}</li>`)
           .join('') +
         '</ul>',
     );

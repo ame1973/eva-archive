@@ -26,9 +26,11 @@ import '../styles/content.css';
 import '../styles/layout.css';
 import '../styles/features.css';
 
-const latestCards = news.slice(0, 3).map((r) => newsCardHtml(r)).join('\n');
 const recommendations = Object.fromEntries(
-  LANGS.map((lang) => [lang, localizeHtml(latestCards, lang)]),
+  LANGS.map((lang) => {
+    const cards = news.slice(0, 3).map((r) => newsCardHtml(r, false, lang));
+    return [lang, localizeHtml(cards.join('\n'), lang)];
+  }),
 );
 ---
 

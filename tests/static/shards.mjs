@@ -1,3 +1,4 @@
+import { newsPointKeys } from '../../lib/news-points.ts';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert';
@@ -5,6 +6,15 @@ import os from 'node:os';
 import { execFileSync } from 'node:child_process';
 
 export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCount, listedCollabs, home, newsSlug, detail, jsAll }) {
+  const translations = {
+    short: ['A', 'B'],
+    p1: ['A', 'C'],
+    p2: ['D', 'C'],
+    p3: [' D ', 'E'],
+  };
+  assert.deepStrictEqual(newsPointKeys(translations, (v) => v[0]), ['p2']);
+  assert.deepStrictEqual(newsPointKeys(translations, (v) => v[1]), ['p1', 'p3']);
+
   /* ---- search + list shards ---- */
   const newsSearchPaths = new Map(
     Object.entries(JSON.parse(fs.readFileSync('data/news-search-idx.json', 'utf8')))
