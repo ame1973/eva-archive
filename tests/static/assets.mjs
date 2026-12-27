@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { classNames } from '../../lib/class-names.ts';
 
 export function checkAssets({ D, ok, read, exists, home }) {
   /* ---- client bundle: localStorage/sessionStorage keys ---- */
@@ -19,6 +20,11 @@ export function checkAssets({ D, ok, read, exists, home }) {
     .join('\n');
   /* Entry may be a shim; content checks run over every chunk. */
   const jsAll = js + '\n' + allJs;
+  // This selector lives in a constant and starts with an attribute.
+  // Missing its nested classes breaks lazy backdrops on detail galleries.
+  ok(allJs.includes(`:not(.${classNames.get('detailcover')})`) &&
+    allJs.includes(`.${classNames.get('newsgallery')} > figure > span`),
+    'client backdrop selectors match the compressed cover and gallery');
   const offline = new Set(JSON.parse(read('offline-assets.json')));
   for (const asset of offline) {
     const source = read(asset.slice(1));
@@ -89,6 +95,8 @@ export function checkAssets({ D, ok, read, exists, home }) {
       .filter((f) => f.endsWith('.css'))
       .map((f) => read(`_astro/${f}`))
       .join('');
+    const longSelector = new RegExp(`\\.(?:${[...classNames.keys()].join('|')})(?![\\w-])`);
+    ok(!longSelector.test(allCss), 'built CSS uses short names for mapped classes');
     ok(
       !allCss.includes('fonts.googleapis.com') &&
         !allCss.includes('fonts.gstatic.com'),
@@ -106,7 +114,7 @@ export function checkAssets({ D, ok, read, exists, home }) {
         'every contain rule centres with object-position:center',
       );
       ok(
-        /\.newsgallery\s*>\s*figure\s*>\s*span/.test(allCss) &&
+        new RegExp(String.raw`\.${classNames.get('newsgallery')}\s*>\s*figure\s*>\s*span`).test(allCss) &&
           allCss.includes('--newsgalcap'),
         'detail gallery row-equal backdrop CSS present',
       );

@@ -15,6 +15,12 @@ import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { chromium } from 'playwright-core';
+import { compactSelector } from '../lib/class-names.ts';
+
+// A live deployment may still use the long names during a rollout.
+function bothSelectors(selector) {
+  return selector + ',' + compactSelector(selector);
+}
 
 const LIVE = process.argv[2] ?? 'https://eva.huanxiang.io';
 const SHOTS = process.argv[3];
@@ -168,13 +174,13 @@ async function probe(base, urlPath, viewport) {
       });
       status = response?.status() ?? 0;
       await page
-        .waitForSelector('.detailside .sideitem', { timeout: 4000 })
+        .waitForSelector(bothSelectors('.detailside .sideitem'), { timeout: 4000 })
         .catch(() => {});
       await page.waitForTimeout(250);
     } else {
       await page.setContent(fetched.html, { waitUntil: 'domcontentloaded' });
     }
-    const data = await page.evaluate(() => {
+    const data = await page.evaluate(({ sidebar, cards, dateline }) => {
       const text = (el) =>
         (el?.textContent ?? '').replace(/\s+/g, ' ').trim();
       return {
@@ -193,21 +199,21 @@ async function probe(base, urlPath, viewport) {
              Sidebar structure/counts are asserted by the
              interactive suite instead. */
           main
-            .querySelectorAll(
-              'script,style,noscript,template,[hidden],.detailside',
-            )
+            .querySelectorAll('script,style,noscript,template,[hidden],' + sidebar)
             .forEach((el) => el.remove());
           return text(main).length;
         })(),
-        cards: document.querySelectorAll(
-          '.newscard,.collabcard,.card,.scene,.personcard,.codexcard',
-        ).length,
-        datelines: document.querySelectorAll('.dateline').length,
+        cards: document.querySelectorAll(cards).length,
+        datelines: document.querySelectorAll(dateline).length,
         images: document.querySelectorAll('main img').length,
         navGroups: [...document.querySelectorAll('.mainnav [data-group]')]
           .map(text)
           .join('|'),
       };
+    }, {
+      sidebar: bothSelectors('.detailside'),
+      cards: bothSelectors('.newscard,.collabcard,.card,.scene,.personcard,.codexcard'),
+      dateline: bothSelectors('.dateline'),
     });
     return { status, ...data };
   } catch (error) {

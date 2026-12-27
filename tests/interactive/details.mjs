@@ -1,3 +1,4 @@
+import { compactSelector as css } from '../../lib/class-names.ts';
 import fs from 'node:fs';
 
 export async function checkDetails({ page, goto, ok, browser, BASE }) {
@@ -11,18 +12,17 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   ok(detailHref > 0, 'news manifest reachable');
   await goto('/news/');
   const firstDetail = await page
-    .locator('.newscard a.cardtitlelink')
+    .locator(css('.newscard a.cardtitlelink'))
     .first()
     .getAttribute('href');
   await goto(firstDetail);
-  await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
+  await page.waitForSelector(css('.detailside .sideitem'), { timeout: 15000 });
   /* News detail: collaborations block is latest-first, not random. */
   const collabPool = await page.evaluate(async () =>
     fetch('/data/side/en/collab.json').then((r) => r.json()),
   );
   ok(
-    await page.evaluate(() => {
-      const heading = document.querySelector('.detailcard h1.detailh1');
+    await page.locator(css('.detailcard h1.detailh1')).evaluate((heading) => {
       const label = document.querySelector('#crumb .sub');
       const title = document.querySelector('main').dataset.crumbTitle ||
         heading.textContent.replace(/\s+/g, ' ').trim();
@@ -30,8 +30,7 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
     }),
     'news breadcrumb shows the localized detail title',
   );
-  const newsSideCollab = await page.evaluate(() => {
-    const block = document.querySelectorAll('.detailside .sideblock')[1];
+  const newsSideCollab = await page.locator(css('.detailside .sideblock')).nth(1).evaluate((block) => {
     return {
       hrefs: [...block.querySelectorAll('.sideitem')].map((a) =>
         a.getAttribute('href'),
@@ -55,9 +54,8 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   /* Collaboration detail: own block is latest 5 (excluding itself);
      the scenes block stays random/shuffleable. */
   await goto(collabPool[0].href);
-  await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
-  const collabSide = await page.evaluate(() => {
-    const block = document.querySelectorAll('.detailside .sideblock')[0];
+  await page.waitForSelector(css('.detailside .sideitem'), { timeout: 15000 });
+  const collabSide = await page.locator(css('.detailside .sideblock')).nth(0).evaluate((block) => {
     return {
       hrefs: [...block.querySelectorAll('.sideitem')].map((a) =>
         a.getAttribute('href'),
@@ -102,8 +100,8 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   ok(await page.locator('#langSel').count(), 'detail language select injected');
   ok(await page.locator('.sitefooter').count(), 'detail footer appended');
   ok(await page.locator('#backTop').count(), 'detail back-to-top appended');
-  const sideCounts = await page.evaluate(() =>
-    [...document.querySelectorAll('.detailside .sideblock')].map(
+  const sideCounts = await page.locator(css('.detailside .sideblock')).evaluateAll(blocks =>
+    blocks.map(
       (block) => block.querySelectorAll('.sideitem').length,
     ),
   );
@@ -112,7 +110,7 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
     `detail sidebar blocks latest news5 + latest collab4 (${sideCounts})`,
   );
   ok(
-    (await page.locator('.detailside .sidemore').count()) === 2,
+    (await page.locator(css('.detailside .sidemore')).count()) === 2,
     'detail sidebar view-all links',
   );
   /* Search works from a slim page too. */
@@ -131,18 +129,18 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   });
   await shellOnly.goto(BASE + coverPath, { waitUntil: 'domcontentloaded' });
   ok(
-    await shellOnly.locator('.detailcover img').evaluate((img) =>
+    await shellOnly.locator(css('.detailcover img')).evaluate((img) =>
       img.parentElement.style.getPropertyValue('--img').includes(img.src)),
     'detail shell sets the backdrop before the client bundle loads',
   );
   await shellOnly.close();
 
   await goto(coverPath);
-  const cover = page.locator('.detailcover img');
+  const cover = page.locator(css('.detailcover img'));
   const imagePath = await cover.getAttribute('src');
   ok(
-    await cover.evaluate((img) =>
-      getComputedStyle(img.closest('.detailcover'), '::before').backgroundImage.includes(img.src)),
+    await cover.evaluate((img, selector) =>
+      getComputedStyle(img.closest(selector), '::before').backgroundImage.includes(img.src), css('.detailcover')),
     'detail cover backdrop uses the thumbnail even on high-DPR screens',
   );
   await cover.click();
@@ -160,18 +158,22 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   await goto(
     `/news/${JSON.parse(fs.readFileSync('data/slugs.json', 'utf8')).news['eva-28373']}/`,
   );
-  await page.waitForSelector('.detailside .sideitem', { timeout: 15000 });
-  const lbScope = await page.evaluate(() => ({
+  await page.waitForSelector(css('.detailside .sideitem'), { timeout: 15000 });
+  const lbScope = await page.evaluate(({ gallery, cover, side }) => ({
     /* Gallery = cover first + additional images; the top cover
        duplicates gallery image 1 and is not cycled twice. */
-    detail: [...document.querySelectorAll('.detailcard .newsgallery img')]
+    detail: [...document.querySelectorAll(gallery)]
       .filter((im) => im.getClientRects().length > 0)
       .map((im) => im.getAttribute('src')),
     cover: document
-      .querySelector('.detailcard [data-lb-cover]')
+      .querySelector(cover)
       ?.getAttribute('src'),
-    side: document.querySelectorAll('.detailside img').length,
-  }));
+    side: document.querySelectorAll(side).length,
+  }), {
+    gallery: css('.detailcard .newsgallery img'),
+    cover: css('.detailcard [data-lb-cover]'),
+    side: css('.detailside img'),
+  });
   ok(
     lbScope.cover === lbScope.detail[0],
     'detail cover is the first gallery image',
@@ -180,7 +182,7 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
     lbScope.detail.length >= 2 && lbScope.side > 0,
     `detail gallery + sidebar thumbs present (${lbScope.detail.length} + ${lbScope.side})`,
   );
-  await page.locator('.detailcard img').first().click();
+  await page.locator(css('.detailcard img')).first().click();
   await page.waitForTimeout(250);
   ok(
     !(await page.locator('#lightbox').evaluate((el) => el.hidden)),
@@ -301,8 +303,7 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   /* Desktop sidebar follows the scroll; taller than the viewport,
      it sticks by its bottom edge so no block is stranded. */
   const sideGeom = () =>
-    page.evaluate(() => {
-      const aside = document.querySelector('.detailside');
+    page.locator(css('.detailside')).evaluate((aside) => {
       const r = aside.getBoundingClientRect();
       return {
         position: getComputedStyle(aside).position,
@@ -337,20 +338,20 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
     const noJsPage = await noJs.newPage();
     await noJsPage.goto(BASE + firstDetail, { waitUntil: 'domcontentloaded' });
     ok(
-      (await noJsPage.locator('.nsnav a').count()) >= 5,
+      (await noJsPage.locator(css('.nsnav a')).count()) >= 5,
       'no-JS detail noscript nav links',
     );
     ok(
       (await noJsPage.title()).length > 0 &&
-        (await noJsPage.locator('.detailcard').count()) === 1,
+        (await noJsPage.locator(css('.detailcard')).count()) === 1,
       'no-JS detail title + content server-rendered',
     );
     ok(
-      (await noJsPage.locator('.offlinks a').count()) >= 1,
+      (await noJsPage.locator(css('.offlinks a')).count()) >= 1,
       'no-JS detail source links present',
     );
     ok(
-      await noJsPage.locator('.newscard > .offlinks > a').first().evaluate((link) => {
+      await noJsPage.locator(css('.newscard > .offlinks > a')).first().evaluate((link) => {
         const arrow = getComputedStyle(link, '::after');
         return arrow.content === '""' && arrow.maskImage.includes('image/svg+xml');
       }),

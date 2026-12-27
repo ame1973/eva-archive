@@ -9,6 +9,8 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { compactClasses } from './lib/class-names.ts';
+import { compactClassPlugin } from './scripts/compact-classes.mjs';
 import { prepareAssets } from './scripts/prepare-assets.mjs';
 import { writeOfflineAssets } from './scripts/offline-assets.mjs';
 import { buildArchiveData } from './scripts/build-archive-data.mjs';
@@ -82,8 +84,11 @@ function compactHtml(html) {
     }
     out += tag.replace(
       /(\s[a-zA-Z-]+)="([^"]*)"/g,
-      (whole, name, value) =>
-        value && SAFE_UNQUOTED.test(value) ? `${name}=${value}` : whole,
+      (_, name, value) => {
+        if (name.slice(1) === 'class') value = compactClasses(value);
+        if (value && SAFE_UNQUOTED.test(value)) return `${name}=${value}`;
+        return `${name}="${value}"`;
+      },
     );
     /* Text in these elements must remain verbatim. */
     const raw = tag.match(/^<(script|style|textarea|title)[\s>]/i);
@@ -104,7 +109,7 @@ function compactHtml(html) {
  *   MapLibre stylesheet into every page that loads the client
  *   bundle. Only pilgrimage pages may carry that <link>; strip it
  *   elsewhere (the CSS file itself stays in dist/_astro).
- * - Compact optional tags, dates and attribute quotes (see compactHtml).
+ * - Compact class names, optional tags, dates and attribute quotes (see compactHtml).
  */
 
 /**
@@ -287,6 +292,7 @@ export default defineConfig({
   experimental: { parallelPrerender: true },
   integrations: [slimPages],
   vite: {
+    plugins: [compactClassPlugin],
     define: {
       __EVA_DATA_BASE__: JSON.stringify(DATA_BASE),
     },

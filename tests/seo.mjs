@@ -5,7 +5,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import worker from '../scripts/card-worker.mjs';
+import { compactClasses } from '../lib/class-names.ts';
 
+const articleBody = new RegExp(`<div class="${compactClasses('newsbody newsfull articlebody')}"><span>(.*?)</span></div>`, 's');
+const titleLink = new RegExp(`<a\\b[^>]*class="?${compactClasses('cardtitlelink')}"?[^>]*>`, 'g');
+const detailBack = new RegExp(`<p class=${compactClasses('detailback')}><a [^>]*href=([^ >]+)`);
 const site = 'https://eva.huanxiang.io';
 const dataBase = process.env.DATA_BASE;
 const cards = new Set();
@@ -19,7 +23,7 @@ const coverage = new Map();
 function trackCoverage(main, route, lang) {
   const section = route.match(/\/(news|collab)\/[^/]+\/$/)?.[1];
   if (!section) return;
-  const body = main.match(/<div class="newsbody newsfull articlebody"><span>(.*?)<\/span><\/div>/s)?.[1];
+  const body = main.match(articleBody)?.[1];
   if (!body) return;
   const paragraphs = [...body.matchAll(/<p\b[^>]*>(.*?)<\/p>/gs)]
     .map(([, text]) => text.replace(/<[^>]*>|\s/g, '')).join('');
@@ -77,7 +81,7 @@ export function inspectPage(file, route, lang) {
       assert(links.has(new URL(item.url).pathname), route + ' missing ItemList link ' + item.url);
     }
     if (/\/collab\/$/.test(route)) {
-      const cards = [...main.matchAll(/<a\b[^>]*class="?cardtitlelink"?[^>]*>/g)];
+      const cards = [...main.matchAll(titleLink)];
       const paths = cards.map(([tag]) => tag.match(/href="?([^" >]+)/)[1]);
       assert.deepEqual(items.map(item => new URL(item.url).pathname), paths, route);
     }
@@ -87,7 +91,7 @@ export function inspectPage(file, route, lang) {
   const crumb = page.breadcrumb?.itemListElement ?? graphs.find(node =>
     node['@type'] === 'BreadcrumbList')?.itemListElement;
   if (crumb) assert(crumb.length >= 2, route);
-  const back = html.match(/<p class=detailback><a [^>]*href=([^ >]+)/)?.[1];
+  const back = html.match(detailBack)?.[1];
   if (back) {
     assert.equal(crumb[0].item, site + back, route + ' breadcrumb');
     const shell = html.match(/<script src=\/shell\/[^>]+ data-view=([^ >]+)/)?.[1];
@@ -136,6 +140,7 @@ function verifyMergedNews(root, langs) {
 }
 
 export async function verifyPages(root, langs) {
+  assert(coverage.size > 0, 'missing article bodies in SEO coverage');
   const overlaps = [...coverage.values()].filter(pair => pair.news && pair.collab);
   console.log('Matching news and collaboration bodies:', overlaps.length);
   for (const pair of overlaps.slice(0, 20)) console.log(pair.news, pair.collab);
