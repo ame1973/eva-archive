@@ -530,7 +530,7 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
     /* Detail gallery cells carry the blurred-backdrop wrapper
        (row-equalised like card covers, Huan 2026-12-21). */
     ok(
-      collabDetail.includes('class="newsgalimg" data-bg><img src='),
+      collabDetail.includes('<figure><span><img src='),
       'collab detail galleries reuse the image URL for the backdrop',
     );
   }

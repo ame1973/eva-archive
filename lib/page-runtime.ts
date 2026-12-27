@@ -163,7 +163,7 @@ export interface PageRuntimeOptions {
 /** Use the thumbnail src even when srcset selects a larger foreground.
  *  Older cards and artwork can provide their own background instead. */
 function showBackdrop(el: Element): void {
-  if (el instanceof HTMLElement && el.hasAttribute('data-bg')) {
+  if (el instanceof HTMLElement && !el.style.getPropertyValue('--img')) {
     const image = el.querySelector('img');
     if (image) el.style.setProperty('--img', 'url("' + image.src + '")');
   }
@@ -174,7 +174,7 @@ function showBackdrop(el: Element): void {
  *  including cards inserted later by the archive filters. */
 function initBackdropLazy(disposers: (() => void)[]): void {
   const selector =
-    '[data-bg], figure[style*="--img"]:not(.detailcover), .galimg[style*="--img"], .stillimg[style*="--img"], .newsgalimg[style*="--img"]';
+    '[data-bg], figure[style*="--img"]:not(.detailcover), .galimg[style*="--img"], .stillimg[style*="--img"], .newsgallery > figure > span';
   const io = 'IntersectionObserver' in window ? new IntersectionObserver(
     (entries, observer) => {
       for (const entry of entries) {

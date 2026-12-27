@@ -106,7 +106,7 @@ export function checkAssets({ D, ok, read, exists, home }) {
         'every contain rule centres with object-position:center',
       );
       ok(
-        allCss.includes('.newsgallery .newsgalimg') &&
+        /\.newsgallery\s*>\s*figure\s*>\s*span/.test(allCss) &&
           allCss.includes('--newsgalcap'),
         'detail gallery row-equal backdrop CSS present',
       );

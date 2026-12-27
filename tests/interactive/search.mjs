@@ -176,7 +176,7 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
       page.evaluate(() => {
         const cells = [...document.querySelectorAll('.newsgallery figure')].map(
           (fig) => {
-            const wrap = fig.querySelector('.newsgalimg');
+            const wrap = fig.querySelector(':scope > span');
             const img = wrap?.querySelector('img');
             const cap = fig.querySelector('figcaption');
             const wr = wrap.getBoundingClientRect();
@@ -227,7 +227,7 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
       }
     };
     await goto(`/zh-Hant/collab/${t56}/`);
-    await page.waitForSelector('.newsgallery .newsgalimg img', { timeout: 15000 });
+    await page.waitForSelector('.newsgallery > figure > span > img', { timeout: 15000 });
     await page.locator('.newsgallery').scrollIntoViewIfNeeded();
     await page.waitForTimeout(600);
     checkRows(await measureGallery(), 'mobile');

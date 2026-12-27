@@ -27,7 +27,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { IMG_SIZES, responsiveAttrs, thumbUrl } from './cdn-image';
+import { IMG_SIZES, responsiveAttrs } from './cdn-image';
 import { imageSize } from './image-size';
 
 export interface CollabBodyImage {
@@ -198,7 +198,7 @@ function loadNewsImageDates(): Map<string, { dates: Set<string> }> {
         if (!n?.id || !n.publishedAt) continue;
         for (const im of n.images ?? []) {
           if (!im?.src) continue;
-          const key = `${n.id} ${im.src}`;
+          const key = `${n.id}\0${im.src}`;
           if (!map.has(key)) map.set(key, { dates: new Set() });
           map.get(key)!.dates.add(n.publishedAt);
         }
@@ -266,7 +266,7 @@ export function collabBodyPlan(r: CollabBodyRecord): CollabBodyPlan {
          different stage overrides provenance (reused images). */
       const dates = new Set<string>();
       for (const nid of relatedNews) {
-        for (const d of newsDates.get(`${nid} ${im.src}`)?.dates ?? []) {
+        for (const d of newsDates.get(`${nid}\0${im.src}`)?.dates ?? []) {
           dates.add(d);
         }
       }
@@ -319,7 +319,7 @@ function figureHtml(r: CollabBodyRecord, im: CollabBodyImage, langIdx: number): 
   const dim = imageSize(im.src);
   const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
   const alt = r.i18n[im.altKey]?.[langIdx] || im.alt;
-  return `<figure><span class="newsgalimg" style="--img:url('${esc(thumbUrl(im.src))}')"><img ${responsiveAttrs(im.src, IMG_SIZES.detailGrid, dim?.[0])}${dimAttrs} alt="${esc(alt)}" loading="lazy" decoding="async"></span><figcaption>${esc(alt)}</figcaption></figure>`;
+  return `<figure><span><img ${responsiveAttrs(im.src, IMG_SIZES.detailGrid, dim?.[0])}${dimAttrs} alt="${esc(alt)}" loading="lazy" decoding="async"></span><figcaption>${esc(alt)}</figcaption></figure>`;
 }
 
 /**

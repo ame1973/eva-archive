@@ -36,7 +36,7 @@ const CARD_IMAGE_GRIDS: {
        letterbox as cards (Huan, 2026-12-21). */
     grid: '.newsgallery',
     card: ':scope > figure',
-    fig: '.newsgalimg',
+    fig: ':scope > span',
     capVar: '--newsgalcap',
     fallbackCap: 340,
   },
