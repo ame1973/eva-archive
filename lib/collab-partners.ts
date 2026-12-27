@@ -34,14 +34,19 @@ export function partnerGroups(records: CollabRecord[]) {
 
 export function partnerIndexHtml(index: ReturnType<typeof partnerGroups>, lang: Lang, total: string) {
   const t = (key: string) => escape(dictValue(key, lang) ?? key);
-  const tag = (key: string) => `<span class="regiontag">${t(key)}</span>`;
+  const locations = new Intl.DisplayNames([lang], { type: 'region' });
+  const regionName = (code: string) => {
+    if (REGION_LABELS[code]) return t(REGION_LABELS[code]);
+    return escape(/^[a-z]{2}$/.test(code) ? locations.of(code.toUpperCase()) ?? code : code);
+  };
+  const tag = (label: string) => `<span class="regiontag">${label}</span>`;
   const row = (record: CollabRecord) => {
     const date = collabSortDate(record);
     const path = localizedPath(`/collab/${slugFor('collab', record.id)}/`, lang);
-    const regions = record.regions.map((region) => tag(REGION_LABELS[region])).join('');
+    const regions = record.regions.map((region) => tag(regionName(region))).join('');
     return `<li>${date ? `<time>${date}</time> ` : ''}<a href="${path}">${escape(pickLang(record.i18n.t, lang))}</a>` +
-      tag(COLLAB_LABELS[record.category]) + regions +
-      (record.unconfirmed ? tag('im.unconf') : '') + '</li>';
+      tag(t(COLLAB_LABELS[record.category])) + regions +
+      (record.unconfirmed ? tag(t('im.unconf')) : '') + '</li>';
   };
   const links: string[] = [];
   const sections: string[] = [];
@@ -54,7 +59,7 @@ export function partnerIndexHtml(index: ReturnType<typeof partnerGroups>, lang: 
       const terms = new Set([name, ...Object.values(labels ?? {}), ...aliases ?? []]);
       const keywords = escape([...terms].join('|'));
       const regions = new Set(records.flatMap(record => record.regions));
-      const regionNames = [...regions].map(region => t(REGION_LABELS[region])).join(' · ');
+      const regionNames = [...regions].map(regionName).join(' · ');
       // Fragment targets reveal the sibling list even without JavaScript.
       sections.push(
         `<a class="partner-link" id="p-${id}" href="${partnerQuery(id)}"` +

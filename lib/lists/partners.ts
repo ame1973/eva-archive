@@ -20,7 +20,7 @@ export function initPartnerIndex(root: HTMLElement) {
   const entries = [...grid.querySelectorAll<HTMLAnchorElement>('.partner-link')].map(link => ({
     link,
     list: link.nextElementSibling as HTMLUListElement,
-    terms: link.dataset.terms!.split('|').map(normalize),
+    terms: [link.querySelector('span')!.textContent, ...link.dataset.terms!.split('|')].map(normalize),
     count: Number(link.querySelector('small')!.textContent),
     latest: link.dataset.latest!,
   }));
@@ -81,9 +81,17 @@ export function initPartnerIndex(root: HTMLElement) {
   root.addEventListener('click', event => {
     if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const link = (event.target as Element).closest('a');
-    if (link === back && history.state?.fromPartnerDirectory) {
+    if (link === back) {
       event.preventDefault();
-      history.back();
+      if (history.state?.fromPartnerDirectory) {
+        history.back();
+        return;
+      }
+      // A shared URL or detail page has no previous directory state.
+      history.pushState(null, '', back.href);
+      showPage();
+      heading.focus({ preventScroll: true });
+      window.scrollTo(0, 0);
     } else if (link?.classList.contains('partner-link')) {
       event.preventDefault();
       const state = { query: input.value, sort: sort.value, focus: link.id, y: window.scrollY };
