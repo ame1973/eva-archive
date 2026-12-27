@@ -476,8 +476,18 @@ export async function initPageRuntime(
     });
   });
 
+  let lazyDisposed = false;
+  disposers.push(() => {
+    lazyDisposed = true;
+  });
+
   /* Spoiler marking + click-to-reveal while hidden */
   markSpoilers();
+  if (document.querySelector('#eplist, #bmList, .detailcard, main[data-crumb-title] .filmhead')) {
+    void import('./runtime/reading').then(({ initReading }) => {
+      if (!lazyDisposed) initReading();
+    }).catch(() => document.documentElement.classList.remove('pending-progress'));
+  }
   const onSpoilClick = (e: Event) => {
     if (!document.body.classList.contains('hide-spoil')) return;
     const target = e.target as Element;
@@ -525,10 +535,6 @@ export async function initPageRuntime(
   initDetailSidebar(disposers);
 
   /* Load the relationship graph and quiz only on pages that use them. */
-  let lazyDisposed = false;
-  disposers.push(() => {
-    lazyDisposed = true;
-  });
   if (document.getElementById('relgraph')) {
     void import('./graph').then((m) => {
       if (!lazyDisposed) disposers.push(m.initGraph());

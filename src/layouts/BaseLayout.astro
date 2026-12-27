@@ -202,6 +202,13 @@ const jsonLdText = (data: object) =>
       ))
     }
     {!slim && <script is:inline set:html={PREFERENCES_INIT} />}
+    {view === 'episodes' && <script is:inline>
+      try {
+        if (JSON.parse(localStorage.getItem('eva-watched'))?.protect) {
+          document.documentElement.classList.add('pending-progress');
+        }
+      } catch {}
+    </script>}
   </head>
   <body>
     {

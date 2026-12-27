@@ -1,6 +1,20 @@
 import fs from 'node:fs';
 
 export async function checkQuizAndGuides({ page, goto, ok }) {
+  await goto('/episodes/');
+  await page.selectOption('.reading-tools select', '5');
+  await page.check('.reading-tools input');
+  await page.click('.reading-tools a');
+  await page.waitForSelector('#ep06[open] .ep-reveal');
+  ok(await page.locator('#ep06 .body').isHidden(), 'next episode waits for explicit reveal');
+  await page.click('#ep06 .ep-reveal');
+  ok(await page.locator('#ep06 .body').isVisible(), 'reveal shows the episode guide');
+  ok(await page.locator('#ep06 [data-bmid="ep:ep06"]').count() === 1, 'episode keeps its bookmark id');
+  await page.uncheck('.reading-tools input');
+  await goto('/bookmarks/');
+  await page.waitForSelector('details:has(a[href="/episodes/06/"])', { state: 'attached' });
+  ok(true, 'reading history links to the last guide');
+
   /* ---- quiz ---- */
   await goto('/quiz/');
   const quizAction = (name) => page.locator(`#quizbody [data-action="${name}"]`);

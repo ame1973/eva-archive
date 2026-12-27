@@ -316,3 +316,10 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .nsnav{display:flex;flex-wrap:wrap;gap:8px;padding:14px 20px;border-bottom:1px solid var(--line)}
 .nsnav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);padding:6px 12px}
 .nsnav a:hover{border-color:var(--acc);color:var(--acc)}
+
+.reading-tools{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin:16px 0;color:var(--mut)}
+.reading-tools select{font:inherit;color:var(--ink);background:var(--chip);border:1px solid var(--line);padding:6px;max-width:100%}
+.reading-tools input{accent-color:var(--acc)}
+.reading-tools a{color:var(--acc)}
+.ep-reveal,.cite{margin:10px}
+.pending-progress #eplist .body,.pending-progress #view-episodes .gallery,.ep-reveal[hidden],.reading-tools [hidden],#eplist .body[hidden],#view-episodes figure[hidden]{display:none!important}
