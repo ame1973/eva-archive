@@ -45,7 +45,7 @@ export async function checkArchives({ page, goto, ok }) {
         btns.length > 0 &&
         btns.every(
           (b) =>
-            b.querySelectorAll('svg.extarrow').length === 1 &&
+            b.querySelectorAll('.extarrow').length === 1 &&
             !b.textContent.includes('\u2197'),
         )
       );

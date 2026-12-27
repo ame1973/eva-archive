@@ -5,10 +5,7 @@
  * with the terminal style. Stroke icons in currentColor so they
  * follow the surrounding text colour in every state.
  */
-export const EXT_ARROW_SVG =
-  '<svg class="extarrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
-  '<path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" ' +
-  'stroke-width="2.4" stroke-linecap="square"/></svg>';
+export const EXT_ARROW = '<i class="extarrow" aria-hidden="true"></i>';
 
 export const FLAG_SVG =
   '<svg class="inlineicon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
@@ -31,8 +28,8 @@ export const CHECK_SVG =
   '<path d="M4.5 12.5l5 5L19.5 7" fill="none" stroke="currentColor" ' +
   'stroke-width="2.4" stroke-linecap="square"/></svg>';
 
-/** Swap ↗ for the SVG arrow in an HTML fragment's text (callers
+/** Swap ↗ for the shared arrow in an HTML fragment's text (callers
  *  pass text/escaped strings, never attribute values). */
 export function extArrowHtml(html: string): string {
-  return html.replace(/ ?↗/g, EXT_ARROW_SVG);
+  return html.replace(/ ?↗/g, EXT_ARROW);
 }

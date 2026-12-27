@@ -172,7 +172,7 @@ export async function checkShell({ page, goto, ok }) {
       return (
         btns.length > 0 &&
         btns.every((b) => !b.textContent.includes('\u2197')) &&
-        btns.some((b) => b.querySelector('svg.extarrow'))
+        btns.some((b) => b.querySelector('.extarrow'))
       );
     }),
     'external-link buttons use SVG arrow, no bare \u2197 (official)',

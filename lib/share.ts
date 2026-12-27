@@ -2,7 +2,7 @@ import { SITE_URL } from './config';
 import { eva } from './eva';
 import { langIndex } from './i18n';
 import { localizedPath } from './locale';
-import { EXT_ARROW_SVG } from './icons';
+import { EXT_ARROW } from './icons';
 import { clean, extract, shareText, type ShareData } from './share/data';
 import { renderCard } from './share/canvas';
 
@@ -94,7 +94,7 @@ function s(arr: string[]): string {
    whole content, so the icon never duplicates. */
 function setShareLabel(btn: Element, label: string): void {
   btn.textContent = '> ' + label + ' ';
-  btn.insertAdjacentHTML('beforeend', EXT_ARROW_SVG);
+  btn.insertAdjacentHTML('beforeend', EXT_ARROW);
 }
 
 /* Platform brand icons (inline SVG, currentColor). */
