@@ -17,19 +17,27 @@ function paragraphs(html: string): string {
   ).join('');
 }
 
-const announcements = new Map<string, NewsRecord | null>();
-for (const item of news) {
-  const key = paragraphs(item.i18n.full[0]);
-  if (key) announcements.set(key, announcements.has(key) ? null : item);
+const announcements = new Map<number, Map<string, NewsRecord | null>>();
+
+function announcementFor(body: string, index: number): NewsRecord | null {
+  let byText = announcements.get(index);
+  if (!byText) {
+    byText = new Map();
+    for (const item of news) {
+      const key = paragraphs(item.i18n.full[index] ?? '');
+      if (key) byText.set(key, byText.has(key) ? null : item);
+    }
+    announcements.set(index, byText);
+  }
+  return byText.get(paragraphs(body)) ?? null;
 }
 
 export function coverageSummary(record: CollabRecord, index: number): string | null {
   const body = record.i18n.p[index];
   if (!body || collabBodyPlan(record).inline) return null;
   if (body.replace(/<h[1-6]\b[^>]*>.*?<\/h[1-6]>|<p\b[^>]*>.*?<\/p>/gs, '').trim()) return null;
-  const match = announcements.get(paragraphs(record.i18n.p[0]));
-  if (!match || !match.i18n.full[index] || !record.i18n.s[index]) return null;
-  if (paragraphs(body) !== paragraphs(match.i18n.full[index])) return null;
+  const match = announcementFor(body, index);
+  if (!match || !record.i18n.s[index]) return null;
   // Preserve extra tables, lists, source links and multi-stage histories.
   if (/<(?:table|li|figure|img|section|ol|ul)\b/i.test(body)) return null;
   for (const [href] of body.matchAll(/href="[^"]+"/g)) {

@@ -498,6 +498,9 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
   ok(topToy.includes('公告全文與細節') &&
     topToy.includes('/zh-Hant/news/' + slugs.news['weibo-toptoy-mini-sitting-blind-box-20250124'] + '/'),
     'matching collaboration points to the localized announcement');
+  const kl = `collab/${slugs.collab.t288}/index.html`;
+  ok(read(kl).includes('Announcement details') && !read('zh-Hant/' + kl).includes('公告全文與細節'),
+    'shared English coverage preserves the distinct Traditional Chinese account');
   const cospa = read(`zh-Hant/collab/${slugs.collab.f161}/index.html`);
   ok(cospa.includes('公告全文與細節') && cospa.includes('/zh-Hant/news/' + slugs.news['eva-27311'] + '/'),
     'a paragraph break alone does not duplicate COSPA coverage');
