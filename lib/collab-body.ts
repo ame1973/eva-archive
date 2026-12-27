@@ -319,7 +319,7 @@ function figureHtml(r: CollabBodyRecord, im: CollabBodyImage, langIdx: number): 
   const dim = imageSize(im.src);
   const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
   const alt = r.i18n[im.altKey]?.[langIdx] || im.alt;
-  return `<figure><span><img ${responsiveAttrs(im.src, IMG_SIZES.detailGrid, dim?.[0])}${dimAttrs} alt="${esc(alt)}" loading="lazy" decoding="async"></span><figcaption>${esc(alt)}</figcaption></figure>`;
+  return `<figure><span><img ${responsiveAttrs(im.src, IMG_SIZES.detailGrid, dim?.[0])}${dimAttrs} alt="${esc(alt)}" loading="lazy"></span><figcaption>${esc(alt)}</figcaption></figure>`;
 }
 
 /**

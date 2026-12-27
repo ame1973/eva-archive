@@ -280,7 +280,7 @@ function collabDetailHtml(r: CollabRecord): string {
       .map((im) => {
         const dim = imageSize(im.src);
         const dimAttrs = dim ? ` width="${dim[0]}" height="${dim[1]}"` : '';
-        return `<figure><span><img ${im === cover ? thumbAttrs(im.src) : responsiveAttrs(im.src, IMG_SIZES.detailGrid, dim?.[0])}${dimAttrs} alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy" decoding="async"></span><figcaption><span data-i18n="im.${r.id}.${im.altKey}">${esc(im.alt)}</span></figcaption></figure>`;
+        return `<figure><span><img ${im === cover ? thumbAttrs(im.src) : responsiveAttrs(im.src, IMG_SIZES.detailGrid, dim?.[0])}${dimAttrs} alt="${esc(im.alt)}" data-i18n-alt="im.${r.id}.${im.altKey}" loading="lazy"></span><figcaption><span data-i18n="im.${r.id}.${im.altKey}">${esc(im.alt)}</span></figcaption></figure>`;
       })
       .join('');
     out.push(`        <div class="newsgallery">${figs}</div>`);

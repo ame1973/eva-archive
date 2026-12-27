@@ -80,19 +80,19 @@ export function thumbAttrs(src: string): string {
 /** Slot sizes shared by server and client list markup. */
 export const IMG_SIZES = {
   /** Two-image collab card row (each cell half the card). */
-  collabTwo: '(max-width: 640px) 45vw, 260px',
+  collabTwo: '(max-width:640px) 45vw,260px',
   /** Single-image collab/impact card. */
-  cardSingle: '(max-width: 640px) 92vw, 480px',
+  cardSingle: '(max-width:640px) 92vw,480px',
   /** News list card cover (full card width, height-capped). */
-  newsCard: '(max-width: 640px) 92vw, 480px',
+  newsCard: '(max-width:640px) 92vw,480px',
   /** Detail page first/hero image. */
-  detailHero: '(max-width: 820px) 92vw, 760px',
+  detailHero: '(max-width:820px) 92vw,760px',
   /** Detail gallery grid cell. */
-  detailGrid: '(max-width: 640px) 45vw, 250px',
+  detailGrid: '(max-width:640px) 45vw,250px',
   /** Content card cover (people/codex/scenes/staff). */
-  cover: '(max-width: 640px) 92vw, 480px',
+  cover: '(max-width:640px) 92vw,480px',
   /** Stills gallery cell. */
-  gallery: '(max-width: 640px) 45vw, 260px',
+  gallery: '(max-width:640px) 45vw,260px',
   /** Supplementary image strip cell. */
-  strip: '(max-width: 640px) 45vw, 400px',
+  strip: '(max-width:640px) 45vw,400px',
 } as const;
