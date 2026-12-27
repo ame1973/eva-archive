@@ -1,83 +1,158 @@
 {
- "id": "eva-7495",
- "publishedAt": "2019-11-25",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/7495",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-11-25"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVANGELION STORE 池袋、博多、新宿冬季禮物活動 Evangelion Store Ikebukuro, Hakata and Shinjuku Winter Gift Fair EVANGELION STORE　池袋・博多・新宿、ウィンターギフトフェア開催！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/7495",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 11 月 25 日",
-   "2019 年 11 月 25 日",
-   "2019 年 11 月 25 日",
-   "25 Nov 2019",
-   "2019年11月25日",
-   "2019년 11월 25일",
-   "25 nov 2019",
-   "25 nov. 2019"
+  "id": "eva-7495",
+  "publishedAt": "2019-11-25",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-12-01",
+    "end": "2019-12-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/7495",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-11-25"
+    }
   ],
-  "t": [
-   "EVANGELION STORE 池袋、博多、新宿冬季禮物活動",
-   "EVANGELION STORE 池袋、博多、新宿冬季禮物活動",
-   "EVANGELION STORE 池袋、博多、新宿冬季礼物活动",
-   "Evangelion Store Ikebukuro, Hakata and Shinjuku Winter Gift Fair",
-   "EVANGELION STORE　池袋・博多・新宿、ウィンターギフトフェア開催！",
-   "EVANGELION STORE 이케부쿠로·하카타·신주쿠 윈터 기프트 페어",
-   "Feria de regalos de invierno en Evangelion Store Ikebukuro, Hakata y Shinjuku",
-   "Foire cadeaux d'hiver Evangelion Store Ikebukuro, Hakata et Shinjuku"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "冬季禮物活動將於 2019 年 12 月 1 至 31 日在池袋、博多及新宿店舉行，每筆消費滿 3,000 日圓（含稅）贈原創迷你透明文件夾一張，共 4 款。",
-   "冬季禮物活動會喺 2019 年 12 月 1 至 31 日喺池袋、博多同新宿店舉行，每筆消費滿 3,000 日圓（含稅）贈原創迷你透明文件夾一張，共 4 款。",
-   "冬季礼物活动将于 2019 年 12 月 1 至 31 日在池袋、博多及新宿店举行，每笔消费满 3,000 日元（含税）赠原创迷你透明文件夹一张，共 4 款。",
-   "The Winter Gift Fair ran 1–31 December 2019 at Ikebukuro, Hakata and Shinjuku, giving one original mini clear file from four designs per ¥3,000 transaction including tax.",
-   "ウィンターギフトフェアは2019年12月1日～31日に池袋、博多、新宿で開催され、税込3,000円ごとの会計でオリジナルミニクリアファイル全4種から1枚が配布された。",
-   "윈터 기프트 페어는 2019년 12월 1일~31일 이케부쿠로, 하카타, 신주쿠에서 열리며 세금 포함 3,000엔 회계마다 오리지널 미니 클리어 파일 4종 중 1장이 증정됐다.",
-   "La feria de regalos de invierno se celebró del 1 al 31 de diciembre de 2019 en Ikebukuro, Hakata y Shinjuku, con una minicarpeta original de cuatro diseños por compra de 3.000 yenes con impuestos.",
-   "La foire cadeaux d'hiver s'est tenue du 1er au 31 décembre 2019 à Ikebukuro, Hakata et Shinjuku, avec une mini-chemise originale parmi quatre motifs par achat de 3 000 yens TTC."
+  "search": "EVANGELION STORE ウィンターギフトフェア 池袋 博多 新宿 ミニクリアファイル 5108 コトバ KOTOBA ネックレス 碇シンジ 綾波レイ アスカ マリ 渚カヲル Winter Gift Fair|cat.news",
+  "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-081b762401a9d4e7bacf37b5929cffa3.webp",
+  "link": "https://www.eva-info.jp/7495",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 11 月 25 日",
+      "2019 年 11 月 25 日",
+      "2019 年 11 月 25 日",
+      "25 Nov 2019",
+      "2019年11月25日",
+      "2019년 11월 25일",
+      "25 nov 2019",
+      "25 nov. 2019"
+    ],
+    "t": [
+      "EVANGELION STORE 冬季禮物活動2019年12月1至31日池袋、博多、新宿舉行，5108項鍊12月1日發售",
+      "EVANGELION STORE 冬季禮物活動2019年12月1至31日池袋、博多、新宿舉行，5108項鍊12月1日發售",
+      "EVANGELION STORE 冬季礼物活动2019年12月1至31日池袋、博多、新宿举行，5108项链12月1日发售",
+      "Evangelion Store Winter Gift Fair 1-31 December 2019 in Ikebukuro, Hakata and Shinjuku; 5108 necklaces on sale 1 December",
+      "EVANGELION STORE 池袋・博多・新宿ウィンターギフトフェア2019年12月1日～31日、5108ネックレス12月1日発売",
+      "EVANGELION STORE 겨울 선물 페어 2019년 12월 1~31일 이케부쿠로·하카타·신주쿠, 5108 목걸이 12월 1일 발매",
+      "Winter Gift Fair de Evangelion Store del 1 al 31 de diciembre de 2019 en Ikebukuro, Hakata y Shinjuku; collares 5108 el 1 de diciembre",
+      "Winter Gift Fair Evangelion Store du 1er au 31 décembre 2019 à Ikebukuro, Hakata et Shinjuku ; colliers 5108 le 1er décembre"
+    ],
+    "short": [
+      "冬季禮物活動2019年12月1日（星期日）至31日（星期二）在 EVANGELION STORE TOKYO-01（池袋）、HAKATA（博多）、SHINJUKU（新宿，12月6日開幕起）舉行，每筆消費滿3,000日圓（含稅）贈原創迷你透明文件夾1張（全4款，每筆限1張）；EVANGELION × 5108（KOTOBA）五款角色項鍊12月1日發售，每款4,180日圓（含稅）。",
+      "冬季禮物活動2019年12月1日（星期日）至31日（星期二）在 EVANGELION STORE TOKYO-01（池袋）、HAKATA（博多）、SHINJUKU（新宿，12月6日開幕起）舉行，每筆消費滿3,000日圓（含稅）贈原創迷你透明文件夾1張（全4款，每筆限1張）；EVANGELION × 5108（KOTOBA）五款角色項鍊12月1日發售，每款4,180日圓（含稅）。",
+      "冬季礼物活动2019年12月1日（星期日）至31日（星期二）在 EVANGELION STORE TOKYO-01（池袋）、HAKATA（博多）、SHINJUKU（新宿，12月6日开幕起）举行，每笔消费满3,000日圆（含税）赠原创迷你透明文件夹1张（全4款，每笔限1张）；EVANGELION × 5108（KOTOBA）五款角色项链12月1日发售，每款4,180日圆（含税）。",
+      "The Winter Gift Fair ran Sunday 1 to Tuesday 31 December 2019 at Evangelion Store Tokyo-01 (Ikebukuro), Hakata and Shinjuku (from its 6 December opening): one original mini clear file, four designs, per transaction of ¥3,000 or more tax included. Five Evangelion × 5108 (Kotoba) character necklaces went on sale 1 December at ¥4,180 each tax included.",
+      "ウィンターギフトフェアが2019年12月1日（日）から31日（火）までEVANGELION STORE TOKYO-01（池袋）、HAKATA（博多）、SHINJUKU（新宿、12月6日オープン初日から）で開催され、税込3,000円ごとの会計で1会計につき1枚、オリジナルミニクリアファイル全4種がプレゼントされた。EVANGELION x 5108（コトバ）のキャラクターネックレス5種は12月1日発売、各4,180円（税込）だった。",
+      "겨울 선물 페어가 2019년 12월 1일 일요일부터 31일 화요일까지 EVANGELION STORE TOKYO-01(이케부쿠로), HAKATA, SHINJUKU(신주쿠, 12월 6일 오픈 첫날부터)에서 열려 세금 포함 3,000엔마다 1회 결제당 1장, 오리지널 미니 클리어 파일 전 4종을 증정했다. EVANGELION × 5108(KOTOBA) 캐릭터 목걸이 5종은 12월 1일 발매, 각 4,180엔(세금 포함)이었다.",
+      "La Winter Gift Fair se celebró del domingo 1 al martes 31 de diciembre de 2019 en Evangelion Store Tokyo-01 (Ikebukuro), Hakata y Shinjuku (desde su apertura el 6 de diciembre): una minicarpeta transparente original, cuatro diseños, por compra de 3.000 yenes o más con impuestos. Cinco collares de personaje Evangelion × 5108 (Kotoba) salieron el 1 de diciembre a 4.180 yenes cada uno con impuestos.",
+      "La Winter Gift Fair s'est tenue du dimanche 1er au mardi 31 décembre 2019 chez Evangelion Store Tokyo-01 (Ikebukuro), Hakata et Shinjuku (dès son ouverture le 6 décembre) : un mini dossier transparent original, quatre modèles, par achat de 3 000 yens ou plus TTC. Cinq colliers personnages Evangelion × 5108 (Kotoba) sont sortis le 1er décembre à 4 180 yens pièce TTC."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE 12月活動「冬季禮物活動（ウィンターギフトフェア）」於2019年11月25日（星期一）公布，2019年12月1日（星期日）至12月31日（星期二）在 EVANGELION STORE TOKYO-01（池袋）、EVANGELION STORE HAKATA（博多）及 EVANGELION STORE SHINJUKU（新宿）舉行；新宿店自12月6日（星期五）開幕首日起參加。活動期間店內每筆消費每滿3,000日圓（含稅），每筆交易贈原創迷你透明文件夾1張，全4款；圖片顯示紅格紋、綠格紋、聖誕老人裝明日香及雪景設計。</p><h4>詳情</h4><p>配合活動發售新商品 EVANGELION × 5108（KOTOBA，コトバ）：碇真嗣、綾波麗、式波・明日香・蘭格雷、真希波・真理・伊拉絲多莉亞斯、渚薰五款5108項鍊，每款4,180日圓（含稅），2019年12月1日（星期日）發售，於 EVANGELION STORE 網店、TOKYO-01（池袋）及 HAKATA（博多）販售。5108 以「穿戴言語（コトバを身にまとう）」為概念，將言語以直觀設計表現，作休閒禮物或自身護身符。原文註明圖片為示意、數量有限、規格內容可能未預告變更、庫存向各店查詢；未列項鍊材質與尺寸。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE 12月活動「冬季禮物活動（ウィンターギフトフェア）」於2019年11月25日（星期一）公布，2019年12月1日（星期日）至12月31日（星期二）在 EVANGELION STORE TOKYO-01（池袋）、EVANGELION STORE HAKATA（博多）及 EVANGELION STORE SHINJUKU（新宿）舉行；新宿店自12月6日（星期五）開幕首日起參加。活動期間店內每筆消費每滿3,000日圓（含稅），每筆交易贈原創迷你透明文件夾1張，全4款；圖片顯示紅格紋、綠格紋、聖誕老人裝明日香及雪景設計。</p><h4>詳情</h4><p>配合活動發售新商品 EVANGELION × 5108（KOTOBA，コトバ）：碇真嗣、綾波麗、式波・明日香・蘭格雷、真希波・真理・伊拉絲多莉亞斯、渚薰五款5108項鍊，每款4,180日圓（含稅），2019年12月1日（星期日）發售，於 EVANGELION STORE 網店、TOKYO-01（池袋）及 HAKATA（博多）販售。5108 以「穿戴言語（コトバを身にまとう）」為概念，將言語以直觀設計表現，作休閒禮物或自身護身符。原文註明圖片為示意、數量有限、規格內容可能未預告變更、庫存向各店查詢；未列項鍊材質與尺寸。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE 12月活动“冬季礼物活动（ウィンターギフトフェア）”于2019年11月25日（星期一）公布，2019年12月1日（星期日）至12月31日（星期二）在 EVANGELION STORE TOKYO-01（池袋）、EVANGELION STORE HAKATA（博多）及 EVANGELION STORE SHINJUKU（新宿）举行；新宿店自12月6日（星期五）开幕首日起参加。活动期间店内每笔消费每满3,000日圆（含税），每笔交易赠原创迷你透明文件夹1张，全4款；图片显示红格纹、绿格纹、圣诞老人装明日香及雪景设计。</p><h4>详情</h4><p>配合活动发售新商品 EVANGELION × 5108（KOTOBA，コトバ）：碇真嗣、绫波丽、式波・明日香・兰格雷、真希波・真理・伊拉丝多莉亚斯、渚薰五款5108项链，每款4,180日圆（含税），2019年12月1日（星期日）发售，于 EVANGELION STORE 网店、TOKYO-01（池袋）及 HAKATA（博多）贩售。5108 以“穿戴言语（コトバを身にまとう）”为概念，将言语以直观设计表现，作休闲礼物或自身护身符。原文注明图片为示意、数量有限、规格内容可能未预告变更、库存向各店查询；未列项链材质与尺寸。</p>",
+      "<h4>Overview</h4><p>The Evangelion Store December Winter Gift Fair was announced on Monday 25 November 2019 and ran Sunday 1 to Tuesday 31 December 2019 at Evangelion Store Tokyo-01 (Ikebukuro), Evangelion Store Hakata and Evangelion Store Shinjuku, the Shinjuku store joining from its opening day, Friday 6 December. During the fair, each in-store transaction of ¥3,000 or more tax included received one original mini clear file per transaction, four designs in all; images show red plaid, green plaid, Santa-outfit Asuka and a snowy design.</p><h4>Details</h4><p>New items for the fair were Evangelion × 5108 (Kotoba) necklaces for Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious and Kaworu Nagisa, ¥4,180 each tax included, on sale Sunday 1 December 2019 at the Evangelion Store online shop, Tokyo-01 (Ikebukuro) and Hakata. 5108's concept is wearing words, expressing language in intuitive design as a casual gift or personal charm. The announcement noted images were illustrative, quantities limited, specifications could change without notice and stock should be checked with each store; necklace material and size were not stated.</p>",
+      "<h4>概要</h4><p>EVANGELION STOREの12月フェア「ウィンターギフトフェア」が2019年11月25日（月）に告知され、2019年12月1日（日）から12月31日（火）までEVANGELION STORE TOKYO-01（池袋）、EVANGELION STORE HAKATA（博多）、EVANGELION STORE SHINJUKU（新宿）で開催された。新宿は12月6日（金）のオープン初日より開催。期間中、店内会計税込3,000円ごとに1会計につき1枚、オリジナルミニクリアファイル全4種がプレゼントされた。画像では赤チェック、緑チェック、サンタ衣装のアスカ、雪景色のデザインが見られる。</p><h4>詳細</h4><p>フェアに合わせた新商品としてEVANGELION x 5108（コトバ）の碇シンジ、綾波レイ、式波・アスカ・ラングレー、真希波・マリ・イラストリアス、渚カヲルの5108ネックレス5種が各4,180円（税込）で2019年12月1日（日）に発売され、EVANGELION STOREオンライン、TOKYO-01（池袋）、HAKATA（博多）で取り扱われた。5108は「コトバを身にまとう」をコンセプトに、言葉を直感的なデザインで表現し、カジュアルなプレゼントや自分自身のお守りとするアクセサリーである。画像はイメージ、数量限定、仕様・内容は予告なく変更の場合があり、在庫は各店へ問い合わせるよう案内された。ネックレスの素材とサイズは示されていない。</p>",
+      "<h4>개요</h4><p>EVANGELION STORE 12월 페어 '겨울 선물 페어'가 2019년 11월 25일 월요일 발표돼 2019년 12월 1일 일요일부터 31일 화요일까지 EVANGELION STORE TOKYO-01(이케부쿠로), EVANGELION STORE HAKATA, EVANGELION STORE SHINJUKU(신주쿠)에서 열렸다. 신주쿠는 12월 6일 금요일 오픈 첫날부터 참가했다. 기간 중 매장 결제 세금 포함 3,000엔마다 1회 결제당 1장, 오리지널 미니 클리어 파일 전 4종을 증정했다. 이미지에서는 붉은 체크, 녹색 체크, 산타 의상 아스카, 설경 디자인이 보인다.</p><h4>상세</h4><p>페어에 맞춘 신상품으로 EVANGELION × 5108(KOTOBA)의 이카리 신지, 아야나미 레이, 시키나미 아스카 랑그레이, 마키나미 마리 일러스트리어스, 나기사 카오루 목걸이 5종이 각 4,180엔(세금 포함)으로 2019년 12월 1일 일요일 발매돼 EVANGELION STORE 온라인, TOKYO-01(이케부쿠로), HAKATA에서 취급됐다. 5108은 '말을 몸에 두르다'를 콘셉트로 언어를 직관적 디자인으로 표현해 캐주얼한 선물이나 자신의 부적으로 삼는 액세서리다. 이미지는 예시, 수량 한정, 사양·내용은 예고 없이 변경될 수 있으며 재고는 각 점포에 문의하라고 안내됐다. 목걸이 소재와 크기는 제시되지 않았다.</p>",
+      "<h4>Resumen</h4><p>La Winter Gift Fair de diciembre de Evangelion Store se anunció el lunes 25 de noviembre de 2019 y se celebró del domingo 1 al martes 31 de diciembre de 2019 en Evangelion Store Tokyo-01 (Ikebukuro), Evangelion Store Hakata y Evangelion Store Shinjuku, esta última desde su apertura el viernes 6 de diciembre. Durante la feria, cada compra en tienda de 3.000 yenes o más con impuestos recibía una minicarpeta transparente original por transacción, cuatro diseños; las imágenes muestran cuadros rojos, cuadros verdes, Asuka de Santa y un diseño nevado.</p><h4>Detalles</h4><p>Como novedad de la feria salieron los collares Evangelion × 5108 (Kotoba) de Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious y Kaworu Nagisa, 4.180 yenes cada uno con impuestos, el domingo 1 de diciembre de 2019 en la tienda en línea Evangelion Store, Tokyo-01 (Ikebukuro) y Hakata. El concepto de 5108 es vestir palabras, expresar el lenguaje con diseño intuitivo como regalo informal o amuleto personal. Se advirtió de que las imágenes eran ilustrativas, cantidades limitadas, especificaciones sujetas a cambio sin aviso y stock a consultar en cada tienda; material y tamaño del collar no se indicaron.</p>",
+      "<h4>Aperçu</h4><p>La Winter Gift Fair de décembre d'Evangelion Store a été annoncée le lundi 25 novembre 2019 et s'est tenue du dimanche 1er au mardi 31 décembre 2019 chez Evangelion Store Tokyo-01 (Ikebukuro), Evangelion Store Hakata et Evangelion Store Shinjuku, ce dernier dès son ouverture le vendredi 6 décembre. Pendant la foire, chaque achat en magasin de 3 000 yens ou plus TTC recevait un mini dossier transparent original par transaction, quatre modèles ; images : carreaux rouges, carreaux verts, Asuka en Père Noël et motif enneigé.</p><h4>Détails</h4><p>Nouveautés de la foire : colliers Evangelion × 5108 (Kotoba) Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious et Kaworu Nagisa, 4 180 yens pièce TTC, en vente le dimanche 1er décembre 2019 sur la boutique en ligne Evangelion Store, Tokyo-01 (Ikebukuro) et Hakata. Le concept de 5108 est porter les mots, exprimer le langage en design intuitif comme cadeau décontracté ou amulette personnelle. Images indicatives, quantités limitées, spécifications modifiables sans préavis, stock à vérifier en magasin ; matière et taille du collier non indiquées.</p>"
+    ],
+    "d": [
+      "冬季禮物活動2019年12月1日（星期日）至31日（星期二）在 EVANGELION STORE TOKYO-01（池袋）、HAKATA（博多）、SHINJUKU（新宿，12月6日開幕起）舉行，每筆消費滿3,000日圓（含稅）贈原創迷你透明文件夾1張（全4款，每筆限1張）；EVANGELION × 5108（KOTOBA）五款角色項鍊12月1日發售，每款4,180日圓（含稅）。",
+      "冬季禮物活動2019年12月1日（星期日）至31日（星期二）在 EVANGELION STORE TOKYO-01（池袋）、HAKATA（博多）、SHINJUKU（新宿，12月6日開幕起）舉行，每筆消費滿3,000日圓（含稅）贈原創迷你透明文件夾1張（全4款，每筆限1張）；EVANGELION × 5108（KOTOBA）五款角色項鍊12月1日發售，每款4,180日圓（含稅）。",
+      "冬季礼物活动2019年12月1日（星期日）至31日（星期二）在 EVANGELION STORE TOKYO-01（池袋）、HAKATA（博多）、SHINJUKU（新宿，12月6日开幕起）举行，每笔消费满3,000日圆（含税）赠原创迷你透明文件夹1张（全4款，每笔限1张）；EVANGELION × 5108（KOTOBA）五款角色项链12月1日发售，每款4,180日圆（含税）。",
+      "The Winter Gift Fair ran Sunday 1 to Tuesday 31 December 2019 at Evangelion Store Tokyo-01 (Ikebukuro), Hakata and Shinjuku (from its 6 December opening): one original mini clear file, four designs, per transaction of ¥3,000 or more tax included. Five Evangelion × 5108 (Kotoba) character necklaces went on sale 1 December at ¥4,180 each tax included.",
+      "ウィンターギフトフェアが2019年12月1日（日）から31日（火）までEVANGELION STORE TOKYO-01（池袋）、HAKATA（博多）、SHINJUKU（新宿、12月6日オープン初日から）で開催され、税込3,000円ごとの会計で1会計につき1枚、オリジナルミニクリアファイル全4種がプレゼントされた。EVANGELION x 5108（コトバ）のキャラクターネックレス5種は12月1日発売、各4,180円（税込）だった。",
+      "겨울 선물 페어가 2019년 12월 1일 일요일부터 31일 화요일까지 EVANGELION STORE TOKYO-01(이케부쿠로), HAKATA, SHINJUKU(신주쿠, 12월 6일 오픈 첫날부터)에서 열려 세금 포함 3,000엔마다 1회 결제당 1장, 오리지널 미니 클리어 파일 전 4종을 증정했다. EVANGELION × 5108(KOTOBA) 캐릭터 목걸이 5종은 12월 1일 발매, 각 4,180엔(세금 포함)이었다.",
+      "La Winter Gift Fair se celebró del domingo 1 al martes 31 de diciembre de 2019 en Evangelion Store Tokyo-01 (Ikebukuro), Hakata y Shinjuku (desde su apertura el 6 de diciembre): una minicarpeta transparente original, cuatro diseños, por compra de 3.000 yenes o más con impuestos. Cinco collares de personaje Evangelion × 5108 (Kotoba) salieron el 1 de diciembre a 4.180 yenes cada uno con impuestos.",
+      "La Winter Gift Fair s'est tenue du dimanche 1er au mardi 31 décembre 2019 chez Evangelion Store Tokyo-01 (Ikebukuro), Hakata et Shinjuku (dès son ouverture le 6 décembre) : un mini dossier transparent original, quatre modèles, par achat de 3 000 yens ou plus TTC. Cinq colliers personnages Evangelion × 5108 (Kotoba) sont sortis le 1er décembre à 4 180 yens pièce TTC."
+    ],
+    "p1": [
+      "活動：2019年12月1至31日，池袋・博多・新宿",
+      "活動：2019年12月1至31日，池袋・博多・新宿",
+      "活动：2019年12月1至31日，池袋・博多・新宿",
+      "Fair: 1-31 Dec 2019, Ikebukuro, Hakata, Shinjuku",
+      "フェア：2019年12月1日～31日、池袋・博多・新宿",
+      "페어: 2019년 12월 1~31일, 이케부쿠로·하카타·신주쿠",
+      "Feria: 1-31 dic 2019, Ikebukuro, Hakata, Shinjuku",
+      "Foire : 1er-31 déc. 2019, Ikebukuro, Hakata, Shinjuku"
+    ],
+    "p2": [
+      "特典：滿3,000日圓贈迷你透明文件夾1張（全4款）",
+      "特典：滿3,000日圓贈迷你透明文件夾1張（全4款）",
+      "特典：满3,000日圆赠迷你透明文件夹1张（全4款）",
+      "Bonus: one mini clear file per ¥3,000 transaction, 4 designs",
+      "特典：税込3,000円ごとにミニクリアファイル1枚（全4種）",
+      "특전: 세금 포함 3,000엔마다 미니 클리어 파일 1장(전 4종)",
+      "Regalo: una minicarpeta por compra de 3.000 yenes, 4 diseños",
+      "Cadeau : un mini dossier par achat de 3 000 yens, 4 modèles"
+    ],
+    "gal1": [
+      "原創迷你透明文件夾全4款：紅綠格紋、明日香、雪景",
+      "原創迷你透明文件夾全4款：紅綠格紋、明日香、雪景",
+      "原创迷你透明文件夹全4款：红绿格纹、明日香、雪景",
+      "Four original mini clear files: red and green plaid, Asuka, snow scene",
+      "オリジナルミニクリアファイル全4種：赤・緑チェック、アスカ、雪景色",
+      "오리지널 미니 클리어 파일 전 4종: 적·녹 체크, 아스카, 설경",
+      "Cuatro minicarpetas originales: cuadros rojos y verdes, Asuka, nieve",
+      "Quatre mini dossiers originaux : carreaux rouges et verts, Asuka, neige"
+    ],
+    "gal2": [
+      "5108項鍊五款吊墜",
+      "5108項鍊五款吊墜",
+      "5108项链五款吊坠",
+      "Five 5108 necklace pendants",
+      "5108ネックレス5種のペンダント",
+      "5108 목걸이 5종 펜던트",
+      "Cinco colgantes de collar 5108",
+      "Cinq pendentifs de colliers 5108"
+    ],
+    "gal3": [
+      "5108項鍊五款包裝卡",
+      "5108項鍊五款包裝卡",
+      "5108项链五款包装卡",
+      "Packaging cards for the five 5108 necklaces",
+      "5108ネックレス5種の台紙パッケージ",
+      "5108 목걸이 5종 패키지 카드",
+      "Tarjetas de embalaje de los cinco collares 5108",
+      "Cartes d'emballage des cinq colliers 5108"
+    ],
+    "alt": [
+      "冬季禮物活動宣傳圖：聖誕裝綾波麗與5108項鍊",
+      "冬季禮物活動宣傳圖：聖誕裝綾波麗與5108項鍊",
+      "冬季礼物活动宣传图：圣诞装绫波丽与5108项链",
+      "Winter Gift Fair promotion with Santa-outfit Rei and 5108 necklaces",
+      "ウィンターギフトフェア告知、サンタ衣装のレイと5108ネックレス",
+      "겨울 선물 페어 안내, 산타 의상 레이와 5108 목걸이",
+      "Promoción Winter Gift Fair con Rei de Santa y collares 5108",
+      "Promotion Winter Gift Fair avec Rei en Père Noël et colliers 5108"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b2c351acc52a242aa404712ff60a8240.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0e57473d00d4397527bbe73ac11d3953.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-de0d55a8bdb08725913db3f37985a7ae.webp",
+      "altKey": "gal3"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>冬季禮物活動將於 2019 年 12 月 1 至 31 日在池袋、博多及新宿店舉行，每筆消費滿 3,000 日圓（含稅）贈原創迷你透明文件夾一張，共 4 款。</p><h4>詳情</h4><p>新宿店自 12 月 6 日開幕日起參加。配合活動，EVANGELION × 5108（KOTOBA）真嗣、綾波零、明日香、真理、渚薰項鍊 12 月 1 日發售，每款 4,180 日圓（含稅），於網店、池袋及博多販售。</p>",
-   "<h4>概要</h4><p>冬季禮物活動會喺 2019 年 12 月 1 至 31 日喺池袋、博多同新宿店舉行，每筆消費滿 3,000 日圓（含稅）贈原創迷你透明文件夾一張，共 4 款。</p><h4>詳情</h4><p>新宿店自 12 月 6 日開幕日起參加。配合活動，EVANGELION × 5108（KOTOBA）真嗣、綾波零、明日香、真理、渚薰項鍊 12 月 1 日發售，每款 4,180 日圓（含稅），喺網店、池袋同博多販售。</p>",
-   "<h4>概要</h4><p>冬季礼物活动将于 2019 年 12 月 1 至 31 日在池袋、博多及新宿店举行，每笔消费满 3,000 日元（含税）赠原创迷你透明文件夹一张，共 4 款。</p><h4>详情</h4><p>新宿店自 12 月 6 日开幕日起参加。配合活动，EVANGELION × 5108（KOTOBA）真嗣、绫波零、明日香、真理、渚薰项链 12 月 1 日发售，每款 4,180 日元（含税），于网店、池袋及博多贩售。</p>",
-   "<h4>Overview</h4><p>The Winter Gift Fair ran 1–31 December 2019 at Ikebukuro, Hakata and Shinjuku, giving one original mini clear file from four designs per ¥3,000 transaction including tax.</p><h4>Details</h4><p>Shinjuku joined from its 6 December opening. Evangelion × 5108 (Kotoba) necklaces for Shinji, Rei, Asuka, Mari and Kaworu launched 1 December at ¥4,180 each including tax, online, Ikebukuro and Hakata.</p>",
-   "<h4>概要</h4><p>ウィンターギフトフェアは2019年12月1日～31日に池袋、博多、新宿で開催され、税込3,000円ごとの会計でオリジナルミニクリアファイル全4種から1枚が配布された。</p><h4>詳細</h4><p>新宿は12月6日のオープン初日から参加。EVANGELION×5108（コトバ）のシンジ、レイ、アスカ、マリ、カヲルネックレスが12月1日に各4,180円（税込）で発売され、オンライン、池袋、博多で取り扱われた。</p>",
-   "<h4>개요</h4><p>윈터 기프트 페어는 2019년 12월 1일~31일 이케부쿠로, 하카타, 신주쿠에서 열리며 세금 포함 3,000엔 회계마다 오리지널 미니 클리어 파일 4종 중 1장이 증정됐다.</p><h4>상세</h4><p>신주쿠는 12월 6일 오픈 첫날부터 참여했다. 에반게리온×5108(코토바) 신지, 레이, 아스카, 마리, 카오루 목걸이가 12월 1일 각 4,180엔(세금 포함)으로 발매돼 온라인, 이케부쿠로, 하카타에서 취급됐다.</p>",
-   "<h4>Resumen</h4><p>La feria de regalos de invierno se celebró del 1 al 31 de diciembre de 2019 en Ikebukuro, Hakata y Shinjuku, con una minicarpeta original de cuatro diseños por compra de 3.000 yenes con impuestos.</p><h4>Detalles</h4><p>Shinjuku se unió desde su apertura el 6 de diciembre. Los collares Evangelion × 5108 (Kotoba) de Shinji, Rei, Asuka, Mari y Kaworu salían el 1 de diciembre a 4.180 yenes cada uno con impuestos, en línea, Ikebukuro y Hakata.</p>",
-   "<h4>Aperçu</h4><p>La foire cadeaux d'hiver s'est tenue du 1er au 31 décembre 2019 à Ikebukuro, Hakata et Shinjuku, avec une mini-chemise originale parmi quatre motifs par achat de 3 000 yens TTC.</p><h4>Détails</h4><p>Shinjuku participait dès son ouverture le 6 décembre. Les colliers Evangelion × 5108 (Kotoba) Shinji, Rei, Asuka, Mari et Kaworu sortaient le 1er décembre à 4 180 yens pièce TTC, en ligne, Ikebukuro et Hakata.</p>"
-  ],
-  "d": [
-   "冬季禮物活動將於 2019 年 12 月 1 至 31 日在池袋、博多及新宿店舉行，每筆消費滿 3,000 日圓（含稅）贈原創迷你透明文件夾一張，共 4 款。",
-   "冬季禮物活動會喺 2019 年 12 月 1 至 31 日喺池袋、博多同新宿店舉行，每筆消費滿 3,000 日圓（含稅）贈原創迷你透明文件夾一張，共 4 款。",
-   "冬季礼物活动将于 2019 年 12 月 1 至 31 日在池袋、博多及新宿店举行，每笔消费满 3,000 日元（含税）赠原创迷你透明文件夹一张，共 4 款。",
-   "The Winter Gift Fair ran 1–31 December 2019 at Ikebukuro, Hakata and Shinjuku, giving one original mini clear file from four designs per ¥3,000 transaction including tax.",
-   "ウィンターギフトフェアは2019年12月1日～31日に池袋、博多、新宿で開催され、税込3,000円ごとの会計でオリジナルミニクリアファイル全4種から1枚が配布された。",
-   "윈터 기프트 페어는 2019년 12월 1일~31일 이케부쿠로, 하카타, 신주쿠에서 열리며 세금 포함 3,000엔 회계마다 오리지널 미니 클리어 파일 4종 중 1장이 증정됐다.",
-   "La feria de regalos de invierno se celebró del 1 al 31 de diciembre de 2019 en Ikebukuro, Hakata y Shinjuku, con una minicarpeta original de cuatro diseños por compra de 3.000 yenes con impuestos.",
-   "La foire cadeaux d'hiver s'est tenue du 1er au 31 décembre 2019 à Ikebukuro, Hakata et Shinjuku, avec une mini-chemise originale parmi quatre motifs par achat de 3 000 yens TTC."
-  ],
-  "p1": [
-   "日期／期間：2019-11-25",
-   "日期／期間：2019-11-25",
-   "日期／期间：2019-11-25",
-   "Date / Period: 2019-11-25",
-   "日付・期間：2019-11-25",
-   "날짜·기간：2019-11-25",
-   "Fecha / periodo: 2019-11-25",
-   "Date / période: 2019-11-25"
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27",
+  "related": [
+    "collab:b571"
   ]
- }
 }

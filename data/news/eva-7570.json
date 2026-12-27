@@ -1,83 +1,482 @@
 {
- "id": "eva-7570",
- "publishedAt": "2019-12-12",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/7570",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-12-12"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA INFO 官方活動報告「澀谷 PARCO RADIO EVA STORE」 EVA INFO Official Report: RADIO EVA STORE at Shibuya Parco エヴァインフォ公式レポート「渋谷PARCO RADIO EVA STORE」|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/7570",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 12 月 12 日",
-   "2019 年 12 月 12 日",
-   "2019 年 12 月 12 日",
-   "12 Dec 2019",
-   "2019年12月12日",
-   "2019년 12월 12일",
-   "12 dic 2019",
-   "12 déc. 2019"
+  "id": "eva-7570",
+  "publishedAt": "2019-12-12",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/7570",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-12-12"
+    }
   ],
-  "t": [
-   "EVA INFO 官方活動報告「澀谷 PARCO RADIO EVA STORE」",
-   "EVA INFO 官方活動報告「澀谷 PARCO RADIO EVA STORE」",
-   "EVA INFO 官方活动报告“涩谷 PARCO RADIO EVA STORE”",
-   "EVA INFO Official Report: RADIO EVA STORE at Shibuya Parco",
-   "エヴァインフォ公式レポート「渋谷PARCO RADIO EVA STORE」",
-   "EVA INFO 공식 리포트 '시부야 PARCO RADIO EVA STORE'",
-   "Informe oficial EVA INFO: RADIO EVA STORE en Shibuya Parco",
-   "Rapport officiel EVA INFO : RADIO EVA STORE à Shibuya Parco"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "官方記者野呂陽菜走訪澀谷 PARCO 5樓首間 RADIO EVA 實體店，介紹 FILA 聯動、米山舞新插畫與 FLOWER by RADIO EVA 等商品。",
-   "官方記者野呂陽菜走訪澀谷 PARCO 5樓首間 RADIO EVA 實體店，介紹 FILA 聯動、米山舞新插畫同 FLOWER by RADIO EVA 等商品。",
-   "官方记者野吕阳菜走访涩谷 PARCO 5楼首间 RADIO EVA 实体店，介绍 FILA 联动、米山舞新插画与 FLOWER by RADIO EVA 等商品。",
-   "Reporter Hina Noro visited the first RADIO EVA physical store on Shibuya Parco's fifth floor, covering the FILA collaboration, Mai Yoneyama's new illustration and FLOWER by RADIO EVA.",
-   "公式レポーター野呂陽菜が渋谷PARCO5階の初のRADIO EVAリアルストアを訪れ、FILAコラボ、米山舞の描き下ろし、FLOWER by RADIO EVAなどを紹介した。",
-   "공식 리포터 노로 히나가 시부야 PARCO 5층 첫 RADIO EVA 실매장을 방문해 FILA 콜라보, 요네야마 마이 새 일러스트, FLOWER by RADIO EVA 등을 소개했다.",
-   "La reportera Hina Noro visitó la primera tienda física RADIO EVA en la quinta planta de Shibuya Parco, con la colaboración FILA, nueva ilustración de Mai Yoneyama y FLOWER by RADIO EVA.",
-   "La reporter Hina Noro a visité la première boutique RADIO EVA au 5e étage du Shibuya Parco : collaboration FILA, nouvelle illustration de Mai Yoneyama et FLOWER by RADIO EVA."
+  "search": "RADIO EVA STORE 澀谷 PARCO 渋谷PARCO Shibuya Parco 野呂陽菜 Hina Noro FILA 米山舞 Mai Yoneyama FLOWER by RADIO EVA PARCO CUBE store_radioeva|cat.news",
+  "image": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6698c712d29d0ce447daaadaaecc1760.webp",
+  "link": "https://www.eva-info.jp/7570",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 12 月 12 日",
+      "2019 年 12 月 12 日",
+      "2019 年 12 月 12 日",
+      "12 Dec 2019",
+      "2019年12月12日",
+      "2019년 12월 12일",
+      "12 dic 2019",
+      "12 déc. 2019"
+    ],
+    "t": [
+      "EVA INFO 官方活動報告「澀谷 PARCO RADIO EVA STORE」",
+      "EVA INFO 官方活動報告「澀谷 PARCO RADIO EVA STORE」",
+      "EVA INFO 官方活动报告“涩谷 PARCO RADIO EVA STORE”",
+      "EVA INFO Official Report: RADIO EVA STORE at Shibuya Parco",
+      "エヴァインフォ公式レポート「渋谷PARCO RADIO EVA STORE」",
+      "EVA INFO 공식 리포트 '시부야 PARCO RADIO EVA STORE'",
+      "Informe oficial EVA INFO: RADIO EVA STORE en Shibuya Parco",
+      "Rapport officiel EVA INFO : RADIO EVA STORE à Shibuya Parco"
+    ],
+    "short": [
+      "官方記者野呂陽菜走訪澀谷 PARCO 5樓首間 RADIO EVA 實體店，介紹 FILA 聯動、米山舞新插畫與 FLOWER by RADIO EVA 等商品。",
+      "官方記者野呂陽菜走訪澀谷 PARCO 5樓首間 RADIO EVA 實體店，介紹 FILA 聯動、米山舞新插畫與 FLOWER by RADIO EVA 等商品。",
+      "官方记者野吕阳菜走访涩谷 PARCO 5楼首间 RADIO EVA 实体店，介绍 FILA 联动、米山舞新插画与 FLOWER by RADIO EVA 等商品。",
+      "Reporter Hina Noro visited the first RADIO EVA physical store on Shibuya Parco's fifth floor, covering the FILA collaboration, Mai Yoneyama's new illustration and FLOWER by RADIO EVA.",
+      "公式レポーター野呂陽菜が渋谷PARCO5階の初のRADIO EVAリアルストアを訪れ、FILAコラボ、米山舞の描き下ろし、FLOWER by RADIO EVAなどを紹介した。",
+      "공식 리포터 노로 히나가 시부야 PARCO 5층 첫 RADIO EVA 실매장을 방문해 FILA 콜라보, 요네야마 마이 새 일러스트, FLOWER by RADIO EVA 등을 소개했다.",
+      "La reportera Hina Noro visitó la primera tienda física RADIO EVA en la quinta planta de Shibuya Parco, con la colaboración FILA, nueva ilustración de Mai Yoneyama y FLOWER by RADIO EVA.",
+      "La reporter Hina Noro a visité la première boutique RADIO EVA au 5e étage du Shibuya Parco : collaboration FILA, nouvelle illustration de Mai Yoneyama et FLOWER by RADIO EVA."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO官方記者野呂陽菜出席預先開幕，走訪全面翻新後澀谷PARCO 5樓EAST扶手電梯前的首間RADIO EVA實體店「RADIO EVA STORE」。RADIO EVA是2008年起以「融入日常的福音戰士」為概念的官方企劃，結合福音戰士與潮流時尚；報告刊於2019年12月12日。店址東京都澀谷區宇田川町15-1澀谷PARCO 5樓，營業時間10:00–21:00，官方Twitter為 @store_radioeva。</p><h4>詳情</h4><p>開幕紀念新品包括插畫家米山舞新繪插畫中亦有描繪的FILA聯動：FILA標誌內藏福音戰士monogram圖案的黑白標誌衛衣、PVC透明袋（4種EVA配色，防水，適合雨天、戶外與度假）及全5款以《ヱヴァンゲリヲン新劇場版：Q》為意象的運動鞋，包括以EVA第13號機「雙重插入系統」為題的款式。店深處展示米山舞新繪插畫，5名角色如走在澀谷街頭，站在指定位置可與5人合照。野呂當日穿著與新作RADIO EVA穿搭插畫中真理相同的造型：短版連帽上衣印有以組織與角色為題的後台通行證圖案，長百褶裙印EVANGELION標誌與漸變色；她亦試穿其他服飾。RADIO EVA多為中性款，報告建議稍大尺碼穿法；新標籤「FLOWER by RADIO EVA」為希望令女性顧客展露笑容而生，襯衫右袖印各機體色花卉拼貼並繡朗基努斯之槍，野呂亦試穿與薰同款造型。</p><h4>詳情</h4><p>RADIO EVA當時已創作超過600件商品。店內「PARCO CUBE」系統除店頭販售外，可將店內或樓層大型顯示屏、平板與顧客手機連結，在手機購買顯示屏上的商品，方便在店確認尺寸後網購並送貨回家，店員可教用法。開幕優惠：店內消費滿10,000日圓含稅，每次結帳贈原創購物袋1個，送完即止；通常購物袋亦按尺寸分色。每消費滿3,000日圓含稅，隨機贈原創集換卡1張（全20款，不可選款）；消費滿30,000日圓含稅贈全20款集換卡完整套裝，同樣送完即止。店內展示庵野秀明與安野夢洋子的簽名板，並設RADIO EVA襟章扭蛋機。報告末連結池袋EVANGELION STORE TOKYO-01、箱根湯本えゔぁ屋、福岡店等舊報告。</p>",
+      "<h4>概要</h4><p>EVA INFO官方記者野呂陽菜出席預先開幕，走訪全面翻新後澀谷PARCO 5樓EAST扶手電梯前的首間RADIO EVA實體店「RADIO EVA STORE」。RADIO EVA是2008年起以「融入日常的福音戰士」為概念的官方企劃，結合福音戰士與潮流時尚；報告刊於2019年12月12日。店址東京都澀谷區宇田川町15-1澀谷PARCO 5樓，營業時間10:00–21:00，官方Twitter為 @store_radioeva。</p><h4>詳情</h4><p>開幕紀念新品包括插畫家米山舞新繪插畫中亦有描繪的FILA聯動：FILA標誌內藏福音戰士monogram圖案的黑白標誌衛衣、PVC透明袋（4種EVA配色，防水，適合雨天、戶外與度假）及全5款以《ヱヴァンゲリヲン新劇場版：Q》為意象的運動鞋，包括以EVA第13號機「雙重插入系統」為題的款式。店深處展示米山舞新繪插畫，5名角色如走在澀谷街頭，站在指定位置可與5人合照。野呂當日穿著與新作RADIO EVA穿搭插畫中真理相同的造型：短版連帽上衣印有以組織與角色為題的後台通行證圖案，長百褶裙印EVANGELION標誌與漸變色；她亦試穿其他服飾。RADIO EVA多為中性款，報告建議稍大尺碼穿法；新標籤「FLOWER by RADIO EVA」為希望令女性顧客展露笑容而生，襯衫右袖印各機體色花卉拼貼並繡朗基努斯之槍，野呂亦試穿與薰同款造型。</p><h4>詳情</h4><p>RADIO EVA當時已創作超過600件商品。店內「PARCO CUBE」系統除店頭販售外，可將店內或樓層大型顯示屏、平板與顧客手機連結，在手機購買顯示屏上的商品，方便在店確認尺寸後網購並送貨回家，店員可教用法。開幕優惠：店內消費滿10,000日圓含稅，每次結帳贈原創購物袋1個，送完即止；通常購物袋亦按尺寸分色。每消費滿3,000日圓含稅，隨機贈原創集換卡1張（全20款，不可選款）；消費滿30,000日圓含稅贈全20款集換卡完整套裝，同樣送完即止。店內展示庵野秀明與安野夢洋子的簽名板，並設RADIO EVA襟章扭蛋機。報告末連結池袋EVANGELION STORE TOKYO-01、箱根湯本えゔぁ屋、福岡店等舊報告。</p>",
+      "<h4>概要</h4><p>EVA INFO官方记者野吕阳菜出席预先开幕，走访全面翻新后涩谷PARCO 5楼EAST扶手电梯前的首间RADIO EVA实体店“RADIO EVA STORE”。RADIO EVA是2008年起以“融入日常的福音战士”为概念的官方企划，结合福音战士与潮流时尚；报告刊于2019年12月12日。店址东京都涩谷区宇田川町15-1涩谷PARCO 5楼，营业时间10:00–21:00，官方Twitter为 @store_radioeva。</p><h4>详情</h4><p>开幕纪念新品包括插画家米山舞新绘插画中亦有描绘的FILA联动：FILA标志内藏福音战士monogram图案的黑白标志卫衣、PVC透明袋（4种EVA配色，防水，适合雨天、户外与度假）及全5款以《ヱヴァンゲリヲン新剧场版：Q》为意象的运动鞋，包括以EVA第13号机“双重插入系统”为题的款式。店深处展示米山舞新绘插画，5名角色如走在涩谷街头，站在指定位置可与5人合照。野吕当日穿著与新作RADIO EVA穿搭插画中真理相同的造型：短版连帽上衣印有以组织与角色为题的后台通行证图案，长百褶裙印EVANGELION标志与渐变色；她亦试穿其他服饰。RADIO EVA多为中性款，报告建议稍大尺码穿法；新标签“FLOWER by RADIO EVA”为希望令女性顾客展露笑容而生，衬衫右袖印各机体色花卉拼贴并绣朗基努斯之枪，野吕亦试穿与薰同款造型。</p><h4>详情</h4><p>RADIO EVA当时已创作超过600件商品。店内“PARCO CUBE”系统除店头贩售外，可将店内或楼层大型显示屏、平板与顾客手机连结，在手机购买显示屏上的商品，方便在店确认尺寸后网购并送货回家，店员可教用法。开幕优惠：店内消费满10,000日圆含税，每次结帐赠原创购物袋1个，送完即止；通常购物袋亦按尺寸分色。每消费满3,000日圆含税，随机赠原创集换卡1张（全20款，不可选款）；消费满30,000日圆含税赠全20款集换卡完整套装，同样送完即止。店内展示庵野秀明与安野梦洋子的签名板，并设RADIO EVA襟章扭蛋机。报告末连结池袋EVANGELION STORE TOKYO-01、箱根汤本えゔぁ屋、福冈店等旧报告。</p>",
+      "<h4>Overview</h4><p>EVA INFO official reporter Hina Noro attended the pre-opening of the first RADIO EVA physical store, RADIO EVA STORE, in front of the EAST escalator on the fifth floor of the fully renewed Shibuya Parco. RADIO EVA is the official project begun in 2008 around the concept of Evangelion blending into daily life, combining Evangelion with trend fashion; the report was published on 12 December 2019. The store was at Shibuya Parco 5F, 15-1 Udagawacho, Shibuya, Tokyo, open 10:00–21:00, official Twitter @store_radioeva.</p><h4>Details</h4><p>Opening commemorative items included the FILA collaboration also depicted in illustrator Mai Yoneyama's new artwork: a monochrome logo sweatshirt with an Evangelion monogram inside the FILA logo, PVC clear bags in four EVA colourways (water-resistant, for rain, outdoors and resorts) and five sneaker designs all inspired by Evangelion: 3.0, including one themed on EVA Unit-13's Double Entry System. Yoneyama's new illustration at the back showed five characters as if walking through Shibuya, with a spot where visitors could photograph themselves with the five. Noro wore the same outfit as Mari in the new RADIO EVA styling illustration: a cropped hoodie printed with backstage passes themed on organisations and characters, and a long pleated skirt with the EVANGELION logo and gradation; she also tried other clothes. Many RADIO EVA items are unisex and the report suggested wearing them slightly oversized; the new FLOWER by RADIO EVA label, created to bring smiles to women customers, included a blouse with a collage of flowers in each Unit's colours printed on the right sleeve and an embroidered Lance of Longinus, and Noro also tried a matching outfit with Kaworu.</p><h4>Details</h4><p>RADIO EVA had created over 600 items by then. The store's PARCO CUBE system, besides in-store sales, linked large displays and tablets in the shop or floor with customers' phones so displayed products could be bought by phone, letting shoppers check sizes in store, order online and have goods delivered home; staff could explain use. Opening offers: purchases of ¥10,000 or more including tax earned one original shopper bag per transaction while stocks lasted; regular shoppers also varied in colour by size. Every ¥3,000 including tax earned one random original trading card (20 designs, no choice); purchases of ¥30,000 or more including tax earned a complete set of all 20 trading cards, also while stocks lasted. Signed boards by Hideaki Anno and Moyoco Anno were displayed, and there was a RADIO EVA can-badge gacha machine. The report linked earlier reports on Ikebukuro EVANGELION STORE TOKYO-01, Hakone-Yumoto Eva-ya and the Fukuoka store.</p>",
+      "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜がプレオープンに行き、全面リニューアルした渋谷PARCO5階EASTエスカレーター前の初のRADIO EVAリアルストア「RADIO EVA STORE」を訪れた。RADIO EVAは「日常に溶け込むエヴァンゲリオン」をコンセプトに2008年から始まった公式プロジェクトで、エヴァンゲリオンとトレンドファッションを組み合わせる。レポートは2019年12月12日掲載。店舗は東京都渋谷区宇田川町15-1 渋谷PARCO5階、営業時間10:00～21:00、公式Twitterは @store_radioeva。</p><h4>詳細</h4><p>オープンを記念しイラストレーター米山舞の描き下ろしにも描かれたFILAコラボ新商品には、FILAロゴの中にエヴァンゲリオンのモノグラム柄を入れたモノトーンのロゴスウェット、PVC素材クリアバッグ（全4色のエヴァカラー、濡れても大丈夫で雨の日やアウトドア、リゾート向け）、全5種すべて『ヱヴァンゲリヲン新劇場版:Q』をイメージしたスニーカー（EVA第13号機「ダブルエントリーシステム」モチーフ含む）があった。店の奥には米山舞の描き下ろしイラストがあり、5人が渋谷の街を歩くようで、決まった位置に立つと5人と一緒に撮れた。野呂は新作RADIO EVAコーデ描き下ろしのマリと同じコーディネートで、組織やキャラクターをモチーフにしたバックステージパス柄のクロップド丈フーディーと、EVANGELIONロゴとグラデーションのロングプリーツスカートを着用し、他の服も試着した。RADIO EVAはユニセックスも多く少しオーバーサイズも推奨され、新レーベル『FLOWER by RADIO EVA』は女性客に笑顔を届けたい気持ちから生まれ、右袖に各機体カラーの花のコラージュをプリントしロンギヌスの槍を刺繍したブラウスなどが紹介され、カヲルとお揃いコーデも試された。</p><h4>詳細</h4><p>RADIO EVAは当時600を超えるアイテムを創り出していた。店舗の「PARCO CUBE」では店頭販売に加え、店内やフロアの大型ディスプレイ・タブレットとスマホをリンクし、表示商品をスマホから購入できた。サイズ感を店頭で確認してECサイトで買い、配送を自宅にすることも可能で、使い方はスタッフが教えた。オープン特典として店内で税込10,000円以上購入すると1会計につき「オリジナルショッパー」1枚をプレゼントし、無くなり次第終了。通常ショッパーもサイズによってカラーが異なった。税込3,000円ごとに「オリジナルトレーディングカード（全20種）」をランダムで1枚（絵柄選択不可）、税込30,000円以上では全20種コンプリートセットをプレゼントし、こちらも無くなり次第終了。庵野秀明と安野モヨコの色紙も飾られ、RADIO EVA缶バッジのガチャガチャもあった。末尾では池袋EVANGELION STORE TOKYO-01、箱根湯本えゔぁ屋、福岡店の旧レポートも紹介された。</p>",
+      "<h4>개요</h4><p>EVA INFO 공식 리포터 노로 히나가 프리오픈에 참석해 전면 리뉴얼한 시부야 PARCO 5층 EAST 에스컬레이터 앞 첫 RADIO EVA 실매장 'RADIO EVA STORE'를 방문했다. RADIO EVA는 '일상에 녹아드는 에반게리온'을 콘셉트로 2008년부터 시작된 공식 프로젝트로 에반게리온과 트렌드 패션을 결합한다. 리포트는 2019년 12월 12일 게재됐다. 매장은 도쿄도 시부야구 우다가와초 15-1 시부야 PARCO 5층, 영업시간 10:00~21:00, 공식 트위터는 @store_radioeva였다.</p><h4>상세</h4><p>오픈 기념 신상품에는 일러스트레이터 요네야마 마이의 새 일러스트에도 그려진 FILA 콜라보가 있었다: FILA 로고 안에 에반게리온 모노그램 무늬를 넣은 모노톤 로고 스웨트, PVC 투명 백(전 4색 EVA 컬러, 젖어도 괜찮아 비 오는 날·아웃도어·리조트용), 전 5종 모두 『에반게리온 신극장판: Q』를 이미지한 스니커즈(EVA 제13호기 '더블 엔트리 시스템' 모티브 포함). 매장 안쪽에는 요네야마 마이의 새 일러스트가 있어 5명이 시부야 거리를 걷는 듯했고 정해진 위치에 서면 5명과 함께 찍을 수 있었다. 노로는 새 RADIO EVA 코디 일러스트의 마리와 같은 코디로 조직·캐릭터를 모티브로 한 백스테이지 패스 무늬 크롭 후디와 EVANGELION 로고·그라데이션 롱 플리츠 스커트를 입었고 다른 옷도 입어봤다. RADIO EVA는 유니섹스도 많아 조금 오버사이즈도 추천됐고, 새 레이블 'FLOWER by RADIO EVA'는 여성 고객에게 웃음을 전하고 싶은 마음에서 태어나 오른쪽 소매에 각 기체 색상 꽃 콜라주를 프린트하고 롱기누스의 창을 자수한 블라우스 등이 소개됐으며 카오루와 커플 코디도 시도됐다.</p><h4>상세</h4><p>RADIO EVA는 당시 600개가 넘는 아이템을 만들어냈다. 매장의 'PARCO CUBE'에서는 매장 판매에 더해 매장·플로어의 대형 디스플레이·태블릿과 스마트폰을 연결해 표시 상품을 스마트폰으로 구매할 수 있었다. 사이즈감을 매장에서 확인하고 EC 사이트에서 사서 집으로 배송받는 것도 가능했고 사용법은 직원이 알려줬다. 오픈 특전으로 매장에서 세금 포함 10,000엔 이상 구매하면 1회계당 '오리지널 쇼퍼' 1개를 증정했고 소진 시 종료됐다. 일반 쇼퍼도 사이즈마다 색상이 달랐다. 세금 포함 3,000엔마다 '오리지널 트레이딩 카드(전 20종)'를 랜덤 1장(그림 선택 불가), 세금 포함 30,000엔 이상에서는 전 20종 컴플리트 세트를 증정했고 이 역시 소진 시 종료됐다. 안노 히데아키와 안노 모요코의 사인 보드도 전시됐고 RADIO EVA 캔배지 가챠도 있었다. 말미에는 이케부쿠로 EVANGELION STORE TOKYO-01, 하코네유모토 에바야, 후쿠오카점 옛 리포트도 소개됐다.</p>",
+      "<h4>Resumen</h4><p>La reportera oficial de EVA INFO Hina Noro asistió a la preapertura de la primera tienda física RADIO EVA, RADIO EVA STORE, frente a la escalera mecánica EAST de la quinta planta del renovado Shibuya Parco. RADIO EVA es el proyecto oficial iniciado en 2008 con el concepto de Evangelion integrado en la vida diaria, combinando Evangelion y moda de tendencia; el informe se publicó el 12 de diciembre de 2019. La tienda estaba en Shibuya Parco 5.ª planta, 15-1 Udagawacho, Shibuya, Tokio, de 10:00 a 21:00, Twitter oficial @store_radioeva.</p><h4>Detalles</h4><p>Los artículos conmemorativos de apertura incluían la colaboración FILA también dibujada en la nueva ilustración de Mai Yoneyama: sudadera monocroma con monograma Evangelion dentro del logotipo FILA, bolsos transparentes de PVC en cuatro colores EVA (resistentes al agua, para lluvia, exterior y resorts) y cinco zapatillas inspiradas en Evangelion: 3.0, incluida una del Sistema de Doble Entrada de la Unidad-13. La nueva ilustración de Yoneyama al fondo mostraba a cinco personajes como caminando por Shibuya, con un punto para fotografiarse con los cinco. Noro vistió el mismo conjunto que Mari en la nueva ilustración de estilismo RADIO EVA: sudadera corta con capucha estampada con pases backstage de organizaciones y personajes, y falda larga plisada con logotipo EVANGELION y degradado; también probó otra ropa. Muchas prendas RADIO EVA son unisex y el informe sugería llevarlas algo oversize; la nueva línea FLOWER by RADIO EVA, creada para hacer sonreír a las clientas, incluía una blusa con collage de flores de los colores de cada Unidad en la manga derecha y Lanza de Longinus bordada, y Noro probó también un conjunto a juego con Kaworu.</p><h4>Detalles</h4><p>RADIO EVA ya había creado más de 600 artículos. El sistema PARCO CUBE, además de la venta en tienda, vinculaba grandes pantallas y tabletas de la tienda o planta con el móvil del cliente para comprar desde el móvil los productos mostrados, comprobando tallas en tienda, pidiendo en línea y recibiendo en casa; el personal explicaba el uso. Ofertas de apertura: compras de 10.000 yenes o más con impuestos daban una bolsa original por transacción hasta agotar existencias; las bolsas normales también variaban de color por tamaño. Cada 3.000 yenes con impuestos daban una tarjeta coleccionable original aleatoria (20 diseños, sin elección); compras de 30.000 yenes o más con impuestos daban el set completo de 20 tarjetas, también hasta agotar. Se exhibían tableros firmados por Hideaki Anno y Moyoco Anno y había una máquina gacha de chapas RADIO EVA. El informe enlazaba informes anteriores de Ikebukuro EVANGELION STORE TOKYO-01, Hakone-Yumoto Eva-ya y Fukuoka.</p>",
+      "<h4>Aperçu</h4><p>La reporter officielle EVA INFO Hina Noro a assisté à la préouverture de la première boutique physique RADIO EVA, RADIO EVA STORE, devant l'escalator EAST au 5e étage du Shibuya Parco entièrement rénové. RADIO EVA est le projet officiel lancé en 2008 autour du concept d'Evangelion fondu dans le quotidien, alliant Evangelion et mode tendance ; le rapport a été publié le 12 décembre 2019. Boutique au Shibuya Parco 5e étage, 15-1 Udagawacho, Shibuya, Tokyo, 10h00–21h00, Twitter officiel @store_radioeva.</p><h4>Détails</h4><p>Les articles commémoratifs d'ouverture comprenaient la collaboration FILA aussi dessinée dans la nouvelle illustration de Mai Yoneyama : sweat monochrome au monogramme Evangelion dans le logo FILA, sacs transparents en PVC en quatre coloris EVA (résistants à l'eau, pluie, plein air et stations balnéaires) et cinq baskets inspirées d'Evangelion : 3.0, dont une sur le Double Entry System de l'Unité-13. La nouvelle illustration de Yoneyama au fond montrait cinq personnages comme marchant dans Shibuya, avec un emplacement pour se photographier avec les cinq. Noro portait la même tenue que Mari dans la nouvelle illustration de styling RADIO EVA : hoodie court imprimé de passes backstage aux motifs d'organisations et personnages, et longue jupe plissée logo EVANGELION et dégradé ; elle a aussi essayé d'autres vêtements. Beaucoup d'articles RADIO EVA sont unisexes et le rapport conseillait une taille légèrement oversize ; la nouvelle ligne FLOWER by RADIO EVA, créée pour faire sourire les clientes, comprenait un chemisier au collage de fleurs aux couleurs de chaque Unité sur la manche droite et Lance de Longinus brodée, et Noro a aussi essayé une tenue assortie à Kaworu.</p><h4>Détails</h4><p>RADIO EVA avait alors créé plus de 600 articles. Le système PARCO CUBE, outre la vente en boutique, reliait grands écrans et tablettes de la boutique ou de l'étage au téléphone du client pour acheter depuis le téléphone les produits affichés, vérifier les tailles en boutique, commander en ligne et se faire livrer à domicile ; le personnel expliquait l'usage. Offres d'ouverture : achats de 10 000 yens ou plus taxes comprises, un sac original par transaction jusqu'à épuisement ; les sacs ordinaires variaient aussi de couleur selon la taille. Tous les 3 000 yens taxes comprises, une carte à collectionner originale aléatoire (20 designs, sans choix) ; achats de 30 000 yens ou plus taxes comprises, set complet des 20 cartes, aussi jusqu'à épuisement. Planches signées de Hideaki Anno et Moyoco Anno exposées, et machine gacha de badges RADIO EVA. Le rapport liait les anciens rapports Ikebukuro EVANGELION STORE TOKYO-01, Hakone-Yumoto Eva-ya et Fukuoka.</p>"
+    ],
+    "d": [
+      "官方記者野呂陽菜走訪澀谷 PARCO 5樓首間 RADIO EVA 實體店，介紹 FILA 聯動、米山舞新插畫與 FLOWER by RADIO EVA 等商品。",
+      "官方記者野呂陽菜走訪澀谷 PARCO 5樓首間 RADIO EVA 實體店，介紹 FILA 聯動、米山舞新插畫與 FLOWER by RADIO EVA 等商品。",
+      "官方记者野吕阳菜走访涩谷 PARCO 5楼首间 RADIO EVA 实体店，介绍 FILA 联动、米山舞新插画与 FLOWER by RADIO EVA 等商品。",
+      "Reporter Hina Noro visited the first RADIO EVA physical store on Shibuya Parco's fifth floor, covering the FILA collaboration, Mai Yoneyama's new illustration and FLOWER by RADIO EVA.",
+      "公式レポーター野呂陽菜が渋谷PARCO5階の初のRADIO EVAリアルストアを訪れ、FILAコラボ、米山舞の描き下ろし、FLOWER by RADIO EVAなどを紹介した。",
+      "공식 리포터 노로 히나가 시부야 PARCO 5층 첫 RADIO EVA 실매장을 방문해 FILA 콜라보, 요네야마 마이 새 일러스트, FLOWER by RADIO EVA 등을 소개했다.",
+      "La reportera Hina Noro visitó la primera tienda física RADIO EVA en la quinta planta de Shibuya Parco, con la colaboración FILA, nueva ilustración de Mai Yoneyama y FLOWER by RADIO EVA.",
+      "La reporter Hina Noro a visité la première boutique RADIO EVA au 5e étage du Shibuya Parco : collaboration FILA, nouvelle illustration de Mai Yoneyama et FLOWER by RADIO EVA."
+    ],
+    "p1": [
+      "地點：東京都澀谷區宇田川町15-1 澀谷 PARCO 5樓",
+      "地點：東京都澀谷區宇田川町15-1 澀谷 PARCO 5樓",
+      "地点：东京都涩谷区宇田川町15-1 涩谷 PARCO 5楼",
+      "Venue: Shibuya Parco 5F, 15-1 Udagawacho, Shibuya, Tokyo",
+      "場所：東京都渋谷区宇田川町15-1 渋谷PARCO 5階",
+      "장소: 도쿄도 시부야구 우다가와초 15-1 시부야 PARCO 5층",
+      "Lugar: Shibuya Parco 5.ª planta, 15-1 Udagawacho, Shibuya, Tokio",
+      "Lieu : Shibuya Parco 5e étage, 15-1 Udagawacho, Shibuya, Tokyo"
+    ],
+    "p2": [
+      "營業時間：10:00–21:00",
+      "營業時間：10:00–21:00",
+      "营业时间：10:00–21:00",
+      "Hours: 10:00–21:00",
+      "営業時間：10:00～21:00",
+      "영업시간: 10:00~21:00",
+      "Horario: 10:00–21:00",
+      "Horaires : 10h00–21h00"
+    ],
+    "gal1": [
+      "RADIO EVA STORE店內全景",
+      "RADIO EVA STORE店內全景",
+      "RADIO EVA STORE店内全景",
+      "RADIO EVA STORE interior panorama",
+      "RADIO EVA STORE店内全景",
+      "RADIO EVA STORE 매장 전경",
+      "Panorama interior de RADIO EVA STORE",
+      "Panorama intérieur du RADIO EVA STORE"
+    ],
+    "gal2": [
+      "店內陳列台、帽與米山舞插畫",
+      "店內陳列台、帽與米山舞插畫",
+      "店内陈列台、帽与米山舞插画",
+      "Store display counter, caps and Mai Yoneyama illustration",
+      "店内陳列台、帽子と米山舞イラスト",
+      "매장 진열대, 모자와 요네야마 마이 일러스트",
+      "Mostrador, gorras e ilustración de Mai Yoneyama",
+      "Comptoir, casquettes et illustration de Mai Yoneyama"
+    ],
+    "gal3": [
+      "白色THE BEAST連帽衛衣",
+      "白色THE BEAST連帽衛衣",
+      "白色THE BEAST连帽卫衣",
+      "White THE BEAST hoodie",
+      "白いTHE BEASTパーカー",
+      "흰색 THE BEAST 후디",
+      "Sudadera blanca con capucha THE BEAST",
+      "Hoodie blanc THE BEAST"
+    ],
+    "gal4": [
+      "圖案外套近拍",
+      "圖案外套近拍",
+      "图案外套近拍",
+      "Patterned jacket close-up",
+      "柄ジャケットの近撮",
+      "무늬 재킷 근접 촬영",
+      "Primer plano de chaqueta estampada",
+      "Gros plan sur veste à motifs"
+    ],
+    "gal5": [
+      "野呂陽菜在店前指向RADIO EVA STORE招牌",
+      "野呂陽菜在店前指向RADIO EVA STORE招牌",
+      "野吕阳菜在店前指向RADIO EVA STORE招牌",
+      "Hina Noro pointing at the RADIO EVA STORE sign",
+      "野呂陽菜がRADIO EVA STORE看板を指す",
+      "노로 히나가 RADIO EVA STORE 간판을 가리킴",
+      "Hina Noro señalando el rótulo RADIO EVA STORE",
+      "Hina Noro désignant l'enseigne RADIO EVA STORE"
+    ],
+    "gal6": [
+      "FILA聯動陳列、透明袋與祝賀花牌",
+      "FILA聯動陳列、透明袋與祝賀花牌",
+      "FILA联动陈列、透明袋与祝贺花牌",
+      "FILA collaboration display, clear bags and congratulatory flowers",
+      "FILAコラボ陳列、クリアバッグと祝花",
+      "FILA 콜라보 진열, 투명 백과 축하 꽃",
+      "Expositor FILA, bolsos transparentes y flores de felicitación",
+      "Présentoir FILA, sacs transparents et fleurs de félicitation"
+    ],
+    "gal7": [
+      "FILA標誌衛衣monogram近拍",
+      "FILA標誌衛衣monogram近拍",
+      "FILA标志卫衣monogram近拍",
+      "FILA logo sweatshirt monogram close-up",
+      "FILAロゴスウェットのモノグラム近撮",
+      "FILA 로고 스웨트 모노그램 근접 촬영",
+      "Primer plano del monograma de la sudadera FILA",
+      "Gros plan monogramme du sweat FILA"
+    ],
+    "gal8": [
+      "紅色FILA透明袋",
+      "紅色FILA透明袋",
+      "红色FILA透明袋",
+      "Red FILA clear bag",
+      "赤いFILAクリアバッグ",
+      "빨간 FILA 투명 백",
+      "Bolso transparente FILA rojo",
+      "Sac transparent FILA rouge"
+    ],
+    "gal9": [
+      "野呂陽菜手持FILA運動鞋與聯動陳列",
+      "野呂陽菜手持FILA運動鞋與聯動陳列",
+      "野吕阳菜手持FILA运动鞋与联动陈列",
+      "Hina Noro holding FILA sneakers by the collaboration display",
+      "野呂陽菜がFILAスニーカーを持つコラボ陳列",
+      "노로 히나가 FILA 스니커즈를 든 콜라보 진열",
+      "Hina Noro con zapatillas FILA junto al expositor",
+      "Hina Noro tenant des baskets FILA près du présentoir"
+    ],
+    "gal10": [
+      "野呂陽菜試看黑色騎士外套",
+      "野呂陽菜試看黑色騎士外套",
+      "野吕阳菜试看黑色骑士外套",
+      "Hina Noro examining a black riders jacket",
+      "野呂陽菜が黒いライダースを見る",
+      "노로 히나가 검은 라이더스 재킷을 봄",
+      "Hina Noro examinando una chaqueta motera negra",
+      "Hina Noro examinant un perfecto noir"
+    ],
+    "gal11": [
+      "野呂陽菜背紅色背包在店內",
+      "野呂陽菜背紅色背包在店內",
+      "野吕阳菜背红色背包在店内",
+      "Hina Noro with a red backpack in store",
+      "野呂陽菜が赤いリュックを背負う店内",
+      "노로 히나가 빨간 백팩을 멘 매장",
+      "Hina Noro con mochila roja en la tienda",
+      "Hina Noro avec sac à dos rouge en boutique"
+    ],
+    "gal12": [
+      "米山舞新繪5名角色壁面插畫",
+      "米山舞新繪5名角色壁面插畫",
+      "米山舞新绘5名角色壁面插画",
+      "Mai Yoneyama new wall illustration of five characters",
+      "米山舞描き下ろし5人の壁面イラスト",
+      "요네야마 마이 새 일러스트 5명 벽면",
+      "Ilustración mural nueva de Mai Yoneyama con cinco personajes",
+      "Nouvelle illustration murale de Mai Yoneyama, cinq personnages"
+    ],
+    "gal13": [
+      "野呂陽菜站在5名角色插畫前合照",
+      "野呂陽菜站在5名角色插畫前合照",
+      "野吕阳菜站在5名角色插画前合照",
+      "Hina Noro posing before the five-character illustration",
+      "野呂陽菜が5人のイラスト前で撮影",
+      "노로 히나가 5명 일러스트 앞에서 촬영",
+      "Hina Noro ante la ilustración de cinco personajes",
+      "Hina Noro devant l'illustration des cinq personnages"
+    ],
+    "gal14": [
+      "野呂陽菜與真理插畫同款造型",
+      "野呂陽菜與真理插畫同款造型",
+      "野吕阳菜与真理插画同款造型",
+      "Hina Noro in the same outfit as Mari's illustration",
+      "野呂陽菜のマリとお揃いコーデ",
+      "노로 히나의 마리와 같은 코디",
+      "Hina Noro con el conjunto de la ilustración de Mari",
+      "Hina Noro dans la tenue de l'illustration de Mari"
+    ],
+    "gal15": [
+      "連帽上衣後台通行證圖案近拍",
+      "連帽上衣後台通行證圖案近拍",
+      "连帽上衣后台通行证图案近拍",
+      "Hoodie backstage-pass print close-up",
+      "フーディーのバックステージパス柄近撮",
+      "후디 백스테이지 패스 무늬 근접 촬영",
+      "Primer plano del estampado de pases backstage",
+      "Gros plan imprimé passes backstage du hoodie"
+    ],
+    "gal16": [
+      "漸變長百褶裙",
+      "漸變長百褶裙",
+      "渐变长百褶裙",
+      "Gradation long pleated skirt",
+      "グラデーションロングプリーツスカート",
+      "그라데이션 롱 플리츠 스커트",
+      "Falda larga plisada degradada",
+      "Longue jupe plissée en dégradé"
+    ],
+    "gal17": [
+      "野呂陽菜穿FLOWER by RADIO EVA襯衫",
+      "野呂陽菜穿FLOWER by RADIO EVA襯衫",
+      "野吕阳菜穿FLOWER by RADIO EVA衬衫",
+      "Hina Noro wearing a FLOWER by RADIO EVA blouse",
+      "野呂陽菜がFLOWER by RADIO EVAブラウスを着用",
+      "노로 히나가 FLOWER by RADIO EVA 블라우스를 착용",
+      "Hina Noro con blusa FLOWER by RADIO EVA",
+      "Hina Noro en chemisier FLOWER by RADIO EVA"
+    ],
+    "gal18": [
+      "FLOWER襯衫袖花卉與朗基努斯之槍刺繡近拍",
+      "FLOWER襯衫袖花卉與朗基努斯之槍刺繡近拍",
+      "FLOWER衬衫袖花卉与朗基努斯之枪刺绣近拍",
+      "FLOWER blouse sleeve flowers and Lance embroidery close-up",
+      "FLOWERブラウス袖の花とロンギヌスの槍刺繍近撮",
+      "FLOWER 블라우스 소매 꽃과 롱기누스의 창 자수 근접 촬영",
+      "Primer plano de flores y Lanza bordada en manga FLOWER",
+      "Gros plan fleurs et Lance brodée manche FLOWER"
+    ],
+    "gal19": [
+      "攝影師拍野呂陽菜與薰同款造型",
+      "攝影師拍野呂陽菜與薰同款造型",
+      "摄影师拍野吕阳菜与薰同款造型",
+      "Photographer shooting Hina Noro in Kaworu-matching outfit",
+      "カメラマンが野呂陽菜のカヲルお揃いコーデを撮影",
+      "사진작가가 노로 히나의 카오루 커플 코디를 촬영",
+      "Fotógrafo fotografiando a Hina Noro a juego con Kaworu",
+      "Photographe photographiant Hina Noro assortie à Kaworu"
+    ],
+    "gal20": [
+      "野呂陽菜試看紅色上衣",
+      "野呂陽菜試看紅色上衣",
+      "野吕阳菜试看红色上衣",
+      "Hina Noro examining a red top",
+      "野呂陽菜が赤いトップスを見る",
+      "노로 히나가 빨간 상의를 봄",
+      "Hina Noro examinando un top rojo",
+      "Hina Noro examinant un haut rouge"
+    ],
+    "gal21": [
+      "野呂陽菜用手機連結PARCO CUBE顯示屏",
+      "野呂陽菜用手機連結PARCO CUBE顯示屏",
+      "野吕阳菜用手机连结PARCO CUBE显示屏",
+      "Hina Noro linking her phone to a PARCO CUBE display",
+      "野呂陽菜がスマホをPARCO CUBEディスプレイにリンク",
+      "노로 히나가 스마트폰을 PARCO CUBE 디스플레이에 연결",
+      "Hina Noro vinculando su móvil a una pantalla PARCO CUBE",
+      "Hina Noro reliant son téléphone à un écran PARCO CUBE"
+    ],
+    "gal22": [
+      "野呂陽菜手持原創購物袋與角色插畫",
+      "野呂陽菜手持原創購物袋與角色插畫",
+      "野吕阳菜手持原创购物袋与角色插画",
+      "Hina Noro holding original shopper bags by character art",
+      "野呂陽菜がオリジナルショッパーを持つ",
+      "노로 히나가 오리지널 쇼퍼를 듦",
+      "Hina Noro con bolsas originales junto al arte de personajes",
+      "Hina Noro tenant des sacs originaux près des personnages"
+    ],
+    "gal23": [
+      "野呂陽菜手持紅藍購物袋",
+      "野呂陽菜手持紅藍購物袋",
+      "野吕阳菜手持红蓝购物袋",
+      "Hina Noro holding red and blue shopper bags",
+      "野呂陽菜が赤と青のショッパーを持つ",
+      "노로 히나가 빨강·파랑 쇼퍼를 듦",
+      "Hina Noro con bolsas roja y azul",
+      "Hina Noro tenant des sacs rouge et bleu"
+    ],
+    "gal24": [
+      "原創集換卡與RADIO EVA STORE信封",
+      "原創集換卡與RADIO EVA STORE信封",
+      "原创集换卡与RADIO EVA STORE信封",
+      "Original trading cards and RADIO EVA STORE envelopes",
+      "オリジナルトレーディングカードと封筒",
+      "오리지널 트레이딩 카드와 봉투",
+      "Tarjetas coleccionables originales y sobres",
+      "Cartes à collectionner originales et enveloppes"
+    ],
+    "gal25": [
+      "庵野秀明與安野夢洋子簽名板",
+      "庵野秀明與安野夢洋子簽名板",
+      "庵野秀明与安野梦洋子签名板",
+      "Signed boards by Hideaki Anno and Moyoco Anno",
+      "庵野秀明と安野モヨコの色紙",
+      "안노 히데아키와 안노 모요코의 사인 보드",
+      "Tableros firmados por Hideaki Anno y Moyoco Anno",
+      "Planches signées de Hideaki Anno et Moyoco Anno"
+    ],
+    "gal26": [
+      "野呂陽菜在店內與祝賀花",
+      "野呂陽菜在店內與祝賀花",
+      "野吕阳菜在店内与祝贺花",
+      "Hina Noro in store with congratulatory flowers",
+      "野呂陽菜と店内の祝花",
+      "노로 히나와 매장 축하 꽃",
+      "Hina Noro en la tienda con flores de felicitación",
+      "Hina Noro en boutique avec fleurs de félicitation"
+    ],
+    "gal27": [
+      "RADIO EVA襟章扭蛋機",
+      "RADIO EVA襟章扭蛋機",
+      "RADIO EVA襟章扭蛋机",
+      "RADIO EVA can-badge gacha machine",
+      "RADIO EVA缶バッジガチャガチャ",
+      "RADIO EVA 캔배지 가챠",
+      "Máquina gacha de chapas RADIO EVA",
+      "Machine gacha de badges RADIO EVA"
+    ]
+  },
+  "related": [
+    "collab:f1",
+    "collab:f10"
   ],
-  "full": [
-   "<h4>概要</h4><p>官方記者野呂陽菜走訪澀谷 PARCO 5樓首間 RADIO EVA 實體店，介紹 FILA 聯動、米山舞新插畫與 FLOWER by RADIO EVA 等商品。</p><h4>詳情</h4><p>店內有 FILA 標誌衛衣、透明袋與《Q》主題5款運動鞋，PARCO CUBE 系統可連結手機購買展示商品；消費滿10,000日圓含稅贈原創購物袋，送完即止。</p>",
-   "<h4>概要</h4><p>官方記者野呂陽菜走訪澀谷 PARCO 5樓首間 RADIO EVA 實體店，介紹 FILA 聯動、米山舞新插畫同 FLOWER by RADIO EVA 等商品。</p><h4>詳情</h4><p>店內有 FILA 標誌衛衣、透明袋同《Q》主題5款運動鞋，PARCO CUBE 系統可連結手機購買展示商品；消費滿10,000日圓含稅贈原創購物袋，送完即止。</p>",
-   "<h4>概要</h4><p>官方记者野吕阳菜走访涩谷 PARCO 5楼首间 RADIO EVA 实体店，介绍 FILA 联动、米山舞新插画与 FLOWER by RADIO EVA 等商品。</p><h4>详情</h4><p>店内有 FILA 标志卫衣、透明袋与《Q》主题5款运动鞋，PARCO CUBE 系统可连结手机购买展示商品；消费满10,000日元含税赠原创购物袋，送完即止。</p>",
-   "<h4>Overview</h4><p>Reporter Hina Noro visited the first RADIO EVA physical store on Shibuya Parco's fifth floor, covering the FILA collaboration, Mai Yoneyama's new illustration and FLOWER by RADIO EVA.</p><h4>Details</h4><p>The store had FILA logo sweatshirts, clear bags and five Q-inspired sneakers, PARCO CUBE phone-linked purchasing, and an original shopper for purchases over ¥10,000 including tax while stocks lasted.</p>",
-   "<h4>概要</h4><p>公式レポーター野呂陽菜が渋谷PARCO5階の初のRADIO EVAリアルストアを訪れ、FILAコラボ、米山舞の描き下ろし、FLOWER by RADIO EVAなどを紹介した。</p><h4>詳細</h4><p>FILAロゴスウェット、クリアバッグ、『Q』モチーフのスニーカー5種、スマホ連携のPARCO CUBE購入、税込10,000円以上でオリジナルショッパープレゼント（なくなり次第終了）が紹介された。</p>",
-   "<h4>개요</h4><p>공식 리포터 노로 히나가 시부야 PARCO 5층 첫 RADIO EVA 실매장을 방문해 FILA 콜라보, 요네야마 마이 새 일러스트, FLOWER by RADIO EVA 등을 소개했다.</p><h4>상세</h4><p>FILA 로고 스웨트, 클리어 백, 『Q』 모티브 스니커즈 5종, 스마트폰 연동 PARCO CUBE 구매, 세금 포함 10,000엔 이상 오리지널 쇼퍼 증정(소진 시 종료)이 소개됐다.</p>",
-   "<h4>Resumen</h4><p>La reportera Hina Noro visitó la primera tienda física RADIO EVA en la quinta planta de Shibuya Parco, con la colaboración FILA, nueva ilustración de Mai Yoneyama y FLOWER by RADIO EVA.</p><h4>Detalles</h4><p>Había sudaderas FILA, bolsos transparentes y cinco zapatillas inspiradas en Q, compra PARCO CUBE por móvil y bolsa original desde 10.000 yenes con impuestos hasta agotar existencias.</p>",
-   "<h4>Aperçu</h4><p>La reporter Hina Noro a visité la première boutique RADIO EVA au 5e étage du Shibuya Parco : collaboration FILA, nouvelle illustration de Mai Yoneyama et FLOWER by RADIO EVA.</p><h4>Détails</h4><p>Sweats FILA, sacs transparents et cinq sneakers inspirées de Q, achat PARCO CUBE par téléphone et shopper original dès 10 000 yens taxes comprises, dans la limite des stocks.</p>"
+  "images": [
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8091cd570905d5767875341b60372c3f.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bff0abc1c1d05fac4465456d50474f76.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9db82d6382ef08ff0b4162aef1d548f1.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d81017f9b44e92336ed4d2c24aa8da43.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9f52b63b686aeb08f336046acd6aad72.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-66e253bfa1934cd2be701a03f5324f59.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1b9c6c20bea22bcc3f88423768cea6b7.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-287151f3e5a2e599a8e9efddbe8c42eb.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c48ec942fe2eda569aa49e53d403e472.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a282ec86654fbbbc89e56650ba63dad8.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5d054b9b76b8d0ca2012909dfe12db2f.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d680a08c9696fbf3e729d1e83cb74350.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5cbfba3ca2e73dc08f262776a2163970.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8d03d8cc2ad4c306e71ff6bf9318bad0.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4e16ec04620e669d7406f1462e6ab133.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-aaa45a1d069f473585432bc756c5ea56.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e368a8b99c61112b0f630692317f2915.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e33f84b7b396417bcdb1ee06da5b1f4b.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4da4f4b4d43abb0d5e79c8ad191f5e3d.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-db1b3a68bd1976f55944561616bc063b.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a66cf049d242c1a781c0b8ffda33b1f6.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-76d5b0e8320fcb23990f6bbd85405479.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8d0a5c1a68cb68a4cf4e88ee84dad6f3.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9ad2ae97b6bc66148c0367f9394468dd.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-106981a4185cdf3a8b3a5d37fd7845e1.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4951f07522b362e2dc493f52cc62e8c2.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-50ee128c01662121204a80fee0bd5056.webp",
+      "altKey": "gal27"
+    }
   ],
-  "d": [
-   "官方記者野呂陽菜走訪澀谷 PARCO 5樓首間 RADIO EVA 實體店，介紹 FILA 聯動、米山舞新插畫與 FLOWER by RADIO EVA 等商品。",
-   "官方記者野呂陽菜走訪澀谷 PARCO 5樓首間 RADIO EVA 實體店，介紹 FILA 聯動、米山舞新插畫同 FLOWER by RADIO EVA 等商品。",
-   "官方记者野吕阳菜走访涩谷 PARCO 5楼首间 RADIO EVA 实体店，介绍 FILA 联动、米山舞新插画与 FLOWER by RADIO EVA 等商品。",
-   "Reporter Hina Noro visited the first RADIO EVA physical store on Shibuya Parco's fifth floor, covering the FILA collaboration, Mai Yoneyama's new illustration and FLOWER by RADIO EVA.",
-   "公式レポーター野呂陽菜が渋谷PARCO5階の初のRADIO EVAリアルストアを訪れ、FILAコラボ、米山舞の描き下ろし、FLOWER by RADIO EVAなどを紹介した。",
-   "공식 리포터 노로 히나가 시부야 PARCO 5층 첫 RADIO EVA 실매장을 방문해 FILA 콜라보, 요네야마 마이 새 일러스트, FLOWER by RADIO EVA 등을 소개했다.",
-   "La reportera Hina Noro visitó la primera tienda física RADIO EVA en la quinta planta de Shibuya Parco, con la colaboración FILA, nueva ilustración de Mai Yoneyama y FLOWER by RADIO EVA.",
-   "La reporter Hina Noro a visité la première boutique RADIO EVA au 5e étage du Shibuya Parco : collaboration FILA, nouvelle illustration de Mai Yoneyama et FLOWER by RADIO EVA."
-  ],
-  "p1": [
-   "日期／期間：2019-12-12",
-   "日期／期間：2019-12-12",
-   "日期／期间：2019-12-12",
-   "Date / Period: 2019-12-12",
-   "日付・期間：2019-12-12",
-   "날짜·기간：2019-12-12",
-   "Fecha / periodo: 2019-12-12",
-   "Date / période: 2019-12-12"
-  ]
- }
+  "coverage": {
+    "sourceImages": 28,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

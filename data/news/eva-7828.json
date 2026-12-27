@@ -1,83 +1,189 @@
 {
- "id": "eva-7828",
- "publishedAt": "2019-12-26",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/7828",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-12-26"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA STORE 2020鼠年展銷舉行，公開紀念插畫與新年活動 EVA STORE 2020 Year of the Rat Fair with Mari Illustration and New Year Campaign エヴァストア2020年子年フェア開催、記念イラスト＆お年玉キャンペーン|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/7828",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 12 月 26 日",
-   "2019 年 12 月 26 日",
-   "2019 年 12 月 26 日",
-   "26 Dec 2019",
-   "2019年12月26日",
-   "2019년 12월 26일",
-   "26 dic 2019",
-   "26 déc. 2019"
+  "id": "eva-7828",
+  "publishedAt": "2019-12-26",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2020-01-01",
+    "end": "2020-01-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/7828",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-12-26"
+    }
   ],
-  "t": [
-   "EVA STORE 2020鼠年展銷舉行，公開紀念插畫與新年活動",
-   "EVA STORE 2020鼠年展銷舉行，公開紀念插畫同新年活動",
-   "EVA STORE 2020鼠年展销举行，公开纪念插画与新年活动",
-   "EVA STORE 2020 Year of the Rat Fair with Mari Illustration and New Year Campaign",
-   "エヴァストア2020年子年フェア開催、記念イラスト＆お年玉キャンペーン",
-   "EVA 스토어 2020 쥐띠 페어, 기념 일러스트·새해 캠페인",
-   "Feria Año de la Rata 2020 EVA STORE con ilustración de Mari",
-   "Foire Année du Rat 2020 EVA STORE avec illustration de Mari"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE 公開粉紅振袖真理波·真理與刺蝟的鼠年插畫，2020年1月舉行鼠年展銷與新年抽獎活動。",
-   "EVANGELION STORE 公開粉紅振袖真理波·真理同刺蝟嘅鼠年插畫，2020年1月舉行鼠年展銷同新年抽獎活動。",
-   "EVANGELION STORE 公开粉红振袖真理波·真理与刺猬的鼠年插画，2020年1月举行鼠年展销与新年抽奖活动。",
-   "EVANGELION STORE unveiled Mari in a pink furisode with a hedgehog for the Year of the Rat, running a January 2020 fair and New Year prize campaign.",
-   "EVANGELION STOREがピンク振袖のマリとハリネズミの子年イラストを公開し、2020年1月に子年フェアとお年玉キャンペーンを開催した。",
-   "EVANGELION STORE가 핑크 후리소데 마리와 고슴도치 쥐띠 일러스트를 공개, 2020년 1월 쥐띠 페어와 새해 캠페인을 열었다.",
-   "EVANGELION STORE presentó a Mari con furisode rosa y un erizo por el Año de la Rata, con feria y campaña de Año Nuevo en enero de 2020.",
-   "EVANGELION STORE a dévoilé Mari en furisode rose avec un hérisson pour l'Année du Rat, foire et campagne de Nouvel An en janvier 2020."
+  "search": "EVANGELION STORE 子年フェア マリ 振袖 ハリネズミ お年玉キャンペーン #マリ振袖 #evastore_2020 TOKYO-01 HAKATA SHINJUKU 箱根湯本えゔぁ屋 鼠年|cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e28b4609c9bf0ffe1fca31433e6a1909.webp",
+  "link": "https://www.eva-info.jp/7828",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 12 月 26 日",
+      "2019 年 12 月 26 日",
+      "2019 年 12 月 26 日",
+      "26 Dec 2019",
+      "2019年12月26日",
+      "2019년 12월 26일",
+      "26 dic 2019",
+      "26 déc. 2019"
+    ],
+    "t": [
+      "EVA STORE 2020鼠年展銷舉行，公開紀念插畫與新年活動",
+      "EVA STORE 2020鼠年展銷舉行，公開紀念插畫與新年活動",
+      "EVA STORE 2020鼠年展销举行，公开纪念插画与新年活动",
+      "EVA STORE 2020 Year of the Rat Fair with Mari Illustration and New Year Campaign",
+      "エヴァストア2020年子年フェア開催、記念イラスト＆お年玉キャンペーン",
+      "EVA STORE 2020 쥐띠 해 페어 개최, 기념 일러스트와 새해 캠페인",
+      "Feria del Año de la Rata 2020 en EVA STORE con ilustración de Mari y campaña de Año Nuevo",
+      "Foire de l'Année du Rat 2020 EVA STORE avec illustration de Mari et campagne du Nouvel An"
+    ],
+    "short": [
+      "EVANGELION STORE 公開粉紅振袖真理與刺蝟的鼠年插畫，2020年1月舉行鼠年展銷與新年抽獎活動。",
+      "EVANGELION STORE 公開粉紅振袖真理與刺蝟的鼠年插畫，2020年1月舉行鼠年展銷與新年抽獎活動。",
+      "EVANGELION STORE 公开粉红振袖真理与刺猬的鼠年插画，2020年1月举行鼠年展销与新年抽奖活动。",
+      "EVANGELION STORE unveiled Mari in a pink furisode with a hedgehog for the Year of the Rat, running a January 2020 fair and New Year prize campaign.",
+      "EVANGELION STOREがピンクの振袖姿のマリとハリネズミの子年イラストを公開し、2020年1月に子年フェアとお年玉キャンペーンを開催した。",
+      "EVANGELION STORE가 분홍 후리소데 차림 마리와 고슴도치 쥐띠 해 일러스트를 공개하고 2020년 1월 쥐띠 해 페어와 새해 경품 캠페인을 열었다.",
+      "EVANGELION STORE presentó a Mari con furisode rosa y un erizo por el Año de la Rata, con feria y campaña de premios en enero de 2020.",
+      "EVANGELION STORE a dévoilé Mari en furisode rose avec un hérisson pour l'Année du Rat, avec foire et campagne de prix en janvier 2020."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2019年12月26日（星期四）公布：EVANGELION STORE 為2020年公開真理波・真理新繪插畫——粉紅振袖配鼠年刺蝟，並舉行「鼠年展銷」與「新年活動」，另有2020年新商品。各店展出新繪插畫等身立牌。</p><h4>詳情</h4><p>鼠年展銷：店內消費滿1,000日圓含稅，每次交易贈「2020年鼠年明信片」（全1種）1張；各店及えゔぁ屋的福袋不計。期間：博多店2020年1月1日（星期三・假期）至1月31日（星期五）；池袋 TOKYO-01、新宿店、箱根湯本えゔぁ屋1月2日（星期四）至1月31日。新年活動：到店拍攝真理立牌，追蹤任一指定帳號（Twitter @eva_tokyo01、@eva_hakata、@eva_shinjuku、@hakone_evaya，或 Instagram @evangelion_store_tokyo01），以 #マリ振袖 #evastore_2020 在 Twitter 或 Instagram 投稿，抽1名贈真理立牌；期間博多1月1日至1月14日（星期二），其餘各店1月2日至1月14日，詳情店頭確認。新年新商品於各店營業首日發售，售點包括網店、池袋、博多、新宿、箱根；除真理新繪商品外，5位駕駛員禮服集合商品亦齊集（禮服新繪自2017年起）。圖片所示商品與價格（未稅）：透明文件夾全2種各350日圓、浴巾4,500日圓、真理原子筆450日圓、明信片套裝950日圓。圖片為示意，數量有限，規格可能未預告變更，庫存向各店查詢。</p><h4>相關資訊</h4><p>官方公告：<a href=\"https://www.eva-info.jp/7828\">EVA INFO</a>。</p>",
+      "<h4>概要</h4><p>2019年12月26日（星期四）公布：EVANGELION STORE 為2020年公開真理波・真理新繪插畫——粉紅振袖配鼠年刺蝟，並舉行「鼠年展銷」與「新年活動」，另有2020年新商品。各店展出新繪插畫等身立牌。</p><h4>詳情</h4><p>鼠年展銷：店內消費滿1,000日圓含稅，每次交易贈「2020年鼠年明信片」（全1種）1張；各店及えゔぁ屋的福袋不計。期間：博多店2020年1月1日（星期三・假期）至1月31日（星期五）；池袋 TOKYO-01、新宿店、箱根湯本えゔぁ屋1月2日（星期四）至1月31日。新年活動：到店拍攝真理立牌，追蹤任一指定帳號（Twitter @eva_tokyo01、@eva_hakata、@eva_shinjuku、@hakone_evaya，或 Instagram @evangelion_store_tokyo01），以 #マリ振袖 #evastore_2020 在 Twitter 或 Instagram 投稿，抽1名贈真理立牌；期間博多1月1日至1月14日（星期二），其餘各店1月2日至1月14日，詳情店頭確認。新年新商品於各店營業首日發售，售點包括網店、池袋、博多、新宿、箱根；除真理新繪商品外，5位駕駛員禮服集合商品亦齊集（禮服新繪自2017年起）。圖片所示商品與價格（未稅）：透明文件夾全2種各350日圓、浴巾4,500日圓、真理原子筆450日圓、明信片套裝950日圓。圖片為示意，數量有限，規格可能未預告變更，庫存向各店查詢。</p><h4>相關資訊</h4><p>官方公告：<a href=\"https://www.eva-info.jp/7828\">EVA INFO</a>。</p>",
+      "<h4>概要</h4><p>2019年12月26日（星期四）公布：EVANGELION STORE 为2020年公开真理波・真理新绘插画——粉红振袖配鼠年刺猬，并举行“鼠年展销”与“新年活动”，另有2020年新商品。各店展出新绘插画等身立牌。</p><h4>详情</h4><p>鼠年展销：店内消费满1,000日圆含税，每次交易赠“2020年鼠年明信片”（全1种）1张；各店及えゔぁ屋的福袋不计。期间：博多店2020年1月1日（星期三・假期）至1月31日（星期五）；池袋 TOKYO-01、新宿店、箱根汤本えゔぁ屋1月2日（星期四）至1月31日。新年活动：到店拍摄真理立牌，追踪任一指定帐号（Twitter @eva_tokyo01、@eva_hakata、@eva_shinjuku、@hakone_evaya，或 Instagram @evangelion_store_tokyo01），以 #マリ振袖 #evastore_2020 在 Twitter 或 Instagram 投稿，抽1名赠真理立牌；期间博多1月1日至1月14日（星期二），其余各店1月2日至1月14日，详情店头确认。新年新商品于各店营业首日发售，售点包括网店、池袋、博多、新宿、箱根；除真理新绘商品外，5位驾驶员礼服集合商品亦齐集（礼服新绘自2017年起）。图片所示商品与价格（未税）：透明文件夹全2种各350日圆、浴巾4,500日圆、真理原子笔450日圆、明信片套装950日圆。图片为示意，数量有限，规格可能未预告变更，库存向各店查询。</p><h4>相关信息</h4><p>官方公告：<a href=\"https://www.eva-info.jp/7828\">EVA INFO</a>。</p>",
+      "<h4>Overview</h4><p>Announced on Thursday 26 December 2019: EVANGELION STORE unveiled new art of Mari Makinami Illustrious in a pink furisode with a Year-of-the-Rat hedgehog for 2020, and ran a Year of the Rat Fair and New Year campaign, with new 2020 goods. Life-size panels of the new art were displayed at each shop.</p><h4>Details</h4><p>Rat Fair: in-store purchases of ¥1,000 or more including tax received one 2020 Year of the Rat postcard (one design) per transaction; lucky bags at each shop and Evaya were excluded. Periods: Hakata Wednesday 1 January (holiday) to Friday 31 January 2020; Ikebukuro TOKYO-01, Shinjuku and Hakone-Yumoto Evaya Thursday 2 to 31 January. New Year campaign: photograph the Mari stand panel in store, follow any listed account (Twitter @eva_tokyo01, @eva_hakata, @eva_shinjuku, @hakone_evaya, or Instagram @evangelion_store_tokyo01) and post on Twitter or Instagram with #マリ振袖 #evastore_2020 to enter a draw for one Mari stand panel; Hakata 1–14 January (Tuesday), other shops 2–14 January, details in store. New Year goods released on each shop's first business day, sold online and at Ikebukuro, Hakata, Shinjuku and Hakone; besides Mari goods, all five pilots in formal wear were gathered (formal-wear art since 2017). Pictured goods and prices before tax: clear files, two designs, ¥350 each; bath towel ¥4,500; Mari ballpoint pen ¥450; postcard set ¥950. Images are illustrative, quantities limited, specifications subject to change, stock to be checked with each shop.</p><h4>Related</h4><p>Official announcement: <a href=\"https://www.eva-info.jp/7828\">EVA INFO</a>.</p>",
+      "<h4>概要</h4><p>2019年12月26日（木）発表。EVANGELION STOREは2020年を祝い、ピンクの振袖姿の真希波・マリ・イラストリアスと子年のハリネズミの描きおろしイラストを公開し、「子年フェア」と「お年玉キャンペーン」、2020年の新商品を展開した。各店では描きおろしイラストの等身大パネルを展示した。</p><h4>詳細</h4><p>子年フェア：店内で税込1,000円以上購入すると1会計につき「2020年子年ポストカード（全1種）」を1枚プレゼント。各店とえゔぁ屋の福袋は対象外。期間は博多が2020年1月1日（水・祝）〜1月31日（金）、池袋TOKYO-01・新宿・箱根湯本えゔぁ屋が1月2日（木）〜1月31日。お年玉キャンペーン：店頭でマリのスタンドパネルを撮影し、指定アカウント（Twitter @eva_tokyo01、@eva_hakata、@eva_shinjuku、@hakone_evaya、Instagram @evangelion_store_tokyo01）のいずれかをフォローして #マリ振袖 #evastore_2020 でTwitterまたはInstagramに投稿すると、抽選で1名にマリ スタンドパネルをプレゼント。期間は博多1月1日〜1月14日（火）、他店1月2日〜1月14日、詳細は店頭で確認。新年の新商品は各店営業初日に発売、通販・池袋・博多・新宿・箱根で販売。マリの描きおろし商品に加え、2017年から続く晴れ着姿の5人のパイロット全員が揃った集合商品も登場。画像の商品と価格（税抜）：クリアファイル全2種各350円、バスタオル4,500円、ボールペン（マリ）450円、ポストカードセット950円。画像はイメージ、数量限定、仕様は予告なく変更の場合があり、在庫は各店舗へ問い合わせ。</p><h4>関連情報</h4><p>公式発表：<a href=\"https://www.eva-info.jp/7828\">EVA INFO</a>。</p>",
+      "<h4>개요</h4><p>2019년 12월 26일(목) 발표. EVANGELION STORE는 2020년을 맞아 분홍 후리소데 차림의 마키나미 마리 일러스트리어스와 쥐띠 해 고슴도치 신규 일러스트를 공개하고 '쥐띠 해 페어'와 '새해 캠페인', 2020년 신상품을 전개했다. 각 매장에는 신규 일러스트 등신대 패널을 전시했다.</p><h4>상세</h4><p>쥐띠 해 페어: 매장에서 세금 포함 1,000엔 이상 구매 시 1회계당 '2020년 쥐띠 해 엽서(전 1종)' 1장 증정. 각 매장과 에바야의 후쿠부쿠로는 제외. 기간은 하카타 2020년 1월 1일(수·공휴일)~1월 31일(금), 이케부쿠로 TOKYO-01·신주쿠·하코네유모토 에바야 1월 2일(목)~1월 31일. 새해 캠페인: 매장에서 마리 스탠드 패널을 촬영하고 지정 계정(Twitter @eva_tokyo01, @eva_hakata, @eva_shinjuku, @hakone_evaya, Instagram @evangelion_store_tokyo01) 중 하나를 팔로우해 #マリ振袖 #evastore_2020 해시태그로 Twitter나 Instagram에投稿하면 추첨 1명에게 마리 스탠드 패널 증정. 기간은 하카타 1월 1일~1월 14일(화), 다른 매장 1월 2일~1월 14일, 상세는 매장 확인. 새해 신상품은 각 매장 영업 첫날 발매, 온라인·이케부쿠로·하카타·신주쿠·하코네 판매. 마리 신규 상품 외에 2017년부터 이어진 예복 차림 파일럿 5명 전원 집합 상품도 등장. 이미지 상품과 세전 가격: 클리어파일 전 2종 각 350엔, 바스타월 4,500엔, 볼펜(마리) 450엔, 엽서 세트 950엔. 이미지는 예시, 수량 한정, 사양은 예고 없이 변경될 수 있으며 재고는 각 매장 문의.</p><h4>관련 정보</h4><p>공식 발표: <a href=\"https://www.eva-info.jp/7828\">EVA INFO</a>.</p>",
+      "<h4>Resumen</h4><p>Anunciado el jueves 26 de diciembre de 2019: EVANGELION STORE presentó arte nuevo de Mari Makinami Illustrious con furisode rosa y un erizo del Año de la Rata para 2020, con Feria del Año de la Rata, campaña de Año Nuevo y productos nuevos de 2020. Cada tienda expuso paneles de tamaño natural del arte nuevo.</p><h4>Detalles</h4><p>Feria: compras en tienda de 1.000 yenes o más con impuestos recibían una postal del Año de la Rata 2020 (un diseño) por transacción; bolsas de la suerte excluidas. Periodos: Hakata del miércoles 1 de enero (festivo) al viernes 31 de enero de 2020; Ikebukuro TOKYO-01, Shinjuku y Hakone-Yumoto Evaya del jueves 2 al 31 de enero. Campaña de Año Nuevo: fotografiar el panel de Mari en tienda, seguir alguna cuenta indicada (Twitter @eva_tokyo01, @eva_hakata, @eva_shinjuku, @hakone_evaya, o Instagram @evangelion_store_tokyo01) y publicar en Twitter o Instagram con #マリ振袖 #evastore_2020 para el sorteo de un panel de Mari; Hakata 1–14 de enero (martes), demás tiendas 2–14 de enero, detalles en tienda. Productos de Año Nuevo el primer día de apertura de cada tienda, en línea e Ikebukuro, Hakata, Shinjuku y Hakone; además de Mari, los cinco pilotos con traje formal reunidos (arte formal desde 2017). Productos y precios sin impuestos en imágenes: carpetas transparentes, dos diseños, 350 yenes cada una; toalla de baño 4.500 yenes; bolígrafo de Mari 450 yenes; set de postales 950 yenes. Imágenes ilustrativas, cantidades limitadas, especificaciones sujetas a cambio, existencias en cada tienda.</p><h4>Relacionado</h4><p>Anuncio oficial: <a href=\"https://www.eva-info.jp/7828\">EVA INFO</a>.</p>",
+      "<h4>Aperçu</h4><p>Annoncé le jeudi 26 décembre 2019 : EVANGELION STORE a dévoilé un nouvel artwork de Mari Makinami Illustrious en furisode rose avec un hérisson de l'Année du Rat pour 2020, avec Foire de l'Année du Rat, campagne du Nouvel An et nouveaux produits 2020. Chaque boutique exposait des panneaux grandeur nature du nouvel artwork.</p><h4>Détails</h4><p>Foire : tout achat en boutique de 1 000 yens ou plus taxes incluses recevait une carte postale Année du Rat 2020 (un design) par transaction ; lucky bags exclus. Périodes : Hakata du mercredi 1er janvier (férié) au vendredi 31 janvier 2020 ; Ikebukuro TOKYO-01, Shinjuku et Hakone-Yumoto Evaya du jeudi 2 au 31 janvier. Campagne du Nouvel An : photographier le panneau Mari en boutique, suivre un compte indiqué (Twitter @eva_tokyo01, @eva_hakata, @eva_shinjuku, @hakone_evaya, ou Instagram @evangelion_store_tokyo01) et publier sur Twitter ou Instagram avec #マリ振袖 #evastore_2020 pour le tirage d'un panneau Mari ; Hakata 1–14 janvier (mardi), autres boutiques 2–14 janvier, détails en boutique. Produits du Nouvel An le premier jour d'ouverture de chaque boutique, en ligne et à Ikebukuro, Hakata, Shinjuku et Hakone ; outre Mari, les cinq pilotes en tenue formelle réunis (artwork formel depuis 2017). Produits et prix hors taxe en images : pochettes transparentes, deux designs, 350 yens pièce ; serviette de bain 4 500 yens ; stylo Mari 450 yens ; set de cartes postales 950 yens. Images illustratives, quantités limitées, spécifications modifiables, stock à vérifier en boutique.</p><h4>Liens</h4><p>Annonce officielle : <a href=\"https://www.eva-info.jp/7828\">EVA INFO</a>.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE 公開粉紅振袖真理與刺蝟的鼠年插畫，2020年1月舉行鼠年展銷與新年抽獎活動。",
+      "EVANGELION STORE 公開粉紅振袖真理與刺蝟的鼠年插畫，2020年1月舉行鼠年展銷與新年抽獎活動。",
+      "EVANGELION STORE 公开粉红振袖真理与刺猬的鼠年插画，2020年1月举行鼠年展销与新年抽奖活动。",
+      "EVANGELION STORE unveiled Mari in a pink furisode with a hedgehog for the Year of the Rat, running a January 2020 fair and New Year prize campaign.",
+      "EVANGELION STOREがピンクの振袖姿のマリとハリネズミの子年イラストを公開し、2020年1月に子年フェアとお年玉キャンペーンを開催した。",
+      "EVANGELION STORE가 분홍 후리소데 차림 마리와 고슴도치 쥐띠 해 일러스트를 공개하고 2020년 1월 쥐띠 해 페어와 새해 경품 캠페인을 열었다.",
+      "EVANGELION STORE presentó a Mari con furisode rosa y un erizo por el Año de la Rata, con feria y campaña de premios en enero de 2020.",
+      "EVANGELION STORE a dévoilé Mari en furisode rose avec un hérisson pour l'Année du Rat, avec foire et campagne de prix en janvier 2020."
+    ],
+    "p1": [
+      "展銷：2020年1月1日／2日至1月31日（視店舖）",
+      "展銷：2020年1月1日／2日至1月31日（視店舖）",
+      "展销：2020年1月1日／2日至1月31日（视店舖）",
+      "Fair: 1/2–31 Jan 2020 by shop",
+      "フェア：2020年1月1日／2日〜1月31日（店舗別）",
+      "페어: 2020년 1월 1일/2일~1월 31일(매장별)",
+      "Feria: 1/2–31 ene 2020 según tienda",
+      "Foire : 1/2–31 janv. 2020 selon boutique"
+    ],
+    "p2": [
+      "消費滿1,000日圓含稅贈鼠年明信片",
+      "消費滿1,000日圓含稅贈鼠年明信片",
+      "消费满1,000日圆含税赠鼠年明信片",
+      "Rat postcard with ¥1,000+ tax-included purchase",
+      "税込1,000円以上で子年ポストカード",
+      "세금 포함 1,000엔 이상 구매 시 쥐띠 해 엽서",
+      "Postal de la Rata con compra de 1.000 yenes o más con impuestos",
+      "Carte postale Rat dès 1 000 yens taxes incluses"
+    ],
+    "gal1": [
+      "粉紅振袖真理與刺蝟全身插畫",
+      "粉紅振袖真理與刺蝟全身插畫",
+      "粉红振袖真理与刺猬全身插画",
+      "Full-body illustration of Mari in pink furisode with hedgehog",
+      "ピンクの振袖マリとハリネズミの全身イラスト",
+      "분홍 후리소데 마리와 고슴도치 전신 일러스트",
+      "Ilustración de cuerpo entero de Mari con furisode rosa y erizo",
+      "Illustration en pied de Mari en furisode rose avec hérisson"
+    ],
+    "gal2": [
+      "真理鼠年等身立牌設計",
+      "真理鼠年等身立牌設計",
+      "真理鼠年等身立牌设计",
+      "Mari Year of the Rat life-size stand panel design",
+      "マリ子年等身大スタンドパネル",
+      "마리 쥐띠 해 등신대 스탠드 패널",
+      "Panel de tamaño natural de Mari del Año de la Rata",
+      "Panneau grandeur nature Mari Année du Rat"
+    ],
+    "gal3": [
+      "透明文件夾全2種，各350日圓未稅",
+      "透明文件夾全2種，各350日圓未稅",
+      "透明文件夹全2种，各350日圆未税",
+      "Clear files, two designs, ¥350 each before tax",
+      "クリアファイル全2種、各350円＋税",
+      "클리어파일 전 2종, 각 세전 350엔",
+      "Carpetas transparentes, dos diseños, 350 yenes sin impuestos cada una",
+      "Pochettes transparentes, deux designs, 350 yens hors taxe pièce"
+    ],
+    "gal4": [
+      "5位駕駛員禮服浴巾，4,500日圓未稅",
+      "5位駕駛員禮服浴巾，4,500日圓未稅",
+      "5位驾驶员礼服浴巾，4,500日圆未税",
+      "Bath towel with five pilots in formal wear, ¥4,500 before tax",
+      "晴れ着姿5人のバスタオル、4,500円＋税",
+      "예복 차림 5명 바스타월, 세전 4,500엔",
+      "Toalla de baño con los cinco pilotos formales, 4.500 yenes sin impuestos",
+      "Serviette de bain cinq pilotes en tenue formelle, 4 500 yens hors taxe"
+    ],
+    "gal5": [
+      "真理原子筆，450日圓未稅",
+      "真理原子筆，450日圓未稅",
+      "真理原子笔，450日圆未税",
+      "Mari ballpoint pen, ¥450 before tax",
+      "ボールペン（マリ）、450円＋税",
+      "볼펜(마리), 세전 450엔",
+      "Bolígrafo de Mari, 450 yenes sin impuestos",
+      "Stylo Mari, 450 yens hors taxe"
+    ],
+    "gal6": [
+      "明信片套裝，950日圓未稅",
+      "明信片套裝，950日圓未稅",
+      "明信片套装，950日圆未税",
+      "Postcard set, ¥950 before tax",
+      "ポストカードセット、950円＋税",
+      "엽서 세트, 세전 950엔",
+      "Set de postales, 950 yenes sin impuestos",
+      "Set de cartes postales, 950 yens hors taxe"
+    ]
+  },
+  "related": [],
+  "releaseAt": null,
+  "images": [
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e5be65b68dc770bbfab047e60d40e73a.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e8a8380341a24c29a6901dc577fbcf11.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dfc4c392a529137848362f69037d8eec.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-918b7fbc4e861e4149e41e7fb5761d1b.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6174dc5911dcd32c205dddd7a62696aa.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b10ceb156c4501f810d5f1510af4e81c.webp",
+      "altKey": "gal6"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE 公開粉紅振袖真理波·真理與刺蝟的鼠年插畫，2020年1月舉行鼠年展銷與新年抽獎活動。</p><h4>詳情</h4><p>消費滿1,000日圓含稅贈鼠年明信片至1月31日（福袋除外），拍攝真理等身立牌並以指定標籤投稿至1月14日可抽中立牌，另售5位駕駛員禮服新商品。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 公開粉紅振袖真理波·真理同刺蝟嘅鼠年插畫，2020年1月舉行鼠年展銷同新年抽獎活動。</p><h4>詳情</h4><p>消費滿1,000日圓含稅贈鼠年明信片至1月31日（福袋除外），拍攝真理等身立牌並以指定標籤投稿至1月14日可抽中立牌，另售5位駕駛員禮服新商品。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE 公开粉红振袖真理波·真理与刺猬的鼠年插画，2020年1月举行鼠年展销与新年抽奖活动。</p><h4>详情</h4><p>消费满1,000日元含税赠鼠年明信片至1月31日（福袋除外），拍摄真理等身立牌并以指定标签投稿至1月14日可抽中立牌，另售5位驾驶员礼服新商品。</p>",
-   "<h4>Overview</h4><p>EVANGELION STORE unveiled Mari in a pink furisode with a hedgehog for the Year of the Rat, running a January 2020 fair and New Year prize campaign.</p><h4>Details</h4><p>Purchases over ¥1,000 including tax received a Rat postcard to 31 January excluding lucky bags; posting Mari stand photos with hashtags to 14 January entered a draw for the stand, plus five pilots in formal wear goods.</p>",
-   "<h4>概要</h4><p>EVANGELION STOREがピンク振袖のマリとハリネズミの子年イラストを公開し、2020年1月に子年フェアとお年玉キャンペーンを開催した。</p><h4>詳細</h4><p>税込1,000円以上で子年ポストカードを1月31日まで（福袋対象外）、マリスタンド写真を指定ハッシュタグ投稿で1月14日までスタンド抽選、パイロット5人の晴れ着グッズも発売。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE가 핑크 후리소데 마리와 고슴도치 쥐띠 일러스트를 공개, 2020년 1월 쥐띠 페어와 새해 캠페인을 열었다.</p><h4>상세</h4><p>세금 포함 1,000엔 이상 구매 시 쥐띠 엽서를 1월 31일까지(복주머니 제외), 마리 스탠드 사진을 지정 해시태그 게시하면 1월 14일까지 스탠드 추첨, 파일럿 5인 예복 굿즈도 발매.</p>",
-   "<h4>Resumen</h4><p>EVANGELION STORE presentó a Mari con furisode rosa y un erizo por el Año de la Rata, con feria y campaña de Año Nuevo en enero de 2020.</p><h4>Detalles</h4><p>Compras desde 1.000 yenes con impuestos recibían postal de la Rata hasta el 31 de enero sin bolsas; publicar fotos del stand de Mari con hashtags hasta el 14 sorteaba el stand, más productos de cinco pilotos de gala.</p>",
-   "<h4>Aperçu</h4><p>EVANGELION STORE a dévoilé Mari en furisode rose avec un hérisson pour l'Année du Rat, foire et campagne de Nouvel An en janvier 2020.</p><h4>Détails</h4><p>Dès 1 000 yens taxes comprises, carte postale Rat jusqu'au 31 janvier hors lucky bags ; photos du stand Mari avec hashtags jusqu'au 14 pour gagner le stand, plus produits des cinq pilotes en tenue de fête.</p>"
-  ],
-  "d": [
-   "EVANGELION STORE 公開粉紅振袖真理波·真理與刺蝟的鼠年插畫，2020年1月舉行鼠年展銷與新年抽獎活動。",
-   "EVANGELION STORE 公開粉紅振袖真理波·真理同刺蝟嘅鼠年插畫，2020年1月舉行鼠年展銷同新年抽獎活動。",
-   "EVANGELION STORE 公开粉红振袖真理波·真理与刺猬的鼠年插画，2020年1月举行鼠年展销与新年抽奖活动。",
-   "EVANGELION STORE unveiled Mari in a pink furisode with a hedgehog for the Year of the Rat, running a January 2020 fair and New Year prize campaign.",
-   "EVANGELION STOREがピンク振袖のマリとハリネズミの子年イラストを公開し、2020年1月に子年フェアとお年玉キャンペーンを開催した。",
-   "EVANGELION STORE가 핑크 후리소데 마리와 고슴도치 쥐띠 일러스트를 공개, 2020년 1월 쥐띠 페어와 새해 캠페인을 열었다.",
-   "EVANGELION STORE presentó a Mari con furisode rosa y un erizo por el Año de la Rata, con feria y campaña de Año Nuevo en enero de 2020.",
-   "EVANGELION STORE a dévoilé Mari en furisode rose avec un hérisson pour l'Année du Rat, foire et campagne de Nouvel An en janvier 2020."
-  ],
-  "p1": [
-   "日期／期間：2019-12-26",
-   "日期／期間：2019-12-26",
-   "日期／期间：2019-12-26",
-   "Date / Period: 2019-12-26",
-   "日付・期間：2019-12-26",
-   "날짜·기간：2019-12-26",
-   "Fecha / periodo: 2019-12-26",
-   "Date / période: 2019-12-26"
-  ]
- }
+  "coverage": {
+    "sourceImages": 7,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

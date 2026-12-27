@@ -1,84 +1,609 @@
 {
- "id": "eva-7420",
- "publishedAt": "2019-11-25",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/7420",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-11-25"
+  "id": "eva-7420",
+  "publishedAt": "2019-11-25",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-11-25",
+    "end": "2019-12-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/7420",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-11-25"
+    }
+  ],
+  "category": "event",
+  "regions": [
+    "jp"
+  ],
+  "search": "エヴァンゲリオンストア博多 EVANGELION STORE HAKATA キャナルシティ博多 野呂陽菜 にわかせんぺい ゆるしと 明太子 博多弁 songdream VANMOOF イトーキ 博多織 献上帯 EVAINFOプレゼントCP|cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eced45632440f64fb7883be67383503d.webp",
+  "link": "https://www.eva-info.jp/7420",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 11 月 25 日",
+      "2019 年 11 月 25 日",
+      "2019 年 11 月 25 日",
+      "25 Nov 2019",
+      "2019年11月25日",
+      "2019년 11월 25일",
+      "25 nov 2019",
+      "25 nov. 2019"
+    ],
+    "t": [
+      "EVA INFO 官方報告「EVANGELION STORE 博多」及讀者禮物（2019年11月25日）",
+      "EVA INFO 官方報告「EVANGELION STORE 博多」及讀者禮物（2019年11月25日）",
+      "EVA INFO 官方报告“EVANGELION STORE 博多”及读者礼物（2019年11月25日）",
+      "Eva Info official report: Evangelion Store Hakata, with reader present (25 November 2019)",
+      "エヴァインフォ公式イベントレポート「エヴァンゲリオンストア博多」読者プレゼント実施（2019年11月25日）",
+      "에바 인포 공식 리포트 「EVANGELION STORE 하카타」 독자 선물 실시 (2019년 11월 25일)",
+      "Informe oficial Eva Info: Evangelion Store Hakata, con sorteo para lectores (25 de noviembre de 2019)",
+      "Rapport officiel Eva Info : Evangelion Store Hakata, avec cadeau lecteurs (25 novembre 2019)"
+    ],
+    "short": [
+      "官方記者野呂陽菜第8次報告2019年11月25日（星期一）前往福岡博多，介紹2019年6月開幕、位於 Canal City 博多地下1樓的官方店第3店 EVANGELION STORE HAKATA（報告稱面積為 EVA STORE 最大）及博多限定商品，並舉辦讀者禮物應募（11月25日至12月31日，#EVAINFOプレゼントCP）。",
+      "官方記者野呂陽菜第8次報告2019年11月25日（星期一）前往福岡博多，介紹2019年6月開幕、位於 Canal City 博多地下1樓的官方店第3店 EVANGELION STORE HAKATA（報告稱面積為 EVA STORE 最大）及博多限定商品，並舉辦讀者禮物應募（11月25日至12月31日，#EVAINFOプレゼントCP）。",
+      "官方记者野吕阳菜第8次报告2019年11月25日（星期一）前往福冈博多，介绍2019年6月开幕、位于 Canal City 博多地下1楼的官方店第3店 EVANGELION STORE HAKATA（报告称面积为 EVA STORE 最大）及博多限定商品，并举办读者礼物应募（11月25日至12月31日，#EVAINFOプレゼントCP）。",
+      "Official reporter Hina Noro's eighth report, on Monday 25 November 2019, visited Fukuoka Hakata to introduce Evangelion Store Hakata, the third official store opened in June 2019 on B1 of Canal City Hakata and described as the largest Eva Store, its Hakata-limited goods, and a reader present entry from 25 November to 31 December with #EVAINFOプレゼントCP.",
+      "公式レポーター野呂陽菜の第8回レポートが2019年11月25日（月）に福岡・博多を訪れ、2019年6月オープンでキャナルシティ博多地下1階にあるオフィシャルストア3号店EVANGELION STORE HAKATA（エヴァストア最大の広さと報告）と博多限定商品を紹介し、11月25日から12月31日まで「#EVAINFOプレゼントCP」の読者プレゼント応募を実施した。",
+      "공식 리포터 노로 히나의 제8회 리포트가 2019년 11월 25일 월요일 후쿠오카 하카타를 방문해 2019년 6월 오픈해 캐널시티 하카타 지하 1층에 있는 공식 스토어 3호점 EVANGELION STORE HAKATA(에바 스토어 최대 넓이라고 보도)와 하카타 한정 상품을 소개하고 11월 25일부터 12월 31일까지 '#EVAINFOプレゼントCP' 독자 선물 응모를 실시했다.",
+      "El octavo informe de la reportera oficial Hina Noro, el lunes 25 de noviembre de 2019, visitó Hakata, Fukuoka, para presentar Evangelion Store Hakata, tercera tienda oficial abierta en junio de 2019 en el sótano 1 de Canal City Hakata y descrita como la Eva Store más grande, sus artículos limitados de Hakata y el sorteo para lectores del 25 de noviembre al 31 de diciembre con #EVAINFOプレゼントCP.",
+      "Le huitième rapport de la reporter officielle Hina Noro, le lundi 25 novembre 2019, s'est rendu à Hakata, Fukuoka, pour présenter Evangelion Store Hakata, troisième boutique officielle ouverte en juin 2019 au sous-sol 1 de Canal City Hakata et décrite comme la plus grande Eva Store, ses articles limités Hakata et le cadeau lecteurs du 25 novembre au 31 décembre avec #EVAINFOプレゼントCP."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 官方活動報告第8回，官方記者野呂陽菜於2019年11月25日（星期一）首次離開關東前往福岡縣博多，介紹2019年6月開幕的官方店第3店 EVANGELION STORE HAKATA。店舖位於博多區購物中心 Canal City 博多地下1樓；報告稱其面積為 EVA STORE 最大（池袋店2019年9月增床重開後仍以博多為最大）。博多限定商品包括博多名菓にわかせんぺい聯名（內附初號機にわか面具）、Yurushito（ゆるしと）與明太子手拭巾（姿勢各異）、博多街景與 EVANGELION 透明文件夾、博多方言名台詞徽章（如「逃げたらいけん」「笑えばよかと思うったい」「あんたくさ、バカね？」），以及現代家具品牌 songdream 聯名家具展示販售、阿姆斯特丹單車品牌 VANMOOF 聯名單車。店長為三店首位男性店長。</p><h4>詳情</h4><p>報告亦試戴店長推薦飾品：EVA × E-No.Products NERV 手鍊（NERV 標誌硬幣吊飾、扣具為朗基努斯槍與 A.T. Field，繩可微調中性）、EVA MICRO MACRO 銀戒（真嗣、麗、明日香、薰款）、EVA × 花唐草 SILVER 第3彈朗基努斯槍戒、EVA × E-No.Products THE BEAST RING（2號機野獸模式纏繞）、RADIO EVA 558 麻繩串珠手鍊（可作項鍊）、EVA STORE TOKYO-01 原創腕錶 NERV（NERV 標誌、EMERGENCY、尼龍錶帶）。店內有大型玻璃展示櫃陳列精巧手辦，飾有庵野秀明與高橋洋子簽名；另有 Itoki（イトーキ）聯名高機能工作椅、博多織 × EVANGELION 博多獻上帶初號機款（織入初號機、NERV 與 EMERGENCY 標誌）。讀者禮物為野呂親選博多限定商品詰合（にわかせんぺい、Yurushito 明太子商品、透明文件夾、博多限定色束口袋、博多方言徽章，台詞款式保密）：2019年11月25日至12月31日追蹤 @eva_information 並以 #EVAINFOプレゼントCP 發表感想推文，當選以私訊通知，取消追蹤、私人或刪除帳號不合資格，獎品只寄日本國內。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方活動報告第8回，官方記者野呂陽菜於2019年11月25日（星期一）首次離開關東前往福岡縣博多，介紹2019年6月開幕的官方店第3店 EVANGELION STORE HAKATA。店舖位於博多區購物中心 Canal City 博多地下1樓；報告稱其面積為 EVA STORE 最大（池袋店2019年9月增床重開後仍以博多為最大）。博多限定商品包括博多名菓にわかせんぺい聯名（內附初號機にわか面具）、Yurushito（ゆるしと）與明太子手拭巾（姿勢各異）、博多街景與 EVANGELION 透明文件夾、博多方言名台詞徽章（如「逃げたらいけん」「笑えばよかと思うったい」「あんたくさ、バカね？」），以及現代家具品牌 songdream 聯名家具展示販售、阿姆斯特丹單車品牌 VANMOOF 聯名單車。店長為三店首位男性店長。</p><h4>詳情</h4><p>報告亦試戴店長推薦飾品：EVA × E-No.Products NERV 手鍊（NERV 標誌硬幣吊飾、扣具為朗基努斯槍與 A.T. Field，繩可微調中性）、EVA MICRO MACRO 銀戒（真嗣、麗、明日香、薰款）、EVA × 花唐草 SILVER 第3彈朗基努斯槍戒、EVA × E-No.Products THE BEAST RING（2號機野獸模式纏繞）、RADIO EVA 558 麻繩串珠手鍊（可作項鍊）、EVA STORE TOKYO-01 原創腕錶 NERV（NERV 標誌、EMERGENCY、尼龍錶帶）。店內有大型玻璃展示櫃陳列精巧手辦，飾有庵野秀明與高橋洋子簽名；另有 Itoki（イトーキ）聯名高機能工作椅、博多織 × EVANGELION 博多獻上帶初號機款（織入初號機、NERV 與 EMERGENCY 標誌）。讀者禮物為野呂親選博多限定商品詰合（にわかせんぺい、Yurushito 明太子商品、透明文件夾、博多限定色束口袋、博多方言徽章，台詞款式保密）：2019年11月25日至12月31日追蹤 @eva_information 並以 #EVAINFOプレゼントCP 發表感想推文，當選以私訊通知，取消追蹤、私人或刪除帳號不合資格，獎品只寄日本國內。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方活动报告第8回，官方记者野吕阳菜于2019年11月25日（星期一）首次离开关东前往福冈县博多，介绍2019年6月开幕的官方店第3店 EVANGELION STORE HAKATA。店舖位于博多区购物中心 Canal City 博多地下1楼；报告称其面积为 EVA STORE 最大（池袋店2019年9月增床重开后仍以博多为最大）。博多限定商品包括博多名菓にわかせんぺい联名（内附初号机にわか面具）、Yurushito（ゆるしと）与明太子手拭巾（姿势各异）、博多街景与 EVANGELION 透明文件夹、博多方言名台词徽章（如“逃げたらいけん”“笑えばよかと思うったい”“あんたくさ、バカね？”），以及现代家具品牌 songdream 联名家具展示贩售、阿姆斯特丹单车品牌 VANMOOF 联名单车。店长为三店首位男性店长。</p><h4>详情</h4><p>报告亦试戴店长推荐饰品：EVA × E-No.Products NERV 手链（NERV 标志硬币吊饰、扣具为朗基努斯枪与 A.T. Field，绳可微调中性）、EVA MICRO MACRO 银戒（真嗣、丽、明日香、薰款）、EVA × 花唐草 SILVER 第3弹朗基努斯枪戒、EVA × E-No.Products THE BEAST RING（2号机野兽模式缠绕）、RADIO EVA 558 麻绳串珠手链（可作项链）、EVA STORE TOKYO-01 原创腕表 NERV（NERV 标志、EMERGENCY、尼龙表带）。店内有大型玻璃展示柜陈列精巧手办，饰有庵野秀明与高桥洋子签名；另有 Itoki（イトーキ）联名高机能工作椅、博多织 × EVANGELION 博多献上带初号机款（织入初号机、NERV 与 EMERGENCY 标志）。读者礼物为野吕亲选博多限定商品诘合（にわかせんぺい、Yurushito 明太子商品、透明文件夹、博多限定色束口袋、博多方言徽章，台词款式保密）：2019年11月25日至12月31日追踪 @eva_information 并以 #EVAINFOプレゼントCP 发表感想推文，当选以私讯通知，取消追踪、私人或删除帐号不合资格，奖品只寄日本国内。</p>",
+      "<h4>Overview</h4><p>The eighth Eva Info official report took reporter Hina Noro out of Kanto for the first time to Hakata, Fukuoka, on Monday 25 November 2019, introducing Evangelion Store Hakata, the third official store, opened in June 2019. It sits on B1 of the Canal City Hakata mall in Hakata Ward; the report called it the largest Eva Store, even after Ikebukuro's expansion and reopening in September 2019. Hakata-limited goods included the Niwaka Senpei collaboration with a Unit-01 Niwaka mask inside, Yurushito (ゆるしと) and mentaiko tenugui towels in varying poses, a Hakata cityscape clear file, Hakata-dialect famous-line badges such as Don't run away in dialect, and display sales of songdream modern-furniture collaboration pieces and a VANMOOF Amsterdam bicycle collaboration. The manager was the first male manager among the three stores.</p><h4>Details</h4><p>The report also tried manager-recommended accessories: the Eva × E-No.Products NERV bracelet (NERV emblem coin charm, Lance of Longinus and A.T. Field clasp, adjustable cord, unisex), Eva Micro Macro silver rings (Shinji, Rei, Asuka, Kaworu), Eva × Hanakarakusa Silver vol.3 Lance of Longinus ring, Eva × E-No.Products The Beast Ring (Unit-02 Beast Mode entwined), Radio Eva 558 hemp cord and beads bracelet usable as a necklace, and the Eva Store Tokyo-01 original NERV watch (NERV emblem, Emergency, nylon strap). A large glass showcase displayed detailed figures, with autographs by Hideaki Anno and Yoko Takahashi; there were also an Itoki collaboration high-function task chair and the Hakata-ori × Evangelion Hakata kenjo obi Unit-01 model woven with Unit-01, NERV and Emergency marks. The reader present was Noro's selection of Hakata-limited goods (Niwaka Senpei, Yurushito mentaiko items, clear file, Hakata-limited colour drawstring pouch and Hakata-dialect badge, line kept secret): follow @eva_information and tweet impressions with #EVAINFOプレゼントCP from 25 November to 31 December 2019, winners by direct message, unfollowed/private/deleted accounts ineligible, shipping within Japan only.</p>",
+      "<h4>概要</h4><p>エヴァインフォ公式イベントレポート第8回で、公式レポーター野呂陽菜が2019年11月25日（月）に関東を飛び出し福岡県・博多へ行き、2019年6月にオープンしたオフィシャルストア3号店『EVANGELION STORE HAKATA』を紹介した。博多区のショッピングモール、キャナルシティ博多の地下1階にあり、2019年9月に増床リニューアルした池袋店と比べてもエヴァストアNo.1の広さと報告された。博多限定商品には博多銘菓『にわかせんぺい』コラボ（初号機の『にわか面』入り）、ゆるしとと明太子の手ぬぐい（ポーズが少しずつ異なる）、博多の街とエヴァンゲリオンのクリアファイル、博多弁名セリフ缶バッジ（『逃げたらいけん』『笑えばよかと思うったい』『あんたくさ、バカね？』など）、モダン家具ブランドsongdreamコラボ家具の展示販売、アムステルダム発自転車ブランドVANMOOFコラボ自転車があった。店長は3店舗目にして初の男性店長だった。</p><h4>詳細</h4><p>店長おすすめアクセサリーの試着も行われた。EVA×E-No.Products NERVブレスレット（ネルフマーク入りコイン型チャーム、留め金にロンギヌスの槍とA.T.フィールド、紐は微調整可能でユニセックス）、EVA MICRO MACROシルバーリング（シンジ・レイ・アスカ・カヲル）、EVA×花唐草 collaboration SILVER 第三弾 ロンギヌスの槍ring、EVA×E-No.Products THE BEAST RING（2号機ビーストモード）、RADIO EVA 558 EVANGELION Hemp Code & Beads Bracelet（ネックレスとしても使用可）、EVA STORE TOKYO-01オリジナル腕時計：NERV（ネルフマーク、EMERGENCY、ナイロンベルト）。大きなガラスショーケースには精巧なフィギュアが並び、庵野秀明監督と高橋洋子さんのサインが飾られていた。イトーキコラボ高機能タスクチェア、博多織×EVANGELION 博多献上帯初号機モデル（初号機、NERVマーク、EMERGENCYマークを織り込み）もあった。読者プレゼントは野呂さんが選んだ博多限定グッズ詰め合わせ（にわかせんぺい、ゆるしと明太子グッズ、クリアファイル、博多限定カラー巾着、博多弁名言缶バッジでセリフは秘密）で、2019年11月25日から12月31日まで@eva_informationをフォローし「#EVAINFOプレゼントCP」で感想をツイートする方式、当選はダイレクトメッセージ、フォロー解除・非公開・削除アカウントは対象外、発送は日本国内のみだった。</p>",
+      "<h4>개요</h4><p>에바 인포 공식 이벤트 리포트 제8회에서 공식 리포터 노로 히나는 2019년 11월 25일 월요일 간토를 벗어나 후쿠오카현 하카타로 가 2019년 6월 오픈한 공식 스토어 3호점 EVANGELION STORE HAKATA를 소개했다. 하카타구의 쇼핑몰 캐널시티 하카타 지하 1층에 있으며 2019년 9월 증축 리뉴얼한 이케부쿠로점과 비교해도 에바 스토어 최대 넓이라고 보도됐다. 하카타 한정 상품에는 하카타 명과 니와카센페이 컬래버레이션(초호기 니와카 가면 포함), Yurushito(ゆるしと)와 명란젓 테누구이(포즈가 조금씩 다름), 하카타 거리와 에반게리온 클리어 파일, 하카타 사투리 명대사 캔배지, 모던 가구 브랜드 songdream 컬래버레이션 가구 전시 판매, 암스테르담 자전거 브랜드 VANMOOF 컬래버레이션 자전거가 있었다. 점장은 3개 점포 중 첫 남성 점장이었다.</p><h4>상세</h4><p>점장 추천 액세서리 착용도 이뤄졌다. EVA × E-No.Products NERV 팔찌(NERV 마크 코인형 참, 잠금장치에 론기누스의 창과 A.T. 필드, 끈 미세 조정 가능 유니섹스), EVA MICRO MACRO 실버 링(신지·레이·아스카·카오루), EVA × 하나카라쿠사 SILVER 제3탄 론기누스의 창 링, EVA × E-No.Products THE BEAST RING(2호기 비스트 모드), RADIO EVA 558 헴프 코드 비즈 팔찌(목걸이로도 사용 가능), EVA STORE TOKYO-01 오리지널 손목시계 NERV(NERV 마크, EMERGENCY, 나일론 벨트). 큰 유리 쇼케이스에는 정교한 피규어가 늘어서고 안노 히데아키 감독과 다카하시 요코의 사인이 장식돼 있었다. 이토키 컬래버레이션 고기능 태스크 체어, 하카타오리 × EVANGELION 하카타 겐조 오비 초호기 모델(초호기, NERV 마크, EMERGENCY 마크를 짜 넣음)도 있었다. 독자 선물은 노로가 고른 하카타 한정 상품 모음(니와카센페이, Yurushito 명란젓 상품, 클리어 파일, 하카타 한정 컬러 주머니, 하카타 사투리 명언 캔배지로 대사는 비밀)으로 2019년 11월 25일부터 12월 31일까지 @eva_information을 팔로우하고 '#EVAINFOプレゼントCP'로 감상을 트윗하는 방식, 당첨은 다이렉트 메시지, 팔로우 해제·비공개·삭제 계정은 대상 외, 발송은 일본 국내만이었다.</p>",
+      "<h4>Resumen</h4><p>El octavo informe oficial de Eva Info llevó a la reportera Hina Noro fuera de Kanto por primera vez a Hakata, Fukuoka, el lunes 25 de noviembre de 2019, para presentar Evangelion Store Hakata, tercera tienda oficial abierta en junio de 2019. Está en el sótano 1 del centro comercial Canal City Hakata, en el distrito de Hakata; el informe la llamó la Eva Store más grande, incluso tras la ampliación de Ikebukuro en septiembre de 2019. Los artículos limitados de Hakata incluían la colaboración Niwaka Senpei con máscara Niwaka de la Unidad-01 dentro, toallas tenugui de Yurushito (ゆるしと) y mentaiko en poses variadas, carpeta transparente del paisaje de Hakata, chapas con frases famosas en dialecto de Hakata, venta en exposición de muebles songdream y bicicleta VANMOOF de Ámsterdam. El gerente era el primer gerente masculino de las tres tiendas.</p><h4>Detalles</h4><p>También se probaron accesorios recomendados por el gerente: pulsera Eva × E-No.Products NERV (dije moneda con emblema NERV, cierre con Lanza de Longinus y Campo A.T., cordón ajustable unisex), anillos de plata Eva Micro Macro (Shinji, Rei, Asuka, Kaworu), anillo Lanza de Longinus Eva × Hanakarakusa Silver vol.3, Eva × E-No.Products The Beast Ring (Unidad-02 modo Bestia), pulsera Radio Eva 558 de cordón de cáñamo y cuentas usable como collar, y reloj original NERV de Eva Store Tokyo-01 (emblema NERV, Emergency, correa de nailon). Una gran vitrina de cristal mostraba figuras detalladas, con autógrafos de Hideaki Anno y Yoko Takahashi; también silla de trabajo Itoki y obi kenjo de Hakata-ori × Evangelion modelo Unidad-01 tejido con Unidad-01, NERV y Emergency. El regalo para lectores era la selección de Noro de artículos limitados de Hakata (Niwaka Senpei, artículos Yurushito de mentaiko, carpeta, bolsa de cordón color limitado y chapa en dialecto, frase secreta): seguir a @eva_information y tuitear con #EVAINFOプレゼントCP del 25 de noviembre al 31 de diciembre de 2019, aviso por mensaje directo, cuentas que dejaran de seguir, privadas o borradas fuera, envío solo en Japón.</p>",
+      "<h4>Aperçu</h4><p>Le huitième rapport officiel Eva Info a emmené la reporter Hina Noro hors du Kanto pour la première fois à Hakata, Fukuoka, le lundi 25 novembre 2019, pour présenter Evangelion Store Hakata, troisième boutique officielle ouverte en juin 2019. Elle se trouve au sous-sol 1 du centre commercial Canal City Hakata, arrondissement de Hakata ; le rapport la disait la plus grande Eva Store, même après l'agrandissement d'Ikebukuro en septembre 2019. Articles limités Hakata : collaboration Niwaka Senpei avec masque Niwaka Unité-01 à l'intérieur, serviettes tenugui Yurushito (ゆるしと) et mentaiko aux poses variées, dossier transparent du paysage de Hakata, badges de répliques célèbres en dialecte de Hakata, vente en exposition de meubles songdream et vélo VANMOOF d'Amsterdam. Le directeur était le premier directeur masculin des trois boutiques.</p><h4>Détails</h4><p>Essayage aussi des accessoires recommandés par le directeur : bracelet Eva × E-No.Products NERV (breloque pièce emblème NERV, fermoir Lance de Longinus et Champ A.T., cordon ajustable unisexe), bagues argent Eva Micro Macro (Shinji, Rei, Asuka, Kaworu), bague Lance de Longinus Eva × Hanakarakusa Silver vol.3, Eva × E-No.Products The Beast Ring (Unité-02 mode Bête), bracelet Radio Eva 558 cordon de chanvre et perles utilisable en collier, montre originale NERV Eva Store Tokyo-01 (emblème NERV, Emergency, bracelet nylon). Une grande vitrine en verre présentait des figurines détaillées, autographes de Hideaki Anno et Yoko Takahashi ; aussi chaise de travail Itoki et obi kenjo Hakata-ori × Evangelion modèle Unité-01 tissé Unité-01, NERV et Emergency. Le cadeau lecteurs était la sélection de Noro d'articles limités Hakata (Niwaka Senpei, articles Yurushito mentaiko, dossier, pochon couleur limitée et badge dialecte, réplique secrète) : suivre @eva_information et tweeter avec #EVAINFOプレゼントCP du 25 novembre au 31 décembre 2019, gagnants par message direct, comptes ne suivant plus, privés ou supprimés exclus, envoi au Japon uniquement.</p>"
+    ],
+    "d": [
+      "官方記者野呂陽菜第8次報告2019年11月25日（星期一）前往福岡博多，介紹2019年6月開幕、位於 Canal City 博多地下1樓的官方店第3店 EVANGELION STORE HAKATA（報告稱面積為 EVA STORE 最大）及博多限定商品，並舉辦讀者禮物應募（11月25日至12月31日，#EVAINFOプレゼントCP）。",
+      "官方記者野呂陽菜第8次報告2019年11月25日（星期一）前往福岡博多，介紹2019年6月開幕、位於 Canal City 博多地下1樓的官方店第3店 EVANGELION STORE HAKATA（報告稱面積為 EVA STORE 最大）及博多限定商品，並舉辦讀者禮物應募（11月25日至12月31日，#EVAINFOプレゼントCP）。",
+      "官方记者野吕阳菜第8次报告2019年11月25日（星期一）前往福冈博多，介绍2019年6月开幕、位于 Canal City 博多地下1楼的官方店第3店 EVANGELION STORE HAKATA（报告称面积为 EVA STORE 最大）及博多限定商品，并举办读者礼物应募（11月25日至12月31日，#EVAINFOプレゼントCP）。",
+      "Official reporter Hina Noro's eighth report, on Monday 25 November 2019, visited Fukuoka Hakata to introduce Evangelion Store Hakata, the third official store opened in June 2019 on B1 of Canal City Hakata and described as the largest Eva Store, its Hakata-limited goods, and a reader present entry from 25 November to 31 December with #EVAINFOプレゼントCP.",
+      "公式レポーター野呂陽菜の第8回レポートが2019年11月25日（月）に福岡・博多を訪れ、2019年6月オープンでキャナルシティ博多地下1階にあるオフィシャルストア3号店EVANGELION STORE HAKATA（エヴァストア最大の広さと報告）と博多限定商品を紹介し、11月25日から12月31日まで「#EVAINFOプレゼントCP」の読者プレゼント応募を実施した。",
+      "공식 리포터 노로 히나의 제8회 리포트가 2019년 11월 25일 월요일 후쿠오카 하카타를 방문해 2019년 6월 오픈해 캐널시티 하카타 지하 1층에 있는 공식 스토어 3호점 EVANGELION STORE HAKATA(에바 스토어 최대 넓이라고 보도)와 하카타 한정 상품을 소개하고 11월 25일부터 12월 31일까지 '#EVAINFOプレゼントCP' 독자 선물 응모를 실시했다.",
+      "El octavo informe de la reportera oficial Hina Noro, el lunes 25 de noviembre de 2019, visitó Hakata, Fukuoka, para presentar Evangelion Store Hakata, tercera tienda oficial abierta en junio de 2019 en el sótano 1 de Canal City Hakata y descrita como la Eva Store más grande, sus artículos limitados de Hakata y el sorteo para lectores del 25 de noviembre al 31 de diciembre con #EVAINFOプレゼントCP.",
+      "Le huitième rapport de la reporter officielle Hina Noro, le lundi 25 novembre 2019, s'est rendu à Hakata, Fukuoka, pour présenter Evangelion Store Hakata, troisième boutique officielle ouverte en juin 2019 au sous-sol 1 de Canal City Hakata et décrite comme la plus grande Eva Store, ses articles limités Hakata et le cadeau lecteurs du 25 novembre au 31 décembre avec #EVAINFOプレゼントCP."
+    ],
+    "p1": [
+      "店舖：Canal City 博多地下1樓，2019年6月開幕",
+      "店舖：Canal City 博多地下1樓，2019年6月開幕",
+      "店舖：Canal City 博多地下1楼，2019年6月开幕",
+      "Store: Canal City Hakata B1, opened June 2019",
+      "店舗：キャナルシティ博多地下1階、2019年6月オープン",
+      "점포: 캐널시티 하카타 지하 1층, 2019년 6월 오픈",
+      "Tienda: sótano 1 de Canal City Hakata, abierta en junio de 2019",
+      "Boutique : sous-sol 1 de Canal City Hakata, ouverte en juin 2019"
+    ],
+    "p2": [
+      "禮物應募：2019年11月25日至12月31日 #EVAINFOプレゼントCP",
+      "禮物應募：2019年11月25日至12月31日 #EVAINFOプレゼントCP",
+      "礼物应募：2019年11月25日至12月31日 #EVAINFOプレゼントCP",
+      "Present entry: 25 Nov-31 Dec 2019 #EVAINFOプレゼントCP",
+      "プレゼント応募：2019年11月25日～12月31日 #EVAINFOプレゼントCP",
+      "선물 응모: 2019년 11월 25일~12월 31일 #EVAINFOプレゼントCP",
+      "Sorteo: 25 nov-31 dic 2019 #EVAINFOプレゼントCP",
+      "Cadeau : 25 nov.-31 déc. 2019 #EVAINFOプレゼントCP"
+    ],
+    "gal1": [
+      "野呂陽菜在 EVANGELION STORE HAKATA 店門前",
+      "野呂陽菜在 EVANGELION STORE HAKATA 店門前",
+      "野吕阳菜在 EVANGELION STORE HAKATA 店门前",
+      "Hina Noro before the Evangelion Store Hakata entrance",
+      "EVANGELION STORE HAKATA店頭前の野呂陽菜",
+      "EVANGELION STORE HAKATA 매장 앞의 노로 히나",
+      "Hina Noro ante la entrada de Evangelion Store Hakata",
+      "Hina Noro devant l'entrée d'Evangelion Store Hakata"
+    ],
+    "gal2": [
+      "野呂陽菜走近 EVANGELION STORE HAKATA 入口",
+      "野呂陽菜走近 EVANGELION STORE HAKATA 入口",
+      "野吕阳菜走近 EVANGELION STORE HAKATA 入口",
+      "Hina Noro approaching the Evangelion Store Hakata entrance",
+      "EVANGELION STORE HAKATA入口に近づく野呂陽菜",
+      "EVANGELION STORE HAKATA 입구에 다가가는 노로 히나",
+      "Hina Noro acercándose a la entrada de Evangelion Store Hakata",
+      "Hina Noro approchant l'entrée d'Evangelion Store Hakata"
+    ],
+    "gal3": [
+      "野呂陽菜在寬敞店內張開雙臂",
+      "野呂陽菜在寬敞店內張開雙臂",
+      "野吕阳菜在宽敞店内张开双臂",
+      "Hina Noro with arms spread in the spacious store",
+      "広い店内で両腕を広げる野呂陽菜",
+      "넓은 매장 안에서 양팔을 벌린 노로 히나",
+      "Hina Noro con brazos abiertos en la amplia tienda",
+      "Hina Noro bras ouverts dans la vaste boutique"
+    ],
+    "gal4": [
+      "野呂陽菜在博多限定商品貨架旁",
+      "野呂陽菜在博多限定商品貨架旁",
+      "野吕阳菜在博多限定商品货架旁",
+      "Hina Noro by the Hakata-limited goods shelves",
+      "博多限定商品棚の横の野呂陽菜",
+      "하카타 한정 상품 진열대 옆의 노로 히나",
+      "Hina Noro junto a estanterías de artículos limitados de Hakata",
+      "Hina Noro près des rayons d'articles limités Hakata"
+    ],
+    "gal5": [
+      "野呂陽菜手持博多限定商品包裝",
+      "野呂陽菜手持博多限定商品包裝",
+      "野吕阳菜手持博多限定商品包装",
+      "Hina Noro holding Hakata-limited goods packages",
+      "博多限定商品パッケージを持つ野呂陽菜",
+      "하카타 한정 상품 패키지를 든 노로 히나",
+      "Hina Noro con paquetes de artículos limitados de Hakata",
+      "Hina Noro tenant des emballages d'articles limités Hakata"
+    ],
+    "gal6": [
+      "野呂陽菜展示にわかせんぺい聯名盒",
+      "野呂陽菜展示にわかせんぺい聯名盒",
+      "野吕阳菜展示にわかせんぺい联名盒",
+      "Hina Noro showing the Niwaka Senpei collaboration box",
+      "にわかせんぺいコラボ箱を見せる野呂陽菜",
+      "니와카센페이 컬래버레이션 상자를 보여주는 노로 히나",
+      "Hina Noro mostrando la caja colaboración Niwaka Senpei",
+      "Hina Noro montrant la boîte collaboration Niwaka Senpei"
+    ],
+    "gal7": [
+      "博多限定束口袋與 Yurushito 明太子手拭巾特寫",
+      "博多限定束口袋與 Yurushito 明太子手拭巾特寫",
+      "博多限定束口袋与 Yurushito 明太子手拭巾特写",
+      "Close-up of Hakata-limited pouches and Yurushito mentaiko tenugui",
+      "博多限定巾着とゆるしと明太子手ぬぐいのアップ",
+      "하카타 한정 주머니와 Yurushito 명란젓 테누구이 클로즈업",
+      "Detalle de bolsas limitadas de Hakata y tenugui Yurushito mentaiko",
+      "Gros plan pochons limités Hakata et tenugui Yurushito mentaiko"
+    ],
+    "gal8": [
+      "野呂陽菜與 VANMOOF 聯名單車",
+      "野呂陽菜與 VANMOOF 聯名單車",
+      "野吕阳菜与 VANMOOF 联名单车",
+      "Hina Noro with the VANMOOF collaboration bicycle",
+      "VANMOOFコラボ自転車と野呂陽菜",
+      "VANMOOF 컬래버레이션 자전거와 노로 히나",
+      "Hina Noro con la bicicleta colaboración VANMOOF",
+      "Hina Noro avec le vélo collaboration VANMOOF"
+    ],
+    "gal9": [
+      "野呂陽菜手持博多透明文件夾",
+      "野呂陽菜手持博多透明文件夾",
+      "野吕阳菜手持博多透明文件夹",
+      "Hina Noro holding the Hakata clear file",
+      "博多クリアファイルを持つ野呂陽菜",
+      "하카타 클리어 파일을 든 노로 히나",
+      "Hina Noro con la carpeta transparente de Hakata",
+      "Hina Noro tenant le dossier transparent Hakata"
+    ],
+    "gal10": [
+      "野呂陽菜展示博多方言名台詞徽章",
+      "野呂陽菜展示博多方言名台詞徽章",
+      "野吕阳菜展示博多方言名台词徽章",
+      "Hina Noro showing a Hakata-dialect famous-line badge",
+      "博多弁名セリフ缶バッジを見せる野呂陽菜",
+      "하카타 사투리 명대사 캔배지를 보여주는 노로 히나",
+      "Hina Noro mostrando chapa de frase en dialecto de Hakata",
+      "Hina Noro montrant un badge de réplique en dialecte de Hakata"
+    ],
+    "gal11": [
+      "博多限定商品包裝貨架",
+      "博多限定商品包裝貨架",
+      "博多限定商品包装货架",
+      "Shelves of Hakata-limited goods packages",
+      "博多限定商品パッケージの棚",
+      "하카타 한정 상품 패키지 진열대",
+      "Estanterías de paquetes limitados de Hakata",
+      "Rayons d'emballages limités Hakata"
+    ],
+    "gal12": [
+      "songdream 聯名家具展示區餐桌椅",
+      "songdream 聯名家具展示區餐桌椅",
+      "songdream 联名家具展示区餐桌椅",
+      "songdream collaboration furniture display table and chairs",
+      "songdreamコラボ家具展示のテーブルと椅子",
+      "songdream 컬래버레이션 가구 전시 테이블과 의자",
+      "Mesa y sillas de exposición de muebles songdream",
+      "Table et chaises d'exposition meubles songdream"
+    ],
+    "gal13": [
+      "NERV 標誌地毯特寫",
+      "NERV 標誌地毯特寫",
+      "NERV 标志地毯特写",
+      "Close-up of the NERV emblem rug",
+      "NERVマークラグのアップ",
+      "NERV 마크 러그 클로즈업",
+      "Detalle de la alfombra con emblema NERV",
+      "Gros plan du tapis emblème NERV"
+    ],
+    "gal14": [
+      "野呂陽菜坐在 songdream 聯名沙發",
+      "野呂陽菜坐在 songdream 聯名沙發",
+      "野吕阳菜坐在 songdream 联名沙发",
+      "Hina Noro seated on the songdream collaboration sofa",
+      "songdreamコラボソファに座る野呂陽菜",
+      "songdream 컬래버레이션 소파에 앉은 노로 히나",
+      "Hina Noro sentada en el sofá colaboración songdream",
+      "Hina Noro assise sur le canapé collaboration songdream"
+    ],
+    "gal15": [
+      "店內服飾貨架與店長",
+      "店內服飾貨架與店長",
+      "店内服饰货架与店长",
+      "Clothing racks in the store with the manager",
+      "店内アパレルラックと店長",
+      "매장 내 의류 랙과 점장",
+      "Percheros de ropa en la tienda con el gerente",
+      "Portants de vêtements en magasin avec le directeur"
+    ],
+    "gal16": [
+      "野呂陽菜與店長在服飾區",
+      "野呂陽菜與店長在服飾區",
+      "野吕阳菜与店长在服饰区",
+      "Hina Noro and the manager in the clothing area",
+      "アパレルエリアの野呂陽菜と店長",
+      "의류 구역의 노로 히나와 점장",
+      "Hina Noro y el gerente en la zona de ropa",
+      "Hina Noro et le directeur dans l'espace vêtements"
+    ],
+    "gal17": [
+      "店長向野呂陽菜介紹飾品展示櫃",
+      "店長向野呂陽菜介紹飾品展示櫃",
+      "店长向野吕阳菜介绍饰品展示柜",
+      "Manager showing Hina Noro the accessories showcase",
+      "店長が野呂陽菜にアクセサリーショーケースを紹介",
+      "점장이 노로 히나에게 액세서리 쇼케이스를 소개",
+      "El gerente mostrando a Hina Noro la vitrina de accesorios",
+      "Le directeur montrant à Hina Noro la vitrine accessoires"
+    ],
+    "gal18": [
+      "野呂陽菜試戴手鍊與店長合照",
+      "野呂陽菜試戴手鍊與店長合照",
+      "野吕阳菜试戴手链与店长合照",
+      "Hina Noro trying a bracelet with the manager",
+      "ブレスレットを試着する野呂陽菜と店長",
+      "팔찌를 착용해 보는 노로 히나와 점장",
+      "Hina Noro probándose una pulsera con el gerente",
+      "Hina Noro essayant un bracelet avec le directeur"
+    ],
+    "gal19": [
+      "手腕試戴 NERV 手鍊特寫",
+      "手腕試戴 NERV 手鍊特寫",
+      "手腕试戴 NERV 手链特写",
+      "Close-up of the NERV bracelet on a wrist",
+      "手首に試着したNERVブレスレットのアップ",
+      "손목에 착용한 NERV 팔찌 클로즈업",
+      "Detalle de la pulsera NERV en la muñeca",
+      "Gros plan du bracelet NERV au poignet"
+    ],
+    "gal20": [
+      "手試戴銀戒特寫，展示盒在旁",
+      "手試戴銀戒特寫，展示盒在旁",
+      "手试戴银戒特写，展示盒在旁",
+      "Close-up of a silver ring being tried, display box beside",
+      "シルバーリング試着のアップ、横に展示箱",
+      "실버 링 착용 클로즈업, 옆에 전시 상자",
+      "Detalle de anillo de plata probado, caja expositora al lado",
+      "Gros plan d'une bague argent essayée, coffret à côté"
+    ],
+    "gal21": [
+      "EVA MICRO MACRO 銀戒展示與說明牌",
+      "EVA MICRO MACRO 銀戒展示與說明牌",
+      "EVA MICRO MACRO 银戒展示与说明牌",
+      "Eva Micro Macro silver ring display and description card",
+      "EVA MICRO MACROシルバーリング展示と説明カード",
+      "EVA MICRO MACRO 실버 링 전시와 설명 카드",
+      "Exposición de anillos de plata Eva Micro Macro y tarjeta",
+      "Présentation des bagues argent Eva Micro Macro et carte"
+    ],
+    "gal22": [
+      "野呂陽菜試戴耳飾或戒指姿勢",
+      "野呂陽菜試戴耳飾或戒指姿勢",
+      "野吕阳菜试戴耳饰或戒指姿势",
+      "Hina Noro posing trying an accessory by her ear",
+      "耳元でアクセサリーを試す野呂陽菜",
+      "귀 옆에서 액세서리를 시험하는 노로 히나",
+      "Hina Noro probando un accesorio junto a la oreja",
+      "Hina Noro essayant un accessoire près de l'oreille"
+    ],
+    "gal23": [
+      "雙手戒指與手鍊特寫",
+      "雙手戒指與手鍊特寫",
+      "双手戒指与手链特写",
+      "Close-up of rings and bracelet on both hands",
+      "両手のリングとブレスレットのアップ",
+      "양손 링과 팔찌 클로즈업",
+      "Detalle de anillos y pulsera en ambas manos",
+      "Gros plan bagues et bracelet aux deux mains"
+    ],
+    "gal24": [
+      "野呂陽菜試戴腕錶",
+      "野呂陽菜試戴腕錶",
+      "野吕阳菜试戴腕表",
+      "Hina Noro trying on a watch",
+      "腕時計を試着する野呂陽菜",
+      "손목시계를 착용해 보는 노로 히나",
+      "Hina Noro probándose un reloj",
+      "Hina Noro essayant une montre"
+    ],
+    "gal25": [
+      "野呂陽菜觀看手辦展示櫃",
+      "野呂陽菜觀看手辦展示櫃",
+      "野吕阳菜观看手办展示柜",
+      "Hina Noro viewing the figure showcase",
+      "フィギュアショーケースを見る野呂陽菜",
+      "피규어 쇼케이스를 보는 노로 히나",
+      "Hina Noro viendo la vitrina de figuras",
+      "Hina Noro regardant la vitrine de figurines"
+    ],
+    "gal26": [
+      "手辦展示櫃與野呂陽菜側面",
+      "手辦展示櫃與野呂陽菜側面",
+      "手办展示柜与野吕阳菜侧面",
+      "Figure showcase with Hina Noro in profile",
+      "フィギュアショーケースと横顔の野呂陽菜",
+      "피규어 쇼케이스와 옆모습의 노로 히나",
+      "Vitrina de figuras con Hina Noro de perfil",
+      "Vitrine de figurines et Hina Noro de profil"
+    ],
+    "gal27": [
+      "展示櫃內簽名色紙與野呂陽菜",
+      "展示櫃內簽名色紙與野呂陽菜",
+      "展示柜内签名色纸与野吕阳菜",
+      "Autograph boards in the showcase with Hina Noro",
+      "ショーケース内のサイン色紙と野呂陽菜",
+      "쇼케이스 안 사인 색지와 노로 히나",
+      "Tableros de autógrafos en la vitrina con Hina Noro",
+      "Cartons d'autographes en vitrine avec Hina Noro"
+    ],
+    "gal28": [
+      "野呂陽菜坐在 Itoki 聯名工作椅旁",
+      "野呂陽菜坐在 Itoki 聯名工作椅旁",
+      "野吕阳菜坐在 Itoki 联名工作椅旁",
+      "Hina Noro by the Itoki collaboration task chairs",
+      "イトーキコラボタスクチェアの横の野呂陽菜",
+      "이토키 컬래버레이션 태스크 체어 옆의 노로 히나",
+      "Hina Noro junto a sillas de trabajo Itoki",
+      "Hina Noro près des chaises de travail Itoki"
+    ],
+    "gal29": [
+      "野呂陽菜觀看博多織獻上帶展示",
+      "野呂陽菜觀看博多織獻上帶展示",
+      "野吕阳菜观看博多织献上带展示",
+      "Hina Noro viewing the Hakata-ori kenjo obi display",
+      "博多織献上帯展示を見る野呂陽菜",
+      "하카타오리 겐조 오비 전시를 보는 노로 히나",
+      "Hina Noro viendo la exposición del obi kenjo Hakata-ori",
+      "Hina Noro regardant l'exposition de l'obi kenjo Hakata-ori"
+    ],
+    "gal30": [
+      "野呂陽菜指著博多織獻上帶紋樣",
+      "野呂陽菜指著博多織獻上帶紋樣",
+      "野吕阳菜指著博多织献上带纹样",
+      "Hina Noro pointing at the Hakata-ori obi pattern",
+      "博多織献上帯の柄を指す野呂陽菜",
+      "하카타오리 겐조 오비 무늬를 가리키는 노로 히나",
+      "Hina Noro señalando el motivo del obi Hakata-ori",
+      "Hina Noro montrant le motif de l'obi Hakata-ori"
+    ],
+    "gal31": [
+      "野呂陽菜挑選讀者禮物商品貨架",
+      "野呂陽菜挑選讀者禮物商品貨架",
+      "野吕阳菜挑选读者礼物商品货架",
+      "Hina Noro selecting reader-present goods at the shelves",
+      "読者プレゼント商品を選ぶ野呂陽菜と棚",
+      "독자 선물 상품을 고르는 노로 히나와 진열대",
+      "Hina Noro eligiendo artículos del sorteo en estanterías",
+      "Hina Noro choisissant les articles du cadeau aux rayons"
+    ],
+    "gal32": [
+      "野呂陽菜在禮物商品展示架前",
+      "野呂陽菜在禮物商品展示架前",
+      "野吕阳菜在礼物商品展示架前",
+      "Hina Noro before the present-goods display rack",
+      "プレゼント商品展示ラック前の野呂陽菜",
+      "선물 상품 전시 랙 앞의 노로 히나",
+      "Hina Noro ante el expositor de artículos del sorteo",
+      "Hina Noro devant le présentoir des articles du cadeau"
+    ],
+    "gal33": [
+      "野呂陽菜與店長在收銀櫃檯",
+      "野呂陽菜與店長在收銀櫃檯",
+      "野吕阳菜与店长在收银柜台",
+      "Hina Noro and the manager at the checkout counter",
+      "レジカウンターの野呂陽菜と店長",
+      "계산대 앞의 노로 히나와 점장",
+      "Hina Noro y el gerente en el mostrador de caja",
+      "Hina Noro et le directeur au comptoir de caisse"
+    ],
+    "gal34": [
+      "野呂陽菜與店長在店舖標誌牆前合照",
+      "野呂陽菜與店長在店舖標誌牆前合照",
+      "野吕阳菜与店长在店舖标志墙前合照",
+      "Hina Noro and the manager before the store logo wall",
+      "店舗ロゴ壁前の野呂陽菜と店長",
+      "매장 로고 벽 앞의 노로 히나와 점장",
+      "Hina Noro y el gerente ante el muro con logotipo",
+      "Hina Noro et le directeur devant le mur logotype"
+    ],
+    "gal35": [
+      "店內全景與服飾模特",
+      "店內全景與服飾模特",
+      "店内全景与服饰模特",
+      "Store panorama with clothing mannequins",
+      "店内全景とアパレルマネキン",
+      "매장 전경과 의류 마네킹",
+      "Panorama de la tienda con maniquíes de ropa",
+      "Panorama de la boutique avec mannequins de vêtements"
+    ],
+    "alt": [
+      "官方報告橫額：EVANGELION STORE 博多與 Canal City，野呂陽菜",
+      "官方報告橫額：EVANGELION STORE 博多與 Canal City，野呂陽菜",
+      "官方报告横额：EVANGELION STORE 博多与 Canal City，野吕阳菜",
+      "Official report banner: Evangelion Store Hakata and Canal City with Hina Noro",
+      "公式レポートバナー：エヴァンゲリオンストア博多とキャナルシティ、野呂陽菜",
+      "공식 리포트 배너: EVANGELION STORE 하카타와 캐널시티, 노로 히나",
+      "Banner del informe oficial: Evangelion Store Hakata y Canal City con Hina Noro",
+      "Bannière du rapport officiel : Evangelion Store Hakata et Canal City avec Hina Noro"
+    ]
+  },
+  "updatedAt": "2026-12-27",
+  "related": [
+    "collab:b12",
+    "news:eva-7515",
+    "news:eva-5639"
+  ],
+  "images": [
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4417a6dff061a801047d442cc3eeda47.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac4881eda8d43b9c6ce451c2ff8d0281.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b1eb0e9c9a354bfcaae740e9f027c252.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-22565de787c81e481454265d9b680d99.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0c17166e5b7e26b04fe01b8a04f155f1.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cf681da07b500b6a880bf734fbfce5cc.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4383247d503389bcda42b907f1b1b09f.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-10733242cb42ad953f75590f72964d93.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9fee5669157290080e4230c6b71e154f.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e7becc77aa870be1e28408ca71901be4.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c132287fb863b6ecd48dc9e2a769d2f9.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8f18039e8362f6f17c8d81608035a8e7.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0e92760614602fbc5843ee0e2c5d2a3d.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-59038ee41ff84bbd4d15d71f1859c3be.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-75fb064acc11068806156770ff675713.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dd97121dae8b23b524f6d5e1d7cbbc1a.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2fbbf2053e8906ea5f3091b639af459a.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8b7cf4bb18ae6f1fa22ed28e91d1f959.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-def227df83cb1b79c9fc2389f7fb4e1a.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-564813f230297f08442ac878fa22dddd.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-df5ef3324663eb6acaf3b8f470e321ea.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b1c90000858199acea90a17213531961.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-69d2174a0a32c1ef5668dbc38192c726.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9a8bdf981b2d36b5fc4ed7c84ef50ad1.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-81ca1a806d103fffaa90c22b627830b1.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e2ecca5c74ca05c727d34a069525b755.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-632ac925da58aeeb0f6d0aa5f8917c5e.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-92d73529cc705617bc7c48cc20724ddf.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-84c4d76b356da008fe154c7ec5e526c3.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-842ff53293a564d306e675bbe9d9ed15.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-37b70f1b96fb6a17b28e5f1c2703a541.webp",
+      "altKey": "gal31"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f28197e06df967960dab3bc94705ee5.webp",
+      "altKey": "gal32"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5583abdb749fce88c8380ddf02d365a2.webp",
+      "altKey": "gal33"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e70826fba9d98889f4d73e8f3225510a.webp",
+      "altKey": "gal34"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9c89f9cf0f2d85c6d7a488e2d6407a00.webp",
+      "altKey": "gal35"
+    }
+  ],
+  "coverage": {
+    "sourceImages": 36,
+    "detailsChecked": true,
+    "imagesOmitted": "info_report8_15.jpg is an exact duplicate file of info_report8_8.jpg (VANMOOF bicycle photo, identical SHA-256); counted once, 37 source entries = 36 distinct."
   }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA INFO 官方活動報告「EVANGELION STORE 博多」及讀者禮物 Eva Info Official Report: Evangelion Store Hakata, with Reader Present エヴァインフォ公式イベントレポート「エヴァンゲリオンストア博多」読者プレゼント実施！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/7420",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 11 月 25 日",
-   "2019 年 11 月 25 日",
-   "2019 年 11 月 25 日",
-   "25 Nov 2019",
-   "2019年11月25日",
-   "2019년 11월 25일",
-   "25 nov 2019",
-   "25 nov. 2019"
-  ],
-  "t": [
-   "EVA INFO 官方活動報告「EVANGELION STORE 博多」及讀者禮物",
-   "EVA INFO 官方活動報告「EVANGELION STORE 博多」同讀者禮物",
-   "EVA INFO 官方活动报告「EVANGELION STORE 博多」及读者礼物",
-   "Eva Info Official Report: Evangelion Store Hakata, with Reader Present",
-   "エヴァインフォ公式イベントレポート「エヴァンゲリオンストア博多」読者プレゼント実施！",
-   "에바 인포 공식 리포트 '에반게리온 스토어 하카타' 독자 선물 실시",
-   "Informe oficial Eva Info: Evangelion Store Hakata, con regalo para lectores",
-   "Rapport officiel Eva Info : Evangelion Store Hakata, avec cadeau lecteurs"
-  ],
-  "short": [
-   "官方記者野呂陽菜第 8 次報告前往福岡博多，介紹 2019 年 6 月開幕的官方店第 3 店 EVANGELION STORE HAKATA，並舉辦讀者禮物活動。",
-   "官方記者野呂陽菜第 8 次報告前往福岡博多，介紹 2019 年 6 月開幕嘅官方店第 3 店 EVANGELION STORE HAKATA，並舉辦讀者禮物活動。",
-   "官方记者野吕阳菜第 8 次报告前往福冈博多，介绍 2019 年 6 月开幕的官方店第 3 店 EVANGELION STORE HAKATA，并举办读者礼物活动。",
-   "Official reporter Hina Noro's eighth report visited Fukuoka's Hakata to introduce Evangelion Store Hakata, the third official store opened in June 2019, with a reader present.",
-   "公式レポーター野呂陽菜の8回目のレポートは福岡・博多を訪れ、2019年6月オープンのオフィシャルストア3号店「EVANGELION STORE HAKATA」を紹介し、読者プレゼントも実施した。",
-   "공식 리포터 노로 히나의 8번째 리포트는 후쿠오카 하카타를 방문해 2019년 6월 오픈한 오피셜 스토어 3호점 EVANGELION STORE HAKATA를 소개하고 독자 선물도 실시했다.",
-   "El octavo informe de la reportera oficial Hina Noro visitó Hakata, Fukuoka, para presentar Evangelion Store Hakata, tercera tienda oficial abierta en junio de 2019, con regalo para lectores.",
-   "Le huitième rapport de la reporter officielle Hina Noro visitait Hakata, Fukuoka, pour présenter Evangelion Store Hakata, troisième boutique officielle ouverte en juin 2019, avec cadeau lecteurs."
-  ],
-  "full": [
-   "<h4>概要</h4><p>官方記者野呂陽菜第 8 次報告前往福岡博多，介紹 2019 年 6 月開幕的官方店第 3 店 EVANGELION STORE HAKATA，並舉辦讀者禮物活動。</p><h4>詳情</h4><p>店舖位於 Canal City Hakata 地下 1 樓，報告稱其面積為 EVA STORE 最大。博多限定商品包括にわかせんぺい聯名與初號機面具、Yurushito（ゆるしと）明太子手拭巾、博多與 EVANGELION 透明文件夾、博多方言名台詞徽章，以及 songdream 聯名家具展示販售。</p>",
-   "<h4>概要</h4><p>官方記者野呂陽菜第 8 次報告前往福岡博多，介紹 2019 年 6 月開幕的官方店第 3 店 EVANGELION STORE HAKATA，並舉辦讀者禮物活動。</p><h4>詳情</h4><p>店舖位於 Canal City Hakata 地下 1 樓，報告稱其面積為 EVA STORE 最大。博多限定商品包括にわかせんぺい聯名與初號機面具、Yurushito（ゆるしと）明太子手拭巾、博多與 EVANGELION 透明文件夾、博多方言名台詞徽章，以及 songdream 聯名家具展示販售。</p>",
-   "<h4>概要</h4><p>官方记者野吕阳菜第 8 次报告前往福冈博多，介绍 2019 年 6 月开幕的官方店第 3 店 EVANGELION STORE HAKATA，并举办读者礼物活动。</p><h4>详情</h4><p>店铺位于 Canal City Hakata 地下 1 楼，报告称其面积为 EVA STORE 最大。博多限定商品包括にわかせんぺい联名与初号机面具、Yurushito（ゆるしと）明太子手拭巾、博多与 EVANGELION 透明文件夹、博多方言名台词徽章，以及 songdream 联名家具展示贩售。</p>",
-   "<h4>Overview</h4><p>Official reporter Hina Noro's eighth report visited Fukuoka's Hakata to introduce Evangelion Store Hakata, the third official store opened in June 2019, with a reader present.</p><h4>Details</h4><p>Located on Canal City Hakata B1, it was described as the largest Eva Store. Hakata exclusives included Niwaka Senpei collaboration with a Unit-01 mask, Yurushito（ゆるしと） mentaiko tenugui, Hakata-Evangelion clear files, Hakata-dialect quote badges and songdream collaboration furniture on display and sale.</p>",
-   "<h4>概要</h4><p>公式レポーター野呂陽菜の8回目のレポートは福岡・博多を訪れ、2019年6月オープンのオフィシャルストア3号店「EVANGELION STORE HAKATA」を紹介し、読者プレゼントも実施した。</p><h4>詳細</h4><p>キャナルシティ博多地下1階にあり、広さはエヴァストアNo.1と紹介された。博多限定商品にはにわかせんぺいコラボと初号機にわか面、ゆるしと明太子手ぬぐい、博多とエヴァンゲリオンのクリアファイル、博多弁名セリフ缶バッジ、songdreamコラボ家具の展示販売などがあった。</p>",
-   "<h4>개요</h4><p>공식 리포터 노로 히나의 8번째 리포트는 후쿠오카 하카타를 방문해 2019년 6월 오픈한 오피셜 스토어 3호점 EVANGELION STORE HAKATA를 소개하고 독자 선물도 실시했다.</p><h4>상세</h4><p>캐널시티 하카타 지하 1층에 있으며 넓이는 에바 스토어 No.1로 소개됐다. 하카타 한정 상품에는 니와카 센페이 콜라보와 초호기 니와카 가면, Yurushito（ゆるしと） 명란 수건, 하카타와 에반게리온 클리어 파일, 하카타 사투리 명대사 캔배지, songdream 콜라보 가구 전시 판매 등이 있었다.</p>",
-   "<h4>Resumen</h4><p>El octavo informe de la reportera oficial Hina Noro visitó Hakata, Fukuoka, para presentar Evangelion Store Hakata, tercera tienda oficial abierta en junio de 2019, con regalo para lectores.</p><h4>Detalles</h4><p>Situada en Canal City Hakata B1, se describió como la Eva Store más grande. Exclusivos de Hakata: colaboración Niwaka Senpei con máscara Unidad-01, tenugui Yurushito（ゆるしと） mentaiko, carpetas Hakata-Evangelion, chapas con frases en dialecto de Hakata y muebles songdream en exposición y venta.</p>",
-   "<h4>Aperçu</h4><p>Le huitième rapport de la reporter officielle Hina Noro visitait Hakata, Fukuoka, pour présenter Evangelion Store Hakata, troisième boutique officielle ouverte en juin 2019, avec cadeau lecteurs.</p><h4>Détails</h4><p>Située au sous-sol 1 de Canal City Hakata, elle était présentée comme la plus grande Eva Store. Exclusivités Hakata : collaboration Niwaka Senpei avec masque Unité-01, tenugui Yurushito（ゆるしと） mentaiko, chemises Hakata-Evangelion, badges de citations en dialecte de Hakata et meubles songdream exposés et vendus.</p>"
-  ],
-  "d": [
-   "官方記者野呂陽菜第 8 次報告前往福岡博多，介紹 2019 年 6 月開幕的官方店第 3 店 EVANGELION STORE HAKATA，並舉辦讀者禮物活動。",
-   "官方記者野呂陽菜第 8 次報告前往福岡博多，介紹 2019 年 6 月開幕嘅官方店第 3 店 EVANGELION STORE HAKATA，並舉辦讀者禮物活動。",
-   "官方记者野吕阳菜第 8 次报告前往福冈博多，介绍 2019 年 6 月开幕的官方店第 3 店 EVANGELION STORE HAKATA，并举办读者礼物活动。",
-   "Official reporter Hina Noro's eighth report visited Fukuoka's Hakata to introduce Evangelion Store Hakata, the third official store opened in June 2019, with a reader present.",
-   "公式レポーター野呂陽菜の8回目のレポートは福岡・博多を訪れ、2019年6月オープンのオフィシャルストア3号店「EVANGELION STORE HAKATA」を紹介し、読者プレゼントも実施した。",
-   "공식 리포터 노로 히나의 8번째 리포트는 후쿠오카 하카타를 방문해 2019년 6월 오픈한 오피셜 스토어 3호점 EVANGELION STORE HAKATA를 소개하고 독자 선물도 실시했다.",
-   "El octavo informe de la reportera oficial Hina Noro visitó Hakata, Fukuoka, para presentar Evangelion Store Hakata, tercera tienda oficial abierta en junio de 2019, con regalo para lectores.",
-   "Le huitième rapport de la reporter officielle Hina Noro visitait Hakata, Fukuoka, pour présenter Evangelion Store Hakata, troisième boutique officielle ouverte en juin 2019, avec cadeau lecteurs."
-  ],
-  "p1": [
-   "日期／期間：2019-11-25",
-   "日期／期間：2019-11-25",
-   "日期／期间：2019-11-25",
-   "Date / Period: 2019-11-25",
-   "日付・期間：2019-11-25",
-   "날짜·기간：2019-11-25",
-   "Fecha / periodo: 2019-11-25",
-   "Date / période: 2019-11-25"
-  ]
- },
- "updatedAt": "2026-12-24"
 }
