@@ -168,6 +168,44 @@ function collabItem(r, li) {
   ];
 }
 
+// Split the calendar by month so a visit loads only the chosen dates.
+// A missing end date establishes the start alone, not an indefinite run.
+function writeCalendar(lang, li) {
+  const months = Array.from({ length: 12 }, () => []);
+  const updates = [];
+  const full = date => /^\d{4}-\d{2}-\d{2}$/.test(date);
+  for (const [section, records] of [['news', news], ['collab', collab]]) {
+    for (const record of records) {
+      const href = `/${section}/${slugFor(section, record.id)}/`;
+      const title = pick(record.i18n.t, li) || record.titleFallback;
+      const add = (kind, start, end) => {
+        if (!full(start)) return;
+        const final = full(end) && end >= start ? end : start;
+        const firstMonth = Number(start.slice(5, 7)) - 1;
+        const lastMonth = Number(final.slice(5, 7)) - 1;
+        const span = (Number(final.slice(0, 4)) - Number(start.slice(0, 4))) * 12 + lastMonth - firstMonth;
+        for (let offset = 0; offset <= Math.min(11, span); offset++) {
+          months[(firstMonth + offset) % 12].push([kind, start, final, href, title]);
+        }
+      };
+      if (section === 'news' && record.publishedStatus === 'confirmed') {
+        add('history', record.publishedAt);
+      }
+      if (!['cancelled', 'postponed'].includes(record.eventStatus) && !record.unconfirmed) {
+        add('event', record.eventPeriod?.start, record.eventPeriod?.end);
+        add('release', record.releaseAt);
+      }
+      if (full(record.updatedAt)) {
+        updates.push(['updates', record.updatedAt, record.updatedAt, href, title]);
+      }
+    }
+  }
+  const directory = path.join(outRoot, 'calendar', lang);
+  months.forEach((rows, index) => writeJson(path.join(directory, (index + 1) + '.json'), rows));
+  updates.sort((a, b) => b[1].localeCompare(a[1]));
+  writeJson(path.join(directory, 'updates.json'), updates.slice(0, 100));
+}
+
 /* ---------------- generate ---------------- */
 
 fs.rmSync(outRoot, { recursive: true, force: true });
@@ -243,6 +281,7 @@ let shardFiles = 0;
 
 for (const lang of LANGS) {
   const li = DATA_LANGS.indexOf(lang);
+  writeCalendar(lang, li);
   /* News: items once, in published order, blocked; the manifest
      maps every category x region filter to matching positions. */
   const items = news.map((r) => newsItem(r, li));

@@ -320,8 +320,16 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .reading-tools{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin:16px 0;color:var(--mut)}
 .bmitem .acts form{display:flex;gap:4px;max-width:100%;min-width:0}
 .folder-input{min-width:0;width:13em}
-.reading-tools select,.folder-select,.folder-input{font:inherit;color:var(--ink);background:var(--chip);border:1px solid var(--line);padding:6px;max-width:100%}
+.archive-calendar :is(input,select),.reading-tools select,.folder-select,.folder-input{font:inherit;color:var(--ink);background:var(--chip);border:1px solid var(--line);padding:6px;max-width:100%}
 .reading-tools input{accent-color:var(--acc)}
 .reading-tools a{color:var(--acc)}
 .ep-reveal,.cite{margin:10px}
 .pending-progress #eplist .body,.pending-progress #view-episodes .gallery,.ep-reveal[hidden],.reading-tools [hidden],#eplist .body[hidden],#view-episodes figure[hidden]{display:none!important}
+
+.archive-calendar{margin:12px 0;border-block:1px solid var(--line);padding:10px 0}
+.archive-calendar summary{cursor:pointer;color:var(--acc);font-weight:600}
+.archive-calendar :is(input,select){margin:10px 8px 0 0}
+.archive-calendar ol{max-height:21rem;overflow:auto;line-height:1.7;padding-inline-start:1.6em}
+.archive-calendar li+li{margin-top:8px}
+.archive-calendar a{color:var(--ink);text-underline-offset:3px}
+.archive-calendar a:hover{color:var(--acc)}

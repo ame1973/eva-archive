@@ -21,6 +21,19 @@ export async function checkArchives({ page, goto, ok }) {
   /* ---- news category + region filters ---- */
   await goto('/news/');
   await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+  await page.click('.archive-calendar summary');
+  await page.fill('.archive-calendar input', '2026-12-27');
+  await page.waitForSelector('.archive-calendar li a');
+  ok((await page.locator('.archive-calendar ol').innerText()).includes('2026-12-25 – 2027-01-03'),
+    'calendar includes ongoing cross-year events');
+  await page.selectOption('.archive-calendar select', 'history');
+  await page.waitForSelector('.archive-calendar li a');
+  ok((await page.locator('.archive-calendar li').allInnerTexts()).every(text =>
+    text.slice(4, 10) === '-12-27' && text.slice(0, 4) < '2026'), 'history uses earlier years');
+  await page.selectOption('.archive-calendar select', 'updates');
+  await page.waitForSelector('.archive-calendar li a');
+  ok(await page.locator('.archive-calendar input').isHidden(), 'updates are independent of event dates');
+  await page.click('.archive-calendar summary');
   /* Unfiltered the year row is jump navigation: summary is the
      jump label alone (no year section, no All years), the first
      chip reads Latest, and no chip is marked current. */

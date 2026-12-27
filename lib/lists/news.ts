@@ -468,6 +468,12 @@ export function initNewsList(disposers: (() => void)[], initialPage?: number): v
 
   /* Server-rendered state (unfiltered slice for this route). */
   const ssrPage = Number(grid.getAttribute('data-news-page')) || initialPage || 1;
+  const years = document.querySelector<HTMLElement>('[data-newsyears]');
+  if (ssrPage === 1 && years) {
+    void import('./calendar').then(({ initCalendar }) => {
+      if (years.isConnected) initCalendar(years);
+    });
+  }
   newsPages = Number(grid.getAttribute('data-news-pages')) || 1;
   newsTotal = Number(grid.getAttribute('data-news-total')) || 0;
 
