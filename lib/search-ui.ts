@@ -290,7 +290,7 @@ function renderSearch(): void {
     .map(([key, value]) => ({ key, ...value }))
     .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label))
     .filter(({ key }, index) => index < 12 || key === searchCat);
-  const effectiveSearchCat = searchCategories.some(
+  const effectiveSearchCat = searchLoading || searchCategories.some(
     (category) => category.key === searchCat,
   )
     ? searchCat

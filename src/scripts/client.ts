@@ -338,7 +338,7 @@ await initPageRuntime(view, { newsPage });
    scroll restoration, in that order. */
 {
   const jump = takePendingJump(view);
-  const hash = location.hash.replace('#', '');
+  const hash = location.hash.startsWith('#search?') ? '' : location.hash.slice(1);
   const hashParts = hash.split('/');
   const hashSub =
     hashParts.length === 2 && hashParts[0] === view
@@ -366,7 +366,7 @@ await initPageRuntime(view, { newsPage });
     eva.activateSub?.(hashSub);
   } else if (
     hashSub &&
-    document.querySelector('.seg button[data-target="' + hashSub + '"]')
+    document.querySelector('.seg button[data-target="' + CSS.escape(hashSub) + '"]')
   ) {
     eva.activateSub?.(hashSub);
     if (!fromNav || !nav?.keepScroll) window.scrollTo(0, 0);

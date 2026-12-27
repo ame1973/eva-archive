@@ -43,6 +43,14 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
   }
   await page.keyboard.press('Escape');
 
+  await goto('/#search?q=Rei&type=news&sort=oldest&year=2025');
+  await page.waitForSelector('.searchhit');
+  ok(await page.inputValue('#search') === 'Rei' &&
+    await page.inputValue('#results [data-year]') === '2025' &&
+    await page.inputValue('#results [data-sort]') === 'oldest', 'shared search restores query and filters');
+  await page.click('#search');
+  await page.keyboard.press('Escape');
+
   /* A failed shard keeps the loaded results, marks the count
      incomplete, and is retried on the next query. */
   {
