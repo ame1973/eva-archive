@@ -112,6 +112,17 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   ok(true, 'detail search results appear');
   await page.keyboard.press('Escape');
 
+  await goto('/collab/fila-radio-eva-sneaker-line-20202025/');
+  const cover = page.locator('.detailcover img');
+  const imagePath = await cover.getAttribute('src');
+  await cover.click();
+  await page.waitForSelector('#lightbox:not([hidden])');
+  ok(
+    (await page.locator('#lbImg').getAttribute('src')) === imagePath.replace('/480/', '/1600/'),
+    'a stage gallery before the cover thumbnail preserves the clicked image',
+  );
+  await page.keyboard.press('Escape');
+
   /* ---- detail lightbox scope + sticky sidebar ----
      eva-28373 carries a multi-image gallery, so the cycle can be
      checked against the card's own images with sidebar thumbnails

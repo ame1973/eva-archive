@@ -126,16 +126,21 @@ export function openLightbox(img: HTMLImageElement): void {
   let list = Array.from(scope.querySelectorAll<HTMLImageElement>('img')).filter(
     (im) => im.getClientRects().length > 0 && !lbExcluded(im),
   );
-  /* Detail cover = first gallery image (Huan, 2026-12-17): the
-     top cover duplicates gallery image 1, so when a gallery is
-     present the cycle is the gallery only and clicking the top
-     cover opens it at index 0 instead of cycling the cover
-     twice. */
+  // Stage galleries may precede the cover's thumbnail in document order.
   const gallery = list.filter((im) => im.closest('.newsgallery'));
   let idx = Math.max(0, list.indexOf(img));
   if (gallery.length) {
-    idx = img.dataset.lbCover ? 0 : Math.max(0, gallery.indexOf(img));
     list = gallery;
+    if (img.dataset.lbCover) {
+      const cover = fullSrcOf(img);
+      idx = gallery.findIndex((entry) => fullSrcOf(entry) === cover);
+      if (idx < 0) {
+        list = [img, ...gallery];
+        idx = 0;
+      }
+    } else {
+      idx = Math.max(0, gallery.indexOf(img));
+    }
   }
   if (!list.length) list = [img];
   lbReturnFocus = document.activeElement;
