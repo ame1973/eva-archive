@@ -268,8 +268,9 @@ a.gotobtn:not(.ghost):active{background:var(--acc-press);color:#000}
 /* Inline SVG symbols replacing glyphs the webfonts do not cover
    (external-link arrow, flag, close): sized to the text, coloured
    by currentColor so they track every button state. */
-.extarrow,.inlineicon{width:.92em;height:.92em;vertical-align:-.1em;flex:0 0 auto}
-.extarrow{
+.newscard > .offlinks > a::after{content:""}
+.newscard > .offlinks > a::after,.extarrow,.inlineicon{width:.92em;height:.92em;vertical-align:-.1em;flex:0 0 auto}
+.newscard > .offlinks > a::after,.extarrow{
   display:inline-block;
   margin-left:.32em;
   background:currentColor;

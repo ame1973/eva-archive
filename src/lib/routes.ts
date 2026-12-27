@@ -101,7 +101,7 @@ export function slimHtml(html: string): string {
     .replace(/(<li>)<span>([^<]*)<\/span>/g, '$1$2')
     .replace(/(<a class="cardtitlelink"[^>]*>)<span>([^<]*)<\/span>/g, '$1$2')
     .replace(/(<p class="newsbody">)<span>([^<]*)<\/span>/g, '$1$2')
-    .replace(/(<h3>)<span>([^<]*)<\/span>/g, '$1$2')
+    .replace(/(<h3>|<h1 class="detailh1">)<span>([^<]*)<\/span>/g, '$1$2')
     .replace(/<h3 class="newshead">([\s\S]*?)<\/h3>/, '<h2 class="newshead minor">$1</h2>')
     .replace(/<h3>(<a class="cardtitlelink" href="[^"]*\/collab\/[^"]+"[^>]*>[\s\S]*?<\/a>)<\/h3>/g,
       '<h2 class="minor cardheading">$1</h2>');
@@ -340,7 +340,7 @@ export function renderDetail(
   ).replace(
       /* The detail card's first image is the page hero: lazy
          loading it only delays LCP. List cards keep lazy. */
-      ' loading="lazy" decoding="async"',
+      / loading="lazy"(?: decoding="async")?/,
       ' fetchpriority="high" decoding="async"',
     );
   const plainTitle = (text: string) => text.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();

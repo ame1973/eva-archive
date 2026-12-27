@@ -349,6 +349,13 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
       (await noJsPage.locator('.offlinks a').count()) >= 1,
       'no-JS detail source links present',
     );
+    ok(
+      await noJsPage.locator('.newscard > .offlinks > a').first().evaluate((link) => {
+        const arrow = getComputedStyle(link, '::after');
+        return arrow.content === '""' && arrow.maskImage.includes('image/svg+xml');
+      }),
+      'no-JS news sources display a decorative SVG arrow',
+    );
     await noJs.close();
   }
   return firstDetail;

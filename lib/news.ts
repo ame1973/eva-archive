@@ -298,7 +298,7 @@ export function newsCardHtml(r: NewsRecord, full = false, lang: Lang = DEFAULT_L
         srcs
           .map(
             (s, i) =>
-              `<a class="offbtn${i === 0 ? ' primary' : ''}" href="${esc(s.href)}" target="_blank" rel="noopener"><span data-i18n="nw.readOriginal">Read original</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''} ↗</a>`,
+              `<a class="offbtn${i === 0 ? ' primary' : ''}" href="${esc(s.href)}" target="_blank" rel="noopener"><span data-i18n="nw.readOriginal">Read original</span> · ${esc(s.label)}${s.publishedAt ? ` · ${esc(s.publishedAt)}` : ''}</a>`,
           )
           .join('') +
         '</div>',
