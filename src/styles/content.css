@@ -558,7 +558,7 @@ body.has-sub .bmtoast{bottom:calc(124px + var(--safe-b))}
 .bmgroup{font-family:var(--mono);color:var(--acc2);letter-spacing:.14em;font-size:14px;margin:26px 0 10px}
 .bmlist{display:grid;gap:12px}
 @media(min-width:861px){.bmlist{grid-template-columns:1fr 1fr}}
-.bmitem{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);
+.bmitem{display:flex;min-width:0;overflow-wrap:anywhere;gap:14px;background:var(--card);border:1px solid var(--line);
   clip-path:var(--cut-sm);padding:12px;align-items:flex-start}
 .bmitem img{width:112px;aspect-ratio:16/9;object-fit:cover;flex:0 0 auto;border-bottom:3px solid var(--acc)}
 .bmitem .tx{flex:1;min-width:0}

@@ -331,6 +331,10 @@ export async function checkArchives({ page, goto, ok }) {
   await page.press('.folder-input', 'Enter');
   await page.selectOption('.folder-select', 'Research');
   ok(await page.locator('.bmitem').count() === 1, 'folder filter retains its bookmark');
+  await page.setViewportSize({ width: 390, height: 844 });
+  ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
+    'bookmark folder controls fit the mobile viewport');
+  await page.setViewportSize({ width: 1280, height: 900 });
   const downloadPromise = page.waitForEvent('download', { timeout: 10000 });
   await page.evaluate(() => {
     const btn = [...document.querySelectorAll('button')].find((b) =>
