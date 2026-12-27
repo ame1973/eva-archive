@@ -1,84 +1,169 @@
 {
- "id": "eva-7292",
- "publishedAt": "2019-10-31",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/7292",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-10-31"
+  "id": "eva-7292",
+  "publishedAt": "2019-10-31",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-11-01",
+    "end": "2019-11-30"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/7292",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-10-31"
+    }
+  ],
+  "category": "event",
+  "regions": [
+    "jp"
+  ],
+  "search": "EVANGELION STORE TOKYO-01 HAKATA 博多 8周年記念フェア 8周年おめでとうフェア ポストカード 手ぬぐい ゆるしと Yurushito 缶バッジ アクリルスマホスタンド |cat.news",
+  "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ab755d8e59529ba3380683172d9a7966.webp",
+  "link": "https://www.eva-info.jp/7292",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 10 月 31 日",
+      "2019 年 10 月 31 日",
+      "2019 年 10 月 31 日",
+      "31 Oct 2019",
+      "2019年10月31日",
+      "2019년 10월 31일",
+      "31 oct 2019",
+      "31 oct. 2019"
+    ],
+    "t": [
+      "明日開始！EVANGELION STORE TOKYO-01 8 周年紀念展銷詳情",
+      "明日開始！EVANGELION STORE TOKYO-01 8 周年紀念展銷詳情",
+      "明日开始！EVANGELION STORE TOKYO-01 8 周年纪念展销详情",
+      "Starting Tomorrow: Evangelion Store Tokyo-01 8th Anniversary Fair Details",
+      "いよいよ明日から！EVANGELION STORE TOKYO-01　8周年記念フェア詳細！",
+      "내일부터! EVANGELION STORE TOKYO-01 8주년 기념 페어 상세",
+      "Desde mañana: detalles de la feria del 8.º aniversario de Evangelion Store Tokyo-01",
+      "Dès demain : détails de la foire du 8e anniversaire d'Evangelion Store Tokyo-01"
+    ],
+    "short": [
+      "EVANGELION STORE TOKYO-01 8 周年紀念展銷於 2019 年 11 月 1 日至 30 日舉行，博多 EVA STORE 同時舉行「8 周年恭喜展銷」。",
+      "EVANGELION STORE TOKYO-01 8 周年紀念展銷於 2019 年 11 月 1 日至 30 日舉行，博多 EVA STORE 同時舉行「8 周年恭喜展銷」。",
+      "EVANGELION STORE TOKYO-01 8 周年纪念展销于 2019 年 11 月 1 日至 30 日举行，博多 EVA STORE 同时举行“8 周年恭喜展销”。",
+      "The Evangelion Store Tokyo-01 eighth-anniversary fair ran 1–30 November 2019, with Hakata Eva Store holding a congratulatory fair at the same time.",
+      "EVANGELION STORE TOKYO-01の8周年記念フェアが2019年11月1日～30日に開催され、博多EVA STOREでも「8周年おめでとうフェア」を同時開催した。",
+      "EVANGELION STORE TOKYO-01 8주년 기념 페어가 2019년 11월 1~30일 개최되고 하카타 에바 스토어에서도 '8주년 축하 페어'를 동시 개최했다.",
+      "La feria del octavo aniversario de Evangelion Store Tokyo-01 se celebró del 1 al 30 de noviembre de 2019, con feria de felicitación simultánea en Hakata.",
+      "La foire du huitième anniversaire d'Evangelion Store Tokyo-01 s'est tenue du 1er au 30 novembre 2019, avec foire de félicitations simultanée à Hakata."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 8 周年紀念展銷於 2019 年 11 月 1 日（星期五）至 11 月 30 日（星期六）舉行，EVANGELION STORE HAKATA（博多）同時舉行「8 周年恭喜展銷」。</p><h4>詳情</h4><p>展銷期間每消費 1,000 日圓（含稅）隨機贈送原創明信卡一張（全 7 種），款式不可選擇。2019 年 11 月 23 日（星期六、公眾假期）於 TOKYO-01 購物者先到先得獲贈 8 周年紀念手拭巾（線描人物圖案），送完即止，此贈品僅限 TOKYO-01。8 周年紀念商品 11 月 1 日發售（到店後開始販售），包括浮雕風文件夾、馬克杯、襟章收藏（全 10 種）、T 恤（M、L、XL）、壓克力手機座（全 5 種），以及 Yurushito（ゆるしと）8 周年浮雕風文件夾；11 月下旬亦計劃推出新商品。圖片僅供參考，特典與商品數量有限，規格可能未預告變更。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 8 周年紀念展銷於 2019 年 11 月 1 日（星期五）至 11 月 30 日（星期六）舉行，EVANGELION STORE HAKATA（博多）同時舉行「8 周年恭喜展銷」。</p><h4>詳情</h4><p>展銷期間每消費 1,000 日圓（含稅）隨機贈送原創明信卡一張（全 7 種），款式不可選擇。2019 年 11 月 23 日（星期六、公眾假期）於 TOKYO-01 購物者先到先得獲贈 8 周年紀念手拭巾（線描人物圖案），送完即止，此贈品僅限 TOKYO-01。8 周年紀念商品 11 月 1 日發售（到店後開始販售），包括浮雕風文件夾、馬克杯、襟章收藏（全 10 種）、T 恤（M、L、XL）、壓克力手機座（全 5 種），以及 Yurushito（ゆるしと）8 周年浮雕風文件夾；11 月下旬亦計劃推出新商品。圖片僅供參考，特典與商品數量有限，規格可能未預告變更。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 8 周年纪念展销于 2019 年 11 月 1 日（星期五）至 11 月 30 日（星期六）举行，EVANGELION STORE HAKATA（博多）同时举行“8 周年恭喜展销”。</p><h4>详情</h4><p>展销期间每消费 1,000 日圆（含税）随机赠送原创明信卡一张（全 7 种），款式不可选择。2019 年 11 月 23 日（星期六、公众假期）于 TOKYO-01 购物者先到先得获赠 8 周年纪念手拭巾（线描人物图案），送完即止，此赠品仅限 TOKYO-01。8 周年纪念商品 11 月 1 日发售（到店后开始贩售），包括浮雕风文件夹、马克杯、襟章收藏（全 10 种）、T 恤（M、L、XL）、压克力手机座（全 5 种），以及 Yurushito（ゆるしと）8 周年浮雕风文件夹；11 月下旬亦计划推出新商品。图片仅供参考，特典与商品数量有限，规格可能未预告变更。</p>",
+      "<h4>Overview</h4><p>The Evangelion Store Tokyo-01 eighth-anniversary fair ran from Friday 1 to Saturday 30 November 2019, with Evangelion Store Hakata holding an eighth-anniversary congratulatory fair at the same time.</p><h4>Details</h4><p>During the fair, one original postcard (seven designs, random, no choice) was given for every ¥1,000 including tax spent. Shoppers at Tokyo-01 on Saturday 23 November 2019 (public holiday) received an eighth-anniversary tenugui hand towel with line-art characters first-come while stocks lasted; this gift was Tokyo-01 only. Eighth-anniversary goods went on sale 1 November (as they arrived in store): embossed-style clear file, mug, can-badge collection (ten designs), T-shirt (M, L, XL), acrylic smartphone stands (five designs) and a Yurushito eighth-anniversary embossed-style clear file; more new goods were planned for late November. Images were for reference, gifts and goods were limited, and specifications could change without notice.</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01の8周年記念フェアが2019年11月1日（金）～11月30日（土）に開催され、EVANGELION STORE HAKATA（博多）でも「8周年おめでとうフェア」が同時開催された。</p><h4>詳細</h4><p>期間中、税込1,000円お買い上げごとにオリジナルポストカード（全7種）をランダムで1枚プレゼントし、絵柄は選べなかった。2019年11月23日（土・祝）にTOKYO-01で商品を購入した人には線画キャラクターの8周年記念手ぬぐいを先着でプレゼントし、なくなり次第終了、この特典はTOKYO-01のみの実施だった。8周年記念商品は11月1日発売（店頭到着次第販売開始）で、エンボス風クリアファイル、マグカップ、缶バッジコレクション（全10種）、Tシャツ（M、L、XL）、アクリルスマホスタンド（全5種）、ゆるしと8周年記念エンボス風クリアファイル。11月下旬にも新商品発売が予定されていた。画像はイメージで、特典・商品は数量限定、仕様・内容は予告なく変更される場合があった。</p>",
+      "<h4>개요</h4><p>EVANGELION STORE TOKYO-01 8주년 기념 페어가 2019년 11월 1일(금)~11월 30일(토) 개최되고 EVANGELION STORE HAKATA(하카타)에서도 '8주년 축하 페어'가 동시 개최됐다.</p><h4>상세</h4><p>기간 중 세금 포함 1,000엔 구매마다 오리지널 엽서(전 7종) 1장을 무작위로 증정했고 디자인은 선택할 수 없었다. 2019년 11월 23일(토·공휴일) TOKYO-01에서 상품을 구매한 사람에게는 선화 캐릭터 8주년 기념 손수건을 선착순 증정했고 소진 시 종료됐으며 이 특전은 TOKYO-01 한정이었다. 8주년 기념 상품은 11월 1일 발매(입고 즉시 판매 시작)로 엠보싱풍 클리어 파일, 머그컵, 캔배지 컬렉션(전 10종), 티셔츠(M, L, XL), 아크릴 스마트폰 스탠드(전 5종), Yurushito(ゆるしと) 8주년 엠보싱풍 클리어 파일이었다. 11월 하순에도 신상품 발매가 예정돼 있었다. 이미지는 참고용이고 특전·상품은 수량 한정이며 사양은 예고 없이 변경될 수 있었다.</p>",
+      "<h4>Resumen</h4><p>La feria del octavo aniversario de Evangelion Store Tokyo-01 se celebró del viernes 1 al sábado 30 de noviembre de 2019, con feria de felicitación simultánea en Evangelion Store Hakata.</p><h4>Detalles</h4><p>Durante la feria se regalaba una postal original (siete diseños, al azar, sin elección) por cada 1.000 yenes con impuestos. Quienes compraran en Tokyo-01 el sábado 23 de noviembre de 2019 (festivo) recibían una toalla tenugui del octavo aniversario con personajes en línea, por orden de llegada hasta agotar existencias, solo en Tokyo-01. Los productos del aniversario salieron el 1 de noviembre (al llegar a tienda): carpeta transparente estilo relieve, taza, colección de chapas (diez diseños), camiseta (M, L, XL), soportes acrílicos para móvil (cinco diseños) y carpeta Yurushito de aniversario; se planeaban más productos a finales de noviembre. Imágenes de referencia, regalos y productos limitados, especificaciones sujetas a cambio sin aviso.</p>",
+      "<h4>Aperçu</h4><p>La foire du huitième anniversaire d'Evangelion Store Tokyo-01 s'est tenue du vendredi 1er au samedi 30 novembre 2019, avec foire de félicitations simultanée à Evangelion Store Hakata.</p><h4>Détails</h4><p>Pendant la foire, une carte postale originale (sept motifs, aléatoire, sans choix) était offerte par tranche de 1 000 yens TTC. Les acheteurs à Tokyo-01 le samedi 23 novembre 2019 (jour férié) recevaient une serviette tenugui du huitième anniversaire aux personnages en trait, dans la limite des stocks, uniquement à Tokyo-01. Les produits anniversaire sont sortis le 1er novembre (dès arrivée en magasin) : pochette transparente effet relief, mug, collection de badges (dix motifs), T-shirt (M, L, XL), supports acryliques pour smartphone (cinq motifs) et pochette Yurushito anniversaire ; d'autres produits étaient prévus fin novembre. Images de référence, cadeaux et produits limités, spécifications modifiables sans préavis.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE TOKYO-01 8 周年紀念展銷於 2019 年 11 月 1 日至 30 日舉行，博多 EVA STORE 同時舉行「8 周年恭喜展銷」。",
+      "EVANGELION STORE TOKYO-01 8 周年紀念展銷於 2019 年 11 月 1 日至 30 日舉行，博多 EVA STORE 同時舉行「8 周年恭喜展銷」。",
+      "EVANGELION STORE TOKYO-01 8 周年纪念展销于 2019 年 11 月 1 日至 30 日举行，博多 EVA STORE 同时举行“8 周年恭喜展销”。",
+      "The Evangelion Store Tokyo-01 eighth-anniversary fair ran 1–30 November 2019, with Hakata Eva Store holding a congratulatory fair at the same time.",
+      "EVANGELION STORE TOKYO-01の8周年記念フェアが2019年11月1日～30日に開催され、博多EVA STOREでも「8周年おめでとうフェア」を同時開催した。",
+      "EVANGELION STORE TOKYO-01 8주년 기념 페어가 2019년 11월 1~30일 개최되고 하카타 에바 스토어에서도 '8주년 축하 페어'를 동시 개최했다.",
+      "La feria del octavo aniversario de Evangelion Store Tokyo-01 se celebró del 1 al 30 de noviembre de 2019, con feria de felicitación simultánea en Hakata.",
+      "La foire du huitième anniversaire d'Evangelion Store Tokyo-01 s'est tenue du 1er au 30 novembre 2019, avec foire de félicitations simultanée à Hakata."
+    ],
+    "p1": [
+      "期間：2019 年 11 月 1 日至 30 日",
+      "期間：2019 年 11 月 1 日至 30 日",
+      "期间：2019 年 11 月 1 日至 30 日",
+      "Period: 1–30 November 2019",
+      "期間：2019年11月1日～30日",
+      "기간: 2019년 11월 1~30일",
+      "Periodo: 1–30 de noviembre de 2019",
+      "Période : 1er–30 novembre 2019"
+    ],
+    "p2": [
+      "地點：EVANGELION STORE TOKYO-01 及 HAKATA（博多）",
+      "地點：EVANGELION STORE TOKYO-01 及 HAKATA（博多）",
+      "地点：EVANGELION STORE TOKYO-01 及 HAKATA（博多）",
+      "Venues: Evangelion Store Tokyo-01 and Hakata",
+      "場所：EVANGELION STORE TOKYO-01とHAKATA（博多）",
+      "장소: EVANGELION STORE TOKYO-01과 HAKATA(하카타)",
+      "Lugares: Evangelion Store Tokyo-01 y Hakata",
+      "Lieux : Evangelion Store Tokyo-01 et Hakata"
+    ],
+    "gal1": [
+      "8 周年展銷原創明信卡全 7 種",
+      "8 周年展銷原創明信卡全 7 種",
+      "8 周年展销原创明信卡全 7 种",
+      "Eighth-anniversary fair original postcards, seven designs",
+      "8周年フェアオリジナルポストカード全7種",
+      "8주년 페어 오리지널 엽서 전 7종",
+      "Postales originales de la feria del octavo aniversario, siete diseños",
+      "Cartes postales originales de la foire, sept motifs"
+    ],
+    "gal2": [
+      "8 周年紀念手拭巾線描人物圖案",
+      "8 周年紀念手拭巾線描人物圖案",
+      "8 周年纪念手拭巾线描人物图案",
+      "Eighth-anniversary tenugui towel with line-art characters",
+      "8周年記念手ぬぐい線画キャラクター柄",
+      "8주년 기념 손수건 선화 캐릭터 무늬",
+      "Toalla tenugui del octavo aniversario con personajes en línea",
+      "Serviette tenugui du huitième anniversaire aux personnages en trait"
+    ],
+    "gal3": [
+      "8 周年紀念商品：文件夾、馬克杯、襟章、T 恤與手機座",
+      "8 周年紀念商品：文件夾、馬克杯、襟章、T 恤與手機座",
+      "8 周年纪念商品：文件夹、马克杯、襟章、T 恤与手机座",
+      "Eighth-anniversary goods: clear file, mug, badges, T-shirt and smartphone stands",
+      "8周年記念商品：クリアファイル、マグカップ、缶バッジ、Tシャツ、スマホスタンド",
+      "8주년 기념 상품: 클리어 파일, 머그컵, 캔배지, 티셔츠, 스마트폰 스탠드",
+      "Productos del octavo aniversario: carpeta, taza, chapas, camiseta y soportes",
+      "Produits du huitième anniversaire : pochette, mug, badges, T-shirt et supports"
+    ],
+    "gal4": [
+      "Yurushito 8 周年浮雕風文件夾蜜蜂圖案",
+      "Yurushito 8 周年浮雕風文件夾蜜蜂圖案",
+      "Yurushito 8 周年浮雕风文件夹蜜蜂图案",
+      "Yurushito eighth-anniversary embossed-style clear file with bee design",
+      "ゆるしと8周年エンボス風クリアファイル蜂柄",
+      "Yurushito 8주년 엠보싱풍 클리어 파일 벌 무늬",
+      "Carpeta Yurushito del octavo aniversario con diseño de abeja",
+      "Pochette Yurushito du huitième anniversaire au motif abeille"
+    ],
+    "alt": [
+      "EVANGELION STORE TOKYO-01 8 周年紀念展銷主視覺與商品",
+      "EVANGELION STORE TOKYO-01 8 周年紀念展銷主視覺與商品",
+      "EVANGELION STORE TOKYO-01 8 周年纪念展销主视觉与商品",
+      "Evangelion Store Tokyo-01 eighth-anniversary fair key visual and goods",
+      "EVANGELION STORE TOKYO-01 8周年記念フェアのキービジュアルと商品",
+      "EVANGELION STORE TOKYO-01 8주년 기념 페어 키 비주얼과 상품",
+      "Imagen principal y productos de la feria del octavo aniversario de Tokyo-01",
+      "Visuel principal et produits de la foire du huitième anniversaire Tokyo-01"
+    ]
+  },
+  "updatedAt": "2026-12-27",
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f1aa7038b64629dfdd9ad7373aba4146.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a8f4523bd83a3cbe7494749809090a8e.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-afb5a9e38761b16fa608bd33ba8af644.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fb5618737b2ef55d8708d4eb452bac5d.webp",
+      "altKey": "gal4"
+    }
+  ],
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true
   }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "明日開始！EVANGELION STORE TOKYO-01 8 周年紀念展銷詳情 Starting Tomorrow: Evangelion Store Tokyo-01 8th Anniversary Fair Details いよいよ明日から！EVANGELION STORE TOKYO-01　8周年記念フェア詳細！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/7292",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 10 月 31 日",
-   "2019 年 10 月 31 日",
-   "2019 年 10 月 31 日",
-   "31 Oct 2019",
-   "2019年10月31日",
-   "2019년 10월 31일",
-   "31 oct 2019",
-   "31 oct. 2019"
-  ],
-  "t": [
-   "明日開始！EVANGELION STORE TOKYO-01 8 周年紀念展銷詳情",
-   "明日開始！EVANGELION STORE TOKYO-01 8 周年紀念展銷詳情",
-   "明日开始！EVANGELION STORE TOKYO-01 8 周年纪念展销详情",
-   "Starting Tomorrow: Evangelion Store Tokyo-01 8th Anniversary Fair Details",
-   "いよいよ明日から！EVANGELION STORE TOKYO-01　8周年記念フェア詳細！",
-   "내일부터! EVANGELION STORE TOKYO-01 8주년 기념 페어 상세",
-   "Desde mañana: detalles de la feria del 8.º aniversario de Evangelion Store Tokyo-01",
-   "Dès demain : détails de la foire du 8e anniversaire d'Evangelion Store Tokyo-01"
-  ],
-  "short": [
-   "EVANGELION STORE TOKYO-01 8 周年紀念展銷 11 月 1 日至 30 日舉行，博多 EVA STORE 同時舉行「8 周年恭喜展銷」。",
-   "EVANGELION STORE TOKYO-01 8 周年紀念展銷 11 月 1 日至 30 日舉行，博多 EVA STORE 同時舉行「8 周年恭喜展銷」。",
-   "EVANGELION STORE TOKYO-01 8 周年纪念展销 11 月 1 日至 30 日举行，博多 EVA STORE 同时举行「8 周年恭喜展销」。",
-   "The Evangelion Store Tokyo-01 eighth-anniversary fair ran 1–30 November, with Hakata Eva Store holding a congratulatory fair at the same time.",
-   "EVANGELION STORE TOKYO-01の8周年記念フェアが11月1日～30日に開催され、博多EVA STOREでも「8周年おめでとうフェア」を同時開催した。",
-   "EVANGELION STORE TOKYO-01 8주년 기념 페어가 11월 1~30일 개최되고 하카타 에바 스토어에서도 '8주년 축하 페어'를 동시 개최했다.",
-   "La feria del octavo aniversario de Evangelion Store Tokyo-01 se celebró del 1 al 30 de noviembre, con feria de felicitación simultánea en Hakata.",
-   "La foire du huitième anniversaire d'Evangelion Store Tokyo-01 s'est tenue du 1er au 30 novembre, avec foire de félicitations simultanée à Hakata."
-  ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 8 周年紀念展銷 11 月 1 日至 30 日舉行，博多 EVA STORE 同時舉行「8 周年恭喜展銷」。</p><h4>詳情</h4><p>期間內每消費 1,000 日圓含稅隨機送原創明信卡一張（全 7 種），款式不可選擇。11 月 23 日於 TOKYO-01 購物者先到先得獲贈 8 周年紀念手拭巾，送完即止。8 周年紀念商品包括浮雕風文件夾、馬克杯、襟章收藏（全 10 種）、T 恤（M、L、XL）、壓克力手機座（全 5 種）及 Yurushito（ゆるしと）浮雕風文件夾等，11 月 1 日發售，11 月下旬亦計劃推出新商品。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 8 周年紀念展銷 11 月 1 日至 30 日舉行，博多 EVA STORE 同時舉行「8 周年恭喜展銷」。</p><h4>詳情</h4><p>期間內每消費 1,000 日圓含稅隨機送原創明信卡一張（全 7 種），款式不可選擇。11 月 23 日於 TOKYO-01 購物者先到先得獲贈 8 周年紀念手拭巾，送完即止。8 周年紀念商品包括浮雕風文件夾、馬克杯、襟章收藏（全 10 種）、T 恤（M、L、XL）、壓克力手機座（全 5 種）及 Yurushito（ゆるしと）浮雕風文件夾等，11 月 1 日發售，11 月下旬亦計劃推出新商品。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 8 周年纪念展销 11 月 1 日至 30 日举行，博多 EVA STORE 同时举行「8 周年恭喜展销」。</p><h4>详情</h4><p>期间内每消费 1,000 日元含税随机送原创明信片一张（全 7 种），款式不可选择。11 月 23 日于 TOKYO-01 购物者先到先得获赠 8 周年纪念手拭巾，送完即止。8 周年纪念商品包括浮雕风文件夹、马克杯、襟章收藏（全 10 种）、T 恤（M、L、XL）、亚克力手机座（全 5 种）及 Yurushito（ゆるしと）浮雕风文件夹等，11 月 1 日发售，11 月下旬亦计划推出新商品。</p>",
-   "<h4>Overview</h4><p>The Evangelion Store Tokyo-01 eighth-anniversary fair ran 1–30 November, with Hakata Eva Store holding a congratulatory fair at the same time.</p><h4>Details</h4><p>One random original postcard (seven designs) was given per ¥1,000 spent including tax. On 23 November, Tokyo-01 shoppers received an eighth-anniversary tenugui towel first-come, while stocks lasted. Anniversary goods included embossed-style clear files, a mug, badge collection (10 designs), T-shirts (M/L/XL), acrylic smartphone stands (five designs) and a Yurushito（ゆるしと） clear file, released 1 November with more planned for late November.</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01の8周年記念フェアが11月1日～30日に開催され、博多EVA STOREでも「8周年おめでとうフェア」を同時開催した。</p><h4>詳細</h4><p>期間中、税込1,000円ごとにオリジナルポストカード（全7種）をランダムで1枚進呈。11月23日にTOKYO-01で購入した来店者には先着で8周年記念手ぬぐいをプレゼントし、なくなり次第終了。記念商品はエンボス風クリアファイル、マグカップ、缶バッチコレクション（全10種）、Tシャツ（M、L、XL）、アクリルスマホスタンド（全5種）、ゆるしとクリアファイルなどで11月1日発売、11月下旬にも新商品が予定された。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE TOKYO-01 8주년 기념 페어가 11월 1~30일 개최되고 하카타 에바 스토어에서도 '8주년 축하 페어'를 동시 개최했다.</p><h4>상세</h4><p>기간 중 세금 포함 1,000엔마다 오리지널 엽서(전 7종)를 무작위 1장 증정했다. 11월 23일 TOKYO-01 구매자에게는 선착순으로 8주년 기념 테누구이를 선물하고 소진 시 종료됐다. 기념 상품은 엠보스풍 클리어 파일, 머그컵, 캔배지 컬렉션(전 10종), 티셔츠(M, L, XL), 아크릴 스마트폰 스탠드(전 5종), Yurushito（ゆるしと） 클리어 파일 등으로 11월 1일 발매, 11월 하순에도 신상품이 예정됐다.</p>",
-   "<h4>Resumen</h4><p>La feria del octavo aniversario de Evangelion Store Tokyo-01 se celebró del 1 al 30 de noviembre, con feria de felicitación simultánea en Hakata.</p><h4>Detalles</h4><p>Una postal original aleatoria (siete diseños) por cada 1.000 yenes con impuestos. El 23 de noviembre, compradores de Tokyo-01 recibieron una toalla tenugui del aniversario por orden de llegada. Productos: carpetas transparentes en relieve, taza, colección de chapas (10 diseños), camisetas (M/L/XL), soportes acrílicos (cinco diseños) y carpeta Yurushito（ゆるしと）, desde el 1 de noviembre con más a finales de mes.</p>",
-   "<h4>Aperçu</h4><p>La foire du huitième anniversaire d'Evangelion Store Tokyo-01 s'est tenue du 1er au 30 novembre, avec foire de félicitations simultanée à Hakata.</p><h4>Détails</h4><p>Une carte postale originale aléatoire (sept modèles) par tranche de 1 000 yens TTC. Le 23 novembre, les acheteurs de Tokyo-01 recevaient une serviette tenugui d'anniversaire dans l'ordre d'arrivée. Produits : pochettes transparentes en relief, mug, badges (10 modèles), T-shirts (M/L/XL), supports smartphone acryliques (cinq modèles) et pochette Yurushito（ゆるしと）, dès le 1er novembre avec d'autres fin novembre.</p>"
-  ],
-  "d": [
-   "EVANGELION STORE TOKYO-01 8 周年紀念展銷 11 月 1 日至 30 日舉行，博多 EVA STORE 同時舉行「8 周年恭喜展銷」。",
-   "EVANGELION STORE TOKYO-01 8 周年紀念展銷 11 月 1 日至 30 日舉行，博多 EVA STORE 同時舉行「8 周年恭喜展銷」。",
-   "EVANGELION STORE TOKYO-01 8 周年纪念展销 11 月 1 日至 30 日举行，博多 EVA STORE 同时举行「8 周年恭喜展销」。",
-   "The Evangelion Store Tokyo-01 eighth-anniversary fair ran 1–30 November, with Hakata Eva Store holding a congratulatory fair at the same time.",
-   "EVANGELION STORE TOKYO-01の8周年記念フェアが11月1日～30日に開催され、博多EVA STOREでも「8周年おめでとうフェア」を同時開催した。",
-   "EVANGELION STORE TOKYO-01 8주년 기념 페어가 11월 1~30일 개최되고 하카타 에바 스토어에서도 '8주년 축하 페어'를 동시 개최했다.",
-   "La feria del octavo aniversario de Evangelion Store Tokyo-01 se celebró del 1 al 30 de noviembre, con feria de felicitación simultánea en Hakata.",
-   "La foire du huitième anniversaire d'Evangelion Store Tokyo-01 s'est tenue du 1er au 30 novembre, avec foire de félicitations simultanée à Hakata."
-  ],
-  "p1": [
-   "日期／期間：2019-10-31",
-   "日期／期間：2019-10-31",
-   "日期／期间：2019-10-31",
-   "Date / Period: 2019-10-31",
-   "日付・期間：2019-10-31",
-   "날짜·기간：2019-10-31",
-   "Fecha / periodo: 2019-10-31",
-   "Date / période: 2019-10-31"
-  ]
- },
- "updatedAt": "2026-12-24"
 }

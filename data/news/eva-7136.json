@@ -1,83 +1,761 @@
 {
- "id": "eva-7136",
- "publishedAt": "2019-10-18",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/7136",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-10-18"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA INFO 官方活動報告「箱根湯本福音戰士觀光」 Eva Info Official Event Report: Evangelion Sightseeing in Hakone-Yumoto エヴァインフォ公式イベントレポート「箱根湯本エヴァ観光」|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/7136",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 10 月 18 日",
-   "2019 年 10 月 18 日",
-   "2019 年 10 月 18 日",
-   "18 Oct 2019",
-   "2019年10月18日",
-   "2019년 10월 18일",
-   "18 oct 2019",
-   "18 oct. 2019"
+  "id": "eva-7136",
+  "publishedAt": "2019-10-18",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/7136",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-10-18"
+    }
   ],
-  "t": [
-   "EVA INFO 官方活動報告「箱根湯本福音戰士觀光」",
-   "EVA INFO 官方活動報告「箱根湯本福音戰士觀光」",
-   "EVA INFO 官方活动报告「箱根汤本福音战士观光」",
-   "Eva Info Official Event Report: Evangelion Sightseeing in Hakone-Yumoto",
-   "エヴァインフォ公式イベントレポート「箱根湯本エヴァ観光」",
-   "에바 인포 공식 행사 리포트 '하코네유모토 에바 관광'",
-   "Informe oficial de Eva Info: turismo Evangelion en Hakone-Yumoto",
-   "Rapport officiel Eva Info : tourisme Evangelion à Hakone-Yumoto"
+  "category": "official",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVA INFO 官方記者野呂陽菜的箱根報告後篇：離開箱根湯本えゔぁ屋後，乘箱根登山電車與纜車前往強羅、早雲山，沿途對照「箱根補完地圖」重溫劇中風景。",
-   "EVA INFO 官方記者野呂陽菜嘅箱根報告後篇：離開箱根湯本えゔぁ屋後，乘箱根登山電車同纜車前往強羅、早雲山，沿途對照「箱根補完地圖」重溫劇中風景。",
-   "EVA INFO 官方记者野吕阳菜的箱根报告后篇：离开箱根汤本えゔぁ屋后，乘箱根登山电车与缆车前往强罗、早云山，沿途对照「箱根补完地图」重温剧中风景。",
-   "Official Eva Info reporter Hina Noro's Hakone report continued: leaving Hakone-Yumoto Eva-ya, she rode the Hakone Tozan train and cable car to Gora and Sounzan, matching scenes to the Hakone Completion Map.",
-   "公式レポーター野呂陽菜による箱根レポート後編で、箱根湯本えゔぁ屋を後に箱根登山電車とケーブルカーで強羅・早雲山へ向かい、「箱根補完マップ」を見ながら劇中風景を辿った。",
-   "공식 리포터 노로 히나의 하코네 리포트 후편으로, 하코네유모토 에바야를 떠나 하코네 등산전차와 케이블카로 고라·소운잔으로 향하며 하코네 보완 지도를 보며 극중 풍경을 따라갔다.",
-   "La reportera oficial Hina Noro continuó su informe de Hakone: tras Hakone-Yumoto Eva-ya, tomó el tren y funicular de Hakone Tozan a Gora y Sounzan siguiendo el mapa de complementación.",
-   "La reporter officielle Hina Noro a poursuivi son reportage à Hakone : après Hakone-Yumoto Eva-ya, train et funiculaire Hakone Tozan vers Gora et Sounzan en suivant la carte de complémentation."
+  "search": "箱根湯本エヴァ観光 野呂陽菜 箱根補完マップ 強羅 早雲山 仙石原 公時神社 LAWSON 桃源台 芦ノ湖 箱根神社 ゆるしと Yurushito Hakone |cat.news",
+  "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d75e6dcfc3589819e3f4c24442616c69.webp",
+  "link": "https://www.eva-info.jp/7136",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 10 月 18 日",
+      "2019 年 10 月 18 日",
+      "2019 年 10 月 18 日",
+      "18 Oct 2019",
+      "2019年10月18日",
+      "2019년 10월 18일",
+      "18 oct 2019",
+      "18 oct. 2019"
+    ],
+    "t": [
+      "EVA INFO 官方活動報告「箱根湯本福音戰士觀光」",
+      "EVA INFO 官方活動報告「箱根湯本福音戰士觀光」",
+      "EVA INFO 官方活动报告“箱根汤本福音战士观光”",
+      "Eva Info Official Event Report: Evangelion Sightseeing in Hakone-Yumoto",
+      "エヴァインフォ公式イベントレポート「箱根湯本エヴァ観光」",
+      "에바 인포 공식 행사 리포트 '하코네유모토 에바 관광'",
+      "Informe oficial de Eva Info: turismo Evangelion en Hakone-Yumoto",
+      "Rapport officiel Eva Info : tourisme Evangelion à Hakone-Yumoto"
+    ],
+    "short": [
+      "EVA INFO 官方記者野呂陽菜的箱根報告後篇（2019 年 10 月 18 日）：離開箱根湯本えゔぁ屋後，乘箱根登山電車與纜車前往強羅、早雲山，再到仙石原、桃源台乘海賊船橫渡蘆之湖，最後參拜箱根神社。",
+      "EVA INFO 官方記者野呂陽菜的箱根報告後篇（2019 年 10 月 18 日）：離開箱根湯本えゔぁ屋後，乘箱根登山電車與纜車前往強羅、早雲山，再到仙石原、桃源台乘海賊船橫渡蘆之湖，最後參拜箱根神社。",
+      "EVA INFO 官方记者野吕阳菜的箱根报告后篇（2019 年 10 月 18 日）：离开箱根汤本えゔぁ屋后，乘箱根登山电车与缆车前往强罗、早云山，再到仙石原、桃源台乘海贼船横渡芦之湖，最后参拜箱根神社。",
+      "Official Eva Info reporter Hina Noro's Hakone report, part two (18 October 2019): leaving Hakone-Yumoto Eva-ya, she rode the Hakone Tozan train and cable car to Gora and Sounzan, continued to Sengokuhara and Togendai, crossed Lake Ashi by pirate ship and ended at Hakone Shrine.",
+      "公式レポーター野呂陽菜による箱根レポート後編（2019年10月18日）で、箱根湯本えゔぁ屋を後に箱根登山電車とケーブルカーで強羅・早雲山へ、仙石原・桃源台から海賊船で芦ノ湖を渡り、最後に箱根神社を参拝した。",
+      "공식 리포터 노로 히나의 하코네 리포트 후편(2019년 10월 18일)으로, 하코네유모토 에바야를 떠나 하코네 등산전차와 케이블카로 고라·소운잔, 센고쿠하라·토겐다이를 거쳐 해적선으로 아시노호를 건너 하코네 신사를 참배했다.",
+      "Segunda parte del informe de Hakone de la reportera oficial Hina Noro (18 de octubre de 2019): tras Hakone-Yumoto Eva-ya, tren y funicular Hakone Tozan a Gora y Sounzan, Sengokuhara y Togendai, barco pirata por el lago Ashi y santuario Hakone.",
+      "Deuxième partie du reportage à Hakone de la reporter officielle Hina Noro (18 octobre 2019) : après Hakone-Yumoto Eva-ya, train et funiculaire Hakone Tozan vers Gora et Sounzan, Sengokuhara et Togendai, bateau pirate sur le lac Ashi et sanctuaire Hakone."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜的箱根報告後篇於 2019 年 10 月 18 日（星期五）刊出，承接前篇的箱根湯本えゔぁ屋（Eva-ya，EVANGELION STORE 箱根店）。一行離開店舖，由箱根湯本站乘箱根登山電車出發，沿途對照曾在箱根派發的「箱根補完地圖」與吉祥物 Yurushito（ゆるしと）商量行程；登山電車在《福音戰士新劇場版：序》中曾短暫登場。抵達強羅站後轉乘箱根登山纜車前往早雲山站，車窗外可見繡球花與山間綠意。</p><h4>詳情</h4><p>原定在早雲山轉乘箱根空中纜車，但當日因梅雨天氣停運，雲霧濃重，連纜車本身亦看不見，未能眺望大涌谷、蘆之湖與二子山；報告笑言以修圖程式把部分照片的天空修藍，全篇共 13 張照片經此加工。其後前往仙石原：劇中 NERV 本部所在地、第三新東京市立第壱中學校原型仙石原中學校、供奉坂田公時並置有斧頭的公時神社（東治與劍介偷出避難所觀看第二次直上會戰之地）、芒草原，以及外觀與店內均為福音戰士主題、設有手信角的聯動 LAWSON，店內可買到箱根限定的加持西瓜饅頭。</p><h4>詳情</h4><p>一行再到桃源台，這裡是《破》中加持良治與真嗣初次相遇之地，沿蘆之湖畔散步後由桃源台港乘箱根海賊船橫渡蘆之湖，遙望屋島作戰舞台二子山，但雲層太厚始終看不見。抵達箱根町港後前往箱根神社參拜，記者抽籤得到大吉。報告總結箱根四季皆有看點、一天難以走遍，溫泉鄉亦適合帶同家人朋友同遊。</p><h4>相關資訊</h4><p>官方報告共三頁：<a href=\"https://www.eva-info.jp/7136\">EVA INFO 第 1 頁</a>、<a href=\"https://www.eva-info.jp/7136/2\">第 2 頁</a>、<a href=\"https://www.eva-info.jp/7136/3\">第 3 頁</a>。前篇：<a href=\"/zh-Hant/news/eva-info-official-event-report-hakone-yumoto-eva-ya/\">箱根湯本えゔぁ屋報告（2019 年 9 月 26 日）</a>。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜的箱根報告後篇於 2019 年 10 月 18 日（星期五）刊出，承接前篇的箱根湯本えゔぁ屋（Eva-ya，EVANGELION STORE 箱根店）。一行離開店舖，由箱根湯本站乘箱根登山電車出發，沿途對照曾在箱根派發的「箱根補完地圖」與吉祥物 Yurushito（ゆるしと）商量行程；登山電車在《福音戰士新劇場版：序》中曾短暫登場。抵達強羅站後轉乘箱根登山纜車前往早雲山站，車窗外可見繡球花與山間綠意。</p><h4>詳情</h4><p>原定在早雲山轉乘箱根空中纜車，但當日因梅雨天氣停運，雲霧濃重，連纜車本身亦看不見，未能眺望大涌谷、蘆之湖與二子山；報告笑言以修圖程式把部分照片的天空修藍，全篇共 13 張照片經此加工。其後前往仙石原：劇中 NERV 本部所在地、第三新東京市立第壱中學校原型仙石原中學校、供奉坂田公時並置有斧頭的公時神社（東治與劍介偷出避難所觀看第二次直上會戰之地）、芒草原，以及外觀與店內均為福音戰士主題、設有手信角的聯動 LAWSON，店內可買到箱根限定的加持西瓜饅頭。</p><h4>詳情</h4><p>一行再到桃源台，這裡是《破》中加持良治與真嗣初次相遇之地，沿蘆之湖畔散步後由桃源台港乘箱根海賊船橫渡蘆之湖，遙望屋島作戰舞台二子山，但雲層太厚始終看不見。抵達箱根町港後前往箱根神社參拜，記者抽籤得到大吉。報告總結箱根四季皆有看點、一天難以走遍，溫泉鄉亦適合帶同家人朋友同遊。</p><h4>相關資訊</h4><p>官方報告共三頁：<a href=\"https://www.eva-info.jp/7136\">EVA INFO 第 1 頁</a>、<a href=\"https://www.eva-info.jp/7136/2\">第 2 頁</a>、<a href=\"https://www.eva-info.jp/7136/3\">第 3 頁</a>。前篇：<a href=\"/zh-Hant/news/eva-info-official-event-report-hakone-yumoto-eva-ya/\">箱根湯本えゔぁ屋報告（2019 年 9 月 26 日）</a>。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜的箱根报告后篇于 2019 年 10 月 18 日（星期五）刊出，承接前篇的箱根汤本えゔぁ屋（Eva-ya，EVANGELION STORE 箱根店）。一行离开店舖，由箱根汤本站乘箱根登山电车出发，沿途对照曾在箱根派发的“箱根补完地图”与吉祥物 Yurushito（ゆるしと）商量行程；登山电车在《福音战士新剧场版：序》中曾短暂登场。抵达强罗站后转乘箱根登山缆车前往早云山站，车窗外可见绣球花与山间绿意。</p><h4>详情</h4><p>原定在早云山转乘箱根空中缆车，但当日因梅雨天气停运，云雾浓重，连缆车本身亦看不见，未能眺望大涌谷、芦之湖与二子山；报告笑言以修图程式把部分照片的天空修蓝，全篇共 13 张照片经此加工。其后前往仙石原：剧中 NERV 本部所在地、第三新东京市立第壱中学校原型仙石原中学校、供奉坂田公时并置有斧头的公时神社（东治与剑介偷出避难所观看第二次直上会战之地）、芒草原，以及外观与店内均为福音战士主题、设有手信角的联动 LAWSON，店内可买到箱根限定的加持西瓜馒头。</p><h4>详情</h4><p>一行再到桃源台，这里是《破》中加持良治与真嗣初次相遇之地，沿芦之湖畔散步后由桃源台港乘箱根海贼船横渡芦之湖，遥望屋岛作战舞台二子山，但云层太厚始终看不见。抵达箱根町港后前往箱根神社参拜，记者抽签得到大吉。报告总结箱根四季皆有看点、一天难以走遍，温泉乡亦适合带同家人朋友同游。</p><h4>相关信息</h4><p>官方报告共三页：<a href=\"https://www.eva-info.jp/7136\">EVA INFO 第 1 页</a>、<a href=\"https://www.eva-info.jp/7136/2\">第 2 页</a>、<a href=\"https://www.eva-info.jp/7136/3\">第 3 页</a>。前篇：<a href=\"/zh-Hant/news/eva-info-official-event-report-hakone-yumoto-eva-ya/\">箱根汤本えゔぁ屋报告（2019 年 9 月 26 日）</a>。</p>",
+      "<h4>Overview</h4><p>Part two of official Eva Info reporter Hina Noro's Hakone report was published on Friday 18 October 2019, continuing from Hakone-Yumoto Eva-ya, the Evangelion Store in Hakone. Leaving the shop, the party took the Hakone Tozan train from Hakone-Yumoto Station, consulting the Hakone Completion Map once distributed in Hakone together with mascot Yurushito (ゆるしと); the Tozan train had appeared briefly in Evangelion: 1.0 You Are (Not) Alone. At Gora Station they changed to the Hakone Tozan cable car for Sounzan Station, with hydrangeas and mountain greenery outside the windows.</p><h4>Details</h4><p>They had planned to change to the Hakone Ropeway at Sounzan, but it was suspended that day in rainy-season weather and cloud was so thick that even the ropeway itself could not be seen, so Owakudani, Lake Ashi and Mt Futago could not be viewed; the report jokes that skies in some photos were edited blue, 13 photos in all. Next was Sengokuhara: the area of NERV HQ in the story, Sengokuhara Junior High School, model for Tokyo-3 First Municipal Junior High School, Kintoki Shrine, enshrining Sakata no Kintoki with an axe and the place Toji and Kensuke slipped out of the shelter to watch the battle, the pampas-grass fields, and the Evangelion collaboration Lawson, themed inside and out with a souvenir corner selling Hakone-only Kaji watermelon manju.</p><h4>Details</h4><p>The party then went to Togendai, where Kaji and Shinji first met in Evangelion: 2.0, walked by Lake Ashi and took the Hakone pirate ship from Togendai Port across the lake toward Mt Futago, stage of Operation Yashima, but cloud hid it throughout. After arriving at Hakone-machi Port they visited Hakone Shrine, where the reporter drew a great-blessing fortune. The report concluded that Hakone has sights in every season, cannot be covered in one day, and as a hot-spring town suits a trip with family or friends.</p><h4>Related</h4><p>Official report in three pages: <a href=\"https://www.eva-info.jp/7136\">EVA INFO page 1</a>, <a href=\"https://www.eva-info.jp/7136/2\">page 2</a>, <a href=\"https://www.eva-info.jp/7136/3\">page 3</a>. Part one: <a href=\"/en/news/eva-info-official-event-report-hakone-yumoto-eva-ya/\">Hakone-Yumoto Eva-ya report (26 September 2019)</a>.</p>",
+      "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜による箱根レポート後編は2019年10月18日（金）に掲載され、前編の箱根湯本えゔぁ屋の続きである。一行は店を後に箱根湯本駅から箱根登山電車に乗り、箱根で配布されていた『箱根補完マップ』を見ながらゆるしとと行き先を相談した。登山電車は『ヱヴァンゲリヲン新劇場版：序』にも一瞬登場する。強羅駅で箱根登山ケーブルカーに乗り換え、紫陽花と山の緑を眺めながら早雲山駅へ向かった。</p><h4>詳細</h4><p>早雲山から箱根ロープウェイに乗る予定だったが、この日は梅雨で運休中、雲も濃くロープウェイ自体も見えず、大涌谷・芦ノ湖・二子山は眺められなかった。写真加工アプリで空を青く編集した写真が全13枚あると明かされている。次は仙石原で、劇中のネルフ本部がある地域、第3新東京市立第壱中学校のモデル仙石原中学校、坂田公時を祀りマサカリのある公時神社（トウジとケンスケがシェルターを抜け出して第二次直上会戦を見た場所）、すすきの名所、外装・内装ともエヴァンゲリオン仕様でお土産コーナーに箱根限定の加持さんの西瓜饅頭があるコラボLAWSONを訪れた。</p><h4>詳細</h4><p>続いて『破』で加持とシンジが初めて出会った桃源台へ戻り、芦ノ湖畔を散歩して桃源台港から箱根海賊船で芦ノ湖を渡り、ヤシマ作戦の舞台・二子山を望んだが雲で見えなかった。箱根町港に着き、最後に箱根神社を参拝して大吉のおみくじを引いた。まとめでは、箱根は四季を通じて見どころが多く1日では周りきれず、温泉地として家族や友人との旅行にも向くとされた。</p><h4>関連情報</h4><p>公式レポート全3ページ：<a href=\"https://www.eva-info.jp/7136\">EVA INFO 1ページ</a>、<a href=\"https://www.eva-info.jp/7136/2\">2ページ</a>、<a href=\"https://www.eva-info.jp/7136/3\">3ページ</a>。前編：<a href=\"/ja/news/eva-info-official-event-report-hakone-yumoto-eva-ya/\">箱根湯本えゔぁ屋レポート（2019年9月26日）</a>。</p>",
+      "<h4>개요</h4><p>공식 리포터 노로 히나의 하코네 리포트 후편은 2019년 10월 18일(금) 게재됐고 전편 하코네유모토 에바야의 후속이다. 일행은 가게를 떠나 하코네유모토역에서 하코네 등산전차를 타고, 하코네에서 배포됐던 '하코네 보완 지도'를 보며 마스코트 Yurushito(ゆるしと)와 행선지를 상담했다. 등산전차는 '에반게리온 신극장판: 서'에도 잠깐 등장한다. 고라역에서 하코네 등산 케이블카로 갈아타 수국과 산의 녹음을 보며 소운잔역으로 향했다.</p><h4>상세</h4><p>소운잔에서 하코네 로프웨이를 탈 예정이었으나 이날은 장마로 운휴 중이었고 구름이 짙어 로프웨이 자체도 보이지 않아 오와쿠다니·아시노호·후타고야마를 볼 수 없었다. 사진 편집 앱으로 하늘을 파랗게 편집한 사진이 총 13장이라고 밝혔다. 다음은 센고쿠하라로, 극중 네르프 본부가 있는 지역, 제3신도쿄시립 제1중학교의 모델인 센고쿠하라 중학교, 사카타노 킨토키를 모시고 도끼가 있는 킨토키 신사(토지와 켄스케가 대피소를 빠져나와 전투를 본 장소), 억새 명소, 외관·내부 모두 에반게리온 테마이며 기념품 코너에 하코네 한정 카지 수박 만주가 있는 콜라보 LAWSON을 방문했다.</p><h4>상세</h4><p>이어 '파'에서 카지와 신지가 처음 만난 토겐다이로 돌아와 아시노호변을 산책하고 토겐다이항에서 하코네 해적선으로 아시노호를 건너 야시마 작전의 무대 후타고야마를 바라봤으나 구름에 가려 보이지 않았다. 하코네마치항에 도착해 마지막으로 하코네 신사를 참배하고 대길 오미쿠지를 뽑았다. 하코네는 사계절 볼거리가 많아 하루에 다 돌 수 없고 온천지로서 가족·친구 여행에도 좋다고 맺었다.</p><h4>관련 정보</h4><p>공식 리포트 3페이지: <a href=\"https://www.eva-info.jp/7136\">EVA INFO 1페이지</a>, <a href=\"https://www.eva-info.jp/7136/2\">2페이지</a>, <a href=\"https://www.eva-info.jp/7136/3\">3페이지</a>. 전편: <a href=\"/ko/news/eva-info-official-event-report-hakone-yumoto-eva-ya/\">하코네유모토 에바야 리포트(2019년 9월 26일)</a>.</p>",
+      "<h4>Resumen</h4><p>La segunda parte del informe de Hakone de la reportera oficial Hina Noro se publicó el viernes 18 de octubre de 2019, continuando desde Hakone-Yumoto Eva-ya, la Evangelion Store de Hakone. El grupo tomó el tren Hakone Tozan desde la estación Hakone-Yumoto consultando el Mapa de Complementación de Hakone junto a la mascota Yurushito (ゆるしと); el tren apareció brevemente en Evangelion: 1.0. En Gora cambiaron al funicular Hakone Tozan hacia Sounzan, con hortensias y verdor de montaña tras las ventanas.</p><h4>Detalles</h4><p>Planeaban cambiar al teleférico de Hakone en Sounzan, pero estaba suspendido por el tiempo de lluvias y la nube era tan espesa que ni el teleférico se veía, sin vistas de Owakudani, el lago Ashi ni el monte Futago; el informe bromea con que el cielo de algunas fotos se editó azul, 13 fotos en total. Siguió Sengokuhara: zona del cuartel de NERV en la historia, la escuela Sengokuhara, modelo de la Primera Escuela Municipal de Tokyo-3, el santuario Kintoki, con Sakata no Kintoki y un hacha, lugar al que Toji y Kensuke salieron del refugio para ver la batalla, los campos de hierba de la pampa y el Lawson de colaboración Evangelion, tematizado por dentro y por fuera, con rincón de recuerdos y manju de sandía de Kaji exclusivo de Hakone.</p><h4>Detalles</h4><p>Después fueron a Togendai, donde Kaji y Shinji se conocieron en Evangelion: 2.0, pasearon junto al lago Ashi y tomaron el barco pirata de Hakone desde el puerto de Togendai cruzando el lago hacia el monte Futago, escenario de la Operación Yashima, oculto por las nubes. Al llegar al puerto de Hakone-machi visitaron el santuario Hakone, donde la reportera sacó una fortuna de gran bendición. El informe concluyó que Hakone tiene atractivos en cada estación, no se recorre en un día y, como pueblo termal, conviene a viajes con familia o amigos.</p><h4>Relacionado</h4><p>Informe oficial en tres páginas: <a href=\"https://www.eva-info.jp/7136\">EVA INFO página 1</a>, <a href=\"https://www.eva-info.jp/7136/2\">página 2</a>, <a href=\"https://www.eva-info.jp/7136/3\">página 3</a>. Primera parte: <a href=\"/es/news/eva-info-official-event-report-hakone-yumoto-eva-ya/\">Informe de Hakone-Yumoto Eva-ya (26 de septiembre de 2019)</a>.</p>",
+      "<h4>Aperçu</h4><p>La deuxième partie du reportage à Hakone de la reporter officielle Hina Noro a été publiée le vendredi 18 octobre 2019, dans la suite de Hakone-Yumoto Eva-ya, l'Evangelion Store de Hakone. Le groupe a pris le train Hakone Tozan depuis la gare de Hakone-Yumoto en consultant la Carte de Complémentation de Hakone avec la mascotte Yurushito (ゆるしと) ; ce train apparaît brièvement dans Evangelion: 1.0. À Gora, ils ont pris le funiculaire Hakone Tozan vers Sounzan, avec hortensias et verdure de montagne aux fenêtres.</p><h4>Détails</h4><p>Ils devaient prendre le téléphérique de Hakone à Sounzan, mais il était suspendu par temps de saison des pluies et le nuage était si épais que le téléphérique lui-même était invisible, sans vue sur Owakudani, le lac Ashi ni le mont Futago ; le reportage plaisante sur les ciels retouchés en bleu, 13 photos au total. Ensuite Sengokuhara : secteur du QG de la NERV dans l'histoire, le collège Sengokuhara, modèle du Premier collège municipal de Tokyo-3, le sanctuaire Kintoki, dédié à Sakata no Kintoki avec une hache, lieu où Toji et Kensuke sortirent de l'abri pour voir la bataille, les champs de roseaux de Chine et le Lawson en collaboration Evangelion, thématisé dedans et dehors, avec coin souvenirs et manju à la pastèque de Kaji exclusif à Hakone.</p><h4>Détails</h4><p>Puis Togendai, où Kaji et Shinji se rencontrèrent dans Evangelion: 2.0, promenade au bord du lac Ashi et bateau pirate de Hakone depuis le port de Togendai traversant le lac vers le mont Futago, théâtre de l'opération Yashima, caché par les nuages. Arrivés au port de Hakone-machi, ils visitèrent le sanctuaire Hakone, où la reporter tira une fortune de grande bénédiction. Le reportage conclut que Hakone offre des sites en chaque saison, ne se parcourt pas en un jour et, ville thermale, convient aux voyages en famille ou entre amis.</p><h4>Liens</h4><p>Reportage officiel en trois pages : <a href=\"https://www.eva-info.jp/7136\">EVA INFO page 1</a>, <a href=\"https://www.eva-info.jp/7136/2\">page 2</a>, <a href=\"https://www.eva-info.jp/7136/3\">page 3</a>. Première partie : <a href=\"/fr/news/eva-info-official-event-report-hakone-yumoto-eva-ya/\">Reportage Hakone-Yumoto Eva-ya (26 septembre 2019)</a>.</p>"
+    ],
+    "d": [
+      "EVA INFO 官方記者野呂陽菜的箱根報告後篇（2019 年 10 月 18 日）：離開箱根湯本えゔぁ屋後，乘箱根登山電車與纜車前往強羅、早雲山，再到仙石原、桃源台乘海賊船橫渡蘆之湖，最後參拜箱根神社。",
+      "EVA INFO 官方記者野呂陽菜的箱根報告後篇（2019 年 10 月 18 日）：離開箱根湯本えゔぁ屋後，乘箱根登山電車與纜車前往強羅、早雲山，再到仙石原、桃源台乘海賊船橫渡蘆之湖，最後參拜箱根神社。",
+      "EVA INFO 官方记者野吕阳菜的箱根报告后篇（2019 年 10 月 18 日）：离开箱根汤本えゔぁ屋后，乘箱根登山电车与缆车前往强罗、早云山，再到仙石原、桃源台乘海贼船横渡芦之湖，最后参拜箱根神社。",
+      "Official Eva Info reporter Hina Noro's Hakone report, part two (18 October 2019): leaving Hakone-Yumoto Eva-ya, she rode the Hakone Tozan train and cable car to Gora and Sounzan, continued to Sengokuhara and Togendai, crossed Lake Ashi by pirate ship and ended at Hakone Shrine.",
+      "公式レポーター野呂陽菜による箱根レポート後編（2019年10月18日）で、箱根湯本えゔぁ屋を後に箱根登山電車とケーブルカーで強羅・早雲山へ、仙石原・桃源台から海賊船で芦ノ湖を渡り、最後に箱根神社を参拝した。",
+      "공식 리포터 노로 히나의 하코네 리포트 후편(2019년 10월 18일)으로, 하코네유모토 에바야를 떠나 하코네 등산전차와 케이블카로 고라·소운잔, 센고쿠하라·토겐다이를 거쳐 해적선으로 아시노호를 건너 하코네 신사를 참배했다.",
+      "Segunda parte del informe de Hakone de la reportera oficial Hina Noro (18 de octubre de 2019): tras Hakone-Yumoto Eva-ya, tren y funicular Hakone Tozan a Gora y Sounzan, Sengokuhara y Togendai, barco pirata por el lago Ashi y santuario Hakone.",
+      "Deuxième partie du reportage à Hakone de la reporter officielle Hina Noro (18 octobre 2019) : après Hakone-Yumoto Eva-ya, train et funiculaire Hakone Tozan vers Gora et Sounzan, Sengokuhara et Togendai, bateau pirate sur le lac Ashi et sanctuaire Hakone."
+    ],
+    "p1": [
+      "報告日期：2019-10-18；箱根湯本至箱根神社",
+      "報告日期：2019-10-18；箱根湯本至箱根神社",
+      "报告日期：2019-10-18；箱根汤本至箱根神社",
+      "Report: 18 Oct 2019; Hakone-Yumoto to Hakone Shrine",
+      "レポート：2019-10-18；箱根湯本から箱根神社",
+      "리포트: 2019-10-18; 하코네유모토에서 하코네 신사",
+      "Informe: 18 oct 2019; Hakone-Yumoto al santuario Hakone",
+      "Reportage : 18 oct. 2019 ; Hakone-Yumoto au sanctuaire Hakone"
+    ],
+    "p2": [
+      "記者：野呂陽菜；同行吉祥物 Yurushito",
+      "記者：野呂陽菜；同行吉祥物 Yurushito",
+      "记者：野吕阳菜；同行吉祥物 Yurushito",
+      "Reporter: Hina Noro; mascot Yurushito",
+      "レポーター：野呂陽菜；ゆるしと同行",
+      "리포터: 노로 히나; 마스코트 Yurushito 동행",
+      "Reportera: Hina Noro; mascota Yurushito",
+      "Reporter : Hina Noro ; mascotte Yurushito"
+    ],
+    "gal1": [
+      "箱根湯本站牌與紅色登山電車前的野呂陽菜",
+      "箱根湯本站牌與紅色登山電車前的野呂陽菜",
+      "箱根汤本站牌与红色登山电车前的野吕阳菜",
+      "Hina Noro by the Hakone-Yumoto sign and red Tozan train",
+      "箱根湯本駅名標と赤い登山電車の前の野呂陽菜",
+      "하코네유모토 역명판과 빨간 등산전차 앞의 노로 히나",
+      "Hina Noro junto al letrero de Hakone-Yumoto y el tren rojo Tozan",
+      "Hina Noro près du panneau Hakone-Yumoto et du train rouge Tozan"
+    ],
+    "gal2": [
+      "《序》中登山電車被焚毀的劇照",
+      "《序》中登山電車被焚毀的劇照",
+      "《序》中登山电车被焚毁的剧照",
+      "Still of the Tozan train burning in Evangelion: 1.0",
+      "『序』で燃える登山電車の場面",
+      "'서'에서 불타는 등산전차 장면",
+      "Fotograma del tren Tozan ardiendo en Evangelion: 1.0",
+      "Image du train Tozan en feu dans Evangelion: 1.0"
+    ],
+    "gal3": [
+      "登山電車內抱 Yurushito 看窗外綠意的野呂陽菜",
+      "登山電車內抱 Yurushito 看窗外綠意的野呂陽菜",
+      "登山电车内抱 Yurushito 看窗外绿意的野吕阳菜",
+      "Hina Noro holding Yurushito by the train window",
+      "登山電車内でゆるしとを抱え窓外を見る野呂陽菜",
+      "등산전차 안에서 Yurushito를 안고 창밖을 보는 노로 히나",
+      "Hina Noro con Yurushito junto a la ventana del tren",
+      "Hina Noro tenant Yurushito près de la fenêtre du train"
+    ],
+    "gal4": [
+      "強羅站前揮手的野呂陽菜與 Yurushito",
+      "強羅站前揮手的野呂陽菜與 Yurushito",
+      "强罗站前挥手的野吕阳菜与 Yurushito",
+      "Hina Noro waving with Yurushito at Gora Station",
+      "強羅駅前で手を振る野呂陽菜とゆるしと",
+      "고라역 앞에서 손 흔드는 노로 히나와 Yurushito",
+      "Hina Noro saludando con Yurushito en la estación Gora",
+      "Hina Noro saluant avec Yurushito à la gare de Gora"
+    ],
+    "gal5": [
+      "登山纜車內 Yurushito 背影與前方景色",
+      "登山纜車內 Yurushito 背影與前方景色",
+      "登山缆车内 Yurushito 背影与前方景色",
+      "Yurushito from behind inside the cable car",
+      "ケーブルカー内のゆるしとの後ろ姿と前方の景色",
+      "케이블카 안 Yurushito의 뒷모습과 앞 풍경",
+      "Yurushito de espaldas dentro del funicular",
+      "Yurushito de dos dans le funiculaire"
+    ],
+    "gal6": [
+      "陰天下空中纜車塔與 Yurushito",
+      "陰天下空中纜車塔與 Yurushito",
+      "阴天下空中缆车塔与 Yurushito",
+      "Ropeway tower and Yurushito under cloudy sky",
+      "曇り空のロープウェイ塔とゆるしと",
+      "흐린 하늘의 로프웨이 탑과 Yurushito",
+      "Torre del teleférico y Yurushito con cielo nublado",
+      "Tour du téléphérique et Yurushito sous ciel nuageux"
+    ],
+    "gal7": [
+      "修圖後藍天下的空中纜車塔與 Yurushito",
+      "修圖後藍天下的空中纜車塔與 Yurushito",
+      "修图后蓝天下的空中缆车塔与 Yurushito",
+      "Ropeway tower and Yurushito with edited blue sky",
+      "加工で青空になったロープウェイ塔とゆるしと",
+      "편집으로 파란 하늘이 된 로프웨이 탑과 Yurushito",
+      "Torre del teleférico y Yurushito con cielo azul editado",
+      "Tour du téléphérique et Yurushito avec ciel bleu retouché"
+    ],
+    "gal8": [
+      "劇中 NERV 本部與蘆之湖的航拍場面",
+      "劇中 NERV 本部與蘆之湖的航拍場面",
+      "剧中 NERV 本部与芦之湖的航拍场面",
+      "Aerial still of NERV HQ and Lake Ashi",
+      "劇中のネルフ本部と芦ノ湖の俯瞰場面",
+      "극중 네르프 본부와 아시노호의 항공 장면",
+      "Fotograma aéreo del cuartel NERV y el lago Ashi",
+      "Image aérienne du QG NERV et du lac Ashi"
+    ],
+    "gal9": [
+      "劇中伊吹摩耶在車站打呵欠的場面",
+      "劇中伊吹摩耶在車站打呵欠的場面",
+      "剧中伊吹摩耶在车站打呵欠的场面",
+      "Still of Maya Ibuki yawning at a station",
+      "劇中で伊吹マヤが駅であくびする場面",
+      "극중 이부키 마야가 역에서 하품하는 장면",
+      "Fotograma de Maya Ibuki bostezando en una estación",
+      "Image de Maya Ibuki bâillant dans une gare"
+    ],
+    "gal10": [
+      "仙石原中學校石碑旁的野呂陽菜",
+      "仙石原中學校石碑旁的野呂陽菜",
+      "仙石原中学校石碑旁的野吕阳菜",
+      "Hina Noro by the Sengokuhara Junior High School stone",
+      "仙石原中学校の石碑の横の野呂陽菜",
+      "센고쿠하라 중학교 석비 옆의 노로 히나",
+      "Hina Noro junto a la piedra de la escuela Sengokuhara",
+      "Hina Noro près de la pierre du collège Sengokuhara"
+    ],
+    "gal11": [
+      "公時神社前抱 Yurushito 的野呂陽菜",
+      "公時神社前抱 Yurushito 的野呂陽菜",
+      "公时神社前抱 Yurushito 的野吕阳菜",
+      "Hina Noro holding Yurushito at Kintoki Shrine",
+      "公時神社の前でゆるしとを抱える野呂陽菜",
+      "킨토키 신사 앞에서 Yurushito를 안은 노로 히나",
+      "Hina Noro con Yurushito en el santuario Kintoki",
+      "Hina Noro tenant Yurushito au sanctuaire Kintoki"
+    ],
+    "gal12": [
+      "劇中通往公時神社石階的場面",
+      "劇中通往公時神社石階的場面",
+      "剧中通往公时神社石阶的场面",
+      "Still of the stone steps to Kintoki Shrine",
+      "劇中の公時神社への石段の場面",
+      "극중 킨토키 신사로 가는 돌계단 장면",
+      "Fotograma de la escalera de piedra al santuario Kintoki",
+      "Image de l'escalier de pierre vers le sanctuaire Kintoki"
+    ],
+    "gal13": [
+      "公時神社旁斧頭與 Yurushito",
+      "公時神社旁斧頭與 Yurushito",
+      "公时神社旁斧头与 Yurushito",
+      "Axe by Kintoki Shrine with Yurushito",
+      "公時神社のマサカリとゆるしと",
+      "킨토키 신사의 도끼와 Yurushito",
+      "Hacha junto al santuario Kintoki con Yurushito",
+      "Hache près du sanctuaire Kintoki avec Yurushito"
+    ],
+    "gal14": [
+      "仙石原芒草原小徑上舉 Yurushito 的野呂陽菜",
+      "仙石原芒草原小徑上舉 Yurushito 的野呂陽菜",
+      "仙石原芒草原小径上举 Yurushito 的野吕阳菜",
+      "Hina Noro raising Yurushito on the Sengokuhara grass path",
+      "仙石原すすき原の小道でゆるしとを掲げる野呂陽菜",
+      "센고쿠하라 억새밭 길에서 Yurushito를 든 노로 히나",
+      "Hina Noro alzando a Yurushito en el sendero de Sengokuhara",
+      "Hina Noro levantant Yurushito sur le sentier de Sengokuhara"
+    ],
+    "gal15": [
+      "金色芒草原特寫",
+      "金色芒草原特寫",
+      "金色芒草原特写",
+      "Close view of golden pampas grass",
+      "黄金色のすすき原の近景",
+      "황금빛 억새밭 근경",
+      "Vista cercana de hierba de la pampa dorada",
+      "Vue rapprochée des roseaux dorés"
+    ],
+    "gal16": [
+      "芒草原小徑上高舉 Yurushito 的野呂陽菜",
+      "芒草原小徑上高舉 Yurushito 的野呂陽菜",
+      "芒草原小径上高举 Yurushito 的野吕阳菜",
+      "Hina Noro holding Yurushito high on the grass path",
+      "すすき原の小道でゆるしとを高く掲げる野呂陽菜",
+      "억새밭 길에서 Yurushito를 높이 든 노로 히나",
+      "Hina Noro alzando alto a Yurushito en el sendero",
+      "Hina Noro tenant Yurushito bien haut sur le sentier"
+    ],
+    "gal17": [
+      "聯動 LAWSON 店外指向招牌的野呂陽菜",
+      "聯動 LAWSON 店外指向招牌的野呂陽菜",
+      "联动 LAWSON 店外指向招牌的野吕阳菜",
+      "Hina Noro pointing at the collaboration Lawson storefront",
+      "コラボLAWSON店舗外で看板を指す野呂陽菜",
+      "콜라보 LAWSON 점포 밖에서 간판을 가리키는 노로 히나",
+      "Hina Noro señalando la fachada del Lawson de colaboración",
+      "Hina Noro montrant la devanture du Lawson en collaboration"
+    ],
+    "gal18": [
+      "LAWSON 入口「歡迎來到第三新東京市」招牌",
+      "LAWSON 入口「歡迎來到第三新東京市」招牌",
+      "LAWSON 入口“欢迎来到第三新东京市”招牌",
+      "Lawson entrance sign welcoming visitors to Tokyo-3",
+      "LAWSON入口の「ようこそ第3新東京市へ」看板",
+      "LAWSON 입구의 '제3신도쿄시에 오신 것을 환영합니다' 간판",
+      "Letrero de entrada del Lawson de bienvenida a Tokyo-3",
+      "Panneau d'entrée du Lawson souhaitant la bienvenue à Tokyo-3"
+    ],
+    "gal19": [
+      "LAWSON 櫥窗明日香圖案前的野呂陽菜",
+      "LAWSON 櫥窗明日香圖案前的野呂陽菜",
+      "LAWSON 橱窗明日香图案前的野吕阳菜",
+      "Hina Noro before the Asuka window art at Lawson",
+      "LAWSON窓のアスカ装飾の前の野呂陽菜",
+      "LAWSON 창문의 아스카 장식 앞의 노로 히나",
+      "Hina Noro ante el arte de Asuka en la ventana del Lawson",
+      "Hina Noro devant l'illustration d'Asuka à la vitrine du Lawson"
+    ],
+    "gal20": [
+      "LAWSON 雪櫃門薰與真嗣圖案",
+      "LAWSON 雪櫃門薰與真嗣圖案",
+      "LAWSON 雪柜门薰与真嗣图案",
+      "Kaworu and Shinji art on Lawson fridge doors",
+      "LAWSON冷蔵ケース扉のカヲルとシンジ装飾",
+      "LAWSON 냉장 케이스 문 카오루와 신지 장식",
+      "Arte de Kaworu y Shinji en las puertas del Lawson",
+      "Illustrations de Kaworu et Shinji sur les portes du Lawson"
+    ],
+    "gal21": [
+      "LAWSON 店內「第三新東京市西店」橫額與貨架",
+      "LAWSON 店內「第三新東京市西店」橫額與貨架",
+      "LAWSON 店内“第三新东京市西店”横额与货架",
+      "Tokyo-3 West Store banner and shelves inside Lawson",
+      "LAWSON店内の「第3新東京市西店」横断幕と棚",
+      "LAWSON 점내 '제3신도쿄시 서점' 현수막과 선반",
+      "Pancarta Tienda Oeste de Tokyo-3 y estanterías del Lawson",
+      "Bannière Magasin Ouest de Tokyo-3 et rayons du Lawson"
+    ],
+    "gal22": [
+      "LAWSON 手信角拿商品的野呂陽菜",
+      "LAWSON 手信角拿商品的野呂陽菜",
+      "LAWSON 手信角拿商品的野吕阳菜",
+      "Hina Noro holding a souvenir at Lawson",
+      "LAWSONお土産コーナーで商品を持つ野呂陽菜",
+      "LAWSON 기념품 코너에서 상품을 든 노로 히나",
+      "Hina Noro con un recuerdo en el Lawson",
+      "Hina Noro tenant un souvenir au Lawson"
+    ],
+    "gal23": [
+      "桃源台站入口指向招牌的野呂陽菜",
+      "桃源台站入口指向招牌的野呂陽菜",
+      "桃源台站入口指向招牌的野吕阳菜",
+      "Hina Noro pointing at the Togendai entrance sign",
+      "桃源台駅入口で看板を指す野呂陽菜",
+      "토겐다이역 입구에서 간판을 가리키는 노로 히나",
+      "Hina Noro señalando el letrero de Togendai",
+      "Hina Noro montrant le panneau de Togendai"
+    ],
+    "gal24": [
+      "劇中加持在桃源台站看路線圖的場面",
+      "劇中加持在桃源台站看路線圖的場面",
+      "剧中加持在桃源台站看路线图的场面",
+      "Still of Kaji reading the route map at Togendai",
+      "劇中で加持が桃源台駅の路線図を見る場面",
+      "극중 카지가 토겐다이역 노선도를 보는 장면",
+      "Fotograma de Kaji leyendo el mapa en Togendai",
+      "Image de Kaji lisant le plan à Togendai"
+    ],
+    "gal25": [
+      "劇中加持良治特寫",
+      "劇中加持良治特寫",
+      "剧中加持良治特写",
+      "Close still of Ryoji Kaji",
+      "劇中の加持リョウジの近景",
+      "극중 카지 료지의 근경",
+      "Fotograma cercano de Ryoji Kaji",
+      "Image rapprochée de Ryoji Kaji"
+    ],
+    "gal26": [
+      "桃源台入口抱 Yurushito 的野呂陽菜",
+      "桃源台入口抱 Yurushito 的野呂陽菜",
+      "桃源台入口抱 Yurushito 的野吕阳菜",
+      "Hina Noro holding Yurushito at Togendai entrance",
+      "桃源台入口でゆるしとを抱える野呂陽菜",
+      "토겐다이 입구에서 Yurushito를 안은 노로 히나",
+      "Hina Noro con Yurushito en la entrada de Togendai",
+      "Hina Noro tenant Yurushito à l'entrée de Togendai"
+    ],
+    "gal27": [
+      "蘆之湖畔林間小徑上的野呂陽菜",
+      "蘆之湖畔林間小徑上的野呂陽菜",
+      "芦之湖畔林间小径上的野吕阳菜",
+      "Hina Noro on a wooded path by Lake Ashi",
+      "芦ノ湖畔の林間小道の野呂陽菜",
+      "아시노호변 숲길의 노로 히나",
+      "Hina Noro en un sendero boscoso junto al lago Ashi",
+      "Hina Noro sur un sentier boisé près du lac Ashi"
+    ],
+    "gal28": [
+      "蘆之湖與箱根海賊船遠景",
+      "蘆之湖與箱根海賊船遠景",
+      "芦之湖与箱根海贼船远景",
+      "Lake Ashi and the Hakone pirate ship in the distance",
+      "芦ノ湖と箱根海賊船の遠景",
+      "아시노호와 하코네 해적선 원경",
+      "Lago Ashi y el barco pirata de Hakone a lo lejos",
+      "Lac Ashi et bateau pirate de Hakone au loin"
+    ],
+    "gal29": [
+      "海賊船旁抱 Yurushito 的野呂陽菜",
+      "海賊船旁抱 Yurushito 的野呂陽菜",
+      "海贼船旁抱 Yurushito 的野吕阳菜",
+      "Hina Noro holding Yurushito beside the pirate ship",
+      "海賊船の横でゆるしとを抱える野呂陽菜",
+      "해적선 옆에서 Yurushito를 안은 노로 히나",
+      "Hina Noro con Yurushito junto al barco pirata",
+      "Hina Noro tenant Yurushito près du bateau pirate"
+    ],
+    "gal30": [
+      "劇中屋島作戰初號機與陽電子炮場面",
+      "劇中屋島作戰初號機與陽電子炮場面",
+      "剧中屋岛作战初号机与阳电子炮场面",
+      "Still of Unit-01 and the positron rifle in Operation Yashima",
+      "劇中ヤシマ作戦の初号機とポジトロンライフルの場面",
+      "극중 야시마 작전 초호기와 포지트론 라이플 장면",
+      "Fotograma de la Unidad-01 y el rifle de positrones en Yashima",
+      "Image de l'Unité-01 et du fusil à positrons à Yashima"
+    ],
+    "gal31": [
+      "劇中麗特寫",
+      "劇中麗特寫",
+      "剧中丽特写",
+      "Close still of Rei Ayanami",
+      "劇中の綾波レイの近景",
+      "극중 아야나미 레이의 근경",
+      "Fotograma cercano de Rei Ayanami",
+      "Image rapprochée de Rei Ayanami"
+    ],
+    "gal32": [
+      "劇中第 6 使徒藍色八面體場面",
+      "劇中第 6 使徒藍色八面體場面",
+      "剧中第 6 使徒蓝色八面体场面",
+      "Still of the blue octahedral 6th Angel",
+      "劇中の第6使徒・青い八面体の場面",
+      "극중 제6사도 파란 팔면체 장면",
+      "Fotograma del 6.º Ángel octaédrico azul",
+      "Image du 6e Ange octaédrique bleu"
+    ],
+    "gal33": [
+      "海賊船上抱 Yurushito 望蘆之湖的野呂陽菜",
+      "海賊船上抱 Yurushito 望蘆之湖的野呂陽菜",
+      "海贼船上抱 Yurushito 望芦之湖的野吕阳菜",
+      "Hina Noro holding Yurushito looking over Lake Ashi from the ship",
+      "海賊船上でゆるしとを抱え芦ノ湖を望む野呂陽菜",
+      "해적선 위에서 Yurushito를 안고 아시노호를 보는 노로 히나",
+      "Hina Noro con Yurushito mirando el lago Ashi desde el barco",
+      "Hina Noro tenant Yurushito regardant le lac Ashi du bateau"
+    ],
+    "gal34": [
+      "船上指向雲霧中湖岸的野呂陽菜背影",
+      "船上指向雲霧中湖岸的野呂陽菜背影",
+      "船上指向云雾中湖岸的野吕阳菜背影",
+      "Hina Noro pointing to the cloudy lakeshore from the ship",
+      "船上から曇る湖岸を指す野呂陽菜の後ろ姿",
+      "선상에서 흐린 호숫가를 가리키는 노로 히나의 뒷모습",
+      "Hina Noro señalando la orilla nublada desde el barco",
+      "Hina Noro montrant la rive nuageuse depuis le bateau"
+    ],
+    "gal35": [
+      "船上指向二子山方向並畫有虛線的照片",
+      "船上指向二子山方向並畫有虛線的照片",
+      "船上指向二子山方向并画有虚线的照片",
+      "Photo pointing toward Mt Futago with a dashed outline",
+      "二子山方向を指し破線が描かれた写真",
+      "후타고야마 방향을 가리키고 점선이 그려진 사진",
+      "Foto señalando hacia el monte Futago con contorno discontinuo",
+      "Photo montrant la direction du mont Futago avec contour en pointillés"
+    ],
+    "gal36": [
+      "海賊船甲板上的 Yurushito",
+      "海賊船甲板上的 Yurushito",
+      "海贼船甲板上的 Yurushito",
+      "Yurushito on the pirate ship deck",
+      "海賊船デッキのゆるしと",
+      "해적선 갑판의 Yurushito",
+      "Yurushito en la cubierta del barco pirata",
+      "Yurushito sur le pont du bateau pirate"
+    ],
+    "gal37": [
+      "箱根町港入口前的野呂陽菜",
+      "箱根町港入口前的野呂陽菜",
+      "箱根町港入口前的野吕阳菜",
+      "Hina Noro at Hakone-machi Port entrance",
+      "箱根町港入口の前の野呂陽菜",
+      "하코네마치항 입구 앞의 노로 히나",
+      "Hina Noro en la entrada del puerto de Hakone-machi",
+      "Hina Noro à l'entrée du port de Hakone-machi"
+    ],
+    "gal38": [
+      "箱根神社林間石階上的野呂陽菜",
+      "箱根神社林間石階上的野呂陽菜",
+      "箱根神社林间石阶上的野吕阳菜",
+      "Hina Noro on the wooded stone steps of Hakone Shrine",
+      "箱根神社の林間石段の野呂陽菜",
+      "하코네 신사 숲 돌계단의 노로 히나",
+      "Hina Noro en la escalera boscosa del santuario Hakone",
+      "Hina Noro sur l'escalier boisé du sanctuaire Hakone"
+    ],
+    "gal39": [
+      "箱根神社紅燈籠與 Yurushito",
+      "箱根神社紅燈籠與 Yurushito",
+      "箱根神社红灯笼与 Yurushito",
+      "Red lantern at Hakone Shrine with Yurushito",
+      "箱根神社の赤い灯籠とゆるしと",
+      "하코네 신사의 빨간 등롱과 Yurushito",
+      "Farol rojo del santuario Hakone con Yurushito",
+      "Lanterne rouge du sanctuaire Hakone avec Yurushito"
+    ],
+    "gal40": [
+      "箱根神社抽籤處的野呂陽菜",
+      "箱根神社抽籤處的野呂陽菜",
+      "箱根神社抽签处的野吕阳菜",
+      "Hina Noro at the Hakone Shrine fortune stall",
+      "箱根神社のおみくじ所の野呂陽菜",
+      "하코네 신사 오미쿠지 가판의 노로 히나",
+      "Hina Noro en el puesto de fortunas del santuario Hakone",
+      "Hina Noro au stand de fortunes du sanctuaire Hakone"
+    ],
+    "gal41": [
+      "紅色亭內看籤的野呂陽菜與 Yurushito",
+      "紅色亭內看籤的野呂陽菜與 Yurushito",
+      "红色亭内看签的野吕阳菜与 Yurushito",
+      "Hina Noro reading her fortune with Yurushito",
+      "赤い亭内でおみくじを見る野呂陽菜とゆるしと",
+      "빨간 정자 안에서 오미쿠지를 보는 노로 히나와 Yurushito",
+      "Hina Noro leyendo su fortuna con Yurushito",
+      "Hina Noro lisant sa fortune avec Yurushito"
+    ],
+    "gal42": [
+      "拿著籤紙的野呂陽菜與 Yurushito",
+      "拿著籤紙的野呂陽菜與 Yurushito",
+      "拿著签纸的野吕阳菜与 Yurushito",
+      "Hina Noro holding the fortune slip with Yurushito",
+      "おみくじを持つ野呂陽菜とゆるしと",
+      "오미쿠지를 든 노로 히나와 Yurushito",
+      "Hina Noro con el papel de la fortuna y Yurushito",
+      "Hina Noro tenant le papier de fortune avec Yurushito"
+    ],
+    "gal43": [
+      "Yurushito 旁的大吉籤紙特寫",
+      "Yurushito 旁的大吉籤紙特寫",
+      "Yurushito 旁的大吉签纸特写",
+      "Close view of the great-blessing fortune beside Yurushito",
+      "ゆるしとの横の大吉おみくじの近景",
+      "Yurushito 옆 대길 오미쿠지 근경",
+      "Vista cercana de la fortuna de gran bendición junto a Yurushito",
+      "Vue rapprochée de la fortune de grande bénédiction près de Yurushito"
+    ],
+    "gal44": [
+      "展示大吉籤紙的野呂陽菜與 Yurushito",
+      "展示大吉籤紙的野呂陽菜與 Yurushito",
+      "展示大吉签纸的野吕阳菜与 Yurushito",
+      "Hina Noro showing the great-blessing fortune with Yurushito",
+      "大吉おみくじを見せる野呂陽菜とゆるしと",
+      "대길 오미쿠지를 보여주는 노로 히나와 Yurushito",
+      "Hina Noro mostrando la fortuna de gran bendición con Yurushito",
+      "Hina Noro montrant la fortune de grande bénédiction avec Yurushito"
+    ],
+    "gal45": [
+      "箱根神社林蔭道上舉 Yurushito 的野呂陽菜",
+      "箱根神社林蔭道上舉 Yurushito 的野呂陽菜",
+      "箱根神社林荫道上举 Yurushito 的野吕阳菜",
+      "Hina Noro raising Yurushito on the Hakone Shrine avenue",
+      "箱根神社の並木道でゆるしとを掲げる野呂陽菜",
+      "하코네 신사 가로수길에서 Yurushito를 든 노로 히나",
+      "Hina Noro alzando a Yurushito en la avenida del santuario Hakone",
+      "Hina Noro levantant Yurushito sur l'allée du sanctuaire Hakone"
+    ],
+    "gal46": [
+      "LAWSON 手信架前拿明信片的野呂陽菜",
+      "LAWSON 手信架前拿明信片的野呂陽菜",
+      "LAWSON 手信架前拿明信片的野吕阳菜",
+      "Hina Noro holding a postcard at the Lawson souvenir shelf",
+      "LAWSONお土産棚の前でポストカードを持つ野呂陽菜",
+      "LAWSON 기념품 선반 앞에서 엽서를 든 노로 히나",
+      "Hina Noro con una postal ante el estante del Lawson",
+      "Hina Noro tenant une carte postale devant le rayon du Lawson"
+    ],
+    "gal47": [
+      "蘆之湖畔抱 Yurushito 的野呂陽菜",
+      "蘆之湖畔抱 Yurushito 的野呂陽菜",
+      "芦之湖畔抱 Yurushito 的野吕阳菜",
+      "Hina Noro holding Yurushito by Lake Ashi",
+      "芦ノ湖畔でゆるしとを抱える野呂陽菜",
+      "아시노호변에서 Yurushito를 안은 노로 히나",
+      "Hina Noro con Yurushito junto al lago Ashi",
+      "Hina Noro tenant Yurushito près du lac Ashi"
+    ]
+  },
+  "related": [
+    "news:eva-6917"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜的箱根報告後篇：離開箱根湯本えゔぁ屋後，乘箱根登山電車與纜車前往強羅、早雲山，沿途對照「箱根補完地圖」重溫劇中風景。</p><h4>詳情</h4><p>因梅雨天氣，箱根空中纜車停運且雲霧濃重，未能眺望大涌谷、蘆之湖與二子山；一行轉往仙石原，探訪 NERV 本部所在地、第三新東京市立第壱中學校原型仙石原中學校、公時神社、芒草原及福音戰士聯動 LAWSON，再到桃源台乘箱根海賊船橫渡蘆之湖，遙想屋島作戰，最後參拜箱根神社並抽得大吉。報告總結箱根四季皆有看點，一天難以走遍，並笑言部分照片以修圖程式把天空修藍。</p>",
-   "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜嘅箱根報告後篇：離開箱根湯本えゔぁ屋後，乘箱根登山電車同纜車前往強羅、早雲山，沿途對照「箱根補完地圖」重溫劇中風景。</p><h4>詳情</h4><p>因梅雨天氣，箱根空中纜車停運且雲霧濃重，未能眺望大涌谷、蘆之湖同二子山；一行轉往仙石原，探訪 NERV 本部所在地、第三新東京市立第壱中學校原型仙石原中學校、公時神社、芒草原同福音戰士聯動 LAWSON，再到桃源台乘箱根海賊船橫渡蘆之湖，遙想屋島作戰，最後參拜箱根神社並抽得大吉。報告總結箱根四季皆有看點，一天難以走遍，並笑言部分照片以修圖程式把天空修藍。</p>",
-   "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜的箱根报告后篇：离开箱根汤本えゔぁ屋后，乘箱根登山电车与缆车前往强罗、早云山，沿途对照「箱根补完地图」重温剧中风景。</p><h4>详情</h4><p>因梅雨天气，箱根空中缆车停运且云雾浓重，未能眺望大涌谷、芦之湖与二子山；一行转往仙石原，探访 NERV 本部所在地、第三新东京市立第壱中学校原型仙石原中学校、公时神社、芒草原及福音战士联动 LAWSON，再到桃源台乘箱根海贼船横渡芦之湖，遥想屋岛作战，最后参拜箱根神社并抽得大吉。报告总结箱根四季皆有看点，一天难以走遍，并笑言部分照片以修图程序把天空修蓝。</p>",
-   "<h4>Overview</h4><p>Official Eva Info reporter Hina Noro's Hakone report continued: leaving Hakone-Yumoto Eva-ya, she rode the Hakone Tozan train and cable car to Gora and Sounzan, matching scenes to the Hakone Completion Map.</p><h4>Details</h4><p>Rainy-season weather suspended the Hakone Ropeway and hid Owakudani, Lake Ashi and Mt Futago in cloud. The party visited Sengokuhara — the Nerv HQ area, Sengokuhara Junior High, model for Tokyo-3's First Municipal Junior High, Kintoki Shrine, pampas grass fields and the Evangelion Lawson — then crossed Lake Ashi by Hakone pirate ship from Togendai recalling Operation Yashima, and finished at Hakone Shrine drawing a great-fortune omikuji. She concluded Hakone has sights in every season, too many for one day, admitting some skies were edited blue.</p>",
-   "<h4>概要</h4><p>公式レポーター野呂陽菜による箱根レポート後編で、箱根湯本えゔぁ屋を後に箱根登山電車とケーブルカーで強羅・早雲山へ向かい、「箱根補完マップ」を見ながら劇中風景を辿った。</p><h4>詳細</h4><p>梅雨で箱根ロープウェイは運休し大涌谷・芦ノ湖・二子山は雲で見えなかったが、仙石原でネルフ本部エリア、第3新東京市立第壱中学校のモデル仙石原中学校、公時神社、すすき、エヴァンゲリオンとコラボしたLAWSONを訪れ、桃源台から海賊船で芦ノ湖を渡ってヤシマ作戦を思い、最後に箱根神社で大吉を引いた。箱根は四季を通じて見どころが多く1日では周りきれないとまとめ、写真の空を加工したことも明かした。</p>",
-   "<h4>개요</h4><p>공식 리포터 노로 히나의 하코네 리포트 후편으로, 하코네유모토 에바야를 떠나 하코네 등산전차와 케이블카로 고라·소운잔으로 향하며 하코네 보완 지도를 보며 극중 풍경을 따라갔다.</p><h4>상세</h4><p>장마로 하코네 로프웨이는 운휴하고 오와쿠다니·아시노코·후타고산은 구름에 가렸지만 센고쿠하라에서 네르프 본부 지역, 제3신도쿄시립 제1중학교 모델 센고쿠하라 중학교, 긴토키 신사, 억새밭, 에반게리온 콜라보 LAWSON을 방문하고 도겐다이에서 해적선으로 아시노코를 건너 야시마 작전을 떠올렸으며 마지막에 하코네 신사에서 대길을 뽑았다. 하코네는 사계절 볼거리가 많아 하루에 다 돌 수 없다고 정리하고 사진 하늘을 보정한 것도 밝혔다.</p>",
-   "<h4>Resumen</h4><p>La reportera oficial Hina Noro continuó su informe de Hakone: tras Hakone-Yumoto Eva-ya, tomó el tren y funicular de Hakone Tozan a Gora y Sounzan siguiendo el mapa de complementación.</p><h4>Detalles</h4><p>La lluvia suspendió el teleférico y ocultó Owakudani, el lago Ashi y el monte Futago. Visitaron Sengokuhara —zona del cuartel Nerv, instituto modelo, santuario Kintoki, campos de pampa y Lawson Evangelion—, cruzaron el lago Ashi en barco pirata desde Togendai recordando la Operación Yashima y terminaron en el santuario Hakone con un omikuji de gran fortuna.</p>",
-   "<h4>Aperçu</h4><p>La reporter officielle Hina Noro a poursuivi son reportage à Hakone : après Hakone-Yumoto Eva-ya, train et funiculaire Hakone Tozan vers Gora et Sounzan en suivant la carte de complémentation.</p><h4>Détails</h4><p>La pluie a suspendu le téléphérique et caché Owakudani, le lac Ashi et le mont Futago. Visite de Sengokuhara — quartier général Nerv, collège modèle, sanctuaire Kintoki, herbes de la pampa, Lawson Evangelion —, traversée du lac Ashi en bateau pirate depuis Togendai en pensant à l'Opération Yashima, et fin au sanctuaire Hakone avec un omikuji de grande fortune.</p>"
+  "images": [
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0f4353309baa18e8f9b8668867297dc6.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f1fae17e9f1af2a802d99e05d69679e8.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ea47c9e5338348e96e77e32432329dca.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b53c7ff788ad8ab4ff024008e8d086a8.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d9d12629be203e395b8404d2d93beddd.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-92e0d305ba579d097e64dd83b1b57c39.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6b8327b764a29d325087ae488bcc329c.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c26d59ab9c68a826670fdf3fba1b32e9.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5855e1a487b5c48b22c193c082133a75.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3f7320f134432e75546961840f12b295.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-738d93b5d4b9502e23a2b558819130af.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5eedd14de66a4559bf79535b037c3f07.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eca9fa498fcf4e53a9d522f09fb77d97.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-92953539f5e46f96a0ad025ad90bb589.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-76fcc1ce4daee2bae8c22c9793d11ae3.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-515cd2b5e911cede0da95427a27ae295.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ef6c75725d38189be8fd0ab8e9f5f735.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8323055442e66715a3205967acd83d43.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0646166e7848ed12637082de90ec4376.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2b523be445124d1a170910a2fe2d913a.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac96d6fc9eb2050bfcb65242c6114a9b.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9749cd662f8e94105fec423a450d12bc.webp",
+      "altKey": "gal22"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6522409d71dd83a899b55324beaf64d6.webp",
+      "altKey": "gal23"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-72304768b1c9a684fa177506c1320cbf.webp",
+      "altKey": "gal24"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-43f625c4bc58cc00ce66d12f3635307a.webp",
+      "altKey": "gal25"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-23d055813d5683182682c6f380ec138f.webp",
+      "altKey": "gal26"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e752915928f8e77f104d530542a0c6e8.webp",
+      "altKey": "gal27"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-719b69bfaae866b75afd29b4e1a40416.webp",
+      "altKey": "gal28"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0afa0ada811279fb111c8b5c8816b4c9.webp",
+      "altKey": "gal29"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-162a5e1124f06deca7f0db1d38585bb6.webp",
+      "altKey": "gal30"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b3c41dc2061d7955fe3d031737ce0e9e.webp",
+      "altKey": "gal31"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-08b67e72f06fd2b9e7239f14c7196b21.webp",
+      "altKey": "gal32"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-153c02e2c093e44dc0b94aee7a11ad60.webp",
+      "altKey": "gal33"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b76eef8ae5240f6c6c491c9be2f956d8.webp",
+      "altKey": "gal34"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e73d47d2bd8d8dbcf7e552471e53d4fa.webp",
+      "altKey": "gal35"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f80d6c5c50fb425c94c60cce59cb9085.webp",
+      "altKey": "gal36"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fda0960ca1c99743ba6b51dfb2d78c1e.webp",
+      "altKey": "gal37"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1750502db9060139e516f1cf5266f8fa.webp",
+      "altKey": "gal38"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6a916ad139635931315348db52015f5d.webp",
+      "altKey": "gal39"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6f13a97c46e0af9d998036614c128d57.webp",
+      "altKey": "gal40"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-893e11a21ce22bcfa57113f7dd38770b.webp",
+      "altKey": "gal41"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5b98628705984bacd5b8a2ee2222c838.webp",
+      "altKey": "gal42"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d0ae5a13cab529b9c59eb6bbd2e23ecb.webp",
+      "altKey": "gal43"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d95a5c14743776ab83d9dff2f041ae9a.webp",
+      "altKey": "gal44"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4fea587b6ddda2cae09c4d0465e62cb8.webp",
+      "altKey": "gal45"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-62842405d330e6d23a5943158f8547e2.webp",
+      "altKey": "gal46"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-491d0f533439a2c062f8c8d20d442453.webp",
+      "altKey": "gal47"
+    }
   ],
-  "d": [
-   "EVA INFO 官方記者野呂陽菜的箱根報告後篇：離開箱根湯本えゔぁ屋後，乘箱根登山電車與纜車前往強羅、早雲山，沿途對照「箱根補完地圖」重溫劇中風景。",
-   "EVA INFO 官方記者野呂陽菜嘅箱根報告後篇：離開箱根湯本えゔぁ屋後，乘箱根登山電車同纜車前往強羅、早雲山，沿途對照「箱根補完地圖」重溫劇中風景。",
-   "EVA INFO 官方记者野吕阳菜的箱根报告后篇：离开箱根汤本えゔぁ屋后，乘箱根登山电车与缆车前往强罗、早云山，沿途对照「箱根补完地图」重温剧中风景。",
-   "Official Eva Info reporter Hina Noro's Hakone report continued: leaving Hakone-Yumoto Eva-ya, she rode the Hakone Tozan train and cable car to Gora and Sounzan, matching scenes to the Hakone Completion Map.",
-   "公式レポーター野呂陽菜による箱根レポート後編で、箱根湯本えゔぁ屋を後に箱根登山電車とケーブルカーで強羅・早雲山へ向かい、「箱根補完マップ」を見ながら劇中風景を辿った。",
-   "공식 리포터 노로 히나의 하코네 리포트 후편으로, 하코네유모토 에바야를 떠나 하코네 등산전차와 케이블카로 고라·소운잔으로 향하며 하코네 보완 지도를 보며 극중 풍경을 따라갔다.",
-   "La reportera oficial Hina Noro continuó su informe de Hakone: tras Hakone-Yumoto Eva-ya, tomó el tren y funicular de Hakone Tozan a Gora y Sounzan siguiendo el mapa de complementación.",
-   "La reporter officielle Hina Noro a poursuivi son reportage à Hakone : après Hakone-Yumoto Eva-ya, train et funiculaire Hakone Tozan vers Gora et Sounzan en suivant la carte de complémentation."
-  ],
-  "p1": [
-   "日期／期間：2019-10-18",
-   "日期／期間：2019-10-18",
-   "日期／期间：2019-10-18",
-   "Date / Period: 2019-10-18",
-   "日付・期間：2019-10-18",
-   "날짜·기간：2019-10-18",
-   "Fecha / periodo: 2019-10-18",
-   "Date / période: 2019-10-18"
-  ]
- }
+  "coverage": {
+    "sourceImages": 48,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-27"
 }

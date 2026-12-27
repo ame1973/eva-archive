@@ -2,7 +2,10 @@
  "id": "eva-7137",
  "publishedAt": "2019-10-23",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2019-10-23",
+  "end": "2019-11-06"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/7137",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "【福音戰士×Unison League】聯動第 4 彈 10 月 23 日起開始 Evangelion × Unison League Collaboration Vol. 4 Begins 23 October 【エヴァンゲリオン×ユニゾンリーグ】コラボレーション第4弾が10月23日より開始！！|cat.news",
- "image": null,
+ "search": "エヴァンゲリオン ユニゾンリーグ Unison League コラボ第4弾 Ateam エイチーム イザナミ アグニ・ラージャ アフラ・マズダ ガルーダ ウンディーネ ユニゾンアタック コロシアム |cat.news",
+ "image": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b985c7bf78b36426d9095b0677c6e5d3.webp",
  "link": "https://www.eva-info.jp/7137",
  "source": "EVA INFO JP",
  "i18n": {
@@ -40,44 +43,175 @@
    "Collaboration Evangelion × Unison League vol. 4 dès le 23 octobre"
   ],
   "short": [
-   "Ateam 手機遊戲《Unison League》與福音戰士的期間限定聯動第 4 彈 10 月 23 日至 11 月 6 日 13:59 舉行，獲得大精靈之力的真嗣、明日香等聯動角色登場。",
-   "Ateam 手機遊戲《Unison League》與福音戰士嘅期間限定聯動第 4 彈 10 月 23 日至 11 月 6 日 13:59 舉行，獲得大精靈之力嘅真嗣、明日香等聯動角色登場。",
-   "Ateam 手机游戏《Unison League》与福音战士的期间限定联动第 4 弹 10 月 23 日至 11 月 6 日 13:59 举行，获得大精灵之力的真嗣、明日香等联动角色登场。",
-   "The fourth limited-time collaboration between Ateam's mobile game Unison League and Evangelion ran from 23 October to 6 November at 13:59, with Shinji, Asuka and others empowered by great spirits.",
-   "エイチームのスマホアプリ『ユニゾンリーグ』でエヴァンゲリオンとの期間限定第4弾コラボイベントが10月23日～11月6日13:59に開催され、大精霊の力を得たシンジやアスカたちのコラボキャラクターが登場した。",
-   "에이팀 스마트폰 앱 유니즌 리그에서 에반게리온과의 기간 한정 제4탄 콜라보 이벤트가 10월 23일부터 11월 6일 13:59까지 개최돼 대정령의 힘을 얻은 신지와 아스카 등 콜라보 캐릭터가 등장했다.",
-   "La cuarta colaboración temporal entre el juego móvil Unison League de Ateam y Evangelion se celebró del 23 de octubre al 6 de noviembre a las 13:59, con Shinji, Asuka y otros con poder de grandes espíritus.",
-   "La quatrième collaboration temporaire entre le jeu mobile Unison League d'Ateam et Evangelion s'est tenue du 23 octobre au 6 novembre à 13 h 59, avec Shinji, Asuka et d'autres dotés du pouvoir des grands esprits."
+   "Ateam 手機遊戲《Unison League》與福音戰士的期間限定聯動第 4 彈於 2019 年 10 月 23 日至 11 月 6 日 13:59 舉行，獲得大精靈之力的真嗣、明日香等聯動角色登場。",
+   "Ateam 手機遊戲《Unison League》與福音戰士的期間限定聯動第 4 彈於 2019 年 10 月 23 日至 11 月 6 日 13:59 舉行，獲得大精靈之力的真嗣、明日香等聯動角色登場。",
+   "Ateam 手机游戏《Unison League》与福音战士的期间限定联动第 4 弹于 2019 年 10 月 23 日至 11 月 6 日 13:59 举行，获得大精灵之力的真嗣、明日香等联动角色登场。",
+   "The fourth limited-time collaboration between Ateam's mobile game Unison League and Evangelion ran 23 October to 6 November 2019 at 13:59, with Shinji, Asuka and others empowered by great spirits.",
+   "エイチームのスマホアプリ『ユニゾンリーグ』でエヴァンゲリオンとの期間限定第4弾コラボが2019年10月23日～11月6日13:59に開催され、大精霊の力を得たシンジやアスカたちが登場した。",
+   "에이팀 스마트폰 앱 유니즌 리그에서 에반게리온과의 기간 한정 제4탄 콜라보가 2019년 10월 23일~11월 6일 13:59 개최돼 대정령의 힘을 얻은 신지와 아스카 등이 등장했다.",
+   "La cuarta colaboración temporal entre el juego móvil Unison League de Ateam y Evangelion se celebró del 23 de octubre al 6 de noviembre de 2019 a las 13:59, con Shinji, Asuka y otros con poder de grandes espíritus.",
+   "La quatrième collaboration temporaire entre le jeu mobile Unison League d'Ateam et Evangelion s'est tenue du 23 octobre au 6 novembre 2019 à 13 h 59, avec Shinji, Asuka et d'autres dotés du pouvoir des grands esprits."
   ],
   "full": [
-   "<h4>概要</h4><p>Ateam 手機遊戲《Unison League》與福音戰士的期間限定聯動第 4 彈 10 月 23 日至 11 月 6 日 13:59 舉行，獲得大精靈之力的真嗣、明日香等聯動角色登場。</p><h4>詳情</h4><p>聯動角色可於象徵遊戲性的合作必殺技「Unison Attack」中與大精靈一同登場，集齊角色更可使出聯動限定 Unison Attack；登入獎勵全員贈送「UR 渚薰＆リミミン×Mark.06」。聯動限定任務挑戰融合所有使徒之力的「使徒を刈り取る者」等，集點可獲得「[Agni Raja×2 號機] 明日香」；5 對 5 限定「Colosseum」中頭像自動變為福音戰士造型並以特別規則對戰，期間亦有抽獎贈送福音戰士商品活動。</p>",
-   "<h4>概要</h4><p>Ateam 手機遊戲《Unison League》與福音戰士嘅期間限定聯動第 4 彈 10 月 23 日至 11 月 6 日 13:59 舉行，獲得大精靈之力嘅真嗣、明日香等聯動角色登場。</p><h4>詳情</h4><p>聯動角色可喺象徵遊戲性嘅合作必殺技「Unison Attack」中與大精靈一同登場，集齊角色更可使出聯動限定 Unison Attack；登入獎勵全員贈送「UR 渚薰＆リミミン×Mark.06」。聯動限定任務挑戰融合所有使徒之力嘅「使徒を刈り取る者」等，集點可獲得「[Agni Raja×2 號機] 明日香」；5 對 5 限定「Colosseum」中頭像自動變為福音戰士造型並以特別規則對戰，期間亦有抽獎贈送福音戰士商品活動。</p>",
-   "<h4>概要</h4><p>Ateam 手机游戏《Unison League》与福音战士的期间限定联动第 4 弹 10 月 23 日至 11 月 6 日 13:59 举行，获得大精灵之力的真嗣、明日香等联动角色登场。</p><h4>详情</h4><p>联动角色可于象征游戏性的合作必杀技「Unison Attack」中与大精灵一同登场，集齐角色更可使出联动限定 Unison Attack；登入奖励全员赠送「UR 渚薰＆リミミン×Mark.06」。联动限定任务挑战融合所有使徒之力的「使徒を刈り取る者」等，集点可获得「[Agni Raja×2 号机] 明日香」；5 对 5 限定「Colosseum」中头像自动变为福音战士造型并以特别规则对战，期间亦有抽奖赠送福音战士商品活动。</p>",
-   "<h4>Overview</h4><p>The fourth limited-time collaboration between Ateam's mobile game Unison League and Evangelion ran from 23 October to 6 November at 13:59, with Shinji, Asuka and others empowered by great spirits.</p><h4>Details</h4><p>Collaboration characters appeared with great spirits in the cooperative Unison Attack, and gathering them unleashed a collaboration-only Unison Attack; everyone received UR Kaworu & Rimimin × Mark.06 as a login bonus. Limited quests against the Angel Reaper fusing all Angels' power awarded points toward [Agni Raja × Unit-02] Asuka, the 5v5 Colosseum turned avatars into Evangelion designs under special rules, and Evangelion goods were raffled during the period.</p>",
-   "<h4>概要</h4><p>エイチームのスマホアプリ『ユニゾンリーグ』でエヴァンゲリオンとの期間限定第4弾コラボイベントが10月23日～11月6日13:59に開催され、大精霊の力を得たシンジやアスカたちのコラボキャラクターが登場した。</p><h4>詳細</h4><p>ユニゾンアタックに登場する大精霊とコラボキャラクターを集めると限定ユニゾンアタックが見られ、ログインボーナスで「UR 渚カヲル&リミミン×Mark.06」を全員にプレゼント。限定クエストで「使徒を刈り取る者」などに挑んでポイントを集めると「[アグニ・ラージャ×2号機]アスカ」を獲得でき、5人対5人のコロシアムではアバターがエヴァンゲリオン仕様に切り替わった。期間中グッズ抽選キャンペーンも実施された。</p>",
-   "<h4>개요</h4><p>에이팀 스마트폰 앱 유니즌 리그에서 에반게리온과의 기간 한정 제4탄 콜라보 이벤트가 10월 23일부터 11월 6일 13:59까지 개최돼 대정령의 힘을 얻은 신지와 아스카 등 콜라보 캐릭터가 등장했다.</p><h4>상세</h4><p>유니즌 어택에 등장하는 대정령과 콜라보 캐릭터를 모으면 한정 유니즌 어택을 볼 수 있고 로그인 보너스로 UR 나기사 카오루&리미민×Mark.06을 전원에게 선물했다. 한정 퀘스트에서 '사도를 베는 자' 등에 도전해 포인트를 모으면 [아그니 라자×2호기] 아스카를 획득할 수 있었고 5대5 콜로세움에서는 아바타가 에반게리온 사양으로 바뀌었으며 기간 중 굿즈 추첨 캠페인도 실시됐다.</p>",
-   "<h4>Resumen</h4><p>La cuarta colaboración temporal entre el juego móvil Unison League de Ateam y Evangelion se celebró del 23 de octubre al 6 de noviembre a las 13:59, con Shinji, Asuka y otros con poder de grandes espíritus.</p><h4>Detalles</h4><p>Los personajes aparecían con grandes espíritus en el Unison Attack cooperativo y reunirlos desataba un Unison Attack exclusivo; todos recibieron UR Kaworu & Rimimin × Mark.06. Las misiones contra el Segador de Ángeles daban puntos para [Agni Raja × Unidad-02] Asuka, el Coliseo 5 contra 5 convertía avatares en diseños Evangelion y se sortearon productos.</p>",
-   "<h4>Aperçu</h4><p>La quatrième collaboration temporaire entre le jeu mobile Unison League d'Ateam et Evangelion s'est tenue du 23 octobre au 6 novembre à 13 h 59, avec Shinji, Asuka et d'autres dotés du pouvoir des grands esprits.</p><h4>Détails</h4><p>Les personnages apparaissaient avec les grands esprits dans l'Unison Attack coopératif et les réunir déclenchait un Unison Attack exclusif ; tous recevaient UR Kaworu & Rimimin × Mark.06. Les quêtes contre le Faucheur d'Anges donnaient des points pour [Agni Raja × Unité-02] Asuka, le Colisée 5 contre 5 transformait les avatars en designs Evangelion et des produits étaient tirés au sort.</p>"
+   "<h4>概要</h4><p>Ateam 手機遊戲《Unison League》（ユニゾンリーグ）與福音戰士的期間限定聯動第 4 彈於 2019 年 10 月 23 日（星期三）至 11 月 6 日（星期三）13:59 舉行。聯動角色為伊邪那美×初號機真嗣、阿格尼・拉賈×2 號機明日香、阿胡拉・馬茲達×零號機綾波麗、迦樓羅×假設 5 號機真理、溫蒂妮×Mark.06 渚薰，可於合作必殺技「Unison Attack」中與大精靈一同登場，集齊角色更可使出聯動限定 Unison Attack；登入獎勵全員贈送「UR 渚薰＆リミミン×Mark.06」。</p><h4>詳情</h4><p>聯動限定任務包括挑戰融合所有使徒之力的「使徒を刈り取る者」、「大型級使徒襲來」與「使徒ミンとの激闘」，集點可獲得「[アグニ・ラージャ×2号機]アスカ」，圖片亦標示為排名獎勵。5 對 5 限定「Colosseum」中頭像自動變為福音戰士造型並以特別規則對戰。期間抽獎活動獎品（圖片所示）：首次參加必得 Twitter 活動限定寵物造型「のせペンペン」；後日抽選 1 等獎綾波麗（暫稱）模型 2 名、2 等獎初號機刀野薙版模型 3 名、3 等獎聯動復刻怪物選擇券 40 名、4 等獎 30 GEM 400 名、5 等獎 3 GEM 4,000 名、特別獎 SSR 裝備確定券，中選於 2019 年 11 月 13 日（星期三）公布並查看禮物箱。</p>",
+   "<h4>概要</h4><p>Ateam 手機遊戲《Unison League》（ユニゾンリーグ）與福音戰士的期間限定聯動第 4 彈於 2019 年 10 月 23 日（星期三）至 11 月 6 日（星期三）13:59 舉行。聯動角色為伊邪那美×初號機真嗣、阿格尼・拉賈×2 號機明日香、阿胡拉・馬茲達×零號機綾波麗、迦樓羅×假設 5 號機真理、溫蒂妮×Mark.06 渚薰，可於合作必殺技「Unison Attack」中與大精靈一同登場，集齊角色更可使出聯動限定 Unison Attack；登入獎勵全員贈送「UR 渚薰＆リミミン×Mark.06」。</p><h4>詳情</h4><p>聯動限定任務包括挑戰融合所有使徒之力的「使徒を刈り取る者」、「大型級使徒襲來」與「使徒ミンとの激闘」，集點可獲得「[アグニ・ラージャ×2号機]アスカ」，圖片亦標示為排名獎勵。5 對 5 限定「Colosseum」中頭像自動變為福音戰士造型並以特別規則對戰。期間抽獎活動獎品（圖片所示）：首次參加必得 Twitter 活動限定寵物造型「のせペンペン」；後日抽選 1 等獎綾波麗（暫稱）模型 2 名、2 等獎初號機刀野薙版模型 3 名、3 等獎聯動復刻怪物選擇券 40 名、4 等獎 30 GEM 400 名、5 等獎 3 GEM 4,000 名、特別獎 SSR 裝備確定券，中選於 2019 年 11 月 13 日（星期三）公布並查看禮物箱。</p>",
+   "<h4>概要</h4><p>Ateam 手机游戏《Unison League》（ユニゾンリーグ）与福音战士的期间限定联动第 4 弹于 2019 年 10 月 23 日（星期三）至 11 月 6 日（星期三）13:59 举行。联动角色为伊邪那美×初号机真嗣、阿格尼・拉贾×2 号机明日香、阿胡拉・马兹达×零号机绫波丽、迦楼罗×假设 5 号机真理、温蒂妮×Mark.06 渚薰，可于合作必杀技“Unison Attack”中与大精灵一同登场，集齐角色更可使出联动限定 Unison Attack；登入奖励全员赠送“UR 渚薰＆リミミン×Mark.06”。</p><h4>详情</h4><p>联动限定任务包括挑战融合所有使徒之力的“使徒を刈り取る者”、“大型级使徒袭来”与“使徒ミンとの激闘”，集点可获得“[アグニ・ラージャ×2号机]アスカ”，图片亦标示为排名奖励。5 对 5 限定“Colosseum”中头像自动变为福音战士造型并以特别规则对战。期间抽奖活动奖品（图片所示）：首次参加必得 Twitter 活动限定宠物造型“のせペンペン”；后日抽选 1 等奖绫波丽（暂称）模型 2 名、2 等奖初号机刀野薙版模型 3 名、3 等奖联动复刻怪物选择券 40 名、4 等奖 30 GEM 400 名、5 等奖 3 GEM 4,000 名、特别奖 SSR 装备确定券，中选于 2019 年 11 月 13 日（星期三）公布并查看礼物箱。</p>",
+   "<h4>Overview</h4><p>The fourth limited-time Evangelion collaboration in Ateam's mobile game Unison League ran from Wednesday 23 October to Wednesday 6 November 2019 at 13:59. Collaboration characters were Izanami × Unit-01 Shinji, Agni Raja × Unit-02 Asuka, Ahura Mazda × Unit-00 Rei, Garuda × Provisional Unit-05 Mari and Undine × Mark.06 Kaworu, appearing with great spirits in the co-op special move Unison Attack; collecting them enabled a collaboration-only Unison Attack. The login bonus gave everyone UR Kaworu & Limimin × Mark.06.</p><h4>Details</h4><p>Collaboration quests included challenging the Angel-reaping being fusing all Angels' power, large-class Angel attacks and battles with Angel-min, earning points for [Agni Raja × Unit-02] Asuka, also shown as a ranking reward. In the limited 5-vs-5 Colosseum avatars automatically became Evangelion-styled under special rules. Lottery prizes shown in images: first-time participants guaranteed the Twitter-campaign pet outfit Nose PenPen; later draw first prize Rei Ayanami (tentative name) figure for 2 winners, second Unit-01 Yatagarasu version figure for 3, third collaboration revival monster select ticket for 40, fourth 30 GEM for 400, fifth 3 GEM for 4,000, special SSR equipment guaranteed ticket, with winners announced Wednesday 13 November 2019 via the present box.</p>",
+   "<h4>概要</h4><p>エイチームのスマホアプリ『ユニゾンリーグ』でエヴァンゲリオンとの期間限定第4弾コラボイベントが2019年10月23日（水）～11月6日（水）13:59に開催された。コラボキャラクターはイザナミ×初号機シンジ、アグニ・ラージャ×2号機アスカ、アフラ・マズダ×零号機レイ、ガルーダ×仮設5号機マリ、ウンディーネ×Mark.06カヲルで、協力必殺技「ユニゾンアタック」に大精霊と登場し、集めるとコラボ限定ユニゾンアタックが出せた。ログインボーナスでは「UR 渚カヲル&リミミン×Mark.06」が全員にプレゼントされた。</p><h4>詳細</h4><p>コラボ限定クエストではあらゆる使徒の力を融合した「使徒を刈り取る者」への挑戦、「大型級使徒襲来」、「使徒ミンとの激闘」をクリアしてポイントを集め「[アグニ・ラージャ×2号機]アスカ」を獲得でき、画像ではランキング報酬とも示された。5人対5人の限定「コロシアム」ではアバターが自動的にエヴァンゲリオンのものに切り替わり特別ルールでバトルできた。抽選賞品（画像）：初回参加でTwitterキャンペーン限定ペットコーデ「のせペンペン」が必ずもらえ、後日抽選で1等賞アヤナミレイ（仮称）フィギュア2名、2等賞初号機刀野薙バージョンフィギュア3名、3等賞コラボ復刻モンスターセレクトチケット40名、4等賞30GEM 400名、5等賞3GEM 4,000名、特別賞SSR装備確定チケット、当選発表は2019年11月13日（水）にプレゼントボックスで確認する形だった。</p>",
+   "<h4>개요</h4><p>에이팀 스마트폰 앱 유니즌 리그에서 에반게리온과의 기간 한정 제4탄 콜라보 이벤트가 2019년 10월 23일(수)~11월 6일(수) 13:59 개최됐다. 콜라보 캐릭터는 이자나미×초호기 신지, 아그니 라자×2호기 아스카, 아후라 마즈다×영호기 레이, 가루다×가설 5호기 마리, 운디네×Mark.06 카오루로 협력 필살기 '유니즌 어택'에 대정령과 등장했고 모으면 콜라보 한정 유니즌 어택을 쓸 수 있었다. 로그인 보너스로 'UR 나기사 카오루&리미민×Mark.06'을 전원에게 증정했다.</p><h4>상세</h4><p>콜라보 한정 퀘스트에서는 모든 사도의 힘을 융합한 '사도를 베는 자' 도전, '대형급 사도 습래', '사도민과의 격투'를 클리어해 포인트를 모아 '[아그니 라자×2호기] 아스카'를 얻을 수 있었고 이미지에서는 랭킹 보상으로도 표시됐다. 5대5 한정 '콜로세움'에서는 아바타가 자동으로 에반게리온 모습으로 바뀌어 특별 규칙으로 배틀했다. 추첨 상품(이미지): 첫 참가 시 트위터 캠페인 한정 펫 코디 '노세 펜펜' 확정, 후일 추첨 1등 아야나미 레이(가칭) 피규어 2명, 2등 초호기 야타가라스 버전 피규어 3명, 3등 콜라보 복각 몬스터 셀렉트 티켓 40명, 4등 30GEM 400명, 5등 3GEM 4,000명, 특별상 SSR 장비 확정 티켓, 당첨 발표는 2019년 11월 13일(수) 선물 상자 확인 방식이었다.</p>",
+   "<h4>Resumen</h4><p>La cuarta colaboración temporal con Evangelion en el juego móvil Unison League de Ateam se celebró del miércoles 23 de octubre al miércoles 6 de noviembre de 2019 a las 13:59. Personajes: Izanami × Unidad-01 Shinji, Agni Raja × Unidad-02 Asuka, Ahura Mazda × Unidad-00 Rei, Garuda × Unidad Provisional-05 Mari y Undine × Mark.06 Kaworu, con grandes espíritus en el ataque cooperativo Unison Attack; reunirlos permitía un Unison Attack exclusivo. El bonus de inicio de sesión daba a todos UR Kaworu & Limimin × Mark.06.</p><h4>Detalles</h4><p>Las misiones incluían desafiar al segador de Ángeles que fusiona su poder, ataques de Ángeles grandes y batallas con Angel-min, ganando puntos para [Agni Raja × Unidad-02] Asuka, también mostrada como recompensa de clasificación. En el Colosseum limitado 5 contra 5 los avatares se volvían estilo Evangelion con reglas especiales. Premios del sorteo en imágenes: primera participación con traje de mascota Nose PenPen de campaña Twitter garantizado; sorteo posterior primer premio figura Rei Ayanami (nombre provisional) para 2, segundo figura Unidad-01 versión Yatagarasu para 3, tercero ticket selecto de monstruo revival para 40, cuarto 30 GEM para 400, quinto 3 GEM para 4.000, especial ticket SSR de equipo garantizado, ganadores el miércoles 13 de noviembre de 2019 en la caja de regalos.</p>",
+   "<h4>Aperçu</h4><p>La quatrième collaboration temporaire Evangelion dans le jeu mobile Unison League d'Ateam s'est tenue du mercredi 23 octobre au mercredi 6 novembre 2019 à 13 h 59. Personnages : Izanami × Unité-01 Shinji, Agni Raja × Unité-02 Asuka, Ahura Mazda × Unité-00 Rei, Garuda × Unité Provisoire-05 Mari et Undine × Mark.06 Kaworu, avec de grands esprits dans l'attaque coopérative Unison Attack ; les réunir permettait un Unison Attack exclusif. Le bonus de connexion donnait à tous UR Kaworu & Limimin × Mark.06.</p><h4>Détails</h4><p>Les quêtes comprenaient défier le faucheur d'Anges fusionnant leur pouvoir, attaques d'Anges géants et batailles contre Angel-min, gagnant des points pour [Agni Raja × Unité-02] Asuka, aussi montrée comme récompense de classement. Dans le Colosseum limité 5 contre 5 les avatars devenaient style Evangelion sous règles spéciales. Prix de loterie en images : première participation avec tenue de familier Nose PenPen campagne Twitter garantie ; tirage ultérieur premier prix figurine Rei Ayanami (nom provisoire) pour 2, deuxième figurine Unité-01 version Yatagarasu pour 3, troisième ticket select monstre revival pour 40, quatrième 30 GEM pour 400, cinquième 3 GEM pour 4 000, spécial ticket SSR équipement garanti, gagnants le mercredi 13 novembre 2019 via la boîte cadeaux.</p>"
   ],
   "d": [
-   "Ateam 手機遊戲《Unison League》與福音戰士的期間限定聯動第 4 彈 10 月 23 日至 11 月 6 日 13:59 舉行，獲得大精靈之力的真嗣、明日香等聯動角色登場。",
-   "Ateam 手機遊戲《Unison League》與福音戰士嘅期間限定聯動第 4 彈 10 月 23 日至 11 月 6 日 13:59 舉行，獲得大精靈之力嘅真嗣、明日香等聯動角色登場。",
-   "Ateam 手机游戏《Unison League》与福音战士的期间限定联动第 4 弹 10 月 23 日至 11 月 6 日 13:59 举行，获得大精灵之力的真嗣、明日香等联动角色登场。",
-   "The fourth limited-time collaboration between Ateam's mobile game Unison League and Evangelion ran from 23 October to 6 November at 13:59, with Shinji, Asuka and others empowered by great spirits.",
-   "エイチームのスマホアプリ『ユニゾンリーグ』でエヴァンゲリオンとの期間限定第4弾コラボイベントが10月23日～11月6日13:59に開催され、大精霊の力を得たシンジやアスカたちのコラボキャラクターが登場した。",
-   "에이팀 스마트폰 앱 유니즌 리그에서 에반게리온과의 기간 한정 제4탄 콜라보 이벤트가 10월 23일부터 11월 6일 13:59까지 개최돼 대정령의 힘을 얻은 신지와 아스카 등 콜라보 캐릭터가 등장했다.",
-   "La cuarta colaboración temporal entre el juego móvil Unison League de Ateam y Evangelion se celebró del 23 de octubre al 6 de noviembre a las 13:59, con Shinji, Asuka y otros con poder de grandes espíritus.",
-   "La quatrième collaboration temporaire entre le jeu mobile Unison League d'Ateam et Evangelion s'est tenue du 23 octobre au 6 novembre à 13 h 59, avec Shinji, Asuka et d'autres dotés du pouvoir des grands esprits."
+   "Ateam 手機遊戲《Unison League》與福音戰士的期間限定聯動第 4 彈於 2019 年 10 月 23 日至 11 月 6 日 13:59 舉行，獲得大精靈之力的真嗣、明日香等聯動角色登場。",
+   "Ateam 手機遊戲《Unison League》與福音戰士的期間限定聯動第 4 彈於 2019 年 10 月 23 日至 11 月 6 日 13:59 舉行，獲得大精靈之力的真嗣、明日香等聯動角色登場。",
+   "Ateam 手机游戏《Unison League》与福音战士的期间限定联动第 4 弹于 2019 年 10 月 23 日至 11 月 6 日 13:59 举行，获得大精灵之力的真嗣、明日香等联动角色登场。",
+   "The fourth limited-time collaboration between Ateam's mobile game Unison League and Evangelion ran 23 October to 6 November 2019 at 13:59, with Shinji, Asuka and others empowered by great spirits.",
+   "エイチームのスマホアプリ『ユニゾンリーグ』でエヴァンゲリオンとの期間限定第4弾コラボが2019年10月23日～11月6日13:59に開催され、大精霊の力を得たシンジやアスカたちが登場した。",
+   "에이팀 스마트폰 앱 유니즌 리그에서 에반게리온과의 기간 한정 제4탄 콜라보가 2019년 10월 23일~11월 6일 13:59 개최돼 대정령의 힘을 얻은 신지와 아스카 등이 등장했다.",
+   "La cuarta colaboración temporal entre el juego móvil Unison League de Ateam y Evangelion se celebró del 23 de octubre al 6 de noviembre de 2019 a las 13:59, con Shinji, Asuka y otros con poder de grandes espíritus.",
+   "La quatrième collaboration temporaire entre le jeu mobile Unison League d'Ateam et Evangelion s'est tenue du 23 octobre au 6 novembre 2019 à 13 h 59, avec Shinji, Asuka et d'autres dotés du pouvoir des grands esprits."
   ],
   "p1": [
-   "日期／期間：2019-10-23",
-   "日期／期間：2019-10-23",
-   "日期／期间：2019-10-23",
-   "Date / Period: 2019-10-23",
-   "日付・期間：2019-10-23",
-   "날짜·기간：2019-10-23",
-   "Fecha / periodo: 2019-10-23",
-   "Date / période: 2019-10-23"
+   "期間：2019 年 10 月 23 日至 11 月 6 日 13:59",
+   "期間：2019 年 10 月 23 日至 11 月 6 日 13:59",
+   "期间：2019 年 10 月 23 日至 11 月 6 日 13:59",
+   "Period: 23 Oct–6 Nov 2019, 13:59",
+   "期間：2019年10月23日～11月6日13:59",
+   "기간: 2019년 10월 23일~11월 6일 13:59",
+   "Periodo: 23 oct.–6 nov. 2019, 13:59",
+   "Période : 23 oct.–6 nov. 2019, 13 h 59"
+  ],
+  "p2": [
+   "平台：Ateam 手機遊戲《Unison League》",
+   "平台：Ateam 手機遊戲《Unison League》",
+   "平台：Ateam 手机游戏《Unison League》",
+   "Platform: Ateam mobile game Unison League",
+   "プラットフォーム：エイチームスマホアプリ『ユニゾンリーグ』",
+   "플랫폼: 에이팀 스마트폰 앱 유니즌 리그",
+   "Plataforma: juego móvil Unison League de Ateam",
+   "Plateforme : jeu mobile Unison League d'Ateam"
+  ],
+  "gal1": [
+   "聯動角色真嗣、明日香、綾波麗與大精靈",
+   "聯動角色真嗣、明日香、綾波麗與大精靈",
+   "联动角色真嗣、明日香、绫波丽与大精灵",
+   "Collaboration Shinji, Asuka and Rei with great spirits",
+   "コラボシンジ、アスカ、レイと大精霊",
+   "콜라보 신지, 아스카, 레이와 대정령",
+   "Shinji, Asuka y Rei de colaboración con grandes espíritus",
+   "Shinji, Asuka et Rei de collaboration avec grands esprits"
+  ],
+  "gal2": [
+   "聯動角色真理、渚薰與大精靈",
+   "聯動角色真理、渚薰與大精靈",
+   "联动角色真理、渚薰与大精灵",
+   "Collaboration Mari and Kaworu with great spirits",
+   "コラボマリ、カヲルと大精霊",
+   "콜라보 마리, 카오루와 대정령",
+   "Mari y Kaworu de colaboración con grandes espíritus",
+   "Mari et Kaworu de collaboration avec grands esprits"
+  ],
+  "gal3": [
+   "登入獎勵 UR 渚薰＆リミミン×Mark.06",
+   "登入獎勵 UR 渚薰＆リミミン×Mark.06",
+   "登入奖励 UR 渚薰＆リミミン×Mark.06",
+   "Login bonus UR Kaworu & Limimin × Mark.06",
+   "ログインボーナスUR渚カヲル&リミミン×Mark.06",
+   "로그인 보너스 UR 나기사 카오루&리미민×Mark.06",
+   "Bonus de inicio UR Kaworu & Limimin × Mark.06",
+   "Bonus de connexion UR Kaworu & Limimin × Mark.06"
+  ],
+  "gal4": [
+   "聯動任務「使徒を刈り取る者」",
+   "聯動任務「使徒を刈り取る者」",
+   "联动任务“使徒を刈り取る者”",
+   "Collaboration quest Angel-reaping being",
+   "コラボクエスト「使徒を刈り取る者」",
+   "콜라보 퀘스트 '사도를 베는 자'",
+   "Misión del segador de Ángeles",
+   "Quête du faucheur d'Anges"
+  ],
+  "gal5": [
+   "排名獎勵明日香＆2 號機×阿格尼・拉賈",
+   "排名獎勵明日香＆2 號機×阿格尼・拉賈",
+   "排名奖励明日香＆2 号机×阿格尼・拉贾",
+   "Ranking reward Asuka & Unit-02 × Agni Raja",
+   "ランキング報酬アスカ&2号機×アグニ・ラージャ",
+   "랭킹 보상 아스카&2호기×아그니 라자",
+   "Recompensa de clasificación Asuka & Unidad-02 × Agni Raja",
+   "Récompense de classement Asuka & Unité-02 × Agni Raja"
+  ],
+  "gal6": [
+   "5 對 5 聯動 Colosseum",
+   "5 對 5 聯動 Colosseum",
+   "5 对 5 联动 Colosseum",
+   "5-vs-5 collaboration Colosseum",
+   "5対5コラボコロシアム",
+   "5대5 콜라보 콜로세움",
+   "Colosseum de colaboración 5 contra 5",
+   "Colosseum de collaboration 5 contre 5"
+  ],
+  "gal7": [
+   "抽獎獎品一覽與 11 月 13 日中選公布",
+   "抽獎獎品一覽與 11 月 13 日中選公布",
+   "抽奖奖品一览与 11 月 13 日中选公布",
+   "Lottery prize list and 13 November winner announcement",
+   "抽選賞品一覧と11月13日当選発表",
+   "추첨 상품 일람과 11월 13일 당첨 발표",
+   "Lista de premios y anuncio de ganadores el 13 de noviembre",
+   "Liste des prix et annonce des gagnants le 13 novembre"
+  ],
+  "alt": [
+   "福音戰士×Unison League 第 4 彈聯動主視覺，標示 2019 年 10 月 23 日起",
+   "福音戰士×Unison League 第 4 彈聯動主視覺，標示 2019 年 10 月 23 日起",
+   "福音战士×Unison League 第 4 弹联动主视觉，标示 2019 年 10 月 23 日起",
+   "Evangelion × Unison League vol. 4 key visual dated from 23 Oct 2019",
+   "エヴァンゲリオン×ユニゾンリーグ第4弾キービジュアル、2019年10月23日から",
+   "에반게리온×유니즌 리그 제4탄 키 비주얼, 2019년 10월 23일부터",
+   "Imagen principal Evangelion × Unison League vol. 4 desde 23 oct. 2019",
+   "Visuel Evangelion × Unison League vol. 4 dès le 23 oct. 2019"
   ]
- }
+ },
+ "related": [
+  "collab:gm162",
+  "collab:gm183",
+  "collab:gm191"
+ ],
+ "images": [
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6860466dff31c1e6de308d89b1833038.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b844858dcfc129c8db9dff6e34bd8ccc.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-46a6f5703d98fa3cc59a303748b1e8a1.webp",
+   "altKey": "gal3"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5435b30219d3b7d5c02d3d6af6dbaf5c.webp",
+   "altKey": "gal4"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8a72e51fc4d2cf39a69fe358e6aa5cbd.webp",
+   "altKey": "gal5"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2e48e5218fa5dfcd9aa597bf7aa490b7.webp",
+   "altKey": "gal6"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d175c0207b72477373229ad8e8cdcef0.webp",
+   "altKey": "gal7"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 8,
+  "detailsChecked": true,
+  "imagesOmitted": "pic_uni2.jpg is the same key art as pic_uni1.jpg in a different layout without the start date; counted once, kept pic_uni1.jpg with date, pic_uni2 omitted as near-duplicate."
+ },
+ "updatedAt": "2026-12-27"
 }

@@ -5,46 +5,73 @@
   "regions": [
     "jp"
   ],
-  "search": "エヴァンゲリオンイラスト集2007-2017 福音戰士插畫集 複製畫展 reproduction exhibition 紀伊國屋書店新宿本店 Kinokuniya Shinjuku プリモアート Primo Art 本田雄 貞本義行|cat.collab",
+  "search": "エヴァンゲリオンイラスト集2007-2017 福音戰士插畫集 複製畫展 reproduction exhibition 紀伊國屋書店新宿本店 Kinokuniya Shinjuku プリモアート Primo Art 本田雄 貞本義行 大垣書店京都本店 Ogaki Shoten Kyoto 高橋洋子 Yoko Takahashi 一日店長 EVANGELION STORE KYOTO SUINA室町 2019-10-02 2019|cat.collab",
   "searchIdx": 2282,
   "unconfirmed": true,
-  "titleFallback": "「福音戰士插畫集 2007-2017」複製畫展 紀伊國屋新宿（2021）",
+  "titleFallback": "「福音戰士插畫集 2007-2017」複製畫展（2019–2021）",
   "images": [
     {
       "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c090dc96c9e86f0351a58e8eaa1a5cce.webp",
       "alt": "複製畫展主視覺，標示展期與紀伊國屋新宿本店 1 樓 B zone",
       "altKey": "alt",
-      "strip": 0
+      "strip": 0,
+      "stage": "2021-01-17"
     },
     {
       "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cbdd3f57338e56771063d45913e29143.webp",
       "alt": "插畫集封面等彩色插畫樣本拼圖",
       "altKey": "gal1",
-      "strip": 1
+      "strip": 1,
+      "stage": "2021-01-17"
     },
     {
       "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-421a2524f98730a701b17842ab50cfff.webp",
       "alt": "四幅彩色插畫樣本並排",
       "altKey": "gal2",
-      "strip": 1
+      "strip": 1,
+      "stage": "2021-01-17"
     },
     {
       "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a0cfbb9fc8e3f293e327ecd1889ef96.webp",
       "alt": "橙色背景角色群像插畫樣本",
       "altKey": "gal3",
-      "strip": 1
+      "strip": 1,
+      "stage": "2021-01-17"
     },
     {
       "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6564c26209e0c3d9fb0521f89e261ae5.webp",
       "alt": "駕駛員與機體暗色插畫樣本",
       "altKey": "gal4",
-      "strip": 1
+      "strip": 1,
+      "stage": "2021-01-17"
     },
     {
       "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c31d1051cb5ef6c7dfa5e1a6704d3ee2.webp",
       "alt": "三幅彩色插畫樣本並排",
       "altKey": "gal5",
-      "strip": 1
+      "strip": 1,
+      "stage": "2021-01-17"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-df1dfea7a82b81881a72a0162be17547.webp",
+      "alt": "複製畫展主視覺，2019年10月16日至11月17日大垣書店京都本店",
+      "altKey": "gal6",
+      "strip": 1,
+      "stage": "2019-10-02"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c0f963505a10834e82b54693d568b7f1.webp",
+      "alt": "EVANGELION STORE KYOTO標誌",
+      "altKey": "gal7",
+      "strip": 1,
+      "stage": "2019-10-02"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-958ec52b078d79b6df75fcace446a4e9.webp",
+      "alt": "高橋洋子一日店長、簽名CD交接會及座談會海報，11月2日",
+      "altKey": "gal8",
+      "strip": 1,
+      "stage": "2019-10-02"
     }
   ],
   "sources": [
@@ -52,65 +79,72 @@
       "href": "https://www.eva-info.jp/12263",
       "label": "EVA INFO JP",
       "publishedAt": "2021-01-17"
+    },
+    {
+      "href": "https://www.eva-info.jp/7059",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-10-02"
     }
   ],
   "extraCloseDiv": false,
-  "publishedAt": "2021-01-17",
+  "publishedAt": "2019-10-02",
   "publishedStatus": "confirmed",
   "releaseAt": null,
   "eventPeriod": {
-    "start": "2021-01-16",
+    "start": "2019-10-16",
     "end": "2021-02-14"
   },
   "coverage": {
-    "sourceImages": 6,
-    "detailsChecked": true
+    "sourceImages": 9,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch67: Kyoto 2019 stage synced from eva-7059; 3 new images added (key visual, EVANGELION STORE KYOTO logo, Yoko Takahashi poster), 5 Kyoto sample reproductions already on card from 2021 stage and not duplicated. Ogaki Yoko page 404 checked 2026-12-27, not linked."
   },
   "related": [
-    "news:eva-12263"
+    "news:eva-12263",
+    "news:eva-7059"
   ],
   "addedAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-27",
   "i18n": {
     "t": [
-      "「福音戰士插畫集 2007-2017」複製畫展 紀伊國屋新宿（2021）",
-      "「福音戰士插畫集 2007-2017」複製畫展 紀伊國屋新宿（2021）",
-      "「福音战士插画集 2007-2017」复制画展 纪伊国屋新宿（2021）",
-      "Evangelion Illustration Collection 2007-2017 Reproduction Exhibition, Kinokuniya Shinjuku (2021)",
-      "『エヴァンゲリオンイラスト集2007-2017』複製画展 紀伊國屋新宿（2021）",
-      "《에반게리온 일러스트집 2007-2017》 복제화전 기노쿠니야 신주쿠(2021)",
-      "Exposición de reproducciones de la Colección de ilustraciones Evangelion 2007-2017, Kinokuniya Shinjuku (2021)",
-      "Exposition de reproductions de la Collection d’illustrations Evangelion 2007-2017, Kinokuniya Shinjuku (2021)"
+      "「福音戰士插畫集 2007-2017」複製畫展（2019–2021）",
+      "「福音戰士插畫集 2007-2017」複製畫展（2019–2021）",
+      "“福音战士插画集 2007-2017”复制画展（2019–2021）",
+      "Evangelion Illustration Collection 2007-2017 Reproduction Exhibition (2019–2021)",
+      "『エヴァンゲリオンイラスト集2007-2017』複製画展（2019–2021）",
+      "《에반게리온 일러스트집 2007-2017》 복제화전(2019–2021)",
+      "Exposición de reproducciones de la Colección de ilustraciones Evangelion 2007-2017 (2019–2021)",
+      "Exposition de reproductions de la Collection d’illustrations Evangelion 2007-2017 (2019–2021)"
     ],
     "o": [
-      "紀伊國屋書店新宿本店",
-      "紀伊國屋書店新宿本店",
-      "纪伊国屋书店新宿本店",
-      "Kinokuniya Shinjuku Main Store",
-      "紀伊國屋書店新宿本店",
-      "기노쿠니야 서점 신주쿠 본점",
-      "Librería Kinokuniya Shinjuku",
-      "Librairie Kinokuniya Shinjuku"
+      "大垣書店京都本店／紀伊國屋書店新宿本店",
+      "大垣書店京都本店／紀伊國屋書店新宿本店",
+      "大垣书店京都本店／纪伊国屋书店新宿本店",
+      "Ogaki Shoten Kyoto Main Store / Kinokuniya Shinjuku Main Store",
+      "大垣書店京都本店／紀伊國屋書店新宿本店",
+      "오가키 서점 교토 본점／기노쿠니야 서점 신주쿠 본점",
+      "Ogaki Shoten Kioto / Librería Kinokuniya Shinjuku",
+      "Ogaki Shoten Kyoto / Librairie Kinokuniya Shinjuku"
     ],
     "s": [
-      "收錄《福音戰士新劇場版》600 多幅彩色插畫的插畫集複製畫展，2021 年 1 月 16 日至 2 月 14 日在紀伊國屋書店新宿本店 1 樓 B zone 舉行，免費入場並接受訂購。",
-      "收錄《福音戰士新劇場版》600 多幅彩色插畫的插畫集複製畫展，2021 年 1 月 16 日至 2 月 14 日在紀伊國屋書店新宿本店 1 樓 B zone 舉行，免費入場並接受訂購。",
-      "收录《福音战士新剧场版》600 多幅彩色插画的插画集复制画展，2021 年 1 月 16 日至 2 月 14 日在纪伊国屋书店新宿本店 1 楼 B zone 举行，免费入场并接受订购。",
-      "A reproduction exhibition from the illustration book collecting over 600 colour illustrations from Evangelion New Theatrical ran from 16 January to 14 February 2021 at Kinokuniya Shinjuku Main Store 1F B zone, free to enter with orders accepted.",
-      "『ヱヴァンゲリヲン新劇場版』のカラーイラスト600点以上を収録したイラスト集の複製画展が2021年1月16日から2月14日まで紀伊國屋書店新宿本店1F B zoneで開催され、入場無料で注文を受け付けた。",
-      "《에반게리온 신극장판》 컬러 일러스트 600점 이상을 수록한 일러스트집 복제화전이 2021년 1월 16일부터 2월 14일까지 기노쿠니야 서점 신주쿠 본점 1층 B zone에서 열렸고 무료 입장에 주문을 받았다.",
-      "Una exposición de reproducciones del libro con más de 600 ilustraciones en color de Evangelion New Theatrical se celebró del 16 de enero al 14 de febrero de 2021 en Kinokuniya Shinjuku planta 1 B zone, entrada gratuita y pedidos aceptados.",
-      "Une exposition de reproductions du livre de plus de 600 illustrations couleur d’Evangelion New Theatrical s’est tenue du 16 janvier au 14 février 2021 au Kinokuniya Shinjuku 1er étage B zone, entrée gratuite et commandes acceptées."
+      "收錄《福音戰士新劇場版》600 多幅彩色插畫的插畫集複製畫展，先於 2019 年 10 月 16 日至 11 月 17 日在大垣書店京都本店舉行，其後巡迴至紀伊國屋書店新宿本店（2021 年 1 月 16 日至 2 月 14 日），兩場均免費入場並接受訂購。",
+      "收錄《福音戰士新劇場版》600 多幅彩色插畫的插畫集複製畫展，先於 2019 年 10 月 16 日至 11 月 17 日在大垣書店京都本店舉行，其後巡迴至紀伊國屋書店新宿本店（2021 年 1 月 16 日至 2 月 14 日），兩場均免費入場並接受訂購。",
+      "收录《福音战士新剧场版》600 多幅彩色插画的插画集复制画展，先于 2019 年 10 月 16 日至 11 月 17 日在大垣书店京都本店举行，其后巡回至纪伊国屋书店新宿本店（2021 年 1 月 16 日至 2 月 14 日），两场均免费入场并接受订购。",
+      "The reproduction exhibition from the illustration book collecting over 600 colour illustrations from Evangelion New Theatrical ran first at Ogaki Shoten Kyoto from 16 October to 17 November 2019, then toured to Kinokuniya Shinjuku from 16 January to 14 February 2021, free to enter with orders accepted at both venues.",
+      "『ヱヴァンゲリヲン新劇場版』のカラーイラスト600点以上を収録したイラスト集の複製画展は、まず2019年10月16日から11月17日まで大垣書店京都本店で開催され、その後紀伊國屋書店新宿本店（2021年1月16日～2月14日）へ巡回し、両会場とも入場無料で注文を受け付けた。",
+      "《에반게리온 신극장판》 컬러 일러스트 600점 이상을 수록한 일러스트집 복제화전은 먼저 2019년 10월 16일부터 11월 17일까지 오가키 서점 교토 본점에서 열렸고, 이후 기노쿠니야 서점 신주쿠 본점(2021년 1월 16일~2월 14일)으로 순회했으며 두 곳 모두 무료 입장에 주문을 받았다.",
+      "La exposición de reproducciones del libro con más de 600 ilustraciones en color de Evangelion New Theatrical se celebró primero en Ogaki Shoten Kioto del 16 de octubre al 17 de noviembre de 2019 y después en Kinokuniya Shinjuku del 16 de enero al 14 de febrero de 2021, gratis y con pedidos en ambas sedes.",
+      "L’exposition de reproductions du livre réunissant plus de 600 illustrations couleur d’Evangelion New Theatrical s’est tenue d’abord chez Ogaki Shoten Kyoto du 16 octobre au 17 novembre 2019, puis chez Kinokuniya Shinjuku du 16 janvier au 14 février 2021, en entrée libre avec commandes aux deux lieux."
     ],
     "p": [
-      "<h4>聯動概要</h4><p>收錄《福音戰士新劇場版》系列 600 多幅彩色插畫的書籍《福音戰士插畫集 2007-2017》複製畫展，於紀伊國屋書店新宿本店舉行，精選書中插畫展出；亦展出插畫集未收錄的 2010、2014、2015 年彩色月曆複製畫。店內設 EVA 商品特設角，活動內亦販售 EVA 商品與官方書籍。</p><h4>內容與展開</h4><p>展期 2021 年 1 月 16 日（星期六）至 2 月 14 日（星期日），營業時間 10:30–20:00，地點紀伊國屋書店新宿本店 1 樓 B zone（東京都新宿區新宿 3-17-7），免費入場。內容為《福音戰士插畫集 2007-2017》與彩色月曆複製畫展示及訂購受理，包括本田雄繪製的封面插畫等書中彩色插畫，以高精細 Primo Art 技術製成複製畫。Primo Art 為可輸出複製原畫的高精細印刷技術，以高解像度數碼數據經 DNP 專用色彩表數碼處理，忠實再現接近原畫的色調與筆觸及細膩階調，可印於畫材紙、畫布、和紙、背光膠片等。插畫師（五十音順）包括岩里昌則（色彩數碼部）、串田達也、貞本義行、鈴木貴志（色彩數碼部）、鶴巻和哉、本田雄、前田真宏、増尾昭一、松井祐亮（Studio Khara 數碼部）、松原秀典、宮城健（色彩數碼部）、山下いくと等。圖片為樣本水印圖。複製畫亦於 2021 年 1 月 18 日至 2 月 14 日在 EVANGELION STORE 線上期間限定販售，可訂購會場展出的複製畫。</p><h4>2021-01-17｜公布，展期 1 月 16 日至 2 月 14 日</h4><p>2021 年 1 月 17 日公布，階段記錄見<a href=\"/news/eva-12263/\">2021 年 1 月 17 日記錄</a>。</p>",
-      "<h4>聯動概要</h4><p>收錄《福音戰士新劇場版》系列 600 多幅彩色插畫的書籍《福音戰士插畫集 2007-2017》複製畫展，於紀伊國屋書店新宿本店舉行，精選書中插畫展出；亦展出插畫集未收錄的 2010、2014、2015 年彩色月曆複製畫。店內設 EVA 商品特設角，活動內亦販售 EVA 商品與官方書籍。</p><h4>內容與展開</h4><p>展期 2021 年 1 月 16 日（星期六）至 2 月 14 日（星期日），營業時間 10:30–20:00，地點紀伊國屋書店新宿本店 1 樓 B zone（東京都新宿區新宿 3-17-7），免費入場。內容為《福音戰士插畫集 2007-2017》與彩色月曆複製畫展示及訂購受理，包括本田雄繪製的封面插畫等書中彩色插畫，以高精細 Primo Art 技術製成複製畫。Primo Art 為可輸出複製原畫的高精細印刷技術，以高解像度數碼數據經 DNP 專用色彩表數碼處理，忠實再現接近原畫的色調與筆觸及細膩階調，可印於畫材紙、畫布、和紙、背光膠片等。插畫師（五十音順）包括岩里昌則（色彩數碼部）、串田達也、貞本義行、鈴木貴志（色彩數碼部）、鶴巻和哉、本田雄、前田真宏、増尾昭一、松井祐亮（Studio Khara 數碼部）、松原秀典、宮城健（色彩數碼部）、山下いくと等。圖片為樣本水印圖。複製畫亦於 2021 年 1 月 18 日至 2 月 14 日在 EVANGELION STORE 線上期間限定販售，可訂購會場展出的複製畫。</p><h4>2021-01-17｜公布，展期 1 月 16 日至 2 月 14 日</h4><p>2021 年 1 月 17 日公布，階段記錄見<a href=\"/news/eva-12263/\">2021 年 1 月 17 日記錄</a>。</p>",
-      "<h4>联动概要</h4><p>收录《福音战士新剧场版》系列 600 多幅彩色插画的书籍《福音战士插画集 2007-2017》复制画展，于纪伊国屋书店新宿本店举行，精选书中插画展出；亦展出插画集未收录的 2010、2014、2015 年彩色月历复制画。店内设 EVA 商品特设角，活动内亦贩售 EVA 商品与官方书籍。</p><h4>内容与展开</h4><p>展期 2021 年 1 月 16 日（星期六）至 2 月 14 日（星期日），营业时间 10:30–20:00，地点纪伊国屋书店新宿本店 1 楼 B zone（东京都新宿区新宿 3-17-7），免费入场。内容为《福音战士插画集 2007-2017》与彩色月历复制画展示及订购受理，包括本田雄绘制的封面插画等书中彩色插画，以高精细 Primo Art 技术制成复制画。Primo Art 为可输出复制原画的高精细印刷技术，以高解像度数码数据经 DNP 专用色彩表数码处理，忠实再现接近原画的色调与笔触及细腻阶调，可印于画材纸、画布、和纸、背光胶片等。插画师（五十音顺）包括岩里昌则（色彩数码部）、串田达也、贞本义行、铃木贵志（色彩数码部）、鹤巻和哉、本田雄、前田真宏、増尾昭一、松井祐亮（Studio Khara 数码部）、松原秀典、宫城健（色彩数码部）、山下いくと等。图片为样本水印图。复制画亦于 2021 年 1 月 18 日至 2 月 14 日在 EVANGELION STORE 线上期间限定贩售，可订购会场展出的复制画。</p><h4>2021-01-17｜公布，展期 1 月 16 日至 2 月 14 日</h4><p>2021 年 1 月 17 日公布，阶段记录见<a href=\"/news/eva-12263/\">2021 年 1 月 17 日记录</a>。</p>",
-      "<h4>Collaboration overview</h4><p>A reproduction exhibition for the book Evangelion Illustration Collection 2007-2017, collecting over 600 colour illustrations from the Evangelion New Theatrical series, was held at Kinokuniya Shinjuku Main Store with selected illustrations from the book; it also showed reproductions of 2010, 2014 and 2015 colour calendars not included in the book. The store set up a special EVA goods corner, and EVA goods and official books were also sold during the event.</p><h4>Contents and rollout</h4><p>The exhibition ran from Saturday 16 January to Sunday 14 February 2021, 10:30–20:00, at Kinokuniya Shinjuku Main Store 1F B zone (Shinjuku 3-17-7, Shinjuku-ku, Tokyo), with free entry. It displayed and took orders for reproductions from Evangelion Illustration Collection 2007-2017 and colour calendars, including colour illustrations from the book such as Takeshi Honda’s cover illustration, made as reproductions with high-definition Primo Art technology. Primo Art is a high-definition printing technology for reproducing original artwork, using high-resolution digital data processed with DNP’s dedicated colour tables to faithfully recreate tones, brushwork and fine gradations close to the original, printable on art paper, canvas, washi, backlit film and more. Illustrators (in gojuon order) included Masanori Iwasato (colour digital department), Tatsuya Kushida, Yoshiyuki Sadamoto, Takashi Suzuki (colour digital department), Kazuya Tsurumaki, Takeshi Honda, Mahiro Maeda, Shoichi Masuo, Yusuke Matsui (Studio Khara digital department), Hidenori Matsubara, Ken Miyagi (colour digital department) and Ikuto Yamashita, among others. Images were watermarked samples. Reproductions were also sold for a limited period at EVANGELION STORE online from 18 January to 14 February 2021, where the exhibited reproductions could be ordered.</p><h4>2021-01-17 | Announced; exhibition 16 January to 14 February</h4><p>Announced on 17 January 2021; see the <a href=\"/news/eva-12263/\">17 January 2021 record</a>.</p>",
-      "<h4>コラボ概要</h4><p>『ヱヴァンゲリヲン新劇場版』シリーズのカラーイラスト600点以上を収録した書籍『エヴァンゲリオンイラスト集2007-2017』の複製画展が紀伊國屋書店新宿本店で開催され、書中のイラストを厳選して展示した。イラスト集未収録の2010年、2014年、2015年カラーカレンダー複製画も展示された。店内にはEVAグッズ特設コーナーが設けられ、イベント内でもEVAグッズと公式書籍が販売された。</p><h4>内容と展開</h4><p>会期は2021年1月16日（土）から2月14日（日）、営業時間10:30–20:00、会場は紀伊國屋書店新宿本店1F B zone（東京都新宿区新宿3-17-7）で、入場無料だった。内容は『エヴァンゲリオンイラスト集2007-2017』とカラーカレンダー複製画の展示と注文受付で、本田雄が描いたカバーイラストなど書中のカラーイラストを高精細プリモアート技術で複製画にしたものを含んだ。プリモアートは原画を複製出力できる高精細印刷技術で、高解像度デジタルデータをDNP専用カラーテーブルでデジタル処理し、原画に近い色調と筆致、繊細な階調を忠実に再現でき、画材紙、キャンバス、和紙、バックライトフィルムなどに印刷できた。イラストレーター（五十音順）には岩里昌則（色彩デジタル部）、串田達也、貞本義行、鈴木貴志（色彩デジタル部）、鶴巻和哉、本田雄、前田真宏、増尾昭一、松井祐亮（スタジオカラーデジタル部）、松原秀典、宮城健（色彩デジタル部）、山下いくとなどが含まれた。画像はsample透かし入りだった。複製画は2021年1月18日から2月14日までEVANGELION STOREオンラインでも期間限定販売され、会場展示の複製画を注文できた。</p><h4>2021-01-17｜発表、会期1月16日から2月14日まで</h4><p>2021年1月17日発表。段階記録は<a href=\"/news/eva-12263/\">2021年1月17日の記録</a>。</p>",
-      "<h4>컬래버 개요</h4><p>《에반게리온 신극장판》 시리즈 컬러 일러스트 600점 이상을 수록한 서적 《에반게리온 일러스트집 2007-2017》 복제화전이 기노쿠니야 서점 신주쿠 본점에서 열려 책 속 일러스트를 엄선해 전시했다. 일러스트집에 수록되지 않은 2010년, 2014년, 2015년 컬러 달력 복제화도 전시됐다. 매장에는 EVA 상품 특설 코너가 마련됐고 행사 내에서도 EVA 상품과 공식 서적이 판매됐다.</p><h4>내용과 전개</h4><p>기간은 2021년 1월 16일(토)부터 2월 14일(일), 영업시간 10:30–20:00, 장소는 기노쿠니야 서점 신주쿠 본점 1층 B zone(도쿄도 신주쿠구 신주쿠 3-17-7)으로 무료 입장이었다. 내용은 《에반게리온 일러스트집 2007-2017》과 컬러 달력 복제화 전시 및 주문 접수로 혼다 다케시가 그린 커버 일러스트 등 책 속 컬러 일러스트를 고정밀 프리모 아트 기술로 복제화로 만든 것을 포함했다. 프리모 아트는 원화를 복제 출력할 수 있는 고정밀 인쇄 기술로 고해상도 디지털 데이터를 DNP 전용 컬러 테이블로 디지털 처리해 원화에 가까운 색조와 필치, 섬세한 계조를 충실히 재현할 수 있고 화재지, 캔버스, 와시, 백라이트 필름 등에 인쇄할 수 있었다. 일러스트레이터(고주온순)에는 이와사토 마사노리(색채 디지털부), 쿠시다 다쓰야, 사다모토 요시유키, 스즈키 다카시(색채 디지털부), 쓰루마키 가즈야, 혼다 다케시, 마에다 마히로, 마스오 쇼이치, 마쓰이 유스케(스튜디오 카라 디지털부), 마쓰바라 히데노리, 미야기 겐(색채 디지털부), 야마시타 이쿠토 등이 포함됐다. 이미지는 sample 워터마크였다. 복제화는 2021년 1월 18일부터 2월 14일까지 EVANGELION STORE 온라인에서도 기간 한정 판매돼 회장 전시 복제화를 주문할 수 있었다.</p><h4>2021-01-17 | 발표, 기간 1월 16일부터 2월 14일까지</h4><p>2021년 1월 17일 발표. 단계 기록은 <a href=\"/news/eva-12263/\">2021년 1월 17일 기록</a> 참조.</p>",
-      "<h4>Resumen de la colaboración</h4><p>Una exposición de reproducciones del libro Colección de ilustraciones Evangelion 2007-2017, con más de 600 ilustraciones en color de la serie Evangelion New Theatrical, se celebró en la librería Kinokuniya Shinjuku con ilustraciones seleccionadas del libro; también mostró reproducciones de calendarios en color de 2010, 2014 y 2015 no incluidos en el libro. La tienda instaló un rincón especial de productos EVA y durante el evento también se vendieron productos EVA y libros oficiales.</p><h4>Contenido y desarrollo</h4><p>La exposición fue del sábado 16 de enero al domingo 14 de febrero de 2021, 10:30–20:00, en Kinokuniya Shinjuku planta 1 B zone (Shinjuku 3-17-7, Shinjuku-ku, Tokio), entrada gratuita. Mostraba y aceptaba pedidos de reproducciones de la Colección de ilustraciones Evangelion 2007-2017 y calendarios en color, incluidas ilustraciones en color del libro como la portada de Takeshi Honda, hechas reproducciones con tecnología Primo Art de alta definición. Primo Art es una tecnología de impresión de alta definición para reproducir obras originales, con datos digitales de alta resolución procesados con tablas de color dedicadas de DNP para recrear fielmente tonos, pincelada y gradaciones finas cercanas al original, imprimible en papel de arte, lienzo, washi, película retroiluminada y más. Los ilustradores (orden gojuon) incluían a Masanori Iwasato (departamento digital de color), Tatsuya Kushida, Yoshiyuki Sadamoto, Takashi Suzuki (departamento digital de color), Kazuya Tsurumaki, Takeshi Honda, Mahiro Maeda, Shoichi Masuo, Yusuke Matsui (departamento digital de Studio Khara), Hidenori Matsubara, Ken Miyagi (departamento digital de color) e Ikuto Yamashita, entre otros. Las imágenes eran muestras con marca de agua. Las reproducciones también se vendieron por tiempo limitado en EVANGELION STORE en línea del 18 de enero al 14 de febrero de 2021, donde podían pedirse las expuestas.</p><h4>2021-01-17 | Anuncio; exposición del 16 de enero al 14 de febrero</h4><p>Anunciado el 17 de enero de 2021; véase el <a href=\"/news/eva-12263/\">registro del 17 de enero de 2021</a>.</p>",
-      "<h4>Aperçu de la collaboration</h4><p>Une exposition de reproductions du livre Collection d’illustrations Evangelion 2007-2017, réunissant plus de 600 illustrations couleur de la série Evangelion New Theatrical, s’est tenue à la librairie Kinokuniya Shinjuku avec des illustrations choisies du livre ; elle montrait aussi des reproductions de calendriers couleur 2010, 2014 et 2015 non inclus dans le livre. Le magasin a installé un coin spécial produits EVA, et produits EVA et livres officiels étaient aussi vendus pendant l’événement.</p><h4>Contenu et déroulement</h4><p>L’exposition a eu lieu du samedi 16 janvier au dimanche 14 février 2021, 10 h 30–20 h 00, au Kinokuniya Shinjuku 1er étage B zone (Shinjuku 3-17-7, Shinjuku-ku, Tokyo), entrée gratuite. Elle présentait et prenait des commandes de reproductions de la Collection d’illustrations Evangelion 2007-2017 et de calendriers couleur, dont des illustrations couleur du livre comme la couverture de Takeshi Honda, réalisées en reproductions avec la technologie haute définition Primo Art. Primo Art est une technologie d’impression haute définition pour reproduire des œuvres originales, données numériques haute résolution traitées avec les tables de couleur dédiées DNP pour recréer fidèlement tons, touche et gradations fines proches de l’original, imprimable sur papier d’art, toile, washi, film rétroéclairé et plus. Les illustrateurs (ordre gojuon) comprenaient Masanori Iwasato (département numérique couleur), Tatsuya Kushida, Yoshiyuki Sadamoto, Takashi Suzuki (département numérique couleur), Kazuya Tsurumaki, Takeshi Honda, Mahiro Maeda, Shoichi Masuo, Yusuke Matsui (département numérique Studio Khara), Hidenori Matsubara, Ken Miyagi (département numérique couleur) et Ikuto Yamashita, entre autres. Images échantillons filigranées. Les reproductions étaient aussi vendues pour une période limitée sur EVANGELION STORE en ligne du 18 janvier au 14 février 2021, où les reproductions exposées pouvaient être commandées.</p><h4>2021-01-17 | Annonce ; exposition du 16 janvier au 14 février</h4><p>Annoncé le 17 janvier 2021 ; voir l’enregistrement du <a href=\"/news/eva-12263/\">17 janvier 2021</a>.</p>"
+      "<h4>聯動概要</h4><p>收錄《福音戰士新劇場版》系列 600 多幅彩色插畫的書籍《福音戰士插畫集 2007-2017》複製畫展，精選書中插畫展出並接受訂購，亦展出插畫集未收錄的 2010、2014、2015 年彩色月曆複製畫。展覽先於 2019 年在大垣書店京都本店舉行，其後計劃巡迴全國書店，2021 年在紀伊國屋書店新宿本店舉行；京都場同場設官方快閃店 EVANGELION STORE KYOTO 及高橋洋子一日店長活動，新宿場店內設 EVA 商品特設角。</p><h4>內容與展開</h4><p>展品以高精細 Primo Art 技術製成複製畫：Primo Art 為可輸出複製原畫的高精細印刷技術，以高解像度數碼數據經 DNP 專用色彩表數碼處理，忠實再現接近原畫的色調與筆觸及細膩階調，可印於畫材紙、畫布、和紙、背光膠片等。包括本田雄繪製的封面插畫等書中彩色插畫，圖片為樣本水印圖。插畫師（五十音順）包括岩里昌則（色彩數碼部）、串田達也、貞本義行、鈴木貴志（色彩數碼部）、鶴巻和哉、本田雄、前田真宏、増尾昭一、松井祐亮（Studio Khara 數碼部）、松原秀典、宮城健（色彩數碼部）、山下いくと等。兩場期間展出複製畫亦於 EVANGELION STORE 線上期間限定接受訂購。</p><h4>2021-01-17｜紀伊國屋新宿場公布，展期 1 月 16 日至 2 月 14 日</h4><p>2021 年 1 月 17 日公布新宿場：展期 2021 年 1 月 16 日（星期六）至 2 月 14 日（星期日），營業時間 10:30–20:00，地點紀伊國屋書店新宿本店 1 樓 B zone（東京都新宿區新宿 3-17-7），免費入場，店內設 EVA 商品特設角並販售 EVA 商品與官方書籍；複製畫亦於 2021 年 1 月 18 日至 2 月 14 日在 EVANGELION STORE 線上期間限定販售。階段記錄見<a href=\"/news/eva-12263/\">2021 年 1 月 17 日記錄</a>。</p><h4>2019-10-02｜京都大垣書店場公布，展期 10 月 16 日至 11 月 17 日</h4><p>2019 年 10 月 2 日（星期三）公布京都場：2019 年 10 月 16 日（星期三）至 11 月 17 日（星期日）在京都市中心、四條站附近的大垣書店京都本店「イベントスペース―催―」舉行，地址京都市下京区四条通室町東入函谷鉾町 78 番地、京都經濟中心 SUINA 室町 1 階，營業 10:00–23:00，免費入場。同場官方快閃店 EVANGELION STORE KYOTO 販售官方店限定商品，並特別販售箱根湯本えゔぁ屋限定商品與京都風和雜貨；2019 年 10 月 16 日至 11 月 17 日期間展出複製畫亦於 EVANGELION STORE 網店限定期間接受訂購。同場追加活動為高橋洋子一日店長、簽名 CD 交接會及座談會，2019 年 11 月 2 日（星期六）13:00 起在大垣書店京都本店舉行，為「本之日」紀念，電話 075-746-2211。座談會 13:00 起，簽名 CD 交接會參加者中先到 30 名可參加，購買時在收銀處申請，定員 30 名；簽名 CD 交接會 14:00 起，在複製畫展購買對象 CD 含稅 3,000 日圓以上可參加，CD 於活動當日交接，定員 150 名，參加者獲贈高橋洋子一日店長名片，不接受電話申請。對象 CD 為《殘酷天使的綱領 MATSURI SPIRIT》（Maxi 單曲）855 日圓含稅與高橋洋子迷你專輯《EVANGELION EXTREME》2,200 日圓含稅；活動可能未預告變更或中止。階段記錄見<a href=\"/news/evangelion-illustrations-2007-2017-reproduction-exhibition-at-ogaki-shoten-kyoto/\">2019 年 10 月 2 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>收錄《福音戰士新劇場版》系列 600 多幅彩色插畫的書籍《福音戰士插畫集 2007-2017》複製畫展，精選書中插畫展出並接受訂購，亦展出插畫集未收錄的 2010、2014、2015 年彩色月曆複製畫。展覽先於 2019 年在大垣書店京都本店舉行，其後計劃巡迴全國書店，2021 年在紀伊國屋書店新宿本店舉行；京都場同場設官方快閃店 EVANGELION STORE KYOTO 及高橋洋子一日店長活動，新宿場店內設 EVA 商品特設角。</p><h4>內容與展開</h4><p>展品以高精細 Primo Art 技術製成複製畫：Primo Art 為可輸出複製原畫的高精細印刷技術，以高解像度數碼數據經 DNP 專用色彩表數碼處理，忠實再現接近原畫的色調與筆觸及細膩階調，可印於畫材紙、畫布、和紙、背光膠片等。包括本田雄繪製的封面插畫等書中彩色插畫，圖片為樣本水印圖。插畫師（五十音順）包括岩里昌則（色彩數碼部）、串田達也、貞本義行、鈴木貴志（色彩數碼部）、鶴巻和哉、本田雄、前田真宏、増尾昭一、松井祐亮（Studio Khara 數碼部）、松原秀典、宮城健（色彩數碼部）、山下いくと等。兩場期間展出複製畫亦於 EVANGELION STORE 線上期間限定接受訂購。</p><h4>2021-01-17｜紀伊國屋新宿場公布，展期 1 月 16 日至 2 月 14 日</h4><p>2021 年 1 月 17 日公布新宿場：展期 2021 年 1 月 16 日（星期六）至 2 月 14 日（星期日），營業時間 10:30–20:00，地點紀伊國屋書店新宿本店 1 樓 B zone（東京都新宿區新宿 3-17-7），免費入場，店內設 EVA 商品特設角並販售 EVA 商品與官方書籍；複製畫亦於 2021 年 1 月 18 日至 2 月 14 日在 EVANGELION STORE 線上期間限定販售。階段記錄見<a href=\"/news/eva-12263/\">2021 年 1 月 17 日記錄</a>。</p><h4>2019-10-02｜京都大垣書店場公布，展期 10 月 16 日至 11 月 17 日</h4><p>2019 年 10 月 2 日（星期三）公布京都場：2019 年 10 月 16 日（星期三）至 11 月 17 日（星期日）在京都市中心、四條站附近的大垣書店京都本店「イベントスペース―催―」舉行，地址京都市下京区四条通室町東入函谷鉾町 78 番地、京都經濟中心 SUINA 室町 1 階，營業 10:00–23:00，免費入場。同場官方快閃店 EVANGELION STORE KYOTO 販售官方店限定商品，並特別販售箱根湯本えゔぁ屋限定商品與京都風和雜貨；2019 年 10 月 16 日至 11 月 17 日期間展出複製畫亦於 EVANGELION STORE 網店限定期間接受訂購。同場追加活動為高橋洋子一日店長、簽名 CD 交接會及座談會，2019 年 11 月 2 日（星期六）13:00 起在大垣書店京都本店舉行，為「本之日」紀念，電話 075-746-2211。座談會 13:00 起，簽名 CD 交接會參加者中先到 30 名可參加，購買時在收銀處申請，定員 30 名；簽名 CD 交接會 14:00 起，在複製畫展購買對象 CD 含稅 3,000 日圓以上可參加，CD 於活動當日交接，定員 150 名，參加者獲贈高橋洋子一日店長名片，不接受電話申請。對象 CD 為《殘酷天使的綱領 MATSURI SPIRIT》（Maxi 單曲）855 日圓含稅與高橋洋子迷你專輯《EVANGELION EXTREME》2,200 日圓含稅；活動可能未預告變更或中止。階段記錄見<a href=\"/news/evangelion-illustrations-2007-2017-reproduction-exhibition-at-ogaki-shoten-kyoto/\">2019 年 10 月 2 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>收录《福音战士新剧场版》系列 600 多幅彩色插画的书籍《福音战士插画集 2007-2017》复制画展，精选书中插画展出并接受订购，亦展出插画集未收录的 2010、2014、2015 年彩色月历复制画。展览先于 2019 年在大垣书店京都本店举行，其后计划巡回全国书店，2021 年在纪伊国屋书店新宿本店举行；京都场同场设官方快闪店 EVANGELION STORE KYOTO 及高桥洋子一日店长活动，新宿场店内设 EVA 商品特设角。</p><h4>内容与展开</h4><p>展品以高精细 Primo Art 技术制成复制画：Primo Art 为可输出复制原画的高精细印刷技术，以高解像度数码数据经 DNP 专用色彩表数码处理，忠实再现接近原画的色调与笔触及细腻阶调，可印于画材纸、画布、和纸、背光胶片等。包括本田雄绘制的封面插画等书中彩色插画，图片为样本水印图。插画师（五十音顺）包括岩里昌则（色彩数码部）、串田达也、贞本义行、铃木贵志（色彩数码部）、鹤巻和哉、本田雄、前田真宏、増尾昭一、松井祐亮（Studio Khara 数码部）、松原秀典、宫城健（色彩数码部）、山下いくと等。两场期间展出复制画亦于 EVANGELION STORE 线上期间限定接受订购。</p><h4>2021-01-17｜纪伊国屋新宿场公布，展期 1 月 16 日至 2 月 14 日</h4><p>2021 年 1 月 17 日公布新宿场：展期 2021 年 1 月 16 日（星期六）至 2 月 14 日（星期日），营业时间 10:30–20:00，地点纪伊国屋书店新宿本店 1 楼 B zone（东京都新宿区新宿 3-17-7），免费入场，店内设 EVA 商品特设角并贩售 EVA 商品与官方书籍；复制画亦于 2021 年 1 月 18 日至 2 月 14 日在 EVANGELION STORE 线上期间限定贩售。阶段记录见<a href=\"/news/eva-12263/\">2021 年 1 月 17 日记录</a>。</p><h4>2019-10-02｜京都大垣书店场公布，展期 10 月 16 日至 11 月 17 日</h4><p>2019 年 10 月 2 日（星期三）公布京都场：2019 年 10 月 16 日（星期三）至 11 月 17 日（星期日）在京都市中心、四条站附近的大垣书店京都本店“イベントスペース―催―”举行，地址京都市下京区四条通室町东入函谷𫓴町 78 番地、京都经济中心 SUINA 室町 1 阶，营业 10:00–23:00，免费入场。同场官方快闪店 EVANGELION STORE KYOTO 贩售官方店限定商品，并特别贩售箱根汤本えゔぁ屋限定商品与京都风和杂货；2019 年 10 月 16 日至 11 月 17 日期间展出复制画亦于 EVANGELION STORE 网店限定期间接受订购。同场追加活动为高桥洋子一日店长、签名 CD 交接会及座谈会，2019 年 11 月 2 日（星期六）13:00 起在大垣书店京都本店举行，为“本之日”纪念，电话 075-746-2211。座谈会 13:00 起，签名 CD 交接会参加者中先到 30 名可参加，购买时在收银处申请，定员 30 名；签名 CD 交接会 14:00 起，在复制画展购买对象 CD 含税 3,000 日元以上可参加，CD 于活动当日交接，定员 150 名，参加者获赠高桥洋子一日店长名片，不接受电话申请。对象 CD 为《残酷天使的纲领 MATSURI SPIRIT》（Maxi 单曲）855 日元含税与高桥洋子迷你专辑《EVANGELION EXTREME》2,200 日元含税；活动可能未预告变更或中止。阶段记录见<a href=\"/news/evangelion-illustrations-2007-2017-reproduction-exhibition-at-ogaki-shoten-kyoto/\">2019 年 10 月 2 日记录</a>。</p>",
+      "<h4>Collaboration overview</h4><p>The reproduction exhibition from Evangelion Illustration Collection 2007-2017, the book collecting over 600 colour illustrations from the Evangelion New Theatrical series, displayed selected illustrations and accepted orders, including 2010, 2014 and 2015 colour-calendar reproductions not in the book. It ran first at Ogaki Shoten Kyoto in 2019, was then planned to tour bookstores nationwide, and ran at Kinokuniya Shinjuku in 2021; the Kyoto venue also hosted the official EVANGELION STORE KYOTO pop-up and a Yoko Takahashi one-day manager event, while the Shinjuku store set up a special EVA goods corner.</p><h4>Contents and rollout</h4><p>Exhibits were reproductions made with high-precision Primo Art technology, a printing process that outputs reproductions of original art from high-resolution digital data processed with DNP colour tables, faithfully reproducing tones, brushwork and fine gradations on art paper, canvas, washi or backlit film. They included Takeshi Honda’s cover illustration and other colour illustrations from the book; images were sample-watermarked. Illustrators (Japanese syllabary order) included Masanori Iwasato (colour digital), Tatsuya Kushida, Yoshiyuki Sadamoto, Takashi Suzuki (colour digital), Kazuya Tsurumaki, Takeshi Honda, Mahiro Maeda, Shoichi Masuo, Yusuke Matsui (Studio Khara digital), Hidenori Matsubara, Takeshi Miyagi (colour digital) and Ikuto Yamashita. During both runs the exhibited reproductions were also available to order online for a limited time from EVANGELION STORE.</p><h4>2021-01-17 | Kinokuniya Shinjuku announced; exhibition 16 January to 14 February</h4><p>The Shinjuku run was announced on 17 January 2021: 16 January (Saturday) to 14 February 2021 (Sunday), 10:30–20:00, at Kinokuniya Shinjuku Main Store 1F B zone (3-17-7 Shinjuku, Shinjuku, Tokyo), free entry, with a special EVA goods corner selling EVA goods and official books; reproductions were also sold online at EVANGELION STORE from 18 January to 14 February 2021. See the <a href=\"/news/eva-12263/\">17 January 2021 record</a>.</p><h4>2019-10-02 | Ogaki Shoten Kyoto announced; exhibition 16 October to 17 November</h4><p>The Kyoto run was announced on Wednesday 2 October 2019: 16 October (Wednesday) to 17 November 2019 (Sunday) at Ogaki Shoten Kyoto Main Store’s event space near Shijo Station in central Kyoto, 78 Kankoboko-cho, Shijo-dori Muromachi-higashi-iru, Shimogyo, Kyoto, on the first floor of SUINA Muromachi, Kyoto Economic Center, open 10:00–23:00, free entry. The official EVANGELION STORE KYOTO pop-up sold official-store limited goods and specially offered Hakone Yumoto Eva-ya limited goods and Kyoto-style Japanese miscellaneous goods; from 16 October to 17 November 2019 the exhibited reproductions could also be ordered for a limited time from the EVANGELION STORE online shop. An added event featured Yoko Takahashi as one-day manager with a signed-CD handover and talk show from 13:00 on Saturday 2 November 2019 at Ogaki Shoten Kyoto, for Book Day, telephone 075-746-2211. The talk show from 13:00 admitted the first 30 signed-CD handover participants who applied at the till when purchasing, capacity 30; the handover from 14:00 required buying eligible CDs totalling at least ¥3,000 including tax at the exhibition, with CDs handed over on the day, capacity 150, participants receiving a Yoko Takahashi one-day manager business card, and no telephone applications. Eligible CDs were Zankoku na Tenshi no Thesis MATSURI SPIRIT (maxi single) at ¥855 including tax and Yoko Takahashi’s mini-album EVANGELION EXTREME at ¥2,200 including tax; the event could change or be cancelled without notice. See the <a href=\"/news/evangelion-illustrations-2007-2017-reproduction-exhibition-at-ogaki-shoten-kyoto/\">2 October 2019 record</a>.</p>",
+      "<h4>コラボ概要</h4><p>『ヱヴァンゲリヲン新劇場版』シリーズのカラーイラスト600点以上を収録した書籍『エヴァンゲリオンイラスト集2007-2017』の複製画展は、書中のイラストを厳選して展示し注文を受け付け、イラスト集未収録の2010年、2014年、2015年カラーカレンダー複製画も展示した。2019年に大垣書店京都本店で開催され、その後全国書店巡回が予定され、2021年に紀伊國屋書店新宿本店で開催された。京都では公式ポップアップ EVANGELION STORE KYOTO と高橋洋子一日店長イベントも行われ、新宿では店内にEVAグッズ特設コーナーが設けられた。</p><h4>内容と展開</h4><p>展示品は高精細 Primo Art 技術で製作された複製画で、Primo Art は高解像度デジタルデータをDNP専用カラーテーブルで処理し、原画に近い色調と筆致、細かな階調を画材紙、キャンバス、和紙、バックライトフィルムなどに忠実に再現する高精細印刷技術である。本田雄のカバーイラストなど書中のカラーイラストを含み、画像はサンプル透かし入りだった。イラストレーター（五十音順）は岩里昌則（色彩デジタル部）、串田達也、貞本義行、鈴木貴志（色彩デジタル部）、鶴巻和哉、本田雄、前田真宏、増尾昭一、松井祐亮（Studio Kharaデジタル部）、松原秀典、宮城健（色彩デジタル部）、山下いくとなど。両会期とも展示複製画は EVANGELION STORE オンラインでも期間限定で注文できた。</p><h4>2021-01-17｜紀伊國屋新宿発表、会期1月16日から2月14日まで</h4><p>2021年1月17日に新宿会場が発表された。会期は2021年1月16日（土）から2月14日（日）、営業時間10:30～20:00、紀伊國屋書店新宿本店1階B zone（東京都新宿区新宿3-17-7）、入場無料で、店内EVAグッズ特設コーナーでEVAグッズと公式書籍が販売された。複製画は2021年1月18日から2月14日まで EVANGELION STORE オンラインでも期間限定販売された。詳しくは<a href=\"/news/eva-12263/\">2021年1月17日の記録</a>。</p><h4>2019-10-02｜京都大垣書店発表、会期10月16日から11月17日まで</h4><p>2019年10月2日（水）に京都会場が発表された。2019年10月16日（水）から11月17日（日）まで、京都市中心・四条駅近くの大垣書店京都本店「イベントスペース―催―」（京都市下京区四条通室町東入函谷鉾町78番地、京都経済センターSUINA室町1階）で営業10:00～23:00、入場無料で開催された。公式ポップアップ EVANGELION STORE KYOTO では公式ストア限定グッズのほか箱根湯本えゔぁ屋限定グッズと京都風和雑貨が特別販売され、2019年10月16日から11月17日まで展示複製画は EVANGELION STORE オンラインでも期間限定で注文できた。追加イベントとして高橋洋子一日店長、サインCDお渡し会とトークショーが2019年11月2日（土）13:00から大垣書店京都本店で「本の日」記念に開催され、電話は075-746-2211だった。13:00からのトークショーはサインCDお渡し会参加者の先着30名が購入時にレジで申し込む形式で定員30名、14:00からのお渡し会は複製画展で対象CD税込3,000円以上購入が条件でCDは当日渡し、定員150名、参加者には高橋洋子一日店長名刺が贈られ、電話申込は不可だった。対象CDは『残酷な天使のテーゼ MATSURI SPIRIT』（マキシシングル）税込855円と高橋洋子ミニアルバム『EVANGELION EXTREME』税込2,200円で、イベントは予告なく変更・中止の場合があった。詳しくは<a href=\"/news/evangelion-illustrations-2007-2017-reproduction-exhibition-at-ogaki-shoten-kyoto/\">2019年10月2日の記録</a>。</p>",
+      "<h4>컬래버 개요</h4><p>《에반게리온 신극장판》 시리즈 컬러 일러스트 600점 이상을 수록한 책 《에반게리온 일러스트집 2007-2017》 복제화전은 책 속 일러스트를 엄선해 전시하고 주문을 받았으며, 일러스트집 미수록 2010년, 2014년, 2015년 컬러 캘린더 복제화도 전시했다. 2019년 오가키 서점 교토 본점에서 열렸고 이후 전국 서점 순회가 예정됐으며 2021년 기노쿠니야 서점 신주쿠 본점에서 열렸다. 교토에서는 공식 팝업 EVANGELION STORE KYOTO와 다카하시 요코 일일 점장 행사도 있었고, 신주쿠에서는 점내 EVA 상품 특설 코너가 마련됐다.</p><h4>내용과 전개</h4><p>전시품은 고정밀 Primo Art 기술로 제작된 복제화로, Primo Art는 고해상도 디지털 데이터를 DNP 전용 컬러 테이블로 처리해 원화에 가까운 색조와 필치, 섬세한 계조를 화재지, 캔버스, 와시, 백라이트 필름 등에 충실히 재현하는 고정밀 인쇄 기술이다. 혼다 다케시의 커버 일러스트 등 책 속 컬러 일러스트를 포함했고 이미지는 샘플 워터마크가 있었다. 일러스트레이터(50음순)는 이와사토 마사노리(색채 디지털부), 구시다 다쓰야, 사다모토 요시유키, 스즈키 다카시(색채 디지털부), 쓰루마키 가즈야, 혼다 다케시, 마에다 마히로, 마스오 쇼이치, 마쓰이 유스케(Studio Khara 디지털부), 마쓰바라 히데노리, 미야기 다케시(색채 디지털부), 야마시타 이쿠토 등이다. 두 기간 모두 전시 복제화는 EVANGELION STORE 온라인에서도 기간 한정 주문할 수 있었다.</p><h4>2021-01-17 | 기노쿠니야 신주쿠 발표, 기간 1월 16일부터 2월 14일까지</h4><p>2021년 1월 17일 신주쿠 회장이 발표됐다. 기간은 2021년 1월 16일(토)부터 2월 14일(일), 영업시간 10:30~20:00, 기노쿠니야 서점 신주쿠 본점 1층 B zone(도쿄도 신주쿠구 신주쿠 3-17-7), 무료 입장이었고 점내 EVA 상품 특설 코너에서 EVA 상품과 공식 서적을 판매했다. 복제화는 2021년 1월 18일부터 2월 14일까지 EVANGELION STORE 온라인에서도 기간 한정 판매됐다. 자세한 내용은 <a href=\"/news/eva-12263/\">2021년 1월 17일 기록</a>.</p><h4>2019-10-02 | 교토 오가키 서점 발표, 기간 10월 16일부터 11월 17일까지</h4><p>2019년 10월 2일(수) 교토 회장이 발표됐다. 2019년 10월 16일(수)부터 11월 17일(일)까지 교토시 중심 시조역 근처 오가키 서점 교토 본점 이벤트 스페이스(교토시 시모교구 시조도리 무로마치히가시이루 간코보코초 78번지, 교토경제센터 SUINA 무로마치 1층)에서 영업 10:00~23:00, 무료 입장으로 열렸다. 공식 팝업 EVANGELION STORE KYOTO에서는 공식 스토어 한정 상품 외에 하코네 유모토 에바야 한정 상품과 교토풍 와잡화를 특별 판매했고, 2019년 10월 16일부터 11월 17일까지 전시 복제화는 EVANGELION STORE 온라인에서도 기간 한정 주문할 수 있었다. 추가 행사로 다카하시 요코 일일 점장, 사인 CD 전달회와 토크쇼가 2019년 11월 2일(토) 13:00부터 오가키 서점 교토 본점에서 「책의 날」 기념으로 열렸고 전화는 075-746-2211이었다. 13:00 토크쇼는 사인 CD 전달회 참가자 중 선착 30명이 구매 시 계산대에서 신청하는 형식으로 정원 30명, 14:00 전달회는 복제화전에서 대상 CD 세금 포함 3,000엔 이상 구매가 조건으로 CD는 당일 전달, 정원 150명, 참가자에게 다카하시 요코 일일 점장 명함을 증정했고 전화 신청은 불가했다. 대상 CD는 《잔혹한 천사의 테제 MATSURI SPIRIT》(맥시 싱글) 세금 포함 855엔과 다카하시 요코 미니앨범 《EVANGELION EXTREME》 세금 포함 2,200엔이었으며 행사는 예고 없이 변경·중지될 수 있었다. 자세한 내용은 <a href=\"/news/evangelion-illustrations-2007-2017-reproduction-exhibition-at-ogaki-shoten-kyoto/\">2019년 10월 2일 기록</a>.</p>",
+      "<h4>Resumen de la colaboración</h4><p>La exposición de reproducciones de la Colección de ilustraciones Evangelion 2007-2017, el libro con más de 600 ilustraciones en color de Evangelion New Theatrical, mostró ilustraciones seleccionadas y aceptó pedidos, incluidas reproducciones de calendarios en color de 2010, 2014 y 2015 no incluidas en el libro. Se celebró primero en Ogaki Shoten Kioto en 2019, después se planeó una gira por librerías de todo el país y en 2021 llegó a Kinokuniya Shinjuku; Kioto acogió también la tienda temporal oficial EVANGELION STORE KYOTO y un evento de Yoko Takahashi como gerente por un día, mientras Shinjuku instaló un rincón especial de productos EVA.</p><h4>Contenido y desarrollo</h4><p>Las piezas eran reproducciones con tecnología Primo Art de alta precisión, un proceso de impresión que reproduce obras originales desde datos digitales de alta resolución procesados con tablas de color DNP, recreando fielmente tonos, pinceladas y gradaciones finas en papel de arte, lienzo, washi o película retroiluminada. Incluían la ilustración de portada de Takeshi Honda y otras ilustraciones en color del libro; las imágenes llevaban marca de muestra. Los ilustradores (orden silábico japonés) incluían a Masanori Iwasato (digital de color), Tatsuya Kushida, Yoshiyuki Sadamoto, Takashi Suzuki (digital de color), Kazuya Tsurumaki, Takeshi Honda, Mahiro Maeda, Shoichi Masuo, Yusuke Matsui (digital de Studio Khara), Hidenori Matsubara, Takeshi Miyagi (digital de color) e Ikuto Yamashita. Durante ambas sedes las reproducciones también pudieron pedirse en línea por tiempo limitado en EVANGELION STORE.</p><h4>2021-01-17 | Kinokuniya Shinjuku anunciado; exposición del 16 de enero al 14 de febrero</h4><p>La sede de Shinjuku se anunció el 17 de enero de 2021: del 16 de enero (sábado) al 14 de febrero de 2021 (domingo), 10:30–20:00, en Kinokuniya Shinjuku, planta 1 zona B (3-17-7 Shinjuku, Shinjuku, Tokio), entrada gratuita, con rincón especial de productos EVA y libros oficiales; las reproducciones también se vendieron en línea en EVANGELION STORE del 18 de enero al 14 de febrero de 2021. Véase el <a href=\"/news/eva-12263/\">registro del 17 de enero de 2021</a>.</p><h4>2019-10-02 | Ogaki Shoten Kioto anunciado; exposición del 16 de octubre al 17 de noviembre</h4><p>La sede de Kioto se anunció el miércoles 2 de octubre de 2019: del 16 de octubre (miércoles) al 17 de noviembre de 2019 (domingo) en el espacio de eventos de Ogaki Shoten Kioto, cerca de la estación Shijo en el centro de Kioto, 78 Kankoboko-cho, Shijo-dori Muromachi-higashi-iru, Shimogyo, Kioto, primera planta de SUINA Muromachi, Centro Económico de Kioto, 10:00–23:00, entrada gratuita. La tienda temporal oficial EVANGELION STORE KYOTO vendió productos limitados de la tienda oficial y ofreció especialmente productos limitados de Hakone Yumoto Eva-ya y artículos japoneses estilo Kioto; del 16 de octubre al 17 de noviembre de 2019 las reproducciones también pudieron pedirse por tiempo limitado en la tienda en línea EVANGELION STORE. Un evento añadido presentó a Yoko Takahashi como gerente por un día, con entrega de CD firmado y charla desde las 13:00 del sábado 2 de noviembre de 2019 en Ogaki Shoten Kioto, por el Día del Libro, teléfono 075-746-2211. La charla de las 13:00 admitió a los primeros 30 participantes de la entrega que se inscribieran en caja al comprar, aforo 30; la entrega de las 14:00 exigía comprar CD elegibles por al menos 3.000 yenes con impuestos en la exposición, con entrega el mismo día, aforo 150, tarjeta de gerente por un día de Yoko Takahashi para participantes y sin inscripciones telefónicas. Los CD elegibles eran Zankoku na Tenshi no Thesis MATSURI SPIRIT (maxisencillo) por 855 yenes con impuestos y el minialbum EVANGELION EXTREME de Yoko Takahashi por 2.200 yenes con impuestos; el evento podía cambiar o cancelarse sin aviso. Véase el <a href=\"/news/evangelion-illustrations-2007-2017-reproduction-exhibition-at-ogaki-shoten-kyoto/\">registro del 2 de octubre de 2019</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>L’exposition de reproductions de la Collection d’illustrations Evangelion 2007-2017, le livre réunissant plus de 600 illustrations couleur d’Evangelion New Theatrical, présentait des illustrations choisies et acceptait les commandes, y compris des reproductions de calendriers couleur 2010, 2014 et 2015 absentes du livre. Elle s’est tenue d’abord chez Ogaki Shoten Kyoto en 2019, une tournée des librairies du pays était ensuite prévue, puis elle a eu lieu chez Kinokuniya Shinjuku en 2021 ; Kyoto accueillait aussi la boutique éphémère officielle EVANGELION STORE KYOTO et un événement Yoko Takahashi gérante d’un jour, tandis que Shinjuku installait un coin spécial de produits EVA.</p><h4>Contenu et déroulement</h4><p>Les pièces étaient des reproductions réalisées avec la technologie haute précision Primo Art, un procédé d’impression reproduisant des œuvres originales à partir de données numériques haute résolution traitées avec des tables de couleur DNP, recréant fidèlement tons, coups de pinceau et dégradés fins sur papier d’art, toile, washi ou film rétroéclairé. Elles comprenaient l’illustration de couverture de Takeshi Honda et d’autres illustrations couleur du livre ; les images portaient un filigrane d’échantillon. Les illustrateurs (ordre syllabique japonais) comprenaient Masanori Iwasato (numérique couleur), Tatsuya Kushida, Yoshiyuki Sadamoto, Takashi Suzuki (numérique couleur), Kazuya Tsurumaki, Takeshi Honda, Mahiro Maeda, Shoichi Masuo, Yusuke Matsui (numérique Studio Khara), Hidenori Matsubara, Takeshi Miyagi (numérique couleur) et Ikuto Yamashita. Pendant les deux étapes, les reproductions pouvaient aussi être commandées en ligne pour une durée limitée chez EVANGELION STORE.</p><h4>2021-01-17 | Kinokuniya Shinjuku annoncé ; exposition du 16 janvier au 14 février</h4><p>L’étape de Shinjuku a été annoncée le 17 janvier 2021 : du 16 janvier (samedi) au 14 février 2021 (dimanche), 10 h 30–20 h, chez Kinokuniya Shinjuku, 1er étage zone B (3-17-7 Shinjuku, Shinjuku, Tokyo), entrée libre, avec un coin spécial de produits EVA et livres officiels ; les reproductions ont aussi été vendues en ligne chez EVANGELION STORE du 18 janvier au 14 février 2021. Voir le <a href=\"/news/eva-12263/\">compte rendu du 17 janvier 2021</a>.</p><h4>2019-10-02 | Ogaki Shoten Kyoto annoncé ; exposition du 16 octobre au 17 novembre</h4><p>L’étape de Kyoto a été annoncée le mercredi 2 octobre 2019 : du 16 octobre (mercredi) au 17 novembre 2019 (dimanche) dans l’espace événementiel d’Ogaki Shoten Kyoto, près de la gare Shijo au centre de Kyoto, 78 Kankoboko-cho, Shijo-dori Muromachi-higashi-iru, Shimogyo, Kyoto, au premier étage de SUINA Muromachi, Centre économique de Kyoto, 10 h–23 h, entrée libre. La boutique éphémère officielle EVANGELION STORE KYOTO vendait des produits limités de la boutique officielle et proposait spécialement des produits limités Hakone Yumoto Eva-ya et des articles japonais de style Kyoto ; du 16 octobre au 17 novembre 2019, les reproductions pouvaient aussi être commandées pour une durée limitée sur la boutique en ligne EVANGELION STORE. Un événement ajouté présentait Yoko Takahashi gérante d’un jour, avec remise de CD signé et talk-show dès 13 h le samedi 2 novembre 2019 chez Ogaki Shoten Kyoto, pour la Journée du livre, téléphone 075-746-2211. Le talk-show de 13 h admettait les 30 premiers participants à la remise inscrits en caisse lors de l’achat, capacité 30 ; la remise de 14 h exigeait l’achat de CD éligibles pour au moins 3 000 yens TTC à l’exposition, CD remis le jour même, capacité 150, carte de gérante d’un jour de Yoko Takahashi offerte aux participants et aucune inscription téléphonique. Les CD éligibles étaient Zankoku na Tenshi no Thesis MATSURI SPIRIT (maxi-single) à 855 yens TTC et le mini-album EVANGELION EXTREME de Yoko Takahashi à 2 200 yens TTC ; l’événement pouvait changer ou être annulé sans préavis. Voir le <a href=\"/news/evangelion-illustrations-2007-2017-reproduction-exhibition-at-ogaki-shoten-kyoto/\">compte rendu du 2 octobre 2019</a>.</p>"
     ],
     "alt": [
       "複製畫展主視覺，標示展期與紀伊國屋新宿本店 1 樓 B zone",
@@ -171,6 +205,36 @@
       "컬러 일러스트 sample 3점 나란히",
       "Tres muestras de ilustraciones en color en fila",
       "Trois exemples d'illustrations couleur alignés"
+    ],
+    "gal6": [
+      "複製畫展主視覺，2019年10月16日至11月17日大垣書店京都本店",
+      "複製畫展主視覺，2019年10月16日至11月17日大垣書店京都本店",
+      "复制画展主视觉，2019年10月16日至11月17日大垣书店京都本店",
+      "Reproduction exhibition key visual, 16 Oct-17 Nov 2019 Ogaki Shoten Kyoto",
+      "複製画展キービジュアル、2019年10月16日～11月17日大垣書店京都本店",
+      "복제화전 키 비주얼, 2019년 10월 16일~11월 17일 오가키 서점 교토 본점",
+      "Visual de la exposición, 16 oct-17 nov 2019 Ogaki Shoten Kioto",
+      "Visuel de l'exposition, 16 oct-17 nov 2019 Ogaki Shoten Kyoto"
+    ],
+    "gal7": [
+      "EVANGELION STORE KYOTO標誌",
+      "EVANGELION STORE KYOTO標誌",
+      "EVANGELION STORE KYOTO标志",
+      "Evangelion Store Kyoto logo",
+      "EVANGELION STORE KYOTOロゴ",
+      "EVANGELION STORE KYOTO 로고",
+      "Logo Evangelion Store Kyoto",
+      "Logo Evangelion Store Kyoto"
+    ],
+    "gal8": [
+      "高橋洋子一日店長、簽名CD交接會及座談會海報，11月2日",
+      "高橋洋子一日店長、簽名CD交接會及座談會海報，11月2日",
+      "高桥洋子一日店长、签名CD交接会及座谈会海报，11月2日",
+      "Yoko Takahashi one-day manager, signed CD handover and talk show poster, 2 November",
+      "高橋洋子一日店長・サインCDお渡し会＆トークショーポスター、11月2日",
+      "다카하시 요코 일일 점장·사인 CD 전달회·토크쇼 포스터, 11월 2일",
+      "Cartel Yoko Takahashi gerente por un día, CD firmado y charla, 2 de noviembre",
+      "Affiche Yoko Takahashi gérante d'un jour, CD signé et talk-show, 2 novembre"
     ]
   }
 }
