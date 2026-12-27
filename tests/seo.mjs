@@ -47,6 +47,7 @@ export function inspectPage(file, route, lang) {
   assert(title && !/\bsc\d+\.src\b/.test(title), route);
   const key = lang + '/' + title;
   if (titles.has(key)) duplicates++;
+  if (route.includes('/collab/')) assert(!titles.has(key), route + ' duplicate collab title');
   titles.add(key);
   const graphs = [...head.matchAll(/<script type=application\/ld\+json>(.*?)<\/script>/gs)]
     .map(([, text]) => JSON.parse(text)).flatMap(node => node['@graph'] ?? [node]);

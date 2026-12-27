@@ -494,6 +494,10 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
     'locale homepage declares no WebSite node, references root entity',
   );
 
+  const topToy = read(`zh-Hant/collab/${slugs.collab.b54}/index.html`);
+  ok(topToy.includes('公告全文與細節') &&
+    topToy.includes('/zh-Hant/news/' + slugs.news['weibo-toptoy-mini-sitting-blind-box-20250124'] + '/'),
+    'matching collaboration points to the localized announcement');
   const collabSlug = slugs.collab['b1'];
   const collabDetail = requote(read(`collab/${collabSlug}/index.html`));
   ok(collabDetail.includes('data-collab-id="b1"'), 'collab detail card');

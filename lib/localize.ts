@@ -25,6 +25,7 @@ import {
   formatLocalizedDate,
 } from './dates';
 import collab from './collab';
+import { coverageSummary } from './collab-coverage';
 import { OTHER_IMAGES_LABEL, structureCollabBody } from './collab-body';
 import { DEFAULT_LANG, langIndex, localizedPath, type Lang } from './locale';
 import { resolveDetailSegment, resolveInternalPath } from './slugs';
@@ -81,7 +82,7 @@ for (const record of collab) {
      stage-inline galleries (lib/collab-body.ts). The stored
      record text stays flat; structure is render-time only. */
   DICT[`im.${record.id}.p`] = record.i18n.p.map((_, langIdx) =>
-    structureCollabBody(record, langIdx),
+    coverageSummary(record, langIdx) ?? structureCollabBody(record, langIdx),
   );
   DICT[`im.${record.id}.otherimgs`] = OTHER_IMAGES_LABEL;
   if (record.publishedAt) {
@@ -234,7 +235,7 @@ function localizeAttributes(html: string, lang: Lang): string {
 }
 
 /* The ↗ glyph (U+2197) is absent from the Shippori/Abril subsets,
-   so iOS renders it as a colour emoji. Swap it for the inline SVG
+   so iOS renders it as a colour emoji. Swap it for the shared
    arrow in text nodes only: attributes (alt, aria-label, copy
    strings) and script/style bodies keep the plain character. */
 function replaceExtArrows(html: string): string {
