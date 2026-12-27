@@ -1,7 +1,7 @@
 import directory from '../data/collab-partners.json';
 import type { CollabRecord } from './collab';
 import { collabSortDate, listedCollabs } from './collab-list';
-import { COLLAB_LABELS, REGION_LABELS, type Lang } from './config';
+import { COLLAB_LABELS, PARTNER_PATH, REGION_LABELS, type Lang } from './config';
 import { escAttr as escape } from './details/text';
 import { pickLang, localizedPath } from './locale';
 import { slugFor } from './slugs';
@@ -68,10 +68,12 @@ export function partnerIndexHtml(index: ReturnType<typeof partnerGroups>, lang: 
       const { id, name, labels, aliases } = partner;
       const terms = new Set([name, ...Object.values(labels ?? {}), ...aliases ?? []]);
       const keywords = escape([...terms].join('|'));
+      const regions = new Set(records.flatMap(record => record.regions));
+      const regionNames = [...regions].map(region => t(REGION_LABELS[region])).join(' · ');
       // Fragment targets reveal the sibling list even without JavaScript.
       sections.push(
         `<a class="partner-link" id="p-${id}" href="?brand=${id}#p-${id}"` +
-        ` data-terms="${keywords}" data-latest="${collabSortDate(records[0])}">` +
+        ` data-terms="${keywords}" data-regions="${regionNames}" data-latest="${collabSortDate(records[0])}">` +
         `<span>${escape(partnerName(partner, lang))}</span><small>${records.length}</small></a>` +
         `<ul class="yearlist">${records.map(row).join('')}</ul>`,
       );
@@ -79,8 +81,10 @@ export function partnerIndexHtml(index: ReturnType<typeof partnerGroups>, lang: 
   }
   const search = t('co.partnerSearch');
   return `<section class="view" id="view-collab"><div class="wrap" id="partners">
-    <h1 class="pageh1"><span>${t('co.partners')}</span></h1>
+  <h1 class="pageh1" tabindex="-1"><span>${t('co.partners')}</span></h1>
+  <div id="partner-directory">
     <p class="lead">${escape(total)}</p>
+    <p class="partner-unknown" role="alert" hidden>${t('co.partnerUnknown')}</p>
     <div class="partner-tools" hidden>
       <input type="search" aria-label="${search}" placeholder="${search}">
       <label>${t('co.partnerSort')}
@@ -94,5 +98,10 @@ export function partnerIndexHtml(index: ReturnType<typeof partnerGroups>, lang: 
     <nav aria-label="${t('co.partnerLetters')}">${links.join('')}</nav>
     <p role="status" hidden>${t('co.partnerEmpty')}</p>
     <div class="partner-grid">${sections.join('')}</div>
+  </div>
+  <div id="partner-results" hidden>
+    <a href="${localizedPath(PARTNER_PATH, lang)}">‹ ${t('co.partnerBack')}</a>
+    <p class="lead">${t('co.partnerRecords')} <strong></strong> · <span></span></p>
+  </div>
   </div></section>`;
 }

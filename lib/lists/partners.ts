@@ -9,7 +9,14 @@ export function initPartnerIndex(root: HTMLElement) {
   const sort = tools.querySelector('select')!;
   const nav = root.querySelector('nav')!;
   const empty = root.querySelector<HTMLElement>('[role=status]')!;
-  const alphabetical = [...grid.children];
+  const directory = root.querySelector<HTMLElement>('#partner-directory')!;
+  const results = root.querySelector<HTMLElement>('#partner-results')!;
+  const back = results.querySelector('a')!;
+  const unknown = root.querySelector<HTMLElement>('.partner-unknown')!;
+  const heading = root.querySelector('h1')!;
+  const title = heading.querySelector('span')!;
+  const indexName = title.textContent;
+  const indexTitle = document.title;
   const entries = [...grid.querySelectorAll<HTMLAnchorElement>('.partner-link')].map(link => ({
     link,
     list: link.nextElementSibling as HTMLUListElement,
@@ -17,6 +24,12 @@ export function initPartnerIndex(root: HTMLElement) {
     count: Number(link.querySelector('small')!.textContent),
     latest: link.dataset.latest!,
   }));
+  // Reuse the static fallback rows, keeping only the selected list in the DOM.
+  for (const { link, list } of entries) {
+    list.remove();
+    link.hash = '';
+  }
+  const alphabetical = [...grid.children];
 
   function filter() {
     const query = normalize(input.value);
@@ -31,14 +44,55 @@ export function initPartnerIndex(root: HTMLElement) {
     if (sort.value === 'count') visible.sort((a, b) => b.count - a.count);
     if (sort.value === 'recent') visible.sort((a, b) => b.latest.localeCompare(a.latest));
 
-    const nodes = document.createDocumentFragment();
-    for (const entry of visible) {
-      nodes.append(entry.link, entry.list);
-    }
-    grid.replaceChildren(nodes);
+    grid.replaceChildren(...visible.map(entry => entry.link));
   }
 
-  tools.hidden = false;
+  function showPage() {
+    const id = new URLSearchParams(location.search).get('brand');
+    const selected = entries.find(entry => entry.link.id === 'p-' + id);
+    directory.hidden = !!selected;
+    results.hidden = !selected;
+    unknown.hidden = !id || !!selected;
+    results.querySelector('ul')?.remove();
+    if (!selected) {
+      title.textContent = indexName;
+      document.title = indexTitle;
+      const saved = history.state?.partnerDirectory;
+      if (saved) {
+        input.value = saved.query;
+        sort.value = saved.sort;
+        filter();
+        document.getElementById(saved.focus)?.focus({ preventScroll: true });
+        window.scrollTo(0, saved.y);
+      }
+      return;
+    }
+    title.textContent = selected.link.querySelector('span')!.textContent;
+    document.title = title.textContent + ' · ' + indexTitle;
+    results.querySelector('strong')!.textContent = String(selected.count);
+    results.querySelector('span')!.textContent = selected.link.dataset.regions!;
+    results.append(selected.list);
+  }
+
+  root.addEventListener('click', event => {
+    if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const link = (event.target as Element).closest('a');
+    if (link === back && history.state?.fromPartnerDirectory) {
+      event.preventDefault();
+      history.back();
+    } else if (link?.classList.contains('partner-link')) {
+      event.preventDefault();
+      const state = { query: input.value, sort: sort.value, focus: link.id, y: window.scrollY };
+      history.replaceState({ ...history.state, partnerDirectory: state }, '');
+      history.pushState({ fromPartnerDirectory: true }, '', link.href);
+      showPage();
+      heading.focus({ preventScroll: true });
+      window.scrollTo(0, 0);
+    }
+  });
+  window.addEventListener('popstate', showPage);
   input.addEventListener('input', filter);
   sort.addEventListener('change', filter);
+  tools.hidden = false;
+  showPage();
 }

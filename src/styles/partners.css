@@ -55,3 +55,6 @@
 #partners a:is(:hover, :focus-visible, :target) { color: var(--acc); background: var(--chip); }
 .partner-link:not(:target) + .yearlist { display: none; }
 #partners .yearlist { overflow-wrap: anywhere; }
+#partner-results > a { color: var(--acc); text-decoration: none; }
+#partner-results li { padding-block: 14px; }
+#partner-results time { display: inline-block; min-width: 7em; }
