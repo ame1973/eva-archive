@@ -353,6 +353,11 @@ export function collabCategoryRecords(cat: CollabCategory): CollabRecord[] {
   return listed.filter((r) => r.category === cat);
 }
 
+export function collabCategoryBatch(cat: CollabCategory, page: number): CollabRecord[] {
+  const offset = (page - 1) * COLLAB_CATEGORY_PER_PAGE;
+  return collabCategoryRecords(cat).slice(offset, offset + COLLAB_CATEGORY_PER_PAGE);
+}
+
 /** Static pages per category at COLLAB_CATEGORY_PER_PAGE each.
  *  Vanished deeper page URLs from the old 30-per-page depth keep
  *  redirect stubs (scripts/generate-redirects.mjs). */
@@ -434,15 +439,11 @@ function collabPagerHtml(cat: CollabCategory, page: number, pages: number): stri
 export function collabCategoryPageHtml(
   cat: CollabCategory,
   page: number,
+  records: CollabRecord[],
 ): string {
-  const records = collabCategoryRecords(cat);
   const pages = COLLAB_CATEGORY_PAGES[cat];
   const safePage = Math.min(Math.max(1, page), pages);
   const cards = records
-    .slice(
-      (safePage - 1) * COLLAB_CATEGORY_PER_PAGE,
-      safePage * COLLAB_CATEGORY_PER_PAGE,
-    )
     .map((r) => collabCardHtml(r))
     .join('');
   const pager = collabPagerHtml(cat, safePage, pages);

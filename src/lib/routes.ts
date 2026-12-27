@@ -10,8 +10,7 @@ import news, { NEWS_PAGES, NEWS_PER_PAGE } from '../../lib/news';
 import {
   firstCollabBatch,
   collabSortDate,
-  COLLAB_CATEGORY_PER_PAGE,
-  collabCategoryRecords,
+  collabCategoryBatch,
   COLLAB_CATEGORY_PAGES,
   collabCategoryKey,
   collabCategoryPageHtml,
@@ -450,9 +449,7 @@ export function renderCollabCategoryPage(
   const base = pageMetadata('collab', collabCategoryPath(cat, pageNumber), lang);
   const category = label + (pageNumber > 1 ? ' · ' + pageNumber : '');
   const name = category + ' · ' + base.title.split(/ \| |｜/)[0];
-  const records = collabCategoryRecords(cat);
-  const offset = (pageNumber - 1) * COLLAB_CATEGORY_PER_PAGE;
-  const pageRecords = records.slice(offset, offset + COLLAB_CATEGORY_PER_PAGE);
+  const pageRecords = collabCategoryBatch(cat, pageNumber);
   /* Description is the category scope intro, not example card
      titles (2026-12-24). */
   const intro = pickLang(
@@ -471,7 +468,7 @@ export function renderCollabCategoryPage(
     html: slimHtml(
       promoteFirstImage(
         localizeHtml(
-          uncroppedCardImages(collabCategoryPageHtml(cat, pageNumber)),
+          uncroppedCardImages(collabCategoryPageHtml(cat, pageNumber, pageRecords)),
           lang,
         ),
       ),
