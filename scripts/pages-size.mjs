@@ -31,7 +31,9 @@ function category(file) {
   }
   if (section === 'news') return !slug || /^\d+$/.test(slug) ? 'Listings' : 'News details';
   if (section === 'collab') {
-    return !slug || slug === 'year' || categories.includes(slug) ? 'Listings' : 'Collaboration details';
+    return !slug || slug === 'year' || slug === 'partners' || categories.includes(slug)
+      ? 'Listings'
+      : 'Collaboration details';
   }
   if (slug && ['episodes', 'rebuild'].includes(section)) return 'Episode and film guides';
   return 'Other HTML';

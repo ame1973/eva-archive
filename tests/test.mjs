@@ -397,7 +397,7 @@ for (const lang of LANGS) {
       categoryPages++;
       const html = read(rel);
       for (const m of html.matchAll(/href="\/collab\/([^"/]+)\/"/g)) {
-        if (!cats.includes(m[1]) && m[1] !== 'year') reachable.add(m[1]);
+        if (!cats.includes(m[1]) && !['year', 'partners'].includes(m[1])) reachable.add(m[1]);
       }
       ok((html.match(/<h1[\s>]/g) ?? []).length === 1, `${rel} exactly one h1`);
       ok(
@@ -453,6 +453,37 @@ for (const lang of LANGS) {
     const related = detailPage.match(/class="relatedlinks"[\s\S]*?<\/nav>/)?.[0] ?? '';
     const hrefs = [...related.matchAll(/href="[^"]+"/g)];
     ok(hrefs.length >= 5, `${lang} collab detail server-renders >=5 related links (${hrefs.length})`);
+  }
+}
+
+/* Every public partner credit is reachable in each locale, including
+   co-credits. A directory count must match the actual linked records. */
+{
+  const partners = JSON.parse(fs.readFileSync('data/collab-partners.json', 'utf8'));
+  const viewsSitemap = read('sitemap/views.xml');
+  const expected = new Map(partners.map(({ id }) => [id, []]));
+  for (const record of listedCollabs) {
+    for (const id of record.partners) expected.get(id).push(slugs.collab[record.id] ?? record.id);
+  }
+  for (const lang of LANGS) {
+    const base = `${prefix(lang)}collab/`;
+    const directory = read(base + 'partners/index.html');
+    ok(read(base + 'index.html').includes(`href="/${base}partners/"`), lang + ' partner entry');
+    ok(viewsSitemap.includes(`/${base}partners/</loc>`), lang + ' partner sitemap entry');
+    const seen = new Set();
+    const groups = /<a class="partner-link" id="p-([^"]+)"[^>]*>.*?<small>(\d+)<\/small><\/a><ul class="yearlist">(.*?)<\/ul>/gs;
+    for (const [, id, count, rows] of directory.matchAll(groups)) {
+      assert(!seen.has(id), 'duplicate partner ' + id);
+      seen.add(id);
+      const links = [...rows.matchAll(/href="([^"]+)"/g)].map(match => match[1]);
+      assert.equal(links.length, Number(count), lang + ' partner count ' + id);
+      assert.deepEqual(links.sort(), expected.get(id).map(slug => `/${base}${slug}/`).sort(), lang + ' ' + id);
+    }
+    ok(seen.size === expected.size, `${lang} directory links all records for ${seen.size} partners`);
+    const sample = listedCollabs.find(record => record.partners.length >= 3);
+    const detail = read(base + (slugs.collab[sample.id] ?? sample.id) + '/index.html');
+    ok(sample.partners.every(id => detail.includes(`href="/${base}partners/?brand=${id}#p-${id}"`)),
+      lang + ' detail links every co-partner');
   }
 }
 
@@ -634,7 +665,7 @@ const collabYearPages = (() => {
 })();
 ok(
   (viewsShard.match(/<url>/g) ?? []).length ===
-    (VIEWS.length - 2 + 26 + 4 + NEWS_PAGES - 1 + collabCatPages + collabYearPages + 1) * LANGS.length +
+    (VIEWS.length - 2 + 26 + 4 + NEWS_PAGES - 1 + collabCatPages + collabYearPages + 2) * LANGS.length +
       2 * LANGS.length /* /privacy/ and /terms/ per language */,
   'sitemap views shard url count including canonical news and collab pages',
 );

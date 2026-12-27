@@ -394,6 +394,36 @@ export async function checkArchives({ page, goto, ok }) {
   ok(true, 'music detail loads share controls and renders a preview');
   await page.keyboard.press('Escape');
 
+  /* ---- partner directory and record history ---- */
+  await goto('/zh-Hant/collab/partners/');
+  const partnerSearch = page.locator('.partner-tools input');
+  const partnerSort = page.locator('.partner-tools select');
+  const lawson = page.locator('#p-lawson');
+  await partnerSort.selectOption('count');
+  await partnerSearch.fill('ローソン');
+  const count = Number(await lawson.locator('small').textContent());
+  await lawson.click();
+  ok(new URL(page.url()).searchParams.get('brand') === 'lawson' &&
+    await page.locator('#partner-results li').count() === count && count > 1,
+    'Japanese alias opens the complete Lawson history in Chinese');
+  await page.locator('#partner-results > a').click();
+  await lawson.waitFor();
+  ok(await partnerSearch.inputValue() === 'ローソン' && await partnerSort.inputValue() === 'count',
+    'directory restores partner search and sorting');
+  await page.goForward();
+  await page.locator('#partner-results li').first().waitFor();
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.locator('#partner-results li').first().waitFor();
+  ok(await page.locator('#partner-results li').count() === count,
+    'partner deep links work after forward and reload');
+  await goto('/collab/partners/?brand=lawson#p-lawson');
+  await page.locator('#partner-results > a').click();
+  await partnerSearch.waitFor();
+  ok(!new URL(page.url()).search, 'a shared partner URL returns to the index');
+  await goto('/collab/partners/?brand=missing-partner');
+  await page.locator('.partner-unknown').waitFor();
+  ok(await partnerSearch.isVisible(), 'unknown partner leaves the directory searchable');
+
   /* ---- collab category + region + masonry ---- */
   await goto('/collab/');
   await page.waitForSelector('.collabcard', { timeout: 15000 });
