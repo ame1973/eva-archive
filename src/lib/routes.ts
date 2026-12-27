@@ -94,7 +94,7 @@ export function slimHtml(html: string): string {
        re-translation, in the card patterns where no CSS or
        runtime hook targets the inner span. Text-only content. */
     .replace(
-      /(<span class="(?:newstag|regiontag|klabel)">)<span>([^<]*)<\/span>/g,
+      /(<span class="(?:regiontag|klabel)">)<span>([^<]*)<\/span>/g,
       '$1$2',
     )
     .replace(/<figcaption><span>([^<]*)<\/span><\/figcaption>/g, '<figcaption>$1</figcaption>')

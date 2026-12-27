@@ -104,7 +104,7 @@ export function dateLineHtml(meta: DateMeta): string {
   const published = meta.publishedAt ?? earliestSourceDate(meta.sources);
   const period = formatEventPeriod(meta.eventPeriod);
   const parts: string[] = [
-    `<span class="dateitem"><span class="klabel"><span data-i18n="date.published">Published</span></span> ` +
+    `<span><b data-i18n="date.published">Published</b> ` +
       (published
         ? `<time datetime="${esc(published)}">${esc(published)}</time>` +
           (meta.publishedStatus === 'provisional'
@@ -115,13 +115,13 @@ export function dateLineHtml(meta: DateMeta): string {
   ];
   if (meta.releaseAt) {
     parts.push(
-      `<span class="dateitem"><span class="klabel"><span data-i18n="date.release">Release date</span></span> ` +
+      `<span><b data-i18n="date.release">Release date</b> ` +
         `<time datetime="${esc(meta.releaseAt)}">${esc(meta.releaseAt)}</time></span>`,
     );
   }
   if (period) {
     parts.push(
-      `<span class="dateitem"><span class="klabel"><span data-i18n="date.period">Event period</span></span> ` +
+      `<span><b data-i18n="date.period">Event period</b> ` +
         `<time datetime="${esc(meta.eventPeriod?.start)}">${esc(period)}</time></span>`,
     );
   }

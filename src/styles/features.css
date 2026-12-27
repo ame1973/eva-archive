@@ -187,7 +187,7 @@ nav.mainnav .subrow :is(button,a){font-size:calc((12px)*var(--fscale,1))}
 .newshead .cnt{font-size:calc((12.5px)*var(--fscale,1))}
 .newspts{font-size:calc((14px)*var(--fscale,1))}
 .newsdate{font-size:calc((12.5px)*var(--fscale,1))}
-.newstag{font-size:calc((12px)*var(--fscale,1))}
+.newsmeta > span:first-child{font-size:calc((12px)*var(--fscale,1))}
 .quizcontrols .lvlabel{font-size:calc((13px)*var(--fscale,1))}
 .shufflebtn{font-size:calc((15px)*var(--fscale,1))}
 .poolinfo{font-size:calc((13px)*var(--fscale,1))}
@@ -216,7 +216,7 @@ nav.mainnav .brandname{font-size:calc((17px)*var(--fscale,1))}
 .pagehead .subrow :is(button,a){font-size:calc((14.5px)*var(--fscale,1))}
 .footnav :is(button,a),.footnav a.footrss{font-size:calc((14px)*var(--fscale,1))}
 .gedge .elabel text{font-size:calc((12.5px)*var(--fscale,1))}
-.regiontag{font-size:calc((12px)*var(--fscale,1))}
+.regiontag,.newsmeta > span + span{font-size:calc((12px)*var(--fscale,1))}
 .seg-region :is(button,a){font-size:calc((14px)*var(--fscale,1))}
 .newsempty{font-size:calc((15px)*var(--fscale,1))}
 .newspager button{font-size:calc((14.5px)*var(--fscale,1))}

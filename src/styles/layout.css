@@ -202,7 +202,7 @@ nav.mainnav .row :is(button,a){letter-spacing:.06em;white-space:nowrap}
 .footnav a.footrss:hover{border-color:var(--acc);background:#1a1206}
 
 /* news region tags + filter */
-.regiontag{display:inline-block;background:transparent;border:1px solid var(--line);color:var(--ink-dim,var(--ink));
+.regiontag,.newsmeta > span + span{display:inline-block;background:transparent;border:1px solid var(--line);color:var(--ink-dim,var(--ink));
   font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.06em;padding:2px 9px;clip-path:var(--cut-sm)}
 .regionline{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
 /* ===== NERV terminal aesthetic (black ground / orange / warning red / Unit-01 purple-green / Mincho title cards /
@@ -223,7 +223,7 @@ body{background-image:
 .wrap>:is(h2:where(:not(.minor)),h1.pageh1)::after{content:"";flex:1 1 auto;height:7px;min-width:36px;background:var(--stripe)}
 .wrap>:is(h2:where(:not(.minor)),h1.pageh1):first-child{margin-top:18px}
 /* A.T. Field hexagon mark + monospace system labels */
-.klabel::before{content:"⬡ ";color:var(--acc2)}
+.klabel::before,.dateline > span > b::before{content:"⬡ ";color:var(--acc2)}
 figcaption{font-family:var(--mono);letter-spacing:.02em}
 figcaption::before{content:"▸ ";color:var(--acc);font-weight:700}
 details.chapter summary .sub,details.ep summary .sub{display:inline-block;

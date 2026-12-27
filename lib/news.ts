@@ -188,7 +188,7 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
   const en = (suf: string): string => (r.i18n[suf] ?? ['', '', '', ''])[3];
   const idx = (newsSearchIdx as Record<string, number>)[rid];
   const out: string[] = [
-    `      <article class="card newscard" data-news-id="${esc(rid)}" data-newscat="${esc(r.category)}" data-region="${esc(r.regions.join(' '))}" data-search="${esc(r.search)}"${idx != null ? ` data-search-idx="${idx}"` : ''}>`,
+    `      <article class="card newscard" data-news-id="${esc(rid)}" data-search="${esc(r.search)}"${idx != null ? ` data-search-idx="${idx}"` : ''}>`,
   ];
   if (r.image) {
     const src = r.image.startsWith('assets/') ? '/' + r.image : r.image;
@@ -227,10 +227,10 @@ export function newsCardHtml(r: NewsRecord, full = false): string {
       `        <figure class="cardimg" data-og-fallback="1" style="--img:url('${og}')"><a class="cardimglink" href="/news/${slugFor('news', rid)}/"><img src="${og}" width="1200" height="630" data-og-fallback="1" alt="${esc(en('t'))}" data-i18n-alt="nw.r.${rid}.t" loading="lazy" decoding="async"></a></figure>`,
     );
   }
-  let tags = `<span class="newstag"><span data-i18n="${CATKEY[r.category] ?? 'nw.cOfficial'}"></span></span>`;
+  let tags = `<span data-i18n="${CATKEY[r.category] ?? 'nw.cOfficial'}"></span>`;
   tags += r.regions
     .filter((g) => g in REGKEY)
-    .map((g) => `<span class="regiontag"><span data-i18n="${REGKEY[g]}"></span></span>`)
+    .map((g) => `<span data-i18n="${REGKEY[g]}"></span>`)
     .join('');
   out.push(`        <p class="newsmeta">${tags}</p>`);
   out.push('        ' + dateLineHtml(r));

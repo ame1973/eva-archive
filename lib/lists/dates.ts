@@ -25,7 +25,7 @@ export function dateLineClientHtml(
       : item.eventPeriod.start
     : null;
   return (
-    `<p class="dateline"><span class="dateitem"><span class="klabel">${esc(labels?.published ?? 'Published')}</span> ` +
+    `<p class="dateline"><span><b>${esc(labels?.published ?? 'Published')}</b> ` +
     (item.publishedAt
       ? `<time datetime="${escHtml(item.publishedAt)}">${esc(item.publishedAt)}</time>` +
         (item.publishedStatus === 'provisional'
@@ -34,10 +34,10 @@ export function dateLineClientHtml(
       : esc(labels?.unconfirmed ?? 'Unconfirmed')) +
     `</span>` +
     (item.releaseAt
-      ? `<span class="dateitem"><span class="klabel">${esc(labels?.release ?? 'Release date')}</span> <time datetime="${escHtml(item.releaseAt)}">${esc(item.releaseAt)}</time></span>`
+      ? `<span><b>${esc(labels?.release ?? 'Release date')}</b> <time datetime="${escHtml(item.releaseAt)}">${esc(item.releaseAt)}</time></span>`
       : '') +
     (period
-      ? `<span class="dateitem"><span class="klabel">${esc(labels?.period ?? 'Event period')}</span> <time datetime="${escHtml(item.eventPeriod!.start)}">${esc(period)}</time></span>`
+      ? `<span><b>${esc(labels?.period ?? 'Event period')}</b> <time datetime="${escHtml(item.eventPeriod!.start)}">${esc(period)}</time></span>`
       : '') +
     `</p>`
   );

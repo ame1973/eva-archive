@@ -42,9 +42,9 @@ details.ep .body{padding:2px 16px 16px}
 details.chapter .body p,details.ep .body p{color:var(--mut);margin:10px 0}
 details.chapter .body p b,details.ep .body p b{color:var(--ink)}
 details.chapter figure{margin:14px 0 4px}
-.klabel{color:var(--acc);font-family:var(--mono);font-weight:700;letter-spacing:.08em}
-.klabel::before{content:"[ "}
-.klabel::after{content:" ]"}
+.klabel,.dateline > span > b{color:var(--acc);font-family:var(--mono);font-weight:700;letter-spacing:.08em}
+.klabel::before,.dateline > span > b::before{content:"[ "}
+.klabel::after,.dateline > span > b::after{content:" ]"}
 .point{border-top:1px dashed var(--line);padding-top:10px;margin-top:14px}
 .point span{color:var(--amber);font-weight:700}
 details.ep .no{flex:0 0 auto;background:var(--acc);color:#000;font-family:var(--mono);
@@ -710,7 +710,7 @@ figure.detailcover::before{background-image:var(--img)}
 .newspts li::marker{color:var(--amber)}
 .newsdate{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--amber)}
 .eventperiod{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;color:var(--mut)}
-.newstag{display:inline-block;background:#1a1206;border:1px solid var(--acc-dim);color:var(--acc);
+.newsmeta > span:first-child{display:inline-block;background:#1a1206;border:1px solid var(--acc-dim);color:var(--acc);
   font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.12em;padding:2px 9px;clip-path:var(--cut-sm)}
 .quizcontrols{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 4px}
 .quizcontrols .seg{margin:0}

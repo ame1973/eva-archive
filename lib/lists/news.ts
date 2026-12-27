@@ -264,7 +264,7 @@ function renderPager(): void {
  * data-i18n keys, so share/bookmark/search-jump keep working). */
 function newsCardClientHtml(item: NewsShardItem): string {
   const parts: string[] = [
-    `<article class="card newscard" data-news-id="${escHtml(item.id)}" data-newscat="${escHtml(item.cat)}" data-region="${escHtml(item.regions.join(' '))}"${
+    `<article class="card newscard" data-news-id="${escHtml(item.id)}"${
       item.searchIdx != null ? ` data-search-idx="${item.searchIdx}"` : ''
     }>`,
   ];
@@ -286,12 +286,12 @@ function newsCardClientHtml(item: NewsShardItem): string {
     );
   }
   const tags =
-    `<span class="newstag"><span>${esc(newsLabels?.cat[item.cat] ?? item.cat)}</span></span>` +
+    `<span>${esc(newsLabels?.cat[item.cat] ?? item.cat)}</span>` +
     item.regions
       .filter((g) => newsLabels?.region[g])
       .map(
         (g) =>
-          `<span class="regiontag"><span>${esc(newsLabels!.region[g])}</span></span>`,
+          `<span>${esc(newsLabels!.region[g])}</span>`,
       )
       .join('');
   parts.push(`<p class="newsmeta">${tags}</p>`);

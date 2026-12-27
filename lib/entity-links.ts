@@ -421,7 +421,7 @@ const VOID_TAGS = new Set([
 function isSkippedElement(tag: string, attrs: string): boolean {
   if (SKIP_TAGS.has(tag)) return true;
   const cls = attrs.match(/\bclass="([^"]*)"/)?.[1] ?? '';
-  if (/(?:^|\s)(?:klabel|newstag|regiontag|meta|yr|src|quote|jp|zh)(?:\s|$)/.test(cls)) return true;
+  if (/(?:^|\s)(?:klabel|newsmeta|dateline|regiontag|meta|yr|src|quote|jp|zh)(?:\s|$)/.test(cls)) return true;
   return false;
 }
 
