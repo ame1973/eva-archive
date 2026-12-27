@@ -208,22 +208,7 @@ jobs:
           # Per-category breakdown so growth is attributable. The
           # generated JSON data is no longer in dist (it deploys
           # to the data CDN); it is reported separately below.
-          breakdown=$(find dist -type f -printf '%s %p\n' | awk '
-            {
-              size = $1; path = substr($0, length($1) + 2);
-              sub(/^dist\//, "", path);
-              if (path ~ /\.html$/) cat = "HTML";
-              else if (path ~ /\.(webp|png|jpe?g|svg|ico|gif|avif)$/) cat = "Images";
-              else cat = "Other";
-              bytes[cat] += size; count[cat]++;
-            }
-            END {
-              split("HTML,Images,Other", order, ",");
-              for (i in order) {
-                cat = order[i];
-                printf "| %s | %d | %.2f MB |\n", cat, count[cat], bytes[cat] / 1000000;
-              }
-            }')
+          breakdown=$(node scripts/pages-size.mjs dist "$bytes")
           {
             echo "## Astro dist report"
             echo ""
