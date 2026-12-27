@@ -233,6 +233,8 @@ export function checkAssets({ D, ok, read, exists, home }) {
     const newsDetail = read(
       'news/evangelion-1-11-you-are-not-alone-announced/index.html',
     );
+    ok(!newsDetail.includes('data-crumb-title='),
+      'news detail avoids repeating its heading in the breadcrumb attribute');
     ok(
       /<aside class="detailside" data-side-lazy="news" aria-label="[^"]*"><\/aside>/.test(
         newsDetail,

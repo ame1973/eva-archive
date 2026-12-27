@@ -20,6 +20,16 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   const collabPool = await page.evaluate(async () =>
     fetch('/data/side/en/collab.json').then((r) => r.json()),
   );
+  ok(
+    await page.evaluate(() => {
+      const heading = document.querySelector('.detailcard h1.detailh1');
+      const label = document.querySelector('#crumb .sub');
+      const title = document.querySelector('main').dataset.crumbTitle ||
+        heading.textContent.replace(/\s+/g, ' ').trim();
+      return label?.textContent === title;
+    }),
+    'news breadcrumb shows the localized detail title',
+  );
   const newsSideCollab = await page.evaluate(() => {
     const block = document.querySelectorAll('.detailside .sideblock')[1];
     return {

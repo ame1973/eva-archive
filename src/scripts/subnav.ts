@@ -11,6 +11,9 @@ export function initBreadcrumb(
   const group = GROUP_OF[shellView] ?? 'home';
   const curItem = GROUPS[group].find((it) => it[0] === shellView);
 
+  const pageTitle = main?.getAttribute('data-crumb-title') ||
+    main?.querySelector('.detailcard h1.detailh1')?.textContent?.replace(/\s+/g, ' ').trim();
+
   function renderCrumb(sub: string | null): void {
     const crumb = document.getElementById('crumb');
     if (!crumb || shellView === 'home') return;
@@ -48,7 +51,7 @@ export function initBreadcrumb(
     const leaf =
       sub && subLabel
         ? subLabel
-        : main?.getAttribute('data-crumb-title') ||
+        : pageTitle ||
           (newsPage && newsPage > 1 ? String(newsPage) : '');
     if (leaf) {
       const cur = document.createElement('span');

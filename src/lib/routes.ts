@@ -4,6 +4,7 @@
  * metadata from pageMetadata / detailMetadata; JSON-LD from
  * pageJsonLdFor / detailJsonLd. Server-only (build time).
  */
+import { escAttr } from '../../lib/details/text';
 import { guideLinks } from '../../lib/guides';
 import { getPage, pageJsonLdFor, pageMetadata } from '../../lib/pages';
 import news, { NEWS_PAGES, NEWS_PER_PAGE } from '../../lib/news';
@@ -342,6 +343,9 @@ export function renderDetail(
       ' loading="lazy" decoding="async"',
       ' fetchpriority="high" decoding="async"',
     );
+  const plainTitle = (text: string) => text.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const title = plainTitle(pickLang(item.titles, lang));
+  const heading = body.match(/<h1 class="detailh1">([\s\S]*?)<\/h1>/)?.[1];
   return {
     runtimeView: section === 'people' ? 'codex' : section,
     shellView: detailParent(item),
@@ -358,10 +362,8 @@ export function renderDetail(
       : body,
     metadata,
     jsonLd: [conciseJsonLd(detailJsonLd(item, lang, metadata.openGraph.images[0].url))],
-    crumbTitle: pickLang(item.titles, lang)
-      .replace(/<[^>]+>/g, '')
-      .replace(/\s+/g, ' ')
-      .trim(),
+    // The client can read identical titles from the localized heading.
+    crumbTitle: heading && plainTitle(heading) === escAttr(title) ? undefined : title,
     slim: true,
   };
 }
