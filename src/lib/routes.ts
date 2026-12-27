@@ -4,6 +4,7 @@
  * metadata from pageMetadata / detailMetadata; JSON-LD from
  * pageJsonLdFor / detailJsonLd. Server-only (build time).
  */
+import { guideLinks } from '../../lib/guides';
 import { getPage, pageJsonLdFor, pageMetadata } from '../../lib/pages';
 import news, { NEWS_PAGES, NEWS_PER_PAGE } from '../../lib/news';
 import {
@@ -310,7 +311,9 @@ export function renderView(view: string, lang: Lang): RenderedPage | null {
     shellView: view,
     /* Editorial prose: first mention of a person/codex/scene
        entity links to its detail page (lib/entity-links.ts). */
-    html: linkArchiveViews(ENTITY_LINK_VIEWS.has(view) ? linkEntities(body, lang) : body, view, lang),
+    html: guideLinks(linkArchiveViews(
+      ENTITY_LINK_VIEWS.has(view) ? linkEntities(body, lang) : body, view, lang,
+    ), view, lang),
     metadata: pageMetadata(view, undefined, lang),
     jsonLd: [pageJsonLdFor(view, lang, viewItems(view, lang))],
   };

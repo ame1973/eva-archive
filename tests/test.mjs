@@ -635,10 +635,25 @@ const collabYearPages = (() => {
 })();
 ok(
   (viewsShard.match(/<url>/g) ?? []).length ===
-    (VIEWS.length - 2 + NEWS_PAGES - 1 + collabCatPages + collabYearPages + 1) * LANGS.length +
+    (VIEWS.length - 2 + 26 + 4 + NEWS_PAGES - 1 + collabCatPages + collabYearPages + 1) * LANGS.length +
       2 * LANGS.length /* /privacy/ and /terms/ per language */,
   'sitemap views shard url count including canonical news and collab pages',
 );
+for (const lang of LANGS) {
+  for (const view of ['episodes', 'rebuild']) {
+    const parent = prefix(lang) + view + '/';
+    const overview = read(parent + 'index.html');
+    const episodes = Array.from({ length: 26 }, (_, i) => String(i + 1).padStart(2, '0'));
+    for (const id of view === 'episodes' ? episodes : ['jo', 'ha', 'q', 'thrice']) {
+      const route = '/' + parent + id + '/';
+      const guide = read(route.slice(1) + 'index.html');
+      if (view === 'episodes') ok(/<details [^>]*\bopen\b/.test(guide), route + ' starts expanded');
+      ok(overview.includes(route) && viewsShard.includes(route + '</loc>'), route + ' discoverable');
+      ok(guide.includes(view === 'episodes' ? '"TVEpisode"' : '"Movie"') &&
+        (guide.match(/<h1\b/g) ?? []).length === 1, route + ' guide metadata');
+    }
+  }
+}
 ok(!viewsShard.includes('feed.xml'), 'sitemap excludes feeds');
 ok(!viewsShard.includes('/downloads/'), 'sitemap excludes offline cache page');
 ok(!viewsShard.includes('/bookmarks/'), 'sitemap excludes bookmarks page');

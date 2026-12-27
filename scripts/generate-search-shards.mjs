@@ -22,6 +22,12 @@ const notes = readData('i18n/music.json');
 const collabs = fs.readdirSync(path.join(root, 'data', 'collab'))
   .filter(file => file.endsWith('.json')).sort().map(file => readData('collab/' + file));
 for (const [pos, entry] of index.entries()) {
+  if (entry.view === 'episodes' && pos < 26) {
+    entry.path = `/episodes/${String(pos + 1).padStart(2, '0')}/`;
+  }
+  if (entry.view === 'rebuild' && /^rb-(jo|ha|q|thrice)$/.test(entry.sub)) {
+    entry.path = `/rebuild/${entry.sub.slice(3)}/`;
+  }
   if (entry.view === 'collab') index[pos] = { removed: true };
 }
 for (const record of collabs) {

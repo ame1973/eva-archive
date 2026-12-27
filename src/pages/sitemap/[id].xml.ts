@@ -5,6 +5,7 @@
  * search-engine size limits despite tens of thousands of URLs.
  */
 import type { APIRoute, GetStaticPaths } from 'astro';
+import { guides } from '../../../lib/guides';
 import news, { NEWS_PAGES } from '../../../lib/news';
 import { VIEWS } from '../../../lib/navigation';
 import { absoluteUrl, routePath } from '../../../lib/seo';
@@ -138,7 +139,12 @@ function entriesFor(id: string): SitemapEntry[] {
     );
     /* Feeds are not sitemap entries: RSS autodiscovery already
        advertises them, and a feed is not a page to index. */
-    return [...viewUrls, ...newsUrls, ...collabUrls, ...collabYearIndexUrls, ...collabYearUrls, ...legalUrls];
+    const guideUrls = Object.entries(guides).flatMap(([view, entries]) =>
+      entries.flatMap(({ slug }) => LANGS.map(lang => ({
+        url: absoluteUrl(localizedPath(`/${view}/${slug}/`, lang)),
+      }))),
+    );
+    return [...guideUrls, ...viewUrls, ...newsUrls, ...collabUrls, ...collabYearIndexUrls, ...collabYearUrls, ...legalUrls];
   }
   const items =
     id === 'content'

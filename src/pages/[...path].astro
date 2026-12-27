@@ -12,6 +12,7 @@ import EvaPage from '../components/EvaPage.astro';
 import { LANGS, type Lang } from '../../lib/locale';
 import { VIEWS } from '../../lib/navigation';
 import { detailItems, type DetailSection } from '../../lib/details';
+import { guides, renderGuide, type Guide } from '../../lib/guides';
 import { NEWS_PAGES } from '../../lib/news';
 import {
   COLLAB_CATEGORIES,
@@ -27,10 +28,12 @@ import {
   renderDetail,
   renderNewsPage,
   renderView,
+  slimHtml,
   type RenderedPage,
 } from '../lib/routes';
 
 type RouteProps =
+  | { kind: 'guide'; lang: Lang; view: Guide; slug: string }
   | { kind: 'view'; lang: Lang; view: string }
   | { kind: 'detail'; lang: Lang; section: DetailSection; id: string }
   | { kind: 'newsPage'; lang: Lang; page: number }
@@ -87,6 +90,14 @@ export async function getStaticPaths() {
         });
       }
     }
+    for (const view of Object.keys(guides) as Guide[]) {
+      for (const { slug } of guides[view]) {
+        paths.push({
+          params: { path: `${prefix}${view}/${slug}` },
+          props: { kind: 'guide', lang, view, slug },
+        });
+      }
+    }
     for (let page = 1; page <= NEWS_PAGES; page++) {
       paths.push({
         params: { path: `${prefix}news/${page}` },
@@ -135,6 +146,10 @@ export async function getStaticPaths() {
 const props = Astro.props as RouteProps;
 let page: RenderedPage | null;
 if (props.kind === 'view') page = renderView(props.view, props.lang);
+else if (props.kind === 'guide') {
+  page = renderGuide(props.view, props.slug, props.lang);
+  page.html = slimHtml(page.html);
+}
 else if (props.kind === 'detail')
   page = renderDetail(props.section, props.id, props.lang);
 else if (props.kind === 'newsPage') page = renderNewsPage(props.page, props.lang);
