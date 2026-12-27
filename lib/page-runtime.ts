@@ -188,8 +188,7 @@ function initBackdropLazy(disposers: (() => void)[]): void {
   ) : null;
   const watch = (el: Element) => {
     if (el.classList.contains('bgon')) return;
-    // Detail covers already load at high priority. Paint their backdrop
-    // immediately, without waiting for an intersection callback.
+    // If the early shell script missed a cover, paint it immediately.
     if (io && !el.classList.contains('detailcover')) io.observe(el);
     else showBackdrop(el);
   };

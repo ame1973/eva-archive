@@ -94,6 +94,20 @@ export const GET: APIRoute = ({ params }) => {
     'theme.content="#050505";document.head.appendChild(theme);' +
     'var view=(document.currentScript&&document.currentScript.dataset.view)||"home";' +
     'document.body.insertAdjacentHTML("afterbegin",(tops[view]||tops.home).replace("<!--toolbar-->",function(){return toolbar}));' +
+    /* The cover's blurred background can be the largest paint. Start it
+       while the parser creates the image, before the dictionary loads.
+       Stop at DOMContentLoaded on lists and articles without a cover. */
+    `if (view === "news" || view === "collab") {
+      const covers = new MutationObserver(() => {
+        const img = document.querySelector(".detailcover[data-bg] > img");
+        if (!img) return;
+        img.parentElement.style.setProperty("--img", "url(" + JSON.stringify(img.src) + ")");
+        img.parentElement.classList.add("bgon");
+        covers.disconnect();
+      });
+      covers.observe(document.body, { subtree: true, childList: true });
+      document.addEventListener("DOMContentLoaded", () => covers.disconnect(), { once: true });
+    }` +
     'window.__evaShell={side:side,foot:function(){' +
     'if(!document.querySelector(".sitefooter"))' +
     'document.body.insertAdjacentHTML("beforeend",foot);}};' +

@@ -122,7 +122,22 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   ok(true, 'detail search results appear');
   await page.keyboard.press('Escape');
 
-  await goto('/collab/fila-radio-eva-sneaker-line-20202025/');
+  const coverPath = '/collab/fila-radio-eva-sneaker-line-20202025/';
+  const shellOnly = await browser.newPage();
+  await shellOnly.route('**/*', (route) => {
+    const url = new URL(route.request().url());
+    if (url.origin === BASE && !url.pathname.startsWith('/_astro/')) return route.continue();
+    return route.abort();
+  });
+  await shellOnly.goto(BASE + coverPath, { waitUntil: 'domcontentloaded' });
+  ok(
+    await shellOnly.locator('.detailcover img').evaluate((img) =>
+      img.parentElement.style.getPropertyValue('--img').includes(img.src)),
+    'detail shell sets the backdrop before the client bundle loads',
+  );
+  await shellOnly.close();
+
+  await goto(coverPath);
   const cover = page.locator('.detailcover img');
   const imagePath = await cover.getAttribute('src');
   ok(

@@ -669,7 +669,7 @@ img{height:auto}
    lib/page-runtime.ts): a CSS background ignores the img's
    loading=lazy, so applying it eagerly downloaded every
    offscreen card image up front. The detail cover (LCP
-   candidate) gets its backdrop during client startup. Without JS
+   candidate) gets its backdrop as the shell parses the image. Without JS
    the image stays centred on the figure's dark background. */
 .newscard figure.cardimg:not(.detailcover)::before,
 .newscard figure.detailcover::before,
