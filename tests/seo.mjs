@@ -1,5 +1,6 @@
 import { staticLinks, verifyReachability } from './navigation.mjs';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -11,6 +12,23 @@ const cards = new Set();
 const titles = new Set();
 const pages = new Map();
 let duplicates = 0;
+
+// Report editorial overlap without rejecting legitimate shared announcements.
+// Hash paragraphs only, excluding galleries, navigation and source labels.
+const coverage = new Map();
+function trackCoverage(main, route, lang) {
+  const section = route.match(/\/(news|collab)\/[^/]+\/$/)?.[1];
+  if (!section) return;
+  const body = main.match(/<div class="newsbody newsfull articlebody"><span>(.*?)<\/span><\/div>/s)?.[1];
+  if (!body) return;
+  const paragraphs = [...body.matchAll(/<p\b[^>]*>(.*?)<\/p>/gs)]
+    .map(([, text]) => text.replace(/<[^>]*>|\s/g, '')).join('');
+  if (!paragraphs.trim()) return;
+  const key = lang + ':' + createHash('sha256').update(paragraphs).digest('hex');
+  const pair = coverage.get(key) ?? {};
+  pair[section] = route;
+  coverage.set(key, pair);
+}
 
 export function inspectPage(file, route, lang) {
   const html = fs.readFileSync(file, 'utf8');
@@ -30,6 +48,7 @@ export function inspectPage(file, route, lang) {
   assert.equal(alternates.get('x-default'), alternates.get('en'), route);
   pages.set(canonical, { lang, alternates, links: staticLinks(html, route) });
   const main = html.match(/<main\b[^>]*>(.*?)<\/main>/s)?.[1] ?? '';
+  trackCoverage(main, route, lang);
   for (const [, open, close] of main.matchAll(/<h([1-6])\b[^>]*>.*?<\/h([1-6])>/gs)) {
     assert.equal(open, close, route + ' mismatched heading');
   }
@@ -117,6 +136,9 @@ function verifyMergedNews(root, langs) {
 }
 
 export async function verifyPages(root, langs) {
+  const overlaps = [...coverage.values()].filter(pair => pair.news && pair.collab);
+  console.log('Matching news and collaboration bodies:', overlaps.length);
+  for (const pair of overlaps.slice(0, 20)) console.log(pair.news, pair.collab);
   verifyReachability(pages, langs, site);
   verifyMergedNews(root, langs);
   for (const [url, { lang, alternates }] of pages) {

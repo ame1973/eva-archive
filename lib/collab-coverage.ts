@@ -14,7 +14,7 @@ const labels = [
 function paragraphs(html: string): string {
   return Array.from(html.matchAll(/<p\b[^>]*>(.*?)<\/p>/gs), ([, text]) =>
     stripTags(text).replace(/\s+/g, ''),
-  ).join('\n');
+  ).join('');
 }
 
 const announcements = new Map<string, NewsRecord | null>();
