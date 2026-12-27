@@ -353,6 +353,7 @@ export function structureCollabBody(
   let hIdx = 0;
   let stageCounter = 0;
   let openSection = false;
+  let hasMajor = false;
   /* Gallery insertion waits for the stage's first paragraph so
      the lead text stays tight under its heading. */
   let pendingGallery = '';
@@ -397,7 +398,8 @@ export function structureCollabBody(
       const inner = dateM
         ? `<span class="cb-date">${esc(dateM[1])}</span>${esc(text.slice(dateM[0].length))}`
         : esc(text);
-      out += `<section class="cb-sec"><h4 class="cb-stage" id="stage-${stage + 1}">${inner}</h4>`;
+      const level = hasMajor ? 3 : 2;
+      out += `<section class="cb-sec"><h${level} class="cb-stage" id="stage-${stage + 1}">${inner}</h${level}>`;
       openSection = true;
       const figs = stageFigs.get(stage);
       if (figs?.length) {
@@ -408,9 +410,11 @@ export function structureCollabBody(
         out += '</section>';
         openSection = false;
       }
-      out += `<h4 class="cb-major">${esc(text)}</h4>`;
+      hasMajor = true;
+      out += `<h2 class="cb-major">${esc(text)}</h2>`;
     } else {
-      out += `<h5 class="cb-sub">${esc(text)}</h5>`;
+      const level = 2 + Number(hasMajor) + Number(openSection);
+      out += `<h${level} class="cb-sub">${esc(text)}</h${level}>`;
     }
   }
   flushGallery();

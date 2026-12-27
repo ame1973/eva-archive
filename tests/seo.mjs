@@ -30,6 +30,9 @@ export function inspectPage(file, route, lang) {
   assert.equal(alternates.get('x-default'), alternates.get('en'), route);
   pages.set(canonical, { lang, alternates, links: staticLinks(html, route) });
   const main = html.match(/<main\b[^>]*>(.*?)<\/main>/s)?.[1] ?? '';
+  for (const [, open, close] of main.matchAll(/<h([1-6])\b[^>]*>.*?<\/h([1-6])>/gs)) {
+    assert.equal(open, close, route + ' mismatched heading');
+  }
   for (const [image] of main.matchAll(/<img\b[^>]+>/g)) {
     assert(/\salt=/.test(image) && /\swidth=[1-9]\d*/.test(image) &&
       /\sheight=[1-9]\d*/.test(image), route + ' image metadata: ' + image);
@@ -47,6 +50,18 @@ export function inspectPage(file, route, lang) {
   titles.add(key);
   const graphs = [...head.matchAll(/<script type=application\/ld\+json>(.*?)<\/script>/gs)]
     .map(([, text]) => JSON.parse(text)).flatMap(node => node['@graph'] ?? [node]);
+  const items = graphs.find(node => node['@type'] === 'ItemList')?.itemListElement;
+  if (items) {
+    const links = pages.get(canonical).links;
+    for (const item of items) {
+      assert(links.has(new URL(item.url).pathname), route + ' missing ItemList link ' + item.url);
+    }
+    if (/\/collab\/$/.test(route)) {
+      const cards = [...main.matchAll(/<a\b[^>]*class="?cardtitlelink"?[^>]*>/g)];
+      const paths = cards.map(([tag]) => tag.match(/href="?([^" >]+)/)[1]);
+      assert.deepEqual(items.map(item => new URL(item.url).pathname), paths, route);
+    }
+  }
   const page = graphs.find(node => ['CollectionPage', 'WebPage'].includes(node['@type']));
   assert(page?.name && page.inLanguage === lang, route);
   const crumb = page.breadcrumb?.itemListElement ?? graphs.find(node =>

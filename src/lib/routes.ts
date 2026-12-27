@@ -7,6 +7,8 @@
 import { getPage, pageJsonLdFor, pageMetadata } from '../../lib/pages';
 import news, { NEWS_PAGES, NEWS_PER_PAGE } from '../../lib/news';
 import {
+  firstCollabBatch,
+  collabSortDate,
   COLLAB_CATEGORY_PER_PAGE,
   collabCategoryRecords,
   COLLAB_CATEGORY_PAGES,
@@ -275,24 +277,23 @@ function viewItems(
     games: 'games', impact: 'impact', music: 'music',
   };
   const section = sections[view];
-  if (view === 'glossary') {
-    return detailItems('codex')
-      .filter((item) => item.group === 'tech' || item.group === 'term')
-      .map((item) => ({
-        name: pickLang(item.titles, lang),
-        url: localizedPath(item.path, lang),
-      }));
+  if (view === 'collab') {
+    return firstCollabBatch.map((record) => ({
+      name: pickLang(record.i18n.t, lang),
+      url: localizedPath(`/collab/${slugFor('collab', record.id)}/`, lang),
+    }));
   }
-  if (view === 'news' || view === 'collab') {
-    /* Hub page 1 lists the newest records (full archive is in
-       pagination/category pages, each with its own ItemList). */
-    return detailItems(view).slice(0, 30).map((item) => ({
+  if (view === 'news') {
+    return detailItems('news').slice(0, NEWS_PER_PAGE).map((item) => ({
       name: pickLang(item.titles, lang),
       url: localizedPath(item.path, lang),
     }));
   }
-  if (!section) return undefined;
-  return detailItems(section).map((item) => ({
+  if (!section && view !== 'glossary') return undefined;
+  const entries = view === 'glossary' || view === 'codex'
+    ? detailItems('codex').filter((item) => detailParent(item) === view)
+    : detailItems(section);
+  return entries.map((item) => ({
     name: pickLang(item.titles, lang),
     url: localizedPath(item.path, lang),
   }));
@@ -325,7 +326,7 @@ export function renderDetail(
   const metadata = detailMetadata(item, lang);
   const body = slimHtml(
     detailPageHtml(item, lang)
-      .replaceAll('<h4>', '<h2 class="minor">').replaceAll('</h4>', '</h2>'),
+      .replace(/<h4>(.*?)<\/h4>/gs, '<h2 class="minor">$1</h2>'),
   ).replace(
       /* The detail card's first image is the page hero: lazy
          loading it only delays LCP. List cards keep lazy. */
@@ -455,7 +456,10 @@ export function renderCollabCategoryPage(
     (impactDict as Record<string, string[]>)[`co.intro.${cat}`] ?? [],
     lang,
   );
-  const metadata = listingMetadata(base, lang, name, intro || category);
+  const dates = pageRecords.map(collabSortDate).filter(Boolean);
+  const range = [...new Set([dates.at(-1), dates[0]])].filter(Boolean).join(' – ');
+  const description = pageNumber === 1 ? intro : [category, range, intro].filter(Boolean).join(' · ');
+  const metadata = listingMetadata(base, lang, name, description || category);
   const pagePath = (n: number) =>
     localizedPath(collabCategoryPath(cat, n), lang);
   return {

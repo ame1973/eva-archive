@@ -1,3 +1,5 @@
+import { listedCollabs, collabSortDate, compareCollabNewestFirst } from './collab-list';
+export { collabSortDate, compareCollabNewestFirst } from './collab-list';
 /**
  * Collaboration record loading (build time only).
  *
@@ -124,36 +126,8 @@ function loadCollab(): CollabRecord[] {
 
 const collab: CollabRecord[] = loadCollab();
 export default collab;
-const listed = collab.filter((r) => !r.gameArchive);
-
-/** Listing sort date: the published date shown on the card,
- *  falling back to the event-period start when no source date
- *  is confirmed; '' (undated) sorts last. Partial dates
- *  (YYYY / YYYY-MM) sort at the end of their year/month. */
-export function collabSortDate(r: CollabRecord): string {
-  return r.publishedAt ?? r.eventPeriod?.start ?? '';
-}
-
-/** Every collab listing — the interactive /collab/ list (server
- *  first batch and list shards), the static category pages and
- *  the year archive — is newest-first by collabSortDate. The
- *  legacy `order` field is only the same-date tie-break: it is
- *  an archive position that drifted out of date order as cards
- *  were added and dates corrected, so it must never be the
- *  primary sort again (Huan spot-check, 2026-12-25). The shard
- *  generator (scripts/generate-list-shards.mjs) mirrors this
- *  comparator; keep the two in sync. */
-export function compareCollabNewestFirst(
-  a: CollabRecord,
-  b: CollabRecord,
-): number {
-  return (
-    collabSortDate(b).localeCompare(collabSortDate(a)) ||
-    a.order - b.order
-  );
-}
-
-const listedByDate = [...listed].sort(compareCollabNewestFirst);
+const listed = listedCollabs(collab);
+export const firstCollabBatch = listed.slice(0, COLLAB_BATCH);
 const gameDirectory = '<p class="chips"><a href="/games/"><span data-i18n="games.directory"></span> ›</a></p>';
 
 
@@ -299,7 +273,7 @@ function collabDetailHtml(r: CollabRecord): string {
   if (trailing.length) {
     if (collabBodyPlan(r).inline) {
       out.push(
-        `        <h4 class="cb-major otherimgs"><span data-i18n="im.${r.id}.otherimgs">${esc(OTHER_IMAGES_LABEL[0])}</span></h4>`,
+        `        <h2 class="cb-major otherimgs"><span data-i18n="im.${r.id}.otherimgs">${esc(OTHER_IMAGES_LABEL[0])}</span></h2>`,
       );
     }
     const figs = trailing
@@ -340,7 +314,7 @@ export function collabPageHtml(skeleton: string): string {
      runtime loads later batches and filtered views from;
      category panels load on demand. */
   let html = skeleton.replace('<!--COLLAB_CARDS:all-->', () =>
-    listedByDate.slice(0, COLLAB_BATCH).map((r) => collabCardHtml(r)).join(''),
+    firstCollabBatch.map((r) => collabCardHtml(r)).join(''),
   );
   for (const cat of COLLAB_CATEGORIES) {
     html = html.replace(`<!--COLLAB_CARDS:${cat}-->`, '');
@@ -376,9 +350,7 @@ export function collabCategoryKey(cat: CollabCategory): string {
 export function collabCategoryRecords(cat: CollabCategory): CollabRecord[] {
   /* Newest first (2026-12-24), same comparator as every other
      collab listing; undated records sort last. */
-  return listed
-    .filter((r) => r.category === cat)
-    .sort(compareCollabNewestFirst);
+  return listed.filter((r) => r.category === cat);
 }
 
 /** Static pages per category at COLLAB_CATEGORY_PER_PAGE each.
