@@ -25,7 +25,15 @@ await prepareAssets();
  * several MB of dist.
  */
 const SAFE_UNQUOTED = /^[^\s"'=<>`]+$/;
-function unquoteAttrs(html) {
+// Search the original string so Unicode case folding cannot shift offsets.
+const RAW_END = Object.fromEntries(
+  ['script', 'style', 'textarea', 'title'].map((name) => [name, new RegExp('</' + name + '>', 'ig')]),
+);
+// Only omit end tags beside an implicit close. Any intervening space
+// belongs to the parent element.
+const AFTER_LI = /<(?:li[ >]|\/(?:ul|ol)>)/y;
+const AFTER_P = /<(?:p|h[1-6]|ul|ol|div|figure|section)[ >]/y;
+function compactHtml(html) {
   let out = '';
   let i = 0;
   while (i < html.length) {
@@ -57,20 +65,34 @@ function unquoteAttrs(html) {
       j++;
     }
     const tag = html.slice(lt, Math.min(j + 1, html.length));
+    i = j + 1;
+    if (tag === '</li>' || tag === '</p>') {
+      const next = tag === '</li>' ? AFTER_LI : AFTER_P;
+      next.lastIndex = i;
+      if (next.test(html)) continue;
+    }
+    // A plain ISO date is its own machine-readable value. Ranges and
+    // localized labels still need the explicit datetime attribute.
+    if (tag.startsWith('<time datetime=')) {
+      const date = tag.match(/^<time datetime="(\d{4}-\d\d-\d\d)">$/);
+      if (date && html.startsWith(date[1] + '</time>', i)) {
+        out += '<time>';
+        continue;
+      }
+    }
     out += tag.replace(
       /(\s[a-zA-Z-]+)="([^"]*)"/g,
       (whole, name, value) =>
         value && SAFE_UNQUOTED.test(value) ? `${name}=${value}` : whole,
     );
-    i = j + 1;
-    /* Script/style bodies are not markup: copy verbatim. */
-    const raw = tag.match(/^<(script|style)[\s>]/i);
+    /* Text in these elements must remain verbatim. */
+    const raw = tag.match(/^<(script|style|textarea|title)[\s>]/i);
     if (raw && !tag.endsWith('/>')) {
-      const close = html.toLowerCase().indexOf(`</${raw[1].toLowerCase()}>`, i);
-      if (close !== -1) {
-        out += html.slice(i, close);
-        i = close;
-      }
+      const end = RAW_END[raw[1].toLowerCase()];
+      end.lastIndex = i;
+      const close = end.exec(html)?.index ?? html.length;
+      out += html.slice(i, close);
+      i = close;
     }
   }
   return out;
@@ -82,7 +104,7 @@ function unquoteAttrs(html) {
  *   MapLibre stylesheet into every page that loads the client
  *   bundle. Only pilgrimage pages may carry that <link>; strip it
  *   elsewhere (the CSS file itself stays in dist/_astro).
- * - Pages get attribute quotes dropped (see unquoteAttrs).
+ * - Compact optional tags, dates and attribute quotes (see compactHtml).
  */
 
 /**
@@ -169,7 +191,7 @@ const slimPages = {
         await writeFile(join(root, 'shell', hashed), bytes);
       }
       let pruned = 0;
-      let unquoted = 0;
+      let compacted = 0;
       const queue = [['', root]];
       let active = 0;
       const worker = async () => {
@@ -199,8 +221,8 @@ const slimPages = {
                 if (html.includes('pilgrimage-map.')) pruned++;
               }
               if (html.length > 2000) {
-                const slimmed = unquoteAttrs(next);
-                if (slimmed !== next) unquoted++;
+                const slimmed = compactHtml(next);
+                if (slimmed !== next) compacted++;
                 next = slimmed;
               }
               if (next !== html) await writeFile(file, next);
@@ -215,7 +237,7 @@ const slimPages = {
       const images = await optimizeImages(root, logger);
       logger.info(
         `slim-pages: removed MapLibre CSS link from ${pruned} pages, ` +
-          `unquoted attributes on ${unquoted} pages, ` +
+          `compacted markup on ${compacted} pages, ` +
           `optimized ${images.count} images ` +
           `(${(images.before / 1e6).toFixed(1)}MB -> ` +
           `${(images.after / 1e6).toFixed(1)}MB)`,

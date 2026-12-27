@@ -121,10 +121,10 @@ export async function checkArchives({ page, goto, ok }) {
   await page.waitForTimeout(600);
   ok(
     await page.evaluate(() => {
-      const dates = [...document.querySelectorAll('.newscard')].map((c) => c.querySelector('time[datetime]')).filter(Boolean);
+      const dates = [...document.querySelectorAll('.newscard')].map((c) => c.querySelector('.dateline time')).filter(Boolean);
       return (
         dates.length > 0 &&
-        dates.every((d) => d.getAttribute('datetime').startsWith('2025-'))
+        dates.every((d) => (d.dateTime || d.textContent).startsWith('2025-'))
       );
     }),
     'news cat+region+year filter shows only that year',
@@ -251,10 +251,10 @@ export async function checkArchives({ page, goto, ok }) {
   await page.waitForTimeout(600);
   ok(
     await page.evaluate(() => {
-      const dates = [...document.querySelectorAll('.newscard')].map((c) => c.querySelector('time[datetime]')).filter(Boolean);
+      const dates = [...document.querySelectorAll('.newscard')].map((c) => c.querySelector('.dateline time')).filter(Boolean);
       return (
         dates.length > 0 &&
-        dates.every((d) => d.getAttribute('datetime').startsWith('2024-'))
+        dates.every((d) => (d.dateTime || d.textContent).startsWith('2024-'))
       );
     }),
     'news back restores cat+year filtered state',

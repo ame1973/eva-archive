@@ -368,11 +368,14 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
         record.sources.every((src) => 'publishedAt' in src),
       'news record publishedStatus + per-source publishedAt',
     );
+    const dateMarkup = (date) => /^\d{4}-\d\d-\d\d$/.test(date)
+      ? `<time>${date}</time>`
+      : `<time datetime="${date}">${date}</time>`;
     const publishedAt = record.publishedAt;
     ok(
       detail.includes(`article:published_time" content="${publishedAt}"`) ||
         requote(read(`news/${newsSlug}/index.html`)).includes(
-          `datetime="${publishedAt}"`,
+          dateMarkup(publishedAt),
         ),
       'detail published date is publishedAt',
     );
@@ -390,17 +393,19 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
     const withPeriod = withPeriodTuple && {
       slug: withPeriodTuple[1],
       publishedAt: withPeriodTuple[6],
-      eventPeriod: { start: withPeriodTuple[9][0] },
+      eventPeriod: { start: withPeriodTuple[9][0], end: withPeriodTuple[9][1] },
     };
     ok(Boolean(withPeriod), 'collab shard has eventPeriod records');
     if (withPeriod) {
       const collabDetail = requote(read(`collab/${withPeriod.slug}/index.html`));
+      const { start, end } = withPeriod.eventPeriod;
+      const period = end && end !== start
+        ? `<time datetime="${start}">${start} – ${end}</time>`
+        : dateMarkup(start);
       ok(
         collabDetail.includes('class="dateline"') &&
-          collabDetail.includes(`datetime="${withPeriod.publishedAt}"`) &&
-          collabDetail.includes(
-            `datetime="${withPeriod.eventPeriod.start}"`,
-          ),
+          collabDetail.includes(dateMarkup(withPeriod.publishedAt)) &&
+          collabDetail.includes(period),
         'collab detail dateline separates publishedAt and eventPeriod',
       );
     }
