@@ -1,83 +1,292 @@
 {
- "id": "eva-6399",
- "publishedAt": "2019-07-23",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/6399",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-07-23"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA INFO 官方活動報告「新·福音戰士劇場版 0706作戰」 EVA INFO Official Event Report: Evangelion 3.0+1.0 Operation 0706 エヴァインフォ公式イベントレポート「シン・エヴァンゲリオン劇場版 0706作戦」|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/6399",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 7 月 23 日",
-   "2019 年 7 月 23 日",
-   "2019 年 7 月 23 日",
-   "23 Jul 2019",
-   "2019年7月23日",
-   "2019년 7월 23일",
-   "23 jul 2019",
-   "23 juil. 2019"
+  "id": "eva-6399",
+  "publishedAt": "2019-07-23",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-07-06",
+    "end": "2019-07-06"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/6399",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-07-23"
+    }
   ],
-  "t": [
-   "EVA INFO 官方活動報告「新·福音戰士劇場版 0706作戰」",
-   "EVA INFO 官方活動報告「新·福音戰士劇場版 0706作戰」",
-   "EVA INFO 官方活动报告「新·福音战士剧场版 0706作战」",
-   "EVA INFO Official Event Report: Evangelion 3.0+1.0 Operation 0706",
-   "エヴァインフォ公式イベントレポート「シン・エヴァンゲリオン劇場版 0706作戦」",
-   "에바 인포 공식 이벤트 리포트 「신 에반게리온 극장판 0706작전」",
-   "Informe oficial EVA INFO: Operación 0706 de Evangelion 3.0+1.0",
-   "Rapport officiel EVA INFO : Opération 0706 d'Evangelion 3.0+1.0"
+  "category": "event",
+  "regions": [
+    "jp",
+    "fr",
+    "us",
+    "cn"
   ],
-  "short": [
-   "EVA INFO 官方記者野呂陽菜報告潛入0706作戰，見證2020年上映前破例先行公開片頭10分40秒00格的 AVANT1 0706版。",
-   "EVA INFO 官方記者野呂陽菜報告潛入0706作戰，見證2020年上映前破例先行公開片頭10分40秒00格嘅 AVANT1 0706版。",
-   "EVA INFO 官方记者野吕阳菜报告潜入0706作战，见证2020年上映前破例先行公开片头10分40秒00格的 AVANT1 0706版。",
-   "EVA INFO reporter Hina Noro reported infiltrating Operation 0706, the exceptional advance screening of the first 10 minutes 40 seconds Avant 1 0706 version ahead of the 2020 release.",
-   "エヴァインフォ公式レポーター野呂陽菜が0706作戦に潜入し、2020年公開に先立つ冒頭10分40秒00コマAVANT1 0706版の先行公開をレポートする。",
-   "에바 인포 공식 리포터 노로 히나가 0706작전에 잠입해 2020년 공개에 앞서 서두 10분 40초 00프레임 AVANT1 0706판 선행 공개를 리포트한다.",
-   "La reportera Hina Noro de EVA INFO informó infiltrándose en la Operación 0706, proyección anticipada excepcional de los primeros 10 minutos 40 segundos Avant 1 versión 0706 antes del estreno de 2020.",
-   "La reporter Hina Noro d'EVA INFO a infiltré l'Opération 0706, projection anticipée exceptionnelle des 10 premières minutes 40 secondes Avant 1 version 0706 avant la sortie 2020."
+  "search": "0706作戦 シン・エヴァンゲリオン劇場版 AVANT1 0706版 野呂陽菜 Hina Noro 日比谷 Hibiya JAPAN EXPO ANIME EXPO EVA-EXTRA 高橋洋子 緒方惠美 庵野秀明 |cat.news",
+  "image": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-66638dc82b2fca3a17dd560538c33075.webp",
+  "link": "https://www.eva-info.jp/6399",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 7 月 23 日",
+      "2019 年 7 月 23 日",
+      "2019 年 7 月 23 日",
+      "23 Jul 2019",
+      "2019年7月23日",
+      "2019년 7월 23일",
+      "23 jul 2019",
+      "23 juil. 2019"
+    ],
+    "t": [
+      "EVA INFO 官方活動報告「新·福音戰士劇場版 0706作戰」",
+      "EVA INFO 官方活動報告「新·福音戰士劇場版 0706作戰」",
+      "EVA INFO 官方活动报告「新·福音战士剧场版 0706作战」",
+      "EVA INFO Official Event Report: Evangelion 3.0+1.0 Operation 0706",
+      "エヴァインフォ公式イベントレポート「シン・エヴァンゲリオン劇場版 0706作戦」",
+      "에바 인포 공식 이벤트 리포트 「신 에반게리온 극장판 0706작전」",
+      "Informe oficial EVA INFO: Operación 0706 de Evangelion 3.0+1.0",
+      "Rapport officiel EVA INFO : Opération 0706 d'Evangelion 3.0+1.0"
+    ],
+    "short": [
+      "EVA INFO 官方記者野呂陽菜報告潛入0706作戰，見證2020年上映前破例先行公開片頭10分40秒00格的 AVANT1 0706版。",
+      "EVA INFO 官方記者野呂陽菜報告潛入0706作戰，見證2020年上映前破例先行公開片頭10分40秒00格的 AVANT1 0706版。",
+      "EVA INFO 官方记者野吕阳菜报告潜入0706作战，见证2020年上映前破例先行公开片头10分40秒00格的 AVANT1 0706版。",
+      "EVA INFO reporter Hina Noro reported infiltrating Operation 0706, the exceptional advance screening of the first 10 minutes 40 seconds Avant 1 0706 version ahead of the 2020 release.",
+      "エヴァインフォ公式レポーター野呂陽菜が0706作戦に潜入し、2020年公開に先立つ冒頭10分40秒00コマAVANT1 0706版の先行公開をレポートする。",
+      "에바 인포 공식 리포터 노로 히나가 0706작전에 잠입해 2020년 공개에 앞서 서두 10분 40초 00프레임 AVANT1 0706판 선행 공개를 리포트한다.",
+      "La reportera Hina Noro de EVA INFO informó infiltrándose en la Operación 0706, proyección anticipada excepcional de los primeros 10 minutos 40 segundos Avant 1 versión 0706 antes del estreno de 2020.",
+      "La reporter Hina Noro d'EVA INFO a infiltré l'Opération 0706, projection anticipée exceptionnelle des 10 premières minutes 40 secondes Avant 1 version 0706 avant la sortie 2020."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜於2019年7月23日（星期二）發表「新·福音戰士劇場版 0706作戰」活動報告。作戰於2019年7月6日（星期六）舉行，在2020年當時預定的上映前，破例先行公開片頭10分40秒00格的「AVANT1 0706版」。日本會場共5個城市6處：札幌、東京2處、名古屋、大阪、博多；海外另有法國巴黎 JAPAN EXPO、美國洛杉磯 ANIME EXPO 及中國上海會場。巴黎「Yoko TAKAHASHI×EVANGELION STAGE+Surprises」全程經 LINE LIVE 直播。</p><h4>詳情</h4><p>野呂陽菜受託以 EVA INFO 官方 Twitter 帳號即時發文，並前往日比谷會場。東京兩處會場須入場整理券；當日正午經首個官方應用程式「EVA-EXTRA」公布會場資料後，新宿整理券約1小時內派完，日比谷亦很快派完。巴黎舞台由高橋洋子演唱「TENSIONS」「殘酷天使的行動綱領」「Fly me to the Moon」「赤き月」「魂之輪迴」，緒方惠美以真嗣聲線用法語問候並參與座談；庵野秀明以驚喜訊息談及製作與巴黎、艾菲爾鐵塔。放映前播放約4分鐘的《：序》《：破》《：Q》回顧影像。報告摘錄 AVANT1 內容包括真理歌聲、8號機、艾菲爾鐵塔等。事後 EVA-EXTRA 提供巴黎、洛杉磯、上海、札幌、新宿、日比谷、名古屋、大阪、福岡各會場放映中的定點記錄影像；應用程式免費，支援 iOS 12.0 或以上及 Android 6.0 或以上，iPad 相容、Apple Watch 及 Android 手錶不支援。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜於2019年7月23日（星期二）發表「新·福音戰士劇場版 0706作戰」活動報告。作戰於2019年7月6日（星期六）舉行，在2020年當時預定的上映前，破例先行公開片頭10分40秒00格的「AVANT1 0706版」。日本會場共5個城市6處：札幌、東京2處、名古屋、大阪、博多；海外另有法國巴黎 JAPAN EXPO、美國洛杉磯 ANIME EXPO 及中國上海會場。巴黎「Yoko TAKAHASHI×EVANGELION STAGE+Surprises」全程經 LINE LIVE 直播。</p><h4>詳情</h4><p>野呂陽菜受託以 EVA INFO 官方 Twitter 帳號即時發文，並前往日比谷會場。東京兩處會場須入場整理券；當日正午經首個官方應用程式「EVA-EXTRA」公布會場資料後，新宿整理券約1小時內派完，日比谷亦很快派完。巴黎舞台由高橋洋子演唱「TENSIONS」「殘酷天使的行動綱領」「Fly me to the Moon」「赤き月」「魂之輪迴」，緒方惠美以真嗣聲線用法語問候並參與座談；庵野秀明以驚喜訊息談及製作與巴黎、艾菲爾鐵塔。放映前播放約4分鐘的《：序》《：破》《：Q》回顧影像。報告摘錄 AVANT1 內容包括真理歌聲、8號機、艾菲爾鐵塔等。事後 EVA-EXTRA 提供巴黎、洛杉磯、上海、札幌、新宿、日比谷、名古屋、大阪、福岡各會場放映中的定點記錄影像；應用程式免費，支援 iOS 12.0 或以上及 Android 6.0 或以上，iPad 相容、Apple Watch 及 Android 手錶不支援。</p>",
+      "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜于2019年7月23日（星期二）发表“新·福音战士剧场版 0706作战”活动报告。作战于2019年7月6日（星期六）举行，在2020年当时预定的上映前，破例先行公开片头10分40秒00格的“AVANT1 0706版”。日本会场共5个城市6处：札幌、东京2处、名古屋、大阪、博多；海外另有法国巴黎 JAPAN EXPO、美国洛杉矶 ANIME EXPO 及中国上海会场。巴黎“Yoko TAKAHASHI×EVANGELION STAGE+Surprises”全程经 LINE LIVE 直播。</p><h4>详情</h4><p>野吕阳菜受托以 EVA INFO 官方 Twitter 帐号即时发文，并前往日比谷会场。东京两处会场须入场整理券；当日正午经首个官方应用程式“EVA-EXTRA”公布会场资料后，新宿整理券约1小时内派完，日比谷亦很快派完。巴黎舞台由高桥洋子演唱“TENSIONS”“残酷天使的行动纲领”“Fly me to the Moon”“赤き月”“魂之轮回”，绪方惠美以真嗣声线用法语问候并参与座谈；庵野秀明以惊喜讯息谈及制作与巴黎、艾菲尔铁塔。放映前播放约4分钟的《：序》《：破》《：Q》回顾影像。报告摘录 AVANT1 内容包括真理歌声、8号机、艾菲尔铁塔等。事后 EVA-EXTRA 提供巴黎、洛杉矶、上海、札幌、新宿、日比谷、名古屋、大阪、福冈各会场放映中的定点记录影像；应用程式免费，支援 iOS 12.0 或以上及 Android 6.0 或以上，iPad 相容、Apple Watch 及 Android 手表不支援。</p>",
+      "<h4>Overview</h4><p>EVA INFO official reporter Hina Noro published her Operation 0706 report on Tuesday 23 July 2019. Held on Saturday 6 July 2019, it exceptionally screened the first 10 minutes 40 seconds 00 frames, Avant 1 0706 version, ahead of the then-planned 2020 release. Japan had six venues in five cities (Sapporo, two in Tokyo, Nagoya, Osaka and Hakata), plus Japan Expo in Paris, Anime Expo in Los Angeles and a Shanghai venue. The Paris Yoko Takahashi × Evangelion Stage + Surprises was streamed in full on LINE LIVE.</p><h4>Details</h4><p>Noro live-tweeted from the official EVA INFO Twitter account and attended the Hibiya venue. Both Tokyo venues required numbered entry tickets; after venue details were released at noon in the first official app EVA-EXTRA, Shinjuku tickets ran out in about an hour and Hibiya soon after. In Paris Yoko Takahashi sang TENSIONS, A Cruel Angel's Thesis, Fly me to the Moon, Akaki Tsuki and Tamashii no Refrain; Megumi Ogata greeted in French in Shinji's voice and joined the talk; Hideaki Anno's surprise message mentioned production, Paris and the Eiffel Tower. A roughly four-minute digest of 1.0, 2.0 and 3.0 preceded the screening. Afterwards EVA-EXTRA offered fixed-camera recordings from Paris, Los Angeles, Shanghai, Sapporo, Shinjuku, Hibiya, Nagoya, Osaka and Fukuoka; the free app required iOS 12.0+ or Android 6.0+, supported iPad, but not Apple Watch or Android watches.</p>",
+      "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜が2019年7月23日（火）に「シン・エヴァンゲリオン劇場版 0706作戦」のレポートを公開した。作戦は2019年7月6日（土）に実施され、当時2020年公開予定に先立ち、冒頭10分40秒00コマ「AVANT1 0706版」を異例の先行公開した。国内は札幌・東京2か所・名古屋・大阪・博多の5都市6会場、海外はパリJAPAN EXPO、ロサンゼルスANIME EXPO、上海会場。パリの「Yoko TAKAHASHI×EVANGELION STAGE+Surprises」はLINE LIVEで全編生中継された。</p><h4>詳細</h4><p>野呂陽菜はエヴァインフォ公式Twitterで実況し、日比谷会場へ向かった。東京2会場は入場整理券が必要で、当日正午に初の公式アプリ「EVA-EXTRA」で会場情報が解禁されると新宿は約1時間、日比谷もほどなく配布終了した。パリでは高橋洋子が「TENSIONS」「残酷な天使のテーゼ」「Fly me to the Moon」「赤き月」「魂のルフラン」を歌い、緒方恵美がシンジの声でフランス語挨拶とトークに参加。庵野秀明のサプライズメッセージでは制作やパリ、エッフェル塔に触れた。上映前に約4分の『：序』『：破』『：Q』ダイジェストも流れた。事後、EVA-EXTRAでパリ、L.A.、上海、札幌、新宿、日比谷、名古屋、大阪、福岡の定点記録映像が見られた。アプリは無料、iOS 12.0以降／Android 6.0以降、iPad対応、Apple WatchとAndroid系時計は非対応。</p>",
+      "<h4>개요</h4><p>에바 인포 공식 리포터 노로 히나가 2019년 7월 23일 화요일에 신 에반게리온 극장판 0706작전 리포트를 공개했다. 작전은 2019년 7월 6일 토요일에 열려 당시 2020년 예정이던 공개에 앞서 서두 10분 40초 00프레임 AVANT1 0706판을 이례적으로 선행 공개했다. 일본은 삿포로, 도쿄 2곳, 나고야, 오사카, 하카타의 5개 도시 6개 회장, 해외는 파리 재팬 엑스포, 로스앤젤레스 애니메 엑스포, 상하이 회장이었다. 파리의 요코 타카하시×에반게리온 스테이지는 LINE LIVE로 전편 생중계됐다.</p><h4>상세</h4><p>노로 히나는 에바 인포 공식 트위터로 실시간 게시하며 히비야 회장에 갔다. 도쿄 두 회장은 입장 정리권이 필요했고, 당일 정오 첫 공식 앱 EVA-EXTRA에서 회장 정보가 공개되자 신주쿠는 약 1시간, 히비야도 곧 배포가 끝났다. 파리에서는 타카하시 요코가 TENSIONS, 잔혹한 천사의 테제, Fly me to the Moon, 붉은 달, 혼의 후렴을 불렀고 오가타 메구미가 신지 목소리로 프랑스어 인사와 토크에 참여했다. 안노 히데아키의 서프라이즈 메시지는 제작과 파리, 에펠탑을 언급했다. 상영 전 약 4분간의 서·파·Q 다이제스트도 상영됐다. 이후 EVA-EXTRA에서 파리, 로스앤젤레스, 상하이, 삿포로, 신주쿠, 히비야, 나고야, 오사카, 후쿠오카의 고정 기록 영상을 볼 수 있었다. 앱은 무료, iOS 12.0 이상/Android 6.0 이상, iPad 지원, 애플워치와 안드로이드 시계 미지원.</p>",
+      "<h4>Resumen</h4><p>La reportera oficial de EVA INFO, Hina Noro, publicó el martes 23 de julio de 2019 su informe de la Operación 0706. Celebrada el sábado 6 de julio de 2019, proyectó excepcionalmente los primeros 10 minutos 40 segundos 00 fotogramas, Avant 1 versión 0706, antes del estreno entonces previsto para 2020. Japón tuvo seis sedes en cinco ciudades (Sapporo, dos en Tokio, Nagoya, Osaka y Hakata), además de Japan Expo en París, Anime Expo en Los Ángeles y una sede en Shanghái. El escenario de Yoko Takahashi en París se retransmitió íntegro por LINE LIVE.</p><h4>Detalles</h4><p>Noro tuiteó en directo desde la cuenta oficial de EVA INFO y asistió a Hibiya. Ambas sedes de Tokio requerían entradas numeradas; tras publicarse los datos al mediodía en la primera aplicación oficial EVA-EXTRA, Shinjuku se agotó en una hora y Hibiya poco después. En París, Yoko Takahashi cantó TENSIONS, A Cruel Angel's Thesis, Fly me to the Moon, Akaki Tsuki y Tamashii no Refrain; Megumi Ogata saludó en francés con la voz de Shinji y participó en la charla; el mensaje sorpresa de Hideaki Anno mencionó la producción, París y la Torre Eiffel. Antes se proyectó un resumen de unos cuatro minutos de 1.0, 2.0 y 3.0. Después EVA-EXTRA ofreció grabaciones fijas de París, Los Ángeles, Shanghái, Sapporo, Shinjuku, Hibiya, Nagoya, Osaka y Fukuoka; la aplicación gratuita requería iOS 12.0+ o Android 6.0+, admitía iPad, pero no Apple Watch ni relojes Android.</p>",
+      "<h4>Aperçu</h4><p>La reporter officielle d'EVA INFO, Hina Noro, a publié le mardi 23 juillet 2019 son rapport sur l'Opération 0706. Organisée le samedi 6 juillet 2019, elle a exceptionnellement projeté les 10 premières minutes 40 secondes 00 images, Avant 1 version 0706, avant la sortie alors prévue en 2020. Le Japon comptait six lieux dans cinq villes (Sapporo, deux à Tokyo, Nagoya, Osaka et Hakata), plus Japan Expo à Paris, Anime Expo à Los Angeles et un lieu à Shanghai. La scène Yoko Takahashi à Paris a été diffusée intégralement sur LINE LIVE.</p><h4>Détails</h4><p>Noro a tweeté en direct depuis le compte officiel EVA INFO et s'est rendue à Hibiya. Les deux lieux de Tokyo exigeaient des tickets numérotés ; après la publication des informations à midi dans la première application officielle EVA-EXTRA, Shinjuku a été épuisé en une heure environ et Hibiya peu après. À Paris, Yoko Takahashi a chanté TENSIONS, A Cruel Angel's Thesis, Fly me to the Moon, Akaki Tsuki et Tamashii no Refrain ; Megumi Ogata a salué en français avec la voix de Shinji et participé à la discussion ; le message surprise de Hideaki Anno évoquait la production, Paris et la tour Eiffel. Un résumé d'environ quatre minutes de 1.0, 2.0 et 3.0 a précédé la projection. Ensuite, EVA-EXTRA proposait des enregistrements fixes de Paris, Los Angeles, Shanghai, Sapporo, Shinjuku, Hibiya, Nagoya, Osaka et Fukuoka ; l'application gratuite exigeait iOS 12.0+ ou Android 6.0+, prenait en charge l'iPad, mais pas l'Apple Watch ni les montres Android.</p>"
+    ],
+    "d": [
+      "EVA INFO 官方記者野呂陽菜報告潛入0706作戰，見證2020年上映前破例先行公開片頭10分40秒00格的 AVANT1 0706版。",
+      "EVA INFO 官方記者野呂陽菜報告潛入0706作戰，見證2020年上映前破例先行公開片頭10分40秒00格的 AVANT1 0706版。",
+      "EVA INFO 官方记者野吕阳菜报告潜入0706作战，见证2020年上映前破例先行公开片头10分40秒00格的 AVANT1 0706版。",
+      "EVA INFO reporter Hina Noro reported infiltrating Operation 0706, the exceptional advance screening of the first 10 minutes 40 seconds Avant 1 0706 version ahead of the 2020 release.",
+      "エヴァインフォ公式レポーター野呂陽菜が0706作戦に潜入し、2020年公開に先立つ冒頭10分40秒00コマAVANT1 0706版の先行公開をレポートする。",
+      "에바 인포 공식 리포터 노로 히나가 0706작전에 잠입해 2020년 공개에 앞서 서두 10분 40초 00프레임 AVANT1 0706판 선행 공개를 리포트한다.",
+      "La reportera Hina Noro de EVA INFO informó infiltrándose en la Operación 0706, proyección anticipada excepcional de los primeros 10 minutos 40 segundos Avant 1 versión 0706 antes del estreno de 2020.",
+      "La reporter Hina Noro d'EVA INFO a infiltré l'Opération 0706, projection anticipée exceptionnelle des 10 premières minutes 40 secondes Avant 1 version 0706 avant la sortie 2020."
+    ],
+    "p1": [
+      "作戰日期：2019-07-06（星期六）",
+      "作戰日期：2019-07-06（星期六）",
+      "作战日期：2019-07-06（星期六）",
+      "Operation date: Saturday 6 July 2019",
+      "作戦日：2019年7月6日（土）",
+      "작전일: 2019년 7월 6일 토요일",
+      "Fecha: sábado 6 de julio de 2019",
+      "Date : samedi 6 juillet 2019"
+    ],
+    "gal1": [
+      "野呂陽菜穿浴衣在日比谷會場大螢幕前",
+      "野呂陽菜穿浴衣在日比谷會場大螢幕前",
+      "野吕阳菜穿浴衣在日比谷会场大萤幕前",
+      "Hina Noro in yukata before the Hibiya venue screen",
+      "浴衣姿の野呂陽菜と日比谷会場のスクリーン",
+      "유카타 차림의 노로 히나와 히비야 회장 스크린",
+      "Hina Noro con yukata ante la pantalla de Hibiya",
+      "Hina Noro en yukata devant l'écran de Hibiya"
+    ],
+    "gal2": [
+      "日比谷會場整理券派完告示與野呂陽菜",
+      "日比谷會場整理券派完告示與野呂陽菜",
+      "日比谷会场整理券派完告示与野吕阳菜",
+      "Hibiya numbered tickets finished sign with Hina Noro",
+      "日比谷会場の整理券配布終了案内と野呂陽菜",
+      "히비야 회장 정리권 배포 종료 안내와 노로 히나",
+      "Aviso de entradas numeradas agotadas en Hibiya con Hina Noro",
+      "Panneau de tickets épuisés à Hibiya avec Hina Noro"
+    ],
+    "gal3": [
+      "日比谷觀眾觀看螢幕上的貓咪圖案",
+      "日比谷觀眾觀看螢幕上的貓咪圖案",
+      "日比谷观众观看萤幕上的猫咪图案",
+      "Hibiya audience watching a cat graphic on screen",
+      "スクリーンの猫イラストを見る日比谷の観客",
+      "스크린의 고양이 그림을 보는 히비야 관객",
+      "Público de Hibiya viendo un gato en pantalla",
+      "Public de Hibiya regardant un chat à l'écran"
+    ],
+    "gal4": [
+      "日比谷螢幕播放福音戰士機體影像",
+      "日比谷螢幕播放福音戰士機體影像",
+      "日比谷萤幕播放福音战士机体影像",
+      "Evangelion units shown on the Hibiya screen",
+      "日比谷のスクリーンに映るエヴァンゲリオン各機",
+      "히비야 스크린에 비친 에반게리온 기체들",
+      "Unidades Evangelion en la pantalla de Hibiya",
+      "Unités Evangelion sur l'écran de Hibiya"
+    ],
+    "gal5": [
+      "巴黎舞台高橋洋子演出直播畫面",
+      "巴黎舞台高橋洋子演出直播畫面",
+      "巴黎舞台高桥洋子演出直播画面",
+      "Paris stage Yoko Takahashi performance on screen",
+      "パリステージ高橋洋子のライブ中継画面",
+      "파리 스테이지 타카하시 요코 공연 중계 화면",
+      "Actuación de Yoko Takahashi en París en pantalla",
+      "Concert de Yoko Takahashi à Paris à l'écran"
+    ],
+    "gal6": [
+      "螢幕上的緒方惠美座談畫面",
+      "螢幕上的緒方惠美座談畫面",
+      "萤幕上的绪方惠美座谈画面",
+      "Megumi Ogata talk shown on screen",
+      "スクリーンに映る緒方恵美のトーク",
+      "스크린에 비친 오가타 메구미 토크",
+      "Charla de Megumi Ogata en pantalla",
+      "Discussion de Megumi Ogata à l'écran"
+    ],
+    "gal7": [
+      "巴黎舞台嘉賓座談直播畫面",
+      "巴黎舞台嘉賓座談直播畫面",
+      "巴黎舞台嘉宾座谈直播画面",
+      "Paris stage guest talk on screen",
+      "パリステージのゲストトーク中継画面",
+      "파리 스테이지 게스트 토크 중계 화면",
+      "Charla de invitados en París en pantalla",
+      "Discussion des invités à Paris à l'écran"
+    ],
+    "gal8": [
+      "庵野秀明驚喜訊息播放畫面",
+      "庵野秀明驚喜訊息播放畫面",
+      "庵野秀明惊喜讯息播放画面",
+      "Hideaki Anno surprise message on screen",
+      "庵野秀明サプライズメッセージの上映画面",
+      "안노 히데아키 서프라이즈 메시지 상영 화면",
+      "Mensaje sorpresa de Hideaki Anno en pantalla",
+      "Message surprise de Hideaki Anno à l'écran"
+    ],
+    "gal9": [
+      "AVANT1 中紅眼特寫畫面",
+      "AVANT1 中紅眼特寫畫面",
+      "AVANT1 中红眼特写画面",
+      "Red-eyed close-up from Avant 1",
+      "AVANT1の赤い目のクローズアップ",
+      "AVANT1의 붉은 눈 클로즈업",
+      "Primer plano de ojos rojos de Avant 1",
+      "Gros plan sur des yeux rouges d'Avant 1"
+    ],
+    "gal10": [
+      "AVANT1 0706版標題畫面",
+      "AVANT1 0706版標題畫面",
+      "AVANT1 0706版标题画面",
+      "Avant 1 0706 version title screen",
+      "AVANT1 0706版のタイトル画面",
+      "AVANT1 0706판 타이틀 화면",
+      "Pantalla de título de Avant 1 versión 0706",
+      "Écran-titre d'Avant 1 version 0706"
+    ],
+    "gal11": [
+      "日比谷觀眾觀看 AVANT1 放映",
+      "日比谷觀眾觀看 AVANT1 放映",
+      "日比谷观众观看 AVANT1 放映",
+      "Hibiya audience watching Avant 1",
+      "AVANT1上映を見る日比谷の観客",
+      "AVANT1 상영을 보는 히비야 관객",
+      "Público de Hibiya viendo Avant 1",
+      "Public de Hibiya regardant Avant 1"
+    ],
+    "gal12": [
+      "野呂陽菜在日比谷螢幕前合掌",
+      "野呂陽菜在日比谷螢幕前合掌",
+      "野吕阳菜在日比谷萤幕前合掌",
+      "Hina Noro with hands together before the Hibiya screen",
+      "日比谷のスクリーン前で手を合わせる野呂陽菜",
+      "히비야 스크린 앞에서 손을 모은 노로 히나",
+      "Hina Noro con las manos juntas ante la pantalla de Hibiya",
+      "Hina Noro mains jointes devant l'écran de Hibiya"
+    ],
+    "gal13": [
+      "EVA-EXTRA 官方應用程式標誌",
+      "EVA-EXTRA 官方應用程式標誌",
+      "EVA-EXTRA 官方应用程式标志",
+      "EVA-EXTRA official app logo",
+      "EVA-EXTRA公式アプリのロゴ",
+      "EVA-EXTRA 공식 앱 로고",
+      "Logotipo de la aplicación oficial EVA-EXTRA",
+      "Logo de l'application officielle EVA-EXTRA"
+    ],
+    "gal14": [
+      "野呂陽菜穿浴衣在日比谷會場揮手",
+      "野呂陽菜穿浴衣在日比谷會場揮手",
+      "野吕阳菜穿浴衣在日比谷会场挥手",
+      "Hina Noro in yukata waving at the Hibiya venue",
+      "浴衣姿で手を振る野呂陽菜と日比谷会場",
+      "유카타 차림으로 손 흔드는 노로 히나와 히비야 회장",
+      "Hina Noro con yukata saludando en Hibiya",
+      "Hina Noro en yukata saluant à Hibiya"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a9993404d630d74d49cfc260011f9292.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fcbfa0f234f1559b805b3aab6b77933b.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cec5df0f1e952ff91ee013539e80ea23.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c10fc7a3f27ed49757d4cf30c95a99a4.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8dbc9af4bcc847f0f79f1751d304a0c1.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8e340dc13c7770a8db43dbe6c9e11730.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4507aedbda6dbc9240847be3c9ba5820.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-db4539c9679bfe4266fd4dc4953563fd.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-49991eb2ab8bcf1b330dc767062dee7e.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d67f41e5c509e2815e3b083b4fd52890.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-18192a2e267c317c4b37c67726e9788a.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-759fe7c720cf05b7ece5ffb00028252c.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4ad2761aeb20b7cb14f753a8c031ec8b.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5f2d9be7ab2189ee044d10e8942d53d0.webp",
+      "altKey": "gal14"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜報告潛入0706作戰，見證2020年上映前破例先行公開片頭10分40秒00格的 AVANT1 0706版。</p><h4>詳情</h4><p>報告以「終於開始走向終結」形容0706作戰為第一步。</p>",
-   "<h4>概要</h4><p>EVA INFO 官方記者野呂陽菜報告潛入0706作戰，見證2020年上映前破例先行公開片頭10分40秒00格嘅 AVANT1 0706版。</p><h4>詳情</h4><p>報告以「終於開始走向終結」形容0706作戰為第一步。</p>",
-   "<h4>概要</h4><p>EVA INFO 官方记者野吕阳菜报告潜入0706作战，见证2020年上映前破例先行公开片头10分40秒00格的 AVANT1 0706版。</p><h4>详情</h4><p>报告以「终于开始走向终结」形容0706作战为第一步。</p>",
-   "<h4>Overview</h4><p>EVA INFO reporter Hina Noro reported infiltrating Operation 0706, the exceptional advance screening of the first 10 minutes 40 seconds Avant 1 0706 version ahead of the 2020 release.</p><h4>Details</h4><p>The report describes Operation 0706 as the first step as the story finally moves toward its end.</p>",
-   "<h4>概要</h4><p>エヴァインフォ公式レポーター野呂陽菜が0706作戦に潜入し、2020年公開に先立つ冒頭10分40秒00コマAVANT1 0706版の先行公開をレポートする。</p><h4>詳細</h4><p>レポートは0706作戦を、ついに終わりへ進み出す第一歩と位置づける。</p>",
-   "<h4>개요</h4><p>에바 인포 공식 리포터 노로 히나가 0706작전에 잠입해 2020년 공개에 앞서 서두 10분 40초 00프레임 AVANT1 0706판 선행 공개를 리포트한다.</p><h4>상세</h4><p>리포트는 0706작전을 마침내 끝을 향해 나아가는 첫걸음으로 위치 짓는다.</p>",
-   "<h4>Resumen</h4><p>La reportera Hina Noro de EVA INFO informó infiltrándose en la Operación 0706, proyección anticipada excepcional de los primeros 10 minutos 40 segundos Avant 1 versión 0706 antes del estreno de 2020.</p><h4>Detalles</h4><p>El informe describe la Operación 0706 como primer paso hacia el final.</p>",
-   "<h4>Aperçu</h4><p>La reporter Hina Noro d'EVA INFO a infiltré l'Opération 0706, projection anticipée exceptionnelle des 10 premières minutes 40 secondes Avant 1 version 0706 avant la sortie 2020.</p><h4>Détails</h4><p>Le rapport décrit l'Opération 0706 comme premier pas vers la fin.</p>"
-  ],
-  "d": [
-   "EVA INFO 官方記者野呂陽菜報告潛入0706作戰，見證2020年上映前破例先行公開片頭10分40秒00格的 AVANT1 0706版。",
-   "EVA INFO 官方記者野呂陽菜報告潛入0706作戰，見證2020年上映前破例先行公開片頭10分40秒00格嘅 AVANT1 0706版。",
-   "EVA INFO 官方记者野吕阳菜报告潜入0706作战，见证2020年上映前破例先行公开片头10分40秒00格的 AVANT1 0706版。",
-   "EVA INFO reporter Hina Noro reported infiltrating Operation 0706, the exceptional advance screening of the first 10 minutes 40 seconds Avant 1 0706 version ahead of the 2020 release.",
-   "エヴァインフォ公式レポーター野呂陽菜が0706作戦に潜入し、2020年公開に先立つ冒頭10分40秒00コマAVANT1 0706版の先行公開をレポートする。",
-   "에바 인포 공식 리포터 노로 히나가 0706작전에 잠입해 2020년 공개에 앞서 서두 10분 40초 00프레임 AVANT1 0706판 선행 공개를 리포트한다.",
-   "La reportera Hina Noro de EVA INFO informó infiltrándose en la Operación 0706, proyección anticipada excepcional de los primeros 10 minutos 40 segundos Avant 1 versión 0706 antes del estreno de 2020.",
-   "La reporter Hina Noro d'EVA INFO a infiltré l'Opération 0706, projection anticipée exceptionnelle des 10 premières minutes 40 secondes Avant 1 version 0706 avant la sortie 2020."
-  ],
-  "p1": [
-   "日期／期間：2019-07-23",
-   "日期／期間：2019-07-23",
-   "日期／期间：2019-07-23",
-   "Date / Period: 2019-07-23",
-   "日付・期間：2019-07-23",
-   "날짜·기간：2019-07-23",
-   "Fecha / periodo: 2019-07-23",
-   "Date / période: 2019-07-23"
-  ]
- }
+  "coverage": {
+    "sourceImages": 15,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-28"
 }

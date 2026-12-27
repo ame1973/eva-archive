@@ -2,7 +2,10 @@
  "id": "eva-6305",
  "publishedAt": "2019-07-12",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2019-08-02",
+  "end": "2019-08-07"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/6305",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "日本火祭青森睡魔祭，初號機睡魔決定出擊 Unit-01 Nebuta to Parade at Japan's Aomori Nebuta Fire Festival 青森ねぶた祭りにて初号機ねぶたの出撃が決定|cat.news",
- "image": null,
+ "search": "青森ねぶた祭 Aomori Nebuta 初号機ねぶた 前ねぶた サンロード青森 Sun Road 千葉作龍 エヴァンゲリオン展 青森 |cat.news",
+ "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d76906a050f8dfb831bcee9d95f0b902.webp",
  "link": "https://www.eva-info.jp/6305",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +33,65 @@
    "12 juil. 2019"
   ],
   "t": [
-   "日本火祭青森睡魔祭，初號機睡魔決定出擊",
-   "日本火祭青森睡魔祭，初號機睡魔決定出擊",
-   "日本火祭青森睡魔祭，初号机睡魔决定出击",
-   "Unit-01 Nebuta to Parade at Japan's Aomori Nebuta Fire Festival",
-   "青森ねぶた祭りにて初号機ねぶたの出撃が決定",
-   "아오모리 네부타 축제에서 초호기 네부타 출격 결정",
-   "Nebuta de la Unidad-01 desfilará en el festival de fuego Nebuta de Aomori",
-   "Nebuta de l'Unité-01 au festival de feu Nebuta d'Aomori"
+   "日本火祭青森睡魔祭，初號機睡魔決定出擊（2019年8月2日至7日）",
+   "日本火祭青森睡魔祭，初號機睡魔決定出擊（2019年8月2日至7日）",
+   "日本火祭青森睡魔祭，初号机睡魔决定出击（2019年8月2日至7日）",
+   "Unit-01 Nebuta to Parade at Japan's Aomori Nebuta Fire Festival, 2–7 August 2019",
+   "日本の火祭り「青森ねぶた祭り」にて、初号機ねぶたの出撃が決定（2019年8月2日〜7日）",
+   "일본 불축제 아오모리 네부타 마츠리에 초호기 네부타 출격 결정 (2019년 8월 2~7일)",
+   "El nebuta de la Unidad-01 desfilará en el festival del fuego Aomori Nebuta, del 2 al 7 de agosto de 2019",
+   "Le nebuta de l'Unité-01 défilera à la fête du feu Aomori Nebuta, du 2 au 7 août 2019"
   ],
   "short": [
-   "初號機「前睡魔」將在8月2至7日青森睡魔祭為 Sun Road 青森的大型睡魔領航，同期可參觀「福音戰士展 青森」。",
-   "初號機「前睡魔」將喺8月2至7日青森睡魔祭為 Sun Road 青森嘅大型睡魔領航，同期可參觀「福音戰士展 青森」。",
-   "初号机「前睡魔」将在8月2至7日青森睡魔祭为 Sun Road 青森的大型睡魔领航，同期可参观「福音战士展 青森」。",
-   "A Unit-01 lead nebuta will guide Sun Road Aomori's large nebuta at the 2–7 August Aomori Nebuta Festival, alongside the Evangelion Exhibition Aomori.",
-   "初号機の前ねぶたが8月2日～7日の青森ねぶた祭でサンロード青森の大型ねぶたを先導し、同時期に「エヴァンゲリオン展 青森」も楽しめる。",
-   "초호기 앞네부타가 8월 2~7일 아오모리 네부타 축제에서 선로드 아오모리 대형 네부타를 선도하며 같은 시기 「에반게리온전 아오모리」도 즐길 수 있다.",
-   "Un nebuta guía de la Unidad-01 encabezará el gran nebuta de Sun Road Aomori en el festival del 2 al 7 de agosto, junto a la Exposición Evangelion Aomori.",
-   "Un nebuta de tête Unité-01 guidera le grand nebuta de Sun Road Aomori au festival du 2 au 7 août, en parallèle de l'Exposition Evangelion Aomori."
+   "初號機「前睡魔」於2019年8月3日至7日在青森睡魔祭為 Sun Road 青森的大型睡魔領航，同期青森舉行「福音戰士展 青森」。",
+   "初號機「前睡魔」於2019年8月3日至7日在青森睡魔祭為 Sun Road 青森的大型睡魔領航，同期青森舉行「福音戰士展 青森」。",
+   "初号机“前睡魔”于2019年8月3日至7日在青森睡魔祭为 Sun Road 青森的大型睡魔领航，同期青森举行“福音战士展 青森”。",
+   "A Unit-01 mae-nebuta led Sun Road Aomori's large nebuta at the Aomori Nebuta Festival on 3–7 August 2019, alongside Evangelion Exhibition Aomori.",
+   "初号機「前ねぶた」が2019年8月3日〜7日の青森ねぶた祭でサンロード青森の大型ねぶたを先導し、同時期に「エヴァンゲリオン展 青森」も開催された。",
+   "초호기 ‘마에네부타’가 2019년 8월 3~7일 아오모리 네부타 마츠리에서 선로드 아오모리의 대형 네부타를 선도했고, 같은 시기 ‘에반게리온전 아오모리’도 열렸다.",
+   "Un mae-nebuta de la Unidad-01 encabezó el gran nebuta de Sun Road Aomori del 3 al 7 de agosto de 2019, junto a la exposición Evangelion de Aomori.",
+   "Un mae-nebuta de l'Unité-01 a mené le grand nebuta de Sun Road Aomori du 3 au 7 août 2019, en parallèle de l'exposition Evangelion d'Aomori."
   ],
   "full": [
-   "<h4>概要</h4><p>初號機「前睡魔」將在8月2至7日青森睡魔祭為 Sun Road 青森的大型睡魔領航，同期可參觀「福音戰士展 青森」。</p><h4>詳情</h4><p>青森睡魔祭每年吸引逾200萬人，福音戰士睡魔隨 Sun Road 青森於前夜祭亮相並在3至7日巡遊。</p>",
-   "<h4>概要</h4><p>初號機「前睡魔」將喺8月2至7日青森睡魔祭為 Sun Road 青森嘅大型睡魔領航，同期可參觀「福音戰士展 青森」。</p><h4>詳情</h4><p>青森睡魔祭每年吸引逾200萬人，福音戰士睡魔隨 Sun Road 青森於前夜祭亮相並喺3至7日巡遊。</p>",
-   "<h4>概要</h4><p>初号机「前睡魔」将在8月2至7日青森睡魔祭为 Sun Road 青森的大型睡魔领航，同期可参观「福音战士展 青森」。</p><h4>详情</h4><p>青森睡魔祭每年吸引逾200万人，福音战士睡魔随 Sun Road 青森于前夜祭亮相并在3至7日巡游。</p>",
-   "<h4>Overview</h4><p>A Unit-01 lead nebuta will guide Sun Road Aomori's large nebuta at the 2–7 August Aomori Nebuta Festival, alongside the Evangelion Exhibition Aomori.</p><h4>Details</h4><p>The festival draws over two million people yearly; the Evangelion nebuta appears at the eve festival with Sun Road Aomori and parades 3–7 August.</p>",
-   "<h4>概要</h4><p>初号機の前ねぶたが8月2日～7日の青森ねぶた祭でサンロード青森の大型ねぶたを先導し、同時期に「エヴァンゲリオン展 青森」も楽しめる。</p><h4>詳細</h4><p>青森ねぶた祭は毎年200万人以上を動員し、エヴァねぶたはサンロード青森と前夜祭にお目見えして3日～7日に運行する。</p>",
-   "<h4>개요</h4><p>초호기 앞네부타가 8월 2~7일 아오모리 네부타 축제에서 선로드 아오모리 대형 네부타를 선도하며 같은 시기 「에반게리온전 아오모리」도 즐길 수 있다.</p><h4>상세</h4><p>아오모리 네부타 축제는 매년 200만 명 이상 동원, 에바 네부타는 선로드 아오모리와 전야제에 등장해 3~7일 운행한다.</p>",
-   "<h4>Resumen</h4><p>Un nebuta guía de la Unidad-01 encabezará el gran nebuta de Sun Road Aomori en el festival del 2 al 7 de agosto, junto a la Exposición Evangelion Aomori.</p><h4>Detalles</h4><p>El festival atrae a más de dos millones de personas al año; el nebuta Evangelion aparece en la víspera con Sun Road Aomori y desfila del 3 al 7 de agosto.</p>",
-   "<h4>Aperçu</h4><p>Un nebuta de tête Unité-01 guidera le grand nebuta de Sun Road Aomori au festival du 2 au 7 août, en parallèle de l'Exposition Evangelion Aomori.</p><h4>Détails</h4><p>Le festival attire plus de deux millions de personnes par an ; le nebuta Evangelion paraît à la veille avec Sun Road Aomori et défile du 3 au 7 août.</p>"
+   "<h4>概要</h4><p>2019年7月12日（星期五）公布：日本火祭「青森睡魔祭」有初號機睡魔出擊。初號機造型的「前睡魔」（引導大型睡魔的小型睡魔）為 Sun Road 青森的大型睡魔領航；公告稱同期觀賞「福音戰士展 青森」與睡魔祭的機會只有該年。原文對大型睡魔題名有兩種寫法：引言作龍飛崎「義經幻視行」，詳情欄作甲斐之虎・越後之龍「川中島之決戰」，製作者均為千葉作龍，兩者何者正確未確認。</p><h4>詳情</h4><p>睡魔祭主要在青森縣各地舉行，巨型燈籠「睡魔」置於山車上巡遊，據稱源於奈良時代由中國傳入的七夕放燈。青森睡魔祭於青森市中心街2019年8月2日（星期五）至7日（星期三）舉行，每年吸引逾200萬人；運行時間19:10至21:00（預定），7日為日間運行。8月1日（星期四）18:00前夜祭不運行；含福音戰士睡魔的 Sun Road 青森在前夜祭（不運行）及8月3、4、5、6、7日出擊。官方網站：<a href=\"https://www.nebuta.jp/\">nebuta.jp</a>。</p><h4>相關資訊</h4><p>同期「福音戰士展 青森」2019年7月5日（星期五）至8月26日（星期一）在東奧日報新町大樓3樓 New's Hall（青森市新町2-2-11）舉行，10:00至18:00（最後入場17:30，福音戰士商店營業至18:00）；主辦青森放送、東奧日報社、朝日新聞社，監修庵野秀明與 khara，協贊 Sun M Color，藝術總監祖父江慎。</p>",
+   "<h4>概要</h4><p>2019年7月12日（星期五）公布：日本火祭「青森睡魔祭」有初號機睡魔出擊。初號機造型的「前睡魔」（引導大型睡魔的小型睡魔）為 Sun Road 青森的大型睡魔領航；公告稱同期觀賞「福音戰士展 青森」與睡魔祭的機會只有該年。原文對大型睡魔題名有兩種寫法：引言作龍飛崎「義經幻視行」，詳情欄作甲斐之虎・越後之龍「川中島之決戰」，製作者均為千葉作龍，兩者何者正確未確認。</p><h4>詳情</h4><p>睡魔祭主要在青森縣各地舉行，巨型燈籠「睡魔」置於山車上巡遊，據稱源於奈良時代由中國傳入的七夕放燈。青森睡魔祭於青森市中心街2019年8月2日（星期五）至7日（星期三）舉行，每年吸引逾200萬人；運行時間19:10至21:00（預定），7日為日間運行。8月1日（星期四）18:00前夜祭不運行；含福音戰士睡魔的 Sun Road 青森在前夜祭（不運行）及8月3、4、5、6、7日出擊。官方網站：<a href=\"https://www.nebuta.jp/\">nebuta.jp</a>。</p><h4>相關資訊</h4><p>同期「福音戰士展 青森」2019年7月5日（星期五）至8月26日（星期一）在東奧日報新町大樓3樓 New's Hall（青森市新町2-2-11）舉行，10:00至18:00（最後入場17:30，福音戰士商店營業至18:00）；主辦青森放送、東奧日報社、朝日新聞社，監修庵野秀明與 khara，協贊 Sun M Color，藝術總監祖父江慎。</p>",
+   "<h4>概要</h4><p>2019年7月12日（星期五）公布：日本火祭“青森睡魔祭”有初号机睡魔出击。初号机造型的“前睡魔”（引导大型睡魔的小型睡魔）为 Sun Road 青森的大型睡魔领航；公告称同期观赏“福音战士展 青森”与睡魔祭的机会只有该年。原文对大型睡魔题名有两种写法：引言作龙飞崎“义经幻视行”，详情栏作甲斐之虎・越后之龙“川中岛之决战”，制作者均为千叶作龙，两者何者正确未确认。</p><h4>详情</h4><p>睡魔祭主要在青森县各地举行，巨型灯笼“睡魔”置于山车上巡游，据称源于奈良时代由中国传入的七夕放灯。青森睡魔祭于青森市中心街2019年8月2日（星期五）至7日（星期三）举行，每年吸引逾200万人；运行时间19:10至21:00（预定），7日为日间运行。8月1日（星期四）18:00前夜祭不运行；含福音战士睡魔的 Sun Road 青森在前夜祭（不运行）及8月3、4、5、6、7日出击。官方网站：<a href=\"https://www.nebuta.jp/\">nebuta.jp</a>。</p><h4>相关信息</h4><p>同期“福音战士展 青森”2019年7月5日（星期五）至8月26日（星期一）在东奥日报新町大楼3楼 New's Hall（青森市新町2-2-11）举行，10:00至18:00（最后入场17:30，福音战士商店营业至18:00）；主办青森放送、东奥日报社、朝日新闻社，监修庵野秀明与 khara，协赞 Sun M Color，艺术总监祖父江慎。</p>",
+   "<h4>Overview</h4><p>Announced on Friday 12 July 2019: a Unit-01 nebuta joined Japan's fire festival, the Aomori Nebuta Festival. The Unit-01 mae-nebuta (the small nebuta that leads a large one) escorted Sun Road Aomori's large nebuta; the announcement presented seeing Evangelion Exhibition Aomori and the festival in the same period as a one-year-only chance. The source gives the large nebuta's title two ways: the introduction says Tappizaki 'Yoshitsune Genshiko', the details say Tiger of Kai, Dragon of Echigo, 'Battle of Kawanakajima', both by Sakuryu Chiba; which is correct is unconfirmed.</p><h4>Details</h4><p>Nebuta festivals are held across Aomori Prefecture, parading huge illuminated lanterns on floats, said to derive from Tanabata lantern-floating transmitted from China in the Nara period. The Aomori Nebuta Festival ran in central Aomori City from Friday 2 to Wednesday 7 August 2019, drawing over two million people yearly; parades ran 19:10–21:00 (planned), with daytime running on the 7th. The eve festival from 18:00 on Thursday 1 August had no parade; Sun Road Aomori, including the Evangelion nebuta, appeared at the eve festival (no parade) and on 3, 4, 5, 6 and 7 August. Official site: <a href=\"https://www.nebuta.jp/\">nebuta.jp</a>.</p><h4>Related</h4><p>Evangelion Exhibition Aomori ran Friday 5 July to Monday 26 August 2019 at New's Hall, 3F To-o Nippo Shinmachi Building (2-2-11 Shinmachi, Aomori), 10:00–18:00 (last entry 17:30; Evangelion Store open to 18:00), organised by Aomori Broadcasting, To-o Nippo and Asahi Shimbun, supervised by Hideaki Anno and khara, sponsored by Sun M Color, art direction by Shin Sobue.</p>",
+   "<h4>概要</h4><p>2019年7月12日（金）発表。日本の火祭り「青森ねぶた祭」に初号機ねぶたが出撃し、初号機をあしらった「前ねぶた」（大型ねぶたを先導する小型のねぶた）がサンロード青森の大型ねぶたを援護した。「エヴァンゲリオン展 青森」と同時期に楽しめる機会はその年だけと案内された。大型ねぶたの題名は原文で二通りあり、冒頭は龍飛崎「義経幻視行」、詳細は甲斐の虎・越後の龍「川中島の決戦」、制作者はいずれも千葉作龍で、どちらが正しいか未確認。</p><h4>詳細</h4><p>ねぶた祭は主に青森県各地で行われ、巨大な灯籠を山車に乗せて練り歩く祭りで、奈良時代に中国から伝わった七夕の灯籠流しが起源ともいわれる。青森ねぶた祭は青森市中心街で2019年8月2日（金）〜7日（水）に開催され、毎年200万人以上を動員。運行は19:10〜21:00（予定）、7日は昼運行。8月1日（木）18:00からの前夜祭は運行なし。エヴァンゲリオンねぶたを含むサンロード青森は前夜祭（運行なし）と3・4・5・6・7日に出撃した。公式サイト：<a href=\"https://www.nebuta.jp/\">nebuta.jp</a>。</p><h4>関連情報</h4><p>「エヴァンゲリオン展 青森」は2019年7月5日（金）〜8月26日（月）、東奥日報新町ビル3階New'sホール（青森市新町2-2-11）で10:00〜18:00（最終入場17:30、エヴァンゲリオンストアは18:00まで）。主催は青森放送・東奥日報社・朝日新聞社、監修は庵野秀明・カラー、協賛はサンエムカラー、アートディレクターは祖父江慎。</p>",
+   "<h4>개요</h4><p>2019년 7월 12일(금) 발표. 일본 불축제 ‘아오모리 네부타 마츠리’에 초호기 네부타가 출격해, 초호기 형상의 ‘마에네부타’(대형 네부타를 선도하는 소형 네부타)가 선로드 아오모리의 대형 네부타를 호위했다. ‘에반게리온전 아오모리’와 같은 시기에 즐길 기회는 그해뿐이라고 안내됐다. 대형 네부타 제목은 원문에 두 가지로, 서두는 다피자키 ‘요시츠네 겐시코’, 상세는 가이의 호랑이·에치고의 용 ‘가와나카지마 결전’이며 제작자는 모두 지바 사쿠류로, 어느 쪽이 맞는지는 미확인이다.</p><h4>상세</h4><p>네부타 마츠리는 주로 아오모리현 각지에서 거대한 등롱을 수레에 싣고 행진하는 축제로, 나라 시대 중국에서 전해진 칠석 등롱 띄우기가 기원이라고도 한다. 아오모리 네부타 마츠리는 아오모리시 중심가에서 2019년 8월 2일(금)~7일(수) 열렸고 매년 200만 명 이상이 찾는다. 운행은 19:10~21:00(예정), 7일은 주간 운행. 8월 1일(목) 18:00 전야제는 운행이 없었고, 에반게리온 네부타를 포함한 선로드 아오모리는 전야제(운행 없음)와 3·4·5·6·7일에 출격했다. 공식 사이트: <a href=\"https://www.nebuta.jp/\">nebuta.jp</a>.</p><h4>관련 정보</h4><p>‘에반게리온전 아오모리’는 2019년 7월 5일(금)~8월 26일(월), 도오닛포 신마치 빌딩 3층 New's 홀(아오모리시 신마치 2-2-11)에서 10:00~18:00(최종 입장 17:30, 에반게리온 스토어는 18:00까지) 열렸다. 주최 아오모리 방송·도오닛포사·아사히신문사, 감수 안노 히데아키·카라, 협찬 선엠컬러, 아트 디렉터 소부에 신.</p>",
+   "<h4>Resumen</h4><p>Anunciado el viernes 12 de julio de 2019: un nebuta de la Unidad-01 participó en la fiesta del fuego Aomori Nebuta. El mae-nebuta de la Unidad-01 (el nebuta pequeño que encabeza uno grande) escoltó al gran nebuta de Sun Road Aomori; ver la exposición Evangelion de Aomori y el festival en el mismo periodo se presentó como ocasión única de ese año. La fuente da dos títulos del gran nebuta: la introducción dice Tappizaki «Yoshitsune Genshiko» y el detalle Tigre de Kai, Dragón de Echigo, «Batalla de Kawanakajima», ambos de Sakuryu Chiba; cuál es correcto no está confirmado.</p><h4>Detalles</h4><p>Los festivales nebuta se celebran en la prefectura de Aomori con enormes faroles iluminados sobre carrozas, cuyo origen se atribuye a los faroles flotantes de Tanabata llegados de China en el periodo Nara. El festival de Aomori fue en el centro de la ciudad del viernes 2 al miércoles 7 de agosto de 2019, con más de dos millones de asistentes al año; desfiles de 19:10 a 21:00 (previstos) y diurno el día 7. La víspera, desde las 18:00 del jueves 1 de agosto, no tuvo desfile; Sun Road Aomori, con el nebuta de Evangelion, salió en la víspera (sin desfile) y los días 3, 4, 5, 6 y 7. Sitio oficial: <a href=\"https://www.nebuta.jp/\">nebuta.jp</a>.</p><h4>Relacionado</h4><p>La exposición Evangelion de Aomori fue del viernes 5 de julio al lunes 26 de agosto de 2019 en New's Hall, 3.ª planta del edificio To-o Nippo Shinmachi (2-2-11 Shinmachi, Aomori), de 10:00 a 18:00 (última entrada 17:30; tienda Evangelion hasta las 18:00), organizada por Aomori Broadcasting, To-o Nippo y Asahi Shimbun, supervisada por Hideaki Anno y khara, con patrocinio de Sun M Color y dirección artística de Shin Sobue.</p>",
+   "<h4>Aperçu</h4><p>Annoncé le vendredi 12 juillet 2019 : un nebuta de l'Unité-01 a participé à la fête du feu Aomori Nebuta. Le mae-nebuta de l'Unité-01 (petit nebuta menant un grand) escortait le grand nebuta de Sun Road Aomori ; voir l'exposition Evangelion d'Aomori et le festival à la même période était présenté comme une occasion unique cette année-là. La source donne deux titres du grand nebuta : l'introduction dit Tappizaki « Yoshitsune Genshiko », le détail Tigre de Kai, Dragon d'Echigo, « Bataille de Kawanakajima », tous deux de Sakuryu Chiba ; lequel est exact n'est pas confirmé.</p><h4>Détails</h4><p>Les fêtes nebuta ont lieu dans la préfecture d'Aomori avec d'immenses lanternes illuminées sur des chars, origine attribuée aux lanternes flottantes de Tanabata venues de Chine à l'époque de Nara. Le festival d'Aomori s'est tenu au centre-ville du vendredi 2 au mercredi 7 août 2019, attirant plus de deux millions de personnes par an ; défilés de 19h10 à 21h00 (prévus), de jour le 7. La veille, dès 18h00 le jeudi 1er août, n'avait pas de défilé ; Sun Road Aomori, avec le nebuta Evangelion, est sorti la veille (sans défilé) et les 3, 4, 5, 6 et 7 août. Site officiel : <a href=\"https://www.nebuta.jp/\">nebuta.jp</a>.</p><h4>Liens</h4><p>L'exposition Evangelion d'Aomori a eu lieu du vendredi 5 juillet au lundi 26 août 2019 au New's Hall, 3e étage du bâtiment To-o Nippo Shinmachi (2-2-11 Shinmachi, Aomori), de 10h00 à 18h00 (dernière entrée 17h30 ; boutique Evangelion jusqu'à 18h00), organisée par Aomori Broadcasting, To-o Nippo et Asahi Shimbun, supervisée par Hideaki Anno et khara, sponsorisée par Sun M Color, direction artistique de Shin Sobue.</p>"
   ],
   "d": [
-   "初號機「前睡魔」將在8月2至7日青森睡魔祭為 Sun Road 青森的大型睡魔領航，同期可參觀「福音戰士展 青森」。",
-   "初號機「前睡魔」將喺8月2至7日青森睡魔祭為 Sun Road 青森嘅大型睡魔領航，同期可參觀「福音戰士展 青森」。",
-   "初号机「前睡魔」将在8月2至7日青森睡魔祭为 Sun Road 青森的大型睡魔领航，同期可参观「福音战士展 青森」。",
-   "A Unit-01 lead nebuta will guide Sun Road Aomori's large nebuta at the 2–7 August Aomori Nebuta Festival, alongside the Evangelion Exhibition Aomori.",
-   "初号機の前ねぶたが8月2日～7日の青森ねぶた祭でサンロード青森の大型ねぶたを先導し、同時期に「エヴァンゲリオン展 青森」も楽しめる。",
-   "초호기 앞네부타가 8월 2~7일 아오모리 네부타 축제에서 선로드 아오모리 대형 네부타를 선도하며 같은 시기 「에반게리온전 아오모리」도 즐길 수 있다.",
-   "Un nebuta guía de la Unidad-01 encabezará el gran nebuta de Sun Road Aomori en el festival del 2 al 7 de agosto, junto a la Exposición Evangelion Aomori.",
-   "Un nebuta de tête Unité-01 guidera le grand nebuta de Sun Road Aomori au festival du 2 au 7 août, en parallèle de l'Exposition Evangelion Aomori."
+   "初號機「前睡魔」於2019年8月3日至7日在青森睡魔祭為 Sun Road 青森的大型睡魔領航，同期青森舉行「福音戰士展 青森」。",
+   "初號機「前睡魔」於2019年8月3日至7日在青森睡魔祭為 Sun Road 青森的大型睡魔領航，同期青森舉行「福音戰士展 青森」。",
+   "初号机“前睡魔”于2019年8月3日至7日在青森睡魔祭为 Sun Road 青森的大型睡魔领航，同期青森举行“福音战士展 青森”。",
+   "A Unit-01 mae-nebuta led Sun Road Aomori's large nebuta at the Aomori Nebuta Festival on 3–7 August 2019, alongside Evangelion Exhibition Aomori.",
+   "初号機「前ねぶた」が2019年8月3日〜7日の青森ねぶた祭でサンロード青森の大型ねぶたを先導し、同時期に「エヴァンゲリオン展 青森」も開催された。",
+   "초호기 ‘마에네부타’가 2019년 8월 3~7일 아오모리 네부타 마츠리에서 선로드 아오모리의 대형 네부타를 선도했고, 같은 시기 ‘에반게리온전 아오모리’도 열렸다.",
+   "Un mae-nebuta de la Unidad-01 encabezó el gran nebuta de Sun Road Aomori del 3 al 7 de agosto de 2019, junto a la exposición Evangelion de Aomori.",
+   "Un mae-nebuta de l'Unité-01 a mené le grand nebuta de Sun Road Aomori du 3 au 7 août 2019, en parallèle de l'exposition Evangelion d'Aomori."
   ],
   "p1": [
-   "日期／期間：2019-07-12",
-   "日期／期間：2019-07-12",
-   "日期／期间：2019-07-12",
-   "Date / Period: 2019-07-12",
-   "日付・期間：2019-07-12",
-   "날짜·기간：2019-07-12",
-   "Fecha / periodo: 2019-07-12",
-   "Date / période: 2019-07-12"
+   "祭期：2019-08-02 至 2019-08-07（Sun Road 青森巡遊8月3日至7日）",
+   "祭期：2019-08-02 至 2019-08-07（Sun Road 青森巡遊8月3日至7日）",
+   "祭期：2019-08-02 至 2019-08-07（Sun Road 青森巡游8月3日至7日）",
+   "Festival: 2–7 Aug 2019 (Sun Road Aomori paraded 3–7 Aug)",
+   "会期：2019-08-02〜2019-08-07（サンロード青森は8月3日〜7日運行）",
+   "축제: 2019-08-02~08-07 (선로드 아오모리 운행 8월 3~7일)",
+   "Festival: 2–7 ago 2019 (Sun Road Aomori desfiló del 3 al 7)",
+   "Festival : 2–7 août 2019 (Sun Road Aomori a défilé du 3 au 7)"
   ]
- }
+ },
+ "related": [
+  "news:eva-5592",
+  "news:eva-6466",
+  "collab:e266"
+ ],
+ "images": [],
+ "coverage": {
+  "sourceImages": 1,
+  "detailsChecked": true
+ },
+ "updatedAt": "2026-12-28"
 }

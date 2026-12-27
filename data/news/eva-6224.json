@@ -1,83 +1,251 @@
 {
- "id": "eva-6224",
- "publishedAt": "2019-07-11",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/6224",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-07-11"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "札幌再舉行「EVA T PARTY 2019 in CONTROLLER SAPPORO」，7月13日起 EVA T Party 2019 in Controller Sapporo Returns from 13 July 「EVA T PARTY 2019 in CONTROLLER SAPPORO」が7月13日よりスタート|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/6224",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 7 月 11 日",
-   "2019 年 7 月 11 日",
-   "2019 年 7 月 11 日",
-   "11 Jul 2019",
-   "2019年7月11日",
-   "2019년 7월 11일",
-   "11 jul 2019",
-   "11 juil. 2019"
+  "id": "eva-6224",
+  "publishedAt": "2019-07-11",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-07-13",
+    "end": "2019-08-15"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/6224",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-07-11"
+    }
   ],
-  "t": [
-   "札幌再舉行「EVA T PARTY 2019 in CONTROLLER SAPPORO」，7月13日起",
-   "札幌再舉行「EVA T PARTY 2019 in CONTROLLER SAPPORO」，7月13日起",
-   "札幌再举行「EVA T PARTY 2019 in CONTROLLER SAPPORO」，7月13日起",
-   "EVA T Party 2019 in Controller Sapporo Returns from 13 July",
-   "「EVA T PARTY 2019 in CONTROLLER SAPPORO」が7月13日よりスタート",
-   "「EVA T PARTY 2019 in CONTROLLER SAPPORO」 7월 13일부터 시작",
-   "EVA T Party 2019 en Controller Sapporo regresa desde el 13 de julio",
-   "EVA T Party 2019 chez Controller Sapporo dès le 13 juillet"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVA T PARTY 2019 7月13日起於札幌 CONTROLLER 本店舉行，集結多個聯動品牌T恤與福音戰士商品，包括會場限定設計。",
-   "EVA T PARTY 2019 7月13日起於札幌 CONTROLLER 本店舉行，集結多個聯動品牌T恤同福音戰士商品，包括會場限定設計。",
-   "EVA T PARTY 2019 7月13日起于札幌 CONTROLLER 本店举行，集结多个联动品牌T恤与福音战士商品，包括会场限定设计。",
-   "EVA T Party 2019 opened 13 July at Controller's Sapporo main store, gathering collaboration-brand T-shirts and Evangelion goods including venue-exclusive designs.",
-   "EVA T PARTY 2019が7月13日よりCONTROLLER札幌本店で開催され、コラボブランドのTシャツやエヴァグッズ、会場限定デザインが集まる。",
-   "EVA T PARTY 2019가 7월 13일부터 CONTROLLER 삿포로 본점에서 열리며 콜라보 브랜드 티셔츠와 에바 굿즈, 회장 한정 디자인이 모인다.",
-   "EVA T Party 2019 abrió el 13 de julio en la tienda principal Controller de Sapporo, con camisetas de marcas colaboradoras y artículos Evangelion, incluidos diseños exclusivos.",
-   "EVA T Party 2019 a ouvert le 13 juillet au magasin principal Controller de Sapporo, réunissant T-shirts de marques collaboratrices et articles Evangelion dont des designs exclusifs."
+  "search": "EVA T PARTY 2019 CONTROLLER SAPPORO 札幌 ペンペン PenPen さっぽろテレビ塔 #EVATPARTY2019 #コントローラー ピクセルアーツ |cat.news",
+  "image": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-46fd3c27b38b3c86eb153c5fc7d1cb33.webp",
+  "link": "https://www.eva-info.jp/6224",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 7 月 11 日",
+      "2019 年 7 月 11 日",
+      "2019 年 7 月 11 日",
+      "11 Jul 2019",
+      "2019年7月11日",
+      "2019년 7월 11일",
+      "11 jul 2019",
+      "11 juil. 2019"
+    ],
+    "t": [
+      "札幌再舉行「EVA T PARTY 2019 in CONTROLLER SAPPORO」，7月13日起",
+      "札幌再舉行「EVA T PARTY 2019 in CONTROLLER SAPPORO」，7月13日起",
+      "札幌再举行「EVA T PARTY 2019 in CONTROLLER SAPPORO」，7月13日起",
+      "EVA T Party 2019 in Controller Sapporo Returns from 13 July",
+      "「EVA T PARTY 2019 in CONTROLLER SAPPORO」が7月13日よりスタート",
+      "「EVA T PARTY 2019 in CONTROLLER SAPPORO」 7월 13일부터 시작",
+      "EVA T Party 2019 en Controller Sapporo regresa desde el 13 de julio",
+      "EVA T Party 2019 chez Controller Sapporo dès le 13 juillet"
+    ],
+    "short": [
+      "EVA T PARTY 2019 於2019年7月13日至8月15日在札幌 CONTROLLER 本店舉行，集結多個聯動品牌T恤與福音戰士商品，包括札幌限定設計與贈品。",
+      "EVA T PARTY 2019 於2019年7月13日至8月15日在札幌 CONTROLLER 本店舉行，集結多個聯動品牌T恤與福音戰士商品，包括札幌限定設計與贈品。",
+      "EVA T PARTY 2019 于2019年7月13日至8月15日在札幌 CONTROLLER 本店举行，集结多个联动品牌T恤与福音战士商品，包括札幌限定设计与赠品。",
+      "EVA T Party 2019 ran 13 July–15 August 2019 at Controller's Sapporo main store, gathering collaboration-brand T-shirts and Evangelion goods including Sapporo-limited designs and novelties.",
+      "EVA T PARTY 2019が2019年7月13日〜8月15日に札幌CONTROLLER本店で開催され、コラボブランドTシャツやエヴァンゲリオングッズ、札幌限定デザインとノベルティが集まった。",
+      "EVA T PARTY 2019가 2019년 7월 13일~8월 15일 삿포로 CONTROLLER 본점에서 열려 협업 브랜드 티셔츠와 에반게리온 상품, 삿포로 한정 디자인과 노벨티가 모였다.",
+      "EVA T Party 2019 se celebró del 13 de julio al 15 de agosto de 2019 en la tienda principal de Controller en Sapporo, con camisetas de marcas colaboradoras y productos Evangelion, incluidos diseños y regalos limitados de Sapporo.",
+      "EVA T Party 2019 s'est tenu du 13 juillet au 15 août 2019 au magasin principal Controller de Sapporo, réunissant T-shirts de marques collaboratrices et produits Evangelion, dont designs et cadeaux limités à Sapporo."
+    ],
+    "full": [
+      "<h4>概要</h4><p>夏日活動 EVA T PARTY 2019 繼上年再度在札幌舉行，2019年7月13日（星期六）至8月15日（星期四）在 CONTROLLER COMPANY 札幌本店舉行。會場集結多個福音戰士聯動品牌的各式T恤與福音戰士商品，包括活動限定設計T恤；圖片均為示意，實物可能不同。</p><h4>詳情</h4><p>札幌限定商品：CONTROLLER 聯動圓點T恤兩款——PenPen 款白色、EVA T×札幌電視塔款黑色，各3,700日圓加稅，尺碼 S、M、L、XL；同設計 A4 透明文件夾兩張套裝648日圓加稅。會場另售與福音戰士像素藝術聯動的 EVA T PARTY 限定T恤：黑白兩色五人像素圖案款，以及黑白各五款單人像素圖案（薰、明日香、真嗣、麗、真理）。</p><h4>詳情</h4><p>贈品：活動期間購買札幌限定T恤（PenPen 或札幌電視塔款）隨機贈襟章一款（全3款）；在店內拍攝含福音戰士商品的照片並以 #EVATPARTY2019 #コントローラー 在 Twitter、Facebook 或 Instagram 發布，向店員出示發布畫面贈貼紙一款（全3款）；贈品送完即止。會場展出2米初號機模型與駕駛員等身大模型（圖片為示意，照片可見麗、明日香、薰）。</p><h4>相關資訊</h4><p>會場：CONTROLLER COMPANY 札幌本店（札幌市中央區南5條西13丁目2番22號 moda 大樓），電話011-522-8727，營業12:00至19:00，每星期三定休。CONTROLLER 為以動畫、遊戲、漫畫等日本文化為題材企劃、販售、音樂、出版，並營運高級咖啡店與北海道高級食品產銷的北海道內容生活方式公司。</p>",
+      "<h4>概要</h4><p>夏日活動 EVA T PARTY 2019 繼上年再度在札幌舉行，2019年7月13日（星期六）至8月15日（星期四）在 CONTROLLER COMPANY 札幌本店舉行。會場集結多個福音戰士聯動品牌的各式T恤與福音戰士商品，包括活動限定設計T恤；圖片均為示意，實物可能不同。</p><h4>詳情</h4><p>札幌限定商品：CONTROLLER 聯動圓點T恤兩款——PenPen 款白色、EVA T×札幌電視塔款黑色，各3,700日圓加稅，尺碼 S、M、L、XL；同設計 A4 透明文件夾兩張套裝648日圓加稅。會場另售與福音戰士像素藝術聯動的 EVA T PARTY 限定T恤：黑白兩色五人像素圖案款，以及黑白各五款單人像素圖案（薰、明日香、真嗣、麗、真理）。</p><h4>詳情</h4><p>贈品：活動期間購買札幌限定T恤（PenPen 或札幌電視塔款）隨機贈襟章一款（全3款）；在店內拍攝含福音戰士商品的照片並以 #EVATPARTY2019 #コントローラー 在 Twitter、Facebook 或 Instagram 發布，向店員出示發布畫面贈貼紙一款（全3款）；贈品送完即止。會場展出2米初號機模型與駕駛員等身大模型（圖片為示意，照片可見麗、明日香、薰）。</p><h4>相關資訊</h4><p>會場：CONTROLLER COMPANY 札幌本店（札幌市中央區南5條西13丁目2番22號 moda 大樓），電話011-522-8727，營業12:00至19:00，每星期三定休。CONTROLLER 為以動畫、遊戲、漫畫等日本文化為題材企劃、販售、音樂、出版，並營運高級咖啡店與北海道高級食品產銷的北海道內容生活方式公司。</p>",
+      "<h4>概要</h4><p>夏日活动 EVA T PARTY 2019 继上年再度在札幌举行，2019年7月13日（星期六）至8月15日（星期四）在 CONTROLLER COMPANY 札幌本店举行。会场集结多个福音战士联动品牌的各式T恤与福音战士商品，包括活动限定设计T恤；图片均为示意，实物可能不同。</p><h4>详情</h4><p>札幌限定商品：CONTROLLER 联动圆点T恤两款——PenPen 款白色、EVA T×札幌电视塔款黑色，各3,700日圆加税，尺码 S、M、L、XL；同设计 A4 透明文件夹两张套装648日圆加税。会场另售与福音战士像素艺术联动的 EVA T PARTY 限定T恤：黑白两色五人像素图案款，以及黑白各五款单人像素图案（薰、明日香、真嗣、丽、真理）。</p><h4>详情</h4><p>赠品：活动期间购买札幌限定T恤（PenPen 或札幌电视塔款）随机赠襟章一款（全3款）；在店内拍摄含福音战士商品的照片并以 #EVATPARTY2019 #コントローラー 在 Twitter、Facebook 或 Instagram 发布，向店员出示发布画面赠贴纸一款（全3款）；赠品送完即止。会场展出2米初号机模型与驾驶员等身大模型（图片为示意，照片可见丽、明日香、薰）。</p><h4>相关信息</h4><p>会场：CONTROLLER COMPANY 札幌本店（札幌市中央区南5条西13丁目2番22号 moda 大楼），电话011-522-8727，营业12:00至19:00，每星期三定休。CONTROLLER 为以动画、游戏、漫画等日本文化为题材企划、贩售、音乐、出版，并营运高级咖啡店与北海道高级食品产销的北海道内容生活方式公司。</p>",
+      "<h4>Overview</h4><p>The summer event EVA T Party 2019 returned to Sapporo from Saturday 13 July to Thursday 15 August 2019 at Controller Company Sapporo main store. The venue gathered varied T-shirts from many Evangelion collaboration brands and Evangelion goods, including event-limited T-shirt designs; images were illustrative and actual products could differ.</p><h4>Details</h4><p>Sapporo-limited goods: two Controller collaboration dot T-shirts — Pen Pen in white and EVA T × Sapporo TV Tower in black — ¥3,700 plus tax each, sizes S, M, L, XL; and a two-piece A4 clear-file set in the same designs for ¥648 plus tax. The venue also sold EVA T Party-limited T-shirts collaborating with Evangelion Pixel Arts: a five-character pixel design in black and white, and five single-character pixel designs (Kaworu, Asuka, Shinji, Rei, Mari) in each of black and white.</p><h4>Details</h4><p>Novelties: buying a Sapporo-limited T-shirt (Pen Pen or Sapporo TV Tower) during the event earned one random can badge of three; posting an in-store photo showing Evangelion goods on Twitter, Facebook or Instagram with #EVATPARTY2019 and #コントローラー and showing the post in store earned one sticker of three; while stocks lasted. A 2-metre Unit-01 figure and life-size pilot figures were displayed (images illustrative; Rei, Asuka and Kaworu visible in the photo).</p><h4>Related</h4><p>Venue: Controller Company Sapporo main store (moda Building, 2-22 Minami 5-jo Nishi 13-chome, Chuo, Sapporo), tel 011-522-8727, hours 12:00–19:00, closed Wednesdays. Controller is a Hokkaido content-lifestyle company planning and selling products, music and publishing themed on Japanese culture such as anime, games and manga, running a premium café and producing Hokkaido premium foods.</p>",
+      "<h4>概要</h4><p>エンドレスサマーイベント「EVA T PARTY 2019」が前年に続き札幌で、2019年7月13日（土）〜8月15日（木）にCONTROLLER COMPANY札幌本店で開催された。会場にはエヴァンゲリオンとコラボした数多くのブランドの多彩なTシャツやエヴァンゲリオングッズが集まり、イベント限定デザインTシャツも登場した。画像はイメージで実際の商品と異なる場合がある。</p><h4>詳細</h4><p>札幌限定グッズはCONTROLLERコラボのドットTシャツ2パターン、ペンペンデザイン（ホワイト）とEVA T×さっぽろテレビ塔デザイン（ブラック）で各3,700円＋税、サイズS・M・L・XL。同じデザインのA4クリアファイル2枚セットは648円＋税。会場ではエヴァンゲリオンピクセルアーツとコラボしたEVA T PARTY限定Tシャツ、黒白の5人ピクセルデザインと黒白各5種の単体ピクセルデザイン（カヲル・アスカ・シンジ・レイ・マリ）も販売された。</p><h4>詳細</h4><p>ノベルティは開催期間中に札幌限定Tシャツ（ペンペン／さっぽろテレビ塔）を購入すると缶バッジ全3種のうち1種をランダムプレゼント。店内でエヴァンゲリオングッズが写った写真を#EVATPARTY2019 #コントローラーでTwitter・Facebook・Instagramに投稿し、投稿画面を店頭で見せるとステッカー全3種のうち1種をプレゼント。なくなり次第終了。2m初号機フィギュアとパイロット等身大フィギュアも展示された（画像はイメージ、写真ではレイ・アスカ・カヲルが確認できる）。</p><h4>関連情報</h4><p>会場はCONTROLLER COMPANY札幌本店（札幌市中央区南5条西13丁目2番22号modaビル）、TEL 011-522-8727、営業12:00〜19:00、毎週水曜日定休。CONTROLLERはアニメ・ゲーム・漫画等の日本文化をモチーフとした製品企画・販売・音楽・出版、プレミアムカフェ運営、北海道産プレミアム食品の製造販売を行う北海道拠点のコンテンツライフスタイルカンパニー。</p>",
+      "<h4>개요</h4><p>여름 이벤트 EVA T PARTY 2019가 전년에 이어 삿포로에서 2019년 7월 13일(토)~8월 15일(목) CONTROLLER COMPANY 삿포로 본점에서 열렸다. 회장에는 에반게리온과 협업한 많은 브랜드의 다양한 티셔츠와 에반게리온 상품이 모였고 이벤트 한정 디자인 티셔츠도 등장했다. 이미지는 예시로 실제 상품과 다를 수 있다.</p><h4>상세</h4><p>삿포로 한정 상품은 CONTROLLER 협업 도트 티셔츠 두 패턴, 펜펜 디자인(화이트)과 EVA T×삿포로 TV타워 디자인(블랙)으로 각 3,700엔+세금, 사이즈 S·M·L·XL. 같은 디자인의 A4 클리어 파일 2장 세트는 648엔+세금. 회장에서는 에반게리온 픽셀 아츠와 협업한 EVA T PARTY 한정 티셔츠, 흑백 5인 픽셀 디자인과 흑백 각 5종의 단독 픽셀 디자인(카오루·아스카·신지·레이·마리)도 판매됐다.</p><h4>상세</h4><p>노벨티는 개최 기간 중 삿포로 한정 티셔츠(펜펜/삿포로 TV타워) 구매 시 캔 배지 전 3종 중 1종 랜덤 증정. 매장 안에서 에반게리온 상품이 찍힌 사진을 #EVATPARTY2019 #コントローラー로 Twitter·Facebook·Instagram에 게시하고 게시 화면을 매장에서 보여주면 스티커 전 3종 중 1종 증정. 소진 시 종료. 2m 초호기 피규어와 파일럿 등신대 피규어도 전시됐다(이미지는 예시, 사진에서는 레이·아스카·카오루 확인 가능).</p><h4>관련 정보</h4><p>회장은 CONTROLLER COMPANY 삿포로 본점(삿포로시 주오구 미나미5조니시13초메 2-22 moda 빌딩), 전화 011-522-8727, 영업 12:00~19:00, 매주 수요일 휴무. CONTROLLER는 애니메이션·게임·만화 등 일본 문화를 모티프로 한 제품 기획·판매·음악·출판, 프리미엄 카페 운영, 홋카이도산 프리미엄 식품 제조·판매를 하는 홋카이도 거점 콘텐츠 라이프스타일 회사다.</p>",
+      "<h4>Resumen</h4><p>El evento veraniego EVA T Party 2019 volvió a Sapporo del sábado 13 de julio al jueves 15 de agosto de 2019 en la tienda principal de Controller Company en Sapporo. Reunió camisetas variadas de muchas marcas colaboradoras de Evangelion y productos Evangelion, incluidos diseños limitados del evento; las imágenes eran ilustrativas y el producto real podía diferir.</p><h4>Detalles</h4><p>Productos limitados de Sapporo: dos camisetas de puntos en colaboración con Controller, Pen Pen en blanco y EVA T × torre de televisión de Sapporo en negro, 3.700 yenes más impuestos cada una, tallas S, M, L y XL; y un set de dos carpetas transparentes A4 con los mismos diseños por 648 yenes más impuestos. También se vendieron camisetas limitadas EVA T Party con Evangelion Pixel Arts: diseño píxel de cinco personajes en negro y blanco, y cinco diseños individuales (Kaworu, Asuka, Shinji, Rei, Mari) en negro y en blanco.</p><h4>Detalles</h4><p>Regalos: comprar una camiseta limitada de Sapporo (Pen Pen o torre de TV) durante el evento daba una chapa aleatoria de tres; publicar una foto en la tienda con productos Evangelion en Twitter, Facebook o Instagram con #EVATPARTY2019 y #コントローラー y mostrarla en tienda daba una pegatina de tres; hasta agotar existencias. Se expusieron una figura de la Unidad-01 de 2 metros y figuras de pilotos a tamaño real (imágenes ilustrativas; en la foto se ven Rei, Asuka y Kaworu).</p><h4>Relacionado</h4><p>Lugar: tienda principal de Controller Company en Sapporo (edificio moda, 2-22 Minami 5-jo Nishi 13-chome, Chuo, Sapporo), tel. 011-522-8727, horario 12:00–19:00, cerrado los miércoles. Controller es una empresa de Hokkaido de estilo de vida y contenidos que planifica y vende productos, música y publicaciones sobre cultura japonesa como anime, videojuegos y manga, gestiona un café premium y produce alimentos premium de Hokkaido.</p>",
+      "<h4>Aperçu</h4><p>L'événement estival EVA T Party 2019 est revenu à Sapporo du samedi 13 juillet au jeudi 15 août 2019 au magasin principal Controller Company de Sapporo. Il réunissait des T-shirts variés de nombreuses marques collaboratrices Evangelion et des produits Evangelion, dont des designs limités à l'événement ; les images étaient illustratives et le produit réel pouvait différer.</p><h4>Détails</h4><p>Produits limités à Sapporo : deux T-shirts à pois en collaboration Controller, Pen Pen en blanc et EVA T × tour TV de Sapporo en noir, 3 700 yens hors taxes pièce, tailles S, M, L, XL ; et un lot de deux pochettes transparentes A4 aux mêmes designs à 648 yens hors taxes. On vendait aussi des T-shirts limités EVA T Party avec Evangelion Pixel Arts : design pixel cinq personnages en noir et blanc, et cinq designs individuels (Kaworu, Asuka, Shinji, Rei, Mari) en noir et en blanc.</p><h4>Détails</h4><p>Cadeaux : l'achat d'un T-shirt limité Sapporo (Pen Pen ou tour TV) pendant l'événement donnait un badge aléatoire sur trois ; publier une photo en magasin montrant des produits Evangelion sur Twitter, Facebook ou Instagram avec #EVATPARTY2019 et #コントローラー et la montrer en magasin donnait un autocollant sur trois ; dans la limite des stocks. Une figurine Unité-01 de 2 mètres et des figurines de pilotes grandeur nature étaient exposées (images illustratives ; Rei, Asuka et Kaworu visibles sur la photo).</p><h4>Liens</h4><p>Lieu : magasin principal Controller Company de Sapporo (bâtiment moda, 2-22 Minami 5-jo Nishi 13-chome, Chuo, Sapporo), tél. 011-522-8727, horaires 12h00–19h00, fermé le mercredi. Controller est une entreprise de Hokkaido de style de vie et contenus qui conçoit et vend produits, musique et publications sur la culture japonaise (anime, jeux, manga), gère un café premium et produit des aliments premium de Hokkaido.</p>"
+    ],
+    "d": [
+      "EVA T PARTY 2019 於2019年7月13日至8月15日在札幌 CONTROLLER 本店舉行，集結多個聯動品牌T恤與福音戰士商品，包括札幌限定設計與贈品。",
+      "EVA T PARTY 2019 於2019年7月13日至8月15日在札幌 CONTROLLER 本店舉行，集結多個聯動品牌T恤與福音戰士商品，包括札幌限定設計與贈品。",
+      "EVA T PARTY 2019 于2019年7月13日至8月15日在札幌 CONTROLLER 本店举行，集结多个联动品牌T恤与福音战士商品，包括札幌限定设计与赠品。",
+      "EVA T Party 2019 ran 13 July–15 August 2019 at Controller's Sapporo main store, gathering collaboration-brand T-shirts and Evangelion goods including Sapporo-limited designs and novelties.",
+      "EVA T PARTY 2019が2019年7月13日〜8月15日に札幌CONTROLLER本店で開催され、コラボブランドTシャツやエヴァンゲリオングッズ、札幌限定デザインとノベルティが集まった。",
+      "EVA T PARTY 2019가 2019년 7월 13일~8월 15일 삿포로 CONTROLLER 본점에서 열려 협업 브랜드 티셔츠와 에반게리온 상품, 삿포로 한정 디자인과 노벨티가 모였다.",
+      "EVA T Party 2019 se celebró del 13 de julio al 15 de agosto de 2019 en la tienda principal de Controller en Sapporo, con camisetas de marcas colaboradoras y productos Evangelion, incluidos diseños y regalos limitados de Sapporo.",
+      "EVA T Party 2019 s'est tenu du 13 juillet au 15 août 2019 au magasin principal Controller de Sapporo, réunissant T-shirts de marques collaboratrices et produits Evangelion, dont designs et cadeaux limités à Sapporo."
+    ],
+    "p1": [
+      "活動：2019-07-13 至 2019-08-15，12:00–19:00（星期三休）",
+      "活動：2019-07-13 至 2019-08-15，12:00–19:00（星期三休）",
+      "活动：2019-07-13 至 2019-08-15，12:00–19:00（星期三休）",
+      "Event: 13 Jul–15 Aug 2019, 12:00–19:00 (closed Wed)",
+      "開催：2019-07-13〜2019-08-15、12:00〜19:00（水曜定休）",
+      "이벤트: 2019-07-13~08-15, 12:00~19:00 (수요일 휴무)",
+      "Evento: 13 jul–15 ago 2019, 12:00–19:00 (cerrado miércoles)",
+      "Événement : 13 juil.–15 août 2019, 12h00–19h00 (fermé mercredi)"
+    ],
+    "gal1": [
+      "札幌限定 PenPen 圓點T恤前後（示意圖）",
+      "札幌限定 PenPen 圓點T恤前後（示意圖）",
+      "札幌限定 PenPen 圆点T恤前后（示意图）",
+      "Sapporo-limited Pen Pen dot T-shirt front and back, illustrative",
+      "札幌限定ペンペンドットTシャツ前後（イメージ）",
+      "삿포로 한정 펜펜 도트 티셔츠 앞뒤(예시)",
+      "Camiseta de puntos Pen Pen limitada de Sapporo, frente y espalda, ilustrativa",
+      "T-shirt à pois Pen Pen limité Sapporo, devant et dos, illustratif"
+    ],
+    "gal2": [
+      "札幌限定 EVA T×札幌電視塔圓點T恤前後（示意圖）",
+      "札幌限定 EVA T×札幌電視塔圓點T恤前後（示意圖）",
+      "札幌限定 EVA T×札幌电视塔圆点T恤前后（示意图）",
+      "Sapporo-limited EVA T × Sapporo TV Tower dot T-shirt front and back, illustrative",
+      "札幌限定EVA T×さっぽろテレビ塔ドットTシャツ前後（イメージ）",
+      "삿포로 한정 EVA T×삿포로 TV타워 도트 티셔츠 앞뒤(예시)",
+      "Camiseta EVA T × torre TV de Sapporo, frente y espalda, ilustrativa",
+      "T-shirt EVA T × tour TV de Sapporo, devant et dos, illustratif"
+    ],
+    "gal3": [
+      "A4 透明文件夾兩張套裝設計（示意圖）",
+      "A4 透明文件夾兩張套裝設計（示意圖）",
+      "A4 透明文件夹两张套装设计（示意图）",
+      "A4 clear-file two-piece set designs, illustrative",
+      "A4クリアファイル2枚セットデザイン（イメージ）",
+      "A4 클리어 파일 2장 세트 디자인(예시)",
+      "Diseños del set de dos carpetas A4, ilustrativos",
+      "Designs du lot de deux pochettes A4, illustratifs"
+    ],
+    "gal4": [
+      "贈品襟章全3款",
+      "贈品襟章全3款",
+      "赠品襟章全3款",
+      "Novelty can badges, three designs",
+      "ノベルティ缶バッジ全3種",
+      "노벨티 캔 배지 전 3종",
+      "Chapas de regalo, tres diseños",
+      "Badges cadeaux, trois designs"
+    ],
+    "gal5": [
+      "贈品貼紙全3款",
+      "贈品貼紙全3款",
+      "赠品贴纸全3款",
+      "Novelty stickers, three designs",
+      "ノベルティステッカー全3種",
+      "노벨티 스티커 전 3종",
+      "Pegatinas de regalo, tres diseños",
+      "Autocollants cadeaux, trois designs"
+    ],
+    "gal6": [
+      "像素五人圖案T恤黑白兩色",
+      "像素五人圖案T恤黑白兩色",
+      "像素五人图案T恤黑白两色",
+      "Five-character pixel T-shirts in black and white",
+      "ピクセル5人デザインTシャツ黒白",
+      "픽셀 5인 디자인 티셔츠 흑백",
+      "Camisetas píxel de cinco personajes en negro y blanco",
+      "T-shirts pixel cinq personnages noir et blanc"
+    ],
+    "gal7": [
+      "白色單人像素T恤五款",
+      "白色單人像素T恤五款",
+      "白色单人像素T恤五款",
+      "Five white single-character pixel T-shirts",
+      "白の単体ピクセルTシャツ5種",
+      "흰색 단독 픽셀 티셔츠 5종",
+      "Cinco camisetas píxel individuales blancas",
+      "Cinq T-shirts pixel individuels blancs"
+    ],
+    "gal8": [
+      "黑色單人像素T恤五款",
+      "黑色單人像素T恤五款",
+      "黑色单人像素T恤五款",
+      "Five black single-character pixel T-shirts",
+      "黒の単体ピクセルTシャツ5種",
+      "검은색 단독 픽셀 티셔츠 5종",
+      "Cinco camisetas píxel individuales negras",
+      "Cinq T-shirts pixel individuels noirs"
+    ],
+    "gal9": [
+      "等身大駕駛員模型麗、明日香、薰（示意圖）",
+      "等身大駕駛員模型麗、明日香、薰（示意圖）",
+      "等身大驾驶员模型丽、明日香、薰（示意图）",
+      "Life-size pilot figures Rei, Asuka and Kaworu, illustrative",
+      "等身大パイロットフィギュア、レイ・アスカ・カヲル（イメージ）",
+      "등신대 파일럿 피규어 레이·아스카·카오루(예시)",
+      "Figuras de pilotos a tamaño real Rei, Asuka y Kaworu, ilustrativas",
+      "Figurines de pilotes grandeur nature Rei, Asuka et Kaworu, illustratives"
+    ],
+    "gal10": [
+      "2米初號機模型（示意圖）",
+      "2米初號機模型（示意圖）",
+      "2米初号机模型（示意图）",
+      "2-metre Unit-01 figure, illustrative",
+      "2m初号機フィギュア（イメージ）",
+      "2m 초호기 피규어(예시)",
+      "Figura de la Unidad-01 de 2 metros, ilustrativa",
+      "Figurine Unité-01 de 2 mètres, illustrative"
+    ],
+    "gal11": [
+      "CONTROLLER 札幌本店店面",
+      "CONTROLLER 札幌本店店面",
+      "CONTROLLER 札幌本店店面",
+      "Controller Sapporo main store exterior",
+      "CONTROLLER札幌本店の店面",
+      "CONTROLLER 삿포로 본점 점포 외관",
+      "Exterior de la tienda principal de Controller en Sapporo",
+      "Extérieur du magasin principal Controller de Sapporo"
+    ]
+  },
+  "related": [
+    "collab:e264"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA T PARTY 2019 7月13日起於札幌 CONTROLLER 本店舉行，集結多個聯動品牌T恤與福音戰士商品，包括會場限定設計。</p><h4>詳情</h4><p>札幌限定圓點T恤有 PenPen 與 EVA T×札幌電視塔兩款，各3,700日圓加稅，另有同設計 A4 文件夾兩張套裝648日圓加稅。</p>",
-   "<h4>概要</h4><p>EVA T PARTY 2019 7月13日起於札幌 CONTROLLER 本店舉行，集結多個聯動品牌T恤同福音戰士商品，包括會場限定設計。</p><h4>詳情</h4><p>札幌限定圓點T恤有 PenPen 同 EVA T×札幌電視塔兩款，各3,700日圓加稅，另有同設計 A4 文件夾兩張套裝648日圓加稅。</p>",
-   "<h4>概要</h4><p>EVA T PARTY 2019 7月13日起于札幌 CONTROLLER 本店举行，集结多个联动品牌T恤与福音战士商品，包括会场限定设计。</p><h4>详情</h4><p>札幌限定圆点T恤有 PenPen 与 EVA T×札幌电视塔两款，各3,700日圆加税，另有同设计 A4 文件夹两张套装648日圆加税。</p>",
-   "<h4>Overview</h4><p>EVA T Party 2019 opened 13 July at Controller's Sapporo main store, gathering collaboration-brand T-shirts and Evangelion goods including venue-exclusive designs.</p><h4>Details</h4><p>Sapporo-exclusive dot T-shirts featured Pen Pen and EVA T × Sapporo TV Tower at ¥3,700 plus tax each, plus a two-pack of matching A4 clear files at ¥648 plus tax.</p>",
-   "<h4>概要</h4><p>EVA T PARTY 2019が7月13日よりCONTROLLER札幌本店で開催され、コラボブランドのTシャツやエヴァグッズ、会場限定デザインが集まる。</p><h4>詳細</h4><p>札幌限定ドットTシャツはペンペンとEVA T×さっぽろテレビ塔の2種各3,700円＋税、同デザインA4クリアファイル2枚セット648円＋税もある。</p>",
-   "<h4>개요</h4><p>EVA T PARTY 2019가 7월 13일부터 CONTROLLER 삿포로 본점에서 열리며 콜라보 브랜드 티셔츠와 에바 굿즈, 회장 한정 디자인이 모인다.</p><h4>상세</h4><p>삿포로 한정 도트 티셔츠는 펜펜과 EVA T×삿포로 TV타워 2종 각 3,700엔+세금, 같은 디자인 A4 클리어 파일 2장 세트 648엔+세금도 있다.</p>",
-   "<h4>Resumen</h4><p>EVA T Party 2019 abrió el 13 de julio en la tienda principal Controller de Sapporo, con camisetas de marcas colaboradoras y artículos Evangelion, incluidos diseños exclusivos.</p><h4>Detalles</h4><p>Las camisetas de lunares exclusivas de Sapporo eran Pen Pen y EVA T × Torre de TV de Sapporo a 3.700 yenes más impuestos, con pack de dos carpetas A4 a 648 más impuestos.</p>",
-   "<h4>Aperçu</h4><p>EVA T Party 2019 a ouvert le 13 juillet au magasin principal Controller de Sapporo, réunissant T-shirts de marques collaboratrices et articles Evangelion dont des designs exclusifs.</p><h4>Détails</h4><p>Les T-shirts à pois exclusifs de Sapporo déclinaient Pen Pen et EVA T × tour TV de Sapporo à 3 700 yens hors taxe, avec lot de deux pochettes A4 à 648 yens.</p>"
+  "images": [
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cc4b281ba60c2298a4bd6532371c787e.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-46e74c60c99377ac0da73640d3bd4308.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5b248bdb0111c50553166304a3787456.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2b7b6e5b11195a8610293477b8276ca9.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e41922700c310500f33db612103171b9.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c5ad55db2fa66fab49a92cc019662e2.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a304297364dbf61de7372542f36f9af.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6d0f346692b16680b2e9014ac04bdacf.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-82438380931c2823356ce264c4d99ab8.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9582a42a66584d2621920b4f0803f78b.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9b6f5d731fcbe215f4678b3216744413.webp",
+      "altKey": "gal11"
+    }
   ],
-  "d": [
-   "EVA T PARTY 2019 7月13日起於札幌 CONTROLLER 本店舉行，集結多個聯動品牌T恤與福音戰士商品，包括會場限定設計。",
-   "EVA T PARTY 2019 7月13日起於札幌 CONTROLLER 本店舉行，集結多個聯動品牌T恤同福音戰士商品，包括會場限定設計。",
-   "EVA T PARTY 2019 7月13日起于札幌 CONTROLLER 本店举行，集结多个联动品牌T恤与福音战士商品，包括会场限定设计。",
-   "EVA T Party 2019 opened 13 July at Controller's Sapporo main store, gathering collaboration-brand T-shirts and Evangelion goods including venue-exclusive designs.",
-   "EVA T PARTY 2019が7月13日よりCONTROLLER札幌本店で開催され、コラボブランドのTシャツやエヴァグッズ、会場限定デザインが集まる。",
-   "EVA T PARTY 2019가 7월 13일부터 CONTROLLER 삿포로 본점에서 열리며 콜라보 브랜드 티셔츠와 에바 굿즈, 회장 한정 디자인이 모인다.",
-   "EVA T Party 2019 abrió el 13 de julio en la tienda principal Controller de Sapporo, con camisetas de marcas colaboradoras y artículos Evangelion, incluidos diseños exclusivos.",
-   "EVA T Party 2019 a ouvert le 13 juillet au magasin principal Controller de Sapporo, réunissant T-shirts de marques collaboratrices et articles Evangelion dont des designs exclusifs."
-  ],
-  "p1": [
-   "日期／期間：2019-07-11",
-   "日期／期間：2019-07-11",
-   "日期／期间：2019-07-11",
-   "Date / Period: 2019-07-11",
-   "日付・期間：2019-07-11",
-   "날짜·기간：2019-07-11",
-   "Fecha / periodo: 2019-07-11",
-   "Date / période: 2019-07-11"
-  ]
- }
+  "coverage": {
+    "sourceImages": 13,
+    "detailsChecked": true,
+    "imagesOmitted": "190424_p1.jpg (group pixel design alone) duplicates the left panel of the key visual composite; counted once, key visual kept."
+  },
+  "updatedAt": "2026-12-28"
 }
