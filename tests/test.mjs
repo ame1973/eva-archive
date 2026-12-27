@@ -10,6 +10,7 @@
 import fs from 'node:fs';
 import { checkPagination } from './static/pagination.mjs';
 import { checkMetadata } from './static/metadata.mjs';
+import { checkGuides } from './static/guides.mjs';
 import { checkAssets } from './static/assets.mjs';
 import { checkShards } from './static/shards.mjs';
 import path from 'node:path';
@@ -639,21 +640,7 @@ ok(
       2 * LANGS.length /* /privacy/ and /terms/ per language */,
   'sitemap views shard url count including canonical news and collab pages',
 );
-for (const lang of LANGS) {
-  for (const view of ['episodes', 'rebuild']) {
-    const parent = prefix(lang) + view + '/';
-    const overview = read(parent + 'index.html');
-    const episodes = Array.from({ length: 26 }, (_, i) => String(i + 1).padStart(2, '0'));
-    for (const id of view === 'episodes' ? episodes : ['jo', 'ha', 'q', 'thrice']) {
-      const route = '/' + parent + id + '/';
-      const guide = read(route.slice(1) + 'index.html');
-      if (view === 'episodes') ok(/<details [^>]*\bopen\b/.test(guide), route + ' starts expanded');
-      ok(overview.includes(route) && viewsShard.includes(route + '</loc>'), route + ' discoverable');
-      ok(guide.includes(view === 'episodes' ? '"TVEpisode"' : '"Movie"') &&
-        (guide.match(/<h1\b/g) ?? []).length === 1, route + ' guide metadata');
-    }
-  }
-}
+checkGuides({ LANGS, prefix, read, ok, viewsShard });
 ok(!viewsShard.includes('feed.xml'), 'sitemap excludes feeds');
 ok(!viewsShard.includes('/downloads/'), 'sitemap excludes offline cache page');
 ok(!viewsShard.includes('/bookmarks/'), 'sitemap excludes bookmarks page');

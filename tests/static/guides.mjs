@@ -1,0 +1,34 @@
+export function checkGuides({ LANGS, prefix, read, ok, viewsShard }) {
+  for (const lang of LANGS) {
+    for (const view of ['episodes', 'rebuild']) {
+      const parent = prefix(lang) + view + '/';
+      const overview = read(parent + 'index.html');
+      const episodes = Array.from({ length: 26 }, (_, i) => String(i + 1).padStart(2, '0'));
+      for (const id of view === 'episodes' ? episodes : ['jo', 'ha', 'q', 'thrice']) {
+        const route = '/' + parent + id + '/';
+        const guide = read(route.slice(1) + 'index.html');
+        if (view === 'episodes') ok(/<details [^>]*\bopen\b/.test(guide), route + ' starts expanded');
+        ok(overview.includes(route) && viewsShard.includes(route + '</loc>'), route + ' discoverable');
+        ok(guide.includes(view === 'episodes' ? '"TVEpisode"' : '"Movie"') &&
+          (guide.match(/<h1\b/g) ?? []).length === 1, route + ' guide metadata');
+      }
+    }
+  }
+  for (const lang of LANGS) {
+    const directory = prefix(lang);
+    const people = read(directory + 'people/index.html');
+    const codex = read(directory + 'codex/index.html');
+    const music = read(directory + 'music/index.html');
+    ok(people.includes('data-profile="shinji"') && people.includes('/behind/#behind-staff'),
+      lang + ' character comparisons link to the voice cast');
+    ok(codex.includes('data-profile="unit01"') && codex.includes('/episodes/06/'),
+      lang + ' EVA comparison and battle guide');
+    ok(/<details class="archive-ref">.*?href="[^"]*\/music\/[^"]+".*?href="[^"]*\/scenes\//s.test(music),
+      lang + ' soundtrack references include linked scenes');
+    for (const view of ['versions', 'questions', 'timeline']) {
+      const html = read(directory + view + '/index.html');
+      ok(['/story/#story-eoe', '/episodes/26/', '/rebuild/thrice/'].every(path =>
+        html.includes('href="/' + directory + path.slice(1) + '"')), lang + ' endings referenced in ' + view);
+    }
+  }
+}
