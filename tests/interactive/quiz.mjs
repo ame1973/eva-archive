@@ -120,13 +120,22 @@ export async function checkQuizAndGuides({ page, goto, ok }) {
       contentType: 'application/json',
       body: JSON.stringify({
         version: 8,
-        sources: {},
+        sources: {
+          places: {
+            type: 'geojson',
+            data: {
+              type: 'Feature', properties: {},
+              geometry: { type: 'Point', coordinates: [139.7, 35.6] },
+            },
+          },
+        },
         layers: [
           {
             id: 'bg',
             type: 'background',
             paint: { 'background-color': '#07131c' },
           },
+          { id: 'test-place', type: 'circle', source: 'places' },
         ],
       }),
     }),
