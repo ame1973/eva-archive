@@ -314,6 +314,10 @@ export async function checkArchives({ page, goto, ok }) {
     null,
     { timeout: 15000 },
   );
+  await page.fill('.folder-input', 'Research');
+  await page.press('.folder-input', 'Enter');
+  await page.selectOption('.folder-select', 'Research');
+  ok(await page.locator('.bmitem').count() === 1, 'folder filter retains its bookmark');
   const downloadPromise = page.waitForEvent('download', { timeout: 10000 });
   await page.evaluate(() => {
     const btn = [...document.querySelectorAll('button')].find((b) =>
@@ -328,7 +332,11 @@ export async function checkArchives({ page, goto, ok }) {
     exported.bookmarks?.length === 1,
     'bookmark export downloads ids payload',
   );
-  await page.evaluate(() => localStorage.removeItem('eva-bookmarks-v1'));
+  ok(exported.folders[0][1] === 'Research', 'export includes the assigned folder');
+  await page.evaluate(() => {
+    localStorage.removeItem('eva-bookmarks-v1');
+    localStorage.removeItem('eva-bookmark-folders');
+  });
   await page.reload({ waitUntil: 'domcontentloaded' });
   await page.waitForTimeout(500);
   const fileInput = page.locator('input[type="file"]');
@@ -341,7 +349,7 @@ export async function checkArchives({ page, goto, ok }) {
       null,
       { timeout: 10000 },
     );
-    ok(true, 'bookmark import restores ids');
+    ok(await page.locator('.folder-input').inputValue() === 'Research', 'import restores ids and folders');
   } else {
     ok(false, 'bookmark import file input present');
   }

@@ -4,6 +4,7 @@ import { thumbUrl } from './cdn-image';
 import { DOWNLOAD_SVG } from './icons';
 import { BM_KEY, ensureBookmarkIds, isKnownBookmark, loadBookmarks, saveBookmarks } from './bookmarks/storage';
 import { BOOKMARKS, ensureBookmarks, type BookmarkKind } from './bookmarks/metadata';
+import { folderKey, loadFolders, saveFolders } from './bookmarks/folders';
 import { downloadBookmarks, readBookmarks } from './bookmarks/files';
 
 const BM_CONFIRM = [
@@ -55,7 +56,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
     const no = ep.querySelector('summary [data-i18n$=".no"]');
     const key = no
       ? no.getAttribute('data-i18n')!.replace(/\.no$/, '')
-      : 'ep' + (idx + 1);
+      : ep.id || 'ep' + (idx + 1);
     found['ep:' + key] = {
       kind: 'episodes',
       el: ep,
@@ -100,6 +101,8 @@ export function initBookmarks(disposers: (() => void)[]): void {
   }
 
   let saved = loadBookmarks();
+  let activeFolder = '';
+  const folderLabel = ['收藏資料夾', '', '收藏文件夹', 'Folder', 'フォルダー', '폴더', 'Carpeta', 'Dossier'][langIndex(eva.lang)];
   let metadataReady = Object.keys(BOOKMARKS).length > 0;
   let disposed = false;
   let clearArmed = false;
@@ -138,7 +141,16 @@ export function initBookmarks(disposers: (() => void)[]): void {
   const updateSaved = (next: string[]): boolean => {
     const previous = saved;
     saved = [...new Set(next)];
-    if (saveBookmarks(saved)) return true;
+    if (saveBookmarks(saved)) {
+      if (previous.length > saved.length) {
+        const folders = loadFolders();
+        const size = folders.size;
+        const retained = new Set(saved);
+        for (const id of previous) if (!retained.has(id)) folders.delete(id);
+        if (size !== folders.size && !saveFolders(folders)) setStatus('bm.saveError', undefined, true);
+      }
+      return true;
+    }
     saved = previous;
     setStatus('bm.saveError', undefined, true);
     return false;
@@ -323,12 +335,20 @@ export function initBookmarks(disposers: (() => void)[]): void {
 
   async function importBookmarks(file: File): Promise<void> {
     try {
-      const { ids, total } = await readBookmarks(file);
-      const added = ids.filter((id) => !saved.includes(id));
+      const { ids, total, folders } = await readBookmarks(file);
+      const existing = new Set(saved);
+      const added = ids.filter((id) => !existing.has(id));
       const skipped = total - added.length;
+      if (added.length && !updateSaved([...saved, ...added])) return refresh();
+      const merged = loadFolders();
+      for (const [id, name] of folders) if (!merged.has(id)) merged.set(id, name);
+      if (folders.size && !saveFolders(merged)) {
+        setStatus('bm.saveError', undefined, true);
+        return refresh();
+      }
       if (!added.length) {
         setStatus('bm.importNone');
-      } else if (updateSaved([...saved, ...added])) {
+      } else {
         setStatus('bm.imported', { added: added.length, skipped });
       }
     } catch {
@@ -477,9 +497,26 @@ export function initBookmarks(disposers: (() => void)[]): void {
       return;
     }
 
+    const folders = loadFolders();
+    const names = [...new Set(valid.map(id => folders.get(id)).filter((x): x is string => !!x))].sort();
+    if (!names.includes(activeFolder)) activeFolder = '';
+    if (names.length) {
+      const filter = document.createElement('select');
+      filter.className = 'folder-select';
+      filter.setAttribute('aria-label', folderLabel);
+      filter.add(new Option(t('ui.all'), ''));
+      for (const name of names) filter.add(new Option(name, name));
+      filter.value = activeFolder;
+      filter.onchange = () => {
+        activeFolder = filter.value;
+        renderList();
+      };
+      wrap.append(filter);
+    }
     (['news', 'collab', 'people', 'scenes', 'episodes'] as const).forEach(
       (kind) => {
-        const group = valid.filter((id) => BOOKMARKS[id].kind === kind);
+        const group = valid.filter(id => BOOKMARKS[id].kind === kind &&
+          (!activeFolder || folders.get(id) === activeFolder));
         if (!group.length) return;
         const gh = document.createElement('p');
         gh.className = 'bmgroup';
@@ -542,6 +579,29 @@ export function initBookmarks(disposers: (() => void)[]): void {
             refresh();
           });
           acts.appendChild(rm);
+          const folder = document.createElement('input');
+          folder.className = 'folder-input';
+          folder.maxLength = 60;
+          folder.placeholder = folderLabel;
+          folder.value = folders.get(id) ?? '';
+          folder.setAttribute('aria-label', folderLabel + ' · ' + title);
+          const editor = document.createElement('form');
+          const submit = document.createElement('button');
+          submit.className = 'bmtool';
+          submit.type = 'submit';
+          submit.textContent = '✓';
+          submit.setAttribute('aria-label', folderLabel + ' ✓');
+          editor.onsubmit = (event) => {
+            event.preventDefault();
+            const latest = loadFolders();
+            const name = folder.value.trim();
+            if (name) latest.set(id, name);
+            else latest.delete(id);
+            if (!saveFolders(latest)) setStatus('bm.saveError', undefined, true);
+            renderList();
+          };
+          editor.append(folder, submit);
+          acts.append(editor);
           tx.appendChild(k);
           tx.appendChild(h);
           tx.appendChild(subEl);
@@ -621,7 +681,7 @@ export function initBookmarks(disposers: (() => void)[]): void {
 
   const onLang = () => refresh();
   const onStorage = (e: StorageEvent) => {
-    if (e.key !== BM_KEY && e.key !== null) return;
+    if (e.key !== BM_KEY && e.key !== folderKey && e.key !== null) return;
     saved = loadBookmarks();
     refresh();
     window.dispatchEvent(new CustomEvent('eva:bookmarks'));
