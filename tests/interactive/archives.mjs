@@ -1,3 +1,4 @@
+import { compactSelector as css } from '../../lib/class-names.ts';
 import fs from 'node:fs';
 
 export async function checkArchives({ page, goto, ok }) {
@@ -19,8 +20,14 @@ export async function checkArchives({ page, goto, ok }) {
   await page.evaluate(() => localStorage.removeItem('eva-font-size'));
 
   /* ---- news category + region filters ---- */
+  // The first date is publication. Releases and events can be in other years.
+  const newsDates = () => page.locator(css('.newscard')).evaluateAll(
+    (cards, selector) => cards.map(card => card.querySelector(selector))
+      .filter(Boolean).map(date => date.dateTime || date.textContent),
+    css('.dateline time'),
+  );
   await goto('/news/');
-  await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+  await page.waitForSelector(css('.newscard .bmbtn'), { timeout: 15000 });
   await page.click('.archive-calendar summary');
   await page.fill('.archive-calendar input', '2026-12-27');
   await page.waitForSelector('.archive-calendar li a');
@@ -48,21 +55,20 @@ export async function checkArchives({ page, goto, ok }) {
   );
   ok(true, 'news cards get bookmark buttons (share chunk loaded)');
   ok(
-    (await page.locator('.newscard .sharebtn').count()) > 0,
+    (await page.locator(css('.newscard .sharebtn')).count()) > 0,
     'news cards get share buttons',
   );
   ok(
-    await page.evaluate(() => {
-      const btns = [...document.querySelectorAll('.newscard .sharebtn')];
+    await page.locator(css('.newscard .sharebtn')).evaluateAll((btns, arrow) => {
       return (
         btns.length > 0 &&
         btns.every(
           (b) =>
-            b.querySelectorAll('.extarrow').length === 1 &&
+            b.querySelectorAll(arrow).length === 1 &&
             !b.textContent.includes('\u2197'),
         )
       );
-    }),
+    }, css('.extarrow')),
     'share buttons carry one SVG arrow, no bare \u2197',
   );
   await page.click('button[data-newsfilter="goods"]');
@@ -71,7 +77,7 @@ export async function checkArchives({ page, goto, ok }) {
     null,
     { timeout: 15000 },
   );
-  await page.waitForSelector('.newscard', { timeout: 15000 });
+  await page.waitForSelector(css('.newscard'), { timeout: 15000 });
   ok(true, 'news category filter loads shard cards');
   /* Entering filter mode relabels the year row: filter summary
      with All years selected, first chip reads All years. */
@@ -96,7 +102,7 @@ export async function checkArchives({ page, goto, ok }) {
     { timeout: 15000 },
   );
   await page.waitForTimeout(600);
-  const filteredCount = await page.locator('.newscard').count();
+  const filteredCount = await page.locator(css('.newscard')).count();
   ok(filteredCount > 0 && filteredCount <= 30, `news cat+region filter (${filteredCount} cards)`);
 
   /* ---- news year as third filter dimension ---- */
@@ -119,14 +125,9 @@ export async function checkArchives({ page, goto, ok }) {
     { timeout: 15000 },
   );
   await page.waitForTimeout(600);
+  const filteredDates = await newsDates();
   ok(
-    await page.evaluate(() => {
-      const dates = [...document.querySelectorAll('.newscard')].map((c) => c.querySelector('.dateline time')).filter(Boolean);
-      return (
-        dates.length > 0 &&
-        dates.every((d) => (d.dateTime || d.textContent).startsWith('2025-'))
-      );
-    }),
+    filteredDates.length > 0 && filteredDates.every(date => date.startsWith('2025-')),
     'news cat+region+year filter shows only that year',
   );
   ok(
@@ -172,7 +173,7 @@ export async function checkArchives({ page, goto, ok }) {
   );
   ok(
     (await page.locator('#newsTotal').textContent()) === '0' &&
-      (await page.locator('.newscard').count()) === 0,
+      (await page.locator(css('.newscard')).count()) === 0,
     'news empty year combination shows empty state and zero count',
   );
   await page.click('[data-newsyears] summary');
@@ -249,21 +250,16 @@ export async function checkArchives({ page, goto, ok }) {
     { timeout: 15000 },
   );
   await page.waitForTimeout(600);
+  const restoredDates = await newsDates();
   ok(
-    await page.evaluate(() => {
-      const dates = [...document.querySelectorAll('.newscard')].map((c) => c.querySelector('.dateline time')).filter(Boolean);
-      return (
-        dates.length > 0 &&
-        dates.every((d) => (d.dateTime || d.textContent).startsWith('2024-'))
-      );
-    }),
+    restoredDates.length > 0 && restoredDates.every(date => date.startsWith('2024-')),
     'news back restores cat+year filtered state',
   );
 
   /* ---- bookmark add + list + export/import ---- */
   await goto('/news/');
-  await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
-  await page.locator('.newscard .bmbtn').first().click();
+  await page.waitForSelector(css('.newscard .bmbtn'), { timeout: 15000 });
+  await page.locator(css('.newscard .bmbtn')).first().click();
   await page.waitForTimeout(300);
   const savedIds = await page.evaluate(() =>
     JSON.parse(localStorage.getItem('eva-bookmarks-v1') ?? '[]'),
@@ -302,14 +298,14 @@ export async function checkArchives({ page, goto, ok }) {
   /* Remove shows no toast; re-add shows it again; close dismisses
      without navigating. Ends with the item saved for export below. */
   await goto('/news/');
-  await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
-  await page.locator('.newscard .bmbtn').first().click();
+  await page.waitForSelector(css('.newscard .bmbtn'), { timeout: 15000 });
+  await page.locator(css('.newscard .bmbtn')).first().click();
   await page.waitForTimeout(300);
   ok(
     (await page.locator('.bmtoast').count()) === 0,
     'bookmark remove shows no toast',
   );
-  await page.locator('.newscard .bmbtn').first().click();
+  await page.locator(css('.newscard .bmbtn')).first().click();
   await page.waitForTimeout(300);
   ok(
     (await page.locator('.bmtoast').count()) === 1,
@@ -373,8 +369,8 @@ export async function checkArchives({ page, goto, ok }) {
 
   /* ---- share modal + canvas ---- */
   await goto('/news/');
-  await page.waitForSelector('.newscard .sharebtn', { timeout: 15000 });
-  await page.locator('.newscard .sharebtn').first().click();
+  await page.waitForSelector(css('.newscard .sharebtn'), { timeout: 15000 });
+  await page.locator(css('.newscard .sharebtn')).first().click();
   await page.waitForSelector('.sharemodal .sharepreview img[src^="blob:"]', {
     timeout: 15000,
   });
@@ -387,7 +383,7 @@ export async function checkArchives({ page, goto, ok }) {
   await page.waitForTimeout(300);
 
   await goto('/music/beautiful/');
-  await page.locator('.detailcard [data-music-id="beautiful"] .sharebtn').click();
+  await page.locator(css('.detailcard [data-music-id="beautiful"] .sharebtn')).click();
   await page.waitForSelector('.sharemodal .sharepreview img[src^="blob:"]', {
     timeout: 15000,
   });
@@ -426,7 +422,7 @@ export async function checkArchives({ page, goto, ok }) {
 
   /* ---- collab category + region + masonry ---- */
   await goto('/collab/');
-  await page.waitForSelector('.collabcard', { timeout: 15000 });
+  await page.waitForSelector(css('.collabcard'), { timeout: 15000 });
   await page.waitForTimeout(800);
   ok(
     await page.evaluate(
@@ -453,7 +449,7 @@ export async function checkArchives({ page, goto, ok }) {
   await page.click('button[data-collabregion="jp"]');
   await page.waitForTimeout(900);
   ok(
-    (await page.locator('.collabcard:visible').count()) > 0,
+    (await page.locator(css('.collabcard:visible')).count()) > 0,
     'collab region filter loads cards',
   );
   ok(
@@ -479,7 +475,7 @@ export async function checkArchives({ page, goto, ok }) {
     await gamesBtn.first().click();
     await page.waitForTimeout(900);
     ok(
-      (await page.locator('.collabcard:visible').count()) > 0,
+      (await page.locator(css('.collabcard:visible')).count()) > 0,
       'collab category switch loads cards',
     );
     /* AND combination: region survives the category switch, and
@@ -492,10 +488,8 @@ export async function checkArchives({ page, goto, ok }) {
       ),
       'collab category x region combine in URL',
     );
-    const visibleCats = await page.evaluate(() =>
-      [...document.querySelectorAll('.collabcard')].filter(
-        (card) => card.offsetParent !== null,
-      ).length,
+    const visibleCats = await page.locator(css('.collabcard')).evaluateAll(
+      cards => cards.filter(card => card.offsetParent !== null).length,
     );
     ok(visibleCats > 0, 'collab combined filter shows intersection cards');
   }
@@ -518,12 +512,12 @@ export async function checkArchives({ page, goto, ok }) {
   await goto(
     '/collab/luohua-yingshang-neo-chinese-pop-up-guangzhou-finale/',
   );
-  await page.waitForSelector('.detailcard .collabcard', { timeout: 15000 });
-  const detailCardsBefore = await page.locator('.collabcard').count();
+  await page.waitForSelector(css('.detailcard .collabcard'), { timeout: 15000 });
+  const detailCardsBefore = await page.locator(css('.collabcard')).count();
   await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
   await page.waitForTimeout(1200);
   ok(
-    (await page.locator('.collabcard').count()) === detailCardsBefore,
+    (await page.locator(css('.collabcard')).count()) === detailCardsBefore,
     'collab detail does not waterfall-load collab cards on scroll',
   );
   ok(
@@ -531,12 +525,12 @@ export async function checkArchives({ page, goto, ok }) {
     'collab detail has no list load-more bar',
   );
   await goto('/collab/');
-  await page.waitForSelector('.collabcard', { timeout: 15000 });
-  const listCardsBefore = await page.locator('.collabcard').count();
+  await page.waitForSelector(css('.collabcard'), { timeout: 15000 });
+  const listCardsBefore = await page.locator(css('.collabcard')).count();
   await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
   await page.waitForTimeout(1500);
   ok(
-    (await page.locator('.collabcard').count()) > listCardsBefore ||
+    (await page.locator(css('.collabcard')).count()) > listCardsBefore ||
       (await page.locator('.listloadmore').count()) > 0,
     'collab list waterfall still loads more cards',
   );

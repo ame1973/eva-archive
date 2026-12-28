@@ -19,11 +19,13 @@ import news, { newsCardHtml } from '../../lib/news';
 import { localizeHtml } from '../../lib/localize';
 import { LANGS } from '../../lib/locale';
 import '../styles/shared.css';
+import { compactFragment } from '../../lib/class-names';
 
 const recommendations = Object.fromEntries(
   LANGS.map((lang) => {
     const cards = news.slice(0, 3).map((r) => newsCardHtml(r, false, lang));
-    return [lang, localizeHtml(cards.join('\n'), lang)];
+    const html = localizeHtml(cards.join('\n'), lang);
+    return [lang, import.meta.env.PROD ? compactFragment(html) : html];
   }),
 );
 ---

@@ -1,3 +1,5 @@
+import { compactSelector as css } from '../../lib/class-names.ts';
+
 export async function checkShell({ page, goto, ok }) {
   /* ---- home + shell injection + subnav affordance ---- */
   const jsRequests = [];
@@ -165,16 +167,16 @@ export async function checkShell({ page, goto, ok }) {
   /* External-link buttons carry the SVG arrow, never the ↗ glyph
      (iOS renders the glyph as a colour emoji). */
   ok(
-    await page.evaluate(async () => {
+    await page.evaluate(async ([button, arrow]) => {
       const html = await (await fetch('/official/')).text();
       const doc = new DOMParser().parseFromString(html, 'text/html');
-      const btns = [...doc.querySelectorAll('a.offbtn')];
+      const btns = [...doc.querySelectorAll(button)];
       return (
         btns.length > 0 &&
         btns.every((b) => !b.textContent.includes('\u2197')) &&
-        btns.some((b) => b.querySelector('.extarrow'))
+        btns.some((b) => b.querySelector(arrow))
       );
-    }),
+    }, [css('a.offbtn'), css('.extarrow')]),
     'external-link buttons use SVG arrow, no bare \u2197 (official)',
   );
 

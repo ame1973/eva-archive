@@ -11,6 +11,7 @@ import {
   sectionName,
   type DetailSection,
 } from '../../../lib/details';
+import { compactSelector } from '../../../lib/class-names';
 import { BUILD_TIME } from '../../../lib/metadata';
 import { PREFERENCES_INIT_FN } from '../../lib/prefs';
 import { shellFootHtml, shellTopHtml } from '../../lib/shell-html';
@@ -71,6 +72,7 @@ export const GET: APIRoute = ({ params }) => {
       SECTIONS.map((section) => [section, sectionName(section, lang)]),
     ),
   };
+  const cover = '.detailcover[data-bg] > img';
   const js =
     '(function(){' +
     PREFERENCES_INIT_FN +
@@ -99,7 +101,7 @@ export const GET: APIRoute = ({ params }) => {
        Stop at DOMContentLoaded on lists and articles without a cover. */
     `if (view === "news" || view === "collab") {
       const covers = new MutationObserver(() => {
-        const img = document.querySelector(".detailcover[data-bg] > img");
+        const img = document.querySelector("${import.meta.env.PROD ? compactSelector(cover) : cover}");
         if (!img) return;
         img.parentElement.style.setProperty("--img", "url(" + JSON.stringify(img.src) + ")");
         img.parentElement.classList.add("bgon");

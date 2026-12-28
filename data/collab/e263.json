@@ -1,33 +1,64 @@
 {
  "id": "e263",
- "partners": ["linkbal"],
+ "partners": ["linkbal", "machicon-japan"],
  "category": "events",
  "order": 1344,
  "regions": [
   "jp"
  ],
- "search": "エヴァコン東京 EVA CON 東京 Eva Con Tokyo リンクバル Linkbal 街コン machicon TefuTefu シン・エヴァンゲリオン劇場版 新福音戰士劇場版 2019|cat.collab",
+ "search": "エヴァコン東京 EVA CON 東京 Eva Con Tokyo リンクバル Linkbal 街コン machicon TefuTefu シン・エヴァンゲリオン劇場版 新福音戰士劇場版 2019 女子会 女子會 男子禁制 エヴァンゲリオン酒場 福音戰士酒場 池袋 Ikebukuro Machicon Japan|cat.collab",
  "searchIdx": 2488,
- "unconfirmed": false,
+ "unconfirmed": true,
  "titleFallback": "Linkbal《EVA CON 東京》（2019）",
  "images": [
   {
    "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8480e723403cd56dfe7f87ce5c504556.webp",
    "alt": "エヴァコン／街コン版主視覺，真嗣與真理",
    "altKey": "alt",
-   "strip": 0
+   "strip": 0,
+   "stage": "2019-08-16"
   },
   {
    "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-12017c455e40de6cce595c9232e869e7.webp",
    "alt": "過往エヴァコン舉行情況，參加者觀看投影幕",
    "altKey": "gal1",
-   "strip": 1
+   "strip": 1,
+   "stage": "2019-08-16"
   },
   {
    "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0e068c50cf56a56276a66a82f9fd2563.webp",
    "alt": "參加者紀念品與限定獎品示意圖",
    "altKey": "gal2",
-   "strip": 2
+   "strip": 2,
+   "stage": "2019-08-16"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e959c121c24516c7ac9fc6cfe32a4143.webp",
+   "alt": "Eva Con女子會主視覺，葛城美里與赤木律子",
+   "altKey": "gal3",
+   "strip": 3,
+   "stage": "2019-06-21"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fd56b993b34e47403efbc81ad9610f3a.webp",
+   "alt": "福音戰士酒場招牌與碇源堂",
+   "altKey": "gal4",
+   "strip": 4,
+   "stage": "2019-06-21"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-33ea7c0498e49c26468b48ff03901a9f.webp",
+   "alt": "往屆女子會參加者大合照",
+   "altKey": "gal5",
+   "strip": 5,
+   "stage": "2019-06-21"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-60cc4d2a80c7b1c4ebdac4f7f01e2120.webp",
+   "alt": "活動贈品與獎品，包括手提袋與杯",
+   "altKey": "gal6",
+   "strip": 6,
+   "stage": "2019-06-21"
   }
  ],
  "sources": [
@@ -35,28 +66,35 @@
    "href": "https://www.eva-info.jp/6609",
    "label": "EVA INFO JP",
    "publishedAt": "2019-08-16"
+  },
+  {
+   "href": "https://www.eva-info.jp/6060",
+   "label": "EVA INFO JP",
+   "publishedAt": "2019-06-21"
   }
  ],
  "extraCloseDiv": false,
- "publishedAt": "2019-08-16",
+ "publishedAt": "2019-06-21",
  "publishedStatus": "confirmed",
  "releaseAt": null,
  "eventPeriod": {
-  "start": "2019-09-08",
+  "start": "2019-07-20",
   "end": "2019-09-08"
  },
  "coverage": {
-  "sourceImages": 3,
+  "sourceImages": 7,
   "detailsChecked": true,
-  "imagesOmitted": "Batch68 new card: 3 images synced from news:eva-6609; near-duplicate crop counted once in source record. Machicon detail page HTTP 404 checked 2026-12-27, not linked."
+  "imagesOmitted": "Batch68 new card: 3 images synced from news:eva-6609; near-duplicate crop counted once in source record. Machicon detail page HTTP 404 checked 2026-12-27, not linked. Batch70: girls party stage synced from news:eva-6060 (4 images, stage 2019-06-21); ticket price/capacity not stated, Machicon page 404 checked 2026-12-28."
  },
  "related": [
   "news:eva-6609",
   "collab:e258",
-  "news:eva-6989"
+  "news:eva-6989",
+  "news:eva-6060",
+  "collab:b243"
  ],
  "addedAt": "2026-12-27",
- "updatedAt": "2026-12-27",
+ "updatedAt": "2026-12-28",
  "i18n": {
   "t": [
    "Linkbal《EVA CON 東京》（2019）",
@@ -69,34 +107,34 @@
    "Eva Con Tokyo de Linkbal (2019)"
   ],
   "o": [
-   "Linkbal（リンクバル）",
-   "Linkbal（リンクバル）",
-   "Linkbal（リンクバル）",
-   "Linkbal",
-   "リンクバル",
-   "Linkbal(リンクバル)",
-   "Linkbal",
-   "Linkbal"
+   "Linkbal（リンクバル）／Machicon Japan（街コンジャパン）",
+   "Linkbal（リンクバル）／Machicon Japan（街コンジャパン）",
+   "Linkbal（リンクバル）／Machicon Japan（街コンジャパン）",
+   "Linkbal / Machicon Japan",
+   "リンクバル／街コンジャパン",
+   "Linkbal / 마치콘 재팬",
+   "Linkbal / Machicon Japan",
+   "Linkbal / Machicon Japan"
   ],
   "s": [
-   "Linkbal 主辦交流活動《EVA CON 東京》2019 年 9 月 8 日在 TefuTefu 舉行，20 至 39 歲未婚男女參加，男 6,900 日圓、女 2,900 日圓含稅，定員 80 人先到先得。",
-   "Linkbal 主辦交流活動《EVA CON 東京》2019 年 9 月 8 日在 TefuTefu 舉行，20 至 39 歲未婚男女參加，男 6,900 日圓、女 2,900 日圓含稅，定員 80 人先到先得。",
-   "Linkbal 主办交流活动《EVA CON 东京》2019 年 9 月 8 日在 TefuTefu 举行，20 至 39 岁未婚男女参加，男 6,900 日元、女 2,900 日元含税，定员 80 人先到先得。",
-   "Linkbal social event Eva Con Tokyo was held at TefuTefu on 8 September 2019 for unmarried men and women aged 20–39, ¥6,900 for men and ¥2,900 for women tax included, capacity 80 first-come.",
-   "リンクバル主催の交流イベント『エヴァコン東京』は2019年9月8日にTefuTefuで開催され、20〜39歳の独身男女対象、男性6,900円・女性2,900円（税込）、定員80人先着だった。",
-   "Linkbal 주최 교류 행사 에바콘 도쿄는 2019년 9월 8일 TefuTefu에서 열렸고 20~39세 미혼 남녀 대상, 남성 6,900엔·여성 2,900엔 세금 포함, 정원 80명 선착순이었다.",
-   "El evento social Eva Con Tokio de Linkbal se celebró en TefuTefu el 8 de septiembre de 2019 para solteros y solteras de 20 a 39 años, 6.900 yenes hombres y 2.900 mujeres impuestos incluidos, aforo 80 por orden de llegada.",
-   "L’événement social Eva Con Tokyo de Linkbal s’est tenu au TefuTefu le 8 septembre 2019 pour célibataires de 20 à 39 ans, 6 900 yens pour les hommes et 2 900 pour les femmes taxes incluses, capacité 80 premier arrivé."
+   "Linkbal／Machicon Japan 福音戰士交流活動 2019 年在東京舉行兩場：7 月 20 日池袋福音戰士酒場包場「男生禁入！Eva Con 女子會 Ver.」（20 歲以上女性），及 9 月 8 日 TefuTefu《EVA CON 東京》（20 至 39 歲未婚男女，男 6,900 日圓、女 2,900 日圓含稅，定員 80 人）。",
+   "Linkbal／Machicon Japan 福音戰士交流活動 2019 年在東京舉行兩場：7 月 20 日池袋福音戰士酒場包場「男生禁入！Eva Con 女子會 Ver.」（20 歲以上女性），及 9 月 8 日 TefuTefu《EVA CON 東京》（20 至 39 歲未婚男女，男 6,900 日圓、女 2,900 日圓含稅，定員 80 人）。",
+   "Linkbal／Machicon Japan 福音战士交流活动 2019 年在东京举行两场：7 月 20 日池袋福音战士酒场包场“男生禁入！Eva Con 女子会 Ver.”（20 岁以上女性），及 9 月 8 日 TefuTefu《EVA CON 东京》（20 至 39 岁未婚男女，男 6,900 日元、女 2,900 日元含税，定员 80 人）。",
+   "Linkbal / Machicon Japan Evangelion social events ran twice in Tokyo in 2019: the women-only Eva Con girls party privately booked at Ikebukuro Evangelion Sakaba on 20 July for women aged 20+, and Eva Con Tokyo at TefuTefu on 8 September for unmarried men and women aged 20–39, ¥6,900 for men and ¥2,900 for women tax included, capacity 80.",
+   "リンクバル／街コンジャパンのエヴァンゲリオン交流イベントは2019年に東京で2回開催され、7月20日に池袋エヴァンゲリオン酒場貸切の『男子禁制！エヴァコン女子会ver.』（20歳以上の女性）、9月8日にTefuTefuで『エヴァコン東京』（20〜39歳の独身男女、男性6,900円・女性2,900円税込、定員80人）が行われた。",
+   "Linkbal / 마치콘 재팬 에반게리온 교류 행사는 2019년 도쿄에서 두 차례 열렸고, 7월 20일 이케부쿠로 에반게리온 술집 대관 ‘남자 금지! 에바콘 여자회 ver.’(20세 이상 여성)와 9월 8일 TefuTefu 에바콘 도쿄(20~39세 미혼 남녀, 남성 6,900엔·여성 2,900엔 세금 포함, 정원 80명)가 개최됐다.",
+   "Los eventos sociales Evangelion de Linkbal / Machicon Japan se celebraron dos veces en Tokio en 2019: la fiesta Eva Con solo para mujeres, con reserva privada en Evangelion Sakaba Ikebukuro el 20 de julio para mujeres desde 20 años, y Eva Con Tokio en TefuTefu el 8 de septiembre para solteros y solteras de 20 a 39 años, 6.900 yenes hombres y 2.900 mujeres impuestos incluidos, aforo 80.",
+   "Les événements sociaux Evangelion de Linkbal / Machicon Japan ont eu lieu deux fois à Tokyo en 2019 : la soirée Eva Con réservée aux femmes, en privatisation à l’Evangelion Sakaba d’Ikebukuro le 20 juillet pour femmes dès 20 ans, et Eva Con Tokyo au TefuTefu le 8 septembre pour célibataires de 20 à 39 ans, 6 900 yens pour les hommes et 2 900 pour les femmes taxes incluses, capacité 80."
   ],
   "p": [
-   "<h4>聯動概要</h4><p>在日本各地主辦活動的 Linkbal 於 2019 年 8 月 16 日公布福音戰士交流活動《EVA CON 東京》（エヴァコン東京），作為當時預定翌年上映的《新・福音戰士劇場版》紀念活動，2019 年 9 月 8 日（星期日）在 TefuTefu 舉行。過往《EVA CON》累計約 3,000 人參加，活動以共同興趣結識異性為主旨，並設多種交流企劃。</p><h4>內容與展開</h4><p>參加者全員獲福音戰士紀念品，另設隊伍問答比賽，答對率較高隊伍獲活動限定獎品，贈品每場不同。時間 13:00–15:30，接待 12:30 起；對象 20 至 39 歲未婚男女；參加費男 6,900 日圓、女 2,900 日圓含稅；定員 80 人（預定），先到先得售票，售完即止。</p>",
-   "<h4>聯動概要</h4><p>在日本各地主辦活動的 Linkbal 於 2019 年 8 月 16 日公布福音戰士交流活動《EVA CON 東京》（エヴァコン東京），作為當時預定翌年上映的《新・福音戰士劇場版》紀念活動，2019 年 9 月 8 日（星期日）在 TefuTefu 舉行。過往《EVA CON》累計約 3,000 人參加，活動以共同興趣結識異性為主旨，並設多種交流企劃。</p><h4>內容與展開</h4><p>參加者全員獲福音戰士紀念品，另設隊伍問答比賽，答對率較高隊伍獲活動限定獎品，贈品每場不同。時間 13:00–15:30，接待 12:30 起；對象 20 至 39 歲未婚男女；參加費男 6,900 日圓、女 2,900 日圓含稅；定員 80 人（預定），先到先得售票，售完即止。</p>",
-   "<h4>联动概要</h4><p>在日本各地主办活动的 Linkbal 于 2019 年 8 月 16 日公布福音战士交流活动《EVA CON 东京》（エヴァコン东京），作为当时预定翌年上映的《新・福音战士剧场版》纪念活动，2019 年 9 月 8 日（星期日）在 TefuTefu 举行。过往《EVA CON》累计约 3,000 人参加，活动以共同兴趣结识异性为主旨，并设多种交流企划。</p><h4>内容与展开</h4><p>参加者全员获福音战士纪念品，另设队伍问答比赛，答对率较高队伍获活动限定奖品，赠品每场不同。时间 13:00–15:30，接待 12:30 起；对象 20 至 39 岁未婚男女；参加费男 6,900 日元、女 2,900 日元含税；定员 80 人（预定），先到先得售票，售完即止。</p>",
-   "<h4>Overview</h4><p>Linkbal, which runs events across Japan, announced the Evangelion social event Eva Con Tokyo on 16 August 2019 as a commemorative event for Evangelion: 3.0+1.0, then scheduled for the following year, held Sunday 8 September 2019 at TefuTefu. Past Eva Con events had drawn about 3,000 participants in total, and the event centred on meeting people of the opposite sex through a shared interest, with various interaction programmes.</p><h4>Contents and rollout</h4><p>Every participant received an Evangelion novelty, and a team quiz contest awarded event-exclusive prizes to the team with the higher correct rate, gifts varying by session. Hours were 13:00–15:30 with reception from 12:30, for unmarried men and women aged 20–39, fees ¥6,900 for men and ¥2,900 for women tax included, planned capacity 80, tickets first-come until sold out.</p>",
-   "<h4>コラボ概要</h4><p>全国でイベントを開催するリンクバルは2019年8月16日、翌年公開予定だった『シン・エヴァンゲリオン劇場版』の記念イベントとして、エヴァンゲリオン交流イベント『エヴァコン東京』を発表し、2019年9月8日（日）にTefuTefuで開催された。過去のエヴァコンは累計約3,000人が参加し、共通の趣味を通じて異性と出会うことを趣旨に、さまざまな交流企画があった。</p><h4>内容と展開</h4><p>参加者全員にエヴァンゲリオンのノベルティが配られ、チーム対抗クイズ大会では正解率の高いチームにイベント限定景品が贈られた。贈品は回ごとに異なった。時間は13:00〜15:30、受付12:30から、対象は20〜39歳の独身男女、参加費は男性6,900円・女性2,900円（税込）、定員80人（予定）で先着販売、売り切れ次第終了だった。</p>",
-   "<h4>콜라보 개요</h4><p>일본 각지에서 행사를 여는 Linkbal은 2019년 8월 16일, 이듬해 개봉 예정이던 신 에반게리온 극장판 기념 행사로 에반게리온 교류 행사 에바콘 도쿄를 발표했고 2019년 9월 8일 일요일 TefuTefu에서 개최됐다. 과거 에바콘은 누적 약 3,000명이 참가했고 공통 관심사를 통해 이성을 만나는 취지로 다양한 교류 프로그램이 있었다.</p><h4>내용과 전개</h4><p>참가자 전원에게 에반게리온 노벨티가 주어졌고 팀 퀴즈 대회에서 정답률이 높은 팀이 행사 한정 경품을 받았으며 선물은 회차마다 달랐다. 시간은 13:00~15:30, 접수 12:30부터, 대상은 20~39세 미혼 남녀, 참가비는 남성 6,900엔·여성 2,900엔 세금 포함, 정원 80명 예정으로 선착순 판매해 매진 시 종료됐다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>Linkbal, organizadora de eventos en todo Japón, anunció el 16 de agosto de 2019 el evento social Eva Con Tokio como acto conmemorativo de Evangelion: 3.0+1.0, entonces prevista para el año siguiente, celebrado el domingo 8 de septiembre de 2019 en TefuTefu. Los Eva Con anteriores sumaban unos 3.000 participantes y el evento giraba en torno a conocer personas del sexo opuesto mediante un interés común, con varios programas de interacción.</p><h4>Contenido y despliegue</h4><p>Cada participante recibió un obsequio de Evangelion y un concurso de preguntas por equipos entregó premios exclusivos al equipo con mayor acierto, con regalos distintos en cada sesión. Horario 13:00–15:30 con recepción desde las 12:30, para solteros y solteras de 20 a 39 años, cuotas de 6.900 yenes para hombres y 2.900 para mujeres impuestos incluidos, aforo previsto de 80 y entradas por orden de llegada hasta agotar.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>Linkbal, organisateur d’événements dans tout le Japon, a annoncé le 16 août 2019 l’événement social Eva Con Tokyo comme événement commémoratif d’Evangelion: 3.0+1.0, alors prévu l’année suivante, tenu le dimanche 8 septembre 2019 au TefuTefu. Les Eva Con précédents totalisaient environ 3 000 participants et l’événement visait à rencontrer des personnes du sexe opposé autour d’un intérêt commun, avec divers programmes d’échange.</p><h4>Contenu et déploiement</h4><p>Chaque participant a reçu un cadeau Evangelion et un quiz par équipes a récompensé l’équipe au meilleur taux de bonnes réponses par des prix exclusifs, les cadeaux variant selon la session. Horaires 13 h 00–15 h 30, accueil dès 12 h 30, pour célibataires de 20 à 39 ans, tarifs 6 900 yens pour les hommes et 2 900 pour les femmes taxes incluses, capacité prévue de 80, billets premier arrivé jusqu’à épuisement.</p>"
+   "<h4>聯動概要</h4><p>Linkbal／Machicon Japan 於 2019 年在東京舉行兩場福音戰士交流活動：7 月 20 日在池袋福音戰士酒場包場舉行「男生禁入！Eva Con 女子會 Ver.」，以及 9 月 8 日在 TefuTefu 舉行《EVA CON 東京》，後者為當時預定翌年上映的《新・福音戰士劇場版》紀念活動。過往《EVA CON》累計約 3,000 人參加。</p><h4>內容與展開</h4><p>兩場參加者全員均獲福音戰士贈品，另設隊際問答比賽，答對率較高隊伍獲活動限定獎品，贈品每場不同。女子會以餐飲暢飲與結識喜歡福音戰士的女性朋友為主；《EVA CON 東京》則以共同興趣結識異性為主旨，並設多種交流企劃。</p><h4>2019-08-16｜《EVA CON 東京》公布，9 月 8 日 TefuTefu 舉行</h4><p>在日本各地主辦活動的 Linkbal 於 2019 年 8 月 16 日公布《EVA CON 東京》（エヴァコン東京），2019 年 9 月 8 日（星期日）13:00–15:30 在 TefuTefu 舉行，接待 12:30 起。對象為 20 至 39 歲未婚男女，參加費男 6,900 日圓、女 2,900 日圓含稅，定員 80 人（預定），先到先得售票，售完即止。階段記錄見<a href=\"/news/eva-6609/\">2019 年 8 月 16 日記錄</a>。</p><h4>2019-06-21｜女子會公布，7 月 20 日福音戰士酒場包場</h4><p>福音戰士×Machicon Japan 聯動「男生禁入！Eva Con 女子會 Ver.」於 2019 年 6 月 21 日（星期五）公布，7 月 20 日（星期六）14:00–16:00 在期間限定福音戰士酒場全場包場舉行，13:30 開始接待，地點為東京都豊島區東池袋 1-29-4 成田大樓 4 樓，門票經 Machicon 活動頁購買。男生禁入，20 歲以上女性均可參加，不問婚姻或有否伴侶。餐單以名台詞與名場面命名，當日預定提供的一部分包括「使徒、襲來」「使徒板わさ」「源堂豆炸魚餅」「碇真嗣的碇炸物」「Pen Pen 喜歡的魚炸物」「綾波麗製意粉」與「恭喜蛋糕」，另附暢飲。公布內容未列票價與定員。階段記錄見<a href=\"/news/eva-6060/\">2019 年 6 月 21 日記錄</a>。</p>",
+   "<h4>聯動概要</h4><p>Linkbal／Machicon Japan 於 2019 年在東京舉行兩場福音戰士交流活動：7 月 20 日在池袋福音戰士酒場包場舉行「男生禁入！Eva Con 女子會 Ver.」，以及 9 月 8 日在 TefuTefu 舉行《EVA CON 東京》，後者為當時預定翌年上映的《新・福音戰士劇場版》紀念活動。過往《EVA CON》累計約 3,000 人參加。</p><h4>內容與展開</h4><p>兩場參加者全員均獲福音戰士贈品，另設隊際問答比賽，答對率較高隊伍獲活動限定獎品，贈品每場不同。女子會以餐飲暢飲與結識喜歡福音戰士的女性朋友為主；《EVA CON 東京》則以共同興趣結識異性為主旨，並設多種交流企劃。</p><h4>2019-08-16｜《EVA CON 東京》公布，9 月 8 日 TefuTefu 舉行</h4><p>在日本各地主辦活動的 Linkbal 於 2019 年 8 月 16 日公布《EVA CON 東京》（エヴァコン東京），2019 年 9 月 8 日（星期日）13:00–15:30 在 TefuTefu 舉行，接待 12:30 起。對象為 20 至 39 歲未婚男女，參加費男 6,900 日圓、女 2,900 日圓含稅，定員 80 人（預定），先到先得售票，售完即止。階段記錄見<a href=\"/news/eva-6609/\">2019 年 8 月 16 日記錄</a>。</p><h4>2019-06-21｜女子會公布，7 月 20 日福音戰士酒場包場</h4><p>福音戰士×Machicon Japan 聯動「男生禁入！Eva Con 女子會 Ver.」於 2019 年 6 月 21 日（星期五）公布，7 月 20 日（星期六）14:00–16:00 在期間限定福音戰士酒場全場包場舉行，13:30 開始接待，地點為東京都豊島區東池袋 1-29-4 成田大樓 4 樓，門票經 Machicon 活動頁購買。男生禁入，20 歲以上女性均可參加，不問婚姻或有否伴侶。餐單以名台詞與名場面命名，當日預定提供的一部分包括「使徒、襲來」「使徒板わさ」「源堂豆炸魚餅」「碇真嗣的碇炸物」「Pen Pen 喜歡的魚炸物」「綾波麗製意粉」與「恭喜蛋糕」，另附暢飲。公布內容未列票價與定員。階段記錄見<a href=\"/news/eva-6060/\">2019 年 6 月 21 日記錄</a>。</p>",
+   "<h4>联动概要</h4><p>Linkbal／Machicon Japan 于 2019 年在东京举行两场福音战士交流活动：7 月 20 日在池袋福音战士酒场包场举行“男生禁入！Eva Con 女子会 Ver.”，以及 9 月 8 日在 TefuTefu 举行《EVA CON 东京》，后者为当时预定翌年上映的《新・福音战士剧场版》纪念活动。过往《EVA CON》累计约 3,000 人参加。</p><h4>内容与展开</h4><p>两场参加者全员均获福音战士赠品，另设团队问答比赛，答对率较高队伍获活动限定奖品，赠品每场不同。女子会以餐饮畅饮与结识喜欢福音战士的女性朋友为主；《EVA CON 东京》则以共同兴趣结识异性为主旨，并设多种交流企划。</p><h4>2019-08-16｜《EVA CON 东京》公布，9 月 8 日 TefuTefu 举行</h4><p>在日本各地主办活动的 Linkbal 于 2019 年 8 月 16 日公布《EVA CON 东京》（エヴァコン东京），2019 年 9 月 8 日（星期日）13:00–15:30 在 TefuTefu 举行，接待 12:30 起。对象为 20 至 39 岁未婚男女，参加费男 6,900 日元、女 2,900 日元含税，定员 80 人（预定），先到先得售票，售完即止。阶段记录见<a href=\"/news/eva-6609/\">2019 年 8 月 16 日记录</a>。</p><h4>2019-06-21｜女子会公布，7 月 20 日福音战士酒场包场</h4><p>福音战士×Machicon Japan 联动“男生禁入！Eva Con 女子会 Ver.”于 2019 年 6 月 21 日（星期五）公布，7 月 20 日（星期六）14:00–16:00 在期间限定福音战士酒场全场包场举行，13:30 开始接待，地点为东京都豊岛区东池袋 1-29-4 成田大楼 4 楼，门票经 Machicon 活动页购买。男生禁入，20 岁以上女性均可参加，不问婚姻或有否伴侣。餐单以名台词与名场面命名，当日预定提供的一部分包括“使徒、袭来”“使徒板わさ”“源堂豆炸鱼饼”“碇真嗣的碇炸物”“Pen Pen 喜欢的鱼炸物”“绫波丽制意粉”与“恭喜蛋糕”，另附畅饮。公布内容未列票价与定员。阶段记录见<a href=\"/news/eva-6060/\">2019 年 6 月 21 日记录</a>。</p>",
+   "<h4>Collaboration overview</h4><p>Linkbal / Machicon Japan held two Evangelion social events in Tokyo in 2019: the No Men Allowed Eva Con Girls Party Version, privately booked at Ikebukuro Evangelion Sakaba on 20 July, and Eva Con Tokyo at TefuTefu on 8 September, the latter a commemorative event for Evangelion: 3.0+1.0, then scheduled for the following year. Past Eva Con events had drawn about 3,000 participants in total.</p><h4>Contents and rollout</h4><p>At both events every participant received an Evangelion novelty, and a team quiz awarded event-exclusive prizes to the team with the higher correct rate, gifts varying by session. The girls party centred on food, all-you-can-drink and making women friends who like Evangelion; Eva Con Tokyo centred on meeting people of the opposite sex through a shared interest, with various interaction programmes.</p><h4>2019-08-16 | Eva Con Tokyo announced, held 8 September at TefuTefu</h4><p>Linkbal, which runs events across Japan, announced Eva Con Tokyo on 16 August 2019, held 13:00–15:30 on Sunday 8 September 2019 at TefuTefu with reception from 12:30. It was for unmarried men and women aged 20–39, fees ¥6,900 for men and ¥2,900 for women tax included, planned capacity 80, tickets first-come until sold out. See the <a href=\"/news/eva-6609/\">16 August 2019 record</a>.</p><h4>2019-06-21 | Girls party announced, Evangelion Sakaba privately booked on 20 July</h4><p>The Evangelion x Machicon Japan No Men Allowed Eva Con Girls Party Version was announced on Friday 21 June 2019 and held 14:00–16:00 on Saturday 20 July, reception from 13:30, with the limited-time Evangelion Sakaba privately booked in full at Narita Building 4F, 1-29-4 Higashi-Ikebukuro, Toshima, Tokyo; tickets were bought via the Machicon event page. Men were not admitted and any woman aged 20 or over could join regardless of marital status or partner. The menu named dishes after famous lines and scenes; part of the planned menu included Angel Attack, Angel itawasa, Gendo-bean satsuma-age, Shinji Ikari fry, Pen Pen favourite fish fry, Rei Ayanami pasta and Congratulations Cake, with all-you-can-drink included. The announcement did not list ticket price or capacity. See the <a href=\"/news/eva-6060/\">21 June 2019 record</a>.</p>",
+   "<h4>コラボ概要</h4><p>リンクバル／街コンジャパンは2019年に東京でエヴァンゲリオン交流イベントを2回開催し、7月20日に池袋エヴァンゲリオン酒場貸切の『男子禁制！エヴァコン女子会ver.』、9月8日にTefuTefuで『エヴァコン東京』が行われた。後者は翌年公開予定だった『シン・エヴァンゲリオン劇場版』の記念イベントで、過去のエヴァコンは累計約3,000人が参加した。</p><h4>内容と展開</h4><p>両回とも参加者全員にエヴァンゲリオンノベルティが贈られ、チーム対抗クイズで正解率の高いチームにイベント限定景品が贈られた。贈品は回ごとに異なった。女子会は食事・飲み放題とエヴァ好きの女友達作りが中心で、『エヴァコン東京』は共通の趣味を通じて異性と出会う趣旨で、さまざまな交流企画があった。</p><h4>2019-08-16｜『エヴァコン東京』発表、9月8日TefuTefu開催</h4><p>全国でイベントを開催するリンクバルは2019年8月16日に『エヴァコン東京』を発表し、2019年9月8日（日）13:00〜15:30にTefuTefuで開催された。受付は12:30からで、対象は20〜39歳の独身男女、参加費は男性6,900円・女性2,900円（税込）、定員80人（予定）で先着販売、売り切れ次第終了だった。段階記録は<a href=\"/news/eva-6609/\">2019年8月16日の記録</a>。</p><h4>2019-06-21｜女子会発表、7月20日エヴァンゲリオン酒場貸切</h4><p>エヴァンゲリオン×街コンジャパン『男子禁制！エヴァコン女子会ver.』は2019年6月21日（金）に発表され、7月20日（土）14:00〜16:00、受付13:30開始で、期間限定エヴァンゲリオン酒場を完全貸切で開催した。場所は東京都豊島区東池袋1-29-4成田ビル4Fで、チケットは街コンイベントページで購入した。男子禁制で20歳以上の女性であれば既婚・未婚・パートナー有無を問わず参加できた。メニューは名台詞や名シーンをもじった名前で、当日提供予定の一部は『使徒、襲来』『使徒板わさ』『ゲンドウ豆のさつま揚げ』『碇シンジの碇ングフライ』『ペンペンの好きなお魚フライ』『綾波レイ製パスタ』『おめでとうケーキ』で、飲み放題付きだった。発表にチケット価格と定員はなかった。段階記録は<a href=\"/news/eva-6060/\">2019年6月21日の記録</a>。</p>",
+   "<h4>콜라보 개요</h4><p>Linkbal / 마치콘 재팬은 2019년 도쿄에서 에반게리온 교류 행사를 두 차례 열어 7월 20일 이케부쿠로 에반게리온 술집 대관 ‘남자 금지! 에바콘 여자회 ver.’와 9월 8일 TefuTefu 에바콘 도쿄가 개최됐다. 후자는 이듬해 개봉 예정이던 신 에반게리온 극장판 기념 행사였고 과거 에바콘은 누적 약 3,000명이 참가했다.</p><h4>내용과 전개</h4><p>두 행사 모두 참가자 전원에게 에반게리온 노벨티가 주어졌고 팀 퀴즈에서 정답률이 높은 팀이 행사 한정 경품을 받았으며 선물은 회차마다 달랐다. 여자회는 음식·음료 무제한과 에바를 좋아하는 여자 친구 만들기가 중심이었고 에바콘 도쿄는 공통 관심사를 통해 이성을 만나는 취지로 다양한 교류 프로그램이 있었다.</p><h4>2019-08-16 | 에바콘 도쿄 발표, 9월 8일 TefuTefu 개최</h4><p>일본 각지에서 행사를 여는 Linkbal은 2019년 8월 16일 에바콘 도쿄를 발표했고 2019년 9월 8일 일요일 13:00~15:30 TefuTefu에서 개최됐으며 접수는 12:30부터였다. 대상은 20~39세 미혼 남녀, 참가비는 남성 6,900엔·여성 2,900엔 세금 포함, 정원 80명 예정으로 선착순 판매해 매진 시 종료됐다. 단계 기록은 <a href=\"/news/eva-6609/\">2019년 8월 16일 기록</a> 참조.</p><h4>2019-06-21 | 여자회 발표, 7월 20일 에반게리온 술집 대관</h4><p>에반게리온×마치콘 재팬 ‘남자 금지! 에바콘 여자회 ver.’는 2019년 6월 21일 금요일 발표돼 7월 20일 토요일 14:00~16:00, 접수 13:30 시작으로 기간 한정 에반게리온 술집을 완전 대관해 개최됐다. 장소는 도쿄도 도시마구 히가시이케부쿠로 1-29-4 나리타 빌딩 4층이었고 티켓은 마치콘 행사 페이지에서 구매했다. 남자 금지로 20세 이상 여성이라면 기혼·미혼·파트너 유무를 묻지 않고 참가할 수 있었다. 메뉴는 명대사와 명장면을 본뜬 이름으로 당일 제공 예정 일부는 ‘사도, 습래’ ‘사도 이타와사’ ‘겐도 콩 사쓰마아게’ ‘이카리 신지의 이카링 프라이’ ‘펜펜이 좋아하는 생선 프라이’ ‘아야나미 레이 파스타’ ‘축하 케이크’였고 음료 무제한이 포함됐다. 발표에 티켓 가격과 정원은 없었다. 단계 기록은 <a href=\"/news/eva-6060/\">2019년 6월 21일 기록</a> 참조.</p>",
+   "<h4>Resumen de la colaboración</h4><p>Linkbal / Machicon Japan celebró dos eventos sociales Evangelion en Tokio en 2019: la fiesta Eva Con solo para mujeres, con reserva privada en Evangelion Sakaba Ikebukuro el 20 de julio, y Eva Con Tokio en TefuTefu el 8 de septiembre, este último acto conmemorativo de Evangelion: 3.0+1.0, entonces prevista para el año siguiente. Los Eva Con anteriores sumaban unos 3.000 participantes.</p><h4>Contenido y despliegue</h4><p>En ambos eventos cada participante recibió un obsequio Evangelion y un concurso por equipos entregó premios exclusivos al equipo con mayor acierto, con regalos distintos en cada sesión. La fiesta de chicas giraba en torno a comida, bebidas ilimitadas y hacer amigas aficionadas a Evangelion; Eva Con Tokio giraba en torno a conocer personas del sexo opuesto mediante un interés común, con varios programas de interacción.</p><h4>2019-08-16 | Eva Con Tokio anunciado, celebrado el 8 de septiembre en TefuTefu</h4><p>Linkbal, organizadora de eventos en todo Japón, anunció Eva Con Tokio el 16 de agosto de 2019, celebrado el domingo 8 de septiembre de 2019, 13:00–15:30, en TefuTefu con recepción desde las 12:30. Era para solteros y solteras de 20 a 39 años, cuotas de 6.900 yenes para hombres y 2.900 para mujeres impuestos incluidos, aforo previsto de 80 y entradas por orden de llegada hasta agotar. Véase el <a href=\"/news/eva-6609/\">registro del 16 de agosto de 2019</a>.</p><h4>2019-06-21 | Fiesta de chicas anunciada, Evangelion Sakaba reservado el 20 de julio</h4><p>La colaboración Evangelion x Machicon Japan ¡Prohibidos los hombres! Eva Con versión fiesta de chicas se anunció el viernes 21 de junio de 2019 y fue el sábado 20 de julio, 14:00–16:00, recepción desde las 13:30, con el Evangelion Sakaba temporal reservado por completo en el edificio Narita 4F, 1-29-4 Higashi-Ikebukuro, Toshima, Tokio; las entradas se compraban en la página Machicon. No entraban hombres y cualquier mujer desde 20 años podía participar sin importar estado civil o pareja. El menú nombraba platos por frases y escenas famosas; parte de lo previsto incluía Ataque del Ángel, itawasa Ángel, satsuma-age de judías Gendo, fritura Ikari de Shinji, fritura de pescado favorita de Pen Pen, pasta de Rei Ayanami y Pastel Felicidades, con bebidas ilimitadas. El anuncio no indicaba precio ni aforo. Véase el <a href=\"/news/eva-6060/\">registro del 21 de junio de 2019</a>.</p>",
+   "<h4>Aperçu de la collaboration</h4><p>Linkbal / Machicon Japan a tenu deux événements sociaux Evangelion à Tokyo en 2019 : la soirée Eva Con réservée aux femmes, en privatisation à l’Evangelion Sakaba d’Ikebukuro le 20 juillet, et Eva Con Tokyo au TefuTefu le 8 septembre, ce dernier événement commémoratif d’Evangelion: 3.0+1.0, alors prévu l’année suivante. Les Eva Con précédents totalisaient environ 3 000 participants.</p><h4>Contenu et déploiement</h4><p>Lors des deux événements, chaque participant a reçu un cadeau Evangelion et un quiz par équipes a récompensé l’équipe au meilleur taux de bonnes réponses par des prix exclusifs, les cadeaux variant selon la session. La soirée entre filles tournait autour de la nourriture, des boissons à volonté et des amies aimant Evangelion ; Eva Con Tokyo visait à rencontrer des personnes du sexe opposé autour d’un intérêt commun, avec divers programmes d’échange.</p><h4>2019-08-16 | Eva Con Tokyo annoncé, tenu le 8 septembre au TefuTefu</h4><p>Linkbal, organisateur d’événements dans tout le Japon, a annoncé Eva Con Tokyo le 16 août 2019, tenu le dimanche 8 septembre 2019, 13 h 00–15 h 30, au TefuTefu avec accueil dès 12 h 30. Il s’adressait aux célibataires de 20 à 39 ans, tarifs 6 900 yens pour les hommes et 2 900 pour les femmes taxes incluses, capacité prévue de 80, billets premier arrivé jusqu’à épuisement. Voir le <a href=\"/news/eva-6609/\">compte rendu du 16 août 2019</a>.</p><h4>2019-06-21 | Soirée entre filles annoncée, Evangelion Sakaba privatisé le 20 juillet</h4><p>La collaboration Evangelion x Machicon Japan Interdit aux hommes ! Eva Con version soirée entre filles a été annoncée le vendredi 21 juin 2019 et s’est tenue le samedi 20 juillet, 14 h 00–16 h 00, accueil dès 13 h 30, le Sakaba temporaire entièrement privatisé au bâtiment Narita 4e, 1-29-4 Higashi-Ikebukuro, Toshima, Tokyo ; les billets s’achetaient sur la page Machicon. Les hommes n’étaient pas admis et toute femme dès 20 ans pouvait participer quels que soient statut marital ou partenaire. Le menu nommait les plats d’après répliques et scènes célèbres ; une partie prévue comprenait Attaque de l’Ange, itawasa Ange, satsuma-age aux haricots Gendo, friture Ikari de Shinji, friture de poisson préférée de Pen Pen, pâtes de Rei Ayanami et Gâteau Félicitations, boissons à volonté incluses. L’annonce n’indiquait ni prix ni capacité. Voir le <a href=\"/news/eva-6060/\">compte rendu du 21 juin 2019</a>.</p>"
   ],
   "alt": [
    "エヴァコン／街コン版主視覺，真嗣與真理",
@@ -127,6 +165,46 @@
    "참가자 노벨티와 한정 경품 이미지",
    "Imagen de obsequios para participantes y premios exclusivos",
    "Image des cadeaux participants et prix exclusifs"
+  ],
+  "gal3": [
+   "Eva Con女子會主視覺，葛城美里與赤木律子",
+   "Eva Con女子會主視覺，葛城美里與赤木律子",
+   "Eva Con女子会主视觉，葛城美里与赤木律子",
+   "Eva Con girls' party key visual with Misato Katsuragi and Ritsuko Akagi",
+   "エヴァコン女子会、葛城ミサトと赤木リツコのメインビジュアル",
+   "에바콘 여자회, 카츠라기 미사토와 아카기 리츠코 메인 비주얼",
+   "Visual Eva Con fiesta de chicas con Misato y Ritsuko",
+   "Visuel Eva Con soirée entre filles avec Misato et Ritsuko"
+  ],
+  "gal4": [
+   "福音戰士酒場招牌與碇源堂",
+   "福音戰士酒場招牌與碇源堂",
+   "福音战士酒场招牌与碇源堂",
+   "Evangelion Sakaba sign with Gendo Ikari",
+   "エヴァンゲリオン酒場看板と碇ゲンドウ",
+   "에반게리온 술집 간판과 이카리 겐도",
+   "Letrero Evangelion Sakaba con Gendo Ikari",
+   "Enseigne Evangelion Sakaba avec Gendo Ikari"
+  ],
+  "gal5": [
+   "往屆女子會參加者大合照",
+   "往屆女子會參加者大合照",
+   "往届女子会参加者大合照",
+   "Group photo of participants at a previous girls' party",
+   "前回女子会参加者の集合写真",
+   "이전 여자회 참가자 단체 사진",
+   "Foto de grupo de una fiesta de chicas anterior",
+   "Photo de groupe d'une soirée entre filles précédente"
+  ],
+  "gal6": [
+   "活動贈品與獎品，包括手提袋與杯",
+   "活動贈品與獎品，包括手提袋與杯",
+   "活动赠品与奖品，包括手提袋与杯",
+   "Event gifts and prizes including tote bag and tumbler",
+   "トートバッグとタンブラーなどイベント景品",
+   "토트백과 텀블러 등 행사 경품",
+   "Regalos y premios del evento con tote y vaso",
+   "Cadeaux et prix de l'événement avec tote et gobelet"
   ]
  }
 }
