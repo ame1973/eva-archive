@@ -1,83 +1,220 @@
 {
- "id": "eva-4940",
- "publishedAt": "2018-11-28",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/4940",
-   "label": "EVA INFO JP",
-   "publishedAt": "2018-11-28"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "池袋EVA STORE 12月舉行「Winter Gift Fair」及「Jewelry Fair」 Ikebukuro EVA Store Winter Gift Fair and Jewelry Fair in December 池袋エヴァストアにて、12月より「Winter Gift Fair」&「Jewelry Fair」開催♪|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/4940",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2018 年 11 月 28 日",
-   "2018 年 11 月 28 日",
-   "2018 年 11 月 28 日",
-   "28 Nov 2018",
-   "2018年11月28日",
-   "2018년 11월 28일",
-   "28 nov 2018",
-   "28 nov. 2018"
+  "id": "eva-4940",
+  "publishedAt": "2018-11-28",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2018-12-01",
+    "end": "2018-12-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/4940",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-11-28"
+    }
   ],
-  "t": [
-   "池袋EVA STORE 12月舉行「Winter Gift Fair」及「Jewelry Fair」",
-   "池袋EVA STORE 12月舉行「Winter Gift Fair」同「Jewelry Fair」",
-   "池袋EVA STORE 12月举行「Winter Gift Fair」及「Jewelry Fair」",
-   "Ikebukuro EVA Store Winter Gift Fair and Jewelry Fair in December",
-   "池袋エヴァストアで12月より「Winter Gift Fair」＆「Jewelry Fair」開催",
-   "이케부쿠로 에바 스토어 12월 「Winter Gift Fair」＆「Jewelry Fair」 개최",
-   "Winter Gift Fair y Jewelry Fair en diciembre en EVA Store Ikebukuro",
-   "Winter Gift Fair et Jewelry Fair en décembre chez EVA Store Ikebukuro"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE TOKYO-01於12月1至31日舉行Winter Gift Fair，同期舉行年度Jewelry Fair。",
-   "EVANGELION STORE TOKYO-01喺12月1至31日舉行Winter Gift Fair，同期舉行年度Jewelry Fair。",
-   "EVANGELION STORE TOKYO-01于12月1至31日举行Winter Gift Fair，同期举行年度Jewelry Fair。",
-   "Evangelion Store Tokyo-01 held its Winter Gift Fair 1–31 December alongside the annual Jewelry Fair.",
-   "EVANGELION STORE TOKYO-01で12月1日～31日にWinter Gift Fair、恒例のJewelry Fairも開催された。",
-   "에반게리온 스토어 TOKYO-01에서 12월 1~31일 Winter Gift Fair와 연례 Jewelry Fair가 열렸다.",
-   "Evangelion Store Tokyo-01 celebró su Winter Gift Fair del 1 al 31 de diciembre junto a la anual Jewelry Fair.",
-   "Evangelion Store Tokyo-01 a tenu sa Winter Gift Fair du 1er au 31 décembre, en parallèle de la Jewelry Fair annuelle."
+  "search": "EVANGELION STORE TOKYO-01 池袋 Winter Gift Fair Jewelry Fair 2018 E-No,Products THE KISS U-TREASURE by K.UNO 工房花唐草 腕時計 NERV ラッピングペーパー |cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e7826ab1b23af4d96fa9b590148d4e8c.webp",
+  "link": "https://www.eva-info.jp/4940",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2018 年 11 月 28 日",
+      "2018 年 11 月 28 日",
+      "2018 年 11 月 28 日",
+      "28 Nov 2018",
+      "2018年11月28日",
+      "2018년 11월 28일",
+      "28 nov 2018",
+      "28 nov. 2018"
+    ],
+    "t": [
+      "池袋EVA STORE 12月舉行「Winter Gift Fair」及「Jewelry Fair」",
+      "池袋EVA STORE 12月舉行「Winter Gift Fair」同「Jewelry Fair」",
+      "池袋EVA STORE 12月举行「Winter Gift Fair」及「Jewelry Fair」",
+      "Ikebukuro EVA Store Winter Gift Fair and Jewelry Fair in December",
+      "池袋エヴァストアで12月より「Winter Gift Fair」＆「Jewelry Fair」開催",
+      "이케부쿠로 에바 스토어 12월 「Winter Gift Fair」＆「Jewelry Fair」 개최",
+      "Winter Gift Fair y Jewelry Fair en diciembre en EVA Store Ikebukuro",
+      "Winter Gift Fair et Jewelry Fair en décembre chez EVA Store Ikebukuro"
+    ],
+    "short": [
+      "池袋 TOKYO-01 2018年12月1至31日 Winter Gift Fair，每滿2,000日圓送包裝紙；Jewelry Fair 2018 至12月25日。",
+      "池袋 TOKYO-01 2018年12月1至31日 Winter Gift Fair，每滿2,000日圓送包裝紙；Jewelry Fair 2018 至12月25日。",
+      "池袋 TOKYO-01 2018年12月1至31日 Winter Gift Fair，每满2,000日圆送包装纸；Jewelry Fair 2018 至12月25日。",
+      "Ikebukuro Tokyo-01 Winter Gift Fair, 1–31 December 2018, wrapping paper per ¥2,000 spent; Jewelry Fair 2018 to 25 December.",
+      "池袋TOKYO-01で2018年12月1日〜31日Winter Gift Fair、2,000円ごとにラッピングペーパー。Jewelry Fair 2018は12月25日まで。",
+      "이케부쿠로 도쿄-01에서 2018년 12월 1일~31일 Winter Gift Fair, 2,000엔마다 포장지 증정. Jewelry Fair 2018은 12월 25일까지.",
+      "Winter Gift Fair en Tokyo-01 Ikebukuro, 1–31 de diciembre de 2018, papel de envolver por cada 2.000 yenes; Jewelry Fair 2018 hasta el 25 de diciembre.",
+      "Winter Gift Fair chez Tokyo-01 Ikebukuro, 1er–31 décembre 2018, papier cadeau par tranche de 2 000 yens ; Jewelry Fair 2018 jusqu'au 25 décembre."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01（池袋）2018年12月1日（星期六）至31日（星期一）舉行「Winter Gift Fair」；年度「Jewelry Fair 2018」同期舉行，海報標示12月1日（星期六）至25日（星期二）。</p><h4>詳情</h4><p>Winter Gift Fair：期間內每結帳滿2,000日圓，隨機送包裝紙1張；第1彈2種設計12月1至14日（星期五）派發，第2彈2種12月15日（星期六）至31日派發。新商品「腕錶（NERV）」6,800日圓加稅，12月1日發售。聖誕商品同時熱賣：毛毯1,800日圓加稅、馬克杯2,000日圓加稅、證件套1,800日圓加稅、聖誕卡120日圓加稅；販售店舖為 EVANGELION STORE 網店、TOKYO-01 池袋店及箱根湯本えゔぁ屋。</p><h4>相關資訊</h4><p>Jewelry Fair 贈品均先到先得：購買 E-No,Products 商品送原創購物袋；購買 THE KISS 商品送原創束口袋；訂購 U-TREASURE by K.UNO 商品每件送原創布1塊；購買工房花唐草商品滿10,000日圓送原創小袋，購買該品牌商品並以限定包裝交付。海報稱備有新作及期間限定聖誕購物袋。圖片為示意，贈品與商品數量有限，售完即止，規格可能未預告變更。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01（池袋）2018年12月1日（星期六）至31日（星期一）舉行「Winter Gift Fair」；年度「Jewelry Fair 2018」同期舉行，海報標示12月1日（星期六）至25日（星期二）。</p><h4>詳情</h4><p>Winter Gift Fair：期間內每結帳滿2,000日圓，隨機送包裝紙1張；第1彈2種設計12月1至14日（星期五）派發，第2彈2種12月15日（星期六）至31日派發。新商品「腕錶（NERV）」6,800日圓加稅，12月1日發售。聖誕商品同時熱賣：毛毯1,800日圓加稅、馬克杯2,000日圓加稅、證件套1,800日圓加稅、聖誕卡120日圓加稅；販售店舖為 EVANGELION STORE 網店、TOKYO-01 池袋店及箱根湯本えゔぁ屋。</p><h4>相關資訊</h4><p>Jewelry Fair 贈品均先到先得：購買 E-No,Products 商品送原創購物袋；購買 THE KISS 商品送原創束口袋；訂購 U-TREASURE by K.UNO 商品每件送原創布1塊；購買工房花唐草商品滿10,000日圓送原創小袋，購買該品牌商品並以限定包裝交付。海報稱備有新作及期間限定聖誕購物袋。圖片為示意，贈品與商品數量有限，售完即止，規格可能未預告變更。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01（池袋）2018年12月1日（星期六）至31日（星期一）举行“Winter Gift Fair”；年度“Jewelry Fair 2018”同期举行，海报标示12月1日（星期六）至25日（星期二）。</p><h4>详情</h4><p>Winter Gift Fair：期间内每结帐满2,000日圆，随机送包装纸1张；第1弹2种设计12月1至14日（星期五）派发，第2弹2种12月15日（星期六）至31日派发。新商品“腕表（NERV）”6,800日圆加税，12月1日发售。圣诞商品同时热卖：毛毯1,800日圆加税、马克杯2,000日圆加税、证件套1,800日圆加税、圣诞卡120日圆加税；贩售店舖为 EVANGELION STORE 网店、TOKYO-01 池袋店及箱根汤本えゔぁ屋。</p><h4>相关信息</h4><p>Jewelry Fair 赠品均先到先得：购买 E-No,Products 商品送原创购物袋；购买 THE KISS 商品送原创束口袋；订购 U-TREASURE by K.UNO 商品每件送原创布1块；购买工房花唐草商品满10,000日圆送原创小袋，购买该品牌商品并以限定包装交付。海报称备有新作及期间限定圣诞购物袋。图片为示意，赠品与商品数量有限，售完即止，规格可能未预告变更。</p>",
+      "<h4>Overview</h4><p>Evangelion Store Tokyo-01 in Ikebukuro ran Winter Gift Fair from Saturday 1 to Monday 31 December 2018; the annual Jewelry Fair 2018 ran alongside, its poster giving Saturday 1 to Tuesday 25 December.</p><h4>Details</h4><p>Winter Gift Fair: one random wrapping-paper sheet for every ¥2,000 spent; first set of two designs from 1 to Friday 14 December, second set of two from Saturday 15 to 31 December. New NERV wristwatch ¥6,800 plus tax, released 1 December. Christmas items on sale: blanket ¥1,800 plus tax, mug ¥2,000 plus tax, pass case ¥1,800 plus tax, Christmas card ¥120 plus tax; sold at the Evangelion Store online shop, Tokyo-01 Ikebukuro and Hakone-Yumoto Eva-ya.</p><h4>Related</h4><p>Jewelry Fair gifts, all first-come: original shopper bag with E-No,Products purchases; original drawstring pouch with THE KISS purchases; one original cloth per U-Treasure by K.Uno item ordered; original pouch for Kobo Karakusa purchases of ¥10,000 or more, and limited wrapping for that brand's purchases. The poster promised new items and period-limited Christmas shoppers. Images were illustrative; gifts and goods were limited and specifications could change without notice.</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01（池袋）で2018年12月1日（土）〜31日（月）に「Winter Gift Fair」を開催。恒例「Jewelry Fair 2018」も同時開催され、ポスターには12月1日（土）〜25日（火）と記された。</p><h4>詳細</h4><p>Winter Gift Fair：期間中お会計2,000円ごとにラッピングペーパーをランダムで1枚プレゼント。第1弾2種は12月1日〜14日（金）、第2弾2種は12月15日（土）〜31日。新商品「腕時計（NERV）」6,800円＋税、12月1日発売。クリスマスアイテムも好評発売中：ブランケット1,800円＋税、マグカップ2,000円＋税、パスケース1,800円＋税、クリスマスカード120円＋税。取扱いはEVANGELION STORE通販、TOKYO-01池袋店、箱根湯本えゔぁ屋。</p><h4>関連情報</h4><p>Jewelry Fair特典はいずれも先着：E-No,Products購入でオリジナルショッパー、THE KISS購入でオリジナル巾着、U-TREASURE by K.UNO注文1点につきオリジナルクロス1枚、工房花唐草1万円以上購入でオリジナルポーチ、同ブランド購入で限定ラッピング。ポスターでは新作や期間限定Xmasショッパーを用意と案内。画像はイメージで、特典・商品は数量限定、仕様は予告なく変更の場合があった。</p>",
+      "<h4>개요</h4><p>이케부쿠로 에반게리온 스토어 도쿄-01에서 2018년 12월 1일(토)~31일(월) 「Winter Gift Fair」를 개최했고, 연례 「Jewelry Fair 2018」도 함께 열렸으며 포스터에는 12월 1일(토)~25일(화)로 표기됐다.</p><h4>상세</h4><p>Winter Gift Fair: 기간 중 결제 2,000엔마다 포장지를 무작위로 1장 증정했다. 1탄 2종은 12월 1일~14일(금), 2탄 2종은 12월 15일(토)~31일. 신상품 「손목시계(NERV)」 6,800엔+세금, 12월 1일 발매. 크리스마스 상품도 판매 중이었다: 담요 1,800엔+세금, 머그컵 2,000엔+세금, 패스 케이스 1,800엔+세금, 크리스마스 카드 120엔+세금. 취급점은 에반게리온 스토어 통신판매, 도쿄-01 이케부쿠로점, 하코네유모토 에바야였다.</p><h4>관련 정보</h4><p>Jewelry Fair 특전은 모두 선착순이었다: E-No,Products 구매 시 오리지널 쇼퍼백, THE KISS 구매 시 오리지널 복주머니, U-TREASURE by K.UNO 주문 1점당 오리지널 천 1장, 공방 카라쿠사 10,000엔 이상 구매 시 오리지널 파우치와 해당 브랜드 구매 시 한정 포장. 포스터는 신작과 기간 한정 크리스마스 쇼퍼를 준비했다고 안내했다. 이미지는 예시이며 특전·상품 수량은 한정됐고 사양은 예고 없이 바뀔 수 있었다.</p>",
+      "<h4>Resumen</h4><p>Evangelion Store Tokyo-01, en Ikebukuro, celebró Winter Gift Fair del sábado 1 al lunes 31 de diciembre de 2018; la anual Jewelry Fair 2018 se celebró a la vez, con cartel del sábado 1 al martes 25 de diciembre.</p><h4>Detalles</h4><p>Winter Gift Fair: una hoja aleatoria de papel de envolver por cada 2.000 yenes de compra; primera serie de dos diseños del 1 al viernes 14 de diciembre, segunda serie de dos del sábado 15 al 31. Nuevo reloj de pulsera NERV, 6.800 yenes más impuestos, lanzado el 1 de diciembre. Artículos navideños a la venta: manta 1.800 yenes más impuestos, taza 2.000 más impuestos, tarjetero 1.800 más impuestos, tarjeta navideña 120 más impuestos; vendidos en Evangelion Store en línea, Tokyo-01 Ikebukuro y Eva-ya de Hakone-Yumoto.</p><h4>Relacionado</h4><p>Regalos Jewelry Fair, todos por orden de llegada: bolsa original con compras E-No,Products; bolsita original con THE KISS; un paño original por cada artículo U-Treasure by K.Uno pedido; neceser original por compras Kobo Karakusa de 10.000 yenes o más y envoltorio limitado para esa marca. El cartel anunciaba novedades y bolsas navideñas por tiempo limitado. Imágenes ilustrativas; regalos y productos limitados y especificaciones sujetas a cambio sin aviso.</p>",
+      "<h4>Aperçu</h4><p>Evangelion Store Tokyo-01, à Ikebukuro, a organisé Winter Gift Fair du samedi 1er au lundi 31 décembre 2018 ; la Jewelry Fair 2018 annuelle s'est tenue en parallèle, son affiche indiquant du samedi 1er au mardi 25 décembre.</p><h4>Détails</h4><p>Winter Gift Fair : une feuille de papier cadeau aléatoire par tranche de 2 000 yens ; première série de deux motifs du 1er au vendredi 14 décembre, seconde série de deux du samedi 15 au 31. Nouvelle montre-bracelet NERV, 6 800 yens plus taxes, sortie le 1er décembre. Articles de Noël en vente : couverture 1 800 yens plus taxes, mug 2 000 plus taxes, porte-cartes 1 800 plus taxes, carte de Noël 120 plus taxes ; vendus chez Evangelion Store en ligne, Tokyo-01 Ikebukuro et Eva-ya de Hakone-Yumoto.</p><h4>Liens</h4><p>Cadeaux Jewelry Fair, tous dans la limite des stocks : sac original pour les achats E-No,Products ; pochette originale pour THE KISS ; un tissu original par article U-Treasure by K.Uno commandé ; trousse originale dès 10 000 yens d'achats Kobo Karakusa et emballage limité pour cette marque. L'affiche annonçait nouveautés et sacs de Noël en édition limitée. Images illustratives ; cadeaux et produits limités, spécifications modifiables sans préavis.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE TOKYO-01於12月1至31日舉行Winter Gift Fair，同期舉行年度Jewelry Fair。",
+      "EVANGELION STORE TOKYO-01喺12月1至31日舉行Winter Gift Fair，同期舉行年度Jewelry Fair。",
+      "EVANGELION STORE TOKYO-01于12月1至31日举行Winter Gift Fair，同期举行年度Jewelry Fair。",
+      "Evangelion Store Tokyo-01 held its Winter Gift Fair 1–31 December alongside the annual Jewelry Fair.",
+      "EVANGELION STORE TOKYO-01で12月1日～31日にWinter Gift Fair、恒例のJewelry Fairも開催された。",
+      "에반게리온 스토어 TOKYO-01에서 12월 1~31일 Winter Gift Fair와 연례 Jewelry Fair가 열렸다.",
+      "Evangelion Store Tokyo-01 celebró su Winter Gift Fair del 1 al 31 de diciembre junto a la anual Jewelry Fair.",
+      "Evangelion Store Tokyo-01 a tenu sa Winter Gift Fair du 1er au 31 décembre, en parallèle de la Jewelry Fair annuelle."
+    ],
+    "p1": [
+      "Winter Gift Fair：2018-12-01 至 12-31",
+      "Winter Gift Fair：2018-12-01 至 12-31",
+      "Winter Gift Fair：2018-12-01 至 12-31",
+      "Winter Gift Fair: 1–31 Dec 2018",
+      "Winter Gift Fair：2018-12-01〜12-31",
+      "Winter Gift Fair: 2018-12-01~12-31",
+      "Winter Gift Fair: 1–31 dic 2018",
+      "Winter Gift Fair : 1er–31 déc. 2018"
+    ],
+    "p2": [
+      "Jewelry Fair 2018：2018-12-01 至 12-25",
+      "Jewelry Fair 2018：2018-12-01 至 12-25",
+      "Jewelry Fair 2018：2018-12-01 至 12-25",
+      "Jewelry Fair 2018: 1–25 Dec 2018",
+      "Jewelry Fair 2018：2018-12-01〜12-25",
+      "Jewelry Fair 2018: 2018-12-01~12-25",
+      "Jewelry Fair 2018: 1–25 dic 2018",
+      "Jewelry Fair 2018 : 1er–25 déc. 2018"
+    ],
+    "gal1": [
+      "第1彈包裝紙2種設計",
+      "第1彈包裝紙2種設計",
+      "第1弹包装纸2种设计",
+      "First set of two wrapping-paper designs",
+      "第1弾ラッピングペーパー2種",
+      "1탄 포장지 2종 디자인",
+      "Primera serie de dos diseños de papel de envolver",
+      "Première série de deux motifs de papier cadeau"
+    ],
+    "gal2": [
+      "第2彈包裝紙2種設計",
+      "第2彈包裝紙2種設計",
+      "第2弹包装纸2种设计",
+      "Second set of two wrapping-paper designs",
+      "第2弾ラッピングペーパー2種",
+      "2탄 포장지 2종 디자인",
+      "Segunda serie de dos diseños de papel de envolver",
+      "Seconde série de deux motifs de papier cadeau"
+    ],
+    "gal3": [
+      "腕錶（NERV）",
+      "腕錶（NERV）",
+      "腕表（NERV）",
+      "NERV wristwatch",
+      "腕時計（NERV）",
+      "손목시계(NERV)",
+      "Reloj de pulsera NERV",
+      "Montre-bracelet NERV"
+    ],
+    "gal4": [
+      "聖誕插圖毛毯：麗與明日香",
+      "聖誕插圖毛毯：麗與明日香",
+      "圣诞插图毛毯：丽与明日香",
+      "Christmas illustration blanket with Rei and Asuka",
+      "クリスマスイラストブランケット：レイとアスカ",
+      "크리스마스 일러스트 담요: 레이와 아스카",
+      "Manta con ilustración navideña de Rei y Asuka",
+      "Couverture illustration de Noël avec Rei et Asuka"
+    ],
+    "gal5": [
+      "聖誕插圖馬克杯：麗與明日香",
+      "聖誕插圖馬克杯：麗與明日香",
+      "圣诞插图马克杯：丽与明日香",
+      "Christmas illustration mug with Rei and Asuka",
+      "クリスマスイラストマグカップ：レイとアスカ",
+      "크리스마스 일러스트 머그컵: 레이와 아스카",
+      "Taza con ilustración navideña de Rei y Asuka",
+      "Mug illustration de Noël avec Rei et Asuka"
+    ],
+    "gal6": [
+      "聖誕插圖證件套：麗與明日香",
+      "聖誕插圖證件套：麗與明日香",
+      "圣诞插图证件套：丽与明日香",
+      "Christmas illustration pass case with Rei and Asuka",
+      "クリスマスイラストパスケース：レイとアスカ",
+      "크리스마스 일러스트 패스 케이스: 레이와 아스카",
+      "Tarjetero con ilustración navideña de Rei y Asuka",
+      "Porte-cartes illustration de Noël avec Rei et Asuka"
+    ],
+    "gal7": [
+      "聖誕卡：麗與明日香",
+      "聖誕卡：麗與明日香",
+      "圣诞卡：丽与明日香",
+      "Christmas card with Rei and Asuka",
+      "クリスマスカード：レイとアスカ",
+      "크리스마스 카드: 레이와 아스카",
+      "Tarjeta navideña con Rei y Asuka",
+      "Carte de Noël avec Rei et Asuka"
+    ],
+    "gal8": [
+      "Jewelry Fair 2018 海報，12月1至25日",
+      "Jewelry Fair 2018 海報，12月1至25日",
+      "Jewelry Fair 2018 海报，12月1至25日",
+      "Jewelry Fair 2018 poster, 1–25 December",
+      "Jewelry Fair 2018ポスター、12月1日〜25日",
+      "Jewelry Fair 2018 포스터, 12월 1일~25일",
+      "Cartel Jewelry Fair 2018, 1–25 de diciembre",
+      "Affiche Jewelry Fair 2018, 1er–25 décembre"
+    ]
+  },
+  "related": [
+    "eva-4918",
+    "collab:b207",
+    "collab:b210"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01於12月1至31日舉行Winter Gift Fair，同期舉行年度Jewelry Fair。</p><h4>詳情</h4><p>每購物滿2,000日圓隨機送包裝紙1張，12月1至14日與15至31日設計各2種。新品NERV腕錶6,800日圓加稅12月1日發售，聖誕毛毯、馬克杯、證件套、聖誕卡亦熱賣。Jewelry Fair贈品：E-No,Products購物送原創購物袋、THE KISS送束口袋、U-TREASURE by K.UNO每訂1件送原創布、工房花唐草滿10,000日圓送小袋並享限定包裝，均先到先得。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01喺12月1至31日舉行Winter Gift Fair，同期舉行年度Jewelry Fair。</p><h4>詳情</h4><p>每購物滿2,000日圓隨機送包裝紙1張，12月1至14日同15至31日設計各2種。新品NERV腕錶6,800日圓加稅12月1日發售，聖誕毛毯、馬克杯、證件套、聖誕卡亦熱賣。Jewelry Fair贈品：E-No,Products購物送原創購物袋、THE KISS送束口袋、U-TREASURE by K.UNO每訂1件送原創布、工房花唐草滿10,000日圓送小袋並享限定包裝，均先到先得。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01于12月1至31日举行Winter Gift Fair，同期举行年度Jewelry Fair。</p><h4>详情</h4><p>每购物满2,000日元随机送包装纸1张，12月1至14日与15至31日设计各2种。新品NERV腕表6,800日元加税12月1日发售，圣诞毛毯、马克杯、证件套、圣诞卡亦热卖。Jewelry Fair赠品：E-No,Products购物送原创购物袋、THE KISS送束口袋、U-TREASURE by K.UNO每订1件送原创布、工房花唐草满10,000日元送小袋并享限定包装，均先到先得。</p>",
-   "<h4>Overview</h4><p>Evangelion Store Tokyo-01 held its Winter Gift Fair 1–31 December alongside the annual Jewelry Fair.</p><h4>Details</h4><p>Every ¥2,000 spent earned a random wrapping-paper sheet, with two designs each for 1–14 and 15–31 December. A NERV wristwatch (¥6,800 plus tax) launched 1 December alongside Christmas blanket, mug, pass case and card. Jewelry Fair gifts: original shopper with E-No,Products, pouch with THE KISS, cloth per U-TREASURE by K.UNO order, and pouch plus limited wrapping for ¥10,000-plus at Kobo Hanakarakusa, while stocks lasted.</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01で12月1日～31日にWinter Gift Fair、恒例のJewelry Fairも開催された。</p><h4>詳細</h4><p>2,000円ごとにラッピングペーパーをランダムで1枚、12月1～14日と15～31日で各2種。新商品「腕時計（NERV）」6,800円＋税が12月1日発売、クリスマスアイテムも好評。Jewelry Fair特典はE-No,Productsでショッパー、THE KISSで巾着、U-TREASURE by K.UNO注文1点ごとにクロス、工房花唐草1万円以上でポーチと限定ラッピング、いずれも先着。</p>",
-   "<h4>개요</h4><p>에반게리온 스토어 TOKYO-01에서 12월 1~31일 Winter Gift Fair와 연례 Jewelry Fair가 열렸다.</p><h4>상세</h4><p>2,000엔마다 래핑 페이퍼 1장 무작위, 12월 1~14일과 15~31일 각 2종. 신상품 「손목시계(NERV)」 6,800엔+세금이 12월 1일 발매, 크리스마스 아이템도 호평. Jewelry Fair 특전은 E-No,Products 쇼퍼, THE KISS 파우치, U-TREASURE by K.UNO 주문 1점마다 클로스, 공방 하나카라쿠사 1만 엔 이상 파우치와 한정 포장, 모두 선착순.</p>",
-   "<h4>Resumen</h4><p>Evangelion Store Tokyo-01 celebró su Winter Gift Fair del 1 al 31 de diciembre junto a la anual Jewelry Fair.</p><h4>Detalles</h4><p>Cada 2.000 yenes daban una hoja de papel de regalo aleatoria, dos diseños del 1–14 y del 15–31 de diciembre. Reloj NERV (6.800 yenes más impuestos) el 1 de diciembre, junto a manta, taza, portatarjetas y tarjeta navideños. Regalos Jewelry Fair: bolsa con E-No,Products, bolsita con THE KISS, paño por pedido U-TREASURE by K.UNO, y neceser más envoltorio limitado por 10.000 yenes o más en Kobo Hanakarakusa, hasta agotar existencias.</p>",
-   "<h4>Aperçu</h4><p>Evangelion Store Tokyo-01 a tenu sa Winter Gift Fair du 1er au 31 décembre, en parallèle de la Jewelry Fair annuelle.</p><h4>Détails</h4><p>Chaque tranche de 2 000 yens donnait une feuille de papier cadeau aléatoire, deux designs du 1er–14 et du 15–31 décembre. Montre NERV (6 800 yens hors taxe) le 1er décembre, avec plaid, mug, porte-cartes et carte de Noël. Cadeaux Jewelry Fair : sac avec E-No,Products, pochon avec THE KISS, chiffon par commande U-TREASURE by K.UNO, trousse et emballage limité dès 10 000 yens chez Kobo Hanakarakusa, dans la limite des stocks.</p>"
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f5a891b0c61058dea3e068bd59402649.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9555054a7eaa1e3dfa141d95848bb7ab.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b5ed7ab694ce354197667bd144f2b950.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b89bd50556d3f100e1d21e1259cca5f5.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3aa6add34255e09d365717a3b94efce7.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-91a43f46ec4f6077ab4ee409c71ee8c5.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7d648a49a15048263f365b6e9d22e492.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0c16846652a8d392a938e355ee7c387b.webp",
+      "altKey": "gal8"
+    }
   ],
-  "d": [
-   "EVANGELION STORE TOKYO-01於12月1至31日舉行Winter Gift Fair，同期舉行年度Jewelry Fair。",
-   "EVANGELION STORE TOKYO-01喺12月1至31日舉行Winter Gift Fair，同期舉行年度Jewelry Fair。",
-   "EVANGELION STORE TOKYO-01于12月1至31日举行Winter Gift Fair，同期举行年度Jewelry Fair。",
-   "Evangelion Store Tokyo-01 held its Winter Gift Fair 1–31 December alongside the annual Jewelry Fair.",
-   "EVANGELION STORE TOKYO-01で12月1日～31日にWinter Gift Fair、恒例のJewelry Fairも開催された。",
-   "에반게리온 스토어 TOKYO-01에서 12월 1~31일 Winter Gift Fair와 연례 Jewelry Fair가 열렸다.",
-   "Evangelion Store Tokyo-01 celebró su Winter Gift Fair del 1 al 31 de diciembre junto a la anual Jewelry Fair.",
-   "Evangelion Store Tokyo-01 a tenu sa Winter Gift Fair du 1er au 31 décembre, en parallèle de la Jewelry Fair annuelle."
-  ],
-  "p1": [
-   "日期／期間：2018-11-28",
-   "日期／期間：2018-11-28",
-   "日期／期间：2018-11-28",
-   "Date / Period: 2018-11-28",
-   "日付・期間：2018-11-28",
-   "날짜·기간：2018-11-28",
-   "Fecha / periodo: 2018-11-28",
-   "Date / période: 2018-11-28"
-  ]
- }
+  "coverage": {
+    "sourceImages": 9,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-28"
 }

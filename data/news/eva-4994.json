@@ -1,83 +1,151 @@
 {
- "id": "eva-4994",
- "publishedAt": "2018-12-12",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/4994",
-   "label": "EVA INFO JP",
-   "publishedAt": "2018-12-12"
-  }
- ],
- "category": "food",
- "regions": [
-  "jp"
- ],
- "search": "池袋P'PARCO發售CharaCre!聯動可麗餅 CharaCre! Collaboration Crêpes at Ikebukuro P'PARCO 池袋P'PARCOにてキャラクレ！コラボクレープ販売！！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/4994",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2018 年 12 月 12 日",
-   "2018 年 12 月 12 日",
-   "2018 年 12 月 12 日",
-   "12 Dec 2018",
-   "2018年12月12日",
-   "2018년 12월 12일",
-   "12 dic 2018",
-   "12 déc. 2018"
+  "id": "eva-4994",
+  "publishedAt": "2018-12-12",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2018-12-13",
+    "end": "2018-12-16"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/4994",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-12-12"
+    }
   ],
-  "t": [
-   "池袋P'PARCO發售CharaCre!聯動可麗餅",
-   "池袋P'PARCO發售CharaCre!聯動可麗餅",
-   "池袋P'PARCO发售CharaCre!联动可丽饼",
-   "CharaCre! Collaboration Crêpes at Ikebukuro P'PARCO",
-   "池袋P'PARCOにてキャラクレ！コラボクレープ販売",
-   "이케부쿠로 P'PARCO에서 캬라크레! 콜라보 크레페 판매",
-   "Crêpes de colaboración CharaCre! en Ikebukuro P'PARCO",
-   "Crêpes en collaboration CharaCre! à Ikebukuro P'PARCO"
+  "category": "food",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "「CharaCre! meets EVANGELION」聯動可麗餅12月13至16日於池袋P'PARCO入口廣場發售。",
-   "「CharaCre! meets EVANGELION」聯動可麗餅12月13至16日喺池袋P'PARCO入口廣場發售。",
-   "「CharaCre! meets EVANGELION」联动可丽饼12月13至16日于池袋P'PARCO入口广场发售。",
-   "CharaCre! meets Evangelion collaboration crêpes were sold 13–16 December at the Ikebukuro P'PARCO entrance plaza.",
-   "「キャラクレ！meets EVANGELION」コラボクレープが12月13日～16日に池袋P'PARCO入口広場で販売された。",
-   "「캬라크레! meets EVANGELION」 콜라보 크레페가 12월 13~16일 이케부쿠로 P'PARCO 입구 광장에서 판매됐다.",
-   "Las crêpes CharaCre! meets Evangelion se vendieron del 13 al 16 de diciembre en la plaza de entrada de Ikebukuro P'PARCO.",
-   "Les crêpes CharaCre! meets Evangelion ont été vendues du 13 au 16 décembre sur le parvis d'Ikebukuro P'PARCO."
+  "search": "キャラクレ CharaCre meets EVANGELION コラボクレープ 聯動可麗餅 池袋 P'PARCO Ikebukuro 初號機 ポストカード 明信片|cat.news",
+  "image": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6c478f8c0d7968542f818a6743a5d16d.webp",
+  "link": "https://www.eva-info.jp/4994",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2018 年 12 月 12 日",
+      "2018 年 12 月 12 日",
+      "2018 年 12 月 12 日",
+      "12 Dec 2018",
+      "2018年12月12日",
+      "2018년 12월 12일",
+      "12 dic 2018",
+      "12 déc. 2018"
+    ],
+    "t": [
+      "池袋P'PARCO發售CharaCre!聯動可麗餅，2018年12月13至16日",
+      "池袋P'PARCO發售CharaCre!聯動可麗餅，2018年12月13至16日",
+      "池袋P'PARCO发售CharaCre!联动可丽饼，2018年12月13至16日",
+      "CharaCre! collaboration crêpes at Ikebukuro P'PARCO, 13–16 December 2018",
+      "池袋P'PARCOにてキャラクレ！コラボクレープ販売、2018年12月13日〜16日",
+      "이케부쿠로 P'PARCO 캬라크레! 콜라보 크레페 판매, 2018년 12월 13~16일",
+      "Crêpes CharaCre! en Ikebukuro P'PARCO, 13–16 de diciembre de 2018",
+      "Crêpes CharaCre! à Ikebukuro P'PARCO, 13–16 décembre 2018"
+    ],
+    "short": [
+      "「CharaCre! meets EVANGELION」初號機聯動可麗餅2018年12月13至16日於池袋P'PARCO入口廣場發售，850日圓含稅，隨機送原創明信片1張（全3種）。",
+      "「CharaCre! meets EVANGELION」初號機聯動可麗餅2018年12月13至16日於池袋P'PARCO入口廣場發售，850日圓含稅，隨機送原創明信片1張（全3種）。",
+      "“CharaCre! meets EVANGELION”初号机联动可丽饼2018年12月13至16日于池袋P'PARCO入口广场发售，850日圆含税，随机送原创明信片1张（全3种）。",
+      "The CharaCre! meets Evangelion Unit-01 crêpe was sold 13–16 December 2018 at the Ikebukuro P'PARCO entrance plaza for ¥850 tax included, with one random original postcard of three designs.",
+      "「キャラクレ！meets EVANGELION」初号機コラボクレープが2018年12月13日〜16日に池袋P'PARCO入口広場で販売され、850円（税込）、オリジナルポストカード全3種からランダム1枚が贈られた。",
+      "'캬라크레! meets EVANGELION' 초호기 콜라보 크레페가 2018년 12월 13~16일 이케부쿠로 P'PARCO 입구 광장에서 판매됐고, 850엔(세금 포함), 오리지널 엽서 전 3종 중 무작위 1장이 증정됐다.",
+      "La crêpe Unidad-01 CharaCre! meets Evangelion se vendió del 13 al 16 de diciembre de 2018 en la plaza de entrada de Ikebukuro P'PARCO por 850 yenes con impuestos, con una postal original aleatoria de tres diseños.",
+      "La crêpe Unité-01 CharaCre! meets Evangelion a été vendue du 13 au 16 décembre 2018 sur le parvis d'Ikebukuro P'PARCO pour 850 yens taxes comprises, avec une carte postale originale aléatoire parmi trois designs."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 於2018年12月12日（星期三）公布，「CharaCre! meets EVANGELION」（キャラクレ！meets EVANGELION）聯動可麗餅發售決定，於 EVANGELION STORE TOKYO-01 所在的池袋 P'PARCO 入口廣場販售。販售期2018年12月13日（星期四）至16日（星期日），營業時間11:00至21:00。</p><h4>詳情</h4><p>商品為「初號機 CharaCre!」可麗餅，850日圓含稅；圖示頂部有初號機威化飾片、深色醬料與奇異果片。購買可麗餅隨機贈原創明信片1張，全3種（Q版角色設計）。舉辦地點：東京都豐島區東池袋1-50-35 池袋 P'PARCO 入口廣場，池袋站東口步行1分鐘。圖片為示意，實際商品可能不同；特典與商品數量有限，售完即止，規格內容可能未預告變更。原文未列成分、過敏原或保存方式。</p><h4>相關資訊</h4><p>官方公告：<a href=\"https://www.eva-info.jp/4994\">EVA INFO</a>；原文連結 evastore2.jp/news/2018/12/entry_1526/。</p>",
+      "<h4>概要</h4><p>EVA INFO 於2018年12月12日（星期三）公布，「CharaCre! meets EVANGELION」（キャラクレ！meets EVANGELION）聯動可麗餅發售決定，於 EVANGELION STORE TOKYO-01 所在的池袋 P'PARCO 入口廣場販售。販售期2018年12月13日（星期四）至16日（星期日），營業時間11:00至21:00。</p><h4>詳情</h4><p>商品為「初號機 CharaCre!」可麗餅，850日圓含稅；圖示頂部有初號機威化飾片、深色醬料與奇異果片。購買可麗餅隨機贈原創明信片1張，全3種（Q版角色設計）。舉辦地點：東京都豐島區東池袋1-50-35 池袋 P'PARCO 入口廣場，池袋站東口步行1分鐘。圖片為示意，實際商品可能不同；特典與商品數量有限，售完即止，規格內容可能未預告變更。原文未列成分、過敏原或保存方式。</p><h4>相關資訊</h4><p>官方公告：<a href=\"https://www.eva-info.jp/4994\">EVA INFO</a>；原文連結 evastore2.jp/news/2018/12/entry_1526/。</p>",
+      "<h4>概要</h4><p>EVA INFO 于2018年12月12日（星期三）公布，“CharaCre! meets EVANGELION”（キャラクレ！meets EVANGELION）联动可丽饼发售决定，于 EVANGELION STORE TOKYO-01 所在的池袋 P'PARCO 入口广场贩售。贩售期2018年12月13日（星期四）至16日（星期日），营业时间11:00至21:00。</p><h4>详情</h4><p>商品为“初号机 CharaCre!”可丽饼，850日圆含税；图示顶部有初号机威化饰片、深色酱料与奇异果片。购买可丽饼随机赠原创明信片1张，全3种（Q版角色设计）。举办地点：东京都丰岛区东池袋1-50-35 池袋 P'PARCO 入口广场，池袋站东口步行1分钟。图片为示意，实际商品可能不同；特典与商品数量有限，售完即止，规格内容可能未预告变更。原文未列成分、过敏原或保存方式。</p><h4>相关信息</h4><p>官方公告：<a href=\"https://www.eva-info.jp/4994\">EVA INFO</a>；原文连结 evastore2.jp/news/2018/12/entry_1526/。</p>",
+      "<h4>Overview</h4><p>EVA INFO announced on Wednesday 12 December 2018 that CharaCre! meets Evangelion collaboration crêpes would be sold at the entrance plaza of Ikebukuro P'PARCO, home of Evangelion Store Tokyo-01, from Thursday 13 to Sunday 16 December 2018, 11:00–21:00.</p><h4>Details</h4><p>The item was the Unit-01 CharaCre! crêpe, ¥850 tax included; photos show a Unit-01 wafer topper, dark sauce and kiwi slices. Buying a crêpe earned one random original postcard, three chibi-character designs in all. Venue: Ikebukuro P'PARCO entrance plaza, 1-50-35 Higashi-Ikebukuro, Toshima City, Tokyo, one minute on foot from Ikebukuro Station east exit. Images were illustrative and could differ; quantities limited while stocks lasted, specifications could change without notice. Ingredients, allergens and storage were not listed.</p><h4>Related</h4><p>Official announcement: <a href=\"https://www.eva-info.jp/4994\">EVA INFO</a>; linked page evastore2.jp/news/2018/12/entry_1526/.</p>",
+      "<h4>概要</h4><p>EVA INFOが2018年12月12日（水）に発表。「キャラクレ！meets EVANGELION」コラボクレープの発売が決定し、EVANGELION STORE TOKYO-01のある池袋P'PARCO入口広場で販売された。販売期間2018年12月13日（木）〜16日（日）、営業時間11:00〜21:00だった。</p><h4>詳細</h4><p>商品は「初号機キャラクレ！」クレープ、850円（税込）；写真では初号機ウエハース飾り、濃いソース、キウイがのっていた。クレープ購入でオリジナルポストカード全3種（ちびキャラデザイン）からランダム1枚が贈られた。開催場所：東京都豊島区東池袋1-50-35 池袋P'PARCO入口広場、池袋駅東口から徒歩1分。画像はイメージで実際の商品と異なる場合があり、特典・商品は数量限定でなくなり次第終了、仕様・内容は予告なく変更される場合があった。原材料・アレルゲン・保存方法は未掲載だった。</p><h4>関連情報</h4><p>公式発表：<a href=\"https://www.eva-info.jp/4994\">EVA INFO</a>；リンク先evastore2.jp/news/2018/12/entry_1526/。</p>",
+      "<h4>개요</h4><p>EVA INFO가 2018년 12월 12일(수)에 발표했다. '캬라크레! meets EVANGELION' 콜라보 크레페 발매가 결정돼 에반게리온 스토어 TOKYO-01이 있는 이케부쿠로 P'PARCO 입구 광장에서 판매됐다. 판매 기간 2018년 12월 13일(목)~16일(일), 영업시간 11:00~21:00이었다.</p><h4>상세</h4><p>상품은 '초호기 캬라크레!' 크레페, 850엔(세금 포함); 사진에는 초호기 웨이퍼 장식, 진한 소스, 키위가 올라가 있었다. 크레페 구매 시 오리지널 엽서 전 3종(치비 캐릭터 디자인) 중 무작위 1장이 증정됐다. 개최 장소: 도쿄도 도시마구 히가시이케부쿠로 1-50-35 이케부쿠로 P'PARCO 입구 광장, 이케부쿠로역 동쪽 출구에서 도보 1분. 이미지는 예시로 실제 상품과 다를 수 있었고, 특전·상품은 수량 한정으로 소진 시 종료, 사양·내용은 예고 없이 변경될 수 있었다. 원재료·알레르겐·보관 방법은 게재되지 않았다.</p><h4>관련 정보</h4><p>공식 발표: <a href=\"https://www.eva-info.jp/4994\">EVA INFO</a>; 링크 evastore2.jp/news/2018/12/entry_1526/.</p>",
+      "<h4>Resumen</h4><p>EVA INFO anunció el miércoles 12 de diciembre de 2018 que las crêpes CharaCre! meets Evangelion se venderían en la plaza de entrada de Ikebukuro P'PARCO, sede de Evangelion Store Tokyo-01, del jueves 13 al domingo 16 de diciembre de 2018, 11:00–21:00.</p><h4>Detalles</h4><p>El artículo era la crêpe Unidad-01 CharaCre!, 850 yenes con impuestos; las fotos muestran oblea de la Unidad-01, salsa oscura y kiwi. Comprar una crêpe daba una postal original aleatoria, tres diseños chibi en total. Lugar: plaza de entrada de Ikebukuro P'PARCO, 1-50-35 Higashi-Ikebukuro, Toshima, Tokio, a un minuto a pie de la salida este de la estación de Ikebukuro. Imágenes ilustrativas que podían diferir; cantidades limitadas hasta agotar existencias, especificaciones sujetas a cambio sin aviso. Ingredientes, alérgenos y conservación no se listaban.</p><h4>Relacionado</h4><p>Anuncio oficial: <a href=\"https://www.eva-info.jp/4994\">EVA INFO</a>; enlace evastore2.jp/news/2018/12/entry_1526/.</p>",
+      "<h4>Aperçu</h4><p>EVA INFO a annoncé le mercredi 12 décembre 2018 que les crêpes CharaCre! meets Evangelion seraient vendues sur le parvis d'Ikebukuro P'PARCO, où se trouve Evangelion Store Tokyo-01, du jeudi 13 au dimanche 16 décembre 2018, 11h00–21h00.</p><h4>Détails</h4><p>L'article était la crêpe Unité-01 CharaCre!, 850 yens taxes comprises ; les photos montrent une gaufrette Unité-01, sauce foncée et kiwi. L'achat donnait une carte postale originale aléatoire, trois designs chibi au total. Lieu : parvis d'Ikebukuro P'PARCO, 1-50-35 Higashi-Ikebukuro, Toshima, Tokyo, à une minute à pied de la sortie est de la gare d'Ikebukuro. Images illustratives pouvant différer ; quantités limitées jusqu'à épuisement, spécifications modifiables sans préavis. Ingrédients, allergènes et conservation non listés.</p><h4>Liens</h4><p>Annonce officielle : <a href=\"https://www.eva-info.jp/4994\">EVA INFO</a> ; lien evastore2.jp/news/2018/12/entry_1526/.</p>"
+    ],
+    "d": [
+      "「CharaCre! meets EVANGELION」初號機聯動可麗餅2018年12月13至16日於池袋P'PARCO入口廣場發售，850日圓含稅，隨機送原創明信片1張（全3種）。",
+      "「CharaCre! meets EVANGELION」初號機聯動可麗餅2018年12月13至16日於池袋P'PARCO入口廣場發售，850日圓含稅，隨機送原創明信片1張（全3種）。",
+      "“CharaCre! meets EVANGELION”初号机联动可丽饼2018年12月13至16日于池袋P'PARCO入口广场发售，850日圆含税，随机送原创明信片1张（全3种）。",
+      "The CharaCre! meets Evangelion Unit-01 crêpe was sold 13–16 December 2018 at the Ikebukuro P'PARCO entrance plaza for ¥850 tax included, with one random original postcard of three designs.",
+      "「キャラクレ！meets EVANGELION」初号機コラボクレープが2018年12月13日〜16日に池袋P'PARCO入口広場で販売され、850円（税込）、オリジナルポストカード全3種からランダム1枚が贈られた。",
+      "'캬라크레! meets EVANGELION' 초호기 콜라보 크레페가 2018년 12월 13~16일 이케부쿠로 P'PARCO 입구 광장에서 판매됐고, 850엔(세금 포함), 오리지널 엽서 전 3종 중 무작위 1장이 증정됐다.",
+      "La crêpe Unidad-01 CharaCre! meets Evangelion se vendió del 13 al 16 de diciembre de 2018 en la plaza de entrada de Ikebukuro P'PARCO por 850 yenes con impuestos, con una postal original aleatoria de tres diseños.",
+      "La crêpe Unité-01 CharaCre! meets Evangelion a été vendue du 13 au 16 décembre 2018 sur le parvis d'Ikebukuro P'PARCO pour 850 yens taxes comprises, avec une carte postale originale aléatoire parmi trois designs."
+    ],
+    "p1": [
+      "販售：2018-12-13至16，11:00–21:00",
+      "販售：2018-12-13至16，11:00–21:00",
+      "贩售：2018-12-13至16，11:00–21:00",
+      "Sale: 13–16 Dec 2018, 11:00–21:00",
+      "販売：2018-12-13〜16、11:00〜21:00",
+      "판매: 2018-12-13~16, 11:00~21:00",
+      "Venta: 13–16 dic 2018, 11:00–21:00",
+      "Vente : 13–16 déc. 2018, 11h00–21h00"
+    ],
+    "p2": [
+      "地點：池袋P'PARCO入口廣場",
+      "地點：池袋P'PARCO入口廣場",
+      "地点：池袋P'PARCO入口广场",
+      "Venue: Ikebukuro P'PARCO entrance plaza",
+      "場所：池袋P'PARCO入口広場",
+      "장소: 이케부쿠로 P'PARCO 입구 광장",
+      "Lugar: plaza de entrada de Ikebukuro P'PARCO",
+      "Lieu : parvis d'Ikebukuro P'PARCO"
+    ],
+    "alt": [
+      "CharaCre! meets EVANGELION 主視覺與可麗餅",
+      "CharaCre! meets EVANGELION 主視覺與可麗餅",
+      "CharaCre! meets EVANGELION 主视觉与可丽饼",
+      "CharaCre! meets Evangelion key visual and crêpe",
+      "キャラクレ！meets EVANGELION キービジュアルとクレープ",
+      "캬라크레! meets EVANGELION 키 비주얼과 크레페",
+      "Visual principal CharaCre! meets Evangelion y crêpe",
+      "Visuel principal CharaCre! meets Evangelion et crêpe"
+    ],
+    "gal1": [
+      "初號機 CharaCre! 可麗餅特寫",
+      "初號機 CharaCre! 可麗餅特寫",
+      "初号机 CharaCre! 可丽饼特写",
+      "Unit-01 CharaCre! crêpe close-up",
+      "初号機キャラクレ！クレープ接写",
+      "초호기 캬라크레! 크레페 클로즈업",
+      "Primer plano de la crêpe Unidad-01 CharaCre!",
+      "Gros plan de la crêpe Unité-01 CharaCre!"
+    ],
+    "gal2": [
+      "原創明信片全3種",
+      "原創明信片全3種",
+      "原创明信片全3种",
+      "All three original postcard designs",
+      "オリジナルポストカード全3種",
+      "오리지널 엽서 전 3종",
+      "Los tres diseños de postal original",
+      "Les trois designs de carte postale originale"
+    ]
+  },
+  "eventVenue": {
+    "name": "Ikebukuro P'PARCO entrance plaza",
+    "streetAddress": "1-50-35 Higashi-Ikebukuro",
+    "addressLocality": "Toshima City, Tokyo",
+    "addressCountry": "JP"
+  },
+  "images": [
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ed183f7dcdefb7d8e16db7376922a3c1.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7c721c2484970ff9c4cc859f8cfbf5c1.webp",
+      "altKey": "gal2"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>「CharaCre! meets EVANGELION」聯動可麗餅12月13至16日於池袋P'PARCO入口廣場發售。</p><h4>詳情</h4><p>初號機CharaCre!售850日圓含稅，營業時間11:00至21:00；購買可麗餅隨機送原創明信片1張（全3種）。</p>",
-   "<h4>概要</h4><p>「CharaCre! meets EVANGELION」聯動可麗餅12月13至16日喺池袋P'PARCO入口廣場發售。</p><h4>詳情</h4><p>初號機CharaCre!售850日圓含稅，營業時間11:00至21:00；購買可麗餅隨機送原創明信片1張（全3種）。</p>",
-   "<h4>概要</h4><p>「CharaCre! meets EVANGELION」联动可丽饼12月13至16日于池袋P'PARCO入口广场发售。</p><h4>详情</h4><p>初号机CharaCre!售850日元含税，营业时间11:00至21:00；购买可丽饼随机送原创明信片1张（全3种）。</p>",
-   "<h4>Overview</h4><p>CharaCre! meets Evangelion collaboration crêpes were sold 13–16 December at the Ikebukuro P'PARCO entrance plaza.</p><h4>Details</h4><p>The Unit-01 CharaCre! cost ¥850 tax included, 11:00–21:00, with a random original postcard (three types) per crêpe.</p>",
-   "<h4>概要</h4><p>「キャラクレ！meets EVANGELION」コラボクレープが12月13日～16日に池袋P'PARCO入口広場で販売された。</p><h4>詳細</h4><p>初号機キャラクレ！は850円（税込）、営業11:00～21:00。クレープ購入でオリジナルポストカード（全3種）をランダムで1枚プレゼント。</p>",
-   "<h4>개요</h4><p>「캬라크레! meets EVANGELION」 콜라보 크레페가 12월 13~16일 이케부쿠로 P'PARCO 입구 광장에서 판매됐다.</p><h4>상세</h4><p>초호기 캬라크레!는 850엔(세금 포함), 영업 11:00~21:00. 크레페 구매 시 오리지널 포스트카드(전 3종) 1장 무작위 증정.</p>",
-   "<h4>Resumen</h4><p>Las crêpes CharaCre! meets Evangelion se vendieron del 13 al 16 de diciembre en la plaza de entrada de Ikebukuro P'PARCO.</p><h4>Detalles</h4><p>La CharaCre! Unidad-01 costaba 850 yenes impuestos incluidos, 11:00–21:00, con postal original aleatoria (tres tipos) por crêpe.</p>",
-   "<h4>Aperçu</h4><p>Les crêpes CharaCre! meets Evangelion ont été vendues du 13 au 16 décembre sur le parvis d'Ikebukuro P'PARCO.</p><h4>Détails</h4><p>La CharaCre! Unité-01 coûtait 850 yens taxes comprises, 11h00–21h00, avec carte postale originale aléatoire (trois types) par crêpe.</p>"
-  ],
-  "d": [
-   "「CharaCre! meets EVANGELION」聯動可麗餅12月13至16日於池袋P'PARCO入口廣場發售。",
-   "「CharaCre! meets EVANGELION」聯動可麗餅12月13至16日喺池袋P'PARCO入口廣場發售。",
-   "「CharaCre! meets EVANGELION」联动可丽饼12月13至16日于池袋P'PARCO入口广场发售。",
-   "CharaCre! meets Evangelion collaboration crêpes were sold 13–16 December at the Ikebukuro P'PARCO entrance plaza.",
-   "「キャラクレ！meets EVANGELION」コラボクレープが12月13日～16日に池袋P'PARCO入口広場で販売された。",
-   "「캬라크레! meets EVANGELION」 콜라보 크레페가 12월 13~16일 이케부쿠로 P'PARCO 입구 광장에서 판매됐다.",
-   "Las crêpes CharaCre! meets Evangelion se vendieron del 13 al 16 de diciembre en la plaza de entrada de Ikebukuro P'PARCO.",
-   "Les crêpes CharaCre! meets Evangelion ont été vendues du 13 au 16 décembre sur le parvis d'Ikebukuro P'PARCO."
-  ],
-  "p1": [
-   "日期／期間：2018-12-12",
-   "日期／期間：2018-12-12",
-   "日期／期间：2018-12-12",
-   "Date / Period: 2018-12-12",
-   "日付・期間：2018-12-12",
-   "날짜·기간：2018-12-12",
-   "Fecha / periodo: 2018-12-12",
-   "Date / période: 2018-12-12"
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true,
+    "imagesOmitted": "EVA INFO 4994 raw HTML 2026-12-28: header/og + crepe + postcard = 3 kept; ranking/related/chrome excluded."
+  },
+  "updatedAt": "2026-12-28",
+  "related": [
+    "collab:b580"
   ]
- }
 }

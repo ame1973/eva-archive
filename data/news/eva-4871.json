@@ -1,83 +1,427 @@
 {
- "id": "eva-4871",
- "publishedAt": "2018-11-08",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/4871",
-   "label": "EVA INFO JP",
-   "publishedAt": "2018-11-08"
-  }
- ],
- "category": "food",
- "regions": [
-  "jp"
- ],
- "search": "11月16日開業「福音戰士酒場」詳情公布，聯動飲品全品390日圓 Evangelion Sakaba Opens 16 November, All Collab Drinks ¥390 11月16日オープン「エヴァンゲリオン酒場」詳細発表！　コラボドリンクはALL 390円！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/4871",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2018 年 11 月 8 日",
-   "2018 年 11 月 8 日",
-   "2018 年 11 月 8 日",
-   "8 Nov 2018",
-   "2018年11月8日",
-   "2018년 11월 8일",
-   "8 nov 2018",
-   "8 nov. 2018"
+  "id": "eva-4871",
+  "publishedAt": "2018-11-08",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2018-11-16",
+    "end": "2019-01-06"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/4871",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-11-08"
+    }
   ],
-  "t": [
-   "11月16日開業「福音戰士酒場」詳情公布，聯動飲品全品390日圓",
-   "11月16日開業「福音戰士酒場」詳情公布，聯動飲品全品390日圓",
-   "11月16日开业「福音战士酒场」详情公布，联动饮品全品390日元",
-   "Evangelion Sakaba Opens 16 November, All Collab Drinks ¥390",
-   "11月16日オープン「エヴァンゲリオン酒場」詳細発表、コラボドリンクはALL390円",
-   "11월 16일 오픈 「에반게리온 술집」 상세 발표, 콜라보 음료 전부 390엔",
-   "Evangelion Sakaba abre el 16 de noviembre, todas las bebidas a 390 yenes",
-   "Evangelion Sakaba ouvre le 16 novembre, toutes les boissons à 390 yens"
+  "category": "food",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "TOKYO-01 7週年企劃「福音戰士酒場」11月16日至2019年1月6日於池袋46食堂開業。",
-   "TOKYO-01 7週年企劃「福音戰士酒場」11月16日至2019年1月6日喺池袋46食堂開業。",
-   "TOKYO-01 7周年企划「福音战士酒场」11月16日至2019年1月6日于池袋46食堂开业。",
-   "Tokyo-01's seventh-anniversary Evangelion Sakaba ran 16 November to 6 January 2019 at 46 Shokudo, Ikebukuro.",
-   "TOKYO-01の7周年記念企画「エヴァンゲリオン酒場」が11月16日～2019年1月6日に池袋46食堂でオープンした。",
-   "TOKYO-01 7주년 기념 기획 「에반게리온 술집」이 11월 16일~2019년 1월 6일 이케부쿠로 46식당에서 오픈했다.",
-   "El Evangelion Sakaba del séptimo aniversario de Tokyo-01 funcionó del 16 de noviembre al 6 de enero de 2019 en 46 Shokudo, Ikebukuro.",
-   "L'Evangelion Sakaba des sept ans de Tokyo-01 a fonctionné du 16 novembre au 6 janvier 2019 au 46 Shokudo, Ikebukuro."
+  "search": "福音戰士酒場 エヴァンゲリオン酒場 Evangelion Sakaba 46食堂 46 Shokudo 池袋 Ikebukuro 高橋洋子 居酒屋ラジオ EVANGELION STORE TOKYO-01|cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e92daa33fa07d64b2180f14b221221cc.webp",
+  "link": "https://www.eva-info.jp/4871",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2018 年 11 月 8 日",
+      "2018 年 11 月 8 日",
+      "2018 年 11 月 8 日",
+      "8 Nov 2018",
+      "2018年11月8日",
+      "2018년 11월 8일",
+      "8 nov 2018",
+      "8 nov. 2018"
+    ],
+    "t": [
+      "11月16日開業「福音戰士酒場」詳情公布，聯動飲品全品390日圓",
+      "11月16日開業「福音戰士酒場」詳情公布，聯動飲品全品390日圓",
+      "11月16日开业“福音战士酒场”详情公布，联动饮品全品390日圆",
+      "Evangelion Sakaba Opens 16 November, All Collab Drinks ¥390",
+      "11月16日オープン「エヴァンゲリオン酒場」詳細発表、コラボドリンクはALL390円",
+      "11월 16일 오픈 「에반게리온 술집」 상세 발표, 콜라보 음료 전부 390엔",
+      "Evangelion Sakaba abre el 16 de noviembre, todas las bebidas a 390 yenes",
+      "Evangelion Sakaba ouvre le 16 novembre, toutes les boissons à 390 yens"
+    ],
+    "short": [
+      "TOKYO-01 7週年企劃「福音戰士酒場」2018年11月16日至2019年1月6日於池袋46食堂開業，聯動飲品全品390日圓未稅。",
+      "TOKYO-01 7週年企劃「福音戰士酒場」2018年11月16日至2019年1月6日於池袋46食堂開業，聯動飲品全品390日圓未稅。",
+      "TOKYO-01 7周年企划“福音战士酒场”2018年11月16日至2019年1月6日于池袋46食堂开业，联动饮品全品390日圆未税。",
+      "Tokyo-01's seventh-anniversary Evangelion Sakaba ran 16 November 2018 to 6 January 2019 at 46 Shokudo, Ikebukuro; all collab drinks ¥390 before tax.",
+      "TOKYO-01の7周年記念企画「エヴァンゲリオン酒場」が2018年11月16日～2019年1月6日に池袋46食堂でオープン、コラボドリンクは全品390円（税抜）。",
+      "TOKYO-01 7주년 기념 기획 「에반게리온 술집」이 2018년 11월 16일~2019년 1월 6일 이케부쿠로 46식당에서 오픈, 콜라보 음료 전품 390엔(세금 별도).",
+      "El Evangelion Sakaba del séptimo aniversario de Tokyo-01 funcionó del 16 de noviembre de 2018 al 6 de enero de 2019 en 46 Shokudo, Ikebukuro; bebidas a 390 yenes sin impuestos.",
+      "L'Evangelion Sakaba des sept ans de Tokyo-01 a fonctionné du 16 novembre 2018 au 6 janvier 2019 au 46 Shokudo, Ikebukuro ; boissons à 390 yens hors taxe."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01於2018年11月迎來7週年，紀念企劃「福音戰士酒場」2018年11月16日（星期五）至2019年1月6日（星期日）在東京池袋46食堂（東京都豐島區東池袋1-29-4成田大廈4F）開業，2018年12月31日（星期一）至2019年1月1日（星期二）休業。營業時間11:30–23:30，最後點餐23:00；自由入場，可預約座位，電話070-6407-4611。預約受理期2018年11月8日（星期四）至2019年1月6日（休業日除外），受理時間11:30–23:30，但11月8日至15日為11:30–21:30。概念為大眾居酒屋，以NERV紅色暖簾與燈籠為標誌，供應逾30款餐飲，16時前有午市套餐，菜名戲仿名台詞與名場面。預告見<a href=\"/news/evangelion-sakaba-announced-for-evangelion-store-tokyo-01-seventh-anniversary/\">2018年11月2日記錄</a>，高橋洋子忘年會見<a href=\"/news/last-heisei-year-end-party-2018-with-yoko-takahashi-at-evangelion-sakaba/\">2018年12月26日記錄</a>。</p><h4>詳情</h4><p>點聯動飲品可參加擲骰遊戲，擲出豹子送非賣品原創月曆；店內播放新錄「高橋洋子居酒屋電台」；EVA STORE購物顧客獲贈聯動飲品免費券一張。餐飲（未稅，部分刊載）：第三新東京市冷豆腐290日圓（2018年11月16日至12月10日限定）、NERV烙印玉子燒390日圓、序・破・Q青瓜290日圓、源堂豆薩摩揚（豌豆）390日圓、「你傻嗎？」明日香粟米牛油390日圓、鱝魚乾麗390日圓、使徒魷魚鬚炸物490日圓（12月11日至2019年1月6日限定）、使徒板魚糕390日圓、「不能逃避」激辣麻婆豆腐490日圓（11月16日至12月10日限定）、碇真嗣魷魚圈490日圓（同期限定）、陌生天丼650日圓（12月11日至1月6日限定）、使徒壽司卷690日圓。飲品全品390日圓未稅且全為酒類：初號機莓果酸酒、2號機Highball、Mark.06 Highball、麗酸酒、明日香酸酒、殘酷天使的行動綱領洋子特調。午市餐盤附沙律與湯，未稅：紫蔬菜燴飯初號機餐盤890日圓、煙肉番茄意粉2號機餐盤890日圓、牛臀肉排配莓果醬Mark.06餐盤1,190日圓。2018年12月26日（星期三）19:00–21:00舉行高橋洋子來店忘年會，完全預約制，詳情其後在網站公布。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01於2018年11月迎來7週年，紀念企劃「福音戰士酒場」2018年11月16日（星期五）至2019年1月6日（星期日）在東京池袋46食堂（東京都豐島區東池袋1-29-4成田大廈4F）開業，2018年12月31日（星期一）至2019年1月1日（星期二）休業。營業時間11:30–23:30，最後點餐23:00；自由入場，可預約座位，電話070-6407-4611。預約受理期2018年11月8日（星期四）至2019年1月6日（休業日除外），受理時間11:30–23:30，但11月8日至15日為11:30–21:30。概念為大眾居酒屋，以NERV紅色暖簾與燈籠為標誌，供應逾30款餐飲，16時前有午市套餐，菜名戲仿名台詞與名場面。預告見<a href=\"/news/evangelion-sakaba-announced-for-evangelion-store-tokyo-01-seventh-anniversary/\">2018年11月2日記錄</a>，高橋洋子忘年會見<a href=\"/news/last-heisei-year-end-party-2018-with-yoko-takahashi-at-evangelion-sakaba/\">2018年12月26日記錄</a>。</p><h4>詳情</h4><p>點聯動飲品可參加擲骰遊戲，擲出豹子送非賣品原創月曆；店內播放新錄「高橋洋子居酒屋電台」；EVA STORE購物顧客獲贈聯動飲品免費券一張。餐飲（未稅，部分刊載）：第三新東京市冷豆腐290日圓（2018年11月16日至12月10日限定）、NERV烙印玉子燒390日圓、序・破・Q青瓜290日圓、源堂豆薩摩揚（豌豆）390日圓、「你傻嗎？」明日香粟米牛油390日圓、鱝魚乾麗390日圓、使徒魷魚鬚炸物490日圓（12月11日至2019年1月6日限定）、使徒板魚糕390日圓、「不能逃避」激辣麻婆豆腐490日圓（11月16日至12月10日限定）、碇真嗣魷魚圈490日圓（同期限定）、陌生天丼650日圓（12月11日至1月6日限定）、使徒壽司卷690日圓。飲品全品390日圓未稅且全為酒類：初號機莓果酸酒、2號機Highball、Mark.06 Highball、麗酸酒、明日香酸酒、殘酷天使的行動綱領洋子特調。午市餐盤附沙律與湯，未稅：紫蔬菜燴飯初號機餐盤890日圓、煙肉番茄意粉2號機餐盤890日圓、牛臀肉排配莓果醬Mark.06餐盤1,190日圓。2018年12月26日（星期三）19:00–21:00舉行高橋洋子來店忘年會，完全預約制，詳情其後在網站公布。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01于2018年11月迎来7周年，纪念企划“福音战士酒场”2018年11月16日（星期五）至2019年1月6日（星期日）在东京池袋46食堂（东京都丰岛区东池袋1-29-4成田大厦4F）开业，2018年12月31日（星期一）至2019年1月1日（星期二）休业。营业时间11:30–23:30，最后点餐23:00；自由入场，可预约座位，电话070-6407-4611。预约受理期2018年11月8日（星期四）至2019年1月6日（休业日除外），受理时间11:30–23:30，但11月8日至15日为11:30–21:30。概念为大众居酒屋，以NERV红色暖帘与灯笼为标志，供应逾30款餐饮，16时前有午市套餐，菜名戏仿名台词与名场面。预告见<a href=\"/news/evangelion-sakaba-announced-for-evangelion-store-tokyo-01-seventh-anniversary/\">2018年11月2日记录</a>，高桥洋子忘年会见<a href=\"/news/last-heisei-year-end-party-2018-with-yoko-takahashi-at-evangelion-sakaba/\">2018年12月26日记录</a>。</p><h4>详情</h4><p>点联动饮品可参加掷骰游戏，掷出豹子送非卖品原创月历；店内播放新录“高桥洋子居酒屋电台”；EVA STORE购物顾客获赠联动饮品免费券一张。餐饮（未税，部分刊载）：第三新东京市冷豆腐290日圆（2018年11月16日至12月10日限定）、NERV烙印玉子烧390日圆、序・破・Q青瓜290日圆、源堂豆萨摩扬（豌豆）390日圆、“你傻吗？”明日香粟米牛油390日圆、鲼鱼干丽390日圆、使徒鱿鱼须炸物490日圆（12月11日至2019年1月6日限定）、使徒板鱼糕390日圆、“不能逃避”激辣麻婆豆腐490日圆（11月16日至12月10日限定）、碇真嗣鱿鱼圈490日圆（同期限定）、陌生天丼650日圆（12月11日至1月6日限定）、使徒寿司卷690日圆。饮品全品390日圆未税且全为酒类：初号机莓果酸酒、2号机Highball、Mark.06 Highball、丽酸酒、明日香酸酒、残酷天使的行动纲领洋子特调。午市餐盘附沙律与汤，未税：紫蔬菜烩饭初号机餐盘890日圆、烟肉番茄意粉2号机餐盘890日圆、牛臀肉排配莓果酱Mark.06餐盘1,190日圆。2018年12月26日（星期三）19:00–21:00举行高桥洋子来店忘年会，完全预约制，详情其后在网站公布。</p>",
+      "<h4>Overview</h4><p>For Evangelion Store Tokyo-01's seventh anniversary in November 2018, Evangelion Sakaba opened Friday 16 November 2018 to Sunday 6 January 2019 at 46 Shokudo, Ikebukuro, Tokyo (Narita Building 4F, 1-29-4 Higashi-Ikebukuro, Toshima), closed Monday 31 December 2018 to Tuesday 1 January 2019. Hours 11:30–23:30, last order 23:00; free entry with seat reservations, phone 070-6407-4611. Reservation reception ran Thursday 8 November 2018 to 6 January 2019 excluding closed days, 11:30–23:30, but 11:30–21:30 from 8 to 15 November. A mass-market izakaya marked by NERV-red noren and lanterns, with over 30 food and drink items, lunch sets until 16:00 and dish names parodying famous lines and scenes. See the <a href=\"/news/evangelion-sakaba-announced-for-evangelion-store-tokyo-01-seventh-anniversary/\">2 November 2018 announcement</a> and the <a href=\"/news/last-heisei-year-end-party-2018-with-yoko-takahashi-at-evangelion-sakaba/\">26 December Takahashi party record</a>.</p><h4>Details</h4><p>Ordering a collab drink entered a dice game; rolling doubles won a not-for-sale original calendar. A newly recorded Yoko Takahashi izakaya radio played in-store, and EVA Store shoppers received a free collab-drink ticket. Menu (before tax, partial listing): Tokyo-3 chilled tofu ¥290 (16 November–10 December 2018 only), NERV-branded tamagoyaki ¥390, Jo-Ha-Q cucumber ¥290, Gendo-bean satsuma-age with peas ¥390, 'Are you stupid?' Asuka corn butter ¥390, Eihi-Rei dried skate ¥390, Angel squid-leg karaage ¥490 (11 December–6 January only), Angel itawasa ¥390, 'I mustn't run away' extra-spicy mapo tofu ¥490 (16 November–10 December only), Shinji Ikari squid rings ¥490 (same period), Unknown tendon ¥650 (11 December–6 January only), Angel makizushi ¥690. All drinks ¥390 before tax and all alcoholic: Unit-01 berry sour, Unit-02 highball, Mark.06 highball, Rei sour, Asuka sour, A Cruel Angel's Thesis Yoko Special. Lunch plates with salad and soup, before tax: purple-vegetable risotto Unit-01 plate ¥890, bacon tomato pasta Unit-02 plate ¥890, beef rump steak with berry sauce Mark.06 plate ¥1,190. Yoko Takahashi's visit year-end party was held Wednesday 26 December 2018, 19:00–21:00, fully by reservation, with details announced later on the website.</p>",
+      "<h4>概要</h4><p>2018年11月に7周年を迎えるEVANGELION STORE TOKYO-01の記念企画として、「エヴァンゲリオン酒場」が2018年11月16日（金）～2019年1月6日（日）に東京・池袋の46食堂（東京都豊島区東池袋1-29-4成田ビル4F）でオープンした。2018年12月31日（月）～2019年1月1日（火）は定休日。営業時間11:30～23:30、ラストオーダー23:00。フリー入場制で座席予約可、電話070-6407-4611。受付期間は2018年11月8日（木）～2019年1月6日（定休日除く）、受付時間11:30～23:30、ただし11月8日～15日は11:30～21:30。コンセプトは大衆居酒屋で、ネルフカラーの赤い暖簾と提灯が目印、30品以上の食事・ドリンク、16時までのランチ、名台詞・名シーンをもじったメニュー名が特徴。予告は<a href=\"/news/evangelion-sakaba-announced-for-evangelion-store-tokyo-01-seventh-anniversary/\">2018年11月2日の記録</a>、高橋洋子の忘年会は<a href=\"/news/last-heisei-year-end-party-2018-with-yoko-takahashi-at-evangelion-sakaba/\">12月26日の記録</a>を参照。</p><h4>詳細</h4><p>コラボドリンク注文でチンチロリンに参加でき、ゾロ目で非売品オリジナルカレンダーをプレゼント。店内では録り下ろし「高橋洋子の居酒屋ラジオ」を放送。エヴァストアで買い物した客にはコラボドリンク1杯無料券を配布。メニュー（税抜、一部のみ掲載）：第3新東京市冷やっこ290円（2018年11月16日～12月10日期間限定）、ネルフの焼き印つきだし巻き玉子390円、序・破・Qも・ろ・キュウ290円、ゲンドウ豆のさつま揚げ（エンドウ豆使用）390円、『あんた、バタぁ？』アスカのコーンバター390円、エイヒ・レイ390円、使徒（ゲソ）のから揚げ490円（12月11日～2019年1月6日期間限定）、使徒板わさ390円、『逃げちゃダメだ』激辛麻婆豆腐490円（11月16日～12月10日期間限定）、碇シンジの碇ングフライ490円（同期間限定）、見知らぬ、天丼650円（12月11日～1月6日期間限定）、使徒巻き寿司690円。ドリンクは全品390円（税抜）で掲載分はすべてお酒：初号機ベリーサワー、2号機ハイボール、Mark.06ハイボール、レイサワー、アスカサワー、残酷な天使のテーゼ洋子スペシャル。ランチはサラダとスープ付き、税抜：紫野菜のリゾット初号機ランチプレート890円、ベーコンのトマトパスタ2号機ランチプレート890円、牛モモステーキベリーソース添えMark.06ランチプレート1,190円。高橋洋子来店イベント「平成最後の大忘年会」は2018年12月26日（水）19:00～21:00、完全予約制で、詳細は後日ウェブサイトで発表された。</p>",
+      "<h4>개요</h4><p>2018년 11월 7주년을 맞는 에반게리온 스토어 TOKYO-01 기념 기획으로 「에반게리온 술집」이 2018년 11월 16일(금)~2019년 1월 6일(일) 도쿄 이케부쿠로 46식당(도쿄도 도시마구 히가시이케부쿠로 1-29-4 나리타 빌딩 4F)에서 열렸다. 2018년 12월 31일(월)~2019년 1월 1일(화) 휴무. 영업시간 11:30~23:30, 라스트 오더 23:00. 자유 입장, 좌석 예약 가능, 전화 070-6407-4611. 접수 기간은 2018년 11월 8일(목)~2019년 1월 6일(휴무일 제외), 접수 시간 11:30~23:30, 단 11월 8~15일은 11:30~21:30. 콘셉트는 대중 이자카야로 NERV 컬러 붉은 노렌과 등불이 표지, 30종 이상의 음식·음료, 16시까지 런치, 명대사·명장면을 비튼 메뉴명이 특징. 예고는 <a href=\"/news/evangelion-sakaba-announced-for-evangelion-store-tokyo-01-seventh-anniversary/\">2018년 11월 2일 기록</a>, 타카하시 요코 망년회는 <a href=\"/news/last-heisei-year-end-party-2018-with-yoko-takahashi-at-evangelion-sakaba/\">12월 26일 기록</a> 참조.</p><h4>상세</h4><p>콜라보 음료를 주문하면 주사위 게임에 참여할 수 있고 같은 숫자가 나오면 비매품 오리지널 달력을 증정. 매장에서는 신규 녹음 「타카하시 요코의 이자카야 라디오」를 방송. 에바 스토어 구매 고객에게는 콜라보 음료 1잔 무료권을 배포. 메뉴(세금 별도, 일부만 게재): 제3신도쿄시 냉두부 290엔(2018년 11월 16일~12월 10일 한정), NERV 낙인 계란말이 390엔, 서·파·Q 오이 290엔, 겐도콩 사쓰마아게(완두콩 사용) 390엔, 『바보야?』 아스카 콘버터 390엔, 에이히·레이 390엔, 사도 오징어다리 튀김 490엔(12월 11일~2019년 1월 6일 한정), 사도 이타와사 390엔, 『도망치면 안 돼』 격신 마파두부 490엔(11월 16일~12월 10일 한정), 이카리 신지 오징어링 490엔(같은 기간 한정), 낯선 텐동 650엔(12월 11일~1월 6일 한정), 사도 김밥 690엔. 음료는 전품 390엔(세금 별도)이며 게재분은 모두 주류: 초호기 베리 사워, 2호기 하이볼, Mark.06 하이볼, 레이 사워, 아스카 사워, 잔혹한 천사의 테제 요코 스페셜. 런치는 샐러드와 수프 포함, 세금 별도: 보라 채소 리소토 초호기 런치 플레이트 890엔, 베이컨 토마토 파스타 2호기 런치 플레이트 890엔, 베리 소스 소고기 스테이크 Mark.06 런치 플레이트 1,190엔. 타카하시 요코 내점 이벤트 「헤이세이 마지막 대망년회」는 2018년 12월 26일(수) 19:00~21:00, 완전 예약제로 상세는 추후 웹사이트에 발표됐다.</p>",
+      "<h4>Resumen</h4><p>Por el séptimo aniversario de Evangelion Store Tokyo-01 en noviembre de 2018, Evangelion Sakaba abrió del viernes 16 de noviembre de 2018 al domingo 6 de enero de 2019 en 46 Shokudo, Ikebukuro, Tokio (Narita Building 4F, 1-29-4 Higashi-Ikebukuro, Toshima), cerrado del lunes 31 de diciembre de 2018 al martes 1 de enero de 2019. Horario 11:30–23:30, último pedido 23:00; entrada libre con reserva de asiento, teléfono 070-6407-4611. Recepción de reservas del jueves 8 de noviembre de 2018 al 6 de enero de 2019 salvo días de cierre, 11:30–23:30, pero 11:30–21:30 del 8 al 15 de noviembre. Izakaya popular con noren y farolillos rojos NERV, más de 30 platos y bebidas, almuerzos hasta las 16:00 y nombres que parodian frases y escenas famosas. Véase el <a href=\"/news/evangelion-sakaba-announced-for-evangelion-store-tokyo-01-seventh-anniversary/\">anuncio del 2 de noviembre de 2018</a> y la <a href=\"/news/last-heisei-year-end-party-2018-with-yoko-takahashi-at-evangelion-sakaba/\">fiesta con Takahashi del 26 de diciembre</a>.</p><h4>Detalles</h4><p>Pedir una bebida de colaboración daba acceso a un juego de dados; sacar dobles ganaba un calendario original no comercial. Sonaba una radio de izakaya recién grabada de Yoko Takahashi y los compradores de EVA Store recibían un vale de bebida gratis. Menú (sin impuestos, listado parcial): tofu frío Tokio-3 290 yenes (solo 16 noviembre–10 diciembre 2018), tamagoyaki con marca NERV 390, pepino Jo-Ha-Q 290, satsuma-age de judía Gendo con guisantes 390, maíz con mantequilla Asuka «¿Eres tonto?» 390, raya seca Eihi-Rei 390, karaage de patas de calamar Ángel 490 (solo 11 diciembre–6 enero), itawasa Ángel 390, mapo tofu extrapicante «No debo huir» 490 (solo 16 noviembre–10 diciembre), anillos de calamar Shinji Ikari 490 (mismo periodo), tendon desconocido 650 (solo 11 diciembre–6 enero), makizushi Ángel 690. Todas las bebidas 390 yenes sin impuestos y alcohólicas: sour de bayas Unidad-01, highball Unidad-02, highball Mark.06, sour Rei, sour Asuka, A Cruel Angel's Thesis Yoko Special. Platos de almuerzo con ensalada y sopa, sin impuestos: risotto de verduras moradas Unidad-01 890, pasta de tomate con beicon Unidad-02 890, filete de ternera con salsa de bayas Mark.06 1.190. La fiesta de fin de año con visita de Yoko Takahashi fue el miércoles 26 de diciembre de 2018, 19:00–21:00, solo con reserva, con detalles anunciados después en la web.</p>",
+      "<h4>Aperçu</h4><p>Pour les sept ans d'Evangelion Store Tokyo-01 en novembre 2018, l'Evangelion Sakaba a ouvert du vendredi 16 novembre 2018 au dimanche 6 janvier 2019 au 46 Shokudo, Ikebukuro, Tokyo (Narita Building 4F, 1-29-4 Higashi-Ikebukuro, Toshima), fermé du lundi 31 décembre 2018 au mardi 1er janvier 2019. Horaires 11h30–23h30, dernière commande 23h00 ; entrée libre avec réservation de siège, téléphone 070-6407-4611. Réception des réservations du jeudi 8 novembre 2018 au 6 janvier 2019 hors jours de fermeture, 11h30–23h30, mais 11h30–21h30 du 8 au 15 novembre. Izakaya populaire aux noren et lanternes rouges NERV, plus de 30 plats et boissons, déjeuners jusqu'à 16h00 et noms parodiant répliques et scènes célèbres. Voir l'<a href=\"/news/evangelion-sakaba-announced-for-evangelion-store-tokyo-01-seventh-anniversary/\">annonce du 2 novembre 2018</a> et la <a href=\"/news/last-heisei-year-end-party-2018-with-yoko-takahashi-at-evangelion-sakaba/\">fête avec Takahashi du 26 décembre</a>.</p><h4>Détails</h4><p>Commander une boisson de collaboration donnait accès à un jeu de dés ; un double gagnait un calendrier original hors commerce. Une radio d'izakaya nouvellement enregistrée de Yoko Takahashi était diffusée, et les acheteurs EVA Store recevaient un bon boisson gratuite. Menu (hors taxe, liste partielle) : tofu froid Tokyo-3 290 yens (16 novembre–10 décembre 2018 seulement), tamagoyaki marqué NERV 390, concombre Jo-Ha-Q 290, satsuma-age haricot Gendo aux pois 390, maïs au beurre Asuka « Tu es stupide ? » 390, raie séchée Eihi-Rei 390, karaage de tentacules Ange 490 (11 décembre–6 janvier seulement), itawasa Ange 390, mapo tofu extra-épicé « Je ne dois pas fuir » 490 (16 novembre–10 décembre seulement), anneaux de calamar Shinji Ikari 490 (même période), tendon inconnu 650 (11 décembre–6 janvier seulement), makizushi Ange 690. Toutes les boissons 390 yens hors taxe et alcoolisées : sour fruits rouges Unité-01, highball Unité-02, highball Mark.06, sour Rei, sour Asuka, A Cruel Angel's Thesis Yoko Special. Assiettes déjeuner avec salade et soupe, hors taxe : risotto légumes violets Unité-01 890, pâtes tomate-bacon Unité-02 890, steak de bœuf sauce fruits rouges Mark.06 1 190. La fête de fin d'année avec visite de Yoko Takahashi a eu lieu le mercredi 26 décembre 2018, 19h00–21h00, uniquement sur réservation, détails annoncés ensuite sur le site.</p>"
+    ],
+    "d": [
+      "TOKYO-01 7週年企劃「福音戰士酒場」2018年11月16日至2019年1月6日於池袋46食堂開業，聯動飲品全品390日圓未稅。",
+      "TOKYO-01 7週年企劃「福音戰士酒場」2018年11月16日至2019年1月6日於池袋46食堂開業，聯動飲品全品390日圓未稅。",
+      "TOKYO-01 7周年企划“福音战士酒场”2018年11月16日至2019年1月6日于池袋46食堂开业，联动饮品全品390日圆未税。",
+      "Tokyo-01's seventh-anniversary Evangelion Sakaba ran 16 November 2018 to 6 January 2019 at 46 Shokudo, Ikebukuro; all collab drinks ¥390 before tax.",
+      "TOKYO-01の7周年記念企画「エヴァンゲリオン酒場」が2018年11月16日～2019年1月6日に池袋46食堂でオープン、コラボドリンクは全品390円（税抜）。",
+      "TOKYO-01 7주년 기념 기획 「에반게리온 술집」이 2018년 11월 16일~2019년 1월 6일 이케부쿠로 46식당에서 오픈, 콜라보 음료 전품 390엔(세금 별도).",
+      "El Evangelion Sakaba del séptimo aniversario de Tokyo-01 funcionó del 16 de noviembre de 2018 al 6 de enero de 2019 en 46 Shokudo, Ikebukuro; bebidas a 390 yenes sin impuestos.",
+      "L'Evangelion Sakaba des sept ans de Tokyo-01 a fonctionné du 16 novembre 2018 au 6 janvier 2019 au 46 Shokudo, Ikebukuro ; boissons à 390 yens hors taxe."
+    ],
+    "p1": [
+      "地址：東京都豐島區東池袋1-29-4成田大廈4F，11:30–23:30（最後點餐23:00）",
+      "地址：東京都豐島區東池袋1-29-4成田大廈4F，11:30–23:30（最後點餐23:00）",
+      "地址：东京都丰岛区东池袋1-29-4成田大厦4F，11:30–23:30（最后点餐23:00）",
+      "Address: Narita Building 4F, 1-29-4 Higashi-Ikebukuro, Toshima, Tokyo; 11:30–23:30 (last order 23:00)",
+      "住所：東京都豊島区東池袋1-29-4成田ビル4F、11:30～23:30（ラストオーダー23:00）",
+      "주소: 도쿄도 도시마구 히가시이케부쿠로 1-29-4 나리타 빌딩 4F, 11:30~23:30(라스트 오더 23:00)",
+      "Dirección: Narita Building 4F, 1-29-4 Higashi-Ikebukuro, Toshima, Tokio; 11:30–23:30 (último pedido 23:00)",
+      "Adresse : Narita Building 4F, 1-29-4 Higashi-Ikebukuro, Toshima, Tokyo ; 11h30–23h30 (dernière commande 23h00)"
+    ],
+    "p2": [
+      "2018年12月31日至2019年1月1日休業；自由入場，可預約座位",
+      "2018年12月31日至2019年1月1日休業；自由入場，可預約座位",
+      "2018年12月31日至2019年1月1日休业；自由入场，可预约座位",
+      "Closed 31 December 2018–1 January 2019; free entry, seat reservations available",
+      "2018年12月31日～2019年1月1日は定休日；フリー入場制、座席予約可",
+      "2018년 12월 31일~2019년 1월 1일 휴무; 자유 입장, 좌석 예약 가능",
+      "Cerrado del 31 de diciembre de 2018 al 1 de enero de 2019; entrada libre, reserva de asiento posible",
+      "Fermé du 31 décembre 2018 au 1er janvier 2019 ; entrée libre, réservation de siège possible"
+    ],
+    "gal1": [
+      "第三新東京市冷豆腐",
+      "第三新東京市冷豆腐",
+      "第三新东京市冷豆腐",
+      "Tokyo-3 chilled tofu",
+      "第3新東京市冷やっこ",
+      "제3신도쿄시 냉두부",
+      "Tofu frío Tokio-3",
+      "Tofu froid Tokyo-3"
+    ],
+    "gal2": [
+      "NERV烙印玉子燒",
+      "NERV烙印玉子燒",
+      "NERV烙印玉子烧",
+      "NERV-branded tamagoyaki",
+      "ネルフの焼き印つきだし巻き玉子",
+      "NERV 낙인 계란말이",
+      "Tamagoyaki con marca NERV",
+      "Tamagoyaki marqué NERV"
+    ],
+    "gal3": [
+      "序・破・Q青瓜",
+      "序・破・Q青瓜",
+      "序・破・Q青瓜",
+      "Jo-Ha-Q cucumber",
+      "序・破・Qも・ろ・キュウ",
+      "서·파·Q 오이",
+      "Pepino Jo-Ha-Q",
+      "Concombre Jo-Ha-Q"
+    ],
+    "gal4": [
+      "源堂豆薩摩揚",
+      "源堂豆薩摩揚",
+      "源堂豆萨摩扬",
+      "Gendo-bean satsuma-age",
+      "ゲンドウ豆のさつま揚げ",
+      "겐도콩 사쓰마아게",
+      "Satsuma-age de judía Gendo",
+      "Satsuma-age haricot Gendo"
+    ],
+    "gal5": [
+      "明日香粟米牛油",
+      "明日香粟米牛油",
+      "明日香粟米牛油",
+      "Asuka corn butter",
+      "アスカのコーンバター",
+      "아스카 콘버터",
+      "Maíz con mantequilla Asuka",
+      "Maïs au beurre Asuka"
+    ],
+    "gal6": [
+      "鱝魚乾麗",
+      "鱝魚乾麗",
+      "鲼鱼干丽",
+      "Eihi-Rei dried skate",
+      "エイヒ・レイ",
+      "에이히·레이",
+      "Raya seca Eihi-Rei",
+      "Raie séchée Eihi-Rei"
+    ],
+    "gal7": [
+      "使徒魷魚鬚炸物",
+      "使徒魷魚鬚炸物",
+      "使徒鱿鱼须炸物",
+      "Angel squid-leg karaage",
+      "使徒（ゲソ）のから揚げ",
+      "사도 오징어다리 튀김",
+      "Karaage de patas de calamar Ángel",
+      "Karaage de tentacules Ange"
+    ],
+    "gal8": [
+      "使徒板魚糕",
+      "使徒板魚糕",
+      "使徒板鱼糕",
+      "Angel itawasa fish cake",
+      "使徒板わさ",
+      "사도 이타와사",
+      "Itawasa Ángel",
+      "Itawasa Ange"
+    ],
+    "gal9": [
+      "「不能逃避」激辣麻婆豆腐",
+      "「不能逃避」激辣麻婆豆腐",
+      "“不能逃避”激辣麻婆豆腐",
+      "'I mustn't run away' extra-spicy mapo tofu",
+      "『逃げちゃダメだ』激辛麻婆豆腐",
+      "『도망치면 안 돼』 격신 마파두부",
+      "Mapo tofu extrapicante «No debo huir»",
+      "Mapo tofu extra-épicé « Je ne dois pas fuir »"
+    ],
+    "gal10": [
+      "碇真嗣魷魚圈",
+      "碇真嗣魷魚圈",
+      "碇真嗣鱿鱼圈",
+      "Shinji Ikari squid rings",
+      "碇シンジの碇ングフライ",
+      "이카리 신지 오징어링",
+      "Anillos de calamar Shinji Ikari",
+      "Anneaux de calamar Shinji Ikari"
+    ],
+    "gal11": [
+      "陌生天丼",
+      "陌生天丼",
+      "陌生天丼",
+      "Unknown tendon",
+      "見知らぬ、天丼",
+      "낯선 텐동",
+      "Tendon desconocido",
+      "Tendon inconnu"
+    ],
+    "gal12": [
+      "使徒壽司卷",
+      "使徒壽司卷",
+      "使徒寿司卷",
+      "Angel makizushi",
+      "使徒巻き寿司",
+      "사도 김밥",
+      "Makizushi Ángel",
+      "Makizushi Ange"
+    ],
+    "gal13": [
+      "初號機莓果酸酒",
+      "初號機莓果酸酒",
+      "初号机莓果酸酒",
+      "Unit-01 berry sour",
+      "初号機ベリーサワー",
+      "초호기 베리 사워",
+      "Sour de bayas Unidad-01",
+      "Sour fruits rouges Unité-01"
+    ],
+    "gal14": [
+      "2號機Highball",
+      "2號機Highball",
+      "2号机Highball",
+      "Unit-02 highball",
+      "2号機ハイボール",
+      "2호기 하이볼",
+      "Highball Unidad-02",
+      "Highball Unité-02"
+    ],
+    "gal15": [
+      "Mark.06 Highball",
+      "Mark.06 Highball",
+      "Mark.06 Highball",
+      "Mark.06 highball",
+      "Mark.06ハイボール",
+      "Mark.06 하이볼",
+      "Highball Mark.06",
+      "Highball Mark.06"
+    ],
+    "gal16": [
+      "麗酸酒",
+      "麗酸酒",
+      "丽酸酒",
+      "Rei sour",
+      "レイサワー",
+      "레이 사워",
+      "Sour Rei",
+      "Sour Rei"
+    ],
+    "gal17": [
+      "明日香酸酒",
+      "明日香酸酒",
+      "明日香酸酒",
+      "Asuka sour",
+      "アスカサワー",
+      "아스카 사워",
+      "Sour Asuka",
+      "Sour Asuka"
+    ],
+    "gal18": [
+      "殘酷天使的行動綱領洋子特調",
+      "殘酷天使的行動綱領洋子特調",
+      "残酷天使的行动纲领洋子特调",
+      "A Cruel Angel's Thesis Yoko Special",
+      "残酷な天使のテーゼ洋子スペシャル",
+      "잔혹한 천사의 테제 요코 스페셜",
+      "A Cruel Angel's Thesis Yoko Special",
+      "A Cruel Angel's Thesis Yoko Special"
+    ],
+    "gal19": [
+      "紫蔬菜燴飯初號機午市餐盤",
+      "紫蔬菜燴飯初號機午市餐盤",
+      "紫蔬菜烩饭初号机午市餐盘",
+      "Purple-vegetable risotto Unit-01 lunch plate",
+      "紫野菜のリゾット初号機ランチプレート",
+      "보라 채소 리소토 초호기 런치 플레이트",
+      "Plato de almuerzo Unidad-01, risotto de verduras moradas",
+      "Assiette déjeuner Unité-01, risotto légumes violets"
+    ],
+    "gal20": [
+      "煙肉番茄意粉2號機午市餐盤",
+      "煙肉番茄意粉2號機午市餐盤",
+      "烟肉番茄意粉2号机午市餐盘",
+      "Bacon tomato pasta Unit-02 lunch plate",
+      "ベーコンのトマトパスタ2号機ランチプレート",
+      "베이컨 토마토 파스타 2호기 런치 플레이트",
+      "Plato de almuerzo Unidad-02, pasta de tomate con beicon",
+      "Assiette déjeuner Unité-02, pâtes tomate-bacon"
+    ],
+    "gal21": [
+      "牛臀肉排Mark.06午市餐盤",
+      "牛臀肉排Mark.06午市餐盤",
+      "牛臀肉排Mark.06午市餐盘",
+      "Beef rump steak Mark.06 lunch plate",
+      "牛モモステーキMark.06ランチプレート",
+      "소고기 스테이크 Mark.06 런치 플레이트",
+      "Plato de almuerzo Mark.06, filete de ternera",
+      "Assiette déjeuner Mark.06, steak de bœuf"
+    ],
+    "gal22": [
+      "高橋洋子肖像",
+      "高橋洋子肖像",
+      "高桥洋子肖像",
+      "Portrait of Yoko Takahashi",
+      "高橋洋子の肖像",
+      "타카하시 요코 초상",
+      "Retrato de Yoko Takahashi",
+      "Portrait de Yoko Takahashi"
+    ],
+    "alt": [
+      "福音戰士酒場主視覺，2018年11月16日開業",
+      "福音戰士酒場主視覺，2018年11月16日開業",
+      "福音战士酒场主视觉，2018年11月16日开业",
+      "Evangelion Sakaba key visual, opening 16 November 2018",
+      "エヴァンゲリオン酒場キービジュアル、2018年11月16日オープン",
+      "에반게리온 술집 키 비주얼, 2018년 11월 16일 오픈",
+      "Imagen principal de Evangelion Sakaba, apertura 16 de noviembre de 2018",
+      "Visuel principal Evangelion Sakaba, ouverture 16 novembre 2018"
+    ]
+  },
+  "related": [
+    "eva-4857",
+    "eva-4903",
+    "collab:b243"
   ],
-  "full": [
-   "<h4>概要</h4><p>TOKYO-01 7週年企劃「福音戰士酒場」11月16日至2019年1月6日於池袋46食堂開業。</p><h4>詳情</h4><p>概念為大眾居酒屋，以NERV紅色暖簾與燈籠為標誌，供應逾30款餐飲，16時前有午市套餐，菜名戲仿名台詞名場面。聯動飲品全品390日圓（未稅），點飲品可玩擲骰，擲出豹子送非賣品月曆；店內播新錄「高橋洋子居酒屋電台」，EVA STORE購物送免費飲品券。菜式包括第三新東京市冷豆腐290日圓、NERV烙印玉子燒390日圓、使徒壽司卷690日圓，午市初號機／2號機／Mark.06餐盤890至1,190日圓。12月26日舉行高橋洋子忘年會。</p>",
-   "<h4>概要</h4><p>TOKYO-01 7週年企劃「福音戰士酒場」11月16日至2019年1月6日喺池袋46食堂開業。</p><h4>詳情</h4><p>概念為大眾居酒屋，以NERV紅色暖簾同燈籠為標誌，供應逾30款餐飲，16時前有午市套餐，菜名戲仿名台詞名場面。聯動飲品全品390日圓（未稅），點飲品可以玩擲骰，擲出豹子送非賣品月曆；店內播新錄「高橋洋子居酒屋電台」，EVA STORE購物送免費飲品券。菜式包括第三新東京市冷豆腐290日圓、NERV烙印玉子燒390日圓、使徒壽司卷690日圓，午市初號機／2號機／Mark.06餐盤890至1,190日圓。12月26日舉行高橋洋子忘年會。</p>",
-   "<h4>概要</h4><p>TOKYO-01 7周年企划「福音战士酒场」11月16日至2019年1月6日于池袋46食堂开业。</p><h4>详情</h4><p>概念为大众居酒屋，以NERV红色暖帘与灯笼为标志，供应逾30款餐饮，16时前有午市套餐，菜名戏仿名台词名场面。联动饮品全品390日元（未税），点饮品可玩掷骰，掷出豹子送非卖品月历；店内播新录「高桥洋子居酒屋电台」，EVA STORE购物送免费饮品券。菜式包括第三新东京市冷豆腐290日元、NERV烙印玉子烧390日元、使徒寿司卷690日元，午市初号机／2号机／Mark.06餐盘890至1,190日元。12月26日举行高桥洋子忘年会。</p>",
-   "<h4>Overview</h4><p>Tokyo-01's seventh-anniversary Evangelion Sakaba ran 16 November to 6 January 2019 at 46 Shokudo, Ikebukuro.</p><h4>Details</h4><p>A mass-market izakaya marked by NERV-red noren and lanterns, with over 30 food and drink items, lunch sets until 16:00 and dish names parodying famous lines and scenes. Collab drinks were all ¥390 before tax; ordering one entered a dice game for a not-for-sale calendar, a newly recorded Yoko Takahashi izakaya radio played in-store, and EVA Store shoppers got a free-drink ticket. Dishes included Tokyo-3 chilled tofu ¥290, NERV-branded tamagoyaki ¥390 and Angel makizushi ¥690; Unit-01/02/Mark.06 lunch plates ¥890–1,190. A Takahashi year-end party followed on 26 December.</p>",
-   "<h4>概要</h4><p>TOKYO-01の7周年記念企画「エヴァンゲリオン酒場」が11月16日～2019年1月6日に池袋46食堂でオープンした。</p><h4>詳細</h4><p>コンセプトは大衆居酒屋で、ネルフカラーの暖簾と提灯が目印。30品以上のメニュー、16時までのランチ、名台詞・名シーンをもじった名前が特徴。コラボドリンクは全品390円（税抜）でチンチロリンに参加でき、ゾロ目で非売品カレンダー。録り下ろし「高橋洋子の居酒屋ラジオ」放送、エヴァストア購入者には無料券。第3新東京市冷やっこ290円、ネルフ焼き印だし巻き390円、使徒巻き寿司690円、ランチプレート890～1,190円。12月26日に高橋洋子の忘年会も開催。</p>",
-   "<h4>개요</h4><p>TOKYO-01 7주년 기념 기획 「에반게리온 술집」이 11월 16일~2019년 1월 6일 이케부쿠로 46식당에서 오픈했다.</p><h4>상세</h4><p>콘셉트는 대중 이자카야로 NERV 컬러 노렌과 등불이 표지. 30종 이상의 메뉴, 16시까지 런치, 명대사·명장면을 비튼 이름이 특징. 콜라보 음료는 전품 390엔(세금 별도)으로 주사위 게임에 참여할 수 있고 같은 숫자가 나오면 비매품 달력 증정. 신규 녹음 「타카하시 요코의 이자카야 라디오」 방송, 에바 스토어 구매자에게 무료권. 제3신도쿄시 냉두부 290엔, NERV 낙인 계란말이 390엔, 사도 김밥 690엔, 런치 플레이트 890~1,190엔. 12월 26일 타카하시 요코 망년회도 개최.</p>",
-   "<h4>Resumen</h4><p>El Evangelion Sakaba del séptimo aniversario de Tokyo-01 funcionó del 16 de noviembre al 6 de enero de 2019 en 46 Shokudo, Ikebukuro.</p><h4>Detalles</h4><p>Izakaya popular con noren y farolillos rojos NERV, más de 30 platos y bebidas, menús de almuerzo hasta las 16:00 y nombres que parodian frases y escenas famosas. Bebidas a 390 yenes sin impuestos; pedir una daba acceso a un juego de dados por un calendario no comercial, sonaba una radio de izakaya recién grabada de Yoko Takahashi y los compradores de EVA Store recibían vale de bebida gratis. Platos: tofu frío Tokio-3 290 yenes, tamagoyaki con marca NERV 390, makizushi Ángel 690; platos de almuerzo Unidades 01/02/Mark.06 890–1.190. Fiesta de fin de año con Takahashi el 26 de diciembre.</p>",
-   "<h4>Aperçu</h4><p>L'Evangelion Sakaba des sept ans de Tokyo-01 a fonctionné du 16 novembre au 6 janvier 2019 au 46 Shokudo, Ikebukuro.</p><h4>Détails</h4><p>Izakaya populaire aux noren et lanternes rouges NERV, plus de 30 plats et boissons, formules déjeuner jusqu'à 16h00 et noms parodiant répliques et scènes célèbres. Boissons à 390 yens hors taxe ; en commander une donnait accès à un jeu de dés pour un calendrier hors commerce, une radio d'izakaya nouvellement enregistrée de Yoko Takahashi était diffusée, et les acheteurs EVA Store recevaient un bon boisson gratuite. Plats : tofu froid Tokyo-3 290 yens, tamagoyaki marqué NERV 390, makizushi Ange 690 ; assiettes déjeuner Unités 01/02/Mark.06 890–1 190. Fête de fin d'année avec Takahashi le 26 décembre.</p>"
+  "images": [
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d5e12ec29649f351dce99a04ba62bbc8.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f4f7ecaeafd8bba003e8c92744ff3318.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e10b94b7a6cfa7f86cc8694976d1ad97.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-15e27e3425cb93ece991e95c98ad756c.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cd40f0ba4ec1327166fa07326ce56c4d.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-96ac81723e9e66ef2f688c8039deee3d.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c00eea03f7ec087a3b94e99d1963760f.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5a2ba11af0670ab44c5118b8e78f6ed6.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8f755a789c63f348f5b5a3d11426cf78.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d659ab98d01a1f5db6d00bab49cbb829.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-64e8698a767127e5637bcfd95ef1ea95.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dca16500fa575b3201fc63eadcf9c826.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c08a9b231bb1bcce7f760decc2802535.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-42d9fb0ac1fc2b0529e2d9d4af3e869a.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f6aaa59c3bdc24d24605dc329b436ed.webp",
+      "altKey": "gal15"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c0fca9b1b08c8e4bef6ef89875af24de.webp",
+      "altKey": "gal16"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5e938b1de4f116b450413269e9135ce1.webp",
+      "altKey": "gal17"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-136703f7e25951e70f6d880ea885183b.webp",
+      "altKey": "gal18"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-de414d014e55578729c3fb0d2e303b48.webp",
+      "altKey": "gal19"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1506c03178593092b7810da0496f8511.webp",
+      "altKey": "gal20"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d84890999288b7bbafc9039beed51dc9.webp",
+      "altKey": "gal21"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-faffdbb338c777f107e4c05a739f9c96.webp",
+      "altKey": "gal22"
+    }
   ],
-  "d": [
-   "TOKYO-01 7週年企劃「福音戰士酒場」11月16日至2019年1月6日於池袋46食堂開業。",
-   "TOKYO-01 7週年企劃「福音戰士酒場」11月16日至2019年1月6日喺池袋46食堂開業。",
-   "TOKYO-01 7周年企划「福音战士酒场」11月16日至2019年1月6日于池袋46食堂开业。",
-   "Tokyo-01's seventh-anniversary Evangelion Sakaba ran 16 November to 6 January 2019 at 46 Shokudo, Ikebukuro.",
-   "TOKYO-01の7周年記念企画「エヴァンゲリオン酒場」が11月16日～2019年1月6日に池袋46食堂でオープンした。",
-   "TOKYO-01 7주년 기념 기획 「에반게리온 술집」이 11월 16일~2019년 1월 6일 이케부쿠로 46식당에서 오픈했다.",
-   "El Evangelion Sakaba del séptimo aniversario de Tokyo-01 funcionó del 16 de noviembre al 6 de enero de 2019 en 46 Shokudo, Ikebukuro.",
-   "L'Evangelion Sakaba des sept ans de Tokyo-01 a fonctionné du 16 novembre au 6 janvier 2019 au 46 Shokudo, Ikebukuro."
-  ],
-  "p1": [
-   "日期／期間：2018-11-08",
-   "日期／期間：2018-11-08",
-   "日期／期间：2018-11-08",
-   "Date / Period: 2018-11-08",
-   "日付・期間：2018-11-08",
-   "날짜·기간：2018-11-08",
-   "Fecha / periodo: 2018-11-08",
-   "Date / période: 2018-11-08"
-  ]
- }
+  "coverage": {
+    "sourceImages": 23,
+    "detailsChecked": true,
+    "imagesOmitted": "Related-article thumbnail eva1102_retop-300x164.jpg excluded (announcement banner, not this article's body)."
+  },
+  "updatedAt": "2026-12-28"
 }

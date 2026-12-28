@@ -33,7 +33,7 @@
   "coverage": {
     "sourceImages": 2,
     "detailsChecked": true,
-    "imagesOmitted": "Existing Yoko Takahashi portrait + ORICON Oizumi Yo host photo kept (2/2), none dropped; ORICON raw HTML 2026-12-28 shows same Oizumi photo in e/t/c crops, counted once. NHK history page HTTP 403 via source_fetch 2026-12-28 batch71 (attempt 26); NHK announcement detail/image count not re-verified first-party. Existing CDN images retained."
+    "imagesOmitted": "Existing Yoko Takahashi portrait + ORICON Oizumi Yo host photo kept (2/2), none dropped. NHK history page timed out via source_fetch 2026-12-28 batch73 (attempt 27); NHK announcement detail/image count not re-verified first-party. Existing CDN images retained; chunk urls are current CDN URLs, downloads are verification copies."
   },
   "link": "https://www.nhk.or.jp/kouhaku/history/list.html",
   "source": "NHK紅白歌合戦ヒストリー",
@@ -129,5 +129,8 @@
       "Portrait de l'animateur Yo Oizumi (photo ORICON NEWS)"
     ]
   },
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-28",
+  "related": [
+    "collab:e276"
+  ]
 }

@@ -1,427 +1,587 @@
 {
- "id": "f9",
- "partners": ["new-balance"],
- "category": "fashion",
- "order": 34,
- "regions": [
-  "jp",
-  "cn"
- ],
- "search": "EVA 影響 New Balance Fresh Foam Cruz 波鞋 |cat.impact",
- "searchIdx": 710,
- "unconfirmed": false,
- "titleFallback": "New Balance Fresh Foam Cruz × EVA（2017–2018）",
- "images": [
-  {
-   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f61d3069aeb988156175de65c11255e4.webp",
-   "alt": "New Balance × EVA Fresh Foam Cruz 紫色波鞋",
-   "altKey": "alt",
-   "strip": 0
+  "id": "f9",
+  "partners": [
+    "new-balance"
+  ],
+  "category": "fashion",
+  "order": 34,
+  "regions": [
+    "jp",
+    "cn"
+  ],
+  "search": "EVA 影響 New Balance Fresh Foam Cruz 波鞋  FRESH FOAM CRUZ FIRST IMPACT SECOND THIRD UCRUZYF2 UCRUZYS2 UCRUZYT2 天貓 Tmall 2018-09-08 2018-10-04|cat.collab",
+  "searchIdx": 710,
+  "unconfirmed": true,
+  "titleFallback": "New Balance Fresh Foam Cruz × EVA（2017–2018）",
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f61d3069aeb988156175de65c11255e4.webp",
+      "alt": "New Balance × EVA Fresh Foam Cruz 紫色波鞋",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb199cf3396f0a5ae19f20103c2f86b9.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 1",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-02200fec55ef7419709e8a5e0af9be9c.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 2",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d6f9a0fcf473a044162ce73b3547b4de.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 3",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1775fb89332048d85eb24a3088344e70.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 4",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-325a56afe4536f71bb092c0a1eb6e6e6.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 5",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3b391fe07d3cd15b179b3cbc5206df42.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 6",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5ea99645ba896b41963fa8a14296a22f.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 7",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b063fa36e43a80ceb35a23f342dd166.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 8",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4f430b47b015cae733076ef37a446070.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 9",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d182f31327aeffedf54c24036a8ef51b.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 10",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0e9694ab973e515577b02c1d8ac5028a.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 11",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-979628ea7dc8b2f0c6f4f46ba6688498.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 12",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-856832aede1f4198da6854af3423b9a8.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 13",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0b28f036bd3f30006e554e0f7552ba67.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 14",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fcfeaab3768d6c94ebc3ad8f2acb0954.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 15",
+      "altKey": "gal15",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fea5aecd1054039c8c38fcb43cbf7457.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 16",
+      "altKey": "gal16",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa6eaa534f1b9ef464ce312a7afd3729.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 17",
+      "altKey": "gal17",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9a6833dce8c809223ba0bd7522f638f1.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 18",
+      "altKey": "gal18",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-50553683c7059a90bf69fe4f37b1e079.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 19",
+      "altKey": "gal19",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e933b047ccc17c681448b5704110e6a5.webp",
+      "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 20",
+      "altKey": "gal20",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e1dd4b63a7fbd6b23ed91553b5c8eb76.webp",
+      "alt": "日本主視覺：初號機與New Balance標誌",
+      "altKey": "gal21",
+      "strip": 1,
+      "stage": "2018-10-04"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4c94d0b39ce10e7077a4471a26bc6bf7.webp",
+      "alt": "FIRST IMPACT紫色初號機配色一對",
+      "altKey": "gal22",
+      "strip": 1,
+      "stage": "2018-10-04"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1d3f63685ab1a56c3c3bfa3f2730fb4d.webp",
+      "alt": "SECOND IMPACT粉紅8號機與紅色2號機一對",
+      "altKey": "gal23",
+      "strip": 1,
+      "stage": "2018-10-04"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74cc20047ca58c09136d986055eda02b.webp",
+      "alt": "THIRD IMPACT黑色NERV配色一對",
+      "altKey": "gal24",
+      "strip": 1,
+      "stage": "2018-10-04"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4d298a3abacf23e08ebf06cd484efa51.webp",
+      "alt": "紫色鞋與原創鑰匙圈贈品",
+      "altKey": "gal25",
+      "strip": 1,
+      "stage": "2018-10-04"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-398fcab6a4d95a59aff3fdf98b31fed9.webp",
+      "alt": "中國主海報「運動力場全開」與紫色鞋",
+      "altKey": "gal26",
+      "strip": 1,
+      "stage": "2018-09-08"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7f6b123943cb997c450674a9145f961a.webp",
+      "alt": "FIRST IMPACT左右鞋與鞋底EVA-01字樣",
+      "altKey": "gal27",
+      "strip": 1,
+      "stage": "2018-09-08"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b827479946dcd1e393ac0cb91f24dc97.webp",
+      "alt": "SECOND IMPACT左右鞋與鞋底EVA-08／EVA-02字樣",
+      "altKey": "gal28",
+      "strip": 1,
+      "stage": "2018-09-08"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8dedbeaf0eed7e912e614621d8abc547.webp",
+      "alt": "THIRD IMPACT黑鞋與EVANGELION鞋底",
+      "altKey": "gal29",
+      "strip": 1,
+      "stage": "2018-09-08"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://prtimes.jp/main/html/rd/p/000000132.000029460.html",
+      "label": "New Balance Japan 公式新聞稿",
+      "publishedAt": null
+    },
+    {
+      "href": "https://weibo.com/3173412402/Gyj6tedds",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2018-09-08"
+    },
+    {
+      "href": "https://weibo.com/3173412402/FnV3kqy58",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2017-09-28"
+    },
+    {
+      "href": "https://www.eva-info.jp/4761",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-10-04"
+    }
+  ],
+  "i18n": {
+    "t": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018）",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018）",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018）",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018)",
+      "New Balance Fresh Foam Cruz×エヴァンゲリオン（2017–2018）",
+      "뉴발란스 Fresh Foam Cruz×에반게리온 (2017–2018)",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018)",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018)"
+    ],
+    "o": [
+      "New Balance",
+      "New Balance",
+      "New Balance",
+      "New Balance",
+      "New Balance",
+      "New Balance",
+      "New Balance",
+      "New Balance"
+    ],
+    "s": [
+      "New Balance 與 EVA 的 Fresh Foam Cruz 聯乘 2017 年在中國展開，2018 年 9 月中國 500 雙天貓限時秒殺，10 月日本推出 FIRST／SECOND／THIRD IMPACT 三款衝擊配色，各 12,000 日圓加稅，附原創鑰匙扣。",
+      "New Balance 與 EVA 的 Fresh Foam Cruz 聯乘 2017 年在中國展開，2018 年 9 月中國 500 雙天貓限時秒殺，10 月日本推出 FIRST／SECOND／THIRD IMPACT 三款衝擊配色，各 12,000 日圓加稅，附原創鑰匙扣。",
+      "New Balance 与 EVA 的 Fresh Foam Cruz 联乘 2017 年在中国展开，2018 年 9 月中国 500 双天猫限时秒杀，10 月日本推出 FIRST／SECOND／THIRD IMPACT 三款冲击配色，各 12,000 日元加税，附原创钥匙扣。",
+      "New Balance’s Evangelion Fresh Foam Cruz collaboration began in China in 2017; in September 2018, 500 pairs flash-sold on Tmall in China, and in October Japan released the FIRST, SECOND and THIRD IMPACT colourways at 12,000 yen plus tax each with an original keychain.",
+      "New BalanceとエヴァンゲリオンのFresh Foam Cruzコラボは2017年に中国で展開し、2018年9月に中国で500足が天猫で限定販売、10月に日本でFIRST／SECOND／THIRD IMPACTの3配色が各12,000円＋税、特典キーチェーン付きで発売された。",
+      "뉴발란스와 에반게리온의 Fresh Foam Cruz 콜라보는 2017년 중국에서 전개됐고, 2018년 9월 중국에서 500켤레가 티몰 한정 판매됐으며, 10월 일본에서 FIRST/SECOND/THIRD IMPACT 3배색이 각 12,000엔+세금, 특전 키체인 포함으로 발매됐다.",
+      "La colaboración Fresh Foam Cruz de New Balance y Evangelion comenzó en China en 2017; en septiembre de 2018 se vendieron 500 pares en Tmall en China y en octubre Japón lanzó los colores FIRST, SECOND y THIRD IMPACT a 12.000 yenes más impuestos con llavero original.",
+      "La collaboration Fresh Foam Cruz de New Balance et Evangelion a débuté en Chine en 2017 ; en septembre 2018, 500 paires ont été vendues en flash sur Tmall en Chine, et en octobre le Japon a sorti les coloris FIRST, SECOND et THIRD IMPACT à 12 000 yens hors taxes avec porte-clés original."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>New Balance 以輕量、高回彈的 Fresh Foam 套入式鞋型 FRESH FOAM CRUZ 為基礎，施以《福音戰士》世界觀配色與細節：2017 年先在中國展開，2018 年再度合作，9 月中國限量秒殺、10 月日本推出三款「IMPACT」配色。</p><h4>內容與展開</h4><p>日本三款均為 D 寬、尺寸 23.0 至 29.0 及 30.0 厘米、各 12,000 日圓加稅，鞋底印有機體字樣，購買者贈原創鑰匙扣（各店送完即止，EVANGELION STORE 網店及池袋店條件不同）。</p><h4>2018-10-04｜日本三款 IMPACT 配色公布</h4><p>日本於 2018 年 10 月 4 日公布數量限定發售：「FIRST IMPACT」（UCRUZYF2）以初號機為主題，左腳通常狀態、右腳暴走狀態配色，鞋底印「EVA-01 TEST TYPE」等字樣；「SECOND IMPACT」（UCRUZYS2）左腳 2 號機、右腳 8 號機配色，鞋底印 EVA-02 與 EVA-08；「THIRD IMPACT」（UCRUZYT2）以特務機關 NERV 為主題的沉穩配色，鞋底印 EVANGELION。販售店包括 New Balance 原宿、銀座、六本木 19:06、台場、新宿小田急 HALC、札幌、大阪、Grand Front 大阪、京都大丸各店、官方網店，以及 EVANGELION STORE TOKYO-01（池袋）及 EVANGELION STORE 網店。階段記錄見<a href=\"/news/evangelion-new-balance-limited-edition-fresh-foam-cruz-sneakers/\">2018 年 9 月 8 日記錄</a>。</p><h4>2018-09-08｜中國再度合作，500 雙天貓秒殺</h4><p>中國於 2018 年 9 月 8 日（星期六）公布時隔一年再度合作，主題「運動力場全開」；9 月 9 日（星期日）零時，500 雙 EVA 限定運動鞋在天貓 New Balance 旗艦店限時秒殺。</p><h4>2017-09-28｜中國首度展開</h4><p>2017 年中國展開包括 9 月 9 日天貓預售限量 1,000 件、9 月 29 日上海外灘旗艦店開業設 EVA 主題展與限量好禮、11 月 11 日進階防護版發售贈限量禮盒 1,000 份。</p>",
+      "<h4>聯動概要</h4><p>New Balance 以輕量、高回彈的 Fresh Foam 套入式鞋型 FRESH FOAM CRUZ 為基礎，施以《福音戰士》世界觀配色與細節：2017 年先在中國展開，2018 年再度合作，9 月中國限量秒殺、10 月日本推出三款「IMPACT」配色。</p><h4>內容與展開</h4><p>日本三款均為 D 寬、尺寸 23.0 至 29.0 及 30.0 厘米、各 12,000 日圓加稅，鞋底印有機體字樣，購買者贈原創鑰匙扣（各店送完即止，EVANGELION STORE 網店及池袋店條件不同）。</p><h4>2018-10-04｜日本三款 IMPACT 配色公布</h4><p>日本於 2018 年 10 月 4 日公布數量限定發售：「FIRST IMPACT」（UCRUZYF2）以初號機為主題，左腳通常狀態、右腳暴走狀態配色，鞋底印「EVA-01 TEST TYPE」等字樣；「SECOND IMPACT」（UCRUZYS2）左腳 2 號機、右腳 8 號機配色，鞋底印 EVA-02 與 EVA-08；「THIRD IMPACT」（UCRUZYT2）以特務機關 NERV 為主題的沉穩配色，鞋底印 EVANGELION。販售店包括 New Balance 原宿、銀座、六本木 19:06、台場、新宿小田急 HALC、札幌、大阪、Grand Front 大阪、京都大丸各店、官方網店，以及 EVANGELION STORE TOKYO-01（池袋）及 EVANGELION STORE 網店。階段記錄見<a href=\"/news/evangelion-new-balance-limited-edition-fresh-foam-cruz-sneakers/\">2018 年 9 月 8 日記錄</a>。</p><h4>2018-09-08｜中國再度合作，500 雙天貓秒殺</h4><p>中國於 2018 年 9 月 8 日（星期六）公布時隔一年再度合作，主題「運動力場全開」；9 月 9 日（星期日）零時，500 雙 EVA 限定運動鞋在天貓 New Balance 旗艦店限時秒殺。</p><h4>2017-09-28｜中國首度展開</h4><p>2017 年中國展開包括 9 月 9 日天貓預售限量 1,000 件、9 月 29 日上海外灘旗艦店開業設 EVA 主題展與限量好禮、11 月 11 日進階防護版發售贈限量禮盒 1,000 份。</p>",
+      "<h4>联动概要</h4><p>New Balance 以轻量、高回弹的 Fresh Foam 套入式鞋型 FRESH FOAM CRUZ 为基础，施以《福音战士》世界观配色与细节：2017 年先在中国展开，2018 年再度合作，9 月中国限量秒杀、10 月日本推出三款「IMPACT」配色。</p><h4>内容与展开</h4><p>日本三款均为 D 宽、尺寸 23.0 至 29.0 及 30.0 厘米、各 12,000 日元加税，鞋底印有机体字样，购买者赠原创钥匙扣（各店送完即止，EVANGELION STORE 网店及池袋店条件不同）。</p><h4>2018-10-04｜日本三款 IMPACT 配色公布</h4><p>日本于 2018 年 10 月 4 日公布数量限定发售：「FIRST IMPACT」（UCRUZYF2）以初号机为主题，左脚通常状态、右脚暴走状态配色，鞋底印「EVA-01 TEST TYPE」等字样；「SECOND IMPACT」（UCRUZYS2）左脚 2 号机、右脚 8 号机配色，鞋底印 EVA-02 与 EVA-08；「THIRD IMPACT」（UCRUZYT2）以特务机关 NERV 为主题的沉稳配色，鞋底印 EVANGELION。贩售店包括 New Balance 原宿、银座、六本木 19:06、台场、新宿小田急 HALC、札幌、大阪、Grand Front 大阪、京都大丸各店、官方网店，以及 EVANGELION STORE TOKYO-01（池袋）及 EVANGELION STORE 网店。阶段记录见<a href=\"/news/evangelion-new-balance-limited-edition-fresh-foam-cruz-sneakers/\">2018 年 9 月 8 日记录</a>。</p><h4>2018-09-08｜中国再度合作，500 双天猫秒杀</h4><p>中国于 2018 年 9 月 8 日（星期六）公布时隔一年再度合作，主题「运动力场全开」；9 月 9 日（星期日）零时，500 双 EVA 限定运动鞋在天猫 New Balance 旗舰店限时秒杀。</p><h4>2017-09-28｜中国首度展开</h4><p>2017 年中国展开包括 9 月 9 日天猫预售限量 1,000 件、9 月 29 日上海外滩旗舰店开业设 EVA 主题展与限量好礼、11 月 11 日进阶防护版发售赠限量礼盒 1,000 份。</p>",
+      "<h4>Collaboration overview</h4><p>New Balance based the collaboration on the lightweight, resilient Fresh Foam Cruz slip-on, with colouring and details from Evangelion: it began in China in 2017 and returned in 2018, with a limited flash sale in China in September and three IMPACT colourways in Japan in October.</p><h4>Contents</h4><p>All three Japanese models were D width, sizes 23.0–29.0 and 30.0 cm, at 12,000 yen plus tax each, with unit lettering on the soles; buyers received an original keychain while stocks lasted (conditions differed at the EVANGELION STORE online shop and Ikebukuro store).</p><h4>2018-10-04｜Three IMPACT colourways announced in Japan</h4><p>Japan announced the limited release on 4 October 2018: FIRST IMPACT (UCRUZYF2) took Unit-01 as its motif, left shoe in normal state and right in berserk colours, with EVA-01 TEST TYPE lettering on the sole; SECOND IMPACT (UCRUZYS2) paired Unit-02 on the left with Unit-08 on the right, soles marked EVA-02 and EVA-08; THIRD IMPACT (UCRUZYT2) used a subdued NERV-themed scheme with EVANGELION on the sole. Stores included New Balance Harajuku, Ginza, Roppongi 19:06, Odaiba, Shinjuku Odakyu HALC, Sapporo, Osaka, Grand Front Osaka and Kyoto Daimaru, the official online store, Evangelion Store Tokyo-01 in Ikebukuro and the EVANGELION STORE online shop. Stage record: <a href=\"/news/evangelion-new-balance-limited-edition-fresh-foam-cruz-sneakers/\">8 September 2018 record</a>.</p><h4>2018-09-08｜Renewed collaboration in China, 500 pairs on Tmall</h4><p>China announced the renewed collaboration, a year after the first, on Saturday 8 September 2018 under the theme of unleashing the sports A.T. Field; at midnight on Sunday 9 September, 500 pairs of Evangelion limited sneakers flash-sold at the New Balance Tmall flagship store.</p><h4>2017-09-28｜First rollout in China</h4><p>The 2017 China rollout included a Tmall pre-sale limited to 1,000 from 9 September, the Shanghai Bund flagship opening on 29 September with an Evangelion exhibition and limited gifts, and an advanced-protection edition on 11 November with 1,000 limited gift boxes.</p>",
+      "<h4>連携概要</h4><p>New Balanceは軽量で高反発のFresh Foamスリッポン「FRESH FOAM CRUZ」をベースに、エヴァンゲリオンの世界観の配色と細部を施した。2017年に中国で展開し、2018年に再びコラボ、9月に中国で限定販売、10月に日本で「IMPACT」3配色が発売された。</p><h4>内容と展開</h4><p>日本3モデルはいずれもDワイズ、サイズ23.0〜29.0・30.0cm、各12,000円＋税、ソールに機体文字入り。購入者にはオリジナルキーチェーンが配布された（各店なくなり次第終了、EVANGELION STOREオンラインと池袋店は条件が異なった）。</p><h4>2018-10-04｜日本でIMPACT 3配色発表</h4><p>日本では2018年10月4日に数量限定発売が発表された。「FIRST IMPACT」（UCRUZYF2）は初号機がテーマで左足通常・右足暴走の配色、ソールに「EVA-01 TEST TYPE」などの文字。「SECOND IMPACT」（UCRUZYS2）は左足2号機・右足8号機でソールにEVA-02とEVA-08。「THIRD IMPACT」（UCRUZYT2）は特務機関NERVをテーマにした落ち着いた配色でソールにEVANGELION。販売店はNew Balance原宿・銀座・六本木19:06・お台場・新宿小田急HALC・札幌・大阪・グランフロント大阪・京都大丸各店、公式オンラインストア、EVANGELION STORE TOKYO-01（池袋）とEVANGELION STOREオンライン。段階記録は<a href=\"/news/evangelion-new-balance-limited-edition-fresh-foam-cruz-sneakers/\">2018年9月8日の記録</a>。</p><h4>2018-09-08｜中国で再コラボ、天猫で500足限定販売</h4><p>中国では2018年9月8日（土）に1年ぶりの再コラボが発表され、テーマは「運動力場全開」。9月9日（日）0時にEVA限定スニーカー500足が天猫New Balance旗艦店で限定販売された。</p><h4>2017-09-28｜中国で初展開</h4><p>2017年の中国展開は9月9日天猫予約販売限定1,000点、9月29日上海外灘旗艦店オープン時のEVAテーマ展と限定特典、11月11日進階防護版発売時の限定ギフトボックス1,000点配布を含んだ。</p>",
+      "<h4>콜라보 개요</h4><p>뉴발란스는 가볍고 반발력이 높은 Fresh Foam 슬립온 FRESH FOAM CRUZ를 바탕으로 에반게리온 세계관의 배색과 디테일을 적용했다. 2017년 중국에서 전개됐고 2018년 다시 협업해 9월 중국 한정 판매, 10월 일본에서 IMPACT 3배색이 발매됐다.</p><h4>내용과 전개</h4><p>일본 3모델 모두 D 너비, 사이즈 23.0~29.0·30.0cm, 각 12,000엔+세금, 밑창에 기체 문자가 있었다. 구매자에게는 오리지널 키체인이 증정됐다(각 매장 소진 시 종료, EVANGELION STORE 온라인과 이케부쿠로점은 조건이 달랐다).</p><h4>2018-10-04｜일본 IMPACT 3배색 발표</h4><p>일본에서는 2018년 10월 4일 수량 한정 발매가 발표됐다. FIRST IMPACT(UCRUZYF2)는 초호기를 주제로 왼발 정상·오른발 폭주 배색, 밑창에 EVA-01 TEST TYPE 등의 문자. SECOND IMPACT(UCRUZYS2)는 왼발 2호기·오른발 8호기, 밑창 EVA-02와 EVA-08. THIRD IMPACT(UCRUZYT2)는 특무기관 NERV를 주제로 한 차분한 배색, 밑창 EVANGELION. 판매점은 뉴발란스 하라주쿠·긴자·롯폰기 19:06·오다이바·신주쿠 오다큐 HALC·삿포로·오사카·그랜드프론트 오사카·교토 다이마루 각점, 공식 온라인 스토어, EVANGELION STORE TOKYO-01(이케부쿠로)과 EVANGELION STORE 온라인. 단계 기록은 <a href=\"/news/evangelion-new-balance-limited-edition-fresh-foam-cruz-sneakers/\">2018년 9월 8일 기록</a>.</p><h4>2018-09-08｜중국 재협업, 티몰 500켤레 한정 판매</h4><p>중국에서는 2018년 9월 8일(토) 1년 만의 재협업이 발표됐고 주제는 「운동력장 전개」였다. 9월 9일(일) 0시 EVA 한정 스니커즈 500켤레가 티몰 뉴발란스 플래그십 스토어에서 한정 판매됐다.</p><h4>2017-09-28｜중국 첫 전개</h4><p>2017년 중국 전개에는 9월 9일 티몰 예약 판매 한정 1,000점, 9월 29일 상하이 와이탄 플래그십 개업 시 EVA 테마 전시와 한정 선물, 11월 11일 진계 방호판 발매 시 한정 기프트 박스 1,000점 증정이 포함됐다.</p>",
+      "<h4>Resumen de la colaboración</h4><p>New Balance basó la colaboración en la zapatilla sin cordones Fresh Foam Cruz, ligera y con gran retorno, con colores y detalles de Evangelion: comenzó en China en 2017 y volvió en 2018, con venta flash limitada en China en septiembre y tres colores IMPACT en Japón en octubre.</p><h4>Contenido</h4><p>Los tres modelos japoneses eran de horma D, tallas 23,0–29,0 y 30,0 cm, a 12.000 yenes más impuestos, con letras de las unidades en las suelas; los compradores recibieron un llavero original hasta agotar existencias (condiciones distintas en la tienda en línea EVANGELION STORE y la de Ikebukuro).</p><h4>2018-10-04｜Tres colores IMPACT anunciados en Japón</h4><p>Japón anunció el lanzamiento limitado el 4 de octubre de 2018: FIRST IMPACT (UCRUZYF2) tomó la Unidad-01, pie izquierdo normal y derecho en colores berserk, con EVA-01 TEST TYPE en la suela; SECOND IMPACT (UCRUZYS2) combinó Unidad-02 a la izquierda y Unidad-08 a la derecha, suelas EVA-02 y EVA-08; THIRD IMPACT (UCRUZYT2) usó un esquema sobrio de NERV con EVANGELION en la suela. Tiendas: New Balance Harajuku, Ginza, Roppongi 19:06, Odaiba, Shinjuku Odakyu HALC, Sapporo, Osaka, Grand Front Osaka y Kyoto Daimaru, tienda oficial en línea, Evangelion Store Tokyo-01 en Ikebukuro y tienda en línea EVANGELION STORE. Registro de la etapa: <a href=\"/news/evangelion-new-balance-limited-edition-fresh-foam-cruz-sneakers/\">registro del 8 de septiembre de 2018</a>.</p><h4>2018-09-08｜Colaboración renovada en China, 500 pares en Tmall</h4><p>China anunció la colaboración renovada, un año después de la primera, el sábado 8 de septiembre de 2018; a medianoche del domingo 9 de septiembre, 500 pares limitados se vendieron en flash en la tienda insignia de New Balance en Tmall.</p><h4>2017-09-28｜Primer despliegue en China</h4><p>El despliegue de 2017 en China incluyó preventa en Tmall limitada a 1.000 desde el 9 de septiembre, apertura de la tienda insignia del Bund de Shanghái el 29 de septiembre con exposición de Evangelion y regalos limitados, y edición de protección avanzada el 11 de noviembre con 1.000 cajas de regalo limitadas.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>New Balance a basé la collaboration sur la slip-on Fresh Foam Cruz, légère et réactive, aux coloris et détails d’Evangelion : début en Chine en 2017, retour en 2018 avec vente flash limitée en Chine en septembre et trois coloris IMPACT au Japon en octobre.</p><h4>Contenu</h4><p>Les trois modèles japonais étaient en largeur D, tailles 23,0–29,0 et 30,0 cm, à 12 000 yens hors taxes, avec lettrages d’unités sur les semelles ; les acheteurs recevaient un porte-clés original dans la limite des stocks (conditions différentes pour la boutique en ligne EVANGELION STORE et celle d’Ikebukuro).</p><h4>2018-10-04｜Trois coloris IMPACT annoncés au Japon</h4><p>Le Japon a annoncé la sortie limitée le 4 octobre 2018 : FIRST IMPACT (UCRUZYF2) reprenait l’Unité-01, pied gauche normal et droit en couleurs berserk, semelle EVA-01 TEST TYPE ; SECOND IMPACT (UCRUZYS2) associait Unité-02 à gauche et Unité-08 à droite, semelles EVA-02 et EVA-08 ; THIRD IMPACT (UCRUZYT2) utilisait un schéma sobre NERV, semelle EVANGELION. Magasins : New Balance Harajuku, Ginza, Roppongi 19:06, Odaiba, Shinjuku Odakyu HALC, Sapporo, Osaka, Grand Front Osaka et Kyoto Daimaru, boutique officielle en ligne, Evangelion Store Tokyo-01 à Ikebukuro et boutique en ligne EVANGELION STORE. Enregistrement de l’étape : <a href=\"/news/evangelion-new-balance-limited-edition-fresh-foam-cruz-sneakers/\">enregistrement du 8 septembre 2018</a>.</p><h4>2018-09-08｜Collaboration renouvelée en Chine, 500 paires sur Tmall</h4><p>La Chine a annoncé la collaboration renouvelée, un an après la première, le samedi 8 septembre 2018 ; à minuit le dimanche 9 septembre, 500 paires limitées ont été vendues en flash dans la boutique phare New Balance de Tmall.</p><h4>2017-09-28｜Premier déploiement en Chine</h4><p>Le déploiement de 2017 en Chine comprenait une prévente Tmall limitée à 1 000 dès le 9 septembre, l’ouverture de la boutique phare du Bund à Shanghai le 29 septembre avec exposition Evangelion et cadeaux limités, et une édition protection avancée le 11 novembre avec 1 000 coffrets cadeaux limités.</p>"
+    ],
+    "alt": [
+      "New Balance × EVA Fresh Foam Cruz 紫色波鞋",
+      "New Balance × EVA Fresh Foam Cruz 紫色波鞋",
+      "New Balance × EVA Fresh Foam Cruz 紫色运动鞋",
+      "New Balance × EVA Fresh Foam Cruz purple sneakers",
+      "New Balance×エヴァ Fresh Foam Cruz 紫スニーカー",
+      "뉴발란스×에바 Fresh Foam Cruz 보라 스니커즈",
+      "Zapatillas moradas New Balance × EVA Fresh Foam Cruz",
+      "Baskets violettes New Balance × EVA Fresh Foam Cruz"
+    ],
+    "gal1": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 1",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 1",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 1",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 1",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 1",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 1",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 1",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 1"
+    ],
+    "gal2": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 2",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 2",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 2",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 2",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 2",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 2",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 2",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 2"
+    ],
+    "gal3": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 3",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 3",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 3",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 3",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 3",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 3",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 3",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 3"
+    ],
+    "gal4": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 4",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 4",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 4",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 4",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 4",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 4",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 4",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 4"
+    ],
+    "gal5": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 5",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 5",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 5",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 5",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 5",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 5",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 5",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 5"
+    ],
+    "gal6": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 6",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 6",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 6",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 6",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 6",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 6",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 6",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 6"
+    ],
+    "gal7": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 7",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 7",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 7",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 7",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 7",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 7",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 7",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 7"
+    ],
+    "gal8": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 8",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 8",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 8",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 8",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 8",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 8",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 8",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 8"
+    ],
+    "gal9": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 9",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 9",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 9",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 9",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 9",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 9",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 9",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 9"
+    ],
+    "gal10": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 10",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 10",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 10",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 10",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 10",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 10",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 10",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 10"
+    ],
+    "gal11": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 11",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 11",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 11",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 11",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 11",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 11",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 11",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 11"
+    ],
+    "gal12": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 12",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 12",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 12",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 12",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 12",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 12",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 12",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 12"
+    ],
+    "gal13": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 13",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 13",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 13",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 13",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 13",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 13",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 13",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 13"
+    ],
+    "gal14": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 14",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 14",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 14",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 14",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 14",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 14",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 14",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 14"
+    ],
+    "gal15": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 15",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 15",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 15",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 15",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 15",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 15",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 15",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 15"
+    ],
+    "gal16": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 16",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 16",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 16",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 16",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 16",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 16",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 16",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 16"
+    ],
+    "gal17": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 17",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 17",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 17",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 17",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 17",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 17",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 17",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 17"
+    ],
+    "gal18": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 18",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 18",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 18",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 18",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 18",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 18",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 18",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 18"
+    ],
+    "gal19": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 19",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 19",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 19",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 19",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 19",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 19",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 19",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 19"
+    ],
+    "gal20": [
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 20",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 20",
+      "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 20",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 20",
+      "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 20",
+      "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 20",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 20",
+      "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 20"
+    ],
+    "gal21": [
+      "日本主視覺：初號機與New Balance標誌",
+      "日本主視覺：初號機與New Balance標誌",
+      "日本主视觉：初号机与New Balance标志",
+      "Japan key visual: Unit-01 and New Balance logo",
+      "日本キービジュアル：初号機とニューバランスロゴ",
+      "일본 키 비주얼: 초호기와 뉴발란스 로고",
+      "Visual japonés: Unidad-01 y logo New Balance",
+      "Visuel japonais : Unité-01 et logo New Balance"
+    ],
+    "gal22": [
+      "FIRST IMPACT紫色初號機配色一對",
+      "FIRST IMPACT紫色初號機配色一對",
+      "FIRST IMPACT紫色初号机配色一对",
+      "First Impact purple Unit-01 pair",
+      "FIRST IMPACT紫の初号機カラー一足",
+      "FIRST IMPACT 보라색 초호기 색상 한 켤레",
+      "Par First Impact morado Unidad-01",
+      "Paire First Impact violette Unité-01"
+    ],
+    "gal23": [
+      "SECOND IMPACT粉紅8號機與紅色2號機一對",
+      "SECOND IMPACT粉紅8號機與紅色2號機一對",
+      "SECOND IMPACT粉红8号机与红色2号机一对",
+      "Second Impact pink Unit-08 and red Unit-02 pair",
+      "SECOND IMPACTピンク8号機と赤2号機一足",
+      "SECOND IMPACT 분홍 8호기와 빨강 2호기 한 켤레",
+      "Par Second Impact rosa Unidad-08 y rojo Unidad-02",
+      "Paire Second Impact rose Unité-08 et rouge Unité-02"
+    ],
+    "gal24": [
+      "THIRD IMPACT黑色NERV配色一對",
+      "THIRD IMPACT黑色NERV配色一對",
+      "THIRD IMPACT黑色NERV配色一对",
+      "Third Impact black NERV pair",
+      "THIRD IMPACT黒のNERVカラー一足",
+      "THIRD IMPACT 검은 NERV 색상 한 켤레",
+      "Par Third Impact negro NERV",
+      "Paire Third Impact noire NERV"
+    ],
+    "gal25": [
+      "紫色鞋與原創鑰匙圈贈品",
+      "紫色鞋與原創鑰匙圈贈品",
+      "紫色鞋与原创钥匙圈赠品",
+      "Purple shoe with original keychain gift",
+      "紫の靴とオリジナルキーチェーン特典",
+      "보라색 신발과 오리지널 키체인 특전",
+      "Zapatilla morada con llavero original de regalo",
+      "Chaussure violette avec porte-clés original offert"
+    ],
+    "gal26": [
+      "中國主海報「運動力場全開」與紫色鞋",
+      "中國主海報「運動力場全開」與紫色鞋",
+      "中国主海报“运动力场全开”与紫色鞋",
+      "China key poster 'unleash the sports A.T. Field' with purple shoes",
+      "中国キーポスター「運動力場全開」と紫の靴",
+      "중국 키 포스터 「운동 역장 전개」와 보라색 신발",
+      "Póster chino «despliega el campo A.T. deportivo» con zapatillas moradas",
+      "Affiche chinoise « déployez le champ A.T. sportif » avec chaussures violettes"
+    ],
+    "gal27": [
+      "FIRST IMPACT左右鞋與鞋底EVA-01字樣",
+      "FIRST IMPACT左右鞋與鞋底EVA-01字樣",
+      "FIRST IMPACT左右鞋与鞋底EVA-01字样",
+      "First Impact left/right shoes and EVA-01 sole lettering",
+      "FIRST IMPACT左右の靴と靴底EVA-01文字",
+      "FIRST IMPACT 좌우 신발과 밑창 EVA-01 글자",
+      "Zapatillas izquierda/derecha First Impact y suela EVA-01",
+      "Chaussures gauche/droite First Impact et semelle EVA-01"
+    ],
+    "gal28": [
+      "SECOND IMPACT左右鞋與鞋底EVA-08／EVA-02字樣",
+      "SECOND IMPACT左右鞋與鞋底EVA-08／EVA-02字樣",
+      "SECOND IMPACT左右鞋与鞋底EVA-08／EVA-02字样",
+      "Second Impact shoes and EVA-08/EVA-02 sole lettering",
+      "SECOND IMPACTの靴と靴底EVA-08／EVA-02文字",
+      "SECOND IMPACT 신발과 밑창 EVA-08/EVA-02 글자",
+      "Zapatillas Second Impact y suelas EVA-08/EVA-02",
+      "Chaussures Second Impact et semelles EVA-08/EVA-02"
+    ],
+    "gal29": [
+      "THIRD IMPACT黑鞋與EVANGELION鞋底",
+      "THIRD IMPACT黑鞋與EVANGELION鞋底",
+      "THIRD IMPACT黑鞋与EVANGELION鞋底",
+      "Third Impact black shoe and Evangelion sole",
+      "THIRD IMPACT黒い靴とEVANGELION靴底",
+      "THIRD IMPACT 검은 신발과 EVANGELION 밑창",
+      "Zapatilla negra Third Impact y suela Evangelion",
+      "Chaussure noire Third Impact et semelle Evangelion"
+    ]
   },
-  {
-   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb199cf3396f0a5ae19f20103c2f86b9.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 1",
-   "altKey": "gal1",
-   "strip": 1
+  "extraCloseDiv": false,
+  "publishedAt": "2017-09-28",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2017",
+    "end": "2018"
   },
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-02200fec55ef7419709e8a5e0af9be9c.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 2",
-   "altKey": "gal2",
-   "strip": 1
+  "coverage": {
+    "sourceImages": 30,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch73: 9 images synced from eva-4761 (Japan stage 2018-10-04, China stage 2018-09-08); Japan release date absent from first-party announcement and New Balance detail page HTTP 403 on 2026-12-28 (transient-access); China price not stated."
   },
-  {
-   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d6f9a0fcf473a044162ce73b3547b4de.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 3",
-   "altKey": "gal3",
-   "strip": 1
-  },
-  {
-   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1775fb89332048d85eb24a3088344e70.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 4",
-   "altKey": "gal4",
-   "strip": 1
-  },
-  {
-   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-325a56afe4536f71bb092c0a1eb6e6e6.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 5",
-   "altKey": "gal5",
-   "strip": 1
-  },
-  {
-   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3b391fe07d3cd15b179b3cbc5206df42.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 6",
-   "altKey": "gal6",
-   "strip": 1
-  },
-  {
-   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5ea99645ba896b41963fa8a14296a22f.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 7",
-   "altKey": "gal7",
-   "strip": 1
-  },
-  {
-   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b063fa36e43a80ceb35a23f342dd166.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 8",
-   "altKey": "gal8",
-   "strip": 1
-  },
-  {
-   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4f430b47b015cae733076ef37a446070.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 9",
-   "altKey": "gal9",
-   "strip": 1
-  },
-  {
-   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d182f31327aeffedf54c24036a8ef51b.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 10",
-   "altKey": "gal10",
-   "strip": 1
-  },
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0e9694ab973e515577b02c1d8ac5028a.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 11",
-   "altKey": "gal11",
-   "strip": 1
-  },
-  {
-   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-979628ea7dc8b2f0c6f4f46ba6688498.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 12",
-   "altKey": "gal12",
-   "strip": 1
-  },
-  {
-   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-856832aede1f4198da6854af3423b9a8.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 13",
-   "altKey": "gal13",
-   "strip": 1
-  },
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0b28f036bd3f30006e554e0f7552ba67.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 14",
-   "altKey": "gal14",
-   "strip": 1
-  },
-  {
-   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fcfeaab3768d6c94ebc3ad8f2acb0954.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 15",
-   "altKey": "gal15",
-   "strip": 1
-  },
-  {
-   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fea5aecd1054039c8c38fcb43cbf7457.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 16",
-   "altKey": "gal16",
-   "strip": 1
-  },
-  {
-   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa6eaa534f1b9ef464ce312a7afd3729.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 17",
-   "altKey": "gal17",
-   "strip": 1
-  },
-  {
-   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9a6833dce8c809223ba0bd7522f638f1.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 18",
-   "altKey": "gal18",
-   "strip": 1
-  },
-  {
-   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-50553683c7059a90bf69fe4f37b1e079.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 19",
-   "altKey": "gal19",
-   "strip": 1
-  },
-  {
-   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e933b047ccc17c681448b5704110e6a5.webp",
-   "alt": "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 20",
-   "altKey": "gal20",
-   "strip": 1
-  }
- ],
- "sources": [
-  {
-   "href": "https://www.fashion-press.net/news/43612",
-   "label": "www.fashion-press.net",
-   "publishedAt": null
-  },
-  {
-   "href": "https://prtimes.jp/main/html/rd/p/000000132.000029460.html",
-   "label": "New Balance Japan 公式新聞稿",
-   "publishedAt": null
-  },
-  {
-   "href": "https://weibo.com/3173412402/Gyj6tedds",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2018-09-08"
-  },
-  {
-   "href": "https://weibo.com/3173412402/FnV3kqy58",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2017-09-28"
-  }
- ],
- "i18n": {
-  "t": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018）",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018）",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018）",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018)",
-   "New Balance Fresh Foam Cruz×エヴァンゲリオン（2017–2018）",
-   "뉴발란스 Fresh Foam Cruz×에반게리온 (2017–2018)",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018)",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018)"
+  "related": [
+    "news:eva-4761"
   ],
-  "o": [
-   "New Balance",
-   "New Balance",
-   "New Balance",
-   "New Balance",
-   "New Balance",
-   "New Balance",
-   "New Balance",
-   "New Balance"
-  ],
-  "s": [
-   "New Balance 2018 年 10 月推出 Fresh Foam Cruz 三款衝擊配色，鞋舌有 NERV 標誌，附原創鑰匙扣。",
-   "New Balance 2018 年 10 月推出 Fresh Foam Cruz 三款衝擊配色，鞋舌有 NERV 標誌，附原創鑰匙扣。",
-   "New Balance 2018 年 10 月推出 Fresh Foam Cruz 三款冲击配色，鞋舌有 NERV 标志，附原创钥匙扣。",
-   "New Balance released three Fresh Foam Cruz Impact colourways in Oct 2018, with NERV tongue logos and an original keychain.",
-   "New Balanceは2018年10月にFresh Foam Cruzのインパクト3配色を発売。シュータンにNERVロゴ、特典キーチェーン付き。",
-   "뉴발란스는 2018년 10월 Fresh Foam Cruz 임팩트 3가지 배색을 출시했다. 혀 부분에 NERV 로고, 특전 키체인이 있었다.",
-   "New Balance lanzó en oct. de 2018 tres colores Impact de Fresh Foam Cruz, con logo de NERV en la lengüeta y llavero original.",
-   "New Balance a sorti en oct. 2018 trois coloris Impact de Fresh Foam Cruz, logo NERV sur la languette et porte-clés original."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>New Balance Japan 於 2018 年 10 月 12 日限量發售 EVA 聯乘「Fresh Foam Cruz」，以輕量、高回彈的 Fresh Foam 套入式鞋型為基礎，施以作品世界觀的配色與細節，在官方網店、直營店與 EVANGELION STORE 販售，10 月 4 日起先行預訂。三款均售 12,000 日圓加稅：「FIRST IMPACT」以初號機為題，左腳為通常狀態、右腳為暴走狀態的配色；「SECOND IMPACT」左腳為貳號機、右腳為八號機；「THIRD IMPACT」則以特務機關 NERV 為題，採沉穩配色。</p><h4>內容與展開</h4><p>鞋舌飾有 NERV 標誌，鞋跟等處亦有 A.T.Field 等字樣。</p><h4>記錄要點</h4><p>購買者獲贈原創鑰匙扣，送完即止。原卡所載「2017 年四色」未見於官方新聞稿，本版只採官方確認的 2018 年三款。</p><p>2018年中國展開：9月8日公布再度合作限定運動鞋，9月9日零點500雙天貓New Balance旗艦店限時秒殺，配色包括紫綠初號機、粉色八號機、紅色二號機與黑色款。</p><p>2017年中國展開：9月9日天貓預售限量1,000件，9月29日上海外灘旗艦店開業設EVA主題展與限量好禮，11月11日進階防護版發售贈限量禮盒1,000份。</p>",
-   "<h4>聯動概要</h4><p>New Balance Japan 喺 2018 年 10 月 12 日限量發售 EVA 聯乘「Fresh Foam Cruz」，以輕量、高回彈嘅 Fresh Foam 套入式鞋型為基礎，施以作品世界觀嘅配色同細節，喺官方網店、直營店同 EVANGELION STORE 販售，10 月 4 日起先行預訂。三款均售 12,000 日圓加稅：「FIRST IMPACT」以初號機為題，左腳為通常狀態、右腳為暴走狀態嘅配色；「SECOND IMPACT」左腳為貳號機、右腳為八號機；「THIRD IMPACT」就以特務機關 NERV 為題，採沉穩配色。</p><h4>內容同展開</h4><p>鞋舌飾有 NERV 標誌，鞋跟等處亦有 A.T.Field 等字樣。</p><h4>記錄要點</h4><p>購買者獲贈原創鑰匙扣，送完即止。原卡所載「2017 年四色」未見於官方新聞稿，本版只採官方確認嘅 2018 年三款。</p><p>2018年中國展開：9月8日公布再度合作限定運動鞋，9月9日零點500雙天貓New Balance旗艦店限時秒殺，配色包括紫綠初號機、粉色八號機、紅色二號機與黑色款。</p><p>2017年中國展開：9月9日天貓預售限量1,000件，9月29日上海外灘旗艦店開業設EVA主題展與限量好禮，11月11日進階防護版發售贈限量禮盒1,000份。</p>",
-   "<h4>联动概要</h4><p>New Balance Japan 于 2018 年 10 月 12 日限量发售 EVA 联乘“Fresh Foam Cruz”，以轻量、高回弹的 Fresh Foam 套入式鞋型为基础，施以作品世界观的配色与细节，在官方网店、直营店与 EVANGELION STORE 贩售，10 月 4 日起先行预订。三款均售 12,000 日圆加税：“FIRST IMPACT”以初号机为题，左脚为通常状态、右脚为暴走状态的配色；“SECOND IMPACT”左脚为贰号机、右脚为八号机；“THIRD IMPACT”则以特务机关 NERV 为题，采沉稳配色。</p><h4>内容与展开</h4><p>鞋舌饰有 NERV 标志，鞋跟等处亦有 A.T.Field 等字样。</p><h4>记录要点</h4><p>购买者获赠原创钥匙扣，送完即止。原卡所载“2017 年四色”未见于官方新闻稿，本版只采官方确认的 2018 年三款。</p><p>2018年中国展开：9月8日公布再度合作限定运动鞋，9月9日零点500双天猫New Balance旗舰店限时秒杀，配色包括紫绿初号机、粉色八号机、红色二号机与黑色款。</p><p>2017年中国展开：9月9日天猫预售限量1,000件，9月29日上海外滩旗舰店开业设EVA主题展与限量好礼，11月11日进阶防护版发售赠限量礼盒1,000份。</p>",
-   "<h4>Collaboration overview</h4><p>New Balance Japan released the Evangelion Fresh Foam Cruz as a limited edition on 12 October 2018, based on the lightweight, resilient Fresh Foam slip-on with colouring and details drawn from the series, sold through its official online store, direct stores and EVANGELION STORE, with pre-orders from 4 October.All three cost ¥12,000 plus tax: FIRST IMPACT took Unit-01 as its motif, the left shoe in its normal state and the right in berserk colours;</p><p>SECOND IMPACT paired Unit-02 on the left with Unit-08 on the right;</p><h4>What was released</h4><p>THIRD IMPACT used a subdued scheme themed on NERV. The tongue carried the NERV logo, with details such as A.T.</p><p>Field lettering at the heel.</p><h4>Record notes</h4><p>Buyers received an original keychain while stocks lasted. The earlier card's 'four colours in 2017' does not appear in the official release, so this version keeps only the officially confirmed three 2018 models.</p><p>China 2018: renewed limited sneakers announced 8 Sep, 500 pairs flash sale midnight 9 Sep at New Balance Tmall flagship, in purple-green Unit-01, pink Unit-08, red Unit-02 and black.</p><p>China 2017: Tmall preorder limited 1,000 from 9 Sep, Shanghai Bund flagship opened 29 Sep with Evangelion exhibition and gifts, advanced protection edition 11 Nov with 1,000 gift boxes.</p>",
-   "<h4>コラボ概要</h4><p>ニューバランス ジャパンは2018年10月12日、エヴァンゲリオンをイメージした「FRESH FOAM CRUZ」を限定発売した。軽量で反発弾性に優れたFresh Foamのスリッポン構造をベースに、作品の世界観を表すカラーリングとディテールを施し、公式オンラインストア、直営店、EVANGELION STOREで販売。</p><p>10月4日から先行予約を受け付けた。全3型とも12,000円＋税で、「FIRST IMPACT」は初号機をモチーフに左足が通常時、右足が暴走状態の配色。</p><h4>内容と展開</h4><p>「SECOND IMPACT」は左足が2号機、右足が8号機。「THIRD IMPACT」は特務機関NERVをモチーフにしたシックな配色だった。</p><p>シュータンにはNERVロゴ、かかとなどにはA.T.</p><h4>記録メモ</h4><p>Fieldの文字も入った。購入者にはオリジナルキーチェーンが贈られた。</p><p>旧カードの「2017年4色」は公式リリースに確認できないため、本版では公式確認できる2018年の3型のみを記す。</p><p>2018年中国展開：9月8日再合作限定スニーカー発表、9月9日0時500足天猫New Balance旗艦店秒殺、紫緑初号機・ピンク八号機・赤二号機・黒。</p><p>2017年中国展開：9月9日天猫予約限定1,000件、9月29日上海外灘旗艦店開業エヴァ主題展と限定ギフト、11月11日進階防護版ギフトボックス1,000份。</p>",
-   "<h4>콜라보 개요</h4><p>뉴발란스 재팬은 2018년 10월 12일 에반게리온을 이미지한 「FRESH FOAM CRUZ」를 한정 출시했다.가볍고 반발 탄성이 뛰어난 Fresh Foam 슬립온 구조를 베이스로 작품 세계관을 나타내는 배색과 디테일을 적용해 공식 온라인 스토어, 직영점, EVANGELION STORE에서 판매했고 10월 4일부터 사전 예약을 받았다.</p><p>세 종류 모두 12,000엔+세금으로 「FIRST IMPACT」는 초호기를 모티프로 왼발이 통상 상태, 오른발이 폭주 상태 배색이었다. 「SECOND IMPACT」는 왼발이 2호기, 오른발이 8호기, 「THIRD IMPACT」는 특무기관 NERV를 모티프로 한 차분한 배색이었다.</p><h4>내용과 전개</h4><p>혀 부분에는 NERV 로고, 뒤꿈치 등에는 A.T.Field 문자도 들어갔다.</p><h4>기록 요점</h4><p>구매자에게는 오리지널 키체인이 증정됐다.기존 카드의 「2017년 4색」은 공식 릴리스에서 확인되지 않아 이 판에서는 공식 확인 가능한 2018년 3종만 적는다.</p><p>2018년 중국 전개: 9월 8일 재협력 한정 운동화 발표, 9월 9일 0시 500켤레 톈마오 뉴발란스 플래그십 초살, 보라초록 초호기·핑크 8호기·빨강 2호기·검정.</p><p>2017년 중국 전개: 9월 9일 톈마오 예약 한정 1,000개, 9월 29일 상하이 와이탄 플래그십 개업 에바 주제전과 한정 선물, 11월 11일 진계 방호판 선물박스 1,000세트.</p>",
-   "<h4>Resumen de la colaboración</h4><p>New Balance Japan lanzó el 12 de octubre de 2018 el Fresh Foam Cruz de Evangelion en edición limitada, sobre la base slip-on Fresh Foam, ligera y con rebote, con colores y detalles de la serie, vendido en su tienda oficial en línea, tiendas directas y EVANGELION STORE, con reservas desde el 4 de octubre.Los tres costaban 12.000 yenes más impuestos: FIRST IMPACT tomaba la Unidad-01, pie izquierdo en estado normal y derecho en colores berserk;</p><p>SECOND IMPACT combinaba la Unidad-02 a la izquierda con la Unidad-08 a la derecha;</p><h4>Contenido y despliegue</h4><p>THIRD IMPACT usaba un esquema sobrio con tema NERV. La lengüeta llevaba el logo de NERV, con detalles como letras A.T.</p><p>Field en el talón.</p><h4>Notas del registro</h4><p>Los compradores recibían un llavero original hasta agotar existencias. Los «cuatro colores de 2017» de la ficha anterior no aparecen en el comunicado oficial, así que esta versión conserva solo los tres modelos de 2018 confirmados oficialmente.</p><p>China 2018: zapatillas limitadas anunciadas 8 sep, 500 pares venta relámpago medianoche 9 sep Tmall New Balance, morado-verde Unidad-01, rosa Unidad-08, rojo Unidad-02 y negro.</p><p>China 2017: preventa Tmall limitada 1.000 desde 9 sep, insignia Bund Shanghái 29 sep exposición Evangelion y regalos, edición protección avanzada 11 nov cajas regalo 1.000.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>New Balance Japan a sorti le 12 octobre 2018 la Fresh Foam Cruz Evangelion en édition limitée, sur la base slip-on Fresh Foam, légère et rebondissante, aux couleurs et détails de la série, vendue sur sa boutique officielle en ligne, ses boutiques directes et l'EVANGELION STORE, avec précommandes dès le 4 octobre.Les trois coûtaient 12 000 yens hors taxe : FIRST IMPACT prenait l'Unité-01, pied gauche à l'état normal et droit en couleurs berserk ;</p><p>SECOND IMPACT associait l'Unité-02 à gauche et l'Unité-08 à droite ;</p><h4>Contenu et déploiement</h4><p>THIRD IMPACT utilisait un schéma sobre sur le thème de la NERV. La languette portait le logo NERV, avec des détails comme les lettres A.T.</p><p>Field au talon.</p><h4>Notes du registre</h4><p>Les acheteurs recevaient un porte-clés original dans la limite des stocks. Les « quatre couleurs de 2017 » de l'ancienne fiche n'apparaissent pas dans le communiqué officiel ; cette version ne garde que les trois modèles de 2018 confirmés officiellement.</p><p>Chine 2018 : baskets limitées annoncées 8 sept., 500 paires vente éclair minuit 9 sept. Tmall New Balance, violet-vert Unité-01, rose Unité-08, rouge Unité-02 et noir.</p><p>Chine 2017 : précommande Tmall limitée 1 000 dès 9 sept., phare Bund Shanghai 29 sept. exposition Evangelion et cadeaux, édition protection avancée 11 nov. coffrets 1 000.</p>"
-  ],
-  "alt": [
-   "New Balance × EVA Fresh Foam Cruz 紫色波鞋",
-   "New Balance × EVA Fresh Foam Cruz 紫色波鞋",
-   "New Balance × EVA Fresh Foam Cruz 紫色运动鞋",
-   "New Balance × EVA Fresh Foam Cruz purple sneakers",
-   "New Balance×エヴァ Fresh Foam Cruz 紫スニーカー",
-   "뉴발란스×에바 Fresh Foam Cruz 보라 스니커즈",
-   "Zapatillas moradas New Balance × EVA Fresh Foam Cruz",
-   "Baskets violettes New Balance × EVA Fresh Foam Cruz"
-  ],
-  "gal1": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 1",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 1",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 1",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 1",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 1",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 1",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 1",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 1"
-  ],
-  "gal2": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 2",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 2",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 2",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 2",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 2",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 2",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 2",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 2"
-  ],
-  "gal3": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 3",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 3",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 3",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 3",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 3",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 3",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 3",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 3"
-  ],
-  "gal4": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 4",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 4",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 4",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 4",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 4",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 4",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 4",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 4"
-  ],
-  "gal5": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 5",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 5",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 5",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 5",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 5",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 5",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 5",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 5"
-  ],
-  "gal6": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 6",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 6",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 6",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 6",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 6",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 6",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 6",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 6"
-  ],
-  "gal7": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 7",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 7",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 7",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 7",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 7",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 7",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 7",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 7"
-  ],
-  "gal8": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 8",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 8",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 8",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 8",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 8",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 8",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 8",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 8"
-  ],
-  "gal9": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 9",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 9",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 9",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 9",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 9",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 9",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 9",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 9"
-  ],
-  "gal10": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 10",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 10",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 10",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 10",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 10",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 10",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 10",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 10"
-  ],
-  "gal11": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 11",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 11",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 11",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 11",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 11",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 11",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 11",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 11"
-  ],
-  "gal12": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 12",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 12",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 12",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 12",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 12",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 12",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 12",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 12"
-  ],
-  "gal13": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 13",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 13",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 13",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 13",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 13",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 13",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 13",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 13"
-  ],
-  "gal14": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 14",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 14",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 14",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 14",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 14",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 14",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 14",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 14"
-  ],
-  "gal15": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 15",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 15",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 15",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 15",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 15",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 15",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 15",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 15"
-  ],
-  "gal16": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 16",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 16",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 16",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 16",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 16",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 16",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 16",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 16"
-  ],
-  "gal17": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 17",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 17",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 17",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 17",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 17",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 17",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 17",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 17"
-  ],
-  "gal18": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 18",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 18",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 18",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 18",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 18",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 18",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 18",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 18"
-  ],
-  "gal19": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 19",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 19",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 19",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 19",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 19",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 19",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 19",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 19"
-  ],
-  "gal20": [
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 20",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 圖 20",
-   "New Balance Fresh Foam Cruz × EVA（2017–2018） — 图 20",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 20",
-   "New Balance Fresh Foam Cruz × エヴァ（2017–2018） — 画像 20",
-   "뉴발란스 Fresh Foam Cruz × 에바 (2017–2018) — 이미지 20",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Imagen 20",
-   "New Balance Fresh Foam Cruz × Evangelion (2017–2018) — Image 20"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": "2017-09-28",
- "publishedStatus": "provisional",
- "eventPeriod": {
-  "start": "2017",
-  "end": "2018"
- },
- "coverage": {
-  "sourceImages": 21,
-  "detailsChecked": true
- }
+  "updatedAt": "2026-12-28"
 }

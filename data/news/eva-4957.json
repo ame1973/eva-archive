@@ -1,83 +1,299 @@
 {
- "id": "eva-4957",
- "publishedAt": "2018-12-04",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/4957",
-   "label": "EVA INFO JP",
-   "publishedAt": "2018-12-04"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVANGELION STORE網店13週年，序破Q大總選舉及500日圓優惠券 Evangelion Store Online 13th Anniversary: 1.0/2.0/3.0 Grand Election and ¥500 Coupon EVANGELION STOREオンラインは今年で13周年！長らくのご愛顧に感謝して、序破Q大総選挙＆500円クーポンプレゼント！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/4957",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2018 年 12 月 4 日",
-   "2018 年 12 月 4 日",
-   "2018 年 12 月 4 日",
-   "4 Dec 2018",
-   "2018年12月4日",
-   "2018년 12월 4일",
-   "4 dic 2018",
-   "4 déc. 2018"
+  "id": "eva-4957",
+  "publishedAt": "2018-12-04",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2018-12-03",
+    "end": "2019-01-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/4957",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-12-04"
+    }
   ],
-  "t": [
-   "EVANGELION STORE網店13週年，序破Q大總選舉及500日圓優惠券",
-   "EVANGELION STORE網店13週年，序破Q大總選舉同500日圓優惠券",
-   "EVANGELION STORE网店13周年，序破Q大总选举及500日元优惠券",
-   "Evangelion Store Online 13th Anniversary: 1.0/2.0/3.0 Grand Election and ¥500 Coupon",
-   "EVANGELION STOREオンライン13周年、序破Q大総選挙＆500円クーポン",
-   "에반게리온 스토어 온라인 13주년, 서파Q 대총선거＆500엔 쿠폰",
-   "13.º aniversario de Evangelion Store en línea: gran elección 1.0/2.0/3.0 y cupón de 500 yenes",
-   "13 ans d'Evangelion Store en ligne : grande élection 1.0/2.0/3.0 et coupon de 500 yens"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE網店12月15日迎來13週年，12月3日至2019年1月31日舉行角色大總選舉及優惠券活動。",
-   "EVANGELION STORE網店12月15日迎來13週年，12月3日至2019年1月31日舉行角色大總選舉同優惠券活動。",
-   "EVANGELION STORE网店12月15日迎来13周年，12月3日至2019年1月31日举行角色大总选举及优惠券活动。",
-   "Evangelion Store Online turned 13 on 15 December, running a character grand election and coupon campaign from 3 December to 31 January 2019.",
-   "EVANGELION STOREオンラインは12月15日で13周年を迎え、12月3日～2019年1月31日にキャラクター大総選挙とクーポンキャンペーンを開催した。",
-   "에반게리온 스토어 온라인은 12월 15일 13주년을 맞아 12월 3일~2019년 1월 31일 캐릭터 대총선거와 쿠폰 캠페인을 열었다.",
-   "Evangelion Store en línea cumplió 13 años el 15 de diciembre, con gran elección de personajes y campaña de cupón del 3 de diciembre al 31 de enero de 2019.",
-   "Evangelion Store en ligne a fêté ses 13 ans le 15 décembre, avec grande élection de personnages et campagne coupon du 3 décembre au 31 janvier 2019."
+  "search": "EVANGELION STORE オンライン 13周年 序破Q 大総選挙 キャラクター 碇シンジ 綾波レイ アスカ マリ 渚カヲル 500円クーポン 缶バッジ |cat.news",
+  "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-15e66a86e9103fbd149535be1f3e974c.webp",
+  "link": "https://www.eva-info.jp/4957",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2018 年 12 月 4 日",
+      "2018 年 12 月 4 日",
+      "2018 年 12 月 4 日",
+      "4 Dec 2018",
+      "2018年12月4日",
+      "2018년 12월 4일",
+      "4 dic 2018",
+      "4 déc. 2018"
+    ],
+    "t": [
+      "EVANGELION STORE網店13週年，序破Q大總選舉及500日圓優惠券",
+      "EVANGELION STORE網店13週年，序破Q大總選舉同500日圓優惠券",
+      "EVANGELION STORE网店13周年，序破Q大总选举及500日元优惠券",
+      "Evangelion Store Online 13th Anniversary: 1.0/2.0/3.0 Grand Election and ¥500 Coupon",
+      "EVANGELION STOREオンライン13周年、序破Q大総選挙＆500円クーポン",
+      "에반게리온 스토어 온라인 13주년, 서파Q 대총선거＆500엔 쿠폰",
+      "13.º aniversario de Evangelion Store en línea: gran elección 1.0/2.0/3.0 y cupón de 500 yenes",
+      "13 ans d'Evangelion Store en ligne : grande élection 1.0/2.0/3.0 et coupon de 500 yens"
+    ],
+    "short": [
+      "EVANGELION STORE 網店13週年：2018年12月3日至2019年1月31日序破Q角色大總選舉，購物會員全員獲500日圓優惠券。",
+      "EVANGELION STORE 網店13週年：2018年12月3日至2019年1月31日序破Q角色大總選舉，購物會員全員獲500日圓優惠券。",
+      "EVANGELION STORE 网店13周年：2018年12月3日至2019年1月31日序破Q角色大总选举，购物会员全员获500日圆优惠券。",
+      "Evangelion Store online 13th anniversary: 1.0/2.0/3.0 character grand election from 3 December 2018 to 31 January 2019, with a ¥500 coupon for every shopping member.",
+      "EVANGELION STOREオンライン13周年：2018年12月3日〜2019年1月31日に序破Qキャラクター大総選挙、買い物した会員全員に500円クーポン。",
+      "에반게리온 스토어 온라인 13주년: 2018년 12월 3일~2019년 1월 31일 서파Q 캐릭터 대총선거, 구매 회원 전원에게 500엔 쿠폰.",
+      "13.º aniversario de Evangelion Store en línea: gran elección de personajes 1.0/2.0/3.0 del 3 de diciembre de 2018 al 31 de enero de 2019 y cupón de 500 yenes para cada miembro comprador.",
+      "13 ans d'Evangelion Store en ligne : grande élection des personnages 1.0/2.0/3.0 du 3 décembre 2018 au 31 janvier 2019 et coupon de 500 yens pour chaque membre acheteur."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE 網店2018年12月15日（星期六）迎來13週年，2018年12月3日（星期一）至2019年1月31日（星期四）舉行「序破Q回顧！角色大總選舉」及500日圓優惠券活動。</p><h4>詳情</h4><p>選舉候選13名：No.1《序》碇真嗣、No.2《破》碇真嗣、No.3《Q》碇真嗣、No.4《序》綾波麗、No.5《破》綾波麗、No.6《Q》綾波麗（暫稱）、No.7《破》式波・明日香・蘭格雷、No.8《Q》式波・明日香・蘭格雷、No.9《破》真希波・真理・伊拉絲多莉亞斯、No.10《Q》真希波・真理・伊拉絲多莉亞斯、No.11《序》渚薰、No.12《破》渚薰、No.13《Q》渚薰。投給第一名角色的人之中抽選50人，送非賣品序破Q場景襟章13個套裝。</p><h4>相關資訊</h4><p>優惠券：期間內在 EVANGELION STORE 網店購物的會員全員獲500日圓優惠券；必須登記會員，未登記者無法發券；優惠券代碼在1月31日活動結束後以電郵通知。活動頁：<a href=\"https://www.evastore.jp/special_evastore_13th_anniversary\">EVANGELION STORE</a>。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE 網店2018年12月15日（星期六）迎來13週年，2018年12月3日（星期一）至2019年1月31日（星期四）舉行「序破Q回顧！角色大總選舉」及500日圓優惠券活動。</p><h4>詳情</h4><p>選舉候選13名：No.1《序》碇真嗣、No.2《破》碇真嗣、No.3《Q》碇真嗣、No.4《序》綾波麗、No.5《破》綾波麗、No.6《Q》綾波麗（暫稱）、No.7《破》式波・明日香・蘭格雷、No.8《Q》式波・明日香・蘭格雷、No.9《破》真希波・真理・伊拉絲多莉亞斯、No.10《Q》真希波・真理・伊拉絲多莉亞斯、No.11《序》渚薰、No.12《破》渚薰、No.13《Q》渚薰。投給第一名角色的人之中抽選50人，送非賣品序破Q場景襟章13個套裝。</p><h4>相關資訊</h4><p>優惠券：期間內在 EVANGELION STORE 網店購物的會員全員獲500日圓優惠券；必須登記會員，未登記者無法發券；優惠券代碼在1月31日活動結束後以電郵通知。活動頁：<a href=\"https://www.evastore.jp/special_evastore_13th_anniversary\">EVANGELION STORE</a>。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE 网店2018年12月15日（星期六）迎来13周年，2018年12月3日（星期一）至2019年1月31日（星期四）举行“序破Q回顾！角色大总选举”及500日圆优惠券活动。</p><h4>详情</h4><p>选举候选13名：No.1《序》碇真嗣、No.2《破》碇真嗣、No.3《Q》碇真嗣、No.4《序》绫波丽、No.5《破》绫波丽、No.6《Q》绫波丽（暂称）、No.7《破》式波・明日香・兰格雷、No.8《Q》式波・明日香・兰格雷、No.9《破》真希波・真理・伊拉丝多莉亚斯、No.10《Q》真希波・真理・伊拉丝多莉亚斯、No.11《序》渚薰、No.12《破》渚薰、No.13《Q》渚薰。投给第一名角色的人之中抽选50人，送非卖品序破Q场景襟章13个套装。</p><h4>相关信息</h4><p>优惠券：期间内在 EVANGELION STORE 网店购物的会员全员获500日圆优惠券；必须登记会员，未登记者无法发券；优惠券代码在1月31日活动结束后以电邮通知。活动页：<a href=\"https://www.evastore.jp/special_evastore_13th_anniversary\">EVANGELION STORE</a>。</p>",
+      "<h4>Overview</h4><p>The Evangelion Store online shop marked its 13th anniversary on Saturday 15 December 2018, running the 1.0/2.0/3.0 Playback Character Grand Election and a ¥500 coupon campaign from Monday 3 December 2018 to Thursday 31 January 2019.</p><h4>Details</h4><p>Thirteen candidates: No.1 Shinji (1.0), No.2 Shinji (2.0), No.3 Shinji (3.0), No.4 Rei (1.0), No.5 Rei (2.0), No.6 Rei Ayanami (tentative name, 3.0), No.7 Asuka Shikinami Langley (2.0), No.8 Asuka (3.0), No.9 Mari Makinami Illustrious (2.0), No.10 Mari (3.0), No.11 Kaworu Nagisa (1.0), No.12 Kaworu (2.0), No.13 Kaworu (3.0). Fifty voters for the winning character were drawn to receive a not-for-sale set of 13 scene badges from 1.0/2.0/3.0.</p><h4>Related</h4><p>Coupon: every member who shopped at the Evangelion Store online shop during the period received a ¥500 coupon; membership registration was required and coupons could not be issued without it; codes were emailed after the campaign ended on 31 January. Campaign page: <a href=\"https://www.evastore.jp/special_evastore_13th_anniversary\">Evangelion Store</a>.</p>",
+      "<h4>概要</h4><p>EVANGELION STOREオンラインは2018年12月15日（土）で13周年を迎え、2018年12月3日（月）から2019年1月31日（木）まで「序破Qふりかえりプレイバック！キャラクター大総選挙」と500円クーポンキャンペーンを実施した。</p><h4>詳細</h4><p>出馬13名：No.1『序』碇シンジ、No.2『破』碇シンジ、No.3『Q』碇シンジ、No.4『序』綾波レイ、No.5『破』綾波レイ、No.6『Q』アヤナミレイ（仮称）、No.7『破』式波・アスカ・ラングレー、No.8『Q』式波・アスカ・ラングレー、No.9『破』真希波・マリ・イラストリアス、No.10『Q』真希波・マリ・イラストリアス、No.11『序』渚カヲル、No.12『破』渚カヲル、No.13『Q』渚カヲル。一位キャラに投票した人から抽選50名に非売品の序破Qシーン缶バッジ13個セットを贈った。</p><h4>関連情報</h4><p>クーポン：期間中にEVANGELION STOREオンラインで買い物した会員全員に500円クーポン。会員登録が必要で、未登録者には発行できなかった。コードは1月31日の終了後にメールで案内された。特設ページ：<a href=\"https://www.evastore.jp/special_evastore_13th_anniversary\">EVANGELION STORE</a>。</p>",
+      "<h4>개요</h4><p>에반게리온 스토어 온라인은 2018년 12월 15일(토) 13주년을 맞았고, 2018년 12월 3일(월)부터 2019년 1월 31일(목)까지 「서파Q 되돌아보기! 캐릭터 대총선거」와 500엔 쿠폰 캠페인을 실시했다.</p><h4>상세</h4><p>후보 13명: No.1 『서』 이카리 신지, No.2 『파』 신지, No.3 『Q』 신지, No.4 『서』 아야나미 레이, No.5 『파』 레이, No.6 『Q』 아야나미 레이(가칭), No.7 『파』 시키나미 아스카 랑그레이, No.8 『Q』 아스카, No.9 『파』 마키나미 마리 일러스트리어스, No.10 『Q』 마리, No.11 『서』 나기사 카오루, No.12 『파』 카오루, No.13 『Q』 카오루. 1위 캐릭터 투표자 중 추첨 50명에게 비매품 서파Q 장면 캔배지 13개 세트를 증정했다.</p><h4>관련 정보</h4><p>쿠폰: 기간 중 에반게리온 스토어 온라인에서 구매한 회원 전원에게 500엔 쿠폰을 지급했다. 회원 등록이 필요했고 미등록자에게는 발급할 수 없었다. 코드는 1월 31일 종료 후 이메일로 안내됐다. 캠페인 페이지: <a href=\"https://www.evastore.jp/special_evastore_13th_anniversary\">EVANGELION STORE</a>.</p>",
+      "<h4>Resumen</h4><p>La tienda en línea Evangelion Store cumplió 13 años el sábado 15 de diciembre de 2018 y celebró la Gran Elección de Personajes 1.0/2.0/3.0 y una campaña de cupón de 500 yenes del lunes 3 de diciembre de 2018 al jueves 31 de enero de 2019.</p><h4>Detalles</h4><p>Trece candidatos: n.º 1 Shinji (1.0), n.º 2 Shinji (2.0), n.º 3 Shinji (3.0), n.º 4 Rei (1.0), n.º 5 Rei (2.0), n.º 6 Rei Ayanami (nombre provisional, 3.0), n.º 7 Asuka Shikinami Langley (2.0), n.º 8 Asuka (3.0), n.º 9 Mari Makinami Illustrious (2.0), n.º 10 Mari (3.0), n.º 11 Kaworu Nagisa (1.0), n.º 12 Kaworu (2.0), n.º 13 Kaworu (3.0). Entre quienes votaron al ganador se sortearon 50 sets no venales de 13 chapas de escenas de 1.0/2.0/3.0.</p><h4>Relacionado</h4><p>Cupón: todos los miembros que compraron en Evangelion Store en línea durante el periodo recibieron un cupón de 500 yenes; el registro de miembro era obligatorio y sin él no se podía emitir; los códigos se enviaron por correo tras finalizar el 31 de enero. Página: <a href=\"https://www.evastore.jp/special_evastore_13th_anniversary\">Evangelion Store</a>.</p>",
+      "<h4>Aperçu</h4><p>La boutique en ligne Evangelion Store a fêté ses 13 ans le samedi 15 décembre 2018 et a organisé la Grande Élection des personnages 1.0/2.0/3.0 ainsi qu'une campagne de coupon de 500 yens du lundi 3 décembre 2018 au jeudi 31 janvier 2019.</p><h4>Détails</h4><p>Treize candidats : n°1 Shinji (1.0), n°2 Shinji (2.0), n°3 Shinji (3.0), n°4 Rei (1.0), n°5 Rei (2.0), n°6 Rei Ayanami (nom provisoire, 3.0), n°7 Asuka Shikinami Langley (2.0), n°8 Asuka (3.0), n°9 Mari Makinami Illustrious (2.0), n°10 Mari (3.0), n°11 Kaworu Nagisa (1.0), n°12 Kaworu (2.0), n°13 Kaworu (3.0). Cinquante votants du personnage gagnant ont été tirés au sort pour un set hors commerce de 13 badges de scènes 1.0/2.0/3.0.</p><h4>Liens</h4><p>Coupon : tous les membres ayant acheté chez Evangelion Store en ligne pendant la période ont reçu un coupon de 500 yens ; l'inscription membre était requise et sans elle aucun coupon ne pouvait être émis ; les codes ont été envoyés par e-mail après la fin le 31 janvier. Page : <a href=\"https://www.evastore.jp/special_evastore_13th_anniversary\">Evangelion Store</a>.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE網店12月15日迎來13週年，12月3日至2019年1月31日舉行角色大總選舉及優惠券活動。",
+      "EVANGELION STORE網店12月15日迎來13週年，12月3日至2019年1月31日舉行角色大總選舉同優惠券活動。",
+      "EVANGELION STORE网店12月15日迎来13周年，12月3日至2019年1月31日举行角色大总选举及优惠券活动。",
+      "Evangelion Store Online turned 13 on 15 December, running a character grand election and coupon campaign from 3 December to 31 January 2019.",
+      "EVANGELION STOREオンラインは12月15日で13周年を迎え、12月3日～2019年1月31日にキャラクター大総選挙とクーポンキャンペーンを開催した。",
+      "에반게리온 스토어 온라인은 12월 15일 13주년을 맞아 12월 3일~2019년 1월 31일 캐릭터 대총선거와 쿠폰 캠페인을 열었다.",
+      "Evangelion Store en línea cumplió 13 años el 15 de diciembre, con gran elección de personajes y campaña de cupón del 3 de diciembre al 31 de enero de 2019.",
+      "Evangelion Store en ligne a fêté ses 13 ans le 15 décembre, avec grande élection de personnages et campagne coupon du 3 décembre au 31 janvier 2019."
+    ],
+    "p1": [
+      "期間：2018-12-03 至 2019-01-31",
+      "期間：2018-12-03 至 2019-01-31",
+      "期间：2018-12-03 至 2019-01-31",
+      "Period: 3 Dec 2018 – 31 Jan 2019",
+      "期間：2018-12-03〜2019-01-31",
+      "기간: 2018-12-03~2019-01-31",
+      "Periodo: 3 dic 2018 – 31 ene 2019",
+      "Période : 3 déc. 2018 – 31 janv. 2019"
+    ],
+    "p2": [
+      "獎品：襟章13個套裝抽50人；優惠券500日圓",
+      "獎品：襟章13個套裝抽50人；優惠券500日圓",
+      "奖品：襟章13个套装抽50人；优惠券500日圆",
+      "Prize: 13-badge set for 50 drawn voters; ¥500 coupon",
+      "景品：缶バッジ13個セット抽選50名、500円クーポン",
+      "경품: 캔배지 13개 세트 추첨 50명, 500엔 쿠폰",
+      "Premio: set de 13 chapas para 50 sorteados; cupón de 500 yenes",
+      "Lot : set de 13 badges pour 50 tirés au sort ; coupon de 500 yens"
+    ],
+    "gal1": [
+      "非賣品序破Q場景襟章13個套裝",
+      "非賣品序破Q場景襟章13個套裝",
+      "非卖品序破Q场景襟章13个套装",
+      "Not-for-sale set of 13 scene badges from 1.0/2.0/3.0",
+      "非売品・序破Qシーン缶バッジ13個セット",
+      "비매품 서파Q 장면 캔배지 13개 세트",
+      "Set no venal de 13 chapas de escenas 1.0/2.0/3.0",
+      "Set hors commerce de 13 badges de scènes 1.0/2.0/3.0"
+    ],
+    "gal2": [
+      "No.1《序》碇真嗣",
+      "No.1《序》碇真嗣",
+      "No.1《序》碇真嗣",
+      "No.1 Shinji Ikari (1.0)",
+      "No.1『序』碇シンジ",
+      "No.1 『서』 이카리 신지",
+      "N.º 1 Shinji Ikari (1.0)",
+      "N°1 Shinji Ikari (1.0)"
+    ],
+    "gal3": [
+      "No.2《破》碇真嗣",
+      "No.2《破》碇真嗣",
+      "No.2《破》碇真嗣",
+      "No.2 Shinji Ikari (2.0)",
+      "No.2『破』碇シンジ",
+      "No.2 『파』 이카리 신지",
+      "N.º 2 Shinji Ikari (2.0)",
+      "N°2 Shinji Ikari (2.0)"
+    ],
+    "gal4": [
+      "No.3《Q》碇真嗣",
+      "No.3《Q》碇真嗣",
+      "No.3《Q》碇真嗣",
+      "No.3 Shinji Ikari (3.0)",
+      "No.3『Q』碇シンジ",
+      "No.3 『Q』 이카리 신지",
+      "N.º 3 Shinji Ikari (3.0)",
+      "N°3 Shinji Ikari (3.0)"
+    ],
+    "gal5": [
+      "No.4《序》綾波麗",
+      "No.4《序》綾波麗",
+      "No.4《序》绫波丽",
+      "No.4 Rei Ayanami (1.0)",
+      "No.4『序』綾波レイ",
+      "No.4 『서』 아야나미 레이",
+      "N.º 4 Rei Ayanami (1.0)",
+      "N°4 Rei Ayanami (1.0)"
+    ],
+    "gal6": [
+      "No.5《破》綾波麗",
+      "No.5《破》綾波麗",
+      "No.5《破》绫波丽",
+      "No.5 Rei Ayanami (2.0)",
+      "No.5『破』綾波レイ",
+      "No.5 『파』 아야나미 레이",
+      "N.º 5 Rei Ayanami (2.0)",
+      "N°5 Rei Ayanami (2.0)"
+    ],
+    "gal7": [
+      "No.6《Q》綾波麗（暫稱）",
+      "No.6《Q》綾波麗（暫稱）",
+      "No.6《Q》绫波丽（暂称）",
+      "No.6 Rei Ayanami, tentative name (3.0)",
+      "No.6『Q』アヤナミレイ（仮称）",
+      "No.6 『Q』 아야나미 레이(가칭)",
+      "N.º 6 Rei Ayanami, nombre provisional (3.0)",
+      "N°6 Rei Ayanami, nom provisoire (3.0)"
+    ],
+    "gal8": [
+      "No.7《破》式波・明日香・蘭格雷",
+      "No.7《破》式波・明日香・蘭格雷",
+      "No.7《破》式波・明日香・兰格雷",
+      "No.7 Asuka Shikinami Langley (2.0)",
+      "No.7『破』式波・アスカ・ラングレー",
+      "No.7 『파』 시키나미 아스카 랑그레이",
+      "N.º 7 Asuka Shikinami Langley (2.0)",
+      "N°7 Asuka Shikinami Langley (2.0)"
+    ],
+    "gal9": [
+      "No.8《Q》式波・明日香・蘭格雷",
+      "No.8《Q》式波・明日香・蘭格雷",
+      "No.8《Q》式波・明日香・兰格雷",
+      "No.8 Asuka Shikinami Langley (3.0)",
+      "No.8『Q』式波・アスカ・ラングレー",
+      "No.8 『Q』 시키나미 아스카 랑그레이",
+      "N.º 8 Asuka Shikinami Langley (3.0)",
+      "N°8 Asuka Shikinami Langley (3.0)"
+    ],
+    "gal10": [
+      "No.9《破》真希波・真理・伊拉絲多莉亞斯",
+      "No.9《破》真希波・真理・伊拉絲多莉亞斯",
+      "No.9《破》真希波・真理・伊拉丝多莉亚斯",
+      "No.9 Mari Makinami Illustrious (2.0)",
+      "No.9『破』真希波・マリ・イラストリアス",
+      "No.9 『파』 마키나미 마리 일러스트리어스",
+      "N.º 9 Mari Makinami Illustrious (2.0)",
+      "N°9 Mari Makinami Illustrious (2.0)"
+    ],
+    "gal11": [
+      "No.10《Q》真希波・真理・伊拉絲多莉亞斯",
+      "No.10《Q》真希波・真理・伊拉絲多莉亞斯",
+      "No.10《Q》真希波・真理・伊拉丝多莉亚斯",
+      "No.10 Mari Makinami Illustrious (3.0)",
+      "No.10『Q』真希波・マリ・イラストリアス",
+      "No.10 『Q』 마키나미 마리 일러스트리어스",
+      "N.º 10 Mari Makinami Illustrious (3.0)",
+      "N°10 Mari Makinami Illustrious (3.0)"
+    ],
+    "gal12": [
+      "No.11《序》渚薰",
+      "No.11《序》渚薰",
+      "No.11《序》渚薰",
+      "No.11 Kaworu Nagisa (1.0)",
+      "No.11『序』渚カヲル",
+      "No.11 『서』 나기사 카오루",
+      "N.º 11 Kaworu Nagisa (1.0)",
+      "N°11 Kaworu Nagisa (1.0)"
+    ],
+    "gal13": [
+      "No.12《破》渚薰",
+      "No.12《破》渚薰",
+      "No.12《破》渚薰",
+      "No.12 Kaworu Nagisa (2.0)",
+      "No.12『破』渚カヲル",
+      "No.12 『파』 나기사 카오루",
+      "N.º 12 Kaworu Nagisa (2.0)",
+      "N°12 Kaworu Nagisa (2.0)"
+    ],
+    "gal14": [
+      "No.13《Q》渚薰",
+      "No.13《Q》渚薰",
+      "No.13《Q》渚薰",
+      "No.13 Kaworu Nagisa (3.0)",
+      "No.13『Q』渚カヲル",
+      "No.13 『Q』 나기사 카오루",
+      "N.º 13 Kaworu Nagisa (3.0)",
+      "N°13 Kaworu Nagisa (3.0)"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ef342f8833b82eb0a99c43ada16a8d8f.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8351d9cad83e384a0cde54203bf822e0.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a3ff6780d0191cdbccdf95638cbc8c2a.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a2c3982418f07748e88127ca538db586.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e477ceae03e8737143b971749ea68c76.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-273cb89e4f15fd8db7bc43d79f2f6491.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d30952ed433284303e41774c64919513.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-abbc617d71d1c9ec7ebf50a19d7498a9.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2eadfd54bac29b821a1da8f8eb068b7c.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c1bd7593f8496923330c5b23fa656dbb.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-92e28ea034f9274f84d04be96e107415.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e7be158226be2d5480e53967284221cc.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dddeb7ec69c7eb3308542819462938c8.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-57477e94fdc55c9f2ec8b32a16de6978.webp",
+      "altKey": "gal14"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE網店12月15日迎來13週年，12月3日至2019年1月31日舉行角色大總選舉及優惠券活動。</p><h4>詳情</h4><p>選舉候選為《序》《破》《Q》各作的真嗣、麗、明日香、真理、薰共13名駕駛員版本，投給第一名者中抽50人送非賣品序破Q場景襟章13個套裝。期間購物的會員全員獲500日圓優惠券，代碼於活動結束後以電郵通知。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE網店12月15日迎來13週年，12月3日至2019年1月31日舉行角色大總選舉同優惠券活動。</p><h4>詳情</h4><p>選舉候選為《序》《破》《Q》各作嘅真嗣、麗、明日香、真理、薰共13名駕駛員版本，投畀第一名者中抽50人送非賣品序破Q場景襟章13個套裝。期間購物嘅會員全員獲500日圓優惠券，代碼喺活動結束後以電郵通知。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE网店12月15日迎来13周年，12月3日至2019年1月31日举行角色大总选举及优惠券活动。</p><h4>详情</h4><p>选举候选为《序》《破》《Q》各作的真嗣、丽、明日香、真理、薰共13名驾驶员版本，投给第一名者中抽50人送非卖品序破Q场景徽章13个套装。期间购物的会员全员获500日元优惠券，代码于活动结束后以电邮通知。</p>",
-   "<h4>Overview</h4><p>Evangelion Store Online turned 13 on 15 December, running a character grand election and coupon campaign from 3 December to 31 January 2019.</p><h4>Details</h4><p>Thirteen pilot versions of Shinji, Rei, Asuka, Mari and Kaworu across 1.0, 2.0 and 3.0 stood for election; 50 voters for the winner would receive a not-for-sale set of 13 scene badges. Members shopping in the period all received a ¥500 coupon code by email after the campaign.</p>",
-   "<h4>概要</h4><p>EVANGELION STOREオンラインは12月15日で13周年を迎え、12月3日～2019年1月31日にキャラクター大総選挙とクーポンキャンペーンを開催した。</p><h4>詳細</h4><p>出馬は『序』『破』『Q』のシンジ、レイ、アスカ、マリ、カヲル計13バージョン。一位を投票した方から抽選50名に非売品シーン缶バッジ13個セット。期間中に購入した会員全員に500円クーポンを発行し、コードは終了後にメールで案内。</p>",
-   "<h4>개요</h4><p>에반게리온 스토어 온라인은 12월 15일 13주년을 맞아 12월 3일~2019년 1월 31일 캐릭터 대총선거와 쿠폰 캠페인을 열었다.</p><h4>상세</h4><p>출마는 『서』『파』『Q』의 신지, 레이, 아스카, 마리, 카오루 총 13버전. 1위를 투표한 사람 중 추첨 50명에게 비매품 장면 캔뱃지 13개 세트. 기간 중 구매한 회원 전원에게 500엔 쿠폰을 발행하고 코드는 종료 후 메일로 안내.</p>",
-   "<h4>Resumen</h4><p>Evangelion Store en línea cumplió 13 años el 15 de diciembre, con gran elección de personajes y campaña de cupón del 3 de diciembre al 31 de enero de 2019.</p><h4>Detalles</h4><p>Se presentaron trece versiones de Shinji, Rei, Asuka, Mari y Kaworu en 1.0, 2.0 y 3.0; 50 votantes del ganador recibirían un set no comercial de 13 chapas de escenas. Los miembros que compraran en el periodo recibían un cupón de 500 yenes por correo tras la campaña.</p>",
-   "<h4>Aperçu</h4><p>Evangelion Store en ligne a fêté ses 13 ans le 15 décembre, avec grande élection de personnages et campagne coupon du 3 décembre au 31 janvier 2019.</p><h4>Détails</h4><p>Treize versions de Shinji, Rei, Asuka, Mari et Kaworu dans 1.0, 2.0 et 3.0 étaient candidates ; 50 votants du gagnant recevraient un set hors commerce de 13 badges de scènes. Les membres achetant pendant la période recevaient un coupon de 500 yens par e-mail après la campagne.</p>"
-  ],
-  "d": [
-   "EVANGELION STORE網店12月15日迎來13週年，12月3日至2019年1月31日舉行角色大總選舉及優惠券活動。",
-   "EVANGELION STORE網店12月15日迎來13週年，12月3日至2019年1月31日舉行角色大總選舉同優惠券活動。",
-   "EVANGELION STORE网店12月15日迎来13周年，12月3日至2019年1月31日举行角色大总选举及优惠券活动。",
-   "Evangelion Store Online turned 13 on 15 December, running a character grand election and coupon campaign from 3 December to 31 January 2019.",
-   "EVANGELION STOREオンラインは12月15日で13周年を迎え、12月3日～2019年1月31日にキャラクター大総選挙とクーポンキャンペーンを開催した。",
-   "에반게리온 스토어 온라인은 12월 15일 13주년을 맞아 12월 3일~2019년 1월 31일 캐릭터 대총선거와 쿠폰 캠페인을 열었다.",
-   "Evangelion Store en línea cumplió 13 años el 15 de diciembre, con gran elección de personajes y campaña de cupón del 3 de diciembre al 31 de enero de 2019.",
-   "Evangelion Store en ligne a fêté ses 13 ans le 15 décembre, avec grande élection de personnages et campagne coupon du 3 décembre au 31 janvier 2019."
-  ],
-  "p1": [
-   "日期／期間：2018-12-04",
-   "日期／期間：2018-12-04",
-   "日期／期间：2018-12-04",
-   "Date / Period: 2018-12-04",
-   "日付・期間：2018-12-04",
-   "날짜·기간：2018-12-04",
-   "Fecha / periodo: 2018-12-04",
-   "Date / période: 2018-12-04"
-  ]
- }
+  "coverage": {
+    "sourceImages": 15,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-28"
 }
