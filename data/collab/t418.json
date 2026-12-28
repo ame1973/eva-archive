@@ -1,51 +1,88 @@
 {
  "id": "t418",
- "partners": ["bandai-spirits"],
+ "partners": [
+  "bandai-spirits",
+  "bandai"
+ ],
  "category": "products",
  "order": 1324,
  "regions": [
   "jp"
  ],
- "search": "BANDAI SPIRITS NXEDGE STYLE ネクスエッジスタイル 第9の使徒 第9使徒 3号機 3號機 使徒化腕部 使徒化手臂 エントリープラグ 插入栓 2019|cat.collab",
+ "search": "BANDAI SPIRITS バンダイ NXEDGE STYLE ネクスエッジスタイル EVA UNIT エヴァンゲリオン量産機 量產機 Mass Production Unit 第9の使徒 第9使徒 3号機 3號機 使徒化腕部 エントリープラグ 插入栓 ロンギヌスの槍 朗基努斯之槍 プレミアムバンダイ 魂ウェブ商店 2018 2019|cat.collab",
  "searchIdx": 2468,
  "unconfirmed": true,
- "titleFallback": "BANDAI SPIRITS NXEDGE STYLE 福音戰士系列（2019）",
+ "titleFallback": "BANDAI SPIRITS NXEDGE STYLE 福音戰士系列（2018–2019）",
  "images": [
   {
    "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1c6dab0a1c38cc1f7bcb569fde5700c7.webp",
    "alt": "NXEDGE STYLE 第 9 使徒主視覺與對峙場面",
    "altKey": "alt",
-   "strip": 0
+   "strip": 0,
+   "stage": "2019-10-09"
   },
   {
    "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-03fa417635da83d40712e4e73a11043c.webp",
    "alt": "第 9 使徒伸展手臂姿勢",
    "altKey": "gal1",
-   "strip": 1
+   "strip": 1,
+   "stage": "2019-10-09"
   },
   {
    "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e21184abe69799e7161826187061ad27.webp",
    "alt": "第 9 使徒低伏姿勢",
    "altKey": "gal2",
-   "strip": 2
+   "strip": 1,
+   "stage": "2019-10-09"
   },
   {
    "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3649862881cbbb75af586a1013aeb9fd.webp",
    "alt": "第 9 使徒張口姿勢",
    "altKey": "gal3",
-   "strip": 3
+   "strip": 1,
+   "stage": "2019-10-09"
   },
   {
    "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-36a49725c284608d43f205a7cd05c1fe.webp",
    "alt": "第 9 使徒與初號機對峙場面",
    "altKey": "gal4",
-   "strip": 4
+   "strip": 1,
+   "stage": "2019-10-09"
   },
   {
    "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4dd38511bdb9ce6849abfe9c0a32b761.webp",
    "alt": "3 號機形態站立姿勢",
    "altKey": "gal5",
-   "strip": 5
+   "strip": 1,
+   "stage": "2019-10-09"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb9d064c47baebc5e8173f0b7f5212d0.webp",
+   "alt": "NXEDGE STYLE 量產機限定販售主視覺（試作品）",
+   "altKey": "gal6",
+   "strip": 1,
+   "stage": "2018-08-02"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b614cab8a16e3d0be94ae340541d41f6.webp",
+   "alt": "量產機試作品雙姿態，展翼持雙刃刀",
+   "altKey": "gal7",
+   "strip": 1,
+   "stage": "2018-08-02"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-72db1d8b8057772004d9dac889b7cff9.webp",
+   "alt": "量產機試作品與2號機【TV版】對戰展示",
+   "altKey": "gal8",
+   "strip": 1,
+   "stage": "2018-08-02"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2a90b35137e3131c0a7a19bc3326fccc.webp",
+   "alt": "多隻量產機試作品圍攻2號機展示",
+   "altKey": "gal9",
+   "strip": 1,
+   "stage": "2018-08-02"
   }
  ],
  "sources": [
@@ -53,63 +90,72 @@
    "href": "https://www.eva-info.jp/7113",
    "label": "EVA INFO JP",
    "publishedAt": "2019-10-09"
+  },
+  {
+   "href": "https://www.eva-info.jp/4570",
+   "label": "EVA INFO JP",
+   "publishedAt": "2018-08-02"
   }
  ],
  "extraCloseDiv": false,
- "publishedAt": "2019-10-09",
+ "publishedAt": "2018-08-02",
  "publishedStatus": "confirmed",
  "releaseAt": null,
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2018-08",
+  "end": "2019-10"
+ },
  "coverage": {
-  "sourceImages": 6,
+  "sourceImages": 10,
   "detailsChecked": true,
-  "imagesOmitted": "Batch67 new card: 6 images synced from news:eva-7113. Price and release date not stated in announcement; Evangelion Store product link HTTP 404 checked 2026-12-27, not linked."
+  "imagesOmitted": "Batch67: 6 images synced from news:eva-7113 (stage 2019-10-09); price/release date not stated there, Evangelion Store link 404 checked 2026-12-27. Batch74: 4 prototype images synced from news:eva-4570 (stage 2018-08-02); dead EVA STORE product link 404 checked 2026-12-28, not linked."
  },
  "related": [
-  "news:eva-7113"
+  "news:eva-7113",
+  "news:eva-4570"
  ],
  "addedAt": "2026-12-27",
- "updatedAt": "2026-12-27",
+ "updatedAt": "2026-12-28",
  "i18n": {
   "t": [
-   "BANDAI SPIRITS NXEDGE STYLE 福音戰士系列（2019）",
-   "BANDAI SPIRITS NXEDGE STYLE 福音戰士系列（2019）",
-   "BANDAI SPIRITS NXEDGE STYLE 福音战士系列（2019）",
-   "Bandai Spirits NXEdge Style Evangelion Line (2019)",
-   "BANDAI SPIRITS NXEDGE STYLE エヴァンゲリオンシリーズ（2019）",
-   "BANDAI SPIRITS NXEDGE STYLE 에반게리온 라인(2019)",
-   "Línea Evangelion NXEdge Style de Bandai Spirits (2019)",
-   "Gamme Evangelion NXEdge Style de Bandai Spirits (2019)"
+   "BANDAI SPIRITS NXEDGE STYLE 福音戰士系列（2018–2019）",
+   "BANDAI SPIRITS NXEDGE STYLE 福音戰士系列（2018–2019）",
+   "BANDAI SPIRITS NXEDGE STYLE 福音战士系列（2018–2019）",
+   "Bandai Spirits NXEdge Style Evangelion Line (2018–2019)",
+   "BANDAI SPIRITS NXEDGE STYLE エヴァンゲリオンシリーズ（2018–2019）",
+   "BANDAI SPIRITS NXEDGE STYLE 에반게리온 라인 (2018–2019)",
+   "Línea Evangelion NXEdge Style de Bandai Spirits (2018–2019)",
+   "Gamme Evangelion NXEdge Style de Bandai Spirits (2018–2019)"
   ],
   "o": [
-   "BANDAI SPIRITS",
-   "BANDAI SPIRITS",
-   "BANDAI SPIRITS",
-   "BANDAI SPIRITS",
-   "BANDAI SPIRITS",
-   "BANDAI SPIRITS",
-   "BANDAI SPIRITS",
-   "BANDAI SPIRITS"
+   "BANDAI SPIRITS／Bandai NXEDGE STYLE [EVA UNIT]",
+   "BANDAI SPIRITS／Bandai NXEDGE STYLE [EVA UNIT]",
+   "BANDAI SPIRITS／Bandai NXEDGE STYLE [EVA UNIT]",
+   "BANDAI SPIRITS / Bandai NXEdge Style [EVA UNIT]",
+   "BANDAI SPIRITS／バンダイ NXEDGE STYLE [EVA UNIT]",
+   "BANDAI SPIRITS / Bandai NXEdge Style [EVA UNIT]",
+   "BANDAI SPIRITS / Bandai NXEdge Style [EVA UNIT]",
+   "BANDAI SPIRITS / Bandai NXEdge Style [EVA UNIT]"
   ],
   "s": [
-   "BANDAI SPIRITS NXEDGE STYLE 於 2019 年公布第 9 使徒可動模型，替換部件可重現 3 號機與第 9 使徒兩種形態，於 EVANGELION STORE 販售。",
-   "BANDAI SPIRITS NXEDGE STYLE 於 2019 年公布第 9 使徒可動模型，替換部件可重現 3 號機與第 9 使徒兩種形態，於 EVANGELION STORE 販售。",
-   "BANDAI SPIRITS NXEDGE STYLE 于 2019 年公布第 9 使徒可动模型，替换部件可重现 3 号机与第 9 使徒两种形态，于 EVANGELION STORE 贩售。",
-   "Bandai Spirits announced an NXEdge Style 9th Angel figure in 2019, with interchangeable parts recreating both Unit-03 and 9th Angel forms, sold at the Evangelion Store.",
-   "BANDAI SPIRITSのNXEDGE STYLE第9の使徒が2019年に発表され、パーツ差し替えで3号機と第9の使徒の2形態を再現し、EVANGELION STOREで販売された。",
-   "BANDAI SPIRITS NXEDGE STYLE 제9사도 피규어가 2019년 발표돼 부품 교체로 3호기와 제9사도 두 형태를 재현하며 EVANGELION STORE에서 판매됐다.",
-   "Bandai Spirits anunció en 2019 una figura NXEdge Style del 9.º Ángel, con piezas intercambiables para recrear las formas Unidad-03 y 9.º Ángel, vendida en Evangelion Store.",
-   "Bandai Spirits a annoncé en 2019 une figurine NXEdge Style du 9e Ange, pièces interchangeables recréant les formes Unité-03 et 9e Ange, vendue à l’Evangelion Store."
+   "Bandai／BANDAI SPIRITS NXEDGE STYLE 福音戰士可動模型 2018 年推出量產機限定販售（4,860 日圓含稅、12 月寄送），2019 年再公布第 9 使徒，替換部件可重現 3 號機與使徒兩形態。",
+   "Bandai／BANDAI SPIRITS NXEDGE STYLE 福音戰士可動模型 2018 年推出量產機限定販售（4,860 日圓含稅、12 月寄送），2019 年再公布第 9 使徒，替換部件可重現 3 號機與使徒兩形態。",
+   "Bandai／BANDAI SPIRITS NXEDGE STYLE 福音战士可动模型 2018 年推出量产机限定贩售（4,860 日圆含税、12 月寄送），2019 年再公布第 9 使徒，替换部件可重现 3 号机与使徒两形态。",
+   "Bandai / Bandai Spirits NXEdge Style Evangelion figures offered the Mass Production Unit as a limited sale in 2018 (¥4,860 tax included, December shipping), then announced the 9th Angel in 2019 with interchangeable parts for Unit-03 and Angel forms.",
+   "バンダイ／BANDAI SPIRITSのNXEDGE STYLEエヴァンゲリオン可動フィギュアは2018年に量産機限定販売（4,860円税込、12月発送）、2019年に第9の使徒を発表し差し替えパーツで3号機と使徒の2形態を再現した。",
+   "Bandai / BANDAI SPIRITS NXEDGE STYLE 에반게리온 가동 피규어는 2018년 양산기 한정 판매(4,860엔 세금 포함, 12월 발송), 2019년 제9사도를 발표해 교체 부품으로 3호기와 사도 두 형태를 재현했다.",
+   "Las figuras Evangelion NXEdge Style de Bandai / Bandai Spirits ofrecieron la Unidad de Producción en Masa en venta limitada en 2018 (4.860 yenes con impuestos, envío en diciembre) y anunciaron el 9.º Ángel en 2019 con piezas intercambiables para formas Unidad-03 y Ángel.",
+   "Les figurines Evangelion NXEdge Style Bandai / Bandai Spirits ont proposé l’Unité de production de masse en vente limitée en 2018 (4 860 yens taxes comprises, expédition en décembre), puis annoncé le 9e Ange en 2019 avec pièces interchangeables pour les formes Unité-03 et Ange."
   ],
   "p": [
-   "<h4>聯動概要</h4><p>BANDAI SPIRITS 的 NXEDGE STYLE 第 9 使徒於 2019 年 10 月 9 日（星期三）公布，於 EVANGELION STORE 販售。第 9 使徒曾侵蝕福音戰士 3 號機、化為使徒與初號機激戰，本品以替換部件重現兩種形態。</p><h4>內容與展開</h4><p>全高約 100mm，材質 PVC、ABS，下顎開合機關可表現使徒姿態。套裝包括本體、左右替換手腕、左右各 2 種使徒化手臂部件、使徒化插入栓及專用 STAGE 全套；公開圖片展示第 9 使徒多個姿勢、與初號機對峙場面及 3 號機形態。</p>",
-   "<h4>聯動概要</h4><p>BANDAI SPIRITS 的 NXEDGE STYLE 第 9 使徒於 2019 年 10 月 9 日（星期三）公布，於 EVANGELION STORE 販售。第 9 使徒曾侵蝕福音戰士 3 號機、化為使徒與初號機激戰，本品以替換部件重現兩種形態。</p><h4>內容與展開</h4><p>全高約 100mm，材質 PVC、ABS，下顎開合機關可表現使徒姿態。套裝包括本體、左右替換手腕、左右各 2 種使徒化手臂部件、使徒化插入栓及專用 STAGE 全套；公開圖片展示第 9 使徒多個姿勢、與初號機對峙場面及 3 號機形態。</p>",
-   "<h4>联动概要</h4><p>BANDAI SPIRITS 的 NXEDGE STYLE 第 9 使徒于 2019 年 10 月 9 日（星期三）公布，于 EVANGELION STORE 贩售。第 9 使徒曾侵蚀福音战士 3 号机、化为使徒与初号机激战，本品以替换部件重现两种形态。</p><h4>内容与展开</h4><p>全高约 100mm，材质 PVC、ABS，下颚开合机关可表现使徒姿态。套装包括本体、左右替换手腕、左右各 2 种使徒化手臂部件、使徒化插入栓及专用 STAGE 全套；公开图片展示第 9 使徒多个姿势、与初号机对峙场面及 3 号机形态。</p>",
-   "<h4>Overview</h4><p>The Bandai Spirits NXEdge Style 9th Angel was announced on Wednesday 9 October 2019 and sold at the Evangelion Store. The 9th Angel had corroded Evangelion Unit-03 and fought Unit-01 as an Angel; this figure recreated both forms with interchangeable parts.</p><h4>Contents and rollout</h4><p>About 100 mm tall in PVC and ABS, with a jaw-opening mechanism for Angel poses. The set included the body, left and right interchangeable wrists, two types of Angel-form arm parts for each side, an Angel-form entry plug and a dedicated STAGE set; released photos showed several 9th Angel poses, a confrontation with Unit-01 and the Unit-03 form.</p>",
-   "<h4>コラボ概要</h4><p>BANDAI SPIRITSのNXEDGE STYLE第9の使徒は2019年10月9日（水）に発表され、EVANGELION STOREで販売された。第9の使徒はエヴァンゲリオン3号機を侵蝕し使徒化して初号機と激戦した存在で、本品は差し替えパーツで両形態を再現した。</p><h4>内容と展開</h4><p>全高約100mm、素材はPVC、ABSで、顎の開閉ギミックにより使徒らしい姿態を表現できた。セット内容は本体、左右交換用手首、左右各2種の使徒化腕部パーツ、使徒化エントリープラグ、専用STAGE一式。公開画像では第9の使徒の複数ポーズ、初号機との対峙場面、3号機形態が示された。</p>",
-   "<h4>콜라보 개요</h4><p>BANDAI SPIRITS의 NXEDGE STYLE 제9사도는 2019년 10월 9일(수) 발표돼 EVANGELION STORE에서 판매됐다. 제9사도는 에반게리온 3호기를 침식해 사도화한 뒤 초호기와 격전을 벌였으며, 이 제품은 교체 부품으로 두 형태를 재현했다.</p><h4>내용과 전개</h4><p>전고 약 100mm, 재질 PVC·ABS이며 턱 개폐 기믹으로 사도다운 자세를 표현할 수 있었다. 세트 구성은 본체, 좌우 교체 손목, 좌우 각 2종의 사도화 팔 부품, 사도화 엔트리 플러그, 전용 STAGE 일식이었다. 공개 사진에는 제9사도의 여러 포즈, 초호기와의 대치 장면, 3호기 형태가 담겼다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>El NXEdge Style 9.º Ángel de Bandai Spirits se anunció el miércoles 9 de octubre de 2019 y se vendió en Evangelion Store. El 9.º Ángel había corroído la Unidad-03 y luchado como Ángel contra la Unidad-01; esta figura recreaba ambas formas con piezas intercambiables.</p><h4>Contenido y despliegue</h4><p>Unos 100 mm de alto en PVC y ABS, con mecanismo de apertura de mandíbula para poses de Ángel. El set incluía cuerpo, muñecas intercambiables izquierda y derecha, dos tipos de brazos en forma de Ángel por lado, entry plug en forma de Ángel y set STAGE dedicado; las fotos mostraban varias poses del 9.º Ángel, la confrontación con la Unidad-01 y la forma Unidad-03.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>Le NXEdge Style 9e Ange de Bandai Spirits a été annoncé le mercredi 9 octobre 2019 et vendu à l’Evangelion Store. Le 9e Ange avait corrodé l’Unité-03 puis combattu l’Unité-01 en Ange ; cette figurine recréait les deux formes par pièces interchangeables.</p><h4>Contenu et déploiement</h4><p>Environ 100 mm en PVC et ABS, avec mécanisme d’ouverture de mâchoire pour les poses d’Ange. Le set comprenait le corps, poignets interchangeables gauche et droit, deux types de bras en forme d’Ange par côté, entry plug en forme d’Ange et set STAGE dédié ; les photos montraient plusieurs poses du 9e Ange, la confrontation avec l’Unité-01 et la forme Unité-03.</p>"
+   "<h4>聯動概要</h4><p>NXEDGE STYLE [EVA UNIT] 是 Bandai／BANDAI SPIRITS 的福音戰士可動模型系列：2018 年量產機為 Premium Bandai 魂 Web 商店與 EVANGELION STORE 限定販售，2019 年第 9 使徒於 EVANGELION STORE 販售，兩者全高約 100mm。</p><h4>內容與展開</h4><p>量產機 ABS、PVC 製，附巨翅、雙刃刀、朗基努斯之槍複製品、左右各 2 種替換手及專用底座，頭部可張口；與另售 2 號機【TV 版】組合可重現劇中戰鬥，圖片為試作品。第 9 使徒 PVC、ABS 製，下顎開合機關表現使徒姿態，套裝包括本體、左右替換手腕、左右各 2 種使徒化手臂、使徒化插入栓及專用 STAGE。</p><h4>2019-10-09｜第 9 使徒公布</h4><p>BANDAI SPIRITS NXEDGE STYLE 第 9 使徒 2019 年 10 月 9 日（星期三）公布，於 EVANGELION STORE 販售，替換部件重現 3 號機與第 9 使徒兩形態。詳見 <a href=\"/news/bandai-spirits-nxedge-style-9th-angel-convertible-with-evangelion-unit-03/\">2019-10-09 記錄</a></p><h4>2018-08-02｜量產機限定販售公布</h4><p>Bandai NXEDGE STYLE [EVA UNIT] 福音戰士量產機 2018 年 8 月 2 日（星期四）公布，Premium Bandai 魂 Web 商店與 EVANGELION STORE 限定，4,500 日圓未稅／4,860 日圓含稅，2018 年 12 月寄送，對象年齡 15 歲以上，圖片為試作品。詳見 <a href=\"/news/bandai-nxedge-style-evangelion-mass-production-unit-figure-announced/\">2018-08-02 記錄</a></p>",
+   "<h4>聯動概要</h4><p>NXEDGE STYLE [EVA UNIT] 是 Bandai／BANDAI SPIRITS 的福音戰士可動模型系列：2018 年量產機為 Premium Bandai 魂 Web 商店與 EVANGELION STORE 限定販售，2019 年第 9 使徒於 EVANGELION STORE 販售，兩者全高約 100mm。</p><h4>內容與展開</h4><p>量產機 ABS、PVC 製，附巨翅、雙刃刀、朗基努斯之槍複製品、左右各 2 種替換手及專用底座，頭部可張口；與另售 2 號機【TV 版】組合可重現劇中戰鬥，圖片為試作品。第 9 使徒 PVC、ABS 製，下顎開合機關表現使徒姿態，套裝包括本體、左右替換手腕、左右各 2 種使徒化手臂、使徒化插入栓及專用 STAGE。</p><h4>2019-10-09｜第 9 使徒公布</h4><p>BANDAI SPIRITS NXEDGE STYLE 第 9 使徒 2019 年 10 月 9 日（星期三）公布，於 EVANGELION STORE 販售，替換部件重現 3 號機與第 9 使徒兩形態。詳見 <a href=\"/news/bandai-spirits-nxedge-style-9th-angel-convertible-with-evangelion-unit-03/\">2019-10-09 記錄</a></p><h4>2018-08-02｜量產機限定販售公布</h4><p>Bandai NXEDGE STYLE [EVA UNIT] 福音戰士量產機 2018 年 8 月 2 日（星期四）公布，Premium Bandai 魂 Web 商店與 EVANGELION STORE 限定，4,500 日圓未稅／4,860 日圓含稅，2018 年 12 月寄送，對象年齡 15 歲以上，圖片為試作品。詳見 <a href=\"/news/bandai-nxedge-style-evangelion-mass-production-unit-figure-announced/\">2018-08-02 記錄</a></p>",
+   "<h4>联动概要</h4><p>NXEDGE STYLE [EVA UNIT] 是 Bandai／BANDAI SPIRITS 的福音战士可动模型系列：2018 年量产机为 Premium Bandai 魂 Web 商店与 EVANGELION STORE 限定贩售，2019 年第 9 使徒于 EVANGELION STORE 贩售，两者全高约 100mm。</p><h4>内容与展开</h4><p>量产机 ABS、PVC 制，附巨翅、双刃刀、朗基努斯之枪复制品、左右各 2 种替换手及专用底座，头部可张口；与另售 2 号机【TV 版】组合可重现剧中战斗，图片为试作品。第 9 使徒 PVC、ABS 制，下颚开合机关表现使徒姿态，套装包括本体、左右替换手腕、左右各 2 种使徒化手臂、使徒化插入栓及专用 STAGE。</p><h4>2019-10-09｜第 9 使徒公布</h4><p>BANDAI SPIRITS NXEDGE STYLE 第 9 使徒 2019 年 10 月 9 日（星期三）公布，于 EVANGELION STORE 贩售，替换部件重现 3 号机与第 9 使徒两形态。详见 <a href=\"/news/bandai-spirits-nxedge-style-9th-angel-convertible-with-evangelion-unit-03/\">2019-10-09 记录</a></p><h4>2018-08-02｜量产机限定贩售公布</h4><p>Bandai NXEDGE STYLE [EVA UNIT] 福音战士量产机 2018 年 8 月 2 日（星期四）公布，Premium Bandai 魂 Web 商店与 EVANGELION STORE 限定，4,500 日圆未税／4,860 日圆含税，2018 年 12 月寄送，对象年龄 15 岁以上，图片为试作品。详见 <a href=\"/news/bandai-nxedge-style-evangelion-mass-production-unit-figure-announced/\">2018-08-02 记录</a></p>",
+   "<h4>Collaboration overview</h4><p>NXEdge Style [EVA UNIT] is Bandai / Bandai Spirits’ Evangelion articulated figure line: the 2018 Mass Production Unit was a Premium Bandai Tamashii Web Shop and Evangelion Store limited sale, and the 2019 9th Angel was sold at the Evangelion Store, both about 100 mm tall.</p><h4>Contents</h4><p>The Mass Production Unit in ABS and PVC included large wings, sword, replica Spear of Longinus, two interchangeable hands per side and a dedicated base, with an opening head; combined with the separately sold Unit-02 [TV version] it recreated the on-screen battle, photos showing a prototype. The 9th Angel in PVC and ABS had a jaw-opening mechanism; its set included the body, left/right interchangeable wrists, two Angel-form arm types per side, Angel-form entry plug and dedicated STAGE.</p><h4>2019-10-09｜9th Angel announced</h4><p>The Bandai Spirits NXEdge Style 9th Angel was announced on Wednesday 9 October 2019, sold at the Evangelion Store, recreating Unit-03 and 9th Angel forms with interchangeable parts. See the <a href=\"/news/bandai-spirits-nxedge-style-9th-angel-convertible-with-evangelion-unit-03/\">2019-10-09 record</a></p><h4>2018-08-02｜Mass Production Unit limited sale announced</h4><p>The Bandai NXEdge Style [EVA UNIT] Evangelion Mass Production Unit was announced on Thursday 2 August 2018, limited to Premium Bandai Tamashii Web Shop and Evangelion Store, ¥4,500 before tax / ¥4,860 tax included, shipping December 2018, ages 15 and up, photos of a prototype. See the <a href=\"/news/bandai-nxedge-style-evangelion-mass-production-unit-figure-announced/\">2018-08-02 record</a></p>",
+   "<h4>コラボ概要</h4><p>NXEDGE STYLE [EVA UNIT]はバンダイ／BANDAI SPIRITSのエヴァンゲリオン可動フィギュアシリーズで、2018年の量産機はプレミアムバンダイ魂ウェブ商店とEVANGELION STORE限定販売、2019年の第9の使徒はEVANGELION STORE販売、いずれも全高約100mmだった。</p><h4>内容と展開</h4><p>量産機はABS・PVC製で大きな翼、両刃刀、ロンギヌスの槍（複製品）、左右各2種の交換手、専用台座付き、頭部は開口可能。別売りの2号機【TV版】と組み合わせ劇中戦闘を再現でき、写真は試作品。第9の使徒はPVC・ABS製で顎開閉ギミックがあり、本体・左右交換手首・左右各2種の使徒化腕・使徒化エントリープラグ・専用STAGEが付属した。</p><h4>2019-10-09｜第9の使徒発表</h4><p>BANDAI SPIRITS NXEDGE STYLE第9の使徒が2019年10月9日（水）に発表されEVANGELION STOREで販売、差し替えパーツで3号機と第9の使徒の2形態を再現した。詳しくは <a href=\"/news/bandai-spirits-nxedge-style-9th-angel-convertible-with-evangelion-unit-03/\">2019-10-09の記録</a></p><h4>2018-08-02｜量産機限定販売発表</h4><p>バンダイ NXEDGE STYLE [EVA UNIT] エヴァンゲリオン量産機が2018年8月2日（木）に発表され、プレミアムバンダイ魂ウェブ商店とEVANGELION STORE限定、4,500円（税別）／4,860円（税込）、2018年12月発送、対象年齢15歳以上、写真は試作品。詳しくは <a href=\"/news/bandai-nxedge-style-evangelion-mass-production-unit-figure-announced/\">2018-08-02の記録</a></p>",
+   "<h4>콜라보 개요</h4><p>NXEDGE STYLE [EVA UNIT]은 Bandai / BANDAI SPIRITS의 에반게리온 가동 피규어 라인으로 2018년 양산기는 프리미엄 반다이 타마시 웹 숍과 EVANGELION STORE 한정 판매, 2019년 제9사도는 EVANGELION STORE 판매였으며 둘 다 전고 약 100mm였다.</p><h4>내용과 전개</h4><p>양산기는 ABS·PVC제로 큰 날개, 양날 칼, 롱기누스의 창 복제품, 좌우 각 2종 교체 손, 전용 베이스 포함, 머리 개구 가능. 별매 2호기【TV판】과 조합해 극중 전투를 재현할 수 있었고 사진은 시제품이었다. 제9사도는 PVC·ABS제로 턱 개폐 기믹이 있으며 본체·좌우 교체 손목·좌우 각 2종 사도화 팔·사도화 엔트리 플러그·전용 STAGE가 포함됐다.</p><h4>2019-10-09｜제9사도 발표</h4><p>BANDAI SPIRITS NXEDGE STYLE 제9사도가 2019년 10월 9일(수) 발표돼 EVANGELION STORE에서 판매됐고 교체 부품으로 3호기와 제9사도 두 형태를 재현했다. 자세한 내용은 <a href=\"/news/bandai-spirits-nxedge-style-9th-angel-convertible-with-evangelion-unit-03/\">2019-10-09 기록</a></p><h4>2018-08-02｜양산기 한정 판매 발표</h4><p>Bandai NXEDGE STYLE [EVA UNIT] 에반게리온 양산기가 2018년 8월 2일(목) 발표돼 프리미엄 반다이 타마시 웹 숍과 EVANGELION STORE 한정, 4,500엔(세금 별도)/4,860엔(세금 포함), 2018년 12월 발송, 대상 연령 15세 이상, 사진은 시제품이었다. 자세한 내용은 <a href=\"/news/bandai-nxedge-style-evangelion-mass-production-unit-figure-announced/\">2018-08-02 기록</a></p>",
+   "<h4>Resumen de la colaboración</h4><p>NXEdge Style [EVA UNIT] es la línea de figuras articuladas Evangelion de Bandai / Bandai Spirits: la Unidad de Producción en Masa de 2018 fue venta limitada de Premium Bandai Tamashii Web Shop y Evangelion Store, y el 9.º Ángel de 2019 se vendió en Evangelion Store, ambos de unos 100 mm.</p><h4>Contenido</h4><p>La Unidad de Producción en Masa en ABS y PVC incluía alas grandes, espada, réplica de la Lanza de Longinus, dos manos intercambiables por lado y base dedicada, cabeza que se abría; combinada con la Unidad-02 [versión TV] vendida aparte recreaba la batalla, fotos de prototipo. El 9.º Ángel en PVC y ABS tenía mecanismo de mandíbula; su set incluía cuerpo, muñecas intercambiables, dos tipos de brazos forma Ángel por lado, entry plug forma Ángel y STAGE dedicado.</p><h4>2019-10-09｜9.º Ángel anunciado</h4><p>El NXEdge Style 9.º Ángel de Bandai Spirits se anunció el miércoles 9 de octubre de 2019, vendido en Evangelion Store, recreando formas Unidad-03 y 9.º Ángel con piezas intercambiables. Véase el <a href=\"/news/bandai-spirits-nxedge-style-9th-angel-convertible-with-evangelion-unit-03/\">registro del 2019-10-09</a></p><h4>2018-08-02｜Venta limitada Unidad de Producción en Masa anunciada</h4><p>La Unidad de Producción en Masa Evangelion Bandai NXEdge Style [EVA UNIT] se anunció el jueves 2 de agosto de 2018, limitada a Premium Bandai Tamashii Web Shop y Evangelion Store, 4.500 yenes sin impuestos / 4.860 con impuestos, envío diciembre de 2018, desde 15 años, fotos de prototipo. Véase el <a href=\"/news/bandai-nxedge-style-evangelion-mass-production-unit-figure-announced/\">registro del 2018-08-02</a></p>",
+   "<h4>Aperçu de la collaboration</h4><p>NXEdge Style [EVA UNIT] est la gamme de figurines articulées Evangelion de Bandai / Bandai Spirits : l’Unité de production de masse de 2018 était une vente limitée Premium Bandai Tamashii Web Shop et Evangelion Store, et le 9e Ange de 2019 vendu à l’Evangelion Store, tous deux environ 100 mm.</p><h4>Contenu</h4><p>L’Unité de production de masse en ABS et PVC incluait grandes ailes, épée, réplique de la Lance de Longinus, deux mains interchangeables par côté et socle dédié, tête ouvrante ; combinée à l’Unité-02 [version TV] vendue séparément, elle recréait le combat, photos de prototype. Le 9e Ange en PVC et ABS avait un mécanisme de mâchoire ; son set incluait corps, poignets interchangeables, deux types de bras forme Ange par côté, entry plug forme Ange et STAGE dédié.</p><h4>2019-10-09｜9e Ange annoncé</h4><p>Le NXEdge Style 9e Ange de Bandai Spirits a été annoncé le mercredi 9 octobre 2019, vendu à l’Evangelion Store, recréant les formes Unité-03 et 9e Ange avec pièces interchangeables. Voir la <a href=\"/news/bandai-spirits-nxedge-style-9th-angel-convertible-with-evangelion-unit-03/\">fiche du 2019-10-09</a></p><h4>2018-08-02｜Vente limitée Unité de production de masse annoncée</h4><p>L’Unité de production de masse Evangelion Bandai NXEdge Style [EVA UNIT] a été annoncée le jeudi 2 août 2018, limitée à Premium Bandai Tamashii Web Shop et Evangelion Store, 4 500 yens hors taxes / 4 860 taxes comprises, expédition décembre 2018, dès 15 ans, photos de prototype. Voir la <a href=\"/news/bandai-nxedge-style-evangelion-mass-production-unit-figure-announced/\">fiche du 2018-08-02</a></p>"
   ],
   "alt": [
    "NXEDGE STYLE 第 9 使徒主視覺與對峙場面",
@@ -170,6 +216,46 @@
    "3호기 형태 서 있는 포즈",
    "Forma Unidad-03 de pie",
    "Forme Unité-03 debout"
+  ],
+  "gal6": [
+   "NXEDGE STYLE 量產機限定販售主視覺（試作品）",
+   "NXEDGE STYLE 量產機限定販售主視覺（試作品）",
+   "NXEDGE STYLE 量产机限定贩售主视觉（试作品）",
+   "NXEDGE STYLE Mass Production Unit exclusive-sale key visual (prototype)",
+   "NXEDGE STYLE量産機限定販売キービジュアル（試作品）",
+   "NXEDGE STYLE 양산기 한정 판매 키비주얼(시제품)",
+   "Visual venta exclusiva Unidad de Producción en Masa NXEDGE STYLE (prototipo)",
+   "Visuel vente exclusive Unité de production de masse NXEDGE STYLE (prototype)"
+  ],
+  "gal7": [
+   "量產機試作品雙姿態，展翼持雙刃刀",
+   "量產機試作品雙姿態，展翼持雙刃刀",
+   "量产机试作品双姿态，展翼持双刃刀",
+   "Mass Production Unit prototype in two poses, wings spread with sword",
+   "量産機試作品2ポーズ、翼と両刃刀",
+   "양산기 시제품 두 포즈, 날개와 양날 칼",
+   "Prototipo Unidad de Producción en Masa en dos poses, alas y espada",
+   "Prototype Unité de production de masse en deux poses, ailes et épée"
+  ],
+  "gal8": [
+   "量產機試作品與2號機【TV版】對戰展示",
+   "量產機試作品與2號機【TV版】對戰展示",
+   "量产机试作品与2号机【TV版】对战展示",
+   "Mass Production Unit prototype battling Unit-02 [TV version]",
+   "量産機試作品と弐号機【TV版】対戦展示",
+   "양산기 시제품과 2호기【TV판】 대결 전시",
+   "Prototipo Unidad de Producción en Masa contra Unidad-02 [versión TV]",
+   "Prototype Unité de production de masse contre Unité-02 [version TV]"
+  ],
+  "gal9": [
+   "多隻量產機試作品圍攻2號機展示",
+   "多隻量產機試作品圍攻2號機展示",
+   "多只量产机试作品围攻2号机展示",
+   "Multiple Mass Production Unit prototypes surrounding Unit-02",
+   "量産機試作品複数で弐号機を囲む展示",
+   "양산기 시제품 여러 대가 2호기를 둘러싼 전시",
+   "Varios prototipos de Unidad de Producción en Masa rodeando la Unidad-02",
+   "Plusieurs prototypes d'Unité de production de masse entourant l'Unité-02"
   ]
  }
 }

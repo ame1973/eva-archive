@@ -2,7 +2,10 @@
  "id": "eva-4500",
  "publishedAt": "2018-07-13",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2018-07-21",
+  "end": "2018-09-24"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/4500",
@@ -10,12 +13,12 @@
    "publishedAt": "2018-07-13"
   }
  ],
- "category": "goods",
+ "category": "event",
  "regions": [
   "jp"
  ],
- "search": "福音戰士展神戶會場7月21日起舉行，限定商品公開 Evangelion Exhibition Kobe Goods Revealed Ahead of 21 July Opening エヴァンゲリオン展神戸会場（7/21～）商品情報|cat.news",
- "image": null,
+ "search": "エヴァンゲリオン展 神戸ゆかりの美術館 ゆるしと カプセルトイ 缶バッジ クリアファイル 手ぬぐい |cat.news",
+ "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d3fb1f353dd98017b305f4255695258b.webp",
  "link": "https://www.eva-info.jp/4500",
  "source": "EVA INFO JP",
  "i18n": {
@@ -34,51 +37,128 @@
    "福音戰士展神戶會場7月21日起舉行，限定商品公開",
    "福音战士展神户会场7月21日起举行，限定商品公开",
    "Evangelion Exhibition Kobe Goods Revealed Ahead of 21 July Opening",
-   "エヴァンゲリオン展神戸会場（7/21～）商品情報",
-   "에반게리온전 고베 회장(7/21~) 상품 정보",
-   "Productos de la exposición de Evangelion en Kobe, desde el 21 de julio",
-   "Produits de l'exposition Evangelion à Kobe, dès le 21 juillet"
+   "エヴァンゲリオン展神戸会場（7月21日～）商品情報公開",
+   "에반게리온전 고베 회장 7월 21일부터 개최, 한정 상품 공개",
+   "Productos de la Exposición Evangelion de Kobe revelados antes de la apertura del 21 de julio",
+   "Produits de l'Exposition Evangelion de Kobe révélés avant l'ouverture du 21 juillet"
   ],
   "short": [
-   "巡迴中的福音戰士展7月21日至9月24日於神戶由來美術館舉行，限定扭蛋襟章、T恤、透明文件夾及手巾同日發售。",
-   "巡迴中嘅福音戰士展7月21日至9月24日喺神戶由來美術館舉行，限定扭蛋襟章、T恤、透明文件夾同手巾同日發售。",
-   "巡回中的福音战士展7月21日至9月24日于神户由米美术馆举行，限定扭蛋徽章、T恤、透明文件夹及手巾同日发售。",
-   "The touring Evangelion Exhibition runs at Kobe Yukari Museum of Art from 21 July to 24 September, with capsule badges, a T-shirt, clear file and tenugui on sale from opening day.",
-   "巡業中のエヴァンゲリオン展が7月21日～9月24日に神戸ゆかりの美術館で開かれ、カプセルトイ缶バッジやTシャツ、クリアファイル、手ぬぐいが初日から販売される。",
-   "순회 중인 에반게리온전이 7월 21일부터 9월 24일까지 고베 유카리 미술관에서 열리며, 캡슐토이 캔배지와 티셔츠, 클리어파일, 테누구이가 첫날부터 판매된다.",
-   "La exposición itinerante de Evangelion estará en el Museo de Arte Kobe Yukari del 21 de julio al 24 de septiembre, con chapas cápsula, camiseta, carpeta y tenugui desde el primer día.",
-   "L'exposition itinérante Evangelion se tient au musée d'art Kobe Yukari du 21 juillet au 24 septembre, avec badges capsule, T-shirt, pochette et tenugui dès l'ouverture."
+   "巡迴中的福音戰士展2018年7月21日至9月24日於神戶由來美術館舉行，限定扭蛋襟章、T恤、透明文件夾及手巾7月21日發售。",
+   "巡迴中的福音戰士展2018年7月21日至9月24日於神戶由來美術館舉行，限定扭蛋襟章、T恤、透明文件夾及手巾7月21日發售。",
+   "巡回中的福音战士展2018年7月21日至9月24日于神户由来美术馆举行，限定扭蛋襟章、T恤、透明文件夹及手巾7月21日发售。",
+   "The touring Evangelion Exhibition ran 21 July-24 September 2018 at Kobe Yukari Museum of Art, with capsule badges, T-shirt, clear file and tenugui on sale from 21 July.",
+   "全国巡業中のエヴァンゲリオン展が2018年7月21日～9月24日に神戸ゆかりの美術館で開催され、カプセルトイ缶バッジ、Tシャツ、クリアファイル、手ぬぐいが7月21日に発売された。",
+   "전국 순회 중인 에반게리온전이 2018년 7월 21일~9월 24일 고베 유카리 미술관에서 개최됐고, 캡슐토이 캔배지, 티셔츠, 클리어파일, 테누구이가 7월 21일 발매됐다.",
+   "La Exposición Evangelion itinerante se celebró del 21 de julio al 24 de septiembre de 2018 en el Museo de Arte Kobe Yukari, con chapas cápsula, camiseta, carpeta transparente y tenugui en venta desde el 21 de julio.",
+   "L'Exposition Evangelion itinérante s'est tenue du 21 juillet au 24 septembre 2018 au musée d'art Kobe Yukari, avec badges capsule, T-shirt, pochette transparente et tenugui en vente dès le 21 juillet."
   ],
   "full": [
-   "<h4>概要</h4><p>巡迴中的福音戰士展7月21日至9月24日於神戶由來美術館舉行，限定扭蛋襟章、T恤、透明文件夾及手巾同日發售。</p><h4>詳情</h4><p>扭蛋襟章全7種各300日圓，Yurushito（ゆるしと）圖案為神戶限定且隨機派發；神戶限定 T恤3,800日圓未稅，紀念透明文件夾（Yurushito／神戶）350日圓未稅，手巾800日圓未稅。會場10:00至17:00開放（16:30截止入場），逢星期一休館（9月17、24日開館），9月18日亦休館；本地企業聯動商品亦在籌備中。</p>",
-   "<h4>概要</h4><p>巡迴中的福音戰士展7月21日至9月24日於神戶由來美術館舉行，限定扭蛋襟章、T恤、透明文件夾及手巾同日發售。</p><h4>詳情</h4><p>扭蛋襟章全7種各300日圓，Yurushito（ゆるしと）圖案為神戶限定且隨機派發；神戶限定 T恤3,800日圓未稅，紀念透明文件夾（Yurushito／神戶）350日圓未稅，手巾800日圓未稅。會場10:00至17:00開放（16:30截止入場），逢星期一休館（9月17、24日開館），9月18日亦休館；本地企業聯動商品亦在籌備中。</p>",
-   "<h4>概要</h4><p>巡回中的福音战士展7月21日至9月24日于神户由米美术馆举行，限定扭蛋徽章、T恤、透明文件夹及手巾同日发售。</p><h4>详情</h4><p>扭蛋徽章全7种各300日圆，Yurushito（ゆるしと）图案为神户限定且随机派发；神户限定 T恤3,800日圆未税，纪念透明文件夹（Yurushito／神户）350日圆未税，手巾800日圆未税。会场10:00至17:00开放（16:30截止入场），逢星期一休馆（9月17、24日开馆），9月18日亦休馆；本地企业联动商品亦在筹备中。</p>",
-   "<h4>Overview</h4><p>The touring Evangelion Exhibition runs at Kobe Yukari Museum of Art from 21 July to 24 September, with capsule badges, a T-shirt, clear file and tenugui on sale from opening day.</p><h4>Details</h4><p>Seven capsule badges cost ¥300 each, the Yurushito（ゆるしと） design being Kobe-only and random; the Kobe T-shirt is ¥3,800 before tax, clear file ¥350 and tenugui ¥800. Open 10:00–17:00 (last entry 16:30), closed Mondays except 17 and 24 September, and on 18 September. Local-company collaborations were also in preparation.</p>",
-   "<h4>概要</h4><p>巡業中のエヴァンゲリオン展が7月21日～9月24日に神戸ゆかりの美術館で開かれ、カプセルトイ缶バッジやTシャツ、クリアファイル、手ぬぐいが初日から販売される。</p><h4>詳細</h4><p>カプセルトイ缶バッジ全7種は各300円で、ゆるしと柄は神戸限定・ランダム。神戸限定Tシャツは3,800円＋税、クリアファイル350円＋税、手ぬぐい800円＋税。開場10:00～17:00（入館16:30まで）、月曜休館（9月17・24日は開館）で9月18日も休館。地元企業とのコラボ商品も企画中とされた。</p>",
-   "<h4>개요</h4><p>순회 중인 에반게리온전이 7월 21일부터 9월 24일까지 고베 유카리 미술관에서 열리며, 캡슐토이 캔배지와 티셔츠, 클리어파일, 테누구이가 첫날부터 판매된다.</p><h4>상세</h4><p>캡슐토이 캔배지 7종은 각 300엔이며 Yurushito（ゆるしと） 무늬는 고베 한정·랜덤이다. 고베 한정 티셔츠 3,800엔+세금, 클리어파일 350엔+세금, 테누구이 800엔+세금. 개장 10:00~17:00(입장 16:30까지), 월요일 휴관(9월 17·24일은 개관)이며 9월 18일도 휴관. 지역 기업 콜라보 상품도 기획 중이었다.</p>",
-   "<h4>Resumen</h4><p>La exposición itinerante de Evangelion estará en el Museo de Arte Kobe Yukari del 21 de julio al 24 de septiembre, con chapas cápsula, camiseta, carpeta y tenugui desde el primer día.</p><h4>Detalles</h4><p>Las siete chapas cápsula cuestan 300 yenes, con diseño Yurushito（ゆるしと） exclusivo de Kobe y aleatorio; camiseta 3.800 yenes sin impuestos, carpeta 350 y tenugui 800. Abierto de 10:00 a 17:00 (última entrada 16:30), cerrado los lunes salvo 17 y 24 de septiembre, y el 18 de septiembre. También se preparaban colaboraciones locales.</p>",
-   "<h4>Aperçu</h4><p>L'exposition itinérante Evangelion se tient au musée d'art Kobe Yukari du 21 juillet au 24 septembre, avec badges capsule, T-shirt, pochette et tenugui dès l'ouverture.</p><h4>Détails</h4><p>Les sept badges capsule coûtent 300 yens, le motif Yurushito（ゆるしと） étant exclusif à Kobe et aléatoire; T-shirt 3 800 yens hors taxe, pochette 350, tenugui 800. Ouvert de 10 h à 17 h (dernière entrée 16 h 30), fermé le lundi sauf les 17 et 24 septembre, et le 18 septembre. Des collaborations locales étaient aussi en préparation.</p>"
+   "<h4>概要</h4><p>全國巡迴中的「福音戰士展」神戶會場於2018年7月21日（星期六）至9月24日（星期一，公眾假期）在神戶由來美術館（神戶市東灘區向洋町2-9-1，六甲人工島）舉行。開場時間10:00至17:00，16:30截止入館；逢星期一休館，但9月17日（星期一，公眾假期）與24日開館，9月18日（星期二）亦休館。限定商品2018年7月21日（星期六）於神戶會場發售，當時亦公布本地企業聯動商品正在籌備。</p><h4>詳情</h4><p>福音戰士展限定商品「扭蛋襟章」全7種，各300日圓，Yurushito 圖案為神戶會場限定，圖案隨機派發。神戶會場限定新商品「福音戰士展神戶會場限定 T恤」3,800日圓加稅。紀念新商品「透明文件夾（Yurushito／神戶）」350日圓加稅，「手巾」800日圓加稅。圖片為示意樣本，實際商品可能看來不同；商品數量有限，售完即止，規格內容可能未預告變更。</p>",
+   "<h4>概要</h4><p>全國巡迴中的「福音戰士展」神戶會場於2018年7月21日（星期六）至9月24日（星期一，公眾假期）在神戶由來美術館（神戶市東灘區向洋町2-9-1，六甲人工島）舉行。開場時間10:00至17:00，16:30截止入館；逢星期一休館，但9月17日（星期一，公眾假期）與24日開館，9月18日（星期二）亦休館。限定商品2018年7月21日（星期六）於神戶會場發售，當時亦公布本地企業聯動商品正在籌備。</p><h4>詳情</h4><p>福音戰士展限定商品「扭蛋襟章」全7種，各300日圓，Yurushito 圖案為神戶會場限定，圖案隨機派發。神戶會場限定新商品「福音戰士展神戶會場限定 T恤」3,800日圓加稅。紀念新商品「透明文件夾（Yurushito／神戶）」350日圓加稅，「手巾」800日圓加稅。圖片為示意樣本，實際商品可能看來不同；商品數量有限，售完即止，規格內容可能未預告變更。</p>",
+   "<h4>概要</h4><p>全国巡回中的“福音战士展”神户会场于2018年7月21日（星期六）至9月24日（星期一，公众假期）在神户由来美术馆（神户市东滩区向洋町2-9-1，六甲人工岛）举行。开场时间10:00至17:00，16:30截止入馆；逢星期一休馆，但9月17日（星期一，公众假期）与24日开馆，9月18日（星期二）亦休馆。限定商品2018年7月21日（星期六）于神户会场发售，当时亦公布本地企业联动商品正在筹备。</p><h4>详情</h4><p>福音战士展限定商品“扭蛋襟章”全7种，各300日圆，Yurushito 图案为神户会场限定，图案随机派发。神户会场限定新商品“福音战士展神户会场限定 T恤”3,800日圆加税。纪念新商品“透明文件夹（Yurushito／神户）”350日圆加税，“手巾”800日圆加税。图片为示意样本，实际商品可能看来不同；商品数量有限，售完即止，规格内容可能未预告变更。</p>",
+   "<h4>Overview</h4><p>The Kobe venue of the touring Evangelion Exhibition ran from Saturday 21 July to Monday 24 September 2018 (public holiday) at Kobe Yukari Museum of Art (2-9-1 Koyocho, Higashinada-ku, Kobe, Rokko Island). Hours were 10:00-17:00, last admission 16:30; closed Mondays except open on Monday 17 September (public holiday) and 24 September, and also closed Tuesday 18 September. Limited goods went on sale at the Kobe venue on Saturday 21 July 2018, and local-company collaboration goods were then in preparation.</p><h4>Details</h4><p>Exhibition-limited capsule toy badges came in seven types at ¥300 each, the Yurushito design being Kobe-venue limited, designs random. The Kobe-venue limited new T-shirt was ¥3,800 plus tax. Commemorative new clear file (Yurushito / Kobe) was ¥350 plus tax and the tenugui ¥800 plus tax. Images were illustrative samples and actual products could look different; quantities were limited while stocks lasted and specifications could change without notice.</p>",
+   "<h4>概要</h4><p>全国を巡業中の「エヴァンゲリオン展」神戸会場は2018年7月21日（土）～9月24日（月・祝）、神戸ゆかりの美術館（神戸市東灘区向洋町2-9-1、六甲アイランド）で開催された。開場時間10:00～17:00、入館は16:30まで。休館日は月曜日（ただし9月17日（月・祝）と24日は開館）、9月18日（火）も休館。限定商品は2018年7月21日（土）に神戸会場で発売され、地元企業とのコラボ商品も当時企画進行中と発表された。</p><h4>詳細</h4><p>エヴァンゲリオン展限定商品「カプセルトイ 缶バッジ」は全7種、各300円、ゆるしとの絵柄は神戸会場限定で絵柄はランダム。神戸会場限定新商品「エヴァンゲリオン展神戸会場限定Tシャツ」は3,800円＋税。開催記念新商品「クリアファイル（ゆるしと／こうべ）」は350円＋税、「手ぬぐい」は800円＋税。画像はイメージ見本で実際の商品と異なって見える場合があり、商品の数には限りがあって品切れの際は終了、仕様・内容は予告なく変更になる場合があった。</p>",
+   "<h4>개요</h4><p>전국 순회 중인 「에반게리온전」 고베 회장은 2018년 7월 21일(토)~9월 24일(월·공휴일) 고베 유카리 미술관(고베시 히가시나다구 고요초 2-9-1, 롯코 아일랜드)에서 개최됐다. 개장 시간 10:00~17:00, 입관은 16:30까지. 휴관일은 월요일(단 9월 17일(월·공휴일)과 24일은 개관), 9월 18일(화)도 휴관이었다. 한정 상품은 2018년 7월 21일(토) 고베 회장에서 발매됐고, 지역 기업과의 콜라보 상품도 당시 기획 진행 중으로 발표됐다.</p><h4>상세</h4><p>에반게리온전 한정 상품 「캡슐토이 캔배지」는 전 7종, 각 300엔, 유루시토 그림은 고베 회장 한정으로 그림은 무작위였다. 고베 회장 한정 신상품 「에반게리온전 고베 회장 한정 티셔츠」는 3,800엔+세금. 개최 기념 신상품 「클리어파일(유루시토/고베)」은 350엔+세금, 「테누구이」는 800엔+세금이었다. 이미지는 예시 견본으로 실제 상품과 다르게 보일 수 있고 상품 수량에는 한계가 있어 품절 시 종료, 사양·내용은 예고 없이 변경될 수 있었다.</p>",
+   "<h4>Resumen</h4><p>La sede de Kobe de la Exposición Evangelion itinerante se celebró del sábado 21 de julio al lunes 24 de septiembre de 2018 (festivo) en el Museo de Arte Kobe Yukari (2-9-1 Koyocho, Higashinada-ku, Kobe, isla Rokko). Horario 10:00-17:00, última admisión 16:30; cerrado los lunes excepto abierto el lunes 17 de septiembre (festivo) y el 24 de septiembre, y también cerrado el martes 18 de septiembre. Los productos limitados salieron a la venta en la sede de Kobe el sábado 21 de julio de 2018, y entonces se preparaban productos de colaboración con empresas locales.</p><h4>Detalles</h4><p>Las chapas cápsula limitadas de la exposición tenían siete tipos a 300 yenes cada una, el diseño Yurushito limitado a la sede de Kobe, diseños al azar. La nueva camiseta limitada de Kobe costaba 3.800 yenes más impuestos. La nueva carpeta transparente conmemorativa (Yurushito / Kobe) costaba 350 yenes más impuestos y el tenugui 800 yenes más impuestos. Las imágenes eran muestras ilustrativas y los productos reales podían verse diferentes; cantidades limitadas hasta agotar existencias y especificaciones sujetas a cambio sin aviso.</p>",
+   "<h4>Aperçu</h4><p>L'étape de Kobe de l'Exposition Evangelion itinérante s'est tenue du samedi 21 juillet au lundi 24 septembre 2018 (jour férié) au musée d'art Kobe Yukari (2-9-1 Koyocho, Higashinada-ku, Kobe, île Rokko). Horaires 10h00-17h00, dernière admission 16h30 ; fermé le lundi sauf ouvert le lundi 17 septembre (jour férié) et le 24 septembre, et aussi fermé le mardi 18 septembre. Les produits limités sont sortis à Kobe le samedi 21 juillet 2018, et des produits de collaboration avec des entreprises locales étaient alors en préparation.</p><h4>Détails</h4><p>Les badges capsule limités de l'exposition comptaient sept types à 300 yens chacun, le motif Yurushito limité à Kobe, motifs aléatoires. Le nouveau T-shirt limité de Kobe coûtait 3 800 yens plus taxes. La nouvelle pochette transparente commémorative (Yurushito / Kobe) coûtait 350 yens plus taxes et le tenugui 800 yens plus taxes. Images d'échantillons illustratifs, produits réels pouvant paraître différents ; quantités limitées dans la limite des stocks et spécifications modifiables sans préavis.</p>"
   ],
   "d": [
-   "巡迴中的福音戰士展7月21日至9月24日於神戶由來美術館舉行，限定扭蛋襟章、T恤、透明文件夾及手巾同日發售。",
-   "巡迴中嘅福音戰士展7月21日至9月24日喺神戶由來美術館舉行，限定扭蛋襟章、T恤、透明文件夾同手巾同日發售。",
-   "巡回中的福音战士展7月21日至9月24日于神户由米美术馆举行，限定扭蛋徽章、T恤、透明文件夹及手巾同日发售。",
-   "The touring Evangelion Exhibition runs at Kobe Yukari Museum of Art from 21 July to 24 September, with capsule badges, a T-shirt, clear file and tenugui on sale from opening day.",
-   "巡業中のエヴァンゲリオン展が7月21日～9月24日に神戸ゆかりの美術館で開かれ、カプセルトイ缶バッジやTシャツ、クリアファイル、手ぬぐいが初日から販売される。",
-   "순회 중인 에반게리온전이 7월 21일부터 9월 24일까지 고베 유카리 미술관에서 열리며, 캡슐토이 캔배지와 티셔츠, 클리어파일, 테누구이가 첫날부터 판매된다.",
-   "La exposición itinerante de Evangelion estará en el Museo de Arte Kobe Yukari del 21 de julio al 24 de septiembre, con chapas cápsula, camiseta, carpeta y tenugui desde el primer día.",
-   "L'exposition itinérante Evangelion se tient au musée d'art Kobe Yukari du 21 juillet au 24 septembre, avec badges capsule, T-shirt, pochette et tenugui dès l'ouverture."
+   "巡迴中的福音戰士展2018年7月21日至9月24日於神戶由來美術館舉行，限定扭蛋襟章、T恤、透明文件夾及手巾7月21日發售。",
+   "巡迴中的福音戰士展2018年7月21日至9月24日於神戶由來美術館舉行，限定扭蛋襟章、T恤、透明文件夾及手巾7月21日發售。",
+   "巡回中的福音战士展2018年7月21日至9月24日于神户由来美术馆举行，限定扭蛋襟章、T恤、透明文件夹及手巾7月21日发售。",
+   "The touring Evangelion Exhibition ran 21 July-24 September 2018 at Kobe Yukari Museum of Art, with capsule badges, T-shirt, clear file and tenugui on sale from 21 July.",
+   "全国巡業中のエヴァンゲリオン展が2018年7月21日～9月24日に神戸ゆかりの美術館で開催され、カプセルトイ缶バッジ、Tシャツ、クリアファイル、手ぬぐいが7月21日に発売された。",
+   "전국 순회 중인 에반게리온전이 2018년 7월 21일~9월 24일 고베 유카리 미술관에서 개최됐고, 캡슐토이 캔배지, 티셔츠, 클리어파일, 테누구이가 7월 21일 발매됐다.",
+   "La Exposición Evangelion itinerante se celebró del 21 de julio al 24 de septiembre de 2018 en el Museo de Arte Kobe Yukari, con chapas cápsula, camiseta, carpeta transparente y tenugui en venta desde el 21 de julio.",
+   "L'Exposition Evangelion itinérante s'est tenue du 21 juillet au 24 septembre 2018 au musée d'art Kobe Yukari, avec badges capsule, T-shirt, pochette transparente et tenugui en vente dès le 21 juillet."
   ],
   "p1": [
-   "日期／期間：2018-07-13",
-   "日期／期間：2018-07-13",
-   "日期／期间：2018-07-13",
-   "Date / Period：2018-07-13",
-   "日付・期間：2018-07-13",
-   "날짜·기간：2018-07-13",
-   "Fecha / periodo: 2018-07-13",
-   "Date / période: 2018-07-13"
+   "會期：2018-07-21 至 09-24",
+   "會期：2018-07-21 至 09-24",
+   "会期：2018-07-21 至 09-24",
+   "Run: 21 July-24 September 2018",
+   "会期：2018年7月21日～9月24日",
+   "회기: 2018-07-21~09-24",
+   "Periodo: 21 de julio-24 de septiembre de 2018",
+   "Période : 21 juillet-24 septembre 2018"
+  ],
+  "p2": [
+   "會場：神戶由來美術館，10:00至17:00",
+   "會場：神戶由來美術館，10:00至17:00",
+   "会场：神户由来美术馆，10:00至17:00",
+   "Venue: Kobe Yukari Museum of Art, 10:00-17:00",
+   "会場：神戸ゆかりの美術館、10:00～17:00",
+   "회장: 고베 유카리 미술관, 10:00~17:00",
+   "Lugar: Museo de Arte Kobe Yukari, 10:00-17:00",
+   "Lieu : musée d'art Kobe Yukari, 10h00-17h00"
+  ],
+  "gal1": [
+   "扭蛋襟章全7種樣本",
+   "扭蛋襟章全7種樣本",
+   "扭蛋襟章全7种样本",
+   "Capsule badges, all seven types, sample",
+   "カプセルトイ缶バッジ全7種の見本",
+   "캡슐토이 캔배지 전 7종 견본",
+   "Chapas cápsula, los siete tipos, muestra",
+   "Badges capsule, les sept types, échantillon"
+  ],
+  "gal2": [
+   "神戶會場限定 T恤樣本",
+   "神戶會場限定 T恤樣本",
+   "神户会场限定 T恤样本",
+   "Kobe venue limited T-shirt sample",
+   "神戸会場限定Tシャツの見本",
+   "고베 회장 한정 티셔츠 견본",
+   "Camiseta limitada de Kobe, muestra",
+   "T-shirt limité de Kobe, échantillon"
+  ],
+  "gal3": [
+   "透明文件夾（Yurushito／神戶）樣本",
+   "透明文件夾（Yurushito／神戶）樣本",
+   "透明文件夹（Yurushito／神户）样本",
+   "Clear file (Yurushito / Kobe) sample",
+   "クリアファイル（ゆるしと／こうべ）の見本",
+   "클리어파일(유루시토/고베) 견본",
+   "Carpeta transparente (Yurushito / Kobe), muestra",
+   "Pochette transparente (Yurushito / Kobe), échantillon"
+  ],
+  "gal4": [
+   "神戶手巾樣本",
+   "神戶手巾樣本",
+   "神户手巾样本",
+   "Kobe tenugui sample",
+   "神戸手ぬぐいの見本",
+   "고베 테누구이 견본",
+   "Tenugui de Kobe, muestra",
+   "Tenugui de Kobe, échantillon"
   ]
  },
- "updatedAt": "2026-12-24"
+ "updatedAt": "2026-12-28",
+ "related": [
+  "collab:e205",
+  "news:eva-4648"
+ ],
+ "images": [
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5bc46278630aef9e84a3c9b6b7826137.webp",
+   "altKey": "gal1"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-648d501024a2a40256cd748d204b00c3.webp",
+   "altKey": "gal2"
+  },
+  {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0934bd8aed4a6d6d1173c9aa8523db6d.webp",
+   "altKey": "gal3"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a9fa115de785bca1d998b41d99c99b43.webp",
+   "altKey": "gal4"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 5,
+  "detailsChecked": true,
+  "imagesOmitted": "OG top image is a near-duplicate crop of the main image; counted once. Related thumbnail excluded. All product images carry SAMPLE watermark, captioned as samples."
+ }
 }
