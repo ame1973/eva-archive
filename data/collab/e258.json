@@ -1,14 +1,16 @@
 {
   "id": "e258",
-  "partners": ["linkbal"],
+  "partners": [
+    "linkbal"
+  ],
   "category": "events",
   "order": 1329,
   "regions": [
     "jp"
   ],
-  "search": "エヴァコン大阪 EVA CON 大阪 Eva Con Osaka リンクバル Linkbal 心斎橋 心齋橋 Shinsaibashi machicon シン・エヴァンゲリオン劇場版 新福音戰士劇場版 2019|cat.collab",
+  "search": "エヴァコン大阪 EVA CON 大阪 Eva Con Osaka リンクバル Linkbal 心斎橋 心齋橋 Shinsaibashi machicon シン・エヴァンゲリオン劇場版 新福音戰士劇場版 2019 2019-04-17 重新啟動 四城市 名古屋 福岡|cat.collab",
   "searchIdx": 2473,
-  "unconfirmed": false,
+  "unconfirmed": true,
   "titleFallback": "Linkbal《EVA CON 大阪》（2019）",
   "images": [
     {
@@ -28,6 +30,13 @@
       "alt": "參加者紀念品圖",
       "altKey": "gal2",
       "strip": 2
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0b0c1f876ccb494d37f68a43567395aa.webp",
+      "alt": "EVA CON 重新啟動主視覺，綾波麗側面",
+      "altKey": "gal3",
+      "strip": 3,
+      "stage": "2019-04-17"
     }
   ],
   "sources": [
@@ -35,10 +44,15 @@
       "href": "https://www.eva-info.jp/6989",
       "label": "EVA INFO JP",
       "publishedAt": "2019-09-24"
+    },
+    {
+      "href": "https://www.eva-info.jp/5607",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-04-17"
     }
   ],
   "extraCloseDiv": false,
-  "publishedAt": "2019-09-24",
+  "publishedAt": "2019-04-17",
   "publishedStatus": "confirmed",
   "releaseAt": null,
   "eventPeriod": {
@@ -46,16 +60,17 @@
     "end": "2019-10-05"
   },
   "coverage": {
-    "sourceImages": 3,
+    "sourceImages": 4,
     "detailsChecked": true,
-    "imagesOmitted": "Batch67 new card: 3 images synced from news:eva-6989. Machicon detail page HTTP 404 checked 2026-12-27, not linked; announcement named Shinsaibashi only."
+    "imagesOmitted": "Batch67 new card: 3 images synced from news:eva-6989. Machicon detail page HTTP 404 checked 2026-12-27, not linked; announcement named Shinsaibashi only. Batch71: eva-5607 stage synced, 1 images (stage 2019-04-17)."
   },
   "related": [
     "news:eva-6989",
-    "collab:e263"
+    "collab:e263",
+    "news:eva-5607"
   ],
   "addedAt": "2026-12-27",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "i18n": {
     "t": [
       "Linkbal《EVA CON 大阪》（2019）",
@@ -78,24 +93,24 @@
       "Linkbal"
     ],
     "s": [
-      "Linkbal 主辦交流活動《EVA CON 大阪》2019 年 10 月 5 日在大阪心齋橋舉行，13:00–15:30，20 歲以上，參加費 3,500 日圓含稅，定員 80 人先到先得。",
-      "Linkbal 主辦交流活動《EVA CON 大阪》2019 年 10 月 5 日在大阪心齋橋舉行，13:00–15:30，20 歲以上，參加費 3,500 日圓含稅，定員 80 人先到先得。",
-      "Linkbal 主办交流活动《EVA CON 大阪》2019 年 10 月 5 日在大阪心斋桥举行，13:00–15:30，20 岁以上，参加费 3,500 日元含税，定员 80 人先到先得。",
-      "Linkbal social event Eva Con Osaka was held in Shinsaibashi, Osaka on 5 October 2019, 13:00–15:30, for ages 20 and over at ¥3,500 tax included, capacity 80 first-come.",
-      "リンクバル主催の交流イベント『エヴァコン大阪』は2019年10月5日に大阪・心斎橋で13:00–15:30に開催され、20歳以上、参加費3,500円（税込）、定員80人先着だった。",
-      "Linkbal 주최 교류 이벤트 『에바콘 오사카』는 2019년 10월 5일 오사카 신사이바시에서 13:00–15:30에 열렸고 20세 이상, 참가비 3,500엔 세금 포함, 정원 80명 선착순이었다.",
-      "El evento social Eva Con Osaka de Linkbal se celebró en Shinsaibashi, Osaka, el 5 de octubre de 2019, 13:00–15:30, para mayores de 20 años a 3.500 yenes impuestos incluidos, aforo 80 por orden de llegada.",
-      "L’événement social Eva Con Osaka de Linkbal a eu lieu à Shinsaibashi, Osaka, le 5 octobre 2019, 13 h–15 h 30, dès 20 ans à 3 500 yens taxes incluses, capacité 80 premiers arrivés."
+      "Linkbal《EVA CON》2019 年 4 月 17 日公布重新啟動、兩年在東京、大阪、名古屋、福岡四城市舉行；大阪場 10 月 5 日心齋橋舉行，13:00–15:30，20 歲以上，3,500 日圓含稅，定員 80 人先到先得。",
+      "Linkbal《EVA CON》2019 年 4 月 17 日公布重新啟動、兩年在東京、大阪、名古屋、福岡四城市舉行；大阪場 10 月 5 日心齋橋舉行，13:00–15:30，20 歲以上，3,500 日圓含稅，定員 80 人先到先得。",
+      "Linkbal《EVA CON》2019 年 4 月 17 日公布重新启动、两年在东京、大阪、名古屋、福冈四城市举行；大阪场 10 月 5 日心斋桥举行，13:00–15:30，20 岁以上，3,500 日圆含税，定员 80 人先到先得。",
+      "Linkbal Eva Con restart was announced on 17 April 2019 for two years in Tokyo, Osaka, Nagoya and Fukuoka; the Osaka event ran in Shinsaibashi on 5 October, 13:00–15:30, ages 20+, ¥3,500 tax included, capacity 80 first-come.",
+      "リンクバル「エヴァコン」は2019年4月17日に再始動が発表され、2年間東京・大阪・名古屋・福岡で開催された。大阪回は10月5日心斎橋、13:00～15:30、20歳以上、税込3,500円、定員80人先着だった。",
+      "Linkbal 「에바콘」은 2019년 4월 17일 재시동이 발표돼 2년간 도쿄·오사카·나고야·후쿠오카에서 열렸다. 오사카 회차는 10월 5일 신사이바시, 13:00~15:30, 20세 이상, 세금 포함 3,500엔, 정원 80명 선착순이었다.",
+      "El reinicio de Eva Con de Linkbal se anunció el 17 de abril de 2019 para dos años en Tokio, Osaka, Nagoya y Fukuoka; Osaka fue en Shinsaibashi el 5 de octubre, 13:00–15:30, mayores de 20 años, ¥3.500 impuestos incluidos, aforo 80 por orden de llegada.",
+      "La relance Eva Con de Linkbal a été annoncée le 17 avril 2019 pour deux ans à Tokyo, Osaka, Nagoya et Fukuoka ; Osaka a eu lieu à Shinsaibashi le 5 octobre, 13 h–15 h 30, 20 ans et plus, 3 500 ¥ taxes incluses, capacité 80 premier arrivé."
     ],
     "p": [
-      "<h4>聯動概要</h4><p>株式会社 Linkbal（リンクバル）主辦的福音戰士交流活動《EVA CON 大阪》（エヴァコン大阪）於 2019 年 9 月 24 日公布，作為當時預定翌年上映的《新・福音戰士劇場版》紀念活動，2019 年 10 月 5 日（星期六）在大阪心齋橋舉行。過往《EVA CON》累計約 3,000 人參加。</p><h4>內容與展開</h4><p>活動內容包括與志同道合者交流的企劃；參加者全員獲福音戰士紀念品，另設增進交流的同樂企劃，優勝隊伍獲本活動限定獎品，贈品內容每場不同。時間 13:00–15:30，接待 12:30 起；對象 20 歲以上男女；參加費 3,500 日圓含稅；定員 80 人（預定），先到先得售票，售完即止。</p>",
-      "<h4>聯動概要</h4><p>株式会社 Linkbal（リンクバル）主辦的福音戰士交流活動《EVA CON 大阪》（エヴァコン大阪）於 2019 年 9 月 24 日公布，作為當時預定翌年上映的《新・福音戰士劇場版》紀念活動，2019 年 10 月 5 日（星期六）在大阪心齋橋舉行。過往《EVA CON》累計約 3,000 人參加。</p><h4>內容與展開</h4><p>活動內容包括與志同道合者交流的企劃；參加者全員獲福音戰士紀念品，另設增進交流的同樂企劃，優勝隊伍獲本活動限定獎品，贈品內容每場不同。時間 13:00–15:30，接待 12:30 起；對象 20 歲以上男女；參加費 3,500 日圓含稅；定員 80 人（預定），先到先得售票，售完即止。</p>",
-      "<h4>联动概要</h4><p>株式会社 Linkbal（リンクバル）主办的福音战士交流活动《EVA CON 大阪》（エヴァコン大阪）于 2019 年 9 月 24 日公布，作为当时预定翌年上映的《新・福音战士剧场版》纪念活动，2019 年 10 月 5 日（星期六）在大阪心斋桥举行。过往《EVA CON》累计约 3,000 人参加。</p><h4>内容与展开</h4><p>活动内容包括与志同道合者交流的企划；参加者全员获福音战士纪念品，另设增进交流的同乐企划，优胜队伍获本活动限定奖品，赠品内容每场不同。时间 13:00–15:30，接待 12:30 起；对象 20 岁以上男女；参加费 3,500 日元含税；定员 80 人（预定），先到先得售票，售完即止。</p>",
-      "<h4>Overview</h4><p>Linkbal Inc. (リンクバル) Evangelion social event “Eva Con Osaka” (エヴァコン大阪) was announced on 24 September 2019 as a commemorative event for Evangelion: 3.0+1.0, then scheduled for the following year, and held Saturday 5 October 2019 in Shinsaibashi, Osaka. Past Eva Con events had drawn about 3,000 participants in total.</p><h4>Contents and rollout</h4><p>The programme included socialising activities with like-minded participants; everyone received an Evangelion novelty gift, with further group activities to encourage interaction and event-limited prizes for the winning team, gifts varying by session. Hours were 13:00–15:30 with reception from 12:30, for men and women aged 20 and over, fee ¥3,500 tax included, planned capacity 80, tickets first-come until sold out.</p>",
-      "<h4>コラボ概要</h4><p>株式会社リンクバル主催のエヴァンゲリオン交流イベント『エヴァコン大阪』は2019年9月24日に発表され、当時翌年公開予定だった『シン・エヴァンゲリオン劇場版』公開記念イベントとして2019年10月5日（土）に大阪・心斎橋で開催された。過去の『エヴァコン』は累計約3,000人が参加していた。</p><h4>内容と展開</h4><p>内容は気の合う参加者同士の交流企画で、参加者全員にエヴァンゲリオンノベルティが配られ、交流を深めるグループ企画もあり優勝チームにはイベント限定景品が贈られた。贈品内容は回ごとに異なった。時間は13:00–15:30、受付12:30から、対象は20歳以上の男女、参加費3,500円（税込）、定員80人（予定）で先着販売、売り切れ次第終了だった。</p>",
-      "<h4>콜라보 개요</h4><p>주식회사 Linkbal(リンクバル) 주최 에반게리온 교류 이벤트 『에바콘 오사카』(エヴァコン大阪)는 2019년 9월 24일 발표돼 당시 이듬해 개봉 예정이던 『신 에반게리온 극장판』 기념 행사로 2019년 10월 5일(토) 오사카 신사이바시에서 열렸다. 과거 『에바콘』 누적 참가자는 약 3,000명이었다.</p><h4>내용과 전개</h4><p>내용은 뜻이 맞는 참가자끼리의 교류 기획으로 전원에게 에반게리온 노벨티가 주어졌고 교류를 깊게 하는 그룹 기획도 있어 우승 팀에는 이벤트 한정 경품이 증정됐으며 증정품 내용은 회차마다 달랐다. 시간 13:00–15:30, 접수 12:30부터, 대상 20세 이상 남녀, 참가비 3,500엔 세금 포함, 정원 80명(예정) 선착순 판매로 매진 시 종료였다.</p>",
-      "<h4>Resumen de la colaboración</h4><p>El evento social Evangelion “Eva Con Osaka” (エヴァコン大阪) de Linkbal Inc. (リンクバル) se anunció el 24 de septiembre de 2019 como acto conmemorativo de Evangelion: 3.0+1.0, entonces prevista para el año siguiente, y se celebró el sábado 5 de octubre de 2019 en Shinsaibashi, Osaka. Los Eva Con anteriores sumaban unos 3.000 participantes.</p><h4>Contenido y despliegue</h4><p>El programa incluía actividades para socializar con participantes afines; todos recibían un regalo novedad Evangelion, con actividades en grupo para fomentar la interacción y premios limitados al evento para el equipo ganador, regalos variables por sesión. Horario 13:00–15:30 con recepción desde las 12:30, hombres y mujeres de 20 años o más, cuota 3.500 yenes impuestos incluidos, aforo previsto 80, entradas por orden de llegada hasta agotar.</p>",
-      "<h4>Aperçu de la collaboration</h4><p>L’événement social Evangelion “Eva Con Osaka” (エヴァコン大阪) de Linkbal Inc. (リンクバル) a été annoncé le 24 septembre 2019 comme événement commémoratif d’Evangelion : 3.0+1.0, alors prévu l’année suivante, et tenu le samedi 5 octobre 2019 à Shinsaibashi, Osaka. Les Eva Con passés totalisaient environ 3 000 participants.</p><h4>Contenu et déploiement</h4><p>Le programme comprenait des activités pour échanger entre participants partageant les mêmes goûts ; chacun recevait un cadeau nouveauté Evangelion, avec activités de groupe pour favoriser l’interaction et prix limités à l’événement pour l’équipe gagnante, cadeaux variables selon session. Horaires 13 h–15 h 30, accueil dès 12 h 30, hommes et femmes de 20 ans et plus, tarif 3 500 yens taxes incluses, capacité prévue 80, billets premiers arrivés jusqu’à épuisement.</p>"
+      "<h4>聯動概要</h4><p>株式会社 Linkbal（リンクバル）主辦的福音戰士交流活動《EVA CON 大阪》（エヴァコン大阪）於 2019 年 9 月 24 日公布，作為當時預定翌年上映的《新・福音戰士劇場版》紀念活動，2019 年 10 月 5 日（星期六）在大阪心齋橋舉行。過往《EVA CON》累計約 3,000 人參加。</p><h4>內容與展開</h4><p>活動內容包括與志同道合者交流的企劃；參加者全員獲福音戰士紀念品，另設增進交流的同樂企劃，優勝隊伍獲本活動限定獎品，贈品內容每場不同。時間 13:00–15:30，接待 12:30 起；對象 20 歲以上男女；參加費 3,500 日圓含稅；定員 80 人（預定），先到先得售票，售完即止。</p><h4>2019-04-17｜EVA CON 重新啟動公布，全國 4 城市兩年舉行</h4><p>2019 年 4 月 17 日公布 Linkbal 福音戰士交流活動「EVA CON」重新啟動，作為當時預定翌年公開的《新・福音戰士劇場版》公開紀念活動，為期兩年，在東京、大阪、名古屋、福岡四城市舉行；此前約 3,000 人參加。形式分三類：「街頭聯誼」供單身人士與異性交流、「聚會」任何人可參加、「女子會」女性限定（計劃）。參加者全員獲贈品，隊際問答比賽高答對率隊伍獲獎品，贈品因場次而異；詳情當時見 machicon.jp/lp/eva，公布未列各場日期、場地與參加費。大阪場其後於 2019 年 10 月 5 日心齋橋舉行（見上方概要）。階段記錄見<a href=\"/news/eva-5607/\">2019 年 4 月 17 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>株式会社 Linkbal（リンクバル）主辦的福音戰士交流活動《EVA CON 大阪》（エヴァコン大阪）於 2019 年 9 月 24 日公布，作為當時預定翌年上映的《新・福音戰士劇場版》紀念活動，2019 年 10 月 5 日（星期六）在大阪心齋橋舉行。過往《EVA CON》累計約 3,000 人參加。</p><h4>內容與展開</h4><p>活動內容包括與志同道合者交流的企劃；參加者全員獲福音戰士紀念品，另設增進交流的同樂企劃，優勝隊伍獲本活動限定獎品，贈品內容每場不同。時間 13:00–15:30，接待 12:30 起；對象 20 歲以上男女；參加費 3,500 日圓含稅；定員 80 人（預定），先到先得售票，售完即止。</p><h4>2019-04-17｜EVA CON 重新啟動公布，全國 4 城市兩年舉行</h4><p>2019 年 4 月 17 日公布 Linkbal 福音戰士交流活動「EVA CON」重新啟動，作為當時預定翌年公開的《新・福音戰士劇場版》公開紀念活動，為期兩年，在東京、大阪、名古屋、福岡四城市舉行；此前約 3,000 人參加。形式分三類：「街頭聯誼」供單身人士與異性交流、「聚會」任何人可參加、「女子會」女性限定（計劃）。參加者全員獲贈品，隊際問答比賽高答對率隊伍獲獎品，贈品因場次而異；詳情當時見 machicon.jp/lp/eva，公布未列各場日期、場地與參加費。大阪場其後於 2019 年 10 月 5 日心齋橋舉行（見上方概要）。階段記錄見<a href=\"/news/eva-5607/\">2019 年 4 月 17 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>株式会社 Linkbal（リンクバル）主办的福音战士交流活动《EVA CON 大阪》（エヴァコン大阪）于 2019 年 9 月 24 日公布，作为当时预定翌年上映的《新・福音战士剧场版》纪念活动，2019 年 10 月 5 日（星期六）在大阪心斋桥举行。过往《EVA CON》累计约 3,000 人参加。</p><h4>内容与展开</h4><p>活动内容包括与志同道合者交流的企划；参加者全员获福音战士纪念品，另设增进交流的同乐企划，优胜队伍获本活动限定奖品，赠品内容每场不同。时间 13:00–15:30，接待 12:30 起；对象 20 岁以上男女；参加费 3,500 日元含税；定员 80 人（预定），先到先得售票，售完即止。</p><h4>2019-04-17｜EVA CON 重新启动公布，全国 4 城市两年举行</h4><p>2019 年 4 月 17 日公布 Linkbal 福音战士交流活动「EVA CON」重新启动，作为当时预定翌年公开的《新・福音战士剧场版》公开纪念活动，为期两年，在东京、大阪、名古屋、福冈四城市举行；此前约 3,000 人参加。形式分三类：「街头联谊」供单身人士与异性交流、「聚会」任何人可参加、「女子会」女性限定（计划）。参加者全员获赠品，队际问答比赛高答对率队伍获奖品，赠品因场次而异；详情当时见 machicon.jp/lp/eva，公布未列各场日期、场地与参加费。大阪场其后于 2019 年 10 月 5 日心斋桥举行（见上方概要）。阶段记录见<a href=\"/news/eva-5607/\">2019 年 4 月 17 日记录</a>。</p>",
+      "<h4>Overview</h4><p>Linkbal Inc. (リンクバル) Evangelion social event “Eva Con Osaka” (エヴァコン大阪) was announced on 24 September 2019 as a commemorative event for Evangelion: 3.0+1.0, then scheduled for the following year, and held Saturday 5 October 2019 in Shinsaibashi, Osaka. Past Eva Con events had drawn about 3,000 participants in total.</p><h4>Contents and rollout</h4><p>The programme included socialising activities with like-minded participants; everyone received an Evangelion novelty gift, with further group activities to encourage interaction and event-limited prizes for the winning team, gifts varying by session. Hours were 13:00–15:30 with reception from 12:30, for men and women aged 20 and over, fee ¥3,500 tax included, planned capacity 80, tickets first-come until sold out.</p><h4>2019-04-17 | Eva Con restart announced, four cities over two years</h4><p>On 17 April 2019 Linkbal announced the restart of the Evangelion meet-up Eva Con as a commemorative event for Shin Evangelion, then slated for the following year, running over two years in Tokyo, Osaka, Nagoya and Fukuoka; about 3,000 people had joined earlier editions. Three formats were offered: Machicon street meet-ups for singles, Off-kai gatherings open to anyone, and planned women-only Joshikai. Every participant received a novelty gift and a team quiz awarded prizes, gifts varying by event; details were at machicon.jp/lp/eva, with individual dates, venues and fees not listed. The Osaka event followed in Shinsaibashi on 5 October 2019 (see overview above). See the <a href=\"/news/eva-5607/\">17 April 2019 record</a>.</p>",
+      "<h4>コラボ概要</h4><p>株式会社リンクバル主催のエヴァンゲリオン交流イベント『エヴァコン大阪』は2019年9月24日に発表され、当時翌年公開予定だった『シン・エヴァンゲリオン劇場版』公開記念イベントとして2019年10月5日（土）に大阪・心斎橋で開催された。過去の『エヴァコン』は累計約3,000人が参加していた。</p><h4>内容と展開</h4><p>内容は気の合う参加者同士の交流企画で、参加者全員にエヴァンゲリオンノベルティが配られ、交流を深めるグループ企画もあり優勝チームにはイベント限定景品が贈られた。贈品内容は回ごとに異なった。時間は13:00–15:30、受付12:30から、対象は20歳以上の男女、参加費3,500円（税込）、定員80人（予定）で先着販売、売り切れ次第終了だった。</p><h4>2019-04-17｜エヴァコン再始動発表、全国4都市で2年間開催</h4><p>2019年4月17日、リンクバルはエヴァンゲリオン交流イベント「エヴァコン」の再始動を発表した。当時翌年公開予定だった『シン・エヴァンゲリオン劇場版』の公開記念として2年間、東京・大阪・名古屋・福岡の4都市で開催され、過去には約3,000人が参加していた。形式は3種で、独身者向け「街コン」、誰でも参加できる「オフ会」、女性限定「女子会」（予定）。参加者全員にノベルティが贈られ、チーム対抗クイズの高正答率チームに賞品が出され、贈品は回ごとに異なった。詳細は当時 machicon.jp/lp/eva にあり、各回の日時・会場・参加費は発表に列記されなかった。大阪回はその後2019年10月5日に心斎橋で開催された（上記概要参照）。段階記録は<a href=\"/news/eva-5607/\">2019年4月17日の記録</a>。</p>",
+      "<h4>콜라보 개요</h4><p>주식회사 Linkbal(リンクバル) 주최 에반게리온 교류 이벤트 『에바콘 오사카』(エヴァコン大阪)는 2019년 9월 24일 발표돼 당시 이듬해 개봉 예정이던 『신 에반게리온 극장판』 기념 행사로 2019년 10월 5일(토) 오사카 신사이바시에서 열렸다. 과거 『에바콘』 누적 참가자는 약 3,000명이었다.</p><h4>내용과 전개</h4><p>내용은 뜻이 맞는 참가자끼리의 교류 기획으로 전원에게 에반게리온 노벨티가 주어졌고 교류를 깊게 하는 그룹 기획도 있어 우승 팀에는 이벤트 한정 경품이 증정됐으며 증정품 내용은 회차마다 달랐다. 시간 13:00–15:30, 접수 12:30부터, 대상 20세 이상 남녀, 참가비 3,500엔 세금 포함, 정원 80명(예정) 선착순 판매로 매진 시 종료였다.</p><h4>2019-04-17｜에바콘 재시동 발표, 전국 4개 도시 2년간 개최</h4><p>2019년 4월 17일 Linkbal은 에반게리온 교류 이벤트 「에바콘」 재시동을 발표했다. 당시 이듬해 공개 예정이던 『신 에반게리온 극장판』 공개 기념으로 2년간 도쿄·오사카·나고야·후쿠오카 4개 도시에서 열렸고, 이전에는 약 3,000명이 참가했다. 형식은 세 가지로 싱글 대상 「마치콘」, 누구나 참가 가능한 「오프회」, 여성 한정 「여자회」(예정)였다. 참가자 전원에게 노벨티가 지급됐고 팀 퀴즈 고득점 팀에 상품이 주어졌으며 선물은 회차마다 달랐다. 자세한 내용은 당시 machicon.jp/lp/eva에 있었고 각 회차 날짜·장소·참가비는 발표에 적히지 않았다. 오사카 회차는 이후 2019년 10월 5일 신사이바시에서 열렸다(위 개요 참조). 단계 기록은 <a href=\"/news/eva-5607/\">2019년 4월 17일 기록</a>.</p>",
+      "<h4>Resumen de la colaboración</h4><p>El evento social Evangelion “Eva Con Osaka” (エヴァコン大阪) de Linkbal Inc. (リンクバル) se anunció el 24 de septiembre de 2019 como acto conmemorativo de Evangelion: 3.0+1.0, entonces prevista para el año siguiente, y se celebró el sábado 5 de octubre de 2019 en Shinsaibashi, Osaka. Los Eva Con anteriores sumaban unos 3.000 participantes.</p><h4>Contenido y despliegue</h4><p>El programa incluía actividades para socializar con participantes afines; todos recibían un regalo novedad Evangelion, con actividades en grupo para fomentar la interacción y premios limitados al evento para el equipo ganador, regalos variables por sesión. Horario 13:00–15:30 con recepción desde las 12:30, hombres y mujeres de 20 años o más, cuota 3.500 yenes impuestos incluidos, aforo previsto 80, entradas por orden de llegada hasta agotar.</p><h4>2019-04-17 | Reinicio de Eva Con anunciado, cuatro ciudades en dos años</h4><p>El 17 de abril de 2019 Linkbal anunció el reinicio del encuentro Evangelion Eva Con como evento conmemorativo de Shin Evangelion, entonces prevista para el año siguiente, durante dos años en Tokio, Osaka, Nagoya y Fukuoka; unas 3.000 personas habían participado antes. Tres formatos: Machicon para solteros, Off-kai abierto a cualquiera y Joshikai solo para mujeres (planeado). Cada participante recibió un obsequio y un quiz por equipos dio premios, con regalos según evento; detalles en machicon.jp/lp/eva, sin fechas, sedes ni tarifas por sesión en el anuncio. Osaka siguió en Shinsaibashi el 5 de octubre de 2019 (véase arriba). Véase el <a href=\"/news/eva-5607/\">registro del 17 de abril de 2019</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>L’événement social Evangelion “Eva Con Osaka” (エヴァコン大阪) de Linkbal Inc. (リンクバル) a été annoncé le 24 septembre 2019 comme événement commémoratif d’Evangelion : 3.0+1.0, alors prévu l’année suivante, et tenu le samedi 5 octobre 2019 à Shinsaibashi, Osaka. Les Eva Con passés totalisaient environ 3 000 participants.</p><h4>Contenu et déploiement</h4><p>Le programme comprenait des activités pour échanger entre participants partageant les mêmes goûts ; chacun recevait un cadeau nouveauté Evangelion, avec activités de groupe pour favoriser l’interaction et prix limités à l’événement pour l’équipe gagnante, cadeaux variables selon session. Horaires 13 h–15 h 30, accueil dès 12 h 30, hommes et femmes de 20 ans et plus, tarif 3 500 yens taxes incluses, capacité prévue 80, billets premiers arrivés jusqu’à épuisement.</p><h4>2019-04-17 | Relance Eva Con annoncée, quatre villes sur deux ans</h4><p>Le 17 avril 2019, Linkbal a annoncé la relance de la rencontre Evangelion Eva Con, événement commémoratif pour Shin Evangelion alors prévu l’année suivante, sur deux ans à Tokyo, Osaka, Nagoya et Fukuoka ; environ 3 000 personnes avaient participé auparavant. Trois formats : Machicon pour célibataires, Off-kai ouvert à tous et Joshikai réservé aux femmes (prévu). Chaque participant recevait un cadeau et un quiz par équipes offrait des prix, cadeaux selon la session ; détails sur machicon.jp/lp/eva, sans dates, lieux ni tarifs par session dans l’annonce. Osaka a suivi à Shinsaibashi le 5 octobre 2019 (voir ci-dessus). Voir le <a href=\"/news/eva-5607/\">relevé du 17 avril 2019</a>.</p>"
     ],
     "alt": [
       "EVA CON 大阪主圖，真嗣與明日香",
@@ -126,6 +141,16 @@
       "참가자 노벨티 이미지",
       "Artículos de regalo para participantes",
       "Articles offerts aux participants"
+    ],
+    "gal3": [
+      "EVA CON 重新啟動主視覺，綾波麗側面",
+      "EVA CON 重新啟動主視覺，綾波麗側面",
+      "EVA CON 重新启动主视觉，绫波丽侧面",
+      "Eva Con restart key visual with Rei Ayanami profile",
+      "エヴァコン再始動キービジュアル、綾波レイ横顔",
+      "에바콘 재시동 키 비주얼, 아야나미 레이 옆모습",
+      "Visual de reinicio de Eva Con con perfil de Rei Ayanami",
+      "Visuel de relance Eva Con, profil de Rei Ayanami"
     ]
   }
 }
