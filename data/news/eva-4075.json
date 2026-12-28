@@ -1,86 +1,183 @@
 {
- "id": "eva-4075",
- "publishedAt": "2018-04-06",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/4075",
-   "label": "EVA INFO JP",
-   "publishedAt": "2018-04-06"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "「EVA T PARTY 2018」啟動，4月28日起於池袋 EVA STORE 舉行 EVA T PARTY 2018 Kicks Off at Ikebukuro EVA STORE on 28 April EVA T PARTY 2018が始動、池袋エヴァストアで4月28日より開催|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/4075",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2018 年 4 月 6 日",
-   "2018 年 4 月 6 日",
-   "2018 年 4 月 6 日",
-   "6 Apr 2018",
-   "2018年4月6日",
-   "2018년 4월 6일",
-   "6 abr 2018",
-   "6 avr. 2018"
+  "id": "eva-4075",
+  "publishedAt": "2018-04-06",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2018-04-28",
+    "end": "2018-05-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/4075",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-04-06"
+    }
   ],
-  "t": [
-   "「EVA T PARTY 2018」啟動，4月28日起於池袋 EVA STORE 舉行",
-   "「EVA T PARTY 2018」啟動，4月28日起喺池袋 EVA STORE 舉行",
-   "“EVA T PARTY 2018”启动，4月28日起于池袋 EVA STORE 举行",
-   "EVA T PARTY 2018 Kicks Off at Ikebukuro EVA STORE on 28 April",
-   "EVA T PARTY 2018が始動、池袋エヴァストアで4月28日より開催",
-   "EVA T PARTY 2018 시작, 4월 28일부터 이케부쿠로 EVA STORE 개최",
-   "EVA T PARTY 2018 arranca el 28 de abril en Ikebukuro",
-   "EVA T PARTY 2018 débute le 28 avril à Ikebukuro"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "第六年的「EVA T PARTY」以池袋 EVANGELION STORE TOKYO-01 為首站，4月28日至5月31日舉行，其後巡迴全國。",
-   "第六年嘅「EVA T PARTY」以池袋 EVANGELION STORE TOKYO-01 為首站，4月28日至5月31日舉行，其後巡迴全國。",
-   "第六年的“EVA T PARTY”以池袋 EVANGELION STORE TOKYO-01 为首站，4月28日至5月31日举行，其后巡回全国。",
-   "The sixth EVA T PARTY opens at Ikebukuro's EVANGELION STORE TOKYO-01 from 28 April to 31 May before touring nationwide.",
-   "6年目の「EVA T PARTY」は池袋EVANGELION STORE TOKYO-01を皮切りに4月28日～5月31日に開催され、全国を巡回する。",
-   "6년째인 EVA T PARTY는 이케부쿠로 EVANGELION STORE TOKYO-01을 시작으로 4월 28일~5월 31일 열리고 전국을 순회한다.",
-   "La sexta EVA T PARTY abre en EVANGELION STORE TOKYO-01 de Ikebukuro del 28 de abril al 31 de mayo y luego gira por el país.",
-   "La sixième EVA T PARTY ouvre à l'EVANGELION STORE TOKYO-01 d'Ikebukuro du 28 avril au 31 mai, puis part en tournée."
+  "search": "EVA T PARTY 2018 エヴァ Tシャツ EVA CUSTOM エヴァポップアート EVA POP ART EVANGELION STORE TOKYO-01 池袋 P'PARCO|cat.news",
+  "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f7bc4a0f18ae79757a2ea4055ab17761.webp",
+  "link": "https://www.eva-info.jp/4075",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2018 年 4 月 6 日",
+      "2018 年 4 月 6 日",
+      "2018 年 4 月 6 日",
+      "6 Apr 2018",
+      "2018年4月6日",
+      "2018년 4월 6일",
+      "6 abr 2018",
+      "6 avr. 2018"
+    ],
+    "t": [
+      "「EVA T PARTY 2018」啟動，2018年4月28日起於池袋 EVA STORE 舉行",
+      "「EVA T PARTY 2018」啟動，2018年4月28日起於池袋 EVA STORE 舉行",
+      "“EVA T PARTY 2018”启动，2018年4月28日起于池袋 EVA STORE 举行",
+      "EVA T PARTY 2018 Launched at Ikebukuro EVA STORE from 28 April 2018",
+      "エンドレスサマーイベント「EVA T PARTY 2018」が始動！池袋エヴァストアで4/28より開催",
+      "EVA T PARTY 2018 시작, 2018년 4월 28일부터 이케부쿠로 EVA STORE 개최",
+      "EVA T PARTY 2018 arrancó en la EVA STORE de Ikebukuro desde el 28 de abril de 2018",
+      "EVA T PARTY 2018 a démarré à l'EVA STORE d'Ikebukuro dès le 28 avril 2018"
+    ],
+    "short": [
+      "第六年的「EVA T PARTY」以池袋 EVANGELION STORE TOKYO-01 為首站，2018年4月28日至5月31日舉行，其後巡迴全國。",
+      "第六年的「EVA T PARTY」以池袋 EVANGELION STORE TOKYO-01 為首站，2018年4月28日至5月31日舉行，其後巡迴全國。",
+      "第六年的“EVA T PARTY”以池袋 EVANGELION STORE TOKYO-01 为首站，2018年4月28日至5月31日举行，其后巡回全国。",
+      "The sixth EVA T PARTY opened at EVANGELION STORE TOKYO-01, Ikebukuro, 28 April–31 May 2018, before touring nationwide.",
+      "6年目の「EVA T PARTY」は池袋EVANGELION STORE TOKYO-01を皮切りに2018年4月28日〜5月31日に開催され、その後全国を巡回した。",
+      "6년째 EVA T PARTY는 이케부쿠로 EVANGELION STORE TOKYO-01을 시작으로 2018년 4월 28일~5월 31일 열렸고 이후 전국을 순회했다.",
+      "La sexta EVA T PARTY abrió en EVANGELION STORE TOKYO-01, Ikebukuro, del 28 de abril al 31 de mayo de 2018, antes de girar por el país.",
+      "La sixième EVA T PARTY a ouvert à EVANGELION STORE TOKYO-01, Ikebukuro, du 28 avril au 31 mai 2018, avant une tournée nationale."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「無盡夏日活動 EVA T PARTY」2018年再度舉行，為第六年。首站東京池袋「EVANGELION STORE TOKYO-01」，其後巡迴日本全國；會場集合多個與《福音戰士》聯乘品牌的多款 T 恤。2018年與「EVA CUSTOM」及「EVA POP ART 系列」聯乘，推出活動限定底色 T 恤。</p><h4>詳情</h4><p>原創商品：「EVA T PARTY 2018 標誌 T 恤」各3,700日圓加稅（新款，圖示白、黑兩色）；「EVA T PARTY 2018 主視覺 T 恤」3,700日圓加稅（新款）；「EVA POP ART」T 恤活動限定底色各3,700日圓加稅：真嗣（燕麥色）、麗（復古混藍）、明日香（復古混紅）、真理（復古混粉）、薰（復古混海軍藍）、美里（混炭灰，新款）、The Beast（復古混色，新款）、麗・滿月（復古黑，新款）。限定底色在 EVA CUSTOM 亦不販售。T 恤為三混紡（tri-blend），官方稱觸感柔軟、彈性高、具復古感。</p><h4>詳情</h4><p>池袋站：EVANGELION STORE TOKYO-01（〒170-0013 東京都豊島區東池袋1-50-35 池袋P'PARCO 2樓），2018年4月28日（星期六）至5月31日（星期四）。購物特典A：期間內店內購買含 T 恤、含稅2,000日圓以上，每單隨機贈原創明信片1張（全2種）；特典B：含 T 恤、含稅10,000日圓以上，每單贈明信片2種套裝加原創棉布袋1套。圖片為示意，實際特典與商品可能不同；規格內容可能未預告變更；特典送完即止，商品數量有限。</p><h4>相關資訊</h4><p>其後全國各地巡迴舉行。資訊頁：<a href=\"http://www.evastore2.jp/news/\">evastore2.jp/news</a>。</p>",
+      "<h4>概要</h4><p>「無盡夏日活動 EVA T PARTY」2018年再度舉行，為第六年。首站東京池袋「EVANGELION STORE TOKYO-01」，其後巡迴日本全國；會場集合多個與《福音戰士》聯乘品牌的多款 T 恤。2018年與「EVA CUSTOM」及「EVA POP ART 系列」聯乘，推出活動限定底色 T 恤。</p><h4>詳情</h4><p>原創商品：「EVA T PARTY 2018 標誌 T 恤」各3,700日圓加稅（新款，圖示白、黑兩色）；「EVA T PARTY 2018 主視覺 T 恤」3,700日圓加稅（新款）；「EVA POP ART」T 恤活動限定底色各3,700日圓加稅：真嗣（燕麥色）、麗（復古混藍）、明日香（復古混紅）、真理（復古混粉）、薰（復古混海軍藍）、美里（混炭灰，新款）、The Beast（復古混色，新款）、麗・滿月（復古黑，新款）。限定底色在 EVA CUSTOM 亦不販售。T 恤為三混紡（tri-blend），官方稱觸感柔軟、彈性高、具復古感。</p><h4>詳情</h4><p>池袋站：EVANGELION STORE TOKYO-01（〒170-0013 東京都豊島區東池袋1-50-35 池袋P'PARCO 2樓），2018年4月28日（星期六）至5月31日（星期四）。購物特典A：期間內店內購買含 T 恤、含稅2,000日圓以上，每單隨機贈原創明信片1張（全2種）；特典B：含 T 恤、含稅10,000日圓以上，每單贈明信片2種套裝加原創棉布袋1套。圖片為示意，實際特典與商品可能不同；規格內容可能未預告變更；特典送完即止，商品數量有限。</p><h4>相關資訊</h4><p>其後全國各地巡迴舉行。資訊頁：<a href=\"http://www.evastore2.jp/news/\">evastore2.jp/news</a>。</p>",
+      "<h4>概要</h4><p>“无尽夏日活动 EVA T PARTY”2018年再度举行，为第六年。首站东京池袋“EVANGELION STORE TOKYO-01”，其后巡回日本全国；会场集合多个与《福音战士》联乘品牌的多款 T 恤。2018年与“EVA CUSTOM”及“EVA POP ART 系列”联乘，推出活动限定底色 T 恤。</p><h4>详情</h4><p>原创商品：“EVA T PARTY 2018 标志 T 恤”各3,700日圆加税（新款，图示白、黑两色）；“EVA T PARTY 2018 主视觉 T 恤”3,700日圆加税（新款）；“EVA POP ART”T 恤活动限定底色各3,700日圆加税：真嗣（燕麦色）、丽（复古混蓝）、明日香（复古混红）、真理（复古混粉）、薰（复古混海军蓝）、美里（混炭灰，新款）、The Beast（复古混色，新款）、丽・满月（复古黑，新款）。限定底色在 EVA CUSTOM 亦不贩售。T 恤为三混纺（tri-blend），官方称触感柔软、弹性高、具复古感。</p><h4>详情</h4><p>池袋站：EVANGELION STORE TOKYO-01（〒170-0013 东京都豊岛区东池袋1-50-35 池袋P'PARCO 2楼），2018年4月28日（星期六）至5月31日（星期四）。购物特典A：期间内店内购买含 T 恤、含税2,000日圆以上，每单随机赠原创明信片1张（全2种）；特典B：含 T 恤、含税10,000日圆以上，每单赠明信片2种套装加原创棉布袋1套。图片为示意，实际特典与商品可能不同；规格内容可能未预告变更；特典送完即止，商品数量有限。</p><h4>相关信息</h4><p>其后全国各地巡回举行。资讯页：<a href=\"http://www.evastore2.jp/news/\">evastore2.jp/news</a>。</p>",
+      "<h4>Overview</h4><p>The endless-summer event EVA T PARTY returned in 2018 for its sixth year, opening at EVANGELION STORE TOKYO-01 in Ikebukuro, Tokyo, before touring nationwide, gathering many T-shirts from brands collaborating with Evangelion. In 2018 it collaborated with EVA CUSTOM and the EVA POP ART series, including event-exclusive body colours.</p><h4>Details</h4><p>Original items: EVA T PARTY 2018 Logo T-shirt, ¥3,700 plus tax each (new; white and black shown); EVA T PARTY 2018 Key Visual T-shirt, ¥3,700 plus tax (new); EVA POP ART T-shirts in event-exclusive body colours, ¥3,700 plus tax each: Shinji (oatmeal), Rei (vintage heather blue), Asuka (vintage heather red), Mari (vintage heather pink), Kaworu (vintage heather navy), Misato (heather charcoal, new), The Beast (vintage heather, new) and Rei Full Moon (vintage black, new). The exclusive body colours were not sold at EVA CUSTOM. The tri-blend shirts were described as soft, highly flexible and vintage-like.</p><h4>Details</h4><p>Ikebukuro leg: EVANGELION STORE TOKYO-01 (Ikebukuro P'PARCO 2F, 1-50-35 Higashi-Ikebukuro, Toshima, Tokyo 170-0013), Saturday 28 April to Thursday 31 May 2018. Bonus A: purchases including a T-shirt totalling ¥2,000 or more tax included earned one random original postcard (two designs) per transaction; Bonus B: ¥10,000 or more tax including a T-shirt earned a set of both postcards plus an original cotton bag. Images were illustrative; specifications could change without notice; bonuses ended when gone and quantities were limited.</p><h4>Related</h4><p>The party then toured venues across Japan. Info: <a href=\"http://www.evastore2.jp/news/\">evastore2.jp/news</a>.</p>",
+      "<h4>概要</h4><p>エンドレスサマーイベント「EVA T PARTY」が2018年も開催され、6年目を迎えた。東京池袋の「EVANGELION STORE TOKYO-01」を皮切りに全国を巡回し、エヴァンゲリオンとコラボした多くのブランドの多彩なTシャツが集まった。2018年は「EVA CUSTOM」と「エヴァポップアートシリーズ」とコラボレーションし、イベント限定ボディカラーのTシャツも登場した。</p><h4>詳細</h4><p>オリジナルアイテム：「EVA T PARTY 2018 ロゴTシャツ」各3,700円＋税（New、白・黒を画像表示）、「EVA T PARTY 2018 キービジュアルTシャツ」3,700円＋税（New）、「エヴァポップアート」TシャツEVA T PARTY限定ボディカラー各3,700円＋税：シンジ（オートミール）、レイ（ヴィンテージヘザーブルー）、アスカ（ヴィンテージヘザーレッド）、マリ（ヴィンテージヘザーピンク）、カヲル（ヴィンテージヘザーネイビー）、ミサト（ヘザーチャコール、New）、ザ・ビースト（ヴィンテージヘザー、New）、レイ満月（ヴィンテージブラック、New）。限定ボディ色はEVA CUSTOMでも販売していない。優しい肌触りで柔軟性が高くヴィンテージ感が特徴のトライブレンドTシャツとされた。</p><h4>詳細</h4><p>池袋会場：EVANGELION STORE TOKYO-01（〒170-0013 東京都豊島区東池袋1-50-35 池袋P'PARCO 2階）、2018年4月28日（土）〜5月31日（木）。特典A：期間中、Tシャツを含む税込2,000円以上購入で1会計につきオリジナルポストカード（全2種）を1枚ランダム贈呈。特典B：Tシャツを含む税込10,000円以上でポストカード2種セット＋オリジナルコットンバッグ1セットを贈呈。画像はイメージで実際の特典・商品と異なる場合があり、仕様・内容は予告なく変更される場合があった。特典はなくなり次第終了し、商品数には限りがあった。</p><h4>関連情報</h4><p>その後全国各地で開催された。情報：<a href=\"http://www.evastore2.jp/news/\">evastore2.jp/news</a>。</p>",
+      "<h4>개요</h4><p>엔들리스 서머 이벤트 EVA T PARTY가 2018년에도 열려 6년째를 맞았다. 도쿄 이케부쿠로 EVANGELION STORE TOKYO-01을 시작으로 전국을 순회하며 에반게리온과 협업한 여러 브랜드의 다양한 티셔츠가 모였다. 2018년에는 EVA CUSTOM 및 에바 팝아트 시리즈와 협업해 이벤트 한정 바디 컬러 티셔츠도 등장했다.</p><h4>상세</h4><p>오리지널 아이템: EVA T PARTY 2018 로고 티셔츠 각 3,700엔+세금(New, 이미지 백·흑), EVA T PARTY 2018 키 비주얼 티셔츠 3,700엔+세금(New), 에바 팝아트 티셔츠 이벤트 한정 바디 컬러 각 3,700엔+세금: 신지(오트밀), 레이(빈티지 헤더 블루), 아스카(빈티지 헤더 레드), 마리(빈티지 헤더 핑크), 카오루(빈티지 헤더 네이비), 미사토(헤더 차콜, New), 더 비스트(빈티지 헤더, New), 레이 만월(빈티지 블랙, New). 한정 바디 컬러는 EVA CUSTOM에서도 판매하지 않았다. 부드러운 촉감과 높은 유연성, 빈티지감이 특징인 트라이블렌드 티셔츠로 소개됐다.</p><h4>상세</h4><p>이케부쿠로 회장: EVANGELION STORE TOKYO-01(〒170-0013 도쿄도 도시마구 히가시이케부쿠로 1-50-35 이케부쿠로 P'PARCO 2층), 2018년 4월 28일(토)~5월 31일(목). 특전 A: 기간 중 티셔츠 포함 세금 포함 2,000엔 이상 구매 시 거래당 오리지널 엽서(전 2종) 1장 랜덤 증정. 특전 B: 티셔츠 포함 세금 포함 10,000엔 이상 구매 시 엽서 2종 세트와 오리지널 코튼백 1세트 증정. 이미지는 예시로 실제 특전·상품과 다를 수 있었고 사양·내용은 예고 없이 변경될 수 있었다. 특전은 소진 시 종료됐고 상품 수량도 한정됐다.</p><h4>관련 정보</h4><p>이후 전국 각지에서 개최됐다. 정보: <a href=\"http://www.evastore2.jp/news/\">evastore2.jp/news</a>.</p>",
+      "<h4>Resumen</h4><p>El evento de verano sin fin EVA T PARTY volvió en 2018 por sexto año, abriendo en EVANGELION STORE TOKYO-01 de Ikebukuro, Tokio, antes de girar por todo Japón, con muchas camisetas de marcas en colaboración con Evangelion. En 2018 colaboró con EVA CUSTOM y la serie EVA POP ART, con colores de cuerpo exclusivos del evento.</p><h4>Detalles</h4><p>Artículos originales: camiseta con logo EVA T PARTY 2018, 3.700 yenes más impuestos cada una (nueva; blanca y negra en la imagen); camiseta visual clave EVA T PARTY 2018, 3.700 yenes más impuestos (nueva); camisetas EVA POP ART en colores exclusivos, 3.700 yenes más impuestos cada una: Shinji (avena), Rei (azul jaspeado vintage), Asuka (rojo jaspeado vintage), Mari (rosa jaspeado vintage), Kaworu (marino jaspeado vintage), Misato (carbón jaspeado, nueva), The Beast (jaspeado vintage, nueva) y Rei Luna Llena (negro vintage, nueva). Esos colores no se vendían en EVA CUSTOM. Eran camisetas tri-blend suaves, flexibles y de aire vintage.</p><h4>Detalles</h4><p>Sede de Ikebukuro: EVANGELION STORE TOKYO-01 (Ikebukuro P'PARCO 2F, 1-50-35 Higashi-Ikebukuro, Toshima, Tokio 170-0013), del sábado 28 de abril al jueves 31 de mayo de 2018. Bonus A: compras con camiseta de 2.000 yenes o más con impuestos daban una postal original aleatoria (dos diseños) por transacción; Bonus B: 10.000 yenes o más con camiseta daban ambas postales más una bolsa de algodón original. Las imágenes eran ilustrativas; las especificaciones podían cambiar sin aviso; los bonus terminaban al agotarse y las cantidades eran limitadas.</p><h4>Relacionado</h4><p>Después giró por sedes de todo Japón. Información: <a href=\"http://www.evastore2.jp/news/\">evastore2.jp/news</a>.</p>",
+      "<h4>Aperçu</h4><p>L'événement d'été sans fin EVA T PARTY est revenu en 2018 pour sa sixième année, ouvrant à EVANGELION STORE TOKYO-01 à Ikebukuro, Tokyo, avant une tournée nationale, avec de nombreux t-shirts de marques en collaboration avec Evangelion. En 2018, il collaborait avec EVA CUSTOM et la série EVA POP ART, avec des coloris de corps exclusifs.</p><h4>Détails</h4><p>Articles originaux : t-shirt logo EVA T PARTY 2018, 3 700 yens plus taxe pièce (nouveau ; blanc et noir en image) ; t-shirt visuel clé EVA T PARTY 2018, 3 700 yens plus taxe (nouveau) ; t-shirts EVA POP ART aux coloris exclusifs, 3 700 yens plus taxe pièce : Shinji (avoine), Rei (bleu chiné vintage), Asuka (rouge chiné vintage), Mari (rose chiné vintage), Kaworu (marine chiné vintage), Misato (charbon chiné, nouveau), The Beast (chiné vintage, nouveau) et Rei Pleine Lune (noir vintage, nouveau). Ces coloris n'étaient pas vendus chez EVA CUSTOM. T-shirts tri-blend doux, souples et d'esprit vintage.</p><h4>Détails</h4><p>Étape d'Ikebukuro : EVANGELION STORE TOKYO-01 (Ikebukuro P'PARCO 2F, 1-50-35 Higashi-Ikebukuro, Toshima, Tokyo 170-0013), du samedi 28 avril au jeudi 31 mai 2018. Bonus A : tout achat incluant un t-shirt de 2 000 yens ou plus taxes comprises offrait une carte postale originale aléatoire (deux modèles) par transaction ; Bonus B : 10 000 yens ou plus avec t-shirt offrait les deux cartes plus un sac en coton original. Images non contractuelles ; spécifications modifiables sans préavis ; bonus jusqu'à épuisement et quantités limitées.</p><h4>Liens</h4><p>La tournée a ensuite parcouru le Japon. Infos : <a href=\"http://www.evastore2.jp/news/\">evastore2.jp/news</a>.</p>"
+    ],
+    "d": [
+      "第六年的「EVA T PARTY」以池袋 EVANGELION STORE TOKYO-01 為首站，2018年4月28日至5月31日舉行，其後巡迴全國。",
+      "第六年的「EVA T PARTY」以池袋 EVANGELION STORE TOKYO-01 為首站，2018年4月28日至5月31日舉行，其後巡迴全國。",
+      "第六年的“EVA T PARTY”以池袋 EVANGELION STORE TOKYO-01 为首站，2018年4月28日至5月31日举行，其后巡回全国。",
+      "The sixth EVA T PARTY opened at EVANGELION STORE TOKYO-01, Ikebukuro, 28 April–31 May 2018, before touring nationwide.",
+      "6年目の「EVA T PARTY」は池袋EVANGELION STORE TOKYO-01を皮切りに2018年4月28日〜5月31日に開催され、その後全国を巡回した。",
+      "6년째 EVA T PARTY는 이케부쿠로 EVANGELION STORE TOKYO-01을 시작으로 2018년 4월 28일~5월 31일 열렸고 이후 전국을 순회했다.",
+      "La sexta EVA T PARTY abrió en EVANGELION STORE TOKYO-01, Ikebukuro, del 28 de abril al 31 de mayo de 2018, antes de girar por el país.",
+      "La sixième EVA T PARTY a ouvert à EVANGELION STORE TOKYO-01, Ikebukuro, du 28 avril au 31 mai 2018, avant une tournée nationale."
+    ],
+    "p1": [
+      "池袋站：2018-04-28–05-31",
+      "池袋站：2018-04-28–05-31",
+      "池袋站：2018-04-28–05-31",
+      "Ikebukuro: 28 Apr–31 May 2018",
+      "池袋会期：2018-04-28〜05-31",
+      "이케부쿠로: 2018-04-28~05-31",
+      "Ikebukuro: 28 abr–31 may 2018",
+      "Ikebukuro : 28 avr.–31 mai 2018"
+    ],
+    "p2": [
+      "T恤各3,700日圓加稅",
+      "T恤各3,700日圓加稅",
+      "T恤各3,700日圆加税",
+      "T-shirts ¥3,700 plus tax each",
+      "Tシャツ各3,700円＋税",
+      "티셔츠 각 3,700엔+세금",
+      "Camisetas 3.700 yenes más impuestos",
+      "T-shirts 3 700 yens plus taxe pièce"
+    ],
+    "gal1": [
+      "EVA T PARTY 2018 標誌（初號機）",
+      "EVA T PARTY 2018 標誌（初號機）",
+      "EVA T PARTY 2018 标志（初号机）",
+      "EVA T PARTY 2018 logo with Unit-01",
+      "EVA T PARTY 2018ロゴ（初号機）",
+      "EVA T PARTY 2018 로고(초호기)",
+      "Logo EVA T PARTY 2018 con Unidad-01",
+      "Logo EVA T PARTY 2018 avec Unité-01"
+    ],
+    "gal2": [
+      "EVA T PARTY 2018 主視覺：薰、明日香、真嗣、麗與真理",
+      "EVA T PARTY 2018 主視覺：薰、明日香、真嗣、麗與真理",
+      "EVA T PARTY 2018 主视觉：薰、明日香、真嗣、丽与真理",
+      "EVA T PARTY 2018 key visual: Kaworu, Asuka, Shinji, Rei and Mari",
+      "EVA T PARTY 2018キービジュアル：カヲル、アスカ、シンジ、レイ、マリ",
+      "EVA T PARTY 2018 키 비주얼: 카오루, 아스카, 신지, 레이, 마리",
+      "Visual clave EVA T PARTY 2018: Kaworu, Asuka, Shinji, Rei y Mari",
+      "Visuel clé EVA T PARTY 2018 : Kaworu, Asuka, Shinji, Rei et Mari"
+    ],
+    "gal3": [
+      "標誌 T 恤白、黑兩色",
+      "標誌 T 恤白、黑兩色",
+      "标志 T 恤白、黑两色",
+      "Logo T-shirt in white and black",
+      "ロゴTシャツ白・黒",
+      "로고 티셔츠 백·흑",
+      "Camiseta con logo blanca y negra",
+      "T-shirt logo blanc et noir"
+    ],
+    "gal4": [
+      "主視覺 T 恤（白色）",
+      "主視覺 T 恤（白色）",
+      "主视觉 T 恤（白色）",
+      "Key visual T-shirt in white",
+      "キービジュアルTシャツ（白）",
+      "키 비주얼 티셔츠(백색)",
+      "Camiseta visual clave blanca",
+      "T-shirt visuel clé blanc"
+    ],
+    "gal5": [
+      "EVA POP ART T 恤八款限定底色",
+      "EVA POP ART T 恤八款限定底色",
+      "EVA POP ART T 恤八款限定底色",
+      "Eight EVA POP ART T-shirts in exclusive body colours",
+      "エヴァポップアートTシャツ限定ボディカラー8種",
+      "에바 팝아트 티셔츠 한정 바디 컬러 8종",
+      "Ocho camisetas EVA POP ART en colores exclusivos",
+      "Huit t-shirts EVA POP ART aux coloris exclusifs"
+    ]
+  },
+  "related": [
+    "collab:e278"
   ],
-  "full": [
-   "<h4>概要</h4><p>第六年的「EVA T PARTY」以池袋 EVANGELION STORE TOKYO-01 為首站，4月28日至5月31日舉行，其後巡迴全國。</p><h4>詳情</h4><p>會場集合眾多聯動品牌 T 恤，並與 EVA CUSTOM 的「EVA Pop Art」合作推出會場限定底色款。原創 Logo、主視覺及 Pop Art T 恤各3,700日圓未稅；Pop Art 新款包括美里、野獸形態與滿月麗。購物含 T 恤滿2,000日圓含稅送隨機明信片1張，滿10,000日圓送明信片套裝與棉袋。</p>",
-   "<h4>概要</h4><p>第六年嘅「EVA T PARTY」以池袋 EVANGELION STORE TOKYO-01 為首站，4月28日至5月31日舉行，其後巡迴全國。</p><h4>詳情</h4><p>會場集合眾多聯動品牌 T 恤，並同 EVA CUSTOM 嘅「EVA Pop Art」合作推出會場限定底色款。原創 Logo、主視覺同 Pop Art T 恤各3,700日圓未稅；Pop Art 新款包括美里、野獸形態同滿月麗。購物含 T 恤滿2,000日圓含稅送隨機明信片1張，滿10,000日圓送明信片套裝同棉袋。</p>",
-   "<h4>概要</h4><p>第六年的“EVA T PARTY”以池袋 EVANGELION STORE TOKYO-01 为首站，4月28日至5月31日举行，其后巡回全国。</p><h4>详情</h4><p>会场集合众多联动品牌 T 恤，并与 EVA CUSTOM 的“EVA Pop Art”合作推出会场限定底色款。原创 Logo、主视觉及 Pop Art T 恤各3,700日圆未税；Pop Art 新款包括美里、野兽形态与满月丽。购物含 T 恤满2,000日圆含税送随机明信片1张，满10,000日圆送明信片套装与棉袋。</p>",
-   "<h4>Overview</h4><p>The sixth EVA T PARTY opens at Ikebukuro's EVANGELION STORE TOKYO-01 from 28 April to 31 May before touring nationwide.</p><h4>Details</h4><p>Many collaboration-brand tees gather, with venue-only EVA CUSTOM Pop Art body colours. Logo, key-visual and Pop Art shirts are ¥3,700 before tax; new Pop Art designs add Misato, The Beast and full-moon Rei. Spending ¥2,000 tax-included including a tee earns a random postcard; ¥10,000 earns the postcard set and cotton bag.</p>",
-   "<h4>概要</h4><p>6年目の「EVA T PARTY」は池袋EVANGELION STORE TOKYO-01を皮切りに4月28日～5月31日に開催され、全国を巡回する。</p><h4>詳細</h4><p>多くのコラボブランドTシャツが集まり、EVA CUSTOM「エヴァポップアート」の会場限定ボディ色も販売。ロゴ・キービジュアル・ポップアート各3,700円＋税で、新柄にミサト、ザ・ビースト、レイ満月が加わる。Tシャツ含む税込2,000円以上でポストカード1枚、10,000円以上で2種セットとコットンバッグを贈呈。</p>",
-   "<h4>개요</h4><p>6년째인 EVA T PARTY는 이케부쿠로 EVANGELION STORE TOKYO-01을 시작으로 4월 28일~5월 31일 열리고 전국을 순회한다.</p><h4>상세</h4><p>다수 콜라보 브랜드 티셔츠가 모이고 EVA CUSTOM '에바 팝아트' 회장 한정 바디 컬러도 판매된다. 로고·키비주얼·팝아트 각 3,700엔(세금 별도), 새 디자인에 미사토, 더 비스트, 보름달 레이가 추가됐다. 티셔츠 포함 세금 포함 2,000엔 이상 구매 시 엽서 1장, 10,000엔 이상 시 세트와 코튼백을 증정한다.</p>",
-   "<h4>Resumen</h4><p>La sexta EVA T PARTY abre en EVANGELION STORE TOKYO-01 de Ikebukuro del 28 de abril al 31 de mayo y luego gira por el país.</p><h4>Detalles</h4><p>Reúne camisetas de muchas marcas y colores exclusivos Pop Art de EVA CUSTOM. Logo, visual principal y Pop Art cuestan ¥3.700 sin impuestos; novedades: Misato, The Beast y Rei luna llena. Gastar ¥2.000 con impuestos incluyendo una camiseta da una postal; ¥10.000 da el set y bolsa de algodón.</p>",
-   "<h4>Aperçu</h4><p>La sixième EVA T PARTY ouvre à l'EVANGELION STORE TOKYO-01 d'Ikebukuro du 28 avril au 31 mai, puis part en tournée.</p><h4>Détails</h4><p>De nombreuses marques collaborent, avec des couleurs Pop Art EVA CUSTOM exclusives. T-shirts logo, visuel et Pop Art à 3 700 ¥ hors taxe; nouveautés Misato, The Beast et Rei pleine lune. Dès 2 000 ¥ TTC avec un T-shirt, une carte postale; dès 10 000 ¥, le set et un sac en coton.</p>"
+  "eventVenue": {
+    "name": "EVANGELION STORE TOKYO-01",
+    "streetAddress": "東池袋1-50-35 池袋P'PARCO 2階",
+    "addressLocality": "豊島区",
+    "postalCode": "170-0013",
+    "addressCountry": "JP"
+  },
+  "images": [
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1419ae459bc3d1f246847fc4f57060e5.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-79810a16a17c5290c6688b09840308aa.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-047f60ff6d62192d834fb16e0e5c3a63.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eca336156360f9ae9dea9ac4a33a3684.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-173513a6ce628512a11b5148af7e4092.webp",
+      "altKey": "gal5"
+    }
   ],
-  "d": [
-   "第六年的「EVA T PARTY」以池袋 EVANGELION STORE TOKYO-01 為首站，4月28日至5月31日舉行，其後巡迴全國。",
-   "第六年嘅「EVA T PARTY」以池袋 EVANGELION STORE TOKYO-01 為首站，4月28日至5月31日舉行，其後巡迴全國。",
-   "第六年的“EVA T PARTY”以池袋 EVANGELION STORE TOKYO-01 为首站，4月28日至5月31日举行，其后巡回全国。",
-   "The sixth EVA T PARTY opens at Ikebukuro's EVANGELION STORE TOKYO-01 from 28 April to 31 May before touring nationwide.",
-   "6年目の「EVA T PARTY」は池袋EVANGELION STORE TOKYO-01を皮切りに4月28日～5月31日に開催され、全国を巡回する。",
-   "6년째인 EVA T PARTY는 이케부쿠로 EVANGELION STORE TOKYO-01을 시작으로 4월 28일~5월 31일 열리고 전국을 순회한다.",
-   "La sexta EVA T PARTY abre en EVANGELION STORE TOKYO-01 de Ikebukuro del 28 de abril al 31 de mayo y luego gira por el país.",
-   "La sixième EVA T PARTY ouvre à l'EVANGELION STORE TOKYO-01 d'Ikebukuro du 28 avril au 31 mai, puis part en tournée."
-  ],
-  "p1": [
-   "日期／期間：2018-04-06",
-   "日期／期間：2018-04-06",
-   "日期／期间：2018-04-06",
-   "Date / Period: 2018-04-06",
-   "日付・期間：2018-04-06",
-   "날짜·기간：2018-04-06",
-   "Fecha / periodo: 2018-04-06",
-   "Date / période: 2018-04-06"
-  ]
- },
- "related": [
-  "collab:e278"
- ]
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-29"
 }

@@ -1,83 +1,113 @@
 {
- "id": "eva-4326",
- "publishedAt": "2018-06-08",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/4326",
-   "label": "EVA INFO JP",
-   "publishedAt": "2018-06-08"
-  }
- ],
- "category": "live",
- "regions": [
-  "jp"
- ],
- "search": "高橋洋子決定7月14日於「PotaFes 2018」舞台演出 Yoko Takahashi Stage Set for PotaFes 2018 on 14 July 7月14日「ポタフェス2018」に高橋洋子ステージ出演決定|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/4326",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2018 年 6 月 8 日",
-   "2018 年 6 月 8 日",
-   "2018 年 6 月 8 日",
-   "8 Jun 2018",
-   "2018年6月8日",
-   "2018년 6월 8일",
-   "8 jun 2018",
-   "8 juin 2018"
+  "id": "eva-4326",
+  "publishedAt": "2018-06-08",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2018-07-14",
+    "end": "2018-07-15"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/4326",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-06-08"
+    }
   ],
-  "t": [
-   "高橋洋子決定7月14日於「PotaFes 2018」舞台演出",
-   "高橋洋子決定7月14日喺「PotaFes 2018」舞台演出",
-   "高桥洋子决定7月14日于“PotaFes 2018”舞台演出",
-   "Yoko Takahashi Stage Set for PotaFes 2018 on 14 July",
-   "7月14日「ポタフェス2018」に高橋洋子ステージ出演決定",
-   "7월 14일 포타페스 2018 다카하시 요코 스테이지 결정",
-   "Yoko Takahashi actuará en PotaFes 2018 el 14 de julio",
-   "Yoko Takahashi sur scène à PotaFes 2018 le 14 juillet"
+  "category": "live",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機製作，高橋洋子將於7月14日13:00在 PotaFes 特設舞台演出。",
-   "為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機製作，高橋洋子將於7月14日13:00喺 PotaFes 特設舞台演出。",
-   "为纪念 Pioneer 福音战士联名 Bluetooth 耳机制作，高桥洋子将于7月14日13:00在 PotaFes 特设舞台演出。",
-   "To mark the Pioneer Evangelion Bluetooth earphones, Yoko Takahashi performs on the PotaFes special stage at 13:00 on 14 July.",
-   "エヴァンゲリオンコラボBluetoothイヤホン（パイオニアSE-C7BT EVA）製作記念として、高橋洋子が7月14日13:00からポタフェス特設ステージに出演する。",
-   "에반게리온 콜라보 Bluetooth 이어폰(파이오니아 SE-C7BT EVA) 제작 기념으로 다카하시 요코가 7월 14일 13:00 포타페스 특설 스테이지에 출연한다.",
-   "Por los auriculares Bluetooth Pioneer Evangelion, Yoko Takahashi actúa el 14 de julio a las 13:00 en PotaFes.",
-   "Pour les écouteurs Bluetooth Pioneer Evangelion, Yoko Takahashi se produit le 14 juillet à 13 h à PotaFes."
+  "search": "ポタフェス2018 PotaFes Portable Audio Festival 高橋洋子 Yoko Takahashi Pioneer パイオニア SE-C7BT EVA Bluetooth ベルサール秋葉原 Bellesalle |cat.news",
+  "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-daeba0f8bce45c9f4e1dee3aedfdd809.webp",
+  "link": "https://www.eva-info.jp/4326",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2018 年 6 月 8 日",
+      "2018 年 6 月 8 日",
+      "2018 年 6 月 8 日",
+      "8 Jun 2018",
+      "2018年6月8日",
+      "2018년 6월 8일",
+      "8 jun 2018",
+      "8 juin 2018"
+    ],
+    "t": [
+      "高橋洋子決定7月14日於「PotaFes 2018」舞台演出",
+      "高橋洋子決定7月14日於「PotaFes 2018」舞台演出",
+      "高桥洋子决定7月14日于“PotaFes 2018”舞台演出",
+      "Yoko Takahashi Stage Set for PotaFes 2018 on 14 July",
+      "7月14日「ポタフェス2018」に高橋洋子ステージ出演決定",
+      "7월 14일 포타페스 2018 다카하시 요코 스테이지 결정",
+      "Yoko Takahashi actuará en PotaFes 2018 el 14 de julio",
+      "Yoko Takahashi sur scène à PotaFes 2018 le 14 juillet"
+    ],
+    "short": [
+      "為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機製作，高橋洋子將於7月14日13:00在 PotaFes 特設舞台演出。",
+      "為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機製作，高橋洋子將於7月14日13:00在 PotaFes 特設舞台演出。",
+      "为纪念 Pioneer 福音战士联名 Bluetooth 耳机制作，高桥洋子将于7月14日13:00在 PotaFes 特设舞台演出。",
+      "To mark the Pioneer Evangelion Bluetooth earphones, Yoko Takahashi performs on the PotaFes special stage at 13:00 on 14 July.",
+      "エヴァンゲリオンコラボBluetoothイヤホン（パイオニアSE-C7BT EVA）製作記念として、高橋洋子が7月14日13:00からポタフェス特設ステージに出演する。",
+      "에반게리온 콜라보 Bluetooth 이어폰(파이오니아 SE-C7BT EVA) 제작 기념으로 다카하시 요코가 7월 14일 13:00 포타페스 특설 스테이지에 출연한다.",
+      "Por los auriculares Bluetooth Pioneer Evangelion, Yoko Takahashi actúa el 14 de julio a las 13:00 en PotaFes.",
+      "Pour les écouteurs Bluetooth Pioneer Evangelion, Yoko Takahashi se produit le 14 juillet à 13 h à PotaFes."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2018年6月8日（星期五）公布：為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機（SE-C7BT EVA）製作，高橋洋子於2018年7月14日（星期六）13:00起在「PotaFes 2018」特設舞台演出。主辦方形容 PotaFes 為可展示、試聽世界各地耳機與頭戴耳機的世界最大級活動；入場排隊等安排當時稱稍後公布。</p><h4>詳情</h4><p>Portable Audio Festival 2018 Summer Tokyo Akihabara 於2018年7月14日（星期六）至15日（星期日）11:00至18:00（最後入場17:30）在秋葉原 Bellesalle 地下1樓、1樓、2樓舉行，地址〒101-0021 東京都千代田區外神田3-12-8 住友不動產秋葉原大樓，免費入場，主辦、營運為 PotaFes 事務局。</p>",
+      "<h4>概要</h4><p>2018年6月8日（星期五）公布：為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機（SE-C7BT EVA）製作，高橋洋子於2018年7月14日（星期六）13:00起在「PotaFes 2018」特設舞台演出。主辦方形容 PotaFes 為可展示、試聽世界各地耳機與頭戴耳機的世界最大級活動；入場排隊等安排當時稱稍後公布。</p><h4>詳情</h4><p>Portable Audio Festival 2018 Summer Tokyo Akihabara 於2018年7月14日（星期六）至15日（星期日）11:00至18:00（最後入場17:30）在秋葉原 Bellesalle 地下1樓、1樓、2樓舉行，地址〒101-0021 東京都千代田區外神田3-12-8 住友不動產秋葉原大樓，免費入場，主辦、營運為 PotaFes 事務局。</p>",
+      "<h4>概要</h4><p>2018年6月8日（星期五）公布：为纪念 Pioneer 福音战士联名 Bluetooth 耳机（SE-C7BT EVA）制作，高桥洋子于2018年7月14日（星期六）13:00起在“PotaFes 2018”特设舞台演出。主办方形容 PotaFes 为可展示、试听世界各地耳机与头戴耳机的世界最大级活动；入场排队等安排当时称稍后公布。</p><h4>详情</h4><p>Portable Audio Festival 2018 Summer Tokyo Akihabara 于2018年7月14日（星期六）至15日（星期日）11:00至18:00（最后入场17:30）在秋叶原 Bellesalle 地下1楼、1楼、2楼举行，地址〒101-0021 东京都千代田区外神田3-12-8 住友不动产秋叶原大楼，免费入场，主办、营运为 PotaFes 事务局。</p>",
+      "<h4>Overview</h4><p>Announced on Friday 8 June 2018: to mark production of the Pioneer Evangelion collaboration Bluetooth earphones (SE-C7BT EVA), Yoko Takahashi performed on the PotaFes 2018 special stage from 13:00 on Saturday 14 July 2018. The organiser described PotaFes as one of the world's largest events for exhibiting and auditioning earphones and headphones from around the world; entry queuing arrangements were to be announced later.</p><h4>Details</h4><p>Portable Audio Festival 2018 Summer Tokyo Akihabara ran Saturday 14 to Sunday 15 July 2018, 11:00-18:00 (last entry 17:30), on B1, 1F and 2F of Bellesalle Akihabara, Sumitomo Fudosan Akihabara Building, 3-12-8 Sotokanda, Chiyoda City, Tokyo 101-0021, with free admission, organised and operated by the PotaFes office.</p>",
+      "<h4>概要</h4><p>2018年6月8日（金）発表。エヴァンゲリオンコラボBluetoothイヤホン（パイオニアSE-C7BT EVA）の製作を記念し、高橋洋子が2018年7月14日（土）13:00から「ポタフェス2018」特設ステージに出演した。主催者はポタフェスを世界中のイヤホン・ヘッドホンの展示・試聴ができる世界最大級のイベントと説明し、入場整列等の案内は後日発表としていた。</p><h4>詳細</h4><p>ポータブルオーディオフェスティバル2018 SUMMER TOKYO AKIHABARAは2018年7月14日（土）・15日（日）11:00～18:00（最終入場17:30）、ベルサール秋葉原地下1階・1階・2階（〒101-0021 東京都千代田区外神田3-12-8 住友不動産秋葉原ビル）で開催、入場無料、主催・運営はポタフェス事務局。</p>",
+      "<h4>개요</h4><p>2018년 6월 8일(금) 발표. 파이오니아 에반게리온 콜라보 Bluetooth 이어폰(SE-C7BT EVA) 제작을 기념해 다카하시 요코가 2018년 7월 14일(토) 13:00부터 포타페스 2018 특설 스테이지에 출연했다. 주최 측은 포타페스를 세계 각지 이어폰·헤드폰을 전시·청음할 수 있는 세계 최대급 행사로 설명했고, 입장 줄 안내 등은 추후 발표 예정이었다.</p><h4>상세</h4><p>포터블 오디오 페스티벌 2018 서머 도쿄 아키하바라는 2018년 7월 14일(토)~15일(일) 11:00~18:00(최종 입장 17:30), 벨사레 아키하바라 지하 1층·1층·2층(〒101-0021 도쿄도 지요다구 소토칸다 3-12-8 스미토모부동산 아키하바라 빌딩)에서 열렸고 입장 무료, 주최·운영은 포타페스 사무국.</p>",
+      "<h4>Resumen</h4><p>Anunciado el viernes 8 de junio de 2018: para celebrar la producción de los auriculares Bluetooth Pioneer Evangelion (SE-C7BT EVA), Yoko Takahashi actuó en el escenario especial de PotaFes 2018 desde las 13:00 del sábado 14 de julio de 2018. La organización describía PotaFes como uno de los eventos más grandes del mundo para exponer y probar auriculares de todo el mundo; las indicaciones de entrada se anunciarían después.</p><h4>Detalles</h4><p>Portable Audio Festival 2018 Summer Tokyo Akihabara se celebró el sábado 14 y domingo 15 de julio de 2018, de 11:00 a 18:00 (última entrada 17:30), en B1, 1F y 2F de Bellesalle Akihabara, Sumitomo Fudosan Akihabara Building, 3-12-8 Sotokanda, Chiyoda, Tokio 101-0021, con entrada gratuita, organizado por la oficina de PotaFes.</p>",
+      "<h4>Aperçu</h4><p>Annoncé le vendredi 8 juin 2018 : pour marquer la production des écouteurs Bluetooth Pioneer Evangelion (SE-C7BT EVA), Yoko Takahashi s'est produite sur la scène spéciale de PotaFes 2018 à partir de 13 h le samedi 14 juillet 2018. L'organisateur présentait PotaFes comme l'un des plus grands événements au monde pour exposer et essayer des écouteurs du monde entier ; les consignes d'entrée devaient être annoncées ultérieurement.</p><h4>Détails</h4><p>Portable Audio Festival 2018 Summer Tokyo Akihabara a eu lieu les samedi 14 et dimanche 15 juillet 2018, de 11 h à 18 h (dernière entrée 17 h 30), aux B1, 1F et 2F de Bellesalle Akihabara, Sumitomo Fudosan Akihabara Building, 3-12-8 Sotokanda, Chiyoda, Tokyo 101-0021, entrée gratuite, organisé par le bureau PotaFes.</p>"
+    ],
+    "d": [
+      "為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機製作，高橋洋子將於7月14日13:00在 PotaFes 特設舞台演出。",
+      "為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機製作，高橋洋子將於7月14日13:00在 PotaFes 特設舞台演出。",
+      "为纪念 Pioneer 福音战士联名 Bluetooth 耳机制作，高桥洋子将于7月14日13:00在 PotaFes 特设舞台演出。",
+      "To mark the Pioneer Evangelion Bluetooth earphones, Yoko Takahashi performs on the PotaFes special stage at 13:00 on 14 July.",
+      "エヴァンゲリオンコラボBluetoothイヤホン（パイオニアSE-C7BT EVA）製作記念として、高橋洋子が7月14日13:00からポタフェス特設ステージに出演する。",
+      "에반게리온 콜라보 Bluetooth 이어폰(파이오니아 SE-C7BT EVA) 제작 기념으로 다카하시 요코가 7월 14일 13:00 포타페스 특설 스테이지에 출연한다.",
+      "Por los auriculares Bluetooth Pioneer Evangelion, Yoko Takahashi actúa el 14 de julio a las 13:00 en PotaFes.",
+      "Pour les écouteurs Bluetooth Pioneer Evangelion, Yoko Takahashi se produit le 14 juillet à 13 h à PotaFes."
+    ],
+    "p1": [
+      "演出：2018-07-14 13:00 特設舞台",
+      "演出：2018-07-14 13:00 特設舞台",
+      "演出：2018-07-14 13:00 特设舞台",
+      "Stage: 14 Jul 2018 13:00, special stage",
+      "出演：2018-07-14 13:00 特設ステージ",
+      "출연: 2018-07-14 13:00 특설 스테이지",
+      "Escenario: 14 jul 2018 13:00",
+      "Scène : 14 juill. 2018 13 h"
+    ],
+    "p2": [
+      "會場：秋葉原 Bellesalle，免費入場",
+      "會場：秋葉原 Bellesalle，免費入場",
+      "会场：秋叶原 Bellesalle，免费入场",
+      "Venue: Bellesalle Akihabara, free entry",
+      "会場：ベルサール秋葉原、入場無料",
+      "장소: 벨사레 아키하바라, 입장 무료",
+      "Lugar: Bellesalle Akihabara, entrada gratuita",
+      "Lieu : Bellesalle Akihabara, entrée gratuite"
+    ]
+  },
+  "eventVenue": {
+    "name": "Bellesalle Akihabara",
+    "streetAddress": "3-12-8 Sotokanda, Sumitomo Fudosan Akihabara Building",
+    "addressLocality": "Chiyoda City, Tokyo",
+    "postalCode": "101-0021",
+    "addressCountry": "JP"
+  },
+  "related": [
+    "news:eva-4282",
+    "collab:t452"
   ],
-  "full": [
-   "<h4>概要</h4><p>為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機製作，高橋洋子將於7月14日13:00在 PotaFes 特設舞台演出。</p><h4>詳情</h4><p>Portable Audio Festival 2018 Summer 於7月14至15日11:00至18:00在秋葉原 Bellesalle 舉行，免費入場，可展示試聽世界各地耳機。</p>",
-   "<h4>概要</h4><p>為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機製作，高橋洋子將於7月14日13:00喺 PotaFes 特設舞台演出。</p><h4>詳情</h4><p>Portable Audio Festival 2018 Summer 喺7月14至15日11:00至18:00喺秋葉原 Bellesalle 舉行，免費入場，可展示試聽世界各地耳機。</p>",
-   "<h4>概要</h4><p>为纪念 Pioneer 福音战士联名 Bluetooth 耳机制作，高桥洋子将于7月14日13:00在 PotaFes 特设舞台演出。</p><h4>详情</h4><p>Portable Audio Festival 2018 Summer 于7月14至15日11:00至18:00在秋叶原 Bellesalle 举行，免费入场，可展示试听世界各地耳机。</p>",
-   "<h4>Overview</h4><p>To mark the Pioneer Evangelion Bluetooth earphones, Yoko Takahashi performs on the PotaFes special stage at 13:00 on 14 July.</p><h4>Details</h4><p>Portable Audio Festival 2018 Summer runs 14–15 July, 11:00–18:00 at Bellesalle Akihabara, free entry, with earphones and headphones from around the world to try.</p>",
-   "<h4>概要</h4><p>エヴァンゲリオンコラボBluetoothイヤホン（パイオニアSE-C7BT EVA）製作記念として、高橋洋子が7月14日13:00からポタフェス特設ステージに出演する。</p><h4>詳細</h4><p>ポータブルオーディオフェスティバル2018 SUMMERは7月14日・15日11:00～18:00にベルサール秋葉原で入場無料開催され、世界中のイヤホン・ヘッドホンを試聴できる。</p>",
-   "<h4>개요</h4><p>에반게리온 콜라보 Bluetooth 이어폰(파이오니아 SE-C7BT EVA) 제작 기념으로 다카하시 요코가 7월 14일 13:00 포타페스 특설 스테이지에 출연한다.</p><h4>상세</h4><p>포터블 오디오 페스티벌 2018 SUMMER는 7월 14일·15일 11:00~18:00 벨사르 아키하바라에서 무료 입장으로 열려 전 세계 이어폰·헤드폰을 청음할 수 있다.</p>",
-   "<h4>Resumen</h4><p>Por los auriculares Bluetooth Pioneer Evangelion, Yoko Takahashi actúa el 14 de julio a las 13:00 en PotaFes.</p><h4>Detalles</h4><p>Portable Audio Festival 2018 Summer, 14–15 de julio 11:00–18:00 en Bellesalle Akihabara, entrada gratuita, para probar auriculares de todo el mundo.</p>",
-   "<h4>Aperçu</h4><p>Pour les écouteurs Bluetooth Pioneer Evangelion, Yoko Takahashi se produit le 14 juillet à 13 h à PotaFes.</p><h4>Détails</h4><p>Portable Audio Festival 2018 Summer, 14–15 juillet 11 h–18 h au Bellesalle Akihabara, entrée gratuite, écouteurs du monde entier à essayer.</p>"
-  ],
-  "d": [
-   "為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機製作，高橋洋子將於7月14日13:00在 PotaFes 特設舞台演出。",
-   "為紀念 Pioneer 福音戰士聯名 Bluetooth 耳機製作，高橋洋子將於7月14日13:00喺 PotaFes 特設舞台演出。",
-   "为纪念 Pioneer 福音战士联名 Bluetooth 耳机制作，高桥洋子将于7月14日13:00在 PotaFes 特设舞台演出。",
-   "To mark the Pioneer Evangelion Bluetooth earphones, Yoko Takahashi performs on the PotaFes special stage at 13:00 on 14 July.",
-   "エヴァンゲリオンコラボBluetoothイヤホン（パイオニアSE-C7BT EVA）製作記念として、高橋洋子が7月14日13:00からポタフェス特設ステージに出演する。",
-   "에반게리온 콜라보 Bluetooth 이어폰(파이오니아 SE-C7BT EVA) 제작 기념으로 다카하시 요코가 7월 14일 13:00 포타페스 특설 스테이지에 출연한다.",
-   "Por los auriculares Bluetooth Pioneer Evangelion, Yoko Takahashi actúa el 14 de julio a las 13:00 en PotaFes.",
-   "Pour les écouteurs Bluetooth Pioneer Evangelion, Yoko Takahashi se produit le 14 juillet à 13 h à PotaFes."
-  ],
-  "p1": [
-   "日期／期間：2018-06-08",
-   "日期／期間：2018-06-08",
-   "日期／期间：2018-06-08",
-   "Date / Period: 2018-06-08",
-   "日付・期間：2018-06-08",
-   "날짜·기간：2018-06-08",
-   "Fecha / periodo: 2018-06-08",
-   "Date / période: 2018-06-08"
-  ]
- }
+  "images": [],
+  "coverage": {
+    "sourceImages": 1,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-29"
 }

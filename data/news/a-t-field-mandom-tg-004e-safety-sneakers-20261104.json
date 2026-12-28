@@ -297,8 +297,8 @@
   "coverage": {
     "sourceImages": 18,
     "detailsChecked": true,
-    "imagesOmitted": "Supporto raw product pages list 9 images per colourway; images 5-9 of the yellow page are byte-identical duplicates of purple-page images 5-9 (dial/Fluffy Energy/ULTRA SOLE/Wire Adjuster diagrams and both-colours box shot), counted once. EVANGELION STORE pages show the same product photography subset. The Marugo Instagram carousel has 5 slides (verified 2026-12-28) whose image files were not retrievable via extraction/connector; they are counted in sourceImages (13 distinct shop images + 5 carousel slides) but not kept, so the record stays unconfirmed until the carousel files can be read."
+    "imagesOmitted": "Supporto raw product pages list 9 images per colourway; yellow-page images 5-9 are duplicates of purple-page images 5-9 (dial/Fluffy Energy/ULTRA SOLE/Wire Adjuster diagrams and both-colours box shot), counted once. EVANGELION STORE pages show the same product photography subset; purple STORE page fetch IncompleteRead 2026-12-29 but supporto + yellow STORE cache cover the same specs. Marugo Instagram carousel has 5 slides (verified 2026-12-28) whose image files were still not retrievable 2026-12-29; counted in sourceImages (13 shop + 5 carousel) but not kept."
   },
   "addedAt": "2026-12-28",
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }
