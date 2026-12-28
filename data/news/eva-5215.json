@@ -1,83 +1,192 @@
 {
- "id": "eva-5215",
- "publishedAt": "2019-02-07",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/5215",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-02-07"
-  }
- ],
- "category": "food",
- "regions": [
-  "jp"
- ],
- "search": "「なか卯」×《EVANGELION》聯動活動 2 月 14 日至 3 月 27 日 Nakau × Evangelion Campaign, 14 February–27 March 「なか卯」×「EVANGELION」コラボキャンペーン開催！2019年2月14日～3月27日|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/5215",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 2 月 7 日",
-   "2019 年 2 月 7 日",
-   "2019 年 2 月 7 日",
-   "7 Feb 2019",
-   "2019年2月7日",
-   "2019년 2월 7일",
-   "7 feb 2019",
-   "7 févr. 2019"
+  "id": "eva-5215",
+  "publishedAt": "2019-02-07",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-02-14",
+    "end": "2019-03-27"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/5215",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-02-07"
+    }
   ],
-  "t": [
-   "「なか卯」×《EVANGELION》聯動活動 2 月 14 日至 3 月 27 日",
-   "「なか卯」×《EVANGELION》聯動活動 2 月 14 日至 3 月 27 日",
-   "「なか卯」×《EVANGELION》联动活动 2 月 14 日至 3 月 27 日",
-   "Nakau × Evangelion Campaign, 14 February–27 March",
-   "「なか卯」×「EVANGELION」コラボキャンペーン開催！2019年2月14日～3月27日",
-   "「나카우」×《EVANGELION》 캠페인 2월 14일~3월 27일",
-   "Campaña Nakau × Evangelion, 14 de febrero–27 de marzo",
-   "Campagne Nakau × Evangelion du 14 février au 27 mars"
+  "category": "food",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "丼飯與京風烏冬連鎖店「なか卯」2 月 14 日 11:00 至 3 月 27 日舉行 EVA 聯動活動。",
-   "丼飯同京風烏冬連鎖店「なか卯」2 月 14 日 11:00 至 3 月 27 日舉行 EVA 聯動活動。",
-   "丼饭与京风乌冬连锁店「なか卯」2 月 14 日 11:00 至 3 月 27 日举行 EVA 联动活动。",
-   "Donburi and Kyoto udon chain Nakau ran an Evangelion campaign 14 February–27 March.",
-   "丼ぶりと京風うどんのチェーン「なか卯」で2月14日11時から3月27日までエヴァンゲリオンコラボが開催された。",
-   "덮밥과 교토풍 우동 체인 「나카우」에서 2월 14일 11시부터 3월 27일까지 에반게리온 캠페인이 열렸다.",
-   "Nakau hizo una campaña Evangelion del 14 de febrero al 27 de marzo.",
-   "La chaîne de donburi et udon de Kyoto Nakau a mené une campagne Evangelion du 14 février au 27 mars."
+  "search": "なか卯 Nakau 株式会社なか卯 EVANGELION コラボキャンペーン ロンギヌスの槍型スプーン 親子どんぶり B2蓄光ポスター 池袋サンシャイン前店 高橋洋子|cat.news",
+  "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8ec49407c8504c0714314815296fa312.webp",
+  "link": "https://www.eva-info.jp/5215",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 2 月 7 日",
+      "2019 年 2 月 7 日",
+      "2019 年 2 月 7 日",
+      "7 Feb 2019",
+      "2019年2月7日",
+      "2019년 2월 7일",
+      "7 feb 2019",
+      "7 févr. 2019"
+    ],
+    "t": [
+      "「なか卯」×《EVANGELION》聯動活動 2 月 14 日至 3 月 27 日",
+      "「なか卯」×《EVANGELION》聯動活動 2 月 14 日至 3 月 27 日",
+      "「なか卯」×《EVANGELION》联动活动 2 月 14 日至 3 月 27 日",
+      "Nakau × Evangelion Campaign, 14 February–27 March",
+      "「なか卯」×「EVANGELION」コラボキャンペーン開催！2019年2月14日～3月27日",
+      "「나카우」×《EVANGELION》 캠페인 2월 14일~3월 27일",
+      "Campaña Nakau × Evangelion, 14 de febrero–27 de marzo",
+      "Campagne Nakau × Evangelion du 14 février au 27 mars"
+    ],
+    "short": [
+      "丼飯與京風烏冬連鎖店「なか卯」（Nakau）2019 年 2 月 14 日（星期四）11:00 至 3 月 27 日（星期三）舉行 EVA 聯動，送原創卡並以 LINE 集點換丼碗與亞克力立體場景架。",
+      "丼飯與京風烏冬連鎖店「なか卯」（Nakau）2019 年 2 月 14 日（星期四）11:00 至 3 月 27 日（星期三）舉行 EVA 聯動，送原創卡並以 LINE 集點換丼碗與亞克力立體場景架。",
+      "丼饭与京风乌冬连锁店“なか卯”（Nakau）2019 年 2 月 14 日（星期四）11:00 至 3 月 27 日（星期三）举行 EVA 联动，送原创卡并以 LINE 集点换丼碗与亚克力立体场景架。",
+      "Donburi and Kyoto udon chain Nakau ran an Evangelion campaign from 11:00 on Thursday 14 February to Wednesday 27 March 2019, with original cards and LINE points for a bowl and acrylic diorama stand.",
+      "丼ぶりと京風うどんのチェーン「なか卯」で2019年2月14日（木）11時から3月27日（水）までエヴァンゲリオンコラボが開催され、オリジナルカード配布とLINEポイントでどんぶり・アクリルジオラマスタンド応募が行われた。",
+      "덮밥과 교토풍 우동 체인 「나카우」에서 2019년 2월 14일(목) 11시부터 3월 27일(수)까지 에반게리온 캠페인이 열려 오리지널 카드와 LINE 포인트로 덮밥 그릇·아크릴 디오라마 스탠드 응모가 진행됐다.",
+      "La cadena de donburi y udon de Kioto Nakau hizo una campaña Evangelion del jueves 14 de febrero a las 11:00 al miércoles 27 de marzo de 2019, con tarjetas originales y puntos LINE por un cuenco y un soporte diorama acrílico.",
+      "La chaîne de donburi et udon de Kyoto Nakau a mené une campagne Evangelion du jeudi 14 février 2019 à 11 h au mercredi 27 mars, cartes originales et points LINE pour un bol et un support diorama acrylique."
+    ],
+    "full": [
+      "<h4>概要</h4><p>株式会社なか卯的丼飯與京風烏冬連鎖店「なか卯」（Nakau）於 2019 年 2 月 14 日（星期四）11:00 至 3 月 27 日（星期三）舉行《EVANGELION》聯動活動。</p><h4>詳情</h4><p>每訂購指定商品 1 件，送原創卡 1 張（圖示 5 款：碇真嗣、式波・明日香・蘭格雷、綾波麗、渚薰、真希波・真理・伊拉絲多莉亞斯）；以閃光燈拍攝卡面插圖部分會出現變化。以 LINE 掃描卡上 QR 碼集點（1 張卡 1 點）：集滿 10 點可申請必得的聯動丼碗（真嗣・源堂親子丼碗），12 點可申請必得的亞克力立體場景架；另有 B2 夜光海報等抽獎獎品。訂購 1,000 日圓「脆洋蔥烤牛肉丼」（クリスピーオニオンのローストビーフ丼）的顧客全員獲贈數量限定的朗基努斯之槍型匙羹 1 支，可架在 12 點的亞克力立體場景架上展示。</p><h4>詳情</h4><p>活動期間外賣商品以初號機 EVA 設計袋盛載，數量有限、送完即止。池袋 Sunshine 前店（池袋サンシャイン前店）作主題包裝店，店內外飾有 EVANGELION 角色；全店播放由演唱《新世紀福音戰士》主題曲〈殘酷天使的行動綱領〉的高橋洋子錄製的店內廣播，21 間指定店設人形立牌。</p><h4>相關資訊</h4><p>聯動第 2 彈卡其後於 2019 年 2 月 28 日開始，見<a href=\"/news/nakau-evangelion-second-card-wave-from-28-february/\">2019 年 2 月 28 日的記錄</a>。來源：<a href=\"https://www.eva-info.jp/5215\">EVA INFO</a>（2019 年 2 月 7 日公佈）；活動特設頁 eva.nakau.co.jp 已無法連接（2026 年 12 月 28 日檢查）。</p>",
+      "<h4>概要</h4><p>株式会社なか卯的丼飯與京風烏冬連鎖店「なか卯」（Nakau）於 2019 年 2 月 14 日（星期四）11:00 至 3 月 27 日（星期三）舉行《EVANGELION》聯動活動。</p><h4>詳情</h4><p>每訂購指定商品 1 件，送原創卡 1 張（圖示 5 款：碇真嗣、式波・明日香・蘭格雷、綾波麗、渚薰、真希波・真理・伊拉絲多莉亞斯）；以閃光燈拍攝卡面插圖部分會出現變化。以 LINE 掃描卡上 QR 碼集點（1 張卡 1 點）：集滿 10 點可申請必得的聯動丼碗（真嗣・源堂親子丼碗），12 點可申請必得的亞克力立體場景架；另有 B2 夜光海報等抽獎獎品。訂購 1,000 日圓「脆洋蔥烤牛肉丼」（クリスピーオニオンのローストビーフ丼）的顧客全員獲贈數量限定的朗基努斯之槍型匙羹 1 支，可架在 12 點的亞克力立體場景架上展示。</p><h4>詳情</h4><p>活動期間外賣商品以初號機 EVA 設計袋盛載，數量有限、送完即止。池袋 Sunshine 前店（池袋サンシャイン前店）作主題包裝店，店內外飾有 EVANGELION 角色；全店播放由演唱《新世紀福音戰士》主題曲〈殘酷天使的行動綱領〉的高橋洋子錄製的店內廣播，21 間指定店設人形立牌。</p><h4>相關資訊</h4><p>聯動第 2 彈卡其後於 2019 年 2 月 28 日開始，見<a href=\"/news/nakau-evangelion-second-card-wave-from-28-february/\">2019 年 2 月 28 日的記錄</a>。來源：<a href=\"https://www.eva-info.jp/5215\">EVA INFO</a>（2019 年 2 月 7 日公佈）；活動特設頁 eva.nakau.co.jp 已無法連接（2026 年 12 月 28 日檢查）。</p>",
+      "<h4>概要</h4><p>株式会社なか卯的丼饭与京风乌冬连锁店“なか卯”（Nakau）于 2019 年 2 月 14 日（星期四）11:00 至 3 月 27 日（星期三）举行《EVANGELION》联动活动。</p><h4>详情</h4><p>每订购指定商品 1 件，送原创卡 1 张（图示 5 款：碇真嗣、式波・明日香・兰格雷、绫波丽、渚薰、真希波・真理・伊拉丝多莉亚斯）；以闪光灯拍摄卡面插图部分会出现变化。以 LINE 扫描卡上 QR 码集点（1 张卡 1 点）：集满 10 点可申请必得的联动丼碗（真嗣・源堂亲子丼碗），12 点可申请必得的亚克力立体场景架；另有 B2 夜光海报等抽奖奖品。订购 1,000 日圆“脆洋葱烤牛肉丼”（クリスピーオニオンのローストビーフ丼）的顾客全员获赠数量限定的朗基努斯之枪型勺子 1 支，可架在 12 点的亚克力立体场景架上展示。</p><h4>详情</h4><p>活动期间外卖商品以初号机 EVA 设计袋盛载，数量有限、送完即止。池袋 Sunshine 前店（池袋サンシャイン前店）作主题包装店，店内外饰有 EVANGELION 角色；全店播放由演唱《新世纪福音战士》主题曲〈残酷天使的行动纲领〉的高桥洋子录制的店内广播，21 间指定店设人形立牌。</p><h4>相关信息</h4><p>联动第 2 弹卡其后于 2019 年 2 月 28 日开始，见<a href=\"/news/nakau-evangelion-second-card-wave-from-28-february/\">2019 年 2 月 28 日的记录</a>。来源：<a href=\"https://www.eva-info.jp/5215\">EVA INFO</a>（2019 年 2 月 7 日公布）；活动特设页 eva.nakau.co.jp 已无法连接（2026 年 12 月 28 日检查）。</p>",
+      "<h4>Overview</h4><p>Nakau, the donburi and Kyoto-style udon chain run by Nakau Co., held an Evangelion collaboration campaign from 11:00 on Thursday 14 February to Wednesday 27 March 2019.</p><h4>Details</h4><p>Each target item ordered earned one original card (five designs pictured: Shinji Ikari, Asuka Shikinami Langley, Rei Ayanami, Kaworu Nagisa and Mari Makinami Illustrious); flash-photographing the card illustration made something change. Scanning the card QR code with LINE earned points (one per card): 10 points could apply for the guaranteed collaboration donburi bowl (Shinji and Gendo parent-and-child bowl), 12 points for the guaranteed acrylic diorama stand; there were also lottery prizes including a B2 glow-in-the-dark poster. Everyone ordering the ¥1,000 Crispy Onion Roast Beef Donburi received one limited Spear of Longinus spoon, which could be displayed on the 12-point acrylic diorama stand.</p><h4>Details</h4><p>Takeout items came in an Evangelion Unit-01 design bag during the campaign, while stocks lasted. The Ikebukuro Sunshine-mae store was wrapped for the collaboration with Evangelion characters inside and out; all stores played in-store announcements by Yoko Takahashi, singer of the Neon Genesis Evangelion theme, and 21 selected stores had standee panels.</p><h4>Related</h4><p>A second card wave followed from 28 February 2019; see <a href=\"/news/nakau-evangelion-second-card-wave-from-28-february/\">the 28 February 2019 record</a>. Source: <a href=\"https://www.eva-info.jp/5215\">EVA INFO</a> (announced 7 February 2019); the campaign site eva.nakau.co.jp no longer connects (checked 28 December 2026).</p>",
+      "<h4>概要</h4><p>株式会社なか卯が展開する丼ぶりと京風うどんのチェーン「なか卯」で、2019年2月14日（木）11時から3月27日（水）まで「EVANGELION」コラボキャンペーンが開催された。</p><h4>詳細</h4><p>対象商品1点の注文につきオリジナルカード1枚（画像の5種：碇シンジ、式波・アスカ・ラングレー、綾波レイ、渚カヲル、真希波・マリ・イラストリアス）を進呈。カードのイラスト部分をフラッシュ撮影すると変化が起こる仕様だった。カードのQRコードをLINEで読み取ると1枚1ポイントがたまり、10ポイントで必ずもらえるコラボどんぶり（シンジ・ゲンドウの親子どんぶり）、12ポイントで必ずもらえるアクリルジオラマスタンドに応募でき、B2蓄光ポスターなどの抽選景品もあった。「クリスピーオニオンのローストビーフ丼」（1,000円）注文者全員に数量限定のロンギヌスの槍型スプーン1つを進呈し、12ポイントのアクリルジオラマスタンドに立てかけて飾れた。</p><h4>詳細</h4><p>期間中、お持ち帰り商品は初号機のエヴァデザイン袋で提供され、数に限りがあり無くなり次第終了した。池袋サンシャイン前店はラッピング店舗となり店内外にキャラクターが飾られた。全店で主題歌「残酷な天使のテーゼ」を歌う高橋洋子による店内放送が流れ、限定21店舗にスタンディパネルが設置された。</p><h4>関連情報</h4><p>第2弾カードは2019年2月28日から開始された。<a href=\"/news/nakau-evangelion-second-card-wave-from-28-february/\">2019年2月28日の記録</a>を参照。出典：<a href=\"https://www.eva-info.jp/5215\">EVA INFO</a>（2019年2月7日発表）。特設ページ eva.nakau.co.jp は接続できない（2026年12月28日確認）。</p>",
+      "<h4>개요</h4><p>나카우 주식회사의 덮밥·교토풍 우동 체인 「나카우」에서 2019년 2월 14일(목) 11시부터 3월 27일(수)까지 에반게리온 컬래버 캠페인이 열렸다.</p><h4>상세</h4><p>대상 상품 1개를 주문하면 오리지널 카드 1장(이미지의 5종: 이카리 신지, 시키나미 아스카 랑그레이, 아야나미 레이, 나기사 카오루, 마키나미 마리 일러스트리어스)을 증정했고, 카드 일러스트를 플래시로 촬영하면 변화가 일어났다. 카드 QR코드를 LINE으로 읽으면 1장당 1포인트가 쌓여 10포인트로 반드시 받는 컬래버 덮밥 그릇(신지·겐도 부자 그릇), 12포인트로 반드시 받는 아크릴 디오라마 스탠드에 응모할 수 있었고 B2 축광 포스터 등 추첨 경품도 있었다. 1,000엔 「크리스피 어니언 로스트비프 덮밥」 주문자 전원에게 수량 한정 롱기누스의 창 스푼 1개를 증정해 12포인트 스탠드에 세워 장식할 수 있었다.</p><h4>상세</h4><p>기간 중 포장 상품은 초호기 에바 디자인 봉투에 담겼고 수량 한정으로 소진 시 종료됐다. 이케부쿠로 선샤인 앞점은 래핑 매장이 돼 안팎에 캐릭터가 장식됐다. 전 매장에서 주제가를 부른 타카하시 요코의 매장 방송이 흘렀고 한정 21개 매장에 스탠디 패널이 설치됐다.</p><h4>관련 정보</h4><p>2탄 카드는 2019년 2월 28일부터 시작됐다. <a href=\"/news/nakau-evangelion-second-card-wave-from-28-february/\">2019년 2월 28일 기록</a> 참조. 출처: <a href=\"https://www.eva-info.jp/5215\">EVA INFO</a>(2019년 2월 7일 발표). 특설 페이지 eva.nakau.co.jp는 접속되지 않는다(2026년 12월 28일 확인).</p>",
+      "<h4>Resumen</h4><p>Nakau, la cadena de donburi y udon al estilo de Kioto de Nakau Co., celebró una campaña de colaboración con Evangelion del jueves 14 de febrero de 2019 a las 11:00 al miércoles 27 de marzo.</p><h4>Detalles</h4><p>Cada artículo objetivo pedía una tarjeta original (cinco diseños en la imagen: Shinji Ikari, Asuka Shikinami Langley, Rei Ayanami, Kaworu Nagisa y Mari Makinami Illustrious); fotografiar la ilustración con flash hacía que algo cambiara. Escanear el QR con LINE daba puntos (uno por tarjeta): 10 puntos para el cuenco donburi garantizado (cuenco padre e hijo Shinji y Gendo), 12 para el soporte diorama acrílico garantizado; también hubo premios por sorteo como un póster B2 fosforescente. Quien pidiera el donburi de rosbif con cebolla crujiente de 1.000 yenes recibía una cuchara Lanza de Longinus limitada, exhibible en el soporte de 12 puntos.</p><h4>Detalles</h4><p>La comida para llevar vino en bolsa con diseño de la Unidad-01 durante la campaña, hasta agotar existencias. La tienda Ikebukuro Sunshine-mae se envolvió con personajes dentro y fuera; todas las tiendas emitieron anuncios de Yoko Takahashi, cantante del tema de Neon Genesis Evangelion, y 21 tiendas seleccionadas tuvieron paneles de pie.</p><h4>Relacionado</h4><p>Una segunda oleada de tarjetas siguió desde el 28 de febrero de 2019; véase <a href=\"/news/nakau-evangelion-second-card-wave-from-28-february/\">el registro del 28 de febrero de 2019</a>. Fuente: <a href=\"https://www.eva-info.jp/5215\">EVA INFO</a> (anunciado el 7 de febrero de 2019); el sitio eva.nakau.co.jp ya no conecta (comprobado el 28 de diciembre de 2026).</p>",
+      "<h4>Aperçu</h4><p>Nakau, la chaîne de donburi et d'udon de Kyoto de Nakau Co., a mené une campagne Evangelion du jeudi 14 février 2019 à 11 h au mercredi 27 mars.</p><h4>Détails</h4><p>Chaque article cible commandé donnait une carte originale (cinq modèles en image : Shinji Ikari, Asuka Shikinami Langley, Rei Ayanami, Kaworu Nagisa et Mari Makinami Illustrious) ; photographier l'illustration au flash faisait changer quelque chose. Scanner le QR avec LINE donnait des points (un par carte) : 10 points pour le bol donburi garanti (bol père et fils Shinji et Gendo), 12 pour le support diorama acrylique garanti ; prix par tirage dont une affiche B2 phosphorescente. Toute commande du donburi au rosbif et oignon croustillant à 1 000 yens recevait une cuillère Lance de Longinus limitée, exposable sur le support 12 points.</p><h4>Détails</h4><p>Les plats à emporter venaient dans un sac au design de l'Unité-01 pendant la campagne, dans la limite des stocks. Le magasin Ikebukuro Sunshine-mae était habillé de personnages dedans et dehors ; tous les magasins diffusaient des annonces de Yoko Takahashi, chanteuse du thème de Neon Genesis Evangelion, et 21 magasins sélectionnés avaient des panneaux debout.</p><h4>Liens</h4><p>Une deuxième vague de cartes a suivi dès le 28 février 2019 ; voir <a href=\"/news/nakau-evangelion-second-card-wave-from-28-february/\">l'enregistrement du 28 février 2019</a>. Source : <a href=\"https://www.eva-info.jp/5215\">EVA INFO</a> (annoncé le 7 février 2019) ; le site eva.nakau.co.jp ne répond plus (vérifié le 28 décembre 2026).</p>"
+    ],
+    "d": [
+      "丼飯與京風烏冬連鎖店「なか卯」（Nakau）2019 年 2 月 14 日（星期四）11:00 至 3 月 27 日（星期三）舉行 EVA 聯動，送原創卡並以 LINE 集點換丼碗與亞克力立體場景架。",
+      "丼飯與京風烏冬連鎖店「なか卯」（Nakau）2019 年 2 月 14 日（星期四）11:00 至 3 月 27 日（星期三）舉行 EVA 聯動，送原創卡並以 LINE 集點換丼碗與亞克力立體場景架。",
+      "丼饭与京风乌冬连锁店“なか卯”（Nakau）2019 年 2 月 14 日（星期四）11:00 至 3 月 27 日（星期三）举行 EVA 联动，送原创卡并以 LINE 集点换丼碗与亚克力立体场景架。",
+      "Donburi and Kyoto udon chain Nakau ran an Evangelion campaign from 11:00 on Thursday 14 February to Wednesday 27 March 2019, with original cards and LINE points for a bowl and acrylic diorama stand.",
+      "丼ぶりと京風うどんのチェーン「なか卯」で2019年2月14日（木）11時から3月27日（水）までエヴァンゲリオンコラボが開催され、オリジナルカード配布とLINEポイントでどんぶり・アクリルジオラマスタンド応募が行われた。",
+      "덮밥과 교토풍 우동 체인 「나카우」에서 2019년 2월 14일(목) 11시부터 3월 27일(수)까지 에반게리온 캠페인이 열려 오리지널 카드와 LINE 포인트로 덮밥 그릇·아크릴 디오라마 스탠드 응모가 진행됐다.",
+      "La cadena de donburi y udon de Kioto Nakau hizo una campaña Evangelion del jueves 14 de febrero a las 11:00 al miércoles 27 de marzo de 2019, con tarjetas originales y puntos LINE por un cuenco y un soporte diorama acrílico.",
+      "La chaîne de donburi et udon de Kyoto Nakau a mené une campagne Evangelion du jeudi 14 février 2019 à 11 h au mercredi 27 mars, cartes originales et points LINE pour un bol et un support diorama acrylique."
+    ],
+    "p1": [
+      "期間：2019-02-14 11:00 至 2019-03-27",
+      "期間：2019-02-14 11:00 至 2019-03-27",
+      "期间：2019-02-14 11:00 至 2019-03-27",
+      "Period: 14 Feb 2019 11:00 – 27 Mar 2019",
+      "期間：2019-02-14 11時〜2019-03-27",
+      "기간: 2019-02-14 11시~2019-03-27",
+      "Periodo: 14 feb 2019 11:00–27 mar 2019",
+      "Période : 14 févr. 2019 11 h–27 mars 2019"
+    ],
+    "p2": [
+      "LINE 集點：10 點丼碗、12 點亞克力立體場景架",
+      "LINE 集點：10 點丼碗、12 點亞克力立體場景架",
+      "LINE 集点：10 点丼碗、12 点亚克力立体场景架",
+      "LINE points: 10 for bowl, 12 for acrylic diorama stand",
+      "LINEポイント：10ポイントどんぶり、12ポイントアクリルジオラマスタンド",
+      "LINE 포인트: 10점 그릇, 12점 아크릴 디오라마 스탠드",
+      "Puntos LINE: 10 cuenco, 12 soporte diorama acrílico",
+      "Points LINE : 10 bol, 12 support diorama acrylique"
+    ],
+    "gal1": [
+      "原創卡 5 款：真嗣、明日香、麗、薰、真理",
+      "原創卡 5 款：真嗣、明日香、麗、薰、真理",
+      "原创卡 5 款：真嗣、明日香、丽、薰、真理",
+      "Five original cards: Shinji, Asuka, Rei, Kaworu, Mari",
+      "オリジナルカード5種：シンジ、アスカ、レイ、カヲル、マリ",
+      "오리지널 카드 5종: 신지, 아스카, 레이, 카오루, 마리",
+      "Cinco tarjetas originales: Shinji, Asuka, Rei, Kaworu, Mari",
+      "Cinq cartes originales : Shinji, Asuka, Rei, Kaworu, Mari"
+    ],
+    "gal2": [
+      "真嗣・源堂親子丼碗（10 點必得）",
+      "真嗣・源堂親子丼碗（10 點必得）",
+      "真嗣・源堂亲子丼碗（10 点必得）",
+      "Shinji and Gendo parent-and-child donburi bowl, guaranteed at 10 points",
+      "シンジ・ゲンドウの親子どんぶり（10ポイントで必ずもらえる）",
+      "신지·겐도 부자 덮밥 그릇(10포인트 확정)",
+      "Cuenco padre e hijo Shinji y Gendo, garantizado con 10 puntos",
+      "Bol père et fils Shinji et Gendo, garanti à 10 points"
+    ],
+    "gal3": [
+      "B2 夜光海報，角色群像與紅色剪影",
+      "B2 夜光海報，角色群像與紅色剪影",
+      "B2 夜光海报，角色群像与红色剪影",
+      "B2 glow-in-the-dark poster with characters and red silhouette",
+      "B2蓄光ポスター、キャラクターと赤いシルエット",
+      "B2 축광 포스터, 캐릭터와 붉은 실루엣",
+      "Póster B2 fosforescente con personajes y silueta roja",
+      "Affiche B2 phosphorescente, personnages et silhouette rouge"
+    ],
+    "gal4": [
+      "朗基努斯之槍型匙羹（紅色）",
+      "朗基努斯之槍型匙羹（紅色）",
+      "朗基努斯之枪型勺子（红色）",
+      "Red Spear of Longinus spoon",
+      "ロンギヌスの槍型スプーン（赤）",
+      "롱기누스의 창 스푼(빨강)",
+      "Cuchara Lanza de Longinus roja",
+      "Cuillère Lance de Longinus rouge"
+    ],
+    "gal5": [
+      "亞克力立體場景架連槍型匙羹展示效果（12 點必得）",
+      "亞克力立體場景架連槍型匙羹展示效果（12 點必得）",
+      "亚克力立体场景架连枪型勺子展示效果（12 点必得）",
+      "Acrylic diorama stand displaying the spear spoon, guaranteed at 12 points",
+      "アクリルジオラマスタンドと槍型スプーンのセットイメージ（12ポイント）",
+      "아크릴 디오라마 스탠드에 창 스푼을 세운 모습(12포인트 확정)",
+      "Soporte diorama acrílico con la cuchara lanza, garantizado con 12 puntos",
+      "Support diorama acrylique avec la cuillère lance, garanti à 12 points"
+    ],
+    "gal6": [
+      "EVA 設計外賣袋，正面初號機、側面 EVANGELION 字樣",
+      "EVA 設計外賣袋，正面初號機、側面 EVANGELION 字樣",
+      "EVA 设计外卖袋，正面初号机、侧面 EVANGELION 字样",
+      "Evangelion takeout bag, Unit-01 front and Evangelion side",
+      "エヴァデザインお持ち帰り袋、正面初号機・側面EVANGELION",
+      "에바 디자인 포장 봉투, 앞면 초호기·옆면 EVANGELION",
+      "Bolsa para llevar Evangelion, Unidad-01 al frente",
+      "Sac à emporter Evangelion, Unité-01 devant"
+    ]
+  },
+  "releaseAt": null,
+  "related": [
+    "news:eva-5285",
+    "collab:b578"
   ],
-  "full": [
-   "<h4>概要</h4><p>丼飯與京風烏冬連鎖店「なか卯」2 月 14 日 11:00 至 3 月 27 日舉行 EVA 聯動活動。</p><h4>詳情</h4><p>每訂購指定商品 1 件送原創卡 1 張，閃光拍攝卡面插圖會出現變化；以 LINE 掃描 QR 碼集點，10 點必得聯動丼碗，12 點必得亞克力立體場景架，另有真嗣・源堂親子丼碗與 B2 夜光海報等抽獎獎品。點 1,000 日圓脆洋蔥烤牛肉丼送朗基努斯之槍型匙羹。外賣袋採用 EVA 設計，池袋 Sunshine 前店作主題包裝，全店播放高橋洋子店內廣播，21 間指定店設人形立牌。</p>",
-   "<h4>概要</h4><p>丼飯同京風烏冬連鎖店「なか卯」2 月 14 日 11:00 至 3 月 27 日舉行 EVA 聯動活動。</p><h4>詳情</h4><p>每訂購指定商品 1 件送原創卡 1 張，閃光拍攝卡面插圖會出現變化；以 LINE 掃描 QR 碼集點，10 點必得聯動丼碗，12 點必得亞克力立體場景架，另有真嗣・源堂親子丼碗同 B2 夜光海報等抽獎獎品。點 1,000 日圓脆洋蔥烤牛肉丼送朗基努斯之槍型匙羹。外賣袋採用 EVA 設計，池袋 Sunshine 前店作主題包裝，全店播放高橋洋子店內廣播，21 間指定店設人形立牌。</p>",
-   "<h4>概要</h4><p>丼饭与京风乌冬连锁店「なか卯」2 月 14 日 11:00 至 3 月 27 日举行 EVA 联动活动。</p><h4>详情</h4><p>每订购指定商品 1 件送原创卡 1 张，闪光拍摄卡面插图会出现变化；以 LINE 扫描 QR 码集点，10 点必得联动丼碗，12 点必得亚克力立体场景架，另有真嗣・源堂亲子丼碗与 B2 夜光海报等抽奖奖品。点 1,000 日元脆洋葱烤牛肉丼送朗基努斯之枪型匙羹。外卖袋采用 EVA 设计，池袋 Sunshine 前店作主题包装，全店播放高桥洋子店内广播，21 间指定店设人形立牌。</p>",
-   "<h4>Overview</h4><p>Donburi and Kyoto udon chain Nakau ran an Evangelion campaign 14 February–27 March.</p><h4>Details</h4><p>Each eligible item gave an original card whose illustration changed under flash photography; scanning its QR code with LINE earned points—10 for a guaranteed collaboration bowl, 12 for an acrylic diorama stand, with Shinji-Gendo bowls and B2 glow posters among draw prizes. The ¥1,000 crispy-onion roast beef bowl came with a Spear of Longinus spoon. Takeout bags had Eva designs, the Ikebukuro Sunshine-mae store was wrapped, Yoko Takahashi voiced in-store announcements, and 21 stores had standees.</p>",
-   "<h4>概要</h4><p>丼ぶりと京風うどんのチェーン「なか卯」で2月14日11時から3月27日までエヴァンゲリオンコラボが開催された。</p><h4>詳細</h4><p>対象商品1点ごとにオリジナルカード1枚を贈呈し、イラストをフラッシュ撮影すると変化が起こった。LINEでQRコードを読み取りポイントを集め、10ポイントでコラボどんぶり、12ポイントでアクリルジオラマスタンドが必ずもらえ、シンジ・ゲンドウの親子どんぶりやB2蓄光ポスターなどの抽選景品もあった。1,000円のクリスピーオニオンのローストビーフ丼にはロンギヌスの槍型スプーン付き。お持ち帰り袋はエヴァデザイン、池袋サンシャイン前店はラッピング店舗、全店で高橋洋子の店内放送、限定21店舗にスタンディパネルが設置された。</p>",
-   "<h4>개요</h4><p>덮밥과 교토풍 우동 체인 「나카우」에서 2월 14일 11시부터 3월 27일까지 에반게리온 캠페인이 열렸다.</p><h4>상세</h4><p>대상 상품 1개마다 오리지널 카드 1장을 주며, 일러스트를 플래시 촬영하면 변화가 일어났다. LINE으로 QR코드를 읽어 포인트를 모아 10포인트면 컬래버 덮밥 그릇, 12포인트면 아크릴 디오라마 스탠드를 반드시 받을 수 있었고, 신지·겐도 부자 그릇과 B2 축광 포스터 등 추첨 경품도 있었다. 1,000엔 크리스피 어니언 로스트비프 덮밥에는 롱기누스의 창 스푼 포함. 포장 봉투는 에바 디자인, 이케부쿠로 선샤인 앞점은 래핑 점포, 전 점포에서 타카하시 요코 점내 방송, 한정 21개 점포에 스탠디 패널이 설치됐다.</p>",
-   "<h4>Resumen</h4><p>Nakau hizo una campaña Evangelion del 14 de febrero al 27 de marzo.</p><h4>Detalles</h4><p>Cada artículo elegible daba una tarjeta original cuya ilustración cambiaba con flash; escanear su QR con LINE daba puntos: 10 para un cuenco garantizado, 12 para un soporte diorama acrílico, con cuencos Shinji-Gendo y pósteres B2 fosforescentes en sorteos. El donburi de ternera asada con cebolla crujiente de 1.000 yenes incluía cuchara Lanza de Longinus. Bolsas para llevar con diseño Eva, tienda Ikebukuro Sunshine-mae decorada, anuncios de Yoko Takahashi y 21 tiendas con expositores.</p>",
-   "<h4>Aperçu</h4><p>La chaîne de donburi et udon de Kyoto Nakau a mené une campagne Evangelion du 14 février au 27 mars.</p><h4>Détails</h4><p>Chaque article éligible donnait une carte originale dont l'illustration changeait au flash ; scanner son QR avec LINE donnait des points : 10 pour un bol garanti, 12 pour un présentoir diorama acrylique, bols Shinji-Gendo et posters B2 phosphorescents en tirage. Le donburi bœuf rôti oignon croustillant à 1 000 yens incluait une cuillère Lance de Longinus. Sacs à emporter Eva, magasin Ikebukuro Sunshine-mae décoré, annonces par Yoko Takahashi et 21 magasins avec silhouettes.</p>"
+  "images": [
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a431e2b77987505be08b8b721bb461da.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1377c6005a40bea4928c4b0da36811d1.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-140abee47da8aedba232beb0a962f6a0.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74fe0bb80bdc2bca4e7aac56161ee3ae.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-19aab51d7100fd2e7278cd71337a59fa.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-df6415d3a4bb41aee38744e4fbc264a1.webp",
+      "altKey": "gal6"
+    }
   ],
-  "d": [
-   "丼飯與京風烏冬連鎖店「なか卯」2 月 14 日 11:00 至 3 月 27 日舉行 EVA 聯動活動。",
-   "丼飯同京風烏冬連鎖店「なか卯」2 月 14 日 11:00 至 3 月 27 日舉行 EVA 聯動活動。",
-   "丼饭与京风乌冬连锁店「なか卯」2 月 14 日 11:00 至 3 月 27 日举行 EVA 联动活动。",
-   "Donburi and Kyoto udon chain Nakau ran an Evangelion campaign 14 February–27 March.",
-   "丼ぶりと京風うどんのチェーン「なか卯」で2月14日11時から3月27日までエヴァンゲリオンコラボが開催された。",
-   "덮밥과 교토풍 우동 체인 「나카우」에서 2월 14일 11시부터 3월 27일까지 에반게리온 캠페인이 열렸다.",
-   "Nakau hizo una campaña Evangelion del 14 de febrero al 27 de marzo.",
-   "La chaîne de donburi et udon de Kyoto Nakau a mené une campagne Evangelion du 14 février au 27 mars."
-  ],
-  "p1": [
-   "日期／期間：2019-02-07",
-   "日期／期間：2019-02-07",
-   "日期／期间：2019-02-07",
-   "Date / Period: 2019-02-07",
-   "日付・期間：2019-02-07",
-   "날짜·기간：2019-02-07",
-   "Fecha / periodo: 2019-02-07",
-   "Date / période: 2019-02-07"
-  ]
- }
+  "coverage": {
+    "sourceImages": 7,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-28"
 }

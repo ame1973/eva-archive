@@ -1,183 +1,333 @@
 {
- "id": "gm192",
- "partners": ["dena"],
- "category": "games",
- "order": 1356,
- "regions": [
-  "jp"
- ],
- "search": "逆転オセロニア Othellonia DeNA 月の少年・カヲル シンジ＆レイ 0706作戦 コラボ復活 2019|cat.collab",
- "searchIdx": 2500,
- "unconfirmed": false,
- "titleFallback": "《逆轉奧賽羅尼亞》× 福音戰士聯動（2019）",
- "images": [
-  {
-   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5942356fa5e9a24480a3bd1d4aedf064.webp",
-   "alt": "聯動復活主視覺，寫有「0729コラボ復活」",
-   "altKey": "alt",
-   "strip": 0,
-   "stage": "2019-07-06"
+  "id": "gm192",
+  "partners": [
+    "dena"
+  ],
+  "category": "games",
+  "order": 1356,
+  "regions": [
+    "jp"
+  ],
+  "search": "逆転オセロニア 逆轉奧賽羅尼亞 Othellonia DeNA ディー・エヌ・エー 月の少年・カヲル 月之少年薰 石田彰 シンジ＆レイ 0706作戦 コラボ復活 オセロニアンの祭典 2019|cat.collab",
+  "searchIdx": 2500,
+  "unconfirmed": false,
+  "titleFallback": "《逆轉奧賽羅尼亞》× 福音戰士聯動（2019）",
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5942356fa5e9a24480a3bd1d4aedf064.webp",
+      "alt": "聯動復活主視覺，寫有「0729コラボ復活」",
+      "altKey": "alt",
+      "strip": 0,
+      "stage": "2019-07-06"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-856f6dc9e2ae01b646876f2042ab6be1.webp",
+      "alt": "「月之少年·薰」贈送圖",
+      "altKey": "gal1",
+      "strip": 1,
+      "stage": "2019-07-06"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b219980dbd4b09a7f2ec96af8a9a888.webp",
+      "alt": "A 級「世界的終結」真嗣＆麗棋子圖",
+      "altKey": "gal2",
+      "strip": 1,
+      "stage": "2019-07-06"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2e7de6db6a626d46546c345958fc9887.webp",
+      "alt": "薰演出場景「変わらないな、君は」",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2019-07-06"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3a1c76baf33b3aca25a81fd94c3acc90.webp",
+      "alt": "麗演出場景「私が守るもの」",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2019-07-06"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b8db639975645327e83a0344069c95cd.webp",
+      "alt": "Twitter 抽獎豪華商品包三款圖",
+      "altKey": "gal5",
+      "strip": 1,
+      "stage": "2019-07-06"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fbec809e772b2fea87dd40a7925afc76.webp",
+      "alt": "聯動主視覺：真嗣、麗、明日香、真希波、薰與 EVANGELION 標誌",
+      "altKey": "gal6",
+      "strip": 1,
+      "stage": "2019-03-06"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bf838c1b55c0a761a9767eda5b4f8383.webp",
+      "alt": "登入贈送S角色「渚薰」宣傳圖",
+      "altKey": "gal7",
+      "strip": 1,
+      "stage": "2019-03-06"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fac28429ab75dc70b5dfbf6567721748.webp",
+      "alt": "戰鬥開始演出與棋盤畫面（開發中圖片）",
+      "altKey": "gal8",
+      "strip": 1,
+      "stage": "2019-03-06"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0d36c90f917fad0b6c8de494b4cc3549.webp",
+      "alt": "真嗣戰鬥開始演出「僕が乗ります」（開發中圖片）",
+      "altKey": "gal9",
+      "strip": 1,
+      "stage": "2019-03-06"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-687e671b4d907fe253fa56682270266d.webp",
+      "alt": "麗戰鬥開始演出「私が守るもの」（開發中圖片）",
+      "altKey": "gal10",
+      "strip": 1,
+      "stage": "2019-03-06"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-60625844d6149e54016675f2464fc57f.webp",
+      "alt": "《福音戰士》×《逆轉奧賽羅尼亞》聯動主視覺",
+      "altKey": "gal11",
+      "strip": 1,
+      "stage": "2019-02-02"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9a5feb4a30c916e6ecb2d3140d3303b0.webp",
+      "alt": "PV 畫面：真嗣硬幣",
+      "altKey": "gal12",
+      "strip": 1,
+      "stage": "2019-02-02"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-443d55f2237f74fdf5a872ee0f9d26c8.webp",
+      "alt": "PV 字卡「來吧，約定之時到了」",
+      "altKey": "gal13",
+      "strip": 1,
+      "stage": "2019-02-02"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/6232",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-07-06"
+    },
+    {
+      "href": "https://www.eva-info.jp/5403",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-03-06"
+    },
+    {
+      "href": "https://www.eva-info.jp/5161",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-02-02"
+    }
+  ],
+  "extraCloseDiv": false,
+  "publishedAt": "2019-02-02",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-03-08",
+    "end": "2019-08-07"
   },
-  {
-   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-856f6dc9e2ae01b646876f2042ab6be1.webp",
-   "alt": "「月之少年·薰」贈送圖",
-   "altKey": "gal1",
-   "strip": 1,
-   "stage": "2019-07-06"
+  "coverage": {
+    "sourceImages": 14,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch72: 5 images synced from news:eva-5403 (stage 2019-03-06) and 3 from news:eva-5161 (stage 2019-02-02); 6 revival images retained."
   },
-  {
-   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4b219980dbd4b09a7f2ec96af8a9a888.webp",
-   "alt": "A 級「世界的終結」真嗣＆麗棋子圖",
-   "altKey": "gal2",
-   "strip": 1,
-   "stage": "2019-07-06"
-  },
-  {
-   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2e7de6db6a626d46546c345958fc9887.webp",
-   "alt": "薰演出場景「変わらないな、君は」",
-   "altKey": "gal3",
-   "strip": 1,
-   "stage": "2019-07-06"
-  },
-  {
-   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3a1c76baf33b3aca25a81fd94c3acc90.webp",
-   "alt": "麗演出場景「私が守るもの」",
-   "altKey": "gal4",
-   "strip": 1,
-   "stage": "2019-07-06"
-  },
-  {
-   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b8db639975645327e83a0344069c95cd.webp",
-   "alt": "Twitter 抽獎豪華商品包三款圖",
-   "altKey": "gal5",
-   "strip": 1,
-   "stage": "2019-07-06"
+  "related": [
+    "news:eva-6232",
+    "news:eva-5403",
+    "news:eva-5161"
+  ],
+  "addedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "i18n": {
+    "t": [
+      "《逆轉奧賽羅尼亞》× 福音戰士聯動（2019）",
+      "《逆轉奧賽羅尼亞》× 福音戰士聯動（2019）",
+      "《逆转奥赛罗尼亚》× 福音战士联动（2019）",
+      "Othellonia x Evangelion Collaboration (2019)",
+      "『逆転オセロニア』×エヴァンゲリオンコラボ（2019）",
+      "《역전 오셀로니아》× 에반게리온 콜라보 (2019)",
+      "Colaboración Othellonia x Evangelion (2019)",
+      "Collaboration Othellonia x Evangelion (2019)"
+    ],
+    "o": [
+      "DeNA",
+      "DeNA",
+      "DeNA",
+      "DeNA",
+      "DeNA",
+      "DeNA",
+      "DeNA",
+      "DeNA"
+    ],
+    "s": [
+      "DeNA戲劇性逆轉對戰遊戲《逆轉奧賽羅尼亞》2019年2月2日公布與福音戰士聯動，3月8日至22日首次舉行、7月29日至8月7日復活，登入可獲S角色「月之少年・薰」。",
+      "DeNA戲劇性逆轉對戰遊戲《逆轉奧賽羅尼亞》2019年2月2日公布與福音戰士聯動，3月8日至22日首次舉行、7月29日至8月7日復活，登入可獲S角色「月之少年・薰」。",
+      "DeNA戏剧性逆转对战游戏《逆转奥赛罗尼亚》2019年2月2日公布与福音战士联动，3月8日至22日首次举行、7月29日至8月7日复活，登入可获S角色“月之少年・薰”。",
+      "DeNA’s dramatic-reversal battle game Othellonia announced its Evangelion collaboration on 2 February 2019, ran it first from 8 to 22 March and revived it from 29 July to 7 August 2019, giving S character Moon Boy Kaworu for logging in.",
+      "DeNAのドラマチック逆転バトル『逆転オセロニア』は2019年2月2日にエヴァンゲリオンコラボを発表し、3月8日〜22日に初開催、7月29日〜8月7日に復活開催、ログインでSキャラ「月の少年・カヲル」がもらえた。",
+      "DeNA의 드라마틱 역전 배틀 《역전 오셀로니아》는 2019년 2월 2일 에반게리온 콜라보를 발표해 3월 8~22일 처음 개최, 7월 29일~8월 7일 부활 개최했고 로그인하면 S 캐릭터 「달의 소년·카오루」를 받았다.",
+      "Othellonia, el juego de batalla de DeNA, anunció su colaboración con Evangelion el 2 de febrero de 2019, la celebró primero del 8 al 22 de marzo y la recuperó del 29 de julio al 7 de agosto de 2019, regalando al personaje S Kaworu, el chico de la luna, al iniciar sesión.",
+      "Othellonia, le jeu de bataille de DeNA, a annoncé sa collaboration Evangelion le 2 février 2019, l’a tenue d’abord du 8 au 22 mars puis l’a relancée du 29 juillet au 7 août 2019, offrant le personnage S Kaworu, le garçon de la lune, à la connexion."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>DeNA 的戲劇性逆轉對戰遊戲《逆轉奧賽羅尼亞》（逆転オセロニア，iPhone／iPad、Android）與福音戰士聯動，2019 年 3 月 8 日至 22 日首次舉行；為紀念 2019 年 7 月 6 日（星期六）《新・福音戰士劇場版》0706 作戰，同月 29 日至 8 月 7 日復活舉行，並公開 0706 作戰發表的 CM 影片。</p><h4>內容與展開</h4><p>復活期間登入玩家全員獲贈附演出場景的「月之少年・薰」，另有可獲「真嗣＆麗」棋子的活動，圖示為 A 級「世界的終結」真嗣＆麗。把部分聯動角色編入牌組，戰鬥開始時會觸發各角色對應的演出場景，圖示台詞包括薰「変わらないな、君は」與麗「私が守るもの」；對象角色、演出詳情與獲得方法當時見遊戲內公告。聯動復活前另舉行 Twitter 抽獎，2019 年 7 月 7 日 12:00 至 8 月 7 日 11:59 追蹤並轉推參加，抽 6 名送豪華福音戰士商品包（明日香包、麗包、真嗣包三款中一款，據活動圖），期間可能未預告變更，聯動資訊在官方 Twitter 公開。</p><p>首次聯動全插圖新繪，登入全員獲贈S角色「月之少年・薰」（CV：石田彰），聯動紀念扭蛋有五名駕駛員與EVA、美里等；把特定角色編入牌組，戰鬥開始時播放各角色演出場景，另設原創貼圖與聯動特殊關卡，圖片為開發中畫面。公布前，2019年2月2日官方實體活動「奧賽羅尼亞人的祭典」首度公開驚喜PV。</p><h4>2019-07-06｜聯動復活公布，7 月 29 日至 8 月 7 日舉行</h4><p>復活活動 2019 年 7 月 29 日（星期一）12:00 至 8 月 7 日（星期三）11:59 舉行。階段記錄見<a href=\"/news/eva-6232/\">2019 年 7 月 6 日記錄</a>。</p><h4>2019-03-06｜首次聯動公布，3月8日至22日舉行</h4><p>2019年3月8日（星期五）12:00至3月22日（星期五）11:59舉行，登入全員獲贈S角色「月之少年・薰」。階段記錄見<a href=\"/news/eva-5403/\">2019年3月6日記錄</a>。</p><h4>2019-02-02｜官方活動公布聯動決定</h4><p>2019年2月2日（星期六）官方實體活動「奧賽羅尼亞人的祭典」公布聯動，首度公開驚喜PV，後續資訊預定3月公布。階段記錄見<a href=\"/news/eva-5161/\">2019年2月2日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>DeNA 的戲劇性逆轉對戰遊戲《逆轉奧賽羅尼亞》（逆転オセロニア，iPhone／iPad、Android）與福音戰士聯動，2019 年 3 月 8 日至 22 日首次舉行；為紀念 2019 年 7 月 6 日（星期六）《新・福音戰士劇場版》0706 作戰，同月 29 日至 8 月 7 日復活舉行，並公開 0706 作戰發表的 CM 影片。</p><h4>內容與展開</h4><p>復活期間登入玩家全員獲贈附演出場景的「月之少年・薰」，另有可獲「真嗣＆麗」棋子的活動，圖示為 A 級「世界的終結」真嗣＆麗。把部分聯動角色編入牌組，戰鬥開始時會觸發各角色對應的演出場景，圖示台詞包括薰「変わらないな、君は」與麗「私が守るもの」；對象角色、演出詳情與獲得方法當時見遊戲內公告。聯動復活前另舉行 Twitter 抽獎，2019 年 7 月 7 日 12:00 至 8 月 7 日 11:59 追蹤並轉推參加，抽 6 名送豪華福音戰士商品包（明日香包、麗包、真嗣包三款中一款，據活動圖），期間可能未預告變更，聯動資訊在官方 Twitter 公開。</p><p>首次聯動全插圖新繪，登入全員獲贈S角色「月之少年・薰」（CV：石田彰），聯動紀念扭蛋有五名駕駛員與EVA、美里等；把特定角色編入牌組，戰鬥開始時播放各角色演出場景，另設原創貼圖與聯動特殊關卡，圖片為開發中畫面。公布前，2019年2月2日官方實體活動「奧賽羅尼亞人的祭典」首度公開驚喜PV。</p><h4>2019-07-06｜聯動復活公布，7 月 29 日至 8 月 7 日舉行</h4><p>復活活動 2019 年 7 月 29 日（星期一）12:00 至 8 月 7 日（星期三）11:59 舉行。階段記錄見<a href=\"/news/eva-6232/\">2019 年 7 月 6 日記錄</a>。</p><h4>2019-03-06｜首次聯動公布，3月8日至22日舉行</h4><p>2019年3月8日（星期五）12:00至3月22日（星期五）11:59舉行，登入全員獲贈S角色「月之少年・薰」。階段記錄見<a href=\"/news/eva-5403/\">2019年3月6日記錄</a>。</p><h4>2019-02-02｜官方活動公布聯動決定</h4><p>2019年2月2日（星期六）官方實體活動「奧賽羅尼亞人的祭典」公布聯動，首度公開驚喜PV，後續資訊預定3月公布。階段記錄見<a href=\"/news/eva-5161/\">2019年2月2日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>DeNA 的戏剧性逆转对战游戏《逆转奥赛罗尼亚》（逆転オセロニア，iPhone／iPad、Android）与福音战士联动，2019 年 3 月 8 日至 22 日首次举行；为纪念 2019 年 7 月 6 日（星期六）《新・福音战士剧场版》0706 作战，同月 29 日至 8 月 7 日复活举行，并公开 0706 作战发表的 CM 影片。</p><h4>内容与展开</h4><p>复活期间登入玩家全员获赠附演出场景的“月之少年・薰”，另有可获“真嗣＆丽”棋子的活动，图示为 A 级“世界的终结”真嗣＆丽。把部分联动角色编入牌组，战斗开始时会触发各角色对应的演出场景，图示台词包括薰“変わらないな、君は”与丽“私が守るもの”；对象角色、演出详情与获得方法当时见游戏内公告。联动复活前另举行 Twitter 抽奖，2019 年 7 月 7 日 12:00 至 8 月 7 日 11:59 追踪并转推参加，抽 6 名送豪华福音战士商品包（明日香包、丽包、真嗣包三款中一款，据活动图），期间可能未预告变更，联动资讯在官方 Twitter 公开。</p><p>首次联动全插图新绘，登入全员获赠S角色“月之少年・薰”（CV：石田彰），联动纪念扭蛋有五名驾驶员与EVA、美里等；把特定角色编入牌组，战斗开始时播放各角色演出场景，另设原创贴图与联动特殊关卡，图片为开发中画面。公布前，2019年2月2日官方实体活动“奥赛罗尼亚人的祭典”首度公开惊喜PV。</p><h4>2019-07-06｜联动复活公布，7 月 29 日至 8 月 7 日举行</h4><p>复活活动 2019 年 7 月 29 日（星期一）12:00 至 8 月 7 日（星期三）11:59 举行。阶段记录见<a href=\"/news/eva-6232/\">2019 年 7 月 6 日记录</a>。</p><h4>2019-03-06｜首次联动公布，3月8日至22日举行</h4><p>2019年3月8日（星期五）12:00至3月22日（星期五）11:59举行，登入全员获赠S角色“月之少年・薰”。阶段记录见<a href=\"/news/eva-5403/\">2019年3月6日记录</a>。</p><h4>2019-02-02｜官方活动公布联动决定</h4><p>2019年2月2日（星期六）官方实体活动“奥赛罗尼亚人的祭典”公布联动，首度公开惊喜PV，后续资讯预定3月公布。阶段记录见<a href=\"/news/eva-5161/\">2019年2月2日记录</a>。</p>",
+      "<h4>Collaboration overview</h4><p>DeNA’s dramatic-reversal battle game Othellonia (iPhone/iPad, Android) first collaborated with Evangelion from 8 to 22 March 2019; to mark the Evangelion: 3.0+1.0 Operation 0706 of Saturday 6 July 2019, it revived from 29 July to 7 August, with the CM video shown for Operation 0706 released.</p><h4>Contents</h4><p>During the revival every player who logged in received Moon Boy Kaworu with a presentation scene, and another event offered the Shinji &amp; Rei piece, shown as the A-rank “End of the World” Shinji &amp; Rei. Putting certain collaboration characters in a deck triggered their presentation scenes at the start of battle, the pictured lines including Kaworu’s “You never change” and Rei’s “What I protect”; eligible characters, scene details and how to obtain them were in the in-game notice at the time. A Twitter draw ran before the revival, from 12:00 on 7 July to 11:59 on 7 August 2019: follow and repost to enter, six winners receiving a deluxe Evangelion goods pack (one of Asuka, Rei or Shinji packs, per the campaign image), subject to change without notice, with collaboration news on the official Twitter.</p><p>In the first run all illustrations were newly drawn; every login received S character Moon Boy Kaworu (CV: Akira Ishida), the collaboration gacha featured the five pilots, the EVAs, Misato and others, decking specific characters played their scenes at battle start, and original stamps and special stages were held, with development images shown. Before that, a surprise PV premiered at the official Othellonian Festival on 2 February 2019.</p><h4>2019-07-06｜Revival announced, held 29 July–7 August</h4><p>The revival ran from 12:00 on Monday 29 July to 11:59 on Wednesday 7 August 2019. See the stage record: <a href=\"/news/eva-6232/\">6 July 2019 record</a>.</p><h4>2019-03-06｜First collaboration announced, held 8–22 March</h4><p>Ran from 12:00 on Friday 8 March to 11:59 on Friday 22 March 2019, with S character Moon Boy Kaworu for every login. See the stage record: <a href=\"/news/eva-5403/\">6 March 2019 record</a>.</p><h4>2019-02-02｜Collaboration announced at official event</h4><p>Announced at the official Othellonian Festival on Saturday 2 February 2019 with a surprise PV premiere, further news due in March. See the stage record: <a href=\"/news/eva-5161/\">2 February 2019 record</a>.</p>",
+      "<h4>コラボ概要</h4><p>DeNAのドラマチック逆転バトル『逆転オセロニア』（iPhone／iPad、Android）とエヴァンゲリオンのコラボは2019年3月8日から22日まで初開催され、同年7月6日（土）の『シン・エヴァンゲリオン劇場版』0706作戦を記念して7月29日から8月7日まで復活開催、0706作戦で発表されたCM映像も公開された。</p><h4>内容と展開</h4><p>復活期間中ログインした全員に演出シーン付き「月の少年・カヲル」が贈られ、「シンジ＆レイ」駒（画像はA級「世界の終わり」シンジ＆レイ）がもらえるイベントもあった。一部コラボキャラをデッキに入れるとバトル開始時に各キャラの演出シーンが発生し、画像の台詞はカヲル「変わらないな、君は」、レイ「私が守るもの」；対象キャラ、演出詳細、入手方法は当時ゲーム内お知らせにあった。復活前にはTwitter抽選も行われ、2019年7月7日12:00から8月7日11:59までフォローとリツイートで参加、6名に豪華エヴァンゲリオングッズパック（アスカ・レイ・シンジのいずれか、キャンペーン画像による）が当たり、期間は予告なく変更される場合があり、コラボ情報は公式Twitterで公開された。</p><p>初開催はイラスト全て描き下ろしで、ログイン全員にSキャラ「月の少年・カヲル」（CV：石田彰）、コラボ記念ガチャには5人のパイロットとエヴァ、ミサトなどが登場し、特定キャラをデッキに編成するとバトル開始時に演出シーンが流れた。オリジナルスタンプやコラボ特殊ステージもあり、画像は開発中のもの。事前に2019年2月2日の公式リアルイベント『オセロニアンの祭典』でサプライズPVが初解禁された。</p><h4>2019-07-06｜復活発表、7月29日〜8月7日開催</h4><p>復活は2019年7月29日（月）12:00から8月7日（水）11:59まで。段階記録は<a href=\"/news/eva-6232/\">2019年7月6日記録</a>。</p><h4>2019-03-06｜初コラボ発表、3月8日〜22日開催</h4><p>2019年3月8日（金）12:00〜3月22日（金）11:59に開催され、ログイン全員にSキャラ「月の少年・カヲル」がプレゼントされた。段階記録は<a href=\"/news/eva-5403/\">2019年3月6日の記録</a>を参照。</p><h4>2019-02-02｜公式イベントでコラボ決定を発表</h4><p>2019年2月2日（土）の公式リアルイベント『オセロニアンの祭典』で発表され、サプライズPVが初解禁、今後の情報は3月予定とされた。段階記録は<a href=\"/news/eva-5161/\">2019年2月2日の記録</a>を参照。</p>",
+      "<h4>콜라보 개요</h4><p>DeNA의 드라마틱 역전 배틀 게임 《역전 오셀로니아》(iPhone/iPad, Android)와 에반게리온의 협업은 2019년 3월 8일부터 22일까지 처음 열렸고, 같은 해 7월 6일(토) 《신 에반게리온 극장판》 0706 작전을 기념해 7월 29일부터 8월 7일까지 부활 개최됐으며 0706 작전에서 발표된 CM 영상도 공개됐다.</p><h4>내용과 전개</h4><p>부활 기간 로그인한 전원에게 연출 장면이 붙은 “달의 소년·카오루”가 증정됐고, “신지&레이” 말(그림은 A급 “세계의 끝” 신지&레이)을 얻을 수 있는 이벤트도 있었다. 일부 협업 캐릭터를 덱에 넣으면 전투 시작 시 각 캐릭터의 연출 장면이 발생했고, 그림 대사는 카오루 “변하지 않네, 너는”, 레이 “내가 지키는 것”이었다. 대상 캐릭터와 연출 상세, 획득 방법은 당시 게임 내 공지에 있었다. 부활 전 Twitter 추첨도 열려 2019년 7월 7일 12:00부터 8월 7일 11:59까지 팔로우와 리트윗으로 참가, 6명에게 호화 에반게리온 상품 팩(아스카·레이·신지 중 하나, 캠페인 그림 기준)이 주어졌고 기간은 예고 없이 변경될 수 있었으며 협업 정보는 공식 Twitter에 공개됐다.</p><p>첫 개최는 일러스트가 모두 새로 그려졌고 로그인 전원에게 S 캐릭터 「달의 소년·카오루」(CV: 이시다 아키라), 콜라보 기념 가챠에는 파일럿 5명과 에바, 미사토 등이 등장했으며 특정 캐릭터를 덱에 넣으면 전투 시작 시 연출 장면이 재생됐다. 오리지널 스탬프와 콜라보 특수 스테이지도 있었고 이미지는 개발 중 화면이었다. 앞서 2019년 2월 2일 공식 오프라인 이벤트 「오셀로니안의 축제」에서 서프라이즈 PV가 처음 공개됐다.</p><h4>2019-07-06｜부활 발표, 7월 29일~8월 7일 개최</h4><p>부활은 2019년 7월 29일(월) 12:00부터 8월 7일(수) 11:59까지였다. 단계 기록은 <a href=\"/news/eva-6232/\">2019년 7월 6일 기록</a>.</p><h4>2019-03-06｜첫 콜라보 발표, 3월 8~22일 개최</h4><p>2019년 3월 8일(금) 12:00부터 3월 22일(금) 11:59까지 개최돼 로그인 전원에게 S 캐릭터 「달의 소년·카오루」를 선물했다. 단계 기록은 <a href=\"/news/eva-5403/\">2019년 3월 6일 기록</a> 참조.</p><h4>2019-02-02｜공식 이벤트에서 콜라보 결정 발표</h4><p>2019년 2월 2일(토) 공식 오프라인 이벤트 「오셀로니안의 축제」에서 발표돼 서프라이즈 PV가 처음 공개됐고 후속 정보는 3월 예정이었다. 단계 기록은 <a href=\"/news/eva-5161/\">2019년 2월 2일 기록</a> 참조.</p>",
+      "<h4>Resumen de la colaboración</h4><p>Othellonia, el juego de batallas de DeNA (iPhone/iPad, Android), colaboró primero con Evangelion del 8 al 22 de marzo de 2019; para celebrar la Operación 0706 de Evangelion: 3.0+1.0 del sábado 6 de julio de 2019, volvió del 29 de julio al 7 de agosto, con el vídeo CM presentado en la Operación 0706.</p><h4>Contenido</h4><p>Durante la vuelta, quien iniciaba sesión recibía a Kaworu, el chico de la luna, con escena de presentación, y otro evento ofrecía la pieza Shinji y Rei, mostrada como rango A «Fin del mundo». Incluir ciertos personajes en el mazo activaba sus escenas al empezar la batalla, con frases como «No cambias» de Kaworu y «Lo que protejo» de Rei; los personajes, detalles y obtención constaban entonces en el aviso del juego. Antes hubo un sorteo de Twitter, del 7 de julio a las 12:00 al 7 de agosto a las 11:59 de 2019: seguir y republicar para participar, seis ganadores con un pack de lujo de Evangelion (Asuka, Rei o Shinji, según la imagen), sujeto a cambios sin aviso, con novedades en el Twitter oficial.</p><p>En la primera edición todas las ilustraciones eran nuevas; al iniciar sesión se recibía al personaje S Kaworu, el chico de la luna (voz: Akira Ishida), el gacha incluía a los cinco pilotos, los EVA, Misato y otros, poner ciertos personajes en el mazo reproducía sus escenas al empezar el combate, y hubo sellos originales y fases especiales, con imágenes de desarrollo. Antes, un PV sorpresa se estrenó en el festival oficial Othellonian el 2 de febrero de 2019.</p><h4>2019-07-06｜Vuelta anunciada, del 29 de julio al 7 de agosto</h4><p>La vuelta fue del lunes 29 de julio a las 12:00 al miércoles 7 de agosto a las 11:59 de 2019. Registro de etapa: <a href=\"/news/eva-6232/\">6 de julio de 2019</a>.</p><h4>2019-03-06｜Primera colaboración anunciada, del 8 al 22 de marzo</h4><p>Del 8 de marzo a las 12:00 al 22 de marzo a las 11:59 de 2019, con el personaje S Kaworu, el chico de la luna, para cada inicio de sesión. Véase el registro: <a href=\"/news/eva-5403/\">6 de marzo de 2019</a>.</p><h4>2019-02-02｜Colaboración anunciada en el evento oficial</h4><p>Anunciada en el festival oficial Othellonian el sábado 2 de febrero de 2019 con estreno de un PV sorpresa y más noticias en marzo. Véase el registro: <a href=\"/news/eva-5161/\">2 de febrero de 2019</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>Othellonia, jeu de batailles de DeNA (iPhone/iPad, Android), a d’abord collaboré avec Evangelion du 8 au 22 mars 2019 ; pour marquer l’Opération 0706 d’Evangelion: 3.0+1.0 du samedi 6 juillet 2019, elle est revenue du 29 juillet au 7 août, avec la vidéo CM présentée lors de l’Opération 0706.</p><h4>Contenu</h4><p>Pendant le retour, chaque connexion donnait Kaworu, garçon de la lune, avec scène de présentation, et un autre événement offrait la pièce Shinji et Rei, montrée en rang A « Fin du monde ». Mettre certains personnages dans le deck déclenchait leurs scènes au début du combat, dont « Tu ne changes pas » de Kaworu et « Ce que je protège » de Rei ; personnages concernés, détails et obtention figuraient alors dans l’avis du jeu. Un tirage Twitter a précédé le retour, du 7 juillet 12h00 au 7 août 11h59 2019 : suivre et republier pour participer, six gagnants recevant un pack de luxe Evangelion (Asuka, Rei ou Shinji, selon l’image), sous réserve de changement sans préavis, les nouvelles sur le Twitter officiel.</p><p>Lors de la première édition, toutes les illustrations étaient nouvelles ; la connexion offrait le personnage S Kaworu, le garçon de la lune (voix : Akira Ishida), le gacha réunissait les cinq pilotes, les EVA, Misato et d’autres, mettre certains personnages dans le deck jouait leurs scènes au début du combat, avec tampons originaux et phases spéciales, images de développement à l’appui. Auparavant, un PV surprise avait été dévoilé au festival officiel Othellonian le 2 février 2019.</p><h4>2019-07-06｜Retour annoncé, du 29 juillet au 7 août</h4><p>Le retour a eu lieu du lundi 29 juillet 12h00 au mercredi 7 août 11h59 2019. Étape : <a href=\"/news/eva-6232/\">6 juillet 2019</a>.</p><h4>2019-03-06｜Première collaboration annoncée, du 8 au 22 mars</h4><p>Du 8 mars 12 h 00 au 22 mars 11 h 59 en 2019, avec le personnage S Kaworu, le garçon de la lune, à chaque connexion. Voir le registre : <a href=\"/news/eva-5403/\">6 mars 2019</a>.</p><h4>2019-02-02｜Collaboration annoncée à l’événement officiel</h4><p>Annoncée au festival officiel Othellonian le samedi 2 février 2019 avec un PV surprise en avant-première, suite prévue en mars. Voir le registre : <a href=\"/news/eva-5161/\">2 février 2019</a>.</p>"
+    ],
+    "alt": [
+      "聯動復活主視覺，寫有「0729コラボ復活」",
+      "聯動復活主視覺，寫有「0729コラボ復活」",
+      "联动复活主视觉，写有“0729コラボ复活”",
+      "Collaboration revival key visual, 0729 collab revival",
+      "コラボ復活メインビジュアル「0729コラボ復活」",
+      "협업 부활 메인 비주얼 ‘0729 협업 부활’",
+      "Imagen de la vuelta de la colaboración, 0729",
+      "Visuel du retour de collaboration, 0729"
+    ],
+    "gal1": [
+      "「月之少年·薰」贈送圖",
+      "「月之少年·薰」贈送圖",
+      "“月之少年·薰”赠送图",
+      "Moon Boy Kaworu gift image",
+      "「月の少年・カヲル」プレゼント画像",
+      "‘달의 소년·카오루’ 증정 이미지",
+      "Imagen del regalo Kaworu, chico de la luna",
+      "Image du cadeau Kaworu, garçon de la lune"
+    ],
+    "gal2": [
+      "A 級「世界的終結」真嗣＆麗棋子圖",
+      "A 級「世界的終結」真嗣＆麗棋子圖",
+      "A 级“世界的终结”真嗣＆丽棋子图",
+      "A-rank End of the World Shinji and Rei piece image",
+      "A級「世界の終わり」シンジ＆レイ駒画像",
+      "A급 ‘세계의 끝’ 신지&레이 말 이미지",
+      "Pieza rango A «Fin del mundo» Shinji y Rei",
+      "Pièce rang A « Fin du monde » Shinji et Rei"
+    ],
+    "gal3": [
+      "薰演出場景「変わらないな、君は」",
+      "薰演出場景「変わらないな、君は」",
+      "薰演出场景“変わらないな、君は”",
+      "Kaworu presentation scene, You never change",
+      "カヲル演出シーン「変わらないな、君は」",
+      "카오루 연출 장면 ‘변하지 않네, 너는’",
+      "Escena de Kaworu, «No cambias»",
+      "Scène de Kaworu, « Tu ne changes pas »"
+    ],
+    "gal4": [
+      "麗演出場景「私が守るもの」",
+      "麗演出場景「私が守るもの」",
+      "丽演出场景“私が守るもの”",
+      "Rei presentation scene, What I protect",
+      "レイ演出シーン「私が守るもの」",
+      "레이 연출 장면 ‘내가 지키는 것’",
+      "Escena de Rei, «Lo que protejo»",
+      "Scène de Rei, « Ce que je protège »"
+    ],
+    "gal5": [
+      "Twitter 抽獎豪華商品包三款圖",
+      "Twitter 抽獎豪華商品包三款圖",
+      "Twitter 抽奖豪华商品包三款图",
+      "Twitter prize deluxe goods packs, three designs",
+      "Twitter抽選豪華グッズパック3種画像",
+      "Twitter 추첨 호화 상품 팩 3종 이미지",
+      "Packs de lujo del sorteo de Twitter, tres diseños",
+      "Packs de luxe du tirage Twitter, trois designs"
+    ],
+    "gal6": [
+      "聯動主視覺：真嗣、麗、明日香、真希波、薰與 EVANGELION 標誌",
+      "聯動主視覺：真嗣、麗、明日香、真希波、薰與 EVANGELION 標誌",
+      "联动主视觉：真嗣、丽、明日香、真希波、薰与 EVANGELION 标志",
+      "Collaboration key visual with Shinji, Rei, Asuka, Mari, Kaworu and the EVANGELION logo",
+      "コラボキービジュアル：シンジ、レイ、アスカ、マリ、カヲルとEVANGELIONロゴ",
+      "콜라보 키 비주얼: 신지, 레이, 아스카, 마리, 카오루와 EVANGELION 로고",
+      "Visual principal con Shinji, Rei, Asuka, Mari, Kaworu y el logotipo EVANGELION",
+      "Visuel principal avec Shinji, Rei, Asuka, Mari, Kaworu et le logo EVANGELION"
+    ],
+    "gal7": [
+      "登入贈送S角色「渚薰」宣傳圖",
+      "登入贈送S角色「渚薰」宣傳圖",
+      "登入赠送S角色“渚薰”宣传图",
+      "Login gift S character Kaworu Nagisa artwork",
+      "ログインでもらえるSキャラ「渚カヲル」の告知画像",
+      "로그인 선물 S 캐릭터 「나기사 카오루」 홍보 이미지",
+      "Imagen del personaje S Kaworu Nagisa de regalo al iniciar sesión",
+      "Visuel du personnage S Kaworu Nagisa offert à la connexion"
+    ],
+    "gal8": [
+      "戰鬥開始演出與棋盤畫面（開發中圖片）",
+      "戰鬥開始演出與棋盤畫面（開發中圖片）",
+      "战斗开始演出与棋盘画面（开发中图片）",
+      "Battle-start scene and board screen (development image)",
+      "バトル開始演出と盤面画面（開発中の画像）",
+      "전투 시작 연출과 보드 화면(개발 중 이미지)",
+      "Escena de inicio de combate y tablero (imagen de desarrollo)",
+      "Scène de début de combat et plateau (image de développement)"
+    ],
+    "gal9": [
+      "真嗣戰鬥開始演出「僕が乗ります」（開發中圖片）",
+      "真嗣戰鬥開始演出「僕が乗ります」（開發中圖片）",
+      "真嗣战斗开始演出“仆が乗ります”（开发中图片）",
+      "Shinji battle-start scene (development image)",
+      "シンジのバトル開始演出「僕が乗ります」（開発中の画像）",
+      "신지 전투 시작 연출(개발 중 이미지)",
+      "Escena de inicio de combate de Shinji (imagen de desarrollo)",
+      "Scène de début de combat de Shinji (image de développement)"
+    ],
+    "gal10": [
+      "麗戰鬥開始演出「私が守るもの」（開發中圖片）",
+      "麗戰鬥開始演出「私が守るもの」（開發中圖片）",
+      "丽战斗开始演出“私が守るもの”（开发中图片）",
+      "Rei battle-start scene (development image)",
+      "レイのバトル開始演出「私が守るもの」（開発中の画像）",
+      "레이 전투 시작 연출(개발 중 이미지)",
+      "Escena de inicio de combate de Rei (imagen de desarrollo)",
+      "Scène de début de combat de Rei (image de développement)"
+    ],
+    "gal11": [
+      "《福音戰士》×《逆轉奧賽羅尼亞》聯動主視覺",
+      "《福音戰士》×《逆轉奧賽羅尼亞》聯動主視覺",
+      "《福音战士》×《逆转奥赛罗尼亚》联动主视觉",
+      "Evangelion × Othellonia collaboration key visual",
+      "「エヴァンゲリオン×逆転オセロニア」キービジュアル",
+      "『에반게리온』×『역전 오셀로니아』 키 비주얼",
+      "Imagen principal Evangelion × Othellonia",
+      "Visuel Evangelion × Othellonia"
+    ],
+    "gal12": [
+      "PV 畫面：真嗣硬幣",
+      "PV 畫面：真嗣硬幣",
+      "PV 画面：真嗣硬币",
+      "PV frame: Shinji coin",
+      "PV画像：シンジのコイン",
+      "PV 화면: 신지 코인",
+      "Fotograma PV: moneda de Shinji",
+      "Image PV : pièce Shinji"
+    ],
+    "gal13": [
+      "PV 字卡「來吧，約定之時到了」",
+      "PV 字卡「來吧，約定之時到了」",
+      "PV 字卡“来吧，约定之时到了”",
+      "PV title card 'Now, the promised time has come'",
+      "PVタイトルカード「さぁ、約束の時だ」",
+      "PV 타이틀 카드 '자, 약속의 시간이다'",
+      "Tarjeta PV «Ahora, ha llegado el momento prometido»",
+      "Carte PV « Maintenant, le moment promis est venu »"
+    ]
   }
- ],
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/6232",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-07-06"
-  }
- ],
- "extraCloseDiv": false,
- "publishedAt": "2019-07-06",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2019-03-08",
-  "end": "2019-08-07"
- },
- "coverage": {
-  "sourceImages": 6,
-  "detailsChecked": true,
-  "imagesOmitted": "Batch69 new card: 6 images synced from news:eva-6232 (stage 2019-07-06 revival)."
- },
- "related": [
-  "news:eva-6232"
- ],
- "addedAt": "2026-12-28",
- "updatedAt": "2026-12-28",
- "i18n": {
-  "t": [
-   "《逆轉奧賽羅尼亞》× 福音戰士聯動（2019）",
-   "《逆轉奧賽羅尼亞》× 福音戰士聯動（2019）",
-   "《逆转奥赛罗尼亚》× 福音战士联动（2019）",
-   "Othellonia x Evangelion Collaboration (2019)",
-   "『逆転オセロニア』×エヴァンゲリオンコラボ（2019）",
-   "《역전 오셀로니아》× 에반게리온 콜라보 (2019)",
-   "Colaboración Othellonia x Evangelion (2019)",
-   "Collaboration Othellonia x Evangelion (2019)"
-  ],
-  "o": [
-   "DeNA",
-   "DeNA",
-   "DeNA",
-   "DeNA",
-   "DeNA",
-   "DeNA",
-   "DeNA",
-   "DeNA"
-  ],
-  "s": [
-   "DeNA 戲劇性逆轉對戰遊戲《逆轉奧賽羅尼亞》2019 年 3 月與福音戰士聯動，同年 7 月 29 日至 8 月 7 日為紀念 0706 作戰復活舉行，登入可獲「月之少年・薰」。",
-   "DeNA 戲劇性逆轉對戰遊戲《逆轉奧賽羅尼亞》2019 年 3 月與福音戰士聯動，同年 7 月 29 日至 8 月 7 日為紀念 0706 作戰復活舉行，登入可獲「月之少年・薰」。",
-   "DeNA 戏剧性逆转对战游戏《逆转奥赛罗尼亚》2019 年 3 月与福音战士联动，同年 7 月 29 日至 8 月 7 日为纪念 0706 作战复活举行，登入可获“月之少年・薰”。",
-   "DeNA’s dramatic-reversal battle game Othellonia collaborated with Evangelion in March 2019 and revived the collaboration from 29 July to 7 August 2019 for Operation 0706, giving Moon Boy Kaworu for logging in.",
-   "DeNAのドラマチック逆転バトル『逆転オセロニア』は2019年3月にエヴァンゲリオンとコラボし、同年7月29日から8月7日まで0706作戦を記念して復活開催、ログインで「月の少年・カヲル」がもらえた。",
-   "DeNA의 드라마틱 역전 배틀 게임 《역전 오셀로니아》는 2019년 3월 에반게리온과 협업했고, 같은 해 7월 29일부터 8월 7일까지 0706 작전을 기념해 부활 개최해 로그인하면 “달의 소년·카오루”를 받을 수 있었다.",
-   "Othellonia, el juego de batallas de DeNA, colaboró con Evangelion en marzo de 2019 y revivió la colaboración del 29 de julio al 7 de agosto de 2019 por la Operación 0706, con Kaworu, el chico de la luna, al iniciar sesión.",
-   "Othellonia, jeu de batailles de DeNA, a collaboré avec Evangelion en mars 2019 puis relancé la collaboration du 29 juillet au 7 août 2019 pour l’Opération 0706, avec Kaworu, garçon de la lune, à la connexion."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>DeNA 的戲劇性逆轉對戰遊戲《逆轉奧賽羅尼亞》（逆転オセロニア，iPhone／iPad、Android）與福音戰士聯動，2019 年 3 月 8 日至 22 日首次舉行；為紀念 2019 年 7 月 6 日（星期六）《新・福音戰士劇場版》0706 作戰，同月 29 日至 8 月 7 日復活舉行，並公開 0706 作戰發表的 CM 影片。</p><h4>內容與展開</h4><p>復活期間登入玩家全員獲贈附演出場景的「月之少年・薰」，另有可獲「真嗣＆麗」棋子的活動，圖示為 A 級「世界的終結」真嗣＆麗。把部分聯動角色編入牌組，戰鬥開始時會觸發各角色對應的演出場景，圖示台詞包括薰「変わらないな、君は」與麗「私が守るもの」；對象角色、演出詳情與獲得方法當時見遊戲內公告。聯動復活前另舉行 Twitter 抽獎，2019 年 7 月 7 日 12:00 至 8 月 7 日 11:59 追蹤並轉推參加，抽 6 名送豪華福音戰士商品包（明日香包、麗包、真嗣包三款中一款，據活動圖），期間可能未預告變更，聯動資訊在官方 Twitter 公開。</p><h4>2019-07-06｜聯動復活公布，7 月 29 日至 8 月 7 日舉行</h4><p>復活活動 2019 年 7 月 29 日（星期一）12:00 至 8 月 7 日（星期三）11:59 舉行。階段記錄見<a href=\"/news/eva-6232/\">2019 年 7 月 6 日記錄</a>。</p><h4>2019-03-08｜首次聯動開始</h4><p>首次聯動 2019 年 3 月 8 日（星期五）至 22 日（星期五）舉行，其後於同年 7 月復活。</p>",
-   "<h4>聯動概要</h4><p>DeNA 的戲劇性逆轉對戰遊戲《逆轉奧賽羅尼亞》（逆転オセロニア，iPhone／iPad、Android）與福音戰士聯動，2019 年 3 月 8 日至 22 日首次舉行；為紀念 2019 年 7 月 6 日（星期六）《新・福音戰士劇場版》0706 作戰，同月 29 日至 8 月 7 日復活舉行，並公開 0706 作戰發表的 CM 影片。</p><h4>內容與展開</h4><p>復活期間登入玩家全員獲贈附演出場景的「月之少年・薰」，另有可獲「真嗣＆麗」棋子的活動，圖示為 A 級「世界的終結」真嗣＆麗。把部分聯動角色編入牌組，戰鬥開始時會觸發各角色對應的演出場景，圖示台詞包括薰「変わらないな、君は」與麗「私が守るもの」；對象角色、演出詳情與獲得方法當時見遊戲內公告。聯動復活前另舉行 Twitter 抽獎，2019 年 7 月 7 日 12:00 至 8 月 7 日 11:59 追蹤並轉推參加，抽 6 名送豪華福音戰士商品包（明日香包、麗包、真嗣包三款中一款，據活動圖），期間可能未預告變更，聯動資訊在官方 Twitter 公開。</p><h4>2019-07-06｜聯動復活公布，7 月 29 日至 8 月 7 日舉行</h4><p>復活活動 2019 年 7 月 29 日（星期一）12:00 至 8 月 7 日（星期三）11:59 舉行。階段記錄見<a href=\"/news/eva-6232/\">2019 年 7 月 6 日記錄</a>。</p><h4>2019-03-08｜首次聯動開始</h4><p>首次聯動 2019 年 3 月 8 日（星期五）至 22 日（星期五）舉行，其後於同年 7 月復活。</p>",
-   "<h4>联动概要</h4><p>DeNA 的戏剧性逆转对战游戏《逆转奥赛罗尼亚》（逆転オセロニア，iPhone／iPad、Android）与福音战士联动，2019 年 3 月 8 日至 22 日首次举行；为纪念 2019 年 7 月 6 日（星期六）《新・福音战士剧场版》0706 作战，同月 29 日至 8 月 7 日复活举行，并公开 0706 作战发表的 CM 影片。</p><h4>内容与展开</h4><p>复活期间登入玩家全员获赠附演出场景的“月之少年・薰”，另有可获“真嗣＆丽”棋子的活动，图示为 A 级“世界的终结”真嗣＆丽。把部分联动角色编入牌组，战斗开始时会触发各角色对应的演出场景，图示台词包括薰“変わらないな、君は”与丽“私が守るもの”；对象角色、演出详情与获得方法当时见游戏内公告。联动复活前另举行 Twitter 抽奖，2019 年 7 月 7 日 12:00 至 8 月 7 日 11:59 追踪并转推参加，抽 6 名送豪华福音战士商品包（明日香包、丽包、真嗣包三款中一款，据活动图），期间可能未预告变更，联动资讯在官方 Twitter 公开。</p><h4>2019-07-06｜联动复活公布，7 月 29 日至 8 月 7 日举行</h4><p>复活活动 2019 年 7 月 29 日（星期一）12:00 至 8 月 7 日（星期三）11:59 举行。阶段记录见<a href=\"/news/eva-6232/\">2019 年 7 月 6 日记录</a>。</p><h4>2019-03-08｜首次联动开始</h4><p>首次联动 2019 年 3 月 8 日（星期五）至 22 日（星期五）举行，其后于同年 7 月复活。</p>",
-   "<h4>Collaboration overview</h4><p>DeNA’s dramatic-reversal battle game Othellonia (iPhone/iPad, Android) first collaborated with Evangelion from 8 to 22 March 2019; to mark the Evangelion: 3.0+1.0 Operation 0706 of Saturday 6 July 2019, it revived from 29 July to 7 August, with the CM video shown for Operation 0706 released.</p><h4>Contents</h4><p>During the revival every player who logged in received Moon Boy Kaworu with a presentation scene, and another event offered the Shinji &amp; Rei piece, shown as the A-rank “End of the World” Shinji &amp; Rei. Putting certain collaboration characters in a deck triggered their presentation scenes at the start of battle, the pictured lines including Kaworu’s “You never change” and Rei’s “What I protect”; eligible characters, scene details and how to obtain them were in the in-game notice at the time. A Twitter draw ran before the revival, from 12:00 on 7 July to 11:59 on 7 August 2019: follow and repost to enter, six winners receiving a deluxe Evangelion goods pack (one of Asuka, Rei or Shinji packs, per the campaign image), subject to change without notice, with collaboration news on the official Twitter.</p><h4>2019-07-06｜Revival announced, held 29 July–7 August</h4><p>The revival ran from 12:00 on Monday 29 July to 11:59 on Wednesday 7 August 2019. See the stage record: <a href=\"/news/eva-6232/\">6 July 2019 record</a>.</p><h4>2019-03-08｜First collaboration began</h4><p>The first collaboration ran from Friday 8 to Friday 22 March 2019 and was revived that July.</p>",
-   "<h4>コラボ概要</h4><p>DeNAのドラマチック逆転バトル『逆転オセロニア』（iPhone／iPad、Android）とエヴァンゲリオンのコラボは2019年3月8日から22日まで初開催され、同年7月6日（土）の『シン・エヴァンゲリオン劇場版』0706作戦を記念して7月29日から8月7日まで復活開催、0706作戦で発表されたCM映像も公開された。</p><h4>内容と展開</h4><p>復活期間中ログインした全員に演出シーン付き「月の少年・カヲル」が贈られ、「シンジ＆レイ」駒（画像はA級「世界の終わり」シンジ＆レイ）がもらえるイベントもあった。一部コラボキャラをデッキに入れるとバトル開始時に各キャラの演出シーンが発生し、画像の台詞はカヲル「変わらないな、君は」、レイ「私が守るもの」；対象キャラ、演出詳細、入手方法は当時ゲーム内お知らせにあった。復活前にはTwitter抽選も行われ、2019年7月7日12:00から8月7日11:59までフォローとリツイートで参加、6名に豪華エヴァンゲリオングッズパック（アスカ・レイ・シンジのいずれか、キャンペーン画像による）が当たり、期間は予告なく変更される場合があり、コラボ情報は公式Twitterで公開された。</p><h4>2019-07-06｜復活発表、7月29日〜8月7日開催</h4><p>復活は2019年7月29日（月）12:00から8月7日（水）11:59まで。段階記録は<a href=\"/news/eva-6232/\">2019年7月6日記録</a>。</p><h4>2019-03-08｜初コラボ開始</h4><p>初コラボは2019年3月8日（金）から22日（金）まで開催され、同年7月に復活した。</p>",
-   "<h4>콜라보 개요</h4><p>DeNA의 드라마틱 역전 배틀 게임 《역전 오셀로니아》(iPhone/iPad, Android)와 에반게리온의 협업은 2019년 3월 8일부터 22일까지 처음 열렸고, 같은 해 7월 6일(토) 《신 에반게리온 극장판》 0706 작전을 기념해 7월 29일부터 8월 7일까지 부활 개최됐으며 0706 작전에서 발표된 CM 영상도 공개됐다.</p><h4>내용과 전개</h4><p>부활 기간 로그인한 전원에게 연출 장면이 붙은 “달의 소년·카오루”가 증정됐고, “신지&레이” 말(그림은 A급 “세계의 끝” 신지&레이)을 얻을 수 있는 이벤트도 있었다. 일부 협업 캐릭터를 덱에 넣으면 전투 시작 시 각 캐릭터의 연출 장면이 발생했고, 그림 대사는 카오루 “변하지 않네, 너는”, 레이 “내가 지키는 것”이었다. 대상 캐릭터와 연출 상세, 획득 방법은 당시 게임 내 공지에 있었다. 부활 전 Twitter 추첨도 열려 2019년 7월 7일 12:00부터 8월 7일 11:59까지 팔로우와 리트윗으로 참가, 6명에게 호화 에반게리온 상품 팩(아스카·레이·신지 중 하나, 캠페인 그림 기준)이 주어졌고 기간은 예고 없이 변경될 수 있었으며 협업 정보는 공식 Twitter에 공개됐다.</p><h4>2019-07-06｜부활 발표, 7월 29일~8월 7일 개최</h4><p>부활은 2019년 7월 29일(월) 12:00부터 8월 7일(수) 11:59까지였다. 단계 기록은 <a href=\"/news/eva-6232/\">2019년 7월 6일 기록</a>.</p><h4>2019-03-08｜첫 협업 시작</h4><p>첫 협업은 2019년 3월 8일(금)부터 22일(금)까지 열렸고 같은 해 7월에 부활했다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>Othellonia, el juego de batallas de DeNA (iPhone/iPad, Android), colaboró primero con Evangelion del 8 al 22 de marzo de 2019; para celebrar la Operación 0706 de Evangelion: 3.0+1.0 del sábado 6 de julio de 2019, volvió del 29 de julio al 7 de agosto, con el vídeo CM presentado en la Operación 0706.</p><h4>Contenido</h4><p>Durante la vuelta, quien iniciaba sesión recibía a Kaworu, el chico de la luna, con escena de presentación, y otro evento ofrecía la pieza Shinji y Rei, mostrada como rango A «Fin del mundo». Incluir ciertos personajes en el mazo activaba sus escenas al empezar la batalla, con frases como «No cambias» de Kaworu y «Lo que protejo» de Rei; los personajes, detalles y obtención constaban entonces en el aviso del juego. Antes hubo un sorteo de Twitter, del 7 de julio a las 12:00 al 7 de agosto a las 11:59 de 2019: seguir y republicar para participar, seis ganadores con un pack de lujo de Evangelion (Asuka, Rei o Shinji, según la imagen), sujeto a cambios sin aviso, con novedades en el Twitter oficial.</p><h4>2019-07-06｜Vuelta anunciada, del 29 de julio al 7 de agosto</h4><p>La vuelta fue del lunes 29 de julio a las 12:00 al miércoles 7 de agosto a las 11:59 de 2019. Registro de etapa: <a href=\"/news/eva-6232/\">6 de julio de 2019</a>.</p><h4>2019-03-08｜Primera colaboración</h4><p>La primera colaboración fue del viernes 8 al viernes 22 de marzo de 2019 y volvió ese julio.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>Othellonia, jeu de batailles de DeNA (iPhone/iPad, Android), a d’abord collaboré avec Evangelion du 8 au 22 mars 2019 ; pour marquer l’Opération 0706 d’Evangelion: 3.0+1.0 du samedi 6 juillet 2019, elle est revenue du 29 juillet au 7 août, avec la vidéo CM présentée lors de l’Opération 0706.</p><h4>Contenu</h4><p>Pendant le retour, chaque connexion donnait Kaworu, garçon de la lune, avec scène de présentation, et un autre événement offrait la pièce Shinji et Rei, montrée en rang A « Fin du monde ». Mettre certains personnages dans le deck déclenchait leurs scènes au début du combat, dont « Tu ne changes pas » de Kaworu et « Ce que je protège » de Rei ; personnages concernés, détails et obtention figuraient alors dans l’avis du jeu. Un tirage Twitter a précédé le retour, du 7 juillet 12h00 au 7 août 11h59 2019 : suivre et republier pour participer, six gagnants recevant un pack de luxe Evangelion (Asuka, Rei ou Shinji, selon l’image), sous réserve de changement sans préavis, les nouvelles sur le Twitter officiel.</p><h4>2019-07-06｜Retour annoncé, du 29 juillet au 7 août</h4><p>Le retour a eu lieu du lundi 29 juillet 12h00 au mercredi 7 août 11h59 2019. Étape : <a href=\"/news/eva-6232/\">6 juillet 2019</a>.</p><h4>2019-03-08｜Première collaboration</h4><p>La première collaboration a eu lieu du vendredi 8 au vendredi 22 mars 2019, puis est revenue en juillet.</p>"
-  ],
-  "alt": [
-   "聯動復活主視覺，寫有「0729コラボ復活」",
-   "聯動復活主視覺，寫有「0729コラボ復活」",
-   "联动复活主视觉，写有“0729コラボ复活”",
-   "Collaboration revival key visual, 0729 collab revival",
-   "コラボ復活メインビジュアル「0729コラボ復活」",
-   "협업 부활 메인 비주얼 ‘0729 협업 부활’",
-   "Imagen de la vuelta de la colaboración, 0729",
-   "Visuel du retour de collaboration, 0729"
-  ],
-  "gal1": [
-   "「月之少年·薰」贈送圖",
-   "「月之少年·薰」贈送圖",
-   "“月之少年·薰”赠送图",
-   "Moon Boy Kaworu gift image",
-   "「月の少年・カヲル」プレゼント画像",
-   "‘달의 소년·카오루’ 증정 이미지",
-   "Imagen del regalo Kaworu, chico de la luna",
-   "Image du cadeau Kaworu, garçon de la lune"
-  ],
-  "gal2": [
-   "A 級「世界的終結」真嗣＆麗棋子圖",
-   "A 級「世界的終結」真嗣＆麗棋子圖",
-   "A 级“世界的终结”真嗣＆丽棋子图",
-   "A-rank End of the World Shinji and Rei piece image",
-   "A級「世界の終わり」シンジ＆レイ駒画像",
-   "A급 ‘세계의 끝’ 신지&레이 말 이미지",
-   "Pieza rango A «Fin del mundo» Shinji y Rei",
-   "Pièce rang A « Fin du monde » Shinji et Rei"
-  ],
-  "gal3": [
-   "薰演出場景「変わらないな、君は」",
-   "薰演出場景「変わらないな、君は」",
-   "薰演出场景“変わらないな、君は”",
-   "Kaworu presentation scene, You never change",
-   "カヲル演出シーン「変わらないな、君は」",
-   "카오루 연출 장면 ‘변하지 않네, 너는’",
-   "Escena de Kaworu, «No cambias»",
-   "Scène de Kaworu, « Tu ne changes pas »"
-  ],
-  "gal4": [
-   "麗演出場景「私が守るもの」",
-   "麗演出場景「私が守るもの」",
-   "丽演出场景“私が守るもの”",
-   "Rei presentation scene, What I protect",
-   "レイ演出シーン「私が守るもの」",
-   "레이 연출 장면 ‘내가 지키는 것’",
-   "Escena de Rei, «Lo que protejo»",
-   "Scène de Rei, « Ce que je protège »"
-  ],
-  "gal5": [
-   "Twitter 抽獎豪華商品包三款圖",
-   "Twitter 抽獎豪華商品包三款圖",
-   "Twitter 抽奖豪华商品包三款图",
-   "Twitter prize deluxe goods packs, three designs",
-   "Twitter抽選豪華グッズパック3種画像",
-   "Twitter 추첨 호화 상품 팩 3종 이미지",
-   "Packs de lujo del sorteo de Twitter, tres diseños",
-   "Packs de luxe du tirage Twitter, trois designs"
-  ]
- }
 }

@@ -1,83 +1,204 @@
 {
- "id": "eva-5201",
- "publishedAt": "2019-02-05",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/5201",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-02-05"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "WF2019 冬 EVA 攤位展出海洋堂模型並可體驗 EVA VR Evangelion Booth at WF2019 Winter with Kaiyodo Figures and VR WF2019冬にエヴァブース出展！海洋堂フィギュア展示＆エヴァンゲリオンVR体験も！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/5201",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 2 月 5 日",
-   "2019 年 2 月 5 日",
-   "2019 年 2 月 5 日",
-   "5 Feb 2019",
-   "2019年2月5日",
-   "2019년 2월 5일",
-   "5 feb 2019",
-   "5 févr. 2019"
+  "id": "eva-5201",
+  "publishedAt": "2019-02-05",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-02-10",
+    "end": "2019-02-10"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/5201",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-02-05"
+    }
   ],
-  "t": [
-   "WF2019 冬 EVA 攤位展出海洋堂模型並可體驗 EVA VR",
-   "WF2019 冬 EVA 攤位展出海洋堂模型並可體驗 EVA VR",
-   "WF2019 冬 EVA 摊位展出海洋堂模型并可体验 EVA VR",
-   "Evangelion Booth at WF2019 Winter with Kaiyodo Figures and VR",
-   "WF2019冬にエヴァブース出展！海洋堂フィギュア展示＆エヴァンゲリオンVR体験も！",
-   "WF2019 겨울 에바 부스, 카이요도 피겨 전시와 VR 체험",
-   "Stand Evangelion en WF2019 invierno con figuras Kaiyodo y VR",
-   "Stand Evangelion au WF2019 hiver avec figurines Kaiyodo et VR"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "2 月 10 日 Wonder Festival 2019 冬設 EVA 攤位，展出海洋堂等模型並免費體驗 EVA VR。",
-   "2 月 10 日 Wonder Festival 2019 冬設 EVA 攤位，展出海洋堂等模型並免費體驗 EVA VR。",
-   "2 月 10 日 Wonder Festival 2019 冬设 EVA 摊位，展出海洋堂等模型并免费体验 EVA VR。",
-   "The Evangelion booth at Wonder Festival 2019 Winter on 10 February showed figures and free EVA VR.",
-   "2月10日のワンダーフェスティバル2019冬にエヴァンゲリオンブースが出展し、フィギュア展示とVR無料体験が行われた。",
-   "2월 10일 원더 페스티벌 2019 겨울에 에반게리온 부스가 출전해 피겨 전시와 VR 무료 체험이 열렸다.",
-   "El stand Evangelion del Wonder Festival 2019 invierno, 10 de febrero, mostró figuras y VR gratis.",
-   "Stand Evangelion au Wonder Festival 2019 hiver, 10 février : figurines et VR gratuite."
+  "search": "ワンダーフェスティバル2019冬 Wonder Festival 2019 Winter 幕張メッセ 海洋堂 Kaiyodo リボルテック 8号機臨時戦闘形態 松村エヴァ 刀野薙 エヴァンゲリオンVR 魂の座 暴走 ほねほねゲリオン|cat.news",
+  "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-75ed0fe513becf9e38cebed17fca99a1.webp",
+  "link": "https://www.eva-info.jp/5201",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 2 月 5 日",
+      "2019 年 2 月 5 日",
+      "2019 年 2 月 5 日",
+      "5 Feb 2019",
+      "2019年2月5日",
+      "2019년 2월 5일",
+      "5 feb 2019",
+      "5 févr. 2019"
+    ],
+    "t": [
+      "WF2019 冬 EVA 攤位展出海洋堂模型並可體驗 EVA VR",
+      "WF2019 冬 EVA 攤位展出海洋堂模型並可體驗 EVA VR",
+      "WF2019 冬 EVA 摊位展出海洋堂模型并可体验 EVA VR",
+      "Evangelion Booth at WF2019 Winter with Kaiyodo Figures and VR",
+      "WF2019冬にエヴァブース出展！海洋堂フィギュア展示＆エヴァンゲリオンVR体験も！",
+      "WF2019 겨울 에바 부스, 카이요도 피겨 전시와 VR 체험",
+      "Stand Evangelion en WF2019 invierno con figuras Kaiyodo y VR",
+      "Stand Evangelion au WF2019 hiver avec figurines Kaiyodo et VR"
+    ],
+    "short": [
+      "2019 年 2 月 10 日（星期日）Wonder Festival 2019 冬設 EVA 攤位（3 號館 03-14），展出海洋堂等模型並免費體驗 EVA VR，入場費 2,500 日圓。",
+      "2019 年 2 月 10 日（星期日）Wonder Festival 2019 冬設 EVA 攤位（3 號館 03-14），展出海洋堂等模型並免費體驗 EVA VR，入場費 2,500 日圓。",
+      "2019 年 2 月 10 日（星期日）Wonder Festival 2019 冬设 EVA 摊位（3 号馆 03-14），展出海洋堂等模型并免费体验 EVA VR，入场费 2,500 日圆。",
+      "The Evangelion booth (Hall 3, 03-14) at Wonder Festival 2019 Winter on Sunday 10 February 2019 showed Kaiyodo and other figures with free Evangelion VR; admission ¥2,500.",
+      "2019年2月10日（日）ワンダーフェスティバル2019冬にエヴァンゲリオンブース（3ホール03-14）が出展し、海洋堂などのフィギュア展示とVR無料体験が行われた。入場料2,500円。",
+      "2019년 2월 10일(일) 원더 페스티벌 2019 겨울에 에반게리온 부스(3홀 03-14)가 출전해 카이요도 등 피겨 전시와 VR 무료 체험이 열렸다. 입장료 2,500엔.",
+      "El stand Evangelion (pabellón 3, 03-14) del Wonder Festival 2019 invierno, domingo 10 de febrero de 2019, mostró figuras de Kaiyodo y VR Evangelion gratis; entrada 2.500 yenes.",
+      "Le stand Evangelion (hall 3, 03-14) au Wonder Festival 2019 hiver, dimanche 10 février 2019, a montré des figurines Kaiyodo et la VR Evangelion gratuite ; entrée 2 500 yens."
+    ],
+    "full": [
+      "<h4>概要</h4><p>造型祭典「Wonder Festival 2019［冬］」（ワンダーフェスティバル2019[冬]）2019 年 2 月 10 日（星期日）10:00 至 17:00 於幕張展覽館（幕張メッセ）國際展示場 1 至 8 號館舉行（千葉縣千葉市美濱區中瀨 2-1，郵編 261-8550），EVANGELION 攤位設於 3 號館 03-14。入場費 2,500 日圓（入場券兼官方指南書，小學生或以下免費）；開場時優先入場的 Direct Pass 另售，持有人仍須另付入場費。</p><h4>詳情</h4><p>展品包括海洋堂 Revoltech「八號機臨時戰鬥形態（暫稱）」（出自《新・福音戰士劇場版》特報，價格未定，預定 2019 年 8 月發售，原型山口勝久）、松村忍親自修訂、高約 800mm 的「ART MASTER 3D 初號機『松村 EVA』」（198,000 日圓，2019 年 9 月發售，聚酯樹脂＋ABS＋PVC）、EVANGELION EVOLUTION「初號機 刀野薙 Ver.」（山下育人為《福音戰士與日本刀展》繪製的設計，世界首公開）、EVA GLOBAL 復刻 Alter「明日香 1/7 運動服 Ver.」、山下俊也×吉澤光正作 Flare 明日香 EVANGELION STORE 限定版、Our Treasure「明日香 Summer Queens」EVA STORE 限定版（1/8，預定 2019 年初夏，價格未定，PVC&ABS 半完成組裝套件及網購限定完成品，原型クラムジー零）、Bellfine 1/4「明日香測試用駕駛服 Ver.」EVA STORE 限定版開發樣本（倉本育馬造形，附商店限定不同表情臉部零件）及骨骨 EVA（ほねほねゲリオン）第 2 彈等。</p><h4>詳情</h4><p>VR 活動「福音戰士 VR The 魂之座：暴走」（エヴァンゲリオンVR The 魂の座：暴走）由 VR ZONE SHINJUKU 等地移設至幕張展覽館，當日限定免費體驗：以駕駛員身分乘初號機擊退使徒。當日體驗人數有限，混雜時可能需等候，詳情於攤位確認；攤位亦派發可在 VR ZONE SHINJUKU／OSAKA 及全國 Portal 使用的優惠券傳單。</p><h4>相關資訊</h4><p>同場其他廠商的 EVA 資訊見<a href=\"/news/evangelion-news-for-wonder-festival-2019-winter/\">Wonder Festival 2019 冬相關資訊記錄</a>。來源：<a href=\"https://www.eva-info.jp/5201\">EVA INFO</a>（2019 年 2 月 5 日公佈）。</p>",
+      "<h4>概要</h4><p>造型祭典「Wonder Festival 2019［冬］」（ワンダーフェスティバル2019[冬]）2019 年 2 月 10 日（星期日）10:00 至 17:00 於幕張展覽館（幕張メッセ）國際展示場 1 至 8 號館舉行（千葉縣千葉市美濱區中瀨 2-1，郵編 261-8550），EVANGELION 攤位設於 3 號館 03-14。入場費 2,500 日圓（入場券兼官方指南書，小學生或以下免費）；開場時優先入場的 Direct Pass 另售，持有人仍須另付入場費。</p><h4>詳情</h4><p>展品包括海洋堂 Revoltech「八號機臨時戰鬥形態（暫稱）」（出自《新・福音戰士劇場版》特報，價格未定，預定 2019 年 8 月發售，原型山口勝久）、松村忍親自修訂、高約 800mm 的「ART MASTER 3D 初號機『松村 EVA』」（198,000 日圓，2019 年 9 月發售，聚酯樹脂＋ABS＋PVC）、EVANGELION EVOLUTION「初號機 刀野薙 Ver.」（山下育人為《福音戰士與日本刀展》繪製的設計，世界首公開）、EVA GLOBAL 復刻 Alter「明日香 1/7 運動服 Ver.」、山下俊也×吉澤光正作 Flare 明日香 EVANGELION STORE 限定版、Our Treasure「明日香 Summer Queens」EVA STORE 限定版（1/8，預定 2019 年初夏，價格未定，PVC&ABS 半完成組裝套件及網購限定完成品，原型クラムジー零）、Bellfine 1/4「明日香測試用駕駛服 Ver.」EVA STORE 限定版開發樣本（倉本育馬造形，附商店限定不同表情臉部零件）及骨骨 EVA（ほねほねゲリオン）第 2 彈等。</p><h4>詳情</h4><p>VR 活動「福音戰士 VR The 魂之座：暴走」（エヴァンゲリオンVR The 魂の座：暴走）由 VR ZONE SHINJUKU 等地移設至幕張展覽館，當日限定免費體驗：以駕駛員身分乘初號機擊退使徒。當日體驗人數有限，混雜時可能需等候，詳情於攤位確認；攤位亦派發可在 VR ZONE SHINJUKU／OSAKA 及全國 Portal 使用的優惠券傳單。</p><h4>相關資訊</h4><p>同場其他廠商的 EVA 資訊見<a href=\"/news/evangelion-news-for-wonder-festival-2019-winter/\">Wonder Festival 2019 冬相關資訊記錄</a>。來源：<a href=\"https://www.eva-info.jp/5201\">EVA INFO</a>（2019 年 2 月 5 日公佈）。</p>",
+      "<h4>概要</h4><p>造型祭典“Wonder Festival 2019［冬］”（ワンダーフェスティバル2019[冬]）2019 年 2 月 10 日（星期日）10:00 至 17:00 于幕张展览馆（幕张メッセ）国际展示场 1 至 8 号馆举行（千叶县千叶市美滨区中濑 2-1，邮编 261-8550），EVANGELION 摊位设于 3 号馆 03-14。入场费 2,500 日圆（入场券兼官方指南书，小学生或以下免费）；开场时优先入场的 Direct Pass 另售，持有人仍须另付入场费。</p><h4>详情</h4><p>展品包括海洋堂 Revoltech“八号机临时战斗形态（暂称）”（出自《新・福音战士剧场版》特报，价格未定，预定 2019 年 8 月发售，原型山口胜久）、松村忍亲自修订、高约 800mm 的“ART MASTER 3D 初号机『松村 EVA』”（198,000 日圆，2019 年 9 月发售，聚酯树脂＋ABS＋PVC）、EVANGELION EVOLUTION“初号机 刀野薙 Ver.”（山下育人为《福音战士与日本刀展》绘制的设计，世界首公开）、EVA GLOBAL 复刻 Alter“明日香 1/7 运动服 Ver.”、山下俊也×吉泽光正作 Flare 明日香 EVANGELION STORE 限定版、Our Treasure“明日香 Summer Queens”EVA STORE 限定版（1/8，预定 2019 年初夏，价格未定，PVC&ABS 半完成组装套件及网购限定完成品，原型クラムジー零）、Bellfine 1/4“明日香测试用驾驶服 Ver.”EVA STORE 限定版开发样本（仓本育马造形，附商店限定不同表情脸部零件）及骨骨 EVA（ほねほねゲリオン）第 2 弹等。</p><h4>详情</h4><p>VR 活动“福音战士 VR The 魂之座：暴走”（エヴァンゲリオンVR The 魂の座：暴走）由 VR ZONE SHINJUKU 等地移设至幕张展览馆，当日限定免费体验：以驾驶员身分乘初号机击退使徒。当日体验人数有限，混杂时可能需等候，详情于摊位确认；摊位亦派发可在 VR ZONE SHINJUKU／OSAKA 及全国 Portal 使用的优惠券传单。</p><h4>相关信息</h4><p>同场其他厂商的 EVA 资讯见<a href=\"/news/evangelion-news-for-wonder-festival-2019-winter/\">Wonder Festival 2019 冬相关资讯记录</a>。来源：<a href=\"https://www.eva-info.jp/5201\">EVA INFO</a>（2019 年 2 月 5 日公布）。</p>",
+      "<h4>Overview</h4><p>Wonder Festival 2019 Winter was held Sunday 10 February 2019, 10:00–17:00, at Makuhari Messe International Exhibition Halls 1–8 (2-1 Nakase, Mihama-ku, Chiba, 261-8550), with the Evangelion booth in Hall 3, 03-14. Admission was ¥2,500 (ticket doubling as official guidebook; elementary school age and under free); a Direct Pass for priority entry at opening was sold separately and still required admission.</p><h4>Details</h4><p>Exhibits included Kaiyodo's Revoltech Evangelion Unit-08 Provisional Combat Form (tentative name, from the Shin Evangelion teaser; price undecided, due August 2019, sculpted by Katsuhisa Yamaguchi), the roughly 800mm ART MASTER 3D Unit-01 'Matsumura EVA' refined by Shinobu Matsumura himself (¥198,000, September 2019, polyresin+ABS+PVC), Evangelion Evolution Unit-01 Natayanagi Ver. (Ikuto Yamashita design drawn for the Evangelion and Japanese Swords exhibition, world premiere), EVA GLOBAL's reissued Alter Asuka 1/7 Jersey Ver., Flare's Shunya Yamashita × Mitsumasa Yoshizawa Asuka Evangelion Store limited edition, Our Treasure's Asuka Summer Queens Evangelion Store limited edition (1/8, early summer 2019, price undecided, PVC&ABS semi-finished kit and mail-order finished figure, sculpted by Clumsy Zero), Bellfine's 1/4 Asuka Test Plugsuit Ver. Evangelion Store limited development sample (sculpted by Ikuma Kuramoto, with store-limited alternate face part), and Honehone Evangelion vol.2.</p><h4>Details</h4><p>The VR activity Evangelion VR The Throne of Souls: Berserk was moved from VR ZONE Shinjuku and elsewhere to Makuhari Messe for a one-day free trial piloting Unit-01 against an Angel. Places were limited and waiting was possible when crowded; details were at the booth, which also handed out coupon flyers for VR ZONE Shinjuku/Osaka and Portals nationwide.</p><h4>Related</h4><p>Other makers' Evangelion items at the same festival are in <a href=\"/news/evangelion-news-for-wonder-festival-2019-winter/\">the Wonder Festival 2019 Winter news record</a>. Source: <a href=\"https://www.eva-info.jp/5201\">EVA INFO</a> (announced 5 February 2019).</p>",
+      "<h4>概要</h4><p>ワンダーフェスティバル2019［冬］は2019年2月10日（日）10時〜17時に幕張メッセ国際展示場1〜8ホール（千葉県千葉市美浜区中瀬2-1、〒261-8550）で開催され、エヴァンゲリオンブースは3ホール03-14だった。入場料2,500円（入場チケット兼公式ガイドブック、小学生以下無料）。開場時に優先入場できるダイレクトパスは別売で、保持者も別途入場料が必要だった。</p><h4>詳細</h4><p>展示は海洋堂リボルテック「エヴァンゲリオン8号機臨時戦闘形態（仮）」（『シン・エヴァンゲリオン劇場版』特報登場、価格未定、2019年8月発売予定、原型・山口勝久）、松村しのぶ自身がリファインした全高約800mm「ART MASTER 3Dエヴァンゲリオン初号機“松村エヴァ”」（198,000円、2019年9月発売、ポリレジン+ABS+PVC）、EVANGELION EVOLUTION「エヴァンゲリオン初号機 刀野薙バージョン」（『ヱヴァンゲリヲンと日本刀展』のために山下いくとが描き起こしたデザイン、世界初公開）、EVA GLOBAL復刻アルター「式波・アスカ・ラングレー1/7ジャージVer.」、山下しゅんや×吉沢光正作フレアのアスカEVANGELION STORE限定版、アワートレジャー「式波・アスカ・ラングレー【Summer Queens】」エヴァストア限定版（1/8、2019年初夏予定、価格未定、PVC&ABS製半完成品キット及び通販限定完成品、原型・クラムジー零）、ベルファイン1/4「式波・アスカ・ラングレー テスト用プラグスーツVer.」エヴァストア限定版の開発サンプル（倉本育馬造形、ストア限定の異なる表情フェイスパーツ付き）、ほねほねゲリオン第2弾などだった。</p><h4>詳細</h4><p>「エヴァンゲリオンVR The 魂の座：暴走」はVR ZONE SHINJUKUなどから幕張メッセに移設され、当日限定で無料体験できた。パイロットとして初号機に乗り使徒を撃退する内容で、当日体験人数に制限があり混雑時は待ち時間が発生した。ブースではVR ZONE SHINJUKU/OSAKA・全国Portalで使えるクーポン券付きチラシも配布された。</p><h4>関連情報</h4><p>同会場の他メーカー情報は<a href=\"/news/evangelion-news-for-wonder-festival-2019-winter/\">ワンダーフェスティバル2019冬関連情報の記録</a>を参照。出典：<a href=\"https://www.eva-info.jp/5201\">EVA INFO</a>（2019年2月5日発表）。</p>",
+      "<h4>개요</h4><p>원더 페스티벌 2019[겨울]은 2019년 2월 10일(일) 10시~17시 마쿠하리 멧세 국제전시장 1~8홀(지바현 지바시 미하마구 나카세 2-1, 261-8550)에서 열렸고 에반게리온 부스는 3홀 03-14였다. 입장료 2,500엔(입장권 겸 공식 가이드북, 초등학생 이하 무료). 개장 시 우선 입장 다이렉트 패스는 별도 판매됐고 소지자도 입장료가 필요했다.</p><h4>상세</h4><p>전시는 카이요도 리볼텍 「에반게리온 8호기 임시전투형태(가칭)」(『신 에반게리온 극장판』 특보 등장, 가격 미정, 2019년 8월 발매 예정, 원형 야마구치 카츠히사), 마츠무라 시노부가 직접 다듬은 전고 약 800mm 「ART MASTER 3D 초호기 '마츠무라 에바'」(198,000엔, 2019년 9월, 폴리레진+ABS+PVC), EVANGELION EVOLUTION 「초호기 나타야나기 Ver.」(『에반게리온과 일본도전』을 위해 야마시타 이쿠토가 그린 디자인, 세계 최초 공개), EVA GLOBAL 복각 알터 「시키나미 아스카 랑그레이 1/7 저지 Ver.」, 야마시타 슌야×요시자와 미츠마사 플레어 아스카 EVANGELION STORE 한정판, 아워 트레저 「아스카 Summer Queens」 에바스토어 한정판(1/8, 2019년 초여름 예정, 가격 미정, PVC&ABS 반완성 키트 및 통신판매 한정 완성품, 원형 클럼지 제로), 벨파인 1/4 「아스카 테스트용 플러그슈트 Ver.」 에바스토어 한정 개발 샘플(쿠라모토 이쿠마 조형, 스토어 한정 다른 표정 페이스 파츠), 호네호네게리온 제2탄 등이었다.</p><h4>상세</h4><p>「에반게리온 VR The 혼의 자리: 폭주」는 VR ZONE 신주쿠 등에서 마쿠하리 멧세로 옮겨져 당일 한정 무료 체험이 가능했다. 파일럿으로 초호기에 타 사도를 격퇴하는 내용으로 인원 제한이 있었고 혼잡 시 대기가 있었다. 부스에서는 VR ZONE 신주쿠/오사카·전국 Portal 쿠폰 전단도 배포됐다.</p><h4>관련 정보</h4><p>같은 행사 다른 메이커 정보는 <a href=\"/news/evangelion-news-for-wonder-festival-2019-winter/\">원더 페스티벌 2019 겨울 관련 정보 기록</a> 참조. 출처: <a href=\"https://www.eva-info.jp/5201\">EVA INFO</a>(2019년 2월 5일 발표).</p>",
+      "<h4>Resumen</h4><p>Wonder Festival 2019 invierno se celebró el domingo 10 de febrero de 2019, 10:00–17:00, en los pabellones 1–8 de Makuhari Messe (2-1 Nakase, Mihama-ku, Chiba, 261-8550), con el stand Evangelion en el pabellón 3, 03-14. Entrada 2.500 yenes (entrada y guía oficial; primaria o menos gratis); el Direct Pass de acceso prioritario se vendía aparte y aun así requería entrada.</p><h4>Detalles</h4><p>Exhibiciones: Revoltech Unidad-08 Forma de Combate Provisional de Kaiyodo (nombre provisional, del avance de Shin Evangelion; precio sin decidir, agosto 2019, escultura de Katsuhisa Yamaguchi), ART MASTER 3D Unidad-01 «Matsumura EVA» de unos 800 mm refinada por Shinobu Matsumura (198.000 yenes, septiembre 2019, polirresina+ABS+PVC), Evangelion Evolution Unidad-01 Natayanagi Ver. (diseño de Ikuto Yamashita para la exposición de espadas japonesas, estreno mundial), reedición EVA GLOBAL de Asuka 1/7 Jersey Ver. de Alter, Asuka edición limitada Evangelion Store de Flare (Shunya Yamashita × Mitsumasa Yoshizawa), Asuka Summer Queens edición limitada de Our Treasure (1/8, principios de verano 2019, precio sin decidir, kit PVC&ABS y figura terminada por correo, Clumsy Zero), muestra de desarrollo Bellfine 1/4 Asuka Test Plugsuit Ver. limitada (Ikuma Kuramoto, rostro alternativo limitado) y Honehone Evangelion vol.2.</p><h4>Detalles</h4><p>Evangelion VR The Throne of Souls: Berserk se trasladó desde VR ZONE Shinjuku a Makuhari Messe para prueba gratuita de un día pilotando la Unidad-01 contra un Ángel. Plazas limitadas y posible espera; el stand repartía cupones para VR ZONE Shinjuku/Osaka y Portals de todo el país.</p><h4>Relacionado</h4><p>Otros fabricantes en <a href=\"/news/evangelion-news-for-wonder-festival-2019-winter/\">el registro de novedades del Wonder Festival 2019 invierno</a>. Fuente: <a href=\"https://www.eva-info.jp/5201\">EVA INFO</a> (anunciado el 5 de febrero de 2019).</p>",
+      "<h4>Aperçu</h4><p>Wonder Festival 2019 hiver a eu lieu le dimanche 10 février 2019, 10 h–17 h, aux halls 1–8 de Makuhari Messe (2-1 Nakase, Mihama-ku, Chiba, 261-8550), stand Evangelion au hall 3, 03-14. Entrée 2 500 yens (billet et guide officiel ; primaire et moins gratuit) ; le Direct Pass prioritaire était vendu séparément et exigeait quand même l'entrée.</p><h4>Détails</h4><p>Expositions : Revoltech Unité-08 Forme de Combat Provisoire de Kaiyodo (nom provisoire, du teaser Shin Evangelion ; prix indécis, août 2019, sculpture Katsuhisa Yamaguchi), ART MASTER 3D Unité-01 « Matsumura EVA » d'environ 800 mm affinée par Shinobu Matsumura (198 000 yens, septembre 2019, polyrésine+ABS+PVC), Evangelion Evolution Unité-01 Natayanagi Ver. (design d'Ikuto Yamashita pour l'exposition des sabres japonais, première mondiale), réédition EVA GLOBAL Asuka 1/7 Jersey Ver. d'Alter, Asuka édition limitée Evangelion Store de Flare (Shunya Yamashita × Mitsumasa Yoshizawa), Asuka Summer Queens édition limitée d'Our Treasure (1/8, début d'été 2019, prix indécis, kit PVC&ABS et figurine finie par correspondance, Clumsy Zero), échantillon de développement Bellfine 1/4 Asuka Test Plugsuit Ver. limitée (Ikuma Kuramoto, visage alternatif limité) et Honehone Evangelion vol.2.</p><h4>Détails</h4><p>Evangelion VR The Throne of Souls : Berserk a été déplacé de VR ZONE Shinjuku à Makuhari Messe pour un essai gratuit d'un jour aux commandes de l'Unité-01 contre un Ange. Places limitées, attente possible ; le stand distribuait des coupons VR ZONE Shinjuku/Osaka et Portals nationaux.</p><h4>Liens</h4><p>Autres fabricants dans <a href=\"/news/evangelion-news-for-wonder-festival-2019-winter/\">l'enregistrement des infos Wonder Festival 2019 hiver</a>. Source : <a href=\"https://www.eva-info.jp/5201\">EVA INFO</a> (annoncé le 5 février 2019).</p>"
+    ],
+    "d": [
+      "2019 年 2 月 10 日（星期日）Wonder Festival 2019 冬設 EVA 攤位（3 號館 03-14），展出海洋堂等模型並免費體驗 EVA VR，入場費 2,500 日圓。",
+      "2019 年 2 月 10 日（星期日）Wonder Festival 2019 冬設 EVA 攤位（3 號館 03-14），展出海洋堂等模型並免費體驗 EVA VR，入場費 2,500 日圓。",
+      "2019 年 2 月 10 日（星期日）Wonder Festival 2019 冬设 EVA 摊位（3 号馆 03-14），展出海洋堂等模型并免费体验 EVA VR，入场费 2,500 日圆。",
+      "The Evangelion booth (Hall 3, 03-14) at Wonder Festival 2019 Winter on Sunday 10 February 2019 showed Kaiyodo and other figures with free Evangelion VR; admission ¥2,500.",
+      "2019年2月10日（日）ワンダーフェスティバル2019冬にエヴァンゲリオンブース（3ホール03-14）が出展し、海洋堂などのフィギュア展示とVR無料体験が行われた。入場料2,500円。",
+      "2019년 2월 10일(일) 원더 페스티벌 2019 겨울에 에반게리온 부스(3홀 03-14)가 출전해 카이요도 등 피겨 전시와 VR 무료 체험이 열렸다. 입장료 2,500엔.",
+      "El stand Evangelion (pabellón 3, 03-14) del Wonder Festival 2019 invierno, domingo 10 de febrero de 2019, mostró figuras de Kaiyodo y VR Evangelion gratis; entrada 2.500 yenes.",
+      "Le stand Evangelion (hall 3, 03-14) au Wonder Festival 2019 hiver, dimanche 10 février 2019, a montré des figurines Kaiyodo et la VR Evangelion gratuite ; entrée 2 500 yens."
+    ],
+    "p1": [
+      "舉行：2019-02-10（星期日）10:00–17:00 幕張展覽館",
+      "舉行：2019-02-10（星期日）10:00–17:00 幕張展覽館",
+      "举行：2019-02-10（星期日）10:00–17:00 幕张展览馆",
+      "Held: Sun 10 Feb 2019, 10:00–17:00, Makuhari Messe",
+      "開催：2019-02-10（日）10時〜17時 幕張メッセ",
+      "개최: 2019-02-10(일) 10시~17시 마쿠하리 멧세",
+      "Celebrado: dom. 10 feb 2019, 10:00–17:00, Makuhari Messe",
+      "Tenu : dim. 10 févr. 2019, 10 h–17 h, Makuhari Messe"
+    ],
+    "p2": [
+      "EVA 攤位 3 號館 03-14，入場費 2,500 日圓",
+      "EVA 攤位 3 號館 03-14，入場費 2,500 日圓",
+      "EVA 摊位 3 号馆 03-14，入场费 2,500 日圆",
+      "Evangelion booth Hall 3 03-14, admission ¥2,500",
+      "エヴァブース3ホール03-14、入場料2,500円",
+      "에바 부스 3홀 03-14, 입장료 2,500엔",
+      "Stand Evangelion pabellón 3 03-14, entrada 2.500 yenes",
+      "Stand Evangelion hall 3 03-14, entrée 2 500 yens"
+    ],
+    "gal1": [
+      "ART MASTER 3D 初號機「松村 EVA」展品相",
+      "ART MASTER 3D 初號機「松村 EVA」展品相",
+      "ART MASTER 3D 初号机“松村 EVA”展品相",
+      "ART MASTER 3D Unit-01 Matsumura EVA exhibit photo",
+      "ART MASTER 3D初号機「松村エヴァ」展示写真",
+      "ART MASTER 3D 초호기 '마츠무라 에바' 전시 사진",
+      "Foto de la Unidad-01 ART MASTER 3D Matsumura EVA",
+      "Photo de l'Unité-01 ART MASTER 3D Matsumura EVA"
+    ],
+    "gal2": [
+      "Flare 山下俊也×吉澤光正明日香 EVANGELION STORE 限定版",
+      "Flare 山下俊也×吉澤光正明日香 EVANGELION STORE 限定版",
+      "Flare 山下俊也×吉泽光正明日香 EVANGELION STORE 限定版",
+      "Flare Shunya Yamashita × Mitsumasa Yoshizawa Asuka, Evangelion Store limited edition",
+      "フレア山下しゅんや×吉沢光正アスカ、EVANGELION STORE限定版",
+      "플레어 야마시타 슌야×요시자와 미츠마사 아스카, EVANGELION STORE 한정판",
+      "Asuka Flare Yamashita × Yoshizawa, edición limitada Evangelion Store",
+      "Asuka Flare Yamashita × Yoshizawa, édition limitée Evangelion Store"
+    ],
+    "gal3": [
+      "EVA GLOBAL 復刻 Alter 明日香 1/7 運動服 Ver.",
+      "EVA GLOBAL 復刻 Alter 明日香 1/7 運動服 Ver.",
+      "EVA GLOBAL 复刻 Alter 明日香 1/7 运动服 Ver.",
+      "EVA GLOBAL reissue Alter Asuka 1/7 Jersey Ver.",
+      "EVA GLOBAL復刻アルター式波・アスカ・ラングレー1/7ジャージVer.",
+      "EVA GLOBAL 복각 알터 아스카 1/7 저지 Ver.",
+      "Reedición EVA GLOBAL Asuka 1/7 Jersey Ver. de Alter",
+      "Réédition EVA GLOBAL Asuka 1/7 Jersey Ver. d'Alter"
+    ],
+    "gal4": [
+      "Bellfine 明日香測試用駕駛服 Ver. 模型",
+      "Bellfine 明日香測試用駕駛服 Ver. 模型",
+      "Bellfine 明日香测试用驾驶服 Ver. 模型",
+      "Bellfine Asuka Test Plugsuit Ver. figure",
+      "ベルファイン式波・アスカ・ラングレー テスト用プラグスーツVer.",
+      "벨파인 아스카 테스트용 플러그슈트 Ver. 피겨",
+      "Figura Bellfine Asuka Test Plugsuit Ver.",
+      "Figurine Bellfine Asuka Test Plugsuit Ver."
+    ],
+    "gal5": [
+      "骨骨 EVA 第 2 彈主視覺",
+      "骨骨 EVA 第 2 彈主視覺",
+      "骨骨 EVA 第 2 弹主视觉",
+      "Honehone Evangelion vol.2 key visual",
+      "ほねほねゲリオン第2弾キービジュアル",
+      "호네호네게리온 제2탄 키 비주얼",
+      "Imagen principal Honehone Evangelion vol.2",
+      "Visuel Honehone Evangelion vol.2"
+    ],
+    "gal6": [
+      "EVA VR「魂之座：暴走」Wonder Festival 免費體驗海報",
+      "EVA VR「魂之座：暴走」Wonder Festival 免費體驗海報",
+      "EVA VR“魂之座：暴走”Wonder Festival 免费体验海报",
+      "Evangelion VR Throne of Souls: Berserk free trial poster at Wonder Festival",
+      "エヴァンゲリオンVR「魂の座：暴走」無料体験ポスター",
+      "에반게리온 VR '혼의 자리: 폭주' 무료 체험 포스터",
+      "Póster de prueba gratuita Evangelion VR Throne of Souls: Berserk",
+      "Affiche d'essai gratuit Evangelion VR Throne of Souls : Berserk"
+    ],
+    "gal7": [
+      "參加者戴 VR 頭盔坐在駕駛艙體驗 EVA VR",
+      "參加者戴 VR 頭盔坐在駕駛艙體驗 EVA VR",
+      "参加者戴 VR 头盔坐在驾驶舱体验 EVA VR",
+      "Participant in VR headset seated in the entry-plug cockpit trying Evangelion VR",
+      "VRヘッドセットでコックピットに座る体験者",
+      "VR 헤드셋을 쓰고 콕핏에 앉은 체험자",
+      "Participante con casco VR en la cabina probando Evangelion VR",
+      "Participante casque VR dans le cockpit essayant Evangelion VR"
+    ]
+  },
+  "related": [
+    "news:eva-5165"
   ],
-  "full": [
-   "<h4>概要</h4><p>2 月 10 日 Wonder Festival 2019 冬設 EVA 攤位，展出海洋堂等模型並免費體驗 EVA VR。</p><h4>詳情</h4><p>展品包括 Revoltech 八號機臨時戰鬥形態（暫稱）、高約 800mm ART MASTER 3D 初號機「松村 EVA」、初號機刀野薙 Ver. 世界首公開、EVA GLOBAL 復刻明日香 1/7 運動服 Ver.、Flare 明日香 EVA STORE 限定版及骨骨 EVA 第 2 彈等。VR「福音戰士 VR The 魂之座：暴走」由 VR ZONE 移設免費體驗，名額有限。活動 10:00 至 17:00 於幕張展覽館，入場 2,500 日圓，小學生以下免費，EVA 攤位在 3 號館 03-14。</p>",
-   "<h4>概要</h4><p>2 月 10 日 Wonder Festival 2019 冬設 EVA 攤位，展出海洋堂等模型並免費體驗 EVA VR。</p><h4>詳情</h4><p>展品包括 Revoltech 八號機臨時戰鬥形態（暫稱）、高約 800mm ART MASTER 3D 初號機「松村 EVA」、初號機刀野薙 Ver. 世界首公開、EVA GLOBAL 復刻明日香 1/7 運動服 Ver.、Flare 明日香 EVA STORE 限定版同骨骨 EVA 第 2 彈等。VR「福音戰士 VR The 魂之座：暴走」由 VR ZONE 移設免費體驗，名額有限。活動 10:00 至 17:00 喺幕張展覽館，入場 2,500 日圓，小學生以下免費，EVA 攤位喺 3 號館 03-14。</p>",
-   "<h4>概要</h4><p>2 月 10 日 Wonder Festival 2019 冬设 EVA 摊位，展出海洋堂等模型并免费体验 EVA VR。</p><h4>详情</h4><p>展品包括 Revoltech 八号机临时战斗形态（暂称）、高约 800mm ART MASTER 3D 初号机「松村 EVA」、初号机刀野薙 Ver. 世界首公开、EVA GLOBAL 复刻明日香 1/7 运动服 Ver.、Flare 明日香 EVA STORE 限定版及骨骨 EVA 第 2 弹等。VR「福音战士 VR The 魂之座：暴走」由 VR ZONE 移设免费体验，名额有限。活动 10:00 至 17:00 于幕张展览馆，入场 2,500 日元，小学生以下免费，EVA 摊位在 3 号馆 03-14。</p>",
-   "<h4>Overview</h4><p>The Evangelion booth at Wonder Festival 2019 Winter on 10 February showed figures and free EVA VR.</p><h4>Details</h4><p>Exhibits included Revoltech Unit-08 Provisional Combat Form, the roughly 800mm ART MASTER 3D Unit-01 Matsumura Eva, the world premiere of Unit-01 Natayanagi version, EVA GLOBAL's Asuka 1/7 Jersey reissue, Flare's store-exclusive Asuka and Honehone Eva series 2. Evangelion VR: The Throne of Souls – Berserk moved from VR ZONE for limited free trials. The event ran 10:00–17:00 at Makuhari Messe, admission ¥2,500, elementary pupils and under free; booth 3-03-14.</p>",
-   "<h4>概要</h4><p>2月10日のワンダーフェスティバル2019冬にエヴァンゲリオンブースが出展し、フィギュア展示とVR無料体験が行われた。</p><h4>詳細</h4><p>リボルテック8号機臨時戦闘形態（仮）、全高約800mmのART MASTER 3D初号機“松村エヴァ”、初号機刀野薙バージョンの世界初公開、EVA GLOBAL復刻アスカ1/7ジャージVer.、フレアのアスカEVAストア限定版、ほねほねゲリオン第2弾などを展示。「エヴァンゲリオンVR The 魂の座：暴走」をVR ZONEから移設し無料体験を実施、人数制限あり。10時～17時、幕張メッセ、入場2,500円、小学生以下無料、ブースは3ホール03-14。</p>",
-   "<h4>개요</h4><p>2월 10일 원더 페스티벌 2019 겨울에 에반게리온 부스가 출전해 피겨 전시와 VR 무료 체험이 열렸다.</p><h4>상세</h4><p>리볼텍 8호기 임시전투형태(가칭), 높이 약 800mm ART MASTER 3D 초호기 '마츠무라 에바', 초호기 나타야나기 버전 세계 첫 공개, EVA GLOBAL 복각 아스카 1/7 저지 Ver., 플레어 아스카 스토어 한정판, 호네호네게리온 2탄 등을 전시했다. 「에반게리온 VR The 혼의 자리: 폭주」를 VR ZONE에서 옮겨 무료 체험을 실시했으며 인원 제한이 있었다. 10시~17시 마쿠하리 멧세, 입장 2,500엔, 초등학생 이하 무료, 부스는 3홀 03-14.</p>",
-   "<h4>Resumen</h4><p>El stand Evangelion del Wonder Festival 2019 invierno, 10 de febrero, mostró figuras y VR gratis.</p><h4>Detalles</h4><p>Se expusieron Revoltech Unidad-08 forma provisional, ART MASTER 3D Unidad-01 Matsumura Eva de unos 800 mm, estreno mundial de Unidad-01 Natayanagi, reedición EVA GLOBAL de Asuka 1/7 Jersey, Asuka exclusiva de Flare y Honehone Eva serie 2. Evangelion VR: The Throne of Souls – Berserk llegó de VR ZONE con pruebas gratuitas limitadas. De 10:00 a 17:00 en Makuhari Messe, entrada 2.500 yenes, niños de primaria gratis; stand 3-03-14.</p>",
-   "<h4>Aperçu</h4><p>Stand Evangelion au Wonder Festival 2019 hiver, 10 février : figurines et VR gratuite.</p><h4>Détails</h4><p>Exposés : Revoltech Unité-08 forme provisoire, ART MASTER 3D Unité-01 Matsumura Eva d'environ 800 mm, première mondiale de l'Unité-01 Natayanagi, réédition EVA GLOBAL Asuka 1/7 Jersey, Asuka exclusive Flare et Honehone Eva série 2. Evangelion VR: The Throne of Souls – Berserk, venu de VR ZONE, en essai gratuit limité. De 10 h à 17 h à Makuhari Messe, entrée 2 500 yens, écoliers gratuits ; stand 3-03-14.</p>"
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fd4706e539aba7fa89945593b4132d89.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-beaff3273a3d0d02a14ed5d2930d57d8.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c1bd431ac702f36d88228ff40b94399b.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3d2ebf86a5442274e2201f169e42c5de.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-54aa4197ea261c3b5f5aea02e1f2e2fc.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f339c8353761e0e8d4682ea094694a96.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-28a7654b4a9dc4060186c5816ac5e4a8.webp",
+      "altKey": "gal7"
+    }
   ],
-  "d": [
-   "2 月 10 日 Wonder Festival 2019 冬設 EVA 攤位，展出海洋堂等模型並免費體驗 EVA VR。",
-   "2 月 10 日 Wonder Festival 2019 冬設 EVA 攤位，展出海洋堂等模型並免費體驗 EVA VR。",
-   "2 月 10 日 Wonder Festival 2019 冬设 EVA 摊位，展出海洋堂等模型并免费体验 EVA VR。",
-   "The Evangelion booth at Wonder Festival 2019 Winter on 10 February showed figures and free EVA VR.",
-   "2月10日のワンダーフェスティバル2019冬にエヴァンゲリオンブースが出展し、フィギュア展示とVR無料体験が行われた。",
-   "2월 10일 원더 페스티벌 2019 겨울에 에반게리온 부스가 출전해 피겨 전시와 VR 무료 체험이 열렸다.",
-   "El stand Evangelion del Wonder Festival 2019 invierno, 10 de febrero, mostró figuras y VR gratis.",
-   "Stand Evangelion au Wonder Festival 2019 hiver, 10 février : figurines et VR gratuite."
-  ],
-  "p1": [
-   "日期／期間：2019-02-05",
-   "日期／期間：2019-02-05",
-   "日期／期间：2019-02-05",
-   "Date / Period: 2019-02-05",
-   "日付・期間：2019-02-05",
-   "날짜·기간：2019-02-05",
-   "Fecha / periodo: 2019-02-05",
-   "Date / période: 2019-02-05"
-  ]
- }
+  "coverage": {
+    "sourceImages": 8,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-28"
 }

@@ -1,83 +1,288 @@
 {
- "id": "eva-5165",
- "publishedAt": "2019-02-05",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/5165",
-   "label": "EVA INFO JP",
-   "publishedAt": "2019-02-05"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "Wonder Festival 2019 冬《福音戰士》相關資訊公開 Evangelion News for Wonder Festival 2019 Winter ワンダーフェスティバル2019冬開催！！エヴァンゲリオン関連情報公開！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/5165",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2019 年 2 月 5 日",
-   "2019 年 2 月 5 日",
-   "2019 年 2 月 5 日",
-   "5 Feb 2019",
-   "2019年2月5日",
-   "2019년 2월 5일",
-   "5 feb 2019",
-   "5 févr. 2019"
+  "id": "eva-5165",
+  "publishedAt": "2019-02-05",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-02-10",
+    "end": "2019-02-10"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/5165",
+      "label": "EVA INFO JP",
+      "publishedAt": "2019-02-05"
+    }
   ],
-  "t": [
-   "Wonder Festival 2019 冬《福音戰士》相關資訊公開",
-   "Wonder Festival 2019 冬《福音戰士》相關資訊公開",
-   "Wonder Festival 2019 冬《福音战士》相关资讯公开",
-   "Evangelion News for Wonder Festival 2019 Winter",
-   "ワンダーフェスティバル2019冬開催！！エヴァンゲリオン関連情報公開！",
-   "원더 페스티벌 2019 겨울 에반게리온 정보 공개",
-   "Novedades Evangelion para Wonder Festival 2019 invierno",
-   "Infos Evangelion pour le Wonder Festival 2019 hiver"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "2 月 10 日幕張展覽館 Wonder Festival 2019 冬公開多家廠商《福音戰士》模型資訊。",
-   "2 月 10 日幕張展覽館 Wonder Festival 2019 冬公開多家廠商《福音戰士》模型資訊。",
-   "2 月 10 日幕张展览馆 Wonder Festival 2019 冬公开多家厂商《福音战士》模型资讯。",
-   "Wonder Festival 2019 Winter, 10 February at Makuhari Messe, revealed many Evangelion figures.",
-   "2月10日幕張メッセ開催のワンダーフェスティバル2019冬に向け、多数メーカーのエヴァンゲリオン関連情報が公開された。",
-   "2월 10일 마쿠하리 멧세 원더 페스티벌 2019 겨울을 앞두고 다수 메이커의 에반게리온 정보가 공개됐다.",
-   "Wonder Festival 2019 invierno, 10 de febrero en Makuhari Messe: muchas figuras Evangelion.",
-   "Wonder Festival 2019 hiver, 10 février à Makuhari Messe : nombreuses figurines Evangelion."
+  "search": "ワンダーフェスティバル2019冬 Wonder Festival 幕張メッセ 海洋堂 メディコム・トイ MAFEX アワートレジャー ガイアノーツ ボークス ブロッカーズ フレア セガ ベルファイン やのまん ファットカンパニー パルフォム|cat.news",
+  "image": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1205e83a4d798eb6b5dd12ed36abd337.webp",
+  "link": "https://www.eva-info.jp/5165",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2019 年 2 月 5 日",
+      "2019 年 2 月 5 日",
+      "2019 年 2 月 5 日",
+      "5 Feb 2019",
+      "2019年2月5日",
+      "2019년 2월 5일",
+      "5 feb 2019",
+      "5 févr. 2019"
+    ],
+    "t": [
+      "Wonder Festival 2019 冬《福音戰士》相關資訊公開",
+      "Wonder Festival 2019 冬《福音戰士》相關資訊公開",
+      "Wonder Festival 2019 冬《福音战士》相关资讯公开",
+      "Evangelion News for Wonder Festival 2019 Winter",
+      "ワンダーフェスティバル2019冬開催！！エヴァンゲリオン関連情報公開！",
+      "원더 페스티벌 2019 겨울 에반게리온 정보 공개",
+      "Novedades Evangelion para Wonder Festival 2019 invierno",
+      "Infos Evangelion pour le Wonder Festival 2019 hiver"
+    ],
+    "short": [
+      "2019 年 2 月 10 日（星期日）幕張展覽館 Wonder Festival 2019 冬，海洋堂、Medicom Toy、Volks、Flare、Bellfine 等多家廠商公開 EVA 模型與商品資訊。",
+      "2019 年 2 月 10 日（星期日）幕張展覽館 Wonder Festival 2019 冬，海洋堂、Medicom Toy、Volks、Flare、Bellfine 等多家廠商公開 EVA 模型與商品資訊。",
+      "2019 年 2 月 10 日（星期日）幕张展览馆 Wonder Festival 2019 冬，海洋堂、Medicom Toy、Volks、Flare、Bellfine 等多家厂商公开 EVA 模型与商品资讯。",
+      "At Wonder Festival 2019 Winter on Sunday 10 February 2019 at Makuhari Messe, Kaiyodo, Medicom Toy, Volks, Flare, Bellfine and others revealed Evangelion figures and goods.",
+      "2019年2月10日（日）幕張メッセのワンダーフェスティバル2019冬に向け、海洋堂、メディコム・トイ、ボークス、フレア、ベルファインなど多数メーカーのエヴァンゲリオン関連情報が公開された。",
+      "2019년 2월 10일(일) 마쿠하리 멧세 원더 페스티벌 2019 겨울을 앞두고 카이요도, 메디콤 토이, 볼크스, 플레어, 벨파인 등 다수 메이커의 에반게리온 정보가 공개됐다.",
+      "Para el Wonder Festival 2019 invierno, domingo 10 de febrero de 2019 en Makuhari Messe, Kaiyodo, Medicom Toy, Volks, Flare, Bellfine y otros revelaron figuras y artículos Evangelion.",
+      "Pour le Wonder Festival 2019 hiver, dimanche 10 février 2019 à Makuhari Messe, Kaiyodo, Medicom Toy, Volks, Flare, Bellfine et d'autres ont révélé figurines et produits Evangelion."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「Wonder Festival 2019［冬］」2019 年 2 月 10 日（星期日）10:00 至 17:00 於幕張展覽館國際展示場 1 至 8 號館舉行（千葉縣千葉市美濱區中瀨 2-1，郵編 261-8550，電話 043-296-0001），主辦 Wonder Festival 執行委員會。以下為各廠商公佈的 EVA 相關展出與販售資訊；海洋堂 EVA 商品在 EVA 攤位展出。</p><h4>詳情</h4><p>海洋堂（攤位 No.3-06-01）：Revoltech「八號機臨時戰鬥形態（暫稱）」價格未定、預定 2019 年 8 月、原型山口勝久；「ART MASTER 3D 初號機『松村 EVA』」198,000 日圓、2019 年 9 月、原型松村忍、高約 800mm、聚酯樹脂＋ABS＋PVC；「TANI AKIRA MECHANICS ARCHIVE 初號機（陽電子步槍）」價格未定、預定 2019 年 8 月、原型谷明、全長約 350mm、規格未定，開發中；Revoltech Evolution「初號機 刀野薙 Ver.」世界首公開。Medicom Toy（東 2 號館 09-01）：MAFEX 初號機（預定 2019 年 4 月）、零號機（改）（首次公開）、2 號機三機展出。Our Treasure（3-17-01，東京 Figure 攤位內）：「明日香 Summer Queens」1/8、預定 2019 年初夏、價格未定、PVC&ABS 半完成組裝套件及網購限定完成品、原型クラムジー零、發行 Our Treasure、販售東京 Figure。</p><h4>詳情</h4><p>Gaia Notes（6-02-04）：1/6 綾波麗樹脂套件（原型タナベシン）、EVA 顏色系列「EVA 紫 TV ver.」（初號機本體色）與「EVA 紅 TV ver.」（2 號機本體色）限定模型用顏色。Volks（2-01）：Blockers「PRIME×EVANGELION（暫稱）」本體與全付屬零件塗裝樣本展出，Blockers NEXATE PRIME 為基礎加新規外裝重現初號機輪廓，武裝全 6 種新規造形（含朗基努斯之槍、進行式小刀）連專用配件，價格未定、預定 2019 年內，照片為開發中全塗裝樣本。Flare（2-25-01）：展出真希波・真理・伊拉絲多莉亞斯原型、明日香通常版與 EVA STORE 限定版產品樣本、綾波麗（暫稱）通常版與限定版產品樣本；販售明日香與綾波麗亞克力立牌鑰匙扣各 1,000 日圓含稅；REFLECT 攤位（4-13-05）另售綾波麗樹脂套件（再再販）10,000 日圓含稅、明日香樹脂套件（再販）12,000 日圓含稅。</p><h4>詳情</h4><p>Sega Interactive（2 號館 2-08）：「Premium Figure～薰×卡西烏斯之槍～」預定 2019 年 6 月、「Premium Summer Beach Figure『麗』Ver.1.5」預定 2019 年夏，兩款 UFO 夾公仔景品春日新作展出。Bellfine（2-03-01）：1/7「明日香駕駛服 Ver.」塗裝樣本首展（原型櫻坂美紀、彩色エルドラモデル，取材劇場公開時派發明信片姿勢）、1/4「明日香測試用駕駛服 Ver.」開發樣本（倉本育馬），後者亦在 EVA 特設攤位（3 號館 03-14）以不同表情臉部零件版本展出，合共 3 種。Yanoman（3-13-01）：EVANGELION STORE 拼圖 1000 塊先行販售，會場價各 3,700 日圓含稅，4 款（10-1337 綾波麗駕駛服、10-1338 明日香測試駕駛服、10-1339 真理駕駛服、10-1340 翔前・5 名駕駛員），完成尺寸 50×75cm，高精細 Kaleido 印刷重現貞本義行、本田雄原畫，預定 2019 年 2 月中旬發售。海洋堂 Figure Museum 黑壁 龍遊館（3-01-03）：Revoltech 箱型立體場景展出。Good Smile Company（1a，1 號館 WONDERFUL HOBBY LIFE FOR YOU 29）內 Phat!：Parfom 綾波麗校服 Ver.、Parfom 明日香校服 Ver. 展出。</p><h4>相關資訊</h4><p>EVA 攤位本身的展出與 VR 體驗見<a href=\"/news/evangelion-booth-at-wf2019-winter-with-kaiyodo-figures-and-vr/\">WF2019 冬 EVA 攤位記錄</a>。來源：<a href=\"https://www.eva-info.jp/5165\">EVA INFO</a>（2019 年 2 月 5 日公佈）。</p>",
+      "<h4>概要</h4><p>「Wonder Festival 2019［冬］」2019 年 2 月 10 日（星期日）10:00 至 17:00 於幕張展覽館國際展示場 1 至 8 號館舉行（千葉縣千葉市美濱區中瀨 2-1，郵編 261-8550，電話 043-296-0001），主辦 Wonder Festival 執行委員會。以下為各廠商公佈的 EVA 相關展出與販售資訊；海洋堂 EVA 商品在 EVA 攤位展出。</p><h4>詳情</h4><p>海洋堂（攤位 No.3-06-01）：Revoltech「八號機臨時戰鬥形態（暫稱）」價格未定、預定 2019 年 8 月、原型山口勝久；「ART MASTER 3D 初號機『松村 EVA』」198,000 日圓、2019 年 9 月、原型松村忍、高約 800mm、聚酯樹脂＋ABS＋PVC；「TANI AKIRA MECHANICS ARCHIVE 初號機（陽電子步槍）」價格未定、預定 2019 年 8 月、原型谷明、全長約 350mm、規格未定，開發中；Revoltech Evolution「初號機 刀野薙 Ver.」世界首公開。Medicom Toy（東 2 號館 09-01）：MAFEX 初號機（預定 2019 年 4 月）、零號機（改）（首次公開）、2 號機三機展出。Our Treasure（3-17-01，東京 Figure 攤位內）：「明日香 Summer Queens」1/8、預定 2019 年初夏、價格未定、PVC&ABS 半完成組裝套件及網購限定完成品、原型クラムジー零、發行 Our Treasure、販售東京 Figure。</p><h4>詳情</h4><p>Gaia Notes（6-02-04）：1/6 綾波麗樹脂套件（原型タナベシン）、EVA 顏色系列「EVA 紫 TV ver.」（初號機本體色）與「EVA 紅 TV ver.」（2 號機本體色）限定模型用顏色。Volks（2-01）：Blockers「PRIME×EVANGELION（暫稱）」本體與全付屬零件塗裝樣本展出，Blockers NEXATE PRIME 為基礎加新規外裝重現初號機輪廓，武裝全 6 種新規造形（含朗基努斯之槍、進行式小刀）連專用配件，價格未定、預定 2019 年內，照片為開發中全塗裝樣本。Flare（2-25-01）：展出真希波・真理・伊拉絲多莉亞斯原型、明日香通常版與 EVA STORE 限定版產品樣本、綾波麗（暫稱）通常版與限定版產品樣本；販售明日香與綾波麗亞克力立牌鑰匙扣各 1,000 日圓含稅；REFLECT 攤位（4-13-05）另售綾波麗樹脂套件（再再販）10,000 日圓含稅、明日香樹脂套件（再販）12,000 日圓含稅。</p><h4>詳情</h4><p>Sega Interactive（2 號館 2-08）：「Premium Figure～薰×卡西烏斯之槍～」預定 2019 年 6 月、「Premium Summer Beach Figure『麗』Ver.1.5」預定 2019 年夏，兩款 UFO 夾公仔景品春日新作展出。Bellfine（2-03-01）：1/7「明日香駕駛服 Ver.」塗裝樣本首展（原型櫻坂美紀、彩色エルドラモデル，取材劇場公開時派發明信片姿勢）、1/4「明日香測試用駕駛服 Ver.」開發樣本（倉本育馬），後者亦在 EVA 特設攤位（3 號館 03-14）以不同表情臉部零件版本展出，合共 3 種。Yanoman（3-13-01）：EVANGELION STORE 拼圖 1000 塊先行販售，會場價各 3,700 日圓含稅，4 款（10-1337 綾波麗駕駛服、10-1338 明日香測試駕駛服、10-1339 真理駕駛服、10-1340 翔前・5 名駕駛員），完成尺寸 50×75cm，高精細 Kaleido 印刷重現貞本義行、本田雄原畫，預定 2019 年 2 月中旬發售。海洋堂 Figure Museum 黑壁 龍遊館（3-01-03）：Revoltech 箱型立體場景展出。Good Smile Company（1a，1 號館 WONDERFUL HOBBY LIFE FOR YOU 29）內 Phat!：Parfom 綾波麗校服 Ver.、Parfom 明日香校服 Ver. 展出。</p><h4>相關資訊</h4><p>EVA 攤位本身的展出與 VR 體驗見<a href=\"/news/evangelion-booth-at-wf2019-winter-with-kaiyodo-figures-and-vr/\">WF2019 冬 EVA 攤位記錄</a>。來源：<a href=\"https://www.eva-info.jp/5165\">EVA INFO</a>（2019 年 2 月 5 日公佈）。</p>",
+      "<h4>概要</h4><p>“Wonder Festival 2019［冬］”2019 年 2 月 10 日（星期日）10:00 至 17:00 于幕张展览馆国际展示场 1 至 8 号馆举行（千叶县千叶市美滨区中濑 2-1，邮编 261-8550，电话 043-296-0001），主办 Wonder Festival 执行委员会。以下为各厂商公布的 EVA 相关展出与贩售资讯；海洋堂 EVA 商品在 EVA 摊位展出。</p><h4>详情</h4><p>海洋堂（摊位 No.3-06-01）：Revoltech“八号机临时战斗形态（暂称）”价格未定、预定 2019 年 8 月、原型山口胜久；“ART MASTER 3D 初号机『松村 EVA』”198,000 日圆、2019 年 9 月、原型松村忍、高约 800mm、聚酯树脂＋ABS＋PVC；“TANI AKIRA MECHANICS ARCHIVE 初号机（阳电子步枪）”价格未定、预定 2019 年 8 月、原型谷明、全长约 350mm、规格未定，开发中；Revoltech Evolution“初号机 刀野薙 Ver.”世界首公开。Medicom Toy（东 2 号馆 09-01）：MAFEX 初号机（预定 2019 年 4 月）、零号机（改）（首次公开）、2 号机三机展出。Our Treasure（3-17-01，东京 Figure 摊位内）：“明日香 Summer Queens”1/8、预定 2019 年初夏、价格未定、PVC&ABS 半完成组装套件及网购限定完成品、原型クラムジー零、发行 Our Treasure、贩售东京 Figure。</p><h4>详情</h4><p>Gaia Notes（6-02-04）：1/6 绫波丽树脂套件（原型タナベシン）、EVA 颜色系列“EVA 紫 TV ver.”（初号机本体色）与“EVA 红 TV ver.”（2 号机本体色）限定模型用颜色。Volks（2-01）：Blockers“PRIME×EVANGELION（暂称）”本体与全付属零件涂装样本展出，Blockers NEXATE PRIME 为基础加新规外装重现初号机轮廓，武装全 6 种新规造形（含朗基努斯之枪、进行式小刀）连专用配件，价格未定、预定 2019 年内，照片为开发中全涂装样本。Flare（2-25-01）：展出真希波・真理・伊拉丝多莉亚斯原型、明日香通常版与 EVA STORE 限定版产品样本、绫波丽（暂称）通常版与限定版产品样本；贩售明日香与绫波丽亚克力立牌钥匙扣各 1,000 日圆含税；REFLECT 摊位（4-13-05）另售绫波丽树脂套件（再再贩）10,000 日圆含税、明日香树脂套件（再贩）12,000 日圆含税。</p><h4>详情</h4><p>Sega Interactive（2 号馆 2-08）：“Premium Figure～薰×卡西乌斯之枪～”预定 2019 年 6 月、“Premium Summer Beach Figure『丽』Ver.1.5”预定 2019 年夏，两款 UFO 夹公仔景品春日新作展出。Bellfine（2-03-01）：1/7“明日香驾驶服 Ver.”涂装样本首展（原型樱坂美纪、彩色エルドラモデル，取材剧场公开时派发明信片姿势）、1/4“明日香测试用驾驶服 Ver.”开发样本（仓本育马），后者亦在 EVA 特设摊位（3 号馆 03-14）以不同表情脸部零件版本展出，合共 3 种。Yanoman（3-13-01）：EVANGELION STORE 拼图 1000 块先行贩售，会场价各 3,700 日圆含税，4 款（10-1337 绫波丽驾驶服、10-1338 明日香测试驾驶服、10-1339 真理驾驶服、10-1340 翔前・5 名驾驶员），完成尺寸 50×75cm，高精细 Kaleido 印刷重现贞本义行、本田雄原画，预定 2019 年 2 月中旬发售。海洋堂 Figure Museum 黑壁 龙游馆（3-01-03）：Revoltech 箱型立体场景展出。Good Smile Company（1a，1 号馆 WONDERFUL HOBBY LIFE FOR YOU 29）内 Phat!：Parfom 绫波丽校服 Ver.、Parfom 明日香校服 Ver. 展出。</p><h4>相关信息</h4><p>EVA 摊位本身的展出与 VR 体验见<a href=\"/news/evangelion-booth-at-wf2019-winter-with-kaiyodo-figures-and-vr/\">WF2019 冬 EVA 摊位记录</a>。来源：<a href=\"https://www.eva-info.jp/5165\">EVA INFO</a>（2019 年 2 月 5 日公布）。</p>",
+      "<h4>Overview</h4><p>Wonder Festival 2019 Winter was held Sunday 10 February 2019, 10:00–17:00, at Makuhari Messe International Exhibition Halls 1–8 (2-1 Nakase, Mihama-ku, Chiba, 261-8550, tel. 043-296-0001), organised by the Wonder Festival Executive Committee. Makers announced the following Evangelion exhibits and sales; Kaiyodo Evangelion items were shown at the Evangelion booth.</p><h4>Details</h4><p>Kaiyodo (booth No.3-06-01): Revoltech Unit-08 Provisional Combat Form (tentative), price undecided, due August 2019, sculpted by Katsuhisa Yamaguchi; ART MASTER 3D Unit-01 'Matsumura EVA', ¥198,000, September 2019, Shinobu Matsumura, about 800mm, polyresin+ABS+PVC; TANI AKIRA MECHANICS ARCHIVE Unit-01 (Positron Rifle), price undecided, due August 2019, Akira Tani, about 350mm long, specification undecided, in development; Revoltech Evolution Unit-01 Natayanagi Ver. world premiere. Medicom Toy (East Hall 2, 09-01): MAFEX Unit-01 (due April 2019), Unit-00 Kai (first reveal) and Unit-02. Our Treasure (3-17-01, in Tokyo Figure booth): Asuka Summer Queens, 1/8, early summer 2019, price undecided, PVC&ABS semi-finished kit and mail-order finished figure, Clumsy Zero; released by Our Treasure, sold by Tokyo Figure.</p><h4>Details</h4><p>Gaia Notes (6-02-04): 1/6 Rei Ayanami resin kit (Shin Tanabe) and Evangelion Colour Series EVA Purple TV ver. (Unit-01 body colour) and EVA Red TV ver. (Unit-02 body colour) limited model paints. Volks (2-01): painted sample of Blockers PRIME×Evangelion (tentative) with all parts; Blockers NEXATE PRIME base with new armour recreating Unit-01's silhouette, six newly sculpted weapons including Spear of Longinus and Progressive Knife with dedicated attachments, price undecided, due within 2019, photo of in-development fully painted sample. Flare (2-25-01): Mari prototype, Asuka standard and Evangelion Store limited product samples, Rei (tentative) standard and limited samples; Asuka and Rei acrylic stand keyholders ¥1,000 each tax included; at REFLECT booth (4-13-05), Rei resin kit (third reissue) ¥10,000 and Asuka resin kit (reissue) ¥12,000 tax included.</p><h4>Details</h4><p>Sega Interactive (Hall 2, 2-08): Premium Figure Kaworu × Spear of Cassius due June 2019 and Premium Summer Beach Figure Rei Ver.1.5 due summer 2019, two spring UFO catcher prizes. Bellfine (2-03-01): 1/7 Asuka Plugsuit Ver. painted sample first shown (Miki Sakurazaka, painted by Eldora Model, pose from the theatrical postcard), 1/4 Asuka Test Plugsuit Ver. development sample (Ikuma Kuramoto), the latter also at the Evangelion special booth (Hall 3, 03-14) with a different face part; three items in all. Yanoman (3-13-01): Evangelion Store 1000-piece jigsaw puzzles on advance sale, venue price ¥3,700 each tax included, four designs (10-1337 Rei plugsuit, 10-1338 Asuka test plugsuit, 10-1339 Mari plugsuit, 10-1340 Shozen five pilots), finished 50×75cm, high-definition Kaleido printing of Yoshiyuki Sadamoto and Takeshi Honda artwork, due mid-February 2019. Kaiyodo Figure Museum Kurokabe Ryuyukan (3-01-03): Revoltech box diorama. Phat! at Good Smile Company (1a, Hall 1, Wonderful Hobby Life For You 29): Parfom Rei school uniform Ver. and Parfom Asuka school uniform Ver.</p><h4>Related</h4><p>The Evangelion booth exhibits and VR are in <a href=\"/news/evangelion-booth-at-wf2019-winter-with-kaiyodo-figures-and-vr/\">the WF2019 Winter Evangelion booth record</a>. Source: <a href=\"https://www.eva-info.jp/5165\">EVA INFO</a> (announced 5 February 2019).</p>",
+      "<h4>概要</h4><p>ワンダーフェスティバル2019［冬］は2019年2月10日（日）10時〜17時に幕張メッセ国際展示場1〜8ホール（千葉県千葉市美浜区中瀬2-1、〒261-8550、TEL 043-296-0001）で開催され、主催はワンダーフェスティバル実行委員会だった。海洋堂エヴァンゲリオン商品はエヴァンゲリオンブースで展示された。</p><h4>詳細</h4><p>海洋堂（No.3-06-01）：リボルテック「8号機臨時戦闘形態（仮）」価格未定・2019年8月予定・原型山口勝久、「ART MASTER 3D初号機“松村エヴァ”」198,000円・2019年9月・原型松村しのぶ・全高約800mm・ポリレジン+ABS+PVC、「TANI AKIRA MECHANICS ARCHIVE初号機（ポジトロンライフル）」価格未定・2019年8月予定・原型谷明・全長約350mm・仕様未定で開発中、リボルテック・エボリューション「初号機 刀野薙バージョン」世界初公開。メディコム・トイ（東2ホール09-01）：MAFEX初号機（2019年4月予定）、零号機（改）（初お披露目）、2号機。アワートレジャー（3-17-01、東京フィギュアブース内）：「式波・アスカ・ラングレー【Summer Queens】」1/8・2019年初夏予定・価格未定・PVC&ABS半完成品キット及び通販限定完成品・原型クラムジー零・発売元アワートレジャー・販売元東京フィギュア。</p><h4>詳細</h4><p>ガイアノーツ（6-02-04）：1/6綾波レイ レジンキット（原型タナベシン）、エヴァンゲリオンカラーシリーズ「エヴァパープルTV ver.」（初号機本体色）と「エヴァレッドTV ver.」（弐号機本体色）の限定プラモデル用カラー。ボークス（2-01）：ブロッカーズ「PRIME×エヴァンゲリオン（仮）」本体・付属パーツ全種の塗装見本、ブロッカーズNEXATE PRIMEをベースに新規外装で初号機のシルエットを再現、武装全6種オール新規造形（ロンギヌスの槍、プログレッシブナイフなど）専用アタッチメント付き、価格未定・2019年内予定、写真は開発中のフル塗装見本。フレア（2-25-01）：真希波・マリ・イラストリアス原型、アスカ通常版・EVA STORE限定版製品サンプル、アヤナミレイ（仮称）通常版・限定版製品サンプル、アスカとレイのアクリルスタンドキーホルダー各1,000円（税込）、REFLECTブース（4-13-05）でレイ レジンキャストキット（再々販）10,000円（税込）とアスカ レジンキット（再販）12,000円（税込）。</p><h4>詳細</h4><p>セガ・インタラクティブ（2ホール内2-08）：「プレミアムフィギュア～カヲル×カシウスの槍～」2019年6月予定、「プレミアムサマービーチフィギュア“レイ”Ver.1.5」2019年夏予定のUFOキャッチャー景品2点。ベルファイン（2-03-01）：1/7「式波・アスカ・ラングレー プラグスーツVer.」塗装見本初展示（原型桜坂美紀、彩色エルドラモデル、劇場公開時配布ポストカードのポーズ）、1/4「テスト用プラグスーツVer.」開発サンプル（倉本育馬）、後者はエヴァンゲリオンWF特設ブース（3ホール03-14）でも異なる表情フェイスパーツ版を展示し計3種。やのまん（3-13-01）：エヴァンゲリオンストア ジグソーパズル1000ピース先行販売、会場価格各3,700円（税込）、4種（10-1337綾波レイ プラグスーツ、10-1338式波・アスカ・ラングレー テストプラグスーツ、10-1339真希波・マリ・イラストリアス プラグスーツ、10-1340翔前・5人のパイロット）、完成サイズ50×75cm、高精細カレイド印刷で貞本義行・本田雄の原画を再現、2019年2月中旬発売予定。海洋堂フィギュアミュージアム黒壁龍遊館（3-01-03）：リボルテックのボックスジオラマ。グッドスマイルカンパニー（1a、1ホール WONDERFUL HOBBY LIFE FOR YOU 29）内ファットカンパニー：パルフォム綾波レイ制服Ver.、パルフォム式波・アスカ・ラングレー制服Ver.。</p><h4>関連情報</h4><p>エヴァブースの展示とVRは<a href=\"/news/evangelion-booth-at-wf2019-winter-with-kaiyodo-figures-and-vr/\">WF2019冬エヴァブースの記録</a>を参照。出典：<a href=\"https://www.eva-info.jp/5165\">EVA INFO</a>（2019年2月5日発表）。</p>",
+      "<h4>개요</h4><p>원더 페스티벌 2019[겨울]은 2019년 2월 10일(일) 10시~17시 마쿠하리 멧세 국제전시장 1~8홀(지바현 지바시 미하마구 나카세 2-1, 261-8550, 전화 043-296-0001)에서 열렸고 주최는 원더 페스티벌 실행위원회였다. 카이요도 에반게리온 상품은 에반게리온 부스에서 전시됐다.</p><h4>상세</h4><p>카이요도(No.3-06-01): 리볼텍 「8호기 임시전투형태(가칭)」 가격 미정·2019년 8월 예정·원형 야마구치 카츠히사, 「ART MASTER 3D 초호기 '마츠무라 에바'」 198,000엔·2019년 9월·원형 마츠무라 시노부·전고 약 800mm·폴리레진+ABS+PVC, 「TANI AKIRA MECHANICS ARCHIVE 초호기(포지트론 라이플)」 가격 미정·2019년 8월 예정·원형 타니 아키라·전장 약 350mm·사양 미정 개발 중, 리볼텍 에볼루션 「초호기 나타야나기 Ver.」 세계 최초 공개. 메디콤 토이(동2홀 09-01): MAFEX 초호기(2019년 4월 예정), 영호기(개)(첫 공개), 2호기. 아워 트레저(3-17-01, 도쿄 피겨 부스 내): 「아스카 Summer Queens」 1/8·2019년 초여름 예정·가격 미정·PVC&ABS 반완성 키트 및 통신판매 한정 완성품·원형 클럼지 제로·발매 아워 트레저·판매 도쿄 피겨.</p><h4>상세</h4><p>가이아 노츠(6-02-04): 1/6 아야나미 레이 레진 키트(원형 타나베 신), 에반게리온 컬러 시리즈 「에바 퍼플 TV ver.」(초호기 본체색)와 「에바 레드 TV ver.」(2호기 본체색) 한정 모형용 컬러. 볼크스(2-01): 블로커즈 「PRIME×에반게리온(가칭)」 본체·부속 파츠 전종 도장 샘플, 블로커즈 NEXATE PRIME 베이스에 신규 외장으로 초호기 실루엣 재현, 무장 전 6종 신규 조형(롱기누스의 창, 프로그레시브 나이프 등) 전용 어태치먼트 포함, 가격 미정·2019년 내 예정, 사진은 개발 중 풀도장 샘플. 플레어(2-25-01): 마키나미 마리 원형, 아스카 통상판·EVA STORE 한정판 제품 샘플, 아야나미 레이(가칭) 통상판·한정판 샘플, 아스카·레이 아크릴 스탠드 키홀더 각 1,000엔(세금 포함), REFLECT 부스(4-13-05)에서 레이 레진 키트(재재판매) 10,000엔, 아스카 레진 키트(재판매) 12,000엔(세금 포함).</p><h4>상세</h4><p>세가 인터랙티브(2홀 2-08): 「프리미엄 피겨~카오루×카시우스의 창~」 2019년 6월 예정, 「프리미엄 서머 비치 피겨 '레이' Ver.1.5」 2019년 여름 예정 UFO 캐처 경품 2종. 벨파인(2-03-01): 1/7 「아스카 플러그슈트 Ver.」 도장 샘플 첫 전시(원형 사쿠라자카 미키, 채색 엘도라 모델, 극장 공개 시 배포 엽서 포즈), 1/4 「테스트용 플러그슈트 Ver.」 개발 샘플(쿠라모토 이쿠마), 후자는 에반게리온 WF 특설 부스(3홀 03-14)에서도 다른 표정 페이스 파츠 버전 전시, 총 3종. 야노만(3-13-01): 에반게리온 스토어 직소 퍼즐 1000피스 선행 판매, 회장가 각 3,700엔(세금 포함), 4종(10-1337 레이 플러그슈트, 10-1338 아스카 테스트 플러그슈트, 10-1339 마리 플러그슈트, 10-1340 쇼젠·5명의 파일럿), 완성 50×75cm, 고선명 칼레이도 인쇄로 사다모토 요시유키·혼다 타케시 원화 재현, 2019년 2월 중순 발매 예정. 카이요도 피겨 뮤지엄 쿠로카베 류유칸(3-01-03): 리볼텍 박스 디오라마. 굿스마일 컴퍼니(1a, 1홀 WONDERFUL HOBBY LIFE FOR YOU 29) 내 팻 컴퍼니: 파르폼 레이 교복 Ver., 파르폼 아스카 교복 Ver.</p><h4>관련 정보</h4><p>에바 부스 전시와 VR은 <a href=\"/news/evangelion-booth-at-wf2019-winter-with-kaiyodo-figures-and-vr/\">WF2019 겨울 에바 부스 기록</a> 참조. 출처: <a href=\"https://www.eva-info.jp/5165\">EVA INFO</a>(2019년 2월 5일 발표).</p>",
+      "<h4>Resumen</h4><p>Wonder Festival 2019 invierno se celebró el domingo 10 de febrero de 2019, 10:00–17:00, en Makuhari Messe pabellones 1–8 (2-1 Nakase, Mihama-ku, Chiba, 261-8550, tel. 043-296-0001), organizado por el comité del Wonder Festival. Los artículos Kaiyodo se mostraron en el stand Evangelion.</p><h4>Detalles</h4><p>Kaiyodo (No.3-06-01): Revoltech Unidad-08 Forma Provisional, precio sin decidir, agosto 2019, Katsuhisa Yamaguchi; ART MASTER 3D Unidad-01 «Matsumura EVA», 198.000 yenes, septiembre 2019, Shinobu Matsumura, unos 800 mm, polirresina+ABS+PVC; TANI AKIRA MECHANICS ARCHIVE Unidad-01 (Rifle de Positrones), precio sin decidir, agosto 2019, Akira Tani, unos 350 mm, especificación sin decidir, en desarrollo; Revoltech Evolution Unidad-01 Natayanagi Ver. estreno mundial. Medicom Toy (este 2, 09-01): MAFEX Unidad-01 (abril 2019), Unidad-00 Kai (primera muestra) y Unidad-02. Our Treasure (3-17-01, en Tokyo Figure): Asuka Summer Queens, 1/8, principios de verano 2019, precio sin decidir, kit PVC&ABS y figura por correo, Clumsy Zero; edita Our Treasure, vende Tokyo Figure.</p><h4>Detalles</h4><p>Gaia Notes (6-02-04): kit de resina Rei 1/6 (Shin Tanabe) y pinturas Evangelion Colour EVA Purple TV ver. y EVA Red TV ver. Volks (2-01): muestra pintada Blockers PRIME×Evangelion (provisional) con todas las piezas, base NEXATE PRIME con armadura nueva silueta Unidad-01, seis armas nuevas incluida Lanza de Longinus y Cuchillo Progresivo con accesorios, precio sin decidir, dentro de 2019, foto de muestra en desarrollo. Flare (2-25-01): prototipo Mari, muestras Asuka estándar y limitada Evangelion Store, Rei (provisional) estándar y limitada; llaveros acrílicos Asuka y Rei 1.000 yenes cada uno con impuestos; en REFLECT (4-13-05) kit resina Rei 10.000 y Asuka 12.000 yenes con impuestos.</p><h4>Detalles</h4><p>Sega Interactive (pabellón 2, 2-08): Premium Figure Kaworu × Lanza de Cassius junio 2019 y Premium Summer Beach Figure Rei Ver.1.5 verano 2019, premios UFO catcher. Bellfine (2-03-01): muestra pintada 1/7 Asuka Plugsuit Ver. (Miki Sakurazaka, Eldora Model, pose de la postal teatral), muestra 1/4 Asuka Test Plugsuit Ver. (Ikuma Kuramoto), esta también en stand especial Evangelion (pabellón 3, 03-14) con rostro distinto; tres artículos. Yanoman (3-13-01): puzles Evangelion Store 1000 piezas venta anticipada, 3.700 yenes cada uno con impuestos, cuatro diseños (10-1337 Rei, 10-1338 Asuka test, 10-1339 Mari, 10-1340 cinco pilotos), 50×75 cm, impresión Kaleido de Sadamoto y Honda, mediados de febrero 2019. Museo Kaiyodo Kurokabe Ryuyukan (3-01-03): diorama caja Revoltech. Phat! en Good Smile (1a, pabellón 1): Parfom Rei uniforme y Parfom Asuka uniforme.</p><h4>Relacionado</h4><p>Stand Evangelion y VR en <a href=\"/news/evangelion-booth-at-wf2019-winter-with-kaiyodo-figures-and-vr/\">el registro del stand WF2019 invierno</a>. Fuente: <a href=\"https://www.eva-info.jp/5165\">EVA INFO</a> (5 de febrero de 2019).</p>",
+      "<h4>Aperçu</h4><p>Wonder Festival 2019 hiver a eu lieu le dimanche 10 février 2019, 10 h–17 h, à Makuhari Messe halls 1–8 (2-1 Nakase, Mihama-ku, Chiba, 261-8550, tél. 043-296-0001), organisé par le comité Wonder Festival. Les articles Kaiyodo étaient au stand Evangelion.</p><h4>Détails</h4><p>Kaiyodo (No.3-06-01) : Revoltech Unité-08 Forme Provisoire, prix indécis, août 2019, Katsuhisa Yamaguchi ; ART MASTER 3D Unité-01 « Matsumura EVA », 198 000 yens, septembre 2019, Shinobu Matsumura, environ 800 mm, polyrésine+ABS+PVC ; TANI AKIRA MECHANICS ARCHIVE Unité-01 (Fusil à Positrons), prix indécis, août 2019, Akira Tani, environ 350 mm, spécification indécise, en développement ; Revoltech Evolution Unité-01 Natayanagi Ver. première mondiale. Medicom Toy (est 2, 09-01) : MAFEX Unité-01 (avril 2019), Unité-00 Kai (première présentation) et Unité-02. Our Treasure (3-17-01, chez Tokyo Figure) : Asuka Summer Queens, 1/8, début d'été 2019, prix indécis, kit PVC&ABS et figurine par correspondance, Clumsy Zero ; édité Our Treasure, vendu Tokyo Figure.</p><h4>Détails</h4><p>Gaia Notes (6-02-04) : kit résine Rei 1/6 (Shin Tanabe) et peintures Evangelion Colour EVA Purple TV ver. et EVA Red TV ver. Volks (2-01) : échantillon peint Blockers PRIME×Evangelion (provisoire) toutes pièces, base NEXATE PRIME armure nouvelle silhouette Unité-01, six armes nouvelles dont Lance de Longinus et Couteau Progressif avec accessoires, prix indécis, dans 2019, photo d'échantillon en développement. Flare (2-25-01) : prototype Mari, échantillons Asuka standard et limitée Evangelion Store, Rei (provisoire) standard et limitée ; porte-clés acryliques Asuka et Rei 1 000 yens chacun taxes incluses ; chez REFLECT (4-13-05) kit résine Rei 10 000 et Asuka 12 000 yens taxes incluses.</p><h4>Détails</h4><p>Sega Interactive (hall 2, 2-08) : Premium Figure Kaworu × Lance de Cassius juin 2019 et Premium Summer Beach Figure Rei Ver.1.5 été 2019, lots UFO catcher. Bellfine (2-03-01) : échantillon peint 1/7 Asuka Plugsuit Ver. (Miki Sakurazaka, Eldora Model, pose de la carte postale cinéma), échantillon 1/4 Asuka Test Plugsuit Ver. (Ikuma Kuramoto), ce dernier aussi au stand spécial Evangelion (hall 3, 03-14) visage différent ; trois articles. Yanoman (3-13-01) : puzzles Evangelion Store 1000 pièces en avant-première, 3 700 yens chacun taxes incluses, quatre motifs (10-1337 Rei, 10-1338 Asuka test, 10-1339 Mari, 10-1340 cinq pilotes), 50×75 cm, impression Kaleido Sadamoto et Honda, mi-février 2019. Musée Kaiyodo Kurokabe Ryuyukan (3-01-03) : diorama boîte Revoltech. Phat! chez Good Smile (1a, hall 1) : Parfom Rei uniforme et Parfom Asuka uniforme.</p><h4>Liens</h4><p>Stand Evangelion et VR dans <a href=\"/news/evangelion-booth-at-wf2019-winter-with-kaiyodo-figures-and-vr/\">l'enregistrement du stand WF2019 hiver</a>. Source : <a href=\"https://www.eva-info.jp/5165\">EVA INFO</a> (5 février 2019).</p>"
+    ],
+    "d": [
+      "2019 年 2 月 10 日（星期日）幕張展覽館 Wonder Festival 2019 冬，海洋堂、Medicom Toy、Volks、Flare、Bellfine 等多家廠商公開 EVA 模型與商品資訊。",
+      "2019 年 2 月 10 日（星期日）幕張展覽館 Wonder Festival 2019 冬，海洋堂、Medicom Toy、Volks、Flare、Bellfine 等多家廠商公開 EVA 模型與商品資訊。",
+      "2019 年 2 月 10 日（星期日）幕张展览馆 Wonder Festival 2019 冬，海洋堂、Medicom Toy、Volks、Flare、Bellfine 等多家厂商公开 EVA 模型与商品资讯。",
+      "At Wonder Festival 2019 Winter on Sunday 10 February 2019 at Makuhari Messe, Kaiyodo, Medicom Toy, Volks, Flare, Bellfine and others revealed Evangelion figures and goods.",
+      "2019年2月10日（日）幕張メッセのワンダーフェスティバル2019冬に向け、海洋堂、メディコム・トイ、ボークス、フレア、ベルファインなど多数メーカーのエヴァンゲリオン関連情報が公開された。",
+      "2019년 2월 10일(일) 마쿠하리 멧세 원더 페스티벌 2019 겨울을 앞두고 카이요도, 메디콤 토이, 볼크스, 플레어, 벨파인 등 다수 메이커의 에반게리온 정보가 공개됐다.",
+      "Para el Wonder Festival 2019 invierno, domingo 10 de febrero de 2019 en Makuhari Messe, Kaiyodo, Medicom Toy, Volks, Flare, Bellfine y otros revelaron figuras y artículos Evangelion.",
+      "Pour le Wonder Festival 2019 hiver, dimanche 10 février 2019 à Makuhari Messe, Kaiyodo, Medicom Toy, Volks, Flare, Bellfine et d'autres ont révélé figurines et produits Evangelion."
+    ],
+    "p1": [
+      "舉行：2019-02-10（星期日）10:00–17:00 幕張展覽館",
+      "舉行：2019-02-10（星期日）10:00–17:00 幕張展覽館",
+      "举行：2019-02-10（星期日）10:00–17:00 幕张展览馆",
+      "Held: Sun 10 Feb 2019, 10:00–17:00, Makuhari Messe",
+      "開催：2019-02-10（日）10時〜17時 幕張メッセ",
+      "개최: 2019-02-10(일) 10시~17시 마쿠하리 멧세",
+      "Celebrado: dom. 10 feb 2019, 10:00–17:00, Makuhari Messe",
+      "Tenu : dim. 10 févr. 2019, 10 h–17 h, Makuhari Messe"
+    ],
+    "p2": [
+      "海洋堂、Medicom Toy、Volks、Flare、Bellfine 等廠商展出",
+      "海洋堂、Medicom Toy、Volks、Flare、Bellfine 等廠商展出",
+      "海洋堂、Medicom Toy、Volks、Flare、Bellfine 等厂商展出",
+      "Kaiyodo, Medicom Toy, Volks, Flare, Bellfine and more",
+      "海洋堂、メディコム・トイ、ボークス、フレア、ベルファインなど",
+      "카이요도, 메디콤 토이, 볼크스, 플레어, 벨파인 등",
+      "Kaiyodo, Medicom Toy, Volks, Flare, Bellfine y más",
+      "Kaiyodo, Medicom Toy, Volks, Flare, Bellfine et plus"
+    ],
+    "gal1": [
+      "Gaia Notes 1/6 綾波麗樹脂套件塗裝完成例",
+      "Gaia Notes 1/6 綾波麗樹脂套件塗裝完成例",
+      "Gaia Notes 1/6 绫波丽树脂套件涂装完成例",
+      "Gaia Notes 1/6 Rei Ayanami resin kit painted example",
+      "ガイアノーツ1/6綾波レイ レジンキット塗装例",
+      "가이아 노츠 1/6 아야나미 레이 레진 키트 도장 예",
+      "Ejemplo pintado kit resina Rei 1/6 Gaia Notes",
+      "Exemple peint kit résine Rei 1/6 Gaia Notes"
+    ],
+    "gal2": [
+      "Volks Blockers PRIME×EVANGELION 塗裝樣本正面",
+      "Volks Blockers PRIME×EVANGELION 塗裝樣本正面",
+      "Volks Blockers PRIME×EVANGELION 涂装样本正面",
+      "Volks Blockers PRIME×Evangelion painted sample, front",
+      "ボークス ブロッカーズPRIME×エヴァンゲリオン塗装見本正面",
+      "볼크스 블로커즈 PRIME×에반게리온 도장 샘플 정면",
+      "Muestra pintada Volks Blockers PRIME×Evangelion, frente",
+      "Échantillon peint Volks Blockers PRIME×Evangelion, face"
+    ],
+    "gal3": [
+      "Volks Blockers PRIME×EVANGELION 塗裝樣本背面",
+      "Volks Blockers PRIME×EVANGELION 塗裝樣本背面",
+      "Volks Blockers PRIME×EVANGELION 涂装样本背面",
+      "Volks Blockers PRIME×Evangelion painted sample, back",
+      "ボークス ブロッカーズPRIME×エヴァンゲリオン塗装見本背面",
+      "볼크스 블로커즈 PRIME×에반게리온 도장 샘플 뒷면",
+      "Muestra pintada Volks Blockers PRIME×Evangelion, espalda",
+      "Échantillon peint Volks Blockers PRIME×Evangelion, dos"
+    ],
+    "gal4": [
+      "Volks Blockers 武裝零件全 6 種",
+      "Volks Blockers 武裝零件全 6 種",
+      "Volks Blockers 武装零件全 6 种",
+      "Volks Blockers six weapon parts",
+      "ボークス ブロッカーズ武装パーツ全6種",
+      "볼크스 블로커즈 무장 파츠 전 6종",
+      "Seis piezas de armas Volks Blockers",
+      "Six pièces d'armes Volks Blockers"
+    ],
+    "gal5": [
+      "Flare 綾波麗（暫稱）模型",
+      "Flare 綾波麗（暫稱）模型",
+      "Flare 绫波丽（暂称）模型",
+      "Flare Rei Ayanami (tentative) figure",
+      "フレア アヤナミレイ（仮称）フィギュア",
+      "플레어 아야나미 레이(가칭) 피겨",
+      "Figura Flare Rei Ayanami (provisional)",
+      "Figurine Flare Rei Ayanami (provisoire)"
+    ],
+    "gal6": [
+      "Flare 明日香模型持朗基努斯之槍",
+      "Flare 明日香模型持朗基努斯之槍",
+      "Flare 明日香模型持朗基努斯之枪",
+      "Flare Asuka figure holding Spear of Longinus",
+      "フレア アスカ、ロンギヌスの槍を持つ",
+      "플레어 아스카, 롱기누스의 창을 든 모습",
+      "Figura Flare Asuka con Lanza de Longinus",
+      "Figurine Flare Asuka avec Lance de Longinus"
+    ],
+    "gal7": [
+      "Bellfine 明日香模型三角度並列",
+      "Bellfine 明日香模型三角度並列",
+      "Bellfine 明日香模型三角度并列",
+      "Bellfine Asuka figure in three views",
+      "ベルファイン アスカ三方向",
+      "벨파인 아스카 세 각도",
+      "Figura Bellfine Asuka en tres vistas",
+      "Figurine Bellfine Asuka trois vues"
+    ],
+    "gal8": [
+      "Bellfine 1/7 明日香駕駛服 Ver.",
+      "Bellfine 1/7 明日香駕駛服 Ver.",
+      "Bellfine 1/7 明日香驾驶服 Ver.",
+      "Bellfine 1/7 Asuka Plugsuit Ver.",
+      "ベルファイン1/7アスカ プラグスーツVer.",
+      "벨파인 1/7 아스카 플러그슈트 Ver.",
+      "Bellfine 1/7 Asuka Plugsuit Ver.",
+      "Bellfine 1/7 Asuka Plugsuit Ver."
+    ],
+    "gal9": [
+      "Bellfine 1/4 明日香測試用駕駛服 Ver.",
+      "Bellfine 1/4 明日香測試用駕駛服 Ver.",
+      "Bellfine 1/4 明日香测试用驾驶服 Ver.",
+      "Bellfine 1/4 Asuka Test Plugsuit Ver.",
+      "ベルファイン1/4アスカ テスト用プラグスーツVer.",
+      "벨파인 1/4 아스카 테스트용 플러그슈트 Ver.",
+      "Bellfine 1/4 Asuka Test Plugsuit Ver.",
+      "Bellfine 1/4 Asuka Test Plugsuit Ver."
+    ],
+    "gal10": [
+      "Yanoman EVANGELION STORE 拼圖 1000 塊 4 款盒裝",
+      "Yanoman EVANGELION STORE 拼圖 1000 塊 4 款盒裝",
+      "Yanoman EVANGELION STORE 拼图 1000 块 4 款盒装",
+      "Yanoman Evangelion Store 1000-piece puzzles, four boxed designs",
+      "やのまん エヴァンゲリオンストア ジグソーパズル1000ピース4種",
+      "야노만 에반게리온 스토어 직소 퍼즐 1000피스 4종",
+      "Puzles Yanoman Evangelion Store 1000 piezas, cuatro diseños",
+      "Puzzles Yanoman Evangelion Store 1000 pièces, quatre motifs"
+    ],
+    "gal11": [
+      "海洋堂 Figure Museum 箱型立體場景，初號機格納庫",
+      "海洋堂 Figure Museum 箱型立體場景，初號機格納庫",
+      "海洋堂 Figure Museum 箱型立体场景，初号机格纳库",
+      "Kaiyodo Figure Museum box diorama, Unit-01 cage",
+      "海洋堂フィギュアミュージアム ボックスジオラマ、初号機ケージ",
+      "카이요도 피겨 뮤지엄 박스 디오라마, 초호기 케이지",
+      "Diorama caja Museo Kaiyodo, jaula Unidad-01",
+      "Diorama boîte musée Kaiyodo, cage Unité-01"
+    ],
+    "gal12": [
+      "Phat! Parfom 綾波麗校服 Ver.",
+      "Phat! Parfom 綾波麗校服 Ver.",
+      "Phat! Parfom 绫波丽校服 Ver.",
+      "Phat! Parfom Rei Ayanami school uniform Ver.",
+      "ファットカンパニー パルフォム綾波レイ制服Ver.",
+      "팻 컴퍼니 파르폼 아야나미 레이 교복 Ver.",
+      "Phat! Parfom Rei uniforme escolar Ver.",
+      "Phat! Parfom Rei uniforme scolaire Ver."
+    ],
+    "gal13": [
+      "Phat! Parfom 明日香校服 Ver.",
+      "Phat! Parfom 明日香校服 Ver.",
+      "Phat! Parfom 明日香校服 Ver.",
+      "Phat! Parfom Asuka school uniform Ver.",
+      "ファットカンパニー パルフォム式波・アスカ・ラングレー制服Ver.",
+      "팻 컴퍼니 파르폼 아스카 교복 Ver.",
+      "Phat! Parfom Asuka uniforme escolar Ver.",
+      "Phat! Parfom Asuka uniforme scolaire Ver."
+    ]
+  },
+  "related": [
+    "news:eva-5201"
   ],
-  "full": [
-   "<h4>概要</h4><p>2 月 10 日幕張展覽館 Wonder Festival 2019 冬公開多家廠商《福音戰士》模型資訊。</p><h4>詳情</h4><p>海洋堂展示 Revoltech 八號機臨時戰鬥形態（暫稱，預定 8 月）、高約 800mm ART MASTER 3D 初號機「松村 EVA」（198,000 日圓，9 月）、谷明初號機（陽電子步槍）及刀野薙 Ver.。Medicom Toy 展示 MAFEX 初號機、零號機（改）、2 號機；另有 Our Treasure 明日香 Summer Queens、Gaia Notes 綾波麗樹脂套件與 EVA 顏色、Volks Blockerz PRIME×初號機、Flare、Sega、Bellfine 及 Yanoman 拼圖先行發售等。</p>",
-   "<h4>概要</h4><p>2 月 10 日幕張展覽館 Wonder Festival 2019 冬公開多家廠商《福音戰士》模型資訊。</p><h4>詳情</h4><p>海洋堂展示 Revoltech 八號機臨時戰鬥形態（暫稱，預定 8 月）、高約 800mm ART MASTER 3D 初號機「松村 EVA」（198,000 日圓，9 月）、谷明初號機（陽電子步槍）同刀野薙 Ver.。Medicom Toy 展示 MAFEX 初號機、零號機（改）、2 號機；另有 Our Treasure 明日香 Summer Queens、Gaia Notes 綾波麗樹脂套件同 EVA 顏色、Volks Blockerz PRIME×初號機、Flare、Sega、Bellfine 及 Yanoman 拼圖先行發售等。</p>",
-   "<h4>概要</h4><p>2 月 10 日幕张展览馆 Wonder Festival 2019 冬公开多家厂商《福音战士》模型资讯。</p><h4>详情</h4><p>海洋堂展示 Revoltech 八号机临时战斗形态（暂称，预定 8 月）、高约 800mm ART MASTER 3D 初号机「松村 EVA」（198,000 日元，9 月）、谷明初号机（阳电子步枪）及刀野薙 Ver.。Medicom Toy 展示 MAFEX 初号机、零号机（改）、2 号机；另有 Our Treasure 明日香 Summer Queens、Gaia Notes 绫波丽树脂套件与 EVA 颜色、Volks Blockerz PRIME×初号机、Flare、Sega、Bellfine 及 Yanoman 拼图先行发售等。</p>",
-   "<h4>Overview</h4><p>Wonder Festival 2019 Winter, 10 February at Makuhari Messe, revealed many Evangelion figures.</p><h4>Details</h4><p>Kaiyodo showed Revoltech Unit-08 Provisional Combat Form (due August), the roughly 800mm ART MASTER 3D Unit-01 Matsumura Eva (¥198,000, September), Akira Tani's Unit-01 with positron rifle, and the Natayanagi version. Medicom Toy showed MAFEX Unit-01, Unit-00 Kai and Unit-02; also Our Treasure's Asuka Summer Queens, Gaia Notes' Rei kit and Eva colours, Volks Blockerz PRIME × Unit-01, Flare, Sega, Bellfine and Yanoman puzzles.</p>",
-   "<h4>概要</h4><p>2月10日幕張メッセ開催のワンダーフェスティバル2019冬に向け、多数メーカーのエヴァンゲリオン関連情報が公開された。</p><h4>詳細</h4><p>海洋堂はリボルテック8号機臨時戦闘形態（仮）（8月予定）、全高約800mmのART MASTER 3D初号機“松村エヴァ”（198,000円、9月）、谷明の初号機（ポジトロンライフル）、刀野薙バージョンを展示。メディコム・トイはMAFEX初号機・零号機（改）・2号機を展示し、アワートレジャーのアスカSummer Queens、ガイアノーツのレイキットとエヴァカラー、ボークスのブロッカーズPRIME×初号機、フレア、セガ、ベルファイン、やのまんのパズル先行販売なども案内された。</p>",
-   "<h4>개요</h4><p>2월 10일 마쿠하리 멧세 원더 페스티벌 2019 겨울을 앞두고 다수 메이커의 에반게리온 정보가 공개됐다.</p><h4>상세</h4><p>카이요도는 리볼텍 8호기 임시전투형태(가칭, 8월 예정), 높이 약 800mm ART MASTER 3D 초호기 '마츠무라 에바'(198,000엔, 9월), 타니 아키라 초호기(포지트론 라이플), 나타야나기 버전을 전시했다. 메디콤토이는 MAFEX 초호기·영호기(개)·2호기를 전시했고, 아워트레저 아스카 Summer Queens, 가이아노츠 레이 키트와 에바 컬러, 볼크스 블로커즈 PRIME×초호기, 플레어, 세가, 벨파인, 야노만 퍼즐 선행 판매 등도 안내됐다.</p>",
-   "<h4>Resumen</h4><p>Wonder Festival 2019 invierno, 10 de febrero en Makuhari Messe: muchas figuras Evangelion.</p><h4>Detalles</h4><p>Kaiyodo mostró Revoltech Unidad-08 forma de combate provisional (agosto), ART MASTER 3D Unidad-01 Matsumura Eva de unos 800 mm (198.000 yenes, septiembre), Unidad-01 de Akira Tani con rifle de positrones y versión Natayanagi. Medicom Toy mostró MAFEX Unidad-01, Unidad-00 Kai y Unidad-02; también Asuka Summer Queens de Our Treasure, kit de Rei y colores Eva de Gaia Notes, Blockerz PRIME × Unidad-01 de Volks, Flare, Sega, Bellfine y puzles Yanoman.</p>",
-   "<h4>Aperçu</h4><p>Wonder Festival 2019 hiver, 10 février à Makuhari Messe : nombreuses figurines Evangelion.</p><h4>Détails</h4><p>Kaiyodo présentait Revoltech Unité-08 forme de combat provisoire (août), ART MASTER 3D Unité-01 Matsumura Eva d'environ 800 mm (198 000 yens, septembre), l'Unité-01 d'Akira Tani au fusil à positrons et la version Natayanagi. Medicom Toy présentait MAFEX Unité-01, Unité-00 Kai et Unité-02 ; aussi Asuka Summer Queens d'Our Treasure, kit Rei et couleurs Eva de Gaia Notes, Blockerz PRIME × Unité-01 de Volks, Flare, Sega, Bellfine et puzzles Yanoman.</p>"
+  "images": [
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-62cc5a32164f946d5ab8d156af8ba1e0.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f2c6a3e9aacdb396f5c2b38c657123f8.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-52a909d563903c4a515cbaefb080553b.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e7fb923d521cf179e892efc9c8e7b165.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-724617756f1948bce2e9200afcae1acf.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f39fda1e124a6e2d3a54688c26b8cfc.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7d604b2cca884c2d512854f5053ac14a.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b94ea19bf7730506731a7e02e4b9ac6d.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0d7ee0bb0343793d4cdae466cefb40a0.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3b10d210b9189569b42e33a309b59f05.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6309411f510fac94b1809d0b4aac5752.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d77f4466fde7eb18d39415c343338348.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bd2f864a6ccb361421e3a8f9e0abc045.webp",
+      "altKey": "gal13"
+    }
   ],
-  "d": [
-   "2 月 10 日幕張展覽館 Wonder Festival 2019 冬公開多家廠商《福音戰士》模型資訊。",
-   "2 月 10 日幕張展覽館 Wonder Festival 2019 冬公開多家廠商《福音戰士》模型資訊。",
-   "2 月 10 日幕张展览馆 Wonder Festival 2019 冬公开多家厂商《福音战士》模型资讯。",
-   "Wonder Festival 2019 Winter, 10 February at Makuhari Messe, revealed many Evangelion figures.",
-   "2月10日幕張メッセ開催のワンダーフェスティバル2019冬に向け、多数メーカーのエヴァンゲリオン関連情報が公開された。",
-   "2월 10일 마쿠하리 멧세 원더 페스티벌 2019 겨울을 앞두고 다수 메이커의 에반게리온 정보가 공개됐다.",
-   "Wonder Festival 2019 invierno, 10 de febrero en Makuhari Messe: muchas figuras Evangelion.",
-   "Wonder Festival 2019 hiver, 10 février à Makuhari Messe : nombreuses figurines Evangelion."
-  ],
-  "p1": [
-   "日期／期間：2019-02-05",
-   "日期／期間：2019-02-05",
-   "日期／期间：2019-02-05",
-   "Date / Period: 2019-02-05",
-   "日付・期間：2019-02-05",
-   "날짜·기간：2019-02-05",
-   "Fecha / periodo: 2019-02-05",
-   "Date / période: 2019-02-05"
-  ]
- }
+  "coverage": {
+    "sourceImages": 14,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-28"
 }

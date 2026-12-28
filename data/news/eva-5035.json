@@ -1,83 +1,216 @@
 {
- "id": "eva-5035",
- "publishedAt": "2018-12-26",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/5035",
-   "label": "EVA INFO JP",
-   "publishedAt": "2018-12-26"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "2019年亥年展銷舉行，紀念插圖公開及新年活動 2019 Year of the Boar Fair, Commemorative Illustration and New Year Campaign 2019年亥年フェア開催！記念イラスト公開＆お年玉キャンペーンも♪|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/5035",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2018 年 12 月 26 日",
-   "2018 年 12 月 26 日",
-   "2018 年 12 月 26 日",
-   "26 Dec 2018",
-   "2018年12月26日",
-   "2018년 12월 26일",
-   "26 dic 2018",
-   "26 déc. 2018"
+  "id": "eva-5035",
+  "publishedAt": "2018-12-26",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2019-01-01",
+    "end": "2019-01-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/5035",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-12-26"
+    }
   ],
-  "t": [
-   "2019年亥年展銷舉行，紀念插圖公開及新年活動",
-   "2019年亥年展銷舉行，紀念插圖公開及新年活動",
-   "2019年亥年展销举行，纪念插图公开及新年活动",
-   "2019 Year of the Boar Fair, Commemorative Illustration and New Year Campaign",
-   "2019年亥年フェア開催、記念イラスト公開＆お年玉キャンペーン",
-   "2019년 돼지해 페어 개최, 기념 일러스트 공개＆새해 캠페인",
-   "Feria del Año del Jabalí 2019, ilustración conmemorativa y campaña de Año Nuevo",
-   "Foire de l'Année du Sanglier 2019, illustration commémorative et campagne du Nouvel An"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "真嗣與薰袴裝新繪插圖公開，亥年展銷於池袋EVA STORE及箱根湯本えゔぁ屋同時舉行。",
-   "真嗣同薰袴裝新繪插圖公開，亥年展銷喺池袋EVA STORE同箱根湯本えゔぁ屋同時舉行。",
-   "真嗣与薰袴装新绘插图公开，亥年展销于池袋EVA STORE及箱根汤本えゔぁ屋同时举行。",
-   "New hakama-clad Shinji and Kaworu art was revealed, with the Year of the Boar fair at Ikebukuro EVA Store and Hakone-Yumoto Evaya.",
-   "袴姿のシンジ＆カヲル描き下ろしイラストが公開され、亥年フェアが池袋エヴァストアと箱根湯本えゔぁ屋で同時開催された。",
-   "하카마 차림 신지＆카오루 신규 일러스트가 공개되고 돼지해 페어가 이케부쿠로 에바 스토어와 하코네유모토 에바야에서 동시 개최됐다.",
-   "Se reveló arte nuevo de Shinji y Kaworu con hakama, con la feria del Año del Jabalí en EVA Store Ikebukuro y Evaya de Hakone-Yumoto.",
-   "Nouvel artwork de Shinji et Kaworu en hakama dévoilé, foire de l'Année du Sanglier chez EVA Store Ikebukuro et Evaya Hakone-Yumoto."
+  "search": "亥年フェア Year of the Boar シンジ カヲル Shinji Kaworu 袴 hakama えゔぁ屋 Eva-ya 箱根湯本 Hakone Yumoto 池袋 Ikebukuro ポストカード クリアファイル ボールペン 豆皿 湯のみ アートケット |cat.news",
+  "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-21509f1e1d6ad996ad225b122b2bf69d.webp",
+  "link": "https://www.eva-info.jp/5035",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2018 年 12 月 26 日",
+      "2018 年 12 月 26 日",
+      "2018 年 12 月 26 日",
+      "26 Dec 2018",
+      "2018年12月26日",
+      "2018년 12월 26일",
+      "26 dic 2018",
+      "26 déc. 2018"
+    ],
+    "t": [
+      "2019年亥年展銷舉行，紀念插圖公開及新年活動",
+      "2019年亥年展銷舉行，紀念插圖公開及新年活動",
+      "2019年亥年展销举行，纪念插图公开及新年活动",
+      "2019 Year of the Boar Fair, Commemorative Illustration and New Year Campaign",
+      "2019年亥年フェア開催、記念イラスト公開＆お年玉キャンペーン",
+      "2019년 해년(돼지띠) 페어 개최, 기념 일러스트 공개와 새해 캠페인",
+      "Feria del Año del Jabalí 2019, ilustración conmemorativa y campaña de Año Nuevo",
+      "Foire de l'année du Sanglier 2019, illustration commémorative et campagne du Nouvel An"
+    ],
+    "short": [
+      "真嗣與薰袴裝新繪插圖公開，亥年展銷於池袋 EVANGELION STORE 及箱根湯本えゔぁ屋同時舉行。",
+      "真嗣與薰袴裝新繪插圖公開，亥年展銷於池袋 EVANGELION STORE 及箱根湯本えゔぁ屋同時舉行。",
+      "真嗣与薰袴装新绘插图公开，亥年展销于池袋 EVANGELION STORE 及箱根汤本えゔぁ屋同时举行。",
+      "A new illustration of Shinji and Kaworu in hakama was revealed, with the Year of the Boar fair held at Evangelion Store Ikebukuro and Hakone Yumoto Eva-ya.",
+      "シンジ＆カヲル袴姿の描き下ろしイラストが公開され、亥年フェアが池袋エヴァストアと箱根湯本えゔぁ屋で同時開催された。",
+      "신지와 카오루의 하카마 차림 신규 일러스트가 공개됐고, 해년 페어가 이케부쿠로 에반게리온 스토어와 하코네 유모토 에바야에서 동시 개최됐다.",
+      "Se reveló una nueva ilustración de Shinji y Kaworu con hakama, con la feria del Año del Jabalí en Evangelion Store Ikebukuro y Hakone Yumoto Eva-ya.",
+      "Une nouvelle illustration de Shinji et Kaworu en hakama a été dévoilée, avec la foire de l'année du Sanglier à l'Evangelion Store Ikebukuro et à Hakone Yumoto Eva-ya."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2019年亥年展銷於2018年12月26日（星期三）公佈，真嗣與薰穿袴、抱小野豬的新繪插圖公開。展銷在池袋 EVANGELION STORE TOKYO-01 與箱根湯本えゔぁ屋同時舉行：池袋2019年1月1日（星期二、公眾假期）至1月31日（星期四），箱根1月2日（星期三）至1月31日（星期四），箱根店1月9日（星期三）定休、1月2日起營業。</p><h4>詳情</h4><p>店內購物滿1,000日圓（含稅）每單送「2019亥年明信片」1張，池袋店1月1日起發售的福袋除外。兩店展出新繪插圖等身大立牌。同期新年活動：到店拍攝「真嗣＆薰立牌」照片，加指定標籤投稿 Instagram 或 Twitter，抽選各1人送真嗣立牌、薰立牌；詳情須在店內確認，原文未列指定標籤文字。</p><h4>詳情</h4><p>新商品2019年1月1日（星期二、公眾假期）發售，箱根店1月2日（星期三）起；發售地點 EVANGELION STORE 網店、TOKYO-01（池袋）、箱根湯本えゔぁ屋。圖示商品（均加稅）：透明文件夾（全2款，真嗣／薰）各350日圓；原子筆（全2款）各450日圓；豆皿套裝（真嗣＆薰＆13號機，3枚組，直徑約7厘米）1,400日圓；茶杯套裝（真嗣／薰2隻）1,600日圓；藝術毯（アートケット）4,000日圓。圖片為示意，實際商品可能不同；特典與商品數量有限，售完即止，規格內容可能未預告變更。</p><h4>相關資訊</h4><p>EVANGELION STORE：<a href=\"https://www.evastore.jp/\">evastore.jp</a>。</p>",
+      "<h4>概要</h4><p>2019年亥年展銷於2018年12月26日（星期三）公佈，真嗣與薰穿袴、抱小野豬的新繪插圖公開。展銷在池袋 EVANGELION STORE TOKYO-01 與箱根湯本えゔぁ屋同時舉行：池袋2019年1月1日（星期二、公眾假期）至1月31日（星期四），箱根1月2日（星期三）至1月31日（星期四），箱根店1月9日（星期三）定休、1月2日起營業。</p><h4>詳情</h4><p>店內購物滿1,000日圓（含稅）每單送「2019亥年明信片」1張，池袋店1月1日起發售的福袋除外。兩店展出新繪插圖等身大立牌。同期新年活動：到店拍攝「真嗣＆薰立牌」照片，加指定標籤投稿 Instagram 或 Twitter，抽選各1人送真嗣立牌、薰立牌；詳情須在店內確認，原文未列指定標籤文字。</p><h4>詳情</h4><p>新商品2019年1月1日（星期二、公眾假期）發售，箱根店1月2日（星期三）起；發售地點 EVANGELION STORE 網店、TOKYO-01（池袋）、箱根湯本えゔぁ屋。圖示商品（均加稅）：透明文件夾（全2款，真嗣／薰）各350日圓；原子筆（全2款）各450日圓；豆皿套裝（真嗣＆薰＆13號機，3枚組，直徑約7厘米）1,400日圓；茶杯套裝（真嗣／薰2隻）1,600日圓；藝術毯（アートケット）4,000日圓。圖片為示意，實際商品可能不同；特典與商品數量有限，售完即止，規格內容可能未預告變更。</p><h4>相關資訊</h4><p>EVANGELION STORE：<a href=\"https://www.evastore.jp/\">evastore.jp</a>。</p>",
+      "<h4>概要</h4><p>2019年亥年展销于2018年12月26日（星期三）公布，真嗣与薰穿袴、抱小野猪的新绘插图公开。展销在池袋 EVANGELION STORE TOKYO-01 与箱根汤本えゔぁ屋同时举行：池袋2019年1月1日（星期二、公众假期）至1月31日（星期四），箱根1月2日（星期三）至1月31日（星期四），箱根店1月9日（星期三）定休、1月2日起营业。</p><h4>详情</h4><p>店内购物满1,000日圆（含税）每单送“2019亥年明信片”1张，池袋店1月1日起发售的福袋除外。两店展出新绘插图等身大立牌。同期新年活动：到店拍摄“真嗣＆薰立牌”照片，加指定标签投稿 Instagram 或 Twitter，抽选各1人送真嗣立牌、薰立牌；详情须在店内确认，原文未列指定标签文字。</p><h4>详情</h4><p>新商品2019年1月1日（星期二、公众假期）发售，箱根店1月2日（星期三）起；发售地点 EVANGELION STORE 网店、TOKYO-01（池袋）、箱根汤本えゔぁ屋。图示商品（均加税）：透明文件夹（全2款，真嗣／薰）各350日圆；原子笔（全2款）各450日圆；豆皿套装（真嗣＆薰＆13号机，3枚组，直径约7厘米）1,400日圆；茶杯套装（真嗣／薰2只）1,600日圆；艺术毯（アートケット）4,000日圆。图片为示意，实际商品可能不同；特典与商品数量有限，售完即止，规格内容可能未预告变更。</p><h4>相关信息</h4><p>EVANGELION STORE：<a href=\"https://www.evastore.jp/\">evastore.jp</a>。</p>",
+      "<h4>Overview</h4><p>The 2019 Year of the Boar fair was announced on Wednesday 26 December 2018, revealing a new illustration of Shinji and Kaworu in hakama holding boar piglets. It ran at Evangelion Store Tokyo-01, Ikebukuro, and Hakone Yumoto Eva-ya: Ikebukuro from Tuesday 1 January 2019 (public holiday) to Thursday 31 January, Hakone from Wednesday 2 January to Thursday 31 January, with Eva-ya closed Wednesday 9 January and opening for the year from 2 January.</p><h4>Details</h4><p>In-store purchases of ¥1,000 or more tax included earned one 2019 Year of the Boar postcard per transaction, excluding the lucky bags sold at Ikebukuro from 1 January. Life-size stand panels of the new illustration were displayed at both shops. In the concurrent New Year campaign, visitors who photographed the Shinji & Kaworu stand panel in store and posted it to Instagram or Twitter with the designated hashtag entered a draw for one Shinji panel and one Kaworu panel, one winner each; details were to be checked in store, and the hashtag text was not given in the announcement.</p><h4>Details</h4><p>New goods were released Tuesday 1 January 2019 (public holiday), from Wednesday 2 January at Hakone, at the Evangelion Store online shop, Tokyo-01 (Ikebukuro) and Hakone Yumoto Eva-ya. Shown items (all plus tax): clear files (2 types, Shinji/Kaworu), ¥350 each; ballpoint pens (2 types), ¥450 each; small-plate set (Shinji, Kaworu and Unit-13, set of 3, about 7cm diameter), ¥1,400; teacup set (Shinji/Kaworu pair), ¥1,600; art blanket (アートケット), ¥4,000. Images are illustrative and actual products could differ; bonuses and goods were limited, while stocks lasted, and specifications could change without notice.</p><h4>Related</h4><p>Evangelion Store: <a href=\"https://www.evastore.jp/\">evastore.jp</a>.</p>",
+      "<h4>概要</h4><p>2019年亥年フェアが2018年12月26日（水）に発表され、袴姿で子イノシシを抱くシンジ＆カヲルの描き下ろしイラストが公開された。池袋EVANGELION STORE TOKYO-01と箱根湯本えゔぁ屋で同時開催し、池袋は2019年1月1日（火・祝）～1月31日（木）、箱根は1月2日（水）～1月31日（木）、えゔぁ屋は1月9日（水）定休で1月2日から営業。</p><h4>詳細</h4><p>店内で税込1,000円以上購入すると1会計につき「2019亥年ポストカード」1枚がプレゼントされ、池袋で1月1日から販売の福袋は対象外。両店で描き下ろしイラストの等身大パネルが展示された。同時期のお年玉キャンペーンでは、店頭で「シンジ＆カヲル スタンドパネル」の写真を撮り、指定ハッシュタグを付けてInstagramかTwitterに投稿した人の中から抽選で各1名にシンジ／カヲルのスタンドパネルがプレゼントされた。詳細は店頭確認で、指定ハッシュタグは未掲載。</p><h4>詳細</h4><p>新商品は2019年1月1日（火・祝）発売、箱根は1月2日（水）からで、発売場所はEVANGELION STORE通販、TOKYO-01（池袋）、箱根湯本えゔぁ屋。画像の商品（税別）：クリアファイル（全2種、シンジ／カヲル）各350円、ボールペン（全2種）各450円、豆皿セット（シンジ＆カヲル＆13号機、3枚セット、直径約7cm）1,400円、湯のみセット（シンジ／カヲル）1,600円、アートケット4,000円。画像はイメージで実際の商品と異なる場合があり、特典・商品は数量限定で品切れ次第終了、仕様・内容は予告なく変更になる場合がある。</p><h4>関連情報</h4><p>EVANGELION STORE：<a href=\"https://www.evastore.jp/\">evastore.jp</a>。</p>",
+      "<h4>개요</h4><p>2019년 해년 페어가 2018년 12월 26일 수요일에 발표됐고, 하카마 차림으로 아기 멧돼지를 안은 신지와 카오루의 신규 일러스트가 공개됐다. 이케부쿠로 에반게리온 스토어 도쿄-01과 하코네 유모토 에바야에서 동시 개최됐으며, 이케부쿠로는 2019년 1월 1일 화요일(공휴일)~1월 31일 목요일, 하코네는 1월 2일 수요일~1월 31일 목요일, 에바야는 1월 9일 수요일 정기 휴무이고 1월 2일부터 영업했다.</p><h4>상세</h4><p>점포에서 세금 포함 1,000엔 이상 구매하면 1회계당 '2019 해년 엽서' 1장을 증정했으며, 이케부쿠로에서 1월 1일부터 판매한 복주머니는 제외됐다. 양 점포에 신규 일러스트 등신대 패널이 전시됐다. 동시기 새해 캠페인에서는 점포에서 '신지&카오루 스탠드 패널' 사진을 찍어 지정 해시태그와 함께 인스타그램이나 트위터에 게시한 사람 중 추첨으로 각 1명에게 신지/카오루 스탠드 패널을 증정했다. 상세는 점포 확인이며 지정 해시태그는 미기재.</p><h4>상세</h4><p>신상품은 2019년 1월 1일 화요일(공휴일) 발매, 하코네는 1월 2일 수요일 이후로, 판매처는 에반게리온 스토어 온라인, 도쿄-01(이케부쿠로), 하코네 유모토 에바야였다. 이미지 상품(세금 별도): 클리어 파일(전 2종, 신지/카오루) 각 350엔, 볼펜(전 2종) 각 450엔, 작은 접시 세트(신지&카오루&13호기, 3장 세트, 지름 약 7cm) 1,400엔, 찻잔 세트(신지/카오루) 1,600엔, 아트 담요 4,000엔. 이미지는 예시로 실제 상품과 다를 수 있고, 특전·상품은 수량 한정으로 품절 시 종료, 사양·내용은 예고 없이 변경될 수 있었다.</p><h4>관련 정보</h4><p>에반게리온 스토어: <a href=\"https://www.evastore.jp/\">evastore.jp</a>.</p>",
+      "<h4>Resumen</h4><p>La feria del Año del Jabalí 2019 se anunció el miércoles 26 de diciembre de 2018, con una nueva ilustración de Shinji y Kaworu con hakama sosteniendo jabatos. Se celebró en Evangelion Store Tokyo-01, Ikebukuro, y Hakone Yumoto Eva-ya: Ikebukuro del martes 1 de enero de 2019 (festivo) al jueves 31 de enero, Hakone del miércoles 2 al jueves 31 de enero, con Eva-ya cerrada el miércoles 9 de enero y abierta desde el 2 de enero.</p><h4>Detalles</h4><p>Las compras en tienda de 1.000 yenes o más impuestos incluidos recibían una postal del Año del Jabalí 2019 por transacción, excluidas las bolsas de la suerte de Ikebukuro desde el 1 de enero. Ambas tiendas exhibieron paneles de tamaño natural de la nueva ilustración. En la campaña simultánea de Año Nuevo, fotografiar el panel de Shinji y Kaworu en tienda y publicarlo en Instagram o Twitter con el hashtag designado participaba en un sorteo de un panel de Shinji y uno de Kaworu, un ganador cada uno; detalles en tienda, hashtag no indicado.</p><h4>Detalles</h4><p>Los productos nuevos salieron el martes 1 de enero de 2019 (festivo), desde el miércoles 2 en Hakone, en la tienda en línea Evangelion Store, Tokyo-01 (Ikebukuro) y Hakone Yumoto Eva-ya. Artículos mostrados (más impuestos): carpetas transparentes (2 tipos, Shinji/Kaworu), 350 yenes cada una; bolígrafos (2 tipos), 450 yenes cada uno; set de platillos (Shinji, Kaworu y Unidad-13, juego de 3, unos 7 cm de diámetro), 1.400 yenes; set de tazas de té (pareja Shinji/Kaworu), 1.600 yenes; manta artística, 4.000 yenes. Imágenes ilustrativas, productos reales podían diferir; bonos y artículos limitados hasta agotar existencias, especificaciones sujetas a cambio sin aviso.</p><h4>Relacionado</h4><p>Evangelion Store: <a href=\"https://www.evastore.jp/\">evastore.jp</a>.</p>",
+      "<h4>Aperçu</h4><p>La foire de l'année du Sanglier 2019 a été annoncée le mercredi 26 décembre 2018, avec une nouvelle illustration de Shinji et Kaworu en hakama tenant des marcassins. Elle s'est tenue à l'Evangelion Store Tokyo-01, Ikebukuro, et à Hakone Yumoto Eva-ya : Ikebukuro du mardi 1er janvier 2019 (jour férié) au jeudi 31 janvier, Hakone du mercredi 2 au jeudi 31 janvier, Eva-ya fermée le mercredi 9 janvier et ouverte dès le 2 janvier.</p><h4>Détails</h4><p>Tout achat en magasin de 1 000 yens ou plus taxes incluses donnait une carte postale de l'année du Sanglier 2019 par transaction, hors lucky bags vendus à Ikebukuro dès le 1er janvier. Des panneaux grandeur nature de la nouvelle illustration étaient exposés dans les deux magasins. Dans la campagne du Nouvel An simultanée, photographier le panneau Shinji & Kaworu en magasin et le publier sur Instagram ou Twitter avec le hashtag désigné participait à un tirage pour un panneau Shinji et un panneau Kaworu, un gagnant chacun ; détails en magasin, hashtag non indiqué.</p><h4>Détails</h4><p>Les nouveautés sont sorties le mardi 1er janvier 2019 (jour férié), dès le mercredi 2 à Hakone, sur la boutique en ligne Evangelion Store, à Tokyo-01 (Ikebukuro) et Hakone Yumoto Eva-ya. Articles montrés (plus taxes) : pochettes transparentes (2 types, Shinji/Kaworu), 350 yens pièce ; stylos-bille (2 types), 450 yens pièce ; set de petites assiettes (Shinji, Kaworu et Unité-13, jeu de 3, environ 7 cm de diamètre), 1 400 yens ; set de tasses à thé (paire Shinji/Kaworu), 1 600 yens ; couverture artistique, 4 000 yens. Images illustratives, produits réels pouvant différer ; bonus et articles limités jusqu'à épuisement, spécifications modifiables sans préavis.</p><h4>Liens</h4><p>Evangelion Store : <a href=\"https://www.evastore.jp/\">evastore.jp</a>.</p>"
+    ],
+    "d": [
+      "真嗣與薰袴裝新繪插圖公開，亥年展銷於池袋 EVANGELION STORE 及箱根湯本えゔぁ屋同時舉行。",
+      "真嗣與薰袴裝新繪插圖公開，亥年展銷於池袋 EVANGELION STORE 及箱根湯本えゔぁ屋同時舉行。",
+      "真嗣与薰袴装新绘插图公开，亥年展销于池袋 EVANGELION STORE 及箱根汤本えゔぁ屋同时举行。",
+      "A new illustration of Shinji and Kaworu in hakama was revealed, with the Year of the Boar fair held at Evangelion Store Ikebukuro and Hakone Yumoto Eva-ya.",
+      "シンジ＆カヲル袴姿の描き下ろしイラストが公開され、亥年フェアが池袋エヴァストアと箱根湯本えゔぁ屋で同時開催された。",
+      "신지와 카오루의 하카마 차림 신규 일러스트가 공개됐고, 해년 페어가 이케부쿠로 에반게리온 스토어와 하코네 유모토 에바야에서 동시 개최됐다.",
+      "Se reveló una nueva ilustración de Shinji y Kaworu con hakama, con la feria del Año del Jabalí en Evangelion Store Ikebukuro y Hakone Yumoto Eva-ya.",
+      "Une nouvelle illustration de Shinji et Kaworu en hakama a été dévoilée, avec la foire de l'année du Sanglier à l'Evangelion Store Ikebukuro et à Hakone Yumoto Eva-ya."
+    ],
+    "p1": [
+      "展銷：2019-01-01 至 2019-01-31（箱根1月2日起）",
+      "展銷：2019-01-01 至 2019-01-31（箱根1月2日起）",
+      "展销：2019-01-01 至 2019-01-31（箱根1月2日起）",
+      "Fair: 1–31 Jan 2019 (Hakone from 2 Jan)",
+      "フェア：2019-01-01～2019-01-31（箱根は1月2日から）",
+      "페어: 2019-01-01~2019-01-31(하코네는 1월 2일부터)",
+      "Feria: 1–31 ene 2019 (Hakone desde el 2 ene)",
+      "Foire : 1er–31 janv. 2019 (Hakone dès le 2 janv.)"
+    ],
+    "p2": [
+      "購物滿1,000日圓含稅送亥年明信片",
+      "購物滿1,000日圓含稅送亥年明信片",
+      "购物满1,000日圆含税送亥年明信片",
+      "Year of the Boar postcard with ¥1,000 tax-included purchases",
+      "税込1,000円以上購入で亥年ポストカード",
+      "세금 포함 1,000엔 이상 구매 시 해년 엽서",
+      "Postal del Año del Jabalí con compras de 1.000 yenes impuestos incluidos",
+      "Carte postale de l'année du Sanglier dès 1 000 yens taxes incluses"
+    ],
+    "gal1": [
+      "真嗣與薰袴裝抱小野豬新繪插圖",
+      "真嗣與薰袴裝抱小野豬新繪插圖",
+      "真嗣与薰袴装抱小野猪新绘插图",
+      "New illustration of Shinji and Kaworu in hakama holding boar piglets",
+      "袴姿で子イノシシを抱くシンジとカヲルの描き下ろしイラスト",
+      "하카마 차림으로 아기 멧돼지를 안은 신지와 카오루 신규 일러스트",
+      "Nueva ilustración de Shinji y Kaworu con hakama sosteniendo jabatos",
+      "Nouvelle illustration de Shinji et Kaworu en hakama tenant des marcassins"
+    ],
+    "gal2": [
+      "2019亥年明信片「迎春2019」",
+      "2019亥年明信片「迎春2019」",
+      "2019亥年明信片“迎春2019”",
+      "2019 Year of the Boar postcard, Welcome Spring 2019",
+      "2019亥年ポストカード「迎春2019」",
+      "2019 해년 엽서 '영춘 2019'",
+      "Postal del Año del Jabalí 2019, Bienvenida la primavera 2019",
+      "Carte postale de l'année du Sanglier 2019, Bienvenue au printemps 2019"
+    ],
+    "gal3": [
+      "真嗣及薰等身大立牌",
+      "真嗣及薰等身大立牌",
+      "真嗣及薰等身大立牌",
+      "Life-size Shinji and Kaworu stand panels",
+      "シンジとカヲルの等身大パネル",
+      "신지와 카오루 등신대 패널",
+      "Paneles de tamaño natural de Shinji y Kaworu",
+      "Panneaux grandeur nature de Shinji et Kaworu"
+    ],
+    "gal4": [
+      "透明文件夾全2款，各350日圓加稅",
+      "透明文件夾全2款，各350日圓加稅",
+      "透明文件夹全2款，各350日圆加税",
+      "Clear files, 2 types, ¥350 each plus tax",
+      "クリアファイル全2種、各350円＋税",
+      "클리어 파일 전 2종, 각 350엔+세",
+      "Carpetas transparentes, 2 tipos, 350 yenes cada una más impuestos",
+      "Pochettes transparentes, 2 types, 350 yens pièce plus taxes"
+    ],
+    "gal5": [
+      "原子筆全2款，各450日圓加稅",
+      "原子筆全2款，各450日圓加稅",
+      "原子笔全2款，各450日圆加税",
+      "Ballpoint pens, 2 types, ¥450 each plus tax",
+      "ボールペン全2種、各450円＋税",
+      "볼펜 전 2종, 각 450엔+세",
+      "Bolígrafos, 2 tipos, 450 yenes cada uno más impuestos",
+      "Stylos-bille, 2 types, 450 yens pièce plus taxes"
+    ],
+    "gal6": [
+      "豆皿套裝3枚組（真嗣、薰、13號機），直徑約7厘米，1,400日圓加稅",
+      "豆皿套裝3枚組（真嗣、薰、13號機），直徑約7厘米，1,400日圓加稅",
+      "豆皿套装3枚组（真嗣、薰、13号机），直径约7厘米，1,400日圆加税",
+      "Small-plate set of 3 (Shinji, Kaworu, Unit-13), about 7cm diameter, ¥1,400 plus tax",
+      "豆皿セット3枚組（シンジ、カヲル、13号機）、直径約7cm、1,400円＋税",
+      "작은 접시 세트 3장(신지, 카오루, 13호기), 지름 약 7cm, 1,400엔+세",
+      "Set de 3 platillos (Shinji, Kaworu, Unidad-13), unos 7 cm, 1.400 yenes más impuestos",
+      "Set de 3 petites assiettes (Shinji, Kaworu, Unité-13), environ 7 cm, 1 400 yens plus taxes"
+    ],
+    "gal7": [
+      "茶杯套裝（真嗣、薰），1,600日圓加稅",
+      "茶杯套裝（真嗣、薰），1,600日圓加稅",
+      "茶杯套装（真嗣、薰），1,600日圆加税",
+      "Teacup set (Shinji, Kaworu), ¥1,600 plus tax",
+      "湯のみセット（シンジ、カヲル）、1,600円＋税",
+      "찻잔 세트(신지, 카오루), 1,600엔+세",
+      "Set de tazas de té (Shinji, Kaworu), 1.600 yenes más impuestos",
+      "Set de tasses à thé (Shinji, Kaworu), 1 600 yens plus taxes"
+    ],
+    "gal8": [
+      "藝術毯，4,000日圓加稅",
+      "藝術毯，4,000日圓加稅",
+      "艺术毯，4,000日圆加税",
+      "Art blanket, ¥4,000 plus tax",
+      "アートケット、4,000円＋税",
+      "아트 담요, 4,000엔+세",
+      "Manta artística, 4.000 yenes más impuestos",
+      "Couverture artistique, 4 000 yens plus taxes"
+    ]
+  },
+  "releaseAt": "2019-01-01",
+  "images": [
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b5d8a5d69ea34729ce05c67d1ebcea77.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac5795932335cd31825caa0da2a1219d.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cf7d4055adf5516ec238944b9817b8b5.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-58954f25b591f9d79788072f0f454186.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3bba1aa25660c185ae827fc9646a1d84.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d0ad5f9c049bc7fe3ff59326d8b0b931.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-73827a7655ca157906f3834960dc66da.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7615a08fca15530ea96e1dcb144643a3.webp",
+      "altKey": "gal8"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>真嗣與薰袴裝新繪插圖公開，亥年展銷於池袋EVA STORE及箱根湯本えゔぁ屋同時舉行。</p><h4>詳情</h4><p>店內購物滿1,000日圓含稅每單送「2019亥年明信片」1張（福袋除外），池袋1月1至31日、箱根1月2至31日（9日休業），兩店展出等身大立牌。拍攝真嗣＆薰立牌照片加指定標籤投稿Instagram或Twitter，各抽1人送真嗣／薰立牌。新商品1月1日於網店、池袋及箱根（2日起）發售。</p>",
-   "<h4>概要</h4><p>真嗣同薰袴裝新繪插圖公開，亥年展銷喺池袋EVA STORE同箱根湯本えゔぁ屋同時舉行。</p><h4>詳情</h4><p>店內購物滿1,000日圓含稅每單送「2019亥年明信片」1張（福袋除外），池袋1月1至31日、箱根1月2至31日（9日休業），兩店展出等身大立牌。拍攝真嗣＆薰立牌照片加指定標籤投稿Instagram或Twitter，各抽1人送真嗣／薰立牌。新商品1月1日喺網店、池袋同箱根（2日起）發售。</p>",
-   "<h4>概要</h4><p>真嗣与薰袴装新绘插图公开，亥年展销于池袋EVA STORE及箱根汤本えゔぁ屋同时举行。</p><h4>详情</h4><p>店内购物满1,000日元含税每单送「2019亥年明信片」1张（福袋除外），池袋1月1至31日、箱根1月2至31日（9日休业），两店展出等身大立牌。拍摄真嗣＆薰立牌照片加指定标签投稿Instagram或Twitter，各抽1人送真嗣／薰立牌。新商品1月1日于网店、池袋及箱根（2日起）发售。</p>",
-   "<h4>Overview</h4><p>New hakama-clad Shinji and Kaworu art was revealed, with the Year of the Boar fair at Ikebukuro EVA Store and Hakone-Yumoto Evaya.</p><h4>Details</h4><p>Spending ¥1,000 tax included earned a 2019 Boar postcard per transaction (lucky bags excluded): Ikebukuro 1–31 January, Hakone 2–31 January (closed 9th), with life-size panels at both. Posting a panel photo with the campaign hashtag on Instagram or Twitter entered a draw for Shinji or Kaworu panels, one each. New goods launched 1 January online and Ikebukuro, 2 January Hakone.</p>",
-   "<h4>概要</h4><p>袴姿のシンジ＆カヲル描き下ろしイラストが公開され、亥年フェアが池袋エヴァストアと箱根湯本えゔぁ屋で同時開催された。</p><h4>詳細</h4><p>税込1,000円以上で1会計につき「2019亥年ポストカード」1枚（福袋除く）。池袋1月1～31日、箱根1月2～31日（9日定休）、等身大パネル展示。パネル写真を指定ハッシュタグでInstagram/Twitter投稿すると抽選で各1名にシンジ/カヲルパネル。新商品は1月1日に通販・池袋、2日から箱根で発売。</p>",
-   "<h4>개요</h4><p>하카마 차림 신지＆카오루 신규 일러스트가 공개되고 돼지해 페어가 이케부쿠로 에바 스토어와 하코네유모토 에바야에서 동시 개최됐다.</p><h4>상세</h4><p>세금 포함 1,000엔 이상 구매 시 1회계당 「2019 돼지해 포스트카드」 1장(복주머니 제외). 이케부쿠로 1월 1~31일, 하코네 1월 2~31일(9일 휴무), 등신대 패널 전시. 패널 사진을 지정 해시태그로 인스타그램/트위터에投稿하면 추첨 각 1명에게 신지/카오루 패널. 신상품은 1월 1일 통신판매·이케부쿠로, 2일부터 하코네 발매.</p>",
-   "<h4>Resumen</h4><p>Se reveló arte nuevo de Shinji y Kaworu con hakama, con la feria del Año del Jabalí en EVA Store Ikebukuro y Evaya de Hakone-Yumoto.</p><h4>Detalles</h4><p>Gastar 1.000 yenes impuestos incluidos daba una postal del Jabalí 2019 por compra (bolsas de la suerte excluidas): Ikebukuro 1–31 de enero, Hakone 2–31 (cerrado el 9), paneles a tamaño real en ambas. Publicar foto del panel con el hashtag en Instagram o Twitter entraba en sorteo de paneles Shinji o Kaworu, uno cada uno. Nuevos productos el 1 de enero en línea e Ikebukuro, 2 en Hakone.</p>",
-   "<h4>Aperçu</h4><p>Nouvel artwork de Shinji et Kaworu en hakama dévoilé, foire de l'Année du Sanglier chez EVA Store Ikebukuro et Evaya Hakone-Yumoto.</p><h4>Détails</h4><p>1 000 yens taxes comprises d'achat donnaient une carte postale Sanglier 2019 par transaction (fukubukuro exclus) : Ikebukuro 1er–31 janvier, Hakone 2–31 janvier (fermé le 9), panneaux grandeur nature dans les deux. Publier une photo du panneau avec le hashtag sur Instagram ou Twitter participait au tirage des panneaux Shinji ou Kaworu, un chacun. Nouveaux produits le 1er janvier en ligne et Ikebukuro, le 2 à Hakone.</p>"
-  ],
-  "d": [
-   "真嗣與薰袴裝新繪插圖公開，亥年展銷於池袋EVA STORE及箱根湯本えゔぁ屋同時舉行。",
-   "真嗣同薰袴裝新繪插圖公開，亥年展銷喺池袋EVA STORE同箱根湯本えゔぁ屋同時舉行。",
-   "真嗣与薰袴装新绘插图公开，亥年展销于池袋EVA STORE及箱根汤本えゔぁ屋同时举行。",
-   "New hakama-clad Shinji and Kaworu art was revealed, with the Year of the Boar fair at Ikebukuro EVA Store and Hakone-Yumoto Evaya.",
-   "袴姿のシンジ＆カヲル描き下ろしイラストが公開され、亥年フェアが池袋エヴァストアと箱根湯本えゔぁ屋で同時開催された。",
-   "하카마 차림 신지＆카오루 신규 일러스트가 공개되고 돼지해 페어가 이케부쿠로 에바 스토어와 하코네유모토 에바야에서 동시 개최됐다.",
-   "Se reveló arte nuevo de Shinji y Kaworu con hakama, con la feria del Año del Jabalí en EVA Store Ikebukuro y Evaya de Hakone-Yumoto.",
-   "Nouvel artwork de Shinji et Kaworu en hakama dévoilé, foire de l'Année du Sanglier chez EVA Store Ikebukuro et Evaya Hakone-Yumoto."
-  ],
-  "p1": [
-   "日期／期間：2018-12-26",
-   "日期／期間：2018-12-26",
-   "日期／期间：2018-12-26",
-   "Date / Period: 2018-12-26",
-   "日付・期間：2018-12-26",
-   "날짜·기간：2018-12-26",
-   "Fecha / periodo: 2018-12-26",
-   "Date / période: 2018-12-26"
-  ]
- }
+  "coverage": {
+    "sourceImages": 9,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-28"
 }
