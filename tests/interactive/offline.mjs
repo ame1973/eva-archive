@@ -1,3 +1,4 @@
+import { compactSelector as css } from '../../lib/class-names.ts';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -59,10 +60,10 @@ export async function checkOffline({ page, goto, ok, browser, BASE, ROOT, firstD
     });
     try {
       await tab.goto(BASE + '/zh-Hant/people/maya-ibuki/', { waitUntil: 'domcontentloaded' });
-      await tab.locator('.detailcard [data-download]:enabled').waitFor();
+      await tab.locator(css('.detailcard [data-download]:enabled')).waitFor();
       gate.resolve();
       await tab.locator('.person .in .cardactions .bmbtn').waitFor();
-      const rows = tab.locator('.detailcard .cardactions');
+      const rows = tab.locator(css('.detailcard .cardactions'));
       ok(await rows.count() === 1 && await rows.evaluate((row) =>
         Array.from(row.children, (button) => button.className).join(',') === 'dlbtn,bmbtn,sharebtn'
         && row.scrollWidth <= row.clientWidth
@@ -98,9 +99,9 @@ export async function checkOffline({ page, goto, ok, browser, BASE, ROOT, firstD
        dialog gates the actual download (Esc cancels, nothing saved). */
     await tab.goto(BASE + href);
     await tab.waitForFunction(() => !!navigator.serviceWorker.controller);
-    const download = tab.locator('.detailcard [data-download="' + href + '"]');
+    const download = tab.locator(css('.detailcard [data-download="' + href + '"]'));
     await download.waitFor();
-    ok(await tab.evaluate(() => [...document.querySelector('.detailcard .cardactions').children]
+    ok(await tab.locator(css('.detailcard .cardactions')).evaluate(row => [...row.children]
       .map((el) => el.className).join(',') === 'dlbtn,bmbtn,sharebtn'),
       'action row order is download, bookmark, share');
     ok((await download.textContent()).includes('Offline cache'), 'offline cache button label with icon');
@@ -167,10 +168,11 @@ export async function checkOffline({ page, goto, ok, browser, BASE, ROOT, firstD
     await reopened.waitForSelector('.dllist li a');
     ok(true, 'management page itself available offline');
     await reopened.locator('.dllist a[href="' + href + '"]').click();
-    await reopened.waitForSelector('.detailcard');
+    await reopened.waitForSelector(css('.detailcard'));
     await reopened.waitForFunction(() => document.querySelector('[data-download]')?.textContent.includes('Cached'));
     ok(true, 'article download control reads the offline index');
-    await reopened.waitForFunction(() => document.querySelector('.detailcard img')?.naturalWidth > 0);
+    await reopened.waitForFunction(selector => document.querySelector(selector)?.naturalWidth > 0,
+      css('.detailcard img'));
     ok(true, 'offline restart renders article and saved image after ordinary caches are evicted');
     await reopened.goto(BASE + '/downloads/');
     await reopened.locator('.dllist li .dlremove').first().click();

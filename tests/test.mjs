@@ -8,6 +8,8 @@
  * so adding news/collab records does not break the suite.
  */
 import fs from 'node:fs';
+import { classNames, compactClasses } from '../lib/class-names.ts';
+import { checkClassNames } from './class-names.mjs';
 import { checkPagination } from './static/pagination.mjs';
 import { checkMetadata } from './static/metadata.mjs';
 import { checkGuides } from './static/guides.mjs';
@@ -20,6 +22,7 @@ import sharp from 'sharp';
 import { inspectPage, verifyPages } from './seo.mjs';
 import { detailRecordIds } from '../scripts/detail-records.mjs';
 
+checkClassNames();
 const D = process.argv[2] ?? 'dist';
 let pass = 0;
 const ok = (cond, msg) => {
@@ -31,9 +34,13 @@ const ok = (cond, msg) => {
    re-quote unquoted values so assertions can use one spelling. */
 const requote = (html) =>
   html.replace(/([a-zA-Z-]+)=([^\s>"']+)(?=[\s>])/g, '$1="$2"');
+// Expand only class attributes for the readable markup assertions below.
+const originalClasses = new Map([...classNames].map(([name, alias]) => [alias, name]));
 const read = (p) => {
   const text = fs.readFileSync(path.join(D, p), 'utf8');
-  return p.endsWith('.html') ? requote(text) : text;
+  if (!p.endsWith('.html')) return text;
+  return requote(text).replace(/ class="([^"]*)"/g, (_, value) =>
+    ' class="' + value.replace(/\S+/g, name => originalClasses.get(name) ?? name) + '"');
 };
 const exists = (p) => fs.existsSync(path.join(D, p));
 
@@ -168,6 +175,10 @@ const { home, newsSlug, detail, collabSlug, collabDetail } = await checkMetadata
   D, ok, read, exists, requote, LANGS, slugs, collabRecords, listedCollabs, prefix,
 });
 
+const rawNews = fs.readFileSync(path.join(D, 'news/index.html'), 'utf8');
+ok(rawNews.includes(`class="${compactClasses('card newscard')}"`) &&
+  !rawNews.includes('class="card newscard"'), 'news cards use short class names');
+
 /* ---- slim pages: shell from cached asset, noscript nav ---- */
 ok(
   /<script src="\/shell\/zh-Hant\.[a-f0-9]{12}\.js" data-view="news"><\/script>/.test(detail),
@@ -187,6 +198,7 @@ ok(
 ok(detail.includes('<title>') && detail.includes('class="offlinks"'), 'news detail content server-rendered');
 for (const lang of LANGS) {
   const shellJs = read(`shell/${lang}.js`);
+  ok(shellJs.includes(`.${classNames.get('detailcover')}[data-bg]`), `${lang} early cover selector`);
   ok(shellJs.includes('mainnav') && shellJs.includes('toolbar'), `${lang} shell asset mainnav`);
   ok(shellJs.includes('langSel') && shellJs.includes('spoilToggle'), `${lang} shell asset search + language`);
   ok(shellJs.includes("localStorage.getItem('eva-lang')"), `${lang} shell asset preferences init`);
@@ -690,6 +702,8 @@ ok(!home.includes('hreflang="yue"'), 'home has no yue hreflang');
 const manifest = JSON.parse(read('manifest.webmanifest'));
 ok(manifest.name === 'EVA Archive' && manifest.icons.length === 4, 'PWA manifest');
 const notFound = read('404.html');
+ok(notFound.includes(String.raw`class=\"${compactClasses('card newscard')}\"`) &&
+  !notFound.includes('newscard'), 'embedded 404 cards use short class names');
 ok(
   notFound.includes('noindex') &&
     notFound.includes('404') &&

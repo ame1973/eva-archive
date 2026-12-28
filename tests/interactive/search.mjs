@@ -1,3 +1,4 @@
+import { compactSelector as css } from '../../lib/class-names.ts';
 import fs from 'node:fs';
 
 export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
@@ -103,13 +104,13 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
   /* ---- responsive card images + lightbox full derivative ---- */
   await page.setViewportSize({ width: 390, height: 844 });
   await goto('/zh-Hant/collab/');
-  await page.waitForSelector('.collabcard', { timeout: 15000 });
+  await page.waitForSelector(css('.collabcard'), { timeout: 15000 });
   /* Two-image cards carry the single 480px derivative with no
      srcset, sharing the backdrop download at any DPR. */
-  const twoImgs = page.locator('.cardimgs.two img');
+  const twoImgs = page.locator(css('.cardimgs.two img'));
   ok((await twoImgs.count()) > 0, 'two-image collab cards present');
   ok(
-    (await page.locator('.cardimgs.two img[srcset]').count()) === 0,
+    (await page.locator(css('.cardimgs.two img[srcset]')).count()) === 0,
     'two-image collab cards have no srcset',
   );
   const twoCdnSrcs = await twoImgs.evaluateAll((imgs) =>
@@ -126,11 +127,11 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
      first page may hold only two-image cards, so exercise the
      srcset + detail + lightbox path from the news list. */
   await goto('/zh-Hant/news/');
-  await page.waitForSelector('.newscard', { timeout: 15000 });
-  await page.waitForSelector('.newscard .bmbtn', { timeout: 15000 });
+  await page.waitForSelector(css('.newscard'), { timeout: 15000 });
+  await page.waitForSelector(css('.newscard .bmbtn'), { timeout: 15000 });
   ok(await page.locator('[data-download]').count() === 0,
     'offline cache button is detail-page only, absent from list cards');
-  const cdnCardImg = page.locator('.newscard img[srcset]').first();
+  const cdnCardImg = page.locator(css('.newscard img[srcset]')).first();
   ok((await cdnCardImg.count()) > 0, 'news list carries CDN srcset images');
   await cdnCardImg.scrollIntoViewIfNeeded();
   await cdnCardImg.evaluate((img) => img.currentSrc
@@ -144,18 +145,16 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
     mobileCurrentSrc.includes('/480/'),
     'mobile news list image loads the 480px derivative (' + mobileCurrentSrc + ')',
   );
-  const collabDetailHref = await cdnCardImg.evaluate((img) =>
-    img
-      .closest('.newscard')
-      ?.querySelector('a.cardtitlelink')
-      ?.getAttribute('href'),
+  const collabDetailHref = await cdnCardImg.evaluate((img, [card, link]) =>
+    img.closest(card)?.querySelector(link)?.getAttribute('href'),
+    [css('.newscard'), css('a.cardtitlelink')],
   );
   ok(!!collabDetailHref, 'news card links to its detail page');
   await goto(collabDetailHref);
-  await page.waitForSelector('.detailcover img, .newsgallery img', {
+  await page.waitForSelector(css('.detailcover img, .newsgallery img'), {
     timeout: 15000,
   });
-  const detailImg = page.locator('.newsgallery img[srcset], .detailcover img[srcset]').first();
+  const detailImg = page.locator(css('.newsgallery img[srcset], .detailcover img[srcset]')).first();
   await detailImg.scrollIntoViewIfNeeded();
   await detailImg.click();
   await page.waitForTimeout(400);
@@ -173,8 +172,8 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
   {
     const t56 = JSON.parse(fs.readFileSync('data/slugs.json', 'utf8')).collab.t56;
     const measureGallery = () =>
-      page.evaluate(() => {
-        const cells = [...document.querySelectorAll('.newsgallery figure')].map(
+      page.locator(css('.newsgallery figure')).evaluateAll(figures => {
+        const cells = figures.map(
           (fig) => {
             const wrap = fig.querySelector(':scope > span');
             const img = wrap?.querySelector('img');
@@ -227,8 +226,8 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
       }
     };
     await goto(`/zh-Hant/collab/${t56}/`);
-    await page.waitForSelector('.newsgallery > figure > span > img', { timeout: 15000 });
-    await page.locator('.newsgallery').scrollIntoViewIfNeeded();
+    await page.waitForSelector(css('.newsgallery > figure > span > img'), { timeout: 15000 });
+    await page.locator(css('.newsgallery')).scrollIntoViewIfNeeded();
     await page.waitForTimeout(600);
     checkRows(await measureGallery(), 'mobile');
     await page.setViewportSize({ width: 1280, height: 900 });
