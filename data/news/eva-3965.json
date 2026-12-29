@@ -1,87 +1,202 @@
 {
- "id": "eva-3965",
- "publishedAt": "2018-03-16",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/3965",
-   "label": "EVA INFO JP",
-   "publishedAt": "2018-03-16"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "《福音戰士》與《貓咪大戰爭》限期聯動開始，限定抽卡及關卡登場 Evangelion × The Battle Cats Limited Event Starts with Gacha and Stages エヴァンゲリオンとにゃんこ大戦争の期間限定コラボ開始、限定ガチャやステージ登場|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/3965",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2018 年 3 月 16 日",
-   "2018 年 3 月 16 日",
-   "2018 年 3 月 16 日",
-   "16 Mar 2018",
-   "2018年3月16日",
-   "2018년 3월 16일",
-   "16 mar 2018",
-   "16 mars 2018"
+  "id": "eva-3965",
+  "publishedAt": "2018-03-16",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2018-03-16",
+    "end": "2018-03-30"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/3965",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-03-16"
+    }
   ],
-  "t": [
-   "《福音戰士》與《貓咪大戰爭》限期聯動開始，限定抽卡及關卡登場",
-   "《福音戰士》與《貓咪大戰爭》限期聯動開始，限定抽卡及關卡登場",
-   "《福音战士》与《猫咪大战争》限期联动开始，限定抽卡及关卡登场",
-   "Evangelion × The Battle Cats Limited Event Starts with Gacha and Stages",
-   "エヴァンゲリオンとにゃんこ大戦争の期間限定コラボ開始、限定ガチャやステージ登場",
-   "에반게리온과 냥코 대전쟁 기간 한정 콜라보 시작, 한정 가차와 스테이지 등장",
-   "Evento limitado Evangelion × The Battle Cats con gacha y fases",
-   "Événement limité Evangelion × The Battle Cats, gacha et niveaux"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "聯動 3 月 16 至 30 日舉行，11 名限定角色抽卡及重現名戰關卡登場。",
-   "聯動 3 月 16 至 30 日舉行，11 名限定角色抽卡同重現名戰關卡登場。",
-   "联动 3 月 16 至 30 日举行，11 名限定角色抽卡及重现名战关卡登场。",
-   "16–30 Mar: gacha with 11 limited characters and stages recreating famous battles.",
-   "3月16～30日に開催され、限定キャラ11体のガチャや名勝負を再現したステージが登場。",
-   "3월 16~30일 개최되고 한정 캐릭터 11명의 가차와 명승부를 재현한 스테이지 등장.",
-   "16–30 mar.: gacha con 11 personajes limitados y fases de batallas famosas.",
-   "16–30 mars : gacha 11 personnages limités et niveaux de batailles célèbres."
+  "search": "エヴァンゲリオン にゃんこ大戦争 The Battle Cats 猫咪大戰爭 PONOS コラボガチャ ちびカヲル ネコゲンドウ |cat.news",
+  "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-abb7ac0be721b729602a10aa2fc3aa35.webp",
+  "link": "https://www.eva-info.jp/3965",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2018 年 3 月 16 日",
+      "2018 年 3 月 16 日",
+      "2018 年 3 月 16 日",
+      "16 Mar 2018",
+      "2018年3月16日",
+      "2018년 3월 16일",
+      "16 mar 2018",
+      "16 mars 2018"
+    ],
+    "t": [
+      "《福音戰士》×《貓咪大戰爭》限期聯動 2018 年 3 月 16 日至 30 日，限定抽卡及關卡登場",
+      "《福音戰士》×《貓咪大戰爭》限期聯動 2018 年 3 月 16 日至 30 日，限定抽卡及關卡登場",
+      "《福音战士》×《猫咪大战争》限期联动 2018 年 3 月 16 日至 30 日，限定抽卡及关卡登场",
+      "Evangelion × The Battle Cats limited event, 16–30 March 2018, with limited gacha and stages",
+      "「エヴァンゲリオン」×「にゃんこ大戦争」期間限定コラボ、2018年3月16日～30日、限定ガチャやコラボステージ登場",
+      "『에반게리온』×『냥코 대전쟁』 기간 한정 콜라보, 2018년 3월 16일~30일, 한정 가챠와 콜라보 스테이지 등장",
+      "Evento limitado Evangelion × The Battle Cats, 16–30 de marzo de 2018, con gacha y niveles limitados",
+      "Événement limité Evangelion × The Battle Cats, du 16 au 30 mars 2018, gacha et niveaux limités"
+    ],
+    "short": [
+      "聯動於 2018 年 3 月 16 日 11:00 至 3 月 30 日 10:59 舉行：11 名限定角色抽卡、重現名戰關卡、登入 5 日送 EX 角色、SNS 活動及 3 月 16 日直播。",
+      "聯動於 2018 年 3 月 16 日 11:00 至 3 月 30 日 10:59 舉行：11 名限定角色抽卡、重現名戰關卡、登入 5 日送 EX 角色、SNS 活動及 3 月 16 日直播。",
+      "联动于 2018 年 3 月 16 日 11:00 至 3 月 30 日 10:59 举行：11 名限定角色抽卡、重现名战关卡、登入 5 日送 EX 角色、SNS 活动及 3 月 16 日直播。",
+      "The event ran 11:00 on 16 March to 10:59 on 30 March 2018: gacha with 11 limited characters, stages recreating famous battles, an EX character for five login days, an SNS campaign and a 16 March livestream.",
+      "コラボは2018年3月16日11:00～3月30日10:59に開催。11体の限定キャラが登場するガチャ、名戦いを再現したステージ、5日間ログインでEXキャラ、SNSキャンペーン、3月16日の生放送が行われた。",
+      "콜라보는 2018년 3월 16일 11:00~3월 30일 10:59에 열렸다. 한정 캐릭터 11종이 등장하는 가챠, 명전투를 재현한 스테이지, 5일 로그인 시 EX 캐릭터, SNS 캠페인, 3월 16일 생방송이 진행됐다.",
+      "El evento fue de las 11:00 del 16 de marzo a las 10:59 del 30 de marzo de 2018: gacha con 11 personajes limitados, niveles que recreaban batallas famosas, personaje EX por cinco días de acceso, campaña SNS y directo el 16 de marzo.",
+      "L’événement a eu lieu de 11h00 le 16 mars à 10h59 le 30 mars 2018 : gacha avec 11 personnages limités, niveaux recréant des batailles célèbres, personnage EX pour cinq jours de connexion, campagne SNS et direct le 16 mars."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO JP 於 2018 年 3 月 16 日（星期五）公布，《福音戰士》與手機遊戲《貓咪大戰爭》（にゃんこ大戦争）限期聯動同日開始，舉行期間（預定）2018 年 3 月 16 日 11:00 至 3 月 30 日 10:59，遊戲內外舉行多項聯動活動與宣傳。</p><h4>詳情</h4><p>內容：期間限定稀有抽卡登場 11 名聯動限定角色，圖片所列包括超激稀有 EVA 2 號機、EVA 初號機、EVA 零號機、Zeruel Operators（ゼルムーンオペレーターズ）、貓真嗣（ネコシンジ），激稀有小真理、小麗、小明日香，稀有貓真理、貓麗、貓明日香；重現多場名戰的聯動關卡，通關有機會獲聯動限定角色；後半派發事前 SNS 活動獎勵「小薰」（ちびカヲル），通關游擊關卡可進化至第 3 形態；期間登入 5 日可獲聯動限定 EX 角色「貓源堂＆貓冬月」（ネコゲンドウ＆ネコ冬月）。期間 SNS 活動按讚好與分享數送特製聯動壁紙及遊戲道具；3 月 16 日（星期五）19:00–21:30 亦播出紀念直播「貓咪大放送」（にゃんこ大放送），介紹聯動秘話與角色。</p><h4>相關資訊</h4><p>《貓咪大戰爭》2012 年 11 月推出 iOS 版、12 月推出 Google Play 版，2017 年 12 月 31 日系列累計下載突破 3,400 萬（公告所載）。規格：iOS 8.0 以上、Android 4.0.3 以上，免費（部分道具內購），App Store／Google Play，配信地區日本。官方公告：<a href=\"https://www.eva-info.jp/3965\">EVA INFO JP</a>。</p>",
+      "<h4>概要</h4><p>EVA INFO JP 於 2018 年 3 月 16 日（星期五）公布，《福音戰士》與手機遊戲《貓咪大戰爭》（にゃんこ大戦争）限期聯動同日開始，舉行期間（預定）2018 年 3 月 16 日 11:00 至 3 月 30 日 10:59，遊戲內外舉行多項聯動活動與宣傳。</p><h4>詳情</h4><p>內容：期間限定稀有抽卡登場 11 名聯動限定角色，圖片所列包括超激稀有 EVA 2 號機、EVA 初號機、EVA 零號機、Zeruel Operators（ゼルムーンオペレーターズ）、貓真嗣（ネコシンジ），激稀有小真理、小麗、小明日香，稀有貓真理、貓麗、貓明日香；重現多場名戰的聯動關卡，通關有機會獲聯動限定角色；後半派發事前 SNS 活動獎勵「小薰」（ちびカヲル），通關游擊關卡可進化至第 3 形態；期間登入 5 日可獲聯動限定 EX 角色「貓源堂＆貓冬月」（ネコゲンドウ＆ネコ冬月）。期間 SNS 活動按讚好與分享數送特製聯動壁紙及遊戲道具；3 月 16 日（星期五）19:00–21:30 亦播出紀念直播「貓咪大放送」（にゃんこ大放送），介紹聯動秘話與角色。</p><h4>相關資訊</h4><p>《貓咪大戰爭》2012 年 11 月推出 iOS 版、12 月推出 Google Play 版，2017 年 12 月 31 日系列累計下載突破 3,400 萬（公告所載）。規格：iOS 8.0 以上、Android 4.0.3 以上，免費（部分道具內購），App Store／Google Play，配信地區日本。官方公告：<a href=\"https://www.eva-info.jp/3965\">EVA INFO JP</a>。</p>",
+      "<h4>概要</h4><p>EVA INFO JP 于 2018 年 3 月 16 日（星期五）公布，《福音战士》与手机游戏《猫咪大战争》（にゃんこ大戦争）限期联动同日开始，举行期间（预定）2018 年 3 月 16 日 11:00 至 3 月 30 日 10:59，游戏内外举行多项联动活动与宣传。</p><h4>详情</h4><p>内容：期间限定稀有抽卡登场 11 名联动限定角色，图片所列包括超激稀有 EVA 2 号机、EVA 初号机、EVA 零号机、Zeruel Operators（ゼルムーンオペレーターズ）、猫真嗣（ネコシンジ），激稀有小真理、小丽、小明日香，稀有猫真理、猫丽、猫明日香；重现多场名战的联动关卡，通关有机会获联动限定角色；后半派发事前 SNS 活动奖励“小薰”（ちびカヲル），通关游击关卡可进化至第 3 形态；期间登入 5 日可获联动限定 EX 角色“猫源堂＆猫冬月”（ネコゲンドウ＆ネコ冬月）。期间 SNS 活动按赞好与分享数送特制联动壁纸及游戏道具；3 月 16 日（星期五）19:00–21:30 亦播出纪念直播“猫咪大放送”（にゃんこ大放送），介绍联动秘话与角色。</p><h4>相关信息</h4><p>《猫咪大战争》2012 年 11 月推出 iOS 版、12 月推出 Google Play 版，2017 年 12 月 31 日系列累计下载突破 3,400 万（公告所载）。规格：iOS 8.0 以上、Android 4.0.3 以上，免费（部分道具内购），App Store／Google Play，配信地区日本。官方公告：<a href=\"https://www.eva-info.jp/3965\">EVA INFO JP</a>。</p>",
+      "<h4>Overview</h4><p>EVA INFO JP announced on Friday 16 March 2018 that the limited collaboration between Evangelion and the mobile game The Battle Cats began that day, scheduled 11:00 on 16 March to 10:59 on 30 March 2018, with events and campaigns in and out of the game.</p><h4>Details</h4><p>Contents: a limited rare gacha with 11 collaboration-only characters, pictured including Super Rare EVA Unit-02, EVA Unit-01, EVA Unit-00, Zeruel Operators and Neko Shinji; Uber Rare Chibi Mari, Chibi Rei and Chibi Asuka; and Rare Neko Mari, Neko Rei and Neko Asuka. Collaboration stages recreated many famous battles, with a chance to obtain collaboration characters on clearing; in the second half the earlier SNS campaign reward “Chibi Kaworu” was distributed, evolving to third form by clearing guerrilla stages; logging in on five days during the period gave the collaboration EX character “Neko Gendo & Neko Fuyutsuki”. An SNS campaign during the period gave a special collaboration wallpaper and in-game items according to likes and shares; a commemorative livestream, “Nyanko Dai-hoso”, aired Friday 16 March 19:00–21:30 introducing collaboration stories and characters.</p><h4>Related information</h4><p>The Battle Cats launched on iOS in November 2012 and Google Play in December 2012, passing 34 million cumulative series downloads on 31 December 2017 (as announced). Specifications: iOS 8.0 or later, Android 4.0.3 or later, free with some in-app purchases, App Store / Google Play, distributed in Japan. Official announcement: <a href=\"https://www.eva-info.jp/3965\">EVA INFO JP</a>.</p>",
+      "<h4>概要</h4><p>EVA INFO JPが2018年3月16日（金）に、「エヴァンゲリオン」とアプリゲーム「にゃんこ大戦争」の期間限定コラボイベント開始を発表。開催期間（予定）は2018年3月16日11:00～3月30日10:59で、ゲーム内外で数々のコラボイベントやキャンペーンが実施された。</p><h4>詳細</h4><p>内容は、11体のコラボ限定キャラが登場する限定レアガチャ（画像では超激レアのエヴァ2号機、エヴァ初号機、エヴァ零号機、ゼルムーンオペレーターズ、ネコシンジ、激レアのちびマリ、ちびレイ、ちびアスカ、レアのネコマリ、ネコレイ、ネコアスカ）、数多の戦いを再現したコラボステージ（クリアでコラボ限定キャラ入手のチャンス）、後半からの事前SNSキャンペーン報酬「ちびカヲル」配布（ゲリラステージクリアで第3形態に進化）、期間中5日間ログインでコラボ限定EXキャラ「ネコゲンドウ＆ネコ冬月」入手。期間中SNSキャンペーンではいいね＆シェア数に応じて特製コラボ壁紙やゲーム内アイテムがプレゼントされ、3月16日（金）19:00～21:30には記念生放送「にゃんこ大放送」でコラボ秘話やキャラクターが紹介された。</p><h4>関連情報</h4><p>「にゃんこ大戦争」は2012年11月にiOS版、12月にGoogle Play版をリリースし、2017年12月31日にシリーズ累計3400万ダウンロードを達成したと発表された。対応OSはiOS 8.0以上、Android 4.0.3以上、価格は無料（一部アイテムがアプリ内課金）、マーケットはApp Store・Google Play、配信国は日本。公式発表：<a href=\"https://www.eva-info.jp/3965\">EVA INFO JP</a>。</p>",
+      "<h4>개요</h4><p>EVA INFO JP가 2018년 3월 16일(금), 『에반게리온』과 앱 게임 『냥코 대전쟁』 기간 한정 콜라보 이벤트 시작을 발표했다. 개최 기간(예정)은 2018년 3월 16일 11:00~3월 30일 10:59였고, 게임 안팎에서 여러 콜라보 이벤트와 캠페인이 실시됐다.</p><h4>상세</h4><p>내용은 한정 캐릭터 11종이 등장하는 한정 레어 가챠(이미지에서는 초격레어 에바 2호기, 에바 초호기, 에바 영호기, 제르문 오퍼레이터즈, 네코 신지, 격레어 치비 마리, 치비 레이, 치비 아스카, 레어 네코 마리, 네코 레이, 네코 아스카), 수많은 전투를 재현한 콜라보 스테이지(클리어 시 콜라보 한정 캐릭터 획득 기회), 후반부터 사전 SNS 캠페인 보상 「치비 가오루」 배포(게릴라 스테이지 클리어로 제3형태 진화), 기간 중 5일 로그인 시 콜라보 한정 EX 캐릭터 「네코 겐도 & 네코 후유쓰키」 획득이었다. 기간 중 SNS 캠페인에서는 좋아요·공유 수에 따라 특제 콜라보 벽지와 게임 내 아이템을 증정했고, 3월 16일(금) 19:00~21:30에는 기념 생방송 「냥코 대방송」에서 콜라보 비화와 캐릭터를 소개했다.</p><h4>관련 정보</h4><p>『냥코 대전쟁』은 2012년 11월 iOS판, 12월 Google Play판을 출시했고 2017년 12월 31일 시리즈 누적 3,400만 다운로드를 달성했다고 발표됐다. 대응 OS는 iOS 8.0 이상, Android 4.0.3 이상, 가격은 무료(일부 아이템 인앱 결제), 마켓은 App Store·Google Play, 배포 국가는 일본이었다. 공식 발표: <a href=\"https://www.eva-info.jp/3965\">EVA INFO JP</a>.</p>",
+      "<h4>Resumen</h4><p>EVA INFO JP anunció el viernes 16 de marzo de 2018 el inicio del evento limitado entre Evangelion y el juego móvil The Battle Cats, previsto de las 11:00 del 16 de marzo a las 10:59 del 30 de marzo de 2018, con eventos y campañas dentro y fuera del juego.</p><h4>Detalles</h4><p>Contenido: gacha raro limitado con 11 personajes exclusivos de la colaboración, en la imagen Super Raros EVA Unidad-02, EVA Unidad-01, EVA Unidad-00, Operadores Zeruel y Neko Shinji; Uber Raros Chibi Mari, Chibi Rei y Chibi Asuka; y Raros Neko Mari, Neko Rei y Neko Asuka. Niveles de colaboración que recreaban muchas batallas famosas, con posibilidad de obtener personajes al completarlos; en la segunda mitad se distribuyó la recompensa de la campaña SNS previa «Chibi Kaworu», que evolucionaba a tercera forma al superar niveles guerrilla; acceder cinco días durante el periodo daba el personaje EX «Neko Gendo y Neko Fuyutsuki». Una campaña SNS durante el periodo daba un fondo especial e ítems según me gusta y compartidos; el viernes 16 de marzo, de 19:00 a 21:30, se emitió el directo conmemorativo «Nyanko Dai-hoso» con historias y personajes de la colaboración.</p><h4>Información relacionada</h4><p>The Battle Cats se lanzó en iOS en noviembre de 2012 y en Google Play en diciembre de 2012, superando 34 millones de descargas acumuladas de la serie el 31 de diciembre de 2017 (según el anuncio). Especificaciones: iOS 8.0 o posterior, Android 4.0.3 o posterior, gratis con algunas compras integradas, App Store / Google Play, distribución en Japón. Anuncio oficial: <a href=\"https://www.eva-info.jp/3965\">EVA INFO JP</a>.</p>",
+      "<h4>Aperçu</h4><p>EVA INFO JP a annoncé le vendredi 16 mars 2018 le début de l’événement limité entre Evangelion et le jeu mobile The Battle Cats, prévu de 11h00 le 16 mars à 10h59 le 30 mars 2018, avec des événements et campagnes dans et hors du jeu.</p><h4>Détails</h4><p>Contenu : gacha rare limité avec 11 personnages exclusifs, sur l’image Super Rares EVA Unité-02, EVA Unité-01, EVA Unité-00, Opérateurs Zeruel et Neko Shinji ; Uber Rares Chibi Mari, Chibi Rei et Chibi Asuka ; et Rares Neko Mari, Neko Rei et Neko Asuka. Niveaux de collaboration recréant de nombreuses batailles célèbres, avec chance d’obtenir des personnages en les terminant ; dans la seconde moitié, la récompense de la campagne SNS préalable « Chibi Kaworu » a été distribuée, évoluant en troisième forme en terminant des niveaux guérilla ; se connecter cinq jours pendant la période donnait le personnage EX « Neko Gendo et Neko Fuyutsuki ». Une campagne SNS pendant la période donnait un fond d’écran spécial et des objets selon les mentions j’aime et partages ; le vendredi 16 mars de 19h00 à 21h30, le direct commémoratif « Nyanko Dai-hoso » présentait les coulisses et personnages de la collaboration.</p><h4>Informations liées</h4><p>The Battle Cats est sorti sur iOS en novembre 2012 et Google Play en décembre 2012, dépassant 34 millions de téléchargements cumulés de la série le 31 décembre 2017 (selon l’annonce). Spécifications : iOS 8.0 ou ultérieur, Android 4.0.3 ou ultérieur, gratuit avec certains achats intégrés, App Store / Google Play, distribution au Japon. Annonce officielle : <a href=\"https://www.eva-info.jp/3965\">EVA INFO JP</a>.</p>"
+    ],
+    "d": [
+      "聯動於 2018 年 3 月 16 日 11:00 至 3 月 30 日 10:59 舉行：11 名限定角色抽卡、重現名戰關卡、登入 5 日送 EX 角色、SNS 活動及 3 月 16 日直播。",
+      "聯動於 2018 年 3 月 16 日 11:00 至 3 月 30 日 10:59 舉行：11 名限定角色抽卡、重現名戰關卡、登入 5 日送 EX 角色、SNS 活動及 3 月 16 日直播。",
+      "联动于 2018 年 3 月 16 日 11:00 至 3 月 30 日 10:59 举行：11 名限定角色抽卡、重现名战关卡、登入 5 日送 EX 角色、SNS 活动及 3 月 16 日直播。",
+      "The event ran 11:00 on 16 March to 10:59 on 30 March 2018: gacha with 11 limited characters, stages recreating famous battles, an EX character for five login days, an SNS campaign and a 16 March livestream.",
+      "コラボは2018年3月16日11:00～3月30日10:59に開催。11体の限定キャラが登場するガチャ、名戦いを再現したステージ、5日間ログインでEXキャラ、SNSキャンペーン、3月16日の生放送が行われた。",
+      "콜라보는 2018년 3월 16일 11:00~3월 30일 10:59에 열렸다. 한정 캐릭터 11종이 등장하는 가챠, 명전투를 재현한 스테이지, 5일 로그인 시 EX 캐릭터, SNS 캠페인, 3월 16일 생방송이 진행됐다.",
+      "El evento fue de las 11:00 del 16 de marzo a las 10:59 del 30 de marzo de 2018: gacha con 11 personajes limitados, niveles que recreaban batallas famosas, personaje EX por cinco días de acceso, campaña SNS y directo el 16 de marzo.",
+      "L’événement a eu lieu de 11h00 le 16 mars à 10h59 le 30 mars 2018 : gacha avec 11 personnages limités, niveaux recréant des batailles célèbres, personnage EX pour cinq jours de connexion, campagne SNS et direct le 16 mars."
+    ],
+    "p1": [
+      "期間：2018-03-16 11:00–03-30 10:59",
+      "期間：2018-03-16 11:00–03-30 10:59",
+      "期间：2018-03-16 11:00–03-30 10:59",
+      "Period: 11:00 16 March–10:59 30 March 2018",
+      "期間：2018年3月16日11:00～3月30日10:59",
+      "기간: 2018년 3월 16일 11:00~3월 30일 10:59",
+      "Periodo: 11:00 del 16 de marzo–10:59 del 30 de marzo de 2018",
+      "Période : 11h00 le 16 mars–10h59 le 30 mars 2018"
+    ],
+    "p2": [
+      "平台：iOS 8.0+／Android 4.0.3+，日本配信，免費含內購",
+      "平台：iOS 8.0+／Android 4.0.3+，日本配信，免費含內購",
+      "平台：iOS 8.0+／Android 4.0.3+，日本配信，免费含内购",
+      "Platforms: iOS 8.0+ / Android 4.0.3+, Japan, free with in-app purchases",
+      "対応：iOS 8.0以上／Android 4.0.3以上、日本配信、無料（一部課金）",
+      "대응: iOS 8.0 이상/Android 4.0.3 이상, 일본 배포, 무료(일부 과금)",
+      "Plataformas: iOS 8.0+ / Android 4.0.3+, Japón, gratis con compras integradas",
+      "Plateformes : iOS 8.0+ / Android 4.0.3+, Japon, gratuit avec achats intégrés"
+    ],
+    "alt": [
+      "《福音戰士》×《貓咪大戰爭》聯動主視覺，「補完計劃，始動」",
+      "《福音戰士》×《貓咪大戰爭》聯動主視覺，「補完計劃，始動」",
+      "《福音战士》×《猫咪大战争》联动主视觉，“补完计划，始动”",
+      "Evangelion × The Battle Cats key visual, “Instrumentality Project, begins”",
+      "「エヴァンゲリオン」×「にゃんこ大戦争」キービジュアル、「補完計画、始動。」",
+      "『에반게리온』×『냥코 대전쟁』 키 비주얼, 「보완계획, 시동」",
+      "Imagen principal de Evangelion × The Battle Cats, «Proyecto de Complementación, comienza»",
+      "Visuel principal Evangelion × The Battle Cats, « Projet de Complémentarité, lancement »"
+    ],
+    "gal1": [
+      "11 名聯動限定抽卡角色圖鑑",
+      "11 名聯動限定抽卡角色圖鑑",
+      "11 名联动限定抽卡角色图鉴",
+      "Line-up of the 11 collaboration-only gacha characters",
+      "コラボ限定ガチャ全11種類のキャラ図鑑",
+      "콜라보 한정 가챠 전 11종 캐릭터 도감",
+      "Alineación de los 11 personajes exclusivos del gacha",
+      "Alignement des 11 personnages exclusifs du gacha"
+    ],
+    "gal2": [
+      "聯動關卡登場宣傳圖",
+      "聯動關卡登場宣傳圖",
+      "联动关卡登场宣传图",
+      "Collaboration stages announcement image",
+      "コラボステージ登場の宣伝画像",
+      "콜라보 스테이지 등장 홍보 이미지",
+      "Imagen de anuncio de los niveles de colaboración",
+      "Image d’annonce des niveaux de collaboration"
+    ],
+    "gal3": [
+      "後半派發小薰與第 3 形態進化宣傳圖",
+      "後半派發小薰與第 3 形態進化宣傳圖",
+      "后半派发小薰与第 3 形态进化宣传图",
+      "Second-half Chibi Kaworu distribution and third-form evolution image",
+      "後半配布ちびカヲルと第3形態進化の宣伝画像",
+      "후반 배포 치비 가오루와 제3형태 진화 홍보 이미지",
+      "Imagen de distribución de Chibi Kaworu en la segunda mitad y evolución a tercera forma",
+      "Image de distribution de Chibi Kaworu en seconde moitié et évolution en troisième forme"
+    ],
+    "gal4": [
+      "登入 5 日送貓源堂＆貓冬月宣傳圖",
+      "登入 5 日送貓源堂＆貓冬月宣傳圖",
+      "登入 5 日送猫源堂＆猫冬月宣传图",
+      "Five login days for Neko Gendo & Neko Fuyutsuki image",
+      "5日間ログインでネコゲンドウ＆ネコ冬月入手の宣伝画像",
+      "5일 로그인 시 네코 겐도 & 네코 후유쓰키 획득 홍보 이미지",
+      "Imagen de cinco días de acceso para Neko Gendo y Neko Fuyutsuki",
+      "Image des cinq jours de connexion pour Neko Gendo et Neko Fuyutsuki"
+    ],
+    "gal5": [
+      "SNS 活動兩大禮物宣傳圖",
+      "SNS 活動兩大禮物宣傳圖",
+      "SNS 活动两大礼物宣传图",
+      "SNS campaign two-gift announcement image",
+      "SNSキャンペーン2大プレゼントの宣伝画像",
+      "SNS 캠페인 2대 선물 홍보 이미지",
+      "Imagen de los dos regalos de la campaña SNS",
+      "Image des deux cadeaux de la campagne SNS"
+    ],
+    "gal6": [
+      "3 月 16 日「貓咪大放送」直播宣傳圖",
+      "3 月 16 日「貓咪大放送」直播宣傳圖",
+      "3 月 16 日“猫咪大放送”直播宣传图",
+      "16 March “Nyanko Dai-hoso” livestream announcement image",
+      "3月16日「にゃんこ大放送」生放送の宣伝画像",
+      "3월 16일 「냥코 대방송」 생방송 홍보 이미지",
+      "Imagen del directo «Nyanko Dai-hoso» del 16 de marzo",
+      "Image du direct « Nyanko Dai-hoso » du 16 mars"
+    ]
+  },
+  "related": [
+    "battle-cats-evangelion-english-20180420",
+    "collab:gm27"
   ],
-  "full": [
-   "<h4>概要</h4><p>聯動 3 月 16 至 30 日舉行，11 名限定角色抽卡及重現名戰關卡登場。</p><h4>詳情</h4><p>通關聯動關卡有機會獲限定角色；後半派發 SNS 活動獎勵「小薰」，清游擊關可進化第 3 形態；登入 5 日送 EX 角色「貓源堂＆貓冬月」。期間 SNS 活動按讚好分享送壁紙及道具，3 月 16 日晚 7 時至 9 時半亦有直播節目。</p>",
-   "<h4>概要</h4><p>聯動 3 月 16 至 30 日舉行，11 名限定角色抽卡同重現名戰關卡登場。</p><h4>詳情</h4><p>通關聯動關卡有機會獲限定角色；後半派發 SNS 活動獎勵「小薰」，清游擊關可進化第 3 形態；登入 5 日送 EX 角色「貓源堂＆貓冬月」。期間 SNS 活動按讚好分享送壁紙同道具，3 月 16 日晚 7 時至 9 時半亦有直播節目。</p>",
-   "<h4>概要</h4><p>联动 3 月 16 至 30 日举行，11 名限定角色抽卡及重现名战关卡登场。</p><h4>详情</h4><p>通关联动关卡有机会获限定角色；后半派发 SNS 活动奖励「小薰」，清游击关可进化第 3 形态；登入 5 日送 EX 角色「猫源堂＆猫冬月」。期间 SNS 活动按点赞分享送壁纸及道具，3 月 16 日晚 7 时至 9 时半亦有直播节目。</p>",
-   "<h4>Overview</h4><p>16–30 Mar: gacha with 11 limited characters and stages recreating famous battles.</p><h4>Details</h4><p>Clearing stages could yield limited characters; the SNS reward Chibi Kaworu arrived in the second half, evolvable via guerrilla stages; five login days gave EX Neko Gendo & Neko Fuyutsuki. An SNS campaign offered wallpapers and items, with a livestream 19:00–21:30 on 16 Mar.</p>",
-   "<h4>概要</h4><p>3月16～30日に開催され、限定キャラ11体のガチャや名勝負を再現したステージが登場。</p><h4>詳細</h4><p>コラボステージクリアで限定キャラ獲得のチャンスがあり、後半にはSNS報酬「ちびカヲル」を配布しゲリラステージで第3形態へ進化可能。5日ログインでEX「ネコゲンドウ＆ネコ冬月」を入手。SNSキャンペーンで壁紙やアイテムを配布し、3月16日19時～21時30分に生放送も実施。</p>",
-   "<h4>개요</h4><p>3월 16~30일 개최되고 한정 캐릭터 11명의 가차와 명승부를 재현한 스테이지 등장.</p><h4>상세</h4><p>콜라보 스테이지 클리어로 한정 캐릭터 획득 기회가 있고 후반에는 SNS 보상 「치비 카오루」를 배포해 게릴라 스테이지로 제3형태 진화 가능. 5일 로그인으로 EX 「네코 겐도 & 네코 후유츠키」 입수. SNS 캠페인으로 벽지와 아이템 배포, 3월 16일 19시~21시 30분 생방송도 실시.</p>",
-   "<h4>Resumen</h4><p>16–30 mar.: gacha con 11 personajes limitados y fases de batallas famosas.</p><h4>Detalles</h4><p>Superar fases podía dar personajes limitados; Chibi Kaworu, recompensa SNS, llegó en la segunda mitad, evolucionable en fases guerrilla; cinco días de login daban EX Neko Gendo y Neko Fuyutsuki. Campaña SNS con fondos e ítems y directo 16 mar. 19:00–21:30.</p>",
-   "<h4>Aperçu</h4><p>16–30 mars : gacha 11 personnages limités et niveaux de batailles célèbres.</p><h4>Détails</h4><p>Finir les niveaux pouvait donner des personnages limités ; Chibi Kaworu, récompense SNS, est arrivé en seconde moitié, évoluable en niveaux guérilla ; cinq jours de connexion donnaient EX Neko Gendo et Neko Fuyutsuki. Campagne SNS fonds et objets, live 16 mars 19 h–21 h 30.</p>"
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-59496c9a1ee0e6bbf316dfcc3f038222.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0c8031e3e654ce4b2a9a4842c25c9823.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-87bf32c7f812487c1ebe2eaec9c0a469.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-453ee2cca2016686f302dbcbde97a5b0.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7105276ac8eb0cb74f4cb227777e9393.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8fb162191c7d83068a5c3044447d1c3f.webp",
+      "altKey": "gal6"
+    }
   ],
-  "d": [
-   "聯動 3 月 16 至 30 日舉行，11 名限定角色抽卡及重現名戰關卡登場。",
-   "聯動 3 月 16 至 30 日舉行，11 名限定角色抽卡同重現名戰關卡登場。",
-   "联动 3 月 16 至 30 日举行，11 名限定角色抽卡及重现名战关卡登场。",
-   "16–30 Mar: gacha with 11 limited characters and stages recreating famous battles.",
-   "3月16～30日に開催され、限定キャラ11体のガチャや名勝負を再現したステージが登場。",
-   "3월 16~30일 개최되고 한정 캐릭터 11명의 가차와 명승부를 재현한 스테이지 등장.",
-   "16–30 mar.: gacha con 11 personajes limitados y fases de batallas famosas.",
-   "16–30 mars : gacha 11 personnages limités et niveaux de batailles célèbres."
-  ],
-  "p1": [
-   "日期／期間：2018-03-16",
-   "日期／期間：2018-03-16",
-   "日期／期间：2018-03-16",
-   "Date / Period: 2018-03-16",
-   "日付・期間：2018-03-16",
-   "날짜·기간：2018-03-16",
-   "Fecha / periodo: 2018-03-16",
-   "Date / période: 2018-03-16"
-  ]
- },
- "related": [
-  "battle-cats-evangelion-english-20180420",
-  "collab:gm27"
- ]
+  "coverage": {
+    "sourceImages": 7,
+    "detailsChecked": true,
+    "imagesOmitted": "Raw HTML checked 2026-12-29: 7 collaboration images kept 7/7; 1802_nyankodaisensoshokai.jpg is the generic Battle Cats game-introduction banner (no Evangelion content), excluded and not counted; related thumbnail excluded."
+  },
+  "updatedAt": "2026-12-29"
 }

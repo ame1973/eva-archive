@@ -1,88 +1,206 @@
 {
- "id": "eva-3746",
- "publishedAt": "2018-01-25",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/3746",
-   "label": "EVA INFO JP",
-   "publishedAt": "2018-01-25"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "《福音戰士》×《新楓之谷》聯動 1 月 24 日起舉行中 Evangelion × MapleStory Collaboration Live from 24 Jan エヴァンゲリオン×メイプルストーリーコラボ、1月24日より開催中|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/3746",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2018 年 1 月 25 日",
-   "2018 年 1 月 25 日",
-   "2018 年 1 月 25 日",
-   "25 Jan 2018",
-   "2018年1月25日",
-   "2018년 1월 25일",
-   "25 ene 2018",
-   "25 janv. 2018"
+  "id": "eva-3746",
+  "publishedAt": "2018-01-25",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2018-01-24",
+    "end": "2018-02-21"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/3746",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-01-25"
+    }
   ],
-  "t": [
-   "《福音戰士》×《新楓之谷》聯動 1 月 24 日起舉行中",
-   "《福音戰士》×《新楓之谷》聯動 1 月 24 日起舉行中",
-   "《福音战士》×《新枫之谷》联动 1 月 24 日起举行中",
-   "Evangelion × MapleStory Collaboration Live from 24 Jan",
-   "エヴァンゲリオン×メイプルストーリーコラボ、1月24日より開催中",
-   "에반게리온×메이플스토리 콜라보, 1월 24일부터 개최 중",
-   "Colaboración Evangelion × MapleStory desde el 24 de enero",
-   "Collaboration Evangelion × MapleStory dès le 24 janvier"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "駕駛員與使徒來到楓之谷世界，聯動劇情、虛擬形象及限定道具登場至 2 月 21 日。",
-   "駕駛員同使徒嚟到楓之谷世界，聯動劇情、虛擬形象同限定道具登場至 2 月 21 日。",
-   "驾驶员与使徒来到枫之谷世界，联动剧情、虚拟形象及限定道具登场至 2 月 21 日。",
-   "Pilots and Angels in Maple World: story, avatars, limited items to 21 Feb.",
-   "パイロットと使徒がメイプルワールドに来訪し、コラボシナリオやアバター、限定アイテムが2月21日まで登場。",
-   "파일럿과 사도가 메이플 월드에 오고 콜라보 시나리오와 아바타, 한정 아이템이 2월 21일까지 등장.",
-   "Pilotos y Ángeles en Maple World: historia, avatares e ítems hasta el 21 de febrero.",
-   "Pilotes et Anges dans Maple World : scénario, avatars, objets jusqu'au 21 février."
+  "search": "メイプルストーリー MapleStory エヴァンゲリオン Evangelion NEXON WEBトレジャーハント エヴァコイン ランダムボックス WebMoney |cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e3aedfcef3d5994eb96217c7f6e3745e.webp",
+  "link": "https://www.eva-info.jp/3746",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2018 年 1 月 25 日",
+      "2018 年 1 月 25 日",
+      "2018 年 1 月 25 日",
+      "25 Jan 2018",
+      "2018年1月25日",
+      "2018년 1월 25일",
+      "25 ene 2018",
+      "25 janv. 2018"
+    ],
+    "t": [
+      "《福音戰士》×《新楓之谷》聯動 1 月 24 日起舉行中",
+      "《福音戰士》×《新楓之谷》聯動 1 月 24 日起舉行中",
+      "《福音战士》×《新枫之谷》联动 1 月 24 日起举行中",
+      "Evangelion × MapleStory Collaboration Live from 24 Jan",
+      "エヴァンゲリオン×メイプルストーリーコラボ、1月24日より開催中",
+      "에반게리온×메이플스토리 콜라보, 1월 24일부터 개최 중",
+      "Colaboración Evangelion × MapleStory desde el 24 de enero",
+      "Collaboration Evangelion × MapleStory dès le 24 janvier"
+    ],
+    "short": [
+      "駕駛員與使徒來到楓之谷世界，聯動劇情、虛擬形象及限定道具登場至 2 月 21 日。",
+      "駕駛員與使徒來到楓之谷世界，聯動劇情、虛擬形象及限定道具登場至 2 月 21 日。",
+      "驾驶员与使徒来到枫之谷世界，联动剧情、虚拟形象及限定道具登场至 2 月 21 日。",
+      "Pilots and Angels in Maple World: story, avatars, limited items to 21 Feb.",
+      "パイロットと使徒がメイプルワールドに来訪し、コラボシナリオやアバター、限定アイテムが2月21日まで登場。",
+      "파일럿과 사도가 메이플 월드에 오고 콜라보 시나리오와 아바타, 한정 아이템이 2월 21일까지 등장.",
+      "Pilotos y Ángeles en Maple World: historia, avatares e ítems hasta el 21 de febrero.",
+      "Pilotes et Anges dans Maple World : scénario, avatars, objets jusqu'au 21 février."
+    ],
+    "full": [
+      "<h4>概要</h4><p>日本《新楓之谷》（『メイプルストーリー』）×《福音戰士》聯動2018年1月24日（星期三）維護後至2月21日（星期三）維護前舉行。駕駛員與使徒來到楓之谷世界，聯動劇情、虛擬形象及限定道具登場，包括可乘坐初號機的椅子及可與渚薰合奏的椅子。特設站另設每日可挑戰3次的「WEB尋寶遊戲」，獎品包括聯動原創WebMoney卡、楓之谷點數及其他聯動道具。</p><h4>詳情</h4><p>聯動活動：修復EVA、完成碇真嗣、綾波麗、明日香的委託，殲滅第4使徒與第6使徒收集「EVA硬幣」，於硬幣商店兌換稱號、椅子及機器人。販售期同為2018年1月24日維護後至2月21日維護前：「EVA虛擬形象隨機盒」無期限道具包括麗戰鬥服（全身）、明日香帽子、明日香戰鬥服（全身）、第4使徒帽子、A.T.力場披風，另有其他虛擬形象；「福音戰士隨機盒」部分道具包括薰、真嗣、明日香、真理、麗髮型券、「與薰合奏」、女主角椅子、A.T.力場、麗設計機器人兌換券、明日香設計機器人兌換券，另有其他道具。</p><h4>相關資訊</h4><p>《新楓之谷》為NEXON Korea Corporation（韓國）開發的MMORPG。聯動特設站（2018年公布時連結）：<a href=\"http://maplestory.nexon.co.jp/campaign/evangelion/\">maplestory.nexon.co.jp/campaign/evangelion</a>。</p>",
+      "<h4>概要</h4><p>日本《新楓之谷》（『メイプルストーリー』）×《福音戰士》聯動2018年1月24日（星期三）維護後至2月21日（星期三）維護前舉行。駕駛員與使徒來到楓之谷世界，聯動劇情、虛擬形象及限定道具登場，包括可乘坐初號機的椅子及可與渚薰合奏的椅子。特設站另設每日可挑戰3次的「WEB尋寶遊戲」，獎品包括聯動原創WebMoney卡、楓之谷點數及其他聯動道具。</p><h4>詳情</h4><p>聯動活動：修復EVA、完成碇真嗣、綾波麗、明日香的委託，殲滅第4使徒與第6使徒收集「EVA硬幣」，於硬幣商店兌換稱號、椅子及機器人。販售期同為2018年1月24日維護後至2月21日維護前：「EVA虛擬形象隨機盒」無期限道具包括麗戰鬥服（全身）、明日香帽子、明日香戰鬥服（全身）、第4使徒帽子、A.T.力場披風，另有其他虛擬形象；「福音戰士隨機盒」部分道具包括薰、真嗣、明日香、真理、麗髮型券、「與薰合奏」、女主角椅子、A.T.力場、麗設計機器人兌換券、明日香設計機器人兌換券，另有其他道具。</p><h4>相關資訊</h4><p>《新楓之谷》為NEXON Korea Corporation（韓國）開發的MMORPG。聯動特設站（2018年公布時連結）：<a href=\"http://maplestory.nexon.co.jp/campaign/evangelion/\">maplestory.nexon.co.jp/campaign/evangelion</a>。</p>",
+      "<h4>概要</h4><p>日本《新枫之谷》（『メイプルストーリー』）×《福音战士》联动2018年1月24日（星期三）维护后至2月21日（星期三）维护前举行。驾驶员与使徒来到枫之谷世界，联动剧情、虚拟形象及限定道具登场，包括可乘坐初号机的椅子及可与渚薰合奏的椅子。特设站另设每日可挑战3次的“WEB寻宝游戏”，奖品包括联动原创WebMoney卡、枫之谷点数及其他联动道具。</p><h4>详情</h4><p>联动活动：修复EVA、完成碇真嗣、绫波丽、明日香的委托，歼灭第4使徒与第6使徒收集“EVA硬币”，于硬币商店兑换称号、椅子及机器人。贩售期同为2018年1月24日维护后至2月21日维护前：“EVA虚拟形象随机盒”无期限道具包括丽战斗服（全身）、明日香帽子、明日香战斗服（全身）、第4使徒帽子、A.T.力场披风，另有其他虚拟形象；“福音战士随机盒”部分道具包括薰、真嗣、明日香、真理、丽发型券、“与薰合奏”、女主角椅子、A.T.力场、丽设计机器人兑换券、明日香设计机器人兑换券，另有其他道具。</p><h4>相关信息</h4><p>《新枫之谷》为NEXON Korea Corporation（韩国）开发的MMORPG。联动特设站（2018年公布时连结）：<a href=\"http://maplestory.nexon.co.jp/campaign/evangelion/\">maplestory.nexon.co.jp/campaign/evangelion</a>。</p>",
+      "<h4>Overview</h4><p>The Japanese MapleStory (『メイプルストーリー』) × Evangelion collaboration ran from after maintenance on Wednesday 24 January to before maintenance on Wednesday 21 February 2018. Pilots and Angels came to Maple World with a collaboration story, avatars and limited items, including a chair for riding Unit-01 and a chair for playing a duet with Kaworu Nagisa. The special site also ran a WEB Treasure Hunt game playable three times a day, with prizes including collaboration original WebMoney cards, Maple Points and other collaboration items.</p><h4>Details</h4><p>Collaboration event: repair the EVA, complete requests from Shinji Ikari, Rei Ayanami and Asuka, and destroy the 4th and 6th Angels to collect EVA Coins for titles, chairs and androids in the coin shop. On sale over the same 24 January after maintenance to 21 February before maintenance window: the EVA Avatar Random Box's permanent items were Rei's plugsuit (full body), Asuka's hat, Asuka's plugsuit (full body), 4th Angel hat and A.T. Field mantle, plus other avatars; the Evangelion Random Box items shown included Kaworu, Shinji, Asuka, Mari and Rei hair tickets, Duet with Kaworu, Heroine Chair, A.T. Field, and Rei-design and Asuka-design android exchange tickets, plus other items.</p><h4>Related</h4><p>MapleStory is an MMORPG developed by NEXON Korea Corporation (South Korea). Collaboration site as linked in 2018: <a href=\"http://maplestory.nexon.co.jp/campaign/evangelion/\">maplestory.nexon.co.jp/campaign/evangelion</a>.</p>",
+      "<h4>概要</h4><p>日本版『メイプルストーリー』×『エヴァンゲリオン』コラボが2018年1月24日（水）メンテナンス後から2月21日（水）メンテナンス前まで開催された。メイプルワールドにシンジたちパイロットや使徒が来訪し、コラボシナリオやコラボアバター、初号機に乗れるイスやカヲルと連弾できるイスなど限定アイテムが登場した。特設サイトでは1日3回まで挑戦できる「WEBトレジャーハントゲーム」も行われ、コラボオリジナルWebMoneyカードやメイプルポイントなどの景品が用意された。</p><h4>詳細</h4><p>コラボイベントではエヴァンゲリオンの修理と、シンジ、レイ、アスカの依頼をこなし、第4使徒、第6使徒を殲滅して「エヴァコイン」を集め、コインショップで称号や椅子、アンドロイドと交換できた。販売期間も2018年1月24日メンテナンス後～2月21日メンテナンス前で、「エヴァアバターランダムボックス」の無期限アイテムはレイのプラグスーツ（全身）、アスカの帽子、アスカのプラグスーツ（全身）、第4使徒の帽子、A.T.フィールドマントほか。「エヴァンゲリオンランダムボックス」の紹介アイテムはカヲル、シンジ、アスカ、マリ、レイのヘアチケット、カヲルと連弾、ヒロイン椅子、A.T.フィールド、レイデザインのアンドロイド交換券、アスカデザインのアンドロイド交換券ほか。</p><h4>関連情報</h4><p>『メイプルストーリー』はNEXON Korea Corporation（韓国）が開発したMMORPG。コラボ特設サイト（2018年発表時リンク）：<a href=\"http://maplestory.nexon.co.jp/campaign/evangelion/\">maplestory.nexon.co.jp/campaign/evangelion</a>。</p>",
+      "<h4>개요</h4><p>일본 『메이플스토리』(『メイプルストーリー』) × 『에반게리온』 콜라보가 2018년 1월 24일(수) 점검 후부터 2월 21일(수) 점검 전까지 개최됐다. 메이플 월드에 신지 등 파일럿과 사도가 찾아와 콜라보 시나리오와 아바타, 초호기에 탈 수 있는 의자와 카오루와 연탄할 수 있는 의자 등 한정 아이템이 등장했다. 특설 사이트에서는 하루 3회까지 도전할 수 있는 「WEB 트레저 헌트 게임」도 진행돼 콜라보 오리지널 WebMoney 카드와 메이플 포인트 등의 상품이 준비됐다.</p><h4>상세</h4><p>콜라보 이벤트에서는 에반게리온 수리와 신지, 레이, 아스카의 의뢰를 수행하고 제4사도와 제6사도를 섬멸해 「에바 코인」을 모아 코인 상점에서 칭호, 의자, 안드로이드로 교환할 수 있었다. 판매 기간도 2018년 1월 24일 점검 후부터 2월 21일 점검 전까지로, 「에바 아바타 랜덤 박스」의 무기한 아이템은 레이 플러그슈트(전신), 아스카 모자, 아스카 플러그슈트(전신), 제4사도 모자, A.T. 필드 망토 외. 「에반게리온 랜덤 박스」 소개 아이템은 카오루, 신지, 아스카, 마리, 레이 헤어 티켓, 카오루와 연탄, 히로인 의자, A.T. 필드, 레이 디자인 안드로이드 교환권, 아스카 디자인 안드로이드 교환권 외.</p><h4>관련 정보</h4><p>『메이플스토리』는 NEXON Korea Corporation(한국)이 개발한 MMORPG다. 콜라보 특설 사이트(2018년 발표 당시 링크): <a href=\"http://maplestory.nexon.co.jp/campaign/evangelion/\">maplestory.nexon.co.jp/campaign/evangelion</a>.</p>",
+      "<h4>Resumen</h4><p>La colaboración japonesa de MapleStory (『メイプルストーリー』) × Evangelion se celebró desde después del mantenimiento del miércoles 24 de enero hasta antes del mantenimiento del miércoles 21 de febrero de 2018. Pilotos y Ángeles llegaron a Maple World con historia, avatares e ítems limitados, incluida una silla para montar la Unidad-01 y una silla para tocar a dúo con Kaworu Nagisa. El sitio especial también tenía un juego WEB Treasure Hunt jugable tres veces al día, con premios como tarjetas WebMoney originales de la colaboración, Maple Points y otros ítems.</p><h4>Detalles</h4><p>Evento de colaboración: reparar el EVA, completar encargos de Shinji Ikari, Rei Ayanami y Asuka, y destruir al 4.º y 6.º Ángel para reunir EVA Coins canjeables por títulos, sillas y androides en la tienda de monedas. A la venta en el mismo periodo del 24 de enero tras el mantenimiento al 21 de febrero antes del mantenimiento: los ítems permanentes de la EVA Avatar Random Box eran el plugsuit de Rei (cuerpo entero), el sombrero de Asuka, el plugsuit de Asuka (cuerpo entero), el sombrero del 4.º Ángel y la capa A.T. Field, además de otros avatares; los ítems mostrados de la Evangelion Random Box incluían tickets de peinado de Kaworu, Shinji, Asuka, Mari y Rei, Dúo con Kaworu, Silla Heroína, A.T. Field y tickets de canje de androides diseño Rei y diseño Asuka, además de otros ítems.</p><h4>Relacionado</h4><p>MapleStory es un MMORPG desarrollado por NEXON Korea Corporation (Corea del Sur). Sitio de la colaboración enlazado en 2018: <a href=\"http://maplestory.nexon.co.jp/campaign/evangelion/\">maplestory.nexon.co.jp/campaign/evangelion</a>.</p>",
+      "<h4>Aperçu</h4><p>La collaboration japonaise MapleStory (『メイプルストーリー』) × Evangelion s'est tenue d'après la maintenance du mercredi 24 janvier à avant celle du mercredi 21 février 2018. Pilotes et Anges sont venus dans Maple World avec un scénario, des avatars et des objets limités, dont une chaise pour monter l'Unité-01 et une chaise pour jouer en duo avec Kaworu Nagisa. Le site spécial proposait aussi un jeu WEB Treasure Hunt jouable trois fois par jour, avec des lots dont des cartes WebMoney originales de la collaboration, des Maple Points et d'autres objets.</p><h4>Détails</h4><p>Événement de collaboration : réparer l'EVA, accomplir les demandes de Shinji Ikari, Rei Ayanami et Asuka, et détruire les 4e et 6e Anges pour collecter des EVA Coins échangeables contre titres, chaises et androïdes dans la boutique de pièces. En vente sur la même période du 24 janvier après maintenance au 21 février avant maintenance : les objets permanents de l'EVA Avatar Random Box étaient le plugsuit de Rei (corps entier), le chapeau d'Asuka, le plugsuit d'Asuka (corps entier), le chapeau du 4e Ange et la cape A.T. Field, plus d'autres avatars ; les objets présentés de l'Evangelion Random Box comprenaient les tickets de coiffure de Kaworu, Shinji, Asuka, Mari et Rei, Duo avec Kaworu, Chaise Héroïne, A.T. Field et les tickets d'échange d'androïdes design Rei et design Asuka, plus d'autres objets.</p><h4>Liens</h4><p>MapleStory est un MMORPG développé par NEXON Korea Corporation (Corée du Sud). Site de la collaboration lié en 2018 : <a href=\"http://maplestory.nexon.co.jp/campaign/evangelion/\">maplestory.nexon.co.jp/campaign/evangelion</a>.</p>"
+    ],
+    "d": [
+      "駕駛員與使徒來到楓之谷世界，聯動劇情、虛擬形象及限定道具登場至 2 月 21 日。",
+      "駕駛員與使徒來到楓之谷世界，聯動劇情、虛擬形象及限定道具登場至 2 月 21 日。",
+      "驾驶员与使徒来到枫之谷世界，联动剧情、虚拟形象及限定道具登场至 2 月 21 日。",
+      "Pilots and Angels in Maple World: story, avatars, limited items to 21 Feb.",
+      "パイロットと使徒がメイプルワールドに来訪し、コラボシナリオやアバター、限定アイテムが2月21日まで登場。",
+      "파일럿과 사도가 메이플 월드에 오고 콜라보 시나리오와 아바타, 한정 아이템이 2월 21일까지 등장.",
+      "Pilotos y Ángeles en Maple World: historia, avatares e ítems hasta el 21 de febrero.",
+      "Pilotes et Anges dans Maple World : scénario, avatars, objets jusqu'au 21 février."
+    ],
+    "p1": [
+      "期間：2018-01-24維護後至02-21維護前",
+      "期間：2018-01-24維護後至02-21維護前",
+      "期间：2018-01-24维护后至02-21维护前",
+      "Period: 24 Jan after maintenance to 21 Feb before maintenance, 2018",
+      "期間：2018-01-24メンテナンス後～02-21メンテナンス前",
+      "기간: 2018-01-24 점검 후~02-21 점검 전",
+      "Periodo: 24 ene tras mantenimiento a 21 feb antes, 2018",
+      "Période : 24 janv. après maintenance au 21 févr. avant, 2018"
+    ],
+    "p2": [
+      "尋寶遊戲：每日3次",
+      "尋寶遊戲：每日3次",
+      "寻宝游戏：每日3次",
+      "Treasure Hunt: three plays a day",
+      "トレジャーハント：1日3回まで",
+      "트레저 헌트: 하루 3회까지",
+      "Treasure Hunt: tres veces al día",
+      "Treasure Hunt : trois fois par jour"
+    ],
+    "gal1": [
+      "尋寶遊戲獎品清單截圖",
+      "尋寶遊戲獎品清單截圖",
+      "寻宝游戏奖品清单截图",
+      "Treasure Hunt prize list screenshot",
+      "トレジャーハント景品リストのスクリーンショット",
+      "트레저 헌트 상품 목록 스크린샷",
+      "Captura de la lista de premios de Treasure Hunt",
+      "Capture de la liste des lots Treasure Hunt"
+    ],
+    "gal2": [
+      "遊戲內碇真嗣對話截圖",
+      "遊戲內碇真嗣對話截圖",
+      "游戏内碇真嗣对话截图",
+      "In-game screenshot of Shinji Ikari dialogue",
+      "ゲーム内・碇シンジの会話スクリーンショット",
+      "게임 내 이카리 신지 대화 스크린샷",
+      "Captura del diálogo de Shinji Ikari en el juego",
+      "Capture du dialogue de Shinji Ikari en jeu"
+    ],
+    "gal3": [
+      "遊戲內綾波麗對話截圖",
+      "遊戲內綾波麗對話截圖",
+      "游戏内绫波丽对话截图",
+      "In-game screenshot of Rei Ayanami dialogue",
+      "ゲーム内・綾波レイの会話スクリーンショット",
+      "게임 내 아야나미 레이 대화 스크린샷",
+      "Captura del diálogo de Rei Ayanami en el juego",
+      "Capture du dialogue de Rei Ayanami en jeu"
+    ],
+    "gal4": [
+      "遊戲內明日香對話截圖",
+      "遊戲內明日香對話截圖",
+      "游戏内明日香对话截图",
+      "In-game screenshot of Asuka dialogue",
+      "ゲーム内・アスカの会話スクリーンショット",
+      "게임 내 아스카 대화 스크린샷",
+      "Captura del diálogo de Asuka en el juego",
+      "Capture du dialogue d'Asuka en jeu"
+    ],
+    "gal5": [
+      "遊戲內聯動地圖與道具截圖",
+      "遊戲內聯動地圖與道具截圖",
+      "游戏内联动地图与道具截图",
+      "In-game screenshot of collaboration map and items",
+      "ゲーム内コラボマップとアイテムのスクリーンショット",
+      "게임 내 콜라보 맵과 아이템 스크린샷",
+      "Captura del mapa e ítems de la colaboración",
+      "Capture de la carte et des objets de collaboration"
+    ],
+    "gal6": [
+      "遊戲內蘑菇屋前角色截圖",
+      "遊戲內蘑菇屋前角色截圖",
+      "游戏内蘑菇屋前角色截图",
+      "In-game screenshot of characters before mushroom houses",
+      "ゲーム内キノコの家前のキャラクタースクリーンショット",
+      "게임 내 버섯 집 앞 캐릭터 스크린샷",
+      "Captura de personajes ante casas seta en el juego",
+      "Capture de personnages devant des maisons champignons"
+    ],
+    "gal7": [
+      "遊戲內角色群與蘑菇屋截圖",
+      "遊戲內角色群與蘑菇屋截圖",
+      "游戏内角色群与蘑菇屋截图",
+      "In-game screenshot of character group and mushroom houses",
+      "ゲーム内キャラクター集合とキノコの家のスクリーンショット",
+      "게임 내 캐릭터 집합과 버섯 집 스크린샷",
+      "Captura del grupo de personajes y casas seta",
+      "Capture du groupe de personnages et maisons champignons"
+    ]
+  },
+  "related": [
+    "maplestory-evangelion-global-20180215",
+    "maplestory-evangelion-taiwan-20180316",
+    "collab:gm27"
   ],
-  "full": [
-   "<h4>概要</h4><p>駕駛員與使徒來到楓之谷世界，聯動劇情、虛擬形象及限定道具登場至 2 月 21 日。</p><h4>詳情</h4><p>活動至 2 月 21 日維護前：修復 EVA、完成真嗣、麗、明日香委託並殲滅第 4、第 6 使徒收集 EVA 硬幣，兌換稱號、椅子及機器人。特設站每日可玩 3 次尋寶遊戲，抽聯動 WebMoney 卡等獎品；隨機盒含戰鬥服、A.T. 力場披風、髮型券及麗／明日香機器人兌換券。</p>",
-   "<h4>概要</h4><p>駕駛員同使徒嚟到楓之谷世界，聯動劇情、虛擬形象同限定道具登場至 2 月 21 日。</p><h4>詳情</h4><p>活動至 2 月 21 日維護前：修復 EVA、完成真嗣、麗、明日香委託並殲滅第 4、第 6 使徒收集 EVA 硬幣，兌換稱號、椅子同機器人。特設站每日可玩 3 次尋寶遊戲，抽聯動 WebMoney 卡等獎品；隨機盒含戰鬥服、A.T. 力場披風、髮型券及麗／明日香機器人兌換券。</p>",
-   "<h4>概要</h4><p>驾驶员与使徒来到枫之谷世界，联动剧情、虚拟形象及限定道具登场至 2 月 21 日。</p><h4>详情</h4><p>活动至 2 月 21 日维护前：修复 EVA、完成真嗣、丽、明日香委托并歼灭第 4、第 6 使徒收集 EVA 硬币，兑换称号、椅子及机器人。特设站每日可玩 3 次寻宝游戏，抽联动 WebMoney 卡等奖品；随机盒含战斗服、A.T. 力场披风、发型券及丽／明日香机器人兑换券。</p>",
-   "<h4>Overview</h4><p>Pilots and Angels in Maple World: story, avatars, limited items to 21 Feb.</p><h4>Details</h4><p>Until maintenance on 21 Feb, players repaired the EVA, ran errands for Shinji, Rei and Asuka, and defeated the 4th and 6th Angels for EVA Coins to exchange for titles, chairs and androids. The special site's treasure hunt, three tries daily, offered collaboration WebMoney cards; random boxes held plugsuits, an A.T. Field cape, hair tickets and Rei/Asuka android vouchers.</p>",
-   "<h4>概要</h4><p>パイロットと使徒がメイプルワールドに来訪し、コラボシナリオやアバター、限定アイテムが2月21日まで登場。</p><h4>詳細</h4><p>2月21日メンテナンス前まで、エヴァ修理やシンジ・レイ・アスカの依頼、第4・第6使徒殲滅でエヴァコインを集め、称号や椅子、アンドロイドと交換。特設サイトでは1日3回のWEBトレジャーハントでコラボWebMoneyカードなどが当たり、ランダムボックスにはプラグスーツ、A.T.フィールドマント、ヘアチケット、レイ／アスカのアンドロイド交換券が入った。</p>",
-   "<h4>개요</h4><p>파일럿과 사도가 메이플 월드에 오고 콜라보 시나리오와 아바타, 한정 아이템이 2월 21일까지 등장.</p><h4>상세</h4><p>2월 21일 점검 전까지 에바 수리와 신지·레이·아스카 의뢰, 제4·제6사도 섬멸로 에바 코인을 모아 칭호와 의자, 안드로이드로 교환. 특설 사이트에서는 하루 3회 웹 트레저 헌트로 콜라보 WebMoney 카드 등이 당첨되고, 랜덤 박스에는 플러그슈트, A.T. 필드 망토, 헤어 티켓, 레이/아스카 안드로이드 교환권이 들어갔다.</p>",
-   "<h4>Resumen</h4><p>Pilotos y Ángeles en Maple World: historia, avatares e ítems hasta el 21 de febrero.</p><h4>Detalles</h4><p>Hasta el mantenimiento del 21 de febrero: reparar el EVA, encargos de Shinji, Rei y Asuka y derrotar a los Ángeles 4º y 6º por monedas EVA canjeables por títulos, sillas y androides. La búsqueda del tesoro web, tres intentos diarios, daba tarjetas WebMoney; las cajas incluían trajes, capa A.T. Field, tickets de pelo y vales de androides Rei/Asuka.</p>",
-   "<h4>Aperçu</h4><p>Pilotes et Anges dans Maple World : scénario, avatars, objets jusqu'au 21 février.</p><h4>Détails</h4><p>Jusqu'à la maintenance du 21 février : réparer l'EVA, missions de Shinji, Rei et Asuka, vaincre les 4e et 6e Anges pour des pièces EVA échangeables contre titres, chaises et androïdes. La chasse au trésor web, trois essais par jour, offrait des cartes WebMoney ; les boîtes contenaient combinaisons, cape A.T. Field, tickets coiffure et bons d'androïdes Rei/Asuka.</p>"
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f621900d7419bd73866f2a7ba813c8c0.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6e92fb23cab51fff7441b645447f3845.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c5fe8310424a6734fbc65bfbc7c2be31.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b323ba99193e5cdd6e77e7ec4d064214.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bfe42d0eae39b72427f3f1ebce054ebd.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fe1f97add2fb53208d5d64a0df91a261.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5163022b661eaaaf32c373e80fad91ec.webp",
+      "altKey": "gal7"
+    }
   ],
-  "d": [
-   "駕駛員與使徒來到楓之谷世界，聯動劇情、虛擬形象及限定道具登場至 2 月 21 日。",
-   "駕駛員同使徒嚟到楓之谷世界，聯動劇情、虛擬形象同限定道具登場至 2 月 21 日。",
-   "驾驶员与使徒来到枫之谷世界，联动剧情、虚拟形象及限定道具登场至 2 月 21 日。",
-   "Pilots and Angels in Maple World: story, avatars, limited items to 21 Feb.",
-   "パイロットと使徒がメイプルワールドに来訪し、コラボシナリオやアバター、限定アイテムが2月21日まで登場。",
-   "파일럿과 사도가 메이플 월드에 오고 콜라보 시나리오와 아바타, 한정 아이템이 2월 21일까지 등장.",
-   "Pilotos y Ángeles en Maple World: historia, avatares e ítems hasta el 21 de febrero.",
-   "Pilotes et Anges dans Maple World : scénario, avatars, objets jusqu'au 21 février."
-  ],
-  "p1": [
-   "日期／期間：2018-01-25",
-   "日期／期間：2018-01-25",
-   "日期／期间：2018-01-25",
-   "Date / Period: 2018-01-25",
-   "日付・期間：2018-01-25",
-   "날짜·기간：2018-01-25",
-   "Fecha / periodo: 2018-01-25",
-   "Date / période: 2018-01-25"
-  ]
- },
- "related": [
-  "maplestory-evangelion-global-20180215",
-  "maplestory-evangelion-taiwan-20180316",
-  "collab:gm27"
- ]
+  "coverage": {
+    "sourceImages": 8,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-29"
 }

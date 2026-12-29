@@ -1,83 +1,215 @@
 {
- "id": "eva-3822",
- "publishedAt": "2018-02-09",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/3822",
-   "label": "EVA INFO JP",
-   "publishedAt": "2018-02-09"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "全新瑜伽風格：福音戰士與瑜伽服聯動實現 New Yoga Style: Evangelion Collaborates with Yoga Wear 新たなヨガのスタイル、エヴァンゲリオンとヨガウエアがコラボレーション|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/3822",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2018 年 2 月 9 日",
-   "2018 年 2 月 9 日",
-   "2018 年 2 月 9 日",
-   "9 Feb 2018",
-   "2018年2月9日",
-   "2018년 2월 9일",
-   "9 feb 2018",
-   "9 févr. 2018"
+  "id": "eva-3822",
+  "publishedAt": "2018-02-09",
+  "publishedStatus": "confirmed",
+  "eventPeriod": null,
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/3822",
+      "label": "EVA INFO JP",
+      "publishedAt": "2018-02-09"
+    }
   ],
-  "t": [
-   "全新瑜伽風格：福音戰士與瑜伽服聯動實現",
-   "全新瑜伽風格：福音戰士與瑜伽服聯動實現",
-   "全新瑜伽风格：福音战士与瑜伽服联动实现",
-   "New Yoga Style: Evangelion Collaborates with Yoga Wear",
-   "新たなヨガのスタイル、エヴァンゲリオンとヨガウエアがコラボレーション",
-   "새로운 요가 스타일, 에반게리온과 요가웨어 콜라보레이션",
-   "Nuevo estilo de yoga: Evangelion colabora con ropa de yoga",
-   "Nouveau style de yoga : Evangelion collabore avec des vêtements de yoga"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "RADIO EVA 首個瑜伽服系列與 StyleBoatMarket 合作推出連帽衫、背心、緊身褲及瑜伽墊。",
-   "RADIO EVA 首個瑜伽服系列同 StyleBoatMarket 合作推出連帽衫、背心、緊身褲同瑜伽墊。",
-   "RADIO EVA 首个瑜伽服系列与 StyleBoatMarket 合作推出连帽衫、背心、紧身裤及瑜伽垫。",
-   "RADIO EVA's first yoga line with StyleBoatMarket: hoodie, camisoles, leggings and mats.",
-   "RADIO EVA初のヨガウエアがStyleBoatMarketとコラボし、パーカーやキャミソール、レギンス、マットを展開。",
-   "RADIO EVA 첫 요가웨어가 StyleBoatMarket과 콜라보해 파카와 캐미솔, 레깅스, 매트를 전개.",
-   "Yoga RADIO EVA × StyleBoatMarket: sudadera, camisetas, leggings, esterillas.",
-   "Yoga RADIO EVA × StyleBoatMarket : hoodie, débardeurs, leggings, tapis."
+  "search": "RADIO EVA StyleBoatMarket ヨガウエア yoga wear パーカー キャミソール レギンス ヨガマット |cat.news",
+  "image": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-952114d0bc99fbce12cc34058baa3d4c.webp",
+  "link": "https://www.eva-info.jp/3822",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2018 年 2 月 9 日",
+      "2018 年 2 月 9 日",
+      "2018 年 2 月 9 日",
+      "9 Feb 2018",
+      "2018年2月9日",
+      "2018년 2월 9일",
+      "9 feb 2018",
+      "9 févr. 2018"
+    ],
+    "t": [
+      "全新瑜伽風格：福音戰士與 StyleBoatMarket 瑜伽服聯動實現",
+      "全新瑜伽風格：福音戰士與 StyleBoatMarket 瑜伽服聯動實現",
+      "全新瑜伽风格：福音战士与 StyleBoatMarket 瑜伽服联动实现",
+      "New Yoga Style: Evangelion Collaborates with StyleBoatMarket Yoga Wear",
+      "新たなヨガのスタイル、エヴァンゲリオンとStyleBoatMarketヨガウエアがコラボレーション",
+      "새로운 요가 스타일, 에반게리온과 StyleBoatMarket 요가웨어 콜라보레이션",
+      "Nuevo estilo de yoga: Evangelion colabora con ropa de yoga StyleBoatMarket",
+      "Nouveau style de yoga : Evangelion collabore avec les vêtements de yoga StyleBoatMarket"
+    ],
+    "short": [
+      "RADIO EVA 首個瑜伽服系列與 StyleBoatMarket 合作推出連帽衫、背心、緊身褲及瑜伽墊。",
+      "RADIO EVA 首個瑜伽服系列與 StyleBoatMarket 合作推出連帽衫、背心、緊身褲及瑜伽墊。",
+      "RADIO EVA 首个瑜伽服系列与 StyleBoatMarket 合作推出连帽衫、背心、紧身裤及瑜伽垫。",
+      "RADIO EVA's first yoga line with StyleBoatMarket: hoodie, camisoles, leggings and mats.",
+      "RADIO EVA初のヨガウエアがStyleBoatMarketとコラボし、パーカー、キャミソール、レギンス、マットを展開した。",
+      "RADIO EVA 첫 요가웨어가 StyleBoatMarket과 콜라보해 파카, 캐미솔, 레깅스, 매트를 전개했다.",
+      "Yoga RADIO EVA × StyleBoatMarket: sudadera con capucha, camisetas, leggings y esterillas.",
+      "Yoga RADIO EVA × StyleBoatMarket : hoodie, débardeurs, leggings et tapis."
+    ],
+    "full": [
+      "<h4>概要</h4><p>福音戰士與瑜伽服首次聯動，於 2018 年 2 月 9 日公布。RADIO EVA 與 StyleBoatMarket 合作推出 RADIO EVA 首個瑜伽服系列，以「瑜伽服更融入日常」為主題，兼顧功能與穿著感，提出可作日常及一英里外出服的瑜伽＋一英里服裝。圖示包括模特兒穿白色背心、圖案緊身褲在圖案瑜伽墊上做瑜伽，黑色背心造型，灰色連帽衫造型，以及各單品平放圖。</p><h4>詳情</h4><p>系列包括連帽衫 19,000 日圓（未稅）、背心各 8,900 日圓（未稅，圖示黑、紫兩色，肩帶印有「A NEW EVANGELION」字樣）、緊身褲 12,000 日圓（未稅，黑底綠紫圖案）、瑜伽墊各 8,900 日圓（未稅，圖示塗鴉字樣及幾何圖案兩款）。原文未列尺碼、材質及發售日期，販售頁為 RADIO EVA 網店 StyleBoatMarket 專區。</p>",
+      "<h4>概要</h4><p>福音戰士與瑜伽服首次聯動，於 2018 年 2 月 9 日公布。RADIO EVA 與 StyleBoatMarket 合作推出 RADIO EVA 首個瑜伽服系列，以「瑜伽服更融入日常」為主題，兼顧功能與穿著感，提出可作日常及一英里外出服的瑜伽＋一英里服裝。圖示包括模特兒穿白色背心、圖案緊身褲在圖案瑜伽墊上做瑜伽，黑色背心造型，灰色連帽衫造型，以及各單品平放圖。</p><h4>詳情</h4><p>系列包括連帽衫 19,000 日圓（未稅）、背心各 8,900 日圓（未稅，圖示黑、紫兩色，肩帶印有「A NEW EVANGELION」字樣）、緊身褲 12,000 日圓（未稅，黑底綠紫圖案）、瑜伽墊各 8,900 日圓（未稅，圖示塗鴉字樣及幾何圖案兩款）。原文未列尺碼、材質及發售日期，販售頁為 RADIO EVA 網店 StyleBoatMarket 專區。</p>",
+      "<h4>概要</h4><p>福音战士与瑜伽服首次联动，于 2018 年 2 月 9 日公布。RADIO EVA 与 StyleBoatMarket 合作推出 RADIO EVA 首个瑜伽服系列，以“瑜伽服更融入日常”为主题，兼顾功能与穿著感，提出可作日常及一英里外出服的瑜伽＋一英里服装。图示包括模特儿穿白色背心、图案紧身裤在图案瑜伽垫上做瑜伽，黑色背心造型，灰色连帽衫造型，以及各单品平放图。</p><h4>详情</h4><p>系列包括连帽衫 19,000 日圆（未税）、背心各 8,900 日圆（未税，图示黑、紫两色，肩带印有“A NEW EVANGELION”字样）、紧身裤 12,000 日圆（未税，黑底绿紫图案）、瑜伽垫各 8,900 日圆（未税，图示涂鸦字样及几何图案两款）。原文未列尺码、材质及发售日期，贩售页为 RADIO EVA 网店 StyleBoatMarket 专区。</p>",
+      "<h4>Overview</h4><p>Evangelion's first yoga-wear collaboration was announced on 9 February 2018. RADIO EVA teamed with StyleBoatMarket for RADIO EVA's first yoga collection, themed 'yoga wear more into daily life', focusing on function and comfort as yoga plus one-mile wear for everyday and short outings. Images show a model in a white camisole and patterned leggings on a patterned mat, a black camisole look, a grey hoodie look, and flat product shots.</p><h4>Details</h4><p>The line comprised a hoodie at ¥19,000 before tax, camisoles at ¥8,900 each before tax (pictured in black and purple, straps printed 'A NEW EVANGELION'), leggings at ¥12,000 before tax (green-purple pattern on black), and yoga mats at ¥8,900 each before tax (pictured graffiti-lettering and geometric designs). The source did not state sizes, materials or release date; sales were via the StyleBoatMarket section of the RADIO EVA online shop.</p>",
+      "<h4>概要</h4><p>エヴァンゲリオンとヨガウエアの初コラボが2018年2月9日に発表された。RADIO EVAがStyleBoatMarketと組み、RADIO EVA初のヨガウエアコレクションをデビュー。「ヨガウェアをもっと日常に」をテーマに機能性と着心地にフォーカスし、普段着やワンマイル外出にも使えるヨガ＋ワンマイルウェアを提案した。画像は白キャミソールと柄レギンスで柄マットを使うモデル、黒キャミソール、グレーパーカー、各単品である。</p><h4>詳細</h4><p>パーカー19,000円（税抜）、キャミソール各8,900円（税抜、画像は黒・紫、肩紐に「A NEW EVANGELION」）、レギンス12,000円（税抜、黒地に緑紫柄）、ヨガマット各8,900円（税抜、画像は落書き文字と幾何学柄の2種）。サイズ、素材、発売日は未掲載で、販売はRADIO EVAオンラインショップのStyleBoatMarketコーナー。</p>",
+      "<h4>개요</h4><p>에반게리온과 요가웨어의 첫 콜라보가 2018년 2월 9일 발표됐다. RADIO EVA가 StyleBoatMarket과 함께 RADIO EVA 첫 요가웨어 컬렉션을 선보였다. '요가웨어를 더 일상으로'를 테마로 기능성과 착용감에 초점을 맞춰 일상복과 원마일 외출에도 쓸 수 있는 요가+원마일 웨어를 제안했다. 이미지에는 흰 캐미솔과 패턴 레깅스로 패턴 매트를 쓰는 모델, 검정 캐미솔, 회색 파카, 각 단품이 있다.</p><h4>상세</h4><p>파카 19,000엔(세금 별도), 캐미솔 각 8,900엔(세금 별도, 이미지 검정·보라, 어깨끈에 'A NEW EVANGELION'), 레깅스 12,000엔(세금 별도, 검정 바탕 녹보라 패턴), 요가 매트 각 8,900엔(세금 별도, 이미지 낙서 문자와 기하학 패턴 2종). 사이즈, 소재, 발매일은 미게재였고 판매는 RADIO EVA 온라인숍 StyleBoatMarket 코너였다.</p>",
+      "<h4>Resumen</h4><p>La primera colaboración de Evangelion con ropa de yoga se anunció el 9 de febrero de 2018. RADIO EVA se unió a StyleBoatMarket para su primera colección de yoga, con el tema «ropa de yoga más en la vida diaria», función y comodidad como ropa de yoga y de una milla para diario y salidas cortas. Las imágenes muestran modelo con camiseta blanca y leggings estampados sobre esterilla estampada, look negro, sudadera gris y productos planos.</p><h4>Detalles</h4><p>La línea incluía sudadera con capucha de 19.000 yenes sin impuestos, camisetas de 8.900 cada una sin impuestos (en imagen negra y morada, tirantes con «A NEW EVANGELION»), leggings de 12.000 sin impuestos (estampado verde-morado sobre negro) y esterillas de 8.900 cada una sin impuestos (grafiti y geométrica en imagen). La fuente no indicó tallas, materiales ni fecha; venta en la sección StyleBoatMarket de la tienda RADIO EVA.</p>",
+      "<h4>Aperçu</h4><p>La première collaboration d'Evangelion avec des vêtements de yoga a été annoncée le 9 février 2018. RADIO EVA s'est associé à StyleBoatMarket pour sa première collection yoga, sur le thème « le yoga plus dans le quotidien », fonction et confort en tenue yoga et une-mile pour le quotidien et les courtes sorties. Les images montrent un modèle en débardeur blanc et leggings à motifs sur tapis à motifs, un look noir, un hoodie gris et les produits à plat.</p><h4>Détails</h4><p>La ligne comprenait un hoodie à 19 000 yens hors taxes, des débardeurs à 8 900 yens chacun hors taxes (en image noir et violet, bretelles « A NEW EVANGELION »), des leggings à 12 000 yens hors taxes (motif vert-violet sur noir) et des tapis à 8 900 yens chacun hors taxes (graffiti et géométrique en image). La source n'indiquait ni tailles, matières ni date ; vente dans la section StyleBoatMarket de la boutique RADIO EVA.</p>"
+    ],
+    "d": [
+      "RADIO EVA 首個瑜伽服系列與 StyleBoatMarket 合作推出連帽衫、背心、緊身褲及瑜伽墊。",
+      "RADIO EVA 首個瑜伽服系列與 StyleBoatMarket 合作推出連帽衫、背心、緊身褲及瑜伽墊。",
+      "RADIO EVA 首个瑜伽服系列与 StyleBoatMarket 合作推出连帽衫、背心、紧身裤及瑜伽垫。",
+      "RADIO EVA's first yoga line with StyleBoatMarket: hoodie, camisoles, leggings and mats.",
+      "RADIO EVA初のヨガウエアがStyleBoatMarketとコラボし、パーカー、キャミソール、レギンス、マットを展開した。",
+      "RADIO EVA 첫 요가웨어가 StyleBoatMarket과 콜라보해 파카, 캐미솔, 레깅스, 매트를 전개했다.",
+      "Yoga RADIO EVA × StyleBoatMarket: sudadera con capucha, camisetas, leggings y esterillas.",
+      "Yoga RADIO EVA × StyleBoatMarket : hoodie, débardeurs, leggings et tapis."
+    ],
+    "p1": [
+      "背心：黑、紫兩色，各 8,900 日圓未稅",
+      "背心：黑、紫兩色，各 8,900 日圓未稅",
+      "背心：黑、紫两色，各 8,900 日圆未税",
+      "Camisoles: black and purple, ¥8,900 each before tax",
+      "キャミソール：黒・紫、各8,900円税抜",
+      "캐미솔: 검정·보라, 각 8,900엔 세금 별도",
+      "Camisetas: negra y morada, 8.900 yenes sin impuestos",
+      "Débardeurs : noir et violet, 8 900 yens hors taxes"
+    ],
+    "p2": [
+      "瑜伽墊：兩款圖案，各 8,900 日圓未稅",
+      "瑜伽墊：兩款圖案，各 8,900 日圓未稅",
+      "瑜伽垫：两款图案，各 8,900 日圆未税",
+      "Mats: two designs, ¥8,900 each before tax",
+      "ヨガマット：2デザイン、各8,900円税抜",
+      "요가 매트: 2디자인, 각 8,900엔 세금 별도",
+      "Esterillas: dos diseños, 8.900 yenes sin impuestos",
+      "Tapis : deux designs, 8 900 yens hors taxes"
+    ],
+    "gal1": [
+      "白色背心、圖案緊身褲與瑜伽墊造型",
+      "白色背心、圖案緊身褲與瑜伽墊造型",
+      "白色背心、图案紧身裤与瑜伽垫造型",
+      "White camisole, patterned leggings and mat look",
+      "白キャミソール、柄レギンスとマットの着用",
+      "흰 캐미솔, 패턴 레깅스와 매트 착용",
+      "Look camiseta blanca, leggings estampados y esterilla",
+      "Look débardeur blanc, leggings à motifs et tapis"
+    ],
+    "gal2": [
+      "黑色背心、圖案緊身褲與瑜伽墊造型",
+      "黑色背心、圖案緊身褲與瑜伽墊造型",
+      "黑色背心、图案紧身裤与瑜伽垫造型",
+      "Black camisole, patterned leggings and mat look",
+      "黒キャミソール、柄レギンスとマットの着用",
+      "검정 캐미솔, 패턴 레깅스와 매트 착용",
+      "Look camiseta negra, leggings estampados y esterilla",
+      "Look débardeur noir, leggings à motifs et tapis"
+    ],
+    "gal3": [
+      "灰色連帽衫與圖案緊身褲造型",
+      "灰色連帽衫與圖案緊身褲造型",
+      "灰色连帽衫与图案紧身裤造型",
+      "Grey hoodie and patterned leggings look",
+      "グレーパーカーと柄レギンスの着用",
+      "회색 파카와 패턴 레깅스 착용",
+      "Look sudadera gris y leggings estampados",
+      "Look hoodie gris et leggings à motifs"
+    ],
+    "gal4": [
+      "黑色背心平放圖",
+      "黑色背心平放圖",
+      "黑色背心平放图",
+      "Black camisole flat product shot",
+      "黒キャミソールの単品画像",
+      "검정 캐미솔 단품 이미지",
+      "Camiseta negra en plano",
+      "Débardeur noir à plat"
+    ],
+    "gal5": [
+      "紫色背心平放圖",
+      "紫色背心平放圖",
+      "紫色背心平放图",
+      "Purple camisole flat product shot",
+      "紫キャミソールの単品画像",
+      "보라 캐미솔 단품 이미지",
+      "Camiseta morada en plano",
+      "Débardeur violet à plat"
+    ],
+    "gal6": [
+      "黑底綠紫圖案緊身褲平放圖",
+      "黑底綠紫圖案緊身褲平放圖",
+      "黑底绿紫图案紧身裤平放图",
+      "Patterned leggings flat product shot",
+      "柄レギンスの単品画像",
+      "패턴 레깅스 단품 이미지",
+      "Leggings estampados en plano",
+      "Leggings à motifs à plat"
+    ],
+    "gal7": [
+      "塗鴉字樣瑜伽墊",
+      "塗鴉字樣瑜伽墊",
+      "涂鸦字样瑜伽垫",
+      "Graffiti-lettering yoga mat",
+      "落書き文字のヨガマット",
+      "낙서 문자 요가 매트",
+      "Esterilla con grafiti",
+      "Tapis graffiti"
+    ],
+    "gal8": [
+      "幾何圖案瑜伽墊",
+      "幾何圖案瑜伽墊",
+      "几何图案瑜伽垫",
+      "Geometric-pattern yoga mat",
+      "幾何学柄のヨガマット",
+      "기하학 패턴 요가 매트",
+      "Esterilla geométrica",
+      "Tapis géométrique"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a8d5b1595ff6158e192f0e7457770d00.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5ec0bf9fd6a910d6350489cd522dcc55.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cd5eb0e0b38d34e8fe58dd5f4a726395.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5966bbfd002091a2d3ceaeb7987533c3.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b73c0a2b6c310dab00ca7201d9a93674.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-467012412ad75397d6f065e8a867ee41.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-78f71c249964ecd742d749c6f2b53467.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-94ae0a16fc4dec7e4e65f55cf01d6951.webp",
+      "altKey": "gal8"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>RADIO EVA 首個瑜伽服系列與 StyleBoatMarket 合作推出連帽衫、背心、緊身褲及瑜伽墊。</p><h4>詳情</h4><p>系列以「瑜伽服更融入日常」為主題，兼顧功能與穿著感，可作日常及一英里外出服。連帽衫 19,000 日圓、背心各 8,900 日圓、緊身褲 12,000 日圓、瑜伽墊各 8,900 日圓，均未稅。</p>",
-   "<h4>概要</h4><p>RADIO EVA 首個瑜伽服系列同 StyleBoatMarket 合作推出連帽衫、背心、緊身褲同瑜伽墊。</p><h4>詳情</h4><p>系列以「瑜伽服更融入日常」為主題，兼顧功能同穿著感，可作日常同一英里外出服。連帽衫 19,000 日圓、背心各 8,900 日圓、緊身褲 12,000 日圓、瑜伽墊各 8,900 日圓，均未稅。</p>",
-   "<h4>概要</h4><p>RADIO EVA 首个瑜伽服系列与 StyleBoatMarket 合作推出连帽衫、背心、紧身裤及瑜伽垫。</p><h4>详情</h4><p>系列以「瑜伽服更融入日常」为主题，兼顾功能与穿着感，可作日常及一英里外出服。连帽衫 19,000 日元、背心各 8,900 日元、紧身裤 12,000 日元、瑜伽垫各 8,900 日元，均未税。</p>",
-   "<h4>Overview</h4><p>RADIO EVA's first yoga line with StyleBoatMarket: hoodie, camisoles, leggings and mats.</p><h4>Details</h4><p>Themed on bringing yoga wear into daily life, the line balanced function and comfort for everyday and one-mile wear. Hoodie ¥19,000, camisoles ¥8,900 each, leggings ¥12,000, mats ¥8,900 each, all before tax.</p>",
-   "<h4>概要</h4><p>RADIO EVA初のヨガウエアがStyleBoatMarketとコラボし、パーカーやキャミソール、レギンス、マットを展開。</p><h4>詳細</h4><p>「ヨガウェアをもっと日常に」をテーマに機能性と着心地を両立し、普段着やワンマイルウェアにも使えるライン。パーカー19,000円、キャミソール各8,900円、レギンス12,000円、ヨガマット各8,900円で全て税抜。</p>",
-   "<h4>개요</h4><p>RADIO EVA 첫 요가웨어가 StyleBoatMarket과 콜라보해 파카와 캐미솔, 레깅스, 매트를 전개.</p><h4>상세</h4><p>「요가웨어를 더 일상으로」를 테마로 기능성과 착용감을 양립해 평소복이나 원마일 웨어로도 쓸 수 있는 라인. 파카 19,000엔, 캐미솔 각 8,900엔, 레깅스 12,000엔, 요가 매트 각 8,900엔으로 모두 세금 별도.</p>",
-   "<h4>Resumen</h4><p>Yoga RADIO EVA × StyleBoatMarket: sudadera, camisetas, leggings, esterillas.</p><h4>Detalles</h4><p>Con el tema de llevar la ropa de yoga a la vida diaria, equilibraba función y comodidad para uso cotidiano y salidas cortas. Sudadera ¥19.000, camisetas ¥8.900, leggings ¥12.000, esterillas ¥8.900, sin impuestos.</p>",
-   "<h4>Aperçu</h4><p>Yoga RADIO EVA × StyleBoatMarket : hoodie, débardeurs, leggings, tapis.</p><h4>Détails</h4><p>Sur le thème du yoga au quotidien, la ligne alliait fonction et confort pour tous les jours et sorties courtes. Hoodie 19 000 ¥, débardeurs 8 900 ¥, leggings 12 000 ¥, tapis 8 900 ¥, hors taxes.</p>"
-  ],
-  "d": [
-   "RADIO EVA 首個瑜伽服系列與 StyleBoatMarket 合作推出連帽衫、背心、緊身褲及瑜伽墊。",
-   "RADIO EVA 首個瑜伽服系列同 StyleBoatMarket 合作推出連帽衫、背心、緊身褲同瑜伽墊。",
-   "RADIO EVA 首个瑜伽服系列与 StyleBoatMarket 合作推出连帽衫、背心、紧身裤及瑜伽垫。",
-   "RADIO EVA's first yoga line with StyleBoatMarket: hoodie, camisoles, leggings and mats.",
-   "RADIO EVA初のヨガウエアがStyleBoatMarketとコラボし、パーカーやキャミソール、レギンス、マットを展開。",
-   "RADIO EVA 첫 요가웨어가 StyleBoatMarket과 콜라보해 파카와 캐미솔, 레깅스, 매트를 전개.",
-   "Yoga RADIO EVA × StyleBoatMarket: sudadera, camisetas, leggings, esterillas.",
-   "Yoga RADIO EVA × StyleBoatMarket : hoodie, débardeurs, leggings, tapis."
-  ],
-  "p1": [
-   "日期／期間：2018-02-09",
-   "日期／期間：2018-02-09",
-   "日期／期间：2018-02-09",
-   "Date / Period: 2018-02-09",
-   "日付・期間：2018-02-09",
-   "날짜·기간：2018-02-09",
-   "Fecha / periodo: 2018-02-09",
-   "Date / période: 2018-02-09"
+  "coverage": {
+    "sourceImages": 9,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-29",
+  "related": [
+    "collab:f271"
   ]
- }
 }

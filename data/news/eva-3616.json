@@ -1,83 +1,152 @@
 {
- "id": "eva-3616",
- "publishedAt": "2017-12-26",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/3616",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-12-26"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士×《Keri Hime Sweets》復刻聯動12月26日起舉行 Evangelion × Keri Hime Sweets Revival Collab from 26 December 『エヴァンゲリオン』×『ケリ姫スイーツ』リバイバルコラボが12月26日（火）より開催！ 「カヲル＆Mark.06」「シンジ＆初号機・第1覚醒形態 」が新登場！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/3616",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2017 年 12 月 26 日",
-   "2017 年 12 月 26 日",
-   "2017 年 12 月 26 日",
-   "26 Dec 2017",
-   "2017年12月26日",
-   "2017년 12월 26일",
-   "26 dic 2017",
-   "26 déc. 2017"
+  "id": "eva-3616",
+  "publishedAt": "2017-12-26",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2017-12-26",
+    "end": "2018-01-09"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/3616",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-12-26"
+    }
   ],
-  "t": [
-   "福音戰士×《Keri Hime Sweets》復刻聯動12月26日起舉行",
-   "福音戰士×《Keri Hime Sweets》復刻聯動12月26日起舉行",
-   "福音战士×《Keri Hime Sweets》复刻联动12月26日起举行",
-   "Evangelion × Keri Hime Sweets Revival Collab from 26 December",
-   "『エヴァンゲリオン』×『ケリ姫スイーツ』リバイバルコラボ12月26日から開催",
-   "『에반게리온』×『케리히메 스위츠』 리바이벌 콜라보 12월 26일부터 개최",
-   "Colaboración revival Evangelion × Keri Hime Sweets desde el 26 de diciembre",
-   "Collaboration revival Evangelion × Keri Hime Sweets dès le 26 décembre"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "GungHo 手機動作拼圖 RPG《Keri Hime Sweets》與福音戰士復刻聯動12月26日至2018年1月9日限期舉行，薰＆Mark.06 等新登場。",
-   "GungHo 手機動作拼圖 RPG《Keri Hime Sweets》同福音戰士復刻聯動12月26日至2018年1月9日限期舉行，薰＆Mark.06 等新登場。",
-   "GungHo 手机动作拼图 RPG《Keri Hime Sweets》与福音战士复刻联动12月26日至2018年1月9日限期举行，薰＆Mark.06 等新登场。",
-   "GungHo's mobile action-puzzle RPG Keri Hime Sweets revives its Evangelion collaboration 26 December–9 January 2018, with Kaworu & Mark.06 newly appearing.",
-   "ガンホーのスマホアクションパズルRPG『ケリ姫スイーツ』とエヴァンゲリオンのリバイバルコラボが12月26日～2018年1月9日に開催され、カヲル＆Mark.06などが新登場する。",
-   "건호의 스마트폰 액션 퍼즐 RPG 『케리히메 스위츠』와 에반게리온 리바이벌 콜라보가 12월 26일~2018년 1월 9일 열리며 카오루＆Mark.06 등이 새로 등장한다.",
-   "Keri Hime Sweets, RPG de acción y puzles móvil de GungHo, revive su colaboración Evangelion del 26 de diciembre al 9 de enero de 2018, con Kaworu y Mark.06 nuevos.",
-   "Keri Hime Sweets, RPG action-puzzle mobile de GungHo, relance sa collaboration Evangelion du 26 décembre au 9 janvier 2018, avec Kaworu et Mark.06 nouveaux."
+  "search": "ケリ姫スイーツ Keri Hime Sweets ガンホー GungHo カヲル Mark.06 サンダースピア リバイバルコラボ |cat.news",
+  "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2c416ceed7d36280a4e96e6a8fd5f1d2.webp",
+  "link": "https://www.eva-info.jp/3616",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2017 年 12 月 26 日",
+      "2017 年 12 月 26 日",
+      "2017 年 12 月 26 日",
+      "26 Dec 2017",
+      "2017年12月26日",
+      "2017년 12월 26일",
+      "26 dic 2017",
+      "26 déc. 2017"
+    ],
+    "t": [
+      "福音戰士×《Keri Hime Sweets》復刻聯動12月26日起舉行",
+      "福音戰士×《Keri Hime Sweets》復刻聯動12月26日起舉行",
+      "福音战士×《Keri Hime Sweets》复刻联动12月26日起举行",
+      "Evangelion × Keri Hime Sweets Revival Collab from 26 December",
+      "『エヴァンゲリオン』×『ケリ姫スイーツ』リバイバルコラボ12月26日から開催",
+      "『에반게리온』×『케리히메 스위츠』 리바이벌 콜라보 12월 26일부터 개최",
+      "Colaboración revival Evangelion × Keri Hime Sweets desde el 26 de diciembre",
+      "Collaboration revival Evangelion × Keri Hime Sweets dès le 26 décembre"
+    ],
+    "short": [
+      "GungHo 手機動作拼圖 RPG《Keri Hime Sweets》與福音戰士復刻聯動12月26日至2018年1月9日限期舉行，薰＆Mark.06 等新登場。",
+      "GungHo 手機動作拼圖 RPG《Keri Hime Sweets》與福音戰士復刻聯動12月26日至2018年1月9日限期舉行，薰＆Mark.06 等新登場。",
+      "GungHo 手机动作拼图 RPG《Keri Hime Sweets》与福音战士复刻联动12月26日至2018年1月9日限期举行，薰＆Mark.06 等新登场。",
+      "GungHo's mobile action-puzzle RPG Keri Hime Sweets revives its Evangelion collaboration 26 December–9 January 2018, with Kaworu & Mark.06 newly appearing.",
+      "ガンホーのスマホアクションパズルRPG『ケリ姫スイーツ』とエヴァンゲリオンのリバイバルコラボが12月26日～2018年1月9日に開催され、カヲル＆Mark.06などが新登場する。",
+      "건호의 스마트폰 액션 퍼즐 RPG 『케리히메 스위츠』와 에반게리온 리바이벌 콜라보가 12월 26일~2018년 1월 9일 열리며 카오루＆Mark.06 등이 새로 등장한다.",
+      "Keri Hime Sweets, RPG de acción y puzles móvil de GungHo, revive su colaboración Evangelion del 26 de diciembre al 9 de enero de 2018, con Kaworu y Mark.06 nuevos.",
+      "Keri Hime Sweets, RPG action-puzzle mobile de GungHo, relance sa collaboration Evangelion du 26 décembre au 9 janvier 2018, avec Kaworu et Mark.06 nouveaux."
+    ],
+    "full": [
+      "<h4>概要</h4><p>GungHo 手機動作拼圖 RPG《ケリ姫スイーツ》（Keri Hime Sweets）與《福音戰士》的復刻聯動，於2017年12月26日（星期二）至2018年1月9日（星期二）限期舉行，滿足特定條件可取得聯動道具。</p><h4>詳情</h4><p>三種聯動關卡：（1）《福音戰士》關卡，第4、第6、第9、第10及第10使徒（捕食）登場，另加高難度 Extra Battle；（2）游擊首領關卡「第6使徒」，按對游擊首領造成的傷害掉落道具；（3）討伐關卡「使徒、襲來」，每日最多出現3次。隨時間取得獎勵的「福音戰士挑戰」可獲高級券、聯動傭人及聯動武器「Thunder Spear」（サンダースピア，圖示技能會改變）。老虎機新登場薰＆Mark.06、駕駛服薰、真嗣＆初號機第1覺醒形態、測試駕駛服，另有13號機擬似シン化、葛城美里＋AAA Wunder 等；官方另公開薰＆Mark.06 與真嗣＆初號機第1覺醒形態的成員介紹影片。遊戲為拼圖加 RPG 的動作拼圖 RPG，操作簡單、體力無限制；經 Google Play 及 App Store 提供。聯動詳情頁於2026年12月29日查閱時已轉至 GungHo 企業網站，未能核實該頁細節。</p>",
+      "<h4>概要</h4><p>GungHo 手機動作拼圖 RPG《ケリ姫スイーツ》（Keri Hime Sweets）與《福音戰士》的復刻聯動，於2017年12月26日（星期二）至2018年1月9日（星期二）限期舉行，滿足特定條件可取得聯動道具。</p><h4>詳情</h4><p>三種聯動關卡：（1）《福音戰士》關卡，第4、第6、第9、第10及第10使徒（捕食）登場，另加高難度 Extra Battle；（2）游擊首領關卡「第6使徒」，按對游擊首領造成的傷害掉落道具；（3）討伐關卡「使徒、襲來」，每日最多出現3次。隨時間取得獎勵的「福音戰士挑戰」可獲高級券、聯動傭人及聯動武器「Thunder Spear」（サンダースピア，圖示技能會改變）。老虎機新登場薰＆Mark.06、駕駛服薰、真嗣＆初號機第1覺醒形態、測試駕駛服，另有13號機擬似シン化、葛城美里＋AAA Wunder 等；官方另公開薰＆Mark.06 與真嗣＆初號機第1覺醒形態的成員介紹影片。遊戲為拼圖加 RPG 的動作拼圖 RPG，操作簡單、體力無限制；經 Google Play 及 App Store 提供。聯動詳情頁於2026年12月29日查閱時已轉至 GungHo 企業網站，未能核實該頁細節。</p>",
+      "<h4>概要</h4><p>GungHo 手机动作拼图 RPG《ケリ姫スイーツ》（Keri Hime Sweets）与《福音战士》的复刻联动，于2017年12月26日（星期二）至2018年1月9日（星期二）限期举行，满足特定条件可取得联动道具。</p><h4>详情</h4><p>三种联动关卡：（1）《福音战士》关卡，第4、第6、第9、第10及第10使徒（捕食）登场，另加高难度 Extra Battle；（2）游击首领关卡“第6使徒”，按对游击首领造成的伤害掉落道具；（3）讨伐关卡“使徒、袭来”，每日最多出现3次。随时间取得奖励的“福音战士挑战”可获高级券、联动佣人及联动武器“Thunder Spear”（サンダースピア，图示技能会改变）。老虎机新登场薰＆Mark.06、驾驶服薰、真嗣＆初号机第1觉醒形态、测试驾驶服，另有13号机拟似シン化、葛城美里＋AAA Wunder 等；官方另公开薰＆Mark.06 与真嗣＆初号机第1觉醒形态的成员介绍影片。游戏为拼图加 RPG 的动作拼图 RPG，操作简单、体力无限制；经 Google Play 及 App Store 提供。联动详情页于2026年12月29日查阅时已转至 GungHo 企业网站，未能核实该页细节。</p>",
+      "<h4>Overview</h4><p>The revival collaboration between GungHo's smartphone action-puzzle RPG Keri Hime Sweets and Evangelion ran for a limited period from Tuesday 26 December 2017 to Tuesday 9 January 2018, with collaboration items for meeting set conditions.</p><h4>Details</h4><p>Three collaboration stage types: (1) Evangelion stages with the 4th, 6th, 9th, 10th and 10th (Predation) Angels, plus a harder Extra Battle; (2) guerrilla boss stage 6th Angel, dropping items according to damage dealt; (3) subjugation stage Angel, Attack, appearing up to three times daily. The time-based Evangelion Challenge gave Premium Tickets, collaboration servants and the collaboration weapon Thunder Spear (shown changing skills). The slot newly featured Kaworu & Mark.06, Plug Suit Kaworu, Shinji & Unit-01 First Awakening Form and Test Plug Suit, plus Unit-13 Pseudo-Shinification, Misato Katsuragi + AAA Wunder and others; member introduction videos for Kaworu & Mark.06 and Shinji & Unit-01 First Awakening Form were also released. The game was an action-puzzle RPG combining puzzle and RPG elements, simple to play with unlimited stamina, via Google Play and the App Store. The collaboration detail page redirected to GungHo's corporate site when checked on 29 December 2026, so its details could not be verified.</p>",
+      "<h4>概要</h4><p>ガンホーのスマートフォン向けアクションパズルRPG『ケリ姫スイーツ』と『エヴァンゲリオン』のリバイバルコラボが2017年12月26日（火）から2018年1月9日（火）まで期間限定で開催され、特定の条件を満たすとコラボアイテムが入手できた。</p><h4>詳細</h4><p>コラボステージは3種類：（1）「第4の使徒」「第6の使徒」「第9の使徒」「第10の使徒」「第10の使徒（捕食）」が登場する『エヴァンゲリオン』ステージと高難度のエクストラバトル、（2）ゲリラボスに与えたダメージに応じてアイテムがドロップするゲリラボスステージ「第6の使徒」、（3）1日最大3回出現する討伐ステージ「使徒、襲来」。時間の経過で報酬が得られる「エヴァンゲリオンチャレンジ」ではプレミアムチケット、コラボ使用人、コラボ武器「サンダースピア」（画像ではスキルが変わると表示）が入手できた。スロットには「カヲル＆Mark.06」「プラグスーツ・カヲル」「シンジ＆初号機・第1覚醒形態」「テストプラグスーツ」が新登場し、「第13号機 疑似シン化」や「葛城ミサト+AAAヴンダー」なども登場。カヲル＆Mark.06とシンジ＆初号機・第1覚醒形態のメンバー紹介動画も公開された。ゲームはパズルとRPG要素を合わせたアクションパズルRPGで、簡単操作、スタミナ無制限、Google PlayとApp Storeで提供された。コラボ詳細ページは2026年12月29日確認時にガンホーの企業サイトへ転送され、詳細は確認できなかった。</p>",
+      "<h4>개요</h4><p>건호의 스마트폰 액션 퍼즐 RPG 『케리히메 스위츠』와 『에반게리온』의 리바이벌 콜라보가 2017년 12월 26일 화요일부터 2018년 1월 9일 화요일까지 기간 한정으로 열렸고 특정 조건을충족하면 콜라보 아이템을 얻을 수 있었다.</p><h4>상세</h4><p>콜라보 스테이지는 3종: (1) 제4, 제6, 제9, 제10, 제10 사도(포식)가 등장하는 『에반게리온』 스테이지와 고난도 엑스트라 배틀, (2) 게릴라 보스에게 준 대미지에 따라 아이템이 드롭되는 게릴라 보스 스테이지 「제6 사도」, (3) 하루 최대 3회 출현하는 토벌 스테이지 「사도, 습래」. 시간 경과로 보상을 얻는 「에반게리온 챌린지」에서는 프리미엄 티켓, 콜라보 사용인, 콜라보 무기 「선더 스피어」(이미지에서는 스킬이 바뀐다고 표시)를 얻을 수 있었다. 슬롯에는 「카오루＆Mark.06」, 「플러그슈트 카오루」, 「신지＆초호기 제1각성 형태」, 「테스트 플러그슈트」가 새로 등장했고 「13호기 유사 신화」와 「카츠라기 미사토+AAA 분더」 등도 등장했다. 카오루＆Mark.06와 신지＆초호기 제1각성 형태의 멤버 소개 영상도 공개됐다. 게임은 퍼즐과 RPG 요소를 합친 액션 퍼즐 RPG로 간단한 조작, 스태미나 무제한, Google Play와 App Store에서 제공됐다. 콜라보 상세 페이지는 2026년 12월 29일 확인 시 건호 기업 사이트로 이동해 상세를 확인할 수 없었다.</p>",
+      "<h4>Resumen</h4><p>La colaboración revival entre Keri Hime Sweets, RPG de acción y puzles para smartphone de GungHo, y Evangelion se celebró por tiempo limitado del martes 26 de diciembre de 2017 al martes 9 de enero de 2018, con objetos de colaboración por cumplir condiciones.</p><h4>Detalles</h4><p>Tres tipos de fases de colaboración: (1) fases Evangelion con los Ángeles 4.º, 6.º, 9.º, 10.º y 10.º (Depredación), más una Extra Battle más difícil; (2) fase de jefe guerrillero 6.º Ángel, con objetos según el daño causado; (3) fase de subyugación Ángel, Ataque, hasta tres veces al día. El Desafío Evangelion por tiempo daba tickets premium, sirvientes de colaboración y el arma Thunder Spear (mostrada cambiando habilidades). La tragaperras estrenó Kaworu y Mark.06, Kaworu con traje de piloto, Shinji y Unidad-01 Primera Forma Despertada y traje de piloto de prueba, además de Unidad-13 Pseudo-Shinificación, Misato Katsuragi + AAA Wunder y otros; también se publicaron vídeos de presentación de Kaworu y Mark.06 y de Shinji y Unidad-01 Primera Forma Despertada. El juego era un RPG de acción y puzles que combinaba puzle y RPG, sencillo y con resistencia ilimitada, vía Google Play y App Store. La página de detalle redirigía al sitio corporativo de GungHo al consultarla el 29 de diciembre de 2026, por lo que sus detalles no pudieron verificarse.</p>",
+      "<h4>Aperçu</h4><p>La collaboration revival entre Keri Hime Sweets, RPG action-puzzle pour smartphone de GungHo, et Evangelion s'est tenue pour une durée limitée du mardi 26 décembre 2017 au mardi 9 janvier 2018, avec des objets de collaboration pour conditions remplies.</p><h4>Détails</h4><p>Trois types de stages de collaboration : (1) stages Evangelion avec les 4e, 6e, 9e, 10e et 10e (Prédation) Anges, plus un Extra Battle plus difficile ; (2) stage de boss guérilla 6e Ange, lâchant des objets selon les dégâts infligés ; (3) stage de subjugation Ange, Attaque, jusqu'à trois fois par jour. Le Défi Evangelion temporel donnait des tickets premium, des serviteurs de collaboration et l'arme Thunder Spear (montrée changeant de compétences). La machine à sous présentait nouvellement Kaworu et Mark.06, Kaworu en combinaison, Shinji et Unité-01 Première Forme Éveillée et combinaison de test, plus Unité-13 Pseudo-Shinification, Misato Katsuragi + AAA Wunder et d'autres ; des vidéos de présentation de Kaworu et Mark.06 et de Shinji et Unité-01 Première Forme Éveillée ont aussi été publiées. Le jeu était un RPG action-puzzle combinant puzzle et RPG, simple et à endurance illimitée, via Google Play et l'App Store. La page de détail redirigeait vers le site corporate de GungHo lors de la vérification du 29 décembre 2026, ses détails n'ont donc pas pu être vérifiés.</p>"
+    ],
+    "d": [
+      "GungHo 手機動作拼圖 RPG《Keri Hime Sweets》與福音戰士復刻聯動12月26日至2018年1月9日限期舉行，薰＆Mark.06 等新登場。",
+      "GungHo 手機動作拼圖 RPG《Keri Hime Sweets》與福音戰士復刻聯動12月26日至2018年1月9日限期舉行，薰＆Mark.06 等新登場。",
+      "GungHo 手机动作拼图 RPG《Keri Hime Sweets》与福音战士复刻联动12月26日至2018年1月9日限期举行，薰＆Mark.06 等新登场。",
+      "GungHo's mobile action-puzzle RPG Keri Hime Sweets revives its Evangelion collaboration 26 December–9 January 2018, with Kaworu & Mark.06 newly appearing.",
+      "ガンホーのスマホアクションパズルRPG『ケリ姫スイーツ』とエヴァンゲリオンのリバイバルコラボが12月26日～2018年1月9日に開催され、カヲル＆Mark.06などが新登場する。",
+      "건호의 스마트폰 액션 퍼즐 RPG 『케리히메 스위츠』와 에반게리온 리바이벌 콜라보가 12월 26일~2018년 1월 9일 열리며 카오루＆Mark.06 등이 새로 등장한다.",
+      "Keri Hime Sweets, RPG de acción y puzles móvil de GungHo, revive su colaboración Evangelion del 26 de diciembre al 9 de enero de 2018, con Kaworu y Mark.06 nuevos.",
+      "Keri Hime Sweets, RPG action-puzzle mobile de GungHo, relance sa collaboration Evangelion du 26 décembre au 9 janvier 2018, avec Kaworu et Mark.06 nouveaux."
+    ],
+    "p1": [
+      "聯動：2017-12-26至2018-01-09",
+      "聯動：2017-12-26至2018-01-09",
+      "联动：2017-12-26至2018-01-09",
+      "Collaboration: 26 Dec 2017–9 Jan 2018",
+      "コラボ：2017年12月26日〜2018年1月9日",
+      "콜라보: 2017년 12월 26일~2018년 1월 9일",
+      "Colaboración: 26 dic 2017–9 ene 2018",
+      "Collaboration : 26 déc. 2017–9 janv. 2018"
+    ],
+    "gal1": [
+      "聯動關卡使徒一覽：第4、6、9、10使徒",
+      "聯動關卡使徒一覽：第4、6、9、10使徒",
+      "联动关卡使徒一览：第4、6、9、10使徒",
+      "Collaboration stage Angels: 4th, 6th, 9th and 10th",
+      "コラボステージの使徒：第4・6・9・10の使徒",
+      "콜라보 스테이지 사도: 제4·6·9·10 사도",
+      "Ángeles de fases: 4.º, 6.º, 9.º y 10.º",
+      "Anges des stages : 4e, 6e, 9e et 10e"
+    ],
+    "gal2": [
+      "福音戰士挑戰與聯動武器 Thunder Spear",
+      "福音戰士挑戰與聯動武器 Thunder Spear",
+      "福音战士挑战与联动武器 Thunder Spear",
+      "Evangelion Challenge and collaboration weapon Thunder Spear",
+      "エヴァンゲリオンチャレンジとコラボ武器サンダースピア",
+      "에반게리온 챌린지와 콜라보 무기 선더 스피어",
+      "Desafío Evangelion y arma Thunder Spear",
+      "Défi Evangelion et arme Thunder Spear"
+    ],
+    "gal3": [
+      "老虎機成員一覽一：薰＆Mark.06等",
+      "老虎機成員一覽一：薰＆Mark.06等",
+      "老虎机成员一览一：薰＆Mark.06等",
+      "Slot members part 1: Kaworu & Mark.06 and others",
+      "スロットメンバー1：カヲル＆Mark.06など",
+      "슬롯 멤버 1: 카오루＆Mark.06 등",
+      "Miembros de tragaperras 1: Kaworu y Mark.06 y otros",
+      "Membres de machine à sous 1 : Kaworu et Mark.06 et autres"
+    ],
+    "gal4": [
+      "老虎機成員一覽二：真嗣＆初號機第1覺醒形態等",
+      "老虎機成員一覽二：真嗣＆初號機第1覺醒形態等",
+      "老虎机成员一览二：真嗣＆初号机第1觉醒形态等",
+      "Slot members part 2: Shinji & Unit-01 First Awakening and others",
+      "スロットメンバー2：シンジ＆初号機・第1覚醒形態など",
+      "슬롯 멤버 2: 신지＆초호기 제1각성 형태 등",
+      "Miembros de tragaperras 2: Shinji y Unidad-01 Primera Forma Despertada y otros",
+      "Membres de machine à sous 2 : Shinji et Unité-01 Première Forme Éveillée et autres"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d41f287db3fdb34cac2bf817850144a2.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ad3d174d53d8024295f1f108739cacfe.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-929368a442792e79fff5e7c3af5c6258.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dac98af9768598d923a0b19c75a6b4fe.webp",
+      "altKey": "gal4"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>GungHo 手機動作拼圖 RPG《Keri Hime Sweets》與福音戰士復刻聯動12月26日至2018年1月9日限期舉行，薰＆Mark.06 等新登場。</p><h4>詳情</h4><p>三種聯動關卡：第4、6、9、10使徒登場的福音戰士關卡及高難度 Extra Battle、游擊首領第6使徒關卡、每日最多3次的討伐關卡「使徒、襲來」。獎勵挑戰可獲高級券、聯動傭人及武器「Thunder Spear」；老虎機可獲新成員薰＆Mark.06、戰鬥服薰、真嗣＆初號機第1覺醒形態、測試戰鬥服，以及13號機擬似シン化、美里＋AAA Wunder 等。</p>",
-   "<h4>概要</h4><p>GungHo 手機動作拼圖 RPG《Keri Hime Sweets》同福音戰士復刻聯動12月26日至2018年1月9日限期舉行，薰＆Mark.06 等新登場。</p><h4>詳情</h4><p>三種聯動關卡：第4、6、9、10使徒登場嘅福音戰士關卡同高難度 Extra Battle、游擊首領第6使徒關卡、每日最多3次嘅討伐關卡「使徒、襲來」。獎勵挑戰可獲高級券、聯動傭人同武器「Thunder Spear」；老虎機可獲新成員薰＆Mark.06、戰鬥服薰、真嗣＆初號機第1覺醒形態、測試戰鬥服，以及13號機擬似シン化、美里＋AAA Wunder 等。</p>",
-   "<h4>概要</h4><p>GungHo 手机动作拼图 RPG《Keri Hime Sweets》与福音战士复刻联动12月26日至2018年1月9日限期举行，薰＆Mark.06 等新登场。</p><h4>详情</h4><p>三种联动关卡：第4、6、9、10使徒登场的福音战士关卡及高难度 Extra Battle、游击首领第6使徒关卡、每日最多3次的讨伐关卡“使徒、袭来”。奖励挑战可获高级券、联动佣人及武器“Thunder Spear”；老虎机可获新成员薰＆Mark.06、战斗服薰、真嗣＆初号机第1觉醒形态、测试战斗服，以及13号机拟似シン化、美里＋AAA Wunder 等。</p>",
-   "<h4>Overview</h4><p>GungHo's mobile action-puzzle RPG Keri Hime Sweets revives its Evangelion collaboration 26 December–9 January 2018, with Kaworu & Mark.06 newly appearing.</p><h4>Details</h4><p>Three collab stage types: Evangelion stages with 4th, 6th, 9th and 10th Angels plus harder Extra Battle, guerrilla boss 6th Angel, and up to thrice-daily subjugation Angel Attack. Bonus challenges give premium tickets, collab servants and Thunder Spear weapon; slots give new Kaworu & Mark.06, plug-suit Kaworu, Shinji & Unit-01 first awakening, test plug suit, plus Unit-13 pseudo-evolved and Misato + AAA Wunder.</p>",
-   "<h4>概要</h4><p>ガンホーのスマホアクションパズルRPG『ケリ姫スイーツ』とエヴァンゲリオンのリバイバルコラボが12月26日～2018年1月9日に開催され、カヲル＆Mark.06などが新登場する。</p><h4>詳細</h4><p>コラボステージは3種類で、第4・6・9・10の使徒が登場するエヴァンゲリオンステージと高難度エクストラバトル、ゲリラボス第6の使徒、1日最大3回の討伐ステージ「使徒、襲来」。ボーナスチャレンジでプレミアムチケット、コラボ使用人、武器「サンダースピア」が入手でき、スロットで新登場のカヲル＆Mark.06、プラグスーツ・カヲル、シンジ＆初号機・第1覚醒形態、テストプラグスーツ、第13号機疑似シン化、ミサト+AAAヴンダーなどが得られる。</p>",
-   "<h4>개요</h4><p>건호의 스마트폰 액션 퍼즐 RPG 『케리히메 스위츠』와 에반게리온 리바이벌 콜라보가 12월 26일~2018년 1월 9일 열리며 카오루＆Mark.06 등이 새로 등장한다.</p><h4>상세</h4><p>콜라보 스테이지는 3종류로 제4·6·9·10사도가 등장하는 에반게리온 스테이지와 고난도 엑스트라 배틀, 게릴라 보스 제6사도, 하루 최대 3회 토벌 스테이지 '사도, 습래'. 보너스 챌린지로 프리미엄 티켓, 콜라보 사용인, 무기 '선더 스피어'를 얻을 수 있고 슬롯으로 신규 카오루＆Mark.06, 플러그슈트 카오루, 신지＆초호기 제1각성 형태, 테스트 플러그슈트, 제13호기 유사 신화, 미사토+AAA 분더 등을 얻을 수 있다.</p>",
-   "<h4>Resumen</h4><p>Keri Hime Sweets, RPG de acción y puzles móvil de GungHo, revive su colaboración Evangelion del 26 de diciembre al 9 de enero de 2018, con Kaworu y Mark.06 nuevos.</p><h4>Detalles</h4><p>Tres tipos de escenario: Evangelion con Ángeles 4.º, 6.º, 9.º y 10.º más Extra Battle difícil, jefe guerrilla 6.º Ángel y subyugación Ataque del Ángel hasta tres veces al día. Desafíos dan tickets premium, sirvientes y arma Thunder Spear; tragaperras dan Kaworu y Mark.06 nuevos, Kaworu traje, Shinji y Unidad-01 primer despertar, traje de prueba, Unidad-13 pseudoevolucionada y Misato + AAA Wunder.</p>",
-   "<h4>Aperçu</h4><p>Keri Hime Sweets, RPG action-puzzle mobile de GungHo, relance sa collaboration Evangelion du 26 décembre au 9 janvier 2018, avec Kaworu et Mark.06 nouveaux.</p><h4>Détails</h4><p>Trois types de stages: Evangelion avec Anges 4e, 6e, 9e et 10e plus Extra Battle difficile, boss guérilla 6e Ange et subjugation Attaque de l'Ange jusqu'à trois fois par jour. Défis bonus: tickets premium, serviteurs et arme Thunder Spear; machines à sous: Kaworu et Mark.06 nouveaux, Kaworu combinaison, Shinji et Unité-01 premier éveil, combinaison test, Unité-13 pseudo-évoluée et Misato + AAA Wunder.</p>"
-  ],
-  "d": [
-   "GungHo 手機動作拼圖 RPG《Keri Hime Sweets》與福音戰士復刻聯動12月26日至2018年1月9日限期舉行，薰＆Mark.06 等新登場。",
-   "GungHo 手機動作拼圖 RPG《Keri Hime Sweets》同福音戰士復刻聯動12月26日至2018年1月9日限期舉行，薰＆Mark.06 等新登場。",
-   "GungHo 手机动作拼图 RPG《Keri Hime Sweets》与福音战士复刻联动12月26日至2018年1月9日限期举行，薰＆Mark.06 等新登场。",
-   "GungHo's mobile action-puzzle RPG Keri Hime Sweets revives its Evangelion collaboration 26 December–9 January 2018, with Kaworu & Mark.06 newly appearing.",
-   "ガンホーのスマホアクションパズルRPG『ケリ姫スイーツ』とエヴァンゲリオンのリバイバルコラボが12月26日～2018年1月9日に開催され、カヲル＆Mark.06などが新登場する。",
-   "건호의 스마트폰 액션 퍼즐 RPG 『케리히메 스위츠』와 에반게리온 리바이벌 콜라보가 12월 26일~2018년 1월 9일 열리며 카오루＆Mark.06 등이 새로 등장한다.",
-   "Keri Hime Sweets, RPG de acción y puzles móvil de GungHo, revive su colaboración Evangelion del 26 de diciembre al 9 de enero de 2018, con Kaworu y Mark.06 nuevos.",
-   "Keri Hime Sweets, RPG action-puzzle mobile de GungHo, relance sa collaboration Evangelion du 26 décembre au 9 janvier 2018, avec Kaworu et Mark.06 nouveaux."
-  ],
-  "p1": [
-   "日期／期間：2017-12-26",
-   "日期／期間：2017-12-26",
-   "日期／期间：2017-12-26",
-   "Date / Period：2017-12-26",
-   "日付・期間：2017-12-26",
-   "날짜·기간：2017-12-26",
-   "Fecha / periodo: 2017-12-26",
-   "Date / période: 2017-12-26"
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-29",
+  "related": [
+    "collab:gm198"
   ]
- }
 }
