@@ -1,175 +1,394 @@
 {
- "id": "b21",
- "partners": ["coco-ichibanya"],
- "category": "brands",
- "order": 14,
- "regions": [
-  "jp"
- ],
- "search": "CoCo壱番屋 CoCo Ichibanya ココイチ ICHIBAN CHALLENGE 2020 乗れる ココイチ号機 走る ココイチ号機 curryichibanya みちびき 引路號 CoCoICHIナビ 2017 2020-04-03|cat.collab",
- "searchIdx": 1155,
- "unconfirmed": false,
- "titleFallback": "CoCo 壱番屋 × EVA（2017／2020）",
- "images": [
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-01777b87269fd4f4c5991242615bf530.webp",
-   "alt": "ICHIBAN CHALLENGE 2020 主視覺，初號機、2 號機與零號機",
-   "altKey": "alt",
-   "strip": 0,
-   "stage": "2020-04-03"
+  "id": "b21",
+  "partners": [
+    "coco-ichibanya",
+    "michibiki"
+  ],
+  "category": "brands",
+  "order": 14,
+  "regions": [
+    "jp"
+  ],
+  "search": "CoCo壱番屋 CoCo Ichibanya ココイチ ICHIBAN CHALLENGE 2020 乗れる ココイチ号機 走る ココイチ号機 curryichibanya みちびき 引路號 CoCoICHIナビ 2017 2020-04-03 Michibiki みちびき 引路號 CoCoICHIナビ CoCoICHI Navi アクリルスマホスタンド m_e_c_2017 2017-11-20 2017-10-03|cat.collab",
+  "searchIdx": 1155,
+  "unconfirmed": false,
+  "titleFallback": "CoCo 壱番屋 × EVA（2017／2020）",
+  "images": [
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-01777b87269fd4f4c5991242615bf530.webp",
+      "alt": "ICHIBAN CHALLENGE 2020 主視覺，初號機、2 號機與零號機",
+      "altKey": "alt",
+      "strip": 0,
+      "stage": "2020-04-03"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cf9eb37743b6d9026c4d9ef400f391ec.webp",
+      "alt": "可乘坐！CoCo壹號機，初號機風送餐電單車",
+      "altKey": "gal1",
+      "strip": 1,
+      "stage": "2020-04-03"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6cbc6b47f242c69248f68df8f210ed51.webp",
+      "alt": "奔跑！CoCo壹號機全 4 款",
+      "altKey": "gal2",
+      "strip": 1,
+      "stage": "2020-04-03"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5191c4a820ff4c0214e0b374cdd080c2.webp",
+      "alt": "收據抽獎獎品：T 恤、毛巾、充電器、模型與餐券",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2020-04-03"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-403cf3c6c3b809d0fc4283ce82d47c48.webp",
+      "alt": "應用程式期間別桌布全 3 款",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2020-04-03"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7af5fe96e3d6bc545864ec6e42974eac.webp",
+      "alt": "活動主視覺：麗、明日香、真嗣、薰、真理在 CoCo壱番屋店前",
+      "altKey": "gal5",
+      "strip": 1,
+      "stage": "2017-11-20"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f8305fac4fe80b9be56f02fc777b0001.webp",
+      "alt": "CoCoICHI Navi 稱號與優惠券收藏畫面",
+      "altKey": "gal6",
+      "strip": 1,
+      "stage": "2017-11-20"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-df294401c792efa9a43c8d7298216958.webp",
+      "alt": "CoCoICHI Navi 導航畫面，顯示2號機標記與作戰完了",
+      "altKey": "gal7",
+      "strip": 1,
+      "stage": "2017-11-20"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5260496959564af23dca5926467b1fb7.webp",
+      "alt": "Michibiki×福音戰士×CoCo壱番屋主視覺，麗、明日香、真嗣、薰、真理在店前",
+      "altKey": "gal8",
+      "strip": 1,
+      "stage": "2017-10-03"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-92769f3d49775c450c75e257ef073db1.webp",
+      "alt": "抽獎獎品紫色外套背面，Michibiki 圖案",
+      "altKey": "gal9",
+      "strip": 1,
+      "stage": "2017-10-03"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f7a425c3da6f4f1136fa1158717c674f.webp",
+      "alt": "抽獎獎品 Michibiki 餐盤",
+      "altKey": "gal10",
+      "strip": 1,
+      "stage": "2017-10-03"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2a879cddf9771a838fe3629e8c0658f0.webp",
+      "alt": "抽獎獎品角色圖案流動電源",
+      "altKey": "gal11",
+      "strip": 1,
+      "stage": "2017-10-03"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-103ea4990e771457652f3be6b1b30303.webp",
+      "alt": "抽獎獎品角色圖案布品",
+      "altKey": "gal12",
+      "strip": 1,
+      "stage": "2017-10-03"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-571c248ee34c0966951af9911db3982e.webp",
+      "alt": "500日圓餐券樣本",
+      "altKey": "gal13",
+      "strip": 1,
+      "stage": "2017-10-03"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63e03b852c6c76557d41abcdc5b4946f.webp",
+      "alt": "5款角色亞克力立牌",
+      "altKey": "gal14",
+      "strip": 1,
+      "stage": "2017-10-03"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14b2b9249168e25bde9c46d96d732c13.webp",
+      "alt": "CoCoICHI Navi 應用程式圖示",
+      "altKey": "gal15",
+      "strip": 1,
+      "stage": "2017-10-03"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1430bce585cf0495043d80e4ad0215d9.webp",
+      "alt": "CoCoICHI Navi 應用程式畫面與飲品優惠券",
+      "altKey": "gal16",
+      "strip": 1,
+      "stage": "2017-10-03"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/8724",
+      "label": "EVA INFO JP",
+      "publishedAt": "2020-04-03"
+    },
+    {
+      "href": "https://www.eva-info.jp/3480",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-11-20"
+    },
+    {
+      "href": "https://www.eva-info.jp/3282",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-10-03"
+    },
+    {
+      "href": "https://www.ichibanya.co.jp/comp/whatsnew/171003_eva_cp.pdf",
+      "label": "www.ichibanya.co.jp",
+      "publishedAt": "2017-10-03"
+    },
+    {
+      "href": "https://www.ichibanya.co.jp/comp/whatsnew/docs/e78555468b0b67b2b14c4cc3199a9b41c548ac72.pdf",
+      "label": "壱番屋",
+      "publishedAt": null
+    }
+  ],
+  "i18n": {
+    "t": [
+      "CoCo 壱番屋 × EVA（2017／2020）",
+      "CoCo 壱番屋 × EVA（2017／2020）",
+      "CoCo 壱番屋 × EVA（2017／2020）",
+      "CoCo Ichibanya × Evangelion (2017 / 2020)",
+      "CoCo壱番屋 × エヴァンゲリオン（2017／2020）",
+      "CoCo 이치반야 × 에반게리온 (2017 / 2020)",
+      "CoCo Ichibanya × Evangelion (2017 / 2020)",
+      "CoCo Ichibanya × Evangelion (2017 / 2020)"
+    ],
+    "o": [
+      "壱番屋（CoCo 壱番屋）／引路號（みちびき）",
+      "壱番屋（CoCo 壱番屋）／引路號（みちびき）",
+      "壱番屋（CoCo 壱番屋）／引路号（みちびき）",
+      "Ichibanya (CoCo Ichibanya) / Michibiki",
+      "壱番屋（CoCo壱番屋）／みちびき",
+      "이치반야 (CoCo 이치반야) / 미치비키",
+      "Ichibanya (CoCo Ichibanya) / Michibiki",
+      "Ichibanya (CoCo Ichibanya) / Michibiki"
+    ],
+    "s": [
+      "CoCo 壱番屋 2017 年與準天頂衛星引路號（みちびき）聯乘，經 CoCoICHI Navi 導航到店送壁紙、優惠券與亞克力手機座並以收據抽原創商品，2020 年再辦 ICHIBAN CHALLENGE 抽送可騎乘初號機外送車。",
+      "CoCo 壱番屋 2017 年與準天頂衛星引路號（みちびき）聯乘，經 CoCoICHI Navi 導航到店送壁紙、優惠券與亞克力手機座並以收據抽原創商品，2020 年再辦 ICHIBAN CHALLENGE 抽送可騎乘初號機外送車。",
+      "CoCo 壱番屋 2017 年与准天顶卫星引路号（みちびき）联乘，经 CoCoICHI Navi 导航到店送壁纸、优惠券与亚克力手机座并以收据抽原创商品，2020 年再办 ICHIBAN CHALLENGE 抽送可骑乘初号机外送车。",
+      "CoCo Ichibanya tied in with the Michibiki quasi-zenith satellite in 2017, guiding users to stores with CoCoICHI Navi for wallpapers, coupons and an acrylic phone stand plus receipt draws for original goods, and returned in 2020 with the ICHIBAN CHALLENGE rideable Unit-01 delivery bike draw.",
+      "CoCo壱番屋は2017年に準天頂衛星みちびきとコラボし、CoCoICHIナビで店舗へ導いて壁紙・クーポン・アクリルスマホスタンドやレシート抽選のオリジナルグッズを展開、2020年にはICHIBAN CHALLENGEで乗れる初号機宅配バイク抽選を行った。",
+      "CoCo 이치반야는 2017년 준천정위성 미치비키와 콜라보해 CoCoICHI 내비로 점포로 안내하며 벽지·쿠폰·아크릴 스마트폰 스탠드와 영수증 추첨 오리지널 상품을 전개했고, 2020년에는 ICHIBAN CHALLENGE로 탈 수 있는 초호기 배달 바이크 추첨을 했다.",
+      "CoCo Ichibanya se alió en 2017 con el satélite cuasizenital Michibiki, guiando a tiendas con CoCoICHI Navi por fondos, cupones y soporte acrílico de móvil más sorteos con recibos, y volvió en 2020 con ICHIBAN CHALLENGE y la moto de reparto Unidad-01.",
+      "CoCo Ichibanya s’est associé en 2017 au satellite quasi-zénithal Michibiki, guidant vers les restaurants avec CoCoICHI Navi pour fonds d’écran, coupons et support acrylique de téléphone plus tirages sur reçus, puis est revenu en 2020 avec ICHIBAN CHALLENGE et le scooter de livraison Unité-01."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>CoCo壱番屋兩度與《福音戰士》聯動：2017 年 10 月 17 日至 12 月 18 日「みちびき×エヴァンゲリオン×ココイチ」結合日本版 GPS 準天頂衛星「引路號」導航應用程式；2020 年 4 月 6 日至 5 月 24 日「ICHIBAN CHALLENGE 2020」配合《新世紀福音戰士劇場版：終》上映，抽送可騎乘的初號機外送車，並設店內贈品與收據抽獎。</p><h4>內容與展開</h4><p>2017 年專用應用程式「CoCoICHI ナビ」以位置資訊引導用戶前往店舖，到店可獲桌布與優惠券，消費滿 900 日圓可即場獲壓克力手機座，收據應募可抽初號機配色飛行外套等原創商品。2020 年消費滿 900 日圓（含稅）即場獲「奔跑！CoCo壹號機」回力玩具車全 4 款之一，收據抽獎送 T 恤、毛巾、無線充電器、角色模型與餐券，官方應用程式另送期間別桌布全 3 款。</p><h4>2020-04-03｜ICHIBAN CHALLENGE 2020 公布</h4><p>活動 2020 年 4 月 6 日（星期一）至 5 月 24 日（星期日）舉行，Twitter 跟蹤及轉推活動較早於 4 月 3 日（星期五）至 5 月 24 日進行：跟蹤官方帳號 @curryichibanya 並轉推指定帖文，抽 1 名送以送餐電單車為基礎、初號機風設計、全球僅一台可騎乘的 Yamaha Gear「可乘坐！CoCo壹號機」。店內每人消費合計 900 日圓（含稅）或以上，結帳時出示智能手機「景品取得畫面」或收銀台前「景品取得卡」，即場獲「奔跑！CoCo壹號機」1 個，全 4 款為初號機、2 號機、零號機及 NERV 版，款式不可選，各店送完即止。</p><p>收據抽獎每張 900 日圓（含稅）或以上收據以智能手機拍攝後可參加一次，獎品包括 ICHIBAN T 恤全 3 款（自由尺碼，衣長 72 厘米、身寬 54.5 厘米、聚酯製）各 100 名共 300 名；運動毛巾全 3 款（約 1,100×400 毫米、棉製）各 50 名共 150 名；無線充電器連收納袋 50 名（充電器約 100×100×7 毫米、收納袋約 140×140 毫米、聚氨酯製）；附原創背板的可動模型綾波麗制服版與式波・明日香・蘭格雷制服版（高約 140 毫米、ABS 及 PVC 製，背板 B5 182×257 毫米、亞加力製）各 15 名共 30 名；1,000 日圓餐券 500 名。經官方應用程式參加另獲期間別桌布：初號機 4 月 6 日至 22 日、2 號機 4 月 23 日至 5 月 12 日、零號機 5 月 13 日至 6 月 1 日。活動網站其後已回應 404（2026 年 12 月 26 日查閱），不作連結。階段記錄見<a href=\"/news/eva-8724/\">2020 年 4 月 3 日記錄</a>。</p><h4>2017-11-20｜CoCoICHI Navi 配信中，活動至 12 月 18 日</h4><p>「Michibiki×EVA×CoCo壱番屋」活動舉行至 2017 年 12 月 18 日（星期一），以定位資訊引導到店的應用程式「CoCoICHI Navi」經 App Store 與 Google Play 配信，使用應用程式到店可獲壁紙與優惠券。到店次數解鎖稱號：第 2 次 2 號機、第 4 次零號機、第 9 次或以上出現隱藏稱號；截圖另見真嗣、明日香、麗、薰、真理壁紙、飲品與配料優惠券、導航距離與「作戰完了」提示。專用 Twitter 帳號 @m_e_c_2017 發布最新資訊。詳見<a href=\"/news/eva-3480/\">2017 年 11 月 20 日記錄</a>。</p><h4>2017-10-03｜Michibiki×福音戰士×CoCo壱番屋活動 10 月 17 日開始</h4><p>活動 2017 年 10 月 17 日（星期二）至 12 月 18 日（星期一）在全國 Curry House CoCo壱番屋舉行，部分店舖不參與，10 月 3 日公布。訂單合計 900 日圓（含稅）以上可以收據應募抽原創商品，方法為郵寄專用應募信封或以智能手機拍攝收據，信封派完即止；圖片所示獎品包括紫色外套、餐盤、流動電源、角色布品、500 日圓餐券（樣本）及 5 款亞克力立牌。每人消費 900 日圓以上並出示「店頭表示畫面」，即獲亞克力手機座 1 個，送完即止。專用應用程式 CoCoICHI Navi 同於 10 月 17 日推出，@m_e_c_2017 亦進行轉推活動；原活動網站 2026 年 12 月 29 日檢查回傳 404，不作連結。詳見<a href=\"/news/eva-3282/\">2017 年 10 月 3 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>CoCo壱番屋兩度與《福音戰士》聯動：2017 年 10 月 17 日至 12 月 18 日「みちびき×エヴァンゲリオン×ココイチ」結合日本版 GPS 準天頂衛星「引路號」導航應用程式；2020 年 4 月 6 日至 5 月 24 日「ICHIBAN CHALLENGE 2020」配合《新世紀福音戰士劇場版：終》上映，抽送可騎乘的初號機外送車，並設店內贈品與收據抽獎。</p><h4>內容與展開</h4><p>2017 年專用應用程式「CoCoICHI ナビ」以位置資訊引導用戶前往店舖，到店可獲桌布與優惠券，消費滿 900 日圓可即場獲壓克力手機座，收據應募可抽初號機配色飛行外套等原創商品。2020 年消費滿 900 日圓（含稅）即場獲「奔跑！CoCo壹號機」回力玩具車全 4 款之一，收據抽獎送 T 恤、毛巾、無線充電器、角色模型與餐券，官方應用程式另送期間別桌布全 3 款。</p><h4>2020-04-03｜ICHIBAN CHALLENGE 2020 公布</h4><p>活動 2020 年 4 月 6 日（星期一）至 5 月 24 日（星期日）舉行，Twitter 跟蹤及轉推活動較早於 4 月 3 日（星期五）至 5 月 24 日進行：跟蹤官方帳號 @curryichibanya 並轉推指定帖文，抽 1 名送以送餐電單車為基礎、初號機風設計、全球僅一台可騎乘的 Yamaha Gear「可乘坐！CoCo壹號機」。店內每人消費合計 900 日圓（含稅）或以上，結帳時出示智能手機「景品取得畫面」或收銀台前「景品取得卡」，即場獲「奔跑！CoCo壹號機」1 個，全 4 款為初號機、2 號機、零號機及 NERV 版，款式不可選，各店送完即止。</p><p>收據抽獎每張 900 日圓（含稅）或以上收據以智能手機拍攝後可參加一次，獎品包括 ICHIBAN T 恤全 3 款（自由尺碼，衣長 72 厘米、身寬 54.5 厘米、聚酯製）各 100 名共 300 名；運動毛巾全 3 款（約 1,100×400 毫米、棉製）各 50 名共 150 名；無線充電器連收納袋 50 名（充電器約 100×100×7 毫米、收納袋約 140×140 毫米、聚氨酯製）；附原創背板的可動模型綾波麗制服版與式波・明日香・蘭格雷制服版（高約 140 毫米、ABS 及 PVC 製，背板 B5 182×257 毫米、亞加力製）各 15 名共 30 名；1,000 日圓餐券 500 名。經官方應用程式參加另獲期間別桌布：初號機 4 月 6 日至 22 日、2 號機 4 月 23 日至 5 月 12 日、零號機 5 月 13 日至 6 月 1 日。活動網站其後已回應 404（2026 年 12 月 26 日查閱），不作連結。階段記錄見<a href=\"/news/eva-8724/\">2020 年 4 月 3 日記錄</a>。</p><h4>2017-11-20｜CoCoICHI Navi 配信中，活動至 12 月 18 日</h4><p>「Michibiki×EVA×CoCo壱番屋」活動舉行至 2017 年 12 月 18 日（星期一），以定位資訊引導到店的應用程式「CoCoICHI Navi」經 App Store 與 Google Play 配信，使用應用程式到店可獲壁紙與優惠券。到店次數解鎖稱號：第 2 次 2 號機、第 4 次零號機、第 9 次或以上出現隱藏稱號；截圖另見真嗣、明日香、麗、薰、真理壁紙、飲品與配料優惠券、導航距離與「作戰完了」提示。專用 Twitter 帳號 @m_e_c_2017 發布最新資訊。詳見<a href=\"/news/eva-3480/\">2017 年 11 月 20 日記錄</a>。</p><h4>2017-10-03｜Michibiki×福音戰士×CoCo壱番屋活動 10 月 17 日開始</h4><p>活動 2017 年 10 月 17 日（星期二）至 12 月 18 日（星期一）在全國 Curry House CoCo壱番屋舉行，部分店舖不參與，10 月 3 日公布。訂單合計 900 日圓（含稅）以上可以收據應募抽原創商品，方法為郵寄專用應募信封或以智能手機拍攝收據，信封派完即止；圖片所示獎品包括紫色外套、餐盤、流動電源、角色布品、500 日圓餐券（樣本）及 5 款亞克力立牌。每人消費 900 日圓以上並出示「店頭表示畫面」，即獲亞克力手機座 1 個，送完即止。專用應用程式 CoCoICHI Navi 同於 10 月 17 日推出，@m_e_c_2017 亦進行轉推活動；原活動網站 2026 年 12 月 29 日檢查回傳 404，不作連結。詳見<a href=\"/news/eva-3282/\">2017 年 10 月 3 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>CoCo壱番屋两度与《福音战士》联动：2017 年 10 月 17 日至 12 月 18 日“みちびき×エヴァンゲリオン×ココイチ”结合日本版 GPS 准天顶卫星“引路号”导航应用程式；2020 年 4 月 6 日至 5 月 24 日“ICHIBAN CHALLENGE 2020”配合《新世纪福音战士剧场版：终》上映，抽送可骑乘的初号机外送车，并设店内赠品与收据抽奖。</p><h4>内容与展开</h4><p>2017 年专用应用程式“CoCoICHI ナビ”以位置资讯引导用户前往店舖，到店可获壁纸与优惠券，消费满 900 日元可即场获压克力手机座，收据应募可抽初号机配色飞行外套等原创商品。2020 年消费满 900 日元（含税）即场获“奔跑！CoCo壹号机”回力玩具车全 4 款之一，收据抽奖送 T 恤、毛巾、无线充电器、角色模型与餐券，官方应用程式另送期间别壁纸全 3 款。</p><h4>2020-04-03｜ICHIBAN CHALLENGE 2020 公布</h4><p>活动 2020 年 4 月 6 日（星期一）至 5 月 24 日（星期日）举行，Twitter 跟踪及转推活动较早于 4 月 3 日（星期五）至 5 月 24 日进行：跟踪官方账号 @curryichibanya 并转推指定帖文，抽 1 名送以送餐电单车为基础、初号机风设计、全球仅一台可骑乘的 Yamaha Gear“可乘坐！CoCo壹号机”。店内每人消费合计 900 日元（含税）或以上，结帐时出示智能手机“景品取得画面”或收银台前“景品取得卡”，即场获“奔跑！CoCo壹号机”1 个，全 4 款为初号机、2 号机、零号机及 NERV 版，款式不可选，各店送完即止。</p><p>收据抽奖每张 900 日元（含税）或以上收据以智能手机拍摄后可参加一次，奖品包括 ICHIBAN T 恤全 3 款（自由尺码，衣长 72 厘米、身宽 54.5 厘米、聚酯制）各 100 名共 300 名；运动毛巾全 3 款（约 1,100×400 毫米、棉制）各 50 名共 150 名；无线充电器连收纳袋 50 名（充电器约 100×100×7 毫米、收纳袋约 140×140 毫米、聚氨酯制）；附原创背板的可动模型绫波丽制服版与式波・明日香・兰格雷制服版（高约 140 毫米、ABS 及 PVC 制，背板 B5 182×257 毫米、亚加力制）各 15 名共 30 名；1,000 日元餐券 500 名。经官方应用程式参加另获期间别壁纸：初号机 4 月 6 日至 22 日、2 号机 4 月 23 日至 5 月 12 日、零号机 5 月 13 日至 6 月 1 日。活动网站其后已回应 404（2026 年 12 月 26 日查阅），不作连结。阶段记录见<a href=\"/news/eva-8724/\">2020 年 4 月 3 日记录</a>。</p><h4>2017-11-20｜CoCoICHI Navi 配信中，活动至 12 月 18 日</h4><p>“Michibiki×EVA×CoCo壱番屋”活动举行至 2017 年 12 月 18 日（星期一），以定位信息引导到店的应用程序“CoCoICHI Navi”经 App Store 与 Google Play 配信，使用应用程序到店可获壁纸与优惠券。到店次数解锁称号：第 2 次 2 号机、第 4 次零号机、第 9 次或以上出现隐藏称号；截图另见真嗣、明日香、丽、薰、真理壁纸、饮品与配料优惠券、导航距离与“作战完了”提示。专用 Twitter 帐号 @m_e_c_2017 发布最新信息。详见<a href=\"/news/eva-3480/\">2017 年 11 月 20 日记录</a>。</p><h4>2017-10-03｜Michibiki×福音战士×CoCo壱番屋活动 10 月 17 日开始</h4><p>活动 2017 年 10 月 17 日（星期二）至 12 月 18 日（星期一）在全国 Curry House CoCo壱番屋举行，部分店舖不参与，10 月 3 日公布。订单合计 900 日元（含税）以上可以收据应募抽原创商品，方法为邮寄专用应募信封或以智能手机拍摄收据，信封派完即止；图片所示奖品包括紫色外套、餐盘、流动电源、角色布品、500 日元餐券（样本）及 5 款亚克力立牌。每人消费 900 日元以上并出示“店头表示画面”，即获亚克力手机座 1 个，送完即止。专用应用程序 CoCoICHI Navi 同于 10 月 17 日推出，@m_e_c_2017 亦进行转推活动；原活动网站 2026 年 12 月 29 日检查回传 404，不作连结。详见<a href=\"/news/eva-3282/\">2017 年 10 月 3 日记录</a>。</p>",
+      "<h4>Collaboration overview</h4><p>CoCo Ichibanya collaborated with Evangelion twice: from 17 October to 18 December 2017, Michibiki × Evangelion × CoCoICHI combined the Japanese GPS quasi-zenith satellite Michibiki navigation app; from 6 April to 24 May 2020, ICHIBAN CHALLENGE 2020 marked the release of Evangelion: 3.0+1.0 with a rideable Unit-01 delivery bike draw, in-store gifts and a receipt draw.</p><h4>Contents and rollout</h4><p>In 2017 the CoCoICHI Navi app guided users to stores by location, rewarding visits with wallpaper and coupons; spending ¥900 earned an acrylic smartphone stand on the spot, and receipt entries drew original goods including a Unit-01-coloured flight jacket. In 2020 spending ¥900 including tax earned one of four Running Cocoichi Unit friction toy bikes, receipt entries drew T-shirts, towels, wireless chargers, character figures and meal vouchers, and the official app gave three period wallpapers.</p><h4>2020-04-03 | ICHIBAN CHALLENGE 2020 announced</h4><p>The campaign ran from Monday 6 April to Sunday 24 May 2020, with a Twitter follow-and-retweet draw earlier from Friday 3 April to 24 May: following @curryichibanya and retweeting the set post entered a draw for one winner of the one-off rideable Yamaha Gear delivery bike in Unit-01 styling, the Rideable Cocoichi Unit. In store, spending at least ¥900 including tax per person and showing the prize screen on a smartphone or the prize card at the register earned one Running Cocoichi Unit friction bike, in four versions — Unit-01, Unit-02, Unit-00 and NERV — not selectable and while stocks lasted at each store.</p><p>Each receipt of at least ¥900 including tax photographed by smartphone gave one receipt-draw entry. Prizes were three ICHIBAN T-shirts (free size, 72 cm long, 54.5 cm wide, polyester), 100 winners each, 300 total; three sports towels (about 1,100×400 mm, cotton), 50 each, 150 total; wireless charger with pouch sets for 50 (charger about 100×100×7 mm, pouch about 140×140 mm, polyurethane); articulated figures with original backboards, Rei Ayanami and Asuka Shikinami Langley in school uniform (about 140 mm, ABS and PVC, B5 acrylic backboard 182×257 mm), 15 each, 30 total; and ¥1,000 meal vouchers for 500. Entering via the official app also gave period wallpapers: Unit-01 from 6 to 22 April, Unit-02 from 23 April to 12 May and Unit-00 from 13 May to 1 June. The campaign site later returned 404 (checked 26 December 2026) and is not linked. See the <a href=\"/news/eva-8724/\">3 April 2020 record</a>.</p><h4>2017-11-20 | CoCoICHI Navi released, campaign to 18 December</h4><p>The Michibiki × EVA × CoCo Ichibanya campaign ran to Monday 18 December 2017, with location app CoCoICHI Navi distributed via the App Store and Google Play, giving wallpapers and coupons for store visits using the app. Visit counts unlocked titles — Unit-02 on the second visit, Unit-00 on the fourth and a hidden title from the ninth — with screenshots also showing Shinji, Asuka, Rei, Kaworu and Mari wallpapers, drink and topping coupons, navigation distance and an Operation Complete message. Updates came via @m_e_c_2017. See <a href=\"/news/eva-3480/\">the 20 November 2017 record</a>.</p><h4>2017-10-03 | Michibiki × Evangelion × CoCo Ichibanya campaign starts 17 October</h4><p>The campaign ran from Tuesday 17 October to Monday 18 December 2017 at Curry House CoCo Ichibanya stores nationwide, some excluded, announced on 3 October. Receipts for orders of ¥900 or more including tax entered a draw for original goods by mailing a dedicated entry envelope or photographing the receipt by smartphone, envelopes while stocks lasted; pictured prizes included a purple jacket, plate, mobile battery, character cloth goods, a ¥500 meal voucher sample and five acrylic stands. Spending ¥900 or more per person and showing the in-store display screen earned one acrylic smartphone stand while stocks lasted. The CoCoICHI Navi app also launched on 17 October and @m_e_c_2017 ran a retweet campaign; the original campaign site returned 404 when checked on 29 December 2026 and is not linked. See <a href=\"/news/eva-3282/\">the 3 October 2017 record</a>.</p>",
+      "<h4>コラボ概要</h4><p>CoCo壱番屋は『エヴァンゲリオン』と2度コラボした。2017年10月17日〜12月18日の「みちびき×エヴァンゲリオン×ココイチ」は日本版GPS準天頂衛星「みちびき」のナビアプリと組み合わせ、2020年4月6日〜5月24日の「ICHIBAN CHALLENGE 2020」は『シン・エヴァンゲリオン劇場版』公開に合わせ、乗れる初号機宅配バイクの抽選、店内プレゼント、レシート抽選を行った。</p><h4>内容と展開</h4><p>2017年は専用アプリ「CoCoICHIナビ」が位置情報で店舗へ案内し、来店で壁紙やクーポンがもらえ、900円以上の注文でアクリルスマホスタンドがその場でもらえ、レシート応募では初号機カラーのフライトジャケットなどオリジナルグッズが当たった。2020年は税込900円以上で「走る！ココイチ号機」フリクションバイク全4種のいずれかがその場でもらえ、レシート抽選ではTシャツ、タオル、ワイヤレス充電器、キャラクターフィギュア、お食事券が当たり、公式アプリでは期間別壁紙全3種が配布された。</p><h4>2020-04-03｜ICHIBAN CHALLENGE 2020発表</h4><p>キャンペーンは2020年4月6日（月）〜5月24日（日）に実施され、Twitterフォロー＆リツイート企画は先行して4月3日（金）〜5月24日に行われた。公式アカウント@curryichibanyaをフォローして指定投稿をリツイートすると、宅配バイクを基にした初号機風デザインで世界に1台の乗れるヤマハ ギア「乗れる！ココイチ号機」が1名に当たった。店内では1人合計税込900円以上の注文で、会計時にスマートフォンの「景品取得画面」またはレジ前の「景品取得カード」を提示すると「走る！ココイチ号機」が1個もらえた。全4種は初号機、2号機、零号機、NERV版で、種類は選べず各店なくなり次第終了した。</p><p>レシート抽選は税込900円以上のレシートをスマートフォンで撮影すると1回応募できた。賞品はICHIBAN Tシャツ全3種（フリーサイズ、着丈72cm、身幅54.5cm、ポリエステル製）各100名計300名、スポーツタオル全3種（約1,100×400mm、綿製）各50名計150名、ワイヤレス充電器と収納袋のセット50名（充電器約100×100×7mm、収納袋約140×140mm、ポリウレタン製）、オリジナル背板付き可動フィギュア綾波レイ制服版と式波・アスカ・ラングレー制服版（高さ約140mm、ABS・PVC製、背板B5 182×257mm、アクリル製）各15名計30名、1,000円お食事券500名。公式アプリから応募すると期間別壁紙ももらえ、初号機は4月6日〜22日、2号機は4月23日〜5月12日、零号機は5月13日〜6月1日だった。キャンペーンサイトは後に404となった（2026年12月26日確認）ためリンクしない。<a href=\"/news/eva-8724/\">2020年4月3日の記録</a>を参照。</p><h4>2017-11-20｜CoCoICHIナビ配信中、キャンペーンは12月18日まで</h4><p>「みちびき×エヴァ×ココイチ」キャンペーンは2017年12月18日（月）まで開催され、位置情報で店舗へ導く「CoCoICHIナビ」がApp StoreとGoogle Playで配信され、アプリを使って来店すると壁紙やクーポンがもらえた。来店回数で称号が解禁され、2回目で2号機、4回目で零号機、9回目以上で隠し称号が現れ、画面にはシンジ、アスカ、レイ、カヲル、マリの壁紙、ドリンク・トッピングクーポン、距離表示と「作戦完了」も見えた。専用Twitter @m_e_c_2017で最新情報が発信された。詳しくは<a href=\"/news/eva-3480/\">2017年11月20日の記録</a>。</p><h4>2017-10-03｜みちびき×エヴァンゲリオン×ココイチ 10月17日開始</h4><p>キャンペーンは2017年10月17日（火）〜12月18日（月）に全国のカレーハウスCoCo壱番屋で開催され、一部店舗は不参加、10月3日に告知された。合計900円（税込）以上の注文レシートでオリジナルグッズ抽選に応募でき、専用応募封筒の郵送かスマートフォン撮影で、封筒はなくなり次第終了だった。画像の景品には紫色ジャケット、プレート、モバイルバッテリー、キャラクター柄布製品、500円お食事券（見本）、アクリルスタンド5種があった。1人900円以上で「店頭表示画面」を提示するとアクリルスマホスタンド1個がもらえ、なくなり次第終了だった。専用アプリCoCoICHIナビも10月17日に登場し、@m_e_c_2017でリツイートキャンペーンも行われた。元のキャンペーンサイトは2026年12月29日確認で404のためリンクしない。詳しくは<a href=\"/news/eva-3282/\">2017年10月3日の記録</a>。</p>",
+      "<h4>콜라보 개요</h4><p>CoCo 이치반야는 『에반게리온』과 두 번 콜라보했다. 2017년 10월 17일~12월 18일 「미치비키×에반게리온×코코이치」는 일본판 GPS 준천정위성 「미치비키」 내비 앱과 결합했고, 2020년 4월 6일~5월 24일 「ICHIBAN CHALLENGE 2020」은 《신 에반게리온 극장판》 개봉에 맞춰 탈 수 있는 초호기 배달 바이크 추첨, 매장 증정품, 영수증 추첨을 진행했다.</p><h4>내용과 전개</h4><p>2017년에는 전용 앱 「CoCoICHI 내비」가 위치 정보로 점포로 안내하고 방문 시 배경화면과 쿠폰을 줬으며, 900엔 이상 주문하면 아크릴 스마트폰 스탠드를 현장에서 받고 영수증 응모로는 초호기 컬러 플라이트 재킷 등 오리지널 굿즈가 당첨됐다. 2020년에는 세금 포함 900엔 이상이면 「달리는 코코이치호기」 프릭션 바이크 전 4종 중 하나를 현장에서 받고, 영수증 추첨으로는 티셔츠, 타월, 무선 충전기, 캐릭터 피규어, 식사권이 당첨됐으며 공식 앱에서는 기간별 배경화면 전 3종을 줬다.</p><h4>2020-04-03｜ICHIBAN CHALLENGE 2020 발표</h4><p>캠페인은 2020년 4월 6일(월)~5월 24일(일)에 열렸고, Twitter 팔로우·리트윗 기획은 먼저 4월 3일(금)~5월 24일에 진행됐다. 공식 계정 @curryichibanya를 팔로우하고 지정 게시물을 리트윗하면 배달 바이크를 바탕으로 한 초호기풍 디자인의 세계에 1대뿐인 탈 수 있는 Yamaha Gear 「탈 수 있는 코코이치호기」가 1명에게 당첨됐다. 매장에서는 1인 합계 세금 포함 900엔 이상 주문하고 계산 시 스마트폰 「경품 취득 화면」이나 계산대 앞 「경품 취득 카드」를 제시하면 「달리는 코코이치호기」 1개를 받았다. 전 4종은 초호기, 2호기, 영호기, NERV판으로 종류를 고를 수 없었고 각 매장 소진 시 종료됐다.</p><p>영수증 추첨은 세금 포함 900엔 이상 영수증을 스마트폰으로 촬영하면 1회 응모할 수 있었다. 경품은 ICHIBAN 티셔츠 전 3종(프리 사이즈, 기장 72cm, 품 54.5cm, 폴리에스터제) 각 100명 총 300명, 스포츠 타월 전 3종(약 1,100×400mm, 면제) 각 50명 총 150명, 무선 충전기와 수납 파우치 세트 50명(충전기 약 100×100×7mm, 파우치 약 140×140mm, 폴리우레탄제), 오리지널 배경판 포함 가동 피규어 아야나미 레이 교복판과 시키나미 아스카 랑그레이 교복판(높이 약 140mm, ABS·PVC제, 배경판 B5 182×257mm, 아크릴제) 각 15명 총 30명, 1,000엔 식사권 500명이었다. 공식 앱으로 응모하면 기간별 배경화면도 받았는데 초호기는 4월 6일~22일, 2호기는 4월 23일~5월 12일, 영호기는 5월 13일~6월 1일이었다. 캠페인 사이트는 이후 404가 돼(2026년 12월 26일 확인) 링크하지 않는다. <a href=\"/news/eva-8724/\">2020년 4월 3일 기록</a> 참조.</p><h4>2017-11-20｜CoCoICHI 내비配信 중, 캠페인 12월 18일까지</h4><p>『미치비키×에바×코코이치』 캠페인은 2017년 12월 18일(월)까지 열렸고 위치 정보로 점포로 안내하는 『CoCoICHI 내비』가 App Store와 Google Play로配信돼 앱으로 방문하면 벽지와 쿠폰을 받을 수 있었다. 방문 횟수로 칭호가 열려 2번째 2호기, 4번째 영호기, 9번째 이상 숨은 칭호가 나타났으며 화면에는 신지·아스카·레이·카오루·마리 벽지, 음료·토핑 쿠폰, 거리 표시와 『작전 완료』도 보였다. 전용 Twitter @m_e_c_2017로 최신 정보가 안내됐다. 자세한 내용은 <a href=\"/news/eva-3480/\">2017년 11월 20일 기록</a>.</p><h4>2017-10-03｜미치비키×에반게리온×코코이치 캠페인 10월 17일 시작</h4><p>캠페인은 2017년 10월 17일(화)~12월 18일(월) 전국 카레하우스 CoCo 이치반야에서 열렸고 일부 점포는 제외됐으며 10월 3일 안내됐다. 합계 900엔(세금 포함) 이상 주문 영수증으로 오리지널 상품 추첨에 응모할 수 있었고 전용 응모 봉투 우송 또는 스마트폰 촬영 방식, 봉투는 소진 시 종료였다. 그림 경품에는 보라색 재킷, 접시, 보조배터리, 캐릭터 천 제품, 500엔 식사권(견본), 아크릴 스탠드 5종이 있었다. 1인 900엔 이상에 『점포 표시 화면』을 제시하면 아크릴 스마트폰 스탠드 1개를 소진 시까지 받았다. 전용 앱 CoCoICHI 내비도 10월 17일 등장했고 @m_e_c_2017에서 리트윗 캠페인도 열렸다. 원래 캠페인 사이트는 2026년 12월 29일 확인 시 404라 링크하지 않는다. 자세한 내용은 <a href=\"/news/eva-3282/\">2017년 10월 3일 기록</a>.</p>",
+      "<h4>Resumen de la colaboración</h4><p>CoCo Ichibanya colaboró dos veces con Evangelion: del 17 de octubre al 18 de diciembre de 2017, Michibiki × Evangelion × CoCoICHI combinó la app de navegación del satélite cuasi cenital japonés Michibiki; del 6 de abril al 24 de mayo de 2020, ICHIBAN CHALLENGE 2020 acompañó el estreno de Evangelion: 3.0+1.0 sorteando una moto de reparto Unidad-01 pilotable, con regalos en tienda y sorteo con recibo.</p><h4>Contenido y despliegue</h4><p>En 2017 la app CoCoICHI Navi guiaba a las tiendas por ubicación, premiando visitas con fondos y cupones; gastar 900 yenes daba un soporte acrílico para móvil al instante y los recibos optaban a productos originales como una chaqueta de vuelo colores Unidad-01. En 2020 gastar 900 yenes con impuestos daba una de las cuatro motos de fricción Unidad Cocoichi corredora, los recibos optaban a camisetas, toallas, cargadores inalámbricos, figuras y vales de comida, y la app oficial daba tres fondos por periodo.</p><h4>2020-04-03 | ICHIBAN CHALLENGE 2020 anunciado</h4><p>La campaña se celebró del lunes 6 de abril al domingo 24 de mayo de 2020, con un sorteo de seguir y retuitear en Twitter desde el viernes 3 de abril hasta el 24 de mayo: seguir a @curryichibanya y retuitear la publicación indicada optaba a la única Yamaha Gear pilotable de reparto con diseño Unidad-01, la Unidad Cocoichi pilotable, para un ganador. En tienda, gastar al menos 900 yenes con impuestos por persona y mostrar la pantalla de premio en el móvil o la tarjeta de premio en caja daba una Unidad Cocoichi corredora de fricción, en cuatro versiones —Unidad-01, Unidad-02, Unidad-00 y NERV— no elegibles y hasta agotar existencias en cada tienda.</p><p>Cada recibo de al menos 900 yenes con impuestos fotografiado con el móvil daba una participación. Los premios fueron tres camisetas ICHIBAN (talla única, 72 cm de largo, 54,5 cm de ancho, poliéster), 100 ganadores cada una, 300 en total; tres toallas deportivas (unos 1.100×400 mm, algodón), 50 cada una, 150 en total; cargadores inalámbricos con bolsa para 50 (cargador de unos 100×100×7 mm, bolsa de unos 140×140 mm, poliuretano); figuras articuladas con fondo original de Rei Ayanami y Asuka Shikinami Langley con uniforme escolar (unos 140 mm, ABS y PVC, fondo acrílico B5 de 182×257 mm), 15 cada una, 30 en total; y vales de comida de 1.000 yenes para 500. Participar desde la app oficial daba además fondos por periodo: Unidad-01 del 6 al 22 de abril, Unidad-02 del 23 de abril al 12 de mayo y Unidad-00 del 13 de mayo al 1 de junio. El sitio de la campaña devolvió después 404 (comprobado el 26 de diciembre de 2026) y no se enlaza. Véase el <a href=\"/news/eva-8724/\">registro del 3 de abril de 2020</a>.</p><h4>2017-11-20 | CoCoICHI Navi disponible, campaña hasta el 18 de diciembre</h4><p>La campaña Michibiki × EVA × CoCo Ichibanya duró hasta el lunes 18 de diciembre de 2017, con la app de ubicación CoCoICHI Navi en App Store y Google Play, dando fondos y cupones por visitas con la app. Las visitas desbloqueaban títulos — Unidad-02 a la segunda, Unidad-00 a la cuarta y título oculto desde la novena — con fondos de Shinji, Asuka, Rei, Kaworu y Mari, cupones de bebida y topping, distancia y mensaje de operación completada. Novedades en @m_e_c_2017. Véase <a href=\"/news/eva-3480/\">el registro del 20 de noviembre de 2017</a>.</p><h4>2017-10-03 | Campaña Michibiki × Evangelion × CoCo Ichibanya desde el 17 de octubre</h4><p>La campaña fue del martes 17 de octubre al lunes 18 de diciembre de 2017 en Curry House CoCo Ichibanya de todo Japón, algunos excluidos, anunciada el 3 de octubre. Recibos de 900 yenes o más con impuestos entraban en sorteo de artículos originales por sobre postal dedicado o foto con smartphone, sobres hasta agotar; premios ilustrados: chaqueta morada, plato, batería móvil, tela con personajes, vale de 500 yenes de muestra y cinco soportes acrílicos. Gastar 900 yenes o más por persona mostrando la pantalla en tienda daba un soporte acrílico de móvil hasta agotar. La app CoCoICHI Navi también salió el 17 de octubre y @m_e_c_2017 hizo campaña de retuits; el sitio original devolvió 404 el 29 de diciembre de 2026 y no se enlaza. Véase <a href=\"/news/eva-3282/\">el registro del 3 de octubre de 2017</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>CoCo Ichibanya a collaboré deux fois avec Evangelion : du 17 octobre au 18 décembre 2017, Michibiki × Evangelion × CoCoICHI combinait l’application de navigation du satellite quasi-zénithal japonais Michibiki ; du 6 avril au 24 mai 2020, ICHIBAN CHALLENGE 2020 accompagnait la sortie d’Evangelion: 3.0+1.0 avec un scooter de livraison Unité-01 pilotable à gagner, des cadeaux en magasin et un tirage sur ticket.</p><h4>Contenu et déploiement</h4><p>En 2017, l’application CoCoICHI Navi guidait vers les magasins par localisation, récompensant les visites de fonds d’écran et coupons ; 900 yens d’achat offraient un support acrylique pour smartphone sur place et les tickets permettaient de gagner des produits originaux dont un blouson aviateur aux couleurs de l’Unité-01. En 2020, 900 yens taxes comprises donnaient l’une des quatre motos à friction Unité Cocoichi en course, les tickets faisaient gagner T-shirts, serviettes, chargeurs sans fil, figurines et bons repas, et l’application officielle donnait trois fonds par période.</p><h4>2020-04-03 | ICHIBAN CHALLENGE 2020 annoncé</h4><p>La campagne s’est tenue du lundi 6 avril au dimanche 24 mai 2020, avec un tirage Twitter suivre-et-retweeter dès le vendredi 3 avril jusqu’au 24 mai : suivre @curryichibanya et retweeter la publication indiquée permettait de gagner l’unique Yamaha Gear de livraison pilotable au style Unité-01, l’Unité Cocoichi pilotable, pour un gagnant. En magasin, dépenser au moins 900 yens taxes comprises par personne et montrer l’écran de prix sur smartphone ou la carte de prix en caisse donnait une Unité Cocoichi en course à friction, en quatre versions — Unité-01, Unité-02, Unité-00 et NERV — non choisissables et jusqu’à épuisement dans chaque magasin.</p><p>Chaque ticket d’au moins 900 yens taxes comprises photographié par smartphone donnait une participation. Les prix étaient trois T-shirts ICHIBAN (taille unique, 72 cm de long, 54,5 cm de large, polyester), 100 gagnants chacun, 300 au total ; trois serviettes de sport (environ 1 100×400 mm, coton), 50 chacune, 150 au total ; chargeurs sans fil avec pochette pour 50 (chargeur environ 100×100×7 mm, pochette environ 140×140 mm, polyuréthane) ; figurines articulées avec fond original de Rei Ayanami et Asuka Shikinami Langley en uniforme scolaire (environ 140 mm, ABS et PVC, fond acrylique B5 de 182×257 mm), 15 chacune, 30 au total ; et bons repas de 1 000 yens pour 500. Participer via l’application officielle donnait aussi des fonds par période : Unité-01 du 6 au 22 avril, Unité-02 du 23 avril au 12 mai et Unité-00 du 13 mai au 1er juin. Le site de campagne a ensuite renvoyé 404 (vérifié le 26 décembre 2026) et n’est pas lié. Voir le <a href=\"/news/eva-8724/\">relevé du 3 avril 2020</a>.</p><h4>2017-11-20 | CoCoICHI Navi disponible, campagne jusqu’au 18 décembre</h4><p>La campagne Michibiki × EVA × CoCo Ichibanya a duré jusqu’au lundi 18 décembre 2017, l’application de localisation CoCoICHI Navi étant distribuée via l’App Store et Google Play, donnant fonds d’écran et coupons lors de visites avec l’application. Les visites débloquaient des titres — Unité-02 à la deuxième, Unité-00 à la quatrième et titre caché dès la neuvième — avec fonds Shinji, Asuka, Rei, Kaworu et Mari, coupons boisson et garniture, distance et message d’opération terminée. Informations via @m_e_c_2017. Voir <a href=\"/news/eva-3480/\">le compte rendu du 20 novembre 2017</a>.</p><h4>2017-10-03 | Campagne Michibiki × Evangelion × CoCo Ichibanya dès le 17 octobre</h4><p>La campagne a eu lieu du mardi 17 octobre au lundi 18 décembre 2017 dans les Curry House CoCo Ichibanya de tout le Japon, certains exclus, annoncée le 3 octobre. Les reçus de 900 yens ou plus taxes incluses participaient au tirage d’articles originaux par enveloppe postale dédiée ou photo smartphone, enveloppes jusqu’à épuisement ; lots illustrés : veste violette, assiette, batterie mobile, tissu à personnages, bon repas de 500 yens en spécimen et cinq présentoirs acryliques. Dépenser 900 yens ou plus par personne en montrant l’écran en boutique donnait un support acrylique de téléphone jusqu’à épuisement. L’application CoCoICHI Navi est aussi sortie le 17 octobre et @m_e_c_2017 a mené une campagne de retweets ; le site d’origine a renvoyé 404 le 29 décembre 2026 et n’est pas lié. Voir <a href=\"/news/eva-3282/\">le compte rendu du 3 octobre 2017</a>.</p>"
+    ],
+    "alt": [
+      "ICHIBAN CHALLENGE 2020 主視覺，初號機、2 號機與零號機",
+      "ICHIBAN CHALLENGE 2020 主視覺，初號機、2 號機與零號機",
+      "ICHIBAN CHALLENGE 2020 主视觉，初号机、2 号机与零号机",
+      "ICHIBAN CHALLENGE 2020 key visual with Unit-01, Unit-02 and Unit-00",
+      "ICHIBAN CHALLENGE 2020 メインビジュアル、初号機・2号機・零号機",
+      "ICHIBAN CHALLENGE 2020 메인 비주얼, 초호기·2호기·영호기",
+      "Visual principal de ICHIBAN CHALLENGE 2020 con Unidad-01, Unidad-02 y Unidad-00",
+      "Visuel principal ICHIBAN CHALLENGE 2020 avec Unité-01, Unité-02 et Unité-00"
+    ],
+    "gal1": [
+      "可乘坐！CoCo壹號機，初號機風送餐電單車",
+      "可乘坐！CoCo壹號機，初號機風送餐電單車",
+      "可乘坐！CoCo壹号机，初号机风送餐电单车",
+      "Rideable Cocoichi Unit, Unit-01-style delivery bike",
+      "乗れる！ココイチ号機、初号機風宅配バイク",
+      "탈 수 있는 코코이치호기, 초호기풍 배달 바이크",
+      "Unidad Cocoichi pilotable, moto de reparto estilo Unidad-01",
+      "Unité Cocoichi pilotable, scooter de livraison style Unité-01"
+    ],
+    "gal2": [
+      "奔跑！CoCo壹號機全 4 款",
+      "奔跑！CoCo壹號機全 4 款",
+      "奔跑！CoCo壹号机全 4 款",
+      "Running Cocoichi Unit, all four versions",
+      "走る！ココイチ号機 全4種",
+      "달리는 코코이치호기 전 4종",
+      "Unidad Cocoichi corredora, las cuatro versiones",
+      "Unité Cocoichi en course, les quatre versions"
+    ],
+    "gal3": [
+      "收據抽獎獎品：T 恤、毛巾、充電器、模型與餐券",
+      "收據抽獎獎品：T 恤、毛巾、充電器、模型與餐券",
+      "收据抽奖奖品：T 恤、毛巾、充电器、模型与餐券",
+      "Receipt draw prizes: T-shirts, towels, charger, figures and meal vouchers",
+      "レシート応募賞品：Tシャツ、タオル、充電器、フィギュア、お食事券",
+      "영수증 추첨 경품: 티셔츠, 타월, 충전기, 피규어, 식사권",
+      "Premios del sorteo con recibo: camisetas, toallas, cargador, figuras y vales",
+      "Prix du tirage sur ticket : T-shirts, serviettes, chargeur, figurines et bons repas"
+    ],
+    "gal4": [
+      "應用程式期間別桌布全 3 款",
+      "應用程式期間別桌布全 3 款",
+      "应用程式期间别桌布全 3 款",
+      "App period wallpapers, all three designs",
+      "アプリ期間別壁紙 全3種",
+      "앱 기간별 배경화면 전 3종",
+      "Fondos de la app por periodo, los tres diseños",
+      "Fonds d'écran de l'app par période, les trois motifs"
+    ],
+    "gal5": [
+      "活動主視覺：麗、明日香、真嗣、薰、真理在 CoCo壱番屋店前",
+      "活動主視覺：麗、明日香、真嗣、薰、真理在 CoCo壱番屋店前",
+      "活动主视觉：丽、明日香、真嗣、薰、真理在 CoCo壱番屋店前",
+      "Campaign key visual: Rei, Asuka, Shinji, Kaworu and Mari before a CoCo Ichibanya",
+      "キャンペーンメインビジュアル：ココイチ店舗前のレイ、アスカ、シンジ、カヲル、マリ",
+      "캠페인 메인 비주얼: 코코이치 점포 앞 레이, 아스카, 신지, 카오루, 마리",
+      "Visual principal: Rei, Asuka, Shinji, Kaworu y Mari ante un CoCo Ichibanya",
+      "Visuel principal : Rei, Asuka, Shinji, Kaworu et Mari devant un CoCo Ichibanya"
+    ],
+    "gal6": [
+      "CoCoICHI Navi 稱號與優惠券收藏畫面",
+      "CoCoICHI Navi 稱號與優惠券收藏畫面",
+      "CoCoICHI Navi 称号与优惠券收藏画面",
+      "CoCoICHI Navi title and coupon collection screen",
+      "CoCoICHIナビの称号・クーポンコレクション画面",
+      "CoCoICHI 내비 칭호·쿠폰 컬렉션 화면",
+      "Pantalla de colección de títulos y cupones de CoCoICHI Navi",
+      "Écran de collection de titres et coupons de CoCoICHI Navi"
+    ],
+    "gal7": [
+      "CoCoICHI Navi 導航畫面，顯示2號機標記與作戰完了",
+      "CoCoICHI Navi 導航畫面，顯示2號機標記與作戰完了",
+      "CoCoICHI Navi 导航画面，显示2号机标记与作战完了",
+      "CoCoICHI Navi navigation screen with Unit-02 marker and Operation Complete",
+      "2号機マーカーと「作戦完了」を表示するCoCoICHIナビ画面",
+      "2호기 마커와 '작전 완료'를 표시하는 CoCoICHI 내비 화면",
+      "Pantalla de navegación CoCoICHI Navi con marcador Unidad-02 y Operación completada",
+      "Écran de navigation CoCoICHI Navi avec marqueur Unité-02 et Opération terminée"
+    ],
+    "gal8": [
+      "Michibiki×福音戰士×CoCo壱番屋主視覺，麗、明日香、真嗣、薰、真理在店前",
+      "Michibiki×福音戰士×CoCo壱番屋主視覺，麗、明日香、真嗣、薰、真理在店前",
+      "Michibiki×福音战士×CoCo壱番屋主视觉，丽、明日香、真嗣、薰、真理在店前",
+      "Michibiki × Evangelion × CoCo Ichibanya key visual, Rei, Asuka, Shinji, Kaworu and Mari before the store",
+      "みちびき×エヴァンゲリオン×ココイチキービジュアル、店前のレイ、アスカ、シンジ、カヲル、マリ",
+      "미치비키×에반게리온×코코이치 키 비주얼, 매장 앞 레이·아스카·신지·카오루·마리",
+      "Imagen principal Michibiki × Evangelion × CoCo Ichibanya, Rei, Asuka, Shinji, Kaworu y Mari ante la tienda",
+      "Visuel principal Michibiki × Evangelion × CoCo Ichibanya, Rei, Asuka, Shinji, Kaworu et Mari devant la boutique"
+    ],
+    "gal9": [
+      "抽獎獎品紫色外套背面，Michibiki 圖案",
+      "抽獎獎品紫色外套背面，Michibiki 圖案",
+      "抽奖奖品紫色外套背面，Michibiki 图案",
+      "Draw prize purple jacket back with Michibiki design",
+      "抽選景品の紫色ジャケット背面、みちびき柄",
+      "추첨 경품 보라색 재킷 뒷면, 미치비키 무늬",
+      "Premio chaqueta morada por detrás con diseño Michibiki",
+      "Lot veste violette de dos au motif Michibiki"
+    ],
+    "gal10": [
+      "抽獎獎品 Michibiki 餐盤",
+      "抽獎獎品 Michibiki 餐盤",
+      "抽奖奖品 Michibiki 餐盘",
+      "Draw prize Michibiki plate",
+      "抽選景品のみちびきプレート",
+      "추첨 경품 미치비키 접시",
+      "Premio plato Michibiki",
+      "Lot assiette Michibiki"
+    ],
+    "gal11": [
+      "抽獎獎品角色圖案流動電源",
+      "抽獎獎品角色圖案流動電源",
+      "抽奖奖品角色图案流动电源",
+      "Draw prize character mobile battery",
+      "抽選景品のキャラクター柄モバイルバッテリー",
+      "추첨 경품 캐릭터 무늬 보조배터리",
+      "Premio batería móvil con personajes",
+      "Lot batterie mobile à personnages"
+    ],
+    "gal12": [
+      "抽獎獎品角色圖案布品",
+      "抽獎獎品角色圖案布品",
+      "抽奖奖品角色图案布品",
+      "Draw prize character cloth goods",
+      "抽選景品のキャラクター柄布製品",
+      "추첨 경품 캐릭터 무늬 천 제품",
+      "Premio artículo de tela con personajes",
+      "Lot article en tissu à personnages"
+    ],
+    "gal13": [
+      "500日圓餐券樣本",
+      "500日圓餐券樣本",
+      "500日圆餐券样本",
+      "¥500 meal voucher sample",
+      "500円お食事券の見本",
+      "500엔 식사권 견본",
+      "Vale de comida de 500 yenes, muestra",
+      "Bon repas de 500 yens, spécimen"
+    ],
+    "gal14": [
+      "5款角色亞克力立牌",
+      "5款角色亞克力立牌",
+      "5款角色亚克力立牌",
+      "Five character acrylic stands",
+      "キャラクターアクリルスタンド5種",
+      "캐릭터 아크릴 스탠드 5종",
+      "Cinco soportes acrílicos de personajes",
+      "Cinq présentoirs acryliques de personnages"
+    ],
+    "gal15": [
+      "CoCoICHI Navi 應用程式圖示",
+      "CoCoICHI Navi 應用程式圖示",
+      "CoCoICHI Navi 应用程式图示",
+      "CoCoICHI Navi app icon",
+      "CoCoICHIナビのアプリアイコン",
+      "CoCoICHI 내비 앱 아이콘",
+      "Icono de la app CoCoICHI Navi",
+      "Icône de l'app CoCoICHI Navi"
+    ],
+    "gal16": [
+      "CoCoICHI Navi 應用程式畫面與飲品優惠券",
+      "CoCoICHI Navi 應用程式畫面與飲品優惠券",
+      "CoCoICHI Navi 应用程式画面与饮品优惠券",
+      "CoCoICHI Navi app screens and drink coupon",
+      "CoCoICHIナビのアプリ画面とドリンククーポン",
+      "CoCoICHI 내비 앱 화면과 드링크 쿠폰",
+      "Pantallas de CoCoICHI Navi y cupón de bebida",
+      "Écrans CoCoICHI Navi et coupon boisson"
+    ]
   },
-  {
-   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cf9eb37743b6d9026c4d9ef400f391ec.webp",
-   "alt": "可乘坐！CoCo壹號機，初號機風送餐電單車",
-   "altKey": "gal1",
-   "strip": 1,
-   "stage": "2020-04-03"
+  "extraCloseDiv": false,
+  "publishedAt": "2017-10-03",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2017-10-17",
+    "end": "2020-05-24"
   },
-  {
-   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6cbc6b47f242c69248f68df8f210ed51.webp",
-   "alt": "奔跑！CoCo壹號機全 4 款",
-   "altKey": "gal2",
-   "strip": 1,
-   "stage": "2020-04-03"
+  "related": [
+    "news:eva-8724",
+    "news:eva-3480",
+    "news:eva-3282"
+  ],
+  "coverage": {
+    "sourceImages": 17,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch63: 2020 stage expanded and 5 images synced from eva-8724; previous main image was the same ICHIBAN CHALLENGE 2020 visual in lower quality and was replaced by the news CDN original, not duplicated. Campaign site 404 checked 2026-12-26, not linked. Batch77: 2017 Michibiki stages expanded — CoCoICHI Navi 3 images (eva-3480, stage 2017-11-20) and campaign 9 images (eva-3282, stage 2017-10-03) synced; campaign site 404 checked 2026-12-29, not linked."
   },
-  {
-   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5191c4a820ff4c0214e0b374cdd080c2.webp",
-   "alt": "收據抽獎獎品：T 恤、毛巾、充電器、模型與餐券",
-   "altKey": "gal3",
-   "strip": 1,
-   "stage": "2020-04-03"
-  },
-  {
-   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-403cf3c6c3b809d0fc4283ce82d47c48.webp",
-   "alt": "應用程式期間別桌布全 3 款",
-   "altKey": "gal4",
-   "strip": 1,
-   "stage": "2020-04-03"
-  }
- ],
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/8724",
-   "label": "EVA INFO JP",
-   "publishedAt": "2020-04-03"
-  },
-  {
-   "href": "https://www.ichibanya.co.jp/comp/whatsnew/171003_eva_cp.pdf",
-   "label": "www.ichibanya.co.jp",
-   "publishedAt": "2017-10-03"
-  },
-  {
-   "href": "https://www.ichibanya.co.jp/comp/whatsnew/docs/e78555468b0b67b2b14c4cc3199a9b41c548ac72.pdf",
-   "label": "壱番屋",
-   "publishedAt": null
-  }
- ],
- "i18n": {
-  "t": [
-   "CoCo 壱番屋 × EVA（2017／2020）",
-   "CoCo 壱番屋 × EVA（2017／2020）",
-   "CoCo 壱番屋 × EVA（2017／2020）",
-   "CoCo Ichibanya × Evangelion (2017 / 2020)",
-   "CoCo壱番屋 × エヴァンゲリオン（2017／2020）",
-   "CoCo 이치반야 × 에반게리온 (2017 / 2020)",
-   "CoCo Ichibanya × Evangelion (2017 / 2020)",
-   "CoCo Ichibanya × Evangelion (2017 / 2020)"
-  ],
-  "o": [
-   "壱番屋（CoCo 壱番屋）",
-   "壱番屋（CoCo 壱番屋）",
-   "壱番屋（CoCo 壱番屋）",
-   "Ichibanya (CoCo Ichibanya)",
-   "壱番屋（CoCo壱番屋）",
-   "이치반야 (CoCo 이치반야)",
-   "Ichibanya (CoCo Ichibanya)",
-   "Ichibanya (CoCo Ichibanya)"
-  ],
-  "s": [
-   "CoCo 壱番屋 2017 年以衛星「引路號」導航應用程式聯乘，2020 年再辦活動並抽送可騎乘的初號機外送車。",
-   "CoCo 壱番屋 2017 年以衛星「引路號」導航應用程式聯乘，2020 年再辦活動並抽送可騎乘的初號機外送車。",
-   "CoCo 壱番屋 2017 年以卫星「引路号」导航应用程序联乘，2020 年再办活动并抽送可骑乘的初号机外送车。",
-   "CoCo Ichibanya tied in with the Michibiki satellite navigation app in 2017 and returned in 2020 with a rideable Unit-01 delivery bike draw.",
-   "CoCo壱番屋は2017年にみちびきナビアプリとコラボし、2020年には乗れる初号機宅配バイク抽選などで再実施した。",
-   "CoCo 이치반야는 2017년 미치비키 내비 앱과 콜라보했고, 2020년에는 탈 수 있는 초호기 배달 바이크 추첨 등으로 재실시했다.",
-   "CoCo Ichibanya colaboró en 2017 con la app de navegación del satélite Michibiki y volvió en 2020 sorteando una moto de reparto Unidad-01.",
-   "CoCo Ichibanya a collaboré en 2017 avec l’application de navigation du satellite Michibiki et est revenu en 2020 avec un scooter de livraison Unité-01 à gagner."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>CoCo壱番屋兩度與《福音戰士》聯動：2017 年 10 月 17 日至 12 月 18 日「みちびき×エヴァンゲリオン×ココイチ」結合日本版 GPS 準天頂衛星「引路號」導航應用程式；2020 年 4 月 6 日至 5 月 24 日「ICHIBAN CHALLENGE 2020」配合《新世紀福音戰士劇場版：終》上映，抽送可騎乘的初號機外送車，並設店內贈品與收據抽獎。</p><h4>內容與展開</h4><p>2017 年專用應用程式「CoCoICHI ナビ」以位置資訊引導用戶前往店舖，到店可獲桌布與優惠券，消費滿 900 日圓可即場獲壓克力手機座，收據應募可抽初號機配色飛行外套等原創商品。2020 年消費滿 900 日圓（含稅）即場獲「奔跑！CoCo壹號機」回力玩具車全 4 款之一，收據抽獎送 T 恤、毛巾、無線充電器、角色模型與餐券，官方應用程式另送期間別桌布全 3 款。</p><h4>2020-04-03｜ICHIBAN CHALLENGE 2020 公布</h4><p>活動 2020 年 4 月 6 日（星期一）至 5 月 24 日（星期日）舉行，Twitter 跟蹤及轉推活動較早於 4 月 3 日（星期五）至 5 月 24 日進行：跟蹤官方帳號 @curryichibanya 並轉推指定帖文，抽 1 名送以送餐電單車為基礎、初號機風設計、全球僅一台可騎乘的 Yamaha Gear「可乘坐！CoCo壹號機」。店內每人消費合計 900 日圓（含稅）或以上，結帳時出示智能手機「景品取得畫面」或收銀台前「景品取得卡」，即場獲「奔跑！CoCo壹號機」1 個，全 4 款為初號機、2 號機、零號機及 NERV 版，款式不可選，各店送完即止。</p><p>收據抽獎每張 900 日圓（含稅）或以上收據以智能手機拍攝後可參加一次，獎品包括 ICHIBAN T 恤全 3 款（自由尺碼，衣長 72 厘米、身寬 54.5 厘米、聚酯製）各 100 名共 300 名；運動毛巾全 3 款（約 1,100×400 毫米、棉製）各 50 名共 150 名；無線充電器連收納袋 50 名（充電器約 100×100×7 毫米、收納袋約 140×140 毫米、聚氨酯製）；附原創背板的可動模型綾波麗制服版與式波・明日香・蘭格雷制服版（高約 140 毫米、ABS 及 PVC 製，背板 B5 182×257 毫米、亞加力製）各 15 名共 30 名；1,000 日圓餐券 500 名。經官方應用程式參加另獲期間別桌布：初號機 4 月 6 日至 22 日、2 號機 4 月 23 日至 5 月 12 日、零號機 5 月 13 日至 6 月 1 日。活動網站其後已回應 404（2026 年 12 月 26 日查閱），不作連結。階段記錄見<a href=\"/news/eva-8724/\">2020 年 4 月 3 日記錄</a>。</p><h4>2017-10-17｜みちびき聯動開始</h4><p>2017 年 10 月 17 日至 12 月 18 日舉辦「みちびき×エヴァンゲリオン×ココイチ」，結合日本版 GPS 準天頂衛星「引路號」與 EVA：專用應用程式「CoCoICHI ナビ」以位置資訊引導用戶前往店舖，到店可獲桌布與優惠券；消費滿 900 日圓可即場獲壓克力手機座，收據應募可抽初號機配色飛行外套等原創商品。</p>",
-   "<h4>聯動概要</h4><p>CoCo壱番屋兩度與《福音戰士》聯動：2017 年 10 月 17 日至 12 月 18 日「みちびき×エヴァンゲリオン×ココイチ」結合日本版 GPS 準天頂衛星「引路號」導航應用程式；2020 年 4 月 6 日至 5 月 24 日「ICHIBAN CHALLENGE 2020」配合《新世紀福音戰士劇場版：終》上映，抽送可騎乘的初號機外送車，並設店內贈品與收據抽獎。</p><h4>內容與展開</h4><p>2017 年專用應用程式「CoCoICHI ナビ」以位置資訊引導用戶前往店舖，到店可獲桌布與優惠券，消費滿 900 日圓可即場獲壓克力手機座，收據應募可抽初號機配色飛行外套等原創商品。2020 年消費滿 900 日圓（含稅）即場獲「奔跑！CoCo壹號機」回力玩具車全 4 款之一，收據抽獎送 T 恤、毛巾、無線充電器、角色模型與餐券，官方應用程式另送期間別桌布全 3 款。</p><h4>2020-04-03｜ICHIBAN CHALLENGE 2020 公布</h4><p>活動 2020 年 4 月 6 日（星期一）至 5 月 24 日（星期日）舉行，Twitter 跟蹤及轉推活動較早於 4 月 3 日（星期五）至 5 月 24 日進行：跟蹤官方帳號 @curryichibanya 並轉推指定帖文，抽 1 名送以送餐電單車為基礎、初號機風設計、全球僅一台可騎乘的 Yamaha Gear「可乘坐！CoCo壹號機」。店內每人消費合計 900 日圓（含稅）或以上，結帳時出示智能手機「景品取得畫面」或收銀台前「景品取得卡」，即場獲「奔跑！CoCo壹號機」1 個，全 4 款為初號機、2 號機、零號機及 NERV 版，款式不可選，各店送完即止。</p><p>收據抽獎每張 900 日圓（含稅）或以上收據以智能手機拍攝後可參加一次，獎品包括 ICHIBAN T 恤全 3 款（自由尺碼，衣長 72 厘米、身寬 54.5 厘米、聚酯製）各 100 名共 300 名；運動毛巾全 3 款（約 1,100×400 毫米、棉製）各 50 名共 150 名；無線充電器連收納袋 50 名（充電器約 100×100×7 毫米、收納袋約 140×140 毫米、聚氨酯製）；附原創背板的可動模型綾波麗制服版與式波・明日香・蘭格雷制服版（高約 140 毫米、ABS 及 PVC 製，背板 B5 182×257 毫米、亞加力製）各 15 名共 30 名；1,000 日圓餐券 500 名。經官方應用程式參加另獲期間別桌布：初號機 4 月 6 日至 22 日、2 號機 4 月 23 日至 5 月 12 日、零號機 5 月 13 日至 6 月 1 日。活動網站其後已回應 404（2026 年 12 月 26 日查閱），不作連結。階段記錄見<a href=\"/news/eva-8724/\">2020 年 4 月 3 日記錄</a>。</p><h4>2017-10-17｜みちびき聯動開始</h4><p>2017 年 10 月 17 日至 12 月 18 日舉辦「みちびき×エヴァンゲリオン×ココイチ」，結合日本版 GPS 準天頂衛星「引路號」與 EVA：專用應用程式「CoCoICHI ナビ」以位置資訊引導用戶前往店舖，到店可獲桌布與優惠券；消費滿 900 日圓可即場獲壓克力手機座，收據應募可抽初號機配色飛行外套等原創商品。</p>",
-   "<h4>联动概要</h4><p>CoCo壱番屋两度与《福音战士》联动：2017 年 10 月 17 日至 12 月 18 日“みちびき×エヴァンゲリオン×ココイチ”结合日本版 GPS 准天顶卫星“引路号”导航应用程式；2020 年 4 月 6 日至 5 月 24 日“ICHIBAN CHALLENGE 2020”配合《新世纪福音战士剧场版：终》上映，抽送可骑乘的初号机外送车，并设店内赠品与收据抽奖。</p><h4>内容与展开</h4><p>2017 年专用应用程式“CoCoICHI ナビ”以位置资讯引导用户前往店舖，到店可获壁纸与优惠券，消费满 900 日元可即场获压克力手机座，收据应募可抽初号机配色飞行外套等原创商品。2020 年消费满 900 日元（含税）即场获“奔跑！CoCo壹号机”回力玩具车全 4 款之一，收据抽奖送 T 恤、毛巾、无线充电器、角色模型与餐券，官方应用程式另送期间别壁纸全 3 款。</p><h4>2020-04-03｜ICHIBAN CHALLENGE 2020 公布</h4><p>活动 2020 年 4 月 6 日（星期一）至 5 月 24 日（星期日）举行，Twitter 跟踪及转推活动较早于 4 月 3 日（星期五）至 5 月 24 日进行：跟踪官方账号 @curryichibanya 并转推指定帖文，抽 1 名送以送餐电单车为基础、初号机风设计、全球仅一台可骑乘的 Yamaha Gear“可乘坐！CoCo壹号机”。店内每人消费合计 900 日元（含税）或以上，结帐时出示智能手机“景品取得画面”或收银台前“景品取得卡”，即场获“奔跑！CoCo壹号机”1 个，全 4 款为初号机、2 号机、零号机及 NERV 版，款式不可选，各店送完即止。</p><p>收据抽奖每张 900 日元（含税）或以上收据以智能手机拍摄后可参加一次，奖品包括 ICHIBAN T 恤全 3 款（自由尺码，衣长 72 厘米、身宽 54.5 厘米、聚酯制）各 100 名共 300 名；运动毛巾全 3 款（约 1,100×400 毫米、棉制）各 50 名共 150 名；无线充电器连收纳袋 50 名（充电器约 100×100×7 毫米、收纳袋约 140×140 毫米、聚氨酯制）；附原创背板的可动模型绫波丽制服版与式波・明日香・兰格雷制服版（高约 140 毫米、ABS 及 PVC 制，背板 B5 182×257 毫米、亚加力制）各 15 名共 30 名；1,000 日元餐券 500 名。经官方应用程式参加另获期间别壁纸：初号机 4 月 6 日至 22 日、2 号机 4 月 23 日至 5 月 12 日、零号机 5 月 13 日至 6 月 1 日。活动网站其后已回应 404（2026 年 12 月 26 日查阅），不作连结。阶段记录见<a href=\"/news/eva-8724/\">2020 年 4 月 3 日记录</a>。</p><h4>2017-10-17｜みちびき联动开始</h4><p>2017 年 10 月 17 日至 12 月 18 日举办“みちびき×エヴァンゲリオン×ココイチ”，结合日本版 GPS 准天顶卫星“引路号”与 EVA：专用应用程式“CoCoICHI ナビ”以位置资讯引导用户前往店舖，到店可获壁纸与优惠券；消费满 900 日元可即场获压克力手机座，收据应募可抽初号机配色飞行外套等原创商品。</p>",
-   "<h4>Collaboration overview</h4><p>CoCo Ichibanya collaborated with Evangelion twice: from 17 October to 18 December 2017, Michibiki × Evangelion × CoCoICHI combined the Japanese GPS quasi-zenith satellite Michibiki navigation app; from 6 April to 24 May 2020, ICHIBAN CHALLENGE 2020 marked the release of Evangelion: 3.0+1.0 with a rideable Unit-01 delivery bike draw, in-store gifts and a receipt draw.</p><h4>Contents and rollout</h4><p>In 2017 the CoCoICHI Navi app guided users to stores by location, rewarding visits with wallpaper and coupons; spending ¥900 earned an acrylic smartphone stand on the spot, and receipt entries drew original goods including a Unit-01-coloured flight jacket. In 2020 spending ¥900 including tax earned one of four Running Cocoichi Unit friction toy bikes, receipt entries drew T-shirts, towels, wireless chargers, character figures and meal vouchers, and the official app gave three period wallpapers.</p><h4>2020-04-03 | ICHIBAN CHALLENGE 2020 announced</h4><p>The campaign ran from Monday 6 April to Sunday 24 May 2020, with a Twitter follow-and-retweet draw earlier from Friday 3 April to 24 May: following @curryichibanya and retweeting the set post entered a draw for one winner of the one-off rideable Yamaha Gear delivery bike in Unit-01 styling, the Rideable Cocoichi Unit. In store, spending at least ¥900 including tax per person and showing the prize screen on a smartphone or the prize card at the register earned one Running Cocoichi Unit friction bike, in four versions — Unit-01, Unit-02, Unit-00 and NERV — not selectable and while stocks lasted at each store.</p><p>Each receipt of at least ¥900 including tax photographed by smartphone gave one receipt-draw entry. Prizes were three ICHIBAN T-shirts (free size, 72 cm long, 54.5 cm wide, polyester), 100 winners each, 300 total; three sports towels (about 1,100×400 mm, cotton), 50 each, 150 total; wireless charger with pouch sets for 50 (charger about 100×100×7 mm, pouch about 140×140 mm, polyurethane); articulated figures with original backboards, Rei Ayanami and Asuka Shikinami Langley in school uniform (about 140 mm, ABS and PVC, B5 acrylic backboard 182×257 mm), 15 each, 30 total; and ¥1,000 meal vouchers for 500. Entering via the official app also gave period wallpapers: Unit-01 from 6 to 22 April, Unit-02 from 23 April to 12 May and Unit-00 from 13 May to 1 June. The campaign site later returned 404 (checked 26 December 2026) and is not linked. See the <a href=\"/news/eva-8724/\">3 April 2020 record</a>.</p><h4>2017-10-17 | Michibiki collaboration begins</h4><p>From 17 October to 18 December 2017, Michibiki × Evangelion × CoCoICHI combined Japan’s GPS quasi-zenith satellite Michibiki with Evangelion: the CoCoICHI Navi app guided users to stores by location, rewarding visits with wallpaper and coupons; spending ¥900 earned an acrylic smartphone stand on the spot, and receipt entries drew original goods including a Unit-01-coloured flight jacket.</p>",
-   "<h4>コラボ概要</h4><p>CoCo壱番屋は『エヴァンゲリオン』と2度コラボした。2017年10月17日〜12月18日の「みちびき×エヴァンゲリオン×ココイチ」は日本版GPS準天頂衛星「みちびき」のナビアプリと組み合わせ、2020年4月6日〜5月24日の「ICHIBAN CHALLENGE 2020」は『シン・エヴァンゲリオン劇場版』公開に合わせ、乗れる初号機宅配バイクの抽選、店内プレゼント、レシート抽選を行った。</p><h4>内容と展開</h4><p>2017年は専用アプリ「CoCoICHIナビ」が位置情報で店舗へ案内し、来店で壁紙やクーポンがもらえ、900円以上の注文でアクリルスマホスタンドがその場でもらえ、レシート応募では初号機カラーのフライトジャケットなどオリジナルグッズが当たった。2020年は税込900円以上で「走る！ココイチ号機」フリクションバイク全4種のいずれかがその場でもらえ、レシート抽選ではTシャツ、タオル、ワイヤレス充電器、キャラクターフィギュア、お食事券が当たり、公式アプリでは期間別壁紙全3種が配布された。</p><h4>2020-04-03｜ICHIBAN CHALLENGE 2020発表</h4><p>キャンペーンは2020年4月6日（月）〜5月24日（日）に実施され、Twitterフォロー＆リツイート企画は先行して4月3日（金）〜5月24日に行われた。公式アカウント@curryichibanyaをフォローして指定投稿をリツイートすると、宅配バイクを基にした初号機風デザインで世界に1台の乗れるヤマハ ギア「乗れる！ココイチ号機」が1名に当たった。店内では1人合計税込900円以上の注文で、会計時にスマートフォンの「景品取得画面」またはレジ前の「景品取得カード」を提示すると「走る！ココイチ号機」が1個もらえた。全4種は初号機、2号機、零号機、NERV版で、種類は選べず各店なくなり次第終了した。</p><p>レシート抽選は税込900円以上のレシートをスマートフォンで撮影すると1回応募できた。賞品はICHIBAN Tシャツ全3種（フリーサイズ、着丈72cm、身幅54.5cm、ポリエステル製）各100名計300名、スポーツタオル全3種（約1,100×400mm、綿製）各50名計150名、ワイヤレス充電器と収納袋のセット50名（充電器約100×100×7mm、収納袋約140×140mm、ポリウレタン製）、オリジナル背板付き可動フィギュア綾波レイ制服版と式波・アスカ・ラングレー制服版（高さ約140mm、ABS・PVC製、背板B5 182×257mm、アクリル製）各15名計30名、1,000円お食事券500名。公式アプリから応募すると期間別壁紙ももらえ、初号機は4月6日〜22日、2号機は4月23日〜5月12日、零号機は5月13日〜6月1日だった。キャンペーンサイトは後に404となった（2026年12月26日確認）ためリンクしない。<a href=\"/news/eva-8724/\">2020年4月3日の記録</a>を参照。</p><h4>2017-10-17｜みちびきコラボ開始</h4><p>2017年10月17日〜12月18日に「みちびき×エヴァンゲリオン×ココイチ」が実施され、日本版GPS準天頂衛星「みちびき」とエヴァンゲリオンを組み合わせた。専用アプリ「CoCoICHIナビ」が位置情報で店舗へ案内し、来店で壁紙やクーポンがもらえ、900円以上の注文でアクリルスマホスタンドがその場でもらえ、レシート応募では初号機カラーのフライトジャケットなどオリジナルグッズが当たった。</p>",
-   "<h4>콜라보 개요</h4><p>CoCo 이치반야는 『에반게리온』과 두 번 콜라보했다. 2017년 10월 17일~12월 18일 「미치비키×에반게리온×코코이치」는 일본판 GPS 준천정위성 「미치비키」 내비 앱과 결합했고, 2020년 4월 6일~5월 24일 「ICHIBAN CHALLENGE 2020」은 《신 에반게리온 극장판》 개봉에 맞춰 탈 수 있는 초호기 배달 바이크 추첨, 매장 증정품, 영수증 추첨을 진행했다.</p><h4>내용과 전개</h4><p>2017년에는 전용 앱 「CoCoICHI 내비」가 위치 정보로 점포로 안내하고 방문 시 배경화면과 쿠폰을 줬으며, 900엔 이상 주문하면 아크릴 스마트폰 스탠드를 현장에서 받고 영수증 응모로는 초호기 컬러 플라이트 재킷 등 오리지널 굿즈가 당첨됐다. 2020년에는 세금 포함 900엔 이상이면 「달리는 코코이치호기」 프릭션 바이크 전 4종 중 하나를 현장에서 받고, 영수증 추첨으로는 티셔츠, 타월, 무선 충전기, 캐릭터 피규어, 식사권이 당첨됐으며 공식 앱에서는 기간별 배경화면 전 3종을 줬다.</p><h4>2020-04-03｜ICHIBAN CHALLENGE 2020 발표</h4><p>캠페인은 2020년 4월 6일(월)~5월 24일(일)에 열렸고, Twitter 팔로우·리트윗 기획은 먼저 4월 3일(금)~5월 24일에 진행됐다. 공식 계정 @curryichibanya를 팔로우하고 지정 게시물을 리트윗하면 배달 바이크를 바탕으로 한 초호기풍 디자인의 세계에 1대뿐인 탈 수 있는 Yamaha Gear 「탈 수 있는 코코이치호기」가 1명에게 당첨됐다. 매장에서는 1인 합계 세금 포함 900엔 이상 주문하고 계산 시 스마트폰 「경품 취득 화면」이나 계산대 앞 「경품 취득 카드」를 제시하면 「달리는 코코이치호기」 1개를 받았다. 전 4종은 초호기, 2호기, 영호기, NERV판으로 종류를 고를 수 없었고 각 매장 소진 시 종료됐다.</p><p>영수증 추첨은 세금 포함 900엔 이상 영수증을 스마트폰으로 촬영하면 1회 응모할 수 있었다. 경품은 ICHIBAN 티셔츠 전 3종(프리 사이즈, 기장 72cm, 품 54.5cm, 폴리에스터제) 각 100명 총 300명, 스포츠 타월 전 3종(약 1,100×400mm, 면제) 각 50명 총 150명, 무선 충전기와 수납 파우치 세트 50명(충전기 약 100×100×7mm, 파우치 약 140×140mm, 폴리우레탄제), 오리지널 배경판 포함 가동 피규어 아야나미 레이 교복판과 시키나미 아스카 랑그레이 교복판(높이 약 140mm, ABS·PVC제, 배경판 B5 182×257mm, 아크릴제) 각 15명 총 30명, 1,000엔 식사권 500명이었다. 공식 앱으로 응모하면 기간별 배경화면도 받았는데 초호기는 4월 6일~22일, 2호기는 4월 23일~5월 12일, 영호기는 5월 13일~6월 1일이었다. 캠페인 사이트는 이후 404가 돼(2026년 12월 26일 확인) 링크하지 않는다. <a href=\"/news/eva-8724/\">2020년 4월 3일 기록</a> 참조.</p><h4>2017-10-17｜미치비키 콜라보 시작</h4><p>2017년 10월 17일~12월 18일 「미치비키×에반게리온×코코이치」가 열려 일본판 GPS 준천정위성 「미치비키」와 에반게리온을 결합했다. 전용 앱 「CoCoICHI 내비」가 위치 정보로 점포로 안내하고 방문 시 배경화면과 쿠폰을 줬으며, 900엔 이상 주문하면 아크릴 스마트폰 스탠드를 현장에서 받고 영수증 응모로는 초호기 컬러 플라이트 재킷 등 오리지널 굿즈가 당첨됐다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>CoCo Ichibanya colaboró dos veces con Evangelion: del 17 de octubre al 18 de diciembre de 2017, Michibiki × Evangelion × CoCoICHI combinó la app de navegación del satélite cuasi cenital japonés Michibiki; del 6 de abril al 24 de mayo de 2020, ICHIBAN CHALLENGE 2020 acompañó el estreno de Evangelion: 3.0+1.0 sorteando una moto de reparto Unidad-01 pilotable, con regalos en tienda y sorteo con recibo.</p><h4>Contenido y despliegue</h4><p>En 2017 la app CoCoICHI Navi guiaba a las tiendas por ubicación, premiando visitas con fondos y cupones; gastar 900 yenes daba un soporte acrílico para móvil al instante y los recibos optaban a productos originales como una chaqueta de vuelo colores Unidad-01. En 2020 gastar 900 yenes con impuestos daba una de las cuatro motos de fricción Unidad Cocoichi corredora, los recibos optaban a camisetas, toallas, cargadores inalámbricos, figuras y vales de comida, y la app oficial daba tres fondos por periodo.</p><h4>2020-04-03 | ICHIBAN CHALLENGE 2020 anunciado</h4><p>La campaña se celebró del lunes 6 de abril al domingo 24 de mayo de 2020, con un sorteo de seguir y retuitear en Twitter desde el viernes 3 de abril hasta el 24 de mayo: seguir a @curryichibanya y retuitear la publicación indicada optaba a la única Yamaha Gear pilotable de reparto con diseño Unidad-01, la Unidad Cocoichi pilotable, para un ganador. En tienda, gastar al menos 900 yenes con impuestos por persona y mostrar la pantalla de premio en el móvil o la tarjeta de premio en caja daba una Unidad Cocoichi corredora de fricción, en cuatro versiones —Unidad-01, Unidad-02, Unidad-00 y NERV— no elegibles y hasta agotar existencias en cada tienda.</p><p>Cada recibo de al menos 900 yenes con impuestos fotografiado con el móvil daba una participación. Los premios fueron tres camisetas ICHIBAN (talla única, 72 cm de largo, 54,5 cm de ancho, poliéster), 100 ganadores cada una, 300 en total; tres toallas deportivas (unos 1.100×400 mm, algodón), 50 cada una, 150 en total; cargadores inalámbricos con bolsa para 50 (cargador de unos 100×100×7 mm, bolsa de unos 140×140 mm, poliuretano); figuras articuladas con fondo original de Rei Ayanami y Asuka Shikinami Langley con uniforme escolar (unos 140 mm, ABS y PVC, fondo acrílico B5 de 182×257 mm), 15 cada una, 30 en total; y vales de comida de 1.000 yenes para 500. Participar desde la app oficial daba además fondos por periodo: Unidad-01 del 6 al 22 de abril, Unidad-02 del 23 de abril al 12 de mayo y Unidad-00 del 13 de mayo al 1 de junio. El sitio de la campaña devolvió después 404 (comprobado el 26 de diciembre de 2026) y no se enlaza. Véase el <a href=\"/news/eva-8724/\">registro del 3 de abril de 2020</a>.</p><h4>2017-10-17 | Comienza la colaboración Michibiki</h4><p>Del 17 de octubre al 18 de diciembre de 2017, Michibiki × Evangelion × CoCoICHI combinó el satélite cuasi cenital japonés Michibiki con Evangelion: la app CoCoICHI Navi guiaba a las tiendas por ubicación, premiando visitas con fondos y cupones; gastar 900 yenes daba un soporte acrílico para móvil al instante y los recibos optaban a productos originales como una chaqueta de vuelo colores Unidad-01.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>CoCo Ichibanya a collaboré deux fois avec Evangelion : du 17 octobre au 18 décembre 2017, Michibiki × Evangelion × CoCoICHI combinait l’application de navigation du satellite quasi-zénithal japonais Michibiki ; du 6 avril au 24 mai 2020, ICHIBAN CHALLENGE 2020 accompagnait la sortie d’Evangelion: 3.0+1.0 avec un scooter de livraison Unité-01 pilotable à gagner, des cadeaux en magasin et un tirage sur ticket.</p><h4>Contenu et déploiement</h4><p>En 2017, l’application CoCoICHI Navi guidait vers les magasins par localisation, récompensant les visites de fonds d’écran et coupons ; 900 yens d’achat offraient un support acrylique pour smartphone sur place et les tickets permettaient de gagner des produits originaux dont un blouson aviateur aux couleurs de l’Unité-01. En 2020, 900 yens taxes comprises donnaient l’une des quatre motos à friction Unité Cocoichi en course, les tickets faisaient gagner T-shirts, serviettes, chargeurs sans fil, figurines et bons repas, et l’application officielle donnait trois fonds par période.</p><h4>2020-04-03 | ICHIBAN CHALLENGE 2020 annoncé</h4><p>La campagne s’est tenue du lundi 6 avril au dimanche 24 mai 2020, avec un tirage Twitter suivre-et-retweeter dès le vendredi 3 avril jusqu’au 24 mai : suivre @curryichibanya et retweeter la publication indiquée permettait de gagner l’unique Yamaha Gear de livraison pilotable au style Unité-01, l’Unité Cocoichi pilotable, pour un gagnant. En magasin, dépenser au moins 900 yens taxes comprises par personne et montrer l’écran de prix sur smartphone ou la carte de prix en caisse donnait une Unité Cocoichi en course à friction, en quatre versions — Unité-01, Unité-02, Unité-00 et NERV — non choisissables et jusqu’à épuisement dans chaque magasin.</p><p>Chaque ticket d’au moins 900 yens taxes comprises photographié par smartphone donnait une participation. Les prix étaient trois T-shirts ICHIBAN (taille unique, 72 cm de long, 54,5 cm de large, polyester), 100 gagnants chacun, 300 au total ; trois serviettes de sport (environ 1 100×400 mm, coton), 50 chacune, 150 au total ; chargeurs sans fil avec pochette pour 50 (chargeur environ 100×100×7 mm, pochette environ 140×140 mm, polyuréthane) ; figurines articulées avec fond original de Rei Ayanami et Asuka Shikinami Langley en uniforme scolaire (environ 140 mm, ABS et PVC, fond acrylique B5 de 182×257 mm), 15 chacune, 30 au total ; et bons repas de 1 000 yens pour 500. Participer via l’application officielle donnait aussi des fonds par période : Unité-01 du 6 au 22 avril, Unité-02 du 23 avril au 12 mai et Unité-00 du 13 mai au 1er juin. Le site de campagne a ensuite renvoyé 404 (vérifié le 26 décembre 2026) et n’est pas lié. Voir le <a href=\"/news/eva-8724/\">relevé du 3 avril 2020</a>.</p><h4>2017-10-17 | Début de la collaboration Michibiki</h4><p>Du 17 octobre au 18 décembre 2017, Michibiki × Evangelion × CoCoICHI combinait le satellite quasi-zénithal japonais Michibiki et Evangelion : l’application CoCoICHI Navi guidait vers les magasins par localisation, récompensant les visites de fonds d’écran et coupons ; 900 yens d’achat offraient un support acrylique pour smartphone sur place et les tickets permettaient de gagner des produits originaux dont un blouson aviateur aux couleurs de l’Unité-01.</p>"
-  ],
-  "alt": [
-   "ICHIBAN CHALLENGE 2020 主視覺，初號機、2 號機與零號機",
-   "ICHIBAN CHALLENGE 2020 主視覺，初號機、2 號機與零號機",
-   "ICHIBAN CHALLENGE 2020 主视觉，初号机、2 号机与零号机",
-   "ICHIBAN CHALLENGE 2020 key visual with Unit-01, Unit-02 and Unit-00",
-   "ICHIBAN CHALLENGE 2020 メインビジュアル、初号機・2号機・零号機",
-   "ICHIBAN CHALLENGE 2020 메인 비주얼, 초호기·2호기·영호기",
-   "Visual principal de ICHIBAN CHALLENGE 2020 con Unidad-01, Unidad-02 y Unidad-00",
-   "Visuel principal ICHIBAN CHALLENGE 2020 avec Unité-01, Unité-02 et Unité-00"
-  ],
-  "gal1": [
-   "可乘坐！CoCo壹號機，初號機風送餐電單車",
-   "可乘坐！CoCo壹號機，初號機風送餐電單車",
-   "可乘坐！CoCo壹号机，初号机风送餐电单车",
-   "Rideable Cocoichi Unit, Unit-01-style delivery bike",
-   "乗れる！ココイチ号機、初号機風宅配バイク",
-   "탈 수 있는 코코이치호기, 초호기풍 배달 바이크",
-   "Unidad Cocoichi pilotable, moto de reparto estilo Unidad-01",
-   "Unité Cocoichi pilotable, scooter de livraison style Unité-01"
-  ],
-  "gal2": [
-   "奔跑！CoCo壹號機全 4 款",
-   "奔跑！CoCo壹號機全 4 款",
-   "奔跑！CoCo壹号机全 4 款",
-   "Running Cocoichi Unit, all four versions",
-   "走る！ココイチ号機 全4種",
-   "달리는 코코이치호기 전 4종",
-   "Unidad Cocoichi corredora, las cuatro versiones",
-   "Unité Cocoichi en course, les quatre versions"
-  ],
-  "gal3": [
-   "收據抽獎獎品：T 恤、毛巾、充電器、模型與餐券",
-   "收據抽獎獎品：T 恤、毛巾、充電器、模型與餐券",
-   "收据抽奖奖品：T 恤、毛巾、充电器、模型与餐券",
-   "Receipt draw prizes: T-shirts, towels, charger, figures and meal vouchers",
-   "レシート応募賞品：Tシャツ、タオル、充電器、フィギュア、お食事券",
-   "영수증 추첨 경품: 티셔츠, 타월, 충전기, 피규어, 식사권",
-   "Premios del sorteo con recibo: camisetas, toallas, cargador, figuras y vales",
-   "Prix du tirage sur ticket : T-shirts, serviettes, chargeur, figurines et bons repas"
-  ],
-  "gal4": [
-   "應用程式期間別桌布全 3 款",
-   "應用程式期間別桌布全 3 款",
-   "应用程式期间别桌布全 3 款",
-   "App period wallpapers, all three designs",
-   "アプリ期間別壁紙 全3種",
-   "앱 기간별 배경화면 전 3종",
-   "Fondos de la app por periodo, los tres diseños",
-   "Fonds d'écran de l'app par période, les trois motifs"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": "2017-10-03",
- "publishedStatus": "provisional",
- "eventPeriod": {
-  "start": "2017-10-17",
-  "end": "2020-05-24"
- },
- "related": [
-  "news:eva-8724"
- ],
- "coverage": {
-  "sourceImages": 5,
-  "detailsChecked": true,
-  "imagesOmitted": "Batch63: 2020 stage expanded and 5 images synced from eva-8724; previous main image was the same ICHIBAN CHALLENGE 2020 visual in lower quality and was replaced by the news CDN original, not duplicated. Campaign site 404 checked 2026-12-26, not linked."
- },
- "updatedAt": "2026-12-26"
+  "updatedAt": "2026-12-29"
 }

@@ -1,83 +1,318 @@
 {
- "id": "eva-3315",
- "publishedAt": "2017-10-06",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/3315",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-10-06"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "EVA CUSTOM 限期發售獸神化及美里進化後插圖商品，兩店合辦集章活動 EVA CUSTOM Sells Beast-Deified and Evolved Misato Art Goods for a Limited Time, with Stamp Rally 本日より開催の「エヴァ×モンスト」コラボを記念してEVA CUSTOMでは獣神化イラスト＋ミサト進化後イラスト商品を期間限定で販売開始！エヴァストアとXFLAGストアではスタンプラリーを開催！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/3315",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2017 年 10 月 6 日",
-   "2017 年 10 月 6 日",
-   "2017 年 10 月 6 日",
-   "6 Oct 2017",
-   "2017年10月6日",
-   "2017년 10월 6일",
-   "6 oct 2017",
-   "6 oct. 2017"
+  "id": "eva-3315",
+  "publishedAt": "2017-10-06",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2017-10-06",
+    "end": "2017-11-06"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/3315",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-10-06"
+    }
   ],
-  "t": [
-   "EVA CUSTOM 限期發售獸神化及美里進化後插圖商品，兩店合辦集章活動",
-   "EVA CUSTOM 限期發售獸神化同美里進化後插圖商品，兩店合辦集章活動",
-   "EVA CUSTOM 限期发售兽神化及美里进化后插图商品，两店合办集章活动",
-   "EVA CUSTOM Sells Beast-Deified and Evolved Misato Art Goods for a Limited Time, with Stamp Rally",
-   "EVA CUSTOMで獣神化・ミサト進化後イラスト商品を期間限定販売、スタンプラリーも開催",
-   "EVA CUSTOM에서 수신화·미사토 진화 후 일러스트 상품 기간 한정 판매, 스탬프 랠리도 개최",
-   "EVA CUSTOM vende por tiempo limitado artículos con arte de deificación bestial y Misato evolucionada, con ruta de sellos",
-   "EVA CUSTOM vend pour une durée limitée des articles aux illustrations déifiées et de Misato évoluée, avec rallye de tampons"
+  "category": "goods",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "配合《怪物彈珠》聯動第3彈，EVA CUSTOM 限期發售獸神化真嗣、明日香、麗及進化後美里插圖商品。",
-   "配合《怪物彈珠》聯動第3彈，EVA CUSTOM 限期發售獸神化真嗣、明日香、麗同進化後美里插圖商品。",
-   "配合《怪物弹珠》联动第3弹，EVA CUSTOM 限期发售兽神化真嗣、明日香、丽及进化后美里插图商品。",
-   "For Monster Strike Collab Vol. 3, EVA CUSTOM sells limited goods with Beast-Deified Shinji, Asuka and Rei plus evolved Misato art.",
-   "モンストコラボ第3弾を記念し、EVA CUSTOMで獣神化したシンジ・アスカ・レイと進化後ミサトのイラスト商品を期間限定販売する。",
-   "몬스트 콜라보 제3탄을 기념해 EVA CUSTOM에서 수신화한 신지·아스카·레이와 진화 후 미사토 일러스트 상품을 기간 한정 판매한다.",
-   "Por la colaboración vol. 3 con Monster Strike, EVA CUSTOM vende artículos limitados con Shinji, Asuka y Rei deificados y Misato evolucionada.",
-   "Pour la collaboration vol. 3 avec Monster Strike, EVA CUSTOM vend des articles limités de Shinji, Asuka et Rei déifiés et de Misato évoluée."
+  "search": "EVA CUSTOM モンストコラボ第3弾 獣神化 獸神化 進化後ミサト 進化後美里 Tシャツ iPhoneケース ICパスケース スタンプラリー 集章 ロンギヌスの槍 XFLAG STORE SHIBUYA EVANGELION STORE TOKYO-01 |cat.news",
+  "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-876fb664c484e571a50f11371e022bc4.webp",
+  "link": "https://www.eva-info.jp/3315",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2017 年 10 月 6 日",
+      "2017 年 10 月 6 日",
+      "2017 年 10 月 6 日",
+      "6 Oct 2017",
+      "2017年10月6日",
+      "2017년 10월 6일",
+      "6 oct 2017",
+      "6 oct. 2017"
+    ],
+    "t": [
+      "EVA CUSTOM 限期發售獸神化及美里進化後插圖商品，兩店合辦集章活動",
+      "EVA CUSTOM 限期發售獸神化及美里進化後插圖商品，兩店合辦集章活動",
+      "EVA CUSTOM 限期发售兽神化及美里进化后插图商品，两店合办集章活动",
+      "EVA CUSTOM Sells Beast-Deified and Evolved Misato Art Goods for a Limited Time, with Stamp Rally",
+      "EVA CUSTOMで獣神化・ミサト進化後イラスト商品を期間限定販売、スタンプラリーも開催",
+      "EVA CUSTOM에서 수신화·미사토 진화 후 일러스트 상품 기간 한정 판매, 스탬프 랠리도 개최",
+      "EVA CUSTOM vende por tiempo limitado artículos con arte de deificación bestial y Misato evolucionada, con ruta de sellos",
+      "EVA CUSTOM vend pour une durée limitée des articles aux illustrations déifiées et de Misato évoluée, avec rallye de tampons"
+    ],
+    "short": [
+      "配合《怪物彈珠》聯動第3彈，EVA CUSTOM 限期發售獸神化及進化後美里插圖商品至11月6日，兩店合辦集章活動。",
+      "配合《怪物彈珠》聯動第3彈，EVA CUSTOM 限期發售獸神化及進化後美里插圖商品至11月6日，兩店合辦集章活動。",
+      "配合《怪物弹珠》联动第3弹，EVA CUSTOM 限期发售兽神化及进化后美里插图商品至11月6日，两店合办集章活动。",
+      "For Monster Strike collab vol. 3, EVA CUSTOM sold beast-deified and evolved-Misato art goods until 6 November, with a two-store stamp rally.",
+      "モンストコラボ第3弾を記念し、EVA CUSTOMで獣神化・進化後ミサトイラスト商品を11月6日まで期間限定販売。2店舗でスタンプラリーも開催。",
+      "몬스터 스트라이크 콜라보 제3탄 기념으로 EVA CUSTOM에서 수신화·진화 후 미사토 일러스트 상품을 11월 6일까지 기간 한정 판매하고 두 매장에서 스탬프 랠리를 열었다.",
+      "Por la 3.ª colaboración con Monster Strike, EVA CUSTOM vendió artículos con arte de deificación bestial y Misato evolucionada hasta el 6 de noviembre, con ruta de sellos en dos tiendas.",
+      "Pour la 3e collaboration Monster Strike, EVA CUSTOM a vendu jusqu'au 6 novembre des articles aux illustrations déifiées et de Misato évoluée, avec rallye de tampons dans deux boutiques."
+    ],
+    "full": [
+      "<h4>概要</h4><p>《福音戰士》×《怪物彈珠》聯動第3彈於2017年10月6日（星期五）開始，EVA CUSTOM 同日限期發售插圖商品：獸神化明日香、麗、真嗣、獸神化真嗣＆薰，以及首次登場的進化後美里。商品為 T 恤、iPhone 殼及 IC 證件套，全尺寸、全顏色供應，訂購至2017年11月6日（星期一）11:59（EVA INFO 稱至中午，《怪物彈珠》官方詳情頁列11:59）。</p><h4>詳情</h4><p>《怪物彈珠》官方詳情頁列明：T 恤尺寸 S、M、L、XL、XXL、10色，3,700日圓（未稅）；iPhone 殼對應 iPhone 5、5s、SE、6、6 Plus、7、7 Plus、3色，3,200日圓（未稅）；IC 證件套3色，1,800日圓（未稅）。EVA CUSTOM 為完全受注生產，訂單確定後約2至3星期送達。</p><h4>相關資訊</h4><p>東京池袋 EVANGELION STORE TOKYO-01 與澀谷 XFLAG STORE SHIBUYA 同時舉行集章活動，集齊兩店印章可獲非賣品朗基努斯槍造型旋轉鑰匙扣。兩店亦售部分 EVA CUSTOM 限定商品（售完為止），澀谷店另售第1、2彈插圖聯動商品。evacustom.jp 於2026年12月29日檢查時為伺服器測試頁，店舖網誌連結亦已轉至店舖列表，故均不在此連結。</p>",
+      "<h4>概要</h4><p>《福音戰士》×《怪物彈珠》聯動第3彈於2017年10月6日（星期五）開始，EVA CUSTOM 同日限期發售插圖商品：獸神化明日香、麗、真嗣、獸神化真嗣＆薰，以及首次登場的進化後美里。商品為 T 恤、iPhone 殼及 IC 證件套，全尺寸、全顏色供應，訂購至2017年11月6日（星期一）11:59（EVA INFO 稱至中午，《怪物彈珠》官方詳情頁列11:59）。</p><h4>詳情</h4><p>《怪物彈珠》官方詳情頁列明：T 恤尺寸 S、M、L、XL、XXL、10色，3,700日圓（未稅）；iPhone 殼對應 iPhone 5、5s、SE、6、6 Plus、7、7 Plus、3色，3,200日圓（未稅）；IC 證件套3色，1,800日圓（未稅）。EVA CUSTOM 為完全受注生產，訂單確定後約2至3星期送達。</p><h4>相關資訊</h4><p>東京池袋 EVANGELION STORE TOKYO-01 與澀谷 XFLAG STORE SHIBUYA 同時舉行集章活動，集齊兩店印章可獲非賣品朗基努斯槍造型旋轉鑰匙扣。兩店亦售部分 EVA CUSTOM 限定商品（售完為止），澀谷店另售第1、2彈插圖聯動商品。evacustom.jp 於2026年12月29日檢查時為伺服器測試頁，店舖網誌連結亦已轉至店舖列表，故均不在此連結。</p>",
+      "<h4>概要</h4><p>《福音战士》×《怪物弹珠》联动第3弹于2017年10月6日（星期五）开始，EVA CUSTOM 同日限期发售插图商品：兽神化明日香、丽、真嗣、兽神化真嗣＆薰，以及首次登场的进化后美里。商品为 T 恤、iPhone 壳及 IC 证件套，全尺寸、全颜色供应，订购至2017年11月6日（星期一）11:59（EVA INFO 称至中午，《怪物弹珠》官方详情页列11:59）。</p><h4>详情</h4><p>《怪物弹珠》官方详情页列明：T 恤尺寸 S、M、L、XL、XXL、10色，3,700日圆（未税）；iPhone 壳对应 iPhone 5、5s、SE、6、6 Plus、7、7 Plus、3色，3,200日圆（未税）；IC 证件套3色，1,800日圆（未税）。EVA CUSTOM 为完全受注生产，订单确定后约2至3星期送达。</p><h4>相关信息</h4><p>东京池袋 EVANGELION STORE TOKYO-01 与涩谷 XFLAG STORE SHIBUYA 同时举行集章活动，集齐两店印章可获非卖品朗基努斯枪造型旋转钥匙扣。两店亦售部分 EVA CUSTOM 限定商品（售完为止），涩谷店另售第1、2弹插图联动商品。evacustom.jp 于2026年12月29日检查时为伺服器测试页，店舖网志连结亦已转至店舖列表，故均不在此连结。</p>",
+      "<h4>Overview</h4><p>The Evangelion × Monster Strike collab vol. 3 began on Friday 6 October 2017, and EVA CUSTOM sold limited-time art goods the same day: beast-deified Asuka, Rei and Shinji, beast-deified Shinji & Kaworu, and newly appearing evolved Misato. T-shirts, iPhone cases and IC pass cases were offered in all sizes and colours, with orders until 11:59 on Monday 6 November 2017 (EVA INFO said noon; the Monster Strike official detail page listed 11:59).</p><h4>Details</h4><p>The Monster Strike official detail page listed T-shirts in S, M, L, XL and XXL and 10 colours at ¥3,700 before tax; iPhone cases for iPhone 5, 5s, SE, 6, 6 Plus, 7 and 7 Plus in 3 colours at ¥3,200 before tax; and IC pass cases in 3 colours at ¥1,800 before tax. EVA CUSTOM was made to order, delivered about two to three weeks after order confirmation.</p><h4>Related</h4><p>EVANGELION STORE TOKYO-01 in Ikebukuro and XFLAG STORE SHIBUYA in Shibuya ran a stamp rally: collecting both stores' stamps earned a not-for-sale Spear of Longinus spin keyholder. Both stores also sold some EVA CUSTOM limited goods while stocks lasted, and the Shibuya store sold vol. 1 and 2 art goods. evacustom.jp was a server test page when checked on 29 December 2026 and the store-blog link redirected to a store list, so neither is linked.</p>",
+      "<h4>概要</h4><p>『エヴァンゲリオン』×『モンスターストライク』コラボ第3弾は2017年10月6日（金）に開始し、EVA CUSTOMでは同日から獣神化アスカ、レイ、シンジ、獣神化シンジ＆カヲル、初登場の進化後ミサトのイラスト商品を期間限定販売した。Tシャツ、iPhoneケース、ICパスケースを全サイズ・全カラーで対応し、注文は2017年11月6日（月）11:59まで（EVA INFOは正午、モンスト公式詳細ページは11:59と記載）。</p><h4>詳細</h4><p>モンスト公式詳細ページでは、TシャツはS・M・L・XL・XXL、10カラー対応で3,700円（税抜）、iPhoneケースはiPhone 5・5s・SE・6・6 Plus・7・7 Plus対応、3カラーで3,200円（税抜）、ICパスケースは3カラーで1,800円（税抜）。EVA CUSTOMは完全受注生産で、お届けは注文確定から2〜3週間程度だった。</p><h4>関連情報</h4><p>池袋のEVANGELION STORE TOKYO-01と渋谷のXFLAG STORE SHIBUYAではスタンプラリーを開催し、両店舗のスタンプで非売品のロンギヌスの槍型スピンキーホルダーがもらえた。両店舗ではEVA CUSTOM限定商品の一部も購入でき（在庫切れの場合あり）、渋谷店では第1弾・第2弾イラストのグッズも販売した。evacustom.jpは2026年12月29日確認時にサーバーテストページだったためリンクしない。</p>",
+      "<h4>개요</h4><p>『에반게리온』×『몬스터 스트라이크』 콜라보 제3탄은 2017년 10월 6일(금) 시작됐고, EVA CUSTOM에서는 같은 날부터 수신화 아스카·레이·신지, 수신화 신지&카오루, 첫 등장 진화 후 미사토 일러스트 상품을 기간 한정 판매했다. 티셔츠·iPhone 케이스·IC 패스 케이스를 전 사이즈·전 컬러로, 주문은 2017년 11월 6일(월) 11:59까지였다(EVA INFO는 정오, 몬스터 스트라이크 공식 상세 페이지는 11:59로 기재).</p><h4>상세</h4><p>공식 상세 페이지에는 티셔츠 S·M·L·XL·XXL, 10컬러 3,700엔(세금 별도), iPhone 케이스 iPhone 5·5s·SE·6·6 Plus·7·7 Plus 대응 3컬러 3,200엔(세금 별도), IC 패스 케이스 3컬러 1,800엔(세금 별도)으로 기재됐다. EVA CUSTOM은 완전 수주 생산으로 주문 확정 후 약 2~3주 배송이었다.</p><h4>관련 정보</h4><p>이케부쿠로 EVANGELION STORE TOKYO-01과 시부야 XFLAG STORE SHIBUYA에서는 스탬프 랠리를 열어 두 매장 스탬프로 비매품 롱기누스의 창 스핀 키홀더를 줬다. 두 매장에서는 EVA CUSTOM 한정 상품 일부도 살 수 있었고(품절 가능), 시부야점에서는 제1·2탄 일러스트 상품도 팔았다. evacustom.jp는 2026년 12월 29일 확인 시 서버 테스트 페이지라 링크하지 않는다.</p>",
+      "<h4>Resumen</h4><p>La 3.ª colaboración Evangelion × Monster Strike empezó el viernes 6 de octubre de 2017 y EVA CUSTOM vendió ese día artículos de arte por tiempo limitado: Asuka, Rei y Shinji deificados, Shinji & Kaworu deificados y Misato evolucionada, nueva en el juego. Camisetas, fundas de iPhone y tarjeteros IC en todas las tallas y colores, pedidos hasta las 11:59 del lunes 6 de noviembre de 2017 (EVA INFO decía mediodía; la página oficial de Monster Strike indicaba 11:59).</p><h4>Detalles</h4><p>La página oficial de Monster Strike enumeraba camisetas S, M, L, XL y XXL en 10 colores por 3.700 yenes sin impuestos; fundas para iPhone 5, 5s, SE, 6, 6 Plus, 7 y 7 Plus en 3 colores por 3.200 yenes sin impuestos; y tarjeteros IC en 3 colores por 1.800 yenes sin impuestos. EVA CUSTOM era bajo pedido, con entrega unas dos o tres semanas tras confirmar.</p><h4>Relacionado</h4><p>EVANGELION STORE TOKYO-01 en Ikebukuro y XFLAG STORE SHIBUYA en Shibuya organizaron una ruta de sellos: reunir ambos sellos daba un llavero giratorio con forma de lanza de Longinus no a la venta. Ambas tiendas vendían parte de los artículos limitados hasta agotar existencias y la de Shibuya también artículos de los vols. 1 y 2. evacustom.jp era una página de prueba del servidor el 29 de diciembre de 2026 y no se enlaza.</p>",
+      "<h4>Aperçu</h4><p>La 3e collaboration Evangelion × Monster Strike a débuté le vendredi 6 octobre 2017 et EVA CUSTOM a vendu le même jour des articles illustrés en durée limitée : Asuka, Rei et Shinji déifiés, Shinji & Kaworu déifiés et Misato évoluée, nouvelle dans le jeu. T-shirts, coques iPhone et étuis IC toutes tailles et couleurs, commandes jusqu'à 11h59 le lundi 6 novembre 2017 (EVA INFO disait midi ; la page officielle Monster Strike indiquait 11h59).</p><h4>Détails</h4><p>La page officielle Monster Strike énumérait des T-shirts S, M, L, XL et XXL en 10 couleurs à 3 700 yens hors taxe ; des coques pour iPhone 5, 5s, SE, 6, 6 Plus, 7 et 7 Plus en 3 couleurs à 3 200 yens hors taxe ; et des étuis IC en 3 couleurs à 1 800 yens hors taxe. EVA CUSTOM était en production sur commande, livraison environ deux à trois semaines après confirmation.</p><h4>Liens</h4><p>EVANGELION STORE TOKYO-01 à Ikebukuro et XFLAG STORE SHIBUYA à Shibuya organisaient un rallye de tampons : réunir les deux tampons donnait un porte-clés rotatif en forme de lance de Longinus hors commerce. Les deux boutiques vendaient une partie des articles limités jusqu'à épuisement et celle de Shibuya aussi des articles des vol. 1 et 2. evacustom.jp était une page de test serveur le 29 décembre 2026 et n'est pas lié.</p>"
+    ],
+    "d": [
+      "配合《怪物彈珠》聯動第3彈，EVA CUSTOM 限期發售獸神化及進化後美里插圖商品至11月6日，兩店合辦集章活動。",
+      "配合《怪物彈珠》聯動第3彈，EVA CUSTOM 限期發售獸神化及進化後美里插圖商品至11月6日，兩店合辦集章活動。",
+      "配合《怪物弹珠》联动第3弹，EVA CUSTOM 限期发售兽神化及进化后美里插图商品至11月6日，两店合办集章活动。",
+      "For Monster Strike collab vol. 3, EVA CUSTOM sold beast-deified and evolved-Misato art goods until 6 November, with a two-store stamp rally.",
+      "モンストコラボ第3弾を記念し、EVA CUSTOMで獣神化・進化後ミサトイラスト商品を11月6日まで期間限定販売。2店舗でスタンプラリーも開催。",
+      "몬스터 스트라이크 콜라보 제3탄 기념으로 EVA CUSTOM에서 수신화·진화 후 미사토 일러스트 상품을 11월 6일까지 기간 한정 판매하고 두 매장에서 스탬프 랠리를 열었다.",
+      "Por la 3.ª colaboración con Monster Strike, EVA CUSTOM vendió artículos con arte de deificación bestial y Misato evolucionada hasta el 6 de noviembre, con ruta de sellos en dos tiendas.",
+      "Pour la 3e collaboration Monster Strike, EVA CUSTOM a vendu jusqu'au 6 novembre des articles aux illustrations déifiées et de Misato évoluée, avec rallye de tampons dans deux boutiques."
+    ],
+    "p1": [
+      "販售期：2017年10月6日至11月6日11:59",
+      "販售期：2017年10月6日至11月6日11:59",
+      "贩售期：2017年10月6日至11月6日11:59",
+      "Sale: 6 Oct–6 Nov 2017, 11:59",
+      "販売：2017年10月6日〜11月6日11:59",
+      "판매: 2017년 10월 6일~11월 6일 11:59",
+      "Venta: 6 oct–6 nov 2017, 11:59",
+      "Vente : 6 oct.–6 nov. 2017, 11h59"
+    ],
+    "p2": [
+      "T恤3,700日圓／iPhone殼3,200日圓／IC證件套1,800日圓（未稅）",
+      "T恤3,700日圓／iPhone殼3,200日圓／IC證件套1,800日圓（未稅）",
+      "T恤3,700日圆／iPhone壳3,200日圆／IC证件套1,800日圆（未税）",
+      "T-shirt ¥3,700 / iPhone case ¥3,200 / IC case ¥1,800 (before tax)",
+      "Tシャツ3,700円／iPhoneケース3,200円／ICパスケース1,800円（税抜）",
+      "티셔츠 3,700엔 / iPhone 케이스 3,200엔 / IC 케이스 1,800엔(세금 별도)",
+      "Camiseta 3.700 / funda iPhone 3.200 / tarjetero IC 1.800 yenes (sin impuestos)",
+      "T-shirt 3 700 / coque iPhone 3 200 / étui IC 1 800 yens (hors taxe)"
+    ],
+    "gal1": [
+      "獸神化明日香插圖T恤（10色）",
+      "獸神化明日香插圖T恤（10色）",
+      "兽神化明日香插图T恤（10色）",
+      "Beast-deified Asuka T-shirt (10 colours)",
+      "獣神化アスカ Tシャツ（10カラー）",
+      "수신화 아스카 티셔츠(10컬러)",
+      "Asuka deificada camiseta (10 colores)",
+      "Asuka déifiée T-shirt (10 couleurs)"
+    ],
+    "gal2": [
+      "獸神化明日香插圖iPhone殼（黑／透明／白）",
+      "獸神化明日香插圖iPhone殼（黑／透明／白）",
+      "兽神化明日香插图iPhone壳（黑／透明／白）",
+      "Beast-deified Asuka iPhone case (black/clear/white)",
+      "獣神化アスカ iPhoneケース（ブラック／クリア／ホワイト）",
+      "수신화 아스카 iPhone 케이스(블랙/클리어/화이트)",
+      "Asuka deificada funda de iPhone (negra/transparente/blanca)",
+      "Asuka déifiée coque iPhone (noire/transparente/blanche)"
+    ],
+    "gal3": [
+      "獸神化明日香插圖IC證件套（黑／灰／白，正背面）",
+      "獸神化明日香插圖IC證件套（黑／灰／白，正背面）",
+      "兽神化明日香插图IC证件套（黑／灰／白，正背面）",
+      "Beast-deified Asuka IC pass case (black/grey/white, front and back)",
+      "獣神化アスカ ICパスケース（ブラック／グレー／ホワイト、表裏）",
+      "수신화 아스카 IC 패스 케이스(블랙/그레이/화이트, 앞뒤)",
+      "Asuka deificada tarjetero IC (negro/gris/blanco, anverso y reverso)",
+      "Asuka déifiée étui IC (noir/gris/blanc, recto et verso)"
+    ],
+    "gal4": [
+      "獸神化麗插圖T恤（10色）",
+      "獸神化麗插圖T恤（10色）",
+      "兽神化丽插图T恤（10色）",
+      "Beast-deified Rei T-shirt (10 colours)",
+      "獣神化レイ Tシャツ（10カラー）",
+      "수신화 레이 티셔츠(10컬러)",
+      "Rei deificada camiseta (10 colores)",
+      "Rei déifiée T-shirt (10 couleurs)"
+    ],
+    "gal5": [
+      "獸神化麗插圖iPhone殼（黑／透明／白）",
+      "獸神化麗插圖iPhone殼（黑／透明／白）",
+      "兽神化丽插图iPhone壳（黑／透明／白）",
+      "Beast-deified Rei iPhone case (black/clear/white)",
+      "獣神化レイ iPhoneケース（ブラック／クリア／ホワイト）",
+      "수신화 레이 iPhone 케이스(블랙/클리어/화이트)",
+      "Rei deificada funda de iPhone (negra/transparente/blanca)",
+      "Rei déifiée coque iPhone (noire/transparente/blanche)"
+    ],
+    "gal6": [
+      "獸神化麗插圖IC證件套（黑／灰／白，正背面）",
+      "獸神化麗插圖IC證件套（黑／灰／白，正背面）",
+      "兽神化丽插图IC证件套（黑／灰／白，正背面）",
+      "Beast-deified Rei IC pass case (black/grey/white, front and back)",
+      "獣神化レイ ICパスケース（ブラック／グレー／ホワイト、表裏）",
+      "수신화 레이 IC 패스 케이스(블랙/그레이/화이트, 앞뒤)",
+      "Rei deificada tarjetero IC (negro/gris/blanco, anverso y reverso)",
+      "Rei déifiée étui IC (noir/gris/blanc, recto et verso)"
+    ],
+    "gal7": [
+      "獸神化真嗣插圖T恤（10色）",
+      "獸神化真嗣插圖T恤（10色）",
+      "兽神化真嗣插图T恤（10色）",
+      "Beast-deified Shinji T-shirt (10 colours)",
+      "獣神化シンジ Tシャツ（10カラー）",
+      "수신화 신지 티셔츠(10컬러)",
+      "Shinji deificado camiseta (10 colores)",
+      "Shinji déifié T-shirt (10 couleurs)"
+    ],
+    "gal8": [
+      "獸神化真嗣插圖iPhone殼（黑／透明／白）",
+      "獸神化真嗣插圖iPhone殼（黑／透明／白）",
+      "兽神化真嗣插图iPhone壳（黑／透明／白）",
+      "Beast-deified Shinji iPhone case (black/clear/white)",
+      "獣神化シンジ iPhoneケース（ブラック／クリア／ホワイト）",
+      "수신화 신지 iPhone 케이스(블랙/클리어/화이트)",
+      "Shinji deificado funda de iPhone (negra/transparente/blanca)",
+      "Shinji déifié coque iPhone (noire/transparente/blanche)"
+    ],
+    "gal9": [
+      "獸神化真嗣插圖IC證件套（黑／灰／白，正背面）",
+      "獸神化真嗣插圖IC證件套（黑／灰／白，正背面）",
+      "兽神化真嗣插图IC证件套（黑／灰／白，正背面）",
+      "Beast-deified Shinji IC pass case (black/grey/white, front and back)",
+      "獣神化シンジ ICパスケース（ブラック／グレー／ホワイト、表裏）",
+      "수신화 신지 IC 패스 케이스(블랙/그레이/화이트, 앞뒤)",
+      "Shinji deificado tarjetero IC (negro/gris/blanco, anverso y reverso)",
+      "Shinji déifié étui IC (noir/gris/blanc, recto et verso)"
+    ],
+    "gal10": [
+      "獸神化真嗣＆薰插圖T恤（10色）",
+      "獸神化真嗣＆薰插圖T恤（10色）",
+      "兽神化真嗣＆薰插图T恤（10色）",
+      "Beast-deified Shinji & Kaworu T-shirt (10 colours)",
+      "獣神化シンジ＆カヲル Tシャツ（10カラー）",
+      "수신화 신지&카오루 티셔츠(10컬러)",
+      "Shinji & Kaworu deificados camiseta (10 colores)",
+      "Shinji & Kaworu déifiés T-shirt (10 couleurs)"
+    ],
+    "gal11": [
+      "獸神化真嗣＆薰插圖iPhone殼（黑／透明／白）",
+      "獸神化真嗣＆薰插圖iPhone殼（黑／透明／白）",
+      "兽神化真嗣＆薰插图iPhone壳（黑／透明／白）",
+      "Beast-deified Shinji & Kaworu iPhone case (black/clear/white)",
+      "獣神化シンジ＆カヲル iPhoneケース（ブラック／クリア／ホワイト）",
+      "수신화 신지&카오루 iPhone 케이스(블랙/클리어/화이트)",
+      "Shinji & Kaworu deificados funda de iPhone (negra/transparente/blanca)",
+      "Shinji & Kaworu déifiés coque iPhone (noire/transparente/blanche)"
+    ],
+    "gal12": [
+      "獸神化真嗣＆薰插圖IC證件套（黑／灰／白，正背面）",
+      "獸神化真嗣＆薰插圖IC證件套（黑／灰／白，正背面）",
+      "兽神化真嗣＆薰插图IC证件套（黑／灰／白，正背面）",
+      "Beast-deified Shinji & Kaworu IC pass case (black/grey/white, front and back)",
+      "獣神化シンジ＆カヲル ICパスケース（ブラック／グレー／ホワイト、表裏）",
+      "수신화 신지&카오루 IC 패스 케이스(블랙/그레이/화이트, 앞뒤)",
+      "Shinji & Kaworu deificados tarjetero IC (negro/gris/blanco, anverso y reverso)",
+      "Shinji & Kaworu déifiés étui IC (noir/gris/blanc, recto et verso)"
+    ],
+    "gal13": [
+      "進化後美里插圖T恤（10色）",
+      "進化後美里插圖T恤（10色）",
+      "进化后美里插图T恤（10色）",
+      "Evolved Misato T-shirt (10 colours)",
+      "進化後ミサト Tシャツ（10カラー）",
+      "진화 후 미사토 티셔츠(10컬러)",
+      "Misato evolucionada camiseta (10 colores)",
+      "Misato évoluée T-shirt (10 couleurs)"
+    ],
+    "gal14": [
+      "進化後美里插圖iPhone殼（黑／透明／白）",
+      "進化後美里插圖iPhone殼（黑／透明／白）",
+      "进化后美里插图iPhone壳（黑／透明／白）",
+      "Evolved Misato iPhone case (black/clear/white)",
+      "進化後ミサト iPhoneケース（ブラック／クリア／ホワイト）",
+      "진화 후 미사토 iPhone 케이스(블랙/클리어/화이트)",
+      "Misato evolucionada funda de iPhone (negra/transparente/blanca)",
+      "Misato évoluée coque iPhone (noire/transparente/blanche)"
+    ],
+    "gal15": [
+      "進化後美里插圖IC證件套（黑／灰／白，正背面）",
+      "進化後美里插圖IC證件套（黑／灰／白，正背面）",
+      "进化后美里插图IC证件套（黑／灰／白，正背面）",
+      "Evolved Misato IC pass case (black/grey/white, front and back)",
+      "進化後ミサト ICパスケース（ブラック／グレー／ホワイト、表裏）",
+      "진화 후 미사토 IC 패스 케이스(블랙/그레이/화이트, 앞뒤)",
+      "Misato evolucionada tarjetero IC (negro/gris/blanco, anverso y reverso)",
+      "Misato évoluée étui IC (noir/gris/blanc, recto et verso)"
+    ]
+  },
+  "related": [
+    "eva-3300",
+    "collab:gm21"
   ],
-  "full": [
-   "<h4>概要</h4><p>配合《怪物彈珠》聯動第3彈，EVA CUSTOM 限期發售獸神化真嗣、明日香、麗及進化後美里插圖商品。</p><h4>詳情</h4><p>T 恤、iPhone 殼及 IC 證件套全尺寸、全顏色供應，售至11月6日中午。池袋 EVANGELION STORE TOKYO-01 與澀谷 XFLAG STORE SHIBUYA 集齊兩店印章可獲非賣品朗基努斯槍造型旋轉鑰匙扣；兩店亦售部分限定商品，澀谷店另售第1、2彈插圖聯動商品。</p>",
-   "<h4>概要</h4><p>配合《怪物彈珠》聯動第3彈，EVA CUSTOM 限期發售獸神化真嗣、明日香、麗同進化後美里插圖商品。</p><h4>詳情</h4><p>T 恤、iPhone 殼同 IC 證件套全尺寸、全顏色供應，售至11月6日中午。池袋 EVANGELION STORE TOKYO-01 同澀谷 XFLAG STORE SHIBUYA 集齊兩店印章可獲非賣品朗基努斯槍造型旋轉鑰匙扣；兩店亦售部分限定商品，澀谷店另售第1、2彈插圖聯動商品。</p>",
-   "<h4>概要</h4><p>配合《怪物弹珠》联动第3弹，EVA CUSTOM 限期发售兽神化真嗣、明日香、丽及进化后美里插图商品。</p><h4>详情</h4><p>T 恤、iPhone 壳及 IC 证件套全尺寸、全颜色供应，售至11月6日中午。池袋 EVANGELION STORE TOKYO-01 与涩谷 XFLAG STORE SHIBUYA 集齐两店印章可获非卖品朗基努斯枪造型旋转钥匙扣；两店亦售部分限定商品，涩谷店另售第1、2弹插图联动商品。</p>",
-   "<h4>Overview</h4><p>For Monster Strike Collab Vol. 3, EVA CUSTOM sells limited goods with Beast-Deified Shinji, Asuka and Rei plus evolved Misato art.</p><h4>Details</h4><p>T-shirts, iPhone cases and IC pass cases come in all sizes and colours until noon on 6 November. Collecting stamps at Ikebukuro's EVANGELION STORE TOKYO-01 and Shibuya's XFLAG STORE SHIBUYA earns a not-for-sale Spear of Longinus spin keyholder; both shops stock some limited items, and Shibuya also sells Vol. 1–2 art goods.</p>",
-   "<h4>概要</h4><p>モンストコラボ第3弾を記念し、EVA CUSTOMで獣神化したシンジ・アスカ・レイと進化後ミサトのイラスト商品を期間限定販売する。</p><h4>詳細</h4><p>Tシャツ、iPhoneケース、ICパスケースを全サイズ・全カラーで11月6日正午まで販売。池袋EVANGELION STORE TOKYO-01と渋谷XFLAG STORE SHIBUYAのスタンプを集めると非売品のロンギヌスの槍スピンキーホルダーがもらえる。両店では限定商品の一部も購入でき、渋谷店では第1・2弾イラストのグッズも販売。</p>",
-   "<h4>개요</h4><p>몬스트 콜라보 제3탄을 기념해 EVA CUSTOM에서 수신화한 신지·아스카·레이와 진화 후 미사토 일러스트 상품을 기간 한정 판매한다.</p><h4>상세</h4><p>티셔츠, iPhone 케이스, IC 패스케이스를 전 사이즈·전 컬러로 11월 6일 정오까지 판매한다. 이케부쿠로 EVANGELION STORE TOKYO-01과 시부야 XFLAG STORE SHIBUYA의 스탬프를 모으면 비매품 롱기누스의 창 스핀 키홀더를 받을 수 있다. 두 매장에서는 한정 상품 일부도 구매할 수 있고 시부야점에서는 제1·2탄 일러스트 상품도 판매한다.</p>",
-   "<h4>Resumen</h4><p>Por la colaboración vol. 3 con Monster Strike, EVA CUSTOM vende artículos limitados con Shinji, Asuka y Rei deificados y Misato evolucionada.</p><h4>Detalles</h4><p>Camisetas, fundas de iPhone y tarjeteros IC en todas las tallas y colores hasta el mediodía del 6 de noviembre. Reunir los sellos de EVANGELION STORE TOKYO-01 en Ikebukuro y XFLAG STORE SHIBUYA da un llavero giratorio de la Lanza de Longinus no a la venta; ambas tiendas tienen algunos artículos limitados y Shibuya también vende artículos de los vols. 1–2.</p>",
-   "<h4>Aperçu</h4><p>Pour la collaboration vol. 3 avec Monster Strike, EVA CUSTOM vend des articles limités de Shinji, Asuka et Rei déifiés et de Misato évoluée.</p><h4>Détails</h4><p>T-shirts, coques iPhone et porte-cartes IC en toutes tailles et couleurs jusqu'au 6 novembre midi. Réunir les tampons d'EVANGELION STORE TOKYO-01 à Ikebukuro et de XFLAG STORE SHIBUYA offre un porte-clés rotatif Lance de Longinus hors commerce; les deux boutiques ont certains articles limités et Shibuya vend aussi les articles des vols. 1–2.</p>"
+  "images": [
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9e07b9a3bf0bfe65beb4593f3cb4fbd4.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f503ec1284a92d5f4bb1f2a86842cb1c.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09458761cfa4e181a8584262b115fde8.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e58e83477c8213928435d21ba97de2da.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3a6b2b55591c0e6a0bae54357de1b7a.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7db445245880551ceb3c3d170145ec8e.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8e178a2272da316871b855db707e63a1.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e1201c0c862d292b0793db88a81cfdc1.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-78f7535a8cb472cf0ff1d6ca018e1e30.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8962d5d32df78163e1ea038d046cf092.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb3299a160d4c4e70e9eb83e61b62f5e.webp",
+      "altKey": "gal11"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a3654ed0bc6ec1c8c7cafc3c8eb39a31.webp",
+      "altKey": "gal12"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f0744213b582e6814e3230a16cbe9e66.webp",
+      "altKey": "gal13"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c1c12f6a413725dcd072eec60074e5b0.webp",
+      "altKey": "gal14"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-ac5c9103cc420688e16630aeb325faac.webp",
+      "altKey": "gal15"
+    }
   ],
-  "d": [
-   "配合《怪物彈珠》聯動第3彈，EVA CUSTOM 限期發售獸神化真嗣、明日香、麗及進化後美里插圖商品。",
-   "配合《怪物彈珠》聯動第3彈，EVA CUSTOM 限期發售獸神化真嗣、明日香、麗同進化後美里插圖商品。",
-   "配合《怪物弹珠》联动第3弹，EVA CUSTOM 限期发售兽神化真嗣、明日香、丽及进化后美里插图商品。",
-   "For Monster Strike Collab Vol. 3, EVA CUSTOM sells limited goods with Beast-Deified Shinji, Asuka and Rei plus evolved Misato art.",
-   "モンストコラボ第3弾を記念し、EVA CUSTOMで獣神化したシンジ・アスカ・レイと進化後ミサトのイラスト商品を期間限定販売する。",
-   "몬스트 콜라보 제3탄을 기념해 EVA CUSTOM에서 수신화한 신지·아스카·레이와 진화 후 미사토 일러스트 상품을 기간 한정 판매한다.",
-   "Por la colaboración vol. 3 con Monster Strike, EVA CUSTOM vende artículos limitados con Shinji, Asuka y Rei deificados y Misato evolucionada.",
-   "Pour la collaboration vol. 3 avec Monster Strike, EVA CUSTOM vend des articles limités de Shinji, Asuka et Rei déifiés et de Misato évoluée."
-  ],
-  "p1": [
-   "日期／期間：2017-10-06",
-   "日期／期間：2017-10-06",
-   "日期／期间：2017-10-06",
-   "Date / Period：2017-10-06",
-   "日付・期間：2017-10-06",
-   "날짜·기간：2017-10-06",
-   "Fecha / periodo: 2017-10-06",
-   "Date / période: 2017-10-06"
-  ]
- }
+  "coverage": {
+    "sourceImages": 16,
+    "detailsChecked": true,
+    "imagesOmitted": "og:image is a resized version of body banner monst_mixi_info_bn.jpg; counted once."
+  },
+  "updatedAt": "2026-12-29"
 }

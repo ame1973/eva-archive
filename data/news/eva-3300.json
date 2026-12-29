@@ -1,87 +1,212 @@
 {
- "id": "eva-3300",
- "publishedAt": "2017-10-04",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/3300",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-10-04"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "《福音戰士》×《怪物彈珠》聯動第3彈10月6日中午限期開始 Evangelion × Monster Strike Collab Vol. 3 Starts at Noon on 6 October 【エヴァンゲリオン×モンスト】10月6日（金）正午より、期間限定でコラボ第3弾がスタート！コラボ第1弾のキャラクターの獣神化が可能に！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/3300",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2017 年 10 月 4 日",
-   "2017 年 10 月 4 日",
-   "2017 年 10 月 4 日",
-   "4 Oct 2017",
-   "2017年10月4日",
-   "2017년 10월 4일",
-   "4 oct 2017",
-   "4 oct. 2017"
+  "id": "eva-3300",
+  "publishedAt": "2017-10-04",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2017-10-06",
+    "end": "2017-10-16"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/3300",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-10-04"
+    },
+    {
+      "href": "https://www.monster-strike.com/news/20171004_1.html",
+      "label": "モンスターストライク公式サイト",
+      "publishedAt": "2017-10-04"
+    }
   ],
-  "t": [
-   "《福音戰士》×《怪物彈珠》聯動第3彈10月6日中午限期開始",
-   "《福音戰士》×《怪物彈珠》聯動第3彈10月6日中午限期開始",
-   "《福音战士》×《怪物弹珠》联动第3弹10月6日中午限期开始",
-   "Evangelion × Monster Strike Collab Vol. 3 Starts at Noon on 6 October",
-   "10月6日正午よりコラボ第3弾がスタート",
-   "『에반게리온』×『몬스터 스트라이크』 콜라보 제3탄 10월 6일 정오 시작",
-   "La 3.ª colaboración Evangelion × Monster Strike empieza el 6 de octubre al mediodía",
-   "La 3e collaboration Evangelion × Monster Strike débute le 6 octobre à midi"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "聯動第3彈10月6日中午開始，第1彈角色開放獸神化，葛城美里首度登場。",
-   "聯動第3彈10月6日中午開始，第1彈角色開放獸神化，葛城美里第一次登場。",
-   "联动第3弹10月6日中午开始，第1弹角色开放兽神化，葛城美里首度登场。",
-   "Collab Vol. 3 starts at noon on 6 October, unlocking Beast Deification for Vol. 1 characters and debuting Misato Katsuragi.",
-   "コラボ第3弾が10月6日正午にスタートし、第1弾キャラクターの獣神化が解禁、葛城ミサトが初登場する。",
-   "콜라보 제3탄이 10월 6일 정오 시작돼 제1탄 캐릭터의 수신화가 해금되고 카츠라기 미사토가 첫 등장한다.",
-   "La colaboración vol. 3 empieza el 6 de octubre al mediodía, desbloquea la deificación bestial de los personajes del vol. 1 y estrena a Misato Katsuragi.",
-   "La collaboration vol. 3 débute le 6 octobre à midi, débloque la déification bestiale des personnages du vol. 1 et fait débuter Misato Katsuragi."
+  "search": "エヴァンゲリオン×モンスト モンスターストライク 怪物彈珠 Monster Strike コラボ第3弾 獣神化 獸神化 覚醒 碇シンジ 魂の聯弾 紅焔 式波・アスカ 心融 綾波レイ 葛城ミサト AAAヴンダー XFLAG |cat.news",
+  "image": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-638c501b819a528fb37419c70b60c0b1.webp",
+  "link": "https://www.eva-info.jp/3300",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2017 年 10 月 4 日",
+      "2017 年 10 月 4 日",
+      "2017 年 10 月 4 日",
+      "4 Oct 2017",
+      "2017年10月4日",
+      "2017년 10월 4일",
+      "4 oct 2017",
+      "4 oct. 2017"
+    ],
+    "t": [
+      "《福音戰士》×《怪物彈珠》聯動第3彈10月6日中午限期開始",
+      "《福音戰士》×《怪物彈珠》聯動第3彈10月6日中午限期開始",
+      "《福音战士》×《怪物弹珠》联动第3弹10月6日中午限期开始",
+      "Evangelion × Monster Strike Collab Vol. 3 Starts at Noon on 6 October",
+      "10月6日正午よりコラボ第3弾がスタート",
+      "『에반게리온』×『몬스터 스트라이크』 콜라보 제3탄 10월 6일 정오 시작",
+      "La 3.ª colaboración Evangelion × Monster Strike empieza el 6 de octubre al mediodía",
+      "La 3e collaboration Evangelion × Monster Strike débute le 6 octobre à midi"
+    ],
+    "short": [
+      "聯動第3彈2017年10月6日中午開始，第1彈角色開放獸神化，葛城美里首度登場，扭蛋至10月13日、任務至10月16日。",
+      "聯動第3彈2017年10月6日中午開始，第1彈角色開放獸神化，葛城美里首度登場，扭蛋至10月13日、任務至10月16日。",
+      "联动第3弹2017年10月6日中午开始，第1弹角色开放兽神化，葛城美里首度登场，扭蛋至10月13日、任务至10月16日。",
+      "Collab vol. 3 began at noon on 6 October 2017, with vol. 1 characters able to beast-deify and Misato Katsuragi appearing for the first time; gacha to 13 October, quests to 16 October.",
+      "コラボ第3弾は2017年10月6日正午に開始。第1弾キャラクターの獣神化が解禁され、葛城ミサトが初登場。ガチャは10月13日、クエストは10月16日まで。",
+      "콜라보 제3탄은 2017년 10월 6일 정오 시작. 제1탄 캐릭터 수신화가 해금되고 카츠라기 미사토가 첫 등장. 가챠는 10월 13일, 퀘스트는 10월 16일까지.",
+      "La 3.ª colaboración empezó al mediodía del 6 de octubre de 2017, con deificación bestial de personajes del vol. 1 y primera aparición de Misato Katsuragi; gacha hasta el 13 y misiones hasta el 16 de octubre.",
+      "La 3e collaboration a débuté à midi le 6 octobre 2017, déification bestiale des personnages du vol. 1 et première apparition de Misato Katsuragi ; gacha jusqu'au 13 et quêtes jusqu'au 16 octobre."
+    ],
+    "full": [
+      "<h4>概要</h4><p>手機遊戲《怪物彈珠》（モンスターストライク，簡稱モンスト）與《福音戰士》聯動第3彈於2017年10月6日（星期五）12:00限期開始，2017年10月4日（星期三）公布。第1彈「真嗣＆初號機」「明日香＆2號機」「麗＆零號機」開放獸神化：真嗣可變成「覺醒 碇真嗣」或「魂之聯彈 渚薰＆碇真嗣」兩種，明日香為「紅焔 式波・明日香・蘭格雷」，麗為「心融 綾波麗」；獸神化後 Strike Shot 語音為本次聯動新錄。</p><h4>詳情</h4><p>扭蛋「エヴァンゲリオン」於2017年10月6日12:00至10月13日（星期五）11:59舉行，第1、2彈共10名角色回歸：明日香＆2號機（★5火）、真嗣＆初號機（★5水）、真理＆假設5號機（★4木）、麗＆零號機（★5光）、渚薰（★4闇）、真嗣×阿托斯（★4火）、麗×天草四郎（★5水）、真理×阿波羅X（★4木）、明日香×烏列爾（★5光）、薰×路西法（★5闇）。期間出現率上升並以 Luck 5 排出，上述3名獸神化角色出現率再上升；Special UP Day 由10月7日12:00起每日輪換真嗣、麗、明日香，10月12日12:00至13日11:59三種扭蛋同時超上升。10連扭蛋附送 Magic Stone 5個；★5排出時 HP／攻擊／速度加值全滿，★4為 HP 與攻擊各+50、速度+1.70。</p><h4>詳情</h4><p>特別任務「始まりの儀式」可取得火屬性★5「葛城美里」，進化合成後為★6「葛城美里＆AAA Wunder」；挑戰第1、2彈任務究極關卡時隊伍須含第1至3彈聯動角色至少1名，初次通關獎勵 Orb 5個。聯動任務於10月6日12:00至10月16日（星期一）11:59回歸（各任務時間不同）：第6使徒、13號機、第10使徒、第9使徒、拉×第6使徒、達文西×第10使徒、Death Arc×第9使徒；每任務全關卡初通關獎勵 Orb 1個，共最多7個，期間指定關卡分數獎勵點數有5倍 Special Bonus。</p><h4>相關資訊</h4><p>紀念活動「モンスト×エヴァの秋祭 プレゼントキャンペーン」於10月6日12:00至10月16日11:59舉行，完成「將葛城美里進化並升至等級極」任務可下載手機及電腦壁紙全5種，並抽「スポーツ＆食欲＆読書の秋！よくばりセット」全4款各3名、共12名；任務達成期限延至10月18日（星期三）23:59。XFLAG STORE 與 XFLAG STORE SHIBUYA 發售限定商品（圖示透明文件套裝、面巾）及咖啡餐單（明日香＆2號機漢堡、麗＆零號機窩夫聖代），澀谷店店內廣播改為葛城美里配音版本，並與 EVANGELION STORE TOKYO-01 合辦集章換限定贈品活動。</p>",
+      "<h4>概要</h4><p>手機遊戲《怪物彈珠》（モンスターストライク，簡稱モンスト）與《福音戰士》聯動第3彈於2017年10月6日（星期五）12:00限期開始，2017年10月4日（星期三）公布。第1彈「真嗣＆初號機」「明日香＆2號機」「麗＆零號機」開放獸神化：真嗣可變成「覺醒 碇真嗣」或「魂之聯彈 渚薰＆碇真嗣」兩種，明日香為「紅焔 式波・明日香・蘭格雷」，麗為「心融 綾波麗」；獸神化後 Strike Shot 語音為本次聯動新錄。</p><h4>詳情</h4><p>扭蛋「エヴァンゲリオン」於2017年10月6日12:00至10月13日（星期五）11:59舉行，第1、2彈共10名角色回歸：明日香＆2號機（★5火）、真嗣＆初號機（★5水）、真理＆假設5號機（★4木）、麗＆零號機（★5光）、渚薰（★4闇）、真嗣×阿托斯（★4火）、麗×天草四郎（★5水）、真理×阿波羅X（★4木）、明日香×烏列爾（★5光）、薰×路西法（★5闇）。期間出現率上升並以 Luck 5 排出，上述3名獸神化角色出現率再上升；Special UP Day 由10月7日12:00起每日輪換真嗣、麗、明日香，10月12日12:00至13日11:59三種扭蛋同時超上升。10連扭蛋附送 Magic Stone 5個；★5排出時 HP／攻擊／速度加值全滿，★4為 HP 與攻擊各+50、速度+1.70。</p><h4>詳情</h4><p>特別任務「始まりの儀式」可取得火屬性★5「葛城美里」，進化合成後為★6「葛城美里＆AAA Wunder」；挑戰第1、2彈任務究極關卡時隊伍須含第1至3彈聯動角色至少1名，初次通關獎勵 Orb 5個。聯動任務於10月6日12:00至10月16日（星期一）11:59回歸（各任務時間不同）：第6使徒、13號機、第10使徒、第9使徒、拉×第6使徒、達文西×第10使徒、Death Arc×第9使徒；每任務全關卡初通關獎勵 Orb 1個，共最多7個，期間指定關卡分數獎勵點數有5倍 Special Bonus。</p><h4>相關資訊</h4><p>紀念活動「モンスト×エヴァの秋祭 プレゼントキャンペーン」於10月6日12:00至10月16日11:59舉行，完成「將葛城美里進化並升至等級極」任務可下載手機及電腦壁紙全5種，並抽「スポーツ＆食欲＆読書の秋！よくばりセット」全4款各3名、共12名；任務達成期限延至10月18日（星期三）23:59。XFLAG STORE 與 XFLAG STORE SHIBUYA 發售限定商品（圖示透明文件套裝、面巾）及咖啡餐單（明日香＆2號機漢堡、麗＆零號機窩夫聖代），澀谷店店內廣播改為葛城美里配音版本，並與 EVANGELION STORE TOKYO-01 合辦集章換限定贈品活動。</p>",
+      "<h4>概要</h4><p>手机游戏《怪物弹珠》（モンスターストライク，简称モンスト）与《福音战士》联动第3弹于2017年10月6日（星期五）12:00限期开始，2017年10月4日（星期三）公布。第1弹“真嗣＆初号机”“明日香＆2号机”“丽＆零号机”开放兽神化：真嗣可变成“觉醒 碇真嗣”或“魂之联弹 渚薰＆碇真嗣”两种，明日香为“红焔 式波・明日香・兰格雷”，丽为“心融 绫波丽”；兽神化后 Strike Shot 语音为本次联动新录。</p><h4>详情</h4><p>扭蛋“エヴァンゲリオン”于2017年10月6日12:00至10月13日（星期五）11:59举行，第1、2弹共10名角色回归：明日香＆2号机（★5火）、真嗣＆初号机（★5水）、真理＆假设5号机（★4木）、丽＆零号机（★5光）、渚薰（★4暗）、真嗣×阿托斯（★4火）、丽×天草四郎（★5水）、真理×阿波罗X（★4木）、明日香×乌列尔（★5光）、薰×路西法（★5暗）。期间出现率上升并以 Luck 5 排出，上述3名兽神化角色出现率再上升；Special UP Day 由10月7日12:00起每日轮换真嗣、丽、明日香，10月12日12:00至13日11:59三种扭蛋同时超上升。10连扭蛋附送 Magic Stone 5个；★5排出时 HP／攻击／速度加值全满，★4为 HP 与攻击各+50、速度+1.70。</p><h4>详情</h4><p>特别任务“始まりの仪式”可取得火属性★5“葛城美里”，进化合成后为★6“葛城美里＆AAA Wunder”；挑战第1、2弹任务究极关卡时队伍须含第1至3弹联动角色至少1名，初次通关奖励 Orb 5个。联动任务于10月6日12:00至10月16日（星期一）11:59回归（各任务时间不同）：第6使徒、13号机、第10使徒、第9使徒、拉×第6使徒、达文西×第10使徒、Death Arc×第9使徒；每任务全关卡初通关奖励 Orb 1个，共最多7个，期间指定关卡分数奖励点数有5倍 Special Bonus。</p><h4>相关信息</h4><p>纪念活动“モンスト×エヴァの秋祭 プレゼントキャンペーン”于10月6日12:00至10月16日11:59举行，完成“将葛城美里进化并升至等级极”任务可下载手机及电脑壁纸全5种，并抽“スポーツ＆食欲＆読书の秋！よくばりセット”全4款各3名、共12名；任务达成期限延至10月18日（星期三）23:59。XFLAG STORE 与 XFLAG STORE SHIBUYA 发售限定商品（图示透明文件套装、面巾）及咖啡餐单（明日香＆2号机汉堡、丽＆零号机窝夫圣代），涩谷店店内广播改为葛城美里配音版本，并与 EVANGELION STORE TOKYO-01 合办集章换限定赠品活动。</p>",
+      "<h4>Overview</h4><p>The Monster Strike smartphone game Evangelion collab vol. 3 began for a limited time at 12:00 on Friday 6 October 2017, announced on Wednesday 4 October. Vol. 1 Shinji & Unit-01, Asuka & Unit-02 and Rei & Unit-00 could beast-deify: Shinji into Awakened Shinji Ikari or Soul Duet Kaworu Nagisa & Shinji Ikari, Asuka into Crimson Flame Asuka Shikinami Langley and Rei into Heart-Melting Rei Ayanami; their beast-deified Strike Shot voices were newly recorded for this collab.</p><h4>Details</h4><p>The Evangelion gacha ran 12:00 on 6 October to 11:59 on Friday 13 October 2017, with ten vol. 1 and 2 characters returning: Asuka & Unit-02 (5-star fire), Shinji & Unit-01 (5-star water), Mari & Provisional Unit-05 (4-star wood), Rei & Unit-00 (5-star light), Kaworu Nagisa (4-star dark), Shinji × Athos (4-star fire), Rei × Amakusa Shiro (5-star water), Mari × Apollo X (4-star wood), Asuka × Uriel (5-star light) and Kaworu × Lucifer (5-star dark). Rates were raised at Luck 5, with the three beast-deifying characters raised further; Special UP Days rotated Shinji, Rei and Asuka daily from 12:00 on 7 October, with all three super-raised 12:00 on 12 October to 11:59 on 13 October. A 10-pull included 5 Magic Stones; 5-stars came with max HP/attack/speed plus values, 4-stars with +50 HP and attack and +1.70 speed.</p><h4>Details</h4><p>The special quest Hajimari no Gishiki awarded fire 5-star Misato Katsuragi, evolving to 6-star Misato Katsuragi & AAA Wunder; challenging vol. 1 and 2 ultimate stages required at least one vol. 1–3 collab character in the party, with 5 Orbs as first-clear reward. Collab quests returned 12:00 on 6 October to 11:59 on Monday 16 October (times varied by quest): 6th Angel, Unit-13, 10th Angel, 9th Angel, Ra × 6th Angel, Da Vinci × 10th Angel and Death Arc × 9th Angel; first-clearing all stages of each quest gave 1 Orb, up to 7 total, and specified stages gave a 5x score-reward Special Bonus.</p><h4>Related</h4><p>The Monster Strike × Eva Autumn Festival present campaign ran 12:00 on 6 October to 11:59 on 16 October: evolving Misato and raising her to max level unlocked five smartphone and PC wallpapers and entry to win the Sports, Appetite and Reading Autumn Yoku Bari Set, four designs, three winners each, twelve total; mission completion was accepted until 23:59 on Wednesday 18 October. XFLAG STORE and XFLAG STORE SHIBUYA sold limited goods (clear file set and face towel pictured) and café items (Asuka & Unit-02 burger, Rei & Unit-00 waffle sundae), the Shibuya store announcements were voiced by Misato, and a stamp rally with EVANGELION STORE TOKYO-01 awarded a limited novelty.</p>",
+      "<h4>概要</h4><p>スマホアプリ『モンスターストライク』とのコラボ第3弾は2017年10月6日（金）12:00より期間限定で開催され、10月4日（水）に発表された。第1弾の「シンジ＆初号機」「アスカ＆2号機」「レイ＆零号機」の獣神化が解禁され、シンジは「覚醒 碇シンジ」と「魂の聯弾 渚カヲル＆碇シンジ」の2通り、アスカは「紅焔 式波・アスカ・ラングレー」、レイは「心融 綾波レイ」へ獣神化。獣神化後のストライクショット音声は今回のための録り下ろしだった。</p><h4>詳細</h4><p>ガチャ「エヴァンゲリオン」は2017年10月6日12:00〜10月13日（金）11:59に開催され、第1弾・第2弾の10体が再登場した：アスカ＆2号機（★5火）、シンジ＆初号機（★5水）、マリ＆仮設5号機（★4木）、レイ＆零号機（★5光）、渚カヲル（★4闇）、シンジ×アトス（★4火）、レイ×天草四郎（★5水）、マリ×アポロX（★4木）、アスカ×ウリエル（★5光）、カヲル×ルシファー（★5闇）。期間中は出現確率UP・ラック5で排出され、上記3体はさらに確率UP。スペシャルUPデーは10月7日12:00からシンジ、レイ、アスカを日替わりで設定し、10月12日12:00〜13日11:59は3種類同時に対象となった。10連ガチャにはマジックストーン5個が付き、★5はHP・攻撃・スピードの＋値MAX、★4はHP・攻撃＋50、スピード＋1.70で排出された。</p><h4>詳細</h4><p>特別クエスト「始まりの儀式」では火属性★5「葛城ミサト」が入手でき、進化合成後は★6「葛城ミサト＆AAAヴンダー」となった。第1弾・第2弾クエストの究極ステージ挑戦時に第1〜3弾コラボキャラを1体以上編成する必要があり、初クリア報酬はオーブ5個。コラボクエストは10月6日12:00〜10月16日（月）11:59に再登場した（各クエストで日時は異なる）：第6使徒、13号機、第10使徒、第9使徒、ラー×第6使徒、ダ・ヴィンチ×第10使徒、デスアーク×第9使徒。各クエスト全ステージ初クリアでオーブ1個、最大7個、対象ステージではスコア報酬ポイント5倍のスペシャルボーナスがあった。</p><h4>関連情報</h4><p>「モンスト×エヴァの秋祭 プレゼントキャンペーン」は10月6日12:00〜10月16日11:59に開催され、「葛城ミサトを進化＆レベル極にしよう」達成でスマホ・PC用壁紙全5種が入手でき、「スポーツ＆食欲＆読書の秋！よくばりセット」全4デザイン各3名、合計12名の抽選に応募できた。ミッション達成は10月18日（水）23:59まで可能だった。XFLAG STOREとXFLAG STORE SHIBUYAでは限定グッズ（クリアファイルセット、フェイスタオルを画像で紹介）とカフェメニュー（アスカ＆2号機バーガー、レイ＆零号機ワッフルサンデー）を販売し、渋谷店の店内アナウンスは葛城ミサト仕様、EVANGELION STORE TOKYO-01とのスタンプラリーも開催された。</p>",
+      "<h4>개요</h4><p>스마트폰 게임 『몬스터 스트라이크』 에반게리온 콜라보 제3탄은 2017년 10월 6일(금) 12:00부터 기간 한정 개최됐고 10월 4일(수) 발표됐다. 제1탄 신지&초호기, 아스카&2호기, 레이&영호기의 수신화가 해금돼 신지는 '각성 이카리 신지'와 '혼의 연탄 나기사 카오루&이카리 신지' 두 가지, 아스카는 '홍염 시키나미 아스카 랑그레이', 레이는 '심융 아야나미 레이'로 수신화했다. 수신화 후 스트라이크 샷 음성은 이번 콜라보용 신규 녹음이었다.</p><h4>상세</h4><p>가챠 '에반게리온'은 2017년 10월 6일 12:00~10월 13일(금) 11:59 개최돼 제1·2탄 10체가 재등장했다: 아스카&2호기(★5 화), 신지&초호기(★5 수), 마리&가설 5호기(★4 목), 레이&영호기(★5 광), 나기사 카오루(★4 암), 신지×아토스(★4 화), 레이×아마쿠사 시로(★5 수), 마리×아폴로 X(★4 목), 아스카×우리엘(★5 광), 카오루×루시퍼(★5 암). 기간 중 출현 확률 UP·럭 5 배출, 위 3체는 확률 추가 UP. 스페셜 UP 데이는 10월 7일 12:00부터 신지·레이·아스카를 매일 교체했고 10월 12일 12:00~13일 11:59에는 세 종류 동시 대상이었다. 10연 가챠에는 매직 스톤 5개가 붙었고 ★5는 HP·공격·스피드 +값 MAX, ★4는 HP·공격 +50, 스피드 +1.70으로 배출됐다.</p><h4>상세</h4><p>특별 퀘스트 '시작의 의식'에서는 화속성 ★5 카츠라기 미사토를 얻어 진화 합성 후 ★6 카츠라기 미사토&AAA 분더가 됐다. 제1·2탄 퀘스트 궁극 스테이지 도전 시 제1~3탄 콜라보 캐릭터 1체 이상 편성이 필요했고 첫 클리어 보상은 오브 5개. 콜라보 퀘스트는 10월 6일 12:00~10월 16일(월) 11:59 재등장했다(퀘스트별 시간 상이): 제6사도, 13호기, 제10사도, 제9사도, 라×제6사도, 다빈치×제10사도, 데스아크×제9사도. 각 퀘스트 전 스테이지 첫 클리어 시 오브 1개, 최대 7개, 대상 스테이지는 스코어 보상 포인트 5배 스페셜 보너스가 있었다.</p><h4>관련 정보</h4><p>'몬스트×에바 가을 축제 프레젠트 캠페인'은 10월 6일 12:00~10월 16일 11:59 개최돼 미사토 진화·레벨 극 미션 달성 시 스마트폰·PC 벽지 전 5종을 얻고 '스포츠&식욕&독서의 가을! 욕심 세트' 전 4디자인 각 3명, 합계 12명 추첨에 응모할 수 있었다. 미션 달성은 10월 18일(수) 23:59까지 가능했다. XFLAG STORE와 XFLAG STORE SHIBUYA에서는 한정 상품(클리어 파일 세트, 페이스 타월 사진)과 카페 메뉴(아스카&2호기 버거, 레이&영호기 와플 선데)를 팔았고 시부야점 안내 방송은 미사토 버전, EVANGELION STORE TOKYO-01과 스탬프 랠리도 열렸다.</p>",
+      "<h4>Resumen</h4><p>La 3.ª colaboración de Evangelion con el juego Monster Strike empezó por tiempo limitado a las 12:00 del viernes 6 de octubre de 2017, anunciada el miércoles 4 de octubre. Shinji & Unidad-01, Asuka & Unidad-02 y Rei & Unidad-00 del vol. 1 pudieron deificarse: Shinji en Shinji Ikari Despertado o Dúo del Alma Kaworu Nagisa & Shinji Ikari, Asuka en Asuka Shikinami Langley Llama Carmesí y Rei en Rei Ayanami Corazón Fundido; sus voces de Strike Shot fueron grabadas nuevas para esta colaboración.</p><h4>Detalles</h4><p>El gacha Evangelion se celebró de las 12:00 del 6 de octubre a las 11:59 del viernes 13 de octubre de 2017, con diez personajes de los vols. 1 y 2: Asuka & Unidad-02 (5 estrellas fuego), Shinji & Unidad-01 (5 agua), Mari & Unidad-05 Provisional (4 madera), Rei & Unidad-00 (5 luz), Kaworu Nagisa (4 oscuridad), Shinji × Athos (4 fuego), Rei × Amakusa Shiro (5 agua), Mari × Apollo X (4 madera), Asuka × Uriel (5 luz) y Kaworu × Lucifer (5 oscuridad). Probabilidades aumentadas con Luck 5 y más para los tres deificables; los Special UP Days rotaban Shinji, Rei y Asuka desde las 12:00 del 7 de octubre, con los tres supermejorados del 12 a las 12:00 al 13 a las 11:59. La tirada de 10 incluía 5 Magic Stones; los 5 estrellas salían con plus de PS/ataque/velocidad al máximo y los 4 con +50 PS y ataque y +1,70 velocidad.</p><h4>Detalles</h4><p>La misión especial Hajimari no Gishiki daba a Misato Katsuragi 5 estrellas fuego, que evolucionaba a Misato Katsuragi & AAA Wunder 6 estrellas; desafiar las fases definitivas de los vols. 1 y 2 requería al menos un personaje de los vols. 1–3 en el equipo, con 5 Orbs por primera compleción. Las misiones volvieron de las 12:00 del 6 a las 11:59 del lunes 16 de octubre (horarios variables): 6.º Ángel, Unidad-13, 10.º Ángel, 9.º Ángel, Ra × 6.º Ángel, Da Vinci × 10.º Ángel y Death Arc × 9.º Ángel; completar todas las fases de cada misión daba 1 Orb, hasta 7, y fases especificadas daban Special Bonus de puntos x5.</p><h4>Relacionado</h4><p>La campaña de regalos Festival de Otoño Monster Strike × Eva se celebró de las 12:00 del 6 a las 11:59 del 16 de octubre: evolucionar a Misato y subirla al nivel máximo desbloqueaba cinco fondos para móvil y PC y participación para ganar el set Otoño de Deporte, Apetito y Lectura, cuatro diseños, tres ganadores cada uno, doce en total; la misión se aceptaba hasta las 23:59 del miércoles 18 de octubre. XFLAG STORE y XFLAG STORE SHIBUYA vendían artículos limitados (set de carpetas transparentes y toalla facial en imagen) y menú de café (hamburguesa Asuka & Unidad-02, sundae de gofre Rei & Unidad-00), los anuncios de Shibuya eran con voz de Misato y hubo ruta de sellos con EVANGELION STORE TOKYO-01.</p>",
+      "<h4>Aperçu</h4><p>La 3e collaboration Evangelion du jeu Monster Strike a débuté en durée limitée à 12h00 le vendredi 6 octobre 2017, annoncée le mercredi 4 octobre. Shinji & Unité-01, Asuka & Unité-02 et Rei & Unité-00 du vol. 1 pouvaient se déifier : Shinji en Shinji Ikari Éveillé ou Duo d'Âme Kaworu Nagisa & Shinji Ikari, Asuka en Asuka Shikinami Langley Flamme Cramoisie et Rei en Rei Ayanami Cœur Fondu ; leurs voix de Strike Shot étaient nouvellement enregistrées pour cette collaboration.</p><h4>Détails</h4><p>Le gacha Evangelion s'est tenu de 12h00 le 6 octobre à 11h59 le vendredi 13 octobre 2017, avec dix personnages des vol. 1 et 2 : Asuka & Unité-02 (5 étoiles feu), Shinji & Unité-01 (5 eau), Mari & Unité-05 Provisoire (4 bois), Rei & Unité-00 (5 lumière), Kaworu Nagisa (4 ténèbres), Shinji × Athos (4 feu), Rei × Amakusa Shiro (5 eau), Mari × Apollo X (4 bois), Asuka × Uriel (5 lumière) et Kaworu × Lucifer (5 ténèbres). Taux augmentés à Luck 5, davantage pour les trois déifiables ; les Special UP Days alternaient Shinji, Rei et Asuka dès 12h00 le 7 octobre, les trois super-augmentés du 12 à 12h00 au 13 à 11h59. Le tirage de 10 incluait 5 Magic Stones ; les 5 étoiles sortaient avec bonus PV/attaque/vitesse au maximum, les 4 avec +50 PV et attaque et +1,70 vitesse.</p><h4>Détails</h4><p>La quête spéciale Hajimari no Gishiki donnait Misato Katsuragi 5 étoiles feu, évoluant en Misato Katsuragi & AAA Wunder 6 étoiles ; défier les étapes ultimes des vol. 1 et 2 exigeait au moins un personnage des vol. 1–3 dans l'équipe, avec 5 Orbs en première complétion. Les quêtes sont revenues de 12h00 le 6 à 11h59 le lundi 16 octobre (horaires variables) : 6e Ange, Unité-13, 10e Ange, 9e Ange, Ra × 6e Ange, Da Vinci × 10e Ange et Death Arc × 9e Ange ; terminer toutes les étapes de chaque quête donnait 1 Orb, jusqu'à 7, et des étapes spécifiées donnaient un Special Bonus de points x5.</p><h4>Liens</h4><p>La campagne cadeaux Festival d'Automne Monster Strike × Eva s'est tenue de 12h00 le 6 à 11h59 le 16 octobre : faire évoluer Misato et la monter au niveau maximum débloquait cinq fonds d'écran smartphone et PC et la participation au set Automne Sport, Appétit et Lecture, quatre designs, trois gagnants chacun, douze au total ; la mission était acceptée jusqu'à 23h59 le mercredi 18 octobre. XFLAG STORE et XFLAG STORE SHIBUYA vendaient des articles limités (set de pochettes transparentes et serviette visage en image) et un menu café (burger Asuka & Unité-02, sundae gaufre Rei & Unité-00), les annonces de Shibuya étaient en voix de Misato et un rallye de tampons avec EVANGELION STORE TOKYO-01 offrait un cadeau limité.</p>"
+    ],
+    "d": [
+      "聯動第3彈2017年10月6日中午開始，第1彈角色開放獸神化，葛城美里首度登場，扭蛋至10月13日、任務至10月16日。",
+      "聯動第3彈2017年10月6日中午開始，第1彈角色開放獸神化，葛城美里首度登場，扭蛋至10月13日、任務至10月16日。",
+      "联动第3弹2017年10月6日中午开始，第1弹角色开放兽神化，葛城美里首度登场，扭蛋至10月13日、任务至10月16日。",
+      "Collab vol. 3 began at noon on 6 October 2017, with vol. 1 characters able to beast-deify and Misato Katsuragi appearing for the first time; gacha to 13 October, quests to 16 October.",
+      "コラボ第3弾は2017年10月6日正午に開始。第1弾キャラクターの獣神化が解禁され、葛城ミサトが初登場。ガチャは10月13日、クエストは10月16日まで。",
+      "콜라보 제3탄은 2017년 10월 6일 정오 시작. 제1탄 캐릭터 수신화가 해금되고 카츠라기 미사토가 첫 등장. 가챠는 10월 13일, 퀘스트는 10월 16일까지.",
+      "La 3.ª colaboración empezó al mediodía del 6 de octubre de 2017, con deificación bestial de personajes del vol. 1 y primera aparición de Misato Katsuragi; gacha hasta el 13 y misiones hasta el 16 de octubre.",
+      "La 3e collaboration a débuté à midi le 6 octobre 2017, déification bestiale des personnages du vol. 1 et première apparition de Misato Katsuragi ; gacha jusqu'au 13 et quêtes jusqu'au 16 octobre."
+    ],
+    "p1": [
+      "扭蛋：10月6日12:00至10月13日11:59；任務至10月16日11:59",
+      "扭蛋：10月6日12:00至10月13日11:59；任務至10月16日11:59",
+      "扭蛋：10月6日12:00至10月13日11:59；任务至10月16日11:59",
+      "Gacha: 6 Oct 12:00–13 Oct 11:59; quests to 16 Oct 11:59",
+      "ガチャ：10月6日12:00〜10月13日11:59；クエストは10月16日11:59まで",
+      "가챠: 10월 6일 12:00~10월 13일 11:59; 퀘스트 10월 16일 11:59까지",
+      "Gacha: 6 oct 12:00–13 oct 11:59; misiones hasta 16 oct 11:59",
+      "Gacha : 6 oct. 12h00–13 oct. 11h59 ; quêtes jusqu'au 16 oct. 11h59"
+    ],
+    "p2": [
+      "獸神化開放；葛城美里首度登場",
+      "獸神化開放；葛城美里首度登場",
+      "兽神化开放；葛城美里首度登场",
+      "Beast deification unlocked; Misato Katsuragi debuts",
+      "獣神化解禁；葛城ミサト初登場",
+      "수신화 해금; 카츠라기 미사토 첫 등장",
+      "Deificación bestial desbloqueada; debut de Misato Katsuragi",
+      "Déification bestiale débloquée ; début de Misato Katsuragi"
+    ],
+    "gal1": [
+      "覺醒 碇真嗣獸神化插圖",
+      "覺醒 碇真嗣獸神化插圖",
+      "觉醒 碇真嗣兽神化插图",
+      "Awakened Shinji Ikari beast-deified art",
+      "覚醒 碇シンジ獣神化イラスト",
+      "각성 이카리 신지 수신화 일러스트",
+      "Arte de Shinji Ikari Despertado deificado",
+      "Illustration Shinji Ikari Éveillé déifié"
+    ],
+    "gal2": [
+      "魂之聯彈 渚薰＆碇真嗣獸神化插圖",
+      "魂之聯彈 渚薰＆碇真嗣獸神化插圖",
+      "魂之联弹 渚薰＆碇真嗣兽神化插图",
+      "Soul Duet Kaworu Nagisa & Shinji Ikari beast-deified art",
+      "魂の聯弾 渚カヲル＆碇シンジ獣神化イラスト",
+      "혼의 연탄 나기사 카오루&이카리 신지 수신화 일러스트",
+      "Arte Dúo del Alma Kaworu Nagisa & Shinji Ikari deificados",
+      "Illustration Duo d'Âme Kaworu Nagisa & Shinji Ikari déifiés"
+    ],
+    "gal3": [
+      "紅焔 式波・明日香・蘭格雷獸神化插圖",
+      "紅焔 式波・明日香・蘭格雷獸神化插圖",
+      "红焔 式波・明日香・兰格雷兽神化插图",
+      "Crimson Flame Asuka Shikinami Langley beast-deified art",
+      "紅焔 式波・アスカ・ラングレー獣神化イラスト",
+      "홍염 시키나미 아스카 랑그레이 수신화 일러스트",
+      "Arte Asuka Shikinami Langley Llama Carmesí deificada",
+      "Illustration Asuka Shikinami Langley Flamme Cramoisie déifiée"
+    ],
+    "gal4": [
+      "心融 綾波麗獸神化插圖",
+      "心融 綾波麗獸神化插圖",
+      "心融 绫波丽兽神化插图",
+      "Heart-Melting Rei Ayanami beast-deified art",
+      "心融 綾波レイ獣神化イラスト",
+      "심융 아야나미 레이 수신화 일러스트",
+      "Arte Rei Ayanami Corazón Fundido deificada",
+      "Illustration Rei Ayanami Cœur Fondu déifiée"
+    ],
+    "gal5": [
+      "葛城美里＆AAA Wunder 插圖",
+      "葛城美里＆AAA Wunder 插圖",
+      "葛城美里＆AAA Wunder 插图",
+      "Misato Katsuragi & AAA Wunder art",
+      "葛城ミサト＆AAAヴンダーイラスト",
+      "카츠라기 미사토&AAA 분더 일러스트",
+      "Arte Misato Katsuragi & AAA Wunder",
+      "Illustration Misato Katsuragi & AAA Wunder"
+    ],
+    "gal6": [
+      "XFLAG 限定商品：透明文件套裝與面巾",
+      "XFLAG 限定商品：透明文件套裝與面巾",
+      "XFLAG 限定商品：透明文件套装与面巾",
+      "XFLAG limited goods: clear file set and face towel",
+      "XFLAG限定グッズ：クリアファイルセットとフェイスタオル",
+      "XFLAG 한정 상품: 클리어 파일 세트와 페이스 타월",
+      "Artículos limitados XFLAG: set de carpetas transparentes y toalla facial",
+      "Articles limités XFLAG : set de pochettes transparentes et serviette visage"
+    ],
+    "gal7": [
+      "咖啡餐單：明日香＆2號機漢堡、麗＆零號機窩夫聖代",
+      "咖啡餐單：明日香＆2號機漢堡、麗＆零號機窩夫聖代",
+      "咖啡餐单：明日香＆2号机汉堡、丽＆零号机窝夫圣代",
+      "Café menu: Asuka & Unit-02 burger, Rei & Unit-00 waffle sundae",
+      "カフェメニュー：アスカ＆2号機バーガー、レイ＆零号機ワッフルサンデー",
+      "카페 메뉴: 아스카&2호기 버거, 레이&영호기 와플 선데",
+      "Menú café: hamburguesa Asuka & Unidad-02, sundae de gofre Rei & Unidad-00",
+      "Menu café : burger Asuka & Unité-02, sundae gaufre Rei & Unité-00"
+    ]
+  },
+  "related": [
+    "eva-3274",
+    "eva-3315",
+    "monster-strike-evangelion-vol3-taiwan-20171204",
+    "collab:gm21"
   ],
-  "full": [
-   "<h4>概要</h4><p>聯動第3彈10月6日中午開始，第1彈角色開放獸神化，葛城美里首度登場。</p><h4>詳情</h4><p>扭蛋至10月13日11:59，活動任務至10月16日11:59；特別任務可取得「葛城美里＆AAA Wunder」。XFLAG STORE 與澀谷店售限定商品及咖啡餐單，澀谷店廣播改為美里配音版本，並與 EVANGELION STORE TOKYO-01 合辦集章換限定贈品活動。</p>",
-   "<h4>概要</h4><p>聯動第3彈10月6日中午開始，第1彈角色開放獸神化，葛城美里第一次登場。</p><h4>詳情</h4><p>扭蛋至10月13日11:59，活動任務至10月16日11:59；特別任務可以攞「葛城美里＆AAA Wunder」。XFLAG STORE 同澀谷店售限定商品同咖啡餐單，澀谷店廣播改為美里配音版本，並同 EVANGELION STORE TOKYO-01 合辦集章換限定贈品活動。</p>",
-   "<h4>概要</h4><p>联动第3弹10月6日中午开始，第1弹角色开放兽神化，葛城美里首度登场。</p><h4>详情</h4><p>扭蛋至10月13日11:59，活动任务至10月16日11:59；特别任务可取得“葛城美里＆AAA Wunder”。XFLAG STORE 与涩谷店售限定商品及咖啡菜单，涩谷店广播改为美里配音版本，并与 EVANGELION STORE TOKYO-01 合办集章换限定赠品活动。</p>",
-   "<h4>Overview</h4><p>Collab Vol. 3 starts at noon on 6 October, unlocking Beast Deification for Vol. 1 characters and debuting Misato Katsuragi.</p><h4>Details</h4><p>Gacha runs to 11:59 on 13 October and event quests to 11:59 on 16 October; a special quest awards Misato Katsuragi & AAA Wunder. XFLAG STORE and Shibuya sell limited goods and café items, Shibuya announcements switch to Misato's voice, and a stamp rally with EVANGELION STORE TOKYO-01 offers a limited novelty.</p>",
-   "<h4>概要</h4><p>コラボ第3弾が10月6日正午にスタートし、第1弾キャラクターの獣神化が解禁、葛城ミサトが初登場する。</p><h4>詳細</h4><p>ガチャは10月13日11:59まで、イベントクエストは10月16日11:59まで。特別クエストで「葛城ミサト&AAAヴンダー」が入手できる。XFLAG STOREと渋谷店では限定グッズとカフェメニューを販売し、渋谷店のアナウンスはミサト仕様に。EVANGELION STORE TOKYO-01とのスタンプラリーで限定ノベルティももらえる。</p>",
-   "<h4>개요</h4><p>콜라보 제3탄이 10월 6일 정오 시작돼 제1탄 캐릭터의 수신화가 해금되고 카츠라기 미사토가 첫 등장한다.</p><h4>상세</h4><p>가챠는 10월 13일 11:59까지, 이벤트 퀘스트는 10월 16일 11:59까지. 특별 퀘스트로 '카츠라기 미사토＆AAA 분더'를 얻을 수 있다. XFLAG STORE와 시부야점에서는 한정 상품과 카페 메뉴를 판매하고 시부야점 안내 방송은 미사토 사양으로 바뀐다. EVANGELION STORE TOKYO-01과의 스탬프 랠리로 한정 노벨티도 받을 수 있다.</p>",
-   "<h4>Resumen</h4><p>La colaboración vol. 3 empieza el 6 de octubre al mediodía, desbloquea la deificación bestial de los personajes del vol. 1 y estrena a Misato Katsuragi.</p><h4>Detalles</h4><p>El gacha dura hasta las 11:59 del 13 de octubre y las misiones hasta las 11:59 del 16; una misión especial da a Misato Katsuragi y el AAA Wunder. XFLAG STORE y Shibuya venden artículos limitados y menú de café, los anuncios de Shibuya pasan a la voz de Misato y una ruta de sellos con EVANGELION STORE TOKYO-01 ofrece un obsequio limitado.</p>",
-   "<h4>Aperçu</h4><p>La collaboration vol. 3 débute le 6 octobre à midi, débloque la déification bestiale des personnages du vol. 1 et fait débuter Misato Katsuragi.</p><h4>Détails</h4><p>Le gacha dure jusqu'au 13 octobre 11 h 59 et les quêtes jusqu'au 16 octobre 11 h 59; une quête spéciale donne Misato Katsuragi et l'AAA Wunder. XFLAG STORE et Shibuya vendent articles limités et menu de café, les annonces de Shibuya passent à la voix de Misato, et un rallye de tampons avec EVANGELION STORE TOKYO-01 offre un cadeau limité.</p>"
+  "images": [
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-87f6c167d21d1c95b0af6beff96b1f89.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-174003c452c44bb65d0c29fbd7308d72.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bb04034c3d773ee80c53015ce5093169.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d75e112fb5e4ef236b8d9b25b112b611.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-38f7ae5e3630448e67af7d21c5027f88.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0363ce9826bf8a21be03afcc2353c453.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bb55ae777863e2619567d25279bbbe90.webp",
+      "altKey": "gal7"
+    }
   ],
-  "d": [
-   "聯動第3彈10月6日中午開始，第1彈角色開放獸神化，葛城美里首度登場。",
-   "聯動第3彈10月6日中午開始，第1彈角色開放獸神化，葛城美里第一次登場。",
-   "联动第3弹10月6日中午开始，第1弹角色开放兽神化，葛城美里首度登场。",
-   "Collab Vol. 3 starts at noon on 6 October, unlocking Beast Deification for Vol. 1 characters and debuting Misato Katsuragi.",
-   "コラボ第3弾が10月6日正午にスタートし、第1弾キャラクターの獣神化が解禁、葛城ミサトが初登場する。",
-   "콜라보 제3탄이 10월 6일 정오 시작돼 제1탄 캐릭터의 수신화가 해금되고 카츠라기 미사토가 첫 등장한다.",
-   "La colaboración vol. 3 empieza el 6 de octubre al mediodía, desbloquea la deificación bestial de los personajes del vol. 1 y estrena a Misato Katsuragi.",
-   "La collaboration vol. 3 débute le 6 octobre à midi, débloque la déification bestiale des personnages du vol. 1 et fait débuter Misato Katsuragi."
-  ],
-  "p1": [
-   "日期／期間：2017-10-04",
-   "日期／期間：2017-10-04",
-   "日期／期间：2017-10-04",
-   "Date / Period：2017-10-04",
-   "日付・期間：2017-10-04",
-   "날짜·기간：2017-10-04",
-   "Fecha / periodo: 2017-10-04",
-   "Date / période: 2017-10-04"
-  ]
- },
- "related": [
-  "monster-strike-evangelion-vol3-taiwan-20171204",
-  "collab:gm21"
- ]
+  "coverage": {
+    "sourceImages": 8,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-29"
 }

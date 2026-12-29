@@ -1,83 +1,127 @@
 {
- "id": "eva-3489",
- "publishedAt": "2017-11-24",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/3489",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-11-24"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "池袋 EVA STORE 12月1日起舉行珠寶展銷 Ikebukuro EVA STORE Jewellery Fair from 1 December 池袋エヴァストア、12月1日よりジュエリーフェア開催|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/3489",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2017 年 11 月 24 日",
-   "2017 年 11 月 24 日",
-   "2017 年 11 月 24 日",
-   "24 Nov 2017",
-   "2017年11月24日",
-   "2017년 11월 24일",
-   "24 nov 2017",
-   "24 nov. 2017"
+  "id": "eva-3489",
+  "publishedAt": "2017-11-24",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2017-12-01",
+    "end": "2017-12-25"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/3489",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-11-24"
+    }
   ],
-  "t": [
-   "池袋 EVA STORE 12月1日起舉行珠寶展銷",
-   "池袋 EVA STORE 12月1日起舉行珠寶展銷",
-   "池袋 EVA STORE 12月1日起举行珠宝展销",
-   "Ikebukuro EVA STORE Jewellery Fair from 1 December",
-   "池袋エヴァストア、12月1日よりジュエリーフェア開催",
-   "이케부쿠로 에바스토어, 12월 1일부터 주얼리 페어 개최",
-   "Feria de joyería de EVA STORE Ikebukuro desde el 1 de diciembre",
-   "Foire de bijouterie d'EVA STORE Ikebukuro dès le 1er décembre"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE TOKYO-01 12月舉行珠寶展銷，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定優惠。",
-   "EVANGELION STORE TOKYO-01 12月舉行珠寶展銷，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品同限定優惠。",
-   "EVANGELION STORE TOKYO-01 12月举行珠宝展销，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定优惠。",
-   "EVANGELION STORE TOKYO-01 holds a December jewellery fair with new items and limited offers from E-No,Products, THE KISS, U-TREASURE and Kobo Hanakarakusa.",
-   "EVANGELION STORE TOKYO-01で12月にジュエリーフェアが開催され、E-No,Products、THE KISS、U-TREASURE、工房花唐草から新商品や限定企画が予定された。",
-   "EVANGELION STORE TOKYO-01에서 12월 주얼리 페어가 열리며 E-No,Products, THE KISS, U-TREASURE, 공방 하나카라쿠사에서 신상품과 한정 기획이 예정됐다.",
-   "EVANGELION STORE TOKYO-01 celebra en diciembre una feria de joyería con novedades y ofertas limitadas de E-No,Products, THE KISS, U-TREASURE y Kobo Hanakarakusa.",
-   "EVANGELION STORE TOKYO-01 tient en décembre une foire de bijouterie avec nouveautés et offres limitées d'E-No,Products, THE KISS, U-TREASURE et Kobo Hanakarakusa."
+  "search": "ジュエリーフェア 2017 EVANGELION STORE TOKYO-01 E-No,Products THE KISS U-TREASURE 工房花唐草 ロンギヌスの槍 |cat.news",
+  "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fa9b35a8e8a63622596077ad76f9784b.webp",
+  "link": "https://www.eva-info.jp/3489",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2017 年 11 月 24 日",
+      "2017 年 11 月 24 日",
+      "2017 年 11 月 24 日",
+      "24 Nov 2017",
+      "2017年11月24日",
+      "2017년 11월 24일",
+      "24 nov 2017",
+      "24 nov. 2017"
+    ],
+    "t": [
+      "池袋 EVA STORE 12月1日起舉行珠寶展銷",
+      "池袋 EVA STORE 12月1日起舉行珠寶展銷",
+      "池袋 EVA STORE 12月1日起举行珠宝展销",
+      "Ikebukuro EVA STORE Jewellery Fair from 1 December",
+      "池袋エヴァストア、12月1日よりジュエリーフェア開催",
+      "이케부쿠로 에바스토어, 12월 1일부터 주얼리 페어 개최",
+      "Feria de joyería de EVA STORE Ikebukuro desde el 1 de diciembre",
+      "Foire de bijouterie d'EVA STORE Ikebukuro dès le 1er décembre"
+    ],
+    "short": [
+      "EVANGELION STORE TOKYO-01 2017年12月1至25日舉行珠寶展銷，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定優惠。",
+      "EVANGELION STORE TOKYO-01 2017年12月1至25日舉行珠寶展銷，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定優惠。",
+      "EVANGELION STORE TOKYO-01 2017年12月1至25日举行珠宝展销，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定优惠。",
+      "EVANGELION STORE TOKYO-01 held a jewellery fair 1-25 December 2017, with E-No,Products, THE KISS, U-TREASURE and Kobo Hanakarakusa new items and limited offers.",
+      "EVANGELION STORE TOKYO-01で2017年12月1〜25日ジュエリーフェア、E-No,Products・THE KISS・U-TREASURE・工房花唐草の新商品と限定特典。",
+      "EVANGELION STORE TOKYO-01에서 2017년 12월 1~25일 주얼리 페어, E-No,Products·THE KISS·U-TREASURE·공방 하나카라쿠사 신상품·한정 혜택.",
+      "EVANGELION STORE TOKYO-01 celebró feria de joyería 1-25 diciembre 2017, con novedades y ofertas de E-No,Products, THE KISS, U-TREASURE y Kobo Hanakarakusa.",
+      "EVANGELION STORE TOKYO-01 a tenu une foire de bijouterie 1er-25 décembre 2017, nouveautés et offres E-No,Products, THE KISS, U-TREASURE et Kobo Hanakarakusa."
+    ],
+    "full": [
+      "<h4>概要</h4><p>6週年紀念展銷舉行中的 EVANGELION STORE TOKYO-01 於2017年11月24日（星期五）公布12月珠寶展銷，展銷期為12月1日（星期五）至12月25日（星期一，圖示），「E-No,Products」「THE KISS」「U-TREASURE by K.UNO」「工房花唐草」各品牌推出新商品，並計劃以聖誕限定購物袋交付等。</p><h4>詳情</h4><p>E-No,Products：展銷期間購買該品牌商品者先到先得獲原創購物袋；新商品朗基努斯槍尼龍手鏈（SS至L碼，圖示紅繩配銀色槍形扣）5,000日圓＋稅，預定11月下旬發售。工房花唐草：展銷期間成對購買戒指者免費刻字（由訂購至交付約5週），購買該品牌商品者先到先得以限定包裝交付；K10朗基努斯槍迷你頸鏈（圖示細鏈配槍形吊墜）26,000日圓＋稅，發售中。THE KISS：展銷期間購買該品牌商品者先到先得獲贈品，期間內亦預定發售新商品，其後12月7日推出的翻新頸鏈見<a href=\"/news/evangelion-the-kiss-new-necklaces-renewed-2010-vol-1-designs/\">THE KISS 新頸鏈</a>。U-TREASURE by K.UNO：詳情決定後於店舖社交媒體等公布，其後12月4日起的 DIY 體驗見<a href=\"/news/diy-evangelion-jewellery-in-tokyo-and-nagoya-from-4-december/\">東京、名古屋 DIY 珠寶</a>。</p><h4>詳情</h4><p>圖片為示意，實際商品可能看起來不同；特典與商品數量有限，售完請諒；規格內容可能未預告變更。</p>",
+      "<h4>概要</h4><p>6週年紀念展銷舉行中的 EVANGELION STORE TOKYO-01 於2017年11月24日（星期五）公布12月珠寶展銷，展銷期為12月1日（星期五）至12月25日（星期一，圖示），「E-No,Products」「THE KISS」「U-TREASURE by K.UNO」「工房花唐草」各品牌推出新商品，並計劃以聖誕限定購物袋交付等。</p><h4>詳情</h4><p>E-No,Products：展銷期間購買該品牌商品者先到先得獲原創購物袋；新商品朗基努斯槍尼龍手鏈（SS至L碼，圖示紅繩配銀色槍形扣）5,000日圓＋稅，預定11月下旬發售。工房花唐草：展銷期間成對購買戒指者免費刻字（由訂購至交付約5週），購買該品牌商品者先到先得以限定包裝交付；K10朗基努斯槍迷你頸鏈（圖示細鏈配槍形吊墜）26,000日圓＋稅，發售中。THE KISS：展銷期間購買該品牌商品者先到先得獲贈品，期間內亦預定發售新商品，其後12月7日推出的翻新頸鏈見<a href=\"/news/evangelion-the-kiss-new-necklaces-renewed-2010-vol-1-designs/\">THE KISS 新頸鏈</a>。U-TREASURE by K.UNO：詳情決定後於店舖社交媒體等公布，其後12月4日起的 DIY 體驗見<a href=\"/news/diy-evangelion-jewellery-in-tokyo-and-nagoya-from-4-december/\">東京、名古屋 DIY 珠寶</a>。</p><h4>詳情</h4><p>圖片為示意，實際商品可能看起來不同；特典與商品數量有限，售完請諒；規格內容可能未預告變更。</p>",
+      "<h4>概要</h4><p>6周年纪念展销举行中的 EVANGELION STORE TOKYO-01 于2017年11月24日（星期五）公布12月珠宝展销，展销期为12月1日（星期五）至12月25日（星期一，图示），“E-No,Products”“THE KISS”“U-TREASURE by K.UNO”“工房花唐草”各品牌推出新商品，并计划以圣诞限定购物袋交付等。</p><h4>详情</h4><p>E-No,Products：展销期间购买该品牌商品者先到先得获原创购物袋；新商品朗基努斯枪尼龙手链（SS至L码，图示红绳配银色枪形扣）5,000日圆＋税，预定11月下旬发售。工房花唐草：展销期间成对购买戒指者免费刻字（由订购至交付约5周），购买该品牌商品者先到先得以限定包装交付；K10朗基努斯枪迷你颈链（图示细链配枪形吊坠）26,000日圆＋税，发售中。THE KISS：展销期间购买该品牌商品者先到先得获赠品，期间内亦预定发售新商品，其后12月7日推出的翻新颈链见<a href=\"/news/evangelion-the-kiss-new-necklaces-renewed-2010-vol-1-designs/\">THE KISS 新颈链</a>。U-TREASURE by K.UNO：详情决定后于店舖社交媒体等公布，其后12月4日起的 DIY 体验见<a href=\"/news/diy-evangelion-jewellery-in-tokyo-and-nagoya-from-4-december/\">东京、名古屋 DIY 珠宝</a>。</p><h4>详情</h4><p>图片为示意，实际商品可能看起来不同；特典与商品数量有限，售完请谅；规格内容可能未预告变更。</p>",
+      "<h4>Overview</h4><p>EVANGELION STORE TOKYO-01, then holding its 6th anniversary fair, announced on Friday 24 November 2017 a December jewellery fair from Friday 1 to Monday 25 December (shown in image), with E-No,Products, THE KISS, U-TREASURE by K.UNO and Kobo Hanakarakusa releasing new items and planned Christmas limited shopper bags.</p><h4>Details</h4><p>E-No,Products: first-come original shopper bag for buyers of the brand during the fair; new Spear of Longinus nylon bracelet (SS-L sizes, shown red cord with silver spear clasp) ¥5,000 plus tax, planned late November. Kobo Hanakarakusa: free engraving for pair ring buyers during the fair (about five weeks order to delivery), first-come limited wrapping for brand buyers; K10 Spear of Longinus mini necklace (shown fine chain with spear pendant) ¥26,000 plus tax, on sale. THE KISS: first-come novelty for brand buyers, new items planned during the period, later renewed necklaces on 7 December, see <a href=\"/news/evangelion-the-kiss-new-necklaces-renewed-2010-vol-1-designs/\">THE KISS new necklaces</a>. U-TREASURE by K.UNO: details to be posted on store social media when decided, later DIY from 4 December, see <a href=\"/news/diy-evangelion-jewellery-in-tokyo-and-nagoya-from-4-december/\">DIY jewellery Tokyo/Nagoya</a>.</p><h4>Details</h4><p>Images illustrative and actual products could look different; bonuses and goods limited; specifications could change without notice.</p>",
+      "<h4>概要</h4><p>6周年記念フェア開催中のEVANGELION STORE TOKYO-01は2017年11月24日（金）に12月ジュエリーフェアを発表し、期間は12月1日（金）〜12月25日（月、画像表示）、「E-No,Products」「THE KISS」「U-TREASURE by K.UNO」「工房花唐草」各ブランドの新商品発売やクリスマス限定ショッパーでのお渡し等が予定された。</p><h4>詳細</h4><p>E-No,Products：フェア期間中同ブランド商品購入者に先着でオリジナルショッパー、新商品ロンギヌスの槍ナイロンブレスレット（SS〜L、図示は赤紐に銀色槍型留め具）5,000円＋税、11月下旬発売予定。工房花唐草：期間中ペアで指輪購入者に無料刻印（注文からお渡しまで約5週間）、同ブランド購入者に先着で限定ラッピング、K10ロンギヌスの槍ミニネックレス（図示は細チェーンに槍型トップ）26,000円＋税で発売中。THE KISS：期間中同ブランド購入者に先着ノベルティ、期間中新商品も発売予定で、後日12月7日のリニューアルネックレスは<a href=\"/news/evangelion-the-kiss-new-necklaces-renewed-2010-vol-1-designs/\">THE KISS新作ネックレス</a>参照。U-TREASURE by K.UNO：詳細決定次第店舗SNS等で告知予定で、後日12月4日からのDIYは<a href=\"/news/diy-evangelion-jewellery-in-tokyo-and-nagoya-from-4-december/\">東京・名古屋DIYジュエリー</a>参照。</p><h4>詳細</h4><p>画像はイメージで実際と異なる場合があり、特典・商品数に限りがあり、仕様・内容は予告なく変更の場合があった。</p>",
+      "<h4>개요</h4><p>6주년 기념 페어 개최 중이던 EVANGELION STORE TOKYO-01은 2017년 11월 24일(금) 12월 주얼리 페어를 발표, 기간 12월 1일(금)~12월 25일(월, 이미지 표시), 「E-No,Products」「THE KISS」「U-TREASURE by K.UNO」「공방 하나카라쿠사」 각 브랜드 신상품과 크리스마스 한정 쇼핑백 제공 등이 예정됐다.</p><h4>상세</h4><p>E-No,Products: 페어 기간 해당 브랜드 구매자 선착순 오리지널 쇼핑백, 신상품 롱기누스의 창 나일론 팔찌(SS~L, 도안 빨간 끈·은색 창형 잠금) 5,000엔+세금, 11월 하순 발매 예정. 공방 하나카라쿠사: 기간 중 페어 반지 구매자 무료 각인(주문~인도 약 5주), 해당 브랜드 구매자 선착순 한정 포장, K10 롱기누스의 창 미니 목걸이(도안 가는 체인·창형 펜던트) 26,000엔+세금 발매 중. THE KISS: 기간 중 해당 브랜드 구매자 선착순 노벨티, 기간 중 신상품 예정, 후일 12월 7일 리뉴얼 목걸이는 <a href=\"/news/evangelion-the-kiss-new-necklaces-renewed-2010-vol-1-designs/\">THE KISS 신작 목걸이</a> 참조. U-TREASURE by K.UNO: 상세 결정 시 매장 SNS 등 공지 예정, 후일 12월 4일부터 DIY는 <a href=\"/news/diy-evangelion-jewellery-in-tokyo-and-nagoya-from-4-december/\">도쿄·나고야 DIY 주얼리</a> 참조.</p><h4>상세</h4><p>이미지는 예시로 실제와 다를 수 있고, 특전·상품 수량 한정, 사양·내용 예고 없이 변경 가능했다.</p>",
+      "<h4>Resumen</h4><p>EVANGELION STORE TOKYO-01, con feria 6.º aniversario en curso, anunció el viernes 24 de noviembre de 2017 feria de joyería de diciembre del viernes 1 al lunes 25 de diciembre (imagen), con E-No,Products, THE KISS, U-TREASURE by K.UNO y Kobo Hanakarakusa, novedades y bolsas navideñas limitadas previstas.</p><h4>Detalles</h4><p>E-No,Products: bolsa original por orden de llegada a compradores de la marca; pulsera nailon Lanza de Longinus (SS-L, cordón rojo cierre lanza plateado) 5.000 yenes más impuestos, prevista finales noviembre. Kobo Hanakarakusa: grabado gratis anillos en pareja (unas cinco semanas pedido-entrega), envoltorio limitado por orden de llegada; mini collar K10 Lanza de Longinus (cadena fina colgante lanza) 26.000 yenes más impuestos, en venta. THE KISS: novedad por orden de llegada, novedades previstas, collares renovados 7 diciembre, véase <a href=\"/news/evangelion-the-kiss-new-necklaces-renewed-2010-vol-1-designs/\">nuevos collares THE KISS</a>. U-TREASURE by K.UNO: detalles en redes tienda al decidirse, DIY desde 4 diciembre, véase <a href=\"/news/diy-evangelion-jewellery-in-tokyo-and-nagoya-from-4-december/\">joyería DIY Tokio/Nagoya</a>.</p><h4>Detalles</h4><p>Imágenes ilustrativas, bonos y productos limitados, especificaciones cambiables sin aviso.</p>",
+      "<h4>Aperçu</h4><p>EVANGELION STORE TOKYO-01, foire 6e anniversaire en cours, a annoncé le vendredi 24 novembre 2017 une foire de bijouterie de décembre du vendredi 1er au lundi 25 décembre (image), avec E-No,Products, THE KISS, U-TREASURE by K.UNO et Kobo Hanakarakusa, nouveautés et sacs Noël limités prévus.</p><h4>Détails</h4><p>E-No,Products : sac original premier arrivé aux acheteurs de la marque ; bracelet nylon Lance de Longinus (SS-L, cordon rouge fermoir lance argenté) 5 000 yens plus taxes, prévu fin novembre. Kobo Hanakarakusa : gravure gratuite bagues en duo (environ cinq semaines commande-livraison), emballage limité premier arrivé ; mini-collier K10 Lance de Longinus (chaîne fine pendentif lance) 26 000 yens plus taxes, en vente. THE KISS : cadeau premier arrivé, nouveautés prévues, colliers renouvelés 7 décembre, voir <a href=\"/news/evangelion-the-kiss-new-necklaces-renewed-2010-vol-1-designs/\">nouveaux colliers THE KISS</a>. U-TREASURE by K.UNO : détails réseaux boutique une fois décidés, DIY dès 4 décembre, voir <a href=\"/news/diy-evangelion-jewellery-in-tokyo-and-nagoya-from-4-december/\">bijoux DIY Tokyo/Nagoya</a>.</p><h4>Détails</h4><p>Images illustratives, bonus et produits limités, spécifications modifiables sans préavis.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE TOKYO-01 2017年12月1至25日舉行珠寶展銷，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定優惠。",
+      "EVANGELION STORE TOKYO-01 2017年12月1至25日舉行珠寶展銷，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定優惠。",
+      "EVANGELION STORE TOKYO-01 2017年12月1至25日举行珠宝展销，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定优惠。",
+      "EVANGELION STORE TOKYO-01 held a jewellery fair 1-25 December 2017, with E-No,Products, THE KISS, U-TREASURE and Kobo Hanakarakusa new items and limited offers.",
+      "EVANGELION STORE TOKYO-01で2017年12月1〜25日ジュエリーフェア、E-No,Products・THE KISS・U-TREASURE・工房花唐草の新商品と限定特典。",
+      "EVANGELION STORE TOKYO-01에서 2017년 12월 1~25일 주얼리 페어, E-No,Products·THE KISS·U-TREASURE·공방 하나카라쿠사 신상품·한정 혜택.",
+      "EVANGELION STORE TOKYO-01 celebró feria de joyería 1-25 diciembre 2017, con novedades y ofertas de E-No,Products, THE KISS, U-TREASURE y Kobo Hanakarakusa.",
+      "EVANGELION STORE TOKYO-01 a tenu une foire de bijouterie 1er-25 décembre 2017, nouveautés et offres E-No,Products, THE KISS, U-TREASURE et Kobo Hanakarakusa."
+    ],
+    "p1": [
+      "展銷期間：2017-12-01–12-25",
+      "展銷期間：2017-12-01–12-25",
+      "展销期间：2017-12-01–12-25",
+      "Fair period: 1-25 Dec 2017",
+      "フェア期間：2017年12月1〜25日",
+      "페어 기간: 2017년 12월 1~25일",
+      "Feria: 1-25 dic 2017",
+      "Foire : 1er-25 déc. 2017"
+    ],
+    "gal1": [
+      "朗基努斯槍尼龍手鏈紅繩款多角度",
+      "朗基努斯槍尼龍手鏈紅繩款多角度",
+      "朗基努斯枪尼龙手链红绳款多角度",
+      "Spear of Longinus nylon bracelet red cord, multiple views",
+      "ロンギヌスの槍ナイロンブレスレット赤紐、多角度",
+      "롱기누스의 창 나일론 팔찌 빨간 끈, 다각도",
+      "Pulsera nailon Lanza de Longinus cordón rojo, varias vistas",
+      "Bracelet nylon Lance de Longinus cordon rouge, vues multiples"
+    ],
+    "gal2": [
+      "K10朗基努斯槍迷你頸鏈配戴與特寫",
+      "K10朗基努斯槍迷你頸鏈配戴與特寫",
+      "K10朗基努斯枪迷你颈链配戴与特写",
+      "K10 Spear of Longinus mini necklace worn and close-up",
+      "K10ロンギヌスの槍ミニネックレス着用と特写",
+      "K10 롱기누스의 창 미니 목걸이 착용·클로즈업",
+      "Mini collar K10 Lanza de Longinus puesto y detalle",
+      "Mini-collier K10 Lance de Longinus porté et détail"
+    ]
+  },
+  "related": [
+    "collab:b210",
+    "collab:b207",
+    "eva-3551",
+    "eva-3525"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 12月舉行珠寶展銷，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定優惠。</p><h4>詳情</h4><p>E-No,Products 購買者先到先得原創購物袋，新品朗基努斯槍尼龍手鏈5,000日圓（未稅）11月下旬推出；工房花唐草情侶戒指免費刻字（約5週交貨）、限定包裝，K10 朗基努斯槍迷你頸鏈26,000日圓（未稅）發售中；THE KISS 購買者獲贈品並將推新品；U-TREASURE 詳情稍後於社交媒體公布。聖誕限定購物袋亦在計劃中。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 12月舉行珠寶展銷，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品同限定優惠。</p><h4>詳情</h4><p>E-No,Products 購買者先到先得原創購物袋，新品朗基努斯槍尼龍手鏈5,000日圓（未稅）11月下旬推出；工房花唐草情侶戒指免費刻字（約5週交貨）、限定包裝，K10 朗基努斯槍迷你頸鏈26,000日圓（未稅）發售中；THE KISS 購買者獲贈品並將推新品；U-TREASURE 詳情稍後喺社交媒體公布。聖誕限定購物袋亦在計劃中。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 12月举行珠宝展销，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定优惠。</p><h4>详情</h4><p>E-No,Products 购买者先到先得原创购物袋，新品朗基努斯枪尼龙手链5,000日圆（未税）11月下旬推出；工房花唐草情侣戒指免费刻字（约5周交货）、限定包装，K10 朗基努斯枪迷你项链26,000日圆（未税）发售中；THE KISS 购买者获赠品并将推新品；U-TREASURE 详情稍后于社交媒体公布。圣诞限定购物袋亦在计划中。</p>",
-   "<h4>Overview</h4><p>EVANGELION STORE TOKYO-01 holds a December jewellery fair with new items and limited offers from E-No,Products, THE KISS, U-TREASURE and Kobo Hanakarakusa.</p><h4>Details</h4><p>E-No,Products buyers get an original shopper while stocks last; its Spear of Longinus nylon bracelet, ¥5,000 before tax, arrives late November. Kobo Hanakarakusa offers free engraving on pair rings (about five weeks), limited wrapping, and its K10 Longinus mini necklace at ¥26,000 before tax. THE KISS gives novelties and plans new items; U-TREASURE details follow on social media. Christmas shoppers are also planned.</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01で12月にジュエリーフェアが開催され、E-No,Products、THE KISS、U-TREASURE、工房花唐草から新商品や限定企画が予定された。</p><h4>詳細</h4><p>E-No,Products購入者には先着でオリジナルショッパーを贈り、ロンギヌスの槍ナイロンブレスレット5,000円（税別）が11月下旬発売。工房花唐草はペアリング無料刻印（約5週間）と限定ラッピング、K10ロンギヌスの槍ミニネックレス26,000円（税別）発売中。THE KISSはノベルティと新商品、U-TREASUREは詳細をSNSで案内。クリスマス限定ショッパーも予定。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE TOKYO-01에서 12월 주얼리 페어가 열리며 E-No,Products, THE KISS, U-TREASURE, 공방 하나카라쿠사에서 신상품과 한정 기획이 예정됐다.</p><h4>상세</h4><p>E-No,Products 구매자에게는 선착순 오리지널 쇼퍼를 증정하고 롱기누스의 창 나일론 팔찌 5,000엔(세금 별도)이 11월 하순 발매. 공방 하나카라쿠사는 페어링 무료 각인(약 5주)과 한정 포장, K10 롱기누스의 창 미니 목걸이 26,000엔(세금 별도) 발매 중. THE KISS는 노벨티와 신상품, U-TREASURE는 상세를 SNS에서 안내. 크리스마스 한정 쇼퍼도 예정.</p>",
-   "<h4>Resumen</h4><p>EVANGELION STORE TOKYO-01 celebra en diciembre una feria de joyería con novedades y ofertas limitadas de E-No,Products, THE KISS, U-TREASURE y Kobo Hanakarakusa.</p><h4>Detalles</h4><p>Compradores de E-No,Products reciben bolsa original hasta agotar; su pulsera de nailon Lanza de Longinus, 5.000 yenes sin impuestos, llega a finales de noviembre. Kobo Hanakarakusa ofrece grabado gratis en anillos de pareja (unas cinco semanas), envoltorio limitado y su mini collar K10 Longinus a 26.000 yenes sin impuestos. THE KISS da obsequios y planea novedades; U-TREASURE anunciará detalles en redes. También se planean bolsas navideñas.</p>",
-   "<h4>Aperçu</h4><p>EVANGELION STORE TOKYO-01 tient en décembre une foire de bijouterie avec nouveautés et offres limitées d'E-No,Products, THE KISS, U-TREASURE et Kobo Hanakarakusa.</p><h4>Détails</h4><p>Les acheteurs E-No,Products reçoivent un sac original jusqu'à épuisement; son bracelet nylon Lance de Longinus, 5 000 yens hors taxe, arrive fin novembre. Kobo Hanakarakusa offre gravure gratuite sur bagues de couple (environ cinq semaines), emballage limité et son mini-collier K10 Longinus à 26 000 yens hors taxe. THE KISS donne des cadeaux et prépare des nouveautés; U-TREASURE annoncera sur les réseaux. Des sacs de Noël sont aussi prévus.</p>"
+  "images": [
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-62f5f34c3fb540662f8683c8def25c29.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d2afef9c1a8185b8e33a944a64c74dee.webp",
+      "altKey": "gal2"
+    }
   ],
-  "d": [
-   "EVANGELION STORE TOKYO-01 12月舉行珠寶展銷，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定優惠。",
-   "EVANGELION STORE TOKYO-01 12月舉行珠寶展銷，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品同限定優惠。",
-   "EVANGELION STORE TOKYO-01 12月举行珠宝展销，E-No,Products、THE KISS、U-TREASURE、工房花唐草推出新品及限定优惠。",
-   "EVANGELION STORE TOKYO-01 holds a December jewellery fair with new items and limited offers from E-No,Products, THE KISS, U-TREASURE and Kobo Hanakarakusa.",
-   "EVANGELION STORE TOKYO-01で12月にジュエリーフェアが開催され、E-No,Products、THE KISS、U-TREASURE、工房花唐草から新商品や限定企画が予定された。",
-   "EVANGELION STORE TOKYO-01에서 12월 주얼리 페어가 열리며 E-No,Products, THE KISS, U-TREASURE, 공방 하나카라쿠사에서 신상품과 한정 기획이 예정됐다.",
-   "EVANGELION STORE TOKYO-01 celebra en diciembre una feria de joyería con novedades y ofertas limitadas de E-No,Products, THE KISS, U-TREASURE y Kobo Hanakarakusa.",
-   "EVANGELION STORE TOKYO-01 tient en décembre une foire de bijouterie avec nouveautés et offres limitées d'E-No,Products, THE KISS, U-TREASURE et Kobo Hanakarakusa."
-  ],
-  "p1": [
-   "日期／期間：2017-11-24",
-   "日期／期間：2017-11-24",
-   "日期／期间：2017-11-24",
-   "Date / Period：2017-11-24",
-   "日付・期間：2017-11-24",
-   "날짜·기간：2017-11-24",
-   "Fecha / periodo: 2017-11-24",
-   "Date / période: 2017-11-24"
-  ]
- }
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-29"
 }

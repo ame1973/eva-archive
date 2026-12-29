@@ -1,83 +1,219 @@
 {
- "id": "eva-3282",
- "publishedAt": "2017-10-03",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/3282",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-10-03"
-  }
- ],
- "category": "food",
- "regions": [
-  "jp"
- ],
- "search": "「Michibiki×福音戰士×CoCo壱番屋」活動10月17日開始 Michibiki × Evangelion × CoCo Ichibanya Campaign Starts 17 October 「みちびき×エヴァンゲリオン×ココイチ」キャンペーン　10/17(火)からスタート！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/3282",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2017 年 10 月 3 日",
-   "2017 年 10 月 3 日",
-   "2017 年 10 月 3 日",
-   "3 Oct 2017",
-   "2017年10月3日",
-   "2017년 10월 3일",
-   "3 oct 2017",
-   "3 oct. 2017"
+  "id": "eva-3282",
+  "publishedAt": "2017-10-03",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2017-10-17",
+    "end": "2017-12-18"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/3282",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-10-03"
+    }
   ],
-  "t": [
-   "「Michibiki×福音戰士×CoCo壱番屋」活動10月17日開始",
-   "「Michibiki×福音戰士×CoCo壱番屋」活動10月17日開始",
-   "“Michibiki×福音战士×CoCo壱番屋”活动10月17日开始",
-   "Michibiki × Evangelion × CoCo Ichibanya Campaign Starts 17 October",
-   "「みちびき×エヴァンゲリオン×ココイチ」キャンペーン10月17日からスタート",
-   "『미치비키×에반게리온×코코이치』 캠페인 10월 17일 시작",
-   "La campaña Michibiki × Evangelion × CoCo Ichibanya empieza el 17 de octubre",
-   "La campagne Michibiki × Evangelion × CoCo Ichibanya débute le 17 octobre"
+  "category": "food",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "10月17日至12月18日，全國 CoCo壱番屋舉行「Michibiki×福音戰士×CoCo壱番屋」活動，可抽原創商品。",
-   "10月17日至12月18日，全國 CoCo壱番屋舉行「Michibiki×福音戰士×CoCo壱番屋」活動，可以抽原創商品。",
-   "10月17日至12月18日，全国 CoCo壱番屋举行“Michibiki×福音战士×CoCo壱番屋”活动，可抽原创商品。",
-   "From 17 October to 18 December, CoCo Ichibanya restaurants nationwide run the Michibiki × Evangelion × CoCo Ichibanya campaign with original-goods prizes.",
-   "10月17日～12月18日、全国のカレーハウスCoCo壱番屋で『みちびき×エヴァンゲリオン×ココイチ』キャンペーンが開催され、オリジナルグッズが当たる。",
-   "10월 17일~12월 18일 전국 카레하우스 CoCo 이치반야에서 『미치비키×에반게리온×코코이치』 캠페인이 열려 오리지널 상품을 받을 수 있다.",
-   "Del 17 de octubre al 18 de diciembre, los restaurantes CoCo Ichibanya de todo el país celebran la campaña Michibiki × Evangelion × CoCo Ichibanya con premios originales.",
-   "Du 17 octobre au 18 décembre, les restaurants CoCo Ichibanya du pays organisent la campagne Michibiki × Evangelion × CoCo Ichibanya avec des lots originaux."
+  "search": "みちびき Michibiki エヴァンゲリオン ココイチ CoCo壱番屋 CoCo Ichibanya キャンペーン CoCoICHIナビ アクリルスマホスタンド @m_e_c_2017 |cat.news",
+  "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5260496959564af23dca5926467b1fb7.webp",
+  "link": "https://www.eva-info.jp/3282",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2017 年 10 月 3 日",
+      "2017 年 10 月 3 日",
+      "2017 年 10 月 3 日",
+      "3 Oct 2017",
+      "2017年10月3日",
+      "2017년 10월 3일",
+      "3 oct 2017",
+      "3 oct. 2017"
+    ],
+    "t": [
+      "「Michibiki×福音戰士×CoCo壱番屋」活動10月17日開始",
+      "「Michibiki×福音戰士×CoCo壱番屋」活動10月17日開始",
+      "“Michibiki×福音战士×CoCo壱番屋”活动10月17日开始",
+      "Michibiki × Evangelion × CoCo Ichibanya Campaign Starts 17 October",
+      "「みちびき×エヴァンゲリオン×ココイチ」キャンペーン10月17日からスタート",
+      "『미치비키×에반게리온×코코이치』 캠페인 10월 17일 시작",
+      "La campaña Michibiki × Evangelion × CoCo Ichibanya empieza el 17 de octubre",
+      "La campagne Michibiki × Evangelion × CoCo Ichibanya débute le 17 octobre"
+    ],
+    "short": [
+      "2017年10月17日至12月18日，全國 CoCo壱番屋舉行「Michibiki×福音戰士×CoCo壱番屋」活動，消費滿900日圓可抽原創商品及換手機座。",
+      "2017年10月17日至12月18日，全國 CoCo壱番屋舉行「Michibiki×福音戰士×CoCo壱番屋」活動，消費滿900日圓可抽原創商品及換手機座。",
+      "2017年10月17日至12月18日，全国 CoCo壱番屋举行“Michibiki×福音战士×CoCo壱番屋”活动，消费满900日圆可抽原创商品及换手机座。",
+      "From 17 October to 18 December 2017, CoCo Ichibanya stores nationwide ran the Michibiki × Evangelion × CoCo Ichibanya campaign, with original-goods draws and a phone stand for ¥900-plus orders.",
+      "2017年10月17日〜12月18日、全国のカレーハウスCoCo壱番屋で「みちびき×エヴァンゲリオン×ココイチ」キャンペーンを開催。900円以上の注文でオリジナルグッズ抽選とスマホスタンド進呈があった。",
+      "2017년 10월 17일~12월 18일 전국 CoCo 이치반야에서 '미치비키×에반게리온×코코이치' 캠페인을 열어 900엔 이상 주문 시 오리지널 상품 추첨과 스마트폰 스탠드 증정이 있었다.",
+      "Del 17 de octubre al 18 de diciembre de 2017, CoCo Ichibanya en todo Japón celebró la campaña Michibiki × Evangelion × CoCo Ichibanya, con sorteo de artículos originales y soporte de móvil por pedidos de 900 yenes o más.",
+      "Du 17 octobre au 18 décembre 2017, les CoCo Ichibanya de tout le Japon ont mené la campagne Michibiki × Evangelion × CoCo Ichibanya, tirage d'articles originaux et support de téléphone dès 900 yens d'achat."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「みちびき（Michibiki）×福音戰士×CoCo壱番屋」活動於2017年10月17日（星期二）至12月18日（星期一）在全國 Curry House CoCo壱番屋舉行，部分店舖不參與，2017年10月3日（星期二）公布。</p><h4>詳情</h4><p>抽獎活動：期間內訂單合計900日圓（含稅）以上，可以收據應募抽 CoCo壱番屋原創商品，應募方法二選一——A：將收據貼在專用應募信封郵寄；B：以智能手機拍攝收據應募；專用信封各店派完即止。公布圖片所示獎品包括紫色外套、餐盤、流動電源、角色圖案布品、500日圓餐券（樣本）及5款亞克力立牌。</p><h4>相關資訊</h4><p>店頭活動：每人訂單合計900日圓（含稅）以上，結帳時以智能手機出示「店頭表示畫面」，即獲亞克力手機座1個，送完即止。專用應用程式「CoCoICHIナビ（CoCoICHI Navi）」亦於10月17日推出，以定位資訊導航到店可獲原創壁紙及優惠券，圖片示有1杯飲品優惠券等畫面。專用 Twitter 帳號 @m_e_c_2017 發布活動資訊，當時亦進行轉推活動。原活動網站於2026年12月29日檢查時回傳404，故不在此連結。</p>",
+      "<h4>概要</h4><p>「みちびき（Michibiki）×福音戰士×CoCo壱番屋」活動於2017年10月17日（星期二）至12月18日（星期一）在全國 Curry House CoCo壱番屋舉行，部分店舖不參與，2017年10月3日（星期二）公布。</p><h4>詳情</h4><p>抽獎活動：期間內訂單合計900日圓（含稅）以上，可以收據應募抽 CoCo壱番屋原創商品，應募方法二選一——A：將收據貼在專用應募信封郵寄；B：以智能手機拍攝收據應募；專用信封各店派完即止。公布圖片所示獎品包括紫色外套、餐盤、流動電源、角色圖案布品、500日圓餐券（樣本）及5款亞克力立牌。</p><h4>相關資訊</h4><p>店頭活動：每人訂單合計900日圓（含稅）以上，結帳時以智能手機出示「店頭表示畫面」，即獲亞克力手機座1個，送完即止。專用應用程式「CoCoICHIナビ（CoCoICHI Navi）」亦於10月17日推出，以定位資訊導航到店可獲原創壁紙及優惠券，圖片示有1杯飲品優惠券等畫面。專用 Twitter 帳號 @m_e_c_2017 發布活動資訊，當時亦進行轉推活動。原活動網站於2026年12月29日檢查時回傳404，故不在此連結。</p>",
+      "<h4>概要</h4><p>“みちびき（Michibiki）×福音战士×CoCo壱番屋”活动于2017年10月17日（星期二）至12月18日（星期一）在全国 Curry House CoCo壱番屋举行，部分店舖不参与，2017年10月3日（星期二）公布。</p><h4>详情</h4><p>抽奖活动：期间内订单合计900日圆（含税）以上，可以收据应募抽 CoCo壱番屋原创商品，应募方法二选一——A：将收据贴在专用应募信封邮寄；B：以智能手机拍摄收据应募；专用信封各店派完即止。公布图片所示奖品包括紫色外套、餐盘、流动电源、角色图案布品、500日圆餐券（样本）及5款亚克力立牌。</p><h4>相关信息</h4><p>店头活动：每人订单合计900日圆（含税）以上，结帐时以智能手机出示“店头表示画面”，即获亚克力手机座1个，送完即止。专用应用程式“CoCoICHIナビ（CoCoICHI Navi）”亦于10月17日推出，以定位资讯导航到店可获原创壁纸及优惠券，图片示有1杯饮品优惠券等画面。专用 Twitter 帐号 @m_e_c_2017 发布活动资讯，当时亦进行转推活动。原活动网站于2026年12月29日检查时回传404，故不在此连结。</p>",
+      "<h4>Overview</h4><p>The Michibiki × Evangelion × CoCo Ichibanya campaign ran from Tuesday 17 October to Monday 18 December 2017 at Curry House CoCo Ichibanya stores nationwide, some stores excluded, announced on Tuesday 3 October 2017.</p><h4>Details</h4><p>Closed draw: receipts for orders totalling ¥900 or more including tax could enter a draw for CoCo Ichibanya original goods, by either A, mailing the receipt on a dedicated entry envelope, or B, photographing the receipt with a smartphone; envelopes ended when each store ran out. Prizes pictured included a purple jacket, a plate, a mobile battery, character cloth goods, a ¥500 meal voucher (sample) and five acrylic stands.</p><h4>Related</h4><p>In-store offer: customers ordering ¥900 or more including tax per person who showed the in-store display screen on a smartphone received one acrylic smartphone stand, while stocks lasted. The dedicated CoCoICHI Navi app also launched on 17 October, guiding users to stores by location for original wallpapers and coupons, with screens pictured including a one-drink coupon. The dedicated Twitter account @m_e_c_2017 posted campaign news and ran a retweet campaign at the time. The original campaign site returned 404 when checked on 29 December 2026 and is not linked.</p>",
+      "<h4>概要</h4><p>「みちびき×エヴァンゲリオン×ココイチ」キャンペーンは2017年10月17日（火）〜12月18日（月）に全国のカレーハウスCoCo壱番屋で開催され、一部実施していない店舗もあった。2017年10月3日（火）に発表された。</p><h4>詳細</h4><p>クローズドキャンペーン：期間中、注文合計金額900円以上（税込）のレシート応募でココイチオリジナルグッズが抽選で当たった。応募方法はA：専用応募封筒にレシートを貼って応募、B：スマートフォンでレシートを撮影して応募の2つから選べ、封筒は各店なくなり次第終了した。画像の景品には紫色ジャケット、プレート、モバイルバッテリー、キャラクター柄布製品、500円お食事券（見本）、アクリルスタンド5種があった。</p><h4>関連情報</h4><p>店頭キャンペーン：1人あたり注文合計900円以上（税込）の会計で、スマホにて「店頭表示画面」を提示するとアクリルスマホスタンド1個がその場でもらえ、なくなり次第終了した。専用アプリ『ココイチへ位置情報で導く「CoCoICHIナビ」』も10月17日から配信され、アプリで来店するとオリジナル壁紙やクーポンがもらえた（画像に1ドリンククーポン等の画面）。専用Twitterアカウント @m_e_c_2017 から情報発信とリツイートキャンペーンも行われた。元のキャンペーンサイトは2026年12月29日確認時に404だったためリンクしない。</p>",
+      "<h4>개요</h4><p>'미치비키×에반게리온×코코이치' 캠페인은 2017년 10월 17일(화)~12월 18일(월) 전국 카레하우스 CoCo 이치반야에서 열렸고 일부 매장은 제외됐다. 2017년 10월 3일(화) 발표됐다.</p><h4>상세</h4><p>클로즈드 캠페인: 기간 중 주문 합계 900엔 이상(세금 포함) 영수증 응모로 코코이치 오리지널 상품 추첨에 참여할 수 있었다. 응모는 A 전용 응모 봉투에 영수증을 붙여 우편, B 스마트폰으로 영수증 촬영 중 선택했고 봉투는 매장별 소진 시 종료됐다. 사진 경품에는 보라색 재킷, 접시, 보조배터리, 캐릭터 무늬 천 제품, 500엔 식사권(견본), 아크릴 스탠드 5종이 있었다.</p><h4>관련 정보</h4><p>매장 캠페인: 1인 주문 합계 900엔 이상(세금 포함) 결제 시 스마트폰으로 '매장 표시 화면'을 제시하면 아크릴 스마트폰 스탠드 1개를 그 자리에서 받았고 소진 시 종료됐다. 전용 앱 'CoCoICHI 내비'도 10월 17일부터 배포돼 위치 정보로 매장에 안내받으면 오리지널 벽지와 쿠폰을 받았으며 사진에는 1드링크 쿠폰 등 화면이 있었다. 전용 트위터 @m_e_c_2017에서 정보와 리트윗 캠페인도 진행됐다. 원래 캠페인 사이트는 2026년 12월 29일 확인 시 404라 링크하지 않는다.</p>",
+      "<h4>Resumen</h4><p>La campaña Michibiki × Evangelion × CoCo Ichibanya se celebró del martes 17 de octubre al lunes 18 de diciembre de 2017 en Curry House CoCo Ichibanya de todo el país, algunas tiendas excluidas, anunciada el martes 3 de octubre de 2017.</p><h4>Detalles</h4><p>Sorteo cerrado: recibos de pedidos de 900 yenes o más con impuestos podían participar en el sorteo de artículos originales CoCo Ichibanya, por A, enviar el recibo en sobre de participación dedicado, o B, fotografiar el recibo con el móvil; los sobres terminaban al agotarse en cada tienda. Los premios en imagen incluían chaqueta morada, plato, batería móvil, artículos de tela con personajes, vale de comida de 500 yenes (muestra) y cinco soportes acrílicos.</p><h4>Relacionado</h4><p>Oferta en tienda: clientes con pedidos de 900 yenes o más con impuestos por persona que mostraran la pantalla de tienda en el móvil recibían un soporte acrílico para smartphone, hasta agotar existencias. La app dedicada CoCoICHI Navi también se lanzó el 17 de octubre, guiando por ubicación a las tiendas por fondos originales y cupones, con pantallas en imagen incluido un cupón de una bebida. La cuenta dedicada de Twitter @m_e_c_2017 publicaba noticias y hacía campaña de retuits. El sitio original devolvió 404 el 29 de diciembre de 2026 y no se enlaza.</p>",
+      "<h4>Aperçu</h4><p>La campagne Michibiki × Evangelion × CoCo Ichibanya s'est tenue du mardi 17 octobre au lundi 18 décembre 2017 dans les Curry House CoCo Ichibanya de tout le pays, certaines boutiques exclues, annoncée le mardi 3 octobre 2017.</p><h4>Détails</h4><p>Tirage fermé : les reçus de commandes de 900 yens ou plus taxes incluses pouvaient participer au tirage d'articles originaux CoCo Ichibanya, par A, envoi du reçu sur enveloppe de participation dédiée, ou B, photographie du reçu au smartphone ; les enveloppes cessaient à épuisement par boutique. Les lots en image comprenaient veste violette, assiette, batterie mobile, articles en tissu à personnages, bon repas de 500 yens (spécimen) et cinq présentoirs acryliques.</p><h4>Liens</h4><p>Offre en boutique : les clients commandant 900 yens ou plus taxes incluses par personne et montrant l'écran d'affichage boutique sur smartphone recevaient un support acrylique pour smartphone, jusqu'à épuisement. L'app dédiée CoCoICHI Navi a aussi été lancée le 17 octobre, guidant par localisation vers les boutiques pour fonds d'écran originaux et coupons, écrans en image dont un coupon une boisson. Le compte Twitter dédié @m_e_c_2017 publiait les infos et menait une campagne de retweets. Le site d'origine renvoyait 404 le 29 décembre 2026 et n'est pas lié.</p>"
+    ],
+    "d": [
+      "2017年10月17日至12月18日，全國 CoCo壱番屋舉行「Michibiki×福音戰士×CoCo壱番屋」活動，消費滿900日圓可抽原創商品及換手機座。",
+      "2017年10月17日至12月18日，全國 CoCo壱番屋舉行「Michibiki×福音戰士×CoCo壱番屋」活動，消費滿900日圓可抽原創商品及換手機座。",
+      "2017年10月17日至12月18日，全国 CoCo壱番屋举行“Michibiki×福音战士×CoCo壱番屋”活动，消费满900日圆可抽原创商品及换手机座。",
+      "From 17 October to 18 December 2017, CoCo Ichibanya stores nationwide ran the Michibiki × Evangelion × CoCo Ichibanya campaign, with original-goods draws and a phone stand for ¥900-plus orders.",
+      "2017年10月17日〜12月18日、全国のカレーハウスCoCo壱番屋で「みちびき×エヴァンゲリオン×ココイチ」キャンペーンを開催。900円以上の注文でオリジナルグッズ抽選とスマホスタンド進呈があった。",
+      "2017년 10월 17일~12월 18일 전국 CoCo 이치반야에서 '미치비키×에반게리온×코코이치' 캠페인을 열어 900엔 이상 주문 시 오리지널 상품 추첨과 스마트폰 스탠드 증정이 있었다.",
+      "Del 17 de octubre al 18 de diciembre de 2017, CoCo Ichibanya en todo Japón celebró la campaña Michibiki × Evangelion × CoCo Ichibanya, con sorteo de artículos originales y soporte de móvil por pedidos de 900 yenes o más.",
+      "Du 17 octobre au 18 décembre 2017, les CoCo Ichibanya de tout le Japon ont mené la campagne Michibiki × Evangelion × CoCo Ichibanya, tirage d'articles originaux et support de téléphone dès 900 yens d'achat."
+    ],
+    "p1": [
+      "期間：2017年10月17日至12月18日",
+      "期間：2017年10月17日至12月18日",
+      "期间：2017年10月17日至12月18日",
+      "Period: 17 Oct–18 Dec 2017",
+      "期間：2017年10月17日〜12月18日",
+      "기간: 2017년 10월 17일~12월 18일",
+      "Periodo: 17 oct–18 dic 2017",
+      "Période : 17 oct.–18 déc. 2017"
+    ],
+    "p2": [
+      "消費滿900日圓（含稅）抽獎／換亞克力手機座",
+      "消費滿900日圓（含稅）抽獎／換亞克力手機座",
+      "消费满900日圆（含税）抽奖／换亚克力手机座",
+      "¥900+ incl. tax: draw entry / acrylic phone stand",
+      "900円以上（税込）で抽選応募／アクリルスマホスタンド",
+      "900엔 이상(세금 포함) 추첨 응모/아크릴 스마트폰 스탠드",
+      "900 yenes o más con impuestos: sorteo / soporte acrílico",
+      "900 yens ou plus taxes incluses : tirage / support acrylique"
+    ],
+    "gal1": [
+      "抽獎獎品紫色外套背面，Michibiki 圖案",
+      "抽獎獎品紫色外套背面，Michibiki 圖案",
+      "抽奖奖品紫色外套背面，Michibiki 图案",
+      "Draw prize purple jacket back with Michibiki design",
+      "抽選景品の紫色ジャケット背面、みちびき柄",
+      "추첨 경품 보라색 재킷 뒷면, 미치비키 무늬",
+      "Premio chaqueta morada por detrás con diseño Michibiki",
+      "Lot veste violette de dos au motif Michibiki"
+    ],
+    "gal2": [
+      "抽獎獎品 Michibiki 餐盤",
+      "抽獎獎品 Michibiki 餐盤",
+      "抽奖奖品 Michibiki 餐盘",
+      "Draw prize Michibiki plate",
+      "抽選景品のみちびきプレート",
+      "추첨 경품 미치비키 접시",
+      "Premio plato Michibiki",
+      "Lot assiette Michibiki"
+    ],
+    "gal3": [
+      "抽獎獎品角色圖案流動電源",
+      "抽獎獎品角色圖案流動電源",
+      "抽奖奖品角色图案流动电源",
+      "Draw prize character mobile battery",
+      "抽選景品のキャラクター柄モバイルバッテリー",
+      "추첨 경품 캐릭터 무늬 보조배터리",
+      "Premio batería móvil con personajes",
+      "Lot batterie mobile à personnages"
+    ],
+    "gal4": [
+      "抽獎獎品角色圖案布品",
+      "抽獎獎品角色圖案布品",
+      "抽奖奖品角色图案布品",
+      "Draw prize character cloth goods",
+      "抽選景品のキャラクター柄布製品",
+      "추첨 경품 캐릭터 무늬 천 제품",
+      "Premio artículo de tela con personajes",
+      "Lot article en tissu à personnages"
+    ],
+    "gal5": [
+      "500日圓餐券樣本",
+      "500日圓餐券樣本",
+      "500日圆餐券样本",
+      "¥500 meal voucher sample",
+      "500円お食事券の見本",
+      "500엔 식사권 견본",
+      "Vale de comida de 500 yenes, muestra",
+      "Bon repas de 500 yens, spécimen"
+    ],
+    "gal6": [
+      "5款角色亞克力立牌",
+      "5款角色亞克力立牌",
+      "5款角色亚克力立牌",
+      "Five character acrylic stands",
+      "キャラクターアクリルスタンド5種",
+      "캐릭터 아크릴 스탠드 5종",
+      "Cinco soportes acrílicos de personajes",
+      "Cinq présentoirs acryliques de personnages"
+    ],
+    "gal7": [
+      "CoCoICHI Navi 應用程式圖示",
+      "CoCoICHI Navi 應用程式圖示",
+      "CoCoICHI Navi 应用程式图示",
+      "CoCoICHI Navi app icon",
+      "CoCoICHIナビのアプリアイコン",
+      "CoCoICHI 내비 앱 아이콘",
+      "Icono de la app CoCoICHI Navi",
+      "Icône de l'app CoCoICHI Navi"
+    ],
+    "gal8": [
+      "CoCoICHI Navi 應用程式畫面與飲品優惠券",
+      "CoCoICHI Navi 應用程式畫面與飲品優惠券",
+      "CoCoICHI Navi 应用程式画面与饮品优惠券",
+      "CoCoICHI Navi app screens and drink coupon",
+      "CoCoICHIナビのアプリ画面とドリンククーポン",
+      "CoCoICHI 내비 앱 화면과 드링크 쿠폰",
+      "Pantallas de CoCoICHI Navi y cupón de bebida",
+      "Écrans CoCoICHI Navi et coupon boisson"
+    ]
+  },
+  "related": [
+    "collab:b21"
   ],
-  "full": [
-   "<h4>概要</h4><p>10月17日至12月18日，全國 CoCo壱番屋舉行「Michibiki×福音戰士×CoCo壱番屋」活動，可抽原創商品。</p><h4>詳情</h4><p>消費滿900日圓（含稅）可以收據以郵寄或手機拍照應募抽獎；店內出示手機畫面即獲亞克力手機座一個，送完即止（部分店舖不參與）。專用應用程式「CoCoICHI Navi」同日推出，以定位導航到店可獲壁紙與優惠券。</p>",
-   "<h4>概要</h4><p>10月17日至12月18日，全國 CoCo壱番屋舉行「Michibiki×福音戰士×CoCo壱番屋」活動，可以抽原創商品。</p><h4>詳情</h4><p>消費滿900日圓（含稅）可以用收據郵寄或者手機影相應募抽獎；店內出示手機畫面即獲亞克力手機座一個，送完即止（部分店舖唔參與）。專用應用程式「CoCoICHI Navi」同日推出，以定位導航到店可獲壁紙同優惠券。</p>",
-   "<h4>概要</h4><p>10月17日至12月18日，全国 CoCo壱番屋举行“Michibiki×福音战士×CoCo壱番屋”活动，可抽原创商品。</p><h4>详情</h4><p>消费满900日圆（含税）可以收据以邮寄或手机拍照应募抽奖；店内出示手机画面即获亚克力手机座一个，送完即止（部分店铺不参与）。专用应用程序“CoCoICHI Navi”同日推出，以定位导航到店可获壁纸与优惠券。</p>",
-   "<h4>Overview</h4><p>From 17 October to 18 December, CoCo Ichibanya restaurants nationwide run the Michibiki × Evangelion × CoCo Ichibanya campaign with original-goods prizes.</p><h4>Details</h4><p>Spending ¥900 including tax allows receipt entry by post or smartphone photo; showing the in-store screen earns an acrylic phone stand while stocks last (some stores excluded). The CoCoICHI Navi app launches the same day, guiding users by location for wallpapers and coupons.</p>",
-   "<h4>概要</h4><p>10月17日～12月18日、全国のカレーハウスCoCo壱番屋で『みちびき×エヴァンゲリオン×ココイチ』キャンペーンが開催され、オリジナルグッズが当たる。</p><h4>詳細</h4><p>税込900円以上のレシートで郵送またはスマホ撮影による応募ができ、店頭で画面を提示するとアクリルスマホスタンドがもらえる（なくなり次第終了、一部店舗除く）。専用アプリ『CoCoICHIナビ』も同日配信され、位置情報で来店すると壁紙やクーポンがもらえる。</p>",
-   "<h4>개요</h4><p>10월 17일~12월 18일 전국 카레하우스 CoCo 이치반야에서 『미치비키×에반게리온×코코이치』 캠페인이 열려 오리지널 상품을 받을 수 있다.</p><h4>상세</h4><p>세금 포함 900엔 이상 영수증으로 우편 또는 스마트폰 촬영 응모가 가능하고, 매장에서 화면을 제시하면 아크릴 스마트폰 스탠드를 받을 수 있다(소진 시 종료, 일부 매장 제외). 전용 앱 『CoCoICHI 내비』도 같은 날 출시돼 위치 정보로 방문하면 벽지와 쿠폰을 받을 수 있다.</p>",
-   "<h4>Resumen</h4><p>Del 17 de octubre al 18 de diciembre, los restaurantes CoCo Ichibanya de todo el país celebran la campaña Michibiki × Evangelion × CoCo Ichibanya con premios originales.</p><h4>Detalles</h4><p>Gastar 900 yenes con impuestos permite participar con el recibo por correo o foto móvil; mostrar la pantalla en tienda da un soporte acrílico hasta agotar existencias (algunas tiendas excluidas). La app CoCoICHI Navi se lanza el mismo día y guía por ubicación para fondos y cupones.</p>",
-   "<h4>Aperçu</h4><p>Du 17 octobre au 18 décembre, les restaurants CoCo Ichibanya du pays organisent la campagne Michibiki × Evangelion × CoCo Ichibanya avec des lots originaux.</p><h4>Détails</h4><p>Dépenser 900 yens taxes comprises permet de participer avec le reçu par courrier ou photo mobile; montrer l'écran en boutique donne un support acrylique jusqu'à épuisement (certaines boutiques exclues). L'application CoCoICHI Navi sort le même jour et guide par localisation pour fonds d'écran et coupons.</p>"
+  "images": [
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-92769f3d49775c450c75e257ef073db1.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f7a425c3da6f4f1136fa1158717c674f.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2a879cddf9771a838fe3629e8c0658f0.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-103ea4990e771457652f3be6b1b30303.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-571c248ee34c0966951af9911db3982e.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63e03b852c6c76557d41abcdc5b4946f.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14b2b9249168e25bde9c46d96d732c13.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1430bce585cf0495043d80e4ad0215d9.webp",
+      "altKey": "gal8"
+    }
   ],
-  "d": [
-   "10月17日至12月18日，全國 CoCo壱番屋舉行「Michibiki×福音戰士×CoCo壱番屋」活動，可抽原創商品。",
-   "10月17日至12月18日，全國 CoCo壱番屋舉行「Michibiki×福音戰士×CoCo壱番屋」活動，可以抽原創商品。",
-   "10月17日至12月18日，全国 CoCo壱番屋举行“Michibiki×福音战士×CoCo壱番屋”活动，可抽原创商品。",
-   "From 17 October to 18 December, CoCo Ichibanya restaurants nationwide run the Michibiki × Evangelion × CoCo Ichibanya campaign with original-goods prizes.",
-   "10月17日～12月18日、全国のカレーハウスCoCo壱番屋で『みちびき×エヴァンゲリオン×ココイチ』キャンペーンが開催され、オリジナルグッズが当たる。",
-   "10월 17일~12월 18일 전국 카레하우스 CoCo 이치반야에서 『미치비키×에반게리온×코코이치』 캠페인이 열려 오리지널 상품을 받을 수 있다.",
-   "Del 17 de octubre al 18 de diciembre, los restaurantes CoCo Ichibanya de todo el país celebran la campaña Michibiki × Evangelion × CoCo Ichibanya con premios originales.",
-   "Du 17 octobre au 18 décembre, les restaurants CoCo Ichibanya du pays organisent la campagne Michibiki × Evangelion × CoCo Ichibanya avec des lots originaux."
-  ],
-  "p1": [
-   "日期／期間：2017-10-03",
-   "日期／期間：2017-10-03",
-   "日期／期间：2017-10-03",
-   "Date / Period：2017-10-03",
-   "日付・期間：2017-10-03",
-   "날짜·기간：2017-10-03",
-   "Fecha / periodo: 2017-10-03",
-   "Date / période: 2017-10-03"
-  ]
- }
+  "coverage": {
+    "sourceImages": 9,
+    "detailsChecked": true,
+    "imagesOmitted": "og:image 1710_cocotop2.jpg is a cropped version of body key visual 1710_cocotop.jpg; counted once, kept fuller body image."
+  },
+  "updatedAt": "2026-12-29"
 }
