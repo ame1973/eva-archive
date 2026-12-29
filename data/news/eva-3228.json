@@ -1,83 +1,158 @@
 {
- "id": "eva-3228",
- "publishedAt": "2017-09-22",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/3228",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-09-22"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVANGELION STORE TOKYO-01 10 月 1 日起舉行 FLY ME TO THE MOON 展銷會 Evangelion Store Tokyo-01 Holds Fly Me to the Moon Fair from 1 October EVANGELION STORE TOKYO-01、10/1（日）FLY ME TO THE MOONフェア開催|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/3228",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2017 年 9 月 22 日",
-   "2017 年 9 月 22 日",
-   "2017 年 9 月 22 日",
-   "22 Sep 2017",
-   "2017年9月22日",
-   "2017년 9월 22일",
-   "22 sep 2017",
-   "22 sept. 2017"
+  "id": "eva-3228",
+  "publishedAt": "2017-09-22",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2017-10-01",
+    "end": "2017-10-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/3228",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-09-22"
+    }
   ],
-  "t": [
-   "EVANGELION STORE TOKYO-01 10 月 1 日起舉行 FLY ME TO THE MOON 展銷會",
-   "EVANGELION STORE TOKYO-01 10 月 1 日起舉行 FLY ME TO THE MOON 展銷會",
-   "EVANGELION STORE TOKYO-01 10 月 1 日起举行 FLY ME TO THE MOON 展销会",
-   "Evangelion Store Tokyo-01 Holds Fly Me to the Moon Fair from 1 October",
-   "EVANGELION STORE TOKYO-01、10/1（日）FLY ME TO THE MOONフェア開催",
-   "EVANGELION STORE TOKYO-01, 10/1(일) FLY ME TO THE MOON 페어 개최",
-   "Evangelion Store Tokyo-01 celebra la feria Fly Me to the Moon desde el 1 de octubre",
-   "L'Evangelion Store Tokyo-01 tient la foire Fly Me to the Moon dès le 1er octobre"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，於 10 月 1 日至 31 日舉行「FLY ME TO THE MOON 展銷會」。",
-   "EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，喺 10 月 1 日至 31 日舉行「FLY ME TO THE MOON 展銷會」。",
-   "EVANGELION STORE TOKYO-01 以「月与丽」「月与薰」为主题，于 10 月 1 日至 31 日举行「FLY ME TO THE MOON 展销会」。",
-   "Evangelion Store Tokyo-01 held the “Fly Me to the Moon Fair” from 1 to 31 October, themed on “Moon and Rei” and “Moon and Kaworu”.",
-   "EVANGELION STORE TOKYO-01では「月とレイ」「月とカヲル」をモチーフに、10月1日から31日まで「FLY ME TO THE MOONフェア」が開催された。",
-   "EVANGELION STORE TOKYO-01에서는 「달과 레이」「달과 카오루」를 모티프로 10월 1일부터 31일까지 「FLY ME TO THE MOON 페어」가 열렸다.",
-   "Evangelion Store Tokyo-01 celebró la «feria Fly Me to the Moon» del 1 al 31 de octubre, con los motivos «Luna y Rei» y «Luna y Kaworu».",
-   "L'Evangelion Store Tokyo-01 a tenu la « foire Fly Me to the Moon » du 1er au 31 octobre, sur les motifs « Lune et Rei » et « Lune et Kaworu »."
+  "search": "FLY ME TO THE MOON フェア EVANGELION STORE TOKYO-01 綾波レイ Rei Ayanami 渚カヲル Kaworu Nagisa ブロマイド bromide クリアファイル clear file キーホルダー key holder 箱根湯本えう゛ぁ屋 |cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e8960d46ab3b1e433dbc844f5d428706.webp",
+  "link": "https://www.eva-info.jp/3228",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2017 年 9 月 22 日",
+      "2017 年 9 月 22 日",
+      "2017 年 9 月 22 日",
+      "22 Sep 2017",
+      "2017年9月22日",
+      "2017년 9월 22일",
+      "22 sep 2017",
+      "22 sept. 2017"
+    ],
+    "t": [
+      "EVANGELION STORE TOKYO-01 2017 年 10 月 1 日至 31 日舉行 FLY ME TO THE MOON 展銷會",
+      "EVANGELION STORE TOKYO-01 2017 年 10 月 1 日至 31 日舉行 FLY ME TO THE MOON 展銷會",
+      "EVANGELION STORE TOKYO-01 2017 年 10 月 1 日至 31 日举行 FLY ME TO THE MOON 展销会",
+      "Evangelion Store Tokyo-01 Fly Me to the Moon Fair, 1–31 October 2017",
+      "EVANGELION STORE TOKYO-01、2017年10月1日〜31日 FLY ME TO THE MOONフェア開催",
+      "EVANGELION STORE TOKYO-01, 2017년 10월 1일~31일 FLY ME TO THE MOON 페어 개최",
+      "Feria Fly Me to the Moon en Evangelion Store Tokyo-01, 1–31 de octubre de 2017",
+      "Foire Fly Me to the Moon à l'Evangelion Store Tokyo-01, 1er–31 octobre 2017"
+    ],
+    "short": [
+      "EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，2017 年 10 月 1 日至 31 日舉行 FLY ME TO THE MOON 展銷會，消費滿 2,000 日圓（含稅）隨機贈照片卡。",
+      "EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，2017 年 10 月 1 日至 31 日舉行 FLY ME TO THE MOON 展銷會，消費滿 2,000 日圓（含稅）隨機贈照片卡。",
+      "EVANGELION STORE TOKYO-01 以“月与丽”“月与薰”为主题，2017 年 10 月 1 日至 31 日举行 FLY ME TO THE MOON 展销会，消费满 2,000 日圆（含税）随机赠照片卡。",
+      "Evangelion Store Tokyo-01 held the Fly Me to the Moon Fair themed on “Moon and Rei” and “Moon and Kaworu” from 1 to 31 October 2017, giving a random bromide with every ¥2,000 tax-included purchase.",
+      "EVANGELION STORE TOKYO-01は「月とレイ」「月とカヲル」をモチーフに2017年10月1日から31日までFLY ME TO THE MOONフェアを開催し、税込2,000円ごとにブロマイドをランダムで贈った。",
+      "EVANGELION STORE TOKYO-01은 「달과 레이」「달과 카오루」를 주제로 2017년 10월 1일부터 31일까지 FLY ME TO THE MOON 페어를 열었고, 세금 포함 2,000엔마다 브로마이드를 무작위로 증정했다.",
+      "Evangelion Store Tokyo-01 celebró la feria Fly Me to the Moon, con temas «Luna y Rei» y «Luna y Kaworu», del 1 al 31 de octubre de 2017, regalando una foto al azar por cada 2.000 yenes con impuestos.",
+      "L'Evangelion Store Tokyo-01 a tenu la foire Fly Me to the Moon, sur les thèmes « Lune et Rei » et « Lune et Kaworu », du 1er au 31 octobre 2017, offrant une photo aléatoire par tranche de 2 000 yens taxes incluses."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，於 2017 年 10 月 1 日（星期日）至 10 月 31 日（星期二）舉行「FLY ME TO THE MOON 展銷會」。店內每消費滿 2,000 日圓（含稅），隨機贈送原創照片卡 1 張（全 4 款，款式不可選）。</p><h4>詳情</h4><p>新商品於 10 月 1 日發售：透明文件夾全 2 款，各 350 日圓（未稅）；彩繪玻璃風鑰匙扣（麗）800 日圓（未稅）。販售店舖為 EVANGELION STORE 網店、EVANGELION STORE TOKYO-01（池袋店）及箱根湯本えう゛ぁ屋（箱根店）。公告註明圖片為示意，特典與商品數量有限，規格可能未經通知變更。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，於 2017 年 10 月 1 日（星期日）至 10 月 31 日（星期二）舉行「FLY ME TO THE MOON 展銷會」。店內每消費滿 2,000 日圓（含稅），隨機贈送原創照片卡 1 張（全 4 款，款式不可選）。</p><h4>詳情</h4><p>新商品於 10 月 1 日發售：透明文件夾全 2 款，各 350 日圓（未稅）；彩繪玻璃風鑰匙扣（麗）800 日圓（未稅）。販售店舖為 EVANGELION STORE 網店、EVANGELION STORE TOKYO-01（池袋店）及箱根湯本えう゛ぁ屋（箱根店）。公告註明圖片為示意，特典與商品數量有限，規格可能未經通知變更。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 以“月与丽”“月与薰”为主题，于 2017 年 10 月 1 日（星期日）至 10 月 31 日（星期二）举行“FLY ME TO THE MOON 展销会”。店内每消费满 2,000 日圆（含税），随机赠送原创照片卡 1 张（全 4 款，款式不可选）。</p><h4>详情</h4><p>新商品于 10 月 1 日发售：透明文件夹全 2 款，各 350 日圆（未税）；彩绘玻璃风钥匙扣（丽）800 日圆（未税）。贩售店舖为 EVANGELION STORE 网店、EVANGELION STORE TOKYO-01（池袋店）及箱根汤本えう゛ぁ屋（箱根店）。公告注明图片为示意，特典与商品数量有限，规格可能未经通知变更。</p>",
+      "<h4>Overview</h4><p>Evangelion Store Tokyo-01 held the Fly Me to the Moon Fair, themed on “Moon and Rei” and “Moon and Kaworu”, from Sunday 1 to Tuesday 31 October 2017. With every ¥2,000 tax-included spent in store, customers received one random original bromide (four designs, not selectable).</p><h4>Details</h4><p>New goods went on sale on 1 October: two clear files at ¥350 plus tax each, and a stained-glass-style Rei key holder at ¥800 plus tax. They were sold at the Evangelion Store online shop, Evangelion Store Tokyo-01 (Ikebukuro) and Hakone-Yumoto Eva-ya (Hakone). The announcement notes images are samples, bonuses and goods are limited, and specifications may change without notice.</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01では「月とレイ」「月とカヲル」をモチーフに、2017年10月1日（日）から10月31日（火）まで「FLY ME TO THE MOONフェア」が開催された。店内で税込2,000円お買い上げごとに、オリジナルブロマイド（全4種、絵柄は選べない）がランダムで1枚贈られた。</p><h4>詳細</h4><p>新商品は10月1日発売で、クリアファイル全2種が各350円＋税、ステンドグラス風キーホルダー（レイ）が800円＋税。取り扱いはEVANGELION STORE（通販）、EVANGELION STORE TOKYO-01（池袋店舗）、箱根湯本えう゛ぁ屋（箱根店舗）。画像はイメージで、特典・商品は数量限定、仕様は予告なく変更される場合があった。</p>",
+      "<h4>개요</h4><p>EVANGELION STORE TOKYO-01에서는 「달과 레이」「달과 카오루」를 주제로 2017년 10월 1일(일)부터 10월 31일(화)까지 「FLY ME TO THE MOON 페어」가 열렸다. 매장에서 세금 포함 2,000엔 구매마다 오리지널 브로마이드(전 4종, 디자인 선택 불가) 1장이 무작위로 증정됐다.</p><h4>상세</h4><p>신상품은 10월 1일 발매로 클리어 파일 전 2종 각 350엔+세금, 스테인드글라스 풍 키홀더(레이) 800엔+세금. 판매처는 EVANGELION STORE 온라인, EVANGELION STORE TOKYO-01(이케부쿠로), 하코네유모토 에바야(하코네). 이미지는 예시이며 특전과 상품은 수량 한정, 사양은 예고 없이 바뀔 수 있었다.</p>",
+      "<h4>Resumen</h4><p>Evangelion Store Tokyo-01 celebró la feria Fly Me to the Moon, con temas «Luna y Rei» y «Luna y Kaworu», del domingo 1 al martes 31 de octubre de 2017. Por cada 2.000 yenes con impuestos gastados en tienda se regalaba una foto original al azar (cuatro diseños, no elegibles).</p><h4>Detalles</h4><p>Los productos nuevos salieron el 1 de octubre: dos carpetas transparentes a 350 yenes más impuestos cada una y un llavero de Rei estilo vidriera a 800 yenes más impuestos. Se vendían en la tienda en línea Evangelion Store, Evangelion Store Tokyo-01 (Ikebukuro) y Hakone-Yumoto Eva-ya (Hakone). El anuncio indica que las imágenes son muestras, los extras y productos son limitados y las especificaciones podían cambiar sin aviso.</p>",
+      "<h4>Aperçu</h4><p>L'Evangelion Store Tokyo-01 a tenu la foire Fly Me to the Moon, sur les thèmes « Lune et Rei » et « Lune et Kaworu », du dimanche 1er au mardi 31 octobre 2017. Pour chaque tranche de 2 000 yens taxes incluses dépensée en magasin, une photo originale aléatoire était offerte (quatre modèles, non au choix).</p><h4>Détails</h4><p>Les nouveautés sont sorties le 1er octobre : deux pochettes transparentes à 350 yens hors taxes chacune et un porte-clés Rei style vitrail à 800 yens hors taxes. Vendus à la boutique en ligne Evangelion Store, à l'Evangelion Store Tokyo-01 (Ikebukuro) et à Hakone-Yumoto Eva-ya (Hakone). L'annonce précise que les images sont des échantillons, que bonus et produits sont limités et que les spécifications pouvaient changer sans préavis.</p>"
+    ],
+    "d": [
+      "EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，2017 年 10 月 1 日至 31 日舉行 FLY ME TO THE MOON 展銷會，消費滿 2,000 日圓（含稅）隨機贈照片卡。",
+      "EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，2017 年 10 月 1 日至 31 日舉行 FLY ME TO THE MOON 展銷會，消費滿 2,000 日圓（含稅）隨機贈照片卡。",
+      "EVANGELION STORE TOKYO-01 以“月与丽”“月与薰”为主题，2017 年 10 月 1 日至 31 日举行 FLY ME TO THE MOON 展销会，消费满 2,000 日圆（含税）随机赠照片卡。",
+      "Evangelion Store Tokyo-01 held the Fly Me to the Moon Fair themed on “Moon and Rei” and “Moon and Kaworu” from 1 to 31 October 2017, giving a random bromide with every ¥2,000 tax-included purchase.",
+      "EVANGELION STORE TOKYO-01は「月とレイ」「月とカヲル」をモチーフに2017年10月1日から31日までFLY ME TO THE MOONフェアを開催し、税込2,000円ごとにブロマイドをランダムで贈った。",
+      "EVANGELION STORE TOKYO-01은 「달과 레이」「달과 카오루」를 주제로 2017년 10월 1일부터 31일까지 FLY ME TO THE MOON 페어를 열었고, 세금 포함 2,000엔마다 브로마이드를 무작위로 증정했다.",
+      "Evangelion Store Tokyo-01 celebró la feria Fly Me to the Moon, con temas «Luna y Rei» y «Luna y Kaworu», del 1 al 31 de octubre de 2017, regalando una foto al azar por cada 2.000 yenes con impuestos.",
+      "L'Evangelion Store Tokyo-01 a tenu la foire Fly Me to the Moon, sur les thèmes « Lune et Rei » et « Lune et Kaworu », du 1er au 31 octobre 2017, offrant une photo aléatoire par tranche de 2 000 yens taxes incluses."
+    ],
+    "p1": [
+      "特典：每消費滿 2,000 日圓（含稅）隨機贈照片卡 1 張（全 4 款）",
+      "特典：每消費滿 2,000 日圓（含稅）隨機贈照片卡 1 張（全 4 款）",
+      "特典：每消费满 2,000 日圆（含税）随机赠照片卡 1 张（全 4 款）",
+      "Bonus: one random bromide (four designs) per ¥2,000 tax-included",
+      "特典：税込2,000円ごとにブロマイド1枚ランダム（全4種）",
+      "특전: 세금 포함 2,000엔마다 브로마이드 1장 무작위(전 4종)",
+      "Extra: una foto al azar (cuatro diseños) por cada 2.000 yenes con impuestos",
+      "Bonus : une photo aléatoire (quatre modèles) par tranche de 2 000 yens taxes incluses"
+    ],
+    "p2": [
+      "新商品：透明文件夾 2 款各 350 日圓（未稅）、麗鑰匙扣 800 日圓（未稅）",
+      "新商品：透明文件夾 2 款各 350 日圓（未稅）、麗鑰匙扣 800 日圓（未稅）",
+      "新商品：透明文件夹 2 款各 350 日圆（未税）、丽钥匙扣 800 日圆（未税）",
+      "New goods: two clear files ¥350 plus tax each, Rei key holder ¥800 plus tax",
+      "新商品：クリアファイル2種各350円＋税、レイのキーホルダー800円＋税",
+      "신상품: 클리어 파일 2종 각 350엔+세금, 레이 키홀더 800엔+세금",
+      "Novedades: dos carpetas transparentes, 350 yenes más impuestos; llavero de Rei, 800 más impuestos",
+      "Nouveautés : deux pochettes transparentes 350 yens hors taxes, porte-clés Rei 800 yens hors taxes"
+    ],
+    "alt": [
+      "FLY ME TO THE MOON 展銷會主視覺，10 月 1 日至 31 日",
+      "FLY ME TO THE MOON 展銷會主視覺，10 月 1 日至 31 日",
+      "FLY ME TO THE MOON 展销会主视觉，10 月 1 日至 31 日",
+      "Fly Me to the Moon Fair key visual, 1–31 October",
+      "FLY ME TO THE MOONフェア キービジュアル、10月1日〜31日",
+      "FLY ME TO THE MOON 페어 키 비주얼, 10월 1일~31일",
+      "Visual principal de la feria Fly Me to the Moon, 1–31 de octubre",
+      "Visuel principal de la foire Fly Me to the Moon, 1er–31 octobre"
+    ],
+    "gal1": [
+      "特典照片卡全 4 款：麗、薰與月亮場面",
+      "特典照片卡全 4 款：麗、薰與月亮場面",
+      "特典照片卡全 4 款：丽、薰与月亮场面",
+      "Bonus bromides, four designs: Rei, Kaworu and moon scenes",
+      "特典ブロマイド全4種：レイ、カヲルと月の場面",
+      "특전 브로마이드 전 4종: 레이, 카오루와 달 장면",
+      "Fotos extra, cuatro diseños: Rei, Kaworu y escenas lunares",
+      "Photos bonus, quatre modèles : Rei, Kaworu et scènes lunaires"
+    ],
+    "gal2": [
+      "透明文件夾 2 款：麗與薰月下剪影",
+      "透明文件夾 2 款：麗與薰月下剪影",
+      "透明文件夹 2 款：丽与薰月下剪影",
+      "Two clear files: Rei and Kaworu silhouettes under the moon",
+      "クリアファイル2種：月下のレイとカヲルのシルエット",
+      "클리어 파일 2종: 달 아래 레이와 카오루 실루엣",
+      "Dos carpetas transparentes: siluetas de Rei y Kaworu bajo la luna",
+      "Deux pochettes transparentes : silhouettes de Rei et Kaworu sous la lune"
+    ],
+    "gal3": [
+      "彩繪玻璃風麗鑰匙扣",
+      "彩繪玻璃風麗鑰匙扣",
+      "彩绘玻璃风丽钥匙扣",
+      "Stained-glass-style Rei key holder",
+      "ステンドグラス風レイのキーホルダー",
+      "스테인드글라스 풍 레이 키홀더",
+      "Llavero de Rei estilo vidriera",
+      "Porte-clés Rei style vitrail"
+    ]
+  },
+  "related": [
+    "collab:f2"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，於 10 月 1 日至 31 日舉行「FLY ME TO THE MOON 展銷會」。</p><h4>詳情</h4><p>店內每消費滿 2,000 日圓（含稅）隨機贈送原創照片卡 1 張（全 4 款）；新商品於 10 月 1 日發售，包括透明文件夾 2 款（各 350 日圓未稅）與彩繪玻璃風麗鑰匙扣（800 日圓未稅），於 EVANGELION STORE 網店、池袋 TOKYO-01 及箱根えう゛ぁ屋販售。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，喺 10 月 1 日至 31 日舉行「FLY ME TO THE MOON 展銷會」。</p><h4>詳情</h4><p>店內每消費滿 2,000 日圓（含稅）隨機贈送原創照片卡 1 張（全 4 款）；新商品喺 10 月 1 日發售，包括透明文件夾 2 款（各 350 日圓未稅）同彩繪玻璃風麗鑰匙扣（800 日圓未稅），喺 EVANGELION STORE 網店、池袋 TOKYO-01 同箱根えう゛ぁ屋販售。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 以「月与丽」「月与薰」为主题，于 10 月 1 日至 31 日举行「FLY ME TO THE MOON 展销会」。</p><h4>详情</h4><p>店内每消费满 2,000 日元（含税）随机赠送原创照片卡 1 张（全 4 款）；新商品于 10 月 1 日发售，包括透明文件夹 2 款（各 350 日元未税）与彩绘玻璃风丽钥匙扣（800 日元未税），于 EVANGELION STORE 网店、池袋 TOKYO-01 及箱根えう゛ぁ屋贩售。</p>",
-   "<h4>Overview</h4><p>Evangelion Store Tokyo-01 held the “Fly Me to the Moon Fair” from 1 to 31 October, themed on “Moon and Rei” and “Moon and Kaworu”.</p><h4>Details</h4><p>For every 2,000 yen spent in store (tax included), shoppers received one of four original bromide cards at random. New goods on sale 1 October were two clear files (350 yen each before tax) and a stained-glass-style Rei keyholder (800 yen before tax), at the Evangelion Store online shop, Ikebukuro Tokyo-01 and Hakone Eva-ya.</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01では「月とレイ」「月とカヲル」をモチーフに、10月1日から31日まで「FLY ME TO THE MOONフェア」が開催された。</p><h4>詳細</h4><p>店内で税込2,000円お買い上げごとにオリジナルブロマイド（全4種）をランダムで1枚プレゼントした。新商品は10月1日発売で、クリアファイル2種（各350円＋税）とステンドグラス風キーホルダー・レイ（800円＋税）がEVANGELION STORE通販、池袋TOKYO-01、箱根えう゛ぁ屋で販売された。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE TOKYO-01에서는 「달과 레이」「달과 카오루」를 모티프로 10월 1일부터 31일까지 「FLY ME TO THE MOON 페어」가 열렸다.</p><h4>상세</h4><p>매장에서 세금 포함 2,000엔 구매할 때마다 오리지널 브로마이드(전 4종)를 무작위로 1장 증정했다. 신상품은 10월 1일 발매로 클리어 파일 2종(각 350엔+세금)과 스테인드글라스풍 키홀더 레이(800엔+세금)가 EVANGELION STORE 통신판매, 이케부쿠로 TOKYO-01, 하코네 에바야에서 판매됐다.</p>",
-   "<h4>Resumen</h4><p>Evangelion Store Tokyo-01 celebró la «feria Fly Me to the Moon» del 1 al 31 de octubre, con los motivos «Luna y Rei» y «Luna y Kaworu».</p><h4>Detalles</h4><p>Por cada 2.000 yenes de compra en la tienda (impuestos incluidos) se entregaba al azar una de cuatro tarjetas fotográficas originales. Las novedades del 1 de octubre fueron dos carpetas transparentes (350 yenes cada una sin impuestos) y un llavero de Rei estilo vidriera (800 yenes sin impuestos), en la tienda en línea Evangelion Store, Ikebukuro Tokyo-01 y Eva-ya de Hakone.</p>",
-   "<h4>Aperçu</h4><p>L'Evangelion Store Tokyo-01 a tenu la « foire Fly Me to the Moon » du 1er au 31 octobre, sur les motifs « Lune et Rei » et « Lune et Kaworu ».</p><h4>Détails</h4><p>Pour chaque tranche de 2 000 yens d'achat en boutique (taxes comprises), une des quatre cartes photo originales était offerte au hasard. Les nouveautés du 1er octobre étaient deux pochettes transparentes (350 yens pièce hors taxes) et un porte-clés Rei style vitrail (800 yens hors taxes), à la boutique en ligne Evangelion Store, à Ikebukuro Tokyo-01 et à Eva-ya de Hakone.</p>"
+  "images": [
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-320ded61b1a1a4041caca9c4403bd7f1.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4df4a83f3d310fba00ae02f757581ab2.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7d0de55be8f683a5dccf23ca1cc41c05.webp",
+      "altKey": "gal3"
+    }
   ],
-  "d": [
-   "EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，於 10 月 1 日至 31 日舉行「FLY ME TO THE MOON 展銷會」。",
-   "EVANGELION STORE TOKYO-01 以「月與麗」「月與薰」為主題，喺 10 月 1 日至 31 日舉行「FLY ME TO THE MOON 展銷會」。",
-   "EVANGELION STORE TOKYO-01 以「月与丽」「月与薰」为主题，于 10 月 1 日至 31 日举行「FLY ME TO THE MOON 展销会」。",
-   "Evangelion Store Tokyo-01 held the “Fly Me to the Moon Fair” from 1 to 31 October, themed on “Moon and Rei” and “Moon and Kaworu”.",
-   "EVANGELION STORE TOKYO-01では「月とレイ」「月とカヲル」をモチーフに、10月1日から31日まで「FLY ME TO THE MOONフェア」が開催された。",
-   "EVANGELION STORE TOKYO-01에서는 「달과 레이」「달과 카오루」를 모티프로 10월 1일부터 31일까지 「FLY ME TO THE MOON 페어」가 열렸다.",
-   "Evangelion Store Tokyo-01 celebró la «feria Fly Me to the Moon» del 1 al 31 de octubre, con los motivos «Luna y Rei» y «Luna y Kaworu».",
-   "L'Evangelion Store Tokyo-01 a tenu la « foire Fly Me to the Moon » du 1er au 31 octobre, sur les motifs « Lune et Rei » et « Lune et Kaworu »."
-  ],
-  "p1": [
-   "日期／期間：2017-09-22",
-   "日期／期間：2017-09-22",
-   "日期／期间：2017-09-22",
-   "Date / Period: 2017-09-22",
-   "日付・期間：2017-09-22",
-   "날짜·기간：2017-09-22",
-   "Fecha / periodo: 2017-09-22",
-   "Date / période : 2017-09-22"
-  ]
- }
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-29"
 }

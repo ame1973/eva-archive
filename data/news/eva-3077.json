@@ -1,83 +1,185 @@
 {
- "id": "eva-3077",
- "publishedAt": "2017-07-26",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/3077",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-07-26"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "「福音戰士與日本刀展」於熊本縣立美術館分館舉行 “Evangelion and Japanese Swords” Exhibition Held at the Kumamoto Prefectural Museum of Art Annex 「ヱヴァンゲリヲンと日本刀展」熊本県立美術館分館で開催|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/3077",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2017 年 7 月 26 日",
-   "2017 年 7 月 26 日",
-   "2017 年 7 月 26 日",
-   "26 Jul 2017",
-   "2017年7月26日",
-   "2017년 7월 26일",
-   "26 jul 2017",
-   "26 juil. 2017"
+  "id": "eva-3077",
+  "publishedAt": "2017-07-26",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2017-07-27",
+    "end": "2017-08-20"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/3077",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-07-26"
+    }
   ],
-  "t": [
-   "「福音戰士與日本刀展」於熊本縣立美術館分館舉行",
-   "「福音戰士與日本刀展」喺熊本縣立美術館分館舉行",
-   "「福音战士与日本刀展」于熊本县立美术馆分馆举行",
-   "“Evangelion and Japanese Swords” Exhibition Held at the Kumamoto Prefectural Museum of Art Annex",
-   "「ヱヴァンゲリヲンと日本刀展」熊本県立美術館分館で開催",
-   "「에반게리온과 일본도전」 구마모토현립미술관 분관에서 개최",
-   "Exposición «Evangelion y las espadas japonesas» en el anexo del Museo Prefectural de Arte de Kumamoto",
-   "Exposition « Evangelion et les sabres japonais » à l'annexe du musée préfectoral d'art de Kumamoto"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "巡迴全國的「福音戰士與日本刀展」重新啟動，於 7 月 27 日至 8 月 20 日在熊本縣立美術館分館舉行。",
-   "巡迴全國嘅「福音戰士與日本刀展」重新啟動，喺 7 月 27 日至 8 月 20 日喺熊本縣立美術館分館舉行。",
-   "巡回全国的「福音战士与日本刀展」重新启动，于 7 月 27 日至 8 月 20 日在熊本县立美术馆分馆举行。",
-   "The touring “Evangelion and Japanese Swords” exhibition restarted at the Kumamoto Prefectural Museum of Art Annex from 27 July to 20 August.",
-   "全国巡回中の「ヱヴァンゲリヲンと日本刀展」が再始動し、7月27日から8月20日まで熊本県立美術館分館で開催された。",
-   "전국 순회 중인 「에반게리온과 일본도전」이 재시동해 7월 27일부터 8월 20일까지 구마모토현립미술관 분관에서 열렸다.",
-   "La exposición itinerante «Evangelion y las espadas japonesas» se reanudó en el anexo del Museo Prefectural de Arte de Kumamoto del 27 de julio al 20 de agosto.",
-   "L'exposition itinérante « Evangelion et les sabres japonais » a repris à l'annexe du musée préfectoral d'art de Kumamoto du 27 juillet au 20 août."
+  "search": "ヱヴァンゲリヲンと日本刀展 熊本県立美術館分館 刀野薙 NATAYANAGI 山下いくと 宮入 銘切りプレート 熊本城|cat.news",
+  "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-31b5abb33dffe8c8afb1d7dcf31b8d32.webp",
+  "link": "https://www.eva-info.jp/3077",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2017 年 7 月 26 日",
+      "2017 年 7 月 26 日",
+      "2017 年 7 月 26 日",
+      "26 Jul 2017",
+      "2017年7月26日",
+      "2017년 7월 26일",
+      "26 jul 2017",
+      "26 juil. 2017"
+    ],
+    "t": [
+      "「福音戰士與日本刀展」於熊本縣立美術館分館舉行",
+      "「福音戰士與日本刀展」於熊本縣立美術館分館舉行",
+      "“福音战士与日本刀展”于熊本县立美术馆分馆举行",
+      "“Evangelion and Japanese Swords” Exhibition Held at the Kumamoto Prefectural Museum of Art Annex",
+      "「ヱヴァンゲリヲンと日本刀展」熊本県立美術館分館で開催",
+      "「에반게리온과 일본도전」 구마모토현립미술관 분관에서 개최",
+      "Exposición «Evangelion y las espadas japonesas» en el anexo del Museo Prefectural de Arte de Kumamoto",
+      "Exposition « Evangelion et les sabres japonais » à l'annexe du musée préfectoral d'art de Kumamoto"
+    ],
+    "short": [
+      "巡迴全國的「福音戰士與日本刀展」重新啟動，於2017年7月27日（星期四）至8月20日（星期日）在熊本縣立美術館分館舉行，星期一休館。",
+      "巡迴全國的「福音戰士與日本刀展」重新啟動，於2017年7月27日（星期四）至8月20日（星期日）在熊本縣立美術館分館舉行，星期一休館。",
+      "巡回全国的“福音战士与日本刀展”重新启动，于2017年7月27日（星期四）至8月20日（星期日）在熊本县立美术馆分馆举行，星期一休馆。",
+      "The touring “Evangelion and Japanese Swords” exhibition restarted at the Kumamoto Prefectural Museum of Art Annex from Thursday 27 July to Sunday 20 August 2017, closed Mondays.",
+      "全国巡回中の「ヱヴァンゲリヲンと日本刀展」が再始動し、2017年7月27日（木）から8月20日（日）まで熊本県立美術館分館で開催され、月曜日は休館だった。",
+      "전국 순회 중인 「에반게리온과 일본도전」이 재시동해 2017년 7월 27일 목요일부터 8월 20일 일요일까지 구마모토현립미술관 분관에서 열렸고, 월요일은 휴관이었다.",
+      "La exposición itinerante «Evangelion y las espadas japonesas» se reanudó en el anexo del Museo Prefectural de Arte de Kumamoto del jueves 27 de julio al domingo 20 de agosto de 2017, cerrada los lunes.",
+      "L'exposition itinérante « Evangelion et les sabres japonais » a repris à l'annexe du musée préfectoral d'art de Kumamoto du jeudi 27 juillet au dimanche 20 août 2017, fermée le lundi."
+    ],
+    "full": [
+      "<h4>概要</h4><p>巡迴全國的「ヱヴァンゲリヲンと日本刀展」（福音戰士與日本刀展）重新啟動，於2017年7月27日（星期四）至8月20日（星期日）在熊本縣立美術館分館（〒860-0001 熊本県熊本市中央区千葉城町2-18）舉行。</p><h4>詳情</h4><p>展品包括全國刀匠打造的槍、刀劍與受作品啟發的原創刀作，如山下育人（山下いくと）為本展設計、宮入氏製作的薙刀「刀野薙（NATAYANAGI）」。會場有刀匠銘切牌實演販售及「EVA STORE in 日本刀展」，販售展覽限定商品。開放時間：星期二至五9:30–18:30，星期六、日及公眾假期9:30–17:15，入館至閉館前30分鐘；星期一休館，星期一為假期時開館、翌日休館。分館位於熊本城石垣正前方，建築採用天草自然石，可眺望地震後修繕中的熊本城天守與櫓。</p><h4>相關資訊</h4><p>一般預售票當時經 Seven Ticket、Lawson Ticket（L code：82227）、Ticket Pia（P code：991-111）、e+、熊日 Play Guide、蔦屋書店熊本三年坂、Animate、長崎書店發售。主辦專頁連結於2026年12月29日查閱時已失效（404）。</p>",
+      "<h4>概要</h4><p>巡迴全國的「ヱヴァンゲリヲンと日本刀展」（福音戰士與日本刀展）重新啟動，於2017年7月27日（星期四）至8月20日（星期日）在熊本縣立美術館分館（〒860-0001 熊本県熊本市中央区千葉城町2-18）舉行。</p><h4>詳情</h4><p>展品包括全國刀匠打造的槍、刀劍與受作品啟發的原創刀作，如山下育人（山下いくと）為本展設計、宮入氏製作的薙刀「刀野薙（NATAYANAGI）」。會場有刀匠銘切牌實演販售及「EVA STORE in 日本刀展」，販售展覽限定商品。開放時間：星期二至五9:30–18:30，星期六、日及公眾假期9:30–17:15，入館至閉館前30分鐘；星期一休館，星期一為假期時開館、翌日休館。分館位於熊本城石垣正前方，建築採用天草自然石，可眺望地震後修繕中的熊本城天守與櫓。</p><h4>相關資訊</h4><p>一般預售票當時經 Seven Ticket、Lawson Ticket（L code：82227）、Ticket Pia（P code：991-111）、e+、熊日 Play Guide、蔦屋書店熊本三年坂、Animate、長崎書店發售。主辦專頁連結於2026年12月29日查閱時已失效（404）。</p>",
+      "<h4>概要</h4><p>巡回全国的“ヱヴァンゲリヲンと日本刀展”（福音战士与日本刀展）重新启动，于2017年7月27日（星期四）至8月20日（星期日）在熊本县立美术馆分馆（〒860-0001 熊本県熊本市中央区千叶城町2-18）举行。</p><h4>详情</h4><p>展品包括全国刀匠打造的枪、刀剑与受作品启发的原创刀作，如山下育人（山下いくと）为本展设计、宫入氏制作的薙刀“刀野薙（NATAYANAGI）”。会场有刀匠铭切牌实演贩售及“EVA STORE in 日本刀展”，贩售展览限定商品。开放时间：星期二至五9:30–18:30，星期六、日及公众假期9:30–17:15，入馆至闭馆前30分钟；星期一休馆，星期一为假期时开馆、翌日休馆。分馆位于熊本城石垣正前方，建筑采用天草自然石，可眺望地震后修缮中的熊本城天守与橹。</p><h4>相关信息</h4><p>一般预售票当时经 Seven Ticket、Lawson Ticket（L code：82227）、Ticket Pia（P code：991-111）、e+、熊日 Play Guide、茑屋书店熊本三年坂、Animate、长崎书店发售。主办专页连结于2026年12月29日查阅时已失效（404）。</p>",
+      "<h4>Overview</h4><p>The nationwide touring “Evangelion and Japanese Swords” exhibition restarted at the Kumamoto Prefectural Museum of Art Annex (2-18 Chibajō-machi, Chūō-ku, Kumamoto, 860-0001) from Thursday 27 July to Sunday 20 August 2017.</p><h4>Details</h4><p>Exhibits included spears, swords and original blades inspired by the work, forged by swordsmiths from across Japan, such as the naginata “Natayanagi” designed by Ikuto Yamashita for the exhibition and made by Miyairi. Swordsmiths demonstrated and sold engraved name plates, and an Eva Store in the exhibition sold exhibition-exclusive goods. Hours were 9:30–18:30 Tuesday to Friday and 9:30–17:15 on Saturdays, Sundays and holidays, last entry 30 minutes before closing; closed Mondays, or the following day when Monday was a holiday. The annex faces Kumamoto Castle’s stone walls, is built with natural Amakusa stone, and overlooks the castle keep and turrets then under repair after the earthquake.</p><h4>Related</h4><p>General advance tickets were sold through Seven Ticket, Lawson Ticket (L code 82227), Ticket Pia (P code 991-111), e+, Kumanichi Play Guide, Tsutaya Books Kumamoto Sannenzaka, Animate and Nagasaki Shoten. The organiser page returned 404 when checked on 29 December 2026.</p>",
+      "<h4>概要</h4><p>全国巡回中の「ヱヴァンゲリヲンと日本刀展」が再始動し、2017年7月27日（木）から8月20日（日）まで熊本県立美術館分館（〒860-0001 熊本県熊本市中央区千葉城町2-18）で開催された。</p><h4>詳細</h4><p>全国の刀匠が製作した槍や刀剣、作品から着想したオリジナルの刀剣を展示し、山下いくと氏が本展のためにデザインし宮入氏が手がけた薙刀「刀野薙（NATAYANAGI）」も含まれた。刀匠による銘切りプレートの実演販売や「エヴァストアin日本刀展」での限定グッズ販売も行われた。開館時間は火〜金9:30〜18:30、土・日・祝9:30〜17:15、入館は閉館30分前まで。月曜日休館で、月曜が祝日の場合は開館し翌日休館。分館は熊本城の石垣の目の前にあり、天草の自然石を用いた建物から、地震後に修繕中の天守閣や櫓を眺めることができた。</p><h4>関連情報</h4><p>一般前売券はセブンチケット、ローソンチケット（Lコード：82227）、チケットぴあ（Pコード：991-111）、イープラス、熊日プレイガイド、蔦屋書店 熊本三年坂、アニメイト、長崎書店で発売された。主催ページは2026年12月29日確認時点で404だった。</p>",
+      "<h4>개요</h4><p>전국 순회 중인 「에반게리온과 일본도전」이 재시동해 2017년 7월 27일 목요일부터 8월 20일 일요일까지 구마모토현립미술관 분관(〒860-0001 구마모토현 구마모토시 주오구 지바조마치 2-18)에서 열렸다.</p><h4>상세</h4><p>전국의 도검장이 만든 창과 도검, 작품에서 착안한 오리지널 도검을 전시했고, 야마시타 이쿠토가 이 전시를 위해 디자인하고 미야이리가 만든 나기나타 「나타야나기(NATAYANAGI)」도 포함됐다. 도검장의 명절 플레이트 실연 판매와 「EVA STORE in 일본도전」의 한정 상품 판매도 있었다. 개관 시간은 화~금 9:30~18:30, 토·일·공휴일 9:30~17:15, 입관은 폐관 30분 전까지였고 월요일은 휴관, 월요일이 공휴일이면 개관하고 다음 날 휴관이었다. 분관은 구마모토성 석벽 바로 앞에 있으며 아마쿠사 자연석 건물에서 지진 후 수리 중이던 천수와 망루를 볼 수 있었다.</p><h4>관련 정보</h4><p>일반 예매권은 세븐티켓, 로손티켓(L 코드 82227), 티켓피아(P 코드 991-111), e+, 구마니치 플레이가이드, 쓰타야서점 구마모토 산넨자카, 애니메이트, 나가사키서점에서 판매됐다. 주최 페이지는 2026년 12월 29일 확인 시 404였다.</p>",
+      "<h4>Resumen</h4><p>La exposición itinerante nacional «Evangelion y las espadas japonesas» se reanudó en el anexo del Museo Prefectural de Arte de Kumamoto (2-18 Chibajō-machi, Chūō-ku, Kumamoto, 860-0001) del jueves 27 de julio al domingo 20 de agosto de 2017.</p><h4>Detalles</h4><p>Se expusieron lanzas, espadas y hojas originales inspiradas en la obra, forjadas por herreros de todo Japón, como la naginata «Natayanagi» diseñada por Ikuto Yamashita para la exposición y realizada por Miyairi. Hubo demostración y venta de placas grabadas por herreros y una Eva Store con productos exclusivos. Horario: martes a viernes 9:30–18:30, sábados, domingos y festivos 9:30–17:15, última entrada 30 minutos antes del cierre; cerrado los lunes, o al día siguiente si el lunes era festivo. El anexo está frente a los muros de piedra del castillo de Kumamoto, construido con piedra natural de Amakusa, con vistas a la torre y torretas en reparación tras el terremoto.</p><h4>Relacionado</h4><p>Las entradas anticipadas generales se vendían en Seven Ticket, Lawson Ticket (código L 82227), Ticket Pia (código P 991-111), e+, Kumanichi Play Guide, Tsutaya Books Kumamoto Sannenzaka, Animate y Nagasaki Shoten. La página del organizador devolvió 404 el 29 de diciembre de 2026.</p>",
+      "<h4>Aperçu</h4><p>L'exposition itinérante nationale « Evangelion et les sabres japonais » a repris à l'annexe du musée préfectoral d'art de Kumamoto (2-18 Chibajō-machi, Chūō-ku, Kumamoto, 860-0001) du jeudi 27 juillet au dimanche 20 août 2017.</p><h4>Détails</h4><p>Elle présentait lances, sabres et lames originales inspirées de l'œuvre, forgés par des forgerons de tout le Japon, dont la naginata « Natayanagi » conçue par Ikuto Yamashita pour l'exposition et réalisée par Miyairi. Démonstration et vente de plaques gravées par les forgerons et Eva Store avec produits exclusifs. Horaires : mardi à vendredi 9h30–18h30, samedis, dimanches et jours fériés 9h30–17h15, dernière entrée 30 minutes avant la fermeture ; fermé le lundi, ou le lendemain si le lundi était férié. L'annexe fait face aux murs de pierre du château de Kumamoto, en pierre naturelle d'Amakusa, avec vue sur le donjon et les tourelles alors en réparation après le séisme.</p><h4>Liens</h4><p>Les billets anticipés généraux étaient vendus via Seven Ticket, Lawson Ticket (code L 82227), Ticket Pia (code P 991-111), e+, Kumanichi Play Guide, Tsutaya Books Kumamoto Sannenzaka, Animate et Nagasaki Shoten. La page de l'organisateur renvoyait 404 le 29 décembre 2026.</p>"
+    ],
+    "d": [
+      "巡迴全國的「福音戰士與日本刀展」重新啟動，於2017年7月27日（星期四）至8月20日（星期日）在熊本縣立美術館分館舉行，星期一休館。",
+      "巡迴全國的「福音戰士與日本刀展」重新啟動，於2017年7月27日（星期四）至8月20日（星期日）在熊本縣立美術館分館舉行，星期一休館。",
+      "巡回全国的“福音战士与日本刀展”重新启动，于2017年7月27日（星期四）至8月20日（星期日）在熊本县立美术馆分馆举行，星期一休馆。",
+      "The touring “Evangelion and Japanese Swords” exhibition restarted at the Kumamoto Prefectural Museum of Art Annex from Thursday 27 July to Sunday 20 August 2017, closed Mondays.",
+      "全国巡回中の「ヱヴァンゲリヲンと日本刀展」が再始動し、2017年7月27日（木）から8月20日（日）まで熊本県立美術館分館で開催され、月曜日は休館だった。",
+      "전국 순회 중인 「에반게리온과 일본도전」이 재시동해 2017년 7월 27일 목요일부터 8월 20일 일요일까지 구마모토현립미술관 분관에서 열렸고, 월요일은 휴관이었다.",
+      "La exposición itinerante «Evangelion y las espadas japonesas» se reanudó en el anexo del Museo Prefectural de Arte de Kumamoto del jueves 27 de julio al domingo 20 de agosto de 2017, cerrada los lunes.",
+      "L'exposition itinérante « Evangelion et les sabres japonais » a repris à l'annexe du musée préfectoral d'art de Kumamoto du jeudi 27 juillet au dimanche 20 août 2017, fermée le lundi."
+    ],
+    "p1": [
+      "會期：2017年7月27日（星期四）至8月20日（星期日）",
+      "會期：2017年7月27日（星期四）至8月20日（星期日）",
+      "会期：2017年7月27日（星期四）至8月20日（星期日）",
+      "Run: Thursday 27 July to Sunday 20 August 2017",
+      "会期：2017年7月27日（木）〜8月20日（日）",
+      "회기: 2017년 7월 27일 목요일~8월 20일 일요일",
+      "Periodo: jueves 27 de julio a domingo 20 de agosto de 2017",
+      "Période : jeudi 27 juillet au dimanche 20 août 2017"
+    ],
+    "p2": [
+      "會場：熊本縣立美術館分館；星期一休館",
+      "會場：熊本縣立美術館分館；星期一休館",
+      "会场：熊本县立美术馆分馆；星期一休馆",
+      "Venue: Kumamoto Prefectural Museum of Art Annex; closed Mondays",
+      "会場：熊本県立美術館分館、月曜日休館",
+      "회장: 구마모토현립미술관 분관, 월요일 휴관",
+      "Lugar: anexo del Museo Prefectural de Arte de Kumamoto; cerrado los lunes",
+      "Lieu : annexe du musée préfectoral d'art de Kumamoto ; fermé le lundi"
+    ],
+    "gal1": [
+      "黑底上的長槍展品",
+      "黑底上的長槍展品",
+      "黑底上的长枪展品",
+      "Long spear exhibit on a black background",
+      "黒地に置かれた槍の展示品",
+      "검은 바탕 위 긴 창의 전시품",
+      "Lanza larga expuesta sobre fondo negro",
+      "Longue lance exposée sur fond noir"
+    ],
+    "gal2": [
+      "紅金色刀柄的短刀展品，黑底",
+      "紅金色刀柄的短刀展品，黑底",
+      "红金色刀柄的短刀展品，黑底",
+      "Short blade with red-and-gold hilt on a black background",
+      "赤と金の柄の短刀、黒地",
+      "붉고 금색 자루의 단도, 검은 바탕",
+      "Hoja corta con empuñadura roja y dorada sobre fondo negro",
+      "Lame courte à manche rouge et or sur fond noir"
+    ],
+    "gal3": [
+      "紫色薙刀「刀野薙（NATAYANAGI）」展品",
+      "紫色薙刀「刀野薙（NATAYANAGI）」展品",
+      "紫色薙刀“刀野薙（NATAYANAGI）”展品",
+      "Purple naginata “Natayanagi” exhibit",
+      "紫の薙刀「刀野薙（NATAYANAGI）」展示品",
+      "보라색 나기나타 「나타야나기(NATAYANAGI)」 전시품",
+      "Naginata morada «Natayanagi» expuesta",
+      "Naginata violette « Natayanagi » exposée"
+    ],
+    "gal4": [
+      "兩名刀匠在會場實演銘切牌製作",
+      "兩名刀匠在會場實演銘切牌製作",
+      "两名刀匠在会场实演铭切牌制作",
+      "Two swordsmiths demonstrating engraved name-plate making at the venue",
+      "会場で銘切りプレートを実演制作する刀匠2名",
+      "회장에서 명절 플레이트 제작을 실연하는 도검장 2명",
+      "Dos herreros demostrando el grabado de placas en el recinto",
+      "Deux forgerons démontrant la gravure de plaques sur place"
+    ],
+    "gal5": [
+      "熊本縣立美術館分館外觀與熊本城石垣",
+      "熊本縣立美術館分館外觀與熊本城石垣",
+      "熊本县立美术馆分馆外观与熊本城石垣",
+      "Kumamoto Prefectural Museum of Art Annex exterior and Kumamoto Castle stone wall",
+      "熊本県立美術館分館の外観と熊本城の石垣",
+      "구마모토현립미술관 분관 외관과 구마모토성 석벽",
+      "Exterior del anexo del museo y muro de piedra del castillo de Kumamoto",
+      "Extérieur de l'annexe du musée et mur de pierre du château de Kumamoto"
+    ]
+  },
+  "eventVenue": {
+    "name": "熊本県立美術館 分館",
+    "streetAddress": "千葉城町2-18",
+    "addressLocality": "熊本市中央区, 熊本県",
+    "postalCode": "860-0001",
+    "addressCountry": "JP"
+  },
+  "related": [
+    "collab:e1",
+    "news:eva-3254"
   ],
-  "full": [
-   "<h4>概要</h4><p>巡迴全國的「福音戰士與日本刀展」重新啟動，於 7 月 27 日至 8 月 20 日在熊本縣立美術館分館舉行。</p><h4>詳情</h4><p>展品包括全國刀匠打造的槍、刀劍與受作品啟發的原創刀作，如山下育人設計、宮入製作的薙刀「刀野薙（NATAYANAGI）」；另有刀匠銘切牌實演販售及 EVA STORE in 日本刀展限定商品，會場可眺望修繕中的熊本城，逢星期一休館（假期順延）。</p>",
-   "<h4>概要</h4><p>巡迴全國嘅「福音戰士與日本刀展」重新啟動，喺 7 月 27 日至 8 月 20 日喺熊本縣立美術館分館舉行。</p><h4>詳情</h4><p>展品包括全國刀匠打造嘅槍、刀劍同受作品啟發嘅原創刀作，如山下育人設計、宮入製作嘅薙刀「刀野薙（NATAYANAGI）」；另有刀匠銘切牌實演販售同 EVA STORE in 日本刀展限定商品，會場可以眺望修繕中嘅熊本城，逢星期一休館（假期順延）。</p>",
-   "<h4>概要</h4><p>巡回全国的「福音战士与日本刀展」重新启动，于 7 月 27 日至 8 月 20 日在熊本县立美术馆分馆举行。</p><h4>详情</h4><p>展品包括全国刀匠打造的枪、刀剑与受作品启发的原创刀作，如山下育人设计、宫入制作的薙刀「刀野薙（NATAYANAGI）」；另有刀匠铭切牌实演贩售及 EVA STORE in 日本刀展限定商品，会场可眺望修缮中的熊本城，逢星期一休馆（假期顺延）。</p>",
-   "<h4>Overview</h4><p>The touring “Evangelion and Japanese Swords” exhibition restarted at the Kumamoto Prefectural Museum of Art Annex from 27 July to 20 August.</p><h4>Details</h4><p>Exhibits included spears, swords and original blades inspired by the work, forged by swordsmiths nationwide, such as the naginata “Natayanagi” designed by Ikuto Yamashita and made by Miyairi. Swordsmiths demonstrated and sold engraved name plates, an Eva Store sold exhibition-exclusive goods, the venue overlooked Kumamoto Castle under repair, and it closed on Mondays (or the following day after a holiday Monday).</p>",
-   "<h4>概要</h4><p>全国巡回中の「ヱヴァンゲリヲンと日本刀展」が再始動し、7月27日から8月20日まで熊本県立美術館分館で開催された。</p><h4>詳細</h4><p>全国の刀匠が製作した槍や刀剣、作品に着想を得たオリジナルの刀が展示され、山下いくと氏がデザインし宮入氏が手がけた薙刀「刀野薙（NATAYANAGI）」も含まれた。刀匠による銘切りプレートの実演販売やエヴァストアin日本刀展の限定グッズもあり、会場からは修繕中の熊本城を眺められ、月曜日は休館（祝日の場合は翌日休館）だった。</p>",
-   "<h4>개요</h4><p>전국 순회 중인 「에반게리온과 일본도전」이 재시동해 7월 27일부터 8월 20일까지 구마모토현립미술관 분관에서 열렸다.</p><h4>상세</h4><p>전국 도검 장인이 제작한 창과 도검, 작품에서 영감을 받은 오리지널 칼이 전시됐고, 야마시타 이쿠토가 디자인하고 미야이리가 만든 나기나타 「나타야나기(NATAYANAGI)」도 포함됐다. 장인의 명절 플레이트 실연 판매와 에바 스토어 in 일본도전 한정 굿즈도 있었고, 회장에서는 수리 중인 구마모토성을 바라볼 수 있었으며, 월요일은 휴관(공휴일인 경우 다음 날 휴관)이었다.</p>",
-   "<h4>Resumen</h4><p>La exposición itinerante «Evangelion y las espadas japonesas» se reanudó en el anexo del Museo Prefectural de Arte de Kumamoto del 27 de julio al 20 de agosto.</p><h4>Detalles</h4><p>Se expusieron lanzas, espadas y hojas originales inspiradas en la obra, forjadas por herreros de todo el país, como la naginata «Natayanagi» diseñada por Ikuto Yamashita y fabricada por Miyairi. Hubo demostraciones y venta de placas grabadas por los herreros, una Eva Store con productos exclusivos, vistas al castillo de Kumamoto en reparación y cierre los lunes (o al día siguiente si era festivo).</p>",
-   "<h4>Aperçu</h4><p>L'exposition itinérante « Evangelion et les sabres japonais » a repris à l'annexe du musée préfectoral d'art de Kumamoto du 27 juillet au 20 août.</p><h4>Détails</h4><p>Étaient exposées lances, sabres et lames originales inspirées de l'œuvre, forgées par des forgerons de tout le pays, comme la naginata « Natayanagi » dessinée par Ikuto Yamashita et réalisée par Miyairi. Des forgerons démontraient et vendaient des plaques gravées, un Eva Store proposait des produits exclusifs, le lieu donnait sur le château de Kumamoto en réparation, et il fermait le lundi (ou le lendemain si férié).</p>"
+  "images": [
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-67407f806d83a24d6c52e8d684a6f3d5.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fe8b00c828c05a0f9fd0188014d4641f.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-352f31428914fd62a5ed19b32e6c86dc.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-60a58b941ae2d619ca2cc88c8533a3da.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e66d4686a24fe2dc33e6de7e10f68377.webp",
+      "altKey": "gal5"
+    }
   ],
-  "d": [
-   "巡迴全國的「福音戰士與日本刀展」重新啟動，於 7 月 27 日至 8 月 20 日在熊本縣立美術館分館舉行。",
-   "巡迴全國嘅「福音戰士與日本刀展」重新啟動，喺 7 月 27 日至 8 月 20 日喺熊本縣立美術館分館舉行。",
-   "巡回全国的「福音战士与日本刀展」重新启动，于 7 月 27 日至 8 月 20 日在熊本县立美术馆分馆举行。",
-   "The touring “Evangelion and Japanese Swords” exhibition restarted at the Kumamoto Prefectural Museum of Art Annex from 27 July to 20 August.",
-   "全国巡回中の「ヱヴァンゲリヲンと日本刀展」が再始動し、7月27日から8月20日まで熊本県立美術館分館で開催された。",
-   "전국 순회 중인 「에반게리온과 일본도전」이 재시동해 7월 27일부터 8월 20일까지 구마모토현립미술관 분관에서 열렸다.",
-   "La exposición itinerante «Evangelion y las espadas japonesas» se reanudó en el anexo del Museo Prefectural de Arte de Kumamoto del 27 de julio al 20 de agosto.",
-   "L'exposition itinérante « Evangelion et les sabres japonais » a repris à l'annexe du musée préfectoral d'art de Kumamoto du 27 juillet au 20 août."
-  ],
-  "p1": [
-   "日期／期間：2017-07-26",
-   "日期／期間：2017-07-26",
-   "日期／期间：2017-07-26",
-   "Date / Period: 2017-07-26",
-   "日付・期間：2017-07-26",
-   "날짜·기간：2017-07-26",
-   "Fecha / periodo: 2017-07-26",
-   "Date / période : 2017-07-26"
-  ]
- }
+  "coverage": {
+    "sourceImages": 6,
+    "detailsChecked": true,
+    "imagesOmitted": "og:image nihoutoukumamoto_top3.jpg is a cropped version of body poster nihoutoukumamoto_top4.jpg; counted once, wider body version kept."
+  },
+  "updatedAt": "2026-12-29"
 }
