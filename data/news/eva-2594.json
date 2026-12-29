@@ -1,90 +1,149 @@
 {
- "id": "eva-2594",
- "publishedAt": "2017-02-22",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2017-02-22",
-  "end": "2017-03-13"
- },
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/2594",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-02-22"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士×Unison League 聯動再啟動，第 13 號機與綾波零（暫稱）登場 Evangelion × Unison League collab restarts with Unit-13 and Rei Ayanami 【エヴァンゲリオン×ユニゾンリーグ】コラボイベント、再始動!!「第13号機」「アヤナミレイ(仮称)」など新規キャラが登場!!|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/2594",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2017 年 2 月 22 日",
-   "2017 年 2 月 22 日",
-   "2017 年 2 月 22 日",
-   "22 Feb 2017",
-   "2017年2月22日",
-   "2017년 2월 22일",
-   "22 feb 2017",
-   "22 févr. 2017"
+  "id": "eva-2594",
+  "publishedAt": "2017-02-22",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2017-02-22",
+    "end": "2017-03-13"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/2594",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-02-22"
+    }
   ],
-  "t": [
-   "福音戰士×Unison League 聯動再啟動，第 13 號機與綾波零（暫稱）登場",
-   "福音戰士×Unison League 聯動再啟動，第 13 號機同綾波零（暫稱）登場",
-   "福音战士×Unison League 联动再启动，第 13 号机与绫波零（暂称）登场",
-   "Evangelion × Unison League collab restarts with Unit-13 and Rei Ayanami",
-   "エヴァンゲリオン×ユニゾンリーグ再始動、第13号機・アヤナミレイ登場",
-   "에반게리온×유니즌리그 재시동, 13호기와 아야나미 레이 등장",
-   "Vuelve Evangelion × Unison League con la Unidad-13 y Rei",
-   "Retour d'Evangelion × Unison League avec Unité-13 et Rei"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "Ateam 手機遊戲第 2 彈聯動 2 月 22 日起舉行，加入《Q》角色與賽車隊內容。",
-   "Ateam 手機遊戲第 2 彈聯動 2 月 22 日起舉行，加入《Q》角色同賽車隊內容。",
-   "Ateam 手机游戏第 2 弹联动 2 月 22 日起举行，加入《Q》角色与赛车队内容。",
-   "Ateam's app ran collab 2 from 22 February, adding 3.0 characters and Racing content.",
-   "エイチームのアプリで第2弾コラボが2月22日から始まり、『Q』のキャラとレーシング要素が加わった。",
-   "에이팀 앱에서 제2탄 콜라보가 2월 22일부터 시작돼 'Q' 캐릭터와 레이싱 요소가 추가됐다.",
-   "La app de Ateam lanzó la colaboración 2 el 22 de febrero, con personajes de 3.0.",
-   "L'appli d'Ateam a lancé la collaboration 2 le 22 février, avec des personnages de 3.0."
+  "search": "Unison League ユニゾンリーグ Ateam エイチーム 福音戰士 第13號機 Mark.06 アヤナミレイ 破滅の影 エヴァレーシング襲来 |cat.news",
+  "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5222dad2a81bd52d5dd9def01809d15c.webp",
+  "link": "https://www.eva-info.jp/2594",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2017 年 2 月 22 日",
+      "2017 年 2 月 22 日",
+      "2017 年 2 月 22 日",
+      "22 Feb 2017",
+      "2017年2月22日",
+      "2017년 2월 22일",
+      "22 feb 2017",
+      "22 févr. 2017"
+    ],
+    "t": [
+      "福音戰士×Unison League聯動再啟動，第13號機與綾波零（暫稱）登場",
+      "福音戰士×Unison League聯動再啟動，第13號機與綾波零（暫稱）登場",
+      "福音战士×Unison League联动再启动，第13号机与绫波零（暂称）登场",
+      "Evangelion x Unison League collab restarts with Unit-13 and Rei Ayanami (tentative name)",
+      "エヴァンゲリオン×ユニゾンリーグ再始動、第13号機・アヤナミレイ（仮称）登場",
+      "에반게리온×유니즌리그 재시동, 13호기와 아야나미 레이(가칭) 등장",
+      "Vuelve Evangelion x Unison League con la Unidad-13 y Rei Ayanami (nombre provisional)",
+      "Retour d'Evangelion x Unison League avec l'Unité-13 et Rei Ayanami (nom provisoire)"
+    ],
+    "short": [
+      "Ateam手機遊戲第2彈聯動2017年2月22日至3月13日13:59舉行，加入《Q》角色、賽車隊內容與抽獎活動。",
+      "Ateam手機遊戲第2彈聯動2017年2月22日至3月13日13:59舉行，加入《Q》角色、賽車隊內容與抽獎活動。",
+      "Ateam手机游戏第2弹联动2017年2月22日至3月13日13:59举行，加入《Q》角色、赛车队内容与抽奖活动。",
+      "Ateam's mobile game collab 2 ran 22 February-13 March 2017 at 13:59, adding 3.0 characters, Racing content and a prize campaign.",
+      "エイチームのスマホゲーム第2弾コラボが2017年2月22日から3月13日13:59まで開催され、『Q』キャラとレーシング要素、抽選キャンペーンが加わった。",
+      "에이팀 모바일 게임 제2탄 콜라보가 2017년 2월 22일부터 3월 13일 13:59까지 열렸고 'Q' 캐릭터와 레이싱 요소, 추첨 캠페인이 추가됐다.",
+      "La colaboración 2 del juego móvil de Ateam duró del 22 de febrero al 13 de marzo de 2017 a las 13:59, con personajes de 3.0, contenido Racing y campaña de premios.",
+      "La collaboration 2 du jeu mobile d'Ateam a duré du 22 février au 13 mars 2017 à 13h59, avec personnages de 3.0, contenu Racing et campagne de prix."
+    ],
+    "full": [
+      "<h4>概要</h4><p>Ateam手機應用程式《Unison League（ユニゾンリーグ）》與福音戰士的期間限定第2彈聯動於2017年2月22日（星期三）開始，至3月13日（星期一）13:59結束，大量加入《福音戰士新劇場版：Q》角色。新聯動活動「破滅之影（破滅の影）」登場，第1彈聯動好評的「EVA Racing來襲！？（エヴァレーシング襲来!?）」亦復刻。</p><h4>詳情</h4><p>扭蛋加入第13號機、EVANGELION Mark.06等機體；標題所示新角色包括綾波零（暫稱）（アヤナミレイ（仮称））。繼第1彈後，福音戰士賽車隊的賽車女郎與新型賽車亦登場。聯動期間另有抽獎贈送福音戰士與福音戰士賽車隊商品的活動，詳情見活動網站；應用程式經App Store與Google Play下載。</p>",
+      "<h4>概要</h4><p>Ateam手機應用程式《Unison League（ユニゾンリーグ）》與福音戰士的期間限定第2彈聯動於2017年2月22日（星期三）開始，至3月13日（星期一）13:59結束，大量加入《福音戰士新劇場版：Q》角色。新聯動活動「破滅之影（破滅の影）」登場，第1彈聯動好評的「EVA Racing來襲！？（エヴァレーシング襲来!?）」亦復刻。</p><h4>詳情</h4><p>扭蛋加入第13號機、EVANGELION Mark.06等機體；標題所示新角色包括綾波零（暫稱）（アヤナミレイ（仮称））。繼第1彈後，福音戰士賽車隊的賽車女郎與新型賽車亦登場。聯動期間另有抽獎贈送福音戰士與福音戰士賽車隊商品的活動，詳情見活動網站；應用程式經App Store與Google Play下載。</p>",
+      "<h4>概要</h4><p>Ateam手机应用程式《Unison League（ユニゾンリーグ）》与福音战士的期间限定第2弹联动于2017年2月22日（星期三）开始，至3月13日（星期一）13:59结束，大量加入《福音战士新剧场版：Q》角色。新联动活动“破灭之影（破灭の影）”登场，第1弹联动好评的“EVA Racing来袭！？（エヴァレーシング袭来!?）”亦复刻。</p><h4>详情</h4><p>扭蛋加入第13号机、EVANGELION Mark.06等机体；标题所示新角色包括绫波零（暂称）（アヤナミレイ（仮称））。继第1弹后，福音战士赛车队的赛车女郎与新型赛车亦登场。联动期间另有抽奖赠送福音战士与福音战士赛车队商品的活动，详情见活动网站；应用程式经App Store与Google Play下载。</p>",
+      "<h4>Overview</h4><p>The limited-time second Evangelion collaboration in Ateam's mobile app Unison League began on Wednesday 22 February 2017 and ended at 13:59 on Monday 13 March, adding many characters from Evangelion: 3.0 You Can (Not) Redo. The new collaboration quest 'Shadow of Ruin' appeared, and the popular first-collaboration 'Eva Racing Invasion!?' returned.</p><h4>Details</h4><p>The gacha added units including Unit-13 and EVANGELION Mark.06; new characters named in the headline included Rei Ayanami (tentative name). As in the first collaboration, Evangelion Racing race queens and the new racing machine also appeared. A campaign during the period gave away Evangelion and Evangelion Racing goods by lottery, with details on the campaign site; the app was downloadable from the App Store and Google Play.</p>",
+      "<h4>概要</h4><p>エイチームのスマホアプリ『ユニゾンリーグ』にて、エヴァンゲリオンとの期間限定第2弾コラボイベントが2017年2月22日（水）から3月13日（月）13:59まで開催された。新たに『ヱヴァンゲリヲン新劇場版:Q』のキャラクターが大量追加され、新コラボイベント「破滅の影」が登場し、第1弾コラボで好評だった「エヴァレーシング襲来!?」も復刻した。</p><h4>詳細</h4><p>ガチャでは「第13号機」「EVANGELION Mark.06」などの機体が大量追加され、見出しの新規キャラには「アヤナミレイ（仮称）」が含まれた。第1弾コラボに引き続き「エヴァンゲリオンレーシング」のレースクイーンや新型レーシングマシンも登場した。コラボ期間中にはエヴァンゲリオン、エヴァンゲリオンレーシンググッズが抽選で当たるキャンペーンも実施され、詳細はキャンペーンサイトで確認できた。アプリはApp StoreとGoogle Playからダウンロードできた。</p>",
+      "<h4>개요</h4><p>에이팀 모바일 앱 '유니즌리그'에서 에반게리온과의 기간 한정 제2탄 콜라보 이벤트가 2017년 2월 22일(수)부터 3월 13일(월) 13:59까지 열렸다. '에반게리온 신극장판: Q' 캐릭터가 대량 추가됐고 새 콜라보 이벤트 「파멸의 그림자」가 등장했으며 제1탄에서 호평받은 「에바 레이싱 습래!?」도 복각했다.</p><h4>상세</h4><p>가챠에서는 13호기, EVANGELION Mark.06 등 기체가 대량 추가됐고 제목의 신규 캐릭터에는 아야나미 레이(가칭)가 포함됐다. 제1탄에 이어 에반게리온 레이싱 레이스퀸과 신형 레이싱 머신도 등장했다. 콜라보 기간 중에는 에반게리온, 에반게리온 레이싱 굿즈가 추첨으로 당첨되는 캠페인도 실시됐고 자세한 내용은 캠페인 사이트에서 확인할 수 있었다. 앱은 App Store와 Google Play에서 다운로드할 수 있었다.</p>",
+      "<h4>Resumen</h4><p>La segunda colaboración limitada con Evangelion en la app móvil Unison League de Ateam comenzó el miércoles 22 de febrero de 2017 y terminó a las 13:59 del lunes 13 de marzo, añadiendo muchos personajes de Evangelion: 3.0 You Can (Not) Redo. Apareció la nueva misión «Sombra de la ruina» y volvió la popular «¡Invasión Eva Racing!?» de la primera colaboración.</p><h4>Detalles</h4><p>El gacha añadió unidades como la Unidad-13 y EVANGELION Mark.06; entre los nuevos personajes del titular estaba Rei Ayanami (nombre provisional). Como en la primera colaboración, también aparecieron las race queens de Evangelion Racing y la nueva máquina de carreras. Una campaña durante el periodo sorteaba productos de Evangelion y Evangelion Racing, con detalles en el sitio de la campaña; la app podía descargarse en App Store y Google Play.</p>",
+      "<h4>Aperçu</h4><p>La deuxième collaboration limitée avec Evangelion dans l'appli mobile Unison League d'Ateam a commencé le mercredi 22 février 2017 et s'est terminée à 13h59 le lundi 13 mars, ajoutant de nombreux personnages d'Evangelion: 3.0 You Can (Not) Redo. La nouvelle quête « Ombre de la ruine » est apparue et la populaire « Invasion Eva Racing !? » de la première collaboration est revenue.</p><h4>Détails</h4><p>Le gacha a ajouté des unités dont l'Unité-13 et EVANGELION Mark.06 ; parmi les nouveaux personnages du titre figurait Rei Ayanami (nom provisoire). Comme lors de la première collaboration, les race queens d'Evangelion Racing et la nouvelle machine de course sont aussi apparues. Une campagne pendant la période faisait gagner par tirage des produits Evangelion et Evangelion Racing, avec détails sur le site de la campagne ; l'appli était téléchargeable sur l'App Store et Google Play.</p>"
+    ],
+    "d": [
+      "Ateam手機遊戲第2彈聯動2017年2月22日至3月13日13:59舉行，加入《Q》角色、賽車隊內容與抽獎活動。",
+      "Ateam手機遊戲第2彈聯動2017年2月22日至3月13日13:59舉行，加入《Q》角色、賽車隊內容與抽獎活動。",
+      "Ateam手机游戏第2弹联动2017年2月22日至3月13日13:59举行，加入《Q》角色、赛车队内容与抽奖活动。",
+      "Ateam's mobile game collab 2 ran 22 February-13 March 2017 at 13:59, adding 3.0 characters, Racing content and a prize campaign.",
+      "エイチームのスマホゲーム第2弾コラボが2017年2月22日から3月13日13:59まで開催され、『Q』キャラとレーシング要素、抽選キャンペーンが加わった。",
+      "에이팀 모바일 게임 제2탄 콜라보가 2017년 2월 22일부터 3월 13일 13:59까지 열렸고 'Q' 캐릭터와 레이싱 요소, 추첨 캠페인이 추가됐다.",
+      "La colaboración 2 del juego móvil de Ateam duró del 22 de febrero al 13 de marzo de 2017 a las 13:59, con personajes de 3.0, contenido Racing y campaña de premios.",
+      "La collaboration 2 du jeu mobile d'Ateam a duré du 22 février au 13 mars 2017 à 13h59, avec personnages de 3.0, contenu Racing et campagne de prix."
+    ],
+    "p1": [
+      "期間：2017年2月22日（星期三）至3月13日（星期一）13:59",
+      "期間：2017年2月22日（星期三）至3月13日（星期一）13:59",
+      "期间：2017年2月22日（星期三）至3月13日（星期一）13:59",
+      "Period: Wednesday 22 February-Monday 13 March 2017, 13:59",
+      "期間：2017年2月22日（水）〜3月13日（月）13:59",
+      "기간: 2017년 2월 22일(수)~3월 13일(월) 13:59",
+      "Periodo: miércoles 22 de febrero-lunes 13 de marzo de 2017, 13:59",
+      "Période : mercredi 22 février-lundi 13 mars 2017, 13h59"
+    ],
+    "p2": [
+      "平台：Ateam《Unison League》手機應用程式",
+      "平台：Ateam《Unison League》手機應用程式",
+      "平台：Ateam《Unison League》手机应用程式",
+      "Platform: Ateam Unison League mobile app",
+      "プラットフォーム：エイチーム『ユニゾンリーグ』スマホアプリ",
+      "플랫폼: 에이팀 '유니즌리그' 모바일 앱",
+      "Plataforma: app móvil Unison League de Ateam",
+      "Plateforme : appli mobile Unison League d'Ateam"
+    ],
+    "gal1": [
+      "《Q》角色化身（Avatar）解禁圖",
+      "《Q》角色化身（Avatar）解禁圖",
+      "《Q》角色化身（Avatar）解禁图",
+      "Evangelion: 3.0 character avatars unlocked illustration",
+      "『Q』キャラクターアバター解禁イラスト",
+      "'Q' 캐릭터 아바타 해금 일러스트",
+      "Ilustración de avatares de personajes de Evangelion: 3.0 desbloqueados",
+      "Illustration des avatars de personnages d'Evangelion: 3.0 débloqués"
+    ],
+    "gal2": [
+      "聯動活動「破滅之影」遊戲畫面",
+      "聯動活動「破滅之影」遊戲畫面",
+      "联动活动“破灭之影”游戏画面",
+      "Collaboration quest 'Shadow of Ruin' gameplay screens",
+      "コラボイベント「破滅の影」ゲーム画面",
+      "콜라보 이벤트 「파멸의 그림자」 게임 화면",
+      "Pantallas de la misión «Sombra de la ruina»",
+      "Écrans de la quête « Ombre de la ruine »"
+    ],
+    "gal3": [
+      "聯動活動「Racing來襲」賽車女郎與賽車遊戲畫面",
+      "聯動活動「Racing來襲」賽車女郎與賽車遊戲畫面",
+      "联动活动“Racing来袭”赛车女郎与赛车游戏画面",
+      "Collaboration quest 'Racing Invasion' race queens and racing machine screens",
+      "コラボイベント「レーシング襲来」レースクイーンとマシン画面",
+      "콜라보 이벤트 「레이싱 습래」 레이스퀸과 머신 화면",
+      "Pantallas «Invasión Racing» con race queens y máquina de carreras",
+      "Écrans « Invasion Racing » avec race queens et machine de course"
+    ]
+  },
+  "related": [
+    "unison-league-evangelion-global-20170317",
+    "collab:gm164"
   ],
-  "full": [
-   "<h4>概要</h4><p>Ateam 手機應用程式《Unison League》與福音戰士的期間限定第 2 彈聯動於 2 月 22 日開始，大量加入《福音戰士新劇場版：Q》角色。新聯動活動「破滅之影」登場，第 1 彈好評的「EVA Racing 來襲！？」亦復刻；扭蛋加入第 13 號機、EVANGELION Mark.06 等機體，福音戰士賽車隊的賽車女郎與新型賽車亦繼續登場。</p><h4>詳情</h4><p>聯動期間為 2017 年 2 月 22 日至 3 月 13 日 13:59，期間另有抽獎贈送福音戰士與賽車隊商品的活動，詳情見活動網站。</p>",
-   "<h4>概要</h4><p>Ateam 手機應用程式《Unison League》同福音戰士嘅期間限定第 2 彈聯動喺 2 月 22 日開始，大量加入《福音戰士新劇場版：Q》角色。新聯動活動「破滅之影」登場，第 1 彈好評嘅「EVA Racing 來襲！？」亦復刻；扭蛋加入第 13 號機、EVANGELION Mark.06 等機體，福音戰士賽車隊嘅賽車女郎同新型賽車亦繼續登場。</p><h4>詳情</h4><p>聯動期間為 2017 年 2 月 22 日至 3 月 13 日 13:59，期間另有抽獎贈送福音戰士同賽車隊商品嘅活動，詳情見活動網站。</p>",
-   "<h4>概要</h4><p>Ateam 手机应用程序《Unison League》与福音战士的期间限定第 2 弹联动于 2 月 22 日开始，大量加入《福音战士新剧场版：Q》角色。新联动活动「破灭之影」登场，第 1 弹好评的「EVA Racing 来袭！？」亦复刻；扭蛋加入第 13 号机、EVANGELION Mark.06 等机体，福音战士赛车队的赛车女郎与新型赛车亦继续登场。</p><h4>详情</h4><p>联动期间为 2017 年 2 月 22 日至 3 月 13 日 13:59，期间另有抽奖赠送福音战士与赛车队商品的活动，详情见活动网站。</p>",
-   "<h4>Overview</h4><p>The second limited-time Evangelion collaboration in Ateam's smartphone app Unison League began on 22 February, adding many characters from Evangelion: 3.0. A new collab event, Shadow of Destruction, arrived alongside a revival of the popular first event Eva Racing Attack!?; the gacha added units including Unit-13 and Evangelion Mark.06, and Evangelion Racing race queens and the new racing machine also appeared.</p><h4>Details</h4><p>The collaboration ran 22 February–13 March 2017 until 13:59, with a prize draw for Evangelion and Racing goods during the period, detailed on the campaign site.</p>",
-   "<h4>概要</h4><p>エイチームのスマホアプリ『ユニゾンリーグ』でエヴァンゲリオンとの期間限定第2弾コラボが2月22日から開催され、『ヱヴァンゲリヲン新劇場版:Q』のキャラクターが大量追加された。新コラボイベント「破滅の影」と第1弾で好評だった「エヴァレーシング襲来!?」の復刻、ガチャへの「第13号機」「EVANGELION Mark.06」などの大量追加、エヴァンゲリオンレーシングのレースクイーンや新型レーシングマシーンの登場も行われた。</p><h4>詳細</h4><p>コラボ実施期間は2017年2月22日から3月13日13:59までで、期間中にはエヴァンゲリオン、エヴァンゲリオンレーシンググッズが抽選で当たるキャンペーンも実施された。</p>",
-   "<h4>개요</h4><p>에이팀 스마트폰 앱 '유니즌리그'에서 에반게리온과의 기간 한정 제2탄 콜라보가 2월 22일부터 열려 '에반게리온 신극장판: Q' 캐릭터가 대량 추가됐다. 새 콜라보 이벤트 '파멸의 그림자'와 제1탄에서 호평받은 '에바 레이싱 습격!?' 복각, 가챠에 '13호기', 'EVANGELION Mark.06' 등 대량 추가, 에반게리온 레이싱 레이스퀸과 신형 레이싱 머신 등장도 이뤄졌다.</p><h4>상세</h4><p>콜라보 기간은 2017년 2월 22일부터 3월 13일 13:59까지였고 기간 중 에반게리온, 에반게리온 레이싱 굿즈 추첨 캠페인도 실시됐다.</p>",
-   "<h4>Resumen</h4><p>La segunda colaboración limitada con Evangelion en la app Unison League de Ateam empezó el 22 de febrero, añadiendo muchos personajes de Evangelion: 3.0. Llegó un nuevo evento, Sombra de la destrucción, junto al regreso del popular ¡¿Ataque Eva Racing?!; el gacha añadió unidades como la Unidad-13 y Evangelion Mark.06, y también aparecieron las race queens y la nueva máquina de Evangelion Racing.</p><h4>Detalles</h4><p>La colaboración duró del 22 de febrero al 13 de marzo de 2017 hasta las 13:59, con sorteo de productos Evangelion y Racing, detallado en el sitio de la campaña.</p>",
-   "<h4>Aperçu</h4><p>La deuxième collaboration limitée avec Evangelion dans l'application Unison League d'Ateam a débuté le 22 février, ajoutant de nombreux personnages d'Evangelion: 3.0. Un nouvel événement, Ombre de la destruction, arrivait avec le retour du populaire Attaque Eva Racing !? ; le gacha ajoutait des unités dont l'Unité-13 et Evangelion Mark.06, et les race queens et la nouvelle machine d'Evangelion Racing apparaissaient aussi.</p><h4>Détails</h4><p>La collaboration a duré du 22 février au 13 mars 2017 jusqu'à 13 h 59, avec tirage de produits Evangelion et Racing, détaillé sur le site de la campagne.</p>"
+  "images": [
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c5af953a452f28b7ce8d283073474f9f.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f98e02414effafe186dca1a8823a98b8.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-03d959255e5d4f632fdce2cac2f1dec6.webp",
+      "altKey": "gal3"
+    }
   ],
-  "d": [
-   "Ateam 手機遊戲第 2 彈聯動 2 月 22 日起舉行，加入《Q》角色與賽車隊內容。",
-   "Ateam 手機遊戲第 2 彈聯動 2 月 22 日起舉行，加入《Q》角色同賽車隊內容。",
-   "Ateam 手机游戏第 2 弹联动 2 月 22 日起举行，加入《Q》角色与赛车队内容。",
-   "Ateam's app ran collab 2 from 22 February, adding 3.0 characters and Racing content.",
-   "エイチームのアプリで第2弾コラボが2月22日から始まり、『Q』のキャラとレーシング要素が加わった。",
-   "에이팀 앱에서 제2탄 콜라보가 2월 22일부터 시작돼 'Q' 캐릭터와 레이싱 요소가 추가됐다.",
-   "La app de Ateam lanzó la colaboración 2 el 22 de febrero, con personajes de 3.0.",
-   "L'appli d'Ateam a lancé la collaboration 2 le 22 février, avec des personnages de 3.0."
-  ],
-  "p1": [
-   "日期／期間：2017-02-22",
-   "日期／期間：2017-02-22",
-   "日期／期间：2017-02-22",
-   "Date / Period: 2017-02-22",
-   "日付・期間：2017-02-22",
-   "날짜·기간：2017-02-22",
-   "Fecha / periodo: 2017-02-22",
-   "Date / période: 2017-02-22"
-  ]
- },
- "related": [
-  "unison-league-evangelion-global-20170317",
-  "collab:gm164"
- ]
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-30"
 }

@@ -2,7 +2,10 @@
  "id": "eva-2455",
  "publishedAt": "2016-12-22",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2016-12-22",
+  "end": "2016-12-28"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/2455",
@@ -14,8 +17,8 @@
  "regions": [
   "jp"
  ],
- "search": "荷蘭單車品牌 VANMOOF 與 RADIO EVA 跨國聯動 Dutch bicycle maker VANMOOF and RADIO EVA launch cross-border collaboration オランダ発の自転車メーカーVANMOOFとRADIO EVAが国境を越えたコラボレートを実現！|cat.news",
- "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d0dd86209faeefcef01dfad4e820be9d.webp",
+ "search": "VANMOOF beruf baggage RADIO EVA 米山舞 Mai Yoneyama 明日香 Asuka EVA-01 Single Speed Model EVA RIDE PACK EVA STREAMLINE SHOES Fobs Revelations ルミネマン渋谷 |cat.news",
+ "image": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-76fffa2889b931672692a339ce6089f0.webp",
  "link": "https://www.eva-info.jp/2455",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,102 +33,118 @@
    "22 déc. 2016"
   ],
   "t": [
-   "荷蘭單車品牌 VANMOOF 與 RADIO EVA 跨國聯動",
-   "荷蘭單車品牌 VANMOOF 同 RADIO EVA 跨國聯動",
-   "荷兰自行车品牌 VANMOOF 与 RADIO EVA 跨国联动",
-   "Dutch bicycle maker VANMOOF and RADIO EVA launch cross-border collaboration",
-   "オランダ発の自転車メーカーVANMOOFとRADIO EVAが国境を越えたコラボレートを実現",
-   "네덜란드 자전거 메이커 VANMOOF와 RADIO EVA, 국경을 넘은 컬래버레이션 실현",
-   "La marca neerlandesa VANMOOF y RADIO EVA lanzan colaboración transfronteriza",
-   "Le fabricant néerlandais VANMOOF et RADIO EVA lancent une collaboration transfrontalière"
+   "荷蘭單車品牌VANMOOF、beruf baggage與RADIO EVA跨國聯動，2016年12月22日啟動",
+   "荷蘭單車品牌VANMOOF、beruf baggage與RADIO EVA跨國聯動，2016年12月22日啟動",
+   "荷兰单车品牌VANMOOF、beruf baggage与RADIO EVA跨国联动，2016年12月22日启动",
+   "Dutch bicycle maker VANMOOF, beruf baggage and RADIO EVA launch cross-border collaboration on 22 December 2016",
+   "オランダ発自転車メーカーVANMOOF・beruf baggage・RADIO EVAが国境を越えたコラボを2016年12月22日に始動",
+   "네덜란드 자전거 메이커 VANMOOF·beruf baggage·RADIO EVA, 국경을 넘은 컬래버레이션을 2016년 12월 22일 시동",
+   "VANMOOF, beruf baggage y RADIO EVA lanzan colaboración transfronteriza el 22 de diciembre de 2016",
+   "VANMOOF, beruf baggage et RADIO EVA lancent une collaboration transfrontalière le 22 décembre 2016"
   ],
   "short": [
-   "RADIO EVA 聯同荷蘭 VANMOOF 與日本 beruf baggage 啟動聯動企劃，米山舞以明日香為模特兒的主視覺首次公開。",
-   "RADIO EVA 聯同荷蘭 VANMOOF 同日本 beruf baggage 啟動聯動企劃，米山舞以明日香為模特兒嘅主視覺首次公開。",
-   "RADIO EVA 联同荷兰 VANMOOF 与日本 beruf baggage 启动联动企划，米山舞以明日香为模特儿的主视觉首次公开。",
-   "RADIO EVA launched a collaboration with Dutch VANMOOF and Japanese beruf baggage, unveiling Mai Yoneyama's Asuka main visual.",
-   "RADIO EVAがオランダのVANMOOFと日本のberuf baggageとコラボ企画を発足し、米山舞によるアスカのメインイラストを初公開した。",
-   "RADIO EVA가 네덜란드 VANMOOF와 일본 beruf baggage와 컬래버 기획을 발족하고 요네야마 마이의 아스카 메인 일러스트를 첫 공개했다.",
-   "RADIO EVA lanzó una colaboración con la neerlandesa VANMOOF y la japonesa beruf baggage, desvelando el visual principal de Asuka de Mai Yoneyama.",
-   "RADIO EVA a lancé une collaboration avec le néerlandais VANMOOF et le japonais beruf baggage, dévoilant le visuel principal d'Asuka par Mai Yoneyama."
+   "RADIO EVA聯同荷蘭VANMOOF與日本beruf baggage啟動聯動企劃，米山舞以明日香為模特兒的主視覺首次公開，澀谷設期間限定快閃角。",
+   "RADIO EVA聯同荷蘭VANMOOF與日本beruf baggage啟動聯動企劃，米山舞以明日香為模特兒的主視覺首次公開，澀谷設期間限定快閃角。",
+   "RADIO EVA联同荷兰VANMOOF与日本beruf baggage启动联动企划，米山舞以明日香为模特儿的主视觉首次公开，涩谷设期间限定快闪角。",
+   "RADIO EVA launched a collaboration with Dutch VANMOOF and Japanese beruf baggage, unveiling Mai Yoneyama's key visual modelled on Asuka, with a limited pop-up corner in Shibuya.",
+   "RADIO EVAがオランダのVANMOOF、日本のberuf baggageとコラボレーションプロジェクトを発足。米山舞によるアスカをモデルにしたメインイラストが初公開され、渋谷に期間限定ポップアップコーナーが登場した。",
+   "RADIO EVA가 네덜란드 VANMOOF, 일본 beruf baggage와 컬래버레이션 프로젝트를 발족했다. 요네야마 마이가 아스카를 모델로 그린 메인 일러스트가 처음 공개됐고 시부야에 기간 한정 팝업 코너가 등장했다.",
+   "RADIO EVA lanzó una colaboración con la neerlandesa VANMOOF y la japonesa beruf baggage, desvelando el visual principal de Mai Yoneyama con Asuka como modelo y un rincón pop-up limitado en Shibuya.",
+   "RADIO EVA a lancé une collaboration avec le néerlandais VANMOOF et le japonais beruf baggage, dévoilant le visuel principal de Mai Yoneyama avec Asuka comme modèle et un corner éphémère à Shibuya."
   ],
   "full": [
-   "<h4>概要</h4><p>RADIO EVA 聯同荷蘭 VANMOOF 與日本 beruf baggage 啟動聯動企劃，米山舞以明日香為模特兒的主視覺首次公開。</p><h4>詳情</h4><p>澀谷 Lumine Man Revelations/ 12 月 22 至 28 日設期間限定快閃角，世界首次展出單車及袋、鞋等。VANMOOF by EVANGELION 初號機 Single Speed 型號 150,000 日圓、EVA RIDE PACK 35,000 日圓、EVA STREAMLINE SHOES 33,000 日圓，均未稅。</p><p>VANMOOF 詳情（2016年12月28日公布）：荷蘭單車廠 VANMOOF 與 RADIO EVA 跨國合作，RADIO EVA 監製，澀谷 Revelations 店期間限定展示；圖含單車、鞋與背包。圖片四張。</p>",
-   "<h4>概要</h4><p>RADIO EVA 聯同荷蘭 VANMOOF 同日本 beruf baggage 啟動聯動企劃，米山舞以明日香為模特兒嘅主視覺首次公開。</p><h4>詳情</h4><p>澀谷 Lumine Man Revelations/ 12 月 22 至 28 日設期間限定快閃角，世界首次展出單車同袋、鞋等。VANMOOF by EVANGELION 初號機 Single Speed 型號 150,000 日圓、EVA RIDE PACK 35,000 日圓、EVA STREAMLINE SHOES 33,000 日圓，全部未稅。</p><p>VANMOOF 詳情（2016年12月28日公布）：荷蘭單車廠 VANMOOF 與 RADIO EVA 跨國合作，RADIO EVA 監製，澀谷 Revelations 店期間限定展示；圖含單車、鞋與背包。圖片四張。</p>",
-   "<h4>概要</h4><p>RADIO EVA 联同荷兰 VANMOOF 与日本 beruf baggage 启动联动企划，米山舞以明日香为模特儿的主视觉首次公开。</p><h4>详情</h4><p>涩谷 Lumine Man Revelations/ 12 月 22 至 28 日设期间限定快闪角，世界首次展出自行车及袋、鞋等。VANMOOF by EVANGELION 初号机 Single Speed 型号 150,000 日元、EVA RIDE PACK 35,000 日元、EVA STREAMLINE SHOES 33,000 日元，均未税。</p><p>VANMOOF 详情（2016年12月28日公布）：荷兰单车厂 VANMOOF 与 RADIO EVA 跨国合作，RADIO EVA 监制，涩谷 Revelations 店期间限定展示；图含单车、鞋与背包。图片四张。</p>",
-   "<h4>Overview</h4><p>RADIO EVA launched a collaboration with Dutch VANMOOF and Japanese beruf baggage, unveiling Mai Yoneyama's Asuka main visual.</p><h4>Details</h4><p>A pop-up corner at Revelations/, Lumine Man Shibuya, ran 22–28 December with the bicycle's world-first display plus bags and shoes. The VANMOOF by Evangelion EVA-01 Single Speed cost ¥150,000, EVA Ride Pack ¥35,000 and EVA Streamline Shoes ¥33,000, before tax.</p><p>VanMoof 28 Dec 2016: Dutch bicycle maker VanMoof × Radio Eva international collaboration, limited display at Shibuya Revelations; bicycle, shoes and backpack shown. Four images.</p>",
-   "<h4>概要</h4><p>RADIO EVAがオランダのVANMOOFと日本のberuf baggageとコラボ企画を発足し、米山舞によるアスカのメインイラストを初公開した。</p><h4>詳細</h4><p>ルミネマン渋谷Revelations/で12月22～28日にポップアップコーナーを設け、自転車の世界初お披露目とバッグ・スニーカーを展開。VANMOOF by EVANGELION EVA-01 Single Speed 150,000円、EVA RIDE PACK 35,000円、EVA STREAMLINE SHOES 33,000円（税別）。</p><p>VANMOOF 2016年12月28日：オランダVANMOOF×RADIO EVA、渋谷Revelations期間限定、自転車・靴・バッグ。画像4枚。</p>",
-   "<h4>개요</h4><p>RADIO EVA가 네덜란드 VANMOOF와 일본 beruf baggage와 컬래버 기획을 발족하고 요네야마 마이의 아스카 메인 일러스트를 첫 공개했다.</p><h4>상세</h4><p>루미네맨 시부야 Revelations/에서 12월 22~28일 팝업 코너를 열어 자전거 세계 첫 공개와 가방·스니커즈를 전개했다. VANMOOF by EVANGELION EVA-01 Single Speed 150,000엔, EVA RIDE PACK 35,000엔, EVA STREAMLINE SHOES 33,000엔(세금 별도)이었다.</p><p>VANMOOF 2016년 12월 28일: 네덜란드 VANMOOF×RADIO EVA, 시부야 Revelations 기간한정, 자전거·신발·백팩. 이미지 4장.</p>",
-   "<h4>Resumen</h4><p>RADIO EVA lanzó una colaboración con la neerlandesa VANMOOF y la japonesa beruf baggage, desvelando el visual principal de Asuka de Mai Yoneyama.</p><h4>Detalles</h4><p>Un rincón pop-up en Revelations/, Lumine Man Shibuya, del 22 al 28 de diciembre mostró la bicicleta por primera vez en el mundo, además de bolsos y zapatillas. VANMOOF by Evangelion EVA-01 Single Speed: 150.000 yenes; EVA Ride Pack: 35.000; EVA Streamline Shoes: 33.000, sin impuestos.</p><p>VanMoof 28 dic 2016 colaboración Radio Eva, Shibuya Revelations, bicicleta, zapatos, mochila. Cuatro imágenes.</p>",
-   "<h4>Aperçu</h4><p>RADIO EVA a lancé une collaboration avec le néerlandais VANMOOF et le japonais beruf baggage, dévoilant le visuel principal d'Asuka par Mai Yoneyama.</p><h4>Détails</h4><p>Un corner éphémère chez Revelations/, Lumine Man Shibuya, du 22 au 28 décembre a présenté le vélo en première mondiale, plus sacs et chaussures. VANMOOF by Evangelion EVA-01 Single Speed : 150 000 yens ; EVA Ride Pack : 35 000 ; EVA Streamline Shoes : 33 000, hors taxe.</p><p>VanMoof 28 déc. 2016 collaboration Radio Eva, Shibuya Revelations, vélo, chaussures, sac. Quatre images.</p>"
+   "<h4>概要</h4><p>RADIO EVA × VANMOOF × beruf baggage聯動企劃於2016年12月22日（星期四）啟動。荷蘭單車品牌VANMOOF與運用日本製袋工匠技術的beruf baggage，聯同RADIO EVA跨越國界與類別合作；企劃由RADIO EVA監製，公告稱以各品牌個性與專業造物為背景表現福音戰士世界觀。為紀念啟動而原創繪製的主視覺首次公開：動畫師／插畫家米山舞以明日香為模特兒，在單色世界中只為關鍵色彩上色。</p><h4>詳情</h4><p>紀念期間限定快閃角設於澀谷Lumine Man的Revelations/，2016年12月22日（星期四）至28日（星期三），地址東京都澀谷區神南1-22-11 Lumine Man澀谷店2樓，電話03-3463-6127，營業11:00–21:00、不定休。單車在此世界首次展出，另展出袋、鞋等相關產品。產品與未稅價：VANMOOF by EVANGELION「EVA-01 Single Speed Model」單車150,000日圓；EVA RIDE PACK by beruf baggage × VANMOOF背包35,000日圓；EVA STREAMLINE SHOES by beruf baggage × Fobs鞋33,000日圓。圖示單車為黑色車身配初號機紫綠線條，背包黑底紫邊，鞋黑底配螢光綠襪套與紫色鞋底。企劃頁連結於2026年12月30日查閱時已失效。原文未列尺寸、材質或發售日期。</p>",
+   "<h4>概要</h4><p>RADIO EVA × VANMOOF × beruf baggage聯動企劃於2016年12月22日（星期四）啟動。荷蘭單車品牌VANMOOF與運用日本製袋工匠技術的beruf baggage，聯同RADIO EVA跨越國界與類別合作；企劃由RADIO EVA監製，公告稱以各品牌個性與專業造物為背景表現福音戰士世界觀。為紀念啟動而原創繪製的主視覺首次公開：動畫師／插畫家米山舞以明日香為模特兒，在單色世界中只為關鍵色彩上色。</p><h4>詳情</h4><p>紀念期間限定快閃角設於澀谷Lumine Man的Revelations/，2016年12月22日（星期四）至28日（星期三），地址東京都澀谷區神南1-22-11 Lumine Man澀谷店2樓，電話03-3463-6127，營業11:00–21:00、不定休。單車在此世界首次展出，另展出袋、鞋等相關產品。產品與未稅價：VANMOOF by EVANGELION「EVA-01 Single Speed Model」單車150,000日圓；EVA RIDE PACK by beruf baggage × VANMOOF背包35,000日圓；EVA STREAMLINE SHOES by beruf baggage × Fobs鞋33,000日圓。圖示單車為黑色車身配初號機紫綠線條，背包黑底紫邊，鞋黑底配螢光綠襪套與紫色鞋底。企劃頁連結於2026年12月30日查閱時已失效。原文未列尺寸、材質或發售日期。</p>",
+   "<h4>概要</h4><p>RADIO EVA × VANMOOF × beruf baggage联动企划于2016年12月22日（星期四）启动。荷兰单车品牌VANMOOF与运用日本制袋工匠技术的beruf baggage，联同RADIO EVA跨越国界与类别合作；企划由RADIO EVA监制，公告称以各品牌个性与专业造物为背景表现福音战士世界观。为纪念启动而原创绘制的主视觉首次公开：动画师／插画家米山舞以明日香为模特儿，在单色世界中只为关键色彩上色。</p><h4>详情</h4><p>纪念期间限定快闪角设于涩谷Lumine Man的Revelations/，2016年12月22日（星期四）至28日（星期三），地址东京都涩谷区神南1-22-11 Lumine Man涩谷店2楼，电话03-3463-6127，营业11:00–21:00、不定休。单车在此世界首次展出，另展出袋、鞋等相关产品。产品与未税价：VANMOOF by EVANGELION“EVA-01 Single Speed Model”单车150,000日圆；EVA RIDE PACK by beruf baggage × VANMOOF背包35,000日圆；EVA STREAMLINE SHOES by beruf baggage × Fobs鞋33,000日圆。图示单车为黑色车身配初号机紫绿线条，背包黑底紫边，鞋黑底配萤光绿袜套与紫色鞋底。企划页连结于2026年12月30日查阅时已失效。原文未列尺寸、材质或发售日期。</p>",
+   "<h4>Overview</h4><p>The RADIO EVA × VANMOOF × beruf baggage collaboration project launched on Thursday 22 December 2016. Dutch bicycle brand VANMOOF and beruf baggage, which uses Japanese bag-making craftsmanship, joined RADIO EVA across borders and genres; directed by RADIO EVA, the project was said to express the Evangelion world through each brand's character and professional craftsmanship. An original key visual drawn for the launch was unveiled: animator and illustrator Mai Yoneyama modelled it on Asuka, colouring only key colours within a monochrome world.</p><h4>Details</h4><p>A commemorative limited pop-up corner was at Revelations/ in Lumine Man Shibuya from Thursday 22 to Wednesday 28 December 2016, at 2F Lumine Man Shibuya, 1-22-11 Jinnan, Shibuya-ku, Tokyo, tel. 03-3463-6127, open 11:00–21:00 with irregular holidays. The bicycle was shown there for the first time in the world, alongside bags, shoes and other items. Products and prices before tax: VANMOOF by EVANGELION EVA-01 Single Speed Model bicycle ¥150,000; EVA RIDE PACK by beruf baggage × VANMOOF backpack ¥35,000; EVA STREAMLINE SHOES by beruf baggage × Fobs ¥33,000. Images show a black bicycle with Unit-01 purple-green lines, a black backpack with purple trim, and black shoes with neon-green sock uppers and purple soles. The project page link was dead when checked on 30 December 2026. Sizes, materials and release dates were not stated.</p>",
+   "<h4>概要</h4><p>RADIO EVA × VANMOOF × beruf baggageコラボレーションプロジェクトが2016年12月22日（木）に発足した。オランダの自転車ブランドVANMOOFと日本のカバン職人の技術を駆使するberuf baggageがRADIO EVAと組み、国境とジャンルを越えた企画で、RADIO EVAのディレクションにより各ブランドの個性とプロフェッショナルな物作りを背景にエヴァンゲリオンの世界観を表現するとされた。発足記念に描き下ろされたメインイラストが初公開され、アニメーター／イラストレーター米山舞がアスカをモデルに、モノトーンな世界観の中でキーカラーのみに色付けした作品だった。</p><h4>詳細</h4><p>記念の期間限定ポップアップコーナーはルミネマン渋谷のRevelations/に2016年12月22日（木）〜28日（水）登場し、住所は東京都渋谷区神南1-22-11ルミネマン渋谷店2F、TEL 03-3463-6127、OPEN 11:00〜21:00（不定休）だった。自転車が世界初お披露目され、バッグやスニーカーなど関連アイテムも展開された。製品と税別価格：VANMOOF by EVANGELION「EVA-01 Single Speed Model」自転車150,000円、EVA RIDE PACK by beruf baggage × VANMOOFバックパック35,000円、EVA STREAMLINE SHOES by beruf baggage × Fobs 33,000円。画像では黒い車体に初号機の紫・緑ライン、黒地に紫の縁取りのバックパック、蛍光グリーンのソック部と紫のソールを持つ黒いシューズが確認できる。プロジェクトページのリンクは2026年12月30日確認時点で切れていた。サイズ・素材・発売日は未掲載だった。</p>",
+   "<h4>개요</h4><p>RADIO EVA × VANMOOF × beruf baggage 컬래버레이션 프로젝트가 2016년 12월 22일(목) 발족했다. 네덜란드 자전거 브랜드 VANMOOF와 일본 가방 장인 기술을 활용하는 beruf baggage가 RADIO EVA와 손잡은 국경과 장르를 넘은 기획으로, RADIO EVA의 디렉션으로 각 브랜드의 개성과 전문적인 제작을 배경에 에반게리온 세계관을 표현한다고 했다. 발족 기념으로 새로 그린 메인 일러스트가 처음 공개됐으며 애니메이터·일러스트레이터 요네야마 마이가 아스카를 모델로 모노톤 세계에서 키 컬러에만 색을 입힌 작품이었다.</p><h4>상세</h4><p>기념 기간 한정 팝업 코너는 루미네맨 시부야의 Revelations/에 2016년 12월 22일(목)~28일(수) 등장했고 주소는 도쿄도 시부야구 진난 1-22-11 루미네맨 시부야점 2층, 전화 03-3463-6127, 영업 11:00~21:00(부정기 휴무)였다. 자전거가 세계 최초로 공개됐고 가방과 스니커즈 등 관련 아이템도 전개됐다. 제품과 세전 가격: VANMOOF by EVANGELION 'EVA-01 Single Speed Model' 자전거 150,000엔, EVA RIDE PACK by beruf baggage × VANMOOF 백팩 35,000엔, EVA STREAMLINE SHOES by beruf baggage × Fobs 33,000엔. 이미지에서는 검은 차체에 초호기의 보라·녹색 라인, 검은 바탕에 보라 테두리 백팩, 형광 그린 삭스부와 보라 솔을 가진 검은 슈즈를 확인할 수 있다. 프로젝트 페이지 링크는 2026년 12월 30일 확인 시 소멸돼 있었다. 사이즈·소재·발매일은 미기재였다.</p>",
+   "<h4>Resumen</h4><p>El proyecto de colaboración RADIO EVA × VANMOOF × beruf baggage se lanzó el jueves 22 de diciembre de 2016. La marca neerlandesa de bicicletas VANMOOF y beruf baggage, que emplea artesanía japonesa de bolsos, se unieron a RADIO EVA cruzando fronteras y géneros; dirigido por RADIO EVA, el proyecto expresaba el mundo Evangelion mediante el carácter y la artesanía profesional de cada marca. Se desveló un visual principal original: la animadora e ilustradora Mai Yoneyama lo modeló con Asuka, coloreando solo los colores clave en un mundo monocromo.</p><h4>Detalles</h4><p>Un rincón pop-up limitado conmemorativo estuvo en Revelations/, en Lumine Man Shibuya, del jueves 22 al miércoles 28 de diciembre de 2016, en la 2.ª planta de Lumine Man Shibuya, 1-22-11 Jinnan, Shibuya-ku, Tokio, tel. 03-3463-6127, abierto de 11:00 a 21:00 con festivos irregulares. La bicicleta se mostró allí por primera vez en el mundo, junto a bolsos, zapatos y otros artículos. Productos y precios sin impuestos: bicicleta VANMOOF by EVANGELION EVA-01 Single Speed Model, 150.000 yenes; mochila EVA RIDE PACK by beruf baggage × VANMOOF, 35.000 yenes; EVA STREAMLINE SHOES by beruf baggage × Fobs, 33.000 yenes. Las imágenes muestran una bicicleta negra con líneas moradas y verdes de la Unidad-01, una mochila negra con ribete morado y zapatos negros con parte de calcetín verde neón y suelas moradas. El enlace de la página del proyecto estaba inactivo al comprobarlo el 30 de diciembre de 2026. No se indicaban tallas, materiales ni fechas de lanzamiento.</p>",
+   "<h4>Aperçu</h4><p>Le projet de collaboration RADIO EVA × VANMOOF × beruf baggage a été lancé le jeudi 22 décembre 2016. La marque néerlandaise de vélos VANMOOF et beruf baggage, qui utilise l'artisanat japonais de la maroquinerie, se sont associées à RADIO EVA par-delà frontières et genres ; dirigé par RADIO EVA, le projet exprimait l'univers Evangelion par le caractère et le savoir-faire professionnel de chaque marque. Un visuel principal original a été dévoilé : l'animatrice et illustratrice Mai Yoneyama l'a modelé sur Asuka, ne colorant que les couleurs clés dans un monde monochrome.</p><h4>Détails</h4><p>Un corner éphémère commémoratif se trouvait chez Revelations/, à Lumine Man Shibuya, du jeudi 22 au mercredi 28 décembre 2016, au 2e étage de Lumine Man Shibuya, 1-22-11 Jinnan, Shibuya-ku, Tokyo, tél. 03-3463-6127, ouvert de 11h00 à 21h00, fermetures irrégulières. Le vélo y a été présenté pour la première fois au monde, avec sacs, chaussures et autres articles. Produits et prix hors taxes : vélo VANMOOF by EVANGELION EVA-01 Single Speed Model, 150 000 yens ; sac à dos EVA RIDE PACK by beruf baggage × VANMOOF, 35 000 yens ; EVA STREAMLINE SHOES by beruf baggage × Fobs, 33 000 yens. Les images montrent un vélo noir aux lignes violettes et vertes de l'Unité-01, un sac à dos noir à liseré violet et des chaussures noires à tige chaussette vert fluo et semelles violettes. Le lien de la page du projet était inactif lors de la vérification du 30 décembre 2026. Tailles, matériaux et dates de sortie n'étaient pas indiqués.</p>"
   ],
   "d": [
-   "RADIO EVA 聯同荷蘭 VANMOOF 與日本 beruf baggage 啟動聯動企劃，米山舞以明日香為模特兒的主視覺首次公開。",
-   "RADIO EVA 聯同荷蘭 VANMOOF 同日本 beruf baggage 啟動聯動企劃，米山舞以明日香為模特兒嘅主視覺首次公開。",
-   "RADIO EVA 联同荷兰 VANMOOF 与日本 beruf baggage 启动联动企划，米山舞以明日香为模特儿的主视觉首次公开。",
-   "RADIO EVA launched a collaboration with Dutch VANMOOF and Japanese beruf baggage, unveiling Mai Yoneyama's Asuka main visual.",
-   "RADIO EVAがオランダのVANMOOFと日本のberuf baggageとコラボ企画を発足し、米山舞によるアスカのメインイラストを初公開した。",
-   "RADIO EVA가 네덜란드 VANMOOF와 일본 beruf baggage와 컬래버 기획을 발족하고 요네야마 마이의 아스카 메인 일러스트를 첫 공개했다.",
-   "RADIO EVA lanzó una colaboración con la neerlandesa VANMOOF y la japonesa beruf baggage, desvelando el visual principal de Asuka de Mai Yoneyama.",
-   "RADIO EVA a lancé une collaboration avec le néerlandais VANMOOF et le japonais beruf baggage, dévoilant le visuel principal d'Asuka par Mai Yoneyama."
+   "RADIO EVA聯同荷蘭VANMOOF與日本beruf baggage啟動聯動企劃，米山舞以明日香為模特兒的主視覺首次公開，澀谷設期間限定快閃角。",
+   "RADIO EVA聯同荷蘭VANMOOF與日本beruf baggage啟動聯動企劃，米山舞以明日香為模特兒的主視覺首次公開，澀谷設期間限定快閃角。",
+   "RADIO EVA联同荷兰VANMOOF与日本beruf baggage启动联动企划，米山舞以明日香为模特儿的主视觉首次公开，涩谷设期间限定快闪角。",
+   "RADIO EVA launched a collaboration with Dutch VANMOOF and Japanese beruf baggage, unveiling Mai Yoneyama's key visual modelled on Asuka, with a limited pop-up corner in Shibuya.",
+   "RADIO EVAがオランダのVANMOOF、日本のberuf baggageとコラボレーションプロジェクトを発足。米山舞によるアスカをモデルにしたメインイラストが初公開され、渋谷に期間限定ポップアップコーナーが登場した。",
+   "RADIO EVA가 네덜란드 VANMOOF, 일본 beruf baggage와 컬래버레이션 프로젝트를 발족했다. 요네야마 마이가 아스카를 모델로 그린 메인 일러스트가 처음 공개됐고 시부야에 기간 한정 팝업 코너가 등장했다.",
+   "RADIO EVA lanzó una colaboración con la neerlandesa VANMOOF y la japonesa beruf baggage, desvelando el visual principal de Mai Yoneyama con Asuka como modelo y un rincón pop-up limitado en Shibuya.",
+   "RADIO EVA a lancé une collaboration avec le néerlandais VANMOOF et le japonais beruf baggage, dévoilant le visuel principal de Mai Yoneyama avec Asuka comme modèle et un corner éphémère à Shibuya."
   ],
   "p1": [
-   "日期／期間：2016-12-22",
-   "日期／期間：2016-12-22",
-   "日期／期间：2016-12-22",
-   "Date / Period: 2016-12-22",
-   "日付・期間：2016-12-22",
-   "날짜·기간：2016-12-22",
-   "Fecha / periodo: 2016-12-22",
-   "Date / période: 2016-12-22"
+   "快閃角：2016-12-22至28日",
+   "快閃角：2016-12-22至28日",
+   "快闪角：2016-12-22至28日",
+   "Pop-up: 22–28 Dec 2016",
+   "ポップアップ：2016-12-22〜28",
+   "팝업: 2016-12-22~28",
+   "Pop-up: 22–28 dic 2016",
+   "Corner éphémère : 22–28 déc. 2016"
+  ],
+  "p2": [
+   "單車150,000日圓（未稅）",
+   "單車150,000日圓（未稅）",
+   "单车150,000日圆（未税）",
+   "Bicycle ¥150,000 before tax",
+   "自転車150,000円（税別）",
+   "자전거 150,000엔(세전)",
+   "Bicicleta 150.000 yenes sin impuestos",
+   "Vélo 150 000 yens hors taxes"
   ],
   "gal1": [
-   "荷蘭單車品牌 VANMOOF 與 RADIO EVA 跨國聯動 — 圖 1",
-   "荷蘭單車品牌 VANMOOF 同 RADIO EVA 跨國聯動 — 圖 1",
-   "荷兰自行车品牌 VANMOOF 与 RADIO EVA 跨国联动 — 图 1",
-   "Dutch bicycle maker VANMOOF and RADIO EVA launch cross-border collaboration — Image 1",
-   "オランダ発の自転車メーカーVANMOOFとRADIO EVAが国境を越えたコラボレートを実現 — 画像 1",
-   "네덜란드 자전거 메이커 VANMOOF와 RADIO EVA, 국경을 넘은 컬래버레이션 실현 — 이미지 1",
-   "La marca neerlandesa VANMOOF y RADIO EVA lanzan colaboración transfronteriza — Imagen 1",
-   "Le fabricant néerlandais VANMOOF et RADIO EVA lancent une collaboration transfrontalière — Image 1"
+   "VANMOOF by EVANGELION EVA-01 Single Speed Model黑色單車側面",
+   "VANMOOF by EVANGELION EVA-01 Single Speed Model黑色單車側面",
+   "VANMOOF by EVANGELION EVA-01 Single Speed Model黑色单车侧面",
+   "VANMOOF by EVANGELION EVA-01 Single Speed Model black bicycle side view",
+   "VANMOOF by EVANGELION EVA-01 Single Speed Model黒い自転車の側面",
+   "VANMOOF by EVANGELION EVA-01 Single Speed Model 검은 자전거 측면",
+   "Bicicleta negra VANMOOF by EVANGELION EVA-01 Single Speed Model de perfil",
+   "Vélo noir VANMOOF by EVANGELION EVA-01 Single Speed Model de profil"
   ],
   "gal2": [
-   "荷蘭單車品牌 VANMOOF 與 RADIO EVA 跨國聯動 — 圖 2",
-   "荷蘭單車品牌 VANMOOF 同 RADIO EVA 跨國聯動 — 圖 2",
-   "荷兰自行车品牌 VANMOOF 与 RADIO EVA 跨国联动 — 图 2",
-   "Dutch bicycle maker VANMOOF and RADIO EVA launch cross-border collaboration — Image 2",
-   "オランダ発の自転車メーカーVANMOOFとRADIO EVAが国境を越えたコラボレートを実現 — 画像 2",
-   "네덜란드 자전거 메이커 VANMOOF와 RADIO EVA, 국경을 넘은 컬래버레이션 실현 — 이미지 2",
-   "La marca neerlandesa VANMOOF y RADIO EVA lanzan colaboración transfronteriza — Imagen 2",
-   "Le fabricant néerlandais VANMOOF et RADIO EVA lancent une collaboration transfrontalière — Image 2"
+   "EVA RIDE PACK黑色背包，紫色邊與反光條",
+   "EVA RIDE PACK黑色背包，紫色邊與反光條",
+   "EVA RIDE PACK黑色背包，紫色边与反光条",
+   "EVA RIDE PACK black backpack with purple trim and reflective strip",
+   "EVA RIDE PACK黒いバックパック、紫の縁取りと反射ストライプ",
+   "EVA RIDE PACK 검은 백팩, 보라 테두리와 반사 스트라이프",
+   "Mochila negra EVA RIDE PACK con ribete morado y banda reflectante",
+   "Sac à dos noir EVA RIDE PACK à liseré violet et bande réfléchissante"
   ],
   "gal3": [
-   "荷蘭單車品牌 VANMOOF 與 RADIO EVA 跨國聯動 — 圖 3",
-   "荷蘭單車品牌 VANMOOF 同 RADIO EVA 跨國聯動 — 圖 3",
-   "荷兰自行车品牌 VANMOOF 与 RADIO EVA 跨国联动 — 图 3",
-   "Dutch bicycle maker VANMOOF and RADIO EVA launch cross-border collaboration — Image 3",
-   "オランダ発の自転車メーカーVANMOOFとRADIO EVAが国境を越えたコラボレートを実現 — 画像 3",
-   "네덜란드 자전거 메이커 VANMOOF와 RADIO EVA, 국경을 넘은 컬래버레이션 실현 — 이미지 3",
-   "La marca neerlandesa VANMOOF y RADIO EVA lanzan colaboración transfronteriza — Imagen 3",
-   "Le fabricant néerlandais VANMOOF et RADIO EVA lancent une collaboration transfrontalière — Image 3"
+   "EVA STREAMLINE SHOES黑鞋，螢光綠襪套與紫色鞋底",
+   "EVA STREAMLINE SHOES黑鞋，螢光綠襪套與紫色鞋底",
+   "EVA STREAMLINE SHOES黑鞋，萤光绿袜套与紫色鞋底",
+   "EVA STREAMLINE SHOES black shoe with neon-green sock upper and purple sole",
+   "EVA STREAMLINE SHOES黒いシューズ、蛍光グリーンのソック部と紫のソール",
+   "EVA STREAMLINE SHOES 검은 슈즈, 형광 그린 삭스부와 보라 솔",
+   "Zapato negro EVA STREAMLINE SHOES con parte de calcetín verde neón y suela morada",
+   "Chaussure noire EVA STREAMLINE SHOES à tige chaussette vert fluo et semelle violette"
   ]
  },
  "images": [
   {
-   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-61bccd3f67d96feace02a73bb7ccd86d.webp",
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b9fac2031f227e562fb8e928b1bb00ad.webp",
    "altKey": "gal1"
   },
   {
-   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5406dd3fa37baad3285a9f331a47f5d9.webp",
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-62d97d0db392d79b305f2be02e43cdc8.webp",
    "altKey": "gal2"
   },
   {
-   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-de6924eecf0b3cee105fd38a4a00de62.webp",
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-345f6c47cb2ac31df1e06c98d687fb2a.webp",
    "altKey": "gal3"
   }
  ],
  "coverage": {
   "sourceImages": 4,
   "detailsChecked": true
- }
+ },
+ "related": [
+  "collab:f1",
+  "collab:f272",
+  "collab:f278"
+ ],
+ "updatedAt": "2026-12-30"
 }

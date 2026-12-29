@@ -2,7 +2,10 @@
  "id": "eva-2449",
  "publishedAt": "2016-12-22",
  "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "eventPeriod": {
+  "start": "2016-12-22",
+  "end": "2016-12-29"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/2449",
@@ -12,10 +15,11 @@
  ],
  "category": "event",
  "regions": [
-  "jp"
+  "jp",
+  "global"
  ],
- "search": "《EVANGELION × Full Graphic Kimono》新宿 Marui Annex 展出至 12 月 29 日中午 EVANGELION × Full Graphic Kimono on display at Shinjuku Marui Annex until noon 29 December 『EVANGELION × Full Graphic Kimono』を新宿マルイアネックスにて展示中！12月29日正午まで|cat.news",
- "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d7e128a3c72ea1cc8657bd9a835dfe1a.webp",
+ "search": "EVANGELION Full Graphic Kimono Tokyo Otaku Mode フルグラフィック着物 新宿マルイアネックス Shinjuku Marui Annex 振袖 帯 obi |cat.news",
+ "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-01495aa02eca4f468315fb31da5ded11.webp",
  "link": "https://www.eva-info.jp/2449",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,88 +34,132 @@
    "22 déc. 2016"
   ],
   "t": [
-   "《EVANGELION × Full Graphic Kimono》新宿 Marui Annex 展出至 12 月 29 日中午",
-   "《EVANGELION × Full Graphic Kimono》新宿 Marui Annex 展出至 12 月 29 日中午",
-   "《EVANGELION × Full Graphic Kimono》新宿 Marui Annex 展出至 12 月 29 日中午",
-   "EVANGELION × Full Graphic Kimono on display at Shinjuku Marui Annex until noon 29 December",
-   "『EVANGELION × Full Graphic Kimono』を新宿マルイアネックスにて展示中！12月29日正午まで",
-   "『EVANGELION × Full Graphic Kimono』 신주쿠 마루이 아넥스에서 12월 29일 정오까지 전시",
-   "EVANGELION × Full Graphic Kimono expuesto en Shinjuku Marui Annex hasta el mediodía del 29 de diciembre",
-   "EVANGELION × Full Graphic Kimono exposé au Shinjuku Marui Annex jusqu'à midi le 29 décembre"
+   "《EVANGELION × Full Graphic Kimono》新宿Marui Annex展出，2016年12月22日至29日中午",
+   "《EVANGELION × Full Graphic Kimono》新宿Marui Annex展出，2016年12月22日至29日中午",
+   "《EVANGELION × Full Graphic Kimono》新宿Marui Annex展出，2016年12月22日至29日中午",
+   "EVANGELION × Full Graphic Kimono displayed at Shinjuku Marui Annex, 22 December to noon 29 December 2016",
+   "『EVANGELION × Full Graphic Kimono』新宿マルイアネックス展示、2016年12月22日〜29日正午",
+   "『EVANGELION × Full Graphic Kimono』 신주쿠 마루이 아넥스 전시, 2016년 12월 22일~29일 정오",
+   "EVANGELION × Full Graphic Kimono expuesto en Shinjuku Marui Annex, del 22 de diciembre al mediodía del 29 de 2016",
+   "EVANGELION × Full Graphic Kimono exposé au Shinjuku Marui Annex, du 22 décembre à midi le 29 décembre 2016"
   ],
   "short": [
-   "Tokyo Otaku Mode 將以《Q》機體場景設計振袖的全圖案和服，12 月 22 日至 29 日中午在新宿 Marui Annex 6 樓展出。",
-   "Tokyo Otaku Mode 將以《Q》機體場景設計振袖嘅全圖案和服，12 月 22 日至 29 日中午喺新宿 Marui Annex 6 樓展出。",
-   "Tokyo Otaku Mode 将以《Q》机体场景设计振袖的全图案和服，12 月 22 日至 29 日中午在新宿 Marui Annex 6 楼展出。",
-   "Tokyo Otaku Mode displayed the full-graphic furisode kimono using Unit scenes from Evangelion: 3.0 at Shinjuku Marui Annex 6F from 22 December to noon on 29 December.",
-   "Tokyo Otaku Modeが『Q』の機体シーンを振袖にデザインしたフルグラフィック着物を、12月22日から29日正午まで新宿マルイアネックス6Fで展示した。",
-   "Tokyo Otaku Mode가 『Q』 기체 장면을 후리소데에 디자인한 풀 그래픽 기모노를 12월 22일부터 29일 정오까지 신주쿠 마루이 아넥스 6층에서 전시했다.",
-   "Tokyo Otaku Mode expuso el kimono furisode con escenas de unidades de Evangelion: 3.0 en Shinjuku Marui Annex 6F del 22 de diciembre al mediodía del 29.",
-   "Tokyo Otaku Mode a exposé le kimono furisode aux scènes d'unités d'Evangelion: 3.0 au Shinjuku Marui Annex 6F du 22 décembre à midi le 29."
+   "Tokyo Otaku Mode以《福音戰士新劇場版：Q》機體場景設計振袖的全圖案和服，2016年12月22日至29日中午在新宿Marui Annex 6樓展出，特設站預約同期截止。",
+   "Tokyo Otaku Mode以《福音戰士新劇場版：Q》機體場景設計振袖的全圖案和服，2016年12月22日至29日中午在新宿Marui Annex 6樓展出，特設站預約同期截止。",
+   "Tokyo Otaku Mode以《福音战士新剧场版：Q》机体场景设计振袖的全图案和服，2016年12月22日至29日中午在新宿Marui Annex 6楼展出，特设站预约同期截止。",
+   "Tokyo Otaku Mode displayed the Full Graphic Kimono, a furisode designed with Unit scenes from Evangelion: 3.0 You Can (Not) Redo, at Shinjuku Marui Annex 6F from 22 December to noon on 29 December 2016, when special-site pre-orders also closed.",
+   "Tokyo Otaku Modeが『ヱヴァンゲリヲン新劇場版：Q』の機体シーンを振袖にデザインしたフルグラフィック着物を、2016年12月22日〜29日正午に新宿マルイアネックス6Fで展示し、特設サイトの予約も同日時で締め切られた。",
+   "Tokyo Otaku Mode가 『에반게리온 신극장판: Q』 기체 장면을 후리소데에 디자인한 풀 그래픽 기모노를 2016년 12월 22일~29일 정오 신주쿠 마루이 아넥스 6층에서 전시했고 특설 사이트 예약도 같은 시각 마감됐다.",
+   "Tokyo Otaku Mode expuso el Full Graphic Kimono, un furisode con escenas de unidades de Evangelion: 3.0 You Can (Not) Redo, en la 6.ª planta de Shinjuku Marui Annex del 22 de diciembre al mediodía del 29 de 2016, cuando también cerraron las reservas del sitio especial.",
+   "Tokyo Otaku Mode a exposé le Full Graphic Kimono, furisode aux scènes d'unités d'Evangelion: 3.0 You Can (Not) Redo, au 6e étage du Shinjuku Marui Annex du 22 décembre à midi le 29 décembre 2016, date de clôture des précommandes du site spécial."
   ],
   "full": [
-   "<h4>概要</h4><p>Tokyo Otaku Mode 將以《Q》機體場景設計振袖的全圖案和服，12 月 22 日至 29 日中午在新宿 Marui Annex 6 樓展出。</p><h4>詳情</h4><p>會場可看整體設計並有銷售員說明。特設站預約至 12 月 29 日中午，全球包括日本販售，2017 年 1 月下旬起交付；和服 1,944 美元、連衣架套裝 2,138 美元、連衣架與腰帶套裝 3,145 美元。</p><p>和服展詳情（2016年12月24日公布）：EVANGELION×Full Graphic Kimono 概念和服在新宿丸井分館展覽至12月29日中午，以《Q》機體場景設計振袖。圖片三張。</p>",
-   "<h4>概要</h4><p>Tokyo Otaku Mode 將以《Q》機體場景設計振袖嘅全圖案和服，12 月 22 日至 29 日中午喺新宿 Marui Annex 6 樓展出。</p><h4>詳情</h4><p>會場可以睇整體設計並有銷售員說明。特設站預約至 12 月 29 日中午，全球包括日本販售，2017 年 1 月下旬起交付；和服 1,944 美元、連衣架套裝 2,138 美元、連衣架同腰帶套裝 3,145 美元。</p><p>和服展詳情（2016年12月24日公布）：EVANGELION×Full Graphic Kimono 概念和服在新宿丸井分館展覽至12月29日中午，以《Q》機體場景設計振袖。圖片三張。</p>",
-   "<h4>概要</h4><p>Tokyo Otaku Mode 将以《Q》机体场景设计振袖的全图案和服，12 月 22 日至 29 日中午在新宿 Marui Annex 6 楼展出。</p><h4>详情</h4><p>会场可看整体设计并有销售员说明。特设站预约至 12 月 29 日中午，全球包括日本贩售，2017 年 1 月下旬起交付；和服 1,944 美元、连衣架套装 2,138 美元、连衣架与腰带套装 3,145 美元。</p><p>和服展详情（2016年12月24日公布）：EVANGELION×Full Graphic Kimono 概念和服在新宿丸井分馆展览至12月29日中午，以《Q》机体场景设计振袖。图片三张。</p>",
-   "<h4>Overview</h4><p>Tokyo Otaku Mode displayed the full-graphic furisode kimono using Unit scenes from Evangelion: 3.0 at Shinjuku Marui Annex 6F from 22 December to noon on 29 December.</p><h4>Details</h4><p>Visitors could see the full design with staff explanation. Pre-orders on the special site ran to noon 29 December, worldwide including Japan, delivery from late January 2017; kimono $1,944, with hanger $2,138, with hanger and obi $3,145.</p><p>Kimono exhibition 24 Dec 2016: Evangelion × Full Graphic Kimono at Shinjuku Marui Annex to noon 29 Dec, furisode designed from Q Eva scenes. Three images.</p>",
-   "<h4>概要</h4><p>Tokyo Otaku Modeが『Q』の機体シーンを振袖にデザインしたフルグラフィック着物を、12月22日から29日正午まで新宿マルイアネックス6Fで展示した。</p><h4>詳細</h4><p>会場では全体デザインと販売員の説明があった。特設サイト予約は12月29日正午まで、日本を含む全世界販売で2017年1月下旬からお届け予定。着物1,944ドル、ハンガーセット2,138ドル、ハンガー・帯セット3,145ドル。</p><p>着物展2016年12月24日：新宿マルイ本館12月29日昼まで、『Q』機体振袖。画像3枚。</p>",
-   "<h4>개요</h4><p>Tokyo Otaku Mode가 『Q』 기체 장면을 후리소데에 디자인한 풀 그래픽 기모노를 12월 22일부터 29일 정오까지 신주쿠 마루이 아넥스 6층에서 전시했다.</p><h4>상세</h4><p>회장에서는 전체 디자인과 판매원 설명이 있었다. 특설 사이트 예약은 12월 29일 정오까지, 일본 포함 전 세계 판매로 2017년 1월 하순부터 배송 예정이었다. 기모노 1,944달러, 행거 세트 2,138달러, 행거·오비 세트 3,145달러였다.</p><p>기모노전 2016년 12월 24일: 신주쿠 마루이 본관 12월 29일 낮까지, 《Q》 기체 후리소데. 이미지 3장.</p>",
-   "<h4>Resumen</h4><p>Tokyo Otaku Mode expuso el kimono furisode con escenas de unidades de Evangelion: 3.0 en Shinjuku Marui Annex 6F del 22 de diciembre al mediodía del 29.</p><h4>Detalles</h4><p>Se podía ver el diseño completo con explicación del personal. Reserva en el sitio especial hasta el mediodía del 29 de diciembre, en todo el mundo incluido Japón, entrega desde finales de enero de 2017; kimono 1.944 dólares, con percha 2.138, con percha y obi 3.145.</p><p>Kimono 24 dic 2016 Shinjuku Marui hasta mediodía 29 dic, furisode Q. Tres imágenes.</p>",
-   "<h4>Aperçu</h4><p>Tokyo Otaku Mode a exposé le kimono furisode aux scènes d'unités d'Evangelion: 3.0 au Shinjuku Marui Annex 6F du 22 décembre à midi le 29.</p><h4>Détails</h4><p>On pouvait voir le design entier avec explications du personnel. Précommande sur le site spécial jusqu'à midi le 29 décembre, dans le monde entier Japon inclus, livraison dès fin janvier 2017 ; kimono 1 944 dollars, avec cintre 2 138, avec cintre et obi 3 145.</p><p>Kimono 24 déc. 2016 Shinjuku Marui jusqu’à midi 29 déc., furisode Q. Trois images.</p>"
+   "<h4>概要</h4><p>Tokyo Otaku Mode Inc.在新宿Marui Annex 6樓活動空間舉行全圖案和服《EVANGELION × Full Graphic Kimono》展示會，期間為2016年12月22日（星期四）11:00至12月29日（星期四）12:00，共一星期。和服以《福音戰士新劇場版：Q》的機體場景設計振袖；會場可觀看整體設計，並有銷售員說明。每日營業11:00–21:00（星期日及公眾假期至20:30），但12月23日（星期五、公眾假期）及25日（星期日）為11:00–21:00。圖像為設計樣本，包括兩款腰帶設計：紅黑六角紋與彩色圖案。</p><h4>詳情</h4><p>預約販售在特設站進行，預約期2016年11月15日（星期二）12:00至12月29日（星期四）12:00，販售地區為包括日本在內的全球，交付預定2017年1月下旬起開始。價格：和服1,944美元；和服連衣架套裝2,138美元；和服連衣架與腰帶套裝3,145美元。特設站連結於2026年12月30日查閱時仍為Tokyo Otaku Mode網站，但已非本企劃頁。</p>",
+   "<h4>概要</h4><p>Tokyo Otaku Mode Inc.在新宿Marui Annex 6樓活動空間舉行全圖案和服《EVANGELION × Full Graphic Kimono》展示會，期間為2016年12月22日（星期四）11:00至12月29日（星期四）12:00，共一星期。和服以《福音戰士新劇場版：Q》的機體場景設計振袖；會場可觀看整體設計，並有銷售員說明。每日營業11:00–21:00（星期日及公眾假期至20:30），但12月23日（星期五、公眾假期）及25日（星期日）為11:00–21:00。圖像為設計樣本，包括兩款腰帶設計：紅黑六角紋與彩色圖案。</p><h4>詳情</h4><p>預約販售在特設站進行，預約期2016年11月15日（星期二）12:00至12月29日（星期四）12:00，販售地區為包括日本在內的全球，交付預定2017年1月下旬起開始。價格：和服1,944美元；和服連衣架套裝2,138美元；和服連衣架與腰帶套裝3,145美元。特設站連結於2026年12月30日查閱時仍為Tokyo Otaku Mode網站，但已非本企劃頁。</p>",
+   "<h4>概要</h4><p>Tokyo Otaku Mode Inc.在新宿Marui Annex 6楼活动空间举行全图案和服《EVANGELION × Full Graphic Kimono》展示会，期间为2016年12月22日（星期四）11:00至12月29日（星期四）12:00，共一星期。和服以《福音战士新剧场版：Q》的机体场景设计振袖；会场可观看整体设计，并有销售员说明。每日营业11:00–21:00（星期日及公众假期至20:30），但12月23日（星期五、公众假期）及25日（星期日）为11:00–21:00。图像为设计样本，包括两款腰带设计：红黑六角纹与彩色图案。</p><h4>详情</h4><p>预约贩售在特设站进行，预约期2016年11月15日（星期二）12:00至12月29日（星期四）12:00，贩售地区为包括日本在内的全球，交付预定2017年1月下旬起开始。价格：和服1,944美元；和服连衣架套装2,138美元；和服连衣架与腰带套装3,145美元。特设站连结于2026年12月30日查阅时仍为Tokyo Otaku Mode网站，但已非本企划页。</p>",
+   "<h4>Overview</h4><p>Tokyo Otaku Mode Inc. held an exhibition of the Full Graphic Kimono EVANGELION × Full Graphic Kimono in the event space on 6F of Shinjuku Marui Annex from 11:00 on Thursday 22 December to 12:00 on Thursday 29 December 2016, one week. The kimono designed the furisode sleeves with Unit scenes from Evangelion: 3.0 You Can (Not) Redo; visitors could see the whole design with explanations from sales staff. Daily hours were 11:00–21:00 (until 20:30 on Sundays and holidays), except Friday 23 December (holiday) and Sunday 25 December, which were 11:00–21:00. Images are design samples, including two obi designs: red-black hexagonal pattern and a colourful graphic.</p><h4>Details</h4><p>Pre-orders were taken on the special site from 12:00 on Tuesday 15 November to 12:00 on Thursday 29 December 2016, for worldwide sale including Japan, with delivery scheduled to begin in late January 2017. Prices: kimono US$1,944; kimono and hanger set US$2,138; kimono, hanger and obi set US$3,145. The special-site link still led to Tokyo Otaku Mode when checked on 30 December 2026, but no longer to this project page.</p>",
+   "<h4>概要</h4><p>Tokyo Otaku Mode Inc.が新宿マルイアネックス6Fイベントスペースでフルグラフィック着物『EVANGELION × Full Graphic Kimono』の展示会を2016年12月22日（木）11:00〜12月29日（木）12:00の1週間開催した。『ヱヴァンゲリヲン新劇場版：Q』の機体シーンを振袖にデザインした着物で、会場では全体のデザインを見られ、販売員による説明もあった。各日の営業時間は11:00〜21:00（日・祝は20:30まで）だが、12月23日（金・祝）と25日（日）は11:00〜21:00だった。画像はデザインサンプルで、帯は赤黒の六角模様とカラフルな図案の2種が示されている。</p><h4>詳細</h4><p>予約販売は特設サイトで2016年11月15日（火）12:00〜12月29日（木）12:00に受け付け、販売エリアは日本を含む全世界、お届けは2017年1月下旬から開始予定だった。価格は着物1,944ドル、着物・ハンガーセット2,138ドル、着物・ハンガー・帯セット3,145ドル。特設サイトのリンクは2026年12月30日確認時点でTokyo Otaku Modeのサイトにはつながるが、本企画ページではなかった。</p>",
+   "<h4>개요</h4><p>Tokyo Otaku Mode Inc.가 신주쿠 마루이 아넥스 6층 이벤트 스페이스에서 풀 그래픽 기모노 『EVANGELION × Full Graphic Kimono』 전시회를 2016년 12월 22일(목) 11:00~12월 29일(목) 12:00 일주일간 열었다. 『에반게리온 신극장판: Q』 기체 장면을 후리소데에 디자인한 기모노로, 회장에서는 전체 디자인을 볼 수 있고 판매원 설명도 있었다. 매일 영업은 11:00~21:00(일요일·공휴일은 20:30까지)이나 12월 23일(금·공휴일)과 25일(일)은 11:00~21:00였다. 이미지는 디자인 샘플로 오비는 적흑 육각 무늬와 컬러풀한 도안 2종이 제시됐다.</p><h4>상세</h4><p>예약 판매는 특설 사이트에서 2016년 11월 15일(화) 12:00~12월 29일(목) 12:00 접수했고 판매 지역은 일본을 포함한 전 세계, 배송은 2017년 1월 하순부터 시작 예정이었다. 가격은 기모노 1,944달러, 기모노·행거 세트 2,138달러, 기모노·행거·오비 세트 3,145달러. 특설 사이트 링크는 2026년 12월 30일 확인 시 Tokyo Otaku Mode 사이트로 연결되나 이 기획 페이지는 아니었다.</p>",
+   "<h4>Resumen</h4><p>Tokyo Otaku Mode Inc. celebró una exposición del kimono de gráfico completo EVANGELION × Full Graphic Kimono en el espacio de eventos de la 6.ª planta de Shinjuku Marui Annex, de las 11:00 del jueves 22 de diciembre a las 12:00 del jueves 29 de diciembre de 2016, una semana. El kimono diseñaba las mangas furisode con escenas de unidades de Evangelion: 3.0 You Can (Not) Redo; los visitantes podían ver el diseño completo con explicaciones del personal de ventas. El horario diario era de 11:00 a 21:00 (hasta las 20:30 domingos y festivos), salvo el viernes 23 de diciembre (festivo) y el domingo 25, de 11:00 a 21:00. Las imágenes son muestras de diseño, con dos obi: patrón hexagonal rojo y negro y un gráfico colorido.</p><h4>Detalles</h4><p>Las reservas se tomaron en el sitio especial de las 12:00 del martes 15 de noviembre a las 12:00 del jueves 29 de diciembre de 2016, con venta mundial incluido Japón y entrega prevista desde finales de enero de 2017. Precios: kimono 1.944 dólares; set de kimono y percha 2.138 dólares; set de kimono, percha y obi 3.145 dólares. El enlace del sitio especial seguía llevando a Tokyo Otaku Mode al comprobarlo el 30 de diciembre de 2026, pero ya no a esta página del proyecto.</p>",
+   "<h4>Aperçu</h4><p>Tokyo Otaku Mode Inc. a tenu une exposition du kimono à graphique intégral EVANGELION × Full Graphic Kimono dans l'espace événementiel du 6e étage du Shinjuku Marui Annex, de 11h00 le jeudi 22 décembre à 12h00 le jeudi 29 décembre 2016, une semaine. Le kimono dessinait les manches furisode avec des scènes d'unités d'Evangelion: 3.0 You Can (Not) Redo ; les visiteurs pouvaient voir l'ensemble du design avec les explications du personnel de vente. Horaires quotidiens 11h00–21h00 (jusqu'à 20h30 dimanches et jours fériés), sauf vendredi 23 décembre (férié) et dimanche 25 décembre, 11h00–21h00. Les images sont des échantillons de design, avec deux obi : motif hexagonal rouge et noir et graphique coloré.</p><h4>Détails</h4><p>Les précommandes étaient prises sur le site spécial de 12h00 le mardi 15 novembre à 12h00 le jeudi 29 décembre 2016, vente mondiale Japon inclus, livraison prévue à partir de fin janvier 2017. Prix : kimono 1 944 dollars ; ensemble kimono et cintre 2 138 dollars ; ensemble kimono, cintre et obi 3 145 dollars. Le lien du site spécial menait encore à Tokyo Otaku Mode lors de la vérification du 30 décembre 2026, mais plus à cette page du projet.</p>"
   ],
   "d": [
-   "Tokyo Otaku Mode 將以《Q》機體場景設計振袖的全圖案和服，12 月 22 日至 29 日中午在新宿 Marui Annex 6 樓展出。",
-   "Tokyo Otaku Mode 將以《Q》機體場景設計振袖嘅全圖案和服，12 月 22 日至 29 日中午喺新宿 Marui Annex 6 樓展出。",
-   "Tokyo Otaku Mode 将以《Q》机体场景设计振袖的全图案和服，12 月 22 日至 29 日中午在新宿 Marui Annex 6 楼展出。",
-   "Tokyo Otaku Mode displayed the full-graphic furisode kimono using Unit scenes from Evangelion: 3.0 at Shinjuku Marui Annex 6F from 22 December to noon on 29 December.",
-   "Tokyo Otaku Modeが『Q』の機体シーンを振袖にデザインしたフルグラフィック着物を、12月22日から29日正午まで新宿マルイアネックス6Fで展示した。",
-   "Tokyo Otaku Mode가 『Q』 기체 장면을 후리소데에 디자인한 풀 그래픽 기모노를 12월 22일부터 29일 정오까지 신주쿠 마루이 아넥스 6층에서 전시했다.",
-   "Tokyo Otaku Mode expuso el kimono furisode con escenas de unidades de Evangelion: 3.0 en Shinjuku Marui Annex 6F del 22 de diciembre al mediodía del 29.",
-   "Tokyo Otaku Mode a exposé le kimono furisode aux scènes d'unités d'Evangelion: 3.0 au Shinjuku Marui Annex 6F du 22 décembre à midi le 29."
+   "Tokyo Otaku Mode以《福音戰士新劇場版：Q》機體場景設計振袖的全圖案和服，2016年12月22日至29日中午在新宿Marui Annex 6樓展出，特設站預約同期截止。",
+   "Tokyo Otaku Mode以《福音戰士新劇場版：Q》機體場景設計振袖的全圖案和服，2016年12月22日至29日中午在新宿Marui Annex 6樓展出，特設站預約同期截止。",
+   "Tokyo Otaku Mode以《福音战士新剧场版：Q》机体场景设计振袖的全图案和服，2016年12月22日至29日中午在新宿Marui Annex 6楼展出，特设站预约同期截止。",
+   "Tokyo Otaku Mode displayed the Full Graphic Kimono, a furisode designed with Unit scenes from Evangelion: 3.0 You Can (Not) Redo, at Shinjuku Marui Annex 6F from 22 December to noon on 29 December 2016, when special-site pre-orders also closed.",
+   "Tokyo Otaku Modeが『ヱヴァンゲリヲン新劇場版：Q』の機体シーンを振袖にデザインしたフルグラフィック着物を、2016年12月22日〜29日正午に新宿マルイアネックス6Fで展示し、特設サイトの予約も同日時で締め切られた。",
+   "Tokyo Otaku Mode가 『에반게리온 신극장판: Q』 기체 장면을 후리소데에 디자인한 풀 그래픽 기모노를 2016년 12월 22일~29일 정오 신주쿠 마루이 아넥스 6층에서 전시했고 특설 사이트 예약도 같은 시각 마감됐다.",
+   "Tokyo Otaku Mode expuso el Full Graphic Kimono, un furisode con escenas de unidades de Evangelion: 3.0 You Can (Not) Redo, en la 6.ª planta de Shinjuku Marui Annex del 22 de diciembre al mediodía del 29 de 2016, cuando también cerraron las reservas del sitio especial.",
+   "Tokyo Otaku Mode a exposé le Full Graphic Kimono, furisode aux scènes d'unités d'Evangelion: 3.0 You Can (Not) Redo, au 6e étage du Shinjuku Marui Annex du 22 décembre à midi le 29 décembre 2016, date de clôture des précommandes du site spécial."
   ],
   "p1": [
-   "日期／期間：2016-12-22",
-   "日期／期間：2016-12-22",
-   "日期／期间：2016-12-22",
-   "Date / Period: 2016-12-22",
-   "日付・期間：2016-12-22",
-   "날짜·기간：2016-12-22",
-   "Fecha / periodo: 2016-12-22",
-   "Date / période: 2016-12-22"
+   "展示：2016-12-22至29日中午",
+   "展示：2016-12-22至29日中午",
+   "展示：2016-12-22至29日中午",
+   "Display: 22 Dec to noon 29 Dec 2016",
+   "展示：2016-12-22〜29日正午",
+   "전시: 2016-12-22~29일 정오",
+   "Exposición: 22 dic a mediodía 29 dic 2016",
+   "Exposition : 22 déc. à midi 29 déc. 2016"
+  ],
+  "p2": [
+   "和服1,944美元起，全球預約",
+   "和服1,944美元起，全球預約",
+   "和服1,944美元起，全球预约",
+   "Kimono from US$1,944, worldwide pre-order",
+   "着物1,944ドルから、全世界予約",
+   "기모노 1,944달러부터, 전 세계 예약",
+   "Kimono desde 1.944 dólares, reserva mundial",
+   "Kimono dès 1 944 dollars, précommande mondiale"
   ],
   "gal1": [
-   "《EVANGELION × Full Graphic Kimono》新宿 Marui Annex 展出至 12 月 29 日中午 — 圖 1",
-   "《EVANGELION × Full Graphic Kimono》新宿 Marui Annex 展出至 12 月 29 日中午 — 圖 1",
-   "《EVANGELION × Full Graphic Kimono》新宿 Marui Annex 展出至 12 月 29 日中午 — 图 1",
-   "EVANGELION × Full Graphic Kimono on display at Shinjuku Marui Annex until noon 29 December — Image 1",
-   "『EVANGELION × Full Graphic Kimono』を新宿マルイアネックスにて展示中！12月29日正午まで — 画像 1",
-   "『EVANGELION × Full Graphic Kimono』 신주쿠 마루이 아넥스에서 12월 29일 정오까지 전시 — 이미지 1",
-   "EVANGELION × Full Graphic Kimono expuesto en Shinjuku Marui Annex hasta el mediodía del 29 de diciembre — Imagen 1",
-   "EVANGELION × Full Graphic Kimono exposé au Shinjuku Marui Annex jusqu'à midi le 29 décembre — Image 1"
+   "腰帶設計A圖案條，紅黑六角紋",
+   "腰帶設計A圖案條，紅黑六角紋",
+   "腰带设计A图案条，红黑六角纹",
+   "Obi design A pattern strip, red-black hexagonal motif",
+   "帯デザインA図案、赤黒の六角模様",
+   "오비 디자인 A 도안, 적흑 육각 무늬",
+   "Franja del diseño de obi A, motivo hexagonal rojo y negro",
+   "Bande du design d'obi A, motif hexagonal rouge et noir"
   ],
   "gal2": [
-   "《EVANGELION × Full Graphic Kimono》新宿 Marui Annex 展出至 12 月 29 日中午 — 圖 2",
-   "《EVANGELION × Full Graphic Kimono》新宿 Marui Annex 展出至 12 月 29 日中午 — 圖 2",
-   "《EVANGELION × Full Graphic Kimono》新宿 Marui Annex 展出至 12 月 29 日中午 — 图 2",
-   "EVANGELION × Full Graphic Kimono on display at Shinjuku Marui Annex until noon 29 December — Image 2",
-   "『EVANGELION × Full Graphic Kimono』を新宿マルイアネックスにて展示中！12月29日正午まで — 画像 2",
-   "『EVANGELION × Full Graphic Kimono』 신주쿠 마루이 아넥스에서 12월 29일 정오까지 전시 — 이미지 2",
-   "EVANGELION × Full Graphic Kimono expuesto en Shinjuku Marui Annex hasta el mediodía del 29 de diciembre — Imagen 2",
-   "EVANGELION × Full Graphic Kimono exposé au Shinjuku Marui Annex jusqu'à midi le 29 décembre — Image 2"
+   "腰帶設計A穿著近照，紅黑六角紋與繩結",
+   "腰帶設計A穿著近照，紅黑六角紋與繩結",
+   "腰带设计A穿著近照，红黑六角纹与绳结",
+   "Obi design A worn close-up, red-black hexagons and cord knot",
+   "帯デザインA着用アップ、赤黒六角模様と紐結び",
+   "오비 디자인 A 착용 클로즈업, 적흑 육각 무늬와 끈 매듭",
+   "Primer plano del obi diseño A lucido, hexágonos rojos y negros y nudo de cordón",
+   "Gros plan de l'obi design A porté, hexagones rouges et noirs et nœud de cordon"
+  ],
+  "gal3": [
+   "腰帶設計B圖案條，彩色全圖案",
+   "腰帶設計B圖案條，彩色全圖案",
+   "腰带设计B图案条，彩色全图案",
+   "Obi design B pattern strip, colourful full graphic",
+   "帯デザインB図案、カラフルなフルグラフィック",
+   "오비 디자인 B 도안, 컬러풀한 풀 그래픽",
+   "Franja del diseño de obi B, gráfico completo colorido",
+   "Bande du design d'obi B, graphique intégral coloré"
+  ],
+  "gal4": [
+   "腰帶設計B穿著近照，藍綠彩色圖案",
+   "腰帶設計B穿著近照，藍綠彩色圖案",
+   "腰带设计B穿著近照，蓝绿彩色图案",
+   "Obi design B worn close-up, blue-green colourful graphic",
+   "帯デザインB着用アップ、青緑のカラフルな図案",
+   "오비 디자인 B 착용 클로즈업, 청록 컬러풀 도안",
+   "Primer plano del obi diseño B lucido, gráfico colorido azul verdoso",
+   "Gros plan de l'obi design B porté, graphique coloré bleu-vert"
   ]
  },
  "images": [
   {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-05effa939bf319f612500d5ba0600f71.webp",
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8e29f6ff2fcc12355d0d4623bb86f086.webp",
    "altKey": "gal1"
   },
   {
-   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8097ee11945c1a77553d3ec6dab86f5b.webp",
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ea4e4ce4b6f1fc94d7f131c97fa6187c.webp",
    "altKey": "gal2"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7b6f91bd0ec060c58fa90c6195265af7.webp",
+   "altKey": "gal3"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-196a3f8f1cd4a200cde9a39c59c6aeac.webp",
+   "altKey": "gal4"
   }
  ],
  "coverage": {
-  "sourceImages": 3,
+  "sourceImages": 5,
   "detailsChecked": true
- }
+ },
+ "related": [
+  "eva-2149",
+  "eva-2240",
+  "collab:b602"
+ ],
+ "updatedAt": "2026-12-30"
 }
