@@ -1,83 +1,165 @@
 {
- "id": "eva-2829",
- "publishedAt": "2017-05-17",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/2829",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-05-17"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA T PARTY 2017 in YOKOHAMA 橫濱舉行 EVA T PARTY 2017 in Yokohama EVA T PARTY2017 in YOKOHAMA開催|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/2829",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2017 年 5 月 17 日",
-   "2017 年 5 月 17 日",
-   "2017 年 5 月 17 日",
-   "17 May 2017",
-   "2017年5月17日",
-   "2017년 5월 17일",
-   "17 may 2017",
-   "17 mai 2017"
+  "id": "eva-2829",
+  "publishedAt": "2017-05-17",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2017-05-17",
+    "end": "2017-05-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/2829",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-05-17"
+    }
   ],
-  "t": [
-   "EVA T PARTY 2017 in YOKOHAMA 橫濱舉行",
-   "EVA T PARTY 2017 in YOKOHAMA 橫濱舉行",
-   "EVA T PARTY 2017 in YOKOHAMA 横滨举行",
-   "EVA T PARTY 2017 in Yokohama",
-   "EVA T PARTY2017 in YOKOHAMA開催",
-   "EVA T PARTY 2017 in YOKOHAMA 개최",
-   "EVA T PARTY 2017 en Yokohama",
-   "EVA T PARTY 2017 à Yokohama"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "5 月 17 至 31 日於 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止。",
-   "5 月 17 至 31 日喺 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止。",
-   "5 月 17 至 31 日于 Marui City 横滨 B2F 活动空间举行，10:30–20:30，尾日 18:00 止。",
-   "17–31 May at Marui City Yokohama B2F event space, 10:30–20:30, final day to 18:00.",
-   "5月17日～31日マルイシティ横浜B2Fイベントスペース、10:30～20:30、最終日18:00まで。",
-   "5월 17일~31일 마루이시티 요코하마 B2F 이벤트 스페이스, 10:30~20:30, 마지막 날 18:00까지.",
-   "17–31 mayo en Marui City Yokohama B2F, 10:30–20:30, último día hasta 18:00.",
-   "17–31 mai à Marui City Yokohama B2F, 10h30–20h30, dernier jour jusqu'à 18h."
+  "search": "EVA T PARTY 2017 YOKOHAMA マルイシティ横浜 Marui City 橫濱 ポストカード 明信片 EVANGELION STORE |cat.news",
+  "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-05b54b8c755ae9d31ebc3056ceddaadf.webp",
+  "link": "https://www.eva-info.jp/2829",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2017 年 5 月 17 日",
+      "2017 年 5 月 17 日",
+      "2017 年 5 月 17 日",
+      "17 May 2017",
+      "2017年5月17日",
+      "2017년 5월 17일",
+      "17 may 2017",
+      "17 mai 2017"
+    ],
+    "t": [
+      "EVA T PARTY 2017 in YOKOHAMA 橫濱舉行",
+      "EVA T PARTY 2017 in YOKOHAMA 橫濱舉行",
+      "EVA T PARTY 2017 in YOKOHAMA 横滨举行",
+      "EVA T PARTY 2017 in Yokohama",
+      "EVA T PARTY2017 in YOKOHAMA開催",
+      "EVA T PARTY 2017 in YOKOHAMA 개최",
+      "EVA T PARTY 2017 en Yokohama",
+      "EVA T PARTY 2017 à Yokohama"
+    ],
+    "short": [
+      "2017 年 5 月 17 日（星期三）至 31 日（星期三）於 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止；購買 T 恤每結帳贈原創明信片 1 張。",
+      "2017 年 5 月 17 日（星期三）至 31 日（星期三）於 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止；購買 T 恤每結帳贈原創明信片 1 張。",
+      "2017 年 5 月 17 日（星期三）至 31 日（星期三）于 Marui City 横滨 B2F 活动空间举行，10:30–20:30，尾日 18:00 止；购买 T 恤每结帐赠原创明信片 1 张。",
+      "Held Wednesday 17 to Wednesday 31 May 2017 at Marui City Yokohama B2F event space, 10:30–20:30, final day to 18:00; one original postcard per T-shirt checkout.",
+      "2017年5月17日（水）～31日（水）にマルイシティ横浜B2Fイベントスペースで10:30～20:30、最終日18:00まで開催され、Tシャツ購入で1会計ごとにオリジナルポストカード1枚が贈られた。",
+      "2017년 5월 17일 수요일~31일 수요일 마루이시티 요코하마 B2F 이벤트 스페이스에서 10:30~20:30, 마지막 날 18:00까지 개최됐고 티셔츠 구매 시 결제당 오리지널 엽서 1장이 증정됐다.",
+      "Del miércoles 17 al miércoles 31 de mayo de 2017 en el espacio de eventos B2F de Marui City Yokohama, 10:30–20:30, último día hasta las 18:00; una postal original por compra de camiseta.",
+      "Du mercredi 17 au mercredi 31 mai 2017 à l’espace événementiel B2F de Marui City Yokohama, 10h30–20h30, dernier jour jusqu’à 18h ; une carte postale originale par achat de T-shirt."
+    ],
+    "full": [
+      "<h4>概要</h4><p>官方商店 EVANGELION STORE 主辦的多款《福音戰士》T 恤販售活動「EVA T PARTY」橫濱會場「EVA T PARTY 2017 in YOKOHAMA」，於 2017 年 5 月 17 日（星期三）至 5 月 31 日（星期三）在 Marui City 橫濱店 B2F 活動空間舉行，時間 10:30–20:30，最後一天至 18:00。</p><h4>詳情</h4><p>活動期間購買 T 恤的顧客，每次結帳獲贈「EVA T PARTY 2017 原創明信片」1 張；明信片圖示為渚薰、式波・明日香・蘭格雷、碇真嗣、綾波麗、真希波・真理・伊拉絲多莉亞斯五人穿著活動 T 恤的拼圖設計。會場照片顯示店內陳列多款 T 恤與摺疊商品、櫥窗展示及特設櫃位。</p><h4>相關資訊</h4><p>官方連結：<a href=\"https://www.0101.co.jp/077/\">Marui City 橫濱</a>；活動頁連結於 2026 年 12 月 29 日查閱時回傳 403，未能核實現行狀態。</p>",
+      "<h4>概要</h4><p>官方商店 EVANGELION STORE 主辦的多款《福音戰士》T 恤販售活動「EVA T PARTY」橫濱會場「EVA T PARTY 2017 in YOKOHAMA」，於 2017 年 5 月 17 日（星期三）至 5 月 31 日（星期三）在 Marui City 橫濱店 B2F 活動空間舉行，時間 10:30–20:30，最後一天至 18:00。</p><h4>詳情</h4><p>活動期間購買 T 恤的顧客，每次結帳獲贈「EVA T PARTY 2017 原創明信片」1 張；明信片圖示為渚薰、式波・明日香・蘭格雷、碇真嗣、綾波麗、真希波・真理・伊拉絲多莉亞斯五人穿著活動 T 恤的拼圖設計。會場照片顯示店內陳列多款 T 恤與摺疊商品、櫥窗展示及特設櫃位。</p><h4>相關資訊</h4><p>官方連結：<a href=\"https://www.0101.co.jp/077/\">Marui City 橫濱</a>；活動頁連結於 2026 年 12 月 29 日查閱時回傳 403，未能核實現行狀態。</p>",
+      "<h4>概要</h4><p>官方商店 EVANGELION STORE 主办的多款《福音战士》T 恤贩售活动“EVA T PARTY”横滨会场“EVA T PARTY 2017 in YOKOHAMA”，于 2017 年 5 月 17 日（星期三）至 5 月 31 日（星期三）在 Marui City 横滨店 B2F 活动空间举行，时间 10:30–20:30，最后一天至 18:00。</p><h4>详情</h4><p>活动期间购买 T 恤的顾客，每次结帐获赠“EVA T PARTY 2017 原创明信片”1 张；明信片图示为渚薰、式波・明日香・兰格雷、碇真嗣、绫波丽、真希波・真理・伊拉丝多莉亚斯五人穿著活动 T 恤的拼图设计。会场照片显示店内陈列多款 T 恤与折叠商品、橱窗展示及特设柜位。</p><h4>相关信息</h4><p>官方连结：<a href=\"https://www.0101.co.jp/077/\">Marui City 横滨</a>；活动页连结于 2026 年 12 月 29 日查阅时回传 403，未能核实现行状态。</p>",
+      "<h4>Overview</h4><p>The Yokohama stop of EVA T PARTY, the varied Evangelion T-shirt sales event produced by the official EVANGELION STORE, ran Wednesday 17 to Wednesday 31 May 2017 at the Marui City Yokohama B2F event space, 10:30–20:30, to 18:00 on the final day.</p><h4>Details</h4><p>Customers buying a T-shirt received one EVA T PARTY 2017 original postcard per checkout; the postcard shows Kaworu Nagisa, Asuka Shikinami Langley, Shinji Ikari, Rei Ayanami and Mari Makinami Illustrious wearing event T-shirts in a segmented design. Venue photos show racks and folded T-shirts, window displays and a special counter.</p><h4>Related</h4><p>Official link: <a href=\"https://www.0101.co.jp/077/\">Marui City Yokohama</a>; the fair page returned 403 when checked on 29 December 2026, so its current state could not be verified.</p>",
+      "<h4>概要</h4><p>公式ストア「EVANGELION STORE」がプロデュースするエヴァンゲリオンTシャツ販売イベント「EVA T PARTY」の横浜会場「EVA T PARTY 2017 in YOKOHAMA」が、2017年5月17日（水）～5月31日（水）にマルイシティ横浜店B2Fイベントスペースで10:30～20:30、最終日は18:00まで開催された。</p><h4>詳細</h4><p>Tシャツを購入した客には1会計ごとに「EVA T PARTY 2017オリジナルポストカード」1枚が贈られ、ポストカードには渚カヲル、式波・アスカ・ラングレー、碇シンジ、綾波レイ、真希波・マリ・イラストリアスの5人がイベントTシャツを着た分割デザインが描かれている。会場写真にはTシャツの陳列、畳んだ商品、ショーウィンドウと特設カウンターが写る。</p><h4>関連情報</h4><p>公式リンク：<a href=\"https://www.0101.co.jp/077/\">マルイシティ横浜</a>。フェアページは2026年12月29日確認時に403を返し、現行状態は確認できなかった。</p>",
+      "<h4>개요</h4><p>공식 스토어 EVANGELION STORE가 제작한 에반게리온 티셔츠 판매 이벤트 EVA T PARTY의 요코하마 회장 EVA T PARTY 2017 in YOKOHAMA가 2017년 5월 17일 수요일~5월 31일 수요일 마루이시티 요코하마 B2F 이벤트 스페이스에서 10:30~20:30, 마지막 날 18:00까지 개최됐다.</p><h4>상세</h4><p>티셔츠 구매 고객에게는 결제당 EVA T PARTY 2017 오리지널 엽서 1장이 증정됐고, 엽서에는 나기사 카오루, 시키나미 아스카 랑그레이, 이카리 신지, 아야나미 레이, 마키나미 마리 일러스트리어스 5인이 이벤트 티셔츠를 입은 분할 디자인이 그려져 있다. 회장 사진에는 티셔츠 진열, 접힌 상품, 쇼윈도와 특설 카운터가 보인다.</p><h4>관련 정보</h4><p>공식 링크: <a href=\"https://www.0101.co.jp/077/\">마루이시티 요코하마</a>. 페어 페이지는 2026년 12월 29일 확인 시 403을 반환해 현재 상태를 확인하지 못했다.</p>",
+      "<h4>Resumen</h4><p>La parada de Yokohama de EVA T PARTY, el evento de venta de camisetas de Evangelion producido por la tienda oficial EVANGELION STORE, se celebró del miércoles 17 al miércoles 31 de mayo de 2017 en el espacio de eventos B2F de Marui City Yokohama, 10:30–20:30, hasta las 18:00 el último día.</p><h4>Detalles</h4><p>Quienes compraban una camiseta recibían una postal original EVA T PARTY 2017 por compra; la postal muestra a Kaworu Nagisa, Asuka Shikinami Langley, Shinji Ikari, Rei Ayanami y Mari Makinami Illustrious con camisetas del evento en un diseño segmentado. Las fotos del recinto muestran percheros y camisetas dobladas, escaparates y un mostrador especial.</p><h4>Relacionado</h4><p>Enlace oficial: <a href=\"https://www.0101.co.jp/077/\">Marui City Yokohama</a>; la página de la feria devolvió 403 al comprobarla el 29 de diciembre de 2026, sin poder verificarse su estado actual.</p>",
+      "<h4>Aperçu</h4><p>L’étape de Yokohama d’EVA T PARTY, l’événement de vente de T-shirts Evangelion produit par la boutique officielle EVANGELION STORE, s’est tenue du mercredi 17 au mercredi 31 mai 2017 à l’espace événementiel B2F de Marui City Yokohama, 10h30–20h30, jusqu’à 18h le dernier jour.</p><h4>Détails</h4><p>Les acheteurs d’un T-shirt recevaient une carte postale originale EVA T PARTY 2017 par achat ; la carte montre Kaworu Nagisa, Asuka Shikinami Langley, Shinji Ikari, Rei Ayanami et Mari Makinami Illustrious en T-shirts de l’événement, en design segmenté. Les photos montrent portants et T-shirts pliés, vitrines et comptoir spécial.</p><h4>Liens</h4><p>Lien officiel : <a href=\"https://www.0101.co.jp/077/\">Marui City Yokohama</a> ; la page de la foire a renvoyé 403 lors de la vérification du 29 décembre 2026, son état actuel n’a pu être vérifié.</p>"
+    ],
+    "d": [
+      "2017 年 5 月 17 日（星期三）至 31 日（星期三）於 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止；購買 T 恤每結帳贈原創明信片 1 張。",
+      "2017 年 5 月 17 日（星期三）至 31 日（星期三）於 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止；購買 T 恤每結帳贈原創明信片 1 張。",
+      "2017 年 5 月 17 日（星期三）至 31 日（星期三）于 Marui City 横滨 B2F 活动空间举行，10:30–20:30，尾日 18:00 止；购买 T 恤每结帐赠原创明信片 1 张。",
+      "Held Wednesday 17 to Wednesday 31 May 2017 at Marui City Yokohama B2F event space, 10:30–20:30, final day to 18:00; one original postcard per T-shirt checkout.",
+      "2017年5月17日（水）～31日（水）にマルイシティ横浜B2Fイベントスペースで10:30～20:30、最終日18:00まで開催され、Tシャツ購入で1会計ごとにオリジナルポストカード1枚が贈られた。",
+      "2017년 5월 17일 수요일~31일 수요일 마루이시티 요코하마 B2F 이벤트 스페이스에서 10:30~20:30, 마지막 날 18:00까지 개최됐고 티셔츠 구매 시 결제당 오리지널 엽서 1장이 증정됐다.",
+      "Del miércoles 17 al miércoles 31 de mayo de 2017 en el espacio de eventos B2F de Marui City Yokohama, 10:30–20:30, último día hasta las 18:00; una postal original por compra de camiseta.",
+      "Du mercredi 17 au mercredi 31 mai 2017 à l’espace événementiel B2F de Marui City Yokohama, 10h30–20h30, dernier jour jusqu’à 18h ; une carte postale originale par achat de T-shirt."
+    ],
+    "p1": [
+      "期間：2017-05-17–2017-05-31，10:30–20:30（尾日 18:00 止）",
+      "期間：2017-05-17–2017-05-31，10:30–20:30（尾日 18:00 止）",
+      "期间：2017-05-17–2017-05-31，10:30–20:30（尾日 18:00 止）",
+      "Period: 17–31 May 2017, 10:30–20:30 (final day to 18:00)",
+      "期間：2017-05-17～2017-05-31、10:30～20:30（最終日18:00まで）",
+      "기간: 2017-05-17~2017-05-31, 10:30~20:30(마지막 날 18:00까지)",
+      "Periodo: 17–31 may 2017, 10:30–20:30 (último día hasta 18:00)",
+      "Période : 17–31 mai 2017, 10h30–20h30 (dernier jour jusqu’à 18h)"
+    ],
+    "p2": [
+      "地點：Marui City 橫濱 B2F 活動空間",
+      "地點：Marui City 橫濱 B2F 活動空間",
+      "地点：Marui City 横滨 B2F 活动空间",
+      "Venue: Marui City Yokohama B2F event space",
+      "会場：マルイシティ横浜B2Fイベントスペース",
+      "장소: 마루이시티 요코하마 B2F 이벤트 스페이스",
+      "Lugar: espacio de eventos B2F de Marui City Yokohama",
+      "Lieu : espace événementiel B2F de Marui City Yokohama"
+    ],
+    "gal1": [
+      "橫濱會場店內：T 恤陳列與活動橫幅",
+      "橫濱會場店內：T 恤陳列與活動橫幅",
+      "横滨会场店内：T 恤陈列与活动横幅",
+      "Yokohama venue interior: T-shirt displays and event banner",
+      "横浜会場店内：Tシャツ陳列とイベントバナー",
+      "요코하마 회장 내부: 티셔츠 진열과 이벤트 배너",
+      "Interior del recinto de Yokohama: expositores de camisetas y pancarta",
+      "Intérieur du lieu de Yokohama : présentoirs de T-shirts et bannière"
+    ],
+    "gal2": [
+      "會場櫃位與摺疊 T 恤商品",
+      "會場櫃位與摺疊 T 恤商品",
+      "会场柜位与折叠 T 恤商品",
+      "Venue counter and folded T-shirt goods",
+      "会場カウンターと畳んだTシャツ商品",
+      "회장 카운터와 접힌 티셔츠 상품",
+      "Mostrador del recinto y camisetas dobladas",
+      "Comptoir du lieu et T-shirts pliés"
+    ],
+    "gal3": [
+      "會場櫥窗 T 恤展示",
+      "會場櫥窗 T 恤展示",
+      "会场橱窗 T 恤展示",
+      "Venue window T-shirt displays",
+      "会場ショーウィンドウのTシャツ展示",
+      "회장 쇼윈도 티셔츠 전시",
+      "Escaparates con camisetas del recinto",
+      "Vitrines de T-shirts du lieu"
+    ],
+    "gal4": [
+      "EVA T PARTY 2017 原創明信片：五名角色拼圖設計",
+      "EVA T PARTY 2017 原創明信片：五名角色拼圖設計",
+      "EVA T PARTY 2017 原创明信片：五名角色拼图设计",
+      "EVA T PARTY 2017 original postcard: five-character segmented design",
+      "EVA T PARTY 2017オリジナルポストカード：5人の分割デザイン",
+      "EVA T PARTY 2017 오리지널 엽서: 5인 분할 디자인",
+      "Postal original EVA T PARTY 2017: diseño segmentado de cinco personajes",
+      "Carte postale originale EVA T PARTY 2017 : design segmenté de cinq personnages"
+    ]
+  },
+  "related": [
+    "collab:f135",
+    "news:eva-2789",
+    "news:eva-t-party-2017-ikebukuro-tokyo-tower-20170502"
   ],
-  "full": [
-   "<h4>概要</h4><p>5 月 17 至 31 日於 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止。</p><h4>詳情</h4><p>購買 T 恤者每結帳獲贈「EVA T PARTY 2017 原創明信片」1 張。</p>",
-   "<h4>概要</h4><p>5 月 17 至 31 日喺 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止。</p><h4>詳情</h4><p>購買 T 恤者每結帳獲贈「EVA T PARTY 2017 原創明信片」1 張。</p>",
-   "<h4>概要</h4><p>5 月 17 至 31 日于 Marui City 横滨 B2F 活动空间举行，10:30–20:30，尾日 18:00 止。</p><h4>详情</h4><p>购买 T 恤者每结账获赠“EVA T PARTY 2017 原创明信片”1 张。</p>",
-   "<h4>Overview</h4><p>17–31 May at Marui City Yokohama B2F event space, 10:30–20:30, final day to 18:00.</p><h4>Details</h4><p>T-shirt buyers received one EVA T PARTY 2017 original postcard per transaction.</p>",
-   "<h4>概要</h4><p>5月17日～31日マルイシティ横浜B2Fイベントスペース、10:30～20:30、最終日18:00まで。</p><h4>詳細</h4><p>Tシャツ購入者に1会計ごとオリジナルポストカード1枚プレゼント。</p>",
-   "<h4>개요</h4><p>5월 17일~31일 마루이시티 요코하마 B2F 이벤트 스페이스, 10:30~20:30, 마지막 날 18:00까지.</p><h4>상세</h4><p>티셔츠 구매자에게 1회계마다 오리지널 엽서 1장 증정.</p>",
-   "<h4>Resumen</h4><p>17–31 mayo en Marui City Yokohama B2F, 10:30–20:30, último día hasta 18:00.</p><h4>Detalles</h4><p>Compradores de camiseta recibían una postal original EVA T PARTY 2017 por transacción.</p>",
-   "<h4>Aperçu</h4><p>17–31 mai à Marui City Yokohama B2F, 10h30–20h30, dernier jour jusqu'à 18h.</p><h4>Détails</h4><p>Acheteurs de T-shirt : une carte postale originale EVA T PARTY 2017 par transaction.</p>"
+  "images": [
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a1b726453e86be652709b9a7813d7be2.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-65bda64e449d8bc9c08d8e2e375e5a57.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c1e5124473df514e7cddaaf75e37f29f.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-991a0c9aef42c85f8e7333b7cbef4afd.webp",
+      "altKey": "gal4"
+    }
   ],
-  "d": [
-   "5 月 17 至 31 日於 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止。",
-   "5 月 17 至 31 日喺 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止。",
-   "5 月 17 至 31 日于 Marui City 横滨 B2F 活动空间举行，10:30–20:30，尾日 18:00 止。",
-   "17–31 May at Marui City Yokohama B2F event space, 10:30–20:30, final day to 18:00.",
-   "5月17日～31日マルイシティ横浜B2Fイベントスペース、10:30～20:30、最終日18:00まで。",
-   "5월 17일~31일 마루이시티 요코하마 B2F 이벤트 스페이스, 10:30~20:30, 마지막 날 18:00까지.",
-   "17–31 mayo en Marui City Yokohama B2F, 10:30–20:30, último día hasta 18:00.",
-   "17–31 mai à Marui City Yokohama B2F, 10h30–20h30, dernier jour jusqu'à 18h."
-  ],
-  "p1": [
-   "日期／期間：2017-05-17",
-   "日期／期間：2017-05-17",
-   "日期／期间：2017-05-17",
-   "Date / Period: 2017-05-17",
-   "日付・期間：2017-05-17",
-   "날짜·기간：2017-05-17",
-   "Fecha / periodo: 2017-05-17",
-   "Date / période: 2017-05-17"
-  ]
- }
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true,
+    "imagesOmitted": "og:image 170517_bana-01.jpg and body image 170517_bana-02.jpg are the same Yokohama banner; counted once, og version kept."
+  },
+  "updatedAt": "2026-12-29"
 }

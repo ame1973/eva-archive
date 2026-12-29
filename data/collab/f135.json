@@ -1,475 +1,813 @@
 {
- "id": "f135",
- "partners": [
-  "eva-t-party",
-  "evangelion-store",
-  "animate",
-  "tokyo-tower",
-  "loft",
-  "eva-custom"
- ],
- "category": "fashion",
- "order": 453,
- "regions": [
-  "jp"
- ],
- "search": "EVA T PARTY 2017 池袋 東京タワー 京都ロフト 大宮ロフト Ikebukuro Tokyo Tower Kyoto Loft Omiya Loft ポップアートTシャツ エヴァカスタム マグネット ポストカード|cat.collab",
- "searchIdx": 1521,
- "unconfirmed": false,
- "titleFallback": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮）",
- "images": [
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09ad555e00fc2b97d6dfb5ea4cb3b954.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
+  "id": "f135",
+  "partners": [
+    "eva-t-party",
+    "evangelion-store",
+    "animate",
+    "tokyo-tower",
+    "loft",
+    "eva-custom",
+    "marui"
+  ],
+  "category": "fashion",
+  "order": 453,
+  "regions": [
+    "jp"
+  ],
+  "search": "EVA T PARTY 2017 池袋 横浜 マルイシティ横浜 Marui City Yokohama 東京タワー 京都ロフト 大宮ロフト Ikebukuro Tokyo Tower Kyoto Loft Omiya Loft エヴァコレ Eva Collection ポップアートTシャツ EVA CUSTOM マグネット ポストカード ミニポスター|cat.collab",
+  "searchIdx": 1521,
+  "unconfirmed": false,
+  "titleFallback": "「EVA T PARTY 2017」全國巡迴（池袋・橫濱・東京鐵塔・京都・大宮）",
+  "images": [
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-09ad555e00fc2b97d6dfb5ea4cb3b954.webp",
+      "alt": "東京塔會場橫幅：五名角色與 7 月 15 日至 8 月 20 日期間",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-83b537631fafd5f7a5bb88391aa8291a.webp",
+      "alt": "原創明信片五名角色拼圖設計",
+      "altKey": "gal1",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-078b7cc4b229b4f9da5259980db58e65.webp",
+      "alt": "店內 T 恤牆與初號機、綾波麗展示",
+      "altKey": "gal2",
+      "strip": 1
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f035fcb28aea0994e7e749aa794b713d.webp",
+      "alt": "店內貨架與黑色 T 恤展示",
+      "altKey": "gal3",
+      "strip": 1
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2e57516bde52b5889d5fd9283553f4f0.webp",
+      "alt": "五款角色卡套正面拼圖",
+      "altKey": "gal4",
+      "strip": 1
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dc84af863910fc930680301e29528c99.webp",
+      "alt": "六款 EVA Pop Art T 恤平放圖",
+      "altKey": "gal5",
+      "strip": 1
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63d0c8e110854af5c5cb5d2f0896bfed.webp",
+      "alt": "五名角色穿活動 T 恤合圖",
+      "altKey": "gal6",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-73cd47cf198a4c9424ce694f97aed63c.webp",
+      "alt": "五名角色迷你海報式合圖",
+      "altKey": "gal7",
+      "strip": 1
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7bfcc84798861cdef4198ffeb8af9dc9.webp",
+      "alt": "碇真嗣穿著初號機款黑色 T 恤",
+      "altKey": "gal8",
+      "strip": 1
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9ff6ef2f93a60879bb7609044a27f19d.webp",
+      "alt": "綾波麗穿著零號機款杢灰色 T 恤",
+      "altKey": "gal9",
+      "strip": 1
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-05a7169c64bd0ffa48e2600410449051.webp",
+      "alt": "式波・明日香・蘭格雷穿著 2 號機款紅色 T 恤",
+      "altKey": "gal10",
+      "strip": 1
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4067c0847500528c45fa917e64889c91.webp",
+      "alt": "真希波・真理・伊拉絲多莉亞斯穿著假設 5 號機款卡其色 T 恤",
+      "altKey": "gal11",
+      "strip": 1
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb15ee147ebd10cfeffb54612e9f3027.webp",
+      "alt": "渚薰穿著 Mark.06 款白藏青條紋 T 恤",
+      "altKey": "gal12",
+      "strip": 1
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5de732cf18f0b3acb23c21eb5ad5ec89.webp",
+      "alt": "六款 EVA Pop Art T 恤平放圖（另一排列）",
+      "altKey": "gal13",
+      "strip": 1
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1d72c38968f88f7de80efc5ce50c8d17.webp",
+      "alt": "角色卡套正背面與 EVACUSTOM 標示",
+      "altKey": "gal14",
+      "strip": 1
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-82a01f5f2e3d06d2d9e4269b29f9b3c0.webp",
+      "alt": "「EVA T PARTY 2017 in Animate JMA Tokyo Tower」主視覺，五位角色穿T恤",
+      "altKey": "gal15",
+      "strip": 1,
+      "stage": "2017-07-15"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b54c478e5a6c7f90163d8f38e326c2e6.webp",
+      "alt": "購物贈品原創明信片，真嗣、麗、明日香、真理、薰五分格設計",
+      "altKey": "gal16",
+      "strip": 1,
+      "stage": "2017-07-15"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5e6b8e888125bc12b97f45210d8d7a3a.webp",
+      "alt": "Animate JMA 東京鐵塔店內 T 恤及商品貨架（示意照片）",
+      "altKey": "gal17",
+      "strip": 1,
+      "stage": "2017-07-15"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2fbd79ad732e20ce30c6942c6a36159e.webp",
+      "alt": "會場牆面陳列多款黑色 T 恤及明日香、麗人形（示意照片）",
+      "altKey": "gal18",
+      "strip": 1,
+      "stage": "2017-07-15"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a23e796a88fe7f102f59df092e3864c.webp",
+      "alt": "Pop Art T 恤多款角色設計及底色",
+      "altKey": "gal19",
+      "strip": 1,
+      "stage": "2017-07-15"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14d4611219487caea04854298a20e603.webp",
+      "alt": "EVA CUSTOM 卡套明日香、麗、真理、真嗣、薰五款",
+      "altKey": "gal20",
+      "strip": 1,
+      "stage": "2017-07-15"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c689bc5708fa571b6235485a4ed1181b.webp",
+      "alt": "EVA T PARTY 2017主視覺：五名駕駛員穿T恤，標示京都及大宮LOFT舉行",
+      "altKey": "gal21",
+      "strip": 1,
+      "stage": "2017-07-21"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-381224349dc0a58f88725b1ccf179839.webp",
+      "alt": "京都及大宮 LOFT 購入特典磁石全6款：真理、明日香、綾波麗、真嗣、渚薰及未公開款",
+      "altKey": "gal22",
+      "strip": 1,
+      "stage": "2017-07-21"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-05b54b8c755ae9d31ebc3056ceddaadf.webp",
+      "alt": "EVA T PARTY 2017 in YOKOHAMA 橫幅：五名角色穿活動 T 恤，5 月 17 日起於 Marui City 橫濱舉行",
+      "altKey": "gal23",
+      "strip": 1,
+      "stage": "2017-05-17"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a1b726453e86be652709b9a7813d7be2.webp",
+      "alt": "橫濱會場店內：T 恤陳列與活動橫幅",
+      "altKey": "gal24",
+      "strip": 1,
+      "stage": "2017-05-17"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-65bda64e449d8bc9c08d8e2e375e5a57.webp",
+      "alt": "會場櫃位與摺疊 T 恤商品",
+      "altKey": "gal25",
+      "strip": 1,
+      "stage": "2017-05-17"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c1e5124473df514e7cddaaf75e37f29f.webp",
+      "alt": "會場櫥窗 T 恤展示",
+      "altKey": "gal26",
+      "strip": 1,
+      "stage": "2017-05-17"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-991a0c9aef42c85f8e7333b7cbef4afd.webp",
+      "alt": "EVA T PARTY 2017 原創明信片：五名角色拼圖設計",
+      "altKey": "gal27",
+      "strip": 1,
+      "stage": "2017-05-17"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-258a036344c683d4eedcc6f0c05deb4e.webp",
+      "alt": "EVA T PARTY 2017 池袋橫幅：五款 Eva Collection T 恤",
+      "altKey": "gal28",
+      "strip": 1,
+      "stage": "2017-05-02"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-22a78bc688eba27e227ef61a0f210338.webp",
+      "alt": "碇真嗣穿著初號機款黑色 T 恤與設計特寫",
+      "altKey": "gal29",
+      "strip": 1,
+      "stage": "2017-05-02"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-506bcbb59f89511a57c8063268d89d30.webp",
+      "alt": "綾波麗穿著零號機款杢灰色 T 恤與設計特寫",
+      "altKey": "gal30",
+      "strip": 1,
+      "stage": "2017-05-02"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-107a7ae64e155b6038012e3a97f42e2d.webp",
+      "alt": "式波・明日香・蘭格雷穿著 2 號機款紅色 T 恤與背面設計",
+      "altKey": "gal31",
+      "strip": 1,
+      "stage": "2017-05-02"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b348b3d797e701a6047e045dfee7e96e.webp",
+      "alt": "真希波・真理・伊拉絲多莉亞斯穿著假設 5 號機款卡其色 T 恤",
+      "altKey": "gal32",
+      "strip": 1,
+      "stage": "2017-05-02"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-85e34d3571c627c6b18bea9fc6f25cf4.webp",
+      "alt": "渚薰穿著 Mark.06 款白藏青條紋 T 恤",
+      "altKey": "gal33",
+      "strip": 1,
+      "stage": "2017-05-02"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5921f695483dda76845cd8f045957878.webp",
+      "alt": "五名角色迷你海報式合圖",
+      "altKey": "gal34",
+      "strip": 1,
+      "stage": "2017-05-02"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-40699abaae6f3fecb9e36badb73deb3f.webp",
+      "alt": "六款 EVA Pop Art 類 T 恤平放圖",
+      "altKey": "gal35",
+      "strip": 1,
+      "stage": "2017-05-02"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7dbb3574db57db0c8ac8604d04a1b291.webp",
+      "alt": "EVA T PARTY 2017 5周年主視覺與五位角色",
+      "altKey": "gal36",
+      "strip": 1,
+      "stage": "2017-04-21"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-073b26031dde62feb64a0622b07063d5.webp",
+      "alt": "原創Logo T恤與明日香圖案T恤",
+      "altKey": "gal37",
+      "strip": 1,
+      "stage": "2017-04-21"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3d2ed8368730d492a3a2ff1f3a10ac7.webp",
+      "alt": "渚薰與真希波・真理圖案限定底色T恤",
+      "altKey": "gal38",
+      "strip": 1,
+      "stage": "2017-04-21"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d7fe2caa34ab2454188f3e22b8e78b1f.webp",
+      "alt": "真理與綾波麗圖案限定底色T恤",
+      "altKey": "gal39",
+      "strip": 1,
+      "stage": "2017-04-21"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f91a6d3417e47d895b2c51010f0773ed.webp",
+      "alt": "EVA CUSTOM證件套5款正背面",
+      "altKey": "gal40",
+      "strip": 1,
+      "stage": "2017-04-21"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b65571fc20c62918c40a68ad932e874e.webp",
+      "alt": "EVA T PARTY原創迷你海報全5種",
+      "altKey": "gal41",
+      "strip": 1,
+      "stage": "2017-04-21"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/2769",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-04-21"
+    },
+    {
+      "href": "https://www.eva-info.jp/2789",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-05-02"
+    },
+    {
+      "href": "https://www.eva-info.jp/2829",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-05-17"
+    },
+    {
+      "href": "https://www.eva-info.jp/3033",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-07-15"
+    },
+    {
+      "href": "https://www.eva-info.jp/3062",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-07-21"
+    }
+  ],
+  "extraCloseDiv": false,
+  "i18n": {
+    "t": [
+      "「EVA T PARTY 2017」全國巡迴（池袋・橫濱・東京鐵塔・京都・大宮）",
+      "「EVA T PARTY 2017」全國巡迴（池袋・橫濱・東京鐵塔・京都・大宮）",
+      "「EVA T PARTY 2017」全国巡回（池袋・横滨・东京铁塔・京都・大宫）",
+      "EVA T Party 2017 Nationwide Tour (Ikebukuro, Yokohama, Tokyo Tower, Kyoto, Omiya)",
+      "「EVA T PARTY 2017」全国巡回（池袋・横浜・東京タワー・京都・大宮）",
+      "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·요코하마·도쿄타워·교토·오미야)",
+      "EVA T Party 2017 gira nacional (Ikebukuro, Yokohama, Torre de Tokio, Kioto, Omiya)",
+      "EVA T Party 2017 tournée nationale (Ikebukuro, Yokohama, Tokyo Tower, Kyoto, Omiya)"
+    ],
+    "o": [
+      "EVA T PARTY 2017 EVANGELION STORE TOKYO-01 Marui City橫濱 Animate JMA東京鐵塔 京都LOFT 大宮LOFT Eva Collection Pop Art T恤 EVA CUSTOM 證件套 明信片 迷你海報 磁石",
+      "EVA T PARTY 2017 EVANGELION STORE TOKYO-01 Marui City橫濱 Animate JMA東京鐵塔 京都LOFT 大宮LOFT Eva Collection Pop Art T恤 EVA CUSTOM 證件套 明信片 迷你海報 磁石",
+      "EVA T PARTY 2017 EVANGELION STORE TOKYO-01 Marui City横滨 Animate JMA东京铁塔 京都LOFT 大宫LOFT Eva Collection Pop Art T恤 EVA CUSTOM 卡套 明信片 迷你海报 磁石",
+      "EVA T Party 2017 EVANGELION STORE TOKYO-01 Marui City Yokohama Animate JMA Tokyo Tower Kyoto Loft Omiya Loft Eva Collection Pop Art T-shirts EVA CUSTOM pass cases postcard mini-poster magnets",
+      "EVA T PARTY 2017 EVANGELION STORE TOKYO-01 マルイシティ横浜 アニメイトJMA東京タワー 京都ロフト 大宮ロフト エヴァコレ ポップアートTシャツ エヴァカスタム パスケース ポストカード ミニポスター マグネット",
+      "EVA T PARTY 2017 EVANGELION STORE TOKYO-01 Marui City 요코하마 Animate JMA 도쿄타워 교토 로프트 오미야 로프트 Eva Collection 팝아트 티셔츠 EVA CUSTOM 카드 케이스 엽서 미니 포스터 자석",
+      "EVA T Party 2017 EVANGELION STORE TOKYO-01 Marui City Yokohama Animate JMA Torre de Tokio Kyoto Loft Omiya Loft Eva Collection camisetas Pop Art EVA CUSTOM tarjeteros postal minipóster imanes",
+      "EVA T Party 2017 EVANGELION STORE TOKYO-01 Marui City Yokohama Animate JMA Tokyo Tower Kyoto Loft Omiya Loft Eva Collection T-shirts Pop Art EVA CUSTOM étuis carte postale mini-poster magnets"
+    ],
+    "s": [
+      "年度 T 恤販售活動「EVA T PARTY」2017 年五週年全國巡迴，先後於池袋 EVANGELION STORE TOKYO-01（4 月 29 日至 5 月 31 日）、Marui City 橫濱（5 月 17 日至 31 日）、Animate JMA 東京鐵塔（7 月 15 日至 8 月 20 日）、京都 LOFT（7 月 22 日至 8 月 7 日）及大宮 LOFT（8 月 11 日至 9 月 6 日）舉行，販售 Eva Collection 與 Pop Art T 恤、EVA CUSTOM 證件套，並設各會場限定特典。",
+      "年度 T 恤販售活動「EVA T PARTY」2017 年五週年全國巡迴，先後於池袋 EVANGELION STORE TOKYO-01（4 月 29 日至 5 月 31 日）、Marui City 橫濱（5 月 17 日至 31 日）、Animate JMA 東京鐵塔（7 月 15 日至 8 月 20 日）、京都 LOFT（7 月 22 日至 8 月 7 日）及大宮 LOFT（8 月 11 日至 9 月 6 日）舉行，販售 Eva Collection 與 Pop Art T 恤、EVA CUSTOM 證件套，並設各會場限定特典。",
+      "年度 T 恤销售活动「EVA T PARTY」2017 年五周年全国巡回，先后于池袋 EVANGELION STORE TOKYO-01（4 月 29 日至 5 月 31 日）、Marui City 横滨（5 月 17 日至 31 日）、Animate JMA 东京铁塔（7 月 15 日至 8 月 20 日）、京都 LOFT（7 月 22 日至 8 月 7 日）及大宫 LOFT（8 月 11 日至 9 月 6 日）举行，销售 Eva Collection 与 Pop Art T 恤、EVA CUSTOM 卡套，并设各会场限定特典。",
+      "The annual EVA T Party T-shirt sale marked its fifth year in 2017 with a nationwide tour through EVANGELION STORE TOKYO-01 in Ikebukuro (29 April–31 May), Marui City Yokohama (17–31 May), Animate JMA Tokyo Tower (15 July–20 August), Kyoto Loft (22 July–7 August) and Omiya Loft (11 August–6 September), selling Eva Collection and Pop Art T-shirts and EVA CUSTOM pass cases with venue-exclusive bonuses.",
+      "年次Tシャツ販売イベント「EVA T PARTY」は2017年に5周年を迎え全国巡回し、池袋EVANGELION STORE TOKYO-01（4月29日〜5月31日）、マルイシティ横浜（5月17日〜31日）、アニメイトJMA東京タワー（7月15日〜8月20日）、京都ロフト（7月22日〜8月7日）、大宮ロフト（8月11日〜9月6日）で開催され、エヴァコレとポップアートTシャツ、エヴァカスタムパスケースと各会場限定特典があった。",
+      "연례 티셔츠 판매 행사 「EVA T PARTY」는 2017년 5주년을 맞아 전국을 순회하며 이케부쿠로 EVANGELION STORE TOKYO-01(4월 29일~5월 31일), Marui City 요코하마(5월 17일~31일), Animate JMA 도쿄타워(7월 15일~8월 20일), 교토 로프트(7월 22일~8월 7일), 오미야 로프트(8월 11일~9월 6일)에서 열렸고, Eva Collection과 팝아트 티셔츠, EVA CUSTOM 카드 케이스와 각 회장 한정 특전이 있었다.",
+      "La venta anual de camisetas EVA T Party cumplió cinco años en 2017 con una gira nacional por EVANGELION STORE TOKYO-01 en Ikebukuro (29 de abril–31 de mayo), Marui City Yokohama (17–31 de mayo), Animate JMA Torre de Tokio (15 de julio–20 de agosto), Kyoto Loft (22 de julio–7 de agosto) y Omiya Loft (11 de agosto–6 de septiembre), con camisetas Eva Collection y Pop Art, tarjeteros EVA CUSTOM y obsequios exclusivos por sede.",
+      "La vente annuelle de T-shirts EVA T Party a fêté ses cinq ans en 2017 avec une tournée nationale passant par EVANGELION STORE TOKYO-01 à Ikebukuro (29 avril–31 mai), Marui City Yokohama (17–31 mai), Animate JMA Tokyo Tower (15 juillet–20 août), Kyoto Loft (22 juillet–7 août) et Omiya Loft (11 août–6 septembre), avec T-shirts Eva Collection et Pop Art, étuis EVA CUSTOM et bonus exclusifs par lieu."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>「EVA T PARTY」是官方商店 EVANGELION STORE 主辦、每年例行的《福音戰士》T 恤販售活動，2017 年適逢五週年，4 月 21 日公布全國巡迴，先由池袋開幕，其後走訪橫濱、東京鐵塔、京都與大宮，巡迴期由 2017 年 4 月 29 日至 9 月 6 日。五週年企劃與 EVA CUSTOM 的 EVA POP ART 系列聯乘，推出只在會場販售的限定底色 T 恤。</p><h4>內容與展開</h4><p>池袋會場週替發售 TOKYO-01 原創 Eva Collection T 恤五款（各 3,500 日圓加稅），含 T 恤消費每滿 3,000 日圓含稅隨機贈原創迷你海報全 5 種 1 張；EVA Pop Art T 恤各 3,700 日圓加稅、證件套各 1,800 日圓加稅。橫濱會場購買 T 恤每結帳贈原創明信片 1 張，東京鐵塔會場買 2 件 T 恤贈同款明信片；京都與大宮 LOFT 單次消費滿 2,000 日圓含稅隨機贈原創磁石全 6 款 1 件。各會場均販售限定底色 Pop Art T 恤與 EVA CUSTOM 證件套，東京鐵塔及 LOFT 商品價格未列於公告。</p><h4>2017-07-21｜京都 LOFT 及大宮 LOFT 會場公布</h4><p>京都 LOFT 於 2017 年 7 月 22 日至 8 月 7 日 11:00–21:00（尾日 18:00 止）在ミーナ京都 1 樓 Loft Market 舉行；大宮 LOFT 於 8 月 11 日至 9 月 6 日 10:00–20:00（尾日 18:00 止）在そごう大宮店 8 樓舉行。LOFT 限定磁石全 6 款，滿 2,000 日圓含稅隨機贈 1 件。階段記錄見<a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21 記錄</a>。</p><h4>2017-07-15｜東京鐵塔會場舉行，至 8 月 20 日</h4><p>東京鐵塔會場於 2017 年 7 月 15 日至 8 月 20 日在 Animate JMA 東京鐵塔（港區芝公園 4-2-8，東京鐵塔 Foot Town 3 樓，11:00–21:00）舉行，買 2 件 EVA T 恤贈五人分格原創明信片 1 張，店內照片註明只屬示意。階段記錄見<a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15 記錄</a>。</p><h4>2017-05-17｜橫濱會場舉行，至 5 月 31 日</h4><p>橫濱會場「EVA T PARTY 2017 in YOKOHAMA」於 2017 年 5 月 17 日至 31 日在 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止。購買 T 恤的顧客每次結帳獲贈五名角色穿著活動 T 恤拼圖設計的原創明信片 1 張；會場照片顯示 T 恤陳列、櫃位摺疊商品與櫥窗展示。階段記錄見<a href=\"/news/eva-t-party-2017-in-yokohama/\">2017-05-17 記錄</a>。</p><h4>2017-05-02｜池袋週替 Eva Collection T 恤</h4><p>池袋會場 4 月 29 日至 5 月 31 日在 EVANGELION STORE TOKYO-01 舉行，週替發售 Eva Collection T 恤：初號機黑色款與零號機杢灰色款先行發售，2 號機紅色款與假設 5 號機卡其色款 5 月 13 日發售，Mark.06 白藏青條紋款 5 月 20 日發售，各 3,500 日圓加稅，下襬多附 NERV 布章，圖案分別由碇真嗣、綾波麗、式波・明日香・蘭格雷、真希波・真理・伊拉絲多莉亞斯與渚薰穿著示範。階段記錄見<a href=\"/news/eva-t-party-ikebukuro-weekly-eva-collection-tees/\">2017-05-02 記錄</a>。</p><h4>2017-04-21｜巡迴公布，池袋與橫濱會期確定</h4><p>2017 年 4 月 21 日公布巡迴：原創 Logo T 恤與 EVA POP ART 圖案限定底色 T 恤只限會場販售、售完即止，限定底色款在 EVA CUSTOM 亦不販售；T 恤用柔軟高彈性的三混紡面料，部分會場另售 EVA CUSTOM 證件套 5 款。池袋會場在池袋 P’PARCO 2 樓 TOKYO-01，橫濱會場在 Marui City 橫濱，兩者會期與迷你海報特典同時公布。階段記錄見<a href=\"/news/eva-t-party-2017-tour-starts-5th-anniversary-limited-tees/\">2017-04-21 記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>「EVA T PARTY」是官方商店 EVANGELION STORE 主辦、每年例行的《福音戰士》T 恤販售活動，2017 年適逢五週年，4 月 21 日公布全國巡迴，先由池袋開幕，其後走訪橫濱、東京鐵塔、京都與大宮，巡迴期由 2017 年 4 月 29 日至 9 月 6 日。五週年企劃與 EVA CUSTOM 的 EVA POP ART 系列聯乘，推出只在會場販售的限定底色 T 恤。</p><h4>內容與展開</h4><p>池袋會場週替發售 TOKYO-01 原創 Eva Collection T 恤五款（各 3,500 日圓加稅），含 T 恤消費每滿 3,000 日圓含稅隨機贈原創迷你海報全 5 種 1 張；EVA Pop Art T 恤各 3,700 日圓加稅、證件套各 1,800 日圓加稅。橫濱會場購買 T 恤每結帳贈原創明信片 1 張，東京鐵塔會場買 2 件 T 恤贈同款明信片；京都與大宮 LOFT 單次消費滿 2,000 日圓含稅隨機贈原創磁石全 6 款 1 件。各會場均販售限定底色 Pop Art T 恤與 EVA CUSTOM 證件套，東京鐵塔及 LOFT 商品價格未列於公告。</p><h4>2017-07-21｜京都 LOFT 及大宮 LOFT 會場公布</h4><p>京都 LOFT 於 2017 年 7 月 22 日至 8 月 7 日 11:00–21:00（尾日 18:00 止）在ミーナ京都 1 樓 Loft Market 舉行；大宮 LOFT 於 8 月 11 日至 9 月 6 日 10:00–20:00（尾日 18:00 止）在そごう大宮店 8 樓舉行。LOFT 限定磁石全 6 款，滿 2,000 日圓含稅隨機贈 1 件。階段記錄見<a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21 記錄</a>。</p><h4>2017-07-15｜東京鐵塔會場舉行，至 8 月 20 日</h4><p>東京鐵塔會場於 2017 年 7 月 15 日至 8 月 20 日在 Animate JMA 東京鐵塔（港區芝公園 4-2-8，東京鐵塔 Foot Town 3 樓，11:00–21:00）舉行，買 2 件 EVA T 恤贈五人分格原創明信片 1 張，店內照片註明只屬示意。階段記錄見<a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15 記錄</a>。</p><h4>2017-05-17｜橫濱會場舉行，至 5 月 31 日</h4><p>橫濱會場「EVA T PARTY 2017 in YOKOHAMA」於 2017 年 5 月 17 日至 31 日在 Marui City 橫濱 B2F 活動空間舉行，10:30–20:30，尾日 18:00 止。購買 T 恤的顧客每次結帳獲贈五名角色穿著活動 T 恤拼圖設計的原創明信片 1 張；會場照片顯示 T 恤陳列、櫃位摺疊商品與櫥窗展示。階段記錄見<a href=\"/news/eva-t-party-2017-in-yokohama/\">2017-05-17 記錄</a>。</p><h4>2017-05-02｜池袋週替 Eva Collection T 恤</h4><p>池袋會場 4 月 29 日至 5 月 31 日在 EVANGELION STORE TOKYO-01 舉行，週替發售 Eva Collection T 恤：初號機黑色款與零號機杢灰色款先行發售，2 號機紅色款與假設 5 號機卡其色款 5 月 13 日發售，Mark.06 白藏青條紋款 5 月 20 日發售，各 3,500 日圓加稅，下襬多附 NERV 布章，圖案分別由碇真嗣、綾波麗、式波・明日香・蘭格雷、真希波・真理・伊拉絲多莉亞斯與渚薰穿著示範。階段記錄見<a href=\"/news/eva-t-party-ikebukuro-weekly-eva-collection-tees/\">2017-05-02 記錄</a>。</p><h4>2017-04-21｜巡迴公布，池袋與橫濱會期確定</h4><p>2017 年 4 月 21 日公布巡迴：原創 Logo T 恤與 EVA POP ART 圖案限定底色 T 恤只限會場販售、售完即止，限定底色款在 EVA CUSTOM 亦不販售；T 恤用柔軟高彈性的三混紡面料，部分會場另售 EVA CUSTOM 證件套 5 款。池袋會場在池袋 P’PARCO 2 樓 TOKYO-01，橫濱會場在 Marui City 橫濱，兩者會期與迷你海報特典同時公布。階段記錄見<a href=\"/news/eva-t-party-2017-tour-starts-5th-anniversary-limited-tees/\">2017-04-21 記錄</a>。</p>",
+      "<h4>联动概要</h4><p>「EVA T PARTY」是官方商店 EVANGELION STORE 主办、每年例行的《福音战士》T 恤销售活动，2017 年适逢五周年，4 月 21 日公布全国巡回，先由池袋开幕，其后走访横滨、东京铁塔、京都与大宫，巡回期由 2017 年 4 月 29 日至 9 月 6 日。五周年策划与 EVA CUSTOM 的 EVA POP ART 系列联名，推出只在会场销售的限定底色 T 恤。</p><h4>内容与展开</h4><p>池袋会场每周更换发售 TOKYO-01 原创 Eva Collection T 恤五款（各 3,500 日元加税），含 T 恤消费每满 3,000 日元含税随机赠原创迷你海报全 5 种 1 张；EVA Pop Art T 恤各 3,700 日元加税、卡套各 1,800 日元加税。横滨会场购买 T 恤每结帐赠原创明信片 1 张，东京铁塔会场买 2 件 T 恤赠同款明信片；京都与大宫 LOFT 单次消费满 2,000 日元含税随机赠原创磁石全 6 款 1 件。各会场均销售限定底色 Pop Art T 恤与 EVA CUSTOM 卡套，东京铁塔及 LOFT 商品价格未列于公告。</p><h4>2017-07-21｜京都 LOFT 及大宫 LOFT 会场公布</h4><p>京都 LOFT 于 2017 年 7 月 22 日至 8 月 7 日 11:00–21:00（最后一天 18:00 止）在ミーナ京都 1 楼 Loft Market 举行；大宫 LOFT 于 8 月 11 日至 9 月 6 日 10:00–20:00（最后一天 18:00 止）在そごう大宫店 8 楼举行。LOFT 限定磁石全 6 款，满 2,000 日元含税随机赠 1 件。阶段记录见<a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21 记录</a>。</p><h4>2017-07-15｜东京铁塔会场举行，至 8 月 20 日</h4><p>东京铁塔会场于 2017 年 7 月 15 日至 8 月 20 日在 Animate JMA 东京铁塔（港区芝公园 4-2-8，东京铁塔 Foot Town 3 楼，11:00–21:00）举行，买 2 件 EVA T 恤赠五人分格原创明信片 1 张，店内照片注明只属示意。阶段记录见<a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15 记录</a>。</p><h4>2017-05-17｜横滨会场举行，至 5 月 31 日</h4><p>横滨会场「EVA T PARTY 2017 in YOKOHAMA」于 2017 年 5 月 17 日至 31 日在 Marui City 横滨 B2F 活动空间举行，10:30–20:30，最后一天 18:00 止。购买 T 恤的顾客每次结帐获赠五名角色穿著活动 T 恤拼图设计的原创明信片 1 张；会场照片显示 T 恤陈列、柜位折叠商品与橱窗展示。阶段记录见<a href=\"/news/eva-t-party-2017-in-yokohama/\">2017-05-17 记录</a>。</p><h4>2017-05-02｜池袋每周更换 Eva Collection T 恤</h4><p>池袋会场 4 月 29 日至 5 月 31 日在 EVANGELION STORE TOKYO-01 举行，每周更换发售 Eva Collection T 恤：初号机黑色款与零号机杢灰色款先行发售，2 号机红色款与假设 5 号机卡其色款 5 月 13 日发售，Mark.06 白藏青条纹款 5 月 20 日发售，各 3,500 日元加税，下摆多附 NERV 布章，图案分别由碇真嗣、绫波丽、式波・明日香・兰格雷、真希波・真理・伊拉丝多莉亚斯与渚薰穿著示范。阶段记录见<a href=\"/news/eva-t-party-ikebukuro-weekly-eva-collection-tees/\">2017-05-02 记录</a>。</p><h4>2017-04-21｜巡回公布，池袋与横滨会期确定</h4><p>2017 年 4 月 21 日公布巡回：原创 Logo T 恤与 EVA POP ART 图案限定底色 T 恤只限会场销售、售完即止，限定底色款在 EVA CUSTOM 亦不销售；T 恤用柔软高弹性的三混纺面料，部分会场另售 EVA CUSTOM 卡套 5 款。池袋会场在池袋 P’PARCO 2 楼 TOKYO-01，横滨会场在 Marui City 横滨，两者会期与迷你海报特典同时公布。阶段记录见<a href=\"/news/eva-t-party-2017-tour-starts-5th-anniversary-limited-tees/\">2017-04-21 记录</a>。</p>",
+      "<h4>Collaboration overview</h4><p>EVA T Party was the annual Evangelion T-shirt sales event produced by the official EVANGELION STORE. For its fifth anniversary in 2017, a nationwide tour was announced on 21 April, opening in Ikebukuro before visiting Yokohama, Tokyo Tower, Kyoto and Omiya from 29 April to 6 September 2017. The anniversary project collaborated with EVA CUSTOM’s EVA POP ART series on limited-body-colour T-shirts sold only at the venues.</p><h4>Content and rollout</h4><p>Ikebukuro released five TOKYO-01 original Eva Collection T-shirts weekly (¥3,500 plus tax each), with one random original mini-poster of five per ¥3,000 tax included spent including a T-shirt; EVA Pop Art T-shirts were ¥3,700 plus tax and pass cases ¥1,800 plus tax. Yokohama gave one original postcard per T-shirt checkout and Tokyo Tower gave the same postcard for two T-shirts; Kyoto and Omiya Loft gave one random original magnet of six per ¥2,000 tax-included purchase. Limited-body-colour Pop Art T-shirts and EVA CUSTOM pass cases were sold at the venues, with Tokyo Tower and Loft item prices not stated in the announcements.</p><h4>2017-07-21 | Kyoto Loft and Omiya Loft legs announced</h4><p>Kyoto Loft ran 22 July–7 August 2017, 11:00–21:00 (to 18:00 on the final day) at Loft Market, Mina Kyoto 1F; Omiya Loft ran 11 August–6 September, 10:00–20:00 (to 18:00 final day) at Sogo Omiya 8F. Loft-exclusive magnets came in six designs, one random per ¥2,000 tax-included purchase. See the <a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21 stage record</a>.</p><h4>2017-07-15 | Tokyo Tower leg, to 20 August</h4><p>The Tokyo Tower leg ran 15 July–20 August 2017 inside Animate JMA Tokyo Tower (Tokyo Tower Foot Town 3F, 4-2-8 Shiba-koen, Minato-ku, 11:00–21:00); two Eva T-shirts earned the five-panel original postcard, and interior photos were noted as illustrative. See the <a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15 stage record</a>.</p><h4>2017-05-17 | Yokohama leg, to 31 May</h4><p>EVA T PARTY 2017 in YOKOHAMA ran 17–31 May 2017 at the Marui City Yokohama B2F event space, 10:30–20:30 and to 18:00 on the final day. Each T-shirt checkout earned one original postcard with the five characters wearing event T-shirts in a segmented design; venue photos showed T-shirt displays, folded goods at the counter and window displays. See the <a href=\"/news/eva-t-party-2017-in-yokohama/\">2017-05-17 stage record</a>.</p><h4>2017-05-02 | Ikebukuro weekly Eva Collection T-shirts</h4><p>Ikebukuro ran 29 April–31 May at EVANGELION STORE TOKYO-01 with weekly Eva Collection T-shirts: the black Unit-01 and heather-grey Unit-00 designs first, the red Unit-02 and khaki Provisional Unit-05 on 13 May, and the white-and-navy striped Mark.06 on 20 May, ¥3,500 plus tax each, most with a NERV patch at the hem and modelled by Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious and Kaworu Nagisa. See the <a href=\"/news/eva-t-party-ikebukuro-weekly-eva-collection-tees/\">2017-05-02 stage record</a>.</p><h4>2017-04-21 | Tour announced, Ikebukuro and Yokohama dates set</h4><p>The tour was announced on 21 April 2017: the original logo T-shirt and EVA POP ART limited-body-colour T-shirts were venue-only while stocks lasted and the limited colours were not sold at EVA CUSTOM either; the shirts used soft, highly flexible tri-blend fabric and some venues also sold five EVA CUSTOM pass cases. Ikebukuro was at TOKYO-01 on Ikebukuro P’PARCO 2F and Yokohama at Marui City Yokohama, with both periods and the mini-poster bonus announced together. See the <a href=\"/news/eva-t-party-2017-tour-starts-5th-anniversary-limited-tees/\">2017-04-21 stage record</a>.</p>",
+      "<h4>コラボ概要</h4><p>「EVA T PARTY」は公式ストアEVANGELION STORE主催の毎年恒例のエヴァンゲリオンTシャツ販売イベントで、2017年に5周年を迎えた。4月21日に全国巡回が発表され、池袋を皮切りに横浜、東京タワー、京都、大宮を巡り、2017年4月29日〜9月6日に開催された。5周年企画ではEVA CUSTOMのEVA POP ARTシリーズとコラボし、会場限定ボディカラーのTシャツが販売された。</p><h4>内容と展開</h4><p>池袋会場ではTOKYO-01オリジナル「エヴァコレ」Tシャツ5種（各3,500円＋税）が週替わりで発売され、Tシャツを含む税込3,000円ごとにオリジナルミニポスター全5種がランダムで1枚贈られた。EVAポップアートTシャツ各3,700円＋税、パスケース各1,800円＋税。横浜会場ではTシャツ購入の会計ごとにオリジナルポストカード1枚、東京タワー会場ではTシャツ2枚で同じポストカードが贈られ、京都・大宮ロフトでは税込2,000円ごとにオリジナルマグネット全6種がランダムで1個贈られた。各会場で限定ボディカラーのポップアートTシャツとエヴァカスタムパスケースが販売され、東京タワー・ロフトの商品価格は発表に示されなかった。</p><h4>2017-07-21｜京都ロフト・大宮ロフト開催決定</h4><p>京都ロフトは2017年7月22日〜8月7日11:00–21:00（最終日18:00まで）にミーナ京都1階Loft Market、大宮ロフトは8月11日〜9月6日10:00–20:00（最終日18:00まで）にそごう大宮店8階で開催された。ロフト限定マグネット全6種が税込2,000円ごとにランダムで1個贈られた。段階記録は<a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21の記録</a>を参照。</p><h4>2017-07-15｜東京タワー会場開催、8月20日まで</h4><p>東京タワー会場は2017年7月15日〜8月20日にアニメイトJMA東京タワー（港区芝公園4-2-8、東京タワーFoot Town 3階、11:00–21:00）で開催され、EVA Tシャツ2枚で5人パネルのオリジナルポストカードが贈られ、店内写真はイメージと注記された。段階記録は<a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15の記録</a>を参照。</p><h4>2017-05-17｜横浜会場開催、5月31日まで</h4><p>横浜会場「EVA T PARTY 2017 in YOKOHAMA」は2017年5月17日〜31日にマルイシティ横浜B2Fイベントスペースで10:30–20:30、最終日18:00まで開催された。Tシャツ購入者は会計ごとに、活動Tシャツを着た5人の分割デザインのオリジナルポストカード1枚が贈られ、会場写真にはTシャツ陳列、カウンターの畳んだ商品、ショーウィンドウ展示が写っていた。段階記録は<a href=\"/news/eva-t-party-2017-in-yokohama/\">2017-05-17の記録</a>を参照。</p><h4>2017-05-02｜池袋週替わりエヴァコレTシャツ</h4><p>池袋会場は4月29日〜5月31日にEVANGELION STORE TOKYO-01で開催され、エヴァコレTシャツが週替わりで発売された。初号機黒と零号機杢グレーに続き、2号機赤と仮設5号機カーキが5月13日、Mark.06白紺ストライプが5月20日に発売され、各3,500円＋税、多くに裾NERVワッペンが付き、碇シンジ、綾波レイ、式波・アスカ・ラングレー、真希波・マリ・イラストリアス、渚カヲルが着用モデルを務めた。段階記録は<a href=\"/news/eva-t-party-ikebukuro-weekly-eva-collection-tees/\">2017-05-02の記録</a>を参照。</p><h4>2017-04-21｜巡回発表、池袋・横浜会期決定</h4><p>2017年4月21日に巡回が発表され、オリジナルロゴTシャツとEVA POP ART柄限定ボディカラーTシャツは会場限定で売り切れ次第終了、限定カラーはEVA CUSTOMでも販売されなかった。Tシャツは柔らかく伸縮性の高い三混紡素材で、一部会場ではEVA CUSTOMパスケース5種も販売された。池袋会場は池袋P’PARCO 2階TOKYO-01、横浜会場はマルイシティ横浜で、両会期とミニポスター特典が同時に発表された。段階記録は<a href=\"/news/eva-t-party-2017-tour-starts-5th-anniversary-limited-tees/\">2017-04-21の記録</a>を参照。</p>",
+      "<h4>콜라보 개요</h4><p>「EVA T PARTY」는 공식 스토어 EVANGELION STORE가 주최하는 연례 에반게리온 티셔츠 판매 행사로, 2017년에 5주년을 맞았다. 4월 21일 전국 순회가 발표되어 이케부쿠로를 시작으로 요코하마, 도쿄타워, 교토, 오미야를 돌며 2017년 4월 29일부터 9월 6일까지 열렸다. 5주년 기획으로 EVA CUSTOM의 EVA POP ART 시리즈와 협업해 회장 한정 바디 컬러 티셔츠를 판매했다.</p><h4>내용과 전개</h4><p>이케부쿠로 회장에서는 TOKYO-01 오리지널 Eva Collection 티셔츠 5종(각 3,500엔+세금)이 주마다 발매됐고, 티셔츠를 포함한 세금 포함 3,000엔마다 오리지널 미니 포스터 전 5종 중 1장이 무작위로 증정됐다. EVA 팝아트 티셔츠는 각 3,700엔+세금, 카드 케이스는 각 1,800엔+세금이었다. 요코하마 회장에서는 티셔츠 구매 결제마다 오리지널 엽서 1장, 도쿄타워 회장에서는 티셔츠 2장에 같은 엽서가 증정됐고, 교토·오미야 로프트에서는 세금 포함 2,000엔마다 오리지널 자석 전 6종 중 1개가 무작위로 증정됐다. 각 회장에서 한정 바디 컬러 팝아트 티셔츠와 EVA CUSTOM 카드 케이스가 판매됐으며, 도쿄타워와 로프트 상품 가격은 발표에 없었다.</p><h4>2017-07-21｜교토 로프트·오미야 로프트 개최 발표</h4><p>교토 로프트는 2017년 7월 22일~8월 7일 11:00~21:00(마지막 날 18:00까지) 미나 교토 1층 Loft Market에서, 오미야 로프트는 8월 11일~9월 6일 10:00~20:00(마지막 날 18:00까지) 소고 오미야점 8층에서 열렸다. 로프트 한정 자석 전 6종이 세금 포함 2,000엔마다 무작위로 1개 증정됐다. 단계 기록은 <a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21 기록</a> 참조.</p><h4>2017-07-15｜도쿄타워 회장 개최, 8월 20일까지</h4><p>도쿄타워 회장은 2017년 7월 15일~8월 20일 Animate JMA 도쿄타워(미나토구 시바코엔 4-2-8, 도쿄타워 Foot Town 3층, 11:00~21:00)에서 열렸고, EVA 티셔츠 2장에 다섯 명 분할 오리지널 엽서가 증정됐으며 매장 사진은 예시로 표기됐다. 단계 기록은 <a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15 기록</a> 참조.</p><h4>2017-05-17｜요코하마 회장 개최, 5월 31일까지</h4><p>요코하마 회장 「EVA T PARTY 2017 in YOKOHAMA」는 2017년 5월 17일~31일 Marui City 요코하마 B2F 이벤트 공간에서 10:30~20:30, 마지막 날 18:00까지 열렸다. 티셔츠 구매자는 결제마다 행사 티셔츠를 입은 다섯 명의 분할 디자인의 오리지널 엽서 1장을 받았고, 회장 사진에는 티셔츠 진열, 카운터의 접힌 상품, 쇼윈도 전시가 보였다. 단계 기록은 <a href=\"/news/eva-t-party-2017-in-yokohama/\">2017-05-17 기록</a> 참조.</p><h4>2017-05-02｜이케부쿠로 주간 Eva Collection 티셔츠</h4><p>이케부쿠로 회장은 4월 29일~5월 31일 EVANGELION STORE TOKYO-01에서 열렸고 Eva Collection 티셔츠가 주마다 발매됐다. 검은 초호기와 멜란지 그레이 영호기에 이어 붉은 2호기와 카키 가설 5호기가 5월 13일, 흰색·남색 줄무늬 Mark.06이 5월 20일 발매됐으며 각 3,500엔+세금, 대부분 밑단에 NERV 패치가 붙고 이카리 신지, 아야나미 레이, 시키나미 아스카 랑그레이, 마키나미 마리 일러스트리어스, 나기사 카오루가 착용 모델을 맡았다. 단계 기록은 <a href=\"/news/eva-t-party-ikebukuro-weekly-eva-collection-tees/\">2017-05-02 기록</a> 참조.</p><h4>2017-04-21｜순회 발표, 이케부쿠로·요코하마 기간 확정</h4><p>2017년 4월 21일 순회가 발표됐다. 오리지널 로고 티셔츠와 EVA POP ART 한정 바디 컬러 티셔츠는 회장 한정으로 품절 시 종료됐고 한정 컬러는 EVA CUSTOM에서도 판매되지 않았다. 티셔츠는 부드럽고 신축성 높은 삼혼방 소재였으며 일부 회장에서는 EVA CUSTOM 카드 케이스 5종도 판매됐다. 이케부쿠로 회장은 이케부쿠로 P’PARCO 2층 TOKYO-01, 요코하마 회장은 Marui City 요코하마로, 두 기간과 미니 포스터 특전이 함께 발표됐다. 단계 기록은 <a href=\"/news/eva-t-party-2017-tour-starts-5th-anniversary-limited-tees/\">2017-04-21 기록</a> 참조.</p>",
+      "<h4>Resumen de la colaboración</h4><p>EVA T Party fue el evento anual de venta de camisetas de Evangelion producido por la tienda oficial EVANGELION STORE. En su quinto aniversario en 2017 se anunció el 21 de abril una gira nacional que abrió en Ikebukuro y pasó por Yokohama, la Torre de Tokio, Kioto y Omiya del 29 de abril al 6 de septiembre de 2017. El proyecto colaboró con la serie EVA POP ART de EVA CUSTOM en camisetas de color de cuerpo limitado vendidas solo en las sedes.</p><h4>Contenido y despliegue</h4><p>Ikebukuro lanzó semanalmente cinco camisetas Eva Collection originales de TOKYO-01 (3.500 yenes más impuestos cada una), con un minipóster original aleatorio de cinco por cada 3.000 yenes con impuestos que incluyeran una camiseta; las camisetas EVA Pop Art costaban 3.700 yenes más impuestos y los tarjeteros 1.800 más impuestos. Yokohama entregó una postal original por compra de camiseta y la Torre de Tokio la misma postal por dos camisetas; Kyoto y Omiya Loft entregaron un imán original aleatorio de seis por cada 2.000 yenes con impuestos. En las sedes se vendieron camisetas Pop Art de color limitado y tarjeteros EVA CUSTOM, sin precios de la Torre de Tokio y Loft en los anuncios.</p><h4>2017-07-21 | Anuncio de Kyoto Loft y Omiya Loft</h4><p>Kyoto Loft se celebró del 22 de julio al 7 de agosto de 2017, 11:00–21:00 (hasta las 18:00 el último día) en Loft Market, Mina Kyoto 1F; Omiya Loft del 11 de agosto al 6 de septiembre, 10:00–20:00 (hasta las 18:00 el último día) en Sogo Omiya 8F. Los imanes exclusivos de Loft eran seis diseños, uno aleatorio por cada 2.000 yenes con impuestos. Véase el <a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">registro de etapa 2017-07-21</a>.</p><h4>2017-07-15 | Parada Torre de Tokio, hasta el 20 de agosto</h4><p>La parada de la Torre de Tokio se celebró del 15 de julio al 20 de agosto de 2017 en Animate JMA Tokyo Tower (Tokyo Tower Foot Town 3F, 4-2-8 Shiba-koen, Minato-ku, 11:00–21:00); dos camisetas Eva daban la postal original de cinco paneles y las fotos interiores se indicaban como ilustrativas. Véase el <a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">registro de etapa 2017-07-15</a>.</p><h4>2017-05-17 | Parada Yokohama, hasta el 31 de mayo</h4><p>EVA T PARTY 2017 in YOKOHAMA se celebró del 17 al 31 de mayo de 2017 en el espacio de eventos B2F de Marui City Yokohama, 10:30–20:30 y hasta las 18:00 el último día. Cada compra de camiseta entregaba una postal original con los cinco personajes con camisetas del evento en diseño segmentado; las fotos mostraban expositores de camisetas, productos doblados en el mostrador y escaparates. Véase el <a href=\"/news/eva-t-party-2017-in-yokohama/\">registro de etapa 2017-05-17</a>.</p><h4>2017-05-02 | Camisetas semanales Eva Collection en Ikebukuro</h4><p>Ikebukuro se celebró del 29 de abril al 31 de mayo en EVANGELION STORE TOKYO-01 con camisetas Eva Collection semanales: primero la negra Unidad-01 y la gris jaspeada Unidad-00, el 13 de mayo la roja Unidad-02 y la caqui Unidad Provisional-05, y el 20 de mayo la Mark.06 de rayas blancas y azul marino, 3.500 yenes más impuestos cada una, la mayoría con parche NERV en el bajo y modeladas por Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious y Kaworu Nagisa. Véase el <a href=\"/news/eva-t-party-ikebukuro-weekly-eva-collection-tees/\">registro de etapa 2017-05-02</a>.</p><h4>2017-04-21 | Gira anunciada, fechas de Ikebukuro y Yokohama</h4><p>La gira se anunció el 21 de abril de 2017: la camiseta con logo original y las EVA POP ART de color limitado fueron exclusivas de las sedes hasta agotar existencias y los colores limitados tampoco se vendieron en EVA CUSTOM; usaban tejido tri-blend suave y muy flexible y algunas sedes vendieron cinco tarjeteros EVA CUSTOM. Ikebukuro fue en TOKYO-01, Ikebukuro P’PARCO 2F, y Yokohama en Marui City Yokohama, con ambos periodos y el minipóster anunciados a la vez. Véase el <a href=\"/news/eva-t-party-2017-tour-starts-5th-anniversary-limited-tees/\">registro de etapa 2017-04-21</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>EVA T Party était l’événement annuel de vente de T-shirts Evangelion produit par la boutique officielle EVANGELION STORE. Pour son cinquième anniversaire en 2017, une tournée nationale annoncée le 21 avril a débuté à Ikebukuro avant Yokohama, Tokyo Tower, Kyoto et Omiya, du 29 avril au 6 septembre 2017. Le projet collaborait avec la série EVA POP ART d’EVA CUSTOM sur des T-shirts à couleur de corps limitée vendus uniquement sur place.</p><h4>Contenu et déploiement</h4><p>Ikebukuro a lancé chaque semaine cinq T-shirts Eva Collection originaux de TOKYO-01 (3 500 yens hors taxe pièce), avec un mini-poster original aléatoire parmi cinq par tranche de 3 000 yens TTC incluant un T-shirt ; les T-shirts EVA Pop Art coûtaient 3 700 yens hors taxe et les étuis 1 800 yens hors taxe. Yokohama offrait une carte postale originale par achat de T-shirt et Tokyo Tower la même carte pour deux T-shirts ; Kyoto et Omiya Loft offraient un magnet original aléatoire parmi six par tranche de 2 000 yens TTC. Des T-shirts Pop Art à couleur limitée et des étuis EVA CUSTOM étaient vendus sur place, sans prix annoncés pour Tokyo Tower et Loft.</p><h4>2017-07-21 | Annonce Kyoto Loft et Omiya Loft</h4><p>Kyoto Loft s’est tenu du 22 juillet au 7 août 2017, 11h–21h (jusqu’à 18h le dernier jour) au Loft Market, Mina Kyoto 1F ; Omiya Loft du 11 août au 6 septembre, 10h–20h (jusqu’à 18h le dernier jour) au Sogo Omiya 8F. Les magnets exclusifs Loft comptaient six motifs, un aléatoire par tranche de 2 000 yens TTC. Voir le <a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">relevé d’étape 2017-07-21</a>.</p><h4>2017-07-15 | Étape Tokyo Tower, jusqu’au 20 août</h4><p>L’étape Tokyo Tower s’est tenue du 15 juillet au 20 août 2017 dans Animate JMA Tokyo Tower (Tokyo Tower Foot Town 3F, 4-2-8 Shiba-koen, Minato-ku, 11h–21h) ; deux T-shirts Eva donnaient la carte postale originale à cinq panneaux et les photos intérieures étaient indiquées comme illustratives. Voir le <a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">relevé d’étape 2017-07-15</a>.</p><h4>2017-05-17 | Étape Yokohama, jusqu’au 31 mai</h4><p>EVA T PARTY 2017 in YOKOHAMA s’est tenu du 17 au 31 mai 2017 dans l’espace événementiel B2F de Marui City Yokohama, 10h30–20h30 et jusqu’à 18h le dernier jour. Chaque achat de T-shirt donnait une carte postale originale aux cinq personnages portant les T-shirts de l’événement en motif segmenté ; les photos montraient présentoirs, articles pliés au comptoir et vitrines. Voir le <a href=\"/news/eva-t-party-2017-in-yokohama/\">relevé d’étape 2017-05-17</a>.</p><h4>2017-05-02 | T-shirts Eva Collection hebdomadaires à Ikebukuro</h4><p>Ikebukuro s’est tenu du 29 avril au 31 mai à EVANGELION STORE TOKYO-01 avec des T-shirts Eva Collection hebdomadaires : d’abord l’Unité-01 noire et l’Unité-00 gris chiné, le 13 mai l’Unité-02 rouge et l’Unité Provisoire-05 kaki, puis le 20 mai la Mark.06 à rayures blanches et bleu marine, 3 500 yens hors taxe pièce, la plupart avec patch NERV à l’ourlet et portées par Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious et Kaworu Nagisa. Voir le <a href=\"/news/eva-t-party-ikebukuro-weekly-eva-collection-tees/\">relevé d’étape 2017-05-02</a>.</p><h4>2017-04-21 | Tournée annoncée, dates Ikebukuro et Yokohama</h4><p>La tournée a été annoncée le 21 avril 2017 : le T-shirt logo original et les T-shirts EVA POP ART à couleur limitée étaient exclusifs aux lieux jusqu’à épuisement et les couleurs limitées n’étaient pas vendues chez EVA CUSTOM non plus ; tissu tri-blend doux et très extensible, et certains lieux vendaient cinq étuis EVA CUSTOM. Ikebukuro était à TOKYO-01, Ikebukuro P’PARCO 2F, Yokohama à Marui City Yokohama, périodes et mini-poster annoncés ensemble. Voir le <a href=\"/news/eva-t-party-2017-tour-starts-5th-anniversary-limited-tees/\">relevé d’étape 2017-04-21</a>.</p>"
+    ],
+    "alt": [
+      "東京塔會場橫幅：五名角色與 7 月 15 日至 8 月 20 日期間",
+      "東京塔會場橫幅：五名角色與 7 月 15 日至 8 月 20 日期間",
+      "东京塔会场横幅：五名角色与 7 月 15 日至 8 月 20 日期间",
+      "Tokyo Tower banner: five characters and 15 July–20 August period",
+      "東京タワー会場バナー：5人と7月15日～8月20日期間",
+      "도쿄타워 회장 배너: 5인과 7월 15일~8월 20일 기간",
+      "Pancarta Torre de Tokio: cinco personajes y periodo 15 jul–20 ago",
+      "Bannière Tokyo Tower : cinq personnages et période 15 juill.–20 août"
+    ],
+    "gal1": [
+      "原創明信片五名角色拼圖設計",
+      "原創明信片五名角色拼圖設計",
+      "原创明信片五名角色拼图设计",
+      "Original postcard five-character segmented design",
+      "オリジナルポストカード5人分割デザイン",
+      "오리지널 엽서 5인 분할 디자인",
+      "Postal original con diseño segmentado de cinco",
+      "Carte postale originale design segmenté de cinq"
+    ],
+    "gal2": [
+      "店內 T 恤牆與初號機、綾波麗展示",
+      "店內 T 恤牆與初號機、綾波麗展示",
+      "店内 T 恤墙与初号机、绫波丽展示",
+      "In-store T-shirt wall with Unit-01 and Rei displays",
+      "店内Tシャツ壁と初号機・綾波レイ展示",
+      "점내 티셔츠 벽과 초호기·아야나미 레이 전시",
+      "Pared de camisetas con Unidad-01 y Rei",
+      "Mur de T-shirts avec Unité-01 et Rei"
+    ],
+    "gal3": [
+      "店內貨架與黑色 T 恤展示",
+      "店內貨架與黑色 T 恤展示",
+      "店内货架与黑色 T 恤展示",
+      "In-store shelves and black T-shirt display",
+      "店内棚と黒Tシャツ展示",
+      "점내 선반과 검정 티셔츠 전시",
+      "Estantes y camiseta negra en tienda",
+      "Étagères et T-shirt noir en boutique"
+    ],
+    "gal4": [
+      "五款角色卡套正面拼圖",
+      "五款角色卡套正面拼圖",
+      "五款角色卡套正面拼图",
+      "Five character pass cases, fronts",
+      "5キャラクターのパスケース正面",
+      "다섯 캐릭터 패스 케이스 앞면",
+      "Cinco tarjeteros de personajes, frentes",
+      "Cinq porte-cartes personnages, rectos"
+    ],
+    "gal5": [
+      "六款 EVA Pop Art T 恤平放圖",
+      "六款 EVA Pop Art T 恤平放圖",
+      "六款 EVA Pop Art T 恤平放图",
+      "Six EVA Pop Art T-shirts laid flat",
+      "EVA POP ART Tシャツ6種平置き",
+      "EVA POP ART 티셔츠 6종 평면",
+      "Seis camisetas EVA Pop Art extendidas",
+      "Six T-shirts EVA Pop Art à plat"
+    ],
+    "gal6": [
+      "五名角色穿活動 T 恤合圖",
+      "五名角色穿活動 T 恤合圖",
+      "五名角色穿活动 T 恤合图",
+      "Five characters wearing event T-shirts",
+      "イベントTシャツを着た5人の集合絵",
+      "이벤트 티셔츠를 입은 5인 단체 그림",
+      "Cinco personajes con camisetas del evento",
+      "Cinq personnages en T-shirts de l’événement"
+    ],
+    "gal7": [
+      "五名角色迷你海報式合圖",
+      "五名角色迷你海報式合圖",
+      "五名角色迷你海报式合图",
+      "Five-character mini-poster-style group image",
+      "5人のミニポスター風集合画像",
+      "5인 미니 포스터풍 단체 이미지",
+      "Imagen grupal tipo minipóster de cinco",
+      "Image de groupe type mini-affiche de cinq"
+    ],
+    "gal8": [
+      "碇真嗣穿著初號機款黑色 T 恤",
+      "碇真嗣穿著初號機款黑色 T 恤",
+      "碇真嗣穿著初号机款黑色 T 恤",
+      "Shinji Ikari wearing the black Unit-01 T-shirt",
+      "碇シンジ着用の初号機ブラックTシャツ",
+      "이카리 신지 착용 초호기 검정 티셔츠",
+      "Shinji Ikari con camiseta negra Unidad-01",
+      "Shinji Ikari en T-shirt noir Unité-01"
+    ],
+    "gal9": [
+      "綾波麗穿著零號機款杢灰色 T 恤",
+      "綾波麗穿著零號機款杢灰色 T 恤",
+      "绫波丽穿著零号机款杢灰色 T 恤",
+      "Rei Ayanami wearing the heather-grey Unit-00 T-shirt",
+      "綾波レイ着用の零号機杢グレーTシャツ",
+      "아야나미 레이 착용 영호기 멜란지 그레이 티셔츠",
+      "Rei Ayanami con camiseta gris Unidad-00",
+      "Rei Ayanami en T-shirt gris Unité-00"
+    ],
+    "gal10": [
+      "式波・明日香・蘭格雷穿著 2 號機款紅色 T 恤",
+      "式波・明日香・蘭格雷穿著 2 號機款紅色 T 恤",
+      "式波・明日香・兰格雷穿著 2 号机款红色 T 恤",
+      "Asuka Shikinami Langley wearing the red Unit-02 T-shirt",
+      "式波・アスカ・ラングレー着用の2号機レッドTシャツ",
+      "시키나미 아스카 랑그레이 착용 2호기 레드 티셔츠",
+      "Asuka Shikinami Langley con camiseta roja Unidad-02",
+      "Asuka Shikinami Langley en T-shirt rouge Unité-02"
+    ],
+    "gal11": [
+      "真希波・真理・伊拉絲多莉亞斯穿著假設 5 號機款卡其色 T 恤",
+      "真希波・真理・伊拉絲多莉亞斯穿著假設 5 號機款卡其色 T 恤",
+      "真希波・真理・伊拉丝多莉亚斯穿著假设 5 号机款卡其色 T 恤",
+      "Mari Makinami Illustrious wearing the khaki Provisional Unit-05 T-shirt",
+      "真希波・マリ・イラストリアス着用の仮設5号機カーキTシャツ",
+      "마키나미 마리 일러스트리어스 착용 가설 5호기 카키 티셔츠",
+      "Mari Makinami Illustrious con camiseta caqui Provisional-05",
+      "Mari Makinami Illustrious en T-shirt kaki Provisoire-05"
+    ],
+    "gal12": [
+      "渚薰穿著 Mark.06 款白藏青條紋 T 恤",
+      "渚薰穿著 Mark.06 款白藏青條紋 T 恤",
+      "渚薰穿著 Mark.06 款白藏青条纹 T 恤",
+      "Kaworu Nagisa wearing the white-navy striped Mark.06 T-shirt",
+      "渚カヲル着用のMark.06白・ネイビーボーダーTシャツ",
+      "나기사 카오루 착용 Mark.06 화이트·네이비 스트라이프 티셔츠",
+      "Kaworu Nagisa con camiseta a rayas Mark.06",
+      "Kaworu Nagisa en T-shirt rayé Mark.06"
+    ],
+    "gal13": [
+      "六款 EVA Pop Art T 恤平放圖（另一排列）",
+      "六款 EVA Pop Art T 恤平放圖（另一排列）",
+      "六款 EVA Pop Art T 恤平放图（另一排列）",
+      "Six EVA Pop Art T-shirts laid flat, alternate arrangement",
+      "EVA POP ART Tシャツ6種平置き（別配置）",
+      "EVA POP ART 티셔츠 6종 평면(다른 배치)",
+      "Seis camisetas EVA Pop Art, otra disposición",
+      "Six T-shirts EVA Pop Art, autre disposition"
+    ],
+    "gal14": [
+      "角色卡套正背面與 EVACUSTOM 標示",
+      "角色卡套正背面與 EVACUSTOM 標示",
+      "角色卡套正背面与 EVACUSTOM 标示",
+      "Character pass cases front and back with EVACUSTOM marking",
+      "キャラクターパスケース表裏とEVACUSTOM表記",
+      "캐릭터 패스 케이스 앞뒷면과 EVACUSTOM 표기",
+      "Tarjeteros de personajes frente y reverso EVACUSTOM",
+      "Porte-cartes personnages recto verso EVACUSTOM"
+    ],
+    "gal15": [
+      "「EVA T PARTY 2017 in Animate JMA Tokyo Tower」主視覺，五位角色穿T恤",
+      "「EVA T PARTY 2017 in Animate JMA Tokyo Tower」主視覺，五位角色穿T恤",
+      "「EVA T PARTY 2017 in Animate JMA Tokyo Tower」主视觉，五位角色穿T恤",
+      "EVA T Party 2017 in Animate JMA Tokyo Tower key visual, five characters in T-shirts",
+      "「EVA T PARTY 2017 in アニメイトJMA東京タワー」キービジュアル、Tシャツ姿の5人",
+      "「EVA T PARTY 2017 in Animate JMA Tokyo Tower」 키 비주얼, 티셔츠 차림 5인",
+      "Visual clave EVA T Party 2017 en Animate JMA Tokyo Tower, cinco personajes con camisetas",
+      "Visuel clé EVA T Party 2017 à Animate JMA Tokyo Tower, cinq personnages en T-shirts"
+    ],
+    "gal16": [
+      "購物贈品原創明信片，真嗣、麗、明日香、真理、薰五分格設計",
+      "購物贈品原創明信片，真嗣、麗、明日香、真理、薰五分格設計",
+      "购物赠品原创明信片，真嗣、丽、明日香、真理、薰五分格设计",
+      "Original postcard gift with five-panel Shinji, Rei, Asuka, Mari and Kaworu design",
+      "購入特典オリジナルポストカード、シンジ・レイ・アスカ・マリ・カヲルの5分割デザイン",
+      "구매 증정 오리지널 엽서, 신지·레이·아스카·마리·카오루 5분할 디자인",
+      "Postal original de regalo con diseño de cinco paneles de Shinji, Rei, Asuka, Mari y Kaworu",
+      "Carte postale originale offerte, design en cinq panneaux de Shinji, Rei, Asuka, Mari et Kaworu"
+    ],
+    "gal17": [
+      "Animate JMA 東京鐵塔店內 T 恤及商品貨架（示意照片）",
+      "Animate JMA 東京鐵塔店內 T 恤及商品貨架（示意照片）",
+      "Animate JMA 东京铁塔店内 T 恤及商品货架（示意照片）",
+      "T-shirts and goods shelves inside Animate JMA Tokyo Tower (illustrative photo)",
+      "アニメイトJMA東京タワー店内のTシャツとグッズ棚（イメージ写真）",
+      "애니메이트 JMA 도쿄타워 매장 안 티셔츠와 상품 진열대(이미지 사진)",
+      "Camisetas y estanterías de productos en Animate JMA Tokyo Tower (foto ilustrativa)",
+      "T-shirts et rayons de produits dans l'Animate JMA Tokyo Tower (photo illustrative)"
+    ],
+    "gal18": [
+      "會場牆面陳列多款黑色 T 恤及明日香、麗人形（示意照片）",
+      "會場牆面陳列多款黑色 T 恤及明日香、麗人形（示意照片）",
+      "会场墙面陈列多款黑色 T 恤及明日香、丽人形（示意照片）",
+      "Wall display of black T-shirts with Asuka and Rei figures (illustrative photo)",
+      "壁面に並ぶ黒Tシャツとアスカ・レイのフィギュア（イメージ写真）",
+      "벽면에 진열된 검은 티셔츠와 아스카·레이 피규어(이미지 사진)",
+      "Exposición mural de camisetas negras con figuras de Asuka y Rei (foto ilustrativa)",
+      "Présentation murale de t-shirts noirs avec figurines d'Asuka et Rei (photo illustrative)"
+    ],
+    "gal19": [
+      "Pop Art T 恤多款角色設計及底色",
+      "Pop Art T 恤多款角色設計及底色",
+      "Pop Art T 恤多款角色设计及底色",
+      "Pop Art T-shirts in several character designs and body colours",
+      "ポップアートTの複数キャラクターデザインとボディカラー",
+      "팝아트 티셔츠의 여러 캐릭터 디자인과 바디 색상",
+      "Camisetas Pop Art en varios diseños de personajes y colores",
+      "T-shirts Pop Art en plusieurs designs de personnages et couleurs"
+    ],
+    "gal20": [
+      "EVA CUSTOM 卡套明日香、麗、真理、真嗣、薰五款",
+      "EVA CUSTOM 卡套明日香、麗、真理、真嗣、薰五款",
+      "EVA CUSTOM 卡套明日香、丽、真理、真嗣、薰五款",
+      "EVA CUSTOM pass cases in Asuka, Rei, Mari, Shinji and Kaworu designs",
+      "エヴァカスタムのパスケース、アスカ・レイ・マリ・シンジ・カヲル5種",
+      "EVA CUSTOM 패스 케이스 아스카·레이·마리·신지·카오루 5종",
+      "Tarjeteros EVA CUSTOM de Asuka, Rei, Mari, Shinji y Kaworu",
+      "Porte-cartes EVA CUSTOM Asuka, Rei, Mari, Shinji et Kaworu"
+    ],
+    "gal21": [
+      "EVA T PARTY 2017主視覺：五名駕駛員穿T恤，標示京都及大宮LOFT舉行",
+      "EVA T PARTY 2017主視覺：五名駕駛員穿T恤，標示京都及大宮LOFT舉行",
+      "EVA T PARTY 2017主视觉：五名驾驶员穿T恤，标示京都及大宫LOFT举行",
+      "EVA T Party 2017 key visual: five pilots in T-shirts, Kyoto and Omiya Loft announced",
+      "EVA T PARTY 2017キービジュアル：Tシャツ姿の5人のパイロット、京都・大宮ロフト開催表示",
+      "EVA T PARTY 2017 키 비주얼: 티셔츠 차림 파일럿 5인, 교토·오미야 로프트 개최 표기",
+      "Visual clave EVA T Party 2017: cinco pilotos con camisetas, Kyoto y Omiya Loft anunciados",
+      "Visuel clé EVA T Party 2017 : cinq pilotes en T-shirts, Kyoto et Omiya Loft annoncés"
+    ],
+    "gal22": [
+      "京都及大宮 LOFT 購入特典磁石全6款：真理、明日香、綾波麗、真嗣、渚薰及未公開款",
+      "京都及大宮 LOFT 購入特典磁石全6款：真理、明日香、綾波麗、真嗣、渚薰及未公開款",
+      "京都及大宫 LOFT 购入特典磁石全6款：真理、明日香、绫波丽、真嗣、渚薰及未公开款",
+      "Kyoto/Omiya Loft purchase bonus magnets, six designs: Mari, Asuka, Rei, Shinji, Kaworu and undisclosed",
+      "京都・大宮ロフト購入特典マグネット全6種：マリ、アスカ、レイ、シンジ、カヲル、未公開",
+      "교토·오미야 로프트 구매 특전 자석 전 6종: 마리, 아스카, 레이, 신지, 카오루, 미공개",
+      "Imanes de obsequio Kyoto/Omiya Loft, seis diseños: Mari, Asuka, Rei, Shinji, Kaworu y no revelado",
+      "Magnets bonus Kyoto/Omiya Loft, six designs : Mari, Asuka, Rei, Shinji, Kaworu et non révélé"
+    ],
+    "gal23": [
+      "EVA T PARTY 2017 in YOKOHAMA 橫幅：五名角色穿活動 T 恤，5 月 17 日起於 Marui City 橫濱舉行",
+      "EVA T PARTY 2017 in YOKOHAMA 橫幅：五名角色穿活動 T 恤，5 月 17 日起於 Marui City 橫濱舉行",
+      "EVA T PARTY 2017 in YOKOHAMA 横幅：五名角色穿活动 T 恤，5 月 17 日起于 Marui City 横滨举行",
+      "EVA T PARTY 2017 in Yokohama banner: five characters in event T-shirts, from 17 May at Marui City Yokohama",
+      "EVA T PARTY 2017 in YOKOHAMAバナー：イベントTシャツの5人、5月17日からマルイシティ横浜で開催",
+      "EVA T PARTY 2017 in YOKOHAMA 배너: 이벤트 티셔츠를 입은 5인, 5월 17일부터 마루이시티 요코하마 개최",
+      "Pancarta EVA T PARTY 2017 en Yokohama: cinco personajes con camisetas del evento, desde el 17 de mayo en Marui City Yokohama",
+      "Bannière EVA T PARTY 2017 à Yokohama : cinq personnages en T-shirts de l’événement, dès le 17 mai à Marui City Yokohama"
+    ],
+    "gal24": [
+      "橫濱會場店內：T 恤陳列與活動橫幅",
+      "橫濱會場店內：T 恤陳列與活動橫幅",
+      "横滨会场店内：T 恤陈列与活动横幅",
+      "Yokohama venue interior: T-shirt displays and event banner",
+      "横浜会場店内：Tシャツ陳列とイベントバナー",
+      "요코하마 회장 내부: 티셔츠 진열과 이벤트 배너",
+      "Interior del recinto de Yokohama: expositores de camisetas y pancarta",
+      "Intérieur du lieu de Yokohama : présentoirs de T-shirts et bannière"
+    ],
+    "gal25": [
+      "會場櫃位與摺疊 T 恤商品",
+      "會場櫃位與摺疊 T 恤商品",
+      "会场柜位与折叠 T 恤商品",
+      "Venue counter and folded T-shirt goods",
+      "会場カウンターと畳んだTシャツ商品",
+      "회장 카운터와 접힌 티셔츠 상품",
+      "Mostrador del recinto y camisetas dobladas",
+      "Comptoir du lieu et T-shirts pliés"
+    ],
+    "gal26": [
+      "會場櫥窗 T 恤展示",
+      "會場櫥窗 T 恤展示",
+      "会场橱窗 T 恤展示",
+      "Venue window T-shirt displays",
+      "会場ショーウィンドウのTシャツ展示",
+      "회장 쇼윈도 티셔츠 전시",
+      "Escaparates con camisetas del recinto",
+      "Vitrines de T-shirts du lieu"
+    ],
+    "gal27": [
+      "EVA T PARTY 2017 原創明信片：五名角色拼圖設計",
+      "EVA T PARTY 2017 原創明信片：五名角色拼圖設計",
+      "EVA T PARTY 2017 原创明信片：五名角色拼图设计",
+      "EVA T PARTY 2017 original postcard: five-character segmented design",
+      "EVA T PARTY 2017オリジナルポストカード：5人の分割デザイン",
+      "EVA T PARTY 2017 오리지널 엽서: 5인 분할 디자인",
+      "Postal original EVA T PARTY 2017: diseño segmentado de cinco personajes",
+      "Carte postale originale EVA T PARTY 2017 : design segmenté de cinq personnages"
+    ],
+    "gal28": [
+      "EVA T PARTY 2017 池袋橫幅：五款 Eva Collection T 恤",
+      "EVA T PARTY 2017 池袋橫幅：五款 Eva Collection T 恤",
+      "EVA T PARTY 2017 池袋横幅：五款 Eva Collection T 恤",
+      "EVA T PARTY 2017 Ikebukuro banner: five Eva Collection T-shirts",
+      "EVA T PARTY 2017池袋バナー：エヴァコレT5種",
+      "EVA T PARTY 2017 이케부쿠로 배너: 에바코레 티셔츠 5종",
+      "Pancarta EVA T PARTY 2017 Ikebukuro: cinco camisetas Eva Collection",
+      "Bannière EVA T PARTY 2017 Ikebukuro : cinq T-shirts Eva Collection"
+    ],
+    "gal29": [
+      "碇真嗣穿著初號機款黑色 T 恤與設計特寫",
+      "碇真嗣穿著初號機款黑色 T 恤與設計特寫",
+      "碇真嗣穿著初号机款黑色 T 恤与设计特写",
+      "Shinji Ikari wearing the black Unit-01 T-shirt and design close-up",
+      "碇シンジ着用の初号機ブラックTシャツとデザイン詳細",
+      "이카리 신지 착용 초호기 검정 티셔츠와 디자인 상세",
+      "Shinji Ikari con la camiseta negra Unidad-01 y detalle del diseño",
+      "Shinji Ikari portant le T-shirt noir Unité-01 et détail du design"
+    ],
+    "gal30": [
+      "綾波麗穿著零號機款杢灰色 T 恤與設計特寫",
+      "綾波麗穿著零號機款杢灰色 T 恤與設計特寫",
+      "绫波丽穿著零号机款杢灰色 T 恤与设计特写",
+      "Rei Ayanami wearing the heather-grey Unit-00 T-shirt and design close-up",
+      "綾波レイ着用の零号機杢グレーTシャツとデザイン詳細",
+      "아야나미 레이 착용 영호기 멜란지 그레이 티셔츠와 디자인 상세",
+      "Rei Ayanami con la camiseta gris jaspeado Unidad-00 y detalle",
+      "Rei Ayanami portant le T-shirt gris chiné Unité-00 et détail"
+    ],
+    "gal31": [
+      "式波・明日香・蘭格雷穿著 2 號機款紅色 T 恤與背面設計",
+      "式波・明日香・蘭格雷穿著 2 號機款紅色 T 恤與背面設計",
+      "式波・明日香・兰格雷穿著 2 号机款红色 T 恤与背面设计",
+      "Asuka Shikinami Langley wearing the red Unit-02 T-shirt and back design",
+      "式波・アスカ・ラングレー着用の2号機レッドTシャツと背面デザイン",
+      "시키나미 아스카 랑그레이 착용 2호기 레드 티셔츠와 뒷면 디자인",
+      "Asuka Shikinami Langley con la camiseta roja Unidad-02 y diseño trasero",
+      "Asuka Shikinami Langley portant le T-shirt rouge Unité-02 et design dorsal"
+    ],
+    "gal32": [
+      "真希波・真理・伊拉絲多莉亞斯穿著假設 5 號機款卡其色 T 恤",
+      "真希波・真理・伊拉絲多莉亞斯穿著假設 5 號機款卡其色 T 恤",
+      "真希波・真理・伊拉丝多莉亚斯穿著假设 5 号机款卡其色 T 恤",
+      "Mari Makinami Illustrious wearing the khaki Provisional Unit-05 T-shirt",
+      "真希波・マリ・イラストリアス着用の仮設5号機カーキTシャツ",
+      "마키나미 마리 일러스트리어스 착용 가설 5호기 카키 티셔츠",
+      "Mari Makinami Illustrious con la camiseta caqui Unidad Provisional-05",
+      "Mari Makinami Illustrious portant le T-shirt kaki Unité Provisoire-05"
+    ],
+    "gal33": [
+      "渚薰穿著 Mark.06 款白藏青條紋 T 恤",
+      "渚薰穿著 Mark.06 款白藏青條紋 T 恤",
+      "渚薰穿著 Mark.06 款白藏青条纹 T 恤",
+      "Kaworu Nagisa wearing the white-navy striped Mark.06 T-shirt",
+      "渚カヲル着用のMark.06白・ネイビーボーダーTシャツ",
+      "나기사 카오루 착용 Mark.06 화이트·네이비 스트라이프 티셔츠",
+      "Kaworu Nagisa con la camiseta a rayas blancas y azul marino Mark.06",
+      "Kaworu Nagisa portant le T-shirt rayé blanc et bleu marine Mark.06"
+    ],
+    "gal34": [
+      "五名角色迷你海報式合圖",
+      "五名角色迷你海報式合圖",
+      "五名角色迷你海报式合图",
+      "Five-character mini-poster-style group image",
+      "5人のミニポスター風集合画像",
+      "5인 미니 포스터풍 단체 이미지",
+      "Imagen grupal tipo minipóster de cinco personajes",
+      "Image de groupe type mini-affiche de cinq personnages"
+    ],
+    "gal35": [
+      "六款 EVA Pop Art 類 T 恤平放圖",
+      "六款 EVA Pop Art 類 T 恤平放圖",
+      "六款 EVA Pop Art 类 T 恤平放图",
+      "Six EVA Pop Art-type T-shirts laid flat",
+      "エヴァポップアート系Tシャツ6種の平置き画像",
+      "에바 팝아트계 티셔츠 6종 평면 이미지",
+      "Seis camisetas tipo EVA Pop Art extendidas",
+      "Six T-shirts type EVA Pop Art à plat"
+    ],
+    "gal36": [
+      "EVA T PARTY 2017 5周年主視覺與五位角色",
+      "EVA T PARTY 2017 5周年主視覺與五位角色",
+      "EVA T PARTY 2017 5周年主视觉与五位角色",
+      "EVA T PARTY 2017 5th anniversary key visual with five characters",
+      "EVA T PARTY 2017 5周年キービジュアルと5人のキャラクター",
+      "EVA T PARTY 2017 5주년 키 비주얼과 다섯 캐릭터",
+      "Imagen principal del 5.º aniversario de EVA T PARTY 2017 con cinco personajes",
+      "Visuel principal des 5 ans EVA T PARTY 2017 avec cinq personnages"
+    ],
+    "gal37": [
+      "原創Logo T恤與明日香圖案T恤",
+      "原創Logo T恤與明日香圖案T恤",
+      "原创Logo T恤与明日香图案T恤",
+      "Original logo T-shirt and Asuka design T-shirt",
+      "オリジナルロゴTシャツとアスカ柄Tシャツ",
+      "오리지널 로고 티셔츠와 아스카 디자인 티셔츠",
+      "Camiseta con logotipo original y camiseta con diseño de Asuka",
+      "T-shirt à logo original et T-shirt au motif Asuka"
+    ],
+    "gal38": [
+      "渚薰與真希波・真理圖案限定底色T恤",
+      "渚薰與真希波・真理圖案限定底色T恤",
+      "渚薰与真希波・真理图案限定底色T恤",
+      "Kaworu Nagisa and Mari Makinami limited-body-colour T-shirts",
+      "渚カヲルと真希波・マリ柄の限定ボディTシャツ",
+      "나기사 카오루와 마키나미 마리 디자인 한정 보디 컬러 티셔츠",
+      "Camisetas de color limitado con Kaworu Nagisa y Mari Makinami",
+      "T-shirts à couleur limitée Kaworu Nagisa et Mari Makinami"
+    ],
+    "gal39": [
+      "真理與綾波麗圖案限定底色T恤",
+      "真理與綾波麗圖案限定底色T恤",
+      "真理与绫波丽图案限定底色T恤",
+      "Mari and Rei Ayanami limited-body-colour T-shirts",
+      "マリと綾波レイ柄の限定ボディTシャツ",
+      "마리와 아야나미 레이 디자인 한정 보디 컬러 티셔츠",
+      "Camisetas de color limitado con Mari y Rei Ayanami",
+      "T-shirts à couleur limitée Mari et Rei Ayanami"
+    ],
+    "gal40": [
+      "EVA CUSTOM證件套5款正背面",
+      "EVA CUSTOM證件套5款正背面",
+      "EVA CUSTOM证件套5款正背面",
+      "Five EVA CUSTOM pass cases, front and back",
+      "EVA CUSTOMパスケース全5種の表と裏",
+      "EVA CUSTOM 패스 케이스 전 5종 앞면과 뒷면",
+      "Cinco tarjeteros EVA CUSTOM, frente y reverso",
+      "Cinq porte-cartes EVA CUSTOM, recto et verso"
+    ],
+    "gal41": [
+      "EVA T PARTY原創迷你海報全5種",
+      "EVA T PARTY原創迷你海報全5種",
+      "EVA T PARTY原创迷你海报全5种",
+      "All five EVA T PARTY original mini posters",
+      "EVA T PARTYオリジナルミニポスター全5種",
+      "EVA T PARTY 오리지널 미니 포스터 전 5종",
+      "Los cinco minipósters originales EVA T PARTY",
+      "Les cinq mini-posters originaux EVA T PARTY"
+    ]
   },
-  {
-   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-83b537631fafd5f7a5bb88391aa8291a.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 1",
-   "altKey": "gal1",
-   "strip": 1
+  "publishedAt": "2017-04-21",
+  "publishedStatus": "confirmed",
+  "releaseAt": null,
+  "eventPeriod": {
+    "start": "2017-04-29",
+    "end": "2017-09-06"
   },
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-078b7cc4b229b4f9da5259980db58e65.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 2",
-   "altKey": "gal2",
-   "strip": 1
+  "coverage": {
+    "sourceImages": 42,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch78: 8 images added stage-tagged from eva-3033 (6, stage 2017-07-15) and eva-3062 (2 new, stage 2017-07-21; its gal2/gal3 duplicate eva-3033 gal4/gal5 and are counted once). Batch79: Yokohama leg synced from eva-2829 (5 images, stage 2017-05-17), Ikebukuro weekly-tee leg from eva-2789 (8 images, stage 2017-05-02) and tour launch from eva-2769 (6 images, stage 2017-04-21); existing alt+gal1-gal14 captions replaced with per-image captions from the composite record; partner marui added for Yokohama venue. Tokyo Tower/Loft and launch item prices not stated in sources."
   },
-  {
-   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f035fcb28aea0994e7e749aa794b713d.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 3",
-   "altKey": "gal3",
-   "strip": 1
-  },
-  {
-   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2e57516bde52b5889d5fd9283553f4f0.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 4",
-   "altKey": "gal4",
-   "strip": 1
-  },
-  {
-   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-dc84af863910fc930680301e29528c99.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 5",
-   "altKey": "gal5",
-   "strip": 1
-  },
-  {
-   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-63d0c8e110854af5c5cb5d2f0896bfed.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 6",
-   "altKey": "gal6",
-   "strip": 1
-  },
-  {
-   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-73cd47cf198a4c9424ce694f97aed63c.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 7",
-   "altKey": "gal7",
-   "strip": 1
-  },
-  {
-   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7bfcc84798861cdef4198ffeb8af9dc9.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 8",
-   "altKey": "gal8",
-   "strip": 1
-  },
-  {
-   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9ff6ef2f93a60879bb7609044a27f19d.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 9",
-   "altKey": "gal9",
-   "strip": 1
-  },
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-05a7169c64bd0ffa48e2600410449051.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 10",
-   "altKey": "gal10",
-   "strip": 1
-  },
-  {
-   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4067c0847500528c45fa917e64889c91.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 11",
-   "altKey": "gal11",
-   "strip": 1
-  },
-  {
-   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-eb15ee147ebd10cfeffb54612e9f3027.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 12",
-   "altKey": "gal12",
-   "strip": 1
-  },
-  {
-   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5de732cf18f0b3acb23c21eb5ad5ec89.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 13",
-   "altKey": "gal13",
-   "strip": 1
-  },
-  {
-   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1d72c38968f88f7de80efc5ce50c8d17.webp",
-   "alt": "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 14",
-   "altKey": "gal14",
-   "strip": 1
-  },
-  {
-   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-82a01f5f2e3d06d2d9e4269b29f9b3c0.webp",
-   "alt": "「EVA T PARTY 2017 in Animate JMA Tokyo Tower」主視覺，五位角色穿T恤",
-   "altKey": "gal15",
-   "strip": 1,
-   "stage": "2017-07-15"
-  },
-  {
-   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b54c478e5a6c7f90163d8f38e326c2e6.webp",
-   "alt": "購物贈品原創明信片，真嗣、麗、明日香、真理、薰五分格設計",
-   "altKey": "gal16",
-   "strip": 1,
-   "stage": "2017-07-15"
-  },
-  {
-   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5e6b8e888125bc12b97f45210d8d7a3a.webp",
-   "alt": "Animate JMA 東京鐵塔店內 T 恤及商品貨架（示意照片）",
-   "altKey": "gal17",
-   "strip": 1,
-   "stage": "2017-07-15"
-  },
-  {
-   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2fbd79ad732e20ce30c6942c6a36159e.webp",
-   "alt": "會場牆面陳列多款黑色 T 恤及明日香、麗人形（示意照片）",
-   "altKey": "gal18",
-   "strip": 1,
-   "stage": "2017-07-15"
-  },
-  {
-   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1a23e796a88fe7f102f59df092e3864c.webp",
-   "alt": "Pop Art T 恤多款角色設計及底色",
-   "altKey": "gal19",
-   "strip": 1,
-   "stage": "2017-07-15"
-  },
-  {
-   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-14d4611219487caea04854298a20e603.webp",
-   "alt": "EVA CUSTOM 卡套明日香、麗、真理、真嗣、薰五款",
-   "altKey": "gal20",
-   "strip": 1,
-   "stage": "2017-07-15"
-  },
-  {
-   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c689bc5708fa571b6235485a4ed1181b.webp",
-   "alt": "EVA T PARTY 2017主視覺：五名駕駛員穿T恤，標示京都及大宮LOFT舉行",
-   "altKey": "gal21",
-   "strip": 1,
-   "stage": "2017-07-21"
-  },
-  {
-   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-381224349dc0a58f88725b1ccf179839.webp",
-   "alt": "京都及大宮 LOFT 購入特典磁石全6款：真理、明日香、綾波麗、真嗣、渚薰及未公開款",
-   "altKey": "gal22",
-   "strip": 1,
-   "stage": "2017-07-21"
-  }
- ],
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-05-02"
-  },
-  {
-   "href": "https://www.eva-info.jp/3033",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-07-15"
-  },
-  {
-   "href": "https://www.eva-info.jp/3062",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-07-21"
-  }
- ],
- "extraCloseDiv": false,
- "i18n": {
-  "t": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮）",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮）",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫）",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya)",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮）",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야)",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya)",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya)"
+  "related": [
+    "news:eva-3062",
+    "news:eva-3033",
+    "news:eva-2829",
+    "news:eva-t-party-2017-ikebukuro-tokyo-tower-20170502",
+    "news:eva-2789",
+    "news:eva-2769"
   ],
-  "o": [
-   "EVA T PARTY 2017 EVANGELION STORE TOKYO-01 Animate JMA東京鐵塔 京都LOFT 大宮LOFT Pop Art T恤 EVA CUSTOM",
-   "EVA T PARTY 2017 EVANGELION STORE TOKYO-01 Animate JMA東京鐵塔 京都LOFT 大宮LOFT Pop Art T恤 EVA CUSTOM",
-   "EVA T PARTY 2017 EVANGELION STORE TOKYO-01 Animate JMA东京铁塔 京都LOFT 大宫LOFT Pop Art T恤 EVA CUSTOM",
-   "EVA T Party 2017 EVANGELION STORE TOKYO-01 Animate JMA Tokyo Tower Kyoto Loft Omiya Loft Pop Art T-shirts EVA CUSTOM",
-   "EVA T PARTY 2017 EVANGELION STORE TOKYO-01 アニメイトJMA東京タワー 京都ロフト 大宮ロフト ポップアートTシャツ エヴァカスタム",
-   "EVA T PARTY 2017 EVANGELION STORE TOKYO-01 Animate JMA 도쿄타워 교토 로프트 오미야 로프트 팝아트 티셔츠 EVA CUSTOM",
-   "EVA T Party 2017 EVANGELION STORE TOKYO-01 Animate JMA Torre de Tokio Kyoto Loft Omiya Loft camisetas Pop Art EVA CUSTOM",
-   "EVA T Party 2017 EVANGELION STORE TOKYO-01 Animate JMA Tokyo Tower Kyoto Loft Omiya Loft T-shirts Pop Art EVA CUSTOM"
-  ],
-  "s": [
-   "年度T恤販售活動「EVA T PARTY」2017年五週年全國巡迴，池袋（4月29日至5月31日）、東京鐵塔（7月15日至8月20日）、京都LOFT（7月22日至8月7日）及大宮LOFT（8月11日至9月6日）先後舉行，販售Pop Art T恤與EVA CUSTOM證件套並設會場限定特典。",
-   "年度T恤販售活動「EVA T PARTY」2017年五週年全國巡迴，池袋（4月29日至5月31日）、東京鐵塔（7月15日至8月20日）、京都LOFT（7月22日至8月7日）及大宮LOFT（8月11日至9月6日）先後舉行，販售Pop Art T恤與EVA CUSTOM證件套並設會場限定特典。",
-   "年度T恤发售活动「EVA T PARTY」2017年五周年全国巡回，池袋（4月29日至5月31日）、东京铁塔（7月15日至8月20日）、京都LOFT（7月22日至8月7日）及大宫LOFT（8月11日至9月6日）先后举行，发售Pop Art T恤与EVA CUSTOM证件套并设会场限定特典。",
-   "The annual EVA T Party T-shirt sale marked its fifth year in 2017 with a nationwide tour: Ikebukuro (29 April–31 May), Tokyo Tower (15 July–20 August), Kyoto Loft (22 July–7 August) and Omiya Loft (11 August–6 September), selling Pop Art T-shirts and EVA CUSTOM pass cases with venue-exclusive bonuses.",
-   "年次Tシャツ販売イベント「EVA T PARTY」は2017年に5周年を迎え全国巡回し、池袋（4月29日〜5月31日）、東京タワー（7月15日〜8月20日）、京都ロフト（7月22日〜8月7日）、大宮ロフト（8月11日〜9月6日）で開催され、ポップアートTシャツとエヴァカスタムパスケース、会場限定特典があった。",
-   "연례 티셔츠 판매 이벤트 「EVA T PARTY」는 2017년 5주년을 맞아 전국 순회해 이케부쿠로(4월 29일~5월 31일), 도쿄타워(7월 15일~8월 20일), 교토 로프트(7월 22일~8월 7일), 오미야 로프트(8월 11일~9월 6일)에서 열렸고 팝아트 티셔츠와 EVA CUSTOM 패스 케이스, 회장 한정 특전이 있었다.",
-   "La venta anual de camisetas EVA T Party cumplió cinco años en 2017 con gira nacional: Ikebukuro (29 de abril–31 de mayo), Torre de Tokio (15 de julio–20 de agosto), Kyoto Loft (22 de julio–7 de agosto) y Omiya Loft (11 de agosto–6 de septiembre), con camisetas Pop Art, tarjeteros EVA CUSTOM y bonus exclusivos.",
-   "La vente annuelle de T-shirts EVA T Party a fêté ses cinq ans en 2017 avec une tournée nationale : Ikebukuro (29 avril–31 mai), Tokyo Tower (15 juillet–20 août), Kyoto Loft (22 juillet–7 août) et Omiya Loft (11 août–6 septembre), T-shirts Pop Art, porte-cartes EVA CUSTOM et bonus exclusifs."
-  ],
-  "p": [
-   "<h4>聯動概要</h4><p>「EVA T PARTY」是每年例行的福音戰士T恤販售活動，2017年迎來五週年並巡迴全國。已確認會場包括池袋EVANGELION STORE TOKYO-01、Animate JMA東京鐵塔、京都LOFT與大宮LOFT；公告另提及橫濱會場在東京鐵塔之前舉行。巡迴期由2017年4月29日至9月6日。</p><h4>內容與展開</h4><p>池袋會場4月29日至5月31日在EVANGELION STORE TOKYO-01舉行，每週發售新款EVA Collection T恤（初號機、零號機4月29日；2號機、假設5號機5月13日；Mark.06 5月20日，各3,500日圓加稅），含T恤消費每滿3,000日圓隨機贈限定迷你海報全5種；EVA Pop Art T恤各3,700日圓加稅、卡套各1,800日圓加稅。東京鐵塔會場買2件EVA T恤贈原創明信片；LOFT兩會場單次消費滿2,000日圓含稅隨機贈原創磁石全6款。各會場販售限定版型Pop Art T恤與EVA CUSTOM證件套（東京鐵塔及LOFT商品價格未列）。</p><h4>2017-07-21｜京都LOFT及大宮LOFT會場公布</h4><p>京都LOFT於2017年7月22日至8月7日11:00–21:00（尾日18:00止）在ミーナ京都1樓Loft Market舉行；大宮LOFT於8月11日至9月6日10:00–20:00（尾日18:00止）在そごう大宮店8樓舉行。LOFT限定磁石全6款，滿2,000日圓含稅隨機贈1件。階段記錄見<a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21 記錄</a>。</p><h4>2017-07-15｜東京鐵塔會場舉行，至8月20日</h4><p>東京鐵塔會場於2017年7月15日至8月20日在Animate JMA東京鐵塔（港區芝公園4-2-8，東京鐵塔Foot Town 3樓，11:00–21:00）舉行，買2件EVA T恤贈五人分格原創明信片1張，店內照片註明只屬示意。階段記錄見<a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15 記錄</a>。</p>",
-   "<h4>聯動概要</h4><p>「EVA T PARTY」是每年例行的福音戰士T恤販售活動，2017年迎來五週年並巡迴全國。已確認會場包括池袋EVANGELION STORE TOKYO-01、Animate JMA東京鐵塔、京都LOFT與大宮LOFT；公告另提及橫濱會場在東京鐵塔之前舉行。巡迴期由2017年4月29日至9月6日。</p><h4>內容與展開</h4><p>池袋會場4月29日至5月31日在EVANGELION STORE TOKYO-01舉行，每週發售新款EVA Collection T恤（初號機、零號機4月29日；2號機、假設5號機5月13日；Mark.06 5月20日，各3,500日圓加稅），含T恤消費每滿3,000日圓隨機贈限定迷你海報全5種；EVA Pop Art T恤各3,700日圓加稅、卡套各1,800日圓加稅。東京鐵塔會場買2件EVA T恤贈原創明信片；LOFT兩會場單次消費滿2,000日圓含稅隨機贈原創磁石全6款。各會場販售限定版型Pop Art T恤與EVA CUSTOM證件套（東京鐵塔及LOFT商品價格未列）。</p><h4>2017-07-21｜京都LOFT及大宮LOFT會場公布</h4><p>京都LOFT於2017年7月22日至8月7日11:00–21:00（尾日18:00止）在ミーナ京都1樓Loft Market舉行；大宮LOFT於8月11日至9月6日10:00–20:00（尾日18:00止）在そごう大宮店8樓舉行。LOFT限定磁石全6款，滿2,000日圓含稅隨機贈1件。階段記錄見<a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21 記錄</a>。</p><h4>2017-07-15｜東京鐵塔會場舉行，至8月20日</h4><p>東京鐵塔會場於2017年7月15日至8月20日在Animate JMA東京鐵塔（港區芝公園4-2-8，東京鐵塔Foot Town 3樓，11:00–21:00）舉行，買2件EVA T恤贈五人分格原創明信片1張，店內照片註明只屬示意。階段記錄見<a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15 記錄</a>。</p>",
-   "<h4>联动概要</h4><p>「EVA T PARTY」是每年例行的福音战士T恤发售活动，2017年迎来五周年并巡回全国。已确认会场包括池袋EVANGELION STORE TOKYO-01、Animate JMA东京铁塔、京都LOFT与大宫LOFT；公告另提及横滨会场在东京铁塔之前举行。巡回期由2017年4月29日至9月6日。</p><h4>内容与展开</h4><p>池袋会场4月29日至5月31日在EVANGELION STORE TOKYO-01举行，每周发售新款EVA Collection T恤（初号机、零号机4月29日；2号机、假设5号机5月13日；Mark.06 5月20日，各3,500日元加税），含T恤消费每满3,000日元随机赠限定迷你海报全5种；EVA Pop Art T恤各3,700日元加税、卡套各1,800日元加税。东京铁塔会场买2件EVA T恤赠原创明信片；LOFT两会场单次消费满2,000日元含税随机赠原创磁石全6款。各会场发售限定版型Pop Art T恤与EVA CUSTOM证件套（东京铁塔及LOFT商品价格未列）。</p><h4>2017-07-21｜京都LOFT及大宫LOFT会场公布</h4><p>京都LOFT于2017年7月22日至8月7日11:00–21:00（尾日18:00止）在ミーナ京都1楼Loft Market举行；大宫LOFT于8月11日至9月6日10:00–20:00（尾日18:00止）在そごう大宫店8楼举行。LOFT限定磁石全6款，满2,000日元含税随机赠1件。阶段记录见<a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21 记录</a>。</p><h4>2017-07-15｜东京铁塔会场举行，至8月20日</h4><p>东京铁塔会场于2017年7月15日至8月20日在Animate JMA东京铁塔（港区芝公园4-2-8，东京铁塔Foot Town 3楼，11:00–21:00）举行，买2件EVA T恤赠五人分格原创明信片1张，店内照片注明只属示意。阶段记录见<a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15 记录</a>。</p>",
-   "<h4>Collaboration overview</h4><p>EVA T Party was the annual Evangelion T-shirt sale event, marking its fifth year in 2017 with a nationwide tour. Confirmed venues were EVANGELION STORE TOKYO-01 Ikebukuro, Animate JMA Tokyo Tower, Kyoto Loft and Omiya Loft; announcements also mention a Yokohama leg before Tokyo Tower. The tour ran 29 April–6 September 2017.</p><h4>Content and rollout</h4><p>Ikebukuro ran 29 April–31 May at EVANGELION STORE TOKYO-01 with weekly EVA Collection T-shirts (Unit-01/Unit-00 on 29 April; Unit-02/Provisional Unit-05 on 13 May; Mark.06 on 20 May; ¥3,500 plus tax each) and a random limited mini-poster of five per ¥3,000 spent including a T-shirt; Eva Pop Art T-shirts were ¥3,700 plus tax and pass cases ¥1,800 plus tax. Tokyo Tower gave an original postcard for two Eva T-shirts; both Loft venues gave a random original magnet of six per ¥2,000 tax-included purchase. Limited-body Pop Art T-shirts and EVA CUSTOM pass cases were sold (Tokyo Tower and Loft item prices not stated).</p><h4>2017-07-21 | Kyoto Loft and Omiya Loft legs announced</h4><p>Kyoto Loft ran 22 July–7 August 2017, 11:00–21:00 (to 18:00 on the final day) at Loft Market, Mina Kyoto 1F; Omiya Loft ran 11 August–6 September, 10:00–20:00 (to 18:00 final day) at Sogo Omiya 8F. Loft-exclusive magnets came in six designs, one random per ¥2,000 tax-included purchase.See the <a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21 stage record</a>.</p><h4>2017-07-15 | Tokyo Tower leg, to 20 August</h4><p>The Tokyo Tower leg ran 15 July–20 August 2017 inside Animate JMA Tokyo Tower (Tokyo Tower Foot Town 3F, 4-2-8 Shiba-koen, Minato-ku, 11:00–21:00); two Eva T-shirts earned the five-panel original postcard, and interior photos were noted as illustrative.See the <a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15 stage record</a>.</p>",
-   "<h4>コラボ概要</h4><p>「EVA T PARTY」は毎年恒例のエヴァンゲリオンTシャツ販売イベントで、2017年に5周年を迎え全国巡回した。確認できる会場は池袋EVANGELION STORE TOKYO-01、アニメイトJMA東京タワー、京都ロフト、大宮ロフトで、発表では東京タワー前に横浜会場も言及された。巡回は2017年4月29日〜9月6日だった。</p><h4>内容と展開</h4><p>池袋会場は4月29日〜5月31日にEVANGELION STORE TOKYO-01で開催され、毎週新作EVA Collection Tシャツ（初号機・零号機4月29日、2号機・仮設5号機5月13日、Mark.06 5月20日、各3,500円＋税）が発売され、Tシャツを含む3,000円ごとに限定ミニポスター全5種がランダムで贈られた。EVAポップアートTシャツ各3,700円＋税、パスケース各1,800円＋税。東京タワーではEVA Tシャツ2枚でオリジナルポストカード、ロフト2会場では税込2,000円ごとにオリジナルマグネット全6種がランダムで贈られた。各会場で限定ボディのポップアートTシャツとエヴァカスタムパスケースが販売された（東京タワー・ロフトの商品価格は未掲載）。</p><h4>2017-07-21｜京都ロフト・大宮ロフト開催決定</h4><p>京都ロフトは2017年7月22日〜8月7日11:00–21:00（最終日18:00まで）ミーナ京都1階Loft Market、大宮ロフトは8月11日〜9月6日10:00–20:00（最終日18:00まで）そごう大宮店8階で開催された。ロフト限定マグネット全6種が税込2,000円ごとにランダムで1個贈られた。段階記録は<a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21の記録</a>を参照。</p><h4>2017-07-15｜東京タワー会場開催、8月20日まで</h4><p>東京タワー会場は2017年7月15日〜8月20日にアニメイトJMA東京タワー（港区芝公園4-2-8、東京タワーFoot Town 3階、11:00–21:00）で開催され、EVA Tシャツ2枚で5人パネルのオリジナルポストカードが贈られ、店内写真はイメージと注記された。段階記録は<a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15の記録</a>を参照。</p>",
-   "<h4>콜라보 개요</h4><p>「EVA T PARTY」는 매년 열리는 에반게리온 티셔츠 판매 이벤트로 2017년 5주년을 맞아 전국 순회했다. 확인되는 회장은 이케부쿠로 EVANGELION STORE TOKYO-01, Animate JMA 도쿄타워, 교토 로프트, 오미야 로프트이며 발표에서는 도쿄타워 전 요코하마 회장도 언급됐다. 순회는 2017년 4월 29일~9월 6일이었다.</p><h4>내용과 전개</h4><p>이케부쿠로 회장은 4월 29일~5월 31일 EVANGELION STORE TOKYO-01에서 열려 매주 새 EVA Collection 티셔츠(초호기·영호기 4월 29일, 2호기·가설 5호기 5월 13일, Mark.06 5월 20일, 각 3,500엔+세금)가 나왔고 티셔츠 포함 3,000엔마다 한정 미니 포스터 전 5종을 무작위 증정했다. EVA 팝아트 티셔츠 각 3,700엔+세금, 패스 케이스 각 1,800엔+세금. 도쿄타워에서는 EVA 티셔츠 2장 구매 시 오리지널 엽서, 로프트 두 회장에서는 세금 포함 2,000엔마다 오리지널 자석 전 6종을 무작위 증정했다. 각 회장에서 한정 보디 팝아트 티셔츠와 EVA CUSTOM 패스 케이스를 팔았다(도쿄타워·로프트 상품 가격 미공개).</p><h4>2017-07-21｜교토 로프트·오미야 로프트 개최 발표</h4><p>교토 로프트는 2017년 7월 22일~8월 7일 11:00–21:00(마지막 날 18:00까지) 미나 교토 1층 Loft Market, 오미야 로프트는 8월 11일~9월 6일 10:00–20:00(마지막 날 18:00까지) 소고 오미야점 8층에서 열렸다. 로프트 한정 자석 전 6종을 세금 포함 2,000엔마다 무작위 1개 증정했다.단계 기록은 <a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">2017-07-21 기록</a> 참조.</p><h4>2017-07-15｜도쿄타워 회장 개최, 8월 20일까지</h4><p>도쿄타워 회장은 2017년 7월 15일~8월 20일 Animate JMA 도쿄타워(미나토구 시바코엔 4-2-8, 도쿄타워 Foot Town 3층, 11:00–21:00)에서 열렸고 EVA 티셔츠 2장 구매 시 5인 패널 오리지널 엽서를 증정했으며 매장 사진은 예시로 표기됐다.단계 기록은 <a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">2017-07-15 기록</a> 참조.</p>",
-   "<h4>Resumen de la colaboración</h4><p>EVA T Party era la venta anual de camisetas Evangelion y en 2017 cumplió cinco años con gira nacional. Sedes confirmadas: EVANGELION STORE TOKYO-01 Ikebukuro, Animate JMA Torre de Tokio, Kyoto Loft y Omiya Loft; los anuncios mencionan también una parada en Yokohama antes de la Torre de Tokio. La gira fue del 29 de abril al 6 de septiembre de 2017.</p><h4>Contenido y despliegue</h4><p>Ikebukuro fue del 29 de abril al 31 de mayo en EVANGELION STORE TOKYO-01 con camisetas EVA Collection semanales (Unidad-01/Unidad-00 el 29 de abril; Unidad-02/Unidad provisional-05 el 13 de mayo; Mark.06 el 20 de mayo; 3.500 yenes más impuestos) y un minipóster limitado aleatorio de cinco por cada 3.000 yenes con camiseta; camisetas Eva Pop Art 3.700 yenes más impuestos y tarjeteros 1.800 más impuestos. La Torre de Tokio regalaba una postal original por dos camisetas Eva; ambos Loft, un imán original aleatorio de seis por compra de 2.000 yenes impuestos incluidos. Se vendían camisetas Pop Art de cuerpo limitado y tarjeteros EVA CUSTOM (precios de Torre de Tokio y Loft no indicados).</p><h4>2017-07-21 | Anuncio de Kyoto Loft y Omiya Loft</h4><p>Kyoto Loft fue del 22 de julio al 7 de agosto de 2017, 11:00–21:00 (hasta las 18:00 el último día) en Loft Market, Mina Kyoto 1F; Omiya Loft, del 11 de agosto al 6 de septiembre, 10:00–20:00 (18:00 el último día) en Sogo Omiya 8F. Imanes exclusivos Loft en seis diseños, uno aleatorio por compra de 2.000 yenes impuestos incluidos.Ver el <a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">registro de etapa del 2017-07-21</a>.</p><h4>2017-07-15 | Parada Torre de Tokio, hasta el 20 de agosto</h4><p>La parada de la Torre de Tokio fue del 15 de julio al 20 de agosto de 2017 en Animate JMA Tokyo Tower (Tokyo Tower Foot Town 3F, 4-2-8 Shiba-koen, Minato-ku, 11:00–21:00); dos camisetas Eva daban la postal original de cinco paneles y las fotos interiores eran ilustrativas.Ver el <a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">registro de etapa del 2017-07-15</a>.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>EVA T Party était la vente annuelle de T-shirts Evangelion, cinq ans en 2017 avec tournée nationale. Lieux confirmés : EVANGELION STORE TOKYO-01 Ikebukuro, Animate JMA Tokyo Tower, Kyoto Loft et Omiya Loft ; les annonces mentionnent aussi une étape à Yokohama avant Tokyo Tower. Tournée du 29 avril au 6 septembre 2017.</p><h4>Contenu et déploiement</h4><p>Ikebukuro s’est tenu du 29 avril au 31 mai à l’EVANGELION STORE TOKYO-01 avec T-shirts EVA Collection hebdomadaires (Unité-01/Unité-00 le 29 avril ; Unité-02/Unité provisoire-05 le 13 mai ; Mark.06 le 20 mai ; 3 500 yens hors taxe) et mini-poster limité aléatoire parmi cinq par tranche de 3 000 yens avec T-shirt ; T-shirts Eva Pop Art 3 700 yens hors taxe, porte-cartes 1 800 hors taxe. Tokyo Tower offrait une carte postale originale pour deux T-shirts Eva ; les deux Loft, un magnet original aléatoire parmi six par achat de 2 000 yens taxe incluse. T-shirts Pop Art à corps limité et porte-cartes EVA CUSTOM vendus (prix Tokyo Tower et Loft non indiqués).</p><h4>2017-07-21 | Annonce Kyoto Loft et Omiya Loft</h4><p>Kyoto Loft du 22 juillet au 7 août 2017, 11 h–21 h (18 h le dernier jour) au Loft Market, Mina Kyoto 1er étage ; Omiya Loft du 11 août au 6 septembre, 10 h–20 h (18 h le dernier jour) au Sogo Omiya 8e étage. Magnets exclusifs Loft en six designs, un aléatoire par achat de 2 000 yens taxe incluse.Voir le <a href=\"/news/eva-t-party-announced-for-kyoto-loft-and-omiya-loft/\">compte rendu d’étape du 2017-07-21</a>.</p><h4>2017-07-15 | Étape Tokyo Tower, jusqu’au 20 août</h4><p>L’étape Tokyo Tower s’est tenue du 15 juillet au 20 août 2017 dans l’Animate JMA Tokyo Tower (Tokyo Tower Foot Town 3e étage, 4-2-8 Shiba-koen, Minato-ku, 11 h–21 h) ; deux T-shirts Eva donnaient la carte postale originale à cinq panneaux, photos intérieures illustratives.Voir le <a href=\"/news/eva-t-party-starts-today-at-animate-jma-tokyo-tower/\">compte rendu d’étape du 2017-07-15</a>.</p>"
-  ],
-  "alt": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 相關圖片",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 相關圖片",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 相关图片",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Related image",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 関連画像",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 관련 이미지",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen relacionada",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image associée"
-  ],
-  "gal1": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 1",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 1",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 1",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 1",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 1",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 1",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 1",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 1"
-  ],
-  "gal2": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 2",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 2",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 2",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 2",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 2",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 2",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 2",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 2"
-  ],
-  "gal3": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 3",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 3",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 3",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 3",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 3",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 3",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 3",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 3"
-  ],
-  "gal4": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 4",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 4",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 4",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 4",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 4",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 4",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 4",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 4"
-  ],
-  "gal5": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 5",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 5",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 5",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 5",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 5",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 5",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 5",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 5"
-  ],
-  "gal6": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 6",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 6",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 6",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 6",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 6",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 6",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 6",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 6"
-  ],
-  "gal7": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 7",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 7",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 7",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 7",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 7",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 7",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 7",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 7"
-  ],
-  "gal8": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 8",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 8",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 8",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 8",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 8",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 8",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 8",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 8"
-  ],
-  "gal9": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 9",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 9",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 9",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 9",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 9",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 9",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 9",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 9"
-  ],
-  "gal10": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 10",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 10",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 10",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 10",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 10",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 10",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 10",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 10"
-  ],
-  "gal11": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 11",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 11",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 11",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 11",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 11",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 11",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 11",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 11"
-  ],
-  "gal12": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 12",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 12",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 12",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 12",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 12",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 12",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 12",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 12"
-  ],
-  "gal13": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 13",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 13",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 13",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 13",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 13",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 13",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 13",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 13"
-  ],
-  "gal14": [
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 14",
-   "「EVA T PARTY 2017」全國巡迴（池袋・東京鐵塔・京都・大宮） — 圖 14",
-   "「EVA T PARTY 2017」全国巡回（池袋・东京铁塔・京都・大宫） — 图 14",
-   "EVA T Party 2017 Nationwide Tour (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 14",
-   "「EVA T PARTY 2017」全国巡回（池袋・東京タワー・京都・大宮） — 画像 14",
-   "「EVA T PARTY 2017」 전국 순회 (이케부쿠로·도쿄타워·교토·오미야) — 이미지 14",
-   "EVA T Party 2017 gira nacional (Ikebukuro, Torre de Tokio, Kioto, Omiya) — Imagen 14",
-   "EVA T Party 2017 tournée nationale (Ikebukuro, Tokyo Tower, Kyoto, Omiya) — Image 14"
-  ],
-  "gal15": [
-   "「EVA T PARTY 2017 in Animate JMA Tokyo Tower」主視覺，五位角色穿T恤",
-   "「EVA T PARTY 2017 in Animate JMA Tokyo Tower」主視覺，五位角色穿T恤",
-   "「EVA T PARTY 2017 in Animate JMA Tokyo Tower」主视觉，五位角色穿T恤",
-   "EVA T Party 2017 in Animate JMA Tokyo Tower key visual, five characters in T-shirts",
-   "「EVA T PARTY 2017 in アニメイトJMA東京タワー」キービジュアル、Tシャツ姿の5人",
-   "「EVA T PARTY 2017 in Animate JMA Tokyo Tower」 키 비주얼, 티셔츠 차림 5인",
-   "Visual clave EVA T Party 2017 en Animate JMA Tokyo Tower, cinco personajes con camisetas",
-   "Visuel clé EVA T Party 2017 à Animate JMA Tokyo Tower, cinq personnages en T-shirts"
-  ],
-  "gal16": [
-   "購物贈品原創明信片，真嗣、麗、明日香、真理、薰五分格設計",
-   "購物贈品原創明信片，真嗣、麗、明日香、真理、薰五分格設計",
-   "购物赠品原创明信片，真嗣、丽、明日香、真理、薰五分格设计",
-   "Original postcard gift with five-panel Shinji, Rei, Asuka, Mari and Kaworu design",
-   "購入特典オリジナルポストカード、シンジ・レイ・アスカ・マリ・カヲルの5分割デザイン",
-   "구매 증정 오리지널 엽서, 신지·레이·아스카·마리·카오루 5분할 디자인",
-   "Postal original de regalo con diseño de cinco paneles de Shinji, Rei, Asuka, Mari y Kaworu",
-   "Carte postale originale offerte, design en cinq panneaux de Shinji, Rei, Asuka, Mari et Kaworu"
-  ],
-  "gal17": [
-   "Animate JMA 東京鐵塔店內 T 恤及商品貨架（示意照片）",
-   "Animate JMA 東京鐵塔店內 T 恤及商品貨架（示意照片）",
-   "Animate JMA 东京铁塔店内 T 恤及商品货架（示意照片）",
-   "T-shirts and goods shelves inside Animate JMA Tokyo Tower (illustrative photo)",
-   "アニメイトJMA東京タワー店内のTシャツとグッズ棚（イメージ写真）",
-   "애니메이트 JMA 도쿄타워 매장 안 티셔츠와 상품 진열대(이미지 사진)",
-   "Camisetas y estanterías de productos en Animate JMA Tokyo Tower (foto ilustrativa)",
-   "T-shirts et rayons de produits dans l'Animate JMA Tokyo Tower (photo illustrative)"
-  ],
-  "gal18": [
-   "會場牆面陳列多款黑色 T 恤及明日香、麗人形（示意照片）",
-   "會場牆面陳列多款黑色 T 恤及明日香、麗人形（示意照片）",
-   "会场墙面陈列多款黑色 T 恤及明日香、丽人形（示意照片）",
-   "Wall display of black T-shirts with Asuka and Rei figures (illustrative photo)",
-   "壁面に並ぶ黒Tシャツとアスカ・レイのフィギュア（イメージ写真）",
-   "벽면에 진열된 검은 티셔츠와 아스카·레이 피규어(이미지 사진)",
-   "Exposición mural de camisetas negras con figuras de Asuka y Rei (foto ilustrativa)",
-   "Présentation murale de t-shirts noirs avec figurines d'Asuka et Rei (photo illustrative)"
-  ],
-  "gal19": [
-   "Pop Art T 恤多款角色設計及底色",
-   "Pop Art T 恤多款角色設計及底色",
-   "Pop Art T 恤多款角色设计及底色",
-   "Pop Art T-shirts in several character designs and body colours",
-   "ポップアートTの複数キャラクターデザインとボディカラー",
-   "팝아트 티셔츠의 여러 캐릭터 디자인과 바디 색상",
-   "Camisetas Pop Art en varios diseños de personajes y colores",
-   "T-shirts Pop Art en plusieurs designs de personnages et couleurs"
-  ],
-  "gal20": [
-   "EVA CUSTOM 卡套明日香、麗、真理、真嗣、薰五款",
-   "EVA CUSTOM 卡套明日香、麗、真理、真嗣、薰五款",
-   "EVA CUSTOM 卡套明日香、丽、真理、真嗣、薰五款",
-   "EVA CUSTOM pass cases in Asuka, Rei, Mari, Shinji and Kaworu designs",
-   "エヴァカスタムのパスケース、アスカ・レイ・マリ・シンジ・カヲル5種",
-   "EVA CUSTOM 패스 케이스 아스카·레이·마리·신지·카오루 5종",
-   "Tarjeteros EVA CUSTOM de Asuka, Rei, Mari, Shinji y Kaworu",
-   "Porte-cartes EVA CUSTOM Asuka, Rei, Mari, Shinji et Kaworu"
-  ],
-  "gal21": [
-   "EVA T PARTY 2017主視覺：五名駕駛員穿T恤，標示京都及大宮LOFT舉行",
-   "EVA T PARTY 2017主視覺：五名駕駛員穿T恤，標示京都及大宮LOFT舉行",
-   "EVA T PARTY 2017主视觉：五名驾驶员穿T恤，标示京都及大宫LOFT举行",
-   "EVA T Party 2017 key visual: five pilots in T-shirts, Kyoto and Omiya Loft announced",
-   "EVA T PARTY 2017キービジュアル：Tシャツ姿の5人のパイロット、京都・大宮ロフト開催表示",
-   "EVA T PARTY 2017 키 비주얼: 티셔츠 차림 파일럿 5인, 교토·오미야 로프트 개최 표기",
-   "Visual clave EVA T Party 2017: cinco pilotos con camisetas, Kyoto y Omiya Loft anunciados",
-   "Visuel clé EVA T Party 2017 : cinq pilotes en T-shirts, Kyoto et Omiya Loft annoncés"
-  ],
-  "gal22": [
-   "京都及大宮 LOFT 購入特典磁石全6款：真理、明日香、綾波麗、真嗣、渚薰及未公開款",
-   "京都及大宮 LOFT 購入特典磁石全6款：真理、明日香、綾波麗、真嗣、渚薰及未公開款",
-   "京都及大宫 LOFT 购入特典磁石全6款：真理、明日香、绫波丽、真嗣、渚薰及未公开款",
-   "Kyoto/Omiya Loft purchase bonus magnets, six designs: Mari, Asuka, Rei, Shinji, Kaworu and undisclosed",
-   "京都・大宮ロフト購入特典マグネット全6種：マリ、アスカ、レイ、シンジ、カヲル、未公開",
-   "교토·오미야 로프트 구매 특전 자석 전 6종: 마리, 아스카, 레이, 신지, 카오루, 미공개",
-   "Imanes de obsequio Kyoto/Omiya Loft, seis diseños: Mari, Asuka, Rei, Shinji, Kaworu y no revelado",
-   "Magnets bonus Kyoto/Omiya Loft, six designs : Mari, Asuka, Rei, Shinji, Kaworu et non révélé"
-  ]
- },
- "publishedAt": "2017-05-02",
- "publishedStatus": "confirmed",
- "releaseAt": null,
- "eventPeriod": {
-  "start": "2017-04-29",
-  "end": "2017-09-06"
- },
- "coverage": {
-  "sourceImages": 23,
-  "detailsChecked": true,
-  "imagesOmitted": "Batch78 sync: 8 images added stage-tagged from eva-3033 (6, stage 2017-07-15) and eva-3062 (2 new, stage 2017-07-21; its gal2/gal3 duplicate eva-3033 gal4/gal5 and are counted once). Tokyo Tower/Loft item prices not stated in sources. Yokohama leg mentioned in announcements without dates/details in assigned news."
- },
- "related": [
-  "news:eva-3062",
-  "news:eva-3033"
- ],
- "updatedAt": "2026-12-29"
+  "updatedAt": "2026-12-29"
 }

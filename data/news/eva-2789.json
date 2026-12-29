@@ -1,86 +1,207 @@
 {
- "id": "eva-2789",
- "publishedAt": "2017-05-02",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/2789",
-   "label": "EVA INFO JP",
-   "publishedAt": "2017-05-02"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVA T PARTY 池袋舉行中，週替 Eva Collection T 恤登場 EVA T PARTY Ikebukuro, weekly Eva Collection tees EVA T PARTY池袋開催中、週替わりエヴァコレT登場|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/2789",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2017 年 5 月 2 日",
-   "2017 年 5 月 2 日",
-   "2017 年 5 月 2 日",
-   "2 May 2017",
-   "2017年5月2日",
-   "2017년 5월 2일",
-   "2 may 2017",
-   "2 mai 2017"
+  "id": "eva-2789",
+  "publishedAt": "2017-05-02",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2017-04-29",
+    "end": "2017-05-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/2789",
+      "label": "EVA INFO JP",
+      "publishedAt": "2017-05-02"
+    }
   ],
-  "t": [
-   "EVA T PARTY 池袋舉行中，週替 Eva Collection T 恤登場",
-   "EVA T PARTY 池袋舉行中，週替 Eva Collection T 恤登場",
-   "EVA T PARTY 池袋举行中，周替 Eva Collection T 恤登场",
-   "EVA T PARTY Ikebukuro, weekly Eva Collection tees",
-   "EVA T PARTY池袋開催中、週替わりエヴァコレT登場",
-   "EVA T PARTY 이케부쿠로 개최 중, 주간 에바코레 티 등장",
-   "EVA T PARTY Ikebukuro, camisetas semanales Eva Collection",
-   "EVA T PARTY Ikebukuro, T-shirts hebdomadaires Eva Collection"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "5 周年活動期間 TOKYO-01 週替推出 Eva Collection T 恤，初號機、零號機已售，2 號機等陸續登場，各 3,500 日圓＋稅。",
-   "5 周年活動期間 TOKYO-01 週替推出 Eva Collection T 恤，初號機、零號機已售，2 號機等陸續登場，各 3,500 日圓＋稅。",
-   "5 周年活动期间 TOKYO-01 周替推出 Eva Collection T 恤，初号机、零号机已售，2 号机等陆续登场，各 3,500 日圆＋税。",
-   "For 5th anniversary, TOKYO-01 released weekly Eva Collection tees; Unit-01/00 on sale, Unit-02 etc. following, ¥3,500+tax each.",
-   "5周年期間TOKYO-01で週替わりエヴァコレT、初号機・零号機発売中、2号機等順次登場、各3,500円+税。",
-   "5주년 기간 TOKYO-01 주간 에바코레 티, 초호기·영호기 판매 중, 2호기 등 순차 등장, 각 3,500엔+세금.",
-   "Por el 5.º aniversario, TOKYO-01 lanzó camisetas semanales Eva Collection; Unidad-01/00 a la venta, Unidad-02 etc. después, 3.500 yenes+impuestos.",
-   "Pour les 5 ans, TOKYO-01 sortit des T-shirts hebdomadaires Eva Collection ; Unité-01/00 en vente, Unité-02 etc. ensuite, 3 500 yens+taxes."
+  "search": "EVA T PARTY 2017 IKEBUKURO エヴァコレ Eva Collection EVANGELION STORE TOKYO-01 ミニポスター 迷你海報 |cat.news",
+  "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-258a036344c683d4eedcc6f0c05deb4e.webp",
+  "link": "https://www.eva-info.jp/2789",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2017 年 5 月 2 日",
+      "2017 年 5 月 2 日",
+      "2017 年 5 月 2 日",
+      "2 May 2017",
+      "2017年5月2日",
+      "2017년 5월 2일",
+      "2 may 2017",
+      "2 mai 2017"
+    ],
+    "t": [
+      "EVA T PARTY 池袋舉行中，週替 Eva Collection T 恤登場",
+      "EVA T PARTY 池袋舉行中，週替 Eva Collection T 恤登場",
+      "EVA T PARTY 池袋举行中，周替 Eva Collection T 恤登场",
+      "EVA T PARTY Ikebukuro, Weekly Eva Collection T-Shirts",
+      "EVA T PARTY池袋開催中、週替わりエヴァコレT登場",
+      "EVA T PARTY 이케부쿠로 개최 중, 주간 에바코레 티셔츠 등장",
+      "EVA T PARTY Ikebukuro, camisetas semanales Eva Collection",
+      "EVA T PARTY Ikebukuro, T-shirts hebdomadaires Eva Collection"
+    ],
+    "short": [
+      "5 周年活動期間 EVANGELION STORE TOKYO-01 週替推出 Eva Collection T 恤，初號機、零號機款已售，2 號機等陸續登場，各 3,500 日圓加稅。",
+      "5 周年活動期間 EVANGELION STORE TOKYO-01 週替推出 Eva Collection T 恤，初號機、零號機款已售，2 號機等陸續登場，各 3,500 日圓加稅。",
+      "5 周年活动期间 EVANGELION STORE TOKYO-01 周替推出 Eva Collection T 恤，初号机、零号机款已售，2 号机等陆续登场，各 3,500 日圆加税。",
+      "For the 5th anniversary, EVANGELION STORE TOKYO-01 released weekly Eva Collection T-shirts; Unit-01 and Unit-00 on sale, Unit-02 and others following, ¥3,500 plus tax each.",
+      "5周年期間、EVANGELION STORE TOKYO-01で週替わりエヴァコレTが発売され、初号機・零号機は発売中、2号機などが順次登場し、各3,500円＋税だった。",
+      "5주년 기간 EVANGELION STORE TOKYO-01에서 주간 에바코레 티셔츠가 발매돼 초호기·영호기는 판매 중, 2호기 등이 순차 등장했고 각 3,500엔+세금이었다.",
+      "Por el 5.º aniversario, EVANGELION STORE TOKYO-01 lanzó camisetas semanales Eva Collection; Unidad-01 y Unidad-00 a la venta, Unidad-02 y otras después, 3.500 yenes más impuestos cada una.",
+      "Pour les 5 ans, EVANGELION STORE TOKYO-01 a sorti des T-shirts hebdomadaires Eva Collection ; Unité-01 et Unité-00 en vente, Unité-02 et autres ensuite, 3 500 yens plus taxes chacun."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2017 年迎來 5 周年的「EVA T PARTY」在 EVANGELION STORE TOKYO-01 舉行「EVA T PARTY 2017 in IKEBUKURO」，期間 2017 年 4 月 29 日（星期六、公眾假期）至 5 月 31 日（星期三）；為紀念舉行，今年亦週替發售 TOKYO-01 原創「Eva Collection T 恤（エヴァコレ）」，即 EVANGELION STORE TOKYO-01 推出的《福音戰士》Collection T 恤。</p><h4>詳情</h4><p>新商品各 3,500 日圓加稅：初號機款（已發售）把「01」化作初號機部件，黑色衫身，下襬有「NERV」布章；零號機款（已發售）把「0」化作零號機部件，杢灰色衫身，下襬同有 NERV 布章；2 號機款定 2017 年 5 月 13 日（星期六）發售，紅色衫身背面設計，「02」中藏有 2 號機；假設 5 號機款同定 5 月 13 日發售，卡其色衫身軍事風設計，男女皆可穿；Mark.06 款定 5 月 20 日（星期六）發售，白與藏青橫條紋，以月亮為背景的 Mark.06，重疊印刷，下襬 NERV 布章。各款圖示分別由碇真嗣、綾波麗、式波・明日香・蘭格雷、真希波・真理・伊拉絲多莉亞斯、渚薰穿著示範，另有五人迷你海報式合圖與六款 EVA Pop Art 類 T 恤圖。</p><h4>詳情</h4><p>購買特典：店內含 T 恤消費每滿 3,000 日圓（含稅），隨機贈「EVA T PARTY 原創迷你海報（全 5 種）」1 張。另有「EVA Pop Art」T 恤與卡套登場，以及只有 EVA T PARTY 會場可買的限定衫身 T 恤。官方連結 evastore2.jp/news/2017/04/entry_1256 於 2026 年 12 月 29 日查閱時未能完整讀取。</p>",
+      "<h4>概要</h4><p>2017 年迎來 5 周年的「EVA T PARTY」在 EVANGELION STORE TOKYO-01 舉行「EVA T PARTY 2017 in IKEBUKURO」，期間 2017 年 4 月 29 日（星期六、公眾假期）至 5 月 31 日（星期三）；為紀念舉行，今年亦週替發售 TOKYO-01 原創「Eva Collection T 恤（エヴァコレ）」，即 EVANGELION STORE TOKYO-01 推出的《福音戰士》Collection T 恤。</p><h4>詳情</h4><p>新商品各 3,500 日圓加稅：初號機款（已發售）把「01」化作初號機部件，黑色衫身，下襬有「NERV」布章；零號機款（已發售）把「0」化作零號機部件，杢灰色衫身，下襬同有 NERV 布章；2 號機款定 2017 年 5 月 13 日（星期六）發售，紅色衫身背面設計，「02」中藏有 2 號機；假設 5 號機款同定 5 月 13 日發售，卡其色衫身軍事風設計，男女皆可穿；Mark.06 款定 5 月 20 日（星期六）發售，白與藏青橫條紋，以月亮為背景的 Mark.06，重疊印刷，下襬 NERV 布章。各款圖示分別由碇真嗣、綾波麗、式波・明日香・蘭格雷、真希波・真理・伊拉絲多莉亞斯、渚薰穿著示範，另有五人迷你海報式合圖與六款 EVA Pop Art 類 T 恤圖。</p><h4>詳情</h4><p>購買特典：店內含 T 恤消費每滿 3,000 日圓（含稅），隨機贈「EVA T PARTY 原創迷你海報（全 5 種）」1 張。另有「EVA Pop Art」T 恤與卡套登場，以及只有 EVA T PARTY 會場可買的限定衫身 T 恤。官方連結 evastore2.jp/news/2017/04/entry_1256 於 2026 年 12 月 29 日查閱時未能完整讀取。</p>",
+      "<h4>概要</h4><p>2017 年迎来 5 周年的“EVA T PARTY”在 EVANGELION STORE TOKYO-01 举行“EVA T PARTY 2017 in IKEBUKURO”，期间 2017 年 4 月 29 日（星期六、公众假期）至 5 月 31 日（星期三）；为纪念举行，今年亦周替发售 TOKYO-01 原创“Eva Collection T 恤（エヴァコレ）”，即 EVANGELION STORE TOKYO-01 推出的《福音战士》Collection T 恤。</p><h4>详情</h4><p>新商品各 3,500 日圆加税：初号机款（已发售）把“01”化作初号机部件，黑色衫身，下摆有“NERV”布章；零号机款（已发售）把“0”化作零号机部件，杢灰色衫身，下摆同有 NERV 布章；2 号机款定 2017 年 5 月 13 日（星期六）发售，红色衫身背面设计，“02”中藏有 2 号机；假设 5 号机款同定 5 月 13 日发售，卡其色衫身军事风设计，男女皆可穿；Mark.06 款定 5 月 20 日（星期六）发售，白与藏青横条纹，以月亮为背景的 Mark.06，重叠印刷，下摆 NERV 布章。各款图示分别由碇真嗣、绫波丽、式波・明日香・兰格雷、真希波・真理・伊拉丝多莉亚斯、渚薰穿著示范，另有五人迷你海报式合图与六款 EVA Pop Art 类 T 恤图。</p><h4>详情</h4><p>购买特典：店内含 T 恤消费每满 3,000 日圆（含税），随机赠“EVA T PARTY 原创迷你海报（全 5 种）”1 张。另有“EVA Pop Art”T 恤与卡套登场，以及只有 EVA T PARTY 会场可买的限定衫身 T 恤。官方连结 evastore2.jp/news/2017/04/entry_1256 于 2026 年 12 月 29 日查阅时未能完整读取。</p>",
+      "<h4>Overview</h4><p>EVA T PARTY, in its 5th anniversary year in 2017, held EVA T PARTY 2017 in IKEBUKURO at EVANGELION STORE TOKYO-01 from Saturday 29 April (public holiday) to Wednesday 31 May 2017; to mark it, TOKYO-01’s original Eva Collection T-shirts — Evangelion Collection T-shirts from EVANGELION STORE TOKYO-01 — were released weekly again.</p><h4>Details</h4><p>New items at ¥3,500 plus tax each: Unit-01 (on sale) turned “01” into Unit-01 parts on a black body with a NERV patch at the hem; Unit-00 (on sale) turned “0” into Unit-00 parts on a heather-grey body, also with hem NERV patch; Unit-02 was due Saturday 13 May 2017, red body with back design and Unit-02 hidden in “02”; Provisional Unit-05 was also due 13 May, khaki body with military styling for all genders; Mark.06 was due Saturday 20 May, white and navy stripes with Mark.06 against the moon, overlapping print and hem NERV patch. Designs were modelled by Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious and Kaworu Nagisa, with a five-person mini-poster-style group image and six EVA Pop Art-type T-shirts also shown.</p><h4>Details</h4><p>Purchase bonus: every ¥3,000 tax included spent in store including a T-shirt earned one random EVA T PARTY original mini-poster of five. EVA Pop Art T-shirts and pass cases also appeared, plus limited-body T-shirts only at EVA T PARTY venues. The official evastore2.jp/news/2017/04/entry_1256 link could not be fully read when checked on 29 December 2026.</p>",
+      "<h4>概要</h4><p>2017年に5周年を迎えた「EVA T PARTY」がEVANGELION STORE TOKYO-01で「EVA T PARTY 2017 in IKEBUKURO」を2017年4月29日（土・祝）～5月31日（水）に開催し、記念してTOKYO-01発の「エヴァコレ」、すなわちEVANGELION STORE TOKYO-01発「エヴァンゲリオン コレクションＴシャツ」を週替わりでリリースした。</p><h4>詳細</h4><p>新商品は各3,500円＋税：初号機（発売中）は「01」を初号機パーツに見立てたブラックボディで裾に「NERV」ワッペン、零号機（発売中）は「0」を零号機パーツに見立てた杢グレーボディで裾にNERVワッペン、2号機は2017年5月13日（土）発売予定でレッドボディ背面デザイン、「02」の中に2号機が潜む。仮設5号機も5月13日発売予定でカーキボディにミリタリー風のあしらい、男女問わず着用可能。Mark.06は5月20日（土）発売予定でホワイトとネイビーのボーダーに月を背にしたMark.06、重なり合うプリントと裾のNERVワッペン。各デザインは碇シンジ、綾波レイ、式波・アスカ・ラングレー、真希波・マリ・イラストリアス、渚カヲルが着用し、5人のミニポスター風集合画像と6種のエヴァポップアート系Tシャツ画像もある。</p><h4>詳細</h4><p>購入特典は店内でTシャツを含む税込3,000円毎に「EVA T PARTY オリジナルミニポスター（全5種）」をランダムで1枚プレゼント。このほか「エヴァポップアート」からTシャツやパスケース、EVA T PARTY会場でしか買えない限定ボディのTシャツも登場した。公式リンクevastore2.jp/news/2017/04/entry_1256は2026年12月29日確認時に完全には読み取れなかった。</p>",
+      "<h4>개요</h4><p>2017년 5주년을 맞은 EVA T PARTY가 EVANGELION STORE TOKYO-01에서 EVA T PARTY 2017 in IKEBUKURO를 2017년 4월 29일 토요일·공휴일~5월 31일 수요일 개최했고, 기념으로 TOKYO-01 발 에바코레, 즉 EVANGELION STORE TOKYO-01 발 에반게리온 컬렉션 티셔츠를 주간으로 릴리스했다.</p><h4>상세</h4><p>신상품은 각 3,500엔+세금: 초호기(판매 중)는 01을 초호기 파츠로 본 검정 보디에 밑단 NERV 와펜, 영호기(판매 중)는 0을 영호기 파츠로 본 멜란지 그레이 보디에 밑단 NERV 와펜, 2호기는 2017년 5월 13일 토요일 발매 예정으로 레드 보디 뒷면 디자인에 02 속에 2호기가 숨었다. 가설 5호기도 5월 13일 발매 예정으로 카키 보디에 밀리터리풍 장식, 남녀 모두 착용 가능했다. Mark.06은 5월 20일 토요일 발매 예정으로 화이트와 네이비 스트라이프에 달을 배경으로 한 Mark.06, 겹치는 프린트와 밑단 NERV 와펜이었다. 각 디자인은 이카리 신지, 아야나미 레이, 시키나미 아스카 랑그레이, 마키나미 마리 일러스트리어스, 나기사 카오루가 착용했고, 5인 미니 포스터풍 단체 이미지와 여섯 종 에바 팝아트계 티셔츠 이미지도 있다.</p><h4>상세</h4><p>구매 특전은 점내에서 티셔츠 포함 세금 포함 3,000엔마다 EVA T PARTY 오리지널 미니 포스터(전 5종) 1장을 랜덤 증정했다. 그 외 에바 팝아트 티셔츠와 패스 케이스, EVA T PARTY 회장에서만 살 수 있는 한정 보디 티셔츠도 등장했다. 공식 링크 evastore2.jp/news/2017/04/entry_1256은 2026년 12월 29일 확인 시 완전히 읽지 못했다.</p>",
+      "<h4>Resumen</h4><p>EVA T PARTY, en su 5.º aniversario en 2017, celebró EVA T PARTY 2017 in IKEBUKURO en EVANGELION STORE TOKYO-01 del sábado 29 de abril (festivo) al miércoles 31 de mayo de 2017; para conmemorarlo se lanzaron semanalmente las camisetas Eva Collection originales de TOKYO-01, es decir, camisetas Evangelion Collection de EVANGELION STORE TOKYO-01.</p><h4>Detalles</h4><p>Novedades a 3.500 yenes más impuestos: Unidad-01 (a la venta) convertía «01» en piezas de la Unidad-01 sobre cuerpo negro con parche NERV en el bajo; Unidad-00 (a la venta) convertía «0» en piezas de la Unidad-00 sobre gris jaspeado, también con parche NERV; Unidad-02 saldría el sábado 13 de mayo de 2017, cuerpo rojo con diseño trasero y la Unidad-02 oculta en «02»; Unidad Provisional-05 también el 13 de mayo, cuerpo caqui estilo militar para todos; Mark.06 el sábado 20 de mayo, rayas blancas y azul marino con Mark.06 ante la luna, estampado superpuesto y parche NERV. Modelaban Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious y Kaworu Nagisa, con imagen grupal tipo minipóster de cinco y seis camisetas tipo EVA Pop Art.</p><h4>Detalles</h4><p>Bonus: cada 3.000 yenes con impuestos en tienda incluyendo una camiseta daba un minipóster original EVA T PARTY aleatorio de cinco. También hubo camisetas y tarjeteros EVA Pop Art y camisetas de cuerpo limitado solo en sedes EVA T PARTY. El enlace oficial evastore2.jp/news/2017/04/entry_1256 no pudo leerse por completo el 29 de diciembre de 2026.</p>",
+      "<h4>Aperçu</h4><p>EVA T PARTY, pour ses 5 ans en 2017, a tenu EVA T PARTY 2017 in IKEBUKURO à EVANGELION STORE TOKYO-01 du samedi 29 avril (jour férié) au mercredi 31 mai 2017 ; pour le marquer, les T-shirts Eva Collection originaux de TOKYO-01, c’est-à-dire les T-shirts Evangelion Collection d’EVANGELION STORE TOKYO-01, sortaient chaque semaine.</p><h4>Détails</h4><p>Nouveautés à 3 500 yens plus taxes : Unité-01 (en vente) transformait « 01 » en pièces de l’Unité-01 sur corps noir avec patch NERV à l’ourlet ; Unité-00 (en vente) transformait « 0 » en pièces de l’Unité-00 sur gris chiné, aussi avec patch NERV ; Unité-02 prévue le samedi 13 mai 2017, corps rouge à design dorsal et Unité-02 cachée dans « 02 » ; Unité Provisoire-05 aussi le 13 mai, corps kaki style militaire pour tous ; Mark.06 le samedi 20 mai, rayures blanches et bleu marine avec Mark.06 devant la lune, imprimé superposé et patch NERV. Modèles portés par Shinji Ikari, Rei Ayanami, Asuka Shikinami Langley, Mari Makinami Illustrious et Kaworu Nagisa, avec image de groupe type mini-affiche de cinq et six T-shirts type EVA Pop Art.</p><h4>Détails</h4><p>Bonus : chaque tranche de 3 000 yens taxes incluses en boutique incluant un T-shirt donnait un mini-poster original EVA T PARTY aléatoire parmi cinq. T-shirts et porte-cartes EVA Pop Art et T-shirts à corps limité uniquement aux lieux EVA T PARTY sont aussi apparus. Le lien officiel evastore2.jp/news/2017/04/entry_1256 n’a pu être lu entièrement le 29 décembre 2026.</p>"
+    ],
+    "d": [
+      "5 周年活動期間 EVANGELION STORE TOKYO-01 週替推出 Eva Collection T 恤，初號機、零號機款已售，2 號機等陸續登場，各 3,500 日圓加稅。",
+      "5 周年活動期間 EVANGELION STORE TOKYO-01 週替推出 Eva Collection T 恤，初號機、零號機款已售，2 號機等陸續登場，各 3,500 日圓加稅。",
+      "5 周年活动期间 EVANGELION STORE TOKYO-01 周替推出 Eva Collection T 恤，初号机、零号机款已售，2 号机等陆续登场，各 3,500 日圆加税。",
+      "For the 5th anniversary, EVANGELION STORE TOKYO-01 released weekly Eva Collection T-shirts; Unit-01 and Unit-00 on sale, Unit-02 and others following, ¥3,500 plus tax each.",
+      "5周年期間、EVANGELION STORE TOKYO-01で週替わりエヴァコレTが発売され、初号機・零号機は発売中、2号機などが順次登場し、各3,500円＋税だった。",
+      "5주년 기간 EVANGELION STORE TOKYO-01에서 주간 에바코레 티셔츠가 발매돼 초호기·영호기는 판매 중, 2호기 등이 순차 등장했고 각 3,500엔+세금이었다.",
+      "Por el 5.º aniversario, EVANGELION STORE TOKYO-01 lanzó camisetas semanales Eva Collection; Unidad-01 y Unidad-00 a la venta, Unidad-02 y otras después, 3.500 yenes más impuestos cada una.",
+      "Pour les 5 ans, EVANGELION STORE TOKYO-01 a sorti des T-shirts hebdomadaires Eva Collection ; Unité-01 et Unité-00 en vente, Unité-02 et autres ensuite, 3 500 yens plus taxes chacun."
+    ],
+    "p1": [
+      "期間：2017-04-29–2017-05-31，EVANGELION STORE TOKYO-01",
+      "期間：2017-04-29–2017-05-31，EVANGELION STORE TOKYO-01",
+      "期间：2017-04-29–2017-05-31，EVANGELION STORE TOKYO-01",
+      "Period: 29 Apr–31 May 2017, EVANGELION STORE TOKYO-01",
+      "期間：2017-04-29～2017-05-31、EVANGELION STORE TOKYO-01",
+      "기간: 2017-04-29~2017-05-31, EVANGELION STORE TOKYO-01",
+      "Periodo: 29 abr–31 may 2017, EVANGELION STORE TOKYO-01",
+      "Période : 29 avr.–31 mai 2017, EVANGELION STORE TOKYO-01"
+    ],
+    "p2": [
+      "週替發售：5 月 13 日 2 號機／假設 5 號機，5 月 20 日 Mark.06",
+      "週替發售：5 月 13 日 2 號機／假設 5 號機，5 月 20 日 Mark.06",
+      "周替发售：5 月 13 日 2 号机／假设 5 号机，5 月 20 日 Mark.06",
+      "Weekly releases: Unit-02 / Provisional Unit-05 on 13 May, Mark.06 on 20 May",
+      "週替わり発売：5月13日2号機／仮設5号機、5月20日Mark.06",
+      "주간 발매: 5월 13일 2호기/가설 5호기, 5월 20일 Mark.06",
+      "Salidas semanales: Unidad-02 / Provisional-05 el 13 may, Mark.06 el 20 may",
+      "Sorties hebdomadaires : Unité-02 / Provisoire-05 le 13 mai, Mark.06 le 20 mai"
+    ],
+    "gal1": [
+      "碇真嗣穿著初號機款黑色 T 恤與設計特寫",
+      "碇真嗣穿著初號機款黑色 T 恤與設計特寫",
+      "碇真嗣穿著初号机款黑色 T 恤与设计特写",
+      "Shinji Ikari wearing the black Unit-01 T-shirt and design close-up",
+      "碇シンジ着用の初号機ブラックTシャツとデザイン詳細",
+      "이카리 신지 착용 초호기 검정 티셔츠와 디자인 상세",
+      "Shinji Ikari con la camiseta negra Unidad-01 y detalle del diseño",
+      "Shinji Ikari portant le T-shirt noir Unité-01 et détail du design"
+    ],
+    "gal2": [
+      "綾波麗穿著零號機款杢灰色 T 恤與設計特寫",
+      "綾波麗穿著零號機款杢灰色 T 恤與設計特寫",
+      "绫波丽穿著零号机款杢灰色 T 恤与设计特写",
+      "Rei Ayanami wearing the heather-grey Unit-00 T-shirt and design close-up",
+      "綾波レイ着用の零号機杢グレーTシャツとデザイン詳細",
+      "아야나미 레이 착용 영호기 멜란지 그레이 티셔츠와 디자인 상세",
+      "Rei Ayanami con la camiseta gris jaspeado Unidad-00 y detalle",
+      "Rei Ayanami portant le T-shirt gris chiné Unité-00 et détail"
+    ],
+    "gal3": [
+      "式波・明日香・蘭格雷穿著 2 號機款紅色 T 恤與背面設計",
+      "式波・明日香・蘭格雷穿著 2 號機款紅色 T 恤與背面設計",
+      "式波・明日香・兰格雷穿著 2 号机款红色 T 恤与背面设计",
+      "Asuka Shikinami Langley wearing the red Unit-02 T-shirt and back design",
+      "式波・アスカ・ラングレー着用の2号機レッドTシャツと背面デザイン",
+      "시키나미 아스카 랑그레이 착용 2호기 레드 티셔츠와 뒷면 디자인",
+      "Asuka Shikinami Langley con la camiseta roja Unidad-02 y diseño trasero",
+      "Asuka Shikinami Langley portant le T-shirt rouge Unité-02 et design dorsal"
+    ],
+    "gal4": [
+      "真希波・真理・伊拉絲多莉亞斯穿著假設 5 號機款卡其色 T 恤",
+      "真希波・真理・伊拉絲多莉亞斯穿著假設 5 號機款卡其色 T 恤",
+      "真希波・真理・伊拉丝多莉亚斯穿著假设 5 号机款卡其色 T 恤",
+      "Mari Makinami Illustrious wearing the khaki Provisional Unit-05 T-shirt",
+      "真希波・マリ・イラストリアス着用の仮設5号機カーキTシャツ",
+      "마키나미 마리 일러스트리어스 착용 가설 5호기 카키 티셔츠",
+      "Mari Makinami Illustrious con la camiseta caqui Unidad Provisional-05",
+      "Mari Makinami Illustrious portant le T-shirt kaki Unité Provisoire-05"
+    ],
+    "gal5": [
+      "渚薰穿著 Mark.06 款白藏青條紋 T 恤",
+      "渚薰穿著 Mark.06 款白藏青條紋 T 恤",
+      "渚薰穿著 Mark.06 款白藏青条纹 T 恤",
+      "Kaworu Nagisa wearing the white-navy striped Mark.06 T-shirt",
+      "渚カヲル着用のMark.06白・ネイビーボーダーTシャツ",
+      "나기사 카오루 착용 Mark.06 화이트·네이비 스트라이프 티셔츠",
+      "Kaworu Nagisa con la camiseta a rayas blancas y azul marino Mark.06",
+      "Kaworu Nagisa portant le T-shirt rayé blanc et bleu marine Mark.06"
+    ],
+    "gal6": [
+      "五名角色迷你海報式合圖",
+      "五名角色迷你海報式合圖",
+      "五名角色迷你海报式合图",
+      "Five-character mini-poster-style group image",
+      "5人のミニポスター風集合画像",
+      "5인 미니 포스터풍 단체 이미지",
+      "Imagen grupal tipo minipóster de cinco personajes",
+      "Image de groupe type mini-affiche de cinq personnages"
+    ],
+    "gal7": [
+      "六款 EVA Pop Art 類 T 恤平放圖",
+      "六款 EVA Pop Art 類 T 恤平放圖",
+      "六款 EVA Pop Art 类 T 恤平放图",
+      "Six EVA Pop Art-type T-shirts laid flat",
+      "エヴァポップアート系Tシャツ6種の平置き画像",
+      "에바 팝아트계 티셔츠 6종 평면 이미지",
+      "Seis camisetas tipo EVA Pop Art extendidas",
+      "Six T-shirts type EVA Pop Art à plat"
+    ]
+  },
+  "related": [
+    "collab:f135",
+    "news:eva-2829",
+    "news:eva-t-party-2017-ikebukuro-tokyo-tower-20170502",
+    "news:eva-3033"
   ],
-  "full": [
-   "<h4>概要</h4><p>5 周年活動期間 TOKYO-01 週替推出 Eva Collection T 恤，初號機、零號機已售，2 號機等陸續登場，各 3,500 日圓＋稅。</p><h4>詳情</h4><p>設計把「01」「0」等數字化作機體部件：初號機黑底、零號機灰底，2 號機紅底背圖與暫設 5 號機卡其軍事風定 5 月 13 日，Mark.06 白藍條紋月亮圖定 5 月 20 日，下襬均有 NERV 布章。4 月 29 日至 5 月 31 日含 T 恤每滿 3,000 日圓含稅隨機贈迷你海報。</p>",
-   "<h4>概要</h4><p>5 周年活動期間 TOKYO-01 週替推出 Eva Collection T 恤，初號機、零號機已售，2 號機等陸續登場，各 3,500 日圓＋稅。</p><h4>詳情</h4><p>設計把「01」「0」等數字化作機體部件：初號機黑底、零號機灰底，2 號機紅底背圖同暫設 5 號機卡其軍事風定 5 月 13 日，Mark.06 白藍條紋月亮圖定 5 月 20 日，下襬均有 NERV 布章。4 月 29 日至 5 月 31 日含 T 恤每滿 3,000 日圓含稅隨機贈迷你海報。</p>",
-   "<h4>概要</h4><p>5 周年活动期间 TOKYO-01 周替推出 Eva Collection T 恤，初号机、零号机已售，2 号机等陆续登场，各 3,500 日圆＋税。</p><h4>详情</h4><p>设计把“01”“0”等数字化作机体部件：初号机黑底、零号机灰底，2 号机红底背图与暂设 5 号机卡其军事风定 5 月 13 日，Mark.06 白蓝条纹月亮图定 5 月 20 日，下摆均有 NERV 布章。4 月 29 日至 5 月 31 日含 T 恤每满 3,000 日圆含税随机赠迷你海报。</p>",
-   "<h4>Overview</h4><p>For 5th anniversary, TOKYO-01 released weekly Eva Collection tees; Unit-01/00 on sale, Unit-02 etc. following, ¥3,500+tax each.</p><h4>Details</h4><p>Numbers become unit parts: Unit-01 black, Unit-00 grey; Unit-02 red back print and Provisional Unit-05 khaki military due 13 May, Mark.06 white/navy stripe moon due 20 May, NERV hem patch. 29 Apr–31 May mini-poster per ¥3,000 incl. tax with tee.</p>",
-   "<h4>概要</h4><p>5周年期間TOKYO-01で週替わりエヴァコレT、初号機・零号機発売中、2号機等順次登場、各3,500円+税。</p><h4>詳細</h4><p>「01」「0」等を機体パーツに見立て、初号機ブラック、零号機グレー、2号機レッド背面と仮設5号機カーキは5月13日、Mark.06白紺ボーダー月は5月20日、裾NERVワッペン。4月29日～5月31日Tシャツ含む税込3,000円毎にミニポスター。</p>",
-   "<h4>개요</h4><p>5주년 기간 TOKYO-01 주간 에바코레 티, 초호기·영호기 판매 중, 2호기 등 순차 등장, 각 3,500엔+세금.</p><h4>상세</h4><p>'01''0' 등을 기체 파트로, 초호기 블랙, 영호기 그레이, 2호기 레드 뒷면과 가설 5호기 카키는 5월 13일, Mark.06 백남 스트라이프 달은 5월 20일, 밑단 NERV 와펜. 4월 29일~5월 31일 티셔츠 포함 세금 포함 3,000엔마다 미니 포스터.</p>",
-   "<h4>Resumen</h4><p>Por el 5.º aniversario, TOKYO-01 lanzó camisetas semanales Eva Collection; Unidad-01/00 a la venta, Unidad-02 etc. después, 3.500 yenes+impuestos.</p><h4>Detalles</h4><p>Números como piezas: Unidad-01 negra, Unidad-00 gris; Unidad-02 roja espalda y Unidad Provisional-05 caqui militar 13 mayo, Mark.06 rayas blanco/azul luna 20 mayo, parche NERV. 29 abr–31 mayo minipóster por 3.000 yenes con camiseta.</p>",
-   "<h4>Aperçu</h4><p>Pour les 5 ans, TOKYO-01 sortit des T-shirts hebdomadaires Eva Collection ; Unité-01/00 en vente, Unité-02 etc. ensuite, 3 500 yens+taxes.</p><h4>Détails</h4><p>Chiffres en pièces : Unité-01 noir, Unité-00 gris ; Unité-02 rouge dos et Unité Provisoire-05 kaki militaire 13 mai, Mark.06 rayures blanc/marine lune 20 mai, patch NERV. 29 avr–31 mai mini-poster par 3 000 yens avec T-shirt.</p>"
+  "images": [
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-22a78bc688eba27e227ef61a0f210338.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-506bcbb59f89511a57c8063268d89d30.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-107a7ae64e155b6038012e3a97f42e2d.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b348b3d797e701a6047e045dfee7e96e.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-85e34d3571c627c6b18bea9fc6f25cf4.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5921f695483dda76845cd8f045957878.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-40699abaae6f3fecb9e36badb73deb3f.webp",
+      "altKey": "gal7"
+    }
   ],
-  "d": [
-   "5 周年活動期間 TOKYO-01 週替推出 Eva Collection T 恤，初號機、零號機已售，2 號機等陸續登場，各 3,500 日圓＋稅。",
-   "5 周年活動期間 TOKYO-01 週替推出 Eva Collection T 恤，初號機、零號機已售，2 號機等陸續登場，各 3,500 日圓＋稅。",
-   "5 周年活动期间 TOKYO-01 周替推出 Eva Collection T 恤，初号机、零号机已售，2 号机等陆续登场，各 3,500 日圆＋税。",
-   "For 5th anniversary, TOKYO-01 released weekly Eva Collection tees; Unit-01/00 on sale, Unit-02 etc. following, ¥3,500+tax each.",
-   "5周年期間TOKYO-01で週替わりエヴァコレT、初号機・零号機発売中、2号機等順次登場、各3,500円+税。",
-   "5주년 기간 TOKYO-01 주간 에바코레 티, 초호기·영호기 판매 중, 2호기 등 순차 등장, 각 3,500엔+세금.",
-   "Por el 5.º aniversario, TOKYO-01 lanzó camisetas semanales Eva Collection; Unidad-01/00 a la venta, Unidad-02 etc. después, 3.500 yenes+impuestos.",
-   "Pour les 5 ans, TOKYO-01 sortit des T-shirts hebdomadaires Eva Collection ; Unité-01/00 en vente, Unité-02 etc. ensuite, 3 500 yens+taxes."
-  ],
-  "p1": [
-   "日期／期間：2017-05-02",
-   "日期／期間：2017-05-02",
-   "日期／期间：2017-05-02",
-   "Date / Period: 2017-05-02",
-   "日付・期間：2017-05-02",
-   "날짜·기간：2017-05-02",
-   "Fecha / periodo: 2017-05-02",
-   "Date / période: 2017-05-02"
-  ]
- },
- "related": [
-  "eva-3033"
- ]
+  "coverage": {
+    "sourceImages": 8,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-29"
 }
