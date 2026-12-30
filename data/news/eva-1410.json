@@ -1,21 +1,29 @@
 {
  "id": "eva-1410",
  "publishedAt": "2015-12-18",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
+ "publishedStatus": "provisional",
+ "eventPeriod": {
+  "start": "2015-12-31",
+  "end": "2015-12-31"
+ },
  "sources": [
   {
    "href": "https://www.eva-info.jp/1410",
    "label": "EVA INFO JP",
    "publishedAt": "2015-12-18"
+  },
+  {
+   "href": "https://live.nicovideo.jp/watch/lv244618115",
+   "label": "ニコニコ生放送",
+   "publishedAt": null
   }
  ],
  "category": "stream",
  "regions": [
   "jp"
  ],
- "search": "12月31日Niconico直播《新世紀福音戰士》全26話一舉播映 All 26 Episodes Streamed on Niconico Live 31 December 12月31日ニコ生にて「新世紀エヴァンゲリオン」全26話 一挙放送|cat.news",
- "image": null,
+ "search": "Niconico Live ニコニコ生放送 ニコ生 新世紀福音戰士 新世紀エヴァンゲリオン 全26話 一挙放送 marathon 2015-12-31 lv244618115 Blu-ray BOX DISC9 DVD BOX DISC8 修正碟交換 EVANGELION STORE TOKYO-01 池袋P’PARCO King Records |cat.news",
+ "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e78099d00f10e88d2e52c0c942a65376.webp",
  "link": "https://www.eva-info.jp/1410",
  "source": "EVA INFO JP",
  "i18n": {
@@ -30,54 +38,97 @@
    "18 déc. 2015"
   ],
   "t": [
-   "12月31日Niconico直播《新世紀福音戰士》全26話一舉播映",
-   "12月31日Niconico直播《新世紀福音戰士》全26話一舉播映",
-   "12月31日Niconico直播《新世纪福音战士》全26话一举播映",
-   "All 26 Episodes Streamed on Niconico Live 31 December",
-   "12月31日ニコ生で「新世紀エヴァンゲリオン」全26話一挙放送",
-   "12월 31일 니코생에서 '신세기 에반게리온' 전 26화 일거 방송",
-   "Los 26 episodios en Niconico Live el 31 de diciembre",
-   "Les 26 épisodes sur Niconico Live le 31 décembre"
+   "12 月 31 日 Niconico Live 一舉播映《新世紀福音戰士》全 26 話，池袋店年末更換錯誤碟片",
+   "12 月 31 日 Niconico Live 一舉播映《新世紀福音戰士》全 26 話，池袋店年末更換錯誤碟片",
+   "12 月 31 日 Niconico Live 一举播映《新世纪福音战士》全 26 话，池袋店年末更换错误碟片",
+   "All 26 Episodes of Neon Genesis Evangelion Streamed on Niconico Live on 31 December, Faulty Discs Exchanged at Ikebukuro at Year-End",
+   "12月31日ニコ生で「新世紀エヴァンゲリオン」全26話一挙放送、池袋店で年末に誤りディスク交換",
+   "12월 31일 니코니코 생방송에서 《신세기 에반게리온》 전 26화 일거 방송, 이케부쿠로점에서 연말 오류 디스크 교환",
+   "Los 26 episodios de Neon Genesis Evangelion en Niconico Live el 31 de diciembre, cambio de discos defectuosos en Ikebukuro a fin de año",
+   "Les 26 épisodes de Neon Genesis Evangelion sur Niconico Live le 31 décembre, échange des disques défectueux à Ikebukuro en fin d’année"
   ],
   "short": [
-   "12月31日中午起Niconico直播全26話；藍光及DVD BOX錯誤碟片年末於池袋店更換。",
-   "12月31日中午起Niconico直播全26話；藍光同DVD BOX錯誤碟片年末於池袋店更換。",
-   "12月31日中午起Niconico直播全26话；蓝光及DVD BOX错误碟片年末在池袋店更换。",
-   "All 26 episodes streamed from noon 31 Dec; faulty Blu-ray/DVD discs exchanged at Ikebukuro.",
-   "12月31日正午から全26話一挙放送。Blu-ray・DVD BOX誤りディスクは年末池袋店で交換。",
-   "12월 31일 정오부터 전 26화 일거 방송. Blu-ray·DVD BOX 오류 디스크는 연말 이케부쿠로점에서 교환.",
-   "Los 26 episodios desde el mediodía del 31 dic; discos defectuosos cambiados en Ikebukuro.",
-   "Les 26 épisodes dès midi le 31 déc. ; disques défectueux échangés à Ikebukuro."
+   "2015 年 12 月 31 日（星期四）正午 12:00 起，Niconico Live 一舉播映《新世紀福音戰士》全 26 話；同公告交代 Blu-ray BOX DISC 9 及 DVD BOX DISC 8 錯誤碟片於 12 月 29 至 31 日在池袋 EVANGELION STORE TOKYO-01 現場更換。",
+   "2015 年 12 月 31 日（星期四）正午 12:00 起，Niconico Live 一舉播映《新世紀福音戰士》全 26 話；同公告交代 Blu-ray BOX DISC 9 及 DVD BOX DISC 8 錯誤碟片於 12 月 29 至 31 日在池袋 EVANGELION STORE TOKYO-01 現場更換。",
+   "2015 年 12 月 31 日（星期四）正午 12:00 起，Niconico Live 一举播映《新世纪福音战士》全 26 话；同公告交代 Blu-ray BOX DISC 9 及 DVD BOX DISC 8 错误碟片于 12 月 29 至 31 日在池袋 EVANGELION STORE TOKYO-01 现场更换。",
+   "From 12:00 noon on Thursday 31 December 2015, Niconico Live streamed all 26 episodes of Neon Genesis Evangelion in one marathon; the same announcement set out in-store exchange of the faulty Blu-ray BOX DISC 9 and DVD BOX DISC 8 at EVANGELION STORE TOKYO-01, Ikebukuro, on 29–31 December.",
+   "2015年12月31日（木）正午12:00から、ニコニコ生放送で「新世紀エヴァンゲリオン」全26話が一挙放送された。同じ発表では、Blu-ray BOX DISC 9とDVD BOX DISC 8の誤りディスクを12月29日から31日に池袋EVANGELION STORE TOKYO-01で交換する対応も案内された。",
+   "2015년 12월 31일(목) 정오 12:00부터 니코니코 생방송에서 《신세기 에반게리온》 전 26화가 일거 방송되었다. 같은 발표에서는 Blu-ray BOX DISC 9와 DVD BOX DISC 8 오류 디스크를 12월 29일부터 31일까지 이케부쿠로 EVANGELION STORE TOKYO-01에서 교환하는 대응도 안내되었다.",
+   "Desde las 12:00 del jueves 31 de diciembre de 2015, Niconico Live emitió los 26 episodios de Neon Genesis Evangelion en maratón; el mismo anuncio detalló el cambio en tienda de los discos defectuosos Blu-ray BOX DISC 9 y DVD BOX DISC 8 en EVANGELION STORE TOKYO-01, Ikebukuro, del 29 al 31 de diciembre.",
+   "À partir de midi le jeudi 31 décembre 2015, Niconico Live a diffusé les 26 épisodes de Neon Genesis Evangelion en marathon ; la même annonce précisait l’échange en boutique des disques défectueux Blu-ray BOX DISC 9 et DVD BOX DISC 8 à l’EVANGELION STORE TOKYO-01 d’Ikebukuro, du 29 au 31 décembre."
   ],
   "full": [
-   "<h4>概要</h4><p>12月31日中午起Niconico直播全26話；藍光及DVD BOX錯誤碟片年末於池袋店更換。</p><h4>詳情</h4><p>以「恭喜」留言迎接年末年初。另就8月26日藍光BOX DISC9及電視版DVD BOX DISC8影像錯誤致歉，12月29至31日可於池袋EVA STORE現場更換修正碟，須只帶碟片。</p>",
-   "<h4>概要</h4><p>12月31日中午起Niconico直播全26話；藍光同DVD BOX錯誤碟片年末於池袋店更換。</p><h4>詳情</h4><p>以「恭喜」留言迎接年末年初。另就8月26日藍光BOX DISC9同電視版DVD BOX DISC8影像錯誤致歉，12月29至31日可於池袋EVA STORE現場更換修正碟，須只帶碟片。</p>",
-   "<h4>概要</h4><p>12月31日中午起Niconico直播全26话；蓝光及DVD BOX错误碟片年末在池袋店更换。</p><h4>详情</h4><p>以“恭喜”留言迎接年末年初。另就8月26日蓝光BOX DISC9及TV版DVD BOX DISC8影像错误致歉，12月29至31日可在池袋EVA STORE现场更换修正碟，须只带碟片。</p>",
-   "<h4>Overview</h4><p>All 26 episodes streamed from noon 31 Dec; faulty Blu-ray/DVD discs exchanged at Ikebukuro.</p><h4>Details</h4><p>Fill the year-end with 'congratulations' comments. Apologies for errors on Blu-ray Box Disc 9 and TV DVD Box Disc 8 (26 Aug); corrected discs exchanged 29–31 Dec at Ikebukuro Eva Store, disc only.</p>",
-   "<h4>概要</h4><p>12月31日正午から全26話一挙放送。Blu-ray・DVD BOX誤りディスクは年末池袋店で交換。</p><h4>詳細</h4><p>「おめでとう」コメントで年末年始を埋める企画。8月26日発売Blu-ray BOX DISC9とTV放映版DVD BOX DISC8の映像誤りを謝罪し、12月29～31日に池袋エヴァストアで修正ディスクと交換、ディスクのみ持参。</p>",
-   "<h4>개요</h4><p>12월 31일 정오부터 전 26화 일거 방송. Blu-ray·DVD BOX 오류 디스크는 연말 이케부쿠로점에서 교환.</p><h4>상세</h4><p>'축하합니다' 댓글로 연말연시를 채우는 기획. 8월 26일 발매 Blu-ray BOX DISC9와 TV 방영판 DVD BOX DISC8 영상 오류를 사과하고 12월 29~31일 이케부쿠로 에바 스토어에서 수정 디스크로 교환, 디스크만 지참.</p>",
-   "<h4>Resumen</h4><p>Los 26 episodios desde el mediodía del 31 dic; discos defectuosos cambiados en Ikebukuro.</p><h4>Detalles</h4><p>Llenar fin de año de comentarios «felicidades». Disculpas por errores en Blu-ray Box Disc 9 y DVD Box Disc 8 (26 ago); cambio 29–31 dic en Eva Store Ikebukuro, solo el disco.</p>",
-   "<h4>Aperçu</h4><p>Les 26 épisodes dès midi le 31 déc. ; disques défectueux échangés à Ikebukuro.</p><h4>Détails</h4><p>Remplir la fin d'année de « félicitations ». Excuses pour erreurs Blu-ray Box Disc 9 et DVD Box Disc 8 (26 août) ; échange 29–31 déc. à Eva Store Ikebukuro, disque seul.</p>"
+   "<h4>概要</h4><p>EVA INFO JP 於 2015 年 12 月 18 日（星期五）公布：2015 年 12 月 31 日（星期四）正午 12:00 起，Niconico Live（ニコニコ生放送，ニコ生）一舉播映《新世紀福音戰士》全 26 話，節目名為「ニコニコアニメスペシャル『新世紀エヴァンゲリオン』全26話 一挙放送」，並邀請觀眾以「おめでとう」（恭喜）留言填滿一年之終與始。節目頁：<a href=\"https://live.nicovideo.jp/watch/lv244618115\">Niconico Live 節目頁</a>。</p><h4>詳情</h4><p>同公告附「道歉與通知」：2015 年 8 月 26 日發售的《新世紀福音戰士》Blu-ray BOX 內 DISC 9，及《新世紀福音戰士》電視放映版 DVD BOX 內 DISC 8，所收錄影像的一部分有錯誤，官方致歉並持續以母帶修正後的碟片交換，詳情原引導至 Starchild 專頁確認。</p><p>年末池袋店交換：2015 年最後三日，即 12 月 29、30、31 日，於東京池袋 P’PARCO 內「EVANGELION STORE TOKYO-01」進行碟片交換，帶碟到店即可即場換領母帶修正後的碟片。店舖開放時間 29、30 日 11:00–21:00，31 日 11:00–18:00。必須只帶交換對象的碟片，不接受整盒交換；官方預備充足數量，但達交換數量上限時可能結束現場交換。帶來的碟片不能帶回，由營運方回收。2016 年亦可經 King Records 電話中心交換。官方同時表示正規碟片商品已在售，帶來前務必確認錯誤位置；如誤帶，交通費等不予補償。</p><h4>相關資訊</h4><p>官方公布：<a href=\"https://www.eva-info.jp/1410\">EVA INFO JP</a>。</p>",
+   "<h4>概要</h4><p>EVA INFO JP 於 2015 年 12 月 18 日（星期五）公布：2015 年 12 月 31 日（星期四）正午 12:00 起，Niconico Live（ニコニコ生放送，ニコ生）一舉播映《新世紀福音戰士》全 26 話，節目名為「ニコニコアニメスペシャル『新世紀エヴァンゲリオン』全26話 一挙放送」，並邀請觀眾以「おめでとう」（恭喜）留言填滿一年之終與始。節目頁：<a href=\"https://live.nicovideo.jp/watch/lv244618115\">Niconico Live 節目頁</a>。</p><h4>詳情</h4><p>同公告附「道歉與通知」：2015 年 8 月 26 日發售的《新世紀福音戰士》Blu-ray BOX 內 DISC 9，及《新世紀福音戰士》電視放映版 DVD BOX 內 DISC 8，所收錄影像的一部分有錯誤，官方致歉並持續以母帶修正後的碟片交換，詳情原引導至 Starchild 專頁確認。</p><p>年末池袋店交換：2015 年最後三日，即 12 月 29、30、31 日，於東京池袋 P’PARCO 內「EVANGELION STORE TOKYO-01」進行碟片交換，帶碟到店即可即場換領母帶修正後的碟片。店舖開放時間 29、30 日 11:00–21:00，31 日 11:00–18:00。必須只帶交換對象的碟片，不接受整盒交換；官方預備充足數量，但達交換數量上限時可能結束現場交換。帶來的碟片不能帶回，由營運方回收。2016 年亦可經 King Records 電話中心交換。官方同時表示正規碟片商品已在售，帶來前務必確認錯誤位置；如誤帶，交通費等不予補償。</p><h4>相關資訊</h4><p>官方公布：<a href=\"https://www.eva-info.jp/1410\">EVA INFO JP</a>。</p>",
+   "<h4>概要</h4><p>EVA INFO JP 于 2015 年 12 月 18 日（星期五）公布：2015 年 12 月 31 日（星期四）正午 12:00 起，Niconico Live（ニコニコ生放送，ニコ生）一举播映《新世纪福音战士》全 26 话，节目名为“ニコニコアニメスペシャル『新世纪エヴァンゲリオン』全26话 一挙放送”，并邀请观众以“おめでとう”（恭喜）留言填满一年之终与始。节目页：<a href=\"https://live.nicovideo.jp/watch/lv244618115\">Niconico Live 节目页</a>。</p><h4>详情</h4><p>同公告附“道歉与通知”：2015 年 8 月 26 日发售的《新世纪福音战士》Blu-ray BOX 内 DISC 9，及《新世纪福音战士》电视放映版 DVD BOX 内 DISC 8，所收录影像的一部分有错误，官方致歉并持续以母带修正后的碟片交换，详情原引导至 Starchild 专页确认。</p><p>年末池袋店交换：2015 年最后三日，即 12 月 29、30、31 日，于东京池袋 P’PARCO 内“EVANGELION STORE TOKYO-01”进行碟片交换，带碟到店即可即场兑换母带修正后的碟片。店铺开放时间 29、30 日 11:00–21:00，31 日 11:00–18:00。必须只带交换对象的碟片，不接受整盒交换；官方预备充足数量，但达交换数量上限时可能结束现场交换。带来的碟片不能带回，由营运方回收。2016 年亦可经 King Records 电话中心交换。官方同时表示正规碟片商品已在售，带来前务必确认错误位置；如误带，交通费等不予补偿。</p><h4>相关信息</h4><p>官方公布：<a href=\"https://www.eva-info.jp/1410\">EVA INFO JP</a>。</p>",
+   "<h4>Overview</h4><p>EVA INFO JP announced on Friday 18 December 2015 that from 12:00 noon on Thursday 31 December 2015, Niconico Live (ニコニコ生放送) would stream all 26 episodes of Neon Genesis Evangelion in one marathon, billed as “ニコニコアニメスペシャル『新世紀エヴァンゲリオン』全26話 一挙放送”, inviting viewers to fill the turn of the year with “おめでとう” (congratulations) comments. Programme page: <a href=\"https://live.nicovideo.jp/watch/lv244618115\">Niconico Live programme page</a>.</p><h4>Details</h4><p>The same announcement carried an apology and notice: part of the footage on DISC 9 of the Neon Genesis Evangelion Blu-ray BOX and DISC 8 of the TV-version DVD BOX, both released on 26 August 2015, was erroneous; the organisers apologised and continued exchanging them for master-corrected discs, directing readers to the Starchild page for details.</p><p>Year-end Ikebukuro exchange: on the last three days of 2015, 29, 30 and 31 December, discs were exchanged at EVANGELION STORE TOKYO-01 inside Ikebukuro P’PARCO, Tokyo; bringing the disc to the store exchanged it on the spot for a master-corrected disc. Store hours were 11:00–21:00 on 29 and 30 December and 11:00–18:00 on 31 December. Only the target disc itself was to be brought; whole-box exchange was not offered. Ample stock was planned, but in-store exchange could end once the exchange limit was reached. Brought-in discs could not be taken back and were collected by the organisers. Exchange through the King Records telephone centre also continued in 2016. Correct-disc products were already on sale, so customers were asked to confirm the faulty passage before bringing a disc; travel costs would not be reimbursed for a mistaken disc.</p><h4>Related information</h4><p>Official announcement: <a href=\"https://www.eva-info.jp/1410\">EVA INFO JP</a>.</p>",
+   "<h4>概要</h4><p>EVA INFO JPは2015年12月18日（金）、2015年12月31日（木）正午12:00からニコニコ生放送で「新世紀エヴァンゲリオン」全26話の一挙放送を行うと発表した。番組名は「ニコニコアニメスペシャル『新世紀エヴァンゲリオン』全26話 一挙放送」で、1年の終わりと始まりを「おめでとう」のコメントで埋めつくすよう呼びかけた。番組ページ：<a href=\"https://live.nicovideo.jp/watch/lv244618115\">ニコニコ生放送番組ページ</a>。</p><h4>詳細</h4><p>同じ発表には「お詫びとご案内」も掲載された。2015年8月26日に発売された「新世紀エヴァンゲリオンBlu-ray BOX」内のDISC 9及び「新世紀エヴァンゲリオン TV放映版 DVD BOX」内のDISC 8に収録された映像の一部に誤りがあり、主催側は謝罪してマスター修正後のディスクとの交換を続け、詳細はStarchildのページで確認するよう案内した。</p><p>年末の池袋店交換：2015年最後の3日間、12月29、30、31日に東京・池袋P’PARCO内「EVANGELION STORE TOKYO-01」でディスク交換が行われ、ディスクを店頭に持ち込むとその場でマスター修正後のディスクと交換できた。ストアオープン時間は29、30日が11:00～21:00、31日が11:00～18:00。交換対象のディスクのみを持参することとされ、BOXごとの交換は行われなかった。充分な数が用意される予定だったが、交換数量の限界に達した場合は現地交換が終了する場合もあった。持ち込んだディスクは持ち帰れず、運営側で回収された。2016年もキングレコードのテレフォンセンターでの交換が続けられた。正規ディスク入りの商品も販売されていたため、持ち込む前に誤りの該当箇所を確認するよう求められ、間違えて持ち込んだ場合の交通費などは補てんされなかった。</p><h4>関連情報</h4><p>公式発表：<a href=\"https://www.eva-info.jp/1410\">EVA INFO JP</a>。</p>",
+   "<h4>개요</h4><p>EVA INFO JP는 2015년 12월 18일(금), 2015년 12월 31일(목) 정오 12:00부터 니코니코 생방송에서 《신세기 에반게리온》 전 26화를 일거 방송한다고 발표했다. 프로그램명은 「ニコニコアニメスペシャル『新世紀エヴァンゲリオン』全26話 一挙放送」이며, 한 해의 끝과 시작을 「おめでとう」(축하) 댓글로 채우자고 초대했다. 프로그램 페이지: <a href=\"https://live.nicovideo.jp/watch/lv244618115\">니코니코 생방송 프로그램 페이지</a>.</p><h4>상세</h4><p>같은 발표에는 사과와 안내도 실렸다. 2015년 8월 26일 발매된 《신세기 에반게리온》 Blu-ray BOX의 DISC 9와 TV 방영판 DVD BOX의 DISC 8에 수록된 영상 일부에 오류가 있어 주최 측은 사과하고 마스터 수정 후 디스크로 교환을 계속했으며, 자세한 내용은 Starchild 페이지에서 확인하도록 안내했다.</p><p>연말 이케부쿠로점 교환: 2015년 마지막 3일인 12월 29, 30, 31일에 도쿄 이케부쿠로 P’PARCO 안 「EVANGELION STORE TOKYO-01」에서 디스크 교환이 이루어졌고, 디스크를 매장에 가져가면 그 자리에서 마스터 수정 후 디스크로 교환할 수 있었다. 매장 영업 시간은 29, 30일 11:00~21:00, 31일 11:00~18:00였다. 교환 대상 디스크만 가져와야 했고 박스 단위 교환은 하지 않았다. 충분한 수량이 준비될 예정이었으나 교환 수량 한계에 도달하면 현장 교환이 종료될 수 있었다. 가져온 디스크는 돌려받을 수 없고 운영 측이 회수했다. 2016년에도 King Records 전화 센터를 통한 교환이 계속되었다. 정상 디스크 상품도 판매 중이었으므로 가져오기 전에 오류 해당 부분을 확인할 것을 요청했고, 잘못 가져온 경우 교통비 등은 보상되지 않았다.</p><h4>관련 정보</h4><p>공식 발표: <a href=\"https://www.eva-info.jp/1410\">EVA INFO JP</a>.</p>",
+   "<h4>Resumen</h4><p>EVA INFO JP anunció el viernes 18 de diciembre de 2015 que desde las 12:00 del jueves 31 de diciembre de 2015, Niconico Live (ニコニコ生放送) emitiría los 26 episodios de Neon Genesis Evangelion en maratón, con el título «ニコニコアニメスペシャル『新世紀エヴァンゲリオン』全26話 一挙放送», invitando a llenar el cambio de año con comentarios «おめでとう» (felicidades). Página del programa: <a href=\"https://live.nicovideo.jp/watch/lv244618115\">página del programa en Niconico Live</a>.</p><h4>Detalles</h4><p>El mismo anuncio incluía una disculpa y aviso: parte del metraje del DISC 9 del Blu-ray BOX de Neon Genesis Evangelion y del DISC 8 del DVD BOX versión TV, ambos lanzados el 26 de agosto de 2015, era erróneo; la organización se disculpó y siguió cambiándolos por discos corregidos desde el máster, remitiendo a la página de Starchild para más detalles.</p><p>Cambio de fin de año en Ikebukuro: los tres últimos días de 2015, 29, 30 y 31 de diciembre, los discos se cambiaron en EVANGELION STORE TOKYO-01, dentro de Ikebukuro P’PARCO, Tokio; llevando el disco a la tienda se cambiaba en el acto por un disco corregido. El horario fue 11:00–21:00 el 29 y 30 de diciembre y 11:00–18:00 el 31. Solo debía llevarse el disco afectado; no se ofrecía cambio de la caja completa. Se preveía stock suficiente, pero el cambio en tienda podía terminar al alcanzar el límite. Los discos entregados no se devolvían y los recogía la organización. El cambio mediante el centro telefónico de King Records también continuó en 2016. Ya se vendían productos con discos correctos, por lo que se pedía confirmar el pasaje defectuoso antes de llevar un disco; no se reembolsaban gastos de viaje por un disco equivocado.</p><h4>Información relacionada</h4><p>Anuncio oficial: <a href=\"https://www.eva-info.jp/1410\">EVA INFO JP</a>.</p>",
+   "<h4>Aperçu</h4><p>EVA INFO JP a annoncé le vendredi 18 décembre 2015 qu’à partir de midi le jeudi 31 décembre 2015, Niconico Live (ニコニコ生放送) diffuserait les 26 épisodes de Neon Genesis Evangelion en marathon, sous le titre « ニコニコアニメスペシャル『新世紀エヴァンゲリオン』全26話 一挙放送 », en invitant les spectateurs à remplir le passage de l’année de commentaires « おめでとう » (félicitations). Page du programme : <a href=\"https://live.nicovideo.jp/watch/lv244618115\">page du programme Niconico Live</a>.</p><h4>Détails</h4><p>La même annonce comportait des excuses et un avis : une partie des images du DISC 9 du Blu-ray BOX Neon Genesis Evangelion et du DISC 8 du DVD BOX version TV, tous deux sortis le 26 août 2015, était erronée ; les organisateurs se sont excusés et ont poursuivi l’échange contre des disques corrigés depuis le master, en renvoyant à la page Starchild pour les détails.</p><p>Échange de fin d’année à Ikebukuro : les trois derniers jours de 2015, les 29, 30 et 31 décembre, les disques ont été échangés à l’EVANGELION STORE TOKYO-01, dans l’Ikebukuro P’PARCO à Tokyo ; apporter le disque en boutique l’échangeait sur place contre un disque corrigé. Horaires : 11:00–21:00 les 29 et 30 décembre, 11:00–18:00 le 31. Seul le disque concerné devait être apporté ; l’échange du coffret entier n’était pas proposé. Un stock suffisant était prévu, mais l’échange en boutique pouvait cesser une fois la limite atteinte. Les disques apportés n’étaient pas rendus et étaient récupérés par les organisateurs. L’échange via le centre téléphonique King Records s’est aussi poursuivi en 2016. Des produits avec disques corrects étaient déjà en vente, il fallait donc vérifier le passage défectueux avant d’apporter un disque ; les frais de transport n’étaient pas remboursés en cas d’erreur.</p><h4>Informations liées</h4><p>Annonce officielle : <a href=\"https://www.eva-info.jp/1410\">EVA INFO JP</a>.</p>"
   ],
   "d": [
-   "12月31日中午起Niconico直播全26話；藍光及DVD BOX錯誤碟片年末於池袋店更換。",
-   "12月31日中午起Niconico直播全26話；藍光同DVD BOX錯誤碟片年末於池袋店更換。",
-   "12月31日中午起Niconico直播全26话；蓝光及DVD BOX错误碟片年末在池袋店更换。",
-   "All 26 episodes streamed from noon 31 Dec; faulty Blu-ray/DVD discs exchanged at Ikebukuro.",
-   "12月31日正午から全26話一挙放送。Blu-ray・DVD BOX誤りディスクは年末池袋店で交換。",
-   "12월 31일 정오부터 전 26화 일거 방송. Blu-ray·DVD BOX 오류 디스크는 연말 이케부쿠로점에서 교환.",
-   "Los 26 episodios desde el mediodía del 31 dic; discos defectuosos cambiados en Ikebukuro.",
-   "Les 26 épisodes dès midi le 31 déc. ; disques défectueux échangés à Ikebukuro."
+   "2015 年 12 月 31 日（星期四）正午 12:00 起，Niconico Live 一舉播映《新世紀福音戰士》全 26 話；同公告交代 Blu-ray BOX DISC 9 及 DVD BOX DISC 8 錯誤碟片於 12 月 29 至 31 日在池袋 EVANGELION STORE TOKYO-01 現場更換。",
+   "2015 年 12 月 31 日（星期四）正午 12:00 起，Niconico Live 一舉播映《新世紀福音戰士》全 26 話；同公告交代 Blu-ray BOX DISC 9 及 DVD BOX DISC 8 錯誤碟片於 12 月 29 至 31 日在池袋 EVANGELION STORE TOKYO-01 現場更換。",
+   "2015 年 12 月 31 日（星期四）正午 12:00 起，Niconico Live 一举播映《新世纪福音战士》全 26 话；同公告交代 Blu-ray BOX DISC 9 及 DVD BOX DISC 8 错误碟片于 12 月 29 至 31 日在池袋 EVANGELION STORE TOKYO-01 现场更换。",
+   "From 12:00 noon on Thursday 31 December 2015, Niconico Live streamed all 26 episodes of Neon Genesis Evangelion in one marathon; the same announcement set out in-store exchange of the faulty Blu-ray BOX DISC 9 and DVD BOX DISC 8 at EVANGELION STORE TOKYO-01, Ikebukuro, on 29–31 December.",
+   "2015年12月31日（木）正午12:00から、ニコニコ生放送で「新世紀エヴァンゲリオン」全26話が一挙放送された。同じ発表では、Blu-ray BOX DISC 9とDVD BOX DISC 8の誤りディスクを12月29日から31日に池袋EVANGELION STORE TOKYO-01で交換する対応も案内された。",
+   "2015년 12월 31일(목) 정오 12:00부터 니코니코 생방송에서 《신세기 에반게리온》 전 26화가 일거 방송되었다. 같은 발표에서는 Blu-ray BOX DISC 9와 DVD BOX DISC 8 오류 디스크를 12월 29일부터 31일까지 이케부쿠로 EVANGELION STORE TOKYO-01에서 교환하는 대응도 안내되었다.",
+   "Desde las 12:00 del jueves 31 de diciembre de 2015, Niconico Live emitió los 26 episodios de Neon Genesis Evangelion en maratón; el mismo anuncio detalló el cambio en tienda de los discos defectuosos Blu-ray BOX DISC 9 y DVD BOX DISC 8 en EVANGELION STORE TOKYO-01, Ikebukuro, del 29 al 31 de diciembre.",
+   "À partir de midi le jeudi 31 décembre 2015, Niconico Live a diffusé les 26 épisodes de Neon Genesis Evangelion en marathon ; la même annonce précisait l’échange en boutique des disques défectueux Blu-ray BOX DISC 9 et DVD BOX DISC 8 à l’EVANGELION STORE TOKYO-01 d’Ikebukuro, du 29 au 31 décembre."
   ],
   "p1": [
-   "日期／期間：2015-12-18",
-   "日期／期間：2015-12-18",
-   "日期／期间：2015-12-18",
-   "Date / Period: 2015-12-18",
-   "日付・期間：2015-12-18",
-   "날짜·기간：2015-12-18",
-   "Fecha / periodo: 2015-12-18",
-   "Date / période: 2015-12-18"
+   "播映：2015 年 12 月 31 日 12:00 起全 26 話",
+   "播映：2015 年 12 月 31 日 12:00 起全 26 話",
+   "播映：2015 年 12 月 31 日 12:00 起全 26 话",
+   "Stream: all 26 episodes from 12:00, 31 Dec 2015",
+   "放送：2015年12月31日12:00から全26話",
+   "방송: 2015년 12월 31일 12:00부터 전 26화",
+   "Emisión: 26 episodios desde las 12:00 del 31 dic 2015",
+   "Diffusion : 26 épisodes dès midi le 31 déc. 2015"
+  ],
+  "p2": [
+   "碟片交換：12 月 29–31 日池袋店，31 日至 18:00",
+   "碟片交換：12 月 29–31 日池袋店，31 日至 18:00",
+   "碟片交换：12 月 29–31 日池袋店，31 日至 18:00",
+   "Disc exchange: 29–31 Dec Ikebukuro, until 18:00 on 31st",
+   "ディスク交換：12月29～31日池袋店、31日は18:00まで",
+   "디스크 교환: 12월 29~31일 이케부쿠로점, 31일은 18:00까지",
+   "Cambio de discos: 29–31 dic Ikebukuro, hasta 18:00 el 31",
+   "Échange de disques : 29–31 déc. Ikebukuro, jusqu’à 18:00 le 31"
+  ],
+  "alt": [
+   "Niconico Live 全 26 話一舉播映主圖：真嗣抱着麗與初號機",
+   "Niconico Live 全 26 話一舉播映主圖：真嗣抱着麗與初號機",
+   "Niconico Live 全 26 话一举播映主图：真嗣抱着丽与初号机",
+   "Niconico Live all-26-episode marathon key image: Shinji holding Rei with Unit-01",
+   "ニコ生全26話一挙放送主画像：レイを抱えるシンジと初号機",
+   "니코니코 생방송 전 26화 일거 방송 대표 이미지: 레이를 안은 신지와 초호기",
+   "Imagen principal del maratón Niconico Live de 26 episodios: Shinji sosteniendo a Rei con la Unidad-01",
+   "Image principale du marathon Niconico Live des 26 épisodes : Shinji tenant Rei avec l’Unité-01"
+  ],
+  "gal1": [
+   "電視版劇照三格：初號機、真嗣與麗",
+   "電視版劇照三格：初號機、真嗣與麗",
+   "电视版剧照三格：初号机、真嗣与丽",
+   "Three TV-series stills: Unit-01, Shinji and Rei",
+   "TVシリーズ場面写真3点：初号機、シンジ、レイ",
+   "TV 시리즈 스틸 3컷: 초호기, 신지, 레이",
+   "Tres fotogramas de la serie de TV: Unidad-01, Shinji y Rei",
+   "Trois images de la série TV : Unité-01, Shinji et Rei"
   ]
- }
+ },
+ "images": [
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9adcea4b186751d08b98f53126fddf57.webp",
+   "altKey": "gal1",
+   "alt": "電視版劇照三格：初號機、真嗣與麗"
+  }
+ ],
+ "coverage": {
+  "sourceImages": 2,
+  "detailsChecked": true,
+  "imagesOmitted": "EVA INFO 1410 raw HTML checked 2026-12-30: 2 body images (nico201512.jpg = og:image, nico201512_02.jpg) kept 2/2 in source order; no background-image grid or filename gap; ranking/chrome excluded. Starchild eva-box detail page returned HTTP 404 on 2026-12-30 and is not linked; exchange terms are taken from the EVA INFO announcement text."
+ },
+ "updatedAt": "2026-12-30"
 }
