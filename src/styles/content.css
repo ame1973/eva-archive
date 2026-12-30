@@ -302,6 +302,26 @@ td .pill{margin:2px 4px 2px 0}
 .relatedlinks li{border-top:1px solid var(--line);padding:7px 2px}
 .relatedlinks a{color:var(--ink);text-decoration:none}
 .relatedlinks a:hover{color:var(--acc)}
+/* News<->collab cross-link jump cards: full-width card, green
+   left edge and arrow, red cut-corner label — deliberately unlike
+   the orange/amber source buttons (.offbtn, external, ↗). */
+.xlinks{display:grid;gap:10px;margin:16px 0}
+.xlink{display:flex;gap:12px;align-items:center;min-height:44px;padding:12px;
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc2);
+  clip-path:var(--cut);color:var(--ink);text-decoration:none}
+.xlink:hover,.xlink:focus-visible{border-color:var(--acc2)}
+.xlinkthumb{position:relative;flex:0 0 64px;width:64px;height:64px;overflow:hidden;
+  background:#111;clip-path:var(--cut-sm);display:flex;align-items:center;justify-content:center}
+.xlinkthumb::before{content:"";position:absolute;inset:0;background-image:var(--img);
+  background-size:cover;background-position:center;filter:blur(14px) brightness(.55);transform:scale(1.2)}
+.xlinkthumb img{position:relative;z-index:1;max-width:100%;max-height:100%;
+  width:auto;height:auto;object-fit:contain;object-position:center}
+.xlinkmain{display:grid;gap:3px;min-width:0;justify-items:start}
+.xlinktag{margin-bottom:2px}
+.xlinktitle{font-weight:700;font-size:calc(15px*var(--fscale,1));line-height:1.45;overflow-wrap:anywhere}
+.xlinkmeta{font-size:calc(12.5px*var(--fscale,1));color:var(--mut);letter-spacing:.04em}
+.xlinkarrow{margin-left:auto;flex:0 0 auto;font-size:24px;font-weight:700;color:var(--acc2);line-height:1}
+@media(max-width:640px){.xlinkthumb{flex-basis:52px;width:52px;height:52px}.xlink{gap:10px;padding:10px}}
 .offbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 14px;
   background:#000;border:1px solid var(--acc-dim);clip-path:var(--cut-sm);color:var(--amber);
   font-weight:700;font-size:14.5px;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}

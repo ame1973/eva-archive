@@ -5,6 +5,7 @@ import { siteName } from './seo';
 import { detailParent, type DetailItem } from './details/registry';
 import { SIDE_LABELS } from './details/sidebar';
 import { relatedLinksHtml } from './details/related';
+import { insertCrosslinks } from './details/crosslink';
 import { escAttr } from './details/text';
 
 export type { DetailSection } from './config';
@@ -37,14 +38,20 @@ export function detailPageHtml(
   const backLabel = ['people', 'codex', 'glossary', 'games', 'music'].includes(parent)
     ? `<span data-i18n="h.${parent}"></span>`
     : siteName(lang);
-  return localizeHtml(
-    `<section class="view detailview" id="view-${item.section}">` +
+  /* Cross-link cards insert after localisation: collab stage
+     sections exist only once the body string is structured. */
+  return insertCrosslinks(
+    item,
+    localizeHtml(
+      `<section class="view detailview" id="view-${item.section}">` +
       `<div class="wrap">` +
       `<p class="detailback"><a class="offbtn" href="/${parent}/">← ${backLabel}</a></p>` +
       `<div class="detailgrid"><div class="detailcard">${uncroppedCardImages(promoteDetailTitle(item), item.section)}${relatedLinksHtml(item, lang)}</div>` +
       `<aside class="detailside" data-side-lazy="${item.section}" aria-label="${escAttr(pickLang(SIDE_LABELS.related, lang))}"></aside>` +
       `</div>` +
-      `</div></section>`,
+        `</div></section>`,
+      lang,
+    ),
     lang,
   );
 }

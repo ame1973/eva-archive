@@ -468,6 +468,75 @@ for (const lang of LANGS) {
   }
 }
 
+/* News<->collab cross-link jump cards (2026-12-31): manual related
+   pairs render as a distinct card (news: after body, before gallery;
+   collab: at the matching timeline stage's end), generated in both
+   directions, and never repeated in the page-bottom related list. */
+{
+  const newsSlug = slugs.news['evangelion-30th-hong-kong-movie-fest-2026'];
+  const collabSlug = slugs.collab.t276;
+  const newsPage = read(`zh-Hant/news/${newsSlug}/index.html`);
+  const cardAt = newsPage.indexOf('class="xlink"');
+  ok(cardAt >= 0 && newsPage.includes('關聯聯動'), 'news detail renders 關聯聯動 cross-link card');
+  ok(
+    newsPage.includes(`class="xlink" href="/zh-Hant/collab/${collabSlug}/"`),
+    'news cross-link card jumps to the related collab page in-locale',
+  );
+  const galleryAt = newsPage.indexOf('class="newsgallery"');
+  const sourcesAt = newsPage.indexOf('class="offlinks"');
+  ok(
+    cardAt > 0 && (galleryAt < 0 || cardAt < galleryAt) && (sourcesAt < 0 || cardAt < sourcesAt),
+    'news cross-link card sits after the body, before gallery/sources',
+  );
+  const newsRelated = newsPage.match(/class="relatedlinks"[\s\S]*?<\/nav>/)?.[0] ?? '';
+  ok(
+    !newsRelated.includes(`/collab/${collabSlug}/`),
+    'cross-linked collab is not repeated in the news related list',
+  );
+
+  const collabPage = read(`zh-Hant/collab/${collabSlug}/index.html`);
+  ok(
+    collabPage.includes('關聯消息') &&
+      collabPage.includes(`class="xlink" href="/zh-Hant/news/${newsSlug}/"`),
+    'collab detail renders 關聯消息 card back to the news page',
+  );
+  const collabRelated = collabPage.match(/class="relatedlinks"[\s\S]*?<\/nav>/)?.[0] ?? '';
+  ok(
+    !collabRelated.includes(`/news/${newsSlug}/`),
+    'cross-linked news is not repeated in the collab related list',
+  );
+
+  /* Multi-stage timeline: the 2026-11-04 stage of the A.T.FIELD
+     card carries its same-date news card inside that stage section,
+     before the next stage heading. */
+  const stagePage = read(`zh-Hant/collab/${slugs.collab.b5}/index.html`);
+  const stageAt = stagePage.indexOf('>2026-11-04</span>');
+  const stageCardAt = stagePage.indexOf(
+    'class="xlink" href="/zh-Hant/news/',
+    stageAt,
+  );
+  const nextStageAt = stagePage.indexOf('class="cb-stage"', stageAt + 1);
+  ok(
+    stageAt >= 0 && stageCardAt > stageAt &&
+      (nextStageAt < 0 || stageCardAt < nextStageAt),
+    'collab cross-link card sits at its timeline stage end, not the article end',
+  );
+
+  /* No manual cross relation in either direction: no card. */
+  const plainPage = read(
+    `zh-Hant/news/${slugs.news['aaa-wunder-model-20150710']}/index.html`,
+  );
+  ok(!plainPage.includes('class="xlink"'), 'news without cross relation renders no cross-link card');
+
+  /* Labels localise with the page. */
+  const jaPage = read(`ja/news/${newsSlug}/index.html`);
+  ok(
+    jaPage.includes('関連コラボ') &&
+      jaPage.includes(`class="xlink" href="/ja/collab/${collabSlug}/"`),
+    'cross-link card label and href follow the page language',
+  );
+}
+
 /* Every public partner credit is reachable in each locale, including
    co-credits. A directory count must match the actual linked records. */
 {

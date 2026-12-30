@@ -3,6 +3,7 @@ import { type DetailSection } from '../config';
 import { localizedPath, pickLang, type Lang } from '../locale';
 import pageMeta from '../../data/page-meta.json';
 import { archive, detailItems, getDetail, type DetailItem } from './registry';
+import { crossTargets } from './crosslink';
 import { sectionName, SIDE_LABELS } from './sidebar';
 import { escAttr, stripTags } from './text';
 
@@ -111,6 +112,11 @@ function relatedItems(item: DetailItem): DetailItem[] {
   if (cached) return cached;
   const picked: DetailItem[] = [];
   const seen = new Set<string>([key]);
+  /* News<->collab pairs render as cross-link jump cards in the
+     body (lib/details/crosslink.ts); never list them again here. */
+  for (const target of crossTargets(item)) {
+    seen.add(`${target.section}:${target.id}`);
+  }
   const connected = archive.related(item).map((target) => target.section + ':' + target.id);
   for (const entry of [...connected, ...(item.related ?? [])]) {
     const [section, id] = entry.includes(':')
