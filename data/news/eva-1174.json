@@ -1,88 +1,111 @@
 {
- "id": "eva-1174",
- "publishedAt": "2015-10-01",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/1174",
-   "label": "EVA INFO JP",
-   "publishedAt": "2015-10-01"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "海洋堂「福音戰士模型世界2015」10月3日起淡路夢舞台舉行 Kaiyodo Evangelion Figure World 2015 at Awaji Yumebutai from 3 October 海洋堂劇場(第２弾)淡路夢舞台で「海洋堂エヴァンゲリオンフィギュアワールド2015」開催 10/3～|cat.news",
- "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d63f29363ecccda5f9813e03bfcb86e6.webp",
- "link": "https://www.eva-info.jp/1174",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2015 年 10 月 1 日",
-   "2015 年 10 月 1 日",
-   "2015 年 10 月 1 日",
-   "1 Oct 2015",
-   "2015年10月1日",
-   "2015년 10월 1일",
-   "1 oct 2015",
-   "1 oct. 2015"
+  "id": "eva-1174",
+  "publishedAt": "2015-10-01",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2015-10-03",
+    "end": "2015-11-01"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/1174",
+      "label": "EVA INFO JP",
+      "publishedAt": "2015-10-01"
+    }
   ],
-  "t": [
-   "海洋堂「福音戰士模型世界2015」10月3日起淡路夢舞台舉行",
-   "海洋堂「福音戰士模型世界2015」10月3日起淡路夢舞台舉行",
-   "海洋堂“福音战士模型世界2015”10月3日起淡路梦舞台举行",
-   "Kaiyodo Evangelion Figure World 2015 at Awaji Yumebutai from 3 October",
-   "海洋堂エヴァンゲリオンフィギュアワールド2015、10月3日から淡路夢舞台で開催",
-   "카이요도 에반게리온 피규어 월드 2015, 10월 3일부터 아와지 유메부타이 개최",
-   "Kaiyodo Evangelion Figure World 2015 en Awaji Yumebutai desde el 3 de octubre",
-   "Kaiyodo Evangelion Figure World 2015 à Awaji Yumebutai dès le 3 octobre"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "10月3日至11月1日淡路夢舞台展出80件以上海洋堂場景模型及大型綾波麗、初號機模型。",
-   "10月3日至11月1日淡路夢舞台展出80件以上海洋堂場景模型同大型綾波麗、初號機模型。",
-   "10月3日至11月1日淡路梦舞台展出80件以上海洋堂场景模型及大型绫波丽、初号机模型。",
-   "Over 80 Kaiyodo dioramas plus large Rei and Unit-01 figures at Awaji Yumebutai, 3 Oct–1 Nov.",
-   "10月3日～11月1日、淡路夢舞台でジオラマ80作品以上と大型レイ・初号機を展示。",
-   "10월 3일~11월 1일 아와지 유메부타이에서 디오라마 80점 이상과 대형 레이·초호기 전시.",
-   "Más de 80 dioramas de Kaiyodo y figuras grandes de Rei y la Unidad-01, del 3 oct al 1 nov.",
-   "Plus de 80 dioramas Kaiyodo et grandes figurines de Rei et de l'Unité-01, du 3 oct. au 1er nov."
+  "search": "海洋堂 KAIYODO EVANGELION FIGURE WORLD 2015 淡路夢舞台 Awaji Yumebutai 海洋堂劇場 ジオラマ 展望テラス|cat.news",
+  "image": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d63f29363ecccda5f9813e03bfcb86e6.webp",
+  "link": "https://www.eva-info.jp/1174",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2015 年 10 月 1 日",
+      "2015 年 10 月 1 日",
+      "2015 年 10 月 1 日",
+      "1 Oct 2015",
+      "2015年10月1日",
+      "2015년 10월 1일",
+      "1 oct 2015",
+      "1 oct. 2015"
+    ],
+    "t": [
+      "海洋堂「福音戰士模型世界2015」10月3日起淡路夢舞台舉行",
+      "海洋堂「福音戰士模型世界2015」10月3日起淡路夢舞台舉行",
+      "海洋堂「福音战士模型世界2015」10月3日起淡路梦舞台举行",
+      "Kaiyodo Evangelion Figure World 2015 at Awaji Yumebutai from 3 October",
+      "海洋堂エヴァンゲリオンフィギュアワールド2015、10月3日から淡路夢舞台で開催",
+      "카이요도 에반게리온 피규어 월드 2015, 10월 3일부터 아와지 유메부타이 개최",
+      "Kaiyodo Evangelion Figure World 2015 en Awaji Yumebutai desde el 3 de octubre",
+      "Kaiyodo Evangelion Figure World 2015 à Awaji Yumebutai dès le 3 octobre"
+    ],
+    "short": [
+      "2015年10月3日至11月1日，淡路夢舞台展出80件以上海洋堂場景模型及大型綾波麗、初號機模型。",
+      "2015年10月3日至11月1日，淡路夢舞台展出80件以上海洋堂場景模型及大型綾波麗、初號機模型。",
+      "2015年10月3日至11月1日，淡路梦舞台展出80件以上海洋堂场景模型及大型绫波丽、初号机模型。",
+      "Over 80 Kaiyodo dioramas plus large Rei and Unit-01 figures were shown at Awaji Yumebutai from 3 October to 1 November 2015.",
+      "2015年10月3日から11月1日まで淡路夢舞台でジオラマ80作品以上と大型レイ・初号機フィギュアが展示された。",
+      "2015년 10월 3일부터 11월 1일까지 아와지 유메부타이에서 디오라마 80점 이상과 대형 레이·초호기 피규어가 전시됐다.",
+      "Más de 80 dioramas de Kaiyodo y figuras grandes de Rei y la Unidad-01 se expusieron en Awaji Yumebutai del 3 de octubre al 1 de noviembre de 2015.",
+      "Plus de 80 dioramas Kaiyodo et de grandes figurines de Rei et de l'Unité-01 ont été exposés à Awaji Yumebutai du 3 octobre au 1er novembre 2015."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「海洋堂劇場」第2彈「海洋堂福音戰士模型世界2015」於2015年10月3日（星期六）至11月1日（星期日）共30日在淡路夢舞台展望露台2樓舉行，10月1日公布，每日10:00–18:00，入場費500日圓，小學生及以下免費。2015年既是電視版舞台年份，亦是播映20週年。下一站名古屋見<a href=\"/news/eva-1255/\">2015年10月19日記錄</a>。</p><h4>詳情</h4><p>展覽以海洋堂模型與場景模型重現《新世紀福音戰士》世界與名場面，展出80件以上場景模型及大型綾波麗、福音戰士初號機模型。主辦為株式會社夢舞台，後援包括兵庫縣企業廳、兵庫縣淡路縣民局、淡路市及兵庫觀光協會，協力大塚製藥，特別協力海洋堂，企劃協力海洋堂模型博物館黑壁龍遊館。交通：駕車由大阪約60分鐘、神戶約30分鐘，經神戶淡路鳴門自動車道淡路IC下行國道28號線南行4公里；乘電車巴士於JR舞子站或山陽電鐵舞子公園站下車，高速舞子巴士站乘巴士於淡路夢舞台前下車約15分鐘；高速巴士由JR新神戶站約60分鐘、三宮站約45分鐘。</p>",
+      "<h4>概要</h4><p>「海洋堂劇場」第2彈「海洋堂福音戰士模型世界2015」於2015年10月3日（星期六）至11月1日（星期日）共30日在淡路夢舞台展望露台2樓舉行，10月1日公布，每日10:00–18:00，入場費500日圓，小學生及以下免費。2015年既是電視版舞台年份，亦是播映20週年。下一站名古屋見<a href=\"/news/eva-1255/\">2015年10月19日記錄</a>。</p><h4>詳情</h4><p>展覽以海洋堂模型與場景模型重現《新世紀福音戰士》世界與名場面，展出80件以上場景模型及大型綾波麗、福音戰士初號機模型。主辦為株式會社夢舞台，後援包括兵庫縣企業廳、兵庫縣淡路縣民局、淡路市及兵庫觀光協會，協力大塚製藥，特別協力海洋堂，企劃協力海洋堂模型博物館黑壁龍遊館。交通：駕車由大阪約60分鐘、神戶約30分鐘，經神戶淡路鳴門自動車道淡路IC下行國道28號線南行4公里；乘電車巴士於JR舞子站或山陽電鐵舞子公園站下車，高速舞子巴士站乘巴士於淡路夢舞台前下車約15分鐘；高速巴士由JR新神戶站約60分鐘、三宮站約45分鐘。</p>",
+      "<h4>概要</h4><p>「海洋堂剧场」第2弹「海洋堂福音战士模型世界2015」于2015年10月3日（星期六）至11月1日（星期日）共30日在淡路梦舞台展望露台2楼举行，10月1日公布，每日10:00–18:00，入场费500日圆，小学生及以下免费。2015年既是电视版舞台年份，亦是播映20周年。下一站名古屋见<a href=\"/news/eva-1255/\">2015年10月19日记录</a>。</p><h4>详情</h4><p>展览以海洋堂模型与场景模型重现《新世纪福音战士》世界与名场面，展出80件以上场景模型及大型绫波丽、福音战士初号机模型。主办为株式会社梦舞台，后援包括兵库县企业厅、兵库县淡路县民局、淡路市及兵库观光协会，协力大冢制药，特别协力海洋堂，企划协力海洋堂模型博物馆黑壁龙游馆。交通：驾车由大阪约60分钟、神户约30分钟，经神户淡路鸣门自动车道淡路IC下行国道28号线南行4公里；乘电车巴士于JR舞子站或山阳电铁舞子公园站下车，高速舞子巴士站乘巴士于淡路梦舞台前下车约15分钟；高速巴士由JR新神户站约60分钟、三宫站约45分钟。</p>",
+      "<h4>Overview</h4><p>The second 'Kaiyodo Theatre' instalment, 'Kaiyodo Evangelion Figure World 2015', ran for 30 days from Saturday 3 October to Sunday 1 November 2015 on the 2nd floor of the Awaji Yumebutai observation terrace, announced on 1 October, open 10:00–18:00 daily; admission ¥500, free for elementary school pupils and under. 2015 was both the TV series' setting year and its 20th broadcast anniversary. For the next Nagoya stop see the <a href=\"/news/eva-1255/\">19 October 2015 record</a>.</p><h4>Details</h4><p>The exhibition recreated the world and famous scenes of Neon Genesis Evangelion with Kaiyodo figures and dioramas, showing over 80 dioramas plus large Rei Ayanami and Evangelion Unit-01 figures. It was organised by Yumebutai Co., Ltd., supported by the Hyogo Prefectural Enterprise Agency, Hyogo Awaji Prefectural Citizens' Bureau, Awaji City and the Hyogo Tourism Association, with cooperation from Otsuka Pharmaceutical, special cooperation from Kaiyodo, and planning cooperation from Kaiyodo Figure Museum Kurokabe Ryuyukan. Access: by car about 60 minutes from Osaka and 30 minutes from Kobe, leaving the Kobe-Awaji-Naruto Expressway at Awaji IC and heading 4 km south on Route 28; by train and bus, alight at JR Maiko or Sanyo Electric Railway Maiko-koen, then about 15 minutes by bus from Kosoku Maiko bus stop to Awaji Yumebutai-mae; highway bus about 60 minutes from JR Shin-Kobe and about 45 minutes from Sannomiya.</p>",
+      "<h4>概要</h4><p>海洋堂劇場第2弾「海洋堂エヴァンゲリオンフィギュアワールド2015」は2015年10月3日（土）から11月1日（日）までの30日間、淡路夢舞台・展望テラス2階で開催され10月1日に発表された。開催時間は10:00～18:00、入場料500円、小学生以下無料。2015年はTVシリーズの舞台となった年で、TV放映20周年でもあった。次の名古屋会場は<a href=\"/news/eva-1255/\">2015年10月19日の記録</a>を参照。</p><h4>詳細</h4><p>展示は海洋堂のフィギュア・ジオラマで『新世紀エヴァンゲリオン』の世界と名シーンを再現し、ジオラマ80作品以上と大型フィギュア（綾波レイ、エヴァンゲリオン初号機）を展示した。主催は株式会社夢舞台、後援は兵庫県企業庁・兵庫県淡路県民局・淡路市・（公社）ひょうごツーリズム協会、協力は大塚製薬株式会社、特別協力は株式会社海洋堂、企画協力は海洋堂フィギュアミュージアム黒壁龍遊館。交通アクセス：自動車では大阪から約60分・神戸から約30分、神戸淡路鳴門自動車道・淡路ICで下り国道28号線を南に4km。電車・バスではJR舞子駅・山陽電鉄舞子公園駅下車、高速舞子バス停からバスで淡路夢舞台前下車約15分。高速バスではJR新神戸駅から約60分、三宮駅から約45分だった。</p>",
+      "<h4>개요</h4><p>'카이요도 극장' 제2탄 '카이요도 에반게리온 피규어 월드 2015'는 2015년 10월 3일(토)부터 11월 1일(일)까지 30일간 아와지 유메부타이 전망 테라스 2층에서 열렸고 10월 1일 발표됐다. 시간은 10:00~18:00, 입장료 500엔, 초등학생 이하 무료. 2015년은 TV 시리즈의 무대가 된 해이자 TV 방영 20주년이었다. 다음 나고야 회장은 <a href=\"/news/eva-1255/\">2015년 10월 19일 기록</a> 참조.</p><h4>상세</h4><p>전시는 카이요도 피규어·디오라마로 『신세기 에반게리온』 세계와 명장면을 재현해 디오라마 80점 이상과 대형 피규어(아야나미 레이, 에반게리온 초호기)를 전시했다. 주최는 주식회사 유메부타이, 후원은 효고현 기업청·효고현 아와지 현민국·아와지시·효고 관광협회, 협력은 오츠카 제약, 특별 협력은 카이요도, 기획 협력은 카이요도 피규어 뮤지엄 쿠로카베 류유칸. 교통: 차로는 오사카에서 약 60분·고베에서 약 30분, 고베 아와지 나루토 자동차도 아와지 IC에서 내려 국도 28호선을 남쪽으로 4km. 전철·버스로는 JR 마이코역·산요 전철 마이코코엔역 하차, 고속 마이코 버스 정류장에서 버스로 아와지 유메부타이 앞 하차 약 15분. 고속버스로는 JR 신코베역에서 약 60분, 산노미야역에서 약 45분이었다.</p>",
+      "<h4>Resumen</h4><p>La segunda entrega de «Kaiyodo Theatre», «Kaiyodo Evangelion Figure World 2015», se celebró durante 30 días del sábado 3 de octubre al domingo 1 de noviembre de 2015 en la segunda planta de la terraza mirador de Awaji Yumebutai, anunciada el 1 de octubre, de 10:00 a 18:00; entrada 500 yenes, gratis para primaria y menores. 2015 era el año de ambientación de la serie de TV y su 20.º aniversario de emisión. Para la siguiente parada en Nagoya véase el <a href=\"/news/eva-1255/\">registro del 19 de octubre de 2015</a>.</p><h4>Detalles</h4><p>La exposición recreó el mundo y las escenas famosas de Neon Genesis Evangelion con figuras y dioramas de Kaiyodo, mostrando más de 80 dioramas y figuras grandes de Rei Ayanami y la Unidad-01. Organizó Yumebutai Co., Ltd., con apoyo de la Agencia Empresarial de Hyogo, la Oficina Ciudadana de Awaji de Hyogo, la ciudad de Awaji y la Asociación de Turismo de Hyogo, cooperación de Otsuka Pharmaceutical, cooperación especial de Kaiyodo y cooperación de planificación del Museo de Figuras Kaiyodo Kurokabe Ryuyukan. Acceso: en coche unos 60 minutos desde Osaka y 30 desde Kobe, saliendo de la autopista Kobe-Awaji-Naruto en Awaji IC y 4 km al sur por la Ruta 28; en tren y autobús, bajar en JR Maiko o Maiko-koen del ferrocarril Sanyo y unos 15 minutos en autobús desde Kosoku Maiko hasta Awaji Yumebutai-mae; autobús de autopista unos 60 minutos desde JR Shin-Kobe y unos 45 desde Sannomiya.</p>",
+      "<h4>Aperçu</h4><p>Le deuxième volet de « Kaiyodo Theatre », « Kaiyodo Evangelion Figure World 2015 », s'est tenu pendant 30 jours du samedi 3 octobre au dimanche 1er novembre 2015 au 2e étage de la terrasse d'observation d'Awaji Yumebutai, annoncé le 1er octobre, de 10 h à 18 h ; entrée 500 yens, gratuite pour les écoliers et moins. 2015 était l'année du cadre de la série TV et son 20e anniversaire de diffusion. Pour l'étape suivante à Nagoya, voir l'<a href=\"/news/eva-1255/\">enregistrement du 19 octobre 2015</a>.</p><h4>Détails</h4><p>L'exposition recréait le monde et les scènes célèbres de Neon Genesis Evangelion avec des figurines et dioramas Kaiyodo, montrant plus de 80 dioramas et de grandes figurines de Rei Ayanami et de l'Unité-01. Elle était organisée par Yumebutai Co., Ltd., soutenue par l'Agence des entreprises de Hyogo, le Bureau des citoyens d'Awaji de Hyogo, la ville d'Awaji et l'Association de tourisme de Hyogo, avec la coopération d'Otsuka Pharmaceutical, la coopération spéciale de Kaiyodo et la coopération de planification du musée de figurines Kaiyodo Kurokabe Ryuyukan. Accès : en voiture environ 60 minutes d'Osaka et 30 minutes de Kobe, sortie Awaji IC de l'autoroute Kobe-Awaji-Naruto puis 4 km au sud sur la route 28 ; en train et bus, descendre à JR Maiko ou Maiko-koen du chemin de fer Sanyo, puis environ 15 minutes de bus depuis Kosoku Maiko jusqu'à Awaji Yumebutai-mae ; bus autoroutier environ 60 minutes depuis JR Shin-Kobe et environ 45 minutes depuis Sannomiya.</p>"
+    ],
+    "d": [
+      "2015年10月3日至11月1日，淡路夢舞台展出80件以上海洋堂場景模型及大型綾波麗、初號機模型。",
+      "2015年10月3日至11月1日，淡路夢舞台展出80件以上海洋堂場景模型及大型綾波麗、初號機模型。",
+      "2015年10月3日至11月1日，淡路梦舞台展出80件以上海洋堂场景模型及大型绫波丽、初号机模型。",
+      "Over 80 Kaiyodo dioramas plus large Rei and Unit-01 figures were shown at Awaji Yumebutai from 3 October to 1 November 2015.",
+      "2015年10月3日から11月1日まで淡路夢舞台でジオラマ80作品以上と大型レイ・初号機フィギュアが展示された。",
+      "2015년 10월 3일부터 11월 1일까지 아와지 유메부타이에서 디오라마 80점 이상과 대형 레이·초호기 피규어가 전시됐다.",
+      "Más de 80 dioramas de Kaiyodo y figuras grandes de Rei y la Unidad-01 se expusieron en Awaji Yumebutai del 3 de octubre al 1 de noviembre de 2015.",
+      "Plus de 80 dioramas Kaiyodo et de grandes figurines de Rei et de l'Unité-01 ont été exposés à Awaji Yumebutai du 3 octobre au 1er novembre 2015."
+    ],
+    "p1": [
+      "展期30日，每日10:00–18:00，入場費500日圓。",
+      "展期30日，每日10:00–18:00，入場費500日圓。",
+      "展期30日，每日10:00–18:00，入场费500日圆。",
+      "The 30-day show ran 10:00–18:00 daily; admission was ¥500.",
+      "30日間、毎日10:00～18:00開催で入場料は500円だった。",
+      "30일간 매일 10:00~18:00 열렸고 입장료는 500엔이었다.",
+      "La muestra de 30 días abrió de 10:00 a 18:00; la entrada costaba 500 yenes.",
+      "L'exposition de 30 jours ouvrait de 10 h à 18 h ; l'entrée coûtait 500 yens."
+    ],
+    "alt": [
+      "EVANGELION FIGURE WORLD 2015淡路夢舞台海報",
+      "EVANGELION FIGURE WORLD 2015淡路夢舞台海報",
+      "EVANGELION FIGURE WORLD 2015淡路梦舞台海报",
+      "EVANGELION FIGURE WORLD 2015 Awaji Yumebutai poster",
+      "EVANGELION FIGURE WORLD 2015 淡路夢舞台ポスター",
+      "EVANGELION FIGURE WORLD 2015 아와지 유메부타이 포스터",
+      "Cartel de EVANGELION FIGURE WORLD 2015 en Awaji Yumebutai",
+      "Affiche EVANGELION FIGURE WORLD 2015 à Awaji Yumebutai"
+    ]
+  },
+  "images": [],
+  "coverage": {
+    "sourceImages": 1,
+    "detailsChecked": true,
+    "imagesOmitted": "og:image main_20150928a_01.jpg is a crop of body poster sub_20150928a_01.jpg; counted once, full poster kept."
+  },
+  "organizer": {
+    "name": "株式会社 夢舞台"
+  },
+  "releaseAt": null,
+  "related": [
+    "collab:e136",
+    "news:eva-1255"
   ],
-  "full": [
-   "<h4>概要</h4><p>10月3日至11月1日淡路夢舞台展出80件以上海洋堂場景模型及大型綾波麗、初號機模型。</p><h4>詳情</h4><p>展期30日，每日10時至18時，於展望露台2樓舉行，入場費500日圓，小學生以下免費；2015年既是電視版舞台年份，亦是播映20週年。</p><p>海洋堂劇場淡路夢舞台2015年10月3日至11月1日「EVANGELION FIGURE WORLD 2015」，電視放送20周年模型場景再現名場面。圖片一張為海報。</p>",
-   "<h4>概要</h4><p>10月3日至11月1日淡路夢舞台展出80件以上海洋堂場景模型同大型綾波麗、初號機模型。</p><h4>詳情</h4><p>展期30日，每日10點至18點，喺展望露台2樓舉行，入場費500日圓，小學生以下免費；2015年係電視版舞台年份，亦係播映20週年。</p><p>海洋堂劇場淡路夢舞台2015年10月3日至11月1日「EVANGELION FIGURE WORLD 2015」，電視放送20周年模型場景再現名場面。圖片一張為海報。</p>",
-   "<h4>概要</h4><p>10月3日至11月1日淡路梦舞台展出80件以上海洋堂场景模型及大型绫波丽、初号机模型。</p><h4>详情</h4><p>展期30天，每日10时至18时，在展望露台2楼举行，入场费500日元，小学生以下免费；2015年既是TV版舞台年份，也是播映20周年。</p><p>海洋堂剧场淡路梦舞台2015年10月3日至11月1日「EVANGELION FIGURE WORLD 2015」，电视放送20周年模型场景再现名场面。图片一张为海报。</p>",
-   "<h4>Overview</h4><p>Over 80 Kaiyodo dioramas plus large Rei and Unit-01 figures at Awaji Yumebutai, 3 Oct–1 Nov.</p><h4>Details</h4><p>The 30-day show ran 10:00–18:00 on the observation terrace 2F; admission ¥500, free for elementary pupils and under. 2015 was both the TV series' setting year and its 20th broadcast anniversary.</p><p>Kaiyodo Theatre Awaji Yumebutai 3 Oct–1 Nov 2015 Figure World, TV 20th diorama scenes. One image.</p>",
-   "<h4>概要</h4><p>10月3日～11月1日、淡路夢舞台でジオラマ80作品以上と大型レイ・初号機を展示。</p><h4>詳細</h4><p>30日間、10時～18時、展望テラス2階で開催。入場料500円、小学生以下無料。2015年はTVシリーズの舞台の年であり放映20周年。</p><p>海洋堂劇場淡路夢舞台2015年10月3日～11月1日FIGURE WORLD 2015、TV20周年。画像1枚。</p>",
-   "<h4>개요</h4><p>10월 3일~11월 1일 아와지 유메부타이에서 디오라마 80점 이상과 대형 레이·초호기 전시.</p><h4>상세</h4><p>30일간 10시~18시, 전망 테라스 2층. 입장료 500엔, 초등학생 이하 무료. 2015년은 TV판 배경 연도이자 방영 20주년.</p><p>가이요도 극장 아와지 유메부타이 2015년 10월 3일~11월 1일 FIGURE WORLD 2015, TV 20주년. 이미지 1장.</p>",
-   "<h4>Resumen</h4><p>Más de 80 dioramas de Kaiyodo y figuras grandes de Rei y la Unidad-01, del 3 oct al 1 nov.</p><h4>Detalles</h4><p>Muestra de 30 días, 10:00–18:00, terraza mirador 2F; entrada 500 yenes, gratis hasta primaria. 2015 era el año ambientado en la serie y su 20.º aniversario.</p><p>Figure World Awaji oct 2015. Una imagen.</p>",
-   "<h4>Aperçu</h4><p>Plus de 80 dioramas Kaiyodo et grandes figurines de Rei et de l'Unité-01, du 3 oct. au 1er nov.</p><h4>Détails</h4><p>Exposition de 30 jours, 10 h–18 h, terrasse panoramique 2e étage; entrée 500 yens, gratuite jusqu'au primaire. 2015 était l'année du cadre de la série et son 20e anniversaire.</p><p>Figure World Awaji oct. 2015. Une image.</p>"
-  ],
-  "d": [
-   "10月3日至11月1日淡路夢舞台展出80件以上海洋堂場景模型及大型綾波麗、初號機模型。",
-   "10月3日至11月1日淡路夢舞台展出80件以上海洋堂場景模型同大型綾波麗、初號機模型。",
-   "10月3日至11月1日淡路梦舞台展出80件以上海洋堂场景模型及大型绫波丽、初号机模型。",
-   "Over 80 Kaiyodo dioramas plus large Rei and Unit-01 figures at Awaji Yumebutai, 3 Oct–1 Nov.",
-   "10月3日～11月1日、淡路夢舞台でジオラマ80作品以上と大型レイ・初号機を展示。",
-   "10월 3일~11월 1일 아와지 유메부타이에서 디오라마 80점 이상과 대형 레이·초호기 전시.",
-   "Más de 80 dioramas de Kaiyodo y figuras grandes de Rei y la Unidad-01, del 3 oct al 1 nov.",
-   "Plus de 80 dioramas Kaiyodo et grandes figurines de Rei et de l'Unité-01, du 3 oct. au 1er nov."
-  ],
-  "p1": [
-   "日期／期間：2015-10-01",
-   "日期／期間：2015-10-01",
-   "日期／期间：2015-10-01",
-   "Date / Period: 2015-10-01",
-   "日付・期間：2015-10-01",
-   "날짜·기간：2015-10-01",
-   "Fecha / periodo: 2015-10-01",
-   "Date / période: 2015-10-01"
-  ]
- },
- "images": [],
- "coverage": {
-  "sourceImages": 1,
-  "detailsChecked": true
- }
+  "updatedAt": "2026-12-31"
 }

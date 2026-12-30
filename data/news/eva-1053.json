@@ -1,83 +1,107 @@
 {
- "id": "eva-1053",
- "publishedAt": "2015-08-14",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/1053",
-   "label": "EVA INFO JP",
-   "publishedAt": "2015-08-14"
-  }
- ],
- "category": "stream",
- "regions": [
-  "jp"
- ],
- "search": "8 月 18 日凌晨 3 時 48 分日視播「NERV 購買部第 4 汐留出張所」 Nippon TV Airs NERV Purchasing Dept. 4th Shiodome Branch 18 August 8月18日（火）午前3時48分～日テレ「NERV購買部第4汐留出張所」放送！（※関東ローカル）|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/1053",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2015 年 8 月 14 日",
-   "2015 年 8 月 14 日",
-   "2015 年 8 月 14 日",
-   "14 Aug 2015",
-   "2015年8月14日",
-   "2015년 8월 14일",
-   "14 ago 2015",
-   "14 août 2015"
+  "id": "eva-1053",
+  "publishedAt": "2015-08-14",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2015-08-18",
+    "end": "2015-08-18"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/1053",
+      "label": "EVA INFO JP",
+      "publishedAt": "2015-08-14"
+    }
   ],
-  "t": [
-   "8 月 18 日凌晨 3 時 48 分日視播「NERV 購買部第 4 汐留出張所」",
-   "8 月 18 日凌晨 3 時 48 分日視播「NERV 購買部第 4 汐留出張所」",
-   "8 月 18 日凌晨 3 时 48 分日视播“NERV 购买部第 4 汐留出张所”",
-   "Nippon TV Airs NERV Purchasing Dept. 4th Shiodome Branch 18 August",
-   "8月18日午前3時48分～日テレ「NERV購買部第4汐留出張所」放送",
-   "8월 18일 오전 3시 48분 니혼TV 'NERV 구매부 제4 시오도메 출장소' 방송",
-   "Nippon TV emite NERV Purchasing Dept. el 18 de agosto",
-   "Nippon TV diffuse NERV Purchasing Dept. le 18 août"
+  "category": "stream",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "相隔 3 年關東地區播映，首度地上波公開 HD 修復與 DEATH 篇片段。",
-   "相隔 3 年關東地區播映，首度地上波公開 HD 修復同 DEATH 篇片段。",
-   "相隔 3 年关东地区播映，首度地上波公开 HD 修复与 DEATH 篇片段。",
-   "Kanto-only return after 3 years, with HD remaster and Death footage debut.",
-   "3年ぶり関東ローカル放送で、HDリマスターとDEATH編映像を地上波初公開。",
-   "3년 만의 간토 지역 방송, HD 리마스터와 DEATH편 영상 지상파 최초 공개.",
-   "Regreso en Kanto tras 3 años, con HD y Death por primera vez.",
-   "Retour à Kanto après 3 ans, HD et Death en première TV."
+  "search": "NERV 購買部第4汐留出張所 日視 NERV購買部第4汐留出張所 日テレ 関東ローカル HDリマスター DEATH編|cat.news",
+  "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f8b473cc85e634a24ff336d76ec7c129.webp",
+  "link": "https://www.eva-info.jp/1053",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2015年8月14日",
+      "2015年8月14日",
+      "2015年8月14日",
+      "14 Aug 2015",
+      "2015年8月14日",
+      "2015년 8월 14일",
+      "14 ago 2015",
+      "14 août 2015"
+    ],
+    "t": [
+      "8 月 18 日凌晨 3 時 48 分日視播「NERV 購買部第 4 汐留出張所」",
+      "8 月 18 日凌晨 3 時 48 分日視播「NERV 購買部第 4 汐留出張所」",
+      "8 月 18 日凌晨 3 时 48 分日视播「NERV 购买部第 4 汐留出张所」",
+      "Nippon TV Aired NERV Purchasing Dept. 4th Shiodome Branch at 03:48 on 18 August",
+      "8月18日午前3時48分日テレ「NERV購買部第4汐留出張所」放送",
+      "8월 18일 새벽 3시 48분 니혼TV 'NERV 구매부 제4 시오도메 출장소' 방송",
+      "Nippon TV emitió NERV Purchasing Dept. 4th Shiodome Branch a las 03:48 del 18 de agosto",
+      "Nippon TV a diffusé NERV Purchasing Dept. 4th Shiodome Branch à 03 h 48 le 18 août"
+    ],
+    "short": [
+      "相隔 3 年關東地區播映，首度地上波公開 HD 修復與 DEATH 篇片段。",
+      "相隔 3 年關東地區播映，首度地上波公開 HD 修復與 DEATH 篇片段。",
+      "相隔 3 年关东地区播映，首度地上波公开 HD 修复与 DEATH 篇片段。",
+      "Aired in the Kanto region after three years, with first terrestrial HD-remaster and DEATH footage.",
+      "3年ぶりに関東ローカルで放送され、HDリマスター映像とDEATH編映像が地上波初公開された。",
+      "3년 만에 간토 지역에서 방송됐고 HD 리마스터와 DEATH편 영상이 지상파 처음 공개됐다.",
+      "Emisión en Kanto tras tres años, con primer pase terrestre del remaster HD y DEATH.",
+      "Diffusion dans le Kanto après trois ans, première terrestre du remaster HD et de DEATH."
+    ],
+    "full": [
+      "<h4>概要</h4><p>相隔 3 年關東地區播映，首度地上波公開 HD 修復與 DEATH 篇片段。</p><h4>詳情</h4><p>日本電視台「NERV 購買部 第 4 汐留出張所」相隔 3 年，於 2015 年 8 月 18 日（星期二）凌晨 3 時 48 分起在關東地區播映。節目以 NERV 購買部復活特別價介紹 EVA 商品，並在 8 月 26 日《新世紀福音戰士 Blu-ray BOX》發售前，首度在地上波公開《新世紀福音戰士》HD 修復映像及《新世紀福音戰士劇場版 使徒新生 DEATH 篇》部分映像。</p>",
+      "<h4>概要</h4><p>相隔 3 年關東地區播映，首度地上波公開 HD 修復與 DEATH 篇片段。</p><h4>詳情</h4><p>日本電視台「NERV 購買部 第 4 汐留出張所」相隔 3 年，於 2015 年 8 月 18 日（星期二）凌晨 3 時 48 分起在關東地區播映。節目以 NERV 購買部復活特別價介紹 EVA 商品，並在 8 月 26 日《新世紀福音戰士 Blu-ray BOX》發售前，首度在地上波公開《新世紀福音戰士》HD 修復映像及《新世紀福音戰士劇場版 使徒新生 DEATH 篇》部分映像。</p>",
+      "<h4>概要</h4><p>相隔 3 年关东地区播映，首度地上波公开 HD 修复与 DEATH 篇片段。</p><h4>详情</h4><p>日本电视台「NERV 购买部 第 4 汐留出张所」相隔 3 年，于 2015 年 8 月 18 日（星期二）凌晨 3 时 48 分起在关东地区播映。节目以 NERV 购买部复活特别价介绍 EVA 商品，并在 8 月 26 日《新世纪福音战士 Blu-ray BOX》发售前，首度在地上波公开《新世纪福音战士》HD 修复映像及《新世纪福音战士剧场版 使徒新生 DEATH 篇》部分映像。</p>",
+      "<h4>Overview</h4><p>Aired in the Kanto region after three years, with first terrestrial HD-remaster and DEATH footage.</p><h4>Details</h4><p>Nippon TV's 'NERV Purchasing Dept. 4th Shiodome Branch' aired in the Kanto region from 03:48 on Tuesday 18 August 2015, for the first time in three years. It introduced EVA items at NERV Purchasing Dept. revival special prices and, ahead of the Neon Genesis Evangelion Blu-ray BOX release on 26 August, showed HD-remastered Neon Genesis Evangelion footage and part of Neon Genesis Evangelion: Death and Rebirth DEATH on terrestrial television for the first time.</p>",
+      "<h4>概要</h4><p>3年ぶりに関東ローカルで放送され、HDリマスター映像とDEATH編映像が地上波初公開された。</p><h4>詳細</h4><p>日本テレビ「NERV購買部 第4汐留出張所」が3年ぶりに2015年8月18日（火）午前3時48分から関東ローカルで放送された。NERV購買部復活スペシャルプライスでEVAアイテムが紹介され、8月26日「新世紀エヴァンゲリオン Blu-ray BOX」発売に先駆け、「新世紀エヴァンゲリオン」HDリマスター映像と「新世紀エヴァンゲリオン劇場版 シト新生 DEATH編」映像の一部が地上波初公開された。</p>",
+      "<h4>개요</h4><p>3년 만에 간토 지역에서 방송됐고 HD 리마스터와 DEATH편 영상이 지상파 처음 공개됐다.</p><h4>상세</h4><p>니혼TV 'NERV 구매부 제4 시오도메 출장소'가 3년 만에 2015년 8월 18일(화) 새벽 3시 48분부터 간토 지역에서 방송됐다. NERV 구매부 부활 특별가로 EVA 아이템이 소개됐고, 8월 26일 『신세기 에반게리온 Blu-ray BOX』 발매에 앞서 HD 리마스터 영상과 『신세기 에반게리온 극장판 사도신생 DEATH편』 일부 영상이 지상파 처음 공개됐다.</p>",
+      "<h4>Resumen</h4><p>Emisión en Kanto tras tres años, con primer pase terrestre del remaster HD y DEATH.</p><h4>Detalles</h4><p>'NERV Purchasing Dept. 4th Shiodome Branch' de Nippon TV se emitió en Kanto desde las 03:48 del martes 18 de agosto de 2015, por primera vez en tres años. Presentó artículos EVA a precios especiales de regreso y, antes del Blu-ray BOX del 26 de agosto, mostró por primera vez en televisión terrestre el remaster HD y parte de DEATH de Death and Rebirth.</p>",
+      "<h4>Aperçu</h4><p>Diffusion dans le Kanto après trois ans, première terrestre du remaster HD et de DEATH.</p><h4>Détails</h4><p>« NERV Purchasing Dept. 4th Shiodome Branch » de Nippon TV a été diffusé dans le Kanto dès 03 h 48 le mardi 18 août 2015, pour la première fois en trois ans. Il présentait des articles EVA à prix spéciaux de retour et, avant le coffret Blu-ray du 26 août, a montré pour la première fois en terrestre le remaster HD et une partie de DEATH de Death and Rebirth.</p>"
+    ],
+    "d": [
+      "相隔 3 年關東地區播映，首度地上波公開 HD 修復與 DEATH 篇片段。",
+      "相隔 3 年關東地區播映，首度地上波公開 HD 修復與 DEATH 篇片段。",
+      "相隔 3 年关东地区播映，首度地上波公开 HD 修复与 DEATH 篇片段。",
+      "Aired in the Kanto region after three years, with first terrestrial HD-remaster and DEATH footage.",
+      "3年ぶりに関東ローカルで放送され、HDリマスター映像とDEATH編映像が地上波初公開された。",
+      "3년 만에 간토 지역에서 방송됐고 HD 리마스터와 DEATH편 영상이 지상파 처음 공개됐다.",
+      "Emisión en Kanto tras tres años, con primer pase terrestre del remaster HD y DEATH.",
+      "Diffusion dans le Kanto après trois ans, première terrestre du remaster HD et de DEATH."
+    ],
+    "p1": [
+      "關東地區限定播映",
+      "關東地區限定播映",
+      "关东地区限定播映",
+      "Kanto-region-only broadcast",
+      "関東ローカル放送",
+      "간토 지역 한정 방송",
+      "Emisión solo en Kanto",
+      "Diffusion limitée au Kanto"
+    ],
+    "alt": [
+      "8 月 18 日凌晨 3 時 48 分日視播「NERV 購買部第 4 汐留出張所」 — 圖 1",
+      "8 月 18 日凌晨 3 時 48 分日視播「NERV 購買部第 4 汐留出張所」 — 圖 1",
+      "8 月 18 日凌晨 3 时 48 分日视播「NERV 购买部第 4 汐留出张所」 — 图 1",
+      "Nippon TV Aired NERV Purchasing Dept. 4th Shiodome Branch at 03:48 on 18 August — Image 1",
+      "8月18日午前3時48分日テレ「NERV購買部第4汐留出張所」放送 — 画像 1",
+      "8월 18일 새벽 3시 48분 니혼TV 'NERV 구매부 제4 시오도메 출장소' 방송 — 이미지 1",
+      "Nippon TV emitió NERV Purchasing Dept. 4th Shiodome Branch a las 03:48 del 18 de agosto — Imagen 1",
+      "Nippon TV a diffusé NERV Purchasing Dept. 4th Shiodome Branch à 03 h 48 le 18 août — Image 1"
+    ]
+  },
+  "releaseAt": null,
+  "related": [
+    "news:eva-1059"
   ],
-  "full": [
-   "<h4>概要</h4><p>日本電視台「NERV 購買部 第 4 汐留出張所」相隔 3 年於 2015 年 8 月 18 日凌晨 3 時 48 分在關東地區播映。</p><h4>詳情</h4><p>節目以復活特別價介紹 EVA 商品，並在 8 月 26 日 Blu-ray BOX 發售前，首度在地上波公開 HD 修復映像及《劇場版 使徒新生 DEATH 篇》部分映像。</p>",
-   "<h4>概要</h4><p>日本電視台「NERV 購買部 第 4 汐留出張所」相隔 3 年喺 2015 年 8 月 18 日凌晨 3 時 48 分喺關東地區播映。</p><h4>詳情</h4><p>節目以復活特別價介紹 EVA 商品，並喺 8 月 26 日 Blu-ray BOX 發售前，首度喺地上波公開 HD 修復映像同《劇場版 使徒新生 DEATH 篇》部分映像。</p>",
-   "<h4>概要</h4><p>日本电视台“NERV 购买部 第 4 汐留出张所”相隔 3 年于 2015 年 8 月 18 日凌晨 3 时 48 分在关东地区播映。</p><h4>详情</h4><p>节目以复活特别价介绍 EVA 商品，并在 8 月 26 日 Blu-ray BOX 发售前，首度在地上波公开 HD 修复映像及《剧场版 使徒新生 DEATH 篇》部分映像。</p>",
-   "<h4>Overview</h4><p>Nippon TV's NERV Purchasing Department 4th Shiodome Branch returned after three years at 3:48 a.m. on 18 August 2015 in the Kanto region.</p><h4>Details</h4><p>It introduced Eva items at revival special prices and, ahead of the 26 August Blu-ray BOX, aired HD remaster footage and part of Death & Rebirth: Death on terrestrial TV for the first time.</p>",
-   "<h4>概要</h4><p>日本テレビ「NERV購買部 第4汐留出張所」が3年ぶりに2015年8月18日午前3時48分、関東ローカルで放送された。</p><h4>詳細</h4><p>復活スペシャルプライスでEVAアイテムを紹介し、8月26日のBlu-ray BOX発売に先駆け、HDリマスター映像と『劇場版 シト新生 DEATH編』の一部を地上波初公開した。</p>",
-   "<h4>개요</h4><p>니혼TV 'NERV 구매부 제4 시오도메 출장소'가 3년 만에 2015년 8월 18일 오전 3시 48분 간토 지역에서 방송됐다.</p><h4>상세</h4><p>부활 특별가로 EVA 상품을 소개하고, 8월 26일 Blu-ray BOX 발매에 앞서 HD 리마스터 영상과 '극장판 사도신생 DEATH편' 일부를 지상파 최초 공개했다.</p>",
-   "<h4>Resumen</h4><p>NERV Purchasing Department volvió tras tres años el 18 de agosto de 2015 a las 3:48 en Kanto.</p><h4>Detalles</h4><p>Presentó productos a precios especiales y, antes de la Blu-ray BOX del 26 de agosto, emitió por primera vez en TV terrestre material HD y parte de Death.</p>",
-   "<h4>Aperçu</h4><p>NERV Purchasing Department est revenu après trois ans le 18 août 2015 à 3 h 48 à Kanto.</p><h4>Détails</h4><p>Produits à prix spéciaux et, avant la Blu-ray BOX du 26 août, première diffusion TV d'images HD et d'un extrait de Death.</p>"
-  ],
-  "d": [
-   "相隔 3 年關東地區播映，首度地上波公開 HD 修復與 DEATH 篇片段。",
-   "相隔 3 年關東地區播映，首度地上波公開 HD 修復同 DEATH 篇片段。",
-   "相隔 3 年关东地区播映，首度地上波公开 HD 修复与 DEATH 篇片段。",
-   "Kanto-only return after 3 years, with HD remaster and Death footage debut.",
-   "3年ぶり関東ローカル放送で、HDリマスターとDEATH編映像を地上波初公開。",
-   "3년 만의 간토 지역 방송, HD 리마스터와 DEATH편 영상 지상파 최초 공개.",
-   "Regreso en Kanto tras 3 años, con HD y Death por primera vez.",
-   "Retour à Kanto après 3 ans, HD et Death en première TV."
-  ],
-  "p1": [
-   "日期／期間：2015-08-14",
-   "日期／期間：2015-08-14",
-   "日期／期间：2015-08-14",
-   "Date / Period: 2015-08-14",
-   "日付・期間：2015-08-14",
-   "날짜·기간：2015-08-14",
-   "Fecha / periodo: 2015-08-14",
-   "Date / période: 2015-08-14"
-  ]
- }
+  "coverage": {
+    "sourceImages": 1,
+    "detailsChecked": true,
+    "imagesOmitted": "EVA INFO header mainpict_20150814_c01 kept 1/1."
+  },
+  "images": [],
+  "updatedAt": "2026-12-31"
 }
