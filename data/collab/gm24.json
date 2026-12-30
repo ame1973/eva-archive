@@ -1,112 +1,285 @@
 {
  "id": "gm24",
- "partners": ["ateam", "square-enix", "unison-league", "million-arthur"],
+ "partners": [
+  "ateam",
+  "square-enix",
+  "unison-league",
+  "million-arthur"
+ ],
  "category": "games",
  "order": 66,
  "regions": [
   "jp",
   "global"
  ],
- "search": "EVA 影響 Unison League Million Arthur 聯乘 |cat.impact",
+ "search": "Unison League ユニゾンリーグ 乖離性ミリオンアーサー Kai-Ri-Sei Million Arthur Ateam Square Enix EVANGELION RACING 4號機 Unit-04 山下いくと Ikuto Yamashita Rapid Borer Limimin リミミン 第4使徒 410 Strike in Unison|cat.collab",
  "searchIdx": 736,
  "unconfirmed": false,
  "titleFallback": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016）",
  "images": [
   {
+   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0d7b9358f85272e067c191f08b7e2279.webp",
+   "alt": "4 號機與真嗣、明日香、麗的合作主視覺，寫有手機遊戲首次登場",
+   "altKey": "alt",
+   "strip": 0,
+   "stage": "2016-08-26"
+  },
+  {
+   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e204f02d06bb91cf54bc0f747e21776c.webp",
+   "alt": "4 號機 Rapid Borer 攻擊遊戲畫面與全身設定圖",
+   "altKey": "gal1",
+   "strip": 1,
+   "stage": "2016-08-26"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4fffbce91ab26c38c283917e8f87386a.webp",
+   "alt": "Strike in Unison 任務對戰初號機與第 10 使徒的遊戲畫面",
+   "altKey": "gal2",
+   "strip": 1,
+   "stage": "2016-08-26"
+  },
+  {
+   "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-48e0fe2eda20ee3dd9d781b69dbfd344.webp",
+   "alt": "福音戰士風格房間家具與召喚券相關遊戲畫面",
+   "altKey": "gal3",
+   "strip": 1,
+   "stage": "2016-08-26"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6379e46936cbe9a27207184b2e7c78eb.webp",
+   "alt": "UR 裝備卡：3 號機頭部、第十使徒之杖、第四使徒之弓",
+   "altKey": "gal4",
+   "strip": 1,
+   "stage": "2016-08-26"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-371afa42351845b280afadfc3412f9de.webp",
+   "alt": "Eva Pilot 真嗣駕駛服全身圖與技能畫面",
+   "altKey": "gal5",
+   "strip": 1,
+   "stage": "2016-08-26"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6e040742a5f74559e523441b476395b0.webp",
+   "alt": "Eva Pilot 明日香駕駛服全身圖與技能畫面",
+   "altKey": "gal6",
+   "strip": 1,
+   "stage": "2016-08-26"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a138069f3895ca56849691df2f3f1db2.webp",
+   "alt": "4 號機與真嗣、薰的合作主視覺，寫有幻之 4 號機參戰",
+   "altKey": "gal7",
+   "strip": 1,
+   "stage": "2016-08-22"
+  },
+  {
+   "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-3e4260a8c5fb5141420e79939f22a75e.webp",
+   "alt": "4 號機緊急參戰宣傳圖與遊戲畫面",
+   "altKey": "gal8",
+   "strip": 1,
+   "stage": "2016-08-22"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-54be2645ca5788c6bfc17f6c1fc90970.webp",
+   "alt": "Unison League×福音戰士合作畫面拼圖，包括 UNISON CHANCE",
+   "altKey": "gal9",
+   "strip": 1,
+   "stage": "2016-08-22"
+  },
+  {
+   "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5934f1b2931c579decdbda5fc31098a5.webp",
+   "alt": "限定任務、房間與角色狀態的遊戲畫面",
+   "altKey": "gal10",
+   "strip": 1,
+   "stage": "2016-08-22"
+  },
+  {
+   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-71abaa4c9fd18ab1984c84b269593e5b.webp",
+   "alt": "Limimin×第 4 使徒限定模型抽獎圖，標示全長 17 厘米、本體 11 厘米、410 名",
+   "altKey": "gal11",
+   "strip": 1,
+   "stage": "2016-08-22"
+  },
+  {
+   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fd1da84fe5704c3c41af0b8667dae7f2.webp",
+   "alt": "《Unison League》×福音戰士合作主視覺，初號機與賽車女郎角色登場",
+   "altKey": "gal12",
+   "strip": 1,
+   "stage": "2016-08-15"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a24a33bf83dac433313e100ba85596f4.webp",
+   "alt": "登入贈送的賽車女郎綾波麗與遊戲畫面",
+   "altKey": "gal13",
+   "strip": 1,
+   "stage": "2016-08-15"
+  },
+  {
+   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-10ebb16e6e7b50efec61248665bae8e2.webp",
+   "alt": "賽車女郎麗、明日香與真嗣的任務畫面",
+   "altKey": "gal14",
+   "strip": 1,
+   "stage": "2016-08-15"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2e3368c5a396acab9c169f6cdf7f3e00.webp",
+   "alt": "大廳警報與初號機 Unison Attack 畫面",
+   "altKey": "gal15",
+   "strip": 1,
+   "stage": "2016-08-15"
+  },
+  {
+   "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-993afb6aa4203ad900d1131b0f4913e8.webp",
+   "alt": "SSR 對使徒大劍、N2 爆雷與朗基努斯之槍裝備",
+   "altKey": "gal16",
+   "strip": 1,
+   "stage": "2016-08-15"
+  },
+  {
+   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-673d0600b9a56f57be3652539d4d45c8.webp",
+   "alt": "合作公布橫額，初號機與「Intensification Begins」字樣",
+   "altKey": "gal17",
+   "strip": 1,
+   "stage": "2016-08-15"
+  },
+  {
+   "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-adc5754dbbdea30e4ff08a90e6ece378.webp",
+   "alt": "合作任務、初號機賽車與角色自訂畫面三聯圖",
+   "altKey": "gal18",
+   "strip": 1,
+   "stage": "2016-08-15"
+  },
+  {
+   "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c48901be0260712c00222d8999ae6b08.webp",
+   "alt": "Limimin 與第 4 使徒融合的新角色",
+   "altKey": "gal19",
+   "strip": 1,
+   "stage": "2016-08-15"
+  },
+  {
+   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-26f4f55bda6f72afbb1c3c94085f3385.webp",
+   "alt": "《Unison League》×福音戰士聯動主視覺，初號機與角色登場",
+   "altKey": "gal20",
+   "strip": 1,
+   "stage": "2016-08-10"
+  },
+  {
+   "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8b004766abc188c014531f27204bab83.webp",
+   "alt": "聯動任務、Unison Chance 與綾波麗自訂畫面",
+   "altKey": "gal21",
+   "strip": 1,
+   "stage": "2016-08-10"
+  },
+  {
+   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d175183ae27b0f7e113b5d303fb37f5e.webp",
+   "alt": "初號機、初號機賽車與初號機攻擊畫面三聯圖",
+   "altKey": "gal22",
+   "strip": 1,
+   "stage": "2016-08-10"
+  },
+  {
+   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-baff8784a909e3a7ecbf0e7d15224a4c.webp",
+   "alt": "Limimin×第 4 使徒限定模型抽選 410 名宣傳圖",
+   "altKey": "gal23",
+   "strip": 1,
+   "stage": "2016-08-10"
+  },
+  {
    "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-21fd19bfb92f283f67605d3cae997dd9.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
+   "altKey": "gal24",
+   "strip": 1
   },
   {
    "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-84f128d53210b854cb0acfe9905b838d.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 1",
-   "altKey": "gal1",
+   "altKey": "gal25",
    "strip": 1
   },
   {
    "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7f0abcd98de7b5ed93bdf8803561560c.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 2",
-   "altKey": "gal2",
+   "altKey": "gal26",
    "strip": 1
   },
   {
    "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-00f09800fe7ff70e32f237dc9669f9d3.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 3",
-   "altKey": "gal3",
+   "altKey": "gal27",
    "strip": 1
   },
   {
    "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4cf5865784c0922e9f88b4a22ada4a2a.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 4",
-   "altKey": "gal4",
+   "altKey": "gal28",
    "strip": 1
   },
   {
    "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e05f9855500376c48ab939fe00a0b630.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 5",
-   "altKey": "gal5",
+   "altKey": "gal29",
    "strip": 1
   },
   {
    "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a08752478cfdf8b21064d03f104299cf.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 6",
-   "altKey": "gal6",
+   "altKey": "gal30",
    "strip": 1
   },
   {
    "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d31b8f1b15ec978ef83231392189ee64.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 7",
-   "altKey": "gal7",
+   "altKey": "gal31",
    "strip": 1
   },
   {
    "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8abe627d9d81fbd352366682175ece59.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 8",
-   "altKey": "gal8",
+   "altKey": "gal32",
    "strip": 1
   },
   {
    "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bce13d3ebbe2afc9f9918700d7e0c5f4.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 9",
-   "altKey": "gal9",
+   "altKey": "gal33",
    "strip": 1
   },
   {
    "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bfd360439c641ecb1a43ce325cb7b9ed.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 10",
-   "altKey": "gal10",
+   "altKey": "gal34",
    "strip": 1
   },
   {
    "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-70af62b8f03fb62b848b9d147b512516.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 11",
-   "altKey": "gal11",
+   "altKey": "gal35",
    "strip": 1
   },
   {
    "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6facb95627e21626caa0bed437b34a33.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 12",
-   "altKey": "gal12",
+   "altKey": "gal36",
    "strip": 1
   },
   {
    "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cbbbee348d87097325fac4061bd229c9.webp",
    "alt": "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 13",
-   "altKey": "gal13",
+   "altKey": "gal37",
    "strip": 1
   }
  ],
  "sources": [
   {
+   "href": "https://www.gamer.ne.jp/news/201605160056/",
+   "label": "www.gamer.ne.jp",
+   "publishedAt": "2016-05-16"
+  },
+  {
    "href": "https://www.a-tm.co.jp/news/service-1657/",
    "label": "www.a-tm.co.jp",
    "publishedAt": null
-  },
-  {
-   "href": "http://www.gamer.ne.jp/news/201605160056/",
-   "label": "www.gamer.ne.jp",
-   "publishedAt": "2016-05-16"
   },
   {
    "href": "https://prtimes.jp/main/html/rd/p/000002045.000001348.html",
@@ -114,9 +287,24 @@
    "publishedAt": null
   },
   {
+   "href": "https://www.eva-info.jp/1922",
+   "label": "EVA INFO JP",
+   "publishedAt": "2016-08-10"
+  },
+  {
    "href": "https://www.a-tm.co.jp/en/news/service-5262/",
    "label": "Ateam",
    "publishedAt": "2016-08-12"
+  },
+  {
+   "href": "https://www.a-tm.co.jp/en/news/service-5250/",
+   "label": "Ateam",
+   "publishedAt": "2016-08-15"
+  },
+  {
+   "href": "https://www.eva-info.jp/1953",
+   "label": "EVA INFO JP",
+   "publishedAt": "2016-08-22"
   },
   {
    "href": "https://www.a-tm.co.jp/en/news/service-5234/",
@@ -124,50 +312,291 @@
    "publishedAt": "2016-08-26"
   }
  ],
+ "extraCloseDiv": false,
  "i18n": {
   "t": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016）",
-   "《Unison League》同《乖離性百萬亞瑟王》聯乘（2016）",
+   "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016）",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016）",
-   "Unison League and Kai-Ri-Sei Million Arthur collabs (2016)",
+   "Unison League and Kai-Ri-Sei Million Arthur Collaborations (2016)",
    "『ユニゾンリーグ』と『乖離性ミリオンアーサー』コラボ（2016）",
    "《유니즌 리그》와 《괴리성 밀리언 아서》 콜라보 (2016)",
-   "Colaboraciones Unison League y Kai-Ri-Sei Million Arthur (2016)",
+   "Colaboraciones de Unison League y Kai-Ri-Sei Million Arthur (2016)",
    "Collaborations Unison League et Kai-Ri-Sei Million Arthur (2016)"
   ],
   "o": [
-   "Ateam／Square Enix",
-   "Ateam／Square Enix",
-   "Ateam／Square Enix",
-   "Ateam／Square Enix",
-   "Ateam／Square Enix",
-   "Ateam／Square Enix",
-   "Ateam／Square Enix",
-   "Ateam／Square Enix"
+   "Ateam《Unison League》ユニゾンリーグ Square Enix《乖離性百萬亞瑟王》乖離性ミリオンアーサー EVANGELION RACING 4 號機 山下いくと Rapid Borer Limimin",
+   "Ateam《Unison League》ユニゾンリーグ Square Enix《乖離性百萬亞瑟王》乖離性ミリオンアーサー EVANGELION RACING 4 號機 山下いくと Rapid Borer Limimin",
+   "Ateam《Unison League》ユニゾンリーグ Square Enix《乖离性百万亚瑟王》乖离性ミリオンアーサー EVANGELION RACING 4 号机 山下いくと Rapid Borer Limimin",
+   "Ateam Unison League, Square Enix Kai-Ri-Sei Million Arthur, Evangelion Racing, Unit-04, Ikuto Yamashita, Rapid Borer, Limimin",
+   "Ateam『ユニゾンリーグ』Square Enix『乖離性ミリオンアーサー』EVANGELION RACING 4号機 山下いくと Rapid Borer リミミン",
+   "Ateam 《유니즌 리그》 Square Enix 《괴리성 밀리언 아서》 EVANGELION RACING 4호기 야마시타 이쿠토 Rapid Borer 리미민",
+   "Ateam Unison League, Square Enix Kai-Ri-Sei Million Arthur, Evangelion Racing, Unidad-04, Ikuto Yamashita, Rapid Borer, Limimin",
+   "Ateam Unison League, Square Enix Kai-Ri-Sei Million Arthur, Evangelion Racing, Unité-04, Ikuto Yamashita, Rapid Borer, Limimin"
   ],
   "s": [
-   "2016 年《Unison League》與《乖離性百萬亞瑟王》先後舉辦 EVA 聯乘。 《Unison League》合作另於全球版 2016 年 8 月 15 日至 9 月 8 日舉行，8 月 26 日更新加入 4 號機。",
-   "2016 年《Unison League》與《乖離性百萬亞瑟王》先後舉辦 EVA 聯乘。 《Unison League》合作另喺全球版 2016 年 8 月 15 日至 9 月 8 日舉行，8 月 26 日更新加入 4 號機。",
-   "2016 年《Unison League》与《乖离性百万亚瑟王》先后举办 EVA 联乘。 《Unison League》合作另于全球版 2016 年 8 月 15 日至 9 月 8 日举行，8 月 26 日更新加入 4 号机。",
-   "Unison League and Kai-ri-sei Million Arthur both ran Evangelion crossovers in 2016. The Unison League collaboration also ran globally on 15 August–8 September 2016, with Unit-04 added in the 26 August update.",
-   "2016年に『ユニゾンリーグ』と『乖離性ミリオンアーサー』が相次いでコラボした。 『ユニゾンリーグ』コラボは世界版でも2016年8月15日～9月8日に開催され、8月26日アップデートで4号機が追加された。",
-   "2016년 《유니즌 리그》와 《괴리성 밀리언 아서》가 잇달아 콜라보했다. 《유니즌 리그》콜라보는 글로벌판에서도 2016년 8월 15일~9월 8일에 개최돼 8월 26일 업데이트로 4호기가 추가됐다.",
-   "Unison League y Kai-ri-sei Million Arthur hicieron crossovers Evangelion en 2016. La colaboración de Unison League también se celebró globalmente del 15 de agosto al 8 de septiembre de 2016, con la Unidad-04 añadida en la actualización del 26 de agosto.",
-   "Unison League et Kai-ri-sei Million Arthur ont mené des crossovers Evangelion en 2016. La collaboration Unison League a aussi eu lieu mondialement du 15 août au 8 septembre 2016, avec l'Unité-04 ajoutée dans la mise à jour du 26 août."
+   "2016 年兩款手機遊戲先後與福音戰士聯乘：Square Enix《乖離性百萬亞瑟王》5 至 6 月推出騎士卡與 3D Boss，Ateam《Unison League》8 月 10 日日本版、8 月 15 日全球版展開 EVANGELION RACING 合作，8 月 22 日日本版、8 月 26 日全球版先後加入山下いくと設計的 4 號機，活動至 9 月 8 日。",
+   "2016 年兩款手機遊戲先後與福音戰士聯乘：Square Enix《乖離性百萬亞瑟王》5 至 6 月推出騎士卡與 3D Boss，Ateam《Unison League》8 月 10 日日本版、8 月 15 日全球版展開 EVANGELION RACING 合作，8 月 22 日日本版、8 月 26 日全球版先後加入山下いくと設計的 4 號機，活動至 9 月 8 日。",
+   "2016 年两款手机游戏先后与福音战士联乘：Square Enix《乖离性百万亚瑟王》5 至 6 月推出骑士卡与 3D Boss，Ateam《Unison League》8 月 10 日日本版、8 月 15 日全球版展开 EVANGELION RACING 合作，8 月 22 日日本版、8 月 26 日全球版先后加入山下いくと设计的 4 号机，活动至 9 月 8 日。",
+   "Two mobile games crossed over with Evangelion in 2016: Square Enix’s Kai-Ri-Sei Million Arthur added knight cards and 3D bosses in May–June, and Ateam’s Unison League ran an Evangelion Racing collaboration from 10 August in Japan and 15 August globally, with Ikuto Yamashita’s Unit-04 joining the Japanese version on 22 August and the global version on 26 August, through 8 September.",
+   "2016年、2つのスマホゲームが相次いでエヴァンゲリオンとコラボした。Square Enix『乖離性ミリオンアーサー』は5〜6月に騎士カードと3Dボスを実装し、Ateam『ユニゾンリーグ』は8月10日に日本版、8月15日にグローバル版でEVANGELION RACINGコラボを開始、山下いくとデザインの4号機が8月22日に日本版、8月26日にグローバル版へ参戦し、9月8日まで開催された。",
+   "2016년 두 모바일 게임이 잇달아 에반게리온과 콜라보했다. Square Enix 《괴리성 밀리언 아서》는 5~6월 기사 카드와 3D 보스를 선보였고, Ateam 《유니즌 리그》는 8월 10일 일본판, 8월 15일 글로벌판으로 EVANGELION RACING 콜라보를 전개했으며, 야마시타 이쿠토가 디자인한 4호기가 8월 22일 일본판, 8월 26일 글로벌판에 합류해 9월 8일까지 이어졌다.",
+   "Dos juegos móviles se cruzaron con Evangelion en 2016: Kai-Ri-Sei Million Arthur de Square Enix añadió cartas de caballero y jefes 3D en mayo-junio, y Unison League de Ateam lanzó una colaboración de Evangelion Racing el 10 de agosto en Japón y el 15 de agosto a nivel global, con la Unidad-04 de Ikuto Yamashita uniéndose a la versión japonesa el 22 de agosto y a la global el 26 de agosto, hasta el 8 de septiembre.",
+   "Deux jeux mobiles ont croisé Evangelion en 2016 : Kai-Ri-Sei Million Arthur de Square Enix a ajouté des cartes de chevalier et des boss 3D en mai-juin, et Unison League d’Ateam a lancé une collaboration Evangelion Racing le 10 août au Japon et le 15 août à l’échelle mondiale, l’Unité-04 d’Ikuto Yamashita rejoignant la version japonaise le 22 août et la version mondiale le 26 août, jusqu’au 8 septembre."
   ],
   "p": [
-   "<h4>聯動概要</h4><p>Ateam《Unison League》於 2016 年 8 月以新劇場版與 EVANGELION RACING 為題舉辦全球版聯乘：全 16 話原創任務「EVA Racing 襲來！？</p><h4>內容與展開</h4><p>」、真嗣與麗等限定化身、初號機進駐大廳，以及五人合力發動的初號機必殺技，裝備包括朗基努斯之槍與進步小刀；其後再辦至第三彈。Square Enix《乖離性百萬亞瑟王》同年 5–6 月亦舉辦聯乘，真嗣、麗、明日香成為騎士卡，第10使徒與第13號機疑似神化形態以 3D Boss 登場。</p><h4>記錄要點</h4><p>兩作同年舉行，顯示 EVA 在手機遊戲聯乘市場的持續需求。</p><p>《Unison League》合作另於全球版 2016 年 8 月 15 日至 9 月 8 日舉行，8 月 26 日更新加入 4 號機。</p>",
-   "<h4>聯動概要</h4><p>Ateam《Unison League》喺 2016 年 8 月以新劇場版與 EVANGELION RACING 為題舉辦全球版聯乘：全 16 話原創任務「EVA Racing 襲來！？</p><h4>內容同展開</h4><p>」、真嗣與麗等限定化身、初號機進駐大廳，以及五人合力發動嘅初號機必殺技，裝備包括朗基努斯之槍與進步小刀；其後再辦至第三彈。Square Enix《乖離性百萬亞瑟王》同年 5–6 月亦舉辦聯乘，真嗣、麗、明日香成為騎士卡，第10使徒與第13號機疑似神化形態以 3D Boss 登場。</p><h4>記錄要點</h4><p>兩作同年舉行，顯示 EVA 喺手機遊戲聯乘市場嘅持續需求。</p><p>《Unison League》合作另喺全球版 2016 年 8 月 15 日至 9 月 8 日舉行，8 月 26 日更新加入 4 號機。</p>",
-   "<h4>联动概要</h4><p>Ateam《Unison League》于 2016 年 8 月以新剧场版与 EVANGELION RACING 为题举办全球版联乘：全 16 话原创任务「EVA Racing 袭来！？</p><h4>内容与展开</h4><p>」、真嗣与丽等限定化身、初号机进驻大厅，以及五人合力发动的初号机必杀技，装备包括朗基努斯之枪与进步小刀；其后再办至第三弹。Square Enix《乖离性百万亚瑟王》同年 5–6 月亦举办联乘，真嗣、丽、明日香成为骑士卡，第10使徒与第13号机疑似神化形态以 3D Boss 登场。</p><h4>记录要点</h4><p>两作同年举行，显示 EVA 在手机游戏联乘市场的持续需求。</p><p>《Unison League》合作另于全球版 2016 年 8 月 15 日至 9 月 8 日举行，8 月 26 日更新加入 4 号机。</p>",
-   "<h4>Collaboration overview</h4><p>Ateam's Unison League ran a global crossover themed on the Rebuild films and Evangelion Racing in August 2016: a 16-episode original quest, limited avatars of Shinji and Rei, Unit-01 in the lobby, a five-player Unit-01 Unison Attack, and gear including the Lance of Longinus and progressive knife; it later reached a third wave.</p><h4>What was released</h4><p>Square Enix's Kai-ri-sei Million Arthur crossed over that May–June, with Shinji, Rei and Asuka as knight cards and the 10th Angel and pseudo-evolved Unit-13 as 3D bosses.</p><h4>Record notes</h4><p>Two crossovers in one year showed Evangelion's steady mobile demand.</p><p>The Unison League collaboration also ran globally on 15 August–8 September 2016, with Unit-04 added in the 26 August update.</p>",
-   "<h4>コラボ概要</h4><p>エイチーム『ユニゾンリーグ』は2016年8月に新劇場版とエヴァンゲリオンレーシングを題材に世界版コラボを開催し、全16話のオリジナルクエスト、シンジやレイの限定アバター、ロビーの初号機、5人で発動する初号機ユニゾンアタック、ロンギヌスの槍やプログレッシブナイフなどの装備を用意し、後に第3弾まで続いた。</p><h4>内容と展開</h4><p>スクウェア・エニックス『乖離性ミリオンアーサー』も同年5–6月にコラボし、シンジ・レイ・アスカが騎士カードとなり、第10使徒と第13号機疑似シン化が3Dボスとして登場した。</p><p>『ユニゾンリーグ』コラボは世界版でも2016年8月15日～9月8日に開催され、8月26日アップデートで4号機が追加された。</p>",
-   "<h4>콜라보 개요</h4><p>에이팀 《유니즌 리그》는 2016년 8월 신극장판과 에반게리온 레이싱을 소재로 글로벌 콜라보를 열어 전 16화 오리지널 퀘스트, 신지와 레이의 한정 아바타, 로비의 초호기, 5명이 발동하는 초호기 유니즌 어택, 롱기누스의 창과 프로그레시브 나이프 등 장비를 마련했고 이후 제3탄까지 이어졌다.</p><h4>내용과 전개</h4><p>스퀘어에닉스 《괴리성 밀리언 아서》도 같은 해 5–6월 콜라보해 신지·레이·아스카가 기사 카드가 되고 제10사도와 제13호기 유사신화가 3D 보스로 등장했다.</p><p>《유니즌 리그》콜라보는 글로벌판에서도 2016년 8월 15일~9월 8일에 개최돼 8월 26일 업데이트로 4호기가 추가됐다.</p>",
-   "<h4>Resumen de la colaboración</h4><p>Unison League de Ateam hizo en agosto de 2016 un crossover global con Rebuild y Evangelion Racing: misión original de 16 episodios, avatares limitados de Shinji y Rei, la Unidad-01 en el lobby, un Unison Attack de cinco jugadores y equipo como la Lanza de Longinus y el cuchillo progresivo; llegó a una tercera oleada.</p><h4>Contenido y despliegue</h4><p>Kai-ri-sei Million Arthur de Square Enix colaboró ese mayo–junio, con Shinji, Rei y Asuka como cartas de caballero y el 10º Ángel y la Unidad-13 pseudo-evolucionada como jefes 3D.</p><p>La colaboración de Unison League también se celebró globalmente del 15 de agosto al 8 de septiembre de 2016, con la Unidad-04 añadida en la actualización del 26 de agosto.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>Unison League d'Ateam a mené en août 2016 un crossover mondial Rebuild et Evangelion Racing : quête originale de 16 épisodes, avatars limités de Shinji et Rei, Unité-01 dans le lobby, Unison Attack à cinq et équipement comme la Lance de Longinus et le couteau progressif ; jusqu'à une troisième vague.</p><h4>Contenu et déploiement</h4><p>Kai-ri-sei Million Arthur de Square Enix a collaboré en mai–juin, avec Shinji, Rei et Asuka en cartes de chevalier et le 10e Ange et l'Unité-13 pseudo-évoluée en boss 3D.</p><p>La collaboration Unison League a aussi eu lieu mondialement du 15 août au 8 septembre 2016, avec l'Unité-04 ajoutée dans la mise à jour du 26 août.</p>"
+   "<h4>聯動概要</h4><p>2016 年兩款日本手機遊戲先後舉辦福音戰士聯乘。Square Enix《乖離性百萬亞瑟王》於 5 至 6 月推出聯乘，碇真嗣、綾波麗、式波・明日香・蘭格雷成為騎士卡，第 10 使徒與疑似神化第 13 號機以 3D Boss 登場。Ateam 即時動作 RPG《Unison League》其後以《福音戰士新劇場版》與 EVANGELION RACING 為題展開合作：日本版 8 月 10 日開始，全球版 8 月 15 日至 9 月 8 日舉行，山下いくと設計、配備穿孔單元 Rapid Borer 的 4 號機 8 月 22 日先登日本版、8 月 26 日再登全球版，首次在智能手機遊戲登場。</p><h4>內容與展開</h4><p>《Unison League》合作內容包括全 16 話原創任務「EVANGELION RACING RUSH」、真嗣、麗、明日香等角色與賽車女郎化身、初號機進駐大廳、五人合力發動的初號機 Unison Attack，以及朗基努斯之槍、高振動粒子刀等裝備；人氣角色 Limimin 與第 4 使徒融合的新角色亦為合作推出，限定模型以抽選送出 410 名。遊戲本體為 10 對 10 即時對戰，角色外觀組合逾 40 億種，支援 iPhone 4s 或以上（建議 iOS 6.0 或以上）及 Android 4.0 或以上（部分機型除外），免費遊玩並設應用內購買。《乖離性百萬亞瑟王》方面則以騎士卡與 3D Boss 為主軸。</p><h4>2016-08-26｜全球版更新，4 號機加入</h4><p>全球版於 2016 年 8 月 26 日（星期五）05:00 至 9 月 8 日（星期四）01:59（EST）更新，4 號機加入合作召喚，新增最多 9 人迎擊初號機與第 10 使徒的「Strike in Unison」任務，完成可取得 Prestige 與合作召喚券，並有機會取得第 10 使徒；明日香與 4 號機專屬召喚同期舉行，駕駛服真嗣（Cost 28、光屬性）與駕駛服明日香（Cost 28、火屬性）登場，另設保證取得一件合作裝備的一次性召喚，圖片為示意。階段記錄見<a href=\"/news/unit-04-debuted-on-mobile-in-unison-league-evangelion-global-update-from-26/\">2016-08-26 記錄</a>。</p><h4>2016-08-22｜日本版 4 號機登場，電視廣告播出</h4><p>日本版於 2016 年 8 月 22 日（星期一）率先加入 4 號機，Unison Attack 中揮拳攻擊的動作亦為首次在手機應用呈現，合作電視廣告同日開始播出。遊戲內開放最多 9 人挑戰初號機及第 10 使徒的限定任務「瞬間、Unison、重疊」，以及包括 4 號機與駕駛服真嗣、明日香的抽蛋；紀念抽獎送出全長 17 厘米的「Limimin×第 4 使徒」限定模型共 410 份。階段記錄見<a href=\"/news/evangelion-unit-04-debuts-in-unison-league-mobile-game/\">2016-08-22 記錄</a>。</p><h4>2016-08-15｜全球版合作開始，至 9 月 8 日</h4><p>Ateam 於 8 月 12 日公布全球版合作，8 月 15 日（星期一）05:00 至 9 月 8 日（星期四）01:59（Unison Time）舉行，覆蓋遊戲推出的所有地區。登入可取得賽車女郎麗及每日最多 10 顆寶石；「Evangelion Racing Rush」16 章任務、至 8 月 26 日的排名活動（獎勵 UR［RQ］明日香）與每日免費召喚、保證 UR 合作道具召喚同期展開，大廳亦換上福音戰士風格。同期強化活動將玩家等級上限由 120 提升至 125、房間等級由 6 提升至 7。階段記錄見<a href=\"/news/unison-league-evangelion-collaboration-ran-globally-15-august8-september-2016/\">2016-08-12 記錄</a>。</p><h4>2016-08-10｜日本版聯動開始，賽車隊首登手機遊戲</h4><p>日本版期間限定聯動於 2016 年 8 月 10 日（星期三）開始，真嗣、麗、明日香登場，EVANGELION RACING 首度與手機遊戲聯動，賽車機器及賽車女郎服裝化身與角色加入。原創活動中第 4 使徒與第 10 使徒以頭目身分襲來，玩家以合體必殺技 Unison Attack 迎戰；宣傳圖所示「Limimin×第 4 使徒」限定模型抽選送出 410 名。階段記錄見<a href=\"/news/evangelion-unison-league-starts-with-evangelion-racing/\">2016-08-10 記錄</a>。</p><h4>2016-05-16｜《乖離性百萬亞瑟王》聯乘公布</h4><p>Square Enix《乖離性百萬亞瑟王》於 2016 年 5 至 6 月舉辦福音戰士聯乘，真嗣、麗、明日香成為騎士卡，第 10 使徒與疑似神化第 13 號機以 3D Boss 登場，為本卡所載兩作中較早的一作。</p>",
+   "<h4>聯動概要</h4><p>2016 年兩款日本手機遊戲先後舉辦福音戰士聯乘。Square Enix《乖離性百萬亞瑟王》於 5 至 6 月推出聯乘，碇真嗣、綾波麗、式波・明日香・蘭格雷成為騎士卡，第 10 使徒與疑似神化第 13 號機以 3D Boss 登場。Ateam 即時動作 RPG《Unison League》其後以《福音戰士新劇場版》與 EVANGELION RACING 為題展開合作：日本版 8 月 10 日開始，全球版 8 月 15 日至 9 月 8 日舉行，山下いくと設計、配備穿孔單元 Rapid Borer 的 4 號機 8 月 22 日先登日本版、8 月 26 日再登全球版，首次在智能手機遊戲登場。</p><h4>內容與展開</h4><p>《Unison League》合作內容包括全 16 話原創任務「EVANGELION RACING RUSH」、真嗣、麗、明日香等角色與賽車女郎化身、初號機進駐大廳、五人合力發動的初號機 Unison Attack，以及朗基努斯之槍、高振動粒子刀等裝備；人氣角色 Limimin 與第 4 使徒融合的新角色亦為合作推出，限定模型以抽選送出 410 名。遊戲本體為 10 對 10 即時對戰，角色外觀組合逾 40 億種，支援 iPhone 4s 或以上（建議 iOS 6.0 或以上）及 Android 4.0 或以上（部分機型除外），免費遊玩並設應用內購買。《乖離性百萬亞瑟王》方面則以騎士卡與 3D Boss 為主軸。</p><h4>2016-08-26｜全球版更新，4 號機加入</h4><p>全球版於 2016 年 8 月 26 日（星期五）05:00 至 9 月 8 日（星期四）01:59（EST）更新，4 號機加入合作召喚，新增最多 9 人迎擊初號機與第 10 使徒的「Strike in Unison」任務，完成可取得 Prestige 與合作召喚券，並有機會取得第 10 使徒；明日香與 4 號機專屬召喚同期舉行，駕駛服真嗣（Cost 28、光屬性）與駕駛服明日香（Cost 28、火屬性）登場，另設保證取得一件合作裝備的一次性召喚，圖片為示意。階段記錄見<a href=\"/news/unit-04-debuted-on-mobile-in-unison-league-evangelion-global-update-from-26/\">2016-08-26 記錄</a>。</p><h4>2016-08-22｜日本版 4 號機登場，電視廣告播出</h4><p>日本版於 2016 年 8 月 22 日（星期一）率先加入 4 號機，Unison Attack 中揮拳攻擊的動作亦為首次在手機應用呈現，合作電視廣告同日開始播出。遊戲內開放最多 9 人挑戰初號機及第 10 使徒的限定任務「瞬間、Unison、重疊」，以及包括 4 號機與駕駛服真嗣、明日香的抽蛋；紀念抽獎送出全長 17 厘米的「Limimin×第 4 使徒」限定模型共 410 份。階段記錄見<a href=\"/news/evangelion-unit-04-debuts-in-unison-league-mobile-game/\">2016-08-22 記錄</a>。</p><h4>2016-08-15｜全球版合作開始，至 9 月 8 日</h4><p>Ateam 於 8 月 12 日公布全球版合作，8 月 15 日（星期一）05:00 至 9 月 8 日（星期四）01:59（Unison Time）舉行，覆蓋遊戲推出的所有地區。登入可取得賽車女郎麗及每日最多 10 顆寶石；「Evangelion Racing Rush」16 章任務、至 8 月 26 日的排名活動（獎勵 UR［RQ］明日香）與每日免費召喚、保證 UR 合作道具召喚同期展開，大廳亦換上福音戰士風格。同期強化活動將玩家等級上限由 120 提升至 125、房間等級由 6 提升至 7。階段記錄見<a href=\"/news/unison-league-evangelion-collaboration-ran-globally-15-august8-september-2016/\">2016-08-12 記錄</a>。</p><h4>2016-08-10｜日本版聯動開始，賽車隊首登手機遊戲</h4><p>日本版期間限定聯動於 2016 年 8 月 10 日（星期三）開始，真嗣、麗、明日香登場，EVANGELION RACING 首度與手機遊戲聯動，賽車機器及賽車女郎服裝化身與角色加入。原創活動中第 4 使徒與第 10 使徒以頭目身分襲來，玩家以合體必殺技 Unison Attack 迎戰；宣傳圖所示「Limimin×第 4 使徒」限定模型抽選送出 410 名。階段記錄見<a href=\"/news/evangelion-unison-league-starts-with-evangelion-racing/\">2016-08-10 記錄</a>。</p><h4>2016-05-16｜《乖離性百萬亞瑟王》聯乘公布</h4><p>Square Enix《乖離性百萬亞瑟王》於 2016 年 5 至 6 月舉辦福音戰士聯乘，真嗣、麗、明日香成為騎士卡，第 10 使徒與疑似神化第 13 號機以 3D Boss 登場，為本卡所載兩作中較早的一作。</p>",
+   "<h4>联动概要</h4><p>2016 年两款日本手机游戏先后举办福音战士联乘。Square Enix《乖离性百万亚瑟王》于 5 至 6 月推出联乘，碇真嗣、绫波丽、式波・明日香・兰格雷成为骑士卡，第 10 使徒与疑似神化第 13 号机以 3D Boss 登场。Ateam 即时动作 RPG《Unison League》其后以《福音战士新剧场版》与 EVANGELION RACING 为题展开合作：日本版 8 月 10 日开始，全球版 8 月 15 日至 9 月 8 日举行，山下いくと设计、配备穿孔单元 Rapid Borer 的 4 号机 8 月 22 日先登日本版、8 月 26 日再登全球版，首次在智能手机游戏登场。</p><h4>内容与展开</h4><p>《Unison League》合作内容包括全 16 话原创任务「EVANGELION RACING RUSH」、真嗣、丽、明日香等角色与赛车女郎化身、初号机进驻大厅、五人合力发动的初号机 Unison Attack，以及朗基努斯之枪、高振动粒子刀等装备；人气角色 Limimin 与第 4 使徒融合的新角色亦为合作推出，限定模型以抽选送出 410 名。游戏本体为 10 对 10 即时对战，角色外观组合逾 40 亿种，支援 iPhone 4s 或以上（建议 iOS 6.0 或以上）及 Android 4.0 或以上（部分机型除外），免费游玩并设应用内购买。《乖离性百万亚瑟王》方面则以骑士卡与 3D Boss 为主轴。</p><h4>2016-08-26｜全球版更新，4 号机加入</h4><p>全球版于 2016 年 8 月 26 日（星期五）05:00 至 9 月 8 日（星期四）01:59（EST）更新，4 号机加入合作召唤，新增最多 9 人迎击初号机与第 10 使徒的「Strike in Unison」任务，完成可取得 Prestige 与合作召唤券，并有机会取得第 10 使徒；明日香与 4 号机专属召唤同期举行，驾驶服真嗣（Cost 28、光属性）与驾驶服明日香（Cost 28、火属性）登场，另设保证取得一件合作装备的一次性召唤，图片为示意。阶段记录见<a href=\"/news/unit-04-debuted-on-mobile-in-unison-league-evangelion-global-update-from-26/\">2016-08-26 记录</a>。</p><h4>2016-08-22｜日本版 4 号机登场，电视广告播出</h4><p>日本版于 2016 年 8 月 22 日（星期一）率先加入 4 号机，Unison Attack 中挥拳攻击的动作亦为首次在手机应用呈现，合作电视广告同日开始播出。游戏内开放最多 9 人挑战初号机及第 10 使徒的限定任务「瞬间、Unison、重叠」，以及包括 4 号机与驾驶服真嗣、明日香的抽蛋；纪念抽奖送出全长 17 厘米的「Limimin×第 4 使徒」限定模型共 410 份。阶段记录见<a href=\"/news/evangelion-unit-04-debuts-in-unison-league-mobile-game/\">2016-08-22 记录</a>。</p><h4>2016-08-15｜全球版合作开始，至 9 月 8 日</h4><p>Ateam 于 8 月 12 日公布全球版合作，8 月 15 日（星期一）05:00 至 9 月 8 日（星期四）01:59（Unison Time）举行，覆盖游戏推出的所有地区。登入可取得赛车女郎丽及每日最多 10 颗宝石；「Evangelion Racing Rush」16 章任务、至 8 月 26 日的排名活动（奖励 UR［RQ］明日香）与每日免费召唤、保证 UR 合作道具召唤同期展开，大厅亦换上福音战士风格。同期强化活动将玩家等级上限由 120 提升至 125、房间等级由 6 提升至 7。阶段记录见<a href=\"/news/unison-league-evangelion-collaboration-ran-globally-15-august8-september-2016/\">2016-08-12 记录</a>。</p><h4>2016-08-10｜日本版联动开始，赛车队首登手机游戏</h4><p>日本版期间限定联动于 2016 年 8 月 10 日（星期三）开始，真嗣、丽、明日香登场，EVANGELION RACING 首度与手机游戏联动，赛车机器及赛车女郎服装化身与角色加入。原创活动中第 4 使徒与第 10 使徒以头目身分袭来，玩家以合体必杀技 Unison Attack 迎战；宣传图所示「Limimin×第 4 使徒」限定模型抽选送出 410 名。阶段记录见<a href=\"/news/evangelion-unison-league-starts-with-evangelion-racing/\">2016-08-10 记录</a>。</p><h4>2016-05-16｜《乖离性百万亚瑟王》联乘公布</h4><p>Square Enix《乖离性百万亚瑟王》于 2016 年 5 至 6 月举办福音战士联乘，真嗣、丽、明日香成为骑士卡，第 10 使徒与疑似神化第 13 号机以 3D Boss 登场，为本卡所载两作中较早的一作。</p>",
+   "<h4>Collaboration overview</h4><p>Two Japanese mobile games ran Evangelion collaborations in 2016. Square Enix’s Kai-Ri-Sei Million Arthur crossed over in May–June, with Shinji Ikari, Rei Ayanami and Asuka Shikinami Langley as knight cards and the 10th Angel and pseudo-evolved Unit-13 as 3D bosses. Ateam’s real-time action RPG Unison League followed with a collaboration themed on the Rebuild films and Evangelion Racing: the Japanese version started on 10 August and the global version ran 15 August–8 September, with Ikuto Yamashita’s Unit-04, equipped with the Rapid Borer piercing unit, joining Japan on 22 August and the global version on 26 August in its first smartphone-game appearance.</p><h4>Content and rollout</h4><p>The Unison League collaboration included the 16-episode original quest Evangelion Racing Rush, Shinji, Rei and Asuka characters and race-queen avatars, Unit-01 occupying the lobby, a five-player Unit-01 Unison Attack, and gear including the Lance of Longinus and progressive knife; a new character fusing the popular Limimin with the 4th Angel was also created, its limited figure given to 410 lottery winners. The game itself featured 10v10 real-time battles and over four billion avatar combinations, supporting iPhone 4s or later (iOS 6.0 or later recommended) and Android 4.0 or later (some models excluded), free to play with in-app purchases. Kai-Ri-Sei Million Arthur centred on knight cards and 3D bosses.</p><h4>2016-08-26 | Global update adds Unit-04</h4><p>The global version updated from 05:00 on Friday 26 August to 01:59 EST on Thursday 8 September 2016, adding Unit-04 to the collaboration summon and the Strike in Unison quest for up to nine players against Unit-01 and the 10th Angel, rewarding Prestige and collaboration summon tickets with a chance at the 10th Angel; an Asuka and Unit-04 summon ran alongside, introducing plugsuit Shinji (Cost 28, Light) and plugsuit Asuka (Cost 28, Fire) plus a one-time summon guaranteeing one collaboration item, with images illustrative.See the <a href=\"/news/unit-04-debuted-on-mobile-in-unison-league-evangelion-global-update-from-26/\">2016-08-26 stage record</a>.</p><h4>2016-08-22 | Unit-04 debuts in Japan, TV commercial airs</h4><p>The Japanese version added Unit-04 first on Monday 22 August 2016, its punching motion in the Unison Attack also shown in a mobile app for the first time, with a collaboration TV commercial airing the same day. A limited quest for up to nine players against Unit-01 and the 10th Angel opened alongside a gacha including Unit-04 and plugsuit Shinji and Asuka; a commemorative lottery gave away 410 limited Limimin × 4th Angel figures, 17 cm tall.See the <a href=\"/news/evangelion-unit-04-debuts-in-unison-league-mobile-game/\">2016-08-22 stage record</a>.</p><h4>2016-08-15 | Global collaboration begins, to 8 September</h4><p>Announced by Ateam on 12 August, the global collaboration ran from 05:00 on Monday 15 August to 01:59 Unison Time on Thursday 8 September, covering every region where the game was released. Logging in gave race-queen Rei and up to ten gems daily; the 16-episode Evangelion Racing Rush quest, a ranking event to 26 August rewarding UR [RQ] Asuka, daily free summons and a guaranteed-UR collaboration summon ran alongside, with the lobby restyled for Evangelion. A concurrent boost event raised the player level cap from 120 to 125 and room level from 6 to 7.See the <a href=\"/news/unison-league-evangelion-collaboration-ran-globally-15-august8-september-2016/\">2016-08-12 stage record</a>.</p><h4>2016-08-10 | Japanese collaboration begins, racing team’s mobile debut</h4><p>The Japanese limited-time collaboration began on Wednesday 10 August 2016 with Shinji, Rei and Asuka, marking Evangelion Racing’s first mobile-game crossover with racing machines and race-queen avatars and characters. In the original event the 4th and 10th Angels attacked as bosses, met with the combined Unison Attack; promotional art showed the limited Limimin × 4th Angel figure given to 410 lottery winners.See the <a href=\"/news/evangelion-unison-league-starts-with-evangelion-racing/\">2016-08-10 stage record</a>.</p><h4>2016-05-16 | Kai-Ri-Sei Million Arthur collaboration announced</h4><p>Square Enix’s Kai-Ri-Sei Million Arthur held its Evangelion collaboration in May–June 2016, with Shinji, Rei and Asuka as knight cards and the 10th Angel and pseudo-evolved Unit-13 as 3D bosses, the earlier of the two games on this card.</p>",
+   "<h4>コラボ概要</h4><p>2016年、日本のスマホゲーム2作が相次いでエヴァンゲリオンとコラボした。Square Enix『乖離性ミリオンアーサー』は5〜6月に開催され、碇シンジ、綾波レイ、式波・アスカ・ラングレーが騎士カード化し、第10使徒と疑似神化した第13号機が3Dボスとして登場した。続くAteamのリアルタイムアクションRPG『ユニゾンリーグ』は『ヱヴァンゲリヲン新劇場版』とEVANGELION RACINGを題材に、日本版が8月10日、グローバル版が8月15日〜9月8日に開催され、山下いくとデザインで穿孔ユニット「Rapid Borer」を装備した4号機が8月22日に日本版、8月26日にグローバル版へ、スマホゲーム初登場を果たした。</p><h4>内容と展開</h4><p>『ユニゾンリーグ』コラボには全16話のオリジナルクエスト「EVANGELION RACING RUSH」、シンジ、レイ、アスカらのキャラクターとレースクイーンアバター、ロビーに鎮座する初号機、5人で発動する初号機のUnison Attack、ロンギヌスの槍やプログレッシブナイフなどの装備が含まれた。人気キャラクター・リミミンと第4使徒が融合した新キャラクターも登場し、限定フィギュアは抽選で410名に贈られた。本編は10対10のリアルタイム対戦で、アバターの組み合わせは40億種以上、iPhone 4s以降（iOS 6.0以降推奨）およびAndroid 4.0以降（一部機種除く）に対応し、基本無料・アプリ内課金あり。『乖離性ミリオンアーサー』は騎士カードと3Dボスが中心だった。</p><h4>2016-08-26｜グローバル版アップデート、4号機参戦</h4><p>グローバル版は2016年8月26日（金）05:00〜9月8日（木）01:59（EST）にアップデートされ、4号機がコラボ召喚に追加、最大9人で初号機と第10使徒に挑む「Strike in Unison」クエストが実装された。クリアでPrestigeとコラボ召喚チケットが得られ、第10使徒獲得の機会もあった。アスカと4号機の専用召喚も同時開催され、プラグスーツのシンジ（Cost 28・光属性）とアスカ（Cost 28・火属性）が登場、コラボ装備1点確定の1回限定召喚も用意された。画像はイメージ。段階記録は<a href=\"/news/unit-04-debuted-on-mobile-in-unison-league-evangelion-global-update-from-26/\">2016-08-26の記録</a>を参照。</p><h4>2016-08-22｜日本版に4号機登場、テレビCM放送</h4><p>日本版は2016年8月22日（月）に先行して4号機を追加し、Unison Attackで拳を振るう動作もスマホアプリで初公開、コラボテレビCMが同日から放送された。最大9人で初号機と第10使徒に挑む限定クエスト「瞬間、Unison、重なる」と、4号機やプラグスーツのシンジ、アスカを含むガチャが開催され、記念抽選では全長17cmの「リミミン×第4使徒」限定フィギュア410体が贈られた。段階記録は<a href=\"/news/evangelion-unit-04-debuts-in-unison-league-mobile-game/\">2016-08-22の記録</a>を参照。</p><h4>2016-08-15｜グローバル版コラボ開始、9月8日まで</h4><p>Ateamが8月12日に発表したグローバル版コラボは、8月15日（月）05:00〜9月8日（木）01:59（Unison Time）に、ゲーム配信全地域で開催された。ログインでレースクイーンのレイと毎日最大10個のジェムが得られ、全16話クエスト「Evangelion Racing Rush」、8月26日までのランキングイベント（報酬UR［RQ］アスカ）、毎日無料召喚とUR確定コラボ召喚が同時開催され、ロビーもエヴァ仕様になった。強化イベントではプレイヤーレベル上限が120から125、ルームレベルが6から7へ引き上げられた。段階記録は<a href=\"/news/unison-league-evangelion-collaboration-ran-globally-15-august8-september-2016/\">2016-08-12の記録</a>を参照。</p><h4>2016-08-10｜日本版コラボ開始、レーシングチームがスマホ初登場</h4><p>日本版の期間限定コラボは2016年8月10日（水）に開始され、シンジ、レイ、アスカが登場、EVANGELION RACINGが初めてスマホゲームとコラボし、レーシングマシンやレースクイーン衣装のアバターとキャラクターが加わった。オリジナルイベントでは第4使徒と第10使徒がボスとして襲来し、合体必殺技Unison Attackで迎撃した。告知画像では「リミミン×第4使徒」限定フィギュアが抽選410名に贈られることが示された。段階記録は<a href=\"/news/evangelion-unison-league-starts-with-evangelion-racing/\">2016-08-10の記録</a>を参照。</p><h4>2016-05-16｜『乖離性ミリオンアーサー』コラボ発表</h4><p>Square Enix『乖離性ミリオンアーサー』は2016年5〜6月にエヴァンゲリオンコラボを開催し、シンジ、レイ、アスカが騎士カード化、第10使徒と疑似神化した第13号機が3Dボスとして登場した。本カード収録2作のうち早い方である。</p>",
+   "<h4>콜라보 개요</h4><p>2016년 일본 모바일 게임 두 작품이 잇달아 에반게리온 콜라보를 진행했다. Square Enix 《괴리성 밀리언 아서》는 5~6월에 열려 이카리 신지, 아야나미 레이, 시키나미 아스카 랑그레이가 기사 카드가 되고 제10사도와 유사 신화한 제13호기가 3D 보스로 등장했다. 이어 Ateam의 실시간 액션 RPG 《유니즌 리그》는 《에반게리온 신극장판》과 EVANGELION RACING을 주제로 일본판이 8월 10일, 글로벌판이 8월 15일~9월 8일에 진행됐으며, 야마시타 이쿠토가 디자인하고 천공 유닛 Rapid Borer를 장착한 4호기가 8월 22일 일본판, 8월 26일 글로벌판에 스마트폰 게임 최초로 등장했다.</p><h4>내용과 전개</h4><p>《유니즌 리그》 콜라보에는 전 16화 오리지널 퀘스트 EVANGELION RACING RUSH, 신지·레이·아스카 등 캐릭터와 레이싱 퀸 아바타, 로비를 차지한 초호기, 5명이 발동하는 초호기 Unison Attack, 롱기누스의 창과 프로그레시브 나이프 등 장비가 포함됐다. 인기 캐릭터 리미민과 제4사도가 융합한 새 캐릭터도 등장했고, 한정 피규어는 추첨으로 410명에게 증정됐다. 본편은 10대10 실시간 대전으로 아바타 조합이 40억 종을 넘고, iPhone 4s 이상(iOS 6.0 이상 권장) 및 Android 4.0 이상(일부 기종 제외)을 지원하며 무료 플레이에 인앱 구매가 있었다. 《괴리성 밀리언 아서》는 기사 카드와 3D 보스가 중심이었다.</p><h4>2016-08-26｜글로벌판 업데이트, 4호기 합류</h4><p>글로벌판은 2016년 8월 26일(금) 05:00부터 9월 8일(목) 01:59(EST)까지 업데이트돼 4호기가 콜라보 소환에 추가됐고, 최대 9명이 초호기와 제10사도에 맞서는 Strike in Unison 퀘스트가 열려 Prestige와 콜라보 소환권을 얻고 제10사도를 얻을 기회도 있었다. 아스카와 4호기 전용 소환도 함께 열려 플러그슈트 신지(Cost 28, 빛 속성)와 아스카(Cost 28, 불 속성)가 등장했고, 콜라보 장비 1점을 보장하는 1회 소환도 마련됐다. 이미지는 예시.단계 기록은 <a href=\"/news/unit-04-debuted-on-mobile-in-unison-league-evangelion-global-update-from-26/\">2016-08-26 기록</a> 참조.</p><h4>2016-08-22｜일본판 4호기 등장, TV 광고 방영</h4><p>일본판은 2016년 8월 22일(월) 먼저 4호기를 추가했고, Unison Attack에서 주먹을 휘두르는 동작도 모바일 앱에서 처음 공개됐으며 콜라보 TV 광고가 같은 날 방영을 시작했다. 최대 9명이 초호기와 제10사도에 도전하는 한정 퀘스트와 4호기, 플러그슈트 신지·아스카를 포함한 가챠가 열렸고, 기념 추첨으로 전장 17cm의 리미민×제4사도 한정 피규어 410개가 증정됐다.단계 기록은 <a href=\"/news/evangelion-unit-04-debuts-in-unison-league-mobile-game/\">2016-08-22 기록</a> 참조.</p><h4>2016-08-15｜글로벌판 콜라보 시작, 9월 8일까지</h4><p>Ateam이 8월 12일 발표한 글로벌판 콜라보는 8월 15일(월) 05:00부터 9월 8일(목) 01:59(Unison Time)까지 게임 출시 전 지역에서 진행됐다. 로그인하면 레이싱 퀸 레이와 매일 최대 10개의 젬을 받았고, 전 16화 퀘스트 Evangelion Racing Rush, 8월 26일까지의 랭킹 이벤트(보상 UR [RQ] 아스카), 매일 무료 소환과 UR 보장 콜라보 소환이 함께 열렸으며 로비도 에반게리온풍으로 바뀌었다. 강화 이벤트로 플레이어 레벨 상한이 120에서 125로, 룸 레벨이 6에서 7로 올랐다.단계 기록은 <a href=\"/news/unison-league-evangelion-collaboration-ran-globally-15-august8-september-2016/\">2016-08-12 기록</a> 참조.</p><h4>2016-08-10｜일본판 콜라보 시작, 레이싱 팀 모바일 데뷔</h4><p>일본판 기간 한정 콜라보는 2016년 8월 10일(수)에 시작돼 신지, 레이, 아스카가 등장했고, EVANGELION RACING이 처음 모바일 게임과 콜라보해 레이싱 머신과 레이싱 퀸 복장 아바타·캐릭터가 합류했다. 오리지널 이벤트에서는 제4사도와 제10사도가 보스로 습격해 합체 필살기 Unison Attack으로 맞섰고, 홍보 이미지에는 리미민×제4사도 한정 피규어를 추첨 410명에게 증정한다고 표시됐다.단계 기록은 <a href=\"/news/evangelion-unison-league-starts-with-evangelion-racing/\">2016-08-10 기록</a> 참조.</p><h4>2016-05-16｜《괴리성 밀리언 아서》 콜라보 발표</h4><p>Square Enix 《괴리성 밀리언 아서》는 2016년 5~6월 에반게리온 콜라보를 열어 신지, 레이, 아스카가 기사 카드가 되고 제10사도와 유사 신화한 제13호기가 3D 보스로 등장했다. 이 카드에 실린 두 작품 중 먼저 진행됐다.</p>",
+   "<h4>Resumen de la colaboración</h4><p>Dos juegos móviles japoneses realizaron colaboraciones con Evangelion en 2016. Kai-Ri-Sei Million Arthur de Square Enix se cruzó en mayo-junio, con Shinji Ikari, Rei Ayanami y Asuka Shikinami Langley como cartas de caballero y el 10.º Ángel y la Unidad-13 pseudoevolucionada como jefes 3D. Después, el RPG de acción en tiempo real Unison League de Ateam lanzó una colaboración temática de las películas Rebuild y Evangelion Racing: la versión japonesa empezó el 10 de agosto y la global se desarrolló del 15 de agosto al 8 de septiembre, con la Unidad-04 de Ikuto Yamashita, equipada con la unidad perforadora Rapid Borer, uniéndose a Japón el 22 de agosto y a la versión global el 26 de agosto en su primera aparición en un juego para smartphones.</p><h4>Contenido y despliegue</h4><p>La colaboración de Unison League incluyó la misión original de 16 episodios Evangelion Racing Rush, personajes como Shinji, Rei y Asuka y avatares de race queen, la Unidad-01 ocupando el vestíbulo, un Unison Attack de la Unidad-01 entre cinco jugadores y equipo como la Lanza de Longinus y el cuchillo progresivo; también se creó un personaje que fusionaba a la popular Limimin con el 4.º Ángel, cuya figura limitada se entregó a 410 ganadores por sorteo. El juego ofrecía combates en tiempo real 10 contra 10 y más de cuatro mil millones de combinaciones de avatar, compatible con iPhone 4s o posterior (iOS 6.0 o posterior recomendado) y Android 4.0 o posterior (algunos modelos excluidos), gratuito con compras dentro de la aplicación. Kai-Ri-Sei Million Arthur se centró en cartas de caballero y jefes 3D.</p><h4>2016-08-26 | Actualización global con la Unidad-04</h4><p>La versión global se actualizó de las 05:00 del viernes 26 de agosto a la 01:59 EST del jueves 8 de septiembre de 2016, añadiendo la Unidad-04 a la invocación de colaboración y la misión Strike in Unison para hasta nueve jugadores contra la Unidad-01 y el 10.º Ángel, con Prestige y boletos de invocación como recompensa y opción de obtener al 10.º Ángel; una invocación de Asuka y la Unidad-04 introdujo a Shinji con traje de piloto (Cost 28, Luz) y Asuka con traje de piloto (Cost 28, Fuego), además de una invocación única con un objeto de colaboración garantizado, con imágenes ilustrativas.Ver el <a href=\"/news/unit-04-debuted-on-mobile-in-unison-league-evangelion-global-update-from-26/\">registro de la etapa 2016-08-26</a>.</p><h4>2016-08-22 | Debut de la Unidad-04 en Japón, anuncio televisivo</h4><p>La versión japonesa añadió primero la Unidad-04 el lunes 22 de agosto de 2016, mostrando también por primera vez en una aplicación móvil su puñetazo en el Unison Attack, con un anuncio televisivo de la colaboración desde ese día. Se abrió una misión limitada para hasta nueve jugadores contra la Unidad-01 y el 10.º Ángel junto a un gacha con la Unidad-04 y Shinji y Asuka con traje de piloto; un sorteo conmemorativo entregó 410 figuras limitadas Limimin × 4.º Ángel de 17 cm.Ver el <a href=\"/news/evangelion-unit-04-debuts-in-unison-league-mobile-game/\">registro de la etapa 2016-08-22</a>.</p><h4>2016-08-15 | Comienza la colaboración global, hasta el 8 de septiembre</h4><p>Anunciada por Ateam el 12 de agosto, la colaboración global se desarrolló de las 05:00 del lunes 15 de agosto a la 01:59 Unison Time del jueves 8 de septiembre, en todas las regiones donde se había lanzado el juego. Al iniciar sesión se obtenía a Rei race queen y hasta diez gemas diarias; la misión Evangelion Racing Rush de 16 episodios, un evento de clasificación hasta el 26 de agosto con UR [RQ] Asuka, invocaciones gratuitas diarias y una invocación de colaboración con UR garantizado se celebraron a la vez, con el vestíbulo redecorado. Un evento de mejora elevó el nivel máximo de jugador de 120 a 125 y el de sala de 6 a 7.Ver el <a href=\"/news/unison-league-evangelion-collaboration-ran-globally-15-august8-september-2016/\">registro de la etapa 2016-08-12</a>.</p><h4>2016-08-10 | Comienza la colaboración japonesa, debut móvil del equipo de carreras</h4><p>La colaboración japonesa por tiempo limitado comenzó el miércoles 10 de agosto de 2016 con Shinji, Rei y Asuka, marcando el primer cruce de Evangelion Racing con un juego móvil, con máquinas de carreras y avatares y personajes race queen. En el evento original, el 4.º y el 10.º Ángel atacaron como jefes, enfrentados con el Unison Attack combinado; el arte promocional mostraba la figura limitada Limimin × 4.º Ángel para 410 ganadores por sorteo.Ver el <a href=\"/news/evangelion-unison-league-starts-with-evangelion-racing/\">registro de la etapa 2016-08-10</a>.</p><h4>2016-05-16 | Anuncio de la colaboración Kai-Ri-Sei Million Arthur</h4><p>Kai-Ri-Sei Million Arthur de Square Enix celebró su colaboración con Evangelion en mayo-junio de 2016, con Shinji, Rei y Asuka como cartas de caballero y el 10.º Ángel y la Unidad-13 pseudoevolucionada como jefes 3D, el primero de los dos juegos de esta ficha.</p>",
+   "<h4>Aperçu de la collaboration</h4><p>Deux jeux mobiles japonais ont mené des collaborations Evangelion en 2016. Kai-Ri-Sei Million Arthur de Square Enix s’est croisé en mai-juin, avec Shinji Ikari, Rei Ayanami et Asuka Shikinami Langley en cartes de chevalier et le 10e Ange et l’Unité-13 pseudo-évoluée en boss 3D. Le RPG d’action en temps réel Unison League d’Ateam a suivi avec une collaboration sur les films Rebuild et Evangelion Racing : la version japonaise a débuté le 10 août et la version mondiale s’est tenue du 15 août au 8 septembre, l’Unité-04 d’Ikuto Yamashita, équipée de l’unité perforante Rapid Borer, rejoignant le Japon le 22 août et la version mondiale le 26 août pour sa première apparition dans un jeu smartphone.</p><h4>Contenu et déploiement</h4><p>La collaboration Unison League comprenait la quête originale en 16 épisodes Evangelion Racing Rush, des personnages comme Shinji, Rei et Asuka et des avatars de race queen, l’Unité-01 occupant le hall, une Unison Attack de l’Unité-01 à cinq joueurs et de l’équipement comme la Lance de Longinus et le couteau progressif ; un nouveau personnage fusionnant la populaire Limimin avec le 4e Ange a aussi été créé, sa figurine limitée offerte à 410 gagnants par tirage. Le jeu proposait des combats en temps réel 10 contre 10 et plus de quatre milliards de combinaisons d’avatar, compatible iPhone 4s ou ultérieur (iOS 6.0 ou ultérieur recommandé) et Android 4.0 ou ultérieur (certains modèles exclus), gratuit avec achats intégrés. Kai-Ri-Sei Million Arthur reposait sur des cartes de chevalier et des boss 3D.</p><h4>2016-08-26 | Mise à jour mondiale avec l’Unité-04</h4><p>La version mondiale a été mise à jour du vendredi 26 août 05:00 au jeudi 8 septembre 01:59 EST 2016, ajoutant l’Unité-04 à l’invocation de collaboration et la quête Strike in Unison jusqu’à neuf joueurs contre l’Unité-01 et le 10e Ange, récompensée par du Prestige et des tickets d’invocation avec une chance d’obtenir le 10e Ange ; une invocation Asuka et Unité-04 a introduit Shinji en combinaison de pilote (Cost 28, Lumière) et Asuka en combinaison de pilote (Cost 28, Feu), plus une invocation unique garantissant un objet de collaboration, images à titre illustratif.Voir le <a href=\"/news/unit-04-debuted-on-mobile-in-unison-league-evangelion-global-update-from-26/\">compte rendu de l’étape 2016-08-26</a>.</p><h4>2016-08-22 | Débuts de l’Unité-04 au Japon, publicité télévisée</h4><p>La version japonaise a ajouté l’Unité-04 en premier le lundi 22 août 2016, son coup de poing dans l’Unison Attack aussi montré pour la première fois dans une application mobile, avec une publicité télévisée de la collaboration dès ce jour. Une quête limitée jusqu’à neuf joueurs contre l’Unité-01 et le 10e Ange s’est ouverte avec un gacha incluant l’Unité-04 et Shinji et Asuka en combinaison de pilote ; une loterie commémorative a offert 410 figurines limitées Limimin × 4e Ange de 17 cm.Voir le <a href=\"/news/evangelion-unit-04-debuts-in-unison-league-mobile-game/\">compte rendu de l’étape 2016-08-22</a>.</p><h4>2016-08-15 | Début de la collaboration mondiale, jusqu’au 8 septembre</h4><p>Annoncée par Ateam le 12 août, la collaboration mondiale s’est tenue du lundi 15 août 05:00 au jeudi 8 septembre 01:59 Unison Time, dans toutes les régions de sortie du jeu. La connexion offrait Rei race queen et jusqu’à dix gemmes par jour ; la quête Evangelion Racing Rush en 16 épisodes, un événement de classement jusqu’au 26 août récompensant UR [RQ] Asuka, des invocations gratuites quotidiennes et une invocation de collaboration UR garantie se sont déroulés en parallèle, le hall étant redécoré. Un événement de renforcement a porté le niveau maximum du joueur de 120 à 125 et celui de la salle de 6 à 7.Voir le <a href=\"/news/unison-league-evangelion-collaboration-ran-globally-15-august8-september-2016/\">compte rendu de l’étape 2016-08-12</a>.</p><h4>2016-08-10 | Début de la collaboration japonaise, débuts mobiles de l’équipe de course</h4><p>La collaboration japonaise à durée limitée a débuté le mercredi 10 août 2016 avec Shinji, Rei et Asuka, marquant le premier croisement d’Evangelion Racing avec un jeu mobile, avec machines de course et avatars et personnages de race queen. Dans l’événement original, les 4e et 10e Anges attaquaient en boss, affrontés par l’Unison Attack combinée ; l’illustration promotionnelle montrait la figurine limitée Limimin × 4e Ange offerte à 410 gagnants par tirage.Voir le <a href=\"/news/evangelion-unison-league-starts-with-evangelion-racing/\">compte rendu de l’étape 2016-08-10</a>.</p><h4>2016-05-16 | Annonce de la collaboration Kai-Ri-Sei Million Arthur</h4><p>Kai-Ri-Sei Million Arthur de Square Enix a tenu sa collaboration Evangelion en mai-juin 2016, avec Shinji, Rei et Asuka en cartes de chevalier et le 10e Ange et l’Unité-13 pseudo-évoluée en boss 3D, le premier des deux jeux de cette fiche.</p>"
   ],
   "alt": [
+   "4 號機與真嗣、明日香、麗的合作主視覺，寫有手機遊戲首次登場",
+   "4 號機與真嗣、明日香、麗的合作主視覺，寫有手機遊戲首次登場",
+   "4 号机与真嗣、明日香、丽的合作主视觉，写有手机游戏首次登场",
+   "Key visual of Eva-04 with Shinji, Asuka and Rei, announcing its mobile debut",
+   "4号機とシンジ・アスカ・レイのコラボキービジュアル、モバイル初登場の文字入り",
+   "4호기와 신지·아스카·레이 콜라보 키 비주얼, 모바일 첫 등장 문구 포함",
+   "Visual principal de la Unidad-04 con Shinji, Asuka y Rei, debut en móvil",
+   "Visuel principal de l'Unité-04 avec Shinji, Asuka et Rei, début sur mobile"
+  ],
+  "gal1": [
+   "4 號機 Rapid Borer 攻擊遊戲畫面與全身設定圖",
+   "4 號機 Rapid Borer 攻擊遊戲畫面與全身設定圖",
+   "4 号机 Rapid Borer 攻击游戏画面与全身设定图",
+   "Eva-04 Rapid Borer attack screenshot and full-body artwork",
+   "4号機ラピッドボーラー攻撃画面と全身設定画",
+   "4호기 래피드 보러 공격 화면과 전신 설정화",
+   "Pantalla de ataque Rapid Borer de la Unidad-04 y arte de cuerpo completo",
+   "Écran d'attaque Rapid Borer de l'Unité-04 et illustration en pied"
+  ],
+  "gal2": [
+   "Strike in Unison 任務對戰初號機與第 10 使徒的遊戲畫面",
+   "Strike in Unison 任務對戰初號機與第 10 使徒的遊戲畫面",
+   "Strike in Unison 任务对战初号机与第 10 使徒的游戏画面",
+   "Strike in Unison quest battle screenshots against Eva-01 and the Tenth Angel",
+   "Strike in Unisonクエストで初号機・第10使徒と戦う画面",
+   "Strike in Unison 퀘스트에서 초호기·제10사도와 싸우는 화면",
+   "Pantallas de la misión Strike in Unison contra la Unidad-01 y el Décimo Ángel",
+   "Écrans de la quête Strike in Unison contre l'Unité-01 et le Dixième Ange"
+  ],
+  "gal3": [
+   "福音戰士風格房間家具與召喚券相關遊戲畫面",
+   "福音戰士風格房間家具與召喚券相關遊戲畫面",
+   "福音战士风格房间家具与召唤券相关游戏画面",
+   "Evangelion-themed room furniture and spawn-related screenshots",
+   "エヴァンゲリオン風ルーム家具と召喚関連画面",
+   "에반게리온풍 룸 가구와 소환 관련 화면",
+   "Muebles de habitación Evangelion y pantallas de invocación",
+   "Meubles de chambre Evangelion et écrans d'invocation"
+  ],
+  "gal4": [
+   "UR 裝備卡：3 號機頭部、第十使徒之杖、第四使徒之弓",
+   "UR 裝備卡：3 號機頭部、第十使徒之杖、第四使徒之弓",
+   "UR 装备卡：3 号机头部、第十使徒之杖、第四使徒之弓",
+   "UR Gear cards: Unit-03 Head, Tenth Angel's Staff, Fourth Angel's Bow",
+   "UR装備カード：3号機ヘッド、第十使徒の杖、第四使徒の弓",
+   "UR 장비 카드: 3호기 헤드, 제10사도의 지팡이, 제4사도의 활",
+   "Cartas UR: Cabeza Unidad-03, Bastón del Décimo Ángel, Arco del Cuarto Ángel",
+   "Cartes UR : Tête Unité-03, Bâton du Dixième Ange, Arc du Quatrième Ange"
+  ],
+  "gal5": [
+   "Eva Pilot 真嗣駕駛服全身圖與技能畫面",
+   "Eva Pilot 真嗣駕駛服全身圖與技能畫面",
+   "Eva Pilot 真嗣驾驶服全身图与技能画面",
+   "Eva Pilot Shinji plugsuit full-body artwork and skill screenshot",
+   "Eva Pilotシンジのプラグスーツ全身画とスキル画面",
+   "Eva Pilot 신지 플러그슈트 전신화와 스킬 화면",
+   "Arte completo de Eva Pilot Shinji en traje de piloto y pantalla de habilidad",
+   "Illustration en pied d'Eva Pilot Shinji en combinaison et écran de compétence"
+  ],
+  "gal6": [
+   "Eva Pilot 明日香駕駛服全身圖與技能畫面",
+   "Eva Pilot 明日香駕駛服全身圖與技能畫面",
+   "Eva Pilot 明日香驾驶服全身图与技能画面",
+   "Eva Pilot Asuka plugsuit full-body artwork and skill screenshot",
+   "Eva Pilotアスカのプラグスーツ全身画とスキル画面",
+   "Eva Pilot 아스카 플러그슈트 전신화와 스킬 화면",
+   "Arte completo de Eva Pilot Asuka en traje de piloto y pantalla de habilidad",
+   "Illustration en pied d'Eva Pilot Asuka en combinaison et écran de compétence"
+  ],
+  "gal7": [
+   "4 號機與真嗣、薰的合作主視覺，寫有幻之 4 號機參戰",
+   "4 號機與真嗣、薰的合作主視覺，寫有幻之 4 號機參戰",
+   "4 号机与真嗣、薰的合作主视觉，写有幻之 4 号机参战",
+   "Collaboration key visual of Unit-04 with Shinji and Kaworu, announcing the phantom Unit-04 joins",
+   "4号機とシンジ・カヲルのコラボキービジュアル、幻の4号機参戦の文字入り",
+   "4호기와 신지·가오루 콜라보 키 비주얼, 환상의 4호기 참전 문구 포함",
+   "Visual principal de la Unidad-04 con Shinji y Kaworu, la Unidad-04 fantasma se une",
+   "Visuel principal de l'Unité-04 avec Shinji et Kaworu, l'Unité-04 fantôme rejoint"
+  ],
+  "gal8": [
+   "4 號機緊急參戰宣傳圖與遊戲畫面",
+   "4 號機緊急參戰宣傳圖與遊戲畫面",
+   "4 号机紧急参战宣传图与游戏画面",
+   "Unit-04 emergency deployment artwork with gameplay screenshot",
+   "4号機緊急参戦ビジュアルとゲーム画面",
+   "4호기 긴급 참전 비주얼과 게임 화면",
+   "Arte de despliegue urgente de la Unidad-04 con pantalla de juego",
+   "Illustration de déploiement urgent de l'Unité-04 avec écran de jeu"
+  ],
+  "gal9": [
+   "Unison League×福音戰士合作畫面拼圖，包括 UNISON CHANCE",
+   "Unison League×福音戰士合作畫面拼圖，包括 UNISON CHANCE",
+   "Unison League×福音战士合作画面拼图，包括 UNISON CHANCE",
+   "Unison League × Evangelion collaboration screenshot collage including UNISON CHANCE",
+   "ユニゾンリーグ×エヴァンゲリオン画面コラージュ、UNISON CHANCE含む",
+   "유니즌 리그×에반게리온 화면 콜라주, UNISON CHANCE 포함",
+   "Collage de pantallas Unison League × Evangelion con UNISON CHANCE",
+   "Collage d'écrans Unison League × Evangelion avec UNISON CHANCE"
+  ],
+  "gal10": [
+   "限定任務、房間與角色狀態的遊戲畫面",
+   "限定任務、房間與角色狀態的遊戲畫面",
+   "限定任务、房间与角色状态的游戏画面",
+   "Limited quest, room and character status screenshots",
+   "限定クエスト、ルーム、キャラクターステータス画面",
+   "한정 퀘스트, 룸, 캐릭터 스테이터스 화면",
+   "Pantallas de misión limitada, habitación y estado de personaje",
+   "Écrans de quête limitée, chambre et statut de personnage"
+  ],
+  "gal11": [
+   "Limimin×第 4 使徒限定模型抽獎圖，標示全長 17 厘米、本體 11 厘米、410 名",
+   "Limimin×第 4 使徒限定模型抽獎圖，標示全長 17 厘米、本體 11 厘米、410 名",
+   "Limimin×第 4 使徒限定模型抽奖图，标示全长 17 厘米、本体 11 厘米、410 名",
+   "Limimin × Fourth Angel limited figure prize image marked 17 cm total, 11 cm body, 410 winners",
+   "リミミン×第4使徒限定フィギュア抽選画像、全長17cm・本体11cm・410名明記",
+   "리미민×제4사도 한정 피규어 추첨 이미지, 전장 17cm·본체 11cm·410명 명기",
+   "Imagen del sorteo Limimin × Cuarto Ángel, 17 cm total, cuerpo 11 cm, 410 ganadores",
+   "Image du tirage Limimin × Quatrième Ange, 17 cm total, corps 11 cm, 410 gagnants"
+  ],
+  "gal12": [
+   "《Unison League》×福音戰士合作主視覺，初號機與賽車女郎角色登場",
+   "《Unison League》×福音戰士合作主視覺，初號機與賽車女郎角色登場",
+   "《Unison League》×福音战士合作主视觉，初号机与赛车女郎角色登场",
+   "Unison League x Evangelion key visual with Unit-01 and Race Queen characters",
+   "『ユニゾンリーグ』×エヴァンゲリオンのキービジュアル、初号機とレースクイーン登場",
+   "유니즌 리그 × 에반게리온 키 비주얼, 초호기와 레이스 퀸 등장",
+   "Imagen principal de Unison League x Evangelion con la Unidad-01 y Race Queens",
+   "Visuel Unison League x Evangelion avec l'Unité-01 et les Race Queens"
+  ],
+  "gal13": [
+   "登入贈送的賽車女郎綾波麗與遊戲畫面",
+   "登入贈送的賽車女郎綾波麗與遊戲畫面",
+   "登入赠送的赛车女郎绫波丽与游戏画面",
+   "Race Queen Rei Ayanami login gift and gameplay screen",
+   "ログイン配布のレースクイーン綾波レイとゲーム画面",
+   "로그인 지급 레이스 퀸 아야나미 레이와 게임 화면",
+   "Rei Ayanami Race Queen de regalo por iniciar sesión y pantalla de juego",
+   "Rei Ayanami Race Queen offerte à la connexion et écran de jeu"
+  ],
+  "gal14": [
+   "賽車女郎麗、明日香與真嗣的任務畫面",
+   "賽車女郎麗、明日香與真嗣的任務畫面",
+   "赛车女郎丽、明日香与真嗣的任务画面",
+   "Quest screens with Race Queen Rei, Asuka and Shinji",
+   "レースクイーン・レイ、アスカ、シンジのクエスト画面",
+   "레이스 퀸 레이·아스카·신지 퀘스트 화면",
+   "Pantallas de misión con Rei, Asuka y Shinji Race Queen",
+   "Écrans de quête avec Rei, Asuka et Shinji Race Queen"
+  ],
+  "gal15": [
+   "大廳警報與初號機 Unison Attack 畫面",
+   "大廳警報與初號機 Unison Attack 畫面",
+   "大厅警报与初号机 Unison Attack 画面",
+   "Lobby alarm warning and Unit-01 Unison Attack screens",
+   "ロビーの警報と初号機Unison Attack画面",
+   "로비 경보와 초호기 Unison Attack 화면",
+   "Alarma en el vestíbulo y Unison Attack de la Unidad-01",
+   "Alarme du hall et Unison Attack de l'Unité-01"
+  ],
+  "gal16": [
+   "SSR 對使徒大劍、N2 爆雷與朗基努斯之槍裝備",
+   "SSR 對使徒大劍、N2 爆雷與朗基努斯之槍裝備",
+   "SSR 对使徒大剑、N2 爆雷与朗基努斯之枪装备",
+   "SSR Anti-Angel Greatsword, N2 Missile and Spear of Longinus gear",
+   "SSR対使徒大剣・N2爆雷・ロンギヌスの槍ギア",
+   "SSR 대 사도 대검·N2 미사일·롱기누스의 창 기어",
+   "Equipo SSR: espadón antiángel, misil N2 y lanza de Longinus",
+   "Équipement SSR : grande épée anti-ange, missile N2 et lance de Longinus"
+  ],
+  "gal17": [
+   "合作公布橫額，初號機與「Intensification Begins」字樣",
+   "合作公布橫額，初號機與「Intensification Begins」字樣",
+   "合作公布横额，初号机与“Intensification Begins”字样",
+   "Collaboration announcement banner with Unit-01 and Intensification Begins text",
+   "コラボ発表バナー、初号機とIntensification Beginsの文字",
+   "콜라보 발표 배너, 초호기와 Intensification Begins 문구",
+   "Pancarta del anuncio con la Unidad-01 y el texto Intensification Begins",
+   "Bannière d'annonce avec l'Unité-01 et le texte Intensification Begins"
+  ],
+  "gal18": [
+   "合作任務、初號機賽車與角色自訂畫面三聯圖",
+   "合作任務、初號機賽車與角色自訂畫面三聯圖",
+   "合作任务、初号机赛车与角色自订画面三联图",
+   "Triptych of collaboration quests, Unit-01 racing machine and character customisation",
+   "コラボクエスト・初号機レーシングマシン・キャラカスタマイズの三連画面",
+   "콜라보 퀘스트·초호기 레이싱 머신·캐릭터 커스터마이징 3연 화면",
+   "Tríptico de misiones, máquina de carreras Unidad-01 y personalización",
+   "Triptyque : quêtes, machine de course Unité-01 et personnalisation"
+  ],
+  "gal19": [
+   "Limimin 與第 4 使徒融合的新角色",
+   "Limimin 與第 4 使徒融合的新角色",
+   "Limimin 与第 4 使徒融合的新角色",
+   "New character fusing Limimin with the 4th Angel",
+   "リミミンと第4の使徒が融合した新キャラ",
+   "리미민과 제4사도가 융합한 새 캐릭터",
+   "Nuevo personaje que fusiona a Limimin con el 4.º Ángel",
+   "Nouveau personnage fusionnant Limimin et le 4e Ange"
+  ],
+  "gal20": [
+   "《Unison League》×福音戰士聯動主視覺，初號機與角色登場",
+   "《Unison League》×福音戰士聯動主視覺，初號機與角色登場",
+   "《Unison League》×福音战士联动主视觉，初号机与角色登场",
+   "Unison League x Evangelion key visual with Unit-01 and characters",
+   "『ユニゾンリーグ』×エヴァンゲリオンのキービジュアル",
+   "유니즌 리그 × 에반게리온 키 비주얼",
+   "Imagen principal de Unison League x Evangelion",
+   "Visuel Unison League x Evangelion"
+  ],
+  "gal21": [
+   "聯動任務、Unison Chance 與綾波麗自訂畫面",
+   "聯動任務、Unison Chance 與綾波麗自訂畫面",
+   "联动任务、Unison Chance 与绫波丽自订画面",
+   "Collaboration quest, Unison Chance and Rei customisation screens",
+   "コラボクエスト・ユニゾンチャンス・レイのカスタマイズ画面",
+   "콜라보 퀘스트·유니즌 찬스·레이 커스터마이징 화면",
+   "Misión, Unison Chance y personalización de Rei",
+   "Quête, Unison Chance et personnalisation de Rei"
+  ],
+  "gal22": [
+   "初號機、初號機賽車與初號機攻擊畫面三聯圖",
+   "初號機、初號機賽車與初號機攻擊畫面三聯圖",
+   "初号机、初号机赛车与初号机攻击画面三联图",
+   "Triptych of Unit-01, Unit-01 racing machine and Unit-01 attack",
+   "初号機・初号機レーシングマシン・初号機攻撃の三連画面",
+   "초호기·초호기 레이싱 머신·초호기 공격 3연 화면",
+   "Tríptico de la Unidad-01, su máquina de carreras y su ataque",
+   "Triptyque Unité-01, machine de course et attaque"
+  ],
+  "gal23": [
+   "Limimin×第 4 使徒限定模型抽選 410 名宣傳圖",
+   "Limimin×第 4 使徒限定模型抽選 410 名宣傳圖",
+   "Limimin×第 4 使徒限定模型抽选 410 名宣传图",
+   "Limimin x 4th Angel limited figure lottery for 410 winners",
+   "リミミン×第4の使徒限定フィギュア抽選410名の告知画像",
+   "리미민 × 제4사도 한정 피규어 추첨 410명 안내 이미지",
+   "Sorteo de la figura limitada Limimin x 4.º Ángel para 410 ganadores",
+   "Tirage de la figurine limitée Limimin x 4e Ange pour 410 gagnants"
+  ],
+  "gal24": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 相關圖片",
-   "《Unison League》同《乖離性百萬亞瑟王》聯乘（2016） — 相關圖片",
+   "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 相關圖片",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 相关图片",
    "Unison League and Kai-Ri-Sei Million Arthur collabs (2016) — related image",
    "『ユニゾンリーグ』と『乖離性ミリオンアーサー』コラボ（2016） — 関連画像",
@@ -175,7 +604,7 @@
    "Colaboraciones Unison League y Kai-Ri-Sei Million Arthur (2016) — imagen relacionada",
    "Collaborations Unison League et Kai-Ri-Sei Million Arthur (2016) — image associée"
   ],
-  "gal1": [
+  "gal25": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 1",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 1",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 1",
@@ -185,7 +614,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 1",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 1"
   ],
-  "gal2": [
+  "gal26": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 2",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 2",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 2",
@@ -195,7 +624,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 2",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 2"
   ],
-  "gal3": [
+  "gal27": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 3",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 3",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 3",
@@ -205,7 +634,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 3",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 3"
   ],
-  "gal4": [
+  "gal28": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 4",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 4",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 4",
@@ -215,7 +644,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 4",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 4"
   ],
-  "gal5": [
+  "gal29": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 5",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 5",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 5",
@@ -225,7 +654,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 5",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 5"
   ],
-  "gal6": [
+  "gal30": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 6",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 6",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 6",
@@ -235,7 +664,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 6",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 6"
   ],
-  "gal7": [
+  "gal31": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 7",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 7",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 7",
@@ -245,7 +674,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 7",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 7"
   ],
-  "gal8": [
+  "gal32": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 8",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 8",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 8",
@@ -255,7 +684,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 8",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 8"
   ],
-  "gal9": [
+  "gal33": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 9",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 9",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 9",
@@ -265,7 +694,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 9",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 9"
   ],
-  "gal10": [
+  "gal34": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 10",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 10",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 10",
@@ -275,7 +704,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 10",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 10"
   ],
-  "gal11": [
+  "gal35": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 11",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 11",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 11",
@@ -285,7 +714,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 11",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 11"
   ],
-  "gal12": [
+  "gal36": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 12",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 12",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 12",
@@ -295,7 +724,7 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Imagen 12",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 12"
   ],
-  "gal13": [
+  "gal37": [
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 13",
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — 圖 13",
    "《Unison League》与《乖离性百万亚瑟王》联乘（2016） — 图 13",
@@ -306,21 +735,22 @@
    "《Unison League》與《乖離性百萬亞瑟王》聯乘（2016） — Image 13"
   ]
  },
- "extraCloseDiv": false,
  "publishedAt": "2016-05-16",
  "publishedStatus": "provisional",
  "eventPeriod": {
   "start": "2016",
-  "end": null
+  "end": "2016-09-08"
  },
  "coverage": {
-  "sourceImages": 14,
-  "detailsChecked": true
+  "sourceImages": 38,
+  "detailsChecked": true,
+  "imagesOmitted": "Batch82: 24 images synced stage-tagged from news:unison-league-evangelion-unit04-global-20160826 (7, 2016-08-26), news:eva-1953 (5, 2016-08-22), news:unison-league-evangelion-global-20160812 (8, 2016-08-15) and news:eva-1922 (4, 2016-08-10); 14 pre-existing images retained after them. Generic gameplay collage omitted in source news."
  },
  "related": [
-  "news:unison-league-evangelion-global-20160812",
   "news:unison-league-evangelion-unit04-global-20160826",
-  "news:eva-1922",
-  "news:eva-1953"
- ]
+  "news:eva-1953",
+  "news:unison-league-evangelion-global-20160812",
+  "news:eva-1922"
+ ],
+ "updatedAt": "2026-12-30"
 }
