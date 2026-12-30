@@ -1,83 +1,163 @@
 {
- "id": "eva-1657",
- "publishedAt": "2016-05-24",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/1657",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-05-24"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "「EVA T PARTY 2016 in IKEBUKURO」餘下 1 星期至 5 月 31 日！！ EVA T PARTY 2016 in Ikebukuro: one week left, until 31 May! 「EVA T PARTY 2016 in IKEBUKURO」残り1週間5月31日まで！！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/1657",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 5 月 24 日",
-   "2016 年 5 月 24 日",
-   "2016 年 5 月 24 日",
-   "24 May 2016",
-   "2016年5月24日",
-   "2016년 5월 24일",
-   "24 may 2016",
-   "24 mai 2016"
+  "id": "eva-1657",
+  "publishedAt": "2016-05-24",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-04-29",
+    "end": "2016-05-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/1657",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-05-24"
+    }
   ],
-  "t": [
-   "「EVA T PARTY 2016 in IKEBUKURO」餘下 1 星期至 5 月 31 日！！",
-   "「EVA T PARTY 2016 in IKEBUKURO」餘下 1 星期至 5 月 31 日！！",
-   "「EVA T PARTY 2016 in IKEBUKURO」余下 1 星期至 5 月 31 日！！",
-   "EVA T PARTY 2016 in Ikebukuro: one week left, until 31 May!",
-   "「EVA T PARTY 2016 in IKEBUKURO」残り1週間5月31日まで！！",
-   "'EVA T PARTY 2016 in IKEBUKURO' 남은 1주일 5월 31일까지!!",
-   "EVA T PARTY 2016 en Ikebukuro: última semana, hasta el 31 de mayo",
-   "EVA T PARTY 2016 à Ikebukuro: dernière semaine, jusqu'au 31 mai"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVA T PARTY 2016 in IKEBUKURO 在 EVANGELION STORE TOKYO-01 舉行至 5 月 31 日，週替發售的 Eva Collection T 恤全 5 種齊集。",
-   "EVA T PARTY 2016 in IKEBUKURO 喺 EVANGELION STORE TOKYO-01 舉行至 5 月 31 日，週替發售嘅 Eva Collection T 恤全 5 種齊集。",
-   "EVA T PARTY 2016 in IKEBUKURO 在 EVANGELION STORE TOKYO-01 举行至 5 月 31 日，周替发售的 Eva Collection T 恤全 5 种齐集。",
-   "EVA T PARTY 2016 in Ikebukuro ran until 31 May at Evangelion Store Tokyo-01, with all five weekly Eva Collection tees assembled.",
-   "EVA T PARTY 2016 in IKEBUKUROはEVANGELION STORE TOKYO-01で5月31日まで。週替わりエヴァコレTシャツ全5種類が勢ぞろい。",
-   "EVA T PARTY 2016 in IKEBUKURO는 에반게리온 스토어 도쿄-01에서 5월 31일까지. 주간 교체 에바 콜레 티셔츠 전 5종이 모였다.",
-   "EVA T PARTY 2016 en Ikebukuro duró hasta el 31 de mayo en Evangelion Store Tokyo-01, con las cinco camisetas semanales reunidas.",
-   "EVA T PARTY 2016 à Ikebukuro jusqu'au 31 mai à l'Evangelion Store Tokyo-01, les cinq t-shirts hebdomadaires réunis."
+  "search": "EVA T PARTY 2016 IKEBUKURO 池袋 エヴァコレTシャツ Eva Collection T恤 EVANGELION STORE TOKYO-01 明信片 ポストカード postcard SDAT |cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ee625384b78c5f9c590e58d4a7dcfd94.webp",
+  "link": "https://www.eva-info.jp/1657",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 5 月 24 日",
+      "2016 年 5 月 24 日",
+      "2016 年 5 月 24 日",
+      "24 May 2016",
+      "2016年5月24日",
+      "2016년 5월 24일",
+      "24 may 2016",
+      "24 mai 2016"
+    ],
+    "t": [
+      "「EVA T PARTY 2016 in IKEBUKURO」餘下1星期至5月31日！！",
+      "「EVA T PARTY 2016 in IKEBUKURO」餘下1星期至5月31日！！",
+      "“EVA T PARTY 2016 in IKEBUKURO”余下1星期至5月31日！！",
+      "EVA T PARTY 2016 in Ikebukuro: one week left, until 31 May!",
+      "「EVA T PARTY 2016 in IKEBUKURO」残り1週間5月31日まで！！",
+      "'EVA T PARTY 2016 in IKEBUKURO' 남은 1주일, 5월 31일까지!!",
+      "EVA T PARTY 2016 en Ikebukuro: ¡queda una semana, hasta el 31 de mayo!",
+      "EVA T PARTY 2016 à Ikebukuro : plus qu'une semaine, jusqu'au 31 mai !"
+    ],
+    "short": [
+      "EVA T PARTY 2016 in IKEBUKURO 2016年4月29日至5月31日在 EVANGELION STORE TOKYO-01 舉行，週替發售的 Eva Collection T恤全5種齊集，每買一件T恤隨機贈原創明信片一張。",
+      "EVA T PARTY 2016 in IKEBUKURO 2016年4月29日至5月31日在 EVANGELION STORE TOKYO-01 舉行，週替發售的 Eva Collection T恤全5種齊集，每買一件T恤隨機贈原創明信片一張。",
+      "EVA T PARTY 2016 in IKEBUKURO 2016年4月29日至5月31日在 EVANGELION STORE TOKYO-01 举行，周替发售的 Eva Collection T恤全5种齐集，每买一件T恤随机赠原创明信片一张。",
+      "EVA T PARTY 2016 in Ikebukuro ran 29 April-31 May 2016 at Evangelion Store Tokyo-01, with all five weekly Eva Collection tees assembled and one random original postcard per tee bought.",
+      "EVA T PARTY 2016 in IKEBUKUROは2016年4月29日から5月31日までEVANGELION STORE TOKYO-01で開催。週替わり発売のエヴァコレTシャツ全5種類が勢ぞろいし、Tシャツ1点購入ごとにオリジナルポストカードをランダムで1枚プレゼントした。",
+      "EVA T PARTY 2016 in IKEBUKURO는 2016년 4월 29일부터 5월 31일까지 에반게리온 스토어 도쿄-01에서 개최됐으며, 주간 교체 발매된 에바 콜레 티셔츠 전 5종이 모였고 티셔츠 1점 구매마다 오리지널 엽서를 랜덤 1장 증정했다.",
+      "EVA T PARTY 2016 en Ikebukuro se celebró del 29 de abril al 31 de mayo de 2016 en Evangelion Store Tokyo-01, con las cinco camisetas semanales Eva Collection reunidas y una postal original al azar por camiseta comprada.",
+      "EVA T PARTY 2016 à Ikebukuro s'est tenu du 29 avril au 31 mai 2016 à l'Evangelion Store Tokyo-01, avec les cinq t-shirts hebdomadaires Eva Collection réunis et une carte postale originale au hasard par t-shirt acheté."
+    ],
+    "full": [
+      "<h4>概要</h4><p>「EVA T PARTY 2016 in IKEBUKURO」於2016年4月29日（星期五、公眾假期）至5月31日（星期二）在 EVANGELION STORE TOKYO-01 舉行；5月24日公布時餘下1星期。為紀念舉行而週替發售的「Eva Collection T恤」（エヴァコレTシャツ）全5種當時已經齊集，店內另有許多其他T恤。</p><h4>詳情</h4><p>全5種圖示為：碇真嗣的藍色 SDAT 圖案、綾波麗的灰色口袋圖案、式波・明日香・蘭格雷的紅色「02」圖案、真希波・真理・伊拉絲多莉亞斯的深綠色迷彩圖案、渚薰的深藍色「THERE IS HOPE THERE IS ALWAYS HOPE.」字樣（圖示 HOPE 字樣在暗處發光）。購買特典：期間內在 EVANGELION STORE TOKYO-01 每購買一件T恤，隨機贈送「EVA T PARTY 原創明信片」全5種中的一張；特典數量有限，送完即止，規格與內容可能未預告變更。</p><h4>相關資訊</h4><p>官方公布：<a href=\"https://www.eva-info.jp/1657\">EVA INFO</a>。原文連結的 EVANGELION STORE 新聞頁現時轉至店舖一覽頁，未能再核對當年頁面內容。</p>",
+      "<h4>概要</h4><p>「EVA T PARTY 2016 in IKEBUKURO」於2016年4月29日（星期五、公眾假期）至5月31日（星期二）在 EVANGELION STORE TOKYO-01 舉行；5月24日公布時餘下1星期。為紀念舉行而週替發售的「Eva Collection T恤」（エヴァコレTシャツ）全5種當時已經齊集，店內另有許多其他T恤。</p><h4>詳情</h4><p>全5種圖示為：碇真嗣的藍色 SDAT 圖案、綾波麗的灰色口袋圖案、式波・明日香・蘭格雷的紅色「02」圖案、真希波・真理・伊拉絲多莉亞斯的深綠色迷彩圖案、渚薰的深藍色「THERE IS HOPE THERE IS ALWAYS HOPE.」字樣（圖示 HOPE 字樣在暗處發光）。購買特典：期間內在 EVANGELION STORE TOKYO-01 每購買一件T恤，隨機贈送「EVA T PARTY 原創明信片」全5種中的一張；特典數量有限，送完即止，規格與內容可能未預告變更。</p><h4>相關資訊</h4><p>官方公布：<a href=\"https://www.eva-info.jp/1657\">EVA INFO</a>。原文連結的 EVANGELION STORE 新聞頁現時轉至店舖一覽頁，未能再核對當年頁面內容。</p>",
+      "<h4>概要</h4><p>“EVA T PARTY 2016 in IKEBUKURO”于2016年4月29日（星期五、公众假期）至5月31日（星期二）在 EVANGELION STORE TOKYO-01 举行；5月24日公布时余下1星期。为纪念举行而周替发售的“Eva Collection T恤”（エヴァコレTシャツ）全5种当时已经齐集，店内另有许多其他T恤。</p><h4>详情</h4><p>全5种图示为：碇真嗣的蓝色 SDAT 图案、绫波丽的灰色口袋图案、式波・明日香・兰格雷的红色“02”图案、真希波・真理・伊拉丝多莉亚斯的深绿色迷彩图案、渚薰的深蓝色“THERE IS HOPE THERE IS ALWAYS HOPE.”字样（图示 HOPE 字样在暗处发光）。购买特典：期间内在 EVANGELION STORE TOKYO-01 每购买一件T恤，随机赠送“EVA T PARTY 原创明信片”全5种中的一张；特典数量有限，送完即止，规格与内容可能未预告变更。</p><h4>相关信息</h4><p>官方公布：<a href=\"https://www.eva-info.jp/1657\">EVA INFO</a>。原文链接的 EVANGELION STORE 新闻页现时转至店舖一览页，未能再核对当年页面内容。</p>",
+      "<h4>Overview</h4><p>EVA T PARTY 2016 in Ikebukuro ran from Friday 29 April 2016 (public holiday) to Tuesday 31 May at Evangelion Store Tokyo-01; one week remained at the 24 May announcement. All five weekly-release Eva Collection tees were then assembled, alongside many other tees in store.</p><h4>Details</h4><p>The five designs shown were Shinji Ikari's blue SDAT design, Rei Ayanami's grey pocket design, Asuka Shikinami Langley's red 02 design, Mari Makinami Illustrious's dark-green camouflage design, and Kaworu Nagisa's navy THERE IS HOPE THERE IS ALWAYS HOPE. wording (HOPE shown glowing in the dark). Purchase gift: one EVA T PARTY original postcard at random from five for each tee bought at Evangelion Store Tokyo-01 during the period; gifts were limited and specifications or contents could change without notice.</p><h4>Related</h4><p>Official announcement: <a href=\"https://www.eva-info.jp/1657\">EVA INFO</a>. The linked Evangelion Store news page now redirects to the store list, so its 2016 content could not be rechecked.</p>",
+      "<h4>概要</h4><p>「EVA T PARTY 2016 in IKEBUKURO」は2016年4月29日（金・祝）から5月31日（火）までEVANGELION STORE TOKYO-01で開催され、5月24日の発表時点で残り1週間だった。開催記念に週替わりで発売された「エヴァコレTシャツ」全5種類が勢ぞろいし、店内には他にも多くのTシャツがあった。</p><h4>詳細</h4><p>全5種は画像より、碇シンジの青いSDAT柄、綾波レイのグレーのポケット柄、式波・アスカ・ラングレーの赤い「02」柄、真希波・マリ・イラストリアスの深緑カモフラージュ柄、渚カヲルの紺色「THERE IS HOPE THERE IS ALWAYS HOPE.」文字（HOPEが暗所で光る様子も図示）。購入特典として、期間中EVANGELION STORE TOKYO-01でTシャツを1点購入ごとに「EVA T PARTY オリジナルポストカード」全5種からランダムで1枚をプレゼントした。特典数には限りがあり、仕様・内容は予告なく変更になる場合があった。</p><h4>関連情報</h4><p>公式発表：<a href=\"https://www.eva-info.jp/1657\">EVA INFO</a>。リンク先のEVANGELION STOREニュースページは現在店舗一覧へ転送され、当時の内容は再確認できなかった。</p>",
+      "<h4>개요</h4><p>'EVA T PARTY 2016 in IKEBUKURO'는 2016년 4월 29일 금요일 공휴일부터 5월 31일 화요일까지 에반게리온 스토어 도쿄-01에서 개최됐으며, 5월 24일 발표 시점에 1주일이 남아 있었다. 개최 기념으로 주간 교체 발매된 '에바 콜레 티셔츠' 전 5종이 모였고 매장에는 다른 티셔츠도 많았다.</p><h4>상세</h4><p>전 5종은 이미지 기준 이카리 신지의 파란 SDAT 무늬, 아야나미 레이의 회색 포켓 무늬, 시키나미 아스카 랑그레이의 빨간 '02' 무늬, 마키나미 마리 일러스트리어스의 짙은 녹색 카무플라주 무늬, 나기사 카오루의 남색 'THERE IS HOPE THERE IS ALWAYS HOPE.' 문구(HOPE가 어두운 곳에서 빛나는 모습도 표시)였다. 구매 특전으로 기간 중 에반게리온 스토어 도쿄-01에서 티셔츠 1점 구매마다 'EVA T PARTY 오리지널 엽서' 전 5종 중 랜덤 1장을 증정했다. 특전 수량은 한정됐고 사양과 내용은 예고 없이 바뀔 수 있었다.</p><h4>관련 정보</h4><p>공식 발표: <a href=\"https://www.eva-info.jp/1657\">EVA INFO</a>. 링크된 에반게리온 스토어 뉴스 페이지는 현재 매장 목록으로 이동해 당시 내용을 다시 확인할 수 없었다.</p>",
+      "<h4>Resumen</h4><p>EVA T PARTY 2016 en Ikebukuro se celebró del viernes 29 de abril de 2016 (festivo) al martes 31 de mayo en Evangelion Store Tokyo-01; quedaba una semana en el anuncio del 24 de mayo. Las cinco camisetas Eva Collection de salida semanal ya estaban reunidas, junto a muchas otras en la tienda.</p><h4>Detalles</h4><p>Los cinco diseños mostrados eran el SDAT azul de Shinji Ikari, el bolsillo gris de Rei Ayanami, el 02 rojo de Asuka Shikinami Langley, el camuflaje verde oscuro de Mari Makinami Illustrious y el texto azul marino THERE IS HOPE THERE IS ALWAYS HOPE. de Kaworu Nagisa (HOPE brillando en la oscuridad). Regalo de compra: una postal original EVA T PARTY al azar entre cinco por cada camiseta comprada en Evangelion Store Tokyo-01 durante el periodo; los regalos eran limitados y las especificaciones o contenidos podían cambiar sin aviso.</p><h4>Relacionado</h4><p>Anuncio oficial: <a href=\"https://www.eva-info.jp/1657\">EVA INFO</a>. La página de noticias enlazada de Evangelion Store redirige ahora a la lista de tiendas, por lo que su contenido de 2016 no pudo revisarse.</p>",
+      "<h4>Aperçu</h4><p>EVA T PARTY 2016 à Ikebukuro s'est tenu du vendredi 29 avril 2016 (jour férié) au mardi 31 mai à l'Evangelion Store Tokyo-01 ; il restait une semaine lors de l'annonce du 24 mai. Les cinq t-shirts Eva Collection à sortie hebdomadaire étaient alors réunis, avec beaucoup d'autres t-shirts en magasin.</p><h4>Détails</h4><p>Les cinq modèles montrés étaient le SDAT bleu de Shinji Ikari, la poche grise de Rei Ayanami, le 02 rouge d'Asuka Shikinami Langley, le camouflage vert foncé de Mari Makinami Illustrious et le texte bleu marine THERE IS HOPE THERE IS ALWAYS HOPE. de Kaworu Nagisa (HOPE brillant dans le noir). Cadeau d'achat : une carte postale originale EVA T PARTY au hasard parmi cinq pour chaque t-shirt acheté à l'Evangelion Store Tokyo-01 pendant la période ; les cadeaux étaient limités et les spécifications ou contenus pouvaient changer sans préavis.</p><h4>Liens</h4><p>Annonce officielle : <a href=\"https://www.eva-info.jp/1657\">EVA INFO</a>. La page d'actualités Evangelion Store liée redirige désormais vers la liste des magasins, son contenu de 2016 n'a donc pas pu être revérifié.</p>"
+    ],
+    "d": [
+      "EVA T PARTY 2016 in IKEBUKURO 2016年4月29日至5月31日在 EVANGELION STORE TOKYO-01 舉行，週替發售的 Eva Collection T恤全5種齊集，每買一件T恤隨機贈原創明信片一張。",
+      "EVA T PARTY 2016 in IKEBUKURO 2016年4月29日至5月31日在 EVANGELION STORE TOKYO-01 舉行，週替發售的 Eva Collection T恤全5種齊集，每買一件T恤隨機贈原創明信片一張。",
+      "EVA T PARTY 2016 in IKEBUKURO 2016年4月29日至5月31日在 EVANGELION STORE TOKYO-01 举行，周替发售的 Eva Collection T恤全5种齐集，每买一件T恤随机赠原创明信片一张。",
+      "EVA T PARTY 2016 in Ikebukuro ran 29 April-31 May 2016 at Evangelion Store Tokyo-01, with all five weekly Eva Collection tees assembled and one random original postcard per tee bought.",
+      "EVA T PARTY 2016 in IKEBUKUROは2016年4月29日から5月31日までEVANGELION STORE TOKYO-01で開催。週替わり発売のエヴァコレTシャツ全5種類が勢ぞろいし、Tシャツ1点購入ごとにオリジナルポストカードをランダムで1枚プレゼントした。",
+      "EVA T PARTY 2016 in IKEBUKURO는 2016년 4월 29일부터 5월 31일까지 에반게리온 스토어 도쿄-01에서 개최됐으며, 주간 교체 발매된 에바 콜레 티셔츠 전 5종이 모였고 티셔츠 1점 구매마다 오리지널 엽서를 랜덤 1장 증정했다.",
+      "EVA T PARTY 2016 en Ikebukuro se celebró del 29 de abril al 31 de mayo de 2016 en Evangelion Store Tokyo-01, con las cinco camisetas semanales Eva Collection reunidas y una postal original al azar por camiseta comprada.",
+      "EVA T PARTY 2016 à Ikebukuro s'est tenu du 29 avril au 31 mai 2016 à l'Evangelion Store Tokyo-01, avec les cinq t-shirts hebdomadaires Eva Collection réunis et une carte postale originale au hasard par t-shirt acheté."
+    ],
+    "p1": [
+      "期間：2016-04-29 至 2016-05-31",
+      "期間：2016-04-29 至 2016-05-31",
+      "期间：2016-04-29 至 2016-05-31",
+      "Period: 29 Apr-31 May 2016",
+      "期間：2016-04-29～2016-05-31",
+      "기간: 2016-04-29-2016-05-31",
+      "Periodo: 29 abr-31 may 2016",
+      "Période : 29 avr.-31 mai 2016"
+    ],
+    "p2": [
+      "地點：EVANGELION STORE TOKYO-01",
+      "地點：EVANGELION STORE TOKYO-01",
+      "地点：EVANGELION STORE TOKYO-01",
+      "Venue: Evangelion Store Tokyo-01",
+      "場所：EVANGELION STORE TOKYO-01",
+      "장소: 에반게리온 스토어 도쿄-01",
+      "Lugar: Evangelion Store Tokyo-01",
+      "Lieu : Evangelion Store Tokyo-01"
+    ],
+    "gal1": [
+      "店內摺疊展示的 Eva Collection T恤",
+      "店內摺疊展示的 Eva Collection T恤",
+      "店内折叠展示的 Eva Collection T恤",
+      "Folded Eva Collection tees displayed in store",
+      "店内に畳んで展示されたエヴァコレTシャツ",
+      "매장에 접어 전시된 에바 콜레 티셔츠",
+      "Camisetas Eva Collection dobladas en la tienda",
+      "T-shirts Eva Collection pliés en magasin"
+    ],
+    "gal2": [
+      "Eva Collection T恤全5種與角色穿著圖",
+      "Eva Collection T恤全5種與角色穿著圖",
+      "Eva Collection T恤全5种与角色穿著图",
+      "All five Eva Collection tees with character wearing illustrations",
+      "エヴァコレTシャツ全5種とキャラクター着用イラスト",
+      "에바 콜레 티셔츠 전 5종과 캐릭터 착용 일러스트",
+      "Las cinco camisetas Eva Collection con ilustraciones de personajes",
+      "Les cinq t-shirts Eva Collection avec illustrations des personnages"
+    ],
+    "gal3": [
+      "店內T恤展示架與摺疊商品",
+      "店內T恤展示架與摺疊商品",
+      "店内T恤展示架与折叠商品",
+      "In-store tee display shelves and folded goods",
+      "店内のTシャツ展示棚と畳んだ商品",
+      "매장 티셔츠 진열대와 접은 상품",
+      "Estanterías de camisetas y productos doblados en la tienda",
+      "Rayonnages de t-shirts et produits pliés en magasin"
+    ],
+    "gal4": [
+      "店內掛架上的白色圖案T恤與其他T恤",
+      "店內掛架上的白色圖案T恤與其他T恤",
+      "店内挂架上的白色图案T恤与其他T恤",
+      "White graphic tee and other tees on in-store rack",
+      "店内ラックの白いグラフィックTシャツと他のTシャツ",
+      "매장 행거의 흰색 그래픽 티셔츠와 다른 티셔츠",
+      "Camiseta gráfica blanca y otras en el perchero de la tienda",
+      "T-shirt graphique blanc et autres sur portant en magasin"
+    ]
+  },
+  "related": [
+    "collab:f141",
+    "collab:b12"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA T PARTY 2016 in IKEBUKURO 在 EVANGELION STORE TOKYO-01 舉行至 5 月 31 日，週替發售的 Eva Collection T 恤全 5 種齊集。</p><h4>詳情</h4><p>每買一件 T 恤隨機贈送全 5 種原創明信片一張，數量有限。</p>",
-   "<h4>概要</h4><p>EVA T PARTY 2016 in IKEBUKURO 喺 EVANGELION STORE TOKYO-01 舉行至 5 月 31 日，週替發售嘅 Eva Collection T 恤全 5 種齊集。</p><h4>詳情</h4><p>每買一件 T 恤隨機贈送全 5 種原創明信片一張，數量有限。</p>",
-   "<h4>概要</h4><p>EVA T PARTY 2016 in IKEBUKURO 在 EVANGELION STORE TOKYO-01 举行至 5 月 31 日，周替发售的 Eva Collection T 恤全 5 种齐集。</p><h4>详情</h4><p>每买一件 T 恤随机赠送全 5 种原创明信片一张，数量有限。</p>",
-   "<h4>Overview</h4><p>EVA T PARTY 2016 in Ikebukuro ran until 31 May at Evangelion Store Tokyo-01, with all five weekly Eva Collection tees assembled.</p><h4>Details</h4><p>Each T-shirt earned one random postcard of five, while stocks lasted.</p>",
-   "<h4>概要</h4><p>EVA T PARTY 2016 in IKEBUKUROはEVANGELION STORE TOKYO-01で5月31日まで。週替わりエヴァコレTシャツ全5種類が勢ぞろい。</p><h4>詳細</h4><p>Tシャツ1点ごとにオリジナルポストカード全5種からランダム1枚。数に限りあり。</p>",
-   "<h4>개요</h4><p>EVA T PARTY 2016 in IKEBUKURO는 에반게리온 스토어 도쿄-01에서 5월 31일까지. 주간 교체 에바 콜레 티셔츠 전 5종이 모였다.</p><h4>상세</h4><p>티셔츠 1점마다 오리지널 엽서 전 5종 중 랜덤 1장. 수량 한정.</p>",
-   "<h4>Resumen</h4><p>EVA T PARTY 2016 en Ikebukuro duró hasta el 31 de mayo en Evangelion Store Tokyo-01, con las cinco camisetas semanales reunidas.</p><h4>Detalles</h4><p>Cada camiseta regalaba una postal aleatoria de cinco, hasta agotar existencias.</p>",
-   "<h4>Aperçu</h4><p>EVA T PARTY 2016 à Ikebukuro jusqu'au 31 mai à l'Evangelion Store Tokyo-01, les cinq t-shirts hebdomadaires réunis.</p><h4>Détails</h4><p>Un t-shirt offert une carte postale aléatoire parmi cinq, dans la limite des stocks.</p>"
+  "images": [
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2d8784f655ac42003e673ec777bf80e6.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a5498af0584254e12428fe4f2e999acf.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f0ceed4b4cdbdb78a1eaf3cc8d99893.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b5c34513a07e1696787c1cf055919f63.webp",
+      "altKey": "gal4"
+    }
   ],
-  "d": [
-   "EVA T PARTY 2016 in IKEBUKURO 在 EVANGELION STORE TOKYO-01 舉行至 5 月 31 日，週替發售的 Eva Collection T 恤全 5 種齊集。",
-   "EVA T PARTY 2016 in IKEBUKURO 喺 EVANGELION STORE TOKYO-01 舉行至 5 月 31 日，週替發售嘅 Eva Collection T 恤全 5 種齊集。",
-   "EVA T PARTY 2016 in IKEBUKURO 在 EVANGELION STORE TOKYO-01 举行至 5 月 31 日，周替发售的 Eva Collection T 恤全 5 种齐集。",
-   "EVA T PARTY 2016 in Ikebukuro ran until 31 May at Evangelion Store Tokyo-01, with all five weekly Eva Collection tees assembled.",
-   "EVA T PARTY 2016 in IKEBUKUROはEVANGELION STORE TOKYO-01で5月31日まで。週替わりエヴァコレTシャツ全5種類が勢ぞろい。",
-   "EVA T PARTY 2016 in IKEBUKURO는 에반게리온 스토어 도쿄-01에서 5월 31일까지. 주간 교체 에바 콜레 티셔츠 전 5종이 모였다.",
-   "EVA T PARTY 2016 en Ikebukuro duró hasta el 31 de mayo en Evangelion Store Tokyo-01, con las cinco camisetas semanales reunidas.",
-   "EVA T PARTY 2016 à Ikebukuro jusqu'au 31 mai à l'Evangelion Store Tokyo-01, les cinq t-shirts hebdomadaires réunis."
-  ],
-  "p1": [
-   "日期／期間：2016-05-24",
-   "日期／期間：2016-05-24",
-   "日期／期间：2016-05-24",
-   "Date / Period: 2016-05-24",
-   "日付・期間：2016-05-24",
-   "날짜·기간：2016-05-24",
-   "Fecha / periodo: 2016-05-24",
-   "Date / période: 2016-05-24"
-  ]
- }
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-30"
 }

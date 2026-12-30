@@ -1,83 +1,148 @@
 {
- "id": "eva-1671",
- "publishedAt": "2016-05-31",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/1671",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-05-31"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVANGELION STORE TOKYO-01：6 月 1 日起「謝謝爸爸：父親節 Fair」舉行！ Evangelion Store Tokyo-01: Father's Day Fair from 1 June EVANGELION STORE TOKYO-01 ：6/1～「父にありがとう：父の日フェア」開催！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/1671",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 5 月 31 日",
-   "2016 年 5 月 31 日",
-   "2016 年 5 月 31 日",
-   "31 May 2016",
-   "2016年5月31日",
-   "2016년 5월 31일",
-   "31 may 2016",
-   "31 mai 2016"
+  "id": "eva-1671",
+  "publishedAt": "2016-05-31",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-06-01",
+    "end": "2016-06-30"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/1671",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-05-31"
+    }
   ],
-  "t": [
-   "EVANGELION STORE TOKYO-01：6 月 1 日起「謝謝爸爸：父親節 Fair」舉行！",
-   "EVANGELION STORE TOKYO-01：6 月 1 日起「謝謝爸爸：父親節 Fair」舉行！",
-   "EVANGELION STORE TOKYO-01：6 月 1 日起「谢谢爸爸：父亲节 Fair」举行！",
-   "Evangelion Store Tokyo-01: Father's Day Fair from 1 June",
-   "EVANGELION STORE TOKYO-01 ：6/1～「父にありがとう：父の日フェア」開催！",
-   "에반게리온 스토어 도쿄-01: 6월 1일부터 '아버지께 감사: 아버지의 날 페어' 개최!",
-   "Evangelion Store Tokyo-01: feria del Día del Padre desde el 1 de junio",
-   "Evangelion Store Tokyo-01: foire de la fête des Pères dès le 1er juin"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "父親節 Fair 6 月 1 日起舉行，每消費 1,000 日圓隨機贈送全 6 種「父親（源堂）名言書籤」一張。",
-   "父親節 Fair 6 月 1 日起舉行，每消費 1,000 日圓隨機贈送全 6 種「父親（源堂）名言書籤」一張。",
-   "父亲节 Fair 6 月 1 日起举行，每消费 1,000 日圆随机赠送全 6 种「父亲（源堂）名言书签」一张。",
-   "The Father's Day Fair from 1 June gave one random Gendo quote bookmark of six per ¥1,000 spent.",
-   "父の日フェアは6月1日から。1,000円ごとに「父（ゲンドウ）の名言しおり」全6種からランダム1枚プレゼント。",
-   "아버지의 날 페어는 6월 1일부터. 1,000엔마다 '아버지(겐도)의 명언 책갈피' 전 6종 중 랜덤 1장 증정.",
-   "La feria del Día del Padre, desde el 1 de junio, regalaba un marcapáginas con cita de Gendo, de seis, por cada 1.000 yenes.",
-   "La foire de la fête des Pères, dès le 1er juin, offrait un marque-page citation de Gendo parmi six par tranche de 1 000 yens."
+  "search": "EVANGELION STORE TOKYO-01 父親節 Fair 父の日フェア Father's Day Fair 源堂 ゲンドウ Gendo 名言書籤 名言しおり Ronson Banjo バンジョー 打火機 ライター 甚平 ジンべい jinbei 朗基努斯之槍 ロンギヌスの槍 卡西烏斯之槍 カシウスの槍 |cat.news",
+  "image": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-37eff096b8b35fe25606ad7f068ea104.webp",
+  "link": "https://www.eva-info.jp/1671",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 5 月 31 日",
+      "2016 年 5 月 31 日",
+      "2016 年 5 月 31 日",
+      "31 May 2016",
+      "2016年5月31日",
+      "2016년 5월 31일",
+      "31 may 2016",
+      "31 mai 2016"
+    ],
+    "t": [
+      "EVANGELION STORE TOKYO-01：6月1日起「謝謝爸爸：父親節 Fair」舉行！",
+      "EVANGELION STORE TOKYO-01：6月1日起「謝謝爸爸：父親節 Fair」舉行！",
+      "EVANGELION STORE TOKYO-01：6月1日起“谢谢爸爸：父亲节 Fair”举行！",
+      "Evangelion Store Tokyo-01: Father's Day Fair from 1 June",
+      "EVANGELION STORE TOKYO-01：6/1～「父にありがとう：父の日フェア」開催！",
+      "에반게리온 스토어 도쿄-01: 6월 1일부터 '아버지께 감사: 아버지의 날 페어' 개최!",
+      "Evangelion Store Tokyo-01: feria del Día del Padre desde el 1 de junio",
+      "Evangelion Store Tokyo-01 : foire de la fête des Pères dès le 1er juin"
+    ],
+    "short": [
+      "父親節 Fair 2016年6月1日至30日在 EVANGELION STORE TOKYO-01 舉行，每消費1,000日圓隨機贈送全6種「父親（源堂）名言書籤」一張，另有男士打火機與甚平新商品。",
+      "父親節 Fair 2016年6月1日至30日在 EVANGELION STORE TOKYO-01 舉行，每消費1,000日圓隨機贈送全6種「父親（源堂）名言書籤」一張，另有男士打火機與甚平新商品。",
+      "父亲节 Fair 2016年6月1日至30日在 EVANGELION STORE TOKYO-01 举行，每消费1,000日元随机赠送全6种“父亲（源堂）名言书签”一张，另有男士打火机与甚平新商品。",
+      "The Father's Day Fair ran 1-30 June 2016 at Evangelion Store Tokyo-01, giving one random Gendo quote bookmark of six per ¥1,000 spent, with new men's lighter and jinbei items.",
+      "父の日フェアは2016年6月1日から30日までEVANGELION STORE TOKYO-01で開催。1,000円ごとに「父（ゲンドウ）の名言しおり」全6種からランダム1枚をプレゼントし、メンズ向けライターと甚平も新登場した。",
+      "아버지의 날 페어는 2016년 6월 1일부터 30일까지 에반게리온 스토어 도쿄-01에서 개최됐으며, 1,000엔마다 '아버지(겐도)의 명언 책갈피' 전 6종 중 랜덤 1장을 증정하고 남성용 라이터와 진베이가 새로 나왔다.",
+      "La feria del Día del Padre se celebró del 1 al 30 de junio de 2016 en Evangelion Store Tokyo-01, con un marcapáginas con cita de Gendo, de seis, por cada 1.000 yenes, y nuevos mechero y jinbei para hombre.",
+      "La foire de la fête des Pères s'est tenue du 1er au 30 juin 2016 à l'Evangelion Store Tokyo-01, avec un marque-page citation de Gendo parmi six par tranche de 1 000 yens, et de nouveaux briquet et jinbei pour homme."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 於2016年6月1日（星期三）至6月30日（星期四）舉行「謝謝爸爸：父親節 Fair」（期間見主視覺圖）。期間內在店內每消費1,000日圓，隨機贈送「父親（源堂）名言書籤」全6種中的一張，款式不能選擇；書籤圖示標示 NOT FOR SALE（非賣品）。</p><h4>詳情</h4><p>為紀念 Fair，男士向新商品登場。其一為「打火機」未稅8,400日圓：以 Ronson 於1927年率先商品化的單觸式一按點火 Automatic Lighter「Banjo」為型，表面有 NERV 標誌設計，背面刻序號（號碼不能選擇），售賣時不含油。其二為「甚平」未稅6,500日圓：男士 L 均碼，朗基努斯之槍與卡西烏斯之槍圖案遍布全件，背面領口以銀墨印 NERV 標誌；預定2016年6月18日（星期六）發售。</p><h4>相關資訊</h4><p>官方公布：<a href=\"https://www.eva-info.jp/1671\">EVA INFO</a>。原文連結的 EVANGELION STORE 新聞頁現時轉至店舖一覽頁，未能再核對當年頁面內容。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 於2016年6月1日（星期三）至6月30日（星期四）舉行「謝謝爸爸：父親節 Fair」（期間見主視覺圖）。期間內在店內每消費1,000日圓，隨機贈送「父親（源堂）名言書籤」全6種中的一張，款式不能選擇；書籤圖示標示 NOT FOR SALE（非賣品）。</p><h4>詳情</h4><p>為紀念 Fair，男士向新商品登場。其一為「打火機」未稅8,400日圓：以 Ronson 於1927年率先商品化的單觸式一按點火 Automatic Lighter「Banjo」為型，表面有 NERV 標誌設計，背面刻序號（號碼不能選擇），售賣時不含油。其二為「甚平」未稅6,500日圓：男士 L 均碼，朗基努斯之槍與卡西烏斯之槍圖案遍布全件，背面領口以銀墨印 NERV 標誌；預定2016年6月18日（星期六）發售。</p><h4>相關資訊</h4><p>官方公布：<a href=\"https://www.eva-info.jp/1671\">EVA INFO</a>。原文連結的 EVANGELION STORE 新聞頁現時轉至店舖一覽頁，未能再核對當年頁面內容。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 于2016年6月1日（星期三）至6月30日（星期四）举行“谢谢爸爸：父亲节 Fair”（期间见主视觉图）。期间内在店内每消费1,000日元，随机赠送“父亲（源堂）名言书签”全6种中的一张，款式不能选择；书签图示标示 NOT FOR SALE（非卖品）。</p><h4>详情</h4><p>为纪念 Fair，男士向新商品登场。其一为“打火机”未税8,400日元：以 Ronson 于1927年率先商品化的单触式一按点火 Automatic Lighter“Banjo”为型，表面有 NERV 标志设计，背面刻序号（号码不能选择），售卖时不含油。其二为“甚平”未税6,500日元：男士 L 均码，朗基努斯之枪与卡西乌斯之枪图案遍布全件，背面领口以银墨印 NERV 标志；预定2016年6月18日（星期六）发售。</p><h4>相关信息</h4><p>官方公布：<a href=\"https://www.eva-info.jp/1671\">EVA INFO</a>。原文链接的 EVANGELION STORE 新闻页现时转至店舖一览页，未能再核对当年页面内容。</p>",
+      "<h4>Overview</h4><p>Evangelion Store Tokyo-01 held the Thank You, Father: Father's Day Fair from Wednesday 1 to Thursday 30 June 2016 (period shown in the key visual). For every ¥1,000 spent in store during the fair, one Father (Gendo) Quote Bookmark was given at random from six designs, with no choice of design; the bookmark image is marked NOT FOR SALE.</p><h4>Details</h4><p>New men's items marked the fair. The lighter, ¥8,400 before tax, used the Banjo automatic one-touch lighter first commercialised by Ronson in 1927, with a NERV mark design on the front and a serial number on the back (number not selectable), sold without oil. The jinbei, ¥6,500 before tax, was men's L free size with the Spears of Longinus and Cassius across the garment and a silver-ink NERV mark printed at the back of the neck; it was scheduled for release on Saturday 18 June 2016.</p><h4>Related</h4><p>Official announcement: <a href=\"https://www.eva-info.jp/1671\">EVA INFO</a>. The linked Evangelion Store news page now redirects to the store list, so its 2016 content could not be rechecked.</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01では2016年6月1日（水）から6月30日（木）まで「父にありがとう：父の日フェア」を開催した（期間はキービジュアルに記載）。期間中、店内でお買い上げ1,000円ごとに「父（ゲンドウ）の名言しおり」全6種からランダムで1枚をプレゼントし、絵柄は選べなかった。しおり画像にはNOT FOR SALEと記されている。</p><h4>詳細</h4><p>フェア開催記念にメンズ向けアイテムが新登場した。「ライター」は8,400円＋税で、1927年にロンソンが世界で初めて商品化したワンタッチ式一発着火のオートマチックライター「バンジョー」が原型。表面にNERVマークデザイン、裏面にシリアルナンバー（選べない）が入り、オイルなしでの販売だった。「甚平」は6,500円＋税、男性Lフリーサイズで、ロンギヌスの槍とカシウスの槍を全面に配置し、うしろの首元にシルバーインクでNERVマークがプリントされた。2016年6月18日（土）発売予定だった。</p><h4>関連情報</h4><p>公式発表：<a href=\"https://www.eva-info.jp/1671\">EVA INFO</a>。リンク先のEVANGELION STOREニュースページは現在店舗一覧へ転送され、当時の内容は再確認できなかった。</p>",
+      "<h4>개요</h4><p>에반게리온 스토어 도쿄-01에서는 2016년 6월 1일 수요일부터 6월 30일 목요일까지 '아버지께 감사: 아버지의 날 페어'를 개최했다(기간은 키 비주얼에 기재). 기간 중 매장에서 1,000엔 구매마다 '아버지(겐도)의 명언 책갈피' 전 6종 중 랜덤 1장을 증정했으며 디자인은 고를 수 없었다. 책갈피 이미지에는 NOT FOR SALE로 표시돼 있다.</p><h4>상세</h4><p>페어 기념으로 남성용 신상품이 나왔다. 라이터는 세금 별도 8,400엔으로, 1927년 론슨이 세계 최초로 상품화한 원터치 자동 점화 라이터 Banjo가 원형이며, 앞면에 NERV 마크 디자인, 뒷면에 시리얼 번호(선택 불가)가 있고 오일 없이 판매됐다. 진베이는 세금 별도 6,500엔, 남성 L 프리 사이즈로 롱기누스의 창과 카시우스의 창을 전체에 배치하고 뒷목 부분에 은색 잉크로 NERV 마크를 프린트했으며, 2016년 6월 18일 토요일 발매 예정이었다.</p><h4>관련 정보</h4><p>공식 발표: <a href=\"https://www.eva-info.jp/1671\">EVA INFO</a>. 링크된 에반게리온 스토어 뉴스 페이지는 현재 매장 목록으로 이동해 당시 내용을 다시 확인할 수 없었다.</p>",
+      "<h4>Resumen</h4><p>Evangelion Store Tokyo-01 celebró la feria Gracias, padre: Día del Padre del miércoles 1 al jueves 30 de junio de 2016 (periodo en el visual principal). Por cada 1.000 yenes de compra en la tienda durante la feria se regalaba un marcapáginas con cita del padre (Gendo), al azar entre seis diseños sin poder elegir; la imagen indica NOT FOR SALE.</p><h4>Detalles</h4><p>Nuevos artículos para hombre conmemoraron la feria. El mechero, 8.400 yenes sin impuestos, usaba el Banjo automático de un toque comercializado primero por Ronson en 1927, con diseño de la marca NERV delante y número de serie detrás (no elegible), vendido sin aceite. El jinbei, 6.500 yenes sin impuestos, era talla L libre para hombre, con las lanzas de Longinus y Cassius por toda la prenda y marca NERV en tinta plateada en la parte trasera del cuello; su salida estaba prevista el sábado 18 de junio de 2016.</p><h4>Relacionado</h4><p>Anuncio oficial: <a href=\"https://www.eva-info.jp/1671\">EVA INFO</a>. La página de noticias enlazada de Evangelion Store redirige ahora a la lista de tiendas, por lo que su contenido de 2016 no pudo revisarse.</p>",
+      "<h4>Aperçu</h4><p>L'Evangelion Store Tokyo-01 a tenu la foire Merci, père : fête des Pères du mercredi 1er au jeudi 30 juin 2016 (période sur le visuel principal). Pour chaque tranche de 1 000 yens d'achat en magasin pendant la foire, un marque-page citation du père (Gendo) était offert au hasard parmi six modèles, sans choix possible ; l'image porte la mention NOT FOR SALE.</p><h4>Détails</h4><p>De nouveaux articles pour homme marquaient la foire. Le briquet, 8 400 yens hors taxes, reprenait le Banjo automatique à une touche d'abord commercialisé par Ronson en 1927, avec un motif de la marque NERV devant et un numéro de série derrière (non choisissable), vendu sans huile. Le jinbei, 6 500 yens hors taxes, était en taille L libre pour homme, avec les lances de Longinus et de Cassius sur tout le vêtement et une marque NERV imprimée à l'encre argentée derrière le cou ; sa sortie était prévue le samedi 18 juin 2016.</p><h4>Liens</h4><p>Annonce officielle : <a href=\"https://www.eva-info.jp/1671\">EVA INFO</a>. La page d'actualités Evangelion Store liée redirige désormais vers la liste des magasins, son contenu de 2016 n'a donc pas pu être revérifié.</p>"
+    ],
+    "d": [
+      "父親節 Fair 2016年6月1日至30日在 EVANGELION STORE TOKYO-01 舉行，每消費1,000日圓隨機贈送全6種「父親（源堂）名言書籤」一張，另有男士打火機與甚平新商品。",
+      "父親節 Fair 2016年6月1日至30日在 EVANGELION STORE TOKYO-01 舉行，每消費1,000日圓隨機贈送全6種「父親（源堂）名言書籤」一張，另有男士打火機與甚平新商品。",
+      "父亲节 Fair 2016年6月1日至30日在 EVANGELION STORE TOKYO-01 举行，每消费1,000日元随机赠送全6种“父亲（源堂）名言书签”一张，另有男士打火机与甚平新商品。",
+      "The Father's Day Fair ran 1-30 June 2016 at Evangelion Store Tokyo-01, giving one random Gendo quote bookmark of six per ¥1,000 spent, with new men's lighter and jinbei items.",
+      "父の日フェアは2016年6月1日から30日までEVANGELION STORE TOKYO-01で開催。1,000円ごとに「父（ゲンドウ）の名言しおり」全6種からランダム1枚をプレゼントし、メンズ向けライターと甚平も新登場した。",
+      "아버지의 날 페어는 2016년 6월 1일부터 30일까지 에반게리온 스토어 도쿄-01에서 개최됐으며, 1,000엔마다 '아버지(겐도)의 명언 책갈피' 전 6종 중 랜덤 1장을 증정하고 남성용 라이터와 진베이가 새로 나왔다.",
+      "La feria del Día del Padre se celebró del 1 al 30 de junio de 2016 en Evangelion Store Tokyo-01, con un marcapáginas con cita de Gendo, de seis, por cada 1.000 yenes, y nuevos mechero y jinbei para hombre.",
+      "La foire de la fête des Pères s'est tenue du 1er au 30 juin 2016 à l'Evangelion Store Tokyo-01, avec un marque-page citation de Gendo parmi six par tranche de 1 000 yens, et de nouveaux briquet et jinbei pour homme."
+    ],
+    "p1": [
+      "期間：2016-06-01 至 2016-06-30",
+      "期間：2016-06-01 至 2016-06-30",
+      "期间：2016-06-01 至 2016-06-30",
+      "Period: 1-30 June 2016",
+      "期間：2016-06-01～2016-06-30",
+      "기간: 2016-06-01-2016-06-30",
+      "Periodo: 1-30 jun 2016",
+      "Période : 1er-30 juin 2016"
+    ],
+    "p2": [
+      "贈品：每1,000日圓贈名言書籤1張（全6種隨機）",
+      "贈品：每1,000日圓贈名言書籤1張（全6種隨機）",
+      "赠品：每1,000日元赠名言书签1张（全6种随机）",
+      "Gift: one quote bookmark of six per ¥1,000",
+      "特典：1,000円ごとに名言しおり1枚（全6種ランダム）",
+      "증정: 1,000엔마다 명언 책갈피 1장 (전 6종 랜덤)",
+      "Regalo: un marcapáginas de seis por 1.000 yenes",
+      "Cadeau : un marque-page parmi six par 1 000 yens"
+    ],
+    "gal1": [
+      "父親（源堂）名言書籤全6種（非賣品）",
+      "父親（源堂）名言書籤全6種（非賣品）",
+      "父亲（源堂）名言书签全6种（非卖品）",
+      "Father (Gendo) quote bookmarks, six designs (not for sale)",
+      "父（ゲンドウ）の名言しおり全6種（非売品）",
+      "아버지(겐도)의 명언 책갈피 전 6종 (비매품)",
+      "Marcapáginas con citas del padre (Gendo), seis diseños (no a la venta)",
+      "Marque-pages citations du père (Gendo), six modèles (hors commerce)"
+    ],
+    "gal2": [
+      "NERV 標誌 Ronson Banjo 打火機正背面（背面序號）",
+      "NERV 標誌 Ronson Banjo 打火機正背面（背面序號）",
+      "NERV 标志 Ronson Banjo 打火机正背面（背面序号）",
+      "NERV-mark Ronson Banjo lighter, front and back with serial number",
+      "NERVマーク入りロンソン・バンジョーライターの表裏（裏面シリアルナンバー）",
+      "NERV 마크 론슨 Banjo 라이터 앞뒷면 (뒷면 시리얼 번호)",
+      "Mechero Ronson Banjo con marca NERV, anverso y reverso con número de serie",
+      "Briquet Ronson Banjo à marque NERV, recto et verso avec numéro de série"
+    ],
+    "gal3": [
+      "朗基努斯與卡西烏斯之槍圖案甚平及布紋特寫",
+      "朗基努斯與卡西烏斯之槍圖案甚平及布紋特寫",
+      "朗基努斯与卡西乌斯之枪图案甚平及布纹特写",
+      "Jinbei with Spears of Longinus and Cassius pattern and fabric close-ups",
+      "ロンギヌスの槍とカシウスの槍柄の甚平と生地アップ",
+      "롱기누스의 창과 카시우스의 창 무늬 진베이와 원단 클로즈업",
+      "Jinbei con motivo de las lanzas de Longinus y Cassius y detalles de tela",
+      "Jinbei à motif des lances de Longinus et Cassius et gros plans du tissu"
+    ]
+  },
+  "related": [
+    "collab:b12"
   ],
-  "full": [
-   "<h4>概要</h4><p>父親節 Fair 6 月 1 日起舉行，每消費 1,000 日圓隨機贈送全 6 種「父親（源堂）名言書籤」一張。</p><h4>詳情</h4><p>男士新商品包括 NERV 標誌 Ronson Banjo 打火機（未稅 8,400 日圓，附序號、不含油）與朗基努斯／卡西烏斯槍圖案甚平（未稅 6,500 日圓，6 月 18 日發售）。</p>",
-   "<h4>概要</h4><p>父親節 Fair 6 月 1 日起舉行，每消費 1,000 日圓隨機贈送全 6 種「父親（源堂）名言書籤」一張。</p><h4>詳情</h4><p>男士新商品包括 NERV 標誌 Ronson Banjo 打火機（未稅 8,400 日圓，附序號、唔含油）同朗基努斯／卡西烏斯槍圖案甚平（未稅 6,500 日圓，6 月 18 日發售）。</p>",
-   "<h4>概要</h4><p>父亲节 Fair 6 月 1 日起举行，每消费 1,000 日圆随机赠送全 6 种「父亲（源堂）名言书签」一张。</p><h4>详情</h4><p>男士新商品包括 NERV 标志 Ronson Banjo 打火机（未税 8,400 日圆，附序号、不含油）与朗基努斯／卡西乌斯枪图案甚平（未税 6,500 日圆，6 月 18 日发售）。</p>",
-   "<h4>Overview</h4><p>The Father's Day Fair from 1 June gave one random Gendo quote bookmark of six per ¥1,000 spent.</p><h4>Details</h4><p>New men's items: a NERV-mark Ronson Banjo lighter (¥8,400 before tax, serial-numbered, no oil) and a jinbei with Spears of Longinus and Cassius (¥6,500 before tax, 18 June).</p>",
-   "<h4>概要</h4><p>父の日フェアは6月1日から。1,000円ごとに「父（ゲンドウ）の名言しおり」全6種からランダム1枚プレゼント。</p><h4>詳細</h4><p>メンズ新アイテムはNERVマークのロンソン・バンジョーライター（8,400円＋税、シリアル入り、オイルなし）とロンギヌス／カシウスの槍甚平（6,500円＋税、6月18日発売）。</p>",
-   "<h4>개요</h4><p>아버지의 날 페어는 6월 1일부터. 1,000엔마다 '아버지(겐도)의 명언 책갈피' 전 6종 중 랜덤 1장 증정.</p><h4>상세</h4><p>남성 신상품은 네르프 마크 론슨 밴조 라이터(세전 8,400엔, 시리얼 포함, 오일 없음)와 론기누스/카시우스 창 진베이(세전 6,500엔, 6월 18일 발매).</p>",
-   "<h4>Resumen</h4><p>La feria del Día del Padre, desde el 1 de junio, regalaba un marcapáginas con cita de Gendo, de seis, por cada 1.000 yenes.</p><h4>Detalles</h4><p>Novedades masculinas: encendedor Ronson Banjo con marca NERV (8.400 yenes sin impuestos, numerado, sin aceite) y jinbei con lanzas de Longinus y Cassius (6.500, 18 de junio).</p>",
-   "<h4>Aperçu</h4><p>La foire de la fête des Pères, dès le 1er juin, offrait un marque-page citation de Gendo parmi six par tranche de 1 000 yens.</p><h4>Détails</h4><p>Nouveautés homme: briquet Ronson Banjo marque NERV (8 400 yens HT, numéroté, sans huile) et jinbei lances de Longinus et Cassius (6 500 yens HT, 18 juin).</p>"
+  "images": [
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c11107da737d11ca9fce5c132980932a.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f8acb1674a5ef6910a4bb780d29b9a78.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-250d6e46f00ce705b1d06a244bc85d40.webp",
+      "altKey": "gal3"
+    }
   ],
-  "d": [
-   "父親節 Fair 6 月 1 日起舉行，每消費 1,000 日圓隨機贈送全 6 種「父親（源堂）名言書籤」一張。",
-   "父親節 Fair 6 月 1 日起舉行，每消費 1,000 日圓隨機贈送全 6 種「父親（源堂）名言書籤」一張。",
-   "父亲节 Fair 6 月 1 日起举行，每消费 1,000 日圆随机赠送全 6 种「父亲（源堂）名言书签」一张。",
-   "The Father's Day Fair from 1 June gave one random Gendo quote bookmark of six per ¥1,000 spent.",
-   "父の日フェアは6月1日から。1,000円ごとに「父（ゲンドウ）の名言しおり」全6種からランダム1枚プレゼント。",
-   "아버지의 날 페어는 6월 1일부터. 1,000엔마다 '아버지(겐도)의 명언 책갈피' 전 6종 중 랜덤 1장 증정.",
-   "La feria del Día del Padre, desde el 1 de junio, regalaba un marcapáginas con cita de Gendo, de seis, por cada 1.000 yenes.",
-   "La foire de la fête des Pères, dès le 1er juin, offrait un marque-page citation de Gendo parmi six par tranche de 1 000 yens."
-  ],
-  "p1": [
-   "日期／期間：2016-05-31",
-   "日期／期間：2016-05-31",
-   "日期／期间：2016-05-31",
-   "Date / Period: 2016-05-31",
-   "日付・期間：2016-05-31",
-   "날짜·기간：2016-05-31",
-   "Fecha / periodo: 2016-05-31",
-   "Date / période: 2016-05-31"
-  ]
- }
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-30"
 }
