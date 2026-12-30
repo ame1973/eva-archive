@@ -1,84 +1,150 @@
 {
- "id": "eva-2120",
- "publishedAt": "2016-10-07",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/2120",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-10-07"
+  "id": "eva-2120",
+  "publishedAt": "2016-10-07",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-11-02",
+    "end": "2016-11-15"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/2120",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-10-07"
+    }
+  ],
+  "category": "event",
+  "regions": [
+    "jp"
+  ],
+  "search": "ゆるしと Yurushito TEZU×YURU てづゆる 手塚治虫 アトム レオ EVANGELION STORE TOKYO-01 新宿マルイアネックス @yuru_410 |cat.news",
+  "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5c76004767627df5e17984ed7e586b62.webp",
+  "link": "https://www.eva-info.jp/2120",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 10 月 7 日",
+      "2016 年 10 月 7 日",
+      "2016 年 10 月 7 日",
+      "7 Oct 2016",
+      "2016年10月7日",
+      "2016년 10월 7일",
+      "7 oct 2016",
+      "7 oct. 2016"
+    ],
+    "t": [
+      "Yurushito 5 週年 × 手塚治虫角色「TEZU×YURU」，新宿特別店 11 月 2 至 15 日",
+      "Yurushito 5 週年 × 手塚治虫角色「TEZU×YURU」，新宿特別店 11 月 2 至 15 日",
+      "Yurushito 5 周年 × 手冢治虫角色“TEZU×YURU”，新宿特别店 11 月 2 至 15 日",
+      "Yurushito 5th anniversary × Tezuka characters TEZU×YURU; Shinjuku store 2–15 Nov",
+      "ゆるしと5周年×手塚治虫キャラ「TEZU×YURU」、新宿スペシャルストア11月2日〜15日",
+      "유루시토 5주년×데즈카 오사무 캐릭터 'TEZU×YURU', 신주쿠 특별점 11월 2~15일",
+      "Yurushito 5.º aniversario × personajes Tezuka TEZU×YURU; tienda Shinjuku 2–15 nov",
+      "Yurushito 5e anniversaire × personnages Tezuka TEZU×YURU ; boutique Shinjuku 2–15 nov."
+    ],
+    "short": [
+      "聯名商品 11 月起發售，11 月 6 日雷歐與 Yurushito（4th）布偶登場。",
+      "聯名商品 11 月起發售，11 月 6 日雷歐與 Yurushito（4th）布偶登場。",
+      "联名商品 11 月起发售，11 月 6 日雷欧与 Yurushito（4th）布偶登场。",
+      "Tie-in goods from November; Leo and Yurushito (4th) costumed characters on 6 November.",
+      "コラボ商品11月から販売、11月6日にレオとゆるしと（4th）のきぐるみ登場。",
+      "콜라보 상품 11월부터 판매, 11월 6일 레오와 유루시토(4th) 인형탈 등장.",
+      "Productos desde noviembre; Leo y Yurushito (4th) en persona el 6 de noviembre.",
+      "Produits dès novembre ; Leo et Yurushito (4th) en costume le 6 novembre."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2016 年 10 月 7 日（星期五）公布：EVANGELION STORE TOKYO-01 的吉祥物 Yurushito（ゆるしと）於 2016 年 11 月 23 日與店舖同時迎來 5 週年，紀念企劃與手塚治虫作品的人氣角色聯名，名為「TEZU×YURU」（てづゆる，讀作 Tezu-Yuru）。主視覺中 Yurushito「4th」以小飛俠阿童木的姿勢飛翔，細節處處藏有聯名元素，角色介紹於 Yurushito Twitter（@yuru_410）發布；筆記本、紙膠帶、午餐盒等商品預定 11 月起發售。</p><h4>詳情</h4><p>以 TEZU×YURU 為主的手塚作品與 Yurushito 商品特別店於 2016 年 11 月 2 日（星期三）至 15 日（星期二）在新宿 Marui Annex 1 樓特設區開幕，11:00–21:00（週日及假期至 20:30）；11 月 6 日（星期日）「雷歐」與「Yurushito（4th）」布偶同時登場，時間待 Yurushito Twitter 公布。商品資訊於 EVANGELION STORE TOKYO-01 部落格與 @yuru_410 發布。公布未列商品價格。</p>",
+      "<h4>概要</h4><p>2016 年 10 月 7 日（星期五）公布：EVANGELION STORE TOKYO-01 的吉祥物 Yurushito（ゆるしと）於 2016 年 11 月 23 日與店舖同時迎來 5 週年，紀念企劃與手塚治虫作品的人氣角色聯名，名為「TEZU×YURU」（てづゆる，讀作 Tezu-Yuru）。主視覺中 Yurushito「4th」以小飛俠阿童木的姿勢飛翔，細節處處藏有聯名元素，角色介紹於 Yurushito Twitter（@yuru_410）發布；筆記本、紙膠帶、午餐盒等商品預定 11 月起發售。</p><h4>詳情</h4><p>以 TEZU×YURU 為主的手塚作品與 Yurushito 商品特別店於 2016 年 11 月 2 日（星期三）至 15 日（星期二）在新宿 Marui Annex 1 樓特設區開幕，11:00–21:00（週日及假期至 20:30）；11 月 6 日（星期日）「雷歐」與「Yurushito（4th）」布偶同時登場，時間待 Yurushito Twitter 公布。商品資訊於 EVANGELION STORE TOKYO-01 部落格與 @yuru_410 發布。公布未列商品價格。</p>",
+      "<h4>概要</h4><p>2016 年 10 月 7 日（星期五）公布：EVANGELION STORE TOKYO-01 的吉祥物 Yurushito（ゆるしと）于 2016 年 11 月 23 日与店舖同时迎来 5 周年，纪念企划与手冢治虫作品的人气角色联名，名为“TEZU×YURU”（てづゆる，读作 Tezu-Yuru）。主视觉中 Yurushito“4th”以小飞侠阿童木的姿势飞翔，细节处处藏有联名元素，角色介绍于 Yurushito Twitter（@yuru_410）发布；笔记本、纸胶带、午餐盒等商品预定 11 月起发售。</p><h4>详情</h4><p>以 TEZU×YURU 为主的手冢作品与 Yurushito 商品特别店于 2016 年 11 月 2 日（星期三）至 15 日（星期二）在新宿 Marui Annex 1 楼特设区开幕，11:00–21:00（周日及假期至 20:30）；11 月 6 日（星期日）“雷欧”与“Yurushito（4th）”布偶同时登场，时间待 Yurushito Twitter 公布。商品资讯于 EVANGELION STORE TOKYO-01 部落格与 @yuru_410 发布。公布未列商品价格。</p>",
+      "<h4>Overview</h4><p>Announced on Friday 7 October 2016: Yurushito, mascot of EVANGELION STORE TOKYO-01, reached its fifth anniversary together with the store on 23 November 2016, marked by a collaboration with popular Osamu Tezuka characters named TEZU×YURU (read Tezu-Yuru). In the key visual, Yurushito 4th flew in Astro Boy's pose with collaboration details throughout, character introductions ran on the Yurushito Twitter (@yuru_410), and goods such as notebooks, masking tape and lunch boxes were planned from November.</p><h4>Details</h4><p>A special store of Tezuka-work and Yurushito goods centred on TEZU×YURU opened from Wednesday 2 to Tuesday 15 November 2016 in a special corner on 1F Shinjuku Marui Annex, 11:00–21:00 (Sundays and holidays to 20:30); on Sunday 6 November, Leo and Yurushito (4th) costumed characters appeared together, time to be announced on the Yurushito Twitter. Product information ran on the EVANGELION STORE TOKYO-01 blog and @yuru_410. The announcement did not list product prices.</p>",
+      "<h4>概要</h4><p>2016年10月7日（金）発表：「EVANGELION STORE TOKYO-01」発のゆるキャラ「ゆるしと」は2016年11月23日に店舗と同時に5周年を迎え、記念企画として手塚治虫作品の人気キャラクターとのコラボ「TEZU×YURU（てづゆる）」が実現した。メインビジュアルでは「4th」がアトムのポーズで飛び、細かい所にもコラボがちりばめられ、キャラクター紹介はゆるしとTwitter（@yuru_410）で行われ、ノートやマスキングテープ、ランチボックスなどの商品が11月より販売開始予定だった。</p><h4>詳細</h4><p>「TEZU×YURU」をメインとした手塚作品グッズと「ゆるしと」グッズのスペシャルストアが2016年11月2日（水）から15日（火）まで新宿マルイアネックス1F特設コーナーで11:00〜21:00（日・祝は20:30まで）オープンし、11月6日（日）には「レオ」と「ゆるしと（4th）」のきぐるみが両方登場し、時間はゆるしとTwitterで告知予定だった。商品情報はEVANGELION STORE TOKYO-01ブログと@yuru_410で紹介された。商品価格は発表に記載がなかった。</p>",
+      "<h4>개요</h4><p>2016년 10월 7일(금) 발표: EVANGELION STORE TOKYO-01의 마스코트 유루시토는 2016년 11월 23일 점포와 동시에 5주년을 맞아 기념 기획으로 데즈카 오사무 작품의 인기 캐릭터와의 콜라보 'TEZU×YURU(데즈유루)'가 실현됐다. 메인 비주얼에서는 '4th'가 아톰의 포즈로 날고 세부 곳곳에 콜라보가 숨어 있었으며, 캐릭터 소개는 유루시토 Twitter(@yuru_410)에서 이뤄졌고 노트, 마스킹테이프, 런치박스 등 상품이 11월부터 판매 예정이었다.</p><h4>상세</h4><p>'TEZU×YURU'를 중심으로 한 데즈카 작품 상품과 유루시토 상품 특별점이 2016년 11월 2일(수)부터 15일(화)까지 신주쿠 마루이 아넥스 1층 특설 코너에서 11:00~21:00(일·공휴일은 20:30까지) 열렸고, 11월 6일(일)에는 '레오'와 '유루시토(4th)' 인형탈이 함께 등장하며 시간은 유루시토 Twitter에서 알릴 예정이었다. 상품 정보는 EVANGELION STORE TOKYO-01 블로그와 @yuru_410에서 소개됐다. 상품 가격은 발표에 없었다.</p>",
+      "<h4>Resumen</h4><p>Anunciado el viernes 7 de octubre de 2016: Yurushito, mascota de EVANGELION STORE TOKYO-01, cumplió cinco años junto con la tienda el 23 de noviembre de 2016, celebrado con colaboración con personajes populares de Osamu Tezuka llamada TEZU×YURU (Tezu-Yuru). En el visual, Yurushito 4th volaba en pose de Astro Boy con detalles de colaboración por todas partes, las presentaciones iban en el Twitter de Yurushito (@yuru_410) y productos como cuadernos, cinta decorativa y fiambreras saldrían desde noviembre.</p><h4>Detalles</h4><p>Una tienda especial de productos Tezuka y Yurushito centrada en TEZU×YURU abrió del miércoles 2 al martes 15 de noviembre de 2016 en un rincón especial de la 1.ª planta de Shinjuku Marui Annex, 11:00–21:00 (domingos y festivos hasta 20:30); el domingo 6 de noviembre aparecieron juntos Leo y Yurushito (4th) en persona, hora por anunciar en el Twitter de Yurushito. La información de productos iba en el blog de EVANGELION STORE TOKYO-01 y @yuru_410. El anuncio no listó precios.</p>",
+      "<h4>Aperçu</h4><p>Annoncé le vendredi 7 octobre 2016 : Yurushito, mascotte d'EVANGELION STORE TOKYO-01, a fêté ses cinq ans avec la boutique le 23 novembre 2016, marqué par une collaboration avec les personnages populaires d'Osamu Tezuka nommée TEZU×YURU (Tezu-Yuru). Sur le visuel, Yurushito 4th volait en pose d'Astro Boy avec des détails de collaboration partout, les présentations paraissaient sur le Twitter Yurushito (@yuru_410) et des produits comme cahiers, masking tape et boîtes déjeuner étaient prévus dès novembre.</p><h4>Détails</h4><p>Une boutique spéciale de produits Tezuka et Yurushito centrée sur TEZU×YURU a ouvert du mercredi 2 au mardi 15 novembre 2016 dans un coin spécial au 1er étage de Shinjuku Marui Annex, 11 h–21 h (dimanches et fériés jusqu'à 20 h 30) ; le dimanche 6 novembre, Leo et Yurushito (4th) en costume sont apparus ensemble, heure à annoncer sur le Twitter Yurushito. Les infos produits paraissaient sur le blog EVANGELION STORE TOKYO-01 et @yuru_410. L'annonce ne listait pas les prix.</p>"
+    ],
+    "d": [
+      "聯名商品 11 月起發售，11 月 6 日雷歐與 Yurushito（4th）布偶登場。",
+      "聯名商品 11 月起發售，11 月 6 日雷歐與 Yurushito（4th）布偶登場。",
+      "联名商品 11 月起发售，11 月 6 日雷欧与 Yurushito（4th）布偶登场。",
+      "Tie-in goods from November; Leo and Yurushito (4th) costumed characters on 6 November.",
+      "コラボ商品11月から販売、11月6日にレオとゆるしと（4th）のきぐるみ登場。",
+      "콜라보 상품 11월부터 판매, 11월 6일 레오와 유루시토(4th) 인형탈 등장.",
+      "Productos desde noviembre; Leo y Yurushito (4th) en persona el 6 de noviembre.",
+      "Produits dès novembre ; Leo et Yurushito (4th) en costume le 6 novembre."
+    ],
+    "p1": [
+      "特別店：2016-11-02 至 11-15 新宿 Marui Annex",
+      "特別店：2016-11-02 至 11-15 新宿 Marui Annex",
+      "特别店：2016-11-02 至 11-15 新宿 Marui Annex",
+      "Store 2–15 Nov 2016, Shinjuku Marui Annex",
+      "スペシャルストア：2016-11-02〜11-15 新宿マルイアネックス",
+      "특별점: 2016-11-02~11-15 신주쿠 마루이 아넥스",
+      "Tienda 2–15 nov 2016, Shinjuku Marui Annex",
+      "Boutique 2–15 nov. 2016, Shinjuku Marui Annex"
+    ],
+    "p2": [
+      "11:00–21:00（日／假期至 20:30），11 月 6 日布偶登場",
+      "11:00–21:00（日／假期至 20:30），11 月 6 日布偶登場",
+      "11:00–21:00（日／假期至 20:30），11 月 6 日布偶登场",
+      "11:00–21:00 (Sun/holidays 20:30); mascots 6 Nov",
+      "11:00〜21:00（日・祝20:30まで）、11月6日きぐるみ登場",
+      "11:00~21:00(일·공휴일 20:30까지), 11월 6일 인형탈",
+      "11:00–21:00 (dom./fest. 20:30); mascotas 6 nov",
+      "11 h–21 h (dim./fériés 20 h 30) ; mascottes 6 nov."
+    ],
+    "gal1": [
+      "TEZU×YURU 標誌",
+      "TEZU×YURU 標誌",
+      "TEZU×YURU 标志",
+      "TEZU×YURU logo",
+      "TEZU×YURUロゴ",
+      "TEZU×YURU 로고",
+      "Logo TEZU×YURU",
+      "Logo TEZU×YURU"
+    ],
+    "gal2": [
+      "TEZU×YURU 粉紅圖案：Yurushito 與手塚角色",
+      "TEZU×YURU 粉紅圖案：Yurushito 與手塚角色",
+      "TEZU×YURU 粉红图案：Yurushito 与手冢角色",
+      "TEZU×YURU pink pattern: Yurushito and Tezuka characters",
+      "TEZU×YURUピンク柄：ゆるしとと手塚キャラ",
+      "TEZU×YURU 분홍 무늬: 유루시토와 데즈카 캐릭터",
+      "Patrón rosa TEZU×YURU: Yurushito y Tezuka",
+      "Motif rose TEZU×YURU : Yurushito et Tezuka"
+    ],
+    "gal3": [
+      "雷歐與 Yurushito（4th）布偶",
+      "雷歐與 Yurushito（4th）布偶",
+      "雷欧与 Yurushito（4th）布偶",
+      "Leo and Yurushito (4th) costumed characters",
+      "レオとゆるしと（4th）のきぐるみ",
+      "레오와 유루시토(4th) 인형탈",
+      "Leo y Yurushito (4th) en persona",
+      "Leo et Yurushito (4th) en costume"
+    ]
+  },
+  "updatedAt": "2026-12-30",
+  "related": [
+    "collab:f2",
+    "collab:b606"
+  ],
+  "releaseAt": null,
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-503b4a13c0cf57ec5771ec58856687db.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e4b3fc6bb2927d3138dc0616b102469e.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-9165ca51d77481477958ef81dd93381d.webp",
+      "altKey": "gal3"
+    }
+  ],
+  "coverage": {
+    "sourceImages": 4,
+    "detailsChecked": true
   }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "「ゆるしと」5 週年企劃與手塚治虫角色聯名「TEZU×YURU」 Yurushito fifth anniversary teams with Tezuka characters as TEZU×YURU 「ゆるしと」5 周年企画は「手塚治虫キャラ」とのコラボ！「TEZU×YURU（てづゆる）」|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/2120",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 10 月 7 日",
-   "2016 年 10 月 7 日",
-   "2016 年 10 月 7 日",
-   "7 Oct 2016",
-   "2016年10月7日",
-   "2016년 10월 7일",
-   "7 oct 2016",
-   "7 oct. 2016"
-  ],
-  "t": [
-   "「Yurushito」5 週年企劃與手塚治虫角色聯名「TEZU×YURU」",
-   "「Yurushito」5 週年企劃與手塚治虫角色聯名「TEZU×YURU」",
-   "“Yurushito”5 周年企划与手冢治虫角色联名“TEZU×YURU”",
-   "Yurushito fifth anniversary teams with Tezuka characters as TEZU×YURU",
-   "「ゆるしと」5 周年企画は「手塚治虫キャラ」とのコラボ！「TEZU×YURU（てづゆる）」",
-   "Yurushito 5주년, 데즈카 오사무 캐릭터와 협업 TEZU×YURU",
-   "Quinto aniversario de Yurushito con personajes de Tezuka: TEZU×YURU",
-   "Cinquième anniversaire de Yurushito avec les personnages Tezuka : TEZU×YURU"
-  ],
-  "short": [
-   "11 月 2 日至 15 日新宿 Marui Annex 特別店開幕，聯名商品 11 月起發售，11 月 6 日布偶登場。",
-   "11 月 2 日至 15 日新宿 Marui Annex 特別店開幕，聯名商品 11 月起發售，11 月 6 日布偶登場。",
-   "11 月 2 日至 15 日新宿 Marui Annex 特别店开幕，联名商品 11 月起发售，11 月 6 日布偶登场。",
-   "Special store at Shinjuku Marui Annex, 2–15 November; goods from November, mascots 6 November.",
-   "11月2日から15日まで新宿マルイアネックスで特別店、商品は11月発売、6日にきぐるみ登場。",
-   "11월 2일부터 15일까지 신주쿠 마루이 아넥스 특별점, 상품 11월 발매, 6일 인형 등장.",
-   "Tienda especial en Shinjuku Marui Annex del 2 al 15 de noviembre; productos desde noviembre.",
-   "Boutique spéciale au Shinjuku Marui Annex du 2 au 15 novembre ; produits dès novembre."
-  ],
-  "full": [
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 的吉祥物「Yurushito（ゆるしと）」於 11 月 23 日與店舖同時迎來 5 週年，紀念企劃與手塚治虫作品的人氣角色聯名，名為「TEZU×YURU（てづゆる）」。主視覺中「4th」以小飛俠阿童木的姿勢飛翔，細節處處藏有聯名元素。</p><h4>詳情</h4><p>筆記本、紙膠帶、午餐盒等商品預定 11 月起發售，角色介紹於「Yurushito」Twitter（@yuru_410）發布。以 TEZU×YURU 為主的手塚作品與「Yurushito」商品特別店於 11 月 2 日至 15 日在新宿 Marui Annex 1 樓特設區開幕，11:00–21:00（週日及假期至 20:30）；11 月 6 日「雷歐」與「Yurushito（4th）」布偶同時登場。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 的吉祥物「Yurushito（ゆるしと）」於 11 月 23 日與店舖同時迎來 5 週年，紀念企劃與手塚治虫作品的人氣角色聯名，名為「TEZU×YURU（てづゆる）」。主視覺中「4th」以小飛俠阿童木的姿勢飛翔，細節處處藏有聯名元素。</p><h4>詳情</h4><p>筆記本、紙膠帶、午餐盒等商品預定 11 月起發售，角色介紹於「Yurushito」Twitter（@yuru_410）發布。以 TEZU×YURU 為主的手塚作品與「Yurushito」商品特別店於 11 月 2 日至 15 日在新宿 Marui Annex 1 樓特設區開幕，11:00–21:00（週日及假期至 20:30）；11 月 6 日「雷歐」與「Yurushito（4th）」布偶同時登場。</p>",
-   "<h4>概要</h4><p>EVANGELION STORE TOKYO-01 的吉祥物“Yurushito（ゆるしと）”于 11 月 23 日与店铺同时迎来 5 周年，纪念企划与手冢治虫作品的人气角色联名，名为“TEZU×YURU（てづゆる）”。主视觉中“4th”以铁臂阿童木的姿势飞翔，细节处处藏有联名元素。</p><h4>详情</h4><p>笔记本、纸胶带、午餐盒等商品预定 11 月起发售，角色介绍于“Yurushito”Twitter（@yuru_410）发布。以 TEZU×YURU 为主的手冢作品与“Yurushito”商品特别店于 11 月 2 日至 15 日在新宿 Marui Annex 1 楼特设区开幕，11:00–21:00（周日及假期至 20:30）；11 月 6 日“雷欧”与“Yurushito（4th）”布偶同时登场。</p>",
-   "<h4>Overview</h4><p>EVANGELION STORE TOKYO-01 mascot Yurushito（ゆるしと） turned five with the store on 23 November, marking it with a collaboration with popular Osamu Tezuka characters, TEZU×YURU. In the key visual, 4th flies in Astro Boy's pose, with collaboration details throughout.</p><h4>Details</h4><p>Notebooks, masking tape, lunch boxes and more were due from November, with character introductions on Yurushito's Twitter (@yuru_410). A special store of Tezuka and Yurushito goods centred on TEZU×YURU opened 2–15 November at Shinjuku Marui Annex 1F, 11:00–21:00 (to 20:30 Sundays and holidays); Leo and Yurushito (4th) mascots appeared together on 6 November.</p>",
-   "<h4>概要</h4><p>「EVANGELION STORE TOKYO-01」発のゆるキャラ「ゆるしと」は11月23日に店舗と同時に5周年を迎え、手塚治虫作品の人気キャラクターとのコラボ「TEZU×YURU（てづゆる）」が実現した。メインビジュアルでは「4th」がアトムのポーズで飛んでいる。</p><h4>詳細</h4><p>ノートやマスキングテープ、ランチボックスなどは11月より販売開始予定で、キャラクター紹介はゆるしとTwitter（@yuru_410）で行われる。TEZU×YURUをメインとした手塚作品・ゆるしとグッズのスペシャルストアは11月2日から15日まで新宿マルイアネックス1F特設コーナーで11:00～21:00（日・祝は20:30まで）営業し、11月6日にはレオとゆるしと（4th）のきぐるみが登場する。</p>",
-   "<h4>개요</h4><p>EVANGELION STORE TOKYO-01의 마스코트 Yurushito（ゆるしと）가 11월 23일 매장과 함께 5주년을 맞아 데즈카 오사무 작품의 인기 캐릭터와 협업한 TEZU×YURU를 선보였다. 메인 비주얼에서 4th가 아톰의 자세로 날고 있다.</p><h4>상세</h4><p>노트, 마스킹테이프, 런치박스 등은 11월부터 판매 예정이며 캐릭터 소개는 Yurushito 트위터(@yuru_410)에서 진행됐다. TEZU×YURU 중심의 데즈카 작품·Yurushito 상품 특별점은 11월 2일부터 15일까지 신주쿠 마루이 아넥스 1층에서 11:00~21:00(일·공휴일 20:30까지) 운영됐고, 11월 6일 레오와 Yurushito(4th) 인형이 함께 등장했다.</p>",
-   "<h4>Resumen</h4><p>La mascota Yurushito（ゆるしと） de EVANGELION STORE TOKYO-01 cumplió cinco años con la tienda el 23 de noviembre, con una colaboración con personajes de Osamu Tezuka, TEZU×YURU. En la imagen principal, 4th vuela en la pose de Astro Boy.</p><h4>Detalles</h4><p>Cuadernos, cinta decorativa, fiambreras y más saldrían desde noviembre, con presentaciones en el Twitter de Yurushito (@yuru_410). Una tienda especial de productos Tezuka y Yurushito centrada en TEZU×YURU abrió del 2 al 15 de noviembre en Shinjuku Marui Annex 1F, 11:00–21:00 (hasta 20:30 domingos y festivos); Leo y Yurushito (4th) aparecieron el 6 de noviembre.</p>",
-   "<h4>Aperçu</h4><p>La mascotte Yurushito（ゆるしと） d'EVANGELION STORE TOKYO-01 a fêté ses cinq ans avec la boutique le 23 novembre, avec une collaboration avec les personnages d'Osamu Tezuka, TEZU×YURU. Sur le visuel, 4th vole dans la pose d'Astro Boy.</p><h4>Détails</h4><p>Carnets, masking tape, boîtes repas et plus dès novembre, présentations sur le Twitter de Yurushito (@yuru_410). Une boutique spéciale Tezuka et Yurushito centrée sur TEZU×YURU a ouvert du 2 au 15 novembre au Shinjuku Marui Annex 1F, 11 h–21 h (20 h 30 dimanches et jours fériés) ; Leo et Yurushito (4th) sont apparus le 6 novembre.</p>"
-  ],
-  "d": [
-   "11 月 2 日至 15 日新宿 Marui Annex 特別店開幕，聯名商品 11 月起發售，11 月 6 日布偶登場。",
-   "11 月 2 日至 15 日新宿 Marui Annex 特別店開幕，聯名商品 11 月起發售，11 月 6 日布偶登場。",
-   "11 月 2 日至 15 日新宿 Marui Annex 特别店开幕，联名商品 11 月起发售，11 月 6 日布偶登场。",
-   "Special store at Shinjuku Marui Annex, 2–15 November; goods from November, mascots 6 November.",
-   "11月2日から15日まで新宿マルイアネックスで特別店、商品は11月発売、6日にきぐるみ登場。",
-   "11월 2일부터 15일까지 신주쿠 마루이 아넥스 특별점, 상품 11월 발매, 6일 인형 등장.",
-   "Tienda especial en Shinjuku Marui Annex del 2 al 15 de noviembre; productos desde noviembre.",
-   "Boutique spéciale au Shinjuku Marui Annex du 2 au 15 novembre ; produits dès novembre."
-  ],
-  "p1": [
-   "日期／期間：2016-10-07",
-   "日期／期間：2016-10-07",
-   "日期／期间：2016-10-07",
-   "Date / Period: 2016-10-07",
-   "日付・期間：2016-10-07",
-   "날짜·기간：2016-10-07",
-   "Fecha / periodo: 2016-10-07",
-   "Date / période: 2016-10-07"
-  ]
- },
- "updatedAt": "2026-12-24"
 }

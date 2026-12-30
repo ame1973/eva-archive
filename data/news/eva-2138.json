@@ -1,83 +1,193 @@
 {
- "id": "eva-2138",
- "publishedAt": "2016-10-13",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/2138",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-10-13"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "遊戲《Tower of Princess》×《福音戰士》聯名活動開始 Tower of Princess × Evangelion collaboration event begins ゲーム「タワプリ」と「エヴァンゲリオン」のコラボイベントが開始！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/2138",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 10 月 13 日",
-   "2016 年 10 月 13 日",
-   "2016 年 10 月 13 日",
-   "13 Oct 2016",
-   "2016年10月13日",
-   "2016년 10월 13일",
-   "13 oct 2016",
-   "13 oct. 2016"
+  "id": "eva-2138",
+  "publishedAt": "2016-10-13",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-10-13",
+    "end": "2016-10-27"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/2138",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-10-13"
+    }
   ],
-  "t": [
-   "遊戲《Tower of Princess》×《福音戰士》聯名活動開始",
-   "遊戲《Tower of Princess》×《福音戰士》聯名活動開始",
-   "游戏《Tower of Princess》×《福音战士》联名活动开始",
-   "Tower of Princess × Evangelion collaboration event begins",
-   "ゲーム「タワプリ」と「エヴァンゲリオン」のコラボイベントが開始！",
-   "타워 오브 프린세스 × 에반게리온 협업 이벤트 시작",
-   "Comienza el evento Tower of Princess × Evangelion",
-   "L'événement Tower of Princess × Evangelion débute"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "活動至 10 月 27 日維護前，全員可獲制服頭像，含聯名劇情、裝備與技能「暴走」。",
-   "活動至 10 月 27 日維護前，全員可獲制服頭像，含聯名劇情、裝備同技能「暴走」。",
-   "活动至 10 月 27 日维护前，全员可获制服头像，含联名剧情、装备与技能“暴走”。",
-   "Until maintenance 27 October; uniform avatar for all, story, gear and Berserk skill.",
-   "10月27日メンテナンスまで、全員に制服アバター、シナリオ・装備・スキル「暴走」登場。",
-   "10월 27일 점검까지 전원 제복 아바타, 시나리오·장비·스킬 폭주 등장.",
-   "Hasta el mantenimiento del 27 de octubre; avatar uniforme para todos y habilidad Berserk.",
-   "Jusqu'à la maintenance du 27 octobre ; avatar uniforme pour tous, scénario et compétence Berserk."
+  "search": "タワー オブ プリンセス タワプリ Tower of Princess エヴァンゲリオン コラボ 制服アバター ロンギヌスの槍 A.T.フィールド 暴走 ジオフロント |cat.news",
+  "image": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a37c9ce99d93d1dcacf5dffc18490570.webp",
+  "link": "https://www.eva-info.jp/2138",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 10 月 13 日",
+      "2016 年 10 月 13 日",
+      "2016 年 10 月 13 日",
+      "13 Oct 2016",
+      "2016年10月13日",
+      "2016년 10월 13일",
+      "13 oct 2016",
+      "13 oct. 2016"
+    ],
+    "t": [
+      "《Tower of Princess》×《福音戰士》聯名 10 月 13 至 27 日，全員獲制服頭像",
+      "《Tower of Princess》×《福音戰士》聯名 10 月 13 至 27 日，全員獲制服頭像",
+      "《Tower of Princess》×《福音战士》联名 10 月 13 至 27 日，全员获制服头像",
+      "Tower of Princess × Evangelion, 13–27 Oct; uniform avatar for all players",
+      "ゲーム「タワプリ」と「エヴァンゲリオン」コラボ 10月13日〜27日、制服アバター全員配布",
+      "게임 '타워 오브 프린세스'×'에반게리온' 콜라보 10월 13~27일, 교복 아바타 전원 지급",
+      "Tower of Princess × Evangelion, 13–27 oct; avatar uniforme para todos",
+      "Tower of Princess × Evangelion, 13–27 oct. ; avatar uniforme pour tous"
+    ],
+    "short": [
+      "聯名劇情、Geofront 區域、制服防具、朗基努斯之槍與 A.T.力場武器、技能「暴走」登場。",
+      "聯名劇情、Geofront 區域、制服防具、朗基努斯之槍與 A.T.力場武器、技能「暴走」登場。",
+      "联名剧情、Geofront 区域、制服防具、朗基努斯之枪与 A.T.力场武器、技能“暴走”登场。",
+      "Tie-in story, Geofront field, uniform armour, Spear of Longinus and A.T. Field weapons, Berserk skill.",
+      "コラボシナリオ、ジオフロントのフィールド、制服防具、ロンギヌスの槍とA.T.フィールド、スキル「暴走」登場。",
+      "콜라보 시나리오, 지오프론트 필드, 교복 방어구, 론기누스의 창과 A.T. 필드, 스킬 '폭주' 등장.",
+      "Historia, campo Geofront, armadura uniforme, Lanza de Longinus y Campo A.T., habilidad Berserk.",
+      "Histoire, terrain Geofront, armure uniforme, Lance de Longinus et Champ A.T., compétence Berserk."
+    ],
+    "full": [
+      "<h4>概要</h4><p>手機線上 RPG《Tower of Princess》（タワー オブ プリンセス，簡稱タワプリ）與《福音戰士》的聯名活動於 2016 年 10 月 13 日（星期四）至 10 月 27 日（星期四）維護前舉行，含聯名劇情與裝備，期間登入全員可獲「制服」聯名頭像。故事始於流星墜入匯集灰姑娘、白雪公主等童話的世界，玩家救出自稱碇真嗣的少年，真嗣、明日香、綾波麗等駕駛員登場；劇情中騎士與艾因塞爾（エインセール）奉命調查墜落的流星，遇見失去此前記憶的真嗣，一同巡遊世界調查。</p><h4>詳情</h4><p>活動區域以 Geofront 為主題，背景可見 NERV 總部與西瓜田；制服防具於活動期間贈予全員，聯名武器「朗基努斯之槍」與「A.T.力場」可由首領「使徒」以一定機率掉落的活動限定券、集齊規定數量兌換，另有聯名限定大鐮技能「暴走」。遊戲可與最多 5 人協力討伐強敵，於 iOS 與 Android 提供下載。</p>",
+      "<h4>概要</h4><p>手機線上 RPG《Tower of Princess》（タワー オブ プリンセス，簡稱タワプリ）與《福音戰士》的聯名活動於 2016 年 10 月 13 日（星期四）至 10 月 27 日（星期四）維護前舉行，含聯名劇情與裝備，期間登入全員可獲「制服」聯名頭像。故事始於流星墜入匯集灰姑娘、白雪公主等童話的世界，玩家救出自稱碇真嗣的少年，真嗣、明日香、綾波麗等駕駛員登場；劇情中騎士與艾因塞爾（エインセール）奉命調查墜落的流星，遇見失去此前記憶的真嗣，一同巡遊世界調查。</p><h4>詳情</h4><p>活動區域以 Geofront 為主題，背景可見 NERV 總部與西瓜田；制服防具於活動期間贈予全員，聯名武器「朗基努斯之槍」與「A.T.力場」可由首領「使徒」以一定機率掉落的活動限定券、集齊規定數量兌換，另有聯名限定大鐮技能「暴走」。遊戲可與最多 5 人協力討伐強敵，於 iOS 與 Android 提供下載。</p>",
+      "<h4>概要</h4><p>手机线上 RPG《Tower of Princess》（タワー オブ プリンセス，简称タワプリ）与《福音战士》的联名活动于 2016 年 10 月 13 日（星期四）至 10 月 27 日（星期四）维护前举行，含联名剧情与装备，期间登入全员可获“制服”联名头像。故事始于流星坠入汇集灰姑娘、白雪公主等童话的世界，玩家救出自称碇真嗣的少年，真嗣、明日香、绫波丽等驾驶员登场；剧情中骑士与艾因塞尔（エインセール）奉命调查坠落的流星，遇见失去此前记忆的真嗣，一同巡游世界调查。</p><h4>详情</h4><p>活动区域以 Geofront 为主题，背景可见 NERV 总部与西瓜田；制服防具于活动期间赠予全员，联名武器“朗基努斯之枪”与“A.T.力场”可由首领“使徒”以一定机率掉落的活动限定券、集齐规定数量兑换，另有联名限定大镰技能“暴走”。游戏可与最多 5 人协力讨伐强敌，于 iOS 与 Android 提供下载。</p>",
+      "<h4>Overview</h4><p>The tie-in event between mobile online RPG Tower of Princess (Tawapuri) and Evangelion ran from Thursday 13 to before maintenance on Thursday 27 October 2016, with a tie-in story and equipment, and all players logging in during the period received a Uniform tie-in avatar. The story began when a meteor fell into the world gathering fairy tales such as Cinderella and Snow White and players rescued a boy calling himself Shinji Ikari, with pilots Shinji, Asuka and Rei appearing; in the story, the Knight and Einsel were ordered to investigate the fallen meteor, met Shinji, who had lost his earlier memories, and travelled the world investigating together.</p><h4>Details</h4><p>The event field was themed on the Geofront, with NERV HQ and a watermelon field visible in the background; uniform armour was given to everyone during the event, the tie-in weapons Spear of Longinus and A.T. Field could be exchanged for a set number of event-limited tickets dropped at a certain rate by the boss Angel, and there was a tie-in-only great-scythe skill, Berserk. The game allowed co-operative battles against strong enemies with up to five players, downloadable on iOS and Android.</p>",
+      "<h4>概要</h4><p>スマホオンラインRPG「タワー オブ プリンセス」（タワプリ）と「エヴァンゲリオン」のコラボイベントが2016年10月13日（木）から10月27日（木）メンテナンスまで開催され、コラボシナリオと装備が登場し、期間中ログインで「制服」コラボアバターが全員に配布された。物語はシンデレラや白雪姫など童話が集まる世界に流星が飛来し、碇シンジと名乗る少年を助け出すことから始まり、シンジ、アスカ、レイらパイロットが登場した。シナリオでは騎士とエインセールが落下した流星の調査を命じられ、それ以前の記憶が抜け落ちたシンジと出会い、共に世界を巡って調査した。</p><h4>詳細</h4><p>イベントエリアは「ジオフロント」をモチーフとしたコラボフィールドで、背景にネルフ本部やスイカ畑が映り込んだ。制服防具はイベント期間中全員にプレゼントされ、コラボ武器「ロンギヌスの槍」と「A.T.フィールド」はボス「使徒」から一定確率でドロップするイベント限定チケットの規定数で交換でき、コラボ限定の大鎌スキル「暴走」も登場した。ゲームは最大5人で協力して強敵を討伐でき、iOSとAndroidでダウンロードできた。</p>",
+      "<h4>개요</h4><p>스마트폰 온라인 RPG '타워 오브 프린세스'(타와프리)와 '에반게리온'의 콜라보 행사가 2016년 10월 13일(목)부터 10월 27일(목) 점검 전까지 열려 콜라보 시나리오와 장비가 등장했고, 기간 중 로그인한 전원에게 '교복' 콜라보 아바타가 지급됐다. 이야기는 신데렐라와 백설공주 등 동화가 모인 세계에 유성이 떨어져 이카리 신지라 자칭하는 소년을 구하는 것에서 시작됐고 신지, 아스카, 레이 등 파일럿이 등장했다. 시나리오에서는 기사와 에인셀이 떨어진 유성 조사를 명받아 그 이전 기억이 사라진 신지와 만나 함께 세계를 돌며 조사했다.</p><h4>상세</h4><p>행사 구역은 '지오프론트'를 모티프로 한 콜라보 필드로 배경에 NERV 본부와 수박밭이 비쳤다. 교복 방어구는 행사 기간 전원에게 선물됐고, 콜라보 무기 '론기누스의 창'과 'A.T. 필드'는 보스 '사도'에게서 일정 확률로 드롭되는 행사 한정 티켓 규정 수량으로 교환할 수 있었으며, 콜라보 한정 대낫 스킬 '폭주'도 등장했다. 게임은 최대 5명이 협력해 강적을 토벌할 수 있었고 iOS와 Android에서 다운로드할 수 있었다.</p>",
+      "<h4>Resumen</h4><p>El evento entre el RPG móvil en línea Tower of Princess (Tawapuri) y Evangelion se celebró del jueves 13 a antes del mantenimiento del jueves 27 de octubre de 2016, con historia y equipo de colaboración, y todos los que accedieran recibieron un avatar Uniforme. La historia empezaba cuando un meteorito caía en el mundo de cuentos como Cenicienta y Blancanieves y se rescataba a un chico que se llamaba Shinji Ikari, con los pilotos Shinji, Asuka y Rei; el Caballero y Einsel recibían investigar el meteorito, conocían a Shinji, sin recuerdos anteriores, y recorrían el mundo investigando juntos.</p><h4>Detalles</h4><p>El campo del evento tenía tema Geofront, con el cuartel de NERV y un campo de sandías al fondo; la armadura uniforme se regalaba a todos durante el evento, las armas Lanza de Longinus y Campo A.T. se canjeaban por un número fijado de tickets limitados que el jefe Ángel soltaba con cierta probabilidad, y hubo una habilidad exclusiva de guadaña, Berserk. El juego permitía batallas cooperativas contra enemigos fuertes con hasta cinco jugadores, descargable en iOS y Android.</p>",
+      "<h4>Aperçu</h4><p>L'événement entre le RPG mobile en ligne Tower of Princess (Tawapuri) et Evangelion s'est tenu du jeudi 13 à avant la maintenance du jeudi 27 octobre 2016, avec histoire et équipement de collaboration, et tous les joueurs connectés ont reçu un avatar Uniforme. L'histoire commençait quand un météore tombait dans le monde des contes comme Cendrillon et Blanche-Neige et qu'on secourait un garçon se disant Shinji Ikari, avec les pilotes Shinji, Asuka et Rei ; le Chevalier et Einsel devaient enquêter sur le météore, rencontraient Shinji, sans souvenirs antérieurs, et parcouraient le monde en enquêtant ensemble.</p><h4>Détails</h4><p>Le terrain de l'événement avait pour thème le Geofront, avec le QG de la NERV et un champ de pastèques en arrière-plan ; l'armure uniforme était offerte à tous pendant l'événement, les armes Lance de Longinus et Champ A.T. s'échangeaient contre un nombre fixé de tickets limités lâchés à un certain taux par le boss Ange, et il y avait une compétence exclusive de grande faux, Berserk. Le jeu permettait des batailles coopératives contre des ennemis forts jusqu'à cinq joueurs, téléchargeable sur iOS et Android.</p>"
+    ],
+    "d": [
+      "聯名劇情、Geofront 區域、制服防具、朗基努斯之槍與 A.T.力場武器、技能「暴走」登場。",
+      "聯名劇情、Geofront 區域、制服防具、朗基努斯之槍與 A.T.力場武器、技能「暴走」登場。",
+      "联名剧情、Geofront 区域、制服防具、朗基努斯之枪与 A.T.力场武器、技能“暴走”登场。",
+      "Tie-in story, Geofront field, uniform armour, Spear of Longinus and A.T. Field weapons, Berserk skill.",
+      "コラボシナリオ、ジオフロントのフィールド、制服防具、ロンギヌスの槍とA.T.フィールド、スキル「暴走」登場。",
+      "콜라보 시나리오, 지오프론트 필드, 교복 방어구, 론기누스의 창과 A.T. 필드, 스킬 '폭주' 등장.",
+      "Historia, campo Geofront, armadura uniforme, Lanza de Longinus y Campo A.T., habilidad Berserk.",
+      "Histoire, terrain Geofront, armure uniforme, Lance de Longinus et Champ A.T., compétence Berserk."
+    ],
+    "p1": [
+      "期間：2016-10-13 至 10-27 維護前",
+      "期間：2016-10-13 至 10-27 維護前",
+      "期间：2016-10-13 至 10-27 维护前",
+      "13 Oct–27 Oct 2016 maintenance",
+      "期間：2016-10-13〜10-27メンテナンスまで",
+      "기간: 2016-10-13~10-27 점검 전까지",
+      "13 oct–27 oct 2016, mantenimiento",
+      "13 oct.–27 oct. 2016, maintenance"
+    ],
+    "p2": [
+      "iOS／Android，最多 5 人協力",
+      "iOS／Android，最多 5 人協力",
+      "iOS／Android，最多 5 人协力",
+      "iOS/Android, up to five-player co-op",
+      "iOS・Android、最大5人協力",
+      "iOS·Android, 최대 5인 협력",
+      "iOS/Android, cooperativo hasta cinco",
+      "iOS/Android, coop jusqu'à cinq"
+    ],
+    "gal1": [
+      "遊戲畫面三幅：聯名戰鬥與地圖",
+      "遊戲畫面三幅：聯名戰鬥與地圖",
+      "游戏画面三幅：联名战斗与地图",
+      "Three game screens: tie-in battles and map",
+      "ゲーム画面3点：コラボバトルとマップ",
+      "게임 화면 3점: 콜라보 배틀과 맵",
+      "Tres pantallas: batallas y mapa",
+      "Trois écrans : batailles et carte"
+    ],
+    "gal2": [
+      "Geofront 主題活動區域兩幅",
+      "Geofront 主題活動區域兩幅",
+      "Geofront 主题活动区域两幅",
+      "Two Geofront-themed event fields",
+      "ジオフロントモチーフのイベントエリア2点",
+      "지오프론트 모티프 행사 구역 2점",
+      "Dos campos temáticos Geofront",
+      "Deux terrains thématiques Geofront"
+    ],
+    "gal3": [
+      "制服防具：真嗣、明日香、綾波麗全身圖",
+      "制服防具：真嗣、明日香、綾波麗全身圖",
+      "制服防具：真嗣、明日香、绫波丽全身图",
+      "Uniform armour: full-body Shinji, Asuka and Rei",
+      "制服防具：シンジ、アスカ、レイ全身",
+      "교복 방어구: 신지, 아스카, 레이 전신",
+      "Armadura uniforme: Shinji, Asuka y Rei",
+      "Armure uniforme : Shinji, Asuka et Rei"
+    ],
+    "gal4": [
+      "Q 版駕駛員與初號機、2 號機、零號機",
+      "Q 版駕駛員與初號機、2 號機、零號機",
+      "Q 版驾驶员与初号机、2 号机、零号机",
+      "Chibi pilots with Unit-01, Unit-02 and Unit-00",
+      "ちびパイロットと初号機、2号機、零号機",
+      "치비 파일럿과 초호기, 2호기, 영호기",
+      "Pilotos chibi con Unidades 01, 02 y 00",
+      "Pilotes chibi avec Unités 01, 02 et 00"
+    ],
+    "gal5": [
+      "聯名武器：朗基努斯之槍、A.T.力場等",
+      "聯名武器：朗基努斯之槍、A.T.力場等",
+      "联名武器：朗基努斯之枪、A.T.力场等",
+      "Tie-in weapons: Spear of Longinus, A.T. Field and more",
+      "コラボ武器：ロンギヌスの槍、A.T.フィールドなど",
+      "콜라보 무기: 론기누스의 창, A.T. 필드 등",
+      "Armas: Lanza de Longinus, Campo A.T. y más",
+      "Armes : Lance de Longinus, Champ A.T. et plus"
+    ],
+    "gal6": [
+      "技能「暴走」警告圖示",
+      "技能「暴走」警告圖示",
+      "技能“暴走”警告图示",
+      "Berserk skill warning icon",
+      "スキル「暴走」警告アイコン",
+      "스킬 '폭주' 경고 아이콘",
+      "Icono de aviso de Berserk",
+      "Icône d'alerte Berserk"
+    ]
+  },
+  "related": [
+    "collab:gm204",
+    "eva-2113"
   ],
-  "full": [
-   "<h4>概要</h4><p>《Tower of Princess》與《福音戰士》的聯名活動於 2016 年 10 月 13 日開始，含豐富的聯名劇情與裝備，期間登入全員可獲「制服」聯名頭像。故事始於流星墜入該世界，玩家救出自稱碇真嗣的少年，真嗣、明日香、綾波零等駕駛員登場。</p><h4>詳情</h4><p>活動至 10 月 27 日維護前。劇情中騎士與艾因塞爾奉命調查墜落的流星，遇見失去此前記憶的真嗣，一同巡遊世界調查。活動區域以 Geofront 為主題，背景可見 NERV 總部與西瓜田；制服防具贈予全員，聯名武器「朗基努斯之槍」與「A.T.力場」可由首領「使徒」掉落的活動限定券兌換，另有聯名限定大鐮技能「暴走」。</p>",
-   "<h4>概要</h4><p>《Tower of Princess》同《福音戰士》嘅聯名活動喺 2016 年 10 月 13 日開始，含豐富嘅聯名劇情同裝備，期間登入全員可獲「制服」聯名頭像。故事始於流星墜入該世界，玩家救出自稱碇真嗣嘅少年，真嗣、明日香、綾波零等駕駛員登場。</p><h4>詳情</h4><p>活動至 10 月 27 日維護前。劇情中騎士同艾因塞爾奉命調查墜落嘅流星，遇見失去此前記憶嘅真嗣，一同巡遊世界調查。活動區域以 Geofront 為主題，背景可見 NERV 總部同西瓜田；制服防具贈予全員，聯名武器「朗基努斯之槍」同「A.T.力場」可由首領「使徒」掉落嘅活動限定券兌換，另有聯名限定大鐮技能「暴走」。</p>",
-   "<h4>概要</h4><p>《Tower of Princess》与《福音战士》的联名活动于 2016 年 10 月 13 日开始，含丰富的联名剧情与装备，期间登录全员可获“制服”联名头像。故事始于流星坠入该世界，玩家救出自称碇真嗣的少年，真嗣、明日香、绫波零等驾驶员登场。</p><h4>详情</h4><p>活动至 10 月 27 日维护前。剧情中骑士与艾因塞尔奉命调查坠落的流星，遇见失去此前记忆的真嗣，一同巡游世界调查。活动区域以 Geofront 为主题，背景可见 NERV 总部与西瓜田；制服防具赠予全员，联名武器“朗基努斯之枪”与“A.T.力场”可由首领“使徒”掉落的活动限定券兑换，另有联名限定大镰技能“暴走”。</p>",
-   "<h4>Overview</h4><p>The Tower of Princess × Evangelion event began on 13 October 2016 with a collaboration scenario and gear; logging in during the period gave everyone a uniform avatar. A meteor falls into the world and players rescue Shinji Ikari, with Asuka and Rei also appearing.</p><h4>Details</h4><p>It ran to maintenance on 27 October. The knight and Einsell investigate fallen meteors, meet Shinji, who has lost his earlier memories, and travel the world with him. The Geofront-themed field shows NERV HQ and a watermelon patch; uniform armour was given to all, the Spear of Longinus and A.T. Field could be exchanged for event tickets dropped by the Angel boss, and a limited scythe skill, Berserk, appeared.</p>",
-   "<h4>概要</h4><p>「タワプリ」と「エヴァンゲリオン」のコラボイベントが2016年10月13日に開始し、コラボシナリオや装備が盛りだくさんで、期間中ログインで「制服」アバターが全員に配られた。流星の落下地点で碇シンジを助け出し、シンジ・アスカ・レイらパイロットが登場する。</p><h4>詳細</h4><p>開催期間は2016年10月13日から10月27日メンテナンスまで。騎士とエインセールは流れ星を調査し、記憶を失ったシンジと共に世界を巡る。ジオフロントをモチーフとしたフィールドにはネルフ本部やスイカ畑が映り、制服防具は全員にプレゼント、「ロンギヌスの槍」「A.T.フィールド」はボス「使徒」から落ちるイベント限定チケットで交換でき、大鎌スキル「暴走」も登場した。</p>",
-   "<h4>개요</h4><p>타워 오브 프린세스와 에반게리온 협업 이벤트가 2016년 10월 13일 시작돼 협업 시나리오와 장비가 등장했고, 기간 중 로그인하면 전원 제복 아바타를 받았다. 유성 낙하 지점에서 이카리 신지를 구하며 신지·아스카·레이 등 파일럿이 등장했다.</p><h4>상세</h4><p>기간은 2016년 10월 13일부터 10월 27일 점검까지. 기사와 에인셀은 떨어진 유성을 조사하며 기억을 잃은 신지와 함께 세계를 돌았다. 지오프론트 테마 필드에는 네르프 본부와 수박밭이 보였고, 제복 방어구는 전원 지급, 롱기누스의 창과 A.T. 필드는 보스 사도가 드롭하는 이벤트 티켓으로 교환 가능했으며, 대낫 스킬 폭주도 등장했다.</p>",
-   "<h4>Resumen</h4><p>El evento Tower of Princess × Evangelion comenzó el 13 de octubre de 2016 con escenario y equipo de colaboración; iniciar sesión daba un avatar uniforme a todos. Un meteoro cae y los jugadores rescatan a Shinji Ikari, con Asuka y Rei.</p><h4>Detalles</h4><p>Hasta el mantenimiento del 27 de octubre. El caballero y Einsell investigan meteoros caídos, conocen a Shinji, que perdió sus recuerdos, y viajan con él. El campo temático Geofront muestra el cuartel de NERV y un campo de sandías; la armadura uniforme fue para todos, la Lanza de Longinus y el campo A.T. se canjeaban por boletos del jefe Ángel, y apareció la habilidad guadaña Berserk.</p>",
-   "<h4>Aperçu</h4><p>L'événement Tower of Princess × Evangelion a débuté le 13 octobre 2016 avec scénario et équipement ; la connexion offrait un avatar uniforme à tous. Un météore tombe et les joueurs secourent Shinji Ikari, avec Asuka et Rei.</p><h4>Détails</h4><p>Jusqu'à la maintenance du 27 octobre. Le chevalier et Einsell enquêtent sur les météores, rencontrent Shinji amnésique et voyagent avec lui. Le terrain Geofront montre le QG de la NERV et un champ de pastèques ; l'armure uniforme était offerte à tous, la Lance de Longinus et le champ A.T. s'échangeaient contre des tickets du boss Ange, et la compétence faux Berserk est apparue.</p>"
+  "releaseAt": null,
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-5625be4471ee7f7097772553f96ab75c.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ebbf20ec57849aba0a160ee57c423932.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-caf4d66a9ae566391db16f3086b2eaaf.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-7ec255708d80bac9812b0fb88d5bd62d.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-54b7e10dee572a01678ccf8920abac22.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1ea741242e9e3bb359abed483f998d96.webp",
+      "altKey": "gal6"
+    }
   ],
-  "d": [
-   "活動至 10 月 27 日維護前，全員可獲制服頭像，含聯名劇情、裝備與技能「暴走」。",
-   "活動至 10 月 27 日維護前，全員可獲制服頭像，含聯名劇情、裝備同技能「暴走」。",
-   "活动至 10 月 27 日维护前，全员可获制服头像，含联名剧情、装备与技能“暴走”。",
-   "Until maintenance 27 October; uniform avatar for all, story, gear and Berserk skill.",
-   "10月27日メンテナンスまで、全員に制服アバター、シナリオ・装備・スキル「暴走」登場。",
-   "10월 27일 점검까지 전원 제복 아바타, 시나리오·장비·스킬 폭주 등장.",
-   "Hasta el mantenimiento del 27 de octubre; avatar uniforme para todos y habilidad Berserk.",
-   "Jusqu'à la maintenance du 27 octobre ; avatar uniforme pour tous, scénario et compétence Berserk."
-  ],
-  "p1": [
-   "日期／期間：2016-10-13",
-   "日期／期間：2016-10-13",
-   "日期／期间：2016-10-13",
-   "Date / Period: 2016-10-13",
-   "日付・期間：2016-10-13",
-   "날짜·기간：2016-10-13",
-   "Fecha / periodo: 2016-10-13",
-   "Date / période: 2016-10-13"
-  ]
- }
+  "coverage": {
+    "sourceImages": 7,
+    "detailsChecked": true,
+    "imagesOmitted": "Body 001_tp_640×320_2.jpg is the same key visual as og:image tp_640×320_2.jpg; kept the larger og original (near-duplicate, counted once)."
+  },
+  "updatedAt": "2026-12-30"
 }

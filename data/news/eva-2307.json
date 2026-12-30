@@ -1,83 +1,191 @@
 {
- "id": "eva-2307",
- "publishedAt": "2016-12-02",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/2307",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-12-02"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "池袋 EVANGELION STORE TOKYO-01 珠寶展 2016 舉行中 Jewellery Fair 2016 under way at Evangelion Store Tokyo-01, Ikebukuro 池袋EVANGELION STORE TOKYO-01、ジュエリーフェア2016開催中！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/2307",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 12 月 2 日",
-   "2016 年 12 月 2 日",
-   "2016 年 12 月 2 日",
-   "2 Dec 2016",
-   "2016年12月2日",
-   "2016년 12월 2일",
-   "2 dic 2016",
-   "2 déc. 2016"
+  "id": "eva-2307",
+  "publishedAt": "2016-12-02",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-11-19",
+    "end": "2016-12-25"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/2307",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-12-02"
+    }
   ],
-  "t": [
-   "池袋 EVANGELION STORE TOKYO-01 珠寶展 2016 舉行中",
-   "池袋 EVANGELION STORE TOKYO-01 珠寶展 2016 舉行中",
-   "池袋 EVANGELION STORE TOKYO-01 珠宝展 2016 举行中",
-   "Jewellery Fair 2016 under way at Evangelion Store Tokyo-01, Ikebukuro",
-   "池袋EVANGELION STORE TOKYO-01、ジュエリーフェア2016開催中",
-   "이케부쿠로 EVANGELION STORE TOKYO-01, 주얼리 페어 2016 개최 중",
-   "Feria de joyería 2016 en Evangelion Store Tokyo-01, Ikebukuro",
-   "Foire aux bijoux 2016 à l'Evangelion Store Tokyo-01 d'Ikebukuro"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "五週年展同期舉行每年例行珠寶展，今年新增 K.UNO，連同 THE KISS、E-No,Products、花唐草飾品參與。",
-   "五週年展同期舉行每年例行珠寶展，今年新增 K.UNO，連同 THE KISS、E-No,Products、花唐草飾品參與。",
-   "五周年展同期举行每年例行珠宝展，今年新增 K.UNO，连同 THE KISS、E-No,Products、花唐草饰品参与。",
-   "Alongside the fifth-anniversary fair, the annual jewellery fair added K.UNO to THE KISS, E-No,Products and Hanakarakusa accessories.",
-   "5周年記念フェアと同時に恒例のジュエリーフェアを開催し、今年はK.UNOが新たに加わり、THE KISS、E-No,Products、花唐草が対象となった。",
-   "5주년 기념 페어와 함께 연례 주얼리 페어가 열렸고, 올해는 K.UNO가 새로 합류해 THE KISS, E-No,Products, 하나카라쿠사가 대상이 됐다.",
-   "Junto a la feria del quinto aniversario, la feria anual de joyería sumó K.UNO a THE KISS, E-No,Products y Hanakarakusa.",
-   "En parallèle de la foire du 5e anniversaire, la foire annuelle aux bijoux a ajouté K.UNO à THE KISS, E-No,Products et Hanakarakusa."
+  "search": "EVANGELION STORE TOKYO-01 池袋 Ikebukuro ジュエリーフェア Jewelry Fair 2016 X'mas K.UNO U-TREASURE THE KISS E-No,Products 花唐草 Hanakarakusa 第13号機ゴールドリング |cat.news",
+  "image": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ec168a9428b0bb877849d528376feab4.webp",
+  "link": "https://www.eva-info.jp/2307",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 12 月 2 日",
+      "2016 年 12 月 2 日",
+      "2016 年 12 月 2 日",
+      "2 Dec 2016",
+      "2016年12月2日",
+      "2016년 12월 2일",
+      "2 dic 2016",
+      "2 déc. 2016"
+    ],
+    "t": [
+      "池袋EVANGELION STORE TOKYO-01「2016聖誕珠寶展」11月19日至12月25日舉行",
+      "池袋EVANGELION STORE TOKYO-01「2016聖誕珠寶展」11月19日至12月25日舉行",
+      "池袋EVANGELION STORE TOKYO-01“2016圣诞珠宝展”11月19日至12月25日举行",
+      "2016 X'mas Jewelry Fair at Evangelion Store Tokyo-01, Ikebukuro, 19 November–25 December",
+      "池袋EVANGELION STORE TOKYO-01「2016 X'mas Jewelry Fair」11月19日～12月25日開催",
+      "이케부쿠로 EVANGELION STORE TOKYO-01 「2016 X'mas Jewelry Fair」 11월 19일~12월 25일 개최",
+      "Feria navideña de joyería 2016 en Evangelion Store Tokyo-01, Ikebukuro, 19 de noviembre–25 de diciembre",
+      "Foire de joaillerie de Noël 2016 à Evangelion Store Tokyo-01, Ikebukuro, 19 novembre–25 décembre"
+    ],
+    "short": [
+      "五週年展同期舉行每年例行珠寶展，2016年11月19日至12月25日，新增K.UNO，連同THE KISS、E-No,Products、花唐草參與，贈品送完即止。",
+      "五週年展同期舉行每年例行珠寶展，2016年11月19日至12月25日，新增K.UNO，連同THE KISS、E-No,Products、花唐草參與，贈品送完即止。",
+      "五周年展同期举行每年例行珠宝展，2016年11月19日至12月25日，新增K.UNO，连同THE KISS、E-No,Products、花唐草参与，赠品送完即止。",
+      "Held with the 5th anniversary fair from 19 November to 25 December 2016, the annual jewellery fair added K.UNO alongside THE KISS, E-No,Products and Hanakarakusa, with gifts while stocks lasted.",
+      "5周年記念フェアと同時開催の毎年恒例ジュエリーフェアは2016年11月19日～12月25日で、K.UNOが新たに加わりTHE KISS・E-No,Products・花唐草が参加し、ノベルティはなくなり次第終了した。",
+      "5주년 페어와 함께 열린 연례 주얼리 페어는 2016년 11월 19일~12월 25일이었고 K.UNO가 새로 합류해 THE KISS·E-No,Products·하나카라쿠사와 함께했으며 사은품은 소진 시 종료됐다.",
+      "Celebrada con la feria del 5.º aniversario del 19 de noviembre al 25 de diciembre de 2016, la feria anual de joyería sumó K.UNO junto a THE KISS, E-No,Products y Hanakarakusa, con regalos hasta agotar existencias.",
+      "Tenue avec la foire du 5e anniversaire du 19 novembre au 25 décembre 2016, la foire annuelle de joaillerie a ajouté K.UNO aux côtés de THE KISS, E-No,Products et Hanakarakusa, cadeaux dans la limite des stocks."
+    ],
+    "full": [
+      "<h4>概要</h4><p>池袋EVANGELION STORE TOKYO-01在五週年紀念展舉行期間，同期舉辦每年例行的珠寶展「2016 X'mas Jewelry Fair」，會期2016年11月19日（星期六）至12月25日（星期日）。2016年新加入K.UNO，參與品牌包括THE KISS、E-No,Products與工房花唐草的飾品。U-TREASURE by K.UNO方面，展期內購買插入栓戒指（エントリープラグリング），或黑之月、白之月戒指（只限K18、pt900款）一對（2件）者，首10組獲贈特製珠寶盒。</p><h4>詳情</h4><p>THE KISS方面，展期內購買THE KISS商品獲贈小袋（TOKYO-01限定色）；另接受訂製限定對裝「福音戰士×THE KISS聯名 第13號機金戒指（ver.真嗣／ver.薰）」，一對80,000日圓加稅，材質K10白金／銠塗層，訂購期2016年11月19日至12月25日，預計2017年2月交付。這款特別版對戒帶鑽石與刻字「I realize now that I was born to meet you.（我終於明白，我是為了與你相遇而誕生的）」，兩戒內側分別鑲有意象色的紫水晶與藍寶石。E-No,Products購買者先到先得獲原創購物袋；工房花唐草購買者先到先得，以限定包裝交付。所有贈品送完即止。</p>",
+      "<h4>概要</h4><p>池袋EVANGELION STORE TOKYO-01在五週年紀念展舉行期間，同期舉辦每年例行的珠寶展「2016 X'mas Jewelry Fair」，會期2016年11月19日（星期六）至12月25日（星期日）。2016年新加入K.UNO，參與品牌包括THE KISS、E-No,Products與工房花唐草的飾品。U-TREASURE by K.UNO方面，展期內購買插入栓戒指（エントリープラグリング），或黑之月、白之月戒指（只限K18、pt900款）一對（2件）者，首10組獲贈特製珠寶盒。</p><h4>詳情</h4><p>THE KISS方面，展期內購買THE KISS商品獲贈小袋（TOKYO-01限定色）；另接受訂製限定對裝「福音戰士×THE KISS聯名 第13號機金戒指（ver.真嗣／ver.薰）」，一對80,000日圓加稅，材質K10白金／銠塗層，訂購期2016年11月19日至12月25日，預計2017年2月交付。這款特別版對戒帶鑽石與刻字「I realize now that I was born to meet you.（我終於明白，我是為了與你相遇而誕生的）」，兩戒內側分別鑲有意象色的紫水晶與藍寶石。E-No,Products購買者先到先得獲原創購物袋；工房花唐草購買者先到先得，以限定包裝交付。所有贈品送完即止。</p>",
+      "<h4>概要</h4><p>池袋EVANGELION STORE TOKYO-01在五周年纪念展举行期间，同期举办每年例行的珠宝展“2016 X'mas Jewelry Fair”，会期2016年11月19日（星期六）至12月25日（星期日）。2016年新加入K.UNO，参与品牌包括THE KISS、E-No,Products与工房花唐草的饰品。U-TREASURE by K.UNO方面，展期内购买插入栓戒指（エントリープラグリング），或黑之月、白之月戒指（只限K18、pt900款）一对（2件）者，首10组获赠特制珠宝盒。</p><h4>详情</h4><p>THE KISS方面，展期内购买THE KISS商品获赠小袋（TOKYO-01限定色）；另接受订制限定对装“福音战士×THE KISS联名 第13号机金戒指（ver.真嗣／ver.薰）”，一对80,000日圆加税，材质K10白金／铑涂层，订购期2016年11月19日至12月25日，预计2017年2月交付。这款特别版对戒带钻石与刻字“I realize now that I was born to meet you.（我终于明白，我是为了与你相遇而诞生的）”，两戒内侧分别镶有意象色的紫水晶与蓝宝石。E-No,Products购买者先到先得获原创购物袋；工房花唐草购买者先到先得，以限定包装交付。所有赠品送完即止。</p>",
+      "<h4>Overview</h4><p>During its 5th anniversary fair, Evangelion Store Tokyo-01 in Ikebukuro also held its annual jewellery fair, the 2016 X'mas Jewelry Fair, from Saturday 19 November to Sunday 25 December 2016. K.UNO joined newly in 2016, alongside accessories from THE KISS, E-No,Products and Kobo Hanakarakusa. From U-TREASURE by K.UNO, the first 10 pairs buying a pair (two pieces) of Entry Plug Rings, or Black Moon and White Moon rings (K18 and pt900 versions only), during the fair received a special jewellery case.</p><h4>Details</h4><p>From THE KISS, buyers of THE KISS goods during the fair received a pouch in a Tokyo-01 limited colour, and orders were taken for the made-to-order pair item 'Evangelion × THE KISS Collaboration Unit-13 Gold Ring (ver. Shinji / ver. Kaworu)', ¥80,000 plus tax per pair in K10 white gold with rhodium coating, ordered from 19 November to 25 December 2016 for delivery around February 2017. This special-edition pair ring carried a diamond and the engraving 'I realize now that I was born to meet you.', with an amethyst and a sapphire in the respective image colours set inside each ring. E-No,Products buyers received an original shopper bag first-come, and Kobo Hanakarakusa buyers received limited wrapping first-come. All gifts ended when stocks ran out.</p>",
+      "<h4>概要</h4><p>池袋EVANGELION STORE TOKYO-01では5周年記念フェアの開催中、毎年恒例のジュエリーフェア「2016 X'mas Jewelry Fair」も同時開催され、会期は2016年11月19日（土）～12月25日（日）だった。2016年は新たにK.UNOが加わり、THE KISS、E-No,Products、工房花唐草のアクセサリー商品が対象となった。U-TREASURE by K.UNOでは、フェア期間中にエントリープラグリング、または黒き月・白き月リング（K18、pt900限定）をペア（2点）で購入した先着10組に特製ジュエリーケースが贈られた。</p><h4>詳細</h4><p>THE KISSでは、フェア期間中のTHE KISS商品購入でポーチ（TOKYO-01限定カラー）が贈られ、受注限定ペアアイテム「エヴァンゲリオン×THE KISSコラボ 第13号機ゴールドリング（ver.シンジ／ver.カヲル）」の受注も受け付けた。ペアで80,000円＋税、素材はK10ホワイトゴールド／ロジウムコーティング、受注期間は2016年11月19日～12月25日で、お渡しは2017年2月頃予定だった。このスペシャルエディションペアリングにはダイヤモンドと「I realize now that I was born to meet you.（僕は君と会うために生まれてきたんだね）」の刻印があり、それぞれのリング内側にはイメージカラーのアメジストとサファイヤが埋め込まれていた。E-No,Products商品購入者には先着でオリジナルショッパー、工房花唐草商品購入者には先着で限定ラッピングが用意され、ノベルティはなくなり次第終了した。</p>",
+      "<h4>개요</h4><p>이케부쿠로 EVANGELION STORE TOKYO-01에서는 5주년 기념 페어 기간 중 연례 주얼리 페어 「2016 X'mas Jewelry Fair」도 함께 열렸고 기간은 2016년 11월 19일(토)부터 12월 25일(일)까지였다. 2016년에는 K.UNO가 새로 합류했고 THE KISS, E-No,Products, 공방 하나카라쿠사의 액세서리가 대상이었다. U-TREASURE by K.UNO에서는 페어 기간 중 엔트리 플러그 링, 또는 검은 달·흰 달 링(K18, pt900 한정)을 페어(2점)로 구매한 선착순 10조에게 특제 주얼리 케이스가 증정됐다.</p><h4>상세</h4><p>THE KISS에서는 페어 기간 중 THE KISS 상품 구매 시 파우치(TOKYO-01 한정 컬러)를 증정했고, 주문 한정 페어 아이템 「에반게리온×THE KISS 콜라보 13호기 골드링(ver. 신지/ver. 카오루)」 주문도 받았다. 페어 80,000엔+세금, 소재는 K10 화이트골드/로듐 코팅, 주문 기간은 2016년 11월 19일부터 12월 25일까지였고 인도는 2017년 2월경 예정이었다. 이 스페셜 에디션 페어링에는 다이아몬드와 「I realize now that I was born to meet you.(나는 너를 만나기 위해 태어났다는 걸 깨달았어)」 각인이 있었고 각 링 안쪽에는 이미지 컬러의 자수정과 사파이어가 박혀 있었다. E-No,Products 구매자에게는 선착순 오리지널 쇼퍼백, 공방 하나카라쿠사 구매자에게는 선착순 한정 포장이 제공됐고 사은품은 소진 시 종료됐다.</p>",
+      "<h4>Resumen</h4><p>Durante su feria del 5.º aniversario, Evangelion Store Tokyo-01 en Ikebukuro celebró también su feria anual de joyería, la 2016 X'mas Jewelry Fair, del sábado 19 de noviembre al domingo 25 de diciembre de 2016. K.UNO se sumó en 2016, junto a accesorios de THE KISS, E-No,Products y Kobo Hanakarakusa. De U-TREASURE by K.UNO, las 10 primeras parejas que compraran un par (dos piezas) de anillos Entry Plug, o anillos Luna Negra y Luna Blanca (solo versiones K18 y pt900), durante la feria recibieron un estuche de joyería especial.</p><h4>Detalles</h4><p>De THE KISS, quienes compraran productos THE KISS durante la feria recibían una bolsita en color limitado Tokyo-01, y se aceptaban pedidos del artículo en pareja por encargo «Evangelion × THE KISS Colaboración Anillo de Oro Unidad-13 (ver. Shinji / ver. Kaworu)», 80.000 yenes más impuestos por pareja en oro blanco K10 con baño de rodio, pedidos del 19 de noviembre al 25 de diciembre de 2016 para entrega hacia febrero de 2017. Este anillo de pareja edición especial llevaba un diamante y el grabado «I realize now that I was born to meet you.», con una amatista y un zafiro de los colores imagen engastados dentro de cada anillo. Los compradores de E-No,Products recibían una bolsa original por orden de llegada y los de Kobo Hanakarakusa un envoltorio limitado, también por orden de llegada. Todos los regalos terminaban al agotarse.</p>",
+      "<h4>Aperçu</h4><p>Pendant sa foire du 5e anniversaire, Evangelion Store Tokyo-01 à Ikebukuro a aussi tenu sa foire annuelle de joaillerie, la 2016 X'mas Jewelry Fair, du samedi 19 novembre au dimanche 25 décembre 2016. K.UNO l'a rejointe en 2016, aux côtés des accessoires de THE KISS, E-No,Products et Kobo Hanakarakusa. Chez U-TREASURE by K.UNO, les 10 premières paires achetant une paire (deux pièces) de bagues Entry Plug, ou des bagues Lune Noire et Lune Blanche (versions K18 et pt900 uniquement), pendant la foire recevaient un écrin à bijoux spécial.</p><h4>Détails</h4><p>Chez THE KISS, les acheteurs de produits THE KISS pendant la foire recevaient une pochette en couleur limitée Tokyo-01, et les commandes étaient prises pour l'article en paire sur commande « Evangelion × THE KISS Collaboration Bague Or Unité-13 (ver. Shinji / ver. Kaworu) », 80 000 yens plus taxes la paire en or blanc K10 avec revêtement rhodium, commandée du 19 novembre au 25 décembre 2016 pour une livraison vers février 2017. Cette bague de paire édition spéciale portait un diamant et la gravure « I realize now that I was born to meet you. », avec une améthyste et un saphir aux couleurs image sertis à l'intérieur de chaque bague. Les acheteurs E-No,Products recevaient un sac original dans l'ordre d'arrivée et ceux de Kobo Hanakarakusa un emballage limité, aussi dans l'ordre d'arrivée. Tous les cadeaux prenaient fin à épuisement des stocks.</p>"
+    ],
+    "d": [
+      "五週年展同期舉行每年例行珠寶展，2016年11月19日至12月25日，新增K.UNO，連同THE KISS、E-No,Products、花唐草參與，贈品送完即止。",
+      "五週年展同期舉行每年例行珠寶展，2016年11月19日至12月25日，新增K.UNO，連同THE KISS、E-No,Products、花唐草參與，贈品送完即止。",
+      "五周年展同期举行每年例行珠宝展，2016年11月19日至12月25日，新增K.UNO，连同THE KISS、E-No,Products、花唐草参与，赠品送完即止。",
+      "Held with the 5th anniversary fair from 19 November to 25 December 2016, the annual jewellery fair added K.UNO alongside THE KISS, E-No,Products and Hanakarakusa, with gifts while stocks lasted.",
+      "5周年記念フェアと同時開催の毎年恒例ジュエリーフェアは2016年11月19日～12月25日で、K.UNOが新たに加わりTHE KISS・E-No,Products・花唐草が参加し、ノベルティはなくなり次第終了した。",
+      "5주년 페어와 함께 열린 연례 주얼리 페어는 2016년 11월 19일~12월 25일이었고 K.UNO가 새로 합류해 THE KISS·E-No,Products·하나카라쿠사와 함께했으며 사은품은 소진 시 종료됐다.",
+      "Celebrada con la feria del 5.º aniversario del 19 de noviembre al 25 de diciembre de 2016, la feria anual de joyería sumó K.UNO junto a THE KISS, E-No,Products y Hanakarakusa, con regalos hasta agotar existencias.",
+      "Tenue avec la foire du 5e anniversaire du 19 novembre au 25 décembre 2016, la foire annuelle de joaillerie a ajouté K.UNO aux côtés de THE KISS, E-No,Products et Hanakarakusa, cadeaux dans la limite des stocks."
+    ],
+    "p1": [
+      "U-TREASURE by K.UNO：指定對戒首10組送特製珠寶盒",
+      "U-TREASURE by K.UNO：指定對戒首10組送特製珠寶盒",
+      "U-TREASURE by K.UNO：指定对戒首10组送特制珠宝盒",
+      "U-TREASURE by K.UNO: special jewellery case for the first 10 pairs buying designated pair rings",
+      "U-TREASURE by K.UNO：対象ペアリング購入の先着10組に特製ジュエリーケース",
+      "U-TREASURE by K.UNO: 대상 페어링 구매 선착순 10조에 특제 주얼리 케이스",
+      "U-TREASURE by K.UNO: estuche especial para las 10 primeras parejas con anillos designados",
+      "U-TREASURE by K.UNO : écrin spécial pour les 10 premières paires achetant les bagues désignées"
+    ],
+    "p2": [
+      "THE KISS 13號機金戒指對裝：80,000日圓加稅，訂購至12月25日",
+      "THE KISS 13號機金戒指對裝：80,000日圓加稅，訂購至12月25日",
+      "THE KISS 13号机金戒指对装：80,000日圆加税，订购至12月25日",
+      "THE KISS Unit-13 gold pair rings: ¥80,000 plus tax, orders to 25 December",
+      "THE KISS第13号機ゴールドリングペア：80,000円＋税、受注は12月25日まで",
+      "THE KISS 13호기 골드링 페어: 80,000엔+세금, 주문은 12월 25일까지",
+      "Anillos de oro Unidad-13 de THE KISS en pareja: 80.000 yenes más impuestos, pedidos hasta el 25 de diciembre",
+      "Bagues or Unité-13 de THE KISS en paire : 80 000 yens plus taxes, commandes jusqu'au 25 décembre"
+    ],
+    "gal1": [
+      "U-TREASURE by K.UNO戒指：插入栓戒指與黑之月、白之月戒指",
+      "U-TREASURE by K.UNO戒指：插入栓戒指與黑之月、白之月戒指",
+      "U-TREASURE by K.UNO戒指：插入栓戒指与黑之月、白之月戒指",
+      "U-TREASURE by K.UNO rings: Entry Plug Ring and Black Moon and White Moon rings",
+      "U-TREASURE by K.UNOリング：エントリープラグリングと黒き月・白き月リング",
+      "U-TREASURE by K.UNO 링: 엔트리 플러그 링과 검은 달·흰 달 링",
+      "Anillos U-TREASURE by K.UNO: Entry Plug y Luna Negra y Luna Blanca",
+      "Bagues U-TREASURE by K.UNO : Entry Plug et Lune Noire et Lune Blanche"
+    ],
+    "gal2": [
+      "特製珠寶盒：黑色盒身與打開後戒指座",
+      "特製珠寶盒：黑色盒身與打開後戒指座",
+      "特制珠宝盒：黑色盒身与打开后戒指座",
+      "Special jewellery case: black box and opened ring holder",
+      "特製ジュエリーケース：黒い箱と開いたリングホルダー",
+      "특제 주얼리 케이스: 검은 상자와 열린 링 홀더",
+      "Estuche especial: caja negra y soporte de anillos abierto",
+      "Écrin spécial : boîte noire et présentoir à bagues ouvert"
+    ],
+    "gal3": [
+      "THE KISS銀色戒指三款並列",
+      "THE KISS銀色戒指三款並列",
+      "THE KISS银色戒指三款并列",
+      "Three silver THE KISS rings side by side",
+      "THE KISSシルバーリング3点並び",
+      "THE KISS 실버 링 3점 나란히",
+      "Tres anillos plateados THE KISS en fila",
+      "Trois bagues argentées THE KISS côte à côte"
+    ],
+    "gal4": [
+      "THE KISS小袋正背面，TOKYO-01限定深藍色",
+      "THE KISS小袋正背面，TOKYO-01限定深藍色",
+      "THE KISS小袋正背面，TOKYO-01限定深蓝色",
+      "THE KISS pouch front and back in Tokyo-01 limited dark blue",
+      "THE KISSポーチ表裏、TOKYO-01限定ダークブルー",
+      "THE KISS 파우치 앞뒤, TOKYO-01 한정 다크블루",
+      "Bolsita THE KISS anverso y reverso en azul oscuro limitado Tokyo-01",
+      "Pochette THE KISS recto et verso en bleu foncé limité Tokyo-01"
+    ],
+    "gal5": [
+      "THE KISS第13號機金戒指對裝白色禮盒與盒內對戒",
+      "THE KISS第13號機金戒指對裝白色禮盒與盒內對戒",
+      "THE KISS第13号机金戒指对装白色礼盒与盒内对戒",
+      "White gift box and pair rings of the THE KISS Unit-13 gold pair rings",
+      "THE KISS第13号機ゴールドリングペアの白いギフトボックスと箱内のペアリング",
+      "THE KISS 13호기 골드링 페어의 흰 선물 상자와 상자 속 페어링",
+      "Caja blanca de regalo y anillos en pareja de oro Unidad-13 de THE KISS",
+      "Coffret cadeau blanc et bagues en paire or Unité-13 de THE KISS"
+    ],
+    "gal6": [
+      "繩鏈頸鏈與圓形吊墜手鏈飾品",
+      "繩鏈頸鏈與圓形吊墜手鏈飾品",
+      "绳链颈链与圆形吊坠手链饰品",
+      "Cord necklaces and round-pendant bracelet accessories",
+      "コードネックレスと円形ペンダントブレスレットのアクセサリー",
+      "코드 목걸이와 원형 펜던트 팔찌 액세서리",
+      "Collares de cordón y pulsera con colgante redondo",
+      "Colliers en cordon et bracelet à pendentif rond"
+    ]
+  },
+  "related": [
+    "collab:b210",
+    "collab:b207"
   ],
-  "full": [
-   "<h4>概要</h4><p>五週年展同期舉行每年例行珠寶展，今年新增 K.UNO，連同 THE KISS、E-No,Products、花唐草飾品參與。</p><h4>詳情</h4><p>U-TREASURE 指定對戒首 10 組送特製珠寶盒；THE KISS 送 TOKYO-01 限定色小袋，並接受 13 號機金戒指對裝訂製，80,000 日圓加稅，訂購至 12 月 25 日、預計 2017 年 2 月交付。E-No,Products 送原創購物袋，花唐草以限定包裝交付，贈品送完即止。</p>",
-   "<h4>概要</h4><p>五週年展同期舉行每年例行珠寶展，今年新增 K.UNO，連同 THE KISS、E-No,Products、花唐草飾品參與。</p><h4>詳情</h4><p>U-TREASURE 指定對戒首 10 組送特製珠寶盒；THE KISS 送 TOKYO-01 限定色小袋，並接受 13 號機金戒指對裝訂製，80,000 日圓加稅，訂購至 12 月 25 日、預計 2017 年 2 月交付。E-No,Products 送原創購物袋，花唐草用限定包裝，贈品送完即止。</p>",
-   "<h4>概要</h4><p>五周年展同期举行每年例行珠宝展，今年新增 K.UNO，连同 THE KISS、E-No,Products、花唐草饰品参与。</p><h4>详情</h4><p>U-TREASURE 指定对戒首 10 组送特制珠宝盒；THE KISS 送 TOKYO-01 限定色小袋，并接受 13 号机金戒指对装订制，80,000 日元加税，订购至 12 月 25 日、预计 2017 年 2 月交付。E-No,Products 送原创购物袋，花唐草以限定包装交付，赠品送完即止。</p>",
-   "<h4>Overview</h4><p>Alongside the fifth-anniversary fair, the annual jewellery fair added K.UNO to THE KISS, E-No,Products and Hanakarakusa accessories.</p><h4>Details</h4><p>The first ten pairs buying eligible U-TREASURE rings received a jewellery case; THE KISS gave a Tokyo-01 colour pouch and took orders to 25 December for the Unit-13 gold ring pair at ¥80,000 plus tax, due February 2017. E-No,Products gave a shopper and Hanakarakusa used limited wrapping, while stocks lasted.</p>",
-   "<h4>概要</h4><p>5周年記念フェアと同時に恒例のジュエリーフェアを開催し、今年はK.UNOが新たに加わり、THE KISS、E-No,Products、花唐草が対象となった。</p><h4>詳細</h4><p>U-TREASURE対象ペアリング先着10組に特製ジュエリーケース、THE KISS購入でTOKYO-01限定カラーポーチを進呈し、第13号機ゴールドリングのペア80,000円＋税を受注（12月25日まで、2017年2月頃渡し）。E-No,Productsはオリジナルショッパー、花唐草は限定ラッピングで、ノベルティはなくなり次第終了。</p>",
-   "<h4>개요</h4><p>5주년 기념 페어와 함께 연례 주얼리 페어가 열렸고, 올해는 K.UNO가 새로 합류해 THE KISS, E-No,Products, 하나카라쿠사가 대상이 됐다.</p><h4>상세</h4><p>U-TREASURE 대상 페어링 선착순 10쌍에게 특제 주얼리 케이스, THE KISS 구매 시 TOKYO-01 한정 컬러 파우치를 증정하고 제13호기 골드 링 페어 80,000엔+세금을 수주했다(12월 25일까지, 2017년 2월경 인도). E-No,Products는 오리지널 쇼퍼, 하나카라쿠사는 한정 포장이며 노벨티는 소진 시 종료됐다.</p>",
-   "<h4>Resumen</h4><p>Junto a la feria del quinto aniversario, la feria anual de joyería sumó K.UNO a THE KISS, E-No,Products y Hanakarakusa.</p><h4>Detalles</h4><p>Las diez primeras parejas con anillos U-TREASURE recibieron un joyero; THE KISS regaló una bolsa de color exclusivo y aceptó pedidos hasta el 25 de diciembre del par de anillos de oro de la Unidad-13 por 80.000 yenes más impuestos, entrega en febrero de 2017. E-No,Products regaló una bolsa y Hanakarakusa usó envoltorio limitado, hasta agotar existencias.</p>",
-   "<h4>Aperçu</h4><p>En parallèle de la foire du 5e anniversaire, la foire annuelle aux bijoux a ajouté K.UNO à THE KISS, E-No,Products et Hanakarakusa.</p><h4>Détails</h4><p>Les dix premiers couples achetant des bagues U-TREASURE éligibles ont reçu un écrin ; THE KISS offrait une pochette couleur Tokyo-01 et prenait commande jusqu'au 25 décembre de la paire de bagues en or de l'Unité-13 à 80 000 yens hors taxe, livraison en février 2017. E-No,Products offrait un sac et Hanakarakusa un emballage limité, dans la limite des stocks.</p>"
+  "images": [
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-447281276ecff6b88cad91ba87c2b419.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://shamshel.cdn.huanxiang.io/eva/v1/1600/img-32e59dbd928eb2189a9b7696b0f5c1ff.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f3e3302cc6aa41a1e65cdd3f7dcbb7f8.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bfe715f1106f539c8ceec916c5062093.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f797e7da29aa94f9a45407643d07bb74.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1e8d1d465b84278eb6703d73b40416e2.webp",
+      "altKey": "gal6"
+    }
   ],
-  "d": [
-   "五週年展同期舉行每年例行珠寶展，今年新增 K.UNO，連同 THE KISS、E-No,Products、花唐草飾品參與。",
-   "五週年展同期舉行每年例行珠寶展，今年新增 K.UNO，連同 THE KISS、E-No,Products、花唐草飾品參與。",
-   "五周年展同期举行每年例行珠宝展，今年新增 K.UNO，连同 THE KISS、E-No,Products、花唐草饰品参与。",
-   "Alongside the fifth-anniversary fair, the annual jewellery fair added K.UNO to THE KISS, E-No,Products and Hanakarakusa accessories.",
-   "5周年記念フェアと同時に恒例のジュエリーフェアを開催し、今年はK.UNOが新たに加わり、THE KISS、E-No,Products、花唐草が対象となった。",
-   "5주년 기념 페어와 함께 연례 주얼리 페어가 열렸고, 올해는 K.UNO가 새로 합류해 THE KISS, E-No,Products, 하나카라쿠사가 대상이 됐다.",
-   "Junto a la feria del quinto aniversario, la feria anual de joyería sumó K.UNO a THE KISS, E-No,Products y Hanakarakusa.",
-   "En parallèle de la foire du 5e anniversaire, la foire annuelle aux bijoux a ajouté K.UNO à THE KISS, E-No,Products et Hanakarakusa."
-  ],
-  "p1": [
-   "日期／期間：2016-12-02",
-   "日期／期間：2016-12-02",
-   "日期／期间：2016-12-02",
-   "Date / Period: 2016-12-02",
-   "日付・期間：2016-12-02",
-   "날짜·기간：2016-12-02",
-   "Fecha / periodo: 2016-12-02",
-   "Date / période: 2016-12-02"
-  ]
- }
+  "coverage": {
+    "sourceImages": 7,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-30"
 }

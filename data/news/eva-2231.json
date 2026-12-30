@@ -1,83 +1,136 @@
 {
- "id": "eva-2231",
- "publishedAt": "2016-11-11",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/2231",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-11-11"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "綾波零（暫稱）等新角色登場，《福音戰士》×《Divine Gate》聯名復活 Rei Ayanami (tentative) joins as Evangelion × Divine Gate returns 「アヤナミレイ（仮称）」「碇シンジ＆渚カヲル」など新キャラクターが登場！『エヴァンゲリオン』×『ディバインゲート』コラボが11月11日（金）より復活！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/2231",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 11 月 11 日",
-   "2016 年 11 月 11 日",
-   "2016 年 11 月 11 日",
-   "11 Nov 2016",
-   "2016年11月11日",
-   "2016년 11월 11일",
-   "11 nov 2016",
-   "11 nov. 2016"
+  "id": "eva-2231",
+  "publishedAt": "2016-11-11",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-11-11",
+    "end": "2016-11-25"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/2231",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-11-11"
+    }
   ],
-  "t": [
-   "綾波零（暫稱）等新角色登場，《福音戰士》×《Divine Gate》聯名復活",
-   "綾波零（暫稱）等新角色登場，《福音戰士》×《Divine Gate》聯名復活",
-   "绫波零（暂称）等新角色登场，《福音战士》×《Divine Gate》联名复活",
-   "Rei Ayanami (tentative) joins as Evangelion × Divine Gate returns",
-   "「アヤナミレイ（仮称）」「碇シンジ＆渚カヲル」など新キャラクターが登場！『エヴァンゲリオン』×『ディバインゲート』コラボが11月11日（金）より復活！",
-   "아야나미 레이(가칭) 등 새 캐릭터, 에반게리온 × 디바인 게이트 협업 부활",
-   "Rei Ayanami (provisional) llega al regreso de Evangelion × Divine Gate",
-   "Rei Ayanami (provisoire) rejoint le retour d'Evangelion × Divine Gate"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "11 月 11 日至 25 日舉行，聯名限定抽獎新增綾波零（暫稱）與真嗣＆渚薰。",
-   "11 月 11 日至 25 日舉行，聯名限定抽獎新增綾波零（暫稱）同真嗣＆渚薰。",
-   "11 月 11 日至 25 日举行，联名限定抽奖新增绫波零（暂称）与真嗣＆渚薰。",
-   "11–25 November; limited scratch adds Rei (tentative) and Shinji & Kaworu.",
-   "11月11日から25日まで、限定スクラッチにアヤナミレイ（仮称）とシンジ＆カヲル追加。",
-   "11월 11일부터 25일까지 한정 스크래치에 아야나미 레이(가칭)와 신지&카오루 추가.",
-   "Del 11 al 25 de noviembre; el scratch añade a Rei (provisional) y Shinji & Kaworu.",
-   "Du 11 au 25 novembre ; le scratch ajoute Rei (provisoire) et Shinji & Kaworu."
+  "search": "Divine Gate ディバインゲート GungHo ガンホー アヤナミレイ（仮称） Rei Ayanami 碇シンジ 渚カヲル Shinji Kaworu コラボ collaboration |cat.news",
+  "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fe0e7a6628f8f077f5ef55648092392e.webp",
+  "link": "https://www.eva-info.jp/2231",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 11 月 11 日",
+      "2016 年 11 月 11 日",
+      "2016 年 11 月 11 日",
+      "11 Nov 2016",
+      "2016年11月11日",
+      "2016년 11월 11일",
+      "11 nov 2016",
+      "11 nov. 2016"
+    ],
+    "t": [
+      "綾波麗（暫稱）等新角色登場，《福音戰士》×《Divine Gate》聯名2016年11月11日復活",
+      "綾波麗（暫稱）等新角色登場，《福音戰士》×《Divine Gate》聯名2016年11月11日復活",
+      "绫波丽（暂称）等新角色登场，《福音战士》×《Divine Gate》联名2016年11月11日复活",
+      "Rei Ayanami (tentative) and others joined as Evangelion × Divine Gate returned 11 November 2016",
+      "「アヤナミレイ（仮称）」など新キャラ登場、『エヴァンゲリオン』×『ディバインゲート』2016年11月11日復活",
+      "아야나미 레이(가칭) 등 신캐릭터 등장, 『에반게리온』×『디바인 게이트』 2016년 11월 11일 부활",
+      "Rei Ayanami (provisional) y otros en el regreso de Evangelion × Divine Gate el 11 de noviembre de 2016",
+      "Rei Ayanami (provisoire) et autres au retour d'Evangelion × Divine Gate le 11 novembre 2016"
+    ],
+    "short": [
+      "2016年11月11日至25日舉行，聯名限定抽獎新增綾波麗（暫稱）與真嗣＆渚薰。",
+      "2016年11月11日至25日舉行，聯名限定抽獎新增綾波麗（暫稱）與真嗣＆渚薰。",
+      "2016年11月11日至25日举行，联名限定抽奖新增绫波丽（暂称）与真嗣＆渚薰。",
+      "Held 11-25 November 2016; the collaboration scratch added Rei Ayanami (tentative) and Shinji & Kaworu.",
+      "2016年11月11日〜25日開催、コラボ限定スクラッチにアヤナミレイ（仮称）とシンジ＆カヲル追加。",
+      "2016년 11월 11일-25일 개최, 콜라보 한정 스크래치에 아야나미 레이(가칭)와 신지&카오루 추가.",
+      "Del 11 al 25 de noviembre de 2016; el scratch añadió a Rei Ayanami (provisional) y Shinji y Kaworu.",
+      "Du 11 au 25 novembre 2016 ; le scratch a ajouté Rei Ayanami (provisoire) et Shinji et Kaworu."
+    ],
+    "full": [
+      "<h4>概要</h4><p>GungHo 手機新感官拼圖 RPG《Divine Gate》與《福音戰士》的聯名活動，於2016年11月11日（星期五）11:00至11月25日（星期五）10:59限時復活。聯名任務中，穿著使徒形象服裝的《Divine Gate》角色作為首領登場，圖中可見多名使徒化角色；並設聯名限定特別任務，完成條件可獲各種道具。</p><h4>詳情</h4><p>僅聯名角色的限定抽獎有綾波麗、真嗣、渚薰、明日香、真希波等人氣角色，今次新增「綾波麗（暫稱）」與「碇真嗣＆渚薰」，圖中為兩者的樣本插畫。遊戲以5秒操縱拼圖的快速拼圖動作戰鬥解開世界謎團，角色逾2,000種；官方連結包括 Google Play 與 App Store，顯示 iOS／Android 版本。</p><h4>相關資訊</h4><p>官方公布：<a href=\"https://www.eva-info.jp/2231\">EVA INFO</a>。</p>",
+      "<h4>概要</h4><p>GungHo 手機新感官拼圖 RPG《Divine Gate》與《福音戰士》的聯名活動，於2016年11月11日（星期五）11:00至11月25日（星期五）10:59限時復活。聯名任務中，穿著使徒形象服裝的《Divine Gate》角色作為首領登場，圖中可見多名使徒化角色；並設聯名限定特別任務，完成條件可獲各種道具。</p><h4>詳情</h4><p>僅聯名角色的限定抽獎有綾波麗、真嗣、渚薰、明日香、真希波等人氣角色，今次新增「綾波麗（暫稱）」與「碇真嗣＆渚薰」，圖中為兩者的樣本插畫。遊戲以5秒操縱拼圖的快速拼圖動作戰鬥解開世界謎團，角色逾2,000種；官方連結包括 Google Play 與 App Store，顯示 iOS／Android 版本。</p><h4>相關資訊</h4><p>官方公布：<a href=\"https://www.eva-info.jp/2231\">EVA INFO</a>。</p>",
+      "<h4>概要</h4><p>GungHo 手机新感官拼图 RPG《Divine Gate》与《福音战士》的联名活动，于2016年11月11日（星期五）11:00至11月25日（星期五）10:59限时复活。联名任务中，穿著使徒形象服装的《Divine Gate》角色作为首领登场，图中可见多名使徒化角色；并设联名限定特别任务，完成条件可获各种道具。</p><h4>详情</h4><p>仅联名角色的限定抽奖有绫波丽、真嗣、渚薰、明日香、真希波等人气角色，今次新增“绫波丽（暂称）”与“碇真嗣＆渚薰”，图中为两者的样本插画。游戏以5秒操纵拼图的快速拼图动作战斗解开世界谜团，角色逾2,000种；官方连结包括 Google Play 与 App Store，显示 iOS／Android 版本。</p><h4>相关信息</h4><p>官方公布：<a href=\"https://www.eva-info.jp/2231\">EVA INFO</a>。</p>",
+      "<h4>Overview</h4><p>The collaboration between GungHo's smartphone panel RPG Divine Gate and Evangelion returned for a limited time from 11:00 on Friday 11 November to 10:59 on Friday 25 November 2016. In collaboration quests, Divine Gate characters dressed in Angel-inspired costumes appeared as bosses, many shown in the image; collaboration-only special missions gave various items for clearing conditions.</p><h4>Details</h4><p>The collaboration-only scratch featuring only collaboration characters included popular Rei, Shinji, Kaworu, Asuka and Mari, newly adding Rei Ayanami (tentative) and Shinji Ikari & Kaworu Nagisa, shown in sample illustrations. The game used fast panel-action battles manipulating panels in five seconds to unravel the world's mysteries, with over 2,000 characters; official links included Google Play and the App Store, indicating iOS/Android versions.</p><h4>Related</h4><p>Official announcement: <a href=\"https://www.eva-info.jp/2231\">EVA INFO</a>.</p>",
+      "<h4>概要</h4><p>ガンホーのスマートフォン向け新感覚パネルRPG『ディバインゲート』と『エヴァンゲリオン』のコラボイベントが2016年11月11日（金）11:00から11月25日（金）10:59まで期間限定で復活した。コラボクエストでは使徒イメージの衣装を着た『ディバインゲート』のキャラクターがボスとして登場し、画像に多数の使徒化キャラが見える。コラボ限定特別ミッションもあり、条件クリアで様々なアイテムが受け取れた。</p><h4>詳細</h4><p>コラボキャラのみが的中するコラボ限定スクラッチにはレイ、シンジ、カヲル、アスカ、マリなど人気キャラが登場し、今回「アヤナミレイ（仮称）」と「碇シンジ＆渚カヲル」が追加され、画像は両者のサンプルイラストだった。ゲームは5秒間でパネルを操るスピーディーなパネル・アクション・バトルで世界の謎を解き、キャラクターは2,000種以上。公式リンクにGoogle PlayとApp Storeがあり、iOS／Android版を示した。</p><h4>関連情報</h4><p>公式発表：<a href=\"https://www.eva-info.jp/2231\">EVA INFO</a>。</p>",
+      "<h4>개요</h4><p>건호 스마트폰 신감각 패널 RPG 『디바인 게이트』와 『에반게리온』 콜라보 이벤트가 2016년 11월 11일(금) 11:00부터 11월 25일(금) 10:59까지 기간 한정으로 부활했다. 콜라보 퀘스트에서는 사도 이미지 의상을 입은 『디바인 게이트』 캐릭터가 보스로 등장했고 이미지에 다수의 사도화 캐릭터가 보인다. 콜라보 한정 특별 미션도 있어 조건 클리어 시 다양한 아이템을 받았다.</p><h4>상세</h4><p>콜라보 캐릭터만 나오는 콜라보 한정 스크래치에는 레이, 신지, 카오루, 아스카, 마리 등 인기 캐릭터가 등장했고 이번에 「아야나미 레이(가칭)」와 「이카리 신지&나기사 카오루」가 추가됐으며 이미지는 두 캐릭터 샘플 일러스트였다. 게임은 5초간 패널을 조작하는 빠른 패널 액션 배틀로 세계의 수수께끼를 풀고 캐릭터는 2,000종 이상이었다. 공식 링크에 Google Play와 App Store가 있어 iOS/Android 버전을 나타냈다.</p><h4>관련 정보</h4><p>공식 발표: <a href=\"https://www.eva-info.jp/2231\">EVA INFO</a>.</p>",
+      "<h4>Resumen</h4><p>La colaboración entre el RPG de paneles para móvil Divine Gate de GungHo y Evangelion volvió por tiempo limitado de las 11:00 del viernes 11 de noviembre a las 10:59 del viernes 25 de noviembre de 2016. En las misiones, personajes de Divine Gate con trajes inspirados en Ángeles aparecieron como jefes, muchos en la imagen; misiones especiales de colaboración daban objetos por cumplir condiciones.</p><h4>Detalles</h4><p>El scratch limitado solo de personajes de colaboración incluía a Rei, Shinji, Kaworu, Asuka y Mari, añadiendo a Rei Ayanami (provisional) y Shinji Ikari y Kaworu Nagisa, en ilustraciones de muestra. El juego usaba batallas rápidas manipulando paneles en cinco segundos para desvelar misterios, con más de 2.000 personajes; los enlaces oficiales incluían Google Play y App Store, versiones iOS/Android.</p><h4>Relacionado</h4><p>Anuncio oficial: <a href=\"https://www.eva-info.jp/2231\">EVA INFO</a>.</p>",
+      "<h4>Aperçu</h4><p>La collaboration entre le RPG de panneaux mobile Divine Gate de GungHo et Evangelion est revenue pour une durée limitée de 11h00 le vendredi 11 novembre à 10h59 le vendredi 25 novembre 2016. Dans les quêtes, des personnages de Divine Gate en costumes inspirés des Anges apparaissaient comme boss, nombreux en image ; des missions spéciales de collaboration donnaient des objets en remplissant des conditions.</p><h4>Détails</h4><p>Le scratch limité aux personnages de collaboration comprenait Rei, Shinji, Kaworu, Asuka et Mari, ajoutant Rei Ayanami (provisoire) et Shinji Ikari et Kaworu Nagisa, en illustrations d'exemple. Le jeu utilisait des combats rapides en manipulant des panneaux en cinq secondes pour percer les mystères, avec plus de 2 000 personnages ; les liens officiels comprenaient Google Play et l'App Store, versions iOS/Android.</p><h4>Liens</h4><p>Annonce officielle : <a href=\"https://www.eva-info.jp/2231\">EVA INFO</a>.</p>"
+    ],
+    "d": [
+      "2016年11月11日至25日舉行，聯名限定抽獎新增綾波麗（暫稱）與真嗣＆渚薰。",
+      "2016年11月11日至25日舉行，聯名限定抽獎新增綾波麗（暫稱）與真嗣＆渚薰。",
+      "2016年11月11日至25日举行，联名限定抽奖新增绫波丽（暂称）与真嗣＆渚薰。",
+      "Held 11-25 November 2016; the collaboration scratch added Rei Ayanami (tentative) and Shinji & Kaworu.",
+      "2016年11月11日〜25日開催、コラボ限定スクラッチにアヤナミレイ（仮称）とシンジ＆カヲル追加。",
+      "2016년 11월 11일-25일 개최, 콜라보 한정 스크래치에 아야나미 레이(가칭)와 신지&카오루 추가.",
+      "Del 11 al 25 de noviembre de 2016; el scratch añadió a Rei Ayanami (provisional) y Shinji y Kaworu.",
+      "Du 11 au 25 novembre 2016 ; le scratch a ajouté Rei Ayanami (provisoire) et Shinji et Kaworu."
+    ],
+    "p1": [
+      "舉行：2016年11月11日11:00至11月25日10:59",
+      "舉行：2016年11月11日11:00至11月25日10:59",
+      "举行：2016年11月11日11:00至11月25日10:59",
+      "Held: 11:00 11 November to 10:59 25 November 2016",
+      "開催：2016年11月11日11:00〜11月25日10:59",
+      "개최: 2016년 11월 11일 11:00-11월 25일 10:59",
+      "Celebrado: 11:00 del 11 de noviembre a 10:59 del 25 de noviembre de 2016",
+      "Tenu : 11h00 le 11 novembre à 10h59 le 25 novembre 2016"
+    ],
+    "p2": [
+      "GungHo 手機拼圖 RPG《Divine Gate》",
+      "GungHo 手機拼圖 RPG《Divine Gate》",
+      "GungHo 手机拼图 RPG《Divine Gate》",
+      "GungHo smartphone panel RPG Divine Gate",
+      "ガンホーのスマホ向けパネルRPG『ディバインゲート』",
+      "건호 스마트폰 패널 RPG 『디바인 게이트』",
+      "RPG de paneles para móvil de GungHo, Divine Gate",
+      "RPG de panneaux mobile de GungHo, Divine Gate"
+    ],
+    "gal1": [
+      "使徒化《Divine Gate》首領角色一覽",
+      "使徒化《Divine Gate》首領角色一覽",
+      "使徒化《Divine Gate》首领角色一览",
+      "Angel-costumed Divine Gate boss characters",
+      "使徒化した『ディバインゲート』ボスキャラ一覧",
+      "사도화한 『디바인 게이트』 보스 캐릭터 일람",
+      "Jefes de Divine Gate con trajes de Ángel",
+      "Boss Divine Gate en costumes d'Ange"
+    ],
+    "gal2": [
+      "綾波麗（暫稱）與真嗣＆渚薰樣本插畫",
+      "綾波麗（暫稱）與真嗣＆渚薰樣本插畫",
+      "绫波丽（暂称）与真嗣＆渚薰样本插画",
+      "Sample art of Rei Ayanami (tentative) and Shinji & Kaworu",
+      "アヤナミレイ（仮称）とシンジ＆カヲルのサンプルイラスト",
+      "아야나미 레이(가칭)와 신지&카오루 샘플 일러스트",
+      "Arte de muestra de Rei Ayanami (provisional) y Shinji y Kaworu",
+      "Illustrations d'exemple Rei Ayanami (provisoire) et Shinji et Kaworu"
+    ]
+  },
+  "related": [
+    "collab:gm202"
   ],
-  "full": [
-   "<h4>概要</h4><p>GungHo 手機新感官拼圖 RPG《Divine Gate》與《福音戰士》的聯名活動，於 2016 年 11 月 11 日 11:00 至 11 月 25 日 10:59 限時復活。</p><h4>詳情</h4><p>聯名任務中，穿著使徒形象服裝的《Divine Gate》角色作為首領登場，並設聯名限定特別任務，完成條件可獲各種道具。僅聯名角色的限定抽獎有綾波零、真嗣、渚薰、明日香、真希波等人氣角色，今次新增「綾波零（暫稱）」與「碇真嗣＆渚薰」。遊戲以 5 秒操縱拼圖的快速拼圖動作戰鬥解開世界謎團，角色逾 2,000 種。</p>",
-   "<h4>概要</h4><p>GungHo 手機新感官拼圖 RPG《Divine Gate》同《福音戰士》嘅聯名活動，喺 2016 年 11 月 11 日 11:00 至 11 月 25 日 10:59 限時復活。</p><h4>詳情</h4><p>聯名任務中，穿著使徒形象服裝嘅《Divine Gate》角色作為首領登場，並設聯名限定特別任務，完成條件可獲各種道具。僅聯名角色嘅限定抽獎有綾波零、真嗣、渚薰、明日香、真希波等人氣角色，今次新增「綾波零（暫稱）」同「碇真嗣＆渚薰」。遊戲以 5 秒操縱拼圖嘅快速拼圖動作戰鬥解開世界謎團，角色逾 2,000 種。</p>",
-   "<h4>概要</h4><p>GungHo 手机新感官拼图 RPG《Divine Gate》与《福音战士》的联名活动，于 2016 年 11 月 11 日 11:00 至 11 月 25 日 10:59 限时复活。</p><h4>详情</h4><p>联名任务中，穿着使徒形象服装的《Divine Gate》角色作为首领登场，并设联名限定特别任务，完成条件可获各种道具。仅联名角色的限定抽奖有绫波零、真嗣、渚薰、明日香、真希波等人气角色，今次新增“绫波零（暂称）”与“碇真嗣＆渚薰”。游戏以 5 秒操纵拼图的快速拼图动作战斗解开世界谜团，角色逾 2,000 种。</p>",
-   "<h4>Overview</h4><p>GungHo's smartphone panel RPG Divine Gate revived its Evangelion collaboration for a limited time from 11:00 on 11 November to 10:59 on 25 November 2016.</p><h4>Details</h4><p>In collaboration quests, Divine Gate characters in Angel-inspired outfits stood as bosses, with special missions rewarding items. The collaboration-only scratch featured Rei, Shinji, Kaworu, Asuka and Mari, newly adding Rei Ayanami (tentative name) and Shinji Ikari & Kaworu Nagisa. The game uses five-second panel manipulation in speedy panel-action battles, with over 2,000 characters.</p>",
-   "<h4>概要</h4><p>ガンホーのスマートフォン向けパネルRPG『ディバインゲート』と『エヴァンゲリオン』のコラボが2016年11月11日11:00から11月25日10:59まで期間限定で復活した。</p><h4>詳細</h4><p>コラボクエストでは使徒イメージの衣装を身に纏ったディバインゲートのキャラクターがボスとして立ちはだかり、特別ミッションでアイテムが得られた。コラボ限定スクラッチにはレイ・シンジ・カヲル・アスカ・マリが登場し、今回は「アヤナミレイ（仮称）」「碇シンジ＆渚カヲル」が追加された。5秒間でパネルを操るパネル・アクション・バトルで、キャラクターは2,000種以上だった。</p>",
-   "<h4>개요</h4><p>겅호의 스마트폰 패널 RPG 디바인 게이트와 에반게리온 협업이 2016년 11월 11일 11시부터 11월 25일 10시 59분까지 기간 한정 부활했다.</p><h4>상세</h4><p>협업 퀘스트에서는 사도 이미지 의상을 입은 디바인 게이트 캐릭터가 보스로 등장했고 특별 미션으로 아이템을 얻을 수 있었다. 협업 한정 스크래치에는 레이·신지·카오루·아스카·마리가 등장했고 이번에 아야나미 레이(가칭)와 이카리 신지&나기사 카오루가 추가됐다. 5초간 패널을 조작하는 패널 액션 배틀로 캐릭터는 2,000종 이상이었다.</p>",
-   "<h4>Resumen</h4><p>El RPG de paneles para móvil Divine Gate de GungHo revivió su colaboración con Evangelion por tiempo limitado, del 11 de noviembre a las 11:00 al 25 de noviembre a las 10:59 de 2016.</p><h4>Detalles</h4><p>En las misiones, personajes de Divine Gate con trajes de Ángel eran jefes, con misiones especiales que daban objetos. El scratch de colaboración incluía a Rei, Shinji, Kaworu, Asuka y Mari, añadiendo a Rei Ayanami (nombre provisional) y Shinji Ikari & Kaworu Nagisa. El juego usa manipulación de paneles en cinco segundos, con más de 2.000 personajes.</p>",
-   "<h4>Aperçu</h4><p>Le RPG à panneaux mobile Divine Gate de GungHo a relancé sa collaboration Evangelion pour une durée limitée, du 11 novembre 11 h au 25 novembre 10 h 59 2016.</p><h4>Détails</h4><p>Dans les quêtes, des personnages Divine Gate en tenues d'Ange étaient des boss, avec missions spéciales récompensant des objets. Le scratch de collaboration incluait Rei, Shinji, Kaworu, Asuka et Mari, ajoutant Rei Ayanami (nom provisoire) et Shinji Ikari & Kaworu Nagisa. Le jeu utilise la manipulation de panneaux en cinq secondes, avec plus de 2 000 personnages.</p>"
+  "releaseAt": null,
+  "images": [
+    {
+      "src": "https://sahaquiel.cdn.huanxiang.io/eva/v1/1600/img-912dc29e66f373539976fef0f6ee42ec.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-41d6d64958c98c4f2373304985016059.webp",
+      "altKey": "gal2"
+    }
   ],
-  "d": [
-   "11 月 11 日至 25 日舉行，聯名限定抽獎新增綾波零（暫稱）與真嗣＆渚薰。",
-   "11 月 11 日至 25 日舉行，聯名限定抽獎新增綾波零（暫稱）同真嗣＆渚薰。",
-   "11 月 11 日至 25 日举行，联名限定抽奖新增绫波零（暂称）与真嗣＆渚薰。",
-   "11–25 November; limited scratch adds Rei (tentative) and Shinji & Kaworu.",
-   "11月11日から25日まで、限定スクラッチにアヤナミレイ（仮称）とシンジ＆カヲル追加。",
-   "11월 11일부터 25일까지 한정 스크래치에 아야나미 레이(가칭)와 신지&카오루 추가.",
-   "Del 11 al 25 de noviembre; el scratch añade a Rei (provisional) y Shinji & Kaworu.",
-   "Du 11 au 25 novembre ; le scratch ajoute Rei (provisoire) et Shinji & Kaworu."
-  ],
-  "p1": [
-   "日期／期間：2016-11-11",
-   "日期／期間：2016-11-11",
-   "日期／期间：2016-11-11",
-   "Date / Period: 2016-11-11",
-   "日付・期間：2016-11-11",
-   "날짜·기간：2016-11-11",
-   "Fecha / periodo: 2016-11-11",
-   "Date / période: 2016-11-11"
-  ]
- }
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true,
+    "imagesOmitted": "og:image 117dbtop.jpg is the same key visual as body 117db1.jpg (near-duplicate), counted once; kept body version."
+  },
+  "updatedAt": "2026-12-30"
 }

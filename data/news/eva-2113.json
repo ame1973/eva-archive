@@ -1,83 +1,165 @@
 {
- "id": "eva-2113",
- "publishedAt": "2016-10-05",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/2113",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-10-05"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "《Tower of Princess》×《福音戰士》聯名 10 月 13 日開始 Tower of Princess × Evangelion collaboration starts 13 October 「タワプリ」と「エヴァンゲリオン」のコラボ企画が10月13日（木）より開始！プラグスーツ型防具や、キャラクターが登場するコラボシナリオを見逃すな！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/2113",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 10 月 5 日",
-   "2016 年 10 月 5 日",
-   "2016 年 10 月 5 日",
-   "5 Oct 2016",
-   "2016年10月5日",
-   "2016년 10월 5일",
-   "5 oct 2016",
-   "5 oct. 2016"
+  "id": "eva-2113",
+  "publishedAt": "2016-10-05",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-10-13",
+    "end": "2016-10-27"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/2113",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-10-05"
+    }
   ],
-  "t": [
-   "《Tower of Princess》×《福音戰士》聯名 10 月 13 日開始",
-   "《Tower of Princess》×《福音戰士》聯名 10 月 13 日開始",
-   "《Tower of Princess》×《福音战士》联名 10 月 13 日开始",
-   "Tower of Princess × Evangelion collaboration starts 13 October",
-   "「タワプリ」と「エヴァンゲリオン」のコラボ企画が10月13日（木）より開始！プラグスーツ型防具や、キャラクターが登場するコラボシナリオを見逃すな！",
-   "타워 오브 프린세스 × 에반게리온 협업 10월 13일 시작",
-   "Tower of Princess × Evangelion comienza el 13 de octubre",
-   "Tower of Princess × Evangelion débute le 13 octobre"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "10 月 13 日至 27 日聯名活動登場，含駕駛服型防具、聯名武器與碇真嗣登場的劇情。",
-   "10 月 13 日至 27 日聯名活動登場，含駕駛服型防具、聯名武器同碇真嗣登場嘅劇情。",
-   "10 月 13 日至 27 日联名活动登场，含驾驶服型防具、联名武器与碇真嗣登场的剧情。",
-   "Collaboration runs 13–27 October with plug-suit armour, weapons and a Shinji scenario.",
-   "10月13日から27日まで、プラグスーツ型防具やコラボ武器、シンジ登場シナリオのコラボ開催。",
-   "10월 13일부터 27일까지 플러그슈트형 방어구, 협업 무기, 신지 등장 시나리오 진행.",
-   "Colaboración del 13 al 27 de octubre con armadura plugsuit, armas y escenario con Shinji.",
-   "Collaboration du 13 au 27 octobre : armure plugsuit, armes et scénario avec Shinji."
+  "search": "タワー オブ プリンセス タワプリ Tower of Princess エヴァンゲリオン コラボ プラグスーツ型防具 水樹奈々 田村ゆかり ブランブル アンティフォーナ |cat.news",
+  "image": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-50614b990be018e8b43d52c7ee561295.webp",
+  "link": "https://www.eva-info.jp/2113",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 10 月 5 日",
+      "2016 年 10 月 5 日",
+      "2016 年 10 月 5 日",
+      "5 Oct 2016",
+      "2016年10月5日",
+      "2016년 10월 5일",
+      "5 oct 2016",
+      "5 oct. 2016"
+    ],
+    "t": [
+      "《Tower of Princess》×《福音戰士》聯名 10 月 13 日開始，駕駛服型防具登場",
+      "《Tower of Princess》×《福音戰士》聯名 10 月 13 日開始，駕駛服型防具登場",
+      "《Tower of Princess》×《福音战士》联名 10 月 13 日开始，驾驶服型防具登场",
+      "Tower of Princess × Evangelion starts 13 Oct with plug-suit armour",
+      "「タワプリ」と「エヴァンゲリオン」コラボ10月13日開始、プラグスーツ型防具登場",
+      "'타워 오브 프린세스'×'에반게리온' 콜라보 10월 13일 시작, 플러그슈트형 방어구 등장",
+      "Tower of Princess × Evangelion empieza 13 oct con armadura tipo traje de piloto",
+      "Tower of Princess × Evangelion dès le 13 oct. avec armure type combinaison"
+    ],
+    "short": [
+      "活動至 10 月 27 日維護前，含新繪角色、聯名防具與武器、真嗣登場劇情。",
+      "活動至 10 月 27 日維護前，含新繪角色、聯名防具與武器、真嗣登場劇情。",
+      "活动至 10 月 27 日维护前，含新绘角色、联名防具与武器、真嗣登场剧情。",
+      "To maintenance on 27 Oct: newly drawn characters, tie-in armour and weapons, Shinji story.",
+      "10月27日メンテナンスまで、描き下ろしキャラ、コラボ防具と武器、シンジ登場シナリオ。",
+      "10월 27일 점검 전까지, 신작 캐릭터, 콜라보 방어구와 무기, 신지 등장 시나리오.",
+      "Hasta mantenimiento 27 oct: personajes nuevos, armadura y armas, historia de Shinji.",
+      "Jusqu'à la maintenance du 27 oct. : personnages inédits, armure et armes, histoire de Shinji."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2016 年 10 月 5 日（星期三）公布：《Tower of Princess》（タワー オブ プリンセス，簡稱タワプリ）與《福音戰士》的聯名活動預定於 2016 年 10 月 13 日（星期四）維護後至 10 月 27 日（星期四）維護前舉行。故事由一顆流星墜入《Tower of Princess》的世界，玩家在墜落地點救出自稱碇真嗣的少年而展開；中世紀公主與騎士世界觀與《福音戰士》如何融合為公布重點。</p><h4>詳情</h4><p>公布圖示新繪主要登場角色、駕駛服型聯名防具與聯名武器範例，追加資訊待後續公布，正式開始內容見 10 月 13 日聯名開始記錄。《Tower of Princess》是匯集灰姑娘、白雪公主等童話的手機線上 RPG，可在廣大原野冒險、與最多 5 人協力討伐強敵，簡單操作；聲優包括水樹奈奈、田村由香里，水樹奈奈為故事新寫的主題曲「ブランブル」與「アンティフォーナ」配遊戲原創 MV（Short ver.）插入。遊戲於 iOS 與 Android 提供下載。</p>",
+      "<h4>概要</h4><p>2016 年 10 月 5 日（星期三）公布：《Tower of Princess》（タワー オブ プリンセス，簡稱タワプリ）與《福音戰士》的聯名活動預定於 2016 年 10 月 13 日（星期四）維護後至 10 月 27 日（星期四）維護前舉行。故事由一顆流星墜入《Tower of Princess》的世界，玩家在墜落地點救出自稱碇真嗣的少年而展開；中世紀公主與騎士世界觀與《福音戰士》如何融合為公布重點。</p><h4>詳情</h4><p>公布圖示新繪主要登場角色、駕駛服型聯名防具與聯名武器範例，追加資訊待後續公布，正式開始內容見 10 月 13 日聯名開始記錄。《Tower of Princess》是匯集灰姑娘、白雪公主等童話的手機線上 RPG，可在廣大原野冒險、與最多 5 人協力討伐強敵，簡單操作；聲優包括水樹奈奈、田村由香里，水樹奈奈為故事新寫的主題曲「ブランブル」與「アンティフォーナ」配遊戲原創 MV（Short ver.）插入。遊戲於 iOS 與 Android 提供下載。</p>",
+      "<h4>概要</h4><p>2016 年 10 月 5 日（星期三）公布：《Tower of Princess》（タワー オブ プリンセス，简称タワプリ）与《福音战士》的联名活动预定于 2016 年 10 月 13 日（星期四）维护后至 10 月 27 日（星期四）维护前举行。故事由一颗流星坠入《Tower of Princess》的世界，玩家在坠落地点救出自称碇真嗣的少年而展开；中世纪公主与骑士世界观与《福音战士》如何融合为公布重点。</p><h4>详情</h4><p>公布图示新绘主要登场角色、驾驶服型联名防具与联名武器范例，追加资讯待后续公布，正式开始内容见 10 月 13 日联名开始记录。《Tower of Princess》是汇集灰姑娘、白雪公主等童话的手机线上 RPG，可在广大原野冒险、与最多 5 人协力讨伐强敌，简单操作；声优包括水树奈奈、田村由香里，水树奈奈为故事新写的主题曲“ブランブル”与“アンティフォーナ”配游戏原创 MV（Short ver.）插入。游戏于 iOS 与 Android 提供下载。</p>",
+      "<h4>Overview</h4><p>Announced on Wednesday 5 October 2016: the Tower of Princess (Tawapuri) × Evangelion tie-in event was planned from after maintenance on Thursday 13 October to before maintenance on Thursday 27 October 2016. The story began when a meteor fell into the Tower of Princess world and players rescued a boy calling himself Shinji Ikari at the impact site; how the medieval princess-and-knight worldview would fuse with Evangelion was the announcement's focus.</p><h4>Details</h4><p>Announcement images showed newly drawn main characters and examples of plug-suit tie-in armour and tie-in weapons, with further information to follow; the launched content is in the 13 October start record. Tower of Princess is a mobile online RPG gathering fairy tales such as Cinderella and Snow White, with wide-field adventure and co-operative strong-enemy battles for up to five players in simple controls; voice cast included Nana Mizuki and Yukari Tamura, and Mizuki's newly written theme songs Bramble and Antiphona were inserted with an original game music video (short version). The game was downloadable on iOS and Android.</p>",
+      "<h4>概要</h4><p>2016年10月5日（水）発表：「タワー オブ プリンセス」（タワプリ）と「エヴァンゲリオン」のコラボレーションイベントが2016年10月13日（木）メンテナンス明けから10月27日（木）メンテナンスまで開催予定だった。物語はタワプリの世界に流星が飛来し、落下地点で碇シンジと名乗る少年を助け出すことから始まり、プリンセスと騎士の中世的世界観とエヴァンゲリオンの融合が発表の焦点だった。</p><h4>詳細</h4><p>発表画像には描き下ろしの主な登場キャラクター、プラグスーツ型コラボ防具とコラボ武器の例が示され、追加情報は後日発表で、正式開始内容は10月13日の開始記録にある。「タワー オブ プリンセス」はシンデレラや白雪姫など童話が集まるスマホ向けオンラインRPGで、広大なフィールドを冒険し最大5人で協力して強敵を討伐でき、簡単操作だった。キャラクターボイスには水樹奈々、田村ゆかりらが起用され、水樹奈々がストーリーに合わせて書き下ろした主題歌「ブランブル」と「アンティフォーナ」がゲームオリジナルミュージックビデオ（Short ver.）とともに挿入された。ゲームはiOSとAndroidでダウンロードできた。</p>",
+      "<h4>개요</h4><p>2016년 10월 5일(수) 발표: '타워 오브 프린세스'(타와프리)와 '에반게리온'의 콜라보레이션 행사가 2016년 10월 13일(목) 점검 후부터 10월 27일(목) 점검 전까지 열릴 예정이었다. 이야기는 타와프리 세계에 유성이 떨어져 낙하 지점에서 이카리 신지라 자칭하는 소년을 구하는 것에서 시작됐고, 공주와 기사의 중세 세계관과 에반게리온의 융합이 발표의 초점이었다.</p><h4>상세</h4><p>발표 이미지에는 새로 그린 주요 등장 캐릭터, 플러그슈트형 콜라보 방어구와 콜라보 무기 예시가 보였고 추가 정보는 후일 발표로, 정식 시작 내용은 10월 13일 시작 기록에 있다. '타워 오브 프린세스'는 신데렐라와 백설공주 등 동화가 모인 스마트폰 온라인 RPG로 넓은 필드를 모험하고 최대 5명이 협력해 강적을 토벌할 수 있으며 간단 조작이었다. 캐릭터 보이스에는 미즈키 나나, 다무라 유카리 등이 기용됐고, 미즈키 나나가 스토리에 맞춰 새로 쓴 주제가 '브램블'과 '안티포나'가 게임 오리지널 뮤직비디오(Short ver.)와 함께 삽입됐다. 게임은 iOS와 Android에서 다운로드할 수 있었다.</p>",
+      "<h4>Resumen</h4><p>Anunciado el miércoles 5 de octubre de 2016: el evento Tower of Princess (Tawapuri) × Evangelion estaba previsto desde después del mantenimiento del jueves 13 de octubre hasta antes del mantenimiento del jueves 27 de octubre de 2016. La historia empezaba cuando un meteorito caía en el mundo Tower of Princess y se rescataba a un chico que se llamaba Shinji Ikari en el lugar del impacto; cómo se fusionaría el mundo medieval de princesas y caballeros con Evangelion era el foco.</p><h4>Detalles</h4><p>Las imágenes mostraron personajes principales nuevos y ejemplos de armadura tipo traje de piloto y armas de colaboración, con más información después; el contenido lanzado consta en el registro de inicio del 13 de octubre. Tower of Princess es un RPG móvil en línea de cuentos como Cenicienta y Blancanieves, con aventura en campos amplios y batallas cooperativas contra enemigos fuertes hasta cinco jugadores con controles simples; voces de Nana Mizuki y Yukari Tamura, y los temas nuevos de Mizuki Bramble y Antiphona se insertaron con vídeo musical original del juego (versión corta). Descargable en iOS y Android.</p>",
+      "<h4>Aperçu</h4><p>Annoncé le mercredi 5 octobre 2016 : l'événement Tower of Princess (Tawapuri) × Evangelion était prévu d'après la maintenance du jeudi 13 octobre à avant celle du jeudi 27 octobre 2016. L'histoire commençait quand un météore tombait dans le monde Tower of Princess et qu'on secourait un garçon se disant Shinji Ikari sur le lieu d'impact ; la fusion de l'univers médiéval princesses et chevaliers avec Evangelion était le point central.</p><h4>Détails</h4><p>Les images montraient les personnages principaux inédits et des exemples d'armure type combinaison et d'armes de collaboration, informations supplémentaires à suivre ; le contenu lancé figure dans le registre de début du 13 octobre. Tower of Princess est un RPG mobile en ligne de contes comme Cendrillon et Blanche-Neige, avec aventure en grands terrains et batailles coopératives contre ennemis forts jusqu'à cinq joueurs en contrôles simples ; voix de Nana Mizuki et Yukari Tamura, et les thèmes inédits de Mizuki Bramble et Antiphona étaient insérés avec un clip original du jeu (version courte). Téléchargeable sur iOS et Android.</p>"
+    ],
+    "d": [
+      "活動至 10 月 27 日維護前，含新繪角色、聯名防具與武器、真嗣登場劇情。",
+      "活動至 10 月 27 日維護前，含新繪角色、聯名防具與武器、真嗣登場劇情。",
+      "活动至 10 月 27 日维护前，含新绘角色、联名防具与武器、真嗣登场剧情。",
+      "To maintenance on 27 Oct: newly drawn characters, tie-in armour and weapons, Shinji story.",
+      "10月27日メンテナンスまで、描き下ろしキャラ、コラボ防具と武器、シンジ登場シナリオ。",
+      "10월 27일 점검 전까지, 신작 캐릭터, 콜라보 방어구와 무기, 신지 등장 시나리오.",
+      "Hasta mantenimiento 27 oct: personajes nuevos, armadura y armas, historia de Shinji.",
+      "Jusqu'à la maintenance du 27 oct. : personnages inédits, armure et armes, histoire de Shinji."
+    ],
+    "p1": [
+      "預定：2016-10-13 維護後至 10-27 維護前",
+      "預定：2016-10-13 維護後至 10-27 維護前",
+      "预定：2016-10-13 维护后至 10-27 维护前",
+      "Planned 13 Oct after maintenance–27 Oct 2016",
+      "予定：2016-10-13メンテナンス明け〜10-27メンテナンスまで",
+      "예정: 2016-10-13 점검 후~10-27 점검 전",
+      "Previsto 13 oct tras mantenimiento–27 oct 2016",
+      "Prévu 13 oct. après maintenance–27 oct. 2016"
+    ],
+    "p2": [
+      "iOS／Android，最多 5 人協力",
+      "iOS／Android，最多 5 人協力",
+      "iOS／Android，最多 5 人协力",
+      "iOS/Android, up to five-player co-op",
+      "iOS・Android、最大5人協力",
+      "iOS·Android, 최대 5인 협력",
+      "iOS/Android, cooperativo hasta cinco",
+      "iOS/Android, coop jusqu'à cinq"
+    ],
+    "gal1": [
+      "駕駛服型防具範例：真嗣、明日香、綾波麗",
+      "駕駛服型防具範例：真嗣、明日香、綾波麗",
+      "驾驶服型防具范例：真嗣、明日香、绫波丽",
+      "Plug-suit armour examples: Shinji, Asuka and Rei",
+      "プラグスーツ型防具例：シンジ、アスカ、レイ",
+      "플러그슈트형 방어구 예시: 신지, 아스카, 레이",
+      "Armadura tipo traje: Shinji, Asuka y Rei",
+      "Armure type combinaison : Shinji, Asuka et Rei"
+    ],
+    "gal2": [
+      "新繪主要角色 Q 版：駕駛員與初號機",
+      "新繪主要角色 Q 版：駕駛員與初號機",
+      "新绘主要角色 Q 版：驾驶员与初号机",
+      "Newly drawn chibi main characters: pilots and Unit-01",
+      "描き下ろし主な登場キャラちび：パイロットと初号機",
+      "신작 주요 캐릭터 치비: 파일럿과 초호기",
+      "Personajes principales chibi: pilotos y Unidad-01",
+      "Personnages principaux chibi : pilotes et Unité-01"
+    ],
+    "gal3": [
+      "聯名武器範例：朗基努斯之槍與 A.T.力場",
+      "聯名武器範例：朗基努斯之槍與 A.T.力場",
+      "联名武器范例：朗基努斯之枪与 A.T.力场",
+      "Tie-in weapon examples: Spear of Longinus and A.T. Field",
+      "コラボ武器例：ロンギヌスの槍とA.T.フィールド",
+      "콜라보 무기 예시: 론기누스의 창과 A.T. 필드",
+      "Armas: Lanza de Longinus y Campo A.T.",
+      "Armes : Lance de Longinus et Champ A.T."
+    ],
+    "gal4": [
+      "遊戲畫面拼圖：地圖與戰鬥",
+      "遊戲畫面拼圖：地圖與戰鬥",
+      "游戏画面拼图：地图与战斗",
+      "Game screen collage: maps and battles",
+      "ゲーム画面コラージュ：マップとバトル",
+      "게임 화면 콜라주: 맵과 배틀",
+      "Collage de pantallas: mapas y batallas",
+      "Collage d'écrans : cartes et batailles"
+    ]
+  },
+  "related": [
+    "collab:gm204",
+    "eva-2138"
   ],
-  "full": [
-   "<h4>概要</h4><p>《Tower of Princess》與《福音戰士》的聯名企劃於 2016 年 10 月 13 日開始。故事由一顆流星墜入《Tower of Princess》的世界，玩家在墜落地點救出自稱碇真嗣的少年而展開。</p><h4>詳情</h4><p>活動由 10 月 13 日維護後至 10 月 27 日維護前，含新繪角色、駕駛服型聯名防具與聯名武器。《Tower of Princess》是匯集灰姑娘、白雪公主等童話的手機線上 RPG，可與最多 5 人協力討伐強敵，聲優包括水樹奈奈、田村由香里，主題曲亦由水樹奈奈演唱。</p>",
-   "<h4>概要</h4><p>《Tower of Princess》同《福音戰士》嘅聯名企劃喺 2016 年 10 月 13 日開始。故事由一顆流星墜入《Tower of Princess》嘅世界，玩家喺墜落地點救出自稱碇真嗣嘅少年而展開。</p><h4>詳情</h4><p>活動由 10 月 13 日維護後至 10 月 27 日維護前，含新繪角色、駕駛服型聯名防具同聯名武器。《Tower of Princess》係匯集灰姑娘、白雪公主等童話嘅手機線上 RPG，可同最多 5 人協力討伐強敵，聲優包括水樹奈奈、田村由香里，主題曲亦由水樹奈奈演唱。</p>",
-   "<h4>概要</h4><p>《Tower of Princess》与《福音战士》的联名企划于 2016 年 10 月 13 日开始。故事由一颗流星坠入《Tower of Princess》的世界，玩家在坠落地点救出自称碇真嗣的少年而展开。</p><h4>详情</h4><p>活动由 10 月 13 日维护后至 10 月 27 日维护前，含新绘角色、驾驶服型联名防具与联名武器。《Tower of Princess》是汇集灰姑娘、白雪公主等童话的手机线上 RPG，可与最多 5 人协力讨伐强敌，声优包括水树奈奈、田村由香里，主题曲亦由水树奈奈演唱。</p>",
-   "<h4>Overview</h4><p>The Tower of Princess × Evangelion collaboration began on 13 October 2016. A meteor falls into the Tower of Princess world, and players rescue a boy calling himself Shinji Ikari at the impact site.</p><h4>Details</h4><p>Running from after maintenance on 13 October to maintenance on 27 October, it featured newly drawn characters, plug-suit collaboration armour and weapons. Tower of Princess is a mobile online RPG gathering fairy tales such as Cinderella and Snow White, with co-op battles for up to five players and voices including Nana Mizuki and Yukari Tamura; Mizuki also sings its theme songs.</p>",
-   "<h4>概要</h4><p>10月13日から始まるコラボレーションでは、「タワー オブ プリンセス」の世界に流星が飛来し、プレイヤーたちが落下地点で「碇シンジ」と名乗る少年を助け出したことから物語が始まる。</p><h4>詳細</h4><p>期間は2016年10月13日メンテナンス明けから10月27日メンテナンスまでで、描き下ろしキャラクターやプラグスーツ型防具、コラボ武器が登場。「タワー オブ プリンセス」はシンデレラや白雪姫など童話が集まるスマホ向けオンラインRPGで、最大5人協力プレイが可能。水樹奈々や田村ゆかりらが声優を務め、水樹奈々の楽曲が主題歌となっている。</p>",
-   "<h4>개요</h4><p>타워 오브 프린세스와 에반게리온의 협업이 2016년 10월 13일 시작됐다. 유성이 타워 오브 프린세스 세계에 떨어지고, 플레이어들이 낙하 지점에서 이카리 신지라 칭하는 소년을 구하며 이야기가 시작된다.</p><h4>상세</h4><p>기간은 2016년 10월 13일 점검 후부터 10월 27일 점검 전까지로, 새로 그린 캐릭터와 플러그슈트형 방어구, 협업 무기가 등장했다. 타워 오브 프린세스는 신데렐라와 백설공주 등 동화가 모인 모바일 온라인 RPG로 최대 5인 협동 플레이가 가능하며, 미즈키 나나와 타무라 유카리 등이 출연하고 미즈키 나나가 주제가를 불렀다.</p>",
-   "<h4>Resumen</h4><p>La colaboración Tower of Princess × Evangelion comenzó el 13 de octubre de 2016. Un meteoro cae en su mundo y los jugadores rescatan a un chico que dice llamarse Shinji Ikari.</p><h4>Detalles</h4><p>Del fin del mantenimiento del 13 de octubre al del 27, con personajes dibujados para la ocasión, armadura plugsuit y armas. Tower of Princess es un RPG online móvil que reúne cuentos como Cenicienta y Blancanieves, con cooperativo de hasta cinco jugadores y voces como Nana Mizuki y Yukari Tamura; Mizuki canta los temas.</p>",
-   "<h4>Aperçu</h4><p>La collaboration Tower of Princess × Evangelion a débuté le 13 octobre 2016. Un météore tombe dans ce monde et les joueurs secourent un garçon se présentant comme Shinji Ikari.</p><h4>Détails</h4><p>Du 13 octobre après maintenance au 27 octobre, avec personnages inédits, armure plugsuit et armes. Tower of Princess est un RPG en ligne mobile réunissant Cendrillon, Blanche-Neige et d'autres contes, en coopération jusqu'à cinq joueurs, avec Nana Mizuki et Yukari Tamura ; Mizuki chante aussi les thèmes.</p>"
+  "releaseAt": null,
+  "images": [
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d147ec5b00cea81b2dba960365bec9be.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e0a9ec6093903398e06b44d12c0e528a.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-a94f045fe3f6fa847cf1306bf32e2893.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-4d5f10e4730c529860683da8cf10a3aa.webp",
+      "altKey": "gal4"
+    }
   ],
-  "d": [
-   "10 月 13 日至 27 日聯名活動登場，含駕駛服型防具、聯名武器與碇真嗣登場的劇情。",
-   "10 月 13 日至 27 日聯名活動登場，含駕駛服型防具、聯名武器同碇真嗣登場嘅劇情。",
-   "10 月 13 日至 27 日联名活动登场，含驾驶服型防具、联名武器与碇真嗣登场的剧情。",
-   "Collaboration runs 13–27 October with plug-suit armour, weapons and a Shinji scenario.",
-   "10月13日から27日まで、プラグスーツ型防具やコラボ武器、シンジ登場シナリオのコラボ開催。",
-   "10월 13일부터 27일까지 플러그슈트형 방어구, 협업 무기, 신지 등장 시나리오 진행.",
-   "Colaboración del 13 al 27 de octubre con armadura plugsuit, armas y escenario con Shinji.",
-   "Collaboration du 13 au 27 octobre : armure plugsuit, armes et scénario avec Shinji."
-  ],
-  "p1": [
-   "日期／期間：2016-10-05",
-   "日期／期間：2016-10-05",
-   "日期／期间：2016-10-05",
-   "Date / Period: 2016-10-05",
-   "日付・期間：2016-10-05",
-   "날짜·기간：2016-10-05",
-   "Fecha / periodo: 2016-10-05",
-   "Date / période: 2016-10-05"
-  ]
- }
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true,
+    "imagesOmitted": "og:image 161005_top1.jpg is the same announcement key visual as body 161005_top2.jpg (near-duplicate crop, counted once)."
+  },
+  "updatedAt": "2026-12-30"
 }
