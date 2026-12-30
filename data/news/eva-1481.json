@@ -1,83 +1,153 @@
 {
- "id": "eva-1481",
- "publishedAt": "2016-03-02",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/1481",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-03-02"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "LINE Rangers 聯動第 2 彈：明日香、薰、真希波參戰，派發稀有貼圖 LINE Rangers collab 2: Asuka, Kaworu and Mari join, rare stickers given 「LINE レンジャー」とのコラボ第2弾でアスカ・カヲル・マリ参戦！激レアLINEスタンプも配布|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/1481",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 3 月 2 日",
-   "2016 年 3 月 2 日",
-   "2016 年 3 月 2 日",
-   "2 Mar 2016",
-   "2016年3月2日",
-   "2016년 3월 2일",
-   "2 mar 2016",
-   "2 mars 2016"
+  "id": "eva-1481",
+  "publishedAt": "2016-03-02",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-03-01",
+    "end": "2016-03-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/1481",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-03-02"
+    }
   ],
-  "t": [
-   "LINE Rangers 聯動第 2 彈：明日香、薰、真希波參戰，派發稀有貼圖",
-   "LINE Rangers 聯動第 2 彈：明日香、薰、真希波參戰，派發稀有貼圖",
-   "LINE Rangers 联动第 2 弹：明日香、薰、真希波参战，派发稀有贴图",
-   "LINE Rangers collab 2: Asuka, Kaworu and Mari join, rare stickers given",
-   "LINEレンジャーコラボ第2弾でアスカ・カヲル・マリ参戦、激レアスタンプ配布",
-   "LINE 레인저 콜라보 제2탄, 아스카·카오루·마리 참전, 희귀 스티커 배포",
-   "Colaboración LINE Rangers 2: Asuka, Kaworu y Mari, pegatinas raras",
-   "Collab LINE Rangers 2 : Asuka, Kaworu et Mari, stickers rares"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "3 月 1–31 日傳奇扭蛋加入明日香、薰、真希波，裝備扭蛋與登入獎勵同步，貼圖 3 月 8 日起派發。",
-   "3 月 1–31 日傳奇扭蛋加入明日香、薰、真希波，裝備扭蛋同登入獎勵同步，貼圖 3 月 8 日起派發。",
-   "3 月 1–31 日传奇扭蛋加入明日香、薰、真希波，装备扭蛋与登入奖励同步，贴图 3 月 8 日起派发。",
-   "1–31 Mar: Asuka, Kaworu, Mari in Legend Gacha, gear gacha and login bonuses; stickers 8 Mar.",
-   "3月1～31日、レジェンドガチャにアスカ・カヲル・マリ、装備ガチャとログイン特典、スタンプは3月8日から。",
-   "3월 1~31일 레전드 가챠에 아스카·카오루·마리, 장비 가챠와 로그인 보너스, 스티커는 3월 8일부터.",
-   "1–31 mar: Asuka, Kaworu y Mari en el gacha legendario; pegatinas desde el 8.",
-   "1er–31 mars : Asuka, Kaworu, Mari au gacha légendaire ; stickers dès le 8."
+  "search": "LINE レンジャー LINE Rangers エヴァンゲリオン コラボ第2弾 アスカ カヲル マリ LINEスタンプ @linerangers|cat.news",
+  "image": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-851cf6c0d33c9c77215e62460a1421b0.webp",
+  "link": "https://www.eva-info.jp/1481",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 3 月 2 日",
+      "2016 年 3 月 2 日",
+      "2016 年 3 月 2 日",
+      "2 Mar 2016",
+      "2016年3月2日",
+      "2016년 3월 2일",
+      "2 mar 2016",
+      "2 mars 2016"
+    ],
+    "t": [
+      "LINE Rangers 聯動第 2 彈：明日香、薰、真希波參戰，派發稀有 LINE 貼圖（2016 年 3 月）",
+      "LINE Rangers 聯動第 2 彈：明日香、薰、真希波參戰，派發稀有 LINE 貼圖（2016 年 3 月）",
+      "LINE Rangers 联动第 2 弹：明日香、薰、真希波参战，派发稀有 LINE 贴图（2016 年 3 月）",
+      "LINE Rangers collaboration round 2: Asuka, Kaworu and Mari join, rare LINE stickers given (March 2016)",
+      "「LINE レンジャー」コラボ第2弾でアスカ・カヲル・マリ参戦、激レアLINEスタンプ配布（2016年3月）",
+      "LINE Rangers 콜라보 제2탄: 아스카·카오루·마리 참전, 희귀 LINE 스티커 배포(2016년 3월)",
+      "Colaboración LINE Rangers ronda 2: Asuka, Kaworu y Mari se unen, pegatinas LINE raras (marzo de 2016)",
+      "Collaboration LINE Rangers vague 2 : Asuka, Kaworu et Mari rejoignent, stickers LINE rares offerts (mars 2016)"
+    ],
+    "short": [
+      "2016 年 3 月 1 日至 31 日傳奇扭蛋加入明日香、薰、真希波，裝備扭蛋與登入獎勵同步舉行；符合條件者獲全 16 種 LINE 貼圖，3 月 8 日 11:00 起派發。",
+      "2016 年 3 月 1 日至 31 日傳奇扭蛋加入明日香、薰、真希波，裝備扭蛋與登入獎勵同步舉行；符合條件者獲全 16 種 LINE 貼圖，3 月 8 日 11:00 起派發。",
+      "2016 年 3 月 1 日至 31 日传奇扭蛋加入明日香、薰、真希波，装备扭蛋与登入奖励同步举行；符合条件者获全 16 种 LINE 贴图，3 月 8 日 11:00 起派发。",
+      "From 1 to 31 March 2016 the Legend Gacha added Asuka, Kaworu and Mari, with equipment gacha and login bonuses; qualifying players received all 16 LINE stickers from 11:00 on 8 March.",
+      "2016年3月1日～31日にレジェンドガチャへアスカ・カヲル・マリが登場し、装備ガチャとログインボーナスも実施。条件を満たした方に全16種のLINEスタンプが3月8日11:00より配布された。",
+      "2016년 3월 1일~31일 레전드 가챠에 아스카·카오루·마리가 등장했고 장비 가챠와 로그인 보너스도 실시됐다. 조건을 충족한 사람에게 전 16종 LINE 스티커가 3월 8일 11:00부터 배포됐다.",
+      "Del 1 al 31 de marzo de 2016 el Legend Gacha añadió a Asuka, Kaworu y Mari, con gacha de equipo y bonificaciones de acceso; quienes cumplieran las condiciones recibían las 16 pegatinas LINE desde las 11:00 del 8 de marzo.",
+      "Du 1er au 31 mars 2016, le Legend Gacha a ajouté Asuka, Kaworu et Mari, avec gacha d'équipement et bonus de connexion ; les joueurs remplissant les conditions recevaient les 16 stickers LINE dès 11h00 le 8 mars."
+    ],
+    "full": [
+      "<h4>概要</h4><p>全球累計下載突破 3,700 萬的防衛戰鬥遊戲《LINE Rangers》（LINE レンジャー）舉行福音戰士聯動第 2 彈。傳奇扭蛋加入「明日香」「薰」「真希波」，進化至 ★8 後可用「超電磁洋弓槍」「卡西烏斯槍」等技能；期間為 2016 年 3 月 1 日（星期二）00:00 至 3 月 31 日（星期四）23:59。裝備扭蛋同步推出福音戰士聯動裝備，包括「朗基努斯槍」「美里吊墜」等武器、防具與飾品，亦可由聯動紀念盒取得，期間相同。</p><h4>詳情</h4><p>符合條件者可獲全 16 種「福音戰士×LINE Rangers 聯動」LINE 貼圖，期間 2016 年 3 月 8 日（星期二）11:00 至 3 月 31 日 23:59；Android 用戶下載遊戲後經貼圖商店下載，iOS 用戶先加官方帳號 @linerangers 為好友再經貼圖商店下載。登入獎勵每日送 1 個聯動紀念盒，可得「★6 真希波」、紅寶石等道具：第 1 回 2016 年 3 月 1 日 00:00 至 3 月 7 日（星期一）23:59，第 2 回 3 月 17 日（星期四）00:00 至 3 月 23 日（星期三）23:59。遊戲免費下載（App Store／Google Play），詳情見 LINE GAME 官方部落格。</p>",
+      "<h4>概要</h4><p>全球累計下載突破 3,700 萬的防衛戰鬥遊戲《LINE Rangers》（LINE レンジャー）舉行福音戰士聯動第 2 彈。傳奇扭蛋加入「明日香」「薰」「真希波」，進化至 ★8 後可用「超電磁洋弓槍」「卡西烏斯槍」等技能；期間為 2016 年 3 月 1 日（星期二）00:00 至 3 月 31 日（星期四）23:59。裝備扭蛋同步推出福音戰士聯動裝備，包括「朗基努斯槍」「美里吊墜」等武器、防具與飾品，亦可由聯動紀念盒取得，期間相同。</p><h4>詳情</h4><p>符合條件者可獲全 16 種「福音戰士×LINE Rangers 聯動」LINE 貼圖，期間 2016 年 3 月 8 日（星期二）11:00 至 3 月 31 日 23:59；Android 用戶下載遊戲後經貼圖商店下載，iOS 用戶先加官方帳號 @linerangers 為好友再經貼圖商店下載。登入獎勵每日送 1 個聯動紀念盒，可得「★6 真希波」、紅寶石等道具：第 1 回 2016 年 3 月 1 日 00:00 至 3 月 7 日（星期一）23:59，第 2 回 3 月 17 日（星期四）00:00 至 3 月 23 日（星期三）23:59。遊戲免費下載（App Store／Google Play），詳情見 LINE GAME 官方部落格。</p>",
+      "<h4>概要</h4><p>全球累计下载突破 3,700 万的防卫战斗游戏《LINE Rangers》（LINE レンジャー）举行福音战士联动第 2 弹。传奇扭蛋加入“明日香”“薰”“真希波”，进化至 ★8 后可用“超电磁洋弓枪”“卡西乌斯枪”等技能；期间为 2016 年 3 月 1 日（星期二）00:00 至 3 月 31 日（星期四）23:59。装备扭蛋同步推出福音战士联动装备，包括“朗基努斯枪”“美里吊坠”等武器、防具与饰品，亦可由联动纪念盒取得，期间相同。</p><h4>详情</h4><p>符合条件者可获全 16 种“福音战士×LINE Rangers 联动”LINE 贴图，期间 2016 年 3 月 8 日（星期二）11:00 至 3 月 31 日 23:59；Android 用户下载游戏后经贴图商店下载，iOS 用户先加官方帐号 @linerangers 为好友再经贴图商店下载。登入奖励每日送 1 个联动纪念盒，可得“★6 真希波”、红宝石等道具：第 1 回 2016 年 3 月 1 日 00:00 至 3 月 7 日（星期一）23:59，第 2 回 3 月 17 日（星期四）00:00 至 3 月 23 日（星期三）23:59。游戏免费下载（App Store／Google Play），详情见 LINE GAME 官方部落格。</p>",
+      "<h4>Overview</h4><p>The defence battle game LINE Rangers (LINE レンジャー), past 37 million cumulative downloads worldwide, held its second Evangelion collaboration. Asuka, Kaworu and Mari appeared in the Legend Gacha and, evolved to ★8, could use skills such as the Super Electromagnetic Crossbow and the Spear of Cassius; the period was Tuesday 1 March 2016 00:00 to Thursday 31 March 23:59. The equipment gacha simultaneously offered Evangelion collaboration gear including the Spear of Longinus and Misato's Pendant among weapons, armour and accessories, also obtainable from collaboration memorial boxes, over the same period.</p><h4>Details</h4><p>Players meeting the conditions received all 16 'Evangelion × LINE Rangers Collaboration' LINE stickers, from Tuesday 8 March 2016 11:00 to 31 March 23:59; Android users downloaded the game then the stickers from the Sticker Shop, while iOS users first added the official account @linerangers as a friend, then downloaded from the Sticker Shop. Login bonuses gave one collaboration memorial box daily, yielding items such as ★6 Mari and rubies: round 1 from 1 March 00:00 to Monday 7 March 23:59, round 2 from Thursday 17 March 00:00 to Wednesday 23 March 23:59. The game was free to download (App Store / Google Play), with details on the LINE GAME official blog.</p>",
+      "<h4>概要</h4><p>世界累計3,700万ダウンロード突破の防衛バトルゲーム「LINE レンジャー」で、エヴァンゲリオンとのコラボ第2弾が開催された。レジェンドガチャに「アスカ」「カヲル」「マリ」が登場し、★8に進化させれば「超電磁洋弓銃」や「カシウスの槍」などのスキルが使えた。期間は2016年3月1日（火）00:00～3月31日（木）23:59。装備ガチャにも「ロンギヌスの槍」や「ミサトのペンダント」などエヴァンゲリオンの世界観を表現した武器・防具・アクセサリーが登場し、コラボ記念ボックスからも入手可能で、期間は同じだった。</p><h4>詳細</h4><p>条件を満たした方には「エヴァンゲリオン×LINE レンジャー コラボ」LINEスタンプ全16種類が、2016年3月8日（火）11:00～3月31日23:59に配布された。Androidはアプリをダウンロードの上スタンプショップから、iOSは公式アカウント@linerangersを友だち追加してスタンプショップからダウンロードした。ログインボーナスでは毎日コラボ記念ボックス1個がもらえ、「★6 マリ」やルビーなどが入手できた。第1回は2016年3月1日00:00～3月7日（月）23:59、第2回は3月17日（木）00:00～3月23日（水）23:59。ゲームはダウンロード無料（App Store／Google Play）で、詳細はLINE GAME公式ブログとされた。</p>",
+      "<h4>개요</h4><p>세계 누적 3,700만 다운로드를 돌파한 방어 배틀 게임 LINE Rangers에서 에반게리온 콜라보 제2탄이 개최됐다. 레전드 가챠에 아스카·카오루·마리가 등장했고 ★8로 진화시키면 초전자 양궁총이나 카시우스의 창 등 스킬을 사용할 수 있었다. 기간은 2016년 3월 1일(화) 00:00~3월 31일(목) 23:59였다. 장비 가챠에도 롱기누스의 창이나 미사토 펜던트 등 에반게리온 세계관을 표현한 무기·방어구·액세서리가 등장했고 콜라보 기념 박스로도 얻을 수 있었으며 기간은 같았다.</p><h4>상세</h4><p>조건을 충족한 사람에게는 '에반게리온×LINE Rangers 콜라보' LINE 스티커 전 16종이 2016년 3월 8일(화) 11:00~3월 31일 23:59에 배포됐다. Android는 앱을 다운로드한 뒤 스티커 숍에서, iOS는 공식 계정 @linerangers를 친구 추가한 뒤 스티커 숍에서 다운로드했다. 로그인 보너스에서는 매일 콜라보 기념 박스 1개를 받아 ★6 마리나 루비 등을 얻을 수 있었다. 제1회는 2016년 3월 1일 00:00~3월 7일(월) 23:59, 제2회는 3월 17일(목) 00:00~3월 23일(수) 23:59였다. 게임은 무료 다운로드(App Store/Google Play)였고 상세는 LINE GAME 공식 블로그로 안내됐다.</p>",
+      "<h4>Resumen</h4><p>El juego de batalla defensiva LINE Rangers (LINE レンジャー), con más de 37 millones de descargas acumuladas en todo el mundo, celebró su segunda colaboración con Evangelion. Asuka, Kaworu y Mari aparecieron en el Legend Gacha y, al evolucionar a ★8, podían usar habilidades como la Ballesta Super Electromagnética y la Lanza de Cassius; el periodo fue del martes 1 de marzo de 2016 00:00 al jueves 31 de marzo 23:59. El gacha de equipo ofreció a la vez equipo de colaboración Evangelion, incluida la Lanza de Longinus y el Colgante de Misato entre armas, armaduras y accesorios, también obtenible en cajas conmemorativas, en el mismo periodo.</p><h4>Detalles</h4><p>Quienes cumplieran las condiciones recibían las 16 pegatinas LINE «Evangelion × LINE Rangers», del martes 8 de marzo de 2016 11:00 al 31 de marzo 23:59; en Android se descargaba el juego y luego las pegatinas desde la tienda de pegatinas, y en iOS primero se añadía la cuenta oficial @linerangers como amiga y luego se descargaban. Las bonificaciones de acceso daban una caja conmemorativa diaria, con objetos como Mari ★6 y rubíes: ronda 1 del 1 de marzo 00:00 al lunes 7 de marzo 23:59, ronda 2 del jueves 17 de marzo 00:00 al miércoles 23 de marzo 23:59. El juego era gratuito (App Store / Google Play), con detalles en el blog oficial de LINE GAME.</p>",
+      "<h4>Aperçu</h4><p>Le jeu de bataille défensive LINE Rangers (LINE レンジャー), plus de 37 millions de téléchargements cumulés dans le monde, a tenu sa deuxième collaboration Evangelion. Asuka, Kaworu et Mari sont apparus dans le Legend Gacha et, évolués en ★8, pouvaient utiliser des compétences comme l'Arbalète Super Électromagnétique et la Lance de Cassius ; période du mardi 1er mars 2016 00h00 au jeudi 31 mars 23h59. Le gacha d'équipement proposait en même temps de l'équipement de collaboration Evangelion, dont la Lance de Longinus et le Pendentif de Misato parmi armes, armures et accessoires, aussi obtenables via les coffrets commémoratifs, sur la même période.</p><h4>Détails</h4><p>Les joueurs remplissant les conditions recevaient les 16 stickers LINE « Evangelion × LINE Rangers », du mardi 8 mars 2016 11h00 au 31 mars 23h59 ; sur Android, on téléchargeait le jeu puis les stickers depuis la boutique de stickers, sur iOS on ajoutait d'abord le compte officiel @linerangers en ami, puis on téléchargeait. Les bonus de connexion donnaient un coffret commémoratif par jour, avec des objets comme Mari ★6 et des rubis : manche 1 du 1er mars 00h00 au lundi 7 mars 23h59, manche 2 du jeudi 17 mars 00h00 au mercredi 23 mars 23h59. Le jeu était gratuit (App Store / Google Play), détails sur le blog officiel LINE GAME.</p>"
+    ],
+    "d": [
+      "2016 年 3 月 1 日至 31 日傳奇扭蛋加入明日香、薰、真希波，裝備扭蛋與登入獎勵同步舉行；符合條件者獲全 16 種 LINE 貼圖，3 月 8 日 11:00 起派發。",
+      "2016 年 3 月 1 日至 31 日傳奇扭蛋加入明日香、薰、真希波，裝備扭蛋與登入獎勵同步舉行；符合條件者獲全 16 種 LINE 貼圖，3 月 8 日 11:00 起派發。",
+      "2016 年 3 月 1 日至 31 日传奇扭蛋加入明日香、薰、真希波，装备扭蛋与登入奖励同步举行；符合条件者获全 16 种 LINE 贴图，3 月 8 日 11:00 起派发。",
+      "From 1 to 31 March 2016 the Legend Gacha added Asuka, Kaworu and Mari, with equipment gacha and login bonuses; qualifying players received all 16 LINE stickers from 11:00 on 8 March.",
+      "2016年3月1日～31日にレジェンドガチャへアスカ・カヲル・マリが登場し、装備ガチャとログインボーナスも実施。条件を満たした方に全16種のLINEスタンプが3月8日11:00より配布された。",
+      "2016년 3월 1일~31일 레전드 가챠에 아스카·카오루·마리가 등장했고 장비 가챠와 로그인 보너스도 실시됐다. 조건을 충족한 사람에게 전 16종 LINE 스티커가 3월 8일 11:00부터 배포됐다.",
+      "Del 1 al 31 de marzo de 2016 el Legend Gacha añadió a Asuka, Kaworu y Mari, con gacha de equipo y bonificaciones de acceso; quienes cumplieran las condiciones recibían las 16 pegatinas LINE desde las 11:00 del 8 de marzo.",
+      "Du 1er au 31 mars 2016, le Legend Gacha a ajouté Asuka, Kaworu et Mari, avec gacha d'équipement et bonus de connexion ; les joueurs remplissant les conditions recevaient les 16 stickers LINE dès 11h00 le 8 mars."
+    ],
+    "p1": [
+      "聯動期間：2016 年 3 月 1 日至 31 日",
+      "聯動期間：2016 年 3 月 1 日至 31 日",
+      "联动期间：2016 年 3 月 1 日至 31 日",
+      "Collaboration period: 1–31 March 2016",
+      "コラボ期間：2016年3月1日～31日",
+      "콜라보 기간: 2016년 3월 1일~31일",
+      "Periodo de colaboración: 1–31 de marzo de 2016",
+      "Période de collaboration : 1er–31 mars 2016"
+    ],
+    "gal1": [
+      "遊戲畫面：三個明日香與 2 號機發射超電磁洋弓槍",
+      "遊戲畫面：三個明日香與 2 號機發射超電磁洋弓槍",
+      "游戏画面：三个明日香与 2 号机发射超电磁洋弓枪",
+      "Game screen: three Asukas and Unit-02 firing the Super Electromagnetic Crossbow",
+      "ゲーム画面：3人のアスカと超電磁洋弓銃を放つ2号機",
+      "게임 화면: 세 명의 아스카와 초전자 양궁총을 쏘는 2호기",
+      "Pantalla del juego: tres Asuka y Unidad-02 disparando la Ballesta Super Electromagnética",
+      "Écran de jeu : trois Asuka et Unité-02 tirant l'Arbalète Super Électromagnétique"
+    ],
+    "gal2": [
+      "遊戲畫面：三個薰與初號機持卡西烏斯槍",
+      "遊戲畫面：三個薰與初號機持卡西烏斯槍",
+      "游戏画面：三个薰与初号机持卡西乌斯枪",
+      "Game screen: three Kaworus and Unit-01 with the Spear of Cassius",
+      "ゲーム画面：3人のカヲルとカシウスの槍を持つ初号機",
+      "게임 화면: 세 명의 카오루와 카시우스의 창을 든 초호기",
+      "Pantalla del juego: tres Kaworu y Unidad-01 con la Lanza de Cassius",
+      "Écran de jeu : trois Kaworu et Unité-01 avec la Lance de Cassius"
+    ],
+    "gal3": [
+      "遊戲畫面：三個真希波與 8 號機展開 A.T. 力場",
+      "遊戲畫面：三個真希波與 8 號機展開 A.T. 力場",
+      "游戏画面：三个真希波与 8 号机展开 A.T. 力场",
+      "Game screen: three Maris and Unit-08 deploying an A.T. Field",
+      "ゲーム画面：3人のマリとA.T.フィールドを展開する8号機",
+      "게임 화면: 세 명의 마리와 A.T. 필드를 펼치는 8호기",
+      "Pantalla del juego: tres Mari y Unidad-08 desplegando un campo A.T.",
+      "Écran de jeu : trois Mari et Unité-08 déployant un champ A.T."
+    ],
+    "gal4": [
+      "全 16 種聯動 LINE 貼圖一覽",
+      "全 16 種聯動 LINE 貼圖一覽",
+      "全 16 种联动 LINE 贴图一览",
+      "All 16 collaboration LINE stickers",
+      "コラボLINEスタンプ全16種類一覧",
+      "콜라보 LINE 스티커 전 16종 일람",
+      "Las 16 pegatinas LINE de colaboración",
+      "Les 16 stickers LINE de collaboration"
+    ]
+  },
+  "releaseAt": null,
+  "related": [
+    "collab:gm154"
   ],
-  "full": [
-   "<h4>概要</h4><p>3 月 1–31 日傳奇扭蛋加入明日香、薰、真希波，裝備扭蛋與登入獎勵同步，貼圖 3 月 8 日起派發。</p><h4>詳情</h4><p>全球下載突破 3,700 萬的防衛戰鬥遊戲舉行第 2 彈聯動。三人進化至 ★8 後可用「超電磁洋弓槍」「卡西烏斯槍」等技能；裝備扭蛋含朗基努斯槍、美里吊墜等武器防具飾品，亦可由聯動紀念盒取得。符合條件者獲全 16 種 LINE 貼圖（3 月 8–31 日，Android 經貼圖商店、iOS 加官方帳號 @linerangers 後下載）；登入獎勵於 3 月 1–7 日及 17–23 日每日送紀念盒，可得 ★6 真希波與紅寶石等。遊戲免費下載。</p>",
-   "<h4>概要</h4><p>3 月 1–31 日傳奇扭蛋加入明日香、薰、真希波，裝備扭蛋同登入獎勵同步，貼圖 3 月 8 日起派發。</p><h4>詳情</h4><p>全球下載突破 3,700 萬嘅防衛戰鬥遊戲舉行第 2 彈聯動。三人進化至 ★8 後可用「超電磁洋弓槍」「卡西烏斯槍」等技能；裝備扭蛋含朗基努斯槍、美里吊墜等武器防具飾品，亦可由聯動紀念盒取得。符合條件者獲全 16 種 LINE 貼圖（3 月 8–31 日，Android 經貼圖商店、iOS 加官方帳號 @linerangers 後下載）；登入獎勵喺 3 月 1–7 日及 17–23 日每日送紀念盒，可得 ★6 真希波同紅寶石等。遊戲免費下載。</p>",
-   "<h4>概要</h4><p>3 月 1–31 日传奇扭蛋加入明日香、薰、真希波，装备扭蛋与登入奖励同步，贴图 3 月 8 日起派发。</p><h4>详情</h4><p>全球下载突破 3,700 万的防卫战斗游戏举行第 2 弹联动。三人进化至 ★8 后可用“超电磁洋弓枪”“卡西乌斯枪”等技能；装备扭蛋含朗基努斯枪、美里吊坠等武器防具饰品，亦可由联动纪念盒取得。符合条件者获全 16 种 LINE 贴图（3 月 8–31 日，Android 经贴图商店、iOS 加官方账号 @linerangers 后下载）；登入奖励于 3 月 1–7 日及 17–23 日每日送纪念盒，可得 ★6 真希波与红宝石等。游戏免费下载。</p>",
-   "<h4>Overview</h4><p>1–31 Mar: Asuka, Kaworu, Mari in Legend Gacha, gear gacha and login bonuses; stickers 8 Mar.</p><h4>Details</h4><p>The tower-defence battle game, past 37 million downloads worldwide, held its second collaboration. Evolved to ★8, the trio use skills such as the Super Electromagnetic Crossbow and Cassius Spear; the gear gacha offers the Longinus spear, Misato's pendant and more, also from collaboration boxes. Eligible players received all 16 LINE stickers (8–31 March; Android via Sticker Shop, iOS after adding @linerangers); login bonuses on 1–7 and 17–23 March gave a daily box with ★6 Mari, rubies and more. The game is free to download.</p>",
-   "<h4>概要</h4><p>3月1～31日、レジェンドガチャにアスカ・カヲル・マリ、装備ガチャとログイン特典、スタンプは3月8日から。</p><h4>詳細</h4><p>世界3,700万ダウンロード突破の防衛バトルゲームで第2弾。★8進化で「超電磁洋弓銃」「カシウスの槍」等のスキル、装備ガチャにはロンギヌスの槍やミサトのペンダント等があり記念ボックスからも入手可能。条件達成で全16種スタンプ（3月8～31日、Androidはスタンプショップ、iOSは@linerangers追加後）、ログイン特典は3月1～7日と17～23日に毎日ボックスで★6マリやルビー等。ダウンロード無料。</p>",
-   "<h4>개요</h4><p>3월 1~31일 레전드 가챠에 아스카·카오루·마리, 장비 가챠와 로그인 보너스, 스티커는 3월 8일부터.</p><h4>상세</h4><p>전 세계 3,700만 다운로드를 돌파한 디펜스 배틀 게임의 제2탄. ★8 진화 시 '초전자 양궁총' '카시우스의 창' 등 스킬, 장비 가챠에는 롱기누스의 창과 미사토 펜던트 등이 있고 기념 박스에서도 얻을 수 있다. 조건 달성 시 전 16종 스티커(3월 8~31일, Android는 스티커숍, iOS는 @linerangers 추가 후), 로그인 보너스는 3월 1~7일과 17~23일 매일 박스로 ★6 마리와 루비 등. 다운로드 무료.</p>",
-   "<h4>Resumen</h4><p>1–31 mar: Asuka, Kaworu y Mari en el gacha legendario; pegatinas desde el 8.</p><h4>Detalles</h4><p>El juego de defensa, con más de 37 millones de descargas, celebró su segunda colaboración. Al evolucionar a ★8 usan la ballesta electromagnética y la lanza de Cassius; el gacha de equipo ofrece la lanza de Longinus, el colgante de Misato y más, también en cajas. Quienes cumplieran recibían las 16 pegatinas LINE (8–31 de marzo; Android vía tienda, iOS añadiendo @linerangers); bonus diarios del 1–7 y 17–23 con Mari ★6 y rubíes. Descarga gratuita.</p>",
-   "<h4>Aperçu</h4><p>1er–31 mars : Asuka, Kaworu, Mari au gacha légendaire ; stickers dès le 8.</p><h4>Détails</h4><p>Le jeu de défense, plus de 37 millions de téléchargements, tenait sa deuxième collaboration. Évolués en ★8, ils utilisent l'arbalète électromagnétique et la lance de Cassius ; le gacha d'équipement offre la lance de Longinus, le pendentif de Misato, etc., aussi via les boîtes. Les joueurs éligibles recevaient les 16 stickers LINE (8–31 mars ; Android via la boutique, iOS après ajout de @linerangers) ; bonus quotidiens les 1er–7 et 17–23 mars avec Mari ★6 et rubis. Téléchargement gratuit.</p>"
+  "images": [
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c0166d2bbe6fb0fe7abe987967674d8d.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cb4d56c1d8a8d8bc975461a1814f4a81.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b2515f38d0d0008c61a765b8ba1481ca.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6ea4bced1ea84b5794f7efe8a9ca0d9b.webp",
+      "altKey": "gal4"
+    }
   ],
-  "d": [
-   "3 月 1–31 日傳奇扭蛋加入明日香、薰、真希波，裝備扭蛋與登入獎勵同步，貼圖 3 月 8 日起派發。",
-   "3 月 1–31 日傳奇扭蛋加入明日香、薰、真希波，裝備扭蛋同登入獎勵同步，貼圖 3 月 8 日起派發。",
-   "3 月 1–31 日传奇扭蛋加入明日香、薰、真希波，装备扭蛋与登入奖励同步，贴图 3 月 8 日起派发。",
-   "1–31 Mar: Asuka, Kaworu, Mari in Legend Gacha, gear gacha and login bonuses; stickers 8 Mar.",
-   "3月1～31日、レジェンドガチャにアスカ・カヲル・マリ、装備ガチャとログイン特典、スタンプは3月8日から。",
-   "3월 1~31일 레전드 가챠에 아스카·카오루·마리, 장비 가챠와 로그인 보너스, 스티커는 3월 8일부터.",
-   "1–31 mar: Asuka, Kaworu y Mari en el gacha legendario; pegatinas desde el 8.",
-   "1er–31 mars : Asuka, Kaworu, Mari au gacha légendaire ; stickers dès le 8."
-  ],
-  "p1": [
-   "日期／期間：2016-03-02",
-   "日期／期間：2016-03-02",
-   "日期／期间：2016-03-02",
-   "Date / Period: 2016-03-02",
-   "日付・期間：2016-03-02",
-   "날짜·기간：2016-03-02",
-   "Fecha / periodo: 2016-03-02",
-   "Date / période: 2016-03-02"
-  ]
- }
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true
+  },
+  "updatedAt": "2026-12-30"
 }

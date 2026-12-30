@@ -1,104 +1,121 @@
 {
- "id": "eva-1434",
- "publishedAt": "2016-01-15",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/1434",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-01-15"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "EVANGELION STORE TOKYO-01 情人節 Fair 舉行 Valentine Fair at Evangelion Store Tokyo-01 EVANGELION STORE TOKYO-01 バレンタインフェア開催！|cat.news",
- "image": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2de98fb6b966d51a29a0d83cc2b66e04.webp",
- "link": "https://www.eva-info.jp/1434",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 1 月 15 日",
-   "2016 年 1 月 15 日",
-   "2016 年 1 月 15 日",
-   "15 Jan 2016",
-   "2016年1月15日",
-   "2016년 1월 15일",
-   "15 ene 2016",
-   "15 janv. 2016"
+  "id": "eva-1434",
+  "publishedAt": "2016-01-15",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-01-15",
+    "end": "2016-02-14"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/1434",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-01-15"
+    }
   ],
-  "t": [
-   "EVANGELION STORE TOKYO-01 情人節 Fair 舉行",
-   "EVANGELION STORE TOKYO-01 情人節 Fair 舉行",
-   "EVANGELION STORE TOKYO-01 情人节 Fair 举行",
-   "Valentine Fair at Evangelion Store Tokyo-01",
-   "EVANGELION STORE TOKYO-01 バレンタインフェア開催",
-   "EVANGELION STORE TOKYO-01 밸런타인 페어 개최",
-   "Feria de San Valentín en Evangelion Store Tokyo-01",
-   "Foire de la Saint-Valentin à l'Evangelion Store Tokyo-01"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "1 月 15 日至 2 月 14 日舉行，消費滿 1,000 日圓每筆贈 eva colon 情人節訊息卡 1 張，並推出新商品。",
-   "1 月 15 日至 2 月 14 日舉行，消費滿 1,000 日圓每筆送 eva colon 情人節訊息卡 1 張，並推出新商品。",
-   "1 月 15 日至 2 月 14 日举行，消费满 1,000 日元每笔赠 eva colon 情人节信息卡 1 张，并推出新商品。",
-   "15 Jan–14 Feb: ¥1,000+ purchases get an eva colon Valentine card; new goods arrive.",
-   "1月15日～2月14日、1,000円以上でeva colonバレンタインカードを進呈し新商品も登場。",
-   "1월 15일~2월 14일, 1,000엔 이상 구매 시 eva colon 밸런타인 카드를 증정한다.",
-   "15 ene–14 feb: compras desde 1.000 yenes reciben tarjeta eva colon; productos nuevos.",
-   "15 janv.–14 févr. : achats dès 1 000 yens, carte eva colon offerte ; nouveautés."
+  "search": "EVANGELION STORE TOKYO-01 バレンタインフェア 情人節Fair eva colon メッセージカード 訊息卡 |cat.news",
+  "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c01686cd501114d613d47a55843afdae.webp",
+  "link": "https://www.eva-info.jp/1434",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 1 月 15 日",
+      "2016 年 1 月 15 日",
+      "2016 年 1 月 15 日",
+      "15 Jan 2016",
+      "2016年1月15日",
+      "2016년 1월 15일",
+      "15 ene 2016",
+      "15 janv. 2016"
+    ],
+    "t": [
+      "EVANGELION STORE TOKYO-01情人節Fair舉行",
+      "EVANGELION STORE TOKYO-01情人節Fair舉行",
+      "EVANGELION STORE TOKYO-01情人节Fair举行",
+      "Valentine Fair held at EVANGELION STORE TOKYO-01",
+      "EVANGELION STORE TOKYO-01でバレンタインフェア開催",
+      "EVANGELION STORE TOKYO-01 발렌타인 페어 개최",
+      "Feria de San Valentín en EVANGELION STORE TOKYO-01",
+      "Foire de la Saint-Valentin à EVANGELION STORE TOKYO-01"
+    ],
+    "short": [
+      "2016年1月15日（星期五）至2月14日（星期日）舉行，消費滿1,000日圓每筆贈eva colon情人節訊息卡1張，並推出新商品。",
+      "2016年1月15日（星期五）至2月14日（星期日）舉行，消費滿1,000日圓每筆贈eva colon情人節訊息卡1張，並推出新商品。",
+      "2016年1月15日（星期五）至2月14日（星期日）举行，消费满1,000日圆每笔赠eva colon情人节讯息卡1张，并推出新商品。",
+      "Held from Friday 15 January to Sunday 14 February 2016; one eva colon Valentine message card per ¥1,000 purchase, with new goods released.",
+      "2016年1月15日（金）〜2月14日（日）開催。1,000円以上購入で1会計につきeva colonバレンタインメッセージカード1枚を贈呈し、新商品も登場。",
+      "2016년 1월 15일(금)부터 2월 14일(일)까지 개최. 1,000엔 이상 구매 시 거래당 eva colon 발렌타인 메시지 카드 1장 증정, 신상품도 등장.",
+      "Del viernes 15 de enero al domingo 14 de febrero de 2016; una tarjeta de mensaje de San Valentín eva colon por compra de 1.000 yenes, con nuevos productos.",
+      "Du vendredi 15 janvier au dimanche 14 février 2016 ; une carte message de Saint-Valentin eva colon par achat de 1 000 yens, avec de nouveaux produits."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01於2016年1月15日（星期五）至2月14日（星期日）舉行情人節Fair（バレンタインフェア），並配合情人節推出新商品。</p><h4>詳情</h4><p>期間內消費滿1,000日圓，每筆交易贈eva colon《情人節訊息卡》1張；卡面為真理、麗、明日香Q版圖案與「FOR YOU」字樣，內頁留白供書寫。特典數量有限，送完即止；規格與內容可能未經預告變更。原文未列新商品品項與價格。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01於2016年1月15日（星期五）至2月14日（星期日）舉行情人節Fair（バレンタインフェア），並配合情人節推出新商品。</p><h4>詳情</h4><p>期間內消費滿1,000日圓，每筆交易贈eva colon《情人節訊息卡》1張；卡面為真理、麗、明日香Q版圖案與「FOR YOU」字樣，內頁留白供書寫。特典數量有限，送完即止；規格與內容可能未經預告變更。原文未列新商品品項與價格。</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01于2016年1月15日（星期五）至2月14日（星期日）举行情人节Fair（バレンタインフェア），并配合情人节推出新商品。</p><h4>详情</h4><p>期间内消费满1,000日圆，每笔交易赠eva colon《情人节讯息卡》1张；卡面为真理、丽、明日香Q版图案与“FOR YOU”字样，内页留白供书写。特典数量有限，送完即止；规格与内容可能未经预告变更。原文未列新商品品项与价格。</p>",
+      "<h4>Overview</h4><p>EVANGELION STORE TOKYO-01 held its Valentine Fair from Friday 15 January to Sunday 14 February 2016, releasing new goods for Valentine's Day.</p><h4>Details</h4><p>During the period, purchases of ¥1,000 or more received one eva colon Valentine Message Card per transaction; the card front showed chibi Mari, Rei and Asuka with 'FOR YOU' lettering, and the inside was blank for writing. Bonuses were limited and ended when gone; specifications and contents could change without notice. The source did not list the new goods or their prices.</p>",
+      "<h4>概要</h4><p>EVANGELION STORE TOKYO-01では2016年1月15日（金）〜2月14日（日）にバレンタインフェアを開催し、バレンタインに向けて新商品も登場した。</p><h4>詳細</h4><p>期間中1,000円以上購入で、1会計につきeva colon『バレンタイン メッセージカード』1枚を贈呈した。カード表面はマリ、レイ、アスカのデフォルメイラストと「FOR YOU」の文字で、内側は記入用の空白。特典は数量限定でなくなり次第終了し、仕様・内容は予告なく変更される場合があった。新商品の品目と価格は原文未掲載。</p>",
+      "<h4>개요</h4><p>EVANGELION STORE TOKYO-01에서는 2016년 1월 15일(금)부터 2월 14일(일)까지 발렌타인 페어를 열었고, 발렌타인을 맞아 신상품도 나왔다.</p><h4>상세</h4><p>기간 중 1,000엔 이상 구매 시 거래당 eva colon '발렌타인 메시지 카드' 1장을 증정했다. 카드 앞면은 마리, 레이, 아스카의 SD 일러스트와 'FOR YOU' 문구였고, 안쪽은 작성용 빈칸이었다. 특전은 수량 한정으로 소진 시 종료됐고, 사양과 내용은 예고 없이 바뀔 수 있었다. 신상품 품목과 가격은 원문에 없었다.</p>",
+      "<h4>Resumen</h4><p>EVANGELION STORE TOKYO-01 celebró su Feria de San Valentín del viernes 15 de enero al domingo 14 de febrero de 2016, con nuevos productos para San Valentín.</p><h4>Detalles</h4><p>Durante el periodo, las compras de 1.000 yenes o más recibían una tarjeta de mensaje de San Valentín eva colon por transacción; el anverso mostraba a Mari, Rei y Asuka en versión chibi con el texto «FOR YOU», y el interior estaba en blanco para escribir. Los regalos eran limitados hasta agotar existencias; las especificaciones y el contenido podían cambiar sin aviso. La fuente no enumeró los nuevos productos ni sus precios.</p>",
+      "<h4>Aperçu</h4><p>EVANGELION STORE TOKYO-01 a tenu sa Foire de la Saint-Valentin du vendredi 15 janvier au dimanche 14 février 2016, avec de nouveaux produits pour la Saint-Valentin.</p><h4>Détails</h4><p>Pendant la période, tout achat de 1 000 yens ou plus donnait une carte message de Saint-Valentin eva colon par transaction ; le recto montrait Mari, Rei et Asuka en version chibi avec le texte « FOR YOU », et l'intérieur était vierge pour écrire. Les cadeaux étaient limités jusqu'à épuisement ; spécifications et contenu pouvaient changer sans préavis. La source n'énumérait pas les nouveaux produits ni leurs prix.</p>"
+    ],
+    "d": [
+      "2016年1月15日（星期五）至2月14日（星期日）舉行，消費滿1,000日圓每筆贈eva colon情人節訊息卡1張，並推出新商品。",
+      "2016年1月15日（星期五）至2月14日（星期日）舉行，消費滿1,000日圓每筆贈eva colon情人節訊息卡1張，並推出新商品。",
+      "2016年1月15日（星期五）至2月14日（星期日）举行，消费满1,000日圆每笔赠eva colon情人节讯息卡1张，并推出新商品。",
+      "Held from Friday 15 January to Sunday 14 February 2016; one eva colon Valentine message card per ¥1,000 purchase, with new goods released.",
+      "2016年1月15日（金）〜2月14日（日）開催。1,000円以上購入で1会計につきeva colonバレンタインメッセージカード1枚を贈呈し、新商品も登場。",
+      "2016년 1월 15일(금)부터 2월 14일(일)까지 개최. 1,000엔 이상 구매 시 거래당 eva colon 발렌타인 메시지 카드 1장 증정, 신상품도 등장.",
+      "Del viernes 15 de enero al domingo 14 de febrero de 2016; una tarjeta de mensaje de San Valentín eva colon por compra de 1.000 yenes, con nuevos productos.",
+      "Du vendredi 15 janvier au dimanche 14 février 2016 ; une carte message de Saint-Valentin eva colon par achat de 1 000 yens, avec de nouveaux produits."
+    ],
+    "p1": [
+      "期間：2016-01-15至02-14",
+      "期間：2016-01-15至02-14",
+      "期间：2016-01-15至02-14",
+      "Period: 15 Jan-14 Feb 2016",
+      "期間：2016-01-15〜02-14",
+      "기간: 2016-01-15~02-14",
+      "Periodo: 15 ene-14 feb 2016",
+      "Période : 15 janv.-14 févr. 2016"
+    ],
+    "p2": [
+      "特典：滿1,000日圓每筆贈訊息卡1張",
+      "特典：滿1,000日圓每筆贈訊息卡1張",
+      "特典：满1,000日圆每笔赠讯息卡1张",
+      "Bonus: one message card per ¥1,000 transaction",
+      "特典：1,000円以上で1会計1枚メッセージカード",
+      "특전: 1,000엔 이상 거래당 메시지 카드 1장",
+      "Regalo: una tarjeta por transacción de 1.000 yenes",
+      "Offert : une carte par transaction de 1 000 yens"
+    ],
+    "gal1": [
+      "eva colon情人節訊息卡內頁：粉紅色留白書寫區",
+      "eva colon情人節訊息卡內頁：粉紅色留白書寫區",
+      "eva colon情人节讯息卡内页：粉红色留白书写区",
+      "Inside of the eva colon Valentine message card: pink blank writing area",
+      "eva colonバレンタインメッセージカード内側：ピンクの記入用空白",
+      "eva colon 발렌타인 메시지 카드 안쪽: 분홍색 작성용 빈칸",
+      "Interior de la tarjeta de San Valentín eva colon: zona rosa en blanco para escribir",
+      "Intérieur de la carte de Saint-Valentin eva colon : zone rose vierge pour écrire"
+    ]
+  },
+  "images": [
+    {
+      "src": "https://gaghiel.cdn.huanxiang.io/eva/v1/1600/img-55d4230458d1c6d28fd93d97dfef5be1.webp",
+      "altKey": "gal1"
+    }
   ],
-  "full": [
-   "<h4>概要</h4><p>1 月 15 日至 2 月 14 日舉行，消費滿 1,000 日圓每筆贈 eva colon 情人節訊息卡 1 張，並推出新商品。</p><h4>詳情</h4><p>特典數量有限，送完即止；規格與內容可能未經預告變更。</p><p>情人節 Fair 2016年1月15日至2月14日 TOKYO-01：單次購物滿1,000日元送 Yurushito（ゆるしと）情人節卡，情人節新商品登場。圖片兩張為卡片正反面。</p>",
-   "<h4>概要</h4><p>1 月 15 日至 2 月 14 日舉行，消費滿 1,000 日圓每筆贈 eva colon 情人節訊息卡 1 張，並推出新商品。</p><h4>詳情</h4><p>特典數量有限，送完即止；規格與內容可能未經預告變更。</p><p>情人節 Fair 2016年1月15日至2月14日 TOKYO-01：單次購物滿1,000日元送 Yurushito（ゆるしと）情人節卡，情人節新商品登場。圖片兩張為卡片正反面。</p>",
-   "<h4>概要</h4><p>1 月 15 日至 2 月 14 日举行，消费满 1,000 日元每笔赠 eva colon 情人节信息卡 1 张，并推出新商品。</p><h4>详情</h4><p>特典数量有限，送完即止；规格与内容可能未经预告变更。</p><p>情人节 Fair 2016年1月15日至2月14日 TOKYO-01：单次购物满1,000日元送 Yurushito（ゆるしと）情人节卡，情人节新商品登场。图片两张为卡片正反面。</p>",
-   "<h4>Overview</h4><p>15 Jan–14 Feb: ¥1,000+ purchases get an eva colon Valentine card; new goods arrive.</p><h4>Details</h4><p>Gifts are limited while stocks last; specifications and contents may change without notice.</p><p>Valentine fair 15 Jan–14 Feb 2016 Tokyo-01, Yurushito（ゆるしと） Valentine card over 1,000 yen, new goods. Two images.</p>",
-   "<h4>概要</h4><p>1月15日～2月14日、1,000円以上でeva colonバレンタインカードを進呈し新商品も登場。</p><h4>詳細</h4><p>特典は数に限りがあり、仕様・内容は予告なく変更になる場合がある。</p><p>バレンタインフェア2016年1月15日～2月14日TOKYO-01、1,000円以上ゆるしとカード。画像2枚。</p>",
-   "<h4>개요</h4><p>1월 15일~2월 14일, 1,000엔 이상 구매 시 eva colon 밸런타인 카드를 증정한다.</p><h4>상세</h4><p>특전은 수량이 한정되며 사양과 내용은 예고 없이 변경될 수 있다.</p><p>발렌타인 페어 2016년 1월 15일~2월 14일 TOKYO-01, 1,000엔 이상 Yurushito（ゆるしと） 카드. 이미지 2장.</p>",
-   "<h4>Resumen</h4><p>15 ene–14 feb: compras desde 1.000 yenes reciben tarjeta eva colon; productos nuevos.</p><h4>Detalles</h4><p>Obsequios limitados hasta agotar existencias; las especificaciones pueden cambiar sin aviso.</p><p>Feria San Valentín tarjeta 1.000 yenes. Dos imágenes.</p>",
-   "<h4>Aperçu</h4><p>15 janv.–14 févr. : achats dès 1 000 yens, carte eva colon offerte ; nouveautés.</p><h4>Détails</h4><p>Cadeaux limités jusqu'à épuisement des stocks ; les spécifications peuvent changer sans préavis.</p><p>Foire Saint-Valentin carte 1 000 yens. Deux images.</p>"
-  ],
-  "d": [
-   "1 月 15 日至 2 月 14 日舉行，消費滿 1,000 日圓每筆贈 eva colon 情人節訊息卡 1 張，並推出新商品。",
-   "1 月 15 日至 2 月 14 日舉行，消費滿 1,000 日圓每筆送 eva colon 情人節訊息卡 1 張，並推出新商品。",
-   "1 月 15 日至 2 月 14 日举行，消费满 1,000 日元每笔赠 eva colon 情人节信息卡 1 张，并推出新商品。",
-   "15 Jan–14 Feb: ¥1,000+ purchases get an eva colon Valentine card; new goods arrive.",
-   "1月15日～2月14日、1,000円以上でeva colonバレンタインカードを進呈し新商品も登場。",
-   "1월 15일~2월 14일, 1,000엔 이상 구매 시 eva colon 밸런타인 카드를 증정한다.",
-   "15 ene–14 feb: compras desde 1.000 yenes reciben tarjeta eva colon; productos nuevos.",
-   "15 janv.–14 févr. : achats dès 1 000 yens, carte eva colon offerte ; nouveautés."
-  ],
-  "p1": [
-   "日期／期間：2016-01-15",
-   "日期／期間：2016-01-15",
-   "日期／期间：2016-01-15",
-   "Date / Period: 2016-01-15",
-   "日付・期間：2016-01-15",
-   "날짜·기간：2016-01-15",
-   "Fecha / periodo: 2016-01-15",
-   "Date / période: 2016-01-15"
-  ],
-  "gal1": [
-   "EVANGELION STORE TOKYO-01 情人節 Fair 舉行 — 圖 1",
-   "EVANGELION STORE TOKYO-01 情人節 Fair 舉行 — 圖 1",
-   "EVANGELION STORE TOKYO-01 情人节 Fair 举行 — 图 1",
-   "Valentine Fair at Evangelion Store Tokyo-01 — Image 1",
-   "EVANGELION STORE TOKYO-01 バレンタインフェア開催 — 画像 1",
-   "EVANGELION STORE TOKYO-01 밸런타인 페어 개최 — 이미지 1",
-   "Feria de San Valentín en Evangelion Store Tokyo-01 — Imagen 1",
-   "Foire de la Saint-Valentin à l'Evangelion Store Tokyo-01 — Image 1"
+  "coverage": {
+    "sourceImages": 2,
+    "detailsChecked": true,
+    "imagesOmitted": "Header valentainfair_header.jpg is a crop of the card front (card_valentain01); counted once, full card kept."
+  },
+  "updatedAt": "2026-12-30",
+  "related": [
+    "collab:f2"
   ]
- },
- "images": [
-  {
-   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-20f80fdcc6907130f3102c0c7bcc5148.webp",
-   "altKey": "gal1"
-  }
- ],
- "coverage": {
-  "sourceImages": 2,
-  "detailsChecked": true
- },
- "updatedAt": "2026-12-24"
 }

@@ -1,83 +1,163 @@
 {
- "id": "eva-1561",
- "publishedAt": "2016-04-08",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/1561",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-04-08"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "2016 年夏天！「EVA T PARTY」今年亦在全國各地舉行決定！ Summer 2016: EVA T PARTY to be held nationwide again! 2016年夏！「EVA T PARTY」が、今年も全国各地で開催決定！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/1561",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 4 月 8 日",
-   "2016 年 4 月 8 日",
-   "2016 年 4 月 8 日",
-   "8 Apr 2016",
-   "2016年4月8日",
-   "2016년 4월 8일",
-   "8 abr 2016",
-   "8 avr. 2016"
+  "id": "eva-1561",
+  "publishedAt": "2016-04-08",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-04-29",
+    "end": "2016-05-31"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/1561",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-04-08"
+    }
   ],
-  "t": [
-   "2016 年夏天！「EVA T PARTY」今年亦在全國各地舉行決定！",
-   "2016 年夏天！「EVA T PARTY」今年亦喺全國各地舉行決定！",
-   "2016 年夏天！「EVA T PARTY」今年亦在全国各地举行决定！",
-   "Summer 2016: EVA T PARTY to be held nationwide again!",
-   "2016年夏！「EVA T PARTY」が、今年も全国各地で開催決定！",
-   "2016년 여름! 'EVA T PARTY' 올해도 전국 각지 개최 결정!",
-   "¡Verano de 2016! EVA T PARTY se celebrará en todo el país",
-   "Été 2016: EVA T PARTY de retour dans tout le pays!"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "EVA T PARTY 2016 由 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其後在全國各地舉行。",
-   "EVA T PARTY 2016 由 4 月 29 日至 5 月 31 日喺池袋 EVANGELION STORE TOKYO-01 揭幕，其後喺全國各地舉行。",
-   "EVA T PARTY 2016 由 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其后在全国各地举行。",
-   "EVA T PARTY 2016 opened at Ikebukuro's Evangelion Store Tokyo-01 from 29 April to 31 May, then toured nationwide.",
-   "EVA T PARTY 2016は4月29日から5月31日まで池袋EVANGELION STORE TOKYO-01を皮切りに、全国各地で開催。",
-   "EVA T PARTY 2016은 4월 29일부터 5월 31일까지 이케부쿠로 에반게리온 스토어 도쿄-01을 시작으로 전국 각지에서 개최된다.",
-   "EVA T PARTY 2016 abrió en Evangelion Store Tokyo-01 de Ikebukuro del 29 de abril al 31 de mayo y luego recorrió el país.",
-   "EVA T PARTY 2016 a ouvert à l'Evangelion Store Tokyo-01 d'Ikebukuro du 29 avril au 31 mai, puis en tournée nationale."
+  "search": "EVA T PARTY 2016 EVANGELION STORE TOKYO-01 池袋P'PARCO エヴァコレTシャツ EVAフォントシリーズ オリジナルポストカード|cat.news",
+  "image": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-b4f8b145ac6e5a7e46220afb1655edf3.webp",
+  "link": "https://www.eva-info.jp/1561",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 4 月 8 日",
+      "2016 年 4 月 8 日",
+      "2016 年 4 月 8 日",
+      "8 Apr 2016",
+      "2016年4月8日",
+      "2016년 4월 8일",
+      "8 abr 2016",
+      "8 avr. 2016"
+    ],
+    "t": [
+      "2016 年夏天！「EVA T PARTY」今年亦在全國各地舉行決定！",
+      "2016 年夏天！「EVA T PARTY」今年亦喺全國各地舉行決定！",
+      "2016 年夏天！「EVA T PARTY」今年亦在全国各地举行决定！",
+      "Summer 2016: EVA T PARTY to be held nationwide again!",
+      "2016年夏！「EVA T PARTY」が、今年も全国各地で開催決定！",
+      "2016년 여름! 'EVA T PARTY' 올해도 전국 각지 개최 결정!",
+      "¡Verano de 2016! EVA T PARTY se celebrará en todo el país",
+      "Été 2016: EVA T PARTY de retour dans tout le pays!"
+    ],
+    "short": [
+      "EVA T PARTY 2016 由 2016 年 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其後在全國各地舉行，集合約 40 個品牌 T 恤與逾 500 種商品。",
+      "EVA T PARTY 2016 由 2016 年 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其後在全國各地舉行，集合約 40 個品牌 T 恤與逾 500 種商品。",
+      "EVA T PARTY 2016 由 2016 年 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其后在全国各地举行，集合约 40 个品牌 T 恤与逾 500 种商品。",
+      "EVA T PARTY 2016 opened at Ikebukuro's Evangelion Store Tokyo-01 from 29 April to 31 May 2016, then toured nationwide, gathering T-shirts from about 40 brands and over 500 goods.",
+      "EVA T PARTY 2016は2016年4月29日から5月31日まで池袋EVANGELION STORE TOKYO-01を皮切りに全国各地で開催され、約40ブランドのTシャツと500種類を超えるグッズが集合した。",
+      "EVA T PARTY 2016은 2016년 4월 29일부터 5월 31일까지 이케부쿠로 에반게리온 스토어 도쿄-01을 시작으로 전국 각지에서 개최됐으며, 약 40개 브랜드의 티셔츠와 500종이 넘는 상품이 모였다.",
+      "EVA T PARTY 2016 abrió en Evangelion Store Tokyo-01 de Ikebukuro del 29 de abril al 31 de mayo de 2016 y luego recorrió el país, reuniendo camisetas de unas 40 marcas y más de 500 productos.",
+      "EVA T PARTY 2016 a ouvert à l'Evangelion Store Tokyo-01 d'Ikebukuro du 29 avril au 31 mai 2016, puis en tournée nationale, réunissant des T-shirts d'environ 40 marques et plus de 500 produits."
+    ],
+    "full": [
+      "<h4>概要</h4><p>每年慣例的盛夏活動「EVA T PARTY」2016 年亦在全國各地舉行，於 2016 年 4 月 8 日（星期五）公布。由官方商店 EVANGELION STORE 策劃的 T 恤販售活動「EVA T PARTY 2016」先在東京池袋 EVANGELION STORE TOKYO-01 揭幕，由黃金週起在今夏全國各地舉行。介紹今年活動的真嗣、綾波麗、明日香、真希波、渚薰插圖為特別新繪。會場集合精選約 40 個品牌的各式 T 恤，包括以福音戰士字體印象配上醒目詞語的 T 恤、TOKYO-01 店舖原創的各角色印象設計 T 恤等新作陸續登場，另販售逾 500 種福音戰士商品。</p><h4>詳情</h4><p>池袋站「EVA T PARTY 2016 in IKEBUKURO」舉行期間為 2016 年 4 月 29 日（星期五、公眾假期）至 5 月 31 日（星期二），地點 EVANGELION STORE TOKYO-01（東京都豐島區東池袋 1-50-35 池袋 P'PARCO 2 樓），營業時間 11:00 至 21:00。EVA STORE 原創 EVA 字體系列 T 恤 4 月 29 日店頭發售，各 2,500 日圓起（公布原文作「各2500円＋」，稅項標示不完整）；TOKYO-01 原創 EvaColle T 恤由 4 月 29 日起於會期中每週輪替陸續發售，各未稅 3,500 日圓。購買特典：期間在 EVANGELION STORE TOKYO-01 每買一件 T 恤，隨機贈送「EVA T PARTY 原創明信片（全 5 種）」一張。公布所附 EVA STORE 活動頁連結於 2026 年 12 月 30 日查閱時已失效（404）。</p>",
+      "<h4>概要</h4><p>每年慣例的盛夏活動「EVA T PARTY」2016 年亦在全國各地舉行，於 2016 年 4 月 8 日（星期五）公布。由官方商店 EVANGELION STORE 策劃的 T 恤販售活動「EVA T PARTY 2016」先在東京池袋 EVANGELION STORE TOKYO-01 揭幕，由黃金週起在今夏全國各地舉行。介紹今年活動的真嗣、綾波麗、明日香、真希波、渚薰插圖為特別新繪。會場集合精選約 40 個品牌的各式 T 恤，包括以福音戰士字體印象配上醒目詞語的 T 恤、TOKYO-01 店舖原創的各角色印象設計 T 恤等新作陸續登場，另販售逾 500 種福音戰士商品。</p><h4>詳情</h4><p>池袋站「EVA T PARTY 2016 in IKEBUKURO」舉行期間為 2016 年 4 月 29 日（星期五、公眾假期）至 5 月 31 日（星期二），地點 EVANGELION STORE TOKYO-01（東京都豐島區東池袋 1-50-35 池袋 P'PARCO 2 樓），營業時間 11:00 至 21:00。EVA STORE 原創 EVA 字體系列 T 恤 4 月 29 日店頭發售，各 2,500 日圓起（公布原文作「各2500円＋」，稅項標示不完整）；TOKYO-01 原創 EvaColle T 恤由 4 月 29 日起於會期中每週輪替陸續發售，各未稅 3,500 日圓。購買特典：期間在 EVANGELION STORE TOKYO-01 每買一件 T 恤，隨機贈送「EVA T PARTY 原創明信片（全 5 種）」一張。公布所附 EVA STORE 活動頁連結於 2026 年 12 月 30 日查閱時已失效（404）。</p>",
+      "<h4>概要</h4><p>每年惯例的盛夏活动“EVA T PARTY”2016 年亦在全国各地举行，于 2016 年 4 月 8 日（星期五）公布。由官方商店 EVANGELION STORE 策划的 T 恤贩售活动“EVA T PARTY 2016”先在东京池袋 EVANGELION STORE TOKYO-01 揭幕，由黄金周起在今夏全国各地举行。介绍今年活动的真嗣、绫波丽、明日香、真希波、渚薰插图为特别新绘。会场集合精选约 40 个品牌的各式 T 恤，包括以福音战士字体印象配上醒目词语的 T 恤、TOKYO-01 店舖原创的各角色印象设计 T 恤等新作陆续登场，另贩售逾 500 种福音战士商品。</p><h4>详情</h4><p>池袋站“EVA T PARTY 2016 in IKEBUKURO”举行期间为 2016 年 4 月 29 日（星期五、公众假期）至 5 月 31 日（星期二），地点 EVANGELION STORE TOKYO-01（东京都丰岛区东池袋 1-50-35 池袋 P'PARCO 2 楼），营业时间 11:00 至 21:00。EVA STORE 原创 EVA 字体系列 T 恤 4 月 29 日店头发售，各 2,500 日圆起（公布原文作“各2500円＋”，税项标示不完整）；TOKYO-01 原创 EvaColle T 恤由 4 月 29 日起于会期中每周轮替陆续发售，各未税 3,500 日圆。购买特典：期间在 EVANGELION STORE TOKYO-01 每买一件 T 恤，随机赠送“EVA T PARTY 原创明信片（全 5 种）”一张。公布所附 EVA STORE 活动页连结于 2026 年 12 月 30 日查阅时已失效（404）。</p>",
+      "<h4>Overview</h4><p>The annual midsummer event EVA T PARTY was held nationwide again in 2016, announced on Friday 8 April 2016. EVA T PARTY 2016, the T-shirt sales event produced by the official Evangelion Store, opened first at Evangelion Store Tokyo-01 in Ikebukuro, Tokyo, and toured nationwide that summer from Golden Week. The Shinji, Rei, Asuka, Mari and Kaworu illustrations introducing the year's event were specially newly drawn. The venue gathered varied T-shirts from about 40 selected brands, with new items in succession including T-shirts bearing striking words in an Evangelion font style and Tokyo-01 store-original character-image designs, plus over 500 kinds of Evangelion goods on sale.</p><h4>Details</h4><p>The Ikebukuro leg, EVA T PARTY 2016 in IKEBUKURO, ran from Friday 29 April (public holiday) to Tuesday 31 May 2016 at Evangelion Store Tokyo-01 (Ikebukuro P'PARCO 2F, 1-50-35 Higashi-Ikebukuro, Toshima, Tokyo), open 11:00–21:00. Eva Store original EVA Font Series T-shirts went on sale in store on 29 April at ¥2,500 each and up (the announcement read '¥2,500+' with incomplete tax notation); Tokyo-01 original EvaColle T-shirts were released weekly in rotation during the run from 29 April at ¥3,500 each before tax. Purchase bonus: during the period, each T-shirt bought at Evangelion Store Tokyo-01 earned one random EVA T PARTY original postcard of five designs. The linked Eva Store event page returned 404 when checked on 30 December 2026.</p>",
+      "<h4>概要</h4><p>毎年恒例の盛夏イベント「EVA T PARTY」が2016年も全国各地で開催されることが、2016年4月8日（金）に発表された。公式ストア「EVANGELION STORE」がプロデュースするTシャツ販売イベント「EVA T PARTY 2016」は、まず東京池袋のEVANGELION STORE TOKYO-01を皮切りに、ゴールデンウィークからこの夏全国各地で開催された。今年のEVA T PARTYを紹介するシンジ・レイ・アスカ・マリ・カヲルのイラストは特別描きおろしだった。会場にはセレクトされた40に及ぶブランドから多彩なTシャツが集合し、エヴァンゲリオンのフォントイメージで印象的なワードをあしらったTシャツやTOKYO-01店舗オリジナルの各キャライメージをデザインしたTシャツなど新作も続々登場、他にも500種類を超えるエヴァグッズが販売された。</p><h4>詳細</h4><p>「EVA T PARTY 2016 in IKEBUKURO」の開催期間は2016年4月29日（金・祝）から5月31日（火）まで、開催場所はEVANGELION STORE TOKYO-01（東京都豊島区東池袋1-50-35 池袋P’PARCO 2階）、営業時間は11:00から21:00までだった。EVA STOREオリジナルEVAフォントシリーズTシャツは4月29日に店頭発売され各2,500円＋（発表原文の税表記は不完全）、TOKYO-01オリジナルエヴァコレTシャツは4月29日より会期中週替わりで順次発売され各3,500円＋税だった。購入特典として、期間中EVANGELION STORE TOKYO-01でTシャツを1点購入ごとに「EVA T PARTY オリジナルポストカード（全5種）」がランダムで1枚プレゼントされた。リンクされていたEVA STOREイベントページは2026年12月30日確認時に404だった。</p>",
+      "<h4>개요</h4><p>매년 열리는 한여름 행사 'EVA T PARTY'가 2016년에도 전국 각지에서 개최된다고 2016년 4월 8일(금)에 발표됐다. 공식 스토어 에반게리온 스토어가 프로듀스하는 티셔츠 판매 행사 'EVA T PARTY 2016'은 먼저 도쿄 이케부쿠로 에반게리온 스토어 도쿄-01을 시작으로 골든위크부터 그해 여름 전국 각지에서 열렸다. 올해 EVA T PARTY를 소개하는 신지·레이·아스카·마리·카오루 일러스트는 특별히 새로 그려졌다. 회장에는 엄선된 약 40개 브랜드의 다양한 티셔츠가 모였고, 에반게리온 폰트 이미지로 인상적인 단어를 넣은 티셔츠와 도쿄-01 점포 오리지널 캐릭터 이미지 디자인 티셔츠 등 신작이 잇따라 등장했으며, 그 밖에도 500종이 넘는 에바 상품이 판매됐다.</p><h4>상세</h4><p>'EVA T PARTY 2016 in IKEBUKURO' 개최 기간은 2016년 4월 29일(금·공휴일)부터 5월 31일(화)까지, 개최 장소는 에반게리온 스토어 도쿄-01(도쿄도 도시마구 히가시이케부쿠로 1-50-35 이케부쿠로 P'PARCO 2층), 영업시간은 11:00부터 21:00까지였다. 에바 스토어 오리지널 EVA 폰트 시리즈 티셔츠는 4월 29일 점포 발매로 각 2,500엔+(발표 원문의 세금 표기는 불완전), 도쿄-01 오리지널 에바콜레 티셔츠는 4월 29일부터 회기 중 주마다 교체하며 순차 발매로 각 세전 3,500엔이었다. 구매 특전으로 기간 중 에반게리온 스토어 도쿄-01에서 티셔츠 1점 구매마다 'EVA T PARTY 오리지널 엽서(전 5종)'가 무작위로 1장 증정됐다. 링크된 에바 스토어 행사 페이지는 2026년 12월 30일 확인 시 404였다.</p>",
+      "<h4>Resumen</h4><p>El evento anual de pleno verano EVA T PARTY se celebró de nuevo en todo el país en 2016, anunciado el viernes 8 de abril de 2016. EVA T PARTY 2016, el evento de venta de camisetas producido por la tienda oficial Evangelion Store, abrió primero en Evangelion Store Tokyo-01 de Ikebukuro, Tokio, y recorrió el país ese verano desde la Golden Week. Las ilustraciones de Shinji, Rei, Asuka, Mari y Kaworu que presentaban el evento del año eran especialmente nuevas. El recinto reunía camisetas variadas de unas 40 marcas seleccionadas, con novedades sucesivas como camisetas con palabras llamativas en estilo tipográfico Evangelion y diseños originales de la tienda Tokyo-01 con imagen de personajes, además de más de 500 tipos de productos Evangelion a la venta.</p><h4>Detalles</h4><p>La etapa de Ikebukuro, EVA T PARTY 2016 in IKEBUKURO, duró del viernes 29 de abril (festivo) al martes 31 de mayo de 2016 en Evangelion Store Tokyo-01 (Ikebukuro P'PARCO 2F, 1-50-35 Higashi-Ikebukuro, Toshima, Tokio), abierta de 11:00 a 21:00. Las camisetas originales EVA Font Series de Eva Store salieron en tienda el 29 de abril a 2.500 yenes cada una en adelante (el anuncio decía «2.500 yenes+» con notación fiscal incompleta); las camisetas originales EvaColle de Tokyo-01 se lanzaron semanalmente por turnos durante el periodo desde el 29 de abril a 3.500 yenes cada una sin impuestos. Extra de compra: durante el periodo, cada camiseta comprada en Evangelion Store Tokyo-01 daba una postal original EVA T PARTY al azar de cinco diseños. La página del evento de Eva Store enlazada devolvía 404 al comprobarse el 30 de diciembre de 2026.</p>",
+      "<h4>Aperçu</h4><p>L'événement annuel de plein été EVA T PARTY s'est tenu de nouveau dans tout le pays en 2016, annoncé le vendredi 8 avril 2016. EVA T PARTY 2016, événement de vente de T-shirts produit par la boutique officielle Evangelion Store, a ouvert d'abord à l'Evangelion Store Tokyo-01 d'Ikebukuro, Tokyo, puis en tournée nationale cet été-là dès la Golden Week. Les illustrations de Shinji, Rei, Asuka, Mari et Kaworu présentant l'événement de l'année étaient spécialement nouvellement dessinées. Le lieu réunissait des T-shirts variés d'environ 40 marques sélectionnées, avec des nouveautés successives comme des T-shirts portant des mots frappants en style typographique Evangelion et des designs originaux de la boutique Tokyo-01 à l'image des personnages, plus plus de 500 sortes de produits Evangelion en vente.</p><h4>Détails</h4><p>L'étape d'Ikebukuro, EVA T PARTY 2016 in IKEBUKURO, a duré du vendredi 29 avril (jour férié) au mardi 31 mai 2016 à l'Evangelion Store Tokyo-01 (Ikebukuro P'PARCO 2F, 1-50-35 Higashi-Ikebukuro, Toshima, Tokyo), ouverte de 11h00 à 21h00. Les T-shirts originaux EVA Font Series d'Eva Store sont sortis en boutique le 29 avril à 2 500 yens pièce et plus (l'annonce indiquait « 2 500 yens+ » avec notation fiscale incomplète) ; les T-shirts originaux EvaColle de Tokyo-01 sont sortis chaque semaine à tour de rôle pendant la période dès le 29 avril à 3 500 yens pièce HT. Bonus d'achat : pendant la période, chaque T-shirt acheté à l'Evangelion Store Tokyo-01 donnait une carte postale originale EVA T PARTY au hasard parmi cinq designs. La page événement Eva Store liée renvoyait 404 lors de la vérification du 30 décembre 2026.</p>"
+    ],
+    "d": [
+      "EVA T PARTY 2016 由 2016 年 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其後在全國各地舉行，集合約 40 個品牌 T 恤與逾 500 種商品。",
+      "EVA T PARTY 2016 由 2016 年 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其後在全國各地舉行，集合約 40 個品牌 T 恤與逾 500 種商品。",
+      "EVA T PARTY 2016 由 2016 年 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其后在全国各地举行，集合约 40 个品牌 T 恤与逾 500 种商品。",
+      "EVA T PARTY 2016 opened at Ikebukuro's Evangelion Store Tokyo-01 from 29 April to 31 May 2016, then toured nationwide, gathering T-shirts from about 40 brands and over 500 goods.",
+      "EVA T PARTY 2016は2016年4月29日から5月31日まで池袋EVANGELION STORE TOKYO-01を皮切りに全国各地で開催され、約40ブランドのTシャツと500種類を超えるグッズが集合した。",
+      "EVA T PARTY 2016은 2016년 4월 29일부터 5월 31일까지 이케부쿠로 에반게리온 스토어 도쿄-01을 시작으로 전국 각지에서 개최됐으며, 약 40개 브랜드의 티셔츠와 500종이 넘는 상품이 모였다.",
+      "EVA T PARTY 2016 abrió en Evangelion Store Tokyo-01 de Ikebukuro del 29 de abril al 31 de mayo de 2016 y luego recorrió el país, reuniendo camisetas de unas 40 marcas y más de 500 productos.",
+      "EVA T PARTY 2016 a ouvert à l'Evangelion Store Tokyo-01 d'Ikebukuro du 29 avril au 31 mai 2016, puis en tournée nationale, réunissant des T-shirts d'environ 40 marques et plus de 500 produits."
+    ],
+    "p1": [
+      "池袋站：2016 年 4 月 29 日至 5 月 31 日，EVANGELION STORE TOKYO-01",
+      "池袋站：2016 年 4 月 29 日至 5 月 31 日，EVANGELION STORE TOKYO-01",
+      "池袋站：2016 年 4 月 29 日至 5 月 31 日，EVANGELION STORE TOKYO-01",
+      "Ikebukuro leg: 29 April–31 May 2016, Evangelion Store Tokyo-01",
+      "池袋開催：2016年4月29日〜5月31日、EVANGELION STORE TOKYO-01",
+      "이케부쿠로 개최: 2016년 4월 29일~5월 31일, 에반게리온 스토어 도쿄-01",
+      "Etapa Ikebukuro: 29 de abril–31 de mayo de 2016, Evangelion Store Tokyo-01",
+      "Étape Ikebukuro : 29 avril–31 mai 2016, Evangelion Store Tokyo-01"
+    ],
+    "gal1": [
+      "綾波麗與 EVA T PARTY 2016 標誌",
+      "綾波麗與 EVA T PARTY 2016 標誌",
+      "绫波丽与 EVA T PARTY 2016 标志",
+      "Rei Ayanami with the EVA T PARTY 2016 logo",
+      "綾波レイとEVA T PARTY 2016ロゴ",
+      "아야나미 레이와 EVA T PARTY 2016 로고",
+      "Rei Ayanami con el logotipo de EVA T PARTY 2016",
+      "Rei Ayanami avec le logo EVA T PARTY 2016"
+    ],
+    "gal2": [
+      "薰、明日香、真嗣、麗、真希波穿 T 恤的新繪插圖",
+      "薰、明日香、真嗣、麗、真希波穿 T 恤的新繪插圖",
+      "薰、明日香、真嗣、丽、真希波穿 T 恤的新绘插图",
+      "New illustration of Kaworu, Asuka, Shinji, Rei and Mari wearing T-shirts",
+      "Tシャツを着たカヲル・アスカ・シンジ・レイ・マリの描きおろしイラスト",
+      "티셔츠를 입은 카오루·아스카·신지·레이·마리의 신규 일러스트",
+      "Ilustración nueva de Kaworu, Asuka, Shinji, Rei y Mari con camisetas",
+      "Nouvelle illustration de Kaworu, Asuka, Shinji, Rei et Mari en T-shirts"
+    ],
+    "gal3": [
+      "EVA 字體系列 T 恤四款黑白設計",
+      "EVA 字體系列 T 恤四款黑白設計",
+      "EVA 字体系列 T 恤四款黑白设计",
+      "EVA Font Series T-shirts, four black-and-white designs",
+      "EVAフォントシリーズTシャツの白黒4デザイン",
+      "EVA 폰트 시리즈 티셔츠 흑백 네 가지 디자인",
+      "Camisetas EVA Font Series, cuatro diseños en blanco y negro",
+      "T-shirts EVA Font Series, quatre designs noir et blanc"
+    ],
+    "gal4": [
+      "TOKYO-01 原創 EvaColle T 恤五色",
+      "TOKYO-01 原創 EvaColle T 恤五色",
+      "TOKYO-01 原创 EvaColle T 恤五色",
+      "Tokyo-01 original EvaColle T-shirts in five colours",
+      "TOKYO-01オリジナルエヴァコレTシャツ5色",
+      "도쿄-01 오리지널 에바콜레 티셔츠 다섯 가지 색상",
+      "Camisetas originales EvaColle de Tokyo-01 en cinco colores",
+      "T-shirts originaux EvaColle de Tokyo-01 en cinq couleurs"
+    ],
+    "alt": [
+      "EVA T PARTY 2016 主視覺，五位角色與 T 恤陣容",
+      "EVA T PARTY 2016 主視覺，五位角色與 T 恤陣容",
+      "EVA T PARTY 2016 主视觉，五位角色与 T 恤阵容",
+      "EVA T PARTY 2016 key visual with five characters and T-shirt line-up",
+      "EVA T PARTY 2016キービジュアル、5キャラクターとTシャツラインナップ",
+      "EVA T PARTY 2016 메인 비주얼, 다섯 캐릭터와 티셔츠 라인업",
+      "Visual principal de EVA T PARTY 2016 con cinco personajes y camisetas",
+      "Visuel principal EVA T PARTY 2016 avec cinq personnages et T-shirts"
+    ]
+  },
+  "related": [
+    "collab:f141"
   ],
-  "full": [
-   "<h4>概要</h4><p>EVA T PARTY 2016 由 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其後在全國各地舉行。</p><h4>詳情</h4><p>會場集合約 40 個品牌的 T 恤與逾 500 種商品；真嗣、麗、明日香、真希波、薰插圖為特別新繪。期間每買一件 T 恤，隨機贈送全 5 種原創明信片一張。</p>",
-   "<h4>概要</h4><p>EVA T PARTY 2016 由 4 月 29 日至 5 月 31 日喺池袋 EVANGELION STORE TOKYO-01 揭幕，其後喺全國各地舉行。</p><h4>詳情</h4><p>會場集合約 40 個品牌嘅 T 恤同逾 500 種商品；真嗣、麗、明日香、真希波、薰插圖為特別新繪。期間每買一件 T 恤，隨機贈送全 5 種原創明信片一張。</p>",
-   "<h4>概要</h4><p>EVA T PARTY 2016 由 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其后在全国各地举行。</p><h4>详情</h4><p>会场集合约 40 个品牌的 T 恤与逾 500 种商品；真嗣、丽、明日香、真希波、薰插图为特别新绘。期间每买一件 T 恤，随机赠送全 5 种原创明信片一张。</p>",
-   "<h4>Overview</h4><p>EVA T PARTY 2016 opened at Ikebukuro's Evangelion Store Tokyo-01 from 29 April to 31 May, then toured nationwide.</p><h4>Details</h4><p>Around 40 brands' T-shirts and over 500 goods gathered, with newly drawn Shinji, Rei, Asuka, Mari and Kaworu art; each T-shirt bought earned one random postcard of five.</p>",
-   "<h4>概要</h4><p>EVA T PARTY 2016は4月29日から5月31日まで池袋EVANGELION STORE TOKYO-01を皮切りに、全国各地で開催。</p><h4>詳細</h4><p>40ブランドのTシャツと500種類超のグッズが集合。シンジ・レイ・アスカ・マリ・カヲルのイラストは特別描きおろし。Tシャツ1点ごとにオリジナルポストカード全5種からランダムで1枚プレゼント。</p>",
-   "<h4>개요</h4><p>EVA T PARTY 2016은 4월 29일부터 5월 31일까지 이케부쿠로 에반게리온 스토어 도쿄-01을 시작으로 전국 각지에서 개최된다.</p><h4>상세</h4><p>40개 브랜드 티셔츠와 500종 이상의 굿즈가 집합. 신지·레이·아스카·마리·카오루 일러스트는 특별 신규 작화. 티셔츠 1점마다 오리지널 엽서 전 5종 중 랜덤 1장 증정.</p>",
-   "<h4>Resumen</h4><p>EVA T PARTY 2016 abrió en Evangelion Store Tokyo-01 de Ikebukuro del 29 de abril al 31 de mayo y luego recorrió el país.</p><h4>Detalles</h4><p>Unas 40 marcas de camisetas y más de 500 productos, con ilustraciones nuevas de Shinji, Rei, Asuka, Mari y Kaworu; cada camiseta regalaba una postal aleatoria de cinco.</p>",
-   "<h4>Aperçu</h4><p>EVA T PARTY 2016 a ouvert à l'Evangelion Store Tokyo-01 d'Ikebukuro du 29 avril au 31 mai, puis en tournée nationale.</p><h4>Détails</h4><p>Environ 40 marques de t-shirts et plus de 500 produits, illustrations inédites de Shinji, Rei, Asuka, Mari et Kaworu; un t-shirt acheté offrait une carte postale aléatoire parmi cinq.</p>"
+  "images": [
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0aca2460afcee27ef1149921b6a5178c.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6c2742d618b43cc71964b838e37ec29e.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f797a7fe277ef5584c8083b27d2704db.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://iruel.cdn.huanxiang.io/eva/v1/1600/img-af3ff377d73130fc66c9518775816b8c.webp",
+      "altKey": "gal4"
+    }
   ],
-  "d": [
-   "EVA T PARTY 2016 由 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其後在全國各地舉行。",
-   "EVA T PARTY 2016 由 4 月 29 日至 5 月 31 日喺池袋 EVANGELION STORE TOKYO-01 揭幕，其後喺全國各地舉行。",
-   "EVA T PARTY 2016 由 4 月 29 日至 5 月 31 日在池袋 EVANGELION STORE TOKYO-01 揭幕，其后在全国各地举行。",
-   "EVA T PARTY 2016 opened at Ikebukuro's Evangelion Store Tokyo-01 from 29 April to 31 May, then toured nationwide.",
-   "EVA T PARTY 2016は4月29日から5月31日まで池袋EVANGELION STORE TOKYO-01を皮切りに、全国各地で開催。",
-   "EVA T PARTY 2016은 4월 29일부터 5월 31일까지 이케부쿠로 에반게리온 스토어 도쿄-01을 시작으로 전국 각지에서 개최된다.",
-   "EVA T PARTY 2016 abrió en Evangelion Store Tokyo-01 de Ikebukuro del 29 de abril al 31 de mayo y luego recorrió el país.",
-   "EVA T PARTY 2016 a ouvert à l'Evangelion Store Tokyo-01 d'Ikebukuro du 29 avril au 31 mai, puis en tournée nationale."
-  ],
-  "p1": [
-   "日期／期間：2016-04-08",
-   "日期／期間：2016-04-08",
-   "日期／期间：2016-04-08",
-   "Date / Period: 2016-04-08",
-   "日付・期間：2016-04-08",
-   "날짜·기간：2016-04-08",
-   "Fecha / periodo: 2016-04-08",
-   "Date / période: 2016-04-08"
-  ]
- }
+  "coverage": {
+    "sourceImages": 5,
+    "detailsChecked": true,
+    "imagesOmitted": "Sidebar related-article thumbnails (300x164) excluded; five body/header images depicting this event kept."
+  },
+  "updatedAt": "2026-12-30"
 }

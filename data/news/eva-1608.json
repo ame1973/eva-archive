@@ -1,83 +1,147 @@
 {
- "id": "eva-1608",
- "publishedAt": "2016-05-02",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/1608",
-   "label": "EVA INFO JP",
-   "publishedAt": "2016-05-02"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "福音戰士展：餘下 1 星期（至 5 月 8 日）！！ Evangelion Exhibition Okinawa: one week left (until 8 May)! エヴァンゲリオン展【沖縄会場】：残り１週間（5/8まで）！！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/1608",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2016 年 5 月 2 日",
-   "2016 年 5 月 2 日",
-   "2016 年 5 月 2 日",
-   "2 May 2016",
-   "2016年5月2日",
-   "2016년 5월 2일",
-   "2 may 2016",
-   "2 mai 2016"
+  "id": "eva-1608",
+  "publishedAt": "2016-05-02",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2016-03-25",
+    "end": "2016-05-08"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/1608",
+      "label": "EVA INFO JP",
+      "publishedAt": "2016-05-02"
+    }
   ],
-  "t": [
-   "福音戰士展：餘下 1 星期（至 5 月 8 日）！！",
-   "福音戰士展：餘下 1 星期（至 5 月 8 日）！！",
-   "福音战士展：余下 1 星期（至 5 月 8 日）！！",
-   "Evangelion Exhibition Okinawa: one week left (until 8 May)!",
-   "エヴァンゲリオン展【沖縄会場】：残り１週間（5/8まで）！！",
-   "에반게리온전: 남은 1주일(5월 8일까지)!!",
-   "Exposición Evangelion en Okinawa: última semana (hasta el 8 de mayo)",
-   "Exposition Evangelion d'Okinawa: dernière semaine (jusqu'au 8 mai)"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "福音戰士展沖繩會場在沖繩縣立博物館・美術館舉行至 5 月 8 日，只餘一星期。",
-   "福音戰士展沖繩會場喺沖繩縣立博物館・美術館舉行至 5 月 8 日，只餘一星期。",
-   "福音战士展冲绳会场在冲绳县立博物馆・美术馆举行至 5 月 8 日，只余一星期。",
-   "The Evangelion Exhibition Okinawa venue at Okinawa Prefectural Museum & Art Museum had one week left, until 8 May.",
-   "エヴァンゲリオン展沖縄会場は沖縄県立博物館・美術館で5月8日まで、残り1週間。",
-   "에반게리온전 오키나와 회장은 오키나와 현립 박물관·미술관에서 5월 8일까지, 남은 1주일.",
-   "La exposición Evangelion en el Museo Prefectural de Okinawa entraba en su última semana, hasta el 8 de mayo.",
-   "L'exposition Evangelion au musée préfectoral d'Okinawa entrait dans sa dernière semaine, jusqu'au 8 mai."
+  "search": "福音戰士展 エヴァンゲリオン展 沖繩 沖縄 沖縄県立博物館・美術館 黃金週 ゴールデンウィーク 2016 |cat.news",
+  "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f832013a60b0887f841840db1b61d553.webp",
+  "link": "https://www.eva-info.jp/1608",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2016 年 5 月 2 日",
+      "2016 年 5 月 2 日",
+      "2016 年 5 月 2 日",
+      "2 May 2016",
+      "2016年5月2日",
+      "2016년 5월 2일",
+      "2 may 2016",
+      "2 mai 2016"
+    ],
+    "t": [
+      "福音戰士展沖繩會場餘下 1 星期（2016 年 3 月 25 日–5 月 8 日，沖繩縣立博物館・美術館）",
+      "福音戰士展沖繩會場餘下 1 星期（2016 年 3 月 25 日–5 月 8 日，沖繩縣立博物館・美術館）",
+      "福音战士展冲绳会场余下 1 星期（2016 年 3 月 25 日–5 月 8 日，冲绳县立博物馆・美术馆）",
+      "Evangelion Exhibition Okinawa final week (25 March-8 May 2016, Okinawa Prefectural Museum and Art Museum)",
+      "エヴァンゲリオン展【沖縄会場】残り1週間（2016年3月25日〜5月8日、沖縄県立博物館・美術館）",
+      "에반게리온전 오키나와 회장 마지막 1주(2016년 3월 25일-5월 8일, 오키나와현립박물관·미술관)",
+      "Última semana de la Exposición Evangelion en Okinawa (25 mar-8 may 2016, Museo Prefectural de Okinawa)",
+      "Dernière semaine de l'Exposition Evangelion à Okinawa (25 mars-8 mai 2016, Musée préfectoral d'Okinawa)"
+    ],
+    "short": [
+      "福音戰士展沖繩會場 2016 年 3 月 25 日至 5 月 8 日在沖繩縣立博物館・美術館舉行，9:00–18:00（閉館前 30 分鐘停止入場），指定日延長至 20:00。",
+      "福音戰士展沖繩會場 2016 年 3 月 25 日至 5 月 8 日在沖繩縣立博物館・美術館舉行，9:00–18:00（閉館前 30 分鐘停止入場），指定日延長至 20:00。",
+      "福音战士展冲绳会场 2016 年 3 月 25 日至 5 月 8 日在冲绳县立博物馆・美术馆举行，9:00–18:00（闭馆前 30 分钟停止入场），指定日延长至 20:00。",
+      "Evangelion Exhibition Okinawa ran 25 March-8 May 2016 at Okinawa Prefectural Museum and Art Museum, 9:00-18:00 (last entry 30 minutes before closing), extended to 20:00 on specified days.",
+      "エヴァンゲリオン展【沖縄会場】は2016年3月25日〜5月8日に沖縄県立博物館・美術館で開催、9:00〜18:00（入場は閉場30分前まで）、指定日は20:00まで。",
+      "에반게리온전 오키나와 회장은 2016년 3월 25일-5월 8일 오키나와현립박물관·미술관에서 개최, 9:00-18:00(입장은 폐관 30분 전까지), 지정일은 20:00까지.",
+      "La Exposición Evangelion en Okinawa se celebró del 25 mar al 8 may 2016 en el Museo Prefectural de Okinawa, 9:00-18:00 (última entrada 30 minutos antes), hasta las 20:00 en días señalados.",
+      "L'Exposition Evangelion à Okinawa s'est tenue du 25 mars au 8 mai 2016 au Musée préfectoral d'Okinawa, 9 h-18 h (dernière entrée 30 minutes avant), jusqu'à 20 h certains jours."
+    ],
+    "full": [
+      "<h4>概要</h4><p>EVA INFO 於 2016 年 5 月 2 日（星期一）公布，自 2016 年 3 月 25 日（星期五）起舉行的「福音戰士展【沖繩會場】」（エヴァンゲリオン展【沖縄会場】）會期只餘 1 星期，至 5 月 8 日（星期日）結束，屬黃金週期間。會場為沖繩縣立博物館・美術館。</p><h4>詳情</h4><p>開放時間 9:00–18:00，入場至閉館前 30 分鐘為止；2016 年 4 月 29 日（星期五、公眾假期）、4 月 30 日（星期六）及 5 月 7 日（星期六）延長至 20:00。原文未列票價、休館日與交通，未確認。會場照片顯示售票／接待處與展覽商店（T 恤、毛巾、徽章等商品陳列）。</p><h4>相關資訊</h4><p>朝日新聞展覽概要頁 asahi.com 於 2026 年 12 月 30 日查閱時回傳 403，票價等細節未能以該頁核實。</p>",
+      "<h4>概要</h4><p>EVA INFO 於 2016 年 5 月 2 日（星期一）公布，自 2016 年 3 月 25 日（星期五）起舉行的「福音戰士展【沖繩會場】」（エヴァンゲリオン展【沖縄会場】）會期只餘 1 星期，至 5 月 8 日（星期日）結束，屬黃金週期間。會場為沖繩縣立博物館・美術館。</p><h4>詳情</h4><p>開放時間 9:00–18:00，入場至閉館前 30 分鐘為止；2016 年 4 月 29 日（星期五、公眾假期）、4 月 30 日（星期六）及 5 月 7 日（星期六）延長至 20:00。原文未列票價、休館日與交通，未確認。會場照片顯示售票／接待處與展覽商店（T 恤、毛巾、徽章等商品陳列）。</p><h4>相關資訊</h4><p>朝日新聞展覽概要頁 asahi.com 於 2026 年 12 月 30 日查閱時回傳 403，票價等細節未能以該頁核實。</p>",
+      "<h4>概要</h4><p>EVA INFO 于 2016 年 5 月 2 日（星期一）公布，自 2016 年 3 月 25 日（星期五）起举行的“福音战士展【冲绳会场】”（エヴァンゲリオン展【冲縄会场】）会期只余 1 星期，至 5 月 8 日（星期日）结束，属黄金周期间。会场为冲绳县立博物馆・美术馆。</p><h4>详情</h4><p>开放时间 9:00–18:00，入场至闭馆前 30 分钟为止；2016 年 4 月 29 日（星期五、公众假期）、4 月 30 日（星期六）及 5 月 7 日（星期六）延长至 20:00。原文未列票价、休馆日与交通，未确认。会场照片显示售票／接待处与展览商店（T 恤、毛巾、徽章等商品陈列）。</p><h4>相关资讯</h4><p>朝日新闻展览概要页 asahi.com 于 2026 年 12 月 30 日查阅时回传 403，票价等细节未能以该页核实。</p>",
+      "<h4>Overview</h4><p>EVA INFO announced on Monday 2 May 2016 that the Evangelion Exhibition Okinawa venue, running since Friday 25 March 2016, had one week left, ending Sunday 8 May during Golden Week. Venue: Okinawa Prefectural Museum and Art Museum.</p><h4>Details</h4><p>Hours 9:00-18:00, entry until 30 minutes before closing; extended to 20:00 on Friday 29 April 2016 (public holiday), Saturday 30 April and Saturday 7 May. Ticket prices, closed days and access were not stated and are unconfirmed. Venue photos show the ticket/reception area and exhibition shop with T-shirts, towels, badges and other goods.</p><h4>Related information</h4><p>The Asahi exhibition outline page at asahi.com returned 403 when checked on 30 December 2026; ticket details could not be verified there.</p>",
+      "<h4>概要</h4><p>EVA INFOが2016年5月2日（月）に発表。2016年3月25日（金）から開催中の『エヴァンゲリオン展【沖縄会場】』が会期終了まで残り1週間となり、5月8日（日）まで、ゴールデンウィーク期間だった。会場は沖縄県立博物館・美術館。</p><h4>詳細</h4><p>開場9:00〜18:00、入場は閉場の30分前まで。2016年4月29日（金・祝）、4月30日（土）、5月7日（土）は20:00まで延長された。料金・休館日・交通は未掲載で未確認。会場写真には受付と、Tシャツ・タオル・バッジ等の商品が並ぶショップが写っている。</p><h4>関連情報</h4><p>朝日新聞の概要ページ（asahi.com）は2026年12月30日確認時403で、料金等を確認できなかった。</p>",
+      "<h4>개요</h4><p>EVA INFO는 2016년 5월 2일(월) 2016년 3월 25일(금)부터 열린 '에반게리온전【오키나와 회장】'이 종료까지 1주 남았고 5월 8일(일)까지, 골든위크 기간이라고 발표했다. 장소는 오키나와현립박물관·미술관.</p><h4>상세</h4><p>개장 9:00-18:00, 입장은 폐관 30분 전까지. 2016년 4월 29일(금·공휴일), 4월 30일(토), 5월 7일(토)는 20:00까지 연장됐다. 요금·휴관일·교통은 미게재로 미확인. 회장 사진에는 접수처와 티셔츠·타월·배지 등 상품이 진열된 숍이 보인다.</p><h4>관련 정보</h4><p>아사히신문 개요 페이지(asahi.com)는 2026년 12월 30일 확인 시 403으로 요금 등을 확인할 수 없었다.</p>",
+      "<h4>Resumen</h4><p>EVA INFO anunció el lunes 2 de mayo de 2016 que la Exposición Evangelion en Okinawa, desde el viernes 25 de marzo de 2016, entraba en su última semana hasta el domingo 8 de mayo, en Golden Week. Lugar: Museo Prefectural de Okinawa.</p><h4>Detalles</h4><p>Horario 9:00-18:00, entrada hasta 30 minutos antes del cierre; hasta las 20:00 el viernes 29 de abril de 2016 (festivo), sábado 30 de abril y sábado 7 de mayo. Precios, días de cierre y acceso no constaban y no están confirmados. Las fotos muestran recepción y tienda con camisetas, toallas, insignias y otros productos.</p><h4>Información relacionada</h4><p>La página de Asahi en asahi.com devolvió 403 el 30 de diciembre de 2026; no se pudieron verificar precios allí.</p>",
+      "<h4>Aperçu</h4><p>EVA INFO a annoncé le lundi 2 mai 2016 que l'Exposition Evangelion à Okinawa, depuis le vendredi 25 mars 2016, entrait dans sa dernière semaine jusqu'au dimanche 8 mai, pendant la Golden Week. Lieu : Musée préfectoral d'Okinawa.</p><h4>Détails</h4><p>Horaires 9 h-18 h, entrée jusqu'à 30 minutes avant la fermeture ; jusqu'à 20 h le vendredi 29 avril 2016 (jour férié), samedi 30 avril et samedi 7 mai. Tarifs, jours de fermeture et accès non indiqués et non confirmés. Les photos montrent l'accueil et la boutique avec T-shirts, serviettes, badges et autres produits.</p><h4>Informations liées</h4><p>La page Asahi sur asahi.com a renvoyé 403 le 30 décembre 2026 ; les tarifs n'ont pas pu y être vérifiés.</p>"
+    ],
+    "d": [
+      "福音戰士展沖繩會場 2016 年 3 月 25 日至 5 月 8 日在沖繩縣立博物館・美術館舉行，9:00–18:00（閉館前 30 分鐘停止入場），指定日延長至 20:00。",
+      "福音戰士展沖繩會場 2016 年 3 月 25 日至 5 月 8 日在沖繩縣立博物館・美術館舉行，9:00–18:00（閉館前 30 分鐘停止入場），指定日延長至 20:00。",
+      "福音战士展冲绳会场 2016 年 3 月 25 日至 5 月 8 日在冲绳县立博物馆・美术馆举行，9:00–18:00（闭馆前 30 分钟停止入场），指定日延长至 20:00。",
+      "Evangelion Exhibition Okinawa ran 25 March-8 May 2016 at Okinawa Prefectural Museum and Art Museum, 9:00-18:00 (last entry 30 minutes before closing), extended to 20:00 on specified days.",
+      "エヴァンゲリオン展【沖縄会場】は2016年3月25日〜5月8日に沖縄県立博物館・美術館で開催、9:00〜18:00（入場は閉場30分前まで）、指定日は20:00まで。",
+      "에반게리온전 오키나와 회장은 2016년 3월 25일-5월 8일 오키나와현립박물관·미술관에서 개최, 9:00-18:00(입장은 폐관 30분 전까지), 지정일은 20:00까지.",
+      "La Exposición Evangelion en Okinawa se celebró del 25 mar al 8 may 2016 en el Museo Prefectural de Okinawa, 9:00-18:00 (última entrada 30 minutos antes), hasta las 20:00 en días señalados.",
+      "L'Exposition Evangelion à Okinawa s'est tenue du 25 mars au 8 mai 2016 au Musée préfectoral d'Okinawa, 9 h-18 h (dernière entrée 30 minutes avant), jusqu'à 20 h certains jours."
+    ],
+    "p1": [
+      "期間：2016-03-25–2016-05-08，9:00–18:00",
+      "期間：2016-03-25–2016-05-08，9:00–18:00",
+      "期间：2016-03-25–2016-05-08，9:00–18:00",
+      "Period: 25 March-8 May 2016, 9:00-18:00",
+      "期間：2016-03-25〜2016-05-08、9:00〜18:00",
+      "기간: 2016-03-25-2016-05-08, 9:00-18:00",
+      "Periodo: 25 mar-8 may 2016, 9:00-18:00",
+      "Période : 25 mars-8 mai 2016, 9 h-18 h"
+    ],
+    "p2": [
+      "地點：沖繩縣立博物館・美術館",
+      "地點：沖繩縣立博物館・美術館",
+      "地点：冲绳县立博物馆・美术馆",
+      "Venue: Okinawa Prefectural Museum and Art Museum",
+      "会場：沖縄県立博物館・美術館",
+      "장소: 오키나와현립박물관·미술관",
+      "Lugar: Museo Prefectural de Okinawa",
+      "Lieu : Musée préfectoral d'Okinawa"
+    ],
+    "alt": [
+      "福音戰士展沖繩主視覺：五名駕駛員與 2016.3.25–5.8",
+      "福音戰士展沖繩主視覺：五名駕駛員與 2016.3.25–5.8",
+      "福音战士展冲绳主视觉：五名驾驶员与 2016.3.25–5.8",
+      "Evangelion Exhibition Okinawa key visual: five pilots, 25 Mar-8 May 2016",
+      "エヴァンゲリオン展沖縄キービジュアル：5人と2016.3.25〜5.8",
+      "에반게리온전 오키나와 키 비주얼: 파일럿 5명과 2016.3.25-5.8",
+      "Visual Exposición Evangelion Okinawa: cinco pilotos, 25 mar-8 may 2016",
+      "Visuel Exposition Evangelion Okinawa : cinq pilotes, 25 mars-8 mai 2016"
+    ],
+    "gal1": [
+      "沖繩會場售票／接待處照片",
+      "沖繩會場售票／接待處照片",
+      "冲绳会场售票／接待处照片",
+      "Okinawa venue ticket and reception area photo",
+      "沖縄会場の受付写真",
+      "오키나와 회장 접수처 사진",
+      "Foto de recepción del recinto de Okinawa",
+      "Photo de l'accueil du lieu d'Okinawa"
+    ],
+    "gal2": [
+      "沖繩會場展覽商店照片，陳列 T 恤與周邊商品",
+      "沖繩會場展覽商店照片，陳列 T 恤與周邊商品",
+      "冲绳会场展览商店照片，陈列 T 恤与周边商品",
+      "Okinawa venue exhibition shop photo with T-shirts and goods",
+      "沖縄会場ショップ写真（Tシャツとグッズ）",
+      "오키나와 회장 숍 사진(티셔츠와 굿즈)",
+      "Foto de la tienda de Okinawa con camisetas y productos",
+      "Photo de la boutique d'Okinawa avec T-shirts et produits"
+    ]
+  },
+  "related": [
+    "collab:e135",
+    "collab:e205"
   ],
-  "full": [
-   "<h4>概要</h4><p>福音戰士展沖繩會場在沖繩縣立博物館・美術館舉行至 5 月 8 日，只餘一星期。</p><h4>詳情</h4><p>會期 3 月 25 日至 5 月 8 日，9:00–18:00（閉館前 30 分鐘停止入場），4 月 29、30 日及 5 月 7 日延長至 20:00。</p>",
-   "<h4>概要</h4><p>福音戰士展沖繩會場喺沖繩縣立博物館・美術館舉行至 5 月 8 日，只餘一星期。</p><h4>詳情</h4><p>會期 3 月 25 日至 5 月 8 日，9:00–18:00（閉館前 30 分鐘停止入場），4 月 29、30 日同 5 月 7 日延長至 20:00。</p>",
-   "<h4>概要</h4><p>福音战士展冲绳会场在冲绳县立博物馆・美术馆举行至 5 月 8 日，只余一星期。</p><h4>详情</h4><p>会期 3 月 25 日至 5 月 8 日，9:00–18:00（闭馆前 30 分钟停止入场），4 月 29、30 日及 5 月 7 日延长至 20:00。</p>",
-   "<h4>Overview</h4><p>The Evangelion Exhibition Okinawa venue at Okinawa Prefectural Museum & Art Museum had one week left, until 8 May.</p><h4>Details</h4><p>25 March–8 May, 9:00–18:00 (last entry 30 minutes before closing), extended to 20:00 on 29–30 April and 7 May.</p>",
-   "<h4>概要</h4><p>エヴァンゲリオン展沖縄会場は沖縄県立博物館・美術館で5月8日まで、残り1週間。</p><h4>詳細</h4><p>会期3月25日～5月8日、9時～18時（入場は閉場30分前まで）、4月29・30日と5月7日は20時まで。</p>",
-   "<h4>개요</h4><p>에반게리온전 오키나와 회장은 오키나와 현립 박물관·미술관에서 5월 8일까지, 남은 1주일.</p><h4>상세</h4><p>회기 3월 25일~5월 8일, 9시~18시(입장은 폐장 30분 전까지), 4월 29·30일과 5월 7일은 20시까지.</p>",
-   "<h4>Resumen</h4><p>La exposición Evangelion en el Museo Prefectural de Okinawa entraba en su última semana, hasta el 8 de mayo.</p><h4>Detalles</h4><p>25 de marzo–8 de mayo, 9:00–18:00 (última entrada 30 min antes), hasta las 20:00 el 29–30 de abril y 7 de mayo.</p>",
-   "<h4>Aperçu</h4><p>L'exposition Evangelion au musée préfectoral d'Okinawa entrait dans sa dernière semaine, jusqu'au 8 mai.</p><h4>Détails</h4><p>25 mars–8 mai, 9 h–18 h (dernière entrée 30 min avant), jusqu'à 20 h les 29–30 avril et 7 mai.</p>"
+  "releaseAt": null,
+  "images": [
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8b5ddfacb6173b9e286bad58c4855f1e.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-719dfa04a1c7c5f4ce832168ff98f976.webp",
+      "altKey": "gal2"
+    }
   ],
-  "d": [
-   "福音戰士展沖繩會場在沖繩縣立博物館・美術館舉行至 5 月 8 日，只餘一星期。",
-   "福音戰士展沖繩會場喺沖繩縣立博物館・美術館舉行至 5 月 8 日，只餘一星期。",
-   "福音战士展冲绳会场在冲绳县立博物馆・美术馆举行至 5 月 8 日，只余一星期。",
-   "The Evangelion Exhibition Okinawa venue at Okinawa Prefectural Museum & Art Museum had one week left, until 8 May.",
-   "エヴァンゲリオン展沖縄会場は沖縄県立博物館・美術館で5月8日まで、残り1週間。",
-   "에반게리온전 오키나와 회장은 오키나와 현립 박물관·미술관에서 5월 8일까지, 남은 1주일.",
-   "La exposición Evangelion en el Museo Prefectural de Okinawa entraba en su última semana, hasta el 8 de mayo.",
-   "L'exposition Evangelion au musée préfectoral d'Okinawa entrait dans sa dernière semaine, jusqu'au 8 mai."
-  ],
-  "p1": [
-   "日期／期間：2016-05-02",
-   "日期／期間：2016-05-02",
-   "日期／期间：2016-05-02",
-   "Date / Period: 2016-05-02",
-   "日付・期間：2016-05-02",
-   "날짜·기간：2016-05-02",
-   "Fecha / periodo: 2016-05-02",
-   "Date / période: 2016-05-02"
-  ]
- }
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true,
+    "imagesOmitted": "Raw HTML re-read 2026-12-30: 3 body images kept 3/3; ranking/chrome excluded."
+  },
+  "updatedAt": "2026-12-30"
 }
