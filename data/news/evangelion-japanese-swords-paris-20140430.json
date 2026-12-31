@@ -79,7 +79,7 @@
   "coverage": {
     "sourceImages": 3,
     "detailsChecked": true,
-    "imagesOmitted": "First-party source image count corrected 10->3: JPF English page raw HTML depicting images are poster (0103_img01, already kept), kimono illustration (0103_img02, added) and Unit-01 illustration (0103_img03, added); ANA logo excluded, PDF has no images, MOFA page HTTP 403 on 2026-12-31. Existing venue photos kept as supplementary, not counted. image-drop-evidence: og:image + header + body raw HTML checked 2026-12-31 on JPF/MOFA sources; only 3 distinct depicting images in source text (ANA logo excluded), sourceImages 10->3, kept 12 incl. supplementary venue photos."
+    "imagesOmitted": "JPF English page raw HTML 2027-01-01: 3 depicting images (poster 0103_img01, kimono illustration 0103_img02, Unit-01 illustration 0103_img03; ANA logo excluded), PDF no images, MOFA HTTP 403 on retry 2027-01-01 (attempt 2). Kept 12 incl. 9 supplementary venue photos, visually verified no grey band; image-drop-evidence: og:image, header and body raw HTML checked, sourceImages 3."
   },
   "link": "https://www.jpf.go.jp/j/about/press/dl/0995.pdf",
   "source": "國際交流基金 Japan Foundation",
