@@ -1,83 +1,152 @@
 {
- "id": "eva-977",
- "publishedAt": "2015-05-15",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/977",
-   "label": "EVA INFO JP",
-   "publishedAt": "2015-05-15"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "真實逃脫遊戲再臨！「真實逃脫遊戲×福音戰士 第 3 新東京市逃脫」舉行決定！ Real Escape Game Returns: Escape from Tokyo-3 Announced リアル脱出ゲーム再び！「リアル脱出ゲーム×エヴァンゲリオン 第3新東京市からの脱出」開催決定！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/977",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2015 年 5 月 15 日",
-   "2015 年 5 月 15 日",
-   "2015 年 5 月 15 日",
-   "15 May 2015",
-   "2015年5月15日",
-   "2015년 5월 15일",
-   "15 may 2015",
-   "15 mai 2015"
+  "id": "eva-977",
+  "publishedAt": "2015-05-15",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2015-07-24",
+    "end": "2015-08-30"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/977",
+      "label": "EVA INFO JP",
+      "publishedAt": "2015-05-15"
+    },
+    {
+      "href": "http://realdgame.jp/eva2015/",
+      "label": "リアル脱出ゲーム×エヴァンゲリオン 公式サイト",
+      "publishedAt": null
+    }
   ],
-  "t": [
-   "真實逃脫遊戲再臨！「真實逃脫遊戲×福音戰士 第 3 新東京市逃脫」舉行決定！",
-   "真實逃脫遊戲再臨！「真實逃脫遊戲×福音戰士 第 3 新東京市逃脫」舉行決定！",
-   "真实逃脱游戏再临！「真实逃脱游戏×福音战士 第 3 新东京市逃脱」举行决定！",
-   "Real Escape Game Returns: Escape from Tokyo-3 Announced",
-   "リアル脱出ゲーム再び！「リアル脱出ゲーム×エヴァンゲリオン 第3新東京市からの脱出」開催決定！",
-   "리얼 탈출 게임 다시! 「리얼 탈출 게임×에반게리온 제3신도쿄시에서의 탈출」 개최 결정!",
-   "Vuelve Real Escape Game: Escape de Tokio-3 anunciado",
-   "Retour de Real Escape Game: Évasion de Tokyo-3 annoncée"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "人氣真實逃脫遊戲聯動再臨，7 月 24 日至 8 月 30 日於汐留・日本電視台大廳舉行。",
-   "人氣真實逃脫遊戲聯動再臨，7 月 24 日至 8 月 30 日喺汐留・日本電視台大廳舉行。",
-   "人气真实逃脱游戏联动再临，7 月 24 日至 8 月 30 日于汐留・日本电视台大厅举行。",
-   "Popular Real Escape Game collaboration returns 24 Jul–30 Aug at Shiodome Nippon TV Hall.",
-   "大人気リアル脱出ゲームとのコラボ再び。7/24～8/30、汐留・日テレホールにて開催。",
-   "대인기 리얼 탈출 게임 콜라보 다시. 7/24~8/30 시오도메·닛테레 홀 개최.",
-   "Colaboración Real Escape Game vuelve 24 jul.–30 ago. en Nippon TV Hall, Shiodome.",
-   "Collaboration Real Escape Game de retour 24 juil.–30 août, Nippon TV Hall, Shiodome."
+  "search": "リアル脱出ゲーム 真實逃脫遊戲 真实逃脱游戏 Real Escape Game SCRAP 第3新東京市 第3新东京市 Tokyo-3 汐留 日テレホール 日本電視台大廳 EVANGELION |cat.news",
+  "image": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bb5272d3b51de0aaa05258125a4e3d9a.webp",
+  "link": "https://www.eva-info.jp/977",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2015 年 5 月 15 日",
+      "2015 年 5 月 15 日",
+      "2015 年 5 月 15 日",
+      "15 May 2015",
+      "2015年5月15日",
+      "2015년 5월 15일",
+      "15 de mayo de 2015",
+      "15 mai 2015"
+    ],
+    "t": [
+      "真實逃脫遊戲再臨！「真實逃脫遊戲 × 福音戰士 第 3 新東京市逃脫」舉行決定！",
+      "真實逃脫遊戲再臨！「真實逃脫遊戲 × 福音戰士 第 3 新東京市逃脫」舉行決定！",
+      "真实逃脱游戏再临！“真实逃脱游戏 × 福音战士 第 3 新东京市逃脱”举行决定！",
+      "Real Escape Game returns: Escape from Tokyo-3 announced",
+      "リアル脱出ゲーム再び！「リアル脱出ゲーム×エヴァンゲリオン 第3新東京市からの脱出」開催決定！",
+      "리얼 탈출 게임 재림! 「리얼 탈출 게임 × 에반게리온 제3신도쿄시로부터의 탈출」 개최 결정!",
+      "Vuelve Real Escape Game: anunciado Escape de Tokyo-3",
+      "Real Escape Game revient : Évasion de Tokyo-3 annoncé"
+    ],
+    "short": [
+      "聯動活動 2015 年 7 月 24 日至 8 月 30 日於汐留・日本電視台大廳舉行，6 人一組、60 分鐘解謎。",
+      "聯動活動 2015 年 7 月 24 日至 8 月 30 日於汐留・日本電視台大廳舉行，6 人一組、60 分鐘解謎。",
+      "联动活动 2015 年 7 月 24 日至 8 月 30 日于汐留・日本电视台大厅举行，6 人一组、60 分钟解谜。",
+      "The collaboration ran 24 July–30 August 2015 at Shiodome Nippon TV Hall, in six-person teams with 60 minutes to solve.",
+      "コラボイベントは2015年7月24日～8月30日に汐留・日テレホールで開催、6人1組・60分で謎を解く。",
+      "컬래버 이벤트는 2015년 7월 24일~8월 30일 시오도메 닛테레 홀에서 개최, 6인 1조·60분 안에 수수께끼 해결.",
+      "La colaboración se celebró del 24 de julio al 30 de agosto de 2015 en el Nippon TV Hall de Shiodome, en equipos de seis con 60 minutos.",
+      "La collaboration s'est tenue du 24 juillet au 30 août 2015 au Nippon TV Hall de Shiodome, par équipes de six en 60 minutes."
+    ],
+    "d": [
+      "第 3 新東京市逃脫：2015 年 7 月 24 日至 8 月 30 日汐留日本電視台大廳。",
+      "第 3 新東京市逃脫：2015 年 7 月 24 日至 8 月 30 日汐留日本電視台大廳。",
+      "第 3 新东京市逃脱：2015 年 7 月 24 日至 8 月 30 日汐留日本电视台大厅。",
+      "Escape from Tokyo-3: 24 July–30 August 2015, Shiodome Nippon TV Hall.",
+      "第3新東京市からの脱出：2015年7月24日～8月30日、汐留・日テレホール。",
+      "제3신도쿄시로부터의 탈출: 2015년 7월 24일~8월 30일, 시오도메 닛테레 홀.",
+      "Escape de Tokyo-3: 24 de julio–30 de agosto de 2015, Nippon TV Hall de Shiodome.",
+      "Évasion de Tokyo-3 : 24 juillet–30 août 2015, Nippon TV Hall de Shiodome."
+    ],
+    "full": [
+      "<h4>概要</h4><p>大受歡迎的真實逃脫遊戲聯動活動再臨，「真實逃脫遊戲 × 福音戰士 第 3 新東京市逃脫」2015 年 7 月 24 日（星期五）至 8 月 30 日（星期日）於汐留・日本電視台大廳舉行；公告以「你能否守護第 3 新東京市」作招徠。</p><h4>詳情</h4><p>參加者扮演特務機關 NERV 職員，與綾波麗、碇真嗣通訊並指揮初號機與零號機，在 EVA 活動限界 60 分鐘內解開所有謎題、擊退使徒並疏散市民；活動為 6 人一組的團隊戰。當日除通常道具包外可選「新手 & 家庭道具包」，以更詳細說明解謎進程（難度不會大幅降低），希望選用者會盡量同組。官方指引為先於票務渠道購買預售票（預售完售時不售當日票），並準時到場。</p>",
+      "<h4>概要</h4><p>大受歡迎的真實逃脫遊戲聯動活動再臨，「真實逃脫遊戲 × 福音戰士 第 3 新東京市逃脫」2015 年 7 月 24 日（星期五）至 8 月 30 日（星期日）於汐留・日本電視台大廳舉行；公告以「你能否守護第 3 新東京市」作招徠。</p><h4>詳情</h4><p>參加者扮演特務機關 NERV 職員，與綾波麗、碇真嗣通訊並指揮初號機與零號機，在 EVA 活動限界 60 分鐘內解開所有謎題、擊退使徒並疏散市民；活動為 6 人一組的團隊戰。當日除通常道具包外可選「新手 & 家庭道具包」，以更詳細說明解謎進程（難度不會大幅降低），希望選用者會盡量同組。官方指引為先於票務渠道購買預售票（預售完售時不售當日票），並準時到場。</p>",
+      "<h4>概要</h4><p>大受欢迎的真实逃脱游戏联动活动再临，“真实逃脱游戏 × 福音战士 第 3 新东京市逃脱”2015 年 7 月 24 日（星期五）至 8 月 30 日（星期日）于汐留・日本电视台大厅举行；公告以“你能否守护第 3 新东京市”作招徕。</p><h4>详情</h4><p>参加者扮演特务机关 NERV 职员，与绫波丽、碇真嗣通讯并指挥初号机与零号机，在 EVA 活动限界 60 分钟内解开所有谜题、击退使徒并疏散市民；活动为 6 人一组的团队战。当日除通常道具包外可选“新手 & 家庭道具包”，以更详细说明解谜进程（难度不会大幅降低），希望选用者会尽量同组。官方指引为先于票务渠道购买预售票（预售完售时不售当日票），并准时到场。</p>",
+      "<h4>Overview</h4><p>The popular Real Escape Game collaboration returned as Real Escape Game × Evangelion: Escape from Tokyo-3, held Friday 24 July to Sunday 30 August 2015 at Shiodome Nippon TV Hall, billed with the question of whether players could protect Tokyo-3.</p><h4>Details</h4><p>Players acted as NERV staff, communicating with Rei Ayanami and Shinji Ikari and directing Unit-01 and Unit-00 to solve every puzzle, defeat the Angel and evacuate citizens within the Eva's 60-minute limit, in six-person teams. Besides the standard kit, a Beginner & Family Kit with fuller guidance was available on the day (without greatly lowering difficulty), with its users grouped together where possible. Official guidance was to buy advance tickets through ticket outlets first — no same-day tickets if advance sales sold out — and arrive by doors-open time.</p>",
+      "<h4>概要</h4><p>大人気のリアル脱出ゲームとのコラボイベントが再び、「リアル脱出ゲーム×エヴァンゲリオン 第3新東京市からの脱出」が2015年7月24日（金）～8月30日（日）に汐留・日テレホールで開催された。告知では「第3新東京市を守ることができるのか」と呼びかけた。</p><h4>詳細</h4><p>参加者は特務機関NERV職員となり、綾波レイ・碇シンジと通信しながら初号機と零号機に指示を与え、エヴァンゲリオンの活動限界60分以内にすべての謎を解き、使徒を倒して市民を脱出させる。6人1組のチーム戦で、当日は通常キットに加え、解き方をより丁寧に説明する「ビギナー&ファミリーキット」も選べた（難易度が劇的に下がることはない）。公式案内では、まずプレイガイドで前売りチケットを購入し（完売時は当日券なし）、開場時間に間に合うよう来場するよう案内された。</p>",
+      "<h4>개요</h4><p>인기 리얼 탈출 게임 컬래버 이벤트가 다시 돌아와 「리얼 탈출 게임 × 에반게리온 제3신도쿄시로부터의 탈출」이 2015년 7월 24일(금)~8월 30일(일) 시오도메 닛테레 홀에서 개최됐다. 공지에서는 제3신도쿄시를 지킬 수 있는지를 물었다.</p><h4>상세</h4><p>참가자는 특무기관 NERV 직원이 되어 아야나미 레이·이카리 신지와 통신하며 초호기와 영호기에 지시를 내리고, 에반게리온 활동 한계 60분 안에 모든 수수께끼를 풀어 사도를 물리치고 시민을 대피시켜야 했다. 6인 1조 팀전이며, 당일에는 일반 키트 외에 풀이 과정을 더 자세히 설명하는 비기너 & 패밀리 키트도 선택할 수 있었다(난이도가 크게 낮아지지는 않음). 공식 안내에서는 먼저 티켓 플레이가이드에서 예매권을 구매하고(매진 시 당일권 없음) 개장 시간에 맞춰 도착하라고 했다.</p>",
+      "<h4>Resumen</h4><p>La popular colaboración Real Escape Game volvió como Real Escape Game × Evangelion: Escape de Tokyo-3, del viernes 24 de julio al domingo 30 de agosto de 2015 en el Nippon TV Hall de Shiodome, preguntando si los jugadores podrían proteger Tokyo-3.</p><h4>Detalles</h4><p>Los participantes actuaban como personal de NERV, comunicándose con Rei Ayanami y Shinji Ikari y dirigiendo las Unidades 01 y 00 para resolver todos los enigmas, derrotar al Ángel y evacuar a los ciudadanos en el límite de 60 minutos del Eva, en equipos de seis. Además del kit normal, el día del evento podía elegirse un Kit Principiante y Familia con explicaciones más detalladas (sin reducir mucho la dificultad). La guía oficial pedía comprar primero entradas anticipadas en los puntos de venta —sin entradas el mismo día si se agotaban— y llegar a la hora de apertura.</p>",
+      "<h4>Aperçu</h4><p>La populaire collaboration Real Escape Game est revenue avec Real Escape Game × Evangelion : Évasion de Tokyo-3, du vendredi 24 juillet au dimanche 30 août 2015 au Nippon TV Hall de Shiodome, demandant si les joueurs pourraient protéger Tokyo-3.</p><h4>Détails</h4><p>Les participants incarnaient le personnel de la NERV, communiquant avec Rei Ayanami et Shinji Ikari et dirigeant les Unités 01 et 00 pour résoudre toutes les énigmes, vaincre l'Ange et évacuer les citoyens dans la limite de 60 minutes de l'Eva, par équipes de six. Outre le kit normal, un Kit Débutant & Famille aux explications plus détaillées était proposé le jour même (sans baisser fortement la difficulté). Les consignes officielles : acheter d'abord les billets en prévente — aucun billet sur place si épuisés — et arriver à l'ouverture.</p>"
+    ],
+    "p1": [
+      "6 人一組，60 分鐘內解謎守護第 3 新東京市",
+      "6 人一組，60 分鐘內解謎守護第 3 新東京市",
+      "6 人一组，60 分钟内解谜守护第 3 新东京市",
+      "Six-person teams, 60 minutes to save Tokyo-3",
+      "6人1組、60分で第3新東京市を守る",
+      "6인 1조, 60분 안에 제3신도쿄시 수호",
+      "Equipos de seis, 60 minutos para salvar Tokyo-3",
+      "Équipes de six, 60 minutes pour sauver Tokyo-3"
+    ],
+    "p2": [
+      "可選新手 & 家庭道具包，預售完售不售當日票",
+      "可選新手 & 家庭道具包，預售完售不售當日票",
+      "可选新手 & 家庭道具包，预售完售不售当日票",
+      "Beginner & Family Kit option; no same-day tickets if advance sold out",
+      "ビギナー&ファミリーキット選択可、前売り完売時は当日券なし",
+      "비기너 & 패밀리 키트 선택 가능, 예매 매진 시 당일권 없음",
+      "Kit Principiante y Familia opcional; sin entradas el mismo día si se agota la anticipada",
+      "Kit Débutant & Famille en option ; aucun billet sur place si prévente épuisée"
+    ],
+    "alt": [
+      "真實逃脫遊戲 × 福音戰士「第 3 新東京市逃脫」主視覺：初號機",
+      "真實逃脫遊戲 × 福音戰士「第 3 新東京市逃脫」主視覺：初號機",
+      "真实逃脱游戏 × 福音战士“第 3 新东京市逃脱”主视觉：初号机",
+      "Real Escape Game × Evangelion Escape from Tokyo-3 key visual: Unit-01",
+      "リアル脱出ゲーム×エヴァンゲリオン「第3新東京市からの脱出」キービジュアル：初号機",
+      "리얼 탈출 게임 × 에반게리온 「제3신도쿄시로부터의 탈출」 키 비주얼: 초호기",
+      "Visual principal de Real Escape Game × Evangelion, Escape de Tokyo-3: Unidad 01",
+      "Visuel principal Real Escape Game × Evangelion, Évasion de Tokyo-3 : Unité 01"
+    ],
+    "gal1": [
+      "真實逃脫遊戲 × 福音戰士「第 3 新東京市逃脫」主視覺：初號機",
+      "真實逃脫遊戲 × 福音戰士「第 3 新東京市逃脫」主視覺：初號機",
+      "真实逃脱游戏 × 福音战士“第 3 新东京市逃脱”主视觉：初号机",
+      "Real Escape Game × Evangelion Escape from Tokyo-3 key visual: Unit-01",
+      "リアル脱出ゲーム×エヴァンゲリオン「第3新東京市からの脱出」キービジュアル：初号機",
+      "리얼 탈출 게임 × 에반게리온 「제3신도쿄시로부터의 탈출」 키 비주얼: 초호기",
+      "Visual principal de Real Escape Game × Evangelion, Escape de Tokyo-3: Unidad 01",
+      "Visuel principal Real Escape Game × Evangelion, Évasion de Tokyo-3 : Unité 01"
+    ],
+    "gal2": [
+      "初號機、碇真嗣與綾波麗劇照拼圖",
+      "初號機、碇真嗣與綾波麗劇照拼圖",
+      "初号机、碇真嗣与绫波丽剧照拼图",
+      "Stills of Unit-01, Shinji Ikari and Rei Ayanami",
+      "初号機、碇シンジ、綾波レイのスチール",
+      "초호기, 이카리 신지, 아야나미 레이 스틸",
+      "Fotogramas de la Unidad 01, Shinji Ikari y Rei Ayanami",
+      "Images de l'Unité 01, Shinji Ikari et Rei Ayanami"
+    ]
+  },
+  "organizer": {
+    "name": "SCRAP",
+    "url": "http://realdgame.jp/eva2015/"
+  },
+  "releaseAt": null,
+  "related": [
+    "collab:e137",
+    "collab:e295"
   ],
-  "full": [
-   "<h4>概要</h4><p>大受歡迎的真實逃脫遊戲聯動活動再臨，「真實逃脫遊戲×福音戰士 第 3 新東京市逃脫」7 月 24 日至 8 月 30 日於汐留・日本電視台大廳舉行。</p><h4>詳情</h4><p>公告以「你能否守護第 3 新東京市」作招徠，詳情請參閱活動官方網站。</p>",
-   "<h4>概要</h4><p>大受歡迎嘅真實逃脫遊戲聯動活動再臨，「真實逃脫遊戲×福音戰士 第 3 新東京市逃脫」7 月 24 日至 8 月 30 日喺汐留・日本電視台大廳舉行。</p><h4>詳情</h4><p>公告以「你能否守護第 3 新東京市」作招徠，詳情請參閱活動官方網站。</p>",
-   "<h4>概要</h4><p>大受欢迎的真实逃脱游戏联动活动再临，「真实逃脱游戏×福音战士 第 3 新东京市逃脱」7 月 24 日至 8 月 30 日于汐留・日本电视台大厅举行。</p><h4>详情</h4><p>公告以「你能否守护第 3 新东京市」作招徕，详情请参阅活动官方网站。</p>",
-   "<h4>Overview</h4><p>The popular Real Escape Game collaboration returned with 'Real Escape Game × Evangelion: Escape from Tokyo-3', held 24 July to 30 August at Nippon TV Hall, Shiodome.</p><h4>Details</h4><p>'Can you protect Tokyo-3?' the notice asked; details were on the event official site.</p>",
-   "<h4>概要</h4><p>大人気のリアル脱出ゲームとのコラボイベントが再び開催決定し、「リアル脱出ゲーム×エヴァンゲリオン 第3新東京市からの脱出」が7/24～8/30の期間、汐留・日テレホールにて開催された。</p><h4>詳細</h4><p>「あなたは果たして第3新東京市を守ることができるのか」と案内され、詳細はイベント公式サイトで示された。</p>",
-   "<h4>개요</h4><p>대인기의 리얼 탈출 게임 콜라보 이벤트가 다시 개최 결정돼 「리얼 탈출 게임×에반게리온 제3신도쿄시에서의 탈출」이 7/24~8/30 기간 시오도메·닛테레 홀에서 개최됐다.</p><h4>상세</h4><p>「당신은 과연 제3신도쿄시를 지킬 수 있는가」라고 안내됐으며 상세는 이벤트 공식 사이트에서 제시됐다.</p>",
-   "<h4>Resumen</h4><p>La popular colaboración Real Escape Game volvió con «Real Escape Game × Evangelion: Escape de Tokio-3», del 24 de julio al 30 de agosto en Nippon TV Hall, Shiodome.</p><h4>Detalles</h4><p>«¿Podrás proteger Tokio-3?», preguntaba el aviso; detalles en el sitio oficial del evento.</p>",
-   "<h4>Aperçu</h4><p>La populaire collaboration Real Escape Game est revenue avec « Real Escape Game × Evangelion: Évasion de Tokyo-3 », du 24 juillet au 30 août au Nippon TV Hall, Shiodome.</p><h4>Détails</h4><p>« Pourrez-vous protéger Tokyo-3? », demandait l'avis; détails sur le site officiel de l'événement.</p>"
+  "coverage": {
+    "sourceImages": 2,
+    "detailsChecked": true,
+    "imagesOmitted": "EVA INFO og default/no body image checked; official page og/mainvisual + img_pic01 kept. Heading text gifs, buttons, later autumn goods/special images excluded as chrome/later stage."
+  },
+  "images": [
+    {
+      "src": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-c09925147a9f39fb4fa87faac08f9655.webp",
+      "altKey": "gal1"
+    }
   ],
-  "d": [
-   "人氣真實逃脫遊戲聯動再臨，7 月 24 日至 8 月 30 日於汐留・日本電視台大廳舉行。",
-   "人氣真實逃脫遊戲聯動再臨，7 月 24 日至 8 月 30 日喺汐留・日本電視台大廳舉行。",
-   "人气真实逃脱游戏联动再临，7 月 24 日至 8 月 30 日于汐留・日本电视台大厅举行。",
-   "Popular Real Escape Game collaboration returns 24 Jul–30 Aug at Shiodome Nippon TV Hall.",
-   "大人気リアル脱出ゲームとのコラボ再び。7/24～8/30、汐留・日テレホールにて開催。",
-   "대인기 리얼 탈출 게임 콜라보 다시. 7/24~8/30 시오도메·닛테레 홀 개최.",
-   "Colaboración Real Escape Game vuelve 24 jul.–30 ago. en Nippon TV Hall, Shiodome.",
-   "Collaboration Real Escape Game de retour 24 juil.–30 août, Nippon TV Hall, Shiodome."
-  ],
-  "p1": [
-   "日期／期間：2015-05-15",
-   "日期／期間：2015-05-15",
-   "日期／期间：2015-05-15",
-   "Date / Period: 2015-05-15",
-   "日付・期間：2015-05-15",
-   "날짜·기간：2015-05-15",
-   "Fecha / periodo: 2015-05-15",
-   "Date / période: 2015-05-15"
-  ]
- }
+  "updatedAt": "2026-12-31"
 }
