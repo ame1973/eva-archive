@@ -1101,8 +1101,9 @@ for (const sample of [
     'news hub title carries core term');
   ok(read('zh-Hant/news/index.html').includes('新世紀福音戰士最新消息'),
     'zh-Hant news hub H1/title carries core term');
-  ok(titleOf(read('index.html')) === 'EVA Archive',
-    'homepage title unchanged');
+  ok(titleOf(read('index.html')) ===
+    'EVA Archive — Evangelion Collabs, Exhibitions &amp; News (Unofficial)',
+    'homepage title carries positioning keywords');
   ok(titleOf(read('watch/index.html')).includes('Where to Watch Evangelion'),
     'watch title carries core term');
   ok(read('watch/index.html').includes('Last updated: 2026-12-24'),

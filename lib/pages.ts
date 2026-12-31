@@ -174,6 +174,9 @@ export interface PageMetaEntry {
   /** Hub title/H1 with the work's full name (2026-12-24); the
    *  short `name` stays for navigation and labels. */
   seoName?: string[];
+  /** Full document title override (home only, 2026-12-31):
+   *  brand + positioning keywords; H1/site name stay bare brand. */
+  title?: string[];
   desc: string[];
 }
 export const PAGE_META = pageMeta as unknown as Record<string, PageMetaEntry>;
@@ -193,7 +196,9 @@ export function pageMetadata(
     lang,
   );
   const name = m.seoName ? pickLang(m.seoName, lang) : m.name ? pickLang(m.name, lang) : null;
-  const title = name ? name + (lang === 'en' ? ' | ' : '｜') + site : site;
+  const title = m.title
+    ? pickLang(m.title, lang)
+    : name ? name + (lang === 'en' ? ' | ' : '｜') + site : site;
   const desc = pickLang(m.desc, lang);
   // Every section page shares with the designed brand OG card in
   // the route's language (English on the unprefixed route).

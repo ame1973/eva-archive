@@ -20,7 +20,7 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
     'font used by navigation is preloaded on view pages',
   );
   ok(home.includes('<html lang="en" data-lang="en">'), 'en home html lang');
-  ok(home.includes('<title>EVA Archive</title>'), 'en home title');
+  ok(home.includes('<title>EVA Archive — Evangelion Collabs, Exhibitions &amp; News (Unofficial)</title>'), 'en home title');
   ok(
     home.includes('<link rel="canonical" href="https://eva.huanxiang.io/">'),
     'en home canonical',
@@ -61,7 +61,7 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
 
   const zhHome = read('zh-Hant/index.html');
   ok(zhHome.includes('<html lang="zh-Hant" data-lang="zh-Hant">'), 'zh-Hant html lang');
-  ok(zhHome.includes('<title>EVA 檔案</title>'), 'zh-Hant home title');
+  ok(zhHome.includes('<title>EVA 檔案｜新世紀福音戰士聯動・展覽・消息非官方檔案</title>'), 'zh-Hant home title');
   ok(
     zhHome.includes(
       '<link rel="canonical" href="https://eva.huanxiang.io/zh-Hant/">',
