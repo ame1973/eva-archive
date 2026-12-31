@@ -49,6 +49,13 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
       clientSrc.includes('external_link_click'),
     'GA4 client injection with consent-mode region defaults and outbound events',
   );
+  ok(
+    clientSrc.includes("'crosslink_click'") &&
+      clientSrc.includes("classList.contains('xlink')") &&
+      clientSrc.includes('from_section') &&
+      clientSrc.includes('to_section'),
+    'GA4 crosslink_click measures news<->collab jump-card next-hop clicks',
+  );
   ok(home.includes("localStorage.getItem('eva-lang')"), 'preferences-init eva-lang');
   ok(home.includes("localStorage.getItem('eva-font-size')"), 'preferences-init eva-font-size');
 

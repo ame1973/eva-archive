@@ -485,9 +485,29 @@ if (
       return;
     }
     if (!/^https?:$/.test(url.protocol)) return;
+    const segments = location.pathname.split('/').filter(Boolean);
+    /* News<->collab cross-link jump cards (.xlink) are same-site, so
+       they never reached the outbound events below. Measure the
+       next-hop click separately: from/to section, the target slug
+       (slug) plus the source slug under the registered content_slug
+       dimension, and the page language. */
+    if (url.hostname === location.hostname && anchor.classList.contains('xlink')) {
+      const sectionOf = (parts: string[]) =>
+        parts.includes('news') ? 'news' : parts.includes('collab') ? 'collab' : '';
+      const targetSegments = url.pathname.split('/').filter(Boolean);
+      gtag('event', 'crosslink_click', {
+        from_section: sectionOf(segments),
+        to_section: sectionOf(targetSegments),
+        slug: targetSegments[targetSegments.length - 1] ?? '',
+        content_slug: segments[segments.length - 1] ?? '',
+        link_type: 'crosslink',
+        page_language: lang,
+        transport_type: 'beacon',
+      });
+      return;
+    }
     if (url.hostname === location.hostname) return;
     const official = anchor.classList.contains('offbtn');
-    const segments = location.pathname.split('/').filter(Boolean);
     gtag('event', official ? 'official_outbound_click' : 'external_link_click', {
       link_domain: url.hostname,
       link_url: url.href,
