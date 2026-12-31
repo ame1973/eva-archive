@@ -44,6 +44,22 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
     ogPilot.includes('/eva/v1/og16x9/img-0cf68dbcae49c251f18301a50e711ec0.webp'),
     'recent gap record og:image uses og16x9 derivative',
   );
+  /* Entity CTR pilot: alias in title, answer-sentence
+     description without the Overview heading word. */
+  const sahaquiel = read('codex/sahaquiel/index.html');
+  ok(
+    sahaquiel.includes('<title>Sahaquiel（サハクィエル）'),
+    'entity pilot title carries Japanese alias',
+  );
+  ok(
+    sahaquiel.includes('Tenth Angel') && !sahaquiel.includes('content="Overview'),
+    'entity pilot description is a direct answer',
+  );
+  const kaji = read('people/ryoji-kaji/index.html');
+  ok(
+    kaji.includes('<title>Ryoji Kaji（加持リョウジ）'),
+    'people pilot title carries Japanese alias',
+  );
   ok(home.includes('application/rss+xml') && home.includes('href="/feed.xml"'), 'home RSS autodiscovery');
   ok(!home.includes('static.cloudflareinsights.com/beacon.min.js'), 'analytics beacon not hard-coded in HTML (client-injected, production hostname only)');
   ok(

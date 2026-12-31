@@ -16,6 +16,7 @@ import {
 import { type DetailSection } from '../config';
 import { localizedPath, pickLang, DEFAULT_LANG, LANGS, OG_LOCALES, type Lang } from '../locale';
 import pageMeta from '../../data/page-meta.json';
+import { dictText } from '../localize';
 import { archive, detailItems, detailParent, type DetailItem } from './registry';
 import { sectionName } from './sidebar';
 import { stripTags } from './text';
@@ -117,12 +118,50 @@ export function modifiedDateOf(item: DetailItem): string | undefined {
   return item.updatedAt;
 }
 
+/* Entity CTR pilot (2026-12-31): head Angels/characters only.
+   Title gains the cross-language alias (Japanese name outside
+   ja, romanised name on ja) and the description becomes a
+   direct-answer sentence instead of a heading-word excerpt or
+   bare role label. Rollback = empty this set; widening to all
+   entities is a separate decision after pilot measurement. */
+const ENTITY_PILOT: ReadonlySet<string> = new Set([
+  'codex:sahaquiel', 'codex:matarael', 'codex:gaghiel',
+  'codex:unit00', 'people:kaworu', 'people:kaji',
+  'people:ritsuko', 'people:yui', 'people:keel', 'people:misato',
+]);
+
+function entityPilot(item: DetailItem, lang: Lang) {
+  if (!ENTITY_PILOT.has(`${item.section}:${item.id}`)) return null;
+  const name = stripTags(pickLang(item.titles, lang)).trim();
+  const alias = stripTags(
+    pickLang(item.titles, lang === 'ja' ? 'en' : 'ja'),
+  ).replace(/[（(][^）)]*[）)]/g, '').trim();
+  const usableAlias = alias && alias !== name && !name.includes(alias)
+    ? alias
+    : null;
+  const head = usableAlias ? `${name}（${usableAlias}）` : name;
+  const summary = stripTags(pickLang(item.descs, lang) || '')
+    .replace(/\s+/g, ' ')
+    .replace(/^(概要|Overview|Resumen|Aperçu|개요)\s*/, '')
+    .replace(/\s*(設定と役割|設定與角色|设定与角色)\s*/g, ' ')
+    .trim();
+  let desc: string;
+  if (item.section === 'codex') {
+    const meta = pickLang(dictText(`cx.${item.id}.meta`), lang).trim();
+    desc = [meta, summary].filter(Boolean).join('。');
+  } else {
+    desc = summary ? `${head}: ${summary}` : head;
+  }
+  return { head, desc };
+}
+
 export function detailMetadata(
   item: DetailItem,
   lang: Lang = DEFAULT_LANG,
 ): EvaMetadata {
   const itemTitle = pickLang(item.titles, lang);
   const summary = pickLang(item.descs, lang) || itemTitle;
+  const pilot = entityPilot(item, lang);
   const label = sectionName(item.section, lang);
   const period = item.eventPeriod;
   const date = [period?.start, period?.end].filter(Boolean).join(' – ') || item.publishedAt;
@@ -137,13 +176,15 @@ export function detailMetadata(
     ? undefined
     : titleDescriptor(item.section, item.group, lang);
   const title = metaTitle(
-    suffix ? itemTitle + ' · ' + suffix : itemTitle,
+    suffix ? itemTitle + ' · ' + suffix : pilot ? pilot.head : itemTitle,
     lang,
     descriptor,
   );
-  const desc = metaDescription(item.section === 'collab'
-    ? [label, date, summary].filter(Boolean).join(' · ')
-    : repeated ? [item.publishedAt, summary].filter(Boolean).join(' · ') : summary, lang);
+  const desc = metaDescription(pilot
+    ? pilot.desc
+    : item.section === 'collab'
+      ? [label, date, summary].filter(Boolean).join(' · ')
+      : repeated ? [item.publishedAt, summary].filter(Boolean).join(' · ') : summary, lang);
   const image = shareImage(item, lang);
   const canonical = localizedPath(item.path, lang);
   return {
