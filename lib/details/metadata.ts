@@ -48,6 +48,27 @@ function shareImage(item: DetailItem, lang: Lang, cards?: Map<string, ShareCard>
   if (source) {
     // Local WebP files can be resized during the build.
     const [width, height] = source.includes('/1600/') ? imageSize(source) ?? [] : [];
+    /* 16:9 OG pilot (2026-12-31): recent news/collab/impact
+       records whose own representative image is not already a
+       large 16:9 use the blurred-backdrop 1600x900 derivative
+       deployed beside the 1600px derivative on the same CDN
+       shard (eva/v1/og16x9/). The original is never cropped;
+       page imagery keeps the natural-ratio derivative. */
+    const qualified = width && height && width >= 1200 &&
+      Math.abs(width / height - 16 / 9) < 0.08 && width * height > 300000;
+    if (
+      item.image === source && !qualified && width && height &&
+      ARTICLE_SECTIONS.includes(item.section) &&
+      item.publishedAt && item.publishedAt >= '2026-10-02' &&
+      source.includes('/eva/v1/1600/')
+    ) {
+      return {
+        url: source.replace('/eva/v1/1600/', '/eva/v1/og16x9/'),
+        width: 1600,
+        height: 900,
+        alt,
+      };
+    }
     return { url: source, width, height, alt };
   }
   if (!ARTICLE_SECTIONS.includes(item.section)) {
@@ -320,7 +341,9 @@ export function detailJsonLd(
         isPartOf: { '@id': SITE_ID },
         author: { '@id': ORG_ID },
         publisher: { '@id': ORG_ID },
-        ...(item.image ? { image: absoluteUrl(item.image) } : {}),
+        // Article image follows og:image (16:9 pilot derivative
+        // included); records without their own image keep none.
+        ...(item.image ? { image: absoluteUrl(imageUrl) } : {}),
         ...(publishDateOf(item)
           ? { datePublished: publishDateOf(item) }
           : {}),

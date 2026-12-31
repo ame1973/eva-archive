@@ -34,6 +34,16 @@ export async function checkMetadata({ D, ok, read, exists, requote, LANGS, slugs
     'home og:image brand card',
   );
   ok(home.includes('name="twitter:card" content="summary_large_image"'), 'home twitter card');
+  /* 16:9 OG pilot: a recent news record whose representative
+     image is not large 16:9 points og:image at the og16x9
+     derivative with 1600x900 dimensions. */
+  const ogPilot = read(
+    'zh-Hant/news/a-t-field-mandom-vol-4-tg-004e-unit-01-and-unit-00-dial-safety-sneakers/index.html',
+  );
+  ok(
+    ogPilot.includes('/eva/v1/og16x9/img-0cf68dbcae49c251f18301a50e711ec0.webp'),
+    'recent gap record og:image uses og16x9 derivative',
+  );
   ok(home.includes('application/rss+xml') && home.includes('href="/feed.xml"'), 'home RSS autodiscovery');
   ok(!home.includes('static.cloudflareinsights.com/beacon.min.js'), 'analytics beacon not hard-coded in HTML (client-injected, production hostname only)');
   ok(
