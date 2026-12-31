@@ -1,243 +1,283 @@
 {
- "id": "evangelion-japanese-swords-paris-20140430",
- "publishedAt": "2014-02-05",
- "publishedStatus": "provisional",
- "releaseAt": null,
- "eventPeriod": {
-  "start": "2014-04-30",
-  "end": "2014-06-21"
- },
- "sources": [
-  {
-   "href": "https://www.jpf.go.jp:443/j/about/press/dl/0995.pdf",
-   "label": "國際交流基金 Japan Foundation",
-   "publishedAt": "2014-02-05"
+  "id": "evangelion-japanese-swords-paris-20140430",
+  "publishedAt": "2014-02-05",
+  "publishedStatus": "provisional",
+  "releaseAt": null,
+  "eventPeriod": {
+    "start": "2014-04-30",
+    "end": "2014-06-21"
   },
-  {
-   "href": "https://www.jpf.go.jp/e/project/culture/archive/information/1401/01-01.html",
-   "label": "國際交流基金 Japan Foundation",
-   "publishedAt": null
+  "sources": [
+    {
+      "href": "https://www.jpf.go.jp/j/about/press/dl/0995.pdf",
+      "label": "國際交流基金 Japan Foundation",
+      "publishedAt": "2014-02-05"
+    },
+    {
+      "href": "https://www.jpf.go.jp/e/project/culture/archive/information/1401/01-01.html",
+      "label": "國際交流基金 Japan Foundation",
+      "publishedAt": null
+    },
+    {
+      "href": "https://www.mofa.go.jp/mofaj/erp/we/fr/page18_000290.html",
+      "label": "日本外務省 MOFA",
+      "publishedAt": "2014-05-05"
+    }
+  ],
+  "category": "event",
+  "regions": [
+    "global"
+  ],
+  "search": "ヱヴァンゲリヲンと日本刀展 Evangelion and Japanese Swords パリ Paris Maison de la culture du Japon パリ日本文化会館 Japan Foundation 國際交流基金 ロンギヌスの槍 朗基努斯之槍 |cat.news",
+  "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0d30d5da7f8e6e311cc2c9b064d5c350.webp",
+  "images": [
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fad5303843f56fea10def813c1315569.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e8058e8715920442599b4e648d09f1a3.webp",
+      "altKey": "gal2"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-21817001965b49713f506f3c7dbf57f5.webp",
+      "altKey": "gal3"
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f2c1dab2a2d2330e7aca0f8f3b0707b4.webp",
+      "altKey": "gal4"
+    },
+    {
+      "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2d83a08482df4bcb3915d2585b036b83.webp",
+      "altKey": "gal5"
+    },
+    {
+      "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f4a32f3197fa1c99a383bcf845b351d.webp",
+      "altKey": "gal6"
+    },
+    {
+      "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d107b5556db1e9df9fba93907cd159d6.webp",
+      "altKey": "gal7"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-75783e30c6cb5d5db072e2c4bf6e76ac.webp",
+      "altKey": "gal8"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0bc4cd755b52881467df94a45fb7a0d3.webp",
+      "altKey": "gal9"
+    },
+    {
+      "src": "https://matarael.cdn.huanxiang.io/eva/v1/1600/img-8cb8529614efdcab69e7896651d081b3.webp",
+      "altKey": "gal10"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-723b7d7e23fc0e2c154289d926a8c710.webp",
+      "altKey": "gal11"
+    }
+  ],
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true,
+    "imagesOmitted": "First-party source image count corrected 10->3: JPF English page raw HTML depicting images are poster (0103_img01, already kept), kimono illustration (0103_img02, added) and Unit-01 illustration (0103_img03, added); ANA logo excluded, PDF has no images, MOFA page HTTP 403 on 2026-12-31. Existing venue photos kept as supplementary, not counted. image-drop-evidence: og:image + header + body raw HTML checked 2026-12-31 on JPF/MOFA sources; only 3 distinct depicting images in source text (ANA logo excluded), sourceImages 10->3, kept 12 incl. supplementary venue photos."
   },
-  {
-   "href": "https://www.mofa.go.jp/mofaj/erp/we/fr/page18_000290.html",
-   "label": "日本外務省 MOFA",
-   "publishedAt": "2014-05-05"
-  }
- ],
- "category": "event",
- "regions": [
-  "global"
- ],
- "search": "ヱヴァンゲリヲンと日本刀展 パリ Paris Maison de la culture du Japon Japan Foundation 2014",
- "image": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0d30d5da7f8e6e311cc2c9b064d5c350.webp",
- "images": [
-  {
-   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fad5303843f56fea10def813c1315569.webp",
-   "altKey": "gal1"
+  "link": "https://www.jpf.go.jp/j/about/press/dl/0995.pdf",
+  "source": "國際交流基金 Japan Foundation",
+  "i18n": {
+    "date": [
+      "2014年2月5日",
+      "2014年2月5日",
+      "2014年2月5日",
+      "5 Feb 2014",
+      "2014年2月5日",
+      "2014년 2월 5일",
+      "5 feb 2014",
+      "5 févr. 2014"
+    ],
+    "t": [
+      "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日）",
+      "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日）",
+      "“福音战士与日本刀展”巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日）",
+      "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014)",
+      "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日）",
+      "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일）",
+      "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014)",
+      "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014)"
+    ],
+    "short": [
+      "日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。",
+      "日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。",
+      "日本巡回后登陆巴黎日本文化会馆，展出以新剧场版为题的刀剑枪20件、古名刀5件与原画展板。",
+      "After touring Japan, the exhibition reached Paris with 20 Eva-inspired swords and lances, five historic blades and artwork panels.",
+      "国内巡回を経てパリ日本文化会館へ。新劇場版を題材にした刀剣・槍20点、古名刀5点、原画パネルを展示。",
+      "일본 순회를 거쳐 파리 일본문화회관으로. 신극장판을 소재로 한 도검·창 20점, 옛 명도 5점, 원화 패널 전시.",
+      "Tras Japón, la exposición llegó a París con 20 espadas y lanzas inspiradas en Eva y cinco hojas históricas.",
+      "Après le Japon, l’exposition est arrivée à Paris avec 20 sabres et lances inspirés d’Eva et cinq lames historiques."
+    ],
+    "d": [
+      "日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。",
+      "日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。",
+      "日本巡回后登陆巴黎日本文化会馆，展出以新剧场版为题的刀剑枪20件、古名刀5件与原画展板。",
+      "After touring Japan, the exhibition reached Paris with 20 Eva-inspired swords and lances, five historic blades and artwork panels.",
+      "国内巡回を経てパリ日本文化会館へ。新劇場版を題材にした刀剣・槍20点、古名刀5点、原画パネルを展示。",
+      "일본 순회를 거쳐 파리 일본문화회관으로. 신극장판을 소재로 한 도검·창 20점, 옛 명도 5점, 원화 패널 전시.",
+      "Tras Japón, la exposición llegó a París con 20 espadas y lanzas inspiradas en Eva y cinco hojas históricas.",
+      "Après le Japon, l’exposition est arrivée à Paris avec 20 sabres et lances inspirés d’Eva et cinq lames historiques."
+    ],
+    "full": [
+      "<h4>概要</h4><p>國際交流基金於 2014 年 2 月 5 日公布，在日本大受好評的「ヱヴァンゲリヲンと日本刀」展移師歐洲，巴黎站於 2014 年 4 月 30 日（星期三）至 6 月 21 日（星期六）在巴黎日本文化會館（Maison de la culture du Japon à Paris）舉行，4 月 29 日設內覽會；其後馬德里站於 7 月 5 日至 9 月 28 日在 Museo ABC 舉行。</p><h4>詳情</h4><p>主辦為國際交流基金（巴黎日本文化會館）與 Museo ABC，協力包括備前長船刀劍博物館、全日本刀匠會事業部與 GroundWorks，ANA 贊助。展品以《福音戰士新劇場版》為題製作的刀劍、槍等 20 件為中心，包括朗基努斯之槍、備前長船與孫六刀，另展鎌倉至江戶時代的古名刀 5 件、刀裝具、等身大初號機像與原畫展板；會期中亦有學藝員講座與刀匠製作示範。</p>",
+      "<h4>概要</h4><p>國際交流基金於 2014 年 2 月 5 日公布，在日本大受好評的「ヱヴァンゲリヲンと日本刀」展移師歐洲，巴黎站於 2014 年 4 月 30 日（星期三）至 6 月 21 日（星期六）在巴黎日本文化會館（Maison de la culture du Japon à Paris）舉行，4 月 29 日設內覽會；其後馬德里站於 7 月 5 日至 9 月 28 日在 Museo ABC 舉行。</p><h4>詳情</h4><p>主辦為國際交流基金（巴黎日本文化會館）與 Museo ABC，協力包括備前長船刀劍博物館、全日本刀匠會事業部與 GroundWorks，ANA 贊助。展品以《福音戰士新劇場版》為題製作的刀劍、槍等 20 件為中心，包括朗基努斯之槍、備前長船與孫六刀，另展鎌倉至江戶時代的古名刀 5 件、刀裝具、等身大初號機像與原畫展板；會期中亦有學藝員講座與刀匠製作示範。</p>",
+      "<h4>概要</h4><p>国际交流基金于 2014 年 2 月 5 日公布，在日本大受好评的“ヱヴァンゲリヲンと日本刀”展移师欧洲，巴黎站于 2014 年 4 月 30 日（星期三）至 6 月 21 日（星期六）在巴黎日本文化会馆（Maison de la culture du Japon à Paris）举行，4 月 29 日设内览会；其后马德里站于 7 月 5 日至 9 月 28 日在 Museo ABC 举行。</p><h4>详情</h4><p>主办为国际交流基金（巴黎日本文化会馆）与 Museo ABC，协力包括备前长船刀剑博物馆、全日本刀匠会事业部与 GroundWorks，ANA 赞助。展品以《福音战士新剧场版》为题制作的刀剑、枪等 20 件为中心，包括朗基努斯之枪、备前长船与孙六刀，另展镰仓至江户时代的古名刀 5 件、刀装具、等身大初号机像与原画展板；会期中亦有学艺员讲座与刀匠制作示范。</p>",
+      "<h4>Overview</h4><p>The Japan Foundation announced on 5 February 2014 that the popular Evangelion and Japanese Swords exhibition would tour Europe, opening in Paris from Wednesday 30 April to Saturday 21 June 2014 at the Maison de la culture du Japon à Paris, with a preview on 29 April, then in Madrid from 5 July to 28 September at Museo ABC.</p><h4>Details</h4><p>Organised by the Japan Foundation and Museo ABC, with the Bizen Osafune Japanese Sword Museum, the All Japan Swordsmith Association and GroundWorks, and sponsored by ANA, it centred on 20 swords and lances inspired by the New Theatrical Edition films, including the Lance of Longinus, Bizen Osafune and Magoroku Sword, plus five historic blades from the Kamakura to Edo periods, sword mountings, a life-size Unit-01 figure and artwork panels, with curator lectures and swordsmith demonstrations.</p>",
+      "<h4>概要</h4><p>国際交流基金は2014年2月5日、日本で好評だった「ヱヴァンゲリヲンと日本刀」展の欧州巡回を発表。パリ会場は2014年4月30日（水）から6月21日（土）までパリ日本文化会館で開催され、4月29日に内覧会がありました。続くマドリード会場は7月5日から9月28日までABCミュージアムでした。</p><h4>詳細</h4><p>主催は国際交流基金（パリ日本文化会館）とABCミュージアム、協力は備前長船刀剣博物館、全日本刀匠会事業部、グラウンドワークス、協賛はANA。『ヱヴァンゲリヲン新劇場版』を題材に製作された刀剣・槍など20点（ロンギヌスの槍、ビゼンオサフネ、マゴロクソードを含む）を中心に、鎌倉から江戸時代の古名刀5点、刀装具、等身大初号機フィギュア、原画パネルを展示し、学芸員レクチャーと刀匠実演も行われました。</p>",
+      "<h4>개요</h4><p>국제교류기금은 2014년 2월 5일 일본에서 호평받은 《에반게리온과 일본도》전의 유럽 순회를 발표했습니다. 파리 전시는 2014년 4월 30일(수)부터 6월 21일(토)까지 파리 일본문화회관에서 열렸고 4월 29일 내람회가 있었으며, 이어 마드리드 전시는 7월 5일부터 9월 28일까지 Museo ABC에서 열렸습니다.</p><h4>상세</h4><p>주최는 국제교류기금(파리 일본문화회관)과 Museo ABC, 협력은 비젠 오사후네 도검박물관·전일본도장회 사업부·GroundWorks, 협찬은 ANA였습니다. 《에반게리온 신극장판》을 소재로 제작된 도검·창 등 20점(롱기누스의 창, 비젠 오사후네, 마고로쿠 소드 포함)을 중심으로 가마쿠라부터 에도 시대의 고명도 5점, 도장구, 등신대 초호기 피규어와 원화 패널을 전시했고 학예원 강좌와 도공 시연도 열렸습니다.</p>",
+      "<h4>Resumen</h4><p>La Fundación Japón anunció el 5 de febrero de 2014 la gira europea de la popular exposición Evangelion y las espadas japonesas: París, del miércoles 30 de abril al sábado 21 de junio de 2014 en la Maison de la culture du Japon à Paris, con inauguración previa el 29 de abril, y después Madrid, del 5 de julio al 28 de septiembre en el Museo ABC.</p><h4>Detalles</h4><p>Organizada por la Fundación Japón y el Museo ABC, con el Museo de Espadas Bizen Osafune, la Asociación de Forjadores de Japón y GroundWorks, y patrocinada por ANA, se centró en 20 espadas y lanzas inspiradas en las películas New Theatrical Edition, incluidas la Lanza de Longinus, Bizen Osafune y Magoroku, además de cinco hojas históricas de Kamakura a Edo, monturas, una figura a tamaño natural de la Unidad-01 y paneles, con conferencias y demostraciones de forja.</p>",
+      "<h4>Aperçu</h4><p>La Fondation du Japon a annoncé le 5 février 2014 la tournée européenne de la populaire exposition Evangelion et les sabres japonais : Paris, du mercredi 30 avril au samedi 21 juin 2014 à la Maison de la culture du Japon à Paris, avec avant-première le 29 avril, puis Madrid, du 5 juillet au 28 septembre au Museo ABC.</p><h4>Détails</h4><p>Organisée par la Fondation du Japon et le Museo ABC, avec le musée des sabres Bizen Osafune, l’Association des forgerons du Japon et GroundWorks, et sponsorisée par ANA, elle présentait 20 sabres et lances inspirés des films New Theatrical Edition, dont la Lance de Longinus, Bizen Osafune et Magoroku, plus cinq lames historiques de Kamakura à Edo, des montures, une figurine grandeur nature de l’Unité-01 et des panneaux, avec conférences et démonstrations de forge.</p>"
+    ],
+    "p1": [
+      "巴黎站 2014 年 4 月 30 日至 6 月 21 日，4 月 29 日內覽會",
+      "巴黎站 2014 年 4 月 30 日至 6 月 21 日，4 月 29 日內覽會",
+      "巴黎站 2014 年 4 月 30 日至 6 月 21 日，4 月 29 日内览会",
+      "Paris 30 April–21 June 2014, preview 29 April",
+      "パリ会場2014年4月30日～6月21日、4月29日内覧会",
+      "파리 전시 2014년 4월 30일~6월 21일, 4월 29일 내람회",
+      "París del 30 de abril al 21 de junio de 2014, previa el 29 de abril",
+      "Paris du 30 avril au 21 juin 2014, avant-première le 29 avril"
+    ],
+    "p2": [
+      "新作刀劍槍 20 件，古名刀 5 件",
+      "新作刀劍槍 20 件，古名刀 5 件",
+      "新作刀剑枪 20 件，古名刀 5 件",
+      "20 new swords and lances, five historic blades",
+      "新作刀剣・槍20点、古名刀5点",
+      "신작 도검·창 20점, 고명도 5점",
+      "20 espadas y lanzas nuevas y cinco hojas históricas",
+      "20 sabres et lances nouveaux, cinq lames historiques"
+    ],
+    "alt": [
+      "巴黎站展場全景，刀劍展櫃與初號機圖像",
+      "巴黎站展場全景，刀劍展櫃與初號機圖像",
+      "巴黎站展场全景，刀剑展柜与初号机图像",
+      "Paris gallery view with sword cases and Unit-01 imagery",
+      "パリ会場の全景、刀剣ケースと初号機の図像",
+      "파리 전시장 전경, 도검 진열장과 초호기 이미지",
+      "Vista de la sala de París con vitrinas de espadas e imagen de la Unidad-01",
+      "Vue de la galerie parisienne, vitrines de sabres et image de l’Unité-01"
+    ],
+    "gal1": [
+      "刀匠現場示範，參觀者圍觀",
+      "刀匠現場示範，參觀者圍觀",
+      "刀匠现场示范，参观者围观",
+      "Swordsmith demonstration watched by visitors",
+      "来場者が見守る刀匠の実演",
+      "관람객이 지켜보는 도공 시연",
+      "Demostración de un forjador ante visitantes",
+      "Démonstration d’un forgeron devant les visiteurs"
+    ],
+    "gal2": [
+      "銘切刀身特寫",
+      "銘切刀身特寫",
+      "铭切刀身特写",
+      "Close-up of engraving a blade",
+      "刀身への銘切りの特写",
+      "도신 명각 특写",
+      "Primer plano del grabado de una hoja",
+      "Gros plan de la gravure d’une lame"
+    ],
+    "gal3": [
+      "武士甲冑展品",
+      "武士甲冑展品",
+      "武士甲胄展品",
+      "Samurai armour exhibit",
+      "武士の甲冑展示",
+      "사무라이 갑옷 전시품",
+      "Armadura samurái expuesta",
+      "Armure de samouraï exposée"
+    ],
+    "gal4": [
+      "刀劍展櫃，藍色刀鞘",
+      "刀劍展櫃，藍色刀鞘",
+      "刀剑展柜，蓝色刀鞘",
+      "Sword case with a blue scabbard",
+      "青い鞘の刀剣ケース",
+      "파란 칼집이 있는 도검 진열장",
+      "Vitrina de espadas con vaina azul",
+      "Vitrine de sabres au fourreau bleu"
+    ],
+    "gal5": [
+      "朗基努斯之槍與刀劍展櫃",
+      "朗基努斯之槍與刀劍展櫃",
+      "朗基努斯之枪与刀剑展柜",
+      "Lance of Longinus and sword cases",
+      "ロンギヌスの槍と刀剣ケース",
+      "롱기누스의 창과 도검 진열장",
+      "Lanza de Longinus y vitrinas de espadas",
+      "Lance de Longinus et vitrines de sabres"
+    ],
+    "gal6": [
+      "參觀者觀看展板與朗基努斯之槍",
+      "參觀者觀看展板與朗基努斯之槍",
+      "参观者观看展板与朗基努斯之枪",
+      "Visitors viewing panels and the Lance of Longinus",
+      "展示パネルとロンギヌスの槍を見る来場者",
+      "전시 패널과 롱기누스의 창을 보는 관람객",
+      "Visitantes ante paneles y la Lanza de Longinus",
+      "Visiteurs devant les panneaux et la Lance de Longinus"
+    ],
+    "gal7": [
+      "安倍晉三參觀展櫃",
+      "安倍晉三參觀展櫃",
+      "安倍晋三参观展柜",
+      "Shinzo Abe viewing a display case",
+      "展示ケースを見る安倍晋三首相",
+      "진열장을 보는 아베 신조 총리",
+      "Shinzo Abe observando una vitrina",
+      "Shinzo Abe devant une vitrine"
+    ],
+    "gal8": [
+      "歐洲巡迴海報，初號機與日本刀，法文標題",
+      "歐洲巡迴海報，初號機與日本刀，法文標題",
+      "欧洲巡回海报，初号机与日本刀，法文标题",
+      "European tour poster with Unit-01 and a Japanese sword, French title",
+      "初号機と日本刀の欧州巡回ポスター、フランス語タイトル",
+      "초호기와 일본도가 있는 유럽 순회 포스터, 프랑스어 제목",
+      "Cartel de la gira europea con la Unidad-01 y una espada japonesa, título en francés",
+      "Affiche de la tournée européenne, Unité-01 et sabre japonais, titre en français"
+    ],
+    "gal9": [
+      "刀劍與初號機模型展櫃",
+      "刀劍與初號機模型展櫃",
+      "刀剑与初号机模型展柜",
+      "Swords and Unit-01 figure in a case",
+      "刀剣と初号機フィギュアのケース",
+      "도검과 초호기 피규어 진열장",
+      "Espadas y figura de la Unidad-01 en vitrina",
+      "Sabres et figurine de l’Unité-01 en vitrine"
+    ],
+    "gal10": [
+      "和服造型明日香、綾波麗與渚薰插畫",
+      "和服造型明日香、綾波麗與渚薰插畫",
+      "和服造型明日香、绫波丽与渚薰插画",
+      "Illustration of Asuka, Rei and Kaworu in kimono",
+      "着物姿のアスカ、レイ、カヲルのイラスト",
+      "기모노 차림 아스카·레이·카오루 일러스트",
+      "Ilustración de Asuka, Rei y Kaworu en kimono",
+      "Illustration d’Asuka, Rei et Kaworu en kimono"
+    ],
+    "gal11": [
+      "初號機插畫",
+      "初號機插畫",
+      "初号机插画",
+      "Illustration of Eva Unit-01",
+      "エヴァンゲリオン初号機のイラスト",
+      "에반게리온 초호기 일러스트",
+      "Ilustración de la Unidad-01",
+      "Illustration de l’Unité-01"
+    ]
   },
-  {
-   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e8058e8715920442599b4e648d09f1a3.webp",
-   "altKey": "gal2"
-  },
-  {
-   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-21817001965b49713f506f3c7dbf57f5.webp",
-   "altKey": "gal3"
-  },
-  {
-   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f2c1dab2a2d2330e7aca0f8f3b0707b4.webp",
-   "altKey": "gal4"
-  },
-  {
-   "src": "https://sachiel.cdn.huanxiang.io/eva/v1/1600/img-2d83a08482df4bcb3915d2585b036b83.webp",
-   "altKey": "gal5"
-  },
-  {
-   "src": "https://lilith.cdn.huanxiang.io/eva/v1/1600/img-1f4a32f3197fa1c99a383bcf845b351d.webp",
-   "altKey": "gal6"
-  },
-  {
-   "src": "https://zeruel.cdn.huanxiang.io/eva/v1/1600/img-d107b5556db1e9df9fba93907cd159d6.webp",
-   "altKey": "gal7"
-  },
-  {
-   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-75783e30c6cb5d5db072e2c4bf6e76ac.webp",
-   "altKey": "gal8"
-  },
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0bc4cd755b52881467df94a45fb7a0d3.webp",
-   "altKey": "gal9"
-  }
- ],
- "coverage": {
-  "sourceImages": 10,
-  "detailsChecked": true
- },
- "link": "https://www.jpf.go.jp:443/j/about/press/dl/0995.pdf",
- "source": "國際交流基金 Japan Foundation",
- "i18n": {
-  "date": [
-   "2014年2月5日",
-   "2014年2月5日",
-   "2014年2月5日",
-   "5 Feb 2014",
-   "2014年2月5日",
-   "2014년 2월 5일",
-   "5 feb 2014",
-   "5 févr. 2014"
+  "related": [
+    "collab:e1",
+    "evangelion-japanese-swords-madrid-20140705"
   ],
-  "t": [
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日）",
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日）",
-   "「福音战士与日本刀展」巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日）",
-   "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014)",
-   "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日）",
-   "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일）",
-   "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014)",
-   "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014)"
-  ],
-  "short": [
-   "日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。",
-   "日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。",
-   "日本巡回后登陆巴黎日本文化会馆，展出以新剧场版为题的刀剑枪20件、古名刀5件与原画展板。",
-   "After touring Japan, the exhibition reached Paris with 20 Eva-inspired swords and lances, five historic blades and artwork panels.",
-   "国内巡回を経てパリ日本文化会館へ。新劇場版を題材にした刀剣・槍20点、古名刀5点、原画パネルを展示。",
-   "일본 순회를 거쳐 파리 일본문화회관으로. 신극장판을 소재로 한 도검·창 20점, 옛 명도 5점, 원화 패널 전시.",
-   "Tras Japón, la exposición llegó a París con 20 espadas y lanzas inspiradas en Eva y cinco hojas históricas.",
-   "Après le Japon, l’exposition est arrivée à Paris avec 20 sabres et lances inspirés d’Eva et cinq lames historiques."
-  ],
-  "full": [
-   "<h4>概要</h4><p>日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。</p><h4>詳情</h4><p>國際交流基金2014年2月5日公布，在日本大受好評的「ヱヴァンゲリヲンと日本刀」展移師歐洲：巴黎站2014年4月30日至6月21日在巴黎日本文化會館（Maison de la culture du Japon à Paris）舉行，4月29日設內覽會；其後馬德里站7月5日至9月28日在 ABC Museum 舉行。主辦為國際交流基金（巴黎日本文化會館）與 ABC Museum，協力包括備前長船刀劍博物館、全日本刀匠會事業部與 GroundWorks。展品以《福音戰士新劇場版》為題製作的刀劍、槍等20件為中心，包括朗基努斯之槍，另展古名刀5件、原畫展板與初號機模型。2014年5月5日日本首相安倍晉三到訪巴黎日本文化會館參觀本展。圖片九張：展場全景、銘切示範、刀匠工作、武士甲冑、刀劍展櫃與朗基努斯之槍、參觀者，以及安倍參觀展櫃。</p><h4>相關資訊</h4><p>詳情以主辦方／品牌公布為準。</p><p>歐洲巡迴海報以初號機與日本刀為主視覺，標題為法文「Evangelion et les sabres japonais」；巴黎站後移師馬德里，日期見上文。</p>",
-   "<h4>概要</h4><p>日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。</p><h4>詳情</h4><p>國際交流基金2014年2月5日公布，在日本大受好評的「ヱヴァンゲリヲンと日本刀」展移師歐洲：巴黎站2014年4月30日至6月21日在巴黎日本文化會館（Maison de la culture du Japon à Paris）舉行，4月29日設內覽會；其後馬德里站7月5日至9月28日在 ABC Museum 舉行。主辦為國際交流基金（巴黎日本文化會館）與 ABC Museum，協力包括備前長船刀劍博物館、全日本刀匠會事業部與 GroundWorks。展品以《福音戰士新劇場版》為題製作的刀劍、槍等20件為中心，包括朗基努斯之槍，另展古名刀5件、原畫展板與初號機模型。2014年5月5日日本首相安倍晉三到訪巴黎日本文化會館參觀本展。圖片九張：展場全景、銘切示範、刀匠工作、武士甲冑、刀劍展櫃與朗基努斯之槍、參觀者，以及安倍參觀展櫃。</p><h4>相關資訊</h4><p>詳情以主辦方／品牌公布為準。</p><p>歐洲巡迴海報以初號機與日本刀為主視覺，標題為法文「Evangelion et les sabres japonais」；巴黎站後移師馬德里，日期見上文。</p>",
-   "<h4>概要</h4><p>日本巡回后登陆巴黎日本文化会馆，展出以新剧场版为题的刀剑枪20件、古名刀5件与原画展板。</p><h4>详情</h4><p>国际交流基金2014年2月5日公布，在日本大受好评的「ヱヴァンゲリヲンと日本刀」展移师欧洲：巴黎站2014年4月30日至6月21日在巴黎日本文化会馆（Maison de la culture du Japon à Paris）举行，4月29日设内览会；其后马德里站7月5日至9月28日在 ABC Museum 举行。主办为国际交流基金（巴黎日本文化会馆）与 ABC Museum，协力包括备前长船刀剑博物馆、全日本刀匠会事业部与 GroundWorks。展品以《福音战士新剧场版》为题制作的刀剑、枪等20件为中心，包括朗基努斯之枪，另展古名刀5件、原画展板与初号机模型。2014年5月5日日本首相安倍晋三到访巴黎日本文化会馆参观本展。图片九张：展场全景、铭切示范、刀匠工作、武士甲胄、刀剑展柜与朗基努斯之枪、参观者，以及安倍参观展柜。</p><h4>相关信息</h4><p>详情以主办方／品牌公布为准。</p><p>欧洲巡回海报以初号机与日本刀为主视觉，标题为法文「Evangelion et les sabres japonais」；巴黎站后移师马德里，日期见上文。</p>",
-   "<h4>Overview</h4><p>After touring Japan, the exhibition reached Paris with 20 Eva-inspired swords and lances, five historic blades and artwork panels.</p><h4>Details</h4><p>The Japan Foundation announced on 5 Feb 2014 that the popular Evangelion and Japanese Swords exhibition would move to Europe: Paris, 30 Apr–21 Jun 2014 at the Maison de la culture du Japon à Paris (preview 29 Apr), then Madrid, 5 Jul–28 Sep at Museo ABC. Organisers were the Japan Foundation and Museo ABC, with the Bizen Osafune Japanese Sword Museum, the All Japan Swordsmith Association and GroundWorks. Twenty swords and lances inspired by the Rebuild films, including the Lance of Longinus, were shown with five historic blades, artwork panels and a Unit-01 figure. Prime Minister Shinzo Abe visited the exhibition on 5 May 2014. Nine images: gallery views, engraving demonstration, armour, sword cases, the Lance, visitors and the prime ministerial visit.</p><h4>Information</h4><p>See the organiser / brand announcement for details.</p><p>The European tour poster pairs Unit-01 with a Japanese sword under the French title “Evangelion et les sabres japonais”; Madrid followed Paris as dated above.</p>",
-   "<h4>概要</h4><p>国内巡回を経てパリ日本文化会館へ。新劇場版を題材にした刀剣・槍20点、古名刀5点、原画パネルを展示。</p><h4>詳細</h4><p>国際交流基金は2014年2月5日、「ヱヴァンゲリヲンと日本刀」展のパリ（4月30日–6月21日、パリ日本文化会館、内覧会4月29日）とマドリード（7月5日–9月28日、ABC Museum）開催を発表。主催は国際交流基金とABC Museum、協力は備前長船刀剣博物館、全日本刀匠会事業部、グラウンドワークス。新劇場版を題材にした刀剣・槍20点（ロンギヌスの槍を含む）、古名刀5点、原画パネル、初号機フィギュアを展示。5月5日に安倍首相が視察。画像9枚。</p><h4>関連情報</h4><p>詳細は主催者・ブランドの発表による。</p><p>欧州巡回ポスターは初号機と日本刀を主視覚とし、フランス語題「Evangelion et les sabres japonais」。パリの後はマドリード。</p>",
-   "<h4>개요</h4><p>일본 순회를 거쳐 파리 일본문화회관으로. 신극장판을 소재로 한 도검·창 20점, 옛 명도 5점, 원화 패널 전시.</p><h4>상세</h4><p>일본국제교류기금은 2014년 2월 5일 「에반게리온과 일본도」전의 파리(4월 30일–6월 21일, 파리 일본문화회관)와 마드리드(7월 5일–9월 28일, ABC Museum) 개최를 발표. 신극장판을 소재로 한 도검·창 20점(롱기누스의 창 포함), 옛 명도 5점, 원화 패널, 초호기 피규어 전시. 5월 5일 아베 총리 시찰. 이미지 9장.</p><h4>관련 정보</h4><p>자세한 내용은 주최 측·브랜드 발표를 따른다.</p><p>유럽 순회 포스터는 초호기와 일본도를 주시각으로 하고 프랑스어 제목 「Evangelion et les sabres japonais」. 파리 이후 마드리드.</p>",
-   "<h4>Resumen</h4><p>Tras Japón, la exposición llegó a París con 20 espadas y lanzas inspiradas en Eva y cinco hojas históricas.</p><h4>Detalles</h4><p>La Fundación Japón anunció el 5 feb 2014 la exposición en París (30 abr–21 jun, Maison de la culture du Japon) y Madrid (5 jul–28 sep, Museo ABC): 20 espadas y lanzas inspiradas en Rebuild, incluida la Lanza de Longinus, cinco hojas históricas y paneles. El primer ministro Abe la visitó el 5 may. Nueve imágenes.</p><h4>Información</h4><p>Véase el anuncio del organizador / la marca.</p><p>El cartel europeo une la Unidad-01 con una espada japonesa bajo el título francés «Evangelion et les sabres japonais»; Madrid siguió a París.</p>",
-   "<h4>Aperçu</h4><p>Après le Japon, l’exposition est arrivée à Paris avec 20 sabres et lances inspirés d’Eva et cinq lames historiques.</p><h4>Détails</h4><p>La Fondation du Japon a annoncé le 5 févr. 2014 l’exposition à Paris (30 avr.–21 juin, Maison de la culture du Japon) puis Madrid (5 juill.–28 sept., Museo ABC) : 20 sabres et lances inspirés de Rebuild, dont la Lance de Longinus, cinq lames historiques et des panneaux. Le Premier ministre Abe l’a visitée le 5 mai. Neuf images.</p><h4>Informations</h4><p>Voir l’annonce de l’organisateur / de la marque.</p><p>L’affiche européenne associe l’Unité-01 à un sabre japonais sous le titre « Evangelion et les sabres japonais » ; Madrid a suivi Paris.</p>"
-  ],
-  "d": [
-   "日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。",
-   "日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。",
-   "日本巡回后登陆巴黎日本文化会馆，展出以新剧场版为题的刀剑枪20件、古名刀5件与原画展板。",
-   "After touring Japan, the exhibition reached Paris with 20 Eva-inspired swords and lances, five historic blades and artwork panels.",
-   "国内巡回を経てパリ日本文化会館へ。新劇場版を題材にした刀剣・槍20点、古名刀5点、原画パネルを展示。",
-   "일본 순회를 거쳐 파리 일본문화회관으로. 신극장판을 소재로 한 도검·창 20점, 옛 명도 5점, 원화 패널 전시.",
-   "Tras Japón, la exposición llegó a París con 20 espadas y lanzas inspiradas en Eva y cinco hojas históricas.",
-   "Après le Japon, l’exposition est arrivée à Paris avec 20 sabres et lances inspirés d’Eva et cinq lames historiques."
-  ],
-  "p1": [
-   "2014年2月5日",
-   "2014年2月5日",
-   "2014年2月5日",
-   "5 Feb 2014",
-   "2014年2月5日",
-   "2014년 2월 5일",
-   "5 feb 2014",
-   "5 févr. 2014"
-  ],
-  "p2": [
-   "日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。",
-   "日本巡迴後登陸巴黎日本文化會館，展出以新劇場版為題的刀劍槍20件、古名刀5件與原畫展板。",
-   "日本巡回后登陆巴黎日本文化会馆，展出以新剧场版为题的刀剑枪20件、古名刀5件与原画展板。",
-   "After touring Japan, the exhibition reached Paris with 20 Eva-inspired swords and lances, five historic blades and artwork panels.",
-   "国内巡回を経てパリ日本文化会館へ。新劇場版を題材にした刀剣・槍20点、古名刀5点、原画パネルを展示。",
-   "일본 순회를 거쳐 파리 일본문화회관으로. 신극장판을 소재로 한 도검·창 20점, 옛 명도 5점, 원화 패널 전시.",
-   "Tras Japón, la exposición llegó a París con 20 espadas y lanzas inspiradas en Eva y cinco hojas históricas.",
-   "Après le Japon, l’exposition est arrivée à Paris avec 20 sabres et lances inspirés d’Eva et cinq lames historiques."
-  ],
-  "gal1": [
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 1",
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 1",
-   "「福音战士与日本刀展」巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日） — 图 1",
-   "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014) — Image 1",
-   "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日） — 画像 1",
-   "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일） — 이미지 1",
-   "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014) — Imagen 1",
-   "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014) — Image 1"
-  ],
-  "gal2": [
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 2",
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 2",
-   "「福音战士与日本刀展」巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日） — 图 2",
-   "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014) — Image 2",
-   "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日） — 画像 2",
-   "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일） — 이미지 2",
-   "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014) — Imagen 2",
-   "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014) — Image 2"
-  ],
-  "gal3": [
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 3",
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 3",
-   "「福音战士与日本刀展」巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日） — 图 3",
-   "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014) — Image 3",
-   "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日） — 画像 3",
-   "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일） — 이미지 3",
-   "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014) — Imagen 3",
-   "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014) — Image 3"
-  ],
-  "gal4": [
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 4",
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 4",
-   "「福音战士与日本刀展」巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日） — 图 4",
-   "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014) — Image 4",
-   "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日） — 画像 4",
-   "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일） — 이미지 4",
-   "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014) — Imagen 4",
-   "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014) — Image 4"
-  ],
-  "gal5": [
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 5",
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 5",
-   "「福音战士与日本刀展」巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日） — 图 5",
-   "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014) — Image 5",
-   "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日） — 画像 5",
-   "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일） — 이미지 5",
-   "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014) — Imagen 5",
-   "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014) — Image 5"
-  ],
-  "gal6": [
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 6",
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 6",
-   "「福音战士与日本刀展」巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日） — 图 6",
-   "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014) — Image 6",
-   "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日） — 画像 6",
-   "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일） — 이미지 6",
-   "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014) — Imagen 6",
-   "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014) — Image 6"
-  ],
-  "gal7": [
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 7",
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 7",
-   "「福音战士与日本刀展」巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日） — 图 7",
-   "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014) — Image 7",
-   "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日） — 画像 7",
-   "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일） — 이미지 7",
-   "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014) — Imagen 7",
-   "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014) — Image 7"
-  ],
-  "gal8": [
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 8",
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 8",
-   "「福音战士与日本刀展」巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日） — 图 8",
-   "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014) — Image 8",
-   "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日） — 画像 8",
-   "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일） — 이미지 8",
-   "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014) — Imagen 8",
-   "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014) — Image 8"
-  ],
-  "gal9": [
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 9",
-   "「福音戰士與日本刀展」巴黎站：巴黎日本文化會館（2014年4月30日–6月21日） — 圖 9",
-   "「福音战士与日本刀展」巴黎站：巴黎日本文化会馆（2014年4月30日–6月21日） — 图 9",
-   "Evangelion and Japanese Swords Exhibition in Paris (30 Apr–21 Jun 2014) — Image 9",
-   "「ヱヴァンゲリヲンと日本刀」展パリ会場：パリ日本文化会館（2014年4月30日–6月21日） — 画像 9",
-   "「에반게리온과 일본도」전 파리: 파리 일본문화회관（2014년 4월 30일–6월 21일） — 이미지 9",
-   "Evangelion y las espadas japonesas en París (30 abr–21 jun 2014) — Imagen 9",
-   "Evangelion et les sabres japonais à Paris (30 avr.–21 juin 2014) — Image 9"
-  ]
- },
- "related": [
-  "collab:e1",
-  "evangelion-japanese-swords-madrid-20140705"
- ]
+  "updatedAt": "2026-12-31"
 }

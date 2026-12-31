@@ -1,193 +1,267 @@
 {
- "id": "o4",
- "partners": ["scla", "new-world-daimaru"],
- "category": "events",
- "order": 126,
- "regions": [
-  "cn"
- ],
- "search": "EVA 影響 中國 EVA EXPO 上海 2013 2018 初號機雕像 |cat.impact",
- "searchIdx": 774,
- "unconfirmed": false,
- "titleFallback": "中國 EVA EXPO 巡迴與上海再辦（2013–2018）",
- "images": [
-  {
-   "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bccd1a6fe01d85e1b172eb9286eb132d.webp",
-   "alt": "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 相關圖片",
-   "altKey": "alt",
-   "strip": 0
-  },
-  {
-   "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f7e13f9be40337b6ce7d06c12c40d6dc.webp",
-   "alt": "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 相關圖片",
-   "altKey": "alt2",
-   "strip": 0
-  },
-  {
-   "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e97be73a3d19026eb24c483ffb593300.webp",
-   "alt": "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 1",
-   "altKey": "gal1",
-   "strip": 1
-  },
-  {
-   "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74ae4ac32c12fbb67e33f1e528d4067c.webp",
-   "alt": "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 2",
-   "altKey": "gal2",
-   "strip": 1
-  },
-  {
-   "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0aa82de7ad76c4c6e245be58ba526619.webp",
-   "alt": "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 3",
-   "altKey": "gal3",
-   "strip": 1
-  }
- ],
- "sources": [
-  {
-   "href": "https://www.sohu.com/a/242389712_391464",
-   "label": "www.sohu.com",
-   "publishedAt": null
-  },
-  {
-   "href": "https://www.scla.com.cn/Cn/Index/pageView/catid/2/id/25.html",
-   "label": "SCLA",
-   "publishedAt": null
-  },
-  {
-   "href": "https://weibo.com/3173412402/Alk6qeX3R",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2013-12-01"
-  },
-  {
-   "href": "https://weibo.com/3173412402/AiXXdq5jF",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2013-11-16"
-  },
-  {
-   "href": "https://weibo.com/3173412402/AfDS3Dd22",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2013-10-25"
-  },
-  {
-   "href": "https://weibo.com/3173412402/Ae1jTiQ5c",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2013-10-14"
-  },
-  {
-   "href": "https://weibo.com/3173412402/AbSQ6qaUM",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2013-09-30"
-  },
-  {
-   "href": "https://weibo.com/3173412402/A853tnARy",
-   "label": "微博 @新世纪福音战士_中国",
-   "publishedAt": "2013-09-05"
-  }
- ],
- "i18n": {
-  "t": [
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018）",
-   "中國 EVA EXPO 巡迴同上海再辦（2013–2018）",
-   "中国 EVA EXPO 巡回与上海再办（2013–2018）",
-   "EVA EXPO tours China and returns to Shanghai (2013–2018)",
-   "中国EVA EXPO巡回と上海再開催（2013–2018）",
-   "중국 EVA EXPO 순회와 상하이 재개최 (2013–2018)",
-   "EVA EXPO recorre China y vuelve a Shanghái (2013–2018)",
-   "EVA EXPO en tournée en Chine et retour à Shanghai (2013–2018)"
+  "id": "o4",
+  "partners": [
+    "scla",
+    "new-world-daimaru"
   ],
-  "o": [
-   "SCLA／上海新世界大丸百貨",
-   "SCLA／上海新世界大丸百貨",
-   "SCLA／上海新世界大丸百货",
-   "SCLA / Shanghai New World Daimaru",
-   "SCLA／上海新世界大丸百貨",
-   "SCLA/상하이 신세계 다이마루",
-   "SCLA / Shanghai New World Daimaru",
-   "SCLA / Shanghai New World Daimaru"
+  "category": "events",
+  "order": 126,
+  "regions": [
+    "cn"
   ],
-  "s": [
-   "EVA EXPO 2013年首度登陸上海並巡迴中國多城，2018年以「EVA EXPO 3.0」雙展形式重返上海新世界大丸百貨。",
-   "EVA EXPO 2013年首度登陸上海並巡迴中國多城，2018年以「EVA EXPO 3.0」雙展形式重返上海新世界大丸百貨。",
-   "EVA EXPO 2013年首度登陆上海并巡回中国多城，2018年以「EVA EXPO 3.0」双展形式重返上海新世界大丸百货。",
-   "EVA EXPO debuted in Shanghai in 2013 and toured China; in 2018 EVA EXPO 3.0 returned to Shanghai New World Daimaru as a double exhibition.",
-   "EVA EXPOは2013年に上海で初開催され中国各地を巡回、2018年に「EVA EXPO 3.0」として上海新世界大丸百貨に二展形式で戻った。",
-   "EVA EXPO는 2013년 상하이에서 처음 열려 중국 각지를 순회했고, 2018년 'EVA EXPO 3.0'으로 상하이 신세계 다이마루 백화점에 쌍전 형식으로 돌아왔다.",
-   "EVA EXPO debutó en Shanghái en 2013 y giró por China; en 2018 volvió como doble exposición EVA EXPO 3.0 a New World Daimaru.",
-   "EVA EXPO a débuté à Shanghai en 2013 et tourné en Chine ; en 2018, EVA EXPO 3.0 est revenue à New World Daimaru en double exposition."
+  "search": "EVA EXPO 中國 上海 正大廣場 新世界大丸百貨 SCLA 世紀華創 官方限定品 網上通贩 海報 文件夾 自行車 2013 2018|cat.collab",
+  "searchIdx": 774,
+  "unconfirmed": false,
+  "titleFallback": "中國 EVA EXPO 巡迴與上海再辦（2013–2018）",
+  "images": [
+    {
+      "src": "https://leliel.cdn.huanxiang.io/eva/v1/1600/img-bccd1a6fe01d85e1b172eb9286eb132d.webp",
+      "alt": "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 相關圖片",
+      "altKey": "alt",
+      "strip": 0
+    },
+    {
+      "src": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-f7e13f9be40337b6ce7d06c12c40d6dc.webp",
+      "alt": "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 相關圖片",
+      "altKey": "alt2",
+      "strip": 0
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e97be73a3d19026eb24c483ffb593300.webp",
+      "alt": "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 1",
+      "altKey": "gal1",
+      "strip": 1,
+      "stage": "2013-11-16"
+    },
+    {
+      "src": "https://sandalphon.cdn.huanxiang.io/eva/v1/1600/img-74ae4ac32c12fbb67e33f1e528d4067c.webp",
+      "alt": "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 2",
+      "altKey": "gal2",
+      "strip": 1,
+      "stage": "2013-11-16"
+    },
+    {
+      "src": "https://adam.cdn.huanxiang.io/eva/v1/1600/img-0aa82de7ad76c4c6e245be58ba526619.webp",
+      "alt": "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 3",
+      "altKey": "gal3",
+      "strip": 1,
+      "stage": "2013-11-16"
+    },
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-618f51f36d3acdd761ba9d24b2e7d766.webp",
+      "alt": "EVA大展官方限定品通贩啟動橫幅",
+      "altKey": "gal4",
+      "strip": 1,
+      "stage": "2013-12-17"
+    },
+    {
+      "src": "https://ramiel.cdn.huanxiang.io/eva/v1/1600/img-45edec9fa3f6413261fb138451026d5f.webp",
+      "alt": "初號機／二號機配色限量自行車",
+      "altKey": "gal5",
+      "strip": 1,
+      "stage": "2013-12-17"
+    }
   ],
-  "p": [
-   "<h4>聯動概要</h4><p>EVA EXPO於2013年11月16日至12月1日在上海正大廣場舉行，展出逾1,000件TV版與新劇場版相關背景、分鏡、版面、原畫、等身大模型與影片，並重現NERV本部與綾波麗房間等場景，其後巡迴中國多個城市。</p><h4>內容與展開</h4><p>2018年7月13日至8月19日，「EVA EXPO 3.0」重返上海新世界大丸百貨，以雙展形式舉行：7樓「EVA STYLE」潮流展展示聯乘IP與生活產品，B1「EVA EXHIBITION」作品展首次來到中國，展出模型玩具及初號機頭部與機體白模等。</p><h4>記錄要點</h4><p>雙展通票89人民幣，現場亦售限定商品。</p><p>上海站細節：2013年11月16日至12月1日在正大廣場9樓（陸家嘴西路168號），平日10:00–21:00購票進場，官方銷售區售自行車、99元小福袋、一番賞、電影紀念本與服裝；12月1日閉幕並預告下一站。</p><p>上海站開幕前階段：2013年10月25日公布等比例五位駕駛員立像與全球最大初號機、二號機，11月16日至12月1日在正大廣場9樓舉行。</p>",
-   "<h4>聯動概要</h4><p>EVA EXPO於2013年11月16日至12月1日在上海正大廣場舉行，展出逾1,000件TV版與新劇場版相關背景、分鏡、版面、原畫、等身大模型與影片，並重現NERV本部與綾波麗房間等場景，其後巡迴中國多個城市。</p><h4>內容同展開</h4><p>2018年7月13日至8月19日，「EVA EXPO 3.0」重返上海新世界大丸百貨，以雙展形式舉行：7樓「EVA STYLE」潮流展展示聯乘IP與生活產品，B1「EVA EXHIBITION」作品展首次來到中國，展出模型玩具及初號機頭部與機體白模等。</p><h4>記錄要點</h4><p>雙展通票89人民幣，現場亦售限定商品。</p><p>上海站細節：2013年11月16日至12月1日在正大廣場9樓（陸家嘴西路168號），平日10:00–21:00購票進場，官方銷售區售自行車、99元小福袋、一番賞、電影紀念本與服裝；12月1日閉幕並預告下一站。</p><p>上海站開幕前階段：2013年10月25日公布等比例五位駕駛員立像與全球最大初號機、二號機，11月16日至12月1日在正大廣場9樓舉行。</p>",
-   "<h4>联动概要</h4><p>EVA EXPO于2013年11月16日至12月1日在上海正大广场举行，展出逾1,000件TV版与新剧场版相关背景、分镜、版面、原画、等身大模型与影片，并重现NERV本部与绫波丽房间等场景，其后巡回中国多个城市。</p><h4>内容与展开</h4><p>2018年7月13日至8月19日，「EVA EXPO 3.0」重返上海新世界大丸百货，以双展形式举行：7楼「EVA STYLE」潮流展展示联乘IP与生活产品，B1「EVA EXHIBITION」作品展首次来到中国，展出模型玩具及初号机头部与机体白模等。</p><h4>记录要点</h4><p>双展通票89人民币，现场亦售限定商品。</p><p>上海站细节：2013年11月16日至12月1日在正大广场9楼（陆家嘴西路168号），平日10:00–21:00购票进场，官方销售区售自行车、99元小福袋、一番赏、电影纪念本与服装；12月1日闭幕并预告下一站。</p><p>上海站开幕前阶段：2013年10月25日公布等比例五位驾驶员立像与全球最大初号机、二号机，11月16日至12月1日在正大广场9楼举行。</p>",
-   "<h4>Collaboration overview</h4><p>EVA EXPO ran at Shanghai's Super Brand Mall from 16 November to 1 December 2013, showing over 1,000 backgrounds, storyboards, layouts, drawings, life-size figures and videos from the TV series and Rebuild films, recreating scenes such as NERV Headquarters and Rei's room, then touring Chinese cities.</p><h4>What was released</h4><p>From 13 July to 19 August 2018, EVA EXPO 3.0 returned to Shanghai New World Daimaru as a double exhibition: EVA STYLE on 7F showed collaboration IP and lifestyle products, while EVA EXHIBITION in B1 came to China for the first time with models, toys and Unit-01 head and body prototypes.</p><h4>Record notes</h4><p>The combined ticket cost 89 yuan, with exclusive goods on sale.</p><p>Shanghai details: 16 Nov–1 Dec 2013, Super Brand Mall 9F (168 Lujiazui West Road), weekday entry 10:00–21:00; official shop sold bicycles, 99-yuan lucky bags, Ichiban Kuji, film book and apparel; closed 1 Dec with the next stop teased.</p><p>Shanghai pre-opening stage: life-size figures of the five pilots and the world’s largest Unit-01 and Unit-02 were announced on 25 Oct 2013 for Super Brand Mall 9F, 16 Nov–1 Dec.</p>",
-   "<h4>コラボ概要</h4><p>EVA EXPOは2013年11月16日～12月1日に上海・正大広場で開催され、TV版と新劇場版の背景、絵コンテ、レイアウト、原画、等身大フィギュア、映像など1,000点超を展示し、NERV本部や綾波レイの部屋などを再現、その後中国各地を巡回した。2018年7月13日～8月19日、「EVA EXPO 3.0」は上海新世界大丸百貨に戻り二展形式で開催。</p><h4>内容と展開</h4><p>7階「EVA STYLE」潮流展はコラボIPと生活製品、B1「EVA EXHIBITION」作品展は中国初開催で模型玩具や初号機頭部・機体の白模型などを展示した。</p><h4>記録メモ</h4><p>二展通票は89元で限定グッズも販売された。</p><p>上海会場：2013年11月16日–12月1日正大広場9階（陸家嘴西路168号）、平日10:00–21:00入場、公式販売区で自転車・99元小福袋・一番くじ・映画記念本・服飾を販売、12月1日閉幕し次会場を予告。</p><p>上海開幕前段階：2013年10月25日に等身大パイロット5人の立像と世界最大初号機・2号機を発表、11月16日–12月1日に正大広場9階で開催。</p>",
-   "<h4>콜라보 개요</h4><p>EVA EXPO는 2013년 11월 16일~12월 1일 상하이 정대광장에서 열려 TV판과 신극장판의 배경, 콘티, 레이아웃, 원화, 등신대 피규어, 영상 등 1,000점 넘게 전시하고 NERV 본부와 아야나미 레이의 방 등을 재현한 뒤 중국 각지를 순회했다.2018년 7월 13일~8월 19일 'EVA EXPO 3.0'은 상하이 신세계 다이마루 백화점으로 돌아와 쌍전 형식으로 열렸다.</p><h4>내용과 전개</h4><p>7층 'EVA STYLE' 조류전은 콜라보 IP와 생활제품, B1 'EVA EXHIBITION' 작품전은 중국 첫 개최로 모형 완구와 초호기 머리·기체 백모형 등을 전시했다.</p><h4>기록 요점</h4><p>쌍전 통표는 89위안이며 한정 굿즈도 판매됐다.</p><p>상하이: 2013년 11월 16일–12월 1일 정대광장 9층(루자쭈이서로 168호), 평일 10:00–21:00 입장, 공식 판매 구역에서 자전거·99위안 럭키백·이치방쿠지·영화 기념본·의류 판매, 12월 1일 폐막·다음 개최지 예고.</p><p>상하이 개막 전 단계: 2013년 10월 25일 등신대 파일럿 5인 입상과 세계 최대 초호기·2호기 발표, 11월 16일–12월 1일 정대광장 9층 개최.</p>",
-   "<h4>Resumen de la colaboración</h4><p>EVA EXPO se celebró en Super Brand Mall de Shanghái del 16 de noviembre al 1 de diciembre de 2013, con más de 1.000 fondos, storyboards, layouts, dibujos, figuras a tamaño real y vídeos de la serie y Rebuild, recreando el Cuartel General de NERV y la habitación de Rei, y giró por ciudades chinas.</p><h4>Contenido y despliegue</h4><p>Del 13 de julio al 19 de agosto de 2018, EVA EXPO 3.0 volvió a Shanghai New World Daimaru como doble exposición: EVA STYLE en 7F mostró IP de colaboración y productos de estilo de vida, y EVA EXHIBITION en B1 llegó por primera vez a China con modelos, juguetes y prototipos de cabeza y cuerpo de Unidad-01.</p><h4>Notas del registro</h4><p>La entrada combinada costaba 89 yuanes.</p><p>Shanghái: 16 nov–1 dic 2013, Super Brand Mall 9F, ingreso entre semana 10:00–21:00; tienda con bicicletas, bolsas de 99 yuanes, Ichiban Kuji, libro y ropa; cierre 1 dic.</p><p>Etapa previa Shanghái: figuras a tamaño real de los cinco pilotos y las Unidad-01 y Unidad-02 más grandes anunciadas el 25 oct 2013 para Super Brand Mall 9F, 16 nov–1 dic.</p>",
-   "<h4>Aperçu de la collaboration</h4><p>EVA EXPO s'est tenue au Super Brand Mall de Shanghai du 16 novembre au 1er décembre 2013, avec plus de 1 000 décors, storyboards, layouts, dessins, figurines grandeur nature et vidéos de la série et des films Rebuild, recréant le Quartier général de la NERV et la chambre de Rei, puis a tourné en Chine.Du 13 juillet au 19 août 2018, EVA EXPO 3.0 est revenue à Shanghai New World Daimaru en double exposition : EVA STYLE au 7e étage, IP de collaboration et produits lifestyle ;</p><h4>Contenu et déploiement</h4><p>EVA EXHIBITION au sous-sol, première en Chine, modèles, jouets et prototypes tête et corps de l'Unité-01.</p><h4>Notes du registre</h4><p>Billet combiné 89 yuans.</p><p>Shanghai : 16 nov.–1er déc. 2013, Super Brand Mall 9e étage, entrée en semaine 10 h–21 h ; boutique avec vélos, pochettes 99 yuans, Ichiban Kuji, livre et vêtements ; clôture 1er déc.</p><p>Étape pré-ouverture Shanghai : statues grandeur nature des cinq pilotes et plus grandes Unité-01 et Unité-02 annoncées le 25 oct. 2013 au Super Brand Mall 9e, 16 nov.–1er déc.</p>"
+  "sources": [
+    {
+      "href": "https://www.sohu.com/a/242389712_391464",
+      "label": "www.sohu.com",
+      "publishedAt": null
+    },
+    {
+      "href": "https://www.scla.com.cn/Cn/Index/pageView/catid/2/id/25.html",
+      "label": "SCLA",
+      "publishedAt": null
+    },
+    {
+      "href": "https://weibo.com/3173412402/Alk6qeX3R",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-12-01"
+    },
+    {
+      "href": "https://weibo.com/3173412402/AiXXdq5jF",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-11-16"
+    },
+    {
+      "href": "https://weibo.com/3173412402/AfDS3Dd22",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-10-25"
+    },
+    {
+      "href": "https://weibo.com/3173412402/Ae1jTiQ5c",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-10-14"
+    },
+    {
+      "href": "https://weibo.com/3173412402/AbSQ6qaUM",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-09-30"
+    },
+    {
+      "href": "https://weibo.com/3173412402/A853tnARy",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-09-05"
+    },
+    {
+      "href": "https://weibo.com/3173412402/AnHTcxhvY",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-12-17"
+    },
+    {
+      "href": "https://weibo.com/3173412402/AnSkLmVDI",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-12-18"
+    },
+    {
+      "href": "https://weibo.com/3173412402/Ao9hKmLdV",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-12-20"
+    },
+    {
+      "href": "https://weibo.com/3173412402/AoF9EmWwy",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-12-23"
+    },
+    {
+      "href": "https://weibo.com/3173412402/ApQbdfmb0",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2013-12-31"
+    },
+    {
+      "href": "https://weibo.com/3173412402/AqiKlp6sw",
+      "label": "微博 @新世纪福音战士_中国",
+      "publishedAt": "2014-01-03"
+    }
   ],
-  "alt": [
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 相關圖片",
-   "中國 EVA EXPO 巡迴同上海再辦（2013–2018） — 相關圖片",
-   "中国 EVA EXPO 巡回与上海再办（2013–2018） — 相关图片",
-   "EVA EXPO tours China and returns to Shanghai (2013–2018) — related image",
-   "中国EVA EXPO巡回と上海再開催（2013–2018） — 関連画像",
-   "중국 EVA EXPO 순회와 상하이 재개최 (2013–2018) — 관련 이미지",
-   "EVA EXPO recorre China y vuelve a Shanghái (2013–2018) — imagen relacionada",
-   "EVA EXPO en tournée en Chine et retour à Shanghai (2013–2018) — image associée"
+  "i18n": {
+    "t": [
+      "中國 EVA EXPO 巡迴與上海再辦（2013–2018）",
+      "中國 EVA EXPO 巡迴與上海再辦（2013–2018）",
+      "中国 EVA EXPO 巡回与上海再办（2013–2018）",
+      "EVA EXPO tours China and returns to Shanghai (2013–2018)",
+      "中国EVA EXPO巡回と上海再開催（2013–2018）",
+      "중국 EVA EXPO 순회와 상하이 재개최 (2013–2018)",
+      "EVA EXPO recorre China y vuelve a Shanghái (2013–2018)",
+      "EVA EXPO en tournée en Chine et retour à Shanghai (2013–2018)"
+    ],
+    "o": [
+      "SCLA 世紀華創 上海新世界大丸百貨 EVA EXPO 正大廣場 官方限定品 網上通贩 海報 文件夾 自行車",
+      "SCLA 世紀華創 上海新世界大丸百貨 EVA EXPO 正大廣場 官方限定品 網上通贩 海報 文件夾 自行車",
+      "SCLA 世纪华创 上海新世界大丸百货 EVA EXPO 正大广场 官方限定品 网上通贩 海报 文件夹 自行车",
+      "SCLA Century Huachuang Shanghai New World Daimaru EVA EXPO Super Brand Mall official limited goods online sale posters folders bicycles",
+      "SCLA 世紀華創 上海新世界大丸百貨 EVA大展 正大広場 公式限定グッズ オンライン販売 ポスター クリアファイル 自転車",
+      "SCLA 세기화창 상하이 신세계 다이마루 EVA EXPO 정대광장 공식 한정 상품 온라인 판매 포스터 파일 자전거",
+      "SCLA Century Huachuang New World Daimaru Shanghái EVA EXPO Super Brand Mall productos limitados oficiales venta en línea pósteres carpetas bicicletas",
+      "SCLA Century Huachuang New World Daimaru Shanghai EVA EXPO Super Brand Mall produits limités officiels vente en ligne affiches pochettes vélos"
+    ],
+    "s": [
+      "EVA EXPO 2013年首度登陸上海並巡迴中國多城，2018年以「EVA EXPO 3.0」雙展形式重返上海新世界大丸百貨。",
+      "EVA EXPO 2013年首度登陸上海並巡迴中國多城，2018年以「EVA EXPO 3.0」雙展形式重返上海新世界大丸百貨。",
+      "EVA EXPO 2013年首度登陆上海并巡回中国多城，2018年以「EVA EXPO 3.0」双展形式重返上海新世界大丸百货。",
+      "EVA EXPO debuted in Shanghai in 2013 and toured China; in 2018 EVA EXPO 3.0 returned to Shanghai New World Daimaru as a double exhibition.",
+      "EVA EXPOは2013年に上海で初開催され中国各地を巡回、2018年に「EVA EXPO 3.0」として上海新世界大丸百貨に二展形式で戻った。",
+      "EVA EXPO는 2013년 상하이에서 처음 열려 중국 각지를 순회했고, 2018년 'EVA EXPO 3.0'으로 상하이 신세계 다이마루 백화점에 쌍전 형식으로 돌아왔다.",
+      "EVA EXPO debutó en Shanghái en 2013 y giró por China; en 2018 volvió como doble exposición EVA EXPO 3.0 a New World Daimaru.",
+      "EVA EXPO a débuté à Shanghai en 2013 et tourné en Chine ; en 2018, EVA EXPO 3.0 est revenue à New World Daimaru en double exposition."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>EVA EXPO 於 2013 年 11 月 16 日至 12 月 1 日在上海正大廣場首展，其後巡迴中國多個城市，官方限定品亦經世紀華創官方淘寶店網上通贩；2018 年「EVA EXPO 3.0」以雙展形式重返上海新世界大丸百貨。</p><h4>內容與展開</h4><p>以下按公布日期由新至舊記錄各階段。</p><h4>2018-07-13｜EVA EXPO 3.0 重返上海</h4><p>2018 年 7 月 13 日至 8 月 19 日，「EVA EXPO 3.0」在上海新世界大丸百貨以雙展形式舉行：7 樓「EVA STYLE」潮流展展示聯乘 IP 與生活產品，B1「EVA EXHIBITION」作品展首次來到中國，展出模型玩具及初號機頭部與機體白模等。雙展通票 89 人民幣，現場亦售限定商品。</p><h4>2013-12-17｜官方限定品網上通贩</h4><p>2013 年 12 月 17 日官方限定品網上通贩啟動，經世紀華創官方淘寶店銷售；12 月 20 日推出海報 5 款套裝及文件夾套裝，12 月 31 日限量自行車只剩十幾台、預計 2014 年 2 月發貨，2014 年 1 月 3 日再公布羅森限定品將在同一淘寶店銷售。詳見<a href=\"/news/eva-expo-official-goods-online-sale-poster-and-folder-sets-limited-bicycles-and/\">2013 年 12 月 17 日記錄</a>。</p><h4>2013-11-16｜上海站開幕</h4><p>2013 年 11 月 16 日至 12 月 1 日上海站於正大廣場 9 樓（陸家嘴西路 168 號）舉行，展出逾 1,000 件 TV 版與新劇場版相關背景、分鏡、原畫、等身大模型與影片，重現 NERV 本部與綾波麗房間，並有初號機頭顱、駕駛艙與燈光秀；平日 10:00–21:00 購票進場，官方銷售區售自行車、99 元小福袋、一番賞、電影紀念本與服裝。開幕前 10 月 25 日已公布等比例五位駕駛員立像與全球最大初號機、二號機。12 月 1 日閉幕並預告下一站。詳見<a href=\"/news/neon-genesis-evangelion-expo-shanghai-super-brand-mall-9f-16-nov-1-dec-2013/\">2013 年 11 月 16 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>EVA EXPO 於 2013 年 11 月 16 日至 12 月 1 日在上海正大廣場首展，其後巡迴中國多個城市，官方限定品亦經世紀華創官方淘寶店網上通贩；2018 年「EVA EXPO 3.0」以雙展形式重返上海新世界大丸百貨。</p><h4>內容與展開</h4><p>以下按公布日期由新至舊記錄各階段。</p><h4>2018-07-13｜EVA EXPO 3.0 重返上海</h4><p>2018 年 7 月 13 日至 8 月 19 日，「EVA EXPO 3.0」在上海新世界大丸百貨以雙展形式舉行：7 樓「EVA STYLE」潮流展展示聯乘 IP 與生活產品，B1「EVA EXHIBITION」作品展首次來到中國，展出模型玩具及初號機頭部與機體白模等。雙展通票 89 人民幣，現場亦售限定商品。</p><h4>2013-12-17｜官方限定品網上通贩</h4><p>2013 年 12 月 17 日官方限定品網上通贩啟動，經世紀華創官方淘寶店銷售；12 月 20 日推出海報 5 款套裝及文件夾套裝，12 月 31 日限量自行車只剩十幾台、預計 2014 年 2 月發貨，2014 年 1 月 3 日再公布羅森限定品將在同一淘寶店銷售。詳見<a href=\"/news/eva-expo-official-goods-online-sale-poster-and-folder-sets-limited-bicycles-and/\">2013 年 12 月 17 日記錄</a>。</p><h4>2013-11-16｜上海站開幕</h4><p>2013 年 11 月 16 日至 12 月 1 日上海站於正大廣場 9 樓（陸家嘴西路 168 號）舉行，展出逾 1,000 件 TV 版與新劇場版相關背景、分鏡、原畫、等身大模型與影片，重現 NERV 本部與綾波麗房間，並有初號機頭顱、駕駛艙與燈光秀；平日 10:00–21:00 購票進場，官方銷售區售自行車、99 元小福袋、一番賞、電影紀念本與服裝。開幕前 10 月 25 日已公布等比例五位駕駛員立像與全球最大初號機、二號機。12 月 1 日閉幕並預告下一站。詳見<a href=\"/news/neon-genesis-evangelion-expo-shanghai-super-brand-mall-9f-16-nov-1-dec-2013/\">2013 年 11 月 16 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>EVA EXPO 于 2013 年 11 月 16 日至 12 月 1 日在上海正大广场首展，其后巡回中国多个城市，官方限定品亦经世纪华创官方淘宝店网上通贩；2018 年「EVA EXPO 3.0」以双展形式重返上海新世界大丸百货。</p><h4>内容与展开</h4><p>以下按公布日期由新至旧记录各阶段。</p><h4>2018-07-13｜EVA EXPO 3.0 重返上海</h4><p>2018 年 7 月 13 日至 8 月 19 日，「EVA EXPO 3.0」在上海新世界大丸百货以双展形式举行：7 楼「EVA STYLE」潮流展展示联乘 IP 与生活产品，B1「EVA EXHIBITION」作品展首次来到中国，展出模型玩具及初号机头部与机体白模等。双展通票 89 人民币，现场亦售限定商品。</p><h4>2013-12-17｜官方限定品网上通贩</h4><p>2013 年 12 月 17 日官方限定品网上通贩启动，经世纪华创官方淘宝店销售；12 月 20 日推出海报 5 款套装及文件夹套装，12 月 31 日限量自行车只剩十几台、预计 2014 年 2 月发货，2014 年 1 月 3 日再公布罗森限定品将在同一淘宝店销售。详见<a href=\"/news/eva-expo-official-goods-online-sale-poster-and-folder-sets-limited-bicycles-and/\">2013 年 12 月 17 日记录</a>。</p><h4>2013-11-16｜上海站开幕</h4><p>2013 年 11 月 16 日至 12 月 1 日上海站于正大广场 9 楼（陆家嘴西路 168 号）举行，展出逾 1,000 件 TV 版与新剧场版相关背景、分镜、原画、等身大模型与影片，重现 NERV 本部与绫波丽房间，并有初号机头颅、驾驶舱与灯光秀；平日 10:00–21:00 购票进场，官方销售区售自行车、99 元小福袋、一番赏、电影纪念本与服装。开幕前 10 月 25 日已公布等比例五位驾驶员立像与全球最大初号机、二号机。12 月 1 日闭幕并预告下一站。详见<a href=\"/news/neon-genesis-evangelion-expo-shanghai-super-brand-mall-9f-16-nov-1-dec-2013/\">2013 年 11 月 16 日记录</a>。</p>",
+      "<h4>Overview</h4><p>EVA EXPO first ran at Super Brand Mall, Shanghai, from 16 November to 1 December 2013, then toured cities across China, with official limited goods also sold online through Century Huachuang’s Taobao store; in 2018 EVA EXPO 3.0 returned to Shanghai New World Daimaru as a double exhibition.</p><h4>Content</h4><p>Stages are listed newest first by announcement date.</p><h4>2018-07-13 | EVA EXPO 3.0 returns to Shanghai</h4><p>From 13 July to 19 August 2018, EVA EXPO 3.0 ran as a double exhibition at Shanghai New World Daimaru: EVA STYLE on the 7th floor showed collaboration IPs and lifestyle products, while EVA EXHIBITION in B1, in China for the first time, showed model toys and white models of Unit-01’s head and body. A combined ticket cost 89 yuan, and limited goods were sold on site.</p><h4>2013-12-17 | Official limited goods sold online</h4><p>Online sales of official limited goods began on 17 December 2013 through Century Huachuang’s official Taobao store; a five-poster set and a folder set followed on 20 December, only a dozen or so limited bicycles remained on 31 December for February 2014 delivery, and on 3 January 2014 Lawson limited goods were announced for the same store. See the <a href=\"/news/eva-expo-official-goods-online-sale-poster-and-folder-sets-limited-bicycles-and/\">17 December 2013 record</a>.</p><h4>2013-11-16 | Shanghai stop opens</h4><p>The Shanghai stop ran from 16 November to 1 December 2013 on the 9th floor of Super Brand Mall (168 Lujiazui West Road), with over 1,000 items of backgrounds, storyboards, key animation, life-size models and video from the TV series and new films, recreations of NERV HQ and Rei’s room, Unit-01’s head, an entry plug cockpit and a light show; weekday entry was 10:00–21:00, and the official sales area sold bicycles, 99-yuan lucky bags, Ichiban Kuji, a film memorial book and clothing. Life-size statues of the five pilots and the world’s largest Unit-01 and Unit-02 had been announced on 25 October. It closed on 1 December with the next stop teased. See the <a href=\"/news/neon-genesis-evangelion-expo-shanghai-super-brand-mall-9f-16-nov-1-dec-2013/\">16 November 2013 record</a>.</p>",
+      "<h4>概要</h4><p>EVA EXPOは2013年11月16日から12月1日まで上海・正大広場で初開催され、その後中国各地を巡回、公式限定グッズは世紀華創公式タオバオ店でもオンライン販売された。2018年には「EVA EXPO 3.0」が上海新世界大丸百貨に二展形式で戻った。</p><h4>内容と展開</h4><p>以下、発表日の新しい順に各段階を記録する。</p><h4>2018-07-13｜EVA EXPO 3.0が上海へ再来</h4><p>2018年7月13日から8月19日まで、「EVA EXPO 3.0」が上海新世界大丸百貨で二展形式で開催された。7階「EVA STYLE」潮流展ではコラボIPと生活用品、B1「EVA EXHIBITION」作品展は中国初開催で模型玩具や初号機頭部・機体の白模型などを展示した。二展通し券は89人民元、会場では限定グッズも販売された。</p><h4>2013-12-17｜公式限定グッズのオンライン販売</h4><p>2013年12月17日に公式限定グッズのオンライン販売が世紀華創公式タオバオ店で開始され、12月20日にポスター5種セットとクリアファイルセット、12月31日には限定自転車が十数台のみ残り2014年2月発送予定、2014年1月3日にはローソン限定グッズも同店で販売されると発表された。詳しくは<a href=\"/news/eva-expo-official-goods-online-sale-poster-and-folder-sets-limited-bicycles-and/\">2013年12月17日の記録</a>。</p><h4>2013-11-16｜上海会場開幕</h4><p>上海会場は2013年11月16日から12月1日まで正大広場9階（陸家嘴西路168号）で開催され、TV版と新劇場版の背景・絵コンテ・原画・等身大模型・映像など1,000点超を展示、NERV本部と綾波レイの部屋の再現、初号機頭部、コックピット、ライトショーがあった。平日入場は10:00–21:00、公式販売エリアでは自転車、99元小福袋、一番くじ、映画記念本、衣類を販売。開幕前の10月25日には等身大のパイロット5人の立像と世界最大の初号機・2号機が発表されていた。12月1日に閉幕し次会場が予告された。詳しくは<a href=\"/news/neon-genesis-evangelion-expo-shanghai-super-brand-mall-9f-16-nov-1-dec-2013/\">2013年11月16日の記録</a>。</p>",
+      "<h4>개요</h4><p>EVA EXPO는 2013년 11월 16일부터 12월 1일까지 상하이 정대광장에서 처음 열려 중국 각지를 순회했고, 공식 한정 상품은 세기화창 공식 타오바오 상점에서도 온라인 판매됐다. 2018년에는 EVA EXPO 3.0이 상하이 신세계 다이마루 백화점에 쌍전 형식으로 돌아왔다.</p><h4>내용과 전개</h4><p>아래는 발표일 최신순으로 각 단계를 기록한다.</p><h4>2018-07-13｜EVA EXPO 3.0 상하이 재개최</h4><p>2018년 7월 13일부터 8월 19일까지 EVA EXPO 3.0이 상하이 신세계 다이마루 백화점에서 쌍전 형식으로 열렸다. 7층 EVA STYLE 트렌드전은 콜라보 IP와 생활용품을, B1 EVA EXHIBITION 작품전은 중국 첫 개최로 모형 완구와 초호기 머리·기체 백모형 등을 전시했다. 쌍전 통합권은 89위안, 현장에서 한정 상품도 판매됐다.</p><h4>2013-12-17｜공식 한정 상품 온라인 판매</h4><p>2013년 12월 17일 공식 한정 상품 온라인 판매가 세기화창 공식 타오바오 상점에서 시작됐고, 12월 20일 포스터 5종 세트와 파일 세트, 12월 31일에는 한정 자전거가 십여 대만 남아 2014년 2월 발송 예정이었으며, 2014년 1월 3일 로손 한정 상품도 같은 상점에서 판매된다고 발표됐다. 자세한 내용은 <a href=\"/news/eva-expo-official-goods-online-sale-poster-and-folder-sets-limited-bicycles-and/\">2013년 12월 17일 기록</a> 참조.</p><h4>2013-11-16｜상하이 개막</h4><p>상하이 전시는 2013년 11월 16일부터 12월 1일까지 정대광장 9층(루자쭈이 서로 168호)에서 열려 TV판과 신극장판의 배경·콘티·원화·등신대 모형·영상 등 1,000점 이상을 전시하고 NERV 본부와 아야나미 레이의 방 재현, 초호기 머리, 조종석, 라이트쇼를 선보였다. 평일 입장은 10:00–21:00, 공식 판매 구역에서는 자전거, 99위안 소형 럭키백, 이치반쿠지, 영화 기념본, 의류를 판매했다. 개막 전 10월 25일에는 등신대 파일럿 5인 입상과 세계 최대 초호기·2호기가 발표됐다. 12월 1일 폐막하며 다음 개최지가 예고됐다. 자세한 내용은 <a href=\"/news/neon-genesis-evangelion-expo-shanghai-super-brand-mall-9f-16-nov-1-dec-2013/\">2013년 11월 16일 기록</a> 참조.</p>",
+      "<h4>Resumen</h4><p>EVA EXPO se celebró primero en Super Brand Mall, Shanghái, del 16 de noviembre al 1 de diciembre de 2013, giró por ciudades de China y vendió productos limitados oficiales en línea en la tienda Taobao de Century Huachuang; en 2018, EVA EXPO 3.0 volvió a New World Daimaru de Shanghái como doble exposición.</p><h4>Contenido</h4><p>Las etapas se listan de la más reciente a la más antigua por fecha de anuncio.</p><h4>2018-07-13 | EVA EXPO 3.0 vuelve a Shanghái</h4><p>Del 13 de julio al 19 de agosto de 2018, EVA EXPO 3.0 se presentó como doble exposición en New World Daimaru de Shanghái: EVA STYLE, en la planta 7, mostró IP de colaboración y productos de estilo de vida, y EVA EXHIBITION, en B1 y por primera vez en China, juguetes de modelismo y modelos blancos de la cabeza y el cuerpo de la Unidad-01. El pase combinado costaba 89 yuanes y se vendían productos limitados.</p><h4>2013-12-17 | Venta en línea de productos limitados oficiales</h4><p>La venta en línea de productos limitados oficiales comenzó el 17 de diciembre de 2013 en la tienda oficial Taobao de Century Huachuang; el 20 de diciembre llegaron un set de cinco pósteres y un set de carpetas, el 31 de diciembre quedaban una docena de bicicletas limitadas para entrega en febrero de 2014, y el 3 de enero de 2014 se anunciaron productos limitados Lawson en la misma tienda. Véase el <a href=\"/news/eva-expo-official-goods-online-sale-poster-and-folder-sets-limited-bicycles-and/\">registro del 17 de diciembre de 2013</a>.</p><h4>2013-11-16 | Apertura en Shanghái</h4><p>La parada de Shanghái duró del 16 de noviembre al 1 de diciembre de 2013 en la planta 9 de Super Brand Mall (168 Lujiazui West Road), con más de 1.000 fondos, storyboards, animación clave, modelos a tamaño real y vídeo de la serie de TV y las nuevas películas, recreaciones del cuartel de NERV y la habitación de Rei, la cabeza de la Unidad-01, una cabina y un espectáculo de luces; entre semana se entraba de 10:00 a 21:00 y la zona oficial vendía bicicletas, bolsas sorpresa de 99 yuanes, Ichiban Kuji, un libro memorial y ropa. El 25 de octubre se habían anunciado estatuas a tamaño real de los cinco pilotos y la Unidad-01 y Unidad-02 más grandes del mundo. Cerró el 1 de diciembre anunciando la siguiente parada. Véase el <a href=\"/news/neon-genesis-evangelion-expo-shanghai-super-brand-mall-9f-16-nov-1-dec-2013/\">registro del 16 de noviembre de 2013</a>.</p>",
+      "<h4>Aperçu</h4><p>EVA EXPO a d’abord eu lieu au Super Brand Mall de Shanghai du 16 novembre au 1er décembre 2013, puis a tourné dans des villes de Chine, avec des produits limités officiels vendus en ligne sur la boutique Taobao de Century Huachuang ; en 2018, EVA EXPO 3.0 est revenue au New World Daimaru de Shanghai en double exposition.</p><h4>Contenu</h4><p>Les étapes sont listées de la plus récente à la plus ancienne par date d’annonce.</p><h4>2018-07-13 | EVA EXPO 3.0 revient à Shanghai</h4><p>Du 13 juillet au 19 août 2018, EVA EXPO 3.0 a eu lieu en double exposition au New World Daimaru de Shanghai : EVA STYLE, au 7e étage, présentait des IP en collaboration et des produits lifestyle, et EVA EXHIBITION, au B1 et pour la première fois en Chine, des jouets de modélisme et des modèles blancs de la tête et du corps de l’Unité-01. Le billet combiné coûtait 89 yuans et des produits limités étaient vendus sur place.</p><h4>2013-12-17 | Vente en ligne des produits limités officiels</h4><p>La vente en ligne des produits limités officiels a commencé le 17 décembre 2013 sur la boutique Taobao officielle de Century Huachuang ; un set de cinq affiches et un set de pochettes ont suivi le 20 décembre, il ne restait qu’une douzaine de vélos limités le 31 décembre pour une livraison en février 2014, et le 3 janvier 2014 des produits limités Lawson ont été annoncés dans la même boutique. Voir le <a href=\"/news/eva-expo-official-goods-online-sale-poster-and-folder-sets-limited-bicycles-and/\">compte rendu du 17 décembre 2013</a>.</p><h4>2013-11-16 | Ouverture à Shanghai</h4><p>L’étape de Shanghai a duré du 16 novembre au 1er décembre 2013 au 9e étage du Super Brand Mall (168 Lujiazui West Road), avec plus de 1 000 décors, storyboards, animations clés, modèles grandeur nature et vidéos de la série TV et des nouveaux films, des reconstitutions du QG de la NERV et de la chambre de Rei, la tête de l’Unité-01, un cockpit et un spectacle de lumières ; l’entrée en semaine était de 10 h à 21 h, et la zone de vente officielle proposait vélos, pochettes surprises à 99 yuans, Ichiban Kuji, un livre memorial et des vêtements. Les statues grandeur nature des cinq pilotes et les plus grandes Unité-01 et Unité-02 du monde avaient été annoncées le 25 octobre. Elle a fermé le 1er décembre en annonçant l’étape suivante. Voir le <a href=\"/news/neon-genesis-evangelion-expo-shanghai-super-brand-mall-9f-16-nov-1-dec-2013/\">compte rendu du 16 novembre 2013</a>.</p>"
+    ],
+    "alt": [
+      "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 相關圖片",
+      "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 相關圖片",
+      "中国 EVA EXPO 巡回与上海再办（2013–2018） — 相关图片",
+      "EVA EXPO tours China and returns to Shanghai (2013–2018) — related image",
+      "中国EVA EXPO巡回と上海再開催（2013–2018） — 関連画像",
+      "중국 EVA EXPO 순회와 상하이 재개최 (2013–2018) — 관련 이미지",
+      "EVA EXPO recorre China y vuelve a Shanghái (2013–2018) — imagen relacionada",
+      "EVA EXPO en tournée en Chine et retour à Shanghai (2013–2018) — image associée"
+    ],
+    "alt2": [
+      "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 相關圖片",
+      "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 相關圖片",
+      "中国 EVA EXPO 巡回与上海再办（2013–2018） — 相关图片",
+      "EVA EXPO tours China and returns to Shanghai (2013–2018) — related image",
+      "中国EVA EXPO巡回と上海再開催（2013–2018） — 関連画像",
+      "중국 EVA EXPO 순회와 상하이 재개최 (2013–2018) — 관련 이미지",
+      "EVA EXPO recorre China y vuelve a Shanghái (2013–2018) — imagen relacionada",
+      "EVA EXPO en tournée en Chine et retour à Shanghai (2013–2018) — image associée"
+    ],
+    "gal1": [
+      "EVA大展上海站：上海站標誌",
+      "EVA大展上海站：上海站標誌",
+      "EVA大展上海站：上海站标志",
+      "EVA Expo Shanghai: Shanghai stop sign",
+      "EVA大展上海：上海站ロゴ",
+      "EVA 대전 상하이: 상하이역 로고",
+      "EVA Expo Shanghái: logotipo de la parada de Shanghái",
+      "EVA Expo Shanghai : logo de l’étape de Shanghai"
+    ],
+    "gal2": [
+      "EVA大展上海站：官方限定小福袋99元價牌",
+      "EVA大展上海站：官方限定小福袋99元價牌",
+      "EVA大展上海站：官方限定小福袋99元价牌",
+      "EVA Expo Shanghai: official limited lucky-bag 99-yuan sign",
+      "EVA大展上海：公式限定小福袋99元表示",
+      "EVA 대전 상하이: 공식 한정 소형 럭키백 99위안 안내판",
+      "EVA Expo Shanghái: cartel de bolsa sorpresa limitada oficial de 99 yuanes",
+      "EVA Expo Shanghai : panneau du sac surprise limité officiel à 99 yuans"
+    ],
+    "gal3": [
+      "EVA大展上海站：官方銷售區",
+      "EVA大展上海站：官方銷售區",
+      "EVA大展上海站：官方销售区",
+      "EVA Expo Shanghai: official sales area",
+      "EVA大展上海：公式販売エリア",
+      "EVA 대전 상하이: 공식 판매 구역",
+      "EVA Expo Shanghái: zona oficial de ventas",
+      "EVA Expo Shanghai : zone de vente officielle"
+    ],
+    "gal4": [
+      "EVA大展官方限定品通贩啟動橫幅",
+      "EVA大展官方限定品通贩啟動橫幅",
+      "EVA大展官方限定品通贩启动横幅",
+      "EVA Expo official limited goods online-sale launch banner",
+      "EVA大展公式限定グッズオンライン販売開始バナー",
+      "EVA 대전 공식 한정 상품 온라인 판매 시작 배너",
+      "Banner de inicio de la venta en línea de productos limitados oficiales EVA Expo",
+      "Bannière de lancement de la vente en ligne des produits limités officiels EVA Expo"
+    ],
+    "gal5": [
+      "初號機／二號機配色限量自行車",
+      "初號機／二號機配色限量自行車",
+      "初号机／二号机配色限量自行车",
+      "Limited bicycles in Unit-01 and Unit-02 colours",
+      "初号機／2号機カラーの限定自転車",
+      "초호기/2호기 색상 한정 자전거",
+      "Bicicletas limitadas en colores Unidad-01 y Unidad-02",
+      "Vélos limités aux couleurs Unité-01 et Unité-02"
+    ]
+  },
+  "extraCloseDiv": false,
+  "publishedAt": "2013-09-05",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2013-11-16",
+    "end": "2018-08-19"
+  },
+  "coverage": {
+    "sourceImages": 7,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch91 group C: Shanghai news holds 143 images; card gallery stays selective per existing pattern (5 existing kept, gal1-gal3 recaptioned from Shanghai news and stage-tagged 2013-11-16) plus 2 online-sale images (launch banner, limited bicycles) stage-tagged 2013-12-17; remaining images stay in the linked news records. Online-sale stage added, search cat fixed to cat.collab, eventPeriod widened to whole 2013-2018 span."
+  },
+  "related": [
+    "news:eva-expo-shanghai-20131116",
+    "news:eva-expo-limited-goods-online-sale-20131223"
   ],
-  "alt2": [
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 相關圖片",
-   "中國 EVA EXPO 巡迴同上海再辦（2013–2018） — 相關圖片",
-   "中国 EVA EXPO 巡回与上海再办（2013–2018） — 相关图片",
-   "EVA EXPO tours China and returns to Shanghai (2013–2018) — related image",
-   "中国EVA EXPO巡回と上海再開催（2013–2018） — 関連画像",
-   "중국 EVA EXPO 순회와 상하이 재개최 (2013–2018) — 관련 이미지",
-   "EVA EXPO recorre China y vuelve a Shanghái (2013–2018) — imagen relacionada",
-   "EVA EXPO en tournée en Chine et retour à Shanghai (2013–2018) — image associée"
-  ],
-  "gal1": [
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 1",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 1",
-   "中国 EVA EXPO 巡回与上海再办（2013–2018） — 图 1",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — Image 1",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 画像 1",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 이미지 1",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — Imagen 1",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — Image 1"
-  ],
-  "gal2": [
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 2",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 2",
-   "中国 EVA EXPO 巡回与上海再办（2013–2018） — 图 2",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — Image 2",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 画像 2",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 이미지 2",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — Imagen 2",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — Image 2"
-  ],
-  "gal3": [
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 3",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 圖 3",
-   "中国 EVA EXPO 巡回与上海再办（2013–2018） — 图 3",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — Image 3",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 画像 3",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — 이미지 3",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — Imagen 3",
-   "中國 EVA EXPO 巡迴與上海再辦（2013–2018） — Image 3"
-  ]
- },
- "extraCloseDiv": false,
- "publishedAt": "2013-09-05",
- "publishedStatus": "provisional",
- "eventPeriod": {
-  "start": "2013-11-16",
-  "end": "2013-12-01"
- },
- "coverage": {
-  "sourceImages": 5,
-  "detailsChecked": true
- },
- "related": [
-  "news:eva-expo-shanghai-20131116"
- ]
+  "priceUnknown": true,
+  "updatedAt": "2026-12-31"
 }

@@ -1,83 +1,122 @@
 {
- "id": "eva-793",
- "publishedAt": "2014-03-24",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/793",
-   "label": "EVA INFO JP",
-   "publishedAt": "2014-03-24"
-  }
- ],
- "category": "event",
- "regions": [
-  "jp"
- ],
- "search": "3 月 25 日櫻 稻垣早希到訪「エヴァンゲリオン展」（新潟）！ Saki Sakura Inagaki to Visit Evangelion Exhibition (Niigata) on 25 March! 3/25（火）エヴァンゲリオン展（新潟）に 桜 稲垣早希さん来場決定！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/793",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2014 年 3 月 24 日",
-   "2014 年 3 月 24 日",
-   "2014 年 3 月 24 日",
-   "24 Mar 2014",
-   "2014年3月24日",
-   "2014년 3월 24일",
-   "24 mar 2014",
-   "24 mars 2014"
+  "id": "eva-793",
+  "publishedAt": "2014-03-24",
+  "publishedStatus": "provisional",
+  "eventPeriod": {
+    "start": "2014-03-25",
+    "end": "2014-03-25"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/793",
+      "label": "EVA INFO JP",
+      "publishedAt": "2014-03-24"
+    },
+    {
+      "href": "http://museum.nmam.jp/2014/03/15/eva_0325saki/",
+      "label": "新潟市マンガ・アニメ情報館",
+      "publishedAt": null
+    }
   ],
-  "t": [
-   "3 月 25 日櫻 稻垣早希到訪「エヴァンゲリオン展」（新潟）！",
-   "3 月 25 日櫻 稻垣早希到訪「エヴァンゲリオン展」（新潟）！",
-   "3 月 25 日樱 稻垣早希到访「エヴァンゲリオン展」（新潟）！",
-   "Saki Sakura Inagaki to Visit Evangelion Exhibition (Niigata) on 25 March!",
-   "3/25（火）エヴァンゲリオン展（新潟）に 桜 稲垣早希さん来場決定！",
-   "3월 25일 사쿠라 이나가키 사키, 『에반게리온전』(니가타) 방문 결정!",
-   "Saki Sakura Inagaki visitará la exposición Evangelion (Niigata) el 25 de marzo",
-   "Saki Sakura Inagaki visitera l'exposition Evangelion (Niigata) le 25 mars !"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "櫻 稻垣早希 3 月 25 日到訪新潟「エヴァンゲリオン展」，出席座談與電台節目直播。",
-   "櫻 稻垣早希 3 月 25 日到訪新潟「エヴァンゲリオン展」，出席座談同電台節目直播。",
-   "樱 稻垣早希 3 月 25 日到访新潟「エヴァンゲリオン展」，出席座谈与电台节目直播。",
-   "Saki Sakura Inagaki visited Niigata's Evangelion Exhibition 25 March for a talk and live radio.",
-   "桜 稲垣早希さんが3月25日にエヴァンゲリオン展新潟へ来場し、トークショーとラジオ番組に生出演した。",
-   "사쿠라 이나가키 사키가 3월 25일 에반게리온전 니가타를 방문해 토크쇼와 라디오 프로그램에 생출연했다.",
-   "Saki Sakura Inagaki visitó la exposición Evangelion de Niigata el 25-3: charla y radio en vivo.",
-   "Saki Sakura Inagaki a visité l'exposition Evangelion à Niigata le 25 mars : talk et radio."
+  "search": "桜 稲垣早希 Saki Sakura Inagaki エヴァンゲリオン展 Evangelion Exhibition 新潟 Niigata トークショー FM-NIIGATA FIGUEROA SOUND SPLASH |cat.news",
+  "image": "https://bardiel.cdn.huanxiang.io/eva/v1/1600/img-cdafbc146606db9736223d5468dbd45e.webp",
+  "link": "https://www.eva-info.jp/793",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2014 年 3 月 24 日",
+      "2014 年 3 月 24 日",
+      "2014 年 3 月 24 日",
+      "24 March 2014",
+      "2014年3月24日",
+      "2014년 3월 24일",
+      "24 de marzo de 2014",
+      "24 mars 2014"
+    ],
+    "t": [
+      "3 月 25 日櫻 稻垣早希到訪「エヴァンゲリオン展」（新潟）！",
+      "3 月 25 日櫻 稻垣早希到訪「エヴァンゲリオン展」（新潟）！",
+      "3 月 25 日樱 稻垣早希到访“エヴァンゲリオン展”（新潟）！",
+      "Saki Sakura Inagaki to Visit Evangelion Exhibition (Niigata) on 25 March!",
+      "3/25（火）エヴァンゲリオン展（新潟）に 桜 稲垣早希さん来場決定！",
+      "3월 25일 사쿠라 이나가키 사키, 『에반게리온전』(니가타) 방문 결정!",
+      "Saki Sakura Inagaki visitará la exposición Evangelion (Niigata) el 25 de marzo",
+      "Saki Sakura Inagaki visitera l'exposition Evangelion (Niigata) le 25 mars !"
+    ],
+    "short": [
+      "櫻 稻垣早希 2014 年 3 月 25 日到訪新潟「福音戰士展」，座談會 17:00–18:00 免費入場，先到 100 名。",
+      "櫻 稻垣早希 2014 年 3 月 25 日到訪新潟「福音戰士展」，座談會 17:00–18:00 免費入場，先到 100 名。",
+      "樱 稻垣早希 2014 年 3 月 25 日到访新潟“福音战士展”，座谈会 17:00–18:00 免费入场，先到 100 名。",
+      "Saki Sakura Inagaki visited Evangelion Exhibition Niigata on 25 March 2014; her talk show ran 17:00–18:00, free, first 100 admitted.",
+      "桜 稲垣早希が2014年3月25日にエヴァンゲリオン展新潟へ来場。トークショーは17:00～18:00、無料、先着100名。",
+      "사쿠라 이나가키 사키가 2014년 3월 25일 에반게리온전 니가타를 방문했다. 토크쇼 17:00~18:00 무료, 선착순 100명.",
+      "Saki Sakura Inagaki visitó la exposición Evangelion de Niigata el 25 de marzo de 2014; charla 17:00–18:00, gratis, primeras 100 personas.",
+      "Saki Sakura Inagaki a visité l’exposition Evangelion de Niigata le 25 mars 2014 ; talk-show 17 h–18 h, gratuit, 100 premiers admis."
+    ],
+    "d": [
+      "座談會、簽名傳單抽選與 FM-NIIGATA 電台直播同日舉行。",
+      "座談會、簽名傳單抽選與 FM-NIIGATA 電台直播同日舉行。",
+      "座谈会、签名传单抽选与 FM-NIIGATA 电台直播同日举行。",
+      "Talk show, signed-flyer draw and FM-NIIGATA live radio appearances the same day.",
+      "トークショー、サイン入りチラシ抽選、FM-NIIGATA生出演が同日に実施。",
+      "토크쇼, 사인 전단 추첨, FM-NIIGATA 생방송 출연이 같은 날 진행됐다.",
+      "Charla, sorteo de folleto firmado y radio en directo en FM-NIIGATA el mismo día.",
+      "Talk-show, tirage du flyer signé et radio en direct sur FM-NIIGATA le même jour."
+    ],
+    "full": [
+      "<h4>概要</h4><p>2014 年 3 月 25 日（星期二），櫻 稻垣早希到訪「エヴァンゲリオン展」新潟會場，出席座談會並直播出演電台節目。公告於 3 月 24 日發布。</p><h4>詳情</h4><p>座談會包括搞笑段子現場表演與商品獎品猜拳大會，時間 17:00–18:00，16:30 開場，會場為 GCP（ガタケットコスプレパーク BP2／展覽會場旁），免費入場，定員先到 100 名（有站席），不派整理券，先到入場；15:30 起職員引導排隊，此前請勿在 BP2 內佔位等候。持有未使用展覽入場券，或當日入場半券者，可在座談會場接待處領取抽選券，抽選贏取櫻 稻垣早希簽名展覽傳單（須出示票券）。入場人數多時實施入場管制；請勿拍照或錄影。電台方面，她直播出演 FM-NIIGATA（77.5MHz）「FIGUEROA」（13 時段）與「SOUND SPLASH」（18 時段，於萬代 City BP2 入口前 FM-NIIGATA 萬代 City 衛星錄音室）。</p>",
+      "<h4>概要</h4><p>2014 年 3 月 25 日（星期二），櫻 稻垣早希到訪「エヴァンゲリオン展」新潟會場，出席座談會並直播出演電台節目。公告於 3 月 24 日發布。</p><h4>詳情</h4><p>座談會包括搞笑段子現場表演與商品獎品猜拳大會，時間 17:00–18:00，16:30 開場，會場為 GCP（ガタケットコスプレパーク BP2／展覽會場旁），免費入場，定員先到 100 名（有站席），不派整理券，先到入場；15:30 起職員引導排隊，此前請勿在 BP2 內佔位等候。持有未使用展覽入場券，或當日入場半券者，可在座談會場接待處領取抽選券，抽選贏取櫻 稻垣早希簽名展覽傳單（須出示票券）。入場人數多時實施入場管制；請勿拍照或錄影。電台方面，她直播出演 FM-NIIGATA（77.5MHz）「FIGUEROA」（13 時段）與「SOUND SPLASH」（18 時段，於萬代 City BP2 入口前 FM-NIIGATA 萬代 City 衛星錄音室）。</p>",
+      "<h4>概要</h4><p>2014 年 3 月 25 日（星期二），樱 稻垣早希到访“エヴァンゲリオン展”新潟会场，出席座谈会并直播出演电台节目。公告于 3 月 24 日发布。</p><h4>详情</h4><p>座谈会包括搞笑段子现场表演与商品奖品猜拳大会，时间 17:00–18:00，16:30 开场，会场为 GCP（ガタケットコスプレパーク BP2／展览会场旁），免费入场，定员先到 100 名（有站席），不派整理券，先到入场；15:30 起职员引导排队，此前请勿在 BP2 内占位等候。持有未使用展览入场券，或当日入场半券者，可在座谈会场接待处领取抽选券，抽选赢取樱 稻垣早希签名展览传单（须出示票券）。入场人数多时实施入场管制；请勿拍照或录影。电台方面，她直播出演 FM-NIIGATA（77.5MHz）“FIGUEROA”（13 时段）与“SOUND SPLASH”（18 时段，于万代 City BP2 入口前 FM-NIIGATA 万代 City 卫星录音室）。</p>",
+      "<h4>Overview</h4><p>On Tuesday 25 March 2014, Saki Sakura Inagaki visited the Evangelion Exhibition Niigata venue for a talk show and live radio appearances. The announcement was published on 24 March.</p><h4>Details</h4><p>The talk show, with a live comedy routine and a rock-paper-scissors contest for goods, ran 17:00–18:00 with doors at 16:30 at GCP (Gataket Cosplay Park BP2, beside the exhibition venue). Admission was free for the first 100 people (standing places available), with no numbered tickets; staff organised the queue from 15:30 and visitors were asked not to wait or hold places inside BP2 before then. Holders of an unused exhibition ticket, or that day’s admission stub, could collect a draw ticket at the talk-show reception for a chance to win an exhibition flyer signed by Inagaki (ticket presentation required). Entry could be restricted if crowded; photography and filming were prohibited. On radio, she appeared live on FM-NIIGATA (77.5 MHz) “FIGUEROA” in the 13:00 hour and “SOUND SPLASH” in the 18:00 hour at the FM-NIIGATA Bandai City satellite studio in front of the Bandai City BP2 entrance.</p>",
+      "<h4>概要</h4><p>2014年3月25日（火）、桜 稲垣早希さんがエヴァンゲリオン展新潟に来場し、トークショーとラジオ番組に生出演しました。告知は3月24日発表です。</p><h4>詳細</h4><p>トークショーはネタライブとグッズが当たるじゃんけん大会付きで17:00～18:00、開場16:30、会場はGCP（ガタケットコスプレパークBP2／エヴァンゲリオン展会場横）。入場無料、定員先着100名（立見席あり）、整理券配布なしの先着入場で、15:30よりスタッフが待機列を案内し、それ以前のBP2内での場所取り・待機は遠慮するよう求められました。未使用の展覧会入場券、または当日の半券を持つ人はトークショー会場受付で抽選券を受け取り、稲垣早希さんサイン入り展覧会チラシの抽選に参加できました（チケット提示必要）。入場者多数の場合は入場規制があり、写真・動画撮影は禁止でした。ラジオはFM-NIIGATA（77.5MHz）「FIGUEROA」13時台と、万代シテイBP2入口前サテライトスタジオからの「SOUND SPLASH」18時台に生出演しました。</p>",
+      "<h4>개요</h4><p>2014년 3월 25일 화요일, 사쿠라 이나가키 사키가 에반게리온전 니가타를 방문해 토크쇼와 라디오 생방송에 출연했다. 공지는 3월 24일 발표됐다.</p><h4>상세</h4><p>토크쇼는 개그 라이브와 상품 가위바위보 대회 포함 17:00~18:00, 16:30 개장, 장소는 GCP(가타켓 코스프레 파크 BP2, 전시장 옆)였다. 무료 입장, 선착순 100명(입석 있음), 정리권 없이 선착순 입장했으며 15:30부터 직원이 대기줄을 안내했고 그 전 BP2 내 자리 맡기·대기는 자제 요청됐다. 미사용 전시 입장권이나 당일 반권을 가진 사람은 토크쇼 접수처에서 추첨권을 받아 이나가키 사키 사인 전시 전단 추첨에 참여할 수 있었다(티켓 제시 필요). 혼잡 시 입장 규제가 있었고 사진·영상 촬영은 금지됐다. 라디오는 FM-NIIGATA(77.5MHz) 「FIGUEROA」 13시대와 반다이시티 BP2 입구 앞 위성 스튜디오의 「SOUND SPLASH」 18시대에 생출연했다.</p>",
+      "<h4>Resumen</h4><p>El martes 25 de marzo de 2014, Saki Sakura Inagaki visitó la exposición Evangelion de Niigata para una charla y apariciones de radio en directo. El anuncio se publicó el 24 de marzo.</p><h4>Detalles</h4><p>La charla, con actuación cómica y concurso de piedra-papel-tijera por productos, fue de 17:00 a 18:00, apertura 16:30, en GCP (Gataket Cosplay Park BP2, junto a la exposición). Entrada gratuita para las primeras 100 personas (con plazas de pie), sin turnos numerados; el personal organizó la fila desde las 15:30 y se pidió no esperar ni guardar sitio en BP2 antes. Quienes tuvieran entrada sin usar o el resguardo de ese día podían recoger un boleto de sorteo en recepción para ganar un folleto firmado por Inagaki (presentando la entrada). Podía restringirse el acceso si había mucha gente; prohibido fotografiar o filmar. En radio apareció en directo en FM-NIIGATA (77,5 MHz) «FIGUEROA» en la hora de las 13:00 y «SOUND SPLASH» en la de las 18:00, desde el estudio satélite frente a la entrada BP2 de Bandai City.</p>",
+      "<h4>Aperçu</h4><p>Le mardi 25 mars 2014, Saki Sakura Inagaki a visité l’exposition Evangelion de Niigata pour un talk-show et des interventions radio en direct. Annonce publiée le 24 mars.</p><h4>Détails</h4><p>Le talk-show, avec sketch en direct et tournoi pierre-papier-ciseaux pour des produits, a eu lieu de 17 h à 18 h, ouverture 16 h 30, au GCP (Gataket Cosplay Park BP2, à côté de l’exposition). Entrée gratuite pour les 100 premiers (places debout), sans tickets numérotés ; le personnel organisait la file dès 15 h 30 et demandait de ne pas attendre ni réserver de place dans BP2 avant. Les détenteurs d’un billet d’exposition inutilisé ou du talon du jour pouvaient retirer un ticket de tirage à l’accueil pour tenter de gagner un flyer signé par Inagaki (billet à présenter). Accès pouvant être restreint en cas d’affluence ; photos et vidéos interdites. À la radio, elle est intervenue en direct sur FM-NIIGATA (77,5 MHz) « FIGUEROA » dans l’heure de 13 h et « SOUND SPLASH » dans celle de 18 h, au studio satellite devant l’entrée BP2 de Bandai City.</p>"
+    ],
+    "p1": [
+      "座談會 17:00–18:00，免費先到 100 名",
+      "座談會 17:00–18:00，免費先到 100 名",
+      "座谈会 17:00–18:00，免费先到 100 名",
+      "Talk show 17:00–18:00, free, first 100",
+      "トークショー17:00～18:00、無料・先着100名",
+      "토크쇼 17:00~18:00 무료 선착순 100명",
+      "Charla 17:00–18:00, gratis, primeras 100 personas",
+      "Talk-show 17 h–18 h, gratuit, 100 premiers"
+    ],
+    "p2": [
+      "FM-NIIGATA 兩個節目直播出演",
+      "FM-NIIGATA 兩個節目直播出演",
+      "FM-NIIGATA 两个节目直播出演",
+      "Live on two FM-NIIGATA programmes",
+      "FM-NIIGATA 2番組に生出演",
+      "FM-NIIGATA 두 프로그램 생출연",
+      "En directo en dos programas de FM-NIIGATA",
+      "En direct dans deux émissions FM-NIIGATA"
+    ],
+    "alt": [
+      "櫻 稻垣早希 3 月 25 日到訪「福音戰士展」新潟的宣傳橫額，附 FM-NIIGATA 節目資訊",
+      "櫻 稻垣早希 3 月 25 日到訪「福音戰士展」新潟的宣傳橫額，附 FM-NIIGATA 節目資訊",
+      "樱 稻垣早希 3 月 25 日到访“福音战士展”新潟的宣传横额，附 FM-NIIGATA 节目资讯",
+      "Banner for Saki Sakura Inagaki visiting Evangelion Exhibition Niigata on 25 March, with FM-NIIGATA programme note",
+      "3月25日エヴァンゲリオン展新潟に桜 稲垣早希が来る告知バナー、FM-NIIGATA出演情報付き",
+      "3월 25일 에반게리온전 니가타 사쿠라 이나가키 사키 방문 배너, FM-NIIGATA 출연 정보 포함",
+      "Banner de la visita de Saki Sakura Inagaki a la exposición Evangelion de Niigata el 25 de marzo, con nota de FM-NIIGATA",
+      "Bannière de la visite de Saki Sakura Inagaki à l’exposition Evangelion de Niigata le 25 mars, avec note FM-NIIGATA"
+    ]
+  },
+  "releaseAt": null,
+  "related": [
+    "collab:e205"
   ],
-  "full": [
-   "<h4>概要</h4><p>3 月 25 日，櫻 稻垣早希到訪「エヴァンゲリオン展」新潟會場。</p><h4>詳情</h4><p>她出席座談會並直播出演電台節目，公告邀請觀眾藉此機會到場參觀展覽。詳情見官方網站。</p>",
-   "<h4>概要</h4><p>3 月 25 日，櫻 稻垣早希到訪「エヴァンゲリオン展」新潟會場。</p><h4>詳情</h4><p>佢出席座談會並直播出演電台節目，公告邀請觀眾藉此機會到場參觀展覽。詳情見官方網站。</p>",
-   "<h4>概要</h4><p>3 月 25 日，樱 稻垣早希到访「エヴァンゲリオン展」新潟会场。</p><h4>详情</h4><p>她出席座谈会并直播出演电台节目，公告邀请观众借此机会到场参观展览。详情见官方网站。</p>",
-   "<h4>Overview</h4><p>On 25 March, Saki Sakura Inagaki visited the Evangelion Exhibition in Niigata.</p><h4>Details</h4><p>She appeared in a talk show and live on a radio programme, and the notice invited visitors to take the chance to attend the exhibition. Details were on the website.</p>",
-   "<h4>概要</h4><p>3月25日、桜 稲垣早希さんがエヴァンゲリオン展新潟に来場した。</p><h4>詳細</h4><p>トークショーとラジオ番組に生出演し、この機会にぜひエヴァンゲリオン展へ来場するよう案内された。詳細はWEBで案内された。</p>",
-   "<h4>개요</h4><p>3월 25일, 사쿠라 이나가키 사키가 에반게리온전 니가타를 방문했다.</p><h4>상세</h4><p>토크쇼와 라디오 프로그램에 생출연했으며, 이 기회에 꼭 에반게리온전을 방문하라고 안내됐다. 상세는 웹에서 안내됐다.</p>",
-   "<h4>Resumen</h4><p>El 25 de marzo, Saki Sakura Inagaki visitó la exposición Evangelion en Niigata.</p><h4>Detalles</h4><p>Participó en una charla y en directo en un programa de radio, y el aviso invitaba a aprovechar la ocasión para visitar la exposición. Detalles en la web.</p>",
-   "<h4>Aperçu</h4><p>Le 25 mars, Saki Sakura Inagaki a visité l'exposition Evangelion à Niigata.</p><h4>Détails</h4><p>Elle a participé à un talk-show et en direct à une émission de radio, et l'avis invitait à profiter de l'occasion pour visiter l'exposition. Détails sur le site web.</p>"
-  ],
-  "d": [
-   "櫻 稻垣早希 3 月 25 日到訪新潟「エヴァンゲリオン展」，出席座談與電台節目直播。",
-   "櫻 稻垣早希 3 月 25 日到訪新潟「エヴァンゲリオン展」，出席座談同電台節目直播。",
-   "樱 稻垣早希 3 月 25 日到访新潟「エヴァンゲリオン展」，出席座谈与电台节目直播。",
-   "Saki Sakura Inagaki visited Niigata's Evangelion Exhibition 25 March for a talk and live radio.",
-   "桜 稲垣早希さんが3月25日にエヴァンゲリオン展新潟へ来場し、トークショーとラジオ番組に生出演した。",
-   "사쿠라 이나가키 사키가 3월 25일 에반게리온전 니가타를 방문해 토크쇼와 라디오 프로그램에 생출연했다.",
-   "Saki Sakura Inagaki visitó la exposición Evangelion de Niigata el 25-3: charla y radio en vivo.",
-   "Saki Sakura Inagaki a visité l'exposition Evangelion à Niigata le 25 mars : talk et radio."
-  ],
-  "p1": [
-   "日期／期間：2014-03-24",
-   "日期／期間：2014-03-24",
-   "日期／期间：2014-03-24",
-   "Date / Period: 2014-03-24",
-   "日付・期間：2014-03-24",
-   "날짜·기간：2014-03-24",
-   "Fecha / periodo: 2014-03-24",
-   "Date / période: 2014-03-24"
-  ]
- }
+  "coverage": {
+    "sourceImages": 1,
+    "detailsChecked": true,
+    "imagesOmitted": "EVA INFO raw HTML checked 2026-12-31 via source_fetch.py: og:image is default eyecatch_default01_large, no body/header/background item image; sourceImages 0 for EVA INFO article. Kept 1 first-party venue banner from museum.nmam.jp (supplementary, checked 2026-12-31)."
+  },
+  "images": [],
+  "updatedAt": "2026-12-31"
 }
