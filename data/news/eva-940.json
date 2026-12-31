@@ -1,86 +1,151 @@
 {
- "id": "eva-940",
- "publishedAt": "2015-02-13",
- "publishedStatus": "confirmed",
- "eventPeriod": null,
- "sources": [
-  {
-   "href": "https://www.eva-info.jp/940",
-   "label": "EVA INFO JP",
-   "publishedAt": "2015-02-13"
-  }
- ],
- "category": "goods",
- "regions": [
-  "jp"
- ],
- "search": "《福音戰士》與《魔法使與黑貓維茲》今日 16 時起聯動開始！ Evangelion × The Wizard and the Black Cat Wiz Collaboration Starts Today at 16:00 『エヴァ』と『魔法使いと黒猫のウィズ』が本日16時よりコラボ開始！|cat.news",
- "image": null,
- "link": "https://www.eva-info.jp/940",
- "source": "EVA INFO JP",
- "i18n": {
-  "date": [
-   "2015 年 2 月 13 日",
-   "2015 年 2 月 13 日",
-   "2015 年 2 月 13 日",
-   "13 Feb 2015",
-   "2015年2月13日",
-   "2015년 2월 13일",
-   "13 feb 2015",
-   "13 févr. 2015"
+  "id": "eva-940",
+  "publishedAt": "2015-02-13",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2015-02-13",
+    "end": "2015-03-07"
+  },
+  "sources": [
+    {
+      "href": "https://www.eva-info.jp/940",
+      "label": "EVA INFO JP",
+      "publishedAt": "2015-02-13"
+    },
+    {
+      "href": "http://colopl.co.jp/news/pressrelease/2015021301.php",
+      "label": "株式会社コロプラ プレスリリース",
+      "publishedAt": "2015-02-13"
+    }
   ],
-  "t": [
-   "《福音戰士》與《魔法使與黑貓維茲》今日 16 時起聯動開始！",
-   "《福音戰士》與《魔法使與黑貓維茲》今日 16 時起聯動開始！",
-   "《福音战士》与《魔法使与黑猫维兹》今日 16 时起联动开始！",
-   "Evangelion × The Wizard and the Black Cat Wiz Collaboration Starts Today at 16:00",
-   "『エヴァ』と『魔法使いと黒猫のウィズ』が本日16時よりコラボ開始！",
-   "『에반게리온』과 『마법사와 검은 고양이 위즈』 오늘 16시 콜라보 시작!",
-   "Evangelion × The Wizard and the Black Cat Wiz, hoy a las 16:00",
-   "Evangelion × The Wizard and the Black Cat Wiz, aujourd'hui à 16 h"
+  "category": "event",
+  "regions": [
+    "jp"
   ],
-  "short": [
-   "人氣應用《問答 RPG 魔法使與黑貓維茲》聯動今日 16 時開始，新劇場版角色登場並有原創問答。",
-   "人氣應用《問答 RPG 魔法使與黑貓維茲》聯動今日 16 時開始，新劇場版角色登場並有原創問答。",
-   "人气应用《问答 RPG 魔法使与黑猫维兹》联动今日 16 时开始，新剧场版角色登场并有原创问答。",
-   "Quiz RPG Wiz collaboration starts today 16:00: Rebuild characters and original quiz questions.",
-   "『クイズRPG 魔法使いと黒猫のウィズ』とのコラボが本日16時開始。新劇場版キャラとオリジナル問題が登場。",
-   "『퀴즈 RPG 마법사와 검은 고양이 위즈』 콜라보 오늘 16시 시작. 신극장판 캐릭터와 오리지널 문제 등장.",
-   "Colaboración con Quiz RPG Wiz hoy 16:00: personajes de Rebuild y preguntas originales.",
-   "Collaboration Quiz RPG Wiz aujourd'hui 16 h : personnages Rebuild et questions originales."
+  "search": "魔法使いと黒猫のウィズ 魔法使與黑貓維茲 クイズRPG コロプラ COLOPL ヱヴァンゲリヲン新劇場版 コラボ 選ばれし少年と黒猫のウィズ EVANGELION Defenders 天使と呼ばれる破壊者 |cat.news",
+  "image": "https://armisael.cdn.huanxiang.io/eva/v1/1600/img-fec28ca43e3e25512c36429c9caca66b.webp",
+  "link": "https://www.eva-info.jp/940",
+  "source": "EVA INFO JP",
+  "i18n": {
+    "date": [
+      "2015 年 2 月 13 日",
+      "2015 年 2 月 13 日",
+      "2015 年 2 月 13 日",
+      "13 February 2015",
+      "2015年2月13日",
+      "2015년 2월 13일",
+      "13 de febrero de 2015",
+      "13 février 2015"
+    ],
+    "t": [
+      "《福音戰士》與《魔法使與黑貓維茲》聯動 2015 年 2 月 13 日 16 時開始",
+      "《福音戰士》與《魔法使與黑貓維茲》聯動 2015 年 2 月 13 日 16 時開始",
+      "《福音战士》与《魔法使与黑猫维兹》联动 2015 年 2 月 13 日 16 时开始",
+      "Evangelion × The Wizard and the Black Cat Wiz collaboration starts 13 February 2015 at 16:00",
+      "『エヴァ』と『魔法使いと黒猫のウィズ』が2015年2月13日16時よりコラボ開始",
+      "『에반게리온』과 『마법사와 검은 고양이 위즈』 콜라보 2015년 2월 13일 16시 시작",
+      "Colaboración Evangelion × The Wizard and the Black Cat Wiz desde el 13 de febrero de 2015 a las 16:00",
+      "Collaboration Evangelion × The Wizard and the Black Cat Wiz dès le 13 février 2015 à 16 h 00"
+    ],
+    "short": [
+      "問答 RPG《魔法使與黑貓維茲》與《福音戰士新劇場版》聯動 2015 年 2 月 13 日 16:00 至 3 月 7 日 15:59 舉行，包括聯動任務、即時協力戰鬥與抽蛋卡。",
+      "問答 RPG《魔法使與黑貓維茲》與《福音戰士新劇場版》聯動 2015 年 2 月 13 日 16:00 至 3 月 7 日 15:59 舉行，包括聯動任務、即時協力戰鬥與抽蛋卡。",
+      "问答 RPG《魔法使与黑猫维兹》与《福音战士新剧场版》联动 2015 年 2 月 13 日 16:00 至 3 月 7 日 15:59 举行，包括联动任务、即时协力战斗与抽蛋卡。",
+      "The Quiz RPG The Wizard and the Black Cat Wiz × Evangelion: New Theatrical Edition collaboration ran 13 February 16:00 to 7 March 15:59, 2015, with a collab quest, real-time co-op battle and gacha cards.",
+      "クイズRPG『魔法使いと黒猫のウィズ』と『ヱヴァンゲリヲン新劇場版』のコラボが2015年2月13日16:00〜3月7日15:59に開催され、コラボクエスト・リアルタイム協力バトル・ガチャカードが実施された。",
+      "퀴즈 RPG 『마법사와 검은 고양이 위즈』와 『에반게리온 신극장판』 콜라보가 2015년 2월 13일 16:00~3월 7일 15:59에 열려 콜라보 퀘스트·실시간 협력 배틀·가챠 카드가 진행됐다.",
+      "La colaboración de Quiz RPG The Wizard and the Black Cat Wiz con Evangelion: New Theatrical Edition se celebró del 13 de febrero a las 16:00 al 7 de marzo a las 15:59 de 2015, con misión, batalla cooperativa en tiempo real y cartas gacha.",
+      "La collaboration Quiz RPG The Wizard and the Black Cat Wiz × Evangelion: New Theatrical Edition a eu lieu du 13 février 16 h 00 au 7 mars 15 h 59 2015, avec quête, bataille coopérative en temps réel et cartes gacha."
+    ],
+    "d": [
+      "黑貓維茲聯動任務與協力戰鬥，2015 年 2 月 13 日至 3 月 7 日。",
+      "黑貓維茲聯動任務與協力戰鬥，2015 年 2 月 13 日至 3 月 7 日。",
+      "黑猫维兹联动任务与协力战斗，2015 年 2 月 13 日至 3 月 7 日。",
+      "Wiz collab quest and co-op battle, 13 February–7 March 2015.",
+      "黒猫のウィズコラボクエストと協力バトル、2015年2月13日〜3月7日。",
+      "위즈 콜라보 퀘스트와 협력 배틀, 2015년 2월 13일~3월 7일.",
+      "Misión y batalla cooperativa de Wiz, 13 de febrero–7 de marzo de 2015.",
+      "Quête et bataille coopérative Wiz, 13 février–7 mars 2015."
+    ],
+    "p1": [
+      "聯動任務「被選中的少年與黑貓維茲」",
+      "聯動任務「被選中的少年與黑貓維茲」",
+      "联动任务「被选中的少年与黑猫维兹」",
+      "Collab quest 'The Chosen Boy and the Black Cat Wiz'",
+      "コラボクエスト「選ばれし少年と黒猫のウィズ」",
+      "콜라보 퀘스트 「선택받은 소년과 검은 고양이 위즈」",
+      "Misión «El chico elegido y el gato negro Wiz»",
+      "Quête « Le garçon élu et le chat noir Wiz »"
+    ],
+    "p2": [
+      "協力戰鬥「EVANGELION Defenders」2 月 23 日起",
+      "協力戰鬥「EVANGELION Defenders」2 月 23 日起",
+      "协力战斗「EVANGELION Defenders」2 月 23 日起",
+      "Co-op battle Evangelion Defenders from 23 February",
+      "協力バトル「EVANGELION Defenders」は2月23日から",
+      "협력 배틀 「EVANGELION Defenders」 2월 23일부터",
+      "Batalla cooperativa Evangelion Defenders desde el 23 de febrero",
+      "Bataille coopérative Evangelion Defenders dès le 23 février"
+    ],
+    "alt": [
+      "黑貓維茲聯動主視覺，真嗣、綾波麗與初號機等",
+      "黑貓維茲聯動主視覺，真嗣、綾波麗與初號機等",
+      "黑猫维兹联动主视觉，真嗣、绫波丽与初号机等",
+      "Wiz collaboration key visual with Shinji, Rei and Unit-01",
+      "黒猫のウィズコラボ主画像、シンジ・レイ・初号機など",
+      "위즈 콜라보 키 비주얼, 신지·레이·초호기 등",
+      "Imagen principal de la colaboración Wiz con Shinji, Rei y la Unidad-01",
+      "Visuel de la collaboration Wiz avec Shinji, Rei et l'Unité-01"
+    ],
+    "gal1": [
+      "聯動抽蛋限定新繪卡插圖",
+      "聯動抽蛋限定新繪卡插圖",
+      "联动抽蛋限定新绘卡插图",
+      "Newly drawn gacha-only card illustrations",
+      "コラボガチャ限定描き下ろしカードイラスト",
+      "콜라보 가챠 한정 신규 카드 일러스트",
+      "Ilustraciones nuevas de cartas exclusivas del gacha",
+      "Illustrations nouvelles des cartes exclusives du gacha"
+    ],
+    "gal2": [
+      "聯動遊戲畫面範例（開發中畫面）",
+      "聯動遊戲畫面範例（開發中畫面）",
+      "联动游戏画面范例（开发中画面）",
+      "Collab gameplay screenshots (in development)",
+      "コラボゲーム画面イメージ（開発中）",
+      "콜라보 게임 화면 예시(개발 중)",
+      "Capturas del juego de la colaboración (en desarrollo)",
+      "Captures du jeu de la collaboration (en développement)"
+    ],
+    "full": [
+      "<h4>概要</h4><p>2015 年 2 月 13 日（星期五）16:00，COLOPL 的智能手機專用問答與卡牌戰鬥 RPG《問答 RPG 魔法使與黑貓維茲》與《福音戰士新劇場版》的聯動企劃開始。</p><h4>詳情</h4><p>聯動任務「被選中的少年與黑貓維茲」於 2015 年 2 月 13 日（星期五）16:00 至 3 月 7 日（星期六）15:59 舉行，《序・破・Q》多名角色登場，任務問答會出新劇場版原創題目，通關可獲得為本企劃新繪的插畫卡，並有原創故事、角色對話與新繪背景圖。抽蛋同期舉行，碇真嗣、綾波麗等新繪插畫卡登場，中央與右側插圖只在聯動抽蛋出現。 即時協力戰鬥活動「EVANGELION Defenders 天使と呼ばれる破壊者」於 2 月 23 日（星期一）16:00 至 3 月 7 日 15:59 舉行，最多 5 名玩家協力解題迎戰使徒。活動日程與內容在應用內公布，可能未經預告變更。遊戲為道具收費制，支援 Android 2.3 以上與 iOS 5.0 以上（iPhone、iPod touch、iPad 相容，為 iPhone 5 最佳化）。</p><h4>相關資訊</h4><p>遊戲畫面圖片註明為開發中畫面。</p>",
+      "<h4>概要</h4><p>2015 年 2 月 13 日（星期五）16:00，COLOPL 的智能手機專用問答與卡牌戰鬥 RPG《問答 RPG 魔法使與黑貓維茲》與《福音戰士新劇場版》的聯動企劃開始。</p><h4>詳情</h4><p>聯動任務「被選中的少年與黑貓維茲」於 2015 年 2 月 13 日（星期五）16:00 至 3 月 7 日（星期六）15:59 舉行，《序・破・Q》多名角色登場，任務問答會出新劇場版原創題目，通關可獲得為本企劃新繪的插畫卡，並有原創故事、角色對話與新繪背景圖。抽蛋同期舉行，碇真嗣、綾波麗等新繪插畫卡登場，中央與右側插圖只在聯動抽蛋出現。 即時協力戰鬥活動「EVANGELION Defenders 天使と呼ばれる破壊者」於 2 月 23 日（星期一）16:00 至 3 月 7 日 15:59 舉行，最多 5 名玩家協力解題迎戰使徒。活動日程與內容在應用內公布，可能未經預告變更。遊戲為道具收費制，支援 Android 2.3 以上與 iOS 5.0 以上（iPhone、iPod touch、iPad 相容，為 iPhone 5 最佳化）。</p><h4>相關資訊</h4><p>遊戲畫面圖片註明為開發中畫面。</p>",
+      "<h4>概要</h4><p>2015 年 2 月 13 日（星期五）16:00，COLOPL 的智能手机专用问答与卡牌战斗 RPG《问答 RPG 魔法使与黑猫维兹》与《福音战士新剧场版》的联动企划开始。</p><h4>详情</h4><p>联动任务「被选中的少年与黑猫维兹」于 2015 年 2 月 13 日（星期五）16:00 至 3 月 7 日（星期六）15:59 举行，《序・破・Q》多名角色登场，任务问答会出新剧场版原创题目，通关可获得为本企划新绘的插画卡，并有原创故事、角色对话与新绘背景图。抽蛋同期举行，碇真嗣、绫波丽等新绘插画卡登场，中央与右侧插图只在联动抽蛋出现。 即时协力战斗活动「EVANGELION Defenders 天使と呼ばれる破壊者」于 2 月 23 日（星期一）16:00 至 3 月 7 日 15:59 举行，最多 5 名玩家协力解题迎战使徒。活动日程与内容在应用内公布，可能未经预告变更。游戏为道具收费制，支援 Android 2.3 以上与 iOS 5.0 以上（iPhone、iPod touch、iPad 相容，为 iPhone 5 最佳化）。</p><h4>相关信息</h4><p>游戏画面图片注明为开发中画面。</p>",
+      "<h4>Overview</h4><p>At 16:00 on Friday 13 February 2015, COLOPL's smartphone quiz-and-card-battle RPG The Wizard and the Black Cat Wiz began its collaboration with Evangelion: New Theatrical Edition.</p><h4>Details</h4><p>The collab quest 'The Chosen Boy and the Black Cat Wiz' ran from 13 February 16:00 to Saturday 7 March 15:59, 2015, with many characters from 1.0, 2.0 and 3.0, original New Theatrical Edition quiz questions, newly drawn illustration cards for clearing, an original story, character dialogue and new backgrounds. A gacha ran over the same period with new cards of Shinji Ikari, Rei Ayanami and others, the centre and right illustrations appearing only in the collab gacha. The real-time co-op battle event 'Evangelion Defenders: The Destroyers Called Angels' ran from Monday 23 February 16:00 to 7 March 15:59, with up to five players answering quizzes together against the Angels. Schedules and content were announced in-app and could change without notice. The game used item billing and supported Android 2.3+ and iOS 5.0+ (iPhone, iPod touch and iPad, optimised for iPhone 5).</p><h4>Related information</h4><p>Gameplay images were labelled as in-development screens.</p>",
+      "<h4>概要</h4><p>2015年2月13日（金）16:00、コロプラのスマートフォン専用クイズ＆カードバトルRPG『クイズRPG 魔法使いと黒猫のウィズ』と『ヱヴァンゲリヲン新劇場版』のコラボレーション企画が開始した。</p><h4>詳細</h4><p>コラボクエスト「選ばれし少年と黒猫のウィズ」は2015年2月13日（金）16:00〜3月7日（土）15:59に開催され、「序・破・Q」のキャラクターが多数登場、クエスト中のクイズには新劇場版に関するオリジナル問題が出題され、クリアで描き下ろしイラストカードを入手できた。オリジナルストーリー、キャラクター同士の会話、描き下ろし背景画像も用意された。ガチャも同期間に実施され、碇シンジや綾波レイなどの描き下ろしカードが登場、中央と右のイラストはコラボガチャのみに登場した。リアルタイム協力バトルイベント「EVANGELION Defenders 天使と呼ばれる破壊者」は2月23日（月）16:00〜3月7日15:59に開催され、最大5人でクイズを解きながら使徒と戦った。日程・内容はアプリ内で告知され、予告なく変更される場合があった。価格はアイテム課金制、対応OSはAndroid 2.3以降、iPhone・iPod touch・iPad互換iOS 5.0以降（iPhone 5用に最適化）。</p><h4>関連情報</h4><p>ゲーム画面画像は開発中のものと注記された。</p>",
+      "<h4>개요</h4><p>2015년 2월 13일(금요일) 16:00, COLOPL의 스마트폰 전용 퀴즈&카드 배틀 RPG 『퀴즈 RPG 마법사와 검은 고양이 위즈』와 『에반게리온 신극장판』 콜라보 기획이 시작됐다.</p><h4>상세</h4><p>콜라보 퀘스트 「선택받은 소년과 검은 고양이 위즈」는 2015년 2월 13일(금요일) 16:00~3월 7일(토요일) 15:59에 열려 『서·파·Q』 캐릭터 다수가 등장했고, 퀘스트 퀴즈에는 신극장판 오리지널 문제가 출제됐으며, 클리어하면 신규 일러스트 카드를 얻을 수 있었다. 오리지널 스토리, 캐릭터 대화, 신규 배경도 마련됐다. 가챠도 같은 기간 진행돼 이카리 신지, 아야나미 레이 등 신규 카드가 등장했고, 중앙과 오른쪽 일러스트는 콜라보 가챠에만 등장했다. 실시간 협력 배틀 이벤트 「EVANGELION Defenders 천사라 불리는 파괴자」는 2월 23일(월요일) 16:00~3월 7일 15:59에 열려 최대 5명이 퀴즈를 풀며 사도와 싸웠다. 일정·내용은 앱 내 공지되며 예고 없이 변경될 수 있었다. 아이템 과금제, Android 2.3 이상·iOS 5.0 이상(iPhone, iPod touch, iPad 호환, iPhone 5 최적화) 지원.</p><h4>관련 정보</h4><p>게임 화면 이미지는 개발 중 화면으로 표기됐다.</p>",
+      "<h4>Resumen</h4><p>A las 16:00 del viernes 13 de febrero de 2015 comenzó la colaboración de The Wizard and the Black Cat Wiz, RPG de preguntas y cartas de COLOPL para teléfonos inteligentes, con Evangelion: New Theatrical Edition.</p><h4>Detalles</h4><p>La misión «El chico elegido y el gato negro Wiz» se celebró del 13 de febrero a las 16:00 al sábado 7 de marzo a las 15:59 de 2015, con muchos personajes de 1.0, 2.0 y 3.0, preguntas originales de las películas, cartas con ilustraciones nuevas al completarla, historia original, diálogos y fondos nuevos. El gacha, en el mismo periodo, ofreció cartas nuevas de Shinji Ikari, Rei Ayanami y otros; las ilustraciones central y derecha solo aparecían en el gacha de la colaboración. La batalla cooperativa en tiempo real «Evangelion Defenders: los destructores llamados ángeles» fue del lunes 23 de febrero a las 16:00 al 7 de marzo a las 15:59, con hasta cinco jugadores respondiendo contra los Ángeles. Horarios y contenido se anunciaban en la aplicación y podían cambiar sin aviso. Juego con compras de objetos, Android 2.3+ e iOS 5.0+ (iPhone, iPod touch e iPad, optimizado para iPhone 5).</p><h4>Información relacionada</h4><p>Las capturas se marcaron como pantallas en desarrollo.</p>",
+      "<h4>Aperçu</h4><p>À 16 h 00 le vendredi 13 février 2015 a débuté la collaboration entre The Wizard and the Black Cat Wiz, RPG quiz et cartes de COLOPL pour smartphone, et Evangelion: New Theatrical Edition.</p><h4>Détails</h4><p>La quête « Le garçon élu et le chat noir Wiz » a eu lieu du 13 février 16 h 00 au samedi 7 mars 15 h 59 2015, avec de nombreux personnages de 1.0, 2.0 et 3.0, des questions originales sur les films, des cartes aux illustrations nouvelles à la réussite, une histoire originale, des dialogues et des fonds nouveaux. Le gacha, sur la même période, proposait de nouvelles cartes de Shinji Ikari, Rei Ayanami et autres, les illustrations du centre et de droite étant réservées au gacha de collaboration. La bataille coopérative en temps réel « Evangelion Defenders : les destructeurs appelés anges » s'est tenue du lundi 23 février 16 h 00 au 7 mars 15 h 59, jusqu'à cinq joueurs répondant ensemble face aux Anges. Horaires et contenu étaient annoncés dans l'application et pouvaient changer sans préavis. Jeu à achats d'objets, Android 2.3+ et iOS 5.0+ (iPhone, iPod touch et iPad, optimisé iPhone 5).</p><h4>Informations liées</h4><p>Les captures étaient indiquées comme écrans en développement.</p>"
+    ]
+  },
+  "related": [
+    "collab:gm206"
   ],
-  "full": [
-   "<h4>概要</h4><p>人氣應用《問答 RPG 魔法使與黑貓維茲》與福音戰士的聯動，今日 16 時開始。期間舉行《福音戰士新劇場版：序・破・Q》多名角色登場的聯動任務，並在即時協力戰鬥活動中聯動。</p><h4>詳情</h4><p>任務問答會出《福音戰士新劇場版》原創題目，通關可獲得為本企劃新繪的插畫卡；另有原創故事發展、角色對話與新繪背景圖等豐富內容。</p>",
-   "<h4>概要</h4><p>人氣應用《問答 RPG 魔法使與黑貓維茲》同福音戰士嘅聯動，今日 16 時開始。期間舉行《福音戰士新劇場版：序・破・Q》多名角色登場嘅聯動任務，並喺即時協力戰鬥活動中聯動。</p><h4>詳情</h4><p>任務問答會出《福音戰士新劇場版》原創題目，通關可獲得為本企劃新繪嘅插畫卡；另有原創故事發展、角色對話同新繪背景圖等豐富內容。</p>",
-   "<h4>概要</h4><p>人气应用《问答 RPG 魔法使与黑猫维兹》与福音战士的联动，今日 16 时开始。期间举行《福音战士新剧场版：序・破・Q》多名角色登场的联动任务，并在即时协力战斗活动中联动。</p><h4>详情</h4><p>任务问答会出《福音战士新剧场版》原创题目，通关可获得为本企划新绘的插画卡；另有原创故事发展、角色对话与新绘背景图等丰富内容。</p>",
-   "<h4>Overview</h4><p>The collaboration with the popular app Quiz RPG: The Wizard and the Black Cat Wiz started today at 16:00, with collaboration quests featuring many characters from Evangelion: 1.0, 2.0 and 3.0, plus a real-time cooperative battle event.</p><h4>Details</h4><p>Quest quizzes posed original questions about the Rebuild films; clearing them earned illustration cards newly drawn for the project, alongside an original story, character dialogue and newly drawn backgrounds.</p>",
-   "<h4>概要</h4><p>大人気アプリ『クイズRPG 魔法使いと黒猫のウィズ』とのコラボが本日16時より開始。期間中は「ヱヴァンゲリヲン新劇場版：序・破・Q」のキャラクターが多数登場するコラボクエストに加え、リアルタイム協力バトルイベントでのコラボも実施された。</p><h4>詳細</h4><p>クエスト中のクイズには「ヱヴァンゲリヲン新劇場版」に関するオリジナル問題が出題され、クリアすることで本企画のために描き下ろしたイラストカードを入手可能。オリジナルのストーリー展開、キャラクター同士の会話、描き下ろし背景画像など盛りだくさんの内容と案内された。</p>",
-   "<h4>개요</h4><p>인기 앱 『퀴즈 RPG 마법사와 검은 고양이 위즈』와의 콜라보가 오늘 16시부터 시작. 기간 중 「에반게리온 신극장판: 서·파·Q」 캐릭터가 다수 등장하는 콜라보 퀘스트와 실시간 협력 배틀 이벤트 콜라보도 실시됐다.</p><h4>상세</h4><p>퀘스트 퀴즈에는 「에반게리온 신극장판」 관련 오리지널 문제가 출제되며 클리어하면 본 기획을 위해 새로 그린 일러스트 카드를 입수 가능. 오리지널 스토리 전개, 캐릭터 간 대화, 새로 그린 배경 이미지 등 풍성한 내용으로 안내됐다.</p>",
-   "<h4>Resumen</h4><p>La colaboración con la popular aplicación Quiz RPG: The Wizard and the Black Cat Wiz empezó hoy a las 16:00, con misiones con muchos personajes de Evangelion: 1.0, 2.0 y 3.0 y un evento de batalla cooperativa en tiempo real.</p><h4>Detalles</h4><p>Los cuestionarios planteaban preguntas originales sobre las películas Rebuild; al superarlos se obtenían cartas ilustradas dibujadas para el proyecto, además de historia original, diálogos y fondos nuevos.</p>",
-   "<h4>Aperçu</h4><p>La collaboration avec l'application populaire Quiz RPG: The Wizard and the Black Cat Wiz a débuté aujourd'hui à 16 h, avec des quêtes réunissant de nombreux personnages d'Evangelion: 1.0, 2.0 et 3.0 et un événement de combat coopératif en temps réel.</p><h4>Détails</h4><p>Les quiz posaient des questions originales sur les films Rebuild ; les réussir donnait des cartes illustrées dessinées pour le projet, avec histoire originale, dialogues et fonds nouveaux.</p>"
+  "releaseAt": null,
+  "coverage": {
+    "sourceImages": 3,
+    "detailsChecked": true,
+    "imagesOmitted": "EVA INFO 940 og:image is the site default eyecatch with no body image; COLOPL press-release images 150213_01_01 (also og), _02 and _03 kept 3/3, unrelated earlier-release image 150121_01_03 excluded."
+  },
+  "images": [
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-e93baba8662f006ed9b10210123a7922.webp",
+      "altKey": "gal1"
+    },
+    {
+      "src": "https://arael.cdn.huanxiang.io/eva/v1/1600/img-ea99cdaf4aefeeef19f70da04948b7ac.webp",
+      "altKey": "gal2"
+    }
   ],
-  "d": [
-   "人氣應用《問答 RPG 魔法使與黑貓維茲》聯動今日 16 時開始，新劇場版角色登場並有原創問答。",
-   "人氣應用《問答 RPG 魔法使與黑貓維茲》聯動今日 16 時開始，新劇場版角色登場並有原創問答。",
-   "人气应用《问答 RPG 魔法使与黑猫维兹》联动今日 16 时开始，新剧场版角色登场并有原创问答。",
-   "Quiz RPG Wiz collaboration starts today 16:00: Rebuild characters and original quiz questions.",
-   "『クイズRPG 魔法使いと黒猫のウィズ』とのコラボが本日16時開始。新劇場版キャラとオリジナル問題が登場。",
-   "『퀴즈 RPG 마법사와 검은 고양이 위즈』 콜라보 오늘 16시 시작. 신극장판 캐릭터와 오리지널 문제 등장.",
-   "Colaboración con Quiz RPG Wiz hoy 16:00: personajes de Rebuild y preguntas originales.",
-   "Collaboration Quiz RPG Wiz aujourd'hui 16 h : personnages Rebuild et questions originales."
-  ],
-  "p1": [
-   "日期／期間：2015-02-13",
-   "日期／期間：2015-02-13",
-   "日期／期间：2015-02-13",
-   "Date / Period: 2015-02-13",
-   "日付・期間：2015-02-13",
-   "날짜·기간：2015-02-13",
-   "Fecha / periodo: 2015-02-13",
-   "Date / période: 2015-02-13"
-  ]
- },
- "related": [
-  "collab:gm206"
- ]
+  "updatedAt": "2026-12-31"
 }
