@@ -200,7 +200,9 @@
       "Visuel principal des mugs EVA CUSTOM série de scènes Evangelion: 3.0, 1 000 yens hors taxes et vues gauche/droite"
     ]
   },
-  "related": [],
+  "related": [
+    "collab:t487"
+  ],
   "releaseAt": null,
   "images": [
     {
@@ -247,7 +249,7 @@
   "coverage": {
     "sourceImages": 11,
     "detailsChecked": true,
-    "imagesOmitted": "EVA INFO 3416 raw HTML re-read 2026-12-30: 11 body images kept 11/11 and visually verified; og:image is a 1024x561 crop of image 00, counted once. EVA CUSTOM detail page (evacustom.jp gid=1677745) HTTP 403 again via source_fetch --refresh 2026-12-31 (attempt 6); mug capacity/size/material/production time/shipping still unverified and omitted beyond announcement wording."
+    "imagesOmitted": "EVA INFO 3416 raw HTML re-read 2026-12-31: 11 body images kept 11/11 existing in source order and visually verified; og:image is a 1024x561 crop of image 00, counted once; header/body/background checked, ranking/chrome excluded. EVA CUSTOM detail page (evacustom.jp gid=1677745) HTTP 403 again via source_fetch.py --refresh 2026-12-31 (attempt 7); mug capacity/size/material/production time/shipping still unverified and omitted."
   },
   "updatedAt": "2026-12-30"
 }
