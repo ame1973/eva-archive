@@ -133,10 +133,11 @@ runs weekly or on demand.
 The [Pages workflow](../.github/workflows/pages.yml) runs on pushes to
 `main` that include changes beyond Markdown, or on manual dispatch.
 
-1. A first build produces the complete data directory. The workflow hashes
-   its contents and stages the data for Cloudflare Pages.
-2. A second build embeds the versioned URL through `DATA_BASE`. The workflow
-   verifies the data hash, runs the static tests and checks internal links.
+1. After generation and type checking, the staging script builds the data
+   endpoints, hashes the data tree and stages the version for Cloudflare Pages.
+2. One Astro build embeds the versioned URL through `DATA_BASE`. The workflow
+   checks that the resulting data matches the staged hash, generates redirects
+   and the sitemap index, runs the static tests and checks internal links.
 3. The workflow publishes the data and checks the version, cache headers
    and allowed origin. It then removes the separate data directory from the
    HTML artifact and deploys the remaining site to GitHub Pages.
