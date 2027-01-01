@@ -21,7 +21,7 @@
   "coverage": {
     "sourceImages": 1,
     "detailsChecked": true,
-    "imagesOmitted": "Existing image kept 1/1 (existing:true), visually verified, no grey truncated band; ORICON page itself HTTP 403 on 2027-01-01 so its raw HTML image count could not be rechecked."
+    "imagesOmitted": "Existing image kept 1/1 (existing:true), visually verified, no grey truncated band; ORICON page itself HTTP 403 on 2027-01-01 so its raw HTML image count could not be rechecked. Batch94 retry 2027-01-01: ORICON product page retried once with --refresh, still HTTP 403 (attempt 2); full text not read, so transient-access unconfirmed. Existing image kept 1/1. No cookie/login failure (site block)."
   },
   "link": "https://www.oricon.co.jp/prof/207507/products/1009695/1/",
   "source": "ORICON",

@@ -97,7 +97,7 @@
   "coverage": {
     "sourceImages": 0,
     "detailsChecked": true,
-    "imagesOmitted": "Zero-image verified 2027-01-01 from raw HTML: og:image is default eyecatch, article body contains no product image; ranking/sidebar excluded. EVA CUSTOM detail page HTTP 403 again 2027-01-01 (attempt 2), detail-page images/prices unverified. Retried once 2027-01-01 via source_fetch.py --refresh: detail page http://evacustom.jp/user_data/sagisu.php still HTTP 403 (attempt 3); goods prices and T-shirt sizes unverified."
+    "imagesOmitted": "Zero-image verified 2027-01-01 from raw HTML: og:image is default eyecatch, article body contains no product image; ranking/sidebar excluded. EVA CUSTOM detail page HTTP 403 again 2027-01-01 (attempt 2), detail-page images/prices unverified. Retried once 2027-01-01 via source_fetch.py --refresh: detail page http://evacustom.jp/user_data/sagisu.php still HTTP 403 (attempt 3); goods prices and T-shirt sizes unverified. Batch94 retry 2027-01-01: EVA INFO 732 full text re-read; blocked detail http://evacustom.jp/user_data/sagisu.php retried once with --refresh, still HTTP 403 (attempt 4), so goods prices and T-shirt sizes remain unverified and omitted. No cookie/login failure (plain HTTP 403). Collab b636 sync-existing."
   },
   "releaseAt": null,
   "related": [

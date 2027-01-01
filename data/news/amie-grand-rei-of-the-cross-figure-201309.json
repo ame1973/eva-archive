@@ -21,7 +21,7 @@
   "coverage": {
     "sourceImages": 1,
     "detailsChecked": true,
-    "imagesOmitted": "Existing composite kept 1/1, visually verified 2027-01-01; source page HTTP 403 on 2027-01-01 so any additional source images could not be verified. Retried once 2027-01-01 via source_fetch.py --refresh: detail page https://www.yodobashi.com/product/100000001003175567/ still HTTP 403 (attempt 2); announcement date and any additional source images unverified."
+    "imagesOmitted": "Existing composite kept 1/1, visually verified 2027-01-01; source page HTTP 403 on 2027-01-01 so any additional source images could not be verified. Retried once 2027-01-01 via source_fetch.py --refresh: detail page https://www.yodobashi.com/product/100000001003175567/ still HTTP 403 (attempt 2); announcement date and any additional source images unverified. Batch94 retry 2027-01-01: blocked Yodobashi page retried once with --refresh, read timeout (attempt 3), so announcement date and any additional source images remain unverified and omitted. No cookie/login failure. Collab t492 sync-existing."
   },
   "link": "https://www.yodobashi.com/product/100000001003175567/",
   "source": "ヨドバシ.com",
