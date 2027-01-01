@@ -13,6 +13,7 @@
  * captures desktop + mobile home/news/collab/quiz/pilgrimage.
  */
 import fs from 'node:fs';
+import { checkMobileArchive } from './interactive/mobile-archive.mjs';
 import { checkShell } from './interactive/shell.mjs';
 import { checkSearchAndImages } from './interactive/search.mjs';
 import { checkArchives } from './interactive/archives.mjs';
@@ -130,6 +131,7 @@ await checkShell({ page, goto, ok });
 
 await checkSearchAndImages({ page, goto, ok, browser, BASE });
 
+await checkMobileArchive({ browser, BASE, ok });
 await checkArchives({ page, goto, ok });
 
 await checkQuizAndGuides({ page, goto, ok });
