@@ -29,7 +29,7 @@
   "coverage": {
     "sourceImages": 1,
     "detailsChecked": true,
-    "imagesOmitted": "Weibo original 1 pic kept 1/1 existing CDN (local archive, visually verified 2027-01-01, no grey truncated band). Xiaohongshu note HTTP 461 risk control again 2027-01-01 (attempt 4); XHS-exclusive images unconfirmed; no image dropped."
+    "imagesOmitted": "Weibo original 1 pic kept 1/1 existing CDN (local archive, visually verified 2027-01-01, no grey truncated band). Xiaohongshu note HTTP 461 risk control again 2027-01-01 (attempt 4); XHS-exclusive images unconfirmed; no image dropped. Batch99 retry 2027-01-02: Xiaohongshu official note retried once 2027-01-02 batch99 via fetch_xhs.py, still HTTP 461 risk control (not a cookie failure); XHS-only detail/images unconfirmed. Reward contents/deadline/winner announcement not in Weibo post, omitted as stated. (attempt 5)."
   },
   "i18n": {
     "date": [

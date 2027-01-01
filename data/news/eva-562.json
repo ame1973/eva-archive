@@ -92,12 +92,13 @@
   },
   "releaseAt": null,
   "related": [
-    "collab:f7"
+    "collab:f7",
+    "eva-525"
   ],
   "coverage": {
     "sourceImages": 0,
     "detailsChecked": true,
-    "imagesOmitted": "EVA INFO article body has no item image (raw HTML checked 2027-01-01); og:image is the default eyecatch_default01, excluded. No supplementary first-party image kept. Batch98 retry 2027-01-02: Batch98 retry 2027-01-02: EVA INFO 562 re-read, zero body images (default OG only). EVA CUSTOM campaign_jins.php retried once --refresh, still HTTP 403 (attempt 2); case prices/details beyond EVA INFO unverified, omitted; priceUnknown. No cookie/login failure. Collab f7 sync-existing."
+    "imagesOmitted": "Zero-image verified 2027-01-02 from raw HTML: og:image/header default eyecatch_default01_large.jpg excluded, article body has no depicting img before ranking/chrome; no supplementary image kept. EVA CUSTOM detail evacustom.jp/user_data/campaign_jins.php retried once --refresh 2027-01-02, still HTTP 403; case prices/details beyond EVA INFO unverified and omitted; priceUnknown."
   },
   "images": [],
   "updatedAt": "2027-01-01"
