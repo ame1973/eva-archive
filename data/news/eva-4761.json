@@ -223,7 +223,7 @@
   "coverage": {
     "sourceImages": 9,
     "detailsChecked": true,
-    "imagesOmitted": "EVA INFO 4761 body 5 images + Weibo original 4 images (local archive lookup_post.py re-verified 2026-12-31, post 2018-09-08, 4 pics) = 9 distinct, all kept existing and visually verified 2026-12-31. og:image is a landscape crop of body image 00, counted once; header/body/background checked, ranking/chrome excluded. New Balance official shop detail page HTTP 403 again via source_fetch.py --refresh 2026-12-31 (attempt 9); Japan release date not in EVA INFO text and still not first-party confirmed."
+    "imagesOmitted": "EVA INFO 4761 body 5 images + Weibo original 4 images (local archive lookup_post.py re-verified 2026-12-31, post 2018-09-08, 4 pics) = 9 distinct, all kept existing and visually verified 2026-12-31. og:image is a landscape crop of body image 00, counted once; header/body/background checked, ranking/chrome excluded. New Balance official shop detail page HTTP 403 again via source_fetch.py --refresh 2026-12-31 (attempt 9); Japan release date not in EVA INFO text and still not first-party confirmed. Batch95 retry 2027-01-01: Weibo original re-verified via local lookup_post.py 2027-01-01 batch95 (Gyj6tedds, 2018-09-08, 4 pics, full text present); no cookie problem. New Balance shop detail retried once via source_fetch.py --refresh, still HTTP 403; Japan release date / online-store terms still not first-party confirmed and omitted. (attempt 10)."
   },
   "related": [
     "collab:f9"

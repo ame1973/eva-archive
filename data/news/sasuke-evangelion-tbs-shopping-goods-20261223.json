@@ -62,7 +62,7 @@
   "coverage": {
     "sourceImages": 6,
     "detailsChecked": true,
-    "imagesOmitted": "EVA INFO 28440 raw HTML: 6 body images kept 6/6 existing CDN in source order, visually verified 2027-01-01, no grey truncated band; og:image is a 1024x561 crop of image 00, counted once; ranking/chrome excluded. TBS Shopping source_fetch --refresh HTTP 403 again 2027-01-01 (attempt 27); individual product sizes beyond T-shirt M/L, materials and delivery terms still not first-party confirmed and omitted from article (no filler)."
+    "imagesOmitted": "EVA INFO 28440 raw HTML: 6 body images kept 6/6 existing CDN in source order, visually verified 2027-01-01, no grey truncated band; og:image is a 1024x561 crop of image 00, counted once; ranking/chrome excluded. TBS Shopping source_fetch --refresh HTTP 403 again 2027-01-01 (attempt 27); individual product sizes beyond T-shirt M/L, materials and delivery terms still not first-party confirmed and omitted from article (no filler). Batch95 retry 2027-01-01: TBS Shopping detail retried once via source_fetch.py --refresh 2027-01-01 batch95, still HTTP 403; individual product sizes beyond T-shirt M/L, materials and delivery terms still not first-party confirmed and omitted (no filler). (attempt 28)."
   },
   "i18n": {
     "date": [

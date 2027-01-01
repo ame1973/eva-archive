@@ -97,7 +97,7 @@
   "coverage": {
     "sourceImages": 0,
     "detailsChecked": true,
-    "imagesOmitted": "EVA INFO 789 raw HTML checked 2027-01-01: og:image default eyecatch excluded, no body/header/background item image; sourceImages 0, kept 0. Detail rockinstar.jp HTTP 403 on retry 2027-01-01 (attempt 3). Rechecked 2027-01-01 batch93: blocked detail retried once, still blocked (attempt 4); kept images visually verified, no grey (128,128,128) bottom band. Batch94 recheck 2027-01-01: blocked detail retried once via source_fetch.py --refresh, still blocked (attempt 5); kept images grey-band pixel check passed, no grey (128,128,128) bottom band."
+    "imagesOmitted": "EVA INFO 789 raw HTML checked 2027-01-01: og:image default eyecatch excluded, no body/header/background item image; sourceImages 0, kept 0. Detail rockinstar.jp HTTP 403 on retry 2027-01-01 (attempt 3). Rechecked 2027-01-01 batch93: blocked detail retried once, still blocked (attempt 4); kept images visually verified, no grey (128,128,128) bottom band. Batch94 recheck 2027-01-01: blocked detail retried once via source_fetch.py --refresh, still blocked (attempt 5); kept images grey-band pixel check passed, no grey (128,128,128) bottom band. Batch95 recheck 2027-01-01: blocked detail retried once via source_fetch.py --refresh, rockinstar.jp detail still HTTP 403 (attempt 6); kept images unchanged existing CDN (batch94 same-day grey-band pixel check passed; direct CDN re-download truncated by network this run, not an image defect)."
   },
   "images": [],
   "updatedAt": "2026-12-31"

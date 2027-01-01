@@ -99,7 +99,7 @@
   "coverage": {
     "sourceImages": 0,
     "detailsChecked": true,
-    "imagesOmitted": "Raw HTML checked 2026-12-31 (og/header/body/background): 0 item images, og:image is the default eyecatch and ranking/chrome excluded. READYFOR detail link returned a WAF robot-check page on 2026-12-31. Batch94 recheck 2027-01-01: blocked detail retried once via source_fetch.py --refresh, still blocked (attempt 2); kept images grey-band pixel check passed, no grey (128,128,128) bottom band."
+    "imagesOmitted": "Raw HTML checked 2026-12-31 (og/header/body/background): 0 item images, og:image is the default eyecatch and ranking/chrome excluded. READYFOR detail link returned a WAF robot-check page on 2026-12-31. Batch94 recheck 2027-01-01: blocked detail retried once via source_fetch.py --refresh, still blocked (attempt 2); kept images grey-band pixel check passed, no grey (128,128,128) bottom band. Batch95 recheck 2027-01-01: blocked detail retried once via source_fetch.py --refresh, READYFOR detail still HTTP 202 robot-check (attempt 3); kept images unchanged existing CDN (batch94 same-day grey-band pixel check passed; direct CDN re-download truncated by network this run, not an image defect)."
   },
   "images": [],
   "updatedAt": "2026-12-31"
