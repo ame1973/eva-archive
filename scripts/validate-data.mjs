@@ -13,7 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { contentCards, detailRecordIds } from './detail-records.mjs';
-import { LANGS } from '../lib/config.ts';
+import { LANGS, REGION_LABELS } from '../lib/config.ts';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const errors = [];
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -193,6 +193,7 @@ for (const {file,id,r} of records('news')) {
   checkEventFields(file, r, { allow: true });
   checkDates(file, r, { requirePublished: true });  for (const f of ['category','source']) if (!r[f]) errors.push(`${file}: missing ${f}`);
   if (!Array.isArray(r.regions) || !r.regions.length) errors.push(`${file}: regions empty`);
+  else for (const region of r.regions) if (!Object.hasOwn(REGION_LABELS, region)) errors.push(file + ': unsupported region ' + region);
   checkI18n(file, r, ['date','t','short','full']);
   /* Completeness (2026-12-16): full must cover every actionable
      source detail and every source image must be included (main
@@ -268,6 +269,7 @@ for (const {file,id,r} of records('collab')) {
   checkEventFields(file, r, { allow: false });
   checkDates(file, r, { requirePublished: false });  if (!r.category) errors.push(`${file}: missing category`);
   if (!Array.isArray(r.regions) || !r.regions.length) errors.push(`${file}: regions empty`);
+  else for (const region of r.regions) if (!Object.hasOwn(REGION_LABELS, region)) errors.push(file + ': unsupported region ' + region);
   checkI18n(file, r, ['t','o','s','p']);
   for (const im of r.images ?? []) {
     if (!im.src || !assetExists(im.src)) errors.push(`${file}: collab image not found ${im.src}`);

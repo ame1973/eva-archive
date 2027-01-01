@@ -64,24 +64,7 @@ const labelDict = Object.assign(
     ),
   ),
 );
-const CATKEY = {
-  new: 'nw.cNew',
-  stream: 'nw.cStream',
-  event: 'nw.cEvent',
-  food: 'nw.cFood',
-  live: 'nw.cLive',
-  goods: 'nw.cGoods',
-  official: 'nw.cOfficial',
-};
-const REGKEY = {
-  jp: 'nw.rJp',
-  cn: 'nw.rCn',
-  hk: 'nw.rHk',
-  tw: 'nw.rTw',
-  kr: 'nw.rKr',
-  sg: 'nw.rSg',
-  global: 'nw.rGlobal',
-};
+import { NEWS_LABELS as CATKEY, REGION_LABELS as REGKEY } from '../lib/config.ts';
 
 function plain(text) {
   return String(text ?? '')

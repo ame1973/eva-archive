@@ -1,4 +1,5 @@
 import { newsPointKeys } from '../../lib/news-points.ts';
+import { REGIONS, COLLAB_CATEGORIES } from '../../lib/config.ts';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert';
@@ -23,6 +24,10 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
   for (const lang of LANGS) {
     const manifest = JSON.parse(read(`data/search/${lang}/manifest.json`));
     ok(manifest.total > newsCount, `${lang} search shard total ${manifest.total}`);
+    for (const section of ['news', 'collab']) {
+      const labels = JSON.parse(read(`data/list/${section}/${lang}/manifest.json`)).labels.region;
+      for (const region of REGIONS.slice(1)) assert.ok(labels[region], lang + ' ' + region);
+    }
     const pendingPaths = new Map(newsSearchPaths);
     for (const shard of manifest.shards) {
       for (const hit of JSON.parse(read(`data/search/${lang}/${shard}`))) {
@@ -76,7 +81,7 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
     ok(collabItems.length === listedCollabs.length, 'collab items stored once');
     ok(
       collabManifest.filters['all-all'].length === listedCollabs.length &&
-        Object.keys(collabManifest.filters).length === 7 * 8,
+        Object.keys(collabManifest.filters).length === (COLLAB_CATEGORIES.length + 1) * REGIONS.length,
       'collab combined category x region filter positions',
     );
     ok(
