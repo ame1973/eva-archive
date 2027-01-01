@@ -54,6 +54,10 @@ import sys
 import urllib.request
 from concurrent.futures import ProcessPoolExecutor
 
+# Windows consoles may not be able to encode the changed glyphs.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(errors="backslashreplace")
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE_DIR = os.environ.get(
     "EVA_FONT_CACHE", os.path.join(ROOT, ".cache", "fonts")
