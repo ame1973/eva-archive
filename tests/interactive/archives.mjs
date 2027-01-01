@@ -25,6 +25,19 @@ export async function checkArchives({ page, goto, ok }) {
   ok((await page.textContent('#staff-fukushi h3')).includes('福士享'),
     'film credit opens the localized staff panel');
 
+  await page.fill('#search', 'Yusuke Matsui');
+  const profile = page.locator('button.searchhit').filter({ hasText: '松井祐亮' }).first();
+  await profile.waitFor({ state: 'visible', timeout: 15000 });
+  ok(!/^(?:sub|seg)\./.test(await profile.locator('.cat').innerText()),
+    'staff search results use a localized section label');
+  await profile.click();
+  await page.waitForURL('**/zh-Hans/behind/#staff-matsui');
+  await page.waitForSelector('#staff-matsui', { state: 'visible' });
+  ok(await page.locator('#staff-matsui').evaluate(el => {
+    const rect = el.getBoundingClientRect();
+    return rect.top < innerHeight && rect.bottom > 0;
+  }), 'search opens and scrolls to the requested staff member');
+
   /* ---- news category + region filters ---- */
   // The first date is publication. Releases and events can be in other years.
   const newsDates = () => page.locator(css('.newscard')).evaluateAll(

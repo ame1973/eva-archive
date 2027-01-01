@@ -50,7 +50,7 @@ for (const release of [...music.albums, ...music.singles, ...music.songs]) {
 
 for (const profile of readData('production-staff.json')) {
   index.push({
-    view: 'behind', cat: 'seg.behindStaff', path: '/behind/#staff-' + profile.id,
+    view: 'behind', cat: 'sub.behind', path: '/behind/#staff-' + profile.id,
     title: profile.name,
     text: profile.note.map((note, i) => [profile.name[4], profile.name[3], profile.role[i], note].join(' ')),
   });
