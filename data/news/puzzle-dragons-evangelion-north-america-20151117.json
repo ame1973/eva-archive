@@ -26,7 +26,7 @@
   "coverage": {
     "sourceImages": 0,
     "detailsChecked": true,
-    "imagesOmitted": "GamesPress page raw HTML re-read 2026-12-31 (source_fetch --refresh): no og:image, no header/body/background item image, body only Matomo tracking image; zero-image verified by raw HTML, kept 0. Full press-release text still login-gated."
+    "imagesOmitted": "GamesPress page raw HTML re-read 2026-12-31 (source_fetch --refresh): no og:image, no header/body/background item image, body only Matomo tracking image; zero-image verified by raw HTML, kept 0. Full press-release text still login-gated. Batch96 retry 2027-01-01: GamesPress press release retried once via source_fetch.py --refresh 2027-01-01 batch96, HTTP 200 but still excerpt only, full text login-gated (no TAMADRA text in raw HTML, og:image empty, body only Matomo tracking image; zero-image verified); TAMADRA versions/platform details beyond excerpt not fully first-party verified. (attempt 5)."
   },
   "related": [
     "collab:gm3",
