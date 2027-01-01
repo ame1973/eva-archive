@@ -63,6 +63,7 @@ const outRoot = path.join(root,'public','data','search');
 fs.rmSync(outRoot,{recursive:true,force:true});
 for (const lang of LANGS) { const li = DATA_LANGS.indexOf(lang);
   const shards = new Map();
+  const preview = [];
   index.forEach((e, idx) => {
     if (e.removed) return;
     const key = e.view==='news' && e.date ? e.date.slice(0,4) : 'content';
@@ -70,18 +71,22 @@ for (const lang of LANGS) { const li = DATA_LANGS.indexOf(lang);
     /* Tuple form (lib/search-entry.ts): key names repeated per
        entry were several MB across eight languages. Unused fields
        (id, regions) are dropped; date is the publish date. */
-    shards.get(key).push([
+    const row = [
       idx, e.view, e.sub ?? null, e.cat, e.details ? 1 : 0,
       e.type ?? null, e.newsCat ?? null, e.date ?? null,
       e.path ?? null,
       e.title?.[li] || e.title?.[3] || '',
       [e.text?.[li] || e.text?.[3], aliases(e)].filter(Boolean).join(' '),
-    ]);
+    ];
+    shards.get(key).push(row);
+    const summary = e.preview?.[li] ?? Array.from(row[10]).slice(0, 60).join('');
+    preview.push([...row.slice(0, 10), [summary, aliases(e)].filter(Boolean).join(' ')]);
   });
   const dir = path.join(outRoot, lang);
   fs.mkdirSync(dir,{recursive:true});
+  fs.writeFileSync(path.join(dir, 'preview.json'), JSON.stringify(preview) + '\n');
   const names=[...shards.keys()].sort((a,b)=> a==='content'?-1:b==='content'?1:b.localeCompare(a));
   for (const name of names) fs.writeFileSync(path.join(dir,`${name}.json`), JSON.stringify(shards.get(name))+'\n');
-  fs.writeFileSync(path.join(dir,'manifest.json'), JSON.stringify({lang:lang,shards:names.map(n=>`${n}.json`),total:[...shards.values()].reduce((a,s)=>a+s.length,0)})+'\n');
+  fs.writeFileSync(path.join(dir,'manifest.json'), JSON.stringify({lang,preview:'preview.json',shards:names.map(n=>`${n}.json`),total:[...shards.values()].reduce((a,s)=>a+s.length,0)})+'\n');
 }
 console.log(`search-shards: ${index.length} entries x ${LANGS.length} languages`);

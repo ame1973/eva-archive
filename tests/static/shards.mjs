@@ -1,3 +1,5 @@
+import { createRanker } from '../../lib/search-rank.ts';
+import { decodeSearchShard } from '../../lib/search-entry.ts';
 import { newsPointKeys } from '../../lib/news-points.ts';
 import { REGIONS, COLLAB_CATEGORIES } from '../../lib/config.ts';
 import fs from 'node:fs';
@@ -28,15 +30,22 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
       const labels = JSON.parse(read(`data/list/${section}/${lang}/manifest.json`)).labels.region;
       for (const region of REGIONS.slice(1)) assert.ok(labels[region], lang + ' ' + region);
     }
+    const preview = read(`data/search/${lang}/${manifest.preview}`);
+    if (lang === 'zh-Hans') assert.ok(Buffer.byteLength(preview) <= 2500000);
+    const pendingPreview = new Map(JSON.parse(preview).map(row => [row[0], row[8]]));
+    assert.equal(pendingPreview.size, manifest.total);
     const pendingPaths = new Map(newsSearchPaths);
     for (const shard of manifest.shards) {
       for (const hit of JSON.parse(read(`data/search/${lang}/${shard}`))) {
+        assert.equal(pendingPreview.get(hit[0]), hit[8]);
+        assert.ok(pendingPreview.delete(hit[0]));
         if (hit[1] !== 'news') continue;
         const idx = hit[0];
         assert.strictEqual(hit[8], pendingPaths.get(idx), `${lang} news search URL at ${idx}`);
         pendingPaths.delete(idx);
       }
     }
+    assert.equal(pendingPreview.size, 0);
     ok(pendingPaths.size === 0, `${lang} news search covers all public URLs`);
     ok(exists(`data/list/news/${lang}/manifest.json`), `${lang} news list shards`);
     ok(exists(`data/list/collab/${lang}/manifest.json`), `${lang} collab list shards`);
@@ -235,15 +244,14 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
       'sw only deletes its own caches',
     );
     ok(sw.includes('safePut'), 'sw cache writes tolerate quota failures');
-    /* Search haystacks are built once per shard at decode time;
-       publishing only merges slot references. */
     const clientSrc = fs.readFileSync('src/scripts/client.ts', 'utf8');
-    const searchSrc = fs.readFileSync('lib/search-ui.ts', 'utf8');
-    ok(
-      searchSrc.includes('haystacks: data.map(') &&
-        !/function publishSearchIndex\(\)[^}]*toLowerCase/.test(searchSrc),
-      'search haystacks built incrementally per shard',
-    );
+    const ranker = createRanker();
+    const fixture = (idx, title, text) => [idx, 'news', null, 'cat.news', 0, 'news', null, null, null, title, text];
+    ranker.add(decodeSearchShard([fixture(2, 'Rei', ''), fixture(1, 'Their', 'Rei'), fixture(3, 'Their', '')]));
+    assert.deepEqual(ranker.rank('rei', 'relevance'), [2, 1]);
+    ranker.add(decodeSearchShard([fixture(2, 'Rei', 'longer body')]));
+    assert.deepEqual(ranker.rank('longer', 'relevance'), [2]);
+    assert.deepEqual(ranker.rank('Rei', 'relevance'), [2, 1]);
     const lightboxSrc = fs.readFileSync('lib/lightbox.ts', 'utf8');
     ok(
       lightboxSrc.includes('CDN_IMG_RE') &&

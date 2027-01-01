@@ -62,6 +62,7 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
       serviceWorkers: 'block',
     });
     const failPage = await failContext.newPage();
+    await failPage.addInitScript(() => { window.Worker = undefined; });
     let failShard = true;
     await failPage.route('**/*', (route) => {
       const url = new URL(route.request().url());
@@ -97,7 +98,7 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
       null,
       { timeout: 15000 },
     );
-    ok(true, 'failed search shard retries on the next query');
+    ok(true, 'failed search shard retries without worker support');
     await failContext.close();
   }
 

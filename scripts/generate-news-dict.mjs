@@ -75,9 +75,11 @@ function plain(text) {
 
 function newsSearchEntry(r) {
   const text = [];
+  const preview = [];
   for (let i = 0; i < 8; i++) {
     const at = (vals) => (vals ? vals[i] || vals[3] || '' : '');
     const short = plain(at(r.i18n.short));
+    preview.push([Array.from(short).slice(0, 48).join(''), Array.from(plain(r.search)).slice(0, 32).join('')].filter(Boolean).join(' '));
     const full = plain(at(r.i18n.full));
     const points = Object.keys(r.i18n)
       .filter((k) => /^p\d+$/.test(k))
@@ -121,6 +123,7 @@ function newsSearchEntry(r) {
     date: r.publishedAt,
     path: `/news/${newsSlugs[r.id] ?? r.id}/`,
     title: r.i18n.t,
+    preview,
     text,
   };
 }

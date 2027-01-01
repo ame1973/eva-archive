@@ -9,19 +9,13 @@ import { extArrowHtml } from './icons';
 import { langIndex } from './i18n';
 import { localizedPath } from './locale';
 import { CATKEY, HOT_KEYWORDS, NEWS_CATKEY, SEARCH_STR } from '../src/lib/shell';
-import {
-  decodeSearchShard,
-  type SearchEntry,
-  type SearchEntryTuple,
-} from './search-entry';
-import { fetchData } from './data-base';
+import type { SearchEntry } from './search-entry';
+import { SearchClient } from './search-client';
+import { queryPattern } from './search-rank';
 
 let shellView = 'home';
-
-
-
-let searchIndex: SearchEntry[] | null = null;
-let searchHaystacks: string[] | null = null;
+let client: SearchClient | undefined;
+let searchLang = '';
 let query = '';
 let resultsOpen = false;
 let searchType: 'all' | 'news' | 'content' = 'all';
@@ -73,129 +67,15 @@ function highlight(text: string, term: string): string {
     escHtml(text.slice(start, start + term.length)) + '</mark>' +
     escHtml(text.slice(start + term.length)));
 }
-/* Index loading state for the current language. Shards land in
-   manifest-order slots so result indices stay stable; a failed
-   shard is retried on the next query instead of discarding the
-   shards that already loaded. */
-let searchLang: string | null = null;
-let searchShards: string[] | null = null;
-/* Each slot caches its entries together with the normalized
-   search haystacks built once when the shard decoded, so
-   publishing a newly landed shard only merges references
-   instead of re-lowercasing every entry loaded so far. */
-interface SearchSlot {
-  entries: SearchEntry[];
-  haystacks: string[];
-}
-let searchSlots: (SearchSlot | null)[] = [];
-let searchLoading = false;
-let searchRetryQueued = false;
-let searchIncomplete = false;
-
-function publishSearchIndex(): void {
-  searchIndex = searchSlots.flatMap((slot) => slot?.entries ?? []);
-  searchHaystacks = searchSlots.flatMap((slot) => slot?.haystacks ?? []);
-  renderSearch();
-}
-
 function ensureSearchIndex(): void {
-  if (searchLang !== eva.lang) {
+  if (!client || searchLang !== eva.lang) {
+    client?.dispose();
     searchLang = eva.lang;
-    searchShards = null;
-    searchSlots = [];
-    searchIndex = null;
-    searchHaystacks = null;
-    searchIncomplete = false;
+    client = new SearchClient(searchLang, renderSearch);
   }
-  if (searchLoading) {
-    /* A query typed mid-load still gets its retry pass. */
-    searchRetryQueued = true;
-    return;
-  }
-  if (
-    searchShards &&
-    searchSlots.every((slot) => slot !== null)
-  ) {
-    return;
-  }
-  searchLoading = true;
-  const forLang = eva.lang;
-  /* Sharded by language/year: load current language only, content +
-     newest years first, results appear progressively. Three
-     shards in flight; each failure keeps the loaded results and
-     is retried when the next query arrives. */
-  void (async () => {
-    try {
-      if (!searchShards) {
-        const manifest = (await fetchData(
-          `search/${forLang}/manifest.json`,
-        ).then((r) => {
-          if (!r.ok) throw new Error(`manifest ${r.status}`);
-          return r.json();
-        })) as { shards: string[] };
-        if (searchLang !== forLang) return;
-        searchShards = manifest.shards;
-        searchSlots = manifest.shards.map(() => null);
-      }
-      const pending = searchShards
-        .map((shard, i) => ({ shard, i }))
-        .filter(({ i }) => searchSlots[i] === null);
-      let cursor = 0;
-      const worker = async (): Promise<void> => {
-        while (cursor < pending.length) {
-          if (searchLang !== forLang) return;
-          const { shard, i } = pending[cursor++];
-          try {
-            const data = decodeSearchShard(
-              (await fetchData(`search/${forLang}/${shard}`).then(
-                (r) => {
-                  if (!r.ok) throw new Error(`shard ${r.status}`);
-                  return r.json();
-                },
-              )) as SearchEntryTuple[],
-            );
-            if (searchLang !== forLang) return;
-            searchSlots[i] = {
-              entries: data,
-              haystacks: data.map((entry) =>
-                `${entry.title}\n${entry.text}`.toLowerCase(),
-              ),
-            };
-            publishSearchIndex();
-          } catch {
-            /* Keep whatever already loaded; the next query retries
-               this shard (its slot stays empty). */
-            if (searchLang === forLang) searchIncomplete = true;
-          }
-        }
-      };
-      await Promise.all([worker(), worker(), worker()]);
-      if (searchLang === forLang) {
-        searchIncomplete = searchSlots.some((slot) => slot === null);
-        if (searchIndex === null) publishSearchIndex();
-        else renderSearch();
-      }
-    } catch {
-      /* Manifest failed: keep any loaded results, retry next query. */
-      if (searchLang === forLang) {
-        searchIncomplete = true;
-        if (searchIndex === null) {
-          searchIndex = [];
-          searchHaystacks = [];
-        }
-        renderSearch();
-      }
-    } finally {
-      searchLoading = false;
-      renderSearch();
-      if (searchRetryQueued) {
-        searchRetryQueued = false;
-        if (query.trim()) ensureSearchIndex();
-      }
-    }
-  })();
+  client.year = searchYear;
+  void client.load();
 }
-
 
 function renderSearch(): void {
   const results = document.getElementById('results');
@@ -221,15 +101,9 @@ function renderSearch(): void {
     return;
   }
   const qLower = q.toLowerCase();
-  /* Latin-script queries match at a word start, so "Angel" does not
-     match every "Evangelion" and "Rei" skips "their". */
-  const qPattern = /^[a-z0-9][a-z0-9\s-]*$/i.test(q)
-    ? new RegExp(
-        '(?<![a-z0-9])' + qLower.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
-      )
-    : null;
-  const matchesQuery = (lowerText: string) =>
-    qPattern ? qPattern.test(lowerText) : lowerText.includes(qLower);
+  const qPattern = queryPattern(q);
+  const searchLoading = client?.loading;
+  const searchIncomplete = client?.incomplete;
   const entryType = (entry: SearchEntry) =>
     entry.type === 'news' || entry.view === 'news' ? 'news' : 'content';
   const entryCatKey = (entry: SearchEntry) =>
@@ -247,30 +121,9 @@ function renderSearch(): void {
         ? t(entry.cat)
         : entry.cat;
   };
-  const matched =
-    searchIndex && searchHaystacks
-      ? searchIndex
-          .map((entry, idx) => ({ entry, idx }))
-          .filter(
-            ({ entry, idx }) =>
-              !entry.removed && matchesQuery(searchHaystacks![idx]),
-          )
-          .sort((a, b) => {
-            const rank = (entry: SearchEntry) =>
-              matchesQuery(entry.title.toLowerCase()) ? 0 : 2;
-            if (sortBy !== 'relevance') {
-              const left = a.entry.date ?? '';
-              const right = b.entry.date ?? '';
-              if (!left || !right) return Number(!!right) - Number(!!left);
-              return sortBy === 'newest' ? right.localeCompare(left) : left.localeCompare(right);
-            }
-            return (
-              rank(a.entry) - rank(b.entry) ||
-              (b.entry.date ?? '').localeCompare(a.entry.date ?? '') ||
-              a.idx - b.idx
-            );
-          })
-      : [];
+  const ids = client?.matches(q, sortBy);
+  if (ids === null && results.querySelector('.searchhit')) return;
+  const matched = (ids ?? []).map(idx => ({ idx, entry: client!.entries.get(idx)! }));
   const byType = matched.filter(
     ({ entry }) => searchType === 'all' || entryType(entry) === searchType,
   );
@@ -371,9 +224,9 @@ function renderSearch(): void {
       ${years.map(year => `<option${year === searchYear ? ' selected' : ''}>${year}</option>`).join('')}
     </select>
     <a href="${escHtml(searchLink())}">${SEARCH_STR.link[li]}</a>
-    ${searchLoading ? `<span role="status">${SEARCH_STR.loading[li]} ${searchSlots.filter(Boolean).length}/${searchSlots.length}</span>` : ''}
+    ${searchLoading ? `<span role="status">${SEARCH_STR.loading[li]} ${client?.loaded.size}/${client?.manifest?.shards.length ?? 0}</span>` : ''}
   </div></div>`;
-  if (searchIndex && hits.length === 0 && !searchLoading) {
+  if (ids && hits.length === 0 && !searchLoading) {
     html += '<div class="none">' + escHtml(t('ui.searchNone', { q })) + '</div>';
   } else {
     html += hits
@@ -428,6 +281,7 @@ export function initSearch(view: string): void {
     if (select.hasAttribute('data-sort')) sortBy = select.value;
     if (select.hasAttribute('data-year')) {
       searchYear = select.value;
+      if (client) client.year = searchYear;
       searchCat = 'all';
     }
     visibleHits = PAGE_SIZE;
@@ -483,8 +337,8 @@ export function initSearch(view: string): void {
       return;
     }
     const hit = target.closest?.('button.searchhit[data-search-idx]');
-    if (hit && searchIndex) {
-      const entry = searchIndex[Number(hit.getAttribute('data-search-idx'))];
+    if (hit && client) {
+      const entry = client.entries.get(Number(hit.getAttribute('data-search-idx')));
       if (!entry) return;
       resultsOpen = false;
       renderSearch();

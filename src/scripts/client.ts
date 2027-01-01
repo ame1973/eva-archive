@@ -316,12 +316,18 @@ searchInputEl?.addEventListener('focus', () => {
       searchPromise = null;
     });
 });
-searchInputEl?.addEventListener('input', () => {
-  void loadSearch()
-    .then((m) => m.syncSearchInput())
-    .catch(() => {
-      searchPromise = null;
-    });
+let searchTimer: number | undefined;
+function scheduleSearch() {
+  window.clearTimeout(searchTimer);
+  searchTimer = window.setTimeout(() => {
+    if (document.activeElement !== searchInputEl) return;
+    void loadSearch().then(m => m.syncSearchInput()).catch(() => { searchPromise = null; });
+  }, 90);
+}
+searchInputEl?.addEventListener('compositionstart', () => window.clearTimeout(searchTimer));
+searchInputEl?.addEventListener('compositionend', scheduleSearch);
+searchInputEl?.addEventListener('input', event => {
+  if (!(event instanceof InputEvent && event.isComposing)) scheduleSearch();
 });
 function handleSearchLink(): void {
   if (location.hash.startsWith('#search?')) {
