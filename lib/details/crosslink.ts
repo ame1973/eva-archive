@@ -164,6 +164,7 @@ function insertBefore(html: string, block: string, markers: string[]): string {
 /** Stage sections in localised collab HTML: each
  *  `<section class="cb-sec">` with its heading date (cb-date). */
 interface StageSpan {
+  news: string[];
   date: string | null;
   /** Offset of the section's closing </section>. */
   closeAt: number;
@@ -185,7 +186,8 @@ function stageSpans(html: string): StageSpan[] {
         const date = inner.match(
           /class="cb-stage"[^>]* data-date="(\d{4}-\d{2}-\d{2})"/,
         )?.[1];
-        spans.push({ date: date ?? null, closeAt: match.index });
+        const news = inner.match(/class="cb-stage"[^>]* data-news="([^"]+)"/)?.[1].split(' ') ?? [];
+        spans.push({ news, date: date ?? null, closeAt: match.index });
         start = -1;
       }
     }
@@ -213,7 +215,8 @@ export function insertCrosslinks(
   const fallback: DetailItem[] = [];
   for (const target of targets) {
     const date = target.publishedAt;
-    const hits =
+    const explicit = spans.findIndex(span => span.news.includes(target.id));
+    const hits = explicit >= 0 ? [explicit] :
       date && /^\d{4}-\d{2}-\d{2}$/.test(date)
         ? spans
             .map((span, i) => (span.date === date ? i : -1))

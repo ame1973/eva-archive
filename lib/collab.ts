@@ -62,6 +62,7 @@ export interface CollabRecord {
   unconfirmed: boolean;
   /** Server-rendered fallback title (localised at build time). */
   titleFallback: string;
+  stages?: import('./collab-body').CollabStage[];
   images: {
     src: string;
     alt: string;

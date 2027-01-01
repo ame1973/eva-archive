@@ -40,7 +40,16 @@ export interface CollabBodyImage {
   stage?: string;
 }
 
+export interface CollabStage {
+  id: string;
+  /** One-based heading position, independent of the displayed title. */
+  heading: number;
+  date?: string;
+  news?: string[];
+}
+
 export interface CollabBodyRecord {
+  stages?: CollabStage[];
   id: string;
   related?: string[];
   images: CollabBodyImage[];
@@ -217,8 +226,17 @@ export function collabBodyPlan(r: CollabBodyRecord): CollabBodyPlan {
   const cached = planCache.get(r.id);
   if (cached) return cached;
   const headings = classifyZh(r.i18n.p[0] ?? '');
+  if (r.stages) {
+    for (const h of headings) {
+      if (h.kind === 'stage') h.kind = 'sub';
+      h.stage = -1;
+    }
+    r.stages.forEach(({ heading }, stage) => {
+      Object.assign(headings[heading - 1], { kind: 'stage', stage });
+    });
+  }
   const stages = headings.filter((h) => h.kind === 'stage');
-  const inline = stages.length >= 3 && r.images.length >= 6;
+  const inline = (stages.length >= 3 && r.images.length >= 6) || !!r.stages?.length;
   const imageStage = new Map<number, number>();
   if (inline) {
     const brand = new Set([...tokens(r.i18n.t[0] ?? ''), ...tokens(r.i18n.o[0] ?? '')]);
@@ -237,7 +255,8 @@ export function collabBodyPlan(r: CollabBodyRecord): CollabBodyPlan {
     r.images.forEach((im, idx) => {
       if (idx === 0) return; /* cover stays hero + trailing gallery */
       if (im.stage) {
-        const hit = stages.findIndex(
+        const explicit = r.stages?.findIndex(s => s.id === im.stage) ?? -1;
+        const hit = explicit >= 0 ? explicit : stages.findIndex(
           (s) => s.text === im.stage || s.text.startsWith(im.stage!),
         );
         if (hit >= 0) imageStage.set(idx, hit);
@@ -388,13 +407,16 @@ export function structureCollabBody(
       tocEntries.push({ stage, text });
       const dateM = text.match(/^(\d{4}-\d{2}-\d{2})\s*[｜|]?\s*/);
       const canonical = aligned ? plan.headings[hIdx - 1].text : text;
-      const date = canonical.match(/^(\d{4}-\d{2}-\d{2})/)?.[1] ?? dateM?.[1];
+      const metadata = aligned ? r.stages?.[stage] : undefined;
+      const identity = metadata ? ' data-stage="' + esc(metadata.id) + '"' : '';
+      const links = metadata?.news?.length ? ' data-news="' + esc(metadata.news.join(' ')) + '"' : '';
+      const date = metadata?.date ?? canonical.match(/^(\d{4}-\d{2}-\d{2})/)?.[1] ?? dateM?.[1];
       const dateAttr = date ? ' data-date="' + date + '"' : '';
       const inner = dateM
         ? `<span class="cb-date">${esc(dateM[1])}</span>${esc(text.slice(dateM[0].length))}`
         : esc(text);
       const level = hasMajor ? 3 : 2;
-      out += `<section class="cb-sec"><h${level} class="cb-stage" id="stage-${stage + 1}"${dateAttr}>${inner}</h${level}>`;
+      out += `<section class="cb-sec"><h${level} class="cb-stage" id="stage-${stage + 1}"${dateAttr}${identity}${links}>${inner}</h${level}>`;
       openSection = true;
       const figs = stageFigs.get(stage);
       if (figs?.length) {

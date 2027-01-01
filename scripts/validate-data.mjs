@@ -250,6 +250,27 @@ for (const { id, name, labels = {}, aliases = [] } of read(path.join(root, 'data
 // The NERV bags and Japanese doll have no confirmed maker in the archive.
 const unidentifiedPartners = new Set(['b444', 't151']);
 for (const {file,id,r} of records('collab')) {
+  if (r.stages !== undefined) {
+    const keys = new Set();
+    const news = new Set();
+    const counts = r.i18n.p.map(html => (html.match(/<h[1-6]\b/g) ?? []).length);
+    if (!Array.isArray(r.stages) || !r.stages.length || new Set(counts).size !== 1) {
+      errors.push(file + ': structured stages need aligned headings');
+    } else {
+      let previous = 0;
+      for (const stage of r.stages) {
+        if (!/^[a-z0-9-]+$/.test(stage.id ?? '') || keys.has(stage.id) ||
+            !Number.isInteger(stage.heading) || stage.heading <= previous || stage.heading > counts[0] ||
+            (stage.date !== undefined && !isRealFullDate(stage.date))) errors.push(file + ': invalid stage ' + stage.id);
+        previous = stage.heading;
+        keys.add(stage.id);
+        for (const n of stage.news ?? []) {
+          if (!r.related?.includes('news:' + n) || news.has(n)) errors.push(file + ': invalid stage news ' + n);
+          news.add(n);
+        }
+      }
+    }
+  }
   if (!r.gameArchive || r.partners !== undefined) {
     if (!Array.isArray(r.partners) || (!r.partners.length && !unidentifiedPartners.has(id))) {
       errors.push(`${file}: missing partners`);

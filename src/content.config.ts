@@ -153,12 +153,19 @@ const collab = defineCollection({
     searchIdx: z.number().int(),
     unconfirmed: z.boolean(),
     titleFallback: z.string(),
+    stages: z.array(z.object({
+      id: z.string(),
+      heading: z.number().int().positive(),
+      date: isoDate.optional(),
+      news: z.array(z.string()).optional(),
+    })).optional(),
     images: z.array(
       z.object({
         src: z.string(),
         alt: z.string(),
         altKey: z.string(),
         strip: z.number().int(),
+        stage: z.string().optional(),
       }),
     ),
     sources,
