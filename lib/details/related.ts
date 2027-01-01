@@ -106,6 +106,59 @@ function mentionsOf(item: DetailItem): Set<string> {
   return entityMentions.get(`${item.section}:${item.id}`) ?? new Set();
 }
 
+function peerInfo(d: DetailItem) {
+  return {
+    d, key: d.section + ':' + d.id,
+    words: d.org?.split(/\s+/),
+    mentions: mentionsOf(d),
+    date: d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt)
+      ? Date.parse(d.publishedAt) : null,
+  };
+}
+
+const peerCache = new Map<DetailSection, ReturnType<typeof peerInfo>[]>();
+function nearest(item: DetailItem, seen: Set<string>, limit: number) {
+  let peers = peerCache.get(item.section);
+  if (!peers) {
+    peers = detailItems(item.section).map(peerInfo);
+    peerCache.set(item.section, peers);
+  }
+  const self = peerInfo(item);
+  const words = new Set(self.words);
+  let selfIndex = 0;
+  for (const { d } of peers) {
+    if (d === item) break;
+    if (!d.archived) selfIndex++;
+  }
+  const best: { d: DetailItem; score: number; distance: number }[] = [];
+  let i = 0;
+  for (const { d, key, mentions, date, words: other } of peers) {
+    if (d.archived || seen.has(key)) continue;
+    let score = item.group && d.group === item.group ? 2 : 0;
+    if (words.size && other?.some(word => words.has(word))) score += 4;
+    if (self.mentions.size) {
+      let shared = 0;
+      for (const id of mentions) if (self.mentions.has(id)) shared++;
+      score += Math.min(shared * 3, 6);
+    }
+    if (item.regions?.length && d.regions?.some(r => item.regions!.includes(r))) score++;
+    const distance = self.date != null && date != null
+      ? Math.abs(self.date - date) / 86400000 : Math.abs(i - selfIndex) * 30;
+    i++;
+    // Equal ranks stay in listing order, as in the original full stable sort.
+    let at = best.length;
+    while (at > 0) {
+      const prev = best[at - 1];
+      if (prev.score > score || (prev.score === score && prev.distance <= distance)) break;
+      at--;
+    }
+    if (at >= limit) continue;
+    best.splice(at, 0, { d, score, distance });
+    if (best.length > limit) best.pop();
+  }
+  return best.map(({ d }) => d);
+}
+
 function relatedItems(item: DetailItem): DetailItem[] {
   const key = `${item.section}:${item.id}`;
   const cached = relatedCache.get(key);
@@ -128,46 +181,7 @@ function relatedItems(item: DetailItem): DetailItem[] {
     picked.push(target);
   }
   if (picked.length < RELATED_MIN) {
-    const peers = detailItems(item.section).filter((d) => !d.archived || d === item);
-    const selfIndex = peers.indexOf(item);
-    const dateOf = (d: DetailItem) =>
-      d.publishedAt && /^\d{4}-\d{2}-\d{2}$/.test(d.publishedAt)
-        ? Date.parse(d.publishedAt)
-        : null;
-    const selfDate = dateOf(item);
-    const scored = peers
-      .filter((d) => !seen.has(`${d.section}:${d.id}`))
-      .map((d, i) => {
-        let score = 0;
-        if (item.org && d.org) {
-          const mine = new Set(item.org.split(/\s+/));
-          if (d.org.split(/\s+/).some((w) => mine.has(w))) score += 4;
-        }
-        if (item.group && d.group === item.group) score += 2;
-        const mine = mentionsOf(item);
-        if (mine.size) {
-          let shared = 0;
-          for (const id of mentionsOf(d)) if (mine.has(id)) shared++;
-          score += Math.min(shared * 3, 6);
-        }
-        if (item.regions?.length && d.regions?.length) {
-          if (d.regions.some((r) => item.regions!.includes(r))) score += 1;
-        }
-        const dDate = dateOf(d);
-        const distance =
-          selfDate != null && dDate != null
-            ? Math.abs(selfDate - dDate) / 86400000
-            : Math.abs(i - selfIndex) * 30;
-        return { d, score, distance, i };
-      })
-      .sort(
-        (a, b) =>
-          b.score - a.score || a.distance - b.distance || a.i - b.i,
-      );
-    for (const { d } of scored) {
-      if (picked.length >= RELATED_MIN) break;
-      picked.push(d);
-    }
+    picked.push(...nearest(item, seen, RELATED_MIN - picked.length));
   }
   relatedCache.set(key, picked);
   return picked;
