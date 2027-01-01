@@ -30,7 +30,7 @@ ul.tight li::marker{color:var(--acc)}
 .big{font-family:var(--serif);font-weight:700;font-size:clamp(18px,3.4vw,24px);line-height:1.85}
 .big em{color:var(--acc);font-style:normal}
 figure{margin:0}
-figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-bottom:3px solid var(--acc)}
+figure:where(:not(.detailcover)) img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-bottom:3px solid var(--acc)}
 figcaption{font-size:13.5px;color:var(--mut);margin-top:7px;line-height:1.55}
 figcaption::before{content:"▸ ";color:var(--acc);font-family:var(--mono)}
 .note{background:#140f07;border:1px solid var(--acc-dim);clip-path:var(--cut);

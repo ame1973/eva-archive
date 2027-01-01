@@ -717,7 +717,8 @@ figure.detailcover::before{background-image:var(--img)}
 .newscard figure.cardimg:not(.detailcover) a.cardimglink{flex:1;align-self:stretch;min-width:0;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;cursor:pointer}
 .newscard figure.cardimg:not(.detailcover) img{width:100%;max-width:100%;height:auto;max-height:min(var(--newsimgcap,520px),100%);aspect-ratio:auto;object-fit:contain;object-position:center;border:0;position:relative;z-index:1}
 .newscard figure.detailcover{position:relative;display:flex;justify-content:center;align-items:center;overflow:hidden;background:#111;border-bottom:3px solid var(--acc)}
-.newscard figure.detailcover img{width:auto;max-width:100%;height:auto;aspect-ratio:auto;max-height:min(640px,70vh);object-fit:contain;object-position:center;border:0;position:relative;z-index:1}
+/* Preserve the HTML width and aspect ratio while the cover is loading. */
+.newscard figure.detailcover img{max-width:100%;height:auto;max-height:min(640px,70vh);object-fit:contain;object-position:center;border:0;position:relative;z-index:1}
 /* Detail gallery (news/collab): natural ratio, row-equalised
    to the tallest image in the row (cap --newsgalcap, synced by
    lib/page-runtime.ts like card covers; without JS each cell

@@ -1,5 +1,5 @@
 import { compactSelector as css } from '../../lib/class-names.ts';
-import fs from 'node:fs';
+import slugs from '../../data/slugs.json' with { type: 'json' };
 
 export async function checkDetails({ page, goto, ok, browser, BASE }) {
   /* ---- detail sidebar latest collab + shuffle (lazy pool) ---- */
@@ -121,6 +121,26 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
   await page.keyboard.press('Escape');
 
   const coverPath = '/collab/fila-radio-eva-sneaker-line-20202025/';
+  const slowCover = await browser.newPage({ viewport: { width: 412, height: 823 } });
+  const delayed = [];
+  try {
+    await slowCover.route('**/*', route => {
+      const url = new URL(route.request().url());
+      if (url.origin === BASE) return route.continue();
+      if (route.request().resourceType() === 'image') delayed.push(route);
+      else return route.abort();
+    });
+    await slowCover.goto(BASE + '/news/' + slugs.news['eva-18978'] + '/', { waitUntil: 'domcontentloaded' });
+    const reserved = await slowCover.locator(css('.detailcover img')).evaluate(img => {
+      const ratio = Number(img.getAttribute('height')) / Number(img.getAttribute('width'));
+      return !img.complete && img.width > 0 && img.height > 0 &&
+        Math.abs(img.height - img.width * ratio) < 2;
+    });
+    ok(reserved, 'mobile cover reserves the intrinsic ratio before the CDN responds');
+  } finally {
+    await Promise.all(delayed.map(route => route.abort()));
+    await slowCover.close();
+  }
   const shellOnly = await browser.newPage();
   await shellOnly.route('**/*', (route) => {
     const url = new URL(route.request().url());
@@ -156,7 +176,7 @@ export async function checkDetails({ page, goto, ok, browser, BASE }) {
      checked against the card's own images with sidebar thumbnails
      present on the same page. */
   await goto(
-    `/news/${JSON.parse(fs.readFileSync('data/slugs.json', 'utf8')).news['eva-28373']}/`,
+    `/news/${slugs.news['eva-28373']}/`,
   );
   await page.waitForSelector(css('.detailside .sideitem'), { timeout: 15000 });
   const lbScope = await page.evaluate(({ gallery, cover, side }) => ({
