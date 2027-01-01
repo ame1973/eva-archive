@@ -289,6 +289,10 @@ for (const lang of LANGS) {
 /* ---- share-QR short links cover every detail record ---- */
 {
   const registry = JSON.parse(fs.readFileSync('data/shortlinks.json', 'utf8'));
+  for (const [code, target] of [['1v8060', 'eva-17129'], ['wfppwr', 'eva-17194']]) {
+    ok(read('s/' + code + '/index.html').includes('/news/' + slugs.news[target] + '/'), code + ' merged news');
+  }
+  ok(registry.codes.e3ulmy === 'collab:b597' && !exists('s/e3ulmy/index.html'), 'unresolved short code stays reserved');
   const byKey = new Map(Object.entries(registry.codes).map(([code, key]) => [key, code]));
   let missing = 0;
   let total = 0;
