@@ -15,12 +15,21 @@ globalThis.fetch = async (url) => {
   if (url === old + '/b.json') await gate;
   return new Response(null, { status: 404 });
 };
-const { fetchData } = await import(pathToFileURL(resolve('lib/data-base.ts')).href);
+const { fetchData, cachedJson } = await import(pathToFileURL(resolve('lib/data-base.ts')).href);
 const first = fetchData('a.json');
 const second = fetchData('b.json');
 await first;
 release();
 const statuses = (await Promise.all([first, second])).map(r => r.status);
+let attempts = 0;
+globalThis.fetch = async () => ++attempts === 1
+  ? new Response(null, { status: 503 })
+  : Response.json([1, 2]);
+await assert.rejects(cachedJson('test.json'));
+const firstRead = cachedJson('test.json', rows => rows.length);
+assert.equal(firstRead, cachedJson('test.json'));
+assert.equal(await firstRead, 2);
+assert.equal(attempts, 2);
 globalThis.fetch = originalFetch;
 delete globalThis.__EVA_DATA_BASE__;
 assert.equal(requests.filter(url => url.endsWith('/current.json')).length, 1);
