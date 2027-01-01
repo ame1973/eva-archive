@@ -1,6 +1,9 @@
 {
   "id": "t325",
-  "partners": ["sega", "sega-plaza"],
+  "partners": [
+    "sega",
+    "sega-plaza"
+  ],
   "category": "products",
   "order": 982,
   "regions": [
@@ -30,7 +33,15 @@
       "strip": 1
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "href": "https://www.toy-people.com/?p=69862",
+      "label": "玩具人 Toy People",
+      "publishedAt": "2022-03-14",
+      "kind": "press",
+      "checkedAt": "2027-01-01"
+    }
+  ],
   "i18n": {
     "t": [
       "SEGA Prize SPM 明日香「渚にて」（2022）",
@@ -105,15 +116,16 @@
   },
   "extraCloseDiv": false,
   "publishedAt": "2022-03-14",
-  "publishedStatus": "unconfirmed",
+  "publishedStatus": "confirmed",
   "eventPeriod": null,
   "coverage": {
     "sourceImages": 3,
-    "detailsChecked": true
+    "detailsChecked": true,
+    "imagesOmitted": "The archived gallery preserves three presentation views. Additional product photos in the linked report are not part of this gallery."
   },
   "related": [
     "news:sega-spm-asuka-at-the-shore-20220314"
   ],
   "addedAt": "2026-12-22",
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2027-01-01"
 }
