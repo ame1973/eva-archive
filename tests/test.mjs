@@ -12,6 +12,7 @@ import { classNames, compactClasses } from '../lib/class-names.ts';
 import { checkClassNames } from './class-names.mjs';
 import { checkPagination } from './static/pagination.mjs';
 import { checkMetadata } from './static/metadata.mjs';
+import { checkEvidence } from './static/evidence.mjs';
 import { checkGuides } from './static/guides.mjs';
 import { checkAssets } from './static/assets.mjs';
 import { checkShards } from './static/shards.mjs';
@@ -762,6 +763,7 @@ ok(
       2 * LANGS.length /* /privacy/ and /terms/ per language */,
   'sitemap views shard url count including canonical news and collab pages',
 );
+checkEvidence({ LANGS, prefix, read, ok });
 checkGuides({ LANGS, prefix, read, ok, viewsShard });
 ok(!viewsShard.includes('feed.xml'), 'sitemap excludes feeds');
 ok(!viewsShard.includes('/downloads/'), 'sitemap excludes offline cache page');

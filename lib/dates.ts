@@ -19,6 +19,9 @@
  * known (null when not).
  */
 export interface SourceRef {
+  /** Explicit editorial attribution. checkedAt dates a source inspection only. */
+  kind?: typeof import('./source-evidence').sourceKinds[number];
+  checkedAt?: string;
   href: string;
   label: string;
   publishedAt: string | null;

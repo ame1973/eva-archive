@@ -1,3 +1,4 @@
+import { evidenceHtml } from './source-evidence';
 import { listedCollabs, collabSortDate, compareCollabNewestFirst } from './collab-list';
 export { collabSortDate, compareCollabNewestFirst } from './collab-list';
 /**
@@ -74,6 +75,7 @@ export interface CollabRecord {
     stage?: string;
   }[];
   sources: SourceRef[];
+  coverage?: { detailsChecked: boolean };
   /** Earliest source publication date; null = unconfirmed. */
   publishedAt: string | null;
   publishedStatus: PublishedStatus;
@@ -275,6 +277,7 @@ function collabDetailHtml(r: CollabRecord): string {
       .join('');
     out.push(`        <div class="newsgallery">${figs}</div>`);
   }
+  out.push(evidenceHtml(r));
   if (r.sources.length) {
     out.push(
       '        <div class="offlinks">' +

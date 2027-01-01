@@ -9,6 +9,7 @@
  * must equal the earliest confirmed source date when any source
  * date is known. Partial dates (YYYY / YYYY-MM) are allowed where
  * only that precision is confirmed. */
+import { sourceKinds } from '../lib/source-evidence.ts';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -70,6 +71,9 @@ function checkDates(file, r, { requirePublished }) {
     errors.push(`${file}: sources must be non-empty`);
   const known = [];
   for (const src of r.sources) {
+    if ((src.kind != null || src.checkedAt != null) &&
+        (!sourceKinds.includes(src.kind) || !isRealFullDate(src.checkedAt)))
+      errors.push(`${file}: inspected source needs a valid kind and checkedAt date`);
     if (!src.href || !src.label) errors.push(`${file}: source missing href/label`);
     if (!('publishedAt' in src)) errors.push(`${file}: source missing publishedAt (null if unconfirmed)`);
     else if (src.publishedAt != null && !DATE_RE.test(src.publishedAt))

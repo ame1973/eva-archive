@@ -7,6 +7,7 @@
  * list cards, detail pages, RSS, search and bookmarks; adding a
  * news item never requires code changes here.
  */
+import { evidenceHtml } from './source-evidence';
 import { loadRecords } from './archive-records';
 import type { LocalizedText } from './i18n';
 import newsSearchIdx from '../data/news-search-idx.json';
@@ -274,7 +275,9 @@ export function newsCardHtml(r: NewsRecord, full = false, lang: Lang = DEFAULT_L
       : r.link
         ? [{ href: r.link, label: r.source ?? '', publishedAt: r.publishedAt }]
         : [];
-  if (srcs.length) {    out.push(
+  if (full) out.push(evidenceHtml(r));
+  if (srcs.length) {
+    out.push(
       '        <div class="offlinks">' +
         srcs
           .map(
