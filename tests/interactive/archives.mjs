@@ -19,6 +19,12 @@ export async function checkArchives({ page, goto, ok }) {
   );
   await page.evaluate(() => localStorage.removeItem('eva-font-size'));
 
+  await goto('/zh-Hans/rebuild/thrice/');
+  await page.click('a[href="/zh-Hans/behind/#staff-fukushi"]');
+  await page.waitForSelector('#behind-staff #staff-fukushi', { state: 'visible' });
+  ok((await page.textContent('#staff-fukushi h3')).includes('福士享'),
+    'film credit opens the localized staff panel');
+
   /* ---- news category + region filters ---- */
   // The first date is publication. Releases and events can be in other years.
   const newsDates = () => page.locator(css('.newscard')).evaluateAll(

@@ -1,3 +1,4 @@
+import { staffLinks } from '../production-staff';
 import { entityId, type WorkId } from '../works';
 import { addReferences } from './references';
 import { type DetailSection } from '../config';
@@ -47,8 +48,12 @@ export function linkArchiveViews(html: string, view: string, lang: Lang, film?: 
     const heading = escAttr(pickLang(pageMeta.scenes.name, lang));
     const refs = '<div class="eprefs spoil"><strong>' + heading +
       '</strong><div>' + scenes.join('') + '</div></div>';
-    if (film) html += refs;
-    else html = html.replace(/(<div class="subpanel" id="story-eoe"[^>]*>)/, opening => opening + refs);
+    if (film) {
+      const credits = staffLinks(film, lang);
+      const staff = escAttr(pickLang(pageMeta.behind.name, lang));
+      html += refs + '<div class="chips">' + staff + ' · ' + credits.join('') +
+        link('/versions/', pickLang(pageMeta.versions.name, lang)) + '</div>';
+    } else html = html.replace(/(<div class="subpanel" id="story-eoe"[^>]*>)/, opening => opening + refs);
   }
   const destinations: Record<string, [keyof typeof pageMeta, string][]> = {
     anno: [['story', '#story-tv'], ['rebuild', '#rb-jo']],

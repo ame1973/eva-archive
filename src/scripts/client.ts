@@ -344,6 +344,14 @@ if (partnerIndex) {
 
 await initPageRuntime(view, { newsPage });
 
+function showStaffCredit(id: string) {
+  const card = document.getElementById(id);
+  if (!card?.matches('#behind-staff article.staff')) return false;
+  eva.activateSub?.('behind-staff');
+  card.scrollIntoView({ block: 'center' });
+  return true;
+}
+
 /* Honour (in order) a pending cross-page jump, a sub-panel hash, or
    scroll restoration, in that order. */
 {
@@ -372,6 +380,8 @@ await initPageRuntime(view, { newsPage });
     if (jump.bookmarkId && !document.querySelector('[data-bmid]')) {
       window.addEventListener('eva:bookmarks-ready', () => eva.handleJump?.(jump), { once: true });
     } else eva.handleJump?.(jump);
+  } else if (hashSub && showStaffCredit(hashSub)) {
+    // The card was hidden until its staff panel opened.
   } else if (hashSub && document.getElementById(hashSub)?.matches('.cast-grid > .subpanel, #eplist > details.ep')) {
     eva.activateSub?.(hashSub);
   } else if (
@@ -399,7 +409,7 @@ await initPageRuntime(view, { newsPage });
 {
   const fromHash = () => {
     const h = location.hash.replace('#', '');
-    if (!h) return;
+    if (!h || showStaffCredit(h)) return;
     const parts = h.split('/');
     let dest = parts[0];
     let destSub = parts[1] || null;
@@ -414,7 +424,7 @@ await initPageRuntime(view, { newsPage });
      only cross-view legacy hashes still need the redirect. */
   const h = location.hash.replace('#', '');
   const dest = h.split('/')[0];
-  if (dest && dest !== shellView && dest !== view) fromHash();
+  if (VIEWS.includes(dest) && dest !== shellView && dest !== view) fromHash();
   window.addEventListener('hashchange', fromHash);
 }
 

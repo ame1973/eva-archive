@@ -53,6 +53,7 @@ import pilgrimage from '../content/pages/pilgrimage';
 import anno from '../content/pages/anno';
 import manga from '../content/pages/manga';
 import collabSkeleton from '../content/pages/collab';
+import { productionStaff } from './production-staff';
 import behind from '../content/pages/behind';
 import sources from '../content/pages/sources';
 
@@ -152,6 +153,7 @@ export function getPage(
     if (view !== 'news') baseCache.set(viewKey, base);
   }
   let html = localizeHtml(base.html, lang);
+  if (view === 'behind') html = html.replace('<!--production-staff-->', () => productionStaff(lang));
   /* Hub H1 carries the work's full name, matching the title
      (2026-12-24); navigation labels keep the short name. */
   const seoName = PAGE_META[view]?.seoName;

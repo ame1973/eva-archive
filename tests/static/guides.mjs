@@ -31,6 +31,10 @@ export function checkGuides({ LANGS, prefix, read, ok, viewsShard }) {
       lang + ' original film links to scenes');
     ok(unit.includes('href="/' + directory + 'codex/' + entries.ramiel + '/"'),
       lang + ' EVA links to an Angel encounter');
+    const behind = read(directory + 'behind/index.html');
+    ok(behind.includes('id="staff-matsui"') && behind.includes('cgworld.jp/feature/') &&
+      jo.includes('href="/' + directory + 'behind/#staff-onizuka"'),
+      lang + ' film credits and production sources');
     const music = read(directory + 'music/index.html');
     ok(people.includes('data-profile="shinji"') && people.includes('/behind/#behind-staff'),
       lang + ' character comparisons link to the voice cast');
