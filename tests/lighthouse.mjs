@@ -10,7 +10,7 @@ import { createGzip } from 'node:zlib';
 import os from 'node:os';
 import path from 'node:path';
 import lighthouse from 'lighthouse';
-import * as chromeLauncher from 'chrome-launcher';
+import { chromium } from 'playwright-core';
 
 const ROOT = path.resolve('dist');
 const MIME = {
@@ -82,16 +82,24 @@ const pages = [
   ['collab-zh', '/zh-Hant/collab/'],
 ];
 
-const chrome = await chromeLauncher.launch({
-  chromePath: findChrome(),
-  chromeFlags: ['--headless=new', '--no-sandbox', '--disable-dev-shm-usage'],
-});
 const outDir = process.env.EVA_LH_OUT || '/tmp/eva-lighthouse';
 fs.mkdirSync(outDir, { recursive: true });
+// Give this run its own profile and let Chrome select an unused CDP port.
+// Playwright closes the process over its pipe before profile cleanup on Windows.
+const profile = await fs.promises.mkdtemp(path.join(os.tmpdir(), 'eva-lighthouse-'));
+let browser;
 try {
+  browser = await chromium.launchPersistentContext(profile, {
+    executablePath: findChrome(),
+    args: ['--remote-debugging-port=0', '--disable-dev-shm-usage'],
+    headless: true,
+  });
+  const endpoint = await fs.promises.readFile(path.join(profile, 'DevToolsActivePort'), 'utf8');
+  const port = Number(endpoint.split('\n')[0]);
+  if (!Number.isInteger(port) || port <= 0) throw new Error('Missing Lighthouse port');
   for (const [name, urlPath] of pages) {
     const result = await lighthouse(BASE + urlPath, {
-      port: chrome.port,
+      port,
       output: 'json',
       logLevel: 'error',
       onlyCategories: [
@@ -118,6 +126,7 @@ try {
       'fonts', fonts?.transferSize, 'bytes');
   }
 } finally {
-  await chrome.kill();
   server.close();
+  await browser?.close();
+  await fs.promises.rm(profile, { recursive: true, force: true, maxRetries: 3, retryDelay: 250 });
 }
