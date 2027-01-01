@@ -93,6 +93,9 @@ table{width:100%;border-collapse:collapse;background:var(--card);border:1px soli
 th,td{padding:13px 15px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 th{background:#1a1206;color:var(--acc);font-family:var(--mono);letter-spacing:.06em;border-bottom:2px solid var(--acc)}
 td{color:var(--mut)} td:first-child{color:var(--ink);font-weight:700;white-space:nowrap;font-family:var(--serif)}
+.editions td:first-child{white-space:normal;overflow-wrap:anywhere}
+.editions td{overflow-wrap:anywhere}
+.editions .chips{margin-top:0}
 tbody tr:hover td{background:rgba(255,123,0,.04)}
 @media(max-width:700px){
   table,thead,tbody,tr,th,td{display:block}

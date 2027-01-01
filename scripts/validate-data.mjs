@@ -369,7 +369,9 @@ const newsPos = read(path.join(root,'data','news-search-idx.json'));
     const structured = fs.existsSync(path.join(root, 'content', 'cards', view + '.json'));
     const file = structured ? 'content/cards/' + view + '.json' : 'content/pages/' + view + '.ts';
     if (!fs.existsSync(path.join(root, file))) continue;
-    const cards = structured
+    const cards = view === 'versions'
+      ? read(path.join(root, 'data/editions.json')).map(row => row.searchIdx)
+      : structured
       ? contentCards(view).flatMap((card) => card.searchIdx == null ? [] : [card.searchIdx])
       : [...fs.readFileSync(path.join(root, file), 'utf8').matchAll(/data-search-idx=\\"(\d+)\\"/g)]
           .map((match) => Number(match[1]));
