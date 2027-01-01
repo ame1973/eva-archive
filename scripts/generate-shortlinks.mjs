@@ -19,6 +19,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { writeChanged } from './generated-files.mjs';
 import { detailRecordIds } from './detail-records.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
@@ -73,8 +74,8 @@ function main() {
     }
   }
   const sorted = Object.fromEntries(Object.entries(registry.codes).sort(([a], [b]) => a.localeCompare(b)));
-  fs.writeFileSync(registryPath, JSON.stringify({ codes: sorted, exceptions: registry.exceptions }, null, 1) + '\n');
-  fs.writeFileSync(exceptionsPath, JSON.stringify(registry.exceptions) + '\n');
+  writeChanged(registryPath, JSON.stringify({ codes: sorted, exceptions: registry.exceptions }, null, 1) + '\n', true);
+  writeChanged(exceptionsPath, JSON.stringify(registry.exceptions) + '\n', true);
   console.log(`shortlinks: ${Object.keys(sorted).length} codes (${added} new, ${Object.keys(registry.exceptions).length} exceptions)`);
 }
 

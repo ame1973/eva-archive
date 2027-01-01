@@ -1,8 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-export function writeChanged(file, text) {
-  if (fs.existsSync(file) && fs.readFileSync(file, 'utf8') === text) return false;
+export function writeChanged(file, text, tracked = false) {
+  if (fs.existsSync(file)) {
+    const current = fs.readFileSync(file, 'utf8');
+    if (current === text || (tracked && current.replaceAll('\r\n', '\n') === text)) return false;
+  }
   fs.writeFileSync(file, text);
   return true;
 }

@@ -202,9 +202,7 @@ writeChanged(indexPath, JSON.stringify(index) + '\n');
    deterministically (published order) and that change is meant
    to be committed with the records. */
 const mapJson = JSON.stringify(positions) + '\n';
-if (!fs.existsSync(mapPath) || fs.readFileSync(mapPath, 'utf8') !== mapJson) {
-  writeChanged(mapPath, mapJson);
-}
+writeChanged(mapPath, mapJson, true);
 console.log(
   `search-index: ${index.length} entries, ${records.length} news (${appended} appended)`,
 );

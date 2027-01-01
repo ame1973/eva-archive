@@ -35,4 +35,4 @@ for (const { id, searchIdx, spoiler, image, altKey, quote: line } of contentCard
 if (!scenes.length || new Set(scenes.map((scene) => scene.id)).size !== scenes.length) {
   throw new Error('Empty or duplicate scene IDs');
 }
-writeChanged(new URL('../data/scenes.json', import.meta.url), JSON.stringify(scenes));
+writeChanged(new URL('../data/scenes.json', import.meta.url), JSON.stringify(scenes), true);
