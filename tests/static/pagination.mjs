@@ -1,3 +1,4 @@
+import { REGIONS, NEWS_CATEGORIES } from '../../lib/config.ts';
 import fs from 'node:fs';
 import assert from 'node:assert';
 import { newsYearStarts, newsYearRanges } from '../../scripts/news-years.mjs';
@@ -239,7 +240,7 @@ export function checkPagination({ ok, read, exists, requote, LANGS, NEWS_PAGES, 
       'news shared.json year ranges match data-derived slices',
     );
     ok(
-      Object.keys(shared.filters).length === 8 * 8,
+      Object.keys(shared.filters).length === NEWS_CATEGORIES.length * REGIONS.length,
       'news filters stay category x region only (no year dimension lists)',
     );
     const inRange = (positions, [start, end]) =>
