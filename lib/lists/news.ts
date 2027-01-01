@@ -9,7 +9,7 @@ import {
   type NewsManifest,
   type NewsShardItem,
   decodeNewsItem,
-  fetchShard,
+  loadCards,
   loadListManifest,
 } from './shards';
 import { dateLineClientHtml } from './dates';
@@ -371,31 +371,8 @@ async function loadNewsPage(
       (clampedPage - 1) * manifest.perPage,
       clampedPage * manifest.perPage,
     );
-    const blockIds = [
-      ...new Set(pagePositions.map((pos) => Math.floor(pos / manifest.blockSize))),
-    ];
-    const blocks = new Map<number, NewsShardItem[]>();
-    await Promise.all(
-      blockIds.map(async (blockId) => {
-        blocks.set(
-          blockId,
-          (
-            await fetchShard<unknown[][]>(
-              `list/news/${eva.lang}/items/${blockId}.json`,
-            )
-          ).map(decodeNewsItem),
-        );
-      }),
-    );
+    const items = await loadCards('news', manifest, `${cat}-${region}`, pagePositions, decodeNewsItem);
     if (seq !== newsRequestSeq || !newsGridEl()) return false;
-    const items = pagePositions
-      .map(
-        (pos) =>
-          blocks.get(Math.floor(pos / manifest.blockSize))?.[
-            pos % manifest.blockSize
-          ],
-      )
-      .filter((item): item is NewsShardItem => !!item);
     newsPage = clampedPage;
     newsPages = pages;
     newsTotal = total;

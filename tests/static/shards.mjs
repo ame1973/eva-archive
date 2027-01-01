@@ -78,7 +78,19 @@ export function checkShards({ D, ok, read, exists, requote, LANGS, slugs, newsCo
       ...JSON.parse(read('data/list/collab/en/manifest.json')),
     };
     const collabItems = JSON.parse(read('data/list/collab/en/items.json'));
-    ok(collabItems.length === listedCollabs.length, 'collab items stored once');
+    ok(collabItems.length === listedCollabs.length, 'collab item count');
+    for (const [section, manifest] of [['news', newsManifest], ['collab', collabManifest]]) {
+      const blocks = (prefix, total, size) => Array.from({length: Math.ceil(total / size)}, (_, i) =>
+        JSON.parse(read(`data/list/${section}/en/items/${prefix}${i}.json`))).flat();
+      const rows = blocks('', manifest.total, manifest.blockSize);
+      assert.equal(rows.length, manifest.total);
+      if (section === 'collab') assert.deepEqual(rows, collabItems);
+      assert.ok(manifest.packs.includes('all-tw'));
+      for (const key of manifest.packs) {
+        const positions = manifest.filters[key];
+        assert.deepEqual(blocks(key + '-', positions.length, manifest.packSize), positions.map(i => rows[i]));
+      }
+    }
     ok(
       collabManifest.filters['all-all'].length === listedCollabs.length &&
         Object.keys(collabManifest.filters).length === (COLLAB_CATEGORIES.length + 1) * REGIONS.length,

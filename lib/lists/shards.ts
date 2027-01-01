@@ -1,5 +1,5 @@
 import { eva } from '../eva';
-import { fetchData } from '../data-base';
+import { cachedJson } from '../data-base';
 import { type DateLabels } from './dates';
 
 /* ---------------- paginated lists (news + collab) ----------------
@@ -32,12 +32,17 @@ export interface NewsShardItem {
 /* Items are stored once per language in blocks; the manifest maps
    each category x region filter to ordered item positions and
    carries the shared labels (scripts/generate-list-shards.mjs). */
-export interface NewsManifest {
+interface BlockLayout {
+  blockSize: number;
+  packSize: number;
+  packs: string[];
+  filters: Record<string, number[]>;
+}
+
+export interface NewsManifest extends BlockLayout {
   perPage: number;
   total: number;
   pages: number;
-  blockSize: number;
-  filters: Record<string, number[]>;
   jump: Record<string, { page: number; id: string }>;
   /* Year -> contiguous [start, end) position slice in listing
      order; the year filter intersects with the category x
@@ -71,14 +76,9 @@ export interface CollabShardItem {
   imageTotal: number;
 }
 
-export interface CollabManifest {
+export interface CollabManifest extends BlockLayout {
   batchSize: number;
   total: number;
-  /* Ordered item positions per combined category x region
-     filter, keyed "<category>-<region>" ('all' = unrestricted
-     on that side). Items themselves are stored once in
-     items.json, not duplicated per filter combination. */
-  filters: Record<string, number[]>;
   jump: Record<string, { key: string; batch: number; id: string }>;
   labels: {
     org: string;
@@ -138,31 +138,37 @@ export function decodeCollabItem(tuple: unknown[]): CollabShardItem {
   };
 }
 
-const shardCache = new Map<string, Promise<unknown>>();
-
-export function fetchShard<T>(path: string): Promise<T> {
-  let cached = shardCache.get(path) as Promise<T> | undefined;
-  if (!cached) {
-    cached = fetchData(path).then((r) => {
-      if (!r.ok) throw new Error(`shard ${path}: ${r.status}`);
-      return r.json() as Promise<T>;
-    });
-    /* A failed shard must be retryable, not cached forever. */
-    cached.catch(() => shardCache.delete(path));
-    shardCache.set(path, cached);
-  }
-  return cached;
-}
-
 /* Manifest filters/jump are language-independent and stored once
    in shared.json; the per-language manifest carries only labels
    and paging metadata (scripts/generate-list-shards.mjs). */
 export async function loadListManifest<T>(section: 'news' | 'collab'): Promise<T> {
   const [shared, local] = await Promise.all([
-    fetchShard<Record<string, unknown>>(`list/${section}/shared.json`),
-    fetchShard<Record<string, unknown>>(
+    cachedJson<Record<string, unknown>>(`list/${section}/shared.json`),
+    cachedJson<Record<string, unknown>>(
       `list/${section}/${eva.lang}/manifest.json`,
     ),
   ]);
   return { ...shared, ...local } as T;
+}
+
+/** Choose the smallest applicable projection while preserving global order. */
+export async function loadCards<T>(
+  section: 'news' | 'collab', layout: BlockLayout, filter: string,
+  positions: number[], decode: (tuple: unknown[]) => T,
+): Promise<T[]> {
+  const [cat, region] = filter.split('-');
+  const pack = [`all-${region}`, `${cat}-all`]
+    .filter(key => layout.packs?.includes(key))
+    .sort((a, b) => layout.filters[a].length - layout.filters[b].length)[0];
+  const size = pack ? layout.packSize : layout.blockSize;
+  return Promise.all(positions.map(async pos => {
+    const offset = pack ? layout.filters[pack].indexOf(pos) : pos;
+    const name = (pack ? pack + '-' : '') + Math.floor(offset / size);
+    const cards = await cachedJson<T[], unknown[][]>(
+      `list/${section}/${eva.lang}/items/${name}.json`, rows => rows.map(decode),
+    );
+    const card = cards[offset % size];
+    if (!card) throw new Error('Invalid list position ' + pos);
+    return card;
+  }));
 }

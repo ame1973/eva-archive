@@ -6,12 +6,12 @@
  *   public/data/list/news/<lang>/items/<block>.json
  *   public/data/list/news/<lang>/manifest.json (labels only)
  *   public/data/list/news/shared.json (filters/jump, once)
- *   public/data/list/collab/<lang>/items.json
+ *   public/data/list/collab/<lang>/items/<block>.json
  *   public/data/list/collab/<lang>/manifest.json (labels only)
  *   public/data/list/collab/shared.json (filters/jump, once)
  *
- * Items are stored once per language. The manifests carry, per
- * filter, the ordered item positions that match it, so a filtered
+ * Each language has base blocks and selected dense projections. Per
+ * filter, the manifest carries ordered item positions so a filtered
  * page fetches only the item blocks its 30 cards live in instead
  * of shipping a copy of every record under every category x
  * region combination (that duplication was ~78MB of dist).
@@ -277,21 +277,39 @@ writeJson(path.join(outRoot, 'collab', 'shared.json'), {
 const NEWS_BLOCK = 15;
 let shardFiles = 0;
 
+// Reuse a single dimension across combined filters. For example, a
+// Taiwan event uses positions in all-tw, never a separate event-tw copy.
+function writeBlocks(section, lang, items, filters, blockSize) {
+  const packs = [];
+  function emit(prefix, rows, size) {
+    chunks(rows, size).forEach((block, i) => {
+      writeJson(path.join(outRoot, section, lang, 'items', prefix + i + '.json'), block);
+      shardFiles++;
+    });
+  }
+  emit('', items, blockSize);
+  for (const [key, positions] of Object.entries(filters)) {
+    if (!positions.length || key === 'all-all') continue;
+    const limit = section === 'news' ? 800 : items.length / 2;
+    if (positions.length > limit || !(key.startsWith('all-') || key.endsWith('-all'))) continue;
+    packs.push(key);
+    emit(key + '-', positions.map(pos => items[pos]), 60);
+  }
+  return { blockSize, packs, packSize: 60 };
+}
+
 for (const lang of LANGS) {
   const li = DATA_LANGS.indexOf(lang);
   writeCalendar(lang, li);
   /* News: items once, in published order, blocked; the manifest
      maps every category x region filter to matching positions. */
   const items = news.map((r) => newsItem(r, li));
-  chunks(items, NEWS_BLOCK).forEach((block, i) => {
-    writeJson(path.join(outRoot, 'news', lang, 'items', `${i}.json`), block);
-    shardFiles++;
-  });
+
   writeJson(path.join(outRoot, 'news', lang, 'manifest.json'), {
     perPage: NEWS_PER_PAGE,
     total: news.length,
     pages: Math.max(1, Math.ceil(news.length / NEWS_PER_PAGE)),
-    blockSize: NEWS_BLOCK,
+    ...writeBlocks('news', lang, items, newsFilters, NEWS_BLOCK),
     labels: {
       cat: Object.fromEntries(
         Object.entries(CATKEY).map(([cat, key]) => [cat, label(key, li)]),
@@ -312,16 +330,12 @@ for (const lang of LANGS) {
     },
   });
 
-  /* Collab: items once per language; the manifest maps every
-     combined category x region filter ('all' = unrestricted on
-     that side) to ordered item positions, so the AND filter
-     does not duplicate records per combination. */
-  writeJson(
-    path.join(outRoot, 'collab', lang, 'items.json'),
-    collab.map((r) => collabItem(r, li)),
-  );
+  const cards = collab.map((r) => collabItem(r, li));
+  // Retired clients can still recover from a version rollover.
+  writeJson(path.join(outRoot, 'collab', lang, 'items.json'), cards);
   shardFiles++;
   writeJson(path.join(outRoot, 'collab', lang, 'manifest.json'), {
+    ...writeBlocks('collab', lang, cards, collabFilters, COLLAB_BATCH),
     batchSize: COLLAB_BATCH,
     total: collab.length,
     labels: {

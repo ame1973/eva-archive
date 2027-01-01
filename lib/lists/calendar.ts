@@ -1,4 +1,4 @@
-import { fetchDataJson } from '../data-base';
+import { cachedJson } from '../data-base';
 import { eva } from '../eva';
 import { localizedPath, pickLang } from '../locale';
 
@@ -34,7 +34,6 @@ export function initCalendar(anchor: HTMLElement): void {
   anchor.before(panel);
 
   let sequence = 0;
-  const cache = new Map<string, Entry[]>();
   async function render() {
     const request = ++sequence;
     const day = date.value;
@@ -45,8 +44,7 @@ export function initCalendar(anchor: HTMLElement): void {
     const key = date.hidden ? 'updates' : String(Number(day.slice(5, 7)));
     results.textContent = '…';
     try {
-      const data = cache.get(key) ?? await fetchDataJson<Entry[]>(`list/calendar/${eva.lang}/${key}.json`, 'calendar');
-      cache.set(key, data);
+      const data = await cachedJson<Entry[]>(`list/calendar/${eva.lang}/${key}.json`);
       if (sequence !== request) return;
       const rows = data.filter(([kind, start, end]) => {
         if (tab === 'updates') return kind === 'updates';

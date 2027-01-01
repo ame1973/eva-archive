@@ -7,7 +7,7 @@ import {
   type CollabManifest,
   type CollabShardItem,
   decodeCollabItem,
-  fetchShard,
+  loadCards,
   loadListManifest,
 } from './shards';
 import { dateLineClientHtml } from './dates';
@@ -222,12 +222,7 @@ export function initCollabList(disposers: (() => void)[]): void {
     state.error = false;
     if (key === activeKey) renderBar();
     try {
-      const [m, allItems] = await Promise.all([
-        loadListManifest<CollabManifest>('collab'),
-        fetchShard<unknown[][]>(
-          `list/collab/${eva.lang}/items.json`,
-        ).then((tuples) => tuples.map(decodeCollabItem)),
-      ]);
+      const m = await loadListManifest<CollabManifest>('collab');
       manifest = m;
       collabLabels = m.labels;
       const positions = m.filters[key] ?? [];
@@ -236,13 +231,11 @@ export function initCollabList(disposers: (() => void)[]): void {
         state.loadedBatches * m.batchSize,
         (state.loadedBatches + 1) * m.batchSize,
       );
+      const items = await loadCards('collab', m, key, batchPositions, decodeCollabItem);
       state.loadedBatches += 1;
       grid.insertAdjacentHTML(
         'beforeend',
-        batchPositions
-          .map((pos) => allItems[pos])
-          .filter((item): item is CollabShardItem => !!item)
-          .map(collabCardClientHtml)
+        items.map(collabCardClientHtml)
           .join(''),
       );
       wireDynamicCards(grid, 'collab');

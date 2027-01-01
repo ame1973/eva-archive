@@ -93,3 +93,16 @@ export async function fetchDataJson<T>(
   if (!response.ok) throw new Error(`${label} ${response.status}`);
   return response.json() as Promise<T>;
 }
+
+const decoded = new Map<string, Promise<unknown>>();
+
+/** Immutable data. Each path has a single decoder owned by its consumer. */
+export function cachedJson<T, Raw = T>(path: string, decode?: (rows: Raw) => T): Promise<T> {
+  const key = dataUrl(path);
+  const cached = decoded.get(key);
+  if (cached) return cached as Promise<T>;
+  const pending = decode ? fetchDataJson<Raw>(path, path).then(decode) : fetchDataJson<T>(path, path);
+  decoded.set(key, pending);
+  pending.catch(() => decoded.delete(key));
+  return pending;
+}
