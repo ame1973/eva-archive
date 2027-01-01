@@ -1,3 +1,4 @@
+import { entityId, sceneOrigins, works, type WorkId } from './works';
 import type { DetailItem } from './details/registry';
 import { pickLang, type Lang } from './locale';
 import pageMeta from '../data/page-meta.json';
@@ -41,7 +42,15 @@ const viewLinks: Record<string, [keyof typeof pageMeta, string][]> = {
 export function archiveLinks(items: DetailItem[]) {
   const links = new Map<DetailItem, Set<DetailItem>>();
   const episodes = new Map<DetailItem, Set<number>>();
-  const byId = new Map(items.map((item) => [item.section + ':' + item.id, item]));
+  const byId = new Map(items.map((item) => [entityId(item), item]));
+  const origins = sceneOrigins();
+  function requireItem(key: string) {
+    const item = byId.get(key);
+    if (!item) throw new Error('Unknown archive reference ' + key);
+    return item;
+  }
+  for (const id of origins.keys()) requireItem('scenes:' + id);
+  for (const id of Object.keys(appearances)) requireItem('codex:' + id);
   const news = new Map(items.filter((item) => item.section === 'news').map((item) => [item.slug, item]));
   function connect(a?: DetailItem, b?: DetailItem) {
     if (!a || !b || a === b) return;
@@ -53,14 +62,15 @@ export function archiveLinks(items: DetailItem[]) {
     for (const game of games) connect(byId.get('games:' + game), byId.get('collab:' + feature));
   }
   for (const [person, units] of Object.entries(pilots)) {
-    for (const unit of units) connect(byId.get('people:' + person), byId.get('codex:' + unit));
+    for (const unit of units) connect(requireItem('people:' + person), requireItem('codex:' + unit));
   }
   for (const [unit, related] of Object.entries({
-    unit01: ['positron', 'dummy', 's2'], unit02: ['beast', 'new02'],
+    unit01: ['positron', 'dummy', 's2', 'sachiel', 'ramiel', 'zeruel'],
+    unit00: ['ramiel', 'armisael'], unit02: ['beast', 'new02', 'gaghiel', 'arael'],
     unit08: ['eightalpha', 'mod08'], ramiel: ['yashima', 'positron'],
     israfel: ['unison'], bardiel: ['dummy', 'unit03'],
   })) {
-    for (const target of related) connect(byId.get('codex:' + unit), byId.get('codex:' + target));
+    for (const target of related) connect(requireItem('codex:' + unit), requireItem('codex:' + target));
   }
   for (const item of items) {
     if (item.section === 'collab') {
@@ -74,13 +84,13 @@ export function archiveLinks(items: DetailItem[]) {
     for (const [view, hash] of viewLinks[item.id] ?? []) {
       if (view === 'music') connect(item, byId.get('music:' + hash.slice('#album-'.length)));
     }
-    const ep = item.group?.startsWith('tv')
-      ? Number(item.titles[3].match(/TV ep\. (\d+)/)?.[1])
-      : 0;
+    const origin = origins.get(item.id);
+    if (!origin) throw new Error('Missing scene origin for ' + item.id);
+    const ep = origin.episode;
     if (ep) episodes.set(item, new Set([ep]));
     for (const id of item.org?.split(' ') ?? []) {
-      const person = byId.get('people:' + id);
-      if (!person) continue;
+      if (!id) continue;
+      const person = requireItem('people:' + id);
       connect(item, person);
       if (ep) {
         if (!episodes.has(person)) episodes.set(person, new Set());
@@ -89,6 +99,10 @@ export function archiveLinks(items: DetailItem[]) {
     }
   }
   return {
+    forFilm(work: WorkId) {
+      return [...origins].filter(([, origin]) => origin.work === work && !origin.episode)
+        .map(([id]) => requireItem('scenes:' + id));
+    },
     forEpisode(ep: number) {
       return [...episodes].filter(([item, numbers]) =>
         item.section !== 'people' && numbers.has(ep),
@@ -102,10 +116,13 @@ export function archiveLinks(items: DetailItem[]) {
       for (const ep of [...episodes.get(item) ?? []].sort((a, b) => a - b)) {
         result.push(['episodes', '#ep' + String(ep).padStart(2, '0')]);
       }
-      return result.map(([view, hash]) => ({
+      const destinations = result.map(([view, hash]) => ({
         path: view === 'episodes' ? '/episodes/' + hash.slice(3) + '/' : '/' + view + '/' + hash,
         label: pickLang(pageMeta[view].name ?? [], lang) + (view === 'episodes' ? ' · ' + hash.slice(3) : ''),
       }));
+      const origin = item.section === 'scenes' && origins.get(item.id);
+      if (origin && !origin.episode) destinations.push(works[origin.work]);
+      return destinations;
     },
   };
 }

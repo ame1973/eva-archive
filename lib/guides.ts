@@ -1,6 +1,7 @@
 import { chapters as episodes } from '../content/pages/episodes';
 import { chapters as films } from '../content/pages/rebuild';
 import { dictValue, localizeHtml } from './localize';
+import { works, type WorkId } from './works';
 import { linkArchiveViews } from './details/related';
 import { escAttr, stripTags } from './details/text';
 import { uncroppedCardImages } from './card-images';
@@ -51,7 +52,9 @@ export function renderGuide(view: Guide, slug: string, lang: Lang) {
     ? chapter.open.replace(/>(\s*)<summary>/, ' open>$1<summary>') + chapter.body + '</details>'
     : chapter.body.replace(/<h3>.*?<\/h3>/s, '');
   const localized = localizeHtml(uncroppedCardImages(content, view), lang);
-  const body = linkArchiveViews(linkEntities(localized, lang), view, lang)
+  const work = (episode ? 'work:tv' : 'work:' + slug) as WorkId;
+  if (!episode && works[work]?.path !== path) throw new Error('Missing film ' + path);
+  const body = linkArchiveViews(linkEntities(localized, lang), view, lang, episode ? undefined : work)
     .replace('loading="lazy"', 'loading="eager" fetchpriority="high"');
   const metadata = pageMetadata(view, path, lang);
   metadata.title = metaTitle(episode ? `Evangelion · ${title}` : title, lang);
@@ -87,7 +90,7 @@ export function renderGuide(view: Guide, slug: string, lang: Lang) {
   return {
     shellView: view, runtimeView: view, metadata, jsonLd: [graph], crumbTitle: title,
     prevHref: href(index - 1), nextHref: href(index + 1),
-    html: `<section class="view" id="view-${view}"><div class="wrap">
+    html: `<section class="view" id="view-${view}" data-work="${work}"><div class="wrap">
       <p class="chips"><a href="${back}">‹ ${escAttr(section)}</a></p>
       <h1 class="pageh1"><span>${escAttr(title)}</span></h1>
       <div${episode ? ' id="eplist"' : ''}>${body}</div>

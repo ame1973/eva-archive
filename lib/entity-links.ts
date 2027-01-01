@@ -27,6 +27,7 @@
  * 2026-12-24 news/collab/impact detail prose also links (capped
  * at 8 links per page); link targets stay people/codex/scenes.
  */
+import { entityId } from './works';
 import { detailItems, isGlossaryItem } from './details';
 import { langIndex, localizedPath, type Lang } from './locale';
 
@@ -304,7 +305,7 @@ export function entityRegistry(lang: Lang): LinkEntity[] {
     for (const item of detailItems(
       section as 'people' | 'codex' | 'scenes',
     )) {
-      const id = `${section}:${item.id}`;
+      const id = entityId(item);
       const names = new Set<string>(titleNames(item.titles[idx] ?? ''));
       const alias = ALIASES[id];
       if (alias) {

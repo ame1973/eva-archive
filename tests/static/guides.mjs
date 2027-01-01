@@ -1,4 +1,7 @@
+import slugs from '../../data/slugs.json' with { type: 'json' };
+
 export function checkGuides({ LANGS, prefix, read, ok, viewsShard }) {
+  const { scenes, codex: entries } = slugs;
   for (const lang of LANGS) {
     for (const view of ['episodes', 'rebuild']) {
       const parent = prefix(lang) + view + '/';
@@ -18,6 +21,16 @@ export function checkGuides({ LANGS, prefix, read, ok, viewsShard }) {
     const directory = prefix(lang);
     const people = read(directory + 'people/index.html');
     const codex = read(directory + 'codex/index.html');
+    const jo = read(directory + 'rebuild/jo/index.html');
+    const scene = read(directory + 'scenes/' + scenes.sc26 + '/index.html');
+    const unit = read(directory + 'codex/' + entries.unit01 + '/index.html');
+    const story = read(directory + 'story/index.html');
+    ok(jo.includes('href="/' + directory + 'scenes/' + scenes.sc26 + '/"') &&
+      scene.includes('href="/' + directory + 'rebuild/jo/"'), lang + ' film and scene link both ways');
+    ok(story.includes('href="/' + directory + 'scenes/' + scenes.sc11 + '/"'),
+      lang + ' original film links to scenes');
+    ok(unit.includes('href="/' + directory + 'codex/' + entries.ramiel + '/"'),
+      lang + ' EVA links to an Angel encounter');
     const music = read(directory + 'music/index.html');
     ok(people.includes('data-profile="shinji"') && people.includes('/behind/#behind-staff'),
       lang + ' character comparisons link to the voice cast');

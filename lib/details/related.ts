@@ -1,3 +1,4 @@
+import { entityId, type WorkId } from '../works';
 import { addReferences } from './references';
 import { type DetailSection } from '../config';
 import { localizedPath, pickLang, type Lang } from '../locale';
@@ -7,7 +8,7 @@ import { crossTargets } from './crosslink';
 import { sectionName, SIDE_LABELS } from './sidebar';
 import { escAttr, stripTags } from './text';
 
-export function linkArchiveViews(html: string, view: string, lang: Lang): string {
+export function linkArchiveViews(html: string, view: string, lang: Lang, film?: WorkId): string {
   const link = (path: string, label: string) =>
     '<a href="' + localizedPath(path, lang) + '">' + escAttr(label) + '</a>';
   if (view === 'episodes') {
@@ -39,6 +40,15 @@ export function linkArchiveViews(html: string, view: string, lang: Lang): string
     return html.replace(/<\/section>\s*$/, () =>
       '<nav class="wrap relatedlinks"><h2>' + label + '</h2><ul>' +
       entries.join('') + '</ul></nav></section>');
+  }
+  if (view === 'story' || film) {
+    const scenes = archive.forFilm(film ?? 'work:eoe').map(item =>
+      link(item.path, stripTags(pickLang(item.titles, lang))));
+    const heading = escAttr(pickLang(pageMeta.scenes.name, lang));
+    const refs = '<div class="eprefs spoil"><strong>' + heading +
+      '</strong><div>' + scenes.join('') + '</div></div>';
+    if (film) html += refs;
+    else html = html.replace(/(<div class="subpanel" id="story-eoe"[^>]*>)/, opening => opening + refs);
   }
   const destinations: Record<string, [keyof typeof pageMeta, string][]> = {
     anno: [['story', '#story-tv'], ['rebuild', '#rb-jo']],
@@ -160,7 +170,7 @@ function nearest(item: DetailItem, seen: Set<string>, limit: number) {
 }
 
 function relatedItems(item: DetailItem): DetailItem[] {
-  const key = `${item.section}:${item.id}`;
+  const key = entityId(item);
   const cached = relatedCache.get(key);
   if (cached) return cached;
   const picked: DetailItem[] = [];
@@ -168,16 +178,16 @@ function relatedItems(item: DetailItem): DetailItem[] {
   /* News<->collab pairs render as cross-link jump cards in the
      body (lib/details/crosslink.ts); never list them again here. */
   for (const target of crossTargets(item)) {
-    seen.add(`${target.section}:${target.id}`);
+    seen.add(entityId(target));
   }
-  const connected = archive.related(item).map((target) => target.section + ':' + target.id);
+  const connected = archive.related(item).map(entityId);
   for (const entry of [...connected, ...(item.related ?? [])]) {
     const [section, id] = entry.includes(':')
       ? entry.split(/:(.+)/).filter(Boolean)
       : [item.section, entry];
     const target = getDetail(section as DetailSection, id);
-    if (!target || seen.has(`${target.section}:${target.id}`)) continue;
-    seen.add(`${target.section}:${target.id}`);
+    if (!target || seen.has(entityId(target))) continue;
+    seen.add(entityId(target));
     picked.push(target);
   }
   if (picked.length < RELATED_MIN) {
