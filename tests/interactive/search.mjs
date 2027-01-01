@@ -24,7 +24,12 @@ export async function checkSearchAndImages({ page, goto, ok, browser, BASE }) {
   await page.click('[data-search-more]');
   ok(await page.locator('.searchhit').count() > 20, 'show more than twenty matches');
   await page.selectOption('[data-sort]', 'oldest');
-  ok(await page.locator('.searchhit').count() === 20, 'sorting resets the visible batch');
+  // A worker may still be ranking while the previous batch remains visible.
+  await page.waitForFunction(() => document.querySelector('[data-sort]')?.value === 'oldest' &&
+    document.querySelectorAll('.searchhit').length === 20, undefined, { timeout: 10000 });
+  const oldest = await page.locator('.searchhit .searchdate').allTextContents();
+  ok(oldest.length === 20 && oldest.every((date, i) => !i || date >= oldest[i - 1]),
+    'sorting resets the visible batch to the twenty oldest dated matches');
   await page.selectOption('[data-sort]', 'relevance');
   ok(
     (await page.locator('.searchfilters .searchfilterlabel').count()) >= 1,
