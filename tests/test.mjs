@@ -463,7 +463,7 @@ for (const lang of LANGS) {
   const collabHome = read('collab/index.html');
   ok(collabHome.includes('href="/collab/brands/"'), 'collab list links category pages');
   ok(
-    collabHome.includes('href="/collab/" data-group="collab" data-target="co-all" aria-pressed="true"') &&
+    collabHome.includes('href="/collab/" data-group="collab" data-target="co-all" aria-current="page"') &&
       !collabHome.includes('cat=all&region=all'),
     'collab default all view at clean URL, no explicit all query',
   );

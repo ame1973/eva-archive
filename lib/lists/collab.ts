@@ -298,8 +298,8 @@ export function initCollabList(disposers: (() => void)[]): void {
     });
     categoryBtns.forEach((b) =>
       b.setAttribute(
-        'aria-pressed',
-        b.getAttribute('data-target') === `co-${cat}` ? 'true' : 'false',
+        'aria-current',
+        b.getAttribute('data-target') === `co-${cat}` ? 'page' : 'false',
       ),
     );
     regionBtns.forEach((b) =>

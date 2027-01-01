@@ -235,7 +235,7 @@ details.chapter summary .sub,details.ep summary .sub{display:inline-block;
   background:rgba(200,0,15,.18);padding:1px 8px;clip-path:var(--cut-sm)}
 .point{background:linear-gradient(90deg,rgba(123,63,212,.16),rgba(155,225,93,.05) 70%,transparent);
   padding:12px 14px;clip-path:var(--cut-sm)}
-.seg :is(button,a)[aria-pressed="true"]{background-image:repeating-linear-gradient(45deg,#000 0 8px,var(--acc) 8px 16px);
+.seg :is(button[aria-pressed="true"],a[aria-current="page"]){background-image:repeating-linear-gradient(45deg,#000 0 8px,var(--acc) 8px 16px);
   background-size:100% 6px;background-repeat:no-repeat;background-position:bottom}
 table th{font-family:var(--mono);letter-spacing:.08em;color:var(--acc)}
 a:hover{color:var(--acc2)}

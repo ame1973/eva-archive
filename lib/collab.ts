@@ -325,7 +325,7 @@ export function collabPageHtml(skeleton: string): string {
   return html.replace(
     /<button role="tab" data-group="collab" data-target="co-([a-z]+)" aria-selected="(true|false)">/g,
     (_m, cat, sel) =>
-      `<a href="${cat === 'all' ? '/collab/' : collabCategoryPath(cat as CollabCategory)}" data-group="collab" data-target="co-${cat}" aria-pressed="${sel}">`,
+      `<a href="${cat === 'all' ? '/collab/' : collabCategoryPath(cat as CollabCategory)}" data-group="collab" data-target="co-${cat}" aria-current="${sel === 'true' ? 'page' : 'false'}">`,
   ).replace(
     /(<a href="[^"]*" data-group="collab"[^>]*><span data-i18n="[^"]*">[^<]*<\/span>)<\/button>/g,
     '$1</a>',

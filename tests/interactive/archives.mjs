@@ -437,7 +437,7 @@ export async function checkArchives({ page, goto, ok }) {
     await page.evaluate(
       () =>
         location.search === '' &&
-        document.querySelector('.seg a[data-target="co-all"]')?.getAttribute('aria-pressed') === 'true' &&
+        document.querySelector('.seg a[data-target="co-all"]')?.getAttribute('aria-current') === 'page' &&
         document.querySelector('.seg a[data-target="co-all"]')?.getAttribute('href')?.endsWith('/collab/'),
     ),
     'collab default view is all categories at clean URL',

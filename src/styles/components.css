@@ -42,5 +42,5 @@ figcaption::before{content:"▸ ";color:var(--acc);font-family:var(--mono)}
 .seg :is(button,a){display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--chip);color:var(--ink);border:1px solid var(--line);
   clip-path:var(--cut-sm);padding:10px 16px;font-size:15px;min-height:44px;font-weight:700;letter-spacing:.03em}
 .seg :is(button,a):hover{border-color:var(--acc);color:var(--acc)}
-.seg :is(button,a)[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#000}
-.seg :is(button,a)[aria-pressed="true"]:hover{color:#000}
+.seg :is(button[aria-pressed="true"],a[aria-current="page"]){background:var(--acc);border-color:var(--acc);color:#000}
+.seg :is(button[aria-pressed="true"],a[aria-current="page"]):hover{color:#000}
