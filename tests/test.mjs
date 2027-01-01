@@ -279,6 +279,12 @@ for (const lang of LANGS) {
   ok((scene.match(/<h1[\s>]/g) ?? []).length === 1, 'scene detail exactly one h1');
 }
 
+for (const lang of LANGS) {
+  const body = read((lang === 'en' ? '' : lang + '/') + 'collab/' + slugs.collab.b388 + '/index.html');
+  const stage = body.split('id="stage-1"')[1]?.split('</section>')[0];
+  ok(stage?.includes('/news/' + slugs.news['eva-20880'] + '/'), lang + ' first stage contains its news');
+}
+
 /* ---- share-QR short links cover every detail record ---- */
 {
   const registry = JSON.parse(fs.readFileSync('data/shortlinks.json', 'utf8'));

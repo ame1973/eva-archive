@@ -183,7 +183,7 @@ function stageSpans(html: string): StageSpan[] {
       if (depth === 0 && start >= 0) {
         const inner = html.slice(start, match.index);
         const date = inner.match(
-          /class="cb-stage"[^>]*><span class="cb-date">(\d{4}-\d{2}-\d{2})<\/span>/,
+          /class="cb-stage"[^>]* data-date="(\d{4}-\d{2}-\d{2})"/,
         )?.[1];
         spans.push({ date: date ?? null, closeAt: match.index });
         start = -1;

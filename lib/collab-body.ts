@@ -395,11 +395,14 @@ export function structureCollabBody(
       stageCounter++;
       tocEntries.push({ stage, text });
       const dateM = text.match(/^(\d{4}-\d{2}-\d{2})\s*[｜|]?\s*/);
+      const canonical = aligned ? plan.headings[hIdx - 1].text : text;
+      const date = canonical.match(/^(\d{4}-\d{2}-\d{2})/)?.[1] ?? dateM?.[1];
+      const dateAttr = date ? ' data-date="' + date + '"' : '';
       const inner = dateM
         ? `<span class="cb-date">${esc(dateM[1])}</span>${esc(text.slice(dateM[0].length))}`
         : esc(text);
       const level = hasMajor ? 3 : 2;
-      out += `<section class="cb-sec"><h${level} class="cb-stage" id="stage-${stage + 1}">${inner}</h${level}>`;
+      out += `<section class="cb-sec"><h${level} class="cb-stage" id="stage-${stage + 1}"${dateAttr}>${inner}</h${level}>`;
       openSection = true;
       const figs = stageFigs.get(stage);
       if (figs?.length) {
