@@ -71,7 +71,7 @@ function label(key, li) {
 
 function writeJson(file, data) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, JSON.stringify(data) + '\n');
+  output.write(file, JSON.stringify(data) + '\n');
 }
 
 function chunks(list, size) {
@@ -200,7 +200,8 @@ function writeCalendar(lang, li) {
 
 /* ---------------- generate ---------------- */
 
-fs.rmSync(outRoot, { recursive: true, force: true });
+import { outputTree } from './generated-files.mjs';
+const output = outputTree(outRoot);
 
 /* Filters and jump maps are language-independent: store them
    once in shared.json instead of repeating ~280KB in each of the
@@ -353,6 +354,7 @@ for (const lang of LANGS) {
   });
 }
 
+output.finish();
 console.log(
   `list-shards: news ${news.length} records, collab ${collab.length} records, ${shardFiles} shard files (${LANGS.length} languages)`,
 );

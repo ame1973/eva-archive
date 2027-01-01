@@ -23,6 +23,7 @@ import { inspectPage, verifyPages } from './seo.mjs';
 import { detailRecordIds } from '../scripts/detail-records.mjs';
 
 await import('./data-fallback.mjs');
+await import('./generated-files.mjs');
 checkClassNames();
 const D = process.argv[2] ?? 'dist';
 let pass = 0;

@@ -15,6 +15,7 @@
  * so later positions do not shift.
  */
 import fs from 'node:fs';
+import { writeChanged } from './generated-files.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -195,14 +196,14 @@ for (let i = 0; i < index.length; i++) {
   }
 }
 fs.mkdirSync(path.dirname(indexPath), { recursive: true });
-fs.writeFileSync(indexPath, JSON.stringify(index) + '\n');
+writeChanged(indexPath, JSON.stringify(index) + '\n');
 /* Write the position map only when it actually changed, so a
    plain build never dirties the working tree; new records append
    deterministically (published order) and that change is meant
    to be committed with the records. */
 const mapJson = JSON.stringify(positions) + '\n';
 if (!fs.existsSync(mapPath) || fs.readFileSync(mapPath, 'utf8') !== mapJson) {
-  fs.writeFileSync(mapPath, mapJson);
+  writeChanged(mapPath, mapJson);
 }
 console.log(
   `search-index: ${index.length} entries, ${records.length} news (${appended} appended)`,

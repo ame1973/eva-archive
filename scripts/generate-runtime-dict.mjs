@@ -25,6 +25,7 @@
  * (also wired into prebuild/predev so builds never ship stale keys)
  */
 import fs from 'node:fs';
+import { writeChanged } from './generated-files.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -56,7 +57,7 @@ for (const [key, value] of Object.entries(all)) {
 const bookmarkIds = Object.keys(
   JSON.parse(fs.readFileSync(path.join(root, 'public', 'data', 'bookmarks', 'en.json'), 'utf8')),
 ).sort();
-fs.writeFileSync(
+writeChanged(
   path.join(root, 'public', 'data', 'bookmarks', 'ids.json'),
   JSON.stringify(bookmarkIds) + '\n',
 );
@@ -66,7 +67,7 @@ for (const [name, dict] of [
   ['i18n-runtime.json', runtime],
   ['i18n-graph.json', graph],
 ]) {
-  fs.writeFileSync(
+  writeChanged(
     path.join(root, 'data', name),
     JSON.stringify(dict) + '\n',
   );
@@ -88,7 +89,7 @@ for (const lang of LANGS) {
   for (const [key, value] of Object.entries(runtime)) {
     dict[key] = value[i] || value[3];
   }
-  fs.writeFileSync(
+  writeChanged(
     path.join(perLangDir, `${lang}.json`),
     JSON.stringify(dict) + '\n',
   );

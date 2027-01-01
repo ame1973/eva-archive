@@ -136,7 +136,8 @@ for (const { record, file } of collab) {
 /* Rendered languages (yue removed 2026-12-20); content arrays keep
    dictionary order, so li is the DATA_LANGS index. */
 import { DATA_LANGS, LANGS } from '../lib/config.ts';
-fs.rmSync(outDir, { recursive: true, force: true });
+import { outputTree } from './generated-files.mjs';
+const output = outputTree(outDir);
 fs.mkdirSync(outDir, { recursive: true });
 /* Tuples, not objects: field names repeated per entry per
    language cost over a megabyte of dist. Order (decoded in
@@ -152,7 +153,7 @@ for (const [id, info] of Object.entries(bookmarks)) {
     ...(info.offlineHref ? [info.offlineHref] : []),
   ];
 }
-fs.writeFileSync(path.join(outDir, 'shared.json'), `${JSON.stringify(shared)}\n`);
+output.write(path.join(outDir, 'shared.json'), `${JSON.stringify(shared)}\n`);
 for (const lang of LANGS) {
   const li = DATA_LANGS.indexOf(lang);
   const pick = (values) =>
@@ -165,7 +166,7 @@ for (const lang of LANGS) {
       pick(info.sub),
     ];
   }
-  fs.writeFileSync(
+  output.write(
     path.join(outDir, `${lang}.json`),
     `${JSON.stringify(localized)}\n`,
   );
@@ -174,6 +175,7 @@ const counts = Object.values(bookmarks).reduce((acc, info) => {
   acc[info.kind] = (acc[info.kind] ?? 0) + 1;
   return acc;
 }, {});
+output.finish();
 console.log(
   `bookmarks: ${Object.keys(bookmarks).length} items x ${LANGS.length} languages ` +
     `(${Object.entries(counts)

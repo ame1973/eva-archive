@@ -60,7 +60,8 @@ function aliases(entry) {
 }
 
 const outRoot = path.join(root,'public','data','search');
-fs.rmSync(outRoot,{recursive:true,force:true});
+import { outputTree } from './generated-files.mjs';
+const output = outputTree(outRoot);
 for (const lang of LANGS) { const li = DATA_LANGS.indexOf(lang);
   const shards = new Map();
   const preview = [];
@@ -84,9 +85,10 @@ for (const lang of LANGS) { const li = DATA_LANGS.indexOf(lang);
   });
   const dir = path.join(outRoot, lang);
   fs.mkdirSync(dir,{recursive:true});
-  fs.writeFileSync(path.join(dir, 'preview.json'), JSON.stringify(preview) + '\n');
+  output.write(path.join(dir, 'preview.json'), JSON.stringify(preview) + '\n');
   const names=[...shards.keys()].sort((a,b)=> a==='content'?-1:b==='content'?1:b.localeCompare(a));
-  for (const name of names) fs.writeFileSync(path.join(dir,`${name}.json`), JSON.stringify(shards.get(name))+'\n');
-  fs.writeFileSync(path.join(dir,'manifest.json'), JSON.stringify({lang,preview:'preview.json',shards:names.map(n=>`${n}.json`),total:[...shards.values()].reduce((a,s)=>a+s.length,0)})+'\n');
+  for (const name of names) output.write(path.join(dir,`${name}.json`), JSON.stringify(shards.get(name))+'\n');
+  output.write(path.join(dir,'manifest.json'), JSON.stringify({lang,preview:'preview.json',shards:names.map(n=>`${n}.json`),total:[...shards.values()].reduce((a,s)=>a+s.length,0)})+'\n');
 }
+output.finish();
 console.log(`search-shards: ${index.length} entries x ${LANGS.length} languages`);

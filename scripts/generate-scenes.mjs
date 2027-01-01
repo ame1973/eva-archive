@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { writeChanged } from './generated-files.mjs';
 import { contentCards } from './detail-records.mjs';
 
 // Keep the DOM order used by the random panel, scene jumps and the quiz.
@@ -34,4 +35,4 @@ for (const { id, searchIdx, spoiler, image, altKey, quote: line } of contentCard
 if (!scenes.length || new Set(scenes.map((scene) => scene.id)).size !== scenes.length) {
   throw new Error('Empty or duplicate scene IDs');
 }
-fs.writeFileSync(new URL('../data/scenes.json', import.meta.url), JSON.stringify(scenes));
+writeChanged(new URL('../data/scenes.json', import.meta.url), JSON.stringify(scenes));
