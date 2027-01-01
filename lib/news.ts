@@ -7,8 +7,7 @@
  * list cards, detail pages, RSS, search and bookmarks; adding a
  * news item never requires code changes here.
  */
-import fs from 'node:fs';
-import path from 'node:path';
+import { loadRecords } from './archive-records';
 import type { LocalizedText } from './i18n';
 import newsSearchIdx from '../data/news-search-idx.json';
 import { DEFAULT_LANG, pickLang, type Lang } from './locale';
@@ -121,25 +120,7 @@ import { NEWS_LABELS as CATKEY, REGION_LABELS as REGKEY, NEWS_PER_PAGE } from '.
 export { NEWS_PER_PAGE };
 
 function loadNews(): NewsRecord[] {
-  const dir = path.join(process.cwd(), 'data', 'news');
-  if (!fs.existsSync(dir)) return [];
-  const records: NewsRecord[] = [];
-  for (const file of fs
-    .readdirSync(dir)
-    .filter((f) => f.endsWith('.json'))
-    .sort()) {
-    const parsed: unknown = JSON.parse(
-      fs.readFileSync(path.join(dir, file), 'utf8'),
-    );
-    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
-      throw new Error(`data/news/${file} must contain one record object`);
-    }
-    const r = parsed as NewsRecord;
-    if (r.id !== file.replace(/\.json$/, '')) {
-      throw new Error(`data/news/${file}: id must match the file name`);
-    }
-    records.push(r);
-  }
+  const records = loadRecords<NewsRecord>('news');
   // Newest published first: (publishedAt, id) descending.
   return records.sort(
     (a, b) =>

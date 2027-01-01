@@ -17,10 +17,7 @@ import { LANGS, REGION_LABELS } from '../lib/config.ts';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const errors = [];
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
-function records(dir) {
-  return fs.readdirSync(path.join(root,'data',dir)).filter(f=>f.endsWith('.json')).sort()
-    .map(f=>({file:`data/${dir}/${f}`, id:f.replace(/\.json$/,''), r:read(path.join(root,'data',dir,f))}));
-}
+import { records } from '../lib/archive-records.ts';
 function checkI18n(file, r, fields) {
   for (const f of fields) {
     const v = r.i18n?.[f];

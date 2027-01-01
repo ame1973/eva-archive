@@ -49,13 +49,7 @@ function readJson(file) {
 
 import { imageSize } from '../lib/image-size.ts';
 
-function loadRecords(dir) {
-  return fs
-    .readdirSync(dir)
-    .filter((f) => f.endsWith('.json'))
-    .sort()
-    .map((file) => readJson(path.join(dir, file)));
-}
+import { loadRecords } from '../lib/archive-records.ts';
 
 /* UI labels (nw.*, im.*) from the full i18n corpus. */
 const dict = {};
@@ -89,7 +83,7 @@ function chunks(list, size) {
 /* ---------------- news ---------------- */
 
 const newsSearchIdx = readJson(path.join(root, 'data', 'news-search-idx.json'));
-const news = loadRecords(path.join(root, 'data', 'news')).sort(
+const news = loadRecords('news').sort(
   (a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id),);
 
 /* Items are tuples, not objects: repeating the field names for
@@ -139,7 +133,7 @@ function newsItem(r, li) {
 
 /* ---------------- collab ---------------- */
 
-const collab = listedCollabs(loadRecords(path.join(root, 'data', 'collab')));
+const collab = listedCollabs(loadRecords('collab'));
 
 function collabItem(r, li) {
   return [

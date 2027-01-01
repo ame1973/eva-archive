@@ -25,8 +25,8 @@
  * placement. Simple cards (few stages/images) keep the plain
  * body + trailing gallery.
  */
-import fs from 'node:fs';
-import path from 'node:path';
+import { loadRecords } from './archive-records';
+import type { NewsRecord } from './news';
 import { IMG_SIZES, responsiveAttrs } from './cdn-image';
 import { imageSize } from './image-size';
 
@@ -190,21 +190,13 @@ let newsImageDates: Map<string, { dates: Set<string> }> | null = null;
 function loadNewsImageDates(): Map<string, { dates: Set<string> }> {
   if (newsImageDates) return newsImageDates;
   const map = new Map<string, { dates: Set<string> }>();
-  const dir = path.join(process.cwd(), 'data', 'news');
-  if (fs.existsSync(dir)) {
-    for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json'))) {
-      try {
-        const n = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
-        if (!n?.id || !n.publishedAt) continue;
-        for (const im of n.images ?? []) {
-          if (!im?.src) continue;
-          const key = `${n.id}\0${im.src}`;
-          if (!map.has(key)) map.set(key, { dates: new Set() });
-          map.get(key)!.dates.add(n.publishedAt);
-        }
-      } catch {
-        /* a malformed record fails validation elsewhere */
-      }
+  for (const n of loadRecords<NewsRecord>('news')) {
+    if (!n.publishedAt) continue;
+    for (const im of n.images ?? []) {
+      if (!im.src) continue;
+      const key = `${n.id}\0${im.src}`;
+      if (!map.has(key)) map.set(key, { dates: new Set() });
+      map.get(key)!.dates.add(n.publishedAt);
     }
   }
   newsImageDates = map;

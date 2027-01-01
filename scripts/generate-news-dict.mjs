@@ -24,13 +24,9 @@ import {
 } from './dates.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const dir = path.join(root, 'data', 'news');
+import { loadRecords } from '../lib/archive-records.ts';
 const newsSlugs = JSON.parse(fs.readFileSync(path.join(root, 'data', 'slugs.json'), 'utf8')).news;
-const byFile = fs
-  .readdirSync(dir)
-  .filter((f) => f.endsWith('.json'))
-  .sort()
-  .map((file) => JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')));
+const byFile = loadRecords('news');
 /* Newest published first, matching the news listing order
    (publishedAt, never the event period). */
 const records = [...byFile].sort(

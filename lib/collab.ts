@@ -9,8 +9,7 @@ export { collabSortDate, compareCollabNewestFirst } from './collab-list';
  * generated from it. Collab copy is purely descriptive (impact
  * analysis lives in the impact section).
  */
-import fs from 'node:fs';
-import path from 'node:path';
+import { loadRecords } from './archive-records';
 import type { LocalizedText } from './i18n';
 import { dateLineHtml, type EventPeriod, type PublishedStatus, type SourceRef } from './dates';
 import { IMG_SIZES, responsiveAttrs, thumbAttrs, thumbUrl } from './cdn-image';
@@ -105,25 +104,7 @@ export interface CollabRecord {
 }
 
 function loadCollab(): CollabRecord[] {
-  const dir = path.join(process.cwd(), 'data', 'collab');
-  if (!fs.existsSync(dir)) return [];
-  const records: CollabRecord[] = [];
-  for (const file of fs
-    .readdirSync(dir)
-    .filter((f) => f.endsWith('.json'))
-    .sort()) {
-    const parsed: unknown = JSON.parse(
-      fs.readFileSync(path.join(dir, file), 'utf8'),
-    );
-    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
-      throw new Error(`data/collab/${file} must contain one record object`);
-    }
-    const r = parsed as CollabRecord;
-    if (r.id !== file.replace(/\.json$/, '')) {
-      throw new Error(`data/collab/${file}: id must match the file name`);
-    }
-    records.push(r);
-  }
+  const records = loadRecords<CollabRecord>('collab');
   return records.sort((a, b) => a.order - b.order);
 }
 

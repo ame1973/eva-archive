@@ -19,8 +19,8 @@ const readData = name => JSON.parse(fs.readFileSync(path.join(root, 'data', name
 const slugs = readData('slugs.json');
 const music = readData('music.json');
 const notes = readData('i18n/music.json');
-const collabs = fs.readdirSync(path.join(root, 'data', 'collab'))
-  .filter(file => file.endsWith('.json')).sort().map(file => readData('collab/' + file));
+import { loadRecords } from '../lib/archive-records.ts';
+const collabs = loadRecords('collab');
 for (const [pos, entry] of index.entries()) {
   if (entry.view === 'episodes' && pos < 26) {
     entry.path = `/episodes/${String(pos + 1).padStart(2, '0')}/`;

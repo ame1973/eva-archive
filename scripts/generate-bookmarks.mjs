@@ -60,23 +60,9 @@ function localizedSub(record, prefixField, bodyField, file) {
   );
 }
 
-function loadRecords(dirName) {
-  const dir = path.join(dataDir, dirName);
-  return fs
-    .readdirSync(dir)
-    .filter((file) => file.endsWith('.json'))
-    .sort()
-    .map((file) => {
-      const record = readJson(path.join(dir, file));
-      const expectedId = file.replace(/\.json$/, '');
-      if (!record || typeof record !== 'object' || Array.isArray(record)) {
-        throw new Error(`data/${dirName}/${file} must contain one record object`);
-      }
-      if (record.id !== expectedId) {
-        throw new Error(`data/${dirName}/${file}: id must match the file name`);
-      }
-      return { record, file: `data/${dirName}/${file}` };
-    });
+import { records } from '../lib/archive-records.ts';
+function loadRecords(section) {
+  return records(section).map(({ file, r }) => ({ file, record: r }));
 }
 
 const curatedPath = path.join(dataDir, 'bookmarks-curated.json');
