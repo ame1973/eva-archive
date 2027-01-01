@@ -22,6 +22,7 @@ import sharp from 'sharp';
 import { inspectPage, verifyPages } from './seo.mjs';
 import { detailRecordIds } from '../scripts/detail-records.mjs';
 
+await import('./data-fallback.mjs');
 checkClassNames();
 const D = process.argv[2] ?? 'dist';
 let pass = 0;

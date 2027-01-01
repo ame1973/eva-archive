@@ -74,10 +74,11 @@ function resolveCurrentBase(): Promise<string | null> {
  * own !response.ok handling.
  */
 export async function fetchData(path: string): Promise<Response> {
+  const requestedBase = activeBase;
   const response = await fetch(dataUrl(path));
   if (response.status !== 404 || !DATA_BASE) return response;
   const current = await resolveCurrentBase();
-  if (!current || current === activeBase) return response;
+  if (!current || current === requestedBase) return response;
   const retry = await fetch(`${current}/${path}`);
   if (retry.ok) activeBase = current;
   return retry;
