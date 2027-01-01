@@ -33,7 +33,7 @@
   "coverage": {
     "sourceImages": 2,
     "detailsChecked": true,
-    "imagesOmitted": "Existing Yoko Takahashi portrait + ORICON Yo Oizumi host photo kept 2/2, none dropped. ORICON page re-read 200 via source_fetch --refresh 2026-12-30: body photo is the same Oizumi portrait (470px body file, 850px og:image kept); performance details verified against ORICON text. NHK history page read timeout again 2026-12-31 (attempt 34); NHK announcement detail/image count still not re-verified first-party."
+    "imagesOmitted": "Existing Yoko Takahashi portrait + ORICON Yo Oizumi host photo kept 2/2 existing CDN, visually verified 2027-01-01, no grey truncated band, none dropped. ORICON body photo is the same Oizumi portrait (470px body file, 850px og:image kept); performance details verified against ORICON text. NHK history page failed again 2027-01-01 (attempt 35, remote disconnected); NHK announcement detail/image count still not re-verified first-party."
   },
   "link": "https://www.nhk.or.jp/kouhaku/history/list.html",
   "source": "NHK紅白歌合戦ヒストリー",

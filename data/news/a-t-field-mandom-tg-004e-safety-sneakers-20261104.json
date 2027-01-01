@@ -297,7 +297,7 @@
   "coverage": {
     "sourceImages": 18,
     "detailsChecked": true,
-    "imagesOmitted": "Supporto raw product pages list 9 images per colourway; yellow-page images 5-9 duplicate purple-page images 5-9, counted once: 13 distinct shop images kept. Marugo Instagram carousel has 5 slides; slide originals still not retrievable (attempt 4 on 2026-12-31, cached post page exposes only cropped og:image) counted in sourceImages (13+5) but not kept. EVANGELION STORE pages show the same product photography subset."
+    "imagesOmitted": "Supporto raw product pages list 9 images per colourway; yellow-page images 5-9 duplicate purple-page images 5-9, counted once: 13 distinct shop images kept existing CDN, visually verified 2027-01-01, no grey truncated band. Marugo Instagram carousel has 5 slides; slide originals still not retrievable (attempt 5 on 2027-01-01, refreshed post page HTTP 200 exposes only cropped og:image) counted in sourceImages (13+5) but not kept. EVANGELION STORE pages show the same product photography subset."
   },
   "addedAt": "2026-12-28",
   "updatedAt": "2026-12-31",

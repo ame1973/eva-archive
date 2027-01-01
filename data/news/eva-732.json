@@ -97,7 +97,7 @@
   "coverage": {
     "sourceImages": 0,
     "detailsChecked": true,
-    "imagesOmitted": "Zero-image verified 2027-01-01 from raw HTML: og:image is default eyecatch, article body contains no product image; ranking/sidebar excluded. EVA CUSTOM detail page HTTP 403 again 2027-01-01 (attempt 2), detail-page images/prices unverified."
+    "imagesOmitted": "Zero-image verified 2027-01-01 from raw HTML: og:image is default eyecatch, article body contains no product image; ranking/sidebar excluded. EVA CUSTOM detail page HTTP 403 again 2027-01-01 (attempt 2), detail-page images/prices unverified. Retried once 2027-01-01 via source_fetch.py --refresh: detail page http://evacustom.jp/user_data/sagisu.php still HTTP 403 (attempt 3); goods prices and T-shirt sizes unverified."
   },
   "releaseAt": null,
   "related": [

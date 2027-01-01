@@ -34,7 +34,7 @@
   "coverage": {
     "sourceImages": 1,
     "detailsChecked": true,
-    "imagesOmitted": "Fundacion Japon raw HTML 2027-01-01: banner image (Banner-largo web.jpg) HTTP 404 again on retry; item-specific og:image thumbnail https://md.jpf.go.jp/upload/arte/107_EVA%20th.jpg (first-party, checked 2027-01-01) kept as supplementary main image, sourceImages stays 1 for the banner. Wochi Kochi HTTP 503 on retry 2027-01-01 (attempt 2)."
+    "imagesOmitted": "Fundacion Japon raw HTML 2027-01-01: banner image (Banner-largo web.jpg) HTTP 404 again on retry; item-specific og:image thumbnail https://md.jpf.go.jp/upload/arte/107_EVA%20th.jpg (first-party, checked 2027-01-01) kept as supplementary main image, sourceImages stays 1 for the banner. Wochi Kochi HTTP 503 on retry 2027-01-01 (attempt 2). Rechecked 2027-01-01 batch93: blocked detail retried once, still blocked (attempt 3); kept images visually verified, no grey (128,128,128) bottom band."
   },
   "link": "https://www.fundacionjapon.es/ArteDetalle.sca?art_id=107&id=10",
   "source": "Fundación Japón Madrid",
@@ -124,5 +124,9 @@
       "Miniature du visuel principal de Madrid : Rei Ayanami en kimono tenant un sabre, titre circulaire orange « EVANGELION Y LAS KATANAS JAPONESAS »"
     ]
   },
-  "updatedAt": "2027-01-01"
+  "updatedAt": "2027-01-01",
+  "organizer": {
+    "name": "國際交流基金 / Museo ABC",
+    "url": "https://www.jpf.go.jp/"
+  }
 }
