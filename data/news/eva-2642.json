@@ -7,7 +7,16 @@
     {
       "href": "https://www.eva-info.jp/2642",
       "label": "EVA INFO JP",
-      "publishedAt": "2017-03-03"
+      "publishedAt": "2017-03-03",
+      "kind": "press",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "href": "https://eva-racing.com/race2017/news_release/",
+      "label": "EVANGELION RACING · 2017 News Release",
+      "publishedAt": "2017-03-03",
+      "kind": "organizer",
+      "checkedAt": "2027-01-02"
     }
   ],
   "category": "stream",
@@ -133,7 +142,7 @@
   "coverage": {
     "sourceImages": 3,
     "detailsChecked": true,
-    "imagesOmitted": "EVA INFO article text verified 2026-12-30 but extraction dropped its images and source_fetch returned IncompleteRead, so the article image count could not be raw-verified; kept 3 images are RQ2017 member/profile visuals from the composite record."
+    "imagesOmitted": "EVA INFO 2642 has three distinct article images (170303ur1_top.jpg, 170303_ur2_rq.jpg, 170303ur_3_guest.jpg). The cover also serves as og:image. The archive retains three images including two composite race queen profile panels. A one-to-one match to the source files has not been established."
   },
   "related": [
     "collab:gm164",
