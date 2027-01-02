@@ -1,100 +1,112 @@
 {
- "id": "e152",
- "partners": ["new-people", "nippon-television"],
- "category": "events",
- "order": 690,
- "regions": [
-  "global"
- ],
- "search": "Evangelion Pop-Up Museum Worldwide Stamp Rally NEW PEOPLE San Francisco J-POP Summit Paris Tokyo Beijing 2012 |cat.collab",
- "searchIdx": 1843,
- "unconfirmed": false,
- "titleFallback": "EVANGELION POP-UP MUSEUM 與 WORLDWIDE STAMP RALLY（三藩市／全球，2012）",
- "images": [
-  {
-   "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6acab43f774d078165486f7620208504.webp",
-   "alt": "EVANGELION POP-UP MUSEUM 與 WORLDWIDE STAMP RALLY（三藩市／全球，2012）",
-   "altKey": "alt",
-   "strip": 0
-  }
- ],
- "sources": [
-  {
-   "href": "https://www.animenewsnetwork.com/press-release/2012-06-20/the-2012-j-pop-summit-festival-presents-the-u.s-premiere-of-evangelion-pop-up-museum",
-   "label": "NEW PEOPLE（新聞稿）",
-   "publishedAt": "2012-06-20"
+  "id": "e152",
+  "partners": [
+    "new-people",
+    "nippon-television"
+  ],
+  "category": "events",
+  "order": 690,
+  "regions": [
+    "global"
+  ],
+  "search": "Evangelion Pop-Up Museum Worldwide Stamp Rally NEW PEOPLE Nippon Television San Francisco J-POP Summit Paris Japan Expo Tokyo Shiohaku Beijing ICAC SUPERFROG Gallery ヱヴァンゲリヲン地球一周スタンプラリー 環繞地球集章 eva-466 2012 |cat.collab",
+  "searchIdx": 1843,
+  "unconfirmed": false,
+  "titleFallback": "EVANGELION POP-UP MUSEUM 與 WORLDWIDE STAMP RALLY（三藩市／全球，2012）",
+  "images": [
+    {
+      "src": "https://israfel.cdn.huanxiang.io/eva/v1/1600/img-6acab43f774d078165486f7620208504.webp",
+      "alt": "渚薰劇照（© khara）",
+      "altKey": "alt",
+      "strip": 0,
+      "stage": "2012-06-20"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.animenewsnetwork.com/press-release/2012-06-20/the-2012-j-pop-summit-festival-presents-the-u.s-premiere-of-evangelion-pop-up-museum",
+      "label": "NEW PEOPLE（新聞稿）",
+      "publishedAt": "2012-06-20"
+    },
+    {
+      "href": "https://www.eva-info.jp/466",
+      "label": "EVA INFO JP",
+      "publishedAt": "2012-06-22"
+    },
+    {
+      "href": "https://www.animenewsnetwork.com/press-release/2012-06-29/new-people-to-host-the-first-ever-evangelion-worldwide-stamp-rally-during-the-2012-j-pop-summit-festival",
+      "label": "NEW PEOPLE（新聞稿）",
+      "publishedAt": "2012-06-28"
+    }
+  ],
+  "extraCloseDiv": false,
+  "publishedAt": "2012-06-20",
+  "publishedStatus": "confirmed",
+  "eventPeriod": {
+    "start": "2012-07-05",
+    "end": "2012-11-11"
   },
-  {
-   "href": "https://www.animenewsnetwork.com/press-release/2012-06-29/new-people-to-host-the-first-ever-evangelion-worldwide-stamp-rally-during-the-2012-j-pop-summit-festival",
-   "label": "NEW PEOPLE（新聞稿）",
-   "publishedAt": "2012-06-28"
-  }
- ],
- "extraCloseDiv": false,
- "publishedAt": "2012-06-20",
- "publishedStatus": "confirmed",
- "eventPeriod": {
-  "start": "2012-07-05",
-  "end": "2012-11-11"
- },
- "coverage": {
-  "sourceImages": 1,
-  "detailsChecked": true
- },
- "related": [
-  "news:evangelion-pop-up-museum-san-francisco-20120825",
-  "news:evangelion-worldwide-stamp-rally-20120705"
- ],
- "i18n": {
-  "t": [
-   "EVANGELION POP-UP MUSEUM 與 WORLDWIDE STAMP RALLY（三藩市／全球，2012）",
-   "EVANGELION POP-UP MUSEUM 同 WORLDWIDE STAMP RALLY（三藩市／全球，2012）",
-   "EVANGELION POP-UP MUSEUM 与 WORLDWIDE STAMP RALLY（旧金山／全球，2012）",
-   "Evangelion Pop-Up Museum and Worldwide Stamp Rally (San Francisco / Global, 2012)",
-   "EVANGELION POP-UP MUSEUMとWORLDWIDE STAMP RALLY（サンフランシスコ／世界、2012）",
-   "EVANGELION POP-UP MUSEUM과 WORLDWIDE STAMP RALLY(샌프란시스코/글로벌, 2012)",
-   "Evangelion Pop-Up Museum y Worldwide Stamp Rally (San Francisco / Global, 2012)",
-   "Evangelion Pop-Up Museum et Worldwide Stamp Rally (San Francisco / Mondial, 2012)"
+  "coverage": {
+    "sourceImages": 1,
+    "detailsChecked": true,
+    "imagesOmitted": "Batch101 sync: 2012-06-20/06-22/06-28 stages synced from news:evangelion-pop-up-museum-san-francisco-20120825, news:eva-466 and news:evangelion-worldwide-stamp-rally-20120705 in 7 languages, no duplicate stage; existing 1/1 Kaworu still kept (matches news CDN image) and caption synced to news, other two sources zero-image verified 2027-01-02, no image added or dropped; related both directions present including eva-466."
+  },
+  "related": [
+    "news:evangelion-pop-up-museum-san-francisco-20120825",
+    "news:eva-466",
+    "news:evangelion-worldwide-stamp-rally-20120705"
   ],
-  "o": [
-   "NEW PEOPLE / 日本電視台",
-   "NEW PEOPLE / 日本電視台",
-   "NEW PEOPLE / 日本电视台",
-   "NEW PEOPLE / Nippon Television",
-   "NEW PEOPLE / 日本テレビ",
-   "NEW PEOPLE / 니혼TV",
-   "NEW PEOPLE / Nippon Television",
-   "NEW PEOPLE / Nippon Television"
-  ],
-  "s": [
-   "2012 年 J-POP Summit Festival 期間，EVANGELION POP-UP MUSEUM 於三藩市 NEW PEOPLE 美國首展，同場為首屆 WORLDWIDE STAMP RALLY 四站之一（巴黎・東京・三藩市・北京）。",
-   "2012 年 J-POP Summit Festival 期間，EVANGELION POP-UP MUSEUM 喺三藩市 NEW PEOPLE 美國首展，同場為首屆 WORLDWIDE STAMP RALLY 四站之一（巴黎・東京・三藩市・北京）。",
-   "2012 年 J-POP Summit Festival 期间，EVANGELION POP-UP MUSEUM 于旧金山 NEW PEOPLE 美国首展，同场为首届 WORLDWIDE STAMP RALLY 四站之一（巴黎・东京・旧金山・北京）。",
-   "During the 2012 J-POP Summit Festival, the Evangelion Pop-Up Museum made its U.S. premiere at NEW PEOPLE San Francisco, hosting one of four stations of the first Worldwide Stamp Rally (Paris, Tokyo, San Francisco, Beijing).",
-   "2012年J-POP Summit Festival期間中、EVANGELION POP-UP MUSEUMがサンフランシスコNEW PEOPLEで米国初開催され、同会場は初のWORLDWIDE STAMP RALLY全4会場（パリ・東京・サンフランシスコ・北京）の1つとなった。",
-   "2012년 J-POP Summit Festival 기간 EVANGELION POP-UP MUSEUM이 샌프란시스코 NEW PEOPLE에서 미국 첫 개최됐고 같은 장소가 첫 WORLDWIDE STAMP RALLY 4개 회장(파리·도쿄·샌프란시스코·베이징) 중 하나였다.",
-   "Durante el J-POP Summit Festival 2012, el Evangelion Pop-Up Museum se estrenó en EE. UU. en NEW PEOPLE San Francisco, sede de una de las cuatro estaciones del primer Worldwide Stamp Rally (París, Tokio, San Francisco, Pekín).",
-   "Pendant le J-POP Summit Festival 2012, l'Evangelion Pop-Up Museum a fait sa première américaine à NEW PEOPLE San Francisco, lieu d'une des quatre stations du premier Worldwide Stamp Rally (Paris, Tokyo, San Francisco, Pékin)."
-  ],
-  "p": [
-   "<h4>概要</h4><p>日本電視台與 NEW PEOPLE 合辦的 EVANGELION POP-UP MUSEUM 於 2012 年 8 月 25 日至 26 日在三藩市 NEW PEOPLE 3 樓 SUPERFROG Gallery（1746 Post Street）美國首展，屬 2012 年 J-POP Summit Festival（主題「Cyberpop Overload!」）節目，門票 5 美元憑印章可重入。展品為《福音戰士新劇場版：序》與《破》的原概念與製作美術、角色設定圖、重要文物，以及珍貴書籍、玩具與收藏品；主辦方稱展品從未在日本以外展出。</p><h4>內容與展開</h4><p>同場舉行首屆 EVANGELION WORLDWIDE STAMP RALLY 的三藩市站；其餘三站為巴黎 Japan Expo（7 月 5 日至 8 日）、東京汐博 2012（汐留 NTV Tower，7 月 25 日至 8 月 26 日）與北京 ICAC（11 月 3 日至 11 日）。集齊四站印章可贏稀有收藏品，日本加另一地亦有小禮物；獎品詳情與主辦方所稱健力士紀錄申請結果均未確認。</p>",
-   "<h4>概要</h4><p>日本電視台同 NEW PEOPLE 合辦嘅 EVANGELION POP-UP MUSEUM 喺 2012 年 8 月 25 日至 26 日在三藩市 NEW PEOPLE 3 樓 SUPERFROG Gallery（1746 Post Street）美國首展，屬 2012 年 J-POP Summit Festival（主題「Cyberpop Overload!」）節目，門票 5 美元憑印章可重入。展品為《福音戰士新劇場版：序》同《破》嘅原概念同製作美術、角色設定圖、重要文物，以及珍貴書籍、玩具同收藏品；主辦方稱展品從未在日本以外展出。</p><h4>內容同展開</h4><p>同場舉行首屆 EVANGELION WORLDWIDE STAMP RALLY 嘅三藩市站；其餘三站為巴黎 Japan Expo（7 月 5 日至 8 日）、東京汐博 2012（汐留 NTV Tower，7 月 25 日至 8 月 26 日）同北京 ICAC（11 月 3 日至 11 日）。集齊四站印章可贏稀有收藏品，日本加另一地都有小禮物；獎品詳情同主辦方所稱健力士紀錄申請結果均未確認。</p>",
-   "<h4>概要</h4><p>日本电视台与 NEW PEOPLE 合办的 EVANGELION POP-UP MUSEUM 于 2012 年 8 月 25 日至 26 日在旧金山 NEW PEOPLE 3 楼 SUPERFROG Gallery（1746 Post Street）美国首展，属 2012 年 J-POP Summit Festival（主题「Cyberpop Overload!」）节目，门票 5 美元凭印章可重入。展品为《福音战士新剧场版：序》与《破》的原概念与制作美术、角色设定图、重要文物，以及珍贵书籍、玩具与收藏品；主办方称展品从未在日本以外展出。</p><h4>内容与展开</h4><p>同场举行首届 EVANGELION WORLDWIDE STAMP RALLY 的旧金山站；其余三站为巴黎 Japan Expo（7 月 5 日至 8 日）、东京汐博 2012（汐留 NTV Tower，7 月 25 日至 8 月 26 日）与北京 ICAC（11 月 3 日至 11 日）。集齐四站印章可赢稀有收藏品，日本加另一地亦有小礼物；奖品详情与主办方所称吉尼斯纪录申请结果均未确认。</p>",
-   "<h4>Overview</h4><p>The Evangelion Pop-Up Museum, co-produced by Nippon Television and NEW PEOPLE, made its U.S. premiere on 25–26 August 2012 at the SUPERFROG Gallery, NEW PEOPLE 3rd Floor (1746 Post Street), San Francisco, as part of the 2012 J-POP Summit Festival (theme “Cyberpop Overload!”); admission was $5 with re-entry stamp. It showed original concept and production art, character drawings and key artifacts from Evangelion: 1.0 and 2.0, plus rare books, toys and collectables; the organiser said the items had never been exhibited outside Japan.</p><h4>Details</h4><p>The museum also hosted the San Francisco station of the first Evangelion Worldwide Stamp Rally; the other stations were Japan Expo Paris (5–8 July), Shiohaku 2012 Tokyo (NTV Tower Shiodome, 25 July–26 August) and ICAC Beijing (3–11 November). Collecting all four stamps entered players to win rare collectables, with Japan plus one other country earning a small gift; prize details and the organiser's claimed Guinness entry outcome are unconfirmed.</p>",
-   "<h4>概要</h4><p>日本テレビとNEW PEOPLE共催のEVANGELION POP-UP MUSEUMは2012年8月25日～26日にサンフランシスコNEW PEOPLE 3階SUPERFROG Gallery（1746 Post Street）で米国初開催され、2012年J-POP Summit Festival（テーマ「Cyberpop Overload!」）の一環で、入場料は再入場スタンプ付き5ドルだった。『ヱヴァンゲリヲン新劇場版：序』と『破』のオリジナルコンセプト・制作美術、キャラクター設定画、重要な資料、貴重な書籍・玩具・コレクタブルが展示され、主催者は日本国外初展示と述べた。</p><h4>内容と展開</h4><p>同会場では初のEVANGELION WORLDWIDE STAMP RALLYサンフランシスコ会場も実施され、他会場はパリJapan Expo（7月5日～8日）、東京汐博2012（汐留NTV Tower、7月25日～8月26日）、北京ICAC（11月3日～11日）だった。4会場すべてのスタンプで貴重なコレクタブル獲得対象となり、日本＋もう1か国でも小さなギフト対象だった。賞品詳細と主催者が述べたギネス登録の結果は未確認である。</p>",
-   "<h4>개요</h4><p>니혼TV와 NEW PEOPLE 공동 제작 EVANGELION POP-UP MUSEUM은 2012년 8월 25일~26일 샌프란시스코 NEW PEOPLE 3층 SUPERFROG Gallery(1746 Post Street)에서 미국 첫 개최됐고 2012년 J-POP Summit Festival(테마 'Cyberpop Overload!')의 일환으로 입장료는 재입장 스탬프 포함 5달러였다. 《에반게리온: 서》와 《파》의 오리지널 콘셉트·제작 미술, 캐릭터 설정화, 주요 자료와 귀중한 서적·장난감·수집품이 전시됐고 주최 측은 일본 밖 첫 전시라고 밝혔다.</p><h4>내용과 전개</h4><p>같은 장소에서 첫 EVANGELION WORLDWIDE STAMP RALLY 샌프란시스코 회장이 열렸고 다른 회장은 파리 Japan Expo(7월 5일~8일), 도쿄 시오하쿠 2012(시오도메 NTV Tower, 7월 25일~8월 26일), 베이징 ICAC(11월 3일~11일)이었다. 네 회장 스탬프를 모두 모으면 희귀 수집품 대상이 됐고 일본+한 나라로도 작은 선물 대상이었다. 경품 상세와 주최 측이 말한 기네스 등재 결과는 미확인이다.</p>",
-   "<h4>Resumen</h4><p>El Evangelion Pop-Up Museum, coproducido por Nippon Television y NEW PEOPLE, se estrenó en EE. UU. el 25–26 de agosto de 2012 en la SUPERFROG Gallery, 3.ª planta de NEW PEOPLE (1746 Post Street), San Francisco, dentro del J-POP Summit Festival 2012 (tema «Cyberpop Overload!»); la entrada costaba 5 dólares con sello de reingreso. Mostró arte original de concepto y producción, dibujos de personajes y piezas clave de Evangelion: 1.0 y 2.0, además de libros, juguetes y coleccionables raros; el organizador afirmó que nunca se habían expuesto fuera de Japón.</p><h4>Detalles</h4><p>El museo acogió también la estación de San Francisco del primer Evangelion Worldwide Stamp Rally; las demás fueron Japan Expo París (5–8 de julio), Shiohaku 2012 Tokio (NTV Tower Shiodome, 25 de julio–26 de agosto) e ICAC Pekín (3–11 de noviembre). Reunir los cuatro sellos permitía ganar coleccionables raros, y Japón más otro país daba un pequeño regalo; los premios y el resultado de la inscripción Guinness anunciada están sin confirmar.</p>",
-   "<h4>Aperçu</h4><p>L'Evangelion Pop-Up Museum, coproduit par Nippon Television et NEW PEOPLE, a fait sa première américaine les 25 et 26 août 2012 à la SUPERFROG Gallery, 3e étage de NEW PEOPLE (1746 Post Street), San Francisco, dans le cadre du J-POP Summit Festival 2012 (thème « Cyberpop Overload! ») ; l'entrée coûtait 5 dollars avec tampon de réadmission. Il montrait arts originaux de concept et de production, dessins de personnages et pièces clés d'Evangelion: 1.0 et 2.0, ainsi que livres, jouets et objets de collection rares ; l'organisateur a affirmé qu'ils n'avaient jamais été exposés hors du Japon.</p><h4>Détails</h4><p>Le musée accueillait aussi la station de San Francisco du premier Evangelion Worldwide Stamp Rally ; les autres étaient Japan Expo Paris (5–8 juillet), Shiohaku 2012 Tokyo (NTV Tower Shiodome, 25 juillet–26 août) et ICAC Pékin (3–11 novembre). Réunir les quatre tampons permettait de gagner des objets rares, le Japon plus un autre pays donnant un petit cadeau.</p>"
-  ],
-  "alt": [
-   "EVANGELION POP-UP MUSEUM 與 WORLDWIDE STAMP RALLY（三藩市／全球，2012）",
-   "EVANGELION POP-UP MUSEUM 同 WORLDWIDE STAMP RALLY（三藩市／全球，2012）",
-   "EVANGELION POP-UP MUSEUM 与 WORLDWIDE STAMP RALLY（旧金山／全球，2012）",
-   "Evangelion Pop-Up Museum and Worldwide Stamp Rally (San Francisco / Global, 2012)",
-   "EVANGELION POP-UP MUSEUMとWORLDWIDE STAMP RALLY（サンフランシスコ／世界、2012）",
-   "EVANGELION POP-UP MUSEUM과 WORLDWIDE STAMP RALLY(샌프란시스코/글로벌, 2012)",
-   "Evangelion Pop-Up Museum y Worldwide Stamp Rally (San Francisco / Global, 2012)",
-   "Evangelion Pop-Up Museum et Worldwide Stamp Rally (San Francisco / Mondial, 2012)"
-  ]
- }
+  "i18n": {
+    "t": [
+      "EVANGELION POP-UP MUSEUM 與 WORLDWIDE STAMP RALLY（三藩市／全球，2012）",
+      "EVANGELION POP-UP MUSEUM 與 WORLDWIDE STAMP RALLY（三藩市／全球，2012）",
+      "EVANGELION POP-UP MUSEUM 与 WORLDWIDE STAMP RALLY（旧金山／全球，2012）",
+      "Evangelion Pop-Up Museum and Worldwide Stamp Rally (San Francisco / Global, 2012)",
+      "EVANGELION POP-UP MUSEUMとWORLDWIDE STAMP RALLY（サンフランシスコ／世界、2012）",
+      "EVANGELION POP-UP MUSEUM과 WORLDWIDE STAMP RALLY(샌프란시스코/글로벌, 2012)",
+      "Evangelion Pop-Up Museum y Worldwide Stamp Rally (San Francisco / Global, 2012)",
+      "Evangelion Pop-Up Museum et Worldwide Stamp Rally (San Francisco / Mondial, 2012)"
+    ],
+    "o": [
+      "NEW PEOPLE 日本電視台 EVANGELION POP-UP MUSEUM WORLDWIDE STAMP RALLY 三藩市 巴黎 東京 北京 Japan Expo 汐博 ICAC J-POP Summit Festival SUPERFROG Gallery",
+      "NEW PEOPLE 日本電視台 EVANGELION POP-UP MUSEUM WORLDWIDE STAMP RALLY 三藩市 巴黎 東京 北京 Japan Expo 汐博 ICAC J-POP Summit Festival SUPERFROG Gallery",
+      "NEW PEOPLE 日本电视台 EVANGELION POP-UP MUSEUM WORLDWIDE STAMP RALLY 旧金山 巴黎 东京 北京 Japan Expo 汐博 ICAC J-POP Summit Festival SUPERFROG Gallery",
+      "NEW PEOPLE Nippon Television Evangelion Pop-Up Museum Worldwide Stamp Rally San Francisco Paris Tokyo Beijing Japan Expo Shiohaku ICAC J-POP Summit Festival SUPERFROG Gallery",
+      "NEW PEOPLE 日本テレビ EVANGELION POP-UP MUSEUM WORLDWIDE STAMP RALLY サンフランシスコ パリ 東京 北京 Japan Expo 汐博 ICAC J-POP Summit Festival SUPERFROG Gallery",
+      "NEW PEOPLE 니혼TV EVANGELION POP-UP MUSEUM WORLDWIDE STAMP RALLY 샌프란시스코 파리 도쿄 베이징 Japan Expo 시오하쿠 ICAC J-POP Summit Festival SUPERFROG Gallery",
+      "NEW PEOPLE Nippon Television Evangelion Pop-Up Museum Worldwide Stamp Rally San Francisco París Tokio Pekín Japan Expo Shiohaku ICAC J-POP Summit Festival SUPERFROG Gallery",
+      "NEW PEOPLE Nippon Television Evangelion Pop-Up Museum Worldwide Stamp Rally San Francisco Paris Tokyo Pékin Japan Expo Shiohaku ICAC J-POP Summit Festival SUPERFROG Gallery"
+    ],
+    "s": [
+      "2012 年 EVANGELION POP-UP MUSEUM 於三藩市 NEW PEOPLE 美國首展，首屆 WORLDWIDE STAMP RALLY 則於巴黎、東京、三藩市、北京四站舉行，集齊四站可贏稀有收藏品。",
+      "2012 年 EVANGELION POP-UP MUSEUM 於三藩市 NEW PEOPLE 美國首展，首屆 WORLDWIDE STAMP RALLY 則於巴黎、東京、三藩市、北京四站舉行，集齊四站可贏稀有收藏品。",
+      "2012 年 EVANGELION POP-UP MUSEUM 于旧金山 NEW PEOPLE 美国首展，首届 WORLDWIDE STAMP RALLY 则于巴黎、东京、旧金山、北京四站举行，集齐四站可赢稀有收藏品。",
+      "In 2012 the Evangelion Pop-Up Museum made its U.S. premiere at NEW PEOPLE San Francisco, while the first Worldwide Stamp Rally ran in Paris, Tokyo, San Francisco and Beijing, with rare collectibles for completing all four stations.",
+      "2012年、EVANGELION POP-UP MUSEUMがサンフランシスコNEW PEOPLEで米国初開催され、初のWORLDWIDE STAMP RALLYはパリ・東京・サンフランシスコ・北京の4会場で行われ、全会場制覇でレアなコレクタブルが当たった。",
+      "2012년 EVANGELION POP-UP MUSEUM이 샌프란시스코 NEW PEOPLE에서 미국 첫 개최됐고 첫 WORLDWIDE STAMP RALLY는 파리·도쿄·샌프란시스코·베이징 4곳에서 열려 네 곳을 모두 모으면 희귀 수집품을 받을 수 있었다.",
+      "En 2012 el Evangelion Pop-Up Museum se estrenó en EE. UU. en NEW PEOPLE San Francisco, mientras el primer Worldwide Stamp Rally recorrió París, Tokio, San Francisco y Pekín, con coleccionables raros por completar las cuatro estaciones.",
+      "En 2012, l’Evangelion Pop-Up Museum a fait sa première américaine à NEW PEOPLE San Francisco, tandis que le premier Worldwide Stamp Rally passait par Paris, Tokyo, San Francisco et Pékin, avec des objets rares pour les quatre stations complétées."
+    ],
+    "p": [
+      "<h4>聯動概要</h4><p>本卡記錄日本電視台與 NEW PEOPLE 合辦、2012 年 8 月 25 日至 26 日在三藩市舉行的 EVANGELION POP-UP MUSEUM，以及同年 7 月 5 日至 11 月 11 日遍及巴黎、東京、三藩市、北京的首屆 WORLDWIDE STAMP RALLY；三藩市博物館同為集章活動一站。</p><h4>內容與展開</h4><h4>2012-06-28｜WORLDWIDE STAMP RALLY 四站公布</h4><p>NEW PEOPLE 於 2012 年 6 月 28 日公布首屆集章活動四站：巴黎 Japan Expo（7 月 5 日至 8 日）、東京汐博（7 月 25 日至 8 月 26 日）、三藩市 POP-UP MUSEUM（8 月 25 日至 26 日）及北京 ICAC（11 月 3 日至 11 日）。集齊四站印章可贏稀有收藏品，只集齊日本加另一國亦有小禮物；獎品詳情當時稱稍後公布，後續未確認。主辦方稱活動為史上最難、最長距離，並稱將申請健力士紀錄，結果未確認。三藩市集章紙於 SUPERFROG Gallery 免費派發，派完即止。詳見<a href=\"/news/evangelion-worldwide-stamp-rally-held-in-paris-tokyo-san-francisco-and-beijing/\">2012 年 6 月 28 日記錄</a>。</p><h4>2012-06-22｜日文公告公布環繞地球集章活動</h4><p>EVA INFO 於 2012 年 6 月 22 日公布「ヱヴァンゲリヲン地球一周スタンプラリー」舉行決定，稱之為史上最難關、最長距離的集章活動。這是 EVA 首次海外集章活動，設置地點遍及日本、法國、美國、中國，真嗣、綾波麗、明日香、真希波印章分別在各國等候；該公告未列明各站日期。詳見<a href=\"/news/hardest-and-longest-ever-evangelion-around-the-world-stamp-rally-confirmed/\">2012 年 6 月 22 日記錄</a>。</p><h4>2012-06-20｜POP-UP MUSEUM 美國首展公布</h4><p>NEW PEOPLE 於 2012 年 6 月 20 日公布，博物館於 8 月 25 日至 26 日 J-POP Summit Festival（主題「Cyberpop Overload!」）期間在 NEW PEOPLE 3 樓 SUPERFROG Gallery（1746 Post Street）美國首展，門票 5 美元、憑重入印章可再入場。展品包括《福音戰士新劇場版：序》與《破》的原概念與製作美術、角色設定圖、重要文物，以及珍貴書籍、玩具與收藏品；主辦方稱展品從未在日本以外展出。詳見<a href=\"/news/evangelion-pop-up-museum-u-s-premiere-at-new-people-san-francisco-2526-august/\">2012 年 6 月 20 日記錄</a>。</p>",
+      "<h4>聯動概要</h4><p>本卡記錄日本電視台與 NEW PEOPLE 合辦、2012 年 8 月 25 日至 26 日在三藩市舉行的 EVANGELION POP-UP MUSEUM，以及同年 7 月 5 日至 11 月 11 日遍及巴黎、東京、三藩市、北京的首屆 WORLDWIDE STAMP RALLY；三藩市博物館同為集章活動一站。</p><h4>內容與展開</h4><h4>2012-06-28｜WORLDWIDE STAMP RALLY 四站公布</h4><p>NEW PEOPLE 於 2012 年 6 月 28 日公布首屆集章活動四站：巴黎 Japan Expo（7 月 5 日至 8 日）、東京汐博（7 月 25 日至 8 月 26 日）、三藩市 POP-UP MUSEUM（8 月 25 日至 26 日）及北京 ICAC（11 月 3 日至 11 日）。集齊四站印章可贏稀有收藏品，只集齊日本加另一國亦有小禮物；獎品詳情當時稱稍後公布，後續未確認。主辦方稱活動為史上最難、最長距離，並稱將申請健力士紀錄，結果未確認。三藩市集章紙於 SUPERFROG Gallery 免費派發，派完即止。詳見<a href=\"/news/evangelion-worldwide-stamp-rally-held-in-paris-tokyo-san-francisco-and-beijing/\">2012 年 6 月 28 日記錄</a>。</p><h4>2012-06-22｜日文公告公布環繞地球集章活動</h4><p>EVA INFO 於 2012 年 6 月 22 日公布「ヱヴァンゲリヲン地球一周スタンプラリー」舉行決定，稱之為史上最難關、最長距離的集章活動。這是 EVA 首次海外集章活動，設置地點遍及日本、法國、美國、中國，真嗣、綾波麗、明日香、真希波印章分別在各國等候；該公告未列明各站日期。詳見<a href=\"/news/hardest-and-longest-ever-evangelion-around-the-world-stamp-rally-confirmed/\">2012 年 6 月 22 日記錄</a>。</p><h4>2012-06-20｜POP-UP MUSEUM 美國首展公布</h4><p>NEW PEOPLE 於 2012 年 6 月 20 日公布，博物館於 8 月 25 日至 26 日 J-POP Summit Festival（主題「Cyberpop Overload!」）期間在 NEW PEOPLE 3 樓 SUPERFROG Gallery（1746 Post Street）美國首展，門票 5 美元、憑重入印章可再入場。展品包括《福音戰士新劇場版：序》與《破》的原概念與製作美術、角色設定圖、重要文物，以及珍貴書籍、玩具與收藏品；主辦方稱展品從未在日本以外展出。詳見<a href=\"/news/evangelion-pop-up-museum-u-s-premiere-at-new-people-san-francisco-2526-august/\">2012 年 6 月 20 日記錄</a>。</p>",
+      "<h4>联动概要</h4><p>本卡记录日本电视台与 NEW PEOPLE 合办、2012 年 8 月 25 日至 26 日在旧金山举行的 EVANGELION POP-UP MUSEUM，以及同年 7 月 5 日至 11 月 11 日遍及巴黎、东京、旧金山、北京的首届 WORLDWIDE STAMP RALLY；旧金山博物馆同为集章活动一站。</p><h4>内容与展开</h4><h4>2012-06-28｜WORLDWIDE STAMP RALLY 四站公布</h4><p>NEW PEOPLE 于 2012 年 6 月 28 日公布首届集章活动四站：巴黎 Japan Expo（7 月 5 日至 8 日）、东京汐博（7 月 25 日至 8 月 26 日）、旧金山 POP-UP MUSEUM（8 月 25 日至 26 日）及北京 ICAC（11 月 3 日至 11 日）。集齐四站印章可赢稀有收藏品，只集齐日本加另一国亦有小礼物；奖品详情当时称稍后公布，后续未确认。主办方称活动为史上最难、最长距离，并称将申请健力士纪录，结果未确认。旧金山集章纸于 SUPERFROG Gallery 免费派发，派完即止。详见<a href=\"/news/evangelion-worldwide-stamp-rally-held-in-paris-tokyo-san-francisco-and-beijing/\">2012 年 6 月 28 日记录</a>。</p><h4>2012-06-22｜日文公告公布环绕地球集章活动</h4><p>EVA INFO 于 2012 年 6 月 22 日公布「ヱヴァンゲリヲン地球一周スタンプラリー」举行决定，称之为史上最难关、最长距离的集章活动。这是 EVA 首次海外集章活动，设置地点遍及日本、法国、美国、中国，真嗣、绫波丽、明日香、真希波印章分别在各国等候；该公告未列明各站日期。详见<a href=\"/news/hardest-and-longest-ever-evangelion-around-the-world-stamp-rally-confirmed/\">2012 年 6 月 22 日记录</a>。</p><h4>2012-06-20｜POP-UP MUSEUM 美国首展公布</h4><p>NEW PEOPLE 于 2012 年 6 月 20 日公布，博物馆于 8 月 25 日至 26 日 J-POP Summit Festival（主题「Cyberpop Overload!」）期间在 NEW PEOPLE 3 楼 SUPERFROG Gallery（1746 Post Street）美国首展，门票 5 美元、凭重入印章可再入场。展品包括《福音战士新剧场版：序》与《破》的原概念与制作美术、角色设定图、重要文物，以及珍贵书籍、玩具与收藏品；主办方称展品从未在日本以外展出。详见<a href=\"/news/evangelion-pop-up-museum-u-s-premiere-at-new-people-san-francisco-2526-august/\">2012 年 6 月 20 日记录</a>。</p>",
+      "<h4>Collaboration overview</h4><p>This card records the Evangelion Pop-Up Museum, co-presented by Nippon Television and NEW PEOPLE in San Francisco on 25–26 August 2012, and the first Worldwide Stamp Rally across Paris, Tokyo, San Francisco and Beijing from 5 July to 11 November that year; the San Francisco museum was also a rally station.</p><h4>Content</h4><h4>2012-06-28 | Worldwide Stamp Rally four stations announced</h4><p>On 28 June 2012 NEW PEOPLE announced the four stations of the first stamp rally: Japan Expo in Paris (5–8 July), Shiohaku in Tokyo (25 July–26 August), the Pop-Up Museum in San Francisco (25–26 August) and ICAC in Beijing (3–11 November). Completing all four stamps could win rare collectibles, and Japan plus one other country earned a small gift; prize details were said to follow and remain unconfirmed. The organiser called it the hardest, longest-distance rally ever and said it would apply for a Guinness record, the outcome unconfirmed. San Francisco stamp sheets were free at SUPERFROG Gallery while supplies lasted. See <a href=\"/news/evangelion-worldwide-stamp-rally-held-in-paris-tokyo-san-francisco-and-beijing/\">the 28 June 2012 record</a>.</p><h4>2012-06-22 | Japanese announcement of the around-the-world rally</h4><p>On 22 June 2012 EVA INFO announced the Evangelion around-the-world stamp rally, calling it the hardest and longest-distance stamp rally ever. It was Evangelion’s first overseas stamp rally, with stations in Japan, France, the United States and China, where Shinji, Rei, Asuka and Mari stamps awaited participants; that announcement did not list station dates. See <a href=\"/news/hardest-and-longest-ever-evangelion-around-the-world-stamp-rally-confirmed/\">the 22 June 2012 record</a>.</p><h4>2012-06-20 | Pop-Up Museum U.S. premiere announced</h4><p>On 20 June 2012 NEW PEOPLE announced the museum’s U.S. premiere on 25–26 August during the J-POP Summit Festival (theme “Cyberpop Overload!”) at SUPERFROG Gallery on the third floor of NEW PEOPLE (1746 Post Street), with $5 admission and re-entry by stamp. Exhibits included original concept and production art from Evangelion: 1.0 and 2.0, character designs, key artefacts, and treasured books, toys and collectibles; the organiser said the exhibits had never been shown outside Japan. See <a href=\"/news/evangelion-pop-up-museum-u-s-premiere-at-new-people-san-francisco-2526-august/\">the 20 June 2012 record</a>.</p>",
+      "<h4>コラボ概要</h4><p>本カードは日本テレビとNEW PEOPLEの共催で2012年8月25〜26日にサンフランシスコで開かれたEVANGELION POP-UP MUSEUMと、同年7月5日から11月11日までパリ・東京・サンフランシスコ・北京を巡った初のWORLDWIDE STAMP RALLYを記録する。サンフランシスコの博物館はスタンプラリー会場でもあった。</p><h4>内容と展開</h4><h4>2012-06-28｜WORLDWIDE STAMP RALLY全4会場発表</h4><p>2012年6月28日、NEW PEOPLEは初のスタンプラリー全4会場を発表した。パリJapan Expo（7月5〜8日）、東京・汐博（7月25日〜8月26日）、サンフランシスコPOP-UP MUSEUM（8月25〜26日）、北京ICAC（11月3〜11日）である。全4会場のスタンプでレアなコレクタブルが当たり、日本ともう1か国でも小ギフトがあった。賞品詳細は後日発表とされ未確認。主催者は史上最難関・最長距離としギネス記録申請も告知したが結果は未確認。サンフランシスコの台紙はSUPERFROG Galleryで無料配布され、なくなり次第終了だった。詳しくは<a href=\"/news/evangelion-worldwide-stamp-rally-held-in-paris-tokyo-san-francisco-and-beijing/\">2012年6月28日の記録</a>。</p><h4>2012-06-22｜地球一周スタンプラリー日本語告知</h4><p>2012年6月22日、EVA INFOは「ヱヴァンゲリヲン地球一周スタンプラリー」の開催決定を告知し、史上最難関・最長距離のスタンプラリーと称した。エヴァ初の海外スタンプラリーで、設置地は日本・フランス・アメリカ・中国、シンジ・レイ・アスカ・マリのスタンプが各国で待っていた。この告知には各会場の日程はなかった。詳しくは<a href=\"/news/hardest-and-longest-ever-evangelion-around-the-world-stamp-rally-confirmed/\">2012年6月22日の記録</a>。</p><h4>2012-06-20｜POP-UP MUSEUM米国初開催発表</h4><p>2012年6月20日、NEW PEOPLEは8月25〜26日のJ-POP Summit Festival（テーマ「Cyberpop Overload!」）期間中、NEW PEOPLE 3階SUPERFROG Gallery（1746 Post Street）で米国初開催すると発表した。入場料5ドル、スタンプで再入場可。展示は『序』『破』の原コンセプト・制作美術、キャラクター設定、重要文物、貴重な書籍・玩具・コレクタブルで、主催者は日本以外で展示されたことがないと述べた。詳しくは<a href=\"/news/evangelion-pop-up-museum-u-s-premiere-at-new-people-san-francisco-2526-august/\">2012年6月20日の記録</a>。</p>",
+      "<h4>콜라보 개요</h4><p>이 카드는 니혼TV와 NEW PEOPLE 공동 주최로 2012년 8월 25~26일 샌프란시스코에서 열린 EVANGELION POP-UP MUSEUM과 같은 해 7월 5일부터 11월 11일까지 파리·도쿄·샌프란시스코·베이징을 돈 첫 WORLDWIDE STAMP RALLY를 기록한다. 샌프란시스코 박물관은 스탬프 랠리 회장이기도 했다.</p><h4>내용과 전개</h4><h4>2012-06-28 | WORLDWIDE STAMP RALLY 4곳 발표</h4><p>2012년 6월 28일 NEW PEOPLE은 첫 스탬프 랠리 네 곳을 발표했다. 파리 Japan Expo(7월 5~8일), 도쿄 시오하쿠(7월 25일~8월 26일), 샌프란시스코 POP-UP MUSEUM(8월 25~26일), 베이징 ICAC(11월 3~11일)였다. 네 곳 스탬프를 모두 모으면 희귀 수집품을 받을 수 있었고 일본과 다른 한 나라만으로도 작은 선물이 있었다. 경품 상세는 추후 발표라고 했으나 미확인이다. 주최 측은 사상 최난관·최장 거리라며 기네스 기록 신청도 알렸지만 결과는 미확인이다. 샌프란시스코 스탬프지는 SUPERFROG Gallery에서 무료 배포됐고 소진 시 종료였다. 자세한 내용은 <a href=\"/news/evangelion-worldwide-stamp-rally-held-in-paris-tokyo-san-francisco-and-beijing/\">2012년 6월 28일 기록</a> 참조.</p><h4>2012-06-22 | 세계 일주 스탬프 랠리 일본어 공지</h4><p>2012년 6월 22일 EVA INFO는 에반게리온 지구 일주 스탬프 랠리 개최 결정을 알리며 사상 최난관·최장 거리라고 했다. 에반게리온 첫 해외 스탬프 랠리로 일본·프랑스·미국·중국에 설치됐고 신지·레이·아스카·마리 스탬프가 각국에서 기다렸다. 이 공지에는 각 회장 날짜가 없었다. 자세한 내용은 <a href=\"/news/hardest-and-longest-ever-evangelion-around-the-world-stamp-rally-confirmed/\">2012년 6월 22일 기록</a> 참조.</p><h4>2012-06-20 | POP-UP MUSEUM 미국 첫 개최 발표</h4><p>2012년 6월 20일 NEW PEOPLE은 8월 25~26일 J-POP Summit Festival(테마 “Cyberpop Overload!”) 기간 NEW PEOPLE 3층 SUPERFROG Gallery(1746 Post Street)에서 미국 첫 개최한다고 발표했다. 입장료 5달러, 스탬프로 재입장 가능했다. 전시는 《서》《파》 원 콘셉트·제작 미술, 캐릭터 설정, 중요 유물, 귀중한 책·완구·수집품이었고 주최 측은 일본 밖에서 전시된 적이 없다고 했다. 자세한 내용은 <a href=\"/news/evangelion-pop-up-museum-u-s-premiere-at-new-people-san-francisco-2526-august/\">2012년 6월 20일 기록</a> 참조.</p>",
+      "<h4>Resumen de la colaboración</h4><p>Esta ficha registra el Evangelion Pop-Up Museum, copresentado por Nippon Television y NEW PEOPLE en San Francisco el 25 y 26 de agosto de 2012, y el primer Worldwide Stamp Rally por París, Tokio, San Francisco y Pekín del 5 de julio al 11 de noviembre de ese año; el museo de San Francisco también era una estación.</p><h4>Contenido</h4><h4>2012-06-28 | Anuncio de las cuatro estaciones</h4><p>El 28 de junio de 2012 NEW PEOPLE anunció las cuatro estaciones del primer rally: Japan Expo en París (5–8 de julio), Shiohaku en Tokio (25 de julio–26 de agosto), el Pop-Up Museum en San Francisco (25–26 de agosto) e ICAC en Pekín (3–11 de noviembre). Completar los cuatro sellos podía ganar coleccionables raros, y Japón más otro país daba un pequeño regalo; los premios se anunciarían después y siguen sin confirmar. El organizador lo llamó el rally más difícil y largo y dijo que pediría un récord Guinness, sin resultado confirmado. Las hojas de San Francisco eran gratis en SUPERFROG Gallery hasta agotar existencias. Véase <a href=\"/news/evangelion-worldwide-stamp-rally-held-in-paris-tokyo-san-francisco-and-beijing/\">el registro del 28 de junio de 2012</a>.</p><h4>2012-06-22 | Anuncio japonés del rally mundial</h4><p>El 22 de junio de 2012 EVA INFO anunció el rally Evangelion alrededor del mundo, llamándolo el más difícil y largo. Era el primer rally de sellos de Evangelion en el extranjero, con estaciones en Japón, Francia, Estados Unidos y China, donde esperaban sellos de Shinji, Rei, Asuka y Mari; ese anuncio no incluía fechas. Véase <a href=\"/news/hardest-and-longest-ever-evangelion-around-the-world-stamp-rally-confirmed/\">el registro del 22 de junio de 2012</a>.</p><h4>2012-06-20 | Anuncio del estreno en EE. UU.</h4><p>El 20 de junio de 2012 NEW PEOPLE anunció el estreno estadounidense el 25 y 26 de agosto durante el J-POP Summit Festival (tema «Cyberpop Overload!») en SUPERFROG Gallery, tercera planta de NEW PEOPLE (1746 Post Street), con entrada de 5 dólares y reentrada con sello. Había arte conceptual y de producción de Evangelion: 1.0 y 2.0, diseños de personajes, piezas clave y libros, juguetes y coleccionables atesorados; el organizador dijo que nunca se habían expuesto fuera de Japón. Véase <a href=\"/news/evangelion-pop-up-museum-u-s-premiere-at-new-people-san-francisco-2526-august/\">el registro del 20 de junio de 2012</a>.</p>",
+      "<h4>Aperçu de la collaboration</h4><p>Cette fiche consigne l’Evangelion Pop-Up Museum, coprésenté par Nippon Television et NEW PEOPLE à San Francisco les 25 et 26 août 2012, et le premier Worldwide Stamp Rally à Paris, Tokyo, San Francisco et Pékin du 5 juillet au 11 novembre cette année-là ; le musée de San Francisco était aussi une station.</p><h4>Contenu</h4><h4>2012-06-28 | Annonce des quatre stations</h4><p>Le 28 juin 2012, NEW PEOPLE a annoncé les quatre stations du premier rallye : Japan Expo à Paris (5–8 juillet), Shiohaku à Tokyo (25 juillet–26 août), le Pop-Up Museum à San Francisco (25–26 août) et ICAC à Pékin (3–11 novembre). Les quatre tampons pouvaient faire gagner des objets rares, et le Japon plus un autre pays donnait un petit cadeau ; les prix devaient suivre et restent non confirmés. L’organisateur parlait du rallye le plus difficile et le plus long et d’une demande de record Guinness, sans résultat confirmé. Les feuilles de San Francisco étaient gratuites à SUPERFROG Gallery dans la limite des stocks. Voir <a href=\"/news/evangelion-worldwide-stamp-rally-held-in-paris-tokyo-san-francisco-and-beijing/\">l’enregistrement du 28 juin 2012</a>.</p><h4>2012-06-22 | Annonce japonaise du rallye mondial</h4><p>Le 22 juin 2012, EVA INFO a annoncé le rallye Evangelion autour du monde, le disant le plus difficile et le plus long. C’était le premier rallye de tampons Evangelion à l’étranger, au Japon, en France, aux États-Unis et en Chine, avec des tampons Shinji, Rei, Asuka et Mari ; cette annonce ne donnait pas les dates. Voir <a href=\"/news/hardest-and-longest-ever-evangelion-around-the-world-stamp-rally-confirmed/\">l’enregistrement du 22 juin 2012</a>.</p><h4>2012-06-20 | Annonce de la première américaine</h4><p>Le 20 juin 2012, NEW PEOPLE a annoncé la première américaine les 25 et 26 août pendant le J-POP Summit Festival (thème « Cyberpop Overload! ») à SUPERFROG Gallery, au deuxième étage de NEW PEOPLE (1746 Post Street), entrée 5 dollars et retour par tampon. On y voyait art conceptuel et de production d’Evangelion: 1.0 et 2.0, designs de personnages, pièces clés et livres, jouets et objets précieux ; l’organisateur disait qu’ils n’avaient jamais été exposés hors du Japon. Voir <a href=\"/news/evangelion-pop-up-museum-u-s-premiere-at-new-people-san-francisco-2526-august/\">l’enregistrement du 20 juin 2012</a>.</p>"
+    ],
+    "alt": [
+      "渚薰劇照（© khara）",
+      "渚薰劇照（© khara）",
+      "渚薰剧照（© khara）",
+      "Kaworu still (© khara)",
+      "渚カヲルのスチール（© khara）",
+      "나기사 카오루 스틸 (© khara)",
+      "Imagen de Kaworu (© khara)",
+      "Image de Kaworu (© khara)"
+    ]
+  },
+  "updatedAt": "2027-01-02"
 }
